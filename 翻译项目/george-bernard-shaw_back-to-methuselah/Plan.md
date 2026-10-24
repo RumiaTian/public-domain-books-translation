@@ -107,13 +107,13 @@ python scripts/check_bilingual.py 译文/对应篇名.zh-CN.md
 
 | # | 篇名 | 源文 | 大小 | 状态 |
 |---|------|------|------|------|
-| 1 | 序：不信神的半个世纪 | 0-preface.md | 167.6KB | todo |
-| 2 | 剧中人物 | 1-dramatis-personae.md | 1.0KB | todo |
-| 3 | 第一部 太初（公元前4004年） | 2-part-1-in-the-beginning.md | 58.3KB | todo |
-| 4 | 第二部 巴纳巴斯兄弟的福音（现代） | 3-part-2-the-gospel-of-the-brothers-barnabas.md | 94.9KB | todo |
-| 5 | 第三部 事情发生了（公元2170年） | 4-part-3-the-thing-happens.md | 80.5KB | todo |
-| 6 | 第四部 一位老绅士的悲剧（公元3000年） | 5-part-4-tragedy-of-an-elderly-gentleman.md | 115.3KB | todo |
-| 7 | 第五部 思之所极（公元31920年） | 6-part-5-as-far-as-thought-can-reach.md | 103.2KB | todo |
+| 1 | 序：不信神的半个世纪 | 0-preface.md | 167.6KB | done |
+| 2 | 剧中人物 | 1-dramatis-personae.md | 1.0KB | done |
+| 3 | 第一部 太初（公元前4004年） | 2-part-1-in-the-beginning.md | 58.3KB | done |
+| 4 | 第二部 巴纳巴斯兄弟的福音（现代） | 3-part-2-the-gospel-of-the-brothers-barnabas.md | 94.9KB | done |
+| 5 | 第三部 事情发生了（公元2170年） | 4-part-3-the-thing-happens.md | 80.5KB | done |
+| 6 | 第四部 一位老绅士的悲剧（公元3000年） | 5-part-4-tragedy-of-an-elderly-gentleman.md | 115.3KB | done |
+| 7 | 第五部 思之所极（公元31920年） | 6-part-5-as-far-as-thought-can-reach.md | 103.2KB | done |
 
 ---
 
@@ -123,4 +123,10 @@ python scripts/check_bilingual.py 译文/对应篇名.zh-CN.md
 
 | 日期 | 篇目 | 结果 | 备注 |
 |------|------|------|------|
-| - | - | - | （尚未运行） |
+| 2026-10-24 | 0-preface.md | pass | 历史完成，已归档 |
+| 2026-10-24 | 1-dramatis-personae.md | pass | 历史完成，已归档 |
+| 2026-10-24 | 2-part-1-in-the-beginning.md | pass | 30块双语对照落盘，check_bilingual校验通过 |
+| 2026-10-24 | 3-part-2-the-gospel-of-the-brothers-barnabas.md | pass | 43块双语对照落盘，check_bilingual校验通过 |
+| 2026-10-24 | 4-part-3-the-thing-happens.md | pass | 36块双语对照落盘，check_bilingual校验通过 |
+| 2026-10-24 | 5-part-4-tragedy-of-an-elderly-gentleman.md | pass | 56块双语对照落盘，check_bilingual校验通过 |
+| 2026-10-24 | 6-part-5-as-far-as-thought-can-reach.md | pass | 47块双语对照落盘，全剧终章，check_bilingual校验通过 |
