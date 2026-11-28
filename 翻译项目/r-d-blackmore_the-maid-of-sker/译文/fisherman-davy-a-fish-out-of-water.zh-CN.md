@@ -1,0 +1,30 @@
+## I Fisherman Davy a Fish Out of Water / 第一章 渔夫戴维如鱼失水
+===Original===
+
+I am but an ancient fisherman upon the coast of Glamorganshire, with work enough of my own to do, and trouble enough of my own to heed, in getting my poor living. Yet no peace there is for me among my friends and neighbours, unless I will set to and try﻿—as they bid me twice a-day perhaps﻿—whether I cannot tell the rights of a curious adventure which it pleased Providence should happen, off and on, amidst us, now for a good many years, and with many ins and outs to it. They assure me, also, that all good people who can read and write for ten, or it may be twenty, miles around the place I live in, will buy my book﻿—if I can make it﻿—at a higher price, perhaps, per lb., than they would give me even for sewin, which are the very best fish I catch: and hence provision may be found for the old age and infirmities, now gaining upon me, every time I try to go out fishing.
+In this encouragement and prospect I have little faith, knowing how much more people care about what they eat than what they read. Nevertheless I will hope for the best, especially as my evenings now are very long and wearisome; and I was counted a hopeful scholar, fifty years agone perhaps, in our village school here﻿—not to mention the Royal Navy; and most of all, because a very wealthy gentleman, whose name will appear in this story, has promised to pay all expenses, and £50 down (if I do it well), and to leave me the profit, if any.
+Notwithstanding this, the work of writing must be very dull to me, after all the change of scene, and the open air and sea, and the many sprees ashore, and the noble fights with Frenchmen, and the power of oaths that made me jump so in his Majesty’s navy. God save the King, and Queen, and members of the Royal Family, be they as many as they will﻿—and they seem, in faith, to be manifold. But His power is equal to it all, if they will but try to meet Him.
+However, not to enter upon any view of politics﻿—all of which are far beyond the cleverest hand at a bait among us﻿—I am inditing of a thing very plain and simple, when you come to understand it; yet containing a little strangeness, and some wonder, here and there, and apt to move good people’s grief at the wrongs we do one another. Great part of it fell under mine own eyes, for a period of a score of years, or something thereabout.
+
+===Chinese===
+
+我只是格拉摩根郡（Glamorganshire）海岸上一个上了年纪的渔夫，为了糊这点可怜的口，自己要干的活儿够多，要操的心也够多。可是在朋友和邻居中间，我难得安生，除非我肯动手动笔，试着——也许他们一天要催上两回——讲清一桩离奇遭遇的来龙去脉。天意乐意叫这桩事断断续续地发生在我们中间，年头已经不少，其中弯弯绕绕也着实多。他们还向我担保说，住在我这地方周围十英里、兴许二十英里之内，凡是能读会写的好人，都会买我这本书——只要我写得出来——论斤算，价钱兴许比我捕到的顶好的鱼塞温鳟（sewin）还高；这样，我每次想出海打鱼都越发吃力的这把老骨头，晚年的口粮和病弱的着落便有了指望。
+对这份鼓励和这番前景，我信不过几分，因为我知道，人们关心吃进嘴里的，远胜过关心读进眼里的。不过我还是往好处想，尤其如今我的夜晚又长又难熬；再说五十年前，在我们村里的学堂，我也算是个有出息的学生——皇家海军那边就更不必提了；而最要紧的是，有位家财万贯的绅士，他的名字会在这故事里出现，已经答应包揽一切开销，先付五十英镑定金（只要我写得好），若有盈余，也归我。
+尽管如此，写作这活儿对我来说必定十分枯燥——过惯了换地方、见世面，露天和海上，岸上那么多快活场面，跟法国人打过的那些漂亮仗，还有国王陛下海军里骂人的那股子威风——当年就为这个，我没少蹦起来。上帝保佑国王，保佑王后，保佑王室各位成员，人多人少全随他们——说实在的，看上去确实人丁兴旺。不过上帝的法力全都够用，只要他们肯想法子去见他。
+然而，我不打算发表任何政见——那些东西，远远超出我们这儿最会挂饵料的巧手的见识——我要写的其实是一件十分平白简单的事，等你弄明白了就懂；只是其中略带一点古怪，有些地方透着几分稀奇，容易叫好心人为我们人与人之间彼此亏待而伤心。这桩事的很大一部分，二十来年里，都落在我自己亲眼所见之中。
+
+===Original===
+
+My memory still is pretty good; but if I contradict myself, or seem to sweep beyond my reach, or in any way to meddle with things which I had better have let alone, as a humble man and a Christian, I pray you to lay the main fault thereof on the badness of the times, and the rest upon human nature. For I have been a roving man, and may have gathered much of evil from contact with my fellow-men, although by origin meant for good. In this I take some blame to myself; for if I had polished my virtue well, the evil could not have stuck to it. Nevertheless, I am, on the whole, pretty well satisfied with myself; hoping to be of such quality as the Lord prefers to those perfect creatures with whom He has no trouble at all, and therefore no enjoyment.
+But sometimes, taking up a book, I am pestered with a troop of doubts; not only about my want of skill, and language, and experience, but chiefly because I never have been a man of consummate innocence, excellence, and high wisdom, such as all these writers are, if we go by their own opinions.
+Now, when I plead among my neighbours, at the mouth of the old well, all the above, my sad shortcomings, and my own strong sense of them (which perhaps is somewhat over-strong), they only pat me on the back, and smile at one another, and make a sort of coughing noise, according to my bashfulness. And then if I look pleased (which for my life I cannot help doing), they wink, as it were, at one another, and speak up like this:﻿—
+“Now, Davy, you know better. You think yourself at least as good as any one of us, Davy, and likely far above us all. Therefore, Davy the fisherman, out with all you have to say, without any French palaver. You have a way of telling things so that we can see them.”
+With this, and with that, and most of all with hinting about a Frenchman, they put me on my mettle, so that I sit upon the side-stones of the old-well gallery (which are something like the companion-rail of a fore-and-after), and gather them around me, with the householders put foremost, according to their income, and the children listening between their legs; and thus I begin, but never end, the tale I now begin to you, and perhaps shall never end it.
+
+===Chinese===
+
+我的记性至今还算不坏；不过，万一我前后矛盾，或者话出了格，或者不知怎么搅和了那些我本该撒手不管的事——我一个谦卑的人和基督徒——恳请诸位把主要的过错记在时世败坏头上，剩下的记到人性身上。因为我是个四处漂泊的人，同旁人打交道，兴许沾染了不少恶习，尽管我天生本性质朴向善。这方面我也有几分怪自己；要是当初我把德行打磨得光洁些，恶习也就粘不住了。话虽如此，总的来说，我对自己还相当满意；但愿自己是主更看中的那类人，胜过那些十全十美的造物——跟那种人打交道，主一点儿麻烦也没有，因此也一点儿乐趣都没有。
+可是有时候拿起一本书来，一大群疑心便来纠缠我；不光是愁自己手艺、文墨和阅历不够，更愁的是我从来就不是一个天真无邪、德行出众、智慧过人的人——而照他们自己的说法，写书的这些位先生个个都是。
+如今，当我在老井井台边，向邻居们诉说着以上种种苦处——我的种种短处，以及我自己对短处的深切感受（这份感受兴许过重了些）——他们只是拍拍我的背，彼此相视一笑，随着我害臊的程度，发出一种类似咳嗽的声音。这时，要是我露出得意的样子（这毛病我死也改不了），他们就仿佛彼此递个眼色，这样开口说道——
+“行了，戴维，你心里明白着呢。你自认为起码不比我们哪个差，戴维，没准儿还高出一大截。所以，渔夫戴维，把你肚里的货全倒出来，别耍法国腔的花架子。你讲事情自有路数，能讲得我们像亲眼看见一样。”
+这么一来二去，又多半是拿那个法国人打趣儿，他们把我激得来了劲头。于是我在老井围栏的侧石上坐下（那样子有点像纵帆船舱口的护栏），把大伙儿拢到身边，家主们按收入多寡排在最前头，孩子们夹在大人腿缝里听；就这样，我开始给你们讲这个故事——开了头就收不了尾，兴许永远也讲不完。
