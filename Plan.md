@@ -11,11 +11,11 @@
 | 流水线阶段 | 核心指标 / 覆盖书目 | 产物规模 / 推进比率 | 关键结果与存储位置 |
 |:---|:---:|:---:|:---|
 | **阶段一：下载与选品 (Download & Sourcing)** | 全量 **1499** 本已 100% 下载封存 | **647** 本精选入库 / **852** 本已过滤(已有中译本) | 原书底库：1499 本全量封存 |
-| **阶段二：翻译执行 (Translation)** | **630** 完 / **7** 译 / **10** 待（共 647 本） | **17044** / 18180 篇（**290188.9** / 305863.1 KB）· **94.9%** | 译文产物：`翻译项目/<项目>/译文/*.zh-CN.md` |
-| **阶段三：独立审校 (Review & Audit)** | **452** 本已审 / **178** 本待审 | 覆盖精读 **452** 本（**71.7%** 基于已译完） | 审核报告：`翻译项目/<项目>/审核报告.md` |
-| **阶段四：出版打包 (EPUB Packaging)** | **630** 本已打包 / **0** 本待打包 | 交付标准双语 EPUB **630** 本（**100.0%** 基于已译完） | 最终出版：`翻译项目/<项目>/<书名>.epub` |
+| **阶段二：翻译执行 (Translation)** | **631** 完 / **8** 译 / **8** 待（共 647 本） | **17064** / 18180 篇（**290526.7** / 305863.1 KB）· **95.0%** | 译文产物：`翻译项目/<项目>/译文/*.zh-CN.md` |
+| **阶段三：独立审校 (Review & Audit)** | **452** 本已审 / **179** 本待审 | 覆盖精读 **452** 本（**71.6%** 基于已译完） | 审核报告：`翻译项目/<项目>/审核报告.md` |
+| **阶段四：出版打包 (EPUB Packaging)** | **631** 本已打包 / **0** 本待打包 | 交付标准双语 EPUB **631** 本（**100.0%** 基于已译完） | 最终出版：`翻译项目/<项目>/<书名>.epub` |
 
-> 📈 **全流程里程碑**：全量 **1499** 本原书已全部入库；精选 **647** 本无译本书目中，已有 **630** 本译完，**452** 本完成独立审校，**630** 本完成双语 EPUB 出版打包。
+> 📈 **全流程里程碑**：全量 **1499** 本原书已全部入库；精选 **647** 本无译本书目中，已有 **631** 本译完，**452** 本完成独立审校，**631** 本完成双语 EPUB 出版打包。
 
 ---
 
@@ -227,14 +227,14 @@
 | 202 | `ella-cheever-thayer_wired-love` | ✅ 已入库 | [✅ **100%**](翻译项目/ella-cheever-thayer_wired-love/译文) (19篇) | [✅ 已审](翻译项目/ella-cheever-thayer_wired-love/审核报告.md) | [📦 267KB](翻译项目/ella-cheever-thayer_wired-love/有线之恋.epub) | A 级（优秀 / Excellent） | > 全书 19 篇 446 个双… |
 | 203 | `ellis-parker-butler_jibby-jones` | ✅ 已入库 | [✅ **100%**](翻译项目/ellis-parker-butler_jibby-jones/译文) (24篇) | [✅ 已审(B)](翻译项目/ellis-parker-butler_jibby-jones/审核报告.md) | [📦 269KB](翻译项目/ellis-parker-butler_jibby-jones/吉比·琼斯.epub) | B 良好 | 全书无漏译、无截断、术语表硬约束全部达标，译文可读性和文学口吻… |
 | 204 | `emile-gaboriau_file-no-113_james-r-osgood-co` | ✅ 已入库 | [✅ **100%**](翻译项目/emile-gaboriau_file-no-113_james-r-osgood-co/译文) (25篇) | ⏳ 待审 | [📦 692KB](翻译项目/emile-gaboriau_file-no-113_james-r-osgood-co/第113号档案.epub) | 已译完待审 |
-| 205 | `emile-gaboriau_monsieur-lecoq_laura-e-kendall` | ✅ 已入库 | [🟡 91.6%](翻译项目/emile-gaboriau_monsieur-lecoq_laura-e-kendall/译文) (75/84) | — | — |  |
+| 205 | `emile-gaboriau_monsieur-lecoq_laura-e-kendall` | ✅ 已入库 | [✅ **100%**](翻译项目/emile-gaboriau_monsieur-lecoq_laura-e-kendall/译文) (84篇) | ⏳ 待审 | [📦 1171KB](翻译项目/emile-gaboriau_monsieur-lecoq_laura-e-kendall/勒科克先生.epub) | 已译完待审 |
 | 206 | `emile-gaboriau_the-mystery-of-orcival_holt-williams` | ✅ 已入库 | [✅ **100%**](翻译项目/emile-gaboriau_the-mystery-of-orcival_holt-williams/译文) (29篇) | ⏳ 待审 | [📦 602KB](翻译项目/emile-gaboriau_the-mystery-of-orcival_holt-williams/奥尔西瓦尔的谜案.epub) | 已译完待审 |
 | 207 | `emile-gaboriau_the-slaves-of-paris_charles-scribners-sons` | ✅ 已入库 | [✅ **100%**](翻译项目/emile-gaboriau_the-slaves-of-paris_charles-scribners-sons/译文) (64篇) | ⏳ 待审 | [📦 933KB](翻译项目/emile-gaboriau_the-slaves-of-paris_charles-scribners-sons/巴黎的奴隶.epub) | 已译完待审 |
 | 208 | `emma-goldman_my-disillusionment-in-russia` | ✅ 已入库 | [✅ **100%**](翻译项目/emma-goldman_my-disillusionment-in-russia/译文) (36篇) | ⏳ 待审 | [📦 415KB](翻译项目/emma-goldman_my-disillusionment-in-russia/我在俄国的幻灭.epub) | 已译完待审 |
 | 209 | `ernest-bramah_kai-lungs-golden-hours` | ✅ 已入库 | [✅ **100%**](翻译项目/ernest-bramah_kai-lungs-golden-hours/译文) (13篇) | ⏳ 待审 | [📦 480KB](翻译项目/ernest-bramah_kai-lungs-golden-hours/凯龙的黄金时光.epub) | 已译完待审 |
 | 210 | `ernest-howard-crosby_captain-jinks-hero` | ✅ 已入库 | [✅ **100%**](翻译项目/ernest-howard-crosby_captain-jinks-hero/译文) (17篇) | [✅ 已审(B)](翻译项目/ernest-howard-crosby_captain-jinks-hero/审核报告.md) | [📦 338KB](翻译项目/ernest-howard-crosby_captain-jinks-hero/金克斯上尉：英雄.epub) | B 良好 | 全书17章完整精译、无断章漏译与A级错误，讽刺神韵传神，唯个别… |
 | 211 | `ernest-poole_his-family` | ✅ 已入库 | [✅ **100%**](翻译项目/ernest-poole_his-family/译文) (45篇) | ⏳ 待审 | [📦 466KB](翻译项目/ernest-poole_his-family/His Family.epub) | 已译完待审 |
-| 212 | `ernest-shackleton_south` | ✅ 已入库 | ⚪ 待译 (24篇) | — | — |  |
+| 212 | `ernest-shackleton_south` | ✅ 已入库 | [🟡 18.2%](翻译项目/ernest-shackleton_south/译文) (5/24) | — | — | 翻译中 (done 5/24) |
 | 213 | `errico-malatesta_essays_various-translators` | ✅ 已入库 | [✅ **100%**](翻译项目/errico-malatesta_essays_various-translators/译文) (16篇) | [✅ 已审(B)](翻译项目/errico-malatesta_essays_various-translators/审核报告.md) | [📦 166KB](翻译项目/errico-malatesta_essays_various-translators/马拉泰斯塔政论集.epub) | B 良好（合格可出版，需针对发现的缺陷执行定向修复） | 全书各章节经分卷 … |
 | 214 | `etsu-inagaki-sugimoto_a-daughter-of-the-samurai` | ✅ 已入库 | [✅ **100%**](翻译项目/etsu-inagaki-sugimoto_a-daughter-of-the-samurai/译文) (35篇) | ⏳ 待审 | [📦 460KB](翻译项目/etsu-inagaki-sugimoto_a-daughter-of-the-samurai/武士之女.epub) | 已译完待审 |
 | 215 | `evelyn-underhill_practical-mysticism` | ✅ 已入库 | [✅ **100%**](翻译项目/evelyn-underhill_practical-mysticism/译文) (13篇) | [✅ 已审(B)](翻译项目/evelyn-underhill_practical-mysticism/审核报告.md) | [📦 169KB](翻译项目/evelyn-underhill_practical-mysticism/实用神秘主义.epub) | B 良好（极度接近 A 优秀；待补齐 1 处 A 级漏句后即升为 A 优秀 … |
@@ -603,7 +603,7 @@
 | 578 | `sax-rohmer_the-insidious-dr-fu-manchu` | ✅ 已入库 | [✅ **100%**](翻译项目/sax-rohmer_the-insidious-dr-fu-manchu/译文) (30篇) | ⏳ 待审 | [📦 423KB](翻译项目/sax-rohmer_the-insidious-dr-fu-manchu/阴险的傅满洲博士.epub) | 已译完待审 |
 | 579 | `siegfried-sassoon_memoirs-of-a-foxhunting-man` | ✅ 已入库 | [✅ **100%**](翻译项目/siegfried-sassoon_memoirs-of-a-foxhunting-man/译文) (10篇) | ⏳ 待审 | [📦 498KB](翻译项目/siegfried-sassoon_memoirs-of-a-foxhunting-man/一个猎狐人的回忆.epub) | 已译完待审 |
 | 580 | `siegfried-sassoon_memoirs-of-an-infantry-officer` | ✅ 已入库 | [✅ **100%**](翻译项目/siegfried-sassoon_memoirs-of-an-infantry-officer/译文) (10篇) | [✅ 已审(B)](翻译项目/siegfried-sassoon_memoirs-of-an-infantry-officer/审核报告.md) | [📦 461KB](翻译项目/siegfried-sassoon_memoirs-of-an-infantry-officer/步兵军官回忆录.epub) | B 良好 | 译文整体质量良好——诗化散文的气质、克制含蓄的语调与反讽（如「… |
-| 581 | `sigfrid-siwertz_downstream_e-classen` | ✅ 已入库 | ⚪ 待译 (24篇) | — | — |  |
+| 581 | `sigfrid-siwertz_downstream_e-classen` | ✅ 已入库 | [🟡 10.8%](翻译项目/sigfrid-siwertz_downstream_e-classen/译文) (6/24) | — | — | 翻译中 (done 6/24) |
 | 582 | `sigrid-undset_jenny_w-emme` | ✅ 已入库 | [✅ **100%**](翻译项目/sigrid-undset_jenny_w-emme/译文) (36篇) | [✅ 已审(B)](翻译项目/sigrid-undset_jenny_w-emme/审核报告.md) | [📦 468KB](翻译项目/sigrid-undset_jenny_w-emme/珍妮.epub) | B 良好（合格可出版，需针对发现的缺陷执行定向修复） | 全书各章节经分卷 … |
 | 583 | `sinclair-lewis_dodsworth` | ✅ 已入库 | [✅ **100%**](翻译项目/sinclair-lewis_dodsworth/译文) (37篇) | ⏳ 待审 | [📦 722KB](翻译项目/sinclair-lewis_dodsworth/Dodsworth.epub) | 已译完待审 |
 | 584 | `stanley-g-weinbaum_short-fiction` | ✅ 已入库 | [✅ **100%**](翻译项目/stanley-g-weinbaum_short-fiction/译文) (6篇) | [✅ 已审(B)](翻译项目/stanley-g-weinbaum_short-fiction/审核报告.md) | [📦 244KB](翻译项目/stanley-g-weinbaum_short-fiction/火星奥德赛.epub) | B 良好（含 1 处 A 级语义错配） | 六篇译文整体忠实流畅、术语高度统… |
@@ -670,7 +670,7 @@
 | 645 | `zitkala-sa_american-indian-stories` | ✅ 已入库 | [✅ **100%**](翻译项目/zitkala-sa_american-indian-stories/译文) (13篇) | [✅ 已审(A)](翻译项目/zitkala-sa_american-indian-stories/审核报告.md) | [📦 161KB](翻译项目/zitkala-sa_american-indian-stories/美国印第安故事.epub) | A 优秀 | 全书译文文笔极其优美流畅、文学性与情感充沛，达科他神话色彩与反… |
 | 646 | `zitkala-sa_old-indian-legends` | ✅ 已入库 | [✅ **100%**](翻译项目/zitkala-sa_old-indian-legends/译文) (15篇) | [✅ 已审(A)](翻译项目/zitkala-sa_old-indian-legends/审核报告.md) | [📦 93KB](翻译项目/zitkala-sa_old-indian-legends/古老印第安传说.epub) | A 优秀 | 全书译笔统一、忠实且富于口头文学韵味，术语表执行到位（达科他语… |
 | 647 | `zofia-nalkowska_women_michael-henry-dziewicki` | ✅ 已入库 | [✅ **100%**](翻译项目/zofia-nalkowska_women_michael-henry-dziewicki/译文) (4篇) | [✅ 已审(C)](翻译项目/zofia-nalkowska_women_michael-henry-dziewicki/审核报告.md) | [📦 292KB](翻译项目/zofia-nalkowska_women_michael-henry-dziewicki/女人们.epub) | C 需关注 | 已译部分语言质量良好，但三篇均有成段漏译（全书约 3,700… |
-| | **合计 (647 本精选)** | **100% 下载** | **17044/18180 篇 (94.9%)** | **452 本完成** | **630 本完成** | 全流程四阶段闭环 |
+| | **合计 (647 本精选)** | **100% 下载** | **17064/18180 篇 (95.0%)** | **452 本完成** | **631 本完成** | 全流程四阶段闭环 |
 
 ---
 
@@ -1339,6 +1339,7 @@
 | Wired Love | Ella Cheever Thayer | `ella-cheever-thayer_wired-love` | 267KB | - | [`有线之恋.epub`](翻译项目/ella-cheever-thayer_wired-love/有线之恋.epub) |
 | Jibby Jones | Ellis Parker Butler | `ellis-parker-butler_jibby-jones` | 269KB | - | [`吉比·琼斯.epub`](翻译项目/ellis-parker-butler_jibby-jones/吉比·琼斯.epub) |
 | 第113号档案 | Emile Gaboriau | `emile-gaboriau_file-no-113_james-r-osgood-co` | 692KB | - | [`第113号档案.epub`](翻译项目/emile-gaboriau_file-no-113_james-r-osgood-co/第113号档案.epub) |
+| 勒科克先生 | Emile Gaboriau | `emile-gaboriau_monsieur-lecoq_laura-e-kendall` | 1171KB | - | [`勒科克先生.epub`](翻译项目/emile-gaboriau_monsieur-lecoq_laura-e-kendall/勒科克先生.epub) |
 | 奥尔西瓦尔的谜案 | Emile Gaboriau | `emile-gaboriau_the-mystery-of-orcival_holt-williams` | 602KB | - | [`奥尔西瓦尔的谜案.epub`](翻译项目/emile-gaboriau_the-mystery-of-orcival_holt-williams/奥尔西瓦尔的谜案.epub) |
 | 巴黎的奴隶 | Emile Gaboriau | `emile-gaboriau_the-slaves-of-paris_charles-scribners-sons` | 933KB | - | [`巴黎的奴隶.epub`](翻译项目/emile-gaboriau_the-slaves-of-paris_charles-scribners-sons/巴黎的奴隶.epub) |
 | 我在俄国的幻灭 | Emma Goldman | `emma-goldman_my-disillusionment-in-russia` | 415KB | - | [`我在俄国的幻灭.epub`](翻译项目/emma-goldman_my-disillusionment-in-russia/我在俄国的幻灭.epub) |
