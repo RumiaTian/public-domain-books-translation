@@ -11,11 +11,11 @@
 | 流水线阶段 | 核心指标 / 覆盖书目 | 产物规模 / 推进比率 | 关键结果与存储位置 |
 |:---|:---:|:---:|:---|
 | **阶段一：下载与选品 (Download & Sourcing)** | 全量 **1499** 本已 100% 下载封存 | **647** 本精选入库 / **852** 本已过滤(已有中译本) | 原书底库：1499 本全量封存 |
-| **阶段二：翻译执行 (Translation)** | **632** 完 / **7** 译 / **8** 待（共 647 本） | **17095** / 18180 篇（**291549.0** / 305863.1 KB）· **95.3%** | 译文产物：`翻译项目/<项目>/译文/*.zh-CN.md` |
-| **阶段三：独立审校 (Review & Audit)** | **452** 本已审 / **180** 本待审 | 覆盖精读 **452** 本（**71.5%** 基于已译完） | 审核报告：`翻译项目/<项目>/审核报告.md` |
-| **阶段四：出版打包 (EPUB Packaging)** | **632** 本已打包 / **0** 本待打包 | 交付标准双语 EPUB **632** 本（**100.0%** 基于已译完） | 最终出版：`翻译项目/<项目>/<书名>.epub` |
+| **阶段二：翻译执行 (Translation)** | **633** 完 / **8** 译 / **6** 待（共 647 本） | **17103** / 18180 篇（**291795.4** / 305863.1 KB）· **95.4%** | 译文产物：`翻译项目/<项目>/译文/*.zh-CN.md` |
+| **阶段三：独立审校 (Review & Audit)** | **452** 本已审 / **181** 本待审 | 覆盖精读 **452** 本（**71.4%** 基于已译完） | 审核报告：`翻译项目/<项目>/审核报告.md` |
+| **阶段四：出版打包 (EPUB Packaging)** | **633** 本已打包 / **0** 本待打包 | 交付标准双语 EPUB **633** 本（**100.0%** 基于已译完） | 最终出版：`翻译项目/<项目>/<书名>.epub` |
 
-> 📈 **全流程里程碑**：全量 **1499** 本原书已全部入库；精选 **647** 本无译本书目中，已有 **632** 本译完，**452** 本完成独立审校，**632** 本完成双语 EPUB 出版打包。
+> 📈 **全流程里程碑**：全量 **1499** 本原书已全部入库；精选 **647** 本无译本书目中，已有 **633** 本译完，**452** 本完成独立审校，**633** 本完成双语 EPUB 出版打包。
 
 ---
 
@@ -72,7 +72,7 @@
 | 47 | `anthony-trollope_short-fiction` | ✅ 已入库 | [✅ **100%**](翻译项目/anthony-trollope_short-fiction/译文) (42篇) | ⏳ 待审 | [📦 2067KB](翻译项目/anthony-trollope_short-fiction/安东尼·特罗洛普短篇小说集.epub) | 已译完待审 |
 | 48 | `anthony-trollope_the-american-senator` | ✅ 已入库 | [✅ **100%**](翻译项目/anthony-trollope_the-american-senator/译文) (80篇) | ⏳ 待审 | [📦 884KB](翻译项目/anthony-trollope_the-american-senator/美国参议员.epub) | 已译完待审 |
 | 49 | `anthony-trollope_the-claverings` | ✅ 已入库 | [✅ **100%**](翻译项目/anthony-trollope_the-claverings/译文) (48篇) | ⏳ 待审 | [📦 855KB](翻译项目/anthony-trollope_the-claverings/The Claverings.epub) | 已译完待审 |
-| 50 | `anthony-trollope_the-dukes-children` | ✅ 已入库 | ⚪ 待译 (80篇) | — | — |  |
+| 50 | `anthony-trollope_the-dukes-children` | ✅ 已入库 | ⚪ 待译 (80篇) | — | — | 翻译中 (done 0/80) |
 | 51 | `anthony-trollope_the-eustace-diamonds` | ✅ 已入库 | [✅ **100%**](翻译项目/anthony-trollope_the-eustace-diamonds/译文) (80篇) | ⏳ 待审 | [📦 1174KB](翻译项目/anthony-trollope_the-eustace-diamonds/尤斯塔斯钻石.epub) | 已译完待审 |
 | 52 | `anthony-trollope_the-small-house-at-allington` | ✅ 已入库 | [✅ **100%**](翻译项目/anthony-trollope_the-small-house-at-allington/译文) (60篇) | ⏳ 待审 | [📦 1086KB](翻译项目/anthony-trollope_the-small-house-at-allington/奥灵顿的小宅.epub) | 已译完待审 |
 | 53 | `anthony-trollope_the-way-we-live-now` | ✅ 已入库 | [🟡 31.0%](翻译项目/anthony-trollope_the-way-we-live-now/译文) (31/100) | — | — |  |
@@ -555,7 +555,7 @@
 | 530 | `r-austin-freeman_the-darblay-mystery` | ✅ 已入库 | [✅ **100%**](翻译项目/r-austin-freeman_the-darblay-mystery/译文) (19篇) | [✅ 已审(B)](翻译项目/r-austin-freeman_the-darblay-mystery/审核报告.md) | [📦 403KB](翻译项目/r-austin-freeman_the-darblay-mystery/达布雷之谜.epub) | B 良好（合格可出版，需针对发现的缺陷执行定向修复） | 全书各章节经分卷 … |
 | 531 | `r-austin-freeman_the-eye-of-osiris` | ✅ 已入库 | [✅ **100%**](翻译项目/r-austin-freeman_the-eye-of-osiris/译文) (20篇) | [✅ 已审(B)](翻译项目/r-austin-freeman_the-eye-of-osiris/审核报告.md) | [📦 480KB](翻译项目/r-austin-freeman_the-eye-of-osiris/俄塞里斯之眼.epub) | B 良好（合格可出版，需针对发现的缺陷执行定向修复） | 全书各章节经分卷 … |
 | 532 | `r-austin-freeman_the-mystery-of-31-new-inn` | ✅ 已入库 | [✅ **100%**](翻译项目/r-austin-freeman_the-mystery-of-31-new-inn/译文) (19篇) | [✅ 已审(A)](翻译项目/r-austin-freeman_the-mystery-of-31-new-inn/审核报告.md) | [📦 385KB](翻译项目/r-austin-freeman_the-mystery-of-31-new-inn/新客栈 31 号之谜.epub) | A 优秀（出版预备级） | 全书各章节经分卷 100% 逐段逐句对照全景精读… |
-| 533 | `r-d-blackmore_the-maid-of-sker` | ✅ 已入库 | ⚪ 待译 (70篇) | — | — |  |
+| 533 | `r-d-blackmore_the-maid-of-sker` | ✅ 已入库 | [🟡 0.4%](翻译项目/r-d-blackmore_the-maid-of-sker/译文) (2/70) | — | — | 翻译中 (done 2/70) |
 | 534 | `r-h-tawney_the-acquisitive-society` | ✅ 已入库 | [✅ **100%**](翻译项目/r-h-tawney_the-acquisitive-society/译文) (12篇) | [✅ 已审(B)](翻译项目/r-h-tawney_the-acquisitive-society/审核报告.md) | [📦 238KB](翻译项目/r-h-tawney_the-acquisitive-society/占有性社会.epub) | B 良好（合格可出版，需针对发现的缺陷执行定向修复） | 全书各章节经分卷 … |
 | 535 | `radclyffe-hall_adams-breed` | ✅ 已入库 | [✅ **100%**](翻译项目/radclyffe-hall_adams-breed/译文) (37篇) | ⏳ 待审 | [📦 619KB](翻译项目/radclyffe-hall_adams-breed/Adam’s Breed.epub) | 已译完待审 |
 | 536 | `rafael-sabatini_bellarion-the-fortunate` | ✅ 已入库 | [✅ **100%**](翻译项目/rafael-sabatini_bellarion-the-fortunate/译文) (50篇) | ⏳ 待审 | [📦 778KB](翻译项目/rafael-sabatini_bellarion-the-fortunate/幸运的贝拉里翁.epub) | 已译完待审 |
@@ -603,7 +603,7 @@
 | 578 | `sax-rohmer_the-insidious-dr-fu-manchu` | ✅ 已入库 | [✅ **100%**](翻译项目/sax-rohmer_the-insidious-dr-fu-manchu/译文) (30篇) | ⏳ 待审 | [📦 423KB](翻译项目/sax-rohmer_the-insidious-dr-fu-manchu/阴险的傅满洲博士.epub) | 已译完待审 |
 | 579 | `siegfried-sassoon_memoirs-of-a-foxhunting-man` | ✅ 已入库 | [✅ **100%**](翻译项目/siegfried-sassoon_memoirs-of-a-foxhunting-man/译文) (10篇) | ⏳ 待审 | [📦 498KB](翻译项目/siegfried-sassoon_memoirs-of-a-foxhunting-man/一个猎狐人的回忆.epub) | 已译完待审 |
 | 580 | `siegfried-sassoon_memoirs-of-an-infantry-officer` | ✅ 已入库 | [✅ **100%**](翻译项目/siegfried-sassoon_memoirs-of-an-infantry-officer/译文) (10篇) | [✅ 已审(B)](翻译项目/siegfried-sassoon_memoirs-of-an-infantry-officer/审核报告.md) | [📦 461KB](翻译项目/siegfried-sassoon_memoirs-of-an-infantry-officer/步兵军官回忆录.epub) | B 良好 | 译文整体质量良好——诗化散文的气质、克制含蓄的语调与反讽（如「… |
-| 581 | `sigfrid-siwertz_downstream_e-classen` | ✅ 已入库 | [🟡 65.0%](翻译项目/sigfrid-siwertz_downstream_e-classen/译文) (18/24) | — | — | 翻译中 (done 18/24) |
+| 581 | `sigfrid-siwertz_downstream_e-classen` | ✅ 已入库 | [✅ **100%**](翻译项目/sigfrid-siwertz_downstream_e-classen/译文) (24篇) | ⏳ 待审 | [📦 607KB](翻译项目/sigfrid-siwertz_downstream_e-classen/顺流而下.epub) | 已译完待审 |
 | 582 | `sigrid-undset_jenny_w-emme` | ✅ 已入库 | [✅ **100%**](翻译项目/sigrid-undset_jenny_w-emme/译文) (36篇) | [✅ 已审(B)](翻译项目/sigrid-undset_jenny_w-emme/审核报告.md) | [📦 468KB](翻译项目/sigrid-undset_jenny_w-emme/珍妮.epub) | B 良好（合格可出版，需针对发现的缺陷执行定向修复） | 全书各章节经分卷 … |
 | 583 | `sinclair-lewis_dodsworth` | ✅ 已入库 | [✅ **100%**](翻译项目/sinclair-lewis_dodsworth/译文) (37篇) | ⏳ 待审 | [📦 722KB](翻译项目/sinclair-lewis_dodsworth/Dodsworth.epub) | 已译完待审 |
 | 584 | `stanley-g-weinbaum_short-fiction` | ✅ 已入库 | [✅ **100%**](翻译项目/stanley-g-weinbaum_short-fiction/译文) (6篇) | [✅ 已审(B)](翻译项目/stanley-g-weinbaum_short-fiction/审核报告.md) | [📦 244KB](翻译项目/stanley-g-weinbaum_short-fiction/火星奥德赛.epub) | B 良好（含 1 处 A 级语义错配） | 六篇译文整体忠实流畅、术语高度统… |
@@ -670,7 +670,7 @@
 | 645 | `zitkala-sa_american-indian-stories` | ✅ 已入库 | [✅ **100%**](翻译项目/zitkala-sa_american-indian-stories/译文) (13篇) | [✅ 已审(A)](翻译项目/zitkala-sa_american-indian-stories/审核报告.md) | [📦 161KB](翻译项目/zitkala-sa_american-indian-stories/美国印第安故事.epub) | A 优秀 | 全书译文文笔极其优美流畅、文学性与情感充沛，达科他神话色彩与反… |
 | 646 | `zitkala-sa_old-indian-legends` | ✅ 已入库 | [✅ **100%**](翻译项目/zitkala-sa_old-indian-legends/译文) (15篇) | [✅ 已审(A)](翻译项目/zitkala-sa_old-indian-legends/审核报告.md) | [📦 93KB](翻译项目/zitkala-sa_old-indian-legends/古老印第安传说.epub) | A 优秀 | 全书译笔统一、忠实且富于口头文学韵味，术语表执行到位（达科他语… |
 | 647 | `zofia-nalkowska_women_michael-henry-dziewicki` | ✅ 已入库 | [✅ **100%**](翻译项目/zofia-nalkowska_women_michael-henry-dziewicki/译文) (4篇) | [✅ 已审(C)](翻译项目/zofia-nalkowska_women_michael-henry-dziewicki/审核报告.md) | [📦 292KB](翻译项目/zofia-nalkowska_women_michael-henry-dziewicki/女人们.epub) | C 需关注 | 已译部分语言质量良好，但三篇均有成段漏译（全书约 3,700… |
-| | **合计 (647 本精选)** | **100% 下载** | **17095/18180 篇 (95.3%)** | **452 本完成** | **632 本完成** | 全流程四阶段闭环 |
+| | **合计 (647 本精选)** | **100% 下载** | **17103/18180 篇 (95.4%)** | **452 本完成** | **633 本完成** | 全流程四阶段闭环 |
 
 ---
 
@@ -1708,6 +1708,7 @@
 | 阴险的傅满洲博士 | Sax Rohmer | `sax-rohmer_the-insidious-dr-fu-manchu` | 423KB | - | [`阴险的傅满洲博士.epub`](翻译项目/sax-rohmer_the-insidious-dr-fu-manchu/阴险的傅满洲博士.epub) |
 | 一个猎狐人的回忆 | Siegfried Sassoon | `siegfried-sassoon_memoirs-of-a-foxhunting-man` | 498KB | - | [`一个猎狐人的回忆.epub`](翻译项目/siegfried-sassoon_memoirs-of-a-foxhunting-man/一个猎狐人的回忆.epub) |
 | Memoirs of an Infantry Officer | Siegfried Sassoon | `siegfried-sassoon_memoirs-of-an-infantry-officer` | 461KB | - | [`步兵军官回忆录.epub`](翻译项目/siegfried-sassoon_memoirs-of-an-infantry-officer/步兵军官回忆录.epub) |
+| 顺流而下 | Sigfrid Siwertz | `sigfrid-siwertz_downstream_e-classen` | 607KB | - | [`顺流而下.epub`](翻译项目/sigfrid-siwertz_downstream_e-classen/顺流而下.epub) |
 | 珍妮 | Sigrid Undset | `sigrid-undset_jenny_w-emme` | 468KB | - | [`珍妮.epub`](翻译项目/sigrid-undset_jenny_w-emme/珍妮.epub) |
 | sinclair-lewis_dodsworth | Sinclair Lewis | `sinclair-lewis_dodsworth` | 722KB | - | [`Dodsworth.epub`](翻译项目/sinclair-lewis_dodsworth/Dodsworth.epub) |
 | Short Fiction | Stanley G. Weinbaum | `stanley-g-weinbaum_short-fiction` | 244KB | - | [`火星奥德赛.epub`](翻译项目/stanley-g-weinbaum_short-fiction/火星奥德赛.epub) |
