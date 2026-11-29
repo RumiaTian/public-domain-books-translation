@@ -45,7 +45,7 @@ This was very far from being comfortable to her, but of course she said nothing 
 
 ===Chinese===
 
-报纸上登载此事时并没有列出勋爵的大名，可他父亲心里有数；儿子同一位蒂弗托少校（Major Tifto）合伙养马——这人在赛马行里颇有名头——这一点也绝不曾叫父亲添半分欢喜。
+报纸上登载此事时并没有列出勋爵的大名，可他父亲心里有数；儿子同一位蒂夫托少校（Major Tifto）合伙养马——这人在赛马行里颇有名头——这一点也绝不曾叫父亲添半分欢喜。
 “是怎么了，爸爸？”
 “他自然该进议会。”
 “我想他自己也愿意。”
