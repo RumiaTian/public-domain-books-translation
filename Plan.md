@@ -6,16 +6,16 @@
 
 ---
 
-## 📊 全局四阶段总览（快照：2026-11-28，PR合并自动同步）
+## 📊 全局四阶段总览（快照：2026-11-29，PR合并自动同步）
 
 | 流水线阶段 | 核心指标 / 覆盖书目 | 产物规模 / 推进比率 | 关键结果与存储位置 |
 |:---|:---:|:---:|:---|
 | **阶段一：下载与选品 (Download & Sourcing)** | 全量 **1499** 本已 100% 下载封存 | **647** 本精选入库 / **852** 本已过滤(已有中译本) | 原书底库：1499 本全量封存 |
-| **阶段二：翻译执行 (Translation)** | **633** 完 / **8** 译 / **6** 待（共 647 本） | **17136** / 18180 篇（**292279.3** / 305863.1 KB）· **95.6%** | 译文产物：`翻译项目/<项目>/译文/*.zh-CN.md` |
-| **阶段三：独立审校 (Review & Audit)** | **452** 本已审 / **181** 本待审 | 覆盖精读 **452** 本（**71.4%** 基于已译完） | 审核报告：`翻译项目/<项目>/审核报告.md` |
-| **阶段四：出版打包 (EPUB Packaging)** | **633** 本已打包 / **0** 本待打包 | 交付标准双语 EPUB **633** 本（**100.0%** 基于已译完） | 最终出版：`翻译项目/<项目>/<书名>.epub` |
+| **阶段二：翻译执行 (Translation)** | **636** 完 / **7** 译 / **4** 待（共 647 本） | **17232** / 18180 篇（**294766.1** / 305863.1 KB）· **96.4%** | 译文产物：`翻译项目/<项目>/译文/*.zh-CN.md` |
+| **阶段三：独立审校 (Review & Audit)** | **452** 本已审 / **184** 本待审 | 覆盖精读 **452** 本（**71.1%** 基于已译完） | 审核报告：`翻译项目/<项目>/审核报告.md` |
+| **阶段四：出版打包 (EPUB Packaging)** | **636** 本已打包 / **0** 本待打包 | 交付标准双语 EPUB **636** 本（**100.0%** 基于已译完） | 最终出版：`翻译项目/<项目>/<书名>.epub` |
 
-> 📈 **全流程里程碑**：全量 **1499** 本原书已全部入库；精选 **647** 本无译本书目中，已有 **633** 本译完，**452** 本完成独立审校，**633** 本完成双语 EPUB 出版打包。
+> 📈 **全流程里程碑**：全量 **1499** 本原书已全部入库；精选 **647** 本无译本书目中，已有 **636** 本译完，**452** 本完成独立审校，**636** 本完成双语 EPUB 出版打包。
 
 ---
 
@@ -72,7 +72,7 @@
 | 47 | `anthony-trollope_short-fiction` | ✅ 已入库 | [✅ **100%**](翻译项目/anthony-trollope_short-fiction/译文) (42篇) | ⏳ 待审 | [📦 2067KB](翻译项目/anthony-trollope_short-fiction/安东尼·特罗洛普短篇小说集.epub) | 已译完待审 |
 | 48 | `anthony-trollope_the-american-senator` | ✅ 已入库 | [✅ **100%**](翻译项目/anthony-trollope_the-american-senator/译文) (80篇) | ⏳ 待审 | [📦 884KB](翻译项目/anthony-trollope_the-american-senator/美国参议员.epub) | 已译完待审 |
 | 49 | `anthony-trollope_the-claverings` | ✅ 已入库 | [✅ **100%**](翻译项目/anthony-trollope_the-claverings/译文) (48篇) | ⏳ 待审 | [📦 855KB](翻译项目/anthony-trollope_the-claverings/The Claverings.epub) | 已译完待审 |
-| 50 | `anthony-trollope_the-dukes-children` | ✅ 已入库 | [🟡 22.1%](翻译项目/anthony-trollope_the-dukes-children/译文) (17/80) | — | — | 翻译中 (done 17/80) |
+| 50 | `anthony-trollope_the-dukes-children` | ✅ 已入库 | [🟡 22.1%](翻译项目/anthony-trollope_the-dukes-children/译文) (17/80) | — | — |  |
 | 51 | `anthony-trollope_the-eustace-diamonds` | ✅ 已入库 | [✅ **100%**](翻译项目/anthony-trollope_the-eustace-diamonds/译文) (80篇) | ⏳ 待审 | [📦 1174KB](翻译项目/anthony-trollope_the-eustace-diamonds/尤斯塔斯钻石.epub) | 已译完待审 |
 | 52 | `anthony-trollope_the-small-house-at-allington` | ✅ 已入库 | [✅ **100%**](翻译项目/anthony-trollope_the-small-house-at-allington/译文) (60篇) | ⏳ 待审 | [📦 1086KB](翻译项目/anthony-trollope_the-small-house-at-allington/奥灵顿的小宅.epub) | 已译完待审 |
 | 53 | `anthony-trollope_the-way-we-live-now` | ✅ 已入库 | [🟡 31.0%](翻译项目/anthony-trollope_the-way-we-live-now/译文) (31/100) | — | — |  |
@@ -186,7 +186,7 @@
 | 161 | `edgar-rice-burroughs_beyond-thirty` | ✅ 已入库 | [✅ **100%**](翻译项目/edgar-rice-burroughs_beyond-thirty/译文) (9篇) | [✅ 已审(B)](翻译项目/edgar-rice-burroughs_beyond-thirty/审核报告.md) | [📦 187KB](翻译项目/edgar-rice-burroughs_beyond-thirty/三十岁之后.epub) | B 良好 | 译文忠实流畅、文笔上佳，术语表执行度高、全书统一，无 A 级问… |
 | 162 | `edgar-rice-burroughs_pirates-of-venus` | ✅ 已入库 | [✅ **100%**](翻译项目/edgar-rice-burroughs_pirates-of-venus/译文) (14篇) | [✅ 已审(B)](翻译项目/edgar-rice-burroughs_pirates-of-venus/审核报告.md) | [📦 281KB](翻译项目/edgar-rice-burroughs_pirates-of-venus/金星海盗.epub) | B 良好 | 译笔流畅、画面感强，前半 7 章无错配/漏译/截断等 A 级问… |
 | 163 | `edgar-rice-burroughs_the-moon-maid` | ✅ 已入库 | [✅ **100%**](翻译项目/edgar-rice-burroughs_the-moon-maid/译文) (40篇) | ⏳ 待审 | [📦 543KB](翻译项目/edgar-rice-burroughs_the-moon-maid/月球女仆.epub) | 已译完待审 |
-| 164 | `edgar-rice-burroughs_the-mucker` | ✅ 已入库 | ⚪ 待译 (35篇) | — | — |  |
+| 164 | `edgar-rice-burroughs_the-mucker` | ✅ 已入库 | [✅ **100%**](翻译项目/edgar-rice-burroughs_the-mucker/译文) (35篇) | ⏳ 待审 | [📦 580KB](翻译项目/edgar-rice-burroughs_the-mucker/人猿泰山.epub) | 已译完待审 |
 | 165 | `edgar-rice-burroughs_the-outlaw-of-torn` | ✅ 已入库 | [✅ **100%**](翻译项目/edgar-rice-burroughs_the-outlaw-of-torn/译文) (19篇) | [✅ 已审(B)](翻译项目/edgar-rice-burroughs_the-outlaw-of-torn/审核报告.md) | [📦 322KB](翻译项目/edgar-rice-burroughs_the-outlaw-of-torn/托恩的亡命之徒.epub) | B 良好 | 全书 19 章 348 块逐块中英对照通读完毕，段落覆盖经机器… |
 | 166 | `edgar-rice-burroughs_thuvia-maid-of-mars` | ✅ 已入库 | [✅ **100%**](翻译项目/edgar-rice-burroughs_thuvia-maid-of-mars/译文) (15篇) | [✅ 已审](翻译项目/edgar-rice-burroughs_thuvia-maid-of-mars/审核报告.md) | [📦 228KB](翻译项目/edgar-rice-burroughs_thuvia-maid-of-mars/火星少女图维亚.epub) | A 级（优秀 / Excellent） | > 本译作忠实严谨、气魄恢弘，以… |
 | 167 | `edgar-saltus_mr-incouls-misadventure` | ✅ 已入库 | [✅ **100%**](翻译项目/edgar-saltus_mr-incouls-misadventure/译文) (20篇) | [✅ 已审](翻译项目/edgar-saltus_mr-incouls-misadventure/审核报告.md) | [📦 215KB](翻译项目/edgar-saltus_mr-incouls-misadventure/因库尔先生的不幸遭遇.epub) | A（优秀） | 全书译文文笔典雅深沉、冷峻洗练，极其精准地传达了埃德加·索尔… |
@@ -432,7 +432,7 @@
 | 407 | `joseph-conrad_the-mirror-of-the-sea` | ✅ 已入库 | [✅ **100%**](翻译项目/joseph-conrad_the-mirror-of-the-sea/译文) (68篇) | [✅ 已审(B)](翻译项目/joseph-conrad_the-mirror-of-the-sea/审核报告.md) | [📦 319KB](翻译项目/joseph-conrad_the-mirror-of-the-sea/海之镜.epub) | B 良好 | 全书 438 对双语块无一处整段漏译、块级错配或章末截断，康拉… |
 | 408 | `joseph-conrad_the-rescue` | ✅ 已入库 | [✅ **100%**](翻译项目/joseph-conrad_the-rescue/译文) (43篇) | ⏳ 待审 | [📦 642KB](翻译项目/joseph-conrad_the-rescue/营救.epub) | 已译完待审 |
 | 409 | `joseph-conrad_the-rover` | ✅ 已入库 | [✅ **100%**](翻译项目/joseph-conrad_the-rover/译文) (16篇) | [✅ 已审(B)](翻译项目/joseph-conrad_the-rover/审核报告.md) | [📦 444KB](翻译项目/joseph-conrad_the-rover/漫游者.epub) | B 良好（接近 A，因个别术语/单位一致性瑕疵未达优秀） | 译笔整体出色—… |
-| 410 | `joseph-furphy_such-is-life` | ✅ 已入库 | ⚪ 待译 (9篇) | — | — |  |
+| 410 | `joseph-furphy_such-is-life` | ✅ 已入库 | [✅ **100%**](翻译项目/joseph-furphy_such-is-life/译文) (9篇) | ⏳ 待审 | [📦 841KB](翻译项目/joseph-furphy_such-is-life/生活就是这样.epub) | 已译完待审 |
 | 411 | `josiah-henson_father-hensons-story-of-his-own-life` | ✅ 已入库 | [✅ **100%**](翻译项目/josiah-henson_father-hensons-story-of-his-own-life/译文) (26篇) | [✅ 已审(B)](翻译项目/josiah-henson_father-hensons-story-of-his-own-life/审核报告.md) | [📦 182KB](翻译项目/josiah-henson_father-hensons-story-of-his-own-life/亨森神父的自述.epub) | B 良好 | 整书译文文笔沉稳质朴、典雅厚重，圣经引喻与 19 世纪黑奴逃亡… |
 | 412 | `julia-peterkin_scarlet-sister-mary` | ✅ 已入库 | [✅ **100%**](翻译项目/julia-peterkin_scarlet-sister-mary/译文) (33篇) | [✅ 已审(A)](翻译项目/julia-peterkin_scarlet-sister-mary/审核报告.md) | [📦 350KB](翻译项目/julia-peterkin_scarlet-sister-mary/Scarlet Sister Mary.epub) | A 优秀（出版预备级） | 全书 1 篇献词与 32 个章节译文 100% … |
 | 413 | `karel-capek_the-absolute-at-large_sarka-b-hrbkova` | ✅ 已入库 | [✅ **100%**](翻译项目/karel-capek_the-absolute-at-large_sarka-b-hrbkova/译文) (31篇) | [✅ 已审](翻译项目/karel-capek_the-absolute-at-large_sarka-b-hrbkova/审核报告.md) | [📦 264KB](翻译项目/karel-capek_the-absolute-at-large_sarka-b-hrbkova/绝对无处不在.epub) | A（优秀·精品出版级 / 统稿微调即可） | > 全书 31 篇全部 222… |
@@ -555,7 +555,7 @@
 | 530 | `r-austin-freeman_the-darblay-mystery` | ✅ 已入库 | [✅ **100%**](翻译项目/r-austin-freeman_the-darblay-mystery/译文) (19篇) | [✅ 已审(B)](翻译项目/r-austin-freeman_the-darblay-mystery/审核报告.md) | [📦 403KB](翻译项目/r-austin-freeman_the-darblay-mystery/达布雷之谜.epub) | B 良好（合格可出版，需针对发现的缺陷执行定向修复） | 全书各章节经分卷 … |
 | 531 | `r-austin-freeman_the-eye-of-osiris` | ✅ 已入库 | [✅ **100%**](翻译项目/r-austin-freeman_the-eye-of-osiris/译文) (20篇) | [✅ 已审(B)](翻译项目/r-austin-freeman_the-eye-of-osiris/审核报告.md) | [📦 480KB](翻译项目/r-austin-freeman_the-eye-of-osiris/俄塞里斯之眼.epub) | B 良好（合格可出版，需针对发现的缺陷执行定向修复） | 全书各章节经分卷 … |
 | 532 | `r-austin-freeman_the-mystery-of-31-new-inn` | ✅ 已入库 | [✅ **100%**](翻译项目/r-austin-freeman_the-mystery-of-31-new-inn/译文) (19篇) | [✅ 已审(A)](翻译项目/r-austin-freeman_the-mystery-of-31-new-inn/审核报告.md) | [📦 385KB](翻译项目/r-austin-freeman_the-mystery-of-31-new-inn/新客栈 31 号之谜.epub) | A 优秀（出版预备级） | 全书各章节经分卷 100% 逐段逐句对照全景精读… |
-| 533 | `r-d-blackmore_the-maid-of-sker` | ✅ 已入库 | [🟡 20.3%](翻译项目/r-d-blackmore_the-maid-of-sker/译文) (18/70) | — | — | 翻译中 (done 18/70) |
+| 533 | `r-d-blackmore_the-maid-of-sker` | ✅ 已入库 | [✅ **100%**](翻译项目/r-d-blackmore_the-maid-of-sker/译文) (70篇) | ⏳ 待审 | [📦 1006KB](翻译项目/r-d-blackmore_the-maid-of-sker/斯克尔的少女.epub) | 已译完待审 |
 | 534 | `r-h-tawney_the-acquisitive-society` | ✅ 已入库 | [✅ **100%**](翻译项目/r-h-tawney_the-acquisitive-society/译文) (12篇) | [✅ 已审(B)](翻译项目/r-h-tawney_the-acquisitive-society/审核报告.md) | [📦 238KB](翻译项目/r-h-tawney_the-acquisitive-society/占有性社会.epub) | B 良好（合格可出版，需针对发现的缺陷执行定向修复） | 全书各章节经分卷 … |
 | 535 | `radclyffe-hall_adams-breed` | ✅ 已入库 | [✅ **100%**](翻译项目/radclyffe-hall_adams-breed/译文) (37篇) | ⏳ 待审 | [📦 619KB](翻译项目/radclyffe-hall_adams-breed/Adam’s Breed.epub) | 已译完待审 |
 | 536 | `rafael-sabatini_bellarion-the-fortunate` | ✅ 已入库 | [✅ **100%**](翻译项目/rafael-sabatini_bellarion-the-fortunate/译文) (50篇) | ⏳ 待审 | [📦 778KB](翻译项目/rafael-sabatini_bellarion-the-fortunate/幸运的贝拉里翁.epub) | 已译完待审 |
@@ -670,7 +670,7 @@
 | 645 | `zitkala-sa_american-indian-stories` | ✅ 已入库 | [✅ **100%**](翻译项目/zitkala-sa_american-indian-stories/译文) (13篇) | [✅ 已审(A)](翻译项目/zitkala-sa_american-indian-stories/审核报告.md) | [📦 161KB](翻译项目/zitkala-sa_american-indian-stories/美国印第安故事.epub) | A 优秀 | 全书译文文笔极其优美流畅、文学性与情感充沛，达科他神话色彩与反… |
 | 646 | `zitkala-sa_old-indian-legends` | ✅ 已入库 | [✅ **100%**](翻译项目/zitkala-sa_old-indian-legends/译文) (15篇) | [✅ 已审(A)](翻译项目/zitkala-sa_old-indian-legends/审核报告.md) | [📦 93KB](翻译项目/zitkala-sa_old-indian-legends/古老印第安传说.epub) | A 优秀 | 全书译笔统一、忠实且富于口头文学韵味，术语表执行到位（达科他语… |
 | 647 | `zofia-nalkowska_women_michael-henry-dziewicki` | ✅ 已入库 | [✅ **100%**](翻译项目/zofia-nalkowska_women_michael-henry-dziewicki/译文) (4篇) | [✅ 已审(C)](翻译项目/zofia-nalkowska_women_michael-henry-dziewicki/审核报告.md) | [📦 292KB](翻译项目/zofia-nalkowska_women_michael-henry-dziewicki/女人们.epub) | C 需关注 | 已译部分语言质量良好，但三篇均有成段漏译（全书约 3,700… |
-| | **合计 (647 本精选)** | **100% 下载** | **17136/18180 篇 (95.6%)** | **452 本完成** | **633 本完成** | 全流程四阶段闭环 |
+| | **合计 (647 本精选)** | **100% 下载** | **17232/18180 篇 (96.4%)** | **452 本完成** | **636 本完成** | 全流程四阶段闭环 |
 
 ---
 
@@ -1299,6 +1299,7 @@
 | Beyond Thirty | Edgar Rice Burroughs | `edgar-rice-burroughs_beyond-thirty` | 187KB | - | [`三十岁之后.epub`](翻译项目/edgar-rice-burroughs_beyond-thirty/三十岁之后.epub) |
 | Pirates of Venus | Edgar Rice Burroughs | `edgar-rice-burroughs_pirates-of-venus` | 281KB | - | [`金星海盗.epub`](翻译项目/edgar-rice-burroughs_pirates-of-venus/金星海盗.epub) |
 | 月球女仆 | Edgar Rice Burroughs | `edgar-rice-burroughs_the-moon-maid` | 543KB | - | [`月球女仆.epub`](翻译项目/edgar-rice-burroughs_the-moon-maid/月球女仆.epub) |
+| 人猿泰山 | Edgar Rice Burroughs | `edgar-rice-burroughs_the-mucker` | 580KB | - | [`人猿泰山.epub`](翻译项目/edgar-rice-burroughs_the-mucker/人猿泰山.epub) |
 | The Outlaw of Torn | Edgar Rice Burroughs | `edgar-rice-burroughs_the-outlaw-of-torn` | 322KB | - | [`托恩的亡命之徒.epub`](翻译项目/edgar-rice-burroughs_the-outlaw-of-torn/托恩的亡命之徒.epub) |
 | Thuvia, Maid of Mars | Edgar Rice Burroughs | `edgar-rice-burroughs_thuvia-maid-of-mars` | 228KB | - | [`火星少女图维亚.epub`](翻译项目/edgar-rice-burroughs_thuvia-maid-of-mars/火星少女图维亚.epub) |
 | Mr. Incoul’s Misadventure | Edgar Saltus | `edgar-saltus_mr-incouls-misadventure` | 215KB | - | [`因库尔先生的不幸遭遇.epub`](翻译项目/edgar-saltus_mr-incouls-misadventure/因库尔先生的不幸遭遇.epub) |
@@ -1542,6 +1543,7 @@
 | The Mirror of the Sea | Joseph Conrad | `joseph-conrad_the-mirror-of-the-sea` | 319KB | - | [`海之镜.epub`](翻译项目/joseph-conrad_the-mirror-of-the-sea/海之镜.epub) |
 | 营救 | Joseph Conrad | `joseph-conrad_the-rescue` | 642KB | - | [`营救.epub`](翻译项目/joseph-conrad_the-rescue/营救.epub) |
 | The Rover | Joseph Conrad | `joseph-conrad_the-rover` | 444KB | - | [`漫游者.epub`](翻译项目/joseph-conrad_the-rover/漫游者.epub) |
+| 生活就是这样 | Joseph Furphy | `joseph-furphy_such-is-life` | 841KB | - | [`生活就是这样.epub`](翻译项目/joseph-furphy_such-is-life/生活就是这样.epub) |
 | Father Henson’s Story of His Own Life | Josiah Henson | `josiah-henson_father-hensons-story-of-his-own-life` | 182KB | - | [`亨森神父的自述.epub`](翻译项目/josiah-henson_father-hensons-story-of-his-own-life/亨森神父的自述.epub) |
 | julia-peterkin_scarlet-sister-mary | Julia Peterkin | `julia-peterkin_scarlet-sister-mary` | 350KB | - | [`Scarlet Sister Mary.epub`](翻译项目/julia-peterkin_scarlet-sister-mary/Scarlet Sister Mary.epub) |
 | The Absolute at Large | Karel Čapek | `karel-capek_the-absolute-at-large_sarka-b-hrbkova` | 264KB | - | [`绝对无处不在.epub`](翻译项目/karel-capek_the-absolute-at-large_sarka-b-hrbkova/绝对无处不在.epub) |
@@ -1662,6 +1664,7 @@
 | 达布雷之谜 | R Austin Freeman | `r-austin-freeman_the-darblay-mystery` | 403KB | - | [`达布雷之谜.epub`](翻译项目/r-austin-freeman_the-darblay-mystery/达布雷之谜.epub) |
 | 俄塞里斯之眼 | R Austin Freeman | `r-austin-freeman_the-eye-of-osiris` | 480KB | - | [`俄塞里斯之眼.epub`](翻译项目/r-austin-freeman_the-eye-of-osiris/俄塞里斯之眼.epub) |
 | 新客栈 31 号之谜 | R Austin Freeman | `r-austin-freeman_the-mystery-of-31-new-inn` | 385KB | - | [`新客栈 31 号之谜.epub`](翻译项目/r-austin-freeman_the-mystery-of-31-new-inn/新客栈 31 号之谜.epub) |
+| 斯克尔的少女 | R D Blackmore | `r-d-blackmore_the-maid-of-sker` | 1006KB | - | [`斯克尔的少女.epub`](翻译项目/r-d-blackmore_the-maid-of-sker/斯克尔的少女.epub) |
 | 占有性社会 | R H Tawney | `r-h-tawney_the-acquisitive-society` | 238KB | - | [`占有性社会.epub`](翻译项目/r-h-tawney_the-acquisitive-society/占有性社会.epub) |
 | radclyffe-hall_adams-breed | Radclyffe Hall | `radclyffe-hall_adams-breed` | 619KB | - | [`Adam’s Breed.epub`](翻译项目/radclyffe-hall_adams-breed/Adam’s Breed.epub) |
 | 幸运的贝拉里翁 | Rafael Sabatini | `rafael-sabatini_bellarion-the-fortunate` | 778KB | - | [`幸运的贝拉里翁.epub`](翻译项目/rafael-sabatini_bellarion-the-fortunate/幸运的贝拉里翁.epub) |
