@@ -3,9 +3,6 @@
 # batch_begin 会自动把这些书从候选池排除，直到人工核查后删除条目恢复。
 # 示例：
 # errico-malatesta_essays_various-translators
+# 2026-11-30 02:43 以上6本经用户确认解冻（书池告罄后维持3并发）；若1301再触发，调度会话重新追加
 j-j-connington_nordenholts-million
-william-morris_the-water-of-the-wondrous-isles
-m-e-braddon_the-venetians
-charles-robert-maturin_melmoth-the-wanderer
-ambrose-bierce_poetry
-anthony-trollope_the-way-we-live-now
+# ↑ 2026-11-30 02:44 解冻后试派即再触发1301（chapter-14），回拉黑；本槽累计拉黑1次
