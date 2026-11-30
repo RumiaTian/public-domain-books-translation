@@ -11,11 +11,11 @@
 | 流水线阶段 | 核心指标 / 覆盖书目 | 产物规模 / 推进比率 | 关键结果与存储位置 |
 |:---|:---:|:---:|:---|
 | **阶段一：下载与选品 (Download & Sourcing)** | 全量 **1499** 本已 100% 下载封存 | **647** 本精选入库 / **852** 本已过滤(已有中译本) | 原书底库：1499 本全量封存 |
-| **阶段二：翻译执行 (Translation)** | **637** 完 / **8** 译 / **2** 待（共 647 本） | **17430** / 18179 篇（**298324.4** / 305862.2 KB）· **97.5%** | 译文产物：`翻译项目/<项目>/译文/*.zh-CN.md` |
-| **阶段三：独立审校 (Review & Audit)** | **452** 本已审 / **185** 本待审 | 覆盖精读 **452** 本（**71.0%** 基于已译完） | 审核报告：`翻译项目/<项目>/审核报告.md` |
-| **阶段四：出版打包 (EPUB Packaging)** | **637** 本已打包 / **0** 本待打包 | 交付标准双语 EPUB **637** 本（**100.0%** 基于已译完） | 最终出版：`翻译项目/<项目>/<书名>.epub` |
+| **阶段二：翻译执行 (Translation)** | **639** 完 / **8** 译 / **0** 待（共 647 本） | **17503** / 18179 篇（**301815.4** / 305862.2 KB）· **98.7%** | 译文产物：`翻译项目/<项目>/译文/*.zh-CN.md` |
+| **阶段三：独立审校 (Review & Audit)** | **452** 本已审 / **187** 本待审 | 覆盖精读 **452** 本（**70.7%** 基于已译完） | 审核报告：`翻译项目/<项目>/审核报告.md` |
+| **阶段四：出版打包 (EPUB Packaging)** | **639** 本已打包 / **0** 本待打包 | 交付标准双语 EPUB **639** 本（**100.0%** 基于已译完） | 最终出版：`翻译项目/<项目>/<书名>.epub` |
 
-> 📈 **全流程里程碑**：全量 **1499** 本原书已全部入库；精选 **647** 本无译本书目中，已有 **637** 本译完，**452** 本完成独立审校，**637** 本完成双语 EPUB 出版打包。
+> 📈 **全流程里程碑**：全量 **1499** 本原书已全部入库；精选 **647** 本无译本书目中，已有 **639** 本译完，**452** 本完成独立审校，**639** 本完成双语 EPUB 出版打包。
 
 ---
 
@@ -72,7 +72,7 @@
 | 47 | `anthony-trollope_short-fiction` | ✅ 已入库 | [✅ **100%**](翻译项目/anthony-trollope_short-fiction/译文) (42篇) | ⏳ 待审 | [📦 2067KB](翻译项目/anthony-trollope_short-fiction/安东尼·特罗洛普短篇小说集.epub) | 已译完待审 |
 | 48 | `anthony-trollope_the-american-senator` | ✅ 已入库 | [✅ **100%**](翻译项目/anthony-trollope_the-american-senator/译文) (80篇) | ⏳ 待审 | [📦 884KB](翻译项目/anthony-trollope_the-american-senator/美国参议员.epub) | 已译完待审 |
 | 49 | `anthony-trollope_the-claverings` | ✅ 已入库 | [✅ **100%**](翻译项目/anthony-trollope_the-claverings/译文) (48篇) | ⏳ 待审 | [📦 855KB](翻译项目/anthony-trollope_the-claverings/The Claverings.epub) | 已译完待审 |
-| 50 | `anthony-trollope_the-dukes-children` | ✅ 已入库 | [🟡 95.3%](翻译项目/anthony-trollope_the-dukes-children/译文) (76/80) | — | — | 翻译中 (done 76/80) |
+| 50 | `anthony-trollope_the-dukes-children` | ✅ 已入库 | [✅ **100%**](翻译项目/anthony-trollope_the-dukes-children/译文) (80篇) | ⏳ 待审 | [📦 972KB](翻译项目/anthony-trollope_the-dukes-children/公爵的儿女.epub) | 已译完待审 |
 | 51 | `anthony-trollope_the-eustace-diamonds` | ✅ 已入库 | [✅ **100%**](翻译项目/anthony-trollope_the-eustace-diamonds/译文) (80篇) | ⏳ 待审 | [📦 1170KB](翻译项目/anthony-trollope_the-eustace-diamonds/尤斯塔斯钻石.epub) | 已译完待审 |
 | 52 | `anthony-trollope_the-small-house-at-allington` | ✅ 已入库 | [✅ **100%**](翻译项目/anthony-trollope_the-small-house-at-allington/译文) (60篇) | ⏳ 待审 | [📦 1086KB](翻译项目/anthony-trollope_the-small-house-at-allington/奥灵顿的小宅.epub) | 已译完待审 |
 | 53 | `anthony-trollope_the-way-we-live-now` | ✅ 已入库 | [🟡 57.0%](翻译项目/anthony-trollope_the-way-we-live-now/译文) (57/100) | — | — | 翻译中 (done 57/100) |
@@ -310,7 +310,7 @@
 | 285 | `h-beam-piper_four-day-planet` | ✅ 已入库 | [✅ **100%**](翻译项目/h-beam-piper_four-day-planet/译文) (22篇) | [✅ 已审](翻译项目/h-beam-piper_four-day-planet/审核报告.md) | [📦 293KB](翻译项目/h-beam-piper_four-day-planet/四日行星.epub) | 良好（准优秀 / A- 级，出版基准良好） | 全书 22 篇译稿气韵饱满硬… |
 | 286 | `h-beam-piper_little-fuzzy` | ✅ 已入库 | [✅ **100%**](翻译项目/h-beam-piper_little-fuzzy/译文) (17篇) | [✅ 已审(B)](翻译项目/h-beam-piper_little-fuzzy/审核报告.md) | [📦 296KB](翻译项目/h-beam-piper_little-fuzzy/小毛绒.epub) | B 良好 | 全书 332 个双语块语义完整对应、无漏译错配无截断，术语表执… |
 | 287 | `h-beam-piper_murder-in-the-gunroom` | ✅ 已入库 | [✅ **100%**](翻译项目/h-beam-piper_murder-in-the-gunroom/译文) (22篇) | [✅ 已审(B)](翻译项目/h-beam-piper_murder-in-the-gunroom/审核报告.md) | [📦 357KB](翻译项目/h-beam-piper_murder-in-the-gunroom/Murder in the Gunroom.epub) | B 良好（合格可出版，需针对关键破案时间线定向整改） | 全书 21 章及题… |
-| 288 | `h-beam-piper_short-fiction` | ✅ 已入库 | ⚪ 待译 (28篇) | — | — |  |
+| 288 | `h-beam-piper_short-fiction` | ✅ 已入库 | [🟡 84.1%](翻译项目/h-beam-piper_short-fiction/译文) (23/28) | — | — |  |
 | 289 | `h-beam-piper_space-viking` | ✅ 已入库 | [✅ **100%**](翻译项目/h-beam-piper_space-viking/译文) (27篇) | [✅ 已审(B)](翻译项目/h-beam-piper_space-viking/审核报告.md) | [📦 355KB](翻译项目/h-beam-piper_space-viking/太空维京.epub) | B 良好 | 全篇忠实完整、数据层近乎零瑕，仅若干专名跨章异译与术语定名微漂… |
 | 290 | `h-beam-piper_the-cosmic-computer` | ✅ 已入库 | [✅ **100%**](翻译项目/h-beam-piper_the-cosmic-computer/译文) (22篇) | [✅ 已审(B)](翻译项目/h-beam-piper_the-cosmic-computer/审核报告.md) | [📦 338KB](翻译项目/h-beam-piper_the-cosmic-computer/The Cosmic Computer.epub) | B 良好 | 全书 22 章 378 块逐块精读，中英段落三方对齐零缺失、数… |
 | 291 | `h-beam-piper_uller-uprising` | ✅ 已入库 | [✅ **100%**](翻译项目/h-beam-piper_uller-uprising/译文) (17篇) | [✅ 已审(A)](翻译项目/h-beam-piper_uller-uprising/审核报告.md) | [📦 289KB](翻译项目/h-beam-piper_uller-uprising/乌勒尔起义.epub) | A 优秀 | 全书 17 篇译文达到极高水准的出版级品质，精准再现了 H·比… |
@@ -462,7 +462,7 @@
 | 437 | `m-e-braddon_the-trail-of-the-serpent` | ✅ 已入库 | [✅ **100%**](翻译项目/m-e-braddon_the-trail-of-the-serpent/译文) (54篇) | ⏳ 待审 | [📦 701KB](翻译项目/m-e-braddon_the-trail-of-the-serpent/毒蛇的踪迹.epub) | 已译完待审 |
 | 438 | `m-e-braddon_the-venetians` | ✅ 已入库 | [🟡 45.4%](翻译项目/m-e-braddon_the-venetians/译文) (15/33) | — | — | 翻译中 (done 15/33) |
 | 439 | `m-p-shiel_the-purple-cloud` | ✅ 已入库 | [✅ **100%**](翻译项目/m-p-shiel_the-purple-cloud/译文) (189篇) | ⏳ 待审 | [📦 514KB](翻译项目/m-p-shiel_the-purple-cloud/The Purple Cloud.epub) | 已译完待审 |
-| 440 | `mack-reynolds_short-fiction` | ✅ 已入库 | ⚪ 待译 (30篇) | — | — |  |
+| 440 | `mack-reynolds_short-fiction` | ✅ 已入库 | [🟡 69.4%](翻译项目/mack-reynolds_short-fiction/译文) (25/30) | — | — | 翻译中 (done 25/30) |
 | 441 | `manly-wade-wellman_short-fiction` | ✅ 已入库 | [✅ **100%**](翻译项目/manly-wade-wellman_short-fiction/译文) (20篇) | [✅ 已审(B)](翻译项目/manly-wade-wellman_short-fiction/审核报告.md) | [📦 497KB](翻译项目/manly-wade-wellman_short-fiction/曼利·韦德·威尔曼短篇小说集.epub) | B 良好（合格可出版，需针对发现的缺陷执行定向修复） | 全书各章节经分卷 … |
 | 442 | `margaret-ayer-barnes_years-of-grace` | ✅ 已入库 | [✅ **100%**](翻译项目/margaret-ayer-barnes_years-of-grace/译文) (24篇) | ⏳ 待审 | [📦 800KB](翻译项目/margaret-ayer-barnes_years-of-grace/Years of Grace.epub) | 已译完待审 |
 | 443 | `margaret-cavendish_the-blazing-world` | ✅ 已入库 | [✅ **100%**](翻译项目/margaret-cavendish_the-blazing-world/译文) (5篇) | [✅ 已审(A)](翻译项目/margaret-cavendish_the-blazing-world/审核报告.md) | [📦 170KB](翻译项目/margaret-cavendish_the-blazing-world/燃烧世界.epub) | A 优秀 | 译文忠实度高、造语与术语前后高度一致、古雅庄重语感把握到位，仅… |
@@ -585,7 +585,7 @@
 | 560 | `robert-louis-stevenson_poetry` | ✅ 已入库 | [✅ **100%**](翻译项目/robert-louis-stevenson_poetry/译文) (14篇) | [✅ 已审(B)](翻译项目/robert-louis-stevenson_poetry/审核报告.md) | [📦 377KB](翻译项目/robert-louis-stevenson_poetry/斯蒂文森诗集.epub) | B 良好 | 前半 7 分片逐行完整、块对对应严密，儿童诗韵式（AABB/A… |
 | 561 | `robert-w-service_songs-of-a-sourdough` | ✅ 已入库 | [✅ **100%**](翻译项目/robert-w-service_songs-of-a-sourdough/译文) (35篇) | [✅ 已审(A)](翻译项目/robert-w-service_songs-of-a-sourdough/审核报告.md) | [📦 74KB](翻译项目/robert-w-service_songs-of-a-sourdough/酸面团之歌.epub) | A 优秀 | 全书 35 篇诗作全部实现 1:1 双语块与逐行同位对应，英美… |
 | 562 | `robert-williams-wood_how-to-tell-the-birds-from-the-flowers-and-other-woodcuts` | ✅ 已入库 | [✅ **100%**](翻译项目/robert-williams-wood_how-to-tell-the-birds-from-the-flowers-and-other-woodcuts/译文) (3篇) | [✅ 已审(A)](翻译项目/robert-williams-wood_how-to-tell-the-birds-from-the-flowers-and-other-woodcuts/审核报告.md) | [📦 34KB](翻译项目/robert-williams-wood_how-to-tell-the-birds-from-the-flowers-and-other-woodcuts/如何区分鸟与花.epub) | A 优秀 |
-| 563 | `rolf-boldrewood_robbery-under-arms` | ✅ 已入库 | [🟡 64.7%](翻译项目/rolf-boldrewood_robbery-under-arms/译文) (38/59) | — | — | 翻译中 (done 38/59) |
+| 563 | `rolf-boldrewood_robbery-under-arms` | ✅ 已入库 | [✅ **100%**](翻译项目/rolf-boldrewood_robbery-under-arms/译文) (59篇) | ⏳ 待审 | [📦 1070KB](翻译项目/rolf-boldrewood_robbery-under-arms/武装劫案.epub) | 已译完待审 |
 | 564 | `romain-rolland_clerambault_katherine-miller` | ✅ 已入库 | [✅ **100%**](翻译项目/romain-rolland_clerambault_katherine-miller/译文) (8篇) | [✅ 已审(B)](翻译项目/romain-rolland_clerambault_katherine-miller/审核报告.md) | [📦 397KB](翻译项目/romain-rolland_clerambault_katherine-miller/克莱朗博.epub) | B 良好（合格可出版，需微调跨块滑动错位） | 全书 8 篇大部头共 281… |
 | 565 | `rose-macaulay_dangerous-ages` | ✅ 已入库 | [✅ **100%**](翻译项目/rose-macaulay_dangerous-ages/译文) (19篇) | [✅ 已审(B)](翻译项目/rose-macaulay_dangerous-ages/审核报告.md) | [📦 329KB](翻译项目/rose-macaulay_dangerous-ages/Dangerous Ages.epub) | B 良好 | 全本无整段漏译、无章末截断、术语表 39 行硬约束总体遵守良好… |
 | 566 | `rose-wilder-lane_diverging-roads` | ✅ 已入库 | [✅ **100%**](翻译项目/rose-wilder-lane_diverging-roads/译文) (25篇) | [✅ 已审(B)](翻译项目/rose-wilder-lane_diverging-roads/审核报告.md) | [📦 418KB](翻译项目/rose-wilder-lane_diverging-roads/分岔路.epub) | B 良好（合格可出版，需针对发现的缺陷执行定向修复） | 全书各章节经分卷 … |
@@ -670,7 +670,7 @@
 | 645 | `zitkala-sa_american-indian-stories` | ✅ 已入库 | [✅ **100%**](翻译项目/zitkala-sa_american-indian-stories/译文) (13篇) | [✅ 已审(A)](翻译项目/zitkala-sa_american-indian-stories/审核报告.md) | [📦 160KB](翻译项目/zitkala-sa_american-indian-stories/美国印第安故事.epub) | A 优秀 | 全书译文文笔极其优美流畅、文学性与情感充沛，达科他神话色彩与反… |
 | 646 | `zitkala-sa_old-indian-legends` | ✅ 已入库 | [✅ **100%**](翻译项目/zitkala-sa_old-indian-legends/译文) (15篇) | [✅ 已审(A)](翻译项目/zitkala-sa_old-indian-legends/审核报告.md) | [📦 93KB](翻译项目/zitkala-sa_old-indian-legends/古老印第安传说.epub) | A 优秀 | 全书译笔统一、忠实且富于口头文学韵味，术语表执行到位（达科他语… |
 | 647 | `zofia-nalkowska_women_michael-henry-dziewicki` | ✅ 已入库 | [✅ **100%**](翻译项目/zofia-nalkowska_women_michael-henry-dziewicki/译文) (4篇) | [✅ 已审(C)](翻译项目/zofia-nalkowska_women_michael-henry-dziewicki/审核报告.md) | [📦 292KB](翻译项目/zofia-nalkowska_women_michael-henry-dziewicki/女人们.epub) | C 需关注 | 已译部分语言质量良好，但三篇均有成段漏译（全书约 3,700… |
-| | **合计 (647 本精选)** | **100% 下载** | **17430/18179 篇 (97.5%)** | **452 本完成** | **637 本完成** | 全流程四阶段闭环 |
+| | **合计 (647 本精选)** | **100% 下载** | **17503/18179 篇 (98.7%)** | **452 本完成** | **639 本完成** | 全流程四阶段闭环 |
 
 ---
 
@@ -1189,6 +1189,7 @@
 | anthony-trollope_short-fiction | Anthony Trollope | `anthony-trollope_short-fiction` | 2067KB | - | [`安东尼·特罗洛普短篇小说集.epub`](翻译项目/anthony-trollope_short-fiction/安东尼·特罗洛普短篇小说集.epub) |
 | 美国参议员 | Anthony Trollope | `anthony-trollope_the-american-senator` | 884KB | - | [`美国参议员.epub`](翻译项目/anthony-trollope_the-american-senator/美国参议员.epub) |
 | anthony-trollope_the-claverings | Anthony Trollope | `anthony-trollope_the-claverings` | 855KB | - | [`The Claverings.epub`](翻译项目/anthony-trollope_the-claverings/The Claverings.epub) |
+| 公爵的儿女 | Anthony Trollope | `anthony-trollope_the-dukes-children` | 972KB | - | [`公爵的儿女.epub`](翻译项目/anthony-trollope_the-dukes-children/公爵的儿女.epub) |
 | 尤斯塔斯钻石 | Anthony Trollope | `anthony-trollope_the-eustace-diamonds` | 1174KB | - | [`尤斯塔斯钻石.epub`](翻译项目/anthony-trollope_the-eustace-diamonds/尤斯塔斯钻石.epub) |
 | 奥灵顿的小宅 | Anthony Trollope | `anthony-trollope_the-small-house-at-allington` | 1086KB | - | [`奥灵顿的小宅.epub`](翻译项目/anthony-trollope_the-small-house-at-allington/奥灵顿的小宅.epub) |
 | A Day at a Time | Archibald Alexander | `archibald-alexander_a-day-at-a-time` | 197KB | - | [`一天一天地过.epub`](翻译项目/archibald-alexander_a-day-at-a-time/一天一天地过.epub) |
@@ -1695,6 +1696,7 @@
 | Poetry | Robert Louis Stevenson | `robert-louis-stevenson_poetry` | 377KB | - | [`斯蒂文森诗集.epub`](翻译项目/robert-louis-stevenson_poetry/斯蒂文森诗集.epub) |
 | Songs of a Sourdough | Robert W. Service | `robert-w-service_songs-of-a-sourdough` | 75KB | - | [`酸面团之歌.epub`](翻译项目/robert-w-service_songs-of-a-sourdough/酸面团之歌.epub) |
 | How to Tell the Birds from the Flowers and Other Woodcuts | Robert Williams Wood | `robert-williams-wood_how-to-tell-the-birds-from-the-flowers-and-other-woodcuts` | 35KB | - | [`如何区分鸟与花.epub`](翻译项目/robert-williams-wood_how-to-tell-the-birds-from-the-flowers-and-other-woodcuts/如何区分鸟与花.epub) |
+| 武装劫案 | Rolf Boldrewood | `rolf-boldrewood_robbery-under-arms` | 1070KB | - | [`武装劫案.epub`](翻译项目/rolf-boldrewood_robbery-under-arms/武装劫案.epub) |
 | 克莱朗博 | Romain Rolland | `romain-rolland_clerambault_katherine-miller` | 397KB | - | [`克莱朗博.epub`](翻译项目/romain-rolland_clerambault_katherine-miller/克莱朗博.epub) |
 | Dangerous Ages | Rose Macaulay | `rose-macaulay_dangerous-ages` | 329KB | - | [`Dangerous Ages.epub`](翻译项目/rose-macaulay_dangerous-ages/Dangerous Ages.epub) |
 | 分岔路 | Rose Wilder Lane | `rose-wilder-lane_diverging-roads` | 419KB | - | [`分岔路.epub`](翻译项目/rose-wilder-lane_diverging-roads/分岔路.epub) |
