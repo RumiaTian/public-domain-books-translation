@@ -38,8 +38,6 @@ At a short distance from their home there was a clearing in the wood about ten f
 ===Chinese===
 离家不远处的林中有一片空地，约莫十英尺见方；夏天里，太阳便有几个钟头透过这片空地，像穿过漏斗一般直泻而下。头一个发现林中这道奇异光柱的正是男孩。有一天，他被派出去拾松果当柴烧。松果天天要拾，屋舍近旁早已稀少，因此他为了多找一些，走得比往常更远了。那奇异的火光一入眼，他惊呆了。他从没见过这样的东西，那稳定而不闪烁的强光在他心中唤起了均等的恐惧与好奇。好奇心征服恐惧，比勇敢更加有效；确实，它曾把许多人引进单凭血气之勇都要战栗退避的危险之中，因为饥饿、爱与好奇，正是人生的几大驱动力。小男孩见那光并不移动，便一步步凑近，终于被好奇心壮了胆，一步跨了进去，发现它压根儿不是一件「东西」。跨进光里的那一瞬，他发觉它是烫的，吓得立刻跳了出来，躲到一棵树后。随后他又跳进去待一瞬，再跳出来，就这样同阳光玩了将近半个钟头一场妙极了的「你捉我逃」。末了他胆子大了，站到光里，发觉它根本不烫人；但他还是不愿久留，唯恐自己被烤熟了。他抱着松果回家后，对邓戈尔坦的灰衣女人、伊尼斯马格拉的瘦女人和两位哲学家都只字未提，只在睡觉时把这一切讲给了小女孩听。从那以后，他们天天去同阳光玩耍，兔子松鼠也尾随而至，加入游戏，兴致比从前足足高了一倍。
 
-## Book II / 第二部　哲学家的旅程（The Philosopher's Journey）
-
 ### II / 第二章
 
 ===Original===
@@ -257,8 +255,6 @@ The Thin Woman of Inis Magrath smacked the children and put them to bed, next sh
 伊尼斯马格拉的瘦女人掴了孩子们几巴掌，打发他们上床睡觉；随后她把两具尸首埋在炉石底下；然后又费了些力气，把丈夫从冥想里拽了出来。等他能应付寻常事态了，她便把方才发生的一切细说了一遍，还说这桩惨痛的丧事全得怪他一个人。他答道：
 
 「毒自生解毒之物。终点藏在起点之中。一切躯壳都围着骨架生长。生命是罩在死亡外面的一条衬裙。我不要上床。」
-
-## Book III / 第三部　两位神祇（The Two Gods）
 
 ### III / 第三章
 
@@ -482,8 +478,6 @@ By reason of this incident the fame of the Philosopher became even greater than 
 
 经此一事，哲学家的名声比先前更加响亮；也正是因为这件事，后来接连发生了许多奇事——那些事，您往后自会一一知道。
 
-## Book IV / 第四部　哲学家的归来（The Philosopher's Return）
-
 ### IV / 第四章
 
 ===Original===
@@ -561,8 +555,6 @@ The Thin Woman whizzed suddenly from where she stood and leaped into bed. From b
 瘦女人从原地嗖地蹿起来，一头扎进床上，从毯子底下冲她丈夫射出一只气得发亮的眼。她想一下子叫他风湿、牙痛、锁口风齐发。她若肯把心思只聚在其中一样上，兴许真能如愿叫丈夫吃些苦头，可她偏做不到。
 
 「终结即死亡。圆满即终结。万物无圆满。里头是有疙瘩。」哲学家说。
-
-## Book V / 第五部　警察们（The Policemen）
 
 ### V / 第五章
 
@@ -785,8 +777,6 @@ That night the Philosopher was afflicted with the most extraordinary attack of r
 「但愿有。」瘦女人答着，一头跳上了床。
 
 那天夜里，哲学家害上了平生最离奇的一场风湿，直到灰蒙蒙的清晨熬得他的太太困极睡去，他才得了片刻安宁。
-
-## Book VI / 第六部　瘦女人的旅程与欢乐行军（The Thin Woman's Journey and the Happy March）
 
 ### VI / 第六章
 
@@ -1784,6 +1774,8 @@ Caitilin in great concern hurried the children to the door of the cave and kisse
 
 「会的，会的。」卡蒂琳说，随即快步跑回她的主人身边。
 
+## Book II / 第二部　哲学家的旅程（The Philosopher's Journey）
+
 ### X / 第十章
 
 ===Original===
@@ -2662,6 +2654,8 @@ At last, and at a great distance, he saw a flickering, waving light, and he went
 ===Chinese===
 他穿上靴子，继续前行。他全然不知路在哪里，每一步都可能跌进一丛石楠或一片带刺的荆豆。地面坑洼难测，忽而土墩、忽而深洼；四处还有浸透水的烂泥塘，他一脚脚陷进这些冰冷的废墟里，没到脚踝。天地都不复
 
+## Book III / 第三部　两位神祇（The Two Gods）
+
 ### XII / 第十二章
 
 ===Original===
@@ -2885,6 +2879,8 @@ And in a little time Caitilin Ni Murrachu went with her companion across the bro
 「你所爱的，是我的父亲，也是我的儿子。他是昨天，又是明天。他是下磨扇与上磨扇，我被碾磨在中间，直到我再度跪拜在我所来自的那宝座之前。」说着，他极尽温柔地拥抱了安格斯·奥格，上路去了——走向安静的田野，走过山峦的坡面，走向空间蓝色的远方之外。
 
 不多时，卡蒂琳·尼·麦克穆拉赫便与她的同伴翻过了山脊。她跟他走，不是因为她懂了他的话，也不是因为他赤身露体而无羞，只因为他对她的需要极大；因此她爱他，在路上扶住他的脚，唯恐他跌倒。
+
+## Book IV / 第四部　哲学家的归来（The Philosopher's Return）
 
 ### XIII / 第十三章
 
@@ -3555,6 +3551,8 @@ But while the Philosopher was embracing Seumas and Brigid Beg, the door was sudd
 瘦女人起初答不上这句话，只以难以置信的麻利坐上一锅燕麦糊、烙起一张饼、又试着烤土豆。过了一会儿她放声哭了，宣告这世界上再没有人比得上她丈夫的俊美和良善，又说自己是个有罪的人，配不上众神的恩慈，也配不上这样的伴侣。
 
 可就在哲学家拥抱着谢默斯·贝格和布里吉德·贝格的时候，门轰然被撞开，四名警察闯进小屋；发怔的一分钟过后，他们又退了出去——带走了哲学家，让他去应一桩谋杀的指控。
+
+## Book V / 第五部　警察们（The Policemen）
 
 ### XIV / 第十四章
 
@@ -4859,6 +4857,8 @@ When the morning came the Philosopher was taken on a car to the big City in orde
 “没过几个月，我攒的钱花光了。我找不到活儿干，我太老了；他们说想要个年轻点的人。我付不起房租。我重新走进了世道，像个婴孩，一个新世界里的老婴孩。我偷吃的，吃的，吃的，哪儿都偷，见什么偷什么。起初我回回被抓。常常被送进监狱；有时被放掉；有时挨一脚踹；可我到底学会了像狼一样活着。如今我偷吃食已不常被抓了。但每天都有事情发生，不是进监狱，就是盘算怎么偷一只母鸡或一条面包。我觉得这是种好日子，比先前过了差不多六十年的那种好得多，我还来得及把样样事情细细想一遍……”
 
 早晨到来时，哲学家被押上一辆车，送往那座大城，好去受审、去受绞刑。这是惯例。
+
+## Book VI / 第六部　瘦女人的旅程与欢乐行军（The Thin Woman's Journey and the Happy March）
 
 ### XVII / 第十七章
 

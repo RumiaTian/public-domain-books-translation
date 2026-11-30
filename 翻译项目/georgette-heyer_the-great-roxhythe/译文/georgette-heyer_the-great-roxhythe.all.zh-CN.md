@@ -12801,868 +12801,631 @@ And so the year crept out, and the New Year was upon them.
 ## Book
  III Quo Vadis?
 
-## Book III Quo Vadis? / 第三部 何去何从？
+## Book IV The One Part / 第四部 其中之一
 
-## I The New Master / 新主人
+## I Whitehall / 白厅
 
 ===Original===
-In April of 1677 Christopher left Roxhythe after nine long years and took rooms in Cheapside. After the first struggle he seemed to sink into a state of apathy. He hardly stirred from his rooms and he received no one. At present he was living in some horrible nightmare; he could not even now realise all that had happened.
 
-In May of the same year Lady Frances returned from Scotland where she had been staying. She made her curtsey to the King at Whitehall and stayed by his side for some time, laughing and talking with him in a reminiscent vein. After that she exchanged frivolities with Lord Buckhurst. It was at that moment that Roxhythe appeared on the scene.
+“Never was there a man so beset!”
 
-He stood for some while by the King, but presently he perceived his cousin and came across the room towards her.
+Roxhythe looked amusedly across at his master.
+
+“Was there not, Sir?”
+
+“Never.” Charles spoke gloomily. “I swear I do not know why ever I came back to such an importunate, ungrateful people.”
+
+They were in the King’s private closet. It was late autumn and chilly. A fire burned in the wide grate and the room was stuffy. One was aware of the presence of dogs.
 
 ===Chinese===
-1677 年四月，克里斯托弗在漫长的九年之后离开了罗克斯海斯，在齐普赛街（Cheapside）赁屋住下。头一阵挣扎过后，他仿佛沉入了一种麻木呆滞的状态。他几乎足不出户，也不见任何来客。此刻他还活在一场可怕的梦魇里；直到如今，他仍不能明白已发生的一切究竟是怎么回事。
 
-同年五月，弗朗西丝夫人（Lady Frances）从她小住的苏格兰回来。她在白厅向国王行过屈膝礼，便在国王身边待了一阵，同他笑着谈着，叙一番旧话。随后她又同巴克赫斯特勋爵（Lord Buckhurst）打趣调笑起来。就在那一刻，罗克斯海斯来到了眼前。
+“从没有一个男人如此四面受逼！”
 
-他在国王身边站了一会儿，不多时瞥见了他的表妹，便穿过屋子朝她走来。
+罗克斯海斯（Roxhythe）饶有兴味地抬眼望向他的主上。
+
+“难道不是么，陛下？”
+
+“从来没有。”查理（Charles）郁郁地说。“我对天起誓，实在不明白自己当初干吗要回到这么一帮纠缠不休、忘恩负义的臣民中间来。”
+
+两人正在国王的私人密室里。时值深秋，天气清寒。宽大的炉膛里燃着火，屋里却气闷得很。叫人感觉得到，这屋里还有几条狗。
 
 ---
 
 ===Original===
-Lady Frances gave him her hand.
 
-“Well, David!” She eyed Lord Buckhurst with her head on one side. “Dear me, Charles, I believe Lady Finchley wants you!”
+Charles crossed his legs and went on speaking.
 
-He laughed in answer to her twinkling glance.
+“They would not have my Declaration of Indulgence; they insisted on an act which should prevent Catholics from holding office under the Crown. So I let them have their Test Act, thus enraging my brother. I thought to have some peace. But no. Clifford resigns his office because he cannot subscribe to the Test. And now they clamour and debate over James his second marriage. *Mordieu*, what a thing it is to be King!” He sighed.
 
-“Which means that you do not? Very well! I’ll go!” He strolled off to join Killigrew.
+“The Duke would do well to consider,” said Roxhythe. “A marriage with the Catholic Mary of Este will only serve to gain him more unpopularity.”
 
-Lady Frances smiled up at Roxhythe.
+“So I think. Next the Commons will demand his exclusion from the succession. I see it coming very plainly. He is so unwise.﻿ ﻿… And he was a damned good admiral,” he added with another sigh. “Odso! It meant so little. He might have been as Catholic as he pleased to himself if only he would have conformed outwardly to the Test. However, he’d none of it, and gave up his post. And now he is so chafed and irritable that he plagues all and sundry and affects them against him. He won’t listen to my sage counsel; he goes his own foolish way. I know the Commons will demand his exclusion sooner or later. And then what’s to do?”
 
 ===Chinese===
-弗朗西丝夫人向他伸出手去。
 
-“哟，大卫！”她偏着头，眼睛打量着巴克赫斯特勋爵。“哎呀，查尔斯，我瞧芬奇利夫人（Lady Finchley）要找你呢！”
+查理跷起腿，继续说道。
 
-他一笑，算是回答她那闪光的斜睨。
+“他们不肯领受我的《信教自由宣言》；偏要坚持立一道法案，好教天主教徒永远不得在王权之下做官。于是我遂了他们的愿，任他们去立那部《宣誓法案》，就此把我弟弟惹翻了。我原指望从此可以清净几天。可是不。克利福德（Clifford）不肯在《宣誓法案》上署名，辞官去了。如今他们又围着詹姆斯（James）的第二次婚事嚷嚷不休、争辩不止。*Mordieu*——我的老天，做国王原来是这么回事！”他叹了口气。
 
-“这就是说，你并不想要我？好得很！我走便是！”他信步走开，找基利格鲁（Killigrew）去了。
+“约克公爵（Duke of York）还是好生思量为妙，”罗克斯海斯说。“同信天主教的埃斯特的玛丽（Mary of Este）结亲，只会叫他更加不得人心。”
 
-弗朗西丝夫人仰起脸，朝罗克斯海斯微笑。
+“我也这么想。下一步，下议院就要要求把他排除出王位继承之列了。这事我看得分明。他太不明智。……他原本还是个顶呱呱的海军统帅呢，”他又叹一口气，补上一句。“上帝的真言！那其实算不得什么。只要他表面上肯遵着《宣誓法案》行事，私底下爱做天主教徒就随他做去。可他偏不依，索性连职衔也辞了。如今他满腹懊恼、性子暴躁，搅得人人不得安宁，惹得个个同他作对。我那些金玉良言他一概不听，一味走他那条蠢路。我知道，下议院迟早要要求褫夺他的继承权。到了那一步，可怎么办呢？”
 
 ---
 
 ===Original===
-“Charles is very charming, is he not?” she said. “Sit down, David. How are you?”
 
-“The same as ever,” he answered. “And you?”
+Roxhythe knew that on this one point his master was likely to remain adamant. He had some affection for his brother.
 
-“How do I look?” she parried.
+“I really don’t know, Sir. I doubt you’ll manage to confound the Commons when that time comes﻿—if it comes.”
 
-“Marvellous!” he said lazily.
+“Oh, it will come, sure enough, unless he mends his ways, which he will not.”
 
-“Then that is how I feel. How is Chris?”
+“Then you will skilfully circumvent the Commons,” smiled Roxhythe.
 
 ===Chinese===
-“查尔斯这个人很有魅力，是不是？”她说。“坐吧，大卫。你好吗？”
 
-“老样子，”他答道。“你呢？”
+罗克斯海斯深知，单在这一桩事上，他的主上多半是断不会松口的。他对那位兄弟毕竟怀有几分手足之情。
 
-“你瞧我模样如何？”她挡了回去。
+“我真说不上来，陛下。只怕真到那一天——倘若真有那一天——您也未必驳得下议院哑口无言。”
 
-“好得很！”他懒洋洋地说。
+“哦，那一天准会来，千真万确，除非他改弦更张——而他是决计不肯改的。”
 
-“那么我心里也正如此。克里斯怎么样？”
+“那么陛下自会巧妙地绕开下议院，”罗克斯海斯微笑道。
 
 ---
 
 ===Original===
-My lord regarded the rosettes on his shoes.
 
-“I really don’t know. He has left me.”
+“But what unpleasantness! What fatigue!” said Charles. “I was not born for this strenuous life.” He shut his eyes wearily. Then he opened them again. “David, I am satiated with Ashley.”
 
-Lady Frances gasped.
+Ashley now led the Cabinet.
 
-“Left you? Christopher? Good gracious, Roxhythe, what has happened?”
+Roxhythe laughed softly.
 
-“We had a difference of opinion and he decided that our ways lay apart.”
+“You were like to be that, Sir. ’Tis a dull dog.”
 
 ===Chinese===
-爵爷端详起自己鞋上的缎结花来。
 
-“我还真不知道。他离开我了。”
+“可这是何等的不痛快！何等的劳乏！”查理说。“我不是为这种操劳的营生而生的。”他倦怠地阖上眼，随即又睁开。“大卫（David），阿什利（Ashley）叫我腻味透了。”
 
-弗朗西丝夫人倒抽了一口气。
+如今内阁操于阿什利之手。
 
-“离开你？克里斯托弗？我的天，罗克斯海斯，这是出了什么事？”
+罗克斯海斯低低地笑了。
 
-“我们起了一场争执，他便认定我们的路数该各走各的了。”
+“您这是迟早的事，陛下。他本是条闷狗。”
 
 ---
 
 ===Original===
-Lady Frances to some extent recovered her composure. She laid a compelling hand on his arm.
 
-“Roxhythe, you must have shown yourself very vile! I insist on knowing everything!”
+“My dear David, ’tis the wickedest dog in Christendom﻿—all on a sudden. He must go.” He said this quite calmly.
 
-“I am sorry to have to disappoint you, my dear. Suffice it that we agreed to part.”
+“Very well,” said Roxhythe. “Though I mislike the idea of Ashley’s hand against us.”
 
-“It does not suffice! Something terrible must have happened to induce Chris to leave you.”
+“I cannot help it. He must go. He opposes me at every turn while pretending to aid me.”
 
-“No, not at all.”
+“And so?”
+
+“And so I have another man in mind.” Charles looked at him quizzically.
 
 ===Chinese===
-弗朗西丝夫人多少镇定了下来。她伸一只手按住他的胳膊，带着不容抗拒的意思。
 
-“罗克斯海斯，你准是把自个儿表现得下作极了！我非要问个一清二楚不可！”
+“我亲爱的大卫，他一转眼又成了基督教世界头一号恶毒的狗。他得走。”他说得极是平静。
 
-“很遗憾，只好叫你失望了，亲爱的。只消知道我们议定了分手，也就尽够。”
+“好吧，”罗克斯海斯说。“只是想到要叫阿什利掉转头来对付我们，我心里不大乐意。”
 
-“这尽不了够！必定是出了什么可怕的事，才会叫克里斯离开你。”
+“我也无可奈何。他必须走。他事事跟我作对，表面上却装作扶助我的样子。”
 
-“没有，全然没有。”
+“那么？”
+
+“那么我心里已另有了一个人选。”查理带着探询的神气望着他。
 
 ---
 
 ===Original===
-“Roxhythe, do not play with me! He is—disillusioned?”
 
-“Thoroughly.”
+“I might guess his name, Sir,” drawled the favourite.
 
-“He knows that you are not—so idle?”
+“You might, Davy, but I think none other would.”
 
-My lord raised his brows.
+“Perhaps not. Doth he hail from Yorkshire?”
 
-“Oh, pho! You know very well that I see through your pose! Others may be blind, but I am not. You are the King his man.”
+Charles nodded.
 
 ===Chinese===
-“罗克斯海斯，别耍弄我！他这算是——幻梦醒了？”
 
-“醒了个透。”
+“他的名字臣兴许猜得着，陛下，”宠臣拖长了声调说。
 
-“他知道你并不是——当真那么闲散？”
+“你兴许猜得着，达维（Davy），可我看旁人就未必了。”
 
-爵爷挑起了眉毛。
+“也许未必。他可是约克郡（Yorkshire）人氏？”
 
-“啐，得了！我看得穿你那副伪装，你自己一清二楚！别人或许眼瞎，我不瞎。你是国王的人。”
+查理点了点头。
 
 ---
 
 ===Original===
-“Is not this a rather public spot wherein to discuss such matters?”
 
-“Has Chris found out?”
+“If you ever go over to the opposition, Davy, I shall be undone. You would foresee all my intentions. Do you like my choice?”
 
-“Why not ask him?”
+“Osborne,” pondered Roxhythe. “A tool. Therefore untrustworthy.”
 
-“I shall! Have no fear of that! But I want it from your lips. Oh, come, David! I too have lived in intrigue; I am not blameless myself. Chris discovered that you were plotting?”
+“I had thought of that. He must be bribed.”
+
+“So others may think.”
+
+“Davy, why will you always play the pessimist? You try your best to dishearten me!”
 
 ===Chinese===
-“在这儿——大庭广众的场合——谈论这等事，怕不甚相宜吧？”
 
-“克里斯发觉了？”
+“达维，你哪天要是投到反对派那边去，我就完了。我的心思你全能料在头里。我这一个人选，你喜欢么？”
 
-“那怎么不去问他？”
+“奥斯本（Osborne），”罗克斯海斯沉吟道。“一件工具。所以靠不住。”
 
-“我自然要问！这一点你放心！可我要亲耳听你说的。哦，行了，大卫！我也在阴谋堆里泡过，我自己也说不上干净。克里斯发觉了你在搞密谋？”
+“这个我也想到了。那就得收买他。”
+
+“旁人也会这么想。”
+
+“达维，你怎么偏要老是扮那扫兴的悲观派？你存心叫我灰心！”
 
 ---
 
 ===Original===
-“Something of the sort!”
 
-“And so he left you? No, that is not enough. You used him?”
+My lord rose, and walked over to the window.
 
-“You should have been born a man, my dear.”
+“My heart’s not in it, Sir.”
 
-“My mother knew better. Did you use Christopher?”
+Charles stirred uneasily.
 
-“You weary me,” said Roxhythe. “You were never wont to do that. I did use him.”
+“In what, Roxhythe?”
+
+“In all this bribing and duping and double-dealing.”
+
+“Why, David, do you then yearn to tread the straight and narrow path?”
 
 ===Chinese===
-“差不多是这一类的事！”
 
-“于是他就走了？不，不止如此。你利用了他？”
+爵爷起身，踱到窗前。
 
-“你呀，真该托生成个男人，亲爱的。”
+“我的心不在这上头，陛下。”
 
-“我母亲可比这明白。你到底利用了克里斯托弗没有？”
+查理不安地动了动身子。
 
-“你叫我腻烦了，”罗克斯海斯说。“你从前从不曾这样。我的确利用了他。”
+“不在什么上头，罗克斯海斯？”
+
+“不在这一套收买、诓骗、两面三刀里头。”
+
+“咦，大卫，这么说你倒是向往起那条又直又窄的正路来了？”
 
 ---
 
 ===Original===
-“Then you are utterly without a heart, without shame! You are loathsome!” said my lady vehemently.
 
-“You always knew that I had no heart. Shame is an unknown quantity. But as to loathsome … h’m!”
+Roxhythe stood silent, gazing out of the window. There was a hint of bitterness in the cool eyes; even a little sadness.
 
-“It is true. Oh, David, why did you do it?”
+Charles studied his profile concernedly.
 
-“I forget. There was a reason.”
+“What is it, Davy?” he asked gently.
 
-“For heaven’s sake don’t be flippant!” she snapped. “Where is Christopher?”
+Roxhythe smiled.
 
 ===Chinese===
-“这么说你是全然没有心肝，也没有廉耻！你真可憎！”夫人激切地说。
 
-“没有心肝，你向来知道。廉耻为何物，我素来不懂。至于可憎么……嗯！”
+罗克斯海斯默然立着，凝望窗外。那双清冷的眼睛里透出一丝苦涩，甚而还有一点哀伤。
 
-“倒是不假。哦，大卫，你为什么要这样？”
+查理忧心地端详他的侧影。
 
-“我忘了。总归是有个缘故的。”
+“怎么了，达维？”他柔声问。
 
-“看在老天份上，别油嘴滑舌！”她抢白道。“克里斯托弗在哪儿？”
+罗克斯海斯微微一笑。
 
 ---
 
 ===Original===
-“In rooms. 94, Cheapside.”
 
-“I shall tell him to visit me. Perhaps he will be more explicit!”
+“I was just thinking, Sir. Perhaps we were happier in the old days, across the water.”
 
-“I doubt it.” My lord smiled insufferably.
+“We plotted then and bribed,” said Charles quickly.
 
-“We shall see. I suppose you have killed his love for you?”
+“It was rather different. Then we were a few against the world. We had only ourselves to think of. Now we have the whole of Britain depending on us, and we plot and trick, and lower her honour.”
 
-“On the contrary.”
+“Davy, I do her no harm! Surely you have seen that? You did not like the Treaty of Dover, but what ill has come of it?”
 
 ===Chinese===
-“赁了屋子住。齐普赛街 94 号。”
 
-“我要他来见我。或许他肯说得爽利些！”
+“我不过在想，陛下。从前隔着海的那些旧年月，我们兴许更快活些。”
 
-“我瞧未必。”爵爷笑得叫人受不了。
+“那时节我们也密谋、也行贿，”查理急忙说。
 
-“走着瞧吧。想必你把他对你的爱恋已经杀死了？”
+“那却大不一样。那时我们几个人同全世界对抗，心里只装着自己。如今整个不列颠都指望着我们，我们却依旧密谋使诈，败坏她的名誉。”
 
-“恰恰相反。”
+“达维，我没有害她！这你总该看得出？《多佛尔条约》（the Treaty of Dover）你不喜欢，可它到底招来了什么祸殃？”
 
 ---
 
 ===Original===
-“Do you mean to say that Christopher still adores you?”
 
-“I believe so.”
+Roxhythe shrugged.
 
-“And you sit there and tell me that in that calm, disinterested way! Roxhythe, I have never found you less to my taste!”
+“Naught save the lowering of the King his honour.”
 
-He looked into her flashing eyes. She was sitting very straight.
+Charles bit his thick underlip.
 
-“Well, my dear, there is a remedy.” He rose. “Pray give me leave!”
-
-She nodded angrily. My lord strolled back to the King.
+Roxhythe continued, in that same level, passionless voice.
 
 ===Chinese===
-“你的意思是说，克里斯托弗至今还把你崇拜得五体投地？”
 
-“我想是。”
+罗克斯海斯耸了耸肩。
 
-“你就那么坐着，拿那副平静而事不关己的腔调讲给我听！罗克斯海斯，你从没有像今天这样叫我倒足胃口！”
+“无非是国王的荣誉跌了几分，仅此而已。”
 
-他直望着她那双怒火闪亮的眼睛。她坐得笔直。
+查理咬住厚厚的下唇。
 
-“呃，亲爱的，这病有药可医。”他站起身来。“请容我告退！”
-
-她气冲冲地点了点头。爵爷踱回国王身边去了。
+罗克斯海斯用同样平直、不带激情的声调继续说道。
 
 ---
 
 ===Original===
-Next day a note was brought to Christopher. The serving-maid bore it up to his room.
 
-Christopher was trying to write to his brother. The task was a difficult one. It was hard to acknowledge himself to have been in the wrong throughout.
+“I believe I have a desire to run straight once more, Sir. Sometimes I think I would give much to be with my regiment again﻿—no intriguer, but just a soldier.”
 
-The serving-maid gave a sniff and proffered the note. When he saw Lady Frances’ handwriting a little colour came to Christopher’s pale cheeks and he tore the letter open. It was very short.
+“David!” The King’s eyes were full of pain. “You think that?”
 
-> “Deare Chris.—Come and See me this After Noon.—**F. M.**”
+The smile crossed Roxhythe’s lips again.
+
+“Until I remember you, Sir.”
 
 ===Chinese===
-第二天，一封短简送到了克里斯托弗手上。女仆把它送上了楼来。
 
-克里斯托弗正试着给他哥哥写信。这差事好生艰难。要自认从始至终一概是错，谈何容易。
+“我想我巴望再行得端正一回，陛下。有时我想，若能重回我的团队，我情愿付出大得多的代价——不做阴谋家，只做一个兵。”
 
-女仆抽了抽鼻子，把短简递上前来。一见是弗朗西丝夫人的笔迹，克里斯托弗苍白的两颊浮起一丝血色，他把信拆开了。信很短。
+“大卫！”国王眼里满是痛惜。“你当真这么想？”
 
-> “亲爱的克里斯——今日午后请来见我。——**弗·蒙**”
+笑意又掠过罗克斯海斯的唇边。
+
+“直到我想起陛下。”
 
 ---
 
 ===Original===
-“Do they await an answer?” asked Christopher.
 
-“No, sir.” The girl twisted her apron between her fingers and giggled a little for no better reason than that she admired him. “The footman went away at once.”
+The King flung out his hand.
 
-“Thank you.”
+“Ah!﻿—and then?”
 
-The maid departed, clattering across the floor in shoes two sizes too large for her. She was something of a contrast to the well-trained lackeys at Bevan House.
+“And then I know that had I to choose again I would follow you.” He came back to the King’s chair, and knelt. “Don’t let this distress you, Sir. These are but idle regrets, that are not even regrets. I am your man until I die, or until I fall.”
+
+Charles’ hand was on his shoulder.
 
 ===Chinese===
-“要等回话么？”克里斯托弗问。
 
-“不等，先生。”姑娘把围裙在指间绞来绞去，咯咯笑了两声——没什么别的缘故，不过因为瞧着这位先生喜欢。“听差放下信就走了。”
+国王猛地伸出一只手来。
 
-“多谢。”
+“啊！——然后呢？”
 
-女仆去了，一双大了两号的鞋把地板踩得咯噔咯噔响。比起贝文府里调教有素的跟班，她总算得是另一路人物。
+“然后我就明白，倘使再叫我选一回，我仍旧要追随您。”他回到国王的椅前，屈膝跪下。“别为这个难过，陛下。这些不过是些无聊的憾意，连憾都算不上。我是您的人，直到我死，或者直到我倒下。”
+
+查理的手落在他肩上。
 
 ---
 
 ===Original===
-That afternoon Christopher surveyed his many suits deliberately. If he was to wait on Lady Fanny he must be carefully dressed. At the back of the cupboard hung a brown velvet suit, heavily laced with gold. Christopher fingered it dreamily. He had worn this coat last when he had returned from Flanders. … Then there was the blue cloth with its cream facings. That had been bought for a garden-party at Lady Pommeroy’s house. Roxhythe had worn apricot velvet. … He put it back slowly. The lilac velvet? No. … That had been his summer suit down at Bevan last year. … The grey cloth with the pale blue ribbons? … Not that. Roxhythe had approved of that dress. What was it he had said? … Almost roughly Christopher thrust it back into the cupboard. From its depths he drew a green coat laced with silver. He had seldom worn this, thinking it ugly. Well, it should be worn now. He shut the cupboard.
+
+“Roxhythe, what is this talk of falling?”
+
+“I hardly know, Sir, save that no man trusts my word. They suspect my every movement. Because of the Dover treaty, which they guess at.”
+
+“Can you think that I would ever desert you?”
+
+“Not I, Sir. I am turned pessimist today. I do crave your pardon.”
 
 ===Chinese===
-那天下午，克里斯托弗把自己的许多套衣裳细细检点了一番。既要去拜望芬妮夫人，穿戴着务必考究。柜子深处挂着一套棕色天鹅绒装，金线花边镶得密密实实。克里斯托弗恍恍惚惚地拿指头摩挲它。上一回穿这身外套，还是他打佛兰德（Flanders）回来那趟。……再有便是那套蓝呢装，镶着乳白的边。那是为着波莫罗伊夫人（Lady Pommeroy）府上的游园会置办的。罗克斯海斯那天穿的是杏色天鹅绒。……他慢慢把它放回原处。淡紫的那套天鹅绒？不。……那是去年在贝文乡间度夏时的衣裳。……灰呢配淡蓝缎带的那件？……别穿它。罗克斯海斯夸过那身衣裳。他说的是句什么来着？……克里斯托弗近乎粗暴地把它塞回柜子里去。他从柜底拖出一件镶银线的绿外套。这衣裳他难得上身，嫌它丑。也罢，如今就该穿它。他关上了柜门。
+
+“罗克斯海斯，说什么倒下不倒下的？”
+
+“我也说不大清，陛下，只是没有一个人信我的话。我的一举一动他们都疑。都为那份多佛尔条约——他们猜也猜着了。”
+
+“莫非你以为我有朝一日会撇下你？”
+
+“我可不这么想，陛下。我今天变成悲观派了。恳请您恕罪。”
 
 ---
 
 ===Original===
-An hour later he was ushered into Lady Fanny’s boudoir.
 
-Frances looked up quickly, scanning his face as he made his leg. She was shocked at the change that had taken place. There was no sparkle in his eyes, no colour in his face. He had aged extraordinarily since last she had seen him.
+Charles pressed his shoulder. He was troubled.
 
-“My very dear Chris!” She came forward, hands outstretched.
+“Regrets﻿—regrets. I did not think you had any, Roxhythe.”
 
-He took them in his.
+My lord rose, shaking back the heavy curls of his peruke.
 
-“How kind of you to invite me, Lady Frances! I did not know you were in town.” His voice was graver than of old.
+“Nor have I, Sir. ’Tis the autumn dampness has entered my bones. Forget it! I chose long ago which path I should tread, and I’ve no regrets. I would not lose your friendship for all the world.”
 
 ===Chinese===
-一个钟头后，他被引进了芬妮夫人的闺房。
 
-弗朗西丝倏地抬起头，就着他打躬行礼的当儿细看他的脸。眼前这变化叫她心头一惊。他眼里没有了光彩，脸上没有了血色。自上回相见，他竟苍老得不成样子。
+查理按了按他的肩。他心绪烦乱。
 
-“我最最亲爱的克里斯！”她张开双手迎上前来。
+“憾意——憾意。我倒没想到你也有憾，罗克斯海斯。”
 
-他伸手握住了那双手。
+爵爷站起身，把假发上沉甸甸的鬈发向后一甩。
 
-“承蒙您相邀，弗朗西丝夫人！我不知道您进了城。”他的嗓音比往昔沉重了。
+“我也没有，陛下。是秋寒的湿气钻进了骨头。忘掉它吧！该走哪条路，我早已选定，并无遗憾。拿全世界来换，我也不肯失掉陛下的友谊。”
 
 ---
 
 ===Original===
-“Dear boy, it was more of a summons!” she smiled. “Now come and sit down beside me and tell me everything.” She drew him to a couch.
 
-“I don’t think that there is much to tell,” said Christopher, trying hard to sound unconcerned. “You heard that I have left Roxhythe?”
+Charles was still troubled.
 
-“Yes, Chris. Tell me all about it.” She patted his hand as she spoke. “You know that I can be discreet.”
+“Which path you would tread.﻿ ﻿… What mean you, David?”
 
-“It’s nothing, Lady Fanny. I found that I wanted to leave—so I—left.” He spoke with would-be lightness.
+“Once I thought them one and the same path. Then they diverged, and I followed you. The choice lay between King and Country.”
+
+“It was a struggle then?”
 
 ===Chinese===
-“好孩子，那与其说是相邀，不如说是传召！”她莞尔一笑。“来，坐到我身边来，把什么都讲给我听。”她拉他在软榻上坐下。
 
-“我想并没有多少可讲的，”克里斯托弗说道，竭力装出无所谓的声口。“您听说我离开罗克斯海斯了？”
+查理依旧心神不定。
 
-“听说了，克里斯。原原本本讲给我听。”她说着，拍拍他的手。“你知道，我的口风是紧的。”
+“你要走的路。……你这是什么意思，大卫？”
 
-“没什么，芬妮夫人。我发觉自己想走——于是我便——走了。”他极力说得轻飘些。
+“从前我以为君与国原是同一条路。后来两路分了岔，我便跟了您。选择摆在国王与国家之间。”
+
+“那时可曾有过一番挣扎？”
 
 ---
 
 ===Original===
-“Chris, that is not enough. I have seen Roxhythe, and I know that something has happened.”
 
-“Oh, no! I was tired of playing secretary. I am a man of leisure now!”
+Roxhythe hesitated.
 
-“And do you like it, Chris?”
+“A little, Sir. But I decided to kiss my hands to Country, and here am I!”
 
-He looked away.
+“And you are happy, Roxhythe?”
 
-“Tell me, dear boy. …”
+“Despite these moments of gloom, Sir, yes. I have all a man wants; money, power, the King his favour.”
+
+“And friends?”
 
 ===Chinese===
-“克里斯，这不够。我见过罗克斯海斯了，我知道是出了事。”
 
-“哦，没有的事！我当秘书当腻了。如今我是个有闲的人啦！”
+罗克斯海斯迟疑了一下。
 
-“那你喜欢么，克里斯？”
+“有一点儿，陛下。可我决意向国家吻手作别，这才有了今日的我！”
 
-他把目光移开了。
+“那你快活么，罗克斯海斯？”
 
-“讲给我听，好孩子。……”
+“除去这些阴郁的时刻，陛下，快活。一个男人想要的我都齐备了：金钱，权势，还有国王的恩宠。”
+
+“还有朋友呢？”
 
 ---
 
 ===Original===
-“I can’t!”
 
-“You can. Roxhythe has treated you shamefully I know.”
+“Say rather popularity, Sir.”
 
-A wry smile twisted his lips.
+“No; friends.”
 
-“Don’t say you warned me!”
+Roxhythe was silent for a moment.
 
-“Of course I shall not! He used you in some way? tricked you?”
+“Then, Sir, not counting yourself, one. Perhaps two.”
 
-“That I cannot tell you. But you will be glad to know—that my eyes are open—at last.”
+“Who are they?”
 
 ===Chinese===
-“我讲不出！”
 
-“你讲得出。罗克斯海斯待你不义，我知道。”
+“不如说是人望，陛下。”
 
-一丝苦笑扭歪了他的嘴角。
+“不；是朋友。”
 
-“您别说早警告过我！”
+罗克斯海斯沉默了片刻。
 
-“我自然不会！他在什么事情上用了你？诓了你？”
+“那么，陛下，不算您在内——一个。也许两个。”
 
-“这个我不能讲。不过有一桩你听了会高兴——我的眼睛睁开了——到底睁开了。”
+“都是谁？”
 
 ---
 
 ===Original===
-“I am not glad, dear. I am very, very sorry. You thought he was—”
 
-“I thought he was the soul of honour and truth. Well, I was mistaken.”
+“My fair cousin Frances, and my secretary.”
 
-“He has hurt you badly, then. It was bound to happen. He lives only for the King. It is his one good point.”
+“A strange couple. They are all you can name?”
 
-“Not at all. He has many good points. Don’t think that I have ceased to care for him! I love him as much as before—but I—cannot live with him. Shall we talk of something else?” His eyes pleaded.
+“They are all.”
 
-“Yes, Chris. We will talk of what you contemplate doing.”
+Charles nodded slowly.
 
 ===Chinese===
-“我并不高兴，亲爱的。我难受得很，很得很。你原以为他是——”
 
-“我原以为他是荣誉与真诚的化身。唉，我看错了。”
+“我美丽的表妹弗朗西丝（Frances），还有我的秘书。”
 
-“这么说，他把你伤得很深。这原是迟早的事。他活着只为国王一个人。这是他唯一的好处。”
+“古怪的一对。你数得出的就这些？”
 
-“全然不是。他的好处多着呢。别当我不再疼他了！我爱他一如往昔——只是我——没法同他一处过活。咱们谈点别的可好？”他的眼睛在央告。
+“就这些。”
 
-“好，克里斯。咱们谈谈你打算做什么。”
+查理缓缓点头。
 
 ---
 
 ===Original===
-“I hardly know. I thought I would continue to be a man of leisure. I find I must have some occupation.”
 
-“Quite right. What have you thought of?”
+“You sacrificed much for me, eh, David?”
 
-“A secretaryship, I suppose.”
+Roxhythe’s egotism leapt to the fore.
 
-Lady Frances nodded briskly.
+“No. I gained all. I have everything. Friends? Bah! A name, no more. Not a doubt on it but those sycophants below,” he waved a contemptuous hand, “would not hesitate to call me that.”
 
-“You’ve someone in mind?”
+“Yet you said you had but one?”
 
 ===Chinese===
-“我也说不上来。我本想着就一直做个有闲人。可我发现总得有桩事做才行。”
 
-“很对。你想过什么主意？”
+“你为我牺牲了许多，呃，大卫？”
 
-“我想，还是当秘书吧。”
+罗克斯海斯的自我登时蹿到了前头。
 
-弗朗西丝夫人爽利地点了点头。
+“不。我赢得了一切。我什么都有了。朋友？呸！一个名目罢了。毫无疑问，楼下那帮趋奉之徒，”他轻蔑地一挥手，“巴不得拿这个字眼来称呼我。”
 
-“心里有人选了？”
+“可你方才说你只有一个？”
 
 ---
 
 ===Original===
-“Not yet.”
 
-“Then I know the very thing for you!”
+“Two. The rest hate me covertly. I am too powerful.”
 
-Christopher looked apprehensive.
+Again Charles nodded.
 
-“What is it, Lady Frances?”
+“You do not seek to make them like you. I think you are foolish, Roxhythe.”
 
-“Do you know Sir Richard Worth?”
+“Maybe. They do not understand me, and for that reason distrust me.”
 
-“One of the Country Party?”
+Charles smiled irrepressibly.
 
 ===Chinese===
-“还没有。”
 
-“那我知道有一桩再合适你不过的事！”
+“两个。其余的都在暗地里恨我。我权势太盛。”
 
-克里斯托弗显得惴惴不安。
+查理又点了点头。
 
-“什么事，弗朗西丝夫人？”
+“你从不设法叫他们喜欢你。我看你这人糊涂，罗克斯海斯。”
 
-“你可认得理查德·沃思爵士（Sir Richard Worth）？”
+“也许吧。他们不明白我，也因此不信任我。”
 
-“乡村党的人？”
+查理忍俊不禁。
 
 ---
 
 ===Original===
-“Yes; under Cavendish.”
 
-“I believe I have seen him. I do not know him.”
+“Why, I do not think that many men trust me,” he said. “But all men love me.”
 
-“It so happens that he is in need of a secretary. Jasper knows him. You must apply for the post.”
+Roxhythe swept a bow.
 
-“Oh—oh—I do not think so!”
+“Sire, I am no Stuart.”
 
-“Indeed yes! It is the very thing for you. You want occupation, and it had best be with a man very different from Roxhythe.”
+“No, you are Roxhythe, which is perhaps even better. *Mordieu!* The great Roxhythe! Apropos, David, what’s this I hear took place at Jeremy’s?”
 
 ===Chinese===
-“正是；在卡文迪什（Cavendish）麾下。”
 
-“想必见过他。人并不相识。”
+“咦，信任我的人我看也未必多，”他说。“可爱我的人可是个个都爱。”
 
-“偏巧他正要觅一名秘书。贾斯珀认得他。这个位置你非去谋不可。”
+罗克斯海斯潇洒地一躬到地。
 
-“哦——哦——我怕不妥吧！”
+“陛下，我可不是斯图亚特。”
 
-“非也，务必去！这差事再合适你不过。你要有桩营生，而且顶好是在一位同罗克斯海斯全然两路的人手下。”
+“不错，你是罗克斯海斯，这一点兴许还要好些。*Mordieu*——我的老天！大罗克斯海斯！对了，大卫，听说杰里米咖啡馆里出过一桩事，究竟是怎么一回事？”
 
 ---
 
 ===Original===
-“But I doubt—I am not fitted for—public work.”
 
-“You will learn. Your name stands in your favour—”
+Roxhythe sat down. He drew out his comfit-box.
 
-“And my nine years’ service to Roxhythe stands well against me.”
+“Yes, it was diverting,” he admitted.
 
-“That is true, of course. However, I shall see what can be done. I have bidden Sir Richard to dinner tonight. I shall talk gently to him.”
+“Tell me your version. I heard it from Sedley yesterday, but I’d sooner have it from your own lips.”
 
-“Please do not, Lady Frances! Indeed, I do not think that I want to be his secretary!”
+“What did Sedley say? I hardly know what happened at the beginning.”
+
+The King chuckled.
 
 ===Chinese===
-“可是我怕——公务一途——我干不来。”
 
-“学得出。你的家名于你有利——”
+罗克斯海斯坐下来，摸出了他的蜜饯盒。
 
-“而我伺候罗克斯海斯的这九年，于我却是大大的不利。”
+“不错，确实有趣，”他承认。
 
-“这话自然不假。不过，且看我能想些什么法子。今晚我请了理查德爵士来吃饭，我会同他软语相商的。”
+“讲讲你的版本。昨天塞德利（Sedley）讲给我听过一遍，可我宁肯从你亲嘴里听。”
 
-“求求您别这样，弗朗西丝夫人！说真的，我不想做他的秘书！”
+“塞德利怎么说的？开头出了什么事，我自己也说不清。”
+
+国王吃吃地笑。
 
 ---
 
 ===Original===
-“Whose then?”
 
-“I don’t know—I—”
-
-“Very well then! No, you must not argue! You do not want to do anything but mope at home. And I say you are not to. Have you any objection to Worth?”
-
-“No. I know nothing about him.”
-
-“Then apply for the post. Ah, Chris, please!”
-
-“It’s very kind of you, Lady Fanny. I’ll apply for it. After all, what odds does it make whom I serve?”
+“Oh, Sedley was full of the tale! He tells me that that young secretary of yours was at Jeremy’s on Thursday, and fell to gaming with Fortescue. Sedley draws a picture of them both in their cups. Then Fortescue speaks sneeringly of the great Roxhythe, and the next thing they knew was that his face was all dripping wine, and young Dart was half across the table in a black fury. Sedley falls a-laughing at this point, but I gather that the two young cockerels were held apart by main force, and Dart was spluttering out challenges. It seems the rest of the party enjoyed the situation vastly, and there was great uproar. Fortescue﻿—Sedley tells me he was most unsteady on his legs﻿—hiccuped out *his* challenge, and called on Digby to second him. Then the pother was that no one liked to be embroiled in a quarrel against my Lord Roxhythe. So more uproar. Dart called on Fletcher to serve him. Fletcher thinks himself best out of that boys’ quarrel. Others were of his opinion. So then we have young Dart offering to fight the whole room, and Fortescue drinking more Burgundy to steady himself. Sedley says by now the whole room was in a roar, and the most of them arguing what was to be done. Then﻿—Sedley is very fine at this point﻿—the door opened. In strolled the unwitting cause of all the turmoil: Lord Roxhythe. He was becomingly languid; he desired to know the reason of all the noise. Six people explain it to him. My lord looks round with interest. Fletcher tells him that no one will second the children. My lord is pained. He looks at Fortescue. ‘You must apologize,’ says he. ‘No,’﻿—hiccup﻿—‘Be﻿—damned an I will!’ ‘Then you must apologize,’ says my lord, turning to his secretary. Dart was not so far gone in his cups. ‘Never!’ says he. ‘Then I will apologize,’ says my lord. ‘Your pardon, gentlemen, for being the cause of so much trouble.’ Then Sedley grows incoherent. Tell me the rest, Roxhythe.”
 
 ===Chinese===
-“那想当谁的？”
 
-“我不知道——我——”
-
-“好，那就这样！不，你不许争！你除了成天闷坐在家里发愁，什么也不想干。我说了，不许这样。沃思这人，你可有不愿意的地方？”
-
-“没有。我只是对他一无所知。”
-
-“那就去谋这个位置。啊，克里斯，我求你！”
-
-“您太好了，芬妮夫人。我去谋。反正，伺候谁又有什么要紧？”
+“哦，塞德利满肚子都是这段故事！他告诉我，你那位年轻秘书礼拜四在杰里米咖啡馆同福蒂斯丘（Fortescue）赌起了钱。塞德利把两人醉后的德性描画了一番。跟着福蒂斯丘出言讥诮大罗克斯海斯，众人还没回过神来，他的脸上已经淌满了酒，小达特（Dart）半个身子探过桌面，一副狞厉的狂怒。讲到这儿塞德利自己先笑倒了，不过我听得出来，那两只小斗鸡是给人生生拽开的，达特唾沫横飞地连声讨战。看光景在座旁人看了这场面大为受用，一时间满堂大哗。福蒂斯丘——塞德利告诉我，他两条腿已经站不大稳——打着嗝儿吐出了*他那份*战书，请迪格比（Digby）给他做决斗助手。难处却在于谁也不肯卷进一场同罗克斯海斯勋爵大人作对的争吵。于是又是一阵大哗。达特请弗莱彻（Fletcher）替他出手。弗莱彻自忖还是别蹚两个孩子这摊浑水为妙。旁人也作如是想。于是我们这位小达特索性放话，要同满屋子的人挨个儿打过去，福蒂斯丘则灌下更多的勃艮第葡萄酒定神。据塞德利说，这时满屋子已是一片哄然，多数人在争辩该如何收场。然后——塞德利讲到这儿最来神——门开了。踱进来这场轩然大波浑然不觉的祸根：罗克斯海斯勋爵。他慵懒得分外得体；他想知道这满堂喧哗缘何而起。六个人抢着向他解释。爵爷兴致盎然地环视四周。弗莱彻告诉他，没人肯给这两个孩子做助手。爵爷深为痛心。他望向福蒂斯丘。‘你得道歉，’他说。‘不，’——嗝——‘我——我死也不干！’‘那么你得道歉，’爵爷说着，转向他的秘书。达特醉得还没有那么深。‘绝不！’他说。‘那么我来道歉，’爵爷道。‘诸位先生，恕罪则个，是我惹出了这许多麻烦。’说到这儿塞德利已经语无伦次。余下的讲给我听吧，罗克斯海斯。”
 
 ---
 
 ===Original===
-“There! I knew you would be sensible. And you’ll wait on him tomorrow?”
 
-“If you like.”
+Roxhythe touched his lips with his handkerchief.
 
-“I do like. And Chris—don’t wear that dress! Indeed, green becomes you not.”
-
-He smiled.
-
-“I’ll go clad in sober black.”
+“My young Chris was mighty valiant. He sneered. ‘If a glass of wine in the face is not enough,’ says he, and left an elegant pause. Fortescue caught him up. ‘No﻿—damme﻿—,’ says he. ‘I’ll fight you!’ Chris bowed. I have a fleeting suspicion that he emulates my style. ‘I am relieved,’ says he. ‘Mr. Fletcher, again I ask: will you serve me?’ Fletcher nodded. ‘Who’s to serve Fortescue?’ asks that rogue Sedley. Then they all looked uncomfortable, and shuffled. I conceived that it was time to introduce a light note. I made my best leg to Fortescue, who was hanging on to the table. ‘Sir,’ says I, ‘I shall be honoured to second you.’ He had arrived at the polite stage. He returned my bow, and managed not quite to fall over. ‘Sir,’ says he, ‘I thank you. Y﻿—You’re a﻿—g﻿—gentleman!’
 
 ===Chinese===
-“这就成了！我早知道你是明白人。那么明天你就去拜他？”
 
-“您愿意，便依您。”
+罗克斯海斯用手帕按了按嘴唇。
 
-“我正愿意。还有，克里斯——那身衣裳可别穿！说真的，绿色不衬你。”
-
-他莞尔一笑。
-
-“那我穿一身素净的黑去。”
+“我家小克里斯威武得很。他冷笑一声。‘倘若往人脸上泼一杯酒还嫌不够，’他说，随即将话头优雅地悬了一悬。福蒂斯丘接了茬。‘不——见鬼——’他说，‘我要跟你打！’克里斯一躬身。我隐隐约约疑心他在学我的做派。‘我放心了，’他说。‘弗莱彻先生，我再问一遍：您肯做我的助手么？’弗莱彻点了头。‘那谁给福蒂斯丘做助手？’那个促狭鬼塞德利问。众人顿时神色尴尬，脚底下蹭来蹭去。我觉得该是添一点轻快调子的时候了。我向扒着桌子才站得住的福蒂斯丘端端正正行了个礼。‘先生，’我说，‘能为您做助手，不胜荣幸。’他已经到了彬彬有礼的酒段。他还了我一礼，总算没有栽倒。‘先生，’他说，‘多谢。你——你是位——绅——绅士！’
 
 ---
 
 ===Original===
-“No, nor that either. Wear that nice blue coat worked with cream.”
 
-There was a slight pause.
+“My Chris was in such a rage that he was fit to slay me there and then. He turned on his heel and slammed out of the room. I went away.
 
-“Yes,” said Christopher.
+“And there the matter really ended. I was hoping for an amusing duel, but evidently Fortescue was talked to very seriously. At all events he visited me next day, all the pot-valiance knocked out of him. Odso, but he was ashamed! He had come to offer me his apologies! He had not known what he was saying; he begged I would excuse him. Then he grew very red, and told me that he could not have me as a second in the circumstances. So I sent for Chris. Fortescue was all for fighting, but I made them shake hands. That is all. My name is now safe.” He smiled a little.
 
-He did go, although against his inclination. When he arrived at Worth’s house he was ushered into the study, which was severely furnished and dark, and which looked out on to the backs of houses. Christopher shivered. A single ray of sunlight contrived to squeeze in at the window and showed a million specks of dust.
-
-The door opened. A short, middle-aged man came into the room, Christopher’s card in his hand.
+“No wonder it is the talk of town!” cried Charles. “Oddsblood, I would I had been there!” Then he became grave. After a moment he said: “Roxhythe, this Dutch war is becoming vastly distasteful to my people.”
 
 ===Chinese===
-“也不行，黑的也不成。穿那件好看的蓝外套，乳白绣色的那件。”
 
-短短的静默。
+“我家克里斯气得当场就恨不得把我宰了。他一转身，砰地摔门而去。我也走了。
 
-“好，”克里斯托弗说。
+“事情到那儿才算真的了结。我还指望有一场好玩的决斗呢，可见有人把福蒂斯丘着着实实训诫了一番。反正第二天他就登门来见我，酒壮的胆气已被敲打得干干净净。上帝的真言，他臊得无地自容！他是来赔礼道歉的！他说他当时全然不知自己讲了些什么，求我宽宥。跟着他脸涨得通红，说事已至此，不敢劳动我做他的决斗助手。于是我差人去请克里斯。福蒂斯丘满心还是要打，我叫他们握了手。就这么回事。我的名声如今稳当了。”他微微一笑。
 
-他到底去了，虽然心里老大不情愿。到了沃思府上，他被引进书房：陈设刻板森然，光线晦暗，窗外望出去正对人家的后墙。克里斯托弗打了个寒噤。一缕日光千方百计从窗口挤进来，照出亿万点浮尘。
-
-门开了。一个矮矮的中年人走进屋来，手里捏着克里斯托弗的名帖。
+“难怪满城都拿它当谈资！”查理嚷道。“上帝的血，我真恨不能当时在场！”跟着他神色一沉。过了一会儿他说：“罗克斯海斯，这场荷兰战争，我的百姓眼看着越来越厌恶了。”
 
 ---
 
 ===Original===
-“Mr. Dart?” The voice was fussy, slightly peevish.
 
-Christopher bowed.
+Roxhythe was amused.
 
-Sir Richard clasped his hand.
+“Now what ails you?” demanded Charles. “Is it a laughing matter?”
 
-“Yours is an old name. I knew your father. A most noble gentleman.”
+“Certainly not. I laughed at the sudden change of topic. And have you but just discovered that the people do not like it?”
 
-Again Christopher bowed.
+“No. They grow hot. What is more to the point is that the Commons also grow hot. I think I must have a respite.”
 
 ===Chinese===
-“达特先生？”那嗓音琐碎劳叨，微含愠意。
 
-克里斯托弗一躬身。
+罗克斯海斯觉得好笑。
 
-理查德爵士双手握住他的手。
+“你这又犯了什么毛病？”查理喝问。“这是好笑的事么？”
 
-“府上是旧族。我认得令尊。极高尚的一位绅士。”
+“自然不是。我笑的是话题转得太陡。再说，百姓不喜欢这场仗，您这是才发觉么？”
 
-克里斯托弗又是一躬。
+“不是。百姓的火气一天旺过一天。更要紧的是，下议院也热起来了。我想我总得歇一口气。”
 
 ---
 
 ===Original===
-“Yes. Well, will you be seated? Oh, there are papers on the chair! Allow me!” He cleared the documents on to the table. Christopher thanked him.
 
-Worth sat down at the writing-table and rested his arms on it.
+“How?”
 
-“Lady Frances Montgomery advised me of your coming today. A charming lady! Charming!”
+“I have had enough of Parliament,” said Charles, looking at him. “For the present.”
 
-Christopher suppressed a smile. Evidently Fanny had exerted herself to captivate Sir Richard.
-
-Worth came back to earth.
+“Prorogation!” smiled Roxhythe. “I admire your consummate daring, Sir.”
 
 ===Chinese===
-“好。嗯，请坐可好？哦，椅子上搁着文件！容我挪开！”他把文件拢到了桌上。克里斯托弗道了谢。
 
-沃思在写字桌前坐下，两臂支在桌上。
+“怎么个歇法？”
 
-“弗朗西丝·蒙哥马利夫人预先见告，说您今日来访。一位迷人的夫人！迷人极了！”
+“议会我已看够了，”查理望着他说。“暂且。”
 
-克里斯托弗忍住了笑。芬妮显是花过一番心思，去迷住这位理查德爵士的。
-
-沃思这才回过神来。
-
----
-
-===Original===
-“Charming, yes. I understand you have been secretary to my Lord Roxhythe?”
-
-“I have had that honour, Sir Richard, for nine years.”
-
-“Well, well! May I ask why you left him? Do not think me impertinent! But it is just as well to know everything, is it not?”
-
-This was almost amusing. Worth was indeed a contrast to Roxhythe. Christopher found himself thinking of another interview that had taken place at eleven at night in rooms overlooking the river. How typical of my lord that was!
-
-“Er—certainly, sir. I left because I wanted a change. He will speak for me, I know.”
-
-===Chinese===
-“迷人，不错。我得知你做过罗克斯海斯勋爵大人的秘书？”
-
-“这份荣幸是我的，理查德爵士——整整九年。”
-
-“哦，哦！可否问一声，你为何离开了他？别当我多事！不过凡事打听个明白总是好的，是不是？”
-
-这几乎有些可笑。沃思同罗克斯海斯确确实实是两个极端。克里斯托弗不由得想起另一次会面：夜里十一点钟，在一处俯临河水的屋子里。那才真是爵爷的作风！
-
-“呃——当然，先生。我离开是因为想换一换。他会替我说话的，我知道。”
-
----
-
-===Original===
-“Ah, yes, yes, of course! That is excellent. You understand that this is rather different work from what you have been accustomed to?”
-
-“Yes, sir.”
-
-“Don’t think that I mean to infer that you are not capable of undertaking it! But I think it would be a great change. Is that not so?”
-
-“Yes, sir. I have done little save manage the affairs of my lord’s estate.”
-
-“Just as I thought. Exactly. No matter. Of course I need hardly say this to James Dart his son, but great discretion would be required of you an you worked for me. Here we handle State affairs which must not be talked of.”
-
-===Chinese===
-“啊，是，是，自然！那再好不过。你可明白，这份差事同你素来做惯的颇不相同？”
-
-“是，先生。”
-
-“别当我是在暗示你胜任不了！只是我想，这于你是个大变动。是不是？”
-
-“是，先生。除了替爵爷经管田庄事务，我没做过什么。”
-
-“果然如我所料。正是。不打紧。自然，这话对詹姆斯·达特（James Dart）之子几乎不消说得，可你若在我手下当差，便少不得要万分谨慎。我们这里经手的是国家大事，绝不可与外人道。”
-
----
-
-===Original===
-“I understand that, sir.”
-
-“Ah, yes, yes, naturally. I am sure that you would prove discreet. You said, I think, that Lord Roxhythe would speak for you?”
-
-“I did.”
-
-“Yes. You’ll forgive me, Mr. Dart, but I marvel that you stayed so long in his service.”
-
-Christopher stiffened.
-
-===Chinese===
-“这个我明白，先生。”
-
-“啊，是，是，自然。我相信你会证明自己是谨慎的。方才你好像是说，罗克斯海斯勋爵肯替你说话？”
-
-“我是这么说来着。”
-
-“好。恕我直言，达特先生，你在他手下竟待了这么久，我不免纳罕。”
-
-克里斯托弗身子一僵。
-
----
-
-===Original===
-“Indeed, sir?”
-
-“I had thought that James Dart his son would not have been in the company of such as Roxhythe.”
-
-“Sir, I think it as well to tell you that Lord Roxhythe commands my highest regards.”
-
-“Dear, dear! Of course he has great fascination. I have heard of it. A powerful man.”
-
-“Very,” said Christopher.
-
-===Chinese===
-“是么，先生？”
-
-“我一向以为，詹姆斯·达特之子当不致同罗克斯海斯这等人厮混。”
-
-“先生，我认为还是直言相告的好：罗克斯海斯勋爵受我最高的敬重。”
-
-“啧，啧！他自有极大的魔力，我有所耳闻。一位有权势的人物。”
-
-“极有权势，”克里斯托弗道。
-
----
-
-===Original===
-“Forgive me again, but do you realize that the atmosphere of my house is very different from Lord Roxhythe’s?”
-
-Christopher glanced round the untidy room.
-
-“Yes,” he said. The faintest of smiles flickered across his mouth.
-
-“I live very quietly. I fear I am no brilliant courtier. I am but a patriot. I do trust you are not imbued with Lord Roxhythe his views.”
-
-“I regret, sir, I cannot tell you what are his views.”
-
-===Chinese===
-“再次恕罪，可你可想见，寒舍的风气同罗克斯海斯勋爵府大不相同？”
-
-克里斯托弗环顾了一下这间邋遢的屋子。
-
-“想见，”他说。一丝极淡的笑影在他嘴边闪了一下。
-
-“我过得十分清静。我怕自己算不得风光的廷臣。我不过是个爱国者。我切实指望你没有沾上罗克斯海斯勋爵那一套见解。”
-
-“抱歉，先生，他的见解如何，我无可奉告。”
-
----
-
-===Original===
-“That is very well, very well. And so you desire to fill the post of secretary to me?”
-
-Christopher sighed.
-
-“That is my desire, sir.”
-
-“Yes. Well, Mr. Dart, I will not disguise the fact that good—above all discreet—secretaries are not easily come by these days. Your name stands greatly in your favour. And of course Sir Jasper Montgomery’s recommendation is sufficient. With your permission I will write to Lord Roxhythe. And then, if you are agreeable, I should suggest a week’s trial.”
-
-“Very well, Sir Richard. I shall try to satisfy you.”
-
-===Chinese===
-“很好，很好。那么说，你是想充任我的秘书了？”
-
-克里斯托弗叹了口气。
-
-“我正是此意，先生。”
-
-“好。嗯，达特先生，我不瞒你说：如今得力的——尤其是谨慎的——秘书，可不是轻易寻得着的。你的家名于你大有裨益。贾斯珀·蒙哥马利爵士的荐举自然一言足矣。得你允准，我便致函罗克斯海斯勋爵。而后，你若同意，我提议先试用一星期。”
-
-“好的，理查德爵士。我当尽力使您满意。”
-
----
-
-===Original===
-“Of course, of course! Let me see—have you not an elder brother?”
-
-“Roderick, sir. He is with the Prince of Orange.”
-
-“Is that so? Very interesting to be sure. Though we cannot afford to lose good patriots in these times.”
-
-Christopher rose.
-
-“Roderick has been with the Prince for many years, sir. He is very devoted.”
-
-===Chinese===
-“自然，自然！我想想看——你有一位兄长，不是么？”
-
-“罗德里克，先生。他在奥兰治亲王麾下效力。”
-
-“是么？着实有趣。只是当今时世，好的爱国者我们损失不起啊。”
-
-克里斯托弗立起身来。
-
-“罗德里克跟随亲王已多年了，先生。他极为忠诚。”
-
----
-
-===Original===
-“Ah yes, naturally. A remarkable young man, is he not? Remarkable.” He ushered his visitor out.
-
-Christopher walked slowly down Bishopsgate Street. Suddenly he laughed mirthlessly, and his hand clenched on his glove. What a fool he was not to return to Roxhythe! Why should he enter the service of this uncongenial man? Why should he not go to his master and beg to be allowed to come back? But he knew that he would never do that. A fool he might be, but he knew that he was acting rightly. He thought how Roxhythe would have enjoyed the interview with Worth, and laughed again. There swept over him an overwhelming longing to see that tall, graceful figure again, to hear the lazy voice, to feel the pressure of those tapering fingers. He walked on, biting his lip.
-
-Two days later came a letter from Roxhythe. Christopher’s hands trembled as he broke the seal.
-
-===Chinese===
-“啊，是，自然。一位出众的青年，是不是？出众。”他把客人送出门去。
-
-克里斯托弗沿着主教门大街（Bishopsgate Street）缓缓地走。忽然他惨然一笑，攥着手套的手扣紧了。不回罗克斯海斯那里去，他是多傻！何苦投入这么一个气味不投的人手下当差？何苦不去他的主人跟前，求他容自己回去？可他知道，他断断不会那样做。傻瓜他或者算得上，但他知道自己行事不错。他想到罗克斯海斯若看见这场同沃思的会晤该多么受用，又笑了。一股铺天盖地的渴慕涌遍全身——再望一望那颀长优美的身影，再听一听那懒洋洋的嗓音，再感觉一回那几根纤细指尖的按握。他咬着嘴唇走下去了。
-
-两天之后，罗克斯海斯来了一封信。克里斯托弗拆火漆封缄时，两手发着颤。
-
----
-
-===Original===
-> “**My Deare Chris.**—Who in God’s Name is Worth? Some Psalm-singing Puritan, I’ll be bound. Eschew his Company. I spoke of you Very Highly, though I was minded to Malign you when I saw who your Future Master was to be.
-> “My secretary is a Fool. I implore you to take Pity on me. Or if Ye will not, at least Visitt me Some Day.—**Roxhythe**.”
-
-===Chinese===
-> “**我最亲爱的克里斯**——看上帝的份上，这个沃思究竟是哪一号人物？保管又是个唱圣诗的清教徒。切莫与他往来。论到你，我原是把你揄扬得至高至重的，只是待一见你未来的东家是何等样人，倒存心要糟蹋你几句了。
-> “我的秘书是个蠢材。我求你垂怜于我。你若执意不肯，至少拣个日子来瞧瞧我。——**罗克斯海斯**”
-
----
-
-===Original===
-Christopher folded the missive tenderly and slipped it into his pocket. Every nerve urged him to go to Roxhythe who wanted him, but his will held him back. Once in my lord’s presence the spell would be cast over him again, and all the old agony would return.
-
-He answered the letter at length, and told my lord that as yet he could not face an interview. He assured Roxhythe of his undying affection. It was a pathetic, wistful letter that tried hard to be cheerful.
-
-My lord read it and laid it aside.
-
-“A pity,” he reflected. “He was so much more restful than this dolt.”
-===Chinese===
-克里斯托弗温柔地把信笺折起，收进口袋。他周身的神经都在催他奔到要他的罗克斯海斯跟前去，可他的意志拉住了他。只消一立在爵爷面前，那道魔咒便会重新罩下，旧日的百般苦痛也将卷土重来。
-
-他回了一封长长的信，告诉爵爷，他眼下还不敢面对一场会面。他向罗克斯海斯保证自己的爱慕至死不渝。那是一封凄惶惆怅的信，却竭力装出欢容来。
-
-爵爷读罢，把信搁在了一旁。
-
-“可惜，”他忖道。“比起这个蠢材，他可叫人省心多了。”
+“休会！”罗克斯海斯含笑道。“陛下这手炉火纯青的胆量，我佩服之至。”
 
 ## II The Husband / 丈夫
 
@@ -20807,631 +20570,868 @@ Roxhythe nodded. He watched Christopher go out of the room. Then he picked up hi
 ## Book
  IV The One Part
 
-## Book IV The One Part / 第四部 其中之一
+## Book III Quo Vadis? / 第三部 何去何从？
 
-## I Whitehall / 白厅
+## I The New Master / 新主人
 
 ===Original===
+In April of 1677 Christopher left Roxhythe after nine long years and took rooms in Cheapside. After the first struggle he seemed to sink into a state of apathy. He hardly stirred from his rooms and he received no one. At present he was living in some horrible nightmare; he could not even now realise all that had happened.
 
-“Never was there a man so beset!”
+In May of the same year Lady Frances returned from Scotland where she had been staying. She made her curtsey to the King at Whitehall and stayed by his side for some time, laughing and talking with him in a reminiscent vein. After that she exchanged frivolities with Lord Buckhurst. It was at that moment that Roxhythe appeared on the scene.
 
-Roxhythe looked amusedly across at his master.
-
-“Was there not, Sir?”
-
-“Never.” Charles spoke gloomily. “I swear I do not know why ever I came back to such an importunate, ungrateful people.”
-
-They were in the King’s private closet. It was late autumn and chilly. A fire burned in the wide grate and the room was stuffy. One was aware of the presence of dogs.
+He stood for some while by the King, but presently he perceived his cousin and came across the room towards her.
 
 ===Chinese===
+1677 年四月，克里斯托弗在漫长的九年之后离开了罗克斯海斯，在齐普赛街（Cheapside）赁屋住下。头一阵挣扎过后，他仿佛沉入了一种麻木呆滞的状态。他几乎足不出户，也不见任何来客。此刻他还活在一场可怕的梦魇里；直到如今，他仍不能明白已发生的一切究竟是怎么回事。
 
-“从没有一个男人如此四面受逼！”
+同年五月，弗朗西丝夫人（Lady Frances）从她小住的苏格兰回来。她在白厅向国王行过屈膝礼，便在国王身边待了一阵，同他笑着谈着，叙一番旧话。随后她又同巴克赫斯特勋爵（Lord Buckhurst）打趣调笑起来。就在那一刻，罗克斯海斯来到了眼前。
 
-罗克斯海斯（Roxhythe）饶有兴味地抬眼望向他的主上。
-
-“难道不是么，陛下？”
-
-“从来没有。”查理（Charles）郁郁地说。“我对天起誓，实在不明白自己当初干吗要回到这么一帮纠缠不休、忘恩负义的臣民中间来。”
-
-两人正在国王的私人密室里。时值深秋，天气清寒。宽大的炉膛里燃着火，屋里却气闷得很。叫人感觉得到，这屋里还有几条狗。
+他在国王身边站了一会儿，不多时瞥见了他的表妹，便穿过屋子朝她走来。
 
 ---
 
 ===Original===
+Lady Frances gave him her hand.
 
-Charles crossed his legs and went on speaking.
+“Well, David!” She eyed Lord Buckhurst with her head on one side. “Dear me, Charles, I believe Lady Finchley wants you!”
 
-“They would not have my Declaration of Indulgence; they insisted on an act which should prevent Catholics from holding office under the Crown. So I let them have their Test Act, thus enraging my brother. I thought to have some peace. But no. Clifford resigns his office because he cannot subscribe to the Test. And now they clamour and debate over James his second marriage. *Mordieu*, what a thing it is to be King!” He sighed.
+He laughed in answer to her twinkling glance.
 
-“The Duke would do well to consider,” said Roxhythe. “A marriage with the Catholic Mary of Este will only serve to gain him more unpopularity.”
+“Which means that you do not? Very well! I’ll go!” He strolled off to join Killigrew.
 
-“So I think. Next the Commons will demand his exclusion from the succession. I see it coming very plainly. He is so unwise.﻿ ﻿… And he was a damned good admiral,” he added with another sigh. “Odso! It meant so little. He might have been as Catholic as he pleased to himself if only he would have conformed outwardly to the Test. However, he’d none of it, and gave up his post. And now he is so chafed and irritable that he plagues all and sundry and affects them against him. He won’t listen to my sage counsel; he goes his own foolish way. I know the Commons will demand his exclusion sooner or later. And then what’s to do?”
+Lady Frances smiled up at Roxhythe.
 
 ===Chinese===
+弗朗西丝夫人向他伸出手去。
 
-查理跷起腿，继续说道。
+“哟，大卫！”她偏着头，眼睛打量着巴克赫斯特勋爵。“哎呀，查尔斯，我瞧芬奇利夫人（Lady Finchley）要找你呢！”
 
-“他们不肯领受我的《信教自由宣言》；偏要坚持立一道法案，好教天主教徒永远不得在王权之下做官。于是我遂了他们的愿，任他们去立那部《宣誓法案》，就此把我弟弟惹翻了。我原指望从此可以清净几天。可是不。克利福德（Clifford）不肯在《宣誓法案》上署名，辞官去了。如今他们又围着詹姆斯（James）的第二次婚事嚷嚷不休、争辩不止。*Mordieu*——我的老天，做国王原来是这么回事！”他叹了口气。
+他一笑，算是回答她那闪光的斜睨。
 
-“约克公爵（Duke of York）还是好生思量为妙，”罗克斯海斯说。“同信天主教的埃斯特的玛丽（Mary of Este）结亲，只会叫他更加不得人心。”
+“这就是说，你并不想要我？好得很！我走便是！”他信步走开，找基利格鲁（Killigrew）去了。
 
-“我也这么想。下一步，下议院就要要求把他排除出王位继承之列了。这事我看得分明。他太不明智。……他原本还是个顶呱呱的海军统帅呢，”他又叹一口气，补上一句。“上帝的真言！那其实算不得什么。只要他表面上肯遵着《宣誓法案》行事，私底下爱做天主教徒就随他做去。可他偏不依，索性连职衔也辞了。如今他满腹懊恼、性子暴躁，搅得人人不得安宁，惹得个个同他作对。我那些金玉良言他一概不听，一味走他那条蠢路。我知道，下议院迟早要要求褫夺他的继承权。到了那一步，可怎么办呢？”
+弗朗西丝夫人仰起脸，朝罗克斯海斯微笑。
 
 ---
 
 ===Original===
+“Charles is very charming, is he not?” she said. “Sit down, David. How are you?”
 
-Roxhythe knew that on this one point his master was likely to remain adamant. He had some affection for his brother.
+“The same as ever,” he answered. “And you?”
 
-“I really don’t know, Sir. I doubt you’ll manage to confound the Commons when that time comes﻿—if it comes.”
+“How do I look?” she parried.
 
-“Oh, it will come, sure enough, unless he mends his ways, which he will not.”
+“Marvellous!” he said lazily.
 
-“Then you will skilfully circumvent the Commons,” smiled Roxhythe.
+“Then that is how I feel. How is Chris?”
 
 ===Chinese===
+“查尔斯这个人很有魅力，是不是？”她说。“坐吧，大卫。你好吗？”
 
-罗克斯海斯深知，单在这一桩事上，他的主上多半是断不会松口的。他对那位兄弟毕竟怀有几分手足之情。
+“老样子，”他答道。“你呢？”
 
-“我真说不上来，陛下。只怕真到那一天——倘若真有那一天——您也未必驳得下议院哑口无言。”
+“你瞧我模样如何？”她挡了回去。
 
-“哦，那一天准会来，千真万确，除非他改弦更张——而他是决计不肯改的。”
+“好得很！”他懒洋洋地说。
 
-“那么陛下自会巧妙地绕开下议院，”罗克斯海斯微笑道。
+“那么我心里也正如此。克里斯怎么样？”
 
 ---
 
 ===Original===
+My lord regarded the rosettes on his shoes.
 
-“But what unpleasantness! What fatigue!” said Charles. “I was not born for this strenuous life.” He shut his eyes wearily. Then he opened them again. “David, I am satiated with Ashley.”
+“I really don’t know. He has left me.”
 
-Ashley now led the Cabinet.
+Lady Frances gasped.
 
-Roxhythe laughed softly.
+“Left you? Christopher? Good gracious, Roxhythe, what has happened?”
 
-“You were like to be that, Sir. ’Tis a dull dog.”
+“We had a difference of opinion and he decided that our ways lay apart.”
 
 ===Chinese===
+爵爷端详起自己鞋上的缎结花来。
 
-“可这是何等的不痛快！何等的劳乏！”查理说。“我不是为这种操劳的营生而生的。”他倦怠地阖上眼，随即又睁开。“大卫（David），阿什利（Ashley）叫我腻味透了。”
+“我还真不知道。他离开我了。”
 
-如今内阁操于阿什利之手。
+弗朗西丝夫人倒抽了一口气。
 
-罗克斯海斯低低地笑了。
+“离开你？克里斯托弗？我的天，罗克斯海斯，这是出了什么事？”
 
-“您这是迟早的事，陛下。他本是条闷狗。”
+“我们起了一场争执，他便认定我们的路数该各走各的了。”
 
 ---
 
 ===Original===
+Lady Frances to some extent recovered her composure. She laid a compelling hand on his arm.
 
-“My dear David, ’tis the wickedest dog in Christendom﻿—all on a sudden. He must go.” He said this quite calmly.
+“Roxhythe, you must have shown yourself very vile! I insist on knowing everything!”
 
-“Very well,” said Roxhythe. “Though I mislike the idea of Ashley’s hand against us.”
+“I am sorry to have to disappoint you, my dear. Suffice it that we agreed to part.”
 
-“I cannot help it. He must go. He opposes me at every turn while pretending to aid me.”
+“It does not suffice! Something terrible must have happened to induce Chris to leave you.”
 
-“And so?”
-
-“And so I have another man in mind.” Charles looked at him quizzically.
+“No, not at all.”
 
 ===Chinese===
+弗朗西丝夫人多少镇定了下来。她伸一只手按住他的胳膊，带着不容抗拒的意思。
 
-“我亲爱的大卫，他一转眼又成了基督教世界头一号恶毒的狗。他得走。”他说得极是平静。
+“罗克斯海斯，你准是把自个儿表现得下作极了！我非要问个一清二楚不可！”
 
-“好吧，”罗克斯海斯说。“只是想到要叫阿什利掉转头来对付我们，我心里不大乐意。”
+“很遗憾，只好叫你失望了，亲爱的。只消知道我们议定了分手，也就尽够。”
 
-“我也无可奈何。他必须走。他事事跟我作对，表面上却装作扶助我的样子。”
+“这尽不了够！必定是出了什么可怕的事，才会叫克里斯离开你。”
 
-“那么？”
-
-“那么我心里已另有了一个人选。”查理带着探询的神气望着他。
+“没有，全然没有。”
 
 ---
 
 ===Original===
+“Roxhythe, do not play with me! He is—disillusioned?”
 
-“I might guess his name, Sir,” drawled the favourite.
+“Thoroughly.”
 
-“You might, Davy, but I think none other would.”
+“He knows that you are not—so idle?”
 
-“Perhaps not. Doth he hail from Yorkshire?”
+My lord raised his brows.
 
-Charles nodded.
+“Oh, pho! You know very well that I see through your pose! Others may be blind, but I am not. You are the King his man.”
 
 ===Chinese===
+“罗克斯海斯，别耍弄我！他这算是——幻梦醒了？”
 
-“他的名字臣兴许猜得着，陛下，”宠臣拖长了声调说。
+“醒了个透。”
 
-“你兴许猜得着，达维（Davy），可我看旁人就未必了。”
+“他知道你并不是——当真那么闲散？”
 
-“也许未必。他可是约克郡（Yorkshire）人氏？”
+爵爷挑起了眉毛。
 
-查理点了点头。
+“啐，得了！我看得穿你那副伪装，你自己一清二楚！别人或许眼瞎，我不瞎。你是国王的人。”
 
 ---
 
 ===Original===
+“Is not this a rather public spot wherein to discuss such matters?”
 
-“If you ever go over to the opposition, Davy, I shall be undone. You would foresee all my intentions. Do you like my choice?”
+“Has Chris found out?”
 
-“Osborne,” pondered Roxhythe. “A tool. Therefore untrustworthy.”
+“Why not ask him?”
 
-“I had thought of that. He must be bribed.”
-
-“So others may think.”
-
-“Davy, why will you always play the pessimist? You try your best to dishearten me!”
+“I shall! Have no fear of that! But I want it from your lips. Oh, come, David! I too have lived in intrigue; I am not blameless myself. Chris discovered that you were plotting?”
 
 ===Chinese===
+“在这儿——大庭广众的场合——谈论这等事，怕不甚相宜吧？”
 
-“达维，你哪天要是投到反对派那边去，我就完了。我的心思你全能料在头里。我这一个人选，你喜欢么？”
+“克里斯发觉了？”
 
-“奥斯本（Osborne），”罗克斯海斯沉吟道。“一件工具。所以靠不住。”
+“那怎么不去问他？”
 
-“这个我也想到了。那就得收买他。”
-
-“旁人也会这么想。”
-
-“达维，你怎么偏要老是扮那扫兴的悲观派？你存心叫我灰心！”
+“我自然要问！这一点你放心！可我要亲耳听你说的。哦，行了，大卫！我也在阴谋堆里泡过，我自己也说不上干净。克里斯发觉了你在搞密谋？”
 
 ---
 
 ===Original===
+“Something of the sort!”
 
-My lord rose, and walked over to the window.
+“And so he left you? No, that is not enough. You used him?”
 
-“My heart’s not in it, Sir.”
+“You should have been born a man, my dear.”
 
-Charles stirred uneasily.
+“My mother knew better. Did you use Christopher?”
 
-“In what, Roxhythe?”
-
-“In all this bribing and duping and double-dealing.”
-
-“Why, David, do you then yearn to tread the straight and narrow path?”
+“You weary me,” said Roxhythe. “You were never wont to do that. I did use him.”
 
 ===Chinese===
+“差不多是这一类的事！”
 
-爵爷起身，踱到窗前。
+“于是他就走了？不，不止如此。你利用了他？”
 
-“我的心不在这上头，陛下。”
+“你呀，真该托生成个男人，亲爱的。”
 
-查理不安地动了动身子。
+“我母亲可比这明白。你到底利用了克里斯托弗没有？”
 
-“不在什么上头，罗克斯海斯？”
-
-“不在这一套收买、诓骗、两面三刀里头。”
-
-“咦，大卫，这么说你倒是向往起那条又直又窄的正路来了？”
+“你叫我腻烦了，”罗克斯海斯说。“你从前从不曾这样。我的确利用了他。”
 
 ---
 
 ===Original===
+“Then you are utterly without a heart, without shame! You are loathsome!” said my lady vehemently.
 
-Roxhythe stood silent, gazing out of the window. There was a hint of bitterness in the cool eyes; even a little sadness.
+“You always knew that I had no heart. Shame is an unknown quantity. But as to loathsome … h’m!”
 
-Charles studied his profile concernedly.
+“It is true. Oh, David, why did you do it?”
 
-“What is it, Davy?” he asked gently.
+“I forget. There was a reason.”
 
-Roxhythe smiled.
+“For heaven’s sake don’t be flippant!” she snapped. “Where is Christopher?”
 
 ===Chinese===
+“这么说你是全然没有心肝，也没有廉耻！你真可憎！”夫人激切地说。
 
-罗克斯海斯默然立着，凝望窗外。那双清冷的眼睛里透出一丝苦涩，甚而还有一点哀伤。
+“没有心肝，你向来知道。廉耻为何物，我素来不懂。至于可憎么……嗯！”
 
-查理忧心地端详他的侧影。
+“倒是不假。哦，大卫，你为什么要这样？”
 
-“怎么了，达维？”他柔声问。
+“我忘了。总归是有个缘故的。”
 
-罗克斯海斯微微一笑。
+“看在老天份上，别油嘴滑舌！”她抢白道。“克里斯托弗在哪儿？”
 
 ---
 
 ===Original===
+“In rooms. 94, Cheapside.”
 
-“I was just thinking, Sir. Perhaps we were happier in the old days, across the water.”
+“I shall tell him to visit me. Perhaps he will be more explicit!”
 
-“We plotted then and bribed,” said Charles quickly.
+“I doubt it.” My lord smiled insufferably.
 
-“It was rather different. Then we were a few against the world. We had only ourselves to think of. Now we have the whole of Britain depending on us, and we plot and trick, and lower her honour.”
+“We shall see. I suppose you have killed his love for you?”
 
-“Davy, I do her no harm! Surely you have seen that? You did not like the Treaty of Dover, but what ill has come of it?”
+“On the contrary.”
 
 ===Chinese===
+“赁了屋子住。齐普赛街 94 号。”
 
-“我不过在想，陛下。从前隔着海的那些旧年月，我们兴许更快活些。”
+“我要他来见我。或许他肯说得爽利些！”
 
-“那时节我们也密谋、也行贿，”查理急忙说。
+“我瞧未必。”爵爷笑得叫人受不了。
 
-“那却大不一样。那时我们几个人同全世界对抗，心里只装着自己。如今整个不列颠都指望着我们，我们却依旧密谋使诈，败坏她的名誉。”
+“走着瞧吧。想必你把他对你的爱恋已经杀死了？”
 
-“达维，我没有害她！这你总该看得出？《多佛尔条约》（the Treaty of Dover）你不喜欢，可它到底招来了什么祸殃？”
+“恰恰相反。”
 
 ---
 
 ===Original===
+“Do you mean to say that Christopher still adores you?”
 
-Roxhythe shrugged.
+“I believe so.”
 
-“Naught save the lowering of the King his honour.”
+“And you sit there and tell me that in that calm, disinterested way! Roxhythe, I have never found you less to my taste!”
 
-Charles bit his thick underlip.
+He looked into her flashing eyes. She was sitting very straight.
 
-Roxhythe continued, in that same level, passionless voice.
+“Well, my dear, there is a remedy.” He rose. “Pray give me leave!”
+
+She nodded angrily. My lord strolled back to the King.
 
 ===Chinese===
+“你的意思是说，克里斯托弗至今还把你崇拜得五体投地？”
 
-罗克斯海斯耸了耸肩。
+“我想是。”
 
-“无非是国王的荣誉跌了几分，仅此而已。”
+“你就那么坐着，拿那副平静而事不关己的腔调讲给我听！罗克斯海斯，你从没有像今天这样叫我倒足胃口！”
 
-查理咬住厚厚的下唇。
+他直望着她那双怒火闪亮的眼睛。她坐得笔直。
 
-罗克斯海斯用同样平直、不带激情的声调继续说道。
+“呃，亲爱的，这病有药可医。”他站起身来。“请容我告退！”
+
+她气冲冲地点了点头。爵爷踱回国王身边去了。
 
 ---
 
 ===Original===
+Next day a note was brought to Christopher. The serving-maid bore it up to his room.
 
-“I believe I have a desire to run straight once more, Sir. Sometimes I think I would give much to be with my regiment again﻿—no intriguer, but just a soldier.”
+Christopher was trying to write to his brother. The task was a difficult one. It was hard to acknowledge himself to have been in the wrong throughout.
 
-“David!” The King’s eyes were full of pain. “You think that?”
+The serving-maid gave a sniff and proffered the note. When he saw Lady Frances’ handwriting a little colour came to Christopher’s pale cheeks and he tore the letter open. It was very short.
 
-The smile crossed Roxhythe’s lips again.
-
-“Until I remember you, Sir.”
+> “Deare Chris.—Come and See me this After Noon.—**F. M.**”
 
 ===Chinese===
+第二天，一封短简送到了克里斯托弗手上。女仆把它送上了楼来。
 
-“我想我巴望再行得端正一回，陛下。有时我想，若能重回我的团队，我情愿付出大得多的代价——不做阴谋家，只做一个兵。”
+克里斯托弗正试着给他哥哥写信。这差事好生艰难。要自认从始至终一概是错，谈何容易。
 
-“大卫！”国王眼里满是痛惜。“你当真这么想？”
+女仆抽了抽鼻子，把短简递上前来。一见是弗朗西丝夫人的笔迹，克里斯托弗苍白的两颊浮起一丝血色，他把信拆开了。信很短。
 
-笑意又掠过罗克斯海斯的唇边。
-
-“直到我想起陛下。”
+> “亲爱的克里斯——今日午后请来见我。——**弗·蒙**”
 
 ---
 
 ===Original===
+“Do they await an answer?” asked Christopher.
 
-The King flung out his hand.
+“No, sir.” The girl twisted her apron between her fingers and giggled a little for no better reason than that she admired him. “The footman went away at once.”
 
-“Ah!﻿—and then?”
+“Thank you.”
 
-“And then I know that had I to choose again I would follow you.” He came back to the King’s chair, and knelt. “Don’t let this distress you, Sir. These are but idle regrets, that are not even regrets. I am your man until I die, or until I fall.”
-
-Charles’ hand was on his shoulder.
+The maid departed, clattering across the floor in shoes two sizes too large for her. She was something of a contrast to the well-trained lackeys at Bevan House.
 
 ===Chinese===
+“要等回话么？”克里斯托弗问。
 
-国王猛地伸出一只手来。
+“不等，先生。”姑娘把围裙在指间绞来绞去，咯咯笑了两声——没什么别的缘故，不过因为瞧着这位先生喜欢。“听差放下信就走了。”
 
-“啊！——然后呢？”
+“多谢。”
 
-“然后我就明白，倘使再叫我选一回，我仍旧要追随您。”他回到国王的椅前，屈膝跪下。“别为这个难过，陛下。这些不过是些无聊的憾意，连憾都算不上。我是您的人，直到我死，或者直到我倒下。”
-
-查理的手落在他肩上。
+女仆去了，一双大了两号的鞋把地板踩得咯噔咯噔响。比起贝文府里调教有素的跟班，她总算得是另一路人物。
 
 ---
 
 ===Original===
-
-“Roxhythe, what is this talk of falling?”
-
-“I hardly know, Sir, save that no man trusts my word. They suspect my every movement. Because of the Dover treaty, which they guess at.”
-
-“Can you think that I would ever desert you?”
-
-“Not I, Sir. I am turned pessimist today. I do crave your pardon.”
+That afternoon Christopher surveyed his many suits deliberately. If he was to wait on Lady Fanny he must be carefully dressed. At the back of the cupboard hung a brown velvet suit, heavily laced with gold. Christopher fingered it dreamily. He had worn this coat last when he had returned from Flanders. … Then there was the blue cloth with its cream facings. That had been bought for a garden-party at Lady Pommeroy’s house. Roxhythe had worn apricot velvet. … He put it back slowly. The lilac velvet? No. … That had been his summer suit down at Bevan last year. … The grey cloth with the pale blue ribbons? … Not that. Roxhythe had approved of that dress. What was it he had said? … Almost roughly Christopher thrust it back into the cupboard. From its depths he drew a green coat laced with silver. He had seldom worn this, thinking it ugly. Well, it should be worn now. He shut the cupboard.
 
 ===Chinese===
-
-“罗克斯海斯，说什么倒下不倒下的？”
-
-“我也说不大清，陛下，只是没有一个人信我的话。我的一举一动他们都疑。都为那份多佛尔条约——他们猜也猜着了。”
-
-“莫非你以为我有朝一日会撇下你？”
-
-“我可不这么想，陛下。我今天变成悲观派了。恳请您恕罪。”
+那天下午，克里斯托弗把自己的许多套衣裳细细检点了一番。既要去拜望芬妮夫人，穿戴着务必考究。柜子深处挂着一套棕色天鹅绒装，金线花边镶得密密实实。克里斯托弗恍恍惚惚地拿指头摩挲它。上一回穿这身外套，还是他打佛兰德（Flanders）回来那趟。……再有便是那套蓝呢装，镶着乳白的边。那是为着波莫罗伊夫人（Lady Pommeroy）府上的游园会置办的。罗克斯海斯那天穿的是杏色天鹅绒。……他慢慢把它放回原处。淡紫的那套天鹅绒？不。……那是去年在贝文乡间度夏时的衣裳。……灰呢配淡蓝缎带的那件？……别穿它。罗克斯海斯夸过那身衣裳。他说的是句什么来着？……克里斯托弗近乎粗暴地把它塞回柜子里去。他从柜底拖出一件镶银线的绿外套。这衣裳他难得上身，嫌它丑。也罢，如今就该穿它。他关上了柜门。
 
 ---
 
 ===Original===
+An hour later he was ushered into Lady Fanny’s boudoir.
 
-Charles pressed his shoulder. He was troubled.
+Frances looked up quickly, scanning his face as he made his leg. She was shocked at the change that had taken place. There was no sparkle in his eyes, no colour in his face. He had aged extraordinarily since last she had seen him.
 
-“Regrets﻿—regrets. I did not think you had any, Roxhythe.”
+“My very dear Chris!” She came forward, hands outstretched.
 
-My lord rose, shaking back the heavy curls of his peruke.
+He took them in his.
 
-“Nor have I, Sir. ’Tis the autumn dampness has entered my bones. Forget it! I chose long ago which path I should tread, and I’ve no regrets. I would not lose your friendship for all the world.”
+“How kind of you to invite me, Lady Frances! I did not know you were in town.” His voice was graver than of old.
 
 ===Chinese===
+一个钟头后，他被引进了芬妮夫人的闺房。
 
-查理按了按他的肩。他心绪烦乱。
+弗朗西丝倏地抬起头，就着他打躬行礼的当儿细看他的脸。眼前这变化叫她心头一惊。他眼里没有了光彩，脸上没有了血色。自上回相见，他竟苍老得不成样子。
 
-“憾意——憾意。我倒没想到你也有憾，罗克斯海斯。”
+“我最最亲爱的克里斯！”她张开双手迎上前来。
 
-爵爷站起身，把假发上沉甸甸的鬈发向后一甩。
+他伸手握住了那双手。
 
-“我也没有，陛下。是秋寒的湿气钻进了骨头。忘掉它吧！该走哪条路，我早已选定，并无遗憾。拿全世界来换，我也不肯失掉陛下的友谊。”
+“承蒙您相邀，弗朗西丝夫人！我不知道您进了城。”他的嗓音比往昔沉重了。
 
 ---
 
 ===Original===
+“Dear boy, it was more of a summons!” she smiled. “Now come and sit down beside me and tell me everything.” She drew him to a couch.
 
-Charles was still troubled.
+“I don’t think that there is much to tell,” said Christopher, trying hard to sound unconcerned. “You heard that I have left Roxhythe?”
 
-“Which path you would tread.﻿ ﻿… What mean you, David?”
+“Yes, Chris. Tell me all about it.” She patted his hand as she spoke. “You know that I can be discreet.”
 
-“Once I thought them one and the same path. Then they diverged, and I followed you. The choice lay between King and Country.”
-
-“It was a struggle then?”
+“It’s nothing, Lady Fanny. I found that I wanted to leave—so I—left.” He spoke with would-be lightness.
 
 ===Chinese===
+“好孩子，那与其说是相邀，不如说是传召！”她莞尔一笑。“来，坐到我身边来，把什么都讲给我听。”她拉他在软榻上坐下。
 
-查理依旧心神不定。
+“我想并没有多少可讲的，”克里斯托弗说道，竭力装出无所谓的声口。“您听说我离开罗克斯海斯了？”
 
-“你要走的路。……你这是什么意思，大卫？”
+“听说了，克里斯。原原本本讲给我听。”她说着，拍拍他的手。“你知道，我的口风是紧的。”
 
-“从前我以为君与国原是同一条路。后来两路分了岔，我便跟了您。选择摆在国王与国家之间。”
-
-“那时可曾有过一番挣扎？”
+“没什么，芬妮夫人。我发觉自己想走——于是我便——走了。”他极力说得轻飘些。
 
 ---
 
 ===Original===
+“Chris, that is not enough. I have seen Roxhythe, and I know that something has happened.”
 
-Roxhythe hesitated.
+“Oh, no! I was tired of playing secretary. I am a man of leisure now!”
 
-“A little, Sir. But I decided to kiss my hands to Country, and here am I!”
+“And do you like it, Chris?”
 
-“And you are happy, Roxhythe?”
+He looked away.
 
-“Despite these moments of gloom, Sir, yes. I have all a man wants; money, power, the King his favour.”
-
-“And friends?”
+“Tell me, dear boy. …”
 
 ===Chinese===
+“克里斯，这不够。我见过罗克斯海斯了，我知道是出了事。”
 
-罗克斯海斯迟疑了一下。
+“哦，没有的事！我当秘书当腻了。如今我是个有闲的人啦！”
 
-“有一点儿，陛下。可我决意向国家吻手作别，这才有了今日的我！”
+“那你喜欢么，克里斯？”
 
-“那你快活么，罗克斯海斯？”
+他把目光移开了。
 
-“除去这些阴郁的时刻，陛下，快活。一个男人想要的我都齐备了：金钱，权势，还有国王的恩宠。”
-
-“还有朋友呢？”
+“讲给我听，好孩子。……”
 
 ---
 
 ===Original===
+“I can’t!”
 
-“Say rather popularity, Sir.”
+“You can. Roxhythe has treated you shamefully I know.”
 
-“No; friends.”
+A wry smile twisted his lips.
 
-Roxhythe was silent for a moment.
+“Don’t say you warned me!”
 
-“Then, Sir, not counting yourself, one. Perhaps two.”
+“Of course I shall not! He used you in some way? tricked you?”
 
-“Who are they?”
+“That I cannot tell you. But you will be glad to know—that my eyes are open—at last.”
 
 ===Chinese===
+“我讲不出！”
 
-“不如说是人望，陛下。”
+“你讲得出。罗克斯海斯待你不义，我知道。”
 
-“不；是朋友。”
+一丝苦笑扭歪了他的嘴角。
 
-罗克斯海斯沉默了片刻。
+“您别说早警告过我！”
 
-“那么，陛下，不算您在内——一个。也许两个。”
+“我自然不会！他在什么事情上用了你？诓了你？”
 
-“都是谁？”
+“这个我不能讲。不过有一桩你听了会高兴——我的眼睛睁开了——到底睁开了。”
 
 ---
 
 ===Original===
+“I am not glad, dear. I am very, very sorry. You thought he was—”
 
-“My fair cousin Frances, and my secretary.”
+“I thought he was the soul of honour and truth. Well, I was mistaken.”
 
-“A strange couple. They are all you can name?”
+“He has hurt you badly, then. It was bound to happen. He lives only for the King. It is his one good point.”
 
-“They are all.”
+“Not at all. He has many good points. Don’t think that I have ceased to care for him! I love him as much as before—but I—cannot live with him. Shall we talk of something else?” His eyes pleaded.
 
-Charles nodded slowly.
+“Yes, Chris. We will talk of what you contemplate doing.”
 
 ===Chinese===
+“我并不高兴，亲爱的。我难受得很，很得很。你原以为他是——”
 
-“我美丽的表妹弗朗西丝（Frances），还有我的秘书。”
+“我原以为他是荣誉与真诚的化身。唉，我看错了。”
 
-“古怪的一对。你数得出的就这些？”
+“这么说，他把你伤得很深。这原是迟早的事。他活着只为国王一个人。这是他唯一的好处。”
 
-“就这些。”
+“全然不是。他的好处多着呢。别当我不再疼他了！我爱他一如往昔——只是我——没法同他一处过活。咱们谈点别的可好？”他的眼睛在央告。
 
-查理缓缓点头。
+“好，克里斯。咱们谈谈你打算做什么。”
 
 ---
 
 ===Original===
+“I hardly know. I thought I would continue to be a man of leisure. I find I must have some occupation.”
 
-“You sacrificed much for me, eh, David?”
+“Quite right. What have you thought of?”
 
-Roxhythe’s egotism leapt to the fore.
+“A secretaryship, I suppose.”
 
-“No. I gained all. I have everything. Friends? Bah! A name, no more. Not a doubt on it but those sycophants below,” he waved a contemptuous hand, “would not hesitate to call me that.”
+Lady Frances nodded briskly.
 
-“Yet you said you had but one?”
+“You’ve someone in mind?”
 
 ===Chinese===
+“我也说不上来。我本想着就一直做个有闲人。可我发现总得有桩事做才行。”
 
-“你为我牺牲了许多，呃，大卫？”
+“很对。你想过什么主意？”
 
-罗克斯海斯的自我登时蹿到了前头。
+“我想，还是当秘书吧。”
 
-“不。我赢得了一切。我什么都有了。朋友？呸！一个名目罢了。毫无疑问，楼下那帮趋奉之徒，”他轻蔑地一挥手，“巴不得拿这个字眼来称呼我。”
+弗朗西丝夫人爽利地点了点头。
 
-“可你方才说你只有一个？”
+“心里有人选了？”
 
 ---
 
 ===Original===
+“Not yet.”
 
-“Two. The rest hate me covertly. I am too powerful.”
+“Then I know the very thing for you!”
 
-Again Charles nodded.
+Christopher looked apprehensive.
 
-“You do not seek to make them like you. I think you are foolish, Roxhythe.”
+“What is it, Lady Frances?”
 
-“Maybe. They do not understand me, and for that reason distrust me.”
+“Do you know Sir Richard Worth?”
 
-Charles smiled irrepressibly.
+“One of the Country Party?”
 
 ===Chinese===
+“还没有。”
 
-“两个。其余的都在暗地里恨我。我权势太盛。”
+“那我知道有一桩再合适你不过的事！”
 
-查理又点了点头。
+克里斯托弗显得惴惴不安。
 
-“你从不设法叫他们喜欢你。我看你这人糊涂，罗克斯海斯。”
+“什么事，弗朗西丝夫人？”
 
-“也许吧。他们不明白我，也因此不信任我。”
+“你可认得理查德·沃思爵士（Sir Richard Worth）？”
 
-查理忍俊不禁。
+“乡村党的人？”
 
 ---
 
 ===Original===
+“Yes; under Cavendish.”
 
-“Why, I do not think that many men trust me,” he said. “But all men love me.”
+“I believe I have seen him. I do not know him.”
 
-Roxhythe swept a bow.
+“It so happens that he is in need of a secretary. Jasper knows him. You must apply for the post.”
 
-“Sire, I am no Stuart.”
+“Oh—oh—I do not think so!”
 
-“No, you are Roxhythe, which is perhaps even better. *Mordieu!* The great Roxhythe! Apropos, David, what’s this I hear took place at Jeremy’s?”
+“Indeed yes! It is the very thing for you. You want occupation, and it had best be with a man very different from Roxhythe.”
 
 ===Chinese===
+“正是；在卡文迪什（Cavendish）麾下。”
 
-“咦，信任我的人我看也未必多，”他说。“可爱我的人可是个个都爱。”
+“想必见过他。人并不相识。”
 
-罗克斯海斯潇洒地一躬到地。
+“偏巧他正要觅一名秘书。贾斯珀认得他。这个位置你非去谋不可。”
 
-“陛下，我可不是斯图亚特。”
+“哦——哦——我怕不妥吧！”
 
-“不错，你是罗克斯海斯，这一点兴许还要好些。*Mordieu*——我的老天！大罗克斯海斯！对了，大卫，听说杰里米咖啡馆里出过一桩事，究竟是怎么一回事？”
+“非也，务必去！这差事再合适你不过。你要有桩营生，而且顶好是在一位同罗克斯海斯全然两路的人手下。”
 
 ---
 
 ===Original===
+“But I doubt—I am not fitted for—public work.”
 
-Roxhythe sat down. He drew out his comfit-box.
+“You will learn. Your name stands in your favour—”
 
-“Yes, it was diverting,” he admitted.
+“And my nine years’ service to Roxhythe stands well against me.”
 
-“Tell me your version. I heard it from Sedley yesterday, but I’d sooner have it from your own lips.”
+“That is true, of course. However, I shall see what can be done. I have bidden Sir Richard to dinner tonight. I shall talk gently to him.”
 
-“What did Sedley say? I hardly know what happened at the beginning.”
-
-The King chuckled.
+“Please do not, Lady Frances! Indeed, I do not think that I want to be his secretary!”
 
 ===Chinese===
+“可是我怕——公务一途——我干不来。”
 
-罗克斯海斯坐下来，摸出了他的蜜饯盒。
+“学得出。你的家名于你有利——”
 
-“不错，确实有趣，”他承认。
+“而我伺候罗克斯海斯的这九年，于我却是大大的不利。”
 
-“讲讲你的版本。昨天塞德利（Sedley）讲给我听过一遍，可我宁肯从你亲嘴里听。”
+“这话自然不假。不过，且看我能想些什么法子。今晚我请了理查德爵士来吃饭，我会同他软语相商的。”
 
-“塞德利怎么说的？开头出了什么事，我自己也说不清。”
-
-国王吃吃地笑。
+“求求您别这样，弗朗西丝夫人！说真的，我不想做他的秘书！”
 
 ---
 
 ===Original===
+“Whose then?”
 
-“Oh, Sedley was full of the tale! He tells me that that young secretary of yours was at Jeremy’s on Thursday, and fell to gaming with Fortescue. Sedley draws a picture of them both in their cups. Then Fortescue speaks sneeringly of the great Roxhythe, and the next thing they knew was that his face was all dripping wine, and young Dart was half across the table in a black fury. Sedley falls a-laughing at this point, but I gather that the two young cockerels were held apart by main force, and Dart was spluttering out challenges. It seems the rest of the party enjoyed the situation vastly, and there was great uproar. Fortescue﻿—Sedley tells me he was most unsteady on his legs﻿—hiccuped out *his* challenge, and called on Digby to second him. Then the pother was that no one liked to be embroiled in a quarrel against my Lord Roxhythe. So more uproar. Dart called on Fletcher to serve him. Fletcher thinks himself best out of that boys’ quarrel. Others were of his opinion. So then we have young Dart offering to fight the whole room, and Fortescue drinking more Burgundy to steady himself. Sedley says by now the whole room was in a roar, and the most of them arguing what was to be done. Then﻿—Sedley is very fine at this point﻿—the door opened. In strolled the unwitting cause of all the turmoil: Lord Roxhythe. He was becomingly languid; he desired to know the reason of all the noise. Six people explain it to him. My lord looks round with interest. Fletcher tells him that no one will second the children. My lord is pained. He looks at Fortescue. ‘You must apologize,’ says he. ‘No,’﻿—hiccup﻿—‘Be﻿—damned an I will!’ ‘Then you must apologize,’ says my lord, turning to his secretary. Dart was not so far gone in his cups. ‘Never!’ says he. ‘Then I will apologize,’ says my lord. ‘Your pardon, gentlemen, for being the cause of so much trouble.’ Then Sedley grows incoherent. Tell me the rest, Roxhythe.”
+“I don’t know—I—”
+
+“Very well then! No, you must not argue! You do not want to do anything but mope at home. And I say you are not to. Have you any objection to Worth?”
+
+“No. I know nothing about him.”
+
+“Then apply for the post. Ah, Chris, please!”
+
+“It’s very kind of you, Lady Fanny. I’ll apply for it. After all, what odds does it make whom I serve?”
 
 ===Chinese===
+“那想当谁的？”
 
-“哦，塞德利满肚子都是这段故事！他告诉我，你那位年轻秘书礼拜四在杰里米咖啡馆同福蒂斯丘（Fortescue）赌起了钱。塞德利把两人醉后的德性描画了一番。跟着福蒂斯丘出言讥诮大罗克斯海斯，众人还没回过神来，他的脸上已经淌满了酒，小达特（Dart）半个身子探过桌面，一副狞厉的狂怒。讲到这儿塞德利自己先笑倒了，不过我听得出来，那两只小斗鸡是给人生生拽开的，达特唾沫横飞地连声讨战。看光景在座旁人看了这场面大为受用，一时间满堂大哗。福蒂斯丘——塞德利告诉我，他两条腿已经站不大稳——打着嗝儿吐出了*他那份*战书，请迪格比（Digby）给他做决斗助手。难处却在于谁也不肯卷进一场同罗克斯海斯勋爵大人作对的争吵。于是又是一阵大哗。达特请弗莱彻（Fletcher）替他出手。弗莱彻自忖还是别蹚两个孩子这摊浑水为妙。旁人也作如是想。于是我们这位小达特索性放话，要同满屋子的人挨个儿打过去，福蒂斯丘则灌下更多的勃艮第葡萄酒定神。据塞德利说，这时满屋子已是一片哄然，多数人在争辩该如何收场。然后——塞德利讲到这儿最来神——门开了。踱进来这场轩然大波浑然不觉的祸根：罗克斯海斯勋爵。他慵懒得分外得体；他想知道这满堂喧哗缘何而起。六个人抢着向他解释。爵爷兴致盎然地环视四周。弗莱彻告诉他，没人肯给这两个孩子做助手。爵爷深为痛心。他望向福蒂斯丘。‘你得道歉，’他说。‘不，’——嗝——‘我——我死也不干！’‘那么你得道歉，’爵爷说着，转向他的秘书。达特醉得还没有那么深。‘绝不！’他说。‘那么我来道歉，’爵爷道。‘诸位先生，恕罪则个，是我惹出了这许多麻烦。’说到这儿塞德利已经语无伦次。余下的讲给我听吧，罗克斯海斯。”
+“我不知道——我——”
+
+“好，那就这样！不，你不许争！你除了成天闷坐在家里发愁，什么也不想干。我说了，不许这样。沃思这人，你可有不愿意的地方？”
+
+“没有。我只是对他一无所知。”
+
+“那就去谋这个位置。啊，克里斯，我求你！”
+
+“您太好了，芬妮夫人。我去谋。反正，伺候谁又有什么要紧？”
 
 ---
 
 ===Original===
+“There! I knew you would be sensible. And you’ll wait on him tomorrow?”
 
-Roxhythe touched his lips with his handkerchief.
+“If you like.”
 
-“My young Chris was mighty valiant. He sneered. ‘If a glass of wine in the face is not enough,’ says he, and left an elegant pause. Fortescue caught him up. ‘No﻿—damme﻿—,’ says he. ‘I’ll fight you!’ Chris bowed. I have a fleeting suspicion that he emulates my style. ‘I am relieved,’ says he. ‘Mr. Fletcher, again I ask: will you serve me?’ Fletcher nodded. ‘Who’s to serve Fortescue?’ asks that rogue Sedley. Then they all looked uncomfortable, and shuffled. I conceived that it was time to introduce a light note. I made my best leg to Fortescue, who was hanging on to the table. ‘Sir,’ says I, ‘I shall be honoured to second you.’ He had arrived at the polite stage. He returned my bow, and managed not quite to fall over. ‘Sir,’ says he, ‘I thank you. Y﻿—You’re a﻿—g﻿—gentleman!’
+“I do like. And Chris—don’t wear that dress! Indeed, green becomes you not.”
+
+He smiled.
+
+“I’ll go clad in sober black.”
 
 ===Chinese===
+“这就成了！我早知道你是明白人。那么明天你就去拜他？”
 
-罗克斯海斯用手帕按了按嘴唇。
+“您愿意，便依您。”
 
-“我家小克里斯威武得很。他冷笑一声。‘倘若往人脸上泼一杯酒还嫌不够，’他说，随即将话头优雅地悬了一悬。福蒂斯丘接了茬。‘不——见鬼——’他说，‘我要跟你打！’克里斯一躬身。我隐隐约约疑心他在学我的做派。‘我放心了，’他说。‘弗莱彻先生，我再问一遍：您肯做我的助手么？’弗莱彻点了头。‘那谁给福蒂斯丘做助手？’那个促狭鬼塞德利问。众人顿时神色尴尬，脚底下蹭来蹭去。我觉得该是添一点轻快调子的时候了。我向扒着桌子才站得住的福蒂斯丘端端正正行了个礼。‘先生，’我说，‘能为您做助手，不胜荣幸。’他已经到了彬彬有礼的酒段。他还了我一礼，总算没有栽倒。‘先生，’他说，‘多谢。你——你是位——绅——绅士！’
+“我正愿意。还有，克里斯——那身衣裳可别穿！说真的，绿色不衬你。”
+
+他莞尔一笑。
+
+“那我穿一身素净的黑去。”
 
 ---
 
 ===Original===
+“No, nor that either. Wear that nice blue coat worked with cream.”
 
-“My Chris was in such a rage that he was fit to slay me there and then. He turned on his heel and slammed out of the room. I went away.
+There was a slight pause.
 
-“And there the matter really ended. I was hoping for an amusing duel, but evidently Fortescue was talked to very seriously. At all events he visited me next day, all the pot-valiance knocked out of him. Odso, but he was ashamed! He had come to offer me his apologies! He had not known what he was saying; he begged I would excuse him. Then he grew very red, and told me that he could not have me as a second in the circumstances. So I sent for Chris. Fortescue was all for fighting, but I made them shake hands. That is all. My name is now safe.” He smiled a little.
+“Yes,” said Christopher.
 
-“No wonder it is the talk of town!” cried Charles. “Oddsblood, I would I had been there!” Then he became grave. After a moment he said: “Roxhythe, this Dutch war is becoming vastly distasteful to my people.”
+He did go, although against his inclination. When he arrived at Worth’s house he was ushered into the study, which was severely furnished and dark, and which looked out on to the backs of houses. Christopher shivered. A single ray of sunlight contrived to squeeze in at the window and showed a million specks of dust.
+
+The door opened. A short, middle-aged man came into the room, Christopher’s card in his hand.
 
 ===Chinese===
+“也不行，黑的也不成。穿那件好看的蓝外套，乳白绣色的那件。”
 
-“我家克里斯气得当场就恨不得把我宰了。他一转身，砰地摔门而去。我也走了。
+短短的静默。
 
-“事情到那儿才算真的了结。我还指望有一场好玩的决斗呢，可见有人把福蒂斯丘着着实实训诫了一番。反正第二天他就登门来见我，酒壮的胆气已被敲打得干干净净。上帝的真言，他臊得无地自容！他是来赔礼道歉的！他说他当时全然不知自己讲了些什么，求我宽宥。跟着他脸涨得通红，说事已至此，不敢劳动我做他的决斗助手。于是我差人去请克里斯。福蒂斯丘满心还是要打，我叫他们握了手。就这么回事。我的名声如今稳当了。”他微微一笑。
+“好，”克里斯托弗说。
 
-“难怪满城都拿它当谈资！”查理嚷道。“上帝的血，我真恨不能当时在场！”跟着他神色一沉。过了一会儿他说：“罗克斯海斯，这场荷兰战争，我的百姓眼看着越来越厌恶了。”
+他到底去了，虽然心里老大不情愿。到了沃思府上，他被引进书房：陈设刻板森然，光线晦暗，窗外望出去正对人家的后墙。克里斯托弗打了个寒噤。一缕日光千方百计从窗口挤进来，照出亿万点浮尘。
+
+门开了。一个矮矮的中年人走进屋来，手里捏着克里斯托弗的名帖。
 
 ---
 
 ===Original===
+“Mr. Dart?” The voice was fussy, slightly peevish.
 
-Roxhythe was amused.
+Christopher bowed.
 
-“Now what ails you?” demanded Charles. “Is it a laughing matter?”
+Sir Richard clasped his hand.
 
-“Certainly not. I laughed at the sudden change of topic. And have you but just discovered that the people do not like it?”
+“Yours is an old name. I knew your father. A most noble gentleman.”
 
-“No. They grow hot. What is more to the point is that the Commons also grow hot. I think I must have a respite.”
+Again Christopher bowed.
 
 ===Chinese===
+“达特先生？”那嗓音琐碎劳叨，微含愠意。
 
-罗克斯海斯觉得好笑。
+克里斯托弗一躬身。
 
-“你这又犯了什么毛病？”查理喝问。“这是好笑的事么？”
+理查德爵士双手握住他的手。
 
-“自然不是。我笑的是话题转得太陡。再说，百姓不喜欢这场仗，您这是才发觉么？”
+“府上是旧族。我认得令尊。极高尚的一位绅士。”
 
-“不是。百姓的火气一天旺过一天。更要紧的是，下议院也热起来了。我想我总得歇一口气。”
+克里斯托弗又是一躬。
 
 ---
 
 ===Original===
+“Yes. Well, will you be seated? Oh, there are papers on the chair! Allow me!” He cleared the documents on to the table. Christopher thanked him.
 
-“How?”
+Worth sat down at the writing-table and rested his arms on it.
 
-“I have had enough of Parliament,” said Charles, looking at him. “For the present.”
+“Lady Frances Montgomery advised me of your coming today. A charming lady! Charming!”
 
-“Prorogation!” smiled Roxhythe. “I admire your consummate daring, Sir.”
+Christopher suppressed a smile. Evidently Fanny had exerted herself to captivate Sir Richard.
+
+Worth came back to earth.
 
 ===Chinese===
+“好。嗯，请坐可好？哦，椅子上搁着文件！容我挪开！”他把文件拢到了桌上。克里斯托弗道了谢。
 
-“怎么个歇法？”
+沃思在写字桌前坐下，两臂支在桌上。
 
-“议会我已看够了，”查理望着他说。“暂且。”
+“弗朗西丝·蒙哥马利夫人预先见告，说您今日来访。一位迷人的夫人！迷人极了！”
 
-“休会！”罗克斯海斯含笑道。“陛下这手炉火纯青的胆量，我佩服之至。”
+克里斯托弗忍住了笑。芬妮显是花过一番心思，去迷住这位理查德爵士的。
+
+沃思这才回过神来。
+
+---
+
+===Original===
+“Charming, yes. I understand you have been secretary to my Lord Roxhythe?”
+
+“I have had that honour, Sir Richard, for nine years.”
+
+“Well, well! May I ask why you left him? Do not think me impertinent! But it is just as well to know everything, is it not?”
+
+This was almost amusing. Worth was indeed a contrast to Roxhythe. Christopher found himself thinking of another interview that had taken place at eleven at night in rooms overlooking the river. How typical of my lord that was!
+
+“Er—certainly, sir. I left because I wanted a change. He will speak for me, I know.”
+
+===Chinese===
+“迷人，不错。我得知你做过罗克斯海斯勋爵大人的秘书？”
+
+“这份荣幸是我的，理查德爵士——整整九年。”
+
+“哦，哦！可否问一声，你为何离开了他？别当我多事！不过凡事打听个明白总是好的，是不是？”
+
+这几乎有些可笑。沃思同罗克斯海斯确确实实是两个极端。克里斯托弗不由得想起另一次会面：夜里十一点钟，在一处俯临河水的屋子里。那才真是爵爷的作风！
+
+“呃——当然，先生。我离开是因为想换一换。他会替我说话的，我知道。”
+
+---
+
+===Original===
+“Ah, yes, yes, of course! That is excellent. You understand that this is rather different work from what you have been accustomed to?”
+
+“Yes, sir.”
+
+“Don’t think that I mean to infer that you are not capable of undertaking it! But I think it would be a great change. Is that not so?”
+
+“Yes, sir. I have done little save manage the affairs of my lord’s estate.”
+
+“Just as I thought. Exactly. No matter. Of course I need hardly say this to James Dart his son, but great discretion would be required of you an you worked for me. Here we handle State affairs which must not be talked of.”
+
+===Chinese===
+“啊，是，是，自然！那再好不过。你可明白，这份差事同你素来做惯的颇不相同？”
+
+“是，先生。”
+
+“别当我是在暗示你胜任不了！只是我想，这于你是个大变动。是不是？”
+
+“是，先生。除了替爵爷经管田庄事务，我没做过什么。”
+
+“果然如我所料。正是。不打紧。自然，这话对詹姆斯·达特（James Dart）之子几乎不消说得，可你若在我手下当差，便少不得要万分谨慎。我们这里经手的是国家大事，绝不可与外人道。”
+
+---
+
+===Original===
+“I understand that, sir.”
+
+“Ah, yes, yes, naturally. I am sure that you would prove discreet. You said, I think, that Lord Roxhythe would speak for you?”
+
+“I did.”
+
+“Yes. You’ll forgive me, Mr. Dart, but I marvel that you stayed so long in his service.”
+
+Christopher stiffened.
+
+===Chinese===
+“这个我明白，先生。”
+
+“啊，是，是，自然。我相信你会证明自己是谨慎的。方才你好像是说，罗克斯海斯勋爵肯替你说话？”
+
+“我是这么说来着。”
+
+“好。恕我直言，达特先生，你在他手下竟待了这么久，我不免纳罕。”
+
+克里斯托弗身子一僵。
+
+---
+
+===Original===
+“Indeed, sir?”
+
+“I had thought that James Dart his son would not have been in the company of such as Roxhythe.”
+
+“Sir, I think it as well to tell you that Lord Roxhythe commands my highest regards.”
+
+“Dear, dear! Of course he has great fascination. I have heard of it. A powerful man.”
+
+“Very,” said Christopher.
+
+===Chinese===
+“是么，先生？”
+
+“我一向以为，詹姆斯·达特之子当不致同罗克斯海斯这等人厮混。”
+
+“先生，我认为还是直言相告的好：罗克斯海斯勋爵受我最高的敬重。”
+
+“啧，啧！他自有极大的魔力，我有所耳闻。一位有权势的人物。”
+
+“极有权势，”克里斯托弗道。
+
+---
+
+===Original===
+“Forgive me again, but do you realize that the atmosphere of my house is very different from Lord Roxhythe’s?”
+
+Christopher glanced round the untidy room.
+
+“Yes,” he said. The faintest of smiles flickered across his mouth.
+
+“I live very quietly. I fear I am no brilliant courtier. I am but a patriot. I do trust you are not imbued with Lord Roxhythe his views.”
+
+“I regret, sir, I cannot tell you what are his views.”
+
+===Chinese===
+“再次恕罪，可你可想见，寒舍的风气同罗克斯海斯勋爵府大不相同？”
+
+克里斯托弗环顾了一下这间邋遢的屋子。
+
+“想见，”他说。一丝极淡的笑影在他嘴边闪了一下。
+
+“我过得十分清静。我怕自己算不得风光的廷臣。我不过是个爱国者。我切实指望你没有沾上罗克斯海斯勋爵那一套见解。”
+
+“抱歉，先生，他的见解如何，我无可奉告。”
+
+---
+
+===Original===
+“That is very well, very well. And so you desire to fill the post of secretary to me?”
+
+Christopher sighed.
+
+“That is my desire, sir.”
+
+“Yes. Well, Mr. Dart, I will not disguise the fact that good—above all discreet—secretaries are not easily come by these days. Your name stands greatly in your favour. And of course Sir Jasper Montgomery’s recommendation is sufficient. With your permission I will write to Lord Roxhythe. And then, if you are agreeable, I should suggest a week’s trial.”
+
+“Very well, Sir Richard. I shall try to satisfy you.”
+
+===Chinese===
+“很好，很好。那么说，你是想充任我的秘书了？”
+
+克里斯托弗叹了口气。
+
+“我正是此意，先生。”
+
+“好。嗯，达特先生，我不瞒你说：如今得力的——尤其是谨慎的——秘书，可不是轻易寻得着的。你的家名于你大有裨益。贾斯珀·蒙哥马利爵士的荐举自然一言足矣。得你允准，我便致函罗克斯海斯勋爵。而后，你若同意，我提议先试用一星期。”
+
+“好的，理查德爵士。我当尽力使您满意。”
+
+---
+
+===Original===
+“Of course, of course! Let me see—have you not an elder brother?”
+
+“Roderick, sir. He is with the Prince of Orange.”
+
+“Is that so? Very interesting to be sure. Though we cannot afford to lose good patriots in these times.”
+
+Christopher rose.
+
+“Roderick has been with the Prince for many years, sir. He is very devoted.”
+
+===Chinese===
+“自然，自然！我想想看——你有一位兄长，不是么？”
+
+“罗德里克，先生。他在奥兰治亲王麾下效力。”
+
+“是么？着实有趣。只是当今时世，好的爱国者我们损失不起啊。”
+
+克里斯托弗立起身来。
+
+“罗德里克跟随亲王已多年了，先生。他极为忠诚。”
+
+---
+
+===Original===
+“Ah yes, naturally. A remarkable young man, is he not? Remarkable.” He ushered his visitor out.
+
+Christopher walked slowly down Bishopsgate Street. Suddenly he laughed mirthlessly, and his hand clenched on his glove. What a fool he was not to return to Roxhythe! Why should he enter the service of this uncongenial man? Why should he not go to his master and beg to be allowed to come back? But he knew that he would never do that. A fool he might be, but he knew that he was acting rightly. He thought how Roxhythe would have enjoyed the interview with Worth, and laughed again. There swept over him an overwhelming longing to see that tall, graceful figure again, to hear the lazy voice, to feel the pressure of those tapering fingers. He walked on, biting his lip.
+
+Two days later came a letter from Roxhythe. Christopher’s hands trembled as he broke the seal.
+
+===Chinese===
+“啊，是，自然。一位出众的青年，是不是？出众。”他把客人送出门去。
+
+克里斯托弗沿着主教门大街（Bishopsgate Street）缓缓地走。忽然他惨然一笑，攥着手套的手扣紧了。不回罗克斯海斯那里去，他是多傻！何苦投入这么一个气味不投的人手下当差？何苦不去他的主人跟前，求他容自己回去？可他知道，他断断不会那样做。傻瓜他或者算得上，但他知道自己行事不错。他想到罗克斯海斯若看见这场同沃思的会晤该多么受用，又笑了。一股铺天盖地的渴慕涌遍全身——再望一望那颀长优美的身影，再听一听那懒洋洋的嗓音，再感觉一回那几根纤细指尖的按握。他咬着嘴唇走下去了。
+
+两天之后，罗克斯海斯来了一封信。克里斯托弗拆火漆封缄时，两手发着颤。
+
+---
+
+===Original===
+> “**My Deare Chris.**—Who in God’s Name is Worth? Some Psalm-singing Puritan, I’ll be bound. Eschew his Company. I spoke of you Very Highly, though I was minded to Malign you when I saw who your Future Master was to be.
+> “My secretary is a Fool. I implore you to take Pity on me. Or if Ye will not, at least Visitt me Some Day.—**Roxhythe**.”
+
+===Chinese===
+> “**我最亲爱的克里斯**——看上帝的份上，这个沃思究竟是哪一号人物？保管又是个唱圣诗的清教徒。切莫与他往来。论到你，我原是把你揄扬得至高至重的，只是待一见你未来的东家是何等样人，倒存心要糟蹋你几句了。
+> “我的秘书是个蠢材。我求你垂怜于我。你若执意不肯，至少拣个日子来瞧瞧我。——**罗克斯海斯**”
+
+---
+
+===Original===
+Christopher folded the missive tenderly and slipped it into his pocket. Every nerve urged him to go to Roxhythe who wanted him, but his will held him back. Once in my lord’s presence the spell would be cast over him again, and all the old agony would return.
+
+He answered the letter at length, and told my lord that as yet he could not face an interview. He assured Roxhythe of his undying affection. It was a pathetic, wistful letter that tried hard to be cheerful.
+
+My lord read it and laid it aside.
+
+“A pity,” he reflected. “He was so much more restful than this dolt.”
+===Chinese===
+克里斯托弗温柔地把信笺折起，收进口袋。他周身的神经都在催他奔到要他的罗克斯海斯跟前去，可他的意志拉住了他。只消一立在爵爷面前，那道魔咒便会重新罩下，旧日的百般苦痛也将卷土重来。
+
+他回了一封长长的信，告诉爵爷，他眼下还不敢面对一场会面。他向罗克斯海斯保证自己的爱慕至死不渝。那是一封凄惶惆怅的信，却竭力装出欢容来。
+
+爵爷读罢，把信搁在了一旁。
+
+“可惜，”他忖道。“比起这个蠢材，他可叫人省心多了。”
 
 ## II The Coming of William / 威廉的到来
 

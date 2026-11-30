@@ -1651,311 +1651,6 @@ Stover watched him go gaily into the crowd, distributing bluff, vociferous welco
 
 「他是真心吗？」他问自己——在刚刚开始的这一生里，这个问题他还要问上一百遍。
 
-## IX / 九
-===Original===
-
-The last week of the football season broke over them before Stover could realize that the final test was almost at hand. The full weight of the responsibility that was on him oppressed him day and night. He forgot what he had been at end; he remembered only his present inadequacy. It had been definitely decided to keep him at fullback, for three things were imperative in the weak backfield: someone who could catch punts, with nerve enough to get off his kicks quickly in the face of a stronger line, and above all someone on the last defense who would never miss the tackle that meant a touchdown.
-In the last week a great change took place in the sentiment of the university﻿—the hoping against hope that often arrives with the intensity of combat. At this time Harvard and Yale were still reluctantly estranged, due to a purely hypothetical question as to which side had begun a certain historic slaughter, and the big game of the season was with Princeton, which, under the leadership of Garry Cockerell, Dink’s first captain at Lawrenceville, had established a record of unusual power and brilliancy.
-Up to Monday of the last week, the opinion around the campus was unanimous that the day of defeat had arrived; but, with the opening of the week and the flocking in of the old players, a new spirit was noticeable, and (among the freshmen) a tentative loosening of the purse-strings on news of extra-insulting challenges from the South.
-At the practise, the season’s marked division among the coaches was forgotten, and the field was alive with frantic assistants. The scrimmage between the varsity and the scrub took on a savageness that was sometimes difficult to control. The team, facing the impossible, with eagerness to respond, had clearly overworked itself. Stover himself weighed a bare one hundred and forty, an unspeakable depravity which he carefully concealed.
-Still, the team began to feel a new impulse and a new unity, inspired by the confidence of the returned heroes. The grim silence of the past began to be broken by hopeful comments.
-“By George, I believe there’s something in those boys.”
-“We’ve come up smiling before.”
-“We may do it again.”
-“Shouldn’t be surprised if they gave those Princeton Tigers the fight of their lives.”
-“Oh, they’ll fight it out all right.”
-
-===Chinese===
-
-橄榄球赛季的最后一周压到了他们头上，斯托弗这才惊觉最后的考验已近在眼前。压在他身上的全部责任的分量，日夜碾着他。他忘了自己当初打边锋时的种种；只记得眼下自己的不够分量。已经定死了把他留在全卫的位置上，因为薄弱的后场有三件事非有不可：得有人能接住踢悬空球，面对更强的锋线还有胆量抢快出脚，而顶顶要紧的是，最后一道防线上得有一个人，永不失手那记意味着达阵的擒抱。
-最后一周里，全校的情绪起了一个大变化——那种绝望中还存指望的心气，常随决斗的白热一同到来。这时候哈佛同耶鲁还在别扭着互不理睬，起因是一桩纯属假设的公案：当年那场历史性的屠戮究竟是谁先动的手；于是本赛季的大战便落在了普林斯顿头上——在加里·科克雷尔（Garry Cockerell），丁克在劳伦斯维尔的头一任队长——统领之下，普林斯顿这年打出了罕见的强悍与漂亮，创下了一份战绩。
-直到最后一周的星期一，校园四周的舆论还众口一词：败局之日到了；可一周开锣，老将们纷纷归队，一股新的气象便显出来，（新生中间）听说南方又送来格外欺人的战书，钱袋的绳也试探着松了一松。
-训练场上，教练们这一季闹过的明显的分裂被忘掉了，场子里满是发了狂似的助手们。校队对替补队的对抗赛凶狠得有时竟难以约束。这支队伍面对着不可能的任务，只求奋力回应，分明已经练过了头。斯托弗自己称出来刚刚一百四十磅——一桩说不得的堕落行径，他小心瞒着。
-但队伍开始觉出一股新的冲动、一种新的齐心，是归来的英雄们的信心灌注进来的。往日严峻的沉默，开始被怀着指望的议论打破。
-「天哪，我相信这帮小子身上真有点东西。」
-「我们从前也笑着挨过来过。」
-「没准这回又成。」
-「他们要是给那帮普林斯顿老虎打一场这辈子最苦的仗，我也不奇怪。」
-「哦，他们一定奋战到底，错不了。」
-
-===Original===
-
-One or two trick plays were perpetrated behind closed gates, and a thorough drill in a new method of breaking up the Princeton formation for a kick, under the instruction of returning scouts. The team itself began to question and wonder.
-“That fellow Rivers certainly has stiffened us up in the center of the line,” said Regan, between plays, in one of his rare moments of loquacity. “I’ve learned more in three days than in the whole darn season.”
-“You’ve got to hold for my kicks,” said Stover, submitting to the sponge which Clancy, the trainer, was daubing over his face.
-“We’ll hold.”
-“What do you really think, Tom?” said Stover as they stood a little apart, waiting for the scrimmage to be resumed. “Do you think there’s a chance?”
-“I’m not thinking,” said Regan, in his direct way. “Haven’t any business to think. But we’re getting together, there’s no doubt of that. If we can’t win, why, we’ll lose as we ought to, and that’s something.”
-Others were not so unruffled as Regan. The last days brought out all the divergent ways in which fierce, combative natures approach a crisis. Dana, the captain, was plainly on the edge of his self-control, his forehead drawn in a constant frown, his glance shooting nervously back and forth, speaking to no one except in the routine of the day. Dudley, at the other half, had adopted the same attitude. De Soto at quarter, on the contrary, radiated a fierce joy, joking and laughing, his nervous little voice piping out:
-“A little more murder, fellows! Send them back on stretchers. That’s the stuff. What the deuce is the matter, Bill, do you want to live forever? Use your hands, use your feet, use your teeth, anything! Whoop her up!”
-Others in the line were more stolid, yet each in his way contributing to the nervous electricity that sent the team tirelessly, frantically, like mad dervishes, into the breach, while behind them, at their sides, everywhere, the coaches goaded them on.
-“Oh, get together!”
-“Shove the man in front of you!”
-“Get your shoulder into it!”
-“Fight for that last inch there!”
-“Knock him off his feet!”
-“Put your man out o’ the play!”
-“Break him up!”
-
-===Chinese===
-
-一两套花招在闭门的栅栏后头偷偷演练过，又由归来的密探们指点，把冲散普林斯顿踢球阵型的新法子彻底操练了一遍。队伍自己也开始疑心、开始纳罕。
-「里弗斯（Rivers）那家伙真把咱们锋线中路给夯硬了，」里甘在两回合之间说——他难得这样多话。「三天里我学的，比这该死的一整季学的都多。」
-「你们得为我的踢球护住，」斯托弗说着，任教练克兰西（Clancy）把海绵往他脸上抹。
-「护得住。」
-「你到底怎么想，汤姆？」斯托弗说，两人站开一点，等对抗赛重新开始。「你觉得有机会吗？」
-「我不想，」里甘照他那样直统统地说。「轮不着我想。可咱们捏到一块儿了，这是没跑的。赢不了呢，咱们就照该输的样子输，这也就不算白来。」
-别人可不像里甘这么沉得住气。最后几天里，各色凶猛好斗的性子如何挨近一场危机，各自露了底。队长达纳分明立在自制的边上：额头拧成一个不散的眉结，眼光神经质地扫来扫去，除了每天例行公事，不同任何人说话。另一侧半卫达德利（Dudley）也是同一个姿态。四分卫德索托却正相反，周身放出一股凶猛的快活，又打趣又大笑，那紧张的小嗓门尖尖地嚷：
-「再添一点谋杀，弟兄们！用担架把他们抬回去。这就对了。你到底怎么回事，比尔，想活一万年吗？用手，用脚，用牙，什么都用！嚎起来！」
-锋线上的另几位更木然些，可各人都在往那股紧张的电流里添自己的份——这电流驱着全队不知疲倦、发了狂似的，像狂舞的托钵僧一样往缺口里灌；而在他们身后、在他们两翼、在四面八方，教练们拿话抽着他们往前赶。
-「哦，抱团！」
-「把你面前那个人往里顶！」
-「肩膀吃上劲！」
-「为最后一寸拼了！」
-「把他撞个跟头！」
-「把你的人撞出阵！」
-「冲散他！」
-
-===Original===
-
-No one paid any attention to the scrubs, fighting desperately with the same loyalty against the odds of weight and organization, without hope of distinction, giving every last ounce of their strength in futile, frantic effort, rejoicing when flung aside and crushed under the victorious rush of the varsity, who alone counted.
-Against the scrubs Stover felt a sort of rage. Time after time he went crashing into the line, seeing the blurred faces of his own comrades with an instinctive hatred, striking them with his shoulder, hurling them from the path of attack with a wild, uncontrollable fury at their resistance, almost unable to keep his temper in leash. The first feeling of sympathy he had felt so acutely for those who bore all the brunt of the punishment, unrewarded, was gone. He no longer felt any pity, but a brutal joy at the incessant smarting, grinding shock of the attack of which he was part and the touch of prostrate bodies under his rushing feet.
-Thursday and Friday the practise was lightened for all except for the backs. For an hour he was kept at his punting in the open and behind the lines, while the scrubs, reinforced by every available veteran, swarmed through the line, seeking to block his kicks.
-To one side a little knot of coaches watched the result with critical anxiety, following the length of the punts in grim silence.
-Tompkins, behind him, from time to time, spoke quietly, knowing that his was a nature to be restrained rather than goaded on.
-“Watch your opposing backs, Stover. Keep your punts low and away from them so as to gain as much on the ground as you can. That’s it! Here, you center men, you’ve got to hold longer than that! You’re hurrying the kick too much. Get it off clean, Stover. Not so good. Remember what I say about placing your punt. You’re going to be out-kicked fifteen yards; make up for it in brain work. All right, Dana?”
-“That’ll do,” said Dana, after a moment’s hesitation.
-“All over?” said Dink, dazed.
-“All over!”
-The scrubs, with a yell, broke up, cheering the varsity, and being cheered in turn. Stover, with a sinking, realized that the week of preparation had gone and that as he was he must come up to the final test﻿—the final test before the thousands that would blacken the arena on the morrow.
-The squad went rather silently, each oppressed by the same thought.
-
-===Chinese===
-
-没有人理会那些替补队——他们同样忠勇，顶着体重和建制的劣势死拼，不求扬名，把最后一把力气全掏在这徒劳的、发狂的用力上；校队得胜的人潮把他们掀翻、碾过去，他们反倒欢喜——数得着的，从来只有校队。
-对着替补队，斯托弗心里起了一股火气。他一次又一次撞进锋线，看见自己伙伴们模糊的脸，本能地恨；拿肩膀撞他们，带着一股野的、收不住的火，把对方从进攻的路径上抡出去——他们竟敢抵抗；他几乎按捵不住脾气。先前他对那些独担全部惩罚、一无报偿的人所感到的那份尖锐的同情，没有了。他不再怜悯谁，只余下一种蛮横的快意：为这不歇的、烧灼的、研磨般的撞击——他正是这撞击的一部分——也为脚底下奔踏过去的、扑倒的身体。
-星期四和星期五，除了后场，全队都减了量。他一个人被留下来，在空场上、在人墙后头练了一个钟头的踢悬空球；替补队添上一切搜罗得来的老将，从锋线里涌过去，一心要堵他的脚。
-一侧，一小堆教练忧心忡忡地看着结果，铁着脸，不出声，只目测每一记踢出去的远近。
-汤普金斯（Tompkins）在他身后，不时静静说一句——他知道这一号的性子，宜收不宜催。
-「盯住你对面的后卫，斯托弗。踢球放低、躲开他们，好把地面尽量多占。这就对了！喂，中路的，你们护的时间还得再长些！你们把出脚催得太急了。干净利落地出脚，斯托弗。这脚不好。记住我说的落点。你的球要被压着十五码踢；拿脑子补回来。行了吗，达纳？」
-「行了，」达纳迟疑了一下说。
-「都完了？」丁克发愣地说。
-「都完了！」
-替补队一声呐喊散了伙，给校队喝彩，又受校队的彩。斯托弗心里一沉，明白备战的这一周已经过去了，眼下是什么样，明日就要顶着那会把赛场挤黑的千万双眼睛，上最后的考场。
-全队走得很沉默，人人压着同一个念头。
-
-===Original===
-
-“We’ll go out to the country club for the night,” said Tompkins’s shrill voice. “Get your valises ready. And now stop talking football until we tell you. Go out on the trot now!”
-From the gymnasium he went back to the house. As he came up the hall he heard a hum of voices from his room.
-“Dink’s got the nerve, but what the deuce can he do against that Princeton line? Do you know how much he weighs? One hundred and fifty.”
-Stover listened, smiled grimly. If they only knew his real weight!
-“Do you think he’ll last it through?”
-“What, Dink?” said McCarthy’s loyal voice. “You bet he’ll last!”
-“Blamed shame he isn’t at end!”
-“By ginger! he’d make the All-American if he was.”
-“Yes, and now everyone will jump on him for being a rotten fullback.”
-“Dana be hanged!”
-Stover went back to the stairs and returned noisily At his entrance the crowd sprang up instinctively. He felt the sudden focus of anxious, critical glances.
-“Hello, fellows,” he said gruffly. “Tough, help me to stow a few duds in my valise.”
-“Sure I will!”
-Two or three hurried to help McCarthy, in grotesque, unconsciously humorous eagerness; others patted him on the back with exaggerated good spirits.
-“Dink, you look fine!”
-“All to the good.”
-“Right on edge.”
-“Dink, we’re all rooting for you.”
-“Every one of us.”
-“You’ll tear ’em up.”
-“We’re betting on you, old gazebo!”
-“Thanks!”
-He took the bag which McCarthy thrust upon him. Each solemnly shook his hand, thrilling at the touch, and Hungerford said:
-“Whatever happens, old boy, we’re going to be proud of you.”
-Stover stopped a moment, curiously moved, and obeying an instinct, said brusquely:
-“Yes, I’ll take care of that.”
-Then he went hurriedly out.
-That night, after supper﻿—a meal full of nervous laughter and assumed spirits﻿—two or three of the older coaches came in, and their spirit of hopefulness somehow communicated itself to the team. Other Yale elevens had risen at the last moment and snatched a victory﻿—why not theirs? It lay with them, and during the week they certainly had forged ahead. Dink felt the infection and became almost convinced. Then Tompkins, moving around as the spirit of confidence, signaled him.
-“Come out here; I want a little powwow with you.”
-They left the others and went out on the dim lawns with the lighted clubhouse at their backs, and Tompkins, drawing his arm through Stover’s, began to speak:
-“Dink, we’re in for a licking.”
-
-===Chinese===
-
-「咱们去乡间俱乐部过夜，」汤普金斯的尖嗓门说。「收拾箱子。现在起，我们不叫说球，就别谈球。跑步出去！」
-他从体育馆回到住处。一上楼道，就听见自己屋里一片嗡嗡的人声。
-「丁克有胆，可对着普林斯顿那条锋线，他能顶个什么用？知道他多重吗？一百五。」
-斯托弗听着，心里冷冷一笑。他们要是知道他实打实的分量才好！
-「你看他撑得下来吗？」
-「谁，丁克？」麦卡锡那副忠心的嗓门说。「保准撑下来！」
-「他不去打边锋，真是天大的冤枉！」
-「乖乖！打了边锋，全美最佳阵容都少不了他。」
-「可不是，如今人人都得骂他是个烂全卫。」
-「达纳见鬼去吧！」
-斯托弗退回楼梯口，重新大着声上来。他一进门，满屋子的人本能地跳起来。他觉出无数焦虑、挑剔的目光霎时聚到自己身上。
-「喂，各位，」他瓮声瓮气地说。「塔夫，帮我拾掇几件行李。」
-「这就来！」
-两三个人抢着帮麦卡锡的忙，那股殷勤古怪透顶、浑然不自知的滑稽；旁的拍他后背，兴头夸张得好好的。
-「丁克，你气色棒极了！」
-「好得很。」
-「正是巅峰。」
-「丁克，我们都给你打气。」
-「一个不落。」
-「你把他们撕碎。」
-「我们押你赢，老伙计！」
-「谢了！」
-他接过麦卡锡塞给他的提包。人人郑重同他握手，捏着那只手心头发颤，亨格福德（Hungerford）说：
-「不管怎么样，老伙计，我们都为你骄傲。」
-斯托弗顿了一顿，莫名地受了触动，凭着一股本能，粗声粗气地说：
-「行，这事包在我身上。」
-说罢匆匆出去了。
-当夜，晚饭过后——一顿满是紧张的哄笑和强撑的兴头的饭——两三位老教练进来了，他们那股指望的劲头不知怎么传给了全队。耶鲁的十一人，从前也有临到最后一刻翻身、一把夺下胜局的——为什么这一届就不能？事在人为，这一周他们确乎长进了。丁克受了感染，几乎信了。随后，汤普金斯像一尊信心之神在屋里转，冲他使了个眼色。
-「出来一下；我要同你小谈两句。」
-两人撇下众人，走到暗沉沉的草坪上，身后是灯火通明的会所。汤普金斯挽起斯托弗的胳膊，开了口：
-「丁克，咱们要挨一顿好揍。」
-
-===Original===
-
-“Oh, I say!” said Stover, overwhelmed. “But we have come on; we’ve come fast.”
-“Stover, that’s a great Princeton team,” said Tompkins quietly, “and we’re a weak Yale one. We’re going to get well licked. Now, boy, I’m telling you this because I think you’re the stuff to stand it; because you’ll play better for knowing what’s up to you.”
-“I see.”
-“It’s going to depend a whole lot on you﻿—how you hold up your end﻿—how badly we’re licked.”
-“I know I’m the weak spot,” said Stover, biting his lips.
-“You’re a darn good player,” said Tompkins, “and you’re going to leave a great name for yourself; but this year you’ve had to be sacrificed. You’ve been put where you are because you’ve got nerve and a head. Now this is what I want from you. Know what you’re up against and make your brain control that nerve﻿—understand?”
-“Yes, I do.”
-“You’ve got to do the kicking in the second half as well as in the first. You’ve got to keep your strength and not break it against a wall. You won’t be called on for much rushing in the first half; you’ll get a chance later. The line may go to pieces, the secondary defense may go to pieces; but, boy, if *you* go to pieces, we’ll be beaten thirty to nothing.”
-“As bad as that!”
-“Every bit.”
-“That’s awful﻿—a Yale team.” He drew a long breath and then said: “What do you want me to do?”
-“I want you to get off every punt without having it blocked; and that’s a good deal, with what you’re up against.”
-“Yes, sir.”
-“And hold on to every punt that comes to you﻿—no fumbling.”
-“No fumbling﻿—yes, sir.”
-“And kick as you’ve never kicked before﻿—every kick better as you go on. Put your whole soul into it.”
-“I will.”
-“You won’t miss a tackle﻿—I know that; but you’ll have some pretty rum ones to make, and when you tackle, make them remember it.”
-“Yes, sir.”
-“But, Stover, above all, hold steadfast. Keep cool and remember the game’s a long one. Boy, you don’t know what it’ll mean for some of us old fellows to see Yale go down, but out of it all we want to remember something that’ll make us proud of you.” He stopped, controlled the emotion that was in his voice, and said a little anxiously: “I tell you this because a first game is a terrible thing, and I didn’t want you to be caught in a panic when you found what you were up against.
-
-===Chinese===
-
-「哦，别这么说！」斯托弗说，整个人被击中了。「可我们长进了；长进得快着呢。」
-「斯托弗，普林斯顿那是一支伟大的球队，」汤普金斯静静地说，「而我们是一支虚弱的耶鲁队。我们要挨一顿结结实实的揍。我告诉你这个，孩子，是因为我看你是扛得住的那种料；因为知道了等着你的是什么，你会打得更好。」
-「明白。」
-「事情大半要落在你身上——你那一头守成什么样——就决定我们输得多难看。」
-「我知道我就是那个薄弱点，」斯托弗咬着嘴唇说。
-「你是顶呱呱的好手，」汤普金斯说，「你会给自己挣下一个响亮的名字；可今年，你只能被牺牲。把你放在这个位置上，是因为你有胆、有脑子。喏，我要你做的是这个。认清你对面的是什么，再拿脑子管住那股胆——明白？」
-「明白。」
-「下半场同上半场一样，踢球的都得是你。你得省着力气，别拿它去撞墙。上半场轮不着你冲多少；往后自有机会。锋线可能垮，二线防守可能垮；可是，孩子，*你*要是垮了，我们就得零比三十输出去。」
-「糟到这个地步！」
-「一分不差。」
-「太惨了——一支耶鲁队啊。」他长吸一口气，问：「你要我做什么？」
-「我要你每一脚踢悬空球都干干净净出手，别叫人堵下来；就冲你对面那套阵容，这已经不轻了。」
-「是，学长。」
-「落到你头上的每一个球都抱死——不许脱手。」
-「不脱手——是，学长。」
-「踢出你从未踢过的球——一脚比一脚好。把整副魂灵都搁进去。」
-「我搁。」
-「你不会漏一记擒抱——这个我知道；可有几记会刁得邪门，你擒的时候，叫他们记一辈子。」
-「是，学长。」
-「还有，斯托弗，顶顶要紧的一条：站稳了。保持冷静，记住这场球长着呢。孩子，你不明白看着耶鲁倒下去，对我们这些老家伙意味着什么；可是在这一切里头，我们要记得一点什么，好叫我们为你骄傲。」他停住，把嗓音里的激动按下去，又略带焦灼地说：「我把这些告诉你，是因为头一场球是桩可怕的事；等你明白了自己对面是什么，我不愿见你慌了神。」
-
-===Original===
-
-And I tell you, Stover, because you’re the sort of fighting stuff that’ll fight harder when you know all there is to it is the fighting. Am I right?”
-“I hope so, sir.”
-“And now, do a more difficult thing. Get right hold of yourself. Put everything out of your mind; go to bed and sleep.”
-This last injunction, though he tried his best to obey it, was beyond Stover’s power. He passed the night in fitful flashes of sleep. At times he awoke, full of a fever of eagerness from a dream of success. Then he would lie staring, it seemed for hours, at the thin path across the ceiling made by a street lamp, feeling all at once a weakness in the pit of his stomach, a physical horror of what the day would bring forth. The words of the coach framed themselves in a sort of rhythmic chant which went endlessly knocking through his brain:
-“Catch every punt﻿—get off every kick﻿—make every tackle.”
-In the morning it was the same refrain, which never left him. He rose tired, with a limpness in every muscle, his head heavy as if bound across with biting bonds. He stood stupidly holding his wash-pitcher, looking out of the window, saying:
-“Good heavens! it’s only a few hours off now.”
-Then he began feebly to wash, repeating:
-“Get off every kick﻿—every kick.”
-Breakfast passed like a nightmare. He put something tasteless into his mouth, his jaws moved, but that was all. The brisk walk to chapel restored him somewhat, and the consciousness of holding himself before the gaze of the crowd. After first recitation, Regan joined him, and together they went across the campus, no longer the campus of the University, but beginning to swarm with strangers, and strange colors amid the blue.
-“How are you feeling?” said Regan in a fatherly sort of way, as they went through Phelps and out on to the Common.
-“Tom, my shoes stick to the ground, my knees are made of paper, and I’m hollow from one end to the other.”
-“Fine!”
-“Oh, *is* it?”
-“You’ll be a bundle of fire on the field.”
-“Let’s not walk too far. We want to keep fresh,” said Stover, feeling indeed as though every step was draining his energy.
-“Rats! let’s saunter down Chapel Street and see the crowds come in.”
-“You old rhinoceros, have you any nerves?”
-“Lots, but they’re a different sort. By George, isn’t it a wonderful sight?”
-Side by side with Regan, a certain shame steadied Stover.
-
-===Chinese===
-
-「我还告诉你，斯托弗，因为你是那种打的料——等你明白全部指望只剩一个打字，你反倒打得更狠。我说得对不对？」
-「但愿对，学长。」
-「好了，再做一件更难的事。把自己牢牢攝住。什么都别想；上床，睡觉。」
-这最后一道戒令，尽管他竭力遵行，终究超出斯托弗的力气。他整夜在断续的浅睡里闪进闪出。有时他醒来，一个成功的热梦烧得他满腔沸热的渴望。随后他躺着睁眼，仿佛一睁几个钟头，望着街灯在天花板上划出的那道细细的光路，胃底下忽然一软，对这一天将拖出来的东西生出一种肉体上的恐惧。教练的话自己排成了一种有节奏的诵咒，无休无止地敲着他的脑子：
-「接住每个球——出脚每记踢——擒抱每一下。」
-早晨还是这一套叠句，一步不离他。他起来时倦得很，每一条肌肉都软塌塌的，脑袋沉得像拿几道咬人的箍捆过。他傻站着，手里端着洗脸的水罐，望着窗外，说：
-「老天爷！没几个钟头了。」
-随后他没精打采地洗漱，嘴里念着：
-「每记球都出手——每一记。」
-早饭像一场梦魇咽下去。他往嘴里放了些没味的东西，牙床动着，仅此而已。快步走到礼拜堂，才稍许回过点神——在众人的注视下挺住自己，这份自觉也帮了忙。第一堂课下来，里甘来同他汇合，两人穿过校园——校园已不再属于大学，开始让陌生的人潮灌满，蓝色中间夹进各色陌生的颜色。
-「感觉怎么样？」里甘说，一副老父亲似的口气。两人穿过费尔普斯楼，走上公共绿地。
-「汤姆，我的鞋粘在地上，膝盖是纸糊的，从这头到那头，整个人是空心的。」
-「好极了！」
-「哦，*好*得很？」
-「到了场上你就是一捆火。」
-「别走太远了。得留着劲，」斯托弗说，当真觉得每一步都在漏他的气力。
-「呸！咱们蹓到教堂街，看人潮涌进来。」
-「你这头老犀牛，你就没有神经吗？」
-「多得是，只是另一种。天哪，这景象多了不起，是不是？」
-同里甘并肩走，某种羞愧反倒把斯托弗稳住了。
-
-===Original===
-
-They went silently through the surging, arriving multitude, all intoxicated with the joy and zest of the great game. In and out, newsboys howling papers with headlines and pictures of the team thrust their wares before their eyes, while a pestiferous swarm of strange peddlers shrieked:
-“Get your colors here!”
-“Get your winnin’ color.”
-Suddenly Stover saw a headline﻿—his name and the caption:
-
-> Stover the Weak Spot
-
-“Let’s get a paper,” he said, nervously drawn to it.
-“No you don’t,” said Regan, who had seen it. “Come on, now, get out of here, someone might walk on your foot or stick a hatpin in your eye.”
-“What time is it?”
-“Time to be getting back.”
-“Tom, do you know how much I weigh?” said Stover irrelevantly.
-“What the deuce?”
-“I weigh one hundred and forty-one pounds,” said Stover solemnly, as though imparting a State secret.
-“Go on, be loony if you want,” said Regan. “I’ve seen bruisers before a fight act like high school girls. If you’ve got something on your mind, why talk it out, it’ll do you good.”
-“It’s awful﻿—it’s awful,” said Stover, shaking his head.
-“What’s awful?”
-“It’s awful to think I’m the weak spot, that if they only had a decent fullback there would be a chance. I’ve no right there﻿—everyone knows it, and everyone’s groaning about it.”
-“Go on.”
-“That’s all,” said Stover, a little angry.
-“Well, then come on, I’m getting hungry.”
-“Hungry! Tom, I’d like to knock the spots out of you,” said Dink, laughing despite himself.
-“Dink, old bantam,” said Regan, resting his huge paw on Stover’s shoulder in rough affection, “you’re all right. I say so and I know it. Now shut up and come on.”
-
-===Chinese===
-
-两人不声不响地穿过涌动而来的人众——人人都为大球的欢喜和兴味醉着。报童钻进钻出，嚎着刊有标题和球队照片的报纸，把货直往人眼前杵；还有一伙讨厌的小贩尖声叫：
-「这儿买彩带喽！」
-「买你的胜利色喽！」
-忽然斯托弗看见一条标题——他的名字，还有那行题目：
-
-> 斯托弗：薄弱的一环
-
-「买份报纸吧，」他说，被它神经质地拽着。
-「你才不买，」里甘说，他也看见了。「走，快离开这儿，万一谁踩你一脚，或一根帽针戳了你的眼。」
-「几点了？」
-「该回去的点了。」
-「汤姆，你知道我多重吗？」斯托弗没头没脑地说。
-「搞什么？」
-「我重一百四十一磅，」斯托弗郑重地说，像交底一桩国家机密。
-「去你的，要疯随你疯，」里甘说。「我见过打手赛前那副样子，活像女中生。心里有事，就倒出来，倒出来痛快。」
-「糟透了——糟透了，」斯托弗摇着头说。
-「什么糟透了？」
-「想想看，我就是那个薄弱的一环；他们但凡有个像样点的全卫，就还有一线机会。我没资格站在那儿——谁都知道，谁都在唉声叹气。」
-「接着说。」
-「说完了，」斯托弗说，有点恼。
-「那好，走，我饿了。」
-「饿了！汤姆，真想把你那几块斑点敲下来，」丁克说，不由得笑了。
-「丁克，你这小斗鸡，」里甘把那只大熊掌按上斯托弗的肩头，粗里粗气地疼他，「你没毛病。我说了，我知道。闭嘴，走。」
-
 ## V / 五
 ===Original===
 
@@ -4210,6 +3905,311 @@ They dashed madly for the corner, doubled a couple of times, joined by the rejuv
 「这种题目不许开玩笑。」
 「多皮，」沃特斯郑重地说，「趁教务长还在斟酌这个案子，为帮他参详参详，我想咱们最好——嗯，稍稍用点功。」
 「课本嘛，想必只好同它们调调情，」麦克纳布说，「不过得咱们俩一块儿，免得招人疑心。」
+
+## IX / 九
+===Original===
+
+The last week of the football season broke over them before Stover could realize that the final test was almost at hand. The full weight of the responsibility that was on him oppressed him day and night. He forgot what he had been at end; he remembered only his present inadequacy. It had been definitely decided to keep him at fullback, for three things were imperative in the weak backfield: someone who could catch punts, with nerve enough to get off his kicks quickly in the face of a stronger line, and above all someone on the last defense who would never miss the tackle that meant a touchdown.
+In the last week a great change took place in the sentiment of the university﻿—the hoping against hope that often arrives with the intensity of combat. At this time Harvard and Yale were still reluctantly estranged, due to a purely hypothetical question as to which side had begun a certain historic slaughter, and the big game of the season was with Princeton, which, under the leadership of Garry Cockerell, Dink’s first captain at Lawrenceville, had established a record of unusual power and brilliancy.
+Up to Monday of the last week, the opinion around the campus was unanimous that the day of defeat had arrived; but, with the opening of the week and the flocking in of the old players, a new spirit was noticeable, and (among the freshmen) a tentative loosening of the purse-strings on news of extra-insulting challenges from the South.
+At the practise, the season’s marked division among the coaches was forgotten, and the field was alive with frantic assistants. The scrimmage between the varsity and the scrub took on a savageness that was sometimes difficult to control. The team, facing the impossible, with eagerness to respond, had clearly overworked itself. Stover himself weighed a bare one hundred and forty, an unspeakable depravity which he carefully concealed.
+Still, the team began to feel a new impulse and a new unity, inspired by the confidence of the returned heroes. The grim silence of the past began to be broken by hopeful comments.
+“By George, I believe there’s something in those boys.”
+“We’ve come up smiling before.”
+“We may do it again.”
+“Shouldn’t be surprised if they gave those Princeton Tigers the fight of their lives.”
+“Oh, they’ll fight it out all right.”
+
+===Chinese===
+
+橄榄球赛季的最后一周压到了他们头上，斯托弗这才惊觉最后的考验已近在眼前。压在他身上的全部责任的分量，日夜碾着他。他忘了自己当初打边锋时的种种；只记得眼下自己的不够分量。已经定死了把他留在全卫的位置上，因为薄弱的后场有三件事非有不可：得有人能接住踢悬空球，面对更强的锋线还有胆量抢快出脚，而顶顶要紧的是，最后一道防线上得有一个人，永不失手那记意味着达阵的擒抱。
+最后一周里，全校的情绪起了一个大变化——那种绝望中还存指望的心气，常随决斗的白热一同到来。这时候哈佛同耶鲁还在别扭着互不理睬，起因是一桩纯属假设的公案：当年那场历史性的屠戮究竟是谁先动的手；于是本赛季的大战便落在了普林斯顿头上——在加里·科克雷尔（Garry Cockerell），丁克在劳伦斯维尔的头一任队长——统领之下，普林斯顿这年打出了罕见的强悍与漂亮，创下了一份战绩。
+直到最后一周的星期一，校园四周的舆论还众口一词：败局之日到了；可一周开锣，老将们纷纷归队，一股新的气象便显出来，（新生中间）听说南方又送来格外欺人的战书，钱袋的绳也试探着松了一松。
+训练场上，教练们这一季闹过的明显的分裂被忘掉了，场子里满是发了狂似的助手们。校队对替补队的对抗赛凶狠得有时竟难以约束。这支队伍面对着不可能的任务，只求奋力回应，分明已经练过了头。斯托弗自己称出来刚刚一百四十磅——一桩说不得的堕落行径，他小心瞒着。
+但队伍开始觉出一股新的冲动、一种新的齐心，是归来的英雄们的信心灌注进来的。往日严峻的沉默，开始被怀着指望的议论打破。
+「天哪，我相信这帮小子身上真有点东西。」
+「我们从前也笑着挨过来过。」
+「没准这回又成。」
+「他们要是给那帮普林斯顿老虎打一场这辈子最苦的仗，我也不奇怪。」
+「哦，他们一定奋战到底，错不了。」
+
+===Original===
+
+One or two trick plays were perpetrated behind closed gates, and a thorough drill in a new method of breaking up the Princeton formation for a kick, under the instruction of returning scouts. The team itself began to question and wonder.
+“That fellow Rivers certainly has stiffened us up in the center of the line,” said Regan, between plays, in one of his rare moments of loquacity. “I’ve learned more in three days than in the whole darn season.”
+“You’ve got to hold for my kicks,” said Stover, submitting to the sponge which Clancy, the trainer, was daubing over his face.
+“We’ll hold.”
+“What do you really think, Tom?” said Stover as they stood a little apart, waiting for the scrimmage to be resumed. “Do you think there’s a chance?”
+“I’m not thinking,” said Regan, in his direct way. “Haven’t any business to think. But we’re getting together, there’s no doubt of that. If we can’t win, why, we’ll lose as we ought to, and that’s something.”
+Others were not so unruffled as Regan. The last days brought out all the divergent ways in which fierce, combative natures approach a crisis. Dana, the captain, was plainly on the edge of his self-control, his forehead drawn in a constant frown, his glance shooting nervously back and forth, speaking to no one except in the routine of the day. Dudley, at the other half, had adopted the same attitude. De Soto at quarter, on the contrary, radiated a fierce joy, joking and laughing, his nervous little voice piping out:
+“A little more murder, fellows! Send them back on stretchers. That’s the stuff. What the deuce is the matter, Bill, do you want to live forever? Use your hands, use your feet, use your teeth, anything! Whoop her up!”
+Others in the line were more stolid, yet each in his way contributing to the nervous electricity that sent the team tirelessly, frantically, like mad dervishes, into the breach, while behind them, at their sides, everywhere, the coaches goaded them on.
+“Oh, get together!”
+“Shove the man in front of you!”
+“Get your shoulder into it!”
+“Fight for that last inch there!”
+“Knock him off his feet!”
+“Put your man out o’ the play!”
+“Break him up!”
+
+===Chinese===
+
+一两套花招在闭门的栅栏后头偷偷演练过，又由归来的密探们指点，把冲散普林斯顿踢球阵型的新法子彻底操练了一遍。队伍自己也开始疑心、开始纳罕。
+「里弗斯（Rivers）那家伙真把咱们锋线中路给夯硬了，」里甘在两回合之间说——他难得这样多话。「三天里我学的，比这该死的一整季学的都多。」
+「你们得为我的踢球护住，」斯托弗说着，任教练克兰西（Clancy）把海绵往他脸上抹。
+「护得住。」
+「你到底怎么想，汤姆？」斯托弗说，两人站开一点，等对抗赛重新开始。「你觉得有机会吗？」
+「我不想，」里甘照他那样直统统地说。「轮不着我想。可咱们捏到一块儿了，这是没跑的。赢不了呢，咱们就照该输的样子输，这也就不算白来。」
+别人可不像里甘这么沉得住气。最后几天里，各色凶猛好斗的性子如何挨近一场危机，各自露了底。队长达纳分明立在自制的边上：额头拧成一个不散的眉结，眼光神经质地扫来扫去，除了每天例行公事，不同任何人说话。另一侧半卫达德利（Dudley）也是同一个姿态。四分卫德索托却正相反，周身放出一股凶猛的快活，又打趣又大笑，那紧张的小嗓门尖尖地嚷：
+「再添一点谋杀，弟兄们！用担架把他们抬回去。这就对了。你到底怎么回事，比尔，想活一万年吗？用手，用脚，用牙，什么都用！嚎起来！」
+锋线上的另几位更木然些，可各人都在往那股紧张的电流里添自己的份——这电流驱着全队不知疲倦、发了狂似的，像狂舞的托钵僧一样往缺口里灌；而在他们身后、在他们两翼、在四面八方，教练们拿话抽着他们往前赶。
+「哦，抱团！」
+「把你面前那个人往里顶！」
+「肩膀吃上劲！」
+「为最后一寸拼了！」
+「把他撞个跟头！」
+「把你的人撞出阵！」
+「冲散他！」
+
+===Original===
+
+No one paid any attention to the scrubs, fighting desperately with the same loyalty against the odds of weight and organization, without hope of distinction, giving every last ounce of their strength in futile, frantic effort, rejoicing when flung aside and crushed under the victorious rush of the varsity, who alone counted.
+Against the scrubs Stover felt a sort of rage. Time after time he went crashing into the line, seeing the blurred faces of his own comrades with an instinctive hatred, striking them with his shoulder, hurling them from the path of attack with a wild, uncontrollable fury at their resistance, almost unable to keep his temper in leash. The first feeling of sympathy he had felt so acutely for those who bore all the brunt of the punishment, unrewarded, was gone. He no longer felt any pity, but a brutal joy at the incessant smarting, grinding shock of the attack of which he was part and the touch of prostrate bodies under his rushing feet.
+Thursday and Friday the practise was lightened for all except for the backs. For an hour he was kept at his punting in the open and behind the lines, while the scrubs, reinforced by every available veteran, swarmed through the line, seeking to block his kicks.
+To one side a little knot of coaches watched the result with critical anxiety, following the length of the punts in grim silence.
+Tompkins, behind him, from time to time, spoke quietly, knowing that his was a nature to be restrained rather than goaded on.
+“Watch your opposing backs, Stover. Keep your punts low and away from them so as to gain as much on the ground as you can. That’s it! Here, you center men, you’ve got to hold longer than that! You’re hurrying the kick too much. Get it off clean, Stover. Not so good. Remember what I say about placing your punt. You’re going to be out-kicked fifteen yards; make up for it in brain work. All right, Dana?”
+“That’ll do,” said Dana, after a moment’s hesitation.
+“All over?” said Dink, dazed.
+“All over!”
+The scrubs, with a yell, broke up, cheering the varsity, and being cheered in turn. Stover, with a sinking, realized that the week of preparation had gone and that as he was he must come up to the final test﻿—the final test before the thousands that would blacken the arena on the morrow.
+The squad went rather silently, each oppressed by the same thought.
+
+===Chinese===
+
+没有人理会那些替补队——他们同样忠勇，顶着体重和建制的劣势死拼，不求扬名，把最后一把力气全掏在这徒劳的、发狂的用力上；校队得胜的人潮把他们掀翻、碾过去，他们反倒欢喜——数得着的，从来只有校队。
+对着替补队，斯托弗心里起了一股火气。他一次又一次撞进锋线，看见自己伙伴们模糊的脸，本能地恨；拿肩膀撞他们，带着一股野的、收不住的火，把对方从进攻的路径上抡出去——他们竟敢抵抗；他几乎按捵不住脾气。先前他对那些独担全部惩罚、一无报偿的人所感到的那份尖锐的同情，没有了。他不再怜悯谁，只余下一种蛮横的快意：为这不歇的、烧灼的、研磨般的撞击——他正是这撞击的一部分——也为脚底下奔踏过去的、扑倒的身体。
+星期四和星期五，除了后场，全队都减了量。他一个人被留下来，在空场上、在人墙后头练了一个钟头的踢悬空球；替补队添上一切搜罗得来的老将，从锋线里涌过去，一心要堵他的脚。
+一侧，一小堆教练忧心忡忡地看着结果，铁着脸，不出声，只目测每一记踢出去的远近。
+汤普金斯（Tompkins）在他身后，不时静静说一句——他知道这一号的性子，宜收不宜催。
+「盯住你对面的后卫，斯托弗。踢球放低、躲开他们，好把地面尽量多占。这就对了！喂，中路的，你们护的时间还得再长些！你们把出脚催得太急了。干净利落地出脚，斯托弗。这脚不好。记住我说的落点。你的球要被压着十五码踢；拿脑子补回来。行了吗，达纳？」
+「行了，」达纳迟疑了一下说。
+「都完了？」丁克发愣地说。
+「都完了！」
+替补队一声呐喊散了伙，给校队喝彩，又受校队的彩。斯托弗心里一沉，明白备战的这一周已经过去了，眼下是什么样，明日就要顶着那会把赛场挤黑的千万双眼睛，上最后的考场。
+全队走得很沉默，人人压着同一个念头。
+
+===Original===
+
+“We’ll go out to the country club for the night,” said Tompkins’s shrill voice. “Get your valises ready. And now stop talking football until we tell you. Go out on the trot now!”
+From the gymnasium he went back to the house. As he came up the hall he heard a hum of voices from his room.
+“Dink’s got the nerve, but what the deuce can he do against that Princeton line? Do you know how much he weighs? One hundred and fifty.”
+Stover listened, smiled grimly. If they only knew his real weight!
+“Do you think he’ll last it through?”
+“What, Dink?” said McCarthy’s loyal voice. “You bet he’ll last!”
+“Blamed shame he isn’t at end!”
+“By ginger! he’d make the All-American if he was.”
+“Yes, and now everyone will jump on him for being a rotten fullback.”
+“Dana be hanged!”
+Stover went back to the stairs and returned noisily At his entrance the crowd sprang up instinctively. He felt the sudden focus of anxious, critical glances.
+“Hello, fellows,” he said gruffly. “Tough, help me to stow a few duds in my valise.”
+“Sure I will!”
+Two or three hurried to help McCarthy, in grotesque, unconsciously humorous eagerness; others patted him on the back with exaggerated good spirits.
+“Dink, you look fine!”
+“All to the good.”
+“Right on edge.”
+“Dink, we’re all rooting for you.”
+“Every one of us.”
+“You’ll tear ’em up.”
+“We’re betting on you, old gazebo!”
+“Thanks!”
+He took the bag which McCarthy thrust upon him. Each solemnly shook his hand, thrilling at the touch, and Hungerford said:
+“Whatever happens, old boy, we’re going to be proud of you.”
+Stover stopped a moment, curiously moved, and obeying an instinct, said brusquely:
+“Yes, I’ll take care of that.”
+Then he went hurriedly out.
+That night, after supper﻿—a meal full of nervous laughter and assumed spirits﻿—two or three of the older coaches came in, and their spirit of hopefulness somehow communicated itself to the team. Other Yale elevens had risen at the last moment and snatched a victory﻿—why not theirs? It lay with them, and during the week they certainly had forged ahead. Dink felt the infection and became almost convinced. Then Tompkins, moving around as the spirit of confidence, signaled him.
+“Come out here; I want a little powwow with you.”
+They left the others and went out on the dim lawns with the lighted clubhouse at their backs, and Tompkins, drawing his arm through Stover’s, began to speak:
+“Dink, we’re in for a licking.”
+
+===Chinese===
+
+「咱们去乡间俱乐部过夜，」汤普金斯的尖嗓门说。「收拾箱子。现在起，我们不叫说球，就别谈球。跑步出去！」
+他从体育馆回到住处。一上楼道，就听见自己屋里一片嗡嗡的人声。
+「丁克有胆，可对着普林斯顿那条锋线，他能顶个什么用？知道他多重吗？一百五。」
+斯托弗听着，心里冷冷一笑。他们要是知道他实打实的分量才好！
+「你看他撑得下来吗？」
+「谁，丁克？」麦卡锡那副忠心的嗓门说。「保准撑下来！」
+「他不去打边锋，真是天大的冤枉！」
+「乖乖！打了边锋，全美最佳阵容都少不了他。」
+「可不是，如今人人都得骂他是个烂全卫。」
+「达纳见鬼去吧！」
+斯托弗退回楼梯口，重新大着声上来。他一进门，满屋子的人本能地跳起来。他觉出无数焦虑、挑剔的目光霎时聚到自己身上。
+「喂，各位，」他瓮声瓮气地说。「塔夫，帮我拾掇几件行李。」
+「这就来！」
+两三个人抢着帮麦卡锡的忙，那股殷勤古怪透顶、浑然不自知的滑稽；旁的拍他后背，兴头夸张得好好的。
+「丁克，你气色棒极了！」
+「好得很。」
+「正是巅峰。」
+「丁克，我们都给你打气。」
+「一个不落。」
+「你把他们撕碎。」
+「我们押你赢，老伙计！」
+「谢了！」
+他接过麦卡锡塞给他的提包。人人郑重同他握手，捏着那只手心头发颤，亨格福德（Hungerford）说：
+「不管怎么样，老伙计，我们都为你骄傲。」
+斯托弗顿了一顿，莫名地受了触动，凭着一股本能，粗声粗气地说：
+「行，这事包在我身上。」
+说罢匆匆出去了。
+当夜，晚饭过后——一顿满是紧张的哄笑和强撑的兴头的饭——两三位老教练进来了，他们那股指望的劲头不知怎么传给了全队。耶鲁的十一人，从前也有临到最后一刻翻身、一把夺下胜局的——为什么这一届就不能？事在人为，这一周他们确乎长进了。丁克受了感染，几乎信了。随后，汤普金斯像一尊信心之神在屋里转，冲他使了个眼色。
+「出来一下；我要同你小谈两句。」
+两人撇下众人，走到暗沉沉的草坪上，身后是灯火通明的会所。汤普金斯挽起斯托弗的胳膊，开了口：
+「丁克，咱们要挨一顿好揍。」
+
+===Original===
+
+“Oh, I say!” said Stover, overwhelmed. “But we have come on; we’ve come fast.”
+“Stover, that’s a great Princeton team,” said Tompkins quietly, “and we’re a weak Yale one. We’re going to get well licked. Now, boy, I’m telling you this because I think you’re the stuff to stand it; because you’ll play better for knowing what’s up to you.”
+“I see.”
+“It’s going to depend a whole lot on you﻿—how you hold up your end﻿—how badly we’re licked.”
+“I know I’m the weak spot,” said Stover, biting his lips.
+“You’re a darn good player,” said Tompkins, “and you’re going to leave a great name for yourself; but this year you’ve had to be sacrificed. You’ve been put where you are because you’ve got nerve and a head. Now this is what I want from you. Know what you’re up against and make your brain control that nerve﻿—understand?”
+“Yes, I do.”
+“You’ve got to do the kicking in the second half as well as in the first. You’ve got to keep your strength and not break it against a wall. You won’t be called on for much rushing in the first half; you’ll get a chance later. The line may go to pieces, the secondary defense may go to pieces; but, boy, if *you* go to pieces, we’ll be beaten thirty to nothing.”
+“As bad as that!”
+“Every bit.”
+“That’s awful﻿—a Yale team.” He drew a long breath and then said: “What do you want me to do?”
+“I want you to get off every punt without having it blocked; and that’s a good deal, with what you’re up against.”
+“Yes, sir.”
+“And hold on to every punt that comes to you﻿—no fumbling.”
+“No fumbling﻿—yes, sir.”
+“And kick as you’ve never kicked before﻿—every kick better as you go on. Put your whole soul into it.”
+“I will.”
+“You won’t miss a tackle﻿—I know that; but you’ll have some pretty rum ones to make, and when you tackle, make them remember it.”
+“Yes, sir.”
+“But, Stover, above all, hold steadfast. Keep cool and remember the game’s a long one. Boy, you don’t know what it’ll mean for some of us old fellows to see Yale go down, but out of it all we want to remember something that’ll make us proud of you.” He stopped, controlled the emotion that was in his voice, and said a little anxiously: “I tell you this because a first game is a terrible thing, and I didn’t want you to be caught in a panic when you found what you were up against.
+
+===Chinese===
+
+「哦，别这么说！」斯托弗说，整个人被击中了。「可我们长进了；长进得快着呢。」
+「斯托弗，普林斯顿那是一支伟大的球队，」汤普金斯静静地说，「而我们是一支虚弱的耶鲁队。我们要挨一顿结结实实的揍。我告诉你这个，孩子，是因为我看你是扛得住的那种料；因为知道了等着你的是什么，你会打得更好。」
+「明白。」
+「事情大半要落在你身上——你那一头守成什么样——就决定我们输得多难看。」
+「我知道我就是那个薄弱点，」斯托弗咬着嘴唇说。
+「你是顶呱呱的好手，」汤普金斯说，「你会给自己挣下一个响亮的名字；可今年，你只能被牺牲。把你放在这个位置上，是因为你有胆、有脑子。喏，我要你做的是这个。认清你对面的是什么，再拿脑子管住那股胆——明白？」
+「明白。」
+「下半场同上半场一样，踢球的都得是你。你得省着力气，别拿它去撞墙。上半场轮不着你冲多少；往后自有机会。锋线可能垮，二线防守可能垮；可是，孩子，*你*要是垮了，我们就得零比三十输出去。」
+「糟到这个地步！」
+「一分不差。」
+「太惨了——一支耶鲁队啊。」他长吸一口气，问：「你要我做什么？」
+「我要你每一脚踢悬空球都干干净净出手，别叫人堵下来；就冲你对面那套阵容，这已经不轻了。」
+「是，学长。」
+「落到你头上的每一个球都抱死——不许脱手。」
+「不脱手——是，学长。」
+「踢出你从未踢过的球——一脚比一脚好。把整副魂灵都搁进去。」
+「我搁。」
+「你不会漏一记擒抱——这个我知道；可有几记会刁得邪门，你擒的时候，叫他们记一辈子。」
+「是，学长。」
+「还有，斯托弗，顶顶要紧的一条：站稳了。保持冷静，记住这场球长着呢。孩子，你不明白看着耶鲁倒下去，对我们这些老家伙意味着什么；可是在这一切里头，我们要记得一点什么，好叫我们为你骄傲。」他停住，把嗓音里的激动按下去，又略带焦灼地说：「我把这些告诉你，是因为头一场球是桩可怕的事；等你明白了自己对面是什么，我不愿见你慌了神。」
+
+===Original===
+
+And I tell you, Stover, because you’re the sort of fighting stuff that’ll fight harder when you know all there is to it is the fighting. Am I right?”
+“I hope so, sir.”
+“And now, do a more difficult thing. Get right hold of yourself. Put everything out of your mind; go to bed and sleep.”
+This last injunction, though he tried his best to obey it, was beyond Stover’s power. He passed the night in fitful flashes of sleep. At times he awoke, full of a fever of eagerness from a dream of success. Then he would lie staring, it seemed for hours, at the thin path across the ceiling made by a street lamp, feeling all at once a weakness in the pit of his stomach, a physical horror of what the day would bring forth. The words of the coach framed themselves in a sort of rhythmic chant which went endlessly knocking through his brain:
+“Catch every punt﻿—get off every kick﻿—make every tackle.”
+In the morning it was the same refrain, which never left him. He rose tired, with a limpness in every muscle, his head heavy as if bound across with biting bonds. He stood stupidly holding his wash-pitcher, looking out of the window, saying:
+“Good heavens! it’s only a few hours off now.”
+Then he began feebly to wash, repeating:
+“Get off every kick﻿—every kick.”
+Breakfast passed like a nightmare. He put something tasteless into his mouth, his jaws moved, but that was all. The brisk walk to chapel restored him somewhat, and the consciousness of holding himself before the gaze of the crowd. After first recitation, Regan joined him, and together they went across the campus, no longer the campus of the University, but beginning to swarm with strangers, and strange colors amid the blue.
+“How are you feeling?” said Regan in a fatherly sort of way, as they went through Phelps and out on to the Common.
+“Tom, my shoes stick to the ground, my knees are made of paper, and I’m hollow from one end to the other.”
+“Fine!”
+“Oh, *is* it?”
+“You’ll be a bundle of fire on the field.”
+“Let’s not walk too far. We want to keep fresh,” said Stover, feeling indeed as though every step was draining his energy.
+“Rats! let’s saunter down Chapel Street and see the crowds come in.”
+“You old rhinoceros, have you any nerves?”
+“Lots, but they’re a different sort. By George, isn’t it a wonderful sight?”
+Side by side with Regan, a certain shame steadied Stover.
+
+===Chinese===
+
+「我还告诉你，斯托弗，因为你是那种打的料——等你明白全部指望只剩一个打字，你反倒打得更狠。我说得对不对？」
+「但愿对，学长。」
+「好了，再做一件更难的事。把自己牢牢攝住。什么都别想；上床，睡觉。」
+这最后一道戒令，尽管他竭力遵行，终究超出斯托弗的力气。他整夜在断续的浅睡里闪进闪出。有时他醒来，一个成功的热梦烧得他满腔沸热的渴望。随后他躺着睁眼，仿佛一睁几个钟头，望着街灯在天花板上划出的那道细细的光路，胃底下忽然一软，对这一天将拖出来的东西生出一种肉体上的恐惧。教练的话自己排成了一种有节奏的诵咒，无休无止地敲着他的脑子：
+「接住每个球——出脚每记踢——擒抱每一下。」
+早晨还是这一套叠句，一步不离他。他起来时倦得很，每一条肌肉都软塌塌的，脑袋沉得像拿几道咬人的箍捆过。他傻站着，手里端着洗脸的水罐，望着窗外，说：
+「老天爷！没几个钟头了。」
+随后他没精打采地洗漱，嘴里念着：
+「每记球都出手——每一记。」
+早饭像一场梦魇咽下去。他往嘴里放了些没味的东西，牙床动着，仅此而已。快步走到礼拜堂，才稍许回过点神——在众人的注视下挺住自己，这份自觉也帮了忙。第一堂课下来，里甘来同他汇合，两人穿过校园——校园已不再属于大学，开始让陌生的人潮灌满，蓝色中间夹进各色陌生的颜色。
+「感觉怎么样？」里甘说，一副老父亲似的口气。两人穿过费尔普斯楼，走上公共绿地。
+「汤姆，我的鞋粘在地上，膝盖是纸糊的，从这头到那头，整个人是空心的。」
+「好极了！」
+「哦，*好*得很？」
+「到了场上你就是一捆火。」
+「别走太远了。得留着劲，」斯托弗说，当真觉得每一步都在漏他的气力。
+「呸！咱们蹓到教堂街，看人潮涌进来。」
+「你这头老犀牛，你就没有神经吗？」
+「多得是，只是另一种。天哪，这景象多了不起，是不是？」
+同里甘并肩走，某种羞愧反倒把斯托弗稳住了。
+
+===Original===
+
+They went silently through the surging, arriving multitude, all intoxicated with the joy and zest of the great game. In and out, newsboys howling papers with headlines and pictures of the team thrust their wares before their eyes, while a pestiferous swarm of strange peddlers shrieked:
+“Get your colors here!”
+“Get your winnin’ color.”
+Suddenly Stover saw a headline﻿—his name and the caption:
+
+> Stover the Weak Spot
+
+“Let’s get a paper,” he said, nervously drawn to it.
+“No you don’t,” said Regan, who had seen it. “Come on, now, get out of here, someone might walk on your foot or stick a hatpin in your eye.”
+“What time is it?”
+“Time to be getting back.”
+“Tom, do you know how much I weigh?” said Stover irrelevantly.
+“What the deuce?”
+“I weigh one hundred and forty-one pounds,” said Stover solemnly, as though imparting a State secret.
+“Go on, be loony if you want,” said Regan. “I’ve seen bruisers before a fight act like high school girls. If you’ve got something on your mind, why talk it out, it’ll do you good.”
+“It’s awful﻿—it’s awful,” said Stover, shaking his head.
+“What’s awful?”
+“It’s awful to think I’m the weak spot, that if they only had a decent fullback there would be a chance. I’ve no right there﻿—everyone knows it, and everyone’s groaning about it.”
+“Go on.”
+“That’s all,” said Stover, a little angry.
+“Well, then come on, I’m getting hungry.”
+“Hungry! Tom, I’d like to knock the spots out of you,” said Dink, laughing despite himself.
+“Dink, old bantam,” said Regan, resting his huge paw on Stover’s shoulder in rough affection, “you’re all right. I say so and I know it. Now shut up and come on.”
+
+===Chinese===
+
+两人不声不响地穿过涌动而来的人众——人人都为大球的欢喜和兴味醉着。报童钻进钻出，嚎着刊有标题和球队照片的报纸，把货直往人眼前杵；还有一伙讨厌的小贩尖声叫：
+「这儿买彩带喽！」
+「买你的胜利色喽！」
+忽然斯托弗看见一条标题——他的名字，还有那行题目：
+
+> 斯托弗：薄弱的一环
+
+「买份报纸吧，」他说，被它神经质地拽着。
+「你才不买，」里甘说，他也看见了。「走，快离开这儿，万一谁踩你一脚，或一根帽针戳了你的眼。」
+「几点了？」
+「该回去的点了。」
+「汤姆，你知道我多重吗？」斯托弗没头没脑地说。
+「搞什么？」
+「我重一百四十一磅，」斯托弗郑重地说，像交底一桩国家机密。
+「去你的，要疯随你疯，」里甘说。「我见过打手赛前那副样子，活像女中生。心里有事，就倒出来，倒出来痛快。」
+「糟透了——糟透了，」斯托弗摇着头说。
+「什么糟透了？」
+「想想看，我就是那个薄弱的一环；他们但凡有个像样点的全卫，就还有一线机会。我没资格站在那儿——谁都知道，谁都在唉声叹气。」
+「接着说。」
+「说完了，」斯托弗说，有点恼。
+「那好，走，我饿了。」
+「饿了！汤姆，真想把你那几块斑点敲下来，」丁克说，不由得笑了。
+「丁克，你这小斗鸡，」里甘把那只大熊掌按上斯托弗的肩头，粗里粗气地疼他，「你没毛病。我说了，我知道。闭嘴，走。」
 
 ## X / 十
 ===Original===
@@ -7353,384 +7353,6 @@ He was silent, thinking of the year that had passed, wondering if the next would
 
 他沉默了，想着过去这一年，想着下一年会不会也给他同样的锤炼、同样的疲惫；想着如果三年苦熬到头，落到他头上的若也是那一票之差——他能不能像达德利那样，站到全校面前，带笑把苦药咽下去。
 
-## XIX / 十九
-===Original===
-
-It was only a little after nine. He had left in the company of Joe Hungerford, who had ostensibly taken the opportunity of going with him.
-“I say, Dink,” he began directly, in the blustering, full-mouthed way he had when excited, “I say bully for you. Lord, I liked to hear you talk out.”
-“It’s all simple enough,” said Stover, surprised at the other’s enthusiasm. “I suppose I wouldn’t have said all I did if it hadn’t been for Hunter.”
-“Oh, Jim’s a damned hard-shell from way back,” said Hungerford good-humoredly, “never mind him. I say though, Dink, you really have been going round, haven’t you, breaking through the lines?”
-“Yes, I have.”
-“I wish you’d take me around with you some time,” said Hungerford enviously.
-“Why the deuce don’t you break in yourself?”
-“It doesn’t come natural, Dink,” said the inheritor of millions regretfully. “I never went through boarding-school like you fellows. By George, it’s just what I want, what I hoped for here! and, damn it, what I’m not getting!”
-“You know, Joe,” said Dink suddenly, “there wouldn’t be any society problem if fellows that felt the way you and I do would assert themselves. By George, there’s nothing wrong with the soph societies, the trouble is with us.”
-“I’m not so sure,” said Hungerford seriously.
-“Rats!”
-“You know, Dink,” said Joe with a little hesitation, “it is not everyone who understands you or what you’re doing.”
-“I know,” said Stover, laughing confidently. “Some have got an idea I’ve got some great political scheme, working in with the outsiders to run for the Junior Prom, or something like that.”
-“No, it’s not all that. I don’t think some of our crowd realize what you’re doing﻿—rather fancy you’re cutting loose from them.”
-“Let them think,” said Stover carelessly. Then he added with some curiosity: “Has there been much talk?”
-“Yes, there has.”
-“Anyone spoken to you?”
-“Yes.”
-“I know﻿—I know they’ve got an idea I’m queering myself﻿—oh, that word ‘queer’; it’s the bogey of the whole place.”
-“You’re right there! But, Dink, I might as well let you know the feeling; it isn’t simply in our set, but some of the crowd ahead.”
-“Le Baron, Reynolds?”
-“Yes. Haven’t they ever﻿—ever said anything to you?”
-“Bless their simple hearts,” said Stover, untroubled. “So they’re worrying about me. It’s rather humorous. It’s their inherited point of view.
-
-===Chinese===
-
-才刚过九点。他动身时由乔·亨格福德作伴——后者摆出一副顺路的架势陪他同行。
-
-「我说，丁克，」他一上来就开腔，用他一激动就有的那种粗声大气、满嘴跑风的调子，「我说，好样的！天哪，听你把话讲透，真痛快。」
-
-「这都没什么。」斯托弗说，为对方的热乎吃惊。「要不是为了亨特，我大概也说不了那么多。」
-
-「哦，吉姆是个老顽固，一贯的，」亨格福德好脾气地说，「别理他。不过我说，丁克，你这段时间真的一直在转，是不是——一道道圈子往外闯？」
-
-「是。」
-
-「哪天你转的时候带上我。」亨格福德羡慕地说。
-
-「你自己怎么不闯？」
-
-「这本事不是天生的，丁克，」这位百万家产的继承人遗憾地说。「我没像你们那样上过寄宿学校。天哪，这正是我要的，我到这儿来就盼的这个！可是见鬼，偏偏没得到！」
-
-「你知道，乔，」丁克忽然说，「要是你我这样想的人都敢站出来，会社的问题根本就不会有。天哪，二年级会社没什么错，错在我们自己。」
-
-「我倒不敢说。」亨格福德正色道。
-
-「胡说！」
-
-「你知道，丁克，」乔带点迟疑地说，「不是人人都懂你，懂你在干什么。」
-
-「我知道，」斯托弗笑着说，满有把握。「有人当是我憋着什么了不得的政治大计，联合圈外人去竞选三年级舞会什么的。」
-
-「不，不光是那个。我看咱们圈里有些人没弄明白你在干什么——倒以为你是要甩开他们单飞。」
-
-「随他们想。」斯托弗不当回事。随后又带点好奇地添了一句：「议论多吗？」
-
-「多。」
-
-「有人找过你谈？」
-
-「有。」
-
-「我知道——我知道他们觉得我在坏自己的事——哦，『坏』这个字；整个这地方的妖怪。」
-
-「这你算说着了！可是丁克，我还是让你知道这股风声吧；不光咱们圈里，上头一些人也这么看。」
-
-「勒巴龙、雷诺兹？」
-
-「是。他们从来没——没跟你提过？」
-
-「上帝保佑这些单纯的灵魂，」斯托弗说，一点不烦。「这么说他们还替我操上心了。挺好笑的。这是他们祖传的观点。
-
-===Original===
-
-Le Baron, Joe, could no more understand what we are thinking about﻿—and yet he’s a fine type. Sure, he’s stopped me a couple of times and shaken his head in a worried, fatherly way. To him, you see, everything is selective; what he calls the fellow who doesn’t count, the ‘fruit,’ is really outside what he understands, the fellows who are in the current of what’s being done here. I must talk it out with him sometime. We’ve come to absolutely opposite points of view. And yet the curious thing is, he’s fond as the deuce of me.”
-“Yes, that’s so,” said Hungerford. He did not insist, seeing that Stover was insensible to the hints he had tried to convey. Not wishing to express openly a point of view which was personally unsympathetic, he hesitated and remained silent.
-“Coming up for a chin?” said Dink, as they neared the campus.
-“No, I’ve got a date at Heub’s. I say, Dink, I’m serious in what I said. I want to wake up and get around. Work me in.”
-“You bet I will, and you’ll meet a gang that really have some ideas.”
-“That’s what I want. Well, so long.”
-“So long, Joe.”
-Dink, turning to the right, entered the campus past Battell. He had never before felt so master of himself, or surer of a clear vision. The thought of his instinctive return to the Storys’, and the knowledge that he had distinguished himself before Jean Story, gave him a certain exhilaration. He began to feel the opportunity that was in his hands. He remembered with pleasure Hungerford’s demand to follow where he had gone, and he said to himself:
-“I can make this crowd of mine see what the real thing is﻿—and, by George, I’m going to do it.”
-As he delayed in the campus, Le Baron and Reynolds passed him, going toward Durfee.
-“Hello, Dink.”
-“Hello there.”
-He continued on to his entry, and, turning, saw the two juniors stop and watch him. Without heed he went up to his room, lit the dusty gas-jet, and went reverently to his bureau. He was in his bedroom, standing there in a sentimental mood, gazing at the one or two little kodaks he had displayed of Jean Story, when a knock sounded. He turned away abruptly, singing out:
-“Let her come.”
-The door opened and someone entered, and, emerging from his bedroom, he beheld to his surprise Le Baron and Reynolds.
-“Hello,” he said, puzzled.
-“Anything doing, Dink?” said Le Baron pleasantly.
-“Not a thing. Make yourself at home,” he said hastily. “Take a seat.
-
-===Chinese===
-
-乔，勒巴龙是无论如何理解不了我们在想什么的——可他是个不错的典型。真的，他拦过我一两回，摆出一副忧心忡忡的老子样，直摇头。你瞧，在他眼里一切都要筛选；他管那些不算数的人叫『果子』，其实是出了他理解的范围——出了那些汇入这里正在做的事的主流的人。哪天我得同他把话谈透。我们走到了截然相反的立场。可有意思的是，他喜欢我喜欢的要命。」
-
-「对，是这样。」亨格福德说。他见斯托弗对自己递过去的那些暗示毫无知觉，也就不再坚持。他不愿把一个自己心里并不认同的看法说破，迟疑了一下，沉默了。
-
-「上来聊会儿？」快到校园时丁克说。
-
-「不了，我在赫布餐馆有个约。我说丁克，我说的是正经的。我要醒过来，到处走走。把我也带进去。」
-
-「包在我身上，你会见到一帮真有想法的人。」
-
-「我要的就是这个。那，回见。」
-
-「回见，乔。」
-
-丁克右拐，打巴特尔楼边进了校园。他从没像这样觉得自己是自己的主人，也从没这样确信自己看得清楚。想起自己那趟凭本能折回斯托里家的举动，又知道自己在琼·斯托里面前露了脸，他心头一阵振奋。他开始搯出自己手里握着的机会。他愉快地记起亨格福德夬求跟他走同一条路，对自己说：
-
-「我能让我这拨人看清什么是真东西——天哪，我一定办到。」
-
-他在校园里磨蹭着的当口，勒巴龙和雷诺兹从他身边走过，朝达菲楼去。
-
-「你好，丁克。」
-
-「你好。」
-
-他继续走向自己的楼门，一回头，看见那两个三年级生停下脚步，正望着他。他没在意，上楼进屋，点着落了灰的煤气灯，怀着虔敬走到五斗柜前。他在卧室里，正一动情地站在那儿，望着摆出来的那一两张琼·斯托里的柯达小照，门上响起敲击。他霍然转过身，扬声喊：
-
-「进来。」
-
-门开了，有人进来，他从卧室一出来，吃了一惊——勒巴龙和雷诺兹。
-
-「你好。」他说，一头雾水。
-
-「忙什么呢，丁克？」勒巴龙和颜悦色地说。
-
-「没忙什么。别客气，」他赶紧说。「坐。
-
-===Original===
-
-Pipe tobacco in the jar﻿—cigarettes on the table.”
-Each waved his hand in dissent. Reynolds seated himself in a quick, businesslike way on the edge of his chair; Le Baron, more sociable, passed curiously about the room, examining the trophies with interest.
-“I wonder what’s up now,” thought Dink, without uneasiness. He knew that it was the custom of men in the class above about to go into the senior societies to acquaint themselves with the tendencies of the next class. “That’s it,” he said to himself; “they want to know if I’m heeling Bones or Keys.”
-“You’ve got a great bunch of junk,” said Le Baron, finishing his inspection.
-“Yes, it’s quite a mixture.”
-Le Baron, refusing a seat, stood before the fireplace, a pocket knife juggling in his hands, seeking an opening.
-“Here, I’ll have a cigarette,” he said finally, with a frown.
-Reynolds, more businesslike, broke out:
-“Dink, we’ve dropped in to have a little straight talk with you.”
-“All right.”
-He felt a premonition of what was coming, and the short note of authority in Reynolds’s voice seemed to stiffen everything inside of him.
-“We’ve dropped a few hints to you,” continued Reynolds, in his staccato manner, “and you haven’t chosen to understand them. Now we’re going to put it right to you.”
-“Hold up, Benny,” said Le Baron, who had lit his cigarette, “it’s not necessary to talk that way. Let me explain.”
-“No, put it to me straight,” said Stover, looking past Le Baron straight into Reynolds’s eyes. An instinctive antagonism was in him, the revolt of the man of action, the leader in athletics, at being criticized by the man of the pen.
-“Stover, we don’t like what you’ve been doing lately.”
-“Why not?”
-“You’re shaking your own crowd, and you’re identifying yourself with a crowd that doesn’t count. What the deuce has got into you?”
-“Just shut up for a moment, Benny,” said Le Baron, giving him a look, “you’re not putting the thing in the right way.”
-“I’m not jumping on anyone,” said Reynolds. “I’m giving him good advice.”
-Stover looked at him without speaking, then he turned to Le Baron.
-“Well?”
-“Look here, Dink,” said Le Baron conciliatingly. “A lot of us fellows have spoken to you, but you didn’t seem to understand. Now, what I’m saying is because I like you, and because you are making a mistake.
-
-===Chinese===
-
-「罐里是烟斗丝——桌上是纸烟。」
-
-两人都摆手谢绝。雷诺兹利利索索、公事公办地在椅子边沿坐下；勒巴龙随和些，饶有兴味地在屋里转，一件件端详那些战利品。
-
-「这是唱哪出。」丁克想，并不慌。他知道，上头班里将要进毕业班会社的人，素有摸底下一个班的风向的惯例。「就是了，」他心里说；「他们是想知道我是不是在巴望髅髅会或者钥匙会。」
-
-「你这一堆破烂宝贝可真不少。」勒巴龙看完了说。
-
-「是，大杂烩。」
-
-勒巴龙不肯坐，立在壁炉前，手里耍着一把折刀，找话头。
-
-「这样，我来支烟。」他末了皱着眉说。
-
-更干脆的雷诺兹开了口：
-
-「丁克，我们顺路进来，要同你直说几句。」
-
-「好。」
-
-他预感到要来什么，而雷诺兹嗓音里那点短促的居高临下，像把他浑身的什么都激硬了。
-
-「我们递过几回话给你，」雷诺兹接着说，还是他那顿挫的调子，「你却偏不接。现在我们把话挑明。」
-
-「打住，本尼，」点着了烟的勒巴龙说，「用不着这么讲。让我来说。」
-
-「不，跟我直说。」斯托弗说，目光越过勒巴龙，直钉进雷诺兹的眼睛。一股本能的敌意在他身上——行动的人、运动场上的领袖，对舞文弄墨之辈的指摘天然的反感。
-
-「斯托弗，你近来干的这些事，我们不喜欢。」
-
-「为什么？」
-
-「你在拆自己圈子的台，还同一个算不上数的圈子搅在一起。你到底中了什么邪？」
-
-「先闭会儿嘴，本尼，」勒巴龙翔了他一眼，「你这话说得不对路。」
-
-「我又没踩谁，」雷诺兹说。「我是给他进良言。」
-
-斯托弗看着他，不说话，然后转向勒巴龙。
-
-「说吧。」
-
-「是这样，丁克，」勒巴龙打着圆场。「我们好些人同你说过话了，可你像没听懂。我现在说这些，是因为我喜欢你，也因为你正在犯一个错。
-
-===Original===
-
-We’re interested personally, and for the society’s sake, in seeing you make out of yourself what you ought to be, one of the big men of the class. Dink, what’s happened? Have you lost your nerve about anything﻿—anything wrong?”
-“Wait a moment﻿—let me understand the thing,” said Stover, absolutely dumbfounded. Reynolds’s purely unintentional false start had left him cold with anger. “Am I to understand that you have come here to inform me that you do not approve of the friends I’ve been making?”
-“Hold up,” said Le Baron.
-“No, let’s have it straight. That’s what I want, too,” he said quickly, facing Reynolds. “You criticize the crowd I’m going with, and you want me to chuck them. That’s it in plain English, isn’t it?”
-A little flush showed on Reynolds’s face. He, too, felt the physical superiority in Stover, and the antagonism thereof, and, being provoked, he answered more shortly than he meant to:
-“Let it go at that.”
-“Is that right?” said Stover, turning to Le Baron.
-“Now, look here, Dink, there’s no use in getting hot about this,” said Le Baron uneasily. “No one’s forcing anything on you. We are here as your friends, telling you what we believe is for your own good.”
-“So you think if I go on identifying myself with the crowd I’m with that I may ‘queer’ myself?”
-“That’s rather strong.”
-“Why not have it out?”
-“This is true,” said Le Baron, “that the men in your own crowd don’t understand your cutting loose from them, and that no one can make out why you’ve taken up with the crowd you have.”
-The explanation which might have cleared matters was forgotten by Stover in the wound to his vanity.
-“You haven’t answered my question.”
-“Well, Dink, to be honest,” said Le Baron, “if you keep on deliberately, there is more than a chance of﻿—”
-“Of queering myself?”
-“Yes.”
-“Being regarded as a sort of wild man, and missing out on a senior election.”
-“That’s what we want to prevent,” said Le Baron, believing he saw a reasonable excuse. “You’ve got everything in your hands, Stover, don’t waste your time﻿—”
-“One moment.”
-Stover, putting out his hand, interrupted him. He locked his hands behind his back, twisting them in physical pain, staring out the window, unable to meet the suddenness of the situation.
-“You’ve been quite frank,” he said, when he was able to speak.
-
-===Chinese===
-
-「看你把自己长成你该成为的样子——班里数得着的人物——这是我们私心所愿，也是为会社着想。丁克，出什么事了？你是不是在哪件事上泄了气——哪儿不对了？」
-
-「等一下——让我弄明白这桩事。」斯托弗说，完全懵了。雷诺兹那全然无心的开场失手，让他气得发冷。「我是不是该这样理解：二位上这儿来，是要通知我，你们不赞成我近来交的朋友？」
-
-「打住。」勒巴龙说。
-
-「不，把话挑直。我要的也是这个。」他很快地说，正面对着雷诺兹。「你们批我这拨人，要我甩了他们。白纸黑字就是这个意思，对不对？」
-
-雷诺兹脸上腾起一点红。他也感到了斯托弗身上那股体格上的压制，和随之而来的敌意，被激之下，回答得比本意更冲：
-
-「就这么说吧。」
-
-「是这么回事？」斯托弗转向勒巴龙。
-
-「好了，听着，丁克，这事犯不上动火，」勒巴龙不安地说。「没人强按你的头。我们是作为朋友来的，把我们认为为你好的话告诉你。」
-
-「这么说，你们是觉得，我要是继续同眼下这拨人为伍，就可能『坏了自己的事』？」
-
-「这话重了。」
-
-「何不说透？」
-
-「有这么回事，」勒巴龙说，「你自己圈里的人不懂你为什么甩开他们，也没人弄得明白你怎么就跟了现在这伙人。」
-
-这本可把事情说清的一句解释，斯托弗却全然没听进去——他的虚荣受了伤。
-
-「你还没回答我的问题。」
-
-「那么，丁克，说老实话，」勒巴龙说，「你要是存心一条道走下去，那就多半有可能——」
-
-「坏了我自己的事？」
-
-「是。」
-
-「被当成半个野人，毕业班会社的选举也落了空。」
-
-「我们正要拦住这个，」勒巴龙说，只当自己抓住了一个说得通的理由。「什么都攋在你手里，斯托弗，别糟蹋了自己——」
-
-「慢着。」
-
-斯托弗伸出手，打断了他。他把双手反锁在背后，绞着，肉一般地疼，眼睛瞪着窗外，应付不来这局面的陡转。
-
-「二位很坦率。」他等能开口了才说。
-
-===Original===
-
-“You have not come to me to dictate who should be my friends here, though that’s perhaps a quibble, but as members of my sophomore society you have come to advise me against what might queer me. I understand. Well, gentlemen, you absolutely amaze me. I didn’t believe it possible. I’ll think it over.”
-He looked at them with a quick nod, intimating that there was nothing more to be discussed. Reynolds, saying something under his breath, sprang up. Le Baron, feeling that the interview had been a blunder from the first, said suddenly:
-“Benny, see here; let me have a moment’s talk with Dink.”
-“Quite useless, Hugh,” said Stover, in the same controlled voice. “There’s nothing more to be said. You have your point of view, I have mine. I understand. There’s no pressure being put on me, only, if I am to go on choosing my friends as I have﻿—I do it at my own risk. I’ve listened to you. I don’t know what I shall answer. That’s all. Good night.”
-Reynolds went out directly, Le Baron slowly, with much hesitation, seeking some opportunity to remain, with a last uneasy glance.
-When Stover was left to himself, his first sensation was of absolute amazement. He, the big man of the class, confident in the security of his position, had suddenly tripped against an obstruction, and been made to feel his limitations.
-“By Heavens! If anyone would have told me, I wouldn’t have believed it﻿—the fools!”
-The full realization of the pressure that had been exerted on him did not yet come to him. He was annoyed, as some wild animal at the first touch of a rope that seems only to check him.
-He moved about the room, tossing back his hair impatiently.
-“That’s what Hungerford was trying to hint to me,” he said. “So my conduct has been under fire. What I do is a subject of criticism because I’ve gone out of the beaten way, done something they don’t understand﻿—the precious idiots!” Then he remembered Reynolds, and his anger began to rise. “The little squirt, the impudent little scribbler, to come and tell me what I should or shouldn’t do! How the devil did I ever keep my temper? Who is he anyhow? I’ll give him an answer!”
-All at once he perceived the full extent of the situation, and what a defiance would mean to those leaders in the class above, men marked for Skull and Bones, the society to which he aspired.
-“No pressure!” he said aloud, with a grim laugh, “Oh, no! no pressure at all!
-
-===Chinese===
-
-「你们来，不是要指定我在这里该交谁——虽然这多半是抠字眼——而是作为我那个二年级会社的会员，来劝我别做那些可能坏我事的事。我懂了。好吧，先生们，你们让我开了眼。我原不信有这种事。我会想想的。」
-
-他朝两人一点头，示意没什么可谈的了。雷诺兹低声咕哝了句什么，霍地起身。勒巴龙只觉这场会谈打头就走了失着，忽然说：
-
-「本尼，这样；让我同丁克单独说两句。」
-
-「不必了，休，」斯托弗说，还是那副克制的嗓音。「没什么可说的了。你们有你们的立场，我有我的。我明白。没人对我施压；只是，我若照旧择我的友——后果自负。二位的话我听了。怎么回，我不知道。就这样。晚安。」
-
-雷诺兹径直走了，勒巴龙走得慢，一路迟疑，想找个体面的由头留下，末了不安地望了一眼。
-
-屋里只剩斯托弗一个人时，他的头一个感觉是彻底的错愕。他，全班的大人物，笃信自己的位置稳如泰山，忽然绊上一块暗桩，被人硬生生搋出了自己的斤两。
-
-「老天！谁要早告诉我，我断不会信——这帮蠢货！」
-
-加在他身上的这份压力，他还没有全盘咔摸过来。他只是恼，像一头野物初初挨着缰绳，那绳似乎只是轻轻勒了一下。
-
-他在屋里走来走去，不耐烦地把头发往后一甩。
-
-「亨格福德想给我递的就是这个话。」他说。「这么说，我的行止早就在炮火之下了。我做的事成了话柄，就因为我走了岔道，干了他们不懂的事——这群宝贝蠢货！」随后他想起雷诺兹，火气开始上涌。「那小豆子，那不知天高地厚的小爬格子的，跑来教训我什么该做什么不该做！我他妈是怎么忍住这口气的？他算老几？我给他个答复！」
-
-募地，他看清了局面的全部尺寸，看清了一记挑战对上头那批领袖意味着什么——那些人，个个内定了髅髅会——他一心向往的那个会社。
-
-「没有施压！」他出声说，狩笑一声，「哦，没有！一点压力都没有！
-
-===Original===
-
-Advice only﻿—take it or leave it, but the consequences are on your head. By Heavens, I wouldn’t have believed it.” It hurt him, it hurt him acutely, that he, who had won his way to leadership, should have sat and listened to those who were the masters of his success.
-“Hold up, hold up, Dink Stover,” he said, all at once. “This is serious﻿—a damn sight more serious than you thought. It’s up to you. What are you going to do about it?”
-All at once the temper that always lay close to his skin, uncontrollable and violent, broke out.
-“By Heavens﻿—and I stood for it﻿—I stood there quietly and listened, and never said a word! But I didn’t realize it﻿—no, I didn’t realize it. Yes, but he won’t understand it, that damned little whippersnapper of a Reynolds; he’ll think I’ve kowtowed. He will, will he? We’ll see! By Heavens, that’s what their society game means, does it! Thank Heaven, I didn’t argue with them. At least I didn’t do that.”
-He strode over quickly, and seizing his cap clapped it on his head, and stopped.
-“Now or never,” he said, between his teeth.
-He went out slamming the door; and as he went, furiously, all the anger and humiliation blazed up in a fierce revolt﻿—he, Dink, Dink Stover, had stood tamely and listened while others had come and told him what to do, told him in so many words that he was “queering” himself. He went out of the entry almost at a run, with a sort of blind, unreasoning idea that he could overtake them. By the fence he almost upset Dopey McNab, who called to him fruitlessly:
-“Here﻿—I say, Dink! What the devil!”
-He reached the center of the campus before he stopped. He had quite lost control of himself; he knew what he would say, and he didn’t care. Suddenly he recalled where Reynolds roomed, and went hotfoot for Vanderbilt, with a fierce physical longing to be provoked into a fight.
-He arrived at the door breathlessly, a lump in his throat, never considering the chances of finding them out.
-Le Baron and Reynolds were before the fireplace in a determined argument. He shut the door behind him, and leaned against it, digging his nails into his hands with the effort to master his voice.
-
-===Chinese===
-
-「只是忠告——听不听随你，后果可记在你头上。老天，我死也不信。」这件事伤了他，狠狠地伤了他——他，一路打拼上领袖之位的人，竟坐着听完了一席话，说话的偏偏是他这份成功的判官。
-
-「打住，打住，丁克·斯托弗，」他忽然对自己说。「这是大事——比你以为的大得多的大事。看你的了。你打算怎么办？」
-
-募地，那股始终贴着皮长的火气——压不住、烈性的——炸了。
-
-「老天——我居然受了——居然站在那儿老老实实听完，一个字没还！可我当时没回过味来——是，没回过味来。可是，雷诺兹那个可恶的小狂徒不会这么想；他会当我磕了头。他敢，是吗？走着瞧！老天，他们的会社把戏就是这个意思，是吗！谢天谢地，我没同他们辩。至少这一件我没做。」
-
-他大步抢过去，抓起帽子往头上一扣，又停住。
-
-「此时不干，更待何时。」他咬着牙说。
-
-他挥门而出；一路走着，狂怒里，全部的怒与辱烧成一场凶暴的哗变——他，丁克，丁克·斯托弗，居然温顺地站着听完了别人上门来吩咐他怎么做，一字一句告诉他他在「坏自己的事」。他几乎是跑着冲出楼门的，带着一种盲目的、不讲理的念头：能追上他们。围栏边他差点撞翻多皮·麦克纳布，那位的喊声白费了：
-
-「喂——我说，丁克！搞什么鬼！」
-
-他一口气跑到校园中央才停住。他已完全管不住自己；他知道他要说什么，也豁出去了。他猛地想起雷诺兹住哪儿，拔腿直奔范德比尔特楼，带着一股肉体性的凶狠渴望——巴不得有人撩他动手。
-
-他气喘吁吁赶到门口，喉咙里堵着一团，压根没想过扑空的几率。
-
-勒巴龙和雷诺兹正在壁炉前较着劲争论。他反手关门，抵在门上，指甲掐进手掌，拼命管住自己的嗓音。
-
-===Original===
-
-The two juniors, struck by the violence of his entrance, turned abruptly, and Le Baron, a little pale, started forward, saying:
-“I say, Dink﻿—”
-“Look here,” he cried, flinging out a hand for silence, “I don’t know why I didn’t say it to you there﻿—when you spoke to me. I don’t know. I’m a low-livered coward and a skunk because I didn’t! But I know now what I’m going to say, and I’ll say it. You came to me, you dared to come to me and tell me what I was to do﻿—to heel﻿—that’s what you meant; to cut out fellows I know and respect﻿—oh, you didn’t have the courage to say it out, but that’s it. Well, now, I’ve just got one thing to say to you both. If this is what your society business means, if this is your idea of democracy﻿—I’m through with you﻿—”
-“Hold up,” said Le Baron, springing forward.
-“I won’t hold up,” said Stover, beside himself, “for you or for anyone else, or whatever you can do against me! Here’s my answer﻿—I’m through! You and the whole society can go plumb to Hell!”
-And suffocating, choking, blinded with his fury, he thrust his hand into his breast, and tore from his shirt the pin he had been given to wear, and flung it on the floor, stamped upon it, and bolted from the room.
-
-===Chinese===
-
-两位三年级生被他这闯进来的凶势惊得霍然转身，勒巴龙脸色发白，迎上来，说：
-
-「我说，丁克——」
-
-「听着，」他喊，一挥手叫人嘨声，「我不明白当时为什么没当场对你们说——你们对我说话的时候。我不明白。我没说，我是个下作的懦夫、一只臭鼬！可我现在知道我要说什么了，我就说。你们上我那儿去，竟敢上我那儿去，吩咐我该干什么——去跑腿——你们就是这个意思；要割掉我认识的人、敬重的人——哦，你们没胆子说出口，可就是这个。好，现在，我只对二位说一句。如果这就是你们会社那一套的意思，如果这就是你们所谓的民主——我跟你们恩断义绝——」
-
-「打住。」勒巴龙抢步上前。
-
-「我不打住，」斯托弗已经疯了，「不为你，也不为任何人，不管你们能把我怎样！这就是我的答复——恩断义绝！你，还有你们整个会社，都给我见鬼去！」
-
-憋着，呛着，怒火烧瞎了眼，他一把插进怀里，从衬衫上扯下那枚发给他佩戴的徽针，挥在地上，一脚跺上去，夺门而出。
-
 ## XV / 十五
 ===Original===
 
@@ -9248,6 +8870,384 @@ But the young girl, without speaking, nodded her head slightly, continuing to lo
 斯托弗从谈话里退出来。他望了琼·斯托里一眼，不知道她懂没懂他回来的原委，懂没懂他这一篇话只说给她的耳朵。她还在琴边，一只手搭在键盘上，望着他，那双大眼睛里还是那副郑重的、微含着痛的神情。他寻了个由头告辞，站在她身边的那一秒，他大胆地——甚至带着一点逶强——望进她的眼睛，像在问：
 「你懂吗？」
 可姑娘没有说话，只微微点了点头，继续用她那副恋恋的、略带受伤的目光望着他。
+
+## XIX / 十九
+===Original===
+
+It was only a little after nine. He had left in the company of Joe Hungerford, who had ostensibly taken the opportunity of going with him.
+“I say, Dink,” he began directly, in the blustering, full-mouthed way he had when excited, “I say bully for you. Lord, I liked to hear you talk out.”
+“It’s all simple enough,” said Stover, surprised at the other’s enthusiasm. “I suppose I wouldn’t have said all I did if it hadn’t been for Hunter.”
+“Oh, Jim’s a damned hard-shell from way back,” said Hungerford good-humoredly, “never mind him. I say though, Dink, you really have been going round, haven’t you, breaking through the lines?”
+“Yes, I have.”
+“I wish you’d take me around with you some time,” said Hungerford enviously.
+“Why the deuce don’t you break in yourself?”
+“It doesn’t come natural, Dink,” said the inheritor of millions regretfully. “I never went through boarding-school like you fellows. By George, it’s just what I want, what I hoped for here! and, damn it, what I’m not getting!”
+“You know, Joe,” said Dink suddenly, “there wouldn’t be any society problem if fellows that felt the way you and I do would assert themselves. By George, there’s nothing wrong with the soph societies, the trouble is with us.”
+“I’m not so sure,” said Hungerford seriously.
+“Rats!”
+“You know, Dink,” said Joe with a little hesitation, “it is not everyone who understands you or what you’re doing.”
+“I know,” said Stover, laughing confidently. “Some have got an idea I’ve got some great political scheme, working in with the outsiders to run for the Junior Prom, or something like that.”
+“No, it’s not all that. I don’t think some of our crowd realize what you’re doing﻿—rather fancy you’re cutting loose from them.”
+“Let them think,” said Stover carelessly. Then he added with some curiosity: “Has there been much talk?”
+“Yes, there has.”
+“Anyone spoken to you?”
+“Yes.”
+“I know﻿—I know they’ve got an idea I’m queering myself﻿—oh, that word ‘queer’; it’s the bogey of the whole place.”
+“You’re right there! But, Dink, I might as well let you know the feeling; it isn’t simply in our set, but some of the crowd ahead.”
+“Le Baron, Reynolds?”
+“Yes. Haven’t they ever﻿—ever said anything to you?”
+“Bless their simple hearts,” said Stover, untroubled. “So they’re worrying about me. It’s rather humorous. It’s their inherited point of view.
+
+===Chinese===
+
+才刚过九点。他动身时由乔·亨格福德作伴——后者摆出一副顺路的架势陪他同行。
+
+「我说，丁克，」他一上来就开腔，用他一激动就有的那种粗声大气、满嘴跑风的调子，「我说，好样的！天哪，听你把话讲透，真痛快。」
+
+「这都没什么。」斯托弗说，为对方的热乎吃惊。「要不是为了亨特，我大概也说不了那么多。」
+
+「哦，吉姆是个老顽固，一贯的，」亨格福德好脾气地说，「别理他。不过我说，丁克，你这段时间真的一直在转，是不是——一道道圈子往外闯？」
+
+「是。」
+
+「哪天你转的时候带上我。」亨格福德羡慕地说。
+
+「你自己怎么不闯？」
+
+「这本事不是天生的，丁克，」这位百万家产的继承人遗憾地说。「我没像你们那样上过寄宿学校。天哪，这正是我要的，我到这儿来就盼的这个！可是见鬼，偏偏没得到！」
+
+「你知道，乔，」丁克忽然说，「要是你我这样想的人都敢站出来，会社的问题根本就不会有。天哪，二年级会社没什么错，错在我们自己。」
+
+「我倒不敢说。」亨格福德正色道。
+
+「胡说！」
+
+「你知道，丁克，」乔带点迟疑地说，「不是人人都懂你，懂你在干什么。」
+
+「我知道，」斯托弗笑着说，满有把握。「有人当是我憋着什么了不得的政治大计，联合圈外人去竞选三年级舞会什么的。」
+
+「不，不光是那个。我看咱们圈里有些人没弄明白你在干什么——倒以为你是要甩开他们单飞。」
+
+「随他们想。」斯托弗不当回事。随后又带点好奇地添了一句：「议论多吗？」
+
+「多。」
+
+「有人找过你谈？」
+
+「有。」
+
+「我知道——我知道他们觉得我在坏自己的事——哦，『坏』这个字；整个这地方的妖怪。」
+
+「这你算说着了！可是丁克，我还是让你知道这股风声吧；不光咱们圈里，上头一些人也这么看。」
+
+「勒巴龙、雷诺兹？」
+
+「是。他们从来没——没跟你提过？」
+
+「上帝保佑这些单纯的灵魂，」斯托弗说，一点不烦。「这么说他们还替我操上心了。挺好笑的。这是他们祖传的观点。
+
+===Original===
+
+Le Baron, Joe, could no more understand what we are thinking about﻿—and yet he’s a fine type. Sure, he’s stopped me a couple of times and shaken his head in a worried, fatherly way. To him, you see, everything is selective; what he calls the fellow who doesn’t count, the ‘fruit,’ is really outside what he understands, the fellows who are in the current of what’s being done here. I must talk it out with him sometime. We’ve come to absolutely opposite points of view. And yet the curious thing is, he’s fond as the deuce of me.”
+“Yes, that’s so,” said Hungerford. He did not insist, seeing that Stover was insensible to the hints he had tried to convey. Not wishing to express openly a point of view which was personally unsympathetic, he hesitated and remained silent.
+“Coming up for a chin?” said Dink, as they neared the campus.
+“No, I’ve got a date at Heub’s. I say, Dink, I’m serious in what I said. I want to wake up and get around. Work me in.”
+“You bet I will, and you’ll meet a gang that really have some ideas.”
+“That’s what I want. Well, so long.”
+“So long, Joe.”
+Dink, turning to the right, entered the campus past Battell. He had never before felt so master of himself, or surer of a clear vision. The thought of his instinctive return to the Storys’, and the knowledge that he had distinguished himself before Jean Story, gave him a certain exhilaration. He began to feel the opportunity that was in his hands. He remembered with pleasure Hungerford’s demand to follow where he had gone, and he said to himself:
+“I can make this crowd of mine see what the real thing is﻿—and, by George, I’m going to do it.”
+As he delayed in the campus, Le Baron and Reynolds passed him, going toward Durfee.
+“Hello, Dink.”
+“Hello there.”
+He continued on to his entry, and, turning, saw the two juniors stop and watch him. Without heed he went up to his room, lit the dusty gas-jet, and went reverently to his bureau. He was in his bedroom, standing there in a sentimental mood, gazing at the one or two little kodaks he had displayed of Jean Story, when a knock sounded. He turned away abruptly, singing out:
+“Let her come.”
+The door opened and someone entered, and, emerging from his bedroom, he beheld to his surprise Le Baron and Reynolds.
+“Hello,” he said, puzzled.
+“Anything doing, Dink?” said Le Baron pleasantly.
+“Not a thing. Make yourself at home,” he said hastily. “Take a seat.
+
+===Chinese===
+
+乔，勒巴龙是无论如何理解不了我们在想什么的——可他是个不错的典型。真的，他拦过我一两回，摆出一副忧心忡忡的老子样，直摇头。你瞧，在他眼里一切都要筛选；他管那些不算数的人叫『果子』，其实是出了他理解的范围——出了那些汇入这里正在做的事的主流的人。哪天我得同他把话谈透。我们走到了截然相反的立场。可有意思的是，他喜欢我喜欢的要命。」
+
+「对，是这样。」亨格福德说。他见斯托弗对自己递过去的那些暗示毫无知觉，也就不再坚持。他不愿把一个自己心里并不认同的看法说破，迟疑了一下，沉默了。
+
+「上来聊会儿？」快到校园时丁克说。
+
+「不了，我在赫布餐馆有个约。我说丁克，我说的是正经的。我要醒过来，到处走走。把我也带进去。」
+
+「包在我身上，你会见到一帮真有想法的人。」
+
+「我要的就是这个。那，回见。」
+
+「回见，乔。」
+
+丁克右拐，打巴特尔楼边进了校园。他从没像这样觉得自己是自己的主人，也从没这样确信自己看得清楚。想起自己那趟凭本能折回斯托里家的举动，又知道自己在琼·斯托里面前露了脸，他心头一阵振奋。他开始搯出自己手里握着的机会。他愉快地记起亨格福德夬求跟他走同一条路，对自己说：
+
+「我能让我这拨人看清什么是真东西——天哪，我一定办到。」
+
+他在校园里磨蹭着的当口，勒巴龙和雷诺兹从他身边走过，朝达菲楼去。
+
+「你好，丁克。」
+
+「你好。」
+
+他继续走向自己的楼门，一回头，看见那两个三年级生停下脚步，正望着他。他没在意，上楼进屋，点着落了灰的煤气灯，怀着虔敬走到五斗柜前。他在卧室里，正一动情地站在那儿，望着摆出来的那一两张琼·斯托里的柯达小照，门上响起敲击。他霍然转过身，扬声喊：
+
+「进来。」
+
+门开了，有人进来，他从卧室一出来，吃了一惊——勒巴龙和雷诺兹。
+
+「你好。」他说，一头雾水。
+
+「忙什么呢，丁克？」勒巴龙和颜悦色地说。
+
+「没忙什么。别客气，」他赶紧说。「坐。
+
+===Original===
+
+Pipe tobacco in the jar﻿—cigarettes on the table.”
+Each waved his hand in dissent. Reynolds seated himself in a quick, businesslike way on the edge of his chair; Le Baron, more sociable, passed curiously about the room, examining the trophies with interest.
+“I wonder what’s up now,” thought Dink, without uneasiness. He knew that it was the custom of men in the class above about to go into the senior societies to acquaint themselves with the tendencies of the next class. “That’s it,” he said to himself; “they want to know if I’m heeling Bones or Keys.”
+“You’ve got a great bunch of junk,” said Le Baron, finishing his inspection.
+“Yes, it’s quite a mixture.”
+Le Baron, refusing a seat, stood before the fireplace, a pocket knife juggling in his hands, seeking an opening.
+“Here, I’ll have a cigarette,” he said finally, with a frown.
+Reynolds, more businesslike, broke out:
+“Dink, we’ve dropped in to have a little straight talk with you.”
+“All right.”
+He felt a premonition of what was coming, and the short note of authority in Reynolds’s voice seemed to stiffen everything inside of him.
+“We’ve dropped a few hints to you,” continued Reynolds, in his staccato manner, “and you haven’t chosen to understand them. Now we’re going to put it right to you.”
+“Hold up, Benny,” said Le Baron, who had lit his cigarette, “it’s not necessary to talk that way. Let me explain.”
+“No, put it to me straight,” said Stover, looking past Le Baron straight into Reynolds’s eyes. An instinctive antagonism was in him, the revolt of the man of action, the leader in athletics, at being criticized by the man of the pen.
+“Stover, we don’t like what you’ve been doing lately.”
+“Why not?”
+“You’re shaking your own crowd, and you’re identifying yourself with a crowd that doesn’t count. What the deuce has got into you?”
+“Just shut up for a moment, Benny,” said Le Baron, giving him a look, “you’re not putting the thing in the right way.”
+“I’m not jumping on anyone,” said Reynolds. “I’m giving him good advice.”
+Stover looked at him without speaking, then he turned to Le Baron.
+“Well?”
+“Look here, Dink,” said Le Baron conciliatingly. “A lot of us fellows have spoken to you, but you didn’t seem to understand. Now, what I’m saying is because I like you, and because you are making a mistake.
+
+===Chinese===
+
+「罐里是烟斗丝——桌上是纸烟。」
+
+两人都摆手谢绝。雷诺兹利利索索、公事公办地在椅子边沿坐下；勒巴龙随和些，饶有兴味地在屋里转，一件件端详那些战利品。
+
+「这是唱哪出。」丁克想，并不慌。他知道，上头班里将要进毕业班会社的人，素有摸底下一个班的风向的惯例。「就是了，」他心里说；「他们是想知道我是不是在巴望髅髅会或者钥匙会。」
+
+「你这一堆破烂宝贝可真不少。」勒巴龙看完了说。
+
+「是，大杂烩。」
+
+勒巴龙不肯坐，立在壁炉前，手里耍着一把折刀，找话头。
+
+「这样，我来支烟。」他末了皱着眉说。
+
+更干脆的雷诺兹开了口：
+
+「丁克，我们顺路进来，要同你直说几句。」
+
+「好。」
+
+他预感到要来什么，而雷诺兹嗓音里那点短促的居高临下，像把他浑身的什么都激硬了。
+
+「我们递过几回话给你，」雷诺兹接着说，还是他那顿挫的调子，「你却偏不接。现在我们把话挑明。」
+
+「打住，本尼，」点着了烟的勒巴龙说，「用不着这么讲。让我来说。」
+
+「不，跟我直说。」斯托弗说，目光越过勒巴龙，直钉进雷诺兹的眼睛。一股本能的敌意在他身上——行动的人、运动场上的领袖，对舞文弄墨之辈的指摘天然的反感。
+
+「斯托弗，你近来干的这些事，我们不喜欢。」
+
+「为什么？」
+
+「你在拆自己圈子的台，还同一个算不上数的圈子搅在一起。你到底中了什么邪？」
+
+「先闭会儿嘴，本尼，」勒巴龙翔了他一眼，「你这话说得不对路。」
+
+「我又没踩谁，」雷诺兹说。「我是给他进良言。」
+
+斯托弗看着他，不说话，然后转向勒巴龙。
+
+「说吧。」
+
+「是这样，丁克，」勒巴龙打着圆场。「我们好些人同你说过话了，可你像没听懂。我现在说这些，是因为我喜欢你，也因为你正在犯一个错。
+
+===Original===
+
+We’re interested personally, and for the society’s sake, in seeing you make out of yourself what you ought to be, one of the big men of the class. Dink, what’s happened? Have you lost your nerve about anything﻿—anything wrong?”
+“Wait a moment﻿—let me understand the thing,” said Stover, absolutely dumbfounded. Reynolds’s purely unintentional false start had left him cold with anger. “Am I to understand that you have come here to inform me that you do not approve of the friends I’ve been making?”
+“Hold up,” said Le Baron.
+“No, let’s have it straight. That’s what I want, too,” he said quickly, facing Reynolds. “You criticize the crowd I’m going with, and you want me to chuck them. That’s it in plain English, isn’t it?”
+A little flush showed on Reynolds’s face. He, too, felt the physical superiority in Stover, and the antagonism thereof, and, being provoked, he answered more shortly than he meant to:
+“Let it go at that.”
+“Is that right?” said Stover, turning to Le Baron.
+“Now, look here, Dink, there’s no use in getting hot about this,” said Le Baron uneasily. “No one’s forcing anything on you. We are here as your friends, telling you what we believe is for your own good.”
+“So you think if I go on identifying myself with the crowd I’m with that I may ‘queer’ myself?”
+“That’s rather strong.”
+“Why not have it out?”
+“This is true,” said Le Baron, “that the men in your own crowd don’t understand your cutting loose from them, and that no one can make out why you’ve taken up with the crowd you have.”
+The explanation which might have cleared matters was forgotten by Stover in the wound to his vanity.
+“You haven’t answered my question.”
+“Well, Dink, to be honest,” said Le Baron, “if you keep on deliberately, there is more than a chance of﻿—”
+“Of queering myself?”
+“Yes.”
+“Being regarded as a sort of wild man, and missing out on a senior election.”
+“That’s what we want to prevent,” said Le Baron, believing he saw a reasonable excuse. “You’ve got everything in your hands, Stover, don’t waste your time﻿—”
+“One moment.”
+Stover, putting out his hand, interrupted him. He locked his hands behind his back, twisting them in physical pain, staring out the window, unable to meet the suddenness of the situation.
+“You’ve been quite frank,” he said, when he was able to speak.
+
+===Chinese===
+
+「看你把自己长成你该成为的样子——班里数得着的人物——这是我们私心所愿，也是为会社着想。丁克，出什么事了？你是不是在哪件事上泄了气——哪儿不对了？」
+
+「等一下——让我弄明白这桩事。」斯托弗说，完全懵了。雷诺兹那全然无心的开场失手，让他气得发冷。「我是不是该这样理解：二位上这儿来，是要通知我，你们不赞成我近来交的朋友？」
+
+「打住。」勒巴龙说。
+
+「不，把话挑直。我要的也是这个。」他很快地说，正面对着雷诺兹。「你们批我这拨人，要我甩了他们。白纸黑字就是这个意思，对不对？」
+
+雷诺兹脸上腾起一点红。他也感到了斯托弗身上那股体格上的压制，和随之而来的敌意，被激之下，回答得比本意更冲：
+
+「就这么说吧。」
+
+「是这么回事？」斯托弗转向勒巴龙。
+
+「好了，听着，丁克，这事犯不上动火，」勒巴龙不安地说。「没人强按你的头。我们是作为朋友来的，把我们认为为你好的话告诉你。」
+
+「这么说，你们是觉得，我要是继续同眼下这拨人为伍，就可能『坏了自己的事』？」
+
+「这话重了。」
+
+「何不说透？」
+
+「有这么回事，」勒巴龙说，「你自己圈里的人不懂你为什么甩开他们，也没人弄得明白你怎么就跟了现在这伙人。」
+
+这本可把事情说清的一句解释，斯托弗却全然没听进去——他的虚荣受了伤。
+
+「你还没回答我的问题。」
+
+「那么，丁克，说老实话，」勒巴龙说，「你要是存心一条道走下去，那就多半有可能——」
+
+「坏了我自己的事？」
+
+「是。」
+
+「被当成半个野人，毕业班会社的选举也落了空。」
+
+「我们正要拦住这个，」勒巴龙说，只当自己抓住了一个说得通的理由。「什么都攋在你手里，斯托弗，别糟蹋了自己——」
+
+「慢着。」
+
+斯托弗伸出手，打断了他。他把双手反锁在背后，绞着，肉一般地疼，眼睛瞪着窗外，应付不来这局面的陡转。
+
+「二位很坦率。」他等能开口了才说。
+
+===Original===
+
+“You have not come to me to dictate who should be my friends here, though that’s perhaps a quibble, but as members of my sophomore society you have come to advise me against what might queer me. I understand. Well, gentlemen, you absolutely amaze me. I didn’t believe it possible. I’ll think it over.”
+He looked at them with a quick nod, intimating that there was nothing more to be discussed. Reynolds, saying something under his breath, sprang up. Le Baron, feeling that the interview had been a blunder from the first, said suddenly:
+“Benny, see here; let me have a moment’s talk with Dink.”
+“Quite useless, Hugh,” said Stover, in the same controlled voice. “There’s nothing more to be said. You have your point of view, I have mine. I understand. There’s no pressure being put on me, only, if I am to go on choosing my friends as I have﻿—I do it at my own risk. I’ve listened to you. I don’t know what I shall answer. That’s all. Good night.”
+Reynolds went out directly, Le Baron slowly, with much hesitation, seeking some opportunity to remain, with a last uneasy glance.
+When Stover was left to himself, his first sensation was of absolute amazement. He, the big man of the class, confident in the security of his position, had suddenly tripped against an obstruction, and been made to feel his limitations.
+“By Heavens! If anyone would have told me, I wouldn’t have believed it﻿—the fools!”
+The full realization of the pressure that had been exerted on him did not yet come to him. He was annoyed, as some wild animal at the first touch of a rope that seems only to check him.
+He moved about the room, tossing back his hair impatiently.
+“That’s what Hungerford was trying to hint to me,” he said. “So my conduct has been under fire. What I do is a subject of criticism because I’ve gone out of the beaten way, done something they don’t understand﻿—the precious idiots!” Then he remembered Reynolds, and his anger began to rise. “The little squirt, the impudent little scribbler, to come and tell me what I should or shouldn’t do! How the devil did I ever keep my temper? Who is he anyhow? I’ll give him an answer!”
+All at once he perceived the full extent of the situation, and what a defiance would mean to those leaders in the class above, men marked for Skull and Bones, the society to which he aspired.
+“No pressure!” he said aloud, with a grim laugh, “Oh, no! no pressure at all!
+
+===Chinese===
+
+「你们来，不是要指定我在这里该交谁——虽然这多半是抠字眼——而是作为我那个二年级会社的会员，来劝我别做那些可能坏我事的事。我懂了。好吧，先生们，你们让我开了眼。我原不信有这种事。我会想想的。」
+
+他朝两人一点头，示意没什么可谈的了。雷诺兹低声咕哝了句什么，霍地起身。勒巴龙只觉这场会谈打头就走了失着，忽然说：
+
+「本尼，这样；让我同丁克单独说两句。」
+
+「不必了，休，」斯托弗说，还是那副克制的嗓音。「没什么可说的了。你们有你们的立场，我有我的。我明白。没人对我施压；只是，我若照旧择我的友——后果自负。二位的话我听了。怎么回，我不知道。就这样。晚安。」
+
+雷诺兹径直走了，勒巴龙走得慢，一路迟疑，想找个体面的由头留下，末了不安地望了一眼。
+
+屋里只剩斯托弗一个人时，他的头一个感觉是彻底的错愕。他，全班的大人物，笃信自己的位置稳如泰山，忽然绊上一块暗桩，被人硬生生搋出了自己的斤两。
+
+「老天！谁要早告诉我，我断不会信——这帮蠢货！」
+
+加在他身上的这份压力，他还没有全盘咔摸过来。他只是恼，像一头野物初初挨着缰绳，那绳似乎只是轻轻勒了一下。
+
+他在屋里走来走去，不耐烦地把头发往后一甩。
+
+「亨格福德想给我递的就是这个话。」他说。「这么说，我的行止早就在炮火之下了。我做的事成了话柄，就因为我走了岔道，干了他们不懂的事——这群宝贝蠢货！」随后他想起雷诺兹，火气开始上涌。「那小豆子，那不知天高地厚的小爬格子的，跑来教训我什么该做什么不该做！我他妈是怎么忍住这口气的？他算老几？我给他个答复！」
+
+募地，他看清了局面的全部尺寸，看清了一记挑战对上头那批领袖意味着什么——那些人，个个内定了髅髅会——他一心向往的那个会社。
+
+「没有施压！」他出声说，狩笑一声，「哦，没有！一点压力都没有！
+
+===Original===
+
+Advice only﻿—take it or leave it, but the consequences are on your head. By Heavens, I wouldn’t have believed it.” It hurt him, it hurt him acutely, that he, who had won his way to leadership, should have sat and listened to those who were the masters of his success.
+“Hold up, hold up, Dink Stover,” he said, all at once. “This is serious﻿—a damn sight more serious than you thought. It’s up to you. What are you going to do about it?”
+All at once the temper that always lay close to his skin, uncontrollable and violent, broke out.
+“By Heavens﻿—and I stood for it﻿—I stood there quietly and listened, and never said a word! But I didn’t realize it﻿—no, I didn’t realize it. Yes, but he won’t understand it, that damned little whippersnapper of a Reynolds; he’ll think I’ve kowtowed. He will, will he? We’ll see! By Heavens, that’s what their society game means, does it! Thank Heaven, I didn’t argue with them. At least I didn’t do that.”
+He strode over quickly, and seizing his cap clapped it on his head, and stopped.
+“Now or never,” he said, between his teeth.
+He went out slamming the door; and as he went, furiously, all the anger and humiliation blazed up in a fierce revolt﻿—he, Dink, Dink Stover, had stood tamely and listened while others had come and told him what to do, told him in so many words that he was “queering” himself. He went out of the entry almost at a run, with a sort of blind, unreasoning idea that he could overtake them. By the fence he almost upset Dopey McNab, who called to him fruitlessly:
+“Here﻿—I say, Dink! What the devil!”
+He reached the center of the campus before he stopped. He had quite lost control of himself; he knew what he would say, and he didn’t care. Suddenly he recalled where Reynolds roomed, and went hotfoot for Vanderbilt, with a fierce physical longing to be provoked into a fight.
+He arrived at the door breathlessly, a lump in his throat, never considering the chances of finding them out.
+Le Baron and Reynolds were before the fireplace in a determined argument. He shut the door behind him, and leaned against it, digging his nails into his hands with the effort to master his voice.
+
+===Chinese===
+
+「只是忠告——听不听随你，后果可记在你头上。老天，我死也不信。」这件事伤了他，狠狠地伤了他——他，一路打拼上领袖之位的人，竟坐着听完了一席话，说话的偏偏是他这份成功的判官。
+
+「打住，打住，丁克·斯托弗，」他忽然对自己说。「这是大事——比你以为的大得多的大事。看你的了。你打算怎么办？」
+
+募地，那股始终贴着皮长的火气——压不住、烈性的——炸了。
+
+「老天——我居然受了——居然站在那儿老老实实听完，一个字没还！可我当时没回过味来——是，没回过味来。可是，雷诺兹那个可恶的小狂徒不会这么想；他会当我磕了头。他敢，是吗？走着瞧！老天，他们的会社把戏就是这个意思，是吗！谢天谢地，我没同他们辩。至少这一件我没做。」
+
+他大步抢过去，抓起帽子往头上一扣，又停住。
+
+「此时不干，更待何时。」他咬着牙说。
+
+他挥门而出；一路走着，狂怒里，全部的怒与辱烧成一场凶暴的哗变——他，丁克，丁克·斯托弗，居然温顺地站着听完了别人上门来吩咐他怎么做，一字一句告诉他他在「坏自己的事」。他几乎是跑着冲出楼门的，带着一种盲目的、不讲理的念头：能追上他们。围栏边他差点撞翻多皮·麦克纳布，那位的喊声白费了：
+
+「喂——我说，丁克！搞什么鬼！」
+
+他一口气跑到校园中央才停住。他已完全管不住自己；他知道他要说什么，也豁出去了。他猛地想起雷诺兹住哪儿，拔腿直奔范德比尔特楼，带着一股肉体性的凶狠渴望——巴不得有人撩他动手。
+
+他气喘吁吁赶到门口，喉咙里堵着一团，压根没想过扑空的几率。
+
+勒巴龙和雷诺兹正在壁炉前较着劲争论。他反手关门，抵在门上，指甲掐进手掌，拼命管住自己的嗓音。
+
+===Original===
+
+The two juniors, struck by the violence of his entrance, turned abruptly, and Le Baron, a little pale, started forward, saying:
+“I say, Dink﻿—”
+“Look here,” he cried, flinging out a hand for silence, “I don’t know why I didn’t say it to you there﻿—when you spoke to me. I don’t know. I’m a low-livered coward and a skunk because I didn’t! But I know now what I’m going to say, and I’ll say it. You came to me, you dared to come to me and tell me what I was to do﻿—to heel﻿—that’s what you meant; to cut out fellows I know and respect﻿—oh, you didn’t have the courage to say it out, but that’s it. Well, now, I’ve just got one thing to say to you both. If this is what your society business means, if this is your idea of democracy﻿—I’m through with you﻿—”
+“Hold up,” said Le Baron, springing forward.
+“I won’t hold up,” said Stover, beside himself, “for you or for anyone else, or whatever you can do against me! Here’s my answer﻿—I’m through! You and the whole society can go plumb to Hell!”
+And suffocating, choking, blinded with his fury, he thrust his hand into his breast, and tore from his shirt the pin he had been given to wear, and flung it on the floor, stamped upon it, and bolted from the room.
+
+===Chinese===
+
+两位三年级生被他这闯进来的凶势惊得霍然转身，勒巴龙脸色发白，迎上来，说：
+
+「我说，丁克——」
+
+「听着，」他喊，一挥手叫人嘨声，「我不明白当时为什么没当场对你们说——你们对我说话的时候。我不明白。我没说，我是个下作的懦夫、一只臭鼬！可我现在知道我要说什么了，我就说。你们上我那儿去，竟敢上我那儿去，吩咐我该干什么——去跑腿——你们就是这个意思；要割掉我认识的人、敬重的人——哦，你们没胆子说出口，可就是这个。好，现在，我只对二位说一句。如果这就是你们会社那一套的意思，如果这就是你们所谓的民主——我跟你们恩断义绝——」
+
+「打住。」勒巴龙抢步上前。
+
+「我不打住，」斯托弗已经疯了，「不为你，也不为任何人，不管你们能把我怎样！这就是我的答复——恩断义绝！你，还有你们整个会社，都给我见鬼去！」
+
+憋着，呛着，怒火烧瞎了眼，他一把插进怀里，从衬衫上扯下那枚发给他佩戴的徽针，挥在地上，一脚跺上去，夺门而出。
 
 ## XX / 二十
 ===Original===

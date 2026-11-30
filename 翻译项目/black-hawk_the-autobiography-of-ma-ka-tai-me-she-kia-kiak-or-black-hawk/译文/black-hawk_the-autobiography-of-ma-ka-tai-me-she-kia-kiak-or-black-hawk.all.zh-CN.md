@@ -20,6 +20,132 @@ As a token of high regard,
 
 伊利诺伊州罗克岛
 
+## Affidavit / 宣誓书
+
+===Original===
+> Be it remembered, that on this sixteenth day of November, Anno Domini eighteen hundred and thirty-three, J. B. Patterson, of said district, hath deposited in this office the title of a Book, the title of which is in the words following, to wit:
+> “Life of Ma-ka-tai-me-she-kia-kiak, or Black Hawk, embracing the Traditions of his Nation﻿—Indian Wars in which he has been engaged﻿—Cause of joining the British in their late War with America, and its History﻿—Description of the Rock River Village﻿—Manners and Customs﻿—Encroachments by the Whites contrary to Treaty﻿—Removal from his village in 1831. With an account of the Cause and General History of the Late War, his Surrender and Confinement at Jefferson Barracks, and Travels through the United States. Dictated by himself.”
+> J. B. Patterson, of Rock Island, Illinois, Editor and Proprietor.
+> The right whereof he claims as author, in conformity with an act of Congress, entitled “An act to amend the several acts respecting copyrights.”
+> **W. H. Brown**, 
+
+ Clerk of the District of Illinois
+
+===Chinese===
+> 兹记录在案：兹于公元一千八百三十三年十一月十六日，该辖区的 J·B·帕特森（J. B. Patterson）已将一部书的名目存案于本处，该书名目文字如下：
+> 《马-卡-泰-米-谢-基亚-基亚克，即黑鹰生平：内载其部族之传说——其亲历之印第安诸战——晚近英美战争中其投效英方之缘由与经过——罗克河村落之记述——其风俗习尚——白人违约之侵逼——1831 年被逐离本村之始末；并附晚近战争之起因与通史、其投降就缚及被押于杰斐逊兵营之情状、其遍游合众国之经历。皆由其本人口述。》
+> J·B·帕特森，伊利诺伊州罗克岛人，编者兼所有人。
+> 彼依据国会一项法案，即题为「修正诸版权法案之法」者，以作者身份主张该书之权利。
+> **W·H·布朗**（W. H. Brown），
+
+ 伊利诺伊地区法院书记官
+
+===Original===
+> I do hereby certify, that Ma-ka-tai-me-she-kia-kiak, or Black Hawk, did call upon me, on his return to his people in August last, and expressed a great desire to have a History of his Life written and published, in order (as he said) “that the people of the United States, (among whom he had been traveling, and by whom he had been treated with great respect, friendship and hospitality,) might know the *cause* that had impelled him to acts as he had done, and the *principles* by which he was governed.”
+> In accordance with his request, I acted as Interpreter; and was particularly cautious to understand distinctly the narrative of Black Hawk throughout﻿—and have examined the work carefully since its completion, and have no hesitation in pronouncing it strictly correct, in all its particulars.
+> Given under my hand, at the Sac and Fox agency, the day and date above written.
+> **Antoine Le Clair**, U.S. Interpreter for the Sacs and Foxes
+
+===Chinese===
+> 兹郑重证明：马-卡-泰-米-谢-基亚-基亚克，即黑鹰，于今年八月返回族人处时曾来见我，并表达了一项强烈的愿望——请人将其生平写成历史并予以刊行，以求（如他所言）「合众国的人民——他曾游历于他们中间，并蒙他们以极大的尊重、友谊与款待相待——得以知晓是何*缘由*驱使他做出昔日之举，又是凭何种*原则*行事」。
+> 应其所请，我担任转译；自始至终格外用心，务必清楚理解黑鹰的叙述；书成之后，我又细加审校，可以毫无迟疑地断言：本书各项内容，均翔实无误。
+> 谨此亲署于索克与福克斯族事务代办处，日期同上。
+> **安托万·勒克莱尔**（Antoine Le Clair），索克与福克斯族合众国译员
+
+## Ne-Ka-Na-Wen / 内-卡-纳-文（原版献词·索克语原文）
+
+===Original===
+Ma-ne-so-no Oke-maut Wap-pi Mak-quai.
+Wa-ta-sai We-yeu,
+Ai nan-ni ta co-si-ya-quai, na-katch ai she-ke she-he-nack, hai-me-ka-ti ya-quai ke-she-he-nack, ken-e-chawe-he-ke kai-pec-kien a-cob, ai-we-ne-she we-he-yen; ne-wai-ta-sa-mak ke-kosh-pe kai-a-poi qui-wat. No-ta-wach-pai pai-ke se-na-mon nan-ni-yoo, ai-ke-kai na-o-pen. Ni-me-to sai-ne-ni-wen, ne-ta-to-ta ken ai mo-he-man ta-ta-que, ne-me-to-sai-ne-ne-wen.
+Nin-a-kai-ka poi-pon-ni chi-cha-yen, kai-ka-ya ha-ma-we pa-she-to-he-yen. Kai-na-ya kai-nen-ne-naip, he-nok ki-nok ke-cha-kai-ya pai-no-yen ne-ket-te-sim-mak o-ke-te-wak ke-o-che, me-ka ti-ya-quois na-kach mai-quoi, a-que-qui pa-che-qui ke-kan-ni ta-men-nin. Ke-to-ta we-yen, a-que-ka-ni-co-te she-tai-hai-hai yen, nen, chai-cha-me-co kai-ke-me-se ai we-ke ken-na-ta-mo-wat ken-ne-wa-ha-o ma-quo-qua-yeai-quoi. Ken-wen-na ak-che-man wen-ni-ta-hai ke-men-ne to-ta-we-yeu, ke-kog-hai ke-ta-shi ke-kai na-we-yen, he-na-cha wai-che-we to-mo-nan, ai pe-che-qua-chi mo-pen ma-me-co, ma-che-we-ta na-mo-nan, ne-ya-we-nan qui-a-ha-wa pe-ta-kek, a que-year tak-pa-she-qui a-to-ta-mo-wat, chi-ye-tuk he-ne cha-wai-chi he-ni-nan ke-o-chi-ta mow-ta-swee-pai che-qua-que.
+He-ni-cha-hai poi-kai-nen na-no-so-si-yen, ai o-sa-ke-we-yen, ke-pe-me-kai-mi-kat hai-nen hac-yai, na-na-co-si-peu, nen-a-kai-ne co-ten ne-co-ten ne-ka chi-a-quoi ne-me-cok me-to-sai ne-ne wak-kai ne-we-yen-nen, kai-shai ma-ni-to-ke ka-to-me-nak ke-wa-sai he-co-wai mi-a-me ka-chi pai-ko-tai-hear-pe kai-cee wa-wa-kia he-pe ha-pe-nach-he-cha, na-na-ke-na-way ni-taain ai we-pa-he-wea to-to-na ca, ke-to-ta-we-yeak, he-nok, mia-ni ai she-ke-ta ma-ke-si-yen, nen-a-kai na-co-ten ne-ka-he-nen e-ta-quois, wa toi-na-ka che-ma-ke-keu na-ta-che tai-hai-ken ai mo-co-man ye-we-yeu ke-to-towe. E-nok ma-ni-hai she-ka-ta-ma ka-si-yen, wen-e-cha-hai nai-ne-mak, mai-ko-ten ke ka-cha ma-men-na-tuk we-yowe, keu-ke-nok ai she-me ma-na-ni ta-men-ke-yowe.
+Ma-ka-tai-me-she-kia-kiak
+Ma-taus-we Ki-sis, 1833
+
+===Chinese===
+〔译注：本篇为黑鹰献词的索克语原文，1833 年初版印行；其英译即本书卷首《献词》（Dedication）一篇，以下中译据该英译对应排出。〕
+
+致 H·阿特金森准将：
+
+先生——
+
+时运的变迁与战争的波折，使您成为征服我的人。当我最后的余力耗尽、我的战士们被漫长而艰辛的行军拖得疲惫不堪之时，我们屈服了，我沦为您的俘虏。我的一生经历尽述于以下篇章之中：它与您自身的一段历史紧密相连，并在某种程度上融为一体：因此，我谨将此书献给您。
+
+多少个夏天的更迭使我步入老境，我已不能指望再活过多少个月亮。在动身前往先祖之地以前，我决意讲明昔日与白人为敌的动机与缘由，并为自己洗清蒙受的不实之名。我身为战俘期间曾受您善待，这使我确信：凡您亲历亲见之处，您必能为我叙述中的事实作证。
+
+如今我不过是本民族中一个无足轻重的人，而这个民族昔日曾敬重我的意见。通往荣耀的路崎岖难行，许多阴郁的时辰遮蔽着它。愿大神照亮您的路途；愿您永远不必尝受美国政府的力量使我沦落的这份屈辱——这是一个在故土森林中曾与您一样骄傲、一样无畏的人，所怀的心愿。
+
+马-卡-泰-米-谢-基亚-基亚克（黑鹰）
+
+马-陶斯-维·基-西斯月（即「十月之月」），1833
+
+## Dedication / 献词
+
+===Original===
+Translation.
+
+To Brigadier General H. Atkinson:
+
+Sir﻿—
+
+The changes of fortune and vicissitudes of war made you my conqueror. When my last resources were exhausted, my warriors worn down with long and toilsome marches, we yielded, and I became your prisoner.
+
+The story of my life is told in the following pages: it is intimately connected, and in some measure, identified, with a part of the history of your own: I have, therefore, dedicated it to you.
+
+===Chinese===
+译文。
+
+致阿特金森将军：
+
+先生——
+
+时运的变迁与战争的波折，使您成为征服我的人。当我最后的余力耗尽、我的战士们被漫长而艰辛的行军拖得疲惫不堪之时，我们屈服了，我沦为您的俘虏。
+
+我的一生经历尽述于以下篇章之中：它与您自身的一段历史紧密相连，并在某种程度上融为一体：因此，我谨将此书献给您。
+
+===Original===
+The changes of many summers have brought old age upon me, and I can not expect to survive many moons. Before I set out on my journey to the land of my fathers, I have determined to give my motives and reasons for my former hostilities to the whites, and to vindicate my character from misrepresentation. The kindness I received from you whilst a prisoner of war assures me that you will vouch for the facts contained in my narrative, so far as they came under your observation.
+
+I am now an obscure member of a nation that formerly honored and respected my opinions. The pathway to glory is rough, and many gloomy hours obscure it. May the Great Spirit shed light on yours, and that you may never experience the humility that the power of the American government has reduced me to, is the wish of him, who, in his native forests, was once as proud and bold as yourself.
+
+Black Hawk
+
+10th Moon, 1833
+
+===Chinese===
+多少个夏天的更迭使我步入老境，我已不能指望再活过多少个月亮。在动身前往先祖之地以前，我决意讲明昔日与白人为敌的动机与缘由，并为自己洗清蒙受的不实之名。我身为战俘期间曾受您善待，这使我确信：凡您亲历亲见之处，您必能为我叙述中的事实作证。
+
+如今我不过是本民族中一个无足轻重的人，而这个民族昔日曾敬重我的意见。通往荣耀的路崎岖难行，许多阴郁的时辰遮蔽着它。愿大神照亮您的路途；愿您永远不必尝受美国政府的力量使我沦落的这份屈辱——这是一个在故土森林中曾与您一样骄傲、一样无畏的人，所怀的心愿。
+
+黑鹰
+
+1833 年 10 月之月
+
+## Advertisement / 广告
+
+===Original===
+It is presumed that no apology will be required for presenting to the public the life of a Hero who has lately taken such high rank among the distinguished individuals of America. In the following pages he will be seen in the character of a Warrior, a Patriot and a State prisoner; in every situation he is still the chief of his Band, asserting their rights with dignity, firmness and courage. Several accounts of the late war having been published, in which he thinks justice is not done to himself or nation, he determined to make known to the world the injuries his people have received from the whites, the causes which brought on the war on the part of his nation, and a general history of it throughout the campaign. In his opinion this is the only method now left him to rescue his little Band, the remnant of those who fought bravely with him, from the effects of the statements that have already gone forth.
+
+The facts which he states, respecting the Treaty of 1804, in virtue of the provisions of which the government claimed the country in dispute and enforced its arguments with the sword, are worthy of attention. It purported to cede to the United States all of the country, including the village and cornfields of Black Hawk and his band, on the east side of the Mississippi. Four individuals of the tribe, who were on a visit to St. Louis to obtain the liberation of one of their people from prison, were prevailed upon, says Black Hawk, to make this important treaty, without the knowledge or authority of the tribes, or nation.
+
+In treating with the Indians for their country, it has always been customary to assemble the whole nation; because, as has been truly suggested by the Secretary of War, the nature of the authority of the chiefs of the tribe is such, that it is not often that they dare make a treaty of much consequence, and we might add, never, when involving so much magnitude as the one under consideration, without the presence of their young men. A rule so reasonable and just ought never to be violated, and the Indians might well question the right of the Government to dispossess them, when such violation was made the basis of its right.
+
+The Editor has written this work according to the dictation of Black Hawk, through the United States Interpreter, at the Sac and Fox Agency of Rock Island. He does not, therefore, consider himself responsible for any of the facts, or views, contained in it, and leaves the Old Chief and his story with the public, whilst he neither asks, nor expects, any fame for his services as an amanuensis.
+
+The Editor
+
+===Chinese===
+兹将一位新近跻身美国杰出人物之列的英雄的生平公之于众，想必无须任何致歉之辞。在以下篇章中，读者将看到他身为战士、爱国者与政治犯的形象；无论身处何种境地，他始终是自己部众的首领，以尊严、坚毅和勇气捍卫着族人的权利。此前已有数种关于晚近这场战争的记述刊行于世，但他认为其中对他本人及其民族都欠公允，于是决意让世人知晓他的族人自白人手中蒙受的种种侵害、他的民族之所以兴战的缘由，以及这场战事自始至终的全貌。在他看来，这是他如今仅剩的办法，好使他那支小小的部众——那些曾与他并肩英勇作战者所余的残部——免受业已流布于世的种种说法之害。
+
+他所述关于 1804 年条约的各项事实值得留意：政府正是援引该条约的各项条款，声称对争议之地享有主权，并以刀剑推行其主张。该条约名义上将密西西比河以东的全部国土让与美国，其中包括黑鹰及其部众的村落与玉米田。据黑鹰说，该部族有四人当时正前往圣路易斯，为的是营救一名身陷囹圄的族人，却在诸部族乃至整个民族既不知情、亦未授权的情况下，被劝诱缔结了这项重要条约。
+
+与印第安人交涉购买其土地，历来惯例是召集全族大会；因为，正如陆军部长所确切指出的，部族首领的权力性质决定了他们很少敢于缔结事关重大的条约；而且我们可以补上一句，若事关如此重大——一如本案所涉及的条约——而无族中青年在场，则断然不会有此举。如此合情合理的规则本绝不容违犯；而当这种违犯竟被奉为政府权利主张的依据时，印第安人大可质疑政府剥夺其土地的权利。
+
+本书系编者依据黑鹰口述、经合众国译员转译，在罗克岛的索克-福克斯族事务代办处笔录而成。因此，编者自认对书中任何事实或观点概不负责，而将这位老首领及其故事交由公众评断；至于自己作为笔录者所尽的辛劳，则既不求名，亦不望誉。
+
+编者
+
 ===Original===
 I was born at the Sac village, on Rock river, in the year 1767, and am now in my 67th year. My great grandfather, Nanamakee, or Thunder, according to the tradition given me by my father, Pyesa, was born in the vicinity of Montreal, Canada, where the Great Spirit first placed the Sac nation, and inspired him with a belief that, at the end of four years he should see a *white man*, who would be to him a father. Consequently he blacked his face, and eat but once a day, just as the sun was going down, for three years, and continued dreaming, throughout all this time whenever he slept. When the Great Spirit again appeared to him, and told him that, at the end of one year more, he should meet his father, and directed him to start seven days before its expiration, and take with him his two brothers, Namah, or Sturgeon, and Paukahummawa, or Sunfish, and travel in a direction to the left of sun-rising. After pursuing this course for five days, he sent out his two brothers to listen if they could hear a noise, and if so, to fasten some grass to the end of a pole, erect it, pointing in the direction of the sound, and then return to him.
 
@@ -1588,6 +1714,505 @@ Black Hawk
 
 黑鹰（Black Hawk）
 
+## Starts for a New Home / 启程赴新居
+
+===Original===
+After we had finished his autobiography the interpreter read it over to him carefully, and explained it thoroughly, so that he might make any needed corrections, by adding to, or taking from the narrations; but he did not desire to change it in any material matter. He said, “It contained nothing but the truth, and that it was his desire that the white people in the big villages he had visited should know how badly he had been treated, and the reason that had impelled him to act as he had done.” Arrangements having been completed for moving to his new home, he left Rock Island on the 10th of October with his family and a small portion of his band, for his old hunting grounds on Skunk river, on the west side of the Mississippi river below Shokokon. Here he had a comfortable dwelling erected, and settled down with the expectation of making it his permanent home, thus spending the evening of his days in peace and quietude.
+
+Our next meeting with the Chief was in the autumn of 1834 while on our way to the trading house of Captain William Phelps (now of Lewistown, Ills.), at Sweet Home, located on the bank of the Des Moines river. This was soon after the payment of the annuities at Rock Island, where the chiefs and head men had been assembled and received the money and divided it among their people by such rule as they saw fit to adopt; but this mode of distribution had proved very unsatisfactory to a large number of Indians who felt that they had been sorely wronged. The Sacs held a convocation at Phelps’ trading house soon after our arrival, and petitioned their Great Father to change the mode of payment of their annuities. Black Hawk was a leading spirit in this movement, but thought best not to be present at the meeting. The writer of this drew up a petition in advance of the assembling of the meeting, in accordance with the views of the Messrs. Phelps, and after a short council, in which the Indians generally participated, the interpreter read and explained to them the petition, which was a simple prayer to their Great Father, to charge the mode of payment so that each head of a family should receive and receipt for his proportion of the annuity. They were all satisfied and the entire party “touched the goose quill,” and their names were thus duly attached to this important document.
+
+The Secretary of War had long favored this mode of payment of the annuities to the Indians, and at a meeting of the Cabinet to consider this petition the prayer of the Indians was granted, and in due time the Indian department received instructions, so that upon the payment of 1835 this rule was adopted. On his return from Rock Island, Black Hawk, with a number of his band, called on his old friend Wahwashenequa (Hawkeye), Mr. Stephen S. Phelps, to buy their necessary supplies for making a fall hunt, and to learn at what points trading houses would be established for the winter trade. During their stay the old chief had frequent interviews with the writer (his former amanuensis). He said he had a very comfortable home, a good corn field, and plenty of game, and had been well treated by the few whites who had settled in his neighborhood. He spent several days with us and then left for home with a good winter outfit.
+
+The change in the manner of payment of annuities would have been opposed by Keokuk and his head men, had they been let into the secret, as the annuity money when paid over was principally controlled by him, and always to the detriment of the Sacs’ traders who were in opposition to the American Fur Company, the former having to rely almost entirely upon the fall and winter trade in furs and peltries to pay the credits given the Indians before leaving for their hunts.
+
+===Chinese===
+自传完稿之后，译员把全书仔细读给他听，并详加讲解，以便他酌情增删订正；但他不愿在任何要害处加以改动。他说，「书中所载唯有实情」，又说，他所愿的正是让他到过的那些大村镇里的白人知晓他曾如何备受苛待，以及他昔日之所以如此行事的原委。迁居新家的诸事安排停当后，他便于 10 月 10 日携家眷和一小部分族人离开罗克岛，前往斯康克河畔旧日猎场——在密西西比河以西、绍科孔下游一带。他在那里盖起一座舒适的居所，安顿下来，指望以此为长住之家，好让自己的晚年在安宁平静中度过。
+
+我们与这位首领的再一次会面是在 1834 年秋天，其时我们正前往威廉·菲尔普斯上尉（Capt. William Phelps，今居伊利诺伊州刘易斯敦）设在得梅因河畔甜屋（Sweet Home）的商栈。这正值罗克岛发放年金之后不久：各首领和头人齐集该处，领到款项，按他们自认妥当的办法分给族人；然而这种分配方式令大批印第安人大为不满，自觉深受亏待。我们抵达后不久，索克族人便在菲尔普斯的商栈举行集会，呈请他们的大父亲改变年金的发放方式。黑鹰是此事的幕后主脑，却认为还是不出席会议为妙。笔者依照菲尔普斯兄弟的意思，在会议召集之前先草拟了一份请愿书；经过一场印第安人普遍参与的小型议事之后，译员向他们宣读并讲解了这份请愿书——内容不外是恳求他们的大父亲改变发放办法，使每户之长各按份额领取年金并出具领讫凭据。众人心悦诚服，全体一一「摸过鹅毛笔」，他们的名字便如此正式落在这份重要文书之上。
+
+陆军部长素来主张对印第安人改行这种年金发放之法；内阁开会审议这份请愿书时，印第安人的请求获得允准，不久印第安事务部门便奉到训令，于是 1835 年发放年金时便采用了这一章程。黑鹰从罗克岛回来时，偕族中若干人拜访了他的老友瓦瓦舍内夸（Wahwashenequa，意即「鹰眼」）——史蒂芬·S·菲尔普斯先生，购置秋季出猎所需的物资，并打听冬季贸易的商栈将设于何处。盘桓期间，老首领与笔者（他昔日的笔录者）屡屡晤谈。他说自己有一处很舒适的家、一片好玉米地，野味也多，左近少数白人移民待他也好。他同我们一起盘桓数日，置齐了过冬行装，然后动身回家。
+
+年金发放方式的这一变革，倘若事先让基奥卡克及其头人们得知内情，必会遭到他们反对：因为年金款项一发下来，多半由他一手操纵，而吃亏的总是与索克族人交易、同美国皮货公司相抗衡的那班商人——后者几乎全仗秋冬两季的毛皮皮货生意，来抵偿印第安人出猎之前所赊的账目。
+
+## Black Hawk’s Last Visit / 黑鹰最后一次造访
+
+===Original===
+To Yellow Banks was in the fall of 1836, after the town of Oquawka had been laid out, and when told that the town had taken the Indian name, instead of its English interpretation, he was very much gratified, as he had known it as Oquawka ever since his earliest recollection and had always made it a stopping place when going out to their winter camps. He said the Skunk river country was dotted over with Cabins all the way down to the Des Moines river, and was filling up very fast by white people. A new village had been started at Shokokon (Flint Hills) by the whites, and some of its people have already built good houses, but the greater number are still living in log cabins. They should have retained its Indian name, Shokokon, as our people have spent many happy days in this village. Here too, we had our council house in which the braves of the Sac nation have many times assembled to listen to my words of counsel. It was situated in a secluded but romantic spot in the midst of the bluffs, not far from the river, and on frequent occasions, when it became necessary to send out parties to make war on the Sioux to redress our grievances, I have assembled my braves here to give them counsel before starting on the warpath. And here, too, we have often met when starting out in the fall for our fall and winter’s hunt, to counsel in regard to our several locations for the winter. In those days the Fur Company had a trading house here and their only neighbors were the resident Indians of Tama’s town, located a few miles above on the river.
+
+The Burlington *Hawk-Eye*, of a late date, in reference to this council house, says:
+
+> “A little distance above the water works, and further around the turn of the bluff is a natural amphitheater, formed by the action of the little stream that for ages has dripped and gurgled down its deep and narrow channel to the river. It is a straight, clear cut opening in the hill side, slightly rising till at a distance of seventy-five or one hundred yards from the face of the bluff it terminates as suddenly and sharply as do the steeply sloping sides.
+
+> “Well back in this grassy retreat, upon a little projection of earth that elevates it above the surrounding surface, lies a huge granite boulder. In connection with the surroundings it gives to the place the appearance of a work of man, everything is so admirably arranged for a council chamber. Here, it is rumored by tradition, the dusky warriors of the Sacs gathered to listen in attentive silence to the words of their leader, Black Hawk, who from his rocky rostrum addressed the motionless groups that strewed the hill sides; motionless under his addresses and by them aroused to deeds of darkness and crafty daring that made the name of their chief a synonym with all things terrible.
+
+> “Whatever of truth this story may contain we cannot say, and it may be no one knows. Certain it is, however, that Black Hawk’s early history is intimately linked and interwoven with that of our city, and in justice to a brave man and a soldier, as well as a ‘first settler’ and a citizen, his name and his last resting place should be rescued from the oblivion that will soon enshroud them.”
+
+===Chinese===
+他对黄岸（Yellow Banks）的最后一次造访是在 1836 年秋，其时奥夸卡（Oquawka）镇已经规划成形；听说这个镇沿用了印第安名字而未取其英文释义，他深感欣慰，因为自他有记忆以来那里就一直叫奥夸卡，每逢出发前往冬季营地，他总把那里当作歇脚之处。他说，斯康克河（Skunk river）一带直到得梅因河口，沿途散布着一座座小屋，白人正蜂拥而来。白人在绍科孔（Shokokon，即燧石丘，Flint Hills）新建了一座村庄，村中有些人已盖起像样的房子，但多数人仍住在圆木小屋里。他们本该沿用它的印第安名字绍科孔，因为我们的人曾在这座村子里度过许多快活的日子。也正是在这里，我们有一座议事屋，索克族的勇士们曾多次聚集在那里，听我讲说忠告。它坐落在群崖环抱之中一处幽僻而富有野趣的地方，离河不远；当年屡屡有必要派出队伍出征苏族、昭雪我们的冤屈，我常在这里集合我的勇士，在踏上征途之前给他们训示。每逢秋天出发进行秋冬两季的狩猎，我们也常在这里聚会，商议各自过冬的落脚之处。那些年月里，皮毛公司在这里设有一座货行，他们仅有的邻居，便是河上游几英里外塔马的城镇（Tama’s town）上定居的印第安人。
+
+伯灵顿的*《鹰眼报》（Hawk-Eye）*近日刊文，谈到这座议事屋时写道：
+
+> 「在水厂上方不远处，绕过崖壁转折再往前，有一座天然的圆形剧场，是那条小溪经年累月的作用造就的——千百年来，它沿着自己幽深狭窄的河槽，滴滴淙淙地流进大河。那是山坡上一道笔直齐整的豁口，微微上仰，行至距崖面七十五或一百码处，便如两侧陡斜的坡壁一般，戛然而止，干净利落。
+
+> 「在这片青草茵茵的幽僻之地深处，有一方凸出的小土台，高出四周地面，上面卧着一块巨大的花岗岩巨砾。与四周景物相衬，这地方竟像是人工的造物——一切都安排得如此妥帖，天然就是一间议事厅。相传，索克族肤色黝黑的勇士们当年便聚集在这里，屏息凝神，静听他们的首领黑鹰训话；他立在这岩石的讲坛上，向着洒布在山坡上纹丝不动的人群致辞——人们在他的言辞下肃立无声，又被这些言辞激起，干出种种阴暗与狡黠大胆的行径，使他们首领的名字成了可怖之事的同义语。
+
+> 「这段传闻含有几分真实，我们说不好，或许也无人知晓。但可以肯定的是：黑鹰早年的历史与我们这座城市紧密相连、交织难分；而就一位勇士、一名战士，兼且是一位『早期开拓者』与公民而言，为公道计，他的英名与他的长眠之所，理应从即将笼罩它们的湮没无闻中拯救出来。」
+
+===Original===
+Another village has been commenced by the whites on the Mississippi river, at Fort Madison, which is being built up very rapidly. The country, too, is fast settling up by farmers, and as the Sacs have made a settlement on the frontier farther west, on our old hunting grounds, he said he would have to move farther back so as to be near his people; and on bidding us farewell, said it might be the last time, as he was growing old, and the distance would be too great from the point at which he intended to build a house and open a little farm to make a visit on horseback, and as the Des Moines river is always low in the fall of the year he could not come in his canoe.
+
+At the close of the summer of 1837 the President of the United States invited deputations from several tribes of Indians residing on the Upper Mississippi to visit him at Washington. Among those who responded to his invitation were deputations from the Sacs and Foxes and Sioux, who had been at enmity, and between whom hostilities had been renewed, growing out of their inhuman treatment of many of the women and children of the Sacs, after they had made their escape from the battle of Bad Axe, at the close of the war.
+
+Keokuk, principal chief of the Sacs and Foxes, (by the advice of his friend, Sagenash, Col. George Davenport, of Rock Island) invited Black Hawk to join his delegation, which invitation he readily accepted, and made one of the party; whilst the Sioux were represented by several of their crafty chiefs. Several counsels were held, the object of which was to establish peace between the Sacs and Foxes and Sioux, and in order to perpetuate it, make a purchase of a portion of the country of the Sioux, which territory should be declared neutral, and on which neither party should intrude for any purpose; but the Sioux, whose domain extends far and wide, would not consent to sell any of their land; hence nothing was accomplished.
+
+===Chinese===
+白人还在密西西比河边的麦迪逊堡新辟了一座村庄，正迅速兴建起来。乡间也在被农人飞快地垦居。他说，索克族既已西移到边境更远处、在我们古老的猎场上落了脚，他就得再往后迁，好离自己的族人近些；与我们道别时，他说这或许是最后一面了，因为他年事日高，而且从他打算盖房开一小片田的地方过来，路途太远，骑马来访已不可能；得梅因河每到秋季水位总是低浅，他也无法乘独木舟前来。
+
+1837 年夏末，合众国总统邀请居住在上密西西比河一带的几个印第安部族各派代表团赴华盛顿觐见他。应邀前往的，有索克族与福克斯族和苏族的代表团——这两族夙有仇隙，而且战端重开；祸端起于战争临近结束时，索克族众人逃出巴德阿克斯之战（battle of Bad Axe）后，苏族对他们许多妇孺横加摧残。
+
+索克族与福克斯族的首领基奥卡克（依其好友萨格纳什（Sagenash）——即罗克岛的乔治·达文波特上校——的劝告）邀请黑鹰加入他的代表团，黑鹰欣然应邀，成为代表团的一员；苏族一方则由几位诡诈多谋的酋长为代表。双方举行了几次会议，目的是在索克族、福克斯族与苏族之间缔结和平；为使和平垂之永久，还打算向苏族购买一部分国土，宣布那片土地为中立之地，双方均不得为任何目的擅入。但疆域辽阔的苏族不肯出售寸土，会议遂一无所得。
+
+===Original===
+Before returning to their county the Sac and Fox delegation visited the large cities in the East, in all of which Black Hawk attracted great attention; but more particularly in Boston, as he did not visit it during his former tour. The delegation embraced Keokuk, his wife and little son, four chiefs of the nation, Black Hawk and son, and several warriors. Here they were received and welcomed by the mayor of the city, and afterwards by Governor Everett as the representative of the State. On the part of the city, after a public reception, the doors of Faneuil Hall were opened to their visitors to hold a levee for the visits of the ladies, and in a very short time the “old cradle of liberty” was jammed full.
+
+After dinner the delegation was escorted to the State House by a military company, and on their arrival were conspicuously seated in front of the Speakers’ desk, the house being filled with ladies, members of the legislature, and dignitaries of the city council.
+
+Governor Everett then addressed the audience, giving a brief history of the Sac and Fox tribe, whose principal chiefs (including the great war chief) were then present, and then turning to them he said: “Chiefs and warriors of the united Sacs and Foxes, you are welcome to our hall of council. Brothers, you have come a long way from your home to visit your white brethren; we rejoice to take you by the hand. Brothers, we have heard the names of your chiefs and warriors. Our brethren who have traveled in the West have told us a great deal about the Sacs and Foxes. We rejoice to see you with our own eyes.
+
+===Chinese===
+索克族与福克斯族代表团在归返西部之前，游历了东部各大城市，每到一处，黑鹰都备受瞩目；在波士顿尤其如此，因为上次巡游他没有到过那里。代表团成员有基奥卡克及其妻子和幼子、族中四位酋长、黑鹰及其儿子，还有几名勇士。在波士顿，他们先受到市长的接待欢迎，随后又受到代表本州的埃弗雷特州长（Governor Everett）的欢迎。市政府方面在公开欢迎式之后，开放法尼尔厅（Faneuil Hall）供来客为女士们的到访举行招待会；不多时，这座「古老的自由摇篮」便挤得水泄不通。
+
+午宴之后，代表团由一支军人连队护送前往州议会大厦；抵达后，他们被安排在议长席前的显著座位上，大厅里坐满了女士、议会议员和市议会的显贵。
+
+随后埃弗雷特州长向在场众人致辞，简述了索克族与福克斯族的历史——他们的主要酋长（包括那位大战酋长）此刻都在场——接着他转向他们说道：「索克族与福克斯族联合一体的酋长们和勇士们，欢迎你们来到我们的议事厅。兄弟们，你们离开家园，远道而来看望你们的白人同胞；我们乐与你们握手。兄弟们，你们各位酋长和勇士的名字，我们早有耳闻。到过西部的同胞们，对我们讲过许多关于索克族与福克斯族的事情。如今能亲眼见到你们，我们深感欣喜。
+
+===Original===
+“Brothers, we are called the Massachusetts. This is the name of the red men who once lived here. Their wigwams were scattered on yonder fields, and their council fire was kindled on this spot. They were of the same great race as the Sacs and Foxes.
+
+“Brothers, when our fathers came over the great water they were a small band. The red man stood upon the rock by the seaside and saw our fathers. He might have pushed them into the water and drowned them; but he stretched out his hand to them and said: ‘Welcome, white man.’ Our fathers were hungry, and the red man gave them corn and venison. They were cold, and the red man wrapped them in his blanket. We are now numerous and powerful, but we remember the kindness of the red men to our fathers. Brothers, you are welcome; we are glad to see you.
+
+“Brothers, our faces are pale, and your faces are dark, but our hearts are alike. The Great Spirit has made His children of different colors, but He loves them all.
+
+“Brothers, you dwell between the Mississippi and Missouri. They are mighty rivers. They have one branch far East in the Alleghanies and another far West in the Rocky Mountains, but they flow together at last into one great stream and ran down into the sea. In like manner the red man dwells in the West and the white man in the East, by the great water; but they are all one band, one family. It has many branches; but one head.
+
+===Chinese===
+「兄弟们，我们被称作马萨诸塞人。这是从前住在这里的红种人的名字。他们的棚屋曾经散布在那些田野上，他们的议事之火就点燃在此地。他们与索克族、福克斯族同属一个伟大的种族。
+
+「兄弟们，我们的父辈渡过大水而来时，人数寥寥。红种人站在海边的岩石上，望见了我们的父辈。他本可以把他们推入水中淹死；他却向他们伸出手，说道：『欢迎你，白人。』我们的父辈饥饿，红种人给他们玉米和鹿肉；他们寒冷，红种人用毯子裹住他们。如今我们人数众多、力量强大，但我们仍记得红种人待我们父辈的恩义。兄弟们，欢迎你们；见到你们，我们很高兴。
+
+「兄弟们，我们的面孔是苍白的，你们的面孔是深色的，但我们的心是一样的。大神创造了肤色各异的孩子，但他爱他们每一个人。
+
+「兄弟们，你们居住在密西西比河与密苏里河之间。那是两条大河。它们的一源远在东面的阿勒格尼山脉（Alleghanies），另一源远在西面的落基山脉，但两河最终汇成一道巨流，奔涌入海。同样，红种人住在西面，白种人住在大水之滨的东面；但他们都是同一支人、同一个家。这个家有许多分支，却只有一位首领。
+
+===Original===
+“Brothers, as you entered our council house, you beheld the image of our great father, Washington. It is a cold stone; it cannot speak to you, but he was the friend of the red man, and bade his children live in friendship with their red brethren. He is gone to the world of spirits, but his words have made a very deep print in our hearts, like the step of a strong buffalo on the soft clay of the prairie.
+
+“Brother, (addressing Keokuk) I perceive your little son between your knees. May the Great Spirit preserve his life, my brother. He grows up before you, like the tender sapling by the side of the great oak. May they flourish for a long time together; and when the mighty oak is fallen on the ground may the young tree fill its place in the forest, and spread out its branches over the tribe.
+
+“Brothers, I make you a short talk and again bid you welcome to our council hall.”
+
+===Chinese===
+「兄弟们，你们走进我们的议事之所时，看见了我们伟大的父亲华盛顿的造像。那是冰冷的石头，不会向你们说话；但他生前是红种人的朋友，嘱咐他的子孙与红种兄弟友好相处。他已前往亡灵的世界，但他的话在我们心里刻下了极深的印痕，如同强壮的野牛踏过草原松软泥地留下的足印。
+
+「兄弟，（转向基奥卡克）我看见你的小儿子坐在你膝间。愿大神保佑他的性命，我的兄弟。他在你面前长大，如同一株嫩树苗立在大橡树旁。愿他们长久一同繁茂；当大橡树轰然倒地，愿那棵幼树在森林中填补它的位置，把枝叶张开，荫覆整个部落。
+
+「兄弟们，我这番话不长，再次欢迎你们来到我们的议事厅。」
+
+===Original===
+Keokuk rose and made an eloquent address. Several of the other chiefs spoke, and after them the old war chief, Black Hawk, on whom the large crowd were looking with intense interest, arose and delivered a short but dignified address.
+
+Presents were then distributed to them by the Governor. Keokuk received a splendid sword and a brace of pistols, his son a nice little rifle, the other chiefs long swords, and Black Hawk a sword and brace of pistols.
+
+After the close of ceremonies in the Capitol, the Indians gave a exhibition of the war dance, in the common in front of the Capitol, in presence of thirty thousand spectators, and then returned to their quarters.
+
+===Chinese===
+基奥卡克起身，发表了一篇雄辩的演说。另外几位酋长也相继发言；最后，众人正凝神瞩目的大战酋长黑鹰站起身来，发表了一篇简短而庄重的演说。
+
+随后州长向他们分赠礼品。基奥卡克得了一柄华丽的佩剑和一对手枪，他的儿子得了一支漂亮的小步枪，其他酋长各得长剑一柄，黑鹰也得了一柄佩剑和一对手枪。
+
+州议会大厦的典礼结束之后，印第安人在大厦前的广场上当着三万名观众表演了一场战舞，然后返回驻地。
+
+## Black Hawk’s Removal to the Des Moines River / 黑鹰迁居得梅因河
+
+===Original===
+Soon after his return from Boston he removed his family and little band farther West, on the Des Moines river, near the storehouse of an Indian trader, where he had previously erected a good house for his future home. His family embraced his wife, two sons, Nashashuk and Gamesett, and an only daughter and her husband. As he had given up the chase entirely﻿—having sufficient means from the annuities﻿—he now turned his attention to the improvement of his grounds, and soon had everything comfortably around him. Here he had frequent visits from the whites, who came out in large numbers to look at the country, many of whom called through curiosity to see the great war chief, but all were made welcome and treated with great hospitality.
+
+In 1838 Fort Madison had grown to be a little village, and its inhabitants were not only enterprising and industrious, but patriotic citizens. On the 4th of July of that year they had a celebration and having known and respected Black Hawk while residing in that part of the country, invited him to join them as a guest on that occasion.
+
+In reply to a letter of B. F. Drake, Esq., of Cincinnati, asking for such incidents in the life of Black Hawk as he knew, Hon. W. Henry Starr, of Burlington, Iowa, whom we knew for many years as a highly honorable and intelligent gentleman, gave the following account of the celebration in his reply, dated March 21, 1839:
+
+===Chinese===
+从波士顿归来后不久，他便带着家人和小小的部众继续西迁，来到得梅因河畔一位印第安商人货栈的附近——他先前已在那里盖好一座像样的房子，作为将来的居所。家中成员有妻子、两个儿子纳沙舒克（Nashashuk）与加梅塞特（Gamesett），以及独生女儿和她的丈夫。他已完全放弃狩猎——年金收入足敷生计——如今便转而用心整治自家的地亩，不久便把身边一切料理得舒适妥帖。白人常来看望他：他们成群结队出来察看这一带地方，其中许多人出于好奇登门，想一睹这位大战酋长的风采，但人人都受到欢迎，得到盛情款待。
+
+到 1838 年，麦迪逊堡（Fort Madison）已发展成一座小村庄，居民不仅进取勤劳，而且是爱国的公民。那年 7 月 4 日，村里举行庆典；他们旅居那一带时便已结识并敬重黑鹰，于是邀他作为嘉宾出席。
+
+辛辛那提的 B·F·德雷克先生（B. F. Drake, Esq.）去信求询他所知道的黑鹰生平轶事，艾奥瓦州伯灵顿（Burlington）的 W·亨利·斯塔尔先生（Hon. W. Henry Starr）在 1839 年 3 月 21 日的复信中对那次庆典作了如下记述；我们与他相识多年，深知他是位极有声望、极有才识的绅士：
+
+===Original===
+“On the 4th of July, 1838, Black Hawk was present by special invitation, and was the most conspicuous guest of the citizens assembled in commemoration of that day. Among the toasts called forth by the occasion was the following:
+
+“ ‘Our illustrious guest, Black Hawk: May his declining years be as calm and serene as his previous life has been boisterous and full of warlike incidents. His attachment and great friendship to his white brethren, fully entitle him to a seat at our festive board.’ ”
+
+“So soon as this sentiment was drank, Black Hawk arose and delivered the following speech, which was taken down at the time by two interpreters, and by them furnished for publication:
+
+===Chinese===
+「1838 年 7 月 4 日，黑鹰应专函之邀到场，是集会纪念该日的市民中最引人注目的嘉宾。因应此情此景而发的祝酒词中，有如下一则：
+
+「『我们尊贵的嘉宾黑鹰：愿他垂暮之年之平静安宁，恰如其前半生之喧嚣扰攘、战事频仍。他对白人同胞的眷恋与深厚情谊，完全当得起在我们欢宴的席上占一席之地。』」
+
+「这段祝酒词一经饮罢，黑鹰便起身发表了下面的演说；当时由两名译员当场笔录，并由他们提供刊布：
+
+===Original===
+“ ‘It has pleased the Great Spirit that I am here today. I have eaten with my white friends. The earth is our mother﻿—we are now on it﻿—with the Great Spirit above us﻿—it is good. I hope we are all friends here. A few summers ago I was fighting against you﻿—I did wrong, perhaps; but that is past﻿—it is buried﻿—let it be forgotten.
+
+“ ‘Rock river was a beautiful country﻿—I liked my towns, my cornfields, and the home of my people. I fought for it. It is now yours﻿—keep it as we did﻿—it will produce you good crops.
+
+“ ‘I thank the Great Spirit that I am now friendly with my white brethren﻿—we are here together﻿—we have eaten together﻿—we are friends﻿—it is his wish and mine. I thank you for your friendship.
+
+“ ‘I was once a great warrior﻿—I am now poor. Keokuk has been the cause of my present situation﻿—but do not attach blame to him. I am now old. I have looked upon the Mississippi since I have been a child. I love the Great river. I have dwelt upon its banks from the time I was an infant. I look upon it now. I shake hands with you, and as it is my wish, I hope you are my friends.’
+
+===Chinese===
+「『大神垂恩，使我今日得以来此。我已与我的白人朋友们一同进食。大地是我们的母亲——我们如今就在她身上——大神在我们头顶——这很好。我希望我们在此人人都是朋友。几个夏天以前，我还在与你们作战——也许我做错了；但那已成过去——它已被埋葬——就让它被忘却吧。
+
+「『罗克河原是一片美丽的土地——我爱我的城镇、我的玉米田、我族人的家园。我曾为它而战。如今它是你们的了——像我们当年那样守护它吧——它会为你们结出好收成。
+
+「『我感谢大神，使我如今与我的白人同胞修好——我们相聚于此——我们同席共食——我们是朋友——这是他的心愿，也是我的心愿。我为你们的友谊感谢你们。
+
+「『我曾是了不起的战士——如今我穷困了。基奥卡克是我落到今日这步田地的根由——但不要归罪于他。我如今老了。自孩提时代起，我便望着密西西比河。我爱这条大河。自襁褓之时起，我便住在它的岸边。如今我仍凝望着它。我与你们握手；既然这是我的心愿，我希望你们做我的朋友。』
+
+===Original===
+“In the course of the day he was prevailed upon to drink several times, and became somewhat intoxicated, an uncommon circumstance, as he was generally temperate.
+
+“In the autumn of 1837, he was at the house of an Indian trader, in the vicinity of Burlington, when I became acquainted and frequently convened with him in broken English, and through the medium of gestures and pantomine. A deep seated melancholy was apparent in his countenance, and conversation. He endeavored to make me comprehend, on one occasion, his former greatness, and represented that he was once master of the country, east, north, and south of us﻿—that he had been a very successful warrior﻿—called himself, smiting his breast, ‘big Captain Black Hawk,’ ‘*nesso* Kaskaskias,’ (killed the Kaskaskias,) ‘*nesso* Sioux a heap,’ (killed a great number of Sioux). He then adverted to the ingratitude of his tribe, in permitting Keokuk to supersede him, who, he averred, excelled him in nothing but drinking whisky.
+
+“Toward Keokuk he felt the most unrelenting hatred. Keokuk was, however, beyond his influence, being recognized as chief of the tribe by the government of the United States. He unquestionably possessed talents of the first order, excelled as an orator, but his authority will probably be short-lived, on account of his dissipation and his profligacy in spending the money paid him for the benefit of his tribe, and which he squanders upon himself and a few favorites, through whose influence he seeks to maintain his authority.
+
+“You inquire if Black Hawk was at the battle of the Thames? On one occasion I mentioned Tecumthe to him and he expressed the greatest joy that I had heard of him, and pointing away to the East, and making a feint, as if aiming a gun, said, ‘*Chemocoman* (white man) *nesso*,’ (kill). From which I had no doubt of his being personally acquainted with Tecumthe, and I have been since informed, on good authority, that he was in the battle of the Thames and in several other engagements with that distinguished chief.”
+
+===Chinese===
+「当天，他被众人劝饮了好几回，微有醉意；这是不寻常的事，因为他平素饮食有节。
+
+「1837 年秋，他住在伯灵顿近郊一位印第安商人的家中，我在那里与他相识，常以蹩脚的英语、借助手势和比划同他交谈。他的面容和言谈之中，显然郁结着深深的哀愁。有一回，他设法让我领会他昔日的显赫，说自己曾是这片地方以东、以北、以南广大国土的主人——说自己曾是一位屡战屡捷的战士——他捶着胸膛自称：『大黑鹰头领』（big Captain Black Hawk）、『*nesso* 卡斯卡斯基亚人』（*nesso*，杀过卡斯卡斯基亚人）、『*nesso* 一大群苏族人』（杀过许许多多苏族人）。接着他谈到本族的忘恩负义，竟容许基奥卡克取他而代之；他断言，基奥卡克除了威士忌酒量胜过他，别无一能。
+
+「他对基奥卡克怀着难消难解的仇恨。然而基奥卡克已非他所能左右，因为合众国政府已承认基奥卡克为部落的酋长。此人无疑具有一流的才具，是出众的演说家；但他的权威恐怕难以长久，原因在于他的放荡无度，以及他挥霍滥用政府为部落福祉付给他的款项——他把这些钱滥花在自己和少数宠信者身上，又想倚仗这班人的势力来维持自己的权位。
+
+「你问黑鹰是否参加过泰晤士河战役（battle of the Thames）？有一回我向他提起特库姆塞（Tecumthe），他见我竟听说过此人，显得无比欣喜，便遥指东方，做出举枪瞄准的样子，说道：『*Chemocoman*（白人）*nesso*』（杀）。由此我毫不怀疑他与特库姆塞有亲身的交往；后来我又得自可靠方面的消息，说他确曾参加泰晤士河战役，并曾随那位杰出的酋长打过好几仗。」
+
+===Original===
+In September, 1838, he started with the head men of his little band to go to Rock Island, the place designated by the Agent, to receive their annuities, but was taken sick on the way and had to return to his home. He was confined to his bed about two weeks, and on the 3rd day of October, 1838, he was called away by the Great Spirit to take up his abode in the happy grounds of the future, at the age of seventy-one years. His devoted wife and family were his only and constant attendants during his last sickness, and when brought home sick, she had a premonition that he would soon be called away.
+
+The following account of his death and burial we take from the Burlington *Hawk-Eye*, and as we knew the writer as a reliable gentleman, many years ago, we have no doubt of it being strictly correct.
+
+Captain James H. Jordan, a trader among the Sacs and Foxes before Black Hawk’s death, was present at his burial, and is now residing on the very spot where he died. In reply to a letter of inquiry he writes as follows:
+
+===Chinese===
+1838 年 9 月，他带着部中头人动身前往罗克岛——那是印第安事务官（Agent）指定的领取年金之地——不料中途患病，只得返回家中。他卧床约两个星期，1838 年 10 月 3 日，大神将他召去，让他到未来的乐土安居，享年七十一岁。他最后卧病期间，唯有深情不离的妻子和家人日夕随侍；他被抱病送回家中时，妻子便已有预感：他不久就要被召去了。
+
+下面这篇关于他身故与安葬的记述，我们转录自伯灵顿的*《鹰眼报》（Hawk-Eye）*；多年前我们便知道执笔者是位可靠的绅士，故而毫不怀疑文中所述确凿无误。
+
+詹姆斯·H·乔丹上尉（Captain James H. Jordan）在黑鹰生前是与索克族和福克斯族做买卖的商人，曾亲临他的葬礼，如今就住在黑鹰去世的那处地方。他复信答复垂询，写道：
+
+===Original===
+> **Eldon**, Iowa, July 15, 1881.
+
+> Black Hawk was buried on the northeast quarter of the southeast quarter of section two, township seventy, range twelve, Davis county, Iowa, near the northeast corner of the county, on the Des Moines river bottom, about ninety rods from where he lived when he died, and the north side of the river. I have the ground on which he lived for a door yard, it being between my house and the river. The only mound over the grave was some puncheons split out and set over his grave and then sodded over with blue gross, making a ridge about four feet high. A flagstaff, some twenty feet high, was planted at the head, on which was a silk flag, which hung there until the wind wore it out. My house and his were only about four rods apart when he died. He was sick only about fourteen days. He was buried right where he sat the year before, when in council with Iowa Indians, and was buried in a suit of military clothes, made to order and given to him when in Washington City by General Jackson, with hat, sword, gold epaulets, etc., etc.
+
+> The *Annals of Iowa* of 1863 and 1864 state that the old chief was buried by laying his body on a board, his feet fifteen inches below the surface of the ground, and his head raised three feet above the ground. He was dressed in a military uniform, said to have been presented to him by a member of General Jackson’s cabinet, with a cap on his head ornamented with feathers. On his left side was a sword presented him by General Jackson; on his right side a cane presented to him by Henry Clay, and one given to him by a British officer, and other trophies. Three medals hung about his neck from President Jackson, ex-President John Quincy Adams and the city of Boston, respectively. The body was covered with boards on each side, the length of the body, which formed a ridge, with an open space below; the gables being closed by boards, and the whole was covered with sod. At the head was a flagstaff thirty-five feet high which bore an American flag worn out by exposure, and near by was the usual hewn post inscribed with Indian characters representing his warlike exploits, etc. Enclosing all was a strong circular picket fence twelve feet high. His body remained here until July, 1839, when it was carried off by a certain Dr. Turner, then living at Lexington, Van Buren county, Iowa. Captain Horn says the bones were carried to Alton, Ills., to be mounted with wire. Mr. Barrows says they were taken to Warsaw, Ills. Black Hawk’s sons, when they heard of this desecration of their father’s grave, were very indignant, and complained of it to Governor Lucas of Iowa Territory, and his excellency caused the bones to be brought back to Burlington in the fall of 1839, or the spring of 1840. When the sons came to take possession of them, finding them safely stored “in a good dry place” they left them there. The bones were subsequently placed in the collection of the Burlington Geological and Historical Society, and it is certain that they perished in the fire which destroyed the building and all the society’s collections in 1855; though the editor of the *Annals*, (April, 1865, p. 478) says there is good reason to believe that the bones were not destroyed by the fire, and he is “creditably informed that they are now at the residence of a former officer of said society and thus escaped that catastrophe.”
+
+===Chinese===
+> **埃尔登**（Eldon），艾奥瓦州，1881 年 7 月 15 日。
+
+> 黑鹰安葬于艾奥瓦州戴维斯县（Davis county）境内，第 2 区段、第 70 镇区、第 12 测程（section two, township seventy, range twelve）地块的东南四分之一区的东北四分之一处，靠近该县东北角，坐落在得梅因河的河滩地上，距他去世时所居之处约九十杆（rod，约 5 米），在河北岸。他生前住的那块地，如今成了我家的前院，正介于我家宅与河流之间。墓上唯一的坟起，是几块劈出来的厚木板，架设在他墓上，再覆以蓝草草皮，成了一道约四英尺高的土脊。墓头竖着一根约二十英尺高的旗杆，杆上挂着一面绸旗，一直挂到被风磨蚀殆尽。他去世时，我家与他家相距不过四杆上下。他患病只有十四天左右。他下葬之处，正是前一年他与艾奥瓦族印第安人议事时坐过的地方；入殓时所穿的一套军服是定制的，是他身在华盛顿城（Washington City）时杰克逊将军（General Jackson）所赠，还有军帽、佩剑、金肩章等等，不一而足。
+
+> 1863 年和 1864 年的*《艾奥瓦年鉴》（Annals of Iowa）*记载说，这位老酋长安葬时，遗体被安放在一块木板上，双脚入土十五英寸，头部高出地面三英尺。他身穿一套军服，据说是杰克逊将军内阁的一位成员所赠，头戴一顶饰有羽毛的军帽。他左侧放着杰克逊将军所赠的佩剑；右侧放着亨利·克莱（Henry Clay）所赠的手杖，还有一位英国军官所赠的一杖，以及其他纪念物。颈间挂着三枚奖章，分别得自杰克逊总统、前总统约翰·昆西·亚当斯（John Quincy Adams）和波士顿市。遗体两侧沿身体长度立起木板，合成一道脊状覆盖，下方留出空档；两端山头以木板封闭，整体再覆以草皮。墓头有一根三十五英尺高的旗杆，挂着一面因风吹日晒而破烂的美国国旗；近旁立着惯常所见的那种削制木柱，上面刻着记述他历年战功的印第安文字，等等。四周围着一道十二英尺高的牢固环形尖桩栅栏。遗体在此安放至 1839 年 7 月，被一个当时住在艾奥瓦州范布伦县（Van Buren county）列克星敦（Lexington）的特纳医生（Dr. Turner）盗走。据霍恩上尉（Captain Horn）说，遗骨被运往伊利诺伊州奥尔顿，要用铁丝穿缀装架。据巴罗斯先生（Mr. Barrows）说，遗骨则被运到了伊利诺伊州华沙（Warsaw）。黑鹰的儿子们听说父亲坟墓遭此亵渎，愤慨不已，向艾奥瓦领地总督卢卡斯（Governor Lucas）控诉；总督大人遂命人于 1839 年秋或 1840 年春将遗骨运回伯灵顿。儿子们前来领受时，见遗骨「存放在干燥妥当之处」，便任其留在那里。这些遗骨后来被收入伯灵顿地质与历史学会（Burlington Geological and Historical Society）的收藏。可以确定的是，1855 年那场大火烧毁了学会馆舍及全部收藏，遗骨也随之化为乌有——尽管《艾奥瓦年鉴》的编辑（1865 年 4 月号，第 478 页）说，有充分理由相信遗骨并未毁于那场大火，而且他「得到可靠消息：那些遗骨如今在该学会一位昔日干事的宅中，从而逃过了那场大劫」。
+
+===Original===
+Another account, however, and probably a more reliable one, states that the last remains of Black Hawk were consumed as stated, in the burning building containing the collections and properties of the Burlington Geological and Historical Society.
+
+In closing this narrative of the life of this noble old chief it may be but just to speak briefly of his personal traits. He was an Indian, and from that standpoint we must judge him. The makeup of his character comprised those elements in a marked degree which constitutes a noble nature. In all the social relations of life he was kind and affable. In his house he was the affectionate husband and father. He was free from the many vices that others of his race had contracted from their associations with the white people, never using intoxicating beverages to excess. As a warrior he knew no fear, and on the field of battle his feats of personal prowess stamped him as the “bravest of the brave.”
+
+But it was rather as a speaker and counsellor that he was distinguished. His patriotism, his love of his country, his home, his lands and the rights of his people to their wide domain, moved his great soul to take up arms to protect the rights of his people. Revenge and conquest formed no part of his purpose. *Right* was all that he demanded, and for *that* he waged the unequal contests with the whites. With his tribe he had great personal influence and his young men received his counsel and advice, and yielded ready acquiescence in his admonitions. With other tribes he was held in high esteem, as well as by English and American soldiers, who had witnessed his prowess on the field of battle.
+
+===Chinese===
+不过，另有一种说法——或许更为可靠——称，正如上文所述，黑鹰的遗骸确已焚毁于那座馆舍的大火之中，与伯灵顿地质与历史学会的藏品和财产同归于尽。
+
+在结束这位高贵老酋长生平台事的记述之际，简略谈一谈他的品性，或许正是理当如此的。他是一个印第安人，我们必须从这个立场来评判他。他的品格之中，构成高贵天性的那些要素异常鲜明。在人生的一切社会关系里，他都仁厚谦和。在家中，他是深情款款的丈夫和父亲。他没有沾染许多同族人因与白人交往而沾染的种种恶习，从不纵酒。作为战士，他不知恐惧为何物；在战场上，他个人武勇的功绩为他烙下了「勇士中的勇士」的印记。
+
+然而，他之所以卓异不群，更在于作为演说家和谋士的一面。他的爱国之心，他对自己的国土、家园、土地，以及族人对那片辽阔疆域所享权利的热爱，推动着他那伟大的灵魂拿起武器，捍卫族人的权利。复仇与征服从来不在他的图谋之中。他要求的只是*公道*，也正是为了*公道*，他才同白人进行那些众寡悬殊的抗争。在本族之中，他拥有巨大的个人威望；族中的青年们听从他的谋划与忠告，对他的告诫无不欣然服从。其他部族对他极为敬重；曾亲见他在战场上武勇的英国军人和美国军人，对他亦复如此。
+
+## The Black Hawk Tower / 黑鹰塔
+
+===Original===
+This favorite resort of Black Hawk, situated on the highest bank of Rock river, had been selected by his father as a lookout, at the first building up of their village. From this point they had an unobstructed view up and down Rock river for many miles, and across the prairies as far as the vision could penetrate, and since that country has been settled by the whites, for more than half a century, has been the admiration of many thousands of people.
+The village of Black Hawk, including this grand “look out,” was purchased from the Government by Col. George Davenport, at Black Hawk’s particular request, for the reason, as he afterwards told us, that he could leave it with an abiding assurance that the graves of their people would be protected from vandal hands.
+This property including hundreds of acres lying between Rock river and the Mississippi, is now owned by Hon. B. Davenport, and as it has long been a pleasure resort for picnic and other parties, he has erected an elegant pavilion on its site, with a good residence for a family, who have charge of it, which will now make it the finest pleasure resort in that part of the country. And in order to make it more easy of access, he has constructed a branch from the Rock Island and Milan railroad, leading directly to the Tower. Now its many visitors in the future can sit on the veranda, and while enjoying the elegant scenery, can take ease and comfort in the cool shade. And for this high privilege the name of Davenport will receive many hearty greetings.
+Fifty years ago (1832) we made, our first visit to Black Hawk’s Tower with Col. George Davenport, and listened with intense interest to his recital of scenes that had been enacted there may years before; and one year later had them all repeated, with many more, from the lips of Black Hawk himself. How changed the scene. Then it was in its rustic state, now this fine pavilion, being a long, low structure, built somewhat after the Swiss cottage plan, with broad sloping roofs, and wide, long porches on the north and south sides, the one facing the road and the other fronting the river and giving a view of a beautiful stretch of country up and down Rock river, greatly enhances its beauty and adds much to the comfort of visitors.
+
+===Chinese===
+黑鹰这处最钟爱的去处，坐落在罗克河最高的岸上；当初村落草创之时，他父亲便选定它作瞭望之地。从这里望出去，罗克河上下游数英里一览无余，草原旷野尽收眼底，凡目力所及，毫无遮拦。自白人拓居这片土地以来的半个多世纪里，此地一直为成千上万的人所叹赏。
+
+黑鹰的村落，连同这处壮丽的「瞭望台」，是乔治·达文波特上校应黑鹰的特别请求，从政府手中购得的；理由——他后来告诉我们——是他可以由此怀着永久的安心离去，确信族人的坟墓将免遭破坏者之手。
+
+这片产业，包括罗克河与密西西比河之间的数百英亩土地，如今归贝利·达文波特先生所有。由于此地久已是野餐和游乐人群的游赏之所，他便在原址建起一座雅致的凉亭，并盖了一所好宅邸，供负责看管的一家人居住，使这里从此成为那一带首屈一指的游赏胜地。为了往来更加便利，他又从罗克岛—米兰铁路修筑了一条直达黑鹰塔的支线。今后络绎不绝的游客可以坐在游廊上，一边赏玩雅致的风景，一边在清凉的绿荫中安坐舒怀。而享有这份厚赐，「达文波特」之名必将赢得无数由衷的称颂。
+
+五十年前（1832 年），我们随乔治·达文波特上校初访黑鹰塔，怀着浓烈的兴味听他讲述多年前在那里上演的一幕幕场景；一年之后，又亲耳听黑鹰本人把这些故事原原本本重述了一遍，还添了许多。而今景物全非。当年它还是一派朴野的面貌，如今这座雅致的凉亭——一座长而低矮的建筑，略仿瑞士农舍的格局，配着宽缓的坡顶，南北两侧各有宽长的游廊，一侧临路，一面临河，可将罗克河上下游一片秀色尽收眼底——大大增添了此地的美景，也让游人舒适许多。
+
+===Original===
+The following beautiful word paintings by a recent visitor to the Tower, we take from the Rock Island Union:
+
+> Beautiful tower! famous in history
+ 
+
+ Rich in legend, in old-time mystery,
+ 
+
+ Graced with tales of Indian lore,
+ 
+
+ Crowned with beauty from summit to shore.
+> Below, winds the river, silent and still,
+ 
+
+ Nestling so calmly ’mid island and hill,
+ 
+
+ Above, like warriors, proudly and grand,
+ 
+
+ Tower the forest trees, monarchs of land.
+> A land mark for all to admire and wonder,
+ 
+
+ With thy history ancient, for nations to ponder,
+ 
+
+ Boldly thou liftest they head to the breeze,
+ 
+
+ Crowned with they plumes, the nodding trees.
+> Years are now gone﻿—forever more fled,
+ 
+
+ Since the Indians crept, with cat-like tread,
+ 
+
+ With mocasined foot, with eagle eye﻿—
+ 
+
+ The red men our foes in ambush lie.
+> The owl, still his nightly vigil keeps,
+ 
+
+ While the river, below him, peacefully sleeps,
+ 
+
+ The whip-poor-will utters his plaintive cry,
+ 
+
+ The trees still whisper, and gently sigh.
+> The pale moon still creeps from her daily rest,
+ 
+
+ Throwing her rays o’er the river’s dark breast,
+ 
+
+ The katy-did and cricket, I trow,
+ 
+
+ In days gone by, chirruped, even as now.
+> Indian! thy camp-fires no longer are smoldering,
+ 
+
+ They bones ’neath the forest moss long have been mouldering,
+ 
+
+ The “Great Spirit” claims thee. He leadeth thy tribe,
+ 
+
+ To new hunting-grounds not won with a bribe.
+> On thy Watch Tow’r the pale face his home now makes,
+ 
+
+ His dwelling, the site of the forest tree takes,
+ 
+
+ Gone are thy wigwams, the wild deer now fled,
+ 
+
+ Black Hawk, with his tribe, lie silent and dead.
+
+**Rock Island**, August 18, 1882
+
+===Chinese===
+下面这首咏塔的妙笔，出自近时一位访客之手，我们录自《罗克岛联盟报》：
+
+> 美丽的塔啊！声名载于史册，
+ 
+
+ 遍是传说，满蓄古老的神秘，
+ 
+
+ 缀着印第安掌故的种种，
+ 
+
+ 自巅峰至于河岸，无往而不美。
+> 塔下，河流蜿蜒，静谧无声，
+ 
+
+ 安然偎依在岛屿与丘山之间，
+ 
+
+ 塔上，林中诸树俨然战士，
+ 
+
+ 傲然巍峨，是陆地的君王。
+> 一方地标，令人赞叹称奇，
+ 
+
+ 你的古史，供万邦沉吟思索，
+ 
+
+ 你昂首迎风，何其英武，
+ 
+
+ 冠羽轻颤，是颔首的林木。
+> 岁月逝去——一去永不复返，
+ 
+
+ 自印第安人蹑足潜行、如猫般轻步，
+ 
+
+ 穿着莫卡辛鞋，目光如隼——
+ 
+
+ 红种人——我们的仇雠——伏兵于此。
+> 猫头鹰依旧守着夜更，
+ 
+
+ 脚下的河流安然入梦，
+ 
+
+ 三声夜鹰发出哀婉的啼声，
+ 
+
+ 树木仍在低语，轻轻叹息。
+> 苍白的月亮依旧悄然爬出昼间的休憩，
+ 
+
+ 把清辉洒在河流黝黑的胸膛上，
+ 
+
+ 纺织娘与蟋蟀，诚然如昔，
+ 
+
+ 往昔啁啾鸣唱，一如而今。
+> 印第安人！你的营火不再袅袅，
+ 
+
+ 你的骸骨在林中苔藓下早已朽销，
+ 
+
+ 「大神」召你去。他引领你的部族，
+ 
+
+ 前往新猎场——那不是贿买得来的疆土。
+> 在你的望塔上，白人如今安下了家，
+ 
+
+ 他的居所占了林木生长的地方，
+ 
+
+ 你的棚屋已逝，野鹿也已逃亡，
+ 
+
+ 黑鹰，偕他的族人，静卧长眠于地下。
+
+**罗克岛**，1882 年 8 月 18 日
+
+## The Black Hawk War / 黑鹰战争
+
+### Preface / 序言
+
+===Original===
+On the 12th of April, 1832, soon after our arrival at Rock Island on a visit to relatives, (the family of Col. Geo. Davenport) a steamboat came down from Galena with officers to Fort Armstrong, for the purpose of laying in supplies and medical stores for a brigade then being formed at that place. One regiment, composed principally of miners, who had abandoned their mines and came in to offer their services as soldiers in the field, were unanimous in the election of Henry Dodge as Colonel. They had long known him as a worthy, brave and accomplished gentleman, the soul of honor, and hence would be an intrepid soldier.
+
+Among the officers on this trip was Dr. A. K. Philleo, well known to Col. Dodge as a social gentleman, a skilled physician and an accomplished surgeon, who had accepted the position of surgeon at his urgent request, with a proviso: Being editor of the *Galenian*, (the only paper printed in the town) he considered the position a very important one, as it was the only paper within hundreds of miles of the seat of war, and the only one on the Mississippi above Alton, Ill.; hence he must procure a substitute or decline the appointment of surgeon. Having made his acquaintance after he had learned that we had been engaged in newspaper life, he insisted that we should take a position on the *Galenian* for a few weeks, or until the close of the war, so that he could accept the offer of Col. Dodge, and seeing that he was a great favorite among the officers, and anxious to go to the field, we accepted the position and accompanied him to Galena the same evening.
+
+Here we found an infantry regiment, commanded by Col. J. M. Strode, composed principally of miners and citizens of Galena, which had been hurriedly organized for home protection, whilst that of Col. Dodge, being well mounted, were making preparations to take the field. After taking charge of the *Galenian* we made the acquaintance of Col. Strode, and found him to be a whole-souled Kentuckian, who advised us to enroll our name on the company list of Capt. M. M. Maughs, and as our time would mostly be devoted to the paper, he would detail us *Printer to the Regiment*, by virtue of which appointment we would become an honorary member of his staff. We retained our position on the paper and that on the staff of the Colonel throughout the war, and was made the recipient of dispatches of the regular movement of the army, its skirmishes and battles from officers of the regular army as well as that of the volunteers, from which we made our weekly report, and from these data we have made up most of our history of the war.
+
+===Chinese===
+1832 年 4 月 12 日，我们抵达罗克岛探亲（亲戚是乔治·达文波特上校一家，Col. Geo. Davenport）后不久，一艘汽船载着军官们从加利纳（Galena）顺流而下，来到阿姆斯特朗堡，为当时正在当地组建的一个旅筹措补给与医疗物资。有一个团主要由矿工组成——他们抛下自己的矿场，前来投效，愿充行伍之兵——一致推选亨利·道奇（Henry Dodge）为上校。他们早就知道他是一位可敬、勇敢而干练的绅士，是信义的化身，因此也必将成为一员无畏的战士。
+
+此行的军官中有 A·K·菲利奥医生（Dr. A. K. Philleo）。道奇上校深知他为人善交际，既是医术高明的内科医生，又是造诣精湛的外科医生；在道奇恳切坚请之下，他接受了随队外科医生之职，但附有一项条件：他是*《加利纳报》（Galenian）*的编辑（该镇唯一印行的报纸），他认为这一职务至关重要，因为它是方圆数百里内邻近战地的唯一报纸，也是密西西比河上伊利诺伊州奥尔顿（Alton）上游唯一的报纸；因此他必须觅得替手，否则只能辞去这一医职。他在得知我们曾投身报界之后便与我们结交，坚持要我们在《加利纳报》任职数周，或至战争结束为止，好让他得以应道奇上校之聘；眼见他在军官中人缘极好，又急欲奔赴疆场，我们便应承下来，当晚随他同赴加利纳。
+
+在那里，我们见到一个步兵团，由 J·M·斯特罗德上校（Col. J. M. Strode）统领，成员主要是矿工和加利纳市民，为保卫乡梓而仓促成军；而道奇上校的那个团马匹齐备，正在做出征前的准备。接掌《加利纳报》后，我们结识了斯特罗德上校，发现他是个热心肠的肯塔基人。他劝我们把名字登入 M·M·莫斯上尉（Capt. M. M. Maughs）的连队名册；又说既然我们的时间大都要用于办报，他将派我们担任*团部印务员*（Printer to the Regiment），凭借这一任命，我们便成为他参谋班子中的一名名誉成员。整个战争期间，我们始终保有报馆之职与上校参谋部之职，并从正规军和志愿军的军官们那里源源收到关于军队日常调动及其前哨冲突与诸次战斗的通报；我们据此每周发稿，而本书这部战史的大部分内容，正是由这些材料编纂而成。
+
+### Fox Murderers Wanted / 缉拿福克斯族凶手
+
+===Original===
+Early in April, 1832, Brig.-General Atkinson, with about three hundred troops, was ordered to Fort Armstrong to prevent a threatened war between the Menominees and Fox Indians, on account of a massacre, committed by a band of the latter on a small band of drunken Menominees the previous summer at a point near Fort Crawford. To prevent bloodshed he was directed to demand the murderers of the Foxes; but on arriving at Rock Island he soon learned that there was imminent danger of a war of a different character﻿—that Black Hawk, with his entire band, was then on his way to invade the State of Illinois and would probably be joined by the Pottowattamies and Winnebagoes. In order to ascertain the facts in the case, he called upon the Indian Agent and Col. George Davenport, both located here, and requested them to furnish, in writing, all the information they had in relation to the movements and intentions of Black Hawk in coming to the State of Illinois. Both gentlemen replied to his inquiries immediately as follows:
+
+> **Rock Island**, April 12, 1832.
+> My opinion is that the squaws and old men have gone to the Prophet’s town, on Rock river, and the warriors are now only a few miles below the mouth of Rock river, within the limits of the State of Illinois. That these Indians are hostile to the whites there is no doubt. That they have invaded the State of Illinois, to the great injury of her citizens, is equally true. Hence it is that that the public good requires that strong as well as speedy measures should be taken against Black Hawk and his followers.
+> Respectfully, I have the honor to be your obedient servant,
+> [Signed,] **Andrew S. Hughes**
+> To Brig-Gen. Atkinson.
+
+> **Rock Island**, April 13, 1832.
+> **Dear Sir**:﻿—In reply to your inquiry of this morning, respecting the Indians, I have to state that I have been informed by the man I have wintering with the Indians that the British band of Sac Indians are determined to make war upon the frontier settlements. The British band of Sac Indians did rendezvous at old Fort Madison, and induced a great many of the young men to join them on their arrival at the Yellow Banks. They crossed about five hundred head of horses into the State of Illinois, and sent about seventy horses through the country toward Rock River. The remainder, some on horseback the others in canoes, in a fighting order, advanced up the Mississippi, and were encamped yesterday five or six miles below Rock river and will no doubt endeavor to reach their stronghold in the Rock river swamps if they are not intercepted. From every information that I have received, I am of the opinion that the intentions of the British band of Sac Indians is to commit depredations on the inhabitants of the frontier.
+> Respectfully, your obedient servant,
+> [Signed,] **George Davenport**.
+> To Brig. Gen. Atkinson.
+
+Being satisfied from the information thus acquired, that there was danger ahead for the small settlements of whites in the Northern portion of the State, he immediately addressed a letter to Gov. Reynolds, of Illinois, from which we take the following:
+
+===Chinese===
+1832 年 4 月初，阿特金森准将（Brig.-General Atkinson）奉命率约三百名部众开赴阿姆斯特朗堡，以阻止梅诺米尼族与福克斯族印第安人之间一触即发的战事——起因是前一年夏天，后者的一个小队在克劳福德堡附近屠戮了一小队醉酒的梅诺米尼人。为消弭流血，他所奉的指令是责令福克斯族交出凶手；然而抵达罗克岛后，他很快便得知，眼前迫在眉睫的是一场性质全然不同的战争——黑鹰正率其全部部众进发，即将侵入伊利诺伊州，而且波塔瓦托米族与温尼贝戈族多半会与之合流。为查明实情，他走访了印第安事务官与乔治·达文波特上校——两人皆驻在本地——请他们以书面形式，把所知一切凡涉黑鹰此番来伊利诺伊州的动向与意图者，尽数见告。两位先生当即复函答询如下：
+
+> **罗克岛**，1832 年 4 月 12 日
+> 依我之见，妇孺老者已赴罗克河畔先知的村子，而战士们现下距罗克河口仅数英里，已在伊利诺伊州境内。这批印第安人对白人心怀敌意，殆无可疑；他们已侵入伊利诺伊州、大损其公民之利益，亦是实情。故此，为公益计，须对黑鹰及其党从速并采强硬措施。
+> 谨此恭敬奉复，愿为阁下恭顺之仆，
+> [签名：] **安德鲁·S·休斯**（Andrew S. Hughes）
+> 致阿特金森准将。
+
+> **罗克岛**，1832 年 4 月 13 日
+> **阁下**：——兹复今晨垂询印第安人事宜：据我遣去与印第安人同过冬的那个人相告，索克族「英国帮」（British band）已决意向边地屯垦区开战。该帮确曾在旧麦迪逊堡集结，抵达黄岸之后又诱使大批年轻人入伙。他们赶着约五百匹马渡河进入伊利诺伊州，另遣约七十匹马取道乡间往罗克河而去。其余人等，有的骑马，有的乘独木舟，列成战斗队形沿密西西比河溯流而上，昨日已在罗克河以下五六英里处扎营；若无人中途拦截，他们必设法退入罗克河沼泽中的据点。综核我接到的所有消息，我判断索克族英国帮的意图，是对边地居民下手劫掠。
+> 谨此恭呈，阁下之忠仆，
+> [签名：] **乔治·达文波特**。
+> 致阿特金森准将。
+
+据此种种消息，他确信本州北部的小型白人屯垦点已面临险境，旋即致函伊利诺伊州雷诺兹州长，函文节录如下：
+
+===Original===
+> **Fort Armstrong**, April 13, 1832.
+> **Dear Sir**:﻿—The band of Sacs, under Black Hawk, joined by about one hundred Kickapoos and a few Pottowattomies, amounting in all to about five hundred men, have assumed a hostile attitude. They crossed the river at the Yellow, Banks on the sixth inst., and are now moving up on the east side of Rock river, towards the Prophet’s village.
+> The regular force under my command is too small to justify me in pursuing the hostile party. To make an unsuccessful attempt to coerce them would only irritate them to acts of hostility on the frontier sooner than they probably contemplate.
+> Your own knowledge of the character of these Indians, with the information herewith submitted, will enable you to judge of the course proper to pursue. I think the frontier is in great danger, and will use all the means at my disposal to cooperate with you in its protection and defense. With great respect,
+> Your most obedient servant,
+> H. Atkinson,
+> Brigadier General of the U.S. Army.
+> His Excellency, Gov. Reynolds, Belleville, Ills.
+
+On receipt of Gen. Atkinson’s letter, Gov. Reynolds issued his proclamation, calling out a strong detachment of militia to rendezvous at Beardstown on the 22nd of April. In obedience to this command a large number of citizens assembled and offered their services. They were met by Gov. Reynolds, and after bring organized into a brigade, he appointed Brig. Gen. Samuel Whitesides commander. His brigade embraced 1,600 horsemen and 200 footmen﻿—being four regiments and an odd spy battalion.
+
+First regiment, Col. Dewitt; second, Col. Fry; third, Col. Thomas; fourth, Col. Thompson; Col. James D. Henry, commanded the spy battalion.
+The troops took up their line of march at once, under command of Gen. Whitesides, accompanied by the Commander-in-Chief, Gov. Reynolds. For the purpose of laying in provisions for the campaign they went to Yellow Banks, on the Mississippi river, where Major S. S. Phelps, who had been appointed quarter master, supplied them. They arrived on the 3rd of May, and left for Rock river on the 7th.
+
+===Chinese===
+> **阿姆斯特朗堡**，1832 年 4 月 13 日
+> **阁下**：——黑鹰所率索克族一帮，会同约一百名基卡普人和少数波塔瓦托米人，总计约五百人，已摆出敌对姿态。他们于本月六日在黄岸渡河，现正沿罗克河东岸上行，往先知的村子而去。
+> 我麾下正规军兵力单薄，不足令我放手追击这支敌对队伍。强行胁迫而未能得手，只会激得他们提前对边地动手——那多半早于他们的本意。
+> 以阁下对这些印第安人秉性的了解，参酌随函所呈情报，当能裁断应行之策。依我之见，边地已处极大危险之中；我必竭尽手头一切手段，与阁下协力共保边地、共御其患。谨致崇高敬意，
+> 阁下最恭顺的仆人，
+> H·阿特金森，
+> 合众国陆军准将。
+> 呈雷诺兹州长阁下，伊利诺伊州贝尔维尔（Belleville）。
+
+雷诺兹州长接信后即颁发布告，征调一支劲旅民兵，限于 4 月 22 日在比尔兹敦（Beardstown）集结应征。令下之后，大批公民齐集投效。雷诺兹州长亲往受之，将其编成一旅，并委任塞缪尔·怀特塞兹准将（Brig. Gen. Samuel Whitesides）为指挥官。该旅共有骑兵 1,600 名、步兵 200 名——计四个团，外加一个侦察营。
+
+第一团，德威特上校（Col. Dewitt）；第二团，弗莱上校（Col. Fry）；第三团，托马斯上校（Col. Thomas）；第四团，汤普森上校（Col. Thompson）；侦察营由詹姆斯·D·亨利上校统带。
+部队随即在怀特塞兹将军统率下启程开拔，总司令雷诺兹州长随行。为筹措此役粮秣，他们先赴密西西比河畔的黄岸，由受任军需官的 S·S·菲尔普斯少校（Major S. S. Phelps）在该处补给。5 月 3 日抵达，7 日启程开赴罗克河。
+
 ### The Black Hawk War / 黑鹰战争
 
 ===Original===
@@ -2023,62 +2648,6 @@ H·阿特金森
 
 呈：华盛顿总司令马科姆少将（Maj. Gen. Macomb, Com. in Chief）
 
-## Advertisement / 广告
-
-===Original===
-It is presumed that no apology will be required for presenting to the public the life of a Hero who has lately taken such high rank among the distinguished individuals of America. In the following pages he will be seen in the character of a Warrior, a Patriot and a State prisoner; in every situation he is still the chief of his Band, asserting their rights with dignity, firmness and courage. Several accounts of the late war having been published, in which he thinks justice is not done to himself or nation, he determined to make known to the world the injuries his people have received from the whites, the causes which brought on the war on the part of his nation, and a general history of it throughout the campaign. In his opinion this is the only method now left him to rescue his little Band, the remnant of those who fought bravely with him, from the effects of the statements that have already gone forth.
-
-The facts which he states, respecting the Treaty of 1804, in virtue of the provisions of which the government claimed the country in dispute and enforced its arguments with the sword, are worthy of attention. It purported to cede to the United States all of the country, including the village and cornfields of Black Hawk and his band, on the east side of the Mississippi. Four individuals of the tribe, who were on a visit to St. Louis to obtain the liberation of one of their people from prison, were prevailed upon, says Black Hawk, to make this important treaty, without the knowledge or authority of the tribes, or nation.
-
-In treating with the Indians for their country, it has always been customary to assemble the whole nation; because, as has been truly suggested by the Secretary of War, the nature of the authority of the chiefs of the tribe is such, that it is not often that they dare make a treaty of much consequence, and we might add, never, when involving so much magnitude as the one under consideration, without the presence of their young men. A rule so reasonable and just ought never to be violated, and the Indians might well question the right of the Government to dispossess them, when such violation was made the basis of its right.
-
-The Editor has written this work according to the dictation of Black Hawk, through the United States Interpreter, at the Sac and Fox Agency of Rock Island. He does not, therefore, consider himself responsible for any of the facts, or views, contained in it, and leaves the Old Chief and his story with the public, whilst he neither asks, nor expects, any fame for his services as an amanuensis.
-
-The Editor
-
-===Chinese===
-兹将一位新近跻身美国杰出人物之列的英雄的生平公之于众，想必无须任何致歉之辞。在以下篇章中，读者将看到他身为战士、爱国者与政治犯的形象；无论身处何种境地，他始终是自己部众的首领，以尊严、坚毅和勇气捍卫着族人的权利。此前已有数种关于晚近这场战争的记述刊行于世，但他认为其中对他本人及其民族都欠公允，于是决意让世人知晓他的族人自白人手中蒙受的种种侵害、他的民族之所以兴战的缘由，以及这场战事自始至终的全貌。在他看来，这是他如今仅剩的办法，好使他那支小小的部众——那些曾与他并肩英勇作战者所余的残部——免受业已流布于世的种种说法之害。
-
-他所述关于 1804 年条约的各项事实值得留意：政府正是援引该条约的各项条款，声称对争议之地享有主权，并以刀剑推行其主张。该条约名义上将密西西比河以东的全部国土让与美国，其中包括黑鹰及其部众的村落与玉米田。据黑鹰说，该部族有四人当时正前往圣路易斯，为的是营救一名身陷囹圄的族人，却在诸部族乃至整个民族既不知情、亦未授权的情况下，被劝诱缔结了这项重要条约。
-
-与印第安人交涉购买其土地，历来惯例是召集全族大会；因为，正如陆军部长所确切指出的，部族首领的权力性质决定了他们很少敢于缔结事关重大的条约；而且我们可以补上一句，若事关如此重大——一如本案所涉及的条约——而无族中青年在场，则断然不会有此举。如此合情合理的规则本绝不容违犯；而当这种违犯竟被奉为政府权利主张的依据时，印第安人大可质疑政府剥夺其土地的权利。
-
-本书系编者依据黑鹰口述、经合众国译员转译，在罗克岛的索克-福克斯族事务代办处笔录而成。因此，编者自认对书中任何事实或观点概不负责，而将这位老首领及其故事交由公众评断；至于自己作为笔录者所尽的辛劳，则既不求名，亦不望誉。
-
-编者
-
-## Affidavit / 宣誓书
-
-===Original===
-> Be it remembered, that on this sixteenth day of November, Anno Domini eighteen hundred and thirty-three, J. B. Patterson, of said district, hath deposited in this office the title of a Book, the title of which is in the words following, to wit:
-> “Life of Ma-ka-tai-me-she-kia-kiak, or Black Hawk, embracing the Traditions of his Nation﻿—Indian Wars in which he has been engaged﻿—Cause of joining the British in their late War with America, and its History﻿—Description of the Rock River Village﻿—Manners and Customs﻿—Encroachments by the Whites contrary to Treaty﻿—Removal from his village in 1831. With an account of the Cause and General History of the Late War, his Surrender and Confinement at Jefferson Barracks, and Travels through the United States. Dictated by himself.”
-> J. B. Patterson, of Rock Island, Illinois, Editor and Proprietor.
-> The right whereof he claims as author, in conformity with an act of Congress, entitled “An act to amend the several acts respecting copyrights.”
-> **W. H. Brown**, 
-
- Clerk of the District of Illinois
-
-===Chinese===
-> 兹记录在案：兹于公元一千八百三十三年十一月十六日，该辖区的 J·B·帕特森（J. B. Patterson）已将一部书的名目存案于本处，该书名目文字如下：
-> 《马-卡-泰-米-谢-基亚-基亚克，即黑鹰生平：内载其部族之传说——其亲历之印第安诸战——晚近英美战争中其投效英方之缘由与经过——罗克河村落之记述——其风俗习尚——白人违约之侵逼——1831 年被逐离本村之始末；并附晚近战争之起因与通史、其投降就缚及被押于杰斐逊兵营之情状、其遍游合众国之经历。皆由其本人口述。》
-> J·B·帕特森，伊利诺伊州罗克岛人，编者兼所有人。
-> 彼依据国会一项法案，即题为「修正诸版权法案之法」者，以作者身份主张该书之权利。
-> **W·H·布朗**（W. H. Brown），
-
- 伊利诺伊地区法院书记官
-
-===Original===
-> I do hereby certify, that Ma-ka-tai-me-she-kia-kiak, or Black Hawk, did call upon me, on his return to his people in August last, and expressed a great desire to have a History of his Life written and published, in order (as he said) “that the people of the United States, (among whom he had been traveling, and by whom he had been treated with great respect, friendship and hospitality,) might know the *cause* that had impelled him to acts as he had done, and the *principles* by which he was governed.”
-> In accordance with his request, I acted as Interpreter; and was particularly cautious to understand distinctly the narrative of Black Hawk throughout﻿—and have examined the work carefully since its completion, and have no hesitation in pronouncing it strictly correct, in all its particulars.
-> Given under my hand, at the Sac and Fox agency, the day and date above written.
-> **Antoine Le Clair**, U.S. Interpreter for the Sacs and Foxes
-
-===Chinese===
-> 兹郑重证明：马-卡-泰-米-谢-基亚-基亚克，即黑鹰，于今年八月返回族人处时曾来见我，并表达了一项强烈的愿望——请人将其生平写成历史并予以刊行，以求（如他所言）「合众国的人民——他曾游历于他们中间，并蒙他们以极大的尊重、友谊与款待相待——得以知晓是何*缘由*驱使他做出昔日之举，又是凭何种*原则*行事」。
-> 应其所请，我担任转译；自始至终格外用心，务必清楚理解黑鹰的叙述；书成之后，我又细加审校，可以毫无迟疑地断言：本书各项内容，均翔实无误。
-> 谨此亲署于索克与福克斯族事务代办处，日期同上。
-> **安托万·勒克莱尔**（Antoine Le Clair），索克与福克斯族合众国译员
-
 ## Appendix / 附录
 
 ### At Yellow Banks / 在黄岸
@@ -2305,254 +2874,6 @@ Owing to the provisions of the treaty, it was a long time before Congress passed
 
 由于条约的各项规定，过了许久国会才通过法案，出售这些土地并确认镇址的地权；因此，许多当初规划迪比克镇的人早已离开本县，到了依约举证、确立地权的时候都没有露面——笔者便是其中之一——而留下来的人与朗沃西兄弟几位先生，则成了唯一的业主；后者亲眼看着这座市镇声势日隆，如今已成为密西西比河西岸人口最稠密的城市之一。
 
-## Black Hawk’s Last Visit / 黑鹰最后一次造访
-
-===Original===
-To Yellow Banks was in the fall of 1836, after the town of Oquawka had been laid out, and when told that the town had taken the Indian name, instead of its English interpretation, he was very much gratified, as he had known it as Oquawka ever since his earliest recollection and had always made it a stopping place when going out to their winter camps. He said the Skunk river country was dotted over with Cabins all the way down to the Des Moines river, and was filling up very fast by white people. A new village had been started at Shokokon (Flint Hills) by the whites, and some of its people have already built good houses, but the greater number are still living in log cabins. They should have retained its Indian name, Shokokon, as our people have spent many happy days in this village. Here too, we had our council house in which the braves of the Sac nation have many times assembled to listen to my words of counsel. It was situated in a secluded but romantic spot in the midst of the bluffs, not far from the river, and on frequent occasions, when it became necessary to send out parties to make war on the Sioux to redress our grievances, I have assembled my braves here to give them counsel before starting on the warpath. And here, too, we have often met when starting out in the fall for our fall and winter’s hunt, to counsel in regard to our several locations for the winter. In those days the Fur Company had a trading house here and their only neighbors were the resident Indians of Tama’s town, located a few miles above on the river.
-
-The Burlington *Hawk-Eye*, of a late date, in reference to this council house, says:
-
-> “A little distance above the water works, and further around the turn of the bluff is a natural amphitheater, formed by the action of the little stream that for ages has dripped and gurgled down its deep and narrow channel to the river. It is a straight, clear cut opening in the hill side, slightly rising till at a distance of seventy-five or one hundred yards from the face of the bluff it terminates as suddenly and sharply as do the steeply sloping sides.
-
-> “Well back in this grassy retreat, upon a little projection of earth that elevates it above the surrounding surface, lies a huge granite boulder. In connection with the surroundings it gives to the place the appearance of a work of man, everything is so admirably arranged for a council chamber. Here, it is rumored by tradition, the dusky warriors of the Sacs gathered to listen in attentive silence to the words of their leader, Black Hawk, who from his rocky rostrum addressed the motionless groups that strewed the hill sides; motionless under his addresses and by them aroused to deeds of darkness and crafty daring that made the name of their chief a synonym with all things terrible.
-
-> “Whatever of truth this story may contain we cannot say, and it may be no one knows. Certain it is, however, that Black Hawk’s early history is intimately linked and interwoven with that of our city, and in justice to a brave man and a soldier, as well as a ‘first settler’ and a citizen, his name and his last resting place should be rescued from the oblivion that will soon enshroud them.”
-
-===Chinese===
-他对黄岸（Yellow Banks）的最后一次造访是在 1836 年秋，其时奥夸卡（Oquawka）镇已经规划成形；听说这个镇沿用了印第安名字而未取其英文释义，他深感欣慰，因为自他有记忆以来那里就一直叫奥夸卡，每逢出发前往冬季营地，他总把那里当作歇脚之处。他说，斯康克河（Skunk river）一带直到得梅因河口，沿途散布着一座座小屋，白人正蜂拥而来。白人在绍科孔（Shokokon，即燧石丘，Flint Hills）新建了一座村庄，村中有些人已盖起像样的房子，但多数人仍住在圆木小屋里。他们本该沿用它的印第安名字绍科孔，因为我们的人曾在这座村子里度过许多快活的日子。也正是在这里，我们有一座议事屋，索克族的勇士们曾多次聚集在那里，听我讲说忠告。它坐落在群崖环抱之中一处幽僻而富有野趣的地方，离河不远；当年屡屡有必要派出队伍出征苏族、昭雪我们的冤屈，我常在这里集合我的勇士，在踏上征途之前给他们训示。每逢秋天出发进行秋冬两季的狩猎，我们也常在这里聚会，商议各自过冬的落脚之处。那些年月里，皮毛公司在这里设有一座货行，他们仅有的邻居，便是河上游几英里外塔马的城镇（Tama’s town）上定居的印第安人。
-
-伯灵顿的*《鹰眼报》（Hawk-Eye）*近日刊文，谈到这座议事屋时写道：
-
-> 「在水厂上方不远处，绕过崖壁转折再往前，有一座天然的圆形剧场，是那条小溪经年累月的作用造就的——千百年来，它沿着自己幽深狭窄的河槽，滴滴淙淙地流进大河。那是山坡上一道笔直齐整的豁口，微微上仰，行至距崖面七十五或一百码处，便如两侧陡斜的坡壁一般，戛然而止，干净利落。
-
-> 「在这片青草茵茵的幽僻之地深处，有一方凸出的小土台，高出四周地面，上面卧着一块巨大的花岗岩巨砾。与四周景物相衬，这地方竟像是人工的造物——一切都安排得如此妥帖，天然就是一间议事厅。相传，索克族肤色黝黑的勇士们当年便聚集在这里，屏息凝神，静听他们的首领黑鹰训话；他立在这岩石的讲坛上，向着洒布在山坡上纹丝不动的人群致辞——人们在他的言辞下肃立无声，又被这些言辞激起，干出种种阴暗与狡黠大胆的行径，使他们首领的名字成了可怖之事的同义语。
-
-> 「这段传闻含有几分真实，我们说不好，或许也无人知晓。但可以肯定的是：黑鹰早年的历史与我们这座城市紧密相连、交织难分；而就一位勇士、一名战士，兼且是一位『早期开拓者』与公民而言，为公道计，他的英名与他的长眠之所，理应从即将笼罩它们的湮没无闻中拯救出来。」
-
-===Original===
-Another village has been commenced by the whites on the Mississippi river, at Fort Madison, which is being built up very rapidly. The country, too, is fast settling up by farmers, and as the Sacs have made a settlement on the frontier farther west, on our old hunting grounds, he said he would have to move farther back so as to be near his people; and on bidding us farewell, said it might be the last time, as he was growing old, and the distance would be too great from the point at which he intended to build a house and open a little farm to make a visit on horseback, and as the Des Moines river is always low in the fall of the year he could not come in his canoe.
-
-At the close of the summer of 1837 the President of the United States invited deputations from several tribes of Indians residing on the Upper Mississippi to visit him at Washington. Among those who responded to his invitation were deputations from the Sacs and Foxes and Sioux, who had been at enmity, and between whom hostilities had been renewed, growing out of their inhuman treatment of many of the women and children of the Sacs, after they had made their escape from the battle of Bad Axe, at the close of the war.
-
-Keokuk, principal chief of the Sacs and Foxes, (by the advice of his friend, Sagenash, Col. George Davenport, of Rock Island) invited Black Hawk to join his delegation, which invitation he readily accepted, and made one of the party; whilst the Sioux were represented by several of their crafty chiefs. Several counsels were held, the object of which was to establish peace between the Sacs and Foxes and Sioux, and in order to perpetuate it, make a purchase of a portion of the country of the Sioux, which territory should be declared neutral, and on which neither party should intrude for any purpose; but the Sioux, whose domain extends far and wide, would not consent to sell any of their land; hence nothing was accomplished.
-
-===Chinese===
-白人还在密西西比河边的麦迪逊堡新辟了一座村庄，正迅速兴建起来。乡间也在被农人飞快地垦居。他说，索克族既已西移到边境更远处、在我们古老的猎场上落了脚，他就得再往后迁，好离自己的族人近些；与我们道别时，他说这或许是最后一面了，因为他年事日高，而且从他打算盖房开一小片田的地方过来，路途太远，骑马来访已不可能；得梅因河每到秋季水位总是低浅，他也无法乘独木舟前来。
-
-1837 年夏末，合众国总统邀请居住在上密西西比河一带的几个印第安部族各派代表团赴华盛顿觐见他。应邀前往的，有索克族与福克斯族和苏族的代表团——这两族夙有仇隙，而且战端重开；祸端起于战争临近结束时，索克族众人逃出巴德阿克斯之战（battle of Bad Axe）后，苏族对他们许多妇孺横加摧残。
-
-索克族与福克斯族的首领基奥卡克（依其好友萨格纳什（Sagenash）——即罗克岛的乔治·达文波特上校——的劝告）邀请黑鹰加入他的代表团，黑鹰欣然应邀，成为代表团的一员；苏族一方则由几位诡诈多谋的酋长为代表。双方举行了几次会议，目的是在索克族、福克斯族与苏族之间缔结和平；为使和平垂之永久，还打算向苏族购买一部分国土，宣布那片土地为中立之地，双方均不得为任何目的擅入。但疆域辽阔的苏族不肯出售寸土，会议遂一无所得。
-
-===Original===
-Before returning to their county the Sac and Fox delegation visited the large cities in the East, in all of which Black Hawk attracted great attention; but more particularly in Boston, as he did not visit it during his former tour. The delegation embraced Keokuk, his wife and little son, four chiefs of the nation, Black Hawk and son, and several warriors. Here they were received and welcomed by the mayor of the city, and afterwards by Governor Everett as the representative of the State. On the part of the city, after a public reception, the doors of Faneuil Hall were opened to their visitors to hold a levee for the visits of the ladies, and in a very short time the “old cradle of liberty” was jammed full.
-
-After dinner the delegation was escorted to the State House by a military company, and on their arrival were conspicuously seated in front of the Speakers’ desk, the house being filled with ladies, members of the legislature, and dignitaries of the city council.
-
-Governor Everett then addressed the audience, giving a brief history of the Sac and Fox tribe, whose principal chiefs (including the great war chief) were then present, and then turning to them he said: “Chiefs and warriors of the united Sacs and Foxes, you are welcome to our hall of council. Brothers, you have come a long way from your home to visit your white brethren; we rejoice to take you by the hand. Brothers, we have heard the names of your chiefs and warriors. Our brethren who have traveled in the West have told us a great deal about the Sacs and Foxes. We rejoice to see you with our own eyes.
-
-===Chinese===
-索克族与福克斯族代表团在归返西部之前，游历了东部各大城市，每到一处，黑鹰都备受瞩目；在波士顿尤其如此，因为上次巡游他没有到过那里。代表团成员有基奥卡克及其妻子和幼子、族中四位酋长、黑鹰及其儿子，还有几名勇士。在波士顿，他们先受到市长的接待欢迎，随后又受到代表本州的埃弗雷特州长（Governor Everett）的欢迎。市政府方面在公开欢迎式之后，开放法尼尔厅（Faneuil Hall）供来客为女士们的到访举行招待会；不多时，这座「古老的自由摇篮」便挤得水泄不通。
-
-午宴之后，代表团由一支军人连队护送前往州议会大厦；抵达后，他们被安排在议长席前的显著座位上，大厅里坐满了女士、议会议员和市议会的显贵。
-
-随后埃弗雷特州长向在场众人致辞，简述了索克族与福克斯族的历史——他们的主要酋长（包括那位大战酋长）此刻都在场——接着他转向他们说道：「索克族与福克斯族联合一体的酋长们和勇士们，欢迎你们来到我们的议事厅。兄弟们，你们离开家园，远道而来看望你们的白人同胞；我们乐与你们握手。兄弟们，你们各位酋长和勇士的名字，我们早有耳闻。到过西部的同胞们，对我们讲过许多关于索克族与福克斯族的事情。如今能亲眼见到你们，我们深感欣喜。
-
-===Original===
-“Brothers, we are called the Massachusetts. This is the name of the red men who once lived here. Their wigwams were scattered on yonder fields, and their council fire was kindled on this spot. They were of the same great race as the Sacs and Foxes.
-
-“Brothers, when our fathers came over the great water they were a small band. The red man stood upon the rock by the seaside and saw our fathers. He might have pushed them into the water and drowned them; but he stretched out his hand to them and said: ‘Welcome, white man.’ Our fathers were hungry, and the red man gave them corn and venison. They were cold, and the red man wrapped them in his blanket. We are now numerous and powerful, but we remember the kindness of the red men to our fathers. Brothers, you are welcome; we are glad to see you.
-
-“Brothers, our faces are pale, and your faces are dark, but our hearts are alike. The Great Spirit has made His children of different colors, but He loves them all.
-
-“Brothers, you dwell between the Mississippi and Missouri. They are mighty rivers. They have one branch far East in the Alleghanies and another far West in the Rocky Mountains, but they flow together at last into one great stream and ran down into the sea. In like manner the red man dwells in the West and the white man in the East, by the great water; but they are all one band, one family. It has many branches; but one head.
-
-===Chinese===
-「兄弟们，我们被称作马萨诸塞人。这是从前住在这里的红种人的名字。他们的棚屋曾经散布在那些田野上，他们的议事之火就点燃在此地。他们与索克族、福克斯族同属一个伟大的种族。
-
-「兄弟们，我们的父辈渡过大水而来时，人数寥寥。红种人站在海边的岩石上，望见了我们的父辈。他本可以把他们推入水中淹死；他却向他们伸出手，说道：『欢迎你，白人。』我们的父辈饥饿，红种人给他们玉米和鹿肉；他们寒冷，红种人用毯子裹住他们。如今我们人数众多、力量强大，但我们仍记得红种人待我们父辈的恩义。兄弟们，欢迎你们；见到你们，我们很高兴。
-
-「兄弟们，我们的面孔是苍白的，你们的面孔是深色的，但我们的心是一样的。大神创造了肤色各异的孩子，但他爱他们每一个人。
-
-「兄弟们，你们居住在密西西比河与密苏里河之间。那是两条大河。它们的一源远在东面的阿勒格尼山脉（Alleghanies），另一源远在西面的落基山脉，但两河最终汇成一道巨流，奔涌入海。同样，红种人住在西面，白种人住在大水之滨的东面；但他们都是同一支人、同一个家。这个家有许多分支，却只有一位首领。
-
-===Original===
-“Brothers, as you entered our council house, you beheld the image of our great father, Washington. It is a cold stone; it cannot speak to you, but he was the friend of the red man, and bade his children live in friendship with their red brethren. He is gone to the world of spirits, but his words have made a very deep print in our hearts, like the step of a strong buffalo on the soft clay of the prairie.
-
-“Brother, (addressing Keokuk) I perceive your little son between your knees. May the Great Spirit preserve his life, my brother. He grows up before you, like the tender sapling by the side of the great oak. May they flourish for a long time together; and when the mighty oak is fallen on the ground may the young tree fill its place in the forest, and spread out its branches over the tribe.
-
-“Brothers, I make you a short talk and again bid you welcome to our council hall.”
-
-===Chinese===
-「兄弟们，你们走进我们的议事之所时，看见了我们伟大的父亲华盛顿的造像。那是冰冷的石头，不会向你们说话；但他生前是红种人的朋友，嘱咐他的子孙与红种兄弟友好相处。他已前往亡灵的世界，但他的话在我们心里刻下了极深的印痕，如同强壮的野牛踏过草原松软泥地留下的足印。
-
-「兄弟，（转向基奥卡克）我看见你的小儿子坐在你膝间。愿大神保佑他的性命，我的兄弟。他在你面前长大，如同一株嫩树苗立在大橡树旁。愿他们长久一同繁茂；当大橡树轰然倒地，愿那棵幼树在森林中填补它的位置，把枝叶张开，荫覆整个部落。
-
-「兄弟们，我这番话不长，再次欢迎你们来到我们的议事厅。」
-
-===Original===
-Keokuk rose and made an eloquent address. Several of the other chiefs spoke, and after them the old war chief, Black Hawk, on whom the large crowd were looking with intense interest, arose and delivered a short but dignified address.
-
-Presents were then distributed to them by the Governor. Keokuk received a splendid sword and a brace of pistols, his son a nice little rifle, the other chiefs long swords, and Black Hawk a sword and brace of pistols.
-
-After the close of ceremonies in the Capitol, the Indians gave a exhibition of the war dance, in the common in front of the Capitol, in presence of thirty thousand spectators, and then returned to their quarters.
-
-===Chinese===
-基奥卡克起身，发表了一篇雄辩的演说。另外几位酋长也相继发言；最后，众人正凝神瞩目的大战酋长黑鹰站起身来，发表了一篇简短而庄重的演说。
-
-随后州长向他们分赠礼品。基奥卡克得了一柄华丽的佩剑和一对手枪，他的儿子得了一支漂亮的小步枪，其他酋长各得长剑一柄，黑鹰也得了一柄佩剑和一对手枪。
-
-州议会大厦的典礼结束之后，印第安人在大厦前的广场上当着三万名观众表演了一场战舞，然后返回驻地。
-
-## Black Hawk’s Removal to the Des Moines River / 黑鹰迁居得梅因河
-
-===Original===
-Soon after his return from Boston he removed his family and little band farther West, on the Des Moines river, near the storehouse of an Indian trader, where he had previously erected a good house for his future home. His family embraced his wife, two sons, Nashashuk and Gamesett, and an only daughter and her husband. As he had given up the chase entirely﻿—having sufficient means from the annuities﻿—he now turned his attention to the improvement of his grounds, and soon had everything comfortably around him. Here he had frequent visits from the whites, who came out in large numbers to look at the country, many of whom called through curiosity to see the great war chief, but all were made welcome and treated with great hospitality.
-
-In 1838 Fort Madison had grown to be a little village, and its inhabitants were not only enterprising and industrious, but patriotic citizens. On the 4th of July of that year they had a celebration and having known and respected Black Hawk while residing in that part of the country, invited him to join them as a guest on that occasion.
-
-In reply to a letter of B. F. Drake, Esq., of Cincinnati, asking for such incidents in the life of Black Hawk as he knew, Hon. W. Henry Starr, of Burlington, Iowa, whom we knew for many years as a highly honorable and intelligent gentleman, gave the following account of the celebration in his reply, dated March 21, 1839:
-
-===Chinese===
-从波士顿归来后不久，他便带着家人和小小的部众继续西迁，来到得梅因河畔一位印第安商人货栈的附近——他先前已在那里盖好一座像样的房子，作为将来的居所。家中成员有妻子、两个儿子纳沙舒克（Nashashuk）与加梅塞特（Gamesett），以及独生女儿和她的丈夫。他已完全放弃狩猎——年金收入足敷生计——如今便转而用心整治自家的地亩，不久便把身边一切料理得舒适妥帖。白人常来看望他：他们成群结队出来察看这一带地方，其中许多人出于好奇登门，想一睹这位大战酋长的风采，但人人都受到欢迎，得到盛情款待。
-
-到 1838 年，麦迪逊堡（Fort Madison）已发展成一座小村庄，居民不仅进取勤劳，而且是爱国的公民。那年 7 月 4 日，村里举行庆典；他们旅居那一带时便已结识并敬重黑鹰，于是邀他作为嘉宾出席。
-
-辛辛那提的 B·F·德雷克先生（B. F. Drake, Esq.）去信求询他所知道的黑鹰生平轶事，艾奥瓦州伯灵顿（Burlington）的 W·亨利·斯塔尔先生（Hon. W. Henry Starr）在 1839 年 3 月 21 日的复信中对那次庆典作了如下记述；我们与他相识多年，深知他是位极有声望、极有才识的绅士：
-
-===Original===
-“On the 4th of July, 1838, Black Hawk was present by special invitation, and was the most conspicuous guest of the citizens assembled in commemoration of that day. Among the toasts called forth by the occasion was the following:
-
-“ ‘Our illustrious guest, Black Hawk: May his declining years be as calm and serene as his previous life has been boisterous and full of warlike incidents. His attachment and great friendship to his white brethren, fully entitle him to a seat at our festive board.’ ”
-
-“So soon as this sentiment was drank, Black Hawk arose and delivered the following speech, which was taken down at the time by two interpreters, and by them furnished for publication:
-
-===Chinese===
-「1838 年 7 月 4 日，黑鹰应专函之邀到场，是集会纪念该日的市民中最引人注目的嘉宾。因应此情此景而发的祝酒词中，有如下一则：
-
-「『我们尊贵的嘉宾黑鹰：愿他垂暮之年之平静安宁，恰如其前半生之喧嚣扰攘、战事频仍。他对白人同胞的眷恋与深厚情谊，完全当得起在我们欢宴的席上占一席之地。』」
-
-「这段祝酒词一经饮罢，黑鹰便起身发表了下面的演说；当时由两名译员当场笔录，并由他们提供刊布：
-
-===Original===
-“ ‘It has pleased the Great Spirit that I am here today. I have eaten with my white friends. The earth is our mother﻿—we are now on it﻿—with the Great Spirit above us﻿—it is good. I hope we are all friends here. A few summers ago I was fighting against you﻿—I did wrong, perhaps; but that is past﻿—it is buried﻿—let it be forgotten.
-
-“ ‘Rock river was a beautiful country﻿—I liked my towns, my cornfields, and the home of my people. I fought for it. It is now yours﻿—keep it as we did﻿—it will produce you good crops.
-
-“ ‘I thank the Great Spirit that I am now friendly with my white brethren﻿—we are here together﻿—we have eaten together﻿—we are friends﻿—it is his wish and mine. I thank you for your friendship.
-
-“ ‘I was once a great warrior﻿—I am now poor. Keokuk has been the cause of my present situation﻿—but do not attach blame to him. I am now old. I have looked upon the Mississippi since I have been a child. I love the Great river. I have dwelt upon its banks from the time I was an infant. I look upon it now. I shake hands with you, and as it is my wish, I hope you are my friends.’
-
-===Chinese===
-「『大神垂恩，使我今日得以来此。我已与我的白人朋友们一同进食。大地是我们的母亲——我们如今就在她身上——大神在我们头顶——这很好。我希望我们在此人人都是朋友。几个夏天以前，我还在与你们作战——也许我做错了；但那已成过去——它已被埋葬——就让它被忘却吧。
-
-「『罗克河原是一片美丽的土地——我爱我的城镇、我的玉米田、我族人的家园。我曾为它而战。如今它是你们的了——像我们当年那样守护它吧——它会为你们结出好收成。
-
-「『我感谢大神，使我如今与我的白人同胞修好——我们相聚于此——我们同席共食——我们是朋友——这是他的心愿，也是我的心愿。我为你们的友谊感谢你们。
-
-「『我曾是了不起的战士——如今我穷困了。基奥卡克是我落到今日这步田地的根由——但不要归罪于他。我如今老了。自孩提时代起，我便望着密西西比河。我爱这条大河。自襁褓之时起，我便住在它的岸边。如今我仍凝望着它。我与你们握手；既然这是我的心愿，我希望你们做我的朋友。』
-
-===Original===
-“In the course of the day he was prevailed upon to drink several times, and became somewhat intoxicated, an uncommon circumstance, as he was generally temperate.
-
-“In the autumn of 1837, he was at the house of an Indian trader, in the vicinity of Burlington, when I became acquainted and frequently convened with him in broken English, and through the medium of gestures and pantomine. A deep seated melancholy was apparent in his countenance, and conversation. He endeavored to make me comprehend, on one occasion, his former greatness, and represented that he was once master of the country, east, north, and south of us﻿—that he had been a very successful warrior﻿—called himself, smiting his breast, ‘big Captain Black Hawk,’ ‘*nesso* Kaskaskias,’ (killed the Kaskaskias,) ‘*nesso* Sioux a heap,’ (killed a great number of Sioux). He then adverted to the ingratitude of his tribe, in permitting Keokuk to supersede him, who, he averred, excelled him in nothing but drinking whisky.
-
-“Toward Keokuk he felt the most unrelenting hatred. Keokuk was, however, beyond his influence, being recognized as chief of the tribe by the government of the United States. He unquestionably possessed talents of the first order, excelled as an orator, but his authority will probably be short-lived, on account of his dissipation and his profligacy in spending the money paid him for the benefit of his tribe, and which he squanders upon himself and a few favorites, through whose influence he seeks to maintain his authority.
-
-“You inquire if Black Hawk was at the battle of the Thames? On one occasion I mentioned Tecumthe to him and he expressed the greatest joy that I had heard of him, and pointing away to the East, and making a feint, as if aiming a gun, said, ‘*Chemocoman* (white man) *nesso*,’ (kill). From which I had no doubt of his being personally acquainted with Tecumthe, and I have been since informed, on good authority, that he was in the battle of the Thames and in several other engagements with that distinguished chief.”
-
-===Chinese===
-「当天，他被众人劝饮了好几回，微有醉意；这是不寻常的事，因为他平素饮食有节。
-
-「1837 年秋，他住在伯灵顿近郊一位印第安商人的家中，我在那里与他相识，常以蹩脚的英语、借助手势和比划同他交谈。他的面容和言谈之中，显然郁结着深深的哀愁。有一回，他设法让我领会他昔日的显赫，说自己曾是这片地方以东、以北、以南广大国土的主人——说自己曾是一位屡战屡捷的战士——他捶着胸膛自称：『大黑鹰头领』（big Captain Black Hawk）、『*nesso* 卡斯卡斯基亚人』（*nesso*，杀过卡斯卡斯基亚人）、『*nesso* 一大群苏族人』（杀过许许多多苏族人）。接着他谈到本族的忘恩负义，竟容许基奥卡克取他而代之；他断言，基奥卡克除了威士忌酒量胜过他，别无一能。
-
-「他对基奥卡克怀着难消难解的仇恨。然而基奥卡克已非他所能左右，因为合众国政府已承认基奥卡克为部落的酋长。此人无疑具有一流的才具，是出众的演说家；但他的权威恐怕难以长久，原因在于他的放荡无度，以及他挥霍滥用政府为部落福祉付给他的款项——他把这些钱滥花在自己和少数宠信者身上，又想倚仗这班人的势力来维持自己的权位。
-
-「你问黑鹰是否参加过泰晤士河战役（battle of the Thames）？有一回我向他提起特库姆塞（Tecumthe），他见我竟听说过此人，显得无比欣喜，便遥指东方，做出举枪瞄准的样子，说道：『*Chemocoman*（白人）*nesso*』（杀）。由此我毫不怀疑他与特库姆塞有亲身的交往；后来我又得自可靠方面的消息，说他确曾参加泰晤士河战役，并曾随那位杰出的酋长打过好几仗。」
-
-===Original===
-In September, 1838, he started with the head men of his little band to go to Rock Island, the place designated by the Agent, to receive their annuities, but was taken sick on the way and had to return to his home. He was confined to his bed about two weeks, and on the 3rd day of October, 1838, he was called away by the Great Spirit to take up his abode in the happy grounds of the future, at the age of seventy-one years. His devoted wife and family were his only and constant attendants during his last sickness, and when brought home sick, she had a premonition that he would soon be called away.
-
-The following account of his death and burial we take from the Burlington *Hawk-Eye*, and as we knew the writer as a reliable gentleman, many years ago, we have no doubt of it being strictly correct.
-
-Captain James H. Jordan, a trader among the Sacs and Foxes before Black Hawk’s death, was present at his burial, and is now residing on the very spot where he died. In reply to a letter of inquiry he writes as follows:
-
-===Chinese===
-1838 年 9 月，他带着部中头人动身前往罗克岛——那是印第安事务官（Agent）指定的领取年金之地——不料中途患病，只得返回家中。他卧床约两个星期，1838 年 10 月 3 日，大神将他召去，让他到未来的乐土安居，享年七十一岁。他最后卧病期间，唯有深情不离的妻子和家人日夕随侍；他被抱病送回家中时，妻子便已有预感：他不久就要被召去了。
-
-下面这篇关于他身故与安葬的记述，我们转录自伯灵顿的*《鹰眼报》（Hawk-Eye）*；多年前我们便知道执笔者是位可靠的绅士，故而毫不怀疑文中所述确凿无误。
-
-詹姆斯·H·乔丹上尉（Captain James H. Jordan）在黑鹰生前是与索克族和福克斯族做买卖的商人，曾亲临他的葬礼，如今就住在黑鹰去世的那处地方。他复信答复垂询，写道：
-
-===Original===
-> **Eldon**, Iowa, July 15, 1881.
-
-> Black Hawk was buried on the northeast quarter of the southeast quarter of section two, township seventy, range twelve, Davis county, Iowa, near the northeast corner of the county, on the Des Moines river bottom, about ninety rods from where he lived when he died, and the north side of the river. I have the ground on which he lived for a door yard, it being between my house and the river. The only mound over the grave was some puncheons split out and set over his grave and then sodded over with blue gross, making a ridge about four feet high. A flagstaff, some twenty feet high, was planted at the head, on which was a silk flag, which hung there until the wind wore it out. My house and his were only about four rods apart when he died. He was sick only about fourteen days. He was buried right where he sat the year before, when in council with Iowa Indians, and was buried in a suit of military clothes, made to order and given to him when in Washington City by General Jackson, with hat, sword, gold epaulets, etc., etc.
-
-> The *Annals of Iowa* of 1863 and 1864 state that the old chief was buried by laying his body on a board, his feet fifteen inches below the surface of the ground, and his head raised three feet above the ground. He was dressed in a military uniform, said to have been presented to him by a member of General Jackson’s cabinet, with a cap on his head ornamented with feathers. On his left side was a sword presented him by General Jackson; on his right side a cane presented to him by Henry Clay, and one given to him by a British officer, and other trophies. Three medals hung about his neck from President Jackson, ex-President John Quincy Adams and the city of Boston, respectively. The body was covered with boards on each side, the length of the body, which formed a ridge, with an open space below; the gables being closed by boards, and the whole was covered with sod. At the head was a flagstaff thirty-five feet high which bore an American flag worn out by exposure, and near by was the usual hewn post inscribed with Indian characters representing his warlike exploits, etc. Enclosing all was a strong circular picket fence twelve feet high. His body remained here until July, 1839, when it was carried off by a certain Dr. Turner, then living at Lexington, Van Buren county, Iowa. Captain Horn says the bones were carried to Alton, Ills., to be mounted with wire. Mr. Barrows says they were taken to Warsaw, Ills. Black Hawk’s sons, when they heard of this desecration of their father’s grave, were very indignant, and complained of it to Governor Lucas of Iowa Territory, and his excellency caused the bones to be brought back to Burlington in the fall of 1839, or the spring of 1840. When the sons came to take possession of them, finding them safely stored “in a good dry place” they left them there. The bones were subsequently placed in the collection of the Burlington Geological and Historical Society, and it is certain that they perished in the fire which destroyed the building and all the society’s collections in 1855; though the editor of the *Annals*, (April, 1865, p. 478) says there is good reason to believe that the bones were not destroyed by the fire, and he is “creditably informed that they are now at the residence of a former officer of said society and thus escaped that catastrophe.”
-
-===Chinese===
-> **埃尔登**（Eldon），艾奥瓦州，1881 年 7 月 15 日。
-
-> 黑鹰安葬于艾奥瓦州戴维斯县（Davis county）境内，第 2 区段、第 70 镇区、第 12 测程（section two, township seventy, range twelve）地块的东南四分之一区的东北四分之一处，靠近该县东北角，坐落在得梅因河的河滩地上，距他去世时所居之处约九十杆（rod，约 5 米），在河北岸。他生前住的那块地，如今成了我家的前院，正介于我家宅与河流之间。墓上唯一的坟起，是几块劈出来的厚木板，架设在他墓上，再覆以蓝草草皮，成了一道约四英尺高的土脊。墓头竖着一根约二十英尺高的旗杆，杆上挂着一面绸旗，一直挂到被风磨蚀殆尽。他去世时，我家与他家相距不过四杆上下。他患病只有十四天左右。他下葬之处，正是前一年他与艾奥瓦族印第安人议事时坐过的地方；入殓时所穿的一套军服是定制的，是他身在华盛顿城（Washington City）时杰克逊将军（General Jackson）所赠，还有军帽、佩剑、金肩章等等，不一而足。
-
-> 1863 年和 1864 年的*《艾奥瓦年鉴》（Annals of Iowa）*记载说，这位老酋长安葬时，遗体被安放在一块木板上，双脚入土十五英寸，头部高出地面三英尺。他身穿一套军服，据说是杰克逊将军内阁的一位成员所赠，头戴一顶饰有羽毛的军帽。他左侧放着杰克逊将军所赠的佩剑；右侧放着亨利·克莱（Henry Clay）所赠的手杖，还有一位英国军官所赠的一杖，以及其他纪念物。颈间挂着三枚奖章，分别得自杰克逊总统、前总统约翰·昆西·亚当斯（John Quincy Adams）和波士顿市。遗体两侧沿身体长度立起木板，合成一道脊状覆盖，下方留出空档；两端山头以木板封闭，整体再覆以草皮。墓头有一根三十五英尺高的旗杆，挂着一面因风吹日晒而破烂的美国国旗；近旁立着惯常所见的那种削制木柱，上面刻着记述他历年战功的印第安文字，等等。四周围着一道十二英尺高的牢固环形尖桩栅栏。遗体在此安放至 1839 年 7 月，被一个当时住在艾奥瓦州范布伦县（Van Buren county）列克星敦（Lexington）的特纳医生（Dr. Turner）盗走。据霍恩上尉（Captain Horn）说，遗骨被运往伊利诺伊州奥尔顿，要用铁丝穿缀装架。据巴罗斯先生（Mr. Barrows）说，遗骨则被运到了伊利诺伊州华沙（Warsaw）。黑鹰的儿子们听说父亲坟墓遭此亵渎，愤慨不已，向艾奥瓦领地总督卢卡斯（Governor Lucas）控诉；总督大人遂命人于 1839 年秋或 1840 年春将遗骨运回伯灵顿。儿子们前来领受时，见遗骨「存放在干燥妥当之处」，便任其留在那里。这些遗骨后来被收入伯灵顿地质与历史学会（Burlington Geological and Historical Society）的收藏。可以确定的是，1855 年那场大火烧毁了学会馆舍及全部收藏，遗骨也随之化为乌有——尽管《艾奥瓦年鉴》的编辑（1865 年 4 月号，第 478 页）说，有充分理由相信遗骨并未毁于那场大火，而且他「得到可靠消息：那些遗骨如今在该学会一位昔日干事的宅中，从而逃过了那场大劫」。
-
-===Original===
-Another account, however, and probably a more reliable one, states that the last remains of Black Hawk were consumed as stated, in the burning building containing the collections and properties of the Burlington Geological and Historical Society.
-
-In closing this narrative of the life of this noble old chief it may be but just to speak briefly of his personal traits. He was an Indian, and from that standpoint we must judge him. The makeup of his character comprised those elements in a marked degree which constitutes a noble nature. In all the social relations of life he was kind and affable. In his house he was the affectionate husband and father. He was free from the many vices that others of his race had contracted from their associations with the white people, never using intoxicating beverages to excess. As a warrior he knew no fear, and on the field of battle his feats of personal prowess stamped him as the “bravest of the brave.”
-
-But it was rather as a speaker and counsellor that he was distinguished. His patriotism, his love of his country, his home, his lands and the rights of his people to their wide domain, moved his great soul to take up arms to protect the rights of his people. Revenge and conquest formed no part of his purpose. *Right* was all that he demanded, and for *that* he waged the unequal contests with the whites. With his tribe he had great personal influence and his young men received his counsel and advice, and yielded ready acquiescence in his admonitions. With other tribes he was held in high esteem, as well as by English and American soldiers, who had witnessed his prowess on the field of battle.
-
-===Chinese===
-不过，另有一种说法——或许更为可靠——称，正如上文所述，黑鹰的遗骸确已焚毁于那座馆舍的大火之中，与伯灵顿地质与历史学会的藏品和财产同归于尽。
-
-在结束这位高贵老酋长生平台事的记述之际，简略谈一谈他的品性，或许正是理当如此的。他是一个印第安人，我们必须从这个立场来评判他。他的品格之中，构成高贵天性的那些要素异常鲜明。在人生的一切社会关系里，他都仁厚谦和。在家中，他是深情款款的丈夫和父亲。他没有沾染许多同族人因与白人交往而沾染的种种恶习，从不纵酒。作为战士，他不知恐惧为何物；在战场上，他个人武勇的功绩为他烙下了「勇士中的勇士」的印记。
-
-然而，他之所以卓异不群，更在于作为演说家和谋士的一面。他的爱国之心，他对自己的国土、家园、土地，以及族人对那片辽阔疆域所享权利的热爱，推动着他那伟大的灵魂拿起武器，捍卫族人的权利。复仇与征服从来不在他的图谋之中。他要求的只是*公道*，也正是为了*公道*，他才同白人进行那些众寡悬殊的抗争。在本族之中，他拥有巨大的个人威望；族中的青年们听从他的谋划与忠告，对他的告诫无不欣然服从。其他部族对他极为敬重；曾亲见他在战场上武勇的英国军人和美国军人，对他亦复如此。
-
-## Dedication / 献词
-
-===Original===
-Translation.
-
-To Brigadier General H. Atkinson:
-
-Sir﻿—
-
-The changes of fortune and vicissitudes of war made you my conqueror. When my last resources were exhausted, my warriors worn down with long and toilsome marches, we yielded, and I became your prisoner.
-
-The story of my life is told in the following pages: it is intimately connected, and in some measure, identified, with a part of the history of your own: I have, therefore, dedicated it to you.
-
-===Chinese===
-译文。
-
-致阿特金森将军：
-
-先生——
-
-时运的变迁与战争的波折，使您成为征服我的人。当我最后的余力耗尽、我的战士们被漫长而艰辛的行军拖得疲惫不堪之时，我们屈服了，我沦为您的俘虏。
-
-我的一生经历尽述于以下篇章之中：它与您自身的一段历史紧密相连，并在某种程度上融为一体：因此，我谨将此书献给您。
-
-===Original===
-The changes of many summers have brought old age upon me, and I can not expect to survive many moons. Before I set out on my journey to the land of my fathers, I have determined to give my motives and reasons for my former hostilities to the whites, and to vindicate my character from misrepresentation. The kindness I received from you whilst a prisoner of war assures me that you will vouch for the facts contained in my narrative, so far as they came under your observation.
-
-I am now an obscure member of a nation that formerly honored and respected my opinions. The pathway to glory is rough, and many gloomy hours obscure it. May the Great Spirit shed light on yours, and that you may never experience the humility that the power of the American government has reduced me to, is the wish of him, who, in his native forests, was once as proud and bold as yourself.
-
-Black Hawk
-
-10th Moon, 1833
-
-===Chinese===
-多少个夏天的更迭使我步入老境，我已不能指望再活过多少个月亮。在动身前往先祖之地以前，我决意讲明昔日与白人为敌的动机与缘由，并为自己洗清蒙受的不实之名。我身为战俘期间曾受您善待，这使我确信：凡您亲历亲见之处，您必能为我叙述中的事实作证。
-
-如今我不过是本民族中一个无足轻重的人，而这个民族昔日曾敬重我的意见。通往荣耀的路崎岖难行，许多阴郁的时辰遮蔽着它。愿大神照亮您的路途；愿您永远不必尝受美国政府的力量使我沦落的这份屈辱——这是一个在故土森林中曾与您一样骄傲、一样无畏的人，所怀的心愿。
-
-黑鹰
-
-1833 年 10 月之月
-
 ## Endnotes / 尾注
 
 ===Original===
@@ -2560,324 +2881,3 @@ Black Hawk
 
 ===Chinese===
 1. 斯蒂文森上尉素有勇毅干练之绅士令誉，深受敬重。罗克岛县（Rock Island county）建县之初，县专员们为表彰他的名声，将县治命名为「斯蒂文森」（Stephenson）；此名一直沿用至他身后，方改用「罗克岛」之名。 ↩︎
-
-### Fox Murderers Wanted / 缉拿福克斯族凶手
-
-===Original===
-Early in April, 1832, Brig.-General Atkinson, with about three hundred troops, was ordered to Fort Armstrong to prevent a threatened war between the Menominees and Fox Indians, on account of a massacre, committed by a band of the latter on a small band of drunken Menominees the previous summer at a point near Fort Crawford. To prevent bloodshed he was directed to demand the murderers of the Foxes; but on arriving at Rock Island he soon learned that there was imminent danger of a war of a different character﻿—that Black Hawk, with his entire band, was then on his way to invade the State of Illinois and would probably be joined by the Pottowattamies and Winnebagoes. In order to ascertain the facts in the case, he called upon the Indian Agent and Col. George Davenport, both located here, and requested them to furnish, in writing, all the information they had in relation to the movements and intentions of Black Hawk in coming to the State of Illinois. Both gentlemen replied to his inquiries immediately as follows:
-
-> **Rock Island**, April 12, 1832.
-> My opinion is that the squaws and old men have gone to the Prophet’s town, on Rock river, and the warriors are now only a few miles below the mouth of Rock river, within the limits of the State of Illinois. That these Indians are hostile to the whites there is no doubt. That they have invaded the State of Illinois, to the great injury of her citizens, is equally true. Hence it is that that the public good requires that strong as well as speedy measures should be taken against Black Hawk and his followers.
-> Respectfully, I have the honor to be your obedient servant,
-> [Signed,] **Andrew S. Hughes**
-> To Brig-Gen. Atkinson.
-
-> **Rock Island**, April 13, 1832.
-> **Dear Sir**:﻿—In reply to your inquiry of this morning, respecting the Indians, I have to state that I have been informed by the man I have wintering with the Indians that the British band of Sac Indians are determined to make war upon the frontier settlements. The British band of Sac Indians did rendezvous at old Fort Madison, and induced a great many of the young men to join them on their arrival at the Yellow Banks. They crossed about five hundred head of horses into the State of Illinois, and sent about seventy horses through the country toward Rock River. The remainder, some on horseback the others in canoes, in a fighting order, advanced up the Mississippi, and were encamped yesterday five or six miles below Rock river and will no doubt endeavor to reach their stronghold in the Rock river swamps if they are not intercepted. From every information that I have received, I am of the opinion that the intentions of the British band of Sac Indians is to commit depredations on the inhabitants of the frontier.
-> Respectfully, your obedient servant,
-> [Signed,] **George Davenport**.
-> To Brig. Gen. Atkinson.
-
-Being satisfied from the information thus acquired, that there was danger ahead for the small settlements of whites in the Northern portion of the State, he immediately addressed a letter to Gov. Reynolds, of Illinois, from which we take the following:
-
-===Chinese===
-1832 年 4 月初，阿特金森准将（Brig.-General Atkinson）奉命率约三百名部众开赴阿姆斯特朗堡，以阻止梅诺米尼族与福克斯族印第安人之间一触即发的战事——起因是前一年夏天，后者的一个小队在克劳福德堡附近屠戮了一小队醉酒的梅诺米尼人。为消弭流血，他所奉的指令是责令福克斯族交出凶手；然而抵达罗克岛后，他很快便得知，眼前迫在眉睫的是一场性质全然不同的战争——黑鹰正率其全部部众进发，即将侵入伊利诺伊州，而且波塔瓦托米族与温尼贝戈族多半会与之合流。为查明实情，他走访了印第安事务官与乔治·达文波特上校——两人皆驻在本地——请他们以书面形式，把所知一切凡涉黑鹰此番来伊利诺伊州的动向与意图者，尽数见告。两位先生当即复函答询如下：
-
-> **罗克岛**，1832 年 4 月 12 日
-> 依我之见，妇孺老者已赴罗克河畔先知的村子，而战士们现下距罗克河口仅数英里，已在伊利诺伊州境内。这批印第安人对白人心怀敌意，殆无可疑；他们已侵入伊利诺伊州、大损其公民之利益，亦是实情。故此，为公益计，须对黑鹰及其党从速并采强硬措施。
-> 谨此恭敬奉复，愿为阁下恭顺之仆，
-> [签名：] **安德鲁·S·休斯**（Andrew S. Hughes）
-> 致阿特金森准将。
-
-> **罗克岛**，1832 年 4 月 13 日
-> **阁下**：——兹复今晨垂询印第安人事宜：据我遣去与印第安人同过冬的那个人相告，索克族「英国帮」（British band）已决意向边地屯垦区开战。该帮确曾在旧麦迪逊堡集结，抵达黄岸之后又诱使大批年轻人入伙。他们赶着约五百匹马渡河进入伊利诺伊州，另遣约七十匹马取道乡间往罗克河而去。其余人等，有的骑马，有的乘独木舟，列成战斗队形沿密西西比河溯流而上，昨日已在罗克河以下五六英里处扎营；若无人中途拦截，他们必设法退入罗克河沼泽中的据点。综核我接到的所有消息，我判断索克族英国帮的意图，是对边地居民下手劫掠。
-> 谨此恭呈，阁下之忠仆，
-> [签名：] **乔治·达文波特**。
-> 致阿特金森准将。
-
-据此种种消息，他确信本州北部的小型白人屯垦点已面临险境，旋即致函伊利诺伊州雷诺兹州长，函文节录如下：
-
-===Original===
-> **Fort Armstrong**, April 13, 1832.
-> **Dear Sir**:﻿—The band of Sacs, under Black Hawk, joined by about one hundred Kickapoos and a few Pottowattomies, amounting in all to about five hundred men, have assumed a hostile attitude. They crossed the river at the Yellow, Banks on the sixth inst., and are now moving up on the east side of Rock river, towards the Prophet’s village.
-> The regular force under my command is too small to justify me in pursuing the hostile party. To make an unsuccessful attempt to coerce them would only irritate them to acts of hostility on the frontier sooner than they probably contemplate.
-> Your own knowledge of the character of these Indians, with the information herewith submitted, will enable you to judge of the course proper to pursue. I think the frontier is in great danger, and will use all the means at my disposal to cooperate with you in its protection and defense. With great respect,
-> Your most obedient servant,
-> H. Atkinson,
-> Brigadier General of the U.S. Army.
-> His Excellency, Gov. Reynolds, Belleville, Ills.
-
-On receipt of Gen. Atkinson’s letter, Gov. Reynolds issued his proclamation, calling out a strong detachment of militia to rendezvous at Beardstown on the 22nd of April. In obedience to this command a large number of citizens assembled and offered their services. They were met by Gov. Reynolds, and after bring organized into a brigade, he appointed Brig. Gen. Samuel Whitesides commander. His brigade embraced 1,600 horsemen and 200 footmen﻿—being four regiments and an odd spy battalion.
-
-First regiment, Col. Dewitt; second, Col. Fry; third, Col. Thomas; fourth, Col. Thompson; Col. James D. Henry, commanded the spy battalion.
-The troops took up their line of march at once, under command of Gen. Whitesides, accompanied by the Commander-in-Chief, Gov. Reynolds. For the purpose of laying in provisions for the campaign they went to Yellow Banks, on the Mississippi river, where Major S. S. Phelps, who had been appointed quarter master, supplied them. They arrived on the 3rd of May, and left for Rock river on the 7th.
-
-===Chinese===
-> **阿姆斯特朗堡**，1832 年 4 月 13 日
-> **阁下**：——黑鹰所率索克族一帮，会同约一百名基卡普人和少数波塔瓦托米人，总计约五百人，已摆出敌对姿态。他们于本月六日在黄岸渡河，现正沿罗克河东岸上行，往先知的村子而去。
-> 我麾下正规军兵力单薄，不足令我放手追击这支敌对队伍。强行胁迫而未能得手，只会激得他们提前对边地动手——那多半早于他们的本意。
-> 以阁下对这些印第安人秉性的了解，参酌随函所呈情报，当能裁断应行之策。依我之见，边地已处极大危险之中；我必竭尽手头一切手段，与阁下协力共保边地、共御其患。谨致崇高敬意，
-> 阁下最恭顺的仆人，
-> H·阿特金森，
-> 合众国陆军准将。
-> 呈雷诺兹州长阁下，伊利诺伊州贝尔维尔（Belleville）。
-
-雷诺兹州长接信后即颁发布告，征调一支劲旅民兵，限于 4 月 22 日在比尔兹敦（Beardstown）集结应征。令下之后，大批公民齐集投效。雷诺兹州长亲往受之，将其编成一旅，并委任塞缪尔·怀特塞兹准将（Brig. Gen. Samuel Whitesides）为指挥官。该旅共有骑兵 1,600 名、步兵 200 名——计四个团，外加一个侦察营。
-
-第一团，德威特上校（Col. Dewitt）；第二团，弗莱上校（Col. Fry）；第三团，托马斯上校（Col. Thomas）；第四团，汤普森上校（Col. Thompson）；侦察营由詹姆斯·D·亨利上校统带。
-部队随即在怀特塞兹将军统率下启程开拔，总司令雷诺兹州长随行。为筹措此役粮秣，他们先赴密西西比河畔的黄岸，由受任军需官的 S·S·菲尔普斯少校（Major S. S. Phelps）在该处补给。5 月 3 日抵达，7 日启程开赴罗克河。
-
-## Ne-Ka-Na-Wen / 内-卡-纳-文（原版献词·索克语原文）
-
-===Original===
-Ma-ne-so-no Oke-maut Wap-pi Mak-quai.
-Wa-ta-sai We-yeu,
-Ai nan-ni ta co-si-ya-quai, na-katch ai she-ke she-he-nack, hai-me-ka-ti ya-quai ke-she-he-nack, ken-e-chawe-he-ke kai-pec-kien a-cob, ai-we-ne-she we-he-yen; ne-wai-ta-sa-mak ke-kosh-pe kai-a-poi qui-wat. No-ta-wach-pai pai-ke se-na-mon nan-ni-yoo, ai-ke-kai na-o-pen. Ni-me-to sai-ne-ni-wen, ne-ta-to-ta ken ai mo-he-man ta-ta-que, ne-me-to-sai-ne-ne-wen.
-Nin-a-kai-ka poi-pon-ni chi-cha-yen, kai-ka-ya ha-ma-we pa-she-to-he-yen. Kai-na-ya kai-nen-ne-naip, he-nok ki-nok ke-cha-kai-ya pai-no-yen ne-ket-te-sim-mak o-ke-te-wak ke-o-che, me-ka ti-ya-quois na-kach mai-quoi, a-que-qui pa-che-qui ke-kan-ni ta-men-nin. Ke-to-ta we-yen, a-que-ka-ni-co-te she-tai-hai-hai yen, nen, chai-cha-me-co kai-ke-me-se ai we-ke ken-na-ta-mo-wat ken-ne-wa-ha-o ma-quo-qua-yeai-quoi. Ken-wen-na ak-che-man wen-ni-ta-hai ke-men-ne to-ta-we-yeu, ke-kog-hai ke-ta-shi ke-kai na-we-yen, he-na-cha wai-che-we to-mo-nan, ai pe-che-qua-chi mo-pen ma-me-co, ma-che-we-ta na-mo-nan, ne-ya-we-nan qui-a-ha-wa pe-ta-kek, a que-year tak-pa-she-qui a-to-ta-mo-wat, chi-ye-tuk he-ne cha-wai-chi he-ni-nan ke-o-chi-ta mow-ta-swee-pai che-qua-que.
-He-ni-cha-hai poi-kai-nen na-no-so-si-yen, ai o-sa-ke-we-yen, ke-pe-me-kai-mi-kat hai-nen hac-yai, na-na-co-si-peu, nen-a-kai-ne co-ten ne-co-ten ne-ka chi-a-quoi ne-me-cok me-to-sai ne-ne wak-kai ne-we-yen-nen, kai-shai ma-ni-to-ke ka-to-me-nak ke-wa-sai he-co-wai mi-a-me ka-chi pai-ko-tai-hear-pe kai-cee wa-wa-kia he-pe ha-pe-nach-he-cha, na-na-ke-na-way ni-taain ai we-pa-he-wea to-to-na ca, ke-to-ta-we-yeak, he-nok, mia-ni ai she-ke-ta ma-ke-si-yen, nen-a-kai na-co-ten ne-ka-he-nen e-ta-quois, wa toi-na-ka che-ma-ke-keu na-ta-che tai-hai-ken ai mo-co-man ye-we-yeu ke-to-towe. E-nok ma-ni-hai she-ka-ta-ma ka-si-yen, wen-e-cha-hai nai-ne-mak, mai-ko-ten ke ka-cha ma-men-na-tuk we-yowe, keu-ke-nok ai she-me ma-na-ni ta-men-ke-yowe.
-Ma-ka-tai-me-she-kia-kiak
-Ma-taus-we Ki-sis, 1833
-
-===Chinese===
-〔译注：本篇为黑鹰献词的索克语原文，1833 年初版印行；其英译即本书卷首《献词》（Dedication）一篇，以下中译据该英译对应排出。〕
-
-致 H·阿特金森准将：
-
-先生——
-
-时运的变迁与战争的波折，使您成为征服我的人。当我最后的余力耗尽、我的战士们被漫长而艰辛的行军拖得疲惫不堪之时，我们屈服了，我沦为您的俘虏。我的一生经历尽述于以下篇章之中：它与您自身的一段历史紧密相连，并在某种程度上融为一体：因此，我谨将此书献给您。
-
-多少个夏天的更迭使我步入老境，我已不能指望再活过多少个月亮。在动身前往先祖之地以前，我决意讲明昔日与白人为敌的动机与缘由，并为自己洗清蒙受的不实之名。我身为战俘期间曾受您善待，这使我确信：凡您亲历亲见之处，您必能为我叙述中的事实作证。
-
-如今我不过是本民族中一个无足轻重的人，而这个民族昔日曾敬重我的意见。通往荣耀的路崎岖难行，许多阴郁的时辰遮蔽着它。愿大神照亮您的路途；愿您永远不必尝受美国政府的力量使我沦落的这份屈辱——这是一个在故土森林中曾与您一样骄傲、一样无畏的人，所怀的心愿。
-
-马-卡-泰-米-谢-基亚-基亚克（黑鹰）
-
-马-陶斯-维·基-西斯月（即「十月之月」），1833
-
-### Preface / 序言
-
-===Original===
-On the 12th of April, 1832, soon after our arrival at Rock Island on a visit to relatives, (the family of Col. Geo. Davenport) a steamboat came down from Galena with officers to Fort Armstrong, for the purpose of laying in supplies and medical stores for a brigade then being formed at that place. One regiment, composed principally of miners, who had abandoned their mines and came in to offer their services as soldiers in the field, were unanimous in the election of Henry Dodge as Colonel. They had long known him as a worthy, brave and accomplished gentleman, the soul of honor, and hence would be an intrepid soldier.
-
-Among the officers on this trip was Dr. A. K. Philleo, well known to Col. Dodge as a social gentleman, a skilled physician and an accomplished surgeon, who had accepted the position of surgeon at his urgent request, with a proviso: Being editor of the *Galenian*, (the only paper printed in the town) he considered the position a very important one, as it was the only paper within hundreds of miles of the seat of war, and the only one on the Mississippi above Alton, Ill.; hence he must procure a substitute or decline the appointment of surgeon. Having made his acquaintance after he had learned that we had been engaged in newspaper life, he insisted that we should take a position on the *Galenian* for a few weeks, or until the close of the war, so that he could accept the offer of Col. Dodge, and seeing that he was a great favorite among the officers, and anxious to go to the field, we accepted the position and accompanied him to Galena the same evening.
-
-Here we found an infantry regiment, commanded by Col. J. M. Strode, composed principally of miners and citizens of Galena, which had been hurriedly organized for home protection, whilst that of Col. Dodge, being well mounted, were making preparations to take the field. After taking charge of the *Galenian* we made the acquaintance of Col. Strode, and found him to be a whole-souled Kentuckian, who advised us to enroll our name on the company list of Capt. M. M. Maughs, and as our time would mostly be devoted to the paper, he would detail us *Printer to the Regiment*, by virtue of which appointment we would become an honorary member of his staff. We retained our position on the paper and that on the staff of the Colonel throughout the war, and was made the recipient of dispatches of the regular movement of the army, its skirmishes and battles from officers of the regular army as well as that of the volunteers, from which we made our weekly report, and from these data we have made up most of our history of the war.
-
-===Chinese===
-1832 年 4 月 12 日，我们抵达罗克岛探亲（亲戚是乔治·达文波特上校一家，Col. Geo. Davenport）后不久，一艘汽船载着军官们从加利纳（Galena）顺流而下，来到阿姆斯特朗堡，为当时正在当地组建的一个旅筹措补给与医疗物资。有一个团主要由矿工组成——他们抛下自己的矿场，前来投效，愿充行伍之兵——一致推选亨利·道奇（Henry Dodge）为上校。他们早就知道他是一位可敬、勇敢而干练的绅士，是信义的化身，因此也必将成为一员无畏的战士。
-
-此行的军官中有 A·K·菲利奥医生（Dr. A. K. Philleo）。道奇上校深知他为人善交际，既是医术高明的内科医生，又是造诣精湛的外科医生；在道奇恳切坚请之下，他接受了随队外科医生之职，但附有一项条件：他是*《加利纳报》（Galenian）*的编辑（该镇唯一印行的报纸），他认为这一职务至关重要，因为它是方圆数百里内邻近战地的唯一报纸，也是密西西比河上伊利诺伊州奥尔顿（Alton）上游唯一的报纸；因此他必须觅得替手，否则只能辞去这一医职。他在得知我们曾投身报界之后便与我们结交，坚持要我们在《加利纳报》任职数周，或至战争结束为止，好让他得以应道奇上校之聘；眼见他在军官中人缘极好，又急欲奔赴疆场，我们便应承下来，当晚随他同赴加利纳。
-
-在那里，我们见到一个步兵团，由 J·M·斯特罗德上校（Col. J. M. Strode）统领，成员主要是矿工和加利纳市民，为保卫乡梓而仓促成军；而道奇上校的那个团马匹齐备，正在做出征前的准备。接掌《加利纳报》后，我们结识了斯特罗德上校，发现他是个热心肠的肯塔基人。他劝我们把名字登入 M·M·莫斯上尉（Capt. M. M. Maughs）的连队名册；又说既然我们的时间大都要用于办报，他将派我们担任*团部印务员*（Printer to the Regiment），凭借这一任命，我们便成为他参谋班子中的一名名誉成员。整个战争期间，我们始终保有报馆之职与上校参谋部之职，并从正规军和志愿军的军官们那里源源收到关于军队日常调动及其前哨冲突与诸次战斗的通报；我们据此每周发稿，而本书这部战史的大部分内容，正是由这些材料编纂而成。
-
-## Starts for a New Home / 启程赴新居
-
-===Original===
-After we had finished his autobiography the interpreter read it over to him carefully, and explained it thoroughly, so that he might make any needed corrections, by adding to, or taking from the narrations; but he did not desire to change it in any material matter. He said, “It contained nothing but the truth, and that it was his desire that the white people in the big villages he had visited should know how badly he had been treated, and the reason that had impelled him to act as he had done.” Arrangements having been completed for moving to his new home, he left Rock Island on the 10th of October with his family and a small portion of his band, for his old hunting grounds on Skunk river, on the west side of the Mississippi river below Shokokon. Here he had a comfortable dwelling erected, and settled down with the expectation of making it his permanent home, thus spending the evening of his days in peace and quietude.
-
-Our next meeting with the Chief was in the autumn of 1834 while on our way to the trading house of Captain William Phelps (now of Lewistown, Ills.), at Sweet Home, located on the bank of the Des Moines river. This was soon after the payment of the annuities at Rock Island, where the chiefs and head men had been assembled and received the money and divided it among their people by such rule as they saw fit to adopt; but this mode of distribution had proved very unsatisfactory to a large number of Indians who felt that they had been sorely wronged. The Sacs held a convocation at Phelps’ trading house soon after our arrival, and petitioned their Great Father to change the mode of payment of their annuities. Black Hawk was a leading spirit in this movement, but thought best not to be present at the meeting. The writer of this drew up a petition in advance of the assembling of the meeting, in accordance with the views of the Messrs. Phelps, and after a short council, in which the Indians generally participated, the interpreter read and explained to them the petition, which was a simple prayer to their Great Father, to charge the mode of payment so that each head of a family should receive and receipt for his proportion of the annuity. They were all satisfied and the entire party “touched the goose quill,” and their names were thus duly attached to this important document.
-
-The Secretary of War had long favored this mode of payment of the annuities to the Indians, and at a meeting of the Cabinet to consider this petition the prayer of the Indians was granted, and in due time the Indian department received instructions, so that upon the payment of 1835 this rule was adopted. On his return from Rock Island, Black Hawk, with a number of his band, called on his old friend Wahwashenequa (Hawkeye), Mr. Stephen S. Phelps, to buy their necessary supplies for making a fall hunt, and to learn at what points trading houses would be established for the winter trade. During their stay the old chief had frequent interviews with the writer (his former amanuensis). He said he had a very comfortable home, a good corn field, and plenty of game, and had been well treated by the few whites who had settled in his neighborhood. He spent several days with us and then left for home with a good winter outfit.
-
-The change in the manner of payment of annuities would have been opposed by Keokuk and his head men, had they been let into the secret, as the annuity money when paid over was principally controlled by him, and always to the detriment of the Sacs’ traders who were in opposition to the American Fur Company, the former having to rely almost entirely upon the fall and winter trade in furs and peltries to pay the credits given the Indians before leaving for their hunts.
-
-===Chinese===
-自传完稿之后，译员把全书仔细读给他听，并详加讲解，以便他酌情增删订正；但他不愿在任何要害处加以改动。他说，「书中所载唯有实情」，又说，他所愿的正是让他到过的那些大村镇里的白人知晓他曾如何备受苛待，以及他昔日之所以如此行事的原委。迁居新家的诸事安排停当后，他便于 10 月 10 日携家眷和一小部分族人离开罗克岛，前往斯康克河畔旧日猎场——在密西西比河以西、绍科孔下游一带。他在那里盖起一座舒适的居所，安顿下来，指望以此为长住之家，好让自己的晚年在安宁平静中度过。
-
-我们与这位首领的再一次会面是在 1834 年秋天，其时我们正前往威廉·菲尔普斯上尉（Capt. William Phelps，今居伊利诺伊州刘易斯敦）设在得梅因河畔甜屋（Sweet Home）的商栈。这正值罗克岛发放年金之后不久：各首领和头人齐集该处，领到款项，按他们自认妥当的办法分给族人；然而这种分配方式令大批印第安人大为不满，自觉深受亏待。我们抵达后不久，索克族人便在菲尔普斯的商栈举行集会，呈请他们的大父亲改变年金的发放方式。黑鹰是此事的幕后主脑，却认为还是不出席会议为妙。笔者依照菲尔普斯兄弟的意思，在会议召集之前先草拟了一份请愿书；经过一场印第安人普遍参与的小型议事之后，译员向他们宣读并讲解了这份请愿书——内容不外是恳求他们的大父亲改变发放办法，使每户之长各按份额领取年金并出具领讫凭据。众人心悦诚服，全体一一「摸过鹅毛笔」，他们的名字便如此正式落在这份重要文书之上。
-
-陆军部长素来主张对印第安人改行这种年金发放之法；内阁开会审议这份请愿书时，印第安人的请求获得允准，不久印第安事务部门便奉到训令，于是 1835 年发放年金时便采用了这一章程。黑鹰从罗克岛回来时，偕族中若干人拜访了他的老友瓦瓦舍内夸（Wahwashenequa，意即「鹰眼」）——史蒂芬·S·菲尔普斯先生，购置秋季出猎所需的物资，并打听冬季贸易的商栈将设于何处。盘桓期间，老首领与笔者（他昔日的笔录者）屡屡晤谈。他说自己有一处很舒适的家、一片好玉米地，野味也多，左近少数白人移民待他也好。他同我们一起盘桓数日，置齐了过冬行装，然后动身回家。
-
-年金发放方式的这一变革，倘若事先让基奥卡克及其头人们得知内情，必会遭到他们反对：因为年金款项一发下来，多半由他一手操纵，而吃亏的总是与索克族人交易、同美国皮货公司相抗衡的那班商人——后者几乎全仗秋冬两季的毛皮皮货生意，来抵偿印第安人出猎之前所赊的账目。
-
-## The Black Hawk Tower / 黑鹰塔
-
-===Original===
-This favorite resort of Black Hawk, situated on the highest bank of Rock river, had been selected by his father as a lookout, at the first building up of their village. From this point they had an unobstructed view up and down Rock river for many miles, and across the prairies as far as the vision could penetrate, and since that country has been settled by the whites, for more than half a century, has been the admiration of many thousands of people.
-The village of Black Hawk, including this grand “look out,” was purchased from the Government by Col. George Davenport, at Black Hawk’s particular request, for the reason, as he afterwards told us, that he could leave it with an abiding assurance that the graves of their people would be protected from vandal hands.
-This property including hundreds of acres lying between Rock river and the Mississippi, is now owned by Hon. B. Davenport, and as it has long been a pleasure resort for picnic and other parties, he has erected an elegant pavilion on its site, with a good residence for a family, who have charge of it, which will now make it the finest pleasure resort in that part of the country. And in order to make it more easy of access, he has constructed a branch from the Rock Island and Milan railroad, leading directly to the Tower. Now its many visitors in the future can sit on the veranda, and while enjoying the elegant scenery, can take ease and comfort in the cool shade. And for this high privilege the name of Davenport will receive many hearty greetings.
-Fifty years ago (1832) we made, our first visit to Black Hawk’s Tower with Col. George Davenport, and listened with intense interest to his recital of scenes that had been enacted there may years before; and one year later had them all repeated, with many more, from the lips of Black Hawk himself. How changed the scene. Then it was in its rustic state, now this fine pavilion, being a long, low structure, built somewhat after the Swiss cottage plan, with broad sloping roofs, and wide, long porches on the north and south sides, the one facing the road and the other fronting the river and giving a view of a beautiful stretch of country up and down Rock river, greatly enhances its beauty and adds much to the comfort of visitors.
-
-===Chinese===
-黑鹰这处最钟爱的去处，坐落在罗克河最高的岸上；当初村落草创之时，他父亲便选定它作瞭望之地。从这里望出去，罗克河上下游数英里一览无余，草原旷野尽收眼底，凡目力所及，毫无遮拦。自白人拓居这片土地以来的半个多世纪里，此地一直为成千上万的人所叹赏。
-
-黑鹰的村落，连同这处壮丽的「瞭望台」，是乔治·达文波特上校应黑鹰的特别请求，从政府手中购得的；理由——他后来告诉我们——是他可以由此怀着永久的安心离去，确信族人的坟墓将免遭破坏者之手。
-
-这片产业，包括罗克河与密西西比河之间的数百英亩土地，如今归贝利·达文波特先生所有。由于此地久已是野餐和游乐人群的游赏之所，他便在原址建起一座雅致的凉亭，并盖了一所好宅邸，供负责看管的一家人居住，使这里从此成为那一带首屈一指的游赏胜地。为了往来更加便利，他又从罗克岛—米兰铁路修筑了一条直达黑鹰塔的支线。今后络绎不绝的游客可以坐在游廊上，一边赏玩雅致的风景，一边在清凉的绿荫中安坐舒怀。而享有这份厚赐，「达文波特」之名必将赢得无数由衷的称颂。
-
-五十年前（1832 年），我们随乔治·达文波特上校初访黑鹰塔，怀着浓烈的兴味听他讲述多年前在那里上演的一幕幕场景；一年之后，又亲耳听黑鹰本人把这些故事原原本本重述了一遍，还添了许多。而今景物全非。当年它还是一派朴野的面貌，如今这座雅致的凉亭——一座长而低矮的建筑，略仿瑞士农舍的格局，配着宽缓的坡顶，南北两侧各有宽长的游廊，一侧临路，一面临河，可将罗克河上下游一片秀色尽收眼底——大大增添了此地的美景，也让游人舒适许多。
-
-===Original===
-The following beautiful word paintings by a recent visitor to the Tower, we take from the Rock Island Union:
-
-> Beautiful tower! famous in history
- 
-
- Rich in legend, in old-time mystery,
- 
-
- Graced with tales of Indian lore,
- 
-
- Crowned with beauty from summit to shore.
-> Below, winds the river, silent and still,
- 
-
- Nestling so calmly ’mid island and hill,
- 
-
- Above, like warriors, proudly and grand,
- 
-
- Tower the forest trees, monarchs of land.
-> A land mark for all to admire and wonder,
- 
-
- With thy history ancient, for nations to ponder,
- 
-
- Boldly thou liftest they head to the breeze,
- 
-
- Crowned with they plumes, the nodding trees.
-> Years are now gone﻿—forever more fled,
- 
-
- Since the Indians crept, with cat-like tread,
- 
-
- With mocasined foot, with eagle eye﻿—
- 
-
- The red men our foes in ambush lie.
-> The owl, still his nightly vigil keeps,
- 
-
- While the river, below him, peacefully sleeps,
- 
-
- The whip-poor-will utters his plaintive cry,
- 
-
- The trees still whisper, and gently sigh.
-> The pale moon still creeps from her daily rest,
- 
-
- Throwing her rays o’er the river’s dark breast,
- 
-
- The katy-did and cricket, I trow,
- 
-
- In days gone by, chirruped, even as now.
-> Indian! thy camp-fires no longer are smoldering,
- 
-
- They bones ’neath the forest moss long have been mouldering,
- 
-
- The “Great Spirit” claims thee. He leadeth thy tribe,
- 
-
- To new hunting-grounds not won with a bribe.
-> On thy Watch Tow’r the pale face his home now makes,
- 
-
- His dwelling, the site of the forest tree takes,
- 
-
- Gone are thy wigwams, the wild deer now fled,
- 
-
- Black Hawk, with his tribe, lie silent and dead.
-
-**Rock Island**, August 18, 1882
-
-===Chinese===
-下面这首咏塔的妙笔，出自近时一位访客之手，我们录自《罗克岛联盟报》：
-
-> 美丽的塔啊！声名载于史册，
- 
-
- 遍是传说，满蓄古老的神秘，
- 
-
- 缀着印第安掌故的种种，
- 
-
- 自巅峰至于河岸，无往而不美。
-> 塔下，河流蜿蜒，静谧无声，
- 
-
- 安然偎依在岛屿与丘山之间，
- 
-
- 塔上，林中诸树俨然战士，
- 
-
- 傲然巍峨，是陆地的君王。
-> 一方地标，令人赞叹称奇，
- 
-
- 你的古史，供万邦沉吟思索，
- 
-
- 你昂首迎风，何其英武，
- 
-
- 冠羽轻颤，是颔首的林木。
-> 岁月逝去——一去永不复返，
- 
-
- 自印第安人蹑足潜行、如猫般轻步，
- 
-
- 穿着莫卡辛鞋，目光如隼——
- 
-
- 红种人——我们的仇雠——伏兵于此。
-> 猫头鹰依旧守着夜更，
- 
-
- 脚下的河流安然入梦，
- 
-
- 三声夜鹰发出哀婉的啼声，
- 
-
- 树木仍在低语，轻轻叹息。
-> 苍白的月亮依旧悄然爬出昼间的休憩，
- 
-
- 把清辉洒在河流黝黑的胸膛上，
- 
-
- 纺织娘与蟋蟀，诚然如昔，
- 
-
- 往昔啁啾鸣唱，一如而今。
-> 印第安人！你的营火不再袅袅，
- 
-
- 你的骸骨在林中苔藓下早已朽销，
- 
-
- 「大神」召你去。他引领你的部族，
- 
-
- 前往新猎场——那不是贿买得来的疆土。
-> 在你的望塔上，白人如今安下了家，
- 
-
- 他的居所占了林木生长的地方，
- 
-
- 你的棚屋已逝，野鹿也已逃亡，
- 
-
- 黑鹰，偕他的族人，静卧长眠于地下。
-
-**罗克岛**，1882 年 8 月 18 日
-
-## The Black Hawk War / 黑鹰战争

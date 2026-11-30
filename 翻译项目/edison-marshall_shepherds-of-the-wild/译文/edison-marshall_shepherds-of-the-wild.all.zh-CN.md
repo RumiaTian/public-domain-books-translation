@@ -672,102 +672,6 @@ But he didn’t speak quite the truth. In reality, he believed something far dif
 
 「不是睡着了，」印第安人直截了当地答道。他停下脚步，走进帐篷，把那人的身子扳了过来。难怪营火正在熄灭。伺候这火的人——那牧羊人——几分钟前已经中枪身亡了。
 
-## IX / 第九章
-
-===Original===
-As the dawn broke over Smoky Land, the sheep fed farther and farther out from the camp﻿—a long, white column like a moving snow field against the deep dusk of the forest. The light grew, the last stars faded, the gloom of the underbrush evolved into distinct browns and greens; most of the beasts of prey returned to their lairs. Unlike Hugh they had no love for these daylight hours. Dawn meant the end of their reign.
-For the night has always been the time of triumph to the hunting creatures. It is the hour of glory when fang and talon and strength and stealth come into their own. Now the deer had left their feeding ground and had gone into the heavy brush through which even a cougar could not creep without being heard. The birds had left their perches, the little underground people had retired to their burrows. In the nighttime the dim, sinuous movements of the hunters’ bodies could hardly be distinguished from the wavering shadows, but the deer made no such mistake in the hours of daylight. Many of the flesh-eaters had not yet killed, and those that had been successful found no pleasure in leaving their warm, dripping feasts to the buzzards in the sky. Only the coyotes and such low-caste people remained to hunt; and they didn’t stay from choice. With them it was a simple matter of hunting all the time, of seeking tirelessly with never a rest, that kept them fed at all.
-The reason went back to a curse that Manitou put upon the coyotes in the young days of the earth. No one knows just what their offense was﻿—whether they were once dogs who betrayed men, or the fathers of dogs that betrayed the wild by selling their sons into the bondage of men﻿—but not even a tenderfoot can doubt the severity of their punishment and the depths of their remorse. Many of the voices of the forest are dim and small, many of them are inaudible except to those who give their lives and their souls to the wild, but the curse upon Running Feet the coyote is usually made clear in one night at the twilight hour. For the coyotes do not keep their afflictions to themselves. Their voice suddenly shudders out of the half-darkness, a long wail broken by half-sobs﻿—infinitely despairing and sad.
-Very few of the wilderness voices are joyful. Even the whistling of the birds﻿—close observers find out at last﻿—have a plaintive note that seems never entirely absent. No man can doubt the sadness in the wailing cries of the passing geese﻿—telling of the bleak, glooming marshes where they live and die. The winter song of the pack, the little shrieking of pikas on the slide-rock, even the murmur of the pines are filled with the ancient sadness of existence, the old complaint of the pain of living with only Fear and Death at the end. But none of these voices contain the utter despair, the incomprehensible sadness of the twilight cries of the coyotes. Thus wise men know that they﻿—because of some offense of long ago﻿—have been accursed among beasts.
-
-===Chinese===
-黎明在烟之乡破晓，羊群离牧羊营越吃越远——一条长长的白柱，衬着森林深沉的幽暗，像一片移动的雪原。天光渐长，最后几颗星淡去，下木丛的昏黑演化成分明的棕与绿；大多数食肉兽回巢去了。它们不比休，对这些白昼的时辰毫无爱恋。黎明，意味着它们统治的终结。
-因为黑夜向来是猎食生灵得胜的时辰。那是光荣的时刻，尖牙、利爪、膂力与潜行各显其能。此刻鹿群已经离开进食场，钻进了浓密的灌木丛——隔着那样的密丛，连美洲狮也无法潜行而不被听见。鸟儿离了栖枝，地底下的小居民退回了洞穴。黑夜里，猎手们身影昏昧而蜿蜒的动静，几乎同摇曳的暗影分辨不开；可到了白昼的时辰，鹿就不会再犯这样的错。许多食肉兽还没开杀，得了手的那几只，也不乐意把温热滴血的盛宴丢给天上的秃鹫。只剩郊狼同这类下等族类还在打猎；它们留下来，并非出于自愿。在它们，事情简单得很：唯有无时无刻地猎、不倦不歇地找，才总归饿不死肚子。
-缘由要追溯到天地初开的年月，马尼图（Manitou）加给郊狼的一道诅咒。谁也说不准它们犯的究竟是什么过——究竟它们本是背弃了人类的狗，还是狗的先祖、因把儿子卖与人为奴而背弃了荒野——可就连生手也不能怀疑它们受罚之重、悔恨之深。森林里的许多声音幽微渺小，许多唯有把性命与灵魂一并交给荒野的人才听得见；可落在疾足——郊狼——头上的那道诅咒，通常到黄昏时分、一夜之间就说得分明。因为郊狼从不把自家的苦楚独自吞着。它们的嗓音突然从半明半暗里战栗而出，一声长嚎，半途噎成声声呜咽——绝望与哀伤，无穷无尽。
-荒野之声里，欢快的寥寥无几。就连鸟儿的啼啭——细心的观察者终会发现——也含着一缕似乎从不全然褪去的哀音。过境雁群哀哀的鸣唳里有悲凉，谁也不能不信——那是在讲说它们生死于其间的那片荒寒、晦暝的沼泽。狼群的冬歌，岩屑坡上鼠兔（pika）细碎的尖叫，甚至松林的低吟，都盛满了生存亘古的悲凉，带着那份古老的怨诉：活着只有苦辛，尽头唯有恐惧与死亡。可这些声音里，没有一种含着郊狼暮号里那彻底的绝望、那不可解的哀伤。于是智者们知道：它们——为了远古的某桩过犯——在百兽中受了诅咒。
-
-===Original===
-They have been exiled to the rocky hills, they are afflicted with madness in Indian summer, their pride has been taken from them, and all of the greater forest creatures treat them with contempt. They are driven from the game trails, and thus they have to do their hunting at any time that offers, early or late. All of the larger beasts of prey had now gone to their lairs and to sleep, but these gray skulkers still lingered about the flock.
-Once Hugh caught a glimpse of a gray figure in a distant thicket; but it was too far to shoot. An expert marksman would have felled him in an instant; and Hugh began to regret that he had not﻿—by taking to the hunting trails in some of his wasted days﻿—learned this art. Try as he might he couldn’t see that he was in the least equipped for taking care of the flocks until another herder could be secured. And for the first hour he was deeply troubled as to the success of his undertaking.
-No man, he considered﻿—not even the Innuits of the Arctic﻿—knew less concerning the white grazers than he himself. He had read no books about them, and except for the fact that he had bought various all-wool fabrics for his clothes and had eaten many a lamb chop, he had had no dealings with them whatsoever. He hadn’t the least idea how to control or care for the vast flock, when to water them and when to feed them salt, at what hours they should bed down and what orders to give his one faithful assistant, the dog. This animal, he concluded, knew worlds more about the business than he himself. In his new humbleness he seriously regretted that the barrier of speech prevented him from taking orders from the dog.
-
-===Chinese===
-它们被放逐到岩石嶙峋的山地，印第安夏（Indian summer）里受癫狂的煎熬，尊严被褫夺净尽，森林里一切更伟大的生灵都待之以轻蔑。它们被逐出兽径，于是只得但有时机便猎，不分早晚。较大的食肉兽此刻都已归穴安睡，这些灰色的潜行者却仍在羊群近旁流连。
-有一回，休远远望见一处密林里的灰影；可距离太远，开不得枪。神枪手本可以一枪撂倒它；休于是开始懊悔，自己不曾趁着虚掷的那些日子走上猎径，把这门本事学下来。任他怎么想，也看不出自己有哪一点配得上照看羊群、撑到再请得一位牧羊人来。头一个钟头里，他为自己这番事业的成败愁得不行。
-他想，普天之下——把北极的因纽特人（Innuits）算在内——再没有人比他自己更不懂这些白色的食草牲口了。关于它们，他一本书也不曾读过；除了给自家的衣裳买过各色全毛料子、吃过许多顿羊排，他同它们打过的全部交道就到此为止。这样浩浩荡荡一群羊，该怎样驾驭、怎样照料，什么时候饮水、什么时候喂盐，几点钟该卧下、该给他唯一那位忠实的助手——狗——下什么号令，他一概没有一丝主意。他断定，这门行当，那畜生比他本人多懂得不知多少个世界。在新生的谦卑里，他一本正经地引为憾事：语言的藩篱，竟妨碍了他领受那条狗的号令。
-
-===Original===
-Fortunately Hugh was blessed with a sense of humor, and soon it came to his aid. After the first doleful hour he found considerable amusement in his own predicament﻿—a clubman with three thousand sheep suddenly thrust upon his hands. He had read stories of men who had been given the care of one or more babies﻿—and he laughed when he thought how his own experiences had put them out of the running. Fifteen hundred babies, and as many helpless mothers, all of them wholly in his care. He was tickled all over, and after that he had no place in his mind for worry and doubt about the outcome.
-And the fact that he regained his poise was the best thing that ever happened for the sheep. Realizing his own ignorance he made no attempt to herd or guide them. He was not in the least nervous or excited himself, and thus there was no contagion of alarm to carry to the flock. “After all,” he thought, “these brutes know what’s best for ’em better than I know myself. Let nature take its course. Let ’em do what they want and I’ll follow along and keep off the cougars; and of course, get ’em back to the camp at night.”
-The wisest herdsman on earth could not have given him better advice. He didn’t hurry the sheep. But it was not because he had heard that old Hebrew maxim﻿—that a lame herder takes the best care of sheep. The idea is, of course, that a lame man does not walk fast and hurry his animals. By letting them follow their own ways, he avoided the usual mistake of an inexperienced herder in trying to keep his flock too close together. They were Rambouillets﻿—a breed in which the gregarious instinct is highly developed﻿—and they hung close enough together for general purposes. They grazed slowly: Hugh had time to see the sky and the pines and all the miracle and magic of the wonderland about him.
-
-===Chinese===
-幸而休有幸天生带着幽默感，它很快便来救了他。捱过头一个愁闷的钟头，他倒从自己的窘境里寻出不少乐子——一个俱乐部里的绅士，手上突然压了三千只羊。他读到过有人被托付照看一个或几个婴孩的故事——想到自己的经历如何叫那些故事根本排不上号，他笑了。一千五百个娃娃，外加同样多的无依无靠的母亲，全都整个儿托付在他手里。他通身都乐开了，打那以后，他心里再腾不出地方去装对结局的忧与疑。
-而他重归镇定，这对羊群来说实在是天大的好事。明白了自己的无知，他便不作一点儿驱赶或引导的尝试。他自己没有半分紧张或兴奋，因此也没有什么惊惶的传染可带给羊群。「说到底，」他想，「这些畜生比我更明白什么于它们自己最好。听其自然罢。随它们爱怎么便怎么，我跟在后头，挡开美洲狮；当然喽，夜里把它们带回牧羊营。」
-世上顶有智慧的牧人给他的忠告也高明不过如此。他不催赶羊群。倒不是因为他听说过那句希伯来老格言——跛脚的牧羊人把羊照看得最好。那层意思自然是说，跛子走不快，也就不会催逼他的牲口。任羊群各走各的路，他便避开了无经验牧人惯犯的错处——总想把羊群收得太拢。它们是朗布依埃羊（Rambouillet）——一个合群天性极为发达的品种——就寻常情形而言，它们自己已经靠得够拢了。它们慢慢地啃草：休有的是工夫看天、看松林，看四周这片奇境里全部的奇迹与魔法。
-
-===Original===
-Never, he thought, had there been a more sudden change in human fortunes. Two little weeks before his own sphere of life had been restricted by a few blocks of an eastern metropolis; he had been a clubman, possibly﻿—and he thought upon the phrase with a strange derision﻿—a social favorite. He had been what men call﻿—without greatly bothering to discriminate﻿—a gentleman. He had lived the life that men of his class were expected to live, drinking rather more than was good for him, wasting time, and being frightfully and immeasurably bored. Now﻿—by the exigencies of the hour, by a single prank of fate﻿—he was simply a herder of sheep. He was giving all he possessed of time and skill to a job that as a rule only Mexicans and uneducated foreigners deigned to accept. He suddenly laughed when he remembered that﻿—although the flock owner and himself had not yet agreed on terms﻿—he would probably secure wages for the time spent. Two dollars a day, perhaps﻿—such a sum as he ordinarily spent for cigarettes. Thinking of cigarettes he delved into his pocket, searching for a new pipe that on the advice of the Old Colonel at his club he had brought with him to Smoky Land and which had not yet been tried.
-It had cost, he remembered, something less than a dollar. The Old Colonel himself had passed upon it, explaining certain virtues in regard to it that Hugh had since forgotten. “You’ll like a pipe,” the old gentleman had said, “if you ever get into a real outdoor-man’s mood. Cigarettes are all right, of course﻿—probably don’t give you the nicotine kick that a pipe does﻿—but a pipe has been the woodsman’s smoke from Sir Walter Raleigh and the Indians down.”
-He found the pipe and meditatively filled it with fragrant tobacco. It was new, the taste of burning varnish was not wholly absent, yet he couldn’t remember that his expensive cigarettes had ever given him the same delight. It was a herdsman’s smoke, he thought, and for the time being at least he was a herdsman. And the thought of refusing the meager wage that the flock owner would be willing to pay for his inexperienced services didn’t even occur to him. He wasn’t, he remembered, devoting his time for nothing. And he was somewhat startled by the thought that for the first time in his life his﻿—Hugh Gaylord’s﻿—time was actually worth somebody’s good money.
-
-===Chinese===
-他想，人间的际遇从没有过比这更陡然的转变。短短两个星期之前，他生活的天地还局促在一座东部都会的几个街区里；他曾是个俱乐部里的人物，说不定——想起这个字眼他带着一种古怪的自嘲——还是个社交场上的红人。他曾是人不加细辨便径直唤作的那种东西——一位绅士。他过的正是他那个阶级指望他过的生活，酒喝得略多于有益，虚掷光阴，无聊得可怕而又无边。如今——为时势所迫，为命运的一次小小的恶作剧——他干脆成了一个牧羊人。他把全部的时间与本领投进一份通常只有墨西哥人和没受教育的外国人才肯屈尊接受的活计。想起一件事他忽然笑了——羊群的主人和他还没有讲定条件——而这段时间他多半还能挣下工钱。一天两美元，兴许——平常他花在香烟上的也就是这个数。想到香烟，他探手入袋，去摸一只新烟斗——那是听了老上校在他俱乐部里的劝告、随身带进烟之乡来的，还没有开过张。
-他记得，它花的钱不到一美元。老上校亲自替它把过关，讲明了它的几样好处——那些话休后来都忘了。「你会喜欢上烟斗的，」老绅士当时说，「只要你当真进入一个真正的户外人的心境。香烟当然也不坏——多半给不了你烟斗那股烟碱的劲头——可打沃尔特·雷利爵士（Sir Walter Raleigh）和印第安人那会儿起，林中汉子抽的一向是烟斗。」
-他摸出烟斗，若有所思地装上芳香的烟丝。烟斗是新的，漆料的焦味还没散尽，可他不记得自己那些昂贵的香烟曾给过他同样的欢喜。这是牧人的烟，他想，而眼下，至少眼下，他是个牧人。至于回绝羊群主人肯为他这份生手效力而支付的微薄工钱——这念头压根儿不曾进过他的脑子。他记得，自己并不是在白白搭上时间。而想到平生头一遭，他——休·盖洛德——的时间当真值旁人一笔响当当的钱了，他不免吃了一惊。
-
-===Original===
-There would be a satisfaction in that little wage that he had never received from the handsome checks that he got monthly from his trust company. The clinking dollars would be worth showing to the boys at his club﻿—trophies greater than the cups he had occasionally won at golf and tennis. A herder of sheep﻿—that was the title and degree of Hugh Gaylord, late of the Greenwood Club. The whole idea amused him more than he could tell.
-The best of it was that no one would mistake his calling. He looked the part. He hadn’t shaved﻿—he remembered by the sudden feel of scratchy whiskers on his chin﻿—for three days, and he had the disreputable look that usually results from such an omission. His outing clothes were torn, drenched, soiled, and dust-covered. At first he had felt somewhat uncomfortable in his unsightly togs; he had regretted the departure of his usual well-groomed appearance, but now he actually rejoiced in his disreputability. He wouldn’t have any trouble convincing the camp-tender﻿—when that mysterious gentleman should reveal himself﻿—that sheep-herding was his fitting station in life. He would make, he thought with a laugh, a fairly plausible tramp.
-He had been greatly fatigued by his hard swim in Silver Creek, but now he felt refreshed. And he found himself wondering at the ease with which laughter came to his lips. It wasn’t the usual thing with Hugh Gaylord at all. He found to his surprise that life was full of things to laugh at: the incongruity of his position, the awkward antics of the lambs, the grandmotherly concern of the ewes, the whole irresistible joke of existence. Before, Hugh had laughed in really but two ways﻿—one at wit (usually the forced wit of a professional comedian) and the other in scorn. One of these two ways, it seemed to him, had wholly left him now. The ability to be really scornful of anything in the wide world had seemingly passed away. The vision of himself watching the flocks had brought a new tolerance, a new breadth of view toward all the world. Never in his life, so far as he could remember, had he laughed from the simple joy of life, the laugh of sheer delight. Somehow, he had never learned to know delight in its true sense.
-
-===Chinese===
-那一点点微薄的工钱里，将有一种满足，是他从未从信托公司每月寄来的漂亮支票里领受过的。那些叮当作响的美元，值得带回俱乐部给小伙子们开开眼——比他偶尔在高尔夫和网球上赢来的奖杯更了不起的战利品。牧羊人——这便是休·盖洛德——格林伍德俱乐部前会员——的名衔与学位。这整个念头让他乐得没法说。
-最妙的是，谁也不会看错他的行当。他生就了一副这行的相貌。他有三天没刮脸了——下巴上扎手的胡茬突然提醒了他——于是带上了一副这等疏懒通常会造就的落拓相。他的野游行头撕烂了、湿透了、沾满泥污又蒙着尘土。起初，穿着这身不体面的行头他还颇不自在，为素日修洁仪表的离去惋惜过；可此刻他竟真的为这份落拓欢喜。等那位神秘的送补人先生露面的时候，要叫他相信牧羊正是休此生恰得其分的本分，不会费什么唇舌。他笑着想，自己扮一个流落汉，倒也满像回事。
-在银溪里那番苦泳本已叫他疲惫不堪，此刻他却觉得焕然一新。他发现自己诧异：笑声竟这般轻易地涌上唇边。这压根儿不是休·盖洛德素日的情形。他惊奇地发现，生活里到处是可笑的事：他处境的荒诞，羊羔们笨拙的把戏，母羊们老祖母似的操心，存在这整个挡不住的大笑话。从前，休真正发笑不过两条来路——一条为机锋（多半是职业滑稽艺人硬挤出来的机锋），一条为讥诮。这两条来路之一，在他看来如今已整个离他而去。对这茫茫世上任何东西真能加以讥诮的本事，仿佛已经过去了。自己守望羊群的这幅景象，带给他一种新的宽容，一种对全世界的更宽的视界。据他记忆所及，平生他从没有为生活单纯的欢乐笑过，发过那纯粹欢喜的一笑。不知怎的，他从来不曾学会认识本来意义上的欢喜。
-
-===Original===
-Then Hugh came to a curious conclusion. He denied it a long time, but slowly the facts to support it became too many to resist. It was simply that in his past life﻿—the life between which mighty mountains now raised a formidable barrier﻿—he had grown old before his time. Nor was it kindly and wholesome old age that had come to him: the ripened wisdom of venerable years. It was a false age, and it had given him a wholly false outlook on life. Two weeks ago he had felt infinitely old and tired, and now he had been born again.
-His vision hadn’t been quite straight. He had taken his own little sphere of life to represent the whole magnificent sphere in which the continents rise above the sea. Unlike all truly great people, unlike the most worthy even among his own set, he had adopted an attitude of what he flattered himself was sophistication. But he had not been a true Sophist, one who could immutably separate the gold from the dross, one who knew the infinite good humor as well as the remorseless travail of life. He had thought that everything was dross. He had lost faith in the world, conceiving virtue as the exception rather than the rule, doubting the compensation of clean living, the sanctity of homes, the solace of religion, the pride of good work, the purity of womanhood, the immortality of ideals. And most of all he doubted happiness. He didn’t believe that it existed.
-Yet all at once he had found it: a quiet, healthy happiness that was constant as his own breathing. It lay, not in stimulation or in pleasures between which the mood drops down, but in a clear, sweet level of contentment, of personal worth, of time well spent, of existence justified and destiny fulfilled. There behind that flock, tired of muscle but still on duty, guarding with watchful eye and ready weapon, Hugh Gaylord felt content for the first time in his life.
-If there was one blessing in particular that his false sophistication had cost him it was that of simple faith﻿—the faith of children, faith in the redemption of the race and the high constancy of the stars. It meant, clearest of all perhaps, that he had lost faith in miracles. Yet he now found a miraculous quality in this very happiness that had come upon him. He had self-wonder no less amazing at the curious familiarity and boundless peace with which he fell into the spirit of the sheep.
-
-===Chinese===
-随后休得出一个古怪的结论。他抵赖了很久，可支持它的事实渐渐多到无从抗拒。结论不过是：在他过去的生活里——如今巍巍群山已在它与今日之间筑起一道森严壁垒的那种生活里——他未老先衰了。而且落到他头上的，并不是慈祥而健全的老年，不是可敬年华圆熟的智慧。那是一种虚假的年纪，它给了他一种全然虚假的人生观。两个星期前，他自觉老得没有边际、疲惫不堪；如今，他得了新生。
-他的眼光原本就不大正。他曾把自己那一小圈生活，当作了大陆自海中升起的整个壮阔天地的代表。与一切真正伟大的人物不同，与他自家圈子里顶可敬的人也不同，他抱持了一种他自诩为练达的态度。可他并不是一个真正的智者（Sophist）——能把金子与渣滓判然分开，既识得人生无限的谐趣、也识得人生无情辛劳的那种人。他曾以为一切皆是渣滓。他对世界失去了信心，把美德认作例外而非常道，怀疑清白自守的报偿、家庭的圣洁、宗教的慰藉、善工的自豪、女性的纯洁、理想的不朽。而尤甚者，他怀疑幸福。他不相信幸福当真存在。
-然而冷不防他找到了它：一种安静、健全的幸福，恒常得像他自己的呼吸。它不在刺激里，不在那些情绪随之下坠的欢愉里，而在一片清明、甘美的坦境里——满足的、自重的、光阴花得其所的、存在得了辩白而命运得了成全的坦境。在那羊群后面，肌肉疲惫而仍在值勤，以警惕的眼睛和备好的武器守卫着，休·盖洛德平生第一次感到了满足。
-倘若他那虚假的练达叫他付出的代价里有一桩格外贵重，那便是单纯的信心——孩童的信心，对人类终得救赎、对星辰高悬不移的信心。这也许最清楚地意味着，他失去了对奇迹的信心。然而此刻，他竟在这降临到自己身上的幸福里，发现了一种奇迹的质地。而他怀着同样惊人的自诧，看自己以何等古怪的熟稔、何等无边的安宁，沉入了羊群的精神。
-
-===Original===
-He felt at peace. There was no other word. Could it be that he had come into his own at last? All his life, it had seemed to him, he had carried in the deepest realms of his spirit a vision that had now come true: just the feeding flocks in the deep shade of the forest. He had the strange feelings of one who﻿—exiled in babyhood﻿—catches the far gleam of his homeland at last.
-It seemed wholly natural that he should be walking here﻿—behind the flocks﻿—in silent vigil as the sun climbed up over the far, white peaks. He had a sense of having returned, after long and futile wanderings, to his own home. Always there had been blind, little-understood gropings in his own soul, a reaching outward; and had he found his destiny at last?
-Up Silver Creek came the salmon, returning to their home waters for their last days. Four years had they dwelt in the dark bewilderment of the sea, but they came back to their own places in the end. Did they, all through those four years of their exile, carry in the deepest recesses of their beings a vision of their Lost Land to which they would return to die? Did they know a vague bewilderment, blind gropings in their fishy souls, an unfamiliarity with the gray wastes and the incessant waves that was not to end until they could know again the shallows and cataracts and waterfalls of their native river? Did peace come to them then? It was repatriation﻿—and Hugh felt that he had repatriated too. Only the exile had not been confined to his own little life. Instead of four years it was﻿—more likely﻿—four generations, even four centuries. He had been an alien in those far, tumultuous cities, but he had come home to the open places at last.
-
-===Chinese===
-他觉得安宁。再没有第二个字眼。莫非他终于各得其所了？平生以来，他一直觉得，自己精神最深处的国度里揣着一幅如今成了真的景象：正是这样——羊群在森林的浓荫下吃草。他有一种奇异的感觉，像一个人——襁褓之中便遭放逐——终于望见了故土远远的一线微光。
-太阳爬上远方雪白的峰峦，他走在羊群后面，静静守望，这显得再自然不过。他有一种归家的感觉——在漫长而徒劳的漂泊之后，回到了自己的家。他灵魂里始终有过些盲目的、难以索解的摸索，一种向外的伸展；莫非他终于寻到了自己的命运？
-鲑鱼正沿银溪上溯，回到家乡的水域，度过它们最后的时日。四年，它们栖身在大海幽暗的迷惘里，可末了还是回到了自己的地方。在那四年放逐的整段时光里，它们可曾在生命最深处的幽隅，揣着一幅失落的土地（Lost Land）的景象——它们要归去死在上面的那片土地？它们可曾懂得一种模糊的迷惘，鱼魂里盲目的摸索，对灰色荒海与不息波涛的隔膜——这隔膜要到重新认得家乡河的浅滩、湍流与瀑布，才告终结？那时，安宁可曾降临于它们？这是遣返归乡——休觉得，自己也遣返归乡了。只是那放逐并不曾囿于他小小的一生。与其说是四年，倒更可能是四代，甚至四个世纪。在那些遥远喧嚣的城市里，他向来是个异客；可如今他终于回了家，回到开阔的天地。
-
-===Original===
-“You are an Anglo-Saxon,” the Old Colonel had said, and that had meant that for as many years as could be counted in a day his people had been tillers of the soil. The Anglo-Saxon was never one to gather into cities. He knew the meadows, the forests, the feel of the earth through the handles of his plow, the sheep feeding on the hillside. When his land became too heavy with people﻿—so that he could no longer see the sun breaking forth in glory to the east because of city spires that rose between﻿—he was likely to set sail for the far places of the earth, still to watch the sheep as they fed at the edge of the forest. His was a people of the soil: before they learned to plow, their flocks fed in the downs. The love of the soil had been bred into his race, warp and woof, and the little generations of exile in cities could not take his heritage away from him.
-The flock fed for about two hours, then bedded down to chew their cud. Hugh was perplexed at first. He was somewhat fearful that a sudden illness had come upon the entire flock. The dog, however, seemed to understand. He came back to his master’s side and the two of them had a little chat as the morning advanced. After a short rest the sheep got up and started to feed again.
-There was really not much work for Hugh to do. Occasionally he would see a small band of the sheep browsing off in a different direction from the course of the main flock, but at such times the dog knew the exact course of action. He would circle around the straying animals, cut off their escape, and they were always glad to head back into the main flock. It became increasingly evident, however, how difficult it was to keep track of the entire band. Only the gregarious instinct of the animals maintained their formation at all: in the dense woods he could see only a small part of the flock at one time. He had no way of knowing if various detachments had not already wandered away from the main band. Of course he didn’t know the methods by which most herders guard against this danger: by an approximate count achieved by keeping track of the black sheep, or markers. It seemed to him also that the wolves and other predatory animals had every opportunity in the world to lurk about the flanks of the flock and steal the lambs. The truth was that losses were sustained in this manner every day, and his presence alone prevented a wholesale slaughter.
-
-===Chinese===
-「你是个盎格鲁-撒克逊人（Anglo-Saxon），」老上校当时说。这话的意思是：数一天都数不完的年头以来，他的族人一直是耕土之人。盎格鲁-撒克逊人从来不是往城市里聚拢的族类。他认得草场，认得森林，认得泥土从犁柄传到掌心的触感，认得山坡上吃草的羊。待到他的土地上人满为患——城里的塔尖耸立其间，害他再也望不见太阳壮丽地破晓于东方——他便多半要扬帆出海，去往地球上遥远的去处，依旧守望羊群在森林边缘吃草。他这族人是泥土的民族：学会犁地以前，他们的羊群就在丘原上吃草。对泥土的热爱早已育入他这个种族的经经纬纬；城里放逐的那小小的几代人，夺不走他这份承袭。
-羊群吃了约莫两个钟头，便卧下倒嚼。休起初有点发懵，生怕什么急病一下子降临了整群羊。狗却像是懂事。它回到主人身边，晨光渐深，它俩还小小地聊了一阵。短暂歇息之后，羊群起身，又吃开了。
-说实在的，休并没有多少活计可做。偶尔他会望见一小股羊朝主群行程之外的另一个方向啃了过去，可每逢这时，狗自有分毫不差的章法。它绕着走散的羊兜一个圈，截断它们的去路，它们便总是欢欢喜喜地掉头归队。然而有一点愈见分明：要照管住整群羊是何等不易。全凭牲口们的合群天性，队形才得以维持：密林里，他一次只能望见羊群的一小部分。有没有几路分队早已荡出了主群，他无从知晓。当然，多数牧羊人防范这重危险的法子他并不知道：靠记认黑羊——也就是记号羊——来约略清点。在他看来，狼群和别的猛兽也大有的是机会潜藏在羊群两翼，偷走羊羔。实情是，这样的损失每天都在发生，而单凭他在场这一点，就防住了一场大开杀戒。
-
-===Original===
-About ten he decided it was time to turn the sheep. They had been moving since before dawn: he wanted to give them time in plenty to get back to the camp before night. He didn’t know how many rests they would wish to take in the afternoon.
-He made a big circle about the flock, turning back at its head. He supposed that he could make the animals wheel straight about in a to-the-rear march, permitting those at the rear of the main band to get first chance at the feed on the way home. The way of sheep, however, is different. They executed what was more nearly a squads right, keeping the same leaders. The great advantage of the scheme lay in the fact that circling, they made the return trip on fresh feeding grounds.
-He felt increasingly thankful for the aid of his dog. He seemed to interpret Hugh’s every wish. And when at the head of the main band, the man got his first glimpse of Spot.
-
-===Chinese===
-十点钟上下，他认定该叫羊群回头了。天亮之前它们就一直在走：他要给它们留出充裕的时间，赶在天黑以前回到牧羊营。下午它们还想歇几回，他不知道。
-他绕着羊群兜了一个大圈，在队头折返。他满以为自己能让牲口们干脆利落地来一个『向后转——走』，好让主群殿后的那些在归途上先一步吃到草。羊的方式却不一样。它们行的更近乎一次『各班向右转』，仍旧由原先的头羊带队。这方案的大妙处在于：兜着圈子走回程，一路上吃的全是没啃过的新草场。
-他对狗的襄助愈发感激。它仿佛能解休的每一个心思。而当他行至主群队头时，这人第一次瞥见了斑点（Spot）。
-
 ## V / 第五章
 
 ===Original===
@@ -1570,6 +1474,102 @@ He started away into the forest with his sheep.
 他作出与羊群留下的决定时，没有半点自我牺牲之感。壮行烈举之乐，不在自怜里。毋宁说那是一种内心的了悟：他找到了幸福——至少是幸福的开端——只有傻子才会把它扔掉。生活有生以来头一回给他的这份快乐，他无意舍弃。
 
 他带着他的羊群，动身走进森林去了。
+
+## IX / 第九章
+
+===Original===
+As the dawn broke over Smoky Land, the sheep fed farther and farther out from the camp﻿—a long, white column like a moving snow field against the deep dusk of the forest. The light grew, the last stars faded, the gloom of the underbrush evolved into distinct browns and greens; most of the beasts of prey returned to their lairs. Unlike Hugh they had no love for these daylight hours. Dawn meant the end of their reign.
+For the night has always been the time of triumph to the hunting creatures. It is the hour of glory when fang and talon and strength and stealth come into their own. Now the deer had left their feeding ground and had gone into the heavy brush through which even a cougar could not creep without being heard. The birds had left their perches, the little underground people had retired to their burrows. In the nighttime the dim, sinuous movements of the hunters’ bodies could hardly be distinguished from the wavering shadows, but the deer made no such mistake in the hours of daylight. Many of the flesh-eaters had not yet killed, and those that had been successful found no pleasure in leaving their warm, dripping feasts to the buzzards in the sky. Only the coyotes and such low-caste people remained to hunt; and they didn’t stay from choice. With them it was a simple matter of hunting all the time, of seeking tirelessly with never a rest, that kept them fed at all.
+The reason went back to a curse that Manitou put upon the coyotes in the young days of the earth. No one knows just what their offense was﻿—whether they were once dogs who betrayed men, or the fathers of dogs that betrayed the wild by selling their sons into the bondage of men﻿—but not even a tenderfoot can doubt the severity of their punishment and the depths of their remorse. Many of the voices of the forest are dim and small, many of them are inaudible except to those who give their lives and their souls to the wild, but the curse upon Running Feet the coyote is usually made clear in one night at the twilight hour. For the coyotes do not keep their afflictions to themselves. Their voice suddenly shudders out of the half-darkness, a long wail broken by half-sobs﻿—infinitely despairing and sad.
+Very few of the wilderness voices are joyful. Even the whistling of the birds﻿—close observers find out at last﻿—have a plaintive note that seems never entirely absent. No man can doubt the sadness in the wailing cries of the passing geese﻿—telling of the bleak, glooming marshes where they live and die. The winter song of the pack, the little shrieking of pikas on the slide-rock, even the murmur of the pines are filled with the ancient sadness of existence, the old complaint of the pain of living with only Fear and Death at the end. But none of these voices contain the utter despair, the incomprehensible sadness of the twilight cries of the coyotes. Thus wise men know that they﻿—because of some offense of long ago﻿—have been accursed among beasts.
+
+===Chinese===
+黎明在烟之乡破晓，羊群离牧羊营越吃越远——一条长长的白柱，衬着森林深沉的幽暗，像一片移动的雪原。天光渐长，最后几颗星淡去，下木丛的昏黑演化成分明的棕与绿；大多数食肉兽回巢去了。它们不比休，对这些白昼的时辰毫无爱恋。黎明，意味着它们统治的终结。
+因为黑夜向来是猎食生灵得胜的时辰。那是光荣的时刻，尖牙、利爪、膂力与潜行各显其能。此刻鹿群已经离开进食场，钻进了浓密的灌木丛——隔着那样的密丛，连美洲狮也无法潜行而不被听见。鸟儿离了栖枝，地底下的小居民退回了洞穴。黑夜里，猎手们身影昏昧而蜿蜒的动静，几乎同摇曳的暗影分辨不开；可到了白昼的时辰，鹿就不会再犯这样的错。许多食肉兽还没开杀，得了手的那几只，也不乐意把温热滴血的盛宴丢给天上的秃鹫。只剩郊狼同这类下等族类还在打猎；它们留下来，并非出于自愿。在它们，事情简单得很：唯有无时无刻地猎、不倦不歇地找，才总归饿不死肚子。
+缘由要追溯到天地初开的年月，马尼图（Manitou）加给郊狼的一道诅咒。谁也说不准它们犯的究竟是什么过——究竟它们本是背弃了人类的狗，还是狗的先祖、因把儿子卖与人为奴而背弃了荒野——可就连生手也不能怀疑它们受罚之重、悔恨之深。森林里的许多声音幽微渺小，许多唯有把性命与灵魂一并交给荒野的人才听得见；可落在疾足——郊狼——头上的那道诅咒，通常到黄昏时分、一夜之间就说得分明。因为郊狼从不把自家的苦楚独自吞着。它们的嗓音突然从半明半暗里战栗而出，一声长嚎，半途噎成声声呜咽——绝望与哀伤，无穷无尽。
+荒野之声里，欢快的寥寥无几。就连鸟儿的啼啭——细心的观察者终会发现——也含着一缕似乎从不全然褪去的哀音。过境雁群哀哀的鸣唳里有悲凉，谁也不能不信——那是在讲说它们生死于其间的那片荒寒、晦暝的沼泽。狼群的冬歌，岩屑坡上鼠兔（pika）细碎的尖叫，甚至松林的低吟，都盛满了生存亘古的悲凉，带着那份古老的怨诉：活着只有苦辛，尽头唯有恐惧与死亡。可这些声音里，没有一种含着郊狼暮号里那彻底的绝望、那不可解的哀伤。于是智者们知道：它们——为了远古的某桩过犯——在百兽中受了诅咒。
+
+===Original===
+They have been exiled to the rocky hills, they are afflicted with madness in Indian summer, their pride has been taken from them, and all of the greater forest creatures treat them with contempt. They are driven from the game trails, and thus they have to do their hunting at any time that offers, early or late. All of the larger beasts of prey had now gone to their lairs and to sleep, but these gray skulkers still lingered about the flock.
+Once Hugh caught a glimpse of a gray figure in a distant thicket; but it was too far to shoot. An expert marksman would have felled him in an instant; and Hugh began to regret that he had not﻿—by taking to the hunting trails in some of his wasted days﻿—learned this art. Try as he might he couldn’t see that he was in the least equipped for taking care of the flocks until another herder could be secured. And for the first hour he was deeply troubled as to the success of his undertaking.
+No man, he considered﻿—not even the Innuits of the Arctic﻿—knew less concerning the white grazers than he himself. He had read no books about them, and except for the fact that he had bought various all-wool fabrics for his clothes and had eaten many a lamb chop, he had had no dealings with them whatsoever. He hadn’t the least idea how to control or care for the vast flock, when to water them and when to feed them salt, at what hours they should bed down and what orders to give his one faithful assistant, the dog. This animal, he concluded, knew worlds more about the business than he himself. In his new humbleness he seriously regretted that the barrier of speech prevented him from taking orders from the dog.
+
+===Chinese===
+它们被放逐到岩石嶙峋的山地，印第安夏（Indian summer）里受癫狂的煎熬，尊严被褫夺净尽，森林里一切更伟大的生灵都待之以轻蔑。它们被逐出兽径，于是只得但有时机便猎，不分早晚。较大的食肉兽此刻都已归穴安睡，这些灰色的潜行者却仍在羊群近旁流连。
+有一回，休远远望见一处密林里的灰影；可距离太远，开不得枪。神枪手本可以一枪撂倒它；休于是开始懊悔，自己不曾趁着虚掷的那些日子走上猎径，把这门本事学下来。任他怎么想，也看不出自己有哪一点配得上照看羊群、撑到再请得一位牧羊人来。头一个钟头里，他为自己这番事业的成败愁得不行。
+他想，普天之下——把北极的因纽特人（Innuits）算在内——再没有人比他自己更不懂这些白色的食草牲口了。关于它们，他一本书也不曾读过；除了给自家的衣裳买过各色全毛料子、吃过许多顿羊排，他同它们打过的全部交道就到此为止。这样浩浩荡荡一群羊，该怎样驾驭、怎样照料，什么时候饮水、什么时候喂盐，几点钟该卧下、该给他唯一那位忠实的助手——狗——下什么号令，他一概没有一丝主意。他断定，这门行当，那畜生比他本人多懂得不知多少个世界。在新生的谦卑里，他一本正经地引为憾事：语言的藩篱，竟妨碍了他领受那条狗的号令。
+
+===Original===
+Fortunately Hugh was blessed with a sense of humor, and soon it came to his aid. After the first doleful hour he found considerable amusement in his own predicament﻿—a clubman with three thousand sheep suddenly thrust upon his hands. He had read stories of men who had been given the care of one or more babies﻿—and he laughed when he thought how his own experiences had put them out of the running. Fifteen hundred babies, and as many helpless mothers, all of them wholly in his care. He was tickled all over, and after that he had no place in his mind for worry and doubt about the outcome.
+And the fact that he regained his poise was the best thing that ever happened for the sheep. Realizing his own ignorance he made no attempt to herd or guide them. He was not in the least nervous or excited himself, and thus there was no contagion of alarm to carry to the flock. “After all,” he thought, “these brutes know what’s best for ’em better than I know myself. Let nature take its course. Let ’em do what they want and I’ll follow along and keep off the cougars; and of course, get ’em back to the camp at night.”
+The wisest herdsman on earth could not have given him better advice. He didn’t hurry the sheep. But it was not because he had heard that old Hebrew maxim﻿—that a lame herder takes the best care of sheep. The idea is, of course, that a lame man does not walk fast and hurry his animals. By letting them follow their own ways, he avoided the usual mistake of an inexperienced herder in trying to keep his flock too close together. They were Rambouillets﻿—a breed in which the gregarious instinct is highly developed﻿—and they hung close enough together for general purposes. They grazed slowly: Hugh had time to see the sky and the pines and all the miracle and magic of the wonderland about him.
+
+===Chinese===
+幸而休有幸天生带着幽默感，它很快便来救了他。捱过头一个愁闷的钟头，他倒从自己的窘境里寻出不少乐子——一个俱乐部里的绅士，手上突然压了三千只羊。他读到过有人被托付照看一个或几个婴孩的故事——想到自己的经历如何叫那些故事根本排不上号，他笑了。一千五百个娃娃，外加同样多的无依无靠的母亲，全都整个儿托付在他手里。他通身都乐开了，打那以后，他心里再腾不出地方去装对结局的忧与疑。
+而他重归镇定，这对羊群来说实在是天大的好事。明白了自己的无知，他便不作一点儿驱赶或引导的尝试。他自己没有半分紧张或兴奋，因此也没有什么惊惶的传染可带给羊群。「说到底，」他想，「这些畜生比我更明白什么于它们自己最好。听其自然罢。随它们爱怎么便怎么，我跟在后头，挡开美洲狮；当然喽，夜里把它们带回牧羊营。」
+世上顶有智慧的牧人给他的忠告也高明不过如此。他不催赶羊群。倒不是因为他听说过那句希伯来老格言——跛脚的牧羊人把羊照看得最好。那层意思自然是说，跛子走不快，也就不会催逼他的牲口。任羊群各走各的路，他便避开了无经验牧人惯犯的错处——总想把羊群收得太拢。它们是朗布依埃羊（Rambouillet）——一个合群天性极为发达的品种——就寻常情形而言，它们自己已经靠得够拢了。它们慢慢地啃草：休有的是工夫看天、看松林，看四周这片奇境里全部的奇迹与魔法。
+
+===Original===
+Never, he thought, had there been a more sudden change in human fortunes. Two little weeks before his own sphere of life had been restricted by a few blocks of an eastern metropolis; he had been a clubman, possibly﻿—and he thought upon the phrase with a strange derision﻿—a social favorite. He had been what men call﻿—without greatly bothering to discriminate﻿—a gentleman. He had lived the life that men of his class were expected to live, drinking rather more than was good for him, wasting time, and being frightfully and immeasurably bored. Now﻿—by the exigencies of the hour, by a single prank of fate﻿—he was simply a herder of sheep. He was giving all he possessed of time and skill to a job that as a rule only Mexicans and uneducated foreigners deigned to accept. He suddenly laughed when he remembered that﻿—although the flock owner and himself had not yet agreed on terms﻿—he would probably secure wages for the time spent. Two dollars a day, perhaps﻿—such a sum as he ordinarily spent for cigarettes. Thinking of cigarettes he delved into his pocket, searching for a new pipe that on the advice of the Old Colonel at his club he had brought with him to Smoky Land and which had not yet been tried.
+It had cost, he remembered, something less than a dollar. The Old Colonel himself had passed upon it, explaining certain virtues in regard to it that Hugh had since forgotten. “You’ll like a pipe,” the old gentleman had said, “if you ever get into a real outdoor-man’s mood. Cigarettes are all right, of course﻿—probably don’t give you the nicotine kick that a pipe does﻿—but a pipe has been the woodsman’s smoke from Sir Walter Raleigh and the Indians down.”
+He found the pipe and meditatively filled it with fragrant tobacco. It was new, the taste of burning varnish was not wholly absent, yet he couldn’t remember that his expensive cigarettes had ever given him the same delight. It was a herdsman’s smoke, he thought, and for the time being at least he was a herdsman. And the thought of refusing the meager wage that the flock owner would be willing to pay for his inexperienced services didn’t even occur to him. He wasn’t, he remembered, devoting his time for nothing. And he was somewhat startled by the thought that for the first time in his life his﻿—Hugh Gaylord’s﻿—time was actually worth somebody’s good money.
+
+===Chinese===
+他想，人间的际遇从没有过比这更陡然的转变。短短两个星期之前，他生活的天地还局促在一座东部都会的几个街区里；他曾是个俱乐部里的人物，说不定——想起这个字眼他带着一种古怪的自嘲——还是个社交场上的红人。他曾是人不加细辨便径直唤作的那种东西——一位绅士。他过的正是他那个阶级指望他过的生活，酒喝得略多于有益，虚掷光阴，无聊得可怕而又无边。如今——为时势所迫，为命运的一次小小的恶作剧——他干脆成了一个牧羊人。他把全部的时间与本领投进一份通常只有墨西哥人和没受教育的外国人才肯屈尊接受的活计。想起一件事他忽然笑了——羊群的主人和他还没有讲定条件——而这段时间他多半还能挣下工钱。一天两美元，兴许——平常他花在香烟上的也就是这个数。想到香烟，他探手入袋，去摸一只新烟斗——那是听了老上校在他俱乐部里的劝告、随身带进烟之乡来的，还没有开过张。
+他记得，它花的钱不到一美元。老上校亲自替它把过关，讲明了它的几样好处——那些话休后来都忘了。「你会喜欢上烟斗的，」老绅士当时说，「只要你当真进入一个真正的户外人的心境。香烟当然也不坏——多半给不了你烟斗那股烟碱的劲头——可打沃尔特·雷利爵士（Sir Walter Raleigh）和印第安人那会儿起，林中汉子抽的一向是烟斗。」
+他摸出烟斗，若有所思地装上芳香的烟丝。烟斗是新的，漆料的焦味还没散尽，可他不记得自己那些昂贵的香烟曾给过他同样的欢喜。这是牧人的烟，他想，而眼下，至少眼下，他是个牧人。至于回绝羊群主人肯为他这份生手效力而支付的微薄工钱——这念头压根儿不曾进过他的脑子。他记得，自己并不是在白白搭上时间。而想到平生头一遭，他——休·盖洛德——的时间当真值旁人一笔响当当的钱了，他不免吃了一惊。
+
+===Original===
+There would be a satisfaction in that little wage that he had never received from the handsome checks that he got monthly from his trust company. The clinking dollars would be worth showing to the boys at his club﻿—trophies greater than the cups he had occasionally won at golf and tennis. A herder of sheep﻿—that was the title and degree of Hugh Gaylord, late of the Greenwood Club. The whole idea amused him more than he could tell.
+The best of it was that no one would mistake his calling. He looked the part. He hadn’t shaved﻿—he remembered by the sudden feel of scratchy whiskers on his chin﻿—for three days, and he had the disreputable look that usually results from such an omission. His outing clothes were torn, drenched, soiled, and dust-covered. At first he had felt somewhat uncomfortable in his unsightly togs; he had regretted the departure of his usual well-groomed appearance, but now he actually rejoiced in his disreputability. He wouldn’t have any trouble convincing the camp-tender﻿—when that mysterious gentleman should reveal himself﻿—that sheep-herding was his fitting station in life. He would make, he thought with a laugh, a fairly plausible tramp.
+He had been greatly fatigued by his hard swim in Silver Creek, but now he felt refreshed. And he found himself wondering at the ease with which laughter came to his lips. It wasn’t the usual thing with Hugh Gaylord at all. He found to his surprise that life was full of things to laugh at: the incongruity of his position, the awkward antics of the lambs, the grandmotherly concern of the ewes, the whole irresistible joke of existence. Before, Hugh had laughed in really but two ways﻿—one at wit (usually the forced wit of a professional comedian) and the other in scorn. One of these two ways, it seemed to him, had wholly left him now. The ability to be really scornful of anything in the wide world had seemingly passed away. The vision of himself watching the flocks had brought a new tolerance, a new breadth of view toward all the world. Never in his life, so far as he could remember, had he laughed from the simple joy of life, the laugh of sheer delight. Somehow, he had never learned to know delight in its true sense.
+
+===Chinese===
+那一点点微薄的工钱里，将有一种满足，是他从未从信托公司每月寄来的漂亮支票里领受过的。那些叮当作响的美元，值得带回俱乐部给小伙子们开开眼——比他偶尔在高尔夫和网球上赢来的奖杯更了不起的战利品。牧羊人——这便是休·盖洛德——格林伍德俱乐部前会员——的名衔与学位。这整个念头让他乐得没法说。
+最妙的是，谁也不会看错他的行当。他生就了一副这行的相貌。他有三天没刮脸了——下巴上扎手的胡茬突然提醒了他——于是带上了一副这等疏懒通常会造就的落拓相。他的野游行头撕烂了、湿透了、沾满泥污又蒙着尘土。起初，穿着这身不体面的行头他还颇不自在，为素日修洁仪表的离去惋惜过；可此刻他竟真的为这份落拓欢喜。等那位神秘的送补人先生露面的时候，要叫他相信牧羊正是休此生恰得其分的本分，不会费什么唇舌。他笑着想，自己扮一个流落汉，倒也满像回事。
+在银溪里那番苦泳本已叫他疲惫不堪，此刻他却觉得焕然一新。他发现自己诧异：笑声竟这般轻易地涌上唇边。这压根儿不是休·盖洛德素日的情形。他惊奇地发现，生活里到处是可笑的事：他处境的荒诞，羊羔们笨拙的把戏，母羊们老祖母似的操心，存在这整个挡不住的大笑话。从前，休真正发笑不过两条来路——一条为机锋（多半是职业滑稽艺人硬挤出来的机锋），一条为讥诮。这两条来路之一，在他看来如今已整个离他而去。对这茫茫世上任何东西真能加以讥诮的本事，仿佛已经过去了。自己守望羊群的这幅景象，带给他一种新的宽容，一种对全世界的更宽的视界。据他记忆所及，平生他从没有为生活单纯的欢乐笑过，发过那纯粹欢喜的一笑。不知怎的，他从来不曾学会认识本来意义上的欢喜。
+
+===Original===
+Then Hugh came to a curious conclusion. He denied it a long time, but slowly the facts to support it became too many to resist. It was simply that in his past life﻿—the life between which mighty mountains now raised a formidable barrier﻿—he had grown old before his time. Nor was it kindly and wholesome old age that had come to him: the ripened wisdom of venerable years. It was a false age, and it had given him a wholly false outlook on life. Two weeks ago he had felt infinitely old and tired, and now he had been born again.
+His vision hadn’t been quite straight. He had taken his own little sphere of life to represent the whole magnificent sphere in which the continents rise above the sea. Unlike all truly great people, unlike the most worthy even among his own set, he had adopted an attitude of what he flattered himself was sophistication. But he had not been a true Sophist, one who could immutably separate the gold from the dross, one who knew the infinite good humor as well as the remorseless travail of life. He had thought that everything was dross. He had lost faith in the world, conceiving virtue as the exception rather than the rule, doubting the compensation of clean living, the sanctity of homes, the solace of religion, the pride of good work, the purity of womanhood, the immortality of ideals. And most of all he doubted happiness. He didn’t believe that it existed.
+Yet all at once he had found it: a quiet, healthy happiness that was constant as his own breathing. It lay, not in stimulation or in pleasures between which the mood drops down, but in a clear, sweet level of contentment, of personal worth, of time well spent, of existence justified and destiny fulfilled. There behind that flock, tired of muscle but still on duty, guarding with watchful eye and ready weapon, Hugh Gaylord felt content for the first time in his life.
+If there was one blessing in particular that his false sophistication had cost him it was that of simple faith﻿—the faith of children, faith in the redemption of the race and the high constancy of the stars. It meant, clearest of all perhaps, that he had lost faith in miracles. Yet he now found a miraculous quality in this very happiness that had come upon him. He had self-wonder no less amazing at the curious familiarity and boundless peace with which he fell into the spirit of the sheep.
+
+===Chinese===
+随后休得出一个古怪的结论。他抵赖了很久，可支持它的事实渐渐多到无从抗拒。结论不过是：在他过去的生活里——如今巍巍群山已在它与今日之间筑起一道森严壁垒的那种生活里——他未老先衰了。而且落到他头上的，并不是慈祥而健全的老年，不是可敬年华圆熟的智慧。那是一种虚假的年纪，它给了他一种全然虚假的人生观。两个星期前，他自觉老得没有边际、疲惫不堪；如今，他得了新生。
+他的眼光原本就不大正。他曾把自己那一小圈生活，当作了大陆自海中升起的整个壮阔天地的代表。与一切真正伟大的人物不同，与他自家圈子里顶可敬的人也不同，他抱持了一种他自诩为练达的态度。可他并不是一个真正的智者（Sophist）——能把金子与渣滓判然分开，既识得人生无限的谐趣、也识得人生无情辛劳的那种人。他曾以为一切皆是渣滓。他对世界失去了信心，把美德认作例外而非常道，怀疑清白自守的报偿、家庭的圣洁、宗教的慰藉、善工的自豪、女性的纯洁、理想的不朽。而尤甚者，他怀疑幸福。他不相信幸福当真存在。
+然而冷不防他找到了它：一种安静、健全的幸福，恒常得像他自己的呼吸。它不在刺激里，不在那些情绪随之下坠的欢愉里，而在一片清明、甘美的坦境里——满足的、自重的、光阴花得其所的、存在得了辩白而命运得了成全的坦境。在那羊群后面，肌肉疲惫而仍在值勤，以警惕的眼睛和备好的武器守卫着，休·盖洛德平生第一次感到了满足。
+倘若他那虚假的练达叫他付出的代价里有一桩格外贵重，那便是单纯的信心——孩童的信心，对人类终得救赎、对星辰高悬不移的信心。这也许最清楚地意味着，他失去了对奇迹的信心。然而此刻，他竟在这降临到自己身上的幸福里，发现了一种奇迹的质地。而他怀着同样惊人的自诧，看自己以何等古怪的熟稔、何等无边的安宁，沉入了羊群的精神。
+
+===Original===
+He felt at peace. There was no other word. Could it be that he had come into his own at last? All his life, it had seemed to him, he had carried in the deepest realms of his spirit a vision that had now come true: just the feeding flocks in the deep shade of the forest. He had the strange feelings of one who﻿—exiled in babyhood﻿—catches the far gleam of his homeland at last.
+It seemed wholly natural that he should be walking here﻿—behind the flocks﻿—in silent vigil as the sun climbed up over the far, white peaks. He had a sense of having returned, after long and futile wanderings, to his own home. Always there had been blind, little-understood gropings in his own soul, a reaching outward; and had he found his destiny at last?
+Up Silver Creek came the salmon, returning to their home waters for their last days. Four years had they dwelt in the dark bewilderment of the sea, but they came back to their own places in the end. Did they, all through those four years of their exile, carry in the deepest recesses of their beings a vision of their Lost Land to which they would return to die? Did they know a vague bewilderment, blind gropings in their fishy souls, an unfamiliarity with the gray wastes and the incessant waves that was not to end until they could know again the shallows and cataracts and waterfalls of their native river? Did peace come to them then? It was repatriation﻿—and Hugh felt that he had repatriated too. Only the exile had not been confined to his own little life. Instead of four years it was﻿—more likely﻿—four generations, even four centuries. He had been an alien in those far, tumultuous cities, but he had come home to the open places at last.
+
+===Chinese===
+他觉得安宁。再没有第二个字眼。莫非他终于各得其所了？平生以来，他一直觉得，自己精神最深处的国度里揣着一幅如今成了真的景象：正是这样——羊群在森林的浓荫下吃草。他有一种奇异的感觉，像一个人——襁褓之中便遭放逐——终于望见了故土远远的一线微光。
+太阳爬上远方雪白的峰峦，他走在羊群后面，静静守望，这显得再自然不过。他有一种归家的感觉——在漫长而徒劳的漂泊之后，回到了自己的家。他灵魂里始终有过些盲目的、难以索解的摸索，一种向外的伸展；莫非他终于寻到了自己的命运？
+鲑鱼正沿银溪上溯，回到家乡的水域，度过它们最后的时日。四年，它们栖身在大海幽暗的迷惘里，可末了还是回到了自己的地方。在那四年放逐的整段时光里，它们可曾在生命最深处的幽隅，揣着一幅失落的土地（Lost Land）的景象——它们要归去死在上面的那片土地？它们可曾懂得一种模糊的迷惘，鱼魂里盲目的摸索，对灰色荒海与不息波涛的隔膜——这隔膜要到重新认得家乡河的浅滩、湍流与瀑布，才告终结？那时，安宁可曾降临于它们？这是遣返归乡——休觉得，自己也遣返归乡了。只是那放逐并不曾囿于他小小的一生。与其说是四年，倒更可能是四代，甚至四个世纪。在那些遥远喧嚣的城市里，他向来是个异客；可如今他终于回了家，回到开阔的天地。
+
+===Original===
+“You are an Anglo-Saxon,” the Old Colonel had said, and that had meant that for as many years as could be counted in a day his people had been tillers of the soil. The Anglo-Saxon was never one to gather into cities. He knew the meadows, the forests, the feel of the earth through the handles of his plow, the sheep feeding on the hillside. When his land became too heavy with people﻿—so that he could no longer see the sun breaking forth in glory to the east because of city spires that rose between﻿—he was likely to set sail for the far places of the earth, still to watch the sheep as they fed at the edge of the forest. His was a people of the soil: before they learned to plow, their flocks fed in the downs. The love of the soil had been bred into his race, warp and woof, and the little generations of exile in cities could not take his heritage away from him.
+The flock fed for about two hours, then bedded down to chew their cud. Hugh was perplexed at first. He was somewhat fearful that a sudden illness had come upon the entire flock. The dog, however, seemed to understand. He came back to his master’s side and the two of them had a little chat as the morning advanced. After a short rest the sheep got up and started to feed again.
+There was really not much work for Hugh to do. Occasionally he would see a small band of the sheep browsing off in a different direction from the course of the main flock, but at such times the dog knew the exact course of action. He would circle around the straying animals, cut off their escape, and they were always glad to head back into the main flock. It became increasingly evident, however, how difficult it was to keep track of the entire band. Only the gregarious instinct of the animals maintained their formation at all: in the dense woods he could see only a small part of the flock at one time. He had no way of knowing if various detachments had not already wandered away from the main band. Of course he didn’t know the methods by which most herders guard against this danger: by an approximate count achieved by keeping track of the black sheep, or markers. It seemed to him also that the wolves and other predatory animals had every opportunity in the world to lurk about the flanks of the flock and steal the lambs. The truth was that losses were sustained in this manner every day, and his presence alone prevented a wholesale slaughter.
+
+===Chinese===
+「你是个盎格鲁-撒克逊人（Anglo-Saxon），」老上校当时说。这话的意思是：数一天都数不完的年头以来，他的族人一直是耕土之人。盎格鲁-撒克逊人从来不是往城市里聚拢的族类。他认得草场，认得森林，认得泥土从犁柄传到掌心的触感，认得山坡上吃草的羊。待到他的土地上人满为患——城里的塔尖耸立其间，害他再也望不见太阳壮丽地破晓于东方——他便多半要扬帆出海，去往地球上遥远的去处，依旧守望羊群在森林边缘吃草。他这族人是泥土的民族：学会犁地以前，他们的羊群就在丘原上吃草。对泥土的热爱早已育入他这个种族的经经纬纬；城里放逐的那小小的几代人，夺不走他这份承袭。
+羊群吃了约莫两个钟头，便卧下倒嚼。休起初有点发懵，生怕什么急病一下子降临了整群羊。狗却像是懂事。它回到主人身边，晨光渐深，它俩还小小地聊了一阵。短暂歇息之后，羊群起身，又吃开了。
+说实在的，休并没有多少活计可做。偶尔他会望见一小股羊朝主群行程之外的另一个方向啃了过去，可每逢这时，狗自有分毫不差的章法。它绕着走散的羊兜一个圈，截断它们的去路，它们便总是欢欢喜喜地掉头归队。然而有一点愈见分明：要照管住整群羊是何等不易。全凭牲口们的合群天性，队形才得以维持：密林里，他一次只能望见羊群的一小部分。有没有几路分队早已荡出了主群，他无从知晓。当然，多数牧羊人防范这重危险的法子他并不知道：靠记认黑羊——也就是记号羊——来约略清点。在他看来，狼群和别的猛兽也大有的是机会潜藏在羊群两翼，偷走羊羔。实情是，这样的损失每天都在发生，而单凭他在场这一点，就防住了一场大开杀戒。
+
+===Original===
+About ten he decided it was time to turn the sheep. They had been moving since before dawn: he wanted to give them time in plenty to get back to the camp before night. He didn’t know how many rests they would wish to take in the afternoon.
+He made a big circle about the flock, turning back at its head. He supposed that he could make the animals wheel straight about in a to-the-rear march, permitting those at the rear of the main band to get first chance at the feed on the way home. The way of sheep, however, is different. They executed what was more nearly a squads right, keeping the same leaders. The great advantage of the scheme lay in the fact that circling, they made the return trip on fresh feeding grounds.
+He felt increasingly thankful for the aid of his dog. He seemed to interpret Hugh’s every wish. And when at the head of the main band, the man got his first glimpse of Spot.
+
+===Chinese===
+十点钟上下，他认定该叫羊群回头了。天亮之前它们就一直在走：他要给它们留出充裕的时间，赶在天黑以前回到牧羊营。下午它们还想歇几回，他不知道。
+他绕着羊群兜了一个大圈，在队头折返。他满以为自己能让牲口们干脆利落地来一个『向后转——走』，好让主群殿后的那些在归途上先一步吃到草。羊的方式却不一样。它们行的更近乎一次『各班向右转』，仍旧由原先的头羊带队。这方案的大妙处在于：兜着圈子走回程，一路上吃的全是没啃过的新草场。
+他对狗的襄助愈发感激。它仿佛能解休的每一个心思。而当他行至主群队头时，这人第一次瞥见了斑点（Spot）。
 
 ## X / 第十章
 
@@ -2419,88 +2419,6 @@ But the moon looked down and saw that their instincts had told them true. They h
 
 可月亮俯视下来，看见它们的天性告诉它们的句句是实。它们已经撞上了羊群当天出营吃草时留下的蹄迹：只消顺着蹄迹走，照着领头羊斑点引队的路线兜过去，就能找到羊群夜里卧倒的地方。然而它们似乎知道，在绕那个大圈、兜到牧羊营之前，还有一场现成的快活先等着它们。因为两头之间的什么地方，正蜷缩着一小群百来只的离群之羊——那正是休白天放牧时丢掉的那一群，此时此刻，爱丽丝已经动身出来寻它们了。
 
-## XIX / 第十九章
-
-===Original===
-Beyond all other joys and compensations for these three months in Smoky Land, there remained﻿—a subject for humble thanks to the skies﻿—the comradeship of Alice. Every day it made the struggle more worth while, his happiness more complete.
-
-She made periodical trips to his camps, bringing food for himself and salt for his sheep, and assisting him as he moved the flock from range to range. He counted the days of her absence, and the nights that she sat beside his fire simply opened a new world to him. They had a thousand things to tell each other: Hugh’s little victories over coyotes and cougars, the new tricks of Spot the flock leader, some little faithfulness on the part of Shep, the dog, and their exultation at the passing of the days. For if they passed the present month in safety, if Fargo and his gang did not rout them before October first, the victory was won.
-
-She cooked his meals and mended some of the holes in his soiled clothing, and her laugh rang with the bells of fairyland over their silent camp. They had serious moments in which﻿—with far-reaching intimacy﻿—they told each other their own secret thoughts and philosophies of life﻿—sober talk such as was never heard in the rooms of the Greenwood Club. For the first time in his life Hugh had really known self-expression. The inmost springs of his nature flowed forth. And he was constantly amazed and delighted by the girl’s ideas and points of view. There was nothing particularly modern about them. In fact, Hugh thought that they had passed from the earth in his grandmother’s time. Of course they were trite, perhaps they could have been proven ridiculous by the logic of a realist, and the only reason she had for them was the impulse of her own conscience; yet Hugh found himself staring at her as if she were a being from another planet. But Hugh’s amazement was due to his own lack of knowledge of the heart of humanity. He would have been surprised to know that ninety out of every hundred girls, east and west and south and north, had the same illogical conscience, the same high heart, the same ideals. Although he would have tumbled over backward if anyone had told him so, Hugh just hadn’t been around. He had known but one little circle, and heretofore he hadn’t been able to see outside it.
-
-===Chinese===
-在烟之乡这三个月里，一切欢愉与报偿之外，还留存着一桩值得向上天谦卑致谢的事——爱丽丝的情谊。它让这场奋斗日日更值得，让他的幸福日日更圆满。
-
-她隔一阵子就往他的营地跑一趟，给他自己捎来吃食，给他的羊捎来盐，还在他把羊群从一片草场转移到另一片草场时搭上一把。她不在的日子，他一天天数着过；而她坐在他火边的那些夜晚，简直给他打开了一个新世界。他们有千言万语要彼此倾诉：休对郊狼和美洲狮的小小胜仗，领头羊斑点玩出的新花样，牧羊犬谢普（Shep）的某桩小小的忠勤，还有他们对时日一天天过去的欢欣。因为只要这个月平安度过，只要法戈和他那伙人没能在十月一日之前把他们撵走，胜利便到手了。
-
-她替他做饭，替他把脏衣服上的破洞缝上几个，她的笑声像仙境的银铃，在他们寂静的营地上空回响。他们也有郑重其事的时刻——彼此怀着深彻的亲密，吐露各自心底的秘密念头和人生哲学——那是格林伍德俱乐部的房间里从来听不到的正经谈话。有生以来，休头一回真正尝到了畅所欲言的滋味。他天性最深处的心泉奔涌而出。而姑娘的种种想法和见解，又时时让他惊异、让他欣喜。这些想法毫无特别新潮的地方。事实上，休觉得它们早在她祖母的时代就已从世上绝迹了。它们当然陈腐，或许用现实主义者的逻辑一推敲，就能证明荒唐，而她信奉它们的唯一理由，不过是自己良心的驱使；然而休发觉自己直勾勾地盯着她，仿佛她是另一个星球上来的生灵。其实，休的惊异只怪他自己不了解人类的心。他若知道东西南北、每一百个姑娘里有九十个都怀着同样不合逻辑的良心、同样高昂的心气、同样的理想，准会大吃一惊。虽然谁要是这么告诉他，他准会仰面跌个跟头，可休实在是没见过世面。他只认识过一个小小的圈子，而且直到如今，他也始终没能望到圈子外面去。
-
-===Original===
-Alice was girlish, spontaneous, unaffected to the last degree. Sometimes they romped and raced like children about their camp fire. They exulted over their meals, they told high secrets, they tingled and thrilled in the mystery of the nights. She had a businesslike, matter-of-fact way in going about her tasks that delighted the man past words. She was as clean and sweet and unspoiled as the mountain flowers that grew about her﻿—but wholly able to take care of herself. As she camped beside the flocks her pistol was always in reach of her hand. And the very ideas that Hugh so loved in her simply filled his nights with horror.
-
-Of course it was ridiculous﻿—but the thoughts of lovers often are. And he did love her, with all the earnestness of his wakened being, with a growing, breathless love that seemed natural as living. The point was passed, long ago, wherein he could doubt that fact. And now he didn’t even have self-wonder that he should have come to these mountain realms and loved a mountain girl. It seemed simply his own inevitable destiny.
-
-And he was humble and fearful as a callow boy about the whole thing. Nothing of his herdsman’s life would have been so amusing to the members of the Greenwood Club as this. For Hugh had known women in plenty; he had been an eligible in a circle where eligibles were scarce, and these clubmen thought that his last delusion in regard to them was gone. He had been husband-hunted﻿—and the deer that has been stalked by a cougar no longer sees beauty in the lights of its eyes! But now his old arrogance and sophistication had fallen away from him. He searched frantically and in vain for qualities within himself by which he might hope to deserve this girl’s love.
-
-===Chinese===
-爱丽丝一身孩子气，天真直率，朴实到十分。有时他们绕着营火追逐嬉闹，像一对孩子。他们吃一顿饭也欢天喜地，互诉天大的秘密，在夜的神秘里心头发麻、周身颤动。她做事时那副干脆利落、就事论事的做派，让这个男人欢喜得无以言表。她像开在她四周的山花一样洁净、芬芳、未被玷污——却又全然能够照顾自己。她在羊群旁扎营过夜时，手枪总搁在伸手可及的地方。而恰恰是休在她身上如此钟爱的那些想法，偏偏又让他的夜晚充满惊惧。
-
-这自然是荒唐的——可恋人的念头本来就常常荒唐。他确确实实爱着她，以他苏醒的生命全部的赤诚，以一种与日俱增、令人屏息的爱——这爱自然得如同活着本身。能够怀疑这一事实的关口，早已过去了。如今他甚至不再诧异，自己竟会来到这些山国、爱上一个山里的姑娘。这似乎本就是他无可逃避的命运。
-
-而在这一切上头，他谦卑而胆怯，像个乳臭未干的毛头小子。他的牧人生活里，再没有哪一桩会比这更叫格林伍德俱乐部的会员们觉得好笑了。因为休结识过的女人多得很；在一个合适婿选稀缺的圈子里，他曾是个抢手的适婚男子，这些会员们都以为，他对女人最后的一点痴念早已消尽。他曾遭人猎婿——被美洲狮悄悄跟踪过的鹿，再也不会觉得那双眼睛里的光有多少美了！可如今，他旧日的傲慢与世故都已从他身上剥落。他发狂似的在自己身上搜寻种种品质，指望凭它们配得上这姑娘的爱，却一无所获。
-
-===Original===
-Had he not been a waster, a slacker from the works of men? Had he anything in general or particular because of which he might expect a girl to love him? The things on which he used to pride himself had been suddenly revealed as so much dust in his hands﻿—inherited wealth, social distinction, an influential ancestry. Here, he rightly concluded, these three things were not worth the powder to blow them up. He did remember, with some pride, that he had a certain amount of physical strength. Already that had been of use to Alice, and the time might come wherein it would be of use again. He was a fairly able sheepman, and he had already earned over a hundred dollars. But he felt like a peasant, offering his heart to the queen of the realm. It got down to a serious matter that as yet he did not feel that he had justified his own existence, that he had established himself in the great world of men and toil, and that he had not yet been purged by the fires of trial and stress, and redeemed in battle.
-
-He mourned her when she left to bring supplies, and welcomed her with the abandon of a child when she came back to him. In the early nights, in the fire’s glow, dreams of her were ever with him, filling him with strange, happy glowings and warm little quivers of delight. But his love for her did not make him forget his sheep. The great test by which his metal was tried lay in his degree of success as herder of the flocks.
-
-Never did he get away from a haunting feeling that here﻿—beside the white sheep﻿—he was face to face with life at last. Here, not in his cities, were the realities, the essentials of life: the feeding flock, the shelter, the circle of firelight into which the powers of the wilderness dared not stalk. Fresh and fresh he felt the age-old appeal of the soil, the love of the throbbing earth, the inner warmth, an undying and wondrous communion with nature. He waged his war against the forces of the wild, and the sense of destiny fulfilled was ever with him. And why not﻿—for were men strangers to the sheep? Could their ancient acquaintance be forgotten in a few little centuries of exile in cities? Had they not been out﻿—through the long course of the ages﻿—under the same stars, felt the same winds, endured the same dangers? In the first dawn of civilization, dim and far away through the mists of the past, the herdsman cared for his sheep in the green pastures﻿—and it was in the blood.
-
-===Chinese===
-难道他不曾是个虚掷光阴的浪子、一个逃避人间劳作的懒汉？无论笼统还是具体，他可有哪一样东西，是能指望姑娘因此爱上他的？他从前引以为傲的那些东西，忽然显了原形，不过是他掌中的一把尘土——继承来的财富、社交场上的地位、有势力的门第。在这里，他断得不差：这三样东西，连把它们炸掉的火药钱都不值。他倒确实记得，并且带着几分自豪：自己有一把子气力。这气力已经帮过爱丽丝的忙，日后或许还会再派上用场。他也算得一个相当能干的羊主，而且已经挣下了一百多块钱。可他觉得自己像个庄稼汉，把心捧给这国度的女王。归根结底，事情严重在这里：他至今不觉得自己已经证明了自身存在的理由，不觉得自己已经在人间劳作的大世界里立住了脚，也不觉得自己已经受过了磨难与重压之火的淬炼、在战斗中赎回了自身。
-
-她动身去驮运给养时，他黯然神伤；她回到他身边时，他又像个孩子似的纵情欢喜。初入夜的时分，在火光的红辉里，他的梦里总有她，让他心里充满奇异而幸福的暖光，和一阵阵又暖又微颤的欢喜。可他对她的爱并没有让他忘掉自己的羊。检验他成色的大试炼，就系在他牧放羊群的成功到什么地步上。
-
-有一个感觉他始终摆脱不开，萦绕心头：在这里——在白色羊群的旁边——他终于与生活面对面了。在这里，而不是在他那些城市里，才有着生活的真实与根本：觅食的羊群，栖身之所，荒野的势力不敢贸然踏进的那一圈火光。泥土那古老的召唤，他一回又一回感到新鲜；对这搏动的大地的爱，那内在的暖意，那与自然的一场不灭而奇妙的交融。他向荒野的力量开战，而使命得偿的感觉总伴随着他。为什么不呢——难道人与羊是素不相识的陌路吗？短短几个流放在城市里的世纪，就能把他们古老的交谊忘个干净吗？在漫长岁月的整个进程中，他们岂不曾在同一片星空下露宿、吹过同样的风、熬过同样的凶险？在文明的最初曙光里——隔着往昔的重重迷雾，朦胧而遥远——牧人就在青青牧场上看守自己的羊——而这一切，本就镌刻在血脉里。
-
-===Original===
-Sometimes this old acquaintance was recalled to Hugh in dreams. There was one dream in particular that came to him night after night. It never seemed to vary, and its spell always endured a few moments after wakening. So real it was, so vivid, it was almost as if it had been some actual experience in his own life, rather than a remembered vista from the immeasurable past. He always seemed to be sitting, half-dozing, before a fire﻿—a fire not greatly different from that which burned before him in reality. It was always so red, so cheering, that the love of it seemed to shiver his heart to pieces. The forest always stretched about him, silent, mysterious, sinister past all words. And there were always the sheep.
-
-Always, in his dream, he guarded the sheep. It was a matter of life itself. And Death was always waiting for him the instant he relaxed his vigilance. It was not an easy passing, a swift crossing to a happy, bright, quiet land from which he might return and whisper in the night. It was always darkness and cold and pain, and most of all it was fear. The sheep were white in the same moon, the same stars were in the sky. But the tent was absent. Such a thing was without his bourn of thought. In the darkness he dared not leave the fire to seek shelter from the rain. And as he dozed he sat in a somewhat different position﻿—usually leaning forward, his hands locked behind his head. And in the summer nights the hair on his arms drained off the rain.
-
-Shep was still beside him, and the communion between them was even more close than in life. They seemed almost like brothers, rather than master and servant. A peace that was almost rapture abided in their companionship. And it was necessary that Shep remain awake while he himself dozed. But the dog’s outline was vaguely different. The ears were always pointed and erect, the tail was not so lifted, and sometimes when Hugh caught a sudden glimpse of him out of the corner of his eye, a swift wave of icy terror swept over him. The dog was like Cry-in-the-night﻿—that was it! He was gray and white-fanged just like the wolves themselves.
-
-===Chinese===
-有时，这场古老的交谊会在梦里被唤醒，回到休的心头。有一个梦尤其特别，一夜又一夜地来找他。它仿佛从不改变，而它的魔力在醒来之后总要持续片刻。它那么真实，那么鲜明，几乎像是他自家生平的一段实历，而不是从无可计量的往昔里记起的一片远景。他总像是半睡半醒地坐在一堆火前——那火同他现实中面前烧着的并没有多大分别。它总是那么红，那么暖人心，对它的爱几乎要把他的心抖成碎片。森林总在他四周铺展，寂静、神秘、阴凶得言语无法形容。而羊群总在那里。
-
-在梦里，他永远在看守羊群。这是性命本身的事。死神永远守候着，只等他一松懈。那不是一场轻松的离世，不是一渡便到一片光明、快乐、安静的国土、还能回来在夜里低语。那永远是黑暗、寒冷和痛苦，而最厉害的是恐惧。月亮还是那个月亮，羊群照样洁白；天上还是那些星星。可是没有帐篷。这样的东西，出离了他所思所想的疆界。黑暗里他不敢离开火去寻个避雨的地方。打盹的时候，他坐的姿势也有些两样——通常是身子前倾，双手交锁在脑后。夏天的夜里，臂膀上的毛发淌着雨水。
-
-谢普仍在身边，他们之间的交融比在现实里还要亲近。他们几乎像一对兄弟，而不是一主一仆。一种近乎狂喜的安宁，栖留在他们的伙伴情谊中。而且在他自己打盹时，谢普必须醒着。只是那狗的轮廓隐隐有些不同。耳朵总是尖尖竖立，尾巴扬得不那么高，有时休的眼角忽然扫到它，一阵冰冷的恐怖便猛地掠过全身。那狗像夜嗥——对了，正是这样！它一身灰毛、一口白牙，跟狼本身一模一样。
-
-===Original===
-Even the wind﻿—the air﻿—was different. It was full of smells that stirred the flesh, and hushed little sounds to freeze the blood with dread. It was vibrant and shuddering and alive, and the world had not yet begun to grow old. And he always felt an overwhelming pride in his own strength. His arms﻿—curiously long and quite black with hair﻿—could crush the ribs of Cry-in-the-night like an eggshell. His chest was huge, his legs were knotted and gigantic, and when he saw his reflection in the water of the spring, the hairy growth was long and matted about his throat. And clearest of all the dream was the ring of deadly shadows that ever encroached upon the space of firelight, and the strange twin lights that ever glowed from their depths.
-
-Two and two, everywhere he looked. They always glowed hungrily, and their watch was never done. Curious blue-green and yellow disks of fire, close together and glowing ever in the darkness. Sometimes he would open his lips and shout﻿—and for an instant they would draw back. They were afraid of that wild cry of his, but they were more afraid of the flint dagger that lay at his side. Ah, they died quickly﻿—with a scream and a howl﻿—when the Death Flint went into them. It was a good thing to see, but it also filled the heart with fear. He laughed and exulted when he remembered how it was even quicker in its stroke than the leap of a wolf.﻿—But most of all the watchful circle feared the camp fire. They could not rub the wood and strike the flame: in this he was master, ruler and monarch of the earth! Cry-in-the-night might kill him in a fair fight, but still he could not build a fire. The dreamer always felt a great wave of exultation.
-
-One night he dreamed that the fire burned almost down, and the circle drew close. He wakened from his doze and shouted at them none too soon. And a strange, wild cry from his own lips wakened Hugh, in the sheep camp of the twentieth century, from his dream. He had cried out in his sleep﻿—a hoarse, wild, savage cry that left him curiously awed. And the coyote that had crept close to the flank of the flock slipped quickly back into the forest.
-
-===Chinese===
-连风——连空气——都不一样了。它满是搅动血肉的气味，满是压低了嗓子的细响，听得人血液冻僵、心头发怵。它震颤着、悸动着、活着，世界还没有开始变老。他也永远为自己的气力感到一种压倒一切的自豪。他的手臂——长得古怪，覆着乌黑的毛——能像捏碎蛋壳一样捏碎夜嗥的肋骨。他胸膛宽阔巨大，双腿虬结而魁伟，等他在泉水里照见自己的倒影，喉咙四周的须发又长又乱，纠结成毡。而整个梦里最清晰分明的，是那一圈步步侵占火光之地的致命黑影，和从黑影深处永远亮着的、奇怪的一对对光点。
-
-两个两个，他望到哪儿都是。它们永远饿灼灼地亮着，它们的守望永无了时。奇异的蓝绿色和黄色的火盘，紧紧相挨，在黑暗里永远发亮。有时他张开嘴唇一吼——刹那间它们便退开去。它们怕他那一声野性的吼叫，可它们更怕躺在他身边的那柄燧石匕首。啊，死亡燧石（Death Flint）扎进它们身体的时候，它们死得多快——一声尖叫、一声嗥叫。看着是件痛快事，可它也叫人心里充满恐惧。想起它出手比狼的扑跃还要快上一线，他便大笑，便欢腾。——可那一圈守望者最怕的还是营火。它们不会钻木，不会引火：单在这一桩上，他是大地的主人、主宰和君王！夜嗥在堂堂正正的搏斗里兴许杀得了他，可它还是生不起一堆火。做梦的人总感到一阵巨大的欢腾浪头。
-
-一天夜里，他梦见火几乎烧尽了，那一圈黑影逼了上来。他从瞌睡里醒来，朝它们喝了一声，再晚一步就来不及了。而正是他自己唇间发出的这一声奇异、狂野的喊叫，把二十世纪牧羊营里的休从梦中惊醒了。他在睡梦里喊出了声——一声嘶哑、狂野、蛮荒的喊叫，过后连他自己都莫名地生出敬畏。那只早已悄悄蹭近羊群侧翼的郊狼，一溜烟缩回了森林。
-
-===Original===
-Hugh got up, stood a moment in the gleam of the late September moon, then piled more wood upon the fire. The circle of twin lights was a reality tonight. The days of drought had brought ever more of the wild hunters about his flock, and almost anywhere he looked he saw their luminous eyes, two by two, as they waited in the darkness. He glanced down﻿—but a rifle, not a dagger of flint, lay at his side. He looked out over the flock, instinctively counting up his markers. Most of the sheep were asleep, but one﻿—the greatest of them all﻿—stood erect, with lowered horns, as if on guard. It was Spot the yearling ram, and his horns looked oddly large in the soft light of the moon.
-
-“Spot, old boy,” the man said, “I believe you’ve got memories too. I believe you’ve been dreaming﻿—just as I have.”
-
-===Chinese===
-休站起身，在九月下旬的月光里立了片刻，然后往火里添了些柴。那一圈成对的亮光，今晚是确确实实的现实了。干旱的日子把他羊群四周引来的荒野猎手越来越多，几乎无论朝哪儿望，他都能看见它们在黑暗里守望的一双双发亮的眼睛。他往下一瞥——身边躺着的，是一支步枪，不是一柄燧石匕首。他望向羊群，本能地清点起他的记号羊。羊多半睡了，唯有一只——它们全体中最雄伟的一只——笔直站立着，垂着双角，像在守夜。那是那头一岁公羊斑点，在柔和的月光下，它的角看上去出奇地大。
-
-「斑点，老伙计，」男人说，「我相信你也有记忆。我相信你也一直在做梦——跟我一样。」
-
 ## XV / 第十五章
 
 ===Original===
@@ -2989,6 +2907,88 @@ But Hugh was not entirely forgotten. Even now the Old Colonel sat in his chair i
 这些山里没有人工的灯火闪烁。休所熟识的，倒是古时仰观天象、求一个征兆的牧人们认识的那种光——星辰的安宁与月亮的辉煌。唯一的言语，是他和牧羊犬之间的交谈，是羊群的咩诉，是他四周森林的种种嗓音。人群远了，欢宴终于被认出不过是它们本来的面目——一场场幻梦；顶替它们的，是寂静，是内在的安宁，是征服之乐，还有那在高峰阴影下觅食的雪白羊群。他遥远而孤独，可他心满意足。
 
 可休并没有被完全忘掉。就在此刻，老上校正坐在休憩室自己的椅子里，那条工厂打结的领带歪斜在衣领上，双手交叠，目光越过四周铺展开去的城市，望向更远处。而至少在他眼里，休还是一个真实的存在。哪怕他已经死了——在那遥远的落基山里，某场大磨难中送了命——他在上校眼中，也比从前任何时候更鲜活、更有生气。他是赢了，还是败了？他是挺立着，还是倒下了？他是从此沉沦了，还是此时此刻，正洗心革面、脱胎换骨地坐在勇士之地（Land of Mighty Men）的营火旁？
+
+## XIX / 第十九章
+
+===Original===
+Beyond all other joys and compensations for these three months in Smoky Land, there remained﻿—a subject for humble thanks to the skies﻿—the comradeship of Alice. Every day it made the struggle more worth while, his happiness more complete.
+
+She made periodical trips to his camps, bringing food for himself and salt for his sheep, and assisting him as he moved the flock from range to range. He counted the days of her absence, and the nights that she sat beside his fire simply opened a new world to him. They had a thousand things to tell each other: Hugh’s little victories over coyotes and cougars, the new tricks of Spot the flock leader, some little faithfulness on the part of Shep, the dog, and their exultation at the passing of the days. For if they passed the present month in safety, if Fargo and his gang did not rout them before October first, the victory was won.
+
+She cooked his meals and mended some of the holes in his soiled clothing, and her laugh rang with the bells of fairyland over their silent camp. They had serious moments in which﻿—with far-reaching intimacy﻿—they told each other their own secret thoughts and philosophies of life﻿—sober talk such as was never heard in the rooms of the Greenwood Club. For the first time in his life Hugh had really known self-expression. The inmost springs of his nature flowed forth. And he was constantly amazed and delighted by the girl’s ideas and points of view. There was nothing particularly modern about them. In fact, Hugh thought that they had passed from the earth in his grandmother’s time. Of course they were trite, perhaps they could have been proven ridiculous by the logic of a realist, and the only reason she had for them was the impulse of her own conscience; yet Hugh found himself staring at her as if she were a being from another planet. But Hugh’s amazement was due to his own lack of knowledge of the heart of humanity. He would have been surprised to know that ninety out of every hundred girls, east and west and south and north, had the same illogical conscience, the same high heart, the same ideals. Although he would have tumbled over backward if anyone had told him so, Hugh just hadn’t been around. He had known but one little circle, and heretofore he hadn’t been able to see outside it.
+
+===Chinese===
+在烟之乡这三个月里，一切欢愉与报偿之外，还留存着一桩值得向上天谦卑致谢的事——爱丽丝的情谊。它让这场奋斗日日更值得，让他的幸福日日更圆满。
+
+她隔一阵子就往他的营地跑一趟，给他自己捎来吃食，给他的羊捎来盐，还在他把羊群从一片草场转移到另一片草场时搭上一把。她不在的日子，他一天天数着过；而她坐在他火边的那些夜晚，简直给他打开了一个新世界。他们有千言万语要彼此倾诉：休对郊狼和美洲狮的小小胜仗，领头羊斑点玩出的新花样，牧羊犬谢普（Shep）的某桩小小的忠勤，还有他们对时日一天天过去的欢欣。因为只要这个月平安度过，只要法戈和他那伙人没能在十月一日之前把他们撵走，胜利便到手了。
+
+她替他做饭，替他把脏衣服上的破洞缝上几个，她的笑声像仙境的银铃，在他们寂静的营地上空回响。他们也有郑重其事的时刻——彼此怀着深彻的亲密，吐露各自心底的秘密念头和人生哲学——那是格林伍德俱乐部的房间里从来听不到的正经谈话。有生以来，休头一回真正尝到了畅所欲言的滋味。他天性最深处的心泉奔涌而出。而姑娘的种种想法和见解，又时时让他惊异、让他欣喜。这些想法毫无特别新潮的地方。事实上，休觉得它们早在她祖母的时代就已从世上绝迹了。它们当然陈腐，或许用现实主义者的逻辑一推敲，就能证明荒唐，而她信奉它们的唯一理由，不过是自己良心的驱使；然而休发觉自己直勾勾地盯着她，仿佛她是另一个星球上来的生灵。其实，休的惊异只怪他自己不了解人类的心。他若知道东西南北、每一百个姑娘里有九十个都怀着同样不合逻辑的良心、同样高昂的心气、同样的理想，准会大吃一惊。虽然谁要是这么告诉他，他准会仰面跌个跟头，可休实在是没见过世面。他只认识过一个小小的圈子，而且直到如今，他也始终没能望到圈子外面去。
+
+===Original===
+Alice was girlish, spontaneous, unaffected to the last degree. Sometimes they romped and raced like children about their camp fire. They exulted over their meals, they told high secrets, they tingled and thrilled in the mystery of the nights. She had a businesslike, matter-of-fact way in going about her tasks that delighted the man past words. She was as clean and sweet and unspoiled as the mountain flowers that grew about her﻿—but wholly able to take care of herself. As she camped beside the flocks her pistol was always in reach of her hand. And the very ideas that Hugh so loved in her simply filled his nights with horror.
+
+Of course it was ridiculous﻿—but the thoughts of lovers often are. And he did love her, with all the earnestness of his wakened being, with a growing, breathless love that seemed natural as living. The point was passed, long ago, wherein he could doubt that fact. And now he didn’t even have self-wonder that he should have come to these mountain realms and loved a mountain girl. It seemed simply his own inevitable destiny.
+
+And he was humble and fearful as a callow boy about the whole thing. Nothing of his herdsman’s life would have been so amusing to the members of the Greenwood Club as this. For Hugh had known women in plenty; he had been an eligible in a circle where eligibles were scarce, and these clubmen thought that his last delusion in regard to them was gone. He had been husband-hunted﻿—and the deer that has been stalked by a cougar no longer sees beauty in the lights of its eyes! But now his old arrogance and sophistication had fallen away from him. He searched frantically and in vain for qualities within himself by which he might hope to deserve this girl’s love.
+
+===Chinese===
+爱丽丝一身孩子气，天真直率，朴实到十分。有时他们绕着营火追逐嬉闹，像一对孩子。他们吃一顿饭也欢天喜地，互诉天大的秘密，在夜的神秘里心头发麻、周身颤动。她做事时那副干脆利落、就事论事的做派，让这个男人欢喜得无以言表。她像开在她四周的山花一样洁净、芬芳、未被玷污——却又全然能够照顾自己。她在羊群旁扎营过夜时，手枪总搁在伸手可及的地方。而恰恰是休在她身上如此钟爱的那些想法，偏偏又让他的夜晚充满惊惧。
+
+这自然是荒唐的——可恋人的念头本来就常常荒唐。他确确实实爱着她，以他苏醒的生命全部的赤诚，以一种与日俱增、令人屏息的爱——这爱自然得如同活着本身。能够怀疑这一事实的关口，早已过去了。如今他甚至不再诧异，自己竟会来到这些山国、爱上一个山里的姑娘。这似乎本就是他无可逃避的命运。
+
+而在这一切上头，他谦卑而胆怯，像个乳臭未干的毛头小子。他的牧人生活里，再没有哪一桩会比这更叫格林伍德俱乐部的会员们觉得好笑了。因为休结识过的女人多得很；在一个合适婿选稀缺的圈子里，他曾是个抢手的适婚男子，这些会员们都以为，他对女人最后的一点痴念早已消尽。他曾遭人猎婿——被美洲狮悄悄跟踪过的鹿，再也不会觉得那双眼睛里的光有多少美了！可如今，他旧日的傲慢与世故都已从他身上剥落。他发狂似的在自己身上搜寻种种品质，指望凭它们配得上这姑娘的爱，却一无所获。
+
+===Original===
+Had he not been a waster, a slacker from the works of men? Had he anything in general or particular because of which he might expect a girl to love him? The things on which he used to pride himself had been suddenly revealed as so much dust in his hands﻿—inherited wealth, social distinction, an influential ancestry. Here, he rightly concluded, these three things were not worth the powder to blow them up. He did remember, with some pride, that he had a certain amount of physical strength. Already that had been of use to Alice, and the time might come wherein it would be of use again. He was a fairly able sheepman, and he had already earned over a hundred dollars. But he felt like a peasant, offering his heart to the queen of the realm. It got down to a serious matter that as yet he did not feel that he had justified his own existence, that he had established himself in the great world of men and toil, and that he had not yet been purged by the fires of trial and stress, and redeemed in battle.
+
+He mourned her when she left to bring supplies, and welcomed her with the abandon of a child when she came back to him. In the early nights, in the fire’s glow, dreams of her were ever with him, filling him with strange, happy glowings and warm little quivers of delight. But his love for her did not make him forget his sheep. The great test by which his metal was tried lay in his degree of success as herder of the flocks.
+
+Never did he get away from a haunting feeling that here﻿—beside the white sheep﻿—he was face to face with life at last. Here, not in his cities, were the realities, the essentials of life: the feeding flock, the shelter, the circle of firelight into which the powers of the wilderness dared not stalk. Fresh and fresh he felt the age-old appeal of the soil, the love of the throbbing earth, the inner warmth, an undying and wondrous communion with nature. He waged his war against the forces of the wild, and the sense of destiny fulfilled was ever with him. And why not﻿—for were men strangers to the sheep? Could their ancient acquaintance be forgotten in a few little centuries of exile in cities? Had they not been out﻿—through the long course of the ages﻿—under the same stars, felt the same winds, endured the same dangers? In the first dawn of civilization, dim and far away through the mists of the past, the herdsman cared for his sheep in the green pastures﻿—and it was in the blood.
+
+===Chinese===
+难道他不曾是个虚掷光阴的浪子、一个逃避人间劳作的懒汉？无论笼统还是具体，他可有哪一样东西，是能指望姑娘因此爱上他的？他从前引以为傲的那些东西，忽然显了原形，不过是他掌中的一把尘土——继承来的财富、社交场上的地位、有势力的门第。在这里，他断得不差：这三样东西，连把它们炸掉的火药钱都不值。他倒确实记得，并且带着几分自豪：自己有一把子气力。这气力已经帮过爱丽丝的忙，日后或许还会再派上用场。他也算得一个相当能干的羊主，而且已经挣下了一百多块钱。可他觉得自己像个庄稼汉，把心捧给这国度的女王。归根结底，事情严重在这里：他至今不觉得自己已经证明了自身存在的理由，不觉得自己已经在人间劳作的大世界里立住了脚，也不觉得自己已经受过了磨难与重压之火的淬炼、在战斗中赎回了自身。
+
+她动身去驮运给养时，他黯然神伤；她回到他身边时，他又像个孩子似的纵情欢喜。初入夜的时分，在火光的红辉里，他的梦里总有她，让他心里充满奇异而幸福的暖光，和一阵阵又暖又微颤的欢喜。可他对她的爱并没有让他忘掉自己的羊。检验他成色的大试炼，就系在他牧放羊群的成功到什么地步上。
+
+有一个感觉他始终摆脱不开，萦绕心头：在这里——在白色羊群的旁边——他终于与生活面对面了。在这里，而不是在他那些城市里，才有着生活的真实与根本：觅食的羊群，栖身之所，荒野的势力不敢贸然踏进的那一圈火光。泥土那古老的召唤，他一回又一回感到新鲜；对这搏动的大地的爱，那内在的暖意，那与自然的一场不灭而奇妙的交融。他向荒野的力量开战，而使命得偿的感觉总伴随着他。为什么不呢——难道人与羊是素不相识的陌路吗？短短几个流放在城市里的世纪，就能把他们古老的交谊忘个干净吗？在漫长岁月的整个进程中，他们岂不曾在同一片星空下露宿、吹过同样的风、熬过同样的凶险？在文明的最初曙光里——隔着往昔的重重迷雾，朦胧而遥远——牧人就在青青牧场上看守自己的羊——而这一切，本就镌刻在血脉里。
+
+===Original===
+Sometimes this old acquaintance was recalled to Hugh in dreams. There was one dream in particular that came to him night after night. It never seemed to vary, and its spell always endured a few moments after wakening. So real it was, so vivid, it was almost as if it had been some actual experience in his own life, rather than a remembered vista from the immeasurable past. He always seemed to be sitting, half-dozing, before a fire﻿—a fire not greatly different from that which burned before him in reality. It was always so red, so cheering, that the love of it seemed to shiver his heart to pieces. The forest always stretched about him, silent, mysterious, sinister past all words. And there were always the sheep.
+
+Always, in his dream, he guarded the sheep. It was a matter of life itself. And Death was always waiting for him the instant he relaxed his vigilance. It was not an easy passing, a swift crossing to a happy, bright, quiet land from which he might return and whisper in the night. It was always darkness and cold and pain, and most of all it was fear. The sheep were white in the same moon, the same stars were in the sky. But the tent was absent. Such a thing was without his bourn of thought. In the darkness he dared not leave the fire to seek shelter from the rain. And as he dozed he sat in a somewhat different position﻿—usually leaning forward, his hands locked behind his head. And in the summer nights the hair on his arms drained off the rain.
+
+Shep was still beside him, and the communion between them was even more close than in life. They seemed almost like brothers, rather than master and servant. A peace that was almost rapture abided in their companionship. And it was necessary that Shep remain awake while he himself dozed. But the dog’s outline was vaguely different. The ears were always pointed and erect, the tail was not so lifted, and sometimes when Hugh caught a sudden glimpse of him out of the corner of his eye, a swift wave of icy terror swept over him. The dog was like Cry-in-the-night﻿—that was it! He was gray and white-fanged just like the wolves themselves.
+
+===Chinese===
+有时，这场古老的交谊会在梦里被唤醒，回到休的心头。有一个梦尤其特别，一夜又一夜地来找他。它仿佛从不改变，而它的魔力在醒来之后总要持续片刻。它那么真实，那么鲜明，几乎像是他自家生平的一段实历，而不是从无可计量的往昔里记起的一片远景。他总像是半睡半醒地坐在一堆火前——那火同他现实中面前烧着的并没有多大分别。它总是那么红，那么暖人心，对它的爱几乎要把他的心抖成碎片。森林总在他四周铺展，寂静、神秘、阴凶得言语无法形容。而羊群总在那里。
+
+在梦里，他永远在看守羊群。这是性命本身的事。死神永远守候着，只等他一松懈。那不是一场轻松的离世，不是一渡便到一片光明、快乐、安静的国土、还能回来在夜里低语。那永远是黑暗、寒冷和痛苦，而最厉害的是恐惧。月亮还是那个月亮，羊群照样洁白；天上还是那些星星。可是没有帐篷。这样的东西，出离了他所思所想的疆界。黑暗里他不敢离开火去寻个避雨的地方。打盹的时候，他坐的姿势也有些两样——通常是身子前倾，双手交锁在脑后。夏天的夜里，臂膀上的毛发淌着雨水。
+
+谢普仍在身边，他们之间的交融比在现实里还要亲近。他们几乎像一对兄弟，而不是一主一仆。一种近乎狂喜的安宁，栖留在他们的伙伴情谊中。而且在他自己打盹时，谢普必须醒着。只是那狗的轮廓隐隐有些不同。耳朵总是尖尖竖立，尾巴扬得不那么高，有时休的眼角忽然扫到它，一阵冰冷的恐怖便猛地掠过全身。那狗像夜嗥——对了，正是这样！它一身灰毛、一口白牙，跟狼本身一模一样。
+
+===Original===
+Even the wind﻿—the air﻿—was different. It was full of smells that stirred the flesh, and hushed little sounds to freeze the blood with dread. It was vibrant and shuddering and alive, and the world had not yet begun to grow old. And he always felt an overwhelming pride in his own strength. His arms﻿—curiously long and quite black with hair﻿—could crush the ribs of Cry-in-the-night like an eggshell. His chest was huge, his legs were knotted and gigantic, and when he saw his reflection in the water of the spring, the hairy growth was long and matted about his throat. And clearest of all the dream was the ring of deadly shadows that ever encroached upon the space of firelight, and the strange twin lights that ever glowed from their depths.
+
+Two and two, everywhere he looked. They always glowed hungrily, and their watch was never done. Curious blue-green and yellow disks of fire, close together and glowing ever in the darkness. Sometimes he would open his lips and shout﻿—and for an instant they would draw back. They were afraid of that wild cry of his, but they were more afraid of the flint dagger that lay at his side. Ah, they died quickly﻿—with a scream and a howl﻿—when the Death Flint went into them. It was a good thing to see, but it also filled the heart with fear. He laughed and exulted when he remembered how it was even quicker in its stroke than the leap of a wolf.﻿—But most of all the watchful circle feared the camp fire. They could not rub the wood and strike the flame: in this he was master, ruler and monarch of the earth! Cry-in-the-night might kill him in a fair fight, but still he could not build a fire. The dreamer always felt a great wave of exultation.
+
+One night he dreamed that the fire burned almost down, and the circle drew close. He wakened from his doze and shouted at them none too soon. And a strange, wild cry from his own lips wakened Hugh, in the sheep camp of the twentieth century, from his dream. He had cried out in his sleep﻿—a hoarse, wild, savage cry that left him curiously awed. And the coyote that had crept close to the flank of the flock slipped quickly back into the forest.
+
+===Chinese===
+连风——连空气——都不一样了。它满是搅动血肉的气味，满是压低了嗓子的细响，听得人血液冻僵、心头发怵。它震颤着、悸动着、活着，世界还没有开始变老。他也永远为自己的气力感到一种压倒一切的自豪。他的手臂——长得古怪，覆着乌黑的毛——能像捏碎蛋壳一样捏碎夜嗥的肋骨。他胸膛宽阔巨大，双腿虬结而魁伟，等他在泉水里照见自己的倒影，喉咙四周的须发又长又乱，纠结成毡。而整个梦里最清晰分明的，是那一圈步步侵占火光之地的致命黑影，和从黑影深处永远亮着的、奇怪的一对对光点。
+
+两个两个，他望到哪儿都是。它们永远饿灼灼地亮着，它们的守望永无了时。奇异的蓝绿色和黄色的火盘，紧紧相挨，在黑暗里永远发亮。有时他张开嘴唇一吼——刹那间它们便退开去。它们怕他那一声野性的吼叫，可它们更怕躺在他身边的那柄燧石匕首。啊，死亡燧石（Death Flint）扎进它们身体的时候，它们死得多快——一声尖叫、一声嗥叫。看着是件痛快事，可它也叫人心里充满恐惧。想起它出手比狼的扑跃还要快上一线，他便大笑，便欢腾。——可那一圈守望者最怕的还是营火。它们不会钻木，不会引火：单在这一桩上，他是大地的主人、主宰和君王！夜嗥在堂堂正正的搏斗里兴许杀得了他，可它还是生不起一堆火。做梦的人总感到一阵巨大的欢腾浪头。
+
+一天夜里，他梦见火几乎烧尽了，那一圈黑影逼了上来。他从瞌睡里醒来，朝它们喝了一声，再晚一步就来不及了。而正是他自己唇间发出的这一声奇异、狂野的喊叫，把二十世纪牧羊营里的休从梦中惊醒了。他在睡梦里喊出了声——一声嘶哑、狂野、蛮荒的喊叫，过后连他自己都莫名地生出敬畏。那只早已悄悄蹭近羊群侧翼的郊狼，一溜烟缩回了森林。
+
+===Original===
+Hugh got up, stood a moment in the gleam of the late September moon, then piled more wood upon the fire. The circle of twin lights was a reality tonight. The days of drought had brought ever more of the wild hunters about his flock, and almost anywhere he looked he saw their luminous eyes, two by two, as they waited in the darkness. He glanced down﻿—but a rifle, not a dagger of flint, lay at his side. He looked out over the flock, instinctively counting up his markers. Most of the sheep were asleep, but one﻿—the greatest of them all﻿—stood erect, with lowered horns, as if on guard. It was Spot the yearling ram, and his horns looked oddly large in the soft light of the moon.
+
+“Spot, old boy,” the man said, “I believe you’ve got memories too. I believe you’ve been dreaming﻿—just as I have.”
+
+===Chinese===
+休站起身，在九月下旬的月光里立了片刻，然后往火里添了些柴。那一圈成对的亮光，今晚是确确实实的现实了。干旱的日子把他羊群四周引来的荒野猎手越来越多，几乎无论朝哪儿望，他都能看见它们在黑暗里守望的一双双发亮的眼睛。他往下一瞥——身边躺着的，是一支步枪，不是一柄燧石匕首。他望向羊群，本能地清点起他的记号羊。羊多半睡了，唯有一只——它们全体中最雄伟的一只——笔直站立着，垂着双角，像在守夜。那是那头一岁公羊斑点，在柔和的月光下，它的角看上去出奇地大。
+
+「斑点，老伙计，」男人说，「我相信你也有记忆。我相信你也一直在做梦——跟我一样。」
 
 ## XX / 第二十章
 
@@ -3561,164 +3561,6 @@ He signaled to the girl, then motioned toward it. He watched her face, and a gre
 
 「走不过去了，」他简单地说。「前面也起了火。」
 
-## XXIX / 第二十九章
-
-===Original===
-
-Almost in a breath Shep’s ferocity passed away. He eyed the still form for a sign of life, but quickly the fierce yellow lights died from his eyes. The avenger, the remorseless slayer was gone, and just the shepherd, rare comrade and fellow guardian of the flocks, remained. His tail wagged in friendship, the stiff hairs began to lie down at the animal’s shoulders. And he looked up in inarticulate appeal to the girl’s face.
-
-“It’s no use, old boy,” the girl told him. “I’m tied fast and I can’t go with you. And﻿—yes﻿—the fire is coming.”
-
-She told the truth. It had still a long way to go before it encompassed the floor of the draw, but it was steadily, remorselessly drawing nearer. The dog whined softly.
-
-===Chinese===
-
-几乎只在一呼一吸之间，谢普的凶猛便消散了。他端详着那具纹丝不动的躯体，想寻出一丝生命的迹象，但他眼中那凶恶的黄光很快便黯淡熄灭了。复仇者，那个无情的杀戮者，已经退去；留下来的只是牧羊犬——羊群难得的伙伴、并肩的守护者。他的尾巴友好地摇着，肩上竖起的硬毛开始倒伏下去。他抬起头，向姑娘的脸投去无言的恳求。
-
-「没有用的，老伙计，」姑娘对他说。「我被捆得结结实实，没法跟你走。而且——是啊——火就要烧过来了。」
-
-她说的是实话。大火要烧遍那条山谷的谷底，还有好长一段路，可它正沉稳地、无情地步步逼近。狗轻轻地呜咽起来。
-
-===Original===
-
-The girl shook her head. “I can’t go, old boy,” she repeated. “We’re lost﻿—you and I and your master, too. You’ve helped us all you can.”
-
-The animal seemed to understand. A great, brooding sorrow came into his intelligent eyes. Here was the third of them that had given his all for the sheep, one who had stayed for his work when his swift legs and sure instincts could have saved him from the fire; and when all is said and done, mostly for the same reason that Hugh had stayed with his sheep﻿—because it was the inner law of the breed from which he sprung. He was the shepherd dog, and he had fulfilled his obligation even to the death. Many of his breed before him had done as much. Many would come after﻿—humble, unlauded﻿—and obey to the inevitable end the same laws. The high schemes of the Universe were dimly before her eyes.
-
-The dog barked again, then encircled the tree and licked softly at her hands. It occurred to the girl that she might try to make her position plain to the dog, urging him to bring his master to her aid. Yet she couldn’t gesture with her pinioned arms, and the understanding of Shep did not go out to words alone. She couldn’t write a note to fasten to the dog’s collar. “Help me, Shep,” she pleaded. “Go and get help.” The dog whined again, and she felt his warm tongue at her palm. “Can you hear me, Shep? Can’t you understand?”
-
-===Chinese===
-
-姑娘摇了摇头。「我走不了，老伙计，」她重复道。「我们都完了——你、我，还有你的主人。你能帮的，都已经帮过了。」
-
-这畜生像是听懂了。一种深沉郁结的哀伤浮上了他聪慧的眼睛。这是他们当中第三个为羊群倾尽一切的——凭他飞快的四腿和可靠的直觉，本足以从大火中逃出生天，他却为了职守留了下来；而归根结底，多半与休守着自己的羊群不走出于同一个缘由——因为这是他所出身的那个种群内在的法则。他是牧羊犬，他把自己的义务履行到了以死为止。在他之前，他的许多同类都做到了这一步。在他之后还会有许多——卑微的、无人称颂的——顺从同样的法则，直到无可避免的终点。宇宙那高远的谋划，隐隐约约地展现在她眼前。
-
-狗又叫了一声，接着绕树一圈，轻轻舔着她的手。姑娘忽然想到，或许可以设法让狗明白她的处境，求他把主人带来救她。可她双臂被缚，打不出手势，而谢普的理解又不仅凭言语。她也没法写字条系到狗的项圈上。「帮帮我，谢普，」她恳求道。「去搬救兵。」狗又呜咽起来，她感到他温热的舌头舔在掌心。「你听得见我吗，谢普？你难道不明白吗？」
-
-===Original===
-
-As if in obedience, the dog turned and sped away. But in this last fearful hour she could not make herself accept even this shadow of a hope. Besides, Hugh was probably already dead or hemmed in by the two converging crescents of fire. She found herself wishing that the dog had stayed. He would be company for her in that last awful moment just before the shadow would drop down for good and all. She found herself dreaming that if he had only stayed, perhaps his kindly fangs would play﻿—just one little time﻿—at her throat, saving her from the final agony. He had always understood so well: perhaps he would have helped her cheat those stealing tongues of red that ever crept nearer. She couldn’t reach the pistol at her waist to cheat them herself. At least, she might have partaken of Shep’s own great spirit of strength.
-
-She was alone and afraid at the dark frontier of death. There was no help, no mercy from the flames: the shadows hovered close. She wished she had stayed with Hugh. Death and its agony would not seem so fearful then, in the shelter of his arms. Now his kiss was cold upon her lips; but with their love to sustain them they could have faced bravely their remorseless doom. Smoke drifted around her. Most of it was carried up and away, yet perhaps it would bring merciful unconsciousness before the flames should creep up to her.
-
----
-
-===Chinese===
-
-狗仿佛领命似的，转身飞奔而去。可在这最后可怕的时辰里，她连这一线希望的影子也无法让自己相信。何况休多半已经死了，或者已被两弯正在合拢的新月形火线困死。她发觉自己竟希望狗当初留了下来。在黑暗就此永远降下之前的最后那可怕一刻，他还能陪着她。她发觉自己在痴想：他要是留下来的话，也许他那仁慈的利牙会对她的咽喉——只消小小的一回——施展一咬，救她脱离最后的惨痛。他向来那样善解人意：也许他会帮她瞒过那些悄悄爬近的红色火舌。她自己够不着腰间的手枪，无法亲手瞒过它们。至少，她还能分沾几分谢普自身那种伟大的刚毅之气。
-
-她孤零零一个人，心怀恐惧，立在死亡的黑暗边境上。烈火不给救助，也不施怜悯：黑影已低低压近。她但愿自己当初留在了休的身边。那样，在他怀抱的荫蔽下，死亡及其痛苦便不会显得这般可怕。此刻他的吻在她唇上已经冷却；可若有他们的爱作支撑，他们本可以勇敢地直面那无情的劫数。烟在她四周浮动。大半都被携向上空、携向远处，不过在火舌爬到她身上之前，它或许还会带来一场仁慈的昏迷。
-
----
-
-===Original===
-
-Running at top speed, Shep circled around the flock to Hugh’s side. The man was standing up to receive him. He had seen his speeding form a long way off through the dim clouds of smoke: the only creature that moved in the whole breadth of the forest. The sheep themselves were making no further effort to flee from the flames. Far or near, the wall had encircled them; and they stood as if stricken dead, heads close to the ground.
-
-“Great God, Shep!” the man cried. “Have you come back to see it through with me?”
-
-And a light that had no kinship with the dreadful glare of the fire flashed to the man’s face. Shep was returning to his flocks. He had kept faith, after all. He was only a dog, yet to Hugh his fidelity was a clear, bright shaft of light in an impenetrable darkness. No scales of earth could measure the difference that it made to him.
-
-===Chinese===
-
-谢普撒开全速，绕过羊群，跑到休身旁。那人站起身来迎他。隔着迷蒙的烟霭，他老远就望见了那个飞奔的身影：整片森林幅员之内唯一还在动弹的生灵。羊群自己已不再挣扎着逃离火焰。或远或近，火墙早已围拢了它们；它们站在那里，像被劈死了一般，头紧贴着地面。
-
-「伟大的上帝，谢普！」那人喊道。「你是回来陪我撑到底的吗？」
-
-一道与烈火那可怖凶光毫不相干的光，倏地照上那人的脸。谢普正在回到他的羊群身边。他终究没有背弃信义。他不过是一条狗，可对休来说，他的忠诚是穿不透的黑暗里一道清澈明亮的光柱。人世间没有任何一杆秤，称得出这在他心中的分量。
-
-===Original===
-
-Yet Shep did not come to nestle in his strong arms. Memories were flashing over him, and he remembered a morning, months ago, when one of his wards had been in danger and he himself had been powerless to save. A lamb had fallen into the torrent, and his master had gone quickly to his aid. When he was within a few feet of Hugh he paused, barking, then ran a little way back.
-
-“What is it, Shep?” the man asked. “What do you want me to do?”
-
-The dog barked louder, running forward again and pausing to see if his master followed. Hugh gazed at him with widening eyes. At first it did not even occur to him that Alice was in distress. He supposed that she had fled to safety long since. Yet the dog was frenzied in his eagerness, just as in times past when some beast of prey had menaced one of the sheep. And Hugh remembered that never once had the dog urged him forward without cause.
-
-===Chinese===
-
-然而谢普并没有过来偎进他有力的臂弯。种种记忆在他心头连闪而过，他想起几个月前的一个早晨，他看护的一只羊遭了险，他自己却无力相救。一只羔羊落进了激流，是他的主人火速赶去救了它。离休还有几英尺时，他停住吠叫，随即往回跑了一小段。
-
-「怎么了，谢普？」那人问。「你要我做什么？」
-
-狗叫得更响了，又往前跑，又停下来看主人跟没跟上。休睁大眼睛注视着他。起初，他压根没有想到爱丽丝正身处险境。他以为她早已逃到安全的地方去了。可这狗急得发了狂，正像从前有猛兽威胁到哪只羊时那样。而休记得，这狗从来没有一次无缘无故地催他向前。
-
-===Original===
-
-“What is it, old man?” he cried. “There’s no way out. Let’s stay with the sheep﻿—and see it through.”
-
-But still the animal entreated. The fire raged and roared, burning slowly on the descents, leaping with incredible fury as it mounted the ridges, advancing steadily down the floor of the valley. East, west, south and north﻿—everywhere a wall of flame. There was no way out. Yet he could not doubt the urgency of this appeal. And all at once the instinct came to answer it.
-
-===Chinese===
-
-「怎么了，老伙计？」他喊道。「没有出路了。就跟羊群待在一起吧——咱们撑到底。」
-
-可这畜生还是一个劲儿地恳求。烈火肆虐咆哮，下坡时烧得迟缓，登上山脊便以难以置信的凶猛腾跃而起，沿谷底稳步推进。东、西、南、北——四面八方皆是火焰之墙。没有出路。然而他无法怀疑这恳求中的急迫。而突然之间，应答它的本能油然而生。
-
-===Original===
-
-Perhaps it was because of his abiding faith in the animal’s intelligence, perhaps just that in this final hour he knew that any miracle might come to pass. He sprang up, and he didn’t try to keep up with the dog at a walking pace. He ran from the first step.
-
-The dead logs across the trail, the hills and steeps, the narrow passes between the walls of brush did not check his pace at all. The air surged into his lungs in great sobs, his muscles ached and burned as if the flames had already reached them. He knew﻿—by token of a clear voice within himself﻿—that he was running for a *life*﻿—one that was very dear to him and must be saved at all cost.
-
----
-
-===Chinese===
-
-也许是因为他向来信服这畜生的智慧，也许只是因为在这最后的时辰里，他知道任何奇迹都可能发生。他一跃而起，根本没有打算用步行的速度去跟狗。从迈出第一步起，他就在奔跑。
-
-横在路上的枯木、丘冈与陡坡、灌木墙间狭窄的隘口，全都丝毫迟滞不了他的脚步。空气像一声声呜咽，大股大股地涌进他的肺里；他的肌肉酸痛灼烧，仿佛火焰已经烧到了它们。他知道——凭着他内心一个清晰的声音作证——他是在为一条*性命*而奔跑——一条对他无比珍贵、必须不惜一切代价救下的性命。
-
----
-
-===Original===
-
-Her arms still pinioned, Alice sat waiting for the end. It was hard to be brave in the ever-nearing presence of the flames. If there had been a cheering word from one she loved, one touch of a friendly hand, the moments would not seem so terrible and long. But she was helpless and alone, and all hope of aid was gone.
-
-The way out of the fire trap was irremediably closed. True, there was a territory of large extent behind her not yet burned over, and she knew that if Hugh and his flock still lived they were in that space. In all directions raged the fire, and now the flames had stretched their terrible barrier clear across the little canyon in which she was a prisoner. Even if by some miracle her arms should be freed she could not escape. No human being could pass that flaming wall in front and yet live. Because she was in the deepest part of the canyon, its shadowed mouth where it met the broader canyon of Silver Creek, the fire had not yet burned down to her, but by no thousandth chance could this last little space of forest be spared. A few moments or many: the issue was unmistakable in the end. If the fire continued its present slow advance, perhaps the fevered cycle of her blood might be repeated many times; but at any instant a falling pine top from the flaming forest above might catch the tree against which she was bound and bring the end. There was only one thing left to pray for, now. There was still the fond wish that by some miracle the passing might come swiftly, that her soul might wing its way swift and free, not struggling from a pain-racked body, out of this dreadful land of glaring sky and glaring fire. Perhaps the out trail might be level and easy, after all.
-
-===Chinese===
-
-双臂仍被捆缚着，爱丽丝坐在那里等待终局。在节节逼近的烈火面前，很难强作勇敢。若有一句所爱之人宽慰的话，有一只友好的手抚上一抚，这几刻时光便不会显得如此可怕而漫长。可她无助又孤单，一切获救的希望都已断绝。
-
-这座火牢的出路已无可挽回地封死了。不错，她身后还有一大片未曾烧过的地带，她知道，倘若休和他的羊群还活着，就在那片地方。烈火向四面八方肆虐，此刻火线已把它可怕的屏障，横贯了囚禁她的这条小峡谷。哪怕奇迹降临、她的双臂得到解脱，她也逃不出去。没有任何人能穿过面前那道火焰之墙还活下来。只因她处在峡谷最深的一隅——它汇入银溪那条更宽峡谷的幽暗谷口——火尚未烧到她跟前，可这最后一片小小的林地，绝无千分之一的幸免之机。或迟或早：结局终究毫不含糊。倘若大火照眼下这样缓缓推进，她血脉那狂热的循环或许还能反复许多次；可头顶燃烧的森林里，随时都可能落下一截着火的松梢，砸中她所绑的那棵树，把终局带来。如今只剩一件事可以祈求了。她心里还存着一点痴愿：但愿奇迹出现，让这一遭来得迅疾，让她的灵魂轻捷而自由地振翅飞去——不必从一个痛楚熬煎的躯壳里挣扎而出——飞出这片天光灼灼、烈火灼灼的可怖之地。说不定，出去的那条路，到头来倒是平坦易行的呢。
-
-===Original===
-
-Her thoughts no longer held quite true. Strange fancies swept her; and back of them was the clear, rational, unconfused voice of hope that perhaps these portended an unconsciousness that would spare her the cruelty of the end. The night must be far advanced by now, she thought. Uncounted centuries had come and dragged away since Hugh had pressed his lips to hers and she had ridden into the greenwood. The heat of the fire above her grew steadily fiercer, and she saw with a strange sorrow that the little mountain flowers﻿—hardy, lovely things that had weathered the drought﻿—were withered and dying. The smoke poured in billowing storms across the mouth of the canyon. The bark of the tree felt scorching hot against her bare arms. And still the frightful glare of the sky lighted up, as if in dreadful enchantment, the little space of unburned forest where she was confined.
-
-And now the jaws of the flame were closing behind her. Only a little island was left, and any instant the faint night wind would blow the red tongues into the thicket beside her. It was the end. Perhaps the smoke﻿—rarely unbearably dense, rangers know, even at the very edge of the forest fire﻿—might bring unconsciousness after all. She felt herself drifting.
-
-===Chinese===
-
-她的思绪已不再十分清明。种种奇异的幻想向她袭来；而在这些幻想背后，是一个清楚、理性、不乱的希望之声：这些征候或许预示着一场昏迷，好让她免受结局的残酷。此刻夜一定已经很深了，她想。自休把唇印上她的唇、她纵马驶入这片青翠林莽以来，仿佛已有数不清的世纪来了又拖着步子逝去。头顶大火的热度愈来愈炽，她怀着一种奇异的哀伤看见，那些小小的山花——熬过了干旱的坚韧可爱的花儿——都已枯萎凋零。浓烟一阵阵翻腾着涌过谷口。树皮贴着她裸露的双臂，灼热烫人。天空那骇人的红光，仍像施了可怖的魔咒一般，照亮着她被囚于其中的这一小片未燃的林地。
-
-这时，火焰的巨颚正在她身后合拢。只剩下一座小小的孤岛，随时随刻，微弱的夜风都会把红舌吹进她身旁的灌木丛。这就是尽头了。也许烟雾终究会带来昏迷——护林员们都知道，即便在森林火场的最边缘，烟也很少浓得让人受不住。她觉得自己正在渐渐飘离。
-
-===Original===
-
-Sobbing words were at her lips. “Be merciful,” she pleaded to the Powers of whom mercy is the eternal spirit. “Don’t make it last any longer! Let me go to sleep﻿—” Yet no ear, it seemed to her, could hear her above the frightful roar of the fire. And even her arms were bound so that she could not stretch them up in supplication.
-
-And it was as if her prayer had been heard. At least she was not to endure the end in loneliness. A sharp, high bark pierced through the angry crackle and roar of the fire, and Shep leaped to her side. Only a narrow path remained between the two converging walls of flame behind her: a dreadful place of blasting heat and blinding smoke and darting flame tongues, yet the dog had sprung through like a winged creature. Behind him, still brave and strong and enduring, came his master.
-
-===Chinese===
-
-呜咽的话语到了她唇边。「发发慈悲吧，」她向那以慈悲为永恒精魂的大能者哀告。「别让它再拖下去了！让我睡去——」然而在她听来，烈火那可怕的咆哮之上，没有任何耳朵听得见她。就连她的双臂也被捆缚着，无法向上伸出祈求。
-
-而她的祈祷仿佛已被听见。至少，她不必在孤独中挨受终局了。一声尖厉高亢的吠叫穿透烈火狂怒的爆裂与咆哮，谢普跃到了她身旁。她身后两道渐渐合拢的火墙之间，只剩一条窄窄的通路：一处热浪灼人、浓烟蔽目、火舌乱窜的可怖之地，可这狗竟像生着翅膀的造物一般一蹴而过。他身后，他的主人依然勇敢、强壮、坚忍，一路赶了过来。
-
-===Original===
-
-He also sprang bravely through the closing barrier of flame. A great spirit of undying strength was on him, and the red arms reached for him in vain. He swung to her side, a dim, strange figure that at first seemed only a figment of fancy born in her prayers. He did not speak to her. Only strangled sobs were at his lips. His white-bladed hunting knife flashed at her bonds.
-
-He snatched off his coat, wrapping it in one motion about her head and shoulders. He knew how those fire tongues he had just passed through would receive her tresses. And then she felt muscular arms go around her. As lightly and as strongly as if on the wings of Death itself he lifted her to his breast. He sprang forward with all his strength. And the three of them fought their way back﻿—through the gates of peril﻿—to the last remaining island in the sea of flame.
-
-===Chinese===
-
-他也勇敢地跃过了那道正在合拢的火焰屏障。一种不朽力量的伟大精神附在他身上，红色的手臂向他抓来，却徒劳无功。他一转身到了她身旁，一个朦胧而陌生的身影，起初她只当是自己祈愿里生出的幻象。他没有对她说话。他唇间只有哽咽失声的呜咽。他那白刃雪亮的猎刀，在她绳缚之上一闪。
-
-他一把扯下外衣，顺势裹住她的头和肩。他知道，自己方才穿过的那些火舌，会怎样『招待』她的长发。随后她感到两条强健的手臂搂住了自己。他把她抱上自己的胸膛，那般轻捷，又那般有力，仿佛乘着死神自己的翅膀。他奋尽全力向前跃出。他们三个一路夺路而回——穿过一道道凶险之门——回到火海中仅存的最后一座孤岛。
-
 ## XXV / 第二十五章
 
 ===Original===
@@ -4150,6 +3992,164 @@ Shep had avenged the insult. And in paying the debt the pair of hands that might
 随后有一瞬，天地间只剩下红火与红天，荒野浸在两者的光辉之间。那狗已悄然落回四足，蹲伏着，等着看是否还需要再一击。姑娘的脸仿佛失去了全部生气。而方才还是个人的那个东西，如今只是松针里一堆蜷缩的血肉，黝黑、古怪，如尘土一般无能无为。红火与红天，此刻又添一道猩红的泉，一阵弱似一阵，柔柔地喷洒在焦渴的大地上。
 
 谢普报了这番羞辱之仇。而就在这笔债偿清的当口，那双本可以解开绳索、把爱丽丝从火道里放出去的手，就此永远静住了。
+
+## XXIX / 第二十九章
+
+===Original===
+
+Almost in a breath Shep’s ferocity passed away. He eyed the still form for a sign of life, but quickly the fierce yellow lights died from his eyes. The avenger, the remorseless slayer was gone, and just the shepherd, rare comrade and fellow guardian of the flocks, remained. His tail wagged in friendship, the stiff hairs began to lie down at the animal’s shoulders. And he looked up in inarticulate appeal to the girl’s face.
+
+“It’s no use, old boy,” the girl told him. “I’m tied fast and I can’t go with you. And﻿—yes﻿—the fire is coming.”
+
+She told the truth. It had still a long way to go before it encompassed the floor of the draw, but it was steadily, remorselessly drawing nearer. The dog whined softly.
+
+===Chinese===
+
+几乎只在一呼一吸之间，谢普的凶猛便消散了。他端详着那具纹丝不动的躯体，想寻出一丝生命的迹象，但他眼中那凶恶的黄光很快便黯淡熄灭了。复仇者，那个无情的杀戮者，已经退去；留下来的只是牧羊犬——羊群难得的伙伴、并肩的守护者。他的尾巴友好地摇着，肩上竖起的硬毛开始倒伏下去。他抬起头，向姑娘的脸投去无言的恳求。
+
+「没有用的，老伙计，」姑娘对他说。「我被捆得结结实实，没法跟你走。而且——是啊——火就要烧过来了。」
+
+她说的是实话。大火要烧遍那条山谷的谷底，还有好长一段路，可它正沉稳地、无情地步步逼近。狗轻轻地呜咽起来。
+
+===Original===
+
+The girl shook her head. “I can’t go, old boy,” she repeated. “We’re lost﻿—you and I and your master, too. You’ve helped us all you can.”
+
+The animal seemed to understand. A great, brooding sorrow came into his intelligent eyes. Here was the third of them that had given his all for the sheep, one who had stayed for his work when his swift legs and sure instincts could have saved him from the fire; and when all is said and done, mostly for the same reason that Hugh had stayed with his sheep﻿—because it was the inner law of the breed from which he sprung. He was the shepherd dog, and he had fulfilled his obligation even to the death. Many of his breed before him had done as much. Many would come after﻿—humble, unlauded﻿—and obey to the inevitable end the same laws. The high schemes of the Universe were dimly before her eyes.
+
+The dog barked again, then encircled the tree and licked softly at her hands. It occurred to the girl that she might try to make her position plain to the dog, urging him to bring his master to her aid. Yet she couldn’t gesture with her pinioned arms, and the understanding of Shep did not go out to words alone. She couldn’t write a note to fasten to the dog’s collar. “Help me, Shep,” she pleaded. “Go and get help.” The dog whined again, and she felt his warm tongue at her palm. “Can you hear me, Shep? Can’t you understand?”
+
+===Chinese===
+
+姑娘摇了摇头。「我走不了，老伙计，」她重复道。「我们都完了——你、我，还有你的主人。你能帮的，都已经帮过了。」
+
+这畜生像是听懂了。一种深沉郁结的哀伤浮上了他聪慧的眼睛。这是他们当中第三个为羊群倾尽一切的——凭他飞快的四腿和可靠的直觉，本足以从大火中逃出生天，他却为了职守留了下来；而归根结底，多半与休守着自己的羊群不走出于同一个缘由——因为这是他所出身的那个种群内在的法则。他是牧羊犬，他把自己的义务履行到了以死为止。在他之前，他的许多同类都做到了这一步。在他之后还会有许多——卑微的、无人称颂的——顺从同样的法则，直到无可避免的终点。宇宙那高远的谋划，隐隐约约地展现在她眼前。
+
+狗又叫了一声，接着绕树一圈，轻轻舔着她的手。姑娘忽然想到，或许可以设法让狗明白她的处境，求他把主人带来救她。可她双臂被缚，打不出手势，而谢普的理解又不仅凭言语。她也没法写字条系到狗的项圈上。「帮帮我，谢普，」她恳求道。「去搬救兵。」狗又呜咽起来，她感到他温热的舌头舔在掌心。「你听得见我吗，谢普？你难道不明白吗？」
+
+===Original===
+
+As if in obedience, the dog turned and sped away. But in this last fearful hour she could not make herself accept even this shadow of a hope. Besides, Hugh was probably already dead or hemmed in by the two converging crescents of fire. She found herself wishing that the dog had stayed. He would be company for her in that last awful moment just before the shadow would drop down for good and all. She found herself dreaming that if he had only stayed, perhaps his kindly fangs would play﻿—just one little time﻿—at her throat, saving her from the final agony. He had always understood so well: perhaps he would have helped her cheat those stealing tongues of red that ever crept nearer. She couldn’t reach the pistol at her waist to cheat them herself. At least, she might have partaken of Shep’s own great spirit of strength.
+
+She was alone and afraid at the dark frontier of death. There was no help, no mercy from the flames: the shadows hovered close. She wished she had stayed with Hugh. Death and its agony would not seem so fearful then, in the shelter of his arms. Now his kiss was cold upon her lips; but with their love to sustain them they could have faced bravely their remorseless doom. Smoke drifted around her. Most of it was carried up and away, yet perhaps it would bring merciful unconsciousness before the flames should creep up to her.
+
+---
+
+===Chinese===
+
+狗仿佛领命似的，转身飞奔而去。可在这最后可怕的时辰里，她连这一线希望的影子也无法让自己相信。何况休多半已经死了，或者已被两弯正在合拢的新月形火线困死。她发觉自己竟希望狗当初留了下来。在黑暗就此永远降下之前的最后那可怕一刻，他还能陪着她。她发觉自己在痴想：他要是留下来的话，也许他那仁慈的利牙会对她的咽喉——只消小小的一回——施展一咬，救她脱离最后的惨痛。他向来那样善解人意：也许他会帮她瞒过那些悄悄爬近的红色火舌。她自己够不着腰间的手枪，无法亲手瞒过它们。至少，她还能分沾几分谢普自身那种伟大的刚毅之气。
+
+她孤零零一个人，心怀恐惧，立在死亡的黑暗边境上。烈火不给救助，也不施怜悯：黑影已低低压近。她但愿自己当初留在了休的身边。那样，在他怀抱的荫蔽下，死亡及其痛苦便不会显得这般可怕。此刻他的吻在她唇上已经冷却；可若有他们的爱作支撑，他们本可以勇敢地直面那无情的劫数。烟在她四周浮动。大半都被携向上空、携向远处，不过在火舌爬到她身上之前，它或许还会带来一场仁慈的昏迷。
+
+---
+
+===Original===
+
+Running at top speed, Shep circled around the flock to Hugh’s side. The man was standing up to receive him. He had seen his speeding form a long way off through the dim clouds of smoke: the only creature that moved in the whole breadth of the forest. The sheep themselves were making no further effort to flee from the flames. Far or near, the wall had encircled them; and they stood as if stricken dead, heads close to the ground.
+
+“Great God, Shep!” the man cried. “Have you come back to see it through with me?”
+
+And a light that had no kinship with the dreadful glare of the fire flashed to the man’s face. Shep was returning to his flocks. He had kept faith, after all. He was only a dog, yet to Hugh his fidelity was a clear, bright shaft of light in an impenetrable darkness. No scales of earth could measure the difference that it made to him.
+
+===Chinese===
+
+谢普撒开全速，绕过羊群，跑到休身旁。那人站起身来迎他。隔着迷蒙的烟霭，他老远就望见了那个飞奔的身影：整片森林幅员之内唯一还在动弹的生灵。羊群自己已不再挣扎着逃离火焰。或远或近，火墙早已围拢了它们；它们站在那里，像被劈死了一般，头紧贴着地面。
+
+「伟大的上帝，谢普！」那人喊道。「你是回来陪我撑到底的吗？」
+
+一道与烈火那可怖凶光毫不相干的光，倏地照上那人的脸。谢普正在回到他的羊群身边。他终究没有背弃信义。他不过是一条狗，可对休来说，他的忠诚是穿不透的黑暗里一道清澈明亮的光柱。人世间没有任何一杆秤，称得出这在他心中的分量。
+
+===Original===
+
+Yet Shep did not come to nestle in his strong arms. Memories were flashing over him, and he remembered a morning, months ago, when one of his wards had been in danger and he himself had been powerless to save. A lamb had fallen into the torrent, and his master had gone quickly to his aid. When he was within a few feet of Hugh he paused, barking, then ran a little way back.
+
+“What is it, Shep?” the man asked. “What do you want me to do?”
+
+The dog barked louder, running forward again and pausing to see if his master followed. Hugh gazed at him with widening eyes. At first it did not even occur to him that Alice was in distress. He supposed that she had fled to safety long since. Yet the dog was frenzied in his eagerness, just as in times past when some beast of prey had menaced one of the sheep. And Hugh remembered that never once had the dog urged him forward without cause.
+
+===Chinese===
+
+然而谢普并没有过来偎进他有力的臂弯。种种记忆在他心头连闪而过，他想起几个月前的一个早晨，他看护的一只羊遭了险，他自己却无力相救。一只羔羊落进了激流，是他的主人火速赶去救了它。离休还有几英尺时，他停住吠叫，随即往回跑了一小段。
+
+「怎么了，谢普？」那人问。「你要我做什么？」
+
+狗叫得更响了，又往前跑，又停下来看主人跟没跟上。休睁大眼睛注视着他。起初，他压根没有想到爱丽丝正身处险境。他以为她早已逃到安全的地方去了。可这狗急得发了狂，正像从前有猛兽威胁到哪只羊时那样。而休记得，这狗从来没有一次无缘无故地催他向前。
+
+===Original===
+
+“What is it, old man?” he cried. “There’s no way out. Let’s stay with the sheep﻿—and see it through.”
+
+But still the animal entreated. The fire raged and roared, burning slowly on the descents, leaping with incredible fury as it mounted the ridges, advancing steadily down the floor of the valley. East, west, south and north﻿—everywhere a wall of flame. There was no way out. Yet he could not doubt the urgency of this appeal. And all at once the instinct came to answer it.
+
+===Chinese===
+
+「怎么了，老伙计？」他喊道。「没有出路了。就跟羊群待在一起吧——咱们撑到底。」
+
+可这畜生还是一个劲儿地恳求。烈火肆虐咆哮，下坡时烧得迟缓，登上山脊便以难以置信的凶猛腾跃而起，沿谷底稳步推进。东、西、南、北——四面八方皆是火焰之墙。没有出路。然而他无法怀疑这恳求中的急迫。而突然之间，应答它的本能油然而生。
+
+===Original===
+
+Perhaps it was because of his abiding faith in the animal’s intelligence, perhaps just that in this final hour he knew that any miracle might come to pass. He sprang up, and he didn’t try to keep up with the dog at a walking pace. He ran from the first step.
+
+The dead logs across the trail, the hills and steeps, the narrow passes between the walls of brush did not check his pace at all. The air surged into his lungs in great sobs, his muscles ached and burned as if the flames had already reached them. He knew﻿—by token of a clear voice within himself﻿—that he was running for a *life*﻿—one that was very dear to him and must be saved at all cost.
+
+---
+
+===Chinese===
+
+也许是因为他向来信服这畜生的智慧，也许只是因为在这最后的时辰里，他知道任何奇迹都可能发生。他一跃而起，根本没有打算用步行的速度去跟狗。从迈出第一步起，他就在奔跑。
+
+横在路上的枯木、丘冈与陡坡、灌木墙间狭窄的隘口，全都丝毫迟滞不了他的脚步。空气像一声声呜咽，大股大股地涌进他的肺里；他的肌肉酸痛灼烧，仿佛火焰已经烧到了它们。他知道——凭着他内心一个清晰的声音作证——他是在为一条*性命*而奔跑——一条对他无比珍贵、必须不惜一切代价救下的性命。
+
+---
+
+===Original===
+
+Her arms still pinioned, Alice sat waiting for the end. It was hard to be brave in the ever-nearing presence of the flames. If there had been a cheering word from one she loved, one touch of a friendly hand, the moments would not seem so terrible and long. But she was helpless and alone, and all hope of aid was gone.
+
+The way out of the fire trap was irremediably closed. True, there was a territory of large extent behind her not yet burned over, and she knew that if Hugh and his flock still lived they were in that space. In all directions raged the fire, and now the flames had stretched their terrible barrier clear across the little canyon in which she was a prisoner. Even if by some miracle her arms should be freed she could not escape. No human being could pass that flaming wall in front and yet live. Because she was in the deepest part of the canyon, its shadowed mouth where it met the broader canyon of Silver Creek, the fire had not yet burned down to her, but by no thousandth chance could this last little space of forest be spared. A few moments or many: the issue was unmistakable in the end. If the fire continued its present slow advance, perhaps the fevered cycle of her blood might be repeated many times; but at any instant a falling pine top from the flaming forest above might catch the tree against which she was bound and bring the end. There was only one thing left to pray for, now. There was still the fond wish that by some miracle the passing might come swiftly, that her soul might wing its way swift and free, not struggling from a pain-racked body, out of this dreadful land of glaring sky and glaring fire. Perhaps the out trail might be level and easy, after all.
+
+===Chinese===
+
+双臂仍被捆缚着，爱丽丝坐在那里等待终局。在节节逼近的烈火面前，很难强作勇敢。若有一句所爱之人宽慰的话，有一只友好的手抚上一抚，这几刻时光便不会显得如此可怕而漫长。可她无助又孤单，一切获救的希望都已断绝。
+
+这座火牢的出路已无可挽回地封死了。不错，她身后还有一大片未曾烧过的地带，她知道，倘若休和他的羊群还活着，就在那片地方。烈火向四面八方肆虐，此刻火线已把它可怕的屏障，横贯了囚禁她的这条小峡谷。哪怕奇迹降临、她的双臂得到解脱，她也逃不出去。没有任何人能穿过面前那道火焰之墙还活下来。只因她处在峡谷最深的一隅——它汇入银溪那条更宽峡谷的幽暗谷口——火尚未烧到她跟前，可这最后一片小小的林地，绝无千分之一的幸免之机。或迟或早：结局终究毫不含糊。倘若大火照眼下这样缓缓推进，她血脉那狂热的循环或许还能反复许多次；可头顶燃烧的森林里，随时都可能落下一截着火的松梢，砸中她所绑的那棵树，把终局带来。如今只剩一件事可以祈求了。她心里还存着一点痴愿：但愿奇迹出现，让这一遭来得迅疾，让她的灵魂轻捷而自由地振翅飞去——不必从一个痛楚熬煎的躯壳里挣扎而出——飞出这片天光灼灼、烈火灼灼的可怖之地。说不定，出去的那条路，到头来倒是平坦易行的呢。
+
+===Original===
+
+Her thoughts no longer held quite true. Strange fancies swept her; and back of them was the clear, rational, unconfused voice of hope that perhaps these portended an unconsciousness that would spare her the cruelty of the end. The night must be far advanced by now, she thought. Uncounted centuries had come and dragged away since Hugh had pressed his lips to hers and she had ridden into the greenwood. The heat of the fire above her grew steadily fiercer, and she saw with a strange sorrow that the little mountain flowers﻿—hardy, lovely things that had weathered the drought﻿—were withered and dying. The smoke poured in billowing storms across the mouth of the canyon. The bark of the tree felt scorching hot against her bare arms. And still the frightful glare of the sky lighted up, as if in dreadful enchantment, the little space of unburned forest where she was confined.
+
+And now the jaws of the flame were closing behind her. Only a little island was left, and any instant the faint night wind would blow the red tongues into the thicket beside her. It was the end. Perhaps the smoke﻿—rarely unbearably dense, rangers know, even at the very edge of the forest fire﻿—might bring unconsciousness after all. She felt herself drifting.
+
+===Chinese===
+
+她的思绪已不再十分清明。种种奇异的幻想向她袭来；而在这些幻想背后，是一个清楚、理性、不乱的希望之声：这些征候或许预示着一场昏迷，好让她免受结局的残酷。此刻夜一定已经很深了，她想。自休把唇印上她的唇、她纵马驶入这片青翠林莽以来，仿佛已有数不清的世纪来了又拖着步子逝去。头顶大火的热度愈来愈炽，她怀着一种奇异的哀伤看见，那些小小的山花——熬过了干旱的坚韧可爱的花儿——都已枯萎凋零。浓烟一阵阵翻腾着涌过谷口。树皮贴着她裸露的双臂，灼热烫人。天空那骇人的红光，仍像施了可怖的魔咒一般，照亮着她被囚于其中的这一小片未燃的林地。
+
+这时，火焰的巨颚正在她身后合拢。只剩下一座小小的孤岛，随时随刻，微弱的夜风都会把红舌吹进她身旁的灌木丛。这就是尽头了。也许烟雾终究会带来昏迷——护林员们都知道，即便在森林火场的最边缘，烟也很少浓得让人受不住。她觉得自己正在渐渐飘离。
+
+===Original===
+
+Sobbing words were at her lips. “Be merciful,” she pleaded to the Powers of whom mercy is the eternal spirit. “Don’t make it last any longer! Let me go to sleep﻿—” Yet no ear, it seemed to her, could hear her above the frightful roar of the fire. And even her arms were bound so that she could not stretch them up in supplication.
+
+And it was as if her prayer had been heard. At least she was not to endure the end in loneliness. A sharp, high bark pierced through the angry crackle and roar of the fire, and Shep leaped to her side. Only a narrow path remained between the two converging walls of flame behind her: a dreadful place of blasting heat and blinding smoke and darting flame tongues, yet the dog had sprung through like a winged creature. Behind him, still brave and strong and enduring, came his master.
+
+===Chinese===
+
+呜咽的话语到了她唇边。「发发慈悲吧，」她向那以慈悲为永恒精魂的大能者哀告。「别让它再拖下去了！让我睡去——」然而在她听来，烈火那可怕的咆哮之上，没有任何耳朵听得见她。就连她的双臂也被捆缚着，无法向上伸出祈求。
+
+而她的祈祷仿佛已被听见。至少，她不必在孤独中挨受终局了。一声尖厉高亢的吠叫穿透烈火狂怒的爆裂与咆哮，谢普跃到了她身旁。她身后两道渐渐合拢的火墙之间，只剩一条窄窄的通路：一处热浪灼人、浓烟蔽目、火舌乱窜的可怖之地，可这狗竟像生着翅膀的造物一般一蹴而过。他身后，他的主人依然勇敢、强壮、坚忍，一路赶了过来。
+
+===Original===
+
+He also sprang bravely through the closing barrier of flame. A great spirit of undying strength was on him, and the red arms reached for him in vain. He swung to her side, a dim, strange figure that at first seemed only a figment of fancy born in her prayers. He did not speak to her. Only strangled sobs were at his lips. His white-bladed hunting knife flashed at her bonds.
+
+He snatched off his coat, wrapping it in one motion about her head and shoulders. He knew how those fire tongues he had just passed through would receive her tresses. And then she felt muscular arms go around her. As lightly and as strongly as if on the wings of Death itself he lifted her to his breast. He sprang forward with all his strength. And the three of them fought their way back﻿—through the gates of peril﻿—to the last remaining island in the sea of flame.
+
+===Chinese===
+
+他也勇敢地跃过了那道正在合拢的火焰屏障。一种不朽力量的伟大精神附在他身上，红色的手臂向他抓来，却徒劳无功。他一转身到了她身旁，一个朦胧而陌生的身影，起初她只当是自己祈愿里生出的幻象。他没有对她说话。他唇间只有哽咽失声的呜咽。他那白刃雪亮的猎刀，在她绳缚之上一闪。
+
+他一把扯下外衣，顺势裹住她的头和肩。他知道，自己方才穿过的那些火舌，会怎样『招待』她的长发。随后她感到两条强健的手臂搂住了自己。他把她抱上自己的胸膛，那般轻捷，又那般有力，仿佛乘着死神自己的翅膀。他奋尽全力向前跃出。他们三个一路夺路而回——穿过一道道凶险之门——回到火海中仅存的最后一座孤岛。
 
 ## XXX / 第三十章
 

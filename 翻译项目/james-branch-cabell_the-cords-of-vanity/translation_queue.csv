@@ -1,10 +1,13 @@
 file,size_kb,status
-chapter-1.md,11.7,done
 epigraph-1.md,0.1,done
-chapter-2.md,15.9,done
+dedication.md,0.1,done
+introduction.md,10.1,done
 epigraph-2.md,0.2,done
-chapter-3.md,14.2,done
+prologue.md,13.1,done
 epigraph-3.md,0.2,done
+chapter-1.md,11.7,done
+chapter-2.md,15.9,done
+chapter-3.md,14.2,done
 chapter-4.md,13.4,done
 chapter-5.md,13.5,done
 chapter-6.md,8.6,done
@@ -32,7 +35,4 @@ chapter-27.md,26.1,done
 chapter-28.md,18.9,done
 chapter-29.md,14.9,done
 chapter-30.md,11.8,done
-dedication.md,0.1,done
 epilogue.md,2.6,done
-introduction.md,10.1,done
-prologue.md,13.1,done

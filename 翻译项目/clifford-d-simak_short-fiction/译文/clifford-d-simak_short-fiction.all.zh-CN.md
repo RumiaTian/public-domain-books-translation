@@ -992,6 +992,826 @@ He handed over the phone.
 
 「没问题，」罗伯茨说，然后对着话筒道：「好了，比尔，把所有细节都倒出来吧。」
 
+## The Street That Wasn’t There / 不存在的街道
+
+===Original===
+
+By Clifford D. Simak and Carl Jacobi
+
+Mr. Jonathon Chambers left his house on Maple Street at exactly seven o’clock in the evening and set out on the daily walk he had taken, at the same time, come rain or snow, for twenty solid years.
+
+The walk never varied. He paced two blocks down Maple Street, stopped at the Red Star confectionery to buy a Rose Trofero perfecto, then walked to the end of the fourth block on Maple. There he turned right on Lexington, followed Lexington to Oak, down Oak and so by way of Lincoln back to Maple again and to his home.
+
+===Chinese===
+克利福德·D·西马克（Clifford D. Simak）/ 卡尔·雅各比（Carl Jacobi）著
+
+乔纳森·钱伯斯先生（Jonathon Chambers）在傍晚整七点离开他在枫树街（Maple Street）上的住宅，开始他每日一次的散步——二十年来，无论下雨还是落雪，他都在同一时刻出门，从未间断。
+
+散步的路线从不变动。他沿枫树街走过两个街区，在红星糖果店（Red Star confectionery）停下，买一支罗斯·特罗费罗（Rose Trofero）牌尖头雪茄，然后走到枫树街第四个街区的尽头。在那里他右转上了列克星敦街（Lexington），沿列克星敦街走到橡树街（Oak），再沿橡树街下去，经林肯街（Lincoln）回到枫树街，回到家中。
+
+===Original===
+
+He didn’t walk fast. He took his time. He always returned to his front door at exactly 7:45. No one ever stopped to talk with him. Even the man at the Red Star confectionery, where he bought his cigar, remained silent while the purchase was being made. Mr. Chambers merely tapped on the glass top of the counter with a coin, the man reached in and brought forth the box, and Mr. Chambers took his cigar. That was all.
+
+For people long ago had gathered that Mr. Chambers desired to be left alone. The newer generation of townsfolk called it eccentricity. Certain uncouth persons had a different word for it. The oldsters remembered that this queer looking individual with his black silk muffler, rosewood cane and bowler hat once had been a professor at State University.
+
+A professor of metaphysics, they seemed to recall, or some such outlandish subject. At any rate a furore of some sort was connected with his name﻿ ﻿… at the time an academic scandal. He had written a book, and he had taught the subject matter of that volume to his classes. What that subject matter was, had long been forgotten, but whatever it was had been considered sufficiently revolutionary to cost Mr. Chambers his post at the university.
+
+===Chinese===
+他走得不算快。他从容不迫。他总是在 7:45 整回到自家门前。从没有人停下来和他说话。就连他买雪茄的那家红星糖果店的店主，在做成这笔买卖时也一言不发。钱伯斯先生只是用一枚硬币敲敲柜台的玻璃面，那人便伸手进去取出雪茄盒，钱伯斯先生取走他的雪茄。仅此而已。
+
+因为人们早就看出钱伯斯先生不想被人打扰。镇上年轻一辈管这叫怪癖。某些粗俗之徒另有说法。老一辈的人还记得，这个模样古怪的家伙——黑丝绸围巾、花梨木手杖、圆顶硬礼帽——曾在州立大学（State University）当过教授。
+
+他们依稀记得，是形而上学教授，要么就是什么类似的冷门科目。反正他的名字曾跟一场风波牵连在一起……在当时是一桩学术丑闻。他写过一本书，还把那本书的内容教给了他的学生。书里写的是什么，早已被人忘却，但不管是什么，都被认为足够离经叛道，害得钱伯斯先生丢掉了大学的教职。
+
+===Original===
+
+A silver moon shone over the chimney tops and a chill, impish October wind was rustling the dead leaves when Mr. Chambers started out at seven o’clock.
+
+It was a good night, he told himself, smelling the clean, crisp air of autumn and the faint pungence of distant wood smoke.
+
+He walked unhurriedly, swinging his cane a bit less jauntily than twenty years ago. He tucked the muffler more securely under the rusty old topcoat and pulled his bowler hat more firmly on his head.
+
+He noticed that the street light at the corner of Maple and Jefferson was out and he grumbled a little to himself when he was forced to step off the walk to circle a boarded-off section of newly-laid concrete work before the driveway of 816.
+
+===Chinese===
+钱伯斯先生七点钟出门时，一轮银月照在烟囱顶上，十月里寒冷而顽皮的风正吹得枯叶簌簌作响。
+
+今晚天气不错，他对自己说，一边嗅着秋天干净爽利的空气，和远处柴烟淡淡的辛味。
+
+他不慌不忙地走着，手杖挥得不如二十年前那般轻快。他把围巾往那件锈色的旧大衣里掖得更紧了些，又把圆顶礼帽往头上按得更实了些。
+
+他注意到枫树街和杰斐逊街（Jefferson）拐角的街灯灭了。当他不得不走下人行道、绕开 816 号门前车道旁新浇的一段用木板围起的混凝土时，他小声地咕哝了几句。
+
+===Original===
+
+It seemed that he reached the corner of Lexington and Maple just a bit too quickly, but he told himself that this couldn’t be. For he never did that. For twenty years, since the year following his expulsion from the university, he had lived by the clock.
+
+The same thing, at the same time, day after day. He had not deliberately set upon such a life of routine. A bachelor, living alone with sufficient money to supply his humble needs, the timed existence had grown on him gradually.
+
+So he turned on Lexington and back on Oak. The dog at the corner of Oak and Jefferson was waiting for him once again and came out snarling and growling, snapping at his heels. But Mr. Chambers pretended not to notice and the beast gave up the chase.
+
+===Chinese===
+他觉得自己到列克星敦街和枫树街的拐角似乎快了一点，但他告诉自己这不可能。因为他从不会那样。二十年来——自他被逐出大学的第二年起——他就活在时钟里。
+
+同样的事，在同一时刻，日复一日。他并不是刻意选择了这样按部就班的生活。他是个单身汉，独自过活，钱也够应付简朴的所需，这种分秒不差的日子是渐渐长到他身上来的。
+
+于是他拐上列克星敦街，又折回橡树街。橡树街和杰斐逊街拐角的那条狗又在等他，冲出来狂吠低吼，咬他的脚后跟。可钱伯斯先生装作没看见，那畜生便放弃了追逐。
+
+===Original===
+
+A radio was blaring down the street and faint wisps of what it was blurting floated to Mr. Chambers.
+
+“… still taking place﻿ ﻿… Empire State building disappeared﻿ ﻿… thin air﻿ ﻿… famed scientist, Dr. Edmund Harcourt.﻿ ﻿…”
+
+The wind whipped the muted words away and Mr. Chambers grumbled to himself. Another one of those fantastic radio dramas, probably. He remembered one from many years before, something about the Martians. And Harcourt! What did Harcourt have to do with it? He was one of the men who had ridiculed the book Mr. Chambers had written.
+
+But he pushed speculation away, sniffed the clean, crisp air again, looked at the familiar things that materialized out of the late autumn darkness as he walked along. For there was nothing﻿ ﻿… absolutely nothing in the world﻿ ﻿… that he would let upset him. That was a tenet he had laid down twenty years ago.
+
+===Chinese===
+街那头一台收音机正哇哇作响，它播报的内容有零碎几缕飘进钱伯斯先生的耳朵。
+
+「……仍在发生……帝国大厦消失……凭空……著名科学家埃德蒙·哈考特博士（Dr. Edmund Harcourt）。……」
+
+风把这些含混的字句刮跑了，钱伯斯先生暗自嘀咕。多半又是那种稀奇古怪的广播剧。他记得多年前也有过一出，演的是火星人的事。还有哈考特！哈考特跟这有什么相干？他可是当年嘲笑过钱伯斯先生那本书的人之一。
+
+可他把这些猜想推开了，又嗅了嗅干净爽利的空气，望着他一路走来时从深秋的黑暗中显现出来的那些熟悉之物。因为这世上没有任何事情……绝对没有任何事情……能让他心烦。这是他二十年前就立下的一条戒律。
+
+---
+
+===Original===
+
+There was a crowd of men in front of the drugstore at the corner of Oak and Lincoln and they were talking excitedly. Mr. Chambers caught some excited words: “It’s happening everywhere.﻿ ﻿… What do you think it is.﻿ ﻿… The scientists can’t explain.﻿ ﻿…”
+
+But as Mr. Chambers neared them they fell into what seemed an abashed silence and watched him pass. He, on his part, gave them no sign of recognition. That was the way it had been for many years, ever since the people had become convinced that he did not wish to talk.
+
+One of the men half started forward as if to speak to him, but then stepped back and Mr. Chambers continued on his walk.
+
+Back at his own front door he stopped and as he had done a thousand times before drew forth the heavy gold watch from his pocket.
+
+===Chinese===
+橡树街和林肯街拐角的药房前围着一群男人，正激动地谈论着。钱伯斯先生听到几句激愤的话：「到处都在发生。……你觉得那是什么。……科学家们没法解释。……」
+
+可钱伯斯先生一走近，他们便陷入一种似乎是难为情的沉默，看着他走过。他这一边呢，也没给他们任何认得的神色。多年来一直如此，自从人们认定他不愿与人交谈之后。
+
+其中一个人向前迈了半步，像要跟他说话，可又退了回去，钱伯斯先生继续走他的路。
+
+回到自家门前，他停下来，像从前千百次做过的那样，从口袋里掏出那块沉甸甸的金表。
+
+===Original===
+
+He started violently. It was only 7:30!
+
+For long minutes he stood there staring at the watch in accusation. The timepiece hadn’t stopped, for it still ticked audibly.
+
+But 15 minutes too soon! For twenty years, day in, day out, he had started out at seven and returned at a quarter of eight. Now.﻿ ﻿…
+
+It wasn’t until then that he realized something else was wrong. He had no cigar. For the first time he had neglected to purchase his evening smoke.
+
+Shaken, muttering to himself, Mr. Chambers let himself in his house and locked the door behind him.
+
+===Chinese===
+他猛地一惊。才 7:30！
+
+他站在那里，久久地盯着那块表，像在质问它。表并没有停，因为它还在清晰地滴答作响。
+
+可足足早了 15 分钟！二十年来，日复一日，他都是七点出门、七点三刻回家。而现在……
+
+直到这时他才意识到还有别的不对劲。他没有雪茄。二十年来头一遭，他忘了买每晚那一支。
+
+钱伯斯先生心神不宁，喃喃自语着，进了家门，反手锁上门。
+
+===Original===
+
+He hung his hat and coat on the rack in the hall and walked slowly into the living room. Dropping into his favorite chair, he shook his head in bewilderment.
+
+Silence filled the room. A silence that was measured by the ticking of the old fashioned pendulum clock on the mantelpiece.
+
+But silence was no strange thing to Mr. Chambers. Once he had loved music﻿ ﻿… the kind of music he could get by tuning in symphonic orchestras on the radio. But the radio stood silent in the corner, the cord out of its socket. Mr. Chambers had pulled it out many years before. To be precise, upon the night when the symphonic broadcast had been interrupted to give a news flash.
+
+He had stopped reading newspapers and magazines too, had exiled himself to a few city blocks. And as the years flowed by, that self exile had become a prison, an intangible, impassable wall bounded by four city blocks by three. Beyond them lay utter, unexplainable terror. Beyond them he never went.
+
+===Chinese===
+他把帽子和外套挂到门厅的衣架上，慢慢走进客厅。一屁股坐进他那把心爱的椅子，他困惑地摇了摇头。
+
+寂静充满了房间。一种由壁炉台上那座老式摆钟的滴答声计量着的寂静。
+
+不过寂静对钱伯斯先生来说并不新鲜。他曾经喜欢过音乐……就是在收音机上调台听交响乐团演奏的那种音乐。可收音机默默立在角落里，电源线从插座里拔了出来。那是钱伯斯先生许多年前拔掉的。确切说，就是交响乐广播被打断、插播新闻快讯的那个晚上。
+
+他也早已不再读报纸杂志，把自己放逐在几个街区之内。随着岁月流逝，这场自我放逐变成了一座监狱，一堵无形而不可逾越的墙——横四条街、竖三条街的一小片地界。墙外是彻头彻尾、无法解释的恐惧。墙外他从不涉足。
+
+===Original===
+
+But recluse though he was, he could not on occasion escape from hearing things. Things the newsboy shouted on the streets, things the men talked about on the drugstore corner when they didn’t see him coming.
+
+And so he knew that this was the year 1960 and that the wars in Europe and Asia had flamed to an end to be followed by a terrible plague, a plague that even now was sweeping through country after country like wild fire, decimating populations. A plague undoubtedly induced by hunger and privation and the miseries of war.
+
+But those things he put away as items far removed from his own small world. He disregarded them. He pretended he had never heard of them. Others might discuss and worry over them if they wished. To him they simply did not matter.
+
+But there were two things tonight that did matter. Two curious, incredible events. He had arrived home fifteen minutes early. He had forgotten his cigar.
+
+===Chinese===
+可隐士归隐士，他偶尔还是免不了听见些什么。报童在街上叫喊的，男人们在药房拐角没瞧见他走来时议论的。
+
+所以他知道今年是 1960 年，知道欧洲和亚洲的战火已经熄灭，随之而来的是一场可怕的瘟疫——一场直到此刻仍像野火一样扫过一个又一个国家、令人口十不存一的瘟疫。一场无疑由饥饿、匮乏和战争的苦难催生的瘟疫。
+
+但这些事都被他归到与自己的小世界毫不相干的一类。他不理会它们。他假装从没听说过。别人愿意议论、愿意操心就随他们去。对他来说，那些事根本无关紧要。
+
+可今晚有两件事确实要紧。两桩离奇得难以置信的事。他提前十五分钟到了家。他忘了买雪茄。
+
+===Original===
+
+Huddled in the chair, he frowned slowly. It was disquieting to have something like that happen. There must be something wrong. Had his long exile finally turned his mind﻿ ﻿… perhaps just a very little﻿ ﻿… enough to make him queer? Had he lost his sense of proportion, of perspective?
+
+No, he hadn’t. Take this room, for example. After twenty years it had come to be as much a part of him as the clothes he wore. Every detail of the room was engraved in his mind with﻿ ﻿… clarity; the old center leg table with its green covering and stained glass lamp; the mantelpiece with the dusty bric-a-brac; the pendulum clock that told the time of day as well as the day of the week and month; the elephant ash tray on the tabaret and, most important of all, the marine print.
+
+Mr. Chambers loved that picture. It had depth, he always said. It showed an old sailing ship in the foreground on a placid sea. Far in the distance, almost on the horizon line, was the vague outline of a larger vessel.
+
+There were other pictures, too. The forest scene above the fireplace, the old English prints in the corner where he sat, the Currier and Ives above the radio. But the ship print was directly in his line of vision. He could see it without turning his head. He had put it there because he liked it best.
+
+Further reverie became an effort as Mr. Chambers felt himself succumbing to weariness. He undressed and went to bed. For an hour he lay awake, assailed by vague fears he could neither define nor understand.
+
+===Chinese===
+他蜷在椅子里，眉头慢慢皱了起来。出这种事让人心里不安。一定有什么地方不对劲。难道这漫长的隐居终于扭转了他的心智……也许只扭转了那么一点点……一点点就足以让他变得古怪？难道他失去了分寸感、失去了对事物的正确判断？
+
+不，没有。就拿这个房间来说。二十年后，它已像他身上的衣服一样，成了他的一部分。房间的每一处细节都……清晰地刻在他的脑子里：那张铺着绿呢面、配着彩色玻璃灯罩的单柱老桌；摆满积灰小摆设的壁炉台；能报时辰、也能报星期和月份的摆钟；小圆桌上的大象烟灰缸，还有最重要的——那幅海景版画。
+
+钱伯斯先生喜爱那幅画。它有深度，他总这么说。画面近处是一艘古老的帆船，浮在平静的海上。极远处，几乎贴着地平线，隐约是一艘更大船只的轮廓。
+
+还有别的画。壁炉上方的森林风景，他坐的角落里的那些英国古版画，收音机上方那幅柯里尔与艾夫斯（Currier and Ives）版画。可那幅帆船画正对他的视线。不用转头就能看见。他把它挂在那里，因为他最爱它。
+
+钱伯斯先生觉得自己撑不住倦意，再想下去也费劲了。他脱衣上床。整整一小时他清醒地躺着，被种种说不出、也弄不懂的模糊恐惧袭击着。
+
+===Original===
+
+When finally he dozed off it was to lose himself in a series of horrific dreams. He dreamed first that he was a castaway on a tiny islet in mid-ocean, that the waters around the island teemed with huge poisonous sea snakes﻿ ﻿… hydrophinnae﻿ ﻿… and that steadily those serpents were devouring the island.
+
+In another dream he was pursued by a horror which he could neither see nor hear, but only could imagine. And as he sought to flee he stayed in the one place. His legs worked frantically, pumping like pistons, but he could make no progress. It was as if he ran upon a treadway.
+
+Then again the terror descended on him, a black, unimagined thing and he tried to scream and couldn’t. He opened his mouth and strained his vocal cords and filled his lungs to bursting with the urge to shriek﻿ ﻿… but not a sound came from his lips.
+
+===Chinese===
+等他终于睡着，便一头栽进一连串骇人的梦。他先梦见自己是汪洋中一座小岛上的落难者，岛四周的海水里密密麻麻全是巨大的毒海蛇……水蛇（hydrophinnae）……而那些蛇正在一口一口吞食着这座岛。
+
+在另一个梦里，他被一种既看不见也听不见、只能想象的恐怖追逐。他拼命想逃，却始终停在原地。双腿疯狂地迈动，像活塞一样一起一落，却寸步难行。就像在一台踏车上奔跑。
+
+接着恐怖又一次压下来，一种黑色的、无法想象的东西，他想尖叫，却叫不出。他张开嘴，绷紧声带，憋得肺都要炸开，只想嘶喊出来……可唇间没有发出一点声音。
+
+---
+
+===Original===
+
+All next day he was uneasy and as he left the house that evening, at precisely seven o’clock, he kept saying to himself: “You must not forget tonight! You must remember to stop and get your cigar!”
+
+The street light at the corner of Jefferson was still out and in front of 816 the cemented driveway was still boarded off. Everything was the same as the night before.
+
+And now, he told himself, the Red Star confectionery is in the next block. I must not forget tonight. To forget twice in a row would be just too much.
+
+He grasped that thought firmly in his mind, strode just a bit more rapidly down the street.
+
+But at the corner he stopped in consternation. Bewildered, he stared down the next block. There was no neon sign, no splash of friendly light upon the sidewalk to mark the little store tucked away in this residential section.
+
+===Chinese===
+第二天一整天他都心神不定。傍晚，整七点，他离开家时，不停地对自己说：「今晚可不能忘了！千万记得停下买雪茄！」
+
+杰斐逊街拐角的街灯依然灭着，816 号门前新浇的车道依然围着木板。一切都和前一天晚上一样。
+
+现在，他对自己说，红星糖果店就在下一个街区。今晚可不能忘。连着忘两次就实在太过分了。
+
+他把这个念头牢牢攥在心里，沿街走得稍快了一点。
+
+可到了拐角，他惊愕地站住了。他怔怔地望着下一个街区。没有霓虹招牌，没有人行道上那片亲切的灯光，来标出这家藏身于住宅区里的小店。
+
+===Original===
+
+He stared at the street marker and read the word slowly: **Grant**. He read it again, unbelieving, for this shouldn’t be Grant Street, but Marshall. He had walked two blocks and the confectionery was between Marshall and Grant. He hadn’t come to Marshall yet﻿ ﻿… and here was Grant.
+
+Or had he, absentmindedly, come one block farther than he thought, passed the store as on the night before?
+
+For the first time in twenty years, Mr. Chambers retraced his steps. He walked back to Jefferson, then turned around and went back to Grant again and on to Lexington. Then back to Grant again, where he stood astounded while a single, incredible fact grew slowly in his brain:
+
+There wasn’t any confectionery! The block from Marshall to Grant had disappeared!
+
+Now he understood why he had missed the store on the night before, why he had arrived home fifteen minutes early.
+
+===Chinese===
+他盯着路牌，慢慢读出那个词：**格兰特（Grant）**。他又读了一遍，难以置信，因为这不该是格兰特街，而该是马歇尔街（Marshall）。他才走了两个街区，糖果店在马歇尔街和格兰特街之间。他还没到马歇尔街……格兰特街却已经在这儿了。
+
+又或者，他心不在焉，多走了一个街区而不自知，像前一晚那样走过了店门？
+
+二十年来头一次，钱伯斯先生折返了脚步。他走回杰斐逊街，又转身回到格兰特街，再走到列克星敦街。然后又回到格兰特街。他站在那里，惊呆了，一个难以置信的事实在他脑子里慢慢成形：
+
+糖果店没有了！马歇尔街到格兰特街之间的那个街区消失了！
+
+现在他明白了前一晚自己为什么错过了那家店，为什么提前十五分钟到了家。
+
+===Original===
+
+On legs that were dead things he stumbled back to his home. He slammed and locked the door behind him and made his way unsteadily to his chair in the corner.
+
+What was this? What did it mean? By what inconceivable necromancy could a paved street with houses, trees and buildings be spirited away and the space it had occupied be closed up?
+
+Was something happening in the world which he, in his secluded life, knew nothing about?
+
+Mr. Chambers shivered, reached to turn up the collar of his coat, then stopped as he realized the room must be warm. A fire blazed merrily in the grate. The cold he felt came from something﻿ ﻿… somewhere else. The cold of fear and horror, the chill of a half whispered thought.
+
+A deathly silence had fallen, a silence still measured by the pendulum clock. And yet a silence that held a different tenor than he had ever sensed before. Not a homey, comfortable silence﻿ ﻿… but a silence that hinted at emptiness and nothingness.
+
+There was something back of this, Mr. Chambers told himself. Something that reached far back into one corner of his brain and demanded recognition. Something tied up with the fragments of talk he had heard on the drugstore corner, bits of news broadcasts he had heard as he walked along the street, the shrieking of the newsboy calling his papers. Something to do with the happenings in the world from which he had excluded himself.
+
+===Chinese===
+他拖着两条死了一般的腿，踉踉跄跄地走回家。他砰地关上门，锁好，摇摇晃晃地挪到角落里他的椅子上。
+
+这是怎么回事？这意味着什么？一条铺好的街，连同房屋、树木和楼房，凭着什么匪夷所思的妖术被摄走了，它占过的空间还被严丝合缝地合上了？
+
+这世上是不是正在发生什么他这种避世之人一无所知的事情？
+
+钱伯斯先生打了个寒颤，伸手要去翻外套领子，又停住了——他想起屋里该是暖的。炉栅里炉火正欢快地烧着。他感到的冷来自别的……别的什么地方。那是恐惧与惊骇的冷，是一个只敢半声低语的念头带来的寒意。
+
+死一般的寂静落了下来，仍旧由那座摆钟计量着的寂静。可这寂静里有一种他从未感觉过的不同调子。不是家常的、安适的寂静……而是一种暗示着空无与虚无的寂静。
+
+这背后有文章，钱伯斯先生对自己说。某个东西深深探进他脑中的一角，要求被他承认。某个东西，与他在药房拐角听到的只言片语、沿街走路时听到的零碎新闻广播、报童叫卖报纸的尖啸连在一起。某个与他拒之门外的那个世界正发生之事有关的东西。
+
+---
+
+===Original===
+
+He brought them back to mind now and lingered over the one central theme of the talk he overheard: the wars and plagues. Hints of a Europe and Asia swept almost clean of human life, of the plague ravaging Africa, of its appearance in South America, of the frantic efforts of the United States to prevent its spread into that nation’s boundaries.
+
+Millions of people were dead in Europe and Asia, Africa and South America. Billions, perhaps.
+
+And somehow those gruesome statistics seemed tied up with his own experience. Something, somewhere, some part of his earlier life, seemed to hold an explanation. But try as he would his befuddled brain failed to find the answer.
+
+The pendulum clock struck slowly, its every other chime as usual setting up a sympathetic vibration in the pewter vase that stood upon the mantel.
+
+Mr. Chambers got to his feet, strode to the door, opened it and looked out.
+
+Moonlight tesselated the street in black and silver, etching the chimneys and trees against a silvered sky.
+
+===Chinese===
+现在他把这些都回想起来，反复咀嚼着他偷听到的谈话里那个中心话题：战争与瘟疫。种种迹象表明，欧洲和亚洲几乎被扫荡得人烟断绝，瘟疫肆虐着非洲，又出现在南美洲，而美国正拼命设法阻止它越境传入。
+
+千百万人在欧洲、亚洲、非洲和南美洲死去。或许有上十亿。
+
+而这些骇人的数字，不知怎么，似乎和他自己的经历连在一起。某样东西，在某处，在他前半生的某一部分里，似乎藏着解释。可他怎么想，那颗昏乱的脑子也找不出答案。
+
+摆钟缓缓敲响，和往常一样，每逢隔一次报时，便震得壁炉台上的白镴花瓶嗡嗡共鸣。
+
+钱伯斯先生站起身，大步走到门口，拉开门向外望去。
+
+月光把街道拼成黑与银的图案，把烟囱和树木蚀刻在银色的天空上。
+
+===Original===
+
+But the house directly across the street was not the same. It was strangely lopsided, its dimensions out of proportion, like a house that suddenly had gone mad.
+
+He stared at it in amazement, trying to determine what was wrong with it. He recalled how it had always stood, foursquare, a solid piece of mid-Victorian architecture.
+
+Then, before his eyes, the house righted itself again. Slowly it drew together, ironed out its queer angles, readjusted its dimensions, became once again the stodgy house he knew it had to be.
+
+With a sigh of relief, Mr. Chambers turned back into the hall.
+
+But before he closed the door, he looked again. The house was lopsided﻿ ﻿… as bad, perhaps worse than before!
+
+Gulping in fright, Mr. Chambers slammed the door shut, locked it and double bolted it. Then he went to his bedroom and took two sleeping powders.
+
+===Chinese===
+可街正对面的那座房子不对劲了。它古怪地歪斜着，比例失调，像一座突然发了疯的房子。
+
+他惊愕地盯着它，想看出它到底哪里不对。他记得它一直端端正正立在那里，结结实实，是一栋维多利亚中期的建筑。
+
+然后，就在他眼前，那房子又自己正了过来。它慢慢收拢，熨平那些古怪的角度，调正比例，重新变回他记忆中那种敦实的模样。
+
+钱伯斯先生松了口气，转身回到门厅。
+
+可关门前他又看了一眼。那房子又歪了……和刚才一样糟，也许更糟！
+
+钱伯斯先生惊得倒抽一口气，砰地摔上门，锁好，又上了两道插销。然后他进卧室，服了两包安眠药粉。
+
+===Original===
+
+His dreams that night were the same as on the night before. Again there was the islet in mid-ocean. Again he was alone upon it. Again the squirming hydrophinnae were eating his foothold piece by piece.
+
+He awoke, body drenched with perspiration. Vague light of early dawn filtered through the window. The clock on the bedside table showed 7:30. For a long time he lay there motionless.
+
+Again the fantastic happenings of the night before came back to haunt him and as he lay there, staring at the windows, he remembered them, one by one. But his mind, still fogged by sleep and astonishment, took the happenings in its stride, mulled over them, lost the keen edge of fantastic terror that lurked around them.
+
+===Chinese===
+那晚的梦和前一晚一模一样。又是汪洋中的那座小岛。又是他孤身在上。又是那些蠕动的水蛇在一口一口吃掉他的立足之地。
+
+他醒来时浑身汗透。黎明时分朦胧的光从窗口滤进来。床头柜上的钟指着 7:30。他一动不动地躺了很久。
+
+前一晚那些离奇的事又回来纠缠他。他躺在那里，望着窗户，把它们一件一件想起来。可他的脑子还蒙着睡意与惊愕的雾，对它们不紧不慢地反刍着、掂量着，反倒磨掉了盘绕在它们四周的那股离奇恐怖的锋刃。
+
+===Original===
+
+The light through the windows slowly grew brighter. Mr. Chambers slid out of bed, slowly crossed to the window, the cold of the floor biting into his bare feet. He forced himself to look out.
+
+There was nothing outside the window. No shadows. As if there might be a fog. But no fog, however, thick, could hide the apple tree that grew close against the house.
+
+But the tree was there﻿ ﻿… shadowy, indistinct in the gray, with a few withered apples still clinging to its boughs, a few shriveled leaves reluctant to leave the parent branch.
+
+The tree was there now. But it hadn’t been when he first had looked. Mr. Chambers was sure of that.
+
+===Chinese===
+窗外的光慢慢亮起来。钱伯斯先生溜下床，慢慢走到窗前，地板的寒气咬着他的光脚。他逼着自己往外看。
+
+窗外什么都没有。没有影子。像是有雾的样子。可再浓的雾，也遮不住那棵紧贴着房子生长的苹果树啊。
+
+可树在那儿……灰蒙蒙的，影影绰绰，枝头还挂着几只干瘪的苹果，几片蜷缩的叶子恋着母枝不肯落下。
+
+现在树是在那儿。可他第一次望出去的时候，它并不在。这一点钱伯斯先生确信不疑。
+
+---
+
+===Original===
+
+And now he saw the faint outlines of his neighbor’s house﻿ ﻿… but those outlines were all wrong. They didn’t jibe and fit together﻿ ﻿… they were out of plumb. As if some giant hand had grasped the house and wrenched it out of true. Like the house he had seen across the street the night before, the house that had painfully righted itself when he thought of how it should look.
+
+Perhaps if he thought of how his neighbor’s house should look, it too might right itself. But Mr. Chambers was very weary. Too weary to think about the house.
+
+He turned from the window and dressed slowly. In the living room he slumped into his chair, put his feet on the old cracked ottoman. For a long time he sat, trying to think.
+
+And then, abruptly, something like an electric shock ran through him. Rigid, he sat there, limp inside at the thought. Minutes later he arose and almost ran across the room to the old mahogany bookcase that stood against the wall.
+
+===Chinese===
+现在他看见邻居家房子那模糊的轮廓了……可那轮廓全然不对。线条对不上、合不拢……歪出了铅垂线。仿佛有一只巨手抓住那房子，把它拧得偏离了正形。就像前一晚他在街对面看见的那座房子——在他想起它应有的样子之后，艰难地自己正了过来。
+
+也许，如果他想一想邻居家房子应有的样子，它也会正过来。可钱伯斯先生太累了。累得没法去想那座房子。
+
+他从窗前转过身，慢慢穿好衣服。在客厅里，他一屁股坐进椅子，双脚搁在那张裂了纹的旧软凳上。他坐了很久，努力去想。
+
+接着，猛然间，有什么东西像电击一样窜过他全身。他僵在那里，外表绷直，内里却被那念头震得发软。几分钟后他站起来，几乎是跑着穿过房间，来到靠墙立着的那座老红木书柜前。
+
+===Original===
+
+There were many volumes in the case: his beloved classics on the first shelf, his many scientific works on the lower shelves. The second shelf contained but one book. And it was around this book that Mr. Chambers’ entire life was centered.
+
+Twenty years ago he had written it and foolishly attempted to teach its philosophy to a class of undergraduates. The newspapers, he remembered, had made a great deal of it at the time. Tongues had been set to wagging. Narrow-minded townsfolk, failing to understand either his philosophy or his aim, but seeing in him another exponent of some anti-rational cult, had forced his expulsion from the school.
+
+It was a simple book, really, dismissed by most authorities as merely the vagaries of an overzealous mind.
+
+Mr. Chambers took it down now, opened its cover and began thumbing slowly through the pages. For a moment the memory of happier days swept over him.
+
+Then his eyes focused on the paragraph, a paragraph written so long ago the very words seemed strange and unreal:
+
+===Chinese===
+书柜里有好多册书：第一层是他心爱的典籍，下面几层是他那一堆科学著作。第二层只放着一本书。而钱伯斯先生的整个一生，正是围着这本书转的。
+
+二十年前他写下了它，又愚蠢地试图把书中的哲学讲授给一班大学生。他记得，报纸当时为此大做文章。人们议论纷纷。心胸狭窄的镇民既不懂他的哲学，也不懂他的用意，只把他看成又一个反理性邪门的鼓吹者，逼得学校把他赶了出去。
+
+这其实是本简单的书，多数权威人士斥之为不过是一个过度狂热的头脑的胡思乱想。
+
+钱伯斯先生现在把它取下来，翻开封面，开始慢慢翻动书页。有一瞬间，较快乐岁月的回忆涌上他的心头。
+
+然后他的目光落定在那一段上——那是很久以前写下的，字字句句都显得陌生而不真实：
+
+===Original===
+
+> Man himself, by the power of mass suggestion, holds the physical fate of this earth﻿ ﻿… yes, even the universe. Billions of minds seeing trees as trees, houses as houses, streets as streets﻿ ﻿… and not as something else. Minds that see things as they are and have kept things as they were.﻿ ﻿… Destroy those minds and the entire foundation of matter, robbed of its regenerative power, will crumple and slip away like a column of sand.﻿ ﻿…
+
+===Chinese===
+> 人类自身，凭借群体暗示（mass suggestion）的力量，握有这个地球——乃至整个宇宙——物质层面的命运。亿万颗心灵把树看作树、把房屋看作房屋、把街道看作街道……而不是别的什么。正是这些如其所见的心灵，让万物保持着它们原有的样子。……一旦摧毁这些心灵，物质的整个根基便会被夺走再生的力量，像一根沙柱一样崩塌、流散。……
+
+===Original===
+
+His eyes followed down the page:
+
+> Yet this would have nothing to do with matter itself﻿ ﻿… but only with matter’s form. For while the mind of man through long ages may have moulded an imagery of that space in which he lives, mind would have little conceivable influence upon the existence of that matter. What exists in our known universe shall exist always and can never be destroyed, only altered or transformed.
+
+> But in modern astrophysics and mathematics we gain an insight into the possibility﻿ ﻿… yes probability﻿ ﻿… that there are other dimensions, other brackets of time and space impinging on the one we occupy.
+
+> If a pin is thrust into a shadow, would that shadow have any knowledge of the pin? It would not, for in this case the shadow is two dimensional, the pin three dimensional. Yet both occupy the same space.
+
+> Granting then that the power of men’s minds alone holds this universe, or at least this world in its present form, may we not go farther and envision other minds in some other plane watching us, waiting, waiting craftily for the time they can take over the domination of matter? Such a concept is not impossible. It is a natural conclusion if we accept the double hypothesis: that mind does control the formation of all matter; and that other worlds lie in juxtaposition with ours.
+
+> Perhaps we shall come upon a day, far distant, when our plane, our world will dissolve beneath our feet and before our eyes as some stronger intelligence reaches out from the dimensional shadows of the very space we live in and wrests from us the matter which we know to be our own.
+
+===Chinese===
+他的目光顺着书页往下移：
+
+> 然而这与物质本身无关……只与物质的形态有关。因为尽管人类的心灵历经万古，或许塑造了他所栖居空间的种种景象，心灵对物质本身的存在却几乎谈不上有什么影响。我们已知宇宙中存在的东西将永远存在，绝不可能被消灭，只能被改变或转化。
+
+> 而在现代天体物理学和数学中，我们得以窥见一种可能性……不如说是或然性……还存在别的维度，别的时空区间，与我们占据的这一重相互交叠。
+
+> 若把一枚大头针刺进一道影子，那道影子会知道大头针的存在吗？不会，因为在这个例子中，影子是二维的，针是三维的。然而两者占据着同一处空间。
+
+> 那么，姑且承认仅凭人类心灵之力便撑持着这个宇宙——至少撑持着这个世界眼下的形态，我们何不再进一步，设想在另外某个平面上还有别的心灵正在注视我们、等待、狡诈地等待着接管物质统治权的那一天？这样的设想并非不可能。倘若我们接受那个双重假设——心灵确实主宰着一切物质的成形；而别的世界又与我们的世界比邻而列——它便是顺理成章的结论。
+
+> 也许终有那么一天，在遥远的未来，当某种更强大的智能从我们栖居空间的维度暗影里探出手来，夺走我们明知属于我们自己的物质时，我们的平面、我们的世界，就会在我们脚下、在我们眼前消融。
+
+===Original===
+
+He stood astounded beside the bookcase, his eyes staring unseeing into the fire upon the hearth.
+
+*He* had written that. And because of those words he had been called a heretic, had been compelled to resign his position at the university, had been forced into this hermit life.
+
+A tumultuous idea hammered at him. Men had died by the millions all over the world. Where there had been thousands of minds there now were one or two. A feeble force to hold the form of matter intact.
+
+===Chinese===
+他呆立在书柜旁，双眼茫然地瞪着炉膛里的火。
+
+写这话的正是*他*自己。正因为这些话，他被骂作异端，被迫辞去大学的职位，被迫过起这种隐士的生活。
+
+一个喧腾的念头锤打着他。全世界的人已数以百万计地死去。原本有千万颗心灵的地方，如今只剩下一两颗。靠这样微弱的力量，如何撑得住物质的形态完好无损。
+
+---
+
+===Original===
+
+The plague had swept Europe and Asia almost clean of life, had blighted Africa, had reached South America﻿ ﻿… might even have come to the United States. He remembered the whispers he had heard, the words of the men at the drugstore corner, the buildings disappearing. Something scientists could not explain. But those were merely scraps of information. He did not know the whole story﻿ ﻿… he could not know. He never listened to the radio, never read a newspaper.
+
+But abruptly the whole thing fitted together in his brain like the missing piece of a puzzle into its slot. The significance of it all gripped him with damning clarity.
+
+There were not sufficient minds in existence to retain the material world in its mundane form. Some other power from another dimension was fighting to supersede man’s control *and take his universe into its own plane*!
+
+Abruptly Mr. Chambers closed the book, shoved it back in the case and picked up his hat and coat.
+
+He had to know more. He had to find someone who could tell him.
+
+===Chinese===
+瘟疫几乎把欧洲和亚洲扫荡得生机断绝，毁了非洲，又蔓延到南美洲……说不定已经到了美国。他记得听见的那些低语，药房拐角那些人的话，那些消失的楼房。科学家们无法解释的事情。可这些都只是零碎的消息。他不知道全部真相……也不可能知道。他从不开收音机，从不读报纸。
+
+可突然间，整件事在他脑中严丝合缝地拼到了一起，像一块缺失的拼图嵌回了自己的位置。这一切的意义带着骇人的清晰攫住了他。
+
+世上已没有足够的心灵来把物质世界维持在日常的形态里。另一个维度的某种别的力量，正在争夺着取代人类的支配权，*要把人类的宇宙夺进它自己的平面*！
+
+钱伯斯先生猛地合上书，把它塞回书柜，拿起帽子和外套。
+
+他必须知道更多。他必须找到一个能告诉他的人。
+
+===Original===
+
+He moved through the hall to the door, emerged into the street. On the walk he looked skyward, trying to make out the sun. But there wasn’t any sun﻿ ﻿… only an all pervading grayness that shrouded everything﻿ ﻿… not a gray fog, but a gray emptiness that seemed devoid of life, of any movement.
+
+The walk led to his gate and there it ended, but as he moved forward the sidewalk came into view and the house ahead loomed out of the gray, but a house with differences.
+
+He moved forward rapidly. Visibility extended only a few feet and as he approached them the houses materialized like two dimensional pictures without perspective, like twisted cardboard soldiers lining up for review on a misty morning.
+
+Once he stopped and looked back and saw that the grayness had closed in behind him. The houses were wiped out, the sidewalk faded into nothing.
+
+He shouted, hoping to attract attention. But his voice frightened him. It seemed to ricochet up and into the higher levels of the sky, as if a giant door had been opened to a mighty room high above him.
+
+===Chinese===
+他穿过门厅走到门口，走进街里。在小径上他仰头望天，想辨认出太阳。可根本没有太阳……只有一片笼罩万物的、无处不在的灰色……不是灰雾，而是一种灰色的空无，仿佛没有生命，没有一丝动静。
+
+小径通到他的院门便到了头，可他再往前走，人行道又显了出来，前方的房子也从灰色中隐现——只是那房子有些不一样了。
+
+他快步向前。能见度只有几英尺，房子要等他走近才显现出来，像一幅幅没有透视的二维图画，像雾蒙蒙的早晨列队受阅的、扭弯了的纸板士兵。
+
+有一次他停下来回头望，看见那灰色已在身后合拢。房子被抹掉了，人行道淡成了虚无。
+
+他大喊起来，想引人注意。可他自己的声音吓着了他。那声音仿佛弹跳着飞上天空的高处，好像他头顶上方一扇通往宏大殿堂的巨门被打开了。
+
+===Original===
+
+He went on until he came to the corner of Lexington. There, on the curb, he stopped and stared. The gray wall was thicker there but he did not realize how close it was until he glanced down at his feet and saw there was nothing, nothing at all beyond the curbstone. No dull gleam of wet asphalt, no sign of a street. It was as if all eternity ended here at the corner of Maple and Lexington.
+
+With a wild cry, Mr. Chambers turned and ran. Back down the street he raced, coat streaming after him in the wind, bowler hat bouncing on his head.
+
+Panting, he reached the gate and stumbled up the walk, thankful that it still was there.
+
+On the stoop he stood for a moment, breathing hard. He glanced back over his shoulder and a queer feeling of inner numbness seemed to well over him. At that moment the gray nothingness appeared to thin﻿ ﻿… the enveloping curtain fell away, and he saw.﻿ ﻿…
+
+===Chinese===
+他一路走到列克星敦街的拐角。在路缘上，他停下脚步，怔怔望去。灰墙在那里更浓，可他直到低头看自己的脚，才意识到它有多近——路缘石之外什么都没有，什么都没有了。没有湿沥青的暗光，没有街道的影子。仿佛整个永恒，就在枫树街和列克星敦街的拐角处到了尽头。
+
+钱伯斯先生狂呼一声，转身就跑。他顺着来路狂奔，外套在风中翻飞，圆顶礼帽在头上一颠一颠。
+
+他喘着粗气跑到院门，踉跄着走上小径，感激它还在那里。
+
+他在门阶上站了片刻，喘着粗气。他回头望了一眼，一种古怪的内里麻木之感涌上他全身。就在那一刻，灰色的虚无仿佛稀薄下来……笼罩的帷幕褪开了，他看见了。……
+
+===Original===
+
+Vague and indistinct, yet cast in stereoscopic outline, a gigantic city was lined against the darkling sky. It was a city fantastic with cubed domes, spires, and aerial bridges and flying buttresses. Tunnel-like streets, flanked on either side by shining metallic ramps and runways, stretched endlessly to the vanishing point. Great shafts of multicolored light probed huge streamers and ellipses above the higher levels.
+
+And beyond, like a final backdrop, rose a titanic wall. It was from that wall﻿ ﻿… from its crenelated parapets and battlements that Mr. Chambers felt the eyes peering at him.
+
+Thousands of eyes glaring down with but a single purpose.
+
+And as he continued to look, something else seemed to take form above that wall. A design this time, that swirled and writhed in the ribbons of radiance and rapidly coalesced into strange geometric features, without definite line or detail. A colossal face, a face of indescribable power and evil, it was, staring down with malevolent composure.
+
+===Chinese===
+一座巨城衬在渐暗的天空下，朦胧而模糊，却带着立体的轮廓。那是一座奇诡之城：立方穹顶、尖塔、空中飞桥、飞扶壁。隧道般的街道，两侧排列着闪亮的金属坡道和跑道，无穷无尽地延伸向消隐点。一道道巨大的多彩光柱，在城的高处之上探出巨大的光带与椭圆。
+
+而在更远处，像最后一道背景幕，矗立着一堵庞大的墙。正是从那堵墙……从它雉堞累累的城垛与炮台上，钱伯斯先生感觉到有眼睛正在窥视他。
+
+千万只眼睛向下瞪视，只有一个意图。
+
+而随着他继续看，别的东西似乎又在墙的上方成形了。这一次是一个图形，在一条条光辉中盘旋扭动，迅速凝成一副怪异的几何形貌，没有明确的线条与细部。那是一张巨大的脸，一张透着难以言喻的力量与邪恶的脸，正怀着恶意的镇定向下凝视。
+
+---
+
+===Original===
+
+Then the city and the face slid out of focus; the vision faded like a darkened magic-lantern, and the grayness moved in again.
+
+Mr. Chambers pushed open the door of his house. But he did not lock it. There was no need of locks﻿ ﻿… not any more.
+
+A few coals of fire still smouldered in the grate and going there, he stirred them up, raked away the ash, piled on more wood. The flames leaped merrily, dancing in the chimney’s throat.
+
+Without removing his hat and coat, he sank exhausted in his favorite chair, closed his eyes then opened them again.
+
+He sighed with relief as he saw the room was unchanged. Everything in its accustomed place: the clock, the lamp, the elephant ash tray, the marine print on the wall.
+
+===Chinese===
+随后那座城与那张脸滑出了焦点；幻象像一盏熄灭的幻灯，黯淡下去，灰色又围拢过来。
+
+钱伯斯先生推开家门。但他没有锁门。锁已经不需要了……再也不需要了。
+
+炉栅里还有几块炭在焖烧。他走过去，拨旺它们，耙开灰，添上柴。火焰欢快地蹿起，在烟囱的喉管里跳舞。
+
+他没脱帽子外套，精疲力竭地陷进心爱的椅子里，闭上眼，又睁开。
+
+看到房间毫无变化，他宽慰地叹了口气。样样都在惯常的位置：那座钟，那盏灯，大象烟灰缸，墙上的海景版画。
+
+===Original===
+
+Everything was as it should be. The clock measured the silence with its measured ticking; it chimed abruptly and the vase sent up its usual sympathetic vibration.
+
+This was his room, he thought. Rooms acquire the personality of the person who lives in them, become a part of him. This was his world, his own private world, and as such it would be the last to go.
+
+But how long could he﻿ ﻿… his brain﻿ ﻿… maintain its existence?
+
+Mr. Chambers stared at the marine print and for a moment a little breath of reassurance returned to him. *They* couldn’t take this away. The rest of the world might dissolve because there was insufficient power of thought to retain its outward form.
+
+But this room was his. He alone had furnished it. He alone, since he had first planned the house’s building, had lived here.
+
+This room would stay. It must stay on﻿ ﻿… it must.﻿ ﻿…
+
+===Chinese===
+一切都原封不动。摆钟用它从容的滴答计量着寂静；它蓦地敲响，花瓶照例嗡嗡地共鸣起来。
+
+这是他的房间，他想。房间会沾染住在里面那个人的性情，变成他的一部分。这是他的世界，他私有的世界，正因如此，它会是最晚消失的一个。
+
+可他……他的大脑……还能把它维持多久？
+
+钱伯斯先生凝视着那幅海景版画，有一刻，一丝宽慰回到他心里。*他们*夺不走这个。世界其余的部分或许会消融，因为没有足够的思想之力来维系它的外表。
+
+可这个房间是他的。只有他一人布置了它。自他最初规划这座房子的建造以来，只有他一人住在这里。
+
+这个房间会留下。它一定撑下去……一定。……
+
+===Original===
+
+He rose from his chair and walked across the room to the book case, stood staring at the second shelf with its single volume. His eyes shifted to the top shelf and swift terror gripped him.
+
+For all the books weren’t there. A lot of books weren’t there! Only the most beloved, the most familiar ones.
+
+So the change already had started here! The unfamiliar books were gone and that fitted in the pattern﻿ ﻿… for it would be the least familiar things that would go first.
+
+Wheeling, he stared across the room. Was it his imagination, or did the lamp on the table blur and begin to fade away?
+
+But as he stared at it, it became clear again, a solid, substantial thing.
+
+===Chinese===
+他从椅子上起身，穿过房间走到书柜前，站着凝望那层只放着一册书的第二层。他的目光移到最上层，一阵迅疾的恐怖攫住了他。
+
+因为书没有全在。好多书都不在了！只剩下他最心爱的、最熟稔的那些。
+
+这么说，变化已经波及到这里了！那些不熟的书先没了，这正合那个模式……因为最先消失的，必是最不熟悉的东西。
+
+他猛地转身，朝房间对面望去。是错觉吗，还是桌上那盏灯真的模糊起来、开始消隐？
+
+可他盯着它看，它又清晰起来，一件结结实实的东西。
+
+===Original===
+
+For a moment real fear reached out and touched him with chilly fingers. For he knew that this room no longer was proof against the thing that had happened out there on the street.
+
+Or had it really happened? Might not all this exist within his own mind? Might not the street be as it always was, with laughing children and barking dogs? Might not the Red Star confectionery still exist, splashing the street with the red of its neon sign?
+
+Could it be that he was going mad? He had heard whispers when he had passed, whispers the gossiping housewives had not intended him to hear. And he had heard the shouting of boys when he walked by. They thought him mad. Could he be really mad?
+
+But he knew he wasn’t mad. He knew that he perhaps was the sanest of all men who walked the earth. For he, and he alone, had foreseen this very thing. And the others had scoffed at him for it.
+
+===Chinese===
+有一瞬间，真正的恐惧伸出手来，用冰冷的手指碰了碰他。因为他知道，这个房间再也挡不住街上发生的那种事了。
+
+又或者，那事真的发生过吗？这一切会不会都只存在于他自己的心里？街道会不会还是老样子，有欢笑的孩子和吠叫的狗？红星糖果店会不会也还在，霓虹招牌的红光还泼洒在街上？
+
+会不会是他疯了？他走过时听到过窃窃私语，那些爱嚼舌的主妇没打算让他听见的私语。他也听到过男孩子在他走过时的叫喊。他们觉得他疯了。他真的疯了吗？
+
+可他知道自己没有疯。他知道，在世上行走的所有人里，他或许正是神志最清明的一个。因为这件事，只有他，唯独他，曾预见过。而别人为此嘲笑过他。
+
+===Original===
+
+Somewhere else the children might be playing on a street. But it would be a different street. And the children undoubtedly would be different too.
+
+For the matter of which the street and everything upon it had been formed would now be cast in a different mold, stolen by different minds in a different dimension.
+
+> Perhaps we shall come upon a day, far distant, when our plane, our world will dissolve beneath our feet and before our eyes as some stronger intelligence reaches out from the dimensional shadows of the very space we live in and wrests from us the matter which we know to be our own.
+
+===Chinese===
+在别的什么地方，孩子们或许还在一条街上玩耍。但那会是另一条街。孩子们无疑也会不一样。
+
+因为构成那条街及其上万物的那种物质，如今将被铸进另一个模子，被另一个维度里别的心灵偷走。
+
+> 也许终有那么一天，在遥远的未来，当某种更强大的智能从我们栖居空间的维度暗影里探出手来，夺走我们明知属于我们自己的物质时，我们的平面、我们的世界，就会在我们脚下、在我们眼前消融。
+
+===Original===
+
+But there had been no need to wait for that distant day. Scant years after he had written those prophetic words the thing was happening. Man had played unwittingly into the hands of those other minds in the other dimension. Man had waged a war and war had bred a pestilence. And the whole vast cycle of events was but a detail of a cyclopean plan.
+
+He could see it all now. By an insidious mass hypnosis minions from that other dimension﻿ ﻿… or was it one supreme intelligence﻿ ﻿… had deliberately sown the seeds of dissension. The reduction of the world’s mental power had been carefully planned with diabolic premeditation.
+
+On impulse he suddenly turned, crossed the room and opened the connecting door to the bedroom. He stopped on the threshold and a sob forced its way to his lips.
+
+There was no bedroom. Where his stolid four poster and dresser had been there was greyish nothingness.
+
+Like an automaton he turned again and paced to the hall door. Here, too, he found what he had expected. There was no hall, no familiar hat rack and umbrella stand.
+
+===Chinese===
+然而根本不必等到那遥远的一天。他写下那些预言式的字句之后不过寥寥数年，这件事就在发生了。人类不知不觉地落入了另一个维度里那些心灵的掌心。人类打了一场战争，战争孕育了一场瘟疫。而这整轮浩大的事件循环，不过是一项庞大计划中的一个细节。
+
+现在他全都看明白了。借着一种阴险的群体催眠，那个维度里的爪牙……抑或是一位至高的智能……蓄意播下了纷争的种子。削减世界的心智力量，是经过周密筹划、怀着恶魔般的预谋一步步做成的。
+
+他一时冲动，猛地转身，穿过房间，推开通卧室的连门。他在门槛上停住，一声呜咽不由自主地涌到唇边。
+
+卧室没有了。他那结实的四柱床和衣柜原来所在的地方，是一片灰蒙蒙的虚无。
+
+他像个机器人似的又转过身，踱到通门厅的门。在这里，他也找到了他所料到的东西。门厅没有了，熟悉的衣帽架和伞架也没有了。
+
+===Original===
+
+Nothing.﻿ ﻿…
+
+Weakly Mr. Chambers moved back to his chair in the corner.
+
+“So here I am,” he said, half aloud.
+
+So there he was. Embattled in the last corner of the world that was left to him.
+
+Perhaps there were other men like him, he thought. Men who stood at bay against the emptiness that marked the transition from one dimension to another. Men who had lived close to the things they loved, who had endowed those things with such substantial form by power of mind alone that they now stood out alone against the power of some greater mind.
+
+===Chinese===
+什么都没有。……
+
+钱伯斯先生虚弱地挪回角落里他的椅子。
+
+「于是我到了这一步，」他半出声地说。
+
+于是他到了这一步。困守在留给他的世界最后一个角落里，负隅顽抗。
+
+也许还有别的男人和他一样，他想。那些在标志着从这一个维度通往另一个维度之过渡的空虚面前困兽犹斗的人。那些与自己所爱之物朝夕相依、仅凭心灵之力便赋予那些东西如此坚实形态的人，如今正孤零零地抗衡着某种更伟大心灵的力量。
+
+===Original===
+
+The street was gone. The rest of his house was gone. This room still retained its form.
+
+This room, he knew, would stay the longest. And when the rest of the room was gone, this corner with his favorite chair would remain. For this was the spot where he had lived for twenty years. The bedroom was for sleeping, the kitchen for eating. This room was for living. This was his last stand.
+
+These were the walls and floors and prints and lamps that had soaked up his will to make them walls and prints and lamps.
+
+He looked out the window into a blank world. His neighbors’ houses already were gone. They had not lived with them as he had lived with this room. Their interests had been divided, thinly spread; their thoughts had not been concentrated as his upon an area four blocks by three, or a room fourteen by twelve.
+
+===Chinese===
+街道没有了。房子的其余部分没有了。这个房间还维持着形态。
+
+这个房间，他知道，会支撑得最久。等房间的其余部分都消失了，这个摆着他心爱椅子的角落还会留着。因为这是他生活了二十年的地方。卧室是用来睡的，厨房是用来吃的。这个房间是用来活的。这是他最后的阵地。
+
+正是这些墙壁、地板、版画和灯，浸透了他的意志，才成了墙壁、版画和灯。
+
+他望向窗外那个空茫的世界。邻居们的房子早已消失了。他们不曾像他住在这个房间里那样与它们相依而居。他们的兴趣分散而稀薄；他们的思想不像他那样，凝注在四乘三个街区的一小片地上，或一间十四乘十二英尺的房间里。
+
+---
+
+===Original===
+
+Staring through the window, he saw it again. The same vision he had looked upon before and yet different in an indescribable way. There was the city illumined in the sky. There were the elliptical towers and turrets, the cube-shaped domes and battlements. He could see with stereoscopic clarity the aerial bridges, the gleaming avenues sweeping on into infinitude. The vision was nearer this time, but the depth and proportion had changed﻿ ﻿… as if he were viewing it from two concentric angles at the same time.
+
+And the face﻿ ﻿… the face of magnitude﻿ ﻿… of power of cosmic craft and evil.﻿ ﻿…
+
+Mr. Chambers turned his eyes back into the room. The clock was ticking slowly, steadily. The greyness was stealing into the room.
+
+The table and radio were the first to go. They simply faded away and with them went one corner of the room.
+
+And then the elephant ash tray.
+
+===Chinese===
+透过窗户凝望，他又看见了它。还是他先前见过的那幅幻象，却又以一种难以言说的方式变了。那座城在天空中发亮。有椭圆形的塔楼与角塔，立方形的穹顶与城垛。他能以立体的清晰看见那些空中飞桥，看见那些闪亮的大道一路延伸进无穷。这一次幻象更近了，可景深与比例变了……仿佛他正同时从两个同心的角度观看它。
+
+还有那张脸……那张庞大的脸……透着宇宙级的机诈与邪恶之力。……
+
+钱伯斯先生把目光收回房间里。摆钟缓慢而平稳地滴答着。灰色正悄悄渗进房间。
+
+桌子和收音机最先消失。它们就那样淡去了，房间的一角也随它们一同去了。
+
+然后是大象烟灰缸。
+
+===Original===
+
+“Oh, well,” said Mr. Chambers, “I never did like that very well.”
+
+Now as he sat there it didn’t seem queer to be without the table or the radio. It was as if it were something quite normal. Something one could expect to happen.
+
+Perhaps, if he thought hard enough, he could bring them back.
+
+But, after all, what was the use? One man, alone, could not stand off the irresistible march of nothingness. One man, all alone, simply couldn’t do it.
+
+===Chinese===
+「唉，算了，」钱伯斯先生说，「那东西我本来就从来不太喜欢。」
+
+此刻坐在那里，没有了桌子和收音机，他也不觉得古怪了。仿佛那是再正常不过的事。一件可以料到会发生的事。
+
+也许，只要他用心使劲去想，还能把它们想回来。
+
+可说到底，又有什么用呢？一个人，孤身一人，挡不住虚无那不可抗拒的进军。一个人，彻底的孤身一人，根本做不到。
+
+===Original===
+
+He wondered what the elephant ash tray looked like in that other dimension. It certainly wouldn’t be an elephant ash tray nor would the radio be a radio, for perhaps they didn’t have ash trays or radios or elephants in the invading dimension.
+
+He wondered, as a matter of fact, what he himself would look like when he finally slipped into the unknown. For he was matter, too, just as the ash tray and radio were matter.
+
+He wondered if he would retain his individuality﻿ ﻿… if he still would be a person. Or would he merely be a thing?
+
+There was one answer to all of that. He simply didn’t know.
+
+===Chinese===
+他想知道那只大象烟灰缸在另一个维度里是什么样子。它肯定不会是一只大象烟灰缸，收音机也不会是收音机，因为在那入侵的维度里，说不定根本没有烟灰缸，没有收音机，也没有大象。
+
+说真的，他想知道，等他自己最终滑进那未知之境时，会是什么样子。因为他是物质，正如烟灰缸和收音机是物质一样。
+
+他不知道自己还能不能保住他的自我……还能不能算是一个人。还是只会变成一件东西？
+
+这一切只有一个答案。他压根儿不知道。
+
+===Original===
+
+Nothingness advanced upon him, ate its way across the room, stalking him as he sat in the chair underneath the lamp. And he waited for it.
+
+The room, or what was left of it, plunged into dreadful silence.
+
+Mr. Chambers started. The clock had stopped. Funny﻿ ﻿… the first time in twenty years.
+
+He leaped from his chair and then sat down again.
+
+===Chinese===
+虚无向他进逼，一路蚕食着房间，悄悄逼近坐在灯下椅子里的他。而他等着它。
+
+房间——或者说它的残余——陷入了可怕的寂静。
+
+钱伯斯先生一惊。钟停了。怪事……二十年来的头一回。
+
+他从椅子上跳起来，随即又坐下了。
+
+===Original===
+
+The clock hadn’t stopped.
+
+It wasn’t there.
+
+There was a tingling sensation in his feet.
+
+===Chinese===
+钟没有停。
+
+它不在了。
+
+他的脚底泛起一阵麻刺感。
+
 ## Message from Mars / 来自火星的信息
 
 ### I / 一
@@ -1972,197 +2792,344 @@ Dazedly, the mechanic took off his greasy cap, laid it carefully on the desk, re
 
 「到客栈去等着，」技工出主意道，「他迟早会来。除了风湿闹腾的日子，他隔三差五准来一趟，取一捆报纸。他订了份日报，真订着呢。这一带就他一个人还读点儿什么。可他读的净是体育版。格斯对体育可着迷了。」
 
-## Project Mastodon / 乳齿象计划
+## The Call from Beyond / 来自彼方的召唤
 
-### I / 一
-
-===Original===
-The chief of protocol said, “Mr. Hudson of﻿—ah﻿—Mastodonia.”
-The secretary of state held out his hand. “I’m glad to see you, Mr. Hudson. I understand you’ve been here several times.”
-“That’s right,” said Hudson. “I had a hard time making your people believe I was in earnest.”
-“And are you, Mr. Hudson?”
-“Believe me, sir, I would not try to fool you.”
-“And this Mastodonia,” said the secretary, reaching down to tap the document upon the desk. “You will pardon me, but I’ve never heard of it.”
-
-===Chinese===
-礼宾司长开口道：「这位是——呃——乳齿象国（Mastodonia）来的哈德森先生（Mr. Hudson）。」
-国务卿伸出手来。「很高兴见到你，哈德森先生。我了解你已经来过好几趟了。」
-「没错，」哈德森说，「我费了好大劲才让贵方的人相信我是认真的。」
-「那你确实是认真的吗，哈德森先生？」
-「请相信我，先生，我绝无欺瞒您的意思。」
-「至于这个乳齿象国嘛，」国务卿说着，伸手点了点桌上的文件，「还请你原谅，我从来没听说过它。」
+## I The Pyramid of Bottles / 一 瓶子金字塔
 
 ===Original===
-“It’s a new nation,” Hudson explained, “but quite legitimate. We have a constitution, a democratic form of government, duly elected officials, and a code of laws. We are a free, peace-loving people and we are possessed of a vast amount of natural resources and﻿—”
-“Please tell me, sir,” interrupted the secretary, “just where are you located?”
-“Technically, you are our nearest neighbors.”
-“But that is ridiculous!” exploded Protocol.
-“Not at all,” insisted Hudson. “If you will give me a moment, Mr. Secretary, I have considerable evidence.”
-He brushed the fingers of Protocol off his sleeve and stepped forward to the desk, laying down the portfolio he carried.
+The pyramid was built of bottles, hundreds of bottles that flashed and glinted as if with living fire, picking up and breaking up the misty light that filtered from the distant sun and still more distant stars.
+Frederick West took a slow step forward, away from the open port of his tiny ship. He shook his head and shut his eyes and opened them again and the pyramid was still there. So it was no figment, as he had feared, of his imagination, born in the darkness and the loneliness of his flight from Earth.
+It was there and it was a crazy thing. Crazy because it should not be there, at all. There should be nothing here on this almost unknown slab of tumbling stone and metal.
+For no one lived on Pluto’s moon. No one ever visited Pluto’s moon. Even he, himself, hadn’t intended to until, circling it to have a look before going on to Pluto, he had seen that brief flash of light, as if someone might be signaling. It had been the pyramid, of course. He knew that now. The stacked-up bottles catching and reflecting light.
 
 ===Chinese===
-「它是个新兴国家，」哈德森解释道，「但完全合法。我们有宪法，有民主政体，有经正当选举产生的官员，还有一整套法典。我们是个自由、热爱和平的民族，坐拥极为丰富的自然资源，而且——」
-「请告诉我，先生，」国务卿打断道，「你们究竟坐落在什么地方？」
-「严格说来，你们是我们最近的邻居。」
-「可这简直荒唐！」礼宾司长炸了。
-「一点也不荒唐，」哈德森坚持道，「请给我片刻时间，国务卿先生，我手头有相当可观的证据。」
-他拂开礼宾司长搭在自己袖子上的手指，径直走到桌前，放下随身带来的公文包。
+那座金字塔是用瓶子垒成的，成百上千只瓶子闪烁生辉，仿佛燃着活火，把从遥远的太阳和更加遥远的星辰间滤下的朦胧光线拾起、揉碎。
+
+弗雷德里克·韦斯特（Frederick West）缓缓向前迈了一步，离开他那艘小飞船敞开的舱门。他摇了摇头，闭上眼睛，再睁开——金字塔还在那儿。所以它并不是他方才担心的那种幻象，不是在他逃离地球的黑暗与孤独中滋生的想象。
+
+它就在那儿，而且是件疯癫的东西。疯癫在于它根本不该出现在这儿。在这块几乎无人知晓的、翻滚于太空中的石头与金属上，本该什么都没有。
+
+因为没有谁住在冥王星之卫星上。也从来没有人造访过冥王星之卫星。就连他自己，原本也没这个打算——直到绕着它兜一圈、想在继续飞往冥王星之前看上一眼时，他瞥见了那一瞬闪光，像是有谁在打信号。那当然就是金字塔。他现在知道了。是那些垒起来的瓶子接住又反射了光。
 
 ===Original===
-“Go ahead, Mr. Hudson,” said the secretary. “Why don’t we all sit down and be comfortable while we talk this over?”
-“You have my credentials, I see. Now here is a propos﻿—”
-“I have a document signed by a certain Wesley Adams.”
-“He’s our first president,” said Hudson. “Our George Washington, you might say.”
-“What is the purpose of this visit, Mr. Hudson?”
-“We’d like to establish diplomatic relations. We think it would be to our mutual benefit. After all, we are a sister republic in perfect sympathy with your policies and aims. We’d like to negotiate trade agreements and we’d be grateful for some Point Four aid.”
+Behind the pyramid stood a space hut, squatted down among the jagged boulders. But there was no movement, no sign of life. No one was tumbling out of the entrance lock to welcome him. And that was strange, he thought. For visitors must be rare, if, indeed, they came at all.
+Perhaps the pyramid really was a signaling device, although it would be a clumsy way of signaling. More likely a madman’s caprice. Come to think of it, anyone who was sufficiently deranged to live on Pluto’s moon would be a fitting architect for a pyramid of bottles.
+The moon was so unimportant that it wasn’t even named. The spacemen, on those rare occasions when they mentioned it at all, simply called it “Pluto’s moon” and let it go at that.
+No one came out to this sector of space any more. Which, West told himself parenthetically, is exactly why I came. For if you could slip through the space patrol you would be absolutely safe. No one would ever bother you.
 
 ===Chinese===
-「请讲，哈德森先生，」国务卿说，「我们何不都坐下，舒舒服服地把这件事谈一谈？」
-「我看得出来，您已经验看过我的国书。喏，这儿是一份提议——」
-「我这里有一份文件，由某位韦斯利·亚当斯（Wesley Adams）签署。」
-「他是我们的首任总统，」哈德森说，「可以说，是我们的乔治·华盛顿。」
-「你此行的目的是什么，哈德森先生？」
-「我们想建立外交关系。我们认为这对我们双方都有利。毕竟，我们是一个与贵国的政策和目标完全同心的姊妹共和国。我们愿意谈判签订贸易协定，若能得到一些『第四点计划』的援助，我们将不胜感激。」
+金字塔后面立着一座太空棚屋，蹲伏在嶙峋的巨石之间。可是没有动静，没有生命的迹象。没有人从入口气闸里翻身出来迎接他。这就怪了，他想。因为访客必定稀罕——倘若真有访客的话。
+
+说不定这金字塔真是种信号装置，虽然用这种方式打信号未免笨拙。更可能是一个疯子的随心所欲。细想起来，凡是疯到肯住在冥王星之卫星上的人，正配给一座瓶子金字塔当建筑师。
+
+这颗卫星无足轻重到连名字都没有。太空人难得提起它，即便提起，也只是叫一声「冥王星之卫星」便就此作罢。
+
+再没有人到这片太空区域来了。而这，韦斯特在心里插了一句，正是我来这儿的原因。因为只要能躲过太空巡逻队，你就绝对安全。永远不会有人来找你的麻烦。
 
 ===Original===
-The secretary smiled. “Naturally. Who doesn’t?”
-“We’re prepared to offer something in return,” Hudson told him stiffly. “For one thing, we could offer sanctuary.”
-“Sanctuary!”
-“I understand,” said Hudson, “that in the present state of international tensions, a foolproof sanctuary is not something to be sneezed at.”
-The secretary turned stone cold. “I’m an extremely busy man.”
-Protocol took Hudson firmly by the arm. “Out you go.”
+No one bothered Pluto these days. Not since the ban had been slapped on it three years before, since the day the message had come through from the scientists in the cold laboratories which had been set up several years before that.
+No one came to the planet now. Especially with the space patrol on guard﻿ ﻿… although there were ways of slipping through. If one knew where the patrol ships would be at certain times and build up one’s speed and shut off the engines, coasting on momentum in the shadow of the planet, one could get to Pluto.
+West was near the pyramid now and he saw that it was built of whisky bottles. All empty, very empty, their labels fresh and clear.
+West straightened up from staring at the bottles and advanced toward the hut. Locating the lock, he pressed the button. There was no response. He pressed it again. Slowly, almost reluctantly, the lock swung in its seat. Swiftly he stepped inside and swung over the lever that closed the outer lock, opened the inner one.
 
 ===Chinese===
-国务卿微微一笑。「那是自然。谁不想呢？」
-「我们也准备有所回报，」哈德森板着脸告诉他，「比如说，我们可以提供庇护所。」
-「庇护所！」
-「据我所知，」哈德森说，「在当前这种国际紧张局势下，一处万无一失的庇护所，可不是可以嗤之以鼻的东西。」
-国务卿的脸色冷得像块石头。「我是个忙得不可开交的人。」
-礼宾司长一把牢牢抓住哈德森的胳膊。「你请出去吧。」
+这些日子没有谁再来理会冥王星了。自打三年前禁令贴到它头上、自打那道消息从低温实验室的科学家们那里传来那天起——那几座实验室，又是更早几年前建起来的。
+
+如今没有人再到这颗行星上来。尤其还有太空巡逻队把守……不过总有溜进去的法子。只要知道巡逻船什么时候会出现在什么地方，提前攒足速度，关掉发动机，借着惯性滑进行星的阴影里，就能到冥王星。
+
+韦斯特此刻已走近金字塔，看清了它是用威士忌酒瓶垒成的。全都空了，空得很彻底，瓶上的标签却鲜亮清晰。
+
+韦斯特从瓶子上直起身，朝棚屋走去。他找到气闸，按了按钮。没有回应。他又按了一次。闸门缓缓地、几乎是不情愿地在门座里转开了。他闪身进去，扳动连杆关上外闸，又打开了内闸。
+
+===Original===
+Dim light oozed from the interior of the hut and through his earphones West heard the dry rustle of tiny claws whispering across the floor. Then a gurgling, like water running down a pipe.
+Heart in his mouth, thumb hooked close to the butt of his pistol, West stepped quickly across the threshold of the lock.
+A man, clad in motheaten underwear, sat on the edge of the cot. His hair was long and untrimmed, his whiskers sprouted in black ferocity. From the mat of beard two eyes stared out, like animals brought to bay in caves. A bony hand thrust out a whisky bottle in a gesture of invitation.
+
+===Chinese===
+昏暗的光线从棚屋内部渗出来，韦斯特透过耳机听见细小的爪子擦过地板的干涩窸窣声。接着是一阵咕噜声，像水顺着管道流下去。
+
+心提到了嗓子眼，拇指勾在手枪柄旁，韦斯特快步跨过气闸的门槛。
+
+一个男人坐在行军床边，身上是虫蛀过的内衣裤。他头发又长又乱，络腮胡子黑森森地虬结而出。那片胡须的毡网后面瞪出两只眼睛，像被逼进洞穴绝境的野兽。一只枯瘦的手递出一瓶威士忌，是个邀请的姿势。
+
+===Original===
+The whiskers moved and a croak came from them. “Have a snort,” it said.
+West shook his head. “I don’t drink.”
+“I do,” the whiskers said. The hand tilted the bottle and the bottle gurgled.
+West glanced swiftly around the room. No radio. That made it simpler. If there had been a radio he would have had to smash it. For, he realized now, it had been a silly thing to do, stopping on this moon. No one knew where he was﻿ ﻿… and that was the way it should have stood.
+
+===Chinese===
+胡子动了动，里面发出一声嘶哑的咕哝。「来一口，」它说。
+
+韦斯特摇了摇头。「我不喝酒。」
+
+「我喝，」胡子说。那只手举起瓶子，瓶里咕噜作响。
+
+韦斯特飞快地扫视屋内。没有无线电。这就简单了。倘若有一台，他就不得不砸了它。因为他现在明白，在这颗卫星上停留本是件蠢事。没有谁知道他在哪儿……而事情本该就这么保持下去。
+
+===Original===
+West snapped his visor up.
+“Drinking myself to death,” the whiskers told him.
+West stared, astounded at the utter poverty, at the absolute squalor of the place.
+“Three years,” said the man. “Not a single sober breath in three solid years.” He hiccuped. “Getting me,” he said. His left hand came up and thumped his shrunken chest. Lint flew from the ragged underwear. The right hand still clutched the bottle.
+“Earth years,” the whiskers explained. “Three Earth years. Not Pluto years.”
+
+===Chinese===
+韦斯特啪地掀起面罩。
+
+「我正把自己喝死呢，」胡子对他说。
+
+韦斯特怔怔地看着，为这彻骨的赤贫、为这地方十足的脏乱而骇然。
+
+「三年了，」男人说，「整整三年，没喘过一口清醒的气。」他打了个酒嗝。「快找上我了，」他说。左手抬起来，捶了捶瘪陷的胸膛。破内衣上飞下绒絮。右手仍攥着那只瓶子。
+
+「地球年，」胡子解释道，「三个地球年。不是冥王星年。」
 
 ---
 
 ===Original===
-General Leslie Bowers put in a call to State and got the secretary.
-“I don’t like to bother you, Herb,” he said, “but there’s something I want to check. Maybe you can help me.”
-“Glad to help you if I can.”
-“There’s a fellow hanging around out here at the Pentagon, trying to get in to see me. Said I was the only one he’d talk to, but you know how it is.”
-“I certainly do.”
-“Name of Huston or Hudson or something like that.”
-“He was here just an hour or so ago,” said the secretary. “Crackpot sort of fellow.”
+A thing that chattered came out of the shadows in one corner of the hut and leaped upon the bed. It hunched itself beside the man and stared leeringly at West, its mouth a slit that drooled across its face, its puckered hide a horror in the sickly light.
+“Meet Annabelle,” said the man. He whistled at the thing and it clambered to his shoulder, cuddling against his cheek.
+West shivered at the sight.
+“Just passing through?” the man inquired.
 
 ===Chinese===
-莱斯利·鲍尔斯将军（General Leslie Bowers）致电国务院，接通了国务卿。
-「我不想打扰你，赫布（Herb），」他说，「不过有件事我想核实一下。也许你能帮上忙。」
-「帮得上忙的话，乐意效劳。」
-「有个人在五角大楼这边转来转去，想方设法要见我。说除我之外他谁都不谈，不过你知道这类事是怎么回事。」
-「我当然知道。」
-「叫什么赫斯顿啦、哈德森啦，反正是诸如此类的名字。」
-「一两个小时前他刚来过这儿，」国务卿说，「疯疯癫癫一路子的家伙。」
+一个叽叽喳喳的东西从棚屋一角的暗影里钻出来，蹦上了床。它挨着男人蹲伏下来，淫邪地盯着韦斯特，那张嘴只是一道横过脸孔的细缝，淌着涎水，皱缩的皮在病恹恹的光线里透着可怖。
+
+「见见安娜贝尔（Annabelle），」男人说。他冲那东西打了个呼哨，它便攀上他的肩头，偎着他的脸颊蹭来蹭去。
+
+韦斯特看得打了个寒噤。
+
+「路过？」男人问。
 
 ===Original===
-“He’s gone now?”
-“Yes. I don’t think he’ll be back.”
-“Did he say where you could reach him?”
-“No, I don’t believe he did.”
-“How did he strike you? I mean what kind of impression did you get of him?”
-“I told you. A crackpot.”
-“I suppose he is. He said something to one of the colonels that got me worrying. Can’t pass up anything, you know﻿—not in the Dirty Tricks Department. Even if it’s crackpot, these days you got to have a look at it.”
+“My name is West,” West told him. “Heading for Pluto.”
+“Ask them to show you the painting,” said the man. “Yes, you must see the painting.”
+“The painting?”
+“You deaf?” asked the man, belligerently. “I said a painting. You understand﻿—a picture.”
+“I understand,” said West. “But I didn’t know there were any paintings there. Didn’t even know there was anybody there.”
+“Sure there is,” said the man. “There’s Louis and﻿—”
+He lifted the bottle and took a snort.
 
 ===Chinese===
-「他走了？」
-「走了。我想他不会回来了。」
-「他说过到哪儿能找到他吗？」
-「没有，我记得他没说。」
-「他给你的感觉怎么样？我是说，你对他是个什么印象？」
-「我说过了。一个疯子。」
-「我想也是。可他对一位上校说了些话，害我放心不下。什么都不能放过，你知道的——干肮脏把戏这一行就是这样。哪怕是疯子的胡话，如今也得亲眼过一遍。」
+「我叫韦斯特，」韦斯特告诉他，「目的地冥王星。」
+
+「让他们带你看看那幅画，」男人说，「对，你一定得看看那幅画。」
+
+「那幅画？」
+
+「你聋了？」男人挑衅地问，「我说的是一幅画。你懂吗——一张图。」
+
+「我懂，」韦斯特说，「可我不知道那儿有什么画。连那儿有没有人都不知道。」
+
+「当然有，」男人说，「有路易斯，还有——」
+
+他举起瓶子，灌了一口。
 
 ===Original===
-“He offered sanctuary,” said the secretary indignantly. “Can you imagine that!”
-“He’s been making the rounds, I guess,” the general said. “He was over at A.E.C. Told them some sort of tale about knowing where there were vast uranium deposits. It was the A.E.C. that told me he was heading your way.”
-“We get them all the time. Usually we can ease them out. This Hudson was just a little better than the most of them. He got in to see me.”
-“He told the colonel something about having a plan that would enable us to establish secret bases anywhere we wished, even in the territory of potential enemies. I know it sounds crazy.﻿ ﻿…”
-“Forget it, Les.”
-“You’re probably right,” said the general, “but this idea sends me. Can you imagine the look on their Iron Curtain faces?”
+“I got alcoholism,” said the man. “Good thing, alcoholism. Keeps colds away. Can’t catch a cold when you got alcoholism. Kills you quicker than a cold, though. Why, you might go on for years having colds﻿—”
+“Look,” urged West, “you have to tell me about Pluto. About who’s there. And the painting. How come you know about them?”
+The eyes regarded him with drunken cunning.
+“You’d have to do something for me. Couldn’t give you information like that out of the goodness of my heart.”
 
 ===Chinese===
-「他提出要提供庇护所，」国务卿愤愤地说，「你想想看！」
-「我看他一直在挨家挨户地跑，」将军说，「他还去过原子能委员会（A.E.C.），给他们讲了套说辞，说他知道哪儿有巨大的铀矿藏。正是原子能委员会告诉我，他正往你那边去。」
-「这种人我们随时都在接待。通常我们能把他们客客气气地打发走。这个哈德森比他们大多数都高明那么一点儿。他见到我了。」
-「他跟那位上校说了些话，大意是他有个计划，能让我们在任何想要的地方建立秘密基地，哪怕是在潜在敌国的领土上。我知道这听起来很疯。……」
-「算了吧，莱斯（Les）。」
-「你多半说得对，」将军说，「可这个主意实在让我着迷。你能想象铁幕那帮人脸上的神情吗？」
+「我得了酒精中毒，」男人说，「酒精中毒是好事。不感冒。得了酒精中毒就感冒不了。不过它要你的命比感冒快。要知道，感冒的话你兴许还能拖上好些年——」
+
+「听着，」韦斯特催促道，「你得跟我讲讲冥王星的事。讲讲谁在那儿。还有那幅画。你怎么知道这些的？」
+
+那双眼睛带着醉汉的狡黠打量他。
+
+「你得替我做件事。这样的消息，我可不能光凭一片好心就白给你。」
+
+===Original===
+“Of course,” agreed West. “Anything that you would like. You just name it.”
+“You got to take Annabelle out of here,” the man told him. “Take her back where she belongs. It isn’t any place for a girl like her. No fit life for her to lead. Living with a sodden wreck like me. Used to be a great man once﻿ ﻿… yes, sir, a great man. It all came of looking for a bottle. One particular bottle. Had to sample all of them. Every last one. And when I sampled them, there was nothing else to do but drink them up. They’d spoil for sure if you let them stand around. And who wants a lot of spoiled liquor cluttering up the place?”
+He took another shot.
+
+===Chinese===
+「当然可以，」韦斯特应道，「你喜欢什么都行。你只管开口。」
+
+「你得把安娜贝尔带出去，」男人告诉他，「把她带回她该待的地方。这儿不是她这样的姑娘待的地方。她不该过这种日子。跟一个像我这样烂醉的废人住在一起。我从前也是个了不起的人物……是的，先生，了不起的人物。全都坏在找一只瓶子上。一只特别的瓶子。只好把每一只都尝一遍。一只不落。尝过了，就没别的办法，只好喝光。搁着不管，它们准会变质。再说了，谁愿意让一堆变质的酒把地方弄得乱七八糟？」
+
+他又灌了一口。
+
+===Original===
+“Been at it ever since,” he explained. “Almost got them now. Ain’t many of them left. Used to think that I’d find the right bottle before it was too late and then everything would be all right. Wouldn’t do me no good to find it now, because I’m going to die. Enough left to last me, though. Aim to die plastered. Happy way to die.”
+“But what about those people on Pluto?” demanded West.
+The whiskers snickered. “I fooled them. They gave me my choice. Take anything you want, they said. Bighearted, you understand. Pals to the very last. So I took the whisky. Cases of it. They didn’t know, you see. I tricked them.”
+“I’m sure you did,” said West. Tiny, icy feet ran up and down his spine. For there was madness here, he knew, but madness with a pattern. Somewhere, somehow, this twisted talk would fall into a pattern that would make sense.
+
+===Chinese===
+「打那以后就一直干这个，」他解释道，「现在快喝完了。剩得不多了。从前总以为，趁还不算太晚，我会找到那只对的瓶子，然后一切都会好起来。现在找到了也没用，因为我快死了。不过剩下的够我撑到最后。打算喝得烂醉地死。痛痛快快的死法。」
+
+「可冥王星上那些人呢？」韦斯特追问。
+
+胡子嘿嘿地笑了。「我把他们耍了。他们让我自己挑。想要什么就拿什么，他们说。大手笔，你懂吧。到头来都是好伙伴。于是我要了威士忌。成箱成箱的。他们不知道底细，你瞧。我把他们骗过去了。」
+
+「我相信你确实耍了他们，」韦斯特说。细小冰冷的脚顺着他的脊背上上下下地跑。因为这里头有疯癫，他知道，可是一种有章法的疯癫。这番颠三倒四的话，总会在某个地方、以某种方式，落进一个说得通的章法里。
+
+===Original===
+“But something went wrong,” the man declared. “Something went wrong.”
+Silence whistled in the room.
+“You see, Mr. Best,” the man declared. “I﻿—”
+“West,” said West. “Not Best. West.”
+The man did not seem to notice. “I’m going to die, you understand. Any minute, maybe. Got a liver and heart and either one could kill me. Drinking does that to you. Never used to drink. Got into the habit when I was sampling all these bottles. Got a taste for it. Then there wasn’t anything to do﻿—”
+
+===Chinese===
+「可是出了岔子，」男人断言道，「出了岔子。」
+
+寂静在屋里呼啸。
+
+「你瞧，贝斯特先生，」男人说道，「我——」
+
+「韦斯特，」韦斯特说，「不是贝斯特。是韦斯特。」
+
+男人似乎没听见。「我就要死了，你明白。说不定就在哪一分钟。肝和心脏都有毛病，哪一样都能要我的命。喝酒就会这样。从前从来不喝的。尝这些瓶子的时候养成了习惯。喝出滋味来了。然后就收不了手了——」
+
+===Original===
+He hunched forward.
+“Promise you will take Annabelle,” he croaked.
+Annabelle tittered at West, slobber drooling from her mouth.
+“But I can’t take her back,” West protested, “unless I know where she came from. You have to tell me that.”
+The man waggled a finger. “From far away,” he croaked, “and yet not so very far. Not so very far if you know the way.”
+
+===Chinese===
+他佝偻着朝前俯下身。
+
+「答应我，你要带走安娜贝尔，」他哑声道。
+
+安娜贝尔冲韦斯特嘻嘻地笑，嘴边淌着涎水。
+
+「可我没法把她送回去，」韦斯特抗议道，「除非我知道她打哪儿来。这个你必须告诉我。」
+
+男人晃了晃一根手指。「从很远的地方，」他哑声说，「可又不算太远。只要认得路，就不算太远。」
+
+===Original===
+West eyed Annabelle with the gorge rising in his throat.
+“I will take her,” he said. “But you have to tell me where.”
+“Thank you, Guest,” said the man. He lifted the bottle and let it gurgle.
+“Not Guest,” said West, patiently. “My name is﻿—”
+The man toppled forward off the bed, sprawled across the floor. The bottle rolled crazily, spilling liquor in sporadic gushes.
+
+===Chinese===
+韦斯特看着安娜贝尔，一阵恶心涌上喉咙。
+
+「我会带她走，」他说，「但你得告诉我去哪儿。」
+
+「多谢了，客人，」男人说。他举起瓶子，由它咕噜作响。
+
+「不是客人，」韦斯特耐心地说，「我叫——」
+
+男人从床上朝前栽倒，摊在地板上。瓶子疯癫地滚着，酒一股一股地泼洒出来。
+
+===Original===
+West leaped forward, knelt beside the man and lifted him. The whiskers moved and a whisper came from their tangled depths, a gasping whisper that was scarcely more than a waning breath.
+“Tell Louis that his painting﻿—”
+“Louis?” yelled West. “Louis who? What about﻿—”
+The whisper came again. “Tell him﻿ ﻿… someday﻿ ﻿… he’ll paint a wrong place and then.﻿ ﻿…”
+Gently West laid the man back on the floor and stepped away. The whisky bottle still rocked to and fro beneath a chair where it had come to rest.
+
+===Chinese===
+韦斯特抢上前去，跪在男人身边，把他扶起来。胡子动了动，胡须缠结的深处传出一阵耳语，一句喘着气的耳语，几乎不过是一缕将尽的呼吸。
+
+「告诉路易斯，他那幅画——」
+
+「路易斯？」韦斯特吼道，「哪个路易斯？画怎么了——」
+
+耳语又起。「告诉他……总有一天……他会画错一个地方，然后……」
+
+韦斯特轻轻把男人放回地板上，退开了。那只威士忌瓶在椅子底下——它最终停下的地方——还在来回晃荡。
 
 ---
 
 ===Original===
-The scared little government clerk, darting conspiratorial glances all about him, brought the portfolio to the F.B.I.
-“I found it in a bar down the street,” he told the man who took him in tow. “Been going there for years. And I found this portfolio laying in the booth. I saw the man who must have left it there and I tried to find him later, but I couldn’t.”
-“How do you know he left it there?”
-“I just figured he did. He left the booth just as I came in and it was sort of dark in there and it took a minute to see this thing laying there. You see, I always take the same booth every day and Joe sees me come in and he brings me the usual and﻿—”
-“You saw this man leave the booth you usually sit in?”
-“That’s right.”
-“Then you saw the portfolio.”
+Something glinted at the head of the cot and West walked to where it hung. It was a watch, a shining watch, polished with years of care. It swung slowly from a leather thong tied to the rod that formed the cot’s head, where a man could reach out in the dark and read it.
+West took it in his hand and turned it over, saw the engraving that ran across its back. Bending low, he read the inscription in the feeble light.
 
 ===Chinese===
-那个战战兢兢的小个子政府职员，一路朝四下里投着鬼鬼祟祟的目光，把那只公文包送到了联邦调查局（F.B.I.）。
-「我是在街那头一家酒吧里发现它的，」他对负责接待他的人说，「我在那儿喝了好多年了。我发现这公文包就搁在卡座里。我瞧见了那个八成是把它落在那儿的人，后来想去找他，可没找着。」
-「你怎么知道是他落下的？」
-「我不过是这么估摸的。我刚进门他就离开了卡座，里面光线挺暗，过了一会儿才看清这东西搁在那儿。您知道，我每天总坐同一个卡座，乔一瞧见我进门，就给我端上老一套，然后——」
-「你看见这个人离开了你平时常坐的那个卡座？」
-「没错。」
-「那你就看见这公文包了。」
+有什么东西在床头一闪，韦斯特走到它悬挂的地方。那是一块表，一块亮闪闪的表，被经年的爱惜磨得光润。它拴在一根皮绳上，缓缓摆动，皮绳系在构成床头的那根横杆上，好让人在黑暗里一伸手就能摸到、看清。
+
+韦斯特把它握在手里，翻过来，看见背面横刻着一行铭文。他俯下身，就着微弱的光读了出来。
 
 ===Original===
-“Yes, sir.”
-“You tried to find the man, thinking it must have been his.”
-“That’s exactly what I did.”
-“But by the time you went to look for him, he had disappeared.”
-“That’s the way it was.”
-“Now tell me﻿—why did you bring it here? Why didn’t you turn it in to the management so the man could come back and claim it?”
-“Well, sir, it was like this. I had a drink or two and I was wondering all the time what was in that portfolio. So finally I took a peek and﻿—”
+> To Walter J. Darling, from class of ’16, 
+
+ Mars Polytech.
 
 ===Chinese===
-「是的，先生。」
-「你以为那必定是他的东西，就去找那个人。」
-「我正是这么做的。」
-「可等你去找他的时候，人已经不见了。」
-「就是这么回事。」
-「现在告诉我——你为什么把它送到这儿来？为什么不交给店方，好让那人回来认领？」
-「是这样，先生，事情是这样的。我喝了一两杯，心里就一直琢磨着那公文包里装的是什么。后来我终于偷看了一眼，结果——」
+> 赠沃尔特·J·达林（Walter J. Darling），16 届全体学生
+
+ 火星理工学院（Mars Polytech）。
 
 ===Original===
-“And what you saw decided you to bring it here to us.”
-“That’s right. I saw﻿—”
-“Don’t tell me what you saw. Give me your name and address and don’t say anything about this. You understand that we’re grateful to you for thinking of us, but we’d rather you said nothing.”
-“Mum’s the word,” the little clerk assured him, full of vast importance.
-The F.B.I. phoned Dr. Ambrose Amberly, Smithsonian expert on paleontology.
-“We’ve got something, Doctor, that we’d like you to have a look at. A lot of movie film.”
+West straightened, understanding and disbelief stirring in his mind.
+Walter J. Darling, that huddle on the floor? Walter J. Darling, one of the solar system’s greatest biologists, dead in this filthy hut? Darling, teacher for years at Mars Polytechnical Institute, that shrunken, liquor-sodden corpse in shoddy underwear?
+West wiped his forehead with the back of his space-gloved hand. Darling had been a member of that mysterious government commission assigned to the cold laboratories on Pluto, sent there to develop artificial hormones aimed at controlled mutation of the human race. A mission that had been veiled in secrecy from the first because it was feared, and rightly so, that revelation of its purpose might lead to outraged protests from a humanity that could not imagine why it should be improved biologically.
 
 ===Chinese===
-「你看到的东西，让你决定把它送到我们这儿来。」
-「没错。我看见了——」
-「别告诉我你看见了什么。留下你的姓名和住址，这事对谁都不要提。你要明白，我们感谢你能想到我们，但你最好一个字也别说。」
-「守口如瓶，」小个子职员向他保证，一副责任重大的神气。
-联邦调查局给安布罗斯·安伯利博士（Dr. Ambrose Amberly）打了电话——史密森学会的古生物学专家。
-「博士，我们弄到了一样东西，想请您过目。一大堆电影胶片。」
+韦斯特直起身，明白与难以置信在心里翻搅。
+
+沃尔特·J·达林，就是地板上那团蜷缩的东西？沃尔特·J·达林，太阳系最伟大的生物学家之一，死在这间污秽的棚屋里？达林，在火星理工学院执教多年的老师，就是这具裹着劣质内衣、被酒精泡烂的干瘪尸身？
+
+韦斯特用戴着太空手套的手背抹了抹额头。达林曾是那个派驻冥王星低温实验室的神秘政府委员会的成员，被派到那里研制人工激素，目标是实现对人类种族的可控突变。这项任务从头到尾都蒙在保密的纱幕里，因为人们担心——而且不无道理——一旦目的泄露，会激起人类愤怒的抗议：他们无法想象自己为什么要在生物学意义上被改良。
 
 ===Original===
-“I’ll be most happy to. I’ll come down as soon as I get clear. End of the week, perhaps?”
-“This is very urgent, Doctor. Damnest thing you ever saw. Big, shaggy elephants and tigers with teeth down to their necks. There’s a beaver the size of a bear.”
-“Fakes,” said Amberly, disgusted. “Clever gadgets. Camera angles.”
-“That’s what we thought first, but there are no gadgets, no camera angles. This is the real McCoy.”
-“I’m on my way,” the paleontologist said, hanging up.
-Snide item in smug, smartaleck gossip column: Saucers are passé at the Pentagon. There’s another mystery that’s got the high brass very high.
+A mission, thought West, that had set out in mystery and ended in mystery, mystery that had sent whispers winging through the solar system. Shuddery whispers.
+Louis? That would be Louis Nevin, another member of the Pluto commission. He was the man Darling had tried to tell about just before he died.
+And Nevin must still be out here on Pluto, must still be alive despite the message that had come to Earth.
+But the painting didn’t fit. Nevin wasn’t an artist. He was a biologist, scarcely second to Darling.
 
 ===Chinese===
-「我非常乐意。我一腾出身子就过去。兴许周末？」
-「这事非常紧急，博士。是你这辈子见过的最邪门的东西。毛烘烘的大象，獠牙一直长到脖子根的老虎。还有一只熊那么大的河狸。」
-「赝品，」安伯利反感地说，「巧妙的机关。摄影角度的花招。」
-「我们起先也是这么想的，可没有机关，也没有摄影角度的花招。这是如假包换的真货。」
-「我这就动身，」古生物学家说着，挂上了电话。
-自鸣得意、自作聪明的八卦专栏里一条刻薄的短讯：飞碟在五角大楼已经过时了。另有一桩谜团，正让高层大员们亢奋不已。
+一项任务，韦斯特想，在神秘中启程，又在神秘中收场，那神秘让一阵阵耳语振翅飞遍太阳系。令人战栗的耳语。
+
+路易斯？那该是路易斯·内文（Louis Nevin），冥王星委员会的另一名成员。他就是达林临死前想要说起的那个人。
+
+那么内文一定还在冥王星上，一定还活着，尽管那道消息早已传回了地球。
+
+可是那幅画对不上号。内文不是画家。他是个生物学家，成就几乎不逊于达林。
+
+===Original===
+The message of three years before had been a phony, then. There were men still on the planet.
+And that meant, West told himself bitterly, that his own plan had gone awry. For Pluto was the only place in the Solar System where there would be food and shelter and to which no one would ever come.
+He remembered how he had planned it all so carefully﻿ ﻿… how it had seemed a perfect answer. There would be many years’ supply of food stacked in the storerooms, there would be comfortable living quarters, and there would be tools and equipment should he ever need them. And, of course, the Thing, whatever it might be. The horror that had closed the planet, that had set the space patrol to guard the planet’s loneliness.
+But West had never been too concerned with what he might find on Pluto, for whatever it might be, it could be no worse than the bitterness that was his on Earth.
+
+===Chinese===
+那么，三年前那道消息是假的了。行星上还有人在。
+
+而这就意味着，韦斯特苦涩地对自己说，他自己的计划落了空。因为冥王星本是太阳系里唯一有食物、有栖身之所、而且永远不会有人来的地方。
+
+他记得自己当初把一切筹划得多么周密……它看起来曾是多么完满的答案。储藏室里会堆着够用许多年的食物，会有舒适的居住舱室，还会有工具和设备，以备不时之需。当然，还有那个「东西」，不管它究竟是什么。那桩封闭了这颗行星、让太空巡逻队来看守这份孤独的恐怖。
+
+不过韦斯特从不太担心在冥王星上会碰见什么，因为无论那是什么，都不会比他在地球上的苦楚更糟。
+
+===Original===
+There was something going on at the Pluto laboratories. Something that the government didn’t know about or that the government had suppressed along with that now infamous report of three years before.
+Something that Darling could have told him had he wanted to﻿ ﻿… or had he been able. But now Walter J. Darling was past all telling. West would have to find out by himself.
+West stepped to where he lay, lifted him to the cot and covered him with a tattered blanket.
+
+===Chinese===
+冥王星的实验室里正在发生着什么。一件政府不知情的事，或者一件政府连同三年前那份如今已声名狼藉的报告一并压下的事。
+
+一件达林本可以告诉他的事，倘若他想说……或者说，倘若他还说得出。可如今沃尔特·J·达林已再无从说起。韦斯特只能自己去查明。
+
+韦斯特走到他躺的地方，把他抱上床，盖上一条破毯子。
+
+===Original===
+Perched on the cot head, Annabelle chattered and giggled and drooled.
+“Come here, you,” said West. “Come on over here.”
+Annabelle came, slowly and coyly. West lifted her squeamishly, thrust her into an outer pocket and zipped it shut. He started toward the doorway.
+On the way out he picked the empty bottle from the floor, added it to the pyramid outside.
+
+===Chinese===
+安娜贝尔蹲在床头，叽叽咕咕地笑，淌着涎水。
+
+「过来，你，」韦斯特说，「到这儿来。」
+
+安娜贝尔来了，又慢又娇。韦斯特忍着恶心把她拎起来，塞进外侧的口袋，拉上了拉链。他朝门口走去。
+
+出门的路上，他从地板上拾起那只空瓶，把它垒到了外面的金字塔上。
 
 ## Second Childhood / 第二童年
 
@@ -3128,344 +4095,569 @@ It didn’t frighten him in the least.
 
 这丝毫也不令他害怕。
 
-## The Call from Beyond / 来自彼方的召唤
+## Project Mastodon / 乳齿象计划
 
-## I The Pyramid of Bottles / 一 瓶子金字塔
-
-===Original===
-The pyramid was built of bottles, hundreds of bottles that flashed and glinted as if with living fire, picking up and breaking up the misty light that filtered from the distant sun and still more distant stars.
-Frederick West took a slow step forward, away from the open port of his tiny ship. He shook his head and shut his eyes and opened them again and the pyramid was still there. So it was no figment, as he had feared, of his imagination, born in the darkness and the loneliness of his flight from Earth.
-It was there and it was a crazy thing. Crazy because it should not be there, at all. There should be nothing here on this almost unknown slab of tumbling stone and metal.
-For no one lived on Pluto’s moon. No one ever visited Pluto’s moon. Even he, himself, hadn’t intended to until, circling it to have a look before going on to Pluto, he had seen that brief flash of light, as if someone might be signaling. It had been the pyramid, of course. He knew that now. The stacked-up bottles catching and reflecting light.
-
-===Chinese===
-那座金字塔是用瓶子垒成的，成百上千只瓶子闪烁生辉，仿佛燃着活火，把从遥远的太阳和更加遥远的星辰间滤下的朦胧光线拾起、揉碎。
-
-弗雷德里克·韦斯特（Frederick West）缓缓向前迈了一步，离开他那艘小飞船敞开的舱门。他摇了摇头，闭上眼睛，再睁开——金字塔还在那儿。所以它并不是他方才担心的那种幻象，不是在他逃离地球的黑暗与孤独中滋生的想象。
-
-它就在那儿，而且是件疯癫的东西。疯癫在于它根本不该出现在这儿。在这块几乎无人知晓的、翻滚于太空中的石头与金属上，本该什么都没有。
-
-因为没有谁住在冥王星之卫星上。也从来没有人造访过冥王星之卫星。就连他自己，原本也没这个打算——直到绕着它兜一圈、想在继续飞往冥王星之前看上一眼时，他瞥见了那一瞬闪光，像是有谁在打信号。那当然就是金字塔。他现在知道了。是那些垒起来的瓶子接住又反射了光。
+### I / 一
 
 ===Original===
-Behind the pyramid stood a space hut, squatted down among the jagged boulders. But there was no movement, no sign of life. No one was tumbling out of the entrance lock to welcome him. And that was strange, he thought. For visitors must be rare, if, indeed, they came at all.
-Perhaps the pyramid really was a signaling device, although it would be a clumsy way of signaling. More likely a madman’s caprice. Come to think of it, anyone who was sufficiently deranged to live on Pluto’s moon would be a fitting architect for a pyramid of bottles.
-The moon was so unimportant that it wasn’t even named. The spacemen, on those rare occasions when they mentioned it at all, simply called it “Pluto’s moon” and let it go at that.
-No one came out to this sector of space any more. Which, West told himself parenthetically, is exactly why I came. For if you could slip through the space patrol you would be absolutely safe. No one would ever bother you.
+The chief of protocol said, “Mr. Hudson of﻿—ah﻿—Mastodonia.”
+The secretary of state held out his hand. “I’m glad to see you, Mr. Hudson. I understand you’ve been here several times.”
+“That’s right,” said Hudson. “I had a hard time making your people believe I was in earnest.”
+“And are you, Mr. Hudson?”
+“Believe me, sir, I would not try to fool you.”
+“And this Mastodonia,” said the secretary, reaching down to tap the document upon the desk. “You will pardon me, but I’ve never heard of it.”
 
 ===Chinese===
-金字塔后面立着一座太空棚屋，蹲伏在嶙峋的巨石之间。可是没有动静，没有生命的迹象。没有人从入口气闸里翻身出来迎接他。这就怪了，他想。因为访客必定稀罕——倘若真有访客的话。
-
-说不定这金字塔真是种信号装置，虽然用这种方式打信号未免笨拙。更可能是一个疯子的随心所欲。细想起来，凡是疯到肯住在冥王星之卫星上的人，正配给一座瓶子金字塔当建筑师。
-
-这颗卫星无足轻重到连名字都没有。太空人难得提起它，即便提起，也只是叫一声「冥王星之卫星」便就此作罢。
-
-再没有人到这片太空区域来了。而这，韦斯特在心里插了一句，正是我来这儿的原因。因为只要能躲过太空巡逻队，你就绝对安全。永远不会有人来找你的麻烦。
+礼宾司长开口道：「这位是——呃——乳齿象国（Mastodonia）来的哈德森先生（Mr. Hudson）。」
+国务卿伸出手来。「很高兴见到你，哈德森先生。我了解你已经来过好几趟了。」
+「没错，」哈德森说，「我费了好大劲才让贵方的人相信我是认真的。」
+「那你确实是认真的吗，哈德森先生？」
+「请相信我，先生，我绝无欺瞒您的意思。」
+「至于这个乳齿象国嘛，」国务卿说着，伸手点了点桌上的文件，「还请你原谅，我从来没听说过它。」
 
 ===Original===
-No one bothered Pluto these days. Not since the ban had been slapped on it three years before, since the day the message had come through from the scientists in the cold laboratories which had been set up several years before that.
-No one came to the planet now. Especially with the space patrol on guard﻿ ﻿… although there were ways of slipping through. If one knew where the patrol ships would be at certain times and build up one’s speed and shut off the engines, coasting on momentum in the shadow of the planet, one could get to Pluto.
-West was near the pyramid now and he saw that it was built of whisky bottles. All empty, very empty, their labels fresh and clear.
-West straightened up from staring at the bottles and advanced toward the hut. Locating the lock, he pressed the button. There was no response. He pressed it again. Slowly, almost reluctantly, the lock swung in its seat. Swiftly he stepped inside and swung over the lever that closed the outer lock, opened the inner one.
+“It’s a new nation,” Hudson explained, “but quite legitimate. We have a constitution, a democratic form of government, duly elected officials, and a code of laws. We are a free, peace-loving people and we are possessed of a vast amount of natural resources and﻿—”
+“Please tell me, sir,” interrupted the secretary, “just where are you located?”
+“Technically, you are our nearest neighbors.”
+“But that is ridiculous!” exploded Protocol.
+“Not at all,” insisted Hudson. “If you will give me a moment, Mr. Secretary, I have considerable evidence.”
+He brushed the fingers of Protocol off his sleeve and stepped forward to the desk, laying down the portfolio he carried.
 
 ===Chinese===
-这些日子没有谁再来理会冥王星了。自打三年前禁令贴到它头上、自打那道消息从低温实验室的科学家们那里传来那天起——那几座实验室，又是更早几年前建起来的。
-
-如今没有人再到这颗行星上来。尤其还有太空巡逻队把守……不过总有溜进去的法子。只要知道巡逻船什么时候会出现在什么地方，提前攒足速度，关掉发动机，借着惯性滑进行星的阴影里，就能到冥王星。
-
-韦斯特此刻已走近金字塔，看清了它是用威士忌酒瓶垒成的。全都空了，空得很彻底，瓶上的标签却鲜亮清晰。
-
-韦斯特从瓶子上直起身，朝棚屋走去。他找到气闸，按了按钮。没有回应。他又按了一次。闸门缓缓地、几乎是不情愿地在门座里转开了。他闪身进去，扳动连杆关上外闸，又打开了内闸。
+「它是个新兴国家，」哈德森解释道，「但完全合法。我们有宪法，有民主政体，有经正当选举产生的官员，还有一整套法典。我们是个自由、热爱和平的民族，坐拥极为丰富的自然资源，而且——」
+「请告诉我，先生，」国务卿打断道，「你们究竟坐落在什么地方？」
+「严格说来，你们是我们最近的邻居。」
+「可这简直荒唐！」礼宾司长炸了。
+「一点也不荒唐，」哈德森坚持道，「请给我片刻时间，国务卿先生，我手头有相当可观的证据。」
+他拂开礼宾司长搭在自己袖子上的手指，径直走到桌前，放下随身带来的公文包。
 
 ===Original===
-Dim light oozed from the interior of the hut and through his earphones West heard the dry rustle of tiny claws whispering across the floor. Then a gurgling, like water running down a pipe.
-Heart in his mouth, thumb hooked close to the butt of his pistol, West stepped quickly across the threshold of the lock.
-A man, clad in motheaten underwear, sat on the edge of the cot. His hair was long and untrimmed, his whiskers sprouted in black ferocity. From the mat of beard two eyes stared out, like animals brought to bay in caves. A bony hand thrust out a whisky bottle in a gesture of invitation.
+“Go ahead, Mr. Hudson,” said the secretary. “Why don’t we all sit down and be comfortable while we talk this over?”
+“You have my credentials, I see. Now here is a propos﻿—”
+“I have a document signed by a certain Wesley Adams.”
+“He’s our first president,” said Hudson. “Our George Washington, you might say.”
+“What is the purpose of this visit, Mr. Hudson?”
+“We’d like to establish diplomatic relations. We think it would be to our mutual benefit. After all, we are a sister republic in perfect sympathy with your policies and aims. We’d like to negotiate trade agreements and we’d be grateful for some Point Four aid.”
 
 ===Chinese===
-昏暗的光线从棚屋内部渗出来，韦斯特透过耳机听见细小的爪子擦过地板的干涩窸窣声。接着是一阵咕噜声，像水顺着管道流下去。
-
-心提到了嗓子眼，拇指勾在手枪柄旁，韦斯特快步跨过气闸的门槛。
-
-一个男人坐在行军床边，身上是虫蛀过的内衣裤。他头发又长又乱，络腮胡子黑森森地虬结而出。那片胡须的毡网后面瞪出两只眼睛，像被逼进洞穴绝境的野兽。一只枯瘦的手递出一瓶威士忌，是个邀请的姿势。
+「请讲，哈德森先生，」国务卿说，「我们何不都坐下，舒舒服服地把这件事谈一谈？」
+「我看得出来，您已经验看过我的国书。喏，这儿是一份提议——」
+「我这里有一份文件，由某位韦斯利·亚当斯（Wesley Adams）签署。」
+「他是我们的首任总统，」哈德森说，「可以说，是我们的乔治·华盛顿。」
+「你此行的目的是什么，哈德森先生？」
+「我们想建立外交关系。我们认为这对我们双方都有利。毕竟，我们是一个与贵国的政策和目标完全同心的姊妹共和国。我们愿意谈判签订贸易协定，若能得到一些『第四点计划』的援助，我们将不胜感激。」
 
 ===Original===
-The whiskers moved and a croak came from them. “Have a snort,” it said.
-West shook his head. “I don’t drink.”
-“I do,” the whiskers said. The hand tilted the bottle and the bottle gurgled.
-West glanced swiftly around the room. No radio. That made it simpler. If there had been a radio he would have had to smash it. For, he realized now, it had been a silly thing to do, stopping on this moon. No one knew where he was﻿ ﻿… and that was the way it should have stood.
+The secretary smiled. “Naturally. Who doesn’t?”
+“We’re prepared to offer something in return,” Hudson told him stiffly. “For one thing, we could offer sanctuary.”
+“Sanctuary!”
+“I understand,” said Hudson, “that in the present state of international tensions, a foolproof sanctuary is not something to be sneezed at.”
+The secretary turned stone cold. “I’m an extremely busy man.”
+Protocol took Hudson firmly by the arm. “Out you go.”
 
 ===Chinese===
-胡子动了动，里面发出一声嘶哑的咕哝。「来一口，」它说。
-
-韦斯特摇了摇头。「我不喝酒。」
-
-「我喝，」胡子说。那只手举起瓶子，瓶里咕噜作响。
-
-韦斯特飞快地扫视屋内。没有无线电。这就简单了。倘若有一台，他就不得不砸了它。因为他现在明白，在这颗卫星上停留本是件蠢事。没有谁知道他在哪儿……而事情本该就这么保持下去。
-
-===Original===
-West snapped his visor up.
-“Drinking myself to death,” the whiskers told him.
-West stared, astounded at the utter poverty, at the absolute squalor of the place.
-“Three years,” said the man. “Not a single sober breath in three solid years.” He hiccuped. “Getting me,” he said. His left hand came up and thumped his shrunken chest. Lint flew from the ragged underwear. The right hand still clutched the bottle.
-“Earth years,” the whiskers explained. “Three Earth years. Not Pluto years.”
-
-===Chinese===
-韦斯特啪地掀起面罩。
-
-「我正把自己喝死呢，」胡子对他说。
-
-韦斯特怔怔地看着，为这彻骨的赤贫、为这地方十足的脏乱而骇然。
-
-「三年了，」男人说，「整整三年，没喘过一口清醒的气。」他打了个酒嗝。「快找上我了，」他说。左手抬起来，捶了捶瘪陷的胸膛。破内衣上飞下绒絮。右手仍攥着那只瓶子。
-
-「地球年，」胡子解释道，「三个地球年。不是冥王星年。」
+国务卿微微一笑。「那是自然。谁不想呢？」
+「我们也准备有所回报，」哈德森板着脸告诉他，「比如说，我们可以提供庇护所。」
+「庇护所！」
+「据我所知，」哈德森说，「在当前这种国际紧张局势下，一处万无一失的庇护所，可不是可以嗤之以鼻的东西。」
+国务卿的脸色冷得像块石头。「我是个忙得不可开交的人。」
+礼宾司长一把牢牢抓住哈德森的胳膊。「你请出去吧。」
 
 ---
 
 ===Original===
-A thing that chattered came out of the shadows in one corner of the hut and leaped upon the bed. It hunched itself beside the man and stared leeringly at West, its mouth a slit that drooled across its face, its puckered hide a horror in the sickly light.
-“Meet Annabelle,” said the man. He whistled at the thing and it clambered to his shoulder, cuddling against his cheek.
-West shivered at the sight.
-“Just passing through?” the man inquired.
+General Leslie Bowers put in a call to State and got the secretary.
+“I don’t like to bother you, Herb,” he said, “but there’s something I want to check. Maybe you can help me.”
+“Glad to help you if I can.”
+“There’s a fellow hanging around out here at the Pentagon, trying to get in to see me. Said I was the only one he’d talk to, but you know how it is.”
+“I certainly do.”
+“Name of Huston or Hudson or something like that.”
+“He was here just an hour or so ago,” said the secretary. “Crackpot sort of fellow.”
 
 ===Chinese===
-一个叽叽喳喳的东西从棚屋一角的暗影里钻出来，蹦上了床。它挨着男人蹲伏下来，淫邪地盯着韦斯特，那张嘴只是一道横过脸孔的细缝，淌着涎水，皱缩的皮在病恹恹的光线里透着可怖。
-
-「见见安娜贝尔（Annabelle），」男人说。他冲那东西打了个呼哨，它便攀上他的肩头，偎着他的脸颊蹭来蹭去。
-
-韦斯特看得打了个寒噤。
-
-「路过？」男人问。
+莱斯利·鲍尔斯将军（General Leslie Bowers）致电国务院，接通了国务卿。
+「我不想打扰你，赫布（Herb），」他说，「不过有件事我想核实一下。也许你能帮上忙。」
+「帮得上忙的话，乐意效劳。」
+「有个人在五角大楼这边转来转去，想方设法要见我。说除我之外他谁都不谈，不过你知道这类事是怎么回事。」
+「我当然知道。」
+「叫什么赫斯顿啦、哈德森啦，反正是诸如此类的名字。」
+「一两个小时前他刚来过这儿，」国务卿说，「疯疯癫癫一路子的家伙。」
 
 ===Original===
-“My name is West,” West told him. “Heading for Pluto.”
-“Ask them to show you the painting,” said the man. “Yes, you must see the painting.”
-“The painting?”
-“You deaf?” asked the man, belligerently. “I said a painting. You understand﻿—a picture.”
-“I understand,” said West. “But I didn’t know there were any paintings there. Didn’t even know there was anybody there.”
-“Sure there is,” said the man. “There’s Louis and﻿—”
-He lifted the bottle and took a snort.
+“He’s gone now?”
+“Yes. I don’t think he’ll be back.”
+“Did he say where you could reach him?”
+“No, I don’t believe he did.”
+“How did he strike you? I mean what kind of impression did you get of him?”
+“I told you. A crackpot.”
+“I suppose he is. He said something to one of the colonels that got me worrying. Can’t pass up anything, you know﻿—not in the Dirty Tricks Department. Even if it’s crackpot, these days you got to have a look at it.”
 
 ===Chinese===
-「我叫韦斯特，」韦斯特告诉他，「目的地冥王星。」
-
-「让他们带你看看那幅画，」男人说，「对，你一定得看看那幅画。」
-
-「那幅画？」
-
-「你聋了？」男人挑衅地问，「我说的是一幅画。你懂吗——一张图。」
-
-「我懂，」韦斯特说，「可我不知道那儿有什么画。连那儿有没有人都不知道。」
-
-「当然有，」男人说，「有路易斯，还有——」
-
-他举起瓶子，灌了一口。
+「他走了？」
+「走了。我想他不会回来了。」
+「他说过到哪儿能找到他吗？」
+「没有，我记得他没说。」
+「他给你的感觉怎么样？我是说，你对他是个什么印象？」
+「我说过了。一个疯子。」
+「我想也是。可他对一位上校说了些话，害我放心不下。什么都不能放过，你知道的——干肮脏把戏这一行就是这样。哪怕是疯子的胡话，如今也得亲眼过一遍。」
 
 ===Original===
-“I got alcoholism,” said the man. “Good thing, alcoholism. Keeps colds away. Can’t catch a cold when you got alcoholism. Kills you quicker than a cold, though. Why, you might go on for years having colds﻿—”
-“Look,” urged West, “you have to tell me about Pluto. About who’s there. And the painting. How come you know about them?”
-The eyes regarded him with drunken cunning.
-“You’d have to do something for me. Couldn’t give you information like that out of the goodness of my heart.”
+“He offered sanctuary,” said the secretary indignantly. “Can you imagine that!”
+“He’s been making the rounds, I guess,” the general said. “He was over at A.E.C. Told them some sort of tale about knowing where there were vast uranium deposits. It was the A.E.C. that told me he was heading your way.”
+“We get them all the time. Usually we can ease them out. This Hudson was just a little better than the most of them. He got in to see me.”
+“He told the colonel something about having a plan that would enable us to establish secret bases anywhere we wished, even in the territory of potential enemies. I know it sounds crazy.﻿ ﻿…”
+“Forget it, Les.”
+“You’re probably right,” said the general, “but this idea sends me. Can you imagine the look on their Iron Curtain faces?”
 
 ===Chinese===
-「我得了酒精中毒，」男人说，「酒精中毒是好事。不感冒。得了酒精中毒就感冒不了。不过它要你的命比感冒快。要知道，感冒的话你兴许还能拖上好些年——」
-
-「听着，」韦斯特催促道，「你得跟我讲讲冥王星的事。讲讲谁在那儿。还有那幅画。你怎么知道这些的？」
-
-那双眼睛带着醉汉的狡黠打量他。
-
-「你得替我做件事。这样的消息，我可不能光凭一片好心就白给你。」
-
-===Original===
-“Of course,” agreed West. “Anything that you would like. You just name it.”
-“You got to take Annabelle out of here,” the man told him. “Take her back where she belongs. It isn’t any place for a girl like her. No fit life for her to lead. Living with a sodden wreck like me. Used to be a great man once﻿ ﻿… yes, sir, a great man. It all came of looking for a bottle. One particular bottle. Had to sample all of them. Every last one. And when I sampled them, there was nothing else to do but drink them up. They’d spoil for sure if you let them stand around. And who wants a lot of spoiled liquor cluttering up the place?”
-He took another shot.
-
-===Chinese===
-「当然可以，」韦斯特应道，「你喜欢什么都行。你只管开口。」
-
-「你得把安娜贝尔带出去，」男人告诉他，「把她带回她该待的地方。这儿不是她这样的姑娘待的地方。她不该过这种日子。跟一个像我这样烂醉的废人住在一起。我从前也是个了不起的人物……是的，先生，了不起的人物。全都坏在找一只瓶子上。一只特别的瓶子。只好把每一只都尝一遍。一只不落。尝过了，就没别的办法，只好喝光。搁着不管，它们准会变质。再说了，谁愿意让一堆变质的酒把地方弄得乱七八糟？」
-
-他又灌了一口。
-
-===Original===
-“Been at it ever since,” he explained. “Almost got them now. Ain’t many of them left. Used to think that I’d find the right bottle before it was too late and then everything would be all right. Wouldn’t do me no good to find it now, because I’m going to die. Enough left to last me, though. Aim to die plastered. Happy way to die.”
-“But what about those people on Pluto?” demanded West.
-The whiskers snickered. “I fooled them. They gave me my choice. Take anything you want, they said. Bighearted, you understand. Pals to the very last. So I took the whisky. Cases of it. They didn’t know, you see. I tricked them.”
-“I’m sure you did,” said West. Tiny, icy feet ran up and down his spine. For there was madness here, he knew, but madness with a pattern. Somewhere, somehow, this twisted talk would fall into a pattern that would make sense.
-
-===Chinese===
-「打那以后就一直干这个，」他解释道，「现在快喝完了。剩得不多了。从前总以为，趁还不算太晚，我会找到那只对的瓶子，然后一切都会好起来。现在找到了也没用，因为我快死了。不过剩下的够我撑到最后。打算喝得烂醉地死。痛痛快快的死法。」
-
-「可冥王星上那些人呢？」韦斯特追问。
-
-胡子嘿嘿地笑了。「我把他们耍了。他们让我自己挑。想要什么就拿什么，他们说。大手笔，你懂吧。到头来都是好伙伴。于是我要了威士忌。成箱成箱的。他们不知道底细，你瞧。我把他们骗过去了。」
-
-「我相信你确实耍了他们，」韦斯特说。细小冰冷的脚顺着他的脊背上上下下地跑。因为这里头有疯癫，他知道，可是一种有章法的疯癫。这番颠三倒四的话，总会在某个地方、以某种方式，落进一个说得通的章法里。
-
-===Original===
-“But something went wrong,” the man declared. “Something went wrong.”
-Silence whistled in the room.
-“You see, Mr. Best,” the man declared. “I﻿—”
-“West,” said West. “Not Best. West.”
-The man did not seem to notice. “I’m going to die, you understand. Any minute, maybe. Got a liver and heart and either one could kill me. Drinking does that to you. Never used to drink. Got into the habit when I was sampling all these bottles. Got a taste for it. Then there wasn’t anything to do﻿—”
-
-===Chinese===
-「可是出了岔子，」男人断言道，「出了岔子。」
-
-寂静在屋里呼啸。
-
-「你瞧，贝斯特先生，」男人说道，「我——」
-
-「韦斯特，」韦斯特说，「不是贝斯特。是韦斯特。」
-
-男人似乎没听见。「我就要死了，你明白。说不定就在哪一分钟。肝和心脏都有毛病，哪一样都能要我的命。喝酒就会这样。从前从来不喝的。尝这些瓶子的时候养成了习惯。喝出滋味来了。然后就收不了手了——」
-
-===Original===
-He hunched forward.
-“Promise you will take Annabelle,” he croaked.
-Annabelle tittered at West, slobber drooling from her mouth.
-“But I can’t take her back,” West protested, “unless I know where she came from. You have to tell me that.”
-The man waggled a finger. “From far away,” he croaked, “and yet not so very far. Not so very far if you know the way.”
-
-===Chinese===
-他佝偻着朝前俯下身。
-
-「答应我，你要带走安娜贝尔，」他哑声道。
-
-安娜贝尔冲韦斯特嘻嘻地笑，嘴边淌着涎水。
-
-「可我没法把她送回去，」韦斯特抗议道，「除非我知道她打哪儿来。这个你必须告诉我。」
-
-男人晃了晃一根手指。「从很远的地方，」他哑声说，「可又不算太远。只要认得路，就不算太远。」
-
-===Original===
-West eyed Annabelle with the gorge rising in his throat.
-“I will take her,” he said. “But you have to tell me where.”
-“Thank you, Guest,” said the man. He lifted the bottle and let it gurgle.
-“Not Guest,” said West, patiently. “My name is﻿—”
-The man toppled forward off the bed, sprawled across the floor. The bottle rolled crazily, spilling liquor in sporadic gushes.
-
-===Chinese===
-韦斯特看着安娜贝尔，一阵恶心涌上喉咙。
-
-「我会带她走，」他说，「但你得告诉我去哪儿。」
-
-「多谢了，客人，」男人说。他举起瓶子，由它咕噜作响。
-
-「不是客人，」韦斯特耐心地说，「我叫——」
-
-男人从床上朝前栽倒，摊在地板上。瓶子疯癫地滚着，酒一股一股地泼洒出来。
-
-===Original===
-West leaped forward, knelt beside the man and lifted him. The whiskers moved and a whisper came from their tangled depths, a gasping whisper that was scarcely more than a waning breath.
-“Tell Louis that his painting﻿—”
-“Louis?” yelled West. “Louis who? What about﻿—”
-The whisper came again. “Tell him﻿ ﻿… someday﻿ ﻿… he’ll paint a wrong place and then.﻿ ﻿…”
-Gently West laid the man back on the floor and stepped away. The whisky bottle still rocked to and fro beneath a chair where it had come to rest.
-
-===Chinese===
-韦斯特抢上前去，跪在男人身边，把他扶起来。胡子动了动，胡须缠结的深处传出一阵耳语，一句喘着气的耳语，几乎不过是一缕将尽的呼吸。
-
-「告诉路易斯，他那幅画——」
-
-「路易斯？」韦斯特吼道，「哪个路易斯？画怎么了——」
-
-耳语又起。「告诉他……总有一天……他会画错一个地方，然后……」
-
-韦斯特轻轻把男人放回地板上，退开了。那只威士忌瓶在椅子底下——它最终停下的地方——还在来回晃荡。
+「他提出要提供庇护所，」国务卿愤愤地说，「你想想看！」
+「我看他一直在挨家挨户地跑，」将军说，「他还去过原子能委员会（A.E.C.），给他们讲了套说辞，说他知道哪儿有巨大的铀矿藏。正是原子能委员会告诉我，他正往你那边去。」
+「这种人我们随时都在接待。通常我们能把他们客客气气地打发走。这个哈德森比他们大多数都高明那么一点儿。他见到我了。」
+「他跟那位上校说了些话，大意是他有个计划，能让我们在任何想要的地方建立秘密基地，哪怕是在潜在敌国的领土上。我知道这听起来很疯。……」
+「算了吧，莱斯（Les）。」
+「你多半说得对，」将军说，「可这个主意实在让我着迷。你能想象铁幕那帮人脸上的神情吗？」
 
 ---
 
 ===Original===
-Something glinted at the head of the cot and West walked to where it hung. It was a watch, a shining watch, polished with years of care. It swung slowly from a leather thong tied to the rod that formed the cot’s head, where a man could reach out in the dark and read it.
-West took it in his hand and turned it over, saw the engraving that ran across its back. Bending low, he read the inscription in the feeble light.
+The scared little government clerk, darting conspiratorial glances all about him, brought the portfolio to the F.B.I.
+“I found it in a bar down the street,” he told the man who took him in tow. “Been going there for years. And I found this portfolio laying in the booth. I saw the man who must have left it there and I tried to find him later, but I couldn’t.”
+“How do you know he left it there?”
+“I just figured he did. He left the booth just as I came in and it was sort of dark in there and it took a minute to see this thing laying there. You see, I always take the same booth every day and Joe sees me come in and he brings me the usual and﻿—”
+“You saw this man leave the booth you usually sit in?”
+“That’s right.”
+“Then you saw the portfolio.”
 
 ===Chinese===
-有什么东西在床头一闪，韦斯特走到它悬挂的地方。那是一块表，一块亮闪闪的表，被经年的爱惜磨得光润。它拴在一根皮绳上，缓缓摆动，皮绳系在构成床头的那根横杆上，好让人在黑暗里一伸手就能摸到、看清。
-
-韦斯特把它握在手里，翻过来，看见背面横刻着一行铭文。他俯下身，就着微弱的光读了出来。
+那个战战兢兢的小个子政府职员，一路朝四下里投着鬼鬼祟祟的目光，把那只公文包送到了联邦调查局（F.B.I.）。
+「我是在街那头一家酒吧里发现它的，」他对负责接待他的人说，「我在那儿喝了好多年了。我发现这公文包就搁在卡座里。我瞧见了那个八成是把它落在那儿的人，后来想去找他，可没找着。」
+「你怎么知道是他落下的？」
+「我不过是这么估摸的。我刚进门他就离开了卡座，里面光线挺暗，过了一会儿才看清这东西搁在那儿。您知道，我每天总坐同一个卡座，乔一瞧见我进门，就给我端上老一套，然后——」
+「你看见这个人离开了你平时常坐的那个卡座？」
+「没错。」
+「那你就看见这公文包了。」
 
 ===Original===
-> To Walter J. Darling, from class of ’16, 
-
- Mars Polytech.
+“Yes, sir.”
+“You tried to find the man, thinking it must have been his.”
+“That’s exactly what I did.”
+“But by the time you went to look for him, he had disappeared.”
+“That’s the way it was.”
+“Now tell me﻿—why did you bring it here? Why didn’t you turn it in to the management so the man could come back and claim it?”
+“Well, sir, it was like this. I had a drink or two and I was wondering all the time what was in that portfolio. So finally I took a peek and﻿—”
 
 ===Chinese===
-> 赠沃尔特·J·达林（Walter J. Darling），16 届全体学生
-
- 火星理工学院（Mars Polytech）。
+「是的，先生。」
+「你以为那必定是他的东西，就去找那个人。」
+「我正是这么做的。」
+「可等你去找他的时候，人已经不见了。」
+「就是这么回事。」
+「现在告诉我——你为什么把它送到这儿来？为什么不交给店方，好让那人回来认领？」
+「是这样，先生，事情是这样的。我喝了一两杯，心里就一直琢磨着那公文包里装的是什么。后来我终于偷看了一眼，结果——」
 
 ===Original===
-West straightened, understanding and disbelief stirring in his mind.
-Walter J. Darling, that huddle on the floor? Walter J. Darling, one of the solar system’s greatest biologists, dead in this filthy hut? Darling, teacher for years at Mars Polytechnical Institute, that shrunken, liquor-sodden corpse in shoddy underwear?
-West wiped his forehead with the back of his space-gloved hand. Darling had been a member of that mysterious government commission assigned to the cold laboratories on Pluto, sent there to develop artificial hormones aimed at controlled mutation of the human race. A mission that had been veiled in secrecy from the first because it was feared, and rightly so, that revelation of its purpose might lead to outraged protests from a humanity that could not imagine why it should be improved biologically.
+“And what you saw decided you to bring it here to us.”
+“That’s right. I saw﻿—”
+“Don’t tell me what you saw. Give me your name and address and don’t say anything about this. You understand that we’re grateful to you for thinking of us, but we’d rather you said nothing.”
+“Mum’s the word,” the little clerk assured him, full of vast importance.
+The F.B.I. phoned Dr. Ambrose Amberly, Smithsonian expert on paleontology.
+“We’ve got something, Doctor, that we’d like you to have a look at. A lot of movie film.”
 
 ===Chinese===
-韦斯特直起身，明白与难以置信在心里翻搅。
-
-沃尔特·J·达林，就是地板上那团蜷缩的东西？沃尔特·J·达林，太阳系最伟大的生物学家之一，死在这间污秽的棚屋里？达林，在火星理工学院执教多年的老师，就是这具裹着劣质内衣、被酒精泡烂的干瘪尸身？
-
-韦斯特用戴着太空手套的手背抹了抹额头。达林曾是那个派驻冥王星低温实验室的神秘政府委员会的成员，被派到那里研制人工激素，目标是实现对人类种族的可控突变。这项任务从头到尾都蒙在保密的纱幕里，因为人们担心——而且不无道理——一旦目的泄露，会激起人类愤怒的抗议：他们无法想象自己为什么要在生物学意义上被改良。
+「你看到的东西，让你决定把它送到我们这儿来。」
+「没错。我看见了——」
+「别告诉我你看见了什么。留下你的姓名和住址，这事对谁都不要提。你要明白，我们感谢你能想到我们，但你最好一个字也别说。」
+「守口如瓶，」小个子职员向他保证，一副责任重大的神气。
+联邦调查局给安布罗斯·安伯利博士（Dr. Ambrose Amberly）打了电话——史密森学会的古生物学专家。
+「博士，我们弄到了一样东西，想请您过目。一大堆电影胶片。」
 
 ===Original===
-A mission, thought West, that had set out in mystery and ended in mystery, mystery that had sent whispers winging through the solar system. Shuddery whispers.
-Louis? That would be Louis Nevin, another member of the Pluto commission. He was the man Darling had tried to tell about just before he died.
-And Nevin must still be out here on Pluto, must still be alive despite the message that had come to Earth.
-But the painting didn’t fit. Nevin wasn’t an artist. He was a biologist, scarcely second to Darling.
+“I’ll be most happy to. I’ll come down as soon as I get clear. End of the week, perhaps?”
+“This is very urgent, Doctor. Damnest thing you ever saw. Big, shaggy elephants and tigers with teeth down to their necks. There’s a beaver the size of a bear.”
+“Fakes,” said Amberly, disgusted. “Clever gadgets. Camera angles.”
+“That’s what we thought first, but there are no gadgets, no camera angles. This is the real McCoy.”
+“I’m on my way,” the paleontologist said, hanging up.
+Snide item in smug, smartaleck gossip column: Saucers are passé at the Pentagon. There’s another mystery that’s got the high brass very high.
 
 ===Chinese===
-一项任务，韦斯特想，在神秘中启程，又在神秘中收场，那神秘让一阵阵耳语振翅飞遍太阳系。令人战栗的耳语。
+「我非常乐意。我一腾出身子就过去。兴许周末？」
+「这事非常紧急，博士。是你这辈子见过的最邪门的东西。毛烘烘的大象，獠牙一直长到脖子根的老虎。还有一只熊那么大的河狸。」
+「赝品，」安伯利反感地说，「巧妙的机关。摄影角度的花招。」
+「我们起先也是这么想的，可没有机关，也没有摄影角度的花招。这是如假包换的真货。」
+「我这就动身，」古生物学家说着，挂上了电话。
+自鸣得意、自作聪明的八卦专栏里一条刻薄的短讯：飞碟在五角大楼已经过时了。另有一桩谜团，正让高层大员们亢奋不已。
 
-路易斯？那该是路易斯·内文（Louis Nevin），冥王星委员会的另一名成员。他就是达林临死前想要说起的那个人。
+## The World That Couldn't Be / 不可能存在的世界
 
-那么内文一定还在冥王星上，一定还活着，尽管那道消息早已传回了地球。
-
-可是那幅画对不上号。内文不是画家。他是个生物学家，成就几乎不逊于达林。
+### I / 一
 
 ===Original===
-The message of three years before had been a phony, then. There were men still on the planet.
-And that meant, West told himself bitterly, that his own plan had gone awry. For Pluto was the only place in the Solar System where there would be food and shelter and to which no one would ever come.
-He remembered how he had planned it all so carefully﻿ ﻿… how it had seemed a perfect answer. There would be many years’ supply of food stacked in the storerooms, there would be comfortable living quarters, and there would be tools and equipment should he ever need them. And, of course, the Thing, whatever it might be. The horror that had closed the planet, that had set the space patrol to guard the planet’s loneliness.
-But West had never been too concerned with what he might find on Pluto, for whatever it might be, it could be no worse than the bitterness that was his on Earth.
+The tracks went up one row and down another, and in those rows the *vua* plants had been sheared off an inch or two above the ground. The raider had been methodical; it had not wandered about haphazardly, but had done an efficient job of harvesting the first ten rows on the west side of the field. Then, having eaten its fill, it had angled off into the bush﻿—and that had not been long ago, for the soil still trickled down into the great pug marks, sunk deep into the finely cultivated loam.
+
+Somewhere a sawmill bird was whirring through a log, and down in one of the thorn-choked ravines, a choir of chatterers was clicking through a ghastly morning song. It was going to be a scorcher of a day. Already the smell of desiccated dust was rising from the ground and the glare of the newly risen sun was dancing off the bright leaves of the hula-trees, making it appear as if the bush were filled with a million flashing mirrors.
+
+Gavin Duncan hauled a red bandana from his pocket and mopped his face.
 
 ===Chinese===
-那么，三年前那道消息是假的了。行星上还有人在。
+足迹顺着一垄上去，又沿着另一垄下来，那些垄里的伏瓦（vua）植株在离地一两英寸处被齐齐啃断。这个掠夺者做事有条不紊；它没有东啃一口西啃一口地乱逛，而是干脆利落地把田地西侧头十垄收了个干净。随后，吃饱喝足的它斜插进了灌木丛——那是不久前的事，因为泥土还在往那些深深陷进精耕细作的壤土里的巨大爪印中簌簌滑落。
 
-而这就意味着，韦斯特苦涩地对自己说，他自己的计划落了空。因为冥王星本是太阳系里唯一有食物、有栖身之所、而且永远不会有人来的地方。
+不知哪儿，一只锯木鸟正嗡嗡地锯着一根木料；在其中一条荆棘塞满的沟壑底，一队咕噪鸟正咔嗒咔嗒地唱着一支瘆人的晨歌。这一天准是个大热天。干透的尘土气味已经从地面升起，初升太阳的强光在胡拉树明亮的叶片上跳荡，让整片灌木丛看上去像是缀满了一百万面闪光的镜子。
 
-他记得自己当初把一切筹划得多么周密……它看起来曾是多么完满的答案。储藏室里会堆着够用许多年的食物，会有舒适的居住舱室，还会有工具和设备，以备不时之需。当然，还有那个「东西」，不管它究竟是什么。那桩封闭了这颗行星、让太空巡逻队来看守这份孤独的恐怖。
-
-不过韦斯特从不太担心在冥王星上会碰见什么，因为无论那是什么，都不会比他在地球上的苦楚更糟。
+加文·邓肯（Gavin Duncan）从口袋里扯出一条红大手帕，抹了抹脸。
 
 ===Original===
-There was something going on at the Pluto laboratories. Something that the government didn’t know about or that the government had suppressed along with that now infamous report of three years before.
-Something that Darling could have told him had he wanted to﻿ ﻿… or had he been able. But now Walter J. Darling was past all telling. West would have to find out by himself.
-West stepped to where he lay, lifted him to the cot and covered him with a tattered blanket.
+“No, mister,” pleaded Zikkara, the native foreman of the farm. “You cannot do it, mister. You do not hunt a Cytha.”
+
+“The hell I don’t,” said Duncan, but he spoke in English and not the native tongue.
+
+He stared out across the bush, a flat expanse of sun-cured grass interspersed with thickets of hula-scrub and thorn and occasional groves of trees, crisscrossed by treacherous ravines and spotted with infrequent waterholes.
+
+It would be murderous out there, he told himself, but it shouldn’t take too long. The beast probably would lay up shortly after its pre-dawn feeding and he’d overhaul it in an hour or two. But if he failed to overhaul it, then he must keep on.
 
 ===Chinese===
-冥王星的实验室里正在发生着什么。一件政府不知情的事，或者一件政府连同三年前那份如今已声名狼藉的报告一并压下的事。
+「不行啊，老爷，」农场的土著工头济卡拉（Zikkara）哀求道，「您不能去，老爷。赛萨（the Cytha）是不能猎的。」
 
-一件达林本可以告诉他的事，倘若他想说……或者说，倘若他还说得出。可如今沃尔特·J·达林已再无从说起。韦斯特只能自己去查明。
+「我他妈偏要猎，」邓肯说，不过他说的是英语，不是土话。
 
-韦斯特走到他躺的地方，把他抱上床，盖上一条破毯子。
+他眺望着外面的灌木原野——一片被太阳晒得枯黄的平旷草野，其间点缀着一丛丛胡拉灌丛和荆棘，偶有成片的树丛；险恶的沟壑纵横交错，稀落的水坑星星点点。
+
+外头会热得要命，他对自己说，不过不该花太久。那头野兽多半会在黎明前进食之后不久就地卧伏，一两个钟头内他就能追上它。可要是追不上，那他就得一直追下去。
 
 ===Original===
-Perched on the cot head, Annabelle chattered and giggled and drooled.
-“Come here, you,” said West. “Come on over here.”
-Annabelle came, slowly and coyly. West lifted her squeamishly, thrust her into an outer pocket and zipped it shut. He started toward the doorway.
-On the way out he picked the empty bottle from the floor, added it to the pyramid outside.
+“Dangerous,” Zikkara pointed out. “No one hunts the Cytha.”
+
+“I do,” Duncan said, speaking now in the native language. “I hunt anything that damages my crop. A few nights more of this and there would be nothing left.”
+
+---
 
 ===Chinese===
-安娜贝尔蹲在床头，叽叽咕咕地笑，淌着涎水。
+「危险哪，」济卡拉指出，「没人猎赛萨。」
 
-「过来，你，」韦斯特说，「到这儿来。」
+「我就猎，」邓肯说，这回他说的是土话，「凡是糟蹋我庄稼的东西我都猎。再来几个这样的晚上，就什么都不剩了。」
 
-安娜贝尔来了，又慢又娇。韦斯特忍着恶心把她拎起来，塞进外侧的口袋，拉上了拉链。他朝门口走去。
+---
 
-出门的路上，他从地板上拾起那只空瓶，把它垒到了外面的金字塔上。
+===Original===
+Jamming the bandana back into his pocket, he tilted his hat lower across his eyes against the sun.
+
+“It might be a long chase, mister. It is the *skun* season now. If you were caught out there.﻿ ﻿…”
+
+“Now listen,” Duncan told it sharply. “Before I came, you’d feast one day, then starve for days on end; but now you eat each day. And you like the doctoring. Before, when you got sick, you died. Now you get sick, I doctor you, and you live. You like staying in one place, instead of wandering all around.”
+
+“Mister, we like all this,” said Zikkara, “but we do not hunt the Cytha.”
+
+“If we do not hunt the Cytha, we lose all this,” Duncan pointed out. “If I don’t make a crop, I’m licked. I’ll have to go away. Then what happens to you?”
+
+===Chinese===
+他把手帕塞回口袋，把帽檐往下压了压，好挡住太阳。
+
+「这一追也许要很久，老爷。现在正是斯昆季（skun）。要是您在外面撞上了……」
+
+「你听着，」邓肯厉声对它说，「我来之前，你们饱一天肚子，然后接连饿上好几天；现在你们天天有得吃。你们也喜欢我给你们瞧病。从前你们生了病，就只有死。如今你们生了病，我给你们治，你们就活下来了。你们喜欢待在一个地方，而不是四处漂泊。」
+
+「老爷，这些我们都喜欢，」济卡拉说，「可我们不猎赛萨。」
+
+「不猎赛萨，这一切就全没了，」邓肯指出，「我要是种不成庄稼，就完蛋了。我就只好走人。到那时你们怎么办？」
+
+===Original===
+“We will grow the corn ourselves.”
+
+“That’s a laugh,” said Duncan, “and you know it is. If I didn’t kick your backsides all day long, you wouldn’t do a lick of work. If I leave, you go back to the bush. Now let’s go and get that Cytha.”
+
+“But it is such a little one, mister! It is such a young one! It is scarcely worth the trouble. It would be a shame to kill it.”
+
+Probably just slightly smaller than a horse, thought Duncan, watching the native closely.
+
+It’s scared, he told himself. It’s scared dry and spitless.
+
+===Chinese===
+「我们自己种玉米。」
+
+「笑话，」邓肯说，「你自己也知道是笑话。要不是我一整天踢着你们的屁股，你们一点活都不会干。我一走，你们就回灌木丛里去。行了，走，去收拾那头赛萨。」
+
+「可它那么小的一头啊，老爷！那么年幼的一头！犯不着费这个事。杀了它多可惜。」
+
+多半只比一匹马小那么一点，邓肯想，一边紧盯着这个土著。
+
+它害怕了，他对自己说。怕得浑身发干，连唾沫都没了。
+
+===Original===
+“Besides, it must have been most hungry. Surely, mister, even a Cytha has the right to eat.”
+
+“Not from my crop,” said Duncan savagely. “You know why we grow the *vua*, don’t you? You know it is great medicine. The berries that it grows cures those who are sick inside their heads. My people need that medicine﻿—need it very badly. And what is more, out there﻿—” he swept his arm toward the sky﻿—“out there they pay very much for it.”
+
+“But, mister.﻿ ﻿…”
+
+===Chinese===
+「再说，它一定是饿极了。老爷，就算是赛萨，总也有吃东西的权利吧。」
+
+「就是不能吃我的庄稼，」邓肯凶狠地说，「你知道我们为什么种伏瓦，对吧？你知道那是了不起的药材。它结的浆果，治的是脑子里生病的人。我的人们需要那药材——非常非常需要。而且，在外头那边——」他朝天空挥了挥手臂，「在外头那边，他们肯出大价钱买它。」
+
+「可是，老爷……」
+
+===Original===
+“I tell you this,” said Duncan gently, “you either dig me up a bush-runner to do the tracking for me or you can all get out, the kit and caboodle of you. I can get other tribes to work the farm.”
+
+“No, mister!” Zikkara screamed in desperation.
+
+“You have your choice,” Duncan told it coldly.
+
+---
+
+===Chinese===
+「我把话搁在这儿，」邓肯语气和缓地说，「你要么给我找出一个丛林追踪者来替我追踪，要么你们就全滚蛋，一个不剩。我能找别的部族来经营这农场。」
+
+「别啊，老爷！」济卡拉绝望地尖叫起来。
+
+「你自己挑吧，」邓肯冷冷地对它说。
+
+---
+
+===Original===
+He plodded back across the field toward the house. Not much of a house as yet. Not a great deal better than a native shack. But someday it would be, he told himself. Let him sell a crop or two and he’d build a house that would really be a house. It would have a bar and swimming pool and a garden filled with flowers, and at last, after years of wandering, he’d have a home and broad acres and everyone, not just one lousy tribe, would call him mister.
+
+Gavin Duncan, planter, he said to himself, and liked the sound of it. Planter on the planet Layard. But not if the Cytha came back night after night and ate the *vua* plants.
+
+He glanced over his shoulder and saw that Zikkara was racing for the native village.
+
+===Chinese===
+他迈着沉重的步子穿过田地往屋子走。眼下还算不上什么屋子。比土著的棚屋强不了多少。可总有一天会像样的，他对自己说。等他卖上一两季收成，他就要盖一座真正称得上宅子的宅子。里面要有酒吧、游泳池和一个开满花的园子；奔波了这么多年之后，他终于会有一个家、一大片辽阔的田产，人人——而不只是这么一个寒酸的部族——都会称他一声老爷。
+
+加文·邓肯，种植园主，他对自己说，越咂摸越喜欢这个称呼。莱亚德（Layard）行星上的种植园主。可要是赛萨夜复一夜地回来啃食伏瓦植株，那就什么都别想了。
+
+他回头瞥了一眼，看见济卡拉正朝土著村落狂奔而去。
+
+===Original===
+Called their bluff, Duncan informed himself with satisfaction.
+
+He came out of the field and walked across the yard, heading for the house. One of Shotwell’s shirts was hanging on the clothesline, limp in the breathless morning.
+
+Damn the man, thought Duncan. Out here mucking around with those stupid natives, always asking questions, always under foot. Although, to be fair about it, that was Shotwell’s job. That was what the Sociology people had sent him out to do.
+
+Duncan came up to the shack, pushed the door open and entered. Shotwell, stripped to the waist, was at the wash bench.
+
+Breakfast was cooking on the stove, with an elderly native acting as cook.
+
+===Chinese===
+一诈就露馅了，邓肯心满意足地想。
+
+他走出田地，穿过院子，朝屋子走去。肖特韦尔（Shotwell）的一件衬衫晾在晾衣绳上，在透不过气的清晨里软塌塌地垂着。
+
+这家伙真该死，邓肯想。跑到这儿来跟那些蠢土著作混，问个没完，碍手碍脚。不过平心而论，那正是肖特韦尔的差事。社会学那帮人派他出来，干的就是这个。
+
+邓肯走到棚屋前，推门进去。肖特韦尔光着上身，正在盥洗台前。
+
+炉子上正做着早饭，一个年长的土著在当厨子。
+
+===Original===
+Duncan strode across the room and took down the heavy rifle from its peg. He slapped the action open, slapped it shut again.
+
+Shotwell reached for a towel.
+
+“What’s going on?” he asked.
+
+“Cytha got into the field.”
+
+“Cytha?”
+
+===Chinese===
+邓肯大步穿过房间，从挂钩上取下那支沉重的步枪。他啪地甩开枪机，又啪地合上。
+
+肖特韦尔伸手去够毛巾。
+
+「出什么事了？」他问。
+
+「赛萨进田里了。」
+
+「赛萨？」
+
+===Original===
+“A kind of animal,” said Duncan. “It ate ten rows of *vua*.”
+
+“Big? Little? What are its characteristics?”
+
+The native began putting breakfast on the table. Duncan walked to the table, laid the rifle across one corner of it and sat down. He poured a brackish liquid out of a big stew pan into their cups.
+
+God, he thought, what I would give for a cup of coffee.
+
+---
+
+===Chinese===
+「一种野兽，」邓肯说，「啃掉了十垄伏瓦。」
+
+「大？小？它有什么特征？」
+
+土著开始往桌上端早饭。邓肯走到桌边，把步枪搁在桌角上，坐了下来。他从一只大炖锅里往他们的杯子里倒一种带咸味的液体。
+
+天哪，他想，要是能换来一杯咖啡，让我拿什么都行。
+
+---
+
+===Original===
+Shotwell pulled up his chair. “You didn’t answer me. What is a Cytha like?”
+
+“I wouldn’t know,” said Duncan.
+
+“Don’t know? But you’re going after it, looks like, and how can you hunt it if you don’t know﻿—”
+
+“Track it. The thing tied to the other end of the trail is sure to be the Cytha. Well find out what it’s like once we catch up to it.”
+
+===Chinese===
+肖特韦尔把椅子拉到桌前。「你还没回答我呢。赛萨长什么样？」
+
+「我不知道，」邓肯说。
+
+「不知道？可看样子你就要去追它了，连它什么样都不知道，你怎么猎——」
+
+「追它的踪迹。踪迹另一头拴着的那玩意儿，肯定就是赛萨。等追上了，自然知道它什么样。」
+
+===Original===
+“We?”
+
+“The natives will send up someone to do the tracking for me. Some of them are better than a dog.”
+
+“Look, Gavin. I’ve put you to a lot of trouble and you’ve been decent with me. If I can be any help, I would like to go.”
+
+“Two make better time than three. And we have to catch this Cytha fast or it might settle down to an endurance contest.”
+
+“All right, then. Tell me about the Cytha.”
+
+Duncan poured porridge gruel into his bowl, handed the pan to Shotwell. “It’s a sort of special thing. The natives are scared to death of it. You hear a lot of stories about it. Said to be unkillable. It’s always capitalized, always a proper noun. It has been reported at different times from widely scattered places.”
+
+===Chinese===
+「我们？」
+
+「土著会派个人上来替我追踪。他们里头有的比狗还强。」
+
+「是这样，加文。我给你添了不少麻烦，你也一直待我不薄。要是我帮得上忙，我想一起去。」
+
+「两个人赶路比三个人快。再说这头赛萨得赶紧追上，不然它跟你耗上了，就成耐力赛了。」
+
+「那好吧。给我讲讲赛萨。」
+
+邓肯往自己碗里倒上麦片糊，把锅递给肖特韦尔。「这东西有点特别。土著怕它怕得要死。你能听到许多关于它的传说。据说杀不死。它永远大写，永远是个专有名词。不同的年代、天南地北的地方，都有人报告见过它。」
+
+===Original===
+“No one’s ever bagged one?”
+
+“Not that I ever heard of.” Duncan patted the rifle. “Let me get a bead on it.”
+
+He started eating, spooning the porridge into his mouth, munching on the stale corn bread left from the night before. He drank some of the brackish beverage and shuddered.
+
+“Some day,” he said, “I’m going to scrape together enough money to buy a pound of coffee. You’d think﻿—”
+
+“It’s the freight rates,” Shotwell said. “I’ll send you a pound when I go back.”
+
+===Chinese===
+「没人打到过？」
+
+「至少我没听说过。」邓肯拍了拍步枪，「等它进我的准星吧。」
+
+他开始吃饭，一勺一勺把麦片糊送进嘴里，嚼着前一晚剩下的干硬玉米饼。他喝了口那带咸味的饮料，打了个寒噤。
+
+「总有一天，」他说，「我要攒够钱买上一磅咖啡。你想想——」
+
+「都怪运费太贵，」肖特韦尔说，「我回去以后给你寄一磅来。」
+
+===Original===
+“Not at the price they’d charge to ship it out,” said Duncan. “I wouldn’t hear of it.”
+
+They ate in silence for a time. Finally Shotwell said: “I’m getting nowhere, Gavin. The natives are willing to talk, but it all adds up to nothing.”
+
+“I tried to tell you that. You could have saved your time.”
+
+Shotwell shook his head stubbornly. “There’s an answer, a logical explanation. It’s easy enough to say you cannot rule out the sexual factor, but that’s exactly what has happened here on Layard. It’s easy to exclaim that a sexless animal, a sexless race, a sexless planet is impossible, but that is what we have. Somewhere there is an answer and I have to find it.”
+
+---
+
+===Chinese===
+「那可不行，算算运到这儿来的价钱，」邓肯说，「这事想都别想。」
+
+两人沉默地吃了一阵。最后肖特韦尔说：「我一无所获，加文。土著倒是愿意说，可说来说去都是些没用的。」
+
+「我早就想跟你说这个了。你本可以省下这些时间的。」
+
+肖特韦尔固执地摇头。「一定有个答案，有个合乎逻辑的解释。说一句『不能排除性别因素』当然容易，可在这儿，在莱亚德，被排除掉的恰恰就是性别因素。惊呼什么无性的动物、无性的种族、无性的行星不可能存在，这当然也容易，可我们眼前的事实就是如此。答案一定在什么地方，我非找到它不可。」
+
+---
+
+===Original===
+“Now hold up a minute,” Duncan protested. “There’s no use blowing a gasket. I haven’t got the time this morning to listen to your lecture.”
+
+“But it’s not the lack of sex that worries me entirely,” Shotwell said, “although it’s the central factor. There are subsidiary situations deriving from that central fact which are most intriguing.”
+
+“I have no doubt of it,” said Duncan, “but if you please﻿—”
+
+===Chinese===
+「哎，等一等，」邓肯抗议道，「犯不着发这么大的火。今天早上我可没时间听你讲课。」
+
+「可让我发愁的并不全是性的缺失，」肖特韦尔说，「尽管那确实是核心因素。从这个核心事实还派生出一些次生的状况，那才最耐人寻味。」
+
+「这我毫不怀疑，」邓肯说，「不过你要是容我说一句——」
+
+===Original===
+“Without sex, there is no basis for the family, and without the family there is no basis for a tribe, and yet the natives have an elaborate tribal setup, with taboos by way of regulation. Somewhere there must exist some underlying, basic unifying factor, some common loyalty, some strange relationship which spells out to brotherhood.”
+
+“Not brotherhood,” said Duncan, chuckling. “Not even sisterhood. You must watch your terminology. The word you want is ithood.”
+
+===Chinese===
+「没有性，就没有家庭的基础；没有家庭，就没有部族的基础。可这些土著却有一套复杂的部族建制，靠禁忌来充当规章。那么在某处，一定存在着某种更深层次、更根本的统一因素，某种共同的忠诚，某种奇特的、说到底便是手足之谊的关系。」
+
+「可别说什么手足之谊，」邓肯咯咯笑道，「连姊妹之谊都不是。你得留神你的术语。你要找的那个词，是『它足之谊』。」
+
+===Original===
+The door pushed open and a native walked in timidly.
+
+“Zikkara said that mister want me,” the native told them. “I am Sipar. I can track anything but screamers, stilt-birds, longhorns and donovans. Those are my taboos.”
+
+“I am glad to hear that,” Duncan replied. “You have no Cytha taboo, then.”
+
+“Cytha!” yipped the native. “Zikkara did not tell me Cytha!”
+
+===Chinese===
+门被推开，一个土著怯生生地走了进来。
+
+「济卡拉说，老爷要我，」这土著对他们说，「我叫西帕（Sipar）。除了尖叫兽（screamers）、高跷鸟（stilt-birds）、长角兽（longhorns）和多诺万兽（donovans），我什么都能追踪。那些是我的禁忌。」
+
+「那敢情好，」邓肯答道，「这么说，你没有赛萨的禁忌。」
+
+「赛萨！」土著失声叫道，「济卡拉没跟我说 是赛萨啊！」
+
+===Original===
+Duncan paid no attention. He got up from the table and went to the heavy chest that stood against one wall. He rummaged in it and came out with a pair of binoculars, a hunting knife and an extra drum of ammunition. At the kitchen cupboard, he rummaged once again, filling a small leather sack with a gritty powder from a can he found.
+
+“Rockahominy,” he explained to Shotwell. “Emergency rations thought up by the primitive North American Indians. Parched corn, ground fine. It’s no feast exactly, but it keeps a man going.”
+
+“You figure you’ll be gone that long?”
+
+“Maybe overnight. I don’t know. Won’t stop until I get it. Can’t afford to. It could wipe me out in a few days.”
+
+===Chinese===
+邓肯没理会。他从桌边起身，走到靠墙立着的那口沉重的箱子前。他在里面翻了一通，取出一副望远镜、一把猎刀和一只备用弹鼓。在厨房碗柜前，他又翻了一回，从找到的一只罐子里往一个小皮袋里装那种砂粒般的粉末。
+
+「罗卡霍米尼（Rockahominy），」他向肖特韦尔解释道，「原始时代的北美印第安人想出来的应急口粮。烘烤过的玉米，磨成细粉。算不上什么美味，可它能让人撑着走下去。」
+
+「你估计要去那么久？」
+
+「也许要在外面过夜。说不准。不追到它我不会停。也停不起。再来几天，我就血本无归了。」
+
+===Original===
+“Good hunting,” Shotwell said. “I’ll hold the fort.”
+
+Duncan said to Sipar: “Quit sniveling and come on.”
+
+He picked up the rifle, settled it in the crook of his arm. He kicked open the door and strode out.
+
+Sipar followed meekly.
+
+===Chinese===
+「祝狩猎顺利，」肖特韦尔说，「家里我来看着。」
+
+邓肯对西帕说：「别哭丧着脸了，走吧。」
+
+他拿起步枪，把它搁进臂弯。他一脚踢开门，大步走了出去。
+
+西帕乖乖地跟了出去。
 
 ## The Shipshape Miracle / 井然有序的奇迹
 
@@ -4046,1195 +5238,3 @@ The Ship seemed to sigh in metallic contentment.
 「飞船」似乎发出一声金属般、心满意足的叹息。
 
 「相信我，舍伍德先生，」它说，「找到你，本身就是一场不折不扣的奇迹。」
-
-## The Street That Wasn’t There / 不存在的街道
-
-===Original===
-
-By Clifford D. Simak and Carl Jacobi
-
-Mr. Jonathon Chambers left his house on Maple Street at exactly seven o’clock in the evening and set out on the daily walk he had taken, at the same time, come rain or snow, for twenty solid years.
-
-The walk never varied. He paced two blocks down Maple Street, stopped at the Red Star confectionery to buy a Rose Trofero perfecto, then walked to the end of the fourth block on Maple. There he turned right on Lexington, followed Lexington to Oak, down Oak and so by way of Lincoln back to Maple again and to his home.
-
-===Chinese===
-克利福德·D·西马克（Clifford D. Simak）/ 卡尔·雅各比（Carl Jacobi）著
-
-乔纳森·钱伯斯先生（Jonathon Chambers）在傍晚整七点离开他在枫树街（Maple Street）上的住宅，开始他每日一次的散步——二十年来，无论下雨还是落雪，他都在同一时刻出门，从未间断。
-
-散步的路线从不变动。他沿枫树街走过两个街区，在红星糖果店（Red Star confectionery）停下，买一支罗斯·特罗费罗（Rose Trofero）牌尖头雪茄，然后走到枫树街第四个街区的尽头。在那里他右转上了列克星敦街（Lexington），沿列克星敦街走到橡树街（Oak），再沿橡树街下去，经林肯街（Lincoln）回到枫树街，回到家中。
-
-===Original===
-
-He didn’t walk fast. He took his time. He always returned to his front door at exactly 7:45. No one ever stopped to talk with him. Even the man at the Red Star confectionery, where he bought his cigar, remained silent while the purchase was being made. Mr. Chambers merely tapped on the glass top of the counter with a coin, the man reached in and brought forth the box, and Mr. Chambers took his cigar. That was all.
-
-For people long ago had gathered that Mr. Chambers desired to be left alone. The newer generation of townsfolk called it eccentricity. Certain uncouth persons had a different word for it. The oldsters remembered that this queer looking individual with his black silk muffler, rosewood cane and bowler hat once had been a professor at State University.
-
-A professor of metaphysics, they seemed to recall, or some such outlandish subject. At any rate a furore of some sort was connected with his name﻿ ﻿… at the time an academic scandal. He had written a book, and he had taught the subject matter of that volume to his classes. What that subject matter was, had long been forgotten, but whatever it was had been considered sufficiently revolutionary to cost Mr. Chambers his post at the university.
-
-===Chinese===
-他走得不算快。他从容不迫。他总是在 7:45 整回到自家门前。从没有人停下来和他说话。就连他买雪茄的那家红星糖果店的店主，在做成这笔买卖时也一言不发。钱伯斯先生只是用一枚硬币敲敲柜台的玻璃面，那人便伸手进去取出雪茄盒，钱伯斯先生取走他的雪茄。仅此而已。
-
-因为人们早就看出钱伯斯先生不想被人打扰。镇上年轻一辈管这叫怪癖。某些粗俗之徒另有说法。老一辈的人还记得，这个模样古怪的家伙——黑丝绸围巾、花梨木手杖、圆顶硬礼帽——曾在州立大学（State University）当过教授。
-
-他们依稀记得，是形而上学教授，要么就是什么类似的冷门科目。反正他的名字曾跟一场风波牵连在一起……在当时是一桩学术丑闻。他写过一本书，还把那本书的内容教给了他的学生。书里写的是什么，早已被人忘却，但不管是什么，都被认为足够离经叛道，害得钱伯斯先生丢掉了大学的教职。
-
-===Original===
-
-A silver moon shone over the chimney tops and a chill, impish October wind was rustling the dead leaves when Mr. Chambers started out at seven o’clock.
-
-It was a good night, he told himself, smelling the clean, crisp air of autumn and the faint pungence of distant wood smoke.
-
-He walked unhurriedly, swinging his cane a bit less jauntily than twenty years ago. He tucked the muffler more securely under the rusty old topcoat and pulled his bowler hat more firmly on his head.
-
-He noticed that the street light at the corner of Maple and Jefferson was out and he grumbled a little to himself when he was forced to step off the walk to circle a boarded-off section of newly-laid concrete work before the driveway of 816.
-
-===Chinese===
-钱伯斯先生七点钟出门时，一轮银月照在烟囱顶上，十月里寒冷而顽皮的风正吹得枯叶簌簌作响。
-
-今晚天气不错，他对自己说，一边嗅着秋天干净爽利的空气，和远处柴烟淡淡的辛味。
-
-他不慌不忙地走着，手杖挥得不如二十年前那般轻快。他把围巾往那件锈色的旧大衣里掖得更紧了些，又把圆顶礼帽往头上按得更实了些。
-
-他注意到枫树街和杰斐逊街（Jefferson）拐角的街灯灭了。当他不得不走下人行道、绕开 816 号门前车道旁新浇的一段用木板围起的混凝土时，他小声地咕哝了几句。
-
-===Original===
-
-It seemed that he reached the corner of Lexington and Maple just a bit too quickly, but he told himself that this couldn’t be. For he never did that. For twenty years, since the year following his expulsion from the university, he had lived by the clock.
-
-The same thing, at the same time, day after day. He had not deliberately set upon such a life of routine. A bachelor, living alone with sufficient money to supply his humble needs, the timed existence had grown on him gradually.
-
-So he turned on Lexington and back on Oak. The dog at the corner of Oak and Jefferson was waiting for him once again and came out snarling and growling, snapping at his heels. But Mr. Chambers pretended not to notice and the beast gave up the chase.
-
-===Chinese===
-他觉得自己到列克星敦街和枫树街的拐角似乎快了一点，但他告诉自己这不可能。因为他从不会那样。二十年来——自他被逐出大学的第二年起——他就活在时钟里。
-
-同样的事，在同一时刻，日复一日。他并不是刻意选择了这样按部就班的生活。他是个单身汉，独自过活，钱也够应付简朴的所需，这种分秒不差的日子是渐渐长到他身上来的。
-
-于是他拐上列克星敦街，又折回橡树街。橡树街和杰斐逊街拐角的那条狗又在等他，冲出来狂吠低吼，咬他的脚后跟。可钱伯斯先生装作没看见，那畜生便放弃了追逐。
-
-===Original===
-
-A radio was blaring down the street and faint wisps of what it was blurting floated to Mr. Chambers.
-
-“… still taking place﻿ ﻿… Empire State building disappeared﻿ ﻿… thin air﻿ ﻿… famed scientist, Dr. Edmund Harcourt.﻿ ﻿…”
-
-The wind whipped the muted words away and Mr. Chambers grumbled to himself. Another one of those fantastic radio dramas, probably. He remembered one from many years before, something about the Martians. And Harcourt! What did Harcourt have to do with it? He was one of the men who had ridiculed the book Mr. Chambers had written.
-
-But he pushed speculation away, sniffed the clean, crisp air again, looked at the familiar things that materialized out of the late autumn darkness as he walked along. For there was nothing﻿ ﻿… absolutely nothing in the world﻿ ﻿… that he would let upset him. That was a tenet he had laid down twenty years ago.
-
-===Chinese===
-街那头一台收音机正哇哇作响，它播报的内容有零碎几缕飘进钱伯斯先生的耳朵。
-
-「……仍在发生……帝国大厦消失……凭空……著名科学家埃德蒙·哈考特博士（Dr. Edmund Harcourt）。……」
-
-风把这些含混的字句刮跑了，钱伯斯先生暗自嘀咕。多半又是那种稀奇古怪的广播剧。他记得多年前也有过一出，演的是火星人的事。还有哈考特！哈考特跟这有什么相干？他可是当年嘲笑过钱伯斯先生那本书的人之一。
-
-可他把这些猜想推开了，又嗅了嗅干净爽利的空气，望着他一路走来时从深秋的黑暗中显现出来的那些熟悉之物。因为这世上没有任何事情……绝对没有任何事情……能让他心烦。这是他二十年前就立下的一条戒律。
-
----
-
-===Original===
-
-There was a crowd of men in front of the drugstore at the corner of Oak and Lincoln and they were talking excitedly. Mr. Chambers caught some excited words: “It’s happening everywhere.﻿ ﻿… What do you think it is.﻿ ﻿… The scientists can’t explain.﻿ ﻿…”
-
-But as Mr. Chambers neared them they fell into what seemed an abashed silence and watched him pass. He, on his part, gave them no sign of recognition. That was the way it had been for many years, ever since the people had become convinced that he did not wish to talk.
-
-One of the men half started forward as if to speak to him, but then stepped back and Mr. Chambers continued on his walk.
-
-Back at his own front door he stopped and as he had done a thousand times before drew forth the heavy gold watch from his pocket.
-
-===Chinese===
-橡树街和林肯街拐角的药房前围着一群男人，正激动地谈论着。钱伯斯先生听到几句激愤的话：「到处都在发生。……你觉得那是什么。……科学家们没法解释。……」
-
-可钱伯斯先生一走近，他们便陷入一种似乎是难为情的沉默，看着他走过。他这一边呢，也没给他们任何认得的神色。多年来一直如此，自从人们认定他不愿与人交谈之后。
-
-其中一个人向前迈了半步，像要跟他说话，可又退了回去，钱伯斯先生继续走他的路。
-
-回到自家门前，他停下来，像从前千百次做过的那样，从口袋里掏出那块沉甸甸的金表。
-
-===Original===
-
-He started violently. It was only 7:30!
-
-For long minutes he stood there staring at the watch in accusation. The timepiece hadn’t stopped, for it still ticked audibly.
-
-But 15 minutes too soon! For twenty years, day in, day out, he had started out at seven and returned at a quarter of eight. Now.﻿ ﻿…
-
-It wasn’t until then that he realized something else was wrong. He had no cigar. For the first time he had neglected to purchase his evening smoke.
-
-Shaken, muttering to himself, Mr. Chambers let himself in his house and locked the door behind him.
-
-===Chinese===
-他猛地一惊。才 7:30！
-
-他站在那里，久久地盯着那块表，像在质问它。表并没有停，因为它还在清晰地滴答作响。
-
-可足足早了 15 分钟！二十年来，日复一日，他都是七点出门、七点三刻回家。而现在……
-
-直到这时他才意识到还有别的不对劲。他没有雪茄。二十年来头一遭，他忘了买每晚那一支。
-
-钱伯斯先生心神不宁，喃喃自语着，进了家门，反手锁上门。
-
-===Original===
-
-He hung his hat and coat on the rack in the hall and walked slowly into the living room. Dropping into his favorite chair, he shook his head in bewilderment.
-
-Silence filled the room. A silence that was measured by the ticking of the old fashioned pendulum clock on the mantelpiece.
-
-But silence was no strange thing to Mr. Chambers. Once he had loved music﻿ ﻿… the kind of music he could get by tuning in symphonic orchestras on the radio. But the radio stood silent in the corner, the cord out of its socket. Mr. Chambers had pulled it out many years before. To be precise, upon the night when the symphonic broadcast had been interrupted to give a news flash.
-
-He had stopped reading newspapers and magazines too, had exiled himself to a few city blocks. And as the years flowed by, that self exile had become a prison, an intangible, impassable wall bounded by four city blocks by three. Beyond them lay utter, unexplainable terror. Beyond them he never went.
-
-===Chinese===
-他把帽子和外套挂到门厅的衣架上，慢慢走进客厅。一屁股坐进他那把心爱的椅子，他困惑地摇了摇头。
-
-寂静充满了房间。一种由壁炉台上那座老式摆钟的滴答声计量着的寂静。
-
-不过寂静对钱伯斯先生来说并不新鲜。他曾经喜欢过音乐……就是在收音机上调台听交响乐团演奏的那种音乐。可收音机默默立在角落里，电源线从插座里拔了出来。那是钱伯斯先生许多年前拔掉的。确切说，就是交响乐广播被打断、插播新闻快讯的那个晚上。
-
-他也早已不再读报纸杂志，把自己放逐在几个街区之内。随着岁月流逝，这场自我放逐变成了一座监狱，一堵无形而不可逾越的墙——横四条街、竖三条街的一小片地界。墙外是彻头彻尾、无法解释的恐惧。墙外他从不涉足。
-
-===Original===
-
-But recluse though he was, he could not on occasion escape from hearing things. Things the newsboy shouted on the streets, things the men talked about on the drugstore corner when they didn’t see him coming.
-
-And so he knew that this was the year 1960 and that the wars in Europe and Asia had flamed to an end to be followed by a terrible plague, a plague that even now was sweeping through country after country like wild fire, decimating populations. A plague undoubtedly induced by hunger and privation and the miseries of war.
-
-But those things he put away as items far removed from his own small world. He disregarded them. He pretended he had never heard of them. Others might discuss and worry over them if they wished. To him they simply did not matter.
-
-But there were two things tonight that did matter. Two curious, incredible events. He had arrived home fifteen minutes early. He had forgotten his cigar.
-
-===Chinese===
-可隐士归隐士，他偶尔还是免不了听见些什么。报童在街上叫喊的，男人们在药房拐角没瞧见他走来时议论的。
-
-所以他知道今年是 1960 年，知道欧洲和亚洲的战火已经熄灭，随之而来的是一场可怕的瘟疫——一场直到此刻仍像野火一样扫过一个又一个国家、令人口十不存一的瘟疫。一场无疑由饥饿、匮乏和战争的苦难催生的瘟疫。
-
-但这些事都被他归到与自己的小世界毫不相干的一类。他不理会它们。他假装从没听说过。别人愿意议论、愿意操心就随他们去。对他来说，那些事根本无关紧要。
-
-可今晚有两件事确实要紧。两桩离奇得难以置信的事。他提前十五分钟到了家。他忘了买雪茄。
-
-===Original===
-
-Huddled in the chair, he frowned slowly. It was disquieting to have something like that happen. There must be something wrong. Had his long exile finally turned his mind﻿ ﻿… perhaps just a very little﻿ ﻿… enough to make him queer? Had he lost his sense of proportion, of perspective?
-
-No, he hadn’t. Take this room, for example. After twenty years it had come to be as much a part of him as the clothes he wore. Every detail of the room was engraved in his mind with﻿ ﻿… clarity; the old center leg table with its green covering and stained glass lamp; the mantelpiece with the dusty bric-a-brac; the pendulum clock that told the time of day as well as the day of the week and month; the elephant ash tray on the tabaret and, most important of all, the marine print.
-
-Mr. Chambers loved that picture. It had depth, he always said. It showed an old sailing ship in the foreground on a placid sea. Far in the distance, almost on the horizon line, was the vague outline of a larger vessel.
-
-There were other pictures, too. The forest scene above the fireplace, the old English prints in the corner where he sat, the Currier and Ives above the radio. But the ship print was directly in his line of vision. He could see it without turning his head. He had put it there because he liked it best.
-
-Further reverie became an effort as Mr. Chambers felt himself succumbing to weariness. He undressed and went to bed. For an hour he lay awake, assailed by vague fears he could neither define nor understand.
-
-===Chinese===
-他蜷在椅子里，眉头慢慢皱了起来。出这种事让人心里不安。一定有什么地方不对劲。难道这漫长的隐居终于扭转了他的心智……也许只扭转了那么一点点……一点点就足以让他变得古怪？难道他失去了分寸感、失去了对事物的正确判断？
-
-不，没有。就拿这个房间来说。二十年后，它已像他身上的衣服一样，成了他的一部分。房间的每一处细节都……清晰地刻在他的脑子里：那张铺着绿呢面、配着彩色玻璃灯罩的单柱老桌；摆满积灰小摆设的壁炉台；能报时辰、也能报星期和月份的摆钟；小圆桌上的大象烟灰缸，还有最重要的——那幅海景版画。
-
-钱伯斯先生喜爱那幅画。它有深度，他总这么说。画面近处是一艘古老的帆船，浮在平静的海上。极远处，几乎贴着地平线，隐约是一艘更大船只的轮廓。
-
-还有别的画。壁炉上方的森林风景，他坐的角落里的那些英国古版画，收音机上方那幅柯里尔与艾夫斯（Currier and Ives）版画。可那幅帆船画正对他的视线。不用转头就能看见。他把它挂在那里，因为他最爱它。
-
-钱伯斯先生觉得自己撑不住倦意，再想下去也费劲了。他脱衣上床。整整一小时他清醒地躺着，被种种说不出、也弄不懂的模糊恐惧袭击着。
-
-===Original===
-
-When finally he dozed off it was to lose himself in a series of horrific dreams. He dreamed first that he was a castaway on a tiny islet in mid-ocean, that the waters around the island teemed with huge poisonous sea snakes﻿ ﻿… hydrophinnae﻿ ﻿… and that steadily those serpents were devouring the island.
-
-In another dream he was pursued by a horror which he could neither see nor hear, but only could imagine. And as he sought to flee he stayed in the one place. His legs worked frantically, pumping like pistons, but he could make no progress. It was as if he ran upon a treadway.
-
-Then again the terror descended on him, a black, unimagined thing and he tried to scream and couldn’t. He opened his mouth and strained his vocal cords and filled his lungs to bursting with the urge to shriek﻿ ﻿… but not a sound came from his lips.
-
-===Chinese===
-等他终于睡着，便一头栽进一连串骇人的梦。他先梦见自己是汪洋中一座小岛上的落难者，岛四周的海水里密密麻麻全是巨大的毒海蛇……水蛇（hydrophinnae）……而那些蛇正在一口一口吞食着这座岛。
-
-在另一个梦里，他被一种既看不见也听不见、只能想象的恐怖追逐。他拼命想逃，却始终停在原地。双腿疯狂地迈动，像活塞一样一起一落，却寸步难行。就像在一台踏车上奔跑。
-
-接着恐怖又一次压下来，一种黑色的、无法想象的东西，他想尖叫，却叫不出。他张开嘴，绷紧声带，憋得肺都要炸开，只想嘶喊出来……可唇间没有发出一点声音。
-
----
-
-===Original===
-
-All next day he was uneasy and as he left the house that evening, at precisely seven o’clock, he kept saying to himself: “You must not forget tonight! You must remember to stop and get your cigar!”
-
-The street light at the corner of Jefferson was still out and in front of 816 the cemented driveway was still boarded off. Everything was the same as the night before.
-
-And now, he told himself, the Red Star confectionery is in the next block. I must not forget tonight. To forget twice in a row would be just too much.
-
-He grasped that thought firmly in his mind, strode just a bit more rapidly down the street.
-
-But at the corner he stopped in consternation. Bewildered, he stared down the next block. There was no neon sign, no splash of friendly light upon the sidewalk to mark the little store tucked away in this residential section.
-
-===Chinese===
-第二天一整天他都心神不定。傍晚，整七点，他离开家时，不停地对自己说：「今晚可不能忘了！千万记得停下买雪茄！」
-
-杰斐逊街拐角的街灯依然灭着，816 号门前新浇的车道依然围着木板。一切都和前一天晚上一样。
-
-现在，他对自己说，红星糖果店就在下一个街区。今晚可不能忘。连着忘两次就实在太过分了。
-
-他把这个念头牢牢攥在心里，沿街走得稍快了一点。
-
-可到了拐角，他惊愕地站住了。他怔怔地望着下一个街区。没有霓虹招牌，没有人行道上那片亲切的灯光，来标出这家藏身于住宅区里的小店。
-
-===Original===
-
-He stared at the street marker and read the word slowly: **Grant**. He read it again, unbelieving, for this shouldn’t be Grant Street, but Marshall. He had walked two blocks and the confectionery was between Marshall and Grant. He hadn’t come to Marshall yet﻿ ﻿… and here was Grant.
-
-Or had he, absentmindedly, come one block farther than he thought, passed the store as on the night before?
-
-For the first time in twenty years, Mr. Chambers retraced his steps. He walked back to Jefferson, then turned around and went back to Grant again and on to Lexington. Then back to Grant again, where he stood astounded while a single, incredible fact grew slowly in his brain:
-
-There wasn’t any confectionery! The block from Marshall to Grant had disappeared!
-
-Now he understood why he had missed the store on the night before, why he had arrived home fifteen minutes early.
-
-===Chinese===
-他盯着路牌，慢慢读出那个词：**格兰特（Grant）**。他又读了一遍，难以置信，因为这不该是格兰特街，而该是马歇尔街（Marshall）。他才走了两个街区，糖果店在马歇尔街和格兰特街之间。他还没到马歇尔街……格兰特街却已经在这儿了。
-
-又或者，他心不在焉，多走了一个街区而不自知，像前一晚那样走过了店门？
-
-二十年来头一次，钱伯斯先生折返了脚步。他走回杰斐逊街，又转身回到格兰特街，再走到列克星敦街。然后又回到格兰特街。他站在那里，惊呆了，一个难以置信的事实在他脑子里慢慢成形：
-
-糖果店没有了！马歇尔街到格兰特街之间的那个街区消失了！
-
-现在他明白了前一晚自己为什么错过了那家店，为什么提前十五分钟到了家。
-
-===Original===
-
-On legs that were dead things he stumbled back to his home. He slammed and locked the door behind him and made his way unsteadily to his chair in the corner.
-
-What was this? What did it mean? By what inconceivable necromancy could a paved street with houses, trees and buildings be spirited away and the space it had occupied be closed up?
-
-Was something happening in the world which he, in his secluded life, knew nothing about?
-
-Mr. Chambers shivered, reached to turn up the collar of his coat, then stopped as he realized the room must be warm. A fire blazed merrily in the grate. The cold he felt came from something﻿ ﻿… somewhere else. The cold of fear and horror, the chill of a half whispered thought.
-
-A deathly silence had fallen, a silence still measured by the pendulum clock. And yet a silence that held a different tenor than he had ever sensed before. Not a homey, comfortable silence﻿ ﻿… but a silence that hinted at emptiness and nothingness.
-
-There was something back of this, Mr. Chambers told himself. Something that reached far back into one corner of his brain and demanded recognition. Something tied up with the fragments of talk he had heard on the drugstore corner, bits of news broadcasts he had heard as he walked along the street, the shrieking of the newsboy calling his papers. Something to do with the happenings in the world from which he had excluded himself.
-
-===Chinese===
-他拖着两条死了一般的腿，踉踉跄跄地走回家。他砰地关上门，锁好，摇摇晃晃地挪到角落里他的椅子上。
-
-这是怎么回事？这意味着什么？一条铺好的街，连同房屋、树木和楼房，凭着什么匪夷所思的妖术被摄走了，它占过的空间还被严丝合缝地合上了？
-
-这世上是不是正在发生什么他这种避世之人一无所知的事情？
-
-钱伯斯先生打了个寒颤，伸手要去翻外套领子，又停住了——他想起屋里该是暖的。炉栅里炉火正欢快地烧着。他感到的冷来自别的……别的什么地方。那是恐惧与惊骇的冷，是一个只敢半声低语的念头带来的寒意。
-
-死一般的寂静落了下来，仍旧由那座摆钟计量着的寂静。可这寂静里有一种他从未感觉过的不同调子。不是家常的、安适的寂静……而是一种暗示着空无与虚无的寂静。
-
-这背后有文章，钱伯斯先生对自己说。某个东西深深探进他脑中的一角，要求被他承认。某个东西，与他在药房拐角听到的只言片语、沿街走路时听到的零碎新闻广播、报童叫卖报纸的尖啸连在一起。某个与他拒之门外的那个世界正发生之事有关的东西。
-
----
-
-===Original===
-
-He brought them back to mind now and lingered over the one central theme of the talk he overheard: the wars and plagues. Hints of a Europe and Asia swept almost clean of human life, of the plague ravaging Africa, of its appearance in South America, of the frantic efforts of the United States to prevent its spread into that nation’s boundaries.
-
-Millions of people were dead in Europe and Asia, Africa and South America. Billions, perhaps.
-
-And somehow those gruesome statistics seemed tied up with his own experience. Something, somewhere, some part of his earlier life, seemed to hold an explanation. But try as he would his befuddled brain failed to find the answer.
-
-The pendulum clock struck slowly, its every other chime as usual setting up a sympathetic vibration in the pewter vase that stood upon the mantel.
-
-Mr. Chambers got to his feet, strode to the door, opened it and looked out.
-
-Moonlight tesselated the street in black and silver, etching the chimneys and trees against a silvered sky.
-
-===Chinese===
-现在他把这些都回想起来，反复咀嚼着他偷听到的谈话里那个中心话题：战争与瘟疫。种种迹象表明，欧洲和亚洲几乎被扫荡得人烟断绝，瘟疫肆虐着非洲，又出现在南美洲，而美国正拼命设法阻止它越境传入。
-
-千百万人在欧洲、亚洲、非洲和南美洲死去。或许有上十亿。
-
-而这些骇人的数字，不知怎么，似乎和他自己的经历连在一起。某样东西，在某处，在他前半生的某一部分里，似乎藏着解释。可他怎么想，那颗昏乱的脑子也找不出答案。
-
-摆钟缓缓敲响，和往常一样，每逢隔一次报时，便震得壁炉台上的白镴花瓶嗡嗡共鸣。
-
-钱伯斯先生站起身，大步走到门口，拉开门向外望去。
-
-月光把街道拼成黑与银的图案，把烟囱和树木蚀刻在银色的天空上。
-
-===Original===
-
-But the house directly across the street was not the same. It was strangely lopsided, its dimensions out of proportion, like a house that suddenly had gone mad.
-
-He stared at it in amazement, trying to determine what was wrong with it. He recalled how it had always stood, foursquare, a solid piece of mid-Victorian architecture.
-
-Then, before his eyes, the house righted itself again. Slowly it drew together, ironed out its queer angles, readjusted its dimensions, became once again the stodgy house he knew it had to be.
-
-With a sigh of relief, Mr. Chambers turned back into the hall.
-
-But before he closed the door, he looked again. The house was lopsided﻿ ﻿… as bad, perhaps worse than before!
-
-Gulping in fright, Mr. Chambers slammed the door shut, locked it and double bolted it. Then he went to his bedroom and took two sleeping powders.
-
-===Chinese===
-可街正对面的那座房子不对劲了。它古怪地歪斜着，比例失调，像一座突然发了疯的房子。
-
-他惊愕地盯着它，想看出它到底哪里不对。他记得它一直端端正正立在那里，结结实实，是一栋维多利亚中期的建筑。
-
-然后，就在他眼前，那房子又自己正了过来。它慢慢收拢，熨平那些古怪的角度，调正比例，重新变回他记忆中那种敦实的模样。
-
-钱伯斯先生松了口气，转身回到门厅。
-
-可关门前他又看了一眼。那房子又歪了……和刚才一样糟，也许更糟！
-
-钱伯斯先生惊得倒抽一口气，砰地摔上门，锁好，又上了两道插销。然后他进卧室，服了两包安眠药粉。
-
-===Original===
-
-His dreams that night were the same as on the night before. Again there was the islet in mid-ocean. Again he was alone upon it. Again the squirming hydrophinnae were eating his foothold piece by piece.
-
-He awoke, body drenched with perspiration. Vague light of early dawn filtered through the window. The clock on the bedside table showed 7:30. For a long time he lay there motionless.
-
-Again the fantastic happenings of the night before came back to haunt him and as he lay there, staring at the windows, he remembered them, one by one. But his mind, still fogged by sleep and astonishment, took the happenings in its stride, mulled over them, lost the keen edge of fantastic terror that lurked around them.
-
-===Chinese===
-那晚的梦和前一晚一模一样。又是汪洋中的那座小岛。又是他孤身在上。又是那些蠕动的水蛇在一口一口吃掉他的立足之地。
-
-他醒来时浑身汗透。黎明时分朦胧的光从窗口滤进来。床头柜上的钟指着 7:30。他一动不动地躺了很久。
-
-前一晚那些离奇的事又回来纠缠他。他躺在那里，望着窗户，把它们一件一件想起来。可他的脑子还蒙着睡意与惊愕的雾，对它们不紧不慢地反刍着、掂量着，反倒磨掉了盘绕在它们四周的那股离奇恐怖的锋刃。
-
-===Original===
-
-The light through the windows slowly grew brighter. Mr. Chambers slid out of bed, slowly crossed to the window, the cold of the floor biting into his bare feet. He forced himself to look out.
-
-There was nothing outside the window. No shadows. As if there might be a fog. But no fog, however, thick, could hide the apple tree that grew close against the house.
-
-But the tree was there﻿ ﻿… shadowy, indistinct in the gray, with a few withered apples still clinging to its boughs, a few shriveled leaves reluctant to leave the parent branch.
-
-The tree was there now. But it hadn’t been when he first had looked. Mr. Chambers was sure of that.
-
-===Chinese===
-窗外的光慢慢亮起来。钱伯斯先生溜下床，慢慢走到窗前，地板的寒气咬着他的光脚。他逼着自己往外看。
-
-窗外什么都没有。没有影子。像是有雾的样子。可再浓的雾，也遮不住那棵紧贴着房子生长的苹果树啊。
-
-可树在那儿……灰蒙蒙的，影影绰绰，枝头还挂着几只干瘪的苹果，几片蜷缩的叶子恋着母枝不肯落下。
-
-现在树是在那儿。可他第一次望出去的时候，它并不在。这一点钱伯斯先生确信不疑。
-
----
-
-===Original===
-
-And now he saw the faint outlines of his neighbor’s house﻿ ﻿… but those outlines were all wrong. They didn’t jibe and fit together﻿ ﻿… they were out of plumb. As if some giant hand had grasped the house and wrenched it out of true. Like the house he had seen across the street the night before, the house that had painfully righted itself when he thought of how it should look.
-
-Perhaps if he thought of how his neighbor’s house should look, it too might right itself. But Mr. Chambers was very weary. Too weary to think about the house.
-
-He turned from the window and dressed slowly. In the living room he slumped into his chair, put his feet on the old cracked ottoman. For a long time he sat, trying to think.
-
-And then, abruptly, something like an electric shock ran through him. Rigid, he sat there, limp inside at the thought. Minutes later he arose and almost ran across the room to the old mahogany bookcase that stood against the wall.
-
-===Chinese===
-现在他看见邻居家房子那模糊的轮廓了……可那轮廓全然不对。线条对不上、合不拢……歪出了铅垂线。仿佛有一只巨手抓住那房子，把它拧得偏离了正形。就像前一晚他在街对面看见的那座房子——在他想起它应有的样子之后，艰难地自己正了过来。
-
-也许，如果他想一想邻居家房子应有的样子，它也会正过来。可钱伯斯先生太累了。累得没法去想那座房子。
-
-他从窗前转过身，慢慢穿好衣服。在客厅里，他一屁股坐进椅子，双脚搁在那张裂了纹的旧软凳上。他坐了很久，努力去想。
-
-接着，猛然间，有什么东西像电击一样窜过他全身。他僵在那里，外表绷直，内里却被那念头震得发软。几分钟后他站起来，几乎是跑着穿过房间，来到靠墙立着的那座老红木书柜前。
-
-===Original===
-
-There were many volumes in the case: his beloved classics on the first shelf, his many scientific works on the lower shelves. The second shelf contained but one book. And it was around this book that Mr. Chambers’ entire life was centered.
-
-Twenty years ago he had written it and foolishly attempted to teach its philosophy to a class of undergraduates. The newspapers, he remembered, had made a great deal of it at the time. Tongues had been set to wagging. Narrow-minded townsfolk, failing to understand either his philosophy or his aim, but seeing in him another exponent of some anti-rational cult, had forced his expulsion from the school.
-
-It was a simple book, really, dismissed by most authorities as merely the vagaries of an overzealous mind.
-
-Mr. Chambers took it down now, opened its cover and began thumbing slowly through the pages. For a moment the memory of happier days swept over him.
-
-Then his eyes focused on the paragraph, a paragraph written so long ago the very words seemed strange and unreal:
-
-===Chinese===
-书柜里有好多册书：第一层是他心爱的典籍，下面几层是他那一堆科学著作。第二层只放着一本书。而钱伯斯先生的整个一生，正是围着这本书转的。
-
-二十年前他写下了它，又愚蠢地试图把书中的哲学讲授给一班大学生。他记得，报纸当时为此大做文章。人们议论纷纷。心胸狭窄的镇民既不懂他的哲学，也不懂他的用意，只把他看成又一个反理性邪门的鼓吹者，逼得学校把他赶了出去。
-
-这其实是本简单的书，多数权威人士斥之为不过是一个过度狂热的头脑的胡思乱想。
-
-钱伯斯先生现在把它取下来，翻开封面，开始慢慢翻动书页。有一瞬间，较快乐岁月的回忆涌上他的心头。
-
-然后他的目光落定在那一段上——那是很久以前写下的，字字句句都显得陌生而不真实：
-
-===Original===
-
-> Man himself, by the power of mass suggestion, holds the physical fate of this earth﻿ ﻿… yes, even the universe. Billions of minds seeing trees as trees, houses as houses, streets as streets﻿ ﻿… and not as something else. Minds that see things as they are and have kept things as they were.﻿ ﻿… Destroy those minds and the entire foundation of matter, robbed of its regenerative power, will crumple and slip away like a column of sand.﻿ ﻿…
-
-===Chinese===
-> 人类自身，凭借群体暗示（mass suggestion）的力量，握有这个地球——乃至整个宇宙——物质层面的命运。亿万颗心灵把树看作树、把房屋看作房屋、把街道看作街道……而不是别的什么。正是这些如其所见的心灵，让万物保持着它们原有的样子。……一旦摧毁这些心灵，物质的整个根基便会被夺走再生的力量，像一根沙柱一样崩塌、流散。……
-
-===Original===
-
-His eyes followed down the page:
-
-> Yet this would have nothing to do with matter itself﻿ ﻿… but only with matter’s form. For while the mind of man through long ages may have moulded an imagery of that space in which he lives, mind would have little conceivable influence upon the existence of that matter. What exists in our known universe shall exist always and can never be destroyed, only altered or transformed.
-
-> But in modern astrophysics and mathematics we gain an insight into the possibility﻿ ﻿… yes probability﻿ ﻿… that there are other dimensions, other brackets of time and space impinging on the one we occupy.
-
-> If a pin is thrust into a shadow, would that shadow have any knowledge of the pin? It would not, for in this case the shadow is two dimensional, the pin three dimensional. Yet both occupy the same space.
-
-> Granting then that the power of men’s minds alone holds this universe, or at least this world in its present form, may we not go farther and envision other minds in some other plane watching us, waiting, waiting craftily for the time they can take over the domination of matter? Such a concept is not impossible. It is a natural conclusion if we accept the double hypothesis: that mind does control the formation of all matter; and that other worlds lie in juxtaposition with ours.
-
-> Perhaps we shall come upon a day, far distant, when our plane, our world will dissolve beneath our feet and before our eyes as some stronger intelligence reaches out from the dimensional shadows of the very space we live in and wrests from us the matter which we know to be our own.
-
-===Chinese===
-他的目光顺着书页往下移：
-
-> 然而这与物质本身无关……只与物质的形态有关。因为尽管人类的心灵历经万古，或许塑造了他所栖居空间的种种景象，心灵对物质本身的存在却几乎谈不上有什么影响。我们已知宇宙中存在的东西将永远存在，绝不可能被消灭，只能被改变或转化。
-
-> 而在现代天体物理学和数学中，我们得以窥见一种可能性……不如说是或然性……还存在别的维度，别的时空区间，与我们占据的这一重相互交叠。
-
-> 若把一枚大头针刺进一道影子，那道影子会知道大头针的存在吗？不会，因为在这个例子中，影子是二维的，针是三维的。然而两者占据着同一处空间。
-
-> 那么，姑且承认仅凭人类心灵之力便撑持着这个宇宙——至少撑持着这个世界眼下的形态，我们何不再进一步，设想在另外某个平面上还有别的心灵正在注视我们、等待、狡诈地等待着接管物质统治权的那一天？这样的设想并非不可能。倘若我们接受那个双重假设——心灵确实主宰着一切物质的成形；而别的世界又与我们的世界比邻而列——它便是顺理成章的结论。
-
-> 也许终有那么一天，在遥远的未来，当某种更强大的智能从我们栖居空间的维度暗影里探出手来，夺走我们明知属于我们自己的物质时，我们的平面、我们的世界，就会在我们脚下、在我们眼前消融。
-
-===Original===
-
-He stood astounded beside the bookcase, his eyes staring unseeing into the fire upon the hearth.
-
-*He* had written that. And because of those words he had been called a heretic, had been compelled to resign his position at the university, had been forced into this hermit life.
-
-A tumultuous idea hammered at him. Men had died by the millions all over the world. Where there had been thousands of minds there now were one or two. A feeble force to hold the form of matter intact.
-
-===Chinese===
-他呆立在书柜旁，双眼茫然地瞪着炉膛里的火。
-
-写这话的正是*他*自己。正因为这些话，他被骂作异端，被迫辞去大学的职位，被迫过起这种隐士的生活。
-
-一个喧腾的念头锤打着他。全世界的人已数以百万计地死去。原本有千万颗心灵的地方，如今只剩下一两颗。靠这样微弱的力量，如何撑得住物质的形态完好无损。
-
----
-
-===Original===
-
-The plague had swept Europe and Asia almost clean of life, had blighted Africa, had reached South America﻿ ﻿… might even have come to the United States. He remembered the whispers he had heard, the words of the men at the drugstore corner, the buildings disappearing. Something scientists could not explain. But those were merely scraps of information. He did not know the whole story﻿ ﻿… he could not know. He never listened to the radio, never read a newspaper.
-
-But abruptly the whole thing fitted together in his brain like the missing piece of a puzzle into its slot. The significance of it all gripped him with damning clarity.
-
-There were not sufficient minds in existence to retain the material world in its mundane form. Some other power from another dimension was fighting to supersede man’s control *and take his universe into its own plane*!
-
-Abruptly Mr. Chambers closed the book, shoved it back in the case and picked up his hat and coat.
-
-He had to know more. He had to find someone who could tell him.
-
-===Chinese===
-瘟疫几乎把欧洲和亚洲扫荡得生机断绝，毁了非洲，又蔓延到南美洲……说不定已经到了美国。他记得听见的那些低语，药房拐角那些人的话，那些消失的楼房。科学家们无法解释的事情。可这些都只是零碎的消息。他不知道全部真相……也不可能知道。他从不开收音机，从不读报纸。
-
-可突然间，整件事在他脑中严丝合缝地拼到了一起，像一块缺失的拼图嵌回了自己的位置。这一切的意义带着骇人的清晰攫住了他。
-
-世上已没有足够的心灵来把物质世界维持在日常的形态里。另一个维度的某种别的力量，正在争夺着取代人类的支配权，*要把人类的宇宙夺进它自己的平面*！
-
-钱伯斯先生猛地合上书，把它塞回书柜，拿起帽子和外套。
-
-他必须知道更多。他必须找到一个能告诉他的人。
-
-===Original===
-
-He moved through the hall to the door, emerged into the street. On the walk he looked skyward, trying to make out the sun. But there wasn’t any sun﻿ ﻿… only an all pervading grayness that shrouded everything﻿ ﻿… not a gray fog, but a gray emptiness that seemed devoid of life, of any movement.
-
-The walk led to his gate and there it ended, but as he moved forward the sidewalk came into view and the house ahead loomed out of the gray, but a house with differences.
-
-He moved forward rapidly. Visibility extended only a few feet and as he approached them the houses materialized like two dimensional pictures without perspective, like twisted cardboard soldiers lining up for review on a misty morning.
-
-Once he stopped and looked back and saw that the grayness had closed in behind him. The houses were wiped out, the sidewalk faded into nothing.
-
-He shouted, hoping to attract attention. But his voice frightened him. It seemed to ricochet up and into the higher levels of the sky, as if a giant door had been opened to a mighty room high above him.
-
-===Chinese===
-他穿过门厅走到门口，走进街里。在小径上他仰头望天，想辨认出太阳。可根本没有太阳……只有一片笼罩万物的、无处不在的灰色……不是灰雾，而是一种灰色的空无，仿佛没有生命，没有一丝动静。
-
-小径通到他的院门便到了头，可他再往前走，人行道又显了出来，前方的房子也从灰色中隐现——只是那房子有些不一样了。
-
-他快步向前。能见度只有几英尺，房子要等他走近才显现出来，像一幅幅没有透视的二维图画，像雾蒙蒙的早晨列队受阅的、扭弯了的纸板士兵。
-
-有一次他停下来回头望，看见那灰色已在身后合拢。房子被抹掉了，人行道淡成了虚无。
-
-他大喊起来，想引人注意。可他自己的声音吓着了他。那声音仿佛弹跳着飞上天空的高处，好像他头顶上方一扇通往宏大殿堂的巨门被打开了。
-
-===Original===
-
-He went on until he came to the corner of Lexington. There, on the curb, he stopped and stared. The gray wall was thicker there but he did not realize how close it was until he glanced down at his feet and saw there was nothing, nothing at all beyond the curbstone. No dull gleam of wet asphalt, no sign of a street. It was as if all eternity ended here at the corner of Maple and Lexington.
-
-With a wild cry, Mr. Chambers turned and ran. Back down the street he raced, coat streaming after him in the wind, bowler hat bouncing on his head.
-
-Panting, he reached the gate and stumbled up the walk, thankful that it still was there.
-
-On the stoop he stood for a moment, breathing hard. He glanced back over his shoulder and a queer feeling of inner numbness seemed to well over him. At that moment the gray nothingness appeared to thin﻿ ﻿… the enveloping curtain fell away, and he saw.﻿ ﻿…
-
-===Chinese===
-他一路走到列克星敦街的拐角。在路缘上，他停下脚步，怔怔望去。灰墙在那里更浓，可他直到低头看自己的脚，才意识到它有多近——路缘石之外什么都没有，什么都没有了。没有湿沥青的暗光，没有街道的影子。仿佛整个永恒，就在枫树街和列克星敦街的拐角处到了尽头。
-
-钱伯斯先生狂呼一声，转身就跑。他顺着来路狂奔，外套在风中翻飞，圆顶礼帽在头上一颠一颠。
-
-他喘着粗气跑到院门，踉跄着走上小径，感激它还在那里。
-
-他在门阶上站了片刻，喘着粗气。他回头望了一眼，一种古怪的内里麻木之感涌上他全身。就在那一刻，灰色的虚无仿佛稀薄下来……笼罩的帷幕褪开了，他看见了。……
-
-===Original===
-
-Vague and indistinct, yet cast in stereoscopic outline, a gigantic city was lined against the darkling sky. It was a city fantastic with cubed domes, spires, and aerial bridges and flying buttresses. Tunnel-like streets, flanked on either side by shining metallic ramps and runways, stretched endlessly to the vanishing point. Great shafts of multicolored light probed huge streamers and ellipses above the higher levels.
-
-And beyond, like a final backdrop, rose a titanic wall. It was from that wall﻿ ﻿… from its crenelated parapets and battlements that Mr. Chambers felt the eyes peering at him.
-
-Thousands of eyes glaring down with but a single purpose.
-
-And as he continued to look, something else seemed to take form above that wall. A design this time, that swirled and writhed in the ribbons of radiance and rapidly coalesced into strange geometric features, without definite line or detail. A colossal face, a face of indescribable power and evil, it was, staring down with malevolent composure.
-
-===Chinese===
-一座巨城衬在渐暗的天空下，朦胧而模糊，却带着立体的轮廓。那是一座奇诡之城：立方穹顶、尖塔、空中飞桥、飞扶壁。隧道般的街道，两侧排列着闪亮的金属坡道和跑道，无穷无尽地延伸向消隐点。一道道巨大的多彩光柱，在城的高处之上探出巨大的光带与椭圆。
-
-而在更远处，像最后一道背景幕，矗立着一堵庞大的墙。正是从那堵墙……从它雉堞累累的城垛与炮台上，钱伯斯先生感觉到有眼睛正在窥视他。
-
-千万只眼睛向下瞪视，只有一个意图。
-
-而随着他继续看，别的东西似乎又在墙的上方成形了。这一次是一个图形，在一条条光辉中盘旋扭动，迅速凝成一副怪异的几何形貌，没有明确的线条与细部。那是一张巨大的脸，一张透着难以言喻的力量与邪恶的脸，正怀着恶意的镇定向下凝视。
-
----
-
-===Original===
-
-Then the city and the face slid out of focus; the vision faded like a darkened magic-lantern, and the grayness moved in again.
-
-Mr. Chambers pushed open the door of his house. But he did not lock it. There was no need of locks﻿ ﻿… not any more.
-
-A few coals of fire still smouldered in the grate and going there, he stirred them up, raked away the ash, piled on more wood. The flames leaped merrily, dancing in the chimney’s throat.
-
-Without removing his hat and coat, he sank exhausted in his favorite chair, closed his eyes then opened them again.
-
-He sighed with relief as he saw the room was unchanged. Everything in its accustomed place: the clock, the lamp, the elephant ash tray, the marine print on the wall.
-
-===Chinese===
-随后那座城与那张脸滑出了焦点；幻象像一盏熄灭的幻灯，黯淡下去，灰色又围拢过来。
-
-钱伯斯先生推开家门。但他没有锁门。锁已经不需要了……再也不需要了。
-
-炉栅里还有几块炭在焖烧。他走过去，拨旺它们，耙开灰，添上柴。火焰欢快地蹿起，在烟囱的喉管里跳舞。
-
-他没脱帽子外套，精疲力竭地陷进心爱的椅子里，闭上眼，又睁开。
-
-看到房间毫无变化，他宽慰地叹了口气。样样都在惯常的位置：那座钟，那盏灯，大象烟灰缸，墙上的海景版画。
-
-===Original===
-
-Everything was as it should be. The clock measured the silence with its measured ticking; it chimed abruptly and the vase sent up its usual sympathetic vibration.
-
-This was his room, he thought. Rooms acquire the personality of the person who lives in them, become a part of him. This was his world, his own private world, and as such it would be the last to go.
-
-But how long could he﻿ ﻿… his brain﻿ ﻿… maintain its existence?
-
-Mr. Chambers stared at the marine print and for a moment a little breath of reassurance returned to him. *They* couldn’t take this away. The rest of the world might dissolve because there was insufficient power of thought to retain its outward form.
-
-But this room was his. He alone had furnished it. He alone, since he had first planned the house’s building, had lived here.
-
-This room would stay. It must stay on﻿ ﻿… it must.﻿ ﻿…
-
-===Chinese===
-一切都原封不动。摆钟用它从容的滴答计量着寂静；它蓦地敲响，花瓶照例嗡嗡地共鸣起来。
-
-这是他的房间，他想。房间会沾染住在里面那个人的性情，变成他的一部分。这是他的世界，他私有的世界，正因如此，它会是最晚消失的一个。
-
-可他……他的大脑……还能把它维持多久？
-
-钱伯斯先生凝视着那幅海景版画，有一刻，一丝宽慰回到他心里。*他们*夺不走这个。世界其余的部分或许会消融，因为没有足够的思想之力来维系它的外表。
-
-可这个房间是他的。只有他一人布置了它。自他最初规划这座房子的建造以来，只有他一人住在这里。
-
-这个房间会留下。它一定撑下去……一定。……
-
-===Original===
-
-He rose from his chair and walked across the room to the book case, stood staring at the second shelf with its single volume. His eyes shifted to the top shelf and swift terror gripped him.
-
-For all the books weren’t there. A lot of books weren’t there! Only the most beloved, the most familiar ones.
-
-So the change already had started here! The unfamiliar books were gone and that fitted in the pattern﻿ ﻿… for it would be the least familiar things that would go first.
-
-Wheeling, he stared across the room. Was it his imagination, or did the lamp on the table blur and begin to fade away?
-
-But as he stared at it, it became clear again, a solid, substantial thing.
-
-===Chinese===
-他从椅子上起身，穿过房间走到书柜前，站着凝望那层只放着一册书的第二层。他的目光移到最上层，一阵迅疾的恐怖攫住了他。
-
-因为书没有全在。好多书都不在了！只剩下他最心爱的、最熟稔的那些。
-
-这么说，变化已经波及到这里了！那些不熟的书先没了，这正合那个模式……因为最先消失的，必是最不熟悉的东西。
-
-他猛地转身，朝房间对面望去。是错觉吗，还是桌上那盏灯真的模糊起来、开始消隐？
-
-可他盯着它看，它又清晰起来，一件结结实实的东西。
-
-===Original===
-
-For a moment real fear reached out and touched him with chilly fingers. For he knew that this room no longer was proof against the thing that had happened out there on the street.
-
-Or had it really happened? Might not all this exist within his own mind? Might not the street be as it always was, with laughing children and barking dogs? Might not the Red Star confectionery still exist, splashing the street with the red of its neon sign?
-
-Could it be that he was going mad? He had heard whispers when he had passed, whispers the gossiping housewives had not intended him to hear. And he had heard the shouting of boys when he walked by. They thought him mad. Could he be really mad?
-
-But he knew he wasn’t mad. He knew that he perhaps was the sanest of all men who walked the earth. For he, and he alone, had foreseen this very thing. And the others had scoffed at him for it.
-
-===Chinese===
-有一瞬间，真正的恐惧伸出手来，用冰冷的手指碰了碰他。因为他知道，这个房间再也挡不住街上发生的那种事了。
-
-又或者，那事真的发生过吗？这一切会不会都只存在于他自己的心里？街道会不会还是老样子，有欢笑的孩子和吠叫的狗？红星糖果店会不会也还在，霓虹招牌的红光还泼洒在街上？
-
-会不会是他疯了？他走过时听到过窃窃私语，那些爱嚼舌的主妇没打算让他听见的私语。他也听到过男孩子在他走过时的叫喊。他们觉得他疯了。他真的疯了吗？
-
-可他知道自己没有疯。他知道，在世上行走的所有人里，他或许正是神志最清明的一个。因为这件事，只有他，唯独他，曾预见过。而别人为此嘲笑过他。
-
-===Original===
-
-Somewhere else the children might be playing on a street. But it would be a different street. And the children undoubtedly would be different too.
-
-For the matter of which the street and everything upon it had been formed would now be cast in a different mold, stolen by different minds in a different dimension.
-
-> Perhaps we shall come upon a day, far distant, when our plane, our world will dissolve beneath our feet and before our eyes as some stronger intelligence reaches out from the dimensional shadows of the very space we live in and wrests from us the matter which we know to be our own.
-
-===Chinese===
-在别的什么地方，孩子们或许还在一条街上玩耍。但那会是另一条街。孩子们无疑也会不一样。
-
-因为构成那条街及其上万物的那种物质，如今将被铸进另一个模子，被另一个维度里别的心灵偷走。
-
-> 也许终有那么一天，在遥远的未来，当某种更强大的智能从我们栖居空间的维度暗影里探出手来，夺走我们明知属于我们自己的物质时，我们的平面、我们的世界，就会在我们脚下、在我们眼前消融。
-
-===Original===
-
-But there had been no need to wait for that distant day. Scant years after he had written those prophetic words the thing was happening. Man had played unwittingly into the hands of those other minds in the other dimension. Man had waged a war and war had bred a pestilence. And the whole vast cycle of events was but a detail of a cyclopean plan.
-
-He could see it all now. By an insidious mass hypnosis minions from that other dimension﻿ ﻿… or was it one supreme intelligence﻿ ﻿… had deliberately sown the seeds of dissension. The reduction of the world’s mental power had been carefully planned with diabolic premeditation.
-
-On impulse he suddenly turned, crossed the room and opened the connecting door to the bedroom. He stopped on the threshold and a sob forced its way to his lips.
-
-There was no bedroom. Where his stolid four poster and dresser had been there was greyish nothingness.
-
-Like an automaton he turned again and paced to the hall door. Here, too, he found what he had expected. There was no hall, no familiar hat rack and umbrella stand.
-
-===Chinese===
-然而根本不必等到那遥远的一天。他写下那些预言式的字句之后不过寥寥数年，这件事就在发生了。人类不知不觉地落入了另一个维度里那些心灵的掌心。人类打了一场战争，战争孕育了一场瘟疫。而这整轮浩大的事件循环，不过是一项庞大计划中的一个细节。
-
-现在他全都看明白了。借着一种阴险的群体催眠，那个维度里的爪牙……抑或是一位至高的智能……蓄意播下了纷争的种子。削减世界的心智力量，是经过周密筹划、怀着恶魔般的预谋一步步做成的。
-
-他一时冲动，猛地转身，穿过房间，推开通卧室的连门。他在门槛上停住，一声呜咽不由自主地涌到唇边。
-
-卧室没有了。他那结实的四柱床和衣柜原来所在的地方，是一片灰蒙蒙的虚无。
-
-他像个机器人似的又转过身，踱到通门厅的门。在这里，他也找到了他所料到的东西。门厅没有了，熟悉的衣帽架和伞架也没有了。
-
-===Original===
-
-Nothing.﻿ ﻿…
-
-Weakly Mr. Chambers moved back to his chair in the corner.
-
-“So here I am,” he said, half aloud.
-
-So there he was. Embattled in the last corner of the world that was left to him.
-
-Perhaps there were other men like him, he thought. Men who stood at bay against the emptiness that marked the transition from one dimension to another. Men who had lived close to the things they loved, who had endowed those things with such substantial form by power of mind alone that they now stood out alone against the power of some greater mind.
-
-===Chinese===
-什么都没有。……
-
-钱伯斯先生虚弱地挪回角落里他的椅子。
-
-「于是我到了这一步，」他半出声地说。
-
-于是他到了这一步。困守在留给他的世界最后一个角落里，负隅顽抗。
-
-也许还有别的男人和他一样，他想。那些在标志着从这一个维度通往另一个维度之过渡的空虚面前困兽犹斗的人。那些与自己所爱之物朝夕相依、仅凭心灵之力便赋予那些东西如此坚实形态的人，如今正孤零零地抗衡着某种更伟大心灵的力量。
-
-===Original===
-
-The street was gone. The rest of his house was gone. This room still retained its form.
-
-This room, he knew, would stay the longest. And when the rest of the room was gone, this corner with his favorite chair would remain. For this was the spot where he had lived for twenty years. The bedroom was for sleeping, the kitchen for eating. This room was for living. This was his last stand.
-
-These were the walls and floors and prints and lamps that had soaked up his will to make them walls and prints and lamps.
-
-He looked out the window into a blank world. His neighbors’ houses already were gone. They had not lived with them as he had lived with this room. Their interests had been divided, thinly spread; their thoughts had not been concentrated as his upon an area four blocks by three, or a room fourteen by twelve.
-
-===Chinese===
-街道没有了。房子的其余部分没有了。这个房间还维持着形态。
-
-这个房间，他知道，会支撑得最久。等房间的其余部分都消失了，这个摆着他心爱椅子的角落还会留着。因为这是他生活了二十年的地方。卧室是用来睡的，厨房是用来吃的。这个房间是用来活的。这是他最后的阵地。
-
-正是这些墙壁、地板、版画和灯，浸透了他的意志，才成了墙壁、版画和灯。
-
-他望向窗外那个空茫的世界。邻居们的房子早已消失了。他们不曾像他住在这个房间里那样与它们相依而居。他们的兴趣分散而稀薄；他们的思想不像他那样，凝注在四乘三个街区的一小片地上，或一间十四乘十二英尺的房间里。
-
----
-
-===Original===
-
-Staring through the window, he saw it again. The same vision he had looked upon before and yet different in an indescribable way. There was the city illumined in the sky. There were the elliptical towers and turrets, the cube-shaped domes and battlements. He could see with stereoscopic clarity the aerial bridges, the gleaming avenues sweeping on into infinitude. The vision was nearer this time, but the depth and proportion had changed﻿ ﻿… as if he were viewing it from two concentric angles at the same time.
-
-And the face﻿ ﻿… the face of magnitude﻿ ﻿… of power of cosmic craft and evil.﻿ ﻿…
-
-Mr. Chambers turned his eyes back into the room. The clock was ticking slowly, steadily. The greyness was stealing into the room.
-
-The table and radio were the first to go. They simply faded away and with them went one corner of the room.
-
-And then the elephant ash tray.
-
-===Chinese===
-透过窗户凝望，他又看见了它。还是他先前见过的那幅幻象，却又以一种难以言说的方式变了。那座城在天空中发亮。有椭圆形的塔楼与角塔，立方形的穹顶与城垛。他能以立体的清晰看见那些空中飞桥，看见那些闪亮的大道一路延伸进无穷。这一次幻象更近了，可景深与比例变了……仿佛他正同时从两个同心的角度观看它。
-
-还有那张脸……那张庞大的脸……透着宇宙级的机诈与邪恶之力。……
-
-钱伯斯先生把目光收回房间里。摆钟缓慢而平稳地滴答着。灰色正悄悄渗进房间。
-
-桌子和收音机最先消失。它们就那样淡去了，房间的一角也随它们一同去了。
-
-然后是大象烟灰缸。
-
-===Original===
-
-“Oh, well,” said Mr. Chambers, “I never did like that very well.”
-
-Now as he sat there it didn’t seem queer to be without the table or the radio. It was as if it were something quite normal. Something one could expect to happen.
-
-Perhaps, if he thought hard enough, he could bring them back.
-
-But, after all, what was the use? One man, alone, could not stand off the irresistible march of nothingness. One man, all alone, simply couldn’t do it.
-
-===Chinese===
-「唉，算了，」钱伯斯先生说，「那东西我本来就从来不太喜欢。」
-
-此刻坐在那里，没有了桌子和收音机，他也不觉得古怪了。仿佛那是再正常不过的事。一件可以料到会发生的事。
-
-也许，只要他用心使劲去想，还能把它们想回来。
-
-可说到底，又有什么用呢？一个人，孤身一人，挡不住虚无那不可抗拒的进军。一个人，彻底的孤身一人，根本做不到。
-
-===Original===
-
-He wondered what the elephant ash tray looked like in that other dimension. It certainly wouldn’t be an elephant ash tray nor would the radio be a radio, for perhaps they didn’t have ash trays or radios or elephants in the invading dimension.
-
-He wondered, as a matter of fact, what he himself would look like when he finally slipped into the unknown. For he was matter, too, just as the ash tray and radio were matter.
-
-He wondered if he would retain his individuality﻿ ﻿… if he still would be a person. Or would he merely be a thing?
-
-There was one answer to all of that. He simply didn’t know.
-
-===Chinese===
-他想知道那只大象烟灰缸在另一个维度里是什么样子。它肯定不会是一只大象烟灰缸，收音机也不会是收音机，因为在那入侵的维度里，说不定根本没有烟灰缸，没有收音机，也没有大象。
-
-说真的，他想知道，等他自己最终滑进那未知之境时，会是什么样子。因为他是物质，正如烟灰缸和收音机是物质一样。
-
-他不知道自己还能不能保住他的自我……还能不能算是一个人。还是只会变成一件东西？
-
-这一切只有一个答案。他压根儿不知道。
-
-===Original===
-
-Nothingness advanced upon him, ate its way across the room, stalking him as he sat in the chair underneath the lamp. And he waited for it.
-
-The room, or what was left of it, plunged into dreadful silence.
-
-Mr. Chambers started. The clock had stopped. Funny﻿ ﻿… the first time in twenty years.
-
-He leaped from his chair and then sat down again.
-
-===Chinese===
-虚无向他进逼，一路蚕食着房间，悄悄逼近坐在灯下椅子里的他。而他等着它。
-
-房间——或者说它的残余——陷入了可怕的寂静。
-
-钱伯斯先生一惊。钟停了。怪事……二十年来的头一回。
-
-他从椅子上跳起来，随即又坐下了。
-
-===Original===
-
-The clock hadn’t stopped.
-
-It wasn’t there.
-
-There was a tingling sensation in his feet.
-
-===Chinese===
-钟没有停。
-
-它不在了。
-
-他的脚底泛起一阵麻刺感。
-
-## The World That Couldn't Be / 不可能存在的世界
-
-### I / 一
-
-===Original===
-The tracks went up one row and down another, and in those rows the *vua* plants had been sheared off an inch or two above the ground. The raider had been methodical; it had not wandered about haphazardly, but had done an efficient job of harvesting the first ten rows on the west side of the field. Then, having eaten its fill, it had angled off into the bush﻿—and that had not been long ago, for the soil still trickled down into the great pug marks, sunk deep into the finely cultivated loam.
-
-Somewhere a sawmill bird was whirring through a log, and down in one of the thorn-choked ravines, a choir of chatterers was clicking through a ghastly morning song. It was going to be a scorcher of a day. Already the smell of desiccated dust was rising from the ground and the glare of the newly risen sun was dancing off the bright leaves of the hula-trees, making it appear as if the bush were filled with a million flashing mirrors.
-
-Gavin Duncan hauled a red bandana from his pocket and mopped his face.
-
-===Chinese===
-足迹顺着一垄上去，又沿着另一垄下来，那些垄里的伏瓦（vua）植株在离地一两英寸处被齐齐啃断。这个掠夺者做事有条不紊；它没有东啃一口西啃一口地乱逛，而是干脆利落地把田地西侧头十垄收了个干净。随后，吃饱喝足的它斜插进了灌木丛——那是不久前的事，因为泥土还在往那些深深陷进精耕细作的壤土里的巨大爪印中簌簌滑落。
-
-不知哪儿，一只锯木鸟正嗡嗡地锯着一根木料；在其中一条荆棘塞满的沟壑底，一队咕噪鸟正咔嗒咔嗒地唱着一支瘆人的晨歌。这一天准是个大热天。干透的尘土气味已经从地面升起，初升太阳的强光在胡拉树明亮的叶片上跳荡，让整片灌木丛看上去像是缀满了一百万面闪光的镜子。
-
-加文·邓肯（Gavin Duncan）从口袋里扯出一条红大手帕，抹了抹脸。
-
-===Original===
-“No, mister,” pleaded Zikkara, the native foreman of the farm. “You cannot do it, mister. You do not hunt a Cytha.”
-
-“The hell I don’t,” said Duncan, but he spoke in English and not the native tongue.
-
-He stared out across the bush, a flat expanse of sun-cured grass interspersed with thickets of hula-scrub and thorn and occasional groves of trees, crisscrossed by treacherous ravines and spotted with infrequent waterholes.
-
-It would be murderous out there, he told himself, but it shouldn’t take too long. The beast probably would lay up shortly after its pre-dawn feeding and he’d overhaul it in an hour or two. But if he failed to overhaul it, then he must keep on.
-
-===Chinese===
-「不行啊，老爷，」农场的土著工头济卡拉（Zikkara）哀求道，「您不能去，老爷。赛萨（the Cytha）是不能猎的。」
-
-「我他妈偏要猎，」邓肯说，不过他说的是英语，不是土话。
-
-他眺望着外面的灌木原野——一片被太阳晒得枯黄的平旷草野，其间点缀着一丛丛胡拉灌丛和荆棘，偶有成片的树丛；险恶的沟壑纵横交错，稀落的水坑星星点点。
-
-外头会热得要命，他对自己说，不过不该花太久。那头野兽多半会在黎明前进食之后不久就地卧伏，一两个钟头内他就能追上它。可要是追不上，那他就得一直追下去。
-
-===Original===
-“Dangerous,” Zikkara pointed out. “No one hunts the Cytha.”
-
-“I do,” Duncan said, speaking now in the native language. “I hunt anything that damages my crop. A few nights more of this and there would be nothing left.”
-
----
-
-===Chinese===
-「危险哪，」济卡拉指出，「没人猎赛萨。」
-
-「我就猎，」邓肯说，这回他说的是土话，「凡是糟蹋我庄稼的东西我都猎。再来几个这样的晚上，就什么都不剩了。」
-
----
-
-===Original===
-Jamming the bandana back into his pocket, he tilted his hat lower across his eyes against the sun.
-
-“It might be a long chase, mister. It is the *skun* season now. If you were caught out there.﻿ ﻿…”
-
-“Now listen,” Duncan told it sharply. “Before I came, you’d feast one day, then starve for days on end; but now you eat each day. And you like the doctoring. Before, when you got sick, you died. Now you get sick, I doctor you, and you live. You like staying in one place, instead of wandering all around.”
-
-“Mister, we like all this,” said Zikkara, “but we do not hunt the Cytha.”
-
-“If we do not hunt the Cytha, we lose all this,” Duncan pointed out. “If I don’t make a crop, I’m licked. I’ll have to go away. Then what happens to you?”
-
-===Chinese===
-他把手帕塞回口袋，把帽檐往下压了压，好挡住太阳。
-
-「这一追也许要很久，老爷。现在正是斯昆季（skun）。要是您在外面撞上了……」
-
-「你听着，」邓肯厉声对它说，「我来之前，你们饱一天肚子，然后接连饿上好几天；现在你们天天有得吃。你们也喜欢我给你们瞧病。从前你们生了病，就只有死。如今你们生了病，我给你们治，你们就活下来了。你们喜欢待在一个地方，而不是四处漂泊。」
-
-「老爷，这些我们都喜欢，」济卡拉说，「可我们不猎赛萨。」
-
-「不猎赛萨，这一切就全没了，」邓肯指出，「我要是种不成庄稼，就完蛋了。我就只好走人。到那时你们怎么办？」
-
-===Original===
-“We will grow the corn ourselves.”
-
-“That’s a laugh,” said Duncan, “and you know it is. If I didn’t kick your backsides all day long, you wouldn’t do a lick of work. If I leave, you go back to the bush. Now let’s go and get that Cytha.”
-
-“But it is such a little one, mister! It is such a young one! It is scarcely worth the trouble. It would be a shame to kill it.”
-
-Probably just slightly smaller than a horse, thought Duncan, watching the native closely.
-
-It’s scared, he told himself. It’s scared dry and spitless.
-
-===Chinese===
-「我们自己种玉米。」
-
-「笑话，」邓肯说，「你自己也知道是笑话。要不是我一整天踢着你们的屁股，你们一点活都不会干。我一走，你们就回灌木丛里去。行了，走，去收拾那头赛萨。」
-
-「可它那么小的一头啊，老爷！那么年幼的一头！犯不着费这个事。杀了它多可惜。」
-
-多半只比一匹马小那么一点，邓肯想，一边紧盯着这个土著。
-
-它害怕了，他对自己说。怕得浑身发干，连唾沫都没了。
-
-===Original===
-“Besides, it must have been most hungry. Surely, mister, even a Cytha has the right to eat.”
-
-“Not from my crop,” said Duncan savagely. “You know why we grow the *vua*, don’t you? You know it is great medicine. The berries that it grows cures those who are sick inside their heads. My people need that medicine﻿—need it very badly. And what is more, out there﻿—” he swept his arm toward the sky﻿—“out there they pay very much for it.”
-
-“But, mister.﻿ ﻿…”
-
-===Chinese===
-「再说，它一定是饿极了。老爷，就算是赛萨，总也有吃东西的权利吧。」
-
-「就是不能吃我的庄稼，」邓肯凶狠地说，「你知道我们为什么种伏瓦，对吧？你知道那是了不起的药材。它结的浆果，治的是脑子里生病的人。我的人们需要那药材——非常非常需要。而且，在外头那边——」他朝天空挥了挥手臂，「在外头那边，他们肯出大价钱买它。」
-
-「可是，老爷……」
-
-===Original===
-“I tell you this,” said Duncan gently, “you either dig me up a bush-runner to do the tracking for me or you can all get out, the kit and caboodle of you. I can get other tribes to work the farm.”
-
-“No, mister!” Zikkara screamed in desperation.
-
-“You have your choice,” Duncan told it coldly.
-
----
-
-===Chinese===
-「我把话搁在这儿，」邓肯语气和缓地说，「你要么给我找出一个丛林追踪者来替我追踪，要么你们就全滚蛋，一个不剩。我能找别的部族来经营这农场。」
-
-「别啊，老爷！」济卡拉绝望地尖叫起来。
-
-「你自己挑吧，」邓肯冷冷地对它说。
-
----
-
-===Original===
-He plodded back across the field toward the house. Not much of a house as yet. Not a great deal better than a native shack. But someday it would be, he told himself. Let him sell a crop or two and he’d build a house that would really be a house. It would have a bar and swimming pool and a garden filled with flowers, and at last, after years of wandering, he’d have a home and broad acres and everyone, not just one lousy tribe, would call him mister.
-
-Gavin Duncan, planter, he said to himself, and liked the sound of it. Planter on the planet Layard. But not if the Cytha came back night after night and ate the *vua* plants.
-
-He glanced over his shoulder and saw that Zikkara was racing for the native village.
-
-===Chinese===
-他迈着沉重的步子穿过田地往屋子走。眼下还算不上什么屋子。比土著的棚屋强不了多少。可总有一天会像样的，他对自己说。等他卖上一两季收成，他就要盖一座真正称得上宅子的宅子。里面要有酒吧、游泳池和一个开满花的园子；奔波了这么多年之后，他终于会有一个家、一大片辽阔的田产，人人——而不只是这么一个寒酸的部族——都会称他一声老爷。
-
-加文·邓肯，种植园主，他对自己说，越咂摸越喜欢这个称呼。莱亚德（Layard）行星上的种植园主。可要是赛萨夜复一夜地回来啃食伏瓦植株，那就什么都别想了。
-
-他回头瞥了一眼，看见济卡拉正朝土著村落狂奔而去。
-
-===Original===
-Called their bluff, Duncan informed himself with satisfaction.
-
-He came out of the field and walked across the yard, heading for the house. One of Shotwell’s shirts was hanging on the clothesline, limp in the breathless morning.
-
-Damn the man, thought Duncan. Out here mucking around with those stupid natives, always asking questions, always under foot. Although, to be fair about it, that was Shotwell’s job. That was what the Sociology people had sent him out to do.
-
-Duncan came up to the shack, pushed the door open and entered. Shotwell, stripped to the waist, was at the wash bench.
-
-Breakfast was cooking on the stove, with an elderly native acting as cook.
-
-===Chinese===
-一诈就露馅了，邓肯心满意足地想。
-
-他走出田地，穿过院子，朝屋子走去。肖特韦尔（Shotwell）的一件衬衫晾在晾衣绳上，在透不过气的清晨里软塌塌地垂着。
-
-这家伙真该死，邓肯想。跑到这儿来跟那些蠢土著作混，问个没完，碍手碍脚。不过平心而论，那正是肖特韦尔的差事。社会学那帮人派他出来，干的就是这个。
-
-邓肯走到棚屋前，推门进去。肖特韦尔光着上身，正在盥洗台前。
-
-炉子上正做着早饭，一个年长的土著在当厨子。
-
-===Original===
-Duncan strode across the room and took down the heavy rifle from its peg. He slapped the action open, slapped it shut again.
-
-Shotwell reached for a towel.
-
-“What’s going on?” he asked.
-
-“Cytha got into the field.”
-
-“Cytha?”
-
-===Chinese===
-邓肯大步穿过房间，从挂钩上取下那支沉重的步枪。他啪地甩开枪机，又啪地合上。
-
-肖特韦尔伸手去够毛巾。
-
-「出什么事了？」他问。
-
-「赛萨进田里了。」
-
-「赛萨？」
-
-===Original===
-“A kind of animal,” said Duncan. “It ate ten rows of *vua*.”
-
-“Big? Little? What are its characteristics?”
-
-The native began putting breakfast on the table. Duncan walked to the table, laid the rifle across one corner of it and sat down. He poured a brackish liquid out of a big stew pan into their cups.
-
-God, he thought, what I would give for a cup of coffee.
-
----
-
-===Chinese===
-「一种野兽，」邓肯说，「啃掉了十垄伏瓦。」
-
-「大？小？它有什么特征？」
-
-土著开始往桌上端早饭。邓肯走到桌边，把步枪搁在桌角上，坐了下来。他从一只大炖锅里往他们的杯子里倒一种带咸味的液体。
-
-天哪，他想，要是能换来一杯咖啡，让我拿什么都行。
-
----
-
-===Original===
-Shotwell pulled up his chair. “You didn’t answer me. What is a Cytha like?”
-
-“I wouldn’t know,” said Duncan.
-
-“Don’t know? But you’re going after it, looks like, and how can you hunt it if you don’t know﻿—”
-
-“Track it. The thing tied to the other end of the trail is sure to be the Cytha. Well find out what it’s like once we catch up to it.”
-
-===Chinese===
-肖特韦尔把椅子拉到桌前。「你还没回答我呢。赛萨长什么样？」
-
-「我不知道，」邓肯说。
-
-「不知道？可看样子你就要去追它了，连它什么样都不知道，你怎么猎——」
-
-「追它的踪迹。踪迹另一头拴着的那玩意儿，肯定就是赛萨。等追上了，自然知道它什么样。」
-
-===Original===
-“We?”
-
-“The natives will send up someone to do the tracking for me. Some of them are better than a dog.”
-
-“Look, Gavin. I’ve put you to a lot of trouble and you’ve been decent with me. If I can be any help, I would like to go.”
-
-“Two make better time than three. And we have to catch this Cytha fast or it might settle down to an endurance contest.”
-
-“All right, then. Tell me about the Cytha.”
-
-Duncan poured porridge gruel into his bowl, handed the pan to Shotwell. “It’s a sort of special thing. The natives are scared to death of it. You hear a lot of stories about it. Said to be unkillable. It’s always capitalized, always a proper noun. It has been reported at different times from widely scattered places.”
-
-===Chinese===
-「我们？」
-
-「土著会派个人上来替我追踪。他们里头有的比狗还强。」
-
-「是这样，加文。我给你添了不少麻烦，你也一直待我不薄。要是我帮得上忙，我想一起去。」
-
-「两个人赶路比三个人快。再说这头赛萨得赶紧追上，不然它跟你耗上了，就成耐力赛了。」
-
-「那好吧。给我讲讲赛萨。」
-
-邓肯往自己碗里倒上麦片糊，把锅递给肖特韦尔。「这东西有点特别。土著怕它怕得要死。你能听到许多关于它的传说。据说杀不死。它永远大写，永远是个专有名词。不同的年代、天南地北的地方，都有人报告见过它。」
-
-===Original===
-“No one’s ever bagged one?”
-
-“Not that I ever heard of.” Duncan patted the rifle. “Let me get a bead on it.”
-
-He started eating, spooning the porridge into his mouth, munching on the stale corn bread left from the night before. He drank some of the brackish beverage and shuddered.
-
-“Some day,” he said, “I’m going to scrape together enough money to buy a pound of coffee. You’d think﻿—”
-
-“It’s the freight rates,” Shotwell said. “I’ll send you a pound when I go back.”
-
-===Chinese===
-「没人打到过？」
-
-「至少我没听说过。」邓肯拍了拍步枪，「等它进我的准星吧。」
-
-他开始吃饭，一勺一勺把麦片糊送进嘴里，嚼着前一晚剩下的干硬玉米饼。他喝了口那带咸味的饮料，打了个寒噤。
-
-「总有一天，」他说，「我要攒够钱买上一磅咖啡。你想想——」
-
-「都怪运费太贵，」肖特韦尔说，「我回去以后给你寄一磅来。」
-
-===Original===
-“Not at the price they’d charge to ship it out,” said Duncan. “I wouldn’t hear of it.”
-
-They ate in silence for a time. Finally Shotwell said: “I’m getting nowhere, Gavin. The natives are willing to talk, but it all adds up to nothing.”
-
-“I tried to tell you that. You could have saved your time.”
-
-Shotwell shook his head stubbornly. “There’s an answer, a logical explanation. It’s easy enough to say you cannot rule out the sexual factor, but that’s exactly what has happened here on Layard. It’s easy to exclaim that a sexless animal, a sexless race, a sexless planet is impossible, but that is what we have. Somewhere there is an answer and I have to find it.”
-
----
-
-===Chinese===
-「那可不行，算算运到这儿来的价钱，」邓肯说，「这事想都别想。」
-
-两人沉默地吃了一阵。最后肖特韦尔说：「我一无所获，加文。土著倒是愿意说，可说来说去都是些没用的。」
-
-「我早就想跟你说这个了。你本可以省下这些时间的。」
-
-肖特韦尔固执地摇头。「一定有个答案，有个合乎逻辑的解释。说一句『不能排除性别因素』当然容易，可在这儿，在莱亚德，被排除掉的恰恰就是性别因素。惊呼什么无性的动物、无性的种族、无性的行星不可能存在，这当然也容易，可我们眼前的事实就是如此。答案一定在什么地方，我非找到它不可。」
-
----
-
-===Original===
-“Now hold up a minute,” Duncan protested. “There’s no use blowing a gasket. I haven’t got the time this morning to listen to your lecture.”
-
-“But it’s not the lack of sex that worries me entirely,” Shotwell said, “although it’s the central factor. There are subsidiary situations deriving from that central fact which are most intriguing.”
-
-“I have no doubt of it,” said Duncan, “but if you please﻿—”
-
-===Chinese===
-「哎，等一等，」邓肯抗议道，「犯不着发这么大的火。今天早上我可没时间听你讲课。」
-
-「可让我发愁的并不全是性的缺失，」肖特韦尔说，「尽管那确实是核心因素。从这个核心事实还派生出一些次生的状况，那才最耐人寻味。」
-
-「这我毫不怀疑，」邓肯说，「不过你要是容我说一句——」
-
-===Original===
-“Without sex, there is no basis for the family, and without the family there is no basis for a tribe, and yet the natives have an elaborate tribal setup, with taboos by way of regulation. Somewhere there must exist some underlying, basic unifying factor, some common loyalty, some strange relationship which spells out to brotherhood.”
-
-“Not brotherhood,” said Duncan, chuckling. “Not even sisterhood. You must watch your terminology. The word you want is ithood.”
-
-===Chinese===
-「没有性，就没有家庭的基础；没有家庭，就没有部族的基础。可这些土著却有一套复杂的部族建制，靠禁忌来充当规章。那么在某处，一定存在着某种更深层次、更根本的统一因素，某种共同的忠诚，某种奇特的、说到底便是手足之谊的关系。」
-
-「可别说什么手足之谊，」邓肯咯咯笑道，「连姊妹之谊都不是。你得留神你的术语。你要找的那个词，是『它足之谊』。」
-
-===Original===
-The door pushed open and a native walked in timidly.
-
-“Zikkara said that mister want me,” the native told them. “I am Sipar. I can track anything but screamers, stilt-birds, longhorns and donovans. Those are my taboos.”
-
-“I am glad to hear that,” Duncan replied. “You have no Cytha taboo, then.”
-
-“Cytha!” yipped the native. “Zikkara did not tell me Cytha!”
-
-===Chinese===
-门被推开，一个土著怯生生地走了进来。
-
-「济卡拉说，老爷要我，」这土著对他们说，「我叫西帕（Sipar）。除了尖叫兽（screamers）、高跷鸟（stilt-birds）、长角兽（longhorns）和多诺万兽（donovans），我什么都能追踪。那些是我的禁忌。」
-
-「那敢情好，」邓肯答道，「这么说，你没有赛萨的禁忌。」
-
-「赛萨！」土著失声叫道，「济卡拉没跟我说 是赛萨啊！」
-
-===Original===
-Duncan paid no attention. He got up from the table and went to the heavy chest that stood against one wall. He rummaged in it and came out with a pair of binoculars, a hunting knife and an extra drum of ammunition. At the kitchen cupboard, he rummaged once again, filling a small leather sack with a gritty powder from a can he found.
-
-“Rockahominy,” he explained to Shotwell. “Emergency rations thought up by the primitive North American Indians. Parched corn, ground fine. It’s no feast exactly, but it keeps a man going.”
-
-“You figure you’ll be gone that long?”
-
-“Maybe overnight. I don’t know. Won’t stop until I get it. Can’t afford to. It could wipe me out in a few days.”
-
-===Chinese===
-邓肯没理会。他从桌边起身，走到靠墙立着的那口沉重的箱子前。他在里面翻了一通，取出一副望远镜、一把猎刀和一只备用弹鼓。在厨房碗柜前，他又翻了一回，从找到的一只罐子里往一个小皮袋里装那种砂粒般的粉末。
-
-「罗卡霍米尼（Rockahominy），」他向肖特韦尔解释道，「原始时代的北美印第安人想出来的应急口粮。烘烤过的玉米，磨成细粉。算不上什么美味，可它能让人撑着走下去。」
-
-「你估计要去那么久？」
-
-「也许要在外面过夜。说不准。不追到它我不会停。也停不起。再来几天，我就血本无归了。」
-
-===Original===
-“Good hunting,” Shotwell said. “I’ll hold the fort.”
-
-Duncan said to Sipar: “Quit sniveling and come on.”
-
-He picked up the rifle, settled it in the crook of his arm. He kicked open the door and strode out.
-
-Sipar followed meekly.
-
-===Chinese===
-「祝狩猎顺利，」肖特韦尔说，「家里我来看着。」
-
-邓肯对西帕说：「别哭丧着脸了，走吧。」
-
-他拿起步枪，把它搁进臂弯。他一脚踢开门，大步走了出去。
-
-西帕乖乖地跟了出去。

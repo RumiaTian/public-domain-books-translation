@@ -1,3 +1,13 @@
+===Original===
+*To my old and valued Friend,*
+
+**David Murray, R.A.**
+
+===Chinese===
+*谨献给我敬重多年的老友，*
+
+**大卫·默里（David Murray, R.A.）**
+
 ## I / I
 
 ===Original===
@@ -9921,13 +9931,3 @@ He folded her in his arms, with an agony of joy, and said earnestly:
 他把她拥进怀中，那份欢欣近乎痛切，他恳切地说：
 
 「现在我知道了。」
-
-===Original===
-*To my old and valued Friend,*
-
-**David Murray, R.A.**
-
-===Chinese===
-*谨献给我敬重多年的老友，*
-
-**大卫·默里（David Murray, R.A.）**

@@ -1,221 +1,617 @@
-## And This Is the Punishment of Shahpesh, the Persian, on Khipil, the Builder / 波斯人沙赫佩什对建造师基皮尔的惩处
+## The Thwackings / 乱杖痛打
 ===Original===
 
-They relate that Shahpesh, the Persian, commanded the building of a palace, and Khipil was his builder. The work lingered from the first year of the reign of Shahpesh even to his fourth. One day Shahpesh went to the riverside where it stood, to inspect it. Khipil was sitting on a marble slab among the stones and blocks; round him stretched lazily the masons and stonecutters and slaves of burden; and they with the curve of humorous enjoyment on their lips, for he was reciting to them adventures, interspersed with anecdotes and recitations and poetic instances, as was his wont. They were like pleased flocks whom the shepherd hath led to a pasture freshened with brooks, there to feed indolently; he, the shepherd, in the midst.
-Now, the King said to him, “O Khipil, show me my palace where it standeth, for I desire to gratify my sight with its fairness.”
-Khipil abased himself before Shahpesh, and answered, “ ’Tis even here, O King of the age, where thou delightest the earth with thy foot and the ear of thy slave with sweetness. Surely a site of vantage, one that dominateth earth, air, and water, which is the builder’s first and chief requisition for a noble palace, a palace to fill foreign kings and sultans with the distraction of envy; and it is, O Sovereign of the time, a site, this site I have chosen, to occupy the tongues of travellers and awaken the flights of poets!”
-Shahpesh smiled and said, “The site is good! I laud the site! Likewise I laud the wisdom of Ebn Busrac, where he exclaims:
+It was ordained that Shibli Bagarag, nephew to the renowned Baba Mustapha, chief barber to the Court of Persia, should shave Shagpat, the son of Shimpoor, the son of Shoolpi, the son of Shullum; and they had been clothiers for generations, even to the time of Shagpat, the illustrious.
+Now, the story of Shibli Bagarag, and of the ball he followed, and of the subterranean kingdom he came to, and of the enchanted palace he entered, and of the sleeping king he shaved, and of the two princesses he released, and of the afreet held in subjection by the arts of one and bottled by her, is it not known as ’twere written on the fingernails of men and traced in their corner-robes? As the poet says:
 
-> “ ‘Be sure, where Virtue faileth to appear,
+> “Ripe with oft telling and old is the tale,
 
-For her a gorgeous mansion men will rear;
+But ’tis of the sort that can never grow stale.”
 
-And day and night her praises will be heard,
+Now, things were in that condition with Shibli Bagarag, that on a certain day he was hungry and abject, and the city of Shagpat the clothier was before him; so he made toward it, deliberating as to how he should procure a meal, for he had not a dirham in his girdle, and the remembrance of great dishes and savoury ingredients were to him as the illusion of rivers sheening on the sands to travellers gasping with thirst.
+And he considered his case, crying, “Surely this comes of wandering, and ’tis the curse of the inquiring spirit! for in Shiraz, where my craft is in favour, I should be sitting now with my uncle, Baba Mustapha, the loquacious one, cross-legged, partaking of seasoned sweet dishes, dipping my fingers in them, rejoicing my soul with scandal of the Court!”
+Now, he came to a knoll of sand under a palm, from which the yellow domes and mosques of the city of Shagpat, and its black cypresses, and marble palace fronts, and shining pillars, and lofty carven arches that spanned half-circles of the hot grey sky, were plainly visible. Then gazed he awhile despondingly on the city of Shagpat, and groaned in contemplation of his evil plight, as is said by the poet:
 
-Where never yet she spake a single word.’ ”
+> “The curse of sorrow is comparison!
+
+As the sun casteth shade, night showeth star,
+
+We, measuring what we were by what we are,
+
+Behold the depth to which we are undone.”
+
+Wherefore he counselleth:
+
+> “Look neither too much up, nor down at all,
+
+But, forward stepping, strive no more to fall.”
+
+And the advice is excellent; but, as is again said:
+
+> “The preacher preacheth, and the hearer heareth,
 
 ===Chinese===
 
-相传波斯人沙赫佩什（Shahpesh）曾下令建造一座宫殿，由基皮尔（Khipil）担任他的建造师。工期从沙赫佩什登基的第一年一直拖延至第四年。一日，沙赫佩什来到宫殿所在的河畔视察。基皮尔正坐在乱石石料间的一块大理石板上；石匠、石雕工与负重苦役懒洋洋地散卧在他周遭；他们嘴角挂着诙谐惬意的笑意，因他正按惯常那般，给众人讲述历险奇闻，穿插着轶事、朗诵与诗句例证。他们恰似一群心满意足的羊群，被牧羊人领至溪流润泽的草场，在那儿慵懒啃食；而他，这名牧人，正端坐正中。
-此时国王（King）对他说：“基皮尔啊，引我看一看宫殿如今立在何处，我欲亲睹其华美以悦心目。”
-基皮尔在沙赫佩什面前俯首卑伏，答道：“当世之王啊，此殿正立于此处——足下玉趾令大地生辉，温和嘉言使奴仆耳畔沐甘。此地委实为一处上吉宝地，俯临大地、长空与流水，这本是建造师营造宏伟宫殿的首要与首选之则，足以教异邦列王与苏丹心生狂妒；当世之君啊，我选定这方宝地，更将教往来行旅津津乐道，激荡起众诗人之遐思文思！”
-沙赫佩什微笑道：“地势确是极好！我赞许这块宝地！我亦同样称赏埃卜恩·布斯拉格（Ebn Busrac）的明睿，正如他所叹：
+宿命注定，波斯宫廷首席理发师、大名鼎鼎的巴巴·穆斯塔法（Baba Mustapha）的侄儿希布利·巴加拉格（Shibli Bagarag），终将剃光舒伦之子舒尔皮之子欣普尔之子沙格帕特（Shagpat）；他们世世代代皆为布商，直至闻名遐迩的沙格帕特这一代。
+至于希布利·巴加拉格追随神奇弹丸的传奇、他所抵达的地下王国、步入的迷境王宫、剃光须发的沉睡君王、解救的两位公主，以及被其中一位公主施展巫术降伏并装入魔瓶的恶灵（afreet），世人岂非耳熟能详，犹如铭刻在指甲之上、绣在衣袂之角一般尽人皆知？正如诗人所云：
 
-> “美德若然无处现，
+> “故事常道虽古老，
+> 篇章百诵永不朽。”
 
-众人必筑华厦殿；
+然而当时希布利·巴加拉格的处境却极其狼狈，某日他腹中空空、落魄潦倒，布商沙格帕特的城池已然近在眼前；他举步朝城池走去，心中不住盘算着如何谋求一顿饭食，皆因他腰带里连一枚迪拉姆银币（dirham）都掏不出来，对佳肴美馔与浓郁滋味的回忆，在他眼中宛如干渴得喘不过气来的旅人所见的茫茫沙海幻影清流。
+他思量着自身的境遇，失声叹道：“这全怪我四处流浪，实乃探幽求奇天性招致的诅咒！若在设拉子（Shiraz）这般尊崇我手艺的故土，我此刻本该与我那位饶舌的叔父巴巴·穆斯塔法盘腿对坐，细品香甜诱人的各色甜点，伸手蘸食，畅谈宫廷秘闻以悦心神！”
+此时，他来到一株棕榈树下的一处沙丘，从此处极目远眺，沙格帕特城那金黄的穹顶、清真寺、黝黑的柏树、大理石宫殿门楼、晶莹的石柱，以及横跨在焦灼灰蒙天空半空的巍峨雕花拱门，皆清晰可见。他沮丧地凝望着沙格帕特城，抚今追昔，为自己的凄惨境地哀叹连连，正如诗人所云：
 
-日夜颂声不绝耳，
+> “悲伤之诅咒，莫过于攀比！
+> 烈日投浓荫，暗夜显明星；
+> 忆往昔峥嵘，比今日潦倒，
+> 始知坠深渊，万劫难复兴。”
 
-然其未曾吐一言。”
+因此诗人劝诫道：
 
-===Original===
+> “莫过仰首望，亦莫俯首叹；
+> 稳健阔步前，谨防再跌翻。”
 
-Then said he, “O Khipil, my builder, there was once a farm servant that, having neglected in the seedtime to sow, took to singing the richness of his soil when it was harvest, in proof of which he displayed the abundance of weeds that coloured the land everywhere. Discover to me now the completeness of my halls and apartments, I pray thee, O Khipil, and be the excellence of thy construction made visible to me!”
-Quoth Khipil, “To hear is to obey.”
-He conducted Shahpesh among the unfinished saloons and imperfect courts and roofless rooms, and by half erected obelisks, and columns pierced and chipped, of the palace of his building. And he was bewildered at the words spoken by Shahpesh; but now the King exalted him, and admired the perfection of his craft, the greatness of his labour, the speediness of his construction, his assiduity; feigning not to behold his negligence.
-Presently they went up winding balusters to a marble terrace, and the King said, “Such is thy devotion and constancy in toil, Khipil, that thou shalt walk before me here.”
-He then commanded Khipil to precede him, and Khipil was heightened with the honour. When Khipil had paraded a short space he stopped quickly, and said to Shahpesh, “Here is, as it chanceth, a gap, O King! and we can go no further this way.”
-Shahpesh said, “All is perfect, and it is my will thou delay not to advance.”
-Khipil cried, “The gap is wide, O mighty King, and manifest, and it is an incomplete part of thy palace.”
-Then said Shahpesh, “O Khipil, I see no distinction between one part and another; excellent are all parts in beauty and proportion, and there can be no part incomplete in this palace that occupieth the builder four years in its building: so advance, do my bidding.”
-Khipil yet hesitated, for the gap was of many strides, and at the bottom of the gap was a deep water, and he one that knew not the motion of swimming. But Shahpesh ordered his guard to point their arrows in the direction of Khipil, and Khipil stepped forward hurriedly, and fell in the gap, and was swallowed by the water below. When he rose the second time, succour reached him, and he was drawn to land trembling, his teeth chattering. And Shahpesh praised him, and said, “This is an apt contrivance for a bath, Khipil O my builder! well conceived; one that taketh by surprise; and it shall be thy reward daily when much talking hath fatigued thee.”
+这番劝诫固然精妙绝伦；但正如古人又云：
 
-===Chinese===
-
-随后他又说道：“基皮尔，我的建造师啊，从前有个农仆，播种时节懈怠未播，到了秋收时节，倒高声歌颂起自家土地的肥沃来，还指着满地丛生的野草为证。基皮尔啊，现下且请你向我展现各处大殿与房舍的完备规制，让你营造之精妙尽现于我眼前！”
-基皮尔应道：“敬聆谕旨，唯命是从。”
-他领着沙赫佩什穿行于未完工的大厅、残缺的庭院与无顶的屋室之间，经过半立的方尖碑，以及他所营造宫殿中凿空残破的石柱。他对沙赫佩什所言感到困惑不解；可此刻国王却大加赞赏他，钦佩他技艺之精湛、劳作之浩大、营造之迅捷与勤勉；佯装未见他的懈怠疏忽。
-未几，他们沿盘旋栏杆登上一座大理石露台，国王道：“基皮尔，鉴于你劳作中的这般赤诚与恒心，你当走在我前头。”
-于是他命基皮尔在前引路，基皮尔蒙此殊荣，沾沾自喜。基皮尔才昂首阔步走出一小段路，便猛然止步，对沙赫佩什说道：“大王啊，此处不巧有一道断缺！咱们这路走不过去了。”
-沙赫佩什道：“一切皆尽善尽美，我的旨意是不许你迟疑，速速前行。”
-基皮尔喊道：“威武的大王啊，这断缺宽阔而显豁，乃是你宫殿未完工之处。”
-沙赫佩什遂道：“基皮尔啊，我瞧不出这处与别处有何分别；各处在美观与比例上皆堪称绝妙，这座耗费建造师四年光阴修筑的宫殿，绝无半点未竟之工：快向前走，遵我之命。”
-基皮尔仍旧踌躇不前，因那断缺足有好几步宽，底下乃是深水，而他又是个不谙水性之人。然而沙赫佩什命侍卫将弓箭对准基皮尔的方向，基皮尔仓皇前迈，坠入缺口，被下方的流水吞没。待他第二次浮出水面时，救助之人方才赶到，将他拉上岸来；他浑身颤抖，牙关直打战。沙赫佩什却赞许他道：“基皮尔，我的建造师啊！这实乃一处构思精巧的浴池，匠心独运，令人猝不及防；日后当你长篇大论说得精疲力竭之时，这便充作你每日的赏赐吧。”
+> “说教者空谈，倾听者旁闻；
 
 ===Original===
 
-Then he bade Khipil lead him to the hall of state. And when they were there Shahpesh said, “For a privilege, and as a mark of my approbation, I give thee permission to sit in the marble chair of yonder throne, even in my presence, O Khipil.”
-Khipil said, “Surely, O King, the chair is not yet executed.”
-And Shahpesh exclaimed, “If this be so, thou art but the length of thy measure on the ground, O talkative one!”
-Khipil said, “Nay, ’tis not so, O King of splendours! blind that I am! yonder’s indeed the chair.”
-And Khipil feared the King, and went to the place where the chair should be, and bent his body in a sitting posture, eyeing the King, and made pretence to sit in the chair of Shahpesh, as in conspiracy to amuse his master.
-Then said Shahpesh, “For a token that I approve thy execution of the chair, thou shalt be honoured by remaining seated in it up to the hour of noon; but move thou to the right or to the left, showing thy soul insensible of the honour done thee, transfixed thou shalt be with twenty arrows and five.”
-The King then left him with a guard of twenty-five of his bodyguard; and they stood around him with bent bows, so that Khipil dared not move from his sitting posture. And the masons and the people crowded to see Khipil sitting on his master’s chair, for it became rumoured about. When they beheld him sitting upon nothing, and he trembling to stir for fear of the loosening of the arrows, they laughed so that they rolled upon the floor of the hall, and the echoes of laughter were a thousandfold. Surely the arrows of the guards swayed with the laughter that shook them.
-Now, when the time had expired for his sitting in the chair, Shahpesh returned to him, and he was cramped, pitiable to see; and Shahpesh said, “Thou hast been exalted above men, O Khipil! for that thou didst execute for thy master has been found fitting for thee.”
-Then he bade Khipil lead the way to the noble gardens of dalliance and pleasure that he had planted and contrived. And Khipil went in that state described by the poet, when we go draggingly, with remonstrating members,
+But comfort first each function requireth.”
 
-> “Knowing a dreadful strength behind,
+And “wisdom to a hungry stomach is thin pottage,” saith the shrewd reader of men. Little comfort was there with Shibli Bagarag, as he looked on the city of Shagpat the clothier! He cried aloud that his evil chance had got the better of him, and rolled his body in the sand, beating his breast, and conjuring up images of the profusion of dainties and the abundance of provision in Shiraz, exclaiming, “Well-a-way and woe’s me! this it is to be selected for the diversion of him that plotteth against man.” Truly is it written:
 
-And a dark fate before.”
+> “On different heads misfortunes come:
+
+One bears them firm, another faints,
+
+While this one hangs them like a drum
+
+Whereon to batter loud complaints.”
+
+And of the three kinds, they who bang the drum outnumber the silent ones as do the billows of the sea the ships that swim, or the grains of sand the trees that grow; a noisy multitude.
+Now, he was in the pits of despondency, even as one that yieldeth without further struggle to the waves of tempest at midnight, when he was ware of one standing over him﻿—a woman, old, wrinkled, a very crone, with but room for the drawing of a thread between her nose and her chin; she was, as is cited of them who betray the doings of Time,
+
+> “Wrinkled at the rind, and overripe at the core,”
 
 ===Chinese===
 
-接着，他命基皮尔领他前往正殿。到了那里，沙赫佩什说道：“基皮尔啊，作为一项特权与我嘉许的明证，我特准你在我面前，坐上那王座前的大理石椅。”
-基皮尔道：“大王，诚然那张椅子尚未完工啊。”
-沙赫佩什喝道：“若果真如此，多舌之徒，你就只有横尸伏地、等身受量一条路了！”
-基皮尔忙道：“不，并非如此，光芒万丈的大王！是我瞎了眼！那儿确实立着椅子。”
-基皮尔惧怕国王，走向本该安放椅子的空处，屈膝弓身摆出就坐之姿，一面窥视国王，一面假装端坐在沙赫佩什的王椅上，仿佛是在默契地逗弄主人开心。
-沙赫佩什遂道：“为表我对你所造之椅的赞赏，你当蒙受殊荣，在此安坐至正午时分；但若你稍向左偏或向右移，显出你这厮不知珍惜赐予你的荣光，便教二十五支雕翎将你贯穿。”
-国王随即留下二十五名近身侍卫看守他；众人弯弓搭箭围立四周，使得基皮尔半点不敢挪动坐姿。泥瓦匠与百姓风闻消息，纷纷聚拢来看基皮尔坐在主人的王椅上。当他们瞧见他虚悬半空、凌空而坐，因惧怕乱箭齐发而不敢动弹、瑟瑟发抖时，众人笑得在大殿地板上直打滚，大殿内的回声更将笑声放大了千倍。侍卫手中的箭簇，亦随他们发颤的笑声不住晃动。
-待他在椅上端坐的时限已满，沙赫佩什重返此地，只见基皮尔肢体抽搐僵硬，惨不忍睹；沙赫佩什道：“基皮尔啊，你已得享常人莫及的尊荣！因你为主人所造之物，已足见对你最为相称。”
-随后，他又命基皮尔在前带路，前往他所营建规划的游憩赏心之御苑。基皮尔只得以诗人所描摹的那般情状前行，步履蹒跚，四肢僵木抗拒：
+肚肠若不暖，万事皆难行。”
 
-> “明知身后有可怖强威，
+洞悉人性的智者曾言：“对于饥肠辘辘的空腹而言，大智慧不过是一碗稀薄的烂粥。”凝望着布商沙格帕特的那座城池，希布利·巴加拉格心中寻不到半点慰藉！他哀嚎厄运彻底压垮了自己，在黄沙中翻滚身躯，捶胸顿足，脑海中不住浮现出设拉子琳琅满目的佳肴与丰盛的供给，哭喊道：“呜呼哀哉，痛煞我也！这便是沦为捉弄凡人之黑手取乐消遣的下场。”诚如古训所云：
 
-眼前乃幽暗死厄。”
+> “厄运临头各不同：
+> 有人咬牙硬支撑，
+> 有人瘫软倒在地，
+> 亦有人将其作皮鼓，
+> 擂起震天怨怼声。”
+
+在世间这三类人中，那擂鼓抱怨之辈的数目，远胜于默默忍受之人，正如怒海波涛远多于漂游的航船、沙海尘埃远多于破土的树木；实乃嘈杂喧嚣的芸芸众生。
+正当他深陷绝望的深渊、宛若子夜暴风雨中彻底放弃挣扎任由惊涛吞没的罹难之人时，他忽然察觉到有人正伫立在他上方——那是一个身形干瘪、满脸褶皱的老妪，鼻尖与下巴之间紧凑得几乎容不下一根细线穿过；正如形容岁月残酷侵蚀的诗句所云：
+
+> “皮壳起千褶，果心已烂熟，”
 
 ===Original===
 
-They came to the gardens, and behold, these were full of weeds and nettles, the fountains dry, no tree to be seen﻿—a desert. And Shahpesh cried, “This is indeed of admirable design, O Khipil! Feelest thou not the coolness of the fountains?﻿—their refreshingness? Truly I am grateful to thee! And these flowers, pluck me now a handful, and tell me of their perfume.”
-Khipil plucked a handful of the nettles that were there in the place of flowers, and put his nose to them before Shahpesh, till his nose was reddened; and desire to rub it waxed in him, and possessed him, and became a passion, so that he could scarce refrain from rubbing it even in the King’s presence. And the King encouraged him to sniff and enjoy their fragrance, repeating the poet’s words:
+and every part of her nodded and shook like a tree sapped by the waters, and her joints were sharp as the hind-legs of a grasshopper; she was indeed one close-wrecked upon the rocks of Time.
+Now, when the old woman had scanned Shibli Bagarag, she called to him, “O thou! what is it with thee, that thou rollest as one reft of his wits?”
+He answered her, “I bewail my condition, which is beggary, and the lack of that which filleth with pleasantness.”
+So the old woman said, “Tell me thy case.”
+He answered her, “O old woman, surely it was written at my birth that I should take ruin from the readers of planets. Now, they proclaimed that I was one day destined for great things, if I stood by my tackle, I, a barber. Know then, that I have had many offers and bribes, seductive ones, from the rich and the exalted in rank; and I heeded them not, mindful of what was foretold of me. I stood by my tackle as a warrior standeth by his arms, flourishing them. Now, when I found great things came not to me, and ’twas the continuance of sameness and satiety with Baba Mustapha, my uncle, in Shiraz﻿—the tongue-wagger, the endless tattler﻿—surely I was advised by the words of the poet to go forth in search of what was wanting, and he says:
 
-> “Methinks I am a lover and a child,
+> “ ‘Thou that dreamest an Event,
 
-A little child and happy lover, both!
+While Circumstance is but a waste of sand,
 
-When by the breath of flowers I am beguiled
+Arise, take up thy fortunes in thy hand,
 
-From sense of pain, and lulled in odorous sloth.
-
-So I adore them, that no mistress sweet
-
-Seems worthier of the love which they awake:
-
-In innocence and beauty more complete,
-
-Was never maiden cheek in morning lake.
-
-Oh, while I live, surround me with fresh flowers!
-
-Oh, when I die, then bury me in their bowers!”
+And daily forward pitch thy tent.’
 
 ===Chinese===
 
-他们来到花园，放眼望去，满园尽是杂草与荨麻，泉眼干涸，不见一株树木——宛若一片不毛荒漠。沙赫佩什高声赞道：“这构想当真令人叹为观止，基皮尔啊！你难道未感到清泉之沁凉？——未感到通体舒畅？我对你实乃感激不尽！还有这些鲜花，速速替我采下一把，告我其芳香如何。”
-基皮尔从充当鲜花之处采了一把荨麻，在沙赫佩什面前凑到鼻尖，直嗅得鼻头发红；揉擦之意在他心头剧增，将他牢牢摄住，化作一股难耐的抓狂冲动，以至他在国王面前几乎按捺不住要去揉搓。国王却不住勉励他深吸细品其芬芳，并吟诵起诗人的篇章：
+她浑身上下不住颤抖摇晃，宛如被水流掏空根基的朽树，关节干瘪突兀得好似蚱蜢的后足；委实是在岁月的礁石上被撞得粉身碎骨的残躯。
+老妪仔细打量了希布利·巴加拉格片刻，向他喊道：“喂，你！你究竟遭遇了何事，竟像个失心疯一般在沙地里打滚？”
+他答道：“我自哀自怜身陷行乞之境，腹中缺乏充饥果腹之物。”
+老妪道：“同我说说你的遭际。”
+他答道：“老婆子，想来在我出世之际，宿命便注定我要被那些观星术士害得倾家荡产。当年他们预言，只要我坚守自己的行当器具，身为理发师的我终有一日能成就旷世伟业。须知，曾有许多达官贵人向我许以重金厚禄、极尽诱惑之能事；可我心系当年的预言，皆未予理睬。我坚守着自己的理发器具，宛若勇士紧握兵刃、挥舞耀武。然而，眼见伟业迟迟未曾降临，在设拉子同我那饶舌多嘴、废话连篇的叔父巴巴·穆斯塔法日复一日单调消磨，我便听从了诗人的劝诫，离乡远行去求索缺失之物，正如诗人所言：
 
-> “我宛若多情郎亦似稚童，
-
-既是欢欣稚子，又是多情郎！
-
-芳菲芬息诱我忘却忧痛，
-
-沉醉于馥郁安闲之境。
-
-我深爱群芳，纵有娇美佳人，
-
-亦难比它们唤起之柔肠：
-
-论纯真无瑕与绝美风姿，
-
-晨湖映照之少女玉颊亦难及。
-
-啊，生时且教鲜花拥我！
-
-殁后愿埋于繁花丛中！”
+> ‘怀揣伟业之宏愿，
+> 处境纵然是沙洲，
+> 亦当奋起握机运，
+> 日日扎营向远猷。’
 
 ===Original===
 
-And the King said, “What sayest thou, O my builder? that is a fair quotation, applicable to thy feelings, one that expresseth them?”
-Khipil answered, “ ’Tis eloquent, O great King! comprehensiveness would be its portion, but that it alludeth not to the delight of chafing.”
-Then Shahpesh laughed, and cried, “Chafe not! it is an ill thing and a hideous! This nosegay, O Khipil, it is for thee to present to thy mistress. Truly she will receive thee well after its presentation! I will have it now sent in thy name, with word that thou followest quickly. And for thy nettled nose, surely if the whim seize thee that thou desirest its chafing, to thy neighbour is permitted what to thy hand is refused.”
-The King set a guard upon Khipil to see that his orders were executed, and appointed a time for him to return to the gardens.
-At the hour indicated Khipil stood before Shahpesh again. He was pale, saddened; his tongue drooped like the tongue of a heavy bell, that when it soundeth giveth forth mournful sounds only: he had also the look of one battered with many beatings. So the King said, “How of the presentation of the flowers of thy culture, O Khipil?”
-He answered, “Surely, O King, she received me with wrath, and I am shamed by her.”
-And the King said, “How of my clemency in the matter of the chafing?”
-Khipil answered, “O King of splendours! I made petition to my neighbours whom I met, accosting them civilly and with imploring, for I ached to chafe, and it was the very raging thirst of desire to chafe that was mine, devouring eagerness for solace of chafing. And they chafed me, O King; yet not in those parts which throbbed for the chafing, but in those which abhorred it.”
-Then Shahpesh smiled and said, “ ’Tis certain that the magnanimity of monarchs is as the rain that falleth, the sun that shineth: and in this spot it fertilizeth richness; in that encourageth rankness. So art thou but a weed, O Khipil! and my grace is thy chastisement.”
-Now, the King ceased not persecuting Khipil, under pretence of doing him honour and heaping favours on him. Three days and three nights was Khipil gasping without water, compelled to drink of the drought of the fountain, as an honour at the hands of the King. And he was seven days and seven nights made to stand with stretched arms, as they were the branches of a tree, in each hand a pomegranate.
+“Now, I passed from city to city, proclaiming my science, holding aloft my tackle. *Wullahy!* many adventures were mine, and if there’s some day propitiousness in fortune, O old woman, I’ll tell thee of what befell me in the kingdom of Shah Shamshureen: ’tis wondrous, a matter to draw down the lower jaw with amazement! Now, so it was, that in the eyes of one city I was honoured and in request, by reason of my calling, and I fared sumptuously, even as a great officer of state surrounded by slaves, lounging upon clouds of silk stuffs, circled by attentive ears: in another city there was no beast so base as I. Wah! I was one hunted of men and an abomination; no housing for me, nought to operate upon. I was the lean dog that lieth in wait for offal. It seemeth certain, O old woman, that a curse hath fallen on barbercraft in these days, because of the Identical, whose might I know not. Everywhere it is growing in disrepute; ’tis languishing! Nevertheless till now I have preserved my tackle, and I would descend on yonder city to exercise it, even for a livelihood, forgetting awhile great things, but that I dread men may have changed there also﻿—and there’s no stability in them, I call Allah (whose name be praised!) to witness; so should I be a thing unsightly, subject to hateful castigation; wherefore is it that I am in that state described by the poet, when,
+
+> “ ‘Dreading retreat, dreading advance to make,
+
+Round we revolve, like to the wounded snake.’
 
 ===Chinese===
 
-国王道：“我的建造师啊，你意下如何？这首诗引得可还妥帖，能否切合你的心境、道出你的胸臆？”
-基皮尔答道：“伟大的王啊，端的是辞藻华瞻！若非未曾言及揉擦之快慰，实已算得上包揽无遗。”
-沙赫佩什遂大笑喝道：“切不可揉擦！那可是丑陋恶劣之事！基皮尔啊，这束鲜花，正该由你献与你的心上人。奉上此花后，她定会好生款待你！我现在就以你的名义将花送去，并传话教你随后便到。至于你这被荨麻蜇伤的鼻子，倘若你一时兴起非要擦拭，你的双手虽不可触碰，邻人的双手倒可破例代劳。”
-国王命侍卫押解基皮尔，务令其旨意奉行无误，并勒令他按时返回花园。
-待到指定时辰，基皮尔再次侍立于沙赫佩什面前。他面色惨白，形容枯槁；舌头耷拉着，宛如沉重大钟的钟锤，敲响时只能吐出哀鸣：他的神情更似遭过一顿毒打之人。于是国王道：“基皮尔，你亲手栽培的鲜花献得如何了？”
-他答道：“大王，诚然她怒容满面地接待了我，令我受尽羞辱。”
-国王又道：“关于代为擦揉一节，我对你的宽仁成效如何？”
-基皮尔答道：“荣光普照的大王啊！我向遇见的邻人恳求，言辞谦恭，苦苦哀告，因我浑身奇痒难耐，渴望擦揉的念头如烈火焦渴般噬咬着我，只求能得片刻抚慰。大王啊，他们确实替我擦揉了；然而他们动手的并非渴望抓挠之处，而是痛恨遭此毒手的皮肉。”
-沙赫佩什微笑道：“君王的宽宏气度，固然便似天降甘霖、艳阳普照：落在此处催生丰饶沃土，落在彼处却滋长蓬蒿杂草。基皮尔啊，你不过是一株野草！我的恩典，即是对你的惩罚。”
-然而，国王并未就此罢手，仍假借恩赏殊荣之名继续折磨基皮尔。基皮尔滴水未沾、喘息呻吟了三天三夜，作为承受王恩的赏赐，他被迫痛饮那枯井干泉中的焦渴。随后，他又被罚整整七天七夜平伸双臂，宛如树木枝桠，左右两手各托一只石榴。
+“于是我辗转于一座座城池之间，宣扬我的手艺，高擎我的行当器具。凭安拉起誓（Wullahy）！我经历了诸般奇遇，老婆子，若有朝一日时来运转，我定要将我在沙阿·沙姆舒林（Shah Shamshureen）王国中的奇遇讲给你听：委实惊心动魄，足以教人惊得合不拢嘴！然而世事难料，在某座城池之中，我因手艺备受礼遇追捧，享用着珍馐美馔，宛若被奴仆环侍的达官显贵，斜倚在锦缎软榻之上，四下皆是屏息恭听的耳朵；可在另一座城池中，世间走兽亦未有如我这般卑贱者。哇！我成了人人喊打的过街老鼠、污秽之物；既无立足之所，亦无人让我动刀理发。我沦落成了伺机抢食残羹剩饭的瘦狗。老婆子，如今看来，皆因独一神发（the Identical）那不知名的魔力作祟，理发行当近年来定是遭受了天谴。这门手艺在各地声名狼藉，日渐衰颓！即便如此，至今我仍完好保全着理发器械，我本想进城操持旧业，哪怕只为糊口度日，暂且忘却旷世伟业，可我又唯恐那座城里的人亦已变了风气——世人善变难测，我指着安拉（赞美祂的圣名！）起誓；真怕自己又沦为遭人嫌恶的异类，饱受皮肉刑戮之苦；正因如此，我才陷入了诗人笔下的窘境：
+
+> ‘退缩心惶惶，前行意怯怯，
+> 盘桓难自主，恰似负伤蛇。’
 
 ===Original===
 
-And Shahpesh brought the people of his court to regard the wondrous pomegranate shoot planted by Khipil, very wondrous, and a new sort, worthy the gardens of a King. So the wisdom of the King was applauded, and men wotted he knew how to punish offences in coin, by the punishment inflicted on Khipil the builder. Before that time his affairs had languished, and the currents of business instead of flowing had become stagnant pools. It was the fashion to do as did Khipil, and fancy the tongue a constructor rather than a commentator; and there is a doom upon that people and that man which runneth to seed in gabble, as the poet says in his wisdom:
-
-> “If thou wouldst be famous, and rich in splendid fruits,
-
-Leave to bloom the flower of things, and dig among the roots.”
-
-Truly after Khipil’s punishment there were few in the dominions of Shahpesh who sought to win the honours bestowed by him on gabblers and idlers: as again the poet:
-
-> “When to loquacious fools with patience rare
-
-I listen, I have thoughts of Khipil’s chair:
-
-His bath, his nosegay, and his fount I see﻿—
-
-Himself stretch’d out as a pomegranate-tree.
-
-And that I am not Shahpesh I regret,
-
-So to inmesh the babbler in his net.
-
-Well is that wisdom worthy to be sung,
-
-Which raised the Palace of the Wagging Tongue!”
-
-And whoso is punished after the fashion of Shahpesh, the Persian, on Khipil, the Builder, is said to be one “in the Palace of the Wagging Tongue” to this time.
+“Is not my case now a piteous one, one that toucheth the tender corner in man and woman?”
+When she that listened had heard him to an end, she shook her garments, crying, “O youth, son of my uncle, be comforted! for, if it is as I think, the readers of planets were right, and thou art thus early within reach of great things﻿—nigh grasping them.”
+Then she fell to mumbling and reciting jigs of verse, quaint measures; and she pored along the sand to where a line had been drawn, and saw that the footprints of the youth were traced along it. Lo, at that sight she clapped her hands joyfully, and ran up to the youth, and peered in his face, exclaiming, “Great things indeed! and praise thou the readers of planets, O nephew of the barber, they that sent thee searching the Event thou art to master. *Wullahy!* have I not half a mind to call thee already Master of the Event?”
+Then she abated somewhat in her liveliness, and said to him, “Know that the city thou seest is the city of Shagpat, the clothier, and there’s no one living on the face of Earth, nor a soul that requireth thy craft more than he. Go therefore thou, bold of heart, brisk, full of the sprightliness of the barber, and enter to him. Lo, thou’lt see him lolling in his shopfront to be admired of this people﻿—marvelled at. Oh! no mistaking of Shagpat, and the mole might discern Shagpat among myriads of our kind; and enter thou to him gaily, as to perform a friendly office, one meriting thanks and gratulations, saying, ‘I will preserve thee the Identical!’ Now he’ll at first feign not to understand thee, dense of wit that he is! but mince not matters with him, perform well thy operation, and thou wilt come to great things. What say I? ’tis certain that when thou hast shaved Shagpat thou wilt have achieved the greatest of things, and be most noteworthy of thy race, thou, Shibli Bagarag, even thou! and thou wilt be Master of the Event, so named in anecdotes and histories and records, to all succeeding generations.”
+At her words the breast of Shibli Bagarag took in a great wind, and he hung his head a moment to ponder them; and he thought, “There’s provokingness in the speech of this old woman, and she’s one that instigateth keenly. She called me by my name! Heard I that? ’Tis a mystery!” And he thought, “Peradventure she is a genie, one of an ill tribe, and she’s luring me to my perdition in this city!
 
 ===Chinese===
 
-沙赫佩什引朝臣百姓前来观瞻基皮尔所培植的奇妙石榴树苗，极尽玄奇，乃罕见新品，堪配帝王御苑。众人皆交口称颂国王的无上智慧，目睹建造师基皮尔所受之惩戒，人们深知国王善以其人之道还治其人之身。在此之前，国政荒废迟滞，政务之流宛若死水一潭，不再奔涌。人皆有效尤基皮尔之流弊，妄以为凭三寸不烂之舌便可移山造物，而非谨守评述之职；凡举国上下与个人若沉湎于空谈虚妄，必招致天谴败亡，正如智者诗云：
+“我如今的遭遇难道不够凄惨、不足以触动天下男女的恻隐柔肠吗？”
+静听他诉说完这番话的老妪抖了抖身上的衣衫，高声喊道：“少年啊，我的堂弟，放宽心吧！依我看，那些观星术士说得一点没错，你如今年纪轻轻，便已触碰到了旷世伟业的门槛——甚至唾手可得。”
+说罢，她开始念念有词，哼唱起古怪成趣的短歌小曲；她顺着沙地凝视着划出的一道线条，发现青年的脚印正沿着那道痕迹延伸。见此情景，她欣喜若狂地拍起双手，奔到青年跟前，死死打量着他的脸庞，高呼道：“委实是旷世伟业！你当盛赞那些观星术士，理发师的侄儿啊，正是他们指引你去求索注定由你降伏的命定大事（the Event）。凭安拉起誓（Wullahy）！我都忍不住想现在就称呼你为命定大事的主宰（Master of the Event）了！”
+随后她收敛了几分活泼，正色对他道：“可知眼前这座城池，乃是布商沙格帕特的城池，世间绝无任何凡人比他更需要你的手艺了。因此你当鼓足勇气，脚下生风，带着理发师特有的敏捷与利落去见他。瞧，你定会见他仰卧在自家的店铺门前，受城中万民的钦羡与惊叹。噢！沙格帕特绝不会认错，纵使鼹鼠也能从千万人中一眼辨认出沙格帕特；你且欢欢喜喜迎上前去，权当替他尽一份值得感激与称颂的邻里友谊，对他说：‘我愿为你保全独一神发（the Identical）！’起初他定会装傻充愣，皆因他生性顽钝！但你切莫同他兜圈子，好生施展你的剃头绝技，你便能成就通天大业。我还需多言吗？毫无疑问，一旦你将沙格帕特剃个精光，你便成就了世间最伟大的伟业，成为族人中最为显赫的人物，你，希布利·巴加拉格，正是你！你将成为名垂青史、万代传诵的命定大事的主宰。”
+听闻此言，希布利·巴加拉格胸中涌起一股浩然豪气，他低头沉思片刻，暗想：“这老婆子的话语中带着一股撩拨人心的力量，煽动人心极具能耐。她竟然能叫出我的名讳！我方才听错了吗？当真离奇！”他又想：“莫非她是一尊出身邪祟部落的神怪，故意诱我进城自取灭亡不成！
 
-> “若欲成名兼硕果，
+===Original===
 
-莫贪繁花深掘根。”
+How if that be so?” And again he thought, “It cannot be! She’s probably the genie that presided over my birth, and promised me dower of great things through the mouths of the readers of planets.”
+Now, when Shibli Bagarag had so deliberated, he lifted his sight, and lo, the old woman was no longer before him! He stared, and rubbed his eyes, but she was clean gone. Then ran he to the knolls and eminences that were scattered about, to command a view, but she was nowhere visible. So he thought, “ ’Twas a dream!” and he was composing himself to despair upon the scant herbage of one of those knolls, when as he chanced to gaze down the city below, he saw there a commotion and a crowd of people flocking one way; he thought, “ ’Twas surely no dream? come not genii, and go they not, in the fashion of that old woman? I’ll even descend on yonder city, and try my tackle on Shagpat, inquiring for him, and if he is there, I shall know I have had to do with a potent spirit. Allah protect me!”
+So, having shut together the clasps of resolve, he arose and made for the gates of the city, and entered it by the principal entrance. It was a fair city, the fairest and chief of that country; prosperous, powerful; a mart for numerous commodities, handicrafts, wares; round it a wild country and a waste of sand, ruled by the lion in his wrath, and in it the tiger, the camelopard, the antelope, and other animals. Hither, in caravans, came the people of Oolb and the people of Damascus, and the people of Vatz, and they of Baghdad, and the Ringheez, great traders, and others, trading; and there was constant flow of intercourse between them and the city of Shagpat. Now as Shibli Bagarag paced up one of the streets of the city, he beheld a multitude in procession following one that was crowned after the manner of kings, with a glittering crown, clad in the yellow girdled robes, and he sporting a fine profusion of hair, unequalled by all around him, save by one that was a little behind, shadowed by his presence. So Shibli Bagarag thought, “Is one of this twain Shagpat? for never till now have I seen such rare growths, and ’twere indeed a bliss to slip the blade between them and those masses of darkness that hang from them.”
 
-在基皮尔受此惩处之后，沙赫佩什治下邦国之中，便再少有人敢去领教君王加诸夸夸其谈与游手好闲之徒的这等“殊荣”了，正如诗人又叹：
+===Chinese===
 
-> “每耐罕见之性听愚夫夸夸其谈，
+倘若真是如此，又该当如何？”转念他又想：“绝无可能！她想必是当年执掌我降生的守护神怪，曾借由观星术士之口许诺赐予我无上大业。”
+希布利·巴加拉格如此权衡一番之后，抬头一瞧，看哪，老妪已不在眼前！他瞪大双眼揉了揉眼睛，可她早已踪迹全无。他急忙奔上散布在周遭的高坡丘陵四下眺望，却见四下空无一人。他不由心想：“方才不过是一场梦罢了！”他正欲躺倒在一处沙丘稀疏的草丛中听任绝望摆布，不经意间低头俯瞰下方的城池，只见城中人群骚动，成群结队的百姓正朝着同一个方向涌去；他暗忖：“那定然不是梦境！神怪来去无踪，岂非正是那老婆子的模样？我且下山进城，寻访沙格帕特，用我的器具在他头上试上一试，若当真有此人，我便知晓自己遇上了神通广大的神明。愿安拉庇佑我！”
+于是他下定决心，翻身站起奔向城门，由正门大步迈入城内。那是一座繁华绝丽的城池，堪称该国首屈一指的首善之区；富庶昌盛，强悍威武；乃是汇聚四方百工百货、各色货物的贸易重镇；城池周遭乃是广袤蛮荒的瀚海沙原，由暴怒的雄狮统御，其间出没着猛虎、长颈鹿、羚羊与各色猛兽。来自乌尔布（Oolb）、大马士革（Damascus）、瓦茨（Vatz）、巴格达（Baghdad）以及赫赫有名的大商人林吉兹人（Ringheez）等各路商旅，结成驼队来此通商贸易；商贾往来络绎不绝，与沙格帕特城互通有无。正当希布利·巴加拉格漫步在城中一条大街上时，只见浩浩荡荡的人群正簇拥着一位仿若帝王般头戴灿烂王冠、身披黄袍玉带之人巡游，那人炫耀着一头浓密无双的繁茂须发，在场众人无一人堪与之相比，唯有稍落后其身后、被其威势笼罩的一人或可匹敌。希布利·巴加拉格心想：“这二人中莫非有一人便是沙格帕特？皆因我生平从未见过这般惊人的发量，若能以利刃插入其间、将那垂挂的一团漆黑彻底削去，委实是人生至乐。”
 
-我便忆起基皮尔那张空荡石椅：
+===Original===
 
-见其冷浴、毒花束，并那干涸水泉——
+Then he stepped before the King, and made himself prominent in his path, humbling himself; and it was as he anticipated, the King prevented his removal by the slaves that would have dragged him away, and desired a hearing as to his business, and what brought him to the city, a stranger.
+Thereupon Shibli Bagarag prostrated himself and cried, “O great King, Sovereign of the Time! surely I am one to be looked on with the eye of grace; and I am nephew to Baba Mustapha, renowned in Shiraz, a barber;﻿—I a barber, and it is my prayer, O King of the Age, that thou take me under thy protection and the shield of thy fair will, while I perform good work in this city by operating on the unshorn.”
+When he had spoken, the King made a point of his eyebrows, and exclaimed, “Shiraz? So they hold out against Shagpat yet, aha? Shiraz! that nest of them! that reptile’s nest!” Then he turned to his Vizier beside him, and said, “What shall be done with this fellow?”
+So the Vizier replied, “ ’Twere well, O King, he be summoned to a sense of the loathsomeness of his craft by the agency of fifty stripes.”
+The King said, “ ’Tis commanded!”
+Then he passed forward in his majesty, and Shibli Bagarag was ware of the power of five slaves upon him, and he was hurried at a quick pace through the streets and before the eyes of the people, even to the common receptacle of felons, and there received from each slave severally ten thwacks with a thong: ’tis certain that at every thwack the thong took an airing before it descended upon him. Then loosed they him, to wander whither he listed; and disgust was strong in him by reason of the disgrace and the severity of the administration of the blows. He strayed along the streets in wretchedness, and hunger increased on him, assailing him first as a wolf in his vitals, then as it had been a chasm yawning betwixt his trunk and his lower members. And he thought, “I have been long in chase of great things, and the hope of attaining them is great; yet, *wullahy!* would I barter all for one refreshing meal, and the sense of fullness. ’Tis so, and sad is it!” And he was mindful of the poet’s words﻿—
 
-见他伸臂形如石榴之木。
+> “Who seeks the shadow to the substance sinneth,
 
-我常恨己身非沙赫佩什，
+And daily craving what is not, he thinneth:
 
-未能以此罗网擒缚妄言之徒。
+His lean ambition how shall he attain?
 
-此等无上智慧诚然值得千古传唱，
+For with this constant foolishness he doeth,
 
-筑就了这耸立的‘巧舌之殿’！”
+He, waxing liker to what he pursueth,
 
-自此以降，凡依波斯人沙赫佩什惩戒建造师基皮尔之法受惩之人，世人皆称其“身处巧舌之殿”中，相沿至今。
+===Chinese===
+
+于是他跨步拦在国王仪仗之前，卑躬屈膝地挡在御道正中；果然正如他所料，国王喝止了欲将他拖走的奴仆，命人询问这异乡客的来意与底细。
+希布利·巴加拉格当即匍匐叩拜，高呼道：“伟大的君王、当世的至尊啊！我实乃堪受天恩垂青之人；我是设拉子闻名遐迩的理发师巴巴·穆斯塔法的侄儿；我自己亦是一名理发师，当世之君啊，我祈求蒙受陛下的庇佑与隆恩，准许我在本城施展绝技，为未经剃度之人削发修面。”
+听罢此言，国王倒竖双眉，厉声喝道：“设拉子？那帮厮鸟至今还在对抗沙格帕特，啊哈？设拉子！那帮爬虫的贼窝！那帮鼠辈的巢穴！”随后他转向身旁的宰相（Vizier），问道：“当如何处置这厮？”
+宰相答道：“启奏陛下，理当赏他五十记皮鞭（fifty stripes），好教他痛改前非，认定理发手艺何等肮脏下贱。”
+国王旨意一下：“准奏！”
+言罢，国王端着尊严仪仗昂首前行，希布利·巴加拉格立时领教了五名奴仆（five slaves）的蛮力，被他们在众目睽睽之下飞速拖过街道，径直押往关押罪犯的刑场，在那里由每名奴仆分别用皮鞭狠狠抽打了他十记（ten thwacks with a thong）：千真万确，每抽一鞭之前，那皮鞭皆在半空中呼啸挥舞一圈方才狠狠砸落在他背上。打完之后，他们将他随手释放，任其四处游荡；奇耻大辱与剧烈的皮肉之痛令他心中充满了无尽的厌恶。他失魂落魄地游荡在街巷之间，腹中的饥渴越发猛烈，起初如饿狼般啃噬着他的五脏六腑，随后仿佛在躯干与下肢之间裂开了一道万丈深渊。他暗忖：“我苦苦追寻旷世伟业多时，成就伟业的希冀固然浩大；然而凭安拉起誓（wullahy）！此刻我宁愿拿一切去换一顿饱饭与果腹的充实。委实如此，何其凄凉！”他不由忆起了诗人的训诫：
+
+> “弃本逐影实大过，
+> 妄求虚妄日消磨；
+> 骨瘦如柴慕虚荣，
+> 如此痴顽复何获？
+> 渐似所逐幻影形，
+
+===Original===
+
+Himself becometh what he chased in vain!”
+
+And again:
+
+> “Of honour half my fellows boast﻿—
+
+A thing that scorns and kills us:
+
+Methinks that honours us the most
+
+Which nourishes and fills us.”
+
+So he thought he would of a surety fling far away his tackle, discard barbercraft, and be as other men, a mortal, forgotten with his generation. And he cried aloud, “O thou old woman! thou deceiver! what halt thou obtained for me by thy deceits? and why put I faith in thee to the purchase of a thwacking? Woe’s me! I would thou hadst been but a dream, thou crone! thou guileful parcel of belabouring bones!”
+Now, while he lounged and strolled, and was abusing the old woman, he looked before him, and lo, one lolling in his shopfront, and people standing outside the shop, marking him with admiration and reverence, and pointing him out to each other with approving gestures. He who lolled there was indeed a miracle of hairiness, black with hair as he had been muzzled with it, and his head as it were a berry in a bush by reason of it. Then thought Shibli Bagarag, “ ’Tis Shagpat! If the mole could swear to him, surely can I.” So he regarded the clothier, and there was naught seen on Earth like the gravity of Shagpat as he lolled before those people, that failed not to assemble in groups and gaze at him. He was as a sleepy lion cased in his mane; as an owl drowsy in the daylight. Now would he close an eye, or move two fingers, but of other motion made he none, yet the people gazed at him with eagerness. Shibli Bagarag was astonished at them, thinking, “Hair! hair! There is might in hair; but there is greater might in the barber! Nevertheless here the barber is scorned, the grower of crops held in amazing reverence.” Then thought he, “ ’Tis truly wondrous the crop he groweth; not even King Shamshureen, after a thousand years, sported such mighty profusion! Him I sheared: it was a high task!﻿—why not this Shagpat?”
+Now, long gazing on Shagpat awoke in Shibli Bagarag fierce desire to shear him, and it was scarce in his power to restrain himself from flying at the clothier, he saying, “What obstacle now? what protecteth him? Nay, why not trust to the old woman? Said she not I should first essay on Shagpat? and ’twas my folly in appealing to the King that brought on me that thwacking. ’Tis well! I’ll trust to her words. *Wullahy!* will it not lead me to great things?”
+
+===Chinese===
+
+终成镜花水月客！”
+
+诗人又云：
+
+> “世人夸耀虚名节，
+> 辱人杀人皆由此；
+> 我道至尊之荣耀，
+> 莫若暖衣饱肚皮。”
+
+于是他暗下决心，定要将理发器具狠狠抛弃，彻底告别理发行当，像寻常凡人一样碌碌一生，随同辈之人一同归于尘土。他失声痛骂道：“你这该死的老婆子！女骗子！你的谎言究竟替我换来了什么？我何苦听信你的鬼话平白挨了一顿乱杖痛打？痛煞我也！我真巴不得你只是一场幻梦，你这老妖婆！你这具招来乱棍笞打的狡诈枯骨！”
+正当他游荡漫步、不住痛骂老妪之际，抬头向前一望，看哪！一人正惬意仰卧在自家的店铺门前，门外围拢着大批百姓，满怀崇敬与钦羡地端详着他，指指点点交口称赞。那仰卧之人真乃多毛的旷世奇迹，满面长满浓密的黑毛，宛如戴着一副厚重的毛口套，整个头颅因毛发过于繁密，活像荆棘灌木丛中包裹的一颗小小浆果。希布利·巴加拉格暗想：“这定是沙格帕特（Shagpat）！若鼹鼠都能认出他，我自然更能一眼看穿。”他仔细打量着布商，只见沙格帕特在聚拢围观的人群面前仰卧的神态，其沉稳庄重世间绝无仅有。他恰似一头深陷浓密鬃毛中昏昏欲睡的雄狮；又似白昼里打盹的猫头鹰。他时而合上一只眼，时而动弹两根手指，除此以外别无任何动静，可围观的百姓却看得津津有味、如痴如醉。希布利·巴加拉格见状大为诧异，心想：“毛发！毛发！毛发固然有威能；但理发师的本领远在毛发之上！可在此地理发师遭人唾弃，蓄发之徒反倒受人顶礼膜拜。”随后他又想：“他蓄起的毛发委实惊人；纵使沙姆舒林国王（King Shamshureen）历经千年（a thousand years），也未曾炫耀过这等惊人的茂盛须发！我尚且剃光了那位国王：那可是通天大业！——为何剃不得眼前的沙格帕特？”
+久久凝视着沙格帕特，希布利·巴加拉格胸中重新燃起了要将他剃光的狂热欲望，他几乎难以克制扑向布商的冲动，自语道：“如今还有何阻碍？有何神力护佑着他？何不信信那老婆子的话？她此前不是明言让我先对沙格帕特下手吗？全怪我犯蠢去向国王请愿，才招致了那顿毒打。甚好！我便信她这一回。凭安拉起誓（Wullahy）！这难道不会引领我成就旷世大业吗？”
+
+===Original===
+
+So it was, that as he thought this he continued to keep eye on Shagpat, and the hunger that was in him passed, and became a ravenous vulture that flew from him and singled forth Shagpat as prey; and there was no help for it but in he must go and state his case to Shagpat, and essay shearing him.
+Now, when he was in the presence, he exclaimed, “Peace, O vendor of apparel, unto thee and unto thine!”
+Shagpat answered, “That with thee!”
+Said Shibli Bagarag, “I have heard of thee, O thou wonder! *Wullahy!* I am here to render homage to that I behold.”
+Shagpat answered, “ ’Tis well!”
+Then said Shibli Bagarag, “Praise my discretion! I have even this day entered the city, and it is to thee I offer the first shave, O tangle of glory!”
+At these words Shagpat darkened, saying gruffly, “Thy jest is offensive, and it is unseasonable for staleness and lack of holiness.”
+But Shibli Bagarag cried, “No jest, O purveyor to the outward of us! but a very excellent earnest.”
+Thereat the face of Shagpat was as an exceeding red berry in a bush, and he said angrily, “Have done! no more of it! or haply my spleen will be awakened, and that of them who see with more eyes than two.”
+Nevertheless Shibli Bagarag urged him, and he winked, and gesticulated, and pointed to his head, crying, “Fall not, O man of the nicety of measure, into the trap of error; for ’tis I that am a barber, and a rarity in this city, even Shibli Bagarag of Shiraz! Know me nephew of the renowned Baba Mustapha, chief barber to the Court of Persia. Languishest thou not for my art? Lo! with three sweeps I’ll give thee a clean poll, all save the Identical! and I can discern and save it; fear me not, nor distrust my skill and the cunning that is mine.”
+When he had heard Shibli Bagarag to a close, the countenance of Shagpat waxed fiery, as it had been flame kindled by travellers at night in a thorny bramble-bush, and he ruffled, and heaved, and was as when dense jungle-growths are stirred violently by the near approach of a wild animal in his fury, shouting in short breaths, “A barber! a barber! Is’t so? can it be? To me? A barber! O thou, thou reptile! filthy thing! A barber! O dog! A barber? What? when I bid fair for the highest honours known? O sacrilegious wretch! monster! How? are the afreets jealous, that they send thee to jibe me?”
+
+===Chinese===
+
+打定主意之后，他双眼始终死死盯着沙格帕特，腹中的饥火渐渐散去，化作一只饥肠辘辘的猛禽自他胸中振翅飞出，将沙格帕特定为捕食的猎物；再无任何力量能阻拦他，他非得迈步进店向沙格帕特陈情，试着将他剃光不可。
+走入店铺御前，他高声致意道：“愿平安降临于你及你的亲族，衣袍商贾啊！”
+沙格帕特答道：“愿平安亦降临于你！”
+希布利·巴加拉格道：“我早已听闻你的赫赫大名，多毛的奇人啊！凭安拉起誓（Wullahy）！我今日特来向眼前所见之奇观顶礼膜拜。”
+沙格帕特应道：“甚好！”
+希布利·巴加拉格接着道：“盛赞我的机敏吧！我今日方才踏入贵城，便将进城的第一刀剃头盛举奉献于你，荣耀的纷繁卷发啊！”
+闻听此言，沙格帕特面色一沉，粗声粗气道：“你的玩笑极其冒犯，陈腐不堪且缺乏神圣敬意，极不合时宜。”
+希布利·巴加拉格却高呼道：“绝非玩笑，裁剪凡人体面外袍之人！实乃万分真切的盛情。”
+沙格帕特的面孔顿时涨红如灌木丛中极红的浆果，怒喝道：“住口！休得胡言！否则定要激怒我的脾气，激怒那些生着不止两只眼睛的神灵。”
+然而希布利·巴加拉格依旧不依不饶，他连连眨眼，手舞足蹈，指着自己的头顶喊道：“善于度量尺寸之人啊，切莫坠入错误的圈套；我乃是一名理发师，在这座城里乃是世所罕见的奇人，正是设拉子的希布利·巴加拉格！须知我是波斯宫廷首席理发师、威名远扬的巴巴·穆斯塔法的亲侄儿。难道你心中不渴盼我的绝技吗？瞧！不出三刀（three sweeps），我便能还你一颗干干净净的光头，独独留下那根独一神发（the Identical）！我能辨认并保全它；休要惧怕我，莫要怀疑我精湛的技艺与通天的机巧。”
+听完希布利·巴加拉格这番话，沙格帕特的面孔瞬间如夜行旅人在荆棘丛中点燃的篝火般怒焰升腾，他浑身须发倒竖，胸膛剧烈起伏，宛如暴怒的猛兽逼近时密林草木猛烈晃动的骇人景象，气喘吁吁地厉声咆哮：“理发师！理发师！当真如此？岂有此理？竟敢冲着我来？理发师！你这爬虫！污秽之物！理发师！你这野狗！理发师？怎么？正当我即将问鼎世间最高无上荣耀之际？你这亵渎神圣的恶贼！妖孽！怎么？莫非是恶灵（afreets）心生嫉妒，特遣你来嘲弄我不成？”
+
+===Original===
+
+Thereupon he set up a cry for his wife, and that woman rushed to him from an inner room, and fell upon Shibli Bagarag, belabouring him.
+So, when she was weary of this, she said, “O light of my eyes! O golden crop and adorable man! what hath he done to thee?”
+Shagpat answered, “ ’Tis a barber! and he hath sworn to shave me, and leave me not save shorn!”
+Hardly had Shagpat spoken this, when she became limp with the hearing of it. Then Shibli Bagarag slunk from the shop; but without the crowd had increased, seeing an altercation, and as he took to his heels they followed him, and there was uproar in the streets of the city and in the air above them, as of raging genii, he like a started quarry doubling this way and that, and at the corners of streets and open places, speeding on till there was no breath in his body, the cry still after him that he had bearded Shagpat. At last they came up with him, and belaboured him each and all; it was a storm of thwacks that fell on the back of Shibli Bagarag. When they had wearied themselves in this fashion, they took him as had he been a stray bundle or a damaged bale, and hurled him from the gates of the city into the wilderness once more.
+Now, when he was alone, he staggered awhile and then flung himself to the earth, looking neither to the right nor to the left, nor above. All he could think was, “O accursed old woman!” and this he kept repeating to himself for solace; as the poet says:
+
+> “ ’Tis sure the special privilege of hate,
+
+To curse the authors of our evil state.”
+
+===Chinese===
+
+言罢，他扯开嗓子呼唤妻子，那妇人从内室疾步冲出，扑向希布利·巴加拉格劈头盖脸便是一顿痛打。
+打得精疲力竭之后，妇人方才喘着粗气问道：“我眸中的明灯啊！黄金般的须发、令人顶礼膜拜的夫君！这厮究竟对你干了什么大逆不道之事？”
+沙格帕特怒吼道：“他是理发师！他发誓要将我剃光，不剃尽绝不罢休！”
+妇人一听此言，吓得浑身瘫软如泥。希布利·巴加拉格趁机溜出店铺；然而门外的人群因见争吵早已越聚越多，见他拔腿狂奔，众人当即在后穷追不舍，城中大街小巷乃至半空之中皆响起了震天喧嚣，宛若群魔暴怒咆哮，他如被惊起的猎物般东躲西藏，在街角与开阔广场四处逃窜，狂奔至肺腑断气，身后依然回荡着他胆敢冒犯太岁沙格帕特的震天怒吼。暴民终于将他追上，群起围攻拳打脚踢；无数乱杖如暴风雨般倾泻在希布利·巴加拉格的后背之上。待打得手软尽兴之后，众人像对待丢弃的破包袱或破损的货包一般，将他一把扔出城门，再次摔落在大漠荒野之中。
+重归孤身一人的他踉跄了几步，随后一头栽倒在黄沙之上，不看左，不看右，亦不看苍穹。脑海中唯一剩下的念头便是：“该死的老婆子！”他翻来覆去反复咒骂着以此自慰，正如诗人所云：
+
+> “仇恨独具之特权，
+> 莫若咒骂祸之源。”
+
+===Original===
+
+As he was thus complaining, behold the very old woman before him! And she wheezed, and croaked, and coughed, and shook herself, and screwed her face into a pleasing pucker, and assumed womanish airs, and swayed herself, like as do the full moons of the harem when the eye of the master is upon them. Having made an end of these prettinesses, she said, in a tone of soft insinuation, “O youth, nephew of the barber, look upon me.”
+Shibli Bagarag knew her voice, and he would not look, thinking, “Oh, what a dreadful old woman is this! just calling on her name in detestation maketh her present to us.” So the old woman, seeing him resolute to shun her, leaned to him, and put one hand to her dress, and squatted beside him, and said, “O youth, thou hast been thwacked!”
+He groaned, lifting not his face, nor saying aught. Then said she, “Art thou truly in search of great things, O youth?”
+Still he groaned, answering no syllable. And she continued, “ ’Tis surely in sweet friendliness I ask. Art thou not a fair youth, one to entice a damsel to perfect friendliness?”
+Louder yet did he groan at her words, thinking, “A damsel, verily!” So the old woman said, “I wot thou art angry with me; but now look up, O nephew of the barber! no time for vexation. What says the poet?﻿—
+
+> “ ‘Cares the warrior for his wounds
+
+When the steed in battle bounds?’
+
+“Moreover:
+
+> “ ‘Let him who grasps the crown strip not for shame,
+
+Lest he expose what gain’d it blow and maim!’
+
+===Chinese===
+
+正当他如此悲愤埋怨之际，看哪，那个老妪竟赫然立在他眼前！只见她喘着粗气，哑声咳嗽，浑身颤巍巍抖动，把那张褶子脸挤出一抹自以为讨喜的媚笑，端起一副女儿家的娇态，扭动着腰肢，恰若后宫中承蒙主人眷顾顾盼生姿的绝色明月。待她摆完这番娇媚姿态，以极尽温柔娇嗔的嗓音说道：“少年啊，理发师的侄儿，瞧瞧我吧。”
+希布利·巴加拉格一听这嗓音便知是谁，根本不愿抬头，心想：“噢，这是何等阴魂不散的可怖老妪！单是在心底愤恨念及她的名号，她便立时现身眼前。”老妪见他决意不肯看她，便凑上前去，一手提了提衣角，蹲伏在他身旁，说道：“少年啊，你挨了痛打啦！”
+他痛苦呻吟着，头也不抬，一声不吭。老妪接着道：“少年啊，你当真是在求索旷世大业吗？”
+他依然唯有呻吟，半个字也不答。她继续道：“我好心好意相问。你难道不是个俊美少年，足以引得佳人萌生万般柔情吗？”
+听到这话，他呻吟得越发响亮，暗忖：“佳人，亏她说得出口！”老妪道：“我知道你正生我的气；但且抬起头来吧，理发师的侄儿！如今可不是赌气懊恼的时候。正如诗人所云：
+
+> ‘战马扬蹄战阵跃，
+> 勇士岂顾皮肉创？’
+
+“况且古人亦云：
+
+> ‘凡欲夺冠登极者，莫因羞耻卸甲裳，
+> 恐将创伤残破躯，显露人前惹耻伤！’
+
+===Original===
+
+“So be it with thee and thy thwacking, O foolish youth! Hide it from thyself, thou silly one! What! thou hast been thwacked, and refusest the fruit of it﻿—which is resoluteness, strength of mind, sternness in pursuit of the object!”
+Then she softened her tone to persuasiveness, saying, “ ’Twas written I should be the head of thy fortune, O Shibli Bagarag! and thou’lt be enviable among men by my aid, so look upon me, and (for I know thee famished) thou shalt presently be supplied with viands and bright wines and sweetmeats, delicacies to cheer thee.”
+Now, the promise of food and provision was powerful with Shibli Bagarag, and he looked up gloomily. And the old woman smiled archly at him, and wriggled in her seat like a dusty worm, and said, “Dost thou find me charming, thou fair youth?”
+He was nigh laughing in her face, but restrained himself to reply, “Thou art that thou art!”
+Said she, “Not so, but that I shall be.” Then she said, “O youth, pay me now a compliment!”
+Shibli Bagarag was at a loss what further to say to the old woman, for his heart cursed her for her persecutions, and ridiculed her for her vanities. At last he bethought himself of the saying of the poet, truly the offspring of fine wit, where he says:
+
+> “Expect no flatteries from me,
+
+While I am empty of good things;
+
+I’ll call thee fair, and I’ll agree
+
+Thou boldest Love in silken strings,
+
+When thou hast primed me from thy plenteous store!
+
+But, oh! till then a clod am I:
+
+No seed within to throw up flowers:
+
+All’s drouthy to the fountain dry:
+
+To empty stomachs Nature lowers:
+
+The lake was full where heaven look’d fair of yore!”
+
+===Chinese===
+
+“你挨的这顿乱杖亦是同理，愚笨的少年啊！休要将它挂在心头，痴顽之人！怎么！你挨了一顿皮肉痛打，难道竟要拒绝它结出的善果——那便是坚韧的心志、刚毅的魄力，以及誓达目的的决绝之勇！”
+随后她将语调放得极尽温存诱惑，劝道：“宿命早有注定，我将成为你飞黄腾达的引路源头，希布利·巴加拉格！得我相助，你必成为天下男儿钦羡的大英雄；所以抬起头来看看我吧，（我深知你已饥肠辘辘）我立刻便为你奉上美馔佳肴、清澈美酒与精美蜜饯，用各色美味抚慰你的饥肠。”
+美酒佳肴的许诺对希布利·巴加拉格而言具有无法抗拒的魔力，他神色阴郁地抬起了头。老妪朝他俏皮一笑，在地上扭动着身躯宛若一条满身泥尘的蚯蚓，娇声问道：“俊俏的少年郎，你觉得我可算迷人动人？”
+他险些当场笑出声来，但勉强按捺住自己答道：“你本是何模样，便是何模样！”
+她道：“非也，我乃是我未来之模样。”接着她又道：“少年啊，快赞美我两句吧！”
+希布利·巴加拉格一时语塞，不知该如何应对这老妪，皆因他心底既怨恨她的连番捉弄，又鄙夷她的自作多情与虚荣。终于，他忆起了诗人巧夺天工的传世名句，诗云：
+
+> “休指望我口吐逢迎，
+> 当我腹中空空如也；
+> 待你以丰盛珍馐填饱我肠，
+> 我自赞你貌若天仙，
+> 叹你以柔情丝绦执掌爱火！
+> 噢！在此之前我不过是一块顽石：
+> 体内并无破土绽花的生机；
+> 泉眼干涸之处万物焦渴：
+> 饥肠辘辘前大自然亦为之垂首：
+> 唯有蓄满春水之湖，昔日方倒映晴空万里！”
+
+===Original===
+
+So, when he had spoken that, the old woman laughed and exclaimed, “Thou art apt! it is well said! Surely I excuse thee till that time! Now listen! ’Tis written we work together, and I know it by divination. Have I not known thee wandering, and on thy way to this city of Shagpat, where thou’lt some day sit throned? Now I propose to thee this﻿—and ’tis an excellent proposal﻿—that I lead thee to great things, and make thee glorious, a sitter in high seats, Master of an Event?”
+Cried he, “A proposal honourable to thee, and pleasant in the ear.”
+She added, “Provided thou marry me in sweet marriage.”
+Thereat he stared on vacancy with a serious eye, and he could scarce credit her earnestness, but she repeated the same. So presently he thought, “This old hag appeareth deep in the fountain of events, and she will be a right arm to me in the mastering of one, a torch in darkness, seeing there is wisdom in her as well as wickedness. The thwackings?﻿—sad was their taste, but they’re in the road leading to greatness, and I cannot say she put me out of that road in putting me where they were. Her age?﻿—shall I complain of that when it is a sign she goeth shortly altogether?”
+As he was thus debating he regarded the old woman stealthily, and she was in agitation, so that her joints creaked like forest branches in a wind, and the puckers of her visage moved as do billows of the sea to and fro, and the anticipations of a fair young bride are not more eager than what was visible in the old woman. Wheedlingly she looked at him, and shaped her mouth like a bird’s bill to soften it; and she drew together her dress, to give herself the look of slimness, using all fascinations. He thought, “ ’Tis a wondrous old woman! Marriage would seem a thing of moment to her, yet is the profit with me, and I’ll agree to it.” So he said, “ ’Tis a pact between us, O old woman!”
+Now, the eyes of the old woman brightened when she heard him, and were as the eyes of a falcon that eyeth game, hungry with red fire, and she looked brisk with impatience, laughing a low laugh and saying, “O youth, I must claim of thee, as is usual in such cases, the kiss of contract.”
+So Shibli Bagarag was mindful of what is written,
+
+> “If thou wouldst take the great leap, be ready for the little jump,”
+
+===Chinese===
+
+听完这番诗句，老妪放声大笑高呼道：“你委实机敏！说得好极！在饱餐之前我权且宽宥你！如今且听好！冥冥中自有天数注定你我共谋大业，我凭占卜洞悉无遗。我岂会不知你正四处漂泊，正前往这座沙格帕特城，而有朝一日你将在此君临天下、端坐宝座？如今我向你提出这一提议——端的是绝妙之策——由我引你成就旷世伟业，教你荣光万丈，高居庙堂之巅，成为命定大事的主宰（Master of an Event）？”
+他高呼道：“这提议于你体面，于我听来亦极其悦耳。”
+她补充道：“前提是你须与我结为连理，共缔良缘。”
+听到这里，希布利·巴加拉格神色肃然，呆呆凝视着虚空，几乎不敢相信她是认真的，可老妪言之凿凿再次重申。不多时他暗忖：“这老太婆似乎深谙天机大势，若要降伏宿命，她定能成为我的左膀右臂，成为黑暗中的指路明灯，毕竟她既有机巧亦兼具智慧。至于挨的那两顿乱杖？——滋味固然凄惨，但这本就是通往伟业的必由之路，也不能全怪她将我引到了挨打之地。至于她的年岁？——她这把风烛残年的年纪，岂不正预示着她不久便要归天了吗，我又有何可抱怨的？”
+正当他心中反复盘算之际，他偷偷打量了老妪一眼，只见她激动得浑身发抖，关节如狂风中的枯木树枝般嘎吱作响，脸上的层层褶皱如海浪般此起彼伏，一个如花似玉的年轻新娘对大婚的期盼，也绝不会比这老妪流露出的狂热更为急切。她媚态横生凝望着他，噘起嘴唇如鸟喙般装出娇柔温存之态；紧紧收拢衣衫以显出身段的窈窕，用尽了百般风情。他暗想：“这真是一个奇绝的老婆子！成亲在她眼中似乎重如泰山，可得利的分明是我，我便应允了吧。”于是他道：“一言为定，老婆子！”
+听闻此言，老妪双眸顿时神采大放，宛若盯上猎物的猎鹰之眸，燃烧着贪婪的赤红欲火；她显得迫不及待、急切万分，低笑一声说道：“少年啊，按凡间常礼，我须向你讨要一记定亲之吻。”
+希布利·巴加拉格深知古训所言：
+
+> “若欲纵身跨万丈，
+> 且须先做小跳跃，”
+
+===Original===
+
+and he stretched out his mouth to the forehead of the old woman. When he had done so, it was as though she had been illuminated, as when light is put in the hollow of a pumpkin. Then said she, “This is well! this is a fair beginning! Now look, for thy fortune will of a surety follow. Call me now sweet bride, and knocker at the threshold of hearts!”
+So Shibli Bagarag sighed, and called her this, and he said, “Forget not my condition, O old woman, and that I am nigh famished.”
+Upon that she nodded gravely, and arose and shook her garments together, and beckoned for Shibli Bagarag to follow her; and the two passed through the gates of the city, and held on together through divers streets and thoroughfares till they came before the doors of a palace with a pillared entrance; and the old woman passed through the doors of the palace as one familiar to them, and lo! they were in a lofty court, built all of marble, and in the middle of it a fountain playing, splashing silvery. Shibli Bagarag would have halted here to breathe the cool refreshingness of the air, but the old woman would not; and she hurried on even to the opening of a spacious hall, and in it slaves in circle round a raised seat, where sat one that was their lord, and it was the Chief Vizier of the King.
+Then the old woman turned round sharply to Shibli Bagarag, and said, “How of thy tackle, O my betrothed?”
+He answered, “The edge is keen, the hand ready.”
+Then said she, “ ’Tis well.”
+So the old woman put her two hands on the shoulders of Shibli Bagarag, saying, “Make thy reverence to him on the raised seat; have faith in thy tackle and in me. Renounce not either, whatsoever ensueth. Be not abashed, O my bridegroom to be!”
+Thereupon she thrust him in; and Shibli Bagarag was abashed, and played foolishly with his fingers, knowing not what to do. So when the Chief Vizier saw him he cried out, “Who art thou, and what wantest thou?”
+Now, the back of Shibli Bagarag tingled when he heard the Vizier’s voice, and he said, “I am, O man of exalted condition, he whom men know as Shibli Bagarag, nephew to Baba Mustapha, the renowned of Shiraz; myself barber likewise, proud of my art, prepared to exercise it.”
+Then said the Chief Vizier, “This even to our faces! Wonderful is the audacity of impudence! Know, O nephew of the barber, thou art among them that honour not thy art.
+
+===Chinese===
+
+于是他凑过嘴去，在老妪的额头上吻了一记。就在他吻下的一刹那，老妪周身仿佛被点亮了一般，宛如在掏空的南瓜腹中点燃了一盏明灯。接着她喜道：“甚好！这当真是绝妙的开端！且瞧着吧，你的大运必将接踵而至。如今且尊称我一声娇俏的新娘、扣响心扉之人吧！”
+希布利·巴加拉格不由长叹一声，依言如此称呼了她，随后道：“老婆子，可切莫忘了我的处境，我如今可是饿得前胸贴后背了。”
+老妪庄重地点了点头，翻身站起，抖了抖身上的衣衫，向希布利·巴加拉格招手示意随她前行；二人穿过城门，并肩穿行过一条条纵横交错的街巷大道，直至来到一座立柱门楼的巍峨王府门前；老妪轻车熟路迈入王府大门，瞧啊！他们置身于一座全由纯白大理石筑起的巍峨庭院之中，庭院正中央的一座喷泉正喷涌着银花碎玉。希布利·巴加拉格本欲停下脚步深吸一口清凉宜人的空气，老妪却不容他停留；她一路催促疾行，径直来到一座宽敞大殿的门前，只见殿内奴仆成群，团团环侍在一座高台宝座周围，宝座上端坐着他们的主人，正是国王的首席宰相（Chief Vizier）。
+老妪猛然转过身来对着希布利·巴加拉格说道：“你的理发器械如今可还趁手，我的未婚夫？”
+他答道：“锋刃极其锋利，双手早已备好。”
+她道：“甚好。”
+老妪将双手搭在希布利·巴加拉格的肩头，叮嘱道：“向高台上的大人行礼；坚信你的器械，坚信于我。无论接踵而至发生何事，绝不可放弃其中任何一样。切莫惊慌失措，我未来的夫君啊！”
+言罢，她猛力将他推入殿中；希布利·巴加拉格羞怯窘迫，两手局促不安地搓弄着手指，不知所措。首席宰相一见他，便厉声喝问：“你是何人，有何企图？”
+希布利·巴加拉格一听这声音，后背顿时火辣辣地发麻，他答道：“尊贵的大人，在下便是人称希布利·巴加拉格之人，乃是设拉子大名鼎鼎的巴巴·穆斯塔法的侄儿；我自己亦是一名理发师，深以为手艺自豪，时刻准备施展技艺。”
+首席宰相怒道：“竟敢当着本官的面口出狂言！当真狂妄嚣张至极！理发师的侄儿，可知你如今置身于视你的手艺如粪土之人面前。
+
+===Original===
+
+Is it not written, ‘For one thing thou shalt be crowned here, for that thing be thwacked there?’ So also it is written, ‘The tongue of the insolent one is a lash and a perpetual castigation to him.’ And it is written, O Shibli Bagarag, that I reap honour from thee, and there is no help but that thou be made an example of.”
+So the Chief Vizier uttered command, and Shibli Bagarag was ware of the power of five slaves upon him; and they seized him familiarly, and placed him in position, and made ready his clothing for the reception of fifty other thwacks with a thong, each several thwack coming down on him with a hiss, as it were a serpent, and with a smack, as it were the mouth of satisfaction; and the people assembled extolled the Chief Vizier, saying, “Well and valiantly done, O stay of the State! and suchlike to the accursed race of barbers.”
+Now, when they had passed before the Chief Vizier and departed, lo! he fell to laughing violently, so that his hair was agitated and was as a sand-cloud over him, and his countenance behind it was as the sun of the desert reflected ripplingly on the waters of a bubbling spring, for it had the aspect of merriness; and the Chief Vizier exclaimed, “O Shibli Bagarag, have I not made fair show?”
+And Shibli Bagarag said, “Excellent fair show, O mighty one!” Yet knew he not in what, but he was abject by reason of the thwacks.
+So the Vizier said, “Thou lookest lean, even as one to whom Fortune oweth a long debt. Tell me now of thy barbercraft: perchance thy gain will be great thereby?”
+And Shibli Bagarag answered, “My gain has been great, O eminent in rank, but of evil quality, and I am content not to increase it.” And he broke forth into lamentations, crying in excellent verse:﻿—
+
+> “Why am I thus the sport of all﻿—
+
+A thing Fate knocketh like a ball
+
+From point to point of evil chance,
+
+Even as the sneer of Circumstance?
+
+While thirsting for the highest fame,
+
+I hunger like the lowest beast:
+
+To be the first of men I aim
+
+And find myself the least.”
+
+===Chinese===
+
+“经文上难道未曾写明：‘在此地教你加冕受尊之事，在彼处必教你饱尝乱杖鞭笞’？经书亦云：‘狂悖狂徒之长舌，乃其招致鞭挞笞楚之根由。’经文更曾注定，希布利·巴加拉格啊，我当从你身上获取功勋荣光，如今非拿你杀一儆百以儆效尤不可。”
+首席宰相一声令下，希布利·巴加拉格再度领教了五名奴仆（five slaves）的通天蛮力；他们熟门熟路将他一把按倒在地，剥开他的衣衫，准备让他再领教另外五十下皮鞭（fifty other thwacks with a thong）；每一鞭抽落下来皆带着毒蛇吐信般的凄厉呼啸，伴随着大功告成般的脆响；聚拢在大殿周遭的众人齐声盛赞首席宰相，高呼道：“大人打得好！真乃社稷砥柱！对待该死的理发师一脉就该如此严惩不贷。”
+待群仆在首席宰相御前退散离去之后，看哪！宰相突然放声狂笑起来，直笑得须发剧烈抖动，如一片沙尘暴将他笼罩，在狂乱须发后方的那张面孔，恰似映照在汩汩泉水倒影中的大漠旭日，洋溢着难以自禁的欢快；首席宰相高声喊道：“希布利·巴加拉格，我方才这出戏演得如何？”
+希布利·巴加拉格答道：“大人演得惟妙惟肖，威武非凡！”可他浑然不知妙在何处，只觉得挨了这顿痛打后整个人低贱到了尘埃里。
+宰相说道：“你瞧来面黄肌瘦，倒像个时运欠他一笔巨债的倒霉鬼。如今同我细细讲讲你的理发绝艺吧：兴许借此你能发一笔大财呢？”
+希布利·巴加拉格答道：“位高权重的大人啊，我得的‘进益’早已满坑满谷，只可惜全是皮肉受苦的晦气进益，我可不敢再多求半点了。”说罢他捶胸顿足，以绝妙的诗句悲叹道：
+
+> “我何以沦为万众笑柄——
+> 命运将我当球肆意踢打，
+> 在厄运深渊中滚落辗转，
+> 沦为世道讥诮的玩物？
+> 渴盼名扬天下之日，
+> 饥肠辘辘如低贱牲畜：
+> 志在问鼎人上之人，
+> 暮然回首身卑如泥。”
+
+===Original===
+
+Now, the Vizier delayed not when he heard this to have a fair supply set before Shibli Bagarag, and meats dressed in divers fashions, spiced, and coloured, and with herbs, and wines in golden goblets, and slaves in attendance. So Shibli Bagarag ate and drank, and presently his soul arose from its prostration, and he cried, “*Wullahy!* the head cook of King Shamshureen could have worked no better as regards the restorative process.”
+Then said the Chief Vizier, “O Shibli Bagarag, where now is thy tackle?”
+And Shibli Bagarag winked and nodded and turned his head in the manner of the knowing ones, and he recited the verse:
+
+> “ ’Tis well that we are sometimes circumspect,
+
+And hold ourselves in witless ways deterred:
+
+One thwacking made me seriously reflect;
+
+A *second* turned the cream of love to curd:
+
+Most surely that profession I reject
+
+Before the fear of a prospective *third*.”
+
+So the Vizier said, “ ’Tis well, thou turnest verse neatly.” And he exclaimed extemporaneously:
+
+> “If thou wouldst have thy achievement as high
+
+As the wings of Ambition can fly:
+
+If thou the clear summit of hope wouldst attain,
+
+And not have thy labour in vain;
+
+Be steadfast in that which impell’d, for the peace
+
+Of earth he who leaves must have trust:
+
+He is safe while he soars, but when faith shall cease,
+
+Desponding he drops to the dust.”
+
+Then said he, “Fear no further thwacking, but honour and prosperity in the place of it. What says the poet?﻿—
+
+> “ ‘We faint, when for the fire
+
+There needs one spark;
+
+We droop, when our desire
+
+Is near its mark.’
+
+===Chinese===
+
+宰相闻听此言，毫不迟疑，立时命人备下一桌丰盛至极的筵席呈在希布利·巴加拉格面前，各色烹调考究的肉食，拌着香料、缀着鲜艳佐料与香草，金樽中注满了美酒，奴仆在侧侍奉。希布利·巴加拉格大快朵颐、痛饮美酒，不多时神魂便自颓丧中重新振作，他高呼道：“凭安拉起誓（Wullahy）！论起起死回生抚慰肚肠的手段，纵是沙姆舒林国王（King Shamshureen）的御厨总管亦莫过于此了。”
+首席宰相随即问道：“希布利·巴加拉格，你的理发器械如今安在？”
+希布利·巴加拉格连连眨眼点头，学着聪明人的模样摇晃着脑门，吟诵诗句道：
+
+> “世人偶怀审慎心，实乃明智之举，
+> 免教自身在愚妄歧途上越陷越深：
+> 一遭痛打教我闭门苦苦思过；
+> 二遭毒打将恩爱情分化作齑粉：
+> 面对恐将临头的第三遭痛打，
+> 我定当将这理发行当弃若敝屣。”
+
+宰相笑道：“好极，你的诗韵编排得颇为精巧。”随后他即兴赋诗道：
+
+> “若欲功成凌绝顶，
+> 齐肩雄心展翅飞；
+> 若欲登临希望峰，
+> 不教平生心血亏；
+> 当怀初心志莫移，
+> 弃绝安逸须信纯：
+> 展翅翱翔保平安，
+> 信念若熄堕红尘。”
+
+随后宰相道：“休要再惧怕任何皮鞭之苦，取而代之的必将是无上荣光与富贵。正如诗人所云：
+
+> ‘当烈火仅需一点火星，
+> 人往往心力交瘁；
+> 当宏愿已近在咫尺，
+> 人往往意兴阑珊。’
+
+===Original===
+
+“How near to it art thou, O Shibli Bagarag! Know, then, that among this people there is great reverence for the growing of hair, and he that is hairiest is honoured most, wherefore are barbers creatures of especial abhorrence, and of a surety flourish not. And so it is that I owe my station to the esteem I profess for the cultivation of hair, and to my persecution of the clippers of it. And in this kingdom is no one that beareth such a crop as I, saving one, a clothier, an accursed one!﻿—and may a blight fall upon him for his vanity and his affectation of solemn priestliness, and his lolling in his shopfront to be admired and marvelled at by the people. So this fellow I would disgrace and bring to scorn﻿—this Shagpat! for he is mine enemy, and the eye of the King my master is on him. Now I conceive thy assistance in this matter, Shibli Bagarag﻿—thou, a barber.”
+When Shibli Bagarag heard mention of Shagpat, and the desire for vengeance in the Vizier, he was as a new man, and he smelt the sweetness of his own revenge as a vulture smelleth the carrion from afar, and he said, “I am thy servant, thy slave, O Vizier!” Then smiled he as to his own soul, and he exclaimed, “On my head be it!”
+And it was to him as when sudden gusts of perfume from garden roses of the valley meet the traveller’s nostril on the hill that overlooketh the valley, filling him with ecstasy and newness of life, delicate visions. And he cried, “*Wullahy!* this is fair; this is well! I am he that was appointed to do thy work, O man in office! What says the poet?﻿—
+
+> “ ‘The destined hand doth strike the fated blow:
+
+Surely the arrow’s fitted to the bow!’
+
+“And he says:
+
+> “ ‘The feathered seed for the wind delayeth,
+
+The wind above the garden swayeth,
+
+The garden of its burden knoweth,
+
+The burden falleth, sinketh, soweth.’ ”
+
+So the Vizier chuckled and nodded, saying, “Right, right! aptly spoken, O youth of favour! ’Tis even so, and there is wisdom in what is written:
+
+> “ ‘Chance is a poor knave;
+
+Its own sad slave;
+
+Two meet that were to meet:
+
+Life’s no cheat.’ ”
+
+===Chinese===
+
+“你离那大业已是何其之近啊，希布利·巴加拉格！须知此地百姓对蓄发生长怀有极大的崇敬，谁的发量最盛，谁便得享至高尊崇，正因如此，理发师成了人见人嫌的厌物，绝无容身之地。而我之所以能官居宰相高位，全赖我对蓄发风尚的狂热推崇，以及对剪须剃发之流的残酷迫害。在这座王国之中，除却一人之外，再无人能蓄出如我这般繁茂的长发，那人乃是个布商，一个该死的恶棍！——愿天降灾祸严惩他的虚荣自负与伪装圣者的道貌岸然，以及整日仰卧在自家铺前诱引百姓顶礼膜拜的无耻行径。我定要让这厮身败名裂、沦为万人笑柄——那厮正是沙格帕特！他乃是我的宿敌，而我的主子国王如今已对他青眼有加。在这桩大事上，希布利·巴加拉格，我正需依仗你的鼎力相助——凭你理发师的身份。”
+希布利·巴加拉格一听提及沙格帕特之名，得知宰相复仇的宏愿，整个人顿时精神焕发宛若新生，他嗅到了属于自己复仇的甘美滋味，恰似秃鹫自千里之外嗅到了腐肉的腥甜，他说道：“在下愿效犬马之劳，全凭宰相大人差遣！”随后他心花怒放，暗自窃喜，高声宣告：“凡事皆包在我身上！”
+此时此刻，他只觉得仿佛旅人伫立在俯瞰山谷的高崖之上，山谷花园中突如其来的一阵玫瑰幽香扑鼻而来，令他神魂颠倒、重获新生，眼前浮现出无限美妙的幻象。他高呼道：“凭安拉起誓（Wullahy）！妙哉，善哉！我正是命中注定替大人成就伟业之人，当权的大人啊！正如诗人所言：
+
+> ‘宿命之手必挥命定之击：
+> 离弦之箭早已搭上坚弓！’
+
+“诗人亦云：
+
+> ‘带羽之种静候清风起，
+> 狂风徐徐拂过花园际，
+> 花园明晓自身之所承，
+> 重负落定破土根芽生。’”
+
+宰相咯咯轻笑连连点头，道：“不错，不错！讲得极妙，深得我心的青年啊！事实正是如此，古书所载自有一番大智慧：
+
+> ‘机运本是可怜汉；
+> 自身悲苦为奴绊；
+> 注定相逢终聚首：
+> 人生绝无虚妄诞。’”
+
+===Original===
+
+Upon that he cried, “First let us have with us the Eclipser of Reason, and take counsel with her, as is my custom.”
+Now, the Vizier made signal to a slave in attendance, and the slave departed from the hall, and the Vizier led Shibli Bagarag into a closer chamber, which had a smooth floor of inlaid silver and silken hangings, the windows looking forth on the gardens of the palace and its fountains and cool recesses of shade and temperate sweetness. While they sat there conversing in this metre and that, measuring quotations, lo! the old woman, the affianced of Shibli Bagarag﻿—and she sumptuously arrayed, in perfect queenliness, her head bound in a circlet of gems and gold, her figure lustrous with a full robe of flowing crimson silk; and she wore slippers embroidered with golden traceries, and round her waist a girdle flashing with jewels, so that to look on she was as a long falling water in the last bright slant of the sun. Her hair hung disarranged, and spread in a scattered fashion off her shoulders; and she was younger by many moons, her brow smooth where Shibli Bagarag had given the kiss of contract, her hand soft and white where he had taken it. Shibli Bagarag was smitten with astonishment at sight of her, and he thought, “Surely the aspect of this old woman would realise the story of Bhanavar the Beautiful; and it is a story marvellous to think of; yet how great is the likeness between Bhanavar and this old woman that groweth younger!”
+And he thought again, “What if the story of Bhanavar be a true one; this old woman such as she﻿—no other?”
+So, while he considered her, the Vizier exclaimed, “Is she not fair﻿—my daughter?”
+And the youth answered, “She is, O Vizier, that she is!”
+But the Vizier cried, “Nay, by Allah! she is that she will be.” And the Vizier said, “ ’Tis she that is my daughter; tell me thy thought of her, as thou thinkest it.”
+And Shibli Bagarag replied, “O Vizier, my thought of her is, she seemeth indeed as Bhanavar the Beautiful﻿—no other.”
+Then the Vizier and the Eclipser of Reason exclaimed together, “How of Bhanavar and her story, O youth? We listen!”
+So Shibli Bagarag leaned slightly on a cushion of a couch, and narrated as followeth.
+
+===Chinese===
+
+随后宰相高声唤道：“且让我们召来倾国倾城之女（the Eclipser of Reason），按我的惯例同她从长计议。”
+宰相向随侍的奴仆打了个手势，奴仆领命退下大殿，宰相引着希布利·巴加拉格步入一间更为幽静的内室，室内铺着嵌银的平滑地板，悬挂着道道丝帷，窗外正对着王府的园林、喷泉以及清凉怡人的林荫幽境。正当二人对坐畅谈、以各种诗韵切磋酬唱之际，看哪！希布利·巴加拉格订亲的老妪步入室中——她身披极其奢华的盛装，具足女王般的威仪，头上戴着金丝缠绕宝石的头冠，身着一袭泛着流光溢彩的猩红丝绸长袍；脚踏绣着金纹的绣履，腰间系着一条镶嵌各色闪烁宝石的玉带，望之恰若落日斜阳最后一抹余晖下倾泻而下的长长瀑布。她的秀发略显凌乱，随意披散在香肩两侧；整个人比先前年轻了许多岁月，希布利·巴加拉格落下定亲之吻的额头平滑无皱，他执过的手掌亦雪白娇嫩。希布利·巴加拉格目睹此景惊骇万分，暗想：“这老妪的模样真能印证绝代佳人巴纳瓦尔（Bhanavar the Beautiful）的传奇故事；回想起来那当真是一段匪夷所思的传说；可巴纳瓦尔与眼前这越活越年轻的老妇人何其相似！”
+他又暗忖：“倘若巴纳瓦尔的故事千真万确，眼前这老妪便是她本人，绝无二致呢？”
+正当他反复端详之际，宰相高声问道：“令媛生得美貌吗？”
+青年答道：“回禀大人，她本是何模样，便是何模样！”
+宰相却大笑道：“非也，指着安拉起誓！她乃是她未来之模样。”接着宰相道：“她便是在下的女儿；如实告知我你对她的评价。”
+希布利·巴加拉格答道：“大人，在下以为，她委实与绝代佳人巴纳瓦尔毫无二致。”
+宰相与倾国倾城之女异口同声惊呼道：“巴纳瓦尔与她的传奇究竟是何因由，少年啊？我们洗耳恭听！”
+于是希布利·巴加拉格斜倚在软榻的靠垫上，娓娓道来下文所述的传奇。
 
 ## And This Is the Story of Bhanavar the Beautiful / 绝色巴娜娃的故事
 ===Original===
@@ -2782,6 +3178,1153 @@ Mashalleed gazed upon the head of Bhanavar and sighed, for death had made the he
 于是趁国王尚未恢复发号施令的威严，她迅速拉着他逃离王殿；然而此时万能之主的震怒已然降临在她与他的头上！群蛇飞遁之后不足一个时辰，马沙利德的奴隶与将士便将两颗头颅呈献于国王脚下，那正是鲁阿尔克与巴娜娃的首级；他们禀奏道：“伟大的国王啊，我们一路追踪他们至她的寝宫，穿过暗道，进了一座悬着黑幔的幽暗墓室，里面停放着两具尸骸，一具入殓在石墓中，一具暴尸于外，他们正紧紧相拥，我们便在彼处将他们诛杀，当世之王啊！”
 马沙利德凝视着巴娜娃的首级，长叹一声，因死亡令那张面庞重现玄奇绝伦的美态，那是人间从未见过的绝世芳容。
 
+## The Betrothal / 订婚
+===Original===
+
+Now, when Shibli Bagarag had ceased speaking, the Vizier smiled gravely, and shook his beard with satisfaction, and said to the Eclipser of Reason, “What opinest thou of this nephew of the barber, O Noorna bin Noorka?”
+She answered, “O Feshnavat, my father, truly I am content with the bargain of my betrothal. He, *wullahy*, is a fair youth of flowing speech.” Then she said, “Ask thou him what he opineth of me, his betrothed?”
+So the Vizier put that interrogation to Shibli Bagarag, and the youth was in perplexity; thinking, “Is it possible to be joyful in the embrace of one that hath brought thwackings upon us, serious blows?” Thinking, “Yet hath she, when the mood cometh, kindly looks; and I marked her eye dwelling on me admiringly!” And he thought, “Mayhap she that groweth younger and counteth nature backwards, hath a history that would affect me; or, it may be, my kisses﻿—wah! I like not to give them, and it is said,
+
+> “ ‘Love is wither’d by the withered lip’;
+
+“and that,
+
+> “ ‘On bones become too prominent he’ll trip.’
+
+“Yet put the case, that my kisses﻿—I shower them not, Allah the All-Seeing is my witness! and they be given daintily as ’twere to the leaf of a nettle, or over-hot pilau. Yet haply kisses repeated might restore her to a bloom, and it is certain youth is somehow stolen from her, if the Vizier Feshnavat went before her, and his blood be her blood; and he is powerful, she wise. I’ll decide to act the part of a rejoicer, and express of her opinions honeyed to the soul of that sex.”
+Now, while he was thus debating he hung his head, and the Vizier awaited his response, knitting his brows angrily at the delay, and at the last he cried, “What! no answer? how’s this? Shall thy like dare hold debate when questioned of my like? And is my daughter Noorna bin Noorka, thinkest thou, a slave-girl in the market﻿—thou haggling at her price, O thou nephew of the barber?”
+So Shibli Bagarag exclaimed, “O exalted one, bestower of the bride! surely I debated with myself but for appropriate terms; and I delayed to select the metre of the verse fitting my thoughts of her, and my wondrous good fortune, and the honour done me.”
+Then the Vizier, “Let us hear: we listen.”
+And Shibli Bagarag was advised to deal with illustrations in his dilemma, byways of expression, and spake in extemporaneous verse, and with a full voice:
+
+===Chinese===
+
+待希布利·巴加拉格言毕，维齐尔庄重地微微一笑，满面欣慰地抚了抚胡须，对“掩理智者”（Eclipser of Reason）说道：“努尔卡之子努尔娜（Noorna bin Noorka）啊，你对这理发师的侄儿意下如何？”
+她答道：“我的父亲费什纳瓦特啊，我对这桩订婚的约定委实十分满意。指安拉起誓（wullahy），他确是个一表人才、口若悬河的后生。”随后她又道：“你且问问他，对我这位未婚妻作何感想？”
+于是维齐尔便将此言转问希布利·巴加拉格，这少年郎心中不由犯了难；暗忖：“与一个招致我们遭受顿顿棒喝痛击、狠命皮肉之苦的女子相拥，世间真有人能欢喜得起来吗？”转念又想：“然而她心绪转佳之时，神态倒也和蔼可亲；方才我还察觉她眼波流转，满含赞许地凝注着我！”他又思量：“莫非这能返老还童、倒转造化规律之人，当真身负教我动容的隐秘身世？又或者，我的亲吻——哇！我实在不情愿献吻，正如古语所云：
+
+> ‘枯槁之唇凋零爱意’；
+
+又云：
+
+> ‘瘦骨嶙峋终教情郎绊跤。’
+
+“退一步讲，我的亲吻——洞察一切的安拉在上，我绝不会如雨点般滥施！至多蜻蜓点水般碰一碰，好似轻触荨麻叶子，或是刚出锅滚烫的手抓饭（pilau）。不过倘若多吻几次，或许当真能教她重现昔日娇颜；既然维齐尔费什纳瓦特是她的生身之父，其骨血脉脉相承，她的青春定是遭人暗中窃夺；且他权倾朝野，她又智谋无双。我且佯作欣喜若狂之态，吐露出教妇道人家心花怒放的甜言蜜语便是。”
+正当他这般暗自盘算之际，他垂首不语，维齐尔等候他的作答，见他迟迟不语，怒容渐起、眉头紧锁，终于按捺不住喝道：“怎么！毫无作答？成何体统！似你这等微末之流，面对老夫的垂询竟敢迟疑盘算？难道你以为小女努尔卡之子努尔娜是集市上的待售女奴——由得你在这处讨价还价不成，你这理发师的侄儿？”
+希布利·巴加拉格急忙分辩道：“尊贵的大人，赐婚的恩主啊！草民方才只是在心中苦思恰当贴切的辞藻；草民迟疑，全因在推敲最合衬的诗歌韵律，以抒发我对她的由衷仰慕、草民的滔天洪福，以及承蒙垂青的莫大荣宠。”
+维齐尔便道：“那便道来：老夫洗耳恭听。”
+希布利·巴加拉格在两难困境之中急中生智，决定借用喻意与隐晦曲折之辞，朗声即兴赋诗道：
+
+===Original===
+
+> “The pupils of the Sage for living Beauty sought;
+
+And one a Vision clasped, and one a Model wrought.
+
+‘I have it!’ each exclaimed, and rivalry arose:
+
+‘Paint me thy Maid of air!’ ‘Thy Grace of clay disclose.’
+
+‘What! limbs that cannot move!’ ‘What! lips that melt away!’
+
+‘Keep thou thy Maid of air!’ ‘Shroud up thy Grace of clay!’
+
+’Twas thus, contending hot, they went before the Sage,
+
+And knelt at the wise wells of cold ascetic age.
+
+‘The fairest of the twain, O father, thou record:’
+
+He answered, ‘Fairest she who’s likest to her lord.’
+
+Said they, ‘What fairer thing matched with them might prevail?’
+
+The Sage austerely smiled, and said, ‘Yon monkey’s tail.’
+> ’Tis left for after-time his wisdom to declare:
+
+That’s loveliest we best love, and to ourselves compare.
+
+Yet lovelier than all hands shape or fancies build,
+
+The meanest thing of Earth God with his fire hath filled.”
+
+Now, when Shibli Bagarag ceased, Noorna bin Noorka cried, “Enough, O wondrous turner of verse, thou that art honest!” And she laughed loudly, rustling like a bag of shavings, and rolling in her laughter.
+Then said she, “O my betrothed, is not the thing thou wouldst say no other than﻿—
+
+> “ ‘Each to his mind doth the fairest enfold,
+
+For broken long since was Beauty’s mould’;
+
+“and, ‘Thou that art old, withered, I cannot flatter thee, as I can in no way pay compliments to the monkey’s tail of high design; nevertheless the Sage would do thee honour’? So read I thy illustration, O keen of wit! and thou art forgiven its boldness, my betrothed﻿—*Wullahy!* utterly so.”
+Now, the youth was abashed at her discernment, and the kindliness of her manner won him to say:
+
+> “There’s many a flower of sweetness, there’s many a gem of Earth
+
+Would thrill with bliss our being, could we perceive its worth.
+
+O beauteous is creation, in fashion and device!
+
+If I have fail’d to think thee fair, ’tis blindness is my vice.”
+
+And she answered him:
+
+> “I’ve proved thy wit and power of verse,
+
+That is at will diffuse and terse:
+
+Lest thou commence to lie﻿—be dumb!
+
+I am content: the time will come!”
+
+===Chinese===
+
+> “智者门徒苦求人间绝色容颜；
+
+一人拥抱虚幻幻影，一人雕琢泥塑陶件。
+
+‘我得真谛！’二人齐呼，争端遂起连绵：
+
+‘且画出你凌虚仙子！’‘且亮出你黏土姝媛！’
+
+‘荒唐！僵木肢体何能动弹！’‘可笑！融化双唇怎堪留恋！’
+
+‘且守你凌虚仙子！’‘快遮你黏土姝媛！’
+
+如是争执难解，双双拜伏智者座前，
+
+跪求清冷苦修长者之甘泉箴言。
+
+‘二者何者绝美，长者且明断其端：’
+
+智者答曰：‘酷肖其主者，方为绝艳。’
+
+门徒复问：‘若与二者相比，何物更胜一筹？’
+
+智者肃穆冷笑，道：‘那处猕猴之尾。’
+> 遗训留待后世方显明哲真章：
+
+至爱之物即为至美，皆因自照其貌。
+
+然纵倾尽人工巧构与幻思妙想，
+
+大地至微凡物，若蒙真主神火点化，方为无双。”
+
+希布利·巴加拉格刚一念罢，努尔卡之子努尔娜失声大喊道：“好啦，巧舌如簧、实话实说的弄诗郎啊！”她放声大笑起来，笑声沙沙作响犹如一麻袋木刨花被大力晃动，笑得前仰后合。
+随后她说道：“我的未婚夫啊，你言下之意难道不正是——
+
+> ‘人人心中自拥绝代之容，
+
+皆因绝色之模具早碎无踪’；
+
+又道，‘你这容颜枯槁的老妪，我实难违心逢迎，便如我断不敢对玄妙高深的猕猴尾巴赞不绝口一般；然而长者自会赐你体面’？聪敏的郎君啊，我便这般拆解了你的譬喻！我完全赦免了你的狂妄无礼，我的未婚夫——指安拉起誓（Wullahy），分毫不怪罪于你。”
+这少年郎见她洞若观火，不由羞惭满面，而她那宽宏和蔼的态度更教他由衷赞叹道：
+
+> “世间多少甜美繁花，尘寰多少莹润宝玉，
+
+我等若识其真正价值，必教身心欢颤如醉。
+
+造化之精巧神工，何其瑰丽万千！
+
+若我不曾识你绝美，只因盲目乃我恶癖。”
+
+她便应声道：
+
+> “我已领教你的才情与诗作，
+
+或洋洋洒洒，或洗练警策：
+
+免得你开始口吐虚妄——且请噤声！
+
+我已知足：良辰终将来临！”
+
+===Original===
+
+Then she said to the Vizier Feshnavat, “O my father, there is all in this youth, the nephew of the barber, that’s desirable for the undertaking; and his feet will be on a level with the task we propose for him, he the height of man above it. ’Tis clear that vanity will trip him, but honesty is a strong upholder; and he is one that hath the spirit of enterprise and the mask of dissimulation: gratitude I observe in him; and it is as I thought when I came upon him on the sand-hill outside the city, that his star is clearly in a web with our star, he destined for the Shaving of Shagpat.”
+So the Vizier replied, “He hath had thwackings, yet is he not deterred from making further attempt on Shagpat. I think well of him, and I augur hopefully. *Wullahy!* the Qadi shall be sent for; I can sleep in his secrecy; and he shall perform the ceremonies of betrothal, even now and where we sit, and it shall be for him to write the terms of contract: so shall we bind the youth firmly to us, and he will be one of us as we are, devoted to the undertaking by three bonds﻿—the bond of vengeance, the bond of ambition, and that of love.”
+Now, so it was that the Vizier despatched a summons for the attendance of the Qadi, and he came and performed between Shibli Bagarag and Noorna bin Noorka ceremonies of betrothal, and wrote terms of contract; and they were witnessed duly by the legal number of witnesses, and so worded that he had no claim on her as wife till such time as the Event to which he bound himself was mastered. Then the fees being paid, and compliments interchanged, the Vizier exclaimed, “Be ye happy! and let the weak cling to the strong; and be ye two to one in this world, and no split halves that betray division and stick not together when the gum is heated.” Then he made a sign to the Qadi and them that had witnessed the contract to follow him, leaving the betrothed ones to their own company.
+So when they were alone Noorna gazed on the youth wistfully, and said in a soft tone, “Thou art dazed with the adventure, O youth! Surely there is one kiss owing me: art thou willing? Am I reduced to beg it of thee? Or dream’st thou?”
+He lifted his head and replied, “Even so.”
+Thereat he stood up languidly, and went to her and kissed her.
+
+===Chinese===
+
+随后她对维齐尔费什纳瓦特说道：“我的父亲啊，在这位理发师侄儿的身上，凡成大事所必备之质应有尽有；他的脚步必能踏平我们所交付的重任，其人更能凌驾其上。显而易见，虚荣心或许会教他绊跤，但其诚实纯正之本性自会稳稳将他扶持；他兼具勇往直前之魄力与见机行事之伪装伪饰：我亦在他身上见到了知恩图报之德；正如我先前在城外沙丘之上初见他时所料，他的星宿已然与我们的星宿紧密交织入同一张罗网，他正是命定为沙格帕特剃发之人。”
+维齐尔答道：“他虽遭严厉棒喝痛击，却丝毫未曾退缩，仍矢志再战沙格帕特。我看好于他，满怀期冀。指安拉起誓（Wullahy），速召卡迪（Qadi）前来；此人守口如瓶，我尽可高枕无忧；就教他在此刻此地为二人主持订婚大典，由他亲笔立下婚书契约：如此我们便能将这后生牢牢系于身边，同生共死，凭仗三重纽带——复仇之羁绊、野心之羁绊，以及情爱之羁绊，令他舍身投命于这桩伟业之中。”
+于是维齐尔当即派人延请卡迪到场，卡迪赶至府邸，为希布利·巴加拉格与努尔卡之子努尔娜主持了订婚仪式，并立下契约条款；契约经足法定人数的见证人共同画押见证，文中字字严明：唯有在他彻底勘定所领受的伟业之时，方对她拥有行使为妻之权。待酬金付讫、宾主互致道贺寒暄之后，维齐尔高声祝福道：“祝你们幸福！愿柔弱依附坚强；愿二人在尘寰结为同心一体，莫如两截离散的残躯，一遇热胶消解便分崩离析。”随后他打手势示意卡迪与众见证人随他退下，留下这对订婚男女独处殿中。
+待只剩二人之时，努尔娜深情凝视着少年，柔声说道：“面对这场奇遇，你有些发懵了吧，少年郎！你委实还欠我一吻：你可情愿？难道非要沦落到我向你乞求的地步不成？抑或你仍在魂游梦境？”
+他抬起头答道：“这便奉上。”
+言毕，他懒洋洋地站起身来，走到她身前，吻了她一下。
+
+===Original===
+
+And she smiled and said, “I wot it will be otherwise, and thou wilt learn swiftness of limb, brightness of eye, and the longing for earthly beatitude, when next I ask thee, O my betrothed!”
+Lo! while she spake, new light seemed in her; and it was as if a splendid jewel were struggling to cast its beams through the sides of a crystal vase smeared with dust and old dirt and spinnings of the damp spider. He was amazed, and cried, “How’s this? What change is passing in thee?”
+She said, “Joy in thy kiss, and that I have ’scaped Shagpat.”
+Then he: “Shagpat? How? had that wretch claim over thee ere I came?”
+But she looked fearfully at the corners of the room and exclaimed, “Hush, my betrothed! speak not of him in that fashion, ’tis dangerous; and my power cannot keep off his emissaries at all times.” Then she said, “O my betrothed, know me a sorceress ensorcelled; not that I seem, but that I shall be! Wait thou for the time and it will reward thee. What! thou think’st to have plucked a wrinkled o’erripe fruit﻿—a mouldy pomegranate under the branches, a sour tamarind? ’Tis well! I say nought, save that time will come, and be thou content. It is truly as I said, that I have thee between me and Shagpat; and that honoured one of this city thought fit in his presumption to demand me in marriage at the hands of my father, knowing me wise, and knowing the thing that transformed me to this, the abominable fellow! Surely my father entertained not his proposal save with scorn; but the King looked favourably on it, and it is even now matter of reproach to Feshnavat, my father, that he withholdeth me from Shagpat.”
+Quoth Shibli Bagarag, “A clothier, O Noorna, control the Vizier! and demand of him his daughter in marriage! and a clothier influence the King against his Vizier!﻿—’tis, *wullahy!* a riddle.”
+She replied, “ ’Tis even so, eyes of mine, my betrothed! but thou know’st not Shagpat, and that he is. Lo! the King, and all of this city save we three, are held in enchantment by him, and made foolish by one hair that’s in his head.”
+Shibli Bagarag started in his seat like one that shineth with a discovery, and cried, “The Identical!”
+Then she, sighing, “ ’Tis that indeed! but the Identical of Identicals, the chief and head of them, and I, woe’s me! I, the planter of it.”
+So he said, “How so?”
+
+===Chinese===
+
+她微微一笑，说道：“我料定下一次再向你索吻之时，境况必大不相同，你定会学会步伐矫健、眼波如炬，满心渴望凡间的无上极乐，我的未婚夫啊！”
+看哪！正言语间，她体内仿佛透出一道崭新的神光；宛若一颗璀璨夺目的宝珠，正奋力穿透一只涂满尘垢、陈年污秽与潮湿蛛网的琉璃花瓶，投射出道道华彩。他大为骇异，失声惊呼：“这是何故？你身上究竟生出了何等玄妙的变化？”
+她答道：“这全因你的亲吻带给我的欢欣，以及我终于摆脱了沙格帕特。”
+他便问：“沙格帕特？怎会如此？在我到来之前，那恶徒难道对你尚有何等非分之想不成？”
+她惊恐地环视房中四角，急忙说道：“嘘，我的未婚夫！莫要这般谈论于他，此乃大凶大险之举；我的法力并不能时时刻刻阻隔他的爪牙耳目。”随后她说道：“我的未婚夫啊，且知我乃是一名身中魔咒的失意女巫；我绝非你肉眼所见之模样，而是我命中注定将重现之真容！且静候良辰吉时，它必将赐你丰厚奖赏。怎么！你以为自己采撷的是一颗皱巴巴过熟的烂果——是枝桠下霉烂的石榴，抑或酸涩的罗望子不成？甚好！我不多言，唯劝你耐心静候，心满意足便是。正如我方才所言，有你横亘在我与沙格帕特之间，我方得安宁；城中那位受人敬仰之人，竟妄自尊大向我父亲提亲索娶于我，他明知我智谋无双，更明知将我变成这副丑态的原委，这可恶至极的恶徒！我父亲对此等提亲自然嗤之以鼻；然而国王却对此极力赞许，直至如今，我父亲费什纳瓦特不肯将我许配给沙格帕特之事，仍是国王屡加责难的由头。”
+希布利·巴加拉格纳罕道：“区区一个布商，努尔娜啊，竟能挟制维齐尔！竟敢向他索娶掌上明珠！且一个布商竟能煽动国王对抗其维齐尔！——指安拉起誓（wullahy），这简直是一团不可思议的谜局。”
+她答道：“实情委实如此，我灵魂的双眸、我的未婚夫啊！但你根本不知晓沙格帕特的真正底细与威能。看哪！国王以及全城上下除我三人之外，尽皆被他施了魔法，皆因他头颅中的那一根神毛而变得愚不可及。”
+希布利·巴加拉格在座上一跃而起，仿佛顿悟了天大的秘密，惊呼道：“‘独一神发’（the Identical）！”
+她长叹一声，答道：“正是那根神发！且是万发之首的至尊神发，而我，苦命的我啊！竟正是将它植入他头顶之人。”
+他急忙追问：“这究竟是何缘由？”
+
+===Original===
+
+But she cried, “I’ll tell thee not here, nor aught of myself and him, and the genie held in bondage by me, till thou art proved by adventure, and we float peacefully on the sea of the Bright Lily: there shalt thou see me as I am, and hear my story, and marvel at it; for ’tis wondrous, and a manifestation of the Power that dwelleth unseen.”
+So Shibli Bagarag pondered awhile on the strange nature of the things she hinted, and laughter seized him as he reflected on Shagpat, and the whole city enchanted by one hair in his head; and he exclaimed, “O Noorna, knoweth he, Shagpat, of the might in him?”
+She answered, “Enough for his vain soul that homage is paid to him, and he careth not for the wherefore!”
+Shibli Bagarag fixed his eyes on the deep-flowered carpets of the floor, as if reading there a matter quaintly written, and smiled, saying, “What boldness was mine﻿—the making offer to shear Shagpat, the lion in his lair, he that holdeth a whole city in enchantment! Wah! ’twas an instance of daring!”
+And Noorna said, “Not only an entire city, but other cities affected by him, as witness Oolb, whither thou wilt go; and there be governments and states, and conditions of men remote, that hang upon him, Shagpat. ’Tis even so; I swell not his size. When thou hast mastered the Event, and sent him forth shivering from thy blade like the shorn lamb, ’twill be known how great a thing has been achieved, and a record for the generations to come; choice is that historian destined to record it!”
+Quoth he, looking eagerly at her, “O Noorna, what is it in thy speech affecteth me? Surely it infuseth the vigour of wine, old wine; and I shiver with desire to shave Shagpat, and spin threads for the historian to weave in order. I, *wullahy!* had but dry visions of the greatness destined for me till now, my betrothed! Shall I master an Event in shaving him, and be told of to future ages? By Allah and his Prophet (praise be to that name!), this is greatness! Say, Noorna, hadst thou foreknowledge of me and my coming to this city?”
+So she said, “I was on the roofs one night among the stars ere moonrise, O my betrothed, and ’twas close on the rise of this very month’s moon. The star of our enemy, Shagpat, was large and red, mine as it were menaced by its proximity, nigh swallowed in its haughty beams and the steady overbearings of its effulgence.
+
+===Chinese===
+
+但她喊道：“此刻此地我断不会向你吐露，无论关于我自身、关于他、抑或关于我所羁绊的那尊神怪，唯有待你历经奇险试炼、待我们安然泛舟于明艳百合之海（sea of the Bright Lily）上，我方能相告：到了那时，你自会目睹我的真实真容，亲耳聆听我的身世，并为此惊叹称奇；皆因那是何等玄妙莫测，乃是冥冥不可见之至高神能的彰显昭示。”
+希布利·巴加拉格沉吟良久，咀嚼着她所暗示的诸般奇事，一想到沙格帕特仅凭头顶一根毫毛便将全城百姓玩弄于股掌之间，不由哑然失笑，高呼道：“努尔娜啊，那沙格帕特自己可曾知晓自身所蕴藏的滔天神威？”
+她答道：“只要世人对他顶礼膜拜，便足以满足他那虚荣浅薄的灵魂，他哪管其中究竟是何缘由！”
+希布利·巴加拉格目不转睛凝视着地面上繁花密布的地毯，仿佛在辨读其上撰写的奇妙符文，含笑叹道：“我当初是何等胆大包天啊——竟敢主动请缨去为沙格帕特剃发，那可是盘踞在巢穴之中的雄狮，是将整座城池玩弄于魔咒之中的巨擘！哇！当真是一桩惊天动地的壮举！”
+努尔娜说道：“何止是一座城池，更有其他重镇受其牵连，便如你即将前往的奥尔布（Oolb）；更有远方的列国政权、番邦诸侯与万千黎庶，皆维系在他沙格帕特一人之身。实情确是如此，我绝非夸大其词。待你勘定伟业，教他像被剪尽羊毛的羔羊般在你的刀刃前瑟瑟发抖之时，世人方知你立下了何等盖世奇功，那将是千秋万代流芳青史的丰碑；命定记述此事的史官何其有幸！”
+他急切地注视着她，说道：“努尔娜啊，你言语之中究竟有何等魔力教我心潮澎湃？委实如陈年佳酿般为我注入无穷气力；我浑身战栗，迫不及待欲为沙格帕特剃发，为史官纺织出流芳百世的壮丽锦缎。指安拉起誓（wullahy），在这之前，我对命定的大业不过只有空泛干瘪的憧憬，我的未婚妻啊！难道我为他剃发便能成就一桩彪炳史册的大业，为后世万代传颂吗？凭安拉与其先知起誓（愿颂赞归于其圣名！），这才是真正的盖世伟业！快告诉我，努尔娜，你难道早在冥冥之中便预知了我的存在，预知了我将踏足这座城郭吗？”
+她便道：“有一夜在月升之前，我立于屋顶之上仰望群星，我的未婚夫啊，彼时正是本月月轮即将升起之际。我们的宿敌沙格帕特的命星硕大赤红，我的星宿因逼近其侧而饱受威逼，几乎被其傲慢的红光与沉稳压顶的刺目光芒吞噬殆尽。
+
+===Original===
+
+’Twas so as it had long been, when suddenly, lo! a star from the upper heaven that shot down between them wildly, and my star took lustre from it; and the star of Shagpat trembled like a ring on a tightened rope, and waved and flickered, and seemed to come forward and to retire; and ’twas presently as a comet in the sky, bright﻿—a tadpole, with large head and lengthy tail, in the assembly of the planets. This I saw: and that the stranger star was stationed by my star, shielding it, and that it drew nearer to my star, and entered its circle, and that the two stars seemed mixing the splendour that was theirs. Now, that sight amazed me, and my heart in its beating quickened with the expectation of things approaching. Surely I rendered praise, and pressed both hands on my bosom, and watched, and behold! the comet, the illumined tadpole, was becoming restless beneath the joint rays of the twain that were dominating him; and he diminished, and lashed his tail uneasily, half madly, darting as do captured beasts from the fetters that constrain them. Then went there from thy star﻿—for I know now ’twas thine﻿—a momentary flash across the head of the tadpole, and again another and another, rapidly, pertinaciously. And from thy star there passed repeated flashes across the head of the tadpole, till his brilliance was as ’twere severed from him, and he, like drossy silver, a dead shape in the conspicuous heavens. And he became yellow as the rolling eyes of sick wretches in pain, and shrank in his place like pale parchment at the touch of flame; dull was he as an animal fascinated by fear, and deprived of all power to make head against the foe, darkness, that now beset him, and usurped part of his yet lively tail, and settled on his head, and coated part of his body. So when this tadpole, that was once terrible to me, became turbaned, shoed, and shawled with darkness, and there was little of him remaining visible, lo! a concluding flash shot from thy star, and he fell heavily down the sky and below the hills, into the sea, that is the Enchanted Sea, whose queen is Rabesqurat, Mistress of Illusions.
+
+===Chinese===
+
+向来如此、已历经漫长岁月，不料倏忽之间，看哪！一颗来自九天之巅的流星如狂飙般自双星之间直插而下，我的命星立时汲取其光华而大放异彩；沙格帕特的星宿则如绷紧绳索上的吊环般剧烈震颤、摇晃闪烁，似欲前扑又复后缩；转瞬之间，它竟在众星环绕的苍穹中化作一颗耀眼的彗星——一条头大尾长的大蝌蚪。此乃我亲眼所见：那颗外来客星稳稳驻扎在我的星宿身侧，庇护着它，并与我的星宿越靠越近，直至融入同一星环之中，双星交相辉映，光芒融汇归一。目睹此等奇观，我惊骇莫名，心跳因企盼着即将降临的天象巨变而剧烈加速。我委实由衷献上颂赞，双手紧扣胸膛，屏息凝神观望，看哪！那颗彗星，那条发光的蝌蚪，在统驭压制它的双星合力映照之下变得焦躁不安；它身形渐缩，躁动发狂般剧烈甩动尾巴，拼死奔突，宛如落入锁链罗网的困兽挣扎脱困。紧接着，自你的那颗命星——如今我深知那定是你的命星——骤然迸射出一道凌厉的寒芒划过蝌蚪的头颅，紧接着又是一道、复又一道，疾如电闪、不屈不挠。自你的星宿不断迸发出道道疾光划过蝌蚪的头顶，直至它的耀目光华硬生生被剥离斩断，它便宛如蒙垢的劣银，化作显赫苍穹中一具死寂沉沉的形骸。它变得蜡黄，宛若病入膏肓的垂死之人因剧痛而翻滚的眼白，在原处瑟缩紧缩，犹如遭烈焰舔舐的苍白羊皮纸；它变得呆滞麻木，恰似被恐惧慑服的困兽，彻底丧失了一切抵抗强敌的力道；此时无边黑暗猛扑而上将它紧紧纠缠，吞噬了它那犹在挣扎的尾巴的一部分，笼罩住它的头颅，裹卷了它的躯体。当这条昔日曾令我毛骨悚然的蝌蚪，终于被黑暗缠上头巾、裹上履靴、披上披肩，周身已所剩无几之际，看哪！你的命星迸射出最后一记终结之光，它便沉重地自九天颓然坠落，跌入群山之下、跌入汪洋大海——那正是迷境之海，其女王乃是幻象之主拉贝斯库拉特（Rabesqurat）。
+
+===Original===
+
+Now when my soul recovered from amazement at the marvels seen, I arose and went from the starry roofs to consult my books of magic, and ’twas revealed to me that one was wandering to a junction with my destiny, and that by his means the great aim would of a surety be accomplished﻿—Shagpat shaved! So my purpose was to discover him; and I made calculations, and summoned them that serve me to search for such a youth as thou art; fairly, O my betrothed, did I preconceive thee. And so it was that I traced a magic line from the sand-hills to the city, and from the outer hills to the sand-hills; and whoso approached by that line I knew was he marked out as my champion, my betrothed﻿—a youth destined for great things. Was I right? The egg hatcheth. Thou art already proved by thwackings, seasoned to the undertaking, and I doubt not thou art he that will finish with that tadpole Shagpat, and sit in the high seat, thy name an odour in distant lands, a joy to the historian, the Compiler of Events, thou Master of the Event, the greatest which time will witness for ages to come.”
+When she had spoken Shibli Bagarag considered her words, and the knowledge that he was selected by destiny as Master of the Event inflated him; and he was a hawk in eagerness, a peacock in pride, an ostrich in fullness of chest, crying, “O Noorna bin Noorka! is’t really so? Truly it must be, for the readers of planets were also busy with me at the time of my birth, interpreting of me in excessive agitation; and the thing they foretold is as thou foretellest. I am, *wullahy!* marked: I walk manifest in the eye of Providence.”
+Thereupon he exulted, and his mind strutted through the future of his days, and down the ladder of all time, exacting homage from men, his brethren; and ’twas beyond the art of Noorna to fix him to the present duties of the enterprise: he was as feathered seed before the breath of vanity.
+Now, while the twain discoursed, she of the preparations for shaving Shagpat, he of his completion of the deed, and the honours due to him as Master of the Event, Feshnavat the Vizier returned to them from his entertainment of the Qadi; and he had bribed him to silence with a mighty bribe. So he called to them﻿—
+“Ho! be ye ready to commence the work? and have ye advised together as to the beginning? True is that triplet:
+
+> “ ‘Whatever enterprise man hath,
+
+===Chinese===
+
+当我的灵魂自目睹神迹的震撼中醒转过来，我走下星光璀璨的屋顶，去查阅我的魔法典籍；典籍向我揭示，世间正有一人漫游而来，即将与我的宿命交汇相融，且凭依他的手段，定能成就这桩旷世宿愿——将沙格帕特彻底剃光！于是我唯一的企图便是寻得此人；我掐指占算，召集麾下的役灵四处寻觅如你这般的少年郎；我的未婚夫啊，我预先勾勒出的你的模样，果真分毫不差。因此我布下了一道自沙丘通往城池、自外山绵延至沙丘的魔法灵线；凡踏着那道灵线逼近之人，我便知晓他定是命定为我护驾的勇士、我的未婚夫——一位注定成就惊天伟业的少年英杰。我可曾料错？鸟卵已然破壳。你已在棒喝痛击的洗礼中饱经试炼，足当重任；我坚信你定能将沙格帕特这只大蝌蚪彻底收拾干净，荣登至尊之位，你的英名将如馨香般飘荡在远方疆土，成为史官与编年纪事者的大喜之事，你将成为未来千秋万代所见证的至尊伟业之主！”
+听罢这番话，希布利·巴加拉格反复咀嚼着她的言辞，得知自己竟是天命选定的伟业之主，心头顿时飘飘然起来；他急切如苍鹰，骄傲如孔雀，挺胸昂首如鸵鸟，高呼道：“努尔卡之子努尔娜啊！当真如此？想来定然不假，皆因在我降生之时，那些推演星盘的占星师便围着我手忙脚乱，心惊肉跳地为我卜算运势；他们所预言的异象与你今日所言别无二致。指安拉起誓（wullahy），我是天选之子：我行止于天意垂青的昭昭目光之下！”
+于是他得意忘形，心神早已在未来的岁月与漫漫时光的长梯上昂首阔步，向尘世同袍索取顶礼膜拜；任凭努尔娜百般劝诫，亦无法将他的心神拉回眼下当务之急的筹谋之上：在虚荣的疾风吹拂下，他便如一片随风飘摇的绒毛种子。
+正当二人交谈之际——她筹划着为沙格帕特剃发的周密准备，他则沉浸在功成名就后作为伟业之主理当享有的滔天荣耀之中——维齐尔费什纳瓦特款待罢卡迪重返殿中；他早已用一笔巨款重金封住了卡迪的嘴。他向二人高声招呼道——
+“喂！你们可做好了动手的准备？可曾商议妥当该如何开局破题？正所谓三行古谚所云：
+
+> ‘凡人无论兴办何等伟业，
+
+===Original===
+
+For waking love or curbing wrath,
+
+’Tis the first step that makes a path.’
+
+“And how have ye determined as to that first step?”
+Noorna replied, “O my father! we have not decided, and there hath been yet no deliberation between us as to that.”
+Then he said, “All this while have ye talked, and no deliberation as to that! Lo, I have drawn the Qadi to our plot, and bribed him with a mighty bribe; and I have prepared possible disguises for this nephew of the barber; and I have had the witnesses of thy betrothal despatched to foreign parts, far kingdoms in the land of Roum, to prevent tattling and gabbling; and ye that were left alone for debating as to the great deed, ye have not yet deliberated as to that! Is’t known to ye, O gabblers, aught of the punishment inflicted by Shahpesh, the Persian, on Khipil, the Builder?﻿—a punishment that, by Allah!”
+Shibli Bagarag said, “How of that punishment, O Vizier?”
+And the Vizier narrated as followeth.
+
+===Chinese===
+
+无论为了唤醒爱意抑或平息狂怒，
+
+踏出第一步方成通途大道。’
+
+“关于这第一步，你们究竟作何决断？”
+努尔娜答道：“我的父亲啊！我们尚未定夺，彼此间亦未曾就此有过半点周密商榷。”
+维齐尔闻言斥道：“你们谈天说了这么大半天，竟对第一步未曾有过半点商榷！看哪，老夫已然将卡迪拉入我们的密谋，以万贯重金封了他的口；老夫为这理发师的侄儿备妥了各色乔装改扮的行头；更已将参与订婚见证的众人远发异邦，打发去鲁姆之地（land of Roum）的偏远诸邦，以防有人多嘴多舌泄露风声；而留下你们二人独处共商大计，你们竟连第一步都未曾商量出来！你们这两个夸夸其谈之辈，可知波斯人沙赫佩什（Shahpesh）加诸建造师基皮尔（Khipil）身上的惩处是何等模样？——凭安拉起誓，那等惩处！”
+希布利·巴加拉格问道：“那惩处究竟是何情形，维齐尔大人？”
+维齐尔便娓娓道来如下故事。
+
+## And This Is the Punishment of Shahpesh, the Persian, on Khipil, the Builder / 波斯人沙赫佩什对建造师基皮尔的惩处
+===Original===
+
+They relate that Shahpesh, the Persian, commanded the building of a palace, and Khipil was his builder. The work lingered from the first year of the reign of Shahpesh even to his fourth. One day Shahpesh went to the riverside where it stood, to inspect it. Khipil was sitting on a marble slab among the stones and blocks; round him stretched lazily the masons and stonecutters and slaves of burden; and they with the curve of humorous enjoyment on their lips, for he was reciting to them adventures, interspersed with anecdotes and recitations and poetic instances, as was his wont. They were like pleased flocks whom the shepherd hath led to a pasture freshened with brooks, there to feed indolently; he, the shepherd, in the midst.
+Now, the King said to him, “O Khipil, show me my palace where it standeth, for I desire to gratify my sight with its fairness.”
+Khipil abased himself before Shahpesh, and answered, “ ’Tis even here, O King of the age, where thou delightest the earth with thy foot and the ear of thy slave with sweetness. Surely a site of vantage, one that dominateth earth, air, and water, which is the builder’s first and chief requisition for a noble palace, a palace to fill foreign kings and sultans with the distraction of envy; and it is, O Sovereign of the time, a site, this site I have chosen, to occupy the tongues of travellers and awaken the flights of poets!”
+Shahpesh smiled and said, “The site is good! I laud the site! Likewise I laud the wisdom of Ebn Busrac, where he exclaims:
+
+> “ ‘Be sure, where Virtue faileth to appear,
+
+For her a gorgeous mansion men will rear;
+
+And day and night her praises will be heard,
+
+Where never yet she spake a single word.’ ”
+
+===Chinese===
+
+相传波斯人沙赫佩什（Shahpesh）曾下令建造一座宫殿，由基皮尔（Khipil）担任他的建造师。工期从沙赫佩什登基的第一年一直拖延至第四年。一日，沙赫佩什来到宫殿所在的河畔视察。基皮尔正坐在乱石石料间的一块大理石板上；石匠、石雕工与负重苦役懒洋洋地散卧在他周遭；他们嘴角挂着诙谐惬意的笑意，因他正按惯常那般，给众人讲述历险奇闻，穿插着轶事、朗诵与诗句例证。他们恰似一群心满意足的羊群，被牧羊人领至溪流润泽的草场，在那儿慵懒啃食；而他，这名牧人，正端坐正中。
+此时国王（King）对他说：“基皮尔啊，引我看一看宫殿如今立在何处，我欲亲睹其华美以悦心目。”
+基皮尔在沙赫佩什面前俯首卑伏，答道：“当世之王啊，此殿正立于此处——足下玉趾令大地生辉，温和嘉言使奴仆耳畔沐甘。此地委实为一处上吉宝地，俯临大地、长空与流水，这本是建造师营造宏伟宫殿的首要与首选之则，足以教异邦列王与苏丹心生狂妒；当世之君啊，我选定这方宝地，更将教往来行旅津津乐道，激荡起众诗人之遐思文思！”
+沙赫佩什微笑道：“地势确是极好！我赞许这块宝地！我亦同样称赏埃卜恩·布斯拉格（Ebn Busrac）的明睿，正如他所叹：
+
+> “美德若然无处现，
+
+众人必筑华厦殿；
+
+日夜颂声不绝耳，
+
+然其未曾吐一言。”
+
+===Original===
+
+Then said he, “O Khipil, my builder, there was once a farm servant that, having neglected in the seedtime to sow, took to singing the richness of his soil when it was harvest, in proof of which he displayed the abundance of weeds that coloured the land everywhere. Discover to me now the completeness of my halls and apartments, I pray thee, O Khipil, and be the excellence of thy construction made visible to me!”
+Quoth Khipil, “To hear is to obey.”
+He conducted Shahpesh among the unfinished saloons and imperfect courts and roofless rooms, and by half erected obelisks, and columns pierced and chipped, of the palace of his building. And he was bewildered at the words spoken by Shahpesh; but now the King exalted him, and admired the perfection of his craft, the greatness of his labour, the speediness of his construction, his assiduity; feigning not to behold his negligence.
+Presently they went up winding balusters to a marble terrace, and the King said, “Such is thy devotion and constancy in toil, Khipil, that thou shalt walk before me here.”
+He then commanded Khipil to precede him, and Khipil was heightened with the honour. When Khipil had paraded a short space he stopped quickly, and said to Shahpesh, “Here is, as it chanceth, a gap, O King! and we can go no further this way.”
+Shahpesh said, “All is perfect, and it is my will thou delay not to advance.”
+Khipil cried, “The gap is wide, O mighty King, and manifest, and it is an incomplete part of thy palace.”
+Then said Shahpesh, “O Khipil, I see no distinction between one part and another; excellent are all parts in beauty and proportion, and there can be no part incomplete in this palace that occupieth the builder four years in its building: so advance, do my bidding.”
+Khipil yet hesitated, for the gap was of many strides, and at the bottom of the gap was a deep water, and he one that knew not the motion of swimming. But Shahpesh ordered his guard to point their arrows in the direction of Khipil, and Khipil stepped forward hurriedly, and fell in the gap, and was swallowed by the water below. When he rose the second time, succour reached him, and he was drawn to land trembling, his teeth chattering. And Shahpesh praised him, and said, “This is an apt contrivance for a bath, Khipil O my builder! well conceived; one that taketh by surprise; and it shall be thy reward daily when much talking hath fatigued thee.”
+
+===Chinese===
+
+随后他又说道：“基皮尔，我的建造师啊，从前有个农仆，播种时节懈怠未播，到了秋收时节，倒高声歌颂起自家土地的肥沃来，还指着满地丛生的野草为证。基皮尔啊，现下且请你向我展现各处大殿与房舍的完备规制，让你营造之精妙尽现于我眼前！”
+基皮尔应道：“敬聆谕旨，唯命是从。”
+他领着沙赫佩什穿行于未完工的大厅、残缺的庭院与无顶的屋室之间，经过半立的方尖碑，以及他所营造宫殿中凿空残破的石柱。他对沙赫佩什所言感到困惑不解；可此刻国王却大加赞赏他，钦佩他技艺之精湛、劳作之浩大、营造之迅捷与勤勉；佯装未见他的懈怠疏忽。
+未几，他们沿盘旋栏杆登上一座大理石露台，国王道：“基皮尔，鉴于你劳作中的这般赤诚与恒心，你当走在我前头。”
+于是他命基皮尔在前引路，基皮尔蒙此殊荣，沾沾自喜。基皮尔才昂首阔步走出一小段路，便猛然止步，对沙赫佩什说道：“大王啊，此处不巧有一道断缺！咱们这路走不过去了。”
+沙赫佩什道：“一切皆尽善尽美，我的旨意是不许你迟疑，速速前行。”
+基皮尔喊道：“威武的大王啊，这断缺宽阔而显豁，乃是你宫殿未完工之处。”
+沙赫佩什遂道：“基皮尔啊，我瞧不出这处与别处有何分别；各处在美观与比例上皆堪称绝妙，这座耗费建造师四年光阴修筑的宫殿，绝无半点未竟之工：快向前走，遵我之命。”
+基皮尔仍旧踌躇不前，因那断缺足有好几步宽，底下乃是深水，而他又是个不谙水性之人。然而沙赫佩什命侍卫将弓箭对准基皮尔的方向，基皮尔仓皇前迈，坠入缺口，被下方的流水吞没。待他第二次浮出水面时，救助之人方才赶到，将他拉上岸来；他浑身颤抖，牙关直打战。沙赫佩什却赞许他道：“基皮尔，我的建造师啊！这实乃一处构思精巧的浴池，匠心独运，令人猝不及防；日后当你长篇大论说得精疲力竭之时，这便充作你每日的赏赐吧。”
+
+===Original===
+
+Then he bade Khipil lead him to the hall of state. And when they were there Shahpesh said, “For a privilege, and as a mark of my approbation, I give thee permission to sit in the marble chair of yonder throne, even in my presence, O Khipil.”
+Khipil said, “Surely, O King, the chair is not yet executed.”
+And Shahpesh exclaimed, “If this be so, thou art but the length of thy measure on the ground, O talkative one!”
+Khipil said, “Nay, ’tis not so, O King of splendours! blind that I am! yonder’s indeed the chair.”
+And Khipil feared the King, and went to the place where the chair should be, and bent his body in a sitting posture, eyeing the King, and made pretence to sit in the chair of Shahpesh, as in conspiracy to amuse his master.
+Then said Shahpesh, “For a token that I approve thy execution of the chair, thou shalt be honoured by remaining seated in it up to the hour of noon; but move thou to the right or to the left, showing thy soul insensible of the honour done thee, transfixed thou shalt be with twenty arrows and five.”
+The King then left him with a guard of twenty-five of his bodyguard; and they stood around him with bent bows, so that Khipil dared not move from his sitting posture. And the masons and the people crowded to see Khipil sitting on his master’s chair, for it became rumoured about. When they beheld him sitting upon nothing, and he trembling to stir for fear of the loosening of the arrows, they laughed so that they rolled upon the floor of the hall, and the echoes of laughter were a thousandfold. Surely the arrows of the guards swayed with the laughter that shook them.
+Now, when the time had expired for his sitting in the chair, Shahpesh returned to him, and he was cramped, pitiable to see; and Shahpesh said, “Thou hast been exalted above men, O Khipil! for that thou didst execute for thy master has been found fitting for thee.”
+Then he bade Khipil lead the way to the noble gardens of dalliance and pleasure that he had planted and contrived. And Khipil went in that state described by the poet, when we go draggingly, with remonstrating members,
+
+> “Knowing a dreadful strength behind,
+
+And a dark fate before.”
+
+===Chinese===
+
+接着，他命基皮尔领他前往正殿。到了那里，沙赫佩什说道：“基皮尔啊，作为一项特权与我嘉许的明证，我特准你在我面前，坐上那王座前的大理石椅。”
+基皮尔道：“大王，诚然那张椅子尚未完工啊。”
+沙赫佩什喝道：“若果真如此，多舌之徒，你就只有横尸伏地、等身受量一条路了！”
+基皮尔忙道：“不，并非如此，光芒万丈的大王！是我瞎了眼！那儿确实立着椅子。”
+基皮尔惧怕国王，走向本该安放椅子的空处，屈膝弓身摆出就坐之姿，一面窥视国王，一面假装端坐在沙赫佩什的王椅上，仿佛是在默契地逗弄主人开心。
+沙赫佩什遂道：“为表我对你所造之椅的赞赏，你当蒙受殊荣，在此安坐至正午时分；但若你稍向左偏或向右移，显出你这厮不知珍惜赐予你的荣光，便教二十五支雕翎将你贯穿。”
+国王随即留下二十五名近身侍卫看守他；众人弯弓搭箭围立四周，使得基皮尔半点不敢挪动坐姿。泥瓦匠与百姓风闻消息，纷纷聚拢来看基皮尔坐在主人的王椅上。当他们瞧见他虚悬半空、凌空而坐，因惧怕乱箭齐发而不敢动弹、瑟瑟发抖时，众人笑得在大殿地板上直打滚，大殿内的回声更将笑声放大了千倍。侍卫手中的箭簇，亦随他们发颤的笑声不住晃动。
+待他在椅上端坐的时限已满，沙赫佩什重返此地，只见基皮尔肢体抽搐僵硬，惨不忍睹；沙赫佩什道：“基皮尔啊，你已得享常人莫及的尊荣！因你为主人所造之物，已足见对你最为相称。”
+随后，他又命基皮尔在前带路，前往他所营建规划的游憩赏心之御苑。基皮尔只得以诗人所描摹的那般情状前行，步履蹒跚，四肢僵木抗拒：
+
+> “明知身后有可怖强威，
+
+眼前乃幽暗死厄。”
+
+===Original===
+
+They came to the gardens, and behold, these were full of weeds and nettles, the fountains dry, no tree to be seen﻿—a desert. And Shahpesh cried, “This is indeed of admirable design, O Khipil! Feelest thou not the coolness of the fountains?﻿—their refreshingness? Truly I am grateful to thee! And these flowers, pluck me now a handful, and tell me of their perfume.”
+Khipil plucked a handful of the nettles that were there in the place of flowers, and put his nose to them before Shahpesh, till his nose was reddened; and desire to rub it waxed in him, and possessed him, and became a passion, so that he could scarce refrain from rubbing it even in the King’s presence. And the King encouraged him to sniff and enjoy their fragrance, repeating the poet’s words:
+
+> “Methinks I am a lover and a child,
+
+A little child and happy lover, both!
+
+When by the breath of flowers I am beguiled
+
+From sense of pain, and lulled in odorous sloth.
+
+So I adore them, that no mistress sweet
+
+Seems worthier of the love which they awake:
+
+In innocence and beauty more complete,
+
+Was never maiden cheek in morning lake.
+
+Oh, while I live, surround me with fresh flowers!
+
+Oh, when I die, then bury me in their bowers!”
+
+===Chinese===
+
+他们来到花园，放眼望去，满园尽是杂草与荨麻，泉眼干涸，不见一株树木——宛若一片不毛荒漠。沙赫佩什高声赞道：“这构想当真令人叹为观止，基皮尔啊！你难道未感到清泉之沁凉？——未感到通体舒畅？我对你实乃感激不尽！还有这些鲜花，速速替我采下一把，告我其芳香如何。”
+基皮尔从充当鲜花之处采了一把荨麻，在沙赫佩什面前凑到鼻尖，直嗅得鼻头发红；揉擦之意在他心头剧增，将他牢牢摄住，化作一股难耐的抓狂冲动，以至他在国王面前几乎按捺不住要去揉搓。国王却不住勉励他深吸细品其芬芳，并吟诵起诗人的篇章：
+
+> “我宛若多情郎亦似稚童，
+
+既是欢欣稚子，又是多情郎！
+
+芳菲芬息诱我忘却忧痛，
+
+沉醉于馥郁安闲之境。
+
+我深爱群芳，纵有娇美佳人，
+
+亦难比它们唤起之柔肠：
+
+论纯真无瑕与绝美风姿，
+
+晨湖映照之少女玉颊亦难及。
+
+啊，生时且教鲜花拥我！
+
+殁后愿埋于繁花丛中！”
+
+===Original===
+
+And the King said, “What sayest thou, O my builder? that is a fair quotation, applicable to thy feelings, one that expresseth them?”
+Khipil answered, “ ’Tis eloquent, O great King! comprehensiveness would be its portion, but that it alludeth not to the delight of chafing.”
+Then Shahpesh laughed, and cried, “Chafe not! it is an ill thing and a hideous! This nosegay, O Khipil, it is for thee to present to thy mistress. Truly she will receive thee well after its presentation! I will have it now sent in thy name, with word that thou followest quickly. And for thy nettled nose, surely if the whim seize thee that thou desirest its chafing, to thy neighbour is permitted what to thy hand is refused.”
+The King set a guard upon Khipil to see that his orders were executed, and appointed a time for him to return to the gardens.
+At the hour indicated Khipil stood before Shahpesh again. He was pale, saddened; his tongue drooped like the tongue of a heavy bell, that when it soundeth giveth forth mournful sounds only: he had also the look of one battered with many beatings. So the King said, “How of the presentation of the flowers of thy culture, O Khipil?”
+He answered, “Surely, O King, she received me with wrath, and I am shamed by her.”
+And the King said, “How of my clemency in the matter of the chafing?”
+Khipil answered, “O King of splendours! I made petition to my neighbours whom I met, accosting them civilly and with imploring, for I ached to chafe, and it was the very raging thirst of desire to chafe that was mine, devouring eagerness for solace of chafing. And they chafed me, O King; yet not in those parts which throbbed for the chafing, but in those which abhorred it.”
+Then Shahpesh smiled and said, “ ’Tis certain that the magnanimity of monarchs is as the rain that falleth, the sun that shineth: and in this spot it fertilizeth richness; in that encourageth rankness. So art thou but a weed, O Khipil! and my grace is thy chastisement.”
+Now, the King ceased not persecuting Khipil, under pretence of doing him honour and heaping favours on him. Three days and three nights was Khipil gasping without water, compelled to drink of the drought of the fountain, as an honour at the hands of the King. And he was seven days and seven nights made to stand with stretched arms, as they were the branches of a tree, in each hand a pomegranate.
+
+===Chinese===
+
+国王道：“我的建造师啊，你意下如何？这首诗引得可还妥帖，能否切合你的心境、道出你的胸臆？”
+基皮尔答道：“伟大的王啊，端的是辞藻华瞻！若非未曾言及揉擦之快慰，实已算得上包揽无遗。”
+沙赫佩什遂大笑喝道：“切不可揉擦！那可是丑陋恶劣之事！基皮尔啊，这束鲜花，正该由你献与你的心上人。奉上此花后，她定会好生款待你！我现在就以你的名义将花送去，并传话教你随后便到。至于你这被荨麻蜇伤的鼻子，倘若你一时兴起非要擦拭，你的双手虽不可触碰，邻人的双手倒可破例代劳。”
+国王命侍卫押解基皮尔，务令其旨意奉行无误，并勒令他按时返回花园。
+待到指定时辰，基皮尔再次侍立于沙赫佩什面前。他面色惨白，形容枯槁；舌头耷拉着，宛如沉重大钟的钟锤，敲响时只能吐出哀鸣：他的神情更似遭过一顿毒打之人。于是国王道：“基皮尔，你亲手栽培的鲜花献得如何了？”
+他答道：“大王，诚然她怒容满面地接待了我，令我受尽羞辱。”
+国王又道：“关于代为擦揉一节，我对你的宽仁成效如何？”
+基皮尔答道：“荣光普照的大王啊！我向遇见的邻人恳求，言辞谦恭，苦苦哀告，因我浑身奇痒难耐，渴望擦揉的念头如烈火焦渴般噬咬着我，只求能得片刻抚慰。大王啊，他们确实替我擦揉了；然而他们动手的并非渴望抓挠之处，而是痛恨遭此毒手的皮肉。”
+沙赫佩什微笑道：“君王的宽宏气度，固然便似天降甘霖、艳阳普照：落在此处催生丰饶沃土，落在彼处却滋长蓬蒿杂草。基皮尔啊，你不过是一株野草！我的恩典，即是对你的惩罚。”
+然而，国王并未就此罢手，仍假借恩赏殊荣之名继续折磨基皮尔。基皮尔滴水未沾、喘息呻吟了三天三夜，作为承受王恩的赏赐，他被迫痛饮那枯井干泉中的焦渴。随后，他又被罚整整七天七夜平伸双臂，宛如树木枝桠，左右两手各托一只石榴。
+
+===Original===
+
+And Shahpesh brought the people of his court to regard the wondrous pomegranate shoot planted by Khipil, very wondrous, and a new sort, worthy the gardens of a King. So the wisdom of the King was applauded, and men wotted he knew how to punish offences in coin, by the punishment inflicted on Khipil the builder. Before that time his affairs had languished, and the currents of business instead of flowing had become stagnant pools. It was the fashion to do as did Khipil, and fancy the tongue a constructor rather than a commentator; and there is a doom upon that people and that man which runneth to seed in gabble, as the poet says in his wisdom:
+
+> “If thou wouldst be famous, and rich in splendid fruits,
+
+Leave to bloom the flower of things, and dig among the roots.”
+
+Truly after Khipil’s punishment there were few in the dominions of Shahpesh who sought to win the honours bestowed by him on gabblers and idlers: as again the poet:
+
+> “When to loquacious fools with patience rare
+
+I listen, I have thoughts of Khipil’s chair:
+
+His bath, his nosegay, and his fount I see﻿—
+
+Himself stretch’d out as a pomegranate-tree.
+
+And that I am not Shahpesh I regret,
+
+So to inmesh the babbler in his net.
+
+Well is that wisdom worthy to be sung,
+
+Which raised the Palace of the Wagging Tongue!”
+
+And whoso is punished after the fashion of Shahpesh, the Persian, on Khipil, the Builder, is said to be one “in the Palace of the Wagging Tongue” to this time.
+
+===Chinese===
+
+沙赫佩什引朝臣百姓前来观瞻基皮尔所培植的奇妙石榴树苗，极尽玄奇，乃罕见新品，堪配帝王御苑。众人皆交口称颂国王的无上智慧，目睹建造师基皮尔所受之惩戒，人们深知国王善以其人之道还治其人之身。在此之前，国政荒废迟滞，政务之流宛若死水一潭，不再奔涌。人皆有效尤基皮尔之流弊，妄以为凭三寸不烂之舌便可移山造物，而非谨守评述之职；凡举国上下与个人若沉湎于空谈虚妄，必招致天谴败亡，正如智者诗云：
+
+> “若欲成名兼硕果，
+
+莫贪繁花深掘根。”
+
+在基皮尔受此惩处之后，沙赫佩什治下邦国之中，便再少有人敢去领教君王加诸夸夸其谈与游手好闲之徒的这等“殊荣”了，正如诗人又叹：
+
+> “每耐罕见之性听愚夫夸夸其谈，
+
+我便忆起基皮尔那张空荡石椅：
+
+见其冷浴、毒花束，并那干涸水泉——
+
+见他伸臂形如石榴之木。
+
+我常恨己身非沙赫佩什，
+
+未能以此罗网擒缚妄言之徒。
+
+此等无上智慧诚然值得千古传唱，
+
+筑就了这耸立的‘巧舌之殿’！”
+
+自此以降，凡依波斯人沙赫佩什惩戒建造师基皮尔之法受惩之人，世人皆称其“身处巧舌之殿”中，相沿至今。
+
+## The Genie Karaz / 神怪卡拉兹
+===Original===
+
+Now, when the voice of the Vizier had ceased, Shibli Bagarag exclaimed, “O Vizier, this night, no later, I’ll surprise Shagpat, and shave him while he sleepeth: and he shall wake shorn beside his spouse. *Wullahy!* I’ll delay no longer, I, Shibli Bagarag.”
+Said the Vizier, “Thou?”
+And he replied, “Surely, O Vizier! thou knowest little of my dexterity.”
+So the Vizier laughed, and Noorna bin Noorka laughed, and he was at a loss to interpret the cause of their laughter. Then said Noorna, “O my betrothed, there’s not a doubt among us of thy dexterity, nor question of thy willingness; but this shaving of Shagpat, *wullahy!* ’tis longer work than what thou makest of it.”
+And he cried, “How? because of the Chief of Identicals planted by thee in his head?”
+She answered, “Because of that; but ’tis the smallest opposer, that.”
+Then the Vizier said, “Let us consult.”
+So Shibli Bagarag gave ear, and the Vizier continued, “There’s first, the Chief of Identicals planted by thee in the head of that presumptuous fellow, O my daughter! By what means shall that be overcome?”
+She said, “I rank not that first, O Feshnavat, my father; surely I rank first the illusions with which Rabesqurat hath surrounded him, and made it difficult to know him from his semblances, whenever real danger threateneth him.”
+The Vizier assented, saying, “Second, then, the Chief of Identicals?”
+She answered, “Nay, O my father; second, the weakness that’s in man, and the little probability of his finishing with Shagpat at one effort; and there is but a sole chance for whoso attempteth, and if he faileth, ’tis forever he faileth.”
+So the Vizier said, “Even I knew not ’twas so grave! Third, then, the Chief of Identicals?”
+She replied, “Third! which showeth the difficulty of the task. Read ye not, first, how the barber must come upon Shagpat and fix him for his operation; second, how the barber must be possessed of more than mortal strength to master him in so many strokes; third, how the barber must have a blade like no other blade in this world in sharpness, in temper, in velocity of sweep, that he may reap this crop which flourisheth on Shagpat, and with it the magic hair which defieth edge of mortal blades?”
+Now, the Vizier sighed at the words, saying, “Powerful is Shagpat. I knew not the thing I undertook. I fear his mastery of us, and we shall be contemned﻿—objects for the red finger of scorn.”
+
+===Chinese===
+
+宰相话音刚落，希布利·巴加拉格（Shibli Bagarag）便高呼道：“宰相大人，就在今夜，绝不再拖延，我定要打沙格帕特（Shagpat）一个措手不及，趁他沉睡之际将他剃光；待他醒来，必已光溜溜地躺在妻子身旁。凭安拉起誓（Wullahy）！我希布利·巴加拉格绝不再拖延！”
+宰相问：“凭你？”
+他答道：“千真万确，宰相大人！您对我手艺的敏捷利落实在知之甚少。”
+宰相闻言大笑起来，努尔卡之子努尔娜（Noorna bin Noorka）也忍俊不禁，他一时摸不着头脑，不知二人为何发笑。接着努尔娜开口道：“我的未婚夫啊，我们丝毫不怀疑你的精湛敏捷，更不怀疑你的满腔热忱；但剃度沙格帕特（the shaving of Shagpat）这桩大事，凭安拉起誓（Wullahy）！绝非你想象得那般简单轻巧。”
+他急忙追问：“这是为何？难道是因为你植入他头顶的众神发之魁（the Chief of Identicals）？”
+她答道：“这确是一由，但那不过是其中最小的阻碍罢了。”
+宰相道：“让我们从长计议。”
+于是希布利·巴加拉格洗耳恭听，宰相接着道：“我的女儿啊，首先便是你植入那个狂妄之徒头顶的众神发之魁！究竟该如何克制它？”
+她道：“我并未将此列为首要之难，我的父亲费什纳瓦特（Feshnavat）；在我看来，首要之难乃是拉贝斯库拉特（Rabesqurat）围绕在他周遭布下的重重幻象，每当真切的凶险逼近之际，教人根本分不清哪个是他、哪个是他的替身。”
+宰相点头称是，问道：“那么排在第二位的，可是众神发之魁？”
+她答道：“非也，父亲；排在第二位的，是凡人与生俱来的软弱，以及极难一鼓作气将沙格帕特彻底剃尽；凡尝试之人唯有一次机会，一旦失手，便永无翻盘之日。”
+宰相叹道：“连我都未曾料到事情竟凶险至此！那么排在第三位的，才是众神发之魁？”
+她答道：“正是第三！由此可见这桩差事何其艰难。难道你们不明白：第一，理发师必须设法近身制住沙格帕特，使其无法动弹；第二，理发师必须拥有超越凡人的神力，方能在数刀之内彻底将他降伏；第三，理发师必须拥有一柄世间罕匹的神刃，其锋利、韧性与挥斩之迅猛举世无双，方能收割沙格帕特身上疯长的须发，并斩断那凡间利刃绝难伤其分毫的魔发？”
+听到这里，宰相不禁长叹一声，道：“沙格帕特法力滔天。我此前竟不知自己挑起的是何等重担。只怕到头来反被他制服，落得受人唾弃，沦为千夫所指的耻辱笑柄。”
+
+===Original===
+
+Noorna turned to Shibli Bagarag and asked, “Do the three bonds of enterprise﻿—vengeance, ambition, and love﻿—shrink in thee from this great contest?”
+Shibli Bagarag said, “ ’Tis terrible! on my head be it!”
+She gazed at him a moment tenderly, and said, “Thou art worthy of what is in store for thee, O my betrothed! and I think little of the dangers, in contemplation of the courage in thee. Lo, if vengeance and ambition spur thee so, how will not love when added to the two?”
+Then said she, “As to the enchantments and spells that shall overreach him, and as to the blade wherewith to shear him?”
+Feshnavat exclaimed, “Yonder’s indeed where we stumble and are tripped at starting.”
+But she cried, “What if I know of a sword that nought on Earth or under resisteth, and before the keen edge of which all Illusions and Identicals are as summer grass to the scythe?”
+They both shouted, “The whereabout of that sword, O Noorna!”
+So she said, “ ’Tis in Aklis, in the mountains of the Kush; and the seven sons of Aklis sharpen it day and night till the adventurer cometh to claim it for his occasion. Whoso succeedeth in coming to them they know to have power over the sword, and ’tis then holiday for them. Many are the impediments, and they are as holes where the fox haunteth. So they deliver to his hand the sword till his object is attained, his Event mastered, smitten through with it; and ’tis called the Sword of Events. Surely, with it the father of the Seven vanquished the mighty Roc, Kroojis, that threatened mankind with ruin, and a stain of the Roc’s blood is yet on the hilt of the sword. How sayest thou, O Feshnavat﻿—shall we devote ourselves to get possession of that Sword?”
+So the Vizier brightened at her words, and said, “O excellent in wisdom and star of counsel! speak further, and as to the means.”
+Noorna bin Noorka continued, “Thou knowest, O my father, I am proficient in the arts of magic, and I am what I am, and what I shall be, by its uses. ’Tis known to thee also that I hold a genie in bondage, and can utter ten spells and one spell in a breath. Surely my services to the youth in his attainment of the Sword will be beyond price!
+
+===Chinese===
+
+努尔娜转向希布利·巴加拉格，问道：“驱使凡人建功立业的三大纽带——复仇、抱负与情爱——是否会令你在如此严峻的较量面前退缩？”
+希布利·巴加拉格道：“纵使凶险万状，我也甘愿一力承担！”
+她含情脉脉地注视了他片刻，说道：“我的未婚夫啊，你配得上等待着你的崇高宿命！看到你这般英勇无畏，那些艰难险阻在我眼中便算不得什么了。试想，若复仇与抱负已然教你如此奋勇，待情爱融入其中，又该激发出何等惊人的力量？”
+随后她又道：“至于克制其法力的符咒，以及用于剃度的利刃，又该从何处着手？”
+费什纳瓦特感叹道：“这正是我们起步维艰、寸步难行之处。”
+她却高呼道：“若我知晓有一柄神剑，无论天上地下皆无物可当，在其锋芒之下，世间一切幻象（Illusions）与神发（Identicals）皆如夏草遭遇镰刀般不堪一击，又当如何？”
+二人异口同声喊道：“那柄神剑在何方，努尔娜？”
+她答道：“此剑藏于库什（Kush）山脉的阿克利斯（Aklis）；阿克利斯的七个儿子日夜不停地磨砺此剑，专候勇者前来因时取剑。凡能历经万难来到他们面前之人，他们便知其拥有驾驭此剑的资格，届时他们便可功德圆满、得享安歇。前路关卡重重，险恶如狡狐出没的洞穴。他们会将神剑交付勇者之手，直至大功告成，凭此神剑将命定大事（the Event）彻底劈开、降伏于掌中；此剑因此得名‘胜事之剑’（the Sword of Events）。昔日，那七子的生父正是凭借此剑诛灭了企图毁灭苍生的大鹏鸟克鲁吉斯（Kroojis），剑柄上至今仍残留着大鹏鸟的血迹。意下如何，我的父亲费什纳瓦特——我们是否全力以赴夺取此剑？”
+宰相闻言神色大振，喜道：“智慧卓绝之女、指路明灯啊！快细细道来，我们该当如何行事。”
+努尔卡之子努尔娜继续说道：“父亲，您深知我精通各门巫术，我之所以能有今日与未来，全赖巫术之功。您亦知晓我手中奴役着一尊神怪，一口气便能连施十一道咒语。在这少年夺取神剑的征途中，我能助他的一臂之力必是无价之宝！
+
+===Original===
+
+Now to reach Aklis and the Sword there are three things needed﻿—charms: and one is a phial full of the waters of Paravid from the wells in the mountain yonside the desert; and one, certain hairs that grow in the tail of the horse Garraveen, he that roameth wild in the meadows of Melistan; and one, that the youth gather and bear to Aklis, for the white antelope Gulrevaz, the Lily of the Lovely Light that groweth in the hollow of the crags over the Enchanted Sea: with these spells he will command the Sword of Aklis, and nothing can bar him passage. Moreover I will expend in his aid all my subtleties, my transformations, the stores of my wisdom. Many seek this Sword, and people the realms of Rabesqurat, or are beasts in Aklis, or crowned Apes, or go to feed the Roc, Kroojis, in the abyss beneath the Roc’s-egg bridge; but there’s virtue in Shibli Bagarag: *wullahy!* I am wistful in him of the hand of Destiny, and he will succeed in this undertaking if he dareth it.”
+Shibli Bagarag cried, “At thy bidding, O Noorna! Care I for dangers? I’m on fire to wield the Sword, and master the Event.”
+Thereupon, Noorna bin Noorka arose instantly, and took him by the cheeks a tender pinch, and praised him. Then drew she round him a circle with her forefinger that left a mark like the shimmering of evanescent green flame, saying, “White was the day I set eyes on thee!” Round the Vizier, her father, she drew a like circle; and she took an unguent, and traced with it characters on the two circles, and letters of strange form, arrowy, lance-like, like leaning sheaves, and crouching baboons, and kicking jackasses, and cocks a-crow, and lutes slack-strung; and she knelt and mumbled over and over words of magic, like the drone of a bee to hear, and as a roll of water, nothing distinguishable. After that she sought for an unguent of a red colour, and smeared it on a part of the floor by the corner of the room, and wrote on it in silver fluid a word that was the word “Eblis,” and over that likewise she droned awhile. Presently she arose with a white-heated face, the sweat on her brow, and said to Shibli Bagarag and Feshnavat hurriedly and in a harsh tone, “How? have ye fear?”
+They answered, “Our faith is in Allah, our confidence in thee.”
+Said she then, “I summon the genie I hold in bondage. He will be wrathful; but ye are secure from him.
+
+===Chinese===
+
+如今若要抵达阿克利斯并取得神剑，需备齐三样护身法宝：其一，是装满大漠彼方深山古井中帕拉维德之水（the waters of Paravid）的小药瓶；其二，是游荡在梅利斯坦（Melistan）草场上的野马加拉文（Garraveen）尾巴上的若干缕鬃毛；其三，是少年必须采撷生长在迷境之海（the Enchanted Sea）峭壁石缝中的妙光百合（the Lily of the Lovely Light），带往阿克利斯献给那头白羚羊古尔雷瓦兹（Gulrevaz）：备齐这三桩法宝，他便能号令阿克利斯神剑，天地间再无阻碍能拦住他的去路。不仅如此，我更会倾尽平生所学，以一切机巧、变形术与满腹韬略全力相助。世间求取此剑者数不胜数，却大多沦为拉贝斯库拉特领地的亡魂，或变成阿克利斯的走兽、戴王冠的猿猴，或跌落大鹏蛋石桥底下的万丈深渊，沦为大鹏鸟克鲁吉斯腹中的口粮；然而希布利·巴加拉格身负异禀：凭安拉起誓（wullahy）！我在他身上真切感受到了命运之手的主宰，只要他敢作敢当，此行必克大功。”
+希布利·巴加拉格高呼：“悉听你的差遣，努尔娜！我何惧凶险？我早已满腔热血，誓要挥舞神剑，成就命定大事！”
+努尔卡之子努尔娜闻言当即起身，温存地轻捏他的脸颊，对他赞赏有加。接着她用食指在他周身画了一道圆圈，指尖留下一道如幽幽青焰般闪烁跳动的痕迹，口中说道：“初遇你之日乃吉祥之日！”随后她在父亲宰相身周亦画下了同样的圆圈；她取出一盒油膏，在两个圆圈周围勾勒出神秘的符文与形状怪异的字母，有的形似箭矢，有的利如长矛，有的状如斜倚的麦捆、蜷伏的狒狒、尥蹶子的野驴、啼鸣的雄鸡以及松了弦的鲁特琴；她双膝跪地，翻来覆去喃喃念诵咒语，听来宛如群蜂嗡鸣，又似流水翻滚，教人浑然莫辨。随后她又寻出一盒红色的药膏，涂抹在房间一角的地板上，以银色药液在上面书写了一个名讳，赫然便是“易卜劣斯”（Eblis），她俯在上面同样低吟了良久。不多时，她面带苍白狂热之色缓缓站起，额头上沁满了汗珠，急促而厉声对希布利·巴加拉格与费什纳瓦特道：“怎么？你们心中可有畏惧？”
+二人齐声答道：“我们虔信安拉，对你深信不疑。”
+她这才说道：“我即将召唤那尊被我奴役的神怪。他必会怒火滔天；但在这圆圈之中，你们安然无恙。
+
+===Original===
+
+He’s this moment in the farthest region of Earth, doing ill, as is his wont, and the wont of the stock of Eblis.”
+So the Vizier said, “He’ll be no true helper, this genie, and I care not for his company.”
+She answered, “O my father! leave thou that to me. What says the poet?﻿—
+
+> “ ‘It is the sapiency of fools,
+
+To shrink from handling evil tools.’ ”
+
+===Chinese===
+
+“他此时此刻正身处大地最偏远的角落作恶多端，这正是他的本性，亦是易卜劣斯一脉子孙的宿习。”
+宰相闻言说道：“这神怪绝不会是真心相助的盟友，我可不愿与他为伍。”
+她答道：“父亲！一切交由我来处置便是。正如诗人所言：
+
+> ‘凡遇恶物便畏缩不敢御用者，
+> 乃是愚人自命的聪明。’
+
+===Original===
+
+Now, while she was speaking, she suddenly inclined her ear as to a distant noise; but they heard nothing. Then, after again listening, she cried in a sharp voice, “Ho! muffle your mouths with both hands, and stir not from the ring of the circles, as ye value life and its blessings.”
+So they did as she bade them, and watched her curiously. Lo! she swathed the upper and lower part of her face in linen, leaving the lips and eyes exposed; and she took water from an ewer, and sprinkled it on her head, and on her arms and her feet, muttering incantations. Then she listened a third time, and stooped to the floor, and put her lips to it, and called the name, “Karaz!” And she called this name seven times loudly, sneezing between whiles. Then, as it were in answer to her summons, there was a deep growl of thunder, and the palace rocked, tottering; and the air became smoky and full of curling vapours. Presently they were aware of the cry of a cat, and its miaulings; and the patch of red unguent on the floor parted and they beheld a tawny cat with an arched back. So Noorna bin Noorka frowned fiercely at the cat, and cried, “This is thy shape, O Karaz; change! for it serves not the purpose.”
+The cat changed, and was a leopard with glowing yellow eyes, crouched for the spring. So Noorna bin Noorka stamped, and cried again, “This is thy shape, O Karaz; change! for it serves not the purpose.”
+And the leopard changed, and was a serpent with many folds, sleek, curled, venomous, hissing.
+Noorna bin Noorka cried in wrath, “This is thy shape, O Karaz; change! or thou’lt be no other till Eblis is accepted in Paradise.”
+And the serpent vanished. Lo! in its place a genie of terrible aspect, black as a solitary tree seared by lightning; his forehead ridged and cloven with red streaks; his hair and ears reddened; his eyes like two hollow pits dug by the shepherd for the wolf, and the wolf in them. He shouted, “What work is it now, thou accursed traitress?”
+Noorna replied, “I’ve need of thee!”
+He said, “What shape?”
+She answered, “The shape of an ass that will carry two on its back, thou Perversity!”
+Upon that, he cried, “O faithless woman, how long shall I be the slave of thy plotting? Now, but for that hair of my head, plucked by thy hand while I slept, I were free, no doer of thy tasks. Say, who be these that mark us?”
+
+===Chinese===
+
+她话音刚落，便抬头凝神侧耳倾听；她用亚麻布紧紧缠绕住自己脸部的上下两端，只露出双唇与双目；随后自水壶中取水，洒在自己的头顶、双臂与双足之上，口中念念有词。接着她第三次侧耳倾听，弯腰俯伏在地，以唇贴地，呼唤那个名字：“卡拉兹（Karaz）！”她接连高声呼唤了七次这个名号，其间时不时打着喷嚏。紧接着，仿佛是在应答她的召请，平地响起一阵低沉可怖的滚雷，整座宫殿剧烈摇晃、几近坍塌；殿内空气弥漫着浓烟，缭绕着滚滚烟雾。不多时，众人听见一阵阵猫叫声；地板上那块涂着红色药膏的地方骤然裂开，只见一只拱起脊背的黄褐皮毛野猫显现出来。努尔卡之子努尔娜见状厉声皱眉，对着野猫喝道：“这便是你的化身吗，卡拉兹；速速变换！这般模样派不上用场。”
+野猫应声而变，化作一头闪烁着黄色凶光的金钱豹，伏地蓄势待扑。努尔卡之子努尔娜用力顿足，再度喝道：“这便是你的化身吗，卡拉兹；速速变换！这般模样派不上用场。”
+金钱豹随即变换，化作一条盘绕层叠的长蛇，鳞片光滑，身躯蜿蜒盘曲，口吐毒信，嘶嘶作响。
+努尔卡之子努尔娜勃然大怒道：“这便是你的化身吗，卡拉兹；速速变换！否则在易卜劣斯重获乐园恩准之前，你便永生永世以此模样苟活！”
+长蛇瞬间消逝无踪。看哪！取而代之的是一尊相貌可怖的神怪，浑身漆黑如被雷殛焦枯的孤树；额头布满纵横交错的血红裂痕；须发与双耳赤红如火；一双怪眼犹如牧羊人用来捕狼的幽深陷坑，而坑底正卧着恶狼。他狂暴咆哮道：“你这该死的女叛徒，如今又要派我做什么苦差？”
+努尔娜答道：“我需用你！”
+他问：“要何模样？”
+她答道：“化作一头足以承载二人骑乘的毛驴，你这冥顽不灵的顽孽！”
+神怪闻言大吼道：“无信无义的妇人，我还要被你的阴谋诡计奴役到几时？若非你趁我熟睡之际拔下了我头顶的那根发丝，我早已是自由之身，何须为你效犬马之劳。快说，那两个打量着我们的厮鸟是何人？”
+
+===Original===
+
+She answered, “One, the Vizier Feshnavat; and one, Shibli Bagarag of Shiraz, he that’s destined to shave Shagpat, the son of Shimpoor, the son of Shoolpi, the son of Shullum; and the youth is my betrothed.”
+Now, at her words the whole genie became as live coal with anger, and he panted black and bright, and made a stride toward Shibli Bagarag, and stretched his arm out to seize him; but Noorna blew quickly on the circles she had drawn, and the circles rose up in a white flame high as the heads of those present, and the genie shrank hastily back from the flame, and was seized with fits of sneezing. Then she said in scorn, “Easily, O Karaz, is a woman outwitted! Surely I could not guess what would be thy action! and I was wanting in foresight and insight! and I am a woman bearing the weight of my power as a woodman staggereth under the logs he hath felled!”
+Now, at her words the whole genie became as live coal with anger, and he panted black and bright, and made a stride toward Shibli Bagarag, and stretched his arm out to seize him; but Noorna blew quickly on the circles she had drawn, and the circles rose up in a white flame high as the heads of those present, and the genie shrank hastily back from the flame, and was seized with fits of sneezing. Then she said in scorn, “Easily, O Karaz, is a woman outwitted! Surely I could not guess what would be thy action! and I was wanting in foresight and insight! and I am a woman bearing the weight of my power as a woodman staggereth under the logs he hath felled!”
+So she taunted him, and he still sneezing and bent double with the might of the sneeze. Then said Noorna in a stern voice, “No more altercation between us! Wait thou here till I reappear, Karaz!”
+Thereupon, she went from them; and the two, Feshnavat and Shibli Bagarag, feared greatly being left with the genie, for he became all colours, and loured on them each time that he ceased sneezing. He was clearly menacing them when Noorna returned, and in her hand a saddle made of hide, traced over with mystic characters and gold stripes.
+So she cried, “Take this!” Then, seeing he hesitated, she unclosed from her left palm a powder, and scattered it over him; and he grew meek, and the bending knee of obedience was his, and he took the saddle. So she said, “ ’Tis well! Go now, and wait outside the city in the shape of an ass, with this saddle on thy back.”
+
+===Chinese===
+
+她答道：“一位是宰相费什纳瓦特；另一位是设拉子的希布利·巴加拉格，正是命中注定要剃光舒伦之子舒尔皮之子欣普尔之子沙格帕特之人；这少年乃是我的未婚夫。”
+神怪听闻此言，浑身因狂怒而烧得如同一块滚烫的活炭，喘息间黑亮凶光闪烁，跨步上前直扑希布利·巴加拉格，伸出巨臂欲将他生擒；但努尔娜迅速吹了一口气拂过她画下的圆圈，圈子顿时升腾起一人多高的炽白烈焰，神怪见状慌忙倒退躲避烈火，紧接着连打喷嚏止不住。于是她轻蔑讥讽道：“女人当真容易被瞒过哄骗啊，卡拉兹！我怎会料不到你的一举一动？莫非我还欠缺远见与洞察？莫非我这弱女子扛不起自身的法力，恰似樵夫被自己砍倒的原木压得步履蹒跚不成？”
+神怪听闻此言，浑身因狂怒而烧得如同一块滚烫的活炭，喘息间黑亮凶光闪烁，跨步上前直扑希布利·巴加拉格，伸出巨臂欲将他生擒；但努尔娜迅速吹了一口气拂过她画下的圆圈，圈子顿时升腾起一人多高的炽白烈焰，神怪见状慌忙倒退躲避烈火，紧接着连打喷嚏止不住。于是她轻蔑讥讽道：“女人当真容易被瞒过哄骗啊，卡拉兹！我怎会料不到你的一举一动？莫非我还欠缺远见与洞察？莫非我这弱女子扛不起自身的法力，恰似樵夫被自己砍倒的原木压得步履蹒跚不成？”
+她这般连连出言讥诮，神怪仍在不住打喷嚏，整个人被剧烈的喷嚏折腾得弯腰躬身。接着努尔娜严厉呵斥道：“休要再多费唇舌！在此静候，待我回来，卡拉兹！”
+说罢，她转身离去；费什纳瓦特与希布利·巴加拉格同这尊神怪独处，心中惊惧万分，只见他通体变幻出万道凶光，每打完一个喷嚏便狠狠怒视二人。正当他明显目露杀机、虎视眈眈之际，努尔娜回到了殿中，手里托着一具由兽皮制成的鞍辔，上面描绘着神秘的符文与道道金纹。
+她喝道：“接下此物！”见他犹豫不决，她摊开左掌，将掌心中的一撮药粉洒在他身上；神怪顿时变得驯服温顺，曲膝下跪遵从法旨，伸手接过了鞍辔。于是她道：“甚好！如今便速去城外等候，化作毛驴模样，背上披挂此鞍。”
+
+===Original===
+
+The genie groaned, and said, “To hear is to obey!” And he departed with those words, for she held him in bondage. Then she calmed down the white flames of the circles that enclosed Shibli Bagarag and the Vizier Feshnavat, and they stepped forth, marvelling at the greatness of her sorceries that held such a genie in bondage.
+
+===Chinese===
+
+神怪哀叹一声，道：“谨遵法旨！”说完便奉命离去，盖因他受制于她的法力羁绊。随后努尔娜平息了笼罩在希布利·巴加拉格与宰相费什纳瓦特身周的白色火圈，二人迈步走出，无不惊叹于她通天彻地的巫术，竟能将这等凶顽的神怪死死禁锢掌控。
+
+## The Well of Paravid / 帕拉维德之井
+===Original===
+
+Now, there was haste in the movements of Noorna bin Noorka, and she arrayed herself and clutched Shibli Bagarag by the arm, and the twain departed from Feshnavat the Vizier, and came to the outside of the city, and lo! there was the genie by a well under a palm, and he standing in the shape of an ass, saddled. So they mounted him, and in a moment they were in the midst of the desert, and naught round them save the hot glimmer of the sands and the grey of the sky. Surely, the ass went at such a pace as never ass went before in this world, resting not by the rivulets, nor under the palms, nor beside the date-boughs; it was as if the ass scurried without motion of his legs, so swiftly went he. At last the desert gave signs of a border on the low line of the distance, and this grew rapidly higher as they advanced, revealing a country of hills and rocks, and at the base of these the ass rested.
+So Noorna said, “This desert that we have passed, O my betrothed, many are they that perish in it, and reach not the well; but give thanks to Allah that it is passed.”
+Then said she, “Dismount, and be wary of moving to the front or to the rear of this ass, and measure thy distance from the lash of his tail.”
+So Shibli Bagarag dismounted, and followed her up the hills and the rocks, through ravines and gorges of the rocks, and by tumbling torrents, among hanging woods, over perilous precipices, where no sun hath pierced, and the bones of travellers whiten in loneliness; and they continued mounting upward by winding paths, now closed in by coverts, now upon open heights having great views, and presently a mountain was disclosed to them, green at the sides high up it; and Noorna bin Noorka said to Shibli Bagarag, “Mount here, for the cunning of this ass can furnish him no excuse further for making thee food for the birds of prey.”
+So Shibli Bagarag mounted, and they ceased not to ascend the green slopes till the grass became scanty and darkness fell, and they were in a region of snow and cold. Then Noorna bin Noorka tethered the ass to a stump of a tree and breathed in his ear, and the ass became as a creature carved in stone; and she drew from her bosom two bags of silk, and blew in one and entered it, bidding Shibli Bagarag do likewise with the other bag; and he obeyed her, drawing it up to his neck, and the delightfulness of warmth came over him.
+
+===Chinese===
+
+此时，努尔卡之子努尔娜（Noorna bin Noorka）行动甚为急促，她穿戴整齐，一把抓起希布利·巴加拉格（Shibli Bagarag）的手臂，二人辞别宰相费什纳瓦特（Feshnavat），径直来到城外。看哪！只见那神怪正立在一株棕榈树下的井旁，已化作一头备好了鞍鞯的毛驴。二人当即跨上驴背，转瞬间便已置身大漠深处，四顾茫茫，唯见灼热滚烫的茫茫沙浪与灰蒙蒙的苍穹。委实如此，那毛驴奔跑的步伐世间从未有哪头驴能及，遇溪流不歇，逢棕榈不停，过椰枣林亦不作逗留；它疾驰如飞，快得仿佛四蹄未动便已掠过千山万水。最终，极目远眺的地平线上显露出了荒漠的边际，随着二人不断前行，地平线急剧拔高，露出一片丘陵嶙峋、怪石林立的险境，毛驴便在山脚下停住了蹄步。
+努尔娜说道：“我订亲的夫君啊，我们方才穿越的这片荒漠，不知有多少人丧命其间、终未抵达灵井；但当感谢安拉，我们已安然度过。”
+接着她又嘱咐道：“下来吧，切记不可走到这头毛驴的前头或后头，须得同它抽打的尾巴保持距离。”
+希布利·巴加拉格便跳下驴背，尾随在她身后攀登丘陵怪石，穿行于道道石沟峡谷之间，掠过奔腾倾泻的激流，穿过悬岩绝壁上的丛林，越过险象环生的悬崖峭壁——那是日光从未照临之地，路倒旅人的白骨在孤寂中泛着森森白光。他们沿着蜿蜒的小径不断向上攀登，时而被密林遮蔽，时而踏上视野开阔的高岗；不久，一座半山腰郁郁葱葱的高山展现在眼前。努尔卡之子努尔娜对希布利·巴加拉格道：“在这里上驴吧，纵然这头驴再狡黠多诈，此地也再找不出借口将你抛下喂猛禽了。”
+希布利·巴加拉格于是重新上驴，他们沿着青翠的山坡不停向上攀行，直至草木渐趋稀疏，暮色四合，二人已置身于一片冰雪严寒之地。努尔卡之子努尔娜将毛驴拴在一截树桩上，对着驴耳轻轻吹了一口气，那驴登时化作一尊石雕般的死物；随后她从怀中取出两只丝袋，对着其中一只吹了口气便钻了进去，同时吩咐希布利·巴加拉格钻进另一只丝袋。青年依言照办，将丝袋一直拉到脖颈处，顿觉一股融融暖意通体舒泰。
+
+===Original===
+
+Then said she, “Tomorrow, at noon, we shall reach near the summit of the mountain and the Well of Paravid, if my power last over this ass; and from that time thou wilt be on the high road to greatness, so fail not to remember what I have done for thee, and be not guilty of ingratitude when thy hand is the stronger.”
+He promised her, and they lay and slept. When he awoke the sun was half-risen, and he looked at Noorna bin Noorka in the silken bag, and she was yet in the peacefulness of pleasant dreams; but for the ass, surely his eyes rolled, and his head and fore legs were endued with life, while his latter half seemed of stone. And the youth called to Noorna bin Noorka, and pointed to her the strangeness of the condition of the ass. As she cast eyes on him she cried out, and rushed to him, and took him by the ears and blew up his nostrils, and the animal was quiet. Then she and Shibli Bagarag mounted him again, and she said to him, “It is well thou wert more vigilant than I, and that the sun rose not on this ass while I slept, or my enchantment would have thawed on him, and he would have ’scaped us.”
+She gave her heel to the ass, and the ass hung his tail in sullenness and drooped his head; and she laughed, crying, “Karaz, silly fellow! do thy work willingly, and take wisely thine outwitting.”
+She jeered him as they journeyed, and made the soul of Shibli Bagarag merry, so that he jerked in his seat upon the ass. Now, as they ascended the mountain they came to the opening of a cavern, and Noorna bin Noorka halted the ass, and said to Shibli Bagarag, “We part here, and I wait for thee in this place. Take this phial, and fill it with the waters of the well, after thy bath. The way is before thee﻿—speed on it.”
+He climbed the sides of the mountain, and was soon hidden in the clefts and beyond the perches of the vulture. She kept her eyes on the rocky point when he disappeared, awaiting his return; and the sun went over her head and sank on the yonside of the mountain, and it was by the beams of the moon that she beheld Shibli Bagarag dropping from the crags and ledges of rock, sliding and steadying himself downward till he reached her with the phial in his hand, filled; and he was radiant, as it were divine with freshness, so that Noorna, before she spoke welcome to him, was lost in contemplating the warm shine of his visage, calling to mind the poet’s words:
+
+===Chinese===
+
+随后她说道：“明日正午，只要我的法力还能镇得住这头蠢驴，我们便能抵达山巅附近的帕拉维德之井（Well of Paravid）；自那时起，你便踏上了通往显赫伟业的青云之路。因此切莫忘记我为你所付出的一切，日后当你权势在握、羽翼丰满之时，切不可忘恩负义。”
+希布利·巴加拉格向她郑重许诺，二人便躺下沉沉睡去。待他醒来之时，红日已升起半边，他瞧了瞧睡在丝袋中的努尔卡之子努尔娜，见她依旧沉浸在香甜安详的美梦之中；然而那头毛驴却骨碌碌转动着眼珠，脑袋与前蹄已恢复了生机，后半截身子却依然如石头般僵硬。青年急忙唤醒努尔卡之子努尔娜，指着毛驴的怪异模样给她看。她定睛一瞧，惊呼一声，猛扑上前一把揪住驴耳朵，对着它的两个鼻孔吹了一口气，那牲畜这才老实下来。随后她同希布利·巴加拉格重新跨上驴背，她对青年道：“多亏你比我警觉，日光未曾在我熟睡时全然照在这头驴身上，否则施在它身上的法术一旦解冻，它定会从我们手中溜之大吉。”
+她用脚跟踢了踢驴肚子，那毛驴怏怏不乐地耷拉着尾巴，垂下脑袋；努尔娜大笑着打趣道：“卡拉兹（Karaz），你这蠢汉！老老实实干活吧，既然斗智落了下风，就乖乖认栽服气吧。”
+一路上她不住地嘲弄奚落那驴，逗得希布利·巴加拉格心花怒放，在驴背上笑得前仰后合。当他们攀爬到半山腰时，来到了一处山洞入口，努尔卡之子努尔娜勒停毛驴，对希布利·巴加拉格道：“我们便在此分手，我在此处候你归来。带上这只晶瓶，待你在井中沐浴之后，将瓶中注满井水。前路已在脚下——速去速回吧。”
+青年攀上山岩，很快便隐没在崇山峻岭与兀鹰栖息的绝壁深处。努尔娜目不转睛地凝望着他消失的岩角，静候他的归期；烈日自她头顶掠过，缓缓沉入大山背面。直到月洒清辉之际，她才看见希布利·巴加拉格从悬崖峭壁上一级级攀援而下，一路滑降、借力稳住身形，手中握着注满井水的晶瓶回到了她面前；只见他容光焕发，通体透着一股宛若天人的清爽朝气，以至于努尔娜尚未开口道喜，便已痴痴沉醉在他脸上那抹温润动人的光华之中，心中不禁浮现出诗人的诗句：
+
+===Original===
+
+> “The wealth of light in sun and moon,
+
+All nature’s wealth,
+
+Hath mortal beauty for a boon
+
+When match’d with health.”
+
+Then said she, “O Shibli Bagarag, ’tis achieved, this first of thy tasks; for mutely on the fresh red of thy mouth, my betrothed, speaketh the honey of persuasiveness, and the children of Aklis will not resist thee.” So she took the phial from him and led forth the ass, and the twain mounted the ass and descended the slopes of the mountain in moonlight; and Shibli Bagarag said, “Lo! I have marked wonders, and lived a life since our parting; and this well, ’tis a miracle to dip in it, and by it sit many maidens weeping and old men babbling, and youths that were idle youths striking bubbles from the surface of the water. The well is rounded with marble, and the sky is clear in it, cool in it, the whole Earth imaged therein.”
+Then Noorna said, “Hadst thou a difficulty in obtaining the waters of the well?”
+He answered, “Surely all was made smooth for me by thy aid. Now when I came to the well I marked not them by it, but plunged, and the depth of that well seemed to me the very depth of the Earth itself, so went I ever downward; and when I was near the bottom of the well I had forgotten life above, and lo! no sooner had I touched the bottom of the well when my head emerged from the surface: ’twas wondrous! But for a sign that touched the bottom of the well, see, O Noorna bin Noorka, the Jewel, the one of myriads that glitter at the bottom, and I plucked it for a gift to thee.”
+So Noorna took the Jewel from his hand that was torn and crimson, and she cried, “Thou fair youth, thou bleedest with the plucking of it, and it was written, no hand shall pluck a jewel at the bottom of that well without letting of blood. Even so it is! Worthy art thou, and I was not mistaken in thee.”
+At her words Shibli Bagarag burst forth into praises of her, and he sang:
+
+> “What is my worthiness
+
+Match’d with thy worth?
+
+Darkness and earthiness,
+
+Dust and dearth!
+
+“O Noorna, thou art wise above women: great and glorious over them.”
+In this fashion the youth lauded her that was his betrothed, but she exclaimed, “Hush! or the jealousy of this ass will be aroused, and of a surety he’ll spill us.”
+Then he laughed and she laughed till the tail of Karaz trembled.
+
+===Chinese===
+
+> “日月所赋万丈光，
+乾坤造化尽琳琅；
+凡人之美成至宝，
+更借康健耀韶华。”
+
+随后她说道：“希布利·巴加拉格啊，你的首桩重任大功告成；我订亲的夫君，如今在你鲜红饱满的双唇之上，默默流淌着令人折服的甘美口才，阿克利斯之子（children of Aklis）绝难抵御你的言辞。”说罢，她从青年手中接过晶瓶，牵过毛驴，二人跨上驴背，在皎洁的月色中顺着山坡向下行去。希布利·巴加拉格叹道：“看哪！自我们分手以来，我饱览奇观，仿佛重活了一世；那口井，跳入其中当真神妙无双——井旁坐着许多垂泪的少女和絮絮叨叨的老叟，还有游手好闲的青年正拍打着水面上的水泡玩耍。整座水井以大理石环砌而成，苍穹倒映其间，清澄明彻、清凉怡人，仿佛整个人间大地皆尽收其中。”
+努尔娜问道：“你取这井水可曾历经艰险？”
+他答道：“全仗你的庇佑，一切皆顺遂无比。方才我来到井边，并未多看井旁众人一眼，纵身便跃入水中；只觉那井水幽深宛如直通大地最深处，我便这般一直向下潜去；待接近井底时，我早已将尘世万物忘得一干二净。看哪！正当我触及井底的刹那，我的脑袋竟奇迹般浮出了水面——当真是不可思议！至于我曾潜及井底的明证，看哪，努尔卡之子努尔娜，这颗宝珠（Jewel）乃是井底千万颗闪烁宝珠中的一颗，我特意将它采来赠予你。”
+努尔娜从他那擦伤流血、通红的手掌中接过宝珠，惊呼道：“好一位俊朗青年，你为采这宝珠竟伤痕累累、鲜血淋漓；古书有云，若非流血挂彩，绝无凡人之手能采得井底宝珠。果不其然！你当真配得上这番作为，我果然没有看错你。”
+听闻此言，希布利·巴加拉格情不自禁对她大加赞美，放声高歌道：
+
+> “若比卿之尊与德，
+我身何足论轩昂？
+不过幽暗凡俗质，
+满目尘埃尽枯黄！
+
+“噢，努尔娜，你的智慧凌驾于众妇之上，尊荣显赫远胜群芳。”
+青年便是这般赞美自己的未婚妻，努尔娜却急忙喊道：“嘘！快住嘴！否则这头驴的妒火被激起来，准会把我们俩全掀翻在地不可。”
+听到这话，他不由得哈哈大笑，努尔娜也跟着笑了起来，直笑得卡拉兹的驴尾巴都跟着颤抖不已。
+
+## The Horse Garraveen / 神驹加拉文
+===Original===
+
+Now, they descended leisurely the slopes of the mountain, and when they were again in the green of its base, Noorna called to the ass, “Ho! Karaz! Sniff now the breezes, for the end of our journey by night is the meadows of Melistan. Forward in thy might, and bray not when we are in them, for thy comfort’s sake!”
+The ass sniffed, turning to the four quarters, and chose a certain direction, and bore them swiftly over hills and streams eddying in silver; over huge mounds of sand, where the tents of Bedouins stood in white clusters; over lakes smooth as the cheeks of sleeping loveliness; by walls of cities, mosques, and palaces; under towers that rose as an armed man with the steel on his brows and the frown of battle; by the shores of the pale foaming sea it bore them, going at a pace that the Arab on his steed outstrippeth not. So when the sun was red and the dews were blushing with new light, they struggled from a wilderness of barren broken ground, and saw beneath them, in the warm beams, green, peaceful, deep, the meadows of Melistan. They were meadows dancing with flowers, as it had been fresh damsels of the mountain, fair with variety of colours that were so many gleams of changing light as the breezes of the morn swept over them; lavish of hues, of sweetness, of pleasantness, fir for the souls of the blest.
+Then, after they had gazed awhile, Noorna bin Noorka said, “In these meadows the horse Garraveen roameth at will. Heroes of bliss bestride him on great days. He is black to look on; speed quivers in his flanks like the lightning; his nostrils are wide with flame; there is that in his eye which is settled fire, and that in his hoofs which is ready thunder; when he paws the Earth kingdoms quake: no animal liveth with blood like the horse Garraveen. He is under a curse, for that he bore on his back one who defied the Prophet. Now, to make him come to thee thou must blow the call of battle, and to catch him thou must contrive to strike him on the fetlock as he runs with this musk-ball which I give thee; and to tame him thou must trace between his eyes a figure or the crescent with thy forenail. When that is done, bring him to me here, where I await thee, and I will advise thee further.”
+So she said, “Go!”
+
+===Chinese===
+
+他们从容不迫地下了山坡，当再次踏上山脚的青葱草木时，努尔娜呼唤毛驴道：“喂！卡拉兹！快嗅嗅风向，我们今夜行程的终点便是梅利斯坦（Melistan）草场。使出你的全部气力前行，到了草场切勿乱叫，这可是为了你自己的安危着想！”
+毛驴四面嗅了嗅，选定了一个方向，驮着他们迅疾飞奔，穿过重重山峦与银波荡漾的溪流；掠过浩瀚的沙丘，那里的贝都因人帐篷宛如一簇簇白云；越过平滑如沉睡佳人脸颊的湖泊；掠过城墙、清真寺与巍峨宫殿；穿过那宛如顶盔贯甲、怒容满面的披甲武士般高耸的塔楼；沿着翻卷着惨白浪花的海岸疾驰，速度之快，纵是策马疾驰的阿拉伯骑士也难以企及。当日轮泛红、晨露在初升曙光中泛起羞红之色时，他们终于穿过了一片崎岖荒凉的荒野，只见在他们脚下的温暖晨曦中，苍翠、静谧、深邃的梅利斯坦草场展现在眼前。那片草场上百花摇曳起舞，宛如山野间亭亭玉立的娇俏少女，晨风轻拂而过，万紫千红变幻出道道流光；那里芬芳馥郁、令人心旷神怡，端的是供蒙福之魂憩息的福地。
+凝神观望片刻后，努尔卡之子努尔娜（Noorna bin Noorka）说道：“神驹加拉文（Garraveen）便在这片草场上自由游荡。唯有得享极乐的盖世豪杰方能在重大吉日跨上它的马背。它通体漆黑如墨；疾风般的速度宛如雷电在它两侧肋部颤动；它的鼻孔喷吐着熊熊烈焰；它的眸中燃烧着永不熄灭的炽火，蹄下蕴藏着蓄势待发的滚滚天雷；当它蹄踏大地之时，列国皆为之震颤：世间万兽绝无任何生灵能拥有神驹加拉文这般高贵的血统。它身受诅咒，盖因它曾驮负过一位胆敢违抗先知之人。如今，若要引它来到你身旁，你必须吹响出征的战阵号令；若要将它擒获，你必须在它飞奔之际设法用我赐予你的这枚麝香丸击中它的后蹄髢；若要将它驯服，你必须用食指指甲在它的双眼之间勾勒出一弯新月的印记。待功成之后，将它牵至我在此守候之处，我自会进一步指点于你。”
+说罢，她道：“去吧！”
+
+===Original===
+
+and Shibli Bagarag showed her the breadth of his shoulders, and stepped briskly toward the meadows, and was soon brushing among the flowers and soft mosses of the meadows, lifting his nostrils to the joyful smells, looking about him with the broad eye of one that hungereth for a coming thing. The birds went up above him, and the trees shook and sparkled, and the waters of brooks and broad rivers flashed like waving mirrors waved by the slave-girls in sport when the beauties of the harem riot and dip their gleaming shoulders in the bath. He wandered on, lost in the gladness that lived, till the loud neigh of a steed startled him, and by the banks of a river before him he beheld the horse Garraveen stooping to drink of the river; glorious was the look of the creature﻿—silver-hoofed, fashioned in the curves of beauty and swiftness. So Shibli Bagarag put up his two hands and blew the call of battle, and the horse Garraveen arched his neck at the call, and swung upon his haunches, and sought the call, answering it, and tossing his mane as he advanced swiftly. Then, as he neared, Shibli Bagarag held the musk-ball in his fingers, and aimed at the fetlock of the horse Garraveen, and flung it, and struck him so that he stumbled and fell. He snorted fiercely as he bent to the grass, but Shibli Bagarag ran to him, and grasped strongly the tuft of hair hanging forward between his ears, and traced between his fine eyes a figure of the crescent with his forenail, and the horse ceased plunging, and was gentle as a colt by its mother’s side, and suffered Shibli Bagarag to bestride him, and spurn him with his heel to speed, and bore him fleetly across the fair length of the golden meadows to where Noorna bin Noorka sat awaiting him. She uttered a cry of welcome, saying, “This is achieved with diligence and skill, O my betrothed! and on thy right wrist I mark strength like a sleeping leopard, and the children of Aklis will not resist thee.”
+So she bade him alight from the horse, but he said, “Nay.” And she called to him again to alight, but he cried, “I will not alight from him! By Allah! such a bounding wave of bliss have I never yet had beneath me, and I will give him rein once again; as the poet says:
+
+> “ ‘Divinely rings the rushing air
+
+When I am on my mettled mare:
+
+When fast along the plains we fly,
+
+A creature of the heavens am I.’ ”
+
+===Chinese===
+
+希布利·巴加拉格（Shibli Bagarag）向她展现了宽阔健硕的背影，迈着矫健的步伐朝草场走去，不多时便在草场的繁花与柔软苔藓间穿行，他仰起鼻息深吸着令人愉悦的芳香，放眼四顾，目光宛若一位渴盼着宿命降临的勇士。群鸟在他头顶盘旋，树木婆娑闪烁，溪流与宽阔江河的水面波光粼粼，恰若后宫佳丽嬉戏沐浴、浸润晶莹香肩时女奴手中挥舞翻动的明镜。他一路漫步前行，沉醉在蓬勃生机之中，忽听一声高亢的战马嘶鸣令他心头一惊；在前方的一条河畔，他看见神驹加拉文正俯身在河边饮水；那生灵的英姿端的是神武非凡——生就银蹄，身形勾勒出集优美与迅疾于一身的绝妙线条。于是希布利·巴加拉格合拢双掌吹响了出征的战阵号令，神驹加拉文闻声昂起马颈，后蹄发力调转马身，循着号令长嘶应答，甩动鬃毛疾驰而来。待它靠近之际，希布利·巴加拉格指尖捏紧麝香丸，瞄准神驹加拉文的蹄髢猛掷过去，正中目标，打得神驹踉跄摔倒在地。它扑倒在草丛中狂暴地打着响鼻，但希布利·巴加拉格飞奔上前，一把死死抓住它双耳间向前垂落的马鬃，用食指指甲在它俊美的双眼之间划出一道新月印记；神驹顿时不再挣扎暴跳，变得宛如依偎在母马身旁的小马驹般温顺驯服，任由希布利·巴加拉格跨上马背，以脚后跟策马加速，载着他轻快飞驰过广袤辽阔的金黄草场，直奔努尔卡之子努尔娜端坐守候之处。她发出一声欢呼相迎，道：“我的未婚夫啊，此事办得何等敏捷利落！我在你的右手腕上看到了一股宛若沉睡金钱豹般的磅礴神力，阿克利斯（Aklis）的子嗣定无法抗拒于你。”
+于是她命他下马，他却道：“不。”她再次呼唤他下马，他却高喊道：“我绝不下马！凭安拉起誓！我还从未体会过胯下这般如狂涛奔涌般的极乐，我定要再纵马狂奔一回；正如诗人所言：
+
+> ‘当我跨上烈性的雌马，
+> 扑面的疾风奏响神圣的乐章；
+> 当我们在平原上风驰电掣，
+> 我便化作了九天之上的神明。’
+
+===Original===
+
+Then she levelled her brows at him, and said gravely, “This is the temptation thou art falling into, as have thousands before thy time. Give him the rein a second time, and he will bear thee to the red pit, and halt upon the brink, and pitch thee into it among bleeding masses and skeletons of thy kind, where they lie who were men like to thee, and were borne away by the horse Garraveen.”
+He gave no heed to her words, taunting her, and making the animal prance up and prove its spirit.
+And she cried reproachfully, “O fool! is it thus our great aim will be defeated by thy silly conceit? Lo, now, the greatness and the happiness thou art losing for this idle vanity is to be as a dunghill cock matched with an ostrich; and think not to escape the calamities thou bringest on thyself, for as is said,
+
+> “No runner can outstrip his fate;
+
+===Chinese===
+
+她登时双眉紧蹙，严肃地告诫他道：“这正是你深陷其中的诱惑，在你之前已有千万人重蹈覆辙。若你再次放缰任它狂奔，它便会将你驮往那口猩红魔坑，骤停在悬崖之巅，将你狠狠抛入坑底的血肉残骸与累累白骨之中，那些人曾与你一般是血肉之躯，皆因被神驹加拉文裹挟狂奔而葬身于此。”
+他却对她的劝诫充耳不闻，出言戏谑，甚至故意催动坐骑昂首腾跃以炫耀神骏的烈性。
+她痛心斥责道：“愚蠢之徒！难道我们的大业竟要因你这愚妄的自大而功亏一篑吗？看哪，为了这等虚幻的虚荣，你所抛弃的伟业与福祉，恰似将草堆上的笨雄鸡去同鸵鸟相比；休想逃脱你自招的灾祸，正如古语所云：
+
+> ‘凡奔者皆难逃命运的追赶；
+
+===Original===
+
+“and it will overtake thee, though thou part like an arrow from the bow.”
+He still made a jest of her remonstrance, trying the temper of the animal, and rejoicing in its dark flushes of ireful vigour.
+And she cried out furiously, “How! art thou past counsel? then will we match strength with strength ere ’tis too late, though it weaken both.”
+Upon that, she turned quickly to the ass and stroked it from one extremity to the other, crying, “Karaz! Karaz!” shouting, “Come forth in thy power!” And the ass vanished, and the genie stood in his place, tall, dark, terrible as a pillar of storm to travellers ranging the desert. He exclaimed, “What is it, O woman? Charge me with thy command!”
+And she said, “Wrestle with him thou seest on the horse Garraveen, and fling him from his seat.”
+Then he yelled a glad yell, and stooped to Shibli Bagarag on the horse and enveloped him, and seized him, and plucked him from the horse, and whirled him round, and flung him off. The youth went circling in the air, high in it, and descended, circling, at a distance in the deep meadow-waters. When he crept up the banks he saw the genie astride the horse Garraveen, with a black flame round his head; and the genie urged him to speed and put him to the gallop, and was soon lost to sight, as he had been a thunderbeam passing over a still lake at midnight. And Shibli Bagarag was smitten with the wrong and the folly of his act, and sought to hide his sight from Noorna; but she called to him, “Look up, O youth! and face the calamity. Lo, we have now lost the service of Karaz! for though I utter ten spells and one spell in a breath, the horse Garraveen will ere that have stretched beyond the circle of my magic, and the genie will be free to do his ill deeds and plot against us. Sad is it! but profit thou by a knowledge of thy weakness.”
+Then said she, “See, I have not failed to possess myself of the three hairs of Garraveen, and there is that to rejoice in.”
+She displayed them, and they were sapphire hairs, and had a flickering light; and they seemed to live, wriggling their lengths, and were as snakes with sapphire skins. Then she said, “Thy right wrist, O my betrothed!”
+He gave her his right wrist, and she tied round it the three hairs of Garraveen, exclaiming, “Thus do skilful carpenters make stronger what has broken and indicated disaster. Surely, I confide in thy star?
+
+===Chinese===
+
+“纵如离弦之箭疾射，它亦必将你追上。”
+他依旧拿她的苦劝当儿戏，不断试探马匹的烈性，为它身上散发出的漆黑凶悍神威欢欣不已。
+她勃然大怒斥道：“怎么！你竟已不可救药？那我们便唯有趁一切未晚之时以力相搏，哪怕此举会两败俱伤！”
+说罢，她猛然转向那头毛驴，从头到尾抚摸了一遍，高呼：“卡拉兹！卡拉兹！”厉声喝道：“显现你的真身威能！”毛驴瞬间消逝，神怪赫然挺立原地，高大、阴森、可怖，宛如穿行在大漠中的旅人所遭遇的暴风沙柱。他厉声问道：“妇人，有何差遣？速发号施令！”
+她道：“去同那跨在神驹加拉文背上的人角力，将他从马背上掀翻下来！”
+神怪发出一声快意的狂呼，扑向马背上的希布利·巴加拉格将他死死笼罩，一把抓住他，将他从马鞍上生生拔起，在半空猛烈旋转，狠狠甩了出去。少年在半空高高打着旋飞出，旋转着跌落到远处草场深邃的河水之中。待他爬上岸边时，只见神怪已跨骑在神驹加拉文背上，头顶环绕着一圈黑色的烈焰；神怪不断策马疾驰，催动战马狂奔，转瞬便消失在视野之中，恰若子夜时分掠过沉寂湖面的一道霹雳雷光。希布利·巴加拉格深知自己的狂妄过错与愚行，羞愧得不敢直视努尔娜；她却呼唤他道：“抬起头来，少年！勇于直面这场灾祸。看哪，我们如今失去了卡拉兹的效力！即便我一口气能念诵十一道咒语，神驹加拉文此刻也早已飞奔出了我的法力结界，神怪将重获自由为非作歹，暗算谋害我们。委实可悲！但愿你能认清自身的软弱并引以为戒。”
+随后她道：“瞧，我并未失手，已取下了加拉文的三根鬃毛，这倒是一件值得庆幸之事。”
+她展示出那三根鬃毛，它们通体呈现出蓝宝石般的光泽，闪烁着微弱的幽光；它们仿佛具有生命一般蠕动伸缩，宛如披着蓝宝石鳞皮的细蛇。接着她道：“伸出你的右手腕，我的未婚夫！”
+他递过右手腕，她将加拉文的三根鬃毛紧紧系在他的手腕上，高呼道：“能工巧匠正是如此加固断裂之处、化解凶兆。莫非我当信奉你的吉星，
+
+===Original===
+
+I have faith in my foresight?”
+And she cried, “Eyes of mine, what sayest thou to me? Lo, we must part awhile: it is written.”
+Said he, “Leave me not, my betrothed: what am I without thy counsel? And go not from me, or this adventure will come to miserable issue.”
+So she said, “Thou beginnest to feel my worth?”
+He answered, “O Noorna! was woman like thee before in this world? Surely ’tis a mask I mark thee under; yet art thou perforce of sheer wisdom and sweet manners lovely in my sight; and I have a thirst to hear thee and look on thee.”
+While he spake, a beam of struggling splendour burst from her, and she said, “O thou dear youth, yes! I must even go. But I go glad of heart, knowing thee prepared to love me. I must go to counteract the machinations of Karaz, for he’s at once busy, vindictive, and cunning, and there’s no time for us to lose; so farewell, my betrothed, and make thy wits keen to know me when we next meet.”
+So he said, “And I﻿—whither go I?”
+She answered, “To the City of Oolb straightway.”
+Then he, “But I know not its bearing from this spot: how reach it?”
+She answered, “What! thou with the phial of Paravid in thy vest, that endoweth, a single drop of it, the flowers, the herbage, the very stones and desert sands, with a tongue to articulate intelligible talk?”
+Said he, “Is it so?”
+She answered, “Even so.”
+Ere Shibli Bagarag could question her further she embraced him, and blew upon his eyes, and he was blinded by her breath, and saw not her departure, groping for a seat on the rocks, and thinking her still by him. Sight returned not to him till long after weariness had brought the balm of sleep upon his eyelids.
+
+===Chinese===
+
+而对自己的先见深信不疑？”
+她又喊道：“我的心上人啊，你意下如何？看哪，我们必须暂别片刻：宿命如此注定。”
+他道：“休要离开我，我的未婚妻：若无你的指点，我算得了什么？切莫弃我而去，否则这场远征必将落得凄惨收场。”
+她问道：“你终于开始体会到我的宝贵之处了？”
+他答道：“努尔娜！世间可曾有过你这般的奇女子？我虽看出你戴着假面，但你通天的睿智与温婉的举止在我眼中无比可爱动人；我渴望聆听你的声音，渴望凝望你的容颜。”
+正当他说话之际，一道挣扎迸射的璀璨光华自她周身绽放开来，她说道：“亲爱的少年，正是如此！但我必须离去了。不过我离去时满心欢喜，因我知道你已做好了爱我的准备。我必须前去粉碎卡拉兹的阴谋诡计，皆因他既手脚勤快、又睚眦必报且狡黠过人，我们刻不容缓；别了，我的未婚夫，下一次相见之时，务必擦亮你的双眼认出我来。”
+他问道：“那么我呢——我该往何处去？”
+她答道：“径直前往乌尔布（Oolb）城。”
+他又问：“可我不知它位于何方：又该如何抵达？”
+她答道：“怎么！你怀中揣着帕拉维德之水（Paravid）的小药瓶，只需滴下一滴，便能赋予百花、草木、乃至顽石与荒漠黄沙以人言，口吐清晰通晓的话语，你难道忘了？”
+他问：“当真如此神奇？”
+她答道：“千真万确。”
+未等希布利·巴加拉格再多加询问，她便上前拥抱了他，向着他的双眼吹了一口气；他被她的鼻息迷住了双眼，并未看清她是如何离去的，只得在礁石上摸索着坐下，以为她仍依偎在身旁。直到长久的疲惫为他的眼睑带来甜美安眠的抚慰许久之后，他的视力才重新恢复。
+
+## The Talking Hawk / 会说话的苍鹰
+===Original===
+
+Now, when he awoke he found himself alone in that place, the moon shining over the low meadows and flower-cups fair with night-dew. Odours of night-flowers were abroad, filling the cool air with deliciousness, and he heard in the gardens below songs of the bulbul: it was like a dream to his soul, and he lay somewhile contemplating the rich loveliness of the scene, that showed no moving thing. Then rose he and bethought him of the words of Noorna, and of the City of Oolb, and the phial of the waters of Paravid in his vest; and he drew it forth, and dropped a drop of it on the rock where he had reclined. A deep harmony seemed suddenly to awake inside the rock, and to his interrogation as to the direction of Oolb, he heard, “The path of the shadows of the moon.”
+Thereupon he advanced to a prominent part of the rocks above the meadows, and beheld the shadows of the moon thrown forward into dimness across a waste of sand. And he stepped downward to the level of sand, and went the way of the shadows till it was dawn. Then dropped he a drop of the waters of the phial on a spike of lavender, and there was a voice said to him in reply to what he questioned, “The path of the shadows of the sun.”
+The shadows of the sun were thrown forward across the same waste of sand, and he turned and pursued his way, resting at noon beneath a date-tree, and refreshing himself at a clear spring beside it. Surely he was joyful as he went, and elated with high prospects, singing:
+
+> “Sun and moon with their bright fingers
+
+Point the hero’s path;
+> If in his great work he lingers,
+
+Well may they be wroth.”
+
+===Chinese===
+
+醒来之际，他发现自己形单影只身处彼处，明月清辉洒在低矮的草场与凝着夜露的娇美花盏之上。夜开的花卉芬芳四溢，令清凉的夜空充盈着醉人的馨香，他听见下方园林中传来夜莺（bulbul）婉转啼鸣：宛若一场抚慰心灵的美梦，他静静躺卧了片刻，凝望着这片毫无生灵走动的静谧美景。随后他翻身站起，忆起了努尔娜（Noorna）的叮嘱、乌尔布城（City of Oolb），以及揣在怀里的帕拉维德（Paravid）泉水小药瓶；他掏出药瓶，将一滴泉水滴在他先前斜倚的岩石之上。岩石内部仿佛骤然回荡起一阵深沉悠扬的和鸣，对于他询问前往乌尔布方向的话语，只听那声音答道：“循着月影之路。”
+于是他迈步走向草场上方一块突出的岩石，只见月光将道道阴影斜斜投射向前方昏暗无垠的荒漠之中。他走下岩石踏上沙地，循着阴影的指引一路前行，直至拂晓降临。随后他又将一滴药水滴在一束薰衣草的麦穗上，对于他的发问，只听一个声音应答道：“循着日影之路。”
+日光将长长的阴影投向前方的同一片茫茫沙海，他转身循着阴影继续赶路，正午时分在一株椰枣树下歇息，以身旁清冽的泉水解渴消乏。一路上他满心欢喜，为光明的前程心潮澎湃，高声放歌道：
+
+> “日月舒展光明指，
+> 为君指引英雄路；
+> 大业未成若徘徊，
+> 日月亦当生雷霆。”
+
+===Original===
+
+Now, the extent of the duration of his travel was four days and an equal number of nights; and it was on the fifth morn that he entered the gates of a city by the sea, even at that hour when the inhabitants were rising from sleep: fair was the sea beyond it, and the harbour was crowded with vessels, ships stored with merchandise﻿—silks, dates, diamonds, Damascus steel, huge bales piled on the decks for the land of Roum and other lands. Shibli Bagarag thought, “There’s scarce a doubt but that one of those sails will set for Oolb shortly. *Wullahy!* if I knew which, I’d board her and win a berth in her.” Presently he thought, “I’ll go to the public fountain and question it with the speech-winning waters.” Thereupon he passed down the streets of the city and came to an open space, where stood the fountain, and sprinkled it with Paravid; and the fountain spake, saying, “Where men are, question not dumb things.”
+Cried he, “Faileth Paravid in its power? Have I done aught to baffle myself?”
+Then he thought, “ ’Twere nevertheless well to do as the fountain directeth, and question men while I see them.” And he walked about among the people, and came to the quays of the harbour where the ships lay close in, many of them an easy leap from shore, and considered whom to address. So, as he loitered about the quays, meditating on the means at the disposal of the All-Wise, and marking the vessels wistfully, behold, there advanced to him one at a quick pace, in the garb of a sailor. He observed Shibli Bagarag attentively a moment, and exclaimed as it were in the plenitude of respect and with the manner of one that is abashed, “Surely, thou art Shibli Bagarag, the nephew of the barber, him we watch for.”
+So Shibli Bagarag marvelled at this recognition, and answered, “Am I then already famous to that extent?”
+And he that accosted him said, “ ’Tis certain the trumpet was blown before thy steps, and there is not a man in this city but knoweth of thy destination to the City of Oolb, and that thou art upon the track of great things, one chosen to bring about imminent changes.”
+Then said Shibli Bagarag, “For this I praise Noorna bin Noorka, daughter of Feshnavat, Vizier of the King that ruleth in the city of Shagpat! She saw me, that I was marked for greatness.
+
+===Chinese===
+
+他一路跋涉了四日四夜（four days and an equal number of nights）；在第五日清晨（the fifth morn），正是城中百姓自睡梦中起身梳洗的时分，他步入了一座滨海之城的城门：城外海天一色极其秀美，港湾内泊满了千帆巨舶，船上满载着各色货物——丝绸、蜜枣、钻石、大马士革钢剑，甲板上堆叠着运往鲁姆（Roum）以及诸邦异域的沉重货包。希布利·巴加拉格（Shibli Bagarag）暗忖：“这些船只中定有一艘不日便要起航驶向乌尔布（Oolb）。凭安拉起誓（Wullahy）！我若知晓是哪一艘，便能登船在其中谋个舱位。”随后他又想：“我且去城中的公共喷泉，以通灵之水向它问路。”于是他沿着城中街巷穿行，来到一处开阔的广场，喷泉便座落在此，他将帕拉维德（Paravid）泉水洒在喷泉上；喷泉随即开口道：“凡有人烟处，莫向无言死物问路。”
+他失声叫道：“难道帕拉维德的神力失灵了？莫非我做了什么自乱阵脚的蠢事？”
+转念一想：“不过遵从喷泉的训诫，在目力所及之处向凡人打听亦是好事。”于是他漫步在人群之中，来到船只紧挨着岸边停泊的码头，许多船舷离岸边不过纵身一跃的距离，他思索着该向谁打听。正当他在码头上游荡、琢磨着至智之主的巧妙安排、满怀渴盼地打量着一艘艘船只之际，看哪，一个水手打扮的人迈着急促的步伐朝他走来。那人仔细端详了希布利·巴加拉格片刻，带着极尽恭顺与惶恐不安的神态惊呼道：“千真万确，阁下想必就是理发师的侄儿希布利·巴加拉格，我们苦苦守候之人吧。”
+希布利·巴加拉格对被人认出大感惊异，应道：“难道我的威名竟已远播至此了吗？”
+那上前搭话之人道：“出征的战角定然早已响彻在您的足迹之前，如今此城之中无人不知您正启程前往乌尔布城，不知您正踏在建功立业的大道之上，乃是被天命选中引动旷世巨变之人。”
+希布利·巴加拉格道：“为此我当盛赞统治沙格帕特城之国王的宰相费什纳瓦特（Feshnavat）之女——努尔卡之子努尔娜（Noorna bin Noorka）！她慧眼识珠，看出我是身负大任之人。
+
+===Original===
+
+*Wullahy*, the eagle knoweth me from afar, and proclaimeth me; the antelope of the hills scenteth the coming of one not as other men, and telleth his tidings; the wind of the desert shapeth its gust to a meaning, so that the stranger may wot Shibli Bagarag is at hand!”
+He puffed his chest, and straightened his legs like the cock, and was as a man upon whom the Sultan has bestowed a dress of honour, even as the plumed peacock. Then the other said:
+“Know that I am captain of yonder vessel, that stands farthest out from the harbour with her sails slackened; and she is laden with figs and fruits which I exchange for silks, spices, and other merchandise, with the people of Oolb. Now, what says the poet?﻿—
+
+> “ ‘Delay in thine undertaking
+
+Is disaster of thy own making’;
+
+“and he says also:
+
+> “ ‘Greatness is solely for them that succeed;
+
+’Tis a rotten applause that gives earlier meed.’
+
+===Chinese===
+
+凭安拉起誓（Wullahy），雄鹰自九霄云外便已认出我、宣告我的名号；山野的羚羊嗅出非同凡俗之人的降临，四处传诵他的佳音；大漠的风沙亦卷起意义深远的狂飙，让异乡异客皆知晓希布利·巴加拉格已近在眼前！”
+他挺起胸膛，如雄鸡般绷直双腿，恰似荣获苏丹赐予锦袍的宠臣，又似开屏斗艳的孔雀。此时那人开口道：
+“可知我便是远处那艘抛锚在港湾最外侧、收拢风帆的巨舰船长；船上满载着无花果与各色鲜果，我正欲运往乌尔布换取当地人的丝绸、香料与其他各色货物。正如诗人所云：
+
+> ‘大业之中若迟延，
+> 祸患皆自自身招’；
+
+“他又道：
+
+> ‘至尊伟业唯属功成名就者；
+> 提前逢迎之赞誉腐朽不堪。’
+
+===Original===
+
+“Therefore it is advisable for thee to follow me on board without loss of time, and we will sail this very night for the City of Oolb.”
+Now, Shibli Bagarag was ruled by the words of the captain albeit he desired to stay awhile and receive the homage of the people of that city. So he followed him into a boat that was by, and the twain were rowed by sailors to the ship. Then, when they were aboard the captain set sail, and they were soon in the hollows of deep waters. There was a berth in the ship set apart for Shibli Bagarag, and one for the captain. Shibli Bagarag, when he entered his berth, beheld at the head of his couch a hawk; its eyes red as rubies, its beak sharp as the curve of a scimitar. So he called out to the captain, and the captain came to him; but when he saw the hawk, he plucked his turban from his head, and dashed it at the hawk, and afterward ran to it, trying to catch it; and the hawk flitted from corner to corner of the berth, he after it with open arms. Then he took a sword, but the hawk flew past him, and fixed on the back part of his head, tearing up his hair by the talons, and pecking over his forehead at his eyes. And Shibli Bagarag heard the hawk scream the name “Karaz,” and he looked closely at the Captain of the vessel, and knew him for the genie Karaz. Then trembled he with exceeding terror, cursing his credulities, for he saw himself in the hands of the genie, and nothing but this hawk friendly to him on the fearful waters. When the hawk had torn up a certain hair, the genie stiffened, and glowed like copper in the furnace, the whole length of him; and he descended heavily through the bottom of the ship, and sank into the waters beneath, which hissed and smoked as at a bar of heated iron. Then Shibli Bagarag gave thanks to the Prophet, and praised the hawk, but the hawk darted out of the cabin, and he followed it on deck, and, lo! the vessel was in flames, and the hawk in a circle of the flames; and the flames soared with it, and left it no outlet. Now, as Shibli Bagarag watched the hawk, the flames stretched out towards him and took hold of his vestments. So he delayed not to commend his soul to the All-Merciful, and bore witness to his faith, and plunged into the sea headlong.
+
+===Chinese===
+
+“因此你切当刻不容缓随我登船，我们今夜便启航驶向乌尔布城。”
+希布利·巴加拉格尽管很想在城中多逗留片刻、安享百姓的膜拜，但终究听从了船长的劝诱。于是他跟随船长登上一旁的小舟，水手们摇橹将二人送上了大船。登船之后，船长当即扬帆起航，不多时巨舰便驶入了茫茫深海之中。船上为希布利·巴加拉格辟出了一间专属的寝舱，船长则住在另一间。当希布利·巴加拉格步入寝舱时，赫然望见卧榻床头栖息着一只苍鹰；它的双眼红如红宝石，利喙弯曲宛若弯刀锋刃。他当即大声呼唤船长，船长闻声赶来；可一见到苍鹰，船长一把扯下头顶的缠头巾狠狠砸向苍鹰，随后张开双臂扑上前去试图将它擒获；苍鹰在舱房的角落之间盘旋飞舞，船长在后面穷追不舍。接着船长拔出一柄利剑，苍鹰却侧身掠过他，猛然落在他后脑勺上，利爪狠狠撕扯他的头皮毛发，利喙越过他的额头猛啄双眼。希布利·巴加拉格听见苍鹰尖声啼叫出那个名字：“卡拉兹（Karaz）”，他定睛细看船长的面容，方才认出此人正是神怪卡拉兹。他吓得浑身剧烈颤抖，痛骂自己的轻信盲从，深知自己已落入了神怪的魔掌，在这凶险万状的茫茫沧海之上，唯有这只苍鹰是他的唯一盟友。待苍鹰从神怪头上硬生生拔下一根特定的发丝之际，神怪浑身僵硬如铁，通体如熔炉中的赤铜般泛起刺目的火红；随后他沉重地砸穿了船底，直坠入下方的海渊之中，海水遇到他顿时如滚烫的铁条淬水般嘶嘶沸腾、冒起浓浓黑烟。希布利·巴加拉格急忙感谢先知，盛赞神鹰，但苍鹰却如箭般疾射出船舱，他紧随其后来到甲板上，看哪！整艘巨舰早已陷入熊熊火海，苍鹰被一圈烈焰死死围在中央；火舌随着它腾空而起，封死了所有去路。正当希布利·巴加拉格注视着苍鹰之际，烈焰向他扑面卷来，引燃了他的衣袍。他不敢迟疑，急忙将灵魂托付于大慈大悲之主，诵念信仰誓词，一头扎入了茫茫波涛之中。
+
+===Original===
+
+When he rose, the ship had vanished, and all was darkness where it had been; so he buffeted with the billows, thinking his last hour had come, and there was no help for him in this world; and the spray shaken from the billows blinded him, the great walls of water crumbled over him; strength failed him, and his memory ceased to picture images of the old time﻿—his heart to beat with ambition; and to keep the weight of his head above the surface was becoming a thing worth the ransom of kings. As he was sinking and turning his eyes upward, he heard a flutter as of fledgling’s wings, and the two red ruby eyes of the hawk were visible above him, like steady fires in the gloom. And the hawk perched on him, and buried itself among the wet hairs of his head, and presently taking the Identical in its beak, the hawk lifted him half out of water, and bore him a distance, and dropped him. This the hawk did many times, and at the last, Shibli Bagarag felt land beneath him, and could wade through the surges to the shore. He gave thanks to the Supreme Disposer, kneeling prostrate on the shore, and fell into a sleep deep in peacefulness as a fathomless well, unruffled by a breath.
+Now, when it was dawn Shibli Bagarag awoke and looked inland, and saw plainly the minarets of a city shining in the first beams, and the front of yellow mountains, and people moving about the walls and on the towers and among the pastures round the city; so he made toward them, and inquired of them the name of their city. And they stared at him, crying, “What! know’st thou not the City of Oolb? the hawk on thy shoulder could tell thee that much.” He looked and saw that the hawk was on his shoulder; and its left wing was scorched, the plumage blackened. So he said to the hawk, “Is it profitable, O preserving bird, to ask of thee questions?”
+The hawk shook its wings and closed an eye.
+So he said, “Do I well in entering this city?”
+The hawk shook its wings again and closed an eye.
+So he said, “To what house shall I direct my steps in this strange city for the attainment of the purpose I have?”
+The hawk flew, and soared, and alighted on the topmost of the towers of Oolb. So when it returned he said, “O bird! rare bird! my counsellor! it is an indication, this alighting on the highest tower, that thou advisest me to go straight to the palace of the King?”
+
+===Chinese===
+
+当他浮出水面时，那艘巨船已荡然无存，原处唯余一片漆黑；他拼命与巨浪搏击，心想大限已至，尘世间再无任何力量能拯救于他；波涛溅起的水雾迷盲了他的双眼，高耸的水墙崩塌压顶；他气力耗尽，脑海中不再浮现往昔的记忆，胸中不再跳动着建功立业的雄心；连将沉重的头颅勉强托出水面，都成了纵有万乘之君的赎金亦难以企及的奢望。正当他渐渐下沉、绝望仰望苍穹之际，他听见了一阵雏鸟振翅般的扑棱声，两颗如红宝石般的血红鹰眼在昏暗中浮现，宛若永不熄灭的幽火。苍鹰落在他身上，钻入他头顶湿漉漉的发丝之中，随后用利喙衔住独一神发（the Identical），将他半个身躯生生拽出水面，驮负着他飞越一段距离，再将他放下。苍鹰如此反复多次，终于，希布利·巴加拉格感到脚下踩到了坚实的陆地，能够涉水穿过汹涌的浪花登上海岸。他虔诚跪倒在沙滩上，向万物的主宰俯首叩拜感恩，随后沉沉睡去，宁谧深沉宛若一口无底深井，不起一丝波澜。
+到了破晓时分，希布利·巴加拉格醒转过来，举目向内陆望去，只见在初升朝霞中耸立着一座城池的宣礼塔，泛着金黄的崇山峻岭横亘眼前，城墙上、塔楼间以及城池周遭的草场上皆有人影走动；于是他朝众人走去，向他们打听这座城池的名号。人们瞪大双眼望着他，高呼道：“怎么！你难道连乌尔布城（City of Oolb）都不知道吗？单凭你肩头落着的那只苍鹰便能告诉你这一节。”他扭头一看，只见苍鹰正立在自己的肩头；它的左翼已被烈火灼伤，羽毛焦黑。于是他向苍鹰问道：“救命的神鸟啊，向你请教可会有所裨益？”
+苍鹰抖动了一下双翼，眨了眨一只眼睛。
+他又问：“我进入此城可是明智之举？”
+苍鹰再次抖了抖双翼，眨了一只眼睛。
+他又问：“在这座陌生的城池中，我当迈步前往何门何宅，方能成就我心中的宏愿？”
+苍鹰振翅腾空高飞，最终轻盈栖息在乌尔布最高的塔楼之巅。待它飞回肩头，他问道：“奇鸟啊！世间罕匹的神鸟、我的谋士！栖息在最高塔楼之上，莫非是在指引我径直前往国王的王宫？”
+
+===Original===
+
+The hawk flapped its wings and winked both eyes; so Shibli Bagarag took forth the phial from his breast, remembering the virtues of the waters of the Well of Paravid, and touched his lips with them, that he might be endowed with flowing speech before the King of Oolb. As he did this the phial was open, and the hawk leaned to it and dipped its beak into the water; and he entered the city and passed through the long streets towards the palace of the King, and craved audience of him as one that had a thing marvellous to tell. So the King commanded that Shibli Bagarag should be brought before him, for he was a lover of marvels. As he went into the presence of the King, Shibli Bagarag listened to the hawk, for the hawk spake his language, and it said, “Proclaim to the King a new wonder﻿—‘the talking hawk.’ ”
+So when he had bent his body to the King, he proclaimed the new wonder; and the King seemed not to observe the hawk, and said, “From what city art thou?”
+He answered, “Native, O King, to Shiraz; newly from the City of Shagpat.”
+And the King asked, “How is it with that hairy wonder?”
+He answered, “The dark forest flourisheth about him.”
+And the King said, “That is well! We of the City of Oolb take our fashions from them of the City of Shagpat, and it is but yesterday that I bastinadoed a barber that strayed among us.”
+Shibli Bagarag sighed when he heard the King, and thought to himself, “How unfortunate is the race of barbers, once honourable and in esteem! Surely it will not be otherwise till Shagpat is shaved!” And the King called out to him for the cause of his sighing; so he said, “I sigh, O King of the age, considering how like may be the case of the barber bastinadoed but yesterday, in his worth and value, to that of Roomdroom, the reader of planets, that was a barber.”
+And he related the story of Roomdroom for the edification of the King and the exaltation of barbercraft, delivering himself neatly and winningly and pointedly, so that the story should apply, which was its merit and its origin.
+
+===Chinese===
+
+苍鹰扑动双翼，同时眨了眨双眼；希布利·巴加拉格想起帕拉维德古井泉水（the waters of the Well of Paravid）的奇效，从怀中掏出小药瓶，以泉水轻触嘴唇，好教自己在乌尔布国王面前拥有口若悬河的善辩口才。就在他开启药瓶之际，苍鹰探过头来，将利喙伸入瓶中饮了一滴泉水；随后他迈步进城，穿过长长的街巷走向王宫，以身怀绝妙奇闻之人的身份请求觐见。国王平生最喜奇观异闻，当即降旨宣召希布利·巴加拉格觐见。在步入御前之际，希布利·巴加拉格侧耳倾听苍鹰的低语，皆因苍鹰此刻已能口吐人言，只听它说道：“向国王启奏一桩旷世奇闻——‘会说话的苍鹰’。”
+待他向国王躬身行礼之后，便奏禀了这一奇观；国王似乎并未留心肩头的苍鹰，问道：“你来自哪座城池？”
+他答道：“回禀国王，我原籍设拉子（Shiraz）；刚自沙格帕特城（City of Shagpat）而来。”
+国王问道：“那位多毛的奇人近况如何？”
+他答道：“他周身的幽暗须发密林生长得繁茂昌盛。”
+国王道：“善哉！我们乌尔布城向来以沙格帕特城为潮流风尚，就在昨日，我还亲手降旨用藤杖狠狠鞭笞了一个误入此地的流浪理发师。”
+希布利·巴加拉格闻听此言不由长叹一声，暗自思忖：“曾几何时受人尊崇礼敬的理发师一脉，如今何其命途多舛！在沙格帕特被彻底剃光之前，世道怕是绝难扭转了！”国王大声喝问他为何叹息；于是他奏道：“当世之君啊，我之所以叹息，乃是想到昨日遭乱杖鞭笞的那位理发师，其品格与价值或许正如曾为理发师的观星术士鲁姆德鲁姆（Roomdroom）那般卓绝。”
+随后，为了启迪国王并重振理发行当的无上荣光，他娓娓道来鲁姆德鲁姆的传奇故事，谈吐优雅流利、风趣巧妙且切中要害，使得故事紧扣时宜，这正是此篇故事的精妙与源起。
+
+## Goorelka of Oolb / 奥尔布的古雷尔卡
+===Original===
+
+When Shibli Bagarag had finished his narration of the case of Roomdroom the barber, the King of Oolb said, “O thou, native of Shiraz, there is persuasion and sweetness and fascination on thy tongue, and I am touched with compassion for the soles of Baba Mustapha, that I bastinadoed but yesterday, and he was from Shiraz likewise.”
+Now, the heart of Shibli Bagarag leapt when he heard mention of Baba Mustapha; and he knew him for his uncle that was searching him. He would have cried aloud his relationship, but the hawk whispered in his ear. Then the hawk said to him, “There is danger in the King’s muteness respecting me, for I am visible to him. Proclaim the spirit of prophecy.”
+So he proclaimed that spirit, and the King said, “Prophesy to me of barbercraft.”
+And he cried, “O King of the age, the barber is abased, trodden underfoot, given over to the sneers and the gibes of them that flatter the powerful ones; he is as the winter worm, as the crocodile in the slime of his sleep by the bank, as the sick eagle before moulting. But I say, O King, that he will come forth like the serpent in a new skin, shaming the old one; he slept a caterpillar, and will come forth a butterfly; he sank a star, and lo! he riseth a constellation.”
+Now, while he was speaking in the fervour of his soul, the King said something to one of the court officers surrounding him, and there was brought to the King a basin, a soap-bowl, and barber’s tackle. When Shibli Bagarag saw these, the uses of the barber rushed upon his mind, and desire to sway the tackle pushed him forward and agitated him, so that he could not keep his hands from them.
+Then the King exclaimed, “It is as I thought. Our passions betray themselves, and our habits; so is it written. By Allah! I swear thou art thyself none other than a barber, O youth.”
+Shibli Bagwrag was nigh fainting with terror at this discovery of the King, but the hawk said in his ear, “Proclaim speech in the tackle.” So he proclaimed speech in the tackle; and the King smiled doubtfully, and said, “If this be a cheat, Shiraz will not see thy face more.”
+Then the hawk whispered in his ear, “Drop on the tackle secretly a drop from the phial.” This he did, spreading his garments, and commanded the tackle to speak. And the tackle spake, each portion of it, confusedly as the noise of Babel.
+
+===Chinese===
+
+待希布利·巴加拉格讲罢理发师鲁姆德鲁姆（Roomdroom）的公案，奥尔布国王说道：“设拉子人啊，你口齿伶俐、言辞甜美、令人着迷，我昨儿才刚杖责了巴巴·穆斯塔法（Baba Mustapha）的脚底板，他亦是设拉子人，听了你这番话，我倒对他心生怜悯了。”
+希布利·巴加拉格一听提及巴巴·穆斯塔法，心头猛地一跳；他立时认出这正是四处寻觅自己的亲叔父。他险些失声喊出这层骨肉至亲，但猎鹰在他耳旁轻声低语。随后猎鹰对他说：“国王对我视而不见、闭口不言，其中暗藏凶险。快宣称你身负预言的神性。”
+于是他便宣称自己通晓预言，国王说道：“那便向我预言一番理发之术的运势吧。”
+他高呼道：“当世之王啊，理发师如今地位卑下，受人踩踏凌辱，任由阿谀奉承权贵之流冷嘲热讽；他恰似冬眠之蜇虫，如河畔泥淖中沉睡之鳄鱼，如蜕羽前患病之雄鹰。但我敢言，君王啊，他必将如蜕去旧皮的灵蛇般破茧而出，令旧蜕蒙羞；他沉睡时虽为毛虫，醒来必化作彩蝶；他虽如星辰陨落，看哪！他复起之时必化作璀璨星座！”
+正当他满怀激越之情高谈阔论之际，国王侧身对身旁一名朝臣耳语了几句，内侍便端呈上来一只水盆、一只皂碗，以及一套理发器具家什。希布利·巴加拉格一见这些物什，身为理发师的诸般习性本能猛然涌上心头，操弄这些器具的冲动驱使着他向前凑去，心痒难耐，双手简直无法自控。
+国王见状惊呼道：“果不出我所料！人的欲念与习性终究无法掩藏；古籍正是这般记载。凭安拉起誓！我敢断定，你这少年郎自个儿便是个理发师！”
+希布利·巴加拉格被国王当场识破，吓得几乎当场昏厥，但猎鹰在他耳旁耳语道：“快宣称这套器具家什口吐人言。”于是他便宣称这套家什能开口说话；国王半信半疑地微笑道：“若这是欺瞒狡计，设拉子便再也见不到你的面容了。”
+猎鹰随即在他耳旁密语：“暗中自小药瓶中倒出一滴灵药滴在器具上。”他借着宽大的衣袍掩护如法炮制，随即便号令器具开口说话。器具的每一件物什竟当真开口说了起来，嘈嘈杂杂宛若巴别塔（Babel）的纷乱噪杂。
+
+===Original===
+
+So the King marvelled greatly, and said, “ ’Tis a greater wonder than the talking hawk, the talking tackle. *Wullahy!* it ennobleth barbercraft! Yet it were well to comprehend the saying of the tackle.”
+Then the hawk flew to the tackle and fluttered about it, and lo! the blade and the brush stood up and said in a shrill tone, “It is ordained that Shagpat shall be shaved, and that Shibli Bagarag shall shave him.”
+The King bit the forefinger of amazement, and said, “What then ensueth, O talking tackle?”
+And the brush and the blade stood up, and said in a shrill tone, “Honour to Shibli Bagarag and barbers! Shame unto Shagpat and his fellows!”
+Upon that, the King cried, “Enough, O talking tackle; I will forestall the coming thing. I will be shaved! *wullahy*, that will I!”
+Then the hawk whispered to Shibli Bagarag, “Forward and shear him!” So he stepped forth and seized the tackle, and addressed himself keenly to the shaving of the King of Oolb, lathering him and performing his task with perfect skill. And the courtiers crowded to follow the example of the King, and Shibli Bagarag shaved them, all of them. Now, when they were shaved, fear smote them, the fear of ridicule, and each laughed at the change that was in the other; but the King cried, “See that order is issued for the people of Oolb to be as we before tomorrow’s sun. So is laughter taken in reverse.” And the King said aside to Shibli Bagarag, “Say now, what may be thy price for yonder hawk?”
+And the hawk bade him say, “The loan of thy cockleshell.”
+The King mused, and said, “That is much to ask, for it is that which beareth the Princess my daughter to the Lily of the Enchanted Sea, which she nourisheth; and if ’tis harmed, she will be stricken with ugliness, as was the daughter of the Vizier Feshnavat, who tended it before her. Yet is this hawk a bird of price. What be its qualities, besides the gift of speech?”
+Shibli Bagarag answered, “To counsel in extremity; to forewarn; to counteract enchantments and foul magic.”
+Upon that the King said, “Follow me!”
+And the King led the way from the hall, through many spacious chambers fair with mirrors and silks and precious woods, and smooth marble floors, down into a vault lit by a lamp that was shaped like an eye.
+
+===Chinese===
+
+国王见状大为骇异，说道：“比起能言巧辩的猎鹰，这能开口说话的刀剪器具委实更为神异。指安拉起誓（wullahy），这当真让理发之术身价倍增！不过若能听清这套器具究竟在说些什么便更好了。”
+猎鹰随即扑棱着翅膀飞向那套器具，在上方盘旋拂动，看哪！刀刃与剃刷齐刷刷竖立而起，用尖锐的嗓音说道：“天命注定沙格帕特之毛发必被剃光，且必由希布利·巴加拉格亲手剃除。”
+国王惊得轻咬食指，问道：“接下来又当如何，能言的神物啊？”
+剃刷与刀刃再次挺立，尖声答道：“荣宠尽归希布利·巴加拉格与众理发师！奇耻大辱留给沙格帕特与其同党！”
+闻听此言，国王高呼道：“够了，神异的器具啊；我当抢在天命之前先行一步。我也要剃发！指安拉起誓，我定要剃个干干净净！”
+猎鹰随即便对希布利·巴加拉格耳语道：“快上前替他剃除！”于是他快步走上前去抄起器具，全神贯注替奥尔布国王剃发，抹上细腻的皂沫，以绝妙的手法利落地完成了差事。众朝臣见状争先恐后效仿君王，希布利·巴加拉格便将他们挨个儿剃了个精光。待到众人皆剃除须发，心头骤然升起一股惊惶，唯恐沦为旁人的笑柄，彼此打量着对方的模样哄堂大笑；然而国王厉声传令：“传我王旨，在明朝旭日东升之前，奥尔布全城百姓皆须剃得同我等一般无二。看谁还敢笑话谁！”随后国王将希布利·巴加拉格拉到一旁，私下问道：“且说说看，你那只猎鹰要价几何才肯割爱？”
+猎鹰命他答道：“只需借用大王的贝壳小舟一用。”
+国王沉吟道：“这要求未免过于苛刻，皆因那贝壳正是承载小女公主前往迷境之海照看‘光之百合’的神器；此物若有分毫损毁，她便会如先前端看此花的维齐尔（Vizier）费什纳瓦特之女那般，骤然沦为奇丑无比的丑八怪。不过这只猎鹰确是无价奇珍。除了口吐人言之外，它尚有何等神通？”
+希布利·巴加拉格答道：“能在危急关头指点迷津；能预先示警；更能克制妖法与恶毒巫术。”
+国王闻言便道：“随我来！”
+国王引他走出大殿，穿过多间陈设着精美铜镜、绫罗绸缎与珍贵硬木、铺就光洁大理石地面的宽敞厅堂，径直走入一座由一只眼眸形状的明灯照亮的幽暗地下密室。
+
+===Original===
+
+Round the vault were hung helm-pieces, and swords, and rich-studded housings; and there were silken dresses, and costly shawls, and tall vases and jars of China, tapestries, and gold services. And the King said, “Take thy choice of these in exchange for the hawk.”
+But Shibli Bagarag said, “Nought save a loan of the cockleshell, King!”
+Then the King threatened him, saying, “There is a virtue in each of the things thou seest: the China jar is brimmed with wine, and remaineth so though a thousand drink of it; the dress of Samarkand rendereth the wearer invisible; yet thou refusest to exchange them for thy hawk!”
+And the King swore by the beard of his father he would seize perforce the hawk and shut up Shibli Bagarag in the vault, if he fell not into his bargain. Shibli Bagarag was advised by the hawk to accept the China jar and the dress of Samarkand, and handed the hawk to the King in exchange for these things. So the King took the hawk upon his wrist and departed with it to the apartments of his daughter, and Shibli Bagarag went to the chamber prepared for him in the palace.
+Now, when it was night, Shibli Bagarag heard a noise at his lattice, and he arose and peered through it, and lo! the hawk was fluttering without; so he let it in, and caressed it, and the hawk bade him put on his silken dress and carry forth his China jar, and go the round of the palace, and offer drink to the sentinels and the slaves. So he did as the hawk directed, and the sentinels and slaves were aware of a China jar brimmed with wine that was lifted to their lips, but him that lifted it they saw not: surely, they drank deep of the draught of astonishment.
+Then the hawk flew before him, and he followed it to a chamber lit with golden lamps, gorgeously hung, and full of a dusky splendour and the faint sparkle of gems, ruby, amethyst, topaz, and beryl; in it there was the hush of sleep, and the heart of Shibli Bagarag told him that one beautiful was near. So he approached on tiptoe a couch of blue silk, bordered with gold-wire, and inwoven with stars of blue turquoise stones, as it had been the heavens of midnight.
+
+===Chinese===
+
+密室四壁悬挂着头盔、宝剑与镶嵌珍宝的鞍鞯；周遭摆放着丝绸华服、昂贵披肩、高大的瓷瓶瓷罐、挂毯与金质餐具器皿。国王说道：“你尽可自这些珍宝中任选一件，用以交换那只猎鹰。”
+然而希布利·巴加拉格说道：“大王，除了借用贝壳小舟，草民别无所求！”
+国王随即便出言威吓道：“你眼前所见的每件宝物皆有玄奇威能：这只瓷罐盛满了美酒，纵有千人痛饮亦永不枯竭；这袭撒马尔罕（Samarkand）的丝袍能令穿戴之人隐匿形迹；你竟然不肯拿它们来换你的猎鹰！”
+国王指着先父的胡须发誓，若他不肯达成这桩交易，便要强行夺下猎鹰，并将希布利·巴加拉格永远囚禁在这座密室之中。猎鹰劝希布利·巴加拉格应允收下瓷罐与撒马尔罕丝袍，于是他便将猎鹰交到国王手中换下了这两件宝物。国王将猎鹰托在腕上，转身前往女儿的寝宫，希布利·巴加拉格则退回王宫中为他预备的寝殿。
+到了深夜，希布利·巴加拉格听闻窗棂处传来一阵响动，他起身透过格栅向外张望，看哪！正是那只猎鹰在窗外扑腾振翅；他急忙将猎鹰放进屋内，亲切抚摸，猎鹰命他穿上隐形丝袍，抱上瓷罐，在王宫各处巡视一圈，给守卫与奴隶们敬酒。他谨遵猎鹰的吩咐行事，守卫与奴隶们只见一只盛满美酒的瓷罐凌空凑到唇边，却全然看不见端举瓷罐之人：他们委实惊骇万分，大口痛饮下这惊诧之酒。
+随后猎鹰在他前方引路，他紧随其后步入一座由金灯照耀的寝殿，殿内帷幔锦绣华美，通体弥漫着朦胧幽暗的奢华与红宝石、紫水晶、黄玉和绿柱石的微弱幽光；殿中弥漫着酣眠的静谧，希布利·巴加拉格的心跳告诉他，一位绝代佳人正近在咫尺。于是他蹑手蹑脚踱向一张蓝色丝绸软榻，榻边滚着金线，织绣着绿松石构成的点点星辰，宛若子夜的苍穹。
+
+===Original===
+
+On the couch lay one, a woman, pure in loveliness; the dark fringes of her closed lids like living flashes of darkness, her mouth like an unstrung bow and as a double rosebud, even as two isles of coral between which in the clear transparent watery beds the pearls shine freshly.
+And the hawk said to Shibli Bagarag, “This is the Princess Goorelka, the daughter of the King of Oolb, a sorceress, the Guardian of the Lily of the Enchanted Sea. Beneath her pillow is the cockleshell; grasp it, but gaze not upon her.”
+He approached and slid his arm beneath the pillow of the Princess, and grasped the cockleshell; but ere he drew it forth he gazed upon her, and the lustre of her countenance transfixed him as with a javelin, so that he could not stir, nor move his eyes from the contemplation of her sweetness of feature. The hawk darted at him fiercely, and pecked at him to draw his attention from her, and he stepped back, yet he continued taking fatal draughts from the magic cup of her beauty. Then the hawk screamed a loud scream of anguish, and the Princess awoke, and started halfway from the couch, and stared about her, and saw the bird in agitation. As she looked at the bird a shudder passed over her, and she snatched a veil and drew it over her face, murmuring, “I dream, or I am under the eye of a man.” Then she felt beneath the pillow, and knew that the cockleshell had been touched; and in a moment she leapt from her couch, and ran to a mirror and saw herself as she was, a full-moon made to snare the wariest and sit singly high on a throne in the hearts of men. At the sight of her beauty she smiled and seemed at peace, murmuring still, “I am under the eye of a man, or I dream.” Now, while she so murmured she arrayed herself, and took the cockleshell, and passed through the anteroom among her women sleeping; and Shibli Bagarag tracked her till she came to the vault; and she entered it and walked to the corner from which had hung the dress of Samarkand. When she saw it gone her face waxed pale, and she gazed slowly at all points, muttering, “There is no further doubt but that I am under the eye of a man!”
+
+===Chinese===
+
+软榻上卧着一位绝代佳人，美艳绝伦；她紧闭的双眼上那浓密的眼睫宛若鲜活跃动的墨色暗芒，樱唇恰似一张松了弦的弯弓，又宛若含苞并蒂的双生玫瑰，更如两座珊瑚仙岛，在清澈明澈的水底礁盘间，莹润的珍珠正闪烁着新光。
+猎鹰对希布利·巴加拉格说道：“这便是古雷尔卡公主，奥尔布国王之女，一位女巫，亦是迷境之海‘光之百合’的看护者。贝壳小舟便藏在她枕下；速速将它取来，切莫贪看她的容颜。”
+他走上前去，将手臂探入公主枕下，攥住了贝壳小舟；然而尚未将它抽出来，他便忍不住凝视了她的面庞，她容颜所焕发的耀目光华如标枪般将他钉在原地，令他动弹不得，目光再无法从她那甜美柔媚的五官上移开分毫。猎鹰凶狠地扑向他，狠狠啄击他，试图引开他对她的迷恋；他虽后退了一步，却依旧无法自拔地从她美貌的魔盅中饮下致命的毒鸩。猎鹰随即爆发出一声凄厉痛苦的尖叫，公主猛然惊醒，半支起身子惊恐地环顾四周，见到了躁动不安的灵鸟。望着眼前的鸟儿，她浑身泛起一阵战栗，一把扯过面纱遮住面庞，喃喃低语：“莫非是在做梦？抑或我正处于男子的窥视之下？”随后她伸手探向枕下，察觉贝壳已被触碰；她刹那间跃下软榻，奔向铜镜，望见镜中的自己宛若一轮足以教最机警之士堕入情网的满月，独尊高居于世间男子的心尖之上。凝视着自己的绝代美貌，她唇角泛起微笑，心神稍定，依旧喃喃自语：“我确在男子的窥视之下，要么便是在做梦。”正低语间，她穿戴整齐，带上贝壳小舟，穿过前厅沉睡的侍女群；希布利·巴加拉格一路尾随，直至她来到那座地下密室；她步入密室，径直走向原本悬挂撒马尔罕丝袍的角落。当她发觉丝袍已不翼而飞，面色骤然惨白，缓缓环视四周每一个角落，咬牙喃喃道：“再无疑虑，我委实正处于男子的窥视之下！”
+
+===Original===
+
+Thereupon she ran hastily from the vault, and passed between the sentinels of the palace, and saw them where they lay drowsy with intoxication: so she knew that the China jar and the dress of Samarkand had been used that night, and for no purpose friendly to her wishes. Then she passed down the palace steps, and through the gates of the palace and the city, till she came to the shore of the sea; there she launched the cockleshell and took the wind in her garments, and sat in it, filling it to overflowing, yet it floated. And Shibli Bagarag waded to the cockleshell and took hold of it, and was drawn along by its motion swiftly through the waters, so that a foam swept after him; and Goorelka marked the foam. Now, they had passage over the billows smoothly, and soon the length of the sea was darkened with two high rocks, and between them there was a narrow channel of the sea, roughened with moonlight. So they sped between the rocks, and came upon a purple sea, dark-blue overhead, with large stars leaning to the waves. There was a soft whisperingness in the breath of the breezes that swung there, and many sails of charmed ships were seen in momentary gleams, flapping the mast idly far away. Warm as new milk from the full udders were the waters of that sea, and figures of fair women stretched lengthwise with the current, and lifted a head as they rushed rolling by. Truly it was enchanted even to the very bed!
+
+===Chinese===
+
+于是她仓皇奔出密室，穿过王宫哨卫的身侧，只见他们个个醉眼朦胧瘫软倒地：她当即明白，今夜有人动用了那只瓷罐与撒马尔罕丝袍，且其意图绝非善类。随后她奔下王宫台阶，穿过宫门与城门，一路飞奔至海滨；她在彼处将贝壳小舟推入波浪之中，衣袂迎风招展，端坐其上，虽将小小的贝壳填得满满当当，舟身却安然浮水。希布利·巴加拉格趟过海水赶至贝壳小舟旁，伸手紧紧抓住舟舷，随着小舟的疾驰在海浪中被飞速拖曳前行，身后划出一道长长的飞沫浪花；古雷尔卡察觉到了那道白沫。他们平稳穿过层层波涛，不多时，浩瀚的海面上赫然耸立起两座高耸的巨岩，两岩之间横亘着一条在月光下泛起涟漪的狭窄海峡。他们自双岩之间疾驰而过，眼前骤然展现出一片幽紫色的沧海，头顶是深蓝的天幕，巨大的星辰垂首贴近波涛。拂过此处的微风中带着轻柔的私语，远处时而闪现被施了魔法的幽灵船帆，在桅杆上懒洋洋地无风自拍。那片海域的海水温热宛若母牛刚挤出的丰盈新乳，一具具曼妙佳人的倩影顺着水流舒展游弋，在翻滚疾驰而过之际探出娇首。当真从海面直至海底尽皆被施透了玄奇的魔法！
+
+## The Lily of the Enchanted Sea / 迷境之海的百合
+===Original===
+
+Now, after the cockleshell had skimmed calmly awhile, it began to pitch and grew unquiet, and came upon a surging foam, pale, and with scintillating bubbles. The surges increased in volume, and boiled, hissing as with anger, like savage animals. Presently, the cockleshell rose upon one very lofty swell, and Shibli Bagarag lost hold of it, and lo! it was overturned and engulfed in the descent of the great mountain of water, and the Princess Goorelka was immersed in the depths. She would have sunk, but Shibli Bagarag caught hold of her, and supported her to the shore by the strength of his right arm. The shore was one of sand and shells, their wet cheeks sparkling in the moonlight; over it hung a promontory, a huge jut of black rock. Now, the Princess when she landed, seeing not him that supported her, delayed not to run beneath the rock, and ascended by steps cut from the base of the rock. And Shibli Bagarag followed her by winding paths round the rock, till she came to the highest peak commanding the circle of the Enchanted Sea, and glimpses of enthralled vessels, and mariners bewitched on board; long paths of starlight rippled into the distant gloom, and the reflection of the moon opposite was as a wide nuptial sheet of silver on the waters: islands, green and white, and with soft music floating from their foliage, sailed slowly to and fro. Surely, to dwell reclining among the slopes of those islands a man would forfeit Paradise! Now, the Princess, as she stood upon the peak, knew that she was not alone, and pretended to slip from her footing, and Shibli Bagarag called out and ran to her; but she turned in the direction of his voice and laughed, and he knew he was outwitted. Then, to deceive her, he dropped from the phial twenty drops round her on the rock, and those twenty drops became twenty voices, so that she was bewildered with their calls, and stopped her ears, and ran from them, and descended from the eminence nimbly, slipping over ledges and leaping the abysses. And Shibli Bagarag followed her, clutching at the trailers and tearing them with him, letting loose a torrent of stones and earth, till on a sudden they stood together above a greenswarded basin of the rock opening to the sea; and in the middle of the basin, lo!
+
+===Chinese===
+
+贝壳舟平稳滑行了片刻之后，便开始上下颠簸、剧烈摇晃起来，迎面遇上了一片泛着惨白泡沫、翻滚着闪烁水泡的汹涌浪涛。狂涛越聚越高，如野兽般暴怒咆哮、嘶嘶沸腾。不多时，贝壳舟被一道万丈巨浪高高托起，希布利·巴加拉格（Shibli Bagarag）手上一滑失了抓握，看哪！贝壳舟在那座水山崩塌之际被彻底掀翻吞没，古雷尔卡公主（Princess Goorelka）跌入了深渊。她本会沉入海底，但希布利·巴加拉格一把抓住了她，凭着右臂的神力护送她游上了岸。岸边铺满了细沙与贝壳，湿漉漉的贝壳在月光下闪闪发亮；海岸上方耸立着一处海角，乃是一块巨大的黑色突岩。公主登岸之后，并未看清托举她的人是谁，急忙奔到岩石下方，顺着从岩基上凿出的石阶快步攀登。希布利·巴加拉格循着环绕岩石的蜿蜒小径紧随其后，直至她登上最高峰，俯瞰整座迷境之海（the Enchanted Sea）的万顷波涛，隐约可见被施了法术的船只，以及甲板上中邪着魔的水手；长长的星光轨迹在远方的昏暗中泛起涟漪，对岸倒映的明月犹如铺展在水面上的宽大银色婚毯；青翠与皎白的岛屿在水面上缓缓漂浮巡游，枝叶间飘荡着悠扬轻柔的仙乐。凡人若能斜倚在那岛屿的山坡上安居，哪怕放弃乐园也在所不惜！此时，站在峰顶的公主察觉到自己身旁并非空无一人，便假装脚下一滑，希布利·巴加拉格忍不住惊呼出声奔上前去；她却循着声音的方向转过身来放声大笑，他这才明白自己中了圈套。为了迷惑她，他从小药瓶中倒出二十滴药水洒在她周遭的岩石上，那二十滴药水顿时化作二十道呼唤的声音，将她搅得心烦意乱，她连忙捂住双耳仓皇逃窜，敏捷地从高处奔下，滑过一道道岩壁，跃过深渊沟壑。希布利·巴加拉格一路紧随，抓扯着藤蔓顺势下滑，带落下一片滚滚碎石与泥土，直至二人猛然伫立在面朝大海的一处生满绿草的岩石洼地之上；在那洼地的中央，瞧啊！
+
+===Original===
+
+in stature like a maiden of the mountains, and one that droopeth her head pensively thinking of her absent lover, the Enchanted Lily. Wonder knocked at the breast of Shibli Bagarag when he saw that queenly flower waving its illumined head to the breeze: he could not retain a cry of rapture. As he did this the Princess stretched her hand to where he was and groped a moment, and caught him by the silken dress and tore in it a great rent, and by the rent he stood revealed to her. Then said she, “O youth, thou halt done ill to follow me here, and the danger of it is past computing; surely, the motive was a deep one, nought other than the love of me.”
+She spoke winningly, sweet words to a luted voice, and the youth fell upon his knees before her, smitten by her beauty; and he said, “I followed thee here as I would follow such loveliness to the gates of doom, O Princess of Oolb.”
+She smiled and said playfully, “I will read by thy hand whether thou be one faithful in love.”
+She took his hand and sprinkled on it earth and gravel, and commenced scanning it curiously. As she scanned it her forehead wrinkled up, and a shot like black lightning travelled across her countenance, withering its beauty: she cried in a forced voice, “Aha! it is well, O youth, for thee and for me that thou lovest me, and art faithful in love.”
+The look of the Princess of Oolb and her voice affrighted the soul of Shibli Bagarag, and he would have turned from her; but she held him, and went to the Lily, and emptied into the palm of her hand the dew that was in the Lily, and raised it to the lips of Shibli Bagarag, bidding him drink as a pledge for her sake and her love, and to appease his thirst. As he was about to drink, there fell into the palm of the Princess from above what seemed a bolt of storm scattering the dew; and after he had blinked with the suddenness of the action he looked and beheld the hawk, its red eyes inflamed with wrath. And the hawk screamed into the ear of Shibli Bagarag, “Pluck up the Lily ere it is too late, O fool!﻿—the dew was poison! Pluck it by the root with thy right hand!”
+So thereat he strode to the Lily, and grasped it, and pulled with his strength; and the Lily was loosened, and yielded, and came forth streaming with blood from the bulb of the root; surely the bulb of the root was a palpitating heart, yet warm, even as that we have within our bosoms.
+
+===Chinese===
+
+宛若山野少女般婷婷玉立、又似因思念远方情郎而含羞垂首的，正是迷境百合（the Enchanted Lily）。希布利·巴加拉格目睹那朵华贵如女王般的仙花在微风中摇曳生姿、散发着幽幽莹光，心中惊叹莫名：他忍不住发出一声狂喜的赞叹。就在这一瞬，公主向他所在之处探出手来摸索了片刻，一把揪住了他的丝袍，撕开了一道大口子，顺着那道裂口，他整个人赫然暴露在她眼前。于是她道：“少年啊，你一路尾随我至此委实不智，此地的凶险难以估量；想来你的动机必深沉至极，除却对我的倾心爱慕，绝无他由。”
+她语调轻柔妩媚，宛如鲁特琴伴奏下的甜言蜜语，少年被她的绝色所倾倒，不由自主双膝跪倒在她面前；他道：“我尾随你至此，正如我甘愿追随这般倾城绝色直至毁灭之门，乌尔布公主（Princess of Oolb）啊。”
+她嫣然一笑，娇嗔道：“且让我看你的手相，瞧瞧你是否是个对情爱坚贞不渝之人。”
+她执起他的手，在上面洒下些许泥土与碎石，开始好奇地细细端详。端详之际，她的额头渐渐聚起褶皱，一道宛若漆黑霹雳般的戾气自她面庞上一闪而过，刹那间令她的美貌凋零：她勉强挤出一丝声音尖叫道：“啊哈！少年啊，你既然爱我且坚贞不渝，这对你我皆是天大的幸事。”
+乌尔布公主的神色与嗓音令希布利·巴加拉格毛骨悚然，他本欲转身离她而去；她却死死拉住他，走向那朵百合，将花蕊中的露珠倾倒在自己的掌心之中，举到希布利·巴加拉格唇边，命他满饮此露，作为见证她情意的信物，并借以解渴。正当他欲饮之际，空中猛然坠落下一团如暴风霹雳般的事物，正中公主的掌心，将露水震得四散飞溅；待他因这突如其来的变故眨了眨眼回过神来，定睛一看，只见一只苍鹰赫然在前，一双赤红的鹰眼燃烧着滔天怒火。苍鹰向着希布利·巴加拉格耳畔厉声尖叫：“趁一切未晚速速拔起百合，蠢材！——那露水乃是剧毒！用你的右手抓住根部将它拔起！”
+闻听此言，他跨步上前抓住百合，运足全身神力猛力一拔；百合顿时松动脱落，自根部的球茎中汩汩流淌出鲜血；那根部的球茎分明是一颗仍在跳动、尚带余温的心脏，恰如我们胸膛中跳动的心脏毫无二致。
+
+===Original===
+
+Now, from the terror of that sight the Princess hid her eyes, and shrank away. And the lines of malice, avarice, and envy seemed ageing her at every breath. Then the hawk pecked at her three pecks, and perched on a corner of rock, and called shrilly the name “Karaz!” And the genie Karaz came slanting down the night air, like a preying bird, and stood among them. So the hawk cried, “See, O Karaz, the freshness of thy Princess of Oolb”; and the genie regarded her till loathing curled his lip, for she grew in ghastliness to the colour of a frog, and a frog’s face was hers, a camel’s back, a pelican’s throat, the legs of a peacock.
+Then the hawk cried, “Is this how ye meet, ye lovers﻿—ye that will be wedded?” And the hawk made his tongue as a thorn to them. At the last it exclaimed, “Now let us fight our battle, Karaz!”
+But the genie said, “Nay, there will come a time for that, traitress!”
+The hawk cried, “Thou delayest, till the phial of Paravid, the hairs of Garraveen, and this Lily, my three helps, are expended, thinking Aklis, for which we barter them, striketh but a single blow? That is well! Go, then, and take thy Princess, and obtain permission of the King of Oolb, her father, to wed her, O Karaz!”
+The hawk whistled with laughter, and the genie was stung with its mockeries, and clutched the Princess of Oolb in a bunch, and arose from the ground with her, slanting up the night-air like fire, till he was seen high up even as an angry star reddening the seas beneath.
+When he was lost to the eye, Shibli Bagarag drew a long breath and cried aloud, “The likeness of that Princess of Oolb in her ugliness to Noorna, my betrothed, is a thing marvellous, if it be not she herself.” And he reflected, “Yet she seemed not to recognize and claim me”; and thought, “I am bound to her by gratitude, and I should have rescued her from Karaz, but I know not if it be she. *Wullahy!* I am bewildered; I will ask counsel of the hawk.” He looked to the corner of the rock where the hawk had perched, but the hawk was gone; as he searched for it, his eyes fell upon the bed of earth where the Lily stood ere he plucked it, and lo!
+
+===Chinese===
+
+目睹这惊悚一幕，公主吓得捂住双眼，连连退缩。恶毒、贪婪与嫉妒的道道沟壑仿佛随着每一次呼吸令她急剧衰老。此时苍鹰朝她狠狠啄了三下，随后栖息在岩石一角，厉声尖啸呼唤那个名字：“卡拉兹（Karaz）！”神怪卡拉兹如猛禽俯冲般穿透夜色斜掠而下，落在大伙儿身旁。苍鹰喊道：“瞧啊，卡拉兹，这就是你那位娇嫩欲滴的乌尔布公主；”神怪端详着她，厌恶得撇起了嘴唇，因她已变得面目可怖如青蛙的皮色，生就一张青蛙面孔、一副骆驼驼背、一条鹈鹕喉囊，以及一双孔雀般的细腿。
+苍鹰讥笑道：“莫非这就是你们相会之态，两位情郎佳人——即将拜堂成亲的二位？”苍鹰句句话如针尖般刺痛着他们。最后它厉声道：“如今便让我们决一死战吧，卡拉兹！”
+神怪却道：“不，来日方长，你这女叛徒！”
+苍鹰高呼：“你一再拖延，莫不是以为等耗尽了帕拉维德（Paravid）药瓶、加拉文（Garraveen）的鬃毛与这朵百合这三样法宝，我们用以换取神剑的阿克利斯（Aklis）便只能挥出一击？甚好！那么便去吧，带上你的公主，去求得她父王乌尔布国王的恩准同她完婚吧，卡拉兹！”
+苍鹰发出阵阵刺耳的嘲弄笑声，神怪被嘲讽得羞怒交加，一把将乌尔布公主抓成一团，带着她腾空而起，如一团烈火般斜刺入夜空，直至高高升上天际，宛若一颗愤怒的赤星映红了下方的海面。
+待他消失在视野之外，希布利·巴加拉格长舒了一口气，失声喊道：“那乌尔布公主丑陋的模样与我的未婚妻努尔娜何其相似，委实令人称奇，若不是她本人又会是谁？”他又思忖：“可她似乎并未认出我、同我相认；”心想：“我受她的大恩，理当将她自卡拉兹手中救出，可我终究拿不准那是否就是她。凭安拉起誓（Wullahy）！我心乱如麻；我且去向苍鹰请教。”他望向苍鹰先前栖息的岩石角落，却见苍鹰早已不知所踪；四下搜寻之际，他的目光落在了拔起百合前的那片泥土上，看哪！
+
+===Original===
+
+in the place of the Lily, there was a damsel dressed in white shining silks, fairer than the enchanted flower, straighter than the stalk of it; her head slightly drooping, like the moon on a border of the night; her bosom like the swell of the sea in moonlight; her eyes dark, under a low arch of darker lashes, like stars on the skirts of storm; and she was the very dream of loveliness, formed to freeze with awe, and to inflame with passion. So Shibli Bagarag gazed at her with adoration, his hands stretched halfway to her as if to clasp her, fearing she was a vision and would fade; and the damsel smiled a sweet smile, and lifted her antelope eyes, and said, “Who am I, and to whom might I be likened, O youth?”
+And he answered, “Who thou art, O young perfection, I know not, if not a Houri of Paradise; but thou art like the Princess of Oolb, yet lovelier, oh lovelier! And thy voice is the voice of Noorna, my betrothed; yet purer, sweeter, younger.”
+So the damsel laughed a laugh like a sudden sweeping of wild chords of music, and said, “O youth, saw’st thou not the ascent of Noorna, thy betrothed, gathered in a bunch by Karaz?”
+And he answered, “I saw her; but I knew not, O damsel of beauty; surely I was bewildered, amazed, without power to contend with the genie.”
+Then she said, “Wouldst thou release her? So kiss me on the lips, on the eyes, and on the forehead, three kisses each time; and with the first say, ‘By the well of Paravid’; and with the second, ‘By the strength of Garraveen!’ and with the third, ‘By the Lily of the Sea!’ ”
+Now, the heart of the youth bounded at her words, and he went to her, and trembling kissed her all bashfully on the lips, on the eyes, and on the forehead, saying each time as she directed. Then she took him by the hand, and stepped from the bed of earth, crying joyfully, “Thanks be to Allah and the Prophet! Noorna, is released from the sorceries that held her, and powerful.”
+So, while he was wondering, she said, “Knowest thou not the woman, thy betrothed?”
+He answered, “O damsel of beauty, I am charged with many feelings; doubts and hopes are mixed in me. Say first who thou art, and fill my two ears with bliss.”
+
+===Chinese===
+
+在原本生长百合之处，赫然伫立着一位身披洁白莹亮丝绸的少女，比那迷境仙花更娇艳动人，身段比那花茎更挺拔婀娜；她的螓首微垂，宛若斜倚在夜空边际的明月；她的酥胸如月光下起伏的海波；深邃的明眸隐于浓密睫毛构筑的纤细眼睑之下，恰似暴风雨边缘闪烁的星辰；她美得宛若梦幻中的造物，既教人敬畏屏息，又教人情焰炽燃。希布利·巴加拉格满怀倾慕地凝视着她，双手半伸欲去拥抱，却又唯恐这是一场转瞬即逝的虚妄幻影；少女嫣然一笑，抬起她那宛若羚羊般清澈的双眸，说道：“我是何人，我又与何人相仿，少年啊？”
+他答道：“若非乐园中的仙女（Houri），我委实不知你是何方神圣，完美无瑕的少女啊；但你神似乌尔布公主，却比她更美，噢，更美千百倍！而你的嗓音分明是我未婚妻努尔娜的嗓音，却比她更纯澈、更甜美、更青春韶华。”
+少女闻言发出一阵宛若骤然扫过旷野琴弦般的悦耳笑声，说道：“少年啊，难道你方才未曾见到你的未婚妻努尔娜被卡拉兹抓成一团掠上苍穹吗？”
+他答道：“我见到了；可我并不知道真相，绝美动人的少女啊；我方才着实心神大乱、惊愕万分，根本无力同那神怪抗衡。”
+接着她道：“你可愿将她解救出来？那就请亲吻我的双唇、双眸与额头，每一处皆吻三记；第一吻念诵：‘凭帕拉维德之井起誓’；第二吻念诵：‘凭加拉文之神力起誓！’第三吻念诵：‘凭迷境之海的百合起誓！’”
+少年闻言心跳如擂鼓，他走向她，羞怯颤抖着依次亲吻了她的双唇、双眸与额头，每一次皆依照她的吩咐念诵誓言。随后她牵起他的手，迈步走下泥土花坛，欣喜高呼道：“感谢安拉与先知！努尔娜已从束缚她的巫术中彻底挣脱，重获通天神力！”
+正当他惊疑不定之际，她问道：“你难道认不出你的未婚妻了吗？”
+他答道：“绝色佳人啊，我胸中百感交集；疑虑与希冀交织难分。请先告诉我你究竟是谁，让无上幸福充盈我的双耳吧。”
+
+===Original===
+
+And she said, “I will leave my name to other lips; surely I am the daughter of the Vizier Feshnavat, betrothed to a wandering youth﻿—a barber, who sickened at the betrothal, and consoled himself with a proverb when he gave me the kiss of contract, and knew not how with truth to pay me a compliment.”
+Now, Shibli Bagarag saw this was indeed Noorna bin Noorka, his betrothed, and he fell before her in love and astonishment; but she lifted him to her neck, and embraced him, saying, “Said I not truly when I said ‘I am that I shall be’? My youth is not as that of Bhanavar the Beautiful, gained at another’s cost, but my own, and stolen from me by wicked sorceries.”
+And he cried, “Tell me, O Noorna, my betrothed, how this matter came to pass?”
+She said, “On our way to Aklis.”
+She bade him grasp the Lily, and follow her; and he followed her down the rock and over the bright shells upon the sand, admiring her stateliness, her willowy lightness, her slimness as of the palm-tree. Then she waded in the water, and began to strike out with her arms, and swim boldly﻿—he likewise; and presently they came to a current that hurried them off in its course, and carried them as weeds, streaming rapidly. He was bearing witness to his faith as a man that has lost hope of life, when a strong eddy stayed him, and whirled him from the current into the calm water. So he looked for Noorna, and saw her safe beside him flinging back the wet tresses from her face, that was like the full moon growing radiant behind a dispersing cloud. And she said, “Ask not for the interpretation of wonders in this sea, for they cluster like dates on a date branch. Surely, to be with me is enough?”
+And she bewitched him in the midst of the waters, making him oblivious of all save her, so that he hugged the golden net of her smiles and fair flatteries, and swam with an exulting stroke, giving his breast broadly to the low billows, and shouting verses of love and delight to her. And while they swam sweetly, behold, there was seen a pearly shell of flashing crimson, amethyst, and emerald, that came scudding over the waves toward them, raised to the wind, fan-shaped, and in its front two silver seats. When she saw it, Noorna cried, “She has sent me this, Rabesqurat! Perchance is she favourable to my wishes, and this were well!”
+
+===Chinese===
+
+她答道：“我的芳名且留待他人之口；我分明是宰相费什纳瓦特（Feshnavat）之女，许配给了一位流浪的少年——一位在订婚时面露恶心之色、在献上定亲之吻时只能拿谚语自我安慰、甚至连一句真诚赞词都说不出口的理发师。”
+希布利·巴加拉格这才恍然大悟，眼前之人千真万确就是他的未婚妻努尔卡之子努尔娜（Noorna bin Noorka），他满怀情爱与震惊拜倒在她身前；但她将他拉起紧紧搂住他的脖颈，拥抱他道：“我昔日所言‘我乃我未来之模样’，岂非句句属实？我的青春韶华并非如绝代佳人巴纳瓦尔（Bhanavar the Beautiful）那般靠牺牲他人换取，而是属于我自己的容颜，此前不过是被邪恶的巫术生生夺走罢了。”
+他急切喊道：“快告诉我，我的未婚妻努尔娜，这一切究竟是如何发生的？”
+她答道：“待我们前往阿克利斯（Aklis）的途中再细说吧。”
+她命他紧紧握住百合随她前行；他跟随着她走下岩石，踏过沙滩上晶莹的贝壳，暗暗赞叹她雍容的气度、如杨柳般轻盈的体态，以及如棕榈树般修长的身姿。随后她涉水入海，舒展双臂矫健畅游——他也紧随其后；不多时，他们遇上了一股湍急的激流，激流裹挟着他们一路飞速前行，宛如顺流疾漂的水草。正当他自忖生还无望、开始诵念信仰誓词之际，一个强劲的漩涡将他稳稳托住，把他从湍流中甩入了平静的水域。他急忙寻找努尔娜，只见她安然无恙地伴在身旁，轻轻甩开额前湿漉漉的秀发，那张娇颜恰似自散去的云层后绽放出万道华光的圆月。她道：“切莫追问这片海域中的种种奇迹，皆因它们密集如椰枣枝头累累垂挂的果实。有我相伴，难道还不够吗？”
+在茫茫波涛之中，她将他彻底迷醉，令他忘却了除她之外的尘世万物，甘愿沉溺在她甜美微笑与柔情软语织就的金网之中；他豪情万丈地劈波斩浪，挺起宽阔的胸膛迎击层层低浪，向着她放声高唱表达情爱与欢愉的诗句。正当二人甜美畅游之际，看哪，海面上浮现出一只闪烁着绯红、紫晶与翡翠光泽的珍珠贝壳舟，扇形迎风破浪朝他们疾驰而来，前方并排设着两张银质座椅。努尔娜见状惊呼道：“这是拉贝斯库拉特（Rabesqurat）赠予我的！看来她对我的愿望颇为顺从，此乃大吉之兆！”
+
+===Original===
+
+Then she swayed in the water sideways, and drew the shell to her, and the twain climbed into it, and sat each on one of the silver seats, folded together. In its lightness it was as a foam-bubble before the wind on the blue water, and bore them onward airily. At his feet Shibli Bagarag beheld a stool of carved topaz, and above his head the arch of the shell was inlaid with wreaths of gems: never was vessel fairer than that.
+Now, while they were speeding over the water, Noorna said, “The end of this fair sea is Aklis, and beyond it is the Kush. So while the wind is our helmsman, and we go circled by the quiet of this sea, I’ll tell thee of myself, if thou carest to hear.”
+And he cried with the ardour of love, “Surely, I would hear of nought save thyself, Noorna, and the music of the happy garden compareth not in sweetness with it. I long for the freshness of thy voice, as the desert camel for the green spring, O my betrothed!”
+So she said, “And now give ear to the following”:﻿—
+
+===Chinese===
+
+于是她在水中侧身游动，将贝壳舟拉到身前，二人相继攀入舟中，紧紧依偎着各自坐在一张银座之上。那贝壳舟轻盈若碧波之上迎风飘曳的泡沫，载着他们凌波御风飞驰。在脚下，希布利·巴加拉格看到了一张精雕细琢的黄玉脚凳，头顶上方的贝壳穹顶镶嵌着一圈圈璀璨的花环宝石：世间绝无任何舟楫能比这更为华美绝伦。
+正当他们风驰电掣掠过水面之际，努尔娜说道：“这片仙海的尽头便是阿克利斯（Aklis），越过它便是库什（Kush）。趁着清风为我们掌舵，趁着宁谧的万顷波涛将我们环抱，若你愿意倾听，我便将我自身的身世尽数告知于你。”
+他满怀炽热的爱意高呼道：“千真万确，除却你自身，我什么也不愿多听，努尔娜，纵使极乐花园的仙乐也难以媲美这等甘美。我渴望聆听你清澈甜美的嗓音，正如大漠中的骆驼渴盼着青翠的清泉，我的未婚妻啊！”
+于是她道：“那么，且洗耳恭听下文：”——
+
 ## And This Is the Story of Noorna Bin Noorka, the Genie Karaz, and the Princess of Oolb / 努尔卡之子努尔娜、神怪卡拉兹与奥尔布公主的故事
 ===Original===
 
@@ -3145,449 +4688,792 @@ O my betrothed, what shrieks and roars were those: with which the genie awoke, f
 
 我的未婚夫啊，当那神怪惊醒发觉自己头顶失了“独一神发”，那是何等凄厉的尖叫与咆哮啊！整座奥尔布城皆听得真真切切，浩瀚沧海狂暴翻涌泛起如癫狂吐沫般的白浪，神怪如滚滚奔雷般掠海狂飙，在半空中紧追我不放。那是何等惊心动魄的亡命飞遁！此时我发觉自己根本无法握牢那根“独一神发”，皆因它疯狂扭动、蛰刺不休，在我凌空飞遁之际险些滑落脱手。我远远望见大漠一角耸立着一座白色的城郭，便疾坠而下，落在一间布匹铺子旁——铺子里坐着一位安详端坐守着布料匹头的布商，他脑子里想的根本不是命运，而是烤肉串（kabobs）、炖肉与各色罕见的辛香调料。那座城郭如今便冠以他的名号。指安拉起誓（wullahy），若非我当时当机立断将那一根至今仍长在他头上的神发植入他的颅顶，我又怎能从卡拉兹掌心逃脱，又怎能同你相遇相知？天意的裁夺何等奥妙玄奇！为此当归赞安拉！那神怪见自己被我挫败，又见沙格帕特头顶竟然长出了神威浩瀚的“独一神发”，他狂怒咆哮，抡圆了一巴掌将沙格帕特抽翻在大街中央；但卡扎（Kadza）尖叫着追赶出去，全城百姓转瞬间围绕着沙格帕特痛哭流涕，人人为他悲呼扯发，我当下立时领教了“独一神发”之中所蕴含的无上威能。至于卡拉兹，发觉自己拥有“独一神发”的名分已然失效，便凭空隐去，从此沦为了我不服管束的顽劣奴仆，直至你这冤家——我的未婚夫啊，为了化解你骑乘烈马加拉文（Garraveen）惹下的滔天祸事，逼我不得不耗尽神力差遣于他，教他趁机破了法环逃逸出宝戒的管辖之外；然而他终究完成了复仇，因身为百合看护人的我，此时才痛心疾首地得知自身的美貌竟与那株神花紧密相系，凡有一处受损玷污，另一方便随之枯萎凋零。随后妖妇古雷尔卡将枯萎病霜泼洒在娇嫩的花瓣上，夺走了我的绝色美貌，我便沦落为初次与你相见时的那副丑怪模样。然而如今的我又是何等光景？无上极乐！无上极乐！美貌的丧失委实教我学会了谦卑，而谦卑更滋养了智慧，使我得以凭借宝戒襄助费什纳瓦特官拜维齐尔（Vizier），并如星辰守望苍穹般，翘首企盼着你的到来，前来为沙格帕特剃发；因古籍上早有明载：“唯有理发师方能剃落此独一神发”；且普天之下唯有他——我的未婚夫啊，才有神力将它植入阿克利斯（Aklis），教它化作擎天巨柱茁壮成长，为阿克利斯赢得万世敬仰。
 
-## Conclusion / 尾声
+## The Wiles of Rabesqurat / 拉贝斯库拉特的诡计
 ===Original===
 
-So was shaved Shagpat, the son of Shimpoor, the son of Shoolpi, the son of Shullum, by Shibli Bagarag, of Shiraz, according to preordainment.
-The chronicles relate, that no sooner had he mastered the Event, than men on the instant perceived what illusion had beguiled them, and, in the words of the poet﻿—
-
-> “The blush with which their folly they confess
-
-Is the first prize of his supreme success.”
-
-Even Bootlbac, the drum-beater, drummed in homage to him, and the four Kings were they that were loudest in their revilings of the spouse of Kadza, and most obsequious in praises of the Master. The King of the City was fain to propitiate his people by a voluntary resignation of his throne to Shibli Bagarag, and that King took well to heart the wisdom of the sage, when he says:
-
-> “Power, on Illusion based, o’ertoppeth all;
-
-The more disastrous is its certain fall!”
-
-Surely Shibli Bagarag returned the Sword to the Sons of Aklis, flashing it in midnight air, and they, with the others, did reverence to his achievement. They were now released from the toil of sharpening the Sword a half-cycle of years, to wander in delight on the fair surface of the flowery earth, breathing its roses, wooing its brides; for the mastery of an Event lasteth among men the space of one cycle of years, and after that a fresh Illusion springeth to befool mankind, and the Seven must expend the concluding half-cycle in preparing the edge of the Sword for a new mastery. As the poet declareth in his scorn:
-
-> “Some doubt Eternity: from life begun,
-
-Has folly ceased within them, sire to son?
-
-So, ever fresh Illusions will arise
-
-And lord creation, until men are wise.”
-
-And he adds:
-
-> “That is a distant period; so prepare
-
-To fight the false, O youths, and never spare!
-
-For who would live in chronicles renowned
-
-Must combat folly, or as fool be crowned.”
-
-Now, for the Kings of Shiraz and of Gaf, Shibli Bagarag entertained them in honour; but the King of Oolb he disgraced and stripped of his robes, to invest Baba Mustapha in those royal emblems﻿—a punishment to the treachery of the King of Oolb, as is said by Aboo Eznol:
-
-> “When nations with opposing forces, rash,
-
-Shatter each other, thou that wouldst have stood
-
-Apart to profit by the monstrous feud,
-
-Thou art the surest victim of the crash.
-> Take colours of whichever side thou wilt,
-
-And steadfastly thyself in battle range;
+Now, when Noorna bin Noorka had made an end of her narration, she folded her hands and was mute awhile; and to the ear of Shibli Bagarag it seemed as if a sweet instrument had on a sudden ceased luting. So, as he leaned, listening for her voice to recommence, she said quickly, “See yonder fire on the mountain’s height!”
+He looked and saw a great light on the summit of a lofty mountain before them.
+Then said she, “That is Aklis! and it is ablaze, knowing a visitant near. Tighten now the hairs of Garraveen about thy wrist; touch thy lips with the waters of Paravid; hold before thee the Lily, and make ready to enter the mountain. Lo, my betrothed, thou art in possession of the three means that melt opposition, and the fault is thine if thou fail.”
+He did as she directed; and they were taken on a tide and advanced rapidly to the mountain, so that the waters smacked and crackled beneath the shell, covering it with silver showering arches of glittering spray. Then the fair beams of the moon became obscured, and the twain reddened with the reflection of the fire, and the billows waxed like riotous flames; and presently the shell rose upon the peak of many waves swollen to one, and looking below, they saw in the scarlet abyss of waters at their feet a monstrous fish, with open jaws and one baleful eye; and the fish was lengthy as a caravan winding through the desert, and covered with fiery scales. Shibli Bagarag heard the voice of Noorna shriek affrightedly, “Karaz!” and as they were sliding on the down slope, she stood upright in the shell, pronouncing rapidly some words in magic; and the shell closed upon them both, pressing them together, and writing darkness on their very eyeballs. So, while they were thus, they felt themselves gulped in, and borne forward with terrible swiftness, they knew not where, like one that hath a dream of sinking; and outside the shell a rushing, gurgling noise, and a noise as of shouting multitudes, and muffled multitudes muttering complaints and yells and querulous cries, told them they were yet speeding through the body of the depths in the belly of the fish. Then there came a shock, and the shell was struck with light, and they were sensible of stillness without motion.
 
 ===Chinese===
 
-就这样，依循冥冥之中的前定，设拉子（Shiraz）的希布利·巴加拉格（Shibli Bagarag）终于剃光了舒伦之孙、舒尔皮之子、辛普尔之子沙格帕特（Shagpat）的毛发。
-史册记载，希布利·巴加拉格刚一勘定伟业，世人便在刹那间醒悟过来，看清了此前蒙蔽愚弄他们的究竟是何等虚妄幻想，正如诗人叹道：
-
-> “众人承认自身愚昧时泛起的红晕，
-
-乃是他登峰造极之伟业的第一件奖赏。”
-
-连那击鼓人布特尔巴克（Bootlbac）亦击鼓向他顶礼致敬；而那四位国王更是不遗余力地厉声咒骂卡扎的夫君，对这位伟业之主阿谀奉承备至。城中之王为了平息万民民怨，只得甘愿退位，将王位拱手禅让于希布利·巴加拉格，那位君王切实将智者的明训铭记于心，正如智者所言：
-
-> “奠基于虚妄之上的权柄，虽凌驾一切；
-
-其注定之倾覆，亦越发惨烈灭顶！”
-
-希布利·巴加拉格委实将神剑在子夜的虚空中挥舞闪烁，归还给了阿克利斯众子（Sons of Aklis），他们同在场众人一道，向他的赫赫功业俯首致敬。自此，他们得以自磨砺神剑的苦役中解脱半个纪元之久，在繁花似锦的美丽大地上惬意漫游，呼吸玫瑰芬芳，迎娶尘世佳人；皆因凡人勘定一桩大业的效力仅能维系一个纪元，此后必将衍生出全新的虚妄幻想再度愚弄人类，而这七兄弟便必须在后半个纪元中倾尽心力重新磨砺神剑锋刃，以待下一度伟业降临。正如诗人饱含讥诮地宣称：
-
-> “有人怀疑永恒：自生命肇始，
-
-愚昧代代相传，何曾有一刻止息？
-
-故而层出不穷之虚妄必将滋生，
-
-称霸造化乾坤，直至凡夫变得睿智。”
-
-他又补充道：
-
-> “那是漫漫无期的岁月；故而青年啊，
-
-且做好与虚妄抗争之准备，决不可手软！
-
-凡欲在青史之中流芳百世者，
-
-必与愚昧搏杀，否则终被冠以愚人之冕。”
-
-此时，对于设拉子与加夫（Gaf）的两位国王，希布利·巴加拉格以殊礼隆重款待；但对奥尔布国王，他则降旨革其王爵，剥除其锦袍冠冕，将这象征王权的华服赐予巴巴·穆斯塔法（Baba Mustapha）——以此严惩奥尔布国王的背信弃义，正如阿布·埃兹诺尔（Aboo Eznol）所咏：
-
-> “当敌对万邦莽撞兴兵，
-
-彼此撞击粉碎之际，你若妄图冷眼旁观，
-
-从中坐收滔天内讧之渔利，
-
-你必是这场崩塌中最确凿之祭品。
-> 无论你选择归附哪一方之旗帜，
-
-皆当坚定不移投身于战阵之间；
+此时，当努尔卡之子努尔娜（Noorna bin Noorka）讲完故事后，她双手交叠，静默了片刻；在希布利·巴加拉格（Shibli Bagarag）听来，这沉寂宛如一架甜美动人的乐器骤然停歇了弹奏。正当他侧耳倾听、盼着她的声音再度响起时，她忽然急促地说道：“瞧那山巅上的烈焰！”
+他抬眼望去，只见前方一座巍峨险峰的顶端正闪烁着一片耀眼的火光。
+努尔娜接着说道：“那便是阿克利斯（Aklis）！它察觉到有访客临近，故而烈焰腾空。现在快将加拉文（Garraveen）的马鬃在手腕上系紧；用帕拉维德（Paravid）的灵泉润泽双唇；将百合花横在身前，准备进入山中。看哪，我订亲的夫君，消除阻碍的三件至宝皆已为你所有，倘若失败，错便全在你自己了。”
+他依言照办；二人乘着汹涌的潮水疾速朝大山逼近，水浪拍打在巨贝下噼啪作响，泼洒下一道道银白晶莹的飞沫水拱，将贝壳笼罩其中。随后皎洁的月色渐趋隐没，二人被那漫天火光映得通红，波涛恰似狂乱的烈焰翻腾起伏；不消片刻，巨贝被多股交汇隆起的巨浪托举至浪尖。二人俯瞰脚下，只见赤红的水渊深处横卧着一头巨怪大鱼，巨口大张，生着一只凶光毕露的独眼；那大鱼长如蜿蜒穿过荒漠的驼队，通身覆满了烈火般的红鳞。希布利·巴加拉格听见努尔娜惊恐万分地尖叫一声：“卡拉兹（Karaz）！”正当贝壳顺着浪坡向下疾滑之际，她在贝壳中霍然挺立，口中疾速念动咒语；巨贝当即合拢，将二人紧紧挤压在一起，令眼前陷入一片漆黑。置身其中的二人只觉被巨怪一口吞下，以骇人的速度不知向前飞驰向何方，恍若凡人在梦魇中直坠深渊；贝壳外水流奔腾汹涌的汩汩声，以及宛如万众高呼呐喊、无数沉闷的声音嘈杂嘟囔、狂号与哀鸣，昭示着他们正穿过深邃无底的水渊，在鱼腹之中飞速疾驰。随后传来一声震天剧震，贝壳被一道亮光击中，他们顿觉天地止息，周遭一片死寂。
 
 ===Original===
 
-Yet, having taken, shouldst thou dare to change,
-
-Suspicion hunts thee as a thing of guilt.”
-
-Baba Mustapha was pronounced Sovereign of Oolb, amid the acclamations of the guard encamped under the command of Ravaloke, without the walls.
-No less did Shibli Bagarag honour the benefactor of Noorna, making him chief of his armies; and he, with his own hand, bestowed on the good old warrior the dress of honour presented to him by the Seven Sons, charactered with all the mysteries of Aklis, a marvel lost to men in the failure to master the Illusion now dominating Earth.
-So, then, of all that had worshipped Shagpat, only Kadza clung to him, and she departed with him into the realms of Rabesqurat, who reigned there, divided against herself by the stroke of the Sword. The Queen is no longer mighty, for the widening of her power has weakened it, she being now the mistress of the single-thoughted, and them that follow one idea to the exclusion of a second. The failure in the unveiling of her last-cherished Illusion was in the succumbing frailty of him that undertook the task, the world and its wise men having come to the belief that in thwackings there was ignominy to the soul of man, and a tarnish on the lustre of heroes. On that score, hear the words of the poet, a vain protest:
-
-> “Ye that nourish hopes of fame!
-
-Ye who would be known in song!
-
-Ponder old history, and duly frame
-
-Your souls to meek acceptance of the thong.
-> Lo! of hundreds who aspire,
-
-Eighties perish-nineties tire!
-
-They who bear up, in spite of wrecks and wracks,
-
-Were season’d by celestial hail of thwacks.
-> Fortune in this mortal race
-
-Builds on thwackings for its base;
-
-Thus the All-Wise doth make a flail a staff,
-
-And separates his heavenly corn from chaff.
-> Think ye, had he never known
-
-Noorna a belabouring crone,
-
-Shibli Bagarag would have shaved Shagpat
-
-The unthwack’d lives in chronicle a rat!
-> ’Tis the thwacking in this den
-
-Maketh lions of true men!
-
-So are we nerved to break the clinging mesh
-
-Which tames the noblest efforts of poor flesh.”
-
-Feshnavat became the Master’s Vizier, and Abarak remained at the right hand of Shibli Bagarag, his slave in great adventure. No other condition than bondage gave peace to Abarak. He was of the class enumerated by the sage:
-
-> “Who, with the strength of giants, are but tools,
-
-The weighty hands which serve selected fools.”
+Then a blow on the shell shivered it to fragments, and they were blinded with seas of brilliancy on all sides from lamps and tapers and crystals, cornelians and gems of fiery lustre, liquid lights and flashing mirrors, and eyes of crowding damsels, bright ones. So, when they had risen, and could bear to gaze on the insufferable splendour, they saw sitting on a throne of coral and surrounded by slaves with scimitars, a fair Queen, with black eyes, kindlers of storms, torches in the tempest, and with floating tresses, crowned with a circlet of green-spiked precious stones and masses of crimson weed with flaps of pearl; and she was robed with a robe of amber, and had saffron sandals, loose silvery-silken trousers tied in at the ankle, the ankle white as silver; wonderful was the quivering of rays from the jewels upon her when she but moved a finger! Now, as they stood with their hands across their brows, she cried out, “O ye traversers of my sea! how is this, that I am made to thank Karaz for a sight of ye?”
+And Noorna bin Noorka answered, “Surely, O Queen Rabesqurat, the haven of our voyage was Aklis, and we feared delay, seeing the fire of the mountain ablaze with expectations of us.”
+Then the Queen cried angrily, “ ’Tis well thou hadst wit to close the shell, O Noorna, or there would have been delay indeed. Say, is not the road to Aklis through my palace? And it is the road thousands travel.”
+So Noorna bin Noorka said, “O Queen, this do they; but are they of them that reach Aklis?”
+And the Queen cried violently, purpling with passion, “This to me! when I helped ye to the plucking of the Lily?”
+Now, the Queen muttered an imprecation, and called the name “Abarak!” and lo, a door opened in one of the pillars of jasper leading from the throne, and there came forth a little man, humped, with legs like bows, and arms reaching to his feet; in his hand a net weighted with leaden weights. So the Queen levelled her finger at Noorna, and he spun the net above her head, and dropped it on her shoulder, and dragged her with him to the pillar. When Shibli Bagarag saw that, the world darkened to him, and he rushed upon Abarak; but Noorna called swiftly in his ear, “Wait! wait! Thou by thy spells art stronger than all here save Abarak. Be true! Remember the seventh pillar!” Then, with a spurn from the hand of Abarak, the youth fell back senseless at the feet of the Queen.
 
 ===Chinese===
 
-然而一旦选定，你若胆敢反复横跳，
-
-猜忌必如追捕罪徒般将你猎杀殆尽。”
-
-在城墙外由拉瓦洛克统领的安营卫队的一片欢呼声中，巴巴·穆斯塔法被正式拥立为奥尔布的君王。
-对于努尔娜的恩人，希布利·巴加拉格同样赐予隆重礼遇，拜他为天下兵马大元帅；并亲手将阿克利斯七兄弟赠予自己的荣宠华服披在老将身上，那华服上绣满了阿克利斯的一切神秘符文，此等神迹因世人未能勘破如今统驭大地的虚妄而早已失传于凡间。
-彼时，在所有曾顶礼膜拜沙格帕特的人群中，唯有卡扎依然对他不离不弃，她同他一道遁入了拉贝斯库拉特（Rabesqurat）的领地；那妖后在神剑的一击之下已然自我分裂，在幽冥之中称王。女王已不再神威赫赫，因其权势的漫延反倒削弱了力量，如今她不过是一心孤行之徒与执迷不悟一叶障目之辈的主宰。她最后珍藏的虚妄之相未能彻底揭开，全因领受使命之人的软弱屈服；世人与其智者业已认同，棒喝痛击乃是加诸凡人灵魂的奇耻大辱，是对英雄光环的玷污玷辱。关于这一点，且听听诗人徒劳的抗辩之词：
-
-> “尔等心怀声名期冀之人！
-
-尔等欲在诗篇中流芳百世之辈！
-
-且深思往昔之史册，收敛心神，
-
-驯顺地领受这痛击之皮鞭。
-> 看哪！百名抱负远大之士，
-
-八十人半途丧命，九十人困顿厌倦！
-
-凡能历经摧折溃败而坚韧挺拔者，
-
-皆经受过九天倾泻如雹的痛击洗礼。
-> 尘世竞逐之运势，
-
-皆以承受痛击为基石；
-
-至智之主以此化连枷为支柱手杖，
-
-将神圣麦粒与秕糠去伪存真。
-> 设若他不曾相识
-
-那化作挥杖老妪的努尔娜，
-
-希布利·巴加拉格岂能剃落沙格帕特之发？
-
-未受棒喝痛击之辈在青史中不过如鼠窃苟活！
-> 正是这幽窟中之痛击，
-
-将凡夫凡骨淬炼为真正之雄狮！
-
-我等方得壮志豪情挣脱纠缠之罗网，
-
-那罗网曾令卑微肉躯之崇高壮举尽皆驯服。”
-
-费什纳瓦特官拜伟业之主的维齐尔（Vizier），阿巴拉克（Abarak）则始终随侍于希布利·巴加拉格右手身侧，做他历经惊涛骇浪的忠仆。除了为人驱策效劳，再无任何境遇能教阿巴拉克心安理得。他正属于智者所归纳的那类人：
-
-> “身负巨人神力者，终不过为他人之工具，
-
-笨重巨掌，专为命定之愚人驱使差遣。”
+随后，一记重击将贝壳击得粉碎，四面八方倾泻而来的万丈光华顿令他们双目难睁——那是无数明灯、巨烛、水晶、红玉髓、闪烁着炽热光泽的宝石、流动的水华灵光、流光溢彩的明镜，以及簇拥在侧的无数明眸少女的双眼所汇聚的光海。待二人站起身来、勉强能承受这耀眼逼人的辉煌时，只见一位端坐在珊瑚宝座上的美丽女王，四周环立着手持弯刀的奴仆。那女王生着一双漆黑如夜的眼眸，宛若点燃风暴的烈火、风暴中的熊熊火炬；秀发随风飘扬，头戴一顶饰有翠绿尖刺宝石与簇簇猩红海草、垂挂着片片珍珠的王冠；身披一袭琥珀色长袍，脚踩藏红花色凉鞋，宽松的银丝丝绸长裤在脚踝处收口，露出的脚踝雪白如银；她哪怕仅仅动一动手指，周身宝石便会颤动着折射出令人称奇的光芒。二人抬手遮眉抵御强光之际，女王高声喝道：“横渡我海域的闯入者啊！这究竟是怎么回事，竟叫我得托卡拉兹（Karaz）的福才能见着你们？”
+努尔卡之子努尔娜答道：“拉贝斯库拉特（Rabesqurat）女王啊，我们此行的泊港乃是阿克利斯，眼见山巅烈火熊熊期盼我们到来，我们唯恐耽搁行程。”
+女王怒不可遏地嚷道：“幸亏你还有点见识合拢了贝壳，努尔娜，否则你们休想前进一步。试问，通往阿克利斯的坦途难道不正是穿过我的宫殿吗？千万人走的正是这条路。”
+努尔卡之子努尔娜道：“女王陛下，世人固然皆走此路；可他们当中又有谁真正抵达了阿克利斯？”
+女王气得面色发紫，厉声喝道：“你竟敢这般同我说话！当初若非我相助，你们岂能采得这株百合花？”
+说罢，女王低声念了句咒骂，呼唤道：“阿巴拉克（Abarak）！”看哪！宝座旁一根碧玉石柱上的门户霍然敞开，从中走出一个驼背矮汉，生着一双罗圈腿，手臂长可垂及脚面；他手中握着一张缀有铅坠的罗网。女王将手指直指努尔娜，矮汉随即将罗网在努尔娜头顶旋转一周，兜头罩在她的香肩上，拖着她往石柱走去。希布利·巴加拉格见状眼前一黑，猛朝阿巴拉克扑去；努尔娜却急促地在他耳畔喊道：“等等！等等！凭你身上的法咒，除了阿巴拉克，在此处你比所有人都强大。守住心智！切记第七根石柱！”随着阿巴拉克随手一推，青年便仰面倒在女王脚下，不省人事。
 
 ===Original===
 
-Now, this was how it was in the case of Baba Mustapha, and the four Kings, and Feshnavat, and Abarak, and Ravaloke, and Kadza, together with Shagpat; but, in the case of Noorna bin Noorka, surely she was withering from a sting of the scorpion shot against her bosom, but the Seven Sons of Aklis gave her a pass into Aklis on the wings of Koorookh, and Gulrevaz, the daughter of Aklis, tended her, she that was alone capable of restoring her, and counteracting the malice of the scorpion by the hand of purity. So Noorna prospered; but Shibli Bagarag drooped in uncertainty of her state, and was as a reaper in a field of harvest, around whom lie the yellow sheaves, and the brown beam of autumn on his head, the blaze of plenty; yet is he joyless and stands musing, for one is away who should be there, and without whom the goblet of Success giveth an unsweetened draught, and there is nothing pleasant in life, and the flower on the summit of achievement is blighted. At last, as he was listlessly dispensing justice in the Great Hall, seven days after the mastery of the Event, lo, Noorna, in air, borne by Gulrevaz, she fair and fresh in the revival of health and beauty, and the light of constant love. Of her entry into the Great Hall, to the embrace of her betrothed, the poet exclaims, picturing her in a rapture:
-
-> “Her march is music, and my soul obeys
-
-Each motion, as a lute to cunning fingers
-
-I see the Earth throb for her as she sways
-
-Wavelike in air, and like a great flower lingers
-
-Heavily over all, as loath to leave
-
-What loves her so, and for her loss would grieve.
-> But oh, what other hand than heaven’s can paint
-
-Her eyes, and that black bow from which their lightning
-
-Pierces afar! long lustrous eyes, that faint
-
-In languor, or with stormy passion brightening:
-
-Within them world in world lights up from sleep,
-
-And gives a glimpse of the eternal deep.
-> Sigh round her, odorous winds; and, envious rose,
-
-So vainly envious, with such blushes gifted,
-
-Bow to her; die, strangled with jealous throes,
-
-O Bulbul! when she sings with brow uplifted;
-
-Gather her, happy youth, and for thy gain
-
-Thank Him who could such loveliness ordain.”
+Now, with the return of consciousness his hearing was bewitched with strange delicious melodies, the touch of stringed instruments, and others breathed into softly as by the breath of love, delicate, tender, alive with enamoured bashfulness. Surely, the soul that heard them dissolved like a sweet in the goblet, mingling with so much ecstasy of sound; and those melodies filling the white cave of the ear were even at once to drown the soul in delightfulness and buoy it with bliss, as a heavy-leaved flower is withered and refreshed by sun and dews. Surely, the youth ceased not to listen, and oblivion of cares and aught other in this life, save that hidden luting and piping, pillowed his drowsy head. At last there was a pause, and it seemed every maze of music had been wandered through. Opening his eyes hurriedly, as with the loss of the music his own breath had gone likewise, he beheld a garden golden with the light of lamps hung profusely from branches and twigs of trees by the glowing cheeks of fruits, apple and grape, pomegranate and quince; and he was reclining on a bank piled with purple cushions, his limbs clad in the richest figured silks, fringed like the ends of clouds round the sun, with amber fringes. He started up, striving to recall the confused memory of his adventures and what evil had befallen him, and he would have struggled with the vision of these glories, but it mastered him with the strength of a potent drug, so that the very name of his betrothed was forgotten by him, and he knew not whither he would, or the thing he wished for. Now, when he had risen from the soft green bank that was his couch, lo, at his feet a damsel weeping! So he lifted her by the hand, and she arose and looked at him, and began plaining of love and its tyrannies, softening him, already softened. Then said she, “What I suffer there is another, lovelier than I, suffering; thou the cause of it, O cruel youth!”
+He said, “How, O damsel? what of my cruelty? Surely, I know nothing of it.”
+But she exclaimed, “Ah, worse to feign forgetfulness!”
+Now, he was bewildered at the words of the damsel, and followed her leading till they entered a dell in the garden canopied with foliage, and beyond it a green rise, and on the rise a throne. So he looked earnestly, and beheld thereon Queen Rabesqurat, she sobbing, her dark hair pouring in streams from the crown of her head.
 
 ===Chinese===
 
-巴巴·穆斯塔法、四位国王、费什纳瓦特、阿巴拉克、拉瓦洛克，以及卡扎同沙格帕特的境遇大抵如此；然而至于努尔卡之子努尔娜（Noorna bin Noorka），她委实因蝎子刺入胸膛的一记毒刺而日渐凋零；但阿克利斯七兄弟赐予她一张手谕，教她骑乘神鹰库鲁克（Koorookh）的双翼径直飞入阿克利斯，由阿克利斯之女古勒雷瓦兹（Gulrevaz）悉心照料——唯有她能以纯洁无瑕之手驱散蝎子的歹毒恶咒，教努尔娜起死回生。于是努尔娜渐趋康复；然而希布利·巴加拉格因不知她的生死安危而日渐形容憔悴，恰如丰收麦田里的刈麦农人，身旁虽堆满了金黄的麦捆，头顶沐浴着秋日金褐色的暖阳，放眼尽是充裕富足之光景；然而他却毫无欢颜，茫然伫立沉思，因本该陪伴身侧的挚爱此刻杳无音讯，若无有她相伴，纵饮成功的金樽亦毫无半点甘甜，尘世间再无任何赏心乐事，连荣登伟业巅峰的鲜花亦黯然失色。终于，在勘定伟业的第七日，正当他在大殿之上意兴阑珊地断狱理政之际，看哪！半空中由古勒雷瓦兹护持着一人翩然而至，那正是努尔娜，重获康健与绝世容颜的她容光焕发，闪耀着至死不渝的深情光华。忆及她步入大殿、投入未婚夫怀抱的那一幕，诗人不由在狂喜之中由衷赞颂道：
-
-> “她的步履即为仙乐，我的灵魂依从
-
-她的一举一动，恰似琵琶依从抚弄之纤指。
-
-我见大地为她悸动，她在半空
-
-如波浪般摇曳生姿，宛若一朵硕大繁花
-
-沉醉地流连在万物之上，似不忍离去
-
-那般深爱她、定会为她的离别而悲泣之生灵。
-> 然除却九天之造化，何人之手能描绘
-
-她的双眸，以及那射出万道雷霆的漆黑黛眉，
-
-穿透远方！流转修长的明眸，时而
-
-在慵懒中微敛，时而在狂暴炽情中熠熠生辉：
-
-层层世界在她眸中从沉睡中苏醒，
-
-让人得窥永恒幽深之秘境。
-> 芳香的长风啊，且围绕她低吟；嫉恨的玫瑰啊，
-
-空自嫉恨，纵然生就这般红晕，
-
-亦当向她俯首；扼腕于嫉妒的痛楚中枯萎吧，
-
-夜莺啊！当她扬眉引吭高歌之时；
-
-拥她入怀吧，幸福的少年郎，为了这般荣宠，
-
-当归谢那缔造如此绝代佳人之至尊主宰。”
+待他重获意识之际，耳畔已被奇妙甜美的悠扬乐声所蛊惑，脸颊上拂过纤纤玉指的轻抚，鼻尖更嗅到了宛若信徒乐园中弥漫的馥郁芬芳。他睁眼一瞧，只见一座雅致柔美的殿堂，四壁垂挂着织金锦缎与繁花，地面如茵如毯，穹顶由绿树环抱成拱，枝桠间缀着点点华光，恍若朝露晶莹。眼前是一泓喷涌出甘泉的水景，水柱在升腾中闪烁着清辉，一轮艳阳穿透水柱透出明澈的光芒，宛若嵌在泉眼处的硕大金刚石。他定睛细看，只见泉水落入池中竟悄无声息；环侍周遭的成群妙龄少女皆不出一言，却各司其职，有的抚弄乐器，有的轻摇纨扇，有的手捧果篮，有的正在编织花环。她们将他团团簇拥在中央，其中一位少女款款上前道：“青年啊，你醒了？女王的心总算能踏实了。”
+希布利·巴加拉格问道：“哪位女王？”
+少女答道：“便是这座殿堂的女主人，拉贝斯库拉特女王。”
+一听到这个名字，他浑身战栗，翻身跃起欲夺路而逃，却寻不见任何门户或出口；少女们纷纷掩口失笑，道：“青年啊，你欲往何处去？此处乃所有跋涉者的归宿泊港；爱情正是对疲惫旅人最好的奖赏。”
+方才搭话的少女又道：“你已成了俘虏；却非刀兵之俘，乃是情之俘虏。”
+青年道：“放我出去吧，我身负重任，我订亲的未婚妻正苦苦等我。”
+少女笑道：“重任？是耕田犁地，还是淘金凿井？青年啊，此处黄金万两，各样珍宝取之不尽；况且女子何足挂齿，竟值得堂堂青年为她垂泪？”
+说罢她打了个手势，众少女齐声高歌，歌唱世间劳碌之虚妄，以及苦恋不可得之物的愚痴。希布利·巴加拉格被这歌声融化了心防，重新坐下身来，问道：“你们的女王究竟是何许人也？”
+少女答道：“她是沧海之奇迹，大地之欣悦，普天下男儿之所慕；可如今她却为你茶饭不思、容颜憔悴，比笼中之鸟、洞中弱草更为凄苦。随我来吧，青年啊，去瞧瞧她吧；她比我生得更为娇美，此刻正受尽煎熬；而这一切的罪魁祸首便是你，残忍的青年！”
+他困惑道：“少女啊，这从何说起？我何曾残忍？委实不知所犯何罪。”
+少女却娇嗔道：“哎，假装忘得一干二净，才真正叫人寒心！”
+希布利·巴加拉格被少女的话弄得晕头转向，只得随她前行。二人步入园中一片绿荫掩映的林间幽谷，幽谷尽头是一处青翠的坡岗，岗上赫然设有一座王座。他凝神细看，只见拉贝斯库拉特女王正端坐其上，抽泣不止，乌黑的长发如瀑布般从头顶倾泻而下。
 
 ===Original===
 
-Surely the Master of the Event advanced to her in the glory of a Sultan, and seated her beside him in majesty, and their contract of marriage was read aloud in the hall, and witnessed, and sealed: joyful was he! Then commenced that festival which lasted forty days, and is termed the Festival of the honours of hospitality to the Sons of Aldis, wherein the head-cook of the palace, Uruish, performed wonders in his science, and menaced the renown of Zrmack, the head-cook of King Shamshureen. Even so the confectioner, Dob, excelled himself in devices and inventions, and his genius urged him to depict in sugars and pastes the entire adventures of Shibli Bagarag in search of the Sword. Honour we Uruish and Dob! as the poet sayeth:
-
-> “Divide not this fraternal twain;
-
-One are they, and one should forever remain:
-
-As to sweet close in fine music we look,
-
-So the Confectioner follows the Cook.”
-
-And one of the Sons of Aklis, Zaragal, beholding this masterpiece of Dob, which was served to the guests in the Great Hall on the fortieth evening, was fair to exclaim in extemporaneous verse:
-
-> “Have I been wafted to a rise
-
-Of banquet spread in Paradise,
-
-Dower’d with consuming powers divine;﻿—
-
-That I, who have not fail’d to dine,
-
-And greatly,
-
-Fall thus upon the cater and wine
-
-Sedately?”
+Seeing him, she cleared her eyes, and advanced to meet him timidly and with hesitating steps; but he shrank from her, and the Queen shrieked with grief, crying, “Is there in this cold heart no relenting?”
+Then she said to him winningly, and in a low voice, “O youth, my husband, to whom I am a bride!”
+He marvelled, saying, “This is a game, for indeed I am no husband, neither have I a bride﻿ ﻿… yet have I confused memory of some betrothal﻿ ﻿…”
+Thereupon she cried, “Said I not so? and I the betrothed.”
+Still he exclaimed, “I cannot think it! *Wullahy*, it were a wonder!”
+So she said, “Consider how a poor youth of excellent proportions came to a flourishing Court before one, a widowed Queen, and she cast eyes of love on him, and gave him rule over her and all that was hers when he had achieved a task, and they were wedded. Oh, the bliss of it! Knit together with bond and a writing; and these were the dominions, I the Queen, woe’s me!﻿—thou the youth!”
+Now, he was roiled by the enchantments of the Queen, caught in the snare of her beguilings; and he let her lead him to a seat beside her on the throne, and sat there awhile in the midst of feastings, mazed, thinking, “What life have I lived before this, if the matter be as I behold?” thinking, “ ’Tis true I have had visions of a widowed queen, and I a poor youth that came to her court, and espoused her, sitting in the vacant seat beside her, ruling a realm; but it was a dream, a dream﻿—yet, wah! here is she, here am I, yonder my dominions!” Then he thought, “I will solve it!” So, on a sudden he said to her beside him, “O Queen, sovereign of hearts! enlighten me as to a perplexity.”
+She answered, “The voice of my lord is music in the ear of the bride.”
+Then said he, in the tone of one doubting realities, “O fair Queen, is there truly now such a one as Shagpat in the world?”
+She laughed at his speech and the puzzled appearance of his visage, replying, “Surely there liveth one, Shagpat by name in the world; strange is the history of him, his friends, and enemies; and it would bear recital.”
+Then he said, “And one, the daughter of a Vizier, Vizier to the King in the City of Shagpat?”
+Thereat, she shook her head, saying, “I know nought of that one.”
 
 ===Chinese===
 
-这位伟业之主委实以至尊苏丹（Sultan）的无上威仪迎上前去，引她并肩高坐王座，大殿中当众宣读了两人的婚书契约，在场众人共同见证并加盖玺印：他是何等欢欣雀跃！随后便拉开了长达整整四十天的盛大庆典序幕，此节庆被尊称为“款待阿克利斯众子之仪典”，宫廷主厨乌鲁伊什（Uruish）在这门手艺上大显神通，其精妙甚至威胁到了沙姆舒林国王（King Shamshureen）的御厨兹尔马克（Zrmack）的赫赫威名。同样，糕点师多卜（Dob）在各色精巧花样与独创奇构上更是超越前人，他的过人才智驱使他用糖霜与面点生动重现了希布利·巴加拉格寻觅神剑的全部历险奇遇。我们理当向乌鲁伊什与多卜致敬！正如诗人叹道：
-
-> “莫将这情同手足之二人割裂；
-
-他们本为一体，理当万世长存：
-
-恰似妙乐终归于甜美收束，
-
-糕点师紧随大厨之后。”
-
-阿克利斯众子之一的扎拉加尔（Zaragal），在第四十日的盛宴之夜目睹了大殿上端呈给众宾客的这件多卜的绝世佳作，不由脱口而出即兴赋诗道：
-
-> “莫非我已被清风引至
-
-天国之中铺陈的琼浆盛宴，
-
-被赐予了神圣浩瀚之食量？——
-
-教我这顿顿珍馐不落、
-
-大快朵颐之人，
-
-竟亦如此端肃沉稳地
-
-扑向佳肴与美酒？”
+女王一见他来，拭去泪水，迈着迟疑怯生生的碎步迎上前去；他却本能地往后一缩。女王顿时悲痛欲绝地尖叫道：“难道这颗冰冷的心肠当真没有一丝回转吗？”
+随后她以极尽温柔的低语向他诱哄道：“青年啊，我的夫君，我正是为你披上嫁衣的新娘啊！”
+他惊愕不已，说道：“这定是说笑，我分明不是谁的夫君，亦无新娘……可我脑海中隐约有些关于定亲的模糊记忆……”
+女王闻言欢呼道：“我岂非早说过了？那定亲之人便是我啊。”
+他依然连连摆手道：“这怎么可能！指着安拉起誓（Wullahy），这未免太匪夷所思了！”
+女王于是道：“你且细想，曾有一名英武不凡的落魄青年来到一座繁华昌盛的宫廷，面见一位孀居的女王；女王对他一见倾心，待他完成一项伟业后，便将自己与治下的江山尽数托付于他，二人结为秦晋之好。噢，那是何等无上的欢愉！彼此白纸黑字立下婚盟誓约；眼前这片疆土便是见证，哀家便是那女王，痛煞我也！——而你便是那青年！”
+此时此刻，他已被女王的巫蛊之术搅乱了心智，深陷在她那甜言蜜语的罗网之中；他任由女王牵着他的手，领他走上王座，并肩坐在她身侧。在周围盛大宴饮的喧闹声中，他神思恍惚地坐着，暗自思忖：“若眼前所见皆是实情，我先前过的究竟是何等人生？”又想：“我的确隐隐见过孀居女王的幻象，梦见自己身为落魄青年步入她的宫廷，迎娶了她，坐在她身旁空置的宝座上君临天下；但这不过是一场大梦，一场梦幻罢了——然而，哇！她真真切切在侧，我也在此，眼前便是我的江山！”随即他暗下决心：“我定要弄个水落石出！”于是，他冷不丁对身旁的女王说道：“女王啊，统御万众心灵的至尊！且为我解开心中一桩疑窦。”
+女王柔声答道：“我主的声音，在待嫁新娘耳中宛若仙乐。”
+青年带着几分恍惚怀疑的口吻问道：“美丽的女王啊，这世间当真有名叫沙格帕特（Shagpat）的那号人物吗？”
+女王被他的话以及那一脸茫然的模样逗乐了，吃吃笑道：“世间确有沙格帕特其人；关于他、他的友人与敌人的奇闻逸事委实古怪离奇，倒真值得讲上一讲。”
+青年又问：“那在沙格帕特城中侍奉国王的宰相，可有一位千金？”
+女王听罢摇了摇头，道：“那人我可从未听说过。”
 
 ===Original===
 
-So there was feasting in the hall, and in the City, and over Earth; great pledging the Sovereign of Barbers, who had mastered an Event, and become the benefactor of his craft and of his kind. ’Tis certain the race of the Bagarags endured for many centuries, and his seed were the rulers of men, and the seal of their empire stamped on mighty wax the Tackle of Barbers.
-Now, of the promise made by the Sons of Aklis to visit Shibli Bagarag before their compulsory return to the labour of the Sword, and recount to him the marvel of their antecedent adventures; and of the love and grief nourished in the souls of men by the beauty and sorrowful eyes of Gulrevaz, that was mined the Bleeding Lily, and of her engagement to tell her story, on condition of receiving the firstborn of Noorna to nurse for a season in Aklis; and of Shibli Bagarag’s restoration of towns and monuments destroyed by his battle with Karaz; and of the constancy of passion of Shibli Bagarag for Noorna, and his esteem for her sweetness, and his reverence for her wisdom; and of the glory of his reign, and of the Songs and Sentences of Noorna, and of his Laws for the protection and upholding of women, in honour of Noorna, concerning which the Sage has said:
+Now, Shibli Bagarag was mindful of his thwackings; and in this the wisdom of Noorna is manifest, that the sting of them yet chased away doubts of illusion regarding their having been, as the poet says,
 
-> “Were men once clad in them, we should create
+> “If thou wouldst fix remembrance﻿—*thwack!*
 
-A race not following, but commanding, fate”:
+’Tis that oblivion controls;
 
-—of all these records, and of the reign of Baba Mustapha in Oolb, surely the chronicles give them in fullness; and they that have searched say of them, there is matter therein for the amusement of generations.
+I care not if’t be on the back,
 
-===Chinese===
+Or on the soles.”
 
-于是殿堂之中、城郭之内、大千世界之上皆沉浸在一片欢腾豪饮之中；众人争先恐后向这位理发师之至尊君王举杯祝酒，他勘定了一桩旷世伟业，成为了同袍行当与整个人类的无上恩主。可以断定，巴加拉格一脉绵延数个世纪之久，他的后嗣子孙皆为统御万民之君王，而他们帝国盖在庄严火漆上的御玺，赫然便是理发师的一整套家什行头。
-至于阿克利斯众子在被迫重返磨剑苦役之前立下誓言，定要前来拜访希布利·巴加拉格并向他讲述他们昔日种种惊心动魄之历险；至于号称“滴血百合”的古勒雷瓦兹那绝代容颜与哀婉双眸在世人灵魂深处所激荡起的爱恋与悲悯，以及她答应讲述自身故事的条件乃是须将努尔娜的长子抱至阿克利斯抚育一段时日；至于希布利·巴加拉格重建他在与卡拉兹交战中摧毁的城镇与名胜古迹；至于希布利·巴加拉格对努尔娜至死不渝的炽烈深情、对她温柔体贴的由衷珍视、对她深邃智慧的肃然起敬；以及他治下盛世的赫赫威光、努尔娜流传后世的歌谣与箴言，还有他为了尊崇努尔娜而颁布的保护与扶持妇女之法度，关于这些法度智者曾叹道：
+He thought, “Wah! yet feel I the thong, and the hiss of it as of the serpent in the descent, and the smack of it as the mouth of satisfaction in its contact with tender regions. This, *wullahy!* was no dream.” Nevertheless, he was ashamed to allude thereto before the Queen, and he said, “O my mistress, another question, one only! This Shagpat﻿—is he shaved?”
+She said, “Clean shorn!”
+Quoth he, astonished, grief-stricken, with drawn lips, “By which hand, chosen above men?”
+And she exclaimed, “O thou witty one that feignest not to know! *Wullahy!* by this hand of thine, O my lord and king, daring that it is; dexterous! surely so! And the shaving of Shagpat was the task achieved﻿—I the dower of it, and the rich reward.”
+Now, he was meshed yet deeper in the net of her subtleties, and by her calling him “lord and king”; and she gave a signal for fresh entertainments, exhausting the resources of her art, the mines of her wealth, to fascinate him. Ravishments of design and taste were on every side, and he was in the lap of abundance, beguiled by magic, caressed by beauty and a Queen. Marvel not that he was dazzled, and imagined himself already come to the great things foretold of him by the readers of planets and the casters of nativities in Shiraz. He assisted in beguiling himself, trusting wilfully to the two witnesses of things visible; as is declared by him of wise sayings:
 
-> “世人若得此等法度庇佑加身，
+> “There is in every wizard-net a hole,
 
-必将造就一支不再屈从、反能号令命运之部族”：
+So the entangler first must blind the soul.”
 
-——关于这一切详实记载，以及巴巴·穆斯塔法在奥尔布的治世功业，青史典籍中委实皆有巨细靡遗之叙述；而凡曾深入查考研读之人皆交口称道，其中的奇趣逸事足以教千秋万代之人常得怡情开怀。
+And it is again said by that same teacher:
 
-## Goorelka of Oolb / 奥尔布的古雷尔卡
-===Original===
+> “Ye that the inner spirit’s sight would seal,
 
-When Shibli Bagarag had finished his narration of the case of Roomdroom the barber, the King of Oolb said, “O thou, native of Shiraz, there is persuasion and sweetness and fascination on thy tongue, and I am touched with compassion for the soles of Baba Mustapha, that I bastinadoed but yesterday, and he was from Shiraz likewise.”
-Now, the heart of Shibli Bagarag leapt when he heard mention of Baba Mustapha; and he knew him for his uncle that was searching him. He would have cried aloud his relationship, but the hawk whispered in his ear. Then the hawk said to him, “There is danger in the King’s muteness respecting me, for I am visible to him. Proclaim the spirit of prophecy.”
-So he proclaimed that spirit, and the King said, “Prophesy to me of barbercraft.”
-And he cried, “O King of the age, the barber is abased, trodden underfoot, given over to the sneers and the gibes of them that flatter the powerful ones; he is as the winter worm, as the crocodile in the slime of his sleep by the bank, as the sick eagle before moulting. But I say, O King, that he will come forth like the serpent in a new skin, shaming the old one; he slept a caterpillar, and will come forth a butterfly; he sank a star, and lo! he riseth a constellation.”
-Now, while he was speaking in the fervour of his soul, the King said something to one of the court officers surrounding him, and there was brought to the King a basin, a soap-bowl, and barber’s tackle. When Shibli Bagarag saw these, the uses of the barber rushed upon his mind, and desire to sway the tackle pushed him forward and agitated him, so that he could not keep his hands from them.
-Then the King exclaimed, “It is as I thought. Our passions betray themselves, and our habits; so is it written. By Allah! I swear thou art thyself none other than a barber, O youth.”
-Shibli Bagwrag was nigh fainting with terror at this discovery of the King, but the hawk said in his ear, “Proclaim speech in the tackle.” So he proclaimed speech in the tackle; and the King smiled doubtfully, and said, “If this be a cheat, Shiraz will not see thy face more.”
-Then the hawk whispered in his ear, “Drop on the tackle secretly a drop from the phial.” This he did, spreading his garments, and commanded the tackle to speak. And the tackle spake, each portion of it, confusedly as the noise of Babel.
+Nought credit but what outward orbs reveal.”
 
 ===Chinese===
 
-待希布利·巴加拉格讲罢理发师鲁姆德鲁姆（Roomdroom）的公案，奥尔布国王说道：“设拉子人啊，你口齿伶俐、言辞甜美、令人着迷，我昨儿才刚杖责了巴巴·穆斯塔法（Baba Mustapha）的脚底板，他亦是设拉子人，听了你这番话，我倒对他心生怜悯了。”
-希布利·巴加拉格一听提及巴巴·穆斯塔法，心头猛地一跳；他立时认出这正是四处寻觅自己的亲叔父。他险些失声喊出这层骨肉至亲，但猎鹰在他耳旁轻声低语。随后猎鹰对他说：“国王对我视而不见、闭口不言，其中暗藏凶险。快宣称你身负预言的神性。”
-于是他便宣称自己通晓预言，国王说道：“那便向我预言一番理发之术的运势吧。”
-他高呼道：“当世之王啊，理发师如今地位卑下，受人踩踏凌辱，任由阿谀奉承权贵之流冷嘲热讽；他恰似冬眠之蜇虫，如河畔泥淖中沉睡之鳄鱼，如蜕羽前患病之雄鹰。但我敢言，君王啊，他必将如蜕去旧皮的灵蛇般破茧而出，令旧蜕蒙羞；他沉睡时虽为毛虫，醒来必化作彩蝶；他虽如星辰陨落，看哪！他复起之时必化作璀璨星座！”
-正当他满怀激越之情高谈阔论之际，国王侧身对身旁一名朝臣耳语了几句，内侍便端呈上来一只水盆、一只皂碗，以及一套理发器具家什。希布利·巴加拉格一见这些物什，身为理发师的诸般习性本能猛然涌上心头，操弄这些器具的冲动驱使着他向前凑去，心痒难耐，双手简直无法自控。
-国王见状惊呼道：“果不出我所料！人的欲念与习性终究无法掩藏；古籍正是这般记载。凭安拉起誓！我敢断定，你这少年郎自个儿便是个理发师！”
-希布利·巴加拉格被国王当场识破，吓得几乎当场昏厥，但猎鹰在他耳旁耳语道：“快宣称这套器具家什口吐人言。”于是他便宣称这套家什能开口说话；国王半信半疑地微笑道：“若这是欺瞒狡计，设拉子便再也见不到你的面容了。”
-猎鹰随即在他耳旁密语：“暗中自小药瓶中倒出一滴灵药滴在器具上。”他借着宽大的衣袍掩护如法炮制，随即便号令器具开口说话。器具的每一件物什竟当真开口说了起来，嘈嘈杂杂宛若巴别塔（Babel）的纷乱噪杂。
+此时，希布利·巴加拉格依然对曾经挨过的顿顿板子刻骨铭心；在此正显出了努尔娜的先见之明——那皮开肉绽的灼痛驱散了一切关于板子是否真实的虚妄疑云，恰如诗人所云：
 
-===Original===
+> “若欲将记忆深镌——啪！
+唯有板子能克遗忘；
+任它落在脊梁背，
+或是抽在脚掌上。”
 
-So the King marvelled greatly, and said, “ ’Tis a greater wonder than the talking hawk, the talking tackle. *Wullahy!* it ennobleth barbercraft! Yet it were well to comprehend the saying of the tackle.”
-Then the hawk flew to the tackle and fluttered about it, and lo! the blade and the brush stood up and said in a shrill tone, “It is ordained that Shagpat shall be shaved, and that Shibli Bagarag shall shave him.”
-The King bit the forefinger of amazement, and said, “What then ensueth, O talking tackle?”
-And the brush and the blade stood up, and said in a shrill tone, “Honour to Shibli Bagarag and barbers! Shame unto Shagpat and his fellows!”
-Upon that, the King cried, “Enough, O talking tackle; I will forestall the coming thing. I will be shaved! *wullahy*, that will I!”
-Then the hawk whispered to Shibli Bagarag, “Forward and shear him!” So he stepped forth and seized the tackle, and addressed himself keenly to the shaving of the King of Oolb, lathering him and performing his task with perfect skill. And the courtiers crowded to follow the example of the King, and Shibli Bagarag shaved them, all of them. Now, when they were shaved, fear smote them, the fear of ridicule, and each laughed at the change that was in the other; but the King cried, “See that order is issued for the people of Oolb to be as we before tomorrow’s sun. So is laughter taken in reverse.” And the King said aside to Shibli Bagarag, “Say now, what may be thy price for yonder hawk?”
-And the hawk bade him say, “The loan of thy cockleshell.”
-The King mused, and said, “That is much to ask, for it is that which beareth the Princess my daughter to the Lily of the Enchanted Sea, which she nourisheth; and if ’tis harmed, she will be stricken with ugliness, as was the daughter of the Vizier Feshnavat, who tended it before her. Yet is this hawk a bird of price. What be its qualities, besides the gift of speech?”
-Shibli Bagarag answered, “To counsel in extremity; to forewarn; to counteract enchantments and foul magic.”
-Upon that the King said, “Follow me!”
-And the King led the way from the hall, through many spacious chambers fair with mirrors and silks and precious woods, and smooth marble floors, down into a vault lit by a lamp that was shaped like an eye.
+他暗想：“哇！我至今仍能感受到那皮鞭抽打的力道，落下时宛如毒蛇吐信咝咝作响，抽在娇嫩皮肉上时发出心满意足的脆响。指着安拉起誓（wullahy），这绝非梦境。”然而，他在女王面前羞于提及此事，便道：“我的女主人啊，还有最后一个疑问，仅仅一问！那个沙格帕特——可曾被剃光了须发？”
+女王道：“剃得干干净净、光溜溜的！”
+希布利·巴加拉格惊骇交加、悲痛欲绝，嘴唇紧抿，颤声问道：“究竟是出自何方神圣之手，被万民选中的勇士？”
+女王娇呼道：“噢，你这聪颖之人，何必装作浑然不知！指着安拉起誓！正是出自你这只手啊，我的主上、我的君王，这只英勇不凡、神乎其技的巧手！而剃光沙格帕特的须发正是你完成的赫赫壮举——我便是你的嫁妆，亦是那份丰厚的犒赏。”
+这番话与一声声“主上与君王”的呼唤，令他更深地陷落在她那诡计编制的罗网之中；女王随即发出信号，吩咐呈上全新的歌舞宴乐，倾尽她的幻术造诣与无尽财宝来诱惑他。周围尽显巧夺天工的陈设与极尽奢华的品位，他沉浸在穷奢极欲的温柔乡中，受着幻术的蒙蔽，享受着绝色佳人与堂堂女王的温存抚爱。难怪他神魂颠倒，真以为自己已成就了当年设拉子（Shiraz）占星术士与推算生辰八字的相师所预言的辉煌大业。他甚至主动蒙蔽自己，偏执地全盘信赖眼见之物的两只肉眼；正如有智者格言所道：
 
-===Chinese===
+> “凡巫者罗网皆有漏，
+故惑人必先盲其心。”
 
-国王见状大为骇异，说道：“比起能言巧辩的猎鹰，这能开口说话的刀剪器具委实更为神异。指安拉起誓（wullahy），这当真让理发之术身价倍增！不过若能听清这套器具究竟在说些什么便更好了。”
-猎鹰随即扑棱着翅膀飞向那套器具，在上方盘旋拂动，看哪！刀刃与剃刷齐刷刷竖立而起，用尖锐的嗓音说道：“天命注定沙格帕特之毛发必被剃光，且必由希布利·巴加拉格亲手剃除。”
-国王惊得轻咬食指，问道：“接下来又当如何，能言的神物啊？”
-剃刷与刀刃再次挺立，尖声答道：“荣宠尽归希布利·巴加拉格与众理发师！奇耻大辱留给沙格帕特与其同党！”
-闻听此言，国王高呼道：“够了，神异的器具啊；我当抢在天命之前先行一步。我也要剃发！指安拉起誓，我定要剃个干干净净！”
-猎鹰随即便对希布利·巴加拉格耳语道：“快上前替他剃除！”于是他快步走上前去抄起器具，全神贯注替奥尔布国王剃发，抹上细腻的皂沫，以绝妙的手法利落地完成了差事。众朝臣见状争先恐后效仿君王，希布利·巴加拉格便将他们挨个儿剃了个精光。待到众人皆剃除须发，心头骤然升起一股惊惶，唯恐沦为旁人的笑柄，彼此打量着对方的模样哄堂大笑；然而国王厉声传令：“传我王旨，在明朝旭日东升之前，奥尔布全城百姓皆须剃得同我等一般无二。看谁还敢笑话谁！”随后国王将希布利·巴加拉格拉到一旁，私下问道：“且说说看，你那只猎鹰要价几何才肯割爱？”
-猎鹰命他答道：“只需借用大王的贝壳小舟一用。”
-国王沉吟道：“这要求未免过于苛刻，皆因那贝壳正是承载小女公主前往迷境之海照看‘光之百合’的神器；此物若有分毫损毁，她便会如先前端看此花的维齐尔（Vizier）费什纳瓦特之女那般，骤然沦为奇丑无比的丑八怪。不过这只猎鹰确是无价奇珍。除了口吐人言之外，它尚有何等神通？”
-希布利·巴加拉格答道：“能在危急关头指点迷津；能预先示警；更能克制妖法与恶毒巫术。”
-国王闻言便道：“随我来！”
-国王引他走出大殿，穿过多间陈设着精美铜镜、绫罗绸缎与珍贵硬木、铺就光洁大理石地面的宽敞厅堂，径直走入一座由一只眼眸形状的明灯照亮的幽暗地下密室。
+那位贤师又云：
+
+> “尔若欲封灵台目，
+凡事莫若信肉瞳。”
 
 ===Original===
 
-Round the vault were hung helm-pieces, and swords, and rich-studded housings; and there were silken dresses, and costly shawls, and tall vases and jars of China, tapestries, and gold services. And the King said, “Take thy choice of these in exchange for the hawk.”
-But Shibli Bagarag said, “Nought save a loan of the cockleshell, King!”
-Then the King threatened him, saying, “There is a virtue in each of the things thou seest: the China jar is brimmed with wine, and remaineth so though a thousand drink of it; the dress of Samarkand rendereth the wearer invisible; yet thou refusest to exchange them for thy hawk!”
-And the King swore by the beard of his father he would seize perforce the hawk and shut up Shibli Bagarag in the vault, if he fell not into his bargain. Shibli Bagarag was advised by the hawk to accept the China jar and the dress of Samarkand, and handed the hawk to the King in exchange for these things. So the King took the hawk upon his wrist and departed with it to the apartments of his daughter, and Shibli Bagarag went to the chamber prepared for him in the palace.
-Now, when it was night, Shibli Bagarag heard a noise at his lattice, and he arose and peered through it, and lo! the hawk was fluttering without; so he let it in, and caressed it, and the hawk bade him put on his silken dress and carry forth his China jar, and go the round of the palace, and offer drink to the sentinels and the slaves. So he did as the hawk directed, and the sentinels and slaves were aware of a China jar brimmed with wine that was lifted to their lips, but him that lifted it they saw not: surely, they drank deep of the draught of astonishment.
-Then the hawk flew before him, and he followed it to a chamber lit with golden lamps, gorgeously hung, and full of a dusky splendour and the faint sparkle of gems, ruby, amethyst, topaz, and beryl; in it there was the hush of sleep, and the heart of Shibli Bagarag told him that one beautiful was near. So he approached on tiptoe a couch of blue silk, bordered with gold-wire, and inwoven with stars of blue turquoise stones, as it had been the heavens of midnight.
+And the soul of Shibli Bagarag was blinded by Rabesqurat in the depths of the Enchanted Sea. She sang to him, luting deliriously; and he was intoxicated with the blissfulness of his fortune, and took a lute and sang to her love-verses in praise of her, rhyming his rapture. Then they handed the goblet to each other, and drank till they were on fire with the joy of things, and life blushed beauteousness. Surely, Rabesqurat was becoming forgetful of her arts through the strength of those draughts, till her eye marked the Lily by his side, which he grasped constantly, the bright flower, and she started and said, “One grant, O my King, my husband!”
+So he said courteously, “All grants are granted to the lovely, the fascinating; and their grief will be lack of aught to ask for?”
+Then said she, “O my husband, my King, I am jealous of that silly flower: laugh at my weakness, but fling it from thee.”
+Now, he was about to cast it from him, when a vanity possessed his mind, and he exclaimed, “See first the thing I will do, a wonder.”
+She cried, “No wonders, my life! I am sated with them.”
+And he said, “I am oblivious, O Queen, of how I came by this flower and this phial; but thou shalt hear a thing beyond the power of common magic, and see that I am something.”
+Now, she plucked at him to abstain from his action, but he held the phial to the flower. She signed imperiously to some slaves to stay his right wrist, and they seized on it; but not all of them together could withhold him from dropping a drop into the petals of the flower, and lo, the Lily spake, a voice from it like the voice of Noorna, saying, “Remember the Seventh Pillar.” Thereat, he lifted his eyes to his brows and frowned back memory to his aid, and the scene of Karaz, Rabesqurat, Abarak, and his betrothed was present to him. So perceiving that, the Queen delayed not while he grasped the phial to take in her hands some water from a basin near, and flung it over him, crying, “Oblivion!” And while his mind was straining to bring back images of what had happened, he fell forward once more at the feet of Rabesqurat, senseless as a stone falls; such was the force of her enchantments.
 
 ===Chinese===
 
-密室四壁悬挂着头盔、宝剑与镶嵌珍宝的鞍鞯；周遭摆放着丝绸华服、昂贵披肩、高大的瓷瓶瓷罐、挂毯与金质餐具器皿。国王说道：“你尽可自这些珍宝中任选一件，用以交换那只猎鹰。”
-然而希布利·巴加拉格说道：“大王，除了借用贝壳小舟，草民别无所求！”
-国王随即便出言威吓道：“你眼前所见的每件宝物皆有玄奇威能：这只瓷罐盛满了美酒，纵有千人痛饮亦永不枯竭；这袭撒马尔罕（Samarkand）的丝袍能令穿戴之人隐匿形迹；你竟然不肯拿它们来换你的猎鹰！”
-国王指着先父的胡须发誓，若他不肯达成这桩交易，便要强行夺下猎鹰，并将希布利·巴加拉格永远囚禁在这座密室之中。猎鹰劝希布利·巴加拉格应允收下瓷罐与撒马尔罕丝袍，于是他便将猎鹰交到国王手中换下了这两件宝物。国王将猎鹰托在腕上，转身前往女儿的寝宫，希布利·巴加拉格则退回王宫中为他预备的寝殿。
-到了深夜，希布利·巴加拉格听闻窗棂处传来一阵响动，他起身透过格栅向外张望，看哪！正是那只猎鹰在窗外扑腾振翅；他急忙将猎鹰放进屋内，亲切抚摸，猎鹰命他穿上隐形丝袍，抱上瓷罐，在王宫各处巡视一圈，给守卫与奴隶们敬酒。他谨遵猎鹰的吩咐行事，守卫与奴隶们只见一只盛满美酒的瓷罐凌空凑到唇边，却全然看不见端举瓷罐之人：他们委实惊骇万分，大口痛饮下这惊诧之酒。
-随后猎鹰在他前方引路，他紧随其后步入一座由金灯照耀的寝殿，殿内帷幔锦绣华美，通体弥漫着朦胧幽暗的奢华与红宝石、紫水晶、黄玉和绿柱石的微弱幽光；殿中弥漫着酣眠的静谧，希布利·巴加拉格的心跳告诉他，一位绝代佳人正近在咫尺。于是他蹑手蹑脚踱向一张蓝色丝绸软榻，榻边滚着金线，织绣着绿松石构成的点点星辰，宛若子夜的苍穹。
+在这片魔海的深处，希布利·巴加拉格的神魂彻底被拉贝斯库拉特所蒙蔽。女王为他弹琴轻歌，琴音如痴如醉；他沉溺于这天降鸿福的狂喜之中，亦取过琵琶，为她弹唱起倾诉爱慕与赞颂的诗篇，将满腔狂热化作合辙押韵的妙句。随后二人互敬金樽，频频对饮，直至胸中燃起无尽欢愉，只觉天地万物皆泛着动人韶华。委实如此，在这醇浓烈酒的作用下，拉贝斯库拉特几乎将自己的幻术忘得一干二净，直到她目光瞥见青年身侧的那株百合花——他手中始终紧握着那朵晶莹璀璨的奇葩；女王霍然一惊，开口道：“应允我一件事吧，我的君王，我的夫君！”
+青年彬彬有礼地答道：“凡有所求，无不对绝色动人之人倾囊允准；佳人若有憾事，恐只在无可再求吧？”
+女王于是道：“我的夫君，我的君王，我竟嫉妒起这朵愚钝的花儿来了；你权当笑话我的软弱吧，快将它弃置一旁。”
+他正欲将花抛开，心头忽被一股虚荣所占据，高呼道：“且先瞧瞧我将显的神迹吧，那定是一桩奇观。”
+女王急忙喊道：“莫要弄什么奇观了，我的心肝！那些东西我早已看腻了。”
+他却道：“女王啊，我虽已记不清究竟是如何得到这朵奇花与这只晶瓶的；但你即将听闻一件远迈凡俗魔法的奇事，亦可得见我并非等闲之辈。”
+女王急忙伸手拉扯阻拦，但他早已将晶瓶凑向花瓣。女王威严地向奴仆打出手势，命他们按住青年的右手腕，仆人们蜂拥而上死死扣住他；然而众人合力也未能阻挡他将一滴灵泉滴入花瓣之中。看哪！百合花竟开口吐言，传出一个宛若努尔娜的声音道：“切记第七根石柱！”听到这话，他抬手揉着眉心，锁紧眉头拼命搜寻回忆，卡拉兹、拉贝斯库拉特、阿巴拉克以及他未婚妻的景象顿时浮现在眼前。女王见状不敢稍有延误，趁他仍握着晶瓶之际，立刻从身旁的金盆中捧起一掬清水朝他迎面泼去，高喝道：“忘却前尘！”正当他竭力拼凑往事残影之时，整个人再度面朝前扑倒在拉贝斯库拉特脚下，宛如坠石般失去知觉；女王的幻术法力竟强横如斯。
 
 ===Original===
 
-On the couch lay one, a woman, pure in loveliness; the dark fringes of her closed lids like living flashes of darkness, her mouth like an unstrung bow and as a double rosebud, even as two isles of coral between which in the clear transparent watery beds the pearls shine freshly.
-And the hawk said to Shibli Bagarag, “This is the Princess Goorelka, the daughter of the King of Oolb, a sorceress, the Guardian of the Lily of the Enchanted Sea. Beneath her pillow is the cockleshell; grasp it, but gaze not upon her.”
-He approached and slid his arm beneath the pillow of the Princess, and grasped the cockleshell; but ere he drew it forth he gazed upon her, and the lustre of her countenance transfixed him as with a javelin, so that he could not stir, nor move his eyes from the contemplation of her sweetness of feature. The hawk darted at him fiercely, and pecked at him to draw his attention from her, and he stepped back, yet he continued taking fatal draughts from the magic cup of her beauty. Then the hawk screamed a loud scream of anguish, and the Princess awoke, and started halfway from the couch, and stared about her, and saw the bird in agitation. As she looked at the bird a shudder passed over her, and she snatched a veil and drew it over her face, murmuring, “I dream, or I am under the eye of a man.” Then she felt beneath the pillow, and knew that the cockleshell had been touched; and in a moment she leapt from her couch, and ran to a mirror and saw herself as she was, a full-moon made to snare the wariest and sit singly high on a throne in the hearts of men. At the sight of her beauty she smiled and seemed at peace, murmuring still, “I am under the eye of a man, or I dream.” Now, while she so murmured she arrayed herself, and took the cockleshell, and passed through the anteroom among her women sleeping; and Shibli Bagarag tracked her till she came to the vault; and she entered it and walked to the corner from which had hung the dress of Samarkand. When she saw it gone her face waxed pale, and she gazed slowly at all points, muttering, “There is no further doubt but that I am under the eye of a man!”
+Now, when he awoke the second time he was in the bosom of darkness, and the Lily gone from his hand; so he lifted the phial to make certain of that, and groped about till he came to what seemed an urn to the touch, and into this he dropped a drop, and asked for the Lily; and a voice said, “I caught a light from it in passing.” And he came in the darkness to a tree, and a bejewelled bank, and other urns, and swinging lamps without light, and a running water, and a grassy bank, and flowers, and a silver seat, sprinkling each; and they said all in answer to his question of the Lily, “I caught a light from it in passing.” At the last he stumbled upon the steps of a palace, and ascended them, endowing the steps with speech as he went, and they said, “The light of it went over us.” He groped at the porch of the palace, and gave the door a voice, and it opened on jasper hinges, shrieking, “The light of it went through me.” Then he entered a spacious hall, scattering drops, and voices exclaimed, “We glow with the light of it.” He passed, groping his way through other halls and dusk chambers, scattering drops, and as he advanced the voices increased in the fervour of their replies, saying sequently: “We blush with the light of it; We beam with the light of it; We burn with the light of it.” So, presently he found himself in a long low room, sombrely lit, roofed with crystals; and in a corner of the room, lo! a damsel on a couch of purple, she white as silver, spreading radiance. Of such lustrous beauty was she that beside her, the Princess Goorelka as Shibli Bagarag first beheld her, would have paled like a morning moon; even Noorna had waned as doth a flower in fierce heat; and the Queen of Enchantments was but the sun behind a sandstorm, in comparison with that effulgent damsel on the length of the purple couch. Well for him he wilt of the magic which floated through that palace; as is said,
+
+> “Tempted by extremes,
+
+The soul is most secure;
+
+Too vivid loveliness blinds with its beams,
+
+And eyes turned inward perceive the lure.”
 
 ===Chinese===
 
-软榻上卧着一位绝代佳人，美艳绝伦；她紧闭的双眼上那浓密的眼睫宛若鲜活跃动的墨色暗芒，樱唇恰似一张松了弦的弯弓，又宛若含苞并蒂的双生玫瑰，更如两座珊瑚仙岛，在清澈明澈的水底礁盘间，莹润的珍珠正闪烁着新光。
-猎鹰对希布利·巴加拉格说道：“这便是古雷尔卡公主，奥尔布国王之女，一位女巫，亦是迷境之海‘光之百合’的看护者。贝壳小舟便藏在她枕下；速速将它取来，切莫贪看她的容颜。”
-他走上前去，将手臂探入公主枕下，攥住了贝壳小舟；然而尚未将它抽出来，他便忍不住凝视了她的面庞，她容颜所焕发的耀目光华如标枪般将他钉在原地，令他动弹不得，目光再无法从她那甜美柔媚的五官上移开分毫。猎鹰凶狠地扑向他，狠狠啄击他，试图引开他对她的迷恋；他虽后退了一步，却依旧无法自拔地从她美貌的魔盅中饮下致命的毒鸩。猎鹰随即爆发出一声凄厉痛苦的尖叫，公主猛然惊醒，半支起身子惊恐地环顾四周，见到了躁动不安的灵鸟。望着眼前的鸟儿，她浑身泛起一阵战栗，一把扯过面纱遮住面庞，喃喃低语：“莫非是在做梦？抑或我正处于男子的窥视之下？”随后她伸手探向枕下，察觉贝壳已被触碰；她刹那间跃下软榻，奔向铜镜，望见镜中的自己宛若一轮足以教最机警之士堕入情网的满月，独尊高居于世间男子的心尖之上。凝视着自己的绝代美貌，她唇角泛起微笑，心神稍定，依旧喃喃自语：“我确在男子的窥视之下，要么便是在做梦。”正低语间，她穿戴整齐，带上贝壳小舟，穿过前厅沉睡的侍女群；希布利·巴加拉格一路尾随，直至她来到那座地下密室；她步入密室，径直走向原本悬挂撒马尔罕丝袍的角落。当她发觉丝袍已不翼而飞，面色骤然惨白，缓缓环视四周每一个角落，咬牙喃喃道：“再无疑虑，我委实正处于男子的窥视之下！”
+当他第二次苏醒时，已然身处一片无边暗夜之中，手中的百合花亦不翼而飞；他举起晶瓶确认灵水犹在，摸索着向前探路，触碰到了一个触感似瓮的器皿。他朝瓮中滴入一滴灵水，开口探询百合花的下落；一个声音应道：“它掠过时，曾分与我一缕微光。”他又在黑暗中摸索到一株树木、一道嵌满珠宝的堤岸、其他陶瓮、未点燃的吊灯、一泓流动的溪水、一片青草坡、从从繁花以及一座银色座椅，一一向它们泼洒灵水；面对他对百合花的询问，它们尽皆回答：“它掠过时，曾分与我一缕微光。”最后，他跌跌撞撞踏上了一座宫殿的石阶，一路拾级而上，沿途以灵水赋予石阶言语之能，石阶纷纷答道：“它的光辉曾自我们上方拂过。”他在宫殿门廊前摸索，赋门以语，碧玉门轴应声开启，尖声叫道：“它的光华曾穿我而过。”随后他步入一座宏阔殿堂，一路挥洒灵水，无数声音惊呼道：“因它之光，我们通体泛辉。”他摸索着穿过重重大殿与幽暗偏殿，不住洒下水滴；随着他的深入，回应之声愈发炽烈急切，接踵高呼：“因它之光，我们泛起红霞；因它之光，我们灿然生辉；因它之光，我们炽烈如焚。”不久，他发现自己来到了一间低矮幽长的内室，四下昏暗，顶棚镶嵌着水晶；在房间一角，看哪！一位少女正静卧在一张紫锦卧榻之上，肤白胜银，周身散发着莹莹光华。其姿容绝丽非凡，相形之下，当初希布利·巴加拉格初见时的古雷尔卡公主（Princess Goorelka）亦将逊色如晓月失辉；纵是努尔娜也会如烈日灼烤下的娇花般黯然失色；而那统御幻术的女王与这位倚卧在紫色长榻上的光彩照人的佳人相比，更不过是沙尘暴掩映下的昏黄残阳。所幸他深知这宫殿中四处流淌着蛊惑的魔法，正如古诗有云：
+
+> “若历极惑境，
+本心反自安；
+绝艳炽烈易盲目，
+内省自见诱与瞒。”
 
 ===Original===
 
-Thereupon she ran hastily from the vault, and passed between the sentinels of the palace, and saw them where they lay drowsy with intoxication: so she knew that the China jar and the dress of Samarkand had been used that night, and for no purpose friendly to her wishes. Then she passed down the palace steps, and through the gates of the palace and the city, till she came to the shore of the sea; there she launched the cockleshell and took the wind in her garments, and sat in it, filling it to overflowing, yet it floated. And Shibli Bagarag waded to the cockleshell and took hold of it, and was drawn along by its motion swiftly through the waters, so that a foam swept after him; and Goorelka marked the foam. Now, they had passage over the billows smoothly, and soon the length of the sea was darkened with two high rocks, and between them there was a narrow channel of the sea, roughened with moonlight. So they sped between the rocks, and came upon a purple sea, dark-blue overhead, with large stars leaning to the waves. There was a soft whisperingness in the breath of the breezes that swung there, and many sails of charmed ships were seen in momentary gleams, flapping the mast idly far away. Warm as new milk from the full udders were the waters of that sea, and figures of fair women stretched lengthwise with the current, and lifted a head as they rushed rolling by. Truly it was enchanted even to the very bed!
+Pulling down his turban hastily, he stepped on tiptoe to within arm’s reach of her, and, looking another way, inclined over her soft vermeil mouth the phial slowly till it brimmed the neck, and dropped a drop of Paravid between the bow of those sweet lips. Still not daring to gaze on her, he said then, “My question is of the Lily, the Lily of the Sea, and where is it, O marvel?”
+And he heard a voice answer in the tones of a silver bell, clear as a wind in strung wires, “Where I lie, lies the Lily, the Lily of the Sea; I with it, it with me.”
+Said he, “O breather of music, tell me how I may lay hand on the flower of beauty to bear it forth.”
+And he heard the voice, “An equal space betwixt my right side and my left, and from the shoulder one span and half a span downward.”
+Still without power to eye her, he measured the space and the spans, his hand beneath the coverlids of the couch, and at a spot of the bosom his hand sank in, and he felt a fluttering thing, fluttering like a frighted bird in the midst of the fire. And the voice said, “Quick, seize it, and draw it out, and tie it to my feet by the twines of red silk about it.”
+He seized it and drew it out, and it was a heart﻿—a heart of blood-streaming with crimson, palpitating. Tears flashed on his sight beholding it, and pity took the seat of fear, and he turned his eyes full on her, crying, “O sad fair thing! O creature of anguish! O painful beauty! Oh, what have I done to thee?”
+But she panted, and gasped short and shorter gasps, pointing with one finger to her feet. Then he took the warm living heart while it yet leapt and quivered and sobbed; and he held it with a trembling hand, and tied it by the red twines of silk about it to her feet, staining their whiteness. When that was done, his whole soul melted with pity and swelled with sorrow, and ere he could meet her eyes a swoon overcame him. Surely, when the world dawned to him a third time in those regions the damsel was no longer there, but in her place the Lily of Light. He thought, “It was a vision, that damsel! a terrible one; one to terrify and bewilder! a bitter sweetness! Oh, the heart, the heart!” Reflecting on the heart brought to his lids an overcharging of tears, and he wept violently awhile.
 
 ===Chinese===
 
-于是她仓皇奔出密室，穿过王宫哨卫的身侧，只见他们个个醉眼朦胧瘫软倒地：她当即明白，今夜有人动用了那只瓷罐与撒马尔罕丝袍，且其意图绝非善类。随后她奔下王宫台阶，穿过宫门与城门，一路飞奔至海滨；她在彼处将贝壳小舟推入波浪之中，衣袂迎风招展，端坐其上，虽将小小的贝壳填得满满当当，舟身却安然浮水。希布利·巴加拉格趟过海水赶至贝壳小舟旁，伸手紧紧抓住舟舷，随着小舟的疾驰在海浪中被飞速拖曳前行，身后划出一道长长的飞沫浪花；古雷尔卡察觉到了那道白沫。他们平稳穿过层层波涛，不多时，浩瀚的海面上赫然耸立起两座高耸的巨岩，两岩之间横亘着一条在月光下泛起涟漪的狭窄海峡。他们自双岩之间疾驰而过，眼前骤然展现出一片幽紫色的沧海，头顶是深蓝的天幕，巨大的星辰垂首贴近波涛。拂过此处的微风中带着轻柔的私语，远处时而闪现被施了魔法的幽灵船帆，在桅杆上懒洋洋地无风自拍。那片海域的海水温热宛若母牛刚挤出的丰盈新乳，一具具曼妙佳人的倩影顺着水流舒展游弋，在翻滚疾驰而过之际探出娇首。当真从海面直至海底尽皆被施透了玄奇的魔法！
+他急忙拉低头巾遮掩双目，蹑手蹑脚走到她身侧一臂之距；他扭头望向一侧不敢正视，缓缓将晶瓶倾斜，待瓶颈注满，在佳人双唇之间滴落了一滴帕拉维德灵泉。他依旧不敢抬眼相看，问道：“我欲探寻那株百合，那株沧海百合究竟在何处，绝世奇景啊？”
+只听一个宛若银铃般清脆的声音答道，清澈如微风拂过琴弦：“我卧之处，即百合安息之所，那沧海百合便与我相伴相融。”
+青年道：“吐音如乐的仙子啊，请指引我如何方能取走这朵绝美之花，带它离开此处。”
+那声音道：“自我左右两端等距之处，自肩端向下量取一拃半的距离。”
+他仍不敢直视，手探入卧榻衾褥之下，依照丈量的尺寸摸寻，在心口对应之处陷落下去，触到了一团轻颤之物，宛若惊鸟在火海之中剧烈扑棱。那声音催促道：“快，将它取出来，用周遭缠绕的红丝系在我的双足之上。”
+他依言取出，那竟是一颗灵华涌动、通体殷红搏动的心脏——一颗流转着鲜红光晕、不住搏动的灵心。目睹此景，泪水模糊了他的双眼，怜惜之情压倒了惊恐，他蓦然转过头直视着她，悲呼道：“凄美哀伤的生灵啊！苦痛深重的造化！蒙受苦难的佳人！我究竟对你做了什么？”
+少女呼吸急促，喘息越来越短促微弱，只抬起一指指向自己的足尖。他以颤抖的双手捧着那颗犹在跳动震颤的温热灵心，依言用附着的红丝系在她的足端，给那双白皙如玉的双足染上了一抹红晕。待一切安置妥当，他的整个灵魂皆被悲悯与哀痛所融化；尚未及与她目光相交，一阵昏厥便袭上心头。委实如此，当他在这方天地第三次苏醒之际，那位少女已芳踪渺然，卧榻之上赫然伫立着那株流光溢彩的光明百合。他暗自思忖：“那位少女不过是一场幻象！一场令人惊恐迷惘的严酷幻象！苦涩之至的温存！噢，那颗心啊，那颗心！”一念及那颗灵心，热泪便夺眶而出，他痛哭流涕，良久方歇。
+
+===Original===
+
+Then was he warned by the thought of his betrothed to take the Lily and speed with it from the realms of Rabesqurat; and he stole along the halls of the palace, and by the plashing fountains, and across the magic courts, passing chambers of sleepers, fair dreamers, and through anterooms crowded with thick-lipped slaves. Lo, as he held the Lily to light him on, and the light of the Lily fell on them that were asleep, they paled and shrank, and were such as the death-chill maketh of us. So he called upon his head the protection of Allah, and went swifter, to chase from his limbs the shudder of awe; and there were some that slept not, but stared at him with fixed eyes, eyes frozen by the light of the Lily, and he shunned those, for they were like spectres, haunting spirits. After he had coursed the length of the palace, he came to a steep place outside it, a rock with steps cut in stairs, and up these he went till he came to a small door in the rock, and lying by it a bar; so he seized the bar and smote the door, and the door shivered, for on his right wrist were the hairs of Garraveen. Bending his body, he slipped through the opening, and behold, an orchard dropping blossoms and ripe golden fruits, streams flowing through it over sands, and brooks bounding above glittering gems, and long dewy grasses, profusion of scented flowers, shade and sweetness. So he let himself down to the ground, which was an easy leap from the aperture, and walked through the garden, holding the Lily behind him, for here it darkened all, and the glowing orchard was a desert by its light. Presently, his eye fell on a couch swinging between two almond trees, and advancing to it he beheld the black-eyed Queen gathered up, folded temptingly, like a swaying fruit; she with the gold circlet on her head, and she was fair as blossom of the almond in a breeze of the wafted rose-leaf. Sweetly was she gathered up, folded temptingly, and Shibli Bagarag refrained from using the Lily, thinking, “ ’Tis like the great things foretold of me, this having of Queens within the very grasp, swinging to and fro as if to taunt backwardness!” Then he thought, “ ’Tis an enchantress! I will yet try her.”
+
+===Chinese===
+
+随后，对未婚妻的思念警醒了他，催促他带上百合花速速逃离拉贝斯库拉特的领地。他悄步穿行在座座大殿之间，掠过潺潺流淌的喷泉，越过一座座施了魔法的庭院，经过一个个沉睡者与美丽梦中人的寝殿，穿过挤满了厚唇奴仆的门厅。看哪！当他手持百合花照亮前路、百合的光辉照在沉睡之人身上时，那些人面色苍白蜷缩，宛如被死亡严寒所笼罩。青年祈求安拉降福护佑，加快脚步以驱散四肢的寒颤与敬畏；殿中还有一些未曾入睡的人，双目呆滞直勾勾盯着他，眼眸仿佛被百合之光所冻结；他避开这些目光，因他们形同鬼魅幽魂。走完宫殿全程后，他来到殿外一处险峻之地，那是一处凿有石阶的绝壁；他拾级而上，行至岩壁上一扇小门前，门旁倒悬着一根门闩。他一把抓起铁闩猛击小门，门扉应声粉碎，因他右手腕上正缠绕着加拉文的马鬃神力。他躬下身子，从缺口钻了过去，眼前豁然展现出一座果实累累的果园——落英缤纷，金黄熟果低垂，溪流潺潺流经平沙，泉水在璀璨宝石上方跳跃奔腾，幽草带露，芳花四溢，阴凉甘美。他纵身一跃轻巧落地，步入园中漫步，将百合花藏在身后，因百合之光在此地反会将一切笼罩在一片幽暗之中，令明丽的果园化为荒漠。忽然，他目光落在一张悬挂在两株扁桃树之间的秋千软榻上；走近一瞧，只见那位黑眸女王正侧卧榻上，姿态慵懒曼妙，宛如迎风轻摇的熟果；她头上戴着金冠，容颜清丽娇艳，恰似随风送来玫瑰幽香的扁桃花瓣。她这般轻柔侧卧，希布利·巴加拉格一时不忍动用百合花，暗想：“正如当年对我的预言那般，如今连堂堂女王亦近在咫尺、唾手可得，在此悠然摇荡仿佛嘲弄旁人的迟疑不决！”随即他又警惕起来：“她乃是蛊惑人心的妖女！我定要试她一试。”
+
+===Original===
+
+So he made a motion of flourishing the Lily once or twice, but forbore, fascinated, for she had on her fair face the softness of sleep, her lips closed in dimples, and the wicked fire shut from beneath her lids. Mastering his mind, the youth at last held the Lily to her, and saw a sight to blacken the world and all bright things with its hideousness. Scarce had he time to thrust the Lily in his robes, when the Queen started up and clapped her hands, crying hurriedly, “Abarak! Abarak!” and the little man appeared in a moment at the door by which Shibli Bagarag had entered the orchard. So, she cried still, “Abarak!” and he moved toward her. Then she said, “How came this youth here, prying in my private walks, my bowers? Speak!”
+He answered, “By the aid of Garraveen only, O Queen! and there is no force resisteth the bar so wielded.”
+Rabesqurat looked under her brows at Shibli Bagarag and saw the horror on his face, and she cried out to Abarak in an agony, “Fetch me the mirror!” Then Abarak ran, and returned ere the Queen had drawn seven impatient breaths, and in one hand he bore a sack, in the other a tray: so he emptied the contents of the sack on the surface of the tray; surely they were human eyes! and the Queen flung aside her tresses, and stood over them. The youth saw her smile at them, and assume tender and taunting manners before them, and imperious manners, killing glances, till in each of the eyes there was a sparkle. Then she flung back her head as one that feedeth on a mighty triumph, exclaiming, “Yet am I Rabesqurat! wide is my sovereignty.” Sideways then she regarded Shibli Bagarag, and it seemed she was urging Abarak to do a deed beyond his powers, he frowning and pointing to the right wrist of the youth. So she clenched her hands an instant with that feeling which knocketh a nail in the coffin of a desire not dead, and controlled herself, and went to the youth, breaking into beams of beauty; and an enchanting sumptuousness breathed round her, so that in spite of himself he suffered her to take him by the hand and lead him from that orchard through the shivered door and into the palace and the hall of the jasper pillars. Strange thrills went up his arm from the touch of that Queen, and they were as little snakes twisting and darting up, biting poison-bites of irritating blissfulness.
+
+===Chinese===
+
+他虚晃着挥动了两下百合花，却又被她的容光所摄而停下手来——她娇美的脸上流露着酣睡的恬静，唇角笑靥微隐，平日那双眸子里的邪火尽被双睑所遮蔽。青年克制住心神，终将百合花对准了她；眼前浮现出的可怖真相，其丑陋凶顽足以令整个世间与所有明丽之物尽染漆黑。他刚来得及将百合花塞入长袍之中，女王便蓦然惊醒，拍手急呼：“阿巴拉克！阿巴拉克！”那矮汉转瞬间便出现在希布利·巴加拉格方才进入果园的门洞处。女王依旧连声唤着“阿巴拉克！”，矮汉快步上前。女王质问道：“这青年是如何来到此处的，竟敢窥探哀家的幽径闺阁？快说！”
+矮汉答道：“全仗加拉文的神力庇佑，女王陛下！受此神力加持的门闩无坚不摧。”
+拉贝斯库拉特蹙眉斜睨着希布利·巴加拉格，见他满面骇然，不由得痛楚万分地向阿巴拉克高喊：“快去把镜子取来！”阿巴拉克飞奔而去，不待女王喘过七口焦躁之气便已折返，一手拎着布袋，一手托着托盘；他将袋中之物尽数倒在托盘上，那分明是无数摄自凡人的明眸之影！女王拂开鬓边青丝，俯首凝视着它们。青年见她对着那些明眸巧笑嫣然，时而做出温存之态，时而语带挑衅，时而显出不可一世的威严与摄人心魄的顾盼，直至每一枚眸影中皆重新泛起微光。随后她仰头大笑，如获无上胜利般昂然高呼：“我终究还是拉贝斯库拉特！我的威权广大无边！”接着她侧目端详希布利·巴加拉格，似乎在催逼阿巴拉克做出超出其能力所及的险举，阿巴拉克却眉头紧锁，抬手指了指青年的右手腕。女王只得紧攥双拳，吞下那份宛如为未死执念钉下棺木般的愤懑，收敛神色，款步走向青年，周身再度绽放出万丈美艳的光彩；一股令人神魂颠倒的华贵之气弥漫在她周遭，以至于青年情不自禁任由她牵起自己的手，引着他走出果园，穿过那扇碎裂的石门，回到宫殿与那座立着碧玉石柱的大殿之中。女王的纤手轻抚带来一阵奇异步入臂膀的战栗，宛如无数灵蛇盘旋疾窜，咬下令人躁动沉沦的甜蜜剧毒。
+
+===Original===
+
+Now, the hall was spread for a feast, and it was hung with lamps of silver, strewn with great golden goblets, and viands, coloured meats, and ordered fruits on shining platters. Then said she to Shibli Bagarag, “O youth! there shall be no deceit, no guile between us. Thou art but my guest, I no bride to thee, so take the place of the guest beside me.”
+He took his seat beside her, Abarak standing by, and she helped the youth to this dish and that dish, from the serving of slaves, caressing him with flattering looks to starve aversion and nourish tender fellowship. And he was like one that slideth down a hill and can arrest his descent with a foot, yet faileth that free-will. When he had eaten and drunk with her, the Queen said, “O youth, no other than my guest! art thou not a prince in the country thou comest from?”
+In a moment the pride of the barber forsook him, and he equivocated, saying, “O Queen! there is among the stars somewhere, as was divined by the readers of planets, a crown hanging for me, and I search a point of Earth to intercept its fall.”
+She marked him beguiled by vanity, and put sweetmeats to his mouth, exclaiming, “Thy manners be those of a prince!” Then she sang to him of the loneliness of her life, and of one with whom she wished to share her state﻿—such as he. And at her signal came troops of damsels that stood in rings and luted sweetly on the same theme﻿—the Queen’s loneliness, her love. And he said to the Queen, “Is this so?”
+She answered, “Too truly so!”
+Now, he thought, “She shall at least speak the thing that is, if she look it not.” So he took the goblet, and contrived to drop a drop from the phial of Paravid therein without her observing him; and he handed her the goblet, she him; and they drank. Surely, the change that came over the Queen was an enchantment, and her eyes shot lustre, her tongue was loosed, and she laughed like one intoxicated, lolling in her seat, lost to majesty and the sway of her magic, crying, “O Abarak! Abarak! little man, long my slave and my tool; ugly little man! And O Shibli Bagarag! nephew of the barber! weak youth! small prince of the tackle! have I not nigh fascinated thee? And thou wilt forfeit those two silly eyes of thine to the sack. And, O Abarak, Abarak! little man, have I flattered thee? So fetter I the strong with my allurements! and I stay the arrow in its flight!
+
+===Chinese===
+
+此时，殿内已摆设好盛大的筵席，四壁悬着银灯，桌上罗列着巨大的金樽，以及发光的银盘盛装的各色佳肴、珍馐美味与整齐码放的鲜果。女王对希布利·巴加拉格道：“青年啊！你我之间毋庸再有虚情假意与欺瞒。你权当我的贵客，我也非你的新娘，且随我入座贵客之席吧。”
+希布利·巴加拉格坐在她身旁，阿巴拉克侍立一侧；女王亲手从奴仆端来的盘中为青年布菜添肴，频频送去温存奉承的顾盼，以消解他的戒心厌恶，培养脉脉温情。而他则宛如滑下山坡之人，本可用足尖止住下坠之势，却偏偏丧失了这份自主的决断。待青年同她酒足饭饱之后，女王开口道：“青年啊，哀家的贵客！在你本乡本土，你难道不是一位尊贵的王子吗？”
+霎时间，理发师那点可怜的自尊抛弃了他，他含糊其辞地托辞道：“女王陛下！据昔日占星相师所卜，在繁星深处正为我悬着一顶王冠，我如今正在凡间寻觅一处立足之地，好迎受它的降临。”
+女王察觉到他已为虚荣所迷，亲手将蜜饯送至他唇边，叹道：“你的举手投足尽显王家气度！”随后她为他低吟浅唱，倾诉自己孤寂的岁月，以及她渴望与之平分天下江山之人——正如他这般俊秀。随着女王令下，成群的妙龄少女环绕成圈，拨动琵琶，凄美地伴奏着同一主题——女王的孤寂，女王的爱意。希布利·巴加拉格向女王问道：“当真如此吗？”
+女王答道：“千真万确！”
+此时青年暗忖：“她纵使面上做戏，口中也必得吐露实情。”于是他端起金樽，趁女王不备，悄悄将帕拉维德晶瓶中的灵水往酒中滴入一滴；他将酒樽递给女王，女王亦递给他一樽，二人一饮而尽。委实如此，女王身上的变化宛若奇迹显现——她双目骤放异彩，舌头解了禁锢，像醉汉般放浪形骸地大笑起来，歪斜地瘫倒在宝座上，全然没了女王的尊严与操纵幻术的神通，尖声嚷道：“噢，阿巴拉克！阿巴拉克！你这矮小侏儒，长久以来做我的奴隶与鹰犬；丑陋的矮汉！还有你，希布利·巴加拉格！理发师的穷侄儿！软弱无能的愣头青！手握刀剪的小王子！我岂非差点便将你迷得神魂颠倒？你这两只愚蠢的招子早晚得落进布袋里做我的战利品。还有你，阿巴拉克，阿巴拉克！矮矬子，莫非你真以为我是在奉承你？我正是这般用万般风情困锁英雄好汉！截断离弦之箭！
+
+===Original===
+
+and I blunt the barb of high intents! Wah! I have drunk a potent stuff; I talk! *Wullahy!* I know there is a danger menacing Shagpat, and the eyes of all genii are fixed on him. And if he be shaved, what changes will follow! But ’tis in me to delude the barber, *wullahy!* and I will avert the calamity. I will save Shagpat!”
+While the Queen Rabesqurat prated in this wise with flushed face, Shibli Bagarag was smitten with the greatness of his task, and reproached his soul with neglect of it. And he thought, “I am powerful by spells as none before me have been, and ’twas by my weakness the Queen sought to tangle me. I will clasp the Seventh Pillar and make an end of it, by Allah and his Prophet (praised be the name!), and I will reach Aklis by a short path and shave Shagpat with the sword.”
+So he looked up, and Abarak was before him, the lifted nostrils of the little man wide with the flame of anger. And Abarak said, “O youth, regard me with the eyes of judgement! Now, is it not frightful to rate me little?﻿—an instigation of the evil one to repute me ugly?”
+The promptings of wisdom counselled Shibli Bagarag to say, “Frightful beyond contemplation, O Abarak! one to shame our species! Surely, there is a moon between thy legs, a pear upon thy shoulders, and the cock that croweth is no match for thee in measure.”
+Abarak cried, “We be aggrieved, we two! O youth, son of my uncle, I will give thee means of vengeance; give thou me means.”
+Shibli Bagarag felt scorn at the Queen, and her hollowness, and he said, “ ’Tis well; take this Lily and hold it to her.”
+Now, the Queen jeered Abarak, and as he approached her she shouted, “What! thou small of build! mite of creation! sour mixture! thou puppet of mine! thou! comest thou to seek a second kiss against the compact, knowing that I give not the well-favoured of mortals beyond one, a second.”
+Little delayed Abarak at this to put her to the test of the Lily, and he held the flower to her, and saw the sight, and staggered back like one stricken with a shaft. When he could get a breath he uttered such a howl that Rabesqurat in her drunkenness was fain to save her ears, and the hall echoed as with the bellows of a thousand beasts of the forest.
+
+===Chinese===
+
+挫败鸿鹄之志的锐气！哇！我方才饮下的究竟是何等烈酒；竟叫我滔滔不绝！指着安拉起誓（Wullahy）！我知道一场浩劫正逼近沙格帕特，漫天神怪的目光皆聚焦在他身上。倘若他当真被剃光了须发，乾坤将迎来何等剧变！但我自有妙计戏弄这理发师，指着安拉起誓！我必能化解这场天倾之祸。我必保全沙格帕特！”
+正当拉贝斯库拉特女王这般满面通红、胡言乱语之际，希布利·巴加拉格猛然被自己身负的崇高使命所震醒，心中痛责自己对天职的懈怠。他暗忖：“我身负前无古人的无上法咒，女王不过是利用我的软弱来困锁我罢了。凭安拉与他的先知之名（赞美先知名号！），我定要抱紧第七根石柱做个了断，以捷径直抵阿克利斯，用神剑剃光沙格帕特。”
+他抬起头来，只见阿巴拉克正立在眼前，那矮汉鼻孔大张，喷吐着熊熊怒火。阿巴拉克道：“青年啊，凭你的良心审视我！说我身材矮小，岂非骇人听闻的污蔑？说我面目丑陋，岂非恶魔的挑唆中伤？”
+明哲保身的智慧促使希布利·巴加拉格附和道：“简直耸人听闻、不堪设想，阿巴拉克！这等诋毁当真令世人蒙羞！瞧瞧你，两腿之间宛如盘着一轮满月，双肩之上耸峙着秋梨般的雄姿，破晓啼鸣的雄鸡在气魄上亦绝难同你相提并论。”
+阿巴拉克高呼道：“我们同病相怜，同仇敌忾！堂弟啊，青年，我给你复仇的手段，你也给我复仇的法宝。”
+希布利·巴加拉格对女王的虚伪与空洞鄙夷至极，便道：“甚好；拿去这株百合花，朝她照去。”
+此时女王仍在嘲弄阿巴拉克，见他逼近，狂笑道：“怎么！你这短小精怪！天地间的蝼蚁！酸腐的杂碎！我的提线傀儡！你！莫非你想违背契约来求第二个香吻，难道不知我从不给俊俏凡人第二个吻吗？”
+阿巴拉克毫不迟疑，当即拿百合花照向她，真相骤然映入眼帘，他如中利箭般踉跄后退。待他缓过一口气来，爆发出的一声凄厉狂嚎震得醉醺醺的拉贝斯库拉特急忙捂住耳朵，整座大殿回荡着宛如林中上千头凶兽齐声咆哮的巨响。
+
+===Original===
+
+Then, to glut his revenge he ran for the sack, and emptied the contents of it, the Queen’s mirror, before her; and the sackful of eyes, they saw the sight, and sickened, rolling their whites. That done, Abarak gave Shibli Bagarag the bar of iron, and bade him smite the pillars, all save the seventh; and he smote them strengthily, crumbling them at a blow, and bringing down the great hall and its groves, and glasses and gems, lamps, traceries, devices, a heap of ruin, the seventh pillar alone standing. Then, while he pumped back breath into his body, Abarak said, “There’s no delaying in this place now, O youth! Say, halt thou spells for the entering of Aklis?”
+He answered, “Three!”
+Then said Abarak, “ ’Tis well! Surely now, if thou takest me in thy service, I’ll help thee to master the Event, and serve thee faithfully, requiring nought from thee save a sight of the Event, and ’tis I that myself missed one, wiled by Rabesqurat.”
+Quoth Shibli Bagarag, “Thou?”
+He answered, “No word of it now. Is’t agreed?”
+So Shibli Bagarag cried, “Even so.”
+Thereupon, the twain entered the pillar, leaving Rabesqurat prone, and the waves of the sea bounding toward her where she lay. Now, they descended and ascended flights of slippery steps, and sped together along murky passages, in which light never was, and under arches of caves with hanging crystals, groping and tumbling on hurriedly, till they came to an obstruction, and felt an iron door, frosty to the touch. Then Abarak said to Shibli Bagarag, “Smite!” And the youth lifted the bar to his right shoulder, and smote; and the door obeyed the blow, and discovered an opening into a strange dusky land, as it seemed a valley, on one side of which was a ragged copper sun setting low, large as a warrior’s battered shield, giving deep red lights to a brook that fell, and over a flat stream a red reflection, and to the sides of the hills a dark red glow. The sky was a brown colour; the earth a deeper brown, like the skins of tawny lions. Trees with reddened stems stood about the valley, scattered and in groups, showing between their leaves the cheeks of melancholy fruits swarthily tinged, and toward the centre of the valley a shining palace was visible, supported by massive columns of marble reddened by that copper sun. Shibli Bagarag was awed at the stillness that hung everywhere, and said to Abarak, “Where am I, O Abarak?
+
+===Chinese===
+
+为了宣泄复仇的快意，阿巴拉克飞奔取来那只布袋，将充当女王明镜的袋中之物哗啦啦尽数倾倒在她面前；那满袋的眼眸之影在地面上骨碌碌滚落，每一枚眸影皆闪烁着微光，眨动闪耀着将女王团团围住。女王朝这枚眸影瞧去，又望向那一枚，在每一处倒影中见到的皆非她自以为的美貌，而是在百合花照耀下原形毕露的真身；她撕扯着秀发凄厉尖叫，通体枯萎缩瘪，佝偻蜡黄，像只青蛙般在殿堂里四处蹦跳，疯狂追逐着那些眸影，伸手将它们碾碎，连声尖叫道：“骗人的镜子！全都是骗人的镜子！”
+阿巴拉克一把拽住希布利·巴加拉格的衣襟，拉着他穿过碧玉石柱的大殿；他引着青年来到一扇门前，用铁闩撬开门户，将青年推了进去。待希布利·巴加拉格举目四顾，发现自己已置身于一片幽影弥漫的峡谷之中；峡谷上空悬着一轮古铜色的太阳，既无明辉亦无暖意，唯有一抹诡异红芒，恰似熔炉中烧红的紫铜。空气中弥漫着没药与香料的浓烈气息，稀疏成群的树木错落伫立，枝叶间隐现着色泽晦暗、泛着青铜黑晕的忧郁果实；在峡谷中央，一座巍然发光的宫殿清晰可辨，由数根被古铜艳阳映得通红的厚重巨型大理石柱所支撑。四下弥漫的死寂令希布利·巴加拉格肃然生畏，他向阿巴拉克问道：“我身在何处，阿巴拉克？
+
+===Original===
+
+the look of this place is fearful!”
+And the little man answered, “Where, but beneath the mountains in Aklis? *Wullahy!* I should know it, I that keep the passage of the seventh pillar!”
+Then the thought of his betrothed Noorna, and her beauty, and the words, “Remember the seventh pillar,” struck the heart of Shibli Bagarag, and he exclaimed passionately, “Is she in safety? Noorna, my companion, my betrothed, netted by thee, O Abarak!”
+Abarak answered sharply, “Speak not of betrothals in this place, or the sword of Aklis will move without a hand!”
+But Shibli Bagarag waxed the colour of the sun that was over them, and cried, “By Allah! I will smite thee with the bar, if thou swear not to her safety, and point not out to me where she now is.”
+Then said Abarak, “Thou wilt make a better use of the bar by lifting it to my shoulder, and poising it, and peering through it.”
+Shibli Bagarag lifted the bar to the shoulder of Abarak, and poised it, and peered through the length of it, and lo! there was a sea tossing in tumult, and one pillar standing erect in the midst of the sea; and on the pillar, above the washing waves, with hair blown back, and flapping raiment, pale but smiling still, Noorna, his betrothed!
+Now, when he saw her, he made a rush to the door of the passage; but Abarak blocked the way, crying, “Fool! a step backward in Aklis is death!”
+And when he had wrestled with him and reined him, Abarak said, “Haste to reach the Sword from the sons of Aklis, if thou wouldst save her.”
+He drew him to the brink of the stream, and whistled a parrot’s whistle; and Shibli Bagarag beheld a boat draped with drooping white lotuses that floated slowly toward them; and when it was near, he and Abarak entered it, and saw one, a veiled figure, sitting in the stern, who neither moved to them nor spake, but steered the boat to a certain point of land across the stream, where stood an elephant ready girt for travellers to mount him; and the elephant kneeled among the reeds as they approached, that they might mount him, and when they had each taken a seat, moved off, waving his trunk. Presently the elephant came to a halt, and went upon his knees again, and the two slid off his back, and were among black slaves that bowed to the ground before them, and led them to the shining gates of the palace in silence.
+
+===Chinese===
+
+这地方的景象委实骇人！”
+矮汉答道：“除了在阿克利斯群山之下，还能在何处？指着安拉起誓（Wullahy）！把守第七根石柱通道的我，岂能认错这地方！”
+一念及未婚妻努尔娜的倾国姿容，以及她那句“切记第七根石柱”的叮嘱，希布利·巴加拉格心中猛然一震，急切高呼道：“她可还安好？我的伴侣，我定亲的努尔娜，被你用网罗捉去的未婚妻，阿巴拉克！”
+阿巴拉克厉声喝道：“在此地休提定亲之事，否则阿克利斯神剑无手自飞！”
+希布利·巴加拉格的脸色变得同头顶的铜阳一般焦赤，怒喝道：“凭安拉起誓！倘若你不发誓保她周全、不指给我看她身在何方，我便用这铁闩打碎你的脑袋。”
+阿巴拉克于是道：“这铁闩若架在我肩头平衡妥当、借它向里窥探，倒能派上更好的用场。”
+希布利·巴加拉格依言将铁闩架在阿巴拉克肩头，端平放稳，顺着铁闩孔洞向前望去。看哪！只见一片汪洋怒涛翻滚，一根孤柱傲然挺立在狂澜之中；孤柱之上高悬于惊涛骇浪顶端的，青丝逆风飘飞，衣袂猎猎作响，面容虽显苍白却仍含笑伫立的，正是他的未婚妻努尔娜！
+一见此景，他发了疯般朝通道门扉扑去；阿巴拉克死死挡住去路，狂喊道：“蠢材！在阿克利斯后退半步便是自寻死路！”
+待好不容易将他按住拉回，阿巴拉克道：“若想救她，速去阿克利斯之子手中取剑。”
+他将青年引到溪流边，吹了一声鹦鹉口哨；希布利·巴加拉格望见一艘垂挂着朵朵白莲的小舟正缓缓向他们漂来；待小舟靠岸，他同阿巴拉克跨入舟中，只见船尾坐着一位蒙面人，既未起身相迎亦不置一词，只默默摇橹将小舟摆渡至对岸一处泊位。岸边伫立着一头备齐鞍鞯专候旅人骑乘的巨象；待二人走近，巨象在芦苇丛中屈膝跪下任由他们跨上象背；待二人坐稳，巨象甩动长鼻启程前行。未几，巨象停下脚步，再度屈膝跪倒，二人滑下象背，周围跪伏着一群向他们叩首至地的黑奴，黑奴们悄无声息地引导着他们走向宫殿那闪闪发光的巍峨大门。
+
+===Original===
+
+Now, on the first marble step of the palace there sat an old white-headed man dressed like a dervish, who held out at arm’s length a branch of gold with golden singing-birds between its leaves, saying, “This for the strongest of ye!”
+Abarak exclaimed, “I am that one”; and he held forth his hand for the branch.
+But Shibli Bagarag cried, “Nay, ’tis mine. *Wullahy*, what has not the strength of this hand overthrown?”
+Then the brows of Abarak twisted; his limbs twitched, and he bawled, “To the proof!” waking all the echoes of Aklis. Shibli Bagarag was tempted in his desire for the golden branch to lift the iron bar upon Abarak, when lo! the phial of Paravid fell from his vest, and he took it, and sprinkled a portion of the waters over the singing birds, and in a moment they burst into a sweet union of voices, singing, in the words of the poet:
+
+> “When for one serpent were two asses match?
+
+How shall one foe but with wiles master double?
+
+So let the strong keep forever good watch,
+
+Lest their strength prove a snare, and themselves a mere bubble;
+
+For vanity maketh the strongest most weak,
+
+As lions and men totter after the struggle.
+
+Ye heroes, be modest! while combats ye seek,
+
+The cunning one trippeth ye both with a juggle.”
+
+Now, at this verse of the birds Shibli Bagarag fixed his eye on the old man, and the beard of the old man shrivelled; he waxed in size, and flew up in a blaze and with a baffled shout bearing the branch; surely, his features were those of Karaz, and Shibli Bagarag knew him by the length of his limbs, his stiff ears, and copper skin. Then he laughed a loud laugh, but Abarak sobbed, saying, “By this know I that I never should have seized the Sword, even though I had vanquished the illusions of Rabesqurat, which held me fast halfway.”
+So Shibli Bagarag stared at him, and said, “Wert thou also a searcher, O Abarak?”
+But Abarak cried, “Rouse not the talkative tongue of the past, O youth! *Wullahy!* relinquish the bar that is my bar, won by me, for the Sword is within thy grip, and they await thee up yonder steps. Go! go! and look for me here on thy return.”
+
+===Chinese===
+
+此时，在宫殿的第一级大理石阶上，坐着一位身着托钵僧服饰的白发老者；他平伸手臂，手中托着一根缀有金叶金鸟的纯金枝桠，高呼道：“此物归你们当中最强者所有！”
+阿巴拉克高喊道：“我便是那最强者！”说着便伸手去接那根金枝。
+希布利·巴加拉格却争辩道：“非也，它归我所有。指着安拉起誓（Wullahy），这双手上的神力何曾有过败绩？”
+阿巴拉克顿时拧紧眉头，浑身抽搐，狂吼道：“手底下见真章！”吼声震得整个阿克利斯回声雷动。希布利·巴加拉格贪恋金枝，正欲扬起铁闩砸向阿巴拉克，看哪！帕拉维德晶瓶从衣襟滑落，他顺手接住，将少许灵水洒向那些鸣禽。眨眼间，金鸟齐声发出清甜和谐的和鸣，借用诗人的词句唱道：
+
+> “单蛇在前两驴迎，
+何堪匹敌逞雄英？
+双强若遭诡计缚，
+独敌从容破千乘。
+强者常当谨自守，
+莫使刚愎作樊笼；
+虚妄最能销骨力，
+狮吼凡躯皆成空。
+英雄自古当谦抑，
+相争徒教狡徒胜。”
+
+鸣禽唱罢此曲，希布利·巴加拉格凝目盯住老者，只见老者的长髯骤然枯卷回缩；他身形暴涨，伴随着一声受挫的怒吼裹挟着金枝在烈焰中腾空而起。毫无疑问，那张面孔正是卡拉兹；希布利·巴加拉格凭借他那修长的四肢、僵硬的耳朵与紫铜色的皮肤一眼便认出了他。青年不由得放声大笑，阿巴拉克却抽泣着说道：“由此我才深知，即便我当初能战胜拉贝斯库拉特半途将我困住的重重幻象，我也绝无可能取得神剑。”
+希布利·巴加拉格怔怔望着他道：“莫非你也曾是寻剑之人，阿巴拉克？”
+阿巴拉克却嚷道：“休要惊动往昔多舌的回忆，青年啊！指着安拉起誓（Wullahy）！将这根属于我的铁闩交还于我吧，它本是我历经艰险所得，如今神剑已近在你的掌握，他们在石阶上方正恭候你的到来。去吧！去吧！归来时再来此处寻我。”
+
+## The Palace of Aklis / 阿克利斯王宫
+===Original===
+
+Now, Shibli Bagarag assured himself of his three spells, and made his heart resolute, and hastened up the reddened marble steps of the Palace; and when he was on the topmost step, lo! one with a man’s body and the head of a buffalo, that prostrated himself, and prayed the youth obsequiously to enter the palace with the title of King. So Shibli Bagarag held his head erect, and followed him with the footing of a Sultan, and passed into a great hall, with fountains in it that were fountains of gems, pearls, chrysolites, thousand-hued jewels, and by the margin of the fountains were shapes of men with the heads of beasts-wolves, foxes, lions, bears, oxen, sheep, serpents, asses, that stretched their hands to the falls, and loaded their vestments with brilliants, loading them without cessation, so that from the vestments of each there was another pouring of the liquid lights. Then he with the buffalo’s head bade Shibli Bagarag help himself from the falls; but Shibli Bagarag refused, for his soul was with Noorna, his betrothed; and he saw her pale on that solitary pillar in the tumult of the sea, and knew her safety depended on his faithfulness.
+He cried, “The Sword of Aklis! nought save the Sword!”
+Now, at these words the fox-heads and the sheep-heads and the ass-heads and the other heads of beasts were lifted up, and lo! they put their hands to their ears, and tapped their foreheads with the finger of reflection, as creatures seeking to bring to mind a serious matter. Then the fountains rose higher, and flung jets of radiant jewels, and a drenching spray of gems upon them, and new thirst aroused them to renew their gulping of the falls, and a look of eagerness was even in the eyes of the ass-heads and the silly sheep-heads; surely, Shibli Bagarag laughed to see them! Now, when he had pressed his lips to recover his sight from the dazzling of those wondrous fountains, he heard himself again addressed by the title of King, and there was before him a lofty cock with a man’s head. So he resumed the majesty of his march, and followed the fine-stepping cock into another hall, spacious, and clouded with heavy scents and perfumes burning in censers and urns, musk, myrrh, ambergris, and livelier odours, gladdening the nostril like wine, making the soul reel as with a draught of the forbidden drink.
+
+===Chinese===
+
+希布利·巴加拉格（Shibli Bagarag）反复确认了随身携带的三件法宝，坚定了心志，快步踏上通往王宫的赤红大理石台阶；当他踏上最高一级台阶时，看哪！一个长着人身水牛头之怪匍匐在地，谄媚恭敬地叩请这位少年以国王的尊号步入宫殿。希布利·巴加拉格昂首挺胸，迈着苏丹般威严的步伐随他前行，步入了一座宏伟的大殿；殿中喷涌着座座喷泉，泉中流淌的尽是宝珠、珍珠、金绿宝石与千姿百态的珍宝，泉池边站立着一具具生着狼、狐狸、雄狮、黑熊、野牛、绵羊、长蛇与野驴兽头的人身怪物，它们争相将双手伸向飞瀑泉流，源源不绝地将宝石填满衣袍，直装得每具衣袍上都倾泻下另一道流光溢彩的珠光瀑布。那水牛头怪请希布利·巴加拉格自取喷泉中的珍宝；但希布利·巴加拉格断然拒绝，因他的心神全系在未婚妻努尔娜（Noorna）身上；他看见她在狂暴波涛中的孤绝石柱上面色惨白，深知她的安危全凭自己的忠贞。
+他高呼道：“阿克利斯神剑（The Sword of Aklis）！除却神剑，我一无所求！”
+闻听此言，那些狐狸头、绵羊头、野驴头以及诸般兽头怪物纷纷抬起头来，看哪！它们将手搭在耳旁，以沉思的手指轻轻敲击额头，恰若竭力思索重大要事的生灵。紧接着泉水骤然喷涌得更高，向它们倾泻下一道道璀璨宝珠的射流与滂沱的宝石雨，贪婪的渴念驱使它们重新狂饮飞泉，甚至连野驴头与蠢羊头的眼中都流露出急切之色；希布利·巴加拉格见状忍不住失声大笑！待他抿了抿嘴唇、从奇异喷泉的炫目强光中缓过神来之际，他又听到有人以国王的尊号称呼他，眼前赫然出现了一只高大威武、生着人头的大公鸡。于是他重新端起威严的步伐，跟随着昂首阔步的人头公鸡步入另一座大殿；殿内极其宽敞，香炉与大瓮中焚烧的浓烈香料蒸腾起阵阵青烟，麝香、没药、龙涎香以及各种更辛烈的气息扑鼻而来，宛若美酒般沁人心脾，教人神魂颠倒，如饮禁酒般脚步踉跄。
+
+===Original===
+
+Here, before a feast that would prick the dead with appetite, were shapes of beasts with heads of men, asses, elephants, bulls, horses, swine, foxes, river-horses, dromedaries; and they ate and drank as do the famished with munch and gurgle, clacking their lips joyfully. Shibli Bagarag remembered the condition of his frame when first he looked upon the City of Shagpat, and was incited to eat and accede to the invitation of the cock with the man’s head, and sit among these merry feeders and pickers of mouth-watering morsels, when, with the City of Shagpat, lo! he had a vision of Shagpat, hairier than at their interview, arrogant in hairiness; his head remote in contemptuous waves and curls and frizzes, and bushy protuberances of hair, lost in it, like an idolatrous temple in impenetrable thickets. Then the yearning of the Barber seized Shibli Bagarag, and desire to shear Shagpat was as a mighty overwhelming wave in his bosom, and he shouted, “The Sword of Aklis! nought save the Sword!”
+Now, at these words the beasts with men’s heads wagged their tails, all of them, from right to left, and kept their jaws from motion, staring stupidly at the dishes; but the dishes began to send forth stealthy steams, insidious whispers to the nose, silver intimations of savouriness, so that they on a sudden set up a howl, and Shibli Bagarag puckered his garments from them as from devouring dogs, and hastened from that hall to a third, where at the entrance a damsel stood that smiled to him, and led him into a vast marbled chamber, forty cubits high, hung with draperies, and in it a hundred doors; and he was in the midst of a very rose-garden of young beauties, such as the Blest behold in Paradise, robed in the colours of the rising and setting sun; plump, with long, black, languishing, almond-shaped eyes, and undulating figures. So they cried to him, “What greeting, O our King?”
+Now, he counted twenty and seven of them, and, fitting his gallantry to verse, answered:
+
+> “Poor are the heavens that have not ye
+
+To swell their glowing plenty;
+
+Up there but one bright moon I see,
+
+Here mark I seven-and-twenty.”
+
+===Chinese===
+
+在这座大殿中，面对一桌足以令死者食指大动的饕餮盛宴，伫立着一具具长着人头的走兽：野驴、巨象、公牛、骏马、肥猪、狐狸、河马与单峰驼；它们宛若饥殍般狼吞虎咽，大嚼大咽，咕咚狂饮，惬意地咂嘴作响。希布利·巴加拉格忆起自己初见沙格帕特城时的饥肠辘辘，不禁食欲大动，欲欣然接受人头公鸡的盛情相邀，坐到这群欢快吞咽垂涎美食的饕客之中；然而就在沙格帕特城浮现的同时，看哪！他脑海中浮现出了沙格帕特的虚影，比相见之时须发更为浓密，因多毛而傲慢不可一世；他的面孔深陷在傲慢的卷发、波浪与蓬乱膨胀的毛发丛林深处，宛如隐没在荆棘密林中的异教神庙。理发师的本能渴望刹那间攫住了希布利·巴加拉格，要将沙格帕特剃个精光的欲望如狂涛般在他胸中奔涌激荡，他厉声高呼：“阿克利斯神剑！除却神剑，我一无所求！”
+听到这声呐喊，那些长着人头的走兽无不左右摇晃起尾巴，僵住下颌不再咀嚼，呆呆凝视着盘中佳肴；然而一道道盘中珍馐开始蒸腾起缕缕幽香，如窃窃私语般撩拨着鼻息，传递着令人垂涎欲滴的香醇诱惑，引得群兽突然齐声狂嚎起来；希布利·巴加拉格如躲避疯狗般紧紧收拢衣袍，快步逃出大殿，奔入第三座殿堂。在殿堂入口处，伫立着一位向他嫣然巧笑的少女，引他走入一座宽广的大理石殿室，大殿高四十肘（forty cubits），悬垂着层层华幔，其间排列着一百扇门（a hundred doors）；他赫然置身于一片宛若蒙福之人于乐园中所见的年轻佳丽的玫瑰花丛中，她们身披朝霞与落日色泽的罗绮；体态丰腴，生就一双深邃、多情、修长的杏眼，身段婀娜如波浪起伏。她们向他齐声高呼：“尊贵的国王，有何赐教？”
+他细细一数，共有二十七位（twenty and seven）佳人，于是他以风雅的诗句回应道：
+
+> “苍穹若无诸位佳丽，
+> 亦算不得富丽堂皇；
+> 仰首唯见一轮孤月，
+> 此地却有明月二十七双。”
+
+===Original===
+
+The damsels laughed and flung back their locks at his flattery, sporting with him; and he thought, “These be sweet maidens! I will know if they be illusions like Rabesqurat”; so, as they were romping, he slung his right arm round one, and held the Lily to her, but there was no change in her save that she winked somewhat and her eyes watered; and it was so with the others, for when they saw him hold the Lily to one they made him do so to them likewise. Then he took the phial, and touched their lips with the waters, and lo! they commenced luting and laughing, and singing verses, and prattling, laughing betweenwhiles at each other; and one, a noisy one, with long, black, unquiet tresses, and a curved foot and roguish ankle, sang as she twirled:
+
+> “My heart is another’s, I cannot be tender;
+
+Yet if thou storm it, I fain must surrender.”
+
+And another, a fresh-cheeked, fair-haired, full-eyed damsel, strong upon her instep and stately in the bearing of her shoulders, sang shrilly:
+
+> “I’m of the mountains, and he that comes to me
+
+Like eagle must win, and like hurricane woo me.”
+
+And another, reclining on a couch buried in dusky silks, like a butterfly under the leaves, a soft ball of beauty, sang moaningly:
+
+> “Here like a fruit on the branch am I swaying;
+
+Snatch ere I fall, love! there’s death in delaying.”
+
+And another, light as an antelope on the hills, with antelope eyes edged with kohl, and timid, graceful movements, and small, white, rounded ears, sang clearly:
+
+> “Swiftness is mine, and I fly from the sordid;
+
+Follow me, follow! and you’ll be rewarded.”
+
+And another, with large limbs and massive mould, that stepped like a cow leisurely cropping the pasture, and shook with jewels amid her black hair and above her brown eyes, and round her white neck and her wrists, and on her waist, even to her ankle, sang as with a kiss upon every word:
+
+> “Sweet ’tis in stillness and bliss to be basking!
+
+He who would have me, may have for the asking.”
+
+And another, with eyebrows like a bow, and arrows of fire in her eyes, and two rosebuds her full moist parted pouting lips, sang, clasping her hands, and voiced like the tremulous passionate bulbul in the shadows of the moon:
+
+> “Love is my life, and with love I live only;
+
+Give me life, lover, and leave me not lonely.”
+
+===Chinese===
+
+少女们听了这番恭维，纷纷甩动青丝娇笑起来，同他嬉闹玩耍；他暗忖：“这群娇娃委实甜美！我且查验一番她们是否如拉贝斯库拉特（Rabesqurat）那般乃是虚幻的假象；”于是趁着嬉戏之际，他伸出右臂揽住其中一位，将百合花凑到她面前，然而除了眨了眨眼、眸中泛起泪光之外，她并无任何变化；其余少女亦是如此，因见他将百合凑到一人面前，便纷纷央求他也这般对待自己。随后他取出小药瓶，以泉水轻触她们的嘴唇，看哪！她们顿时弹起鲁特琴娇笑起来，吟咏诗句，窃窃私语，其间不住相视而笑；其中一个活泼喧闹的少女，披着一头乌黑狂乱的长发，生就一双优美的玉足与俏皮的脚踝，一边翩跹旋转一边唱道：
+
+> “妾心已属他人，难现万种温存；
+> 君若强攻入寨，妾身唯有称臣。”
+
+另一位面颊娇艳、金发丰润、顾盼生姿的少女，足弓坚实，香肩挺拔端庄，尖声脆唱道：
+
+> “我本生自崇山峻岭，凡欲求娶妾身之人，
+> 须如雄鹰般勇猛夺魁，如狂风般热烈求恩。”
+
+又有一位斜倚在深色丝绒软榻上、宛若花叶下蝴蝶般娇柔圆润的佳人，低吟浅唱道：
+
+> “妾若枝头沉甸之果，随风摇曳难自主；
+> 趁我未落速速采撷，莫待蹉跎空遗恨。”
+
+又有一位如山野羚羊般轻盈敏捷的佳人，眼圈描着重重的石榴石眼影，举止羞怯优美，生有一双小巧圆润的雪白耳轮，清脆唱道：
+
+> “妾身轻捷似飞燕，平生最恶庸俗人；
+> 紧随妾身莫放手，定教檀郎得芳心。”
+
+又有一位丰腴健美、步态如牧场漫步母牛般安详雍容的佳人，乌发间、褐眸上、雪颈间、手腕上乃至纤腰玉足处皆佩戴着叮当作响的珠宝，唱起歌来字字句句宛若吻痕般甜腻：
+
+> “静谧极乐之中，安享温存多娇！
+> 凡欲得妾身者，启齿便可相抱。”
+
+还有一位双眉弯如利弓、眸中喷射炽烈情焰的佳人，丰润微启的湿润双唇宛如两朵含苞待放的玫瑰花蕾，她合十双手，宛若月影下颤动哀鸣的多情夜莺（bulbul）般唱道：
+
+> “情爱乃妾身性命，唯爱方能偷生；
+> 乞君赐我性命，莫教妾身孤清。”
+
+===Original===
+
+And a seventh, a very beam of beauty, and the perfection of all that is imagined in fairness and ample grace of expression and proportion, lo! she came straight to Shibli Bagarag, and took him by the hand and pierced him with lightning glances, singing:
+
+> “Were we not destined to meet by one planet?
+
+Can a fate sever us?﻿—can it, ah! can it?”
+
+And she sang tender songs to him, mazing him with blandishments, so that the aim of existence and the summit of ambition now seemed to him the life of a king in that palace among the damsels; and he thought, “Wah! these be no illusions, and they speak the thing that is in them. *Wullahy*, loveliness is their portion; they call me King.”
+Then she that had sung to him said, “Surely we have been waiting thee long to crown thee our King! Thou hast been in some way delayed, O glorious one!”
+And he answered, “O fair ones, transcending in affability, I have stumbled upon obstructions in my journey hither, and I have met with adventures, but of this crowning that was to follow them I knew nought. *Wullahy*, thrice have I been saluted King; I whom fate selecteth for the shaving of Shagpat, and till now it was a beguilement, all emptiness.”
+They marked his bewildered state, and some knelt before him, some held their arms out adoringly, some leaned to him with glistening looks, and he was fast falling a slave to their flatteries, succumbing to them; imagination fired him with the splendours due to one that was a king, and the thought of wearing a crown again took possession of his soul, and he cried, “Crown me, O my handmaidens, and delay not to crown me; for, as the poet says:
+
+> “ ‘The king without his crown
+
+Hath a forehead like the clown’;
+
+===Chinese===
+
+第七位佳人宛若一道绝美的光芒，凝聚了凡人所能想象的一切白皙容颜与曼妙风姿，瞧啊！她径直走到希布利·巴加拉格面前，执起他的手，投以两道如厉电般勾人心魄的目光，唱道：
+
+> “你我同星宿命，岂非前世相约？
+> 天命何忍拆散——难道当真能割舍？”
+
+她向他唱起婉转柔肠的情歌，以万般娇媚令他神魂颠倒，使得生存的意义与抱负的顶峰在他眼中，顿化为在这座王宫的群芳簇拥中安享君王之乐；他暗想：“哇！她们绝非虚妄的幻象，句句皆出肺腑。凭安拉起誓（Wullahy），美貌是上苍对她们的恩赐；她们竟尊称我为国王。”
+方才向他献唱的佳人开口道：“我们苦候多时，只为加冕您为我们的君王！尊贵无双之人啊，想必您在路上有所耽搁了吧！”
+他答道：“和蔼无双的绝色佳人们啊，我此番前来一路关卡重重，经历了诸般离奇的历险，可对于历险之后的加冕盛典，我此前竟一无所知。凭安拉起誓（Wullahy），已有三次（thrice）有人尊称我为国王；我这命中注定要剃光沙格帕特之人，此前所遇的加冕皆是虚幻的骗局与一场空。”
+她们窥见了他心神动摇的模样，有的跪倒在他面前，有的深情伸出双臂顶礼膜拜，有的带着秋波流转的娇态倚靠上前；他眼看便要彻底沦为她们阿谀奉承的奴隶，难以自持；狂热的想象以人君应享的无上荣耀将他彻底点燃，头戴王冠的欲念再次霸占了他的灵魂，他高呼道：“快为我加冕吧，我的侍女们，莫要迟延；正如诗人所言：
+
+> ‘王者若无王冠戴，
+> 额头宛如小丑颜’；
+
+===Original===
+
+“and the circle of my head itcheth for the symbols of majesty.”
+At these words of Shibli Bagarag they arose quickly and clapped their hands, and danced with the nimble step of gladness, exclaiming, “O our King! pleasant will be the time with him!” And one smoothed his head and poured oil upon it; one brought him garments of gold and silk inwoven; one fetched him slippers like the sun’s beam in brightness; others stood together in clusters, and with lutes and wood-instruments, low-toned, singing odes to him; and lo! one took a needle and threaded it, and gave the thread into the hands of Shibli Bagarag, and with the point of the needle she pricked certain letters on his right wrist, and afterwards pricked the same letters on a door in the wall. Then she said to him, “Is it in thy power to make those letters speak?”
+He answered, “We will prove how that may be.”
+So he flung some drops from the phial over the letters, and they glowed the colour of blood and flashed with a report, and it was as if a fiery forked-tongue had darted before them and spake the words written, and they were, “This is the crown of him who bath achieved his aim and resteth here.” Thereupon, she stuck the needle in the door, and he pulled the thread, and the door drew apart, and lo! a small chamber, and on a raised cushion of blue satin a glittering crown, thick with jewels as a frost, such as Ambition pineth to wear, and the knees of men weaken and bend beholding, and it lanced lights about it like a living sun. Beside the cushion was a vacant throne, radiant as morning in the East, ablaze with devices in gold and gems, a seat to fill the meanest soul with sensations of majesty and tempt dervishes to the sitting posture. Shibli Bagarag was intoxicated at the sight, and he thought, “Wah! but if I sit on this throne and am a king, with that crown I can command men and things! and I have but to say, ‘Fetch Noorna, my betrothed, from yonder pillar in the midst of the uproarious sea!﻿—Let the hairy Shagpat be shaved!’ and behold, slaves, thousands of them, do my bidding! *Wullahy*, this is greatness!” Now, he made a rush to the throne, but the damsels held him back, crying, “Not for thy life till we have crowned thee, our master and lord!”
+
+===Chinese===
+
+“我头顶的周遭正奇痒难耐，渴盼着象征无上帝王威严的冠冕。”
+听到希布利·巴加拉格这番话，少女们迅速起身抚掌欢呼，迈着欢快的轻捷舞步雀跃起舞，高呼道：“我们的王啊！同他相伴的岁月定将无比美妙！”有的为他抚平头发，将香油浇淋在他头上；有的为他捧来金丝银线织就的华服；有的为他取来灿如烈日辉芒的锦履；其余人则三五成群聚拢在一处，抚弄着鲁特琴与木管乐器，低回婉转地向他唱起赞歌；看哪！一名少女取出一枚绣花针穿好丝线，将线头递入希布利·巴加拉格手中，以针尖在他右手腕上刺出几个神秘的字母，随后又在墙壁上的一扇门上刺出了同样的字母。接着她问他道：“你可有能耐令这些字母开口说话？”
+他答道：“一试便知。”
+于是他从小药瓶中洒出数滴泉水洒在那些字母上，字母顿时泛起如鲜血般的红光，伴随着一声爆响闪耀起来，仿佛一条吞吐着烈焰的分叉蛇信在他们面前疾闪，口吐写就的文字：“此乃功成名就、在此安歇之人的王冠。”随后，少女将绣花针插在门上，他用力一拉丝线，门扉应声滑开，瞧啊！门后是一间小室，在一只凸起的蔚蓝锦缎软垫上，赫然摆放着一顶熠熠生辉的王冠，镶嵌的宝石密匝匝犹如严霜，令世间怀揣野心之人魂牵梦萦，凡人见之无不双膝发软跪拜，周遭迸射出如活生生烈日般的万道神光。在软垫旁立着一座空悬的王座，光彩夺目恰若东方的朝阳，上面镶嵌的金玉图案光华流转，足以令最卑微的灵魂充盈着帝王的崇高之感，令苦行僧（dervish）亦忍不住萌生登基端坐的贪念。希布利·巴加拉格见状心驰神往，暗忖：“哇！我若坐上这王座化身为王，头戴这顶王冠便可号令万民与天地！我只需一声令下：‘去将我的未婚妻努尔娜从狂暴大海中的孤柱上接回来！——把那毛发浓密的沙格帕特彻底剃光！’看哪，成千上万的奴仆自会听我调遣！凭安拉起誓（Wullahy），这才是真正的旷世伟业！”说罢，他猛然朝王座扑去，少女们却死死拉住他，尖叫道：“千万不可，在加冕您为我们的主人与至尊之前，切莫擅自登座！”
+
+===Original===
+
+Then they took the crown and crowned him with it; and he sat upon the throne calmly, serenely, like a Sultan of the great race accustomed to sovereignty, tempering the awfulness of his brows with benignant glances. So, while he sat the damsels hid their faces and started some paces from him, as unable to bear the splendour of his presence, and in a moment, lo! the door closed between him and them, and he was in darkness. Then he heard a voice of the damsels cry in the hall, “The ninety and ninth! Peace now for us and blissfulness with our lords, for now all are filled save the door of the Sword, which maketh the hundredth.” After that he heard the same voice say, “Leave them, O my sisters!”
+So he listened to the noise of their departing, and knew he had been duped. Surely his soul cursed him as he sat crowned and throned in that darkness! He seized the crown to dash it to the earth, but the crown was fixed on his forehead and would not come off; neither had he force to rise from the throne. Now, the thought of Noorna, his betrothed, where she rested waiting for him to deliver her, filled Shibli Bagarag with the extremes of anguish; and he lifted his right arm and dashed it above his head in the violence of his grief, striking in the motion a hidden gong that gave forth a burst of thunder and a roll of bellowings, and lo! the door opened before him, and the throne as he sat on it moved out of the chamber into the hall where he had seen the damsels that duped him, and on every side of the hall doors opened; and he marvelled to see men, old and young, beardless and venerable, sitting upon thrones and crowned with crowns, motionless, with eyes like stones in the recesses. He thought, “These be other dupes! *Wullahy!* a drop of the waters of Paravid upon their lips might reveal mysteries, and guide me to the Sword of my seeking.” So, as he considered how to get at them from the seat of his throne, his gaze fell on a mirror, and he beheld the crown on his forehead what it was, bejewelled asses’ ears stiffened upright, and skulls of monkeys grinning with gems! The sight of that crowning his head convulsed Shibli Bagarag with laughter, and, as he laughed, his seat upon the throne was loosened, and he pitched from it, but the crown stuck to him and was tenacious of its hold as the lion that pounceth upon a victim.
+
+===Chinese===
+
+于是她们捧起王冠加冕在他头上；他从容而威严地端坐在王座之上，宛如出身名门望族、久居大宝的苏丹，以慈祥的目光化解眉宇间的凛凛威严。正当他端坐之际，少女们纷纷遮住脸庞，向后倒退了数步，仿佛无法承受他身上散发的逼人荣光，转瞬之间，瞧啊！门扉在他与她们之间轰然关闭，他顿时陷入一片漆黑之中。紧接着他听见大殿中传来一名少女的尖呼：“第九十九扇门（The ninety and ninth）！如今我们终于能与夫君共享安宁与极乐了，因为除了神剑之门这第一百扇门（the hundredth），所有门户皆已圆满！”随后他又听见那个声音喊道：“姐妹们，离开他们吧！”
+他倾听着她们离去的脚步声，方知自己中了圈套。在漆黑的幽室中头戴王冠端坐王座的他，灵魂深处忍不住对自己痛骂万分！他一把抓住王冠欲将它摔得粉碎，可王冠却生生嵌在他的额头上纹丝不动；他浑身酸软，连从王座上站起的气力都没有了。此时此刻，一想到未婚妻努尔娜孤零零守候着他的解救，希布利·巴加拉格胸中涌起无尽的痛楚；在剧痛狂乱之中，他挥舞起右臂向头顶猛力一击，这一击恰好撞响了一面暗藏的铜锣，铜锣顿时迸发出一声惊雷般的轰鸣与滚滚咆哮，看哪！眼前的门扉骤然洞开，他所坐的王座自行缓缓滑出暗室，回到了那座他曾目睹欺骗他的少女们的大殿；大殿四壁的门扉齐齐敞开；只见无论男女老幼、皓首长者抑或无须青年，皆头戴王冠端坐在各色王座之上，纹丝不动，双眼宛如石洞深处的顽石，他见状骇异万分。他暗忖：“这些人定是其他的受骗者！凭安拉起誓（Wullahy）！若将一滴帕拉维德之水（Paravid）抹在他们的唇上，或许能揭示玄机，指引我找到苦苦求索的神剑。”正当他思索着如何从王座上挪动靠近他们时，他的目光落在一面明镜之上，赫然看清了自己额头上所戴王冠的真面目——那竟是一对镶满宝石、笔直耸立的驴耳朵，以及一颗颗龇牙咧嘴、嵌满碎钻的猴子骷髅！目睹自己头顶戴着这等滑稽之物，希布利·巴加拉格忍不住浑身发颤哄堂大笑，随着他这一阵大笑，他在王座上的束缚随之松动，整个人从王座上跌落下来，但王冠依然死死扣在他头上，其牢固程度犹如猛扑猎物的雄狮般分毫不放。
+
+===Original===
+
+He bowed to the burden of necessity, and took the phial, and touched the lips of one that sat crowned on a throne with the waters in the phial; and it was a man of exceeding age, whitened with time, and in the long sweep of his beard like a mountain clad with snow from the peak that is in the sky to the base that slopeth to the valley. Then he addressed the old man on his throne, saying, “Tell me, O King! how camest thou here? and in search of what?”
+The old man’s lips moved, and he muttered in deep tones, “When cometh he of the ninety-and-ninth door?”
+So Shibli Bagarag cried, “Surely he is before thee, in Aklis.”
+And the old man said, “Let him ask no secrets; but when he hath reached the Sword forget not to flash it in this hall, for the sake of brotherhood in adventure.”
+After that he would answer no word to any questioning.
+
+===Chinese===
+
+他顺应情势低头妥协，取出小药瓶，以瓶中的泉水轻触一位头戴王冠端坐王座之人的嘴唇；那是一位年纪极大的老者，须发在岁月中被染得雪白，长须垂落的弧度恰似一座从插入云霄的峰巅一直覆盖到谷底山脚的皑皑雪山。他对着王座上的老者说道：“告诉我，国王啊！你因何来到此地？又是为了求索何物？”
+老者的双唇微微翕动，以低沉的嗓音喃喃自语道：“那开启第九十九扇门之人（the ninety-and-ninth door）何时方至？”
+希布利·巴加拉格高呼：“他如今便站在你眼前，在这阿克利斯（Aklis）之中。”
+老者道：“莫要探听玄机；但看在同道历险之谊的份上，待他取得神剑之时，切莫忘记在这大殿中挥剑一闪。”
+此后，任凭如何发问，老者再也不发一言。
+
+## The Sons of Aklis / 阿克利斯的诸子
+===Original===
+
+Now, Shibli Bagarag thought, “The poet is right in Aklis as elsewhere, in his words:
+
+> “ ‘The cunning of our oft-neglected wit
+
+Doth best the keyhole of occasion fit’;
+
+===Chinese===
+
+此时，希布利·巴加拉格（Shibli Bagarag）心想：“无论在阿克利斯（Aklis）还是世间他处，诗人所言皆颠扑不破：
+
+> ‘凡人常弃之机敏才智，
+> 恰配良机之锁孔绝契’；
+
+===Original===
+
+“and whoso looketh for help from others looketh the wrong way in an undertaking. Wah! I will be bold and batter at the hundredth door, which is the door of the Sword.” So he advanced straightway to the door, which was one of solid silver, charactered with silver letters, and knocked against it three knocks; and a voice within said, “What spells?”
+He answered, “Paravid; Garraveen; and the Lily of the Sea!”
+Upon that the voice said, “Enter by virtue of the spells!” and the silver door swung open, discovering a deep pit, lightened by a torch, and across it, bridging it, a string of enormous eggs, rocs’ eggs, hollowed, and so large that a man might walk through them without stooping. At the side of each egg three lamps were suspended from a claw, and the shell passage was illumined with them from end to end. Shibli Bagarag thought, “These eggs are of a surety the eggs of the Roc mastered by Aklis with his sword!” Now, as the sight of Shibli Bagarag grew familiar to the place, he beheld at the bottom of the pit a fluttering mass of blackness and two sickly eyes that glittered below.
+Then thought he, “Wah! if that be the Roc, and it not dead, will the bird suffer one to defile its eggs with other than the sole of the foot, naked?” He undid his sandals and kicked off the slippers given him by the damsels that had duped him, and went into the first egg over the abyss, and into the second, and into the third, and into the fourth, and into the fifth. Surely the eggs swung with him, and bent; and the fear of their breaking and he falling into the maw of the terrible bird made him walk unevenly. When he had come to the seventh egg, which was the last, it shook and swung violently, and he heard underneath the flapping of the wings of the Roc, as with eagerness expecting a victim to prey upon. He sustained his soul with the firmness of resolve and darted himself lengthwise to the landing, clutching a hold with his right hand; as he did so, the bridge of eggs broke, and he heard the feathers of the bird in agitation, and the bird screaming a scream of disappointment as he scrambled up the sides of the pit.
+Now, Shibli Bagarag failed not to perform two prostrations to Allah, and raised the song of gratitude for his preservation when he found himself in safety. Then he looked up, and lo!
+
+===Chinese===
+
+“凡求成大事者若寄望他人之助，从一开始便走错了方向。哇！我当鼓足勇气去砸开第一百扇门（the hundredth door），那便是神剑之门。”于是他径直走到门前，那是一扇纯银打造的大门，上面铸刻着银色的文字，他上前叩击了三下（three knocks）；门内传来一个声音问道：“有何护身法宝？”
+他答道：“帕拉维德（Paravid）；加拉文（Garraveen）；以及迷境之海的百合！”
+门内的声音随即道：“凭法宝之威，准予入内！”纯银大门应声洞开，展现在眼前的是一口由火把照亮的深渊巨坑，横跨在深坑上方充当桥梁的，乃是一串连绵巨大的禽蛋——被掏空的大鹏鸟之蛋（rocs’ eggs），巨大到凡人直立穿行其间亦无须弯腰弓身。每枚巨蛋旁皆有一只鸟爪悬吊着三盏明灯（three lamps），将整条蛋壳通道从头到尾照耀得通明澄亮。希布利·巴加拉格暗想：“这些巨蛋定是阿克利斯当年执剑降伏的大鹏鸟之卵无疑！”待双眼逐渐适应了周遭的幽暗，他赫然望见深坑底部有一团不住扑腾的漆黑之物，两只泛着病态凶光的巨眼正在坑底闪烁。
+他转念一想：“哇！倘若那真是大鹏鸟且尚未毙命，那猛禽又怎会容忍他人以赤足之外的污秽鞋履玷污它的卵蛋？”他当即解开凉鞋，踢掉了那些欺骗他的少女们所赠的绣履，赤足踏入了横跨深渊的第一只巨蛋，接着走入第二只、第三只、第四只与第五只。巨蛋在他脚下剧烈摇晃弯曲；唯恐蛋壳碎裂坠入恶禽血盆大口的恐惧，令他步履踉跄不稳。待他来到第七只巨蛋——亦即最后一只蛋中时，巨蛋狂暴地摇撼震颤起来，他清晰听见下方传来大鹏鸟振翅的扑棱声，宛若迫不及待欲将猎物拆吃入腹。他以钢铁般的意志稳住心神，纵身一跃直扑对岸的石阶，右手死死扣住岩石边缘；就在这一刹那，巨蛋之桥轰然断裂坍塌，在攀爬登上深坑绝壁之际，他听见巨鸟躁动拍打着羽毛，发出一声猎物逃脱的绝望尖啸。
+待希布利·巴加拉格确信自己安然脱险之后，急忙向安拉行了两次叩头大礼（two prostrations to Allah），高唱感恩的赞歌以谢神恩保佑。随后他抬头一瞧，看哪！
+
+===Original===
+
+behind a curtain, steps leading to an anteroom, and beyond that a chamber like the chamber of kings where they sit in state dispensing judgements, like the sun at noon in splendour; and in the chamber seven youths, tall and comely young men, calm as princes in their port, each one dressed in flowing robes, and with a large glowing pearl in the front of their turbans. They advanced to meet him, saying, “Welcome to Aklis, thou that art proved worthy! ’Tis holiday now with us”; and they took him by the hand and led him with them in silence past fountain-jets and porphyry pillars to where a service with refreshments was spread, meats, fowls with rice, sweetmeats, preserves, palateable mixtures, and monuments of the cook’s art, goblets of wine like liquid rubies. Then one of the youths said to Shibli Bagarag, “Thou hast come to us crowned, O our guest! Now, it is not our custom to pay homage, but thou shalt presently behold them that will, so let not thy kingliness droop with us, but feast royally.”
+And Shibli Bagarag said, “O my princes, surely it is a silly matter to crown a mouse! Humility hath depressed my stature! *Wullahy*, I have had warning in the sticking of this crown to my brows, and it sticketh like an abomination.”
+They laughed at him, saying, “It was the heaviness of that crown which overweighted thee in the bridge of the abyss, and few be they that bear it and go not to feed the Roc.”
+Now, they feasted together, interchanging civilities, offering to each other choice morsels, dainties. And the anecdotes of Shibli Bagarag, his simplicity and his honesty, and his vanity and his airiness, and the betraying tongue of the barber, diverted the youths; and they plied him with old wine till his stores of merriment broke forth and were as a river swollen by torrents of the mountain; and the seven youths laughed at him, spluttering with laughter, lurching with it. Surely, he described to them the loquacity of Baba Mustapha his uncle, and they laughed so that their chins were uppermost; but at his mention of Shagpat greater gravity was theirs, and they smoothed their faces solemnly, and the sun of their merriment was darkened for a while. Then they took to flinging about pellets of a sugared preparation, and reciting verses in praise of jovial living, challenging to drink this one and that one, passing the cup with a stanza.
+
+===Chinese===
+
+在帷幔后方，石阶通向一间前厅，前厅之外是一座恢宏的宫殿，宛若帝王升座临朝听政的大殿，璀璨夺目如正午的烈日；殿中伫立着七位青年（seven youths），皆身材魁梧、相貌堂堂，举止从容宛若王孙公子，每人皆身披飘逸的长袍，头巾前端镶嵌着一颗硕大莹润的宝珠。他们迎上前来说道：“欢迎来到阿克利斯（Aklis），经受住考验的有德之士啊！如今我们终于能安享休沐了”；他们执起他的手，默默引着他穿过座座喷泉射流与斑岩石柱，来到一片摆满珍馐美馔的筵席前，桌上陈列着烤肉、抓饭肥禽、糖果、蜜饯、可口各色羹汤，以及大厨烹饪技艺的旷世杰作，杯中美酒色泽宛如流动的红宝石。一位青年对希布利·巴加拉格说道：“尊贵的客人，你头戴王冠莅临寒舍！按我们的规矩，我们本不向人俯首称臣，但稍后你自会见到向你顶礼膜拜之辈，切莫因我们而在王气上有所懈怠，且尽享王者之宴吧。”
+希布利·巴加拉格道：“诸位王子，为一只老鼠加冕委实是件可笑荒唐之事！谦逊早已挫败了我的虚骄！凭安拉起誓（Wullahy），这顶王冠死死黏在我额头上，已是对我的警示，它黏在头上恰似令人憎恶的耻辱。”
+青年们哄堂大笑，说道：“正是这顶王冠的沉重，令你在深渊巨蛋之桥上险些失足，凡头戴此冠之人，极少能逃脱沦为大鹏鸟口粮的厄运。”
+于是众人一同畅饮欢宴，推杯换盏，互献珍馐美味。希布利·巴加拉格讲述的桩桩奇遇、他的质朴与坦率、他的虚荣与浮夸，乃至理发师那兜不住话的饶舌天性，令青年们大开眼界、乐不可支；他们频频向他劝饮陈年佳酿，直引得他肚里的欢声笑语如山洪暴发的大河般奔涌而出；七位青年被他逗得喷饭捧腹，前仰后合。当他向他们绘声绘色描摹叔父巴巴·穆斯塔法（Baba Mustapha）的滔滔不绝时，青年们笑得仰面朝天；然而每当他提及沙格帕特（Shagpat）的名号时，他们便神色骤敛，肃穆端庄，欢快的气氛顿时笼罩上一层阴霾。随后他们开始相互抛掷糖渍蜜丸嬉戏，吟诵赞美快意人生的诗句，彼此劝酒对饮，每传一杯酒便赋诗一首。
+
+===Original===
+
+Shibli Bagarag thought, “What a life is this led by these youths! a fair one! ’Tis they that be the sons of Aklis who sharpen the Sword of Events; yet live they in jollity, skimming from the profusion of abundance that which floateth!”
+Now, marking him contemplative, one of the youths shouted, “The King lacketh homage!”
+And another called, “Admittance for his people!”
+Then the seven arose and placed Shibli Bagarag on an elevation in the midst of them, and lo! a troop of black slaves leading by the collar, asses, and by a string, monkeys. Now, for the asses they brayed to the Evil One, and the monkeys were prankish, pulling against the string, till they caught sight of Shibli Bagarag. Then was it as if they had been awestricken; and they came forward to him with docile steps, eyeing the crown on his head, and prostrated themselves, the asses and the monkeys, like creatures in whom glowed the lamp of reason and the gift of intelligence. So Shibli Bagarag drooped his jaw and was ashamed, and he cried, “my princes! am I a King of these?”
+They answered, “A King in mightiness! Sultan of a race!”
+So he said, “It is certain I shall need physic to support such a sovereignty! And I must be excused liberal allowances of old wine to sit in state among them. *Wullahy!* they were best gone for a while. Send them from me, O my princes! I sicken.”
+And he called to the animals, “Away! begone!” frowning.
+Then said the youths, “Well commanded! and like a King! See, they troop from thy presence obediently.”
+Now the animals fled from before the brows of Shibli Bagarag, and when the chamber was empty of them the seven young men said, “Of a surety thou wert flattered to observe the aspect of these animals at beholding thee.”
+But he cried, “Not so, O my princes; there is nought flattering in the homage of asses and monkeys.”
+Then they said, “O Sultan of asses, ruler of monkeys, better that than thyself an ass and an ape! As was said by Shah Kasirwan, ‘I prefer being king of beasts worshipped by beasts, rather than a crowned beast worshipped by men’; and it was well said. *Wullahy!* the kings of Roum quote it.”
+
+===Chinese===
+
+希布利·巴加拉格暗忖：“这群青年过的究竟是何等神仙日子！委实美妙！他们分明是磨砺胜事之剑（the Sword of Events）的阿克利斯之子；却能如此逍遥快活，尽享人间富贵浮华的至味！”
+见他陷入沉思，一名青年高呼道：“国王尚未受臣民朝拜呢！”
+另一人随即喊道：“宣他的子民觐见！”
+七位青年当即起身，将希布利·巴加拉格扶上大殿正中央的一处高台，看哪！一队黑奴用颈圈牵着一群毛驴，用绳索引着一群猴子鱼贯而入。那些毛驴原本正向着恶魔狂暴嘶鸣，猴子亦上蹿下跳顽劣不堪，死死拽着缰绳，可一瞥见希布利·巴加拉格的身影，刹那间仿佛被震慑住了一般；它们盯着他头顶的王冠，迈着驯顺的步伐走上前去，无论是毛驴还是猴子，皆纷纷匍匐跪拜在地，恰若拥有灵性与理智的万物之灵。希布利·巴加拉格目瞪口呆，羞愧难当，高呼道：“诸位王子！难道我竟是这群畜生的国王吗？”
+他们齐声答道：“神武非凡之君！一族之苏丹！”
+于是他道：“若要执掌这等江山，我必定得服药压惊！更须饮下海量陈酿方能端坐在它们面前。凭安拉起誓（Wullahy）！最好让它们暂且退下。诸位王子，快赶它们走吧！我恶心欲呕。”
+他蹙眉对着那群牲畜喝令道：“滚开！速速退下！”
+青年们赞道：“旨意下得好！真有帝王气度！瞧，它们已驯服地从御前退下了。”
+牲畜群在希布利·巴加拉格的怒容前仓皇退散，待大殿重归肃静，七位青年说道：“眼见这群生灵对你这般膜拜，你心中想必大感脸上有光吧。”
+他急忙呼道：“诸位王子，休要取笑；受驴猴朝拜绝无半分荣耀可言。”
+他们说道：“驴之苏丹、猴之君主啊，总好过你自己沦为驴猴！正如沙阿·卡西尔万（Shah Kasirwan）昔日所言：‘我宁为受百兽朝拜的万兽之王，亦不愿为受万人膜拜的戴冠禽兽’；此言委实精辟。凭安拉起誓（Wullahy）！鲁姆诸王（kings of Roum）至今仍将其奉为圭臬。”
+
+===Original===
+
+Now Shibli Bagarag was not rendered oblivious of the Sword of his quest by the humour of these youths, or the wine-bibbings, and he exclaimed while they were turning up the heels of their cups, “O ye sons of Aklis, know that I have come hither for the Sword sharpened by your hands, for the releasing of my betrothed, Noorna bin Noorka, daughter of the Vizier Feshnavat, and for the shaving of Shagpat.”
+While he was proceeding to recount the story of his search for the Sword, they said, “Enough, O potentate of the braying class and of the scratching tribe! we have seen thee through the eye of Aklis since the time of thy first thwacking. What says the poet?
+
+> “ ‘A day for toil and a day for rest
+
+Gives labour zeal, and pleasure zest.’
+
+===Chinese===
+
+希布利·巴加拉格并未因这群青年的幽默风趣或狂饮烂醉而忘却求取神剑的初衷，乘着他们仰脖饮尽杯中余沥之际，他高声说道：“阿克利斯的诸子啊，可知我跋涉至此，正是为了求取你们亲手磨砺的神剑，以解救我的未婚妻——宰相费什纳瓦特之女努尔卡之子努尔娜（Noorna bin Noorka），并剃度沙格帕特。”
+正当他欲细述求剑始末之际，青年们打断他道：“且慢，嘶鸣之邦与乱挠之族的至尊啊！自你初次挨了那顿皮鞭痛打起，我们便通过阿克利斯的神眼注视着你的一举一动。正如诗人所云：
+
+> ‘一日辛劳一日休，
+> 劳作愈勇乐愈酬。’
+
+===Original===
+
+“So, of thy seeking let us hear tomorrow; but now drink with us, and make merry, and touch the springs of memory; spout forth verses, quaint ones, suitable to the hour and the entertainment. *Wullahy!* drink with us! taste life! Let the humours flow.”
+Then they made a motion to some slaves, and presently a clattering of anklets struck the ear of Shibli Bagarag: and he beheld dancing-girls, moons of beauty and elegance, and they danced wild dances, and dances graceful and leopard-like and serpent-like in movement; and the youths flung flowers at them, applauding them. Then came other sets of dancers even lovelier, more languishing; and again others with tambourines and musical instruments, that sang ravishingly. So the senses of Shibli Bagarag were all taken with what he saw and heard, and ate and drank; and by degrees a mist came before his eyes, and the sweet sounds and voices of the girls grew distant, and it was with difficulty he kept his back from the length of the cushions that were about him. Then he thought of Noorna, and that she sang to him and danced, and when he rose to embrace her she was Rabesqurat by the light of the Lily! And he thought of Shagpat, and that in shaving him the blade was checked in its rapid sweep, and blunted by a stumpy twine of hair that waxed in size and became the head of Karaz that gulped at him a wide devouring gulp, and took him in, and flew up with him, leaving Shagpat half sheared. Then he thought himself struggling halfway down the throat of the monstrous Roc, and that, when he was wholly inside the Roc, he was in a wide-arched passage crowded with lamps, and at the end of the passage Noorna in the clutch of Karaz, she shouting, “The Sword, the Sword!”
+Now, while he felt for the Sword wherewith to release her from the genie, his eyes opened, and he saw day through a casement, and that he had reposed on an embroidered couch in the corner of a stately room ornamented with carvings of blue and gold. So while he wondered and yawned, gaping, slaves started up from the floor and led him to a bath of coloured marble, and bathed him in perfumed waters, and dressed him in a dress of yellow silk, rich and ample.
+
+===Chinese===
+
+“关于你求剑之事，且留待明日再议；今朝且同我们痛饮作乐，唤醒记忆的甘泉；赋诵应景成趣的妙诗以佐酒兴。凭安拉起誓（Wullahy）！同我们共饮吧！领略人生的至乐！且放浪形骸任性情流淌。”
+说罢，他们向奴仆打了个手势，希布利·巴加拉格耳畔随即传来阵阵脚镯叮当的脆响：只见群姝翩翩起舞，个个容颜皎洁如明月、风姿绰约，时而跳起奔放狂野的舞蹈，时而舞姿曼妙如金钱豹之矫健、长蛇之婀娜；青年们向舞姬抛掷鲜花连连喝彩。紧接着又换上一批更为绝艳、更为风情万种的舞女；随后又有一队手持手鼓与各色乐器的乐伎上前，歌声动人心魄。希布利·巴加拉格目睹耳闻、大嚼畅饮，五感皆被彻底俘获；渐渐地，一团薄雾笼罩了他的双眸，少女们甜美的欢歌笑语变得遥不可及，他竭尽全力才勉强支撑着不倒向身旁的软垫。随后他在恍惚中想起了努尔娜，梦见她向他献唱起舞，可当他起身欲拥抱她时，在妙光百合的映照下她竟化作了拉贝斯库拉特（Rabesqurat）！他又梦见了沙格帕特，梦见在剃发之际刀刃受阻，被一簇粗短盘结的毛发挡住变得钝拙不堪，那簇毛发生长膨胀，化作了卡拉兹（Karaz）的狰狞头颅，张开血盆大口一口将他吞入腹中，挟持着他冲上云霄，任由沙格帕特只剃了一半。接着他又梦见自己在庞大凶恶的大鹏鸟咽喉中拼命挣扎，而当他彻底落入大鹏鸟腹中时，却置身于一条挂满明灯的宽敞拱形长廊，在长廊尽头，努尔娜正被卡拉兹死死攥在爪中，尖叫呼喊道：“神剑，神剑！”
+正当他摸索神剑欲自神怪手中解救她之际，他睁开了双眼，只见窗扇外天光大亮，自己正安卧在装饰着蓝金雕花的名贵殿室一角的绣榻之上。正当他惊疑不定、哈欠连天之际，奴仆们自地板上翻身而起，引他来到一座五彩大理石浴池前，以香汤为他沐浴更衣，换上一袭华贵宽大的黄色丝袍。
+
+===Original===
+
+Then they paraded before him through lesser apartments and across terraces, till they came to a great hall; loftier and more spacious than any he had yet beheld, with fountains at the two ends, and in the centre a tree with golden spreading branches and leaves of gold; among the leaves gold-feathered birds, and fruits of all seasons and every description﻿—the drooping grape and the pleasant-smelling quince, and the bloodred pomegranate, and the apricot, and the green and rosy apple, and the gummy date, and the oily pistachio-nut, and peaches, and citrons, and oranges, and the plum, and the fig. Surely, they were countless in number, melting with ripeness, soft, full to bursting; and the birds darted among them like sun-flashes. Now, Shibli Bagarag thought, “This is a wondrous tree! *Wullahy!* there is nought like it save the tree in the hall of the Prophet in Paradise, feeding the faithful!” As he regarded it he heard his name spoken in the hall, and turning he beheld seven youths in royal garments, that were like the youths he had feasted with, and yet unlike them, pale, and stern in their manners, their courtesy as the courtesy of kings. They said, “Sit with us and eat the morning’s meal, O our guest!”
+So he sat with them under the low branches of the tree; and they whistled the tune of one bird and of another bird, and of another, and lo! those different birds flew down with golden baskets hanging from their bills, and in the baskets fruits and viands and sweetmeats, and cool drinks. And Shibli Bagarag ate from the baskets of the birds, watching the action of the seven youths and the difference that was in them. He sought to make them recognise him and acknowledge their carouse of the evening that was past, but they stared at him strangely and seemed offended at the allusion, neither would they hear mention of the Sword of his seeking. Presently, one of the youths stood upon his feet and cried, “The time for kings to sit in judgement!”
+And the youths arose and led Shibli Bagarag to a hall of ebony, and seated him on the upper seat, themselves standing about him; and lo! asses and monkeys came before him, complaining of the injustice of men and their fellows, in brays and bellows and hoots. Now, at the sight of them again Shibli Bagarag was enraged, and he said to the youths, “How! do ye not mock me, O masters of Aklis!”
+
+===Chinese===
+
+随后奴仆们引着他穿过间间偏殿，跨过重重露台，直至来到一座宏伟的大殿；大殿比他所见过的任何殿堂更为高大宽敞，两端设有喷泉，正中伫立着一株枝桠舒展、通体纯金铸就的巨树，挂满了黄金铸成的叶片；金叶间栖息着生有金羽的神鸟，结满了四时各色的鲜果——垂挂的葡萄、芬芳扑鼻的木瓜、鲜红如血的石榴、杏子、泛着青红两色的苹果、饱满粘稠的蜜枣、油润的开心果，以及鲜桃、枸橼、甜橙、李子与无花果。果实累累数不胜数，熟得几欲融化，饱满欲裂；神鸟穿梭其间，宛如道道烈日闪光。希布利·巴加拉格暗想：“这端的是一株奇树！凭安拉起誓（Wullahy）！除却先知在乐园大殿中赐予信徒食粮的神树，世间绝无任何事物堪与之媲美！”正当他凝神观瞧之际，大殿中传来了呼唤他名讳的声音，他转过身，只见七位身着王族华服的青年伫立在眼前，容貌宛如昨夜同他痛饮的青年，神态却判若两人，面色惨白、神情冷峻，举手投足间带着帝王般的威仪。他们说道：“请与我们同坐，共进晨馔，尊贵的客人！”
+于是他随他们在巨树低垂的枝桠下落座；他们分别吹出口哨模仿不同神鸟的鸣声，看哪！那些神鸟嘴里衔着黄金花篮纷纷飞落而下，篮中盛满了鲜果、佳肴、甜点与清凉饮品。希布利·巴加拉格自鸟篮中取食，暗暗打量着七位青年的一举一动及其异样神态。他试图让他们忆起昨夜通宵狂欢的情景，他们却带着陌生的目光冷冷注视着他，似乎对他的旧事重提颇为不悦，更不愿听他提及求取神剑之事。不多时，一名青年霍然起身高呼道：“诸王临朝断案的时辰已到！”
+青年们当即起身，引着希布利·巴加拉格步入一座乌木大殿（hall of ebony），奉他坐上首席宝座，他们自己则肃立周遭；瞧啊！群驴与众猴纷纷来到殿前，伴随着阵阵嘶鸣、怪叫与啼声，向他控诉人类与同类的种种不公。希布利·巴加拉格再度目睹这群生灵，不由得勃然大怒，对青年们喝道：“怎么！你们莫不是在戏弄我不成，阿克利斯的主人们！”
+
+===Original===
+
+But they said only, “The burden of his crown is for the King.”
+He cooled, thinking, “I will use a spell.” So he touched the lips of an animal with the waters of Paravid, and the animal prated volubly in our language of the kick this ass had given him, and the jibe of that monkey, and of his desire of litigation with such and such a beast for pasture; and the others when they spake had the same complaints to make. Shibli Bagarag listened to them gravely, and it was revealed to him that he who ruleth over men hath a labour and duties of hearing and judging and dispensing judgement similar to those of him who ruleth over apes and asses. Then said he, “O youths, my princes! methinks the sitting in this seat giveth a key to secret sources of wisdom; and I see what it is, the glory and the exaltation coveted by men.” Now, he took from the asses and the monkeys one, and said to it, “Be my chief Vizier,” and to another, “Be my Chamberlain!” and to another, “Be my Treasurer!” and so on, till a dispute arose between the animals, and jealousy of each other was visible in their glances, and they appealed to him clamorously. So he said, “What am I to ye?”
+They answered, “Our King!”
+And he said, “How so?”
+They answered, “By the crowning of the brides of Aklis.”
+Then he said, “What be ye, O my subjects?”
+They answered, “Men that were searchers of the Sword and plunged into the tank of temptation.”
+And he said, “How that?”
+They answered, “By the lures of vanity, the blinding of ambition, and tasting the gall of the Roc.”
+So Shibli Bagarag leaned to the seven youths, saying, “O my princes, but for not tasting the gall of the Roc I might be as one of these. *Wullahy!* I the King am warned by base creatures.” Then he said to the animals, “Have ye still a longing for the crown?”
+And they cried, all of them, “O light of the astonished Earth, we care for nought other than it.”
+So he said, “And is it known to ye how to dispossess the wearer of his burden?”
+They answered, “By a touch of the gall of the Roc on his forehead.”
+Then he lifted his arms, crying, “Hie out of my presence! and whoso of ye fetcheth a drop of the gall, with that one will I exchange the crown.”
+
+===Chinese===
+
+他们却只是淡淡应道：“王冠之重，唯王者自担。”
+他按捺下怒火，心想：“我且施展法宝。”于是他以帕拉维德（Paravid）泉水轻触一只牲畜的嘴唇，那牲畜顿时用我们通晓的语言滔滔不绝地告状，控诉这头驴踢了它一脚，那只猴子嘲弄了它，以及它渴望同某头牲畜争夺草场牧地打官司；其余牲畜开口说话时，抱怨的内容亦是大同小异。希布利·巴加拉格面色凝重地倾听着，心中忽然顿悟：统治凡人者所承受的倾听、审断与裁决诸般劳苦与重责，竟同统治猿猴与蠢驴别无二致。于是他道：“诸位青年王子！我发觉端坐此位竟能开启洞悉隐秘智慧的法门；我已然看清了凡人梦寐以求的荣光与显赫究竟是何物。”随后他从驴群与猴群中挑选了一只，说道：“你便做我的宰相（chief Vizier），”又对另一只道：“你便做我的宫务大臣（Chamberlain）！”对又一只道：“你便做我的掌库大臣（Treasurer）！”如此这般逐一封赏，直至牲畜之间爆发了激烈的争端，彼此眼中流露出嫉妒的凶光，吵吵嚷嚷向他哭诉申冤。于是他问道：“在你们眼中，我是何人？”
+它们齐声答道：“我们的国王！”
+他问：“因何为王？”
+它们答道：“因阿克利斯的新娘们为您加冕。”
+他又问：“我的臣民们啊，你们原本是何人？”
+它们答道：“我们曾是求索神剑的凡人，却跌入了诱惑的深潭。”
+他问：“此话怎讲？”
+它们答道：“因贪恋虚荣的诱惑，因野心蒙蔽了双眼，并尝到了大鹏鸟的苦胆（the gall of the Roc）。”
+希布利·巴加拉格转向那七位青年，叹道：“诸位王子，若非我未曾尝过大鹏鸟的苦胆，恐怕我如今亦沦为了它们的一员。凭安拉起誓（Wullahy）！我这堂堂君王竟受了卑微牲畜的当头棒喝。”随后他对牲畜们说道：“你们心中可还渴望这顶王冠？”
+它们齐声高呼道：“惊叹大地的明灯啊，除却王冠，我们一无所求。”
+他问道：“你们可知晓该如何为头戴王冠者卸下这重负？”
+它们答道：“只需以一滴大鹏鸟的苦胆轻触其额头便可。”
+他当即高举双臂喊道：“速速从我眼前退下！你们当中无论何人取来一滴大鹏鸟苦胆，我便将这顶王冠与它交换！”
+
+===Original===
+
+At these words some moved hastily, but the most faltered, as doubting and incredulous that he would propose such an exchange; and one, an old monkey, sat down and crossed his legs, and made a study of Shibli Bagarag, as of a sovereign that held forth a deceiving bargain. But he cried again, “Hie and haste! as my head is now cased I think it not the honoured part.”
+Then the old monkey arose with a puzzled look, half scornful, and made for the door slowly, turning his head toward Shibli Bagarag betweenwhiles as he went, and scratching his lower limbs with the mute reflectiveness of age and extreme caution.
+Now, when they were gone, Shibli Bagarag looked in the eyes of the seven youths, and saw they were content with him, and his countenance was brightened with approval. So he descended from his seat, and went with them from the hall of ebony to a court where horses were waiting saddled, and slaves with hawks on their wrists stood in readiness; and they mounted each a horse, but he loitered. The seven youths divined his feeling, and cried impatiently, “Come! no lingering in Aklis!” So he mounted likewise, and they emerged from the palace, and entered the hills that glowed under the copper sun, and started a milk-white antelope with ruby spots, and chased it from its cover over the sand-hills, a hawk being let loose to worry it and distress its timid beaming eyes. When the creature was quite overcome, one of the youths struck his heel into his horse’s side and flung a noose over the head of the quarry, and drew it with them, gently petting it the way home to the palace. At the gates of the palace it was released, and lo! it went up the steps, and passed through the halls as one familiar with them. Now, when they were all assembled in the anteroom of the hall, where Shibli Bagarag had first seen the seven youths, sons of Aklis, in their jollity, one of them said to the Antelope, “We have need of thee to speak a word with Aklis, O our sister!”
+So the same youth requested the use of the phial of Paravid, and Shibli Bagarag applied it carefully, tenderly, to the mouth of the Antelope. Then the Antelope spake in a silver-ringing voice, saying, “What is it, O my brothers?”
+
+===Chinese===
+
+听闻此言，有几只牲畜仓皇行动起来，但绝大多数却犹豫不决，满腹狐疑，难以置信他竟会提出这等交换；其中一只老猴盘腿坐下，打量着希布利·巴加拉格，仿佛在审视一位开出骗人空头支票的君王。他再次高呼道：“快去快回！我如今头戴此物，根本算不得什么荣耀！”
+老猴这才带着半是困惑、半是轻蔑的神色缓缓站起，慢吞吞朝殿门走去，其间不住回头打量希布利·巴加拉格，带着老态龙钟的沉默沉思与极度戒备搔抓着下肢。
+待群兽退尽，希布利·巴加拉格凝视着七位青年的双眸，见他们眼中皆流露出欣许之色，他的面容也因得到认可而容光焕发。于是他走下宝座，随他们离开乌木大殿，来到一座备好鞍辔骏马的庭院，手架猎鹰的奴仆早已在一旁恭候；青年们各自翻身上马，他却迟疑不决。七位青年看穿了他的心思，不耐烦地催促道：“快来！阿克利斯不容徘徊迟疑！”于是他也翻身上马，众人策马奔出宫殿，步入在铜色烈日下灼灼生辉的群山，惊起了一头缀满红宝石斑点的乳白羚羊（milk-white antelope with ruby spots），一路将它从藏身处撵过座座沙丘，放飞猎鹰纠缠抓挠它，令那双胆怯明亮的眸子惊恐万状。待那生灵力竭不支之际，一名青年策马加速，将套索准确抛在猎物的头上，将它牵引带回，一路上轻柔抚慰着它返回宫殿。在宫殿大门前，羚羊被松开绳索，瞧啊！它熟门熟路地踏上台阶，穿过座座殿堂，宛若故地重游。当众人齐聚在希布利·巴加拉格初见阿克利斯七子欢宴的大殿前厅时，一名青年对羚羊说道：“我们需要你出面同父亲阿克利斯说句话，我们的妹妹啊！”
+随后这名青年请求借用帕拉维德药瓶，希布利·巴加拉格小心翼翼、极尽轻柔地将药水滴在羚羊唇边。羚羊随即以清脆悦耳如银铃般的声音开口道：“兄长们，有何要事？”
+
+===Original===
+
+They answered, “Thou knowest we dare not attempt interchange of speech with Aklis, seeing that we disobeyed him in visiting the kingdoms of the Earth: so it is for thee to question him as to the object of this youth, and it is the Shaving of Shagpat.”
+So she said, “ ’Tis well; I wot of it.”
+Then she advanced to the curtain concealing the abyss of the Roc and the bridge of its eggs, and went behind it. There was a pause, and they heard her say presently in a grave voice, toned with reverence, “How is it, O our father? is it a good thing that thy Sword be in use at this season?”
+And they heard the Voice answer from a depth, “ ’Twere well it rust not!”
+They heard her say, “O our father Aklis, and we wish to know if be held in favour by thee, and thou sanction it with thy Sword.”
+And they heard the Voice answer, “The Shaving of Shagpat is my Sword alone equal to, and he that shaveth him performeth a service to mankind ranking next my vanquishing of the Roc.”
+Then they heard her say, “And it is thy will we teach him the mysteries of the Sword, and that which may be done with it?”
+And they heard the Voice answer, “Even so!”
+After that the Voice was still, and soon the Antelope returned from behind the curtain, and the youths caressed her with brotherly caresses, and took a circle of hands about her, and so moved to the great hall of the gorgeous Tree, and fed her from the branches. Now, while they were there, Shibli Bagarag advanced to the Antelope, and knelt at her feet, and said, “O Princess of Aklis, surely I am betrothed to one constant as a fixed star, and brighter; a mistress of magic, and innocent as the bleating lamb; and she is now on a pillar, chained there, in the midst of the white wrathful sea, wailing for me to deliver her with this Sword of my seeking. So, now, I pray thee help me to the Sword swiftly, that I may deliver her.”
+The youths, her brothers, clamoured and interposed, saying, “Take thy shape ere that, O Gulrevaz, our sister!”
+But she cried, “He is betrothed! not till he graspeth the Sword. Tell him, the youth, our conditions, and for what exchange the Sword is yielded.”
+And they said, “The conditions are, thou part with thy spells, all of them, O youth!”
+And he said, “There is no condition harsh that exchangeth the Sword; O ye Seven, I agree!”
+Then she said, “ ’Tis well! nobility is in the soul of this youth.
+
+===Chinese===
+
+他们答道：“你深知我们因当年违抗父命私自巡游人间王国，不敢擅自同阿克利斯搭话；因此须由你出面，向他请示这少年的宏愿——亦即剃度沙格帕特（the Shaving of Shagpat）一事。”
+羚羊道：“甚好；我自理会得。”
+随后她迈步走向遮掩着大鹏鸟深渊与巨蛋之桥的帷幔，隐入其后。良久寂静之后，众人听见她以庄重崇敬的语调轻声问道：“父亲大人，意下如何？在此时节启封您的神剑，可算得上善举？”
+他们听见一个宏亮的声音从幽冥深处应答道：“不教神剑生锈，自是美事！”
+又听她问道：“我们的父亲阿克利斯啊，我们欲知晓此事是否合乎您的心意，您是否准允借出神剑。”
+那声音自深处答道：“剃度沙格帕特唯有我的神剑方能胜任，凡能将他剃光之人，对人间所建之功勋仅次于我当年降伏大鹏鸟之伟绩。”
+接着又听她问道：“那么您是否准允我们传授他神剑的奥秘与驱使之法？”
+那声音答道：“正合我意！”
+此后那声音便沉寂下去，不多时羚羊自帷幔后步出，青年们以手足之情爱怜地抚摸她，携手将她簇拥在中央，移步来到矗立着黄金巨树的大殿，自树枝上采撷鲜果喂食于她。正当众人置身殿中之际，希布利·巴加拉格走向羚羊，跪拜在她脚下，恳求道：“阿克利斯的公主啊，我已同一位坚定如恒星且比群星更璀璨的女子订下白首之约；她精通巫术，却纯真如咩咩啼鸣的羊羔；此刻她正被铁链锁在怒涛翻滚的惨白大海上的一根石柱上，苦苦哀啼盼我以求索的神剑前去解救。因此，我恳求你速速助我取得神剑，好让我前去搭救于她。”
+身为兄长的青年们纷纷嚷嚷着打断道：“在此之前先变回你的真身吧，我们的妹妹古尔雷瓦兹（Gulrevaz）！”
+她却高呼道：“他已与人订婚！在他握住神剑之前万不可变身。且告知这少年我们的条件，换取神剑须付出何等代价。”
+青年们说道：“条件便是，少年啊，你必须交出你身上的一切护身法宝！”
+希布利·巴加拉格道：“为了换取神剑，绝无苛刻之条件可言；七位王子，我全然应允！”
+羚羊道：“善哉！这少年的灵魂深处自有一番崇高气节。
+
+===Original===
+
+Go before us now to the Cave of Chrysolites, O my brothers.”
+So these departed before, and she in her antelope form followed footing gracefully, and made Shibli Bagarag repeat the story of his betrothal as they went.
+
+===Chinese===
+
+兄长们，如今且引路前往金绿玉洞窟（the Cave of Chrysolites）吧。”
+青年们当即在前方引路，羚羊优雅地踏步紧随其后，一路上命希布利·巴加拉格将他定亲的故事原原本本再细述了一遍。
+
+## The Sword of Aklis / 阿克利斯神剑
+===Original===
+
+Now, when they had made the passage of many halls, built of different woods, filled with divers wonders, they descended a sloping vault, and came to a narrow way in the earth, hung with black, at the end of it a steadfast blaze like a sun, that grew larger as they advanced, and they heard the sea above them. The noise of it, and its plunging and weltering and its pitilessness, struck on the heart of Shibli Bagarag as with a blow, and he cried, “Haste, haste, O Princess! perchance she is even now calling to me with her tongue, and I not aiding her; delayed by the temptation of this crown and the guile of the Brides.”
+She checked him, and said, “In Aklis no haste!” Then she said, “Look!” And lo, fronting them the single blaze became two fires; and drawing nigh, Shibli Bagarag beheld them what they were, angry eyes in the head of a great lion, a model of majesty, and passion was in his mane and power was in his forepaws; so while he lashed his tail as a tempest whippeth the tawny billows at night, and was lifting himself for a roar, she said, “A hair of Garraveen, and touch him with it!”
+Shibli Bagarag pushed up his sleeve and broke one of the three sapphire hairs and stepped forward to the lion, holding in his right hand the hair of vivid light. The lion crouched, and was in the vigour of the spring when that hair touched him, and he trembled, tumbling on his knees and letting the twain pass. So they advanced beyond him, and lo! the Cave of Chrysolites irradiate with beams, breaks of brilliance, confluences of lively hues, restless rays, meeting, vanishing, flooding splendours, now scattered in dazzling joints and spars, now uniting in momentary disks of radiance. In the centre of the cave glowed a furnace, and round it he distinguished the seven youths, swarthier and sterner than before, dark sweat standing on the brows of each. Their words were brief, and they wore each a terrible frown, saying to him, without further salutation, “Thrust in the flame of this furnace thy right wrist.”
+At the same moment, the Antelope said in his ear, “Do thou their bidding, and be not backward! In Aklis fear is ruin, and hesitation a destroyer.”
+He fixed his mind on the devotedness of Noorna, and held his nether lip tightly between his teeth, and thrust his right wrist in the flame of the furnace.
+
+===Chinese===
+
+穿过许多以不同名木建造、陈列着诸般奇珍的大殿之后，他们顺着一座倾斜的地窖拾级而下，来到地下的一条幽窄地道，两侧悬挂着黑幔，在地道尽头闪烁着一团如烈日般恒久炽烈的强光，随着他们举步向前，强光越来越大，上方传来了茫茫大涨的浪涛声。狂暴的大海奔涌轰鸣，巨浪翻腾倾泻，那冷酷无情的回响如重锤般狠狠砸在希布利·巴加拉格（Shibli Bagarag）的心头，他失声喊道：“快，快些，公主！也许她此刻正呼唤着我的名字，而我却未能施以援手；全怪我被那顶王冠的诱惑与新娘们的诡计所耽搁。”
+她拦住他道：“身在阿克利斯（Aklis），切莫急躁！”随后她道：“瞧！”看哪，面对着他们的一团强光骤然化作了两道烈火；走近一看，希布利·巴加拉格方才看清那究竟是何物——那分明是一头身形巍峨、王者威仪具足的雄狮头顶愤怒燃烧的双目，它的鬃毛散发着狂暴的野性，前爪蕴含着惊人的神力；正当它如暴风雨在子夜鞭笞黄褐浪涛般狂暴抽甩尾巴、挺身准备发出震天咆哮之际，羚羊低语道：“加拉文（Garraveen）的鬃毛，速用它轻触雄狮！”
+希布利·巴加拉格卷起衣袖，扯下三根蓝宝石鬃毛中的一根，跨步走上前去，右手紧握着那根散发着夺目强光的发丝。雄狮伏低身躯，正处于纵身飞扑的猛烈蓄势之中，然而就在发丝触及它的一刹那，它浑身颤抖起来，双膝跪跌在地，任由二人从容通过。他们从它身旁穿过，瞧啊！金绿玉洞窟（the Cave of Chrysolites）内万道神光四射，明艳的光芒交相辉映，绚丽的色彩汇流奔涌，变幻不定的光束相聚、消逝，倾泻下无尽的光华，时而如耀眼的棱角与晶石般四散碎裂，时而又聚合成转瞬即逝的光轮。在洞窟中央燃烧着一座熔炉，在熔炉周遭，他认出了那七位青年（seven youths），神色比先前更为黝黑冷峻，每人额头上皆凝结着沉重的汗珠。他们言语简短，每人皆紧蹙着令人不寒而栗的眉头，连一句招呼也未打，便对他说：“将你的右手腕伸入这熔炉的烈火之中。”
+就在这一刻，羚羊在他耳畔低语道：“照他们说的去做，休要退缩！在阿克利斯，恐惧便是毁灭，迟疑便会丧命。”
+他心念努尔娜的坚贞挚爱，下唇死死咬在牙齿之间，毅然将右手腕伸入了熔炉的烈焰之中。
+
+===Original===
+
+The wrist reddened, and became transparent with heat, but he felt no pain, only that his whole arm was thrice its natural weight. Then the flame of the furnace fell, and the seven youths made him kneel by a brook of golden waters and dip his forehead up to his eyes in the waters. Then they took him to the other side of the cave, and his sight was strengthened to mark the glory of the Sword, where it hung in slings, a little way from the wall, outshining the lights of the cave, and throwing them back with its superior force and steadfastness of lustre. Lo! the length of it was as the length of crimson across the sea when the sun is sideways on the wave, and it seemed full a mile long, the whole blade sheening like an arrested lightning from the end to the hilt; the hilt two large live serpents twined together, with eyes like sombre jewels, and sparkling spotted skins, points of fire in their folds, and reflections of the emerald and topaz and ruby stones, studded in the bloodstained haft. Then the seven young men, sons of Aklis, said to Shibli Bagarag, “Surrender the Lily!” And when he had given into their hands the Lily, they said, “Grasp the handle of the Sword!”
+Now, he beheld the Sword and the ripples of violet heat that were breathing down it, and those two venomous serpents twined together, and the size of it, its ponderousness; and to essay lifting it appeared to him a madness, but he concealed his thought, and, setting his soul on the safety of Noorna, went forward to it boldly, and piercing his right arm between the twists of the serpents, grasped the jewelled haft. Surely, the Sword moved from the slings as if a giant had swayed it! But what amazed him was the marvel of the blade, for its sharpness was such that nothing stood in its way, and it slipped through everything as we pass through still water, the stone columns, blocks of granite by the walls, the walls of earth, and the thick solidity of the ground beneath his feet. They bade him say to the Sword, “Sleep!” and it was no longer than a knife in the girdle. Likewise, they bade him hiss on the heads of the serpents, and say, “Wake!” and while he held it lengthwise it shot lengthening out. Then they bade him hold in one hand the sapphire hair that conquered the lion, and with the edge of the Sword touch one point of it.
+
+===Chinese===
+
+他的手腕被烈火烧得通红，变得晶莹透明，但他却感觉不到一丝疼痛，唯觉得整条右臂沉重了三倍（thrice its natural weight）。随后熔炉的烈火骤然熄灭，七位青年让他跪倒在一条流淌着金色泉水的小溪旁，将额头浸入泉水之中直至没及双眼。随后他们将他引至洞窟的另一侧，他的目力大增，足以直视神剑的万道华光；只见神剑悬挂在离石壁不远处的吊索之上，压倒了洞中所有的光芒，以其无匹的威能与恒久不灭的灿烂将洞中的强光尽数逼退。看哪！神剑之长，恰似夕阳斜照波涛之际横贯海面的道道赤霞，足有整整一里（full a mile long）之遥，整柄剑身从剑尖到剑柄皆如被生生定格的雷霆霹雳般流光溢彩；剑柄由两条缠绕交织的活蛇铸成，蛇眸如阴郁的宝石，覆满斑斓发光的鳞皮，层层盘绕间隐现点点火星，剑柄的血痕之间镶嵌着祖母绿、黄玉与红宝石，折射出万千光华。阿克利斯的七位年轻之子对希布利·巴加拉格说道：“交出百合！”待他将妙光百合递入他们手中，他们便道：“握住神剑的剑柄！”
+此时，他凝视着神剑与剑身上缓缓流淌呼吸的层层紫焰，望着两条缠绕的毒蛇与那惊人的尺寸与沉重；试图将它举起在他看来简直是疯了，但他掩饰住心中的惊惶，将全副心神寄托在努尔娜的安危之上，毅然大步上前，右手穿过交缠的双蛇之间，死死握住了镶满宝石的剑柄。瞧啊，神剑从吊索上应手而起，仿佛由一位顶天立地的巨人挥动一般！然而令他惊叹莫名的乃是剑刃的神异，其锋利程度天地间无物可挡，无论石柱、墙边的花岗岩巨石、泥土的岩壁，抑或脚下坚实的厚重大地，剑刃皆一掠而过，恰若穿行在平静的水流之中。他们命他向神剑念诵：“入眠！”神剑顿时缩短得如插在腰带上的一把小刀。随后他们又命他向着蛇头吹出嘶嘶之声，念诵：“苏醒！”当他平端长剑之际，剑刃顿时破空疾射延伸开来。接着他们命他单手握住降伏雄狮的那根蓝宝石鬃毛，以剑锋轻触其尖端。
+
+===Original===
+
+So he did that, and it split in half, and the two halves he also split; and he split those four, and those eight, till the hairs were thin as light and not distinguishable from it. When Shibli Bagarag saw the power of the Sword, he exulted and cried, “Praise be to the science of them that forecast events and the haps of life!” Now, in the meantime he marked the youths take those hairs of Garraveen that he had split, and tie them round the neck of the Antelope, and empty the contents of the phial down her throat; and they put the bulb of the Lily, that was a heart, in her mouth, and she swallowed it till the flower covered her face. Then they took each a handful of the golden waters of the brook flowing through the cave, and flung the waters over her, exclaiming, “By the three spells that have power in Aklis, and by which these waters are a blessing!”
+In the passing of a flash she took her shape, and was a damsel taller than the tallest of them that descend from the mountains, a vision of loveliness, with queenly brows, closed red lips, and large full black eyes; her hair black, and on it a net of amber strung with pearls. To look upon her was to feel the tyranny of love, love’s pangs of alarm and hope and anguish; and she was dressed in a dress of white silk, threaded with gold and sapphire, showing in shadowy beams her rounded figure and the stateliness that was hers. So she ran to her brothers and embraced them, calling them by their names, catching their hands, caressing them as one that had been long parted from them. Then, seeing Shibli Bagarag as he stood transfixed with the javelins of loveliness that flew from her on all sides, she cried: “What, O Master of the Event! halt thou nought for the Sword but to gaze before thee in silliness?”
+Then he said, “O rare in beauty! marvel of Aklis and the world! surely the paradise of eyes is thy figure and the glory of thy face!”
+But she shouted, “To work with the Sword! Shame on thee! is there not one, a bright one, a miracle in faithfulness, that awaiteth thy rescue on the pillar?”
+And she repeated the praises he had spoken of Noorna bin Noorka, his betrothed. Then he grasped the Sword firmly, remembering the love of Noorna, and crying, “Lead me from this, O ye sons of Aklis, and thou, Princess Gulrevaz, lead me, that I may come to her.”
+So they said, “Follow us!”
+
+===Chinese===
+
+他依言而行，发丝顿时被一剖为二，两半随即又被剖成四份；剖成四根、八根，直至发丝细如光线，同光芒融为一体无法分辨。希布利·巴加拉格目睹神剑的神威，喜不自胜高呼道：“赞美洞悉天机与人世吉凶的大学问！”此时此刻，他望见青年们取来被他劈开的加拉文鬃毛，紧紧系在羚羊的脖颈上，并将药瓶中的药水尽数倒入口中喂它服下；他们又将那朵百合的心脏球茎放入它口中，羚羊将球茎吞入腹中，直至整朵花覆盖住了它的面庞。随后每位青年从流经洞窟的小溪中捧起一捧金色泉水，洒在它的身上，齐声高呼道：“凭在阿克利斯具有无上神威的三大法宝，凭赋予这溪水以庇佑的神力！”
+转瞬之间，羚羊褪去了原形，化作了一位身姿比自崇山峻岭款款走下的最婀娜少女更为修长的高挑佳人，宛若绝色仙影，生就一双女王般的娥眉、微闭的朱唇与深邃的大黑眸；乌黑的秀发上罩着缀满珍珠的琥珀发网。凝视于她，便能感受到情爱的霸道统治，尝尽情爱中惊悸、希冀与痛苦的煎熬；她身披织有金丝与蓝宝石的洁白丝裙，在若隐若现的光芒中显露出丰腴玲珑的身段与天生的雍容气度。她奔向自己的兄长们，一一拥抱呼唤他们的名字，执起他们的手，如久别重逢之人般温存相抚。随后，见希布利·巴加拉格被她周身散发出的万千绝美箭矢射得呆若木鸡，她高声喊道：“怎么，命定大事的主宰（Master of the Event）！难道你手握神剑，就只会傻愣愣呆立在原地吗？”
+他这才说道：“罕见的倾城绝色啊！阿克利斯与世间的旷世奇观！你的身段与娇颜的荣光，真乃凡人双眼的极乐之境！”
+她却厉声呵斥道：“还不快去驱使神剑成就大业！你真不害臊！难道在那孤绝石柱之上，没有一位坚贞不渝的奇女子正苦苦等候着你的营救吗？”
+她将他昔日赞美未婚妻努尔卡之子努尔娜（Noorna bin Noorka）的言辞原原本本复述了一遍。想起努尔娜的深情，希布利·巴加拉格紧紧握住神剑，高呼道：“快引我离开此地，阿克利斯的诸子啊，古尔雷瓦兹公主（Princess Gulrevaz），快引我去她身旁吧。”
+他们齐声道：“随我们来！”
+
+===Original===
+
+and he sheathed the Sword in his girdle with the word “Sleep!” and followed them, his heart beating violently.
+
+===Chinese===
+
+他口诵“入眠！”，将神剑收入腰带之中，按捺着狂跳的心口紧紧跟随在他们身后。
 
 ## Koorookh / 库鲁克
 ===Original===
@@ -3662,280 +5548,70 @@ As they advanced to Abarak, there was a clamour in the halls behind, that gather
 
 正当他们迈步迎向阿巴拉克之际，身后的大殿中骤然爆发出一阵喧嚣嘈杂，喧声如山洪暴发般汇聚轰鸣、由远及近；转瞬间，这位伟业之主只觉额前被一根毛茸茸的手指狠狠戳了一下，随即泛起一阵灼痛，死死扣在他头顶的那顶王冠颓然滚落；王冠委实正好不偏不倚落在了那只年迈猕猴的头顶——正是那只谨慎精明、曾细致打量研读希布利·巴加拉格的老猴。那只老猴随即神气活现、傲慢蔑视地迈步离开；阿巴拉克高声喊道：“伟业之主啊！留在那处守卫第七根巨柱的关隘，当真强过沦为这等猴类千万倍！哇！神剑的耀光灼痛了它们，瞧它们吓得抱头鼠窜！”
 
-## The Betrothal / 订婚
+## The Veiled Figure / 蒙面人
 ===Original===
 
-Now, when Shibli Bagarag had ceased speaking, the Vizier smiled gravely, and shook his beard with satisfaction, and said to the Eclipser of Reason, “What opinest thou of this nephew of the barber, O Noorna bin Noorka?”
-She answered, “O Feshnavat, my father, truly I am content with the bargain of my betrothal. He, *wullahy*, is a fair youth of flowing speech.” Then she said, “Ask thou him what he opineth of me, his betrothed?”
-So the Vizier put that interrogation to Shibli Bagarag, and the youth was in perplexity; thinking, “Is it possible to be joyful in the embrace of one that hath brought thwackings upon us, serious blows?” Thinking, “Yet hath she, when the mood cometh, kindly looks; and I marked her eye dwelling on me admiringly!” And he thought, “Mayhap she that groweth younger and counteth nature backwards, hath a history that would affect me; or, it may be, my kisses﻿—wah! I like not to give them, and it is said,
-
-> “ ‘Love is wither’d by the withered lip’;
-
-“and that,
-
-> “ ‘On bones become too prominent he’ll trip.’
-
-“Yet put the case, that my kisses﻿—I shower them not, Allah the All-Seeing is my witness! and they be given daintily as ’twere to the leaf of a nettle, or over-hot pilau. Yet haply kisses repeated might restore her to a bloom, and it is certain youth is somehow stolen from her, if the Vizier Feshnavat went before her, and his blood be her blood; and he is powerful, she wise. I’ll decide to act the part of a rejoicer, and express of her opinions honeyed to the soul of that sex.”
-Now, while he was thus debating he hung his head, and the Vizier awaited his response, knitting his brows angrily at the delay, and at the last he cried, “What! no answer? how’s this? Shall thy like dare hold debate when questioned of my like? And is my daughter Noorna bin Noorka, thinkest thou, a slave-girl in the market﻿—thou haggling at her price, O thou nephew of the barber?”
-So Shibli Bagarag exclaimed, “O exalted one, bestower of the bride! surely I debated with myself but for appropriate terms; and I delayed to select the metre of the verse fitting my thoughts of her, and my wondrous good fortune, and the honour done me.”
-Then the Vizier, “Let us hear: we listen.”
-And Shibli Bagarag was advised to deal with illustrations in his dilemma, byways of expression, and spake in extemporaneous verse, and with a full voice:
+Verily there was lightning in Aklis as Shibli Bagarag flashed the Sword over the clamouring beasts: the shape of the great palace stood forth vividly, and a wide illumination struck up the streams, and gilded the large hanging leaves, and drew the hills glimmeringly together, and scattered fires on the flat faces of the rocks. Then the seven youths said quickly, “Away! out of Aklis, O Master of the Event! from city to city of Earth this light is visible, and men will know that Fate is in travail, and an Event preparing for them, and Shagpat will be warned by the portent; wherefore lose not the happy point of time on which thy star is manifest.” And they cried again, “Away! out of Aklis!” with gestures of impatience, urging his departure.
+Then said he, “O youths, Sons of Aklis, it is written that gratitude is the poor man’s mine of wealth, and the rich man’s flower of beauty; and I have but that to give ye for all this aid and friendliness of yours.”
+But they exclaimed, “No aid or friendliness in Aklis! By the gall of the Roc! it is well for thee thou camest armed with potent spells, and hadst one to advise and inspirit thee, or thou wouldst have stayed here to people Aklis, and grazed in a strange shape.”
+Now, the seven waxed in impatience, and he laid their hands upon his head and moved from them with Abarak, to where in the dusk the elephant that had brought them stood. Then the elephant kneeled and took the twain upon his back, and bore them across the dark land to that reach of the river where the boat was moored in readiness. They entered the boat silently among its drapery of lotuses, and the Veiled Figure ferried them over the stream that rippled not with their motion. As they were crossing, desire to know that Veiled Figure counselled Shibli Bagarag evilly to draw the Sword again, and flash it, so that the veil became transparent. Then, when Abarak turned to him for the reason of the flashing of the Sword, he beheld the eyes of the youth fixed in horror, glaring as at sights beyond the tomb.
 
 ===Chinese===
 
-待希布利·巴加拉格言毕，维齐尔庄重地微微一笑，满面欣慰地抚了抚胡须，对“掩理智者”（Eclipser of Reason）说道：“努尔卡之子努尔娜（Noorna bin Noorka）啊，你对这理发师的侄儿意下如何？”
-她答道：“我的父亲费什纳瓦特啊，我对这桩订婚的约定委实十分满意。指安拉起誓（wullahy），他确是个一表人才、口若悬河的后生。”随后她又道：“你且问问他，对我这位未婚妻作何感想？”
-于是维齐尔便将此言转问希布利·巴加拉格，这少年郎心中不由犯了难；暗忖：“与一个招致我们遭受顿顿棒喝痛击、狠命皮肉之苦的女子相拥，世间真有人能欢喜得起来吗？”转念又想：“然而她心绪转佳之时，神态倒也和蔼可亲；方才我还察觉她眼波流转，满含赞许地凝注着我！”他又思量：“莫非这能返老还童、倒转造化规律之人，当真身负教我动容的隐秘身世？又或者，我的亲吻——哇！我实在不情愿献吻，正如古语所云：
-
-> ‘枯槁之唇凋零爱意’；
-
-又云：
-
-> ‘瘦骨嶙峋终教情郎绊跤。’
-
-“退一步讲，我的亲吻——洞察一切的安拉在上，我绝不会如雨点般滥施！至多蜻蜓点水般碰一碰，好似轻触荨麻叶子，或是刚出锅滚烫的手抓饭（pilau）。不过倘若多吻几次，或许当真能教她重现昔日娇颜；既然维齐尔费什纳瓦特是她的生身之父，其骨血脉脉相承，她的青春定是遭人暗中窃夺；且他权倾朝野，她又智谋无双。我且佯作欣喜若狂之态，吐露出教妇道人家心花怒放的甜言蜜语便是。”
-正当他这般暗自盘算之际，他垂首不语，维齐尔等候他的作答，见他迟迟不语，怒容渐起、眉头紧锁，终于按捺不住喝道：“怎么！毫无作答？成何体统！似你这等微末之流，面对老夫的垂询竟敢迟疑盘算？难道你以为小女努尔卡之子努尔娜是集市上的待售女奴——由得你在这处讨价还价不成，你这理发师的侄儿？”
-希布利·巴加拉格急忙分辩道：“尊贵的大人，赐婚的恩主啊！草民方才只是在心中苦思恰当贴切的辞藻；草民迟疑，全因在推敲最合衬的诗歌韵律，以抒发我对她的由衷仰慕、草民的滔天洪福，以及承蒙垂青的莫大荣宠。”
-维齐尔便道：“那便道来：老夫洗耳恭听。”
-希布利·巴加拉格在两难困境之中急中生智，决定借用喻意与隐晦曲折之辞，朗声即兴赋诗道：
+委实如此，当希布利·巴加拉格（Shibli Bagarag）在那群喧嚣咆哮的禽兽头顶挥动宝剑之时，阿克利斯（Aklis）境内闪现出道道雷霆电光：巍峨的宏伟宫殿赫然耸立显形，大片光华掠过溪流，为低垂舒展的阔叶镀上一层金辉，令群山在幽微闪烁中聚拢相连，更将如火烈焰洒向一块块平整如砥的岩石。随即，那七名青年急促地喊道：“快走！速速离开阿克利斯，命定之人啊！这道光芒已照彻人间的座座城邑，世人皆已知晓命运正在孕育翻天巨变，大事将临；而沙格帕特（Shagpat）亦必被这异象所惊觉。因此万勿错失你命星显照的吉祥良机！”他们做出急不可耐的手势，一再催促他启程，齐声高呼：“快走！速速离开阿克利斯！”
+希布利·巴加拉格于是道：“阿克利斯之子（Sons of Aklis）啊，青年们，古训有云：感恩乃穷人的无尽宝藏，亦是富人的娇艳繁花；面对你们这般倾力相助与善意，在下唯有以这满腔感激相报。”
+不料他们却嚷道：“阿克利斯哪有什么相助与善意！凭大鹏鸟（Roc）的苦胆起誓！全仗着你来时身怀无上法咒，又有人从旁提点、为你振作精神，否则你早就留在这儿充实阿克利斯的人口，化作异类禽兽低头吃草去啦。”
+此时，这七人愈发显得焦躁不安。青年将他们的双手按在自己头上以示敬意，便同阿巴拉克（Abarak）一道离开他们，走向暮色中先前载他们前来的那头巨象驻足之处。巨象跪下身子，将二人驮在背上，载着他们穿过昏暗幽深的原野，直抵那段早已系泊着小舟的河湾。他们悄然步入掩映在垂垂莲花丛中的小舟，那位蒙面人（Veiled Figure）便摇橹摆渡，载着二人渡过那水面甚至不起一丝波澜的河流。行渡之际，急欲探究蒙面人真面目的念头诱使希布利·巴加拉格行了不义之举——他再度拔出宝剑，让剑刃金光一闪，那面纱瞬间化作半透明。正当阿巴拉克扭过头来想问明他为何让宝剑发光时，只见那青年的双眼满含惊骇、直勾勾凝固在前方，宛如窥见了幽冥坟冢之外的骇人景象。
 
 ===Original===
 
-> “The pupils of the Sage for living Beauty sought;
-
-And one a Vision clasped, and one a Model wrought.
-
-‘I have it!’ each exclaimed, and rivalry arose:
-
-‘Paint me thy Maid of air!’ ‘Thy Grace of clay disclose.’
-
-‘What! limbs that cannot move!’ ‘What! lips that melt away!’
-
-‘Keep thou thy Maid of air!’ ‘Shroud up thy Grace of clay!’
-
-’Twas thus, contending hot, they went before the Sage,
-
-And knelt at the wise wells of cold ascetic age.
-
-‘The fairest of the twain, O father, thou record:’
-
-He answered, ‘Fairest she who’s likest to her lord.’
-
-Said they, ‘What fairer thing matched with them might prevail?’
-
-The Sage austerely smiled, and said, ‘Yon monkey’s tail.’
-> ’Tis left for after-time his wisdom to declare:
-
-That’s loveliest we best love, and to ourselves compare.
-
-Yet lovelier than all hands shape or fancies build,
-
-The meanest thing of Earth God with his fire hath filled.”
-
-Now, when Shibli Bagarag ceased, Noorna bin Noorka cried, “Enough, O wondrous turner of verse, thou that art honest!” And she laughed loudly, rustling like a bag of shavings, and rolling in her laughter.
-Then said she, “O my betrothed, is not the thing thou wouldst say no other than﻿—
-
-> “ ‘Each to his mind doth the fairest enfold,
-
-For broken long since was Beauty’s mould’;
-
-“and, ‘Thou that art old, withered, I cannot flatter thee, as I can in no way pay compliments to the monkey’s tail of high design; nevertheless the Sage would do thee honour’? So read I thy illustration, O keen of wit! and thou art forgiven its boldness, my betrothed﻿—*Wullahy!* utterly so.”
-Now, the youth was abashed at her discernment, and the kindliness of her manner won him to say:
-
-> “There’s many a flower of sweetness, there’s many a gem of Earth
-
-Would thrill with bliss our being, could we perceive its worth.
-
-O beauteous is creation, in fashion and device!
-
-If I have fail’d to think thee fair, ’tis blindness is my vice.”
-
-And she answered him:
-
-> “I’ve proved thy wit and power of verse,
-
-That is at will diffuse and terse:
-
-Lest thou commence to lie﻿—be dumb!
-
-I am content: the time will come!”
+He said nought, but as the boat’s-head whispered among the reeds and long flowers of the opposite marge, he took Shibli Bagarag by the shoulders and pushed him out of the boat, and leaped out likewise, leading him from the marge forcibly, hurrying him forward from it, he at the heels of the youth propelling him; and crying in out-of-breath voice at intervals, “What sight? what sight?” But the youth was powerless of speech, and when at last he opened his lips, the little man shrank from him, for he laughed as do the insane, a peal of laughter ended by gasps; then a louder peal, presently softer; then a peal that started all the echoes in Aklis. After awhile, as Abarak still cried in his ear, “What sight?” he looked at him with a large eye, saying querulously, “Is it written I shall be pushed by the shoulder through life? And is it in the pursuit of further thwackings?”
+Abarak heeded him not, crying still, “What sight?” and Shibli Bagarag lowered his tone, and jerked his body, pronouncing the name “Rabesqurat!” Then Abarak exclaimed, “ ’Tis as I weened. Oh, fool! to flash the Sword and peer through the veil! Truly, there be few wits will bear that sight!” On a sudden he cried, “No cure but one, and that a sleep in the bosom of the betrothed!”
+Thereupon he hurried the youth yet faster across the dark lawns of Aklis toward the passage of the Seventh Pillar, by which the twain had entered that kingdom. And Shibli Bagarag saw as in a dream the shattered door, shattered by the bar, remembering dimly as a thing distant in years the netting of the Queen, and Noorna chained upon the pillar; he remembered Shagpat even vacantly in his mind, as one sheaf of barley amid other sheaves of the bearded field, so was he overcome by the awfulness of that sight behind the veil of the Veiled Figure!
+As they advanced to the passage, he was aware of an impediment to its entrance, as it had been a wall of stone there; and seeing Abarak enter the passage without let, he kicked hard in front at the invisible obstruction, but there was no coming by. Abarak returned to him, and took his right arm, and raised the sleeve from his wrist, and lo, the two remaining hairs of Garraveen twisted round it in sapphire winds. Cried he, “Oh, the generosity of Gulrevaz! she has left these two hairs that he may accomplish swiftly the destiny marked for him!
 
 ===Chinese===
 
-> “智者门徒苦求人间绝色容颜；
-
-一人拥抱虚幻幻影，一人雕琢泥塑陶件。
-
-‘我得真谛！’二人齐呼，争端遂起连绵：
-
-‘且画出你凌虚仙子！’‘且亮出你黏土姝媛！’
-
-‘荒唐！僵木肢体何能动弹！’‘可笑！融化双唇怎堪留恋！’
-
-‘且守你凌虚仙子！’‘快遮你黏土姝媛！’
-
-如是争执难解，双双拜伏智者座前，
-
-跪求清冷苦修长者之甘泉箴言。
-
-‘二者何者绝美，长者且明断其端：’
-
-智者答曰：‘酷肖其主者，方为绝艳。’
-
-门徒复问：‘若与二者相比，何物更胜一筹？’
-
-智者肃穆冷笑，道：‘那处猕猴之尾。’
-> 遗训留待后世方显明哲真章：
-
-至爱之物即为至美，皆因自照其貌。
-
-然纵倾尽人工巧构与幻思妙想，
-
-大地至微凡物，若蒙真主神火点化，方为无双。”
-
-希布利·巴加拉格刚一念罢，努尔卡之子努尔娜失声大喊道：“好啦，巧舌如簧、实话实说的弄诗郎啊！”她放声大笑起来，笑声沙沙作响犹如一麻袋木刨花被大力晃动，笑得前仰后合。
-随后她说道：“我的未婚夫啊，你言下之意难道不正是——
-
-> ‘人人心中自拥绝代之容，
-
-皆因绝色之模具早碎无踪’；
-
-又道，‘你这容颜枯槁的老妪，我实难违心逢迎，便如我断不敢对玄妙高深的猕猴尾巴赞不绝口一般；然而长者自会赐你体面’？聪敏的郎君啊，我便这般拆解了你的譬喻！我完全赦免了你的狂妄无礼，我的未婚夫——指安拉起誓（Wullahy），分毫不怪罪于你。”
-这少年郎见她洞若观火，不由羞惭满面，而她那宽宏和蔼的态度更教他由衷赞叹道：
-
-> “世间多少甜美繁花，尘寰多少莹润宝玉，
-
-我等若识其真正价值，必教身心欢颤如醉。
-
-造化之精巧神工，何其瑰丽万千！
-
-若我不曾识你绝美，只因盲目乃我恶癖。”
-
-她便应声道：
-
-> “我已领教你的才情与诗作，
-
-或洋洋洒洒，或洗练警策：
-
-免得你开始口吐虚妄——且请噤声！
-
-我已知足：良辰终将来临！”
+阿巴拉克一言不发，但当舟头轻柔滑过对岸的芦苇与修长花丛、发出窸窣细语时，他一把攥住希布利·巴加拉格的肩头，将他推出小舟，自己也跟着一跃上岸。他强拽着青年快步远离河岸，紧随在青年脚后推着他向前疾走，中途还上气不接下气地连连追问：“你见着什么了？到底见着什么了？”然而青年舌僵语塞，当他终于张开嘴唇时，矮小汉子却被吓得往后一缩——因为青年竟像疯子般狂笑起来，一阵阵笑声最后化为急促的喘息；紧接着是一阵更响亮的狂笑，旋即又转为轻微的抽泣冷笑；随即爆发出的一阵大笑更是震得整个阿克利斯回声四起。过了好一会儿，阿巴拉克仍在他耳边急声追问“你见着什么了？”，青年圆睁着一双空洞的大眼看着他，哀怨地嘟囔道：“难道命中注定我这一生都要被人推着肩膀往前走吗？难道还要接着去挨更多板子不成？”
+阿巴拉克根本不理会他的胡话，依旧连声逼问：“见着什么了？”希布利·巴加拉格这才压低声音，身子冷不丁抽搐了一下，吐出了一个名字：“拉贝斯库拉特（Rabesqurat）！”阿巴拉克顿时惊呼道：“果然不出我所料。噢，你这蠢材！竟敢挥剑照亮面纱去偷看！当真没几个凡人的神智受得住那等景象！”蓦地他又大叫道：“普天之下别无解法，唯有一途——那就是在他未婚妻的怀中沉沉睡上一觉！”
+说罢，他催促着青年以更快的脚步穿过阿克利斯昏暗的草坪，奔向第七根石柱（Seventh Pillar）的通道，二人当初正是由此进入这座王国的。希布利·巴加拉格恍若身在梦境，隐隐约约看见那扇被铁闩砸得粉碎的门户，恍如隔世般依稀记起女王被网罗擒获、努尔娜被锁在石柱上的往事；他脑海中甚至只能模模糊糊想起沙格帕特，就如同在长满麦芒的田野里想起其中某一捆大麦一般——那蒙面人面纱背后的骇人惨象，竟将他的心神彻底击垮震慑至此！
+行至通道跟前，希布利·巴加拉格察觉到入口处似有一道无形的屏障，坚硬宛如一堵石墙；眼见阿巴拉克畅通无阻地步入通道，他拼尽全力朝面前看不见的阻碍狠命踹去，却无论如何也跨不过去。阿巴拉克折返回来，抓起他的右手，将衣袖从手腕处向上挽起，看哪！加拉文（Garraveen）仅剩的两根马鬃正化作蓝宝石般的微风缠绕在他的腕间。阿巴拉克叫道：“噢，古尔雷瓦兹（Gulrevaz）当真仁慈慷慨！她留下这两根马鬃，好让他能迅速完成为他注定的天命！
 
 ===Original===
 
-Then she said to the Vizier Feshnavat, “O my father, there is all in this youth, the nephew of the barber, that’s desirable for the undertaking; and his feet will be on a level with the task we propose for him, he the height of man above it. ’Tis clear that vanity will trip him, but honesty is a strong upholder; and he is one that hath the spirit of enterprise and the mask of dissimulation: gratitude I observe in him; and it is as I thought when I came upon him on the sand-hill outside the city, that his star is clearly in a web with our star, he destined for the Shaving of Shagpat.”
-So the Vizier replied, “He hath had thwackings, yet is he not deterred from making further attempt on Shagpat. I think well of him, and I augur hopefully. *Wullahy!* the Qadi shall be sent for; I can sleep in his secrecy; and he shall perform the ceremonies of betrothal, even now and where we sit, and it shall be for him to write the terms of contract: so shall we bind the youth firmly to us, and he will be one of us as we are, devoted to the undertaking by three bonds﻿—the bond of vengeance, the bond of ambition, and that of love.”
-Now, so it was that the Vizier despatched a summons for the attendance of the Qadi, and he came and performed between Shibli Bagarag and Noorna bin Noorka ceremonies of betrothal, and wrote terms of contract; and they were witnessed duly by the legal number of witnesses, and so worded that he had no claim on her as wife till such time as the Event to which he bound himself was mastered. Then the fees being paid, and compliments interchanged, the Vizier exclaimed, “Be ye happy! and let the weak cling to the strong; and be ye two to one in this world, and no split halves that betray division and stick not together when the gum is heated.” Then he made a sign to the Qadi and them that had witnessed the contract to follow him, leaving the betrothed ones to their own company.
-So when they were alone Noorna gazed on the youth wistfully, and said in a soft tone, “Thou art dazed with the adventure, O youth! Surely there is one kiss owing me: art thou willing? Am I reduced to beg it of thee? Or dream’st thou?”
-He lifted his head and replied, “Even so.”
-Thereat he stood up languidly, and went to her and kissed her.
+but now, since his gazing through that veil, he must part with them to get out of Aklis.” And he muttered, “His star is a strange one! one that leadeth him to fortune by the path of frowns! to greatness by the aid of thwackings! Truly the ways of Allah are wonderful!” Shibli Bagarag resisted him in nothing, and Abarak loosed the two bright hairs from his wrist, and those two hairs swelled and took glittering scales, and were sapphire snakes with wings of intense emerald; and they rose in the air spirally together, each over each, so that to see them one would fancy in the darkness a fountain of sapphire waters flashed with the sheen of emerald. When they had reached a height loftier than the topmost palace-towers of Aklis, they descended like javelins into the earth, and in a moment reappeared, in the shape of genii when they are charitably disposed to them they visit; not much above the mortal size, nor overbright, save for a certain fire in their eyes when they turned them; and they were clothed each from head to foot in an armour of sapphire plates shot with steely emerald. Surely the dragonfly that darteth all day in the blaze over pools is like what they were. Abarak bit his forefinger and said, “Who be ye, O sons of brilliance?”
+They answered, “Karavejis and Veejravoosh, slaves of the Sword.”
+Then he said, “Come with us now, O slaves of the Sword, and help us to the mountain of outer Aklis.”
+They answered, “O thou, there be but two means for us of quitting Aklis: on the wrist of the Master, or down the blade of the Sword! and from the wrist of the Master we have been loosed, and no one of thy race can tie us to it again.”
+Abarak said, “How then shall the Master leave Aklis?”
+They answered, “By Allah in Aklis! he can carve a way whither he will with the Sword.”
+But Abarak cried, “O Karavejis and Veejravoosh! he hath peered through the veil of the Ferrying Figure.”
+Now, when they heard his words, the visages of the genii darkened, and they exclaimed sorrowfully, “Serve we such a one?”
+And they looked at Shibli Bagarag a look of anger, so that he, whose wits were in past occurrences, imagined them his enemy and the foe of Noorna split in two, crying, “How? Is Karaz a couple? and do I multiply him with strokes of the Sword?”
 
 ===Chinese===
 
-随后她对维齐尔费什纳瓦特说道：“我的父亲啊，在这位理发师侄儿的身上，凡成大事所必备之质应有尽有；他的脚步必能踏平我们所交付的重任，其人更能凌驾其上。显而易见，虚荣心或许会教他绊跤，但其诚实纯正之本性自会稳稳将他扶持；他兼具勇往直前之魄力与见机行事之伪装伪饰：我亦在他身上见到了知恩图报之德；正如我先前在城外沙丘之上初见他时所料，他的星宿已然与我们的星宿紧密交织入同一张罗网，他正是命定为沙格帕特剃发之人。”
-维齐尔答道：“他虽遭严厉棒喝痛击，却丝毫未曾退缩，仍矢志再战沙格帕特。我看好于他，满怀期冀。指安拉起誓（Wullahy），速召卡迪（Qadi）前来；此人守口如瓶，我尽可高枕无忧；就教他在此刻此地为二人主持订婚大典，由他亲笔立下婚书契约：如此我们便能将这后生牢牢系于身边，同生共死，凭仗三重纽带——复仇之羁绊、野心之羁绊，以及情爱之羁绊，令他舍身投命于这桩伟业之中。”
-于是维齐尔当即派人延请卡迪到场，卡迪赶至府邸，为希布利·巴加拉格与努尔卡之子努尔娜主持了订婚仪式，并立下契约条款；契约经足法定人数的见证人共同画押见证，文中字字严明：唯有在他彻底勘定所领受的伟业之时，方对她拥有行使为妻之权。待酬金付讫、宾主互致道贺寒暄之后，维齐尔高声祝福道：“祝你们幸福！愿柔弱依附坚强；愿二人在尘寰结为同心一体，莫如两截离散的残躯，一遇热胶消解便分崩离析。”随后他打手势示意卡迪与众见证人随他退下，留下这对订婚男女独处殿中。
-待只剩二人之时，努尔娜深情凝视着少年，柔声说道：“面对这场奇遇，你有些发懵了吧，少年郎！你委实还欠我一吻：你可情愿？难道非要沦落到我向你乞求的地步不成？抑或你仍在魂游梦境？”
-他抬起头答道：“这便奉上。”
-言毕，他懒洋洋地站起身来，走到她身前，吻了她一下。
+可如今，正因他窥探了那道面纱，他只得割舍这两根马鬃才能脱身离开阿克利斯。”阿巴拉克喃喃自语道：“他的命星委实古怪离奇！竟是一颗引着他穿过重重白眼与冷遇迈向亨通、借助万般鞭笞杖责成就伟业的命星！安拉的造化真乃神妙莫测！”希布利·巴加拉格浑然不知反抗，阿巴拉克便从他腕上解下了那两根闪烁的毫毛；只见那两根毫毛迎风胀大，生出磷光闪烁的鳞甲，化作生着浓翠欲滴翡翠羽翼的蓝宝石飞蛇。两条飞蛇彼此缠绕回旋着盘旋升空，一上一下，望之犹如在这无边黑夜中喷涌出一泓闪烁着翡翠光华的蓝宝石泉水。待升至比阿克利斯最高的宫殿塔楼还要高耸的虚空之中，它们如标枪般直插大地，转瞬间重现身形，化作神怪以仁善之心光临凡间时的模样；体型并不比凡人庞大多少，通身亦未耀眼夺目，唯有顾盼之间眼中掠过一缕灼热的烈火；二人自头至脚皆披挂着嵌有钢青翠绿光芒的蓝宝石鳞甲。整日在烈日下的水塘上方疾飞穿梭的蜻蜓，其光彩恰似他们此刻的身姿。阿巴拉克咬着食指问道：“你们是何方神圣，光芒之子啊？”
+二神怪应道：“乃是卡拉韦吉斯（Karavejis）与维吉拉武什（Veejravoosh），宝剑的奴仆。”
+阿巴拉克于是道：“宝剑的奴仆啊，如今且随我们走吧，助我们登上阿克利斯外围的崇山峻岭。”
+他们答道：“你这凡人，我们要想离开阿克利斯唯有两条途径：要么依附在主人的手腕上，要么顺着宝剑的剑刃飞遁！如今既已从主人的手腕上解脱，你所属的凡人之躯便再无人能将我们重新系回腕间。”
+阿巴拉克问道：“既然如此，主人该如何脱离阿克利斯？”
+他们回答：“凭阿克利斯之境的安拉起誓！他手握宝剑，自可随心所欲劈出一条坦途。”
+阿巴拉克却急呼道：“卡拉韦吉斯与维吉拉武什啊！他方才偷看了摆渡蒙面人的面纱之下！”
+听到这话，两位神怪的脸色骤然阴沉下来，满含悲戚地惊叹道：“难道我们要侍奉这等蠢物？”
+他们怒目瞪向希布利·巴加拉格，而神思仍沉溺于往昔记忆的希布利·巴加拉格，还以为眼前是自己与努尔娜的宿敌一分为二，不禁大声喊道：“怎么？难道卡拉兹（Karaz）变成了一对？莫非我用宝剑劈砍，反倒让他翻了倍不成？”
 
 ===Original===
 
-And she smiled and said, “I wot it will be otherwise, and thou wilt learn swiftness of limb, brightness of eye, and the longing for earthly beatitude, when next I ask thee, O my betrothed!”
-Lo! while she spake, new light seemed in her; and it was as if a splendid jewel were struggling to cast its beams through the sides of a crystal vase smeared with dust and old dirt and spinnings of the damp spider. He was amazed, and cried, “How’s this? What change is passing in thee?”
-She said, “Joy in thy kiss, and that I have ’scaped Shagpat.”
-Then he: “Shagpat? How? had that wretch claim over thee ere I came?”
-But she looked fearfully at the corners of the room and exclaimed, “Hush, my betrothed! speak not of him in that fashion, ’tis dangerous; and my power cannot keep off his emissaries at all times.” Then she said, “O my betrothed, know me a sorceress ensorcelled; not that I seem, but that I shall be! Wait thou for the time and it will reward thee. What! thou think’st to have plucked a wrinkled o’erripe fruit﻿—a mouldy pomegranate under the branches, a sour tamarind? ’Tis well! I say nought, save that time will come, and be thou content. It is truly as I said, that I have thee between me and Shagpat; and that honoured one of this city thought fit in his presumption to demand me in marriage at the hands of my father, knowing me wise, and knowing the thing that transformed me to this, the abominable fellow! Surely my father entertained not his proposal save with scorn; but the King looked favourably on it, and it is even now matter of reproach to Feshnavat, my father, that he withholdeth me from Shagpat.”
-Quoth Shibli Bagarag, “A clothier, O Noorna, control the Vizier! and demand of him his daughter in marriage! and a clothier influence the King against his Vizier!﻿—’tis, *wullahy!* a riddle.”
-She replied, “ ’Tis even so, eyes of mine, my betrothed! but thou know’st not Shagpat, and that he is. Lo! the King, and all of this city save we three, are held in enchantment by him, and made foolish by one hair that’s in his head.”
-Shibli Bagarag started in his seat like one that shineth with a discovery, and cried, “The Identical!”
-Then she, sighing, “ ’Tis that indeed! but the Identical of Identicals, the chief and head of them, and I, woe’s me! I, the planter of it.”
-So he said, “How so?”
+Thereupon he drew the Sword from his girdle in wrath, flourishing it; and Karavejis and Veejravoosh felt the might of the Sword, and prostrated themselves to the ground at his feet. And Abarak said, “Arise, and bring us swiftly to the mountain of outer Aklis.”
+Then said they, “Seek a passage down yonder brook in the moonbeams; and it is the sole passage for him now.”
+Abarak went with them to the brook that was making watery music to itself between banks of splintered rock and over broad slabs of marble, bubbling here and there about the roots of large-leaved water-flowers, and catching the mirrored moon of Aklis in whirls, breaking it in lances. Then they waded into the water knee-deep, and the two genii seized hold of a great slab of marble in the middle of the water, and under was a hollow brimmed with the brook, that the brook partly filled and flowed over. Then the genii said to Abarak, “Plunge!” and they said the same to Shibli Bagarag. The swayer of the Sword replied, as it had been a simple occasion, a common matter, and a thing for the exercise of civility, “With pleasure and all willingness!” Thereupon he tightened his girth, and arrowing his two hands, flung up his heels and disappeared in the depths, Abarak following. Surely, those two went diving downward till it seemed to each there was no bottom in the depth, and they would not cease to feel the rushing of the water in their ears till the time anticipated by mortals.
 
 ===Chinese===
 
-她微微一笑，说道：“我料定下一次再向你索吻之时，境况必大不相同，你定会学会步伐矫健、眼波如炬，满心渴望凡间的无上极乐，我的未婚夫啊！”
-看哪！正言语间，她体内仿佛透出一道崭新的神光；宛若一颗璀璨夺目的宝珠，正奋力穿透一只涂满尘垢、陈年污秽与潮湿蛛网的琉璃花瓶，投射出道道华彩。他大为骇异，失声惊呼：“这是何故？你身上究竟生出了何等玄妙的变化？”
-她答道：“这全因你的亲吻带给我的欢欣，以及我终于摆脱了沙格帕特。”
-他便问：“沙格帕特？怎会如此？在我到来之前，那恶徒难道对你尚有何等非分之想不成？”
-她惊恐地环视房中四角，急忙说道：“嘘，我的未婚夫！莫要这般谈论于他，此乃大凶大险之举；我的法力并不能时时刻刻阻隔他的爪牙耳目。”随后她说道：“我的未婚夫啊，且知我乃是一名身中魔咒的失意女巫；我绝非你肉眼所见之模样，而是我命中注定将重现之真容！且静候良辰吉时，它必将赐你丰厚奖赏。怎么！你以为自己采撷的是一颗皱巴巴过熟的烂果——是枝桠下霉烂的石榴，抑或酸涩的罗望子不成？甚好！我不多言，唯劝你耐心静候，心满意足便是。正如我方才所言，有你横亘在我与沙格帕特之间，我方得安宁；城中那位受人敬仰之人，竟妄自尊大向我父亲提亲索娶于我，他明知我智谋无双，更明知将我变成这副丑态的原委，这可恶至极的恶徒！我父亲对此等提亲自然嗤之以鼻；然而国王却对此极力赞许，直至如今，我父亲费什纳瓦特不肯将我许配给沙格帕特之事，仍是国王屡加责难的由头。”
-希布利·巴加拉格纳罕道：“区区一个布商，努尔娜啊，竟能挟制维齐尔！竟敢向他索娶掌上明珠！且一个布商竟能煽动国王对抗其维齐尔！——指安拉起誓（wullahy），这简直是一团不可思议的谜局。”
-她答道：“实情委实如此，我灵魂的双眸、我的未婚夫啊！但你根本不知晓沙格帕特的真正底细与威能。看哪！国王以及全城上下除我三人之外，尽皆被他施了魔法，皆因他头颅中的那一根神毛而变得愚不可及。”
-希布利·巴加拉格在座上一跃而起，仿佛顿悟了天大的秘密，惊呼道：“‘独一神发’（the Identical）！”
-她长叹一声，答道：“正是那根神发！且是万发之首的至尊神发，而我，苦命的我啊！竟正是将它植入他头顶之人。”
-他急忙追问：“这究竟是何缘由？”
-
-===Original===
-
-But she cried, “I’ll tell thee not here, nor aught of myself and him, and the genie held in bondage by me, till thou art proved by adventure, and we float peacefully on the sea of the Bright Lily: there shalt thou see me as I am, and hear my story, and marvel at it; for ’tis wondrous, and a manifestation of the Power that dwelleth unseen.”
-So Shibli Bagarag pondered awhile on the strange nature of the things she hinted, and laughter seized him as he reflected on Shagpat, and the whole city enchanted by one hair in his head; and he exclaimed, “O Noorna, knoweth he, Shagpat, of the might in him?”
-She answered, “Enough for his vain soul that homage is paid to him, and he careth not for the wherefore!”
-Shibli Bagarag fixed his eyes on the deep-flowered carpets of the floor, as if reading there a matter quaintly written, and smiled, saying, “What boldness was mine﻿—the making offer to shear Shagpat, the lion in his lair, he that holdeth a whole city in enchantment! Wah! ’twas an instance of daring!”
-And Noorna said, “Not only an entire city, but other cities affected by him, as witness Oolb, whither thou wilt go; and there be governments and states, and conditions of men remote, that hang upon him, Shagpat. ’Tis even so; I swell not his size. When thou hast mastered the Event, and sent him forth shivering from thy blade like the shorn lamb, ’twill be known how great a thing has been achieved, and a record for the generations to come; choice is that historian destined to record it!”
-Quoth he, looking eagerly at her, “O Noorna, what is it in thy speech affecteth me? Surely it infuseth the vigour of wine, old wine; and I shiver with desire to shave Shagpat, and spin threads for the historian to weave in order. I, *wullahy!* had but dry visions of the greatness destined for me till now, my betrothed! Shall I master an Event in shaving him, and be told of to future ages? By Allah and his Prophet (praise be to that name!), this is greatness! Say, Noorna, hadst thou foreknowledge of me and my coming to this city?”
-So she said, “I was on the roofs one night among the stars ere moonrise, O my betrothed, and ’twas close on the rise of this very month’s moon. The star of our enemy, Shagpat, was large and red, mine as it were menaced by its proximity, nigh swallowed in its haughty beams and the steady overbearings of its effulgence.
-
-===Chinese===
-
-但她喊道：“此刻此地我断不会向你吐露，无论关于我自身、关于他、抑或关于我所羁绊的那尊神怪，唯有待你历经奇险试炼、待我们安然泛舟于明艳百合之海（sea of the Bright Lily）上，我方能相告：到了那时，你自会目睹我的真实真容，亲耳聆听我的身世，并为此惊叹称奇；皆因那是何等玄妙莫测，乃是冥冥不可见之至高神能的彰显昭示。”
-希布利·巴加拉格沉吟良久，咀嚼着她所暗示的诸般奇事，一想到沙格帕特仅凭头顶一根毫毛便将全城百姓玩弄于股掌之间，不由哑然失笑，高呼道：“努尔娜啊，那沙格帕特自己可曾知晓自身所蕴藏的滔天神威？”
-她答道：“只要世人对他顶礼膜拜，便足以满足他那虚荣浅薄的灵魂，他哪管其中究竟是何缘由！”
-希布利·巴加拉格目不转睛凝视着地面上繁花密布的地毯，仿佛在辨读其上撰写的奇妙符文，含笑叹道：“我当初是何等胆大包天啊——竟敢主动请缨去为沙格帕特剃发，那可是盘踞在巢穴之中的雄狮，是将整座城池玩弄于魔咒之中的巨擘！哇！当真是一桩惊天动地的壮举！”
-努尔娜说道：“何止是一座城池，更有其他重镇受其牵连，便如你即将前往的奥尔布（Oolb）；更有远方的列国政权、番邦诸侯与万千黎庶，皆维系在他沙格帕特一人之身。实情确是如此，我绝非夸大其词。待你勘定伟业，教他像被剪尽羊毛的羔羊般在你的刀刃前瑟瑟发抖之时，世人方知你立下了何等盖世奇功，那将是千秋万代流芳青史的丰碑；命定记述此事的史官何其有幸！”
-他急切地注视着她，说道：“努尔娜啊，你言语之中究竟有何等魔力教我心潮澎湃？委实如陈年佳酿般为我注入无穷气力；我浑身战栗，迫不及待欲为沙格帕特剃发，为史官纺织出流芳百世的壮丽锦缎。指安拉起誓（wullahy），在这之前，我对命定的大业不过只有空泛干瘪的憧憬，我的未婚妻啊！难道我为他剃发便能成就一桩彪炳史册的大业，为后世万代传颂吗？凭安拉与其先知起誓（愿颂赞归于其圣名！），这才是真正的盖世伟业！快告诉我，努尔娜，你难道早在冥冥之中便预知了我的存在，预知了我将踏足这座城郭吗？”
-她便道：“有一夜在月升之前，我立于屋顶之上仰望群星，我的未婚夫啊，彼时正是本月月轮即将升起之际。我们的宿敌沙格帕特的命星硕大赤红，我的星宿因逼近其侧而饱受威逼，几乎被其傲慢的红光与沉稳压顶的刺目光芒吞噬殆尽。
-
-===Original===
-
-’Twas so as it had long been, when suddenly, lo! a star from the upper heaven that shot down between them wildly, and my star took lustre from it; and the star of Shagpat trembled like a ring on a tightened rope, and waved and flickered, and seemed to come forward and to retire; and ’twas presently as a comet in the sky, bright﻿—a tadpole, with large head and lengthy tail, in the assembly of the planets. This I saw: and that the stranger star was stationed by my star, shielding it, and that it drew nearer to my star, and entered its circle, and that the two stars seemed mixing the splendour that was theirs. Now, that sight amazed me, and my heart in its beating quickened with the expectation of things approaching. Surely I rendered praise, and pressed both hands on my bosom, and watched, and behold! the comet, the illumined tadpole, was becoming restless beneath the joint rays of the twain that were dominating him; and he diminished, and lashed his tail uneasily, half madly, darting as do captured beasts from the fetters that constrain them. Then went there from thy star﻿—for I know now ’twas thine﻿—a momentary flash across the head of the tadpole, and again another and another, rapidly, pertinaciously. And from thy star there passed repeated flashes across the head of the tadpole, till his brilliance was as ’twere severed from him, and he, like drossy silver, a dead shape in the conspicuous heavens. And he became yellow as the rolling eyes of sick wretches in pain, and shrank in his place like pale parchment at the touch of flame; dull was he as an animal fascinated by fear, and deprived of all power to make head against the foe, darkness, that now beset him, and usurped part of his yet lively tail, and settled on his head, and coated part of his body. So when this tadpole, that was once terrible to me, became turbaned, shoed, and shawled with darkness, and there was little of him remaining visible, lo! a concluding flash shot from thy star, and he fell heavily down the sky and below the hills, into the sea, that is the Enchanted Sea, whose queen is Rabesqurat, Mistress of Illusions.
-
-===Chinese===
-
-向来如此、已历经漫长岁月，不料倏忽之间，看哪！一颗来自九天之巅的流星如狂飙般自双星之间直插而下，我的命星立时汲取其光华而大放异彩；沙格帕特的星宿则如绷紧绳索上的吊环般剧烈震颤、摇晃闪烁，似欲前扑又复后缩；转瞬之间，它竟在众星环绕的苍穹中化作一颗耀眼的彗星——一条头大尾长的大蝌蚪。此乃我亲眼所见：那颗外来客星稳稳驻扎在我的星宿身侧，庇护着它，并与我的星宿越靠越近，直至融入同一星环之中，双星交相辉映，光芒融汇归一。目睹此等奇观，我惊骇莫名，心跳因企盼着即将降临的天象巨变而剧烈加速。我委实由衷献上颂赞，双手紧扣胸膛，屏息凝神观望，看哪！那颗彗星，那条发光的蝌蚪，在统驭压制它的双星合力映照之下变得焦躁不安；它身形渐缩，躁动发狂般剧烈甩动尾巴，拼死奔突，宛如落入锁链罗网的困兽挣扎脱困。紧接着，自你的那颗命星——如今我深知那定是你的命星——骤然迸射出一道凌厉的寒芒划过蝌蚪的头颅，紧接着又是一道、复又一道，疾如电闪、不屈不挠。自你的星宿不断迸发出道道疾光划过蝌蚪的头顶，直至它的耀目光华硬生生被剥离斩断，它便宛如蒙垢的劣银，化作显赫苍穹中一具死寂沉沉的形骸。它变得蜡黄，宛若病入膏肓的垂死之人因剧痛而翻滚的眼白，在原处瑟缩紧缩，犹如遭烈焰舔舐的苍白羊皮纸；它变得呆滞麻木，恰似被恐惧慑服的困兽，彻底丧失了一切抵抗强敌的力道；此时无边黑暗猛扑而上将它紧紧纠缠，吞噬了它那犹在挣扎的尾巴的一部分，笼罩住它的头颅，裹卷了它的躯体。当这条昔日曾令我毛骨悚然的蝌蚪，终于被黑暗缠上头巾、裹上履靴、披上披肩，周身已所剩无几之际，看哪！你的命星迸射出最后一记终结之光，它便沉重地自九天颓然坠落，跌入群山之下、跌入汪洋大海——那正是迷境之海，其女王乃是幻象之主拉贝斯库拉特（Rabesqurat）。
-
-===Original===
-
-Now when my soul recovered from amazement at the marvels seen, I arose and went from the starry roofs to consult my books of magic, and ’twas revealed to me that one was wandering to a junction with my destiny, and that by his means the great aim would of a surety be accomplished﻿—Shagpat shaved! So my purpose was to discover him; and I made calculations, and summoned them that serve me to search for such a youth as thou art; fairly, O my betrothed, did I preconceive thee. And so it was that I traced a magic line from the sand-hills to the city, and from the outer hills to the sand-hills; and whoso approached by that line I knew was he marked out as my champion, my betrothed﻿—a youth destined for great things. Was I right? The egg hatcheth. Thou art already proved by thwackings, seasoned to the undertaking, and I doubt not thou art he that will finish with that tadpole Shagpat, and sit in the high seat, thy name an odour in distant lands, a joy to the historian, the Compiler of Events, thou Master of the Event, the greatest which time will witness for ages to come.”
-When she had spoken Shibli Bagarag considered her words, and the knowledge that he was selected by destiny as Master of the Event inflated him; and he was a hawk in eagerness, a peacock in pride, an ostrich in fullness of chest, crying, “O Noorna bin Noorka! is’t really so? Truly it must be, for the readers of planets were also busy with me at the time of my birth, interpreting of me in excessive agitation; and the thing they foretold is as thou foretellest. I am, *wullahy!* marked: I walk manifest in the eye of Providence.”
-Thereupon he exulted, and his mind strutted through the future of his days, and down the ladder of all time, exacting homage from men, his brethren; and ’twas beyond the art of Noorna to fix him to the present duties of the enterprise: he was as feathered seed before the breath of vanity.
-Now, while the twain discoursed, she of the preparations for shaving Shagpat, he of his completion of the deed, and the honours due to him as Master of the Event, Feshnavat the Vizier returned to them from his entertainment of the Qadi; and he had bribed him to silence with a mighty bribe. So he called to them﻿—
-“Ho! be ye ready to commence the work? and have ye advised together as to the beginning? True is that triplet:
-
-> “ ‘Whatever enterprise man hath,
-
-===Chinese===
-
-当我的灵魂自目睹神迹的震撼中醒转过来，我走下星光璀璨的屋顶，去查阅我的魔法典籍；典籍向我揭示，世间正有一人漫游而来，即将与我的宿命交汇相融，且凭依他的手段，定能成就这桩旷世宿愿——将沙格帕特彻底剃光！于是我唯一的企图便是寻得此人；我掐指占算，召集麾下的役灵四处寻觅如你这般的少年郎；我的未婚夫啊，我预先勾勒出的你的模样，果真分毫不差。因此我布下了一道自沙丘通往城池、自外山绵延至沙丘的魔法灵线；凡踏着那道灵线逼近之人，我便知晓他定是命定为我护驾的勇士、我的未婚夫——一位注定成就惊天伟业的少年英杰。我可曾料错？鸟卵已然破壳。你已在棒喝痛击的洗礼中饱经试炼，足当重任；我坚信你定能将沙格帕特这只大蝌蚪彻底收拾干净，荣登至尊之位，你的英名将如馨香般飘荡在远方疆土，成为史官与编年纪事者的大喜之事，你将成为未来千秋万代所见证的至尊伟业之主！”
-听罢这番话，希布利·巴加拉格反复咀嚼着她的言辞，得知自己竟是天命选定的伟业之主，心头顿时飘飘然起来；他急切如苍鹰，骄傲如孔雀，挺胸昂首如鸵鸟，高呼道：“努尔卡之子努尔娜啊！当真如此？想来定然不假，皆因在我降生之时，那些推演星盘的占星师便围着我手忙脚乱，心惊肉跳地为我卜算运势；他们所预言的异象与你今日所言别无二致。指安拉起誓（wullahy），我是天选之子：我行止于天意垂青的昭昭目光之下！”
-于是他得意忘形，心神早已在未来的岁月与漫漫时光的长梯上昂首阔步，向尘世同袍索取顶礼膜拜；任凭努尔娜百般劝诫，亦无法将他的心神拉回眼下当务之急的筹谋之上：在虚荣的疾风吹拂下，他便如一片随风飘摇的绒毛种子。
-正当二人交谈之际——她筹划着为沙格帕特剃发的周密准备，他则沉浸在功成名就后作为伟业之主理当享有的滔天荣耀之中——维齐尔费什纳瓦特款待罢卡迪重返殿中；他早已用一笔巨款重金封住了卡迪的嘴。他向二人高声招呼道——
-“喂！你们可做好了动手的准备？可曾商议妥当该如何开局破题？正所谓三行古谚所云：
-
-> ‘凡人无论兴办何等伟业，
-
-===Original===
-
-For waking love or curbing wrath,
-
-’Tis the first step that makes a path.’
-
-“And how have ye determined as to that first step?”
-Noorna replied, “O my father! we have not decided, and there hath been yet no deliberation between us as to that.”
-Then he said, “All this while have ye talked, and no deliberation as to that! Lo, I have drawn the Qadi to our plot, and bribed him with a mighty bribe; and I have prepared possible disguises for this nephew of the barber; and I have had the witnesses of thy betrothal despatched to foreign parts, far kingdoms in the land of Roum, to prevent tattling and gabbling; and ye that were left alone for debating as to the great deed, ye have not yet deliberated as to that! Is’t known to ye, O gabblers, aught of the punishment inflicted by Shahpesh, the Persian, on Khipil, the Builder?﻿—a punishment that, by Allah!”
-Shibli Bagarag said, “How of that punishment, O Vizier?”
-And the Vizier narrated as followeth.
-
-===Chinese===
-
-无论为了唤醒爱意抑或平息狂怒，
-
-踏出第一步方成通途大道。’
-
-“关于这第一步，你们究竟作何决断？”
-努尔娜答道：“我的父亲啊！我们尚未定夺，彼此间亦未曾就此有过半点周密商榷。”
-维齐尔闻言斥道：“你们谈天说了这么大半天，竟对第一步未曾有过半点商榷！看哪，老夫已然将卡迪拉入我们的密谋，以万贯重金封了他的口；老夫为这理发师的侄儿备妥了各色乔装改扮的行头；更已将参与订婚见证的众人远发异邦，打发去鲁姆之地（land of Roum）的偏远诸邦，以防有人多嘴多舌泄露风声；而留下你们二人独处共商大计，你们竟连第一步都未曾商量出来！你们这两个夸夸其谈之辈，可知波斯人沙赫佩什（Shahpesh）加诸建造师基皮尔（Khipil）身上的惩处是何等模样？——凭安拉起誓，那等惩处！”
-希布利·巴加拉格问道：“那惩处究竟是何情形，维齐尔大人？”
-维齐尔便娓娓道来如下故事。
+说罢，他怒气冲冲地从腰带间拔出宝剑，在空中一阵挥舞；卡拉韦吉斯与维吉拉武什感受到宝剑的神威，当即匍匐倒地，跪拜在他脚前。阿巴拉克说道：“快快平身，速速领我们前往阿克利斯外围的山峰。”
+二神怪答道：“在月华笼罩的那道溪流深处寻一条通路吧；如今这乃是他脱身的唯一途径。”
+阿巴拉克随他们来到溪边；那溪水在崩裂嶙峋的岩壁之间、在宽阔平整的大理石板上方自顾自流淌奏鸣，在阔叶水花生长的根须周围咕嘟咕嘟泛起涟漪水泡，在旋涡中倒映出阿克利斯的一轮明月，又将月影撞碎成道道银白长矛。随后他们涉入深及膝弯的水中，两位神怪抓住水流中央的一块巨大大理石板，石板下方露出一处被溪水注满的深潭窟窿，溪水浸漫其间，向外汩汩流淌。两位神怪对阿巴拉克道：“跳下去！”又对希布利·巴加拉格说了同样的话。这位手握宝剑的掌剑之人却像是遇上了一桩寻常小事、一件只需恪守礼数即可的平淡过场，答道：“在下欣然从命，万分乐意！”说罢他扎紧腰带，双手并拢如箭镞向前探出，双足一蹬便没入幽潭深处，阿巴拉克亦紧随其后一跃而入。委实如此，二人径直朝幽深处潜潜沉落，直至在两人感觉中那深渊仿佛永无止境，耳畔水流奔腾咆哮之声直到凡人所预期的时辰也未曾停歇。
 
 ## The Bosom of Noorna / 努尔娜的怀抱
 ===Original===
@@ -4006,142 +5682,362 @@ He bestrode the neck of Koorookh and sat with dangling feet, till she cried, “
 阿巴拉克答道：“遵命唯谨！”
 他跨坐在库鲁克的长颈之上，两脚悬空垂挂，直至努尔娜高呼一声：“起飞！”神鸟当即展翼高飞，奋力振翅，在银白色的月辉中直冲霄汉，载着三人自阿克利斯峰峦、以及那片遍布奇幻岛屿与无尽神迹的白色沧海上空疾驰远去；神鸟展翅翱翔，直至凡间大地化作一只掌心便可托起的微物，大千世界的万邦诸国尽皆沦为正中央一捧闪闪发光的微尘。
 
-## The Burning of the Identical / 独一神发的燃烧
+## The Revival / 复苏
 ===Original===
 
-Now, the Great Hall for the dispensing of justice in the palace of the King was one on which the architect and the artificers had lavished all their arts and subtleties of design and taste and their conceptions of uniformity and grandeur, so that none entered it without a sense of abasement, and the soul acknowledged awfulness and power in him that ruled and sat eminent on the throne of that hall. For, lo! the throne was of solid weighty gold, overhung with rich silks and purples; and the hall was lofty, with massive pillars, fifty on either side, ranging in stateliness down toward the blaze of the throne; and the pillars were pillars of porphyry and of jasper and precious marble, carven over all of them with sentences of the cunningest wisdom, distichs of excellence, odes of the poet, stanzas sharp with the incisiveness of wit, and that solve knotty points with but one stroke; and these pillars were each the gift of a mighty potentate of Earth or of a genie.
-In the centre of the hall a fountain set up a glittering jet, and spread abroad the breath of freshness, leaping a height of sixty feet, and shimmering there in a wide bright canopy with dropping silver sides. It was rumoured of the waters of this fountain that they were fed underground from the waters of the Sacred River, brought there in the reign of El Rasoon, a former sovereign in the City of Shagpat, by the labours of Zak﻿—a genie subject to the magic of Azrooka, the Queen of El Rasoon; but, of a surety, none of Earth were like to them in silveriness and sweet coolingness, and they were as wine to the weary.
-Now, the King sat on his throne in the hall, and around him his ministers, and Emirs, and chamberlains, and officers of state, and black slaves, and the soldiers of his guard armed with naked scimitars. And the King was as a sun in splendour, severely grave, and a frown on his forehead to darken kingdoms, for the attempt on Shagpat had stirred his kingly wrath, and awakened zeal for the punishment of all conspirators and offenders. So when Shagpat was borne in to the King upon his throne of cushions where he sat upright, smiling and inanimate, the King commanded that he should be placed at his side, the place of honour; and Shagpat was as a moon behind the whiteness of the lathers; even as we behold moon and sun together in the heavens, was Shagpat by the King.
+Now, the feathers of Koorookh in his flight were ruffled by a chill breeze, and they were speeding through a light glow of cold rose-colour. Then said Noorna, “ ’Tis the messenger of morning, the blush. Oh, what changes will date from this day!”
+The glow of rose became golden, and they beheld underneath them, on one side, the rim of the rising red sun, and rays streaming over the Earth and its waters. And Noorna said, “I must warn Feshnavat, my father, and prepare him for our coming.”
+So she plucked a feather from Koorookh and laid the quill downward, letting it drop. Then said she, “Now for the awakening of my betrothed!”
+Thereupon she hugged his head a moment, and kissed him on the eyelids, the cheeks, and the lips, crying, “By this means only!” Crying that, she pushed him, sliding, from the back of the bird, and he parted from them, falling headforemost in the air like a stricken eagle. Then she called to Koorookh, “Seize him!” and the bird slanted his beak and closed his wings, the two, Abarak and Noorna, clinging to him tightly; and he was down like an arrow between Shibli Bagarag and the ground, spreading beneath him like a tent, and Noorna caught the youth gently to her lap; then she pushed him off again, intercepting his descent once more, till they were on a level with one of the mountains of the Earth, from which the City of Shagpat is visible among the yellow sands like a white spot in the yolk of an egg. So by this time the eyes of the youth gave symptoms of a desire to look upon the things that be, peeping faintly beneath the lashes, and she exclaimed joyfully, raising her white hands above her head, “One plunge in the lake, and life will be his again!”
+Below them was a green lake, tinted by the dawn with crimson and yellow, deep, and with high banks. As they crossed it to the middle, she slipped off the youth from Koorookh, and he with a great plunge was received into the stillness of the lake. Meanwhile Koorookh quivered his wings and seized him when he arose, bearing him to an end of the lake, where stood one dressed like a Dervish, and it was the Vizier Feshnavat, the father of Noorna. So when he saw them, he shouted the shout of congratulation, catching Noorna to his breast, and Shibli Bagarag stretched as doth a heavy sleeper in his last doze, saying, in a yawning voice, “What trouble?
 
 ===Chinese===
 
-王宫中用于断狱听政的议事大殿，乃是建筑大师与百工巧匠倾注了一切精湛技艺、巧夺天工的设计与品位、以及和谐庄严之宏旨营造而成的杰作；凡涉足其间之人无不心生卑微敬畏，灵魂无不承认端坐于大殿宝座之上的统治者所拥有的浩瀚神威。看哪！那宝座通体由沉甸甸的纯金铸就，垂挂着华贵的锦缎与紫罗兰丝绸；大殿高耸崔嵬，左右两侧各有五十根巍峨巨柱，庄严肃穆地向着光芒四射的宝座延伸排开；那些巨柱由斑岩、碧玉与名贵大理石雕凿而成，通体刻满了穷极至理的智慧箴言、警策精妙的联句、诗人的颂歌，以及机敏犀利、一语点破疑难关隘的绝妙诗行；而这些立柱，每一根皆是人间显赫君王或通天神怪进奉的贡礼。
-大殿中央矗立着一座喷涌璀璨水流的喷泉，弥漫着沁人心脾的清新气息，泉水腾空跃起高达六十英尺，在半空化作一顶宽阔明耀的华盖，四缘垂落如银丝细雨。相传这泓泉水乃是借由地底水道自圣河（Sacred River）引渡而来，乃是在昔日沙格帕特之城的前朝君主埃尔·拉苏恩（El Rasoon）在位期间，受治于王后阿兹鲁卡（Azrooka）魔法的神怪扎克（Zak）劳作引水之功；委实而言，尘寰之中再无任何清泉能在银白澄澈与甘冽清凉上与此水媲美，对于劳顿之人而言更犹如提神琼浆。
-此时，国王端坐在大殿宝座之上，身旁簇拥着大臣、埃米尔（Emir）、侍从官、朝廷显贵、黑奴，以及手持出鞘弯刀的御前卫士。国王威光赫赫如当空烈日，神色极其肃穆庄严，眉宇间紧锁的怒容足以令万邦蒙阴，皆因有人竟敢图谋行刺沙格帕特，已然激起了他的雷霆之怒，点燃了严惩一切逆党与罪徒的炽烈杀心。当沙格帕特端坐在软垫宝座之上被抬至国王驾前时，他依旧身形僵卧笔挺，面带微笑，毫无生气；国王降旨将他安放在自己身侧的尊位；在雪白细腻的肥皂沫掩映下，沙格帕特宛如一轮明月；恰如苍穹之中日月同辉之景，沙格帕特此刻正与国王并肩而立。
+神鸟库鲁克（Koorookh）振翅疾飞之际，羽翼被一阵清冷的晨风拂乱，他们正穿行在一片冷冽清透的玫瑰色霞光之中。努尔娜（Noorna）说道：“这抹红晕乃是拂晓的信使。噢，自今日始，乾坤将迎来何等巨变！”
+玫瑰色的霞光渐渐化为一片金黄，他们看见脚下一侧，一轮红日正跃出地平线，万道金光洒向大地山川与茫茫水泽。努尔娜道：“我须给家父费什纳瓦特（Feshnavat）传信，让他为我们的归来做好接应。”
+于是她从库鲁克身上拔下一根翎羽，将羽管朝下轻轻抛落。随后她道：“如今该唤醒我的未婚夫了！”
+说罢，她将他的头颅紧紧抱在怀中片刻，亲吻他的眼睑、面颊与双唇，高呼道：“唯有此法方能奏效！”呼喊声中，她猛然一推，将他从鸟背上推滑而下；他脱离了众人，如同一只中箭折翼的雄鹰般头下脚上朝九霄深渊坠落。努尔娜随即向库鲁克喝令道：“接住他！”神鸟俯首收拢双翼，阿巴拉克（Abarak）与努尔娜紧紧攀附在鸟背上；巨鸟如利箭般直射向下，赶在希布利·巴加拉格（Shibli Bagarag）坠地之前稳稳垫在他身下，双翼如帐篷般展开，努尔娜轻柔地将青年揽入怀中；随后她再次将他推落，又一次在半空中截住他的坠落，如此反复，直至他们来到与大地上的一座山峦齐平之处；自那座山峰望去，沙格帕特城（City of Shagpat）座落在茫茫黄沙之中，宛如蛋黄中点缀的一点蛋白。此时，青年的双眼微微显露出苏醒的征兆，在睫毛下若隐若现地张开，她欣喜若狂，举起一双雪白的玉臂欢呼道：“只需往那湖中一浸，他便能重获新生！”
+在他们下方是一座碧绿深邃的高岸湖泊，在朝曦映照下泛着绯红与金黄的波光。当他们飞临湖中心之际，她将青年自库鲁克背上轻轻滑落，伴随着扑通一声巨响，他整个人没入了平静沉寂的湖水之中。库鲁克振翼掠过，待他浮出水面之际一把将他衔起，驮往湖畔一角；只见岸边伫立着一个身着托钵苦行僧（Dervish）服饰之人，正是努尔娜之父——宰相费什纳瓦特。费什纳瓦特一见他们，顿时爆发出庆贺的欢呼，一把将努尔娜紧紧搂在怀中；而希布利·巴加拉格则宛如大梦初醒的熟睡之人伸了个长长的懒腰，打着哈欠懒洋洋地嘟囔道：“有何烦扰？
 
 ===Original===
 
-There was great hubbub in the hall at the entrance of Shagpat, and a hum of rage and muttered vehemence passed among the assembled people that filled the hall like a cavern of the sea, the sea roaring outside; but presently the King spake, and all hushed. Then said he, “O people! thought I to see a day that would shame Shagpat? he that has brought honour and renown upon me and all of this city, so that we shine a constellation and place of pilgrimage to men in remote islands and corners of the Earth? Yea! and to afreets and genii? Have I not castigated barbers, and brought barbercraft to degradation, so that no youth is taught to exercise it? And through me the tackle of the barber, is’t not a rusty and abominated weapon, and as a sword thrown by and broken, for that it dishonoured us? Surely, too, I have esteemed Shagpat precious.”
-While he spake, the King gazed on Shagpat, and was checked by passion at beholding him under the lather, so that the people praised Shagpat and the King. Then said he, “O people, who shall forecast disasters and triumphs? Lo, I had this day at dawn intelligence from recreant Oolb, and its King and Court, and of their return to do honour to Shagpat! And I had this day at dawn tidings, O people, from Shiraz, and of the adhesion of that vain city and its provinces to the might of Shagpat! So commenced the day, yet is he, the object of the world’s homage, within a few hours defiled by a lather and the hand of an impious one!”
-At these words of the King there rose a shout of vindictiveness and fury; but he cried, “Punishment on the offenders in season, O people! Probably we have not abased ourselves for the honour that has befallen us in Shagpat, and the distinction among nations and tribes and races, and creeds and sects, that we enjoy because of Shagpat. Behold! in abasement voluntarily undertaken there is exceeding brightness and exaltation; for how is the sun a sun save that daily he dippeth in darkness, to rise again freshly majestic? So then, be mine the example, O people of the City of Shagpat!”
-Thereupon lo, the King descended from his throne, and stripped to the loins, flinging away his glittering crown and his robes, and abased himself to the dust with loud cries and importunities and howls, and penitential ejaculations and sobbings; and it was in that hall as when the sun goeth down in storm.
+I wot there is nought more for us now that Shagpat is shaved! Oh, I have had a dream, a dream! He that is among Houris in Paradise dreameth not a dream like that. And I dreamed﻿—’tis gone!”
+Then said he, staring at them, “Who be ye? What is this?”
+Noorna, took him again to her bosom, and held him there; and she plucked a herb, and squeezed it till a drop from it fell on either of his lids, applying to them likewise a dew from the serpents of the Sword, and he awoke to the reality of things. Surely, then he prostrated himself and repeated the articles of his faith, taking one hand of his betrothed and kissing her; and he embraced Abarak and Feshnavat, saying to the father of Noorna, “I know, O Feshnavat, that by my folly and through my weakness I have lost time in this undertaking, but it shall be short work now with Shagpat. This thy daughter, the Eclipser of Reason, was ever such a prize as she? I will deserve her. *Wullahy!* I am now a new man, sprung like fire from ashes. Lo, I am revived by her for the great work.”
+Said Abarak: “O Master of the Event, secure now without delay the two slaves of the Sword, and lean the blade toward Aklis.”
+Upon that, he ran up rapidly to the summit of the mountain and drew the Sword from his girdle, and leaned it toward Aklis, and it lengthened out over lands, the blade of it a beam of solid brilliance. Presently, from forth the invisible remoteness they saw the two genii, Karavejis and Veejravoosh, and they were footing the blade swiftly, like stars, speeding up till they were within reach of the serpents of the hilt, when they dropped to the earth, bowing their heads; so he commanded them to rise, crying, “Search ye the Earth and its confines, and bring hither tidings of the genie Karaz.”
+They said, “To hear is to obey.”
+Then they began to circle each round the other, circling more and more sharply till beyond the stretch of sight, and Shibli Bagarag said to Feshnavat, “Am I not awake, O Feshnavat? I will know where is Karaz ere I seek to operate on Shagpat, for it is well spoken of the poet:
+
+> “ ‘Obstructions first remove
+
+Ere thou thy cunning prove’;
 
 ===Chinese===
 
-随着沙格帕特被抬入殿中，大殿内骤然爆发出震耳欲聋的喧嚣，愤怒的嗡鸣与愤懑的低吼在聚集的人群中涌动激荡，将大殿塞得宛如灌满狂潮的海蚀洞窟，殿外则是怒涛奔腾；然而随着国王开口说话，全场刹那间鸦雀无声。国王说道：“万民啊！我何曾想过会亲眼见到沙格帕特蒙羞的这一天？正是他为老夫、为这整座城郭带来了至高无上的荣宠与威名，教我等宛若璀璨星座般照临四方，成为远海诸岛与大千世界各方生灵朝圣之地！不错！连恶灵伊芙利特与通天神怪亦前来顶礼膜拜！我何尝不曾严惩理发师，将理发行当贬损至极，教城中再无青年敢习练这门手艺？因老夫之故，理发师的刀剪家什，如今难道不是一件锈迹斑斑、令人切齿作呕的秽器，犹如一把因玷辱我等尊严而被弃置折断的断剑吗？更有甚者，老夫向来将沙格帕特奉若无价至宝。”
-言语间，国王凝视着沙格帕特，一见他满头满脸涂满肥皂沫的模样，便气得语塞哽咽，万民见状齐声高呼赞颂沙格帕特与国王。随后国王又道：“万民啊，世间有谁能料定祸福吉凶？看哪，今晨破晓之际，老夫方才收到叛逆的奥尔布（Oolb）城传来的捷报，其国王与朝廷已幡然悔悟，重返敬奉沙格帕特的正道！今晨破晓之时，万民啊，老夫更接获设拉子（Shiraz）的佳音，那座虚荣傲慢的名城及其藩属诸邦皆已臣服于沙格帕特的神威之下！这一日开局何其壮丽，然而短短数个时辰之内，这位受万世景仰之人，竟然遭到了肥皂沫与狂悖之徒秽手的玷污！”
-闻听国王此言，人群中爆发出复仇与狂怒的震天怒吼；但国王高呼道：“惩治罪徒当顺应天时，万民啊！想必是我等平日未曾因领受沙格帕特赐予的殊荣、以及因沙格帕特而享誉万邦部落与诸宗各派之盛名，而向长天深深自省卑伏。看哪！凡甘愿自抑卑伏之人，必得享无上明耀与崇高显赫；皆因烈日之所以为烈日，不正因它每日沉入无边黑暗，方能在破晓之时焕发万丈光芒吗？故而万民啊，且让我们在复仇之前，先行虔敬卑伏吧！”
-说罢此言，国王缓步走下宝座，脱去王冠免胄，解开宽大的衣袍，五体投地匍匐在尘土之中；万民见状齐声发出悲怆的长号，尽皆仆地卑伏。
+如今既然沙格帕特已被剃光，我想世间便再无值得我们操心之事了吧！噢，我方才做了一个梦，好一场大梦！纵使身处乐园仙女（Houris）怀抱之中的人，也未曾做过这般美梦。我梦见了——哎，全散了！”
+随后他呆呆瞪着眼前的众人，问道：“你们是何人？这究竟是怎么回事？”
+努尔娜再次将他揽入怀中紧紧抱住；她采下一株药草，用力挤压，将草汁各滴了一滴在他的两只眼睑上，复又抹上神剑剑柄灵蛇吐出的甘露，他这才猛然从虚妄中彻底清醒，重归现世。他当即虔诚跪拜在地，反复诵念信仰誓词，执起未婚妻的一只纤手深情亲吻；随后他拥抱了阿巴拉克与费什纳瓦特，对努尔娜之父说道：“费什纳瓦特，我深知皆因我往昔的愚行与软弱，在这场大业中虚掷了诸多光阴，但如今解决沙格帕特不过是指顾之间的事。令媛这位倾国倾城之女（the Eclipser of Reason），世间可曾有过这般无价的至宝？我定当不负她的深情。凭安拉起誓（Wullahy）！我如今已脱胎换骨，宛如从死灰中重生的烈焰。看哪，我承蒙她的恩德重获新生，誓要克成伟业。”
+阿巴拉克道：“命定大事的主宰（Master of the Event）啊，如今切莫迟延，速速召齐神剑之双奴，将剑刃对准阿克利斯（Aklis）。”
+希布利·巴加拉格闻言飞奔登上山巅，从腰带间抽出神剑，将剑锋斜指阿克利斯的方向；神剑立时向大地极远处无限延伸，剑身化作一道坚实耀眼的纯白华光。不多时，自那目力难及的虚空深处，他们看见两尊神怪卡拉韦吉斯与维吉拉武什（Karavejis and Veejravoosh）如流星般踏着剑脊飞驰而来，疾奔至剑柄灵蛇盘踞的触手可及之处，双双跌落在地躬身叩首；他命二怪起身，喝令道：“速速搜遍大地八荒，将神怪卡拉兹（Karaz）的动向报来！”
+二怪齐声应道：“谨遵法旨。”
+随后它们开始互相环绕飞旋，越旋越疾，直至消失在视野之外；希布利·巴加拉格对费什纳瓦特道：“我难道还未曾清醒吗，费什纳瓦特？在对沙格帕特下手之前，我务须弄清卡拉兹身在何处，正如诗人所言：
+
+> ‘欲施绝技显神工，
+> 须先扫平前路障’；
 
 ===Original===
 
-Likewise the ministers of the King, and the Viziers and Emirs and officers of state, and slaves, and soldiers of the guard, bared their limbs, and fell beside the King with violent outcries and wailings; and the whole of the people in the hall prostrated their bodies with wailings and lamentations. And Baba Mustapha feigned to bewail himself, and Noorna bin Noorka knelt beside Kadza, and shrieked loudest, striking her breast and scattering her hair; and that hall was as a pit full of serpents writhing, and of tigers and lions and wild beasts howling, each pitching his howl a note above his neighbours, so that the tone rose and sank, and there was no one soul erect in that hall save Shagpat, he on his throne of cushions smiling behind the lathers, inanimate, serene as they that sin not. After an hour’s lapse there came a pause, and the people hearkened for the voice of the King; but in the intervals a louder moan would strike their ears, and they whispered among themselves, “ ’Tis that of the fakir, El Zoop!” and the moaning and howling prevailed again. And again they heard another moan, a deep one, as of the earth in its throes, and said among themselves, “ ’Tis that of Bootlbac, the drumbeater!” and this led off to the howl of Areep, the dervish; and this was followed by the shriek of Zeel, the garlic-seller; and the waul of Krooz el Krazawik, the carrier; and the complainings of Dob, the confectioner; and the groan of Sallap, the broker; and the yell of Azawool, the builder. There would have been no end to it known; but the King rose and commenced plucking his beard and his hair﻿—they likewise in silence. When he had performed this ceremony a space, the King called, and a basin of water was brought to him, and handed round by slaves, and all dipped in it their hands, and renewed their countenances and rearranged their limbs; and the hall brightened with the eye of the King, and he cried, “O people, lo, the plot is revealed to me, and ’tis a deep one; but, by this beard, we’ll strike at the root of it, and a blow of deadliness. Surely we have humiliated ourselves, and vengeance is ours! How say ye?”
-A noise like the first sullen growl of a vexed wild beast which telleth that fury is fast travelling and the teeth will flash, followed these words; and the King called to his soldiers of the guard, “Ho!
+“and I will encounter this Karaz that was our ass, ere I try the great shave.”
+Then said he, turning quickly, “Yonder is the light from Aklis striking on the city, and I mark Shagpat, even he, illumined by it, singled out, where he sitteth on the roof of the palace by the marketplace.”
+So they looked, and it was as he had spoken, that Shagpat was singled out in the midst of the city by the wondrous beams of the eye of Aklis, and made prominent in effulgence.
+Said Abarak, climbing to the level of observation, “He hath a redness like the inside of a halved pomegranate.”
+Feshnavat stroked his chin, exclaiming, “He may be likened to a mountain goat in the midst of a forest roaring with conflagration.”
+Said Shibli Bagarag, “Now is he the red-maned lion, the bristling boar, the uncombed buffalo, the plumaged cock, but soon will he be like nothing else save the wrinkled kernel of a shaggy fruit. Lo, now, the Sword! it leapeth to be at him, and ’twill be as the keen icicle of winter to that perishing foliage, that doomed crop! So doth the destined minute destroy with a flash the hoarded arrogance of ages; and the destined hand doeth what creation failed to perform; and ’tis by order, destiny, and preordainment, that the works of this world come to pass. This know I, and I witness thereto that am of a surety ordained to the Shaving of Shagpat!”
+Then he stood apart and gazed from Shagpat to the city that now began to move with the morning; elephants and coursers saddled by the gates of the King’s palace were visible, and camels blocking the narrow streets, and the markets bustling. Surely, though the sun illumined that city, it was as a darkness behind Shagpat singled by the beams of Aklis.
 
 ===Chinese===
 
-国王麾下的朝臣大臣、维齐尔、埃米尔、朝廷重臣，乃至奴隶与侍卫将士，同样袒露肢体，伴着凄厉的号哭与哀嚎仆倒在国王身旁；大殿内的全体臣民亦尽皆俯首贴地，号啕悲泣，哀痛欲绝。巴巴·穆斯塔法亦佯装捶胸顿足悲嚎不已，努尔卡之子努尔娜则跪在卡扎（Kadza）身侧，尖叫哀号得尤为撕心裂肺，猛力捶胸扯散乱发；整座大殿宛如一口爬满翻滚毒蛇的深坑，又似猛虎、雄狮与各色猛兽群聚咆哮的兽穴，人人皆拼死将嗓门拔得高过身旁之人，声浪此起彼伏，大殿之内再无一人敢傲然直立，唯有沙格帕特一人除外——他高卧在软垫宝座之上，在肥皂沫后展颜含笑，僵然不动，安详得宛如从未沾染半点凡尘罪孽的圣人。过了整整一个时辰，哀声渐歇，万民静候国王降旨；然而在间隙之中，一声更为凄厉的哀鸣冷不防刺入众人耳鼓，人们私下窃窃私语：“那是托钵僧埃尔·祖普（El Zoop）的悲鸣！”于是哀嚎与咆哮声再度死灰复燃。紧接着他们又听得一声低沉深邃、宛如大地痉挛阵痛般的沉闷呻吟，彼此交头接耳道：“那是击鼓人布特尔巴克（Bootlbac）的呻吟！”这声呻吟随即引出了苦行僧阿利普（Areep）的长嚎；接着是卖大蒜的齐尔（Zeel）的尖叫；挑夫克鲁兹·埃尔·克拉扎维克（Krooz el Krazawik）如夜猫般的怪叫；糕点师傅多卜（Dob）的哀诉；掮客萨拉普（Sallap）的痛苦呻吟；以及建造工阿扎沃尔（Azawool）的狂怒咆哮。此番哀嚎本永无止息之时；然而国王霍然起身，开始默默扯拽自己的胡须与头发——全场众人亦在死寂中默默照做。待这一自惩仪典进行了一阵，国王传唤侍从，端呈上一盆清水，由奴隶们依次传递，众人尽皆将双手浸入水中，洗净面容，整肃仪容；随着国王威严双目的环视，大殿内顿时神光重现，国王高呼道：“万民啊，看哪，这桩阴谋已然昭然若揭，其心机深不可测；然而指老夫这把胡须起誓，我们必将直捣祸根，降下致命的绝罚痛击！我们委实已然深自卑伏，如今复仇的大权当归我们所有！你们意下如何？”
-伴随这番话音落下的，是一阵宛如被激怒的猛兽喉间最深沉的闷吼——那闷吼预示着狂怒正在狂奔席卷，森森利齿即将撕裂一切；国王随即高声传唤殿前卫士：“喂！
+“在我施展剃度大业之前，我定要与曾化作我们坐骑毛驴的卡拉兹做个了断。”
+随后他霍然转身说道：“阿克利斯的神光正笼罩着城池，我已清清楚楚看见了沙格帕特，正是那厮，在神光的照耀下显露无遗，正端坐在集市旁王府的屋顶之上。”
+众人依言望去，果然正如他所言，沙格帕特在阿克利斯神眼的奇幻光芒照耀下，从城池正中被凸显而出，周身散发着夺目的红光。
+阿巴拉克爬上高处眺望，说道：“他浑身通红，宛如掰开两半的石榴籽心。”
+费什纳瓦特捋着下巴胡须，惊叹道：“他倒像是一头置身于烈火熊熊森林之中的山羊。”
+希布利·巴加拉格冷笑道：“此刻他固然是赤鬃雄狮、倒竖鬃毛的野猪、未经梳理的野牛与羽翼华丽的雄鸡，但不多时，他便会沦为干瘪多皱的毛壳果核。看哪，神剑！它早已按捺不住欲扑向那厮，对于那些注定凋零的枝叶与在劫难逃的杂草而言，神剑将化作凛冬的森森寒冰！命定的时刻正是如此以一道雷霆万钧的闪电，将千百年来积聚的傲慢彻底摧毁；命定之手将成就创世以来万物未能克成之伟业；世间万般功业，皆依天序、宿命与冥冥前定而成就。我深知此理，亦身为命定剃度沙格帕特（the Shaving of Shagpat）之人为此见证！”
+随后他退到一旁，凝望着沙格帕特与在晨曦中渐渐苏醒的城池；王宫大门前备好鞍辔的大象与骏马清晰可见，骆驼挤满了狭窄的街道，集市上人声鼎沸。尽管旭日照亮了整座城池，但在阿克利斯神光映衬下的沙格帕特身后，城池的万千繁华竟宛若一片晦暗的阴影。
+
+## The Plot / 定计
+===Original===
+
+Now, while Shibli Bagarag gazed on Shagpat kindled by the beams of Aklis, lo, the genii Karavejis and Veejravoosh circling each other in swift circles like two sapphire rings toward him, and they whirled to a point above his head, and fell and prostrated themselves at his feet: so he cried, “O ye slaves of the Sword, my servitors! how of the whereabout of Karaz?”
+They answered, “O Master of the Event, we found him after many circlings far off, and ’twas by the borders of the Putrid Sea. We came not close on him, for he is stronger than we without the Sword, but it seemed he was distilling drops of an oil from certain substances, large thickened drops that dropped into a phial.”
+Then Shibli Bagarag said, “The season of weakness with me is over, and they that confide in my strength, my cunning, my watchfulness, my wielding of the Sword, have nought to fear for themselves. Now, this is my plot, O Feshnavat﻿—that part of it in which thou art to have a share. ’Tis that thou depart forthwith to the City yonder, and enter thy palace by a back entrance, and I will see that thou art joined within an hour of thy arrival there by Baba Mustapha, my uncle, the gabbler. He is there, as I guess by signs; I have had warnings of him. Discover him speedily. Thy task is then to induce him to make an attempt on the head of Shagpat in all wiliness, as he and thou think well to devise. He will fail, as I know, but what is that saying of the poet?
+
+> “ ‘Persist, if thou wouldst truly reach thine ends,
+
+For failures oft are but advising friends.’
+
+“And he says:
+
+> “ ‘Every failure is a step advanced,
+
+To him who will consider how it chanced.’
+
+“Wherefore, will I that this attempt be made, keeping the counsel that is mine. Thou must tell Baba Mustapha I wait without the city to reward him by my powers of reward with all that he best loveth. So, when he has failed in his attempt on Shagpat, and blows fall plenteously upon him, and he is regaled with the accustomed thwacking, as I have tasted it in this undertaking, do thou waste no further word on him, for his part is over, and as is said:
+
+> “ ‘Waste not a word in enterprise!
+
+Against﻿—or for﻿—the minute flies.’
+
+===Chinese===
+
+正当希布利·巴加拉格（Shibli Bagarag）凝视着在阿克利斯（Aklis）神光映照下熠熠生辉的沙格帕特（Shagpat）之际，瞧啊，神怪卡拉韦吉斯与维吉拉武什（Karavejis and Veejravoosh）宛如两枚飞旋的蓝宝石圆环，在空中互相环绕疾驰而来，旋至他头顶上空的一点，随即落下匍匐跪拜在他脚边；于是他高呼道：“神剑之奴仆、我的侍从们啊！卡拉兹（Karaz）如今身在何处？”
+二怪答道：“命定大事的主宰（Master of the Event）啊，我们几经盘旋，终于在极遥远的腐臭之海（Putrid Sea）边际发现了他。我们未敢过分逼近，皆因若无神剑在手，他的法力远在我们之上；但他似乎正自某些诡异之物中提炼出滴滴油脂，一颗颗浓稠粗大的油滴正不住滴入一只小药瓶中。”
+希布利·巴加拉格道：“我软弱怯懦的时日已然终结，凡信赖我的神力、智谋、警觉与执剑之威能者，皆无须再心怀畏惧。费什纳瓦特（Feshnavat），这便是我定下的计策——其中你当承担的一环。你须当即启程前往前方那座城池，从后门潜入你的府邸；我自会安排你在抵府一个时辰之内同我的叔父、那个饶舌的巴巴·穆斯塔法（Baba Mustapha）汇合。从种种迹象来看，他定然就在城中；我早已察觉到他的踪迹。速速将他找出。届时你的差事便是竭尽机巧，按你二人商定的妙计，诱使他对沙格帕特的头颅动手。我深知他必败无疑，但正如诗人所云：
+
+> ‘若欲矢志成大业，百折不挠莫自弃；
+> 屡屡受挫不足惧，败绩常乃良师益。’
+
+“他又道：
+
+> ‘凡能省悟成败由，
+> 每经一蹶进一步。’
+
+“正因如此，我才定要让他行此一击，而我自有妙算。你须告知巴巴·穆斯塔法，我正在城外等候，届时将凭我的奖赏大权，赐予他平生最爱之物。待他对沙格帕特下手失败、乱棍如雨点般落在他身上、让他饱尝这桩伟业中我也曾品尝过的皮肉之苦时，你休要再同他多废半句唇舌，因他的戏份已然收场，正如古语所云：
+
+> ‘行大事者莫虚言！
+> 顺逆光阴不待人。’
 
 ===Original===
 
-forth with this wretch that dared defile Shagpat, the holy one! and on your heads be it to fetch hither Feshnavat, the son of Feil, that was my Vizier, he that was envious of Shagpat, and whom we spared in our clemency.”
-Some of the guard went from the hall to fulfil the King’s injunction on Feshnavat, others thrust forth Baba Mustapha in the eyes of the King. Baba Mustapha was quaking as a frog quaketh for water, and he trembled and was a tongueless creature deserted of his lower limbs, and with eyeballs goggling, through exceeding terror. Now, when the King saw him, he contracted his brows as one that peereth on a small and minute object, crying, “How! is’t such as he, this monster of audaciousness and horrible presumption? Truly ’tis said:
+“ ’Tis then for thee, O Feshnavat, to speed to the presence of the King in his majesty, and thou wilt find means of coming to him by a disguise. Once in the Hall of Council, challenge the tongue of contradiction to affirm Shagpat other than a baldpate bewigged. This is for thee to do.”
+Quoth Feshnavat plaintively, after thought, “And what becometh of me, O thou Master of the Event?”
+Shibli Bagarag said, “The clutch of the executioner will be upon thee, O Feshnavat, and a clamouring multitude around; short breathing-time given thee, O father of Noorna, ere the time of breathing is commanded to cease. Now, in that respite the thing that will occur, ’tis for thee to see and mark; sure, never will reverse of things be more complete, and the other side of the picture more rapidly exhibited, if all go as I conceive and plot, and the trap be not premature nor too perfect for the trappers; as the poet has declared:
 
-> “ ‘For ruin and the deeds preluding change,
+> “ ‘Ye that intrigue, to thy slaves proper portions adapt;
 
-Fear not great Beasts, nor Eagles when they range:
+Perfectest plots burst too often, for all are not apt.’
 
-But dread the crawling worm or pismire mean,
+“And I witness likewise to the excellence of his saying:
 
-Satan selects them, for they are unseen.’
+> “ ‘To master an Event,
+
+Study men!
+
+The minutes are well spent
+
+Only then.’
+
+“Also ’tis he that says:
+
+> “ ‘The man of men who knoweth men, the Man of men is he!
+
+His army is the human race, and every foe must flee.’
+
+“So have I apportioned to thee thy work, to Baba Mustapha his; reserving to myself the work that is mine!”
+Thereat Feshnavat exclaimed, “O Master of the Event, may I be thy sacrifice! on my head be it! and for thee to command is for me to obey! but surely, this Sword of thine that is in thy girdle, the marvellous blade﻿—’tis alone equal to the project and the shave; and the matter might be consummated, the great thing done, even from this point whence we behold Shagpat visible, as ’twere brought forward toward us by the beams! And this Sword swayed by thee, and with thy skill and strength and the hardihood of hand that is thine, *wullahy!* ’twould shear him now, this moment, taking the light of Aklis for a lather.”
+Shibli Bagarag knotted the brows of impatience, crying, “Hast thou forgotten Karaz in thy calculations? I know of a surety what this Sword will do, and I wot the oil he distilleth strengtheneth Shagpat but against common blades. Yet shall it not be spoken of me, Shibli Bagarag, that I was tripped by my own conceit; the poet counselleth:
 
 ===Chinese===
 
-将那胆敢亵渎圣人沙格帕特的恶徒推上前来！更有费尔之子费什纳瓦特（Feshnavat, the son of Feil），那个曾官拜老夫维齐尔、因嫉恨沙格帕特而蒙老夫仁慈宽宥一命的逆党，若不将他押解至此，提你们的人头来见！”
-一部分侍卫奉旨匆匆奔出大殿前去缉拿费什纳瓦特，其余侍卫则一把将巴巴·穆斯塔法推搡到国王眼皮底下。巴巴·穆斯塔法吓得浑身哆嗦，宛如离水的青蛙般剧烈颤抖；他抖如筛糠，吓得双腿发软无法站立，舌头僵死无法言语，双眼圆睁凸出，惊恐到了极点。国王一见他这副模样，眉头紧锁，宛如端详一只极其微末丑陋的蛆虫，喝道：“什么！难道正是似他这般猥琐之徒，干下了这等胆大包天、狂悖至极的滔天逆举不成？正如古训所言：
+“到那时，费什纳瓦特，你便须火速奔赴国王御前，想方设法乔装打扮觐见圣颜。一旦步入议事大殿，便公然质问群臣，向一切反对之辞叫阵，咬定沙格帕特不过是个头戴假发的秃驴。这便是你当行之事。”
+费什纳瓦特思忖良久，哀怨地问道：“那我自身又将落得何等下场，命定大事的主宰啊？”
+希布利·巴加拉格答道：“刽子手的利爪定会将你死死擒住，费什纳瓦特，四周将是喧嚣呐喊的暴民；在下旨处斩之前，努尔娜之父啊，留给你喘息的工夫少之又少。但在那喘息的片刻间将发生何事，你自会亲眼目睹；倘若一切皆按我谋划的连环妙计行事，且陷阱既未提前走漏、亦未因过于精巧而反噬布套之人，那么乾坤颠倒之彻底、风云变幻之迅疾，世间定无出其右者；正如诗人所言：
 
-> ‘凡逢崩解破败与变乱前兆之举，
+> ‘凡设密谋者，须量才委奴仆；
+> 机关若过巧，常因庸人覆。’
 
-切莫惊惧凶猛巨兽，莫惧翱翔天际之雄鹰：
+“我亦深信诗人的另一句至理名言：
 
-唯当戒备蠕动之微虫或卑贱之蝼蚁，
+> ‘若欲成大业，
+> 务须洞人心！
+> 唯有识人准，
+> 方不负寸阴。’
 
-撒旦（Satan）选中它们，皆因其遁于暗处隐匿无形。’
+“诗人亦曾言：
+
+> ‘善察人心者，方为豪杰魁！
+> 天下皆其兵，万敌尽溃退。’
+
+“因此我为你分派了你的差事，为巴巴·穆斯塔法分派了他的差事；而属于我的重任，我自会一肩挑起！”
+费什纳瓦特闻言高呼道：“命定大事的主宰啊，我愿为你肝脑涂地！凡事皆由我一力承担！你一声号令，我自当遵从！然而插在你腰带间的那柄神剑——那柄旷世奇刃，单凭它便足以成就大业、剃光那厮；我们甚至此刻就能大功告成，就在这凭神光将沙格帕特拉至眼前的山巅之上！凭你挥舞此剑的神技与膂力，凭你那双沉稳无畏的巧手，凭安拉起誓（wullahy）！此刻以阿克利斯的神光权作肥皂沫，顷刻间便能将他剃个精光！”
+希布利·巴加拉格不耐烦地蹙紧双眉，喝道：“难道你在盘算中把卡拉兹抛到九霄云外了吗？我自然深知此剑的神威，亦深知他提炼的油脂不过是让沙格帕特免受凡铁之伤罢了。但我希布利·巴加拉格绝不能落得被自身傲慢绊倒的话柄；诗人曾告诫道：
 
 ===Original===
 
-“And this wretch is even of that sort, the select of Satan! Off with the top of the reptile, and away with him!”
-Now, at the issue of the mandate Baba Mustapha choked, and horror blocked the throat of confession in him, so that he did nought save stagger imploringly; but the prompting of Noorna sent Kadza to the foot of the throne, and Kadza bent her body and exclaimed, “O King of the age! ’tis Kadza, the espoused of Shagpat thy servant, that speaketh; and lo! a wise woman has said in my ear, ‘How if this emissary and instrument of the Evil One, this barber, this filthy fellow, be made to essay on Shagpat before the people his science and his malice? for ’tis certain that Shagpat is surrounded where he sitteth by genii invisible, defended by them, and no harm can hap to him, but an illumination of glory and triumph manifest’: and for this barber, his punishment can afterwards be looked to, O great King!”
-The King mused awhile and sank in his beard. Then said he to them that had hold of Baba Mustapha watching for the signal, “I have thought over it, and the means of bringing double honour on the head of Shagpat. So release this fellow, and put in his hands the tackle taken from him.”
-This was done, and the people applauded the wisdom of the King, and crowded forward with sharpness of expectation; but Baba Mustapha, when he felt in his hands the tackle, the familiar instruments, strength and wit returned to him in petty measures, and he thought, “Perchance there’ll yet be time for my nephew to strike, if he fail me not; fool that I was to look for glory, and not leave the work to him, for this Shagpat is a mighty one, powerful in fleas, and it needeth something other than tackle to combat such as he. A mighty one, said I? by Allah, he’s awful in his mightiness!”
-So Baba Mustapha kept delaying, and feigned to sharpen the blade, and the King called to him, “Haste! to the work! is it for thee, vile wretch, to make preparation for the accursed thing in our presence?” And the people murmured and waxed impatient, and the King called again, “Thou’lt essay this, thou wretch, without a head, let but another minute pass.”
+> “ ‘When for any mighty end thou hast the aid of heaven,
+
+Mount until thy strength shall match those great means which are given’:
+
+“nor that I was overthrown in despising mine enemy, forgetful of the saying of the sage:
+
+> “ ‘Read the features of thy foe, wherever he may find thee,
+
+Small he is, seen face to face, but thrice his size behind thee.’
+
+“*Wullahy!* this Karaz is a genie of craft and resources, one of a mighty stock, and I must close with Shagpat to be sure of him; and that I am not deceived by semblances, opposing guile with guile, and guile deeper than his, for that he awaiteth it not, thinking I have leaped in fancy beyond the Event, and am puffed by the after-breaths of adulation, I!﻿—thinking I pluck the blossoms in my hunger for the fruit, that I eat the chick of the yet unlaid egg, O Feshnavat. As is said, and the warrior beareth witness to the wisdom of it:
+
+> “ ‘His weapon I’ll study; my own conceal;
+
+So with two arms to his one shall I deal.’
+
+“The same also testifieth:
+
+> “ ‘ ’Tis folly of the hero, though resistless in the field,
+
+To stake the victory on his steel, and fling away the shield.’
+
+“And likewise:
+
+> “ ‘Examine thine armour in every joint,
+
+For slain was the Giant, and by a pin’s point.’
+
+“Wah! ’tis certain there will need subtlety in this undertaking, and a plot plotted, so do thou my bidding, and fail not in the part assigned to thee.”
+Now, Feshnavat was persuaded by his words, and cried, “In diligence, discretion, and the virtues which characterize subordinates, I go, and I delay not! I will perform the thing required of me, O Master of the Event.” And he repeated in verse:
+
+> “With danger beset, be the path crooked or narrow,
+
+Thou art the bow, and I the arrow.”
 
 ===Chinese===
 
-“而这恶徒正是此类货色，乃是撒旦钦选之徒！斩下这爬虫的头颅，拖出去！”
-斩首王旨一出，巴巴·穆斯塔法呼吸滞塞，极度的骇惧将求饶之词死死卡在喉咙里，只能站立不稳地连连踉跄作揖求饶；但在努尔娜的暗中授意下，卡扎抢步冲至王座脚下，躬身叩拜高呼道：“当世之王啊！此刻进言者乃是君王奴仆沙格帕特的原配正室卡扎；看哪！方才有一位智妇在我耳旁建言：‘何不让这魔鬼的爪牙与凶器、这肮脏卑劣的理发师，当着万民之面，在沙格帕特头顶施展其手艺与奸险伎俩？皆因沙格帕特端坐之处，身旁必有隐形神怪重重护持防卫，他断不可能受到分毫损伤，反能令其赫赫荣光与显赫凯旋昭示天下’；至于这理发师，待事后再行严加惩治亦不迟，伟大的君王啊！”
-国王沉吟良久，抚须深思。随后他对手执利刃正候旨斩杀巴巴·穆斯塔法的侍卫说道：“老夫深思熟虑，此举确能为沙格帕特的头颅带来双倍荣宠。放开这厮，将方才收缴的刀剪家什重新交还他手中。”
-侍卫当即遵旨而行，万民齐声喝彩称颂国王的英明睿智，满怀炽烈期盼争先恐后向前拥挤；然而巴巴·穆斯塔法一旦重握熟悉的刀剪器具，周身气力与机敏竟稍稍恢复了几分，暗自思量：“倘若我那侄儿不曾辜负于我，或许尚有充裕时辰等他雷霆一击；我真傻，妄图自个儿独揽奇功，竟未将差事全权交予他；皆因这沙格帕特法力滔天，周身跳蚤凶威难测，要降伏这等怪物非得寻常刀剪家什所能企及。我说他法力滔天？凭安拉起誓，他的神威简直骇人听闻！”
-于是巴巴·穆斯塔法故意拖延工夫，佯装磨砺刀锋；国王见状厉声呵斥道：“快动手！莫要磨蹭！难道容得你这肮脏贱民在大殿之上公然筹备行凶秽器不成？”万民亦纷纷焦躁鼓噪起来，国王复又厉喝：“若再敢延宕一分一秒，老夫便教你这无头恶鬼去剃！”
+> ‘若得苍天助，欲成旷世功，
+> 须修自身力，方配神兵锋’；
+
+“我亦绝不可因轻敌而溃败，忘却智者的训诫：
+
+> ‘凡遇仇敌处，细辨其面貌；
+> 当面看似微，背后大三倍。’
+
+“凭安拉起誓（Wullahy）！这卡拉兹是一尊诡计多端、手段通天的神怪，出身强悍名门，我必须近身逼近沙格帕特方能万无一失；我必须确保自己不被假象所惑，以狡计对狡计，且要用远深于他的连环计，皆因他绝料想不到此着，只当我早已在妄想中提前庆祝胜利，被接踵而至的阿谀奉承冲昏了头脑，我！——只当我在对果实的渴望中胡乱采撷花朵，在母鸡尚未下蛋之际便贪婪吃下雏鸡，费什纳瓦特啊。正如勇士见证其明智的古训所云：
+
+> ‘洞悉彼兵刃，深藏己利器；
+> 敌唯执一兵，我兼备双刃。’
+
+“古训亦曾明示：
+
+> ‘纵横沙场无敌手，亦莫弃盾单仗剑；
+> 孤注一掷倚精铁，实乃英雄至愚念。’
+
+“古语又道：
+
+> ‘严查锁甲每一环，
+> 针尖微芒诛巨擘。’
+
+“哇！在这场大业中务须用尽机巧、运筹帷幄，因此你切须遵我号令，休要辜负了托付于你的差事。”
+费什纳瓦特被这番话彻底折服，高声喊道：“我必恪守身为部属之勤勉、审慎与忠纯诸般美德，即刻启程，绝不耽搁！我定将完成托付之事，命定大事的主宰啊。”接着他以诗句应和道：
+
+> “纵有万般险阻，前路崎岖狭隘，
+> 君乃拉满之弓，仆为离弦之箭。”
 
 ===Original===
 
-So when Baba Mustapha could delay no longer, he sighed heavily and his trembling returned, and the power of Shagpat smote him with an invisible hand, so that he could scarce move; but dread pricked him against dread, and he advanced upon Shagpat to shear him, and assumed the briskness of the barber, and was in the act of bending over him to bring the blade into play, when, behold, one of the chamberlains of the King stood up in the presence and spake a word that troubled him, and the King rose and hurried to a balcony looking forth on the Desert, and on three sides of the Desert three separate clouds of dust were visible, and from these clouds presently emerged horsemen with spears and pennons and plumes; and he could discern the flashing of their helms and the glistening of steel-plates and armour of gold and silver. Seeing this, the colour went from the cheeks of the King and his face became as a pinched pomegranate, and he cried aloud, “What visitation’s this? *Awahy!* we are beset, and here’s abasement brought on us without self-abasing!” Meantime these horsemen detached themselves from the main bodies and advanced at a gallop, wheeling and circling round each other, toward the walls of the city, and when they were close they lowered their arms and made signs of amity, and proclaimed their mission and the name of him they served. So tidings were brought to the King that the Lords of three cities, with vast retinues, were come, by reason of a warning, to pay homage to Shagpat, the son of Shimpoor; and these three cities were the cities of Oolb, and of Gaf, and of Shiraz, even these!
-Now, when the King heard of it, he rejoiced with an exceeding joy, and arrayed himself in glory, and mounted a charger, the pride of his stables, and rode out to meet the Lords of the three cities surrounded by the horsemen of his guard. And it was within half-a-mile of the city walls that the four sovereigns met, and dismounted and saluted and embraced, and bestowed on one another kingly flatteries, and the titles of Cousin and Brother. So when the unctions of Royalty were over, these three Kings rode back to the city with the King that was their host, and the horsemen of the three kingdoms pitched their tents and camped outside the walls, making cheer.
+Then embraced he his daughter, kissing her on the forehead and the eyes, and tightening the girdle of his robe, departed, with the name of Allah on his lips, in the direction of the City.
+So Shibli Bagarag called to him the two genii, and his command was, “Soar, ye slaves of the Sword, till the range of Earth and its mountains and seas and deserts are a cluster in the orb of the eye, Shiraz conspicuous as a rose among garlands, and the ruby consorted with other gems in a setting. In Shiraz or the country adjoining ye will come upon one Baba Mustapha by name; and, if he be alone, ye may recognize him by his forlorn look and the hang of his cheeks, his vacancy as of utter abandonment; if in company, ’twill be the only talker that’s he; seize on him, give him a taste of thin air, and deposit him without speech on the roof of a palace, where ye will see Feshnavat in yonder city: this do ere the shadows of the palm-tree by the well in the plain move up the mounds that enclose the fortified parts.”
+Cried Karavejis and Veejravoosh, “To hear is to obey.”
+Up into the sky, like two bright balls tossed by jugglers, the two genii shot; and, watching them, Noorna bin Noorka said, “My life, there is a third wanting, Ravejoura; and with aid of the three, Earth could have planted no obstruction to thy stroke; but thou wert tempted by the third temptation in Aklis, and left not the hall in triumph, the Hall of the Duping Brides!”
+He answered, “That is so, my soul; and the penalty is mine, by which I am made to employ deceits ere I strike.”
+And she said, “ ’Tis to the generosity of Gulrevaz thou owest Karavejis and Veejravoosh; and I think she was generous, seeing thee true to me in love, she that hath sorrows!”
+So he said, “What of the sorrows of Gulrevaz? Tell me of them.”
+But she said, “Nay, O my betrothed! wouldst thou have this tongue blistered, and a consuming spark shot against this bosom?”
+Then he: “Make it clear to me.”
+She put her mouth to his ear, saying, “There is a curse on whoso telleth of things in Aklis, and to tattle of the Seven and their sister forerunneth wretchedness.”
+Surely, he stooped to that fair creature, and folded her to his heart, his whole soul heaving to her; and he cried again and again, “Shall harm hap to thee through me? by Allah, no!”
 
 ===Chinese===
 
-巴巴·穆斯塔法眼见再无拖延余地，长长叹了一口气，周身剧烈颤抖复起，沙格帕特体内散发出的滔天神威宛如一只无形的巨掌猛烈轰击在他身上，直压得他举步维艰；然而以惧克惧，死亡的阴影逼迫着他向前，他硬着头皮走向沙格帕特欲施剃发，强装出理发师的利落架势，正欲俯身挥刀开工之际，看哪！国王的一名侍从官霍然起身，在御前低语了一句令君王大为动容的话；国王随即离席，匆匆奔向俯瞰大漠的阳台；只见大漠的三面方位之上，各自腾起漫天滚滚烟尘，自那三股烟尘之中，转瞬杀出一队队手执长枪、高举旌旗与羽饰的披甲铁骑；他隐约辨认出他们头盔的寒光、钢甲与金银战甲的耀目光华。目睹此等阵仗，国王面色惨白如纸，面颊如被掐瘪的干瘪石榴，失声痛呼：“这究竟是何方神圣降临？呜呼哀哉（Awahy）！我们大难临头了，这般灭顶奇耻大辱竟不由分说降临在我们头上！”与此同时，那些骑兵脱离主力大阵，策马疾驰，彼此交错盘旋，直扑城郭脚下；待行至城墙近前，他们齐刷刷放下兵刃，打出示好的仪轨，高声宣告他们的使命以及所效忠之君王的名号。急报飞速呈递至国王案前：三大名城之君王各率浩荡随扈，因受神谕示警，特来向辛普尔之子沙格帕特躬身朝拜！而这三大名城，赫然正是奥尔布（Oolb）、加夫（Gaf）与设拉子（Shiraz）！
-国王闻听此讯，不由欣喜若狂，换上无上华服冠冕，翻身跨上御马厩中最为神骏的宝马良驹，在御前侍卫铁骑的簇拥下亲自出城迎候三大名城的君王。在距城墙不足半里之处，四国君王相聚，翻身下马，彼此致意、相拥问候，互相倾吐帝王间的赞誉阿谀，以“御堂兄”、“御弟”互称。待王室虚礼寒暄已毕，这三位国王随同东道主君王策马返回城中，而三国的大军铁骑则在城墙之外安营扎寨，举杯欢宴。
+随后他拥抱了自己的女儿，亲吻她的额头与双眼，勒紧长袍腰带，口诵安拉圣名，大步流星朝着城池方向而去。
+希布利·巴加拉格随即将两尊神怪唤至身前，发号施令道：“神剑之奴仆，速速升空，直飞到大地山川、大海与荒漠皆尽收于眼底、设拉子（Shiraz）如花环中的玫瑰般鲜明夺目、如宝石镶嵌于群珠之中为止。在设拉子或其周边地界，你们将寻得一个名为巴巴·穆斯塔法（Baba Mustapha）之人；若他形单影只，你们便可凭他那落魄的神态、耷拉的双颊以及被彻底抛弃般的失魂落魄认出他来；若他混迹于人群之中，那个唯一的饶舌呱噪之人必定是他；将他一把抓起，让他尝尝九霄高空寒风的滋味，悄无声息地将他扔在前方那座城池中费什纳瓦特所在的王府屋顶之上：务必在平原古井旁棕榈树的倒影移上环绕要塞城垒的土丘之前办妥此事。”
+卡拉韦吉斯与维吉拉武什齐声应道：“谨遵法旨。”
+两尊神怪如杂耍艺人抛掷的两颗明亮光球般直射苍穹；努尔卡之子努尔娜（Noorna bin Noorka）凝望着他们，说道：“我的心肝，尚缺第三尊神怪拉韦朱拉（Ravejoura）；若得他们三者相助，大地上绝无任何险阻能阻挡你的一挥之威；然而你却在阿克利斯经受不住第三个诱惑，未能以胜利者的姿态走出那座欺诈新娘之殿（the Hall of the Duping Brides）！”
+他答道：“确是如此，我的灵魂；我理应承受惩罚，不得不先施机巧谋划方能出刀。”
+她道：“你全赖古尔雷瓦兹（Gulrevaz）的慷慨馈赠，方得获卡拉韦吉斯与维吉拉武什；想来她见你对我忠贞不渝，方才这般宽厚相待，她自身亦是满腹悲凄之人！”
+于是他问：“古尔雷瓦兹有何悲凄之处？快同我说说。”
+她却道：“不可，我的未婚夫！难道你想让我舌头溃烂生疮，胸口遭天火焚烧吗？”
+他又道：“快同我说明白。”
+她附耳低语道：“凡泄露阿克利斯（Aklis）隐秘之人必遭天谴，多嘴谈论那七子与其胞妹者必招致厄运。”
+听到这里，他弯腰抱紧那位绝色佳人，将她紧紧揽入怀中，整颗心皆为之悸动；他连连高呼道：“难道我会因我之故教你蒙难？凭安拉起誓，绝无可能！”
 
 ===Original===
 
-Then the King of the City of Shagpat related to the three Kings the story of Shagpat and the attempt that had been made on him; and in the great Hall of Justice he ordained the erecting of thrones for them whereon to sit; and they, when they had paid homage to Shagpat, sat by him there on either side. Then the King cried, “This likewise owe we to Shagpat, our glory! See, now, how the might that’s in him shall defeat the machinations of evil, O my cousins of Oolb, and of Gaf, and of Shiraz.” Thereupon he called, “Bring forth the barber!”
-So Baba Mustapha was thrust forth by the soldiers of the guard; and the King of Shiraz, who was no other than the great King Shahpushan, exclaimed, when he beheld Baba Mustapha, “He? why, it is the prince of barbers and talkative ones! Hath he not operated on my head, the head of me in old time? Truly now, if it be in man to shave Shagpat, the hand of this barber will do it!”
-And the King of Oolb peered on Baba Mustapha, crying, “Even this fellow I bastinadoed!”
-And the King of Gaf, that was Kresnuk, famous in the annals of the time, said aloud, “I’m amazed at the pertinacity of this barber! To my court he came, searching some silly nephew, and would have shaved us all in spite of our noses; yea, talked my chief Vizier into a dead sleep, and so thinned him. And there was no safety from him save in thongs and stripes and lashes!”
-Now, upon that the King of the City cried, “Be the will of Allah achieved, and the inviolacy of Shagpat made manifest! Thou barber, thou! do thy worst to contaminate him, and take the punishment in store for thee. And if it is written thou succeed, then keep thy filthy life: small chance of that!”
-Baba Mustapha remembered the poet’s words:
+And he closed the privileged arm of the bridegroom round her waist, that had the yieldingness of the willow-branchlet, the flowingness of the summer sea-wave, and seemed as ’twere melting honey-like at the first gentle pressure; she leaning her head shyly on his shoulder, yet confiding in his faithfulness; it was that she was shy of the great bliss in her bosom, and was made timid by the fervour of her affection; as is sung:
 
-> “The abyss is worth a leap, however wide,
+> “Deeper than the source of blushes
 
-When life, sweet life, is on the other side.”
+Is the power that makes them start;
+
+Up in floods the red stream rushes,
+
+At one whisper of the heart.”
+
+And it is sung in words present to the youth as he surveyed her:
+
+> “O beauty of the bride! O beauty of the bride!
+
+Her bashful joys like serpents sting her tenderness to tears:
+
+Her hopes are sleeping eagles in the shining of the spheres;
+
+O beauty of the bride! O beauty of the bride!
+
+And she’s a lapping antelope that from her image flees;
+
+And she’s a dove caught in two hands, to pant as she shall please;
+
+O beauty of the bride! O beauty of the bride!
+
+Like torrents over Paradise her lengthy tresses roll:
+
+She moves as doth a swaying rose, and chides her hasty soul;
+
+The thing she will, that will she not, yet can no will control
+
+O beauty, beauty, beauty of the bride!”
 
 ===Chinese===
 
-随后，沙格帕特之城国王向三位君王细细叙述了沙格帕特的神迹，以及那场加诸其身的未遂阴谋；在审判大殿之上，他传旨特地为三人设立宝座；三位君王向沙格帕特躬身致敬后，分坐于他左右两侧。国王随即高声宣称：“此等殊荣亦全仗沙格帕特之赐，他是我们的无上荣耀！奥尔布、加夫与设拉子的堂兄弟们啊，且看他体内所蕴藏的滔天神威，将如何粉碎邪祟的阴谋奸计！”言毕他断喝一声：“押上理发师！”
-于是御前侍卫一把将巴巴·穆斯塔法推搡出列；设拉子国王——正是大名鼎鼎的沙普尚国王（King Shahpushan）——一见巴巴·穆斯塔法，不由失声惊呼：“是他？哎呀，这不正是那位理发师中的至尊、多嘴多舌的第一巧舌吗！昔日他不曾在我头顶动过刀吗？委实而言，若世间真有人能剃光沙格帕特的毛发，唯有这理发师之妙手方能办到！”
-奥尔布国王亦斜眼打量着巴巴·穆斯塔法，高叫道：“我昨日才刚杖责过这厮的脚底板！”
-而加夫国王——在当朝青史中威名赫赫的克雷斯努克（Kresnuk）——亦朗声说道：“这理发师的死皮赖脸当真教我惊叹！他当年闯入我的宫廷，口口声声寻觅他那傻侄儿，竟不顾我等意愿非要将我们挨个儿剃个精光；是啊，他硬是用三寸不烂之舌将我的首席维齐尔说得昏睡如死，趁机将他剃了个干干净净。若非用皮鞭与棍棒狠狠抽打伺候，谁也休想从他魔掌下逃脱！”
-闻听此言，沙格帕特之城国王高呼道：“遵奉安拉之意旨，彰显沙格帕特之不可侵犯！你这理发师，且使出你的一切卑劣伎俩去玷污他吧，自领为你准备好的灭顶酷刑！倘若命中注定你能得手，老夫便饶了你那条贱命——不过绝无可能！”
-巴巴·穆斯塔法心头浮现出诗人的名句：
+他以新郎独享的臂弯环住她的纤腰，那腰肢如杨柳嫩枝般柔软，似盛夏海波般轻柔流转，仿佛稍加轻触便会如蜜糖般融化；她羞怯地将臻首依偎在他肩头，全身心地信赖着他的坚贞；皆因她对自己胸膛中满溢的巨大极乐感到羞涩，被自身炽烈的情爱弄得胆怯不安；正如诗中所唱：
 
-> “纵然万丈深渊横亘于前，亦值得纵身一跃，
+> “羞红源头深似海，
+> 催生红晕力更强；
+> 心房方吐半句语，
+> 滚滚朱潮上粉庞。”
 
-只因那彼岸，乃是甘美之生机。”
+凝视着她的娇颜，浮现在青年心头的诗句这般唱道：
+
+> “噢新娘之绝色！噢新娘之绝色！
+> 羞怯之喜宛若灵蛇，螫得柔肠化作泪痕；
+> 满腔希冀似沉睡雄鹰，隐于星宿万道神光；
+> 噢新娘之绝色！噢新娘之绝色！
+> 她似溪边饮水羚羊，见己倒影惊惶遁逃；
+> 她似双手中所执娇鸽，随心所欲急促喘息；
+> 噢新娘之绝色！噢新娘之绝色！
+> 乌黑秀发如飞瀑长流，倾泻在乐园沃土；
+> 步履轻摇如曼舞蔷薇，暗责己心何其急迫；
+> 欲拒还迎心绪难平，万般心思难以自控；
+> 噢绝色，绝色，新娘之绝色！”
 
 ===Original===
 
-And he controlled himself to the mastery of his members, and stepped forward to essay once more the Shaving of Shagpat. Lo, the great hall was breathless, nought heard save the splashing of the fountain in its fall, and the rustle of the robe of Baba Mustapha as he aired his right arm, hovering round Shagpat like a bird about the nest; and he was buzzing as a bee ere it entereth the flower, and quivered like a butterfly when ’tis fluttering over a blossom; and Baba Mustapha sniffed at Shagpat within arm’s reach, fearing him, so that the people began to hum with a great rapture, and the King Shahpushan cried, “Aha! mark him! this monkey knoweth the fire!”
-But the King of the City of Shagpat was wroth, and commanded his guards to flourish their scimitars, and the keen light cut the chords of indecision in Baba Mustapha, and drove him upon Shagpat with a dash of desperation; and lo! he stretched his hand and brought down the blade upon the head of Shagpat. Then was the might of Shagpat made manifest, for suddenly in his head the Identical rose up straight, even to a level with the roof of that hall, burning as it had been an angry flame of many fiery colours, and Baba Mustapha was hurled from him a great space like a ball that reboundeth, and he was twisting after the fashion of envenomed serpents, sprawling and spurning, and uttering cries of horror. Surely, to see that sight the four Kings and the people bit their forefingers, and winked till the water stood in their eyes, and Kadza, turning about, exclaimed, “This owe we to the wise woman! where lurketh she?” So she called about the hall, “wise woman! wise woman!”
-Now, when she could find Noorna bin Noorka nowhere in that crowd, she shrieked exultingly, “ ’Twas a genie! *Wullahy!* all afreets, male and female, are in the service of Shagpat, my light, my eyes, my sun! I his moon!”
-Meantime the King of the City called to Baba Mustapha, “Hast thou had enough of barbering, O vile one? Ho! a second essay on the head of Shagpat! so shall the might that’s in him be indisputable, bruited abroad, and a great load upon the four winds.”
+They were thus together, Abarak leaning under one wing of Koorookh for shade up the slope of the hill, and Shibli Bagarag called to him, “Ho, Abarak! look if there be aught impending over the City.”
+So he arose and looked, crying, “One with plunging legs, high up in air over the City, between two bright bodies.” Shibli Bagarag exclaimed, “ ’Tis well! The second chapter of the Event is opened; so call it, thou that tellest of the Shaving of Shagpat. It will be the shortest.”
+Then he said, “The shadow of yonder palm is now a slanted spear up the looped wall of the City. Now, the time of Shagpat’s triumph, and his greatest majesty, will be when yonder walls chase the shadow of the palm up this hill; and then will Baba Mustapha be joining the chorus of creatures that shriek toward even ere they snooze. There’s not an ape in the woods, nor hyena in the forest, nor birds on the branches, nor frogs in the marsh that will outnoise Baba Mustapha under the thong! *Wullahy*, ’twill grieve his soul in aftertime when he sitteth secure in honours, courted, with a thousand ears at his bidding, that so much breath ’scaped him without toll of the tongue! But as the poet says truly:
+
+> “ ‘The chariot of Events lifteth many dusty heels,
+
+And many, high and of renown, it crusheth with its wheels.’
 
 ===Chinese===
 
-他拼命克制住内心的惊骇，稳住四肢百骸，迈步向前再次尝试为沙格帕特剃发。看哪，巍峨的大殿内众人屏息凝神，唯听得见喷泉水花飞溅下落之声，以及巴巴·穆斯塔法展露右臂时衣袍拂动的窸窣微响；他像护巢之鸟般绕着沙格帕特游走徘徊；又似采蜜前的蜜蜂般嗡嗡作响，若振翅掠过花丛的彩蝶般瑟瑟微颤；巴巴·穆斯塔法在咫尺臂长之内提心吊胆嗅着沙格帕特的气息，人群中不由发出狂喜的低语呢喃，沙普尚国王高呼道：“哈哈！瞧他那模样！这猢狲深知烈火之威！”
-然而沙格帕特之城国王怒火中烧，传令侍卫挥舞明晃晃的弯刀，那刺目的寒光瞬间斩断了巴巴·穆斯塔法心中的犹疑，逼得他孤注一掷绝命扑向沙格帕特；看哪！他猛力探出手掌，操起刀刃直奔沙格帕特的头颅劈落。刹那间沙格帕特的神威轰然彰显，只见他头颅之中的“独一神发”（the Identical）霍然挺拔直立而起，笔直刺向大殿屋顶的高处，炽烈燃烧宛若一团由万道火色交织而成的狂暴烈焰；巴巴·穆斯塔法如一颗急弹开的皮球般被狠狠震飞数丈开外，如中毒的毒蛇般在地上一阵阵剧烈抽搐翻滚，双手乱抓乱蹬，口中吐出凄厉至极的惊怖惨叫。亲睹这番奇观，四位国王与满堂万民委实惊得死咬食指，连连揉眼直至泪水盈眶；卡扎转过身失声高呼：“这全仗那位智妇之功！她身在何处？”于是她在大殿中四处呼唤：“智妇！智妇啊！”
-当她在汹涌的人群中遍寻不着努尔卡之子努尔娜的身影时，她放肆地狂喜尖叫道：“那是一位神怪！指安拉起誓（wullahy），天地间的一切恶灵，无论雌雄，皆归我沙格帕特驱使！他是我之明光、我之双眸、我之烈日！而我是他的明月！”
-与此同时，城主国王向巴巴·穆斯塔法厉声喝道：“你这恶徒，理发的手艺可曾领教够了？喂！再向沙格帕特的头颅试上一刀！好教他体内的神威无可置疑，名扬四海，化作传遍四方大风的巍峨重负。”
+二人如此温存相伴，阿巴拉克（Abarak）在山坡上方斜倚在神鸟库鲁克（Koorookh）的一只翅膀下乘凉，希布利·巴加拉格向他高呼道：“喂，阿巴拉克！瞧瞧城池上空可有异象。”
+阿巴拉克依言起身眺望，大喊道：“有一个双腿乱蹬的人，在两个耀眼光团之间被悬在城池上方的高空中。”希布利·巴加拉格高呼：“妙极！命定大事的第二章（The second chapter of the Event）已然揭幕；叙述剃度沙格帕特（the Shaving of Shagpat）的说书人啊，且这般命名此节吧。这必将是最短的一章。”
+随后他道：“远方那株棕榈树的影子，如今已如一杆斜立的长矛投在城池的垛墙上。待到那些城墙将棕榈树的阴影一路逼退至这座山坡上时，便是沙格帕特得享胜利与至高威严的巅峰；到那时，巴巴·穆斯塔法便会加入那些黄昏入眠前尖声啼叫的生灵大合唱。无论树林里的猿猴、密林中的鬣狗、枝头的百鸟，抑或沼泽里的蛙群，在皮鞭抽打之下，叫声绝无任何一种能比得过巴巴·穆斯塔法！凭安拉起誓（Wullahy），日后当他安享尊荣、受人趋奉、号令千万双耳朵倾听之际，定会懊悔自己在惨叫声中白白浪费了那么多没有用来饶舌的宝贵气息！但正如诗人真切所言：
+
+> ‘胜事战车滚滚前，扬起泥尘卷残鞋；
+> 无数威名赫赫者，皆被巨轮碾作泥。’
 
 ===Original===
 
-Now, Baba Mustapha was persuaded by the scimitars of the guard to a second essay on the head of Shagpat, and the second time he was shot away from Shagpat through the crowd and great assemblage to the extreme end of the hall, where he lay writhing about, abandoned in loathliness; and he in his despondency, and despite of protestation and the slackness of his limbs, was pricked again by the scimitars of the guard to a third essay on the head of Shagpat, the people jeering at him, for they were joyous, light of heart; and lo! the third time he was shot off violently, and whirled away like a stone from a sling, even into the outer air and beyond the city walls, into the distance of waste places. And now a great cry rose from the people, as it were a song of triumph, for the Identical stood up wrathfully from the head of Shagpat, burning in brilliance, blinding to look on, he sitting inanimate beneath it; and it waxed in size and pierced through the roof of the hall, and was a sight to the streets of the city; and the horsemen camped without the walls beheld it, and marvelled, and it was as a pillar of fire to the solitudes of the Desert afar, and the wild Arab and wandering Bedouins and caravans of pilgrimage. Distant cities asked the reason of that appearance, and the cunning fakir interpreted it, and the fervent dervish expounded from it, and messengers flew from gate to gate and from land to land in exultation, and barbers hid their heads, and were friendly with the fox in his earth, because of that light. So the Identical burned on the head of Shagpat as in wrath, and with exceeding splendour of attraction, three nights and three days; and the fishes of the sea shoaled to the sea’s surface and stared at it, and the fowls of the air congregated about the fury of the light with screams and mad flutters, till the streets and mosques and minarets and bright domes and roofs and cupolas of the City of Shagpat were blackened with scorched feathers of the vulture and the eagle and the rook and the raven and the hawk, and other birds, sacred and obscene; so was the triumph of Shagpat made manifest to men and the end of the world by the burning of the Identical three days and three nights.
+“Wah! I have had my share of the thong, and am I, Master of the Event, to be squeamish in attaining an end by its means? Nay, by this Sword!”
+Thereat, he strode once again to the summit of the hill, and in a moment the genii fronted him like two shot arrows quivering from the flight. So he cried, “It is done?”
+They answered, “In faithfulness.”
+So he beckoned to Noorna, and she came forward swiftly to him, exclaiming, “I read the plot, and the thing required of me; so say nought, but embrace me ere I leave thee, my betrothed, my master!”
+He embraced her, and led her to where the genii stood. Then said he to the genii, “Convey her to the City, O ye slaves of the Sword, and watch over her there. If ye let but an evil wind ruffle the hair of her head, lo! I sever ye with a stroke that shaketh the under worlds. Remain by her till the shrieks of Baba Mustapha greet ye, and then will follow commotion among the crowd, and cries for Shagpat to show himself to the people, cries also of death to Feshnavat; and there will be an assembly in the King’s Hall of Justice; thither lead ye my betrothed, and watch over her.” And he said to Noorna, “Thou knowest my design?”
+So she said, “When condemnation is passed on Feshnavat, that I appear in the hall as bride of Shagpat, and so rescue him that is my father.” And she cried, “Oh, fair delightful time that is coming! my happiness and thy honour on Earth dateth from it. Farewell, O my betrothed, beloved youth! Eyes of mine! these genii will be by, and there’s no cause for fear or sorrow, and ’tis for thee to look like morning that speeds the march of light. Thou, my betrothed, art thou not all that enslaveth the heart of woman?”
+Cried Shibli Bagarag, “And thou, O Noorna, all that enraptureth the soul of man! Allah keep thee, my life!”
+Lo! while they were wasting the rich love in their hearts, the genii rose up with Noorna, and she, waving her hand to him, was soon distant and as the white breast of a bird turned to the sun. Then went he to where Abarak was leaning, and summoned Koorookh, and the twain mounted him, and rose up high over the City of Shagpat to watch the ripening of the Event, as a vulture watcheth over the desert.
 
 ===Chinese===
 
-在侍卫雪亮弯刀的逼迫之下，巴巴·穆斯塔法只得第二次向沙格帕特的头颅挥刀；这第二回，他再次被一股浩瀚神力轰飞，穿过层层人群直飞至大殿的最深尽头，像一滩令人作呕的烂泥般瘫倒在地上痛苦扭曲；正当他心灰意冷之际，任凭他如何哀告抗辩、四肢酸软如泥，侍卫的冰冷刀尖再次抵上脊梁，逼迫他进行第三度尝试；人群中爆发出阵阵哄笑讥嘲，因人人皆欢欣雀跃、心花怒放；看哪！第三回他被更为凶猛的巨力悍然震飞，宛若自投石机中弹射而出的飞石，一路贯穿大殿，径直飞入殿外长空，飞越城墙之外，重重摔向茫茫荒野的极远之处。此时人群中爆发出震天动地的欢呼狂吼，宛若一曲响彻云霄的凯歌，皆因“独一神发”自沙格帕特的头顶雷霆矗立，烈焰熊熊，华光刺目教人无法逼视，而沙格帕特本人则在神发之下僵坐微笑；神发愈发庞大巍峨，径直穿透了大殿的穹顶，成为城中大街小巷尽皆可仰望的壮丽奇观；城外扎营的各路铁骑亦亲睹此景，无不赞叹称奇；对远方茫茫荒漠中的生灵、狂野的阿拉伯人、流浪的贝都因人（Bedouin）与朝圣的商队而言，它宛若一根贯通天地的擎天火柱。远方的诸邦城池纷纷探问此番天象异兆的原委，狡黠的托钵僧借机参详阐释，热忱的苦行僧据此宣讲教义，捷报信使欢天喜地在各城门与万邦疆土之间飞马传信；因这道神光之故，全天下的理发师尽皆抱头鼠窜，躲入狐狸的地穴中瑟瑟避难。就这样，“独一神发”在沙格帕特的头颅之上狂怒燃烧，以无可抗拒的绝代神光照耀了整整三日三夜；沧海中的游鱼成群结队浮出海面凝目仰望，长空中的飞鸟在狂烈神光周围尖叫盘旋、疯狂扑腾，直至沙格帕特城的大街小巷、清真寺、宣礼塔、明亮的圆顶、屋顶与穹顶之上，尽皆覆满了被烈火灼焦的兀鹰、雄鹰、秃鼻乌鸦、渡鸦、猎鹰以及各色飞禽的焦黑羽毛；世人与大千世界的尽头，正是通过“独一神发”这整整三日三夜的熊熊燃烧，真真切切见证了沙格帕特的无上凯旋。
+“哇！我也曾饱尝皮鞭之苦，我身为命定大事的主宰，难道为达目的借助此法还会假装心慈手软吗？凭这柄神剑起誓，绝无可能！”
+说罢，他再度阔步迈向山巅，转瞬间两尊神怪如离弦疾射的箭矢般停在他面前微微颤动。他高声问道：“事办妥了吗？”
+二怪答道：“分毫不差，忠贞不二。”
+于是他向努尔娜招手，她飞步奔上前去，高呼道：“我已参透妙计，亦明晓托付于我的重任；休要多言，在我离去之前拥抱我吧，我的未婚夫，我的主人！”
+他紧紧拥抱了她，引她来到两尊神怪跟前。接着他对神怪下令道：“护送她进城，神剑之奴仆，在城中好生守护她。若你们胆敢让任何妖风吹乱她头顶的一根秀发，看哪！我必挥剑一击将你们斩为两段，教九幽地府皆为之震颤。守在她身旁，直至听到巴巴·穆斯塔法的惨叫声，随后人潮中必起骚乱，万民将高呼让沙格帕特出来相见，亦会狂呼处死费什纳瓦特；届时国王审判大殿中必有百官集会；你们便引我的未婚妻前往彼处，寸步不离守护她。”他又对努尔娜道：“你可知我的用意？”
+她答道：“待宣判费什纳瓦特死刑之际，我便以沙格帕特新娘的身份现身大殿，以此救下我的生父。”她欢呼道：“噢，美妙欢乐的时刻即将到来！我在人间的幸福与你的无上荣光皆自此刻肇始。别了，我的未婚夫，我至爱的少年！我的心肝啊！有这双神怪相伴，绝无半点可惧可悲之处，你理当意气风发如催生曙光的朝阳。我的未婚夫啊，难道你不是征服女子芳心的一切化身吗？”
+希布利·巴加拉格高呼：“而你，努尔娜，乃是令男儿灵魂沉醉的一切化身！愿安拉保佑你，我的生命！”
+瞧啊！正当他们倾吐心中丰沛的情爱之际，两尊神怪携着努尔娜腾空而起，她向他挥手作别，不多时便化作远方在朝阳映照下的一点飞鸟白羽。随后他走向阿巴拉克斜倚之处，召来神鸟库鲁克，二人翻身骑上巨鸟，高高盘旋在沙格帕特城上空，宛如大漠上方盘旋的秃鹫般，静静注视着命定大事水到渠成。
 
 ## The Dish of Pomegranate Grain / 一盘石榴籽
 ===Original===
@@ -4570,6 +6466,143 @@ Now, she went flying back to the palace, and called shrill calls to the crowd, a
 
 当下她飞奔回王府大门，尖声呼唤聚集的人潮，将众人召入府中，亲自引路穿过花园；就在巴巴·穆斯塔法鼓起残余勇气欲施第二击、正俯身立在沙格帕特头顶准备动刀之际，汹涌的人群猛然撞碎了水榭门扉；他刹那间被人潮淹没生擒，被拉扯、拖曳、痛殴、撕扯与唾骂，恰若一艘在狂暴风浪中残帆摇摇欲坠的罹难破船，水手们正惊慌失措将货物、压舱物与粮饷尽数抛入大海。若任由这群狂怒的暴民处置，他委实转瞬便会丧命，但努尔娜让卡扎明白了将这厮押赴御前受审的妙处；暴民之中颇有几位德高望重的酋长（sheikh）与托钵僧（fakir），圣者们听从了卡扎的劝诫，竭力从乱拳之下救出巴巴·穆斯塔法，平息了弥漫的怒火，将巴巴·穆斯塔法一路押往坐落在城中心的巍峨王宫。国王一听闻有人图谋谋害沙格帕特、以及这桩石榴籽公案，立时下旨准许万民入内，凡审判大殿能容纳之人尽数放行；他命御林军严加看管巴巴·穆斯塔法，并降旨命人将沙格帕特依其原样、满头满脸涂着肥皂沫直接抬进王宫。王旨既出，沙格帕特被庄严肃穆地用软垫抬入王宫，烈性麻药的神效在此等惊天变故中始终保全了他的端庄安详，任凭外界狂潮汹涌、全城喧嚣震天，他始终在安宁与自得的中心沉沉安睡，纹丝不动。然而城中百姓一见他面庞被肥皂沫染得雪白，对巴巴·穆斯塔法玷污圣人的秽手与理发行当狂悖滔天的滔天怒火，便同对沙格帕特奔涌而出的无限崇敬激烈交织激荡，全场顿时爆发出震天怒吼，群情激愤，严词要求立即将巴巴·穆斯塔法处斩血祭在他们的神明沙格帕特脚下。正当晌午时分，沙格帕特全城百姓——男女老幼，各部酋长、托钵苦行僧与行会百工——团团合围了王宫，狂暴高呼，誓要将巴巴·穆斯塔法斩首血祭在他们顶礼膜拜的神明沙格帕特脚下。
 
+## The Burning of the Identical / 独一神发的燃烧
+===Original===
+
+Now, the Great Hall for the dispensing of justice in the palace of the King was one on which the architect and the artificers had lavished all their arts and subtleties of design and taste and their conceptions of uniformity and grandeur, so that none entered it without a sense of abasement, and the soul acknowledged awfulness and power in him that ruled and sat eminent on the throne of that hall. For, lo! the throne was of solid weighty gold, overhung with rich silks and purples; and the hall was lofty, with massive pillars, fifty on either side, ranging in stateliness down toward the blaze of the throne; and the pillars were pillars of porphyry and of jasper and precious marble, carven over all of them with sentences of the cunningest wisdom, distichs of excellence, odes of the poet, stanzas sharp with the incisiveness of wit, and that solve knotty points with but one stroke; and these pillars were each the gift of a mighty potentate of Earth or of a genie.
+In the centre of the hall a fountain set up a glittering jet, and spread abroad the breath of freshness, leaping a height of sixty feet, and shimmering there in a wide bright canopy with dropping silver sides. It was rumoured of the waters of this fountain that they were fed underground from the waters of the Sacred River, brought there in the reign of El Rasoon, a former sovereign in the City of Shagpat, by the labours of Zak﻿—a genie subject to the magic of Azrooka, the Queen of El Rasoon; but, of a surety, none of Earth were like to them in silveriness and sweet coolingness, and they were as wine to the weary.
+Now, the King sat on his throne in the hall, and around him his ministers, and Emirs, and chamberlains, and officers of state, and black slaves, and the soldiers of his guard armed with naked scimitars. And the King was as a sun in splendour, severely grave, and a frown on his forehead to darken kingdoms, for the attempt on Shagpat had stirred his kingly wrath, and awakened zeal for the punishment of all conspirators and offenders. So when Shagpat was borne in to the King upon his throne of cushions where he sat upright, smiling and inanimate, the King commanded that he should be placed at his side, the place of honour; and Shagpat was as a moon behind the whiteness of the lathers; even as we behold moon and sun together in the heavens, was Shagpat by the King.
+
+===Chinese===
+
+王宫中用于断狱听政的议事大殿，乃是建筑大师与百工巧匠倾注了一切精湛技艺、巧夺天工的设计与品位、以及和谐庄严之宏旨营造而成的杰作；凡涉足其间之人无不心生卑微敬畏，灵魂无不承认端坐于大殿宝座之上的统治者所拥有的浩瀚神威。看哪！那宝座通体由沉甸甸的纯金铸就，垂挂着华贵的锦缎与紫罗兰丝绸；大殿高耸崔嵬，左右两侧各有五十根巍峨巨柱，庄严肃穆地向着光芒四射的宝座延伸排开；那些巨柱由斑岩、碧玉与名贵大理石雕凿而成，通体刻满了穷极至理的智慧箴言、警策精妙的联句、诗人的颂歌，以及机敏犀利、一语点破疑难关隘的绝妙诗行；而这些立柱，每一根皆是人间显赫君王或通天神怪进奉的贡礼。
+大殿中央矗立着一座喷涌璀璨水流的喷泉，弥漫着沁人心脾的清新气息，泉水腾空跃起高达六十英尺，在半空化作一顶宽阔明耀的华盖，四缘垂落如银丝细雨。相传这泓泉水乃是借由地底水道自圣河（Sacred River）引渡而来，乃是在昔日沙格帕特之城的前朝君主埃尔·拉苏恩（El Rasoon）在位期间，受治于王后阿兹鲁卡（Azrooka）魔法的神怪扎克（Zak）劳作引水之功；委实而言，尘寰之中再无任何清泉能在银白澄澈与甘冽清凉上与此水媲美，对于劳顿之人而言更犹如提神琼浆。
+此时，国王端坐在大殿宝座之上，身旁簇拥着大臣、埃米尔（Emir）、侍从官、朝廷显贵、黑奴，以及手持出鞘弯刀的御前卫士。国王威光赫赫如当空烈日，神色极其肃穆庄严，眉宇间紧锁的怒容足以令万邦蒙阴，皆因有人竟敢图谋行刺沙格帕特，已然激起了他的雷霆之怒，点燃了严惩一切逆党与罪徒的炽烈杀心。当沙格帕特端坐在软垫宝座之上被抬至国王驾前时，他依旧身形僵卧笔挺，面带微笑，毫无生气；国王降旨将他安放在自己身侧的尊位；在雪白细腻的肥皂沫掩映下，沙格帕特宛如一轮明月；恰如苍穹之中日月同辉之景，沙格帕特此刻正与国王并肩而立。
+
+===Original===
+
+There was great hubbub in the hall at the entrance of Shagpat, and a hum of rage and muttered vehemence passed among the assembled people that filled the hall like a cavern of the sea, the sea roaring outside; but presently the King spake, and all hushed. Then said he, “O people! thought I to see a day that would shame Shagpat? he that has brought honour and renown upon me and all of this city, so that we shine a constellation and place of pilgrimage to men in remote islands and corners of the Earth? Yea! and to afreets and genii? Have I not castigated barbers, and brought barbercraft to degradation, so that no youth is taught to exercise it? And through me the tackle of the barber, is’t not a rusty and abominated weapon, and as a sword thrown by and broken, for that it dishonoured us? Surely, too, I have esteemed Shagpat precious.”
+While he spake, the King gazed on Shagpat, and was checked by passion at beholding him under the lather, so that the people praised Shagpat and the King. Then said he, “O people, who shall forecast disasters and triumphs? Lo, I had this day at dawn intelligence from recreant Oolb, and its King and Court, and of their return to do honour to Shagpat! And I had this day at dawn tidings, O people, from Shiraz, and of the adhesion of that vain city and its provinces to the might of Shagpat! So commenced the day, yet is he, the object of the world’s homage, within a few hours defiled by a lather and the hand of an impious one!”
+At these words of the King there rose a shout of vindictiveness and fury; but he cried, “Punishment on the offenders in season, O people! Probably we have not abased ourselves for the honour that has befallen us in Shagpat, and the distinction among nations and tribes and races, and creeds and sects, that we enjoy because of Shagpat. Behold! in abasement voluntarily undertaken there is exceeding brightness and exaltation; for how is the sun a sun save that daily he dippeth in darkness, to rise again freshly majestic? So then, be mine the example, O people of the City of Shagpat!”
+Thereupon lo, the King descended from his throne, and stripped to the loins, flinging away his glittering crown and his robes, and abased himself to the dust with loud cries and importunities and howls, and penitential ejaculations and sobbings; and it was in that hall as when the sun goeth down in storm.
+
+===Chinese===
+
+随着沙格帕特被抬入殿中，大殿内骤然爆发出震耳欲聋的喧嚣，愤怒的嗡鸣与愤懑的低吼在聚集的人群中涌动激荡，将大殿塞得宛如灌满狂潮的海蚀洞窟，殿外则是怒涛奔腾；然而随着国王开口说话，全场刹那间鸦雀无声。国王说道：“万民啊！我何曾想过会亲眼见到沙格帕特蒙羞的这一天？正是他为老夫、为这整座城郭带来了至高无上的荣宠与威名，教我等宛若璀璨星座般照临四方，成为远海诸岛与大千世界各方生灵朝圣之地！不错！连恶灵伊芙利特与通天神怪亦前来顶礼膜拜！我何尝不曾严惩理发师，将理发行当贬损至极，教城中再无青年敢习练这门手艺？因老夫之故，理发师的刀剪家什，如今难道不是一件锈迹斑斑、令人切齿作呕的秽器，犹如一把因玷辱我等尊严而被弃置折断的断剑吗？更有甚者，老夫向来将沙格帕特奉若无价至宝。”
+言语间，国王凝视着沙格帕特，一见他满头满脸涂满肥皂沫的模样，便气得语塞哽咽，万民见状齐声高呼赞颂沙格帕特与国王。随后国王又道：“万民啊，世间有谁能料定祸福吉凶？看哪，今晨破晓之际，老夫方才收到叛逆的奥尔布（Oolb）城传来的捷报，其国王与朝廷已幡然悔悟，重返敬奉沙格帕特的正道！今晨破晓之时，万民啊，老夫更接获设拉子（Shiraz）的佳音，那座虚荣傲慢的名城及其藩属诸邦皆已臣服于沙格帕特的神威之下！这一日开局何其壮丽，然而短短数个时辰之内，这位受万世景仰之人，竟然遭到了肥皂沫与狂悖之徒秽手的玷污！”
+闻听国王此言，人群中爆发出复仇与狂怒的震天怒吼；但国王高呼道：“惩治罪徒当顺应天时，万民啊！想必是我等平日未曾因领受沙格帕特赐予的殊荣、以及因沙格帕特而享誉万邦部落与诸宗各派之盛名，而向长天深深自省卑伏。看哪！凡甘愿自抑卑伏之人，必得享无上明耀与崇高显赫；皆因烈日之所以为烈日，不正因它每日沉入无边黑暗，方能在破晓之时焕发万丈光芒吗？故而万民啊，且让我们在复仇之前，先行虔敬卑伏吧！”
+说罢此言，国王缓步走下宝座，脱去王冠免胄，解开宽大的衣袍，五体投地匍匐在尘土之中；万民见状齐声发出悲怆的长号，尽皆仆地卑伏。
+
+===Original===
+
+Likewise the ministers of the King, and the Viziers and Emirs and officers of state, and slaves, and soldiers of the guard, bared their limbs, and fell beside the King with violent outcries and wailings; and the whole of the people in the hall prostrated their bodies with wailings and lamentations. And Baba Mustapha feigned to bewail himself, and Noorna bin Noorka knelt beside Kadza, and shrieked loudest, striking her breast and scattering her hair; and that hall was as a pit full of serpents writhing, and of tigers and lions and wild beasts howling, each pitching his howl a note above his neighbours, so that the tone rose and sank, and there was no one soul erect in that hall save Shagpat, he on his throne of cushions smiling behind the lathers, inanimate, serene as they that sin not. After an hour’s lapse there came a pause, and the people hearkened for the voice of the King; but in the intervals a louder moan would strike their ears, and they whispered among themselves, “ ’Tis that of the fakir, El Zoop!” and the moaning and howling prevailed again. And again they heard another moan, a deep one, as of the earth in its throes, and said among themselves, “ ’Tis that of Bootlbac, the drumbeater!” and this led off to the howl of Areep, the dervish; and this was followed by the shriek of Zeel, the garlic-seller; and the waul of Krooz el Krazawik, the carrier; and the complainings of Dob, the confectioner; and the groan of Sallap, the broker; and the yell of Azawool, the builder. There would have been no end to it known; but the King rose and commenced plucking his beard and his hair﻿—they likewise in silence. When he had performed this ceremony a space, the King called, and a basin of water was brought to him, and handed round by slaves, and all dipped in it their hands, and renewed their countenances and rearranged their limbs; and the hall brightened with the eye of the King, and he cried, “O people, lo, the plot is revealed to me, and ’tis a deep one; but, by this beard, we’ll strike at the root of it, and a blow of deadliness. Surely we have humiliated ourselves, and vengeance is ours! How say ye?”
+A noise like the first sullen growl of a vexed wild beast which telleth that fury is fast travelling and the teeth will flash, followed these words; and the King called to his soldiers of the guard, “Ho!
+
+===Chinese===
+
+国王麾下的朝臣大臣、维齐尔、埃米尔、朝廷重臣，乃至奴隶与侍卫将士，同样袒露肢体，伴着凄厉的号哭与哀嚎仆倒在国王身旁；大殿内的全体臣民亦尽皆俯首贴地，号啕悲泣，哀痛欲绝。巴巴·穆斯塔法亦佯装捶胸顿足悲嚎不已，努尔卡之子努尔娜则跪在卡扎（Kadza）身侧，尖叫哀号得尤为撕心裂肺，猛力捶胸扯散乱发；整座大殿宛如一口爬满翻滚毒蛇的深坑，又似猛虎、雄狮与各色猛兽群聚咆哮的兽穴，人人皆拼死将嗓门拔得高过身旁之人，声浪此起彼伏，大殿之内再无一人敢傲然直立，唯有沙格帕特一人除外——他高卧在软垫宝座之上，在肥皂沫后展颜含笑，僵然不动，安详得宛如从未沾染半点凡尘罪孽的圣人。过了整整一个时辰，哀声渐歇，万民静候国王降旨；然而在间隙之中，一声更为凄厉的哀鸣冷不防刺入众人耳鼓，人们私下窃窃私语：“那是托钵僧埃尔·祖普（El Zoop）的悲鸣！”于是哀嚎与咆哮声再度死灰复燃。紧接着他们又听得一声低沉深邃、宛如大地痉挛阵痛般的沉闷呻吟，彼此交头接耳道：“那是击鼓人布特尔巴克（Bootlbac）的呻吟！”这声呻吟随即引出了苦行僧阿利普（Areep）的长嚎；接着是卖大蒜的齐尔（Zeel）的尖叫；挑夫克鲁兹·埃尔·克拉扎维克（Krooz el Krazawik）如夜猫般的怪叫；糕点师傅多卜（Dob）的哀诉；掮客萨拉普（Sallap）的痛苦呻吟；以及建造工阿扎沃尔（Azawool）的狂怒咆哮。此番哀嚎本永无止息之时；然而国王霍然起身，开始默默扯拽自己的胡须与头发——全场众人亦在死寂中默默照做。待这一自惩仪典进行了一阵，国王传唤侍从，端呈上一盆清水，由奴隶们依次传递，众人尽皆将双手浸入水中，洗净面容，整肃仪容；随着国王威严双目的环视，大殿内顿时神光重现，国王高呼道：“万民啊，看哪，这桩阴谋已然昭然若揭，其心机深不可测；然而指老夫这把胡须起誓，我们必将直捣祸根，降下致命的绝罚痛击！我们委实已然深自卑伏，如今复仇的大权当归我们所有！你们意下如何？”
+伴随这番话音落下的，是一阵宛如被激怒的猛兽喉间最深沉的闷吼——那闷吼预示着狂怒正在狂奔席卷，森森利齿即将撕裂一切；国王随即高声传唤殿前卫士：“喂！
+
+===Original===
+
+forth with this wretch that dared defile Shagpat, the holy one! and on your heads be it to fetch hither Feshnavat, the son of Feil, that was my Vizier, he that was envious of Shagpat, and whom we spared in our clemency.”
+Some of the guard went from the hall to fulfil the King’s injunction on Feshnavat, others thrust forth Baba Mustapha in the eyes of the King. Baba Mustapha was quaking as a frog quaketh for water, and he trembled and was a tongueless creature deserted of his lower limbs, and with eyeballs goggling, through exceeding terror. Now, when the King saw him, he contracted his brows as one that peereth on a small and minute object, crying, “How! is’t such as he, this monster of audaciousness and horrible presumption? Truly ’tis said:
+
+> “ ‘For ruin and the deeds preluding change,
+
+Fear not great Beasts, nor Eagles when they range:
+
+But dread the crawling worm or pismire mean,
+
+Satan selects them, for they are unseen.’
+
+===Chinese===
+
+将那胆敢亵渎圣人沙格帕特的恶徒推上前来！更有费尔之子费什纳瓦特（Feshnavat, the son of Feil），那个曾官拜老夫维齐尔、因嫉恨沙格帕特而蒙老夫仁慈宽宥一命的逆党，若不将他押解至此，提你们的人头来见！”
+一部分侍卫奉旨匆匆奔出大殿前去缉拿费什纳瓦特，其余侍卫则一把将巴巴·穆斯塔法推搡到国王眼皮底下。巴巴·穆斯塔法吓得浑身哆嗦，宛如离水的青蛙般剧烈颤抖；他抖如筛糠，吓得双腿发软无法站立，舌头僵死无法言语，双眼圆睁凸出，惊恐到了极点。国王一见他这副模样，眉头紧锁，宛如端详一只极其微末丑陋的蛆虫，喝道：“什么！难道正是似他这般猥琐之徒，干下了这等胆大包天、狂悖至极的滔天逆举不成？正如古训所言：
+
+> ‘凡逢崩解破败与变乱前兆之举，
+
+切莫惊惧凶猛巨兽，莫惧翱翔天际之雄鹰：
+
+唯当戒备蠕动之微虫或卑贱之蝼蚁，
+
+撒旦（Satan）选中它们，皆因其遁于暗处隐匿无形。’
+
+===Original===
+
+“And this wretch is even of that sort, the select of Satan! Off with the top of the reptile, and away with him!”
+Now, at the issue of the mandate Baba Mustapha choked, and horror blocked the throat of confession in him, so that he did nought save stagger imploringly; but the prompting of Noorna sent Kadza to the foot of the throne, and Kadza bent her body and exclaimed, “O King of the age! ’tis Kadza, the espoused of Shagpat thy servant, that speaketh; and lo! a wise woman has said in my ear, ‘How if this emissary and instrument of the Evil One, this barber, this filthy fellow, be made to essay on Shagpat before the people his science and his malice? for ’tis certain that Shagpat is surrounded where he sitteth by genii invisible, defended by them, and no harm can hap to him, but an illumination of glory and triumph manifest’: and for this barber, his punishment can afterwards be looked to, O great King!”
+The King mused awhile and sank in his beard. Then said he to them that had hold of Baba Mustapha watching for the signal, “I have thought over it, and the means of bringing double honour on the head of Shagpat. So release this fellow, and put in his hands the tackle taken from him.”
+This was done, and the people applauded the wisdom of the King, and crowded forward with sharpness of expectation; but Baba Mustapha, when he felt in his hands the tackle, the familiar instruments, strength and wit returned to him in petty measures, and he thought, “Perchance there’ll yet be time for my nephew to strike, if he fail me not; fool that I was to look for glory, and not leave the work to him, for this Shagpat is a mighty one, powerful in fleas, and it needeth something other than tackle to combat such as he. A mighty one, said I? by Allah, he’s awful in his mightiness!”
+So Baba Mustapha kept delaying, and feigned to sharpen the blade, and the King called to him, “Haste! to the work! is it for thee, vile wretch, to make preparation for the accursed thing in our presence?” And the people murmured and waxed impatient, and the King called again, “Thou’lt essay this, thou wretch, without a head, let but another minute pass.”
+
+===Chinese===
+
+“而这恶徒正是此类货色，乃是撒旦钦选之徒！斩下这爬虫的头颅，拖出去！”
+斩首王旨一出，巴巴·穆斯塔法呼吸滞塞，极度的骇惧将求饶之词死死卡在喉咙里，只能站立不稳地连连踉跄作揖求饶；但在努尔娜的暗中授意下，卡扎抢步冲至王座脚下，躬身叩拜高呼道：“当世之王啊！此刻进言者乃是君王奴仆沙格帕特的原配正室卡扎；看哪！方才有一位智妇在我耳旁建言：‘何不让这魔鬼的爪牙与凶器、这肮脏卑劣的理发师，当着万民之面，在沙格帕特头顶施展其手艺与奸险伎俩？皆因沙格帕特端坐之处，身旁必有隐形神怪重重护持防卫，他断不可能受到分毫损伤，反能令其赫赫荣光与显赫凯旋昭示天下’；至于这理发师，待事后再行严加惩治亦不迟，伟大的君王啊！”
+国王沉吟良久，抚须深思。随后他对手执利刃正候旨斩杀巴巴·穆斯塔法的侍卫说道：“老夫深思熟虑，此举确能为沙格帕特的头颅带来双倍荣宠。放开这厮，将方才收缴的刀剪家什重新交还他手中。”
+侍卫当即遵旨而行，万民齐声喝彩称颂国王的英明睿智，满怀炽烈期盼争先恐后向前拥挤；然而巴巴·穆斯塔法一旦重握熟悉的刀剪器具，周身气力与机敏竟稍稍恢复了几分，暗自思量：“倘若我那侄儿不曾辜负于我，或许尚有充裕时辰等他雷霆一击；我真傻，妄图自个儿独揽奇功，竟未将差事全权交予他；皆因这沙格帕特法力滔天，周身跳蚤凶威难测，要降伏这等怪物非得寻常刀剪家什所能企及。我说他法力滔天？凭安拉起誓，他的神威简直骇人听闻！”
+于是巴巴·穆斯塔法故意拖延工夫，佯装磨砺刀锋；国王见状厉声呵斥道：“快动手！莫要磨蹭！难道容得你这肮脏贱民在大殿之上公然筹备行凶秽器不成？”万民亦纷纷焦躁鼓噪起来，国王复又厉喝：“若再敢延宕一分一秒，老夫便教你这无头恶鬼去剃！”
+
+===Original===
+
+So when Baba Mustapha could delay no longer, he sighed heavily and his trembling returned, and the power of Shagpat smote him with an invisible hand, so that he could scarce move; but dread pricked him against dread, and he advanced upon Shagpat to shear him, and assumed the briskness of the barber, and was in the act of bending over him to bring the blade into play, when, behold, one of the chamberlains of the King stood up in the presence and spake a word that troubled him, and the King rose and hurried to a balcony looking forth on the Desert, and on three sides of the Desert three separate clouds of dust were visible, and from these clouds presently emerged horsemen with spears and pennons and plumes; and he could discern the flashing of their helms and the glistening of steel-plates and armour of gold and silver. Seeing this, the colour went from the cheeks of the King and his face became as a pinched pomegranate, and he cried aloud, “What visitation’s this? *Awahy!* we are beset, and here’s abasement brought on us without self-abasing!” Meantime these horsemen detached themselves from the main bodies and advanced at a gallop, wheeling and circling round each other, toward the walls of the city, and when they were close they lowered their arms and made signs of amity, and proclaimed their mission and the name of him they served. So tidings were brought to the King that the Lords of three cities, with vast retinues, were come, by reason of a warning, to pay homage to Shagpat, the son of Shimpoor; and these three cities were the cities of Oolb, and of Gaf, and of Shiraz, even these!
+Now, when the King heard of it, he rejoiced with an exceeding joy, and arrayed himself in glory, and mounted a charger, the pride of his stables, and rode out to meet the Lords of the three cities surrounded by the horsemen of his guard. And it was within half-a-mile of the city walls that the four sovereigns met, and dismounted and saluted and embraced, and bestowed on one another kingly flatteries, and the titles of Cousin and Brother. So when the unctions of Royalty were over, these three Kings rode back to the city with the King that was their host, and the horsemen of the three kingdoms pitched their tents and camped outside the walls, making cheer.
+
+===Chinese===
+
+巴巴·穆斯塔法眼见再无拖延余地，长长叹了一口气，周身剧烈颤抖复起，沙格帕特体内散发出的滔天神威宛如一只无形的巨掌猛烈轰击在他身上，直压得他举步维艰；然而以惧克惧，死亡的阴影逼迫着他向前，他硬着头皮走向沙格帕特欲施剃发，强装出理发师的利落架势，正欲俯身挥刀开工之际，看哪！国王的一名侍从官霍然起身，在御前低语了一句令君王大为动容的话；国王随即离席，匆匆奔向俯瞰大漠的阳台；只见大漠的三面方位之上，各自腾起漫天滚滚烟尘，自那三股烟尘之中，转瞬杀出一队队手执长枪、高举旌旗与羽饰的披甲铁骑；他隐约辨认出他们头盔的寒光、钢甲与金银战甲的耀目光华。目睹此等阵仗，国王面色惨白如纸，面颊如被掐瘪的干瘪石榴，失声痛呼：“这究竟是何方神圣降临？呜呼哀哉（Awahy）！我们大难临头了，这般灭顶奇耻大辱竟不由分说降临在我们头上！”与此同时，那些骑兵脱离主力大阵，策马疾驰，彼此交错盘旋，直扑城郭脚下；待行至城墙近前，他们齐刷刷放下兵刃，打出示好的仪轨，高声宣告他们的使命以及所效忠之君王的名号。急报飞速呈递至国王案前：三大名城之君王各率浩荡随扈，因受神谕示警，特来向辛普尔之子沙格帕特躬身朝拜！而这三大名城，赫然正是奥尔布（Oolb）、加夫（Gaf）与设拉子（Shiraz）！
+国王闻听此讯，不由欣喜若狂，换上无上华服冠冕，翻身跨上御马厩中最为神骏的宝马良驹，在御前侍卫铁骑的簇拥下亲自出城迎候三大名城的君王。在距城墙不足半里之处，四国君王相聚，翻身下马，彼此致意、相拥问候，互相倾吐帝王间的赞誉阿谀，以“御堂兄”、“御弟”互称。待王室虚礼寒暄已毕，这三位国王随同东道主君王策马返回城中，而三国的大军铁骑则在城墙之外安营扎寨，举杯欢宴。
+
+===Original===
+
+Then the King of the City of Shagpat related to the three Kings the story of Shagpat and the attempt that had been made on him; and in the great Hall of Justice he ordained the erecting of thrones for them whereon to sit; and they, when they had paid homage to Shagpat, sat by him there on either side. Then the King cried, “This likewise owe we to Shagpat, our glory! See, now, how the might that’s in him shall defeat the machinations of evil, O my cousins of Oolb, and of Gaf, and of Shiraz.” Thereupon he called, “Bring forth the barber!”
+So Baba Mustapha was thrust forth by the soldiers of the guard; and the King of Shiraz, who was no other than the great King Shahpushan, exclaimed, when he beheld Baba Mustapha, “He? why, it is the prince of barbers and talkative ones! Hath he not operated on my head, the head of me in old time? Truly now, if it be in man to shave Shagpat, the hand of this barber will do it!”
+And the King of Oolb peered on Baba Mustapha, crying, “Even this fellow I bastinadoed!”
+And the King of Gaf, that was Kresnuk, famous in the annals of the time, said aloud, “I’m amazed at the pertinacity of this barber! To my court he came, searching some silly nephew, and would have shaved us all in spite of our noses; yea, talked my chief Vizier into a dead sleep, and so thinned him. And there was no safety from him save in thongs and stripes and lashes!”
+Now, upon that the King of the City cried, “Be the will of Allah achieved, and the inviolacy of Shagpat made manifest! Thou barber, thou! do thy worst to contaminate him, and take the punishment in store for thee. And if it is written thou succeed, then keep thy filthy life: small chance of that!”
+Baba Mustapha remembered the poet’s words:
+
+> “The abyss is worth a leap, however wide,
+
+When life, sweet life, is on the other side.”
+
+===Chinese===
+
+随后，沙格帕特之城国王向三位君王细细叙述了沙格帕特的神迹，以及那场加诸其身的未遂阴谋；在审判大殿之上，他传旨特地为三人设立宝座；三位君王向沙格帕特躬身致敬后，分坐于他左右两侧。国王随即高声宣称：“此等殊荣亦全仗沙格帕特之赐，他是我们的无上荣耀！奥尔布、加夫与设拉子的堂兄弟们啊，且看他体内所蕴藏的滔天神威，将如何粉碎邪祟的阴谋奸计！”言毕他断喝一声：“押上理发师！”
+于是御前侍卫一把将巴巴·穆斯塔法推搡出列；设拉子国王——正是大名鼎鼎的沙普尚国王（King Shahpushan）——一见巴巴·穆斯塔法，不由失声惊呼：“是他？哎呀，这不正是那位理发师中的至尊、多嘴多舌的第一巧舌吗！昔日他不曾在我头顶动过刀吗？委实而言，若世间真有人能剃光沙格帕特的毛发，唯有这理发师之妙手方能办到！”
+奥尔布国王亦斜眼打量着巴巴·穆斯塔法，高叫道：“我昨日才刚杖责过这厮的脚底板！”
+而加夫国王——在当朝青史中威名赫赫的克雷斯努克（Kresnuk）——亦朗声说道：“这理发师的死皮赖脸当真教我惊叹！他当年闯入我的宫廷，口口声声寻觅他那傻侄儿，竟不顾我等意愿非要将我们挨个儿剃个精光；是啊，他硬是用三寸不烂之舌将我的首席维齐尔说得昏睡如死，趁机将他剃了个干干净净。若非用皮鞭与棍棒狠狠抽打伺候，谁也休想从他魔掌下逃脱！”
+闻听此言，沙格帕特之城国王高呼道：“遵奉安拉之意旨，彰显沙格帕特之不可侵犯！你这理发师，且使出你的一切卑劣伎俩去玷污他吧，自领为你准备好的灭顶酷刑！倘若命中注定你能得手，老夫便饶了你那条贱命——不过绝无可能！”
+巴巴·穆斯塔法心头浮现出诗人的名句：
+
+> “纵然万丈深渊横亘于前，亦值得纵身一跃，
+
+只因那彼岸，乃是甘美之生机。”
+
+===Original===
+
+And he controlled himself to the mastery of his members, and stepped forward to essay once more the Shaving of Shagpat. Lo, the great hall was breathless, nought heard save the splashing of the fountain in its fall, and the rustle of the robe of Baba Mustapha as he aired his right arm, hovering round Shagpat like a bird about the nest; and he was buzzing as a bee ere it entereth the flower, and quivered like a butterfly when ’tis fluttering over a blossom; and Baba Mustapha sniffed at Shagpat within arm’s reach, fearing him, so that the people began to hum with a great rapture, and the King Shahpushan cried, “Aha! mark him! this monkey knoweth the fire!”
+But the King of the City of Shagpat was wroth, and commanded his guards to flourish their scimitars, and the keen light cut the chords of indecision in Baba Mustapha, and drove him upon Shagpat with a dash of desperation; and lo! he stretched his hand and brought down the blade upon the head of Shagpat. Then was the might of Shagpat made manifest, for suddenly in his head the Identical rose up straight, even to a level with the roof of that hall, burning as it had been an angry flame of many fiery colours, and Baba Mustapha was hurled from him a great space like a ball that reboundeth, and he was twisting after the fashion of envenomed serpents, sprawling and spurning, and uttering cries of horror. Surely, to see that sight the four Kings and the people bit their forefingers, and winked till the water stood in their eyes, and Kadza, turning about, exclaimed, “This owe we to the wise woman! where lurketh she?” So she called about the hall, “wise woman! wise woman!”
+Now, when she could find Noorna bin Noorka nowhere in that crowd, she shrieked exultingly, “ ’Twas a genie! *Wullahy!* all afreets, male and female, are in the service of Shagpat, my light, my eyes, my sun! I his moon!”
+Meantime the King of the City called to Baba Mustapha, “Hast thou had enough of barbering, O vile one? Ho! a second essay on the head of Shagpat! so shall the might that’s in him be indisputable, bruited abroad, and a great load upon the four winds.”
+
+===Chinese===
+
+他拼命克制住内心的惊骇，稳住四肢百骸，迈步向前再次尝试为沙格帕特剃发。看哪，巍峨的大殿内众人屏息凝神，唯听得见喷泉水花飞溅下落之声，以及巴巴·穆斯塔法展露右臂时衣袍拂动的窸窣微响；他像护巢之鸟般绕着沙格帕特游走徘徊；又似采蜜前的蜜蜂般嗡嗡作响，若振翅掠过花丛的彩蝶般瑟瑟微颤；巴巴·穆斯塔法在咫尺臂长之内提心吊胆嗅着沙格帕特的气息，人群中不由发出狂喜的低语呢喃，沙普尚国王高呼道：“哈哈！瞧他那模样！这猢狲深知烈火之威！”
+然而沙格帕特之城国王怒火中烧，传令侍卫挥舞明晃晃的弯刀，那刺目的寒光瞬间斩断了巴巴·穆斯塔法心中的犹疑，逼得他孤注一掷绝命扑向沙格帕特；看哪！他猛力探出手掌，操起刀刃直奔沙格帕特的头颅劈落。刹那间沙格帕特的神威轰然彰显，只见他头颅之中的“独一神发”（the Identical）霍然挺拔直立而起，笔直刺向大殿屋顶的高处，炽烈燃烧宛若一团由万道火色交织而成的狂暴烈焰；巴巴·穆斯塔法如一颗急弹开的皮球般被狠狠震飞数丈开外，如中毒的毒蛇般在地上一阵阵剧烈抽搐翻滚，双手乱抓乱蹬，口中吐出凄厉至极的惊怖惨叫。亲睹这番奇观，四位国王与满堂万民委实惊得死咬食指，连连揉眼直至泪水盈眶；卡扎转过身失声高呼：“这全仗那位智妇之功！她身在何处？”于是她在大殿中四处呼唤：“智妇！智妇啊！”
+当她在汹涌的人群中遍寻不着努尔卡之子努尔娜的身影时，她放肆地狂喜尖叫道：“那是一位神怪！指安拉起誓（wullahy），天地间的一切恶灵，无论雌雄，皆归我沙格帕特驱使！他是我之明光、我之双眸、我之烈日！而我是他的明月！”
+与此同时，城主国王向巴巴·穆斯塔法厉声喝道：“你这恶徒，理发的手艺可曾领教够了？喂！再向沙格帕特的头颅试上一刀！好教他体内的神威无可置疑，名扬四海，化作传遍四方大风的巍峨重负。”
+
+===Original===
+
+Now, Baba Mustapha was persuaded by the scimitars of the guard to a second essay on the head of Shagpat, and the second time he was shot away from Shagpat through the crowd and great assemblage to the extreme end of the hall, where he lay writhing about, abandoned in loathliness; and he in his despondency, and despite of protestation and the slackness of his limbs, was pricked again by the scimitars of the guard to a third essay on the head of Shagpat, the people jeering at him, for they were joyous, light of heart; and lo! the third time he was shot off violently, and whirled away like a stone from a sling, even into the outer air and beyond the city walls, into the distance of waste places. And now a great cry rose from the people, as it were a song of triumph, for the Identical stood up wrathfully from the head of Shagpat, burning in brilliance, blinding to look on, he sitting inanimate beneath it; and it waxed in size and pierced through the roof of the hall, and was a sight to the streets of the city; and the horsemen camped without the walls beheld it, and marvelled, and it was as a pillar of fire to the solitudes of the Desert afar, and the wild Arab and wandering Bedouins and caravans of pilgrimage. Distant cities asked the reason of that appearance, and the cunning fakir interpreted it, and the fervent dervish expounded from it, and messengers flew from gate to gate and from land to land in exultation, and barbers hid their heads, and were friendly with the fox in his earth, because of that light. So the Identical burned on the head of Shagpat as in wrath, and with exceeding splendour of attraction, three nights and three days; and the fishes of the sea shoaled to the sea’s surface and stared at it, and the fowls of the air congregated about the fury of the light with screams and mad flutters, till the streets and mosques and minarets and bright domes and roofs and cupolas of the City of Shagpat were blackened with scorched feathers of the vulture and the eagle and the rook and the raven and the hawk, and other birds, sacred and obscene; so was the triumph of Shagpat made manifest to men and the end of the world by the burning of the Identical three days and three nights.
+
+===Chinese===
+
+在侍卫雪亮弯刀的逼迫之下，巴巴·穆斯塔法只得第二次向沙格帕特的头颅挥刀；这第二回，他再次被一股浩瀚神力轰飞，穿过层层人群直飞至大殿的最深尽头，像一滩令人作呕的烂泥般瘫倒在地上痛苦扭曲；正当他心灰意冷之际，任凭他如何哀告抗辩、四肢酸软如泥，侍卫的冰冷刀尖再次抵上脊梁，逼迫他进行第三度尝试；人群中爆发出阵阵哄笑讥嘲，因人人皆欢欣雀跃、心花怒放；看哪！第三回他被更为凶猛的巨力悍然震飞，宛若自投石机中弹射而出的飞石，一路贯穿大殿，径直飞入殿外长空，飞越城墙之外，重重摔向茫茫荒野的极远之处。此时人群中爆发出震天动地的欢呼狂吼，宛若一曲响彻云霄的凯歌，皆因“独一神发”自沙格帕特的头顶雷霆矗立，烈焰熊熊，华光刺目教人无法逼视，而沙格帕特本人则在神发之下僵坐微笑；神发愈发庞大巍峨，径直穿透了大殿的穹顶，成为城中大街小巷尽皆可仰望的壮丽奇观；城外扎营的各路铁骑亦亲睹此景，无不赞叹称奇；对远方茫茫荒漠中的生灵、狂野的阿拉伯人、流浪的贝都因人（Bedouin）与朝圣的商队而言，它宛若一根贯通天地的擎天火柱。远方的诸邦城池纷纷探问此番天象异兆的原委，狡黠的托钵僧借机参详阐释，热忱的苦行僧据此宣讲教义，捷报信使欢天喜地在各城门与万邦疆土之间飞马传信；因这道神光之故，全天下的理发师尽皆抱头鼠窜，躲入狐狸的地穴中瑟瑟避难。就这样，“独一神发”在沙格帕特的头颅之上狂怒燃烧，以无可抗拒的绝代神光照耀了整整三日三夜；沧海中的游鱼成群结队浮出海面凝目仰望，长空中的飞鸟在狂烈神光周围尖叫盘旋、疯狂扑腾，直至沙格帕特城的大街小巷、清真寺、宣礼塔、明亮的圆顶、屋顶与穹顶之上，尽皆覆满了被烈火灼焦的兀鹰、雄鹰、秃鼻乌鸦、渡鸦、猎鹰以及各色飞禽的焦黑羽毛；世人与大千世界的尽头，正是通过“独一神发”这整整三日三夜的熊熊燃烧，真真切切见证了沙格帕特的无上凯旋。
+
 ## The Flashes of the Blade / 刀锋闪烁
 ===Original===
 
@@ -4712,2390 +6745,357 @@ So, while the scorpion was shooting in squares to escape from the circle, the fi
 
 正当巨蝎在火圈中左冲右突试图突围之际，喷火利喙的秃鹫飞掠而至，扑打双翼洒下一场倾盆大雨扑灭了烈焰，巨蝎与秃鹫一同围攻努尔娜，此时努尔娜已化作一只金鹰，隐于另外十九只金鹰之间。拉贝斯库拉特飞掠而过目睹战局，随手一挥将二十只金鹰增殖为一百只。神怪卡拉兹对她发出愤怒的咆哮，将她连同怀里的沙格帕特一同捆缚在下方大漠的一根石柱上。然而正当他腾空而起欲重新同努尔娜决战之际，希布利·巴加拉格派出剑之奴仆（Slaves of the Sword）前去支援未婚妻，阿巴拉克看见他俯冲疾驰至大地的偏远角落，随后驾着一朵云彩重返苍穹，云彩贴着大地疾驰，直奔巍峨大殿而来。瞧，希布利·巴加拉格穿过大殿的窗扇迈步而入，手里提着沙格帕特，此时沙格帕特已浑身瘫软，彻底丧失了一切行动的气力。库鲁克低空俯冲而至，背上载着巴巴·穆斯塔法，希布利·巴加拉格将阿巴拉克一把掷到鸟背上与他同坐。库鲁克随即载着二人呼啸远去；趁着苍穹激战方酣，希布利·巴加拉格迅速打起肥皂沫泼在沙格帕特头上，挥动利刃如疾风骤雨般开始剃发。看他挥刀的身影，宛若一只飞速旋转的火轮！他猛然停下动作，擦去面颊上的汗水。随后他高呼安拉的圣名，运足神力挥出精妙绝伦的最后一击，紧接着大地骇人地震颤呻吟，仿佛用幽冥之音向世人宣告命定大事的终局（the Mastery of the Event）。阿克利斯在宛若烈日般的熊熊光芒中显现，长空中的喧嚣骚动归于沉寂，烟霞向四方徐徐散去。希布利·巴加拉格已彻底将独一神发（the Identical）齐根斩断！努尔娜与支援她的诸神此前受尽敌群的凶残围攻；但转瞬之间妖魔鬼怪尽皆消散，卡拉兹与化作巨蝎的古雷尔卡（Goorelka）亦化为乌有。曙光洒落在沙格帕特光溜溜的秃顶之上。
 
-## The Genie Karaz / 神怪卡拉兹
+## Conclusion / 尾声
 ===Original===
 
-Now, when the voice of the Vizier had ceased, Shibli Bagarag exclaimed, “O Vizier, this night, no later, I’ll surprise Shagpat, and shave him while he sleepeth: and he shall wake shorn beside his spouse. *Wullahy!* I’ll delay no longer, I, Shibli Bagarag.”
-Said the Vizier, “Thou?”
-And he replied, “Surely, O Vizier! thou knowest little of my dexterity.”
-So the Vizier laughed, and Noorna bin Noorka laughed, and he was at a loss to interpret the cause of their laughter. Then said Noorna, “O my betrothed, there’s not a doubt among us of thy dexterity, nor question of thy willingness; but this shaving of Shagpat, *wullahy!* ’tis longer work than what thou makest of it.”
-And he cried, “How? because of the Chief of Identicals planted by thee in his head?”
-She answered, “Because of that; but ’tis the smallest opposer, that.”
-Then the Vizier said, “Let us consult.”
-So Shibli Bagarag gave ear, and the Vizier continued, “There’s first, the Chief of Identicals planted by thee in the head of that presumptuous fellow, O my daughter! By what means shall that be overcome?”
-She said, “I rank not that first, O Feshnavat, my father; surely I rank first the illusions with which Rabesqurat hath surrounded him, and made it difficult to know him from his semblances, whenever real danger threateneth him.”
-The Vizier assented, saying, “Second, then, the Chief of Identicals?”
-She answered, “Nay, O my father; second, the weakness that’s in man, and the little probability of his finishing with Shagpat at one effort; and there is but a sole chance for whoso attempteth, and if he faileth, ’tis forever he faileth.”
-So the Vizier said, “Even I knew not ’twas so grave! Third, then, the Chief of Identicals?”
-She replied, “Third! which showeth the difficulty of the task. Read ye not, first, how the barber must come upon Shagpat and fix him for his operation; second, how the barber must be possessed of more than mortal strength to master him in so many strokes; third, how the barber must have a blade like no other blade in this world in sharpness, in temper, in velocity of sweep, that he may reap this crop which flourisheth on Shagpat, and with it the magic hair which defieth edge of mortal blades?”
-Now, the Vizier sighed at the words, saying, “Powerful is Shagpat. I knew not the thing I undertook. I fear his mastery of us, and we shall be contemned﻿—objects for the red finger of scorn.”
+So was shaved Shagpat, the son of Shimpoor, the son of Shoolpi, the son of Shullum, by Shibli Bagarag, of Shiraz, according to preordainment.
+The chronicles relate, that no sooner had he mastered the Event, than men on the instant perceived what illusion had beguiled them, and, in the words of the poet﻿—
 
-===Chinese===
-
-宰相话音刚落，希布利·巴加拉格（Shibli Bagarag）便高呼道：“宰相大人，就在今夜，绝不再拖延，我定要打沙格帕特（Shagpat）一个措手不及，趁他沉睡之际将他剃光；待他醒来，必已光溜溜地躺在妻子身旁。凭安拉起誓（Wullahy）！我希布利·巴加拉格绝不再拖延！”
-宰相问：“凭你？”
-他答道：“千真万确，宰相大人！您对我手艺的敏捷利落实在知之甚少。”
-宰相闻言大笑起来，努尔卡之子努尔娜（Noorna bin Noorka）也忍俊不禁，他一时摸不着头脑，不知二人为何发笑。接着努尔娜开口道：“我的未婚夫啊，我们丝毫不怀疑你的精湛敏捷，更不怀疑你的满腔热忱；但剃度沙格帕特（the shaving of Shagpat）这桩大事，凭安拉起誓（Wullahy）！绝非你想象得那般简单轻巧。”
-他急忙追问：“这是为何？难道是因为你植入他头顶的众神发之魁（the Chief of Identicals）？”
-她答道：“这确是一由，但那不过是其中最小的阻碍罢了。”
-宰相道：“让我们从长计议。”
-于是希布利·巴加拉格洗耳恭听，宰相接着道：“我的女儿啊，首先便是你植入那个狂妄之徒头顶的众神发之魁！究竟该如何克制它？”
-她道：“我并未将此列为首要之难，我的父亲费什纳瓦特（Feshnavat）；在我看来，首要之难乃是拉贝斯库拉特（Rabesqurat）围绕在他周遭布下的重重幻象，每当真切的凶险逼近之际，教人根本分不清哪个是他、哪个是他的替身。”
-宰相点头称是，问道：“那么排在第二位的，可是众神发之魁？”
-她答道：“非也，父亲；排在第二位的，是凡人与生俱来的软弱，以及极难一鼓作气将沙格帕特彻底剃尽；凡尝试之人唯有一次机会，一旦失手，便永无翻盘之日。”
-宰相叹道：“连我都未曾料到事情竟凶险至此！那么排在第三位的，才是众神发之魁？”
-她答道：“正是第三！由此可见这桩差事何其艰难。难道你们不明白：第一，理发师必须设法近身制住沙格帕特，使其无法动弹；第二，理发师必须拥有超越凡人的神力，方能在数刀之内彻底将他降伏；第三，理发师必须拥有一柄世间罕匹的神刃，其锋利、韧性与挥斩之迅猛举世无双，方能收割沙格帕特身上疯长的须发，并斩断那凡间利刃绝难伤其分毫的魔发？”
-听到这里，宰相不禁长叹一声，道：“沙格帕特法力滔天。我此前竟不知自己挑起的是何等重担。只怕到头来反被他制服，落得受人唾弃，沦为千夫所指的耻辱笑柄。”
-
-===Original===
-
-Noorna turned to Shibli Bagarag and asked, “Do the three bonds of enterprise﻿—vengeance, ambition, and love﻿—shrink in thee from this great contest?”
-Shibli Bagarag said, “ ’Tis terrible! on my head be it!”
-She gazed at him a moment tenderly, and said, “Thou art worthy of what is in store for thee, O my betrothed! and I think little of the dangers, in contemplation of the courage in thee. Lo, if vengeance and ambition spur thee so, how will not love when added to the two?”
-Then said she, “As to the enchantments and spells that shall overreach him, and as to the blade wherewith to shear him?”
-Feshnavat exclaimed, “Yonder’s indeed where we stumble and are tripped at starting.”
-But she cried, “What if I know of a sword that nought on Earth or under resisteth, and before the keen edge of which all Illusions and Identicals are as summer grass to the scythe?”
-They both shouted, “The whereabout of that sword, O Noorna!”
-So she said, “ ’Tis in Aklis, in the mountains of the Kush; and the seven sons of Aklis sharpen it day and night till the adventurer cometh to claim it for his occasion. Whoso succeedeth in coming to them they know to have power over the sword, and ’tis then holiday for them. Many are the impediments, and they are as holes where the fox haunteth. So they deliver to his hand the sword till his object is attained, his Event mastered, smitten through with it; and ’tis called the Sword of Events. Surely, with it the father of the Seven vanquished the mighty Roc, Kroojis, that threatened mankind with ruin, and a stain of the Roc’s blood is yet on the hilt of the sword. How sayest thou, O Feshnavat﻿—shall we devote ourselves to get possession of that Sword?”
-So the Vizier brightened at her words, and said, “O excellent in wisdom and star of counsel! speak further, and as to the means.”
-Noorna bin Noorka continued, “Thou knowest, O my father, I am proficient in the arts of magic, and I am what I am, and what I shall be, by its uses. ’Tis known to thee also that I hold a genie in bondage, and can utter ten spells and one spell in a breath. Surely my services to the youth in his attainment of the Sword will be beyond price!
-
-===Chinese===
-
-努尔娜转向希布利·巴加拉格，问道：“驱使凡人建功立业的三大纽带——复仇、抱负与情爱——是否会令你在如此严峻的较量面前退缩？”
-希布利·巴加拉格道：“纵使凶险万状，我也甘愿一力承担！”
-她含情脉脉地注视了他片刻，说道：“我的未婚夫啊，你配得上等待着你的崇高宿命！看到你这般英勇无畏，那些艰难险阻在我眼中便算不得什么了。试想，若复仇与抱负已然教你如此奋勇，待情爱融入其中，又该激发出何等惊人的力量？”
-随后她又道：“至于克制其法力的符咒，以及用于剃度的利刃，又该从何处着手？”
-费什纳瓦特感叹道：“这正是我们起步维艰、寸步难行之处。”
-她却高呼道：“若我知晓有一柄神剑，无论天上地下皆无物可当，在其锋芒之下，世间一切幻象（Illusions）与神发（Identicals）皆如夏草遭遇镰刀般不堪一击，又当如何？”
-二人异口同声喊道：“那柄神剑在何方，努尔娜？”
-她答道：“此剑藏于库什（Kush）山脉的阿克利斯（Aklis）；阿克利斯的七个儿子日夜不停地磨砺此剑，专候勇者前来因时取剑。凡能历经万难来到他们面前之人，他们便知其拥有驾驭此剑的资格，届时他们便可功德圆满、得享安歇。前路关卡重重，险恶如狡狐出没的洞穴。他们会将神剑交付勇者之手，直至大功告成，凭此神剑将命定大事（the Event）彻底劈开、降伏于掌中；此剑因此得名‘胜事之剑’（the Sword of Events）。昔日，那七子的生父正是凭借此剑诛灭了企图毁灭苍生的大鹏鸟克鲁吉斯（Kroojis），剑柄上至今仍残留着大鹏鸟的血迹。意下如何，我的父亲费什纳瓦特——我们是否全力以赴夺取此剑？”
-宰相闻言神色大振，喜道：“智慧卓绝之女、指路明灯啊！快细细道来，我们该当如何行事。”
-努尔卡之子努尔娜继续说道：“父亲，您深知我精通各门巫术，我之所以能有今日与未来，全赖巫术之功。您亦知晓我手中奴役着一尊神怪，一口气便能连施十一道咒语。在这少年夺取神剑的征途中，我能助他的一臂之力必是无价之宝！
-
-===Original===
-
-Now to reach Aklis and the Sword there are three things needed﻿—charms: and one is a phial full of the waters of Paravid from the wells in the mountain yonside the desert; and one, certain hairs that grow in the tail of the horse Garraveen, he that roameth wild in the meadows of Melistan; and one, that the youth gather and bear to Aklis, for the white antelope Gulrevaz, the Lily of the Lovely Light that groweth in the hollow of the crags over the Enchanted Sea: with these spells he will command the Sword of Aklis, and nothing can bar him passage. Moreover I will expend in his aid all my subtleties, my transformations, the stores of my wisdom. Many seek this Sword, and people the realms of Rabesqurat, or are beasts in Aklis, or crowned Apes, or go to feed the Roc, Kroojis, in the abyss beneath the Roc’s-egg bridge; but there’s virtue in Shibli Bagarag: *wullahy!* I am wistful in him of the hand of Destiny, and he will succeed in this undertaking if he dareth it.”
-Shibli Bagarag cried, “At thy bidding, O Noorna! Care I for dangers? I’m on fire to wield the Sword, and master the Event.”
-Thereupon, Noorna bin Noorka arose instantly, and took him by the cheeks a tender pinch, and praised him. Then drew she round him a circle with her forefinger that left a mark like the shimmering of evanescent green flame, saying, “White was the day I set eyes on thee!” Round the Vizier, her father, she drew a like circle; and she took an unguent, and traced with it characters on the two circles, and letters of strange form, arrowy, lance-like, like leaning sheaves, and crouching baboons, and kicking jackasses, and cocks a-crow, and lutes slack-strung; and she knelt and mumbled over and over words of magic, like the drone of a bee to hear, and as a roll of water, nothing distinguishable. After that she sought for an unguent of a red colour, and smeared it on a part of the floor by the corner of the room, and wrote on it in silver fluid a word that was the word “Eblis,” and over that likewise she droned awhile. Presently she arose with a white-heated face, the sweat on her brow, and said to Shibli Bagarag and Feshnavat hurriedly and in a harsh tone, “How? have ye fear?”
-They answered, “Our faith is in Allah, our confidence in thee.”
-Said she then, “I summon the genie I hold in bondage. He will be wrathful; but ye are secure from him.
-
-===Chinese===
-
-如今若要抵达阿克利斯并取得神剑，需备齐三样护身法宝：其一，是装满大漠彼方深山古井中帕拉维德之水（the waters of Paravid）的小药瓶；其二，是游荡在梅利斯坦（Melistan）草场上的野马加拉文（Garraveen）尾巴上的若干缕鬃毛；其三，是少年必须采撷生长在迷境之海（the Enchanted Sea）峭壁石缝中的妙光百合（the Lily of the Lovely Light），带往阿克利斯献给那头白羚羊古尔雷瓦兹（Gulrevaz）：备齐这三桩法宝，他便能号令阿克利斯神剑，天地间再无阻碍能拦住他的去路。不仅如此，我更会倾尽平生所学，以一切机巧、变形术与满腹韬略全力相助。世间求取此剑者数不胜数，却大多沦为拉贝斯库拉特领地的亡魂，或变成阿克利斯的走兽、戴王冠的猿猴，或跌落大鹏蛋石桥底下的万丈深渊，沦为大鹏鸟克鲁吉斯腹中的口粮；然而希布利·巴加拉格身负异禀：凭安拉起誓（wullahy）！我在他身上真切感受到了命运之手的主宰，只要他敢作敢当，此行必克大功。”
-希布利·巴加拉格高呼：“悉听你的差遣，努尔娜！我何惧凶险？我早已满腔热血，誓要挥舞神剑，成就命定大事！”
-努尔卡之子努尔娜闻言当即起身，温存地轻捏他的脸颊，对他赞赏有加。接着她用食指在他周身画了一道圆圈，指尖留下一道如幽幽青焰般闪烁跳动的痕迹，口中说道：“初遇你之日乃吉祥之日！”随后她在父亲宰相身周亦画下了同样的圆圈；她取出一盒油膏，在两个圆圈周围勾勒出神秘的符文与形状怪异的字母，有的形似箭矢，有的利如长矛，有的状如斜倚的麦捆、蜷伏的狒狒、尥蹶子的野驴、啼鸣的雄鸡以及松了弦的鲁特琴；她双膝跪地，翻来覆去喃喃念诵咒语，听来宛如群蜂嗡鸣，又似流水翻滚，教人浑然莫辨。随后她又寻出一盒红色的药膏，涂抹在房间一角的地板上，以银色药液在上面书写了一个名讳，赫然便是“易卜劣斯”（Eblis），她俯在上面同样低吟了良久。不多时，她面带苍白狂热之色缓缓站起，额头上沁满了汗珠，急促而厉声对希布利·巴加拉格与费什纳瓦特道：“怎么？你们心中可有畏惧？”
-二人齐声答道：“我们虔信安拉，对你深信不疑。”
-她这才说道：“我即将召唤那尊被我奴役的神怪。他必会怒火滔天；但在这圆圈之中，你们安然无恙。
-
-===Original===
-
-He’s this moment in the farthest region of Earth, doing ill, as is his wont, and the wont of the stock of Eblis.”
-So the Vizier said, “He’ll be no true helper, this genie, and I care not for his company.”
-She answered, “O my father! leave thou that to me. What says the poet?﻿—
-
-> “ ‘It is the sapiency of fools,
-
-To shrink from handling evil tools.’ ”
-
-===Chinese===
-
-“他此时此刻正身处大地最偏远的角落作恶多端，这正是他的本性，亦是易卜劣斯一脉子孙的宿习。”
-宰相闻言说道：“这神怪绝不会是真心相助的盟友，我可不愿与他为伍。”
-她答道：“父亲！一切交由我来处置便是。正如诗人所言：
-
-> ‘凡遇恶物便畏缩不敢御用者，
-> 乃是愚人自命的聪明。’
-
-===Original===
-
-Now, while she was speaking, she suddenly inclined her ear as to a distant noise; but they heard nothing. Then, after again listening, she cried in a sharp voice, “Ho! muffle your mouths with both hands, and stir not from the ring of the circles, as ye value life and its blessings.”
-So they did as she bade them, and watched her curiously. Lo! she swathed the upper and lower part of her face in linen, leaving the lips and eyes exposed; and she took water from an ewer, and sprinkled it on her head, and on her arms and her feet, muttering incantations. Then she listened a third time, and stooped to the floor, and put her lips to it, and called the name, “Karaz!” And she called this name seven times loudly, sneezing between whiles. Then, as it were in answer to her summons, there was a deep growl of thunder, and the palace rocked, tottering; and the air became smoky and full of curling vapours. Presently they were aware of the cry of a cat, and its miaulings; and the patch of red unguent on the floor parted and they beheld a tawny cat with an arched back. So Noorna bin Noorka frowned fiercely at the cat, and cried, “This is thy shape, O Karaz; change! for it serves not the purpose.”
-The cat changed, and was a leopard with glowing yellow eyes, crouched for the spring. So Noorna bin Noorka stamped, and cried again, “This is thy shape, O Karaz; change! for it serves not the purpose.”
-And the leopard changed, and was a serpent with many folds, sleek, curled, venomous, hissing.
-Noorna bin Noorka cried in wrath, “This is thy shape, O Karaz; change! or thou’lt be no other till Eblis is accepted in Paradise.”
-And the serpent vanished. Lo! in its place a genie of terrible aspect, black as a solitary tree seared by lightning; his forehead ridged and cloven with red streaks; his hair and ears reddened; his eyes like two hollow pits dug by the shepherd for the wolf, and the wolf in them. He shouted, “What work is it now, thou accursed traitress?”
-Noorna replied, “I’ve need of thee!”
-He said, “What shape?”
-She answered, “The shape of an ass that will carry two on its back, thou Perversity!”
-Upon that, he cried, “O faithless woman, how long shall I be the slave of thy plotting? Now, but for that hair of my head, plucked by thy hand while I slept, I were free, no doer of thy tasks. Say, who be these that mark us?”
-
-===Chinese===
-
-她话音刚落，便抬头凝神侧耳倾听；她用亚麻布紧紧缠绕住自己脸部的上下两端，只露出双唇与双目；随后自水壶中取水，洒在自己的头顶、双臂与双足之上，口中念念有词。接着她第三次侧耳倾听，弯腰俯伏在地，以唇贴地，呼唤那个名字：“卡拉兹（Karaz）！”她接连高声呼唤了七次这个名号，其间时不时打着喷嚏。紧接着，仿佛是在应答她的召请，平地响起一阵低沉可怖的滚雷，整座宫殿剧烈摇晃、几近坍塌；殿内空气弥漫着浓烟，缭绕着滚滚烟雾。不多时，众人听见一阵阵猫叫声；地板上那块涂着红色药膏的地方骤然裂开，只见一只拱起脊背的黄褐皮毛野猫显现出来。努尔卡之子努尔娜见状厉声皱眉，对着野猫喝道：“这便是你的化身吗，卡拉兹；速速变换！这般模样派不上用场。”
-野猫应声而变，化作一头闪烁着黄色凶光的金钱豹，伏地蓄势待扑。努尔卡之子努尔娜用力顿足，再度喝道：“这便是你的化身吗，卡拉兹；速速变换！这般模样派不上用场。”
-金钱豹随即变换，化作一条盘绕层叠的长蛇，鳞片光滑，身躯蜿蜒盘曲，口吐毒信，嘶嘶作响。
-努尔卡之子努尔娜勃然大怒道：“这便是你的化身吗，卡拉兹；速速变换！否则在易卜劣斯重获乐园恩准之前，你便永生永世以此模样苟活！”
-长蛇瞬间消逝无踪。看哪！取而代之的是一尊相貌可怖的神怪，浑身漆黑如被雷殛焦枯的孤树；额头布满纵横交错的血红裂痕；须发与双耳赤红如火；一双怪眼犹如牧羊人用来捕狼的幽深陷坑，而坑底正卧着恶狼。他狂暴咆哮道：“你这该死的女叛徒，如今又要派我做什么苦差？”
-努尔娜答道：“我需用你！”
-他问：“要何模样？”
-她答道：“化作一头足以承载二人骑乘的毛驴，你这冥顽不灵的顽孽！”
-神怪闻言大吼道：“无信无义的妇人，我还要被你的阴谋诡计奴役到几时？若非你趁我熟睡之际拔下了我头顶的那根发丝，我早已是自由之身，何须为你效犬马之劳。快说，那两个打量着我们的厮鸟是何人？”
-
-===Original===
-
-She answered, “One, the Vizier Feshnavat; and one, Shibli Bagarag of Shiraz, he that’s destined to shave Shagpat, the son of Shimpoor, the son of Shoolpi, the son of Shullum; and the youth is my betrothed.”
-Now, at her words the whole genie became as live coal with anger, and he panted black and bright, and made a stride toward Shibli Bagarag, and stretched his arm out to seize him; but Noorna blew quickly on the circles she had drawn, and the circles rose up in a white flame high as the heads of those present, and the genie shrank hastily back from the flame, and was seized with fits of sneezing. Then she said in scorn, “Easily, O Karaz, is a woman outwitted! Surely I could not guess what would be thy action! and I was wanting in foresight and insight! and I am a woman bearing the weight of my power as a woodman staggereth under the logs he hath felled!”
-Now, at her words the whole genie became as live coal with anger, and he panted black and bright, and made a stride toward Shibli Bagarag, and stretched his arm out to seize him; but Noorna blew quickly on the circles she had drawn, and the circles rose up in a white flame high as the heads of those present, and the genie shrank hastily back from the flame, and was seized with fits of sneezing. Then she said in scorn, “Easily, O Karaz, is a woman outwitted! Surely I could not guess what would be thy action! and I was wanting in foresight and insight! and I am a woman bearing the weight of my power as a woodman staggereth under the logs he hath felled!”
-So she taunted him, and he still sneezing and bent double with the might of the sneeze. Then said Noorna in a stern voice, “No more altercation between us! Wait thou here till I reappear, Karaz!”
-Thereupon, she went from them; and the two, Feshnavat and Shibli Bagarag, feared greatly being left with the genie, for he became all colours, and loured on them each time that he ceased sneezing. He was clearly menacing them when Noorna returned, and in her hand a saddle made of hide, traced over with mystic characters and gold stripes.
-So she cried, “Take this!” Then, seeing he hesitated, she unclosed from her left palm a powder, and scattered it over him; and he grew meek, and the bending knee of obedience was his, and he took the saddle. So she said, “ ’Tis well! Go now, and wait outside the city in the shape of an ass, with this saddle on thy back.”
-
-===Chinese===
-
-她答道：“一位是宰相费什纳瓦特；另一位是设拉子的希布利·巴加拉格，正是命中注定要剃光舒伦之子舒尔皮之子欣普尔之子沙格帕特之人；这少年乃是我的未婚夫。”
-神怪听闻此言，浑身因狂怒而烧得如同一块滚烫的活炭，喘息间黑亮凶光闪烁，跨步上前直扑希布利·巴加拉格，伸出巨臂欲将他生擒；但努尔娜迅速吹了一口气拂过她画下的圆圈，圈子顿时升腾起一人多高的炽白烈焰，神怪见状慌忙倒退躲避烈火，紧接着连打喷嚏止不住。于是她轻蔑讥讽道：“女人当真容易被瞒过哄骗啊，卡拉兹！我怎会料不到你的一举一动？莫非我还欠缺远见与洞察？莫非我这弱女子扛不起自身的法力，恰似樵夫被自己砍倒的原木压得步履蹒跚不成？”
-神怪听闻此言，浑身因狂怒而烧得如同一块滚烫的活炭，喘息间黑亮凶光闪烁，跨步上前直扑希布利·巴加拉格，伸出巨臂欲将他生擒；但努尔娜迅速吹了一口气拂过她画下的圆圈，圈子顿时升腾起一人多高的炽白烈焰，神怪见状慌忙倒退躲避烈火，紧接着连打喷嚏止不住。于是她轻蔑讥讽道：“女人当真容易被瞒过哄骗啊，卡拉兹！我怎会料不到你的一举一动？莫非我还欠缺远见与洞察？莫非我这弱女子扛不起自身的法力，恰似樵夫被自己砍倒的原木压得步履蹒跚不成？”
-她这般连连出言讥诮，神怪仍在不住打喷嚏，整个人被剧烈的喷嚏折腾得弯腰躬身。接着努尔娜严厉呵斥道：“休要再多费唇舌！在此静候，待我回来，卡拉兹！”
-说罢，她转身离去；费什纳瓦特与希布利·巴加拉格同这尊神怪独处，心中惊惧万分，只见他通体变幻出万道凶光，每打完一个喷嚏便狠狠怒视二人。正当他明显目露杀机、虎视眈眈之际，努尔娜回到了殿中，手里托着一具由兽皮制成的鞍辔，上面描绘着神秘的符文与道道金纹。
-她喝道：“接下此物！”见他犹豫不决，她摊开左掌，将掌心中的一撮药粉洒在他身上；神怪顿时变得驯服温顺，曲膝下跪遵从法旨，伸手接过了鞍辔。于是她道：“甚好！如今便速去城外等候，化作毛驴模样，背上披挂此鞍。”
-
-===Original===
-
-The genie groaned, and said, “To hear is to obey!” And he departed with those words, for she held him in bondage. Then she calmed down the white flames of the circles that enclosed Shibli Bagarag and the Vizier Feshnavat, and they stepped forth, marvelling at the greatness of her sorceries that held such a genie in bondage.
-
-===Chinese===
-
-神怪哀叹一声，道：“谨遵法旨！”说完便奉命离去，盖因他受制于她的法力羁绊。随后努尔娜平息了笼罩在希布利·巴加拉格与宰相费什纳瓦特身周的白色火圈，二人迈步走出，无不惊叹于她通天彻地的巫术，竟能将这等凶顽的神怪死死禁锢掌控。
-
-## The Horse Garraveen / 神驹加拉文
-===Original===
-
-Now, they descended leisurely the slopes of the mountain, and when they were again in the green of its base, Noorna called to the ass, “Ho! Karaz! Sniff now the breezes, for the end of our journey by night is the meadows of Melistan. Forward in thy might, and bray not when we are in them, for thy comfort’s sake!”
-The ass sniffed, turning to the four quarters, and chose a certain direction, and bore them swiftly over hills and streams eddying in silver; over huge mounds of sand, where the tents of Bedouins stood in white clusters; over lakes smooth as the cheeks of sleeping loveliness; by walls of cities, mosques, and palaces; under towers that rose as an armed man with the steel on his brows and the frown of battle; by the shores of the pale foaming sea it bore them, going at a pace that the Arab on his steed outstrippeth not. So when the sun was red and the dews were blushing with new light, they struggled from a wilderness of barren broken ground, and saw beneath them, in the warm beams, green, peaceful, deep, the meadows of Melistan. They were meadows dancing with flowers, as it had been fresh damsels of the mountain, fair with variety of colours that were so many gleams of changing light as the breezes of the morn swept over them; lavish of hues, of sweetness, of pleasantness, fir for the souls of the blest.
-Then, after they had gazed awhile, Noorna bin Noorka said, “In these meadows the horse Garraveen roameth at will. Heroes of bliss bestride him on great days. He is black to look on; speed quivers in his flanks like the lightning; his nostrils are wide with flame; there is that in his eye which is settled fire, and that in his hoofs which is ready thunder; when he paws the Earth kingdoms quake: no animal liveth with blood like the horse Garraveen. He is under a curse, for that he bore on his back one who defied the Prophet. Now, to make him come to thee thou must blow the call of battle, and to catch him thou must contrive to strike him on the fetlock as he runs with this musk-ball which I give thee; and to tame him thou must trace between his eyes a figure or the crescent with thy forenail. When that is done, bring him to me here, where I await thee, and I will advise thee further.”
-So she said, “Go!”
-
-===Chinese===
-
-他们从容不迫地下了山坡，当再次踏上山脚的青葱草木时，努尔娜呼唤毛驴道：“喂！卡拉兹！快嗅嗅风向，我们今夜行程的终点便是梅利斯坦（Melistan）草场。使出你的全部气力前行，到了草场切勿乱叫，这可是为了你自己的安危着想！”
-毛驴四面嗅了嗅，选定了一个方向，驮着他们迅疾飞奔，穿过重重山峦与银波荡漾的溪流；掠过浩瀚的沙丘，那里的贝都因人帐篷宛如一簇簇白云；越过平滑如沉睡佳人脸颊的湖泊；掠过城墙、清真寺与巍峨宫殿；穿过那宛如顶盔贯甲、怒容满面的披甲武士般高耸的塔楼；沿着翻卷着惨白浪花的海岸疾驰，速度之快，纵是策马疾驰的阿拉伯骑士也难以企及。当日轮泛红、晨露在初升曙光中泛起羞红之色时，他们终于穿过了一片崎岖荒凉的荒野，只见在他们脚下的温暖晨曦中，苍翠、静谧、深邃的梅利斯坦草场展现在眼前。那片草场上百花摇曳起舞，宛如山野间亭亭玉立的娇俏少女，晨风轻拂而过，万紫千红变幻出道道流光；那里芬芳馥郁、令人心旷神怡，端的是供蒙福之魂憩息的福地。
-凝神观望片刻后，努尔卡之子努尔娜（Noorna bin Noorka）说道：“神驹加拉文（Garraveen）便在这片草场上自由游荡。唯有得享极乐的盖世豪杰方能在重大吉日跨上它的马背。它通体漆黑如墨；疾风般的速度宛如雷电在它两侧肋部颤动；它的鼻孔喷吐着熊熊烈焰；它的眸中燃烧着永不熄灭的炽火，蹄下蕴藏着蓄势待发的滚滚天雷；当它蹄踏大地之时，列国皆为之震颤：世间万兽绝无任何生灵能拥有神驹加拉文这般高贵的血统。它身受诅咒，盖因它曾驮负过一位胆敢违抗先知之人。如今，若要引它来到你身旁，你必须吹响出征的战阵号令；若要将它擒获，你必须在它飞奔之际设法用我赐予你的这枚麝香丸击中它的后蹄髢；若要将它驯服，你必须用食指指甲在它的双眼之间勾勒出一弯新月的印记。待功成之后，将它牵至我在此守候之处，我自会进一步指点于你。”
-说罢，她道：“去吧！”
-
-===Original===
-
-and Shibli Bagarag showed her the breadth of his shoulders, and stepped briskly toward the meadows, and was soon brushing among the flowers and soft mosses of the meadows, lifting his nostrils to the joyful smells, looking about him with the broad eye of one that hungereth for a coming thing. The birds went up above him, and the trees shook and sparkled, and the waters of brooks and broad rivers flashed like waving mirrors waved by the slave-girls in sport when the beauties of the harem riot and dip their gleaming shoulders in the bath. He wandered on, lost in the gladness that lived, till the loud neigh of a steed startled him, and by the banks of a river before him he beheld the horse Garraveen stooping to drink of the river; glorious was the look of the creature﻿—silver-hoofed, fashioned in the curves of beauty and swiftness. So Shibli Bagarag put up his two hands and blew the call of battle, and the horse Garraveen arched his neck at the call, and swung upon his haunches, and sought the call, answering it, and tossing his mane as he advanced swiftly. Then, as he neared, Shibli Bagarag held the musk-ball in his fingers, and aimed at the fetlock of the horse Garraveen, and flung it, and struck him so that he stumbled and fell. He snorted fiercely as he bent to the grass, but Shibli Bagarag ran to him, and grasped strongly the tuft of hair hanging forward between his ears, and traced between his fine eyes a figure of the crescent with his forenail, and the horse ceased plunging, and was gentle as a colt by its mother’s side, and suffered Shibli Bagarag to bestride him, and spurn him with his heel to speed, and bore him fleetly across the fair length of the golden meadows to where Noorna bin Noorka sat awaiting him. She uttered a cry of welcome, saying, “This is achieved with diligence and skill, O my betrothed! and on thy right wrist I mark strength like a sleeping leopard, and the children of Aklis will not resist thee.”
-So she bade him alight from the horse, but he said, “Nay.” And she called to him again to alight, but he cried, “I will not alight from him! By Allah! such a bounding wave of bliss have I never yet had beneath me, and I will give him rein once again; as the poet says:
-
-> “ ‘Divinely rings the rushing air
-
-When I am on my mettled mare:
-
-When fast along the plains we fly,
-
-A creature of the heavens am I.’ ”
-
-===Chinese===
-
-希布利·巴加拉格（Shibli Bagarag）向她展现了宽阔健硕的背影，迈着矫健的步伐朝草场走去，不多时便在草场的繁花与柔软苔藓间穿行，他仰起鼻息深吸着令人愉悦的芳香，放眼四顾，目光宛若一位渴盼着宿命降临的勇士。群鸟在他头顶盘旋，树木婆娑闪烁，溪流与宽阔江河的水面波光粼粼，恰若后宫佳丽嬉戏沐浴、浸润晶莹香肩时女奴手中挥舞翻动的明镜。他一路漫步前行，沉醉在蓬勃生机之中，忽听一声高亢的战马嘶鸣令他心头一惊；在前方的一条河畔，他看见神驹加拉文正俯身在河边饮水；那生灵的英姿端的是神武非凡——生就银蹄，身形勾勒出集优美与迅疾于一身的绝妙线条。于是希布利·巴加拉格合拢双掌吹响了出征的战阵号令，神驹加拉文闻声昂起马颈，后蹄发力调转马身，循着号令长嘶应答，甩动鬃毛疾驰而来。待它靠近之际，希布利·巴加拉格指尖捏紧麝香丸，瞄准神驹加拉文的蹄髢猛掷过去，正中目标，打得神驹踉跄摔倒在地。它扑倒在草丛中狂暴地打着响鼻，但希布利·巴加拉格飞奔上前，一把死死抓住它双耳间向前垂落的马鬃，用食指指甲在它俊美的双眼之间划出一道新月印记；神驹顿时不再挣扎暴跳，变得宛如依偎在母马身旁的小马驹般温顺驯服，任由希布利·巴加拉格跨上马背，以脚后跟策马加速，载着他轻快飞驰过广袤辽阔的金黄草场，直奔努尔卡之子努尔娜端坐守候之处。她发出一声欢呼相迎，道：“我的未婚夫啊，此事办得何等敏捷利落！我在你的右手腕上看到了一股宛若沉睡金钱豹般的磅礴神力，阿克利斯（Aklis）的子嗣定无法抗拒于你。”
-于是她命他下马，他却道：“不。”她再次呼唤他下马，他却高喊道：“我绝不下马！凭安拉起誓！我还从未体会过胯下这般如狂涛奔涌般的极乐，我定要再纵马狂奔一回；正如诗人所言：
-
-> ‘当我跨上烈性的雌马，
-> 扑面的疾风奏响神圣的乐章；
-> 当我们在平原上风驰电掣，
-> 我便化作了九天之上的神明。’
-
-===Original===
-
-Then she levelled her brows at him, and said gravely, “This is the temptation thou art falling into, as have thousands before thy time. Give him the rein a second time, and he will bear thee to the red pit, and halt upon the brink, and pitch thee into it among bleeding masses and skeletons of thy kind, where they lie who were men like to thee, and were borne away by the horse Garraveen.”
-He gave no heed to her words, taunting her, and making the animal prance up and prove its spirit.
-And she cried reproachfully, “O fool! is it thus our great aim will be defeated by thy silly conceit? Lo, now, the greatness and the happiness thou art losing for this idle vanity is to be as a dunghill cock matched with an ostrich; and think not to escape the calamities thou bringest on thyself, for as is said,
-
-> “No runner can outstrip his fate;
-
-===Chinese===
-
-她登时双眉紧蹙，严肃地告诫他道：“这正是你深陷其中的诱惑，在你之前已有千万人重蹈覆辙。若你再次放缰任它狂奔，它便会将你驮往那口猩红魔坑，骤停在悬崖之巅，将你狠狠抛入坑底的血肉残骸与累累白骨之中，那些人曾与你一般是血肉之躯，皆因被神驹加拉文裹挟狂奔而葬身于此。”
-他却对她的劝诫充耳不闻，出言戏谑，甚至故意催动坐骑昂首腾跃以炫耀神骏的烈性。
-她痛心斥责道：“愚蠢之徒！难道我们的大业竟要因你这愚妄的自大而功亏一篑吗？看哪，为了这等虚幻的虚荣，你所抛弃的伟业与福祉，恰似将草堆上的笨雄鸡去同鸵鸟相比；休想逃脱你自招的灾祸，正如古语所云：
-
-> ‘凡奔者皆难逃命运的追赶；
-
-===Original===
-
-“and it will overtake thee, though thou part like an arrow from the bow.”
-He still made a jest of her remonstrance, trying the temper of the animal, and rejoicing in its dark flushes of ireful vigour.
-And she cried out furiously, “How! art thou past counsel? then will we match strength with strength ere ’tis too late, though it weaken both.”
-Upon that, she turned quickly to the ass and stroked it from one extremity to the other, crying, “Karaz! Karaz!” shouting, “Come forth in thy power!” And the ass vanished, and the genie stood in his place, tall, dark, terrible as a pillar of storm to travellers ranging the desert. He exclaimed, “What is it, O woman? Charge me with thy command!”
-And she said, “Wrestle with him thou seest on the horse Garraveen, and fling him from his seat.”
-Then he yelled a glad yell, and stooped to Shibli Bagarag on the horse and enveloped him, and seized him, and plucked him from the horse, and whirled him round, and flung him off. The youth went circling in the air, high in it, and descended, circling, at a distance in the deep meadow-waters. When he crept up the banks he saw the genie astride the horse Garraveen, with a black flame round his head; and the genie urged him to speed and put him to the gallop, and was soon lost to sight, as he had been a thunderbeam passing over a still lake at midnight. And Shibli Bagarag was smitten with the wrong and the folly of his act, and sought to hide his sight from Noorna; but she called to him, “Look up, O youth! and face the calamity. Lo, we have now lost the service of Karaz! for though I utter ten spells and one spell in a breath, the horse Garraveen will ere that have stretched beyond the circle of my magic, and the genie will be free to do his ill deeds and plot against us. Sad is it! but profit thou by a knowledge of thy weakness.”
-Then said she, “See, I have not failed to possess myself of the three hairs of Garraveen, and there is that to rejoice in.”
-She displayed them, and they were sapphire hairs, and had a flickering light; and they seemed to live, wriggling their lengths, and were as snakes with sapphire skins. Then she said, “Thy right wrist, O my betrothed!”
-He gave her his right wrist, and she tied round it the three hairs of Garraveen, exclaiming, “Thus do skilful carpenters make stronger what has broken and indicated disaster. Surely, I confide in thy star?
-
-===Chinese===
-
-“纵如离弦之箭疾射，它亦必将你追上。”
-他依旧拿她的苦劝当儿戏，不断试探马匹的烈性，为它身上散发出的漆黑凶悍神威欢欣不已。
-她勃然大怒斥道：“怎么！你竟已不可救药？那我们便唯有趁一切未晚之时以力相搏，哪怕此举会两败俱伤！”
-说罢，她猛然转向那头毛驴，从头到尾抚摸了一遍，高呼：“卡拉兹！卡拉兹！”厉声喝道：“显现你的真身威能！”毛驴瞬间消逝，神怪赫然挺立原地，高大、阴森、可怖，宛如穿行在大漠中的旅人所遭遇的暴风沙柱。他厉声问道：“妇人，有何差遣？速发号施令！”
-她道：“去同那跨在神驹加拉文背上的人角力，将他从马背上掀翻下来！”
-神怪发出一声快意的狂呼，扑向马背上的希布利·巴加拉格将他死死笼罩，一把抓住他，将他从马鞍上生生拔起，在半空猛烈旋转，狠狠甩了出去。少年在半空高高打着旋飞出，旋转着跌落到远处草场深邃的河水之中。待他爬上岸边时，只见神怪已跨骑在神驹加拉文背上，头顶环绕着一圈黑色的烈焰；神怪不断策马疾驰，催动战马狂奔，转瞬便消失在视野之中，恰若子夜时分掠过沉寂湖面的一道霹雳雷光。希布利·巴加拉格深知自己的狂妄过错与愚行，羞愧得不敢直视努尔娜；她却呼唤他道：“抬起头来，少年！勇于直面这场灾祸。看哪，我们如今失去了卡拉兹的效力！即便我一口气能念诵十一道咒语，神驹加拉文此刻也早已飞奔出了我的法力结界，神怪将重获自由为非作歹，暗算谋害我们。委实可悲！但愿你能认清自身的软弱并引以为戒。”
-随后她道：“瞧，我并未失手，已取下了加拉文的三根鬃毛，这倒是一件值得庆幸之事。”
-她展示出那三根鬃毛，它们通体呈现出蓝宝石般的光泽，闪烁着微弱的幽光；它们仿佛具有生命一般蠕动伸缩，宛如披着蓝宝石鳞皮的细蛇。接着她道：“伸出你的右手腕，我的未婚夫！”
-他递过右手腕，她将加拉文的三根鬃毛紧紧系在他的手腕上，高呼道：“能工巧匠正是如此加固断裂之处、化解凶兆。莫非我当信奉你的吉星，
-
-===Original===
-
-I have faith in my foresight?”
-And she cried, “Eyes of mine, what sayest thou to me? Lo, we must part awhile: it is written.”
-Said he, “Leave me not, my betrothed: what am I without thy counsel? And go not from me, or this adventure will come to miserable issue.”
-So she said, “Thou beginnest to feel my worth?”
-He answered, “O Noorna! was woman like thee before in this world? Surely ’tis a mask I mark thee under; yet art thou perforce of sheer wisdom and sweet manners lovely in my sight; and I have a thirst to hear thee and look on thee.”
-While he spake, a beam of struggling splendour burst from her, and she said, “O thou dear youth, yes! I must even go. But I go glad of heart, knowing thee prepared to love me. I must go to counteract the machinations of Karaz, for he’s at once busy, vindictive, and cunning, and there’s no time for us to lose; so farewell, my betrothed, and make thy wits keen to know me when we next meet.”
-So he said, “And I﻿—whither go I?”
-She answered, “To the City of Oolb straightway.”
-Then he, “But I know not its bearing from this spot: how reach it?”
-She answered, “What! thou with the phial of Paravid in thy vest, that endoweth, a single drop of it, the flowers, the herbage, the very stones and desert sands, with a tongue to articulate intelligible talk?”
-Said he, “Is it so?”
-She answered, “Even so.”
-Ere Shibli Bagarag could question her further she embraced him, and blew upon his eyes, and he was blinded by her breath, and saw not her departure, groping for a seat on the rocks, and thinking her still by him. Sight returned not to him till long after weariness had brought the balm of sleep upon his eyelids.
-
-===Chinese===
-
-而对自己的先见深信不疑？”
-她又喊道：“我的心上人啊，你意下如何？看哪，我们必须暂别片刻：宿命如此注定。”
-他道：“休要离开我，我的未婚妻：若无你的指点，我算得了什么？切莫弃我而去，否则这场远征必将落得凄惨收场。”
-她问道：“你终于开始体会到我的宝贵之处了？”
-他答道：“努尔娜！世间可曾有过你这般的奇女子？我虽看出你戴着假面，但你通天的睿智与温婉的举止在我眼中无比可爱动人；我渴望聆听你的声音，渴望凝望你的容颜。”
-正当他说话之际，一道挣扎迸射的璀璨光华自她周身绽放开来，她说道：“亲爱的少年，正是如此！但我必须离去了。不过我离去时满心欢喜，因我知道你已做好了爱我的准备。我必须前去粉碎卡拉兹的阴谋诡计，皆因他既手脚勤快、又睚眦必报且狡黠过人，我们刻不容缓；别了，我的未婚夫，下一次相见之时，务必擦亮你的双眼认出我来。”
-他问道：“那么我呢——我该往何处去？”
-她答道：“径直前往乌尔布（Oolb）城。”
-他又问：“可我不知它位于何方：又该如何抵达？”
-她答道：“怎么！你怀中揣着帕拉维德之水（Paravid）的小药瓶，只需滴下一滴，便能赋予百花、草木、乃至顽石与荒漠黄沙以人言，口吐清晰通晓的话语，你难道忘了？”
-他问：“当真如此神奇？”
-她答道：“千真万确。”
-未等希布利·巴加拉格再多加询问，她便上前拥抱了他，向着他的双眼吹了一口气；他被她的鼻息迷住了双眼，并未看清她是如何离去的，只得在礁石上摸索着坐下，以为她仍依偎在身旁。直到长久的疲惫为他的眼睑带来甜美安眠的抚慰许久之后，他的视力才重新恢复。
-
-## The Lily of the Enchanted Sea / 迷境之海的百合
-===Original===
-
-Now, after the cockleshell had skimmed calmly awhile, it began to pitch and grew unquiet, and came upon a surging foam, pale, and with scintillating bubbles. The surges increased in volume, and boiled, hissing as with anger, like savage animals. Presently, the cockleshell rose upon one very lofty swell, and Shibli Bagarag lost hold of it, and lo! it was overturned and engulfed in the descent of the great mountain of water, and the Princess Goorelka was immersed in the depths. She would have sunk, but Shibli Bagarag caught hold of her, and supported her to the shore by the strength of his right arm. The shore was one of sand and shells, their wet cheeks sparkling in the moonlight; over it hung a promontory, a huge jut of black rock. Now, the Princess when she landed, seeing not him that supported her, delayed not to run beneath the rock, and ascended by steps cut from the base of the rock. And Shibli Bagarag followed her by winding paths round the rock, till she came to the highest peak commanding the circle of the Enchanted Sea, and glimpses of enthralled vessels, and mariners bewitched on board; long paths of starlight rippled into the distant gloom, and the reflection of the moon opposite was as a wide nuptial sheet of silver on the waters: islands, green and white, and with soft music floating from their foliage, sailed slowly to and fro. Surely, to dwell reclining among the slopes of those islands a man would forfeit Paradise! Now, the Princess, as she stood upon the peak, knew that she was not alone, and pretended to slip from her footing, and Shibli Bagarag called out and ran to her; but she turned in the direction of his voice and laughed, and he knew he was outwitted. Then, to deceive her, he dropped from the phial twenty drops round her on the rock, and those twenty drops became twenty voices, so that she was bewildered with their calls, and stopped her ears, and ran from them, and descended from the eminence nimbly, slipping over ledges and leaping the abysses. And Shibli Bagarag followed her, clutching at the trailers and tearing them with him, letting loose a torrent of stones and earth, till on a sudden they stood together above a greenswarded basin of the rock opening to the sea; and in the middle of the basin, lo!
-
-===Chinese===
-
-贝壳舟平稳滑行了片刻之后，便开始上下颠簸、剧烈摇晃起来，迎面遇上了一片泛着惨白泡沫、翻滚着闪烁水泡的汹涌浪涛。狂涛越聚越高，如野兽般暴怒咆哮、嘶嘶沸腾。不多时，贝壳舟被一道万丈巨浪高高托起，希布利·巴加拉格（Shibli Bagarag）手上一滑失了抓握，看哪！贝壳舟在那座水山崩塌之际被彻底掀翻吞没，古雷尔卡公主（Princess Goorelka）跌入了深渊。她本会沉入海底，但希布利·巴加拉格一把抓住了她，凭着右臂的神力护送她游上了岸。岸边铺满了细沙与贝壳，湿漉漉的贝壳在月光下闪闪发亮；海岸上方耸立着一处海角，乃是一块巨大的黑色突岩。公主登岸之后，并未看清托举她的人是谁，急忙奔到岩石下方，顺着从岩基上凿出的石阶快步攀登。希布利·巴加拉格循着环绕岩石的蜿蜒小径紧随其后，直至她登上最高峰，俯瞰整座迷境之海（the Enchanted Sea）的万顷波涛，隐约可见被施了法术的船只，以及甲板上中邪着魔的水手；长长的星光轨迹在远方的昏暗中泛起涟漪，对岸倒映的明月犹如铺展在水面上的宽大银色婚毯；青翠与皎白的岛屿在水面上缓缓漂浮巡游，枝叶间飘荡着悠扬轻柔的仙乐。凡人若能斜倚在那岛屿的山坡上安居，哪怕放弃乐园也在所不惜！此时，站在峰顶的公主察觉到自己身旁并非空无一人，便假装脚下一滑，希布利·巴加拉格忍不住惊呼出声奔上前去；她却循着声音的方向转过身来放声大笑，他这才明白自己中了圈套。为了迷惑她，他从小药瓶中倒出二十滴药水洒在她周遭的岩石上，那二十滴药水顿时化作二十道呼唤的声音，将她搅得心烦意乱，她连忙捂住双耳仓皇逃窜，敏捷地从高处奔下，滑过一道道岩壁，跃过深渊沟壑。希布利·巴加拉格一路紧随，抓扯着藤蔓顺势下滑，带落下一片滚滚碎石与泥土，直至二人猛然伫立在面朝大海的一处生满绿草的岩石洼地之上；在那洼地的中央，瞧啊！
-
-===Original===
-
-in stature like a maiden of the mountains, and one that droopeth her head pensively thinking of her absent lover, the Enchanted Lily. Wonder knocked at the breast of Shibli Bagarag when he saw that queenly flower waving its illumined head to the breeze: he could not retain a cry of rapture. As he did this the Princess stretched her hand to where he was and groped a moment, and caught him by the silken dress and tore in it a great rent, and by the rent he stood revealed to her. Then said she, “O youth, thou halt done ill to follow me here, and the danger of it is past computing; surely, the motive was a deep one, nought other than the love of me.”
-She spoke winningly, sweet words to a luted voice, and the youth fell upon his knees before her, smitten by her beauty; and he said, “I followed thee here as I would follow such loveliness to the gates of doom, O Princess of Oolb.”
-She smiled and said playfully, “I will read by thy hand whether thou be one faithful in love.”
-She took his hand and sprinkled on it earth and gravel, and commenced scanning it curiously. As she scanned it her forehead wrinkled up, and a shot like black lightning travelled across her countenance, withering its beauty: she cried in a forced voice, “Aha! it is well, O youth, for thee and for me that thou lovest me, and art faithful in love.”
-The look of the Princess of Oolb and her voice affrighted the soul of Shibli Bagarag, and he would have turned from her; but she held him, and went to the Lily, and emptied into the palm of her hand the dew that was in the Lily, and raised it to the lips of Shibli Bagarag, bidding him drink as a pledge for her sake and her love, and to appease his thirst. As he was about to drink, there fell into the palm of the Princess from above what seemed a bolt of storm scattering the dew; and after he had blinked with the suddenness of the action he looked and beheld the hawk, its red eyes inflamed with wrath. And the hawk screamed into the ear of Shibli Bagarag, “Pluck up the Lily ere it is too late, O fool!﻿—the dew was poison! Pluck it by the root with thy right hand!”
-So thereat he strode to the Lily, and grasped it, and pulled with his strength; and the Lily was loosened, and yielded, and came forth streaming with blood from the bulb of the root; surely the bulb of the root was a palpitating heart, yet warm, even as that we have within our bosoms.
-
-===Chinese===
-
-宛若山野少女般婷婷玉立、又似因思念远方情郎而含羞垂首的，正是迷境百合（the Enchanted Lily）。希布利·巴加拉格目睹那朵华贵如女王般的仙花在微风中摇曳生姿、散发着幽幽莹光，心中惊叹莫名：他忍不住发出一声狂喜的赞叹。就在这一瞬，公主向他所在之处探出手来摸索了片刻，一把揪住了他的丝袍，撕开了一道大口子，顺着那道裂口，他整个人赫然暴露在她眼前。于是她道：“少年啊，你一路尾随我至此委实不智，此地的凶险难以估量；想来你的动机必深沉至极，除却对我的倾心爱慕，绝无他由。”
-她语调轻柔妩媚，宛如鲁特琴伴奏下的甜言蜜语，少年被她的绝色所倾倒，不由自主双膝跪倒在她面前；他道：“我尾随你至此，正如我甘愿追随这般倾城绝色直至毁灭之门，乌尔布公主（Princess of Oolb）啊。”
-她嫣然一笑，娇嗔道：“且让我看你的手相，瞧瞧你是否是个对情爱坚贞不渝之人。”
-她执起他的手，在上面洒下些许泥土与碎石，开始好奇地细细端详。端详之际，她的额头渐渐聚起褶皱，一道宛若漆黑霹雳般的戾气自她面庞上一闪而过，刹那间令她的美貌凋零：她勉强挤出一丝声音尖叫道：“啊哈！少年啊，你既然爱我且坚贞不渝，这对你我皆是天大的幸事。”
-乌尔布公主的神色与嗓音令希布利·巴加拉格毛骨悚然，他本欲转身离她而去；她却死死拉住他，走向那朵百合，将花蕊中的露珠倾倒在自己的掌心之中，举到希布利·巴加拉格唇边，命他满饮此露，作为见证她情意的信物，并借以解渴。正当他欲饮之际，空中猛然坠落下一团如暴风霹雳般的事物，正中公主的掌心，将露水震得四散飞溅；待他因这突如其来的变故眨了眨眼回过神来，定睛一看，只见一只苍鹰赫然在前，一双赤红的鹰眼燃烧着滔天怒火。苍鹰向着希布利·巴加拉格耳畔厉声尖叫：“趁一切未晚速速拔起百合，蠢材！——那露水乃是剧毒！用你的右手抓住根部将它拔起！”
-闻听此言，他跨步上前抓住百合，运足全身神力猛力一拔；百合顿时松动脱落，自根部的球茎中汩汩流淌出鲜血；那根部的球茎分明是一颗仍在跳动、尚带余温的心脏，恰如我们胸膛中跳动的心脏毫无二致。
-
-===Original===
-
-Now, from the terror of that sight the Princess hid her eyes, and shrank away. And the lines of malice, avarice, and envy seemed ageing her at every breath. Then the hawk pecked at her three pecks, and perched on a corner of rock, and called shrilly the name “Karaz!” And the genie Karaz came slanting down the night air, like a preying bird, and stood among them. So the hawk cried, “See, O Karaz, the freshness of thy Princess of Oolb”; and the genie regarded her till loathing curled his lip, for she grew in ghastliness to the colour of a frog, and a frog’s face was hers, a camel’s back, a pelican’s throat, the legs of a peacock.
-Then the hawk cried, “Is this how ye meet, ye lovers﻿—ye that will be wedded?” And the hawk made his tongue as a thorn to them. At the last it exclaimed, “Now let us fight our battle, Karaz!”
-But the genie said, “Nay, there will come a time for that, traitress!”
-The hawk cried, “Thou delayest, till the phial of Paravid, the hairs of Garraveen, and this Lily, my three helps, are expended, thinking Aklis, for which we barter them, striketh but a single blow? That is well! Go, then, and take thy Princess, and obtain permission of the King of Oolb, her father, to wed her, O Karaz!”
-The hawk whistled with laughter, and the genie was stung with its mockeries, and clutched the Princess of Oolb in a bunch, and arose from the ground with her, slanting up the night-air like fire, till he was seen high up even as an angry star reddening the seas beneath.
-When he was lost to the eye, Shibli Bagarag drew a long breath and cried aloud, “The likeness of that Princess of Oolb in her ugliness to Noorna, my betrothed, is a thing marvellous, if it be not she herself.” And he reflected, “Yet she seemed not to recognize and claim me”; and thought, “I am bound to her by gratitude, and I should have rescued her from Karaz, but I know not if it be she. *Wullahy!* I am bewildered; I will ask counsel of the hawk.” He looked to the corner of the rock where the hawk had perched, but the hawk was gone; as he searched for it, his eyes fell upon the bed of earth where the Lily stood ere he plucked it, and lo!
-
-===Chinese===
-
-目睹这惊悚一幕，公主吓得捂住双眼，连连退缩。恶毒、贪婪与嫉妒的道道沟壑仿佛随着每一次呼吸令她急剧衰老。此时苍鹰朝她狠狠啄了三下，随后栖息在岩石一角，厉声尖啸呼唤那个名字：“卡拉兹（Karaz）！”神怪卡拉兹如猛禽俯冲般穿透夜色斜掠而下，落在大伙儿身旁。苍鹰喊道：“瞧啊，卡拉兹，这就是你那位娇嫩欲滴的乌尔布公主；”神怪端详着她，厌恶得撇起了嘴唇，因她已变得面目可怖如青蛙的皮色，生就一张青蛙面孔、一副骆驼驼背、一条鹈鹕喉囊，以及一双孔雀般的细腿。
-苍鹰讥笑道：“莫非这就是你们相会之态，两位情郎佳人——即将拜堂成亲的二位？”苍鹰句句话如针尖般刺痛着他们。最后它厉声道：“如今便让我们决一死战吧，卡拉兹！”
-神怪却道：“不，来日方长，你这女叛徒！”
-苍鹰高呼：“你一再拖延，莫不是以为等耗尽了帕拉维德（Paravid）药瓶、加拉文（Garraveen）的鬃毛与这朵百合这三样法宝，我们用以换取神剑的阿克利斯（Aklis）便只能挥出一击？甚好！那么便去吧，带上你的公主，去求得她父王乌尔布国王的恩准同她完婚吧，卡拉兹！”
-苍鹰发出阵阵刺耳的嘲弄笑声，神怪被嘲讽得羞怒交加，一把将乌尔布公主抓成一团，带着她腾空而起，如一团烈火般斜刺入夜空，直至高高升上天际，宛若一颗愤怒的赤星映红了下方的海面。
-待他消失在视野之外，希布利·巴加拉格长舒了一口气，失声喊道：“那乌尔布公主丑陋的模样与我的未婚妻努尔娜何其相似，委实令人称奇，若不是她本人又会是谁？”他又思忖：“可她似乎并未认出我、同我相认；”心想：“我受她的大恩，理当将她自卡拉兹手中救出，可我终究拿不准那是否就是她。凭安拉起誓（Wullahy）！我心乱如麻；我且去向苍鹰请教。”他望向苍鹰先前栖息的岩石角落，却见苍鹰早已不知所踪；四下搜寻之际，他的目光落在了拔起百合前的那片泥土上，看哪！
-
-===Original===
-
-in the place of the Lily, there was a damsel dressed in white shining silks, fairer than the enchanted flower, straighter than the stalk of it; her head slightly drooping, like the moon on a border of the night; her bosom like the swell of the sea in moonlight; her eyes dark, under a low arch of darker lashes, like stars on the skirts of storm; and she was the very dream of loveliness, formed to freeze with awe, and to inflame with passion. So Shibli Bagarag gazed at her with adoration, his hands stretched halfway to her as if to clasp her, fearing she was a vision and would fade; and the damsel smiled a sweet smile, and lifted her antelope eyes, and said, “Who am I, and to whom might I be likened, O youth?”
-And he answered, “Who thou art, O young perfection, I know not, if not a Houri of Paradise; but thou art like the Princess of Oolb, yet lovelier, oh lovelier! And thy voice is the voice of Noorna, my betrothed; yet purer, sweeter, younger.”
-So the damsel laughed a laugh like a sudden sweeping of wild chords of music, and said, “O youth, saw’st thou not the ascent of Noorna, thy betrothed, gathered in a bunch by Karaz?”
-And he answered, “I saw her; but I knew not, O damsel of beauty; surely I was bewildered, amazed, without power to contend with the genie.”
-Then she said, “Wouldst thou release her? So kiss me on the lips, on the eyes, and on the forehead, three kisses each time; and with the first say, ‘By the well of Paravid’; and with the second, ‘By the strength of Garraveen!’ and with the third, ‘By the Lily of the Sea!’ ”
-Now, the heart of the youth bounded at her words, and he went to her, and trembling kissed her all bashfully on the lips, on the eyes, and on the forehead, saying each time as she directed. Then she took him by the hand, and stepped from the bed of earth, crying joyfully, “Thanks be to Allah and the Prophet! Noorna, is released from the sorceries that held her, and powerful.”
-So, while he was wondering, she said, “Knowest thou not the woman, thy betrothed?”
-He answered, “O damsel of beauty, I am charged with many feelings; doubts and hopes are mixed in me. Say first who thou art, and fill my two ears with bliss.”
-
-===Chinese===
-
-在原本生长百合之处，赫然伫立着一位身披洁白莹亮丝绸的少女，比那迷境仙花更娇艳动人，身段比那花茎更挺拔婀娜；她的螓首微垂，宛若斜倚在夜空边际的明月；她的酥胸如月光下起伏的海波；深邃的明眸隐于浓密睫毛构筑的纤细眼睑之下，恰似暴风雨边缘闪烁的星辰；她美得宛若梦幻中的造物，既教人敬畏屏息，又教人情焰炽燃。希布利·巴加拉格满怀倾慕地凝视着她，双手半伸欲去拥抱，却又唯恐这是一场转瞬即逝的虚妄幻影；少女嫣然一笑，抬起她那宛若羚羊般清澈的双眸，说道：“我是何人，我又与何人相仿，少年啊？”
-他答道：“若非乐园中的仙女（Houri），我委实不知你是何方神圣，完美无瑕的少女啊；但你神似乌尔布公主，却比她更美，噢，更美千百倍！而你的嗓音分明是我未婚妻努尔娜的嗓音，却比她更纯澈、更甜美、更青春韶华。”
-少女闻言发出一阵宛若骤然扫过旷野琴弦般的悦耳笑声，说道：“少年啊，难道你方才未曾见到你的未婚妻努尔娜被卡拉兹抓成一团掠上苍穹吗？”
-他答道：“我见到了；可我并不知道真相，绝美动人的少女啊；我方才着实心神大乱、惊愕万分，根本无力同那神怪抗衡。”
-接着她道：“你可愿将她解救出来？那就请亲吻我的双唇、双眸与额头，每一处皆吻三记；第一吻念诵：‘凭帕拉维德之井起誓’；第二吻念诵：‘凭加拉文之神力起誓！’第三吻念诵：‘凭迷境之海的百合起誓！’”
-少年闻言心跳如擂鼓，他走向她，羞怯颤抖着依次亲吻了她的双唇、双眸与额头，每一次皆依照她的吩咐念诵誓言。随后她牵起他的手，迈步走下泥土花坛，欣喜高呼道：“感谢安拉与先知！努尔娜已从束缚她的巫术中彻底挣脱，重获通天神力！”
-正当他惊疑不定之际，她问道：“你难道认不出你的未婚妻了吗？”
-他答道：“绝色佳人啊，我胸中百感交集；疑虑与希冀交织难分。请先告诉我你究竟是谁，让无上幸福充盈我的双耳吧。”
-
-===Original===
-
-And she said, “I will leave my name to other lips; surely I am the daughter of the Vizier Feshnavat, betrothed to a wandering youth﻿—a barber, who sickened at the betrothal, and consoled himself with a proverb when he gave me the kiss of contract, and knew not how with truth to pay me a compliment.”
-Now, Shibli Bagarag saw this was indeed Noorna bin Noorka, his betrothed, and he fell before her in love and astonishment; but she lifted him to her neck, and embraced him, saying, “Said I not truly when I said ‘I am that I shall be’? My youth is not as that of Bhanavar the Beautiful, gained at another’s cost, but my own, and stolen from me by wicked sorceries.”
-And he cried, “Tell me, O Noorna, my betrothed, how this matter came to pass?”
-She said, “On our way to Aklis.”
-She bade him grasp the Lily, and follow her; and he followed her down the rock and over the bright shells upon the sand, admiring her stateliness, her willowy lightness, her slimness as of the palm-tree. Then she waded in the water, and began to strike out with her arms, and swim boldly﻿—he likewise; and presently they came to a current that hurried them off in its course, and carried them as weeds, streaming rapidly. He was bearing witness to his faith as a man that has lost hope of life, when a strong eddy stayed him, and whirled him from the current into the calm water. So he looked for Noorna, and saw her safe beside him flinging back the wet tresses from her face, that was like the full moon growing radiant behind a dispersing cloud. And she said, “Ask not for the interpretation of wonders in this sea, for they cluster like dates on a date branch. Surely, to be with me is enough?”
-And she bewitched him in the midst of the waters, making him oblivious of all save her, so that he hugged the golden net of her smiles and fair flatteries, and swam with an exulting stroke, giving his breast broadly to the low billows, and shouting verses of love and delight to her. And while they swam sweetly, behold, there was seen a pearly shell of flashing crimson, amethyst, and emerald, that came scudding over the waves toward them, raised to the wind, fan-shaped, and in its front two silver seats. When she saw it, Noorna cried, “She has sent me this, Rabesqurat! Perchance is she favourable to my wishes, and this were well!”
-
-===Chinese===
-
-她答道：“我的芳名且留待他人之口；我分明是宰相费什纳瓦特（Feshnavat）之女，许配给了一位流浪的少年——一位在订婚时面露恶心之色、在献上定亲之吻时只能拿谚语自我安慰、甚至连一句真诚赞词都说不出口的理发师。”
-希布利·巴加拉格这才恍然大悟，眼前之人千真万确就是他的未婚妻努尔卡之子努尔娜（Noorna bin Noorka），他满怀情爱与震惊拜倒在她身前；但她将他拉起紧紧搂住他的脖颈，拥抱他道：“我昔日所言‘我乃我未来之模样’，岂非句句属实？我的青春韶华并非如绝代佳人巴纳瓦尔（Bhanavar the Beautiful）那般靠牺牲他人换取，而是属于我自己的容颜，此前不过是被邪恶的巫术生生夺走罢了。”
-他急切喊道：“快告诉我，我的未婚妻努尔娜，这一切究竟是如何发生的？”
-她答道：“待我们前往阿克利斯（Aklis）的途中再细说吧。”
-她命他紧紧握住百合随她前行；他跟随着她走下岩石，踏过沙滩上晶莹的贝壳，暗暗赞叹她雍容的气度、如杨柳般轻盈的体态，以及如棕榈树般修长的身姿。随后她涉水入海，舒展双臂矫健畅游——他也紧随其后；不多时，他们遇上了一股湍急的激流，激流裹挟着他们一路飞速前行，宛如顺流疾漂的水草。正当他自忖生还无望、开始诵念信仰誓词之际，一个强劲的漩涡将他稳稳托住，把他从湍流中甩入了平静的水域。他急忙寻找努尔娜，只见她安然无恙地伴在身旁，轻轻甩开额前湿漉漉的秀发，那张娇颜恰似自散去的云层后绽放出万道华光的圆月。她道：“切莫追问这片海域中的种种奇迹，皆因它们密集如椰枣枝头累累垂挂的果实。有我相伴，难道还不够吗？”
-在茫茫波涛之中，她将他彻底迷醉，令他忘却了除她之外的尘世万物，甘愿沉溺在她甜美微笑与柔情软语织就的金网之中；他豪情万丈地劈波斩浪，挺起宽阔的胸膛迎击层层低浪，向着她放声高唱表达情爱与欢愉的诗句。正当二人甜美畅游之际，看哪，海面上浮现出一只闪烁着绯红、紫晶与翡翠光泽的珍珠贝壳舟，扇形迎风破浪朝他们疾驰而来，前方并排设着两张银质座椅。努尔娜见状惊呼道：“这是拉贝斯库拉特（Rabesqurat）赠予我的！看来她对我的愿望颇为顺从，此乃大吉之兆！”
-
-===Original===
-
-Then she swayed in the water sideways, and drew the shell to her, and the twain climbed into it, and sat each on one of the silver seats, folded together. In its lightness it was as a foam-bubble before the wind on the blue water, and bore them onward airily. At his feet Shibli Bagarag beheld a stool of carved topaz, and above his head the arch of the shell was inlaid with wreaths of gems: never was vessel fairer than that.
-Now, while they were speeding over the water, Noorna said, “The end of this fair sea is Aklis, and beyond it is the Kush. So while the wind is our helmsman, and we go circled by the quiet of this sea, I’ll tell thee of myself, if thou carest to hear.”
-And he cried with the ardour of love, “Surely, I would hear of nought save thyself, Noorna, and the music of the happy garden compareth not in sweetness with it. I long for the freshness of thy voice, as the desert camel for the green spring, O my betrothed!”
-So she said, “And now give ear to the following”:﻿—
-
-===Chinese===
-
-于是她在水中侧身游动，将贝壳舟拉到身前，二人相继攀入舟中，紧紧依偎着各自坐在一张银座之上。那贝壳舟轻盈若碧波之上迎风飘曳的泡沫，载着他们凌波御风飞驰。在脚下，希布利·巴加拉格看到了一张精雕细琢的黄玉脚凳，头顶上方的贝壳穹顶镶嵌着一圈圈璀璨的花环宝石：世间绝无任何舟楫能比这更为华美绝伦。
-正当他们风驰电掣掠过水面之际，努尔娜说道：“这片仙海的尽头便是阿克利斯（Aklis），越过它便是库什（Kush）。趁着清风为我们掌舵，趁着宁谧的万顷波涛将我们环抱，若你愿意倾听，我便将我自身的身世尽数告知于你。”
-他满怀炽热的爱意高呼道：“千真万确，除却你自身，我什么也不愿多听，努尔娜，纵使极乐花园的仙乐也难以媲美这等甘美。我渴望聆听你清澈甜美的嗓音，正如大漠中的骆驼渴盼着青翠的清泉，我的未婚妻啊！”
-于是她道：“那么，且洗耳恭听下文：”——
-
-## The Palace of Aklis / 阿克利斯王宫
-===Original===
-
-Now, Shibli Bagarag assured himself of his three spells, and made his heart resolute, and hastened up the reddened marble steps of the Palace; and when he was on the topmost step, lo! one with a man’s body and the head of a buffalo, that prostrated himself, and prayed the youth obsequiously to enter the palace with the title of King. So Shibli Bagarag held his head erect, and followed him with the footing of a Sultan, and passed into a great hall, with fountains in it that were fountains of gems, pearls, chrysolites, thousand-hued jewels, and by the margin of the fountains were shapes of men with the heads of beasts-wolves, foxes, lions, bears, oxen, sheep, serpents, asses, that stretched their hands to the falls, and loaded their vestments with brilliants, loading them without cessation, so that from the vestments of each there was another pouring of the liquid lights. Then he with the buffalo’s head bade Shibli Bagarag help himself from the falls; but Shibli Bagarag refused, for his soul was with Noorna, his betrothed; and he saw her pale on that solitary pillar in the tumult of the sea, and knew her safety depended on his faithfulness.
-He cried, “The Sword of Aklis! nought save the Sword!”
-Now, at these words the fox-heads and the sheep-heads and the ass-heads and the other heads of beasts were lifted up, and lo! they put their hands to their ears, and tapped their foreheads with the finger of reflection, as creatures seeking to bring to mind a serious matter. Then the fountains rose higher, and flung jets of radiant jewels, and a drenching spray of gems upon them, and new thirst aroused them to renew their gulping of the falls, and a look of eagerness was even in the eyes of the ass-heads and the silly sheep-heads; surely, Shibli Bagarag laughed to see them! Now, when he had pressed his lips to recover his sight from the dazzling of those wondrous fountains, he heard himself again addressed by the title of King, and there was before him a lofty cock with a man’s head. So he resumed the majesty of his march, and followed the fine-stepping cock into another hall, spacious, and clouded with heavy scents and perfumes burning in censers and urns, musk, myrrh, ambergris, and livelier odours, gladdening the nostril like wine, making the soul reel as with a draught of the forbidden drink.
-
-===Chinese===
-
-希布利·巴加拉格（Shibli Bagarag）反复确认了随身携带的三件法宝，坚定了心志，快步踏上通往王宫的赤红大理石台阶；当他踏上最高一级台阶时，看哪！一个长着人身水牛头之怪匍匐在地，谄媚恭敬地叩请这位少年以国王的尊号步入宫殿。希布利·巴加拉格昂首挺胸，迈着苏丹般威严的步伐随他前行，步入了一座宏伟的大殿；殿中喷涌着座座喷泉，泉中流淌的尽是宝珠、珍珠、金绿宝石与千姿百态的珍宝，泉池边站立着一具具生着狼、狐狸、雄狮、黑熊、野牛、绵羊、长蛇与野驴兽头的人身怪物，它们争相将双手伸向飞瀑泉流，源源不绝地将宝石填满衣袍，直装得每具衣袍上都倾泻下另一道流光溢彩的珠光瀑布。那水牛头怪请希布利·巴加拉格自取喷泉中的珍宝；但希布利·巴加拉格断然拒绝，因他的心神全系在未婚妻努尔娜（Noorna）身上；他看见她在狂暴波涛中的孤绝石柱上面色惨白，深知她的安危全凭自己的忠贞。
-他高呼道：“阿克利斯神剑（The Sword of Aklis）！除却神剑，我一无所求！”
-闻听此言，那些狐狸头、绵羊头、野驴头以及诸般兽头怪物纷纷抬起头来，看哪！它们将手搭在耳旁，以沉思的手指轻轻敲击额头，恰若竭力思索重大要事的生灵。紧接着泉水骤然喷涌得更高，向它们倾泻下一道道璀璨宝珠的射流与滂沱的宝石雨，贪婪的渴念驱使它们重新狂饮飞泉，甚至连野驴头与蠢羊头的眼中都流露出急切之色；希布利·巴加拉格见状忍不住失声大笑！待他抿了抿嘴唇、从奇异喷泉的炫目强光中缓过神来之际，他又听到有人以国王的尊号称呼他，眼前赫然出现了一只高大威武、生着人头的大公鸡。于是他重新端起威严的步伐，跟随着昂首阔步的人头公鸡步入另一座大殿；殿内极其宽敞，香炉与大瓮中焚烧的浓烈香料蒸腾起阵阵青烟，麝香、没药、龙涎香以及各种更辛烈的气息扑鼻而来，宛若美酒般沁人心脾，教人神魂颠倒，如饮禁酒般脚步踉跄。
-
-===Original===
-
-Here, before a feast that would prick the dead with appetite, were shapes of beasts with heads of men, asses, elephants, bulls, horses, swine, foxes, river-horses, dromedaries; and they ate and drank as do the famished with munch and gurgle, clacking their lips joyfully. Shibli Bagarag remembered the condition of his frame when first he looked upon the City of Shagpat, and was incited to eat and accede to the invitation of the cock with the man’s head, and sit among these merry feeders and pickers of mouth-watering morsels, when, with the City of Shagpat, lo! he had a vision of Shagpat, hairier than at their interview, arrogant in hairiness; his head remote in contemptuous waves and curls and frizzes, and bushy protuberances of hair, lost in it, like an idolatrous temple in impenetrable thickets. Then the yearning of the Barber seized Shibli Bagarag, and desire to shear Shagpat was as a mighty overwhelming wave in his bosom, and he shouted, “The Sword of Aklis! nought save the Sword!”
-Now, at these words the beasts with men’s heads wagged their tails, all of them, from right to left, and kept their jaws from motion, staring stupidly at the dishes; but the dishes began to send forth stealthy steams, insidious whispers to the nose, silver intimations of savouriness, so that they on a sudden set up a howl, and Shibli Bagarag puckered his garments from them as from devouring dogs, and hastened from that hall to a third, where at the entrance a damsel stood that smiled to him, and led him into a vast marbled chamber, forty cubits high, hung with draperies, and in it a hundred doors; and he was in the midst of a very rose-garden of young beauties, such as the Blest behold in Paradise, robed in the colours of the rising and setting sun; plump, with long, black, languishing, almond-shaped eyes, and undulating figures. So they cried to him, “What greeting, O our King?”
-Now, he counted twenty and seven of them, and, fitting his gallantry to verse, answered:
-
-> “Poor are the heavens that have not ye
-
-To swell their glowing plenty;
-
-Up there but one bright moon I see,
-
-Here mark I seven-and-twenty.”
-
-===Chinese===
-
-在这座大殿中，面对一桌足以令死者食指大动的饕餮盛宴，伫立着一具具长着人头的走兽：野驴、巨象、公牛、骏马、肥猪、狐狸、河马与单峰驼；它们宛若饥殍般狼吞虎咽，大嚼大咽，咕咚狂饮，惬意地咂嘴作响。希布利·巴加拉格忆起自己初见沙格帕特城时的饥肠辘辘，不禁食欲大动，欲欣然接受人头公鸡的盛情相邀，坐到这群欢快吞咽垂涎美食的饕客之中；然而就在沙格帕特城浮现的同时，看哪！他脑海中浮现出了沙格帕特的虚影，比相见之时须发更为浓密，因多毛而傲慢不可一世；他的面孔深陷在傲慢的卷发、波浪与蓬乱膨胀的毛发丛林深处，宛如隐没在荆棘密林中的异教神庙。理发师的本能渴望刹那间攫住了希布利·巴加拉格，要将沙格帕特剃个精光的欲望如狂涛般在他胸中奔涌激荡，他厉声高呼：“阿克利斯神剑！除却神剑，我一无所求！”
-听到这声呐喊，那些长着人头的走兽无不左右摇晃起尾巴，僵住下颌不再咀嚼，呆呆凝视着盘中佳肴；然而一道道盘中珍馐开始蒸腾起缕缕幽香，如窃窃私语般撩拨着鼻息，传递着令人垂涎欲滴的香醇诱惑，引得群兽突然齐声狂嚎起来；希布利·巴加拉格如躲避疯狗般紧紧收拢衣袍，快步逃出大殿，奔入第三座殿堂。在殿堂入口处，伫立着一位向他嫣然巧笑的少女，引他走入一座宽广的大理石殿室，大殿高四十肘（forty cubits），悬垂着层层华幔，其间排列着一百扇门（a hundred doors）；他赫然置身于一片宛若蒙福之人于乐园中所见的年轻佳丽的玫瑰花丛中，她们身披朝霞与落日色泽的罗绮；体态丰腴，生就一双深邃、多情、修长的杏眼，身段婀娜如波浪起伏。她们向他齐声高呼：“尊贵的国王，有何赐教？”
-他细细一数，共有二十七位（twenty and seven）佳人，于是他以风雅的诗句回应道：
-
-> “苍穹若无诸位佳丽，
-> 亦算不得富丽堂皇；
-> 仰首唯见一轮孤月，
-> 此地却有明月二十七双。”
-
-===Original===
-
-The damsels laughed and flung back their locks at his flattery, sporting with him; and he thought, “These be sweet maidens! I will know if they be illusions like Rabesqurat”; so, as they were romping, he slung his right arm round one, and held the Lily to her, but there was no change in her save that she winked somewhat and her eyes watered; and it was so with the others, for when they saw him hold the Lily to one they made him do so to them likewise. Then he took the phial, and touched their lips with the waters, and lo! they commenced luting and laughing, and singing verses, and prattling, laughing betweenwhiles at each other; and one, a noisy one, with long, black, unquiet tresses, and a curved foot and roguish ankle, sang as she twirled:
-
-> “My heart is another’s, I cannot be tender;
-
-Yet if thou storm it, I fain must surrender.”
-
-And another, a fresh-cheeked, fair-haired, full-eyed damsel, strong upon her instep and stately in the bearing of her shoulders, sang shrilly:
-
-> “I’m of the mountains, and he that comes to me
-
-Like eagle must win, and like hurricane woo me.”
-
-And another, reclining on a couch buried in dusky silks, like a butterfly under the leaves, a soft ball of beauty, sang moaningly:
-
-> “Here like a fruit on the branch am I swaying;
-
-Snatch ere I fall, love! there’s death in delaying.”
-
-And another, light as an antelope on the hills, with antelope eyes edged with kohl, and timid, graceful movements, and small, white, rounded ears, sang clearly:
-
-> “Swiftness is mine, and I fly from the sordid;
-
-Follow me, follow! and you’ll be rewarded.”
-
-And another, with large limbs and massive mould, that stepped like a cow leisurely cropping the pasture, and shook with jewels amid her black hair and above her brown eyes, and round her white neck and her wrists, and on her waist, even to her ankle, sang as with a kiss upon every word:
-
-> “Sweet ’tis in stillness and bliss to be basking!
-
-He who would have me, may have for the asking.”
-
-And another, with eyebrows like a bow, and arrows of fire in her eyes, and two rosebuds her full moist parted pouting lips, sang, clasping her hands, and voiced like the tremulous passionate bulbul in the shadows of the moon:
-
-> “Love is my life, and with love I live only;
-
-Give me life, lover, and leave me not lonely.”
-
-===Chinese===
-
-少女们听了这番恭维，纷纷甩动青丝娇笑起来，同他嬉闹玩耍；他暗忖：“这群娇娃委实甜美！我且查验一番她们是否如拉贝斯库拉特（Rabesqurat）那般乃是虚幻的假象；”于是趁着嬉戏之际，他伸出右臂揽住其中一位，将百合花凑到她面前，然而除了眨了眨眼、眸中泛起泪光之外，她并无任何变化；其余少女亦是如此，因见他将百合凑到一人面前，便纷纷央求他也这般对待自己。随后他取出小药瓶，以泉水轻触她们的嘴唇，看哪！她们顿时弹起鲁特琴娇笑起来，吟咏诗句，窃窃私语，其间不住相视而笑；其中一个活泼喧闹的少女，披着一头乌黑狂乱的长发，生就一双优美的玉足与俏皮的脚踝，一边翩跹旋转一边唱道：
-
-> “妾心已属他人，难现万种温存；
-> 君若强攻入寨，妾身唯有称臣。”
-
-另一位面颊娇艳、金发丰润、顾盼生姿的少女，足弓坚实，香肩挺拔端庄，尖声脆唱道：
-
-> “我本生自崇山峻岭，凡欲求娶妾身之人，
-> 须如雄鹰般勇猛夺魁，如狂风般热烈求恩。”
-
-又有一位斜倚在深色丝绒软榻上、宛若花叶下蝴蝶般娇柔圆润的佳人，低吟浅唱道：
-
-> “妾若枝头沉甸之果，随风摇曳难自主；
-> 趁我未落速速采撷，莫待蹉跎空遗恨。”
-
-又有一位如山野羚羊般轻盈敏捷的佳人，眼圈描着重重的石榴石眼影，举止羞怯优美，生有一双小巧圆润的雪白耳轮，清脆唱道：
-
-> “妾身轻捷似飞燕，平生最恶庸俗人；
-> 紧随妾身莫放手，定教檀郎得芳心。”
-
-又有一位丰腴健美、步态如牧场漫步母牛般安详雍容的佳人，乌发间、褐眸上、雪颈间、手腕上乃至纤腰玉足处皆佩戴着叮当作响的珠宝，唱起歌来字字句句宛若吻痕般甜腻：
-
-> “静谧极乐之中，安享温存多娇！
-> 凡欲得妾身者，启齿便可相抱。”
-
-还有一位双眉弯如利弓、眸中喷射炽烈情焰的佳人，丰润微启的湿润双唇宛如两朵含苞待放的玫瑰花蕾，她合十双手，宛若月影下颤动哀鸣的多情夜莺（bulbul）般唱道：
-
-> “情爱乃妾身性命，唯爱方能偷生；
-> 乞君赐我性命，莫教妾身孤清。”
-
-===Original===
-
-And a seventh, a very beam of beauty, and the perfection of all that is imagined in fairness and ample grace of expression and proportion, lo! she came straight to Shibli Bagarag, and took him by the hand and pierced him with lightning glances, singing:
-
-> “Were we not destined to meet by one planet?
-
-Can a fate sever us?﻿—can it, ah! can it?”
-
-And she sang tender songs to him, mazing him with blandishments, so that the aim of existence and the summit of ambition now seemed to him the life of a king in that palace among the damsels; and he thought, “Wah! these be no illusions, and they speak the thing that is in them. *Wullahy*, loveliness is their portion; they call me King.”
-Then she that had sung to him said, “Surely we have been waiting thee long to crown thee our King! Thou hast been in some way delayed, O glorious one!”
-And he answered, “O fair ones, transcending in affability, I have stumbled upon obstructions in my journey hither, and I have met with adventures, but of this crowning that was to follow them I knew nought. *Wullahy*, thrice have I been saluted King; I whom fate selecteth for the shaving of Shagpat, and till now it was a beguilement, all emptiness.”
-They marked his bewildered state, and some knelt before him, some held their arms out adoringly, some leaned to him with glistening looks, and he was fast falling a slave to their flatteries, succumbing to them; imagination fired him with the splendours due to one that was a king, and the thought of wearing a crown again took possession of his soul, and he cried, “Crown me, O my handmaidens, and delay not to crown me; for, as the poet says:
-
-> “ ‘The king without his crown
-
-Hath a forehead like the clown’;
-
-===Chinese===
-
-第七位佳人宛若一道绝美的光芒，凝聚了凡人所能想象的一切白皙容颜与曼妙风姿，瞧啊！她径直走到希布利·巴加拉格面前，执起他的手，投以两道如厉电般勾人心魄的目光，唱道：
-
-> “你我同星宿命，岂非前世相约？
-> 天命何忍拆散——难道当真能割舍？”
-
-她向他唱起婉转柔肠的情歌，以万般娇媚令他神魂颠倒，使得生存的意义与抱负的顶峰在他眼中，顿化为在这座王宫的群芳簇拥中安享君王之乐；他暗想：“哇！她们绝非虚妄的幻象，句句皆出肺腑。凭安拉起誓（Wullahy），美貌是上苍对她们的恩赐；她们竟尊称我为国王。”
-方才向他献唱的佳人开口道：“我们苦候多时，只为加冕您为我们的君王！尊贵无双之人啊，想必您在路上有所耽搁了吧！”
-他答道：“和蔼无双的绝色佳人们啊，我此番前来一路关卡重重，经历了诸般离奇的历险，可对于历险之后的加冕盛典，我此前竟一无所知。凭安拉起誓（Wullahy），已有三次（thrice）有人尊称我为国王；我这命中注定要剃光沙格帕特之人，此前所遇的加冕皆是虚幻的骗局与一场空。”
-她们窥见了他心神动摇的模样，有的跪倒在他面前，有的深情伸出双臂顶礼膜拜，有的带着秋波流转的娇态倚靠上前；他眼看便要彻底沦为她们阿谀奉承的奴隶，难以自持；狂热的想象以人君应享的无上荣耀将他彻底点燃，头戴王冠的欲念再次霸占了他的灵魂，他高呼道：“快为我加冕吧，我的侍女们，莫要迟延；正如诗人所言：
-
-> ‘王者若无王冠戴，
-> 额头宛如小丑颜’；
-
-===Original===
-
-“and the circle of my head itcheth for the symbols of majesty.”
-At these words of Shibli Bagarag they arose quickly and clapped their hands, and danced with the nimble step of gladness, exclaiming, “O our King! pleasant will be the time with him!” And one smoothed his head and poured oil upon it; one brought him garments of gold and silk inwoven; one fetched him slippers like the sun’s beam in brightness; others stood together in clusters, and with lutes and wood-instruments, low-toned, singing odes to him; and lo! one took a needle and threaded it, and gave the thread into the hands of Shibli Bagarag, and with the point of the needle she pricked certain letters on his right wrist, and afterwards pricked the same letters on a door in the wall. Then she said to him, “Is it in thy power to make those letters speak?”
-He answered, “We will prove how that may be.”
-So he flung some drops from the phial over the letters, and they glowed the colour of blood and flashed with a report, and it was as if a fiery forked-tongue had darted before them and spake the words written, and they were, “This is the crown of him who bath achieved his aim and resteth here.” Thereupon, she stuck the needle in the door, and he pulled the thread, and the door drew apart, and lo! a small chamber, and on a raised cushion of blue satin a glittering crown, thick with jewels as a frost, such as Ambition pineth to wear, and the knees of men weaken and bend beholding, and it lanced lights about it like a living sun. Beside the cushion was a vacant throne, radiant as morning in the East, ablaze with devices in gold and gems, a seat to fill the meanest soul with sensations of majesty and tempt dervishes to the sitting posture. Shibli Bagarag was intoxicated at the sight, and he thought, “Wah! but if I sit on this throne and am a king, with that crown I can command men and things! and I have but to say, ‘Fetch Noorna, my betrothed, from yonder pillar in the midst of the uproarious sea!﻿—Let the hairy Shagpat be shaved!’ and behold, slaves, thousands of them, do my bidding! *Wullahy*, this is greatness!” Now, he made a rush to the throne, but the damsels held him back, crying, “Not for thy life till we have crowned thee, our master and lord!”
-
-===Chinese===
-
-“我头顶的周遭正奇痒难耐，渴盼着象征无上帝王威严的冠冕。”
-听到希布利·巴加拉格这番话，少女们迅速起身抚掌欢呼，迈着欢快的轻捷舞步雀跃起舞，高呼道：“我们的王啊！同他相伴的岁月定将无比美妙！”有的为他抚平头发，将香油浇淋在他头上；有的为他捧来金丝银线织就的华服；有的为他取来灿如烈日辉芒的锦履；其余人则三五成群聚拢在一处，抚弄着鲁特琴与木管乐器，低回婉转地向他唱起赞歌；看哪！一名少女取出一枚绣花针穿好丝线，将线头递入希布利·巴加拉格手中，以针尖在他右手腕上刺出几个神秘的字母，随后又在墙壁上的一扇门上刺出了同样的字母。接着她问他道：“你可有能耐令这些字母开口说话？”
-他答道：“一试便知。”
-于是他从小药瓶中洒出数滴泉水洒在那些字母上，字母顿时泛起如鲜血般的红光，伴随着一声爆响闪耀起来，仿佛一条吞吐着烈焰的分叉蛇信在他们面前疾闪，口吐写就的文字：“此乃功成名就、在此安歇之人的王冠。”随后，少女将绣花针插在门上，他用力一拉丝线，门扉应声滑开，瞧啊！门后是一间小室，在一只凸起的蔚蓝锦缎软垫上，赫然摆放着一顶熠熠生辉的王冠，镶嵌的宝石密匝匝犹如严霜，令世间怀揣野心之人魂牵梦萦，凡人见之无不双膝发软跪拜，周遭迸射出如活生生烈日般的万道神光。在软垫旁立着一座空悬的王座，光彩夺目恰若东方的朝阳，上面镶嵌的金玉图案光华流转，足以令最卑微的灵魂充盈着帝王的崇高之感，令苦行僧（dervish）亦忍不住萌生登基端坐的贪念。希布利·巴加拉格见状心驰神往，暗忖：“哇！我若坐上这王座化身为王，头戴这顶王冠便可号令万民与天地！我只需一声令下：‘去将我的未婚妻努尔娜从狂暴大海中的孤柱上接回来！——把那毛发浓密的沙格帕特彻底剃光！’看哪，成千上万的奴仆自会听我调遣！凭安拉起誓（Wullahy），这才是真正的旷世伟业！”说罢，他猛然朝王座扑去，少女们却死死拉住他，尖叫道：“千万不可，在加冕您为我们的主人与至尊之前，切莫擅自登座！”
-
-===Original===
-
-Then they took the crown and crowned him with it; and he sat upon the throne calmly, serenely, like a Sultan of the great race accustomed to sovereignty, tempering the awfulness of his brows with benignant glances. So, while he sat the damsels hid their faces and started some paces from him, as unable to bear the splendour of his presence, and in a moment, lo! the door closed between him and them, and he was in darkness. Then he heard a voice of the damsels cry in the hall, “The ninety and ninth! Peace now for us and blissfulness with our lords, for now all are filled save the door of the Sword, which maketh the hundredth.” After that he heard the same voice say, “Leave them, O my sisters!”
-So he listened to the noise of their departing, and knew he had been duped. Surely his soul cursed him as he sat crowned and throned in that darkness! He seized the crown to dash it to the earth, but the crown was fixed on his forehead and would not come off; neither had he force to rise from the throne. Now, the thought of Noorna, his betrothed, where she rested waiting for him to deliver her, filled Shibli Bagarag with the extremes of anguish; and he lifted his right arm and dashed it above his head in the violence of his grief, striking in the motion a hidden gong that gave forth a burst of thunder and a roll of bellowings, and lo! the door opened before him, and the throne as he sat on it moved out of the chamber into the hall where he had seen the damsels that duped him, and on every side of the hall doors opened; and he marvelled to see men, old and young, beardless and venerable, sitting upon thrones and crowned with crowns, motionless, with eyes like stones in the recesses. He thought, “These be other dupes! *Wullahy!* a drop of the waters of Paravid upon their lips might reveal mysteries, and guide me to the Sword of my seeking.” So, as he considered how to get at them from the seat of his throne, his gaze fell on a mirror, and he beheld the crown on his forehead what it was, bejewelled asses’ ears stiffened upright, and skulls of monkeys grinning with gems! The sight of that crowning his head convulsed Shibli Bagarag with laughter, and, as he laughed, his seat upon the throne was loosened, and he pitched from it, but the crown stuck to him and was tenacious of its hold as the lion that pounceth upon a victim.
-
-===Chinese===
-
-于是她们捧起王冠加冕在他头上；他从容而威严地端坐在王座之上，宛如出身名门望族、久居大宝的苏丹，以慈祥的目光化解眉宇间的凛凛威严。正当他端坐之际，少女们纷纷遮住脸庞，向后倒退了数步，仿佛无法承受他身上散发的逼人荣光，转瞬之间，瞧啊！门扉在他与她们之间轰然关闭，他顿时陷入一片漆黑之中。紧接着他听见大殿中传来一名少女的尖呼：“第九十九扇门（The ninety and ninth）！如今我们终于能与夫君共享安宁与极乐了，因为除了神剑之门这第一百扇门（the hundredth），所有门户皆已圆满！”随后他又听见那个声音喊道：“姐妹们，离开他们吧！”
-他倾听着她们离去的脚步声，方知自己中了圈套。在漆黑的幽室中头戴王冠端坐王座的他，灵魂深处忍不住对自己痛骂万分！他一把抓住王冠欲将它摔得粉碎，可王冠却生生嵌在他的额头上纹丝不动；他浑身酸软，连从王座上站起的气力都没有了。此时此刻，一想到未婚妻努尔娜孤零零守候着他的解救，希布利·巴加拉格胸中涌起无尽的痛楚；在剧痛狂乱之中，他挥舞起右臂向头顶猛力一击，这一击恰好撞响了一面暗藏的铜锣，铜锣顿时迸发出一声惊雷般的轰鸣与滚滚咆哮，看哪！眼前的门扉骤然洞开，他所坐的王座自行缓缓滑出暗室，回到了那座他曾目睹欺骗他的少女们的大殿；大殿四壁的门扉齐齐敞开；只见无论男女老幼、皓首长者抑或无须青年，皆头戴王冠端坐在各色王座之上，纹丝不动，双眼宛如石洞深处的顽石，他见状骇异万分。他暗忖：“这些人定是其他的受骗者！凭安拉起誓（Wullahy）！若将一滴帕拉维德之水（Paravid）抹在他们的唇上，或许能揭示玄机，指引我找到苦苦求索的神剑。”正当他思索着如何从王座上挪动靠近他们时，他的目光落在一面明镜之上，赫然看清了自己额头上所戴王冠的真面目——那竟是一对镶满宝石、笔直耸立的驴耳朵，以及一颗颗龇牙咧嘴、嵌满碎钻的猴子骷髅！目睹自己头顶戴着这等滑稽之物，希布利·巴加拉格忍不住浑身发颤哄堂大笑，随着他这一阵大笑，他在王座上的束缚随之松动，整个人从王座上跌落下来，但王冠依然死死扣在他头上，其牢固程度犹如猛扑猎物的雄狮般分毫不放。
-
-===Original===
-
-He bowed to the burden of necessity, and took the phial, and touched the lips of one that sat crowned on a throne with the waters in the phial; and it was a man of exceeding age, whitened with time, and in the long sweep of his beard like a mountain clad with snow from the peak that is in the sky to the base that slopeth to the valley. Then he addressed the old man on his throne, saying, “Tell me, O King! how camest thou here? and in search of what?”
-The old man’s lips moved, and he muttered in deep tones, “When cometh he of the ninety-and-ninth door?”
-So Shibli Bagarag cried, “Surely he is before thee, in Aklis.”
-And the old man said, “Let him ask no secrets; but when he hath reached the Sword forget not to flash it in this hall, for the sake of brotherhood in adventure.”
-After that he would answer no word to any questioning.
-
-===Chinese===
-
-他顺应情势低头妥协，取出小药瓶，以瓶中的泉水轻触一位头戴王冠端坐王座之人的嘴唇；那是一位年纪极大的老者，须发在岁月中被染得雪白，长须垂落的弧度恰似一座从插入云霄的峰巅一直覆盖到谷底山脚的皑皑雪山。他对着王座上的老者说道：“告诉我，国王啊！你因何来到此地？又是为了求索何物？”
-老者的双唇微微翕动，以低沉的嗓音喃喃自语道：“那开启第九十九扇门之人（the ninety-and-ninth door）何时方至？”
-希布利·巴加拉格高呼：“他如今便站在你眼前，在这阿克利斯（Aklis）之中。”
-老者道：“莫要探听玄机；但看在同道历险之谊的份上，待他取得神剑之时，切莫忘记在这大殿中挥剑一闪。”
-此后，任凭如何发问，老者再也不发一言。
-
-## The Plot / 定计
-===Original===
-
-Now, while Shibli Bagarag gazed on Shagpat kindled by the beams of Aklis, lo, the genii Karavejis and Veejravoosh circling each other in swift circles like two sapphire rings toward him, and they whirled to a point above his head, and fell and prostrated themselves at his feet: so he cried, “O ye slaves of the Sword, my servitors! how of the whereabout of Karaz?”
-They answered, “O Master of the Event, we found him after many circlings far off, and ’twas by the borders of the Putrid Sea. We came not close on him, for he is stronger than we without the Sword, but it seemed he was distilling drops of an oil from certain substances, large thickened drops that dropped into a phial.”
-Then Shibli Bagarag said, “The season of weakness with me is over, and they that confide in my strength, my cunning, my watchfulness, my wielding of the Sword, have nought to fear for themselves. Now, this is my plot, O Feshnavat﻿—that part of it in which thou art to have a share. ’Tis that thou depart forthwith to the City yonder, and enter thy palace by a back entrance, and I will see that thou art joined within an hour of thy arrival there by Baba Mustapha, my uncle, the gabbler. He is there, as I guess by signs; I have had warnings of him. Discover him speedily. Thy task is then to induce him to make an attempt on the head of Shagpat in all wiliness, as he and thou think well to devise. He will fail, as I know, but what is that saying of the poet?
-
-> “ ‘Persist, if thou wouldst truly reach thine ends,
-
-For failures oft are but advising friends.’
-
-“And he says:
-
-> “ ‘Every failure is a step advanced,
-
-To him who will consider how it chanced.’
-
-“Wherefore, will I that this attempt be made, keeping the counsel that is mine. Thou must tell Baba Mustapha I wait without the city to reward him by my powers of reward with all that he best loveth. So, when he has failed in his attempt on Shagpat, and blows fall plenteously upon him, and he is regaled with the accustomed thwacking, as I have tasted it in this undertaking, do thou waste no further word on him, for his part is over, and as is said:
-
-> “ ‘Waste not a word in enterprise!
-
-Against﻿—or for﻿—the minute flies.’
-
-===Chinese===
-
-正当希布利·巴加拉格（Shibli Bagarag）凝视着在阿克利斯（Aklis）神光映照下熠熠生辉的沙格帕特（Shagpat）之际，瞧啊，神怪卡拉韦吉斯与维吉拉武什（Karavejis and Veejravoosh）宛如两枚飞旋的蓝宝石圆环，在空中互相环绕疾驰而来，旋至他头顶上空的一点，随即落下匍匐跪拜在他脚边；于是他高呼道：“神剑之奴仆、我的侍从们啊！卡拉兹（Karaz）如今身在何处？”
-二怪答道：“命定大事的主宰（Master of the Event）啊，我们几经盘旋，终于在极遥远的腐臭之海（Putrid Sea）边际发现了他。我们未敢过分逼近，皆因若无神剑在手，他的法力远在我们之上；但他似乎正自某些诡异之物中提炼出滴滴油脂，一颗颗浓稠粗大的油滴正不住滴入一只小药瓶中。”
-希布利·巴加拉格道：“我软弱怯懦的时日已然终结，凡信赖我的神力、智谋、警觉与执剑之威能者，皆无须再心怀畏惧。费什纳瓦特（Feshnavat），这便是我定下的计策——其中你当承担的一环。你须当即启程前往前方那座城池，从后门潜入你的府邸；我自会安排你在抵府一个时辰之内同我的叔父、那个饶舌的巴巴·穆斯塔法（Baba Mustapha）汇合。从种种迹象来看，他定然就在城中；我早已察觉到他的踪迹。速速将他找出。届时你的差事便是竭尽机巧，按你二人商定的妙计，诱使他对沙格帕特的头颅动手。我深知他必败无疑，但正如诗人所云：
-
-> ‘若欲矢志成大业，百折不挠莫自弃；
-> 屡屡受挫不足惧，败绩常乃良师益。’
-
-“他又道：
-
-> ‘凡能省悟成败由，
-> 每经一蹶进一步。’
-
-“正因如此，我才定要让他行此一击，而我自有妙算。你须告知巴巴·穆斯塔法，我正在城外等候，届时将凭我的奖赏大权，赐予他平生最爱之物。待他对沙格帕特下手失败、乱棍如雨点般落在他身上、让他饱尝这桩伟业中我也曾品尝过的皮肉之苦时，你休要再同他多废半句唇舌，因他的戏份已然收场，正如古语所云：
-
-> ‘行大事者莫虚言！
-> 顺逆光阴不待人。’
-
-===Original===
-
-“ ’Tis then for thee, O Feshnavat, to speed to the presence of the King in his majesty, and thou wilt find means of coming to him by a disguise. Once in the Hall of Council, challenge the tongue of contradiction to affirm Shagpat other than a baldpate bewigged. This is for thee to do.”
-Quoth Feshnavat plaintively, after thought, “And what becometh of me, O thou Master of the Event?”
-Shibli Bagarag said, “The clutch of the executioner will be upon thee, O Feshnavat, and a clamouring multitude around; short breathing-time given thee, O father of Noorna, ere the time of breathing is commanded to cease. Now, in that respite the thing that will occur, ’tis for thee to see and mark; sure, never will reverse of things be more complete, and the other side of the picture more rapidly exhibited, if all go as I conceive and plot, and the trap be not premature nor too perfect for the trappers; as the poet has declared:
-
-> “ ‘Ye that intrigue, to thy slaves proper portions adapt;
-
-Perfectest plots burst too often, for all are not apt.’
-
-“And I witness likewise to the excellence of his saying:
-
-> “ ‘To master an Event,
-
-Study men!
-
-The minutes are well spent
-
-Only then.’
-
-“Also ’tis he that says:
-
-> “ ‘The man of men who knoweth men, the Man of men is he!
-
-His army is the human race, and every foe must flee.’
-
-“So have I apportioned to thee thy work, to Baba Mustapha his; reserving to myself the work that is mine!”
-Thereat Feshnavat exclaimed, “O Master of the Event, may I be thy sacrifice! on my head be it! and for thee to command is for me to obey! but surely, this Sword of thine that is in thy girdle, the marvellous blade﻿—’tis alone equal to the project and the shave; and the matter might be consummated, the great thing done, even from this point whence we behold Shagpat visible, as ’twere brought forward toward us by the beams! And this Sword swayed by thee, and with thy skill and strength and the hardihood of hand that is thine, *wullahy!* ’twould shear him now, this moment, taking the light of Aklis for a lather.”
-Shibli Bagarag knotted the brows of impatience, crying, “Hast thou forgotten Karaz in thy calculations? I know of a surety what this Sword will do, and I wot the oil he distilleth strengtheneth Shagpat but against common blades. Yet shall it not be spoken of me, Shibli Bagarag, that I was tripped by my own conceit; the poet counselleth:
-
-===Chinese===
-
-“到那时，费什纳瓦特，你便须火速奔赴国王御前，想方设法乔装打扮觐见圣颜。一旦步入议事大殿，便公然质问群臣，向一切反对之辞叫阵，咬定沙格帕特不过是个头戴假发的秃驴。这便是你当行之事。”
-费什纳瓦特思忖良久，哀怨地问道：“那我自身又将落得何等下场，命定大事的主宰啊？”
-希布利·巴加拉格答道：“刽子手的利爪定会将你死死擒住，费什纳瓦特，四周将是喧嚣呐喊的暴民；在下旨处斩之前，努尔娜之父啊，留给你喘息的工夫少之又少。但在那喘息的片刻间将发生何事，你自会亲眼目睹；倘若一切皆按我谋划的连环妙计行事，且陷阱既未提前走漏、亦未因过于精巧而反噬布套之人，那么乾坤颠倒之彻底、风云变幻之迅疾，世间定无出其右者；正如诗人所言：
-
-> ‘凡设密谋者，须量才委奴仆；
-> 机关若过巧，常因庸人覆。’
-
-“我亦深信诗人的另一句至理名言：
-
-> ‘若欲成大业，
-> 务须洞人心！
-> 唯有识人准，
-> 方不负寸阴。’
-
-“诗人亦曾言：
-
-> ‘善察人心者，方为豪杰魁！
-> 天下皆其兵，万敌尽溃退。’
-
-“因此我为你分派了你的差事，为巴巴·穆斯塔法分派了他的差事；而属于我的重任，我自会一肩挑起！”
-费什纳瓦特闻言高呼道：“命定大事的主宰啊，我愿为你肝脑涂地！凡事皆由我一力承担！你一声号令，我自当遵从！然而插在你腰带间的那柄神剑——那柄旷世奇刃，单凭它便足以成就大业、剃光那厮；我们甚至此刻就能大功告成，就在这凭神光将沙格帕特拉至眼前的山巅之上！凭你挥舞此剑的神技与膂力，凭你那双沉稳无畏的巧手，凭安拉起誓（wullahy）！此刻以阿克利斯的神光权作肥皂沫，顷刻间便能将他剃个精光！”
-希布利·巴加拉格不耐烦地蹙紧双眉，喝道：“难道你在盘算中把卡拉兹抛到九霄云外了吗？我自然深知此剑的神威，亦深知他提炼的油脂不过是让沙格帕特免受凡铁之伤罢了。但我希布利·巴加拉格绝不能落得被自身傲慢绊倒的话柄；诗人曾告诫道：
-
-===Original===
-
-> “ ‘When for any mighty end thou hast the aid of heaven,
-
-Mount until thy strength shall match those great means which are given’:
-
-“nor that I was overthrown in despising mine enemy, forgetful of the saying of the sage:
-
-> “ ‘Read the features of thy foe, wherever he may find thee,
-
-Small he is, seen face to face, but thrice his size behind thee.’
-
-“*Wullahy!* this Karaz is a genie of craft and resources, one of a mighty stock, and I must close with Shagpat to be sure of him; and that I am not deceived by semblances, opposing guile with guile, and guile deeper than his, for that he awaiteth it not, thinking I have leaped in fancy beyond the Event, and am puffed by the after-breaths of adulation, I!﻿—thinking I pluck the blossoms in my hunger for the fruit, that I eat the chick of the yet unlaid egg, O Feshnavat. As is said, and the warrior beareth witness to the wisdom of it:
-
-> “ ‘His weapon I’ll study; my own conceal;
-
-So with two arms to his one shall I deal.’
-
-“The same also testifieth:
-
-> “ ‘ ’Tis folly of the hero, though resistless in the field,
-
-To stake the victory on his steel, and fling away the shield.’
-
-“And likewise:
-
-> “ ‘Examine thine armour in every joint,
-
-For slain was the Giant, and by a pin’s point.’
-
-“Wah! ’tis certain there will need subtlety in this undertaking, and a plot plotted, so do thou my bidding, and fail not in the part assigned to thee.”
-Now, Feshnavat was persuaded by his words, and cried, “In diligence, discretion, and the virtues which characterize subordinates, I go, and I delay not! I will perform the thing required of me, O Master of the Event.” And he repeated in verse:
-
-> “With danger beset, be the path crooked or narrow,
-
-Thou art the bow, and I the arrow.”
-
-===Chinese===
-
-> ‘若得苍天助，欲成旷世功，
-> 须修自身力，方配神兵锋’；
-
-“我亦绝不可因轻敌而溃败，忘却智者的训诫：
-
-> ‘凡遇仇敌处，细辨其面貌；
-> 当面看似微，背后大三倍。’
-
-“凭安拉起誓（Wullahy）！这卡拉兹是一尊诡计多端、手段通天的神怪，出身强悍名门，我必须近身逼近沙格帕特方能万无一失；我必须确保自己不被假象所惑，以狡计对狡计，且要用远深于他的连环计，皆因他绝料想不到此着，只当我早已在妄想中提前庆祝胜利，被接踵而至的阿谀奉承冲昏了头脑，我！——只当我在对果实的渴望中胡乱采撷花朵，在母鸡尚未下蛋之际便贪婪吃下雏鸡，费什纳瓦特啊。正如勇士见证其明智的古训所云：
-
-> ‘洞悉彼兵刃，深藏己利器；
-> 敌唯执一兵，我兼备双刃。’
-
-“古训亦曾明示：
-
-> ‘纵横沙场无敌手，亦莫弃盾单仗剑；
-> 孤注一掷倚精铁，实乃英雄至愚念。’
-
-“古语又道：
-
-> ‘严查锁甲每一环，
-> 针尖微芒诛巨擘。’
-
-“哇！在这场大业中务须用尽机巧、运筹帷幄，因此你切须遵我号令，休要辜负了托付于你的差事。”
-费什纳瓦特被这番话彻底折服，高声喊道：“我必恪守身为部属之勤勉、审慎与忠纯诸般美德，即刻启程，绝不耽搁！我定将完成托付之事，命定大事的主宰啊。”接着他以诗句应和道：
-
-> “纵有万般险阻，前路崎岖狭隘，
-> 君乃拉满之弓，仆为离弦之箭。”
-
-===Original===
-
-Then embraced he his daughter, kissing her on the forehead and the eyes, and tightening the girdle of his robe, departed, with the name of Allah on his lips, in the direction of the City.
-So Shibli Bagarag called to him the two genii, and his command was, “Soar, ye slaves of the Sword, till the range of Earth and its mountains and seas and deserts are a cluster in the orb of the eye, Shiraz conspicuous as a rose among garlands, and the ruby consorted with other gems in a setting. In Shiraz or the country adjoining ye will come upon one Baba Mustapha by name; and, if he be alone, ye may recognize him by his forlorn look and the hang of his cheeks, his vacancy as of utter abandonment; if in company, ’twill be the only talker that’s he; seize on him, give him a taste of thin air, and deposit him without speech on the roof of a palace, where ye will see Feshnavat in yonder city: this do ere the shadows of the palm-tree by the well in the plain move up the mounds that enclose the fortified parts.”
-Cried Karavejis and Veejravoosh, “To hear is to obey.”
-Up into the sky, like two bright balls tossed by jugglers, the two genii shot; and, watching them, Noorna bin Noorka said, “My life, there is a third wanting, Ravejoura; and with aid of the three, Earth could have planted no obstruction to thy stroke; but thou wert tempted by the third temptation in Aklis, and left not the hall in triumph, the Hall of the Duping Brides!”
-He answered, “That is so, my soul; and the penalty is mine, by which I am made to employ deceits ere I strike.”
-And she said, “ ’Tis to the generosity of Gulrevaz thou owest Karavejis and Veejravoosh; and I think she was generous, seeing thee true to me in love, she that hath sorrows!”
-So he said, “What of the sorrows of Gulrevaz? Tell me of them.”
-But she said, “Nay, O my betrothed! wouldst thou have this tongue blistered, and a consuming spark shot against this bosom?”
-Then he: “Make it clear to me.”
-She put her mouth to his ear, saying, “There is a curse on whoso telleth of things in Aklis, and to tattle of the Seven and their sister forerunneth wretchedness.”
-Surely, he stooped to that fair creature, and folded her to his heart, his whole soul heaving to her; and he cried again and again, “Shall harm hap to thee through me? by Allah, no!”
-
-===Chinese===
-
-随后他拥抱了自己的女儿，亲吻她的额头与双眼，勒紧长袍腰带，口诵安拉圣名，大步流星朝着城池方向而去。
-希布利·巴加拉格随即将两尊神怪唤至身前，发号施令道：“神剑之奴仆，速速升空，直飞到大地山川、大海与荒漠皆尽收于眼底、设拉子（Shiraz）如花环中的玫瑰般鲜明夺目、如宝石镶嵌于群珠之中为止。在设拉子或其周边地界，你们将寻得一个名为巴巴·穆斯塔法（Baba Mustapha）之人；若他形单影只，你们便可凭他那落魄的神态、耷拉的双颊以及被彻底抛弃般的失魂落魄认出他来；若他混迹于人群之中，那个唯一的饶舌呱噪之人必定是他；将他一把抓起，让他尝尝九霄高空寒风的滋味，悄无声息地将他扔在前方那座城池中费什纳瓦特所在的王府屋顶之上：务必在平原古井旁棕榈树的倒影移上环绕要塞城垒的土丘之前办妥此事。”
-卡拉韦吉斯与维吉拉武什齐声应道：“谨遵法旨。”
-两尊神怪如杂耍艺人抛掷的两颗明亮光球般直射苍穹；努尔卡之子努尔娜（Noorna bin Noorka）凝望着他们，说道：“我的心肝，尚缺第三尊神怪拉韦朱拉（Ravejoura）；若得他们三者相助，大地上绝无任何险阻能阻挡你的一挥之威；然而你却在阿克利斯经受不住第三个诱惑，未能以胜利者的姿态走出那座欺诈新娘之殿（the Hall of the Duping Brides）！”
-他答道：“确是如此，我的灵魂；我理应承受惩罚，不得不先施机巧谋划方能出刀。”
-她道：“你全赖古尔雷瓦兹（Gulrevaz）的慷慨馈赠，方得获卡拉韦吉斯与维吉拉武什；想来她见你对我忠贞不渝，方才这般宽厚相待，她自身亦是满腹悲凄之人！”
-于是他问：“古尔雷瓦兹有何悲凄之处？快同我说说。”
-她却道：“不可，我的未婚夫！难道你想让我舌头溃烂生疮，胸口遭天火焚烧吗？”
-他又道：“快同我说明白。”
-她附耳低语道：“凡泄露阿克利斯（Aklis）隐秘之人必遭天谴，多嘴谈论那七子与其胞妹者必招致厄运。”
-听到这里，他弯腰抱紧那位绝色佳人，将她紧紧揽入怀中，整颗心皆为之悸动；他连连高呼道：“难道我会因我之故教你蒙难？凭安拉起誓，绝无可能！”
-
-===Original===
-
-And he closed the privileged arm of the bridegroom round her waist, that had the yieldingness of the willow-branchlet, the flowingness of the summer sea-wave, and seemed as ’twere melting honey-like at the first gentle pressure; she leaning her head shyly on his shoulder, yet confiding in his faithfulness; it was that she was shy of the great bliss in her bosom, and was made timid by the fervour of her affection; as is sung:
-
-> “Deeper than the source of blushes
-
-Is the power that makes them start;
-
-Up in floods the red stream rushes,
-
-At one whisper of the heart.”
-
-And it is sung in words present to the youth as he surveyed her:
-
-> “O beauty of the bride! O beauty of the bride!
-
-Her bashful joys like serpents sting her tenderness to tears:
-
-Her hopes are sleeping eagles in the shining of the spheres;
-
-O beauty of the bride! O beauty of the bride!
-
-And she’s a lapping antelope that from her image flees;
-
-And she’s a dove caught in two hands, to pant as she shall please;
-
-O beauty of the bride! O beauty of the bride!
-
-Like torrents over Paradise her lengthy tresses roll:
-
-She moves as doth a swaying rose, and chides her hasty soul;
-
-The thing she will, that will she not, yet can no will control
-
-O beauty, beauty, beauty of the bride!”
-
-===Chinese===
-
-他以新郎独享的臂弯环住她的纤腰，那腰肢如杨柳嫩枝般柔软，似盛夏海波般轻柔流转，仿佛稍加轻触便会如蜜糖般融化；她羞怯地将臻首依偎在他肩头，全身心地信赖着他的坚贞；皆因她对自己胸膛中满溢的巨大极乐感到羞涩，被自身炽烈的情爱弄得胆怯不安；正如诗中所唱：
-
-> “羞红源头深似海，
-> 催生红晕力更强；
-> 心房方吐半句语，
-> 滚滚朱潮上粉庞。”
-
-凝视着她的娇颜，浮现在青年心头的诗句这般唱道：
-
-> “噢新娘之绝色！噢新娘之绝色！
-> 羞怯之喜宛若灵蛇，螫得柔肠化作泪痕；
-> 满腔希冀似沉睡雄鹰，隐于星宿万道神光；
-> 噢新娘之绝色！噢新娘之绝色！
-> 她似溪边饮水羚羊，见己倒影惊惶遁逃；
-> 她似双手中所执娇鸽，随心所欲急促喘息；
-> 噢新娘之绝色！噢新娘之绝色！
-> 乌黑秀发如飞瀑长流，倾泻在乐园沃土；
-> 步履轻摇如曼舞蔷薇，暗责己心何其急迫；
-> 欲拒还迎心绪难平，万般心思难以自控；
-> 噢绝色，绝色，新娘之绝色！”
-
-===Original===
-
-They were thus together, Abarak leaning under one wing of Koorookh for shade up the slope of the hill, and Shibli Bagarag called to him, “Ho, Abarak! look if there be aught impending over the City.”
-So he arose and looked, crying, “One with plunging legs, high up in air over the City, between two bright bodies.” Shibli Bagarag exclaimed, “ ’Tis well! The second chapter of the Event is opened; so call it, thou that tellest of the Shaving of Shagpat. It will be the shortest.”
-Then he said, “The shadow of yonder palm is now a slanted spear up the looped wall of the City. Now, the time of Shagpat’s triumph, and his greatest majesty, will be when yonder walls chase the shadow of the palm up this hill; and then will Baba Mustapha be joining the chorus of creatures that shriek toward even ere they snooze. There’s not an ape in the woods, nor hyena in the forest, nor birds on the branches, nor frogs in the marsh that will outnoise Baba Mustapha under the thong! *Wullahy*, ’twill grieve his soul in aftertime when he sitteth secure in honours, courted, with a thousand ears at his bidding, that so much breath ’scaped him without toll of the tongue! But as the poet says truly:
-
-> “ ‘The chariot of Events lifteth many dusty heels,
-
-And many, high and of renown, it crusheth with its wheels.’
-
-===Chinese===
-
-二人如此温存相伴，阿巴拉克（Abarak）在山坡上方斜倚在神鸟库鲁克（Koorookh）的一只翅膀下乘凉，希布利·巴加拉格向他高呼道：“喂，阿巴拉克！瞧瞧城池上空可有异象。”
-阿巴拉克依言起身眺望，大喊道：“有一个双腿乱蹬的人，在两个耀眼光团之间被悬在城池上方的高空中。”希布利·巴加拉格高呼：“妙极！命定大事的第二章（The second chapter of the Event）已然揭幕；叙述剃度沙格帕特（the Shaving of Shagpat）的说书人啊，且这般命名此节吧。这必将是最短的一章。”
-随后他道：“远方那株棕榈树的影子，如今已如一杆斜立的长矛投在城池的垛墙上。待到那些城墙将棕榈树的阴影一路逼退至这座山坡上时，便是沙格帕特得享胜利与至高威严的巅峰；到那时，巴巴·穆斯塔法便会加入那些黄昏入眠前尖声啼叫的生灵大合唱。无论树林里的猿猴、密林中的鬣狗、枝头的百鸟，抑或沼泽里的蛙群，在皮鞭抽打之下，叫声绝无任何一种能比得过巴巴·穆斯塔法！凭安拉起誓（Wullahy），日后当他安享尊荣、受人趋奉、号令千万双耳朵倾听之际，定会懊悔自己在惨叫声中白白浪费了那么多没有用来饶舌的宝贵气息！但正如诗人真切所言：
-
-> ‘胜事战车滚滚前，扬起泥尘卷残鞋；
-> 无数威名赫赫者，皆被巨轮碾作泥。’
-
-===Original===
-
-“Wah! I have had my share of the thong, and am I, Master of the Event, to be squeamish in attaining an end by its means? Nay, by this Sword!”
-Thereat, he strode once again to the summit of the hill, and in a moment the genii fronted him like two shot arrows quivering from the flight. So he cried, “It is done?”
-They answered, “In faithfulness.”
-So he beckoned to Noorna, and she came forward swiftly to him, exclaiming, “I read the plot, and the thing required of me; so say nought, but embrace me ere I leave thee, my betrothed, my master!”
-He embraced her, and led her to where the genii stood. Then said he to the genii, “Convey her to the City, O ye slaves of the Sword, and watch over her there. If ye let but an evil wind ruffle the hair of her head, lo! I sever ye with a stroke that shaketh the under worlds. Remain by her till the shrieks of Baba Mustapha greet ye, and then will follow commotion among the crowd, and cries for Shagpat to show himself to the people, cries also of death to Feshnavat; and there will be an assembly in the King’s Hall of Justice; thither lead ye my betrothed, and watch over her.” And he said to Noorna, “Thou knowest my design?”
-So she said, “When condemnation is passed on Feshnavat, that I appear in the hall as bride of Shagpat, and so rescue him that is my father.” And she cried, “Oh, fair delightful time that is coming! my happiness and thy honour on Earth dateth from it. Farewell, O my betrothed, beloved youth! Eyes of mine! these genii will be by, and there’s no cause for fear or sorrow, and ’tis for thee to look like morning that speeds the march of light. Thou, my betrothed, art thou not all that enslaveth the heart of woman?”
-Cried Shibli Bagarag, “And thou, O Noorna, all that enraptureth the soul of man! Allah keep thee, my life!”
-Lo! while they were wasting the rich love in their hearts, the genii rose up with Noorna, and she, waving her hand to him, was soon distant and as the white breast of a bird turned to the sun. Then went he to where Abarak was leaning, and summoned Koorookh, and the twain mounted him, and rose up high over the City of Shagpat to watch the ripening of the Event, as a vulture watcheth over the desert.
-
-===Chinese===
-
-“哇！我也曾饱尝皮鞭之苦，我身为命定大事的主宰，难道为达目的借助此法还会假装心慈手软吗？凭这柄神剑起誓，绝无可能！”
-说罢，他再度阔步迈向山巅，转瞬间两尊神怪如离弦疾射的箭矢般停在他面前微微颤动。他高声问道：“事办妥了吗？”
-二怪答道：“分毫不差，忠贞不二。”
-于是他向努尔娜招手，她飞步奔上前去，高呼道：“我已参透妙计，亦明晓托付于我的重任；休要多言，在我离去之前拥抱我吧，我的未婚夫，我的主人！”
-他紧紧拥抱了她，引她来到两尊神怪跟前。接着他对神怪下令道：“护送她进城，神剑之奴仆，在城中好生守护她。若你们胆敢让任何妖风吹乱她头顶的一根秀发，看哪！我必挥剑一击将你们斩为两段，教九幽地府皆为之震颤。守在她身旁，直至听到巴巴·穆斯塔法的惨叫声，随后人潮中必起骚乱，万民将高呼让沙格帕特出来相见，亦会狂呼处死费什纳瓦特；届时国王审判大殿中必有百官集会；你们便引我的未婚妻前往彼处，寸步不离守护她。”他又对努尔娜道：“你可知我的用意？”
-她答道：“待宣判费什纳瓦特死刑之际，我便以沙格帕特新娘的身份现身大殿，以此救下我的生父。”她欢呼道：“噢，美妙欢乐的时刻即将到来！我在人间的幸福与你的无上荣光皆自此刻肇始。别了，我的未婚夫，我至爱的少年！我的心肝啊！有这双神怪相伴，绝无半点可惧可悲之处，你理当意气风发如催生曙光的朝阳。我的未婚夫啊，难道你不是征服女子芳心的一切化身吗？”
-希布利·巴加拉格高呼：“而你，努尔娜，乃是令男儿灵魂沉醉的一切化身！愿安拉保佑你，我的生命！”
-瞧啊！正当他们倾吐心中丰沛的情爱之际，两尊神怪携着努尔娜腾空而起，她向他挥手作别，不多时便化作远方在朝阳映照下的一点飞鸟白羽。随后他走向阿巴拉克斜倚之处，召来神鸟库鲁克，二人翻身骑上巨鸟，高高盘旋在沙格帕特城上空，宛如大漠上方盘旋的秃鹫般，静静注视着命定大事水到渠成。
-
-## The Revival / 复苏
-===Original===
-
-Now, the feathers of Koorookh in his flight were ruffled by a chill breeze, and they were speeding through a light glow of cold rose-colour. Then said Noorna, “ ’Tis the messenger of morning, the blush. Oh, what changes will date from this day!”
-The glow of rose became golden, and they beheld underneath them, on one side, the rim of the rising red sun, and rays streaming over the Earth and its waters. And Noorna said, “I must warn Feshnavat, my father, and prepare him for our coming.”
-So she plucked a feather from Koorookh and laid the quill downward, letting it drop. Then said she, “Now for the awakening of my betrothed!”
-Thereupon she hugged his head a moment, and kissed him on the eyelids, the cheeks, and the lips, crying, “By this means only!” Crying that, she pushed him, sliding, from the back of the bird, and he parted from them, falling headforemost in the air like a stricken eagle. Then she called to Koorookh, “Seize him!” and the bird slanted his beak and closed his wings, the two, Abarak and Noorna, clinging to him tightly; and he was down like an arrow between Shibli Bagarag and the ground, spreading beneath him like a tent, and Noorna caught the youth gently to her lap; then she pushed him off again, intercepting his descent once more, till they were on a level with one of the mountains of the Earth, from which the City of Shagpat is visible among the yellow sands like a white spot in the yolk of an egg. So by this time the eyes of the youth gave symptoms of a desire to look upon the things that be, peeping faintly beneath the lashes, and she exclaimed joyfully, raising her white hands above her head, “One plunge in the lake, and life will be his again!”
-Below them was a green lake, tinted by the dawn with crimson and yellow, deep, and with high banks. As they crossed it to the middle, she slipped off the youth from Koorookh, and he with a great plunge was received into the stillness of the lake. Meanwhile Koorookh quivered his wings and seized him when he arose, bearing him to an end of the lake, where stood one dressed like a Dervish, and it was the Vizier Feshnavat, the father of Noorna. So when he saw them, he shouted the shout of congratulation, catching Noorna to his breast, and Shibli Bagarag stretched as doth a heavy sleeper in his last doze, saying, in a yawning voice, “What trouble?
-
-===Chinese===
-
-神鸟库鲁克（Koorookh）振翅疾飞之际，羽翼被一阵清冷的晨风拂乱，他们正穿行在一片冷冽清透的玫瑰色霞光之中。努尔娜（Noorna）说道：“这抹红晕乃是拂晓的信使。噢，自今日始，乾坤将迎来何等巨变！”
-玫瑰色的霞光渐渐化为一片金黄，他们看见脚下一侧，一轮红日正跃出地平线，万道金光洒向大地山川与茫茫水泽。努尔娜道：“我须给家父费什纳瓦特（Feshnavat）传信，让他为我们的归来做好接应。”
-于是她从库鲁克身上拔下一根翎羽，将羽管朝下轻轻抛落。随后她道：“如今该唤醒我的未婚夫了！”
-说罢，她将他的头颅紧紧抱在怀中片刻，亲吻他的眼睑、面颊与双唇，高呼道：“唯有此法方能奏效！”呼喊声中，她猛然一推，将他从鸟背上推滑而下；他脱离了众人，如同一只中箭折翼的雄鹰般头下脚上朝九霄深渊坠落。努尔娜随即向库鲁克喝令道：“接住他！”神鸟俯首收拢双翼，阿巴拉克（Abarak）与努尔娜紧紧攀附在鸟背上；巨鸟如利箭般直射向下，赶在希布利·巴加拉格（Shibli Bagarag）坠地之前稳稳垫在他身下，双翼如帐篷般展开，努尔娜轻柔地将青年揽入怀中；随后她再次将他推落，又一次在半空中截住他的坠落，如此反复，直至他们来到与大地上的一座山峦齐平之处；自那座山峰望去，沙格帕特城（City of Shagpat）座落在茫茫黄沙之中，宛如蛋黄中点缀的一点蛋白。此时，青年的双眼微微显露出苏醒的征兆，在睫毛下若隐若现地张开，她欣喜若狂，举起一双雪白的玉臂欢呼道：“只需往那湖中一浸，他便能重获新生！”
-在他们下方是一座碧绿深邃的高岸湖泊，在朝曦映照下泛着绯红与金黄的波光。当他们飞临湖中心之际，她将青年自库鲁克背上轻轻滑落，伴随着扑通一声巨响，他整个人没入了平静沉寂的湖水之中。库鲁克振翼掠过，待他浮出水面之际一把将他衔起，驮往湖畔一角；只见岸边伫立着一个身着托钵苦行僧（Dervish）服饰之人，正是努尔娜之父——宰相费什纳瓦特。费什纳瓦特一见他们，顿时爆发出庆贺的欢呼，一把将努尔娜紧紧搂在怀中；而希布利·巴加拉格则宛如大梦初醒的熟睡之人伸了个长长的懒腰，打着哈欠懒洋洋地嘟囔道：“有何烦扰？
-
-===Original===
-
-I wot there is nought more for us now that Shagpat is shaved! Oh, I have had a dream, a dream! He that is among Houris in Paradise dreameth not a dream like that. And I dreamed﻿—’tis gone!”
-Then said he, staring at them, “Who be ye? What is this?”
-Noorna, took him again to her bosom, and held him there; and she plucked a herb, and squeezed it till a drop from it fell on either of his lids, applying to them likewise a dew from the serpents of the Sword, and he awoke to the reality of things. Surely, then he prostrated himself and repeated the articles of his faith, taking one hand of his betrothed and kissing her; and he embraced Abarak and Feshnavat, saying to the father of Noorna, “I know, O Feshnavat, that by my folly and through my weakness I have lost time in this undertaking, but it shall be short work now with Shagpat. This thy daughter, the Eclipser of Reason, was ever such a prize as she? I will deserve her. *Wullahy!* I am now a new man, sprung like fire from ashes. Lo, I am revived by her for the great work.”
-Said Abarak: “O Master of the Event, secure now without delay the two slaves of the Sword, and lean the blade toward Aklis.”
-Upon that, he ran up rapidly to the summit of the mountain and drew the Sword from his girdle, and leaned it toward Aklis, and it lengthened out over lands, the blade of it a beam of solid brilliance. Presently, from forth the invisible remoteness they saw the two genii, Karavejis and Veejravoosh, and they were footing the blade swiftly, like stars, speeding up till they were within reach of the serpents of the hilt, when they dropped to the earth, bowing their heads; so he commanded them to rise, crying, “Search ye the Earth and its confines, and bring hither tidings of the genie Karaz.”
-They said, “To hear is to obey.”
-Then they began to circle each round the other, circling more and more sharply till beyond the stretch of sight, and Shibli Bagarag said to Feshnavat, “Am I not awake, O Feshnavat? I will know where is Karaz ere I seek to operate on Shagpat, for it is well spoken of the poet:
-
-> “ ‘Obstructions first remove
-
-Ere thou thy cunning prove’;
-
-===Chinese===
-
-如今既然沙格帕特已被剃光，我想世间便再无值得我们操心之事了吧！噢，我方才做了一个梦，好一场大梦！纵使身处乐园仙女（Houris）怀抱之中的人，也未曾做过这般美梦。我梦见了——哎，全散了！”
-随后他呆呆瞪着眼前的众人，问道：“你们是何人？这究竟是怎么回事？”
-努尔娜再次将他揽入怀中紧紧抱住；她采下一株药草，用力挤压，将草汁各滴了一滴在他的两只眼睑上，复又抹上神剑剑柄灵蛇吐出的甘露，他这才猛然从虚妄中彻底清醒，重归现世。他当即虔诚跪拜在地，反复诵念信仰誓词，执起未婚妻的一只纤手深情亲吻；随后他拥抱了阿巴拉克与费什纳瓦特，对努尔娜之父说道：“费什纳瓦特，我深知皆因我往昔的愚行与软弱，在这场大业中虚掷了诸多光阴，但如今解决沙格帕特不过是指顾之间的事。令媛这位倾国倾城之女（the Eclipser of Reason），世间可曾有过这般无价的至宝？我定当不负她的深情。凭安拉起誓（Wullahy）！我如今已脱胎换骨，宛如从死灰中重生的烈焰。看哪，我承蒙她的恩德重获新生，誓要克成伟业。”
-阿巴拉克道：“命定大事的主宰（Master of the Event）啊，如今切莫迟延，速速召齐神剑之双奴，将剑刃对准阿克利斯（Aklis）。”
-希布利·巴加拉格闻言飞奔登上山巅，从腰带间抽出神剑，将剑锋斜指阿克利斯的方向；神剑立时向大地极远处无限延伸，剑身化作一道坚实耀眼的纯白华光。不多时，自那目力难及的虚空深处，他们看见两尊神怪卡拉韦吉斯与维吉拉武什（Karavejis and Veejravoosh）如流星般踏着剑脊飞驰而来，疾奔至剑柄灵蛇盘踞的触手可及之处，双双跌落在地躬身叩首；他命二怪起身，喝令道：“速速搜遍大地八荒，将神怪卡拉兹（Karaz）的动向报来！”
-二怪齐声应道：“谨遵法旨。”
-随后它们开始互相环绕飞旋，越旋越疾，直至消失在视野之外；希布利·巴加拉格对费什纳瓦特道：“我难道还未曾清醒吗，费什纳瓦特？在对沙格帕特下手之前，我务须弄清卡拉兹身在何处，正如诗人所言：
-
-> ‘欲施绝技显神工，
-> 须先扫平前路障’；
-
-===Original===
-
-“and I will encounter this Karaz that was our ass, ere I try the great shave.”
-Then said he, turning quickly, “Yonder is the light from Aklis striking on the city, and I mark Shagpat, even he, illumined by it, singled out, where he sitteth on the roof of the palace by the marketplace.”
-So they looked, and it was as he had spoken, that Shagpat was singled out in the midst of the city by the wondrous beams of the eye of Aklis, and made prominent in effulgence.
-Said Abarak, climbing to the level of observation, “He hath a redness like the inside of a halved pomegranate.”
-Feshnavat stroked his chin, exclaiming, “He may be likened to a mountain goat in the midst of a forest roaring with conflagration.”
-Said Shibli Bagarag, “Now is he the red-maned lion, the bristling boar, the uncombed buffalo, the plumaged cock, but soon will he be like nothing else save the wrinkled kernel of a shaggy fruit. Lo, now, the Sword! it leapeth to be at him, and ’twill be as the keen icicle of winter to that perishing foliage, that doomed crop! So doth the destined minute destroy with a flash the hoarded arrogance of ages; and the destined hand doeth what creation failed to perform; and ’tis by order, destiny, and preordainment, that the works of this world come to pass. This know I, and I witness thereto that am of a surety ordained to the Shaving of Shagpat!”
-Then he stood apart and gazed from Shagpat to the city that now began to move with the morning; elephants and coursers saddled by the gates of the King’s palace were visible, and camels blocking the narrow streets, and the markets bustling. Surely, though the sun illumined that city, it was as a darkness behind Shagpat singled by the beams of Aklis.
-
-===Chinese===
-
-“在我施展剃度大业之前，我定要与曾化作我们坐骑毛驴的卡拉兹做个了断。”
-随后他霍然转身说道：“阿克利斯的神光正笼罩着城池，我已清清楚楚看见了沙格帕特，正是那厮，在神光的照耀下显露无遗，正端坐在集市旁王府的屋顶之上。”
-众人依言望去，果然正如他所言，沙格帕特在阿克利斯神眼的奇幻光芒照耀下，从城池正中被凸显而出，周身散发着夺目的红光。
-阿巴拉克爬上高处眺望，说道：“他浑身通红，宛如掰开两半的石榴籽心。”
-费什纳瓦特捋着下巴胡须，惊叹道：“他倒像是一头置身于烈火熊熊森林之中的山羊。”
-希布利·巴加拉格冷笑道：“此刻他固然是赤鬃雄狮、倒竖鬃毛的野猪、未经梳理的野牛与羽翼华丽的雄鸡，但不多时，他便会沦为干瘪多皱的毛壳果核。看哪，神剑！它早已按捺不住欲扑向那厮，对于那些注定凋零的枝叶与在劫难逃的杂草而言，神剑将化作凛冬的森森寒冰！命定的时刻正是如此以一道雷霆万钧的闪电，将千百年来积聚的傲慢彻底摧毁；命定之手将成就创世以来万物未能克成之伟业；世间万般功业，皆依天序、宿命与冥冥前定而成就。我深知此理，亦身为命定剃度沙格帕特（the Shaving of Shagpat）之人为此见证！”
-随后他退到一旁，凝望着沙格帕特与在晨曦中渐渐苏醒的城池；王宫大门前备好鞍辔的大象与骏马清晰可见，骆驼挤满了狭窄的街道，集市上人声鼎沸。尽管旭日照亮了整座城池，但在阿克利斯神光映衬下的沙格帕特身后，城池的万千繁华竟宛若一片晦暗的阴影。
-
-## The Sons of Aklis / 阿克利斯的诸子
-===Original===
-
-Now, Shibli Bagarag thought, “The poet is right in Aklis as elsewhere, in his words:
-
-> “ ‘The cunning of our oft-neglected wit
-
-Doth best the keyhole of occasion fit’;
-
-===Chinese===
-
-此时，希布利·巴加拉格（Shibli Bagarag）心想：“无论在阿克利斯（Aklis）还是世间他处，诗人所言皆颠扑不破：
-
-> ‘凡人常弃之机敏才智，
-> 恰配良机之锁孔绝契’；
-
-===Original===
-
-“and whoso looketh for help from others looketh the wrong way in an undertaking. Wah! I will be bold and batter at the hundredth door, which is the door of the Sword.” So he advanced straightway to the door, which was one of solid silver, charactered with silver letters, and knocked against it three knocks; and a voice within said, “What spells?”
-He answered, “Paravid; Garraveen; and the Lily of the Sea!”
-Upon that the voice said, “Enter by virtue of the spells!” and the silver door swung open, discovering a deep pit, lightened by a torch, and across it, bridging it, a string of enormous eggs, rocs’ eggs, hollowed, and so large that a man might walk through them without stooping. At the side of each egg three lamps were suspended from a claw, and the shell passage was illumined with them from end to end. Shibli Bagarag thought, “These eggs are of a surety the eggs of the Roc mastered by Aklis with his sword!” Now, as the sight of Shibli Bagarag grew familiar to the place, he beheld at the bottom of the pit a fluttering mass of blackness and two sickly eyes that glittered below.
-Then thought he, “Wah! if that be the Roc, and it not dead, will the bird suffer one to defile its eggs with other than the sole of the foot, naked?” He undid his sandals and kicked off the slippers given him by the damsels that had duped him, and went into the first egg over the abyss, and into the second, and into the third, and into the fourth, and into the fifth. Surely the eggs swung with him, and bent; and the fear of their breaking and he falling into the maw of the terrible bird made him walk unevenly. When he had come to the seventh egg, which was the last, it shook and swung violently, and he heard underneath the flapping of the wings of the Roc, as with eagerness expecting a victim to prey upon. He sustained his soul with the firmness of resolve and darted himself lengthwise to the landing, clutching a hold with his right hand; as he did so, the bridge of eggs broke, and he heard the feathers of the bird in agitation, and the bird screaming a scream of disappointment as he scrambled up the sides of the pit.
-Now, Shibli Bagarag failed not to perform two prostrations to Allah, and raised the song of gratitude for his preservation when he found himself in safety. Then he looked up, and lo!
-
-===Chinese===
-
-“凡求成大事者若寄望他人之助，从一开始便走错了方向。哇！我当鼓足勇气去砸开第一百扇门（the hundredth door），那便是神剑之门。”于是他径直走到门前，那是一扇纯银打造的大门，上面铸刻着银色的文字，他上前叩击了三下（three knocks）；门内传来一个声音问道：“有何护身法宝？”
-他答道：“帕拉维德（Paravid）；加拉文（Garraveen）；以及迷境之海的百合！”
-门内的声音随即道：“凭法宝之威，准予入内！”纯银大门应声洞开，展现在眼前的是一口由火把照亮的深渊巨坑，横跨在深坑上方充当桥梁的，乃是一串连绵巨大的禽蛋——被掏空的大鹏鸟之蛋（rocs’ eggs），巨大到凡人直立穿行其间亦无须弯腰弓身。每枚巨蛋旁皆有一只鸟爪悬吊着三盏明灯（three lamps），将整条蛋壳通道从头到尾照耀得通明澄亮。希布利·巴加拉格暗想：“这些巨蛋定是阿克利斯当年执剑降伏的大鹏鸟之卵无疑！”待双眼逐渐适应了周遭的幽暗，他赫然望见深坑底部有一团不住扑腾的漆黑之物，两只泛着病态凶光的巨眼正在坑底闪烁。
-他转念一想：“哇！倘若那真是大鹏鸟且尚未毙命，那猛禽又怎会容忍他人以赤足之外的污秽鞋履玷污它的卵蛋？”他当即解开凉鞋，踢掉了那些欺骗他的少女们所赠的绣履，赤足踏入了横跨深渊的第一只巨蛋，接着走入第二只、第三只、第四只与第五只。巨蛋在他脚下剧烈摇晃弯曲；唯恐蛋壳碎裂坠入恶禽血盆大口的恐惧，令他步履踉跄不稳。待他来到第七只巨蛋——亦即最后一只蛋中时，巨蛋狂暴地摇撼震颤起来，他清晰听见下方传来大鹏鸟振翅的扑棱声，宛若迫不及待欲将猎物拆吃入腹。他以钢铁般的意志稳住心神，纵身一跃直扑对岸的石阶，右手死死扣住岩石边缘；就在这一刹那，巨蛋之桥轰然断裂坍塌，在攀爬登上深坑绝壁之际，他听见巨鸟躁动拍打着羽毛，发出一声猎物逃脱的绝望尖啸。
-待希布利·巴加拉格确信自己安然脱险之后，急忙向安拉行了两次叩头大礼（two prostrations to Allah），高唱感恩的赞歌以谢神恩保佑。随后他抬头一瞧，看哪！
-
-===Original===
-
-behind a curtain, steps leading to an anteroom, and beyond that a chamber like the chamber of kings where they sit in state dispensing judgements, like the sun at noon in splendour; and in the chamber seven youths, tall and comely young men, calm as princes in their port, each one dressed in flowing robes, and with a large glowing pearl in the front of their turbans. They advanced to meet him, saying, “Welcome to Aklis, thou that art proved worthy! ’Tis holiday now with us”; and they took him by the hand and led him with them in silence past fountain-jets and porphyry pillars to where a service with refreshments was spread, meats, fowls with rice, sweetmeats, preserves, palateable mixtures, and monuments of the cook’s art, goblets of wine like liquid rubies. Then one of the youths said to Shibli Bagarag, “Thou hast come to us crowned, O our guest! Now, it is not our custom to pay homage, but thou shalt presently behold them that will, so let not thy kingliness droop with us, but feast royally.”
-And Shibli Bagarag said, “O my princes, surely it is a silly matter to crown a mouse! Humility hath depressed my stature! *Wullahy*, I have had warning in the sticking of this crown to my brows, and it sticketh like an abomination.”
-They laughed at him, saying, “It was the heaviness of that crown which overweighted thee in the bridge of the abyss, and few be they that bear it and go not to feed the Roc.”
-Now, they feasted together, interchanging civilities, offering to each other choice morsels, dainties. And the anecdotes of Shibli Bagarag, his simplicity and his honesty, and his vanity and his airiness, and the betraying tongue of the barber, diverted the youths; and they plied him with old wine till his stores of merriment broke forth and were as a river swollen by torrents of the mountain; and the seven youths laughed at him, spluttering with laughter, lurching with it. Surely, he described to them the loquacity of Baba Mustapha his uncle, and they laughed so that their chins were uppermost; but at his mention of Shagpat greater gravity was theirs, and they smoothed their faces solemnly, and the sun of their merriment was darkened for a while. Then they took to flinging about pellets of a sugared preparation, and reciting verses in praise of jovial living, challenging to drink this one and that one, passing the cup with a stanza.
-
-===Chinese===
-
-在帷幔后方，石阶通向一间前厅，前厅之外是一座恢宏的宫殿，宛若帝王升座临朝听政的大殿，璀璨夺目如正午的烈日；殿中伫立着七位青年（seven youths），皆身材魁梧、相貌堂堂，举止从容宛若王孙公子，每人皆身披飘逸的长袍，头巾前端镶嵌着一颗硕大莹润的宝珠。他们迎上前来说道：“欢迎来到阿克利斯（Aklis），经受住考验的有德之士啊！如今我们终于能安享休沐了”；他们执起他的手，默默引着他穿过座座喷泉射流与斑岩石柱，来到一片摆满珍馐美馔的筵席前，桌上陈列着烤肉、抓饭肥禽、糖果、蜜饯、可口各色羹汤，以及大厨烹饪技艺的旷世杰作，杯中美酒色泽宛如流动的红宝石。一位青年对希布利·巴加拉格说道：“尊贵的客人，你头戴王冠莅临寒舍！按我们的规矩，我们本不向人俯首称臣，但稍后你自会见到向你顶礼膜拜之辈，切莫因我们而在王气上有所懈怠，且尽享王者之宴吧。”
-希布利·巴加拉格道：“诸位王子，为一只老鼠加冕委实是件可笑荒唐之事！谦逊早已挫败了我的虚骄！凭安拉起誓（Wullahy），这顶王冠死死黏在我额头上，已是对我的警示，它黏在头上恰似令人憎恶的耻辱。”
-青年们哄堂大笑，说道：“正是这顶王冠的沉重，令你在深渊巨蛋之桥上险些失足，凡头戴此冠之人，极少能逃脱沦为大鹏鸟口粮的厄运。”
-于是众人一同畅饮欢宴，推杯换盏，互献珍馐美味。希布利·巴加拉格讲述的桩桩奇遇、他的质朴与坦率、他的虚荣与浮夸，乃至理发师那兜不住话的饶舌天性，令青年们大开眼界、乐不可支；他们频频向他劝饮陈年佳酿，直引得他肚里的欢声笑语如山洪暴发的大河般奔涌而出；七位青年被他逗得喷饭捧腹，前仰后合。当他向他们绘声绘色描摹叔父巴巴·穆斯塔法（Baba Mustapha）的滔滔不绝时，青年们笑得仰面朝天；然而每当他提及沙格帕特（Shagpat）的名号时，他们便神色骤敛，肃穆端庄，欢快的气氛顿时笼罩上一层阴霾。随后他们开始相互抛掷糖渍蜜丸嬉戏，吟诵赞美快意人生的诗句，彼此劝酒对饮，每传一杯酒便赋诗一首。
-
-===Original===
-
-Shibli Bagarag thought, “What a life is this led by these youths! a fair one! ’Tis they that be the sons of Aklis who sharpen the Sword of Events; yet live they in jollity, skimming from the profusion of abundance that which floateth!”
-Now, marking him contemplative, one of the youths shouted, “The King lacketh homage!”
-And another called, “Admittance for his people!”
-Then the seven arose and placed Shibli Bagarag on an elevation in the midst of them, and lo! a troop of black slaves leading by the collar, asses, and by a string, monkeys. Now, for the asses they brayed to the Evil One, and the monkeys were prankish, pulling against the string, till they caught sight of Shibli Bagarag. Then was it as if they had been awestricken; and they came forward to him with docile steps, eyeing the crown on his head, and prostrated themselves, the asses and the monkeys, like creatures in whom glowed the lamp of reason and the gift of intelligence. So Shibli Bagarag drooped his jaw and was ashamed, and he cried, “my princes! am I a King of these?”
-They answered, “A King in mightiness! Sultan of a race!”
-So he said, “It is certain I shall need physic to support such a sovereignty! And I must be excused liberal allowances of old wine to sit in state among them. *Wullahy!* they were best gone for a while. Send them from me, O my princes! I sicken.”
-And he called to the animals, “Away! begone!” frowning.
-Then said the youths, “Well commanded! and like a King! See, they troop from thy presence obediently.”
-Now the animals fled from before the brows of Shibli Bagarag, and when the chamber was empty of them the seven young men said, “Of a surety thou wert flattered to observe the aspect of these animals at beholding thee.”
-But he cried, “Not so, O my princes; there is nought flattering in the homage of asses and monkeys.”
-Then they said, “O Sultan of asses, ruler of monkeys, better that than thyself an ass and an ape! As was said by Shah Kasirwan, ‘I prefer being king of beasts worshipped by beasts, rather than a crowned beast worshipped by men’; and it was well said. *Wullahy!* the kings of Roum quote it.”
-
-===Chinese===
-
-希布利·巴加拉格暗忖：“这群青年过的究竟是何等神仙日子！委实美妙！他们分明是磨砺胜事之剑（the Sword of Events）的阿克利斯之子；却能如此逍遥快活，尽享人间富贵浮华的至味！”
-见他陷入沉思，一名青年高呼道：“国王尚未受臣民朝拜呢！”
-另一人随即喊道：“宣他的子民觐见！”
-七位青年当即起身，将希布利·巴加拉格扶上大殿正中央的一处高台，看哪！一队黑奴用颈圈牵着一群毛驴，用绳索引着一群猴子鱼贯而入。那些毛驴原本正向着恶魔狂暴嘶鸣，猴子亦上蹿下跳顽劣不堪，死死拽着缰绳，可一瞥见希布利·巴加拉格的身影，刹那间仿佛被震慑住了一般；它们盯着他头顶的王冠，迈着驯顺的步伐走上前去，无论是毛驴还是猴子，皆纷纷匍匐跪拜在地，恰若拥有灵性与理智的万物之灵。希布利·巴加拉格目瞪口呆，羞愧难当，高呼道：“诸位王子！难道我竟是这群畜生的国王吗？”
-他们齐声答道：“神武非凡之君！一族之苏丹！”
-于是他道：“若要执掌这等江山，我必定得服药压惊！更须饮下海量陈酿方能端坐在它们面前。凭安拉起誓（Wullahy）！最好让它们暂且退下。诸位王子，快赶它们走吧！我恶心欲呕。”
-他蹙眉对着那群牲畜喝令道：“滚开！速速退下！”
-青年们赞道：“旨意下得好！真有帝王气度！瞧，它们已驯服地从御前退下了。”
-牲畜群在希布利·巴加拉格的怒容前仓皇退散，待大殿重归肃静，七位青年说道：“眼见这群生灵对你这般膜拜，你心中想必大感脸上有光吧。”
-他急忙呼道：“诸位王子，休要取笑；受驴猴朝拜绝无半分荣耀可言。”
-他们说道：“驴之苏丹、猴之君主啊，总好过你自己沦为驴猴！正如沙阿·卡西尔万（Shah Kasirwan）昔日所言：‘我宁为受百兽朝拜的万兽之王，亦不愿为受万人膜拜的戴冠禽兽’；此言委实精辟。凭安拉起誓（Wullahy）！鲁姆诸王（kings of Roum）至今仍将其奉为圭臬。”
-
-===Original===
-
-Now Shibli Bagarag was not rendered oblivious of the Sword of his quest by the humour of these youths, or the wine-bibbings, and he exclaimed while they were turning up the heels of their cups, “O ye sons of Aklis, know that I have come hither for the Sword sharpened by your hands, for the releasing of my betrothed, Noorna bin Noorka, daughter of the Vizier Feshnavat, and for the shaving of Shagpat.”
-While he was proceeding to recount the story of his search for the Sword, they said, “Enough, O potentate of the braying class and of the scratching tribe! we have seen thee through the eye of Aklis since the time of thy first thwacking. What says the poet?
-
-> “ ‘A day for toil and a day for rest
-
-Gives labour zeal, and pleasure zest.’
-
-===Chinese===
-
-希布利·巴加拉格并未因这群青年的幽默风趣或狂饮烂醉而忘却求取神剑的初衷，乘着他们仰脖饮尽杯中余沥之际，他高声说道：“阿克利斯的诸子啊，可知我跋涉至此，正是为了求取你们亲手磨砺的神剑，以解救我的未婚妻——宰相费什纳瓦特之女努尔卡之子努尔娜（Noorna bin Noorka），并剃度沙格帕特。”
-正当他欲细述求剑始末之际，青年们打断他道：“且慢，嘶鸣之邦与乱挠之族的至尊啊！自你初次挨了那顿皮鞭痛打起，我们便通过阿克利斯的神眼注视着你的一举一动。正如诗人所云：
-
-> ‘一日辛劳一日休，
-> 劳作愈勇乐愈酬。’
-
-===Original===
-
-“So, of thy seeking let us hear tomorrow; but now drink with us, and make merry, and touch the springs of memory; spout forth verses, quaint ones, suitable to the hour and the entertainment. *Wullahy!* drink with us! taste life! Let the humours flow.”
-Then they made a motion to some slaves, and presently a clattering of anklets struck the ear of Shibli Bagarag: and he beheld dancing-girls, moons of beauty and elegance, and they danced wild dances, and dances graceful and leopard-like and serpent-like in movement; and the youths flung flowers at them, applauding them. Then came other sets of dancers even lovelier, more languishing; and again others with tambourines and musical instruments, that sang ravishingly. So the senses of Shibli Bagarag were all taken with what he saw and heard, and ate and drank; and by degrees a mist came before his eyes, and the sweet sounds and voices of the girls grew distant, and it was with difficulty he kept his back from the length of the cushions that were about him. Then he thought of Noorna, and that she sang to him and danced, and when he rose to embrace her she was Rabesqurat by the light of the Lily! And he thought of Shagpat, and that in shaving him the blade was checked in its rapid sweep, and blunted by a stumpy twine of hair that waxed in size and became the head of Karaz that gulped at him a wide devouring gulp, and took him in, and flew up with him, leaving Shagpat half sheared. Then he thought himself struggling halfway down the throat of the monstrous Roc, and that, when he was wholly inside the Roc, he was in a wide-arched passage crowded with lamps, and at the end of the passage Noorna in the clutch of Karaz, she shouting, “The Sword, the Sword!”
-Now, while he felt for the Sword wherewith to release her from the genie, his eyes opened, and he saw day through a casement, and that he had reposed on an embroidered couch in the corner of a stately room ornamented with carvings of blue and gold. So while he wondered and yawned, gaping, slaves started up from the floor and led him to a bath of coloured marble, and bathed him in perfumed waters, and dressed him in a dress of yellow silk, rich and ample.
-
-===Chinese===
-
-“关于你求剑之事，且留待明日再议；今朝且同我们痛饮作乐，唤醒记忆的甘泉；赋诵应景成趣的妙诗以佐酒兴。凭安拉起誓（Wullahy）！同我们共饮吧！领略人生的至乐！且放浪形骸任性情流淌。”
-说罢，他们向奴仆打了个手势，希布利·巴加拉格耳畔随即传来阵阵脚镯叮当的脆响：只见群姝翩翩起舞，个个容颜皎洁如明月、风姿绰约，时而跳起奔放狂野的舞蹈，时而舞姿曼妙如金钱豹之矫健、长蛇之婀娜；青年们向舞姬抛掷鲜花连连喝彩。紧接着又换上一批更为绝艳、更为风情万种的舞女；随后又有一队手持手鼓与各色乐器的乐伎上前，歌声动人心魄。希布利·巴加拉格目睹耳闻、大嚼畅饮，五感皆被彻底俘获；渐渐地，一团薄雾笼罩了他的双眸，少女们甜美的欢歌笑语变得遥不可及，他竭尽全力才勉强支撑着不倒向身旁的软垫。随后他在恍惚中想起了努尔娜，梦见她向他献唱起舞，可当他起身欲拥抱她时，在妙光百合的映照下她竟化作了拉贝斯库拉特（Rabesqurat）！他又梦见了沙格帕特，梦见在剃发之际刀刃受阻，被一簇粗短盘结的毛发挡住变得钝拙不堪，那簇毛发生长膨胀，化作了卡拉兹（Karaz）的狰狞头颅，张开血盆大口一口将他吞入腹中，挟持着他冲上云霄，任由沙格帕特只剃了一半。接着他又梦见自己在庞大凶恶的大鹏鸟咽喉中拼命挣扎，而当他彻底落入大鹏鸟腹中时，却置身于一条挂满明灯的宽敞拱形长廊，在长廊尽头，努尔娜正被卡拉兹死死攥在爪中，尖叫呼喊道：“神剑，神剑！”
-正当他摸索神剑欲自神怪手中解救她之际，他睁开了双眼，只见窗扇外天光大亮，自己正安卧在装饰着蓝金雕花的名贵殿室一角的绣榻之上。正当他惊疑不定、哈欠连天之际，奴仆们自地板上翻身而起，引他来到一座五彩大理石浴池前，以香汤为他沐浴更衣，换上一袭华贵宽大的黄色丝袍。
-
-===Original===
-
-Then they paraded before him through lesser apartments and across terraces, till they came to a great hall; loftier and more spacious than any he had yet beheld, with fountains at the two ends, and in the centre a tree with golden spreading branches and leaves of gold; among the leaves gold-feathered birds, and fruits of all seasons and every description﻿—the drooping grape and the pleasant-smelling quince, and the bloodred pomegranate, and the apricot, and the green and rosy apple, and the gummy date, and the oily pistachio-nut, and peaches, and citrons, and oranges, and the plum, and the fig. Surely, they were countless in number, melting with ripeness, soft, full to bursting; and the birds darted among them like sun-flashes. Now, Shibli Bagarag thought, “This is a wondrous tree! *Wullahy!* there is nought like it save the tree in the hall of the Prophet in Paradise, feeding the faithful!” As he regarded it he heard his name spoken in the hall, and turning he beheld seven youths in royal garments, that were like the youths he had feasted with, and yet unlike them, pale, and stern in their manners, their courtesy as the courtesy of kings. They said, “Sit with us and eat the morning’s meal, O our guest!”
-So he sat with them under the low branches of the tree; and they whistled the tune of one bird and of another bird, and of another, and lo! those different birds flew down with golden baskets hanging from their bills, and in the baskets fruits and viands and sweetmeats, and cool drinks. And Shibli Bagarag ate from the baskets of the birds, watching the action of the seven youths and the difference that was in them. He sought to make them recognise him and acknowledge their carouse of the evening that was past, but they stared at him strangely and seemed offended at the allusion, neither would they hear mention of the Sword of his seeking. Presently, one of the youths stood upon his feet and cried, “The time for kings to sit in judgement!”
-And the youths arose and led Shibli Bagarag to a hall of ebony, and seated him on the upper seat, themselves standing about him; and lo! asses and monkeys came before him, complaining of the injustice of men and their fellows, in brays and bellows and hoots. Now, at the sight of them again Shibli Bagarag was enraged, and he said to the youths, “How! do ye not mock me, O masters of Aklis!”
-
-===Chinese===
-
-随后奴仆们引着他穿过间间偏殿，跨过重重露台，直至来到一座宏伟的大殿；大殿比他所见过的任何殿堂更为高大宽敞，两端设有喷泉，正中伫立着一株枝桠舒展、通体纯金铸就的巨树，挂满了黄金铸成的叶片；金叶间栖息着生有金羽的神鸟，结满了四时各色的鲜果——垂挂的葡萄、芬芳扑鼻的木瓜、鲜红如血的石榴、杏子、泛着青红两色的苹果、饱满粘稠的蜜枣、油润的开心果，以及鲜桃、枸橼、甜橙、李子与无花果。果实累累数不胜数，熟得几欲融化，饱满欲裂；神鸟穿梭其间，宛如道道烈日闪光。希布利·巴加拉格暗想：“这端的是一株奇树！凭安拉起誓（Wullahy）！除却先知在乐园大殿中赐予信徒食粮的神树，世间绝无任何事物堪与之媲美！”正当他凝神观瞧之际，大殿中传来了呼唤他名讳的声音，他转过身，只见七位身着王族华服的青年伫立在眼前，容貌宛如昨夜同他痛饮的青年，神态却判若两人，面色惨白、神情冷峻，举手投足间带着帝王般的威仪。他们说道：“请与我们同坐，共进晨馔，尊贵的客人！”
-于是他随他们在巨树低垂的枝桠下落座；他们分别吹出口哨模仿不同神鸟的鸣声，看哪！那些神鸟嘴里衔着黄金花篮纷纷飞落而下，篮中盛满了鲜果、佳肴、甜点与清凉饮品。希布利·巴加拉格自鸟篮中取食，暗暗打量着七位青年的一举一动及其异样神态。他试图让他们忆起昨夜通宵狂欢的情景，他们却带着陌生的目光冷冷注视着他，似乎对他的旧事重提颇为不悦，更不愿听他提及求取神剑之事。不多时，一名青年霍然起身高呼道：“诸王临朝断案的时辰已到！”
-青年们当即起身，引着希布利·巴加拉格步入一座乌木大殿（hall of ebony），奉他坐上首席宝座，他们自己则肃立周遭；瞧啊！群驴与众猴纷纷来到殿前，伴随着阵阵嘶鸣、怪叫与啼声，向他控诉人类与同类的种种不公。希布利·巴加拉格再度目睹这群生灵，不由得勃然大怒，对青年们喝道：“怎么！你们莫不是在戏弄我不成，阿克利斯的主人们！”
-
-===Original===
-
-But they said only, “The burden of his crown is for the King.”
-He cooled, thinking, “I will use a spell.” So he touched the lips of an animal with the waters of Paravid, and the animal prated volubly in our language of the kick this ass had given him, and the jibe of that monkey, and of his desire of litigation with such and such a beast for pasture; and the others when they spake had the same complaints to make. Shibli Bagarag listened to them gravely, and it was revealed to him that he who ruleth over men hath a labour and duties of hearing and judging and dispensing judgement similar to those of him who ruleth over apes and asses. Then said he, “O youths, my princes! methinks the sitting in this seat giveth a key to secret sources of wisdom; and I see what it is, the glory and the exaltation coveted by men.” Now, he took from the asses and the monkeys one, and said to it, “Be my chief Vizier,” and to another, “Be my Chamberlain!” and to another, “Be my Treasurer!” and so on, till a dispute arose between the animals, and jealousy of each other was visible in their glances, and they appealed to him clamorously. So he said, “What am I to ye?”
-They answered, “Our King!”
-And he said, “How so?”
-They answered, “By the crowning of the brides of Aklis.”
-Then he said, “What be ye, O my subjects?”
-They answered, “Men that were searchers of the Sword and plunged into the tank of temptation.”
-And he said, “How that?”
-They answered, “By the lures of vanity, the blinding of ambition, and tasting the gall of the Roc.”
-So Shibli Bagarag leaned to the seven youths, saying, “O my princes, but for not tasting the gall of the Roc I might be as one of these. *Wullahy!* I the King am warned by base creatures.” Then he said to the animals, “Have ye still a longing for the crown?”
-And they cried, all of them, “O light of the astonished Earth, we care for nought other than it.”
-So he said, “And is it known to ye how to dispossess the wearer of his burden?”
-They answered, “By a touch of the gall of the Roc on his forehead.”
-Then he lifted his arms, crying, “Hie out of my presence! and whoso of ye fetcheth a drop of the gall, with that one will I exchange the crown.”
-
-===Chinese===
-
-他们却只是淡淡应道：“王冠之重，唯王者自担。”
-他按捺下怒火，心想：“我且施展法宝。”于是他以帕拉维德（Paravid）泉水轻触一只牲畜的嘴唇，那牲畜顿时用我们通晓的语言滔滔不绝地告状，控诉这头驴踢了它一脚，那只猴子嘲弄了它，以及它渴望同某头牲畜争夺草场牧地打官司；其余牲畜开口说话时，抱怨的内容亦是大同小异。希布利·巴加拉格面色凝重地倾听着，心中忽然顿悟：统治凡人者所承受的倾听、审断与裁决诸般劳苦与重责，竟同统治猿猴与蠢驴别无二致。于是他道：“诸位青年王子！我发觉端坐此位竟能开启洞悉隐秘智慧的法门；我已然看清了凡人梦寐以求的荣光与显赫究竟是何物。”随后他从驴群与猴群中挑选了一只，说道：“你便做我的宰相（chief Vizier），”又对另一只道：“你便做我的宫务大臣（Chamberlain）！”对又一只道：“你便做我的掌库大臣（Treasurer）！”如此这般逐一封赏，直至牲畜之间爆发了激烈的争端，彼此眼中流露出嫉妒的凶光，吵吵嚷嚷向他哭诉申冤。于是他问道：“在你们眼中，我是何人？”
-它们齐声答道：“我们的国王！”
-他问：“因何为王？”
-它们答道：“因阿克利斯的新娘们为您加冕。”
-他又问：“我的臣民们啊，你们原本是何人？”
-它们答道：“我们曾是求索神剑的凡人，却跌入了诱惑的深潭。”
-他问：“此话怎讲？”
-它们答道：“因贪恋虚荣的诱惑，因野心蒙蔽了双眼，并尝到了大鹏鸟的苦胆（the gall of the Roc）。”
-希布利·巴加拉格转向那七位青年，叹道：“诸位王子，若非我未曾尝过大鹏鸟的苦胆，恐怕我如今亦沦为了它们的一员。凭安拉起誓（Wullahy）！我这堂堂君王竟受了卑微牲畜的当头棒喝。”随后他对牲畜们说道：“你们心中可还渴望这顶王冠？”
-它们齐声高呼道：“惊叹大地的明灯啊，除却王冠，我们一无所求。”
-他问道：“你们可知晓该如何为头戴王冠者卸下这重负？”
-它们答道：“只需以一滴大鹏鸟的苦胆轻触其额头便可。”
-他当即高举双臂喊道：“速速从我眼前退下！你们当中无论何人取来一滴大鹏鸟苦胆，我便将这顶王冠与它交换！”
-
-===Original===
-
-At these words some moved hastily, but the most faltered, as doubting and incredulous that he would propose such an exchange; and one, an old monkey, sat down and crossed his legs, and made a study of Shibli Bagarag, as of a sovereign that held forth a deceiving bargain. But he cried again, “Hie and haste! as my head is now cased I think it not the honoured part.”
-Then the old monkey arose with a puzzled look, half scornful, and made for the door slowly, turning his head toward Shibli Bagarag betweenwhiles as he went, and scratching his lower limbs with the mute reflectiveness of age and extreme caution.
-Now, when they were gone, Shibli Bagarag looked in the eyes of the seven youths, and saw they were content with him, and his countenance was brightened with approval. So he descended from his seat, and went with them from the hall of ebony to a court where horses were waiting saddled, and slaves with hawks on their wrists stood in readiness; and they mounted each a horse, but he loitered. The seven youths divined his feeling, and cried impatiently, “Come! no lingering in Aklis!” So he mounted likewise, and they emerged from the palace, and entered the hills that glowed under the copper sun, and started a milk-white antelope with ruby spots, and chased it from its cover over the sand-hills, a hawk being let loose to worry it and distress its timid beaming eyes. When the creature was quite overcome, one of the youths struck his heel into his horse’s side and flung a noose over the head of the quarry, and drew it with them, gently petting it the way home to the palace. At the gates of the palace it was released, and lo! it went up the steps, and passed through the halls as one familiar with them. Now, when they were all assembled in the anteroom of the hall, where Shibli Bagarag had first seen the seven youths, sons of Aklis, in their jollity, one of them said to the Antelope, “We have need of thee to speak a word with Aklis, O our sister!”
-So the same youth requested the use of the phial of Paravid, and Shibli Bagarag applied it carefully, tenderly, to the mouth of the Antelope. Then the Antelope spake in a silver-ringing voice, saying, “What is it, O my brothers?”
-
-===Chinese===
-
-听闻此言，有几只牲畜仓皇行动起来，但绝大多数却犹豫不决，满腹狐疑，难以置信他竟会提出这等交换；其中一只老猴盘腿坐下，打量着希布利·巴加拉格，仿佛在审视一位开出骗人空头支票的君王。他再次高呼道：“快去快回！我如今头戴此物，根本算不得什么荣耀！”
-老猴这才带着半是困惑、半是轻蔑的神色缓缓站起，慢吞吞朝殿门走去，其间不住回头打量希布利·巴加拉格，带着老态龙钟的沉默沉思与极度戒备搔抓着下肢。
-待群兽退尽，希布利·巴加拉格凝视着七位青年的双眸，见他们眼中皆流露出欣许之色，他的面容也因得到认可而容光焕发。于是他走下宝座，随他们离开乌木大殿，来到一座备好鞍辔骏马的庭院，手架猎鹰的奴仆早已在一旁恭候；青年们各自翻身上马，他却迟疑不决。七位青年看穿了他的心思，不耐烦地催促道：“快来！阿克利斯不容徘徊迟疑！”于是他也翻身上马，众人策马奔出宫殿，步入在铜色烈日下灼灼生辉的群山，惊起了一头缀满红宝石斑点的乳白羚羊（milk-white antelope with ruby spots），一路将它从藏身处撵过座座沙丘，放飞猎鹰纠缠抓挠它，令那双胆怯明亮的眸子惊恐万状。待那生灵力竭不支之际，一名青年策马加速，将套索准确抛在猎物的头上，将它牵引带回，一路上轻柔抚慰着它返回宫殿。在宫殿大门前，羚羊被松开绳索，瞧啊！它熟门熟路地踏上台阶，穿过座座殿堂，宛若故地重游。当众人齐聚在希布利·巴加拉格初见阿克利斯七子欢宴的大殿前厅时，一名青年对羚羊说道：“我们需要你出面同父亲阿克利斯说句话，我们的妹妹啊！”
-随后这名青年请求借用帕拉维德药瓶，希布利·巴加拉格小心翼翼、极尽轻柔地将药水滴在羚羊唇边。羚羊随即以清脆悦耳如银铃般的声音开口道：“兄长们，有何要事？”
-
-===Original===
-
-They answered, “Thou knowest we dare not attempt interchange of speech with Aklis, seeing that we disobeyed him in visiting the kingdoms of the Earth: so it is for thee to question him as to the object of this youth, and it is the Shaving of Shagpat.”
-So she said, “ ’Tis well; I wot of it.”
-Then she advanced to the curtain concealing the abyss of the Roc and the bridge of its eggs, and went behind it. There was a pause, and they heard her say presently in a grave voice, toned with reverence, “How is it, O our father? is it a good thing that thy Sword be in use at this season?”
-And they heard the Voice answer from a depth, “ ’Twere well it rust not!”
-They heard her say, “O our father Aklis, and we wish to know if be held in favour by thee, and thou sanction it with thy Sword.”
-And they heard the Voice answer, “The Shaving of Shagpat is my Sword alone equal to, and he that shaveth him performeth a service to mankind ranking next my vanquishing of the Roc.”
-Then they heard her say, “And it is thy will we teach him the mysteries of the Sword, and that which may be done with it?”
-And they heard the Voice answer, “Even so!”
-After that the Voice was still, and soon the Antelope returned from behind the curtain, and the youths caressed her with brotherly caresses, and took a circle of hands about her, and so moved to the great hall of the gorgeous Tree, and fed her from the branches. Now, while they were there, Shibli Bagarag advanced to the Antelope, and knelt at her feet, and said, “O Princess of Aklis, surely I am betrothed to one constant as a fixed star, and brighter; a mistress of magic, and innocent as the bleating lamb; and she is now on a pillar, chained there, in the midst of the white wrathful sea, wailing for me to deliver her with this Sword of my seeking. So, now, I pray thee help me to the Sword swiftly, that I may deliver her.”
-The youths, her brothers, clamoured and interposed, saying, “Take thy shape ere that, O Gulrevaz, our sister!”
-But she cried, “He is betrothed! not till he graspeth the Sword. Tell him, the youth, our conditions, and for what exchange the Sword is yielded.”
-And they said, “The conditions are, thou part with thy spells, all of them, O youth!”
-And he said, “There is no condition harsh that exchangeth the Sword; O ye Seven, I agree!”
-Then she said, “ ’Tis well! nobility is in the soul of this youth.
-
-===Chinese===
-
-他们答道：“你深知我们因当年违抗父命私自巡游人间王国，不敢擅自同阿克利斯搭话；因此须由你出面，向他请示这少年的宏愿——亦即剃度沙格帕特（the Shaving of Shagpat）一事。”
-羚羊道：“甚好；我自理会得。”
-随后她迈步走向遮掩着大鹏鸟深渊与巨蛋之桥的帷幔，隐入其后。良久寂静之后，众人听见她以庄重崇敬的语调轻声问道：“父亲大人，意下如何？在此时节启封您的神剑，可算得上善举？”
-他们听见一个宏亮的声音从幽冥深处应答道：“不教神剑生锈，自是美事！”
-又听她问道：“我们的父亲阿克利斯啊，我们欲知晓此事是否合乎您的心意，您是否准允借出神剑。”
-那声音自深处答道：“剃度沙格帕特唯有我的神剑方能胜任，凡能将他剃光之人，对人间所建之功勋仅次于我当年降伏大鹏鸟之伟绩。”
-接着又听她问道：“那么您是否准允我们传授他神剑的奥秘与驱使之法？”
-那声音答道：“正合我意！”
-此后那声音便沉寂下去，不多时羚羊自帷幔后步出，青年们以手足之情爱怜地抚摸她，携手将她簇拥在中央，移步来到矗立着黄金巨树的大殿，自树枝上采撷鲜果喂食于她。正当众人置身殿中之际，希布利·巴加拉格走向羚羊，跪拜在她脚下，恳求道：“阿克利斯的公主啊，我已同一位坚定如恒星且比群星更璀璨的女子订下白首之约；她精通巫术，却纯真如咩咩啼鸣的羊羔；此刻她正被铁链锁在怒涛翻滚的惨白大海上的一根石柱上，苦苦哀啼盼我以求索的神剑前去解救。因此，我恳求你速速助我取得神剑，好让我前去搭救于她。”
-身为兄长的青年们纷纷嚷嚷着打断道：“在此之前先变回你的真身吧，我们的妹妹古尔雷瓦兹（Gulrevaz）！”
-她却高呼道：“他已与人订婚！在他握住神剑之前万不可变身。且告知这少年我们的条件，换取神剑须付出何等代价。”
-青年们说道：“条件便是，少年啊，你必须交出你身上的一切护身法宝！”
-希布利·巴加拉格道：“为了换取神剑，绝无苛刻之条件可言；七位王子，我全然应允！”
-羚羊道：“善哉！这少年的灵魂深处自有一番崇高气节。
-
-===Original===
-
-Go before us now to the Cave of Chrysolites, O my brothers.”
-So these departed before, and she in her antelope form followed footing gracefully, and made Shibli Bagarag repeat the story of his betrothal as they went.
-
-===Chinese===
-
-兄长们，如今且引路前往金绿玉洞窟（the Cave of Chrysolites）吧。”
-青年们当即在前方引路，羚羊优雅地踏步紧随其后，一路上命希布利·巴加拉格将他定亲的故事原原本本再细述了一遍。
-
-## The Sword of Aklis / 阿克利斯神剑
-===Original===
-
-Now, when they had made the passage of many halls, built of different woods, filled with divers wonders, they descended a sloping vault, and came to a narrow way in the earth, hung with black, at the end of it a steadfast blaze like a sun, that grew larger as they advanced, and they heard the sea above them. The noise of it, and its plunging and weltering and its pitilessness, struck on the heart of Shibli Bagarag as with a blow, and he cried, “Haste, haste, O Princess! perchance she is even now calling to me with her tongue, and I not aiding her; delayed by the temptation of this crown and the guile of the Brides.”
-She checked him, and said, “In Aklis no haste!” Then she said, “Look!” And lo, fronting them the single blaze became two fires; and drawing nigh, Shibli Bagarag beheld them what they were, angry eyes in the head of a great lion, a model of majesty, and passion was in his mane and power was in his forepaws; so while he lashed his tail as a tempest whippeth the tawny billows at night, and was lifting himself for a roar, she said, “A hair of Garraveen, and touch him with it!”
-Shibli Bagarag pushed up his sleeve and broke one of the three sapphire hairs and stepped forward to the lion, holding in his right hand the hair of vivid light. The lion crouched, and was in the vigour of the spring when that hair touched him, and he trembled, tumbling on his knees and letting the twain pass. So they advanced beyond him, and lo! the Cave of Chrysolites irradiate with beams, breaks of brilliance, confluences of lively hues, restless rays, meeting, vanishing, flooding splendours, now scattered in dazzling joints and spars, now uniting in momentary disks of radiance. In the centre of the cave glowed a furnace, and round it he distinguished the seven youths, swarthier and sterner than before, dark sweat standing on the brows of each. Their words were brief, and they wore each a terrible frown, saying to him, without further salutation, “Thrust in the flame of this furnace thy right wrist.”
-At the same moment, the Antelope said in his ear, “Do thou their bidding, and be not backward! In Aklis fear is ruin, and hesitation a destroyer.”
-He fixed his mind on the devotedness of Noorna, and held his nether lip tightly between his teeth, and thrust his right wrist in the flame of the furnace.
-
-===Chinese===
-
-穿过许多以不同名木建造、陈列着诸般奇珍的大殿之后，他们顺着一座倾斜的地窖拾级而下，来到地下的一条幽窄地道，两侧悬挂着黑幔，在地道尽头闪烁着一团如烈日般恒久炽烈的强光，随着他们举步向前，强光越来越大，上方传来了茫茫大涨的浪涛声。狂暴的大海奔涌轰鸣，巨浪翻腾倾泻，那冷酷无情的回响如重锤般狠狠砸在希布利·巴加拉格（Shibli Bagarag）的心头，他失声喊道：“快，快些，公主！也许她此刻正呼唤着我的名字，而我却未能施以援手；全怪我被那顶王冠的诱惑与新娘们的诡计所耽搁。”
-她拦住他道：“身在阿克利斯（Aklis），切莫急躁！”随后她道：“瞧！”看哪，面对着他们的一团强光骤然化作了两道烈火；走近一看，希布利·巴加拉格方才看清那究竟是何物——那分明是一头身形巍峨、王者威仪具足的雄狮头顶愤怒燃烧的双目，它的鬃毛散发着狂暴的野性，前爪蕴含着惊人的神力；正当它如暴风雨在子夜鞭笞黄褐浪涛般狂暴抽甩尾巴、挺身准备发出震天咆哮之际，羚羊低语道：“加拉文（Garraveen）的鬃毛，速用它轻触雄狮！”
-希布利·巴加拉格卷起衣袖，扯下三根蓝宝石鬃毛中的一根，跨步走上前去，右手紧握着那根散发着夺目强光的发丝。雄狮伏低身躯，正处于纵身飞扑的猛烈蓄势之中，然而就在发丝触及它的一刹那，它浑身颤抖起来，双膝跪跌在地，任由二人从容通过。他们从它身旁穿过，瞧啊！金绿玉洞窟（the Cave of Chrysolites）内万道神光四射，明艳的光芒交相辉映，绚丽的色彩汇流奔涌，变幻不定的光束相聚、消逝，倾泻下无尽的光华，时而如耀眼的棱角与晶石般四散碎裂，时而又聚合成转瞬即逝的光轮。在洞窟中央燃烧着一座熔炉，在熔炉周遭，他认出了那七位青年（seven youths），神色比先前更为黝黑冷峻，每人额头上皆凝结着沉重的汗珠。他们言语简短，每人皆紧蹙着令人不寒而栗的眉头，连一句招呼也未打，便对他说：“将你的右手腕伸入这熔炉的烈火之中。”
-就在这一刻，羚羊在他耳畔低语道：“照他们说的去做，休要退缩！在阿克利斯，恐惧便是毁灭，迟疑便会丧命。”
-他心念努尔娜的坚贞挚爱，下唇死死咬在牙齿之间，毅然将右手腕伸入了熔炉的烈焰之中。
-
-===Original===
-
-The wrist reddened, and became transparent with heat, but he felt no pain, only that his whole arm was thrice its natural weight. Then the flame of the furnace fell, and the seven youths made him kneel by a brook of golden waters and dip his forehead up to his eyes in the waters. Then they took him to the other side of the cave, and his sight was strengthened to mark the glory of the Sword, where it hung in slings, a little way from the wall, outshining the lights of the cave, and throwing them back with its superior force and steadfastness of lustre. Lo! the length of it was as the length of crimson across the sea when the sun is sideways on the wave, and it seemed full a mile long, the whole blade sheening like an arrested lightning from the end to the hilt; the hilt two large live serpents twined together, with eyes like sombre jewels, and sparkling spotted skins, points of fire in their folds, and reflections of the emerald and topaz and ruby stones, studded in the bloodstained haft. Then the seven young men, sons of Aklis, said to Shibli Bagarag, “Surrender the Lily!” And when he had given into their hands the Lily, they said, “Grasp the handle of the Sword!”
-Now, he beheld the Sword and the ripples of violet heat that were breathing down it, and those two venomous serpents twined together, and the size of it, its ponderousness; and to essay lifting it appeared to him a madness, but he concealed his thought, and, setting his soul on the safety of Noorna, went forward to it boldly, and piercing his right arm between the twists of the serpents, grasped the jewelled haft. Surely, the Sword moved from the slings as if a giant had swayed it! But what amazed him was the marvel of the blade, for its sharpness was such that nothing stood in its way, and it slipped through everything as we pass through still water, the stone columns, blocks of granite by the walls, the walls of earth, and the thick solidity of the ground beneath his feet. They bade him say to the Sword, “Sleep!” and it was no longer than a knife in the girdle. Likewise, they bade him hiss on the heads of the serpents, and say, “Wake!” and while he held it lengthwise it shot lengthening out. Then they bade him hold in one hand the sapphire hair that conquered the lion, and with the edge of the Sword touch one point of it.
-
-===Chinese===
-
-他的手腕被烈火烧得通红，变得晶莹透明，但他却感觉不到一丝疼痛，唯觉得整条右臂沉重了三倍（thrice its natural weight）。随后熔炉的烈火骤然熄灭，七位青年让他跪倒在一条流淌着金色泉水的小溪旁，将额头浸入泉水之中直至没及双眼。随后他们将他引至洞窟的另一侧，他的目力大增，足以直视神剑的万道华光；只见神剑悬挂在离石壁不远处的吊索之上，压倒了洞中所有的光芒，以其无匹的威能与恒久不灭的灿烂将洞中的强光尽数逼退。看哪！神剑之长，恰似夕阳斜照波涛之际横贯海面的道道赤霞，足有整整一里（full a mile long）之遥，整柄剑身从剑尖到剑柄皆如被生生定格的雷霆霹雳般流光溢彩；剑柄由两条缠绕交织的活蛇铸成，蛇眸如阴郁的宝石，覆满斑斓发光的鳞皮，层层盘绕间隐现点点火星，剑柄的血痕之间镶嵌着祖母绿、黄玉与红宝石，折射出万千光华。阿克利斯的七位年轻之子对希布利·巴加拉格说道：“交出百合！”待他将妙光百合递入他们手中，他们便道：“握住神剑的剑柄！”
-此时，他凝视着神剑与剑身上缓缓流淌呼吸的层层紫焰，望着两条缠绕的毒蛇与那惊人的尺寸与沉重；试图将它举起在他看来简直是疯了，但他掩饰住心中的惊惶，将全副心神寄托在努尔娜的安危之上，毅然大步上前，右手穿过交缠的双蛇之间，死死握住了镶满宝石的剑柄。瞧啊，神剑从吊索上应手而起，仿佛由一位顶天立地的巨人挥动一般！然而令他惊叹莫名的乃是剑刃的神异，其锋利程度天地间无物可挡，无论石柱、墙边的花岗岩巨石、泥土的岩壁，抑或脚下坚实的厚重大地，剑刃皆一掠而过，恰若穿行在平静的水流之中。他们命他向神剑念诵：“入眠！”神剑顿时缩短得如插在腰带上的一把小刀。随后他们又命他向着蛇头吹出嘶嘶之声，念诵：“苏醒！”当他平端长剑之际，剑刃顿时破空疾射延伸开来。接着他们命他单手握住降伏雄狮的那根蓝宝石鬃毛，以剑锋轻触其尖端。
-
-===Original===
-
-So he did that, and it split in half, and the two halves he also split; and he split those four, and those eight, till the hairs were thin as light and not distinguishable from it. When Shibli Bagarag saw the power of the Sword, he exulted and cried, “Praise be to the science of them that forecast events and the haps of life!” Now, in the meantime he marked the youths take those hairs of Garraveen that he had split, and tie them round the neck of the Antelope, and empty the contents of the phial down her throat; and they put the bulb of the Lily, that was a heart, in her mouth, and she swallowed it till the flower covered her face. Then they took each a handful of the golden waters of the brook flowing through the cave, and flung the waters over her, exclaiming, “By the three spells that have power in Aklis, and by which these waters are a blessing!”
-In the passing of a flash she took her shape, and was a damsel taller than the tallest of them that descend from the mountains, a vision of loveliness, with queenly brows, closed red lips, and large full black eyes; her hair black, and on it a net of amber strung with pearls. To look upon her was to feel the tyranny of love, love’s pangs of alarm and hope and anguish; and she was dressed in a dress of white silk, threaded with gold and sapphire, showing in shadowy beams her rounded figure and the stateliness that was hers. So she ran to her brothers and embraced them, calling them by their names, catching their hands, caressing them as one that had been long parted from them. Then, seeing Shibli Bagarag as he stood transfixed with the javelins of loveliness that flew from her on all sides, she cried: “What, O Master of the Event! halt thou nought for the Sword but to gaze before thee in silliness?”
-Then he said, “O rare in beauty! marvel of Aklis and the world! surely the paradise of eyes is thy figure and the glory of thy face!”
-But she shouted, “To work with the Sword! Shame on thee! is there not one, a bright one, a miracle in faithfulness, that awaiteth thy rescue on the pillar?”
-And she repeated the praises he had spoken of Noorna bin Noorka, his betrothed. Then he grasped the Sword firmly, remembering the love of Noorna, and crying, “Lead me from this, O ye sons of Aklis, and thou, Princess Gulrevaz, lead me, that I may come to her.”
-So they said, “Follow us!”
-
-===Chinese===
-
-他依言而行，发丝顿时被一剖为二，两半随即又被剖成四份；剖成四根、八根，直至发丝细如光线，同光芒融为一体无法分辨。希布利·巴加拉格目睹神剑的神威，喜不自胜高呼道：“赞美洞悉天机与人世吉凶的大学问！”此时此刻，他望见青年们取来被他劈开的加拉文鬃毛，紧紧系在羚羊的脖颈上，并将药瓶中的药水尽数倒入口中喂它服下；他们又将那朵百合的心脏球茎放入它口中，羚羊将球茎吞入腹中，直至整朵花覆盖住了它的面庞。随后每位青年从流经洞窟的小溪中捧起一捧金色泉水，洒在它的身上，齐声高呼道：“凭在阿克利斯具有无上神威的三大法宝，凭赋予这溪水以庇佑的神力！”
-转瞬之间，羚羊褪去了原形，化作了一位身姿比自崇山峻岭款款走下的最婀娜少女更为修长的高挑佳人，宛若绝色仙影，生就一双女王般的娥眉、微闭的朱唇与深邃的大黑眸；乌黑的秀发上罩着缀满珍珠的琥珀发网。凝视于她，便能感受到情爱的霸道统治，尝尽情爱中惊悸、希冀与痛苦的煎熬；她身披织有金丝与蓝宝石的洁白丝裙，在若隐若现的光芒中显露出丰腴玲珑的身段与天生的雍容气度。她奔向自己的兄长们，一一拥抱呼唤他们的名字，执起他们的手，如久别重逢之人般温存相抚。随后，见希布利·巴加拉格被她周身散发出的万千绝美箭矢射得呆若木鸡，她高声喊道：“怎么，命定大事的主宰（Master of the Event）！难道你手握神剑，就只会傻愣愣呆立在原地吗？”
-他这才说道：“罕见的倾城绝色啊！阿克利斯与世间的旷世奇观！你的身段与娇颜的荣光，真乃凡人双眼的极乐之境！”
-她却厉声呵斥道：“还不快去驱使神剑成就大业！你真不害臊！难道在那孤绝石柱之上，没有一位坚贞不渝的奇女子正苦苦等候着你的营救吗？”
-她将他昔日赞美未婚妻努尔卡之子努尔娜（Noorna bin Noorka）的言辞原原本本复述了一遍。想起努尔娜的深情，希布利·巴加拉格紧紧握住神剑，高呼道：“快引我离开此地，阿克利斯的诸子啊，古尔雷瓦兹公主（Princess Gulrevaz），快引我去她身旁吧。”
-他们齐声道：“随我们来！”
-
-===Original===
-
-and he sheathed the Sword in his girdle with the word “Sleep!” and followed them, his heart beating violently.
-
-===Chinese===
-
-他口诵“入眠！”，将神剑收入腰带之中，按捺着狂跳的心口紧紧跟随在他们身后。
-
-## The Talking Hawk / 会说话的苍鹰
-===Original===
-
-Now, when he awoke he found himself alone in that place, the moon shining over the low meadows and flower-cups fair with night-dew. Odours of night-flowers were abroad, filling the cool air with deliciousness, and he heard in the gardens below songs of the bulbul: it was like a dream to his soul, and he lay somewhile contemplating the rich loveliness of the scene, that showed no moving thing. Then rose he and bethought him of the words of Noorna, and of the City of Oolb, and the phial of the waters of Paravid in his vest; and he drew it forth, and dropped a drop of it on the rock where he had reclined. A deep harmony seemed suddenly to awake inside the rock, and to his interrogation as to the direction of Oolb, he heard, “The path of the shadows of the moon.”
-Thereupon he advanced to a prominent part of the rocks above the meadows, and beheld the shadows of the moon thrown forward into dimness across a waste of sand. And he stepped downward to the level of sand, and went the way of the shadows till it was dawn. Then dropped he a drop of the waters of the phial on a spike of lavender, and there was a voice said to him in reply to what he questioned, “The path of the shadows of the sun.”
-The shadows of the sun were thrown forward across the same waste of sand, and he turned and pursued his way, resting at noon beneath a date-tree, and refreshing himself at a clear spring beside it. Surely he was joyful as he went, and elated with high prospects, singing:
-
-> “Sun and moon with their bright fingers
-
-Point the hero’s path;
-> If in his great work he lingers,
-
-Well may they be wroth.”
-
-===Chinese===
-
-醒来之际，他发现自己形单影只身处彼处，明月清辉洒在低矮的草场与凝着夜露的娇美花盏之上。夜开的花卉芬芳四溢，令清凉的夜空充盈着醉人的馨香，他听见下方园林中传来夜莺（bulbul）婉转啼鸣：宛若一场抚慰心灵的美梦，他静静躺卧了片刻，凝望着这片毫无生灵走动的静谧美景。随后他翻身站起，忆起了努尔娜（Noorna）的叮嘱、乌尔布城（City of Oolb），以及揣在怀里的帕拉维德（Paravid）泉水小药瓶；他掏出药瓶，将一滴泉水滴在他先前斜倚的岩石之上。岩石内部仿佛骤然回荡起一阵深沉悠扬的和鸣，对于他询问前往乌尔布方向的话语，只听那声音答道：“循着月影之路。”
-于是他迈步走向草场上方一块突出的岩石，只见月光将道道阴影斜斜投射向前方昏暗无垠的荒漠之中。他走下岩石踏上沙地，循着阴影的指引一路前行，直至拂晓降临。随后他又将一滴药水滴在一束薰衣草的麦穗上，对于他的发问，只听一个声音应答道：“循着日影之路。”
-日光将长长的阴影投向前方的同一片茫茫沙海，他转身循着阴影继续赶路，正午时分在一株椰枣树下歇息，以身旁清冽的泉水解渴消乏。一路上他满心欢喜，为光明的前程心潮澎湃，高声放歌道：
-
-> “日月舒展光明指，
-> 为君指引英雄路；
-> 大业未成若徘徊，
-> 日月亦当生雷霆。”
-
-===Original===
-
-Now, the extent of the duration of his travel was four days and an equal number of nights; and it was on the fifth morn that he entered the gates of a city by the sea, even at that hour when the inhabitants were rising from sleep: fair was the sea beyond it, and the harbour was crowded with vessels, ships stored with merchandise﻿—silks, dates, diamonds, Damascus steel, huge bales piled on the decks for the land of Roum and other lands. Shibli Bagarag thought, “There’s scarce a doubt but that one of those sails will set for Oolb shortly. *Wullahy!* if I knew which, I’d board her and win a berth in her.” Presently he thought, “I’ll go to the public fountain and question it with the speech-winning waters.” Thereupon he passed down the streets of the city and came to an open space, where stood the fountain, and sprinkled it with Paravid; and the fountain spake, saying, “Where men are, question not dumb things.”
-Cried he, “Faileth Paravid in its power? Have I done aught to baffle myself?”
-Then he thought, “ ’Twere nevertheless well to do as the fountain directeth, and question men while I see them.” And he walked about among the people, and came to the quays of the harbour where the ships lay close in, many of them an easy leap from shore, and considered whom to address. So, as he loitered about the quays, meditating on the means at the disposal of the All-Wise, and marking the vessels wistfully, behold, there advanced to him one at a quick pace, in the garb of a sailor. He observed Shibli Bagarag attentively a moment, and exclaimed as it were in the plenitude of respect and with the manner of one that is abashed, “Surely, thou art Shibli Bagarag, the nephew of the barber, him we watch for.”
-So Shibli Bagarag marvelled at this recognition, and answered, “Am I then already famous to that extent?”
-And he that accosted him said, “ ’Tis certain the trumpet was blown before thy steps, and there is not a man in this city but knoweth of thy destination to the City of Oolb, and that thou art upon the track of great things, one chosen to bring about imminent changes.”
-Then said Shibli Bagarag, “For this I praise Noorna bin Noorka, daughter of Feshnavat, Vizier of the King that ruleth in the city of Shagpat! She saw me, that I was marked for greatness.
-
-===Chinese===
-
-他一路跋涉了四日四夜（four days and an equal number of nights）；在第五日清晨（the fifth morn），正是城中百姓自睡梦中起身梳洗的时分，他步入了一座滨海之城的城门：城外海天一色极其秀美，港湾内泊满了千帆巨舶，船上满载着各色货物——丝绸、蜜枣、钻石、大马士革钢剑，甲板上堆叠着运往鲁姆（Roum）以及诸邦异域的沉重货包。希布利·巴加拉格（Shibli Bagarag）暗忖：“这些船只中定有一艘不日便要起航驶向乌尔布（Oolb）。凭安拉起誓（Wullahy）！我若知晓是哪一艘，便能登船在其中谋个舱位。”随后他又想：“我且去城中的公共喷泉，以通灵之水向它问路。”于是他沿着城中街巷穿行，来到一处开阔的广场，喷泉便座落在此，他将帕拉维德（Paravid）泉水洒在喷泉上；喷泉随即开口道：“凡有人烟处，莫向无言死物问路。”
-他失声叫道：“难道帕拉维德的神力失灵了？莫非我做了什么自乱阵脚的蠢事？”
-转念一想：“不过遵从喷泉的训诫，在目力所及之处向凡人打听亦是好事。”于是他漫步在人群之中，来到船只紧挨着岸边停泊的码头，许多船舷离岸边不过纵身一跃的距离，他思索着该向谁打听。正当他在码头上游荡、琢磨着至智之主的巧妙安排、满怀渴盼地打量着一艘艘船只之际，看哪，一个水手打扮的人迈着急促的步伐朝他走来。那人仔细端详了希布利·巴加拉格片刻，带着极尽恭顺与惶恐不安的神态惊呼道：“千真万确，阁下想必就是理发师的侄儿希布利·巴加拉格，我们苦苦守候之人吧。”
-希布利·巴加拉格对被人认出大感惊异，应道：“难道我的威名竟已远播至此了吗？”
-那上前搭话之人道：“出征的战角定然早已响彻在您的足迹之前，如今此城之中无人不知您正启程前往乌尔布城，不知您正踏在建功立业的大道之上，乃是被天命选中引动旷世巨变之人。”
-希布利·巴加拉格道：“为此我当盛赞统治沙格帕特城之国王的宰相费什纳瓦特（Feshnavat）之女——努尔卡之子努尔娜（Noorna bin Noorka）！她慧眼识珠，看出我是身负大任之人。
-
-===Original===
-
-*Wullahy*, the eagle knoweth me from afar, and proclaimeth me; the antelope of the hills scenteth the coming of one not as other men, and telleth his tidings; the wind of the desert shapeth its gust to a meaning, so that the stranger may wot Shibli Bagarag is at hand!”
-He puffed his chest, and straightened his legs like the cock, and was as a man upon whom the Sultan has bestowed a dress of honour, even as the plumed peacock. Then the other said:
-“Know that I am captain of yonder vessel, that stands farthest out from the harbour with her sails slackened; and she is laden with figs and fruits which I exchange for silks, spices, and other merchandise, with the people of Oolb. Now, what says the poet?﻿—
-
-> “ ‘Delay in thine undertaking
-
-Is disaster of thy own making’;
-
-“and he says also:
-
-> “ ‘Greatness is solely for them that succeed;
-
-’Tis a rotten applause that gives earlier meed.’
-
-===Chinese===
-
-凭安拉起誓（Wullahy），雄鹰自九霄云外便已认出我、宣告我的名号；山野的羚羊嗅出非同凡俗之人的降临，四处传诵他的佳音；大漠的风沙亦卷起意义深远的狂飙，让异乡异客皆知晓希布利·巴加拉格已近在眼前！”
-他挺起胸膛，如雄鸡般绷直双腿，恰似荣获苏丹赐予锦袍的宠臣，又似开屏斗艳的孔雀。此时那人开口道：
-“可知我便是远处那艘抛锚在港湾最外侧、收拢风帆的巨舰船长；船上满载着无花果与各色鲜果，我正欲运往乌尔布换取当地人的丝绸、香料与其他各色货物。正如诗人所云：
-
-> ‘大业之中若迟延，
-> 祸患皆自自身招’；
-
-“他又道：
-
-> ‘至尊伟业唯属功成名就者；
-> 提前逢迎之赞誉腐朽不堪。’
-
-===Original===
-
-“Therefore it is advisable for thee to follow me on board without loss of time, and we will sail this very night for the City of Oolb.”
-Now, Shibli Bagarag was ruled by the words of the captain albeit he desired to stay awhile and receive the homage of the people of that city. So he followed him into a boat that was by, and the twain were rowed by sailors to the ship. Then, when they were aboard the captain set sail, and they were soon in the hollows of deep waters. There was a berth in the ship set apart for Shibli Bagarag, and one for the captain. Shibli Bagarag, when he entered his berth, beheld at the head of his couch a hawk; its eyes red as rubies, its beak sharp as the curve of a scimitar. So he called out to the captain, and the captain came to him; but when he saw the hawk, he plucked his turban from his head, and dashed it at the hawk, and afterward ran to it, trying to catch it; and the hawk flitted from corner to corner of the berth, he after it with open arms. Then he took a sword, but the hawk flew past him, and fixed on the back part of his head, tearing up his hair by the talons, and pecking over his forehead at his eyes. And Shibli Bagarag heard the hawk scream the name “Karaz,” and he looked closely at the Captain of the vessel, and knew him for the genie Karaz. Then trembled he with exceeding terror, cursing his credulities, for he saw himself in the hands of the genie, and nothing but this hawk friendly to him on the fearful waters. When the hawk had torn up a certain hair, the genie stiffened, and glowed like copper in the furnace, the whole length of him; and he descended heavily through the bottom of the ship, and sank into the waters beneath, which hissed and smoked as at a bar of heated iron. Then Shibli Bagarag gave thanks to the Prophet, and praised the hawk, but the hawk darted out of the cabin, and he followed it on deck, and, lo! the vessel was in flames, and the hawk in a circle of the flames; and the flames soared with it, and left it no outlet. Now, as Shibli Bagarag watched the hawk, the flames stretched out towards him and took hold of his vestments. So he delayed not to commend his soul to the All-Merciful, and bore witness to his faith, and plunged into the sea headlong.
-
-===Chinese===
-
-“因此你切当刻不容缓随我登船，我们今夜便启航驶向乌尔布城。”
-希布利·巴加拉格尽管很想在城中多逗留片刻、安享百姓的膜拜，但终究听从了船长的劝诱。于是他跟随船长登上一旁的小舟，水手们摇橹将二人送上了大船。登船之后，船长当即扬帆起航，不多时巨舰便驶入了茫茫深海之中。船上为希布利·巴加拉格辟出了一间专属的寝舱，船长则住在另一间。当希布利·巴加拉格步入寝舱时，赫然望见卧榻床头栖息着一只苍鹰；它的双眼红如红宝石，利喙弯曲宛若弯刀锋刃。他当即大声呼唤船长，船长闻声赶来；可一见到苍鹰，船长一把扯下头顶的缠头巾狠狠砸向苍鹰，随后张开双臂扑上前去试图将它擒获；苍鹰在舱房的角落之间盘旋飞舞，船长在后面穷追不舍。接着船长拔出一柄利剑，苍鹰却侧身掠过他，猛然落在他后脑勺上，利爪狠狠撕扯他的头皮毛发，利喙越过他的额头猛啄双眼。希布利·巴加拉格听见苍鹰尖声啼叫出那个名字：“卡拉兹（Karaz）”，他定睛细看船长的面容，方才认出此人正是神怪卡拉兹。他吓得浑身剧烈颤抖，痛骂自己的轻信盲从，深知自己已落入了神怪的魔掌，在这凶险万状的茫茫沧海之上，唯有这只苍鹰是他的唯一盟友。待苍鹰从神怪头上硬生生拔下一根特定的发丝之际，神怪浑身僵硬如铁，通体如熔炉中的赤铜般泛起刺目的火红；随后他沉重地砸穿了船底，直坠入下方的海渊之中，海水遇到他顿时如滚烫的铁条淬水般嘶嘶沸腾、冒起浓浓黑烟。希布利·巴加拉格急忙感谢先知，盛赞神鹰，但苍鹰却如箭般疾射出船舱，他紧随其后来到甲板上，看哪！整艘巨舰早已陷入熊熊火海，苍鹰被一圈烈焰死死围在中央；火舌随着它腾空而起，封死了所有去路。正当希布利·巴加拉格注视着苍鹰之际，烈焰向他扑面卷来，引燃了他的衣袍。他不敢迟疑，急忙将灵魂托付于大慈大悲之主，诵念信仰誓词，一头扎入了茫茫波涛之中。
-
-===Original===
-
-When he rose, the ship had vanished, and all was darkness where it had been; so he buffeted with the billows, thinking his last hour had come, and there was no help for him in this world; and the spray shaken from the billows blinded him, the great walls of water crumbled over him; strength failed him, and his memory ceased to picture images of the old time﻿—his heart to beat with ambition; and to keep the weight of his head above the surface was becoming a thing worth the ransom of kings. As he was sinking and turning his eyes upward, he heard a flutter as of fledgling’s wings, and the two red ruby eyes of the hawk were visible above him, like steady fires in the gloom. And the hawk perched on him, and buried itself among the wet hairs of his head, and presently taking the Identical in its beak, the hawk lifted him half out of water, and bore him a distance, and dropped him. This the hawk did many times, and at the last, Shibli Bagarag felt land beneath him, and could wade through the surges to the shore. He gave thanks to the Supreme Disposer, kneeling prostrate on the shore, and fell into a sleep deep in peacefulness as a fathomless well, unruffled by a breath.
-Now, when it was dawn Shibli Bagarag awoke and looked inland, and saw plainly the minarets of a city shining in the first beams, and the front of yellow mountains, and people moving about the walls and on the towers and among the pastures round the city; so he made toward them, and inquired of them the name of their city. And they stared at him, crying, “What! know’st thou not the City of Oolb? the hawk on thy shoulder could tell thee that much.” He looked and saw that the hawk was on his shoulder; and its left wing was scorched, the plumage blackened. So he said to the hawk, “Is it profitable, O preserving bird, to ask of thee questions?”
-The hawk shook its wings and closed an eye.
-So he said, “Do I well in entering this city?”
-The hawk shook its wings again and closed an eye.
-So he said, “To what house shall I direct my steps in this strange city for the attainment of the purpose I have?”
-The hawk flew, and soared, and alighted on the topmost of the towers of Oolb. So when it returned he said, “O bird! rare bird! my counsellor! it is an indication, this alighting on the highest tower, that thou advisest me to go straight to the palace of the King?”
-
-===Chinese===
-
-当他浮出水面时，那艘巨船已荡然无存，原处唯余一片漆黑；他拼命与巨浪搏击，心想大限已至，尘世间再无任何力量能拯救于他；波涛溅起的水雾迷盲了他的双眼，高耸的水墙崩塌压顶；他气力耗尽，脑海中不再浮现往昔的记忆，胸中不再跳动着建功立业的雄心；连将沉重的头颅勉强托出水面，都成了纵有万乘之君的赎金亦难以企及的奢望。正当他渐渐下沉、绝望仰望苍穹之际，他听见了一阵雏鸟振翅般的扑棱声，两颗如红宝石般的血红鹰眼在昏暗中浮现，宛若永不熄灭的幽火。苍鹰落在他身上，钻入他头顶湿漉漉的发丝之中，随后用利喙衔住独一神发（the Identical），将他半个身躯生生拽出水面，驮负着他飞越一段距离，再将他放下。苍鹰如此反复多次，终于，希布利·巴加拉格感到脚下踩到了坚实的陆地，能够涉水穿过汹涌的浪花登上海岸。他虔诚跪倒在沙滩上，向万物的主宰俯首叩拜感恩，随后沉沉睡去，宁谧深沉宛若一口无底深井，不起一丝波澜。
-到了破晓时分，希布利·巴加拉格醒转过来，举目向内陆望去，只见在初升朝霞中耸立着一座城池的宣礼塔，泛着金黄的崇山峻岭横亘眼前，城墙上、塔楼间以及城池周遭的草场上皆有人影走动；于是他朝众人走去，向他们打听这座城池的名号。人们瞪大双眼望着他，高呼道：“怎么！你难道连乌尔布城（City of Oolb）都不知道吗？单凭你肩头落着的那只苍鹰便能告诉你这一节。”他扭头一看，只见苍鹰正立在自己的肩头；它的左翼已被烈火灼伤，羽毛焦黑。于是他向苍鹰问道：“救命的神鸟啊，向你请教可会有所裨益？”
-苍鹰抖动了一下双翼，眨了眨一只眼睛。
-他又问：“我进入此城可是明智之举？”
-苍鹰再次抖了抖双翼，眨了一只眼睛。
-他又问：“在这座陌生的城池中，我当迈步前往何门何宅，方能成就我心中的宏愿？”
-苍鹰振翅腾空高飞，最终轻盈栖息在乌尔布最高的塔楼之巅。待它飞回肩头，他问道：“奇鸟啊！世间罕匹的神鸟、我的谋士！栖息在最高塔楼之上，莫非是在指引我径直前往国王的王宫？”
-
-===Original===
-
-The hawk flapped its wings and winked both eyes; so Shibli Bagarag took forth the phial from his breast, remembering the virtues of the waters of the Well of Paravid, and touched his lips with them, that he might be endowed with flowing speech before the King of Oolb. As he did this the phial was open, and the hawk leaned to it and dipped its beak into the water; and he entered the city and passed through the long streets towards the palace of the King, and craved audience of him as one that had a thing marvellous to tell. So the King commanded that Shibli Bagarag should be brought before him, for he was a lover of marvels. As he went into the presence of the King, Shibli Bagarag listened to the hawk, for the hawk spake his language, and it said, “Proclaim to the King a new wonder﻿—‘the talking hawk.’ ”
-So when he had bent his body to the King, he proclaimed the new wonder; and the King seemed not to observe the hawk, and said, “From what city art thou?”
-He answered, “Native, O King, to Shiraz; newly from the City of Shagpat.”
-And the King asked, “How is it with that hairy wonder?”
-He answered, “The dark forest flourisheth about him.”
-And the King said, “That is well! We of the City of Oolb take our fashions from them of the City of Shagpat, and it is but yesterday that I bastinadoed a barber that strayed among us.”
-Shibli Bagarag sighed when he heard the King, and thought to himself, “How unfortunate is the race of barbers, once honourable and in esteem! Surely it will not be otherwise till Shagpat is shaved!” And the King called out to him for the cause of his sighing; so he said, “I sigh, O King of the age, considering how like may be the case of the barber bastinadoed but yesterday, in his worth and value, to that of Roomdroom, the reader of planets, that was a barber.”
-And he related the story of Roomdroom for the edification of the King and the exaltation of barbercraft, delivering himself neatly and winningly and pointedly, so that the story should apply, which was its merit and its origin.
-
-===Chinese===
-
-苍鹰扑动双翼，同时眨了眨双眼；希布利·巴加拉格想起帕拉维德古井泉水（the waters of the Well of Paravid）的奇效，从怀中掏出小药瓶，以泉水轻触嘴唇，好教自己在乌尔布国王面前拥有口若悬河的善辩口才。就在他开启药瓶之际，苍鹰探过头来，将利喙伸入瓶中饮了一滴泉水；随后他迈步进城，穿过长长的街巷走向王宫，以身怀绝妙奇闻之人的身份请求觐见。国王平生最喜奇观异闻，当即降旨宣召希布利·巴加拉格觐见。在步入御前之际，希布利·巴加拉格侧耳倾听苍鹰的低语，皆因苍鹰此刻已能口吐人言，只听它说道：“向国王启奏一桩旷世奇闻——‘会说话的苍鹰’。”
-待他向国王躬身行礼之后，便奏禀了这一奇观；国王似乎并未留心肩头的苍鹰，问道：“你来自哪座城池？”
-他答道：“回禀国王，我原籍设拉子（Shiraz）；刚自沙格帕特城（City of Shagpat）而来。”
-国王问道：“那位多毛的奇人近况如何？”
-他答道：“他周身的幽暗须发密林生长得繁茂昌盛。”
-国王道：“善哉！我们乌尔布城向来以沙格帕特城为潮流风尚，就在昨日，我还亲手降旨用藤杖狠狠鞭笞了一个误入此地的流浪理发师。”
-希布利·巴加拉格闻听此言不由长叹一声，暗自思忖：“曾几何时受人尊崇礼敬的理发师一脉，如今何其命途多舛！在沙格帕特被彻底剃光之前，世道怕是绝难扭转了！”国王大声喝问他为何叹息；于是他奏道：“当世之君啊，我之所以叹息，乃是想到昨日遭乱杖鞭笞的那位理发师，其品格与价值或许正如曾为理发师的观星术士鲁姆德鲁姆（Roomdroom）那般卓绝。”
-随后，为了启迪国王并重振理发行当的无上荣光，他娓娓道来鲁姆德鲁姆的传奇故事，谈吐优雅流利、风趣巧妙且切中要害，使得故事紧扣时宜，这正是此篇故事的精妙与源起。
-
-## The Thwackings / 乱杖痛打
-===Original===
-
-It was ordained that Shibli Bagarag, nephew to the renowned Baba Mustapha, chief barber to the Court of Persia, should shave Shagpat, the son of Shimpoor, the son of Shoolpi, the son of Shullum; and they had been clothiers for generations, even to the time of Shagpat, the illustrious.
-Now, the story of Shibli Bagarag, and of the ball he followed, and of the subterranean kingdom he came to, and of the enchanted palace he entered, and of the sleeping king he shaved, and of the two princesses he released, and of the afreet held in subjection by the arts of one and bottled by her, is it not known as ’twere written on the fingernails of men and traced in their corner-robes? As the poet says:
-
-> “Ripe with oft telling and old is the tale,
-
-But ’tis of the sort that can never grow stale.”
-
-Now, things were in that condition with Shibli Bagarag, that on a certain day he was hungry and abject, and the city of Shagpat the clothier was before him; so he made toward it, deliberating as to how he should procure a meal, for he had not a dirham in his girdle, and the remembrance of great dishes and savoury ingredients were to him as the illusion of rivers sheening on the sands to travellers gasping with thirst.
-And he considered his case, crying, “Surely this comes of wandering, and ’tis the curse of the inquiring spirit! for in Shiraz, where my craft is in favour, I should be sitting now with my uncle, Baba Mustapha, the loquacious one, cross-legged, partaking of seasoned sweet dishes, dipping my fingers in them, rejoicing my soul with scandal of the Court!”
-Now, he came to a knoll of sand under a palm, from which the yellow domes and mosques of the city of Shagpat, and its black cypresses, and marble palace fronts, and shining pillars, and lofty carven arches that spanned half-circles of the hot grey sky, were plainly visible. Then gazed he awhile despondingly on the city of Shagpat, and groaned in contemplation of his evil plight, as is said by the poet:
-
-> “The curse of sorrow is comparison!
-
-As the sun casteth shade, night showeth star,
-
-We, measuring what we were by what we are,
-
-Behold the depth to which we are undone.”
-
-Wherefore he counselleth:
-
-> “Look neither too much up, nor down at all,
-
-But, forward stepping, strive no more to fall.”
-
-And the advice is excellent; but, as is again said:
-
-> “The preacher preacheth, and the hearer heareth,
-
-===Chinese===
-
-宿命注定，波斯宫廷首席理发师、大名鼎鼎的巴巴·穆斯塔法（Baba Mustapha）的侄儿希布利·巴加拉格（Shibli Bagarag），终将剃光舒伦之子舒尔皮之子欣普尔之子沙格帕特（Shagpat）；他们世世代代皆为布商，直至闻名遐迩的沙格帕特这一代。
-至于希布利·巴加拉格追随神奇弹丸的传奇、他所抵达的地下王国、步入的迷境王宫、剃光须发的沉睡君王、解救的两位公主，以及被其中一位公主施展巫术降伏并装入魔瓶的恶灵（afreet），世人岂非耳熟能详，犹如铭刻在指甲之上、绣在衣袂之角一般尽人皆知？正如诗人所云：
-
-> “故事常道虽古老，
-> 篇章百诵永不朽。”
-
-然而当时希布利·巴加拉格的处境却极其狼狈，某日他腹中空空、落魄潦倒，布商沙格帕特的城池已然近在眼前；他举步朝城池走去，心中不住盘算着如何谋求一顿饭食，皆因他腰带里连一枚迪拉姆银币（dirham）都掏不出来，对佳肴美馔与浓郁滋味的回忆，在他眼中宛如干渴得喘不过气来的旅人所见的茫茫沙海幻影清流。
-他思量着自身的境遇，失声叹道：“这全怪我四处流浪，实乃探幽求奇天性招致的诅咒！若在设拉子（Shiraz）这般尊崇我手艺的故土，我此刻本该与我那位饶舌的叔父巴巴·穆斯塔法盘腿对坐，细品香甜诱人的各色甜点，伸手蘸食，畅谈宫廷秘闻以悦心神！”
-此时，他来到一株棕榈树下的一处沙丘，从此处极目远眺，沙格帕特城那金黄的穹顶、清真寺、黝黑的柏树、大理石宫殿门楼、晶莹的石柱，以及横跨在焦灼灰蒙天空半空的巍峨雕花拱门，皆清晰可见。他沮丧地凝望着沙格帕特城，抚今追昔，为自己的凄惨境地哀叹连连，正如诗人所云：
-
-> “悲伤之诅咒，莫过于攀比！
-> 烈日投浓荫，暗夜显明星；
-> 忆往昔峥嵘，比今日潦倒，
-> 始知坠深渊，万劫难复兴。”
-
-因此诗人劝诫道：
-
-> “莫过仰首望，亦莫俯首叹；
-> 稳健阔步前，谨防再跌翻。”
-
-这番劝诫固然精妙绝伦；但正如古人又云：
-
-> “说教者空谈，倾听者旁闻；
-
-===Original===
-
-But comfort first each function requireth.”
-
-And “wisdom to a hungry stomach is thin pottage,” saith the shrewd reader of men. Little comfort was there with Shibli Bagarag, as he looked on the city of Shagpat the clothier! He cried aloud that his evil chance had got the better of him, and rolled his body in the sand, beating his breast, and conjuring up images of the profusion of dainties and the abundance of provision in Shiraz, exclaiming, “Well-a-way and woe’s me! this it is to be selected for the diversion of him that plotteth against man.” Truly is it written:
-
-> “On different heads misfortunes come:
-
-One bears them firm, another faints,
-
-While this one hangs them like a drum
-
-Whereon to batter loud complaints.”
-
-And of the three kinds, they who bang the drum outnumber the silent ones as do the billows of the sea the ships that swim, or the grains of sand the trees that grow; a noisy multitude.
-Now, he was in the pits of despondency, even as one that yieldeth without further struggle to the waves of tempest at midnight, when he was ware of one standing over him﻿—a woman, old, wrinkled, a very crone, with but room for the drawing of a thread between her nose and her chin; she was, as is cited of them who betray the doings of Time,
-
-> “Wrinkled at the rind, and overripe at the core,”
-
-===Chinese===
-
-肚肠若不暖，万事皆难行。”
-
-洞悉人性的智者曾言：“对于饥肠辘辘的空腹而言，大智慧不过是一碗稀薄的烂粥。”凝望着布商沙格帕特的那座城池，希布利·巴加拉格心中寻不到半点慰藉！他哀嚎厄运彻底压垮了自己，在黄沙中翻滚身躯，捶胸顿足，脑海中不住浮现出设拉子琳琅满目的佳肴与丰盛的供给，哭喊道：“呜呼哀哉，痛煞我也！这便是沦为捉弄凡人之黑手取乐消遣的下场。”诚如古训所云：
-
-> “厄运临头各不同：
-> 有人咬牙硬支撑，
-> 有人瘫软倒在地，
-> 亦有人将其作皮鼓，
-> 擂起震天怨怼声。”
-
-在世间这三类人中，那擂鼓抱怨之辈的数目，远胜于默默忍受之人，正如怒海波涛远多于漂游的航船、沙海尘埃远多于破土的树木；实乃嘈杂喧嚣的芸芸众生。
-正当他深陷绝望的深渊、宛若子夜暴风雨中彻底放弃挣扎任由惊涛吞没的罹难之人时，他忽然察觉到有人正伫立在他上方——那是一个身形干瘪、满脸褶皱的老妪，鼻尖与下巴之间紧凑得几乎容不下一根细线穿过；正如形容岁月残酷侵蚀的诗句所云：
-
-> “皮壳起千褶，果心已烂熟，”
-
-===Original===
-
-and every part of her nodded and shook like a tree sapped by the waters, and her joints were sharp as the hind-legs of a grasshopper; she was indeed one close-wrecked upon the rocks of Time.
-Now, when the old woman had scanned Shibli Bagarag, she called to him, “O thou! what is it with thee, that thou rollest as one reft of his wits?”
-He answered her, “I bewail my condition, which is beggary, and the lack of that which filleth with pleasantness.”
-So the old woman said, “Tell me thy case.”
-He answered her, “O old woman, surely it was written at my birth that I should take ruin from the readers of planets. Now, they proclaimed that I was one day destined for great things, if I stood by my tackle, I, a barber. Know then, that I have had many offers and bribes, seductive ones, from the rich and the exalted in rank; and I heeded them not, mindful of what was foretold of me. I stood by my tackle as a warrior standeth by his arms, flourishing them. Now, when I found great things came not to me, and ’twas the continuance of sameness and satiety with Baba Mustapha, my uncle, in Shiraz﻿—the tongue-wagger, the endless tattler﻿—surely I was advised by the words of the poet to go forth in search of what was wanting, and he says:
-
-> “ ‘Thou that dreamest an Event,
-
-While Circumstance is but a waste of sand,
-
-Arise, take up thy fortunes in thy hand,
-
-And daily forward pitch thy tent.’
-
-===Chinese===
-
-她浑身上下不住颤抖摇晃，宛如被水流掏空根基的朽树，关节干瘪突兀得好似蚱蜢的后足；委实是在岁月的礁石上被撞得粉身碎骨的残躯。
-老妪仔细打量了希布利·巴加拉格片刻，向他喊道：“喂，你！你究竟遭遇了何事，竟像个失心疯一般在沙地里打滚？”
-他答道：“我自哀自怜身陷行乞之境，腹中缺乏充饥果腹之物。”
-老妪道：“同我说说你的遭际。”
-他答道：“老婆子，想来在我出世之际，宿命便注定我要被那些观星术士害得倾家荡产。当年他们预言，只要我坚守自己的行当器具，身为理发师的我终有一日能成就旷世伟业。须知，曾有许多达官贵人向我许以重金厚禄、极尽诱惑之能事；可我心系当年的预言，皆未予理睬。我坚守着自己的理发器具，宛若勇士紧握兵刃、挥舞耀武。然而，眼见伟业迟迟未曾降临，在设拉子同我那饶舌多嘴、废话连篇的叔父巴巴·穆斯塔法日复一日单调消磨，我便听从了诗人的劝诫，离乡远行去求索缺失之物，正如诗人所言：
-
-> ‘怀揣伟业之宏愿，
-> 处境纵然是沙洲，
-> 亦当奋起握机运，
-> 日日扎营向远猷。’
-
-===Original===
-
-“Now, I passed from city to city, proclaiming my science, holding aloft my tackle. *Wullahy!* many adventures were mine, and if there’s some day propitiousness in fortune, O old woman, I’ll tell thee of what befell me in the kingdom of Shah Shamshureen: ’tis wondrous, a matter to draw down the lower jaw with amazement! Now, so it was, that in the eyes of one city I was honoured and in request, by reason of my calling, and I fared sumptuously, even as a great officer of state surrounded by slaves, lounging upon clouds of silk stuffs, circled by attentive ears: in another city there was no beast so base as I. Wah! I was one hunted of men and an abomination; no housing for me, nought to operate upon. I was the lean dog that lieth in wait for offal. It seemeth certain, O old woman, that a curse hath fallen on barbercraft in these days, because of the Identical, whose might I know not. Everywhere it is growing in disrepute; ’tis languishing! Nevertheless till now I have preserved my tackle, and I would descend on yonder city to exercise it, even for a livelihood, forgetting awhile great things, but that I dread men may have changed there also﻿—and there’s no stability in them, I call Allah (whose name be praised!) to witness; so should I be a thing unsightly, subject to hateful castigation; wherefore is it that I am in that state described by the poet, when,
-
-> “ ‘Dreading retreat, dreading advance to make,
-
-Round we revolve, like to the wounded snake.’
-
-===Chinese===
-
-“于是我辗转于一座座城池之间，宣扬我的手艺，高擎我的行当器具。凭安拉起誓（Wullahy）！我经历了诸般奇遇，老婆子，若有朝一日时来运转，我定要将我在沙阿·沙姆舒林（Shah Shamshureen）王国中的奇遇讲给你听：委实惊心动魄，足以教人惊得合不拢嘴！然而世事难料，在某座城池之中，我因手艺备受礼遇追捧，享用着珍馐美馔，宛若被奴仆环侍的达官显贵，斜倚在锦缎软榻之上，四下皆是屏息恭听的耳朵；可在另一座城池中，世间走兽亦未有如我这般卑贱者。哇！我成了人人喊打的过街老鼠、污秽之物；既无立足之所，亦无人让我动刀理发。我沦落成了伺机抢食残羹剩饭的瘦狗。老婆子，如今看来，皆因独一神发（the Identical）那不知名的魔力作祟，理发行当近年来定是遭受了天谴。这门手艺在各地声名狼藉，日渐衰颓！即便如此，至今我仍完好保全着理发器械，我本想进城操持旧业，哪怕只为糊口度日，暂且忘却旷世伟业，可我又唯恐那座城里的人亦已变了风气——世人善变难测，我指着安拉（赞美祂的圣名！）起誓；真怕自己又沦为遭人嫌恶的异类，饱受皮肉刑戮之苦；正因如此，我才陷入了诗人笔下的窘境：
-
-> ‘退缩心惶惶，前行意怯怯，
-> 盘桓难自主，恰似负伤蛇。’
-
-===Original===
-
-“Is not my case now a piteous one, one that toucheth the tender corner in man and woman?”
-When she that listened had heard him to an end, she shook her garments, crying, “O youth, son of my uncle, be comforted! for, if it is as I think, the readers of planets were right, and thou art thus early within reach of great things﻿—nigh grasping them.”
-Then she fell to mumbling and reciting jigs of verse, quaint measures; and she pored along the sand to where a line had been drawn, and saw that the footprints of the youth were traced along it. Lo, at that sight she clapped her hands joyfully, and ran up to the youth, and peered in his face, exclaiming, “Great things indeed! and praise thou the readers of planets, O nephew of the barber, they that sent thee searching the Event thou art to master. *Wullahy!* have I not half a mind to call thee already Master of the Event?”
-Then she abated somewhat in her liveliness, and said to him, “Know that the city thou seest is the city of Shagpat, the clothier, and there’s no one living on the face of Earth, nor a soul that requireth thy craft more than he. Go therefore thou, bold of heart, brisk, full of the sprightliness of the barber, and enter to him. Lo, thou’lt see him lolling in his shopfront to be admired of this people﻿—marvelled at. Oh! no mistaking of Shagpat, and the mole might discern Shagpat among myriads of our kind; and enter thou to him gaily, as to perform a friendly office, one meriting thanks and gratulations, saying, ‘I will preserve thee the Identical!’ Now he’ll at first feign not to understand thee, dense of wit that he is! but mince not matters with him, perform well thy operation, and thou wilt come to great things. What say I? ’tis certain that when thou hast shaved Shagpat thou wilt have achieved the greatest of things, and be most noteworthy of thy race, thou, Shibli Bagarag, even thou! and thou wilt be Master of the Event, so named in anecdotes and histories and records, to all succeeding generations.”
-At her words the breast of Shibli Bagarag took in a great wind, and he hung his head a moment to ponder them; and he thought, “There’s provokingness in the speech of this old woman, and she’s one that instigateth keenly. She called me by my name! Heard I that? ’Tis a mystery!” And he thought, “Peradventure she is a genie, one of an ill tribe, and she’s luring me to my perdition in this city!
-
-===Chinese===
-
-“我如今的遭遇难道不够凄惨、不足以触动天下男女的恻隐柔肠吗？”
-静听他诉说完这番话的老妪抖了抖身上的衣衫，高声喊道：“少年啊，我的堂弟，放宽心吧！依我看，那些观星术士说得一点没错，你如今年纪轻轻，便已触碰到了旷世伟业的门槛——甚至唾手可得。”
-说罢，她开始念念有词，哼唱起古怪成趣的短歌小曲；她顺着沙地凝视着划出的一道线条，发现青年的脚印正沿着那道痕迹延伸。见此情景，她欣喜若狂地拍起双手，奔到青年跟前，死死打量着他的脸庞，高呼道：“委实是旷世伟业！你当盛赞那些观星术士，理发师的侄儿啊，正是他们指引你去求索注定由你降伏的命定大事（the Event）。凭安拉起誓（Wullahy）！我都忍不住想现在就称呼你为命定大事的主宰（Master of the Event）了！”
-随后她收敛了几分活泼，正色对他道：“可知眼前这座城池，乃是布商沙格帕特的城池，世间绝无任何凡人比他更需要你的手艺了。因此你当鼓足勇气，脚下生风，带着理发师特有的敏捷与利落去见他。瞧，你定会见他仰卧在自家的店铺门前，受城中万民的钦羡与惊叹。噢！沙格帕特绝不会认错，纵使鼹鼠也能从千万人中一眼辨认出沙格帕特；你且欢欢喜喜迎上前去，权当替他尽一份值得感激与称颂的邻里友谊，对他说：‘我愿为你保全独一神发（the Identical）！’起初他定会装傻充愣，皆因他生性顽钝！但你切莫同他兜圈子，好生施展你的剃头绝技，你便能成就通天大业。我还需多言吗？毫无疑问，一旦你将沙格帕特剃个精光，你便成就了世间最伟大的伟业，成为族人中最为显赫的人物，你，希布利·巴加拉格，正是你！你将成为名垂青史、万代传诵的命定大事的主宰。”
-听闻此言，希布利·巴加拉格胸中涌起一股浩然豪气，他低头沉思片刻，暗想：“这老婆子的话语中带着一股撩拨人心的力量，煽动人心极具能耐。她竟然能叫出我的名讳！我方才听错了吗？当真离奇！”他又想：“莫非她是一尊出身邪祟部落的神怪，故意诱我进城自取灭亡不成！
-
-===Original===
-
-How if that be so?” And again he thought, “It cannot be! She’s probably the genie that presided over my birth, and promised me dower of great things through the mouths of the readers of planets.”
-Now, when Shibli Bagarag had so deliberated, he lifted his sight, and lo, the old woman was no longer before him! He stared, and rubbed his eyes, but she was clean gone. Then ran he to the knolls and eminences that were scattered about, to command a view, but she was nowhere visible. So he thought, “ ’Twas a dream!” and he was composing himself to despair upon the scant herbage of one of those knolls, when as he chanced to gaze down the city below, he saw there a commotion and a crowd of people flocking one way; he thought, “ ’Twas surely no dream? come not genii, and go they not, in the fashion of that old woman? I’ll even descend on yonder city, and try my tackle on Shagpat, inquiring for him, and if he is there, I shall know I have had to do with a potent spirit. Allah protect me!”
-So, having shut together the clasps of resolve, he arose and made for the gates of the city, and entered it by the principal entrance. It was a fair city, the fairest and chief of that country; prosperous, powerful; a mart for numerous commodities, handicrafts, wares; round it a wild country and a waste of sand, ruled by the lion in his wrath, and in it the tiger, the camelopard, the antelope, and other animals. Hither, in caravans, came the people of Oolb and the people of Damascus, and the people of Vatz, and they of Baghdad, and the Ringheez, great traders, and others, trading; and there was constant flow of intercourse between them and the city of Shagpat. Now as Shibli Bagarag paced up one of the streets of the city, he beheld a multitude in procession following one that was crowned after the manner of kings, with a glittering crown, clad in the yellow girdled robes, and he sporting a fine profusion of hair, unequalled by all around him, save by one that was a little behind, shadowed by his presence. So Shibli Bagarag thought, “Is one of this twain Shagpat? for never till now have I seen such rare growths, and ’twere indeed a bliss to slip the blade between them and those masses of darkness that hang from them.”
-
-===Chinese===
-
-倘若真是如此，又该当如何？”转念他又想：“绝无可能！她想必是当年执掌我降生的守护神怪，曾借由观星术士之口许诺赐予我无上大业。”
-希布利·巴加拉格如此权衡一番之后，抬头一瞧，看哪，老妪已不在眼前！他瞪大双眼揉了揉眼睛，可她早已踪迹全无。他急忙奔上散布在周遭的高坡丘陵四下眺望，却见四下空无一人。他不由心想：“方才不过是一场梦罢了！”他正欲躺倒在一处沙丘稀疏的草丛中听任绝望摆布，不经意间低头俯瞰下方的城池，只见城中人群骚动，成群结队的百姓正朝着同一个方向涌去；他暗忖：“那定然不是梦境！神怪来去无踪，岂非正是那老婆子的模样？我且下山进城，寻访沙格帕特，用我的器具在他头上试上一试，若当真有此人，我便知晓自己遇上了神通广大的神明。愿安拉庇佑我！”
-于是他下定决心，翻身站起奔向城门，由正门大步迈入城内。那是一座繁华绝丽的城池，堪称该国首屈一指的首善之区；富庶昌盛，强悍威武；乃是汇聚四方百工百货、各色货物的贸易重镇；城池周遭乃是广袤蛮荒的瀚海沙原，由暴怒的雄狮统御，其间出没着猛虎、长颈鹿、羚羊与各色猛兽。来自乌尔布（Oolb）、大马士革（Damascus）、瓦茨（Vatz）、巴格达（Baghdad）以及赫赫有名的大商人林吉兹人（Ringheez）等各路商旅，结成驼队来此通商贸易；商贾往来络绎不绝，与沙格帕特城互通有无。正当希布利·巴加拉格漫步在城中一条大街上时，只见浩浩荡荡的人群正簇拥着一位仿若帝王般头戴灿烂王冠、身披黄袍玉带之人巡游，那人炫耀着一头浓密无双的繁茂须发，在场众人无一人堪与之相比，唯有稍落后其身后、被其威势笼罩的一人或可匹敌。希布利·巴加拉格心想：“这二人中莫非有一人便是沙格帕特？皆因我生平从未见过这般惊人的发量，若能以利刃插入其间、将那垂挂的一团漆黑彻底削去，委实是人生至乐。”
-
-===Original===
-
-Then he stepped before the King, and made himself prominent in his path, humbling himself; and it was as he anticipated, the King prevented his removal by the slaves that would have dragged him away, and desired a hearing as to his business, and what brought him to the city, a stranger.
-Thereupon Shibli Bagarag prostrated himself and cried, “O great King, Sovereign of the Time! surely I am one to be looked on with the eye of grace; and I am nephew to Baba Mustapha, renowned in Shiraz, a barber;﻿—I a barber, and it is my prayer, O King of the Age, that thou take me under thy protection and the shield of thy fair will, while I perform good work in this city by operating on the unshorn.”
-When he had spoken, the King made a point of his eyebrows, and exclaimed, “Shiraz? So they hold out against Shagpat yet, aha? Shiraz! that nest of them! that reptile’s nest!” Then he turned to his Vizier beside him, and said, “What shall be done with this fellow?”
-So the Vizier replied, “ ’Twere well, O King, he be summoned to a sense of the loathsomeness of his craft by the agency of fifty stripes.”
-The King said, “ ’Tis commanded!”
-Then he passed forward in his majesty, and Shibli Bagarag was ware of the power of five slaves upon him, and he was hurried at a quick pace through the streets and before the eyes of the people, even to the common receptacle of felons, and there received from each slave severally ten thwacks with a thong: ’tis certain that at every thwack the thong took an airing before it descended upon him. Then loosed they him, to wander whither he listed; and disgust was strong in him by reason of the disgrace and the severity of the administration of the blows. He strayed along the streets in wretchedness, and hunger increased on him, assailing him first as a wolf in his vitals, then as it had been a chasm yawning betwixt his trunk and his lower members. And he thought, “I have been long in chase of great things, and the hope of attaining them is great; yet, *wullahy!* would I barter all for one refreshing meal, and the sense of fullness. ’Tis so, and sad is it!” And he was mindful of the poet’s words﻿—
-
-> “Who seeks the shadow to the substance sinneth,
-
-And daily craving what is not, he thinneth:
-
-His lean ambition how shall he attain?
-
-For with this constant foolishness he doeth,
-
-He, waxing liker to what he pursueth,
-
-===Chinese===
-
-于是他跨步拦在国王仪仗之前，卑躬屈膝地挡在御道正中；果然正如他所料，国王喝止了欲将他拖走的奴仆，命人询问这异乡客的来意与底细。
-希布利·巴加拉格当即匍匐叩拜，高呼道：“伟大的君王、当世的至尊啊！我实乃堪受天恩垂青之人；我是设拉子闻名遐迩的理发师巴巴·穆斯塔法的侄儿；我自己亦是一名理发师，当世之君啊，我祈求蒙受陛下的庇佑与隆恩，准许我在本城施展绝技，为未经剃度之人削发修面。”
-听罢此言，国王倒竖双眉，厉声喝道：“设拉子？那帮厮鸟至今还在对抗沙格帕特，啊哈？设拉子！那帮爬虫的贼窝！那帮鼠辈的巢穴！”随后他转向身旁的宰相（Vizier），问道：“当如何处置这厮？”
-宰相答道：“启奏陛下，理当赏他五十记皮鞭（fifty stripes），好教他痛改前非，认定理发手艺何等肮脏下贱。”
-国王旨意一下：“准奏！”
-言罢，国王端着尊严仪仗昂首前行，希布利·巴加拉格立时领教了五名奴仆（five slaves）的蛮力，被他们在众目睽睽之下飞速拖过街道，径直押往关押罪犯的刑场，在那里由每名奴仆分别用皮鞭狠狠抽打了他十记（ten thwacks with a thong）：千真万确，每抽一鞭之前，那皮鞭皆在半空中呼啸挥舞一圈方才狠狠砸落在他背上。打完之后，他们将他随手释放，任其四处游荡；奇耻大辱与剧烈的皮肉之痛令他心中充满了无尽的厌恶。他失魂落魄地游荡在街巷之间，腹中的饥渴越发猛烈，起初如饿狼般啃噬着他的五脏六腑，随后仿佛在躯干与下肢之间裂开了一道万丈深渊。他暗忖：“我苦苦追寻旷世伟业多时，成就伟业的希冀固然浩大；然而凭安拉起誓（wullahy）！此刻我宁愿拿一切去换一顿饱饭与果腹的充实。委实如此，何其凄凉！”他不由忆起了诗人的训诫：
-
-> “弃本逐影实大过，
-> 妄求虚妄日消磨；
-> 骨瘦如柴慕虚荣，
-> 如此痴顽复何获？
-> 渐似所逐幻影形，
-
-===Original===
-
-Himself becometh what he chased in vain!”
-
-And again:
-
-> “Of honour half my fellows boast﻿—
-
-A thing that scorns and kills us:
-
-Methinks that honours us the most
-
-Which nourishes and fills us.”
-
-So he thought he would of a surety fling far away his tackle, discard barbercraft, and be as other men, a mortal, forgotten with his generation. And he cried aloud, “O thou old woman! thou deceiver! what halt thou obtained for me by thy deceits? and why put I faith in thee to the purchase of a thwacking? Woe’s me! I would thou hadst been but a dream, thou crone! thou guileful parcel of belabouring bones!”
-Now, while he lounged and strolled, and was abusing the old woman, he looked before him, and lo, one lolling in his shopfront, and people standing outside the shop, marking him with admiration and reverence, and pointing him out to each other with approving gestures. He who lolled there was indeed a miracle of hairiness, black with hair as he had been muzzled with it, and his head as it were a berry in a bush by reason of it. Then thought Shibli Bagarag, “ ’Tis Shagpat! If the mole could swear to him, surely can I.” So he regarded the clothier, and there was naught seen on Earth like the gravity of Shagpat as he lolled before those people, that failed not to assemble in groups and gaze at him. He was as a sleepy lion cased in his mane; as an owl drowsy in the daylight. Now would he close an eye, or move two fingers, but of other motion made he none, yet the people gazed at him with eagerness. Shibli Bagarag was astonished at them, thinking, “Hair! hair! There is might in hair; but there is greater might in the barber! Nevertheless here the barber is scorned, the grower of crops held in amazing reverence.” Then thought he, “ ’Tis truly wondrous the crop he groweth; not even King Shamshureen, after a thousand years, sported such mighty profusion! Him I sheared: it was a high task!﻿—why not this Shagpat?”
-Now, long gazing on Shagpat awoke in Shibli Bagarag fierce desire to shear him, and it was scarce in his power to restrain himself from flying at the clothier, he saying, “What obstacle now? what protecteth him? Nay, why not trust to the old woman? Said she not I should first essay on Shagpat? and ’twas my folly in appealing to the King that brought on me that thwacking. ’Tis well! I’ll trust to her words. *Wullahy!* will it not lead me to great things?”
-
-===Chinese===
-
-终成镜花水月客！”
-
-诗人又云：
-
-> “世人夸耀虚名节，
-> 辱人杀人皆由此；
-> 我道至尊之荣耀，
-> 莫若暖衣饱肚皮。”
-
-于是他暗下决心，定要将理发器具狠狠抛弃，彻底告别理发行当，像寻常凡人一样碌碌一生，随同辈之人一同归于尘土。他失声痛骂道：“你这该死的老婆子！女骗子！你的谎言究竟替我换来了什么？我何苦听信你的鬼话平白挨了一顿乱杖痛打？痛煞我也！我真巴不得你只是一场幻梦，你这老妖婆！你这具招来乱棍笞打的狡诈枯骨！”
-正当他游荡漫步、不住痛骂老妪之际，抬头向前一望，看哪！一人正惬意仰卧在自家的店铺门前，门外围拢着大批百姓，满怀崇敬与钦羡地端详着他，指指点点交口称赞。那仰卧之人真乃多毛的旷世奇迹，满面长满浓密的黑毛，宛如戴着一副厚重的毛口套，整个头颅因毛发过于繁密，活像荆棘灌木丛中包裹的一颗小小浆果。希布利·巴加拉格暗想：“这定是沙格帕特（Shagpat）！若鼹鼠都能认出他，我自然更能一眼看穿。”他仔细打量着布商，只见沙格帕特在聚拢围观的人群面前仰卧的神态，其沉稳庄重世间绝无仅有。他恰似一头深陷浓密鬃毛中昏昏欲睡的雄狮；又似白昼里打盹的猫头鹰。他时而合上一只眼，时而动弹两根手指，除此以外别无任何动静，可围观的百姓却看得津津有味、如痴如醉。希布利·巴加拉格见状大为诧异，心想：“毛发！毛发！毛发固然有威能；但理发师的本领远在毛发之上！可在此地理发师遭人唾弃，蓄发之徒反倒受人顶礼膜拜。”随后他又想：“他蓄起的毛发委实惊人；纵使沙姆舒林国王（King Shamshureen）历经千年（a thousand years），也未曾炫耀过这等惊人的茂盛须发！我尚且剃光了那位国王：那可是通天大业！——为何剃不得眼前的沙格帕特？”
-久久凝视着沙格帕特，希布利·巴加拉格胸中重新燃起了要将他剃光的狂热欲望，他几乎难以克制扑向布商的冲动，自语道：“如今还有何阻碍？有何神力护佑着他？何不信信那老婆子的话？她此前不是明言让我先对沙格帕特下手吗？全怪我犯蠢去向国王请愿，才招致了那顿毒打。甚好！我便信她这一回。凭安拉起誓（Wullahy）！这难道不会引领我成就旷世大业吗？”
-
-===Original===
-
-So it was, that as he thought this he continued to keep eye on Shagpat, and the hunger that was in him passed, and became a ravenous vulture that flew from him and singled forth Shagpat as prey; and there was no help for it but in he must go and state his case to Shagpat, and essay shearing him.
-Now, when he was in the presence, he exclaimed, “Peace, O vendor of apparel, unto thee and unto thine!”
-Shagpat answered, “That with thee!”
-Said Shibli Bagarag, “I have heard of thee, O thou wonder! *Wullahy!* I am here to render homage to that I behold.”
-Shagpat answered, “ ’Tis well!”
-Then said Shibli Bagarag, “Praise my discretion! I have even this day entered the city, and it is to thee I offer the first shave, O tangle of glory!”
-At these words Shagpat darkened, saying gruffly, “Thy jest is offensive, and it is unseasonable for staleness and lack of holiness.”
-But Shibli Bagarag cried, “No jest, O purveyor to the outward of us! but a very excellent earnest.”
-Thereat the face of Shagpat was as an exceeding red berry in a bush, and he said angrily, “Have done! no more of it! or haply my spleen will be awakened, and that of them who see with more eyes than two.”
-Nevertheless Shibli Bagarag urged him, and he winked, and gesticulated, and pointed to his head, crying, “Fall not, O man of the nicety of measure, into the trap of error; for ’tis I that am a barber, and a rarity in this city, even Shibli Bagarag of Shiraz! Know me nephew of the renowned Baba Mustapha, chief barber to the Court of Persia. Languishest thou not for my art? Lo! with three sweeps I’ll give thee a clean poll, all save the Identical! and I can discern and save it; fear me not, nor distrust my skill and the cunning that is mine.”
-When he had heard Shibli Bagarag to a close, the countenance of Shagpat waxed fiery, as it had been flame kindled by travellers at night in a thorny bramble-bush, and he ruffled, and heaved, and was as when dense jungle-growths are stirred violently by the near approach of a wild animal in his fury, shouting in short breaths, “A barber! a barber! Is’t so? can it be? To me? A barber! O thou, thou reptile! filthy thing! A barber! O dog! A barber? What? when I bid fair for the highest honours known? O sacrilegious wretch! monster! How? are the afreets jealous, that they send thee to jibe me?”
-
-===Chinese===
-
-打定主意之后，他双眼始终死死盯着沙格帕特，腹中的饥火渐渐散去，化作一只饥肠辘辘的猛禽自他胸中振翅飞出，将沙格帕特定为捕食的猎物；再无任何力量能阻拦他，他非得迈步进店向沙格帕特陈情，试着将他剃光不可。
-走入店铺御前，他高声致意道：“愿平安降临于你及你的亲族，衣袍商贾啊！”
-沙格帕特答道：“愿平安亦降临于你！”
-希布利·巴加拉格道：“我早已听闻你的赫赫大名，多毛的奇人啊！凭安拉起誓（Wullahy）！我今日特来向眼前所见之奇观顶礼膜拜。”
-沙格帕特应道：“甚好！”
-希布利·巴加拉格接着道：“盛赞我的机敏吧！我今日方才踏入贵城，便将进城的第一刀剃头盛举奉献于你，荣耀的纷繁卷发啊！”
-闻听此言，沙格帕特面色一沉，粗声粗气道：“你的玩笑极其冒犯，陈腐不堪且缺乏神圣敬意，极不合时宜。”
-希布利·巴加拉格却高呼道：“绝非玩笑，裁剪凡人体面外袍之人！实乃万分真切的盛情。”
-沙格帕特的面孔顿时涨红如灌木丛中极红的浆果，怒喝道：“住口！休得胡言！否则定要激怒我的脾气，激怒那些生着不止两只眼睛的神灵。”
-然而希布利·巴加拉格依旧不依不饶，他连连眨眼，手舞足蹈，指着自己的头顶喊道：“善于度量尺寸之人啊，切莫坠入错误的圈套；我乃是一名理发师，在这座城里乃是世所罕见的奇人，正是设拉子的希布利·巴加拉格！须知我是波斯宫廷首席理发师、威名远扬的巴巴·穆斯塔法的亲侄儿。难道你心中不渴盼我的绝技吗？瞧！不出三刀（three sweeps），我便能还你一颗干干净净的光头，独独留下那根独一神发（the Identical）！我能辨认并保全它；休要惧怕我，莫要怀疑我精湛的技艺与通天的机巧。”
-听完希布利·巴加拉格这番话，沙格帕特的面孔瞬间如夜行旅人在荆棘丛中点燃的篝火般怒焰升腾，他浑身须发倒竖，胸膛剧烈起伏，宛如暴怒的猛兽逼近时密林草木猛烈晃动的骇人景象，气喘吁吁地厉声咆哮：“理发师！理发师！当真如此？岂有此理？竟敢冲着我来？理发师！你这爬虫！污秽之物！理发师！你这野狗！理发师？怎么？正当我即将问鼎世间最高无上荣耀之际？你这亵渎神圣的恶贼！妖孽！怎么？莫非是恶灵（afreets）心生嫉妒，特遣你来嘲弄我不成？”
-
-===Original===
-
-Thereupon he set up a cry for his wife, and that woman rushed to him from an inner room, and fell upon Shibli Bagarag, belabouring him.
-So, when she was weary of this, she said, “O light of my eyes! O golden crop and adorable man! what hath he done to thee?”
-Shagpat answered, “ ’Tis a barber! and he hath sworn to shave me, and leave me not save shorn!”
-Hardly had Shagpat spoken this, when she became limp with the hearing of it. Then Shibli Bagarag slunk from the shop; but without the crowd had increased, seeing an altercation, and as he took to his heels they followed him, and there was uproar in the streets of the city and in the air above them, as of raging genii, he like a started quarry doubling this way and that, and at the corners of streets and open places, speeding on till there was no breath in his body, the cry still after him that he had bearded Shagpat. At last they came up with him, and belaboured him each and all; it was a storm of thwacks that fell on the back of Shibli Bagarag. When they had wearied themselves in this fashion, they took him as had he been a stray bundle or a damaged bale, and hurled him from the gates of the city into the wilderness once more.
-Now, when he was alone, he staggered awhile and then flung himself to the earth, looking neither to the right nor to the left, nor above. All he could think was, “O accursed old woman!” and this he kept repeating to himself for solace; as the poet says:
-
-> “ ’Tis sure the special privilege of hate,
-
-To curse the authors of our evil state.”
-
-===Chinese===
-
-言罢，他扯开嗓子呼唤妻子，那妇人从内室疾步冲出，扑向希布利·巴加拉格劈头盖脸便是一顿痛打。
-打得精疲力竭之后，妇人方才喘着粗气问道：“我眸中的明灯啊！黄金般的须发、令人顶礼膜拜的夫君！这厮究竟对你干了什么大逆不道之事？”
-沙格帕特怒吼道：“他是理发师！他发誓要将我剃光，不剃尽绝不罢休！”
-妇人一听此言，吓得浑身瘫软如泥。希布利·巴加拉格趁机溜出店铺；然而门外的人群因见争吵早已越聚越多，见他拔腿狂奔，众人当即在后穷追不舍，城中大街小巷乃至半空之中皆响起了震天喧嚣，宛若群魔暴怒咆哮，他如被惊起的猎物般东躲西藏，在街角与开阔广场四处逃窜，狂奔至肺腑断气，身后依然回荡着他胆敢冒犯太岁沙格帕特的震天怒吼。暴民终于将他追上，群起围攻拳打脚踢；无数乱杖如暴风雨般倾泻在希布利·巴加拉格的后背之上。待打得手软尽兴之后，众人像对待丢弃的破包袱或破损的货包一般，将他一把扔出城门，再次摔落在大漠荒野之中。
-重归孤身一人的他踉跄了几步，随后一头栽倒在黄沙之上，不看左，不看右，亦不看苍穹。脑海中唯一剩下的念头便是：“该死的老婆子！”他翻来覆去反复咒骂着以此自慰，正如诗人所云：
-
-> “仇恨独具之特权，
-> 莫若咒骂祸之源。”
-
-===Original===
-
-As he was thus complaining, behold the very old woman before him! And she wheezed, and croaked, and coughed, and shook herself, and screwed her face into a pleasing pucker, and assumed womanish airs, and swayed herself, like as do the full moons of the harem when the eye of the master is upon them. Having made an end of these prettinesses, she said, in a tone of soft insinuation, “O youth, nephew of the barber, look upon me.”
-Shibli Bagarag knew her voice, and he would not look, thinking, “Oh, what a dreadful old woman is this! just calling on her name in detestation maketh her present to us.” So the old woman, seeing him resolute to shun her, leaned to him, and put one hand to her dress, and squatted beside him, and said, “O youth, thou hast been thwacked!”
-He groaned, lifting not his face, nor saying aught. Then said she, “Art thou truly in search of great things, O youth?”
-Still he groaned, answering no syllable. And she continued, “ ’Tis surely in sweet friendliness I ask. Art thou not a fair youth, one to entice a damsel to perfect friendliness?”
-Louder yet did he groan at her words, thinking, “A damsel, verily!” So the old woman said, “I wot thou art angry with me; but now look up, O nephew of the barber! no time for vexation. What says the poet?﻿—
-
-> “ ‘Cares the warrior for his wounds
-
-When the steed in battle bounds?’
-
-“Moreover:
-
-> “ ‘Let him who grasps the crown strip not for shame,
-
-Lest he expose what gain’d it blow and maim!’
-
-===Chinese===
-
-正当他如此悲愤埋怨之际，看哪，那个老妪竟赫然立在他眼前！只见她喘着粗气，哑声咳嗽，浑身颤巍巍抖动，把那张褶子脸挤出一抹自以为讨喜的媚笑，端起一副女儿家的娇态，扭动着腰肢，恰若后宫中承蒙主人眷顾顾盼生姿的绝色明月。待她摆完这番娇媚姿态，以极尽温柔娇嗔的嗓音说道：“少年啊，理发师的侄儿，瞧瞧我吧。”
-希布利·巴加拉格一听这嗓音便知是谁，根本不愿抬头，心想：“噢，这是何等阴魂不散的可怖老妪！单是在心底愤恨念及她的名号，她便立时现身眼前。”老妪见他决意不肯看她，便凑上前去，一手提了提衣角，蹲伏在他身旁，说道：“少年啊，你挨了痛打啦！”
-他痛苦呻吟着，头也不抬，一声不吭。老妪接着道：“少年啊，你当真是在求索旷世大业吗？”
-他依然唯有呻吟，半个字也不答。她继续道：“我好心好意相问。你难道不是个俊美少年，足以引得佳人萌生万般柔情吗？”
-听到这话，他呻吟得越发响亮，暗忖：“佳人，亏她说得出口！”老妪道：“我知道你正生我的气；但且抬起头来吧，理发师的侄儿！如今可不是赌气懊恼的时候。正如诗人所云：
-
-> ‘战马扬蹄战阵跃，
-> 勇士岂顾皮肉创？’
+> “The blush with which their folly they confess
 
-“况且古人亦云：
+Is the first prize of his supreme success.”
 
-> ‘凡欲夺冠登极者，莫因羞耻卸甲裳，
-> 恐将创伤残破躯，显露人前惹耻伤！’
+Even Bootlbac, the drum-beater, drummed in homage to him, and the four Kings were they that were loudest in their revilings of the spouse of Kadza, and most obsequious in praises of the Master. The King of the City was fain to propitiate his people by a voluntary resignation of his throne to Shibli Bagarag, and that King took well to heart the wisdom of the sage, when he says:
 
-===Original===
-
-“So be it with thee and thy thwacking, O foolish youth! Hide it from thyself, thou silly one! What! thou hast been thwacked, and refusest the fruit of it﻿—which is resoluteness, strength of mind, sternness in pursuit of the object!”
-Then she softened her tone to persuasiveness, saying, “ ’Twas written I should be the head of thy fortune, O Shibli Bagarag! and thou’lt be enviable among men by my aid, so look upon me, and (for I know thee famished) thou shalt presently be supplied with viands and bright wines and sweetmeats, delicacies to cheer thee.”
-Now, the promise of food and provision was powerful with Shibli Bagarag, and he looked up gloomily. And the old woman smiled archly at him, and wriggled in her seat like a dusty worm, and said, “Dost thou find me charming, thou fair youth?”
-He was nigh laughing in her face, but restrained himself to reply, “Thou art that thou art!”
-Said she, “Not so, but that I shall be.” Then she said, “O youth, pay me now a compliment!”
-Shibli Bagarag was at a loss what further to say to the old woman, for his heart cursed her for her persecutions, and ridiculed her for her vanities. At last he bethought himself of the saying of the poet, truly the offspring of fine wit, where he says:
-
-> “Expect no flatteries from me,
-
-While I am empty of good things;
-
-I’ll call thee fair, and I’ll agree
-
-Thou boldest Love in silken strings,
-
-When thou hast primed me from thy plenteous store!
-
-But, oh! till then a clod am I:
-
-No seed within to throw up flowers:
-
-All’s drouthy to the fountain dry:
-
-To empty stomachs Nature lowers:
-
-The lake was full where heaven look’d fair of yore!”
-
-===Chinese===
-
-“你挨的这顿乱杖亦是同理，愚笨的少年啊！休要将它挂在心头，痴顽之人！怎么！你挨了一顿皮肉痛打，难道竟要拒绝它结出的善果——那便是坚韧的心志、刚毅的魄力，以及誓达目的的决绝之勇！”
-随后她将语调放得极尽温存诱惑，劝道：“宿命早有注定，我将成为你飞黄腾达的引路源头，希布利·巴加拉格！得我相助，你必成为天下男儿钦羡的大英雄；所以抬起头来看看我吧，（我深知你已饥肠辘辘）我立刻便为你奉上美馔佳肴、清澈美酒与精美蜜饯，用各色美味抚慰你的饥肠。”
-美酒佳肴的许诺对希布利·巴加拉格而言具有无法抗拒的魔力，他神色阴郁地抬起了头。老妪朝他俏皮一笑，在地上扭动着身躯宛若一条满身泥尘的蚯蚓，娇声问道：“俊俏的少年郎，你觉得我可算迷人动人？”
-他险些当场笑出声来，但勉强按捺住自己答道：“你本是何模样，便是何模样！”
-她道：“非也，我乃是我未来之模样。”接着她又道：“少年啊，快赞美我两句吧！”
-希布利·巴加拉格一时语塞，不知该如何应对这老妪，皆因他心底既怨恨她的连番捉弄，又鄙夷她的自作多情与虚荣。终于，他忆起了诗人巧夺天工的传世名句，诗云：
-
-> “休指望我口吐逢迎，
-> 当我腹中空空如也；
-> 待你以丰盛珍馐填饱我肠，
-> 我自赞你貌若天仙，
-> 叹你以柔情丝绦执掌爱火！
-> 噢！在此之前我不过是一块顽石：
-> 体内并无破土绽花的生机；
-> 泉眼干涸之处万物焦渴：
-> 饥肠辘辘前大自然亦为之垂首：
-> 唯有蓄满春水之湖，昔日方倒映晴空万里！”
-
-===Original===
-
-So, when he had spoken that, the old woman laughed and exclaimed, “Thou art apt! it is well said! Surely I excuse thee till that time! Now listen! ’Tis written we work together, and I know it by divination. Have I not known thee wandering, and on thy way to this city of Shagpat, where thou’lt some day sit throned? Now I propose to thee this﻿—and ’tis an excellent proposal﻿—that I lead thee to great things, and make thee glorious, a sitter in high seats, Master of an Event?”
-Cried he, “A proposal honourable to thee, and pleasant in the ear.”
-She added, “Provided thou marry me in sweet marriage.”
-Thereat he stared on vacancy with a serious eye, and he could scarce credit her earnestness, but she repeated the same. So presently he thought, “This old hag appeareth deep in the fountain of events, and she will be a right arm to me in the mastering of one, a torch in darkness, seeing there is wisdom in her as well as wickedness. The thwackings?﻿—sad was their taste, but they’re in the road leading to greatness, and I cannot say she put me out of that road in putting me where they were. Her age?﻿—shall I complain of that when it is a sign she goeth shortly altogether?”
-As he was thus debating he regarded the old woman stealthily, and she was in agitation, so that her joints creaked like forest branches in a wind, and the puckers of her visage moved as do billows of the sea to and fro, and the anticipations of a fair young bride are not more eager than what was visible in the old woman. Wheedlingly she looked at him, and shaped her mouth like a bird’s bill to soften it; and she drew together her dress, to give herself the look of slimness, using all fascinations. He thought, “ ’Tis a wondrous old woman! Marriage would seem a thing of moment to her, yet is the profit with me, and I’ll agree to it.” So he said, “ ’Tis a pact between us, O old woman!”
-Now, the eyes of the old woman brightened when she heard him, and were as the eyes of a falcon that eyeth game, hungry with red fire, and she looked brisk with impatience, laughing a low laugh and saying, “O youth, I must claim of thee, as is usual in such cases, the kiss of contract.”
-So Shibli Bagarag was mindful of what is written,
+> “Power, on Illusion based, o’ertoppeth all;
 
-> “If thou wouldst take the great leap, be ready for the little jump,”
-
-===Chinese===
+The more disastrous is its certain fall!”
 
-听完这番诗句，老妪放声大笑高呼道：“你委实机敏！说得好极！在饱餐之前我权且宽宥你！如今且听好！冥冥中自有天数注定你我共谋大业，我凭占卜洞悉无遗。我岂会不知你正四处漂泊，正前往这座沙格帕特城，而有朝一日你将在此君临天下、端坐宝座？如今我向你提出这一提议——端的是绝妙之策——由我引你成就旷世伟业，教你荣光万丈，高居庙堂之巅，成为命定大事的主宰（Master of an Event）？”
-他高呼道：“这提议于你体面，于我听来亦极其悦耳。”
-她补充道：“前提是你须与我结为连理，共缔良缘。”
-听到这里，希布利·巴加拉格神色肃然，呆呆凝视着虚空，几乎不敢相信她是认真的，可老妪言之凿凿再次重申。不多时他暗忖：“这老太婆似乎深谙天机大势，若要降伏宿命，她定能成为我的左膀右臂，成为黑暗中的指路明灯，毕竟她既有机巧亦兼具智慧。至于挨的那两顿乱杖？——滋味固然凄惨，但这本就是通往伟业的必由之路，也不能全怪她将我引到了挨打之地。至于她的年岁？——她这把风烛残年的年纪，岂不正预示着她不久便要归天了吗，我又有何可抱怨的？”
-正当他心中反复盘算之际，他偷偷打量了老妪一眼，只见她激动得浑身发抖，关节如狂风中的枯木树枝般嘎吱作响，脸上的层层褶皱如海浪般此起彼伏，一个如花似玉的年轻新娘对大婚的期盼，也绝不会比这老妪流露出的狂热更为急切。她媚态横生凝望着他，噘起嘴唇如鸟喙般装出娇柔温存之态；紧紧收拢衣衫以显出身段的窈窕，用尽了百般风情。他暗想：“这真是一个奇绝的老婆子！成亲在她眼中似乎重如泰山，可得利的分明是我，我便应允了吧。”于是他道：“一言为定，老婆子！”
-听闻此言，老妪双眸顿时神采大放，宛若盯上猎物的猎鹰之眸，燃烧着贪婪的赤红欲火；她显得迫不及待、急切万分，低笑一声说道：“少年啊，按凡间常礼，我须向你讨要一记定亲之吻。”
-希布利·巴加拉格深知古训所言：
+Surely Shibli Bagarag returned the Sword to the Sons of Aklis, flashing it in midnight air, and they, with the others, did reverence to his achievement. They were now released from the toil of sharpening the Sword a half-cycle of years, to wander in delight on the fair surface of the flowery earth, breathing its roses, wooing its brides; for the mastery of an Event lasteth among men the space of one cycle of years, and after that a fresh Illusion springeth to befool mankind, and the Seven must expend the concluding half-cycle in preparing the edge of the Sword for a new mastery. As the poet declareth in his scorn:
 
-> “若欲纵身跨万丈，
-> 且须先做小跳跃，”
+> “Some doubt Eternity: from life begun,
 
-===Original===
+Has folly ceased within them, sire to son?
 
-and he stretched out his mouth to the forehead of the old woman. When he had done so, it was as though she had been illuminated, as when light is put in the hollow of a pumpkin. Then said she, “This is well! this is a fair beginning! Now look, for thy fortune will of a surety follow. Call me now sweet bride, and knocker at the threshold of hearts!”
-So Shibli Bagarag sighed, and called her this, and he said, “Forget not my condition, O old woman, and that I am nigh famished.”
-Upon that she nodded gravely, and arose and shook her garments together, and beckoned for Shibli Bagarag to follow her; and the two passed through the gates of the city, and held on together through divers streets and thoroughfares till they came before the doors of a palace with a pillared entrance; and the old woman passed through the doors of the palace as one familiar to them, and lo! they were in a lofty court, built all of marble, and in the middle of it a fountain playing, splashing silvery. Shibli Bagarag would have halted here to breathe the cool refreshingness of the air, but the old woman would not; and she hurried on even to the opening of a spacious hall, and in it slaves in circle round a raised seat, where sat one that was their lord, and it was the Chief Vizier of the King.
-Then the old woman turned round sharply to Shibli Bagarag, and said, “How of thy tackle, O my betrothed?”
-He answered, “The edge is keen, the hand ready.”
-Then said she, “ ’Tis well.”
-So the old woman put her two hands on the shoulders of Shibli Bagarag, saying, “Make thy reverence to him on the raised seat; have faith in thy tackle and in me. Renounce not either, whatsoever ensueth. Be not abashed, O my bridegroom to be!”
-Thereupon she thrust him in; and Shibli Bagarag was abashed, and played foolishly with his fingers, knowing not what to do. So when the Chief Vizier saw him he cried out, “Who art thou, and what wantest thou?”
-Now, the back of Shibli Bagarag tingled when he heard the Vizier’s voice, and he said, “I am, O man of exalted condition, he whom men know as Shibli Bagarag, nephew to Baba Mustapha, the renowned of Shiraz; myself barber likewise, proud of my art, prepared to exercise it.”
-Then said the Chief Vizier, “This even to our faces! Wonderful is the audacity of impudence! Know, O nephew of the barber, thou art among them that honour not thy art.
+So, ever fresh Illusions will arise
 
-===Chinese===
+And lord creation, until men are wise.”
 
-于是他凑过嘴去，在老妪的额头上吻了一记。就在他吻下的一刹那，老妪周身仿佛被点亮了一般，宛如在掏空的南瓜腹中点燃了一盏明灯。接着她喜道：“甚好！这当真是绝妙的开端！且瞧着吧，你的大运必将接踵而至。如今且尊称我一声娇俏的新娘、扣响心扉之人吧！”
-希布利·巴加拉格不由长叹一声，依言如此称呼了她，随后道：“老婆子，可切莫忘了我的处境，我如今可是饿得前胸贴后背了。”
-老妪庄重地点了点头，翻身站起，抖了抖身上的衣衫，向希布利·巴加拉格招手示意随她前行；二人穿过城门，并肩穿行过一条条纵横交错的街巷大道，直至来到一座立柱门楼的巍峨王府门前；老妪轻车熟路迈入王府大门，瞧啊！他们置身于一座全由纯白大理石筑起的巍峨庭院之中，庭院正中央的一座喷泉正喷涌着银花碎玉。希布利·巴加拉格本欲停下脚步深吸一口清凉宜人的空气，老妪却不容他停留；她一路催促疾行，径直来到一座宽敞大殿的门前，只见殿内奴仆成群，团团环侍在一座高台宝座周围，宝座上端坐着他们的主人，正是国王的首席宰相（Chief Vizier）。
-老妪猛然转过身来对着希布利·巴加拉格说道：“你的理发器械如今可还趁手，我的未婚夫？”
-他答道：“锋刃极其锋利，双手早已备好。”
-她道：“甚好。”
-老妪将双手搭在希布利·巴加拉格的肩头，叮嘱道：“向高台上的大人行礼；坚信你的器械，坚信于我。无论接踵而至发生何事，绝不可放弃其中任何一样。切莫惊慌失措，我未来的夫君啊！”
-言罢，她猛力将他推入殿中；希布利·巴加拉格羞怯窘迫，两手局促不安地搓弄着手指，不知所措。首席宰相一见他，便厉声喝问：“你是何人，有何企图？”
-希布利·巴加拉格一听这声音，后背顿时火辣辣地发麻，他答道：“尊贵的大人，在下便是人称希布利·巴加拉格之人，乃是设拉子大名鼎鼎的巴巴·穆斯塔法的侄儿；我自己亦是一名理发师，深以为手艺自豪，时刻准备施展技艺。”
-首席宰相怒道：“竟敢当着本官的面口出狂言！当真狂妄嚣张至极！理发师的侄儿，可知你如今置身于视你的手艺如粪土之人面前。
+And he adds:
 
-===Original===
+> “That is a distant period; so prepare
 
-Is it not written, ‘For one thing thou shalt be crowned here, for that thing be thwacked there?’ So also it is written, ‘The tongue of the insolent one is a lash and a perpetual castigation to him.’ And it is written, O Shibli Bagarag, that I reap honour from thee, and there is no help but that thou be made an example of.”
-So the Chief Vizier uttered command, and Shibli Bagarag was ware of the power of five slaves upon him; and they seized him familiarly, and placed him in position, and made ready his clothing for the reception of fifty other thwacks with a thong, each several thwack coming down on him with a hiss, as it were a serpent, and with a smack, as it were the mouth of satisfaction; and the people assembled extolled the Chief Vizier, saying, “Well and valiantly done, O stay of the State! and suchlike to the accursed race of barbers.”
-Now, when they had passed before the Chief Vizier and departed, lo! he fell to laughing violently, so that his hair was agitated and was as a sand-cloud over him, and his countenance behind it was as the sun of the desert reflected ripplingly on the waters of a bubbling spring, for it had the aspect of merriness; and the Chief Vizier exclaimed, “O Shibli Bagarag, have I not made fair show?”
-And Shibli Bagarag said, “Excellent fair show, O mighty one!” Yet knew he not in what, but he was abject by reason of the thwacks.
-So the Vizier said, “Thou lookest lean, even as one to whom Fortune oweth a long debt. Tell me now of thy barbercraft: perchance thy gain will be great thereby?”
-And Shibli Bagarag answered, “My gain has been great, O eminent in rank, but of evil quality, and I am content not to increase it.” And he broke forth into lamentations, crying in excellent verse:﻿—
+To fight the false, O youths, and never spare!
 
-> “Why am I thus the sport of all﻿—
+For who would live in chronicles renowned
 
-A thing Fate knocketh like a ball
+Must combat folly, or as fool be crowned.”
 
-From point to point of evil chance,
+Now, for the Kings of Shiraz and of Gaf, Shibli Bagarag entertained them in honour; but the King of Oolb he disgraced and stripped of his robes, to invest Baba Mustapha in those royal emblems﻿—a punishment to the treachery of the King of Oolb, as is said by Aboo Eznol:
 
-Even as the sneer of Circumstance?
+> “When nations with opposing forces, rash,
 
-While thirsting for the highest fame,
+Shatter each other, thou that wouldst have stood
 
-I hunger like the lowest beast:
+Apart to profit by the monstrous feud,
 
-To be the first of men I aim
+Thou art the surest victim of the crash.
+> Take colours of whichever side thou wilt,
 
-And find myself the least.”
+And steadfastly thyself in battle range;
 
 ===Chinese===
-
-“经文上难道未曾写明：‘在此地教你加冕受尊之事，在彼处必教你饱尝乱杖鞭笞’？经书亦云：‘狂悖狂徒之长舌，乃其招致鞭挞笞楚之根由。’经文更曾注定，希布利·巴加拉格啊，我当从你身上获取功勋荣光，如今非拿你杀一儆百以儆效尤不可。”
-首席宰相一声令下，希布利·巴加拉格再度领教了五名奴仆（five slaves）的通天蛮力；他们熟门熟路将他一把按倒在地，剥开他的衣衫，准备让他再领教另外五十下皮鞭（fifty other thwacks with a thong）；每一鞭抽落下来皆带着毒蛇吐信般的凄厉呼啸，伴随着大功告成般的脆响；聚拢在大殿周遭的众人齐声盛赞首席宰相，高呼道：“大人打得好！真乃社稷砥柱！对待该死的理发师一脉就该如此严惩不贷。”
-待群仆在首席宰相御前退散离去之后，看哪！宰相突然放声狂笑起来，直笑得须发剧烈抖动，如一片沙尘暴将他笼罩，在狂乱须发后方的那张面孔，恰似映照在汩汩泉水倒影中的大漠旭日，洋溢着难以自禁的欢快；首席宰相高声喊道：“希布利·巴加拉格，我方才这出戏演得如何？”
-希布利·巴加拉格答道：“大人演得惟妙惟肖，威武非凡！”可他浑然不知妙在何处，只觉得挨了这顿痛打后整个人低贱到了尘埃里。
-宰相说道：“你瞧来面黄肌瘦，倒像个时运欠他一笔巨债的倒霉鬼。如今同我细细讲讲你的理发绝艺吧：兴许借此你能发一笔大财呢？”
-希布利·巴加拉格答道：“位高权重的大人啊，我得的‘进益’早已满坑满谷，只可惜全是皮肉受苦的晦气进益，我可不敢再多求半点了。”说罢他捶胸顿足，以绝妙的诗句悲叹道：
-
-> “我何以沦为万众笑柄——
-> 命运将我当球肆意踢打，
-> 在厄运深渊中滚落辗转，
-> 沦为世道讥诮的玩物？
-> 渴盼名扬天下之日，
-> 饥肠辘辘如低贱牲畜：
-> 志在问鼎人上之人，
-> 暮然回首身卑如泥。”
 
-===Original===
-
-Now, the Vizier delayed not when he heard this to have a fair supply set before Shibli Bagarag, and meats dressed in divers fashions, spiced, and coloured, and with herbs, and wines in golden goblets, and slaves in attendance. So Shibli Bagarag ate and drank, and presently his soul arose from its prostration, and he cried, “*Wullahy!* the head cook of King Shamshureen could have worked no better as regards the restorative process.”
-Then said the Chief Vizier, “O Shibli Bagarag, where now is thy tackle?”
-And Shibli Bagarag winked and nodded and turned his head in the manner of the knowing ones, and he recited the verse:
+就这样，依循冥冥之中的前定，设拉子（Shiraz）的希布利·巴加拉格（Shibli Bagarag）终于剃光了舒伦之孙、舒尔皮之子、辛普尔之子沙格帕特（Shagpat）的毛发。
+史册记载，希布利·巴加拉格刚一勘定伟业，世人便在刹那间醒悟过来，看清了此前蒙蔽愚弄他们的究竟是何等虚妄幻想，正如诗人叹道：
 
-> “ ’Tis well that we are sometimes circumspect,
+> “众人承认自身愚昧时泛起的红晕，
 
-And hold ourselves in witless ways deterred:
+乃是他登峰造极之伟业的第一件奖赏。”
 
-One thwacking made me seriously reflect;
+连那击鼓人布特尔巴克（Bootlbac）亦击鼓向他顶礼致敬；而那四位国王更是不遗余力地厉声咒骂卡扎的夫君，对这位伟业之主阿谀奉承备至。城中之王为了平息万民民怨，只得甘愿退位，将王位拱手禅让于希布利·巴加拉格，那位君王切实将智者的明训铭记于心，正如智者所言：
 
-A *second* turned the cream of love to curd:
+> “奠基于虚妄之上的权柄，虽凌驾一切；
 
-Most surely that profession I reject
+其注定之倾覆，亦越发惨烈灭顶！”
 
-Before the fear of a prospective *third*.”
+希布利·巴加拉格委实将神剑在子夜的虚空中挥舞闪烁，归还给了阿克利斯众子（Sons of Aklis），他们同在场众人一道，向他的赫赫功业俯首致敬。自此，他们得以自磨砺神剑的苦役中解脱半个纪元之久，在繁花似锦的美丽大地上惬意漫游，呼吸玫瑰芬芳，迎娶尘世佳人；皆因凡人勘定一桩大业的效力仅能维系一个纪元，此后必将衍生出全新的虚妄幻想再度愚弄人类，而这七兄弟便必须在后半个纪元中倾尽心力重新磨砺神剑锋刃，以待下一度伟业降临。正如诗人饱含讥诮地宣称：
 
-So the Vizier said, “ ’Tis well, thou turnest verse neatly.” And he exclaimed extemporaneously:
+> “有人怀疑永恒：自生命肇始，
 
-> “If thou wouldst have thy achievement as high
+愚昧代代相传，何曾有一刻止息？
 
-As the wings of Ambition can fly:
+故而层出不穷之虚妄必将滋生，
 
-If thou the clear summit of hope wouldst attain,
+称霸造化乾坤，直至凡夫变得睿智。”
 
-And not have thy labour in vain;
+他又补充道：
 
-Be steadfast in that which impell’d, for the peace
+> “那是漫漫无期的岁月；故而青年啊，
 
-Of earth he who leaves must have trust:
+且做好与虚妄抗争之准备，决不可手软！
 
-He is safe while he soars, but when faith shall cease,
+凡欲在青史之中流芳百世者，
 
-Desponding he drops to the dust.”
+必与愚昧搏杀，否则终被冠以愚人之冕。”
 
-Then said he, “Fear no further thwacking, but honour and prosperity in the place of it. What says the poet?﻿—
+此时，对于设拉子与加夫（Gaf）的两位国王，希布利·巴加拉格以殊礼隆重款待；但对奥尔布国王，他则降旨革其王爵，剥除其锦袍冠冕，将这象征王权的华服赐予巴巴·穆斯塔法（Baba Mustapha）——以此严惩奥尔布国王的背信弃义，正如阿布·埃兹诺尔（Aboo Eznol）所咏：
 
-> “ ‘We faint, when for the fire
+> “当敌对万邦莽撞兴兵，
 
-There needs one spark;
+彼此撞击粉碎之际，你若妄图冷眼旁观，
 
-We droop, when our desire
+从中坐收滔天内讧之渔利，
 
-Is near its mark.’
-
-===Chinese===
+你必是这场崩塌中最确凿之祭品。
+> 无论你选择归附哪一方之旗帜，
 
-宰相闻听此言，毫不迟疑，立时命人备下一桌丰盛至极的筵席呈在希布利·巴加拉格面前，各色烹调考究的肉食，拌着香料、缀着鲜艳佐料与香草，金樽中注满了美酒，奴仆在侧侍奉。希布利·巴加拉格大快朵颐、痛饮美酒，不多时神魂便自颓丧中重新振作，他高呼道：“凭安拉起誓（Wullahy）！论起起死回生抚慰肚肠的手段，纵是沙姆舒林国王（King Shamshureen）的御厨总管亦莫过于此了。”
-首席宰相随即问道：“希布利·巴加拉格，你的理发器械如今安在？”
-希布利·巴加拉格连连眨眼点头，学着聪明人的模样摇晃着脑门，吟诵诗句道：
-
-> “世人偶怀审慎心，实乃明智之举，
-> 免教自身在愚妄歧途上越陷越深：
-> 一遭痛打教我闭门苦苦思过；
-> 二遭毒打将恩爱情分化作齑粉：
-> 面对恐将临头的第三遭痛打，
-> 我定当将这理发行当弃若敝屣。”
-
-宰相笑道：“好极，你的诗韵编排得颇为精巧。”随后他即兴赋诗道：
-
-> “若欲功成凌绝顶，
-> 齐肩雄心展翅飞；
-> 若欲登临希望峰，
-> 不教平生心血亏；
-> 当怀初心志莫移，
-> 弃绝安逸须信纯：
-> 展翅翱翔保平安，
-> 信念若熄堕红尘。”
-
-随后宰相道：“休要再惧怕任何皮鞭之苦，取而代之的必将是无上荣光与富贵。正如诗人所云：
-
-> ‘当烈火仅需一点火星，
-> 人往往心力交瘁；
-> 当宏愿已近在咫尺，
-> 人往往意兴阑珊。’
+皆当坚定不移投身于战阵之间；
 
 ===Original===
 
-“How near to it art thou, O Shibli Bagarag! Know, then, that among this people there is great reverence for the growing of hair, and he that is hairiest is honoured most, wherefore are barbers creatures of especial abhorrence, and of a surety flourish not. And so it is that I owe my station to the esteem I profess for the cultivation of hair, and to my persecution of the clippers of it. And in this kingdom is no one that beareth such a crop as I, saving one, a clothier, an accursed one!﻿—and may a blight fall upon him for his vanity and his affectation of solemn priestliness, and his lolling in his shopfront to be admired and marvelled at by the people. So this fellow I would disgrace and bring to scorn﻿—this Shagpat! for he is mine enemy, and the eye of the King my master is on him. Now I conceive thy assistance in this matter, Shibli Bagarag﻿—thou, a barber.”
-When Shibli Bagarag heard mention of Shagpat, and the desire for vengeance in the Vizier, he was as a new man, and he smelt the sweetness of his own revenge as a vulture smelleth the carrion from afar, and he said, “I am thy servant, thy slave, O Vizier!” Then smiled he as to his own soul, and he exclaimed, “On my head be it!”
-And it was to him as when sudden gusts of perfume from garden roses of the valley meet the traveller’s nostril on the hill that overlooketh the valley, filling him with ecstasy and newness of life, delicate visions. And he cried, “*Wullahy!* this is fair; this is well! I am he that was appointed to do thy work, O man in office! What says the poet?﻿—
+Yet, having taken, shouldst thou dare to change,
 
-> “ ‘The destined hand doth strike the fated blow:
+Suspicion hunts thee as a thing of guilt.”
 
-Surely the arrow’s fitted to the bow!’
+Baba Mustapha was pronounced Sovereign of Oolb, amid the acclamations of the guard encamped under the command of Ravaloke, without the walls.
+No less did Shibli Bagarag honour the benefactor of Noorna, making him chief of his armies; and he, with his own hand, bestowed on the good old warrior the dress of honour presented to him by the Seven Sons, charactered with all the mysteries of Aklis, a marvel lost to men in the failure to master the Illusion now dominating Earth.
+So, then, of all that had worshipped Shagpat, only Kadza clung to him, and she departed with him into the realms of Rabesqurat, who reigned there, divided against herself by the stroke of the Sword. The Queen is no longer mighty, for the widening of her power has weakened it, she being now the mistress of the single-thoughted, and them that follow one idea to the exclusion of a second. The failure in the unveiling of her last-cherished Illusion was in the succumbing frailty of him that undertook the task, the world and its wise men having come to the belief that in thwackings there was ignominy to the soul of man, and a tarnish on the lustre of heroes. On that score, hear the words of the poet, a vain protest:
 
-“And he says:
+> “Ye that nourish hopes of fame!
 
-> “ ‘The feathered seed for the wind delayeth,
+Ye who would be known in song!
 
-The wind above the garden swayeth,
+Ponder old history, and duly frame
 
-The garden of its burden knoweth,
+Your souls to meek acceptance of the thong.
+> Lo! of hundreds who aspire,
 
-The burden falleth, sinketh, soweth.’ ”
+Eighties perish-nineties tire!
 
-So the Vizier chuckled and nodded, saying, “Right, right! aptly spoken, O youth of favour! ’Tis even so, and there is wisdom in what is written:
+They who bear up, in spite of wrecks and wracks,
 
-> “ ‘Chance is a poor knave;
+Were season’d by celestial hail of thwacks.
+> Fortune in this mortal race
 
-Its own sad slave;
+Builds on thwackings for its base;
 
-Two meet that were to meet:
+Thus the All-Wise doth make a flail a staff,
 
-Life’s no cheat.’ ”
+And separates his heavenly corn from chaff.
+> Think ye, had he never known
 
-===Chinese===
+Noorna a belabouring crone,
 
-“你离那大业已是何其之近啊，希布利·巴加拉格！须知此地百姓对蓄发生长怀有极大的崇敬，谁的发量最盛，谁便得享至高尊崇，正因如此，理发师成了人见人嫌的厌物，绝无容身之地。而我之所以能官居宰相高位，全赖我对蓄发风尚的狂热推崇，以及对剪须剃发之流的残酷迫害。在这座王国之中，除却一人之外，再无人能蓄出如我这般繁茂的长发，那人乃是个布商，一个该死的恶棍！——愿天降灾祸严惩他的虚荣自负与伪装圣者的道貌岸然，以及整日仰卧在自家铺前诱引百姓顶礼膜拜的无耻行径。我定要让这厮身败名裂、沦为万人笑柄——那厮正是沙格帕特！他乃是我的宿敌，而我的主子国王如今已对他青眼有加。在这桩大事上，希布利·巴加拉格，我正需依仗你的鼎力相助——凭你理发师的身份。”
-希布利·巴加拉格一听提及沙格帕特之名，得知宰相复仇的宏愿，整个人顿时精神焕发宛若新生，他嗅到了属于自己复仇的甘美滋味，恰似秃鹫自千里之外嗅到了腐肉的腥甜，他说道：“在下愿效犬马之劳，全凭宰相大人差遣！”随后他心花怒放，暗自窃喜，高声宣告：“凡事皆包在我身上！”
-此时此刻，他只觉得仿佛旅人伫立在俯瞰山谷的高崖之上，山谷花园中突如其来的一阵玫瑰幽香扑鼻而来，令他神魂颠倒、重获新生，眼前浮现出无限美妙的幻象。他高呼道：“凭安拉起誓（Wullahy）！妙哉，善哉！我正是命中注定替大人成就伟业之人，当权的大人啊！正如诗人所言：
+Shibli Bagarag would have shaved Shagpat
 
-> ‘宿命之手必挥命定之击：
-> 离弦之箭早已搭上坚弓！’
+The unthwack’d lives in chronicle a rat!
+> ’Tis the thwacking in this den
 
-“诗人亦云：
+Maketh lions of true men!
 
-> ‘带羽之种静候清风起，
-> 狂风徐徐拂过花园际，
-> 花园明晓自身之所承，
-> 重负落定破土根芽生。’”
+So are we nerved to break the clinging mesh
 
-宰相咯咯轻笑连连点头，道：“不错，不错！讲得极妙，深得我心的青年啊！事实正是如此，古书所载自有一番大智慧：
+Which tames the noblest efforts of poor flesh.”
 
-> ‘机运本是可怜汉；
-> 自身悲苦为奴绊；
-> 注定相逢终聚首：
-> 人生绝无虚妄诞。’”
+Feshnavat became the Master’s Vizier, and Abarak remained at the right hand of Shibli Bagarag, his slave in great adventure. No other condition than bondage gave peace to Abarak. He was of the class enumerated by the sage:
 
-===Original===
+> “Who, with the strength of giants, are but tools,
 
-Upon that he cried, “First let us have with us the Eclipser of Reason, and take counsel with her, as is my custom.”
-Now, the Vizier made signal to a slave in attendance, and the slave departed from the hall, and the Vizier led Shibli Bagarag into a closer chamber, which had a smooth floor of inlaid silver and silken hangings, the windows looking forth on the gardens of the palace and its fountains and cool recesses of shade and temperate sweetness. While they sat there conversing in this metre and that, measuring quotations, lo! the old woman, the affianced of Shibli Bagarag﻿—and she sumptuously arrayed, in perfect queenliness, her head bound in a circlet of gems and gold, her figure lustrous with a full robe of flowing crimson silk; and she wore slippers embroidered with golden traceries, and round her waist a girdle flashing with jewels, so that to look on she was as a long falling water in the last bright slant of the sun. Her hair hung disarranged, and spread in a scattered fashion off her shoulders; and she was younger by many moons, her brow smooth where Shibli Bagarag had given the kiss of contract, her hand soft and white where he had taken it. Shibli Bagarag was smitten with astonishment at sight of her, and he thought, “Surely the aspect of this old woman would realise the story of Bhanavar the Beautiful; and it is a story marvellous to think of; yet how great is the likeness between Bhanavar and this old woman that groweth younger!”
-And he thought again, “What if the story of Bhanavar be a true one; this old woman such as she﻿—no other?”
-So, while he considered her, the Vizier exclaimed, “Is she not fair﻿—my daughter?”
-And the youth answered, “She is, O Vizier, that she is!”
-But the Vizier cried, “Nay, by Allah! she is that she will be.” And the Vizier said, “ ’Tis she that is my daughter; tell me thy thought of her, as thou thinkest it.”
-And Shibli Bagarag replied, “O Vizier, my thought of her is, she seemeth indeed as Bhanavar the Beautiful﻿—no other.”
-Then the Vizier and the Eclipser of Reason exclaimed together, “How of Bhanavar and her story, O youth? We listen!”
-So Shibli Bagarag leaned slightly on a cushion of a couch, and narrated as followeth.
+The weighty hands which serve selected fools.”
 
 ===Chinese===
-
-随后宰相高声唤道：“且让我们召来倾国倾城之女（the Eclipser of Reason），按我的惯例同她从长计议。”
-宰相向随侍的奴仆打了个手势，奴仆领命退下大殿，宰相引着希布利·巴加拉格步入一间更为幽静的内室，室内铺着嵌银的平滑地板，悬挂着道道丝帷，窗外正对着王府的园林、喷泉以及清凉怡人的林荫幽境。正当二人对坐畅谈、以各种诗韵切磋酬唱之际，看哪！希布利·巴加拉格订亲的老妪步入室中——她身披极其奢华的盛装，具足女王般的威仪，头上戴着金丝缠绕宝石的头冠，身着一袭泛着流光溢彩的猩红丝绸长袍；脚踏绣着金纹的绣履，腰间系着一条镶嵌各色闪烁宝石的玉带，望之恰若落日斜阳最后一抹余晖下倾泻而下的长长瀑布。她的秀发略显凌乱，随意披散在香肩两侧；整个人比先前年轻了许多岁月，希布利·巴加拉格落下定亲之吻的额头平滑无皱，他执过的手掌亦雪白娇嫩。希布利·巴加拉格目睹此景惊骇万分，暗想：“这老妪的模样真能印证绝代佳人巴纳瓦尔（Bhanavar the Beautiful）的传奇故事；回想起来那当真是一段匪夷所思的传说；可巴纳瓦尔与眼前这越活越年轻的老妇人何其相似！”
-他又暗忖：“倘若巴纳瓦尔的故事千真万确，眼前这老妪便是她本人，绝无二致呢？”
-正当他反复端详之际，宰相高声问道：“令媛生得美貌吗？”
-青年答道：“回禀大人，她本是何模样，便是何模样！”
-宰相却大笑道：“非也，指着安拉起誓！她乃是她未来之模样。”接着宰相道：“她便是在下的女儿；如实告知我你对她的评价。”
-希布利·巴加拉格答道：“大人，在下以为，她委实与绝代佳人巴纳瓦尔毫无二致。”
-宰相与倾国倾城之女异口同声惊呼道：“巴纳瓦尔与她的传奇究竟是何因由，少年啊？我们洗耳恭听！”
-于是希布利·巴加拉格斜倚在软榻的靠垫上，娓娓道来下文所述的传奇。
-
-## The Veiled Figure / 蒙面人
-===Original===
 
-Verily there was lightning in Aklis as Shibli Bagarag flashed the Sword over the clamouring beasts: the shape of the great palace stood forth vividly, and a wide illumination struck up the streams, and gilded the large hanging leaves, and drew the hills glimmeringly together, and scattered fires on the flat faces of the rocks. Then the seven youths said quickly, “Away! out of Aklis, O Master of the Event! from city to city of Earth this light is visible, and men will know that Fate is in travail, and an Event preparing for them, and Shagpat will be warned by the portent; wherefore lose not the happy point of time on which thy star is manifest.” And they cried again, “Away! out of Aklis!” with gestures of impatience, urging his departure.
-Then said he, “O youths, Sons of Aklis, it is written that gratitude is the poor man’s mine of wealth, and the rich man’s flower of beauty; and I have but that to give ye for all this aid and friendliness of yours.”
-But they exclaimed, “No aid or friendliness in Aklis! By the gall of the Roc! it is well for thee thou camest armed with potent spells, and hadst one to advise and inspirit thee, or thou wouldst have stayed here to people Aklis, and grazed in a strange shape.”
-Now, the seven waxed in impatience, and he laid their hands upon his head and moved from them with Abarak, to where in the dusk the elephant that had brought them stood. Then the elephant kneeled and took the twain upon his back, and bore them across the dark land to that reach of the river where the boat was moored in readiness. They entered the boat silently among its drapery of lotuses, and the Veiled Figure ferried them over the stream that rippled not with their motion. As they were crossing, desire to know that Veiled Figure counselled Shibli Bagarag evilly to draw the Sword again, and flash it, so that the veil became transparent. Then, when Abarak turned to him for the reason of the flashing of the Sword, he beheld the eyes of the youth fixed in horror, glaring as at sights beyond the tomb.
+然而一旦选定，你若胆敢反复横跳，
 
-===Chinese===
-
-委实如此，当希布利·巴加拉格（Shibli Bagarag）在那群喧嚣咆哮的禽兽头顶挥动宝剑之时，阿克利斯（Aklis）境内闪现出道道雷霆电光：巍峨的宏伟宫殿赫然耸立显形，大片光华掠过溪流，为低垂舒展的阔叶镀上一层金辉，令群山在幽微闪烁中聚拢相连，更将如火烈焰洒向一块块平整如砥的岩石。随即，那七名青年急促地喊道：“快走！速速离开阿克利斯，命定之人啊！这道光芒已照彻人间的座座城邑，世人皆已知晓命运正在孕育翻天巨变，大事将临；而沙格帕特（Shagpat）亦必被这异象所惊觉。因此万勿错失你命星显照的吉祥良机！”他们做出急不可耐的手势，一再催促他启程，齐声高呼：“快走！速速离开阿克利斯！”
-希布利·巴加拉格于是道：“阿克利斯之子（Sons of Aklis）啊，青年们，古训有云：感恩乃穷人的无尽宝藏，亦是富人的娇艳繁花；面对你们这般倾力相助与善意，在下唯有以这满腔感激相报。”
-不料他们却嚷道：“阿克利斯哪有什么相助与善意！凭大鹏鸟（Roc）的苦胆起誓！全仗着你来时身怀无上法咒，又有人从旁提点、为你振作精神，否则你早就留在这儿充实阿克利斯的人口，化作异类禽兽低头吃草去啦。”
-此时，这七人愈发显得焦躁不安。青年将他们的双手按在自己头上以示敬意，便同阿巴拉克（Abarak）一道离开他们，走向暮色中先前载他们前来的那头巨象驻足之处。巨象跪下身子，将二人驮在背上，载着他们穿过昏暗幽深的原野，直抵那段早已系泊着小舟的河湾。他们悄然步入掩映在垂垂莲花丛中的小舟，那位蒙面人（Veiled Figure）便摇橹摆渡，载着二人渡过那水面甚至不起一丝波澜的河流。行渡之际，急欲探究蒙面人真面目的念头诱使希布利·巴加拉格行了不义之举——他再度拔出宝剑，让剑刃金光一闪，那面纱瞬间化作半透明。正当阿巴拉克扭过头来想问明他为何让宝剑发光时，只见那青年的双眼满含惊骇、直勾勾凝固在前方，宛如窥见了幽冥坟冢之外的骇人景象。
+猜忌必如追捕罪徒般将你猎杀殆尽。”
 
-===Original===
+在城墙外由拉瓦洛克统领的安营卫队的一片欢呼声中，巴巴·穆斯塔法被正式拥立为奥尔布的君王。
+对于努尔娜的恩人，希布利·巴加拉格同样赐予隆重礼遇，拜他为天下兵马大元帅；并亲手将阿克利斯七兄弟赠予自己的荣宠华服披在老将身上，那华服上绣满了阿克利斯的一切神秘符文，此等神迹因世人未能勘破如今统驭大地的虚妄而早已失传于凡间。
+彼时，在所有曾顶礼膜拜沙格帕特的人群中，唯有卡扎依然对他不离不弃，她同他一道遁入了拉贝斯库拉特（Rabesqurat）的领地；那妖后在神剑的一击之下已然自我分裂，在幽冥之中称王。女王已不再神威赫赫，因其权势的漫延反倒削弱了力量，如今她不过是一心孤行之徒与执迷不悟一叶障目之辈的主宰。她最后珍藏的虚妄之相未能彻底揭开，全因领受使命之人的软弱屈服；世人与其智者业已认同，棒喝痛击乃是加诸凡人灵魂的奇耻大辱，是对英雄光环的玷污玷辱。关于这一点，且听听诗人徒劳的抗辩之词：
 
-He said nought, but as the boat’s-head whispered among the reeds and long flowers of the opposite marge, he took Shibli Bagarag by the shoulders and pushed him out of the boat, and leaped out likewise, leading him from the marge forcibly, hurrying him forward from it, he at the heels of the youth propelling him; and crying in out-of-breath voice at intervals, “What sight? what sight?” But the youth was powerless of speech, and when at last he opened his lips, the little man shrank from him, for he laughed as do the insane, a peal of laughter ended by gasps; then a louder peal, presently softer; then a peal that started all the echoes in Aklis. After awhile, as Abarak still cried in his ear, “What sight?” he looked at him with a large eye, saying querulously, “Is it written I shall be pushed by the shoulder through life? And is it in the pursuit of further thwackings?”
-Abarak heeded him not, crying still, “What sight?” and Shibli Bagarag lowered his tone, and jerked his body, pronouncing the name “Rabesqurat!” Then Abarak exclaimed, “ ’Tis as I weened. Oh, fool! to flash the Sword and peer through the veil! Truly, there be few wits will bear that sight!” On a sudden he cried, “No cure but one, and that a sleep in the bosom of the betrothed!”
-Thereupon he hurried the youth yet faster across the dark lawns of Aklis toward the passage of the Seventh Pillar, by which the twain had entered that kingdom. And Shibli Bagarag saw as in a dream the shattered door, shattered by the bar, remembering dimly as a thing distant in years the netting of the Queen, and Noorna chained upon the pillar; he remembered Shagpat even vacantly in his mind, as one sheaf of barley amid other sheaves of the bearded field, so was he overcome by the awfulness of that sight behind the veil of the Veiled Figure!
-As they advanced to the passage, he was aware of an impediment to its entrance, as it had been a wall of stone there; and seeing Abarak enter the passage without let, he kicked hard in front at the invisible obstruction, but there was no coming by. Abarak returned to him, and took his right arm, and raised the sleeve from his wrist, and lo, the two remaining hairs of Garraveen twisted round it in sapphire winds. Cried he, “Oh, the generosity of Gulrevaz! she has left these two hairs that he may accomplish swiftly the destiny marked for him!
+> “尔等心怀声名期冀之人！
 
-===Chinese===
+尔等欲在诗篇中流芳百世之辈！
 
-阿巴拉克一言不发，但当舟头轻柔滑过对岸的芦苇与修长花丛、发出窸窣细语时，他一把攥住希布利·巴加拉格的肩头，将他推出小舟，自己也跟着一跃上岸。他强拽着青年快步远离河岸，紧随在青年脚后推着他向前疾走，中途还上气不接下气地连连追问：“你见着什么了？到底见着什么了？”然而青年舌僵语塞，当他终于张开嘴唇时，矮小汉子却被吓得往后一缩——因为青年竟像疯子般狂笑起来，一阵阵笑声最后化为急促的喘息；紧接着是一阵更响亮的狂笑，旋即又转为轻微的抽泣冷笑；随即爆发出的一阵大笑更是震得整个阿克利斯回声四起。过了好一会儿，阿巴拉克仍在他耳边急声追问“你见着什么了？”，青年圆睁着一双空洞的大眼看着他，哀怨地嘟囔道：“难道命中注定我这一生都要被人推着肩膀往前走吗？难道还要接着去挨更多板子不成？”
-阿巴拉克根本不理会他的胡话，依旧连声逼问：“见着什么了？”希布利·巴加拉格这才压低声音，身子冷不丁抽搐了一下，吐出了一个名字：“拉贝斯库拉特（Rabesqurat）！”阿巴拉克顿时惊呼道：“果然不出我所料。噢，你这蠢材！竟敢挥剑照亮面纱去偷看！当真没几个凡人的神智受得住那等景象！”蓦地他又大叫道：“普天之下别无解法，唯有一途——那就是在他未婚妻的怀中沉沉睡上一觉！”
-说罢，他催促着青年以更快的脚步穿过阿克利斯昏暗的草坪，奔向第七根石柱（Seventh Pillar）的通道，二人当初正是由此进入这座王国的。希布利·巴加拉格恍若身在梦境，隐隐约约看见那扇被铁闩砸得粉碎的门户，恍如隔世般依稀记起女王被网罗擒获、努尔娜被锁在石柱上的往事；他脑海中甚至只能模模糊糊想起沙格帕特，就如同在长满麦芒的田野里想起其中某一捆大麦一般——那蒙面人面纱背后的骇人惨象，竟将他的心神彻底击垮震慑至此！
-行至通道跟前，希布利·巴加拉格察觉到入口处似有一道无形的屏障，坚硬宛如一堵石墙；眼见阿巴拉克畅通无阻地步入通道，他拼尽全力朝面前看不见的阻碍狠命踹去，却无论如何也跨不过去。阿巴拉克折返回来，抓起他的右手，将衣袖从手腕处向上挽起，看哪！加拉文（Garraveen）仅剩的两根马鬃正化作蓝宝石般的微风缠绕在他的腕间。阿巴拉克叫道：“噢，古尔雷瓦兹（Gulrevaz）当真仁慈慷慨！她留下这两根马鬃，好让他能迅速完成为他注定的天命！
+且深思往昔之史册，收敛心神，
 
-===Original===
+驯顺地领受这痛击之皮鞭。
+> 看哪！百名抱负远大之士，
 
-but now, since his gazing through that veil, he must part with them to get out of Aklis.” And he muttered, “His star is a strange one! one that leadeth him to fortune by the path of frowns! to greatness by the aid of thwackings! Truly the ways of Allah are wonderful!” Shibli Bagarag resisted him in nothing, and Abarak loosed the two bright hairs from his wrist, and those two hairs swelled and took glittering scales, and were sapphire snakes with wings of intense emerald; and they rose in the air spirally together, each over each, so that to see them one would fancy in the darkness a fountain of sapphire waters flashed with the sheen of emerald. When they had reached a height loftier than the topmost palace-towers of Aklis, they descended like javelins into the earth, and in a moment reappeared, in the shape of genii when they are charitably disposed to them they visit; not much above the mortal size, nor overbright, save for a certain fire in their eyes when they turned them; and they were clothed each from head to foot in an armour of sapphire plates shot with steely emerald. Surely the dragonfly that darteth all day in the blaze over pools is like what they were. Abarak bit his forefinger and said, “Who be ye, O sons of brilliance?”
-They answered, “Karavejis and Veejravoosh, slaves of the Sword.”
-Then he said, “Come with us now, O slaves of the Sword, and help us to the mountain of outer Aklis.”
-They answered, “O thou, there be but two means for us of quitting Aklis: on the wrist of the Master, or down the blade of the Sword! and from the wrist of the Master we have been loosed, and no one of thy race can tie us to it again.”
-Abarak said, “How then shall the Master leave Aklis?”
-They answered, “By Allah in Aklis! he can carve a way whither he will with the Sword.”
-But Abarak cried, “O Karavejis and Veejravoosh! he hath peered through the veil of the Ferrying Figure.”
-Now, when they heard his words, the visages of the genii darkened, and they exclaimed sorrowfully, “Serve we such a one?”
-And they looked at Shibli Bagarag a look of anger, so that he, whose wits were in past occurrences, imagined them his enemy and the foe of Noorna split in two, crying, “How? Is Karaz a couple? and do I multiply him with strokes of the Sword?”
+八十人半途丧命，九十人困顿厌倦！
 
-===Chinese===
+凡能历经摧折溃败而坚韧挺拔者，
 
-可如今，正因他窥探了那道面纱，他只得割舍这两根马鬃才能脱身离开阿克利斯。”阿巴拉克喃喃自语道：“他的命星委实古怪离奇！竟是一颗引着他穿过重重白眼与冷遇迈向亨通、借助万般鞭笞杖责成就伟业的命星！安拉的造化真乃神妙莫测！”希布利·巴加拉格浑然不知反抗，阿巴拉克便从他腕上解下了那两根闪烁的毫毛；只见那两根毫毛迎风胀大，生出磷光闪烁的鳞甲，化作生着浓翠欲滴翡翠羽翼的蓝宝石飞蛇。两条飞蛇彼此缠绕回旋着盘旋升空，一上一下，望之犹如在这无边黑夜中喷涌出一泓闪烁着翡翠光华的蓝宝石泉水。待升至比阿克利斯最高的宫殿塔楼还要高耸的虚空之中，它们如标枪般直插大地，转瞬间重现身形，化作神怪以仁善之心光临凡间时的模样；体型并不比凡人庞大多少，通身亦未耀眼夺目，唯有顾盼之间眼中掠过一缕灼热的烈火；二人自头至脚皆披挂着嵌有钢青翠绿光芒的蓝宝石鳞甲。整日在烈日下的水塘上方疾飞穿梭的蜻蜓，其光彩恰似他们此刻的身姿。阿巴拉克咬着食指问道：“你们是何方神圣，光芒之子啊？”
-二神怪应道：“乃是卡拉韦吉斯（Karavejis）与维吉拉武什（Veejravoosh），宝剑的奴仆。”
-阿巴拉克于是道：“宝剑的奴仆啊，如今且随我们走吧，助我们登上阿克利斯外围的崇山峻岭。”
-他们答道：“你这凡人，我们要想离开阿克利斯唯有两条途径：要么依附在主人的手腕上，要么顺着宝剑的剑刃飞遁！如今既已从主人的手腕上解脱，你所属的凡人之躯便再无人能将我们重新系回腕间。”
-阿巴拉克问道：“既然如此，主人该如何脱离阿克利斯？”
-他们回答：“凭阿克利斯之境的安拉起誓！他手握宝剑，自可随心所欲劈出一条坦途。”
-阿巴拉克却急呼道：“卡拉韦吉斯与维吉拉武什啊！他方才偷看了摆渡蒙面人的面纱之下！”
-听到这话，两位神怪的脸色骤然阴沉下来，满含悲戚地惊叹道：“难道我们要侍奉这等蠢物？”
-他们怒目瞪向希布利·巴加拉格，而神思仍沉溺于往昔记忆的希布利·巴加拉格，还以为眼前是自己与努尔娜的宿敌一分为二，不禁大声喊道：“怎么？难道卡拉兹（Karaz）变成了一对？莫非我用宝剑劈砍，反倒让他翻了倍不成？”
+皆经受过九天倾泻如雹的痛击洗礼。
+> 尘世竞逐之运势，
 
-===Original===
+皆以承受痛击为基石；
 
-Thereupon he drew the Sword from his girdle in wrath, flourishing it; and Karavejis and Veejravoosh felt the might of the Sword, and prostrated themselves to the ground at his feet. And Abarak said, “Arise, and bring us swiftly to the mountain of outer Aklis.”
-Then said they, “Seek a passage down yonder brook in the moonbeams; and it is the sole passage for him now.”
-Abarak went with them to the brook that was making watery music to itself between banks of splintered rock and over broad slabs of marble, bubbling here and there about the roots of large-leaved water-flowers, and catching the mirrored moon of Aklis in whirls, breaking it in lances. Then they waded into the water knee-deep, and the two genii seized hold of a great slab of marble in the middle of the water, and under was a hollow brimmed with the brook, that the brook partly filled and flowed over. Then the genii said to Abarak, “Plunge!” and they said the same to Shibli Bagarag. The swayer of the Sword replied, as it had been a simple occasion, a common matter, and a thing for the exercise of civility, “With pleasure and all willingness!” Thereupon he tightened his girth, and arrowing his two hands, flung up his heels and disappeared in the depths, Abarak following. Surely, those two went diving downward till it seemed to each there was no bottom in the depth, and they would not cease to feel the rushing of the water in their ears till the time anticipated by mortals.
+至智之主以此化连枷为支柱手杖，
 
-===Chinese===
+将神圣麦粒与秕糠去伪存真。
+> 设若他不曾相识
 
-说罢，他怒气冲冲地从腰带间拔出宝剑，在空中一阵挥舞；卡拉韦吉斯与维吉拉武什感受到宝剑的神威，当即匍匐倒地，跪拜在他脚前。阿巴拉克说道：“快快平身，速速领我们前往阿克利斯外围的山峰。”
-二神怪答道：“在月华笼罩的那道溪流深处寻一条通路吧；如今这乃是他脱身的唯一途径。”
-阿巴拉克随他们来到溪边；那溪水在崩裂嶙峋的岩壁之间、在宽阔平整的大理石板上方自顾自流淌奏鸣，在阔叶水花生长的根须周围咕嘟咕嘟泛起涟漪水泡，在旋涡中倒映出阿克利斯的一轮明月，又将月影撞碎成道道银白长矛。随后他们涉入深及膝弯的水中，两位神怪抓住水流中央的一块巨大大理石板，石板下方露出一处被溪水注满的深潭窟窿，溪水浸漫其间，向外汩汩流淌。两位神怪对阿巴拉克道：“跳下去！”又对希布利·巴加拉格说了同样的话。这位手握宝剑的掌剑之人却像是遇上了一桩寻常小事、一件只需恪守礼数即可的平淡过场，答道：“在下欣然从命，万分乐意！”说罢他扎紧腰带，双手并拢如箭镞向前探出，双足一蹬便没入幽潭深处，阿巴拉克亦紧随其后一跃而入。委实如此，二人径直朝幽深处潜潜沉落，直至在两人感觉中那深渊仿佛永无止境，耳畔水流奔腾咆哮之声直到凡人所预期的时辰也未曾停歇。
+那化作挥杖老妪的努尔娜，
 
-## The Well of Paravid / 帕拉维德之井
-===Original===
+希布利·巴加拉格岂能剃落沙格帕特之发？
 
-Now, there was haste in the movements of Noorna bin Noorka, and she arrayed herself and clutched Shibli Bagarag by the arm, and the twain departed from Feshnavat the Vizier, and came to the outside of the city, and lo! there was the genie by a well under a palm, and he standing in the shape of an ass, saddled. So they mounted him, and in a moment they were in the midst of the desert, and naught round them save the hot glimmer of the sands and the grey of the sky. Surely, the ass went at such a pace as never ass went before in this world, resting not by the rivulets, nor under the palms, nor beside the date-boughs; it was as if the ass scurried without motion of his legs, so swiftly went he. At last the desert gave signs of a border on the low line of the distance, and this grew rapidly higher as they advanced, revealing a country of hills and rocks, and at the base of these the ass rested.
-So Noorna said, “This desert that we have passed, O my betrothed, many are they that perish in it, and reach not the well; but give thanks to Allah that it is passed.”
-Then said she, “Dismount, and be wary of moving to the front or to the rear of this ass, and measure thy distance from the lash of his tail.”
-So Shibli Bagarag dismounted, and followed her up the hills and the rocks, through ravines and gorges of the rocks, and by tumbling torrents, among hanging woods, over perilous precipices, where no sun hath pierced, and the bones of travellers whiten in loneliness; and they continued mounting upward by winding paths, now closed in by coverts, now upon open heights having great views, and presently a mountain was disclosed to them, green at the sides high up it; and Noorna bin Noorka said to Shibli Bagarag, “Mount here, for the cunning of this ass can furnish him no excuse further for making thee food for the birds of prey.”
-So Shibli Bagarag mounted, and they ceased not to ascend the green slopes till the grass became scanty and darkness fell, and they were in a region of snow and cold. Then Noorna bin Noorka tethered the ass to a stump of a tree and breathed in his ear, and the ass became as a creature carved in stone; and she drew from her bosom two bags of silk, and blew in one and entered it, bidding Shibli Bagarag do likewise with the other bag; and he obeyed her, drawing it up to his neck, and the delightfulness of warmth came over him.
+未受棒喝痛击之辈在青史中不过如鼠窃苟活！
+> 正是这幽窟中之痛击，
 
-===Chinese===
+将凡夫凡骨淬炼为真正之雄狮！
 
-此时，努尔卡之子努尔娜（Noorna bin Noorka）行动甚为急促，她穿戴整齐，一把抓起希布利·巴加拉格（Shibli Bagarag）的手臂，二人辞别宰相费什纳瓦特（Feshnavat），径直来到城外。看哪！只见那神怪正立在一株棕榈树下的井旁，已化作一头备好了鞍鞯的毛驴。二人当即跨上驴背，转瞬间便已置身大漠深处，四顾茫茫，唯见灼热滚烫的茫茫沙浪与灰蒙蒙的苍穹。委实如此，那毛驴奔跑的步伐世间从未有哪头驴能及，遇溪流不歇，逢棕榈不停，过椰枣林亦不作逗留；它疾驰如飞，快得仿佛四蹄未动便已掠过千山万水。最终，极目远眺的地平线上显露出了荒漠的边际，随着二人不断前行，地平线急剧拔高，露出一片丘陵嶙峋、怪石林立的险境，毛驴便在山脚下停住了蹄步。
-努尔娜说道：“我订亲的夫君啊，我们方才穿越的这片荒漠，不知有多少人丧命其间、终未抵达灵井；但当感谢安拉，我们已安然度过。”
-接着她又嘱咐道：“下来吧，切记不可走到这头毛驴的前头或后头，须得同它抽打的尾巴保持距离。”
-希布利·巴加拉格便跳下驴背，尾随在她身后攀登丘陵怪石，穿行于道道石沟峡谷之间，掠过奔腾倾泻的激流，穿过悬岩绝壁上的丛林，越过险象环生的悬崖峭壁——那是日光从未照临之地，路倒旅人的白骨在孤寂中泛着森森白光。他们沿着蜿蜒的小径不断向上攀登，时而被密林遮蔽，时而踏上视野开阔的高岗；不久，一座半山腰郁郁葱葱的高山展现在眼前。努尔卡之子努尔娜对希布利·巴加拉格道：“在这里上驴吧，纵然这头驴再狡黠多诈，此地也再找不出借口将你抛下喂猛禽了。”
-希布利·巴加拉格于是重新上驴，他们沿着青翠的山坡不停向上攀行，直至草木渐趋稀疏，暮色四合，二人已置身于一片冰雪严寒之地。努尔卡之子努尔娜将毛驴拴在一截树桩上，对着驴耳轻轻吹了一口气，那驴登时化作一尊石雕般的死物；随后她从怀中取出两只丝袋，对着其中一只吹了口气便钻了进去，同时吩咐希布利·巴加拉格钻进另一只丝袋。青年依言照办，将丝袋一直拉到脖颈处，顿觉一股融融暖意通体舒泰。
+我等方得壮志豪情挣脱纠缠之罗网，
 
-===Original===
+那罗网曾令卑微肉躯之崇高壮举尽皆驯服。”
 
-Then said she, “Tomorrow, at noon, we shall reach near the summit of the mountain and the Well of Paravid, if my power last over this ass; and from that time thou wilt be on the high road to greatness, so fail not to remember what I have done for thee, and be not guilty of ingratitude when thy hand is the stronger.”
-He promised her, and they lay and slept. When he awoke the sun was half-risen, and he looked at Noorna bin Noorka in the silken bag, and she was yet in the peacefulness of pleasant dreams; but for the ass, surely his eyes rolled, and his head and fore legs were endued with life, while his latter half seemed of stone. And the youth called to Noorna bin Noorka, and pointed to her the strangeness of the condition of the ass. As she cast eyes on him she cried out, and rushed to him, and took him by the ears and blew up his nostrils, and the animal was quiet. Then she and Shibli Bagarag mounted him again, and she said to him, “It is well thou wert more vigilant than I, and that the sun rose not on this ass while I slept, or my enchantment would have thawed on him, and he would have ’scaped us.”
-She gave her heel to the ass, and the ass hung his tail in sullenness and drooped his head; and she laughed, crying, “Karaz, silly fellow! do thy work willingly, and take wisely thine outwitting.”
-She jeered him as they journeyed, and made the soul of Shibli Bagarag merry, so that he jerked in his seat upon the ass. Now, as they ascended the mountain they came to the opening of a cavern, and Noorna bin Noorka halted the ass, and said to Shibli Bagarag, “We part here, and I wait for thee in this place. Take this phial, and fill it with the waters of the well, after thy bath. The way is before thee﻿—speed on it.”
-He climbed the sides of the mountain, and was soon hidden in the clefts and beyond the perches of the vulture. She kept her eyes on the rocky point when he disappeared, awaiting his return; and the sun went over her head and sank on the yonside of the mountain, and it was by the beams of the moon that she beheld Shibli Bagarag dropping from the crags and ledges of rock, sliding and steadying himself downward till he reached her with the phial in his hand, filled; and he was radiant, as it were divine with freshness, so that Noorna, before she spoke welcome to him, was lost in contemplating the warm shine of his visage, calling to mind the poet’s words:
+费什纳瓦特官拜伟业之主的维齐尔（Vizier），阿巴拉克（Abarak）则始终随侍于希布利·巴加拉格右手身侧，做他历经惊涛骇浪的忠仆。除了为人驱策效劳，再无任何境遇能教阿巴拉克心安理得。他正属于智者所归纳的那类人：
 
-===Chinese===
+> “身负巨人神力者，终不过为他人之工具，
 
-随后她说道：“明日正午，只要我的法力还能镇得住这头蠢驴，我们便能抵达山巅附近的帕拉维德之井（Well of Paravid）；自那时起，你便踏上了通往显赫伟业的青云之路。因此切莫忘记我为你所付出的一切，日后当你权势在握、羽翼丰满之时，切不可忘恩负义。”
-希布利·巴加拉格向她郑重许诺，二人便躺下沉沉睡去。待他醒来之时，红日已升起半边，他瞧了瞧睡在丝袋中的努尔卡之子努尔娜，见她依旧沉浸在香甜安详的美梦之中；然而那头毛驴却骨碌碌转动着眼珠，脑袋与前蹄已恢复了生机，后半截身子却依然如石头般僵硬。青年急忙唤醒努尔卡之子努尔娜，指着毛驴的怪异模样给她看。她定睛一瞧，惊呼一声，猛扑上前一把揪住驴耳朵，对着它的两个鼻孔吹了一口气，那牲畜这才老实下来。随后她同希布利·巴加拉格重新跨上驴背，她对青年道：“多亏你比我警觉，日光未曾在我熟睡时全然照在这头驴身上，否则施在它身上的法术一旦解冻，它定会从我们手中溜之大吉。”
-她用脚跟踢了踢驴肚子，那毛驴怏怏不乐地耷拉着尾巴，垂下脑袋；努尔娜大笑着打趣道：“卡拉兹（Karaz），你这蠢汉！老老实实干活吧，既然斗智落了下风，就乖乖认栽服气吧。”
-一路上她不住地嘲弄奚落那驴，逗得希布利·巴加拉格心花怒放，在驴背上笑得前仰后合。当他们攀爬到半山腰时，来到了一处山洞入口，努尔卡之子努尔娜勒停毛驴，对希布利·巴加拉格道：“我们便在此分手，我在此处候你归来。带上这只晶瓶，待你在井中沐浴之后，将瓶中注满井水。前路已在脚下——速去速回吧。”
-青年攀上山岩，很快便隐没在崇山峻岭与兀鹰栖息的绝壁深处。努尔娜目不转睛地凝望着他消失的岩角，静候他的归期；烈日自她头顶掠过，缓缓沉入大山背面。直到月洒清辉之际，她才看见希布利·巴加拉格从悬崖峭壁上一级级攀援而下，一路滑降、借力稳住身形，手中握着注满井水的晶瓶回到了她面前；只见他容光焕发，通体透着一股宛若天人的清爽朝气，以至于努尔娜尚未开口道喜，便已痴痴沉醉在他脸上那抹温润动人的光华之中，心中不禁浮现出诗人的诗句：
+笨重巨掌，专为命定之愚人驱使差遣。”
 
 ===Original===
-
-> “The wealth of light in sun and moon,
-
-All nature’s wealth,
-
-Hath mortal beauty for a boon
-
-When match’d with health.”
 
-Then said she, “O Shibli Bagarag, ’tis achieved, this first of thy tasks; for mutely on the fresh red of thy mouth, my betrothed, speaketh the honey of persuasiveness, and the children of Aklis will not resist thee.” So she took the phial from him and led forth the ass, and the twain mounted the ass and descended the slopes of the mountain in moonlight; and Shibli Bagarag said, “Lo! I have marked wonders, and lived a life since our parting; and this well, ’tis a miracle to dip in it, and by it sit many maidens weeping and old men babbling, and youths that were idle youths striking bubbles from the surface of the water. The well is rounded with marble, and the sky is clear in it, cool in it, the whole Earth imaged therein.”
-Then Noorna said, “Hadst thou a difficulty in obtaining the waters of the well?”
-He answered, “Surely all was made smooth for me by thy aid. Now when I came to the well I marked not them by it, but plunged, and the depth of that well seemed to me the very depth of the Earth itself, so went I ever downward; and when I was near the bottom of the well I had forgotten life above, and lo! no sooner had I touched the bottom of the well when my head emerged from the surface: ’twas wondrous! But for a sign that touched the bottom of the well, see, O Noorna bin Noorka, the Jewel, the one of myriads that glitter at the bottom, and I plucked it for a gift to thee.”
-So Noorna took the Jewel from his hand that was torn and crimson, and she cried, “Thou fair youth, thou bleedest with the plucking of it, and it was written, no hand shall pluck a jewel at the bottom of that well without letting of blood. Even so it is! Worthy art thou, and I was not mistaken in thee.”
-At her words Shibli Bagarag burst forth into praises of her, and he sang:
+Now, this was how it was in the case of Baba Mustapha, and the four Kings, and Feshnavat, and Abarak, and Ravaloke, and Kadza, together with Shagpat; but, in the case of Noorna bin Noorka, surely she was withering from a sting of the scorpion shot against her bosom, but the Seven Sons of Aklis gave her a pass into Aklis on the wings of Koorookh, and Gulrevaz, the daughter of Aklis, tended her, she that was alone capable of restoring her, and counteracting the malice of the scorpion by the hand of purity. So Noorna prospered; but Shibli Bagarag drooped in uncertainty of her state, and was as a reaper in a field of harvest, around whom lie the yellow sheaves, and the brown beam of autumn on his head, the blaze of plenty; yet is he joyless and stands musing, for one is away who should be there, and without whom the goblet of Success giveth an unsweetened draught, and there is nothing pleasant in life, and the flower on the summit of achievement is blighted. At last, as he was listlessly dispensing justice in the Great Hall, seven days after the mastery of the Event, lo, Noorna, in air, borne by Gulrevaz, she fair and fresh in the revival of health and beauty, and the light of constant love. Of her entry into the Great Hall, to the embrace of her betrothed, the poet exclaims, picturing her in a rapture:
 
-> “What is my worthiness
+> “Her march is music, and my soul obeys
 
-Match’d with thy worth?
+Each motion, as a lute to cunning fingers
 
-Darkness and earthiness,
+I see the Earth throb for her as she sways
 
-Dust and dearth!
+Wavelike in air, and like a great flower lingers
 
-“O Noorna, thou art wise above women: great and glorious over them.”
-In this fashion the youth lauded her that was his betrothed, but she exclaimed, “Hush! or the jealousy of this ass will be aroused, and of a surety he’ll spill us.”
-Then he laughed and she laughed till the tail of Karaz trembled.
+Heavily over all, as loath to leave
 
-===Chinese===
-
-> “日月所赋万丈光，
-乾坤造化尽琳琅；
-凡人之美成至宝，
-更借康健耀韶华。”
-
-随后她说道：“希布利·巴加拉格啊，你的首桩重任大功告成；我订亲的夫君，如今在你鲜红饱满的双唇之上，默默流淌着令人折服的甘美口才，阿克利斯之子（children of Aklis）绝难抵御你的言辞。”说罢，她从青年手中接过晶瓶，牵过毛驴，二人跨上驴背，在皎洁的月色中顺着山坡向下行去。希布利·巴加拉格叹道：“看哪！自我们分手以来，我饱览奇观，仿佛重活了一世；那口井，跳入其中当真神妙无双——井旁坐着许多垂泪的少女和絮絮叨叨的老叟，还有游手好闲的青年正拍打着水面上的水泡玩耍。整座水井以大理石环砌而成，苍穹倒映其间，清澄明彻、清凉怡人，仿佛整个人间大地皆尽收其中。”
-努尔娜问道：“你取这井水可曾历经艰险？”
-他答道：“全仗你的庇佑，一切皆顺遂无比。方才我来到井边，并未多看井旁众人一眼，纵身便跃入水中；只觉那井水幽深宛如直通大地最深处，我便这般一直向下潜去；待接近井底时，我早已将尘世万物忘得一干二净。看哪！正当我触及井底的刹那，我的脑袋竟奇迹般浮出了水面——当真是不可思议！至于我曾潜及井底的明证，看哪，努尔卡之子努尔娜，这颗宝珠（Jewel）乃是井底千万颗闪烁宝珠中的一颗，我特意将它采来赠予你。”
-努尔娜从他那擦伤流血、通红的手掌中接过宝珠，惊呼道：“好一位俊朗青年，你为采这宝珠竟伤痕累累、鲜血淋漓；古书有云，若非流血挂彩，绝无凡人之手能采得井底宝珠。果不其然！你当真配得上这番作为，我果然没有看错你。”
-听闻此言，希布利·巴加拉格情不自禁对她大加赞美，放声高歌道：
-
-> “若比卿之尊与德，
-我身何足论轩昂？
-不过幽暗凡俗质，
-满目尘埃尽枯黄！
-
-“噢，努尔娜，你的智慧凌驾于众妇之上，尊荣显赫远胜群芳。”
-青年便是这般赞美自己的未婚妻，努尔娜却急忙喊道：“嘘！快住嘴！否则这头驴的妒火被激起来，准会把我们俩全掀翻在地不可。”
-听到这话，他不由得哈哈大笑，努尔娜也跟着笑了起来，直笑得卡拉兹的驴尾巴都跟着颤抖不已。
-
-## The Wiles of Rabesqurat / 拉贝斯库拉特的诡计
-===Original===
-
-Now, when Noorna bin Noorka had made an end of her narration, she folded her hands and was mute awhile; and to the ear of Shibli Bagarag it seemed as if a sweet instrument had on a sudden ceased luting. So, as he leaned, listening for her voice to recommence, she said quickly, “See yonder fire on the mountain’s height!”
-He looked and saw a great light on the summit of a lofty mountain before them.
-Then said she, “That is Aklis! and it is ablaze, knowing a visitant near. Tighten now the hairs of Garraveen about thy wrist; touch thy lips with the waters of Paravid; hold before thee the Lily, and make ready to enter the mountain. Lo, my betrothed, thou art in possession of the three means that melt opposition, and the fault is thine if thou fail.”
-He did as she directed; and they were taken on a tide and advanced rapidly to the mountain, so that the waters smacked and crackled beneath the shell, covering it with silver showering arches of glittering spray. Then the fair beams of the moon became obscured, and the twain reddened with the reflection of the fire, and the billows waxed like riotous flames; and presently the shell rose upon the peak of many waves swollen to one, and looking below, they saw in the scarlet abyss of waters at their feet a monstrous fish, with open jaws and one baleful eye; and the fish was lengthy as a caravan winding through the desert, and covered with fiery scales. Shibli Bagarag heard the voice of Noorna shriek affrightedly, “Karaz!” and as they were sliding on the down slope, she stood upright in the shell, pronouncing rapidly some words in magic; and the shell closed upon them both, pressing them together, and writing darkness on their very eyeballs. So, while they were thus, they felt themselves gulped in, and borne forward with terrible swiftness, they knew not where, like one that hath a dream of sinking; and outside the shell a rushing, gurgling noise, and a noise as of shouting multitudes, and muffled multitudes muttering complaints and yells and querulous cries, told them they were yet speeding through the body of the depths in the belly of the fish. Then there came a shock, and the shell was struck with light, and they were sensible of stillness without motion.
+What loves her so, and for her loss would grieve.
+> But oh, what other hand than heaven’s can paint
 
-===Chinese===
-
-此时，当努尔卡之子努尔娜（Noorna bin Noorka）讲完故事后，她双手交叠，静默了片刻；在希布利·巴加拉格（Shibli Bagarag）听来，这沉寂宛如一架甜美动人的乐器骤然停歇了弹奏。正当他侧耳倾听、盼着她的声音再度响起时，她忽然急促地说道：“瞧那山巅上的烈焰！”
-他抬眼望去，只见前方一座巍峨险峰的顶端正闪烁着一片耀眼的火光。
-努尔娜接着说道：“那便是阿克利斯（Aklis）！它察觉到有访客临近，故而烈焰腾空。现在快将加拉文（Garraveen）的马鬃在手腕上系紧；用帕拉维德（Paravid）的灵泉润泽双唇；将百合花横在身前，准备进入山中。看哪，我订亲的夫君，消除阻碍的三件至宝皆已为你所有，倘若失败，错便全在你自己了。”
-他依言照办；二人乘着汹涌的潮水疾速朝大山逼近，水浪拍打在巨贝下噼啪作响，泼洒下一道道银白晶莹的飞沫水拱，将贝壳笼罩其中。随后皎洁的月色渐趋隐没，二人被那漫天火光映得通红，波涛恰似狂乱的烈焰翻腾起伏；不消片刻，巨贝被多股交汇隆起的巨浪托举至浪尖。二人俯瞰脚下，只见赤红的水渊深处横卧着一头巨怪大鱼，巨口大张，生着一只凶光毕露的独眼；那大鱼长如蜿蜒穿过荒漠的驼队，通身覆满了烈火般的红鳞。希布利·巴加拉格听见努尔娜惊恐万分地尖叫一声：“卡拉兹（Karaz）！”正当贝壳顺着浪坡向下疾滑之际，她在贝壳中霍然挺立，口中疾速念动咒语；巨贝当即合拢，将二人紧紧挤压在一起，令眼前陷入一片漆黑。置身其中的二人只觉被巨怪一口吞下，以骇人的速度不知向前飞驰向何方，恍若凡人在梦魇中直坠深渊；贝壳外水流奔腾汹涌的汩汩声，以及宛如万众高呼呐喊、无数沉闷的声音嘈杂嘟囔、狂号与哀鸣，昭示着他们正穿过深邃无底的水渊，在鱼腹之中飞速疾驰。随后传来一声震天剧震，贝壳被一道亮光击中，他们顿觉天地止息，周遭一片死寂。
-
-===Original===
+Her eyes, and that black bow from which their lightning
 
-Then a blow on the shell shivered it to fragments, and they were blinded with seas of brilliancy on all sides from lamps and tapers and crystals, cornelians and gems of fiery lustre, liquid lights and flashing mirrors, and eyes of crowding damsels, bright ones. So, when they had risen, and could bear to gaze on the insufferable splendour, they saw sitting on a throne of coral and surrounded by slaves with scimitars, a fair Queen, with black eyes, kindlers of storms, torches in the tempest, and with floating tresses, crowned with a circlet of green-spiked precious stones and masses of crimson weed with flaps of pearl; and she was robed with a robe of amber, and had saffron sandals, loose silvery-silken trousers tied in at the ankle, the ankle white as silver; wonderful was the quivering of rays from the jewels upon her when she but moved a finger! Now, as they stood with their hands across their brows, she cried out, “O ye traversers of my sea! how is this, that I am made to thank Karaz for a sight of ye?”
-And Noorna bin Noorka answered, “Surely, O Queen Rabesqurat, the haven of our voyage was Aklis, and we feared delay, seeing the fire of the mountain ablaze with expectations of us.”
-Then the Queen cried angrily, “ ’Tis well thou hadst wit to close the shell, O Noorna, or there would have been delay indeed. Say, is not the road to Aklis through my palace? And it is the road thousands travel.”
-So Noorna bin Noorka said, “O Queen, this do they; but are they of them that reach Aklis?”
-And the Queen cried violently, purpling with passion, “This to me! when I helped ye to the plucking of the Lily?”
-Now, the Queen muttered an imprecation, and called the name “Abarak!” and lo, a door opened in one of the pillars of jasper leading from the throne, and there came forth a little man, humped, with legs like bows, and arms reaching to his feet; in his hand a net weighted with leaden weights. So the Queen levelled her finger at Noorna, and he spun the net above her head, and dropped it on her shoulder, and dragged her with him to the pillar. When Shibli Bagarag saw that, the world darkened to him, and he rushed upon Abarak; but Noorna called swiftly in his ear, “Wait! wait! Thou by thy spells art stronger than all here save Abarak. Be true! Remember the seventh pillar!” Then, with a spurn from the hand of Abarak, the youth fell back senseless at the feet of the Queen.
+Pierces afar! long lustrous eyes, that faint
 
-===Chinese===
+In languor, or with stormy passion brightening:
 
-随后，一记重击将贝壳击得粉碎，四面八方倾泻而来的万丈光华顿令他们双目难睁——那是无数明灯、巨烛、水晶、红玉髓、闪烁着炽热光泽的宝石、流动的水华灵光、流光溢彩的明镜，以及簇拥在侧的无数明眸少女的双眼所汇聚的光海。待二人站起身来、勉强能承受这耀眼逼人的辉煌时，只见一位端坐在珊瑚宝座上的美丽女王，四周环立着手持弯刀的奴仆。那女王生着一双漆黑如夜的眼眸，宛若点燃风暴的烈火、风暴中的熊熊火炬；秀发随风飘扬，头戴一顶饰有翠绿尖刺宝石与簇簇猩红海草、垂挂着片片珍珠的王冠；身披一袭琥珀色长袍，脚踩藏红花色凉鞋，宽松的银丝丝绸长裤在脚踝处收口，露出的脚踝雪白如银；她哪怕仅仅动一动手指，周身宝石便会颤动着折射出令人称奇的光芒。二人抬手遮眉抵御强光之际，女王高声喝道：“横渡我海域的闯入者啊！这究竟是怎么回事，竟叫我得托卡拉兹（Karaz）的福才能见着你们？”
-努尔卡之子努尔娜答道：“拉贝斯库拉特（Rabesqurat）女王啊，我们此行的泊港乃是阿克利斯，眼见山巅烈火熊熊期盼我们到来，我们唯恐耽搁行程。”
-女王怒不可遏地嚷道：“幸亏你还有点见识合拢了贝壳，努尔娜，否则你们休想前进一步。试问，通往阿克利斯的坦途难道不正是穿过我的宫殿吗？千万人走的正是这条路。”
-努尔卡之子努尔娜道：“女王陛下，世人固然皆走此路；可他们当中又有谁真正抵达了阿克利斯？”
-女王气得面色发紫，厉声喝道：“你竟敢这般同我说话！当初若非我相助，你们岂能采得这株百合花？”
-说罢，女王低声念了句咒骂，呼唤道：“阿巴拉克（Abarak）！”看哪！宝座旁一根碧玉石柱上的门户霍然敞开，从中走出一个驼背矮汉，生着一双罗圈腿，手臂长可垂及脚面；他手中握着一张缀有铅坠的罗网。女王将手指直指努尔娜，矮汉随即将罗网在努尔娜头顶旋转一周，兜头罩在她的香肩上，拖着她往石柱走去。希布利·巴加拉格见状眼前一黑，猛朝阿巴拉克扑去；努尔娜却急促地在他耳畔喊道：“等等！等等！凭你身上的法咒，除了阿巴拉克，在此处你比所有人都强大。守住心智！切记第七根石柱！”随着阿巴拉克随手一推，青年便仰面倒在女王脚下，不省人事。
+Within them world in world lights up from sleep,
 
-===Original===
+And gives a glimpse of the eternal deep.
+> Sigh round her, odorous winds; and, envious rose,
 
-Now, with the return of consciousness his hearing was bewitched with strange delicious melodies, the touch of stringed instruments, and others breathed into softly as by the breath of love, delicate, tender, alive with enamoured bashfulness. Surely, the soul that heard them dissolved like a sweet in the goblet, mingling with so much ecstasy of sound; and those melodies filling the white cave of the ear were even at once to drown the soul in delightfulness and buoy it with bliss, as a heavy-leaved flower is withered and refreshed by sun and dews. Surely, the youth ceased not to listen, and oblivion of cares and aught other in this life, save that hidden luting and piping, pillowed his drowsy head. At last there was a pause, and it seemed every maze of music had been wandered through. Opening his eyes hurriedly, as with the loss of the music his own breath had gone likewise, he beheld a garden golden with the light of lamps hung profusely from branches and twigs of trees by the glowing cheeks of fruits, apple and grape, pomegranate and quince; and he was reclining on a bank piled with purple cushions, his limbs clad in the richest figured silks, fringed like the ends of clouds round the sun, with amber fringes. He started up, striving to recall the confused memory of his adventures and what evil had befallen him, and he would have struggled with the vision of these glories, but it mastered him with the strength of a potent drug, so that the very name of his betrothed was forgotten by him, and he knew not whither he would, or the thing he wished for. Now, when he had risen from the soft green bank that was his couch, lo, at his feet a damsel weeping! So he lifted her by the hand, and she arose and looked at him, and began plaining of love and its tyrannies, softening him, already softened. Then said she, “What I suffer there is another, lovelier than I, suffering; thou the cause of it, O cruel youth!”
-He said, “How, O damsel? what of my cruelty? Surely, I know nothing of it.”
-But she exclaimed, “Ah, worse to feign forgetfulness!”
-Now, he was bewildered at the words of the damsel, and followed her leading till they entered a dell in the garden canopied with foliage, and beyond it a green rise, and on the rise a throne. So he looked earnestly, and beheld thereon Queen Rabesqurat, she sobbing, her dark hair pouring in streams from the crown of her head.
+So vainly envious, with such blushes gifted,
 
-===Chinese===
+Bow to her; die, strangled with jealous throes,
 
-待他重获意识之际，耳畔已被奇妙甜美的悠扬乐声所蛊惑，脸颊上拂过纤纤玉指的轻抚，鼻尖更嗅到了宛若信徒乐园中弥漫的馥郁芬芳。他睁眼一瞧，只见一座雅致柔美的殿堂，四壁垂挂着织金锦缎与繁花，地面如茵如毯，穹顶由绿树环抱成拱，枝桠间缀着点点华光，恍若朝露晶莹。眼前是一泓喷涌出甘泉的水景，水柱在升腾中闪烁着清辉，一轮艳阳穿透水柱透出明澈的光芒，宛若嵌在泉眼处的硕大金刚石。他定睛细看，只见泉水落入池中竟悄无声息；环侍周遭的成群妙龄少女皆不出一言，却各司其职，有的抚弄乐器，有的轻摇纨扇，有的手捧果篮，有的正在编织花环。她们将他团团簇拥在中央，其中一位少女款款上前道：“青年啊，你醒了？女王的心总算能踏实了。”
-希布利·巴加拉格问道：“哪位女王？”
-少女答道：“便是这座殿堂的女主人，拉贝斯库拉特女王。”
-一听到这个名字，他浑身战栗，翻身跃起欲夺路而逃，却寻不见任何门户或出口；少女们纷纷掩口失笑，道：“青年啊，你欲往何处去？此处乃所有跋涉者的归宿泊港；爱情正是对疲惫旅人最好的奖赏。”
-方才搭话的少女又道：“你已成了俘虏；却非刀兵之俘，乃是情之俘虏。”
-青年道：“放我出去吧，我身负重任，我订亲的未婚妻正苦苦等我。”
-少女笑道：“重任？是耕田犁地，还是淘金凿井？青年啊，此处黄金万两，各样珍宝取之不尽；况且女子何足挂齿，竟值得堂堂青年为她垂泪？”
-说罢她打了个手势，众少女齐声高歌，歌唱世间劳碌之虚妄，以及苦恋不可得之物的愚痴。希布利·巴加拉格被这歌声融化了心防，重新坐下身来，问道：“你们的女王究竟是何许人也？”
-少女答道：“她是沧海之奇迹，大地之欣悦，普天下男儿之所慕；可如今她却为你茶饭不思、容颜憔悴，比笼中之鸟、洞中弱草更为凄苦。随我来吧，青年啊，去瞧瞧她吧；她比我生得更为娇美，此刻正受尽煎熬；而这一切的罪魁祸首便是你，残忍的青年！”
-他困惑道：“少女啊，这从何说起？我何曾残忍？委实不知所犯何罪。”
-少女却娇嗔道：“哎，假装忘得一干二净，才真正叫人寒心！”
-希布利·巴加拉格被少女的话弄得晕头转向，只得随她前行。二人步入园中一片绿荫掩映的林间幽谷，幽谷尽头是一处青翠的坡岗，岗上赫然设有一座王座。他凝神细看，只见拉贝斯库拉特女王正端坐其上，抽泣不止，乌黑的长发如瀑布般从头顶倾泻而下。
+O Bulbul! when she sings with brow uplifted;
 
-===Original===
+Gather her, happy youth, and for thy gain
 
-Seeing him, she cleared her eyes, and advanced to meet him timidly and with hesitating steps; but he shrank from her, and the Queen shrieked with grief, crying, “Is there in this cold heart no relenting?”
-Then she said to him winningly, and in a low voice, “O youth, my husband, to whom I am a bride!”
-He marvelled, saying, “This is a game, for indeed I am no husband, neither have I a bride﻿ ﻿… yet have I confused memory of some betrothal﻿ ﻿…”
-Thereupon she cried, “Said I not so? and I the betrothed.”
-Still he exclaimed, “I cannot think it! *Wullahy*, it were a wonder!”
-So she said, “Consider how a poor youth of excellent proportions came to a flourishing Court before one, a widowed Queen, and she cast eyes of love on him, and gave him rule over her and all that was hers when he had achieved a task, and they were wedded. Oh, the bliss of it! Knit together with bond and a writing; and these were the dominions, I the Queen, woe’s me!﻿—thou the youth!”
-Now, he was roiled by the enchantments of the Queen, caught in the snare of her beguilings; and he let her lead him to a seat beside her on the throne, and sat there awhile in the midst of feastings, mazed, thinking, “What life have I lived before this, if the matter be as I behold?” thinking, “ ’Tis true I have had visions of a widowed queen, and I a poor youth that came to her court, and espoused her, sitting in the vacant seat beside her, ruling a realm; but it was a dream, a dream﻿—yet, wah! here is she, here am I, yonder my dominions!” Then he thought, “I will solve it!” So, on a sudden he said to her beside him, “O Queen, sovereign of hearts! enlighten me as to a perplexity.”
-She answered, “The voice of my lord is music in the ear of the bride.”
-Then said he, in the tone of one doubting realities, “O fair Queen, is there truly now such a one as Shagpat in the world?”
-She laughed at his speech and the puzzled appearance of his visage, replying, “Surely there liveth one, Shagpat by name in the world; strange is the history of him, his friends, and enemies; and it would bear recital.”
-Then he said, “And one, the daughter of a Vizier, Vizier to the King in the City of Shagpat?”
-Thereat, she shook her head, saying, “I know nought of that one.”
+Thank Him who could such loveliness ordain.”
 
 ===Chinese===
-
-女王一见他来，拭去泪水，迈着迟疑怯生生的碎步迎上前去；他却本能地往后一缩。女王顿时悲痛欲绝地尖叫道：“难道这颗冰冷的心肠当真没有一丝回转吗？”
-随后她以极尽温柔的低语向他诱哄道：“青年啊，我的夫君，我正是为你披上嫁衣的新娘啊！”
-他惊愕不已，说道：“这定是说笑，我分明不是谁的夫君，亦无新娘……可我脑海中隐约有些关于定亲的模糊记忆……”
-女王闻言欢呼道：“我岂非早说过了？那定亲之人便是我啊。”
-他依然连连摆手道：“这怎么可能！指着安拉起誓（Wullahy），这未免太匪夷所思了！”
-女王于是道：“你且细想，曾有一名英武不凡的落魄青年来到一座繁华昌盛的宫廷，面见一位孀居的女王；女王对他一见倾心，待他完成一项伟业后，便将自己与治下的江山尽数托付于他，二人结为秦晋之好。噢，那是何等无上的欢愉！彼此白纸黑字立下婚盟誓约；眼前这片疆土便是见证，哀家便是那女王，痛煞我也！——而你便是那青年！”
-此时此刻，他已被女王的巫蛊之术搅乱了心智，深陷在她那甜言蜜语的罗网之中；他任由女王牵着他的手，领他走上王座，并肩坐在她身侧。在周围盛大宴饮的喧闹声中，他神思恍惚地坐着，暗自思忖：“若眼前所见皆是实情，我先前过的究竟是何等人生？”又想：“我的确隐隐见过孀居女王的幻象，梦见自己身为落魄青年步入她的宫廷，迎娶了她，坐在她身旁空置的宝座上君临天下；但这不过是一场大梦，一场梦幻罢了——然而，哇！她真真切切在侧，我也在此，眼前便是我的江山！”随即他暗下决心：“我定要弄个水落石出！”于是，他冷不丁对身旁的女王说道：“女王啊，统御万众心灵的至尊！且为我解开心中一桩疑窦。”
-女王柔声答道：“我主的声音，在待嫁新娘耳中宛若仙乐。”
-青年带着几分恍惚怀疑的口吻问道：“美丽的女王啊，这世间当真有名叫沙格帕特（Shagpat）的那号人物吗？”
-女王被他的话以及那一脸茫然的模样逗乐了，吃吃笑道：“世间确有沙格帕特其人；关于他、他的友人与敌人的奇闻逸事委实古怪离奇，倒真值得讲上一讲。”
-青年又问：“那在沙格帕特城中侍奉国王的宰相，可有一位千金？”
-女王听罢摇了摇头，道：“那人我可从未听说过。”
-
-===Original===
-
-Now, Shibli Bagarag was mindful of his thwackings; and in this the wisdom of Noorna is manifest, that the sting of them yet chased away doubts of illusion regarding their having been, as the poet says,
 
-> “If thou wouldst fix remembrance﻿—*thwack!*
+巴巴·穆斯塔法、四位国王、费什纳瓦特、阿巴拉克、拉瓦洛克，以及卡扎同沙格帕特的境遇大抵如此；然而至于努尔卡之子努尔娜（Noorna bin Noorka），她委实因蝎子刺入胸膛的一记毒刺而日渐凋零；但阿克利斯七兄弟赐予她一张手谕，教她骑乘神鹰库鲁克（Koorookh）的双翼径直飞入阿克利斯，由阿克利斯之女古勒雷瓦兹（Gulrevaz）悉心照料——唯有她能以纯洁无瑕之手驱散蝎子的歹毒恶咒，教努尔娜起死回生。于是努尔娜渐趋康复；然而希布利·巴加拉格因不知她的生死安危而日渐形容憔悴，恰如丰收麦田里的刈麦农人，身旁虽堆满了金黄的麦捆，头顶沐浴着秋日金褐色的暖阳，放眼尽是充裕富足之光景；然而他却毫无欢颜，茫然伫立沉思，因本该陪伴身侧的挚爱此刻杳无音讯，若无有她相伴，纵饮成功的金樽亦毫无半点甘甜，尘世间再无任何赏心乐事，连荣登伟业巅峰的鲜花亦黯然失色。终于，在勘定伟业的第七日，正当他在大殿之上意兴阑珊地断狱理政之际，看哪！半空中由古勒雷瓦兹护持着一人翩然而至，那正是努尔娜，重获康健与绝世容颜的她容光焕发，闪耀着至死不渝的深情光华。忆及她步入大殿、投入未婚夫怀抱的那一幕，诗人不由在狂喜之中由衷赞颂道：
 
-’Tis that oblivion controls;
+> “她的步履即为仙乐，我的灵魂依从
 
-I care not if’t be on the back,
+她的一举一动，恰似琵琶依从抚弄之纤指。
 
-Or on the soles.”
+我见大地为她悸动，她在半空
 
-He thought, “Wah! yet feel I the thong, and the hiss of it as of the serpent in the descent, and the smack of it as the mouth of satisfaction in its contact with tender regions. This, *wullahy!* was no dream.” Nevertheless, he was ashamed to allude thereto before the Queen, and he said, “O my mistress, another question, one only! This Shagpat﻿—is he shaved?”
-She said, “Clean shorn!”
-Quoth he, astonished, grief-stricken, with drawn lips, “By which hand, chosen above men?”
-And she exclaimed, “O thou witty one that feignest not to know! *Wullahy!* by this hand of thine, O my lord and king, daring that it is; dexterous! surely so! And the shaving of Shagpat was the task achieved﻿—I the dower of it, and the rich reward.”
-Now, he was meshed yet deeper in the net of her subtleties, and by her calling him “lord and king”; and she gave a signal for fresh entertainments, exhausting the resources of her art, the mines of her wealth, to fascinate him. Ravishments of design and taste were on every side, and he was in the lap of abundance, beguiled by magic, caressed by beauty and a Queen. Marvel not that he was dazzled, and imagined himself already come to the great things foretold of him by the readers of planets and the casters of nativities in Shiraz. He assisted in beguiling himself, trusting wilfully to the two witnesses of things visible; as is declared by him of wise sayings:
+如波浪般摇曳生姿，宛若一朵硕大繁花
 
-> “There is in every wizard-net a hole,
+沉醉地流连在万物之上，似不忍离去
 
-So the entangler first must blind the soul.”
+那般深爱她、定会为她的离别而悲泣之生灵。
+> 然除却九天之造化，何人之手能描绘
 
-And it is again said by that same teacher:
+她的双眸，以及那射出万道雷霆的漆黑黛眉，
 
-> “Ye that the inner spirit’s sight would seal,
+穿透远方！流转修长的明眸，时而
 
-Nought credit but what outward orbs reveal.”
+在慵懒中微敛，时而在狂暴炽情中熠熠生辉：
 
-===Chinese===
-
-此时，希布利·巴加拉格依然对曾经挨过的顿顿板子刻骨铭心；在此正显出了努尔娜的先见之明——那皮开肉绽的灼痛驱散了一切关于板子是否真实的虚妄疑云，恰如诗人所云：
-
-> “若欲将记忆深镌——啪！
-唯有板子能克遗忘；
-任它落在脊梁背，
-或是抽在脚掌上。”
-
-他暗想：“哇！我至今仍能感受到那皮鞭抽打的力道，落下时宛如毒蛇吐信咝咝作响，抽在娇嫩皮肉上时发出心满意足的脆响。指着安拉起誓（wullahy），这绝非梦境。”然而，他在女王面前羞于提及此事，便道：“我的女主人啊，还有最后一个疑问，仅仅一问！那个沙格帕特——可曾被剃光了须发？”
-女王道：“剃得干干净净、光溜溜的！”
-希布利·巴加拉格惊骇交加、悲痛欲绝，嘴唇紧抿，颤声问道：“究竟是出自何方神圣之手，被万民选中的勇士？”
-女王娇呼道：“噢，你这聪颖之人，何必装作浑然不知！指着安拉起誓！正是出自你这只手啊，我的主上、我的君王，这只英勇不凡、神乎其技的巧手！而剃光沙格帕特的须发正是你完成的赫赫壮举——我便是你的嫁妆，亦是那份丰厚的犒赏。”
-这番话与一声声“主上与君王”的呼唤，令他更深地陷落在她那诡计编制的罗网之中；女王随即发出信号，吩咐呈上全新的歌舞宴乐，倾尽她的幻术造诣与无尽财宝来诱惑他。周围尽显巧夺天工的陈设与极尽奢华的品位，他沉浸在穷奢极欲的温柔乡中，受着幻术的蒙蔽，享受着绝色佳人与堂堂女王的温存抚爱。难怪他神魂颠倒，真以为自己已成就了当年设拉子（Shiraz）占星术士与推算生辰八字的相师所预言的辉煌大业。他甚至主动蒙蔽自己，偏执地全盘信赖眼见之物的两只肉眼；正如有智者格言所道：
+层层世界在她眸中从沉睡中苏醒，
 
-> “凡巫者罗网皆有漏，
-故惑人必先盲其心。”
+让人得窥永恒幽深之秘境。
+> 芳香的长风啊，且围绕她低吟；嫉恨的玫瑰啊，
 
-那位贤师又云：
+空自嫉恨，纵然生就这般红晕，
 
-> “尔若欲封灵台目，
-凡事莫若信肉瞳。”
+亦当向她俯首；扼腕于嫉妒的痛楚中枯萎吧，
 
-===Original===
-
-And the soul of Shibli Bagarag was blinded by Rabesqurat in the depths of the Enchanted Sea. She sang to him, luting deliriously; and he was intoxicated with the blissfulness of his fortune, and took a lute and sang to her love-verses in praise of her, rhyming his rapture. Then they handed the goblet to each other, and drank till they were on fire with the joy of things, and life blushed beauteousness. Surely, Rabesqurat was becoming forgetful of her arts through the strength of those draughts, till her eye marked the Lily by his side, which he grasped constantly, the bright flower, and she started and said, “One grant, O my King, my husband!”
-So he said courteously, “All grants are granted to the lovely, the fascinating; and their grief will be lack of aught to ask for?”
-Then said she, “O my husband, my King, I am jealous of that silly flower: laugh at my weakness, but fling it from thee.”
-Now, he was about to cast it from him, when a vanity possessed his mind, and he exclaimed, “See first the thing I will do, a wonder.”
-She cried, “No wonders, my life! I am sated with them.”
-And he said, “I am oblivious, O Queen, of how I came by this flower and this phial; but thou shalt hear a thing beyond the power of common magic, and see that I am something.”
-Now, she plucked at him to abstain from his action, but he held the phial to the flower. She signed imperiously to some slaves to stay his right wrist, and they seized on it; but not all of them together could withhold him from dropping a drop into the petals of the flower, and lo, the Lily spake, a voice from it like the voice of Noorna, saying, “Remember the Seventh Pillar.” Thereat, he lifted his eyes to his brows and frowned back memory to his aid, and the scene of Karaz, Rabesqurat, Abarak, and his betrothed was present to him. So perceiving that, the Queen delayed not while he grasped the phial to take in her hands some water from a basin near, and flung it over him, crying, “Oblivion!” And while his mind was straining to bring back images of what had happened, he fell forward once more at the feet of Rabesqurat, senseless as a stone falls; such was the force of her enchantments.
+夜莺啊！当她扬眉引吭高歌之时；
 
-===Chinese===
+拥她入怀吧，幸福的少年郎，为了这般荣宠，
 
-在这片魔海的深处，希布利·巴加拉格的神魂彻底被拉贝斯库拉特所蒙蔽。女王为他弹琴轻歌，琴音如痴如醉；他沉溺于这天降鸿福的狂喜之中，亦取过琵琶，为她弹唱起倾诉爱慕与赞颂的诗篇，将满腔狂热化作合辙押韵的妙句。随后二人互敬金樽，频频对饮，直至胸中燃起无尽欢愉，只觉天地万物皆泛着动人韶华。委实如此，在这醇浓烈酒的作用下，拉贝斯库拉特几乎将自己的幻术忘得一干二净，直到她目光瞥见青年身侧的那株百合花——他手中始终紧握着那朵晶莹璀璨的奇葩；女王霍然一惊，开口道：“应允我一件事吧，我的君王，我的夫君！”
-青年彬彬有礼地答道：“凡有所求，无不对绝色动人之人倾囊允准；佳人若有憾事，恐只在无可再求吧？”
-女王于是道：“我的夫君，我的君王，我竟嫉妒起这朵愚钝的花儿来了；你权当笑话我的软弱吧，快将它弃置一旁。”
-他正欲将花抛开，心头忽被一股虚荣所占据，高呼道：“且先瞧瞧我将显的神迹吧，那定是一桩奇观。”
-女王急忙喊道：“莫要弄什么奇观了，我的心肝！那些东西我早已看腻了。”
-他却道：“女王啊，我虽已记不清究竟是如何得到这朵奇花与这只晶瓶的；但你即将听闻一件远迈凡俗魔法的奇事，亦可得见我并非等闲之辈。”
-女王急忙伸手拉扯阻拦，但他早已将晶瓶凑向花瓣。女王威严地向奴仆打出手势，命他们按住青年的右手腕，仆人们蜂拥而上死死扣住他；然而众人合力也未能阻挡他将一滴灵泉滴入花瓣之中。看哪！百合花竟开口吐言，传出一个宛若努尔娜的声音道：“切记第七根石柱！”听到这话，他抬手揉着眉心，锁紧眉头拼命搜寻回忆，卡拉兹、拉贝斯库拉特、阿巴拉克以及他未婚妻的景象顿时浮现在眼前。女王见状不敢稍有延误，趁他仍握着晶瓶之际，立刻从身旁的金盆中捧起一掬清水朝他迎面泼去，高喝道：“忘却前尘！”正当他竭力拼凑往事残影之时，整个人再度面朝前扑倒在拉贝斯库拉特脚下，宛如坠石般失去知觉；女王的幻术法力竟强横如斯。
+当归谢那缔造如此绝代佳人之至尊主宰。”
 
 ===Original===
-
-Now, when he awoke the second time he was in the bosom of darkness, and the Lily gone from his hand; so he lifted the phial to make certain of that, and groped about till he came to what seemed an urn to the touch, and into this he dropped a drop, and asked for the Lily; and a voice said, “I caught a light from it in passing.” And he came in the darkness to a tree, and a bejewelled bank, and other urns, and swinging lamps without light, and a running water, and a grassy bank, and flowers, and a silver seat, sprinkling each; and they said all in answer to his question of the Lily, “I caught a light from it in passing.” At the last he stumbled upon the steps of a palace, and ascended them, endowing the steps with speech as he went, and they said, “The light of it went over us.” He groped at the porch of the palace, and gave the door a voice, and it opened on jasper hinges, shrieking, “The light of it went through me.” Then he entered a spacious hall, scattering drops, and voices exclaimed, “We glow with the light of it.” He passed, groping his way through other halls and dusk chambers, scattering drops, and as he advanced the voices increased in the fervour of their replies, saying sequently: “We blush with the light of it; We beam with the light of it; We burn with the light of it.” So, presently he found himself in a long low room, sombrely lit, roofed with crystals; and in a corner of the room, lo! a damsel on a couch of purple, she white as silver, spreading radiance. Of such lustrous beauty was she that beside her, the Princess Goorelka as Shibli Bagarag first beheld her, would have paled like a morning moon; even Noorna had waned as doth a flower in fierce heat; and the Queen of Enchantments was but the sun behind a sandstorm, in comparison with that effulgent damsel on the length of the purple couch. Well for him he wilt of the magic which floated through that palace; as is said,
 
-> “Tempted by extremes,
+Surely the Master of the Event advanced to her in the glory of a Sultan, and seated her beside him in majesty, and their contract of marriage was read aloud in the hall, and witnessed, and sealed: joyful was he! Then commenced that festival which lasted forty days, and is termed the Festival of the honours of hospitality to the Sons of Aldis, wherein the head-cook of the palace, Uruish, performed wonders in his science, and menaced the renown of Zrmack, the head-cook of King Shamshureen. Even so the confectioner, Dob, excelled himself in devices and inventions, and his genius urged him to depict in sugars and pastes the entire adventures of Shibli Bagarag in search of the Sword. Honour we Uruish and Dob! as the poet sayeth:
 
-The soul is most secure;
+> “Divide not this fraternal twain;
 
-Too vivid loveliness blinds with its beams,
+One are they, and one should forever remain:
 
-And eyes turned inward perceive the lure.”
+As to sweet close in fine music we look,
 
-===Chinese===
+So the Confectioner follows the Cook.”
 
-当他第二次苏醒时，已然身处一片无边暗夜之中，手中的百合花亦不翼而飞；他举起晶瓶确认灵水犹在，摸索着向前探路，触碰到了一个触感似瓮的器皿。他朝瓮中滴入一滴灵水，开口探询百合花的下落；一个声音应道：“它掠过时，曾分与我一缕微光。”他又在黑暗中摸索到一株树木、一道嵌满珠宝的堤岸、其他陶瓮、未点燃的吊灯、一泓流动的溪水、一片青草坡、从从繁花以及一座银色座椅，一一向它们泼洒灵水；面对他对百合花的询问，它们尽皆回答：“它掠过时，曾分与我一缕微光。”最后，他跌跌撞撞踏上了一座宫殿的石阶，一路拾级而上，沿途以灵水赋予石阶言语之能，石阶纷纷答道：“它的光辉曾自我们上方拂过。”他在宫殿门廊前摸索，赋门以语，碧玉门轴应声开启，尖声叫道：“它的光华曾穿我而过。”随后他步入一座宏阔殿堂，一路挥洒灵水，无数声音惊呼道：“因它之光，我们通体泛辉。”他摸索着穿过重重大殿与幽暗偏殿，不住洒下水滴；随着他的深入，回应之声愈发炽烈急切，接踵高呼：“因它之光，我们泛起红霞；因它之光，我们灿然生辉；因它之光，我们炽烈如焚。”不久，他发现自己来到了一间低矮幽长的内室，四下昏暗，顶棚镶嵌着水晶；在房间一角，看哪！一位少女正静卧在一张紫锦卧榻之上，肤白胜银，周身散发着莹莹光华。其姿容绝丽非凡，相形之下，当初希布利·巴加拉格初见时的古雷尔卡公主（Princess Goorelka）亦将逊色如晓月失辉；纵是努尔娜也会如烈日灼烤下的娇花般黯然失色；而那统御幻术的女王与这位倚卧在紫色长榻上的光彩照人的佳人相比，更不过是沙尘暴掩映下的昏黄残阳。所幸他深知这宫殿中四处流淌着蛊惑的魔法，正如古诗有云：
+And one of the Sons of Aklis, Zaragal, beholding this masterpiece of Dob, which was served to the guests in the Great Hall on the fortieth evening, was fair to exclaim in extemporaneous verse:
 
-> “若历极惑境，
-本心反自安；
-绝艳炽烈易盲目，
-内省自见诱与瞒。”
+> “Have I been wafted to a rise
 
-===Original===
+Of banquet spread in Paradise,
 
-Pulling down his turban hastily, he stepped on tiptoe to within arm’s reach of her, and, looking another way, inclined over her soft vermeil mouth the phial slowly till it brimmed the neck, and dropped a drop of Paravid between the bow of those sweet lips. Still not daring to gaze on her, he said then, “My question is of the Lily, the Lily of the Sea, and where is it, O marvel?”
-And he heard a voice answer in the tones of a silver bell, clear as a wind in strung wires, “Where I lie, lies the Lily, the Lily of the Sea; I with it, it with me.”
-Said he, “O breather of music, tell me how I may lay hand on the flower of beauty to bear it forth.”
-And he heard the voice, “An equal space betwixt my right side and my left, and from the shoulder one span and half a span downward.”
-Still without power to eye her, he measured the space and the spans, his hand beneath the coverlids of the couch, and at a spot of the bosom his hand sank in, and he felt a fluttering thing, fluttering like a frighted bird in the midst of the fire. And the voice said, “Quick, seize it, and draw it out, and tie it to my feet by the twines of red silk about it.”
-He seized it and drew it out, and it was a heart﻿—a heart of blood-streaming with crimson, palpitating. Tears flashed on his sight beholding it, and pity took the seat of fear, and he turned his eyes full on her, crying, “O sad fair thing! O creature of anguish! O painful beauty! Oh, what have I done to thee?”
-But she panted, and gasped short and shorter gasps, pointing with one finger to her feet. Then he took the warm living heart while it yet leapt and quivered and sobbed; and he held it with a trembling hand, and tied it by the red twines of silk about it to her feet, staining their whiteness. When that was done, his whole soul melted with pity and swelled with sorrow, and ere he could meet her eyes a swoon overcame him. Surely, when the world dawned to him a third time in those regions the damsel was no longer there, but in her place the Lily of Light. He thought, “It was a vision, that damsel! a terrible one; one to terrify and bewilder! a bitter sweetness! Oh, the heart, the heart!” Reflecting on the heart brought to his lids an overcharging of tears, and he wept violently awhile.
+Dower’d with consuming powers divine;﻿—
 
-===Chinese===
+That I, who have not fail’d to dine,
 
-他急忙拉低头巾遮掩双目，蹑手蹑脚走到她身侧一臂之距；他扭头望向一侧不敢正视，缓缓将晶瓶倾斜，待瓶颈注满，在佳人双唇之间滴落了一滴帕拉维德灵泉。他依旧不敢抬眼相看，问道：“我欲探寻那株百合，那株沧海百合究竟在何处，绝世奇景啊？”
-只听一个宛若银铃般清脆的声音答道，清澈如微风拂过琴弦：“我卧之处，即百合安息之所，那沧海百合便与我相伴相融。”
-青年道：“吐音如乐的仙子啊，请指引我如何方能取走这朵绝美之花，带它离开此处。”
-那声音道：“自我左右两端等距之处，自肩端向下量取一拃半的距离。”
-他仍不敢直视，手探入卧榻衾褥之下，依照丈量的尺寸摸寻，在心口对应之处陷落下去，触到了一团轻颤之物，宛若惊鸟在火海之中剧烈扑棱。那声音催促道：“快，将它取出来，用周遭缠绕的红丝系在我的双足之上。”
-他依言取出，那竟是一颗灵华涌动、通体殷红搏动的心脏——一颗流转着鲜红光晕、不住搏动的灵心。目睹此景，泪水模糊了他的双眼，怜惜之情压倒了惊恐，他蓦然转过头直视着她，悲呼道：“凄美哀伤的生灵啊！苦痛深重的造化！蒙受苦难的佳人！我究竟对你做了什么？”
-少女呼吸急促，喘息越来越短促微弱，只抬起一指指向自己的足尖。他以颤抖的双手捧着那颗犹在跳动震颤的温热灵心，依言用附着的红丝系在她的足端，给那双白皙如玉的双足染上了一抹红晕。待一切安置妥当，他的整个灵魂皆被悲悯与哀痛所融化；尚未及与她目光相交，一阵昏厥便袭上心头。委实如此，当他在这方天地第三次苏醒之际，那位少女已芳踪渺然，卧榻之上赫然伫立着那株流光溢彩的光明百合。他暗自思忖：“那位少女不过是一场幻象！一场令人惊恐迷惘的严酷幻象！苦涩之至的温存！噢，那颗心啊，那颗心！”一念及那颗灵心，热泪便夺眶而出，他痛哭流涕，良久方歇。
+And greatly,
 
-===Original===
+Fall thus upon the cater and wine
 
-Then was he warned by the thought of his betrothed to take the Lily and speed with it from the realms of Rabesqurat; and he stole along the halls of the palace, and by the plashing fountains, and across the magic courts, passing chambers of sleepers, fair dreamers, and through anterooms crowded with thick-lipped slaves. Lo, as he held the Lily to light him on, and the light of the Lily fell on them that were asleep, they paled and shrank, and were such as the death-chill maketh of us. So he called upon his head the protection of Allah, and went swifter, to chase from his limbs the shudder of awe; and there were some that slept not, but stared at him with fixed eyes, eyes frozen by the light of the Lily, and he shunned those, for they were like spectres, haunting spirits. After he had coursed the length of the palace, he came to a steep place outside it, a rock with steps cut in stairs, and up these he went till he came to a small door in the rock, and lying by it a bar; so he seized the bar and smote the door, and the door shivered, for on his right wrist were the hairs of Garraveen. Bending his body, he slipped through the opening, and behold, an orchard dropping blossoms and ripe golden fruits, streams flowing through it over sands, and brooks bounding above glittering gems, and long dewy grasses, profusion of scented flowers, shade and sweetness. So he let himself down to the ground, which was an easy leap from the aperture, and walked through the garden, holding the Lily behind him, for here it darkened all, and the glowing orchard was a desert by its light. Presently, his eye fell on a couch swinging between two almond trees, and advancing to it he beheld the black-eyed Queen gathered up, folded temptingly, like a swaying fruit; she with the gold circlet on her head, and she was fair as blossom of the almond in a breeze of the wafted rose-leaf. Sweetly was she gathered up, folded temptingly, and Shibli Bagarag refrained from using the Lily, thinking, “ ’Tis like the great things foretold of me, this having of Queens within the very grasp, swinging to and fro as if to taunt backwardness!” Then he thought, “ ’Tis an enchantress! I will yet try her.”
+Sedately?”
 
 ===Chinese===
 
-随后，对未婚妻的思念警醒了他，催促他带上百合花速速逃离拉贝斯库拉特的领地。他悄步穿行在座座大殿之间，掠过潺潺流淌的喷泉，越过一座座施了魔法的庭院，经过一个个沉睡者与美丽梦中人的寝殿，穿过挤满了厚唇奴仆的门厅。看哪！当他手持百合花照亮前路、百合的光辉照在沉睡之人身上时，那些人面色苍白蜷缩，宛如被死亡严寒所笼罩。青年祈求安拉降福护佑，加快脚步以驱散四肢的寒颤与敬畏；殿中还有一些未曾入睡的人，双目呆滞直勾勾盯着他，眼眸仿佛被百合之光所冻结；他避开这些目光，因他们形同鬼魅幽魂。走完宫殿全程后，他来到殿外一处险峻之地，那是一处凿有石阶的绝壁；他拾级而上，行至岩壁上一扇小门前，门旁倒悬着一根门闩。他一把抓起铁闩猛击小门，门扉应声粉碎，因他右手腕上正缠绕着加拉文的马鬃神力。他躬下身子，从缺口钻了过去，眼前豁然展现出一座果实累累的果园——落英缤纷，金黄熟果低垂，溪流潺潺流经平沙，泉水在璀璨宝石上方跳跃奔腾，幽草带露，芳花四溢，阴凉甘美。他纵身一跃轻巧落地，步入园中漫步，将百合花藏在身后，因百合之光在此地反会将一切笼罩在一片幽暗之中，令明丽的果园化为荒漠。忽然，他目光落在一张悬挂在两株扁桃树之间的秋千软榻上；走近一瞧，只见那位黑眸女王正侧卧榻上，姿态慵懒曼妙，宛如迎风轻摇的熟果；她头上戴着金冠，容颜清丽娇艳，恰似随风送来玫瑰幽香的扁桃花瓣。她这般轻柔侧卧，希布利·巴加拉格一时不忍动用百合花，暗想：“正如当年对我的预言那般，如今连堂堂女王亦近在咫尺、唾手可得，在此悠然摇荡仿佛嘲弄旁人的迟疑不决！”随即他又警惕起来：“她乃是蛊惑人心的妖女！我定要试她一试。”
+这位伟业之主委实以至尊苏丹（Sultan）的无上威仪迎上前去，引她并肩高坐王座，大殿中当众宣读了两人的婚书契约，在场众人共同见证并加盖玺印：他是何等欢欣雀跃！随后便拉开了长达整整四十天的盛大庆典序幕，此节庆被尊称为“款待阿克利斯众子之仪典”，宫廷主厨乌鲁伊什（Uruish）在这门手艺上大显神通，其精妙甚至威胁到了沙姆舒林国王（King Shamshureen）的御厨兹尔马克（Zrmack）的赫赫威名。同样，糕点师多卜（Dob）在各色精巧花样与独创奇构上更是超越前人，他的过人才智驱使他用糖霜与面点生动重现了希布利·巴加拉格寻觅神剑的全部历险奇遇。我们理当向乌鲁伊什与多卜致敬！正如诗人叹道：
 
-===Original===
+> “莫将这情同手足之二人割裂；
 
-So he made a motion of flourishing the Lily once or twice, but forbore, fascinated, for she had on her fair face the softness of sleep, her lips closed in dimples, and the wicked fire shut from beneath her lids. Mastering his mind, the youth at last held the Lily to her, and saw a sight to blacken the world and all bright things with its hideousness. Scarce had he time to thrust the Lily in his robes, when the Queen started up and clapped her hands, crying hurriedly, “Abarak! Abarak!” and the little man appeared in a moment at the door by which Shibli Bagarag had entered the orchard. So, she cried still, “Abarak!” and he moved toward her. Then she said, “How came this youth here, prying in my private walks, my bowers? Speak!”
-He answered, “By the aid of Garraveen only, O Queen! and there is no force resisteth the bar so wielded.”
-Rabesqurat looked under her brows at Shibli Bagarag and saw the horror on his face, and she cried out to Abarak in an agony, “Fetch me the mirror!” Then Abarak ran, and returned ere the Queen had drawn seven impatient breaths, and in one hand he bore a sack, in the other a tray: so he emptied the contents of the sack on the surface of the tray; surely they were human eyes! and the Queen flung aside her tresses, and stood over them. The youth saw her smile at them, and assume tender and taunting manners before them, and imperious manners, killing glances, till in each of the eyes there was a sparkle. Then she flung back her head as one that feedeth on a mighty triumph, exclaiming, “Yet am I Rabesqurat! wide is my sovereignty.” Sideways then she regarded Shibli Bagarag, and it seemed she was urging Abarak to do a deed beyond his powers, he frowning and pointing to the right wrist of the youth. So she clenched her hands an instant with that feeling which knocketh a nail in the coffin of a desire not dead, and controlled herself, and went to the youth, breaking into beams of beauty; and an enchanting sumptuousness breathed round her, so that in spite of himself he suffered her to take him by the hand and lead him from that orchard through the shivered door and into the palace and the hall of the jasper pillars. Strange thrills went up his arm from the touch of that Queen, and they were as little snakes twisting and darting up, biting poison-bites of irritating blissfulness.
+他们本为一体，理当万世长存：
 
-===Chinese===
+恰似妙乐终归于甜美收束，
 
-他虚晃着挥动了两下百合花，却又被她的容光所摄而停下手来——她娇美的脸上流露着酣睡的恬静，唇角笑靥微隐，平日那双眸子里的邪火尽被双睑所遮蔽。青年克制住心神，终将百合花对准了她；眼前浮现出的可怖真相，其丑陋凶顽足以令整个世间与所有明丽之物尽染漆黑。他刚来得及将百合花塞入长袍之中，女王便蓦然惊醒，拍手急呼：“阿巴拉克！阿巴拉克！”那矮汉转瞬间便出现在希布利·巴加拉格方才进入果园的门洞处。女王依旧连声唤着“阿巴拉克！”，矮汉快步上前。女王质问道：“这青年是如何来到此处的，竟敢窥探哀家的幽径闺阁？快说！”
-矮汉答道：“全仗加拉文的神力庇佑，女王陛下！受此神力加持的门闩无坚不摧。”
-拉贝斯库拉特蹙眉斜睨着希布利·巴加拉格，见他满面骇然，不由得痛楚万分地向阿巴拉克高喊：“快去把镜子取来！”阿巴拉克飞奔而去，不待女王喘过七口焦躁之气便已折返，一手拎着布袋，一手托着托盘；他将袋中之物尽数倒在托盘上，那分明是无数摄自凡人的明眸之影！女王拂开鬓边青丝，俯首凝视着它们。青年见她对着那些明眸巧笑嫣然，时而做出温存之态，时而语带挑衅，时而显出不可一世的威严与摄人心魄的顾盼，直至每一枚眸影中皆重新泛起微光。随后她仰头大笑，如获无上胜利般昂然高呼：“我终究还是拉贝斯库拉特！我的威权广大无边！”接着她侧目端详希布利·巴加拉格，似乎在催逼阿巴拉克做出超出其能力所及的险举，阿巴拉克却眉头紧锁，抬手指了指青年的右手腕。女王只得紧攥双拳，吞下那份宛如为未死执念钉下棺木般的愤懑，收敛神色，款步走向青年，周身再度绽放出万丈美艳的光彩；一股令人神魂颠倒的华贵之气弥漫在她周遭，以至于青年情不自禁任由她牵起自己的手，引着他走出果园，穿过那扇碎裂的石门，回到宫殿与那座立着碧玉石柱的大殿之中。女王的纤手轻抚带来一阵奇异步入臂膀的战栗，宛如无数灵蛇盘旋疾窜，咬下令人躁动沉沦的甜蜜剧毒。
+糕点师紧随大厨之后。”
 
-===Original===
+阿克利斯众子之一的扎拉加尔（Zaragal），在第四十日的盛宴之夜目睹了大殿上端呈给众宾客的这件多卜的绝世佳作，不由脱口而出即兴赋诗道：
 
-Now, the hall was spread for a feast, and it was hung with lamps of silver, strewn with great golden goblets, and viands, coloured meats, and ordered fruits on shining platters. Then said she to Shibli Bagarag, “O youth! there shall be no deceit, no guile between us. Thou art but my guest, I no bride to thee, so take the place of the guest beside me.”
-He took his seat beside her, Abarak standing by, and she helped the youth to this dish and that dish, from the serving of slaves, caressing him with flattering looks to starve aversion and nourish tender fellowship. And he was like one that slideth down a hill and can arrest his descent with a foot, yet faileth that free-will. When he had eaten and drunk with her, the Queen said, “O youth, no other than my guest! art thou not a prince in the country thou comest from?”
-In a moment the pride of the barber forsook him, and he equivocated, saying, “O Queen! there is among the stars somewhere, as was divined by the readers of planets, a crown hanging for me, and I search a point of Earth to intercept its fall.”
-She marked him beguiled by vanity, and put sweetmeats to his mouth, exclaiming, “Thy manners be those of a prince!” Then she sang to him of the loneliness of her life, and of one with whom she wished to share her state﻿—such as he. And at her signal came troops of damsels that stood in rings and luted sweetly on the same theme﻿—the Queen’s loneliness, her love. And he said to the Queen, “Is this so?”
-She answered, “Too truly so!”
-Now, he thought, “She shall at least speak the thing that is, if she look it not.” So he took the goblet, and contrived to drop a drop from the phial of Paravid therein without her observing him; and he handed her the goblet, she him; and they drank. Surely, the change that came over the Queen was an enchantment, and her eyes shot lustre, her tongue was loosed, and she laughed like one intoxicated, lolling in her seat, lost to majesty and the sway of her magic, crying, “O Abarak! Abarak! little man, long my slave and my tool; ugly little man! And O Shibli Bagarag! nephew of the barber! weak youth! small prince of the tackle! have I not nigh fascinated thee? And thou wilt forfeit those two silly eyes of thine to the sack. And, O Abarak, Abarak! little man, have I flattered thee? So fetter I the strong with my allurements! and I stay the arrow in its flight!
+> “莫非我已被清风引至
 
-===Chinese===
+天国之中铺陈的琼浆盛宴，
 
-此时，殿内已摆设好盛大的筵席，四壁悬着银灯，桌上罗列着巨大的金樽，以及发光的银盘盛装的各色佳肴、珍馐美味与整齐码放的鲜果。女王对希布利·巴加拉格道：“青年啊！你我之间毋庸再有虚情假意与欺瞒。你权当我的贵客，我也非你的新娘，且随我入座贵客之席吧。”
-希布利·巴加拉格坐在她身旁，阿巴拉克侍立一侧；女王亲手从奴仆端来的盘中为青年布菜添肴，频频送去温存奉承的顾盼，以消解他的戒心厌恶，培养脉脉温情。而他则宛如滑下山坡之人，本可用足尖止住下坠之势，却偏偏丧失了这份自主的决断。待青年同她酒足饭饱之后，女王开口道：“青年啊，哀家的贵客！在你本乡本土，你难道不是一位尊贵的王子吗？”
-霎时间，理发师那点可怜的自尊抛弃了他，他含糊其辞地托辞道：“女王陛下！据昔日占星相师所卜，在繁星深处正为我悬着一顶王冠，我如今正在凡间寻觅一处立足之地，好迎受它的降临。”
-女王察觉到他已为虚荣所迷，亲手将蜜饯送至他唇边，叹道：“你的举手投足尽显王家气度！”随后她为他低吟浅唱，倾诉自己孤寂的岁月，以及她渴望与之平分天下江山之人——正如他这般俊秀。随着女王令下，成群的妙龄少女环绕成圈，拨动琵琶，凄美地伴奏着同一主题——女王的孤寂，女王的爱意。希布利·巴加拉格向女王问道：“当真如此吗？”
-女王答道：“千真万确！”
-此时青年暗忖：“她纵使面上做戏，口中也必得吐露实情。”于是他端起金樽，趁女王不备，悄悄将帕拉维德晶瓶中的灵水往酒中滴入一滴；他将酒樽递给女王，女王亦递给他一樽，二人一饮而尽。委实如此，女王身上的变化宛若奇迹显现——她双目骤放异彩，舌头解了禁锢，像醉汉般放浪形骸地大笑起来，歪斜地瘫倒在宝座上，全然没了女王的尊严与操纵幻术的神通，尖声嚷道：“噢，阿巴拉克！阿巴拉克！你这矮小侏儒，长久以来做我的奴隶与鹰犬；丑陋的矮汉！还有你，希布利·巴加拉格！理发师的穷侄儿！软弱无能的愣头青！手握刀剪的小王子！我岂非差点便将你迷得神魂颠倒？你这两只愚蠢的招子早晚得落进布袋里做我的战利品。还有你，阿巴拉克，阿巴拉克！矮矬子，莫非你真以为我是在奉承你？我正是这般用万般风情困锁英雄好汉！截断离弦之箭！
+被赐予了神圣浩瀚之食量？——
 
-===Original===
+教我这顿顿珍馐不落、
 
-and I blunt the barb of high intents! Wah! I have drunk a potent stuff; I talk! *Wullahy!* I know there is a danger menacing Shagpat, and the eyes of all genii are fixed on him. And if he be shaved, what changes will follow! But ’tis in me to delude the barber, *wullahy!* and I will avert the calamity. I will save Shagpat!”
-While the Queen Rabesqurat prated in this wise with flushed face, Shibli Bagarag was smitten with the greatness of his task, and reproached his soul with neglect of it. And he thought, “I am powerful by spells as none before me have been, and ’twas by my weakness the Queen sought to tangle me. I will clasp the Seventh Pillar and make an end of it, by Allah and his Prophet (praised be the name!), and I will reach Aklis by a short path and shave Shagpat with the sword.”
-So he looked up, and Abarak was before him, the lifted nostrils of the little man wide with the flame of anger. And Abarak said, “O youth, regard me with the eyes of judgement! Now, is it not frightful to rate me little?﻿—an instigation of the evil one to repute me ugly?”
-The promptings of wisdom counselled Shibli Bagarag to say, “Frightful beyond contemplation, O Abarak! one to shame our species! Surely, there is a moon between thy legs, a pear upon thy shoulders, and the cock that croweth is no match for thee in measure.”
-Abarak cried, “We be aggrieved, we two! O youth, son of my uncle, I will give thee means of vengeance; give thou me means.”
-Shibli Bagarag felt scorn at the Queen, and her hollowness, and he said, “ ’Tis well; take this Lily and hold it to her.”
-Now, the Queen jeered Abarak, and as he approached her she shouted, “What! thou small of build! mite of creation! sour mixture! thou puppet of mine! thou! comest thou to seek a second kiss against the compact, knowing that I give not the well-favoured of mortals beyond one, a second.”
-Little delayed Abarak at this to put her to the test of the Lily, and he held the flower to her, and saw the sight, and staggered back like one stricken with a shaft. When he could get a breath he uttered such a howl that Rabesqurat in her drunkenness was fain to save her ears, and the hall echoed as with the bellows of a thousand beasts of the forest.
+大快朵颐之人，
 
-===Chinese===
+竟亦如此端肃沉稳地
 
-挫败鸿鹄之志的锐气！哇！我方才饮下的究竟是何等烈酒；竟叫我滔滔不绝！指着安拉起誓（Wullahy）！我知道一场浩劫正逼近沙格帕特，漫天神怪的目光皆聚焦在他身上。倘若他当真被剃光了须发，乾坤将迎来何等剧变！但我自有妙计戏弄这理发师，指着安拉起誓！我必能化解这场天倾之祸。我必保全沙格帕特！”
-正当拉贝斯库拉特女王这般满面通红、胡言乱语之际，希布利·巴加拉格猛然被自己身负的崇高使命所震醒，心中痛责自己对天职的懈怠。他暗忖：“我身负前无古人的无上法咒，女王不过是利用我的软弱来困锁我罢了。凭安拉与他的先知之名（赞美先知名号！），我定要抱紧第七根石柱做个了断，以捷径直抵阿克利斯，用神剑剃光沙格帕特。”
-他抬起头来，只见阿巴拉克正立在眼前，那矮汉鼻孔大张，喷吐着熊熊怒火。阿巴拉克道：“青年啊，凭你的良心审视我！说我身材矮小，岂非骇人听闻的污蔑？说我面目丑陋，岂非恶魔的挑唆中伤？”
-明哲保身的智慧促使希布利·巴加拉格附和道：“简直耸人听闻、不堪设想，阿巴拉克！这等诋毁当真令世人蒙羞！瞧瞧你，两腿之间宛如盘着一轮满月，双肩之上耸峙着秋梨般的雄姿，破晓啼鸣的雄鸡在气魄上亦绝难同你相提并论。”
-阿巴拉克高呼道：“我们同病相怜，同仇敌忾！堂弟啊，青年，我给你复仇的手段，你也给我复仇的法宝。”
-希布利·巴加拉格对女王的虚伪与空洞鄙夷至极，便道：“甚好；拿去这株百合花，朝她照去。”
-此时女王仍在嘲弄阿巴拉克，见他逼近，狂笑道：“怎么！你这短小精怪！天地间的蝼蚁！酸腐的杂碎！我的提线傀儡！你！莫非你想违背契约来求第二个香吻，难道不知我从不给俊俏凡人第二个吻吗？”
-阿巴拉克毫不迟疑，当即拿百合花照向她，真相骤然映入眼帘，他如中利箭般踉跄后退。待他缓过一口气来，爆发出的一声凄厉狂嚎震得醉醺醺的拉贝斯库拉特急忙捂住耳朵，整座大殿回荡着宛如林中上千头凶兽齐声咆哮的巨响。
+扑向佳肴与美酒？”
 
 ===Original===
 
-Then, to glut his revenge he ran for the sack, and emptied the contents of it, the Queen’s mirror, before her; and the sackful of eyes, they saw the sight, and sickened, rolling their whites. That done, Abarak gave Shibli Bagarag the bar of iron, and bade him smite the pillars, all save the seventh; and he smote them strengthily, crumbling them at a blow, and bringing down the great hall and its groves, and glasses and gems, lamps, traceries, devices, a heap of ruin, the seventh pillar alone standing. Then, while he pumped back breath into his body, Abarak said, “There’s no delaying in this place now, O youth! Say, halt thou spells for the entering of Aklis?”
-He answered, “Three!”
-Then said Abarak, “ ’Tis well! Surely now, if thou takest me in thy service, I’ll help thee to master the Event, and serve thee faithfully, requiring nought from thee save a sight of the Event, and ’tis I that myself missed one, wiled by Rabesqurat.”
-Quoth Shibli Bagarag, “Thou?”
-He answered, “No word of it now. Is’t agreed?”
-So Shibli Bagarag cried, “Even so.”
-Thereupon, the twain entered the pillar, leaving Rabesqurat prone, and the waves of the sea bounding toward her where she lay. Now, they descended and ascended flights of slippery steps, and sped together along murky passages, in which light never was, and under arches of caves with hanging crystals, groping and tumbling on hurriedly, till they came to an obstruction, and felt an iron door, frosty to the touch. Then Abarak said to Shibli Bagarag, “Smite!” And the youth lifted the bar to his right shoulder, and smote; and the door obeyed the blow, and discovered an opening into a strange dusky land, as it seemed a valley, on one side of which was a ragged copper sun setting low, large as a warrior’s battered shield, giving deep red lights to a brook that fell, and over a flat stream a red reflection, and to the sides of the hills a dark red glow. The sky was a brown colour; the earth a deeper brown, like the skins of tawny lions. Trees with reddened stems stood about the valley, scattered and in groups, showing between their leaves the cheeks of melancholy fruits swarthily tinged, and toward the centre of the valley a shining palace was visible, supported by massive columns of marble reddened by that copper sun. Shibli Bagarag was awed at the stillness that hung everywhere, and said to Abarak, “Where am I, O Abarak?
-
-===Chinese===
+So there was feasting in the hall, and in the City, and over Earth; great pledging the Sovereign of Barbers, who had mastered an Event, and become the benefactor of his craft and of his kind. ’Tis certain the race of the Bagarags endured for many centuries, and his seed were the rulers of men, and the seal of their empire stamped on mighty wax the Tackle of Barbers.
+Now, of the promise made by the Sons of Aklis to visit Shibli Bagarag before their compulsory return to the labour of the Sword, and recount to him the marvel of their antecedent adventures; and of the love and grief nourished in the souls of men by the beauty and sorrowful eyes of Gulrevaz, that was mined the Bleeding Lily, and of her engagement to tell her story, on condition of receiving the firstborn of Noorna to nurse for a season in Aklis; and of Shibli Bagarag’s restoration of towns and monuments destroyed by his battle with Karaz; and of the constancy of passion of Shibli Bagarag for Noorna, and his esteem for her sweetness, and his reverence for her wisdom; and of the glory of his reign, and of the Songs and Sentences of Noorna, and of his Laws for the protection and upholding of women, in honour of Noorna, concerning which the Sage has said:
 
-为了宣泄复仇的快意，阿巴拉克飞奔取来那只布袋，将充当女王明镜的袋中之物哗啦啦尽数倾倒在她面前；那满袋的眼眸之影在地面上骨碌碌滚落，每一枚眸影皆闪烁着微光，眨动闪耀着将女王团团围住。女王朝这枚眸影瞧去，又望向那一枚，在每一处倒影中见到的皆非她自以为的美貌，而是在百合花照耀下原形毕露的真身；她撕扯着秀发凄厉尖叫，通体枯萎缩瘪，佝偻蜡黄，像只青蛙般在殿堂里四处蹦跳，疯狂追逐着那些眸影，伸手将它们碾碎，连声尖叫道：“骗人的镜子！全都是骗人的镜子！”
-阿巴拉克一把拽住希布利·巴加拉格的衣襟，拉着他穿过碧玉石柱的大殿；他引着青年来到一扇门前，用铁闩撬开门户，将青年推了进去。待希布利·巴加拉格举目四顾，发现自己已置身于一片幽影弥漫的峡谷之中；峡谷上空悬着一轮古铜色的太阳，既无明辉亦无暖意，唯有一抹诡异红芒，恰似熔炉中烧红的紫铜。空气中弥漫着没药与香料的浓烈气息，稀疏成群的树木错落伫立，枝叶间隐现着色泽晦暗、泛着青铜黑晕的忧郁果实；在峡谷中央，一座巍然发光的宫殿清晰可辨，由数根被古铜艳阳映得通红的厚重巨型大理石柱所支撑。四下弥漫的死寂令希布利·巴加拉格肃然生畏，他向阿巴拉克问道：“我身在何处，阿巴拉克？
+> “Were men once clad in them, we should create
 
-===Original===
+A race not following, but commanding, fate”:
 
-the look of this place is fearful!”
-And the little man answered, “Where, but beneath the mountains in Aklis? *Wullahy!* I should know it, I that keep the passage of the seventh pillar!”
-Then the thought of his betrothed Noorna, and her beauty, and the words, “Remember the seventh pillar,” struck the heart of Shibli Bagarag, and he exclaimed passionately, “Is she in safety? Noorna, my companion, my betrothed, netted by thee, O Abarak!”
-Abarak answered sharply, “Speak not of betrothals in this place, or the sword of Aklis will move without a hand!”
-But Shibli Bagarag waxed the colour of the sun that was over them, and cried, “By Allah! I will smite thee with the bar, if thou swear not to her safety, and point not out to me where she now is.”
-Then said Abarak, “Thou wilt make a better use of the bar by lifting it to my shoulder, and poising it, and peering through it.”
-Shibli Bagarag lifted the bar to the shoulder of Abarak, and poised it, and peered through the length of it, and lo! there was a sea tossing in tumult, and one pillar standing erect in the midst of the sea; and on the pillar, above the washing waves, with hair blown back, and flapping raiment, pale but smiling still, Noorna, his betrothed!
-Now, when he saw her, he made a rush to the door of the passage; but Abarak blocked the way, crying, “Fool! a step backward in Aklis is death!”
-And when he had wrestled with him and reined him, Abarak said, “Haste to reach the Sword from the sons of Aklis, if thou wouldst save her.”
-He drew him to the brink of the stream, and whistled a parrot’s whistle; and Shibli Bagarag beheld a boat draped with drooping white lotuses that floated slowly toward them; and when it was near, he and Abarak entered it, and saw one, a veiled figure, sitting in the stern, who neither moved to them nor spake, but steered the boat to a certain point of land across the stream, where stood an elephant ready girt for travellers to mount him; and the elephant kneeled among the reeds as they approached, that they might mount him, and when they had each taken a seat, moved off, waving his trunk. Presently the elephant came to a halt, and went upon his knees again, and the two slid off his back, and were among black slaves that bowed to the ground before them, and led them to the shining gates of the palace in silence.
+—of all these records, and of the reign of Baba Mustapha in Oolb, surely the chronicles give them in fullness; and they that have searched say of them, there is matter therein for the amusement of generations.
 
 ===Chinese===
-
-这地方的景象委实骇人！”
-矮汉答道：“除了在阿克利斯群山之下，还能在何处？指着安拉起誓（Wullahy）！把守第七根石柱通道的我，岂能认错这地方！”
-一念及未婚妻努尔娜的倾国姿容，以及她那句“切记第七根石柱”的叮嘱，希布利·巴加拉格心中猛然一震，急切高呼道：“她可还安好？我的伴侣，我定亲的努尔娜，被你用网罗捉去的未婚妻，阿巴拉克！”
-阿巴拉克厉声喝道：“在此地休提定亲之事，否则阿克利斯神剑无手自飞！”
-希布利·巴加拉格的脸色变得同头顶的铜阳一般焦赤，怒喝道：“凭安拉起誓！倘若你不发誓保她周全、不指给我看她身在何方，我便用这铁闩打碎你的脑袋。”
-阿巴拉克于是道：“这铁闩若架在我肩头平衡妥当、借它向里窥探，倒能派上更好的用场。”
-希布利·巴加拉格依言将铁闩架在阿巴拉克肩头，端平放稳，顺着铁闩孔洞向前望去。看哪！只见一片汪洋怒涛翻滚，一根孤柱傲然挺立在狂澜之中；孤柱之上高悬于惊涛骇浪顶端的，青丝逆风飘飞，衣袂猎猎作响，面容虽显苍白却仍含笑伫立的，正是他的未婚妻努尔娜！
-一见此景，他发了疯般朝通道门扉扑去；阿巴拉克死死挡住去路，狂喊道：“蠢材！在阿克利斯后退半步便是自寻死路！”
-待好不容易将他按住拉回，阿巴拉克道：“若想救她，速去阿克利斯之子手中取剑。”
-他将青年引到溪流边，吹了一声鹦鹉口哨；希布利·巴加拉格望见一艘垂挂着朵朵白莲的小舟正缓缓向他们漂来；待小舟靠岸，他同阿巴拉克跨入舟中，只见船尾坐着一位蒙面人，既未起身相迎亦不置一词，只默默摇橹将小舟摆渡至对岸一处泊位。岸边伫立着一头备齐鞍鞯专候旅人骑乘的巨象；待二人走近，巨象在芦苇丛中屈膝跪下任由他们跨上象背；待二人坐稳，巨象甩动长鼻启程前行。未几，巨象停下脚步，再度屈膝跪倒，二人滑下象背，周围跪伏着一群向他们叩首至地的黑奴，黑奴们悄无声息地引导着他们走向宫殿那闪闪发光的巍峨大门。
-
-===Original===
 
-Now, on the first marble step of the palace there sat an old white-headed man dressed like a dervish, who held out at arm’s length a branch of gold with golden singing-birds between its leaves, saying, “This for the strongest of ye!”
-Abarak exclaimed, “I am that one”; and he held forth his hand for the branch.
-But Shibli Bagarag cried, “Nay, ’tis mine. *Wullahy*, what has not the strength of this hand overthrown?”
-Then the brows of Abarak twisted; his limbs twitched, and he bawled, “To the proof!” waking all the echoes of Aklis. Shibli Bagarag was tempted in his desire for the golden branch to lift the iron bar upon Abarak, when lo! the phial of Paravid fell from his vest, and he took it, and sprinkled a portion of the waters over the singing birds, and in a moment they burst into a sweet union of voices, singing, in the words of the poet:
+于是殿堂之中、城郭之内、大千世界之上皆沉浸在一片欢腾豪饮之中；众人争先恐后向这位理发师之至尊君王举杯祝酒，他勘定了一桩旷世伟业，成为了同袍行当与整个人类的无上恩主。可以断定，巴加拉格一脉绵延数个世纪之久，他的后嗣子孙皆为统御万民之君王，而他们帝国盖在庄严火漆上的御玺，赫然便是理发师的一整套家什行头。
+至于阿克利斯众子在被迫重返磨剑苦役之前立下誓言，定要前来拜访希布利·巴加拉格并向他讲述他们昔日种种惊心动魄之历险；至于号称“滴血百合”的古勒雷瓦兹那绝代容颜与哀婉双眸在世人灵魂深处所激荡起的爱恋与悲悯，以及她答应讲述自身故事的条件乃是须将努尔娜的长子抱至阿克利斯抚育一段时日；至于希布利·巴加拉格重建他在与卡拉兹交战中摧毁的城镇与名胜古迹；至于希布利·巴加拉格对努尔娜至死不渝的炽烈深情、对她温柔体贴的由衷珍视、对她深邃智慧的肃然起敬；以及他治下盛世的赫赫威光、努尔娜流传后世的歌谣与箴言，还有他为了尊崇努尔娜而颁布的保护与扶持妇女之法度，关于这些法度智者曾叹道：
 
-> “When for one serpent were two asses match?
+> “世人若得此等法度庇佑加身，
 
-How shall one foe but with wiles master double?
-
-So let the strong keep forever good watch,
-
-Lest their strength prove a snare, and themselves a mere bubble;
-
-For vanity maketh the strongest most weak,
-
-As lions and men totter after the struggle.
-
-Ye heroes, be modest! while combats ye seek,
-
-The cunning one trippeth ye both with a juggle.”
-
-Now, at this verse of the birds Shibli Bagarag fixed his eye on the old man, and the beard of the old man shrivelled; he waxed in size, and flew up in a blaze and with a baffled shout bearing the branch; surely, his features were those of Karaz, and Shibli Bagarag knew him by the length of his limbs, his stiff ears, and copper skin. Then he laughed a loud laugh, but Abarak sobbed, saying, “By this know I that I never should have seized the Sword, even though I had vanquished the illusions of Rabesqurat, which held me fast halfway.”
-So Shibli Bagarag stared at him, and said, “Wert thou also a searcher, O Abarak?”
-But Abarak cried, “Rouse not the talkative tongue of the past, O youth! *Wullahy!* relinquish the bar that is my bar, won by me, for the Sword is within thy grip, and they await thee up yonder steps. Go! go! and look for me here on thy return.”
-
-===Chinese===
+必将造就一支不再屈从、反能号令命运之部族”：
 
-此时，在宫殿的第一级大理石阶上，坐着一位身着托钵僧服饰的白发老者；他平伸手臂，手中托着一根缀有金叶金鸟的纯金枝桠，高呼道：“此物归你们当中最强者所有！”
-阿巴拉克高喊道：“我便是那最强者！”说着便伸手去接那根金枝。
-希布利·巴加拉格却争辩道：“非也，它归我所有。指着安拉起誓（Wullahy），这双手上的神力何曾有过败绩？”
-阿巴拉克顿时拧紧眉头，浑身抽搐，狂吼道：“手底下见真章！”吼声震得整个阿克利斯回声雷动。希布利·巴加拉格贪恋金枝，正欲扬起铁闩砸向阿巴拉克，看哪！帕拉维德晶瓶从衣襟滑落，他顺手接住，将少许灵水洒向那些鸣禽。眨眼间，金鸟齐声发出清甜和谐的和鸣，借用诗人的词句唱道：
-
-> “单蛇在前两驴迎，
-何堪匹敌逞雄英？
-双强若遭诡计缚，
-独敌从容破千乘。
-强者常当谨自守，
-莫使刚愎作樊笼；
-虚妄最能销骨力，
-狮吼凡躯皆成空。
-英雄自古当谦抑，
-相争徒教狡徒胜。”
-
-鸣禽唱罢此曲，希布利·巴加拉格凝目盯住老者，只见老者的长髯骤然枯卷回缩；他身形暴涨，伴随着一声受挫的怒吼裹挟着金枝在烈焰中腾空而起。毫无疑问，那张面孔正是卡拉兹；希布利·巴加拉格凭借他那修长的四肢、僵硬的耳朵与紫铜色的皮肤一眼便认出了他。青年不由得放声大笑，阿巴拉克却抽泣着说道：“由此我才深知，即便我当初能战胜拉贝斯库拉特半途将我困住的重重幻象，我也绝无可能取得神剑。”
-希布利·巴加拉格怔怔望着他道：“莫非你也曾是寻剑之人，阿巴拉克？”
-阿巴拉克却嚷道：“休要惊动往昔多舌的回忆，青年啊！指着安拉起誓（Wullahy）！将这根属于我的铁闩交还于我吧，它本是我历经艰险所得，如今神剑已近在你的掌握，他们在石阶上方正恭候你的到来。去吧！去吧！归来时再来此处寻我。”
+——关于这一切详实记载，以及巴巴·穆斯塔法在奥尔布的治世功业，青史典籍中委实皆有巨细靡遗之叙述；而凡曾深入查考研读之人皆交口称道，其中的奇趣逸事足以教千秋万代之人常得怡情开怀。

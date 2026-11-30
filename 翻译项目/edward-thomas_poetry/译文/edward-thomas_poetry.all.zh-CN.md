@@ -1,14 +1,3 @@
-## Endnotes / 尾注
-
-===Original===
-- 
-
-The author’s birthday. ↩︎
-===Chinese===
-- 
-
-作者的生日。↩︎
-
 ## The Trumpet / 号角
 
 ===Original===
@@ -7934,3 +7923,14 @@ And many cases of stuffed fish, vermin, and kingfishers.
 在那间待客的房里，
 没有火炉，只有一片风景，
 和许多装着标本鱼、害兽和翠鸟的玻璃匣。
+
+## Endnotes / 尾注
+
+===Original===
+- 
+
+The author’s birthday. ↩︎
+===Chinese===
+- 
+
+作者的生日。↩︎

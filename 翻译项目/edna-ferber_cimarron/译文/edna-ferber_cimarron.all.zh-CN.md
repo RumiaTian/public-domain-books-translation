@@ -1,12 +1,3 @@
-## Acknowledgment / 致谢
-===Original===
-
-For certain descriptive passages in the portion of this book concerned with the Opening of Oklahoma in 1889 acknowledgment is made to *Hands Up*, by Fred E. Sutton and A. B. MacDonald, published and copyrighted 1927 by the Bobbs-Merrill Company.
-
-===Chinese===
-
-本书涉 及1889年俄克拉何马开放定居的部分中，若干描写段落承蒙弗雷德·E. 萨顿与A. B. 麦克唐纳所著《举起手来》（*Hands Up*）一书的启发，该书由鲍勃斯-梅里尔公司于1927年出版并享有版权，谨此致谢。
-
 ===Original===
 
 To my mother
@@ -18,6 +9,15 @@ To my mother
 献给我的母亲
 
 **朱莉娅·费伯**
+
+## Acknowledgment / 致谢
+===Original===
+
+For certain descriptive passages in the portion of this book concerned with the Opening of Oklahoma in 1889 acknowledgment is made to *Hands Up*, by Fred E. Sutton and A. B. MacDonald, published and copyrighted 1927 by the Bobbs-Merrill Company.
+
+===Chinese===
+
+本书涉 及1889年俄克拉何马开放定居的部分中，若干描写段落承蒙弗雷德·E. 萨顿与A. B. 麦克唐纳所著《举起手来》（*Hands Up*）一书的启发，该书由鲍勃斯-梅里尔公司于1927年出版并享有版权，谨此致谢。
 
 ## Foreword / 序言
 ===Original===
@@ -765,278 +765,6 @@ A sudden shout from Yancey. A squeal of terror from the bundle of carpeting in h
 扬西着手扎营。这种新生活的职责，他已经烂熟。捡柴，生火，烧水。西姆此刻全醒了，颠颠地跟着爹，又跟着娘。锅里咸肉嗞嗞地响，香气馋人。咖啡那美妙的香味用它的许诺提起了大家的精神。
 “那卷地毯，”萨布拉在火边忙着，朝车上的扬西喊，“座位底下。我要西姆坐在上头……地气怕潮。……”
 扬西突然大喊一声。他怀里那卷地毯发出一声恐怖的尖叫——那卷东西突然活了，扭动起来。扬西骂了一声，把它丢在地上。那卷东西在地上喘了一阵，随即自己滚动着展开，三个人瞪圆了眼睛看着它。一只黑爪子，一个毛茸茸的头，一张全是嘴和白眼白的脸。黑以赛亚。他自有办法，跟着他们来了印第安领地。
-
-## IX / 九
-===Original===
-
-Ranged along the rear of the tent were the Indians. Osages, Poncas, Cherokees, Creeks. They had come from miles around. The Osages wore their blankets, striped orange, purple, green, scarlet, blue. The bucks wore hats﻿—battered and dirty sombreros set high up on their heads. The thin snaky braids of their long black hair hung like wire ropes over their shoulders and down their breasts. Though they wore, for the most part, the checked gingham shirt of the white man there was always about them the gleam of metal, the flash of some brightly dyed fabric, the pattern of colored beads. The older women were shapeless bundles, with the exception of those of the Osage tribe. The Osage alone had never intermarried with the Negro. Except for intermingled white blood, the tribe was pure. The Indian children tumbled all about. The savages viewed the proceedings impassively, their faces bronze masks in which only the eyes moved. Later, on their reservations, with no white man to see and hear, they would gossip like fishwives; they would shake with laughter; they would retail this or that absurdity which, with their own eyes, they had seen the white man perform. They would slap their knees and rock with mirth.
-“Great jokers, the Indians,” Yancey had once said, offhand, to Sabra. She had felt sure that he was mistaken. They were sullen, taciturn, grave. They did not speak; they grunted. They never laughed.
-Holding Cim’s hand tightly in her own, Sabra, escorted by Yancey, found that two chairs had been placed for them. Other fortunate ones sat perched on the saloon bar, on the gambling tables, on the benches, on upturned barrels. The rest of the congregation stood. Sabra glanced shyly about her. Men﻿—hundreds of men. They were strangely alike, all those faces; young-old, weather-beaten, deeply seamed, and, for the most part, beardless. The Plains had taken them early, had scorched them with her sun, parched them with her drought, buffeted them with her wind, stung them with her dust. Sabra had grown accustomed to these faces during the past two weeks. But the women﻿—she was not prepared for the women.
-
-===Chinese===
-
-帐篷后排，沿墙站着一列印第安人。奥色治人、庞卡人、切罗基人、克里克人。他们从方圆多少英里外赶来。奥色治人披着毯子，条纹的橙、紫、绿、猩红、蓝。男人们戴着帽子——磨得破破脏脏的阔边帽，高高地扣在头顶。长黑发编成的细辫像钢缆一样垂过肩头，搭在胸前。虽然多半穿着白人的方格条布衬衫，他们周身总有一点金属的光泽、什么鲜亮染料的织物的闪光、彩色珠子的纹样。年长的女人是一团团没有形状的包裹，奥色治部落的除外。唯有奥色治人从不曾同黑人大婚。除了掺进来的白人血，这个部落是纯的。印第安孩子满地打滚。野蛮人无动于衷地看着眼前的场面，一张张脸是青铜的面具，只有眼睛在动。过后，在他们的保留地里，没有白人看见听见，他们会像鱼贩子一样搬弄是非；会笑得发抖；会把亲眼见白人闹出的这样那样的荒唐事一桩桩讲出去。他们会拍膝盖，笑得前仰后合。
-
-“印第安人是最会逗乐的，”扬西有一回随口对萨布拉说。她断定他错了。他们阴郁、寡言、严肃。他们不说话；只哼哼。他们从来不笑。
-
-萨布拉紧紧攥着西姆的手，由扬西引着，发现为他们摆好了两把椅子。另一些幸运的人高踞在酒柜上、赌桌上、长凳上、翻扣的木桶上。会众其余的人都站着。萨布拉羞怯地四下里扫了一眼。男人——几百个男人。所有那些脸出奇地相像；未老先衰，饱经风霜，刻满深纹，而且多半没有胡子。平原早早地把他们收了去，用太阳烤他们，用旱灾干他们，用风擂他们，用沙尘蜇他们。这两个星期，萨布拉看惯了这些脸。可女人——对女人她没有准备。
-
-===Original===
-
-Calico and sunbonnets there were in plenty; but the wives of Osage’s citizenry had taken this first opportunity to show what they had in the way of finery; dresses that they had brought with them from Kansas, from Texas, from Arkansas, from Colorado, carefully laid away in layers of papers which in turn were smoothed into pasteboard boxes or into trunks. Headgear trembled with wired roses. Cheviot and lady’s-cloth and henrietta graced shoulders that had known only cotton this month past. Near her, and occupying one of the seats evidently reserved for persons of distinction, was a woman who must be, Sabra thought, about her own age; perhaps twenty or twenty-one, fair, blue eyed, almost childlike in her girlish slimness and purity of contour. She was very well dressed in a wine-color silk-warp henrietta, bustled, very tightly basqued, and elaborate with fluting on sleeves and collar. Dress and bonnet were city made and very modish. From Denver, Sabra thought, or Kansas City, or even Chicago. Sabra further decided, with feminine unreason, that her nose was the most exquisite feature of the kind she had ever seen; that her fair skin could not long endure this burning, wind-deviled climate and that the man beside her, who looked old enough to be her father, must be, after all, her husband. It was in the way he spoke to her, gazed at her, touched her. Yancey had pointed him out one day. She remembered his name because it had amused her at the time: Waltz, Evergreen Waltz. He was a notorious Southwest gambler, earned his living by the cards, and was supposed to be the errant son of the former governor of some state or other﻿—she thought it was Texas. The girl looked unhappy; and beneath that, rebellious.
-Still, the sight of this lovely face, and of the other feminine faces looking out from at least fairly modish and decent straw bonnets and toques, gave Sabra a glow of reassurance. Immediately this was quenched at the late, showy, and dramatic entrance, just before Yancey took his place, of a group of women of whom Sabra had actually been unaware. As a matter of fact, the leader of this spectacular group, whose appearance caused a buzz and stir throughout the tent, had arrived in Osage only the day before, accompanied by a bevy of six young ladies.
-
-===Chinese===
-
-印花布和遮阳帽有的是；可奥色治镇的市民太太们抓住了这头一个机会，亮出她们讲究穿戴的家底：从堪萨斯、得克萨斯、阿肯色、科罗拉多带来的衣裳，仔细地裹在一层层纸里，纸又平平整整收在纸板箱或衣箱里。帽子上，铁丝扎的玫瑰颤巍巍。斜纹呢、女士呢、亨丽埃塔呢，装点着这一个月来只识得棉布的肩膀。离她不远，占着一个显然是留给头面人物的座位，坐着一个女人——萨布拉心想，年纪该同她相仿；二十或者二十一，白皙，蓝眼睛，少女的纤细和轮廓的纯净，几乎像个孩子。她穿得很讲究，一身酒红色丝经亨丽埃塔呢，束着腰垫，上衣紧得利害，袖口和领子上层层褶裥。衣裙和帽子都是城里做的，非常时新。从丹佛来的，萨布拉想，要么堪萨斯城，甚至芝加哥。萨布拉又凭着女人的不讲理进一步断定：她的鼻子是她见过的最精巧的鼻子；她那白皮肤经不住这里烧人的、风魔横行的气候；她旁边那个男人，老得可以做她父亲，到头来一定就是她丈夫。凭的是他同她说话、盯她、碰她的那副样子。扬西有一天指给她看过。她记住了他的名字，因为当时觉得好玩：华尔兹，常青·华尔兹。他是西南有名的赌棍，靠牌吃饭，据说是哪个州前任州长离家出走的公子——她想是得克萨斯。那姑娘一脸不快活；不快活底下，是不服。
-
-不过，看见这张可爱的脸，看见其余那些从多少还算时新体面的草帽和小帽下望出来的女人脸，萨布拉心里升起一股踏实。这踏实立刻熄灭了——就在扬西入座之前，一小群女人迟来登场，又招摇又戏剧性，而萨布拉此前竟全然不知道有这群人。其实，这群招摇人物的头儿——她的出现惹得满帐篷嗡嗡骚动——前一天才到奥色治，随身带着六位年轻女郎。
-
-===Original===
-
-The group had stepped off the passenger coach of the Katy at the town of Wahoo arrayed in such cinder-strewn splendor as to cause the depot loafers to reel. The Katy had not yet been brought as far as Osage. It terminated at Wahoo, twenty-two miles away. The vision, in her purple grosgrain silk, with a parasol to match, and two purple plumes in her hat, with her six gayly bedecked companions had mounted a buckboard amid much shrill clamor and many giggles and a striking display of ankle. In this crude vehicle, their silks outspread, their astounding parasols unfurled, they had bumped their way over the prairie to the town. Osage, since that first mad day of its beginning, had had its quota of shady ladies, but these had been raddled creatures, driftwood from this or that deserted mining camp or abandoned town site, middle aged, unsavory, and doubtless slightly subnormal mentally.
-These were different. The leader, a handsome black-haired woman of not more than twenty-two or -three, had taken for herself and her companions such rooms as they could get in the town. Osage gazed on the parasols, bedazzled. Within an hour it was known that the woman claimed the name of Dixie Lee. That she was a descendant of decayed Southern aristocracy. That her blooming companions boasted such fancy nomenclature as Cherry de St. Maurice, Carmen Brown, Belle Mansero, and the like. That the woman, shrewd as a man and sharp as a knife, had driven a bargain whereby she was to come into possession, at a stiff price, of the building known as the Elite Rooming House and Café, situated at the far end of Pawhuska Avenue, near the gambling tent; and that she contemplated building a house of her own, planned for her own peculiar needs, if business warranted. Finally, she brought the news, gained God knows how or where, that the Katy was to be extended to Osage and perhaps beyond it. Thus harlotry, heretofore a sordid enough slut in a wrapper and curling pins, came to Osage in silks and plumes, with a brain behind it and a promise of prosperity in its gaudy train.
-Dixie Lee, shrewd saleswoman, had been quick to learn of Sunday’s meeting, and quicker still to see the advantage of this opportunity for a public advertisement of her business. So now, at Osage’s first church meeting, in marched the six, with Dixie Lee at their head making a seventh. They rustled in silks.
-
-===Chinese===
-
-这一行人在瓦胡镇走下凯蒂铁路的客车，浑身炉灰的华彩，把车站上的闲人惊得发晕。凯蒂铁路还没修到奥色治，到瓦胡为止，还有二十二英里。那位幻影，一身紫罗兰斜纹绸，配一把同色阳伞，帽子上插两支紫色翎毛，带着她六位花枝招展的同伴，在一阵尖声喧哗、咯咯傻笑和毫不掩饰的脚踝展览中，登上了一辆四轮轻马车。就坐在这辆粗陋的车上，绸裙摊开，惊世骇俗的阳伞撑起，她们一路颠着走过草原进了城。奥色治自开镇那个疯狂的头一天起，就不缺来路含糊的女人，可那些都是残花败柳，是这处那处废弃的采矿营或死城里漂来的浮木，人到中年，不堪入目，多半脑筋也欠几分。
-
-这一批不一样。头儿是个黑头发的俊俏女人，不过二十二三，带着她的同伴在镇上寻到了几间寻得到的房间。奥色治望着那些阳伞，眼花缭乱。不出一个钟头，全镇都知道了：那女人自称迪克茜·李。是没落的南方世家之后。她那些如花似玉的同伴，个个顶着花哨的名号：彻丽·德·圣莫里斯、卡门·布朗、贝尔·曼瑟罗等等。那女人精明得像男人，锋利得像刀，谈成了一桩买卖，以高价盘下镇上那座“精英寄宿舍兼咖啡馆”，坐落在波哈斯卡大街尽头，紧挨着赌博帐篷；还扬言倘若生意兴隆，要盖一座自己的房子，按她特殊的需要设计。末了，她还带来一条消息——天知道从哪儿、怎么弄来的：凯蒂铁路要延伸到奥色治，说不定还要往前。于是，娼业——此前不过是穿着便袍、卷着发夹的邋遢娘们——就这么绸伞翎毛地进了奥色治，脑后带着算计，身后跟着一串繁荣的许诺。
-
-迪克茜·李是精明的生意人，很快听说了礼拜天的聚会，更快看出了这个公开替自己生意打广告的机会。于是此刻，在奥色治的第一次教会聚会上，这六位鱼贯而入，迪克茜·李领队，凑成七仙。她们一身绸衣，窸窣作响。
-
-===Original===
-
-The air of the close-packed tent became as suffocating with scent as a Persian garden at sunset. Necks were craned; whispers became a buzz; seats were miraculously found for these representatives of a recognized social order, as for visiting royalty. The dazzling tent top, seeming to focus rather than disseminate the glare of the Oklahoma sun, cast its revealing spotlight upon painted cheeks and beaded lashes. The nude and lolling lady of the cherries in Grat Gotch’s newly acquired art treasure stared down at them, open-mouthed, with the look of one who is surprised and vanquished by an enemy from her own camp. The hardworking worthy wives of Osage, in their cheviots and their faded bonnets and cotton gloves, suddenly seemed sallow, scrawny, and almost spectacularly unalluring.
-All this Sabra beheld in a single glance, as did the entire congregation. Only the Indians, standing or squatting in a row at the back, like an Egyptian frieze against the white of the tent, remained unagitated, remote. Yancey, having lifted Cim into the chair next his mother, looked up at the entrance of this splendid procession.
-“God Almighty!” he said. His tone was as irreverent as the words were sacred. A dull flush suffused his face, a thing so rare in him as to startle Sabra more than the words he had uttered or the tone in which he had said them.
-“What is it? Yancey! What’s wrong?”
-“That’s the girl.”
-“What girl?”
-“That one﻿—Dixie Lee﻿—she’s the girl in the black tights and the skullcap﻿ ﻿… in the Run﻿ ﻿… on the thoroughbred﻿ ﻿…” he was whispering.
-“Oh, no!” cried Sabra, aloud. It was wrung from her. Those near by stared.
-So this was the church meeting toward which she had looked with such hope, such happy assurance. Harlots, pictures of nude women, Indians, heat, glare, her house probably blazing at this moment, Isaiah weltering in his own gore, Lon Yountis’s sinister face sneering in the tent entrance. And now this woman, unscrupulous, evil, who had stolen Yancey’s quarter section from him by a trick.
-Yancey made his way through the close-packed crowd, leaped to the top of the roulette table which was to be his platform, flung his broad-brimmed white sombrero dexterously to the outjutting base of a suspended oil lamp, where it spun and then clung, cocked rakishly; and, lifting the great lolling head, swept the expectant congregation with his mysterious, his magnetic eyes.
-
-===Chinese===
-
-挤得严严实实的帐篷里的空气，顿时香得叫人窒息，像日落时分的波斯花园。脖子伸长了；耳语成了嗡嗡；这些公认社会门类的代表人物一到，座位像变戏法似的给腾了出来，如同接待来访的王室。那晃眼的帐篷顶，与其说散射、不如说聚拢了俄克拉何马太阳的强光，把一束照妖灯打在涂过的脸颊和描过的睫毛上。格拉特·戈奇新到手的那件艺术珍品——樱桃丛里那位袒露横陈的女士——张着嘴俯视她们，一脸被自家营垒里的敌人惊倒、降服的神气。奥色治那些辛劳本分的太太们，穿着斜纹呢、褪色的软帽和棉手套，忽然显得蜡黄、干瘦，毫无吸引力得近乎骇人。
-
-这一切，萨布拉一眼看尽，全体会众也一样。只有印第安人，在后排或站或蹲成一列，衬着帐篷的白，像一道埃及浮雕，不为所动，遥遥旁观。扬西把西姆抱上他母亲旁边的椅子，抬头正遇上这一行人光彩夺目的进场。
-
-“全能的上帝！”他说。话是神圣的，口气却全不虔诚。一股沉沉的红潮涌上他的脸——这在他身上那样罕见，比他说的话、说话的口气更叫萨布拉吃惊。
-
-“怎么了？扬西！出什么事了？”
-
-“就是那姑娘。”
-
-“哪个姑娘？”
-
-“那一个——迪克茜·李——她就是那个穿黑紧身衣、戴黑小帽的……大竞跑那天……骑在纯种马上……”他耳语着。
-
-“哦，不！”萨布拉失声叫出来。这是从她胸口绞出来的。近旁的人都扭头看。
-
-这就是她怀着那样的希望、那样快活的信心盼着的教会聚会。娼妓，裸女画，印第安人，酷热，强光，她的房子这会儿多半烧成了平地，以赛亚泡在血泊里，朗·扬蒂斯那张阴险的脸在帐篷门口冷笑。还有眼前这个女人，无耻，邪恶，使诡计偷走了扬西那四分之一段的土地。
-
-扬西从挤得密不透风的人群里挤过去，一跃登上轮盘赌台——那便是他的讲坛——潇洒地把白色阔边帽抛向一盏悬灯突出的底座，帽子旋了几旋，斜斜地扣住了；他抬起那颗沉甸甸惯于耷拉的头，用他那神秘的、磁石般的眼睛扫过满怀期待的会众。
-
-===Original===
-
-Probably never in the history of the Christian religion had the Word of God been preached by so romantic and dashing a figure. His long black locks curled on his shoulders; the fine eyes glowed; the Prince Albert swayed with his graceful movements; his six-shooters, one on each side, bulged reassuringly in their holsters.
-His thrilling voice sounded through the tent, stilling its buzz and movement.
-“Friends and fellow citizens, I have been called on to conduct this opening meeting of the Osage First Methodist, Episcopal, Lutheran, Presbyterian, Congregational, Baptist, Catholic, Unitarian Church. In the course of my career as a lawyer and an editor I have been required to speak on varied occasions and on many subjects. I have spoken in defense of my country and in criticism of it; I have been called on to defend and to convict horse thieves, harlots, murderers, samples of which professions could doubtless be found in any large gathering in the Indian Territory today. I name no names. I point no finger. Whether for good or for evil, the fact remains that any man or woman, for whatever purpose, found in this great Oklahoma country today is here because in his or her veins, actuated by motives lofty or base, there is the spirit of adventure. I ask with Shakespeare, ‘Why should a man, whose blood is warm within, sit like his grandsire cut in alabaster?’ Though I know the Bible from cover to cover, and while many of its passages and precepts are graven on my heart and in my memory, this, fellow citizens of Osage, is the first time that I have been required to speak the Word of God in His Temple.” He glanced around the gaudy, glaring tent. “For any shelter, however sordid, however humble﻿—no offense, Grat﻿—becomes, while His Word is spoken within it, His Temple. Suppose, then, that we unite in spirit by uniting in song. We have, you will notice, no hymn books. We will therefore open this auspicious occasion in the brief but inevitably glorious history of the city of Osage by singing﻿—uh﻿—what do you all know boys, anyway?”
-There was a moment’s slightly embarrassing pause. The hard-bitten faces of the motley congregation stared blankly up at Yancey. Yancey, self-possessed, vibrant, looked warmly down on them. He raised an arm in encouragement. “Come on, boys! Name it! Any suggestions, ladies and gentlemen?”
-“How about ‘Who Were You at Home?’
-
-===Chinese===
-
-在基督教的历史上，上帝的道恐怕从没有由这样一个浪漫而神气的身影宣讲过。长长的黑发卷在肩上；漂亮的眼睛灼灼放光；普林斯·艾伯特长礼服随他潇洒的动作摆动；两把六响枪一边一把，在枪套里鼓出令人安心的弧度。
-
-他那激动人心的嗓音响彻帐篷，压下了嗡嗡与骚动。
-
-“朋友们，同胞们：承蒙抬举，由我来主持奥色治第一卫理公会、圣公会、信义会、长老会、公理会、浸信会、天主会、一位论派教会的这次开幕聚会。在我律师兼报人的生涯里，我被请去在各种场合、就许多题目讲话。我讲过捍卫我的国家，也讲过批评它；我受托为偷马贼辩护过，也把娼妓、杀人犯送上过被告席——这些行当的样本，今天印第安领地随便哪个大场子里保准都找得出来。我不点谁的名。我不指谁的脊梁。不管为善为恶，事实是：今天在这片广大的俄克拉何马土地上找到的任何男人女人，无论抱着什么目的，之所以在这里，是因为在他或她的血管里——不管动机高尚还是卑下——流着一股冒险精神。我要同莎士比亚一起问：‘一个热血奔流的人，怎能像他的雪花石膏祖父那样坐着不动？’《圣经》我虽然从头到尾烂熟，许多章节和训诫虽已刻在我的心上、我的记忆里，可是奥色治的同胞们，这还是头一回，要我在这殿堂里宣讲上帝的道。”他环顾这顶花哨晃眼的帐篷。“因为任何遮蔽之所，无论多么寒碜，多么简陋——无意冒犯，格拉特——只要上帝的道在其中宣讲，便成为祂的殿堂。那么，让我们以歌声联合来以心灵联合吧。诸位注意，我们没有赞美诗集。因此，在奥色治城这段短暂而注定光荣的历史上，让我们来唱开场的这一笔——呃——弟兄们，你们到底会什么？”
-
-有一瞬略微尴尬的停顿。会众那些风霜老脸茫然地仰望着扬西。扬西从容、昂扬，热乎乎地俯望他们。他举起一条胳膊给他们打气。“来吧，弟兄们！报名来！有什么建议吗，女士们先生们？”
-
-“《你在老家是谁？》怎么样？开个头，”后排一个声音喊道，那是个亮堂堂的秃顶、飘着红褐色丝须的男人。他站在帐篷后部。
-
-===Original===
-
-just for a starter,” called out a voice belonging to a man with a shining dome-shaped bald head and a flowing silky beard, reddish in color. He was standing near the rear of the tent. It was Shanghai Wiley, up from Texas; owner of more than one hundred thousand longhorn cattle and of the Rancho Palacios, on Tres Palacios Creek. He was the most famous cattle singer in the whole Southwest, besides being one of its richest cattle and land owners. Possessed of a remarkably high sweet tenor voice that just escaped being a clear soprano, he had been known to quiet a whole herd of restless cattle on the verge of a mad stampede. It was an art he had learned when a cowboy on the range. Many cowboys had it, but none possessed the magic soothing quality of Shanghai’s voice. It was reputed to have in it the sorcery of the superhuman. It was told of him that in a milling herd, their nostrils distended, their flanks heaving, he had been seen to leap from the back of one maddened steer to another, traveling the moving mass that was like a shifting sea, singing to them in his magic tenor, stopping them just as they were about to plunge into the Rio Grande.
-Yancey acknowledged this suggestion with a grateful wave of the hand. “That’s right, Shanghai. Thanks for speaking up. A good song, though a little secular for the occasion, perhaps. But anyway, you all know it, and that’s the main thing. Kindly favor us with the pitch, will you, Shanghai? Will the ladies kindly join in with their sweet soprano voices? Now, then, all together!”
-It was a well-known song in the Territory where, on coming to this new and wild country, so many settlers with a checkered﻿—not to say plaid﻿—past had found it convenient to change their names.
-The congregation took it up feelingly, almost solemnly:
-
-> “Who were you at home?
-
-Who were you at home?
-
-God alone remembers
-
-Ere you first began to roam.
-
-Jack or Jo or Bill or Pete,
-
-Anyone you chance to meet,
-
-Sure to hit it just as neat,
-
-Oh, who were you at home?”
-
-===Chinese===
-
-这是“上海”威利，从得克萨斯上来的；拥有十万多头长角牛，和特雷斯帕拉西奥斯溪畔的帕拉西奥斯牧场。他是整个西南最有名的牧牛歌手，还是那一带最富有的牛主和地主之一。他有一副出奇高亢甜美的男高音，只差一丝就是纯粹的女高音；据说他安抚过整整一群濒临疯狂奔溃的牛。这是他当放牛郎时学的本事。很多牛仔都有，可谁也不及“上海”嗓子里那股魔咒般的抚慰。据传他的嗓音里有人力以外的巫术。有人讲，在一群鼻孔怒张、肋腹起伏、疯狂打转的牛里，人们见他从一头狂牛的背跃上另一头狂牛的背，踏着那像翻涌的海一样移动的牛背，一路用他的魔音对它们唱，就在牛群即将冲进里奥格兰德的当口把它们喝住了。
-
-扬西感激地挥手致意。“好，上海。谢谢你开腔。歌是好歌，只是对这个场合略微俗了点。可不管怎样，大家都会唱，这是顶要紧的。劳驾给个音，好不好，上海？各位女士，请用你们甜美的女高音一同加入。好，齐唱！”
-
-在领地上，这是一首尽人皆知的歌。来到这片新鲜的荒野之乡的移民，过去五花八门——何止五花八门，简直是格子的——许多人发现改个名字很方便。
-
-会众动情地、几乎是庄重地唱起来：
-
-> “你在老家是谁？
-
-你在老家是谁？
-
-唯有上帝还记得
-
-你初初漂泊之前。
-
-杰克乔比尔或皮特，
-
-你撞见的随便哪个，
-
-保准一猜一个准，
-
-哦，你在老家是谁？”
-
-===Original===
-
-“Now, all together! Again!”
-Somebody in the rear suddenly produced an accordion, and from the crowd perched on the saloon bar came the sound of a jew’s-harp. The chorus now swelled with all the fervor of song’s ecstasy. They might have been singing “Onward, Christian Soldiers.” Through it all, high and clear, sounded Shanghai Wiley’s piercing tenor, like brasses in a band, and sustaining it from the roulette table platform the cello of Yancey Cravat’s powerful, rich baritone.
-
-> “Oh, **who** were you at home?
-
-**Who** were you at **home**?”
-
-===Chinese===
-
-“现在，一起！再来！”
-
-后排不知谁忽然摸出一架手风琴，酒柜上的人群里响起一把口弦琴。合唱此时涨满了歌唱的狂喜。他们唱的简直可以是《基督精兵前进》。这一切之中，“上海”威利那支穿云裂帛的男高音高高朗朗地响着，像乐队里的铜管；撑住它的，是轮盘赌讲坛上扬西·克拉瓦特雄浑富丽的男中音——一把大提琴。
-
-> “哦，**你**在老家是谁？
-
-**谁**在**老家**？”
-
-===Original===
-
-They had not risen to sing for the reason that most of the congregation was already standing, and the few who were seated were afraid to rise for fear that their seats would be snatched from under them.
-Sabra had joined in the singing, not at first, but later, timidly. It had seemed, somehow, to relieve her. This, she thought, was better. Perhaps, after all, this new community was about to make a proper beginning. Yancey, she thought, looked terribly handsome, towering there on the roulette table, his eyes alight, his slim foot, in its shining boot, keeping time to the music. She began to feel prim and good and settled at last.
-“Now, then,” said Yancey, all aglow, “the next thing in order is to take up the collection before the sermon.”
-“What for?” yelled Pete De Vargas.
-Yancey fixed him with a pitying gray eye. “Because, you Spanish infidel, part of a church service is taking up a collection. Southwest Davis, I appoint you to work this side of the house. Ike Bixler, you take that side. The collection, fellow citizens, ladies and gentlemen﻿—and you, too, Pete﻿—is for the new church organ.”
-“Why, hell, Yancey, we ain’t even got a church!” bawled Pete again, aggrieved.
-“That’s all right, Pete. Once we buy an organ we’ll have to build a church to put it in. Stands to reason. Members of the congregation, anybody putting in less than two bits will be thrown out of the tent by me. Indians not included.”
-The collection was taken up, in two five-gallon sombreros, the contents of which, as they passed from one hairy sunburned paw to the next, were watched with eagle eyes by Southwest Davis and Ike Bixler, and, in fact, by the entire gathering. The sombreros were then solemnly and with some hesitation brought to the roulette table pulpit for Yancey’s inspection.
-“Mr. Grat Gotch, being used to lightning calculations in the matter of coins, will kindly count the proceeds of the collection.”
-Arkansas Grat, red-faced and perspiring, elbowed his way to the pulpit and made his swift and accurate count. He muttered the result to Yancey. Yancey announced it publicly. “Fellow citizens, the sum of the first collection for the new church organ for the Osage church, whose denomination shall be nameless, is the gratifying total of one hundred and thirty-three dollars and fifty-five cents.﻿—Heh, wait a minute, Grat! Fifty-five﻿—did you say fifty-five cents?”
-“That’s right, Yancey.”
-
-===Chinese===
-
-他们唱时没有起立，原因是会众多半本来就站着，坐着的少数人又不敢起，怕座位被人从屁股底下抢走。
-
-萨布拉跟着唱了，起初没有，后来才怯怯地跟上。不知怎么，这好像叫她松了口气。这样，她想，就好些了。也许这个新社会到底要有个像样的开始了。扬西，她想，站在轮盘赌台上，眼睛发亮，穿亮靴子的秀气的脚踩着拍子，俊得吓人。她开始觉得自己终于又体面、又端正、又安稳了。
-
-“好，”扬西满面红光地说，“按次序，下一项是在讲道之前收奉献。”
-
-“收来干什么？”皮特·德·瓦尔加斯吼道。
-
-扬西用一只灰眼睛怜悯地钉住他。“因为，你这西班牙异教徒，教会礼拜有一项就是收奉献。索斯韦斯特·戴维斯，我派你管这边。艾克·比克斯勒，你管那边。这项奉献，同胞们，女士们先生们——还有你，皮特——是给新教堂买风琴的。”
-
-“嗐，见鬼，扬西，咱们连教堂都还没有呢！”皮特又委屈地嚷。
-
-“没关系，皮特。买了风琴，就得盖座教堂搁它。天经地义。会众各位，谁往里放的钱少于两毛五，就由我亲自把他扔出帐篷。印第安人不在此例。”
-
-奉献用两顶五加仑的阔边帽收了上来，帽子从一只晒黑的多毛的大爪传到下一只，索斯韦斯特·戴维斯和艾克·比克斯勒——其实是全场——都用鹰隼似的眼睛盯着帽里的东西。随后两顶帽子被郑重其事、又有点迟疑地捧到轮盘赌坛前，请扬西查验。
-
-“格拉特·戈奇先生惯会在钱上做闪电计算，有请清点奉献所得。”
-
-阿肯色格拉特红着脸淌着汗，挤到坛前，飞快而准确地数完。他把结果低声报给扬西。扬西当众宣布：“同胞们，为奥色治教堂——教派名且不提——新添风琴的第一次奉献，总计一百三十三元五角五分，可喜可贺。——欸，等一等，格拉特！五角五——你说是五角五分？”
-
-“没错，扬西。”
-
-===Original===
-
-Yancey’s eye swept his flock. “Some miserable tightfisted skinflint of a﻿—But maybe it was a Ponca or an Osage, by mistake.”
-“How about a Cherokee, Yancey!” came a taunting voice from somewhere in the rear.
-“No, not a Cherokee, Sid. Recognized your voice by the squeak. A Cherokee﻿—as you’d know if you knew anything at all﻿—you and Yountis and the rest of your outfit﻿—is too smart to put anything in the contribution box of a race that has robbed him of his birthright.” He did not pause for the titter that went round. He now took from the rear pocket of the flowing Prince Albert the small and worn little Bible. “Friends! We’ve come to the sermon. What I have to say is going to take fifteen minutes. The first five minutes are going to be devoted to a confession by me to you, and I didn’t expect to make it when I accepted the job of conducting this church meeting. Walt Whitman﻿—say, boys, there’s a poet with red blood in him, and the feel of the land, and a love of his fellow beings!﻿—Walt Whitman has a line that has stuck in my memory. It is: ‘I say the real and permanent grandeur of these states must be their religion.’ That’s what Walt says. And that’s the text I intended to use for the subject of my sermon, though I know that the Bible should furnish it. And now, at the eleventh hour, I’ve changed my mind. It’s from the Good Book, after all. I’ll announce my text, and then I’ll make my confession, and following that, any time left will be devoted to the sermon. Any lady or gent wishing to leave the tent will kindly do so now, before the confession, and with my full consent, or remain in his or her seat until the conclusion of the service, on pain of being publicly held up to scorn by me in the first issue of my newspaper, the *Oklahoma Wigwam*, due off the press next Thursday. Anyone wishing to leave the tent kindly rise now and pass as quietly as may be to the rear. Please make way for all departing﻿—uh﻿—worshipers.”
-An earthquake might have moved a worshiper from his place in that hushed and expectant gathering: certainly no lesser cataclysm of nature. Yancey waited, Bible in hand, a sweet and brilliant smile on his face. He waited quietly, holding the eyes of the throng in that stifling tent. A kind of power seemed to flow from him to them, drawing them, fixing them, enthralling them.
-
-===Chinese===
-
-扬西的目光扫过他的羊群。“哪个可怜巴巴、一毛不拔的吝啬鬼——不过，没准儿是个庞卡人或者奥色治人，放错了。”
-
-“那切罗基人呢，扬西！”后排什么地方一个声音揶揄道。
-
-“不，不是切罗基人，锡德。你那嗓子一吱嘎我就认出来了。切罗基人——你要是多少懂一点就会知道——你，还有扬蒂斯，还有你们那一伙——精得很，才不肯往抢了他祖产的民族的奉献箱里放东西呢。”他没有为满场的窃笑停下来。这时他从飘拂的普林斯·艾伯特礼服后袋里，掏出那本小小的、翻旧了的《圣经》。“朋友们！咱们讲到道了。我要说的话要用十五分钟。头五分钟，是我向你们的一次自白——接下这桩主持聚会的差事时，我并没有打算自白。沃尔特·惠特曼——我说弟兄们，那可是个血管里流着红血、摸得着土地的脉搏、爱着同类的人！——沃尔特·惠特曼有一行诗钉在我的记忆里。他说：‘我说，这些州真正而长久的伟大，必在于它们的宗教。’这是沃尔特的话。我本打算拿它做我讲道的题目，虽然我知道题目本该出自《圣经》。此刻，最后一刻，我改了主意。到底还是用好书上的吧。我先宣布经文，然后自白，之后剩下的工夫用来讲道。哪位女士或先生若要离席，请趁现在，自白之前，我完全应许；不然就请安坐到礼拜结束，否则后果是被我在我的报纸——《俄克拉何马维格沃姆报》，下星期四付印——创刊号上点名丑化。要离席的请现在起立，尽量安静地走到后面去。请给各位离席的——呃——礼拜者让路。”
-
-一场地震也许能在这屏息期待的寂静中挪动一个礼拜者：比这小的天灾肯定不行。扬西手捧《圣经》等着，脸上一个甜美而灿烂的微笑。他安静地等着，攥住那顶闷热帐篷里众人的眼睛。一种力量仿佛从他身上流进他们，牵引他们，钉住他们，迷住他们。
-
-===Original===
-
-Yet in his eyes, and in the great head raised now as it so rarely was, there was that which sent a warning pang of fear through Sabra. She, too, felt his magnetic draw, but mingled with it was a dreadful terror﻿—a stab of premonition. The little pitted places in the skin of forehead and cheeks were somehow more noticeable. Twice she had seen his eyes look like that.
-Yancey waited yet another moment. Then he drew a long breath. “My text is from Proverbs. ‘There is a lion in the way; a lion is in the streets.’ Friends, there is a lion in the streets of Osage, our fair city, soon to be Queen of the Great Southwest. A lion is in the streets. And I have been a liar and a coward and an avaricious knave. For I pretended not to have knowledge which I have; and I went about asking for information of this lion﻿—though I would change the word ‘lion’ to ‘jackal’ or ‘dirty skunk’ if I did not feel it to be sacrilege to take liberties with Holy Writ﻿—when already I had proof positive of his guilt﻿—proof in writing, for which I paid, and about which I said nothing. And the reason for this deceit of mine I am ashamed to confess to you, but I shall confess it. I intended to announce to you all today that I had this knowledge, and I meant to announce to you from this pulpit﻿—” he glanced down at the roulette table﻿—“from this platform﻿—that I would publish this knowledge in the columns of the *Oklahoma Wigwam* on Thursday, hoping thereby to gain profit and fame because of the circulation which this would gain for my paper, starting it off with a bang!” At the word “bang,” uttered with much vehemence, the congregation of Osage’s First Methodist, Episcopal, Lutheran, etc., church jumped noticeably and nervously. “Friends and fellow citizens, I repent of my greed and of my desire for self-advancement at the expense of this community. I no longer intend to withhold, for my own profit, the name of the jackal in a lion’s skin who, by threats of sudden death, has held this town abjectly terrorized. I stand here to announce to you that the name of that skunk, that skulking fiend and soulless murderer who shot down Jack Pegler when his back was turned﻿—that coward and poltroon﻿—” he was gesturing with his Bible in his hand, brandishing it aloft﻿—“was none other than﻿—”
-He dropped the Bible to the floor as if by accident, in his rage.
-
-===Chinese===
-
-可是在他的眼睛里，在他此刻难得地高高抬起的巨头里，有什么东西叫萨布拉心口掠过一阵恐惧的预警。她也感到他磁石般的吸力，可吸力里掺着一种可怕的惊悸——一阵预感的刺痛。他额头和面颊上那些麻坑，不知怎么更显眼了。她见过他那双眼睛这样的神色，两次。
-
-扬西又等了片刻。随后他深深吸了口气。“我的经文出自《箴言》：‘路中有狮子，街上有狮子。’朋友们，奥色治——我们这座快要做大西南王后的美丽城市——的街上有狮子。街上有狮子。而我一直是撒谎者、懦夫和贪财的无赖。因为我假装不知道我知道的事；我到处去打听这头狮子的底细——倘若不是觉得擅改圣经有渎神之罪，我就要把‘狮子’改成‘豺狼’或‘臭鼬’了——其实我早拿到了他罪行铁证——白纸黑字的证据，我花了钱买来的，却一个字没提。这桩欺瞒的原委，我羞于向你们承认，可我要承认。我本打算今天当众宣布我握有这消息，我还要从这个讲坛上——”他低头瞟了一眼轮盘赌台——“从这个台子上宣布，我将在星期四的《俄克拉何马维格沃姆报》上刊出这消息，指望借此给我的报纸赢来销路，一炮打响，捞取名利！”说到“打响”，他咬得极重，奥色治第一卫理公会、圣公会、信义会等等教会的会众明显地、神经质地一跳。“朋友们，同胞们，我为我的贪心、为我想拿这地方公众换取自己前程的念头悔改了。我不再打算为了自己的好处，隐瞒那个披着狮子皮的豺狼的名字——他靠突然死亡的威胁，把全镇吓得匍匐在地。我站在这里向你们宣布：那条臭鼬，那个鬼祟的恶魔、没心肝的凶手，趁杰克·佩格勒背过身去把他打死的那个懦夫、那个胆小鬼——”他手里挥着《圣经》，高举过头——“不是别人，正是——”
-
-盛怒之下，他把《圣经》失手掉在了地上。
-
-===Original===
-
-As he stooped for it, on that instant, there was the crack of a revolver, a bullet from a six-shooter in the rear of the tent sang past the spot where his head had been, and there appeared in the white surface of the tent a tiny circlet of blue that was the Oklahoma sky. But before that dot of blue appeared Yancey Cravat had raised himself halfway from the hips, had fired from the waist without, seemingly, pausing to take aim. His thumb flicked the hammer. That was all. The crack of his six-shooter was, in fact, so close on the heels of that first report that the two seemed almost simultaneous. The congregation was now on its feet, en masse, its back to the roulette table pulpit. Its eyes were on one figure; its breath was suspended. That figure﻿—a man﻿—was seen to perform some curious antics. He looked, first of all, surprised. With his left hand he had gripped one of the taut tent ropes, and now, with his hand still grasping the hempen line, his fingers slipping gently along it, as though loath to let go, he sank to the floor, sat there a moment, as if in meditation, loosed his hand’s hold of the rope, turned slightly, rolled over on one side and lay there, quite still.
-“﻿—Lon Yountis,” finished Yancey, neatly concluding his sentence and now holding an ivory-mounted six-shooter in right and left hand.
-Screams. Shouts. A stampede for the door. Then the voice of Yancey Cravat, powerful, compelling, above the roar. He sent one shot through the dome of the tent to command attention. “Stop! Stand where you are! The first person who stampedes this crowd gets a bullet. Shut that tent flap, Jesse, like I told you to this morning. Louie Hefner, remove the body and do your duty.”
-“Okeh, Yancey. It’s self-defense and justifiable homicide.”
-“I know it, Louis. ﻿… Fellow citizens! We will forego the sermon this morning, but next Sabbath, if requested, I shall be glad to take the pulpit again, unless a suitable and ordained minister of God can be procured. The subject of my sermon for next Sabbath will be from Proverbs 26:27: ‘Whoso diggeth a pit shall fall therein’﻿ ﻿… This church meeting, brethren and sisters, will now be concluded with prayer.” There was a little thudding, scuffling sound as a heavy, inert burden was carried out through the tent flap into the noonday sunshine.
-
-===Chinese===
-
-他俯身去捡，就在这一瞬，一声左轮枪响，帐篷后部一柄六响枪射出的子弹，嗖地擦过他头颅方才所在的地方；帐篷的白布上出现一个蓝色的小圆点——那是俄克拉何马的天空。可在那一点蓝色出现之前，扬西·克拉瓦特已从腰胯半直起来，齐腰开火，看也不看，仿佛全不用瞄准。拇指一撩击锤。就这样。他那六响枪的脆响，紧跟着头一声枪响，两声几乎混作一声。会众全体起立，背朝轮盘赌坛。所有眼睛盯住一个人影；所有的呼吸都停了。那个人影——一个男人——做出几个古怪的举动。他先是惊讶。左手抓住了一根绷紧的帐篷绳，这时，手仍攥着那根麻绳，手指顺着绳轻轻滑下去，仿佛舍不得撒手，他瘫倒在地板上，坐了一忽儿，像在沉思，松开手，微微一侧身，翻过去，躺着，不动了。
-
-“——朗·扬蒂斯。”扬西干净利落地收完他那句话，此刻左右手各握一柄镶象牙的六响枪。
-
-尖叫。喊嚷。朝门口的奔逃。随后是扬西·克拉瓦特的嗓音，雄浑，威严，压过喧声。他朝帐篷顶开了一枪，叫大家肃静。“站住！原地站好！第一个带头奔逃的吃我一颗子弹。把帐篷门帘关上，杰西，照我今早吩咐你的。路易·赫夫纳，把尸体抬走，履行你的职责。”
-
-“成，扬西。这是自卫，正当杀人。”
-
-“我知道，路易。……同胞们！今天上午的讲道取消，可下个安息日，若蒙不弃，只要请不到合适的、受过圣职的上帝仆人，我乐意再登此坛。我下安息日讲道的经文，出自《箴言》二十六章二十七节：‘挖陷坑的，自己必掉在其中’……弟兄姊妹们，本次教会聚会，现在以祈祷结束。”一阵沉闷的、拖拽的窸窣，一具沉重而瘫软的东西被抬出门帘，抬进了正午的阳光。
-
-===Original===
-
-His six-shooters still in his hands, Yancey Cravat bowed his magnificent buffalo head﻿—but not too far﻿—and sent the thrilling tones of his beautiful voice out into the agitated crowd before him.
-“… bless this community, O Lord.﻿ ﻿…”
-
-===Chinese===
-
-六响枪仍在手里，扬西·克拉瓦特低下他那颗壮丽的野牛头——只低到一定分寸——把那副美丽嗓音激荡的音调，送进面前骚动的人群。
-
-“……主啊，求你赐福这方水土。……”
-
-## List of Illustrations / 插图目录
-===Original===
-
-1. A music score illustrating an Osage Mescal Ceremony song.
-
-===Chinese===
-
-1. 一段乐谱，示例奥塞奇梅斯卡尔仪式之歌。
 
 ## V / 五
 ===Original===
@@ -2497,6 +2225,269 @@ Sabra felt faint. She had seen the foxlike face of Lon Yountis in the doorway. �
 萨布拉只觉发晕。她在门口看见了朗·尤恩蒂斯那张狐狸脸。“那个人，”她低声对扬西说，“他在那儿。你过的时候他看着你——他那样看着你——”
 “好极了，甜心。比我盼的还好。我的羊里有人就在我眼皮底下，再好没有。”
 
+## IX / 九
+===Original===
+
+Ranged along the rear of the tent were the Indians. Osages, Poncas, Cherokees, Creeks. They had come from miles around. The Osages wore their blankets, striped orange, purple, green, scarlet, blue. The bucks wore hats﻿—battered and dirty sombreros set high up on their heads. The thin snaky braids of their long black hair hung like wire ropes over their shoulders and down their breasts. Though they wore, for the most part, the checked gingham shirt of the white man there was always about them the gleam of metal, the flash of some brightly dyed fabric, the pattern of colored beads. The older women were shapeless bundles, with the exception of those of the Osage tribe. The Osage alone had never intermarried with the Negro. Except for intermingled white blood, the tribe was pure. The Indian children tumbled all about. The savages viewed the proceedings impassively, their faces bronze masks in which only the eyes moved. Later, on their reservations, with no white man to see and hear, they would gossip like fishwives; they would shake with laughter; they would retail this or that absurdity which, with their own eyes, they had seen the white man perform. They would slap their knees and rock with mirth.
+“Great jokers, the Indians,” Yancey had once said, offhand, to Sabra. She had felt sure that he was mistaken. They were sullen, taciturn, grave. They did not speak; they grunted. They never laughed.
+Holding Cim’s hand tightly in her own, Sabra, escorted by Yancey, found that two chairs had been placed for them. Other fortunate ones sat perched on the saloon bar, on the gambling tables, on the benches, on upturned barrels. The rest of the congregation stood. Sabra glanced shyly about her. Men﻿—hundreds of men. They were strangely alike, all those faces; young-old, weather-beaten, deeply seamed, and, for the most part, beardless. The Plains had taken them early, had scorched them with her sun, parched them with her drought, buffeted them with her wind, stung them with her dust. Sabra had grown accustomed to these faces during the past two weeks. But the women﻿—she was not prepared for the women.
+
+===Chinese===
+
+帐篷后排，沿墙站着一列印第安人。奥色治人、庞卡人、切罗基人、克里克人。他们从方圆多少英里外赶来。奥色治人披着毯子，条纹的橙、紫、绿、猩红、蓝。男人们戴着帽子——磨得破破脏脏的阔边帽，高高地扣在头顶。长黑发编成的细辫像钢缆一样垂过肩头，搭在胸前。虽然多半穿着白人的方格条布衬衫，他们周身总有一点金属的光泽、什么鲜亮染料的织物的闪光、彩色珠子的纹样。年长的女人是一团团没有形状的包裹，奥色治部落的除外。唯有奥色治人从不曾同黑人大婚。除了掺进来的白人血，这个部落是纯的。印第安孩子满地打滚。野蛮人无动于衷地看着眼前的场面，一张张脸是青铜的面具，只有眼睛在动。过后，在他们的保留地里，没有白人看见听见，他们会像鱼贩子一样搬弄是非；会笑得发抖；会把亲眼见白人闹出的这样那样的荒唐事一桩桩讲出去。他们会拍膝盖，笑得前仰后合。
+
+“印第安人是最会逗乐的，”扬西有一回随口对萨布拉说。她断定他错了。他们阴郁、寡言、严肃。他们不说话；只哼哼。他们从来不笑。
+
+萨布拉紧紧攥着西姆的手，由扬西引着，发现为他们摆好了两把椅子。另一些幸运的人高踞在酒柜上、赌桌上、长凳上、翻扣的木桶上。会众其余的人都站着。萨布拉羞怯地四下里扫了一眼。男人——几百个男人。所有那些脸出奇地相像；未老先衰，饱经风霜，刻满深纹，而且多半没有胡子。平原早早地把他们收了去，用太阳烤他们，用旱灾干他们，用风擂他们，用沙尘蜇他们。这两个星期，萨布拉看惯了这些脸。可女人——对女人她没有准备。
+
+===Original===
+
+Calico and sunbonnets there were in plenty; but the wives of Osage’s citizenry had taken this first opportunity to show what they had in the way of finery; dresses that they had brought with them from Kansas, from Texas, from Arkansas, from Colorado, carefully laid away in layers of papers which in turn were smoothed into pasteboard boxes or into trunks. Headgear trembled with wired roses. Cheviot and lady’s-cloth and henrietta graced shoulders that had known only cotton this month past. Near her, and occupying one of the seats evidently reserved for persons of distinction, was a woman who must be, Sabra thought, about her own age; perhaps twenty or twenty-one, fair, blue eyed, almost childlike in her girlish slimness and purity of contour. She was very well dressed in a wine-color silk-warp henrietta, bustled, very tightly basqued, and elaborate with fluting on sleeves and collar. Dress and bonnet were city made and very modish. From Denver, Sabra thought, or Kansas City, or even Chicago. Sabra further decided, with feminine unreason, that her nose was the most exquisite feature of the kind she had ever seen; that her fair skin could not long endure this burning, wind-deviled climate and that the man beside her, who looked old enough to be her father, must be, after all, her husband. It was in the way he spoke to her, gazed at her, touched her. Yancey had pointed him out one day. She remembered his name because it had amused her at the time: Waltz, Evergreen Waltz. He was a notorious Southwest gambler, earned his living by the cards, and was supposed to be the errant son of the former governor of some state or other﻿—she thought it was Texas. The girl looked unhappy; and beneath that, rebellious.
+Still, the sight of this lovely face, and of the other feminine faces looking out from at least fairly modish and decent straw bonnets and toques, gave Sabra a glow of reassurance. Immediately this was quenched at the late, showy, and dramatic entrance, just before Yancey took his place, of a group of women of whom Sabra had actually been unaware. As a matter of fact, the leader of this spectacular group, whose appearance caused a buzz and stir throughout the tent, had arrived in Osage only the day before, accompanied by a bevy of six young ladies.
+
+===Chinese===
+
+印花布和遮阳帽有的是；可奥色治镇的市民太太们抓住了这头一个机会，亮出她们讲究穿戴的家底：从堪萨斯、得克萨斯、阿肯色、科罗拉多带来的衣裳，仔细地裹在一层层纸里，纸又平平整整收在纸板箱或衣箱里。帽子上，铁丝扎的玫瑰颤巍巍。斜纹呢、女士呢、亨丽埃塔呢，装点着这一个月来只识得棉布的肩膀。离她不远，占着一个显然是留给头面人物的座位，坐着一个女人——萨布拉心想，年纪该同她相仿；二十或者二十一，白皙，蓝眼睛，少女的纤细和轮廓的纯净，几乎像个孩子。她穿得很讲究，一身酒红色丝经亨丽埃塔呢，束着腰垫，上衣紧得利害，袖口和领子上层层褶裥。衣裙和帽子都是城里做的，非常时新。从丹佛来的，萨布拉想，要么堪萨斯城，甚至芝加哥。萨布拉又凭着女人的不讲理进一步断定：她的鼻子是她见过的最精巧的鼻子；她那白皮肤经不住这里烧人的、风魔横行的气候；她旁边那个男人，老得可以做她父亲，到头来一定就是她丈夫。凭的是他同她说话、盯她、碰她的那副样子。扬西有一天指给她看过。她记住了他的名字，因为当时觉得好玩：华尔兹，常青·华尔兹。他是西南有名的赌棍，靠牌吃饭，据说是哪个州前任州长离家出走的公子——她想是得克萨斯。那姑娘一脸不快活；不快活底下，是不服。
+
+不过，看见这张可爱的脸，看见其余那些从多少还算时新体面的草帽和小帽下望出来的女人脸，萨布拉心里升起一股踏实。这踏实立刻熄灭了——就在扬西入座之前，一小群女人迟来登场，又招摇又戏剧性，而萨布拉此前竟全然不知道有这群人。其实，这群招摇人物的头儿——她的出现惹得满帐篷嗡嗡骚动——前一天才到奥色治，随身带着六位年轻女郎。
+
+===Original===
+
+The group had stepped off the passenger coach of the Katy at the town of Wahoo arrayed in such cinder-strewn splendor as to cause the depot loafers to reel. The Katy had not yet been brought as far as Osage. It terminated at Wahoo, twenty-two miles away. The vision, in her purple grosgrain silk, with a parasol to match, and two purple plumes in her hat, with her six gayly bedecked companions had mounted a buckboard amid much shrill clamor and many giggles and a striking display of ankle. In this crude vehicle, their silks outspread, their astounding parasols unfurled, they had bumped their way over the prairie to the town. Osage, since that first mad day of its beginning, had had its quota of shady ladies, but these had been raddled creatures, driftwood from this or that deserted mining camp or abandoned town site, middle aged, unsavory, and doubtless slightly subnormal mentally.
+These were different. The leader, a handsome black-haired woman of not more than twenty-two or -three, had taken for herself and her companions such rooms as they could get in the town. Osage gazed on the parasols, bedazzled. Within an hour it was known that the woman claimed the name of Dixie Lee. That she was a descendant of decayed Southern aristocracy. That her blooming companions boasted such fancy nomenclature as Cherry de St. Maurice, Carmen Brown, Belle Mansero, and the like. That the woman, shrewd as a man and sharp as a knife, had driven a bargain whereby she was to come into possession, at a stiff price, of the building known as the Elite Rooming House and Café, situated at the far end of Pawhuska Avenue, near the gambling tent; and that she contemplated building a house of her own, planned for her own peculiar needs, if business warranted. Finally, she brought the news, gained God knows how or where, that the Katy was to be extended to Osage and perhaps beyond it. Thus harlotry, heretofore a sordid enough slut in a wrapper and curling pins, came to Osage in silks and plumes, with a brain behind it and a promise of prosperity in its gaudy train.
+Dixie Lee, shrewd saleswoman, had been quick to learn of Sunday’s meeting, and quicker still to see the advantage of this opportunity for a public advertisement of her business. So now, at Osage’s first church meeting, in marched the six, with Dixie Lee at their head making a seventh. They rustled in silks.
+
+===Chinese===
+
+这一行人在瓦胡镇走下凯蒂铁路的客车，浑身炉灰的华彩，把车站上的闲人惊得发晕。凯蒂铁路还没修到奥色治，到瓦胡为止，还有二十二英里。那位幻影，一身紫罗兰斜纹绸，配一把同色阳伞，帽子上插两支紫色翎毛，带着她六位花枝招展的同伴，在一阵尖声喧哗、咯咯傻笑和毫不掩饰的脚踝展览中，登上了一辆四轮轻马车。就坐在这辆粗陋的车上，绸裙摊开，惊世骇俗的阳伞撑起，她们一路颠着走过草原进了城。奥色治自开镇那个疯狂的头一天起，就不缺来路含糊的女人，可那些都是残花败柳，是这处那处废弃的采矿营或死城里漂来的浮木，人到中年，不堪入目，多半脑筋也欠几分。
+
+这一批不一样。头儿是个黑头发的俊俏女人，不过二十二三，带着她的同伴在镇上寻到了几间寻得到的房间。奥色治望着那些阳伞，眼花缭乱。不出一个钟头，全镇都知道了：那女人自称迪克茜·李。是没落的南方世家之后。她那些如花似玉的同伴，个个顶着花哨的名号：彻丽·德·圣莫里斯、卡门·布朗、贝尔·曼瑟罗等等。那女人精明得像男人，锋利得像刀，谈成了一桩买卖，以高价盘下镇上那座“精英寄宿舍兼咖啡馆”，坐落在波哈斯卡大街尽头，紧挨着赌博帐篷；还扬言倘若生意兴隆，要盖一座自己的房子，按她特殊的需要设计。末了，她还带来一条消息——天知道从哪儿、怎么弄来的：凯蒂铁路要延伸到奥色治，说不定还要往前。于是，娼业——此前不过是穿着便袍、卷着发夹的邋遢娘们——就这么绸伞翎毛地进了奥色治，脑后带着算计，身后跟着一串繁荣的许诺。
+
+迪克茜·李是精明的生意人，很快听说了礼拜天的聚会，更快看出了这个公开替自己生意打广告的机会。于是此刻，在奥色治的第一次教会聚会上，这六位鱼贯而入，迪克茜·李领队，凑成七仙。她们一身绸衣，窸窣作响。
+
+===Original===
+
+The air of the close-packed tent became as suffocating with scent as a Persian garden at sunset. Necks were craned; whispers became a buzz; seats were miraculously found for these representatives of a recognized social order, as for visiting royalty. The dazzling tent top, seeming to focus rather than disseminate the glare of the Oklahoma sun, cast its revealing spotlight upon painted cheeks and beaded lashes. The nude and lolling lady of the cherries in Grat Gotch’s newly acquired art treasure stared down at them, open-mouthed, with the look of one who is surprised and vanquished by an enemy from her own camp. The hardworking worthy wives of Osage, in their cheviots and their faded bonnets and cotton gloves, suddenly seemed sallow, scrawny, and almost spectacularly unalluring.
+All this Sabra beheld in a single glance, as did the entire congregation. Only the Indians, standing or squatting in a row at the back, like an Egyptian frieze against the white of the tent, remained unagitated, remote. Yancey, having lifted Cim into the chair next his mother, looked up at the entrance of this splendid procession.
+“God Almighty!” he said. His tone was as irreverent as the words were sacred. A dull flush suffused his face, a thing so rare in him as to startle Sabra more than the words he had uttered or the tone in which he had said them.
+“What is it? Yancey! What’s wrong?”
+“That’s the girl.”
+“What girl?”
+“That one﻿—Dixie Lee﻿—she’s the girl in the black tights and the skullcap﻿ ﻿… in the Run﻿ ﻿… on the thoroughbred﻿ ﻿…” he was whispering.
+“Oh, no!” cried Sabra, aloud. It was wrung from her. Those near by stared.
+So this was the church meeting toward which she had looked with such hope, such happy assurance. Harlots, pictures of nude women, Indians, heat, glare, her house probably blazing at this moment, Isaiah weltering in his own gore, Lon Yountis’s sinister face sneering in the tent entrance. And now this woman, unscrupulous, evil, who had stolen Yancey’s quarter section from him by a trick.
+Yancey made his way through the close-packed crowd, leaped to the top of the roulette table which was to be his platform, flung his broad-brimmed white sombrero dexterously to the outjutting base of a suspended oil lamp, where it spun and then clung, cocked rakishly; and, lifting the great lolling head, swept the expectant congregation with his mysterious, his magnetic eyes.
+
+===Chinese===
+
+挤得严严实实的帐篷里的空气，顿时香得叫人窒息，像日落时分的波斯花园。脖子伸长了；耳语成了嗡嗡；这些公认社会门类的代表人物一到，座位像变戏法似的给腾了出来，如同接待来访的王室。那晃眼的帐篷顶，与其说散射、不如说聚拢了俄克拉何马太阳的强光，把一束照妖灯打在涂过的脸颊和描过的睫毛上。格拉特·戈奇新到手的那件艺术珍品——樱桃丛里那位袒露横陈的女士——张着嘴俯视她们，一脸被自家营垒里的敌人惊倒、降服的神气。奥色治那些辛劳本分的太太们，穿着斜纹呢、褪色的软帽和棉手套，忽然显得蜡黄、干瘦，毫无吸引力得近乎骇人。
+
+这一切，萨布拉一眼看尽，全体会众也一样。只有印第安人，在后排或站或蹲成一列，衬着帐篷的白，像一道埃及浮雕，不为所动，遥遥旁观。扬西把西姆抱上他母亲旁边的椅子，抬头正遇上这一行人光彩夺目的进场。
+
+“全能的上帝！”他说。话是神圣的，口气却全不虔诚。一股沉沉的红潮涌上他的脸——这在他身上那样罕见，比他说的话、说话的口气更叫萨布拉吃惊。
+
+“怎么了？扬西！出什么事了？”
+
+“就是那姑娘。”
+
+“哪个姑娘？”
+
+“那一个——迪克茜·李——她就是那个穿黑紧身衣、戴黑小帽的……大竞跑那天……骑在纯种马上……”他耳语着。
+
+“哦，不！”萨布拉失声叫出来。这是从她胸口绞出来的。近旁的人都扭头看。
+
+这就是她怀着那样的希望、那样快活的信心盼着的教会聚会。娼妓，裸女画，印第安人，酷热，强光，她的房子这会儿多半烧成了平地，以赛亚泡在血泊里，朗·扬蒂斯那张阴险的脸在帐篷门口冷笑。还有眼前这个女人，无耻，邪恶，使诡计偷走了扬西那四分之一段的土地。
+
+扬西从挤得密不透风的人群里挤过去，一跃登上轮盘赌台——那便是他的讲坛——潇洒地把白色阔边帽抛向一盏悬灯突出的底座，帽子旋了几旋，斜斜地扣住了；他抬起那颗沉甸甸惯于耷拉的头，用他那神秘的、磁石般的眼睛扫过满怀期待的会众。
+
+===Original===
+
+Probably never in the history of the Christian religion had the Word of God been preached by so romantic and dashing a figure. His long black locks curled on his shoulders; the fine eyes glowed; the Prince Albert swayed with his graceful movements; his six-shooters, one on each side, bulged reassuringly in their holsters.
+His thrilling voice sounded through the tent, stilling its buzz and movement.
+“Friends and fellow citizens, I have been called on to conduct this opening meeting of the Osage First Methodist, Episcopal, Lutheran, Presbyterian, Congregational, Baptist, Catholic, Unitarian Church. In the course of my career as a lawyer and an editor I have been required to speak on varied occasions and on many subjects. I have spoken in defense of my country and in criticism of it; I have been called on to defend and to convict horse thieves, harlots, murderers, samples of which professions could doubtless be found in any large gathering in the Indian Territory today. I name no names. I point no finger. Whether for good or for evil, the fact remains that any man or woman, for whatever purpose, found in this great Oklahoma country today is here because in his or her veins, actuated by motives lofty or base, there is the spirit of adventure. I ask with Shakespeare, ‘Why should a man, whose blood is warm within, sit like his grandsire cut in alabaster?’ Though I know the Bible from cover to cover, and while many of its passages and precepts are graven on my heart and in my memory, this, fellow citizens of Osage, is the first time that I have been required to speak the Word of God in His Temple.” He glanced around the gaudy, glaring tent. “For any shelter, however sordid, however humble﻿—no offense, Grat﻿—becomes, while His Word is spoken within it, His Temple. Suppose, then, that we unite in spirit by uniting in song. We have, you will notice, no hymn books. We will therefore open this auspicious occasion in the brief but inevitably glorious history of the city of Osage by singing﻿—uh﻿—what do you all know boys, anyway?”
+There was a moment’s slightly embarrassing pause. The hard-bitten faces of the motley congregation stared blankly up at Yancey. Yancey, self-possessed, vibrant, looked warmly down on them. He raised an arm in encouragement. “Come on, boys! Name it! Any suggestions, ladies and gentlemen?”
+“How about ‘Who Were You at Home?’
+
+===Chinese===
+
+在基督教的历史上，上帝的道恐怕从没有由这样一个浪漫而神气的身影宣讲过。长长的黑发卷在肩上；漂亮的眼睛灼灼放光；普林斯·艾伯特长礼服随他潇洒的动作摆动；两把六响枪一边一把，在枪套里鼓出令人安心的弧度。
+
+他那激动人心的嗓音响彻帐篷，压下了嗡嗡与骚动。
+
+“朋友们，同胞们：承蒙抬举，由我来主持奥色治第一卫理公会、圣公会、信义会、长老会、公理会、浸信会、天主会、一位论派教会的这次开幕聚会。在我律师兼报人的生涯里，我被请去在各种场合、就许多题目讲话。我讲过捍卫我的国家，也讲过批评它；我受托为偷马贼辩护过，也把娼妓、杀人犯送上过被告席——这些行当的样本，今天印第安领地随便哪个大场子里保准都找得出来。我不点谁的名。我不指谁的脊梁。不管为善为恶，事实是：今天在这片广大的俄克拉何马土地上找到的任何男人女人，无论抱着什么目的，之所以在这里，是因为在他或她的血管里——不管动机高尚还是卑下——流着一股冒险精神。我要同莎士比亚一起问：‘一个热血奔流的人，怎能像他的雪花石膏祖父那样坐着不动？’《圣经》我虽然从头到尾烂熟，许多章节和训诫虽已刻在我的心上、我的记忆里，可是奥色治的同胞们，这还是头一回，要我在这殿堂里宣讲上帝的道。”他环顾这顶花哨晃眼的帐篷。“因为任何遮蔽之所，无论多么寒碜，多么简陋——无意冒犯，格拉特——只要上帝的道在其中宣讲，便成为祂的殿堂。那么，让我们以歌声联合来以心灵联合吧。诸位注意，我们没有赞美诗集。因此，在奥色治城这段短暂而注定光荣的历史上，让我们来唱开场的这一笔——呃——弟兄们，你们到底会什么？”
+
+有一瞬略微尴尬的停顿。会众那些风霜老脸茫然地仰望着扬西。扬西从容、昂扬，热乎乎地俯望他们。他举起一条胳膊给他们打气。“来吧，弟兄们！报名来！有什么建议吗，女士们先生们？”
+
+“《你在老家是谁？》怎么样？开个头，”后排一个声音喊道，那是个亮堂堂的秃顶、飘着红褐色丝须的男人。他站在帐篷后部。
+
+===Original===
+
+just for a starter,” called out a voice belonging to a man with a shining dome-shaped bald head and a flowing silky beard, reddish in color. He was standing near the rear of the tent. It was Shanghai Wiley, up from Texas; owner of more than one hundred thousand longhorn cattle and of the Rancho Palacios, on Tres Palacios Creek. He was the most famous cattle singer in the whole Southwest, besides being one of its richest cattle and land owners. Possessed of a remarkably high sweet tenor voice that just escaped being a clear soprano, he had been known to quiet a whole herd of restless cattle on the verge of a mad stampede. It was an art he had learned when a cowboy on the range. Many cowboys had it, but none possessed the magic soothing quality of Shanghai’s voice. It was reputed to have in it the sorcery of the superhuman. It was told of him that in a milling herd, their nostrils distended, their flanks heaving, he had been seen to leap from the back of one maddened steer to another, traveling the moving mass that was like a shifting sea, singing to them in his magic tenor, stopping them just as they were about to plunge into the Rio Grande.
+Yancey acknowledged this suggestion with a grateful wave of the hand. “That’s right, Shanghai. Thanks for speaking up. A good song, though a little secular for the occasion, perhaps. But anyway, you all know it, and that’s the main thing. Kindly favor us with the pitch, will you, Shanghai? Will the ladies kindly join in with their sweet soprano voices? Now, then, all together!”
+It was a well-known song in the Territory where, on coming to this new and wild country, so many settlers with a checkered﻿—not to say plaid﻿—past had found it convenient to change their names.
+The congregation took it up feelingly, almost solemnly:
+
+> “Who were you at home?
+
+Who were you at home?
+
+God alone remembers
+
+Ere you first began to roam.
+
+Jack or Jo or Bill or Pete,
+
+Anyone you chance to meet,
+
+Sure to hit it just as neat,
+
+Oh, who were you at home?”
+
+===Chinese===
+
+这是“上海”威利，从得克萨斯上来的；拥有十万多头长角牛，和特雷斯帕拉西奥斯溪畔的帕拉西奥斯牧场。他是整个西南最有名的牧牛歌手，还是那一带最富有的牛主和地主之一。他有一副出奇高亢甜美的男高音，只差一丝就是纯粹的女高音；据说他安抚过整整一群濒临疯狂奔溃的牛。这是他当放牛郎时学的本事。很多牛仔都有，可谁也不及“上海”嗓子里那股魔咒般的抚慰。据传他的嗓音里有人力以外的巫术。有人讲，在一群鼻孔怒张、肋腹起伏、疯狂打转的牛里，人们见他从一头狂牛的背跃上另一头狂牛的背，踏着那像翻涌的海一样移动的牛背，一路用他的魔音对它们唱，就在牛群即将冲进里奥格兰德的当口把它们喝住了。
+
+扬西感激地挥手致意。“好，上海。谢谢你开腔。歌是好歌，只是对这个场合略微俗了点。可不管怎样，大家都会唱，这是顶要紧的。劳驾给个音，好不好，上海？各位女士，请用你们甜美的女高音一同加入。好，齐唱！”
+
+在领地上，这是一首尽人皆知的歌。来到这片新鲜的荒野之乡的移民，过去五花八门——何止五花八门，简直是格子的——许多人发现改个名字很方便。
+
+会众动情地、几乎是庄重地唱起来：
+
+> “你在老家是谁？
+
+你在老家是谁？
+
+唯有上帝还记得
+
+你初初漂泊之前。
+
+杰克乔比尔或皮特，
+
+你撞见的随便哪个，
+
+保准一猜一个准，
+
+哦，你在老家是谁？”
+
+===Original===
+
+“Now, all together! Again!”
+Somebody in the rear suddenly produced an accordion, and from the crowd perched on the saloon bar came the sound of a jew’s-harp. The chorus now swelled with all the fervor of song’s ecstasy. They might have been singing “Onward, Christian Soldiers.” Through it all, high and clear, sounded Shanghai Wiley’s piercing tenor, like brasses in a band, and sustaining it from the roulette table platform the cello of Yancey Cravat’s powerful, rich baritone.
+
+> “Oh, **who** were you at home?
+
+**Who** were you at **home**?”
+
+===Chinese===
+
+“现在，一起！再来！”
+
+后排不知谁忽然摸出一架手风琴，酒柜上的人群里响起一把口弦琴。合唱此时涨满了歌唱的狂喜。他们唱的简直可以是《基督精兵前进》。这一切之中，“上海”威利那支穿云裂帛的男高音高高朗朗地响着，像乐队里的铜管；撑住它的，是轮盘赌讲坛上扬西·克拉瓦特雄浑富丽的男中音——一把大提琴。
+
+> “哦，**你**在老家是谁？
+
+**谁**在**老家**？”
+
+===Original===
+
+They had not risen to sing for the reason that most of the congregation was already standing, and the few who were seated were afraid to rise for fear that their seats would be snatched from under them.
+Sabra had joined in the singing, not at first, but later, timidly. It had seemed, somehow, to relieve her. This, she thought, was better. Perhaps, after all, this new community was about to make a proper beginning. Yancey, she thought, looked terribly handsome, towering there on the roulette table, his eyes alight, his slim foot, in its shining boot, keeping time to the music. She began to feel prim and good and settled at last.
+“Now, then,” said Yancey, all aglow, “the next thing in order is to take up the collection before the sermon.”
+“What for?” yelled Pete De Vargas.
+Yancey fixed him with a pitying gray eye. “Because, you Spanish infidel, part of a church service is taking up a collection. Southwest Davis, I appoint you to work this side of the house. Ike Bixler, you take that side. The collection, fellow citizens, ladies and gentlemen﻿—and you, too, Pete﻿—is for the new church organ.”
+“Why, hell, Yancey, we ain’t even got a church!” bawled Pete again, aggrieved.
+“That’s all right, Pete. Once we buy an organ we’ll have to build a church to put it in. Stands to reason. Members of the congregation, anybody putting in less than two bits will be thrown out of the tent by me. Indians not included.”
+The collection was taken up, in two five-gallon sombreros, the contents of which, as they passed from one hairy sunburned paw to the next, were watched with eagle eyes by Southwest Davis and Ike Bixler, and, in fact, by the entire gathering. The sombreros were then solemnly and with some hesitation brought to the roulette table pulpit for Yancey’s inspection.
+“Mr. Grat Gotch, being used to lightning calculations in the matter of coins, will kindly count the proceeds of the collection.”
+Arkansas Grat, red-faced and perspiring, elbowed his way to the pulpit and made his swift and accurate count. He muttered the result to Yancey. Yancey announced it publicly. “Fellow citizens, the sum of the first collection for the new church organ for the Osage church, whose denomination shall be nameless, is the gratifying total of one hundred and thirty-three dollars and fifty-five cents.﻿—Heh, wait a minute, Grat! Fifty-five﻿—did you say fifty-five cents?”
+“That’s right, Yancey.”
+
+===Chinese===
+
+他们唱时没有起立，原因是会众多半本来就站着，坐着的少数人又不敢起，怕座位被人从屁股底下抢走。
+
+萨布拉跟着唱了，起初没有，后来才怯怯地跟上。不知怎么，这好像叫她松了口气。这样，她想，就好些了。也许这个新社会到底要有个像样的开始了。扬西，她想，站在轮盘赌台上，眼睛发亮，穿亮靴子的秀气的脚踩着拍子，俊得吓人。她开始觉得自己终于又体面、又端正、又安稳了。
+
+“好，”扬西满面红光地说，“按次序，下一项是在讲道之前收奉献。”
+
+“收来干什么？”皮特·德·瓦尔加斯吼道。
+
+扬西用一只灰眼睛怜悯地钉住他。“因为，你这西班牙异教徒，教会礼拜有一项就是收奉献。索斯韦斯特·戴维斯，我派你管这边。艾克·比克斯勒，你管那边。这项奉献，同胞们，女士们先生们——还有你，皮特——是给新教堂买风琴的。”
+
+“嗐，见鬼，扬西，咱们连教堂都还没有呢！”皮特又委屈地嚷。
+
+“没关系，皮特。买了风琴，就得盖座教堂搁它。天经地义。会众各位，谁往里放的钱少于两毛五，就由我亲自把他扔出帐篷。印第安人不在此例。”
+
+奉献用两顶五加仑的阔边帽收了上来，帽子从一只晒黑的多毛的大爪传到下一只，索斯韦斯特·戴维斯和艾克·比克斯勒——其实是全场——都用鹰隼似的眼睛盯着帽里的东西。随后两顶帽子被郑重其事、又有点迟疑地捧到轮盘赌坛前，请扬西查验。
+
+“格拉特·戈奇先生惯会在钱上做闪电计算，有请清点奉献所得。”
+
+阿肯色格拉特红着脸淌着汗，挤到坛前，飞快而准确地数完。他把结果低声报给扬西。扬西当众宣布：“同胞们，为奥色治教堂——教派名且不提——新添风琴的第一次奉献，总计一百三十三元五角五分，可喜可贺。——欸，等一等，格拉特！五角五——你说是五角五分？”
+
+“没错，扬西。”
+
+===Original===
+
+Yancey’s eye swept his flock. “Some miserable tightfisted skinflint of a﻿—But maybe it was a Ponca or an Osage, by mistake.”
+“How about a Cherokee, Yancey!” came a taunting voice from somewhere in the rear.
+“No, not a Cherokee, Sid. Recognized your voice by the squeak. A Cherokee﻿—as you’d know if you knew anything at all﻿—you and Yountis and the rest of your outfit﻿—is too smart to put anything in the contribution box of a race that has robbed him of his birthright.” He did not pause for the titter that went round. He now took from the rear pocket of the flowing Prince Albert the small and worn little Bible. “Friends! We’ve come to the sermon. What I have to say is going to take fifteen minutes. The first five minutes are going to be devoted to a confession by me to you, and I didn’t expect to make it when I accepted the job of conducting this church meeting. Walt Whitman﻿—say, boys, there’s a poet with red blood in him, and the feel of the land, and a love of his fellow beings!﻿—Walt Whitman has a line that has stuck in my memory. It is: ‘I say the real and permanent grandeur of these states must be their religion.’ That’s what Walt says. And that’s the text I intended to use for the subject of my sermon, though I know that the Bible should furnish it. And now, at the eleventh hour, I’ve changed my mind. It’s from the Good Book, after all. I’ll announce my text, and then I’ll make my confession, and following that, any time left will be devoted to the sermon. Any lady or gent wishing to leave the tent will kindly do so now, before the confession, and with my full consent, or remain in his or her seat until the conclusion of the service, on pain of being publicly held up to scorn by me in the first issue of my newspaper, the *Oklahoma Wigwam*, due off the press next Thursday. Anyone wishing to leave the tent kindly rise now and pass as quietly as may be to the rear. Please make way for all departing﻿—uh﻿—worshipers.”
+An earthquake might have moved a worshiper from his place in that hushed and expectant gathering: certainly no lesser cataclysm of nature. Yancey waited, Bible in hand, a sweet and brilliant smile on his face. He waited quietly, holding the eyes of the throng in that stifling tent. A kind of power seemed to flow from him to them, drawing them, fixing them, enthralling them.
+
+===Chinese===
+
+扬西的目光扫过他的羊群。“哪个可怜巴巴、一毛不拔的吝啬鬼——不过，没准儿是个庞卡人或者奥色治人，放错了。”
+
+“那切罗基人呢，扬西！”后排什么地方一个声音揶揄道。
+
+“不，不是切罗基人，锡德。你那嗓子一吱嘎我就认出来了。切罗基人——你要是多少懂一点就会知道——你，还有扬蒂斯，还有你们那一伙——精得很，才不肯往抢了他祖产的民族的奉献箱里放东西呢。”他没有为满场的窃笑停下来。这时他从飘拂的普林斯·艾伯特礼服后袋里，掏出那本小小的、翻旧了的《圣经》。“朋友们！咱们讲到道了。我要说的话要用十五分钟。头五分钟，是我向你们的一次自白——接下这桩主持聚会的差事时，我并没有打算自白。沃尔特·惠特曼——我说弟兄们，那可是个血管里流着红血、摸得着土地的脉搏、爱着同类的人！——沃尔特·惠特曼有一行诗钉在我的记忆里。他说：‘我说，这些州真正而长久的伟大，必在于它们的宗教。’这是沃尔特的话。我本打算拿它做我讲道的题目，虽然我知道题目本该出自《圣经》。此刻，最后一刻，我改了主意。到底还是用好书上的吧。我先宣布经文，然后自白，之后剩下的工夫用来讲道。哪位女士或先生若要离席，请趁现在，自白之前，我完全应许；不然就请安坐到礼拜结束，否则后果是被我在我的报纸——《俄克拉何马维格沃姆报》，下星期四付印——创刊号上点名丑化。要离席的请现在起立，尽量安静地走到后面去。请给各位离席的——呃——礼拜者让路。”
+
+一场地震也许能在这屏息期待的寂静中挪动一个礼拜者：比这小的天灾肯定不行。扬西手捧《圣经》等着，脸上一个甜美而灿烂的微笑。他安静地等着，攥住那顶闷热帐篷里众人的眼睛。一种力量仿佛从他身上流进他们，牵引他们，钉住他们，迷住他们。
+
+===Original===
+
+Yet in his eyes, and in the great head raised now as it so rarely was, there was that which sent a warning pang of fear through Sabra. She, too, felt his magnetic draw, but mingled with it was a dreadful terror﻿—a stab of premonition. The little pitted places in the skin of forehead and cheeks were somehow more noticeable. Twice she had seen his eyes look like that.
+Yancey waited yet another moment. Then he drew a long breath. “My text is from Proverbs. ‘There is a lion in the way; a lion is in the streets.’ Friends, there is a lion in the streets of Osage, our fair city, soon to be Queen of the Great Southwest. A lion is in the streets. And I have been a liar and a coward and an avaricious knave. For I pretended not to have knowledge which I have; and I went about asking for information of this lion﻿—though I would change the word ‘lion’ to ‘jackal’ or ‘dirty skunk’ if I did not feel it to be sacrilege to take liberties with Holy Writ﻿—when already I had proof positive of his guilt﻿—proof in writing, for which I paid, and about which I said nothing. And the reason for this deceit of mine I am ashamed to confess to you, but I shall confess it. I intended to announce to you all today that I had this knowledge, and I meant to announce to you from this pulpit﻿—” he glanced down at the roulette table﻿—“from this platform﻿—that I would publish this knowledge in the columns of the *Oklahoma Wigwam* on Thursday, hoping thereby to gain profit and fame because of the circulation which this would gain for my paper, starting it off with a bang!” At the word “bang,” uttered with much vehemence, the congregation of Osage’s First Methodist, Episcopal, Lutheran, etc., church jumped noticeably and nervously. “Friends and fellow citizens, I repent of my greed and of my desire for self-advancement at the expense of this community. I no longer intend to withhold, for my own profit, the name of the jackal in a lion’s skin who, by threats of sudden death, has held this town abjectly terrorized. I stand here to announce to you that the name of that skunk, that skulking fiend and soulless murderer who shot down Jack Pegler when his back was turned﻿—that coward and poltroon﻿—” he was gesturing with his Bible in his hand, brandishing it aloft﻿—“was none other than﻿—”
+He dropped the Bible to the floor as if by accident, in his rage.
+
+===Chinese===
+
+可是在他的眼睛里，在他此刻难得地高高抬起的巨头里，有什么东西叫萨布拉心口掠过一阵恐惧的预警。她也感到他磁石般的吸力，可吸力里掺着一种可怕的惊悸——一阵预感的刺痛。他额头和面颊上那些麻坑，不知怎么更显眼了。她见过他那双眼睛这样的神色，两次。
+
+扬西又等了片刻。随后他深深吸了口气。“我的经文出自《箴言》：‘路中有狮子，街上有狮子。’朋友们，奥色治——我们这座快要做大西南王后的美丽城市——的街上有狮子。街上有狮子。而我一直是撒谎者、懦夫和贪财的无赖。因为我假装不知道我知道的事；我到处去打听这头狮子的底细——倘若不是觉得擅改圣经有渎神之罪，我就要把‘狮子’改成‘豺狼’或‘臭鼬’了——其实我早拿到了他罪行铁证——白纸黑字的证据，我花了钱买来的，却一个字没提。这桩欺瞒的原委，我羞于向你们承认，可我要承认。我本打算今天当众宣布我握有这消息，我还要从这个讲坛上——”他低头瞟了一眼轮盘赌台——“从这个台子上宣布，我将在星期四的《俄克拉何马维格沃姆报》上刊出这消息，指望借此给我的报纸赢来销路，一炮打响，捞取名利！”说到“打响”，他咬得极重，奥色治第一卫理公会、圣公会、信义会等等教会的会众明显地、神经质地一跳。“朋友们，同胞们，我为我的贪心、为我想拿这地方公众换取自己前程的念头悔改了。我不再打算为了自己的好处，隐瞒那个披着狮子皮的豺狼的名字——他靠突然死亡的威胁，把全镇吓得匍匐在地。我站在这里向你们宣布：那条臭鼬，那个鬼祟的恶魔、没心肝的凶手，趁杰克·佩格勒背过身去把他打死的那个懦夫、那个胆小鬼——”他手里挥着《圣经》，高举过头——“不是别人，正是——”
+
+盛怒之下，他把《圣经》失手掉在了地上。
+
+===Original===
+
+As he stooped for it, on that instant, there was the crack of a revolver, a bullet from a six-shooter in the rear of the tent sang past the spot where his head had been, and there appeared in the white surface of the tent a tiny circlet of blue that was the Oklahoma sky. But before that dot of blue appeared Yancey Cravat had raised himself halfway from the hips, had fired from the waist without, seemingly, pausing to take aim. His thumb flicked the hammer. That was all. The crack of his six-shooter was, in fact, so close on the heels of that first report that the two seemed almost simultaneous. The congregation was now on its feet, en masse, its back to the roulette table pulpit. Its eyes were on one figure; its breath was suspended. That figure﻿—a man﻿—was seen to perform some curious antics. He looked, first of all, surprised. With his left hand he had gripped one of the taut tent ropes, and now, with his hand still grasping the hempen line, his fingers slipping gently along it, as though loath to let go, he sank to the floor, sat there a moment, as if in meditation, loosed his hand’s hold of the rope, turned slightly, rolled over on one side and lay there, quite still.
+“﻿—Lon Yountis,” finished Yancey, neatly concluding his sentence and now holding an ivory-mounted six-shooter in right and left hand.
+Screams. Shouts. A stampede for the door. Then the voice of Yancey Cravat, powerful, compelling, above the roar. He sent one shot through the dome of the tent to command attention. “Stop! Stand where you are! The first person who stampedes this crowd gets a bullet. Shut that tent flap, Jesse, like I told you to this morning. Louie Hefner, remove the body and do your duty.”
+“Okeh, Yancey. It’s self-defense and justifiable homicide.”
+“I know it, Louis. ﻿… Fellow citizens! We will forego the sermon this morning, but next Sabbath, if requested, I shall be glad to take the pulpit again, unless a suitable and ordained minister of God can be procured. The subject of my sermon for next Sabbath will be from Proverbs 26:27: ‘Whoso diggeth a pit shall fall therein’﻿ ﻿… This church meeting, brethren and sisters, will now be concluded with prayer.” There was a little thudding, scuffling sound as a heavy, inert burden was carried out through the tent flap into the noonday sunshine.
+
+===Chinese===
+
+他俯身去捡，就在这一瞬，一声左轮枪响，帐篷后部一柄六响枪射出的子弹，嗖地擦过他头颅方才所在的地方；帐篷的白布上出现一个蓝色的小圆点——那是俄克拉何马的天空。可在那一点蓝色出现之前，扬西·克拉瓦特已从腰胯半直起来，齐腰开火，看也不看，仿佛全不用瞄准。拇指一撩击锤。就这样。他那六响枪的脆响，紧跟着头一声枪响，两声几乎混作一声。会众全体起立，背朝轮盘赌坛。所有眼睛盯住一个人影；所有的呼吸都停了。那个人影——一个男人——做出几个古怪的举动。他先是惊讶。左手抓住了一根绷紧的帐篷绳，这时，手仍攥着那根麻绳，手指顺着绳轻轻滑下去，仿佛舍不得撒手，他瘫倒在地板上，坐了一忽儿，像在沉思，松开手，微微一侧身，翻过去，躺着，不动了。
+
+“——朗·扬蒂斯。”扬西干净利落地收完他那句话，此刻左右手各握一柄镶象牙的六响枪。
+
+尖叫。喊嚷。朝门口的奔逃。随后是扬西·克拉瓦特的嗓音，雄浑，威严，压过喧声。他朝帐篷顶开了一枪，叫大家肃静。“站住！原地站好！第一个带头奔逃的吃我一颗子弹。把帐篷门帘关上，杰西，照我今早吩咐你的。路易·赫夫纳，把尸体抬走，履行你的职责。”
+
+“成，扬西。这是自卫，正当杀人。”
+
+“我知道，路易。……同胞们！今天上午的讲道取消，可下个安息日，若蒙不弃，只要请不到合适的、受过圣职的上帝仆人，我乐意再登此坛。我下安息日讲道的经文，出自《箴言》二十六章二十七节：‘挖陷坑的，自己必掉在其中’……弟兄姊妹们，本次教会聚会，现在以祈祷结束。”一阵沉闷的、拖拽的窸窣，一具沉重而瘫软的东西被抬出门帘，抬进了正午的阳光。
+
+===Original===
+
+His six-shooters still in his hands, Yancey Cravat bowed his magnificent buffalo head﻿—but not too far﻿—and sent the thrilling tones of his beautiful voice out into the agitated crowd before him.
+“… bless this community, O Lord.﻿ ﻿…”
+
+===Chinese===
+
+六响枪仍在手里，扬西·克拉瓦特低下他那颗壮丽的野牛头——只低到一定分寸——把那副美丽嗓音激荡的音调，送进面前骚动的人群。
+
+“……主啊，求你赐福这方水土。……”
+
 ## X / 十
 ===Original===
 
@@ -3610,335 +3601,6 @@ Five years passed before she saw him again.
 他轻轻把她放下，去了，半个身子拧在鞍上朝着她，白阔边帽高举在手里，黑色鬈发在俄克拉何马的劲风里翻飞。
 五年过去，她才又见到他。
 
-## XIX / 十九
-===Original===
-
-Cim was nineteen, Donna fifteen. And now Sabra lived quite alone in the new house on Kihekah Street, except for a colored woman servant sent from Kansas. She ran the paper alone, as she wished it run. She ordered the house as she wished it. She very nearly ran the town of Osage. She was a power in the Territory. And Yancey was gone, Cim was gone, Donna was gone. Sabra had refused to compromise with life, and life had take matters out of her hands.
-Donna was away at an Eastern finishing school﻿—Miss Dignum’s on the Hudson. Yancey had opposed that, of course. It had been Sabra’s idea to send Donna east to school.
-“East?” Yancey had said. “Kansas City?”
-“Certainly not.”
-“Oh﻿—Chicago.”
-“I mean New York.”
-“You’re crazy.”
-“I didn’t expect you to approve. I suppose you’d like her to go to an Indian school. Donna’s an unusual girl. She’s not a beauty and never will be, but she’s brilliant, that’s what she is. Brilliant. I don’t mean intellectual. You needn’t smile. I mean that she’s got the ambition and the insight and the foresight, too, of a woman of twice her age.”
-“I’m sorry to hear that.”
-“I’m not. She’s like Mamma in many ways, only she’s got intelligence and drive. She doesn’t get along with the girls here﻿—Maurine Turket and Gazelle Slaughter and Jewel Riggs and Czarina McKee, and those. She’s different. They go switching up and down Pawhuska Avenue. They’ll marry one of these tobacco-chewing loafers and settle down like vegetables. Well, she won’t. I’ll see to that.”
-“Going to marry her off to an Eastern potentate﻿—at fifteen?”
-“You wait. You’ll see. She knows what she wants. She’ll get it, too.”
-“Sure it isn’t you who know what you want her to want?”
-But Sabra had sent her off to Miss Dignum’s on a diet of prunes and prisms that even her high-and-mighty old grandmother Felice Venable approved.
-Cim, walking the prairies beyond Osage with that peculiar light step of his, his eyes cast down; prowling the draws and sprawling upon the clay banks of the rivers that ran so red through the Red Man’s Territory, said that he wanted to be a geologist. He spoke of the Colorado School of Mines. He worked in the *Wigwam* office and hated it. He could pi a case of type more quickly and completely than a drunken tramp printer. The familiar “shrdlu etaoin” was likely to appear in any column in which he had a hand.
-
-===Chinese===
-
-西姆十九岁，唐娜十五岁。如今萨布拉独自住在基赫卡街（Kihekah Street）的新房子里，身边只有一个从堪萨斯来的黑人女仆。报纸她一个人办，照她的意思办。家务她一个人做主，照她的意思做。奥塞奇镇也差不多是她说了算。她是这片领地里一个有分量的人物。而扬西走了，西姆走了，唐娜也走了。萨布拉不肯跟生活妥协，生活便索性把事情从她手里夺了过去。
-唐娜远在东部一所女子精修学校念书——哈得孙河畔的迪格纳姆小姐学校。扬西自然反对这件事。把唐娜送到东部去上学，是萨布拉的主意。
-“东部？”扬西当时说。“堪萨斯城？”
-“当然不是。”
-“哦——芝加哥。”
-“我指的是纽约。”
-“你疯了。”
-“我没指望你赞成。我看你想让她上印第安人学校。唐娜这孩子不寻常。她不是美人，永远也成不了美人，可她聪明——就是这么回事。聪明。我不是说书念得好那种聪明。你不用笑。我是说，她有抱负，有眼光，还有远见，是年纪比她大一倍的女人才有的。”
-“听你这么说我真难过。”
-“我可不难过。她很多地方像妈妈，只是她有头脑、有闯劲。她跟这儿的姑娘们合不来——莫琳·特基特啦、加泽尔·斯劳特啦、朱厄尔·里格斯啦、查琳娜·麦基啦，那一群。她跟她们不一样。她们成天扭着腰肢在波哈斯卡大街上晃来晃去，将来嫁给哪个嚼烟叶的二流子，然后像棵蔬菜似的扎下根来。哼，她不会。这点我自有办法。”
-“打算把她许给东部的什么大人物——她才十五岁？”
-“你等着瞧吧。她知道自己要什么。她也拿得着。”
-“敢说不是你替她想好了她该要什么？”
-可萨布拉还是把她送进了迪格纳姆小姐学校，吃那套规行矩步的严苛管教——连她那位高高在上的老外婆费利斯·维纳布尔（Felice Venable）都点头称是。
-西姆呢，常以他那特有的轻步子、垂着眼在奥塞奇镇外的草原上走；在洼地里逡巡，在那些流经红种人领地、红得发亮的河的泥岸上摊手摊脚地躺着。他说他想当个地质学家。他提到过科罗拉多矿业学院。他在《维格沃姆报》馆里做事，恨透了这份差事。他弄乱一整箱活字，比一个喝醉的流浪排字工还快、还彻底。凡是他经手的版面，随时可能冒出排字工都认得的“shrdlu etaoin”那路倒版乱字。
-
-===Original===
-
-Even Jesse Rickey, his mournful mustaches more drooping than ever, protested to Yancey.
-“She can’t make a newspaper man out of that kid,” he said. “Not in a million years. Newspaper men are born, not made. Cim, he just naturally hates news, let alone a newspaper office. He was born without a nose for news, like a fellow that’s born without an arm, or something. You can’t grow it if you haven’t got it.”
-“I know it,” said Yancey, wearily. “He’ll find a way out.”
-For the first time a rival newspaper flourished in the town of Osage. The town was scarcely large enough to support two daily papers, but Yancey’s political attitude so often was at variance with the feeling of the Territory politicians that the new daily, slipshod and dishonest though it was, and owned body and soul by Territorial interests, achieved a degree of popularity.
-Sabra, unable to dictate the policy of the *Wigwam* with Yancey at its head, had to content herself with the management of its mechanical workings and with its increasingly important social and club columns. Osage swarmed with meetings, committees, lodges, Knights of This and Sisters of That. The Philomathean and the Twentieth Century clubs began to go in for Civic Betterment, and no Osage merchant or professional man was safe from cajoling and unattractive females in shirtwaists and skirts and eyeglasses demanding his name signed to this or that petition (with a contribution. Whatever you feel that you can give, Mr. Hefner. Of course, as a leading business man﻿ ﻿…).
-They planted shrubs about the cinder-strewn environs of the Santa Fe and the Katy depots. They agitated for the immediate paving of Pawhuska Avenue (it wasn’t done). The Ladies of the Eastern Star. The Venus Lodge. Sisters of Rebekah. Daughters of the Southwest. They came into the *Wigwam* office with notices to be printed about lodge suppers and church sociables. Strangely enough, they were likely to stay longer and to chat more freely if Yancey and not Sabra were there to receive them. Sabra was polite but businesslike to her own sex encountered in office hours. But Yancey made himself utterly charming. He could no more help it than he could help breathing. It was almost functional with him. He made the stout, commonplace, middle-aged women feel that they were royal﻿—and seductive.
-
-===Chinese===
-
-连杰西·里基（Jesse Rickey）都跟扬西诉起苦来，他那两撇愁苦的胡子耷拉得比先前更厉害了。
-“那孩子当不了报人，”他说。“一百万年也当不了。报人是天生生成的，不是造就出来的。西姆这孩子，天生就讨厌新闻，更别说报馆了。他生下来就没有新闻鼻子，就像有人生下来缺条胳膊什么的。没有的东西，长不出来。”
-“我知道，”扬西疲惫地说。“他自己会找出路的。”
-奥塞奇镇头一回有了一家兴旺的对头报纸。这么个镇子，养活两份日报本来勉强，可是扬西的政治立场常常跟领地政客们的心思拧着，于是这份新日报——虽说办得潦草、来路不正，又让领地的利益集团买了身家性命——居然颇得了些人心。
-扬西当着家，萨布拉左右不了《维格沃姆报》的方针，只好退而经管它的排印事务，兼管那份越来越有分量的社交与社团栏目。奥塞奇镇上到处是开会、委员会、联谊会，什么什么骑士团、什么什么姐妹会。菲洛马西安读书会和二十世纪俱乐部开始搞起“市政改良”来，镇上没有一个商人或专业人士躲得开那些好纠缠、又不讨人喜欢的女人——衬衫式上衣、长裙、架着眼镜，逼着人在这样那样的请愿书上签名（外加捐款。您量力而行，赫夫纳先生。当然啦，您是有头有脸的生意人……）。
-她们在圣菲车站和凯蒂车站周围煤渣遍地的近旁种上灌木。她们鼓动立刻给波哈斯卡大街铺路面（没铺成）。东方之星妇女会。维纳斯分会。丽贝卡姐妹会。西南部女儿会。她们拿着要付印的会餐启事、教堂联谊会启事，走进《维格沃姆报》馆。奇怪的是，若接待她们的是扬西而不是萨布拉，她们往往坐得更久、聊得更放。萨布拉对办公时间遇上自己的同性，客气归客气，公事公办。扬西却把自己弄得魅力十足。这跟呼吸一样，由不得他。在他几乎是生理本能。他让那些粗壮、平庸的中年妇女觉得自己高贵无比——而且风情万种。
-
-===Original===
-
-He flattered them with his fine eyes; he bowed them to the door; their eyeglasses quivered. He was likely, on their departure, to crumple their carefully worded notice and throw it on the floor. Sabra, though she made short work of the visiting Venuses and Rebekahs, ran their notice and, if necessary, carefully rewrote it.
-“God A’mighty!” he would groan at noonday dinner. “The office was full of Wenuses this morning. Like a swarm of overstuffed locusts.”
-Sabra was at the head of many of these Betterment movements. Also if there could be said to be anything so formal as society in Osage, Sabra Cravat was the leader of it. She was the first to electrify the ladies of the Twentieth Century Culture Club by serving them Waldorf salad﻿—that abominable mixture of apple cubes, chopped nuts, whipped cream, and mayonnaise. The club fell upon it with little cries and murmurs. Thereafter it was served at club meetings until Osage husbands, returning home to supper after a day’s work, and being offered this salvage from the feast, would push it aside with masculine contempt for its contents and roar, “I can’t eat this stuff. Fix me some bacon and eggs.”
-From this culinary and social triumph Sabra proceeded to pineapple and marshmallow salad, the recipe for which had been sent her by Donna in the East. Its indirect effects were fatal.
-When it again became her turn to act as hostess to the members of the club she made her preparations for the afternoon meeting, held at the grisly hour of half-past two. Refreshments were invariably served at four. With all arrangements made, she was confronted by Ruby Big Elk with the astounding statement that this was a great Indian Festival day (September, and the corn dances were on) and that she must go to the Reservation in time for the Mescal Ceremony.
-“You can’t go,” said Sabra, flatly. Midday dinner was over. Yancey had returned to the office. Cim was lounging in the hammock on the porch. For answer Ruby turned and walked with her stately, irritating step into her own room just off the kitchen and closed the door.
-“Well,” shouted Sabra in the tones of Felice Venable herself, “if you do go you needn’t come back.” She marched out to the front porch, where the sight of the lounging Cim only aggravated her annoyance.
-“This ends it. That girl has got to leave.”
-“What girl?”
-“Ruby.
-
-===Chinese===
-
-他用那双俊眼奉承她们；一路鞠着躬把她们送出门；她们的眼镜直颤。她们一走，他多半会随手把那份字斟句酌的启事揉成一团，扔在地上。萨布拉呢，虽然三言两语打发掉来访的维纳斯们和丽贝卡们，启事却照登不误，必要时还细心改写一遍。
-“老天爷！”吃午饭时他会哀叹。“今天上午报馆里全是维纳斯。像一群撑肥了的蝗虫。”
-这些改良运动，多半由萨布拉领头。再说，奥塞奇若真称得上有所谓的上流社会，那领头的也是萨布拉·克拉瓦特。她头一个端出华尔道夫沙拉，叫二十世纪文化俱乐部的太太们惊为奇珍——那种苹果丁、碎果仁、打发的奶油和蛋黄酱的可怕混合物。俱乐部的太太们扑上去，啧啧地小声惊叹。从此每次开会必上这道菜，直到奥塞奇的丈夫们劳碌一天回家吃晚饭，被让以这道宴席残羹，都会带着男人对这类东西的轻蔑把它推到一边，吼道：“这玩意儿我没法吃。给我煎点咸肉鸡蛋。”
-这一烹调与社交上的胜利之后，萨布拉进而做起了菠萝棉花糖沙拉，方子是唐娜从东部寄来的。它的间接后果是致命的。
-轮到她再次做东招待俱乐部会员的时候，她为下午的聚会做好了一切准备——聚会在可怕的两点半举行。茶点照例四点上。万事俱备，鲁比·大鹿（Ruby Big Elk）却迎面给了她一个惊人的声明：今天是印第安人的大节日（九月了，玉米舞正跳着），她必须赶去保留地参加麦斯卡尔仪式。
-“你不能去。”萨布拉斩钉截铁地说。午饭已过。扬西回报馆去了。西姆在门廊的吊床上晃悠。鲁比只回了她一个转身，迈着那庄重而气人的步子走进紧挨厨房的自己的房间，关上了门。
-“好啊，”萨布拉用十足费利斯·维纳布尔的腔调嚷道，“你要去就别回来了。”她大步走到前廊，一眼看见那个晃晃悠悠的西姆，火气更大了。
-“到此为止了。那丫头非走不可。”
-“哪个丫头？”
-“鲁比。”
-
-===Original===
-
-Twenty women this afternoon, and she says she’s going to the Reservation. They’ll be here at half-past two.” It was rather incoherent, but Cim, surprisingly enough, seemed to understand.
-“But she told you a month ago.”
-“Told me what? How do you know?”
-“Because she told me she told you, ever so long ago.”
-“Maybe she did. She never mentioned it again. I can’t be expected to remember every time the Indians have one of their powwows. I told her she couldn’t go. She’s in there getting ready. Well, this ends it. She needn’t come back.”
-She flounced into the kitchen. There stood a mild-mannered young Indian girl unknown to her.
-“What do you want?”
-“I am here,” the girl answered, composedly, “to take Ruby Big Elk’s place this afternoon. I am Cherokee. She told me to come.” She plucked Ruby’s blue and white checked gingham apron off the hook behind the door and tied it around her waist.
-“Well!” gasped Sabra, relieved, but still angry. Through the kitchen window she saw Cim hitching up the two pintos to the racy little yellow phaeton that Yancey had bought. She must run out and tell him before he left. He had seemed disturbed. She was glad he was clearing out. She liked having the men folks out of the way when afternoon company was due.
-Ruby’s door opened. The girl came out. Her appearance was amazing. She wore a dress of white doeskin hanging straight from shoulders to ankles, and as soft and pliable as velvet. The hem was fringed. Front, sleeves, collar were finely beaded in an intricate pattern that was more like embroidery than beading. On her feet were moccasins in ivory white and as exquisitely beaded as the dress. It was the robe of a princess. Her dark Indian eyes were alive. Her skin seemed to glow in contrast with the garment. The girl was, for the moment, almost beautiful.
-“Hello, Theresa Jump.﻿ ﻿… This is Theresa Jump. She will do my work this day. I have told her. She knows about the pineapple and marshmallow salad.” For a moment it seemed to Sabra that just the faintest shadow of amusement flitted over Ruby’s face as she said this. But then, Sabra never had pretended to understand these Indians. “I will be back tomorrow morning.”
-She walked slowly out of the house by way of the kitchen door, across the yard with her slow insolent dragging step. A stab of suspicion cut Sabra. She flew to the back porch, stood there a moment.
-
-===Chinese===
-
-“今天下午二十个客人，她倒说她要去保留地。她们两点半就到。”话没头没脑，可西姆居然像是听懂了。
-“可她一个月前就跟你说了。”
-“跟我说什么？你怎么知道？”
-“因为她跟我说过她早就跟你说过，好久了。”
-“也许说过吧。她再没提过。印第安人每回开他们的帕瓦，总不能指望我回回都记住。我告诉她不能去。她正在屋里收拾呢。好，到此为止。她不用回来了。”
-她气冲冲地闯进厨房。那儿站着一个陌生的、举止文静的印第安年轻姑娘。
-“你要什么？”
-“我是来，”姑娘从容不迫地答道，“今天下午替鲁比·大鹿的班的。我是切罗基人。是她叫我来的。”她从门后的挂钩上取下鲁比那件蓝白格布围裙，系在腰上。
-“哎呀！”萨布拉舒了口气，可气还没消。透过厨房的窗子，她看见西姆正把两匹花斑马套上扬西买的那辆时髦的黄色小敞篷快马车。得赶在他走之前跑出去告诉他。他方才像是心绪不宁。她巴不得他走开。下午有客的时候，她喜欢把家里的男人们打发得远远的。
-鲁比的房门开了。姑娘走了出来。她的模样叫人吃惊。她穿一件白色鹿皮裙，从肩直垂到脚踝，柔软得像丝绒。裙摆缀着流苏。前襟、袖子、领口都细密地缀着珠子，纹样繁复，与其说是缀珠，不如说是刺绣。脚上一双象牙白的鹿皮鞋，缀珠精巧得同那裙子一样。这是一身公主的衣裳。她那双印第安人的黑眼睛亮了起来。衬着这身衣裳，她的皮肤仿佛在发光。这姑娘此刻，几乎是个美人。
-“你好，特里萨·江普。……这是特里萨·江普（Theresa Jump）。今天的活她替我干。我都交代过了。菠萝棉花糖沙拉她也知道怎么做。”说这话时，萨布拉仿佛看见鲁比脸上掠过一丝极淡的笑意。不过话说回来，这些印第安人，萨布拉本来就从不假装看得懂。“我明早回来。”
-她慢吞吞地穿过厨房门走出屋子，迈着那迟缓、傲慢、拖沓的步子穿过院子。一阵疑心的刺痛扎了萨布拉一下。她飞奔到后廊，在那里站了片刻。
-
-===Original===
-
-Ruby Big Elk walked slowly toward the barn. Cim drove out with the phaeton and pintos. He saw the Indian woman in her white doeskin dress. His eyes shone enormous. He lifted his head as though to breathe deeply. At that look in his face Sabra ran across the yard. One hand was at her breast, as though an Indian arrow had pierced her. Ruby had set one foot in its cream white moccasin on the buggy step. Cim held out his free hand.
-Sabra reached them, panting. “Where are you going?”
-“I’m driving Ruby out to the Reservation.”
-“No, you’re not. No, you’re not.” She put one hand in a futile gesture on the buggy wheel, as though to stop them by main force. She knew she must not lose her dignity before this Indian woman﻿—before her son. Yet this thing was, to her way of thinking, monstrous.
-Cim gathered up the reins, his eyes on the restive ponies. “I may stay to see some of the dancing and the Mescal Ceremony. Father says it’s very interesting. Big Elk has invited me.”
-“Your father knows you’re going? Like this?”
-“Oh, yes.” He cast a slight, an oblique glance at her hand on the wheel. Her hand dropped heavily to her side. He spoke to the horses. They were off. Ruby Big Elk looked straight ahead. She had uttered no word. Sabra turned and walked back to the house. The hot tears blinded her. She was choking. But her pride spoke, even then. You must not go the kitchen way. That Indian girl will see you. They are all alike. You must go around by the front way. Pretend it is nothing. Oh, God, what shall I do! All those women this afternoon. Perhaps I am making a fuss over nothing. Why shouldn’t he take the Indian girl out to the Reservation and stop an hour or two to see the dances and the rites?﻿ ﻿… His face! His face when he saw her in that dress.
-She bathed her eyes, powdered her nose, changed her dress, came into the kitchen, smiling. “… the pineapple cut into chunks about like this. Then you snip the marshmallow into it with the scissors. Mix whipped cream into your mayonnaise﻿ ﻿… a cherry on top﻿ ﻿… little thin sandwiches﻿ ﻿… damp napkin﻿ ﻿…” She went into the sitting room, adjusted a shade, plumped a pillow. The door bell rang. “Howdy-do, Mrs. Nisbett.﻿ ﻿… No, you’re not. You’re just on time. It’s everybody else who’s late.” She thought, “Women are wonderful. No man could do what I am doing. Smiling and chatting when I am almost crazy.”
-
-===Chinese===
-
-鲁比·大鹿朝牲口棚慢慢走去。西姆驾着那辆敞篷快马车、带着两匹花斑马驶出来。他看见了那穿白鹿皮裙的印第安女人。他的眼睛霎时亮得吓人。他仰起头，仿佛要深深吸一口气。一看见他脸上的那种神情，萨布拉就跑着穿过了院子。一只手按在胸前，仿佛一支印第安箭射穿了她。鲁比一只穿象牙白鹿皮鞋的脚已踏上马车踏板。西姆腾出一只手伸了过去。
-萨布拉喘着气赶到跟前。“你们去哪儿？”
-“我送鲁比去保留地。”
-“不行，你不能去。你不能去。”她一只手虚虚地按在车轮上，那手势毫无用处，仿佛想凭蛮力拦住他们。她知道，在这个印第安女人面前——在自己儿子面前——绝不能失了体面。可是在她看来，这件事是骇人听闻的。
-西姆收拢缰绳，眼睛盯着躁动的两匹小马。“我可能留下看看跳舞和麦斯卡尔仪式。爸爸说很有意思。大鹿（Big Elk）请了我。”
-“你爸爸知道你去？就这么去？”
-“哦，知道。”他斜斜地、淡淡地瞥了一眼她按在车轮上的那只手。那只手沉沉地垂回身侧。他吆喝一声马。车走了。鲁比·大鹿直视着前方。她一个字也没说。萨布拉转身走回屋去。热泪糊住了她的眼。她喘不上气来。可即便那时，她的自尊还在说话。不能走厨房那边。那个印第安丫头会看见的。她们全是一路货。得绕前面走。装作什么事都没有。哦，上帝，我可怎么办！今天下午还有那么多女人。也许我是小题大做了。他送那印第安姑娘去保留地，待一两个钟头看看舞蹈和仪式，又有什么不行？……他的脸！他看见她穿那身衣裳时的那张脸！
-她洗了眼睛，扑了鼻粉，换了衣裳，笑着走进厨房。“……菠萝切成差不多这么大的块儿。再用剪子把棉花糖剪进去。蛋黄酱里拌上打发的奶油……顶上搁一颗樱桃……小小的薄片三明治……餐巾要垫湿的……”她走进客厅，正正灯罩，拍松靠垫。门铃响了。“你好啊，尼斯比特太太。……哪儿的话，你没迟到。你来得不早不晚，是别人都迟到了。”她想：“女人真了不起。我做的这些事，没有哪个男人做得来。人都快疯了，还能笑着聊天。”
-
-===Original===
-
-Her fine dark eyes were luminous. Her clear ivory skin was tinged now with a spot of red on either cheek. She looked very handsome.
-Theresa Jump proved clumsy and unteachable. Sabra herself mixed and served the pineapple and marshmallow salad, and though this novelty proved a great success, the triumph of serving it was spoiled for Sabra. She bundled the girl off at six, after the dishes were done. Wearily she began to set the house to rights, but Yancey came home to a confusion of chairs and squashed pillows, a mingled odor of perfumery and coffee; a litter of cake crumbs, bits of embroidery silk, and crumpled tea napkins. His huge frame moving about the cluttered sitting room made these feminine remnants seem ridiculous. The disorder of the household irked him. Worst of all, Sabra, relieved now of her guests, was free to pour out upon him all the pent-up wrath, anxiety, and shock of the past few hours. Ruby. Cim. Theresa Jump. Peyote. Osages. If his own father allows such things﻿—what will people say﻿—no use trying to make something of yourself.
-Yancey, usually so glib with quotations from this or that sonorous passage of poetry, said little. He did not even try to cajole her into a better humor with his flattery, his charm, his tenderness. His eyes were bloodshot, his hand more unsteady than usual. He had been drinking even more than was his wont, she knew that at once. By no means drunk (she had never seen him really drunk﻿—no one had﻿—he was seemingly incapable of reaching a visible state of drunkenness), he was in one of his fits of moody depression. The great shoulders sagged. The splendid head lolled on his breast. He seemed sunk in gloomy thought. She felt that he hardly heard what she was saying. She herself could eat nothing. She set a place for him at the dining-room table and plumped down before him a dish of the absurd salad, a cup of coffee, some cake, a plate of the leftover sandwiches, their edges curled dismally.
-“What’s this?” he said.
-“Pineapple and marshmallow salad. With Ruby gone and all, I didn’t get anything for your supper﻿—I was so upset﻿—all those women﻿ ﻿…”
-He sat looking down at the slippery mass on his plate. His great arms were spread out on the table before him. The beautiful hands were opening and closing convulsively. So a mastodon might have looked at a worm.
-
-===Chinese===
-
-她那双漂亮的黑眼睛莹莹发亮。光洁的象牙色皮肤上，此刻两颊各透出一块红晕。她看起来非常动人。
-特里萨·江普又笨手笨脚，又教不会。菠萝棉花糖沙拉只得萨布拉自己拌、自己端，这道新鲜菜虽然大获成功，出风头的乐趣对萨布拉却全毁了。六点钟，碗碟收拾停当，她便打发那姑娘走了。她疲惫地开始收拾屋子，而扬西回到的，是一屋子东倒西歪的椅子和压塌的靠垫，一股香水和咖啡混合的气味；满地蛋糕渣、绣花丝线头和揉皱的茶点餐巾。他高大的身躯在凌乱的客厅里走动，把这些女人的残余衬得愈发可笑。家里的乱糟糟使他烦躁。最糟的是，萨布拉送走了客人，正可以把她几个钟头里积压的怒火、焦虑和惊骇，一股脑儿倒在他身上。鲁比。西姆。特里萨·江普。佩奥特。奥塞奇人。连他亲爹都容许这种事——人家会怎么说——再想出人头地也是白搭。
-扬西素来惯于随口引用这段那段铿锵的诗句，此刻却很少说话。他甚至没有试图用奉承、魅力和温存哄她消气。他两眼通红，手比平常抖得更厉害。他喝得比平日更多，这一点她一眼就看出来了。绝没有醉（她从没见他真醉过——谁也没见过——他像是根本到不了让人看得出来的醉态），他正陷在他那阵阴郁的消沉里。宽阔的肩膀塌着。那颗气派的脑袋垂在胸前。他像是沉在阴郁的思绪里。她觉得他几乎没听她在说什么。她自己什么也吃不下。她在餐桌上给他摆好位置，往他面前咚地放下一盘那种荒唐的沙拉、一杯咖啡、几块蛋糕、一碟剩下的三明治，边角凄凄地卷着。
-“这是什么？”他说。
-“菠萝棉花糖沙拉。鲁比一走，乱成一团，你的晚饭我没来得及弄——我心里乱得很——那么些个女人……”
-他坐着，低头看盘子里那摊滑腻腻的东西。两条大臂摊开在面前的桌上。那双漂亮的手痉挛着一开一合。一头乳齿象看着一条虫子，大概也就是这样。
-
-===Original===
-
-“Pineapple and marshmallow salad,” he repeated, thoughtfully, almost wonderingly. Suddenly he threw back the magnificent head and began to laugh. Peal after peal of Herculean laughter. “Pineapple and marsh﻿—” choking, the tears running down his cheeks. Sabra was angry, then frightened. For as suddenly as he had begun to laugh he became serious. He stood up, one hand on the table. Then he seemed to pull his whole body together like a tiger who is about to spring. He stood thus a moment, swaying a little. “ ‘*Actum est de republica.*’ ”
-“What?” said Sabra, sharply.
-“Latin, Latin, my love. Pineapple and marshmallow salad! ‘It is all over with the Republic.’ ” She shrugged her shoulders impatiently. Yancey turned, stiffly, like a soldier, walked out of the room, flicked his white sombrero off the hall rack and put it on at the usual jaunty angle, went down the porch stair with his light, graceful step, to the sidewalk and up the street, the great head lowered, the arms swinging despondently at his sides.
-Sabra went on with her work of tidying up the house. Her eyes burned, her throat was constricted. Men! Men! Cim off with that squaw. Yancey angry because she had given him this very feminine dish of leftovers. What was the use of working, what was the use of pride, what was the use of ambition for your children, your home, your town if this was all it amounted to? Her work done, she allowed herself the luxury of a deliberate and cleansing storm of tears.
-Eight o’clock. She heated some of the afternoon coffee and drank it sitting at the kitchen table. She went out on the front porch. Darkness had come on. A hot September evening. The crickets squeaked and ground away in the weeds. She was conscious of an aching weariness in all her body, but she could not sleep. Her eyes felt as though they were being pulled apart by invisible fingers. She put her palms over them, to shut them, to cool them. Nine. Ten. Eleven. Twelve. She undressed, unpinned the braids of her thick hair, brushed it, plaited it for the night. All the time she was listening. Listening. One.
-Suddenly she began to dress again with icy fumbling fingers. She did up her hair, put on her hat and a jacket. She closed the door behind her, locked it, slipped the key into the mail box. The *Wigwam* office. Yancey was not there. The office was dark.
-
-===Chinese===
-
-“菠萝棉花糖沙拉，”他若有所思地、几乎带着惊奇地重复了一遍。突然，那颗气派的头向后一仰，他大笑起来。一阵接一阵大力神般的狂笑。“菠萝和棉——”笑得直呛，眼泪顺着腮帮子往下淌。萨布拉先是生气，继而害怕。因为他笑得突然，变得也突然——他一下严肃起来。他站起身，一只手撑在桌上。随即他仿佛把整个身子收紧，像一头就要扑出去的老虎。他那样立了片刻，微微摇晃着。“‘共和国这下完了。’”
-“什么？”萨布拉厉声问。
-“拉丁文，拉丁文，我的爱人。菠萝棉花糖沙拉！‘共和国这回是全完了。’”她不耐烦地耸耸肩。扬西僵直地转个身，像个士兵，走出房间，从门厅衣帽架上拂下他那顶白阔边帽，照老样子歪歪地戴上，迈着轻快优雅的步子下了门廊台阶，走上人行道，沿街去了，那颗大脑袋低着，两条手臂垂在身侧颓然摆动。
-萨布拉接着收拾屋子。她两眼发烧，喉咙发紧。男人！男人！西姆跟那个印第安婆娘跑了。扬西呢，为了一盘女人气的残羹剩菜就动了气。要是到头来不过如此，那么操劳有什么用，体面有什么用，为儿女、为家、为镇子抱的那些指望又有什么用？活干完了，她放任自己奢侈地、痛痛快快地哭了一场，哭得畅快淋漓。
-八点钟。她把下午剩下的咖啡热了热，坐在厨房桌边喝了。她走到前廊。天黑下来了。一个燠热的九月黄昏。蟋蟀在草棵子里吱吱磨着。她觉出浑身一种酸痛的疲乏，却睡不着。两眼像是被看不见的手指往外掰着。她把手掌捂上去，想合上它们，凉凉它们。九点。十点。十一点。十二点。她脱了衣裳，解开浓发的发辫，梳过，编成睡辫。这工夫她一直在听。听着。一点了。
-突然，她用冰凉的、不听使唤的手指重新穿起衣裳。挽好头发，戴上帽子，披了件短外套。她随手带上门，锁好，把钥匙塞进信箱。《维格沃姆报》馆。扬西不在。报馆黑着。
-
-===Original===
-
-She shook the door, rattled the knob, peered in, unlocked it with the key in her handbag. Her heart was pounding, but she was not afraid of the darkness. A cat’s eyes gleamed at her from the printing shop. She struck a light. No one. No one. The linotype machine grinned at her with its white teeth. Its iron arm and hand shook tauntingly at her in the wavering light. With a sudden premonition she ran to Yancey’s desk, opened the drawer in which he kept his holster and six-shooters, now that Osage had become so effete as to make them an unessential article of dress. They were not there. She knew then that Yancey had gone.
-Doc Valliant. She closed and locked the door after her, stepped out into the quiet blackness of Pawhuska Avenue. Doc Valliant. He would go with her. He would drive her out there. But his office and the room at the rear, which was his dwelling, gave forth no response. Gone out somewhere﻿—a case. Down the rickety wooden steps of the two-story brick building. She stood a moment in the street, looking this way and that. She struck her palms together in a kind of agony of futility. She would go alone if she had a horse and buggy. She could rent one at the livery stable. But what would they think﻿—those men at the livery stable? They were the gossips of the town. It would be all over Osage, all over the county. Sabra Cravat driving out into the prairie alone in the middle of the night. Something up. Well, she couldn’t help that. She had to go. She had to get him.
-Toward the livery stable, past the Bixby House. A quiet little figure rose from the blackness of the porch where all through the day the traveling men and loafers sat with their chairs tilted back against the wall. The red coal of his cigar was an eye in the darkness.
-“Sabra! What is this! What are you doing running around at this hour of the night?”
-Sol Levy, sitting there in the Oklahoma night, a lonely little figure, sleepless, brooding. He had never before called her Sabra.
-“Sol! Sol! Cim’s out at the Reservation. Something’s happened. I know. I feel it.”
-He did not scoff at this, as most men would. He seemed to understand her fear, her premonition, and to accept it with Oriental fatalism.
-“What do you want to do?”
-“Take me out there. Hitch up and drive me out there. Cim’s got the buggy. He went out with her.”
-He did not ask where Yancey was. He asked nothing. “Go home,” he said.
-
-===Chinese===
-
-她摇门，咔啦咔啦扭门把手，往里张望，用手袋里的钥匙开了锁。她心口怦怦直跳，却不怕黑。印刷间里有猫眼睛朝她幽幽发亮。她划亮一根火柴。没有人。没有人。莱诺整行铸排机冲她龇着白牙。铁臂铁手在摇曳的光里朝她挑衅地晃。一阵不祥的预感，她奔到扬西的桌前，拉开那个抽屉——奥塞奇如今娇气得把枪套和六响枪当作不必要的行头了，他就把家伙收在那儿。枪不在。她于是明白，扬西走了。
-瓦利安特大夫。她回身锁好门，走进波哈斯卡大街安静的黑暗里。瓦利安特大夫。他会陪她去。他会赶车送她去。可他的诊所以及后面他住的那间屋子，都没有动静。出门了——出诊去了。走下那座两层砖楼摇摇欲坠的木台阶。她在街上站了片刻，东张西望。她痛苦而又无措地合掌拍了一下。要是有一匹马一辆车，她就自己去。车马行里能租。可是那些人会怎么想——车马行里那些人？他们全是镇上的长舌。到明天就会传遍奥塞奇，传遍全县。萨布拉·克拉瓦特半夜三更一个人赶车出了草原。出事了。唉，管不了这些了。她必须去。她必须把他找回来。
-朝车马行去，路过比克斯比旅馆。门廊的黑影里立起一个安静的小个子——白天那门廊上，跑买卖的和闲汉们总把椅子仰靠着墙坐在那儿。他雪茄上那点红火炭，是黑暗中的一只眼睛。
-“萨布拉！这是怎么了！深更半夜的你跑出来做什么？”
-索尔·利维，坐在俄克拉何马的夜色里，一个孤单的小个子，无眠，出神。他从前从没叫过她萨布拉。
-“索尔！索尔！西姆在保留地上。出事了。我知道。我感觉到了。”
-换作大多数男人都会笑话这话，他没有。他像是懂得她的恐惧、她的预感，并以一种东方人的宿命论接受了它。
-“你想怎么办？”
-“带我出去。套上车，赶车送我去。家里那辆车西姆赶走了。他跟她一起去的。”
-他没有问扬西在哪儿。他什么也没问。“回家去，”他说。
-
-===Original===
-
-“Wait on your porch. I will get my rig and come for you. They shouldn’t see you. Do you want me to go home with you first?”
-“No, no. I’m not afraid. I’m not afraid of anything.”
-Sol Levy had two very fine horses; really good animals. They won the races regularly at the local fairs. The little light rig with its smart rubber tires whirled behind them over the red dusty Oklahoma prairie roads. His slim hands were not expert with horses. He was a nervous, jerky driver. They left the town behind them, were swallowed up by the prairie. The Reservation was a full two hours distant. Sabra took off her hat. The night air rushed against her face, cooling it. A half hour.
-“Let me drive, will you, Sol?”
-Without a word he entrusted the reins to her strong, accustomed hands; the hands of one who had come of generations of horse lovers. The animals sensed the change. They leaped ahead in the darkness. The light buggy rocked and bounced over the rutted roads. Sol asked her nothing. They drove in silence. Presently she began to talk, disjointedly. Yet, surprisingly enough, he seemed intuitively to understand﻿—to fill in the gaps with his own instinct and imagination. What she said sounded absurd; he knew it for tragedy.
-“… pineapple and marshmallow salad﻿ ﻿… hates that kind of thing﻿ ﻿… queer for a long time﻿ ﻿… moody﻿ ﻿… drinking﻿ ﻿… Ruby Big Elk﻿ ﻿… Cim﻿ ﻿… his face﻿ ﻿… peyote﻿ ﻿… Mescal Ceremony﻿ ﻿… Osage﻿ ﻿… white doeskin dress﻿ ﻿… Theresa Jump﻿ ﻿…”
-“I see,” said Sol Levy, soothingly. “Sure. Well, sure. The boy will be all right. The boy will be all right. Well, Yancey﻿—you know how he is﻿—Yancey. Do you think he has gone away again? I mean﻿—gone?”
-“I don’t know.” Then, “Yes.”
-Three o’clock and after. They came in sight of the Osage Reservation, a scattered settlement of sterile farms and wooden shanties sprawled on the bare unlovely prairie.
-Darkness. The utter darkness that precedes the dawn. Stillness, except for the thud of their horses’ flying hoofs and the whir and bump of the buggy wheels. Then, as Sabra slowed them down, uncertainly, undecided as to what they might best do, they heard it﻿—the weird wavering cadences of the Mescal song, the hail-like clatter of the gourd rattle shaken vigorously and monotonously; and beneath and above and around it all, reverberating, haunting, ominous, the beat of the buckskin drum.
-
-===Chinese===
-
-“在你家廊子上等着。我去套车来接你。别让人看见你。要不要我先陪你回家？”
-“不，不用。我不怕。我什么都不怕。”
-索尔·利维有两匹极好的马，真正的好牲口，本地集会上的赛马照例是它们赢。那辆小巧轻便、橡胶轮胎崭新漂亮的马车跟在它们后面，在俄克拉何马红尘滚滚的草原路上飞驰。他那双瘦手使不来马。他赶起车来又紧张又生硬地一抽一顿。他们把镇子抛在身后，被草原吞没。保留地足有两个钟头的路。萨布拉摘下帽子。夜风扑在脸上，把它吹凉。半个钟头。
-“让我来赶，行吗，索尔？”
-他一言不发，把缰绳交到她那双有力而熟练的手里；那是爱马人家世世代代传下来的手。牲口觉出了换人。它们在黑暗里撒开脚步。轻车在辙痕纵横的路上颠得直摇晃。索尔什么也没问她。他们默默赶路。过了一会儿她开口说话，语无伦次。然而——真叫人意外——他仿佛凭直觉就懂了——用他自己的本能和想象把缺口补上。她说出来的话听着荒唐；他听出那是悲剧。
-“……菠萝棉花糖沙拉……他讨厌那种东西……好一阵子不对劲……闷闷不乐……喝酒……鲁比·大鹿……西姆……他的脸色……佩奥特……麦斯卡尔仪式……奥塞奇……白鹿皮裙……特蕾莎·贾姆普……”
-“我明白，”索尔·利维宽慰道，“是了。嗯，是了。孩子会没事的。孩子会没事的。至于扬西——你是知道他的——扬西。你觉得他又走了吗？我是说——走了？”
-“我不知道。”顿了顿，“是。”
-三点钟过了。他们望见了奥塞奇保留地——贫瘠的田庄和木棚屋零零落落，摊在光秃秃、不见姿色的草原上。
-黑暗。黎明前那种彻头彻尾的黑暗。寂静，只有他们坐骑飞驰的蹄声和车轮的呼呼与磕碰。接着，萨布拉迟疑地把马放慢，一时还拿不定主意怎样才好，他们听见了——麦斯卡尔歌谣那诡谲摇曳的调子，葫芦响器被用力而单调地摇出的冰雹般的嗒嗒声；而在这一切的底下、上头、四周，回荡着、纠缠着、不祥地响着的，是鹿皮鼓的鼓点。
-
-===Original===
-
-Through the still, cool night air of the prairie it came to them﻿—to the overwrought woman, and to the little peaceful Jew. Barbaric sounds, wild, sinister. She pulled up the horses. They sat a moment, listening. Listening. The drum. The savage sound of the drum.
-Fear was gnawing at her vitals, wringing her very heart with clammy fingers, yet Sabra spoke matter-of-factly, her voice holding a hard little note because she was trying to keep it from quavering.
-“He’ll be in the Mescal teepee next to Big Elk’s House. They built it there when he was Chief, and they still use it regularly for the ceremony. Yancey showed it to me once, when he drove me out here.” She stopped and cleared her throat, for her voice was suddenly husky. She wondered, confusedly, if that sound was the drum or her own heart beating. She gave a little cracked laugh that bordered on hysteria. “A drum in the night. It sounds so terrible. So savage.”
-Sol Levy took the reins from her shaking fingers. “Nothing to be frightened about. A lot of poor ignorant Indians trying to forget their misery. Come.” Perhaps no man ever made a more courageous gesture, for the little sensitive Jew was terribly frightened.
-Uncertainly, in the blackness, they made their way toward the drum beat. Nearer and nearer, louder and louder. And yet all about, darkness, silence. Only that pulsing cry and rattle and beat pounding through the night like the tide. What if he is not there? thought Sabra.
-Sol Levy pulled up in the roadway before the trampled yard that held the Mescal teepee, round, to typify the sun, built of wood, larger than any other building on the Reservation. The horses were frightened, restive. All about in the blackness you heard the stamp of other horses’ hoofs, heard them crunching the dried herbage of the autumn prairie. With difficulty he groped his way to a stump that served as hitching post, tied the horses. As he helped Sabra down her knees suddenly bent, and he caught her as she sank. “Oh! It’s all right. Stiff, I guess﻿—from the ride.” She leaned against him a moment, then straightened determinedly. He took her arm firmly. Together they made their way toward the tent-shaped wooden teepee.
-Two great, silent blanketed figures at the door through which the fitful flame of the sacred fire flared. The figures did not speak. They stood there, barring the way.
-
-===Chinese===
-
-声音穿过草原静止而清凉的夜气传到他们耳朵里——传到这个神经绷到极处的女人耳朵里，和这个小个子的、爱好和平的犹太人耳朵里。野蛮的声音，狂野，凶险。她勒住马。他们坐了片刻，听着。听着。鼓。那鼓的野蛮的声音。
-恐惧啃噬着她的五脏，用黏湿的手指绞着她的心，可萨布拉说话还是就事论事的腔调，嗓音里带一点发硬的尖音，因为她正竭力不让它发颤。
-“他会在麦斯卡尔帐篷里，挨着大鹿家。他做酋长那阵子他们把帐篷建在那儿，如今办仪式照旧用它。扬西带我出来时指给我看过一次。”她停下来清了清嗓子，嗓子突然哑了。她恍恍惚惚地想，那声音是鼓呢，还是她自己的心跳。她发出一声近乎歇斯底里的干笑。“夜里的鼓。听着那么可怕。那么野蛮。”
-索尔·利维从她发抖的指间接过缰绳。“没什么可怕的。不过是一群穷苦无知的印第安人想法子忘了他们的苦楚。走吧。”恐怕再没有哪个男人做出过比这更勇敢的姿态了，因为这个敏感的小个子犹太人怕得厉害。
-他们深一脚浅一脚，在黑暗里朝鼓声走去。越来越近，越来越响。而四周仍旧是黑暗，寂静。只有那哭喊、响器和鼓点像潮水一样搏动着一记记砸透夜。要是他不在呢？萨布拉想。
-索尔·利维把车停在路上，停在一片被踩得精光的地场前——麦斯卡尔帐篷就在那里，圆形，象征太阳，木造，比保留地上任何房子都大。马受了惊，躁动不安。黑暗里四下听得见别的马的蹄声，听得见它们咀嚼秋草原枯草的声音。他费劲地摸到一根当拴马桩用的树桩前，把马拴上。他扶萨布拉下车时，她的膝盖忽然一软，他趁她瘫倒前一把捞住。“哦！没事。僵了吧——坐车坐的。”她靠了他一会儿，随即下定决心似的挺直身子。他紧紧挽住她的胳膊。两人一同朝那座像帐篷一样的木头建筑走去。
-门口立着两条裹毯子的高大身影，一动不动，圣火忽明忽暗的火光从门里闪出来。那两条身影不说话。就那么站着，拦住去路。
-
-===Original===
-
-The little Jew felt Sabra’s arm trembling in his hand. He peered up into the faces of the silent, immobile figures.
-Suddenly, “Hello, Joe!” He turned to Sabra. “It’s Joe Yellow Eyes. He was in the store only yesterday. Say, Joe, the lady here﻿—Mrs. Cravat﻿—she wants her son should come out and go home.”
-The blanketed figures stood silent.
-Suddenly Sabra thought, “This is ridiculous.”
-She loosed her arm. She took a step forward, her profile sharp and clear in the firelight. “I am the woman of Yancey Cravat, the one you call Buffalo Head. If my son is in there I want to take him home now. It is time.”
-“Sure take um home,” replied the blanket that Sol had addressed as Joe Yellow Eyes. He stood aside. Blinking, stumbling a little, Sol and Sabra entered the crowded Mescal teepee.
-The ceremony was almost at an end. With daybreak it would be finished. Blinded by the light, Sabra at first could discern nothing except the central fire and the figure crouched before it. Yet her eyes went this way and that, searching for him. Gradually her vision cleared. The figures within the teepee paid no attention to those two white intruders. They stood there in the doorway, bewildered, terrified; brave.
-In the center a crescent of earth about six inches high curved around a fire built of sticks so arranged that as the ashes fell they formed a second crescent within the other. A man squatted, tending this fire, watchfully, absorbedly. In the center of the crescent, upon a little star of sage twigs, lay the mescal, symbol of the rite. Facing them was the Chief, old Stump Horn, in the place of honor, the emblems of office in his hands﻿—the rattle, the wand, the fan of eagle plumes. All about the teepee crouched or lay blanketed motionless figures. Some sat with heads bowed, other gazed fixedly upon the central mescal button. All had been eating the mescal or drinking a brew in which it had steeped. Now and then a figure would slowly draw the blanket over his head and sink back to receive the vision. And the song went on, the shaking of the gourd rattle, the beat-beat of the buckskin drum. The air of the room was stifling, the room itself scrupulously clean.
-At intervals around the wall, and almost level with the dirt floor, were apertures perhaps sixteen inches square. A little wooden door was shut upon most of these.
-
-===Chinese===
-
-小个子犹太人觉出萨布拉的胳膊在他手里发抖。他仰起脸，去看那两张沉默不动的脸。
-突然，“你好啊，乔！”他转向萨布拉。“这是乔·黄眼睛。昨天还来过铺子里。喂，乔，这位太太——克拉瓦特太太——要她儿子出来，跟他回家。”
-裹毯子的身影默默站着。
-萨布拉突然想：“这多可笑。”
-她抽出胳膊。向前一步，侧影在火光里分明而锐利。“我是扬西·克拉瓦特的女人，就是你们叫野牛头的那个人。要是我儿子在里面，我现在就要带他回家。到时候了。”
-“带走他好啦，”索尔称作乔·黄眼睛的那条毯子答道。他闪到一边。索尔和萨布拉眨着眼、微微踉跄地走进挤满了人的麦斯卡尔帐篷。
-仪式已近尾声。天一亮便要结束。火光刺得萨布拉一时什么也辨不出，只看见当中那堆火和火前蹲着的人影。她的眼睛却四下里转，找他。渐渐地她看清了。帐篷里的人影对这两个白人闯入者毫不理会。他们站在门口，慌乱，恐惧；而又勇敢。
-当中，一道约六英寸高的新月形土埂环着柴火，柴架得讲究，灰烬落下时便在月牙里再围出一道月牙。一个男人蹲着看火，警觉，入神。月牙正中，一小丛鼠尾草细枝摆成的星形上，供着麦斯卡尔——这仪式的圣物。正对着他们的是酋长，年迈的断角，坐在尊位上，掌中握着权力的象征——响器、权杖、鹰羽扇。帐篷四下或蹲或卧着一动不动的人影。有的低头坐着，有的死死盯着当中那枚麦斯卡尔纽扣。人人都嚼过了麦斯卡尔，或是喝了它泡的汁水。不时有人影缓缓把毯子蒙上头，向后一仰，去迎接幻象。歌声继续着，葫芦响器继续摇着，鹿皮鼓一声一声。屋里空气窒闷，屋子本身却干净得一丝不苟。
-四壁间隔着开了一些约十六英寸见方的洞口，几乎与泥地面齐平。多数洞口掩着小木门。
-
-===Original===
-
-Near each lay figures limper, more spent even than the other inert bodies. As Sabra and Sol stood, blinking, they learned the use of these openings. For suddenly nausea overcame one of the Indians crouched in the semicircle near the flame. The man crawled swiftly to one of the little doors, opened it, thrust head and shoulders out into the night air, relieved his body of the drug’s overdose.
-Sabra only turned her eyes away, searching, searching. Then she saw where the boy lay under his gay striped blanket. His face was covered, but she knew. She knew well how the slim body curled in its blankets, how it lay at night, asleep. This was a different sleep, but she knew. They went to him, picking their way over the crouching figures with the fixed trancelike gaze; the recumbent forms that lay so still. She turned back the blanket. His face was smiling, peaceful, lovely.
-She thought, “This is the way I should look at him if he were dead.” Then, “He is dead.” The boy lay breathing quietly. All about the room was an atmosphere of reverie, of swooning bliss. If the Indians looked at all at Sabra, at the Jew, at their efforts to rouse the boy, it was with the eyes of sleepwalkers. Their lips were gently smiling. Sometimes they swayed a little. The sacred fire leaped orange and scarlet and gold. Old Stump Horn wielded his eagle feather fan, back and forth, back and forth. The quavering cadences of the Mescal song rose and fell to the accompaniment of the gourd rattle and the unceasing drum. The white man and woman, frail both, tugged and strained at the inert figure of the boy.
-“Oh, God!” whimpered Sabra. “He’s so heavy. What shall we do?” They bent again, tugged with all their strength, lifted but could not carry him.
-“We must drag him,” Sol said, at last.
-They took an arm each. So, dragging, tugging, past those rapt still forms, past those mazed smiling faces, they struggled with him to the door. The little beads of sweat stood out on her forehead, on her lip. She breathed in choking gasps. Her eyes were wide and staring and dreadful in their determination. The rattle. The drum beat. The high eerie song notes, wordless.
-The blackness of the outer air; past the two towering motionless blanketed figures at the door. Dragging him along the earth, through the trampled weeds.
-“We can’t lift him into the buggy. We can’t﻿—” She ran back to the two at the door.
-
-===Chinese===
-
-每个洞口近旁都躺着人影，比别的那些不动的躯壳更瘫软，更精疲力竭。萨布拉和索尔站着眨眼的工夫，便明白了这些开口的用处。因为靠近火光的半圆里，一个蹲着的印第安人突然恶心起来。那人手脚并用地爬到一扇小门前，推开，把头和肩膀探进夜气里，把身子里多服的药吐了出去。
-萨布拉只把眼移开，找啊，找啊。随后她看见了他躺的地方——在那条鲜艳的条纹毯子底下。脸蒙着，可她认得。那瘦长身子在毯子里怎样蜷着，夜里睡着了怎样躺着，她再熟悉不过。这是一种不一样的睡，可她认得。他们朝他走过去，跨过一个个目光定定的、如痴如醉蹲着的人影，跨过那些躺得死静的躯体。她掀开毯子。那张脸笑着，安详，可爱。
-她想：“他若是死了，我就是这样看他的。”随即又想：“他是死了。”男孩安静地躺着，呼吸着。满屋是一种恍惚的、酥软至乐的气氛。那些印第安人若还看萨布拉一眼，看那犹太人一眼，看他们唤醒男孩的努力一眼，用的也是梦游者的眼睛。他们唇上挂着温柔的笑。有时轻轻摇晃。圣火蹿起橙色、猩红和金色。老断角挥着鹰羽扇，一来，一回，一来，一回。麦斯卡尔歌谣颤巍巍的调子，和着葫芦响器和不停的鼓，起伏着。这一对白人男女，两个人都单薄，拽着拽着男孩那具死沉的身子。
-“哦，上帝！”萨布拉呜咽道。“他这么沉。我们怎么办？”他们又俯下身，用尽力气抬，抬起来了，却抱不动。
-“只得拖他走了。”索尔末了说。
-一人架起一条胳膊。就这样，拖着，拽着，越过那些出神的静影，越过那些迷惘的笑脸，他们架着他挣扎到门口。细汗珠沁在她额头上，唇上。她一口一口噎着喘。她的眼睛睁得老大，直瞪着，那决心怕人。响器。鼓点。尖利诡异的歌音，没有词。
-外面空气的黑；过门口那两条高塔般纹丝不动的裹毯身影。拖着他贴着地，蹚过踩烂的荒草。
-“我们抬他不上车。我们没法——”她跑回门口那两人跟前。
-
-===Original===
-
-She clasped her hands before the one called Joe Yellow Eyes. She lifted her white, agonized face to him. “Help me. Help me.” She made a futile gesture of lifting.
-The Indian looked at her a moment with a dead, unseeing gaze. Flecks of gold and red and yellow danced, reflected in the black pools of his eyes, and died there. Leisurely, wordless, he walked over to where the boy lay, picked him up lightly in his great arms as though he were a sack of meal, swung him into the buggy seat. He turned, then, and went back to his place at the door.
-They drove back to the town of Osage. Cim’s body leaned heavily, slackly against hers; his head lay in her lap, like a little boy’s. One aching arm she held firmly about him to keep him from slipping to the floor of the buggy, so that finally it ceased to ache and became numb. The dawn came, and then the sunrise over the prairie, its red meeting the red of the Oklahoma earth, so that they drove through a fiery furnace.
-She had been quiet enough until now, with a kind of stony quiet. She began to sob; a curious dry racking sound, like a hiccup.
-“Now, now,” said Sol Levy, and made a little comforting noise between tongue and teeth. “So bad it isn’t. What did the boy do, he went out to see the sights on the Reservation and try what it was like to eat this dope stuff﻿—this peyote. Say, when I was a boy I did lots worse.”
-She did not seem to pay much heed to this, but it must have penetrated her numbed brain at last, for presently she stopped the painful sobbing and looked down at his lovely smiling face in her lap, the long lashes, like a girl’s, resting so fragilely on the olive cheek.
-“He wanted to go. I wouldn’t let him. Is is too late, Sol?”
-“Go? Go where?”
-“The Colorado School of Mines. Geology.”
-“Too late! That kid there! Don’t talk foolish. September. This is the time to go. It just starts. Sure he’ll go.”
-They drove through the yard, over Sabra’s carefully tended grass, of which she was so proud, right to the edge of the porch steps, and so, dragging again and pulling, they got him in, undressed him; she washed his dust-smeared face.
-“Well,” said Sol Levy. “I guess I go and open the store and then have a good cup of coffee.”
-She put out her hand. Her lower lip was caught between her teeth, sharp and tight. Her face was distorted absurdly with her effort not to cry.
-
-===Chinese===
-
-她在那个叫乔·黄眼睛的人面前合起双手。她朝他仰起自己惨白的、痛楚的脸。“帮我。帮我。”她做了一个徒劳的抬举姿势。
-那印第安人用一种死的、什么都不看的目光望了她片刻。金色、红色、黄色的光斑在他眼睛的黑潭里跳着，映着，熄灭在那里。他慢悠悠地、一言不发地走到男孩躺着的地方，两条粗臂轻轻把他抱起，像抱一袋面粉，把他悠上车座。然后转身，回到门口他的位置上去了。
-他们驱车回奥塞奇镇。西姆的身子沉沉地、松松地倚着她；他的头枕在她膝上，像个小男孩。她用一条酸痛的胳膊紧紧搂住他，不叫他滑到车板上，搂到末了那胳膊不再酸痛，麻了。天亮起来，随后草原上日出，那红碰上俄克拉何马红土的红，他们便像驱车穿过一座烈火的炉子。
-直到此刻她都够安静，一种石头的安静。她开始啜泣；一种古怪的、干涩的、抽搐的声音，像打嗝。
-“好了，好了，”索尔·利维说，用舌齿间发出一点安慰的细响。“没那么糟。这孩子做什么了，他不过是出去逛逛保留地，尝尝这迷魂药是什么滋味——这佩奥特。我说，我小时候干的糟心事多着呢。”
-这些话她像是没大听进去，可它终究渗进了她麻木的脑子，因为不多时她止住了那痛苦的抽噎，低头看膝上那张含笑的、可爱的脸，长长的睫毛，像女孩的，那样纤弱地覆在橄榄色的脸颊上。
-“他想去。我不让。还来得及吗，索尔？”
-“想去？去哪儿？”
-“科罗拉多矿业学院。地质。”
-“来不及！那孩子！别说傻话。九月。正是去的时候。才开学呢。他当然能去。”
-他们把车赶进院子，碾过萨布拉精心侍弄、引以为傲的草地，一直赶到游廊台阶边上，然后又拖又拽，把他弄进屋，脱了衣裳；她洗去他脸上抹的尘土。
-“好了，”索尔·利维说，“我该去开铺子门，然后喝杯好咖啡了。”
-她伸出手来。下唇咬在齿间，紧紧的。她的脸为了不哭，扭曲得近乎滑稽。
-
-===Original===
-
-But when he would have patted her grimed and trembling hand with his own, in a gesture of comforting, she caught his hand to her lips and kissed it.
-The sound of the horses’ hoofs died away on the still morning air. She looked down at Cim. She thought, I will take a bath, and then I will have some coffee, too. Yancey has gone again. Has left me. I know that. How do I know it? Well, nothing more can happen to me now. I have had it all, and I have borne it. Nothing more can happen to me now.
-
-===Chinese===
-
-可当他也要用自己的手拍拍她那只污黑发抖的手、以示安慰时，她却一把抓过那只手，贴上自己的唇，吻了它。
-马蹄声在寂静的晨气里远去，消逝。她低头看西姆。她想，我要洗个澡，然后我也喝点咖啡。扬西又走了。丢下我了。我知道的。我怎么知道的？唔，如今再没有什么能落到我头上了。该来的都来过了，我都受了。如今再没有什么能落到我头上了。
-
 ## XV / 十五
 ===Original===
 
@@ -4982,6 +4644,335 @@ He nodded his magnificent head slowly, sadly. “Many times. Many times.”
 “‘人活着，不是单靠食物。’他还得有梦，不然日子熬不下去。所以印第安人才转向佩奥特。他在梦里找到安宁、慰藉和美。”
 一个可怕的疑念掠过萨布拉。“扬西·克拉瓦特，你是不是也——”
 他那颗气派的头缓缓地、哀伤地点了点。“很多次。很多次。”
+
+## XIX / 十九
+===Original===
+
+Cim was nineteen, Donna fifteen. And now Sabra lived quite alone in the new house on Kihekah Street, except for a colored woman servant sent from Kansas. She ran the paper alone, as she wished it run. She ordered the house as she wished it. She very nearly ran the town of Osage. She was a power in the Territory. And Yancey was gone, Cim was gone, Donna was gone. Sabra had refused to compromise with life, and life had take matters out of her hands.
+Donna was away at an Eastern finishing school﻿—Miss Dignum’s on the Hudson. Yancey had opposed that, of course. It had been Sabra’s idea to send Donna east to school.
+“East?” Yancey had said. “Kansas City?”
+“Certainly not.”
+“Oh﻿—Chicago.”
+“I mean New York.”
+“You’re crazy.”
+“I didn’t expect you to approve. I suppose you’d like her to go to an Indian school. Donna’s an unusual girl. She’s not a beauty and never will be, but she’s brilliant, that’s what she is. Brilliant. I don’t mean intellectual. You needn’t smile. I mean that she’s got the ambition and the insight and the foresight, too, of a woman of twice her age.”
+“I’m sorry to hear that.”
+“I’m not. She’s like Mamma in many ways, only she’s got intelligence and drive. She doesn’t get along with the girls here﻿—Maurine Turket and Gazelle Slaughter and Jewel Riggs and Czarina McKee, and those. She’s different. They go switching up and down Pawhuska Avenue. They’ll marry one of these tobacco-chewing loafers and settle down like vegetables. Well, she won’t. I’ll see to that.”
+“Going to marry her off to an Eastern potentate﻿—at fifteen?”
+“You wait. You’ll see. She knows what she wants. She’ll get it, too.”
+“Sure it isn’t you who know what you want her to want?”
+But Sabra had sent her off to Miss Dignum’s on a diet of prunes and prisms that even her high-and-mighty old grandmother Felice Venable approved.
+Cim, walking the prairies beyond Osage with that peculiar light step of his, his eyes cast down; prowling the draws and sprawling upon the clay banks of the rivers that ran so red through the Red Man’s Territory, said that he wanted to be a geologist. He spoke of the Colorado School of Mines. He worked in the *Wigwam* office and hated it. He could pi a case of type more quickly and completely than a drunken tramp printer. The familiar “shrdlu etaoin” was likely to appear in any column in which he had a hand.
+
+===Chinese===
+
+西姆十九岁，唐娜十五岁。如今萨布拉独自住在基赫卡街（Kihekah Street）的新房子里，身边只有一个从堪萨斯来的黑人女仆。报纸她一个人办，照她的意思办。家务她一个人做主，照她的意思做。奥塞奇镇也差不多是她说了算。她是这片领地里一个有分量的人物。而扬西走了，西姆走了，唐娜也走了。萨布拉不肯跟生活妥协，生活便索性把事情从她手里夺了过去。
+唐娜远在东部一所女子精修学校念书——哈得孙河畔的迪格纳姆小姐学校。扬西自然反对这件事。把唐娜送到东部去上学，是萨布拉的主意。
+“东部？”扬西当时说。“堪萨斯城？”
+“当然不是。”
+“哦——芝加哥。”
+“我指的是纽约。”
+“你疯了。”
+“我没指望你赞成。我看你想让她上印第安人学校。唐娜这孩子不寻常。她不是美人，永远也成不了美人，可她聪明——就是这么回事。聪明。我不是说书念得好那种聪明。你不用笑。我是说，她有抱负，有眼光，还有远见，是年纪比她大一倍的女人才有的。”
+“听你这么说我真难过。”
+“我可不难过。她很多地方像妈妈，只是她有头脑、有闯劲。她跟这儿的姑娘们合不来——莫琳·特基特啦、加泽尔·斯劳特啦、朱厄尔·里格斯啦、查琳娜·麦基啦，那一群。她跟她们不一样。她们成天扭着腰肢在波哈斯卡大街上晃来晃去，将来嫁给哪个嚼烟叶的二流子，然后像棵蔬菜似的扎下根来。哼，她不会。这点我自有办法。”
+“打算把她许给东部的什么大人物——她才十五岁？”
+“你等着瞧吧。她知道自己要什么。她也拿得着。”
+“敢说不是你替她想好了她该要什么？”
+可萨布拉还是把她送进了迪格纳姆小姐学校，吃那套规行矩步的严苛管教——连她那位高高在上的老外婆费利斯·维纳布尔（Felice Venable）都点头称是。
+西姆呢，常以他那特有的轻步子、垂着眼在奥塞奇镇外的草原上走；在洼地里逡巡，在那些流经红种人领地、红得发亮的河的泥岸上摊手摊脚地躺着。他说他想当个地质学家。他提到过科罗拉多矿业学院。他在《维格沃姆报》馆里做事，恨透了这份差事。他弄乱一整箱活字，比一个喝醉的流浪排字工还快、还彻底。凡是他经手的版面，随时可能冒出排字工都认得的“shrdlu etaoin”那路倒版乱字。
+
+===Original===
+
+Even Jesse Rickey, his mournful mustaches more drooping than ever, protested to Yancey.
+“She can’t make a newspaper man out of that kid,” he said. “Not in a million years. Newspaper men are born, not made. Cim, he just naturally hates news, let alone a newspaper office. He was born without a nose for news, like a fellow that’s born without an arm, or something. You can’t grow it if you haven’t got it.”
+“I know it,” said Yancey, wearily. “He’ll find a way out.”
+For the first time a rival newspaper flourished in the town of Osage. The town was scarcely large enough to support two daily papers, but Yancey’s political attitude so often was at variance with the feeling of the Territory politicians that the new daily, slipshod and dishonest though it was, and owned body and soul by Territorial interests, achieved a degree of popularity.
+Sabra, unable to dictate the policy of the *Wigwam* with Yancey at its head, had to content herself with the management of its mechanical workings and with its increasingly important social and club columns. Osage swarmed with meetings, committees, lodges, Knights of This and Sisters of That. The Philomathean and the Twentieth Century clubs began to go in for Civic Betterment, and no Osage merchant or professional man was safe from cajoling and unattractive females in shirtwaists and skirts and eyeglasses demanding his name signed to this or that petition (with a contribution. Whatever you feel that you can give, Mr. Hefner. Of course, as a leading business man﻿ ﻿…).
+They planted shrubs about the cinder-strewn environs of the Santa Fe and the Katy depots. They agitated for the immediate paving of Pawhuska Avenue (it wasn’t done). The Ladies of the Eastern Star. The Venus Lodge. Sisters of Rebekah. Daughters of the Southwest. They came into the *Wigwam* office with notices to be printed about lodge suppers and church sociables. Strangely enough, they were likely to stay longer and to chat more freely if Yancey and not Sabra were there to receive them. Sabra was polite but businesslike to her own sex encountered in office hours. But Yancey made himself utterly charming. He could no more help it than he could help breathing. It was almost functional with him. He made the stout, commonplace, middle-aged women feel that they were royal﻿—and seductive.
+
+===Chinese===
+
+连杰西·里基（Jesse Rickey）都跟扬西诉起苦来，他那两撇愁苦的胡子耷拉得比先前更厉害了。
+“那孩子当不了报人，”他说。“一百万年也当不了。报人是天生生成的，不是造就出来的。西姆这孩子，天生就讨厌新闻，更别说报馆了。他生下来就没有新闻鼻子，就像有人生下来缺条胳膊什么的。没有的东西，长不出来。”
+“我知道，”扬西疲惫地说。“他自己会找出路的。”
+奥塞奇镇头一回有了一家兴旺的对头报纸。这么个镇子，养活两份日报本来勉强，可是扬西的政治立场常常跟领地政客们的心思拧着，于是这份新日报——虽说办得潦草、来路不正，又让领地的利益集团买了身家性命——居然颇得了些人心。
+扬西当着家，萨布拉左右不了《维格沃姆报》的方针，只好退而经管它的排印事务，兼管那份越来越有分量的社交与社团栏目。奥塞奇镇上到处是开会、委员会、联谊会，什么什么骑士团、什么什么姐妹会。菲洛马西安读书会和二十世纪俱乐部开始搞起“市政改良”来，镇上没有一个商人或专业人士躲得开那些好纠缠、又不讨人喜欢的女人——衬衫式上衣、长裙、架着眼镜，逼着人在这样那样的请愿书上签名（外加捐款。您量力而行，赫夫纳先生。当然啦，您是有头有脸的生意人……）。
+她们在圣菲车站和凯蒂车站周围煤渣遍地的近旁种上灌木。她们鼓动立刻给波哈斯卡大街铺路面（没铺成）。东方之星妇女会。维纳斯分会。丽贝卡姐妹会。西南部女儿会。她们拿着要付印的会餐启事、教堂联谊会启事，走进《维格沃姆报》馆。奇怪的是，若接待她们的是扬西而不是萨布拉，她们往往坐得更久、聊得更放。萨布拉对办公时间遇上自己的同性，客气归客气，公事公办。扬西却把自己弄得魅力十足。这跟呼吸一样，由不得他。在他几乎是生理本能。他让那些粗壮、平庸的中年妇女觉得自己高贵无比——而且风情万种。
+
+===Original===
+
+He flattered them with his fine eyes; he bowed them to the door; their eyeglasses quivered. He was likely, on their departure, to crumple their carefully worded notice and throw it on the floor. Sabra, though she made short work of the visiting Venuses and Rebekahs, ran their notice and, if necessary, carefully rewrote it.
+“God A’mighty!” he would groan at noonday dinner. “The office was full of Wenuses this morning. Like a swarm of overstuffed locusts.”
+Sabra was at the head of many of these Betterment movements. Also if there could be said to be anything so formal as society in Osage, Sabra Cravat was the leader of it. She was the first to electrify the ladies of the Twentieth Century Culture Club by serving them Waldorf salad﻿—that abominable mixture of apple cubes, chopped nuts, whipped cream, and mayonnaise. The club fell upon it with little cries and murmurs. Thereafter it was served at club meetings until Osage husbands, returning home to supper after a day’s work, and being offered this salvage from the feast, would push it aside with masculine contempt for its contents and roar, “I can’t eat this stuff. Fix me some bacon and eggs.”
+From this culinary and social triumph Sabra proceeded to pineapple and marshmallow salad, the recipe for which had been sent her by Donna in the East. Its indirect effects were fatal.
+When it again became her turn to act as hostess to the members of the club she made her preparations for the afternoon meeting, held at the grisly hour of half-past two. Refreshments were invariably served at four. With all arrangements made, she was confronted by Ruby Big Elk with the astounding statement that this was a great Indian Festival day (September, and the corn dances were on) and that she must go to the Reservation in time for the Mescal Ceremony.
+“You can’t go,” said Sabra, flatly. Midday dinner was over. Yancey had returned to the office. Cim was lounging in the hammock on the porch. For answer Ruby turned and walked with her stately, irritating step into her own room just off the kitchen and closed the door.
+“Well,” shouted Sabra in the tones of Felice Venable herself, “if you do go you needn’t come back.” She marched out to the front porch, where the sight of the lounging Cim only aggravated her annoyance.
+“This ends it. That girl has got to leave.”
+“What girl?”
+“Ruby.
+
+===Chinese===
+
+他用那双俊眼奉承她们；一路鞠着躬把她们送出门；她们的眼镜直颤。她们一走，他多半会随手把那份字斟句酌的启事揉成一团，扔在地上。萨布拉呢，虽然三言两语打发掉来访的维纳斯们和丽贝卡们，启事却照登不误，必要时还细心改写一遍。
+“老天爷！”吃午饭时他会哀叹。“今天上午报馆里全是维纳斯。像一群撑肥了的蝗虫。”
+这些改良运动，多半由萨布拉领头。再说，奥塞奇若真称得上有所谓的上流社会，那领头的也是萨布拉·克拉瓦特。她头一个端出华尔道夫沙拉，叫二十世纪文化俱乐部的太太们惊为奇珍——那种苹果丁、碎果仁、打发的奶油和蛋黄酱的可怕混合物。俱乐部的太太们扑上去，啧啧地小声惊叹。从此每次开会必上这道菜，直到奥塞奇的丈夫们劳碌一天回家吃晚饭，被让以这道宴席残羹，都会带着男人对这类东西的轻蔑把它推到一边，吼道：“这玩意儿我没法吃。给我煎点咸肉鸡蛋。”
+这一烹调与社交上的胜利之后，萨布拉进而做起了菠萝棉花糖沙拉，方子是唐娜从东部寄来的。它的间接后果是致命的。
+轮到她再次做东招待俱乐部会员的时候，她为下午的聚会做好了一切准备——聚会在可怕的两点半举行。茶点照例四点上。万事俱备，鲁比·大鹿（Ruby Big Elk）却迎面给了她一个惊人的声明：今天是印第安人的大节日（九月了，玉米舞正跳着），她必须赶去保留地参加麦斯卡尔仪式。
+“你不能去。”萨布拉斩钉截铁地说。午饭已过。扬西回报馆去了。西姆在门廊的吊床上晃悠。鲁比只回了她一个转身，迈着那庄重而气人的步子走进紧挨厨房的自己的房间，关上了门。
+“好啊，”萨布拉用十足费利斯·维纳布尔的腔调嚷道，“你要去就别回来了。”她大步走到前廊，一眼看见那个晃晃悠悠的西姆，火气更大了。
+“到此为止了。那丫头非走不可。”
+“哪个丫头？”
+“鲁比。”
+
+===Original===
+
+Twenty women this afternoon, and she says she’s going to the Reservation. They’ll be here at half-past two.” It was rather incoherent, but Cim, surprisingly enough, seemed to understand.
+“But she told you a month ago.”
+“Told me what? How do you know?”
+“Because she told me she told you, ever so long ago.”
+“Maybe she did. She never mentioned it again. I can’t be expected to remember every time the Indians have one of their powwows. I told her she couldn’t go. She’s in there getting ready. Well, this ends it. She needn’t come back.”
+She flounced into the kitchen. There stood a mild-mannered young Indian girl unknown to her.
+“What do you want?”
+“I am here,” the girl answered, composedly, “to take Ruby Big Elk’s place this afternoon. I am Cherokee. She told me to come.” She plucked Ruby’s blue and white checked gingham apron off the hook behind the door and tied it around her waist.
+“Well!” gasped Sabra, relieved, but still angry. Through the kitchen window she saw Cim hitching up the two pintos to the racy little yellow phaeton that Yancey had bought. She must run out and tell him before he left. He had seemed disturbed. She was glad he was clearing out. She liked having the men folks out of the way when afternoon company was due.
+Ruby’s door opened. The girl came out. Her appearance was amazing. She wore a dress of white doeskin hanging straight from shoulders to ankles, and as soft and pliable as velvet. The hem was fringed. Front, sleeves, collar were finely beaded in an intricate pattern that was more like embroidery than beading. On her feet were moccasins in ivory white and as exquisitely beaded as the dress. It was the robe of a princess. Her dark Indian eyes were alive. Her skin seemed to glow in contrast with the garment. The girl was, for the moment, almost beautiful.
+“Hello, Theresa Jump.﻿ ﻿… This is Theresa Jump. She will do my work this day. I have told her. She knows about the pineapple and marshmallow salad.” For a moment it seemed to Sabra that just the faintest shadow of amusement flitted over Ruby’s face as she said this. But then, Sabra never had pretended to understand these Indians. “I will be back tomorrow morning.”
+She walked slowly out of the house by way of the kitchen door, across the yard with her slow insolent dragging step. A stab of suspicion cut Sabra. She flew to the back porch, stood there a moment.
+
+===Chinese===
+
+“今天下午二十个客人，她倒说她要去保留地。她们两点半就到。”话没头没脑，可西姆居然像是听懂了。
+“可她一个月前就跟你说了。”
+“跟我说什么？你怎么知道？”
+“因为她跟我说过她早就跟你说过，好久了。”
+“也许说过吧。她再没提过。印第安人每回开他们的帕瓦，总不能指望我回回都记住。我告诉她不能去。她正在屋里收拾呢。好，到此为止。她不用回来了。”
+她气冲冲地闯进厨房。那儿站着一个陌生的、举止文静的印第安年轻姑娘。
+“你要什么？”
+“我是来，”姑娘从容不迫地答道，“今天下午替鲁比·大鹿的班的。我是切罗基人。是她叫我来的。”她从门后的挂钩上取下鲁比那件蓝白格布围裙，系在腰上。
+“哎呀！”萨布拉舒了口气，可气还没消。透过厨房的窗子，她看见西姆正把两匹花斑马套上扬西买的那辆时髦的黄色小敞篷快马车。得赶在他走之前跑出去告诉他。他方才像是心绪不宁。她巴不得他走开。下午有客的时候，她喜欢把家里的男人们打发得远远的。
+鲁比的房门开了。姑娘走了出来。她的模样叫人吃惊。她穿一件白色鹿皮裙，从肩直垂到脚踝，柔软得像丝绒。裙摆缀着流苏。前襟、袖子、领口都细密地缀着珠子，纹样繁复，与其说是缀珠，不如说是刺绣。脚上一双象牙白的鹿皮鞋，缀珠精巧得同那裙子一样。这是一身公主的衣裳。她那双印第安人的黑眼睛亮了起来。衬着这身衣裳，她的皮肤仿佛在发光。这姑娘此刻，几乎是个美人。
+“你好，特里萨·江普。……这是特里萨·江普（Theresa Jump）。今天的活她替我干。我都交代过了。菠萝棉花糖沙拉她也知道怎么做。”说这话时，萨布拉仿佛看见鲁比脸上掠过一丝极淡的笑意。不过话说回来，这些印第安人，萨布拉本来就从不假装看得懂。“我明早回来。”
+她慢吞吞地穿过厨房门走出屋子，迈着那迟缓、傲慢、拖沓的步子穿过院子。一阵疑心的刺痛扎了萨布拉一下。她飞奔到后廊，在那里站了片刻。
+
+===Original===
+
+Ruby Big Elk walked slowly toward the barn. Cim drove out with the phaeton and pintos. He saw the Indian woman in her white doeskin dress. His eyes shone enormous. He lifted his head as though to breathe deeply. At that look in his face Sabra ran across the yard. One hand was at her breast, as though an Indian arrow had pierced her. Ruby had set one foot in its cream white moccasin on the buggy step. Cim held out his free hand.
+Sabra reached them, panting. “Where are you going?”
+“I’m driving Ruby out to the Reservation.”
+“No, you’re not. No, you’re not.” She put one hand in a futile gesture on the buggy wheel, as though to stop them by main force. She knew she must not lose her dignity before this Indian woman﻿—before her son. Yet this thing was, to her way of thinking, monstrous.
+Cim gathered up the reins, his eyes on the restive ponies. “I may stay to see some of the dancing and the Mescal Ceremony. Father says it’s very interesting. Big Elk has invited me.”
+“Your father knows you’re going? Like this?”
+“Oh, yes.” He cast a slight, an oblique glance at her hand on the wheel. Her hand dropped heavily to her side. He spoke to the horses. They were off. Ruby Big Elk looked straight ahead. She had uttered no word. Sabra turned and walked back to the house. The hot tears blinded her. She was choking. But her pride spoke, even then. You must not go the kitchen way. That Indian girl will see you. They are all alike. You must go around by the front way. Pretend it is nothing. Oh, God, what shall I do! All those women this afternoon. Perhaps I am making a fuss over nothing. Why shouldn’t he take the Indian girl out to the Reservation and stop an hour or two to see the dances and the rites?﻿ ﻿… His face! His face when he saw her in that dress.
+She bathed her eyes, powdered her nose, changed her dress, came into the kitchen, smiling. “… the pineapple cut into chunks about like this. Then you snip the marshmallow into it with the scissors. Mix whipped cream into your mayonnaise﻿ ﻿… a cherry on top﻿ ﻿… little thin sandwiches﻿ ﻿… damp napkin﻿ ﻿…” She went into the sitting room, adjusted a shade, plumped a pillow. The door bell rang. “Howdy-do, Mrs. Nisbett.﻿ ﻿… No, you’re not. You’re just on time. It’s everybody else who’s late.” She thought, “Women are wonderful. No man could do what I am doing. Smiling and chatting when I am almost crazy.”
+
+===Chinese===
+
+鲁比·大鹿朝牲口棚慢慢走去。西姆驾着那辆敞篷快马车、带着两匹花斑马驶出来。他看见了那穿白鹿皮裙的印第安女人。他的眼睛霎时亮得吓人。他仰起头，仿佛要深深吸一口气。一看见他脸上的那种神情，萨布拉就跑着穿过了院子。一只手按在胸前，仿佛一支印第安箭射穿了她。鲁比一只穿象牙白鹿皮鞋的脚已踏上马车踏板。西姆腾出一只手伸了过去。
+萨布拉喘着气赶到跟前。“你们去哪儿？”
+“我送鲁比去保留地。”
+“不行，你不能去。你不能去。”她一只手虚虚地按在车轮上，那手势毫无用处，仿佛想凭蛮力拦住他们。她知道，在这个印第安女人面前——在自己儿子面前——绝不能失了体面。可是在她看来，这件事是骇人听闻的。
+西姆收拢缰绳，眼睛盯着躁动的两匹小马。“我可能留下看看跳舞和麦斯卡尔仪式。爸爸说很有意思。大鹿（Big Elk）请了我。”
+“你爸爸知道你去？就这么去？”
+“哦，知道。”他斜斜地、淡淡地瞥了一眼她按在车轮上的那只手。那只手沉沉地垂回身侧。他吆喝一声马。车走了。鲁比·大鹿直视着前方。她一个字也没说。萨布拉转身走回屋去。热泪糊住了她的眼。她喘不上气来。可即便那时，她的自尊还在说话。不能走厨房那边。那个印第安丫头会看见的。她们全是一路货。得绕前面走。装作什么事都没有。哦，上帝，我可怎么办！今天下午还有那么多女人。也许我是小题大做了。他送那印第安姑娘去保留地，待一两个钟头看看舞蹈和仪式，又有什么不行？……他的脸！他看见她穿那身衣裳时的那张脸！
+她洗了眼睛，扑了鼻粉，换了衣裳，笑着走进厨房。“……菠萝切成差不多这么大的块儿。再用剪子把棉花糖剪进去。蛋黄酱里拌上打发的奶油……顶上搁一颗樱桃……小小的薄片三明治……餐巾要垫湿的……”她走进客厅，正正灯罩，拍松靠垫。门铃响了。“你好啊，尼斯比特太太。……哪儿的话，你没迟到。你来得不早不晚，是别人都迟到了。”她想：“女人真了不起。我做的这些事，没有哪个男人做得来。人都快疯了，还能笑着聊天。”
+
+===Original===
+
+Her fine dark eyes were luminous. Her clear ivory skin was tinged now with a spot of red on either cheek. She looked very handsome.
+Theresa Jump proved clumsy and unteachable. Sabra herself mixed and served the pineapple and marshmallow salad, and though this novelty proved a great success, the triumph of serving it was spoiled for Sabra. She bundled the girl off at six, after the dishes were done. Wearily she began to set the house to rights, but Yancey came home to a confusion of chairs and squashed pillows, a mingled odor of perfumery and coffee; a litter of cake crumbs, bits of embroidery silk, and crumpled tea napkins. His huge frame moving about the cluttered sitting room made these feminine remnants seem ridiculous. The disorder of the household irked him. Worst of all, Sabra, relieved now of her guests, was free to pour out upon him all the pent-up wrath, anxiety, and shock of the past few hours. Ruby. Cim. Theresa Jump. Peyote. Osages. If his own father allows such things﻿—what will people say﻿—no use trying to make something of yourself.
+Yancey, usually so glib with quotations from this or that sonorous passage of poetry, said little. He did not even try to cajole her into a better humor with his flattery, his charm, his tenderness. His eyes were bloodshot, his hand more unsteady than usual. He had been drinking even more than was his wont, she knew that at once. By no means drunk (she had never seen him really drunk﻿—no one had﻿—he was seemingly incapable of reaching a visible state of drunkenness), he was in one of his fits of moody depression. The great shoulders sagged. The splendid head lolled on his breast. He seemed sunk in gloomy thought. She felt that he hardly heard what she was saying. She herself could eat nothing. She set a place for him at the dining-room table and plumped down before him a dish of the absurd salad, a cup of coffee, some cake, a plate of the leftover sandwiches, their edges curled dismally.
+“What’s this?” he said.
+“Pineapple and marshmallow salad. With Ruby gone and all, I didn’t get anything for your supper﻿—I was so upset﻿—all those women﻿ ﻿…”
+He sat looking down at the slippery mass on his plate. His great arms were spread out on the table before him. The beautiful hands were opening and closing convulsively. So a mastodon might have looked at a worm.
+
+===Chinese===
+
+她那双漂亮的黑眼睛莹莹发亮。光洁的象牙色皮肤上，此刻两颊各透出一块红晕。她看起来非常动人。
+特里萨·江普又笨手笨脚，又教不会。菠萝棉花糖沙拉只得萨布拉自己拌、自己端，这道新鲜菜虽然大获成功，出风头的乐趣对萨布拉却全毁了。六点钟，碗碟收拾停当，她便打发那姑娘走了。她疲惫地开始收拾屋子，而扬西回到的，是一屋子东倒西歪的椅子和压塌的靠垫，一股香水和咖啡混合的气味；满地蛋糕渣、绣花丝线头和揉皱的茶点餐巾。他高大的身躯在凌乱的客厅里走动，把这些女人的残余衬得愈发可笑。家里的乱糟糟使他烦躁。最糟的是，萨布拉送走了客人，正可以把她几个钟头里积压的怒火、焦虑和惊骇，一股脑儿倒在他身上。鲁比。西姆。特里萨·江普。佩奥特。奥塞奇人。连他亲爹都容许这种事——人家会怎么说——再想出人头地也是白搭。
+扬西素来惯于随口引用这段那段铿锵的诗句，此刻却很少说话。他甚至没有试图用奉承、魅力和温存哄她消气。他两眼通红，手比平常抖得更厉害。他喝得比平日更多，这一点她一眼就看出来了。绝没有醉（她从没见他真醉过——谁也没见过——他像是根本到不了让人看得出来的醉态），他正陷在他那阵阴郁的消沉里。宽阔的肩膀塌着。那颗气派的脑袋垂在胸前。他像是沉在阴郁的思绪里。她觉得他几乎没听她在说什么。她自己什么也吃不下。她在餐桌上给他摆好位置，往他面前咚地放下一盘那种荒唐的沙拉、一杯咖啡、几块蛋糕、一碟剩下的三明治，边角凄凄地卷着。
+“这是什么？”他说。
+“菠萝棉花糖沙拉。鲁比一走，乱成一团，你的晚饭我没来得及弄——我心里乱得很——那么些个女人……”
+他坐着，低头看盘子里那摊滑腻腻的东西。两条大臂摊开在面前的桌上。那双漂亮的手痉挛着一开一合。一头乳齿象看着一条虫子，大概也就是这样。
+
+===Original===
+
+“Pineapple and marshmallow salad,” he repeated, thoughtfully, almost wonderingly. Suddenly he threw back the magnificent head and began to laugh. Peal after peal of Herculean laughter. “Pineapple and marsh﻿—” choking, the tears running down his cheeks. Sabra was angry, then frightened. For as suddenly as he had begun to laugh he became serious. He stood up, one hand on the table. Then he seemed to pull his whole body together like a tiger who is about to spring. He stood thus a moment, swaying a little. “ ‘*Actum est de republica.*’ ”
+“What?” said Sabra, sharply.
+“Latin, Latin, my love. Pineapple and marshmallow salad! ‘It is all over with the Republic.’ ” She shrugged her shoulders impatiently. Yancey turned, stiffly, like a soldier, walked out of the room, flicked his white sombrero off the hall rack and put it on at the usual jaunty angle, went down the porch stair with his light, graceful step, to the sidewalk and up the street, the great head lowered, the arms swinging despondently at his sides.
+Sabra went on with her work of tidying up the house. Her eyes burned, her throat was constricted. Men! Men! Cim off with that squaw. Yancey angry because she had given him this very feminine dish of leftovers. What was the use of working, what was the use of pride, what was the use of ambition for your children, your home, your town if this was all it amounted to? Her work done, she allowed herself the luxury of a deliberate and cleansing storm of tears.
+Eight o’clock. She heated some of the afternoon coffee and drank it sitting at the kitchen table. She went out on the front porch. Darkness had come on. A hot September evening. The crickets squeaked and ground away in the weeds. She was conscious of an aching weariness in all her body, but she could not sleep. Her eyes felt as though they were being pulled apart by invisible fingers. She put her palms over them, to shut them, to cool them. Nine. Ten. Eleven. Twelve. She undressed, unpinned the braids of her thick hair, brushed it, plaited it for the night. All the time she was listening. Listening. One.
+Suddenly she began to dress again with icy fumbling fingers. She did up her hair, put on her hat and a jacket. She closed the door behind her, locked it, slipped the key into the mail box. The *Wigwam* office. Yancey was not there. The office was dark.
+
+===Chinese===
+
+“菠萝棉花糖沙拉，”他若有所思地、几乎带着惊奇地重复了一遍。突然，那颗气派的头向后一仰，他大笑起来。一阵接一阵大力神般的狂笑。“菠萝和棉——”笑得直呛，眼泪顺着腮帮子往下淌。萨布拉先是生气，继而害怕。因为他笑得突然，变得也突然——他一下严肃起来。他站起身，一只手撑在桌上。随即他仿佛把整个身子收紧，像一头就要扑出去的老虎。他那样立了片刻，微微摇晃着。“‘共和国这下完了。’”
+“什么？”萨布拉厉声问。
+“拉丁文，拉丁文，我的爱人。菠萝棉花糖沙拉！‘共和国这回是全完了。’”她不耐烦地耸耸肩。扬西僵直地转个身，像个士兵，走出房间，从门厅衣帽架上拂下他那顶白阔边帽，照老样子歪歪地戴上，迈着轻快优雅的步子下了门廊台阶，走上人行道，沿街去了，那颗大脑袋低着，两条手臂垂在身侧颓然摆动。
+萨布拉接着收拾屋子。她两眼发烧，喉咙发紧。男人！男人！西姆跟那个印第安婆娘跑了。扬西呢，为了一盘女人气的残羹剩菜就动了气。要是到头来不过如此，那么操劳有什么用，体面有什么用，为儿女、为家、为镇子抱的那些指望又有什么用？活干完了，她放任自己奢侈地、痛痛快快地哭了一场，哭得畅快淋漓。
+八点钟。她把下午剩下的咖啡热了热，坐在厨房桌边喝了。她走到前廊。天黑下来了。一个燠热的九月黄昏。蟋蟀在草棵子里吱吱磨着。她觉出浑身一种酸痛的疲乏，却睡不着。两眼像是被看不见的手指往外掰着。她把手掌捂上去，想合上它们，凉凉它们。九点。十点。十一点。十二点。她脱了衣裳，解开浓发的发辫，梳过，编成睡辫。这工夫她一直在听。听着。一点了。
+突然，她用冰凉的、不听使唤的手指重新穿起衣裳。挽好头发，戴上帽子，披了件短外套。她随手带上门，锁好，把钥匙塞进信箱。《维格沃姆报》馆。扬西不在。报馆黑着。
+
+===Original===
+
+She shook the door, rattled the knob, peered in, unlocked it with the key in her handbag. Her heart was pounding, but she was not afraid of the darkness. A cat’s eyes gleamed at her from the printing shop. She struck a light. No one. No one. The linotype machine grinned at her with its white teeth. Its iron arm and hand shook tauntingly at her in the wavering light. With a sudden premonition she ran to Yancey’s desk, opened the drawer in which he kept his holster and six-shooters, now that Osage had become so effete as to make them an unessential article of dress. They were not there. She knew then that Yancey had gone.
+Doc Valliant. She closed and locked the door after her, stepped out into the quiet blackness of Pawhuska Avenue. Doc Valliant. He would go with her. He would drive her out there. But his office and the room at the rear, which was his dwelling, gave forth no response. Gone out somewhere﻿—a case. Down the rickety wooden steps of the two-story brick building. She stood a moment in the street, looking this way and that. She struck her palms together in a kind of agony of futility. She would go alone if she had a horse and buggy. She could rent one at the livery stable. But what would they think﻿—those men at the livery stable? They were the gossips of the town. It would be all over Osage, all over the county. Sabra Cravat driving out into the prairie alone in the middle of the night. Something up. Well, she couldn’t help that. She had to go. She had to get him.
+Toward the livery stable, past the Bixby House. A quiet little figure rose from the blackness of the porch where all through the day the traveling men and loafers sat with their chairs tilted back against the wall. The red coal of his cigar was an eye in the darkness.
+“Sabra! What is this! What are you doing running around at this hour of the night?”
+Sol Levy, sitting there in the Oklahoma night, a lonely little figure, sleepless, brooding. He had never before called her Sabra.
+“Sol! Sol! Cim’s out at the Reservation. Something’s happened. I know. I feel it.”
+He did not scoff at this, as most men would. He seemed to understand her fear, her premonition, and to accept it with Oriental fatalism.
+“What do you want to do?”
+“Take me out there. Hitch up and drive me out there. Cim’s got the buggy. He went out with her.”
+He did not ask where Yancey was. He asked nothing. “Go home,” he said.
+
+===Chinese===
+
+她摇门，咔啦咔啦扭门把手，往里张望，用手袋里的钥匙开了锁。她心口怦怦直跳，却不怕黑。印刷间里有猫眼睛朝她幽幽发亮。她划亮一根火柴。没有人。没有人。莱诺整行铸排机冲她龇着白牙。铁臂铁手在摇曳的光里朝她挑衅地晃。一阵不祥的预感，她奔到扬西的桌前，拉开那个抽屉——奥塞奇如今娇气得把枪套和六响枪当作不必要的行头了，他就把家伙收在那儿。枪不在。她于是明白，扬西走了。
+瓦利安特大夫。她回身锁好门，走进波哈斯卡大街安静的黑暗里。瓦利安特大夫。他会陪她去。他会赶车送她去。可他的诊所以及后面他住的那间屋子，都没有动静。出门了——出诊去了。走下那座两层砖楼摇摇欲坠的木台阶。她在街上站了片刻，东张西望。她痛苦而又无措地合掌拍了一下。要是有一匹马一辆车，她就自己去。车马行里能租。可是那些人会怎么想——车马行里那些人？他们全是镇上的长舌。到明天就会传遍奥塞奇，传遍全县。萨布拉·克拉瓦特半夜三更一个人赶车出了草原。出事了。唉，管不了这些了。她必须去。她必须把他找回来。
+朝车马行去，路过比克斯比旅馆。门廊的黑影里立起一个安静的小个子——白天那门廊上，跑买卖的和闲汉们总把椅子仰靠着墙坐在那儿。他雪茄上那点红火炭，是黑暗中的一只眼睛。
+“萨布拉！这是怎么了！深更半夜的你跑出来做什么？”
+索尔·利维，坐在俄克拉何马的夜色里，一个孤单的小个子，无眠，出神。他从前从没叫过她萨布拉。
+“索尔！索尔！西姆在保留地上。出事了。我知道。我感觉到了。”
+换作大多数男人都会笑话这话，他没有。他像是懂得她的恐惧、她的预感，并以一种东方人的宿命论接受了它。
+“你想怎么办？”
+“带我出去。套上车，赶车送我去。家里那辆车西姆赶走了。他跟她一起去的。”
+他没有问扬西在哪儿。他什么也没问。“回家去，”他说。
+
+===Original===
+
+“Wait on your porch. I will get my rig and come for you. They shouldn’t see you. Do you want me to go home with you first?”
+“No, no. I’m not afraid. I’m not afraid of anything.”
+Sol Levy had two very fine horses; really good animals. They won the races regularly at the local fairs. The little light rig with its smart rubber tires whirled behind them over the red dusty Oklahoma prairie roads. His slim hands were not expert with horses. He was a nervous, jerky driver. They left the town behind them, were swallowed up by the prairie. The Reservation was a full two hours distant. Sabra took off her hat. The night air rushed against her face, cooling it. A half hour.
+“Let me drive, will you, Sol?”
+Without a word he entrusted the reins to her strong, accustomed hands; the hands of one who had come of generations of horse lovers. The animals sensed the change. They leaped ahead in the darkness. The light buggy rocked and bounced over the rutted roads. Sol asked her nothing. They drove in silence. Presently she began to talk, disjointedly. Yet, surprisingly enough, he seemed intuitively to understand﻿—to fill in the gaps with his own instinct and imagination. What she said sounded absurd; he knew it for tragedy.
+“… pineapple and marshmallow salad﻿ ﻿… hates that kind of thing﻿ ﻿… queer for a long time﻿ ﻿… moody﻿ ﻿… drinking﻿ ﻿… Ruby Big Elk﻿ ﻿… Cim﻿ ﻿… his face﻿ ﻿… peyote﻿ ﻿… Mescal Ceremony﻿ ﻿… Osage﻿ ﻿… white doeskin dress﻿ ﻿… Theresa Jump﻿ ﻿…”
+“I see,” said Sol Levy, soothingly. “Sure. Well, sure. The boy will be all right. The boy will be all right. Well, Yancey﻿—you know how he is﻿—Yancey. Do you think he has gone away again? I mean﻿—gone?”
+“I don’t know.” Then, “Yes.”
+Three o’clock and after. They came in sight of the Osage Reservation, a scattered settlement of sterile farms and wooden shanties sprawled on the bare unlovely prairie.
+Darkness. The utter darkness that precedes the dawn. Stillness, except for the thud of their horses’ flying hoofs and the whir and bump of the buggy wheels. Then, as Sabra slowed them down, uncertainly, undecided as to what they might best do, they heard it﻿—the weird wavering cadences of the Mescal song, the hail-like clatter of the gourd rattle shaken vigorously and monotonously; and beneath and above and around it all, reverberating, haunting, ominous, the beat of the buckskin drum.
+
+===Chinese===
+
+“在你家廊子上等着。我去套车来接你。别让人看见你。要不要我先陪你回家？”
+“不，不用。我不怕。我什么都不怕。”
+索尔·利维有两匹极好的马，真正的好牲口，本地集会上的赛马照例是它们赢。那辆小巧轻便、橡胶轮胎崭新漂亮的马车跟在它们后面，在俄克拉何马红尘滚滚的草原路上飞驰。他那双瘦手使不来马。他赶起车来又紧张又生硬地一抽一顿。他们把镇子抛在身后，被草原吞没。保留地足有两个钟头的路。萨布拉摘下帽子。夜风扑在脸上，把它吹凉。半个钟头。
+“让我来赶，行吗，索尔？”
+他一言不发，把缰绳交到她那双有力而熟练的手里；那是爱马人家世世代代传下来的手。牲口觉出了换人。它们在黑暗里撒开脚步。轻车在辙痕纵横的路上颠得直摇晃。索尔什么也没问她。他们默默赶路。过了一会儿她开口说话，语无伦次。然而——真叫人意外——他仿佛凭直觉就懂了——用他自己的本能和想象把缺口补上。她说出来的话听着荒唐；他听出那是悲剧。
+“……菠萝棉花糖沙拉……他讨厌那种东西……好一阵子不对劲……闷闷不乐……喝酒……鲁比·大鹿……西姆……他的脸色……佩奥特……麦斯卡尔仪式……奥塞奇……白鹿皮裙……特蕾莎·贾姆普……”
+“我明白，”索尔·利维宽慰道，“是了。嗯，是了。孩子会没事的。孩子会没事的。至于扬西——你是知道他的——扬西。你觉得他又走了吗？我是说——走了？”
+“我不知道。”顿了顿，“是。”
+三点钟过了。他们望见了奥塞奇保留地——贫瘠的田庄和木棚屋零零落落，摊在光秃秃、不见姿色的草原上。
+黑暗。黎明前那种彻头彻尾的黑暗。寂静，只有他们坐骑飞驰的蹄声和车轮的呼呼与磕碰。接着，萨布拉迟疑地把马放慢，一时还拿不定主意怎样才好，他们听见了——麦斯卡尔歌谣那诡谲摇曳的调子，葫芦响器被用力而单调地摇出的冰雹般的嗒嗒声；而在这一切的底下、上头、四周，回荡着、纠缠着、不祥地响着的，是鹿皮鼓的鼓点。
+
+===Original===
+
+Through the still, cool night air of the prairie it came to them﻿—to the overwrought woman, and to the little peaceful Jew. Barbaric sounds, wild, sinister. She pulled up the horses. They sat a moment, listening. Listening. The drum. The savage sound of the drum.
+Fear was gnawing at her vitals, wringing her very heart with clammy fingers, yet Sabra spoke matter-of-factly, her voice holding a hard little note because she was trying to keep it from quavering.
+“He’ll be in the Mescal teepee next to Big Elk’s House. They built it there when he was Chief, and they still use it regularly for the ceremony. Yancey showed it to me once, when he drove me out here.” She stopped and cleared her throat, for her voice was suddenly husky. She wondered, confusedly, if that sound was the drum or her own heart beating. She gave a little cracked laugh that bordered on hysteria. “A drum in the night. It sounds so terrible. So savage.”
+Sol Levy took the reins from her shaking fingers. “Nothing to be frightened about. A lot of poor ignorant Indians trying to forget their misery. Come.” Perhaps no man ever made a more courageous gesture, for the little sensitive Jew was terribly frightened.
+Uncertainly, in the blackness, they made their way toward the drum beat. Nearer and nearer, louder and louder. And yet all about, darkness, silence. Only that pulsing cry and rattle and beat pounding through the night like the tide. What if he is not there? thought Sabra.
+Sol Levy pulled up in the roadway before the trampled yard that held the Mescal teepee, round, to typify the sun, built of wood, larger than any other building on the Reservation. The horses were frightened, restive. All about in the blackness you heard the stamp of other horses’ hoofs, heard them crunching the dried herbage of the autumn prairie. With difficulty he groped his way to a stump that served as hitching post, tied the horses. As he helped Sabra down her knees suddenly bent, and he caught her as she sank. “Oh! It’s all right. Stiff, I guess﻿—from the ride.” She leaned against him a moment, then straightened determinedly. He took her arm firmly. Together they made their way toward the tent-shaped wooden teepee.
+Two great, silent blanketed figures at the door through which the fitful flame of the sacred fire flared. The figures did not speak. They stood there, barring the way.
+
+===Chinese===
+
+声音穿过草原静止而清凉的夜气传到他们耳朵里——传到这个神经绷到极处的女人耳朵里，和这个小个子的、爱好和平的犹太人耳朵里。野蛮的声音，狂野，凶险。她勒住马。他们坐了片刻，听着。听着。鼓。那鼓的野蛮的声音。
+恐惧啃噬着她的五脏，用黏湿的手指绞着她的心，可萨布拉说话还是就事论事的腔调，嗓音里带一点发硬的尖音，因为她正竭力不让它发颤。
+“他会在麦斯卡尔帐篷里，挨着大鹿家。他做酋长那阵子他们把帐篷建在那儿，如今办仪式照旧用它。扬西带我出来时指给我看过一次。”她停下来清了清嗓子，嗓子突然哑了。她恍恍惚惚地想，那声音是鼓呢，还是她自己的心跳。她发出一声近乎歇斯底里的干笑。“夜里的鼓。听着那么可怕。那么野蛮。”
+索尔·利维从她发抖的指间接过缰绳。“没什么可怕的。不过是一群穷苦无知的印第安人想法子忘了他们的苦楚。走吧。”恐怕再没有哪个男人做出过比这更勇敢的姿态了，因为这个敏感的小个子犹太人怕得厉害。
+他们深一脚浅一脚，在黑暗里朝鼓声走去。越来越近，越来越响。而四周仍旧是黑暗，寂静。只有那哭喊、响器和鼓点像潮水一样搏动着一记记砸透夜。要是他不在呢？萨布拉想。
+索尔·利维把车停在路上，停在一片被踩得精光的地场前——麦斯卡尔帐篷就在那里，圆形，象征太阳，木造，比保留地上任何房子都大。马受了惊，躁动不安。黑暗里四下听得见别的马的蹄声，听得见它们咀嚼秋草原枯草的声音。他费劲地摸到一根当拴马桩用的树桩前，把马拴上。他扶萨布拉下车时，她的膝盖忽然一软，他趁她瘫倒前一把捞住。“哦！没事。僵了吧——坐车坐的。”她靠了他一会儿，随即下定决心似的挺直身子。他紧紧挽住她的胳膊。两人一同朝那座像帐篷一样的木头建筑走去。
+门口立着两条裹毯子的高大身影，一动不动，圣火忽明忽暗的火光从门里闪出来。那两条身影不说话。就那么站着，拦住去路。
+
+===Original===
+
+The little Jew felt Sabra’s arm trembling in his hand. He peered up into the faces of the silent, immobile figures.
+Suddenly, “Hello, Joe!” He turned to Sabra. “It’s Joe Yellow Eyes. He was in the store only yesterday. Say, Joe, the lady here﻿—Mrs. Cravat﻿—she wants her son should come out and go home.”
+The blanketed figures stood silent.
+Suddenly Sabra thought, “This is ridiculous.”
+She loosed her arm. She took a step forward, her profile sharp and clear in the firelight. “I am the woman of Yancey Cravat, the one you call Buffalo Head. If my son is in there I want to take him home now. It is time.”
+“Sure take um home,” replied the blanket that Sol had addressed as Joe Yellow Eyes. He stood aside. Blinking, stumbling a little, Sol and Sabra entered the crowded Mescal teepee.
+The ceremony was almost at an end. With daybreak it would be finished. Blinded by the light, Sabra at first could discern nothing except the central fire and the figure crouched before it. Yet her eyes went this way and that, searching for him. Gradually her vision cleared. The figures within the teepee paid no attention to those two white intruders. They stood there in the doorway, bewildered, terrified; brave.
+In the center a crescent of earth about six inches high curved around a fire built of sticks so arranged that as the ashes fell they formed a second crescent within the other. A man squatted, tending this fire, watchfully, absorbedly. In the center of the crescent, upon a little star of sage twigs, lay the mescal, symbol of the rite. Facing them was the Chief, old Stump Horn, in the place of honor, the emblems of office in his hands﻿—the rattle, the wand, the fan of eagle plumes. All about the teepee crouched or lay blanketed motionless figures. Some sat with heads bowed, other gazed fixedly upon the central mescal button. All had been eating the mescal or drinking a brew in which it had steeped. Now and then a figure would slowly draw the blanket over his head and sink back to receive the vision. And the song went on, the shaking of the gourd rattle, the beat-beat of the buckskin drum. The air of the room was stifling, the room itself scrupulously clean.
+At intervals around the wall, and almost level with the dirt floor, were apertures perhaps sixteen inches square. A little wooden door was shut upon most of these.
+
+===Chinese===
+
+小个子犹太人觉出萨布拉的胳膊在他手里发抖。他仰起脸，去看那两张沉默不动的脸。
+突然，“你好啊，乔！”他转向萨布拉。“这是乔·黄眼睛。昨天还来过铺子里。喂，乔，这位太太——克拉瓦特太太——要她儿子出来，跟他回家。”
+裹毯子的身影默默站着。
+萨布拉突然想：“这多可笑。”
+她抽出胳膊。向前一步，侧影在火光里分明而锐利。“我是扬西·克拉瓦特的女人，就是你们叫野牛头的那个人。要是我儿子在里面，我现在就要带他回家。到时候了。”
+“带走他好啦，”索尔称作乔·黄眼睛的那条毯子答道。他闪到一边。索尔和萨布拉眨着眼、微微踉跄地走进挤满了人的麦斯卡尔帐篷。
+仪式已近尾声。天一亮便要结束。火光刺得萨布拉一时什么也辨不出，只看见当中那堆火和火前蹲着的人影。她的眼睛却四下里转，找他。渐渐地她看清了。帐篷里的人影对这两个白人闯入者毫不理会。他们站在门口，慌乱，恐惧；而又勇敢。
+当中，一道约六英寸高的新月形土埂环着柴火，柴架得讲究，灰烬落下时便在月牙里再围出一道月牙。一个男人蹲着看火，警觉，入神。月牙正中，一小丛鼠尾草细枝摆成的星形上，供着麦斯卡尔——这仪式的圣物。正对着他们的是酋长，年迈的断角，坐在尊位上，掌中握着权力的象征——响器、权杖、鹰羽扇。帐篷四下或蹲或卧着一动不动的人影。有的低头坐着，有的死死盯着当中那枚麦斯卡尔纽扣。人人都嚼过了麦斯卡尔，或是喝了它泡的汁水。不时有人影缓缓把毯子蒙上头，向后一仰，去迎接幻象。歌声继续着，葫芦响器继续摇着，鹿皮鼓一声一声。屋里空气窒闷，屋子本身却干净得一丝不苟。
+四壁间隔着开了一些约十六英寸见方的洞口，几乎与泥地面齐平。多数洞口掩着小木门。
+
+===Original===
+
+Near each lay figures limper, more spent even than the other inert bodies. As Sabra and Sol stood, blinking, they learned the use of these openings. For suddenly nausea overcame one of the Indians crouched in the semicircle near the flame. The man crawled swiftly to one of the little doors, opened it, thrust head and shoulders out into the night air, relieved his body of the drug’s overdose.
+Sabra only turned her eyes away, searching, searching. Then she saw where the boy lay under his gay striped blanket. His face was covered, but she knew. She knew well how the slim body curled in its blankets, how it lay at night, asleep. This was a different sleep, but she knew. They went to him, picking their way over the crouching figures with the fixed trancelike gaze; the recumbent forms that lay so still. She turned back the blanket. His face was smiling, peaceful, lovely.
+She thought, “This is the way I should look at him if he were dead.” Then, “He is dead.” The boy lay breathing quietly. All about the room was an atmosphere of reverie, of swooning bliss. If the Indians looked at all at Sabra, at the Jew, at their efforts to rouse the boy, it was with the eyes of sleepwalkers. Their lips were gently smiling. Sometimes they swayed a little. The sacred fire leaped orange and scarlet and gold. Old Stump Horn wielded his eagle feather fan, back and forth, back and forth. The quavering cadences of the Mescal song rose and fell to the accompaniment of the gourd rattle and the unceasing drum. The white man and woman, frail both, tugged and strained at the inert figure of the boy.
+“Oh, God!” whimpered Sabra. “He’s so heavy. What shall we do?” They bent again, tugged with all their strength, lifted but could not carry him.
+“We must drag him,” Sol said, at last.
+They took an arm each. So, dragging, tugging, past those rapt still forms, past those mazed smiling faces, they struggled with him to the door. The little beads of sweat stood out on her forehead, on her lip. She breathed in choking gasps. Her eyes were wide and staring and dreadful in their determination. The rattle. The drum beat. The high eerie song notes, wordless.
+The blackness of the outer air; past the two towering motionless blanketed figures at the door. Dragging him along the earth, through the trampled weeds.
+“We can’t lift him into the buggy. We can’t﻿—” She ran back to the two at the door.
+
+===Chinese===
+
+每个洞口近旁都躺着人影，比别的那些不动的躯壳更瘫软，更精疲力竭。萨布拉和索尔站着眨眼的工夫，便明白了这些开口的用处。因为靠近火光的半圆里，一个蹲着的印第安人突然恶心起来。那人手脚并用地爬到一扇小门前，推开，把头和肩膀探进夜气里，把身子里多服的药吐了出去。
+萨布拉只把眼移开，找啊，找啊。随后她看见了他躺的地方——在那条鲜艳的条纹毯子底下。脸蒙着，可她认得。那瘦长身子在毯子里怎样蜷着，夜里睡着了怎样躺着，她再熟悉不过。这是一种不一样的睡，可她认得。他们朝他走过去，跨过一个个目光定定的、如痴如醉蹲着的人影，跨过那些躺得死静的躯体。她掀开毯子。那张脸笑着，安详，可爱。
+她想：“他若是死了，我就是这样看他的。”随即又想：“他是死了。”男孩安静地躺着，呼吸着。满屋是一种恍惚的、酥软至乐的气氛。那些印第安人若还看萨布拉一眼，看那犹太人一眼，看他们唤醒男孩的努力一眼，用的也是梦游者的眼睛。他们唇上挂着温柔的笑。有时轻轻摇晃。圣火蹿起橙色、猩红和金色。老断角挥着鹰羽扇，一来，一回，一来，一回。麦斯卡尔歌谣颤巍巍的调子，和着葫芦响器和不停的鼓，起伏着。这一对白人男女，两个人都单薄，拽着拽着男孩那具死沉的身子。
+“哦，上帝！”萨布拉呜咽道。“他这么沉。我们怎么办？”他们又俯下身，用尽力气抬，抬起来了，却抱不动。
+“只得拖他走了。”索尔末了说。
+一人架起一条胳膊。就这样，拖着，拽着，越过那些出神的静影，越过那些迷惘的笑脸，他们架着他挣扎到门口。细汗珠沁在她额头上，唇上。她一口一口噎着喘。她的眼睛睁得老大，直瞪着，那决心怕人。响器。鼓点。尖利诡异的歌音，没有词。
+外面空气的黑；过门口那两条高塔般纹丝不动的裹毯身影。拖着他贴着地，蹚过踩烂的荒草。
+“我们抬他不上车。我们没法——”她跑回门口那两人跟前。
+
+===Original===
+
+She clasped her hands before the one called Joe Yellow Eyes. She lifted her white, agonized face to him. “Help me. Help me.” She made a futile gesture of lifting.
+The Indian looked at her a moment with a dead, unseeing gaze. Flecks of gold and red and yellow danced, reflected in the black pools of his eyes, and died there. Leisurely, wordless, he walked over to where the boy lay, picked him up lightly in his great arms as though he were a sack of meal, swung him into the buggy seat. He turned, then, and went back to his place at the door.
+They drove back to the town of Osage. Cim’s body leaned heavily, slackly against hers; his head lay in her lap, like a little boy’s. One aching arm she held firmly about him to keep him from slipping to the floor of the buggy, so that finally it ceased to ache and became numb. The dawn came, and then the sunrise over the prairie, its red meeting the red of the Oklahoma earth, so that they drove through a fiery furnace.
+She had been quiet enough until now, with a kind of stony quiet. She began to sob; a curious dry racking sound, like a hiccup.
+“Now, now,” said Sol Levy, and made a little comforting noise between tongue and teeth. “So bad it isn’t. What did the boy do, he went out to see the sights on the Reservation and try what it was like to eat this dope stuff﻿—this peyote. Say, when I was a boy I did lots worse.”
+She did not seem to pay much heed to this, but it must have penetrated her numbed brain at last, for presently she stopped the painful sobbing and looked down at his lovely smiling face in her lap, the long lashes, like a girl’s, resting so fragilely on the olive cheek.
+“He wanted to go. I wouldn’t let him. Is is too late, Sol?”
+“Go? Go where?”
+“The Colorado School of Mines. Geology.”
+“Too late! That kid there! Don’t talk foolish. September. This is the time to go. It just starts. Sure he’ll go.”
+They drove through the yard, over Sabra’s carefully tended grass, of which she was so proud, right to the edge of the porch steps, and so, dragging again and pulling, they got him in, undressed him; she washed his dust-smeared face.
+“Well,” said Sol Levy. “I guess I go and open the store and then have a good cup of coffee.”
+She put out her hand. Her lower lip was caught between her teeth, sharp and tight. Her face was distorted absurdly with her effort not to cry.
+
+===Chinese===
+
+她在那个叫乔·黄眼睛的人面前合起双手。她朝他仰起自己惨白的、痛楚的脸。“帮我。帮我。”她做了一个徒劳的抬举姿势。
+那印第安人用一种死的、什么都不看的目光望了她片刻。金色、红色、黄色的光斑在他眼睛的黑潭里跳着，映着，熄灭在那里。他慢悠悠地、一言不发地走到男孩躺着的地方，两条粗臂轻轻把他抱起，像抱一袋面粉，把他悠上车座。然后转身，回到门口他的位置上去了。
+他们驱车回奥塞奇镇。西姆的身子沉沉地、松松地倚着她；他的头枕在她膝上，像个小男孩。她用一条酸痛的胳膊紧紧搂住他，不叫他滑到车板上，搂到末了那胳膊不再酸痛，麻了。天亮起来，随后草原上日出，那红碰上俄克拉何马红土的红，他们便像驱车穿过一座烈火的炉子。
+直到此刻她都够安静，一种石头的安静。她开始啜泣；一种古怪的、干涩的、抽搐的声音，像打嗝。
+“好了，好了，”索尔·利维说，用舌齿间发出一点安慰的细响。“没那么糟。这孩子做什么了，他不过是出去逛逛保留地，尝尝这迷魂药是什么滋味——这佩奥特。我说，我小时候干的糟心事多着呢。”
+这些话她像是没大听进去，可它终究渗进了她麻木的脑子，因为不多时她止住了那痛苦的抽噎，低头看膝上那张含笑的、可爱的脸，长长的睫毛，像女孩的，那样纤弱地覆在橄榄色的脸颊上。
+“他想去。我不让。还来得及吗，索尔？”
+“想去？去哪儿？”
+“科罗拉多矿业学院。地质。”
+“来不及！那孩子！别说傻话。九月。正是去的时候。才开学呢。他当然能去。”
+他们把车赶进院子，碾过萨布拉精心侍弄、引以为傲的草地，一直赶到游廊台阶边上，然后又拖又拽，把他弄进屋，脱了衣裳；她洗去他脸上抹的尘土。
+“好了，”索尔·利维说，“我该去开铺子门，然后喝杯好咖啡了。”
+她伸出手来。下唇咬在齿间，紧紧的。她的脸为了不哭，扭曲得近乎滑稽。
+
+===Original===
+
+But when he would have patted her grimed and trembling hand with his own, in a gesture of comforting, she caught his hand to her lips and kissed it.
+The sound of the horses’ hoofs died away on the still morning air. She looked down at Cim. She thought, I will take a bath, and then I will have some coffee, too. Yancey has gone again. Has left me. I know that. How do I know it? Well, nothing more can happen to me now. I have had it all, and I have borne it. Nothing more can happen to me now.
+
+===Chinese===
+
+可当他也要用自己的手拍拍她那只污黑发抖的手、以示安慰时，她却一把抓过那只手，贴上自己的唇，吻了它。
+马蹄声在寂静的晨气里远去，消逝。她低头看西姆。她想，我要洗个澡，然后我也喝点咖啡。扬西又走了。丢下我了。我知道的。我怎么知道的？唔，如今再没有什么能落到我头上了。该来的都来过了，我都受了。如今再没有什么能落到我头上了。
 
 ## XX / 二十
 ===Original===
@@ -6101,3 +6092,12 @@ She closed them, gently. She forgave him everything. Quite simply, all unknowing
 她从未听过这一行。她不知道这是《培尔·金特》，是匍匐在索尔薇格面前的培尔。那双曾经摄人的眼睛浑浊了，直瞪着；已不再是眼睛。
 她轻轻合上它们。她饶恕了他的一切。全然浑然不觉地，她噙着泪，喃喃说出的，恰是索尔薇格的话。
 “睡吧，我的孩子，我最亲爱的孩子。”
+
+## List of Illustrations / 插图目录
+===Original===
+
+1. A music score illustrating an Osage Mescal Ceremony song.
+
+===Chinese===
+
+1. 一段乐谱，示例奥塞奇梅斯卡尔仪式之歌。

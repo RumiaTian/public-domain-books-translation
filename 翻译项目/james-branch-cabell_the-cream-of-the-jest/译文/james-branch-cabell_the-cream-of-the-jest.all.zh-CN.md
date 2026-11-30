@@ -1,3 +1,19 @@
+===Original===
+
+To
+
+			**Louisa Nelson**
+
+“*At me ab amore tuo diducet nulla senectus.*”
+
+===Chinese===
+
+献给
+
+**路易莎·纳尔逊**（Louisa Nelson）
+
+「任何迟暮之年，都不能把我从对你的爱中引开。」
+
 ## Book First / 第一卷
 
 ===Original===
@@ -95,55 +111,6 @@ Montevideo
 蒙得维的亚（Montevideo）
 
 				1917 年 4 月 14 日。
-
-## Book Second / 第二卷
-
-===Original===
-
-
-“Whate’er she be﻿—
-						
-
-						That inaccessible She
-						
-
-						That doth command my heart and me:
-
-“Till that divine
-						
-
-						Idea take a shrine
-						
-
-						Of crystal flesh, through which to shine:
-
-“Let her full glory,
-						
-
-						My fancies, fly before ye;
-						
-
-						Be ye my fictions﻿—but her story.”
-
-===Chinese===
-
-「管她是什么——
-
-那高不可即的「她」，
-
-君临着我的心，与我：
-
-「直待那神圣的
-
-意念觅得一龛，
-
-以水晶的肉身，粲然映光：
-
-「让她满身的荣光，
-
-领着我万千奇想，飞在前方；
-
-你们只管做我的虚构——但须是她的故事。」
 
 ## II / 二
 
@@ -263,54 +230,6 @@ But Horvendile remained at the parapet, peering out over broad rolling uplands.
 
 霍文迪尔却仍旧立在雉堞旁，出神地凝望着外面那片辽阔起伏的高地。
 
-## Book Third / 第三卷
-
-===Original===
-
-“Come to me in my dreams, and then
-						
-
-						By day I shall be well again!
-						
-
-						For then the night will more than pay
-						
-
-						The hopeless longing of long day.
-
-===Chinese===
-
-“到我的梦里来吧，那时
-
-白昼里我便重获安康！
-
-因为那夜将加倍偿付
-
-漫长白昼里无望的渴念。
-
-===Original===
-
-“Come, as thou cam’st a thousand times,
-						
-
-						A messenger from lovelier climes,
-						
-
-						To smile on our drear world, and be
-						
-
-						As kind to others as to me!”
-
-===Chinese===
-
-“来吧，就像你曾千百次降临，
-
-做更美疆土的信使，
-
-来对我们沉闷的人世微笑，并且
-
-待旁人也一如待我！”
-
 ## III / 三
 
 ===Original===
@@ -372,60 +291,6 @@ So Horvendile descended, still poetizing: “*Pus ab mi dons no m pot valer*”�
 于是霍文迪尔一边吟咏一边走下塔来：“*Pus ab mi dons no m pot valer*”——换一种说法便是：
 
 “既然什么都打动不了我的贵妇——无论祈祷、正当的名分还是哀恳——既然她如今已不再要我的崇敬，我对爱情便再无话可说。我必须弃绝爱情，把它彻底戒除。我必须把所爱的她当作已不在人世。总而言之，我必须去做我准备要做的事；随后便动身走入永恒的流放。”
-
-## Book Fourth / 第四卷
-
-===Original===
-
-“But there were dreams to sell
-						
-
-						Ill didst thou buy:
-						
-
-						Life is a dream, they tell,
-						
-
-						Waking to die.
-						
-
-===Chinese===
-
-“可是从前有过梦可卖，
-
-你却买得失策：
-
-人生是一场梦，人们说，
-
-醒来便是死。
-
-===Original===
-
-						Dreaming a dream to prize,
-						
-
-						Is wishing ghosts to rise;
-						
-
-						And, if I had the spell
-						
-
-						To call the buried﻿—well,
-						
-
-						Which one would I?”
-
-===Chinese===
-
-把一场梦奉为至宝，
-
-无异于盼亡魂起身；
-
-而我若握有那道咒语，
-
-能唤起埋骨之人——那么，
-
-我会唤起哪一个？”
 
 ## IV / 四
 
@@ -521,54 +386,6 @@ Thus Horvendile returned to Storisende before twilight had thickened into nightf
 
 就这样，霍文迪尔赶在暮色尚未凝成黑夜之前回到了斯托里森德。他于是来到一个同那形容枯槁的亡命徒营地事事迥异的地方，因为埃默里克伯爵当夜正设一场盛大的欢宴。席间有谈笑、诙谐与舞蹈，还有人们所能想出的种种欢乐。
 
-## Book Fifth / 第五卷
-
-===Original===
-
-“This was the measure of my soul’s delight;
-						
-
-						It had no power of joy to fly by day,
-						
-
-						Nor part in the large lordship of the light;
-						
-
-						But in a secret moon-beholden way
-						
-
-						Had all its will of dreams and pleasant night,
-						
-
-						And all the love and life that sleepers may.
-
-===Chinese===
-
-“这便是我灵魂欢愉的度量；
-
-它没有白日奋飞的欢悦之力，
-
-在光明广袤的领地里也全无份额；
-
-却循着一条月色照鉴的隐秘路径，
-
-逞足了梦与良夜的全部意愿，
-
-享尽了安眠者所能有的爱与生命。
-
-===Original===
-
-“But such life’s triumph as men waking may
-						
-
-						It might not have to feed its faint delight.”
-
-===Chinese===
-
-“至于人们醒着时所能有的那种人生的凯旋，
-
-它却无从领受，来滋养它微弱的欢愉。”
-
 ## V / 五
 
 ===Original===
@@ -630,51 +447,6 @@ Horvendile chuckled.
 话音方落，那花帏便颤动、鼓涌起来，厚重的绣纹化作一泓流光的金浪，在重重灯焰照耀下明丽夺目，恰似落日时分的海面波光闪烁；有一屏息的刹那——仿佛久久长长的一刹——霍文迪尔与埃塔尔的眼中再看不见别的。随后花帏分开，交出了莫吉斯·德·埃格雷蒙。
 
 霍文迪尔轻轻笑了。
-
-## Book Sixth / 第六卷
-
-===Original===
-
-“Alas! the sprite that haunts us
-						
-
-						Deceives our rash desire;
-						
-
-						It whispers of the glorious gods,
-						
-
-						And leaves us in the mire:
-						
-
-						We cannot learn the cipher
-						
-
-						Inscribed upon our cell;
-						
-
-						Stars taunt us with a mystery
-						
-
-						Which we lack lore to spell.”
-
-===Chinese===
-
-唉！萦绕我们的精灵，
-
-诓骗我们轻率的欲望；
-
-它低语着光荣的诸神，
-
-却把我们撇在泥淖中央：
-
-我们读不出那刻在
-
-囚室壁上的密文；
-
-星辰拿一个谜嘲弄我们，
-
-我们却无学识将它解读。
 
 ## VI Treats of Maugis d’Aigremont’s Pottage / 六　述莫吉斯·德·埃格雷蒙的一碗羹汤
 
@@ -847,6 +619,55 @@ Horvendile closed the door, and so left Storisende forever. Without he came into
 随后霍文迪尔离开了他们。在黑暗的过道里，他停步回身，望了吉龙和埃塔尔一眼，一瞬即逝。吉龙和埃塔尔已经忘却了他的存在。他们手牵着手，站在那间明亮的屋子里，年轻，美丽，欢欣。他们的唇默默相触。
 
 霍文迪尔关上门，就这样永远地离开了斯托里森德。门外，他走进一个孤寂而色调沉静的世界，它已静候着黎明的进驻。东边的树干已然显现，像炉栅的黑色栅条。他就这样走在暮色里，手中携着斯科泰亚符印的一半。……
+
+## Book Second / 第二卷
+
+===Original===
+
+
+“Whate’er she be﻿—
+						
+
+						That inaccessible She
+						
+
+						That doth command my heart and me:
+
+“Till that divine
+						
+
+						Idea take a shrine
+						
+
+						Of crystal flesh, through which to shine:
+
+“Let her full glory,
+						
+
+						My fancies, fly before ye;
+						
+
+						Be ye my fictions﻿—but her story.”
+
+===Chinese===
+
+「管她是什么——
+
+那高不可即的「她」，
+
+君临着我的心，与我：
+
+「直待那神圣的
+
+意念觅得一龛，
+
+以水晶的肉身，粲然映光：
+
+「让她满身的荣光，
+
+领着我万千奇想，飞在前方；
+
+你们只管做我的虚构——但须是她的故事。」
 
 ## VIII Of a Trifle Found in Twilight / 八　记暮色中拾得的一件小物
 
@@ -1836,6 +1657,54 @@ But even as he made this compact it was without much lively faith in his promise
 
 可他虽然这样立下了约，对自己那些许诺，却没有多少热切的信心。
 
+## Book Third / 第三卷
+
+===Original===
+
+“Come to me in my dreams, and then
+						
+
+						By day I shall be well again!
+						
+
+						For then the night will more than pay
+						
+
+						The hopeless longing of long day.
+
+===Chinese===
+
+“到我的梦里来吧，那时
+
+白昼里我便重获安康！
+
+因为那夜将加倍偿付
+
+漫长白昼里无望的渴念。
+
+===Original===
+
+“Come, as thou cam’st a thousand times,
+						
+
+						A messenger from lovelier climes,
+						
+
+						To smile on our drear world, and be
+						
+
+						As kind to others as to me!”
+
+===Chinese===
+
+“来吧，就像你曾千百次降临，
+
+做更美疆土的信使，
+
+来对我们沉闷的人世微笑，并且
+
+待旁人也一如待我！”
+
 ## XVI / 十六
 
 ===Original===
@@ -2241,6 +2110,60 @@ It pleased him, too, to be able to have done with such sensations and emotions a
 是几乎完全——且容重说一遍；因为他心里始终存着一份足够的自觉，知道自己只是在做梦，足以拦住他整个人委身于那股生猛的情感。肯纳斯顿宁可如此。他宁愿以这种较为体面的方式，同人世的诸般激情嬉戏，而不肯像世人通常的遭际那样，甘心沦为被激情折磨得破烂的玩物。
 
 还有一桩也教他称意：凡是他不感兴趣的感觉与情感，都能随手了结；因为他只消碰一碰埃塔尔，梦便收场了。他常常就这样终结一段渐觉可厌的存在——潇洒地诉诸这一种自杀，就这样把一个时代的社会规制连同它的伟人们当作玩具打发了：这些玩意儿玩是玩过了，却没能逗乐费利克斯·肯纳斯顿。
+
+## Book Fourth / 第四卷
+
+===Original===
+
+“But there were dreams to sell
+						
+
+						Ill didst thou buy:
+						
+
+						Life is a dream, they tell,
+						
+
+						Waking to die.
+						
+
+===Chinese===
+
+“可是从前有过梦可卖，
+
+你却买得失策：
+
+人生是一场梦，人们说，
+
+醒来便是死。
+
+===Original===
+
+						Dreaming a dream to prize,
+						
+
+						Is wishing ghosts to rise;
+						
+
+						And, if I had the spell
+						
+
+						To call the buried﻿—well,
+						
+
+						Which one would I?”
+
+===Chinese===
+
+把一场梦奉为至宝，
+
+无异于盼亡魂起身；
+
+而我若握有那道咒语，
+
+能唤起埋骨之人——那么，
+
+我会唤起哪一个？”
 
 ## XXIII / 二十三
 
@@ -2726,6 +2649,54 @@ Through such airdrawn surmises, then, as I have just recorded did Felix Kennasto
 「你又来了，哈罗比（Harrowby），你又落入那个根深蒂固的族类错觉——以为人生来是要到什么地方去的。我看不出这念头有什么一目了然的根据。无论如何，这是一个可用的工作假说：在这部世界传奇里，人既被派定扮演傻子，那么再明白不过，他唯有勇敢地穿好那身彩衣，才最有助于结局的圆满。……我自己的传奇里就有一个傻子，一个无足轻重的角色；然而他把国王的信件漫不经心地弄丢、吉龙爵士（Sir Guiron）因此被迫去投弗洛雷斯坦公爵（Duke Florestan）麾下效力，却是故事里一个必不可少的关节。或许，以类似的方式，那位作者（the Author）的布局在这里也正需要如此：人只消继续挣扎着去挣一点钱、一点食物和睡眠，一两件小饰物，几刻欢笑，到末了挣得一张体面的床铺好死去。因为很可能，派给人的角色恰恰就需要这些举动，好把这出戏艺术地收圆。是的；大可以设想，正像我当年安排斯托里森德（Storisende）的事件一样，这里的作者也是着眼把他整出木偶戏做成一件美学的杰作，而不屑于用一场换景奇观来收束一切——我们年轻那会儿，《黑骗子》（*The Black Crook*）和《魔鬼拍卖会》（*The Devil’s Auction*）收场用的那种换景，曾多么叫人心满意足。因为归根结底，这位作者多半同埃斯库罗斯（Aeschylus）——比方说——倒有更多相近之处，而同那位查尔斯·H·耶鲁（Charles H. Yale）先生相去较远。……所以我必须训练我的心智安于表象，不管它们是真是假——并且永远保留一份许可范围内的偏爱，偏爱那些愉快的错觉。身为凡人，我谈不成比这更合算的买卖了。」
 
 「身为凡人，」我修正道，「我们各按口味拣选自己的消遣。譬如我吧——在利奇菲尔德（Lichfield），这确实是件颇有几分恶名、也颇招人讪笑的事——就爱好人们笼统称作『通灵之学』（the occult）的东西。我并不设法劝诱已故的女诗人们通过灵应盘（Ouija board）口授诗篇——那类诗作可叫人对乐园当今的文化状况不抱多大指望——也不设法劝拿破仑（Napoleon）离开他现在的居处、把精力用来替我掀桌子，这一层你是知道的。……但我确凿不移地相信，尘世的看守者（the Wardens of Earth）有时会打开几扇奇怪的窗，朝着并非我们这个世界的其他世界开着的窗。而我们中间的某些人，我想，偶尔能从这些窗户里窥上一眼。但不许我们窥得久，也不许我们窥得毫无遮拦，更不容我们看清那边——外面——的一切。你的理论，先生，致命的毛病在于它太完备了。它一心要照亮宇宙，因而不言自明是痴人说梦。尘世的看守者不愿意我们理解宇宙，肯纳斯顿先生；他们的职分之一，就是保证我们永远不理解；而正因为他们办事得力，任何人——死了的、活着的、尚未出世的——对宇宙所能形成的每一个观念，都注定是错的。所以，哪怕单为这一个理由，我也必须拒绝把你我二人想成一部传奇里的人物。」
+
+## Book Fifth / 第五卷
+
+===Original===
+
+“This was the measure of my soul’s delight;
+						
+
+						It had no power of joy to fly by day,
+						
+
+						Nor part in the large lordship of the light;
+						
+
+						But in a secret moon-beholden way
+						
+
+						Had all its will of dreams and pleasant night,
+						
+
+						And all the love and life that sleepers may.
+
+===Chinese===
+
+“这便是我灵魂欢愉的度量；
+
+它没有白日奋飞的欢悦之力，
+
+在光明广袤的领地里也全无份额；
+
+却循着一条月色照鉴的隐秘路径，
+
+逞足了梦与良夜的全部意愿，
+
+享尽了安眠者所能有的爱与生命。
+
+===Original===
+
+“But such life’s triumph as men waking may
+						
+
+						It might not have to feed its faint delight.”
+
+===Chinese===
+
+“至于人们醒着时所能有的那种人生的凯旋，
+
+它却无从领受，来滋养它微弱的欢愉。”
 
 ## XXIX / 二十九
 
@@ -3481,6 +3452,51 @@ Yes, it was much the usual sort of late-afternoon call customarily exchanged by 
 
 「你猜，这是因为他抱着自己那本小破书便脑袋发胀了呢，还是天生就笨？」她想要知道。
 
+## Book Sixth / 第六卷
+
+===Original===
+
+“Alas! the sprite that haunts us
+						
+
+						Deceives our rash desire;
+						
+
+						It whispers of the glorious gods,
+						
+
+						And leaves us in the mire:
+						
+
+						We cannot learn the cipher
+						
+
+						Inscribed upon our cell;
+						
+
+						Stars taunt us with a mystery
+						
+
+						Which we lack lore to spell.”
+
+===Chinese===
+
+唉！萦绕我们的精灵，
+
+诓骗我们轻率的欲望；
+
+它低语着光荣的诸神，
+
+却把我们撇在泥淖中央：
+
+我们读不出那刻在
+
+囚室壁上的密文；
+
+星辰拿一个谜嘲弄我们，
+
+我们却无学识将它解读。
+
 ## XXXVI / 三十六
 
 ===Original===
@@ -3898,19 +3914,3 @@ It was in appropriate silence, therefore, that I regarded Felix Kennaston, as a 
 因为我想到：就其大要而言，他的历史正是我们这个种族迄今为止的历史。我为他辩护的、指摘的一切，同样适用于古往今来的一切人。……因为我们每一个人，都得在这具不中用的皮囊里侍奉自己的梦；于是也必在这侍奉里失职，必把他奉为至珍的东西演成笑谈。我们既是眼下这样的造物，便似乎注定如此。就这样，我们无一例外地辜负了梦，梦从我们身边遁走，我们则萎缩成安分尽责的公民。然而此后永远——因为有许多萦回不去的记忆——我们确凿地知道：肉身之路，并非只是徒劳地奔窜于餐室、写字楼、店铺与客厅之间，奔窜于熙攘的街市与餐馆之间，「然后上床睡觉」。……
 
 于是，在一种恰如其分的静默里，我把费利克斯·肯纳斯顿当作一则寓言来端详。这个人不止是十足地具有人性；他就是人类本身。我进而想到：唯有守住对人类之梦的信心，我们或许到头来真能有一天，叫这些梦成真。
-
-===Original===
-
-To
-
-			**Louisa Nelson**
-
-“*At me ab amore tuo diducet nulla senectus.*”
-
-===Chinese===
-
-献给
-
-**路易莎·纳尔逊**（Louisa Nelson）
-
-「任何迟暮之年，都不能把我从对你的爱中引开。」

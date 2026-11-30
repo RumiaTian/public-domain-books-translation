@@ -1,30 +1,3 @@
-## Lyndsey / 琳德赛
-===Original===
-
-
-
-===Chinese===
-
-琳德赛
-
-## Wanderslore / 旺德斯洛
-===Original===
-
-
-
-===Chinese===
-
-旺德斯洛
-
-## Beechwood / 山毛榉林宅
-===Original===
-
-
-
-===Chinese===
-
-山毛榉林宅
-
 ===Original===
 
 To the memory of my mother
@@ -33,14 +6,110 @@ To the memory of my mother
 
 谨以此书纪念我的母亲
 
-## Endnotes / 尾注
+## Introduction / 导言
 ===Original===
 
-1. To be truthful, this is not my family motto (*nor* crest); but the real motto seemed a little too satirical to share with Mrs. Monnerie; and however overweening its substitute may appear, I have now hopes, and now misgivings, that it is true. ↩︎
+A few introductory and explanatory remarks are due, I think, to the reader of the following Memoirs. The Memoirs themselves will disclose how I became acquainted with Miss M. They also refer here and there to the small part I was enabled to take in straightening matters out at what was a critical juncture in her affairs, and in securing for her that independence which enabled her to live in the privacy she loved, without any anxiety as to ways and means. At the time, it is clear that she considered me a dilatory intermediary. I had not realized how extreme was her need. But she came at last to take a far too generous view of these trifling little services﻿—services as generously rewarded, since they afforded me the opportunity of frequently seeing her, and so of becoming, as I hope, one of her most devoted friends.
+One of the duties devolving on me as her sole executor﻿—certain unusual legal proceedings having been brought to completion﻿—was the examination of her letters and papers. Amongst these were her Memoirs﻿—which I found sealed up with her usual scrupulous neatness in numerous small, square, brown-paper packages, and laid carefully away in a cupboard in her old nursery. They were accompanied by a covering letter addressed to myself.
+Miss M.’s handwriting was even more minute than one might naturally, though not perhaps justifiably, have anticipated. Her manuscript would therefore have been difficult enough for aging eyes to decipher, even if it had not been almost inextricably interlined, revised and corrected. Literary composition to this little woman-of-letters was certainly no “primrose path.” The packages were therefore handed over to a trustworthy typist; and, at my direction, one complete and accurate copy was made of their contents.
+After careful consideration, and after disguising the names of certain persons and places to preclude every possibility of giving offence﻿—even Mrs. Percy Maudlen, for instance, if she ever scans these pages, may blush unrecognized!﻿—I concluded that though I was under no absolute obligation to secure the publication of the Memoirs, this undoubtedly had been Miss M.’s intention and wish. At the same time, and for similar reasons, I decided that their publication should not take place until after my death. Instructions have therefore been left by me to this effect. Here then my editorial duties begin and end.
 
 ===Chinese===
 
-1. 说实话，这并非我家的家训（纹章也*不*是）；只是真正的家训拿去同莫纳里太太分享，未免太带讥诮；而这替代的一条不管显得多么自负，我如今时而怀着指望、时而生出疑惧，但愿它属实。 ↩︎
+以下这部《回忆录》的读者，理当听我交代几句引言和解题的话。回忆录本身会披露我如何结识M小姐。其中也零零星星提到，在她的处境处于紧要关头时，我如何得以尽了些微薄之力，为她理顺事务，并替她争得那份独立——使她得以按自己的喜好深居简出，不必为生计出路发愁。当时，她显然把我看作一个拖沓的中人。我并未意识到她的窘迫已到何种地步。可到头来，她对这些鸡毛蒜皮的小小效劳，竟回以远过其实的厚道看法——这效劳也得到了丰厚的报偿，因为它们给了我时常与她相见的机会，从而——但愿如此——成为她最忠心的朋友之一。
+作为她唯一的遗嘱执行人——几桩不寻常的法律程序业已办结——落在我肩上的职责之一，便是查验她的书信文件。其中便有她的回忆录——我发现它们以她一贯的严谨整洁，封存在许许多多方形小牛皮纸包里，仔细收在她旧日育儿室的柜中。随附着写给本人的一封信。
+M小姐的字迹，比人们自然而然——尽管未必有理——预想的还要细小。何况稿子又行间夹行、涂改批注，几乎难解难分，纵是老眼，辨读起来本也够吃力。对这位小小的女文人来说，写作这桩事，断然不是什么“落英铺就的坦途”。于是稿包便交给了可靠的打字员；按我的嘱托，内容被誊出了一份完整而准确的副本。
+经过慎重考虑，并将某些人名地名加以改换，以杜绝一切开罪的可能——比如珀西·莫德伦太太，纵然翻到这几页，也尽可以红着脸而无人识得！——我断定：虽说法律上我并无绝对的义务必使回忆录问世，这却无疑是M小姐的用意与心愿。同时，基于相似的考虑，我又决定：出版一事，须在我身后方可实行。相应的嘱托，我已留下。我编者的职责，也便由此开始，到此为止。
+
+===Original===
+
+Nothing has been altered; nothing suppressed.
+Even if such a task were within my province, I should not venture to make any critical estimate of Miss M.’s work. I am not a writer: and, as a reader, have an inveterate preference to be allowed to study and enjoy my authors with as little external intervention as possible. The perusal of the Memoirs has afforded me the deepest possible pleasure. The serious-minded may none the less dismiss a midget’s lucubrations as trifling; and no doubt﻿—it could hardly be otherwise﻿—a more practised taste than mine will discover many faults, crudities, and inconsistencies in them, though certain little prejudices on Miss M.’s side may not be so easily detectable. Whatever their merits or imperfections may be, I should be happy to think that the following pages may prove as interesting to other readers﻿—however few﻿—as they have been to myself.
+My own prejudices, I confess, are in Miss M.’s favour. Indeed, she herself assured me in the covering letter to which reference has been made, that a chance word of mine had been her actual incentive to composition﻿—the remark, in fact, that “the *truth* about even the least of things﻿—e.g., your Self, Miss M.!﻿—may be a taper in whose beam one may peep at the truth about everything.” I cannot recall the occasion, or this little apophthegm. Indeed, only with extreme reluctance would I have helped to launch my small friend on her gigantic ordeal. As a matter-of-fact, she had a little way of carrying off scraps of the conversation of the “common-sized,” as a bee carries off a drop of nectar, and of transforming them into a honey all her own.
+As characteristic of her is the fact that during the whole time she was engaged on her writing (and there is ample evidence in her manuscript that, whether in fatigue, disinclination, or despair, she sometimes left it untouched for weeks together) she never made the faintest allusion to it. Authors, I believe﻿—if I may take the elder Disraeli for my authority﻿—are seldom so secretive concerning their activities. No less characteristically, her letter to me was dated February 14th. Her Memoirs were to be my Valentine.
+
+===Chinese===
+
+一字未改；一字未删。
+纵然这一任务在我职权之内，我也不敢妄对M小姐的文字作什么批评论断。我不是作家；而作为读者，我一向执拗地喜欢尽可能不受外界打扰地研读和欣赏我的作者。通读这部回忆录，给了我至深的快乐。尽管心志庄重之士，尽可以把一个侏儒的苦心之作斥为琐屑；无疑——也只能如此——比我更老练的趣味，会在其中发现诸多瑕疵、生涩与不自洽，虽说M小姐本人的几样小小偏心，未必那么容易被察觉。无论其短长得失如何，倘若以下这些篇章，对别的读者——哪怕寥寥数人——也能像对我一样有趣，我便欣然了。
+我承认，我自己的偏心，偏向M小姐。的确，她在前文提到的附信里向我保证：当初真正促她动笔的，是我一句随口的话——那句话说：“哪怕对最小的事物的*真相*——比如，你的自我，M小姐！——也可能是支细烛，借着它的光，人可以窥见万物的真相。”话出何境、这句小格言本身，我都不复记忆了。说真的，若非万般无奈，我断不肯把我的小朋友推上她那巨大的试炼。不过事实是，她自有小小的法门，把“常人”言谈的碎片叼走，像蜜蜂叼走一滴花蜜，再酿成她自家的蜜。
+同样足以见她性情的，还有一桩事实：她埋首写作的整段岁月里（她的手稿里有充分证据表明，无论出于疲惫、倦怠还是绝望，她有时一连数周不着一字），她从未对此有过最轻微的暗示。作家们，我相信——倘可引老迪斯累利为据——极少对自己在做的事如此守口如瓶。而她写给我的信，落款是二月十四日——这同样见出她的性情。她的回忆录，是要做我的情人节礼物。
+
+===Original===
+
+> “ ‘Little drops of water﻿ ﻿…’ my dear Sir Walter,” she wrote; “you know the rest. Nevertheless, if only I had been given but one sharp spark of genius, what ‘infinite pains’ I should have been spared. Yet what is here concerns only my early days, and chiefly one long year of them. I might have written on﻿—almost *ad infinitum*. But I did not, because I feared to weary us both﻿—of myself. The years that have followed my ‘coming of age’ have been outwardly uneventful; and other people’s thoughts, I find, are not so interesting as their experiences. There’s much to forgive in what I have written﻿—the rawness, the self-consciousness, the vanity, the folly. I am older now; but am I wiser﻿—or merely not so young?
+> “Just as it stands, then, I shall leave my story to, and for, you.﻿ ﻿… Again and again, as I have pored over the scenes of my memory, I have asked myself: What can life be about? What does it mean? What was my true course? Where my compass? How many times, too, have I vainly speculated what *inward* difference being a human creature of my dimensions really makes. What is﻿—deep, deep in﻿—at variance between Man and Midget? *You* may discover this; even if *I* never shall. For after all, life’s beads are all on one string, however loosely threaded they may seem to be.
+> “I have tried to tell nothing but the truth about myself. But I realize that it cannot be the whole truth. For while so engaged (just as when one peers into a looking-glass in the moonlight) a something has at times looked out of some secret den or niche in me, and then has vanished. Supposing, then, my dear Sir W., my story convinces you that all these years you have unawares been harbouring in your friendship not a woman, scarcely a human being, but an **asp**! Oh dear, and oh dear! Well, there are three and-thirty ingredients (ingrediments as I used to call them, when I was a child) in that sovran antidote, Venice Treacle. Scatter a pennyweight of it upon my tombstone; and so lay my in-fi-ni-te-si-mal ap-pa-ri-ti-on!
+> “Maybe though, there are not so very many vital differences between ‘midgets’ and people of the common size; no more, perhaps, than there are between them and ‘the Great.’ Even then it is possible that after reading my small, endless story you may be very thankful that you are not a Midget too.
+> “Whether or not, I have tried to be frank, if not a Warning.
+
+===Chinese===
+
+> “‘小小水滴汇成……’亲爱的沃尔特爵士，”她写道；“下文您是知道的。然而，上天哪怕只肯给我天才的区区一粒火星，我又可免却多少‘无穷的辛苦’呢。不过此间所记，只关涉我的早年，其中又主要是一长年的事。我本可以一直写下去——几乎*永无止境*。但我没有，因为我怕我们两个都要厌倦——厌倦我。我‘成年’之后的岁月，表面平淡无事；况且我发现，旁人的心思，不及旁人的遭际有趣。我写下的这些，有太多可容宽宥之处——生涩、自觉、虚荣、痴愚。如今我老了些；可我是更智慧了呢——还是仅仅不再年轻？
+> “就这样，原原本本，我把我的故事留给您，也为您。……当我一遍遍俯身凝望记忆中的场景，我一次次自问：生活究竟是为了什么？它意味着什么？我真正的航路何在？罗盘又在何处？同样不知多少回，我徒然猜想：做一个我这般尺寸的人，*内里*究竟差在哪里。人与侏儒之间——深深、深处的龃龉究竟是什么？*您*或许能发现；哪怕*我*永远不能。毕竟，生命的珠子都穿在同一根线上，无论看着穿得多么松散。
+> “我已尽力只说关于自己的真话。可我明白，这不可能是全部的真话。因为每当这样埋头时（正像人在月光里窥看一面镜子），有个什么东西，时而会从我体内某处密巢或壁龛里探出头来望一望，随即隐去。那么，亲爱的沃爵士，倘若我的故事使您确信：这些年来，您的友谊里不知不觉收留的，不是一个女人，几乎不是一个人，而是一条**毒蛇**！哎呀，哎呀！好在，那剂解百毒的“威尼斯糖膏”，共含三十三味成分（小时候我管它们叫“配料头们”）。请在我的墓碑上撒上一本尼威特；好安葬我这无——穷——小——的——幽灵！
+> “不过话说回来，‘侏儒’与常人之间，未必真有多少性命攸关的分别；也许，不多过他们与‘大人物’之间的分别。即便如此，读完我这没完没了的小故事，您多半也会暗自庆幸：幸亏自己不是个侏儒。
+> “不管怎样，我已力求坦白，即便算不上一记警钟。”
+
+===Original===
+
+Keep or destroy what I have written, as you will. But please show it to nobody until nobody would mind. And now, goodbye.
+> “M.”
+
+===Chinese===
+
+我写下的这些，留存或毁弃，随您的意。只是请勿给任何人看——直到谁也不会介意的时候。就此，别了。
+> “M.”
+
+===Original===
+
+There was a tacit compact between Miss M. and myself that I should visit her at Lyndsey about once a month. Business, indisposition, advancing age, only too frequently made the journey impracticable. But in general, I would at such intervals find myself in her company at her old house, Stonecote; drinking tea with her, gossiping, or reading to her, while she sat in her chair beside my book, embroidering her brilliant tiny flowers and beetles and butterflies with her tiny needle, listening or daydreaming or musing out of the high window at the prospect of Chizzel Hill.
+At times she was an extremely quiet companion. At others she would rain questions on me, many of them exceedingly unconventional, on a score of subjects at once, scarcely pausing for answers which I was frequently at a loss to give. In a mixed company she was, perhaps, exaggeratedly conscious of her minute stature.
+But in these quiet talks﻿—that shrill-sweet voice, those impulsive little gestures﻿—she forgot it altogether. Not so her visitor, who must confess to having been continually convicted in her presence of a kind of clumsiness and gaucherie﻿—and that, I confess, not merely physical. To a stranger this experience, however wholesome, might be a little humiliating.
+When interested, Miss M. would sit perfectly still, her hands tightly clasped in her lap, her eyes fixed with a piercing, yet curiously remote, scrutiny. In complete repose, her features lost this keenness, and she became an indescribably beautiful little figure, in her bright-coloured clothes, in the large quiet room. I can think of no comparison that would not seem fanciful. Her self is to some extent in her book. And yet that unique volatile presence, so frail, yet so vigorous, “so very nearly nothing,” in her own whimsical phrase, is only fitfully manifest.
+Naturally enough, she loved solitude. But I am inclined to think she indulged in it to excess. It was, at any rate, in solitude that she wrote her book; and in solitude apparently that her unknown visitor found her, in the following mysterious circumstances.
+The last of our reunions﻿—and one no less happy than the rest﻿—was towards the end of the month of March. On the morning of the following 25th of April I received a telegram summoning me to Lyndsey. I arrived there the same afternoon, and was admitted by Mrs. Bowater, Miss M.’
+
+===Chinese===
+
+我与M小姐之间有个心照不宣的约定：我每月约去琳德赛看她一回。事务缠身、身体违和、年事渐高，常使这趟出行难以成行。但大体上，隔上一段，我便会在她的老宅斯通科特与她相聚：同她喝茶、闲谈，或给她读书；她则坐在她那把椅子上，就在我摊开的书旁边，用她的小针绣着那些鲜亮的小花、小甲虫、小蝴蝶，或听，或出神，或望着高窗外奇泽尔山的景色沉思。
+有时，她是位安静至极的同伴。有时，她又会对我下起问雨，许多问题离经叛道得很，一开口便是二十来个题目，几乎不留我作答的空隙——而那些答案，我也常常茫然无从。在人多的场合，她对自己那微小的身量，或许过分自觉。
+可在这些静谈里——那清亮甜润的嗓音，那些即兴的小手势——她把它忘得一干二净。来访者却不然：他必须承认，在她面前，自己总被当场定罪，罪名是一种笨拙与拙朴——而且，我招认，不止是肢体上的。对陌生人而言，这种体验，无论多么有益身心，总归有几分丢脸。
+每逢兴致来时，M小姐便纹丝不动地坐着，双手紧攋在膝头，双眼带着一种锐利却又奇异地遥远的审视，凝定不动。全然安歇时，她的眉目便卸了这份锐气，整个人成了一帧难以言喻的美丽小人像，穿着鲜亮的衣裳，坐在宽大安静的房间里。我想不出任何比方，不会显得花哨。她的自我，某种程度上就在这本书里。然而那独一份轻灵的临在——那样纤弱，又那样蓬勃，用她自己的妙语说，“那么近乎于无”——只是时隐时现。
+她爱独处，这本自然。可我倒觉得，她纵容这爱好过了度。无论如何，她是在独处中写成此书；也显然是在独处中，那位不知名的访客找到了她——情形如下，扑朔迷离。
+我们最后一次相聚——同以往每次一样快活——是在三月末。四月二十五日上午，我收到一封电报，唤我去琳德赛。当天下午我便赶到，开门的是M小姐家那位极佳、却颇带狄更斯笔气的管家鲍沃特太太——
+
+===Original===
+
+s excellent, but somewhat Dickensian, housekeeper, then already a little deaf and elderly. I found her in extreme distress. It appeared that the evening before, about seven o’clock, Mrs. Bowater had heard voices in the house﻿—Miss M.’s and another’s. Friendly callers were infrequent; unfamiliar ones extremely rare; and Mrs. Bowater confessed that she had felt some curiosity, if not concern, as to who this stranger might be, and how he had gained admission. She blamed herself beyond measure﻿—though I endeavoured to reassure the good woman﻿—for not instantly setting her misgivings at rest.
+Hearing nothing more, except the rain beating at the basement window, at half-past seven she went upstairs and knocked at Miss M.’s door. The large, pleasant room﻿—her old nursery﻿—at the top of the house, was in its usual scrupulous order, but vacant. Nothing was disarranged, nothing unusual, except only that a slip of paper had been pinned to the carpet a little beyond the threshold, with this message: “I have been called away.﻿—M.”
+This communication, far from soothing, only increased Mrs. Bowater’s anxiety. She searched the minute Sheraton wardrobe, and found that a garden hat and cape were missing. She waited a while﻿—unlike her usual self﻿—at a loss what to be doing, and peering out of the window. But as darkness was coming on, and Miss M. rarely went out in windy or showery weather, or indeed descended the staircase without assistance, she became so much alarmed that a little before eight she set out to explore the garden with a stable lantern, and afterwards hurried off to the village for assistance.
+As the reader will himself discover, this was not the first occasion on which Miss M. had given her friends anxiety. The house, the garden, the surrounding district, her old haunts at Wanderslore were repeatedly submitted at my direction to the most rigorous and protracted search. Watch was kept on the only gipsy encampment in the neighbourhood, near the Heath. Advertisement failed to bring me any but false clues. At length even hope had to be abandoned.
+Miss M. had been “called away.” By whom? I ask myself: on what errand? for what purpose? So clear and unhurried was the writing of her last message as to preclude, I think, the afflicting thought that her visitor had been the cause of any apprehension or anxiety. An even more tragic eventuality is out of the question.
+
+===Chinese===
+
+——其时她已有些耳背，上了年纪。我见她心乱如麻。原来前一晚七点上下，鲍沃特太太听见了屋里有人声——M小姐的，还有另一个人的。友好的来客本就稀少；面生的来客更是绝无仅有；鲍沃特太太承认，对这位陌生人是谁、如何进得门来，她起过几分好奇——若非忧心。她自责不已——尽管我尽力宽慰这位好心人——怪自己没有当即把疑心弄个水落石出。
+再无别的动静，只有雨点敲着地下室的窗；七点半，她上楼敲了M小姐的房门。屋子顶层那间宽畅明净的房间——旧日的育儿室——井然有序如常，却空无一人。没有翻乱，没有异样，只有一样：门槛外一尺的地毯上，用针别着一张纸条，写着：“我有事被唤走了。——M。”
+这纸条非但没能宽心，反倒添了鲍沃特太太的焦灼。她搜了那口小巧的谢拉顿衣柜，发现少了一顶园艺帽和一件斗篷。她呆等了一阵——一反常态——不知如何是好，只往窗外张望。可眼见天色向晚，M小姐又素来不在刮风下雨的天出门，甚至轻易不让人扶着下楼梯，她愈发惊慌，不到八点便提着马厩灯去园中搜寻，随后又急奔村里求援。
+读者自会发现，M小姐令朋友们悬心，这已不是头一遭。宅子、园子、四郊、她在旺德斯洛的旧游之地，都在我的指示下，一遍遍经受了最严密、最持久的搜查。附近唯一的一处吉卜赛营地，靠近荒原的那处，也被人盯守。登报悬赏，招来的尽是假线索。到头来，连希望也不得不放下了。
+M小姐“有事被唤走了”。被谁唤走？我自问：为何事？为什么目的？她那最后的字条，笔迹清晰从容，我想，足可排除那个令人锥心的念头——她的访客是恐慌或忧惧的因由。至于更悲惨的结局，更无从谈起。
+
+===Original===
+
+After the events recorded in her last chapter not only had she made me a certain promise, but her later life at Lyndsey had been, apparently, perfectly serene and happy. Only a day or two before she had laughed up at her housekeeper, “Why, Mrs. Bowater, there’s not *room* enough in me for all that’s there!” Nor is it to be assumed that some “inward” voice﻿—her own frequent term﻿—had summoned her away; for Mrs. Bowater immovably maintains that its tones reached her ear, though she herself was at the moment engaged in the kitchen referred to in the first chapter of the Memoirs.
+Walter Dadus Pollacke.
+Brunswick House,
+
+Beechwood.
+
+===Chinese===
+
+自她末章所记的诸事之后，她不但对我许下过一个承诺，其后在琳德赛的生活，显然也是恬静而幸福的。就在出事前一两天，她还仰头冲管家笑道：“哎呀，鲍沃特太太，我这里头装的东西那么多，都快*没地方*啦！”也不可断定，是某种“内里的”声音——她自己常用的说法——唤走了她；因为鲍沃特太太咬定，那声音的调子分明传到了她耳朵里——虽说当时她正待在回忆录第一章提到的那间厨房里。
+沃尔特·达杜斯·波拉克
+布伦斯威克宅
+
+山毛榉林宅
 
 ===Original===
 
@@ -63,6 +132,15 @@ To the memory of my mother
 
 > 别用诱人的言辞招惹它们，好先生；上天是仁慈的。……
 > ——托马斯·基德
+
+## Lyndsey / 琳德赛
+===Original===
+
+
+
+===Chinese===
+
+（琳德赛）
 
 ### I / 一
 ===Original===
@@ -397,111 +475,6 @@ All this egotism recalls a remark that Mrs. Ballard once made apropos of some l
 倘若心灵手快的由怜惜手慢的，滑向姑息，再由姑息滑向轻蔑与厌憎——那将会掀起一场怎样的争斗：身强力壮的蠢人对身子单薄的聪明人！不多久，世上怕就剩不下身强力壮的蠢人了！他们会像猛犸和长毛熊一样，萎缩、消散，隐没进时间。想到这里，我又开始心疼长毛熊，盼着能去看看它。这也许是我把一颗老头脑安回年轻的肩膀上；可每当我努力重返那些遥远日子的念头，它们多么像我身旁那条喧响着流逝的溪——溪水的源头与去处，我当年一概不知。
 这一大篇自我中心，让我想起巴拉德太太的一句考语。那回她坐在面板旁，一记一记摔着面团，恰逢M小姐又口出一句俏皮的妙语，她便道：“*我*可是认识一位小姐，准是跟那个拿黄铜烛台擦脸的年轻人说过话了。”
 
-## Introduction / 导言
-===Original===
-
-A few introductory and explanatory remarks are due, I think, to the reader of the following Memoirs. The Memoirs themselves will disclose how I became acquainted with Miss M. They also refer here and there to the small part I was enabled to take in straightening matters out at what was a critical juncture in her affairs, and in securing for her that independence which enabled her to live in the privacy she loved, without any anxiety as to ways and means. At the time, it is clear that she considered me a dilatory intermediary. I had not realized how extreme was her need. But she came at last to take a far too generous view of these trifling little services﻿—services as generously rewarded, since they afforded me the opportunity of frequently seeing her, and so of becoming, as I hope, one of her most devoted friends.
-One of the duties devolving on me as her sole executor﻿—certain unusual legal proceedings having been brought to completion﻿—was the examination of her letters and papers. Amongst these were her Memoirs﻿—which I found sealed up with her usual scrupulous neatness in numerous small, square, brown-paper packages, and laid carefully away in a cupboard in her old nursery. They were accompanied by a covering letter addressed to myself.
-Miss M.’s handwriting was even more minute than one might naturally, though not perhaps justifiably, have anticipated. Her manuscript would therefore have been difficult enough for aging eyes to decipher, even if it had not been almost inextricably interlined, revised and corrected. Literary composition to this little woman-of-letters was certainly no “primrose path.” The packages were therefore handed over to a trustworthy typist; and, at my direction, one complete and accurate copy was made of their contents.
-After careful consideration, and after disguising the names of certain persons and places to preclude every possibility of giving offence﻿—even Mrs. Percy Maudlen, for instance, if she ever scans these pages, may blush unrecognized!﻿—I concluded that though I was under no absolute obligation to secure the publication of the Memoirs, this undoubtedly had been Miss M.’s intention and wish. At the same time, and for similar reasons, I decided that their publication should not take place until after my death. Instructions have therefore been left by me to this effect. Here then my editorial duties begin and end.
-
-===Chinese===
-
-以下这部《回忆录》的读者，理当听我交代几句引言和解题的话。回忆录本身会披露我如何结识M小姐。其中也零零星星提到，在她的处境处于紧要关头时，我如何得以尽了些微薄之力，为她理顺事务，并替她争得那份独立——使她得以按自己的喜好深居简出，不必为生计出路发愁。当时，她显然把我看作一个拖沓的中人。我并未意识到她的窘迫已到何种地步。可到头来，她对这些鸡毛蒜皮的小小效劳，竟回以远过其实的厚道看法——这效劳也得到了丰厚的报偿，因为它们给了我时常与她相见的机会，从而——但愿如此——成为她最忠心的朋友之一。
-作为她唯一的遗嘱执行人——几桩不寻常的法律程序业已办结——落在我肩上的职责之一，便是查验她的书信文件。其中便有她的回忆录——我发现它们以她一贯的严谨整洁，封存在许许多多方形小牛皮纸包里，仔细收在她旧日育儿室的柜中。随附着写给本人的一封信。
-M小姐的字迹，比人们自然而然——尽管未必有理——预想的还要细小。何况稿子又行间夹行、涂改批注，几乎难解难分，纵是老眼，辨读起来本也够吃力。对这位小小的女文人来说，写作这桩事，断然不是什么“落英铺就的坦途”。于是稿包便交给了可靠的打字员；按我的嘱托，内容被誊出了一份完整而准确的副本。
-经过慎重考虑，并将某些人名地名加以改换，以杜绝一切开罪的可能——比如珀西·莫德伦太太，纵然翻到这几页，也尽可以红着脸而无人识得！——我断定：虽说法律上我并无绝对的义务必使回忆录问世，这却无疑是M小姐的用意与心愿。同时，基于相似的考虑，我又决定：出版一事，须在我身后方可实行。相应的嘱托，我已留下。我编者的职责，也便由此开始，到此为止。
-
-===Original===
-
-Nothing has been altered; nothing suppressed.
-Even if such a task were within my province, I should not venture to make any critical estimate of Miss M.’s work. I am not a writer: and, as a reader, have an inveterate preference to be allowed to study and enjoy my authors with as little external intervention as possible. The perusal of the Memoirs has afforded me the deepest possible pleasure. The serious-minded may none the less dismiss a midget’s lucubrations as trifling; and no doubt﻿—it could hardly be otherwise﻿—a more practised taste than mine will discover many faults, crudities, and inconsistencies in them, though certain little prejudices on Miss M.’s side may not be so easily detectable. Whatever their merits or imperfections may be, I should be happy to think that the following pages may prove as interesting to other readers﻿—however few﻿—as they have been to myself.
-My own prejudices, I confess, are in Miss M.’s favour. Indeed, she herself assured me in the covering letter to which reference has been made, that a chance word of mine had been her actual incentive to composition﻿—the remark, in fact, that “the *truth* about even the least of things﻿—e.g., your Self, Miss M.!﻿—may be a taper in whose beam one may peep at the truth about everything.” I cannot recall the occasion, or this little apophthegm. Indeed, only with extreme reluctance would I have helped to launch my small friend on her gigantic ordeal. As a matter-of-fact, she had a little way of carrying off scraps of the conversation of the “common-sized,” as a bee carries off a drop of nectar, and of transforming them into a honey all her own.
-As characteristic of her is the fact that during the whole time she was engaged on her writing (and there is ample evidence in her manuscript that, whether in fatigue, disinclination, or despair, she sometimes left it untouched for weeks together) she never made the faintest allusion to it. Authors, I believe﻿—if I may take the elder Disraeli for my authority﻿—are seldom so secretive concerning their activities. No less characteristically, her letter to me was dated February 14th. Her Memoirs were to be my Valentine.
-
-===Chinese===
-
-一字未改；一字未删。
-纵然这一任务在我职权之内，我也不敢妄对M小姐的文字作什么批评论断。我不是作家；而作为读者，我一向执拗地喜欢尽可能不受外界打扰地研读和欣赏我的作者。通读这部回忆录，给了我至深的快乐。尽管心志庄重之士，尽可以把一个侏儒的苦心之作斥为琐屑；无疑——也只能如此——比我更老练的趣味，会在其中发现诸多瑕疵、生涩与不自洽，虽说M小姐本人的几样小小偏心，未必那么容易被察觉。无论其短长得失如何，倘若以下这些篇章，对别的读者——哪怕寥寥数人——也能像对我一样有趣，我便欣然了。
-我承认，我自己的偏心，偏向M小姐。的确，她在前文提到的附信里向我保证：当初真正促她动笔的，是我一句随口的话——那句话说：“哪怕对最小的事物的*真相*——比如，你的自我，M小姐！——也可能是支细烛，借着它的光，人可以窥见万物的真相。”话出何境、这句小格言本身，我都不复记忆了。说真的，若非万般无奈，我断不肯把我的小朋友推上她那巨大的试炼。不过事实是，她自有小小的法门，把“常人”言谈的碎片叼走，像蜜蜂叼走一滴花蜜，再酿成她自家的蜜。
-同样足以见她性情的，还有一桩事实：她埋首写作的整段岁月里（她的手稿里有充分证据表明，无论出于疲惫、倦怠还是绝望，她有时一连数周不着一字），她从未对此有过最轻微的暗示。作家们，我相信——倘可引老迪斯累利为据——极少对自己在做的事如此守口如瓶。而她写给我的信，落款是二月十四日——这同样见出她的性情。她的回忆录，是要做我的情人节礼物。
-
-===Original===
-
-> “ ‘Little drops of water﻿ ﻿…’ my dear Sir Walter,” she wrote; “you know the rest. Nevertheless, if only I had been given but one sharp spark of genius, what ‘infinite pains’ I should have been spared. Yet what is here concerns only my early days, and chiefly one long year of them. I might have written on﻿—almost *ad infinitum*. But I did not, because I feared to weary us both﻿—of myself. The years that have followed my ‘coming of age’ have been outwardly uneventful; and other people’s thoughts, I find, are not so interesting as their experiences. There’s much to forgive in what I have written﻿—the rawness, the self-consciousness, the vanity, the folly. I am older now; but am I wiser﻿—or merely not so young?
-> “Just as it stands, then, I shall leave my story to, and for, you.﻿ ﻿… Again and again, as I have pored over the scenes of my memory, I have asked myself: What can life be about? What does it mean? What was my true course? Where my compass? How many times, too, have I vainly speculated what *inward* difference being a human creature of my dimensions really makes. What is﻿—deep, deep in﻿—at variance between Man and Midget? *You* may discover this; even if *I* never shall. For after all, life’s beads are all on one string, however loosely threaded they may seem to be.
-> “I have tried to tell nothing but the truth about myself. But I realize that it cannot be the whole truth. For while so engaged (just as when one peers into a looking-glass in the moonlight) a something has at times looked out of some secret den or niche in me, and then has vanished. Supposing, then, my dear Sir W., my story convinces you that all these years you have unawares been harbouring in your friendship not a woman, scarcely a human being, but an **asp**! Oh dear, and oh dear! Well, there are three and-thirty ingredients (ingrediments as I used to call them, when I was a child) in that sovran antidote, Venice Treacle. Scatter a pennyweight of it upon my tombstone; and so lay my in-fi-ni-te-si-mal ap-pa-ri-ti-on!
-> “Maybe though, there are not so very many vital differences between ‘midgets’ and people of the common size; no more, perhaps, than there are between them and ‘the Great.’ Even then it is possible that after reading my small, endless story you may be very thankful that you are not a Midget too.
-> “Whether or not, I have tried to be frank, if not a Warning.
-
-===Chinese===
-
-> “‘小小水滴汇成……’亲爱的沃尔特爵士，”她写道；“下文您是知道的。然而，上天哪怕只肯给我天才的区区一粒火星，我又可免却多少‘无穷的辛苦’呢。不过此间所记，只关涉我的早年，其中又主要是一长年的事。我本可以一直写下去——几乎*永无止境*。但我没有，因为我怕我们两个都要厌倦——厌倦我。我‘成年’之后的岁月，表面平淡无事；况且我发现，旁人的心思，不及旁人的遭际有趣。我写下的这些，有太多可容宽宥之处——生涩、自觉、虚荣、痴愚。如今我老了些；可我是更智慧了呢——还是仅仅不再年轻？
-> “就这样，原原本本，我把我的故事留给您，也为您。……当我一遍遍俯身凝望记忆中的场景，我一次次自问：生活究竟是为了什么？它意味着什么？我真正的航路何在？罗盘又在何处？同样不知多少回，我徒然猜想：做一个我这般尺寸的人，*内里*究竟差在哪里。人与侏儒之间——深深、深处的龃龉究竟是什么？*您*或许能发现；哪怕*我*永远不能。毕竟，生命的珠子都穿在同一根线上，无论看着穿得多么松散。
-> “我已尽力只说关于自己的真话。可我明白，这不可能是全部的真话。因为每当这样埋头时（正像人在月光里窥看一面镜子），有个什么东西，时而会从我体内某处密巢或壁龛里探出头来望一望，随即隐去。那么，亲爱的沃爵士，倘若我的故事使您确信：这些年来，您的友谊里不知不觉收留的，不是一个女人，几乎不是一个人，而是一条**毒蛇**！哎呀，哎呀！好在，那剂解百毒的“威尼斯糖膏”，共含三十三味成分（小时候我管它们叫“配料头们”）。请在我的墓碑上撒上一本尼威特；好安葬我这无——穷——小——的——幽灵！
-> “不过话说回来，‘侏儒’与常人之间，未必真有多少性命攸关的分别；也许，不多过他们与‘大人物’之间的分别。即便如此，读完我这没完没了的小故事，您多半也会暗自庆幸：幸亏自己不是个侏儒。
-> “不管怎样，我已力求坦白，即便算不上一记警钟。”
-
-===Original===
-
-Keep or destroy what I have written, as you will. But please show it to nobody until nobody would mind. And now, goodbye.
-> “M.”
-
-===Chinese===
-
-我写下的这些，留存或毁弃，随您的意。只是请勿给任何人看——直到谁也不会介意的时候。就此，别了。
-> “M.”
-
-===Original===
-
-There was a tacit compact between Miss M. and myself that I should visit her at Lyndsey about once a month. Business, indisposition, advancing age, only too frequently made the journey impracticable. But in general, I would at such intervals find myself in her company at her old house, Stonecote; drinking tea with her, gossiping, or reading to her, while she sat in her chair beside my book, embroidering her brilliant tiny flowers and beetles and butterflies with her tiny needle, listening or daydreaming or musing out of the high window at the prospect of Chizzel Hill.
-At times she was an extremely quiet companion. At others she would rain questions on me, many of them exceedingly unconventional, on a score of subjects at once, scarcely pausing for answers which I was frequently at a loss to give. In a mixed company she was, perhaps, exaggeratedly conscious of her minute stature.
-But in these quiet talks﻿—that shrill-sweet voice, those impulsive little gestures﻿—she forgot it altogether. Not so her visitor, who must confess to having been continually convicted in her presence of a kind of clumsiness and gaucherie﻿—and that, I confess, not merely physical. To a stranger this experience, however wholesome, might be a little humiliating.
-When interested, Miss M. would sit perfectly still, her hands tightly clasped in her lap, her eyes fixed with a piercing, yet curiously remote, scrutiny. In complete repose, her features lost this keenness, and she became an indescribably beautiful little figure, in her bright-coloured clothes, in the large quiet room. I can think of no comparison that would not seem fanciful. Her self is to some extent in her book. And yet that unique volatile presence, so frail, yet so vigorous, “so very nearly nothing,” in her own whimsical phrase, is only fitfully manifest.
-Naturally enough, she loved solitude. But I am inclined to think she indulged in it to excess. It was, at any rate, in solitude that she wrote her book; and in solitude apparently that her unknown visitor found her, in the following mysterious circumstances.
-The last of our reunions﻿—and one no less happy than the rest﻿—was towards the end of the month of March. On the morning of the following 25th of April I received a telegram summoning me to Lyndsey. I arrived there the same afternoon, and was admitted by Mrs. Bowater, Miss M.’
-
-===Chinese===
-
-我与M小姐之间有个心照不宣的约定：我每月约去琳德赛看她一回。事务缠身、身体违和、年事渐高，常使这趟出行难以成行。但大体上，隔上一段，我便会在她的老宅斯通科特与她相聚：同她喝茶、闲谈，或给她读书；她则坐在她那把椅子上，就在我摊开的书旁边，用她的小针绣着那些鲜亮的小花、小甲虫、小蝴蝶，或听，或出神，或望着高窗外奇泽尔山的景色沉思。
-有时，她是位安静至极的同伴。有时，她又会对我下起问雨，许多问题离经叛道得很，一开口便是二十来个题目，几乎不留我作答的空隙——而那些答案，我也常常茫然无从。在人多的场合，她对自己那微小的身量，或许过分自觉。
-可在这些静谈里——那清亮甜润的嗓音，那些即兴的小手势——她把它忘得一干二净。来访者却不然：他必须承认，在她面前，自己总被当场定罪，罪名是一种笨拙与拙朴——而且，我招认，不止是肢体上的。对陌生人而言，这种体验，无论多么有益身心，总归有几分丢脸。
-每逢兴致来时，M小姐便纹丝不动地坐着，双手紧攋在膝头，双眼带着一种锐利却又奇异地遥远的审视，凝定不动。全然安歇时，她的眉目便卸了这份锐气，整个人成了一帧难以言喻的美丽小人像，穿着鲜亮的衣裳，坐在宽大安静的房间里。我想不出任何比方，不会显得花哨。她的自我，某种程度上就在这本书里。然而那独一份轻灵的临在——那样纤弱，又那样蓬勃，用她自己的妙语说，“那么近乎于无”——只是时隐时现。
-她爱独处，这本自然。可我倒觉得，她纵容这爱好过了度。无论如何，她是在独处中写成此书；也显然是在独处中，那位不知名的访客找到了她——情形如下，扑朔迷离。
-我们最后一次相聚——同以往每次一样快活——是在三月末。四月二十五日上午，我收到一封电报，唤我去琳德赛。当天下午我便赶到，开门的是M小姐家那位极佳、却颇带狄更斯笔气的管家鲍沃特太太——
-
-===Original===
-
-s excellent, but somewhat Dickensian, housekeeper, then already a little deaf and elderly. I found her in extreme distress. It appeared that the evening before, about seven o’clock, Mrs. Bowater had heard voices in the house﻿—Miss M.’s and another’s. Friendly callers were infrequent; unfamiliar ones extremely rare; and Mrs. Bowater confessed that she had felt some curiosity, if not concern, as to who this stranger might be, and how he had gained admission. She blamed herself beyond measure﻿—though I endeavoured to reassure the good woman﻿—for not instantly setting her misgivings at rest.
-Hearing nothing more, except the rain beating at the basement window, at half-past seven she went upstairs and knocked at Miss M.’s door. The large, pleasant room﻿—her old nursery﻿—at the top of the house, was in its usual scrupulous order, but vacant. Nothing was disarranged, nothing unusual, except only that a slip of paper had been pinned to the carpet a little beyond the threshold, with this message: “I have been called away.﻿—M.”
-This communication, far from soothing, only increased Mrs. Bowater’s anxiety. She searched the minute Sheraton wardrobe, and found that a garden hat and cape were missing. She waited a while﻿—unlike her usual self﻿—at a loss what to be doing, and peering out of the window. But as darkness was coming on, and Miss M. rarely went out in windy or showery weather, or indeed descended the staircase without assistance, she became so much alarmed that a little before eight she set out to explore the garden with a stable lantern, and afterwards hurried off to the village for assistance.
-As the reader will himself discover, this was not the first occasion on which Miss M. had given her friends anxiety. The house, the garden, the surrounding district, her old haunts at Wanderslore were repeatedly submitted at my direction to the most rigorous and protracted search. Watch was kept on the only gipsy encampment in the neighbourhood, near the Heath. Advertisement failed to bring me any but false clues. At length even hope had to be abandoned.
-Miss M. had been “called away.” By whom? I ask myself: on what errand? for what purpose? So clear and unhurried was the writing of her last message as to preclude, I think, the afflicting thought that her visitor had been the cause of any apprehension or anxiety. An even more tragic eventuality is out of the question.
-
-===Chinese===
-
-——其时她已有些耳背，上了年纪。我见她心乱如麻。原来前一晚七点上下，鲍沃特太太听见了屋里有人声——M小姐的，还有另一个人的。友好的来客本就稀少；面生的来客更是绝无仅有；鲍沃特太太承认，对这位陌生人是谁、如何进得门来，她起过几分好奇——若非忧心。她自责不已——尽管我尽力宽慰这位好心人——怪自己没有当即把疑心弄个水落石出。
-再无别的动静，只有雨点敲着地下室的窗；七点半，她上楼敲了M小姐的房门。屋子顶层那间宽畅明净的房间——旧日的育儿室——井然有序如常，却空无一人。没有翻乱，没有异样，只有一样：门槛外一尺的地毯上，用针别着一张纸条，写着：“我有事被唤走了。——M。”
-这纸条非但没能宽心，反倒添了鲍沃特太太的焦灼。她搜了那口小巧的谢拉顿衣柜，发现少了一顶园艺帽和一件斗篷。她呆等了一阵——一反常态——不知如何是好，只往窗外张望。可眼见天色向晚，M小姐又素来不在刮风下雨的天出门，甚至轻易不让人扶着下楼梯，她愈发惊慌，不到八点便提着马厩灯去园中搜寻，随后又急奔村里求援。
-读者自会发现，M小姐令朋友们悬心，这已不是头一遭。宅子、园子、四郊、她在旺德斯洛的旧游之地，都在我的指示下，一遍遍经受了最严密、最持久的搜查。附近唯一的一处吉卜赛营地，靠近荒原的那处，也被人盯守。登报悬赏，招来的尽是假线索。到头来，连希望也不得不放下了。
-M小姐“有事被唤走了”。被谁唤走？我自问：为何事？为什么目的？她那最后的字条，笔迹清晰从容，我想，足可排除那个令人锥心的念头——她的访客是恐慌或忧惧的因由。至于更悲惨的结局，更无从谈起。
-
-===Original===
-
-After the events recorded in her last chapter not only had she made me a certain promise, but her later life at Lyndsey had been, apparently, perfectly serene and happy. Only a day or two before she had laughed up at her housekeeper, “Why, Mrs. Bowater, there’s not *room* enough in me for all that’s there!” Nor is it to be assumed that some “inward” voice﻿—her own frequent term﻿—had summoned her away; for Mrs. Bowater immovably maintains that its tones reached her ear, though she herself was at the moment engaged in the kitchen referred to in the first chapter of the Memoirs.
-Walter Dadus Pollacke.
-Brunswick House,
-
-Beechwood.
-
-===Chinese===
-
-自她末章所记的诸事之后，她不但对我许下过一个承诺，其后在琳德赛的生活，显然也是恬静而幸福的。就在出事前一两天，她还仰头冲管家笑道：“哎呀，鲍沃特太太，我这里头装的东西那么多，都快*没地方*啦！”也不可断定，是某种“内里的”声音——她自己常用的说法——唤走了她；因为鲍沃特太太咬定，那声音的调子分明传到了她耳朵里——虽说当时她正待在回忆录第一章提到的那间厨房里。
-沃尔特·达杜斯·波拉克
-布伦斯威克宅
-
-山毛榉林宅
-
 ### IV / 四
 ===Original===
 
@@ -612,754 +585,6 @@ His tone frightened me out of my wits and Mrs. Sheppey out of the house. Then c
 检视完毕，她双手一扬，眼白一翻，仿佛向老天爷抗议，布靴一转，又摇摆着出去了。波莉告诉我——可怜的人——说她的儿女是她肉里的刺。我为此想了许久。我，岂不也是*我*母亲肉里的刺，虽说并非出于自愿？我鄙夷谢佩太太，又怜悯她。
 若说有什么，她是怕我的，怕我的舌头，见了我便缩着脖子押着嘴，口口声声“小姐长小姐短”。但谢天谢地，她从未试图碰我，或把我从地上抱起来。她在我的记忆里，同一只棕色的圆布丁难分难解——浇着黏糊糊的糖浆，每逢星期二、四、六端上桌。父亲看它多半用鼻子而非眼睛；大约是它第五十次露面之后，他狠命一拽铃，召来谢佩太太。她把头探进门。“端走，”他说，“端走。吃了它。吞了它。把它藏起来别让上帝看见，好女人。别咕哝。端走！”
 他的语调吓得我魂飞魄散，也把谢佩太太吓出了宅门。然后，终局来了。我二十岁那年八月初，父亲——形容与习气一天比一天古怪，却死活不肯请回老友格罗斯博士——被人发现死在床上。他像一个总也讨不好自己、也讨不好师长们的男孩。他上了床，阖了眼，此生此世再没有睁开。
-
-### IX / 九
-===Original===
-
-A carpenter of the name of Bates was called in, so distant a relative of Mrs. Bowater’s apparently that she never by nod, word, or look acknowledged the bond. Mr. Bates held my landlady in almost speechless respect. “A woman in a thousand,” he repeatedly assured me, when we were grown a little accustomed to one another; “a woman in *ten* thousand. And if things hadn’t been what they was, you may understand, they might have turned out different. Ah, miss, there’s one looking down on us could tell a tale.” I looked up past his oblong head at the ceiling, but only a few flies were angling round the chandelier.
-Mrs. Bowater’s compliments were less indirect. “That *Bates*,” she would say, surveying his day’s handiwork after he was gone, “is all thumbs.”
-He was certainly rather snail-like in his movements, and spent most of his time slowly rubbing his hands on the stiff apron that encased him. But I minded his thumbs far less than his gluepot.
-Many years have passed, yet at the very whisper of his name, that inexpressible odour clouds up into my nose. It now occurs to me for the first time that he never sent in his bill. Either his memory failed him, or he carpentered for love. Level with the wide table in the window recess, strewn over with my small Persian mats, whereon I sat, sewed, read, and took my meals, Mr. Bates constructed a broad shelf, curtained off on three sides from the rest of the room. On this wooden stage stood my four-poster, wardrobe, and other belongings. It was my bedchamber. From table to floor he made a staircase, so that I could easily descend and roam the room at large. The latter would have been more commodious if I could have persuaded Mrs. Bowater to empty it a little. If I had *kept on* looking at the things in it I am sure I should have gone mad. Even tact was unavailing. If only there had been the merest tinge of a Cromwell in my character, the baubles that would have been removed!
-There were two simpering plaster figures﻿—a Shepherd and Shepherdess﻿—nearly half my height on the chimneypiece, whom I particularly detested; also an enlarged photograph in a discoloured frame on the wall﻿—that of a thick-necked, formidable man, with a bush of whisker on either cheek, and a high, quarrelsome stare. He made me feel intensely self-conscious. It was like a wolf looking all day into a sheepfold.
-
-===Chinese===
-
-请来了一位木匠，名叫贝茨——看样子是鲍沃特太太极远房的亲戚，远到她从不以点头、言语或眼色认这门亲。贝茨先生对我这位房东太太怀着近乎无言的敬意。“千里挑一的女人，”等我们彼此略略相熟之后，他反复向我保证；“万*里*挑一的女人。要是事情不是那样，您懂的，结果兴许就两样了。唉，小姐，有一位正从上头看着咱们，能讲出一段故事呢。”我越过他那长方形的脑袋望向天花板，可只有几只苍蝇绕着枝形吊灯垂钓。
-鲍沃特太太的夸赞可没这么绕。“*那个*贝茨，”她总在他走后检阅他一天的活计时说，“满手都是大拇指。”
-他的动作确实蜗牛一般，大半工夫都在把双手往那裹住他的硬围裙上慢慢蹭。可他的大拇指，远不如他的胶锅叫我介意。
-许多年过去了，可只要有人低声提到他的名字，那股难以名状的气味便云雾般涌进我的鼻子。此刻我头一回想起：他从来没有送账单来。要么是他忘了，要么他做木工是为了爱。与窗凹里那张宽桌齐平——桌上铺满我的小块波斯毯，我在上面坐、缝纫、读书、用饭——贝茨先生造了一方宽阔的搁架，三面垂帘，与房间其余部分隔开。这座木台之上，立着我的四柱床、衣柜和其他家什。这便是我的卧房。他又从桌面到地板做了一道楼梯，好让我轻易下来，在房间里随意游走。这房间若能劝得鲍沃特太太腾空一点，本会宽敞许多。倘若我*一直*望着屋里那些东西，我准会发疯。婉转相商也毫无用处。我的性子里但凡有一星克伦威尔的影子，那些劳什子怕早就搬走多少了！
-壁炉台上有两尊傻笑的石膏像——牧童与牧女——足有我半人高，我尤其厌恶；墙上还有一张装框放大照片，框子已变色——一个粗脖子、煞气逼人的男人，两颊各一丛连鬓胡，目光高傲好斗。他叫我浑身上下不自在。那就像一头狼，整日整日地望进羊圈。
-
-===Original===
-
-So when I had my meals, I invariably turned my back on his portrait.
-I went early to bed. But now that the autumnal dusks were shortening, an hour or two of artificial light was necessary. The flare of the gas dazzled and stupefied me, and gave me a kind of hunted feeling; so Mrs. Bowater procured for me a couple of fine little glass candlesticks. In bed I sometimes burned a wax-light in a saucer, a companionable thing for night-thoughts in a strange place. Often enough I sat through the evening with no other illumination than that of the smouldering coals, so that I could see out of the window. It was an endless source of amusement to withdraw the muslin curtains, gaze out over the darkened fields beyond the roadway, and let my daydreams wander at will.
-At nine o’clock Mrs. Bowater would bring me my supper﻿—some fragments of rusk, or of bread, and milk. My food was her constant anxiety. The difficulty, as she explained, was to supply me with *little* enough to eat﻿—at least of cooked food: “It dries up in the winking of an eye.” So her cat, Henry, fared more sumptuously than ever, though the jealous creature continued to reject all my advances, and as far as possible ignored my existence. “Simple victuals, by all means, miss,” Mrs. Bowater would admit. “But if it don’t enjoy, the inside languishes; and you are not yet of an age that can fall back on skin and bone.”
-The question of food presently introduced that of money. She insisted on reducing her charges to twenty shillings a week. “There’s the lodging, and there’s the board, the last being as you might say all but unmentionable; and honesty the best policy though I have never tried the reverse.” So, in spite of all my protestations, it was agreed. And I thus found myself mistress of a round fifty-eight pounds a year over and above what I paid to Mrs. Bowater. Messrs. Harris, Harris, and Harris were punctual as quarter-day: and so was I. I “*at once*” paid over to my landlady £13 and whatever other sum was needful. The “charity” my godmother had recommended began, and, alas, remained at home. I stowed the rest under lock and key in one of my grandfather’s boxes which I kept under my bed. This was an imprudent habit, perhaps. Mrs. Bowater advocated the Penny Bank. But the thought of my money being so handy and *palpable* reassured me.
-
-===Chinese===
-
-所以每逢用饭，我一律背过身去，不朝他的相片。
-我早早便上床。可如今秋暮日短，总得有一两个钟点人工的光。煤气灯的火光叫我目眩神昏，生出一种被追捕的感觉；于是鲍沃特太太为我置办了一对精致的小玻璃烛台。床上，我有时点一支碟中蜡灯——在陌生地方，它是夜间思绪的好伴。也有许多晚上，我只凭炉中残煤的微光枯坐，好望得见窗外。拉开平纹纱帘，俯瞰路那边暗下来的田野，任白日梦随意游荡——这是永不枯竭的乐趣。
-九点钟，鲍沃特太太给我送晚饭来——几片脆面包干或面包，还有牛奶。我的吃食是她放不下的心事。难处，照她说，在于给我备的吃食要够*小*——熟食尤其如此：“一眨眼就干没了。”于是她的猫亨利吃得比以往更丰美，尽管这善妒的家伙始终拒我于千里之外，还尽量当我不存在。“吃简单的饭食，完全赞成，小姐，”鲍沃特太太也承认。“可它要不痛快，里头就萎靡；您还没到能光靠皮包骨过活的年纪呢。”
-吃食的问题，接着便引出了钱的问题。她坚持把收费减到每周二十先令。“房租是一桩，伙食是一桩；后一桩嘛，可以说几乎提不得嘴；诚实是上策，虽说反过来我没试过。”于是，任凭我怎样抗议，就此说定。这样，付过鲍沃特太太之外，我一年净得整五十八镑，成了这笔钱的女主人。哈里斯、哈里斯与哈里斯律师事务所准时得如同结账日；我也是。我“*即刻*”付给房东太太十三镑，加上任何其他必需的数目。教母嘱咐的“慈善”，就此开了头——唉，也就此止于家中。余下的钱，我锁进外祖父的一只箱子，收在床底下。这习惯或许不谨慎。鲍沃特太太力主存“便士银行”。可一想到我的钱近在手边、*摸得着*，我便安心。
-
-===Original===
-
-I would count it over in my mind, as if it were a means to salvation; and became, in consequence, near and parsimonious.
-Occasionally when she had “business” to transact, Mrs. Bowater would be off to London. There she would purchase for me any little trifle required for the replenishment of my wardrobe. Needing so little, I could afford the finest materials; my sovereign was worth at least sixty shillings. Rather than “fine,” Mrs. Bowater preferred things “good”; and for this “goodness,” I must confess, she sometimes made rather alarming sacrifices of appearance. Still, I was already possessed of a serviceable stock of clothes, and by aid of one of my dear mother’s last presents to me, a shiny Swiss miniature workbox with an inlaid picture of the Lake of Geneva on the lid, I soon became a passable needlewoman.
-I love bright, pure colours, and, my sweeping and dusting and bedmaking over, and my external mourning for my father at an end, a remarkably festive figure would confront me in my cheval glass of an afternoon. The hours I spent in dressing my hair and matching this bit of colour with that. I would talk to myself in the glass, too, for company’s sake, and make believe I was a dozen different characters. I was young. I pined for life and companionship, and having only my own﻿—for Mrs. Bowater was rather a faithful feature of the landscape than a fellow being﻿—I made as much, and as many, of myself as possible.
-Another question that deeply engaged my landlady was my health. She mistrusted open windows, but strongly recommended “air.” What insidious maladies she spied around me! Indeed that September was unusually hot. I sat on my table in the window like a cricket in an oven, sorely missing my high open balcony, the garden, and the stream. Once and again Mrs. Bowater would take me for a little walk after sunset. Discretion to her was much the better part of valour; nor had I quite recovered from my experiences in the train. But such walks﻿—though solitary enough at that hour of the day﻿—were straggly and irksome. Pollie’s arm had been a kind of second nature to me; but Mrs. Bowater, I think, had almost as fastidious a disinclination to carrying me as I have to being carried. I languished for liberty. Being a light sleeper, I would often awake at daybreak and the first call of the birds.
-
-===Chinese===
-
-我会在心里一遍遍点数它，仿佛那是得救的凭据；结果人变得小气、抠索。
-偶尔，鲍沃特太太有“正事”要办，便上伦敦去。在那里替我购置添补衣橱所需的任何小物件。既然需要的这样少，我便用得起最好的料子；我的一镑，抵得上至少六十先令。比起“精致”，鲍沃特太太更爱“结实”；而为这份“结实”，我得承认，她有时在外观上做出相当吓人的牺牲。好在那时我已有一批顶用的衣裳，又亏得亲爱的母亲最后赠我的礼物之一——一只亮闪闪的瑞士袖珍针线盒，盒盖上嵌着日内瓦湖的画——我不久便成了个过得去的针线女。
-我爱鲜亮纯粹的颜色。扫地、掉灰、铺床做完，为父亲的外在服孝期满，一到下午，穿衣镜里便迎面立着一个出奇喜庆的身影。梳头啊，把这一色配那一色啊，一耗便是几个钟头。我还对着镜中的自己说话，聊以作伴，扮作十来个不同的人物。我年轻。我渴求生命与伴侣，而身边只有我自己——鲍沃特太太与其说是个同类，不如说是这片风景里一个忠实的点缀——于是我把自己尽量地多用、多变出许多个来。
-深深牵动我房东太太的另一桩事，是我的健康。她信不过敞开的窗，却力荐“空气”。她在四下里窥见了多少阴险的病症啊！那年九月也确实热得出奇。我坐在窗内桌上，像炉膛里的一只蟋蟀，苦苦想念我那高敞的阳台、园子和溪水。偶尔，日落之后，鲍沃特太太会带我出去散一小会儿步。于她，谨慎远胜于勇；而我也还没从火车上的那番经历缓过来。可那样的散步——虽说是白日里顶清寂的时辰——拖拖沓沓，磨人得很。波莉的手臂于我曾近乎第二天性；而鲍沃特太太，我想，之于抱我，几乎同我之于被抱一样挑剔地不情愿。我渴慕自由到憔悴。觉又轻，天一亮、鸟儿头一声叫，我便常常醒了。
-
-===Original===
-
-Then the hill﻿—which led to Tyddlesdon End and Love (or Loose) Lane﻿—was deserted. Thought of the beyond haunted me like a passion. At a convenient moment I intimated to Mrs. Bowater how secure was the street at this early hour, how fresh the meadows, and how thirsty for independent outings her lodger. “Besides, Mrs. Bowater, I am not a child, and who could see me?”
-After anxious and arduous discussion, Mr. Bates was once more consulted. He wrapped himself in a veritable blanket of reflection, and all but became unconscious before he proposed a most ingenious device. With Mrs. Bowater’s consent, she being her own landlady and amused at the idea, he cut out of one of the lower panels of her parlour door a round-headed opening just of an easy size to suit me. In this aperture he hung a delicious little door that precisely fitted it. So also with the door into the street﻿—to which he added a Brahmah lock. By cementing a small square stone into the corner of each of the steps down from the porch, he eased *that* little difficulty. May Heaven bless Mr. Bates! With his key round my neck, stoop once, stoop twice, a scamper down his steps, and I was free﻿—as completely mistress of my goings-out and of my comings-in as every self-respecting person should be.
-“That’s what my father would have called a good job, Mr. Bates,” said I cordially.
-He looked yearningly at me, as if about to impart a profound secret; but thought better of it. “Well, miss, what I say is, a job’s a *job*; and if it *is* a job, it’s a job that should be made a job *of*.”
-As I dot the *i*’s and cross the *t*’s of this manuscript, I often think﻿—a little ruefully﻿—of Mr. Bates.
-As soon as daybreak was piercing into my region of the sky, and before Mrs. Bowater or the rest of the world was stirring, I would rise, make my candlelit toilet, and hasten out into the forsaken sweet of the morning. If it broke wet or windy, I could turn over and go to sleep again. A few hundred yards up the hill, the road turned off, as I have said, towards Tyddlesdon End and Loose Lane﻿—very stony and steep. On the left, and before the fork, a wicket gate led into the woods and the park of empty Wanderslore. To the verge of these deserted woods made a comfortable walk for me.
-If, as might happen, any other wayfarer was early abroad, I could conceal myself in the tussocks of grass and bushes that bordered the path.
-
-===Chinese===
-
-那时，通向蒂德尔斯登尾和卢斯（又名“爱”）巷的山道，阒无一人。对“外面”的念想，像一种情热缠着我。挑了个合适时机，我向鲍沃特太太暗示：这般清早，街上何等安稳，草场何等清新，她的房客又何等渴望独自出行。“再说，鲍沃特太太，我不是孩子了，谁看得见我呢？”
-经过焦急而艰苦的商议，又去请教了贝茨先生。他把自己裹进一条名副其实的沉思之毯，几近昏厥，方才献上一计，妙不可言。征得鲍沃特太太同意——她自己是房东，又觉得这主意有趣——他从客厅门的下一块门板上，挖出一个圆顶小门洞，大小恰合我从容出入。洞里安上一扇玲珑的小门，严丝合缝。临街的门也照样办理——还加了一把布拉玛锁。门廊下每级台阶的角上，他各嵌进一方小石墩，*那*点小难题也化解了。愿上天赐福贝茨先生！脖子上挂着他的钥匙，一躬身，两躬身，蹬蹬蹬跑下他的台阶，我便自由了——出门回家全凭自己做主，同每个自重的人应得的一样。
-“这就是我父亲会称作‘漂亮活计’的那种活了，贝茨先生。”我由衷地说。
-他热切地望着我，像要吐露一桩深藏的秘密；又觉不妥。“呢，小姐，我常说：活儿就是*活儿*；既然是活儿，就得把活儿*当活儿*干。”
-如今给这部手稿点i添t的时候，我还常常——略带怅然地——想起贝茨先生。
-天光一刺进我那一隅天空，趁鲍沃特太太和世上其余的人还没动静，我便起身，就着烛光梳洗，急急奔进清晨那被人遗弃的甜香里。若是下雨刮风，翻个身再睡就是。上坡几百码，路便岔开，如我所说，一边通向蒂德尔斯登尾和卢斯巷——石多而陡。左手边、岔口之前，有一道小栅门，通向树林和空寂的旺德斯洛园。走到这些荒林的边上，于我是一段舒坦的散步。
-倘若——这也是难免——另有赶早的行人在外，我可以藏进路边丛生的草墩和灌木里。
-
-===Original===
-
-In my thick veil, with my stout green parasol and inconspicuous shawl, I made a queer and surprising figure no doubt. Indeed, from what I have heard, the ill fame of Wanderslore acquired a still more piquant flavour in the town by reports that elf-folk had been descried on its outskirts. But if I sometimes skipped and capered in these early outings, it was for exercise as well as suppressed high spirits. To be prepared, too, for the want of such facilities in the future, I had the foresight to accustom myself to Mrs. Bowater’s steep steps as well as to my cemented-in “Bateses,” as I called them. My only difficulty was to decide whether to practice on them when I was fresh at the outset of my walk, or fatigued at the end of it. Naturally people grow “peculiar” when much alone: self plays with self, and the mimicry fades.
-These little expeditions, of course, had their spice of danger, and it made them the more agreeable. A strange dog might give me a fright. There was an old vixen which once or twice exchanged glances with me at a distance. But with my parasol I was a match for most of the creatures which humanity has left unslaughtered. My sudden appearance might startle or perplex them. But if few were curious, fewer far were unfriendly. Boys I feared most. A hulking booby once stoned me through the grass, but fortunately he was both a coward and a poor marksman. Until winter came, I doubt if a single sunshine morning was wasted. Many a rainy one, too, found me splashing along, though then I must be a careful walker to avoid a sousing.
-The birds renewed their autumn song, the last flowers were blossoming. Concealed by scattered tufts of bracken where an enormous beech forked its roots and cast a golden light from its withering leaves, I would spend many a solitary hour. Above the eastern treetops my Kent stretched into the distance beneath the early skies. Far to my left and a little behind me rose the chimneys of gloomy Wanderslore. Breathing in the gentle air, the dreamer within would stray at will. There I kept the anniversary of my mother’s birthday; twined a wreath for her of ivy-flowers and winter green; and hid it secretly in a forsaken blackbird’s nest in the woods.
-Still I longed for my old home again. Mrs. Bowater’s was a stuffy and meagre little house, and when meals were in preparation, none too sweet to the nose.
-
-===Chinese===
-
-厚面纱、结实的绿阳伞、不显眼的披巾——我这模样，无疑又怪又惊人。真的，据我所闻，旺德斯洛的恶名，在镇上又添了一味更刺激的作料：据说有人望见小精灵出没在它边上。而我清晨出游时偶尔又蹦又跳，一半为锻炼，一半为压抑不住的兴致。也为日后没了这些便利早作打算，我未雨绸缪，练熟了鲍沃特太太那陡台阶，也练熟了我那几方水泥嵌的“贝茨墩”——我这么叫它们。唯一难以决断的是：该在散步开头腿脚新鲜时练，还是收尾疲乏时练。人久独处，自然要变得“古怪”：自己同自己玩，摹拟的功夫也就钝了。
-这些小小的远征，自然带着几分危险的香料，也正因此更惬意。陌生的狗可能吓我一跳。有一只老雌狐，曾一两回与我隔着老远交换过眼色。可凭我这把阳伞，人类尚未赶尽杀绝的兽类，大半不是我的对手。我突然现身，也许会惊得它们发怔。可好奇的少，不友好的更少。我最怕的是男孩。有个傻大个儿曾隔着草丛朝我扔石头，所幸他既怂又准头差。直到冬天来临，我怕没有一个晴朗的早晨被我浪费。许多个雨天，也有我踩着水洼前行的身影——只是那时我得走得小心，免得挨一场浇。
-鸟儿重新唱起秋歌，最后的花儿还在开。一株巨山毛榉分出根来，萎叶洒下金光，我就藏在那散乱的蕨丛里，独自消磨一个个时辰。东方树梢之上，我那肯特，在破晓的天空下铺向远方。极左方、微偏我身后，耸着阴郁的旺德斯洛的烟囱。呼吸着温软的空气，心里的梦游者便随意飘荡。在那里，我给母亲过了生日：用常春藤花和鹿蹄草给她编了一只花环；悄悄藏进林中一个被遗弃的乌鸫巢里。
-我仍旧渴望着我的老家。鲍沃特太太的宅子又闷又窄，做起饭来，鼻子更受不了。
-
-===Original===
-
-Especially low I felt, when a scrawling letter was now and then delivered by the postman from Pollie. Her spelling and grammar intensified my homesickness. Miss Fenne, too, had not forgotten me. I pored over her spidery epistles till my head ached. Why, if I had been so rash and undutiful, was she so uneasy? Even the texts she chose had a parched look. The thought of her spectacling my minute handwriting and examining the proof that I was still a child of wrath, gave my pride a silly qualm. So Mrs. Bowater came to my rescue, and between us we concocted replies to her which, I am afraid, were not more intelligible for a tendency on my landlady’s part to express my sentiments in the third person.
-This little service set her thinking of Sunday and church. She was not, she told me, “what you might call a religious woman,” having been compelled “to keep her head up in the world, and all not being gold that glitters.” She was none the less a regular attendant at St. Peter’s﻿—a church a mile or so away in the valley, whose five bells of a Sabbath evening never failed to recall my thoughts to Lyndsey and to dip me into the waters of melancholy. I loved their mellow clanging in the lap of the wind, yet it was rather doleful to be left alone with my candles, and only Henry sullenly squatting in the passage awaiting his mistress’s return.
-“Not that you need making any *better*, miss,” Mrs. Bowater assured me. “Even a buttercup﻿—or a retriever dog, for that matter﻿—being no fuller than it can hold of what it is, in a manner of speaking. But there’s the next world to be accounted for, and hopes of reunion on another shore, where, so I understand, mere size, body or station, will not be noticeable in the sight of the Lamb. *Not* that I hold with the notion that only the good so-called will be there.”
-This speech, I must confess, made me exceedingly uncomfortable.
-“Wherever I go, Mrs. Bowater,” I replied hastily, “I shall not be happy unless you are there.”
-“D.V.,” said Mrs. Bowater, grimly, “I will.”
-Still, I remained unconverted to St. Peter’s. Why, I hardly know: perhaps it was her reference to its pew rents, or her description of the vicar’s daughters (who were now nursing their father at Tunbridge Wells), or maybe even it was a stare from her husband which I happened at that precise moment to intercept from the wall.
-
-===Chinese===
-
-尤其当邮差偶尔送来波莉一封歪歪扭扭的信时，我情绪便格外低落。她的拼写和文法，把我的乡愁熬得更浓。芬恩小姐也还没忘了我。我埋头细读她那蛛网般的书札，读到头疼。我若是真那样鲁莽、那样不孝，她何以如此不安？连她选的经文，都带着一副干巴巴的枯相。想到她戴上眼镜辨认我细小的字迹、查验我是否仍是“可怒之子”的证据，我的虚荣心便发一阵傻颤。于是鲍沃特太太前来救驾，我们合谋给她回信——只怕也没好懂多少，因为房东太太有个倾向，爱用第三人称表达我的情感。
-这桩小差事，引她想到礼拜日和教堂。她呢，据她告诉我，“不是您所谓笃信的女人”——她这些年“不得不在世上把头抬着，而发亮的也未必都是金子”。话虽如此，圣彼得教堂——谷中一英里开外的一座教堂——她照去不误；每逢安息日黄昏，那五口钟从不曾忘记把我的心思唤回琳德赛，把我浸进忧郁的水里。我爱它们在风的怀抱里醇厚的鸣响，可独守着我的蜡烛、只有亨利阴沉沉蹲在过道里等女主人回来，终究凄凉了些。
-“倒不是说您还需要变*好*些，小姐，”鲍沃特太太向我保证。“就说毛茛花吧——或者寻回犬，一回事——它是什么，就把它是什么装得满满的，可以说再装不下了。可来世总得有个交代，还盼着彼岸重逢；据我理解，到了羔羊眼前，尺寸啦、身体啦、身份啦，一概显不出来。*不过*我可不同意那套说法，好像只有所谓的善人才到得了那儿。”
-这篇话，我必须承认，叫我极其不自在。
-“无论我去哪儿，鲍沃特太太，”我急忙答道，“您不在，我就不快活。”
-“上帝保佑，”鲍沃特太太斩钉截铁，“我一定到。”
-但我终究没皈依圣彼得教堂。为什么，我自己也难说：也许因为她提到那儿的座位租金，也许因为她描摹牧师家那几位千金（眼下正在坦布里奇韦尔斯侍奉父亲），又或者，竟是因为她丈夫——恰在那一瞬，我从墙上撞见了他的瞪视。
-
-===Original===
-
-Possibly if I myself had taken a “sitting,” this aura of formality would have faded away. Mrs. Bowater was a little reassured, however, to hear that my father and mother, in spite of Miss Fenne, had seldom taken me to church. They had concluded that my absence was best both for me and for the congregation. And I told her of our little evening services in the drawing-room, with Mrs. Ballard, the parlourmaid, Pollie, and the Boy on the sofa, just as it happened to be their respective “Sundays in.”
-This set her mind at rest. Turn and turn about, on one Sunday evening she went to St. Peter’s and brought back with her the text and crucial fragments of Mr. Crimble’s sermon, and on the next we read the lessons together and sang a hymn. Once, indeed, I embarked upon a solo, “As Pants the Hart,” one of my mother’s favourite airs. But I got a little shaky at “O for the Wings,” and there was no rambling, rumbling chorus from my father. But Sunday was not my favourite day on Beechwood Hill. Mrs. Bowater looked a little formal with stiff white “frilling” round her neck. She reminded me of a leg of mutton. To judge from the gloom and absentmindedness into which they sometimes plunged her, quotations from Mr. Crimble could be double-edged. My real joy was to hear her views on the fashions and manners of her fellow-worshippers.
-Well, so the months went by. Winter came with its mists and rains and frosts, and a fire in the polished grate was no longer an evening luxury but a daily need. As often as possible I went out walking. When the weather was too inclement, I danced for an hour or so, for joy and exercise, and went swimming on a chair. I would entertain myself also in watching through the muslin curtains the few passersby; sorting out their gaits, and noses, and clothes, and acquaintances, and guessing their characters, occupations, and circumstances. Certain little looks and movements led me to suppose that, even though I was perfectly concealed, the more sensitive among them were vaguely uneasy under this secret scrutiny. In such cases (though very reluctantly) I always drew my eyes away: first because I did not like the thought of encroaching on their privacy, and next, because I was afraid their uneasiness might prevent them coming again. But this microscopic examination of mankind must cease with dusk, and the candle-hours passed rather heavily at times.
-
-===Chinese===
-
-倘若我自己也订下一个“专座”，这层拘谨的光环或许就散了。不过，听我说起父母虽顶着芬恩小姐，却极少带我上教堂——他们断定，我不去，于我于会众都最好——鲍沃特太太略略放了心。我又给她讲了我们在客厅的小小晚祷：巴拉德太太、客厅女仆、波莉，还有沙发上的“小子”，谁赶上“歇班的礼拜日”谁就参加。
-这下她安了心。两人轮着来：一个礼拜日晚上，她去圣彼得，把克林布尔先生布道的经文和要义片段带回来；下个礼拜日，我们一同读经、唱一首赞美诗。有一回，我真还独唱了一曲《如鹿切慕溪水》——母亲的挚爱之一。可唱到“愿我有翅膀如鸽子”，我的声音发了几分颤，也没有父亲那慢悠悠、嗡隆隆的和声。况且礼拜日算不得我在山毛榉林山的心爱日子。鲍沃特太太脖子上围一圈浆硬的白“褶边”，显得有点拘板，叫我联想到一只羊腿。从她偶尔因此陷入的阴郁与恍惚判断，克林布尔先生的引文是双刃的。我真正的乐事，是听她议论同堂会众的衣裳做派。
-就这样，几个月过去了。冬天带着雾、雨和霜来了，光亮炉膛里的火，不再是晚间的奢侈，而成了每日的必需。我尽量多地出门散步。天气太坏时，我便跳一个来钟头的舞——为欢喜也为锻炼——再在椅子上游泳。我也自娱：隔着纱帘观望稀疏的路人；分拣他们的步态、鼻子、衣装、相识，猜他们的性情、营生与境况。有些细微的眼色和动作让我想到：纵然我藏得严严实实，他们中间较敏感的几位，在这暗中的审视下也隐约不安。逢到这种时候（尽管万分不舍）我总把目光挪开：一是不愿侵扰他们的私隐，二是怕这不安叫他们从此不走这条道。可这番对人世的显微检视，总得随暮色收场，烛下的时辰，有时便过得颇为沉滞。
-
-===Original===
-
-The few books I had brought away from Lyndsey were mine now nearly by heart. So my eye would often wander up to a small bookcase that hung out of reach on the other side of the chimneypiece.
-
-===Chinese===
-
-从琳德赛带出的那几本书，如今我几乎背熟了。于是我的目光，常常游上壁炉台另一侧那只小书柜——挂在够不着的地方。
-
-### L / L
-===Original===
-
-I had been dismissed. But Mrs. Monnerie’s anger had a curious potency. For a moment I could scarcely see out of my eyes, and the floor swayed under me as I scrambled down from my chair. It took me at least a minute, even with the help of a stool, to open the door.
-Like a naughty child I had been put in the corner and then sent to bed. Good. There could be no going back now. I could count on Fanny﻿—the one thing she asked was to be free of me. As for Mrs. Monnerie, her flushed and sullen countenance convinced me that my respite would be undisturbed. There was only impulsive Susan to think of. And as if in answer, there came a faint tap, and the door softly opened to admit her gentle head and shoulders.
-“Ah, my dear,” she whispered across at me. “I’m *so* sorry; and so helpless. Don’t take it too hardly. I have been having my turn, too.”
-I twisted round, wet face and hands, as I stood stooping over my washbowl on its stool, scrutinized her speechlessly, and shook a dizzy head. The door shut. Dearest Susan: as I think of her I seem to see one of those tiny, tiny “building rotifers” collecting out of reality its exquisite house. Grace, courage, loving-kindness. If I had been the merest Miss Hop-o’-my-Thumb, I should still have been the coarsest little monster by comparison.
-Scarce three safe hours remained to me; I must be off at once. To go looking for Adam was out of the question. Even if I could find him, I dared not risk him. Would it be possible for me to cover my six miles or more across undiscovered country in a hundred and eighty minutes? In my Bowater days, perhaps; but there had been months of idle, fatted, indoor No. 2 in between. A last forlorn dishonest project, banished already more than once from my mind, again thrust itself up﻿—to creep off to the nearest Post Office and with one of my crown pieces for a telegram, cast myself on the generosity of Mr. Anon. No, no: I couldn’t cheat myself like that.
-I was ready. I pinned to the carpet a message for Adam, in case he should dare to be faithful to me﻿—just four scribbled uncompromising words: “The Bird is flown.” With eyes fixed on a starry knot of wood at the threshold, I stood for a while, with head bent, listening at my door. I might have been pausing between two worlds. The house was quiet. No voice cried “Stay.”
-
-===Chinese===
-
-我被辞退了。可莫纳里太太（Mrs. Monnerie）的怒气有着一种奇异的效力。有一阵子我几乎两眼发黑，从椅子上爬下来时，地板在我脚下摇晃。即便踩着脚凳，我也足足花了一分钟才把门打开。
-我像个淘气的孩子，先被罚站墙角，随后被打发上床。很好。事已至此，再无回头路了。范妮（Fanny）那儿我可以放心——她唯一的心愿就是摆脱我。至于莫纳里太太，她那张涨红而愠怒的脸叫我确信，我这段缓用期内不会再受搅扰。只有任性的苏珊（Susan）须得提防。仿佛在应答我这念头似的，门外传来轻轻一叩，门悄然开了半扇，探进她温柔的头部和肩膀。
-「啊，亲爱的，」她隔着房间对我低语。「我*太*难过了；可又这么无能为力。别把这事太往心里去。我呢，方才也挨了我那顿数落。」
-我正俯身对着凳上的洗脸盆，湿着脸和手，闻声扭转过来，默默端详了她一阵，摇了摇发晕的头。门又合上了。最亲爱的苏珊：如今想起她，我眼前便浮现出那些小小的、小小的「筑巢轮虫」，从现实中采集材料，筑成它精巧的小屋。优雅，勇毅，慈爱。即便我当真只是个大拇指小姐，同她一比，也仍是个最粗鄙的小怪物。
-留给我安稳的时辰不足三个；我必须立刻动身。去找亚当（Adam）是万万不能的。纵然找得到他，我也不敢连累他。三小时之内，徒步六英里多、横穿一片全然陌生的乡野，我做得到吗？在鲍沃特家（Bowater）当日的光景，或许还成；可这中间隔了好几个月无所事事、养尊处优的二号宅生涯。最后一线孤注一掷的诡计——它已不止一次被我逐出脑海，此刻又冒了上来——悄悄摸去最近的邮局，用我的一枚克朗硬币拍份电报，把自己托付给安农先生（Mr. Anon）的慷慨。不，不：我不能那样自欺。
-我收拾停当。为了防亚当当真对我忠心，我在地毯上别了一张字条给他——潦草四个字，不留余地：「鸟儿已飞。」我眼睛盯着门槛上一块星形木结，低着头，在门内静立了片刻，聆听着。我恍如仁立在两个世界之间。宅子里静悄悄的。没有一声呼唤说「留下」。
-
-===Original===
-
-I bowed solemnly to the gentle, silent room behind me, and, with a prayer between my teeth, bundle in hand, stepped out into the future.
-Unchallenged, unobserved, I slipped along the blue-carpeted corridor, down the wide stairs and out of the porch. After dodging from tree to tree, from shrub to shrub, along the meandering drive, I turned off, and, skirting the lodge through a seeding forest of weeds and grasses, squeezed through the railings and was in the lane. From my map of Kent I had traced out a rough little sketch of the route I must follow. With the sun on my left hand I set off almost due north. How still the world was. In that silk-blue sky with its placid, mountainous clouds there was no heed of human doings.
-The shoes I had chosen were good sound Bowaters, and as I trudged on my spirits rose high. I breathed in deep draughts of the sweet September air. Thomasina of Bedlam had been “summoned to tourney.” “The wide world’s end.﻿ ﻿… No journey!” In sober fact, it was a sorry little wretch of a young female, scarcely more than a girl, that went panting along in the dust and stones, scrambling into cover of ditch and hedge at every sound or sight of life. I look at her now, and smile. Poor thing; it needed at any rate a pinch of “courage.”
-Cottages came into sight. At an open door I heard the clatter of crockery, and a woman scolding a child. Two gates beyond, motionless as a block of wood, an old, old man stood leaning out of his garden of dahlias and tarnishing goldenrod. In an instant in the dumb dust I was under his nose. His clay pipe shattered on the stone. Like a wagtail I flitted and scampered all in a breath. That little danger was safely over; but it was not ruminating old gentlemen who caused me apprehension. Youthful Adam Waggetts were my dread.
-At the foot of the slope there came a stile, and a footpath winding off N.W. but still curving in my direction. I hesitated. Any risk seemed better than the hedged-in publicity of this dusty lane. Ducking under the stile, I climbed the hill and presently found myself clambering across an immense hummocky field, part stubble, part fresh plough. Then a meadow and cows. Then once more downhill, a drowsy farmyard, with its stacks and calves and chickens, to the left, and at bottom of the slope a filthy quagmire where an immense sow wallowed, giving suck to her squalling piglets.
-
-===Chinese===
-
-我朝身后那间温存而缄默的屋子郑重鞠了一躬，齿缝间含着一句祷告，提着小包襁，跨进了未来。
-无人盘问，无人察觉，我溜过铺蓝地毯的走廊，下了宽宽的楼梯，出了门廊。沿着蜿蜒的车道，我从一棵树后闪到另一棵树后，一丛灌木躲到另一丛灌木，而后拐离车道，穿过一片结籽的野草丛绕开门房，从栅栏缝里挤了过去，上了小路。凭着一张肯特（Kent）地图，我早已勾出一条须循的大致路线。太阳在我左手，我几乎正北而行。世界多么静谧。那丝绸般的蓝天，浮着安详的、山峦般的云，全不理会人间的营营。
-我挑的鞋是鲍沃特家的旧宝贝，结实合脚；一路跋涉，我的兴致越发高昂。我大口大口吸着九月甜美的空气。「疯人院的托马西娜」应召赴了比武大会。「到世界的尽头去。……哪里是旅程！」——一本正经说起来，那不过是个可怜巴巴的小女子，勉强算个姑娘，在尘土和石子间一路喘息奔突，一有人声人影便慌忙钻进沟渠树篱的掩体。如今我望着她，不禁莞尔。可怜的东西；好歹她还得捏着一撮「勇气」。
-村舍在望了。一扇敞开的门里传出陶器的磕碰声，一个女人在骂孩子。再过去两道院门，一个老得不能再老的人一动不动立在栏杆后，从他满园大丽花和黯淡的金光菊间探出身来。转瞬之间，我已在哑默的尘土里到了他的鼻子底下。他的陶土烟斗跌碎在石头上。我像鹆鸰似的，一口气又掠又蹿。这场小小的险情安然度过；可叫我悬心的并非这些沉思的老先生。年幼的亚当·瓦格特（Adam Waggett）们才是我的忧惧。
-坡脚下有一道跨梯，一条小径朝西北蜿蜒而去，却仍向着我这个方向弯。我犹豫了。冒什么险似乎都强过这尘埃扑面、树篱夹峙的小路上的众目睽睽。我猫腰钻过跨梯，爬上山坡，不多时已置身一片广袤的丘阜之野，一半是割剩的麦茬，一半是新翻的犁沟。接着是一片草场和奶牛。接着再度下坡，一座昏昏欲睡的农家场院在左，草垛、牛犊、鸡群，而坡底是一滩污浊的泥沼，一头巨大的母猪在里头打滚，给她的猪崽子们喂奶。
-
-===Original===
-
-Her glinting, amorous eyes took me in. Stone on to stone, I skipped across a brook, dowsing one leg to the thigh in its bubbling water. It was balm in Gilead, for I was in a perfect fume of heat, and my lungs were panting like bellows.
-I sat down for a breathing space on the sunset side of a haystack. In the shade of the hazels, on the verge of the green descending field, rabbits were feeding and playing. And I began to think. Supposing I did reach the new pitch in time: the wreck I should be. Then Mrs. Monnerie﻿—and Fanny: my thoughts skimmed hastily on. What then? As soon as my showman had paid me I must creep away by myself out of sight *at once*; that was certain. I must tell him that Adam was waiting for me. And then? Well, after a few hours’ rest in some shed or under a haystack, somehow or other I should have to find out the way, and press on to Wanderslore. There’d be a full moon. That would be a comfort. I knew the night. Once safely there, with money in my pocket, I could with a perfectly free conscience ask Mr. Anon to find me a lodging, perhaps not very far from his own. A laughable situation. But we would be the best of friends; now that all that﻿—that nonsense was over. A deep sigh, drawn, as it were, from the depths of my bowels, rose up and subsided. What a strange thing that one must fall in love, couldn’t jump into it. And then? Well, Mrs. Bowater would soon be home, and perhaps Sir Walter had circumvented the Harrises. Suppose not. Well, even at the very worst, at say ten, say even fifteen shillings a week, my thirteen pounds would last me for months and months.﻿ ﻿… Say *four*.
-And as I said “four,” a gate clacked-to not many yards distant and a slow footfall sounded. Fortunately for me, the path I had been following skirted the other side of my haystack. Gathering myself close under the hay, I peeped out. A tall, spare man, in a low, peaked cap and leather leggings, came cautiously swinging along. His face was long, lean, severe. His eyes were fixed in a steady gaze as if he were a human automaton stalking on. And the black barrel of a gun sloped down from under his arm. I drew in closer. His footsteps passed; died away; the evening breeze blew chill. A few moments afterwards a shattering report came echoing on from wood to wood, seeming to knock on my very breastbone. This was no place for me.
-
-===Chinese===
-
-她那闪亮而多情的眼睛把我从头到脚打量了一遍。踩着一块又一块石头，我蹦过一条小溪，一条腿在汩汨的水里直浸到大腿。这简直是基列的乳香，因为我浑身正热得像着了火，两肺喘得像风箱。
-我在草垛背阴的一侧坐下歇口气。榛树的荫翳下，在那片绿坡的边上，兔子们正吃草嬉戏。我开始盘算。假定我当真按时赶到了新场子：那时的我该是何等狼狈。然后是莫纳里太太——还有范妮：我的思绪慌忙掠过去。再然后呢？班主一付我钱，我就得*立刻*独自悄悄躲开人们的视线；这是铁定的。我得告诉他，亚当在等我。再然后呢？唔，在哪个棚子里或哪个草垛下歇上几个钟头，然后不管怎样我得摸清道路，径直赶往旺德斯洛（Wanderslore）。那晚该是满月。那会是个安慰。那片夜色我是认得的。一旦平安抵达，口袋里有了钱，我便能问心无愧地请安农先生替我寻一处住所，兴许离他自己的不远。一个可笑的处境。可我们将是最好的朋友；如今那一切——那一切胡闹都已经过去了。一声长叹，仿佛从脏腑深处抽起，升上来，又落下去。爱这件事多么奇怪：人只能坠入，却不能跃入。再然后呢？唔，鲍沃特太太（Mrs. Bowater）快回来了，说不定沃尔特爵士（Sir Walter）已经摆平了哈里斯一家。万一没有呢。唔，就算最不济，就算一礼拜十先令、甚至十五先令，我那十三镑也够撑上好几个月好几个月。……就算*四*个月吧。
-我「四」字刚出口，几步开外一扇门闩咔嗒扣上，一阵迟缓的脚步声传来。算我走运，我循着的小径恰从草垛的另一侧绕过。我把自己紧紧拢进干草底下，向外窥探。一个瘦高个男人，戴低低的尖顶帽，打着皮绑腿，谨慎地大步走来。他的脸又长又瘦又严峻。目光凝定直视，仿佛一具人形自动机在潜行。一管黑黢黢的枪筒从他腋下斜垂下来。我缩得更紧。脚步声过去了；远去了；晚风飕飕生寒。片刻之后，一声震裂的枪响从林子传到林子，仿佛敲在我自己的胸骨上。此地不可久留。
-
-===Original===
-
-With one scared glance at the huddling wood, I took to my heels, nor paused until the path through the spinney became so rutted that I was compelled to pick my way.
-A cold gloom had closed in on my mind. I cursed clod-hopping shoes and bundle; envied the dead rabbit that had danced its airy dance and was done. As likely as not, I had already lost my way. And I plodded on along the stony paths, pausing only to quench my thirst with the rough juice of the blackberries that straggled at the wayside. I wonder if the “Knight of Furious Fancies” was as volatile!
-But yet another shock was awaiting me. The footpath dipped, there came a hedge and another stile, and I scuffled down the bank into the very lane which I had left more than an hour ago. I knew that white house on the hill; had seen it with Adam under the moon. It stood not much more than a mile from the lodge gates. My shortcut had been a detour; and now the sun was down.
-I drew back and examined my scribble of map. There was no help for it. Henceforward I must keep to the road. My thick shoes beat up the dust, one of my heels had blistered, my bundle grew heavier with every step. But fear had left me. Some other master cracked his whip at me as I shambled on, as doggedly and devil-may-care as a tramp.
-I was stooping in the wayside ditch in one more attempt to ease my foot, when once again I heard hoofs approaching. With head pushed between the dusty tussocks, I stared along the flat, white road. A small and seemingly empty cart was bowling along in the dust. As it drew near, my ears began to sing, my heart stood still. I knew that battered cart, that rough-haired, thick-legged pony. Suddenly I craned up in horror, for it seemed that the face peering low over the splashboard in my direction was that of a death’s-head, grinning at me out of its gloom. Then with a cry of joy I was up and out into the road. “Hi, hi!” I screamed up at him.
-It was Mr. Anon. The pony was reined back on to its haunches; the cart stood still. And my stranger and I were incredulously gazing at one another as if across eternity, as if all the world beside were a dream that asked no awakening.
-Half dragged and half lifted into the cart, by what signs I could, for speech was impossible, I bade him turn back. It unmanned me to see the quiet and love in his face.
-
-===Chinese===
-
-我朝那黑压压挤作一团的树林惊惶地望了一眼，撒腿便跑，一口气奔到杂树林中的小径车辙纵横、不得不择路而行的地方才停下。
-一团冰冷的阴翳笼上了我的心头。我咒骂这双笨重的鞋和这个包襁；艳羡那只死去的兔子——它跳完那轻盈的一舞，便万事皆休。十有八九，我早已迷了路。而我仍在石径上踽踽而行，只在路旁蔓生的黑莓丛前驻足，用那粗涩的浆汁解渴。不知那位「狂想骑士」可也曾这样反复无常！
-可还有一重惊骇在等着我。小径下伏，现出一道树篱又一座跨梯，我趔趄着溜下土坡，竟落在了一条小路上——正是一个多钟头前我离开的那条。山上那所白房子我认得；曾同亚当在月下见过它。它离庄园大门不过一英里出头。我的捷径绕成了远路；而此刻太阳已经落山。
-我退后一步，摊开我那涂鸦般的地图。别无他法了。从今往后我只得沿大路走。厚鞋底踏起尘土，一只脚后跟磨出了水泡，包襁每一步都在变沉。可恐惧已离我而去。当我踉跄前行，像流浪汉那样倔强而满不在乎时，又有另一位主人在我头顶甩响了鞭子。
-我正弯腰伏在路旁的沟里，再一次想把脚松快松快，忽又听得蹄声临近。我把脑袋挤进尘封的草丛之间，顺着平坦的白色大路望去。一辆小小的、望过去空无一人的马车，正碾着尘土轻快驶来。它驶近时，我耳中嗡嗡作响，心脏停了半拍。那辆破车、那匹粗毛短腿的矮马，我都认得。骤然间我恐惧地直起身子——那张从挡泥板上低低探向我这边的脸，竟像一颗骷髅头，从幽暗里对我狞笑。随即我一声欢呼，跳起来冲上大路。「嘿，嘿！」我朝他尖声喊。
-是安农先生。矮马被勒得后退坐了臀；车停住了。我的陌生人和我面面相觑，彼此不敢相信，仿佛隔着永恒，仿佛此外的整个世界都是一场无须醒来的梦。
-我被半拖半抱进车里，话是说不出的，只尽力用手势求他掉头。看见他脸上那般宁静与爱意，我险些支撑不住。
-
-===Original===
-
-Without a word he wheeled the rearing pony round under the elm-boughs, and for many minutes we swung on together at an ungainly gallop, swaying from this side to that, the astonishment of every wayfarer we met or overtook on our way. At length he turned into a grass-track under a rusting hedge festooned with woodbine and feathery travellers’ joy; and we smiled at one another as if in all history there had never been anything quite so strange as this.
-“You are ill,” he said. “Oh, my dear, what have they done to you?”
-I denied it emphatically, wiping my cheeks and forehead with the hem of my skirt﻿—for my handkerchief was stuffed into my shoe. “Look at me!” I smiled up at him, confident and happy. Was my face lying about me? Oh, I knew what a dreadful object I must be, but then, “I’ve been tramping for hours and hours in the dust; and why!﻿—haven’t you come to meet me; to give me a *lift*?”
-What foolish speeches makes a happy heart. Indeed Mr. Anon *had* come to meet me, but not exactly there and then. He fetched out of his pocket the minute note that had summoned him. Here it is, still faintly scented:﻿—
-
-> “Mrs. Monnerie sends her compliments, and would Miss M.’s friend very kindly call at Monk’s House, Croomham, at three o’clock on Friday afternoon. Mrs. Monnerie is anxious about Miss M.’s health.”
-
-===Chinese===
-
-他一言不发，将人立起来的矮马在榆树枝下兜了个圈，此后好几分钟，我们便这样笨拙地疾驰同去，车身这边那边地摇，惊呆了沿途遇见的和我们赶上的每一个行路人。末了，他拐上一条草径，径边一道锈色的树篱，垂挂着忍冬和羽毛般的铁线莲；我们相视而笑，仿佛古往今来，天下再没有比这更奇的事。
-「你病了，」他说。「哦，亲爱的，他们把你怎么样了？」
-我断然否认，用裙裾抹着脸和额头——手绢塞在鞋里呢。「瞧瞧我！」我仰头朝他笑，又自信又快活。我的脸替我撒谎了吗？哦，我自知此刻必是一副可怕的样子，可是，「我在尘土里走了好几个钟头好几个钟头；再说！——您这不就是来接我了嘛；捎我*一程*？」
-一颗快活的心，说出的尽是傻话。安农先生*确实*是来接我的，只是不早不晚，不偏不倚。他从口袋里掏出那张召他前来的小小便笺。它还在这里，至今留着淡淡的香气：——
-
-> 「莫纳里太太谨致问候，可否请M小姐的朋友于星期五下午三点惠临克鲁姆汉蒙克斯宅（Monk's House, Croomham）一叙。莫纳里太太对M小姐的健康深为挂念。」
-
-===Original===
-
-Oh, Fanny, Fanny! Precisely how far she had taken Mrs. Monnerie’s name in vain in this letter I have never inquired. And now, I suppose, Mrs. Percy Maudlen would not trouble to tell me. But I can vow that in spite of the grime on my face the happiest smile shone through as I stuffed it into my bodice. So this was all that her harrowing “husband” had come to﻿—a summoning of friend to friend. If every little malicious plot ended like this, what a paradise the world would be. All tiredness passed away, though perhaps it continued to effervesce in my head a little. It seemed that I had been climbing on and on; and now suddenly the mist had vanished, and mountain and snow lay spread out around me in eternal peace and solitude. If Susan Monnerie’s was my first stranger’s kiss, Mr. Anon’s were my quietest tears.
-His crazy cart seemed more magical than all the carpets of Arabia. I poured out my story﻿—though not quite to its dregs. “This very afternoon,” I told him, “I was writing to you﻿—in my mind. And you see, you have come.” The shaggy pony tugged at the coarse grass. I could hear the trickling sands in the great hour glass, and chattered on in vain hope to hold them back.
-“You are not listening, only watching,” I blamed him.
-His lips moved; he glanced away. Yet I had already foreseen the conflict awaiting me. And all his arguments and entreaties that I should throw over the showman, and drive straight on with him into the gathering evening towards Wanderslore, were in vain.
-“Look,” he said, as if for straw to break the camel’s back, and drew out by its ribbon my Bowater latchkey.
-“No,” said I, “not even that. I sleep out tonight.” And surely, surely I kept repeating, he must understand. How could I possibly be at rest with a broken promise? What cared I now for what was past and gone? Think what a joy, what sheer fun it would be to face Mrs. Monnerie for the last time, and she unaware of it! Nothing, nothing could amuse her more when she hears of it. He should come and see; hear the crowd yell. He mustn’t be so solemn about things. “Do try and see the humour of it,” I besought him.
-But the money﻿—that little incentive﻿—I kept to myself.
-He stared heavily into the silvery copse that bordered the track. Motionless in their bright, withering leaves, its trees hung down their tasselled branches beneath the darkening sky.
-
-===Chinese===
-
-哦，范妮，范妮！这封信里，她究竟冒用莫纳里太太的名义到了什么地步，我从未深究。如今想来，珀西·莫德伦太太（Mrs. Percy Maudlen）大约也懒得告诉我了。可我能起誓，我把它塞进胸衣时，尽管满面尘灰，脸上却透出最幸福的笑。原来她那桩斯心裂肺的「丈夫」之事，到头来不过如此——请一位朋友去见另一位朋友。倘若每一桩小小的恶意算计都这样收场，人间岂不是天堂。一切疲惫都消散了，虽说它兴许还在我脑子里微微冒着泡。仿佛我一直在往上攀登；此刻云雾骤然散尽，山峦与积雪在我四周铺展，一片永恒的宁静与孤寂。如果说苏珊·莫纳里的吻是我头一个陌生人的吻，安农先生的则是我最安静的泪。
-他这辆破车，比阿拉伯所有的飞毯还神奇。我把我的经历倾倒出来——只是没倒到底。「就在今天下午，」我告诉他，「我还给你写信来着——在心里写。您瞧，您这不是来了。」粗毛的矮马扯着嚼子啃粗草。我听得见大沙漏里沙子簌簌流泻，便喋喋不休地说下去，妄想拦住它们。
-「您没有在听，您只顾看我，」我嗔他。
-他的嘴唇动了动；把目光移开了。然而等待我的那场交锋，我早已料到。他再三劝我恳我，要我把那班主丢开，同他径直驶入渐浓的暮色、直奔旺德斯洛——一切都是徒劳。
-「看，」他说，仿佛要给骆驼压上最后一根稻草，说着拽着丝带抽出了我的鲍沃特家门钥匙。
-「不，」我说，「连这个也不行。我今晚睡在外头。」千真万确，我一遍遍对自己说，他一定懂的。一个背弃的承诺，叫我如何安枕？过去的事，如今与我何干？想想吧，最后一回直面莫纳里太太，而她蒙在鼓里——这将是何等的乐事，何等纯粹的趣剧！待她日后再听说，再没有什么、没有什么能比这更逗她一乐的了。他该来亲眼看看；听听人群的呐喊。他不该把事情看得这么郑重其事。「千万试着看看其中好玩的地方，」我恳求他。
-可钱——那一点小小的动力——我留在了自己心里。
-他沉甸甸地凝望着草径旁银灰色的杂树林。天色渐暗，林中的树木静止不动，亮黄的枯叶间，穗状的枝条低垂着。
-
-===Original===
-
-Then, much against his will, he turned his pony towards the high road. The wheel gridded on a stone, he raised his whip.
-“Hst!” I whispered, clutching at the arm that held the rein. Crouching low, we watched the great Monnerie carriage, with its stiff-necked, blinkered, stepping greys and gleaming lamps sweep by.
-“There,” I laughed up at him, lifting myself, one hand upon his knee, “there but for the Grace of God goes Miss M.”
-The queer creature frowned into my smiling face and flicked the pony with his whip. “And here,” he muttered moodily, “who knows but by the Grace of God go I?”
----
-Anxiety gone now, and responsibility but a light thing, my tongue rattled on quite as noisily as the cart. Kent’s rich cornfields were around us, their stubble a pale washed-out gold in the last light of evening. Here and there on the hills a row or two of ungarnered stooks stood solemnly carved out against the sky. Most of the hop-gardens, too, had been dismantled, though a few we passed, with their slow-twirling dusky vistas and labyrinths, were still wreathed with bines. Their scent drifted headily on the stillness. And as with eyes peeping over the edge of the cart I watched these beloved, homelike hills and fields and orchards glide by, I shrilled joyfully at my companion every thought and fancy that came into my head, many of them, no doubt, recent deposits from the library at No. 2.
-I told him, I remember, how tired I was of the pernicketiness of my life; and amused him with a description of my Tank. “You would hardly believe it, but I have never once heard the least faint whisper of water in it, and if I had been a nice, simple savage, I dare say I should have prayed to it. Instead of which, when one night I saw a star over the housetop I merely shrugged my shoulders. My mind was so rancid I hated it. I was so shut in; that’s what it was.”
-He stroked the little, thick-coated horse with the lash of his whip, and smiled round at me.
-On I went. Shouldn’t life be a High Road, didn’t he think; surely not a hot, silly zigzag of shortcuts leading back to the place you started from, and you too old or stupid, perhaps, to begin again? Didn’t he hunger, too, to see the *great* things of the world, the ruins of Babylon, the Wall of China, the Himalayas, and the Pyramids﻿—at night﻿—black; and sand?
-“My ghost!”
-
-===Chinese===
-
-于是，尽管百般不愿，他还是把矮马转向了大路。车轮碾过一块石头，他扬起了鞭子。
-「嘘！」我悄声说，一把攥住他执缰的臂膀。我们低低伏下身，望着莫纳里家气派的大马车隆隆驶过——几匹灰马昂着僵直的脖颈，戴着遮眼罩，踏着盛装的步子，车灯晶亮。
-「瞧，」我一只手撑着他的膝盖，直起身子朝他笑，「若非上帝恩典，坐在那车里的就是M小姐（Miss M.）了。」
-这古怪的家伙对我笑吟吟的脸皱起眉头，扬鞭策马。「而坐在这儿的我，」他闷闷地咕哝，「谁知不也是承了上帝的恩典？」
----
-焦虑既去，责任又不过一桩轻事，我的舌头便像破车一样咯咯作响，响个不停。肯特丰饶的麦田环绕着我们，麦茬在暮色最后的光里泛着水洗过的淡金。山上四处，一两行未收的麦束庄重地镂刻在天幕上。啤酒花圃也大半已采收一空，可我们经过的少数几座，那缓缓盘旋的幽暗景深与迷宫，藤蔓犹自缠萦。它们的香气在静谧中熏人欲醉。我眼睛从车沿上探出去，望着这些亲爱的、家园般的丘野、田帲与果园一一滑过，把脑海里闪过的每一个念头和遐想，尖声欢快地嚷给我的旅伴——其中不少，想必是二号宅书房里新近的存项。
-我记得我告诉他，我对这鸡零狗碎的生活厌倦透了；还把我的「水槽」描述给他逗乐。「您简直不会相信，我在里面从未听见过一丝一毫水的低语；我要是个心地单纯的野蛮人，说不得早对它祷告了。可实际呢，有天夜里我望见屋顶上一颗星，只耸了耸肩。我的心智酸腐透了，我自己都嫌它。我被关得太死了；症结就在这儿。」
-他用鞭梢抚了抚那匹粗毛的小马，回头朝我微笑。
-我还说个不停。人生就该是一条通衢大道，他想是不是；总不该是一条火急火燎、傻里傻气的之字捷径，绕来绕去又绕回起点，而人呢，兴许已经太老、太笨，无力重新上路了吧？他难道不也渴望看看世上的*伟大*事物——巴比伦的废墟，中国的长城，喜马拉雅，还有金字塔——在夜里——黑黢黢的；还有沙？
-「我的幽灵！」
-
-===Original===
-
-said I, had he ever thought of the enormous solitudes of the Sahara, or those remote places where gigantic images stare blindly through the centuries at the stars﻿—their builders just a pinch of dust? Some day, I promised him out of the abandonment of my heart, we would sail away, he and I, to his Pygmy Land. Surf and snow and singing sand-dunes, and fruits on the trees and birds in the air: we would live﻿—“Oh, happy as all this!” (and I swept my hands across hill and dale), “ever, ever afterwards. As they do, Mr. Anon, in those absurd, incredible fairytales, you know.”
-He smiled again, cast a look into the distance, touched my hand.
-Perhaps he was wishing the while that that piercing, pining voice of mine would keep silence, so that my presence might not disturb his own brooding thoughts. I could only guess at pleasing him. Yet I felt, still feel, that he was glad of my company and never for a moment sorry we had met.
-
-===Chinese===
-
-我说；他可曾想过撒哈拉那浩瀚的岑寂，想过那些辽远的地方——巨大的石像越过漫长的世纪，茫然凝望着群星，而它们的建造者，不过一撮尘土？总有一天，我出自内心的放浪向他许诺，我们要扬帆远航，他和我，去他的俾格米人国度。浪花与白雪与歌唱的沙丘，树上结着果子，空中飞着禽鸟：我们要生活——「哦，就像眼前这一切这样快活！」（我张开双臂扫过山峦与溪谷），「从此以后，永远永远。就像那些荒唐的、难以置信的童话里那样，您知道的，安农先生。」
-他又一笑，朝远处投去一瞥，碰了碰我的手。
-也许他那一刻正盼着我这尖利而凄切的嗓音安歇下来，好让我的在场不去搅扰他自己沉思的默想。我只能揣摩着取悦他。然而我感觉到——至今仍感觉到——有我做伴他是欢喜的，对我们的相遇，他一刻也不曾后悔。
-
-### LI / 五十一
-===Original===
-
-But our brief hour was drawing to an end. We were now passing little groups of country people and children in the quiet evening. We ourselves talked no more. The old pony plodded up yet another hill; we went clattering down its deep descent; and there, in the green bowl of a meadow sloping down from its woody fringes above, lay scattered the bellying booths, the gaudy wagons and cages of the circus. All but hidden in the trees above them, a crooked, tarnished weathercock glinted in the sunset afterglow. Lights twinkled against the dying daylight. The bright-painted merry-go-round with its staring, motionless, galloping horses was bathed in the shine of its flares, a thin plume of steam softly ascending from its brass-rimmed funnel.
-A knot of country boys, gabbling at one another like starlings, shrilled a cheer as we came rattling over a stone bridge beneath which a stream shallowly washed its bank of osiers. I laughed at them, waved my hand. At this they yelled, danced in the road, threw dust into the air. Not, perhaps, a very friendly return; but how happy I was, all anxiety and responsibility gone now.
-The faint, rank smell of the wild beasts mingling with the evening air, was instilling its intoxication in my brain. I longed for darkness, the din and glare; longed for my tent and the gaping faces, for the smoky wind to fan my cheek as I bobbed cantering round the ring. It must have been a ridiculously childish face that ever and again scrutinized my companion’s. Nothing for me in *that* looking-glass! How slow a face his was; he was refusing to look at me. It dismayed and fretted me to find him so sombre and dour.
-His glance shifted to and fro under a frown that expressed a restless anxiety. His silence seemed to reproach me. Oh, well, when the day was over, and Mademoiselle’s finery packed up in its bundle again, and the paint washed off, and the last echo of applause from the crowded benches had died away, and my pay was safe in my pocket, then he would know that the stake I had played for had been my freedom, my very self. Then surely his heart would lighten, and he would praise me, and we could go in peace. Would he not realize, too, that even my small body had its value, and was admired in a dismal world that cared not a jot for the spirit that inhabited it?
-The showman stood by the tent, a gaudy silk scarf knotted round his neck.
-
-===Chinese===
-
-可我们这短短的时辰将近尾声了。静谧的暮色里，我们已驶过三三两两的乡人和孩童。我们自己也没再说话。老矮马又啃上一道坡；再一路咯噠咯噠冲下深深的坡底；便见那里，一片草场如绿碗，从上缘的林木间斜斜倾下，散落着鼓蓬蓬的棚帐、花花绿绿的马戏团大车和兽笼。几乎全藏进棚帐上方的树里，一只歪扭褪色的风信鸡，在落日余晖里闪着微光。灯光在渐熄的天色里眨眼。漆色鲜亮的旋转木马，那群瞪眼扬蹄却纹丝不动的木马，浸在火炬的光里，黄铜包边的烟囱口裊裊升起一缕淡淡的蒸汽。
-一伙村童像椋鸟般叽叽喳喳，见我们咯咯碾过一座石桥——桥下溪水浅浅地洗刷着柳条岸——尖着嗓子欢呼起来。我朝他们笑，挥手。他们便叫喊起来，在路上蹦跳，把尘土扬上半空。这回报，或许算不得友善；可我多么快活，一切忧惧与责任此刻全都卸下了。
-野兽淡淡的腥臊混进晚气里，正把它的醉意一滴滴注进我的脑子。我渴盼黑暗，渴盼喧声与火光；渴盼我的帐篷和那一双双张大的嘴脸，渴盼我绕场小跑、颠颠跃动时，带烟的风扑上我的面颊。那张一遍遍端详我同伴的脸，想必稚气得可笑。*那面*镜子里没有我的影子！他的脸多么迟缓；他不肯看我。见他这样阴沉执拗，我又慌又恼。
-他眉头紧蹙，眼底焦灼不安，目光来回游移。他的沉默像在责备我。唉，罢了——等这一天结束，等小姐儿的行头重新打好包袱、油彩洗净、满座掌声的最后一缕回响散尽、工钱稳稳落进我口袋，那时他就会明白：我孤注一掷赢的，是我的自由，是我的本真自身。那时他的心必定一宽，会夸我，我们便可以安然同行。他岂不也将承认：就连我这小小的身体也有它的价值，也在这凄凉世间受人赞叹——虽然这世间对寓居其中的性灵，毫厘也不挂心？
-班主立在帐篷旁，脖子上系一条花哨的绸巾。
-
-===Original===
-
-My lean-breasted gipsy woman spangled there beside him, with her black hair looped round her narrow bony head, and her loose, dusty, puckered boots showing beneath her skirts. There was a clear lustre in the lamp-starred air; and the spectacle of man and woman, of resting wheel and cropping horse, meadow and hill, poured a livelong blessing into my heart. Even the cowed, enfeebled lion with the mange of age and captivity in his skin, seemed to drowse content, and the satin-skinned leopards﻿—almost within pat of paw of the flaxen-haired girl in the white stockings who leaned idly against the wheel﻿—paced their den as if in pride. It was the same old story: my heart could not contain it all. Yet to whom tell its secrets?
-A roomier tent had been prepared for me. We were ushered into it by the showman with a mock obeisance that swelled the veins on his forehead almost to bursting. The gipsy’s birdlike eyes pierced and darted from one to the other of us, her skinny hand concealing her mouth. I felt as light as a feather, and thankful that my mud-caked shoes and petticoats were hardly discernible as none too elegantly I scrambled down from the cart.
-The showman watched me with that sly, covetous grin about his mouth that I knew so well, though the stare with which he had greeted Mr. Anon had been more insolent than friendly. I had cut the time rather close, he told me, but better late than never! As for that long-nosed rat with the cage, he hadn’t been much smitten with the looks of him; and he was not the man to ask questions of a lady, not he. Here I was, and he hoped I had come for good. A rough life but a merry. Up with the lark until down under the daisies; and every man jack of them ready to kiss the ground I walked on. And the Fat Woman﻿—just pining good money away she was, with longing to mother the little stranger!
-I nodded my head at him with a smile as worldly-wise as I could make it. “It’s the last taste that counts, Mr. Showman,” I said politely. “Everyone has been exceedingly kind to me; and my love, please, to the Fat Woman. This is my friend, Mr. Anon. He has come to take care of me. We shall go back﻿—go on together.”
-The showman broke into a laugh, but his face hardened again, as, grinding one jaw slowly on the other, he turned to Mr. Anon. Maybe “the young gentleman” was anxious to enjoy a taste of the life on his own account, he asked me.
-
-===Chinese===
-
-我那瘦胸脯的吉卜赛女人，缀着亮片立在他身旁，黑发一圈圈盘在窄窄的骨头架上，裙下露出宽松、蒙尘、打褶的靴子。灯如繁星的空气里一片清亮的光泽；这男人与女人、歇着的车轮与啃草的马、草场与山丘的一幅图景，把一整天的祝福灌进我心里。就连那头圈得衰老羸弱、皮毛带着岁数与囚禁的疥癣的狮子，也像睡得餍足；缎子皮的豹——几乎在亚麻色头发、白袜子姑娘伸爪可及的范围内，她就懒懒倚着车轮——踱着兽笼，仿佛满含骄傲。还是那句老话：我的心装不下这一切。可是这满心的秘密，向谁去说？
-为我备下了一顶宽敞些的帐篷。班主打着滑稽的躬把我们让进去，那躬躬得他额上的青筋几乎爆裂。吉卜赛女人鸟一样的眼睛在我们俩身上刺来刺去，瘦手掩着嘴。我轻得像根羽毛，暗自庆幸满腿泥的鞋子和衬裙没大惹眼——我从车上爬下来时，姿势实在算不得雅观。
-班主望着我，嘴角挂着那副我熟透了的狡黢贪馋的笑——尽管他迎接安农先生的瞪视，无礼多过友善。我把时间拑得真紧，他说，可迟来总比不来强！至于那只带笼子的长鼻子耗子，他没怎么瞧上那副长相；他也从来不是向女士盘问底细的人，他才不是呢。人到了，他盼着我这一来就不走了。粗是粗了点，可快活。云雀一起床，快活到雏菊下长眠；那帮家伙，个个肯亲我走过的地皮。还有胖女人——想认这小客人做闺女，想得正把白花花的钱往亏里赔呢！
-我朝他点头，脸上尽量堆出老于世故的笑。“最后尝的那一口才算数，班主先生，”我客气地说。“大家待我一直好极了；请替我问候胖女人，致上我的爱。这位是我的朋友，安农先生。他是来照应我的。我们这就回去——一同上路。”
-班主哈哈一笑，随即又板起脸，一边让两片下巴骨慢慢互磨，一边转向安农先生。他问我：“这位少爷”莫非也想亲自尝尝这份日子的滋味？
-
-===Original===
-
-Could he ride? A bit of steeplechasing? There was plenty of horseflesh﻿—a double turn: Beauty and the Beast, now? Or perhaps another Spotted Boy? Love or money; just name the figure. Treat him fair and square, and he wouldn’t refuse a genuine offer; though, naturally, every inch made a difference, and a foot twelve times as much. And looks were looks.
-There was little enough to enjoy in the sound of all this. Apparently the mere sight of Mr. Anon had soured the showman. Many of his words were Greek to me, and to judge from the woman’s yelps of laughter their meaning was none of the daintiest. I shrugged my shoulders, smiled, spread out my hands, and with a word or two fenced him off, pretending to be flattered. He looked at the woman as if to say, There’s manners for you! She made a sudden, ferocious grimace. We were a singular four in the tent.
-But it would be false to profess that I hadn’t a sneaking admiration for the man; and I kept glancing uneasily at the “young gentleman” who was so blackly ignoring his advances. To say the least of it, it was a little unintelligent of Mr. Anon not to take things as they came, if only for my sake.
-“But you must please try and help me a little,” I pleaded, when the showman and the gipsy had left us to ourselves for a moment. “It’s only his fun. He’s really not a bad sort of man underneath. You can’t say there’s a Spirit of Evil in that great hulking creature, now can you? I am not the least bit afraid of him.”
-He glanced at me without turning his head. Involuntarily I sighed. Things never were so easy as one supposed or hoped they would be.
-Already my fingers were busy at the knots of my bundle, and for a while, simply because what Mr. Anon was saying was so monstrous and incredible, I continued to fumble at them without attempting to answer him. He was forbidding me to keep my word; forbidding me to show myself; just ordering me to come away. No, no; he must be crazy; I had never understood him. There must be some old worm in his mind. He was telling me in so many words that to lie a prey to the mob’s curiosity had been a disgrace﻿—soiling me forever.
----
-The cruel stupidity of it! With head bent low and burning cheek I heard his harsh voice knell on and on﻿—not persuading or conciliating, or pleading with me﻿—I could have forgiven him that easily enough; but flatly commanding me to listen and obey.
-
-===Chinese===
-
-他会骑马吗？懂点越野障碍赛？马匹有的是——来个双档如何：美女与野兽，来不来？或者再来个“花斑男孩”？为情为钱都行；只管开个价。只要价钱公道、货真价实，正经买卖他不会回绝；虽说嘛，自然，身高每差一寸，价就差一截，差一英尺就差十二截。长相归长相。
-这一片言语，几乎没什么可享受的。显然，光是见了安农先生，班主就酸了。他的许多话于我如希腊语；而从那女人尖声尖气的哄笑判断，意思也决不高雅。我耸耸肩，笑着摊开双手，用一两句应酬把他挡开，还装出受宠若惊的样子。他望向那女人，仿佛在说：瞧这派头！她猛地做了个凶巴巴的鬼脸。帐篷里的我们四个，好生古怪。
-但若说我心里没有一份偷偷的叹服，那是假话；我不安地一次次瞤向那位对班主的示好黑着脸全不理会的“少爷”。往轻里说，安农先生不肯随遇而安——哪怕只为我着想——也实在有点不聪明。
-“可你千万想法儿帮我一把，”趁班主和吉卜赛女人暂时走开，我夬求道。“他不过闹着玩。皮底下实在不算坏人。你总不能说那么大一座金刚肚里住着恶灵吧，能吗？我一点不怕他。”
-他头也不回，只眼风一扫。我不由叹了口气。事情从来不像人以为或指望的那样容易。
-我的手指已在解包袱上的结；有一阵子，只因为安农先生的话太荒唐、太不可思议，我竟一味摩挲着绳结，没有试图作答。他不许我守信；不许我露面；干脆命令我跟他走。不，不；他准是疯了；我从没懂过他。他心里一定盘着条什么老蛆。他是在明明白白告诉我：做众人好奇心的猎物，是一桩耻辱——把我永远玷污了。
----
-这愚蠢何其残忍！我低着头、脸颊滚烫，听他粗厉的嗓音如丧钟般一声连一声——不是劝说，不是安抚，不是恳求——若肯恳求，我原可以轻易饶他；而是直截了当地命我听着、服从。
-
-===Original===
-
-“For mercy’s sake,” I broke in hurriedly at last, “that’s enough of that. If just sitting here and talking to one’s fellow-creatures has smeared me over, as you say it has, why, I must wait till Jordan to be clean. You should have seen that great wallowing sow this evening. *She* wasn’t ashamed of herself. Can’t you understand that I simply had to get free? You’d see it was for your sake, too, perhaps, if you had had the patience to listen. But there; never mind. I understand. You can’t endure my company any longer. That’s what it means. Well, then, if that is so, there’s no help for it. You must just go. And I must be alone again.”
-But no: there was a difference, he stubbornly maintained. What was done, was done. He was not speaking of the past. I knew nothing about the world. It was my very innocence that had kept me safe; “and﻿—well, the courage.” My innocence! and the “courage” thrown in! But couldn’t I, wouldn’t I *see*? he argued. The need was over now; he was with me; there was nothing to be afraid of; he would protect me. “Surely﻿—oh, you know in your heart you couldn’t have enjoyed all that!”
-“Oh,” said I poisonously, “so you don’t think that to cheat the blackguard, as you call him, at the last moment﻿—and please don’t suppose I have forgotten what you have called other friends of mine﻿—you don’t think that to break every promise I have made wouldn’t be wallowing worse than﻿—Oh, thank you for the *wallowing*, I shall remember that.”
-“But, my dear, my dear,” he began, “I never﻿—”
-“I say I am *not* your dear,” I broke in furiously. “One moment you dictate to me as if I were a child, and the next﻿—As if I hadn’t been used to that pretence, that wheedling all my life long. As if I had ever been treated like an ordinary human being﻿—coddled up, smuggled about, whispered at! Why, a scullery maid’s is Paradise compared with the life *I’ve* led. And as for the vile mob and the rest of it, I tell you I’ve enjoyed every minute of them. I *make* them clap their great ugly hands: I *make* them ashamed of themselves; they can’t help themselves; they just﻿—And I’ve comforted some of them too. What’s more, I tell you I love them. They are my own people; and I’d die for them if they would only forget what’s between us and﻿—and share it all. You be careful; maybe I shall stay here for good. *They* don’t wince at my company; *they* don’t come creeping and crawling.
-
-===Chinese===
-
-“行行好，”我终于急忙插进去，“这话够了。倘若照你说，光坐在这儿同同类说说话就把我抹脏了，那我只好等约旦河再洗干净了。你该看看今晚那头打滚的大母猪。*她*可没为自己害臊。你就不明白吗，我是非自由不可的？你若有耐性听完，或许还会看出，这也是为了你。算了，不说了。我懂了。你再也受不住同我作伴了。就是这么回事。好吧，既然如此，没法子。你只管走。我只好再一个人。”
-可不：有分别，他固执地坚持。做过的事，做了便是。他说的不是过去。我对世界一无所知。保我平安的，恰是我的天真；“还有——唔，还有胆量。”我的天真！还饶上一份“胆量”！可我就不能、就不肯*看清*吗？他争辩。如今 necessity 已经过了；有他在；没什么可怕的；他会护着我。“难道——哦，你心里明知，那一切你不可能真享受！”
-“哦，”我刻毒地说，“照你说，最后一刻甩了你所谓的那个无赖——请别以为我忘了你管我另一些朋友叫过什么——照你说，把我许下的承诺尽数毁掉，就不会比——比打滚更不堪？哦，多谢你这声*打滚*，我会记住的。”
-“可是，亲爱的，亲爱的，”他开口，“我从没有——”
-“我说了我*不是*你的亲爱的，”我勃然大怒地打断。“你一忽儿对我发号施令，当我是个孩子，一忽儿又——好像我这一辈子还没受够那套假装、那套哄诱似的。好像谁把我当过寻常人待过——娇裹着、私运着、私语着！哼，比起*我*过的日子，洗碗女佣的日子就是乐园。至于那群可鄙的乌合之众什么的，我告诉你，他们那每一分钟我都受用了。是我*叫*他们拍响那些丑大手：是我*叫*他们自惭形秽；他们自己管不住自己；他们就——我还安慰过他们中的一些呢。再说一层，我告诉你：我爱他们。他们是我自己的人；只要他们肯忘掉横在我们之间的东西，肯——肯同我分享一切，我肯为他们死。你小心点；说不定我就此不走了。*他们*不嫌同我作伴；*他们*不来偷偷摸摸、爬爬跪跪。
-
-===Original===
-
-Why! aren’t we all on show? Who set the world spinning? I tell you I hate that﻿—that hypocrisy. What does it amount to, pray, but that you’d like the pretty, simpering doll all to yourself?”
-A hooting screech broke the quiet that followed. The merry-go-round had set to its evening’s labours. Faster and faster jangled the pipes and chiming:﻿—
-
-> “I dreampt that I dwe‑elt in mar‑ar‑ble halls,
-
-With vassals and serfs by my si‑i‑ide.﻿ ﻿…”
-
-===Chinese===
-
-哼！我们不都在被观看吗？是谁叫这世界团团转的？我告诉你，我恨那种——那种伪善。说破了天，不就是你想把那假笑的漂亮娃娃独占吗？”
-一声呜呜的锐响划破随后的寂静。旋转木马开始了它晚间的劳作。笛管与钟铃越敲越急：——
-
-> “我梦见呀我住在大——大理石殿堂，
-> 有仆从和农奴在我身——身旁。……”
-
-===Original===
-
-And at the sound, anger and pride died down in me. I lifted my face from the ground.
-“I’m sorry,” I muttered. “But you don’t know what I have gone through these last weeks. And even if I were a hundred times as ashamed of myself as you think I ought to be, I couldn’t﻿—I can’t go back. I have promised. It’s written down. Only once more﻿—this one night, and I swear it shall be the last.” My mouth crooked itself into a smile. “You shall pray for me on the hill,” I said, “then lead me off to a Nunnery yourself.”
-And still I could not whisper﻿—Money. The word stuck in my throat.
-He seemed not to have heard the miserable things I had been saying. Without a syllable of retaliation, he came a little nearer, and stood over me. We were all but in darkness now, though lights were beating on the canvas of our tent. It was quite, quite simple, he said. The showman was no fool. He couldn’t compel me to exhibit myself against my will. A contract was a contract, of course, but what if both parties to it agreed to break it? And supposing the showman refused to agree﻿—what then? There was a far better plan, if only I would listen. As soon as he had been made to realize that nothing on earth could persuade me to show myself again, he would accept any alternative: “I’ll take your place,” smiled Mr. Anon.
-Take my place!
-So this was the plan he had been brooding over on our journey. No wonder he had been absentminded. Cold with dread I gazed at him in the obscurity of the tent. A glimpse of Adam’s rabbit face as he had stood brazening out his fears of the showman on that first night of adventure had darted through my mind. And this man﻿—dwarfed, shrunken, emaciated.
-A terrifying compassion gushed up into my heart, breaking down barriers that I never knew were there. It was the instant in my life, I think, when I came nearest to being a mother.
-“S-sh,” I implored him. “You don’t understand. You can have no notion of what you are saying. I am a woman. They daren’t harm me. But you! They﻿—and besides,” the craftier argument floated into my mind, “besides, Mrs. Monnerie.﻿ ﻿…”
-But the sentence remained unfinished. The flap of the tent had lifted. The figure of the showman loomed up in the entry against the lights and the darkening sky. He was in excellent humour.
-
-===Chinese===
-
-这乐声一响，我心里的怒与骄便熄了。我从地上抬起脸。
-“对不起，”我喃喃道。“可你不知道这几星期我是怎么熬的。就算我照你认定的那样，比该羞的再多羞一百倍，我也不能——我不能回头。我答应过了。白纸黑字。只再来一回——就这一夜，我发誓是最后一夜。”我的嘴角扭出一个笑。“你且上山去为我祈祷，”我说，“然后亲自把我领进修道院去。”
-可我仍旧说不出那个字——钱。这个字卡在我喉咙里。
-我方才那些可怜话，他仿佛全没听见。他一个回驳的字也没有，只走近了些，立在我上方。此刻我们几乎全在暗里，只有灯光打在帐篷的帆布上。事情非常、非常简单，他说。班主不是傻子。他不能逼我违背意愿抛头露面。契约自然是契约，可倘若立约的两造都情愿作废呢？倘若班主不肯——那又如何？还有个好得多的法子，只要我肯听。一旦让他明白，天塌下来也别想再劝我露面，他便什么替代方案都肯接受：“我替你上场。”安农先生微笑道。
-替我上场！
-原来这一路上他闷头盘算的，是这个。难怪他魂不守舍。我满怀寒惧，在帐篷的幽暗里凝望他。我心里闪过亚当那副兔子脸——冒险头一夜，他站在那里强撐着遮掩对班主的害怕。而眼前这个人——萎缩、干瘪、形销骨立。
-一种骇人的怜惜涌上我心头，冲垮了我从不知存在的堤防。我想，那是我此生离做母亲最近的一刻。
-“嘘——”我恳求他。“你不懂。你根本想不到自己在说什么。我是个女人。他们不敢伤我。可你！他们——再说了，”一个更狡黢的理由浮进我脑海，“再说，还有莫纳里太太。……”
-话没说完。帐篷的门帘掀起了。班主的身影映着灯光与渐暗的天色，在门口耸起。他兴致极佳。
-
-===Original===
-
-He rattled the money in his pocket and breathed the smell of whisky into the tent, peering into it as if he were uncertain whether it was occupied or not.
-“That’s right, then,” he began huskily, “that’s as it should be. Ten minutes, your ladyship! And maybe the young gentleman would give a hand with the drum outside, while you get through with the titivating.”
-His shape was only vaguely discernible as he stood gently rocking there. It was Mr. Anon who answered him. For a little while the showman seemed to be too much astounded to reply. Then he lost control of himself. A torrent of imprecations spouted out of his mouth. He threatened to call in the police, the mob. He shook his brass-ringed whip in our faces. I had never seen a man of his kind really angry before. He looked like a beast, like the Apollyon straddling the path in my *Pilgrim’s Progress*. His roaring all but stunned me, swept over me, as if I were nothing﻿—a leaf in the wind. I think I could have listened to him all but in mere curiosity﻿—as to an equinoctial gale when one is safe in bed﻿—if he had not been so near, and the tent so small and gloomy, and if Mr. Anon had not been standing in silence within reach of his hands. But his fury spent itself at last. Slowly his head turned on his heavy shoulders. He seemed suddenly to have forgotten his rage and became coaxing and conciliatory. He had a sounding, calf-like voice, and it rose up and down. An eavesdropper outside the tent would have supposed he was on the verge of tears.
-He was sure the young lady had no intention of cheating him, of “doing the dirty.” Why he’d as lief send off there and then to the great house for the flunkey and the cage. What had I to complain of? Wasn’t it private enough? Should he make it a level bob-a-nob, and no thruppenies? There was nothing to be afraid of. “God bless you, sir, she wouldn’t cheat an honest man, not she.”
-People were swarming into the Fair from miles around, and real gentry in their carriages amongst them, like as had never been seen before. Did we want to ruin him? What should we think now, if we had paid down good money to come and see the neatest little piece of female shape as ever God Almighty smuggled out of heaven; and in we went, and stuck up there was a gent.
-
-===Chinese===
-
-他把口袋里的钱摇得哗啦响，一股威士忌的气味呼进帐篷，眼睛往里睃，仿佛拿不准里头有没有人。
-“这就对了，”他哑着嗓子开腔，“就该这样。十分钟，夫人！趁您拾掇的工夫，少爷兴许肯到外头搭把手敲敲鼓。”
-他站在那里轻轻摇晃，身形只约略可辨。答话的是安农先生。班主有一阵子惊得答不上来。随后他失了控。咒骂如洪流从他嘴里喷出。他威胁要去叫警察、叫人群。他攋着黄铜箍环的马鞭在我们脸前抖。我从没见过他这路人真正动怒。他像一头野兽，像我的《天路历程》里跨踞路中的亚玻伦。他的咆哮几乎把我震昏，从我头顶碾过，仿佛我什么也不是——风里一片叶。我想，倘若他不是站得这样近，帐篷不是这样小、这样阴，安农先生不是正默立在他一伸手就够得着的地方，我本可以几乎是纯然好奇地听他吼——像安安稳稳躺在床上听一场秋分风暴。可他的狂怒终于泄尽了。他的头在厚重的肩膀上缓缓转过来。他仿佛忽然忘了怒，变得又哄又劝。他有一副瓮响的、牛犊似的嗓音，忽高忽低。帐篷外偷听的人，准会当他就要哭了。
-他确信，小姐绝没有骗他的意思，绝没有“做脏事”的意思。瞧，他这就打发人去大宅把那听差和笼子取来。我还有什么可抱怨的？还不够清净吗？要不要改成宾主平起平坐，连三便士的零头也免了？没什么可怕的。“上帝保佑您，先生，她不会骗老实人，她不会的。”
-方圆多少英里的人正涌进集市，其中还有坐马车的真正的上等人，这样的场面从未见过。我们是要毁了他吗？换作是我们，採了白花花的好钱，来看全能的上帝偷运出天国的最纤巧的一段女儿身；进门一看，台上戳着的却是一位绅士——我们作何感想？
-
-===Original===
-
-﻿—“a nice-spoken, respectable gent,” he agreed, with a contemptuous heave of his massive shoulders, “but a gent no less, and him gowked up on the table, there, why, half as big again, and mouthing, mouthing like a﻿ ﻿… ?” The hideous words poured on.
-His great body gently rocked above me; his thumbs hooked-in under his armpits, his whip dangling. Till that moment I had scarcely realized that the scene in which I sat was real, I had been so harassed and stupefied by his noise. But now he had begun to think of what he was saying. In those last words an unnameable insult lurked. He was looking at us, *seeing* us, approaching us as if in a dream.
-A horror of the spirit came over me, and, as if rapt away from myself, I stared sheer up at him.
-“Beware, my friend,” I cried up at him. “Have a care. I see a rope around your neck.”
-It was the truth. In the gloom, actually with my own eyes, I saw a noose loosely dangling there over his round, heavy shoulders.
-So to this day I see my showman. His circus, I believe, continues to roam the English countryside, and by the mercy of heaven he will die in his bed, or, better still, in the bracken. But I suppose, like most of us, he was a slave to his own superstitions, or perhaps it was my very littleness, combined with the memory of some old story he had heard as a boy, that intimidated him. His mouth opened; his whip shook; the grin of a wild beast swept over his face. But he said no more.
-Yet his, none the less, was half the victory. Nothing on earth could now have dissuaded me from keeping my bargain. His words had bitterly frightened me. No one else should be “gowked” up there. I turned my back on him. He could go; I was ready.
-But if I could be obstinate, so too could Mr. Anon. And when at last our argument was over, I in sheer weariness had agreed to a compromise. It was that I should show myself; and he take my place in the circus. The showman’s money was safe; that was all *he* cared about. If “Humpty” liked to petticoat himself up like a doxy and take my turn in the ring﻿—why, it was a rank smelling robbery, but let him﻿—let him. He bawled for the woman, flung a last curse at us, and withdrew.
-We were alone﻿—only the vacancy of the tent between us. Beyond the narrow slit I could see the merry jostling crowds, hoydens and hobbledehoys, with their penny squirts and pasteboard noses and tin trumpets.
-
-===Chinese===
-
-——“一位谈吐斯文、体面正派的绅士，”他表示同意，厚实的肩膀轻蔑地一耸，“可绅士终究是绅士，让他呆头呆脑戳在桌上，在那儿，嘿，个头再大上半倍，嘴一张一合、一张一合，活像只……？”污言秽语滔滔不绝。
-他庞大的身躯在我头顶轻轻摇晃；两根拇指勾在腋下，马鞭垂荡。直到那一刻，我几乎没意识到我置身的一幕是真的——他的聒噪把我震得又烦又木。可如今他开始掂量自己嘴里的话了。末尾那几句里，潜伏着一桩叫不出名的侮辱。他望着我们，*看见*我们，仿佛在梦里一般朝我们逼近。
-一种性灵上的恐怖攋住了我；我仿佛被摄出自身，直直仰视着他。
-“当心，我的朋友，”我朝他仰面喊。“留神。我看见你脖子上有一根绳子。”
-这是真的。幽暗里，我实实在在亲眼看见，一副绳圈松松地悬在他浑圆厚重的肩膀上方。
-直到今天，我眼里仍是这副班主的模样。他的马戏班，我相信，仍在英格兰乡间游荡；托上天的仁慈，他会死在自家床上，或者更好——死在蕨丛里。可我想，同我们大多数人一样，他做自己迷信的奴隶；又或许，威住他的，正是我的微小，再掺上他儿时听来的某个老故事的记忆。他的嘴张开了；马鞭颤了；野兽狞笑掠过他的脸。可他没再说什么。
-然而胜利仍有一半归他。如今天塌下来也拦不住我践约了。他的话把我狠狠吓着了。再不许任何人“呆头呆脑”戳在那上头。我背过身去。他可以走了；我准备好了。
-可我拗，安农先生也一样拗。等争吵终于了结，我出于彻底的疲惫，同意了一个折中：我照旧露面；他顶替我进马戏班。班主的钱保住了；他关心的只这一桩。“矮胖子”要是乐意穿起娘们裙装、扮成轻佻女子替我登场——嘿，那可是股冲鼻子的劫案，可随他——随他去。他吼来那女人，朝我们甩下最后一句咒骂，退了出去。
-只剩我们两个——中间隔着帐篷的空寂。窄缝之外，我看得见欢闹推搡的人群，野丫头和愣小子们，拿着一便士水枪、纸板鼻子和锡喇叭。
-
-===Original===
-
-A strange luminousness bathed their faces and clothes, beautifying them with light and shadow, carpeting with its soft radiance the rough grey-green grass. The harvest moon was brightening. I went near to him and touched his sleeve. His lips contracted, his shoulder drew in from my touch.
-“Listen,” I pleaded. “One hour﻿—that is all. That evening in Wanderslore﻿—do you remember? All my troubles over. Yes, I know. I have brought you to this. But then we can talk. Then you shall forgive me.”
-He stretched out his hand. A shuffling step, a light were approaching. I fled back, snatched up my bundle, and climbed up into the darkness behind my canvas curtain. The next moment gigantic shadows rushed furiously into hiding, the tent was swamped with the flaring of the naphtha-lamp which the gipsy-woman had come to hang to the tent-pole to light my last séance.
-A few hasty minutes, and, stealing out, I bade Mr. Anon look. All Angélique’s fair hair had been tied into a bob and draped mantilla-fashion with a thick black veil. A black, coarse fringe torn from the head of a doll which I had found in the bottom of my trunk, dangled over her forehead. Her eyebrows were angled up like a Chinaman’s. Her cheeks were chalk-white, except for a dab of red on the bone, and she was dressed in a flounced gown, jet black and yellow, which I had cobbled up overnight and had padded out, bust, hips, and shoulders to nearly double my natural size. A spreading topaz brooch was on her breast, chains of beads and coral dangled to her waist, and a silk fan lay on her arm.
-I swept him a curtsey. “I dreamt that I dwe‑elt in mar‑arble halls,” I piped out in a quavering falsetto. The folly of taking things so solemnly. What was humanity but a dressed-up ape? Had not my fair saint, Isobel de Flores, painted her cheeks, and garlanded her hair? And all his answer was to clench his teeth. He turned away with a shudder.
-The drum reverberated, the pan-pipes squealed. I signed to him to hide himself in the recess among my discarded clothes, out of sight of peeping eyes, and arranged my person on the satin and rabbit-skins.
-The tent flap lifted and the mob pressed in. Stretching out in a queue like a serpent, I caught a glimpse in the pale saffron moonlight of the crowd beyond. The sixpences danced in the tray. Once more the flap descended; my audience stilled.
-
-===Chinese===
-
-一种奇异的清辉漫浴着他们的脸和衣裳，用光影替他们添美，用柔光铺满粗粝的灰绿草皮。收获的月亮正渐渐盈亮。我走近他，碰了碰他的衣袖。他双唇一缩，肩膀从我的触碰里躲开。
-“听着，”我夬求。“一个钟头——只此而已。旺德斯洛的那个傍晚——你可记得？我一切烦恼都了了。是，我知道。是我把你带到这一步。可过后我们就能谈谈了。过后你就饶恕我。”
-他伸出手来。一阵趿沓的脚步、一点灯光正走近。我奔回去，抓起包袱，爬进帆布帘后我的暗处。转瞬之间，硕大的影子仓皇四匿；吉卜赛女人来把石脑油灯挂上帐杆，点亮我最后一场降神会——帐篷里顿时灌满煌煌的火光。
-勿勿几分钟，我悄悄出来，唤安农先生看。安热莉克那头金发全绾成一个髻，厚厚的黑纱按马尼拉披纱的样式罩住。一绺黑而粗的刘海——从箱底一只玩偶头上扯下来的——垂在她额前。她的眉毛挑成中国人的样子。两颊白得像粉笔，唯有颧骨上一抹红。她穿一条荷叶边长裙，乌黑配明黄，是我连夜赶缀的，胸、臀、肩都垫了衬，几乎是我天然尺寸的两倍。胸前一枚铺张的黄玉胸针，珠串和珊瑚链垂到腰际，臂上搭一柄丝扇。
-我朝他深深一屈膝。“我梦见呀我住在大——大理石殿堂，”我用发颤的假嗓尖声唱出。把事情看得这般严重，何其愚啊。人类不就是穿衣打扮的猿猴？我那位白皙的圣女伊莎贝尔·德·弗洛雷斯，不也曾涂过脸颊、簪过花环？而他全部的回答，是咬紧牙关。他一颤，转过身去。
-鼓声咚咚，排箫吱嘎。我示意他躲进我换下的衣裳堆成的凹处，避开窥视的眼睛，自己则端坐到绸缎和兔皮上。
-门帘掀起，人群涌进。队伍蜿蜒如蛇，一直排出帐篷；淡黄如藏红的月光里，我瞥见了外头的人潮。六便士在托盘里蹦跳。帘子再度落下；我的观众静了下来。
-
-===Original===
-
-I looked from one to the other, smiling, defiant.
-“Why, Bob said she was a pale, pinched-up snippet of a thing with golden hair,” whispered a slip of a girl to a smooth little woman at her side.
-“Ay, my Goff! And a waist like a wedding-ring,” responded a wide mouth in a large red face, peering over.
-“Ah, lady,” warbled the Signorina, “fair today and foul tomorrow. ‘Believe what you are told,’ clanked the bell in the churchyard. Stuffing, my pretty; ask the goose!”
-So went the Signorina’s last little orgy. It would be a lie to profess that she, or rather some black hidden ghost in her, did not enjoy it. My monstrous disguise, that ferment of humanity, those owlish faces, the lurking shame, the danger, the poisonous excitement swept me clean out of myself. Anything to be free for a while from “pernickety” Miss M. But that, I suppose, is the experience of every gambler and wastrel and jezebel in the world, every one of his kind. One must not open the door too wide.
-But this was not all. On other nights I had been alone. Now I was fervidly conscious of unseen, hungering eyes, watching every turn, and glance, and gesture. My dingy dais was no longer in actuality. I lived in that one watcher’s mind﻿—in his imagination. And deep beneath this insane excitement lay a gentle, longing happiness. Oh, when this vile tinsel show was over, and these swarming faces had melted into thin air, and the moonlit empty night was ours, what would I not pour out for his peace and comfort. What gratitude and tenderness for all that he had been to me, and done, and said. Why, we seemed never even to have spoken to each other﻿—not self to self, and there was all the world to tell.
-Hotter, ranker grew the fetid atmosphere. I could scarcely breathe in my monstrous mummery. But clearly, the showman was making a rich bargain of me, and rumour of a Midget that was golden as Aphrodite one night, and black as pitch the next, only thickened the swarm. At length﻿—long expected﻿—there came a pause. Yet another country urchin flat on his stomach in the grass, with head goggling up at me from the hem of the canvas, was dragged out, screeching and laughing, by his breeches. But I had caught the accents of a well-known voice, and, crouching, with head wrenched aside to listen, I heard the gipsy’s whining reply.
-My moment had come. A pulse began its tattoo in my head.
-
-===Chinese===
-
-我从一张脸望到另一张脸，笑着，挑衅着。
-“咦，鲍勃不是说，她是个苍白干瘪的小不点儿，一头金发嘛，”一个瘦条条姑娘悄声对她身旁圆顺的小妇人说。
-“可不是嘛，老天！腰细得跟结婚戒指似的，”一张大红脸上咧着的宽嘴探过头来应道。
-“哎，太太，”瑟诺莉娜莺声道，“今日天晴明日雨。‘人家说啥你信啥’，墓园里的钟当啷说。肚里的干货嘛，小可爱；去问问鹅！”
-瑟诺莉娜最后一场小小的狂欢，就这样过去了。若说她——或者说她体内某个幽黑的鬼——不曾享受它，那是撒谎。我那骇人的伪装、那发酵的人潮、那些猫头鹰般的脸、潜伏的羞耻、危险、带毒的兴奋，把我整个卷出了自身。哪怕只一时半刻，能逃离“斤斤计较”的M小姐，怎样都行。可这，我想，也是世间每个赌徒、浪子、荡妇的经历，每个这一类人的经历。那扇门，不可开得太大。
-但还不止此。别的夜晚，我总是独自一人。此刻我却灼灼地觉出一只看不见的、饥渴的眼睛，守着我的一颦一动、一姿一势。我那昏暗的小台，不再真实。我活在那位守望者的心里——活在他的想象里。而这疯狂的兴奋底下，静静躺着一份温柔的、渴盼的幸福。哦，等这俗艳的廉价戏收场，这些人潮的面孔化入空无，月下空寂的夜归我们所有，为了他的安宁与安适，我还有什么不肯倾吐的。为了他之于我的一切、他所做、他所说，该有多少感激与柔情。说来，我们竟像还从未真正交谈过——不曾以本真对本真——而有整个世界可讲。
-浊热的空气愈发腥秽。裹在这副骇人的行头里，我几乎透不过气。可显然，班主正拿我做一笔肥买卖；而“侏儒一夜金如阿芙洛狄忒，转夜黑如沥青”的传闻，只让人越围越厚。终于——盼了许久——来了一个间歇。又一个乡下顽童趴在草里、从帆布边沿探头瞪我，被人拤着裤腰拖了出去，尖叫着、大笑着。可我已辨出一个熟悉的嗓音的口音；我蜷起身子，把头扭向一边细听，听见了吉卜赛女人呜呜咽咽的回话。
-我的时刻到了。一记脉搏开始在我头里敲起鼓点。
-
-===Original===
-
-To remain helplessly lying there was impossible. I thrust myself on to my feet and, drawing back a pace or two, stood hunched up on the crimson spread of satin beside my wooden bolster. The canvas lifted, and one by one, the little party of “gentry” stooped and filed in.
-
-===Chinese===
-
-无助地赖在那里，是不可能的。我攋起身子，退后一两步，佝偻着立在猩红绸缎的铺面上、我的木枕旁边。帆布掀起，一小队“贵客”躬着身，鱼贯而入。
-
-### LII / LII
-===Original===
-
-Mrs. Monnerie had paid for elbow room. It was the last “Private View” in this world we were to share together. The sight of her capacious figure with its great bonnet and the broad, dark face beneath, now suddenly become strange and hostile, filled me with a vague sense of desolation. Yet I know she has forgiven me. Had I not pocketed my “pretty little fastidiousness”?
-What Fanny had planned to do if Miss M., plain and simple, had occupied the Signorina’s table I cannot even guess. For the spectacle of the squat, black, gloating guy she actually found there, she was utterly unprepared. It seemed, as I looked at her, that myself had fainted﻿—had withdrawn out of my body﻿—like the spirit in sleep. Or, maybe, not to be too nice about it, I merely “became” my disguise. With mind emptied of every thought, I sank into an almost lifeless stagnancy, and with a heavy settled stare out of my black and yellow, from under the coarse fringe that brushed my brows, I met her eyes. Out of time and place, in a lightless, vacant solitude, we wrestled for mastery. At length the sneering, incredulous smile slowly faded from the pale, lovely face, leaving it twisted up as if after a nauseous draught of physic. Her gaze faltered, and fell. Her bosom rose; she coughed and turned away.
-“Hideous! monstrous!” murmured Mrs. Monnerie to the tall, expressionless figure that stood beside her. “The abject evil of the creature!”
-Her dark, appraising glance travelled over me﻿—feet, hands, body, lace-draped head. It swept across my eyes as if they were less significant than bits of china stuck in a coconut.
-“No, Miss Bowater,” she turned massively round on her, “you were perfectly right, it seems. As usual﻿—but a dangerous habit, my dear. My little ransoming scheme must wait a bit. Just as well, perhaps, that our patient’s dainty nerves should have been spared this particular little initiation﻿—. Could one have imagined it?”
-Mr. Padgwick-Steggall merely raised his eyebrows. “I shouldn’t have cared to try,” he drawled. And the lady beside him made a little mouth and laid her gloved hand on his arm.
-“But, Madame is forgetting,” whined the Signorina in a broken nosy English over her outspread fan, “Madame is forgetting. It’s alive! Oh, truly!” and I clasped my arms even tighter across my padded chest, my body involuntarily rocking to and fro, though not with amusement.
-
-===Chinese===
-
-莫纳里太太花钱包下了专场。这是我们在人世共度的最后一场「预展」。望着她那宽阔的身影、那顶大软帽和帽下宽阔黝黑的脸——此刻骤然变得陌生而敌对——我心里漫起一阵茫然的荒凉。然而我知道，她已原谅了我。我不是把那点「精致的小挑剔」装进口袋了吗？
-倘若今晚占着西尼奥里娜（Signorina）台子的，是清清爽爽、素面朝天的M小姐（Miss M.），范妮打算怎么办——这我连猜也猜不出。因为她实际见到的那副景象——一个蹲坐的、涂黑的、目光贪婪的假人——她全无心理准备。我望着她，仿佛我自己晕了过去——从躯壳里退了出去——像睡梦中的魂灵。或者，不必说得太细，我只是「变成了」我的伪装。心里掣空了一切念头，我沉入一种近乎无生的滞钝，从粗刘海底下，用我那黑黄相间的一双眼睛，沉沉定定地迎住她的目光。出了时，出了空，在一处无光无人的孤寂里，我们角力着争胜。终于，那苍白可爱的脸上讥消的、不敢相信的笑慢慢褪尽了，只剩下五官扭作一团，仿佛刚灌下一剂令人作呕的药。她的目光乱了，垂了。她胸脯一起伏，咳嗽一声，转过脸去。
-「丑极了！怪极了！」莫纳里太太对她身旁那个高挑而无表情的身影咕哝道。「这东西下贱得恶毒！」
-她那双幽黑的、估价的目光把我巡视了一遍——脚、手、身子、蒙着花边纱的头。它扫过我的双眼，仿佛它们还比不上嵌在椰壳上的两片瓷。
-「不，鲍沃特小姐，」她大身子缓缓转向她，「看来您说得一点不错。一如既往——不过这习惯可危险哪，亲爱的。我那小小的赎人计划只好缓一缓了。也好，说不定——免得咱们那位病人的娇神经再受这场小小的入门礼——。谁想得到呢？」
-帕奇威克-斯特加尔先生只扬了扬眉。「换了我可不愿一试，」他慢吞吞地说。他身旁那位女士撇了撇嘴，把戴手套的手搭上他的手臂。
-「可是，夫人忘了，」西尼奥里娜隔着摊开的扇子，用蹩脚的、鼻音浓重的英语哀声说，「夫人忘了。它是活的哟！哦，真的！」我把双臂在塞得鼓鼓的胸前搂得更紧，身子不由自主地前后摇晃——虽然并非出于快活。
-
-===Original===
-
-“Madame is forgetting nothing of the kind,” retorted Mrs. Monnerie heartily. “The princess is an angel﻿—Angélique﻿—adorable.” She turned to the gipsy woman and slipped a coin into the clawlike fingers. “Well, good night,” she nodded at me. “We are perfectly satisfied.”
-“La, la, Madame,” my stuttering voice called after her, the words leaping out from some old hiding-place in my mind. “*Je vous remercie, madame. Rien ne va plus.﻿ ﻿… Noir gagne!*”
-Her ebony stick shook beneath her hand. “Unspeakable,” she angrily ejaculated, stumping her way out. “A positive outrage against humanity.”
-I shut my eyes, but the silent laughter that had once overtaken me in my bedroom at Mrs. Bowater’s scarcely sounded in my head. And Mrs. Monnerie could more easily survive the little exchange than I. My body was dull and aching as if after a severe fall. The booth was filling for the last time.
-Little life was left in the inert figure that faced this new assortment of her fellow-creatures: how strangely dissimilar one from another; how horrifyingly alike. A faint premonition bade me be on my guard. Under the wavering flame of the lamp, my glance moved slowly on from face to face, eye on to eye; and behind everyone a watcher whom now I dared not wait to challenge. Empty or cynical, disgusted, malevolent, or blankly curious, they met me: none pitiful; none saddened or afflicted. On former nights﻿—Why had they grown so hostile? This, then, was to smother in the bog.
-But one face there was known to me, and that known well. Hoping, perhaps, to take me unaware, or may it have been to snatch a secret word with me; Fanny had slipped back into the tent again, and was now steadily regarding me from behind the throng. A throng so densely packed together that the canvas walls bulged behind them, and the tent-pole bent beneath the strain. Yet so much alone were she and I in that last infinite moment that we might have been whispering together after death. And this time, suddenly overwhelmed with self-loathing, it was I who turned away.
-When, stretching my cramped limbs, I drew back, exhausted and shivering, from the empty tent, I thought for an instant that the figure which sat crouching in the corner of the recess was asleep. But no: with head averted, sweat gleaming on his forehead, he rose to his feet. His consciousness had been my theatre in a degree past even my realization.
-
-===Chinese===
-
-「夫人什么也没忘，」莫纳里太太热辣辣地回敬。「这位公主是个天使——安杰莉克——可爱极了。」她转向那吉普赛女人，把一枚硬币塞进她爪子般的手指间。「好吧，晚安，」她朝我点点头。「我们十二分满意。」
-「啦，啦，夫人，」我结结巴巴的嗓音在她背后响起，那些字眼从我脑海里某个藏了很久的旮旯里蹦了出来。「*Je vous remercie, madame. Rien ne va plus. … Noir gagne!*（谢谢您，夫人。停止下注。……黑方赢了！）」
-她乌木手杖在掌下直颤。「不堪言说，」她怒冲冲地迸出一句，咚咚地顿着杖出去了。「对人类的公然冒犯。」
-我闭上眼，可当年在鲍沃特太太卧室里攫住我的那种无声的笑，此刻在我脑中几乎响不起来。何况，同莫纳里太太相比，我更不容易从这场小小的交锋里全身而退。我的身子又钝又痛，仿佛狠狠摔了一跤。棚子最后一次满了起来。
-面对这一批新凑拢的同类，那具呆滞的身影里已剩不下多少生气：人与人何其异样地互不相同；又何其骇人地彼此相像。一丝模糊的预感告诫我警惕。在摇曳的灯光下，我的目光缓缓地一张脸一张脸移过去，一双眼睛一双眼睛望过去；每张脸背后都立着一个窥视者，此刻我已不敢等下去与他对质。空洞的，或玩世的，憎厌的，恶毒的，或全然好奇的，它们迎着我：没有一张怜悯；没有一张哀伤或悲恸。先前的那些夜里——他们怎么变得这样敌对了？原来，这就是沉入泥沼窒息的感觉。
-可有一张脸是我认得的，而且认得很熟。也许是想乘我不备，也许——谁知道呢——是想同我偷说一句体己话：范妮又溜回了帐篷，正从人堆后面定定地望着我。人堆挤得那样密，身后的帆布壁都鼓了起来，帐杆都被压得弯了。可在那最后的无边的一刻里，她和我又是那样孤单，孤单得仿佛死后还在彼此耳语。而这一回，突然被自我厌憎淹没、转过脸去的，是我。
-等我伸展僵麻的四肢，拖着疲惫与寒战，从空下来的帐篷里退出来，有一瞬我以为蜷在帷幄角落里的人影睡着了。却不是：他偏着头，额上汗光闪闪，站起身来。他这一路的意识，一直是我的一座剧场，其程度之深，连我自己都不曾察觉。
-
-===Original===
-
-“Then, that is over,” was all he said. “Now it is my turn.”
-The voice was flat and indifferent, but he could not conceal his disgust of what had passed, nor his dread of what was to come. Why, I thought angrily once more as I looked at him, why did he exaggerate things like this? Even a drowning man can sink three times, and still cheat the water. What cared I?﻿—the night was nearly over. We should have won release. Why consider it so deeply? But even while I pleaded with him to let me finish the wretched business﻿—every savour of adventure and daring and romance gone from it now﻿—I was conscious of the trussed-up monstrosity that confronted him. He could not endure even a glance at my painted face. I stepped back from him with a hidden grimace. Past even praying for, then. So be it.
-I heard the nimble stepping of the pony’s hoofs on the worn turf. A sullen malice smouldered in its reddish, luminous eyes. When I clutched at its bridle it jerked back its sensitive head as if teased with a gadfly. The gipsy daubed vermilion on my friend’s sallow cheeks. She shook out the tarnished finery she had brought with her and hung it round the stooping shoulders. She plastered down his black hair above his eyes, and thrust a riding-whip into his hand.
-“There, my fine pretty gentleman,” she smirked at him. “King of the Carrots! I lay even your own mammie wouldn’t know you now, not even if you tried it straddle-legs. Tug at the knot, lovey; it’s fast, but it won’t strangle you. As for you, you﻿—!” she suddenly flamed at me, “all very fly and cunning, but if I’d had the fixing of it, you wouldn’t have diddled me: not you. I know *your* shop. Slick off double quick, I warn you, or you’ll have the mob at your heels. Now then, master!”
-She grasped at the bridle, slapped the tooth-bared sensitive muzzle with her hand. I drew back, cowed and speechless. The sour thought died in my mind﻿—Better, perhaps, if we had missed each other on the road. The pony jerked and snatched back its head.
----
-He was gone, and now I was quite alone. What was there to fear? Only his contempt, his loathing of this last humiliation? But that, too, would soon be nothing but a memory. As always, the present would glide into the past. Yet a dreadful foreboding daunted me. Coarse canvas, walls and roof, table, beaten grass, my very hands and clothes had become menacing and unreal.
-
-===Chinese===
-
-「那么，那一场完了，」他只说了这一句。「现在轮到我。」
-嗓音平直而冷淡，可他掩不住对方才种种的憎恶，也掩不住对将临之事的恐惧。为什么，我望着他又一次恼火地想，为什么他把事情夸张成这样？就连溺水的人也能沉三次，还能骗过水。我管它呢？——夜快完了。我们就要赢得解脱了。何必想得这么深？可就在我恳求他让我把这桩倒霉的营生做完的时候——那里面冒险、胆气与传奇的滋味如今已荡然无存——我也意识到，同他面对面的，是怎样一副捆扎起来的怪物。连看一眼我这张涂画的脸，他都受不住。我藏着个鬼脸，从他身边退开。连求也不必求了。那就这样吧。
-我听见矮马的蹄子踏上磨损的草皮，步子轻捷。它那双泛红的亮眼里闷烧着愠怒的恶意。我去抓它的笼头，它猛地甩回那敏感的头，仿佛被牛虻揽扰。吉普赛女人往我朋友蜡黄的脸上涂抹朱红。她抖开带来的那身黯旧的行头，披上他佝偻的双肩。她把他眼睛上面的黑发抹平，把一根马鞭塞进他手里。
-「瞧，我的漂亮阔少爷，」她朝他假笑。「胡萝卜王！我看这会儿连你亲妈也认不得你啦，任你叉开腿装也没用。拽拽那个结儿，宝贝；打得紧，可勒不死你。至于你，你——！」她忽然冲我发起火来，「鬼精鬼灵的，可要是由我来安排，你甭想蒙我：你甭想。*你*那家铺子我清楚。麻利点儿赶紧开溜，我警告你，不然暴民要追你的脚后跟了。来吧，爷！」
-她抓住笼头，一巴掌拍在那號着牙的敏感口鼻上。我畏缩后退，噤若寒蝉。心里那股酸涩的念头死掉了——兴许，路上彼此错过反倒好。矮马一颠，又猛地夺回了头。
----
-他走了，如今我孤身一人。还有什么可怕的呢？无非是他的轻蔑，他对这最后一桩羞辱的憎厌？可那也很快将不过是一段记忆。一如既往，现在自会滑成过去。然而一种可怕的预感使我胆寒。粗帆布，四壁与顶棚，桌子，踩塌的草，连我自己的手和衣裳，都变得凶险而不真实。
-
-===Original===
-
-The lamp hissed and bubbled as if at any moment it would burst asunder. Alone, afraid, ashamed, in the foulness of the tent, I looked around me in the silence; and beyond, above﻿—the Universe of night and space. All my life but the feeble rustlings of a mouse in straw.
-As I stripped off my miserable gewgaws I discovered myself talking into my solitude; weeping, beseeching, though eyes were dry and tongue silent. I scoured away the chalk and paint: and cleansed as far as possible my travel-stained clothes. From my bit of looking-glass a scared and shining face looked out. “Oh, my dear,” I whispered, but not to its reflection, “it is as clean now and forever as I can make it.” I tied up my bundle.
-It was impossible to cheat away the moments any longer. I sat down and listened. A distant roar of welcome, like that of a wave breaking over a wreck, had been borne across as the band broke into its welcoming tune. I saw the ring, its tall, lank-cheeked “master” in his white shirt and coattails, the lights, the sidling, squalling clown, and the slim, exquisite creature with its ungainly rider ambling on and on. Where sat Fanny amidst that rabble? What were her thoughts? Was Mrs. Monnerie already yawning over the low, beggarly scene? A few minutes now. I began to count. A scream, human or animal, rose faint and awful in the distance, and died away.
-I climbed down the ladder and looked out of the tent. Far-spread the fields and wooded hills lay, as if in a swoon beneath the blazing moonlight. The scattered lamps on the slope shone dim as glowworms. Only a few figures loitered in the gleam of the sideshows, and so engrossed and still sat the watching multitude beneath the enormous mushroom of the tent, so thinly floated out its strains of music, that the hollow clucking of the stream over its pebbles beneath the wan-stoned bridge was audible. A few isolated stars glittered faintly in the heights of the sky. What was happening now? Why did he not hasten? I was ready: my life prepared. I could bear no more waiting. A whip cracked. The music ceased: silence. One moment now.
-Again the whip cracked. And then, as if at a signal, a vast, protracted, unanimous bawl poured up into space, a spout of sound, like a gigantic, invisible flower. “That wasn’t applause. But, you know, that wasn’t applause,” I heard myself muttering.
-
-===Chinese===
-
-油灯嘶嘶地冒着泡，仿佛随时要炸裂开来。孤单，害怕，羞惭，置身于帐篷的污浊里，我在寂静中环顾四周；而更远处、更高处——是夜与空间的宇宙。我这一生，不过是稻草里一只老鼠的窸窣。
-剥下那一身可怜的花哨玩意儿时，我发现自己在对着孤寂说话；哭泣着，哀告着，尽管眼睛是干的，舌头是哑的。我把白垩和油彩擦刮干净：又把风尘仆仆的衣裳尽量收拾了。小镜子里探出一张惊惶而光洁的脸。「哦，亲爱的，」我轻声说，却不是说给镜中人，「如今它已经干净了，而且永远干净，尽我所能了。」我把包襁系好。
-再也没法把此刻搪塞过去了。我坐下细听。乐队奏起迎客的曲子时，远处传来一阵欢迎的吼声，像浪头砸上失事船。我看见那圆场：瘦长脸颊的「班主」穿着白衬衫和燕尾服，灯彩，侧身挪步、哇哇怪叫的小丑，还有那匹纤秀俊美的小兽驮着笨拙的骑手，一圈一圈地溜着蹄。范妮坐在那群乌合之众中间的哪儿？她想些什么？莫纳里太太是否已对着这低贱寒酸的场面打起呵欠？就剩几分钟了。我开始数数。一声尖叫，分不清是人还是兽，在远处微弱而可怕地升起，又消逝。
-我爬下梯凳，朝帐篷外张望。田帲和树木葱茏的山丘远远铺展，仿佛在炽亮的月光下晕了过去。坡上零星的灯火暗得像萤火虫。只有几个人影还在杂耍棚的光亮边闲荡；帐幕那朵巨菌底下，围观的众人坐得那样出神、那样安静，音乐那样轻薄地飘散出来，以致灰白石桥下溪水漫过卵石的空洞的淙淙声都听得见。高天上几颗孤星幽幽闪烁。此刻进行到哪儿了？他为什么还不快点？我已就绪：一生都收拾停当。再等不下去了。鞭子一响。乐声止了：寂静。就是此刻了。
-鞭子又是一响。随即，仿佛一声令下，一片浩大的、绵延的、万众齐发的吼啸灌入夜空，一柱声音的喷泉，像一朵巨大而无形的花。「那不是喝彩。可是你知道，那不是喝彩，」我听见自己喃喃。
-
-===Original===
-
-There can be no mistaking the sound of human mockery. There can be no mistaking that brutal wrench at the heart, under one’s very ribs. I leapt round where I stood, in a kind of giddiness.
-The shout died away. An indiscriminate clamour broke out﻿—clapping of hands, beating of feet, whistling, hootings, booings, catcalls, and these all but drowned by cymbal, drum, trombone: “Goodbye, Sweetheart, Goodbye.” It was over. Unlike Mrs. Monnerie, the mob was imperfectly satisfied. But all was well. The elephant, massive, imperturbable﻿—the sagacious elephant with the hurdy-gurdy, must now be swinging into the ring.
-I ran out over the trampled grass to meet the approaching group﻿—showman, gipsy, trembling, sweating pony. Its rider stooped forward on the saddle, clutching its pommel, as if afraid of falling. He pushed himself off, lurched unsteadily, lifted and let fall his arm in an attempt to stroke the milk-white snapping muzzle. The strings of his cloak were already broken. He edged from beneath it, and with his left hand clumsily brushed the dust and damp from his face.
-“He hadn’t quite the knack of it,” the showman was explaining. “Stirrup a morsel too short, maybe. All the strength, lady, and the ginger, by God, but not the knack, you understand. And we offered him a quieter little animal too. But what I say is, a bargain’s a bargain, that’s what I say. A bit dazed-like, sir, eh? My, you did come a cropper.”
-“Sst! are you hurt?” I whispered.
-The head shook; his moon-washed face smiled at me.
-“Come now, come *now*,” I implored him, tugging at his arm, “before the crowd.﻿ ﻿…”
-He recoiled as if my touch had scalded him.
-“We go﻿—” I turned to the showman.
-Hands thrust under his leathern belt, he looked fixedly at me, and then at the woman. Her eyes glittered glassily back at him.
-“That’s it. The young lady knows best. He’s twisted his shoulder, lady; wrenched it; more weight than size, as you might say. She’ll know where to make her friend comfortable. Trust the ladies. Never you be afraid of that. Now, then, Mary, fetch up the gentleman’s cart.”
-The woman, with one wolfish glance into his face, obeyed.
-“There, sir! Is that easier? Push the rags in there behind his back. It’ll save the jolts. Lord love you, I wouldn’t split on the pair of you, not me. I know the old, old story. There, that’s it! Now, then, your ladyship. No more weight in the hand than a mushroom!
-
-===Chinese===
-
-人类嘲弄的声音是不会听错的。那一下残忍的拧绞，就在心口、在肋骨底下，也是不会错认的。我在原地打着旋跳了起来，一阵晕眩。
-吼声沉下去了。一阵不分青红皂白的喧闹炸开——拍手的，跺脚的，吹哨的，喝倒彩的，嘘的，猫叫的，而这些又几乎全被铙钹、鼓和长号淹没：《再见，爱人，再见》。结束了。同莫纳里太太不一样，这帮乌合之众是不大容易满足的。可一切都好。那头大象——沉稳不可撼动的——那头携着手摇琴的睿智的大象，此刻该摇摇摆摆进场了。
-我跑过践踏过的草地，去迎那走近来的一伙——班主、吉普赛女人、还有那匹发着抖、冒着汗的矮马。骑手俯身伏在鞍上，攥着鞍头，仿佛怕跌下来。他撑身下马，踉跄了几步，抬起手臂又垂下，想抚一抚那乳白的、咬着空气的口鼻，却没够着。斗篷的系带早断了。他从斗篷底下侧身挣出来，用左手笨拙地抹去脸上的尘土和湿汗。
-「他还差着点儿诀窍，」班主正解释着。「马镫兴许短了一丁点儿。力气嘛，太太，还有那股猛劲儿，天知道，就是没诀窍，您明白。我们还备了匹性子稳当点儿的呢。可我这个人讲：买卖就是买卖，我就这话。有点儿发懵是不是，先生，呃？嚯，您可实实在在栽了个跟头。」
-「嘘！伤着没有？」我悄声问。
-他摇摇头；月光洗过的脸朝我微笑。
-「这就走，这就*走*，」我拽着他的手臂恳求，「趁人还没围上来。……」
-他猛地缩回手，仿佛我的触碰烫了他。
-「我们走——」我转向班主。
-班主双手插在皮腰带底下，定定看看我，又看看那女人。她的眼睛朝他亮晶晶地瞪回去。
-「这就对了。还是小姐最明白。他扭了肩膀，太太；拧的；俗话说的，个头不大分量沉。该把朋友安顿在哪儿，她自有数。信太太们没错。这您只管放心。好嘞，玛丽，去把先生的马车牵来。」
-那女人狼也似地朝他脸上扫了一眼，照办了。
-「好，先生！这可松快点？把破布塞到他背后。颠簸能轻些。老天爱您，俺可不会出卖你们俩，俺不干那事儿。这种老掉牙的故事俺见多了。得，这就成了！好，小姐您的。手上轻得跟朵蘑菇似的！
-
-===Original===
-
-All serene, Mary. Home sweet home; that’s the tune, sir, ain’t it? Drive easy now: and off we go.”
-
-===Chinese===
-
-「一路太平，玛丽。家呀甜蜜的家——就是这支曲儿吧，先生，是不是？慢慢赶车：咱们这就走喙。」
-
-### LIII / 五十三
-===Original===
-
-Noiselessly turned the wheels in the grass. We were descending the hill. A jolt, and we were in the road. A hedgerow shut us out from the two shrouded watchers by the tent. The braying music fainted away; and apart from the trotting hoofs and the grinding of the wheels in the dust, the only sound I heard was an occasional lofty crackle in space, as a rocket﻿—our last greeting from the circus﻿—stooping on its fiery course, strewed its coloured stars into the moonlight. Then the rearing hillside shut us out.
-Speechlessly, from the floor of the cart, I watched the stooping figure above me. Ever and again, at any sudden lurch against a stone, he shrank down, then slowly lifted himself, turned his head and smiled.
-“That’s the tune, sir; that’s the tune, sir.” The words aimlessly repeated themselves in my brain, as if bringing me a message I could not grasp or understand. “What was I thinking about?” a voice kept asking me. A strange, sluggish look dwelt in the dilated pupils under the drooping lids when the moonbeams struck in on us from between the branches. His right hand hung loosely down. I clasped it﻿—stone-cold.
-“Listen, tell me,” I entreated, “you fell? I heard them calling, and﻿—and the clapping, what then?” I could speak no louder, but he seemed scarcely able to hear me.
-“My shoulder,” he answered thickly, as if the words came sluggishly and were half-strange to him. “I fell.﻿ ﻿… Nothing: nothing. Only that I love you.”
-The breath sighed itself away. I leaned my cheek against the unanswering hand, and chafed it with mine. Where now? Where now?
-“We must keep awake,” I called beguilingly into the slumbrous face, after a long silence, as if to a child. “Awake!”
-A sigh, as he smiled in answer, shook him from head to foot.
-“You are thirsty? What’s this on your coat? Look, there is a gate. I’ll creep through and get help.” I scrambled up, endeavouring in vain to clutch at the reins.
-But no; his head stirred its No; the left hand still held them fast. “Only﻿ ﻿… wait.”
-*Was* it “wait”﻿—that last faint word? It fell into my mind like a leaf into a torrent, and before I could be sure of it, the sound was gone.
-
-===Chinese===
-
-车轮在草上无声地转。我们正下山。一颠，便上了大路。一道树篱，把帐篷旁那两个裹着罩衣的守望者隔在了我们身后。喧闹的乐声淡去；除了嘚嘚的蹄声和轮子碾尘的磨响，我听见的唯一声响，是空中偶尔一声高高的爆裂——一支焰火，马戏班对我们的最后致意——俯冲下它火红的弹道，把彩色的星子撒进月光。随后，高耸的山坡把我们掩没了。
-我坐在车板上，无声地望着上方那俯身的身影。每逢车轮猛地磕上石头，他便一缩，随即又缓缓直起来，回过头，笑一笑。
-“就是这个调子，先生；就是这个调子，先生。”这几个字在我脑子里无目的地翻来覆去，仿佛捎来一封我抓不住、也读不懂的信。“我在想来着？”一个声音一遍遍问我。月光从枝隙间打进车来时，我看见他低垂的眼睑下，放大的瞳孔里驻着一种奇怪的、迟滞的神情。他的右手松松垂着。我攋住它——冷得像石头。
-“听着，告诉我，”我恳求，“你摔了？我听见他们喊，还——还有鼓掌，然后呢？”我的声音再也高不上去，可他似乎也几乎听不见我。
-“我的肩膀，”他含混地答，字句仿佛来得迟缓，于他自己也半是陌生。“我摔了。……没什么：没什么。只是，我爱你。”
-那口气叹息着自己散了。我把脸颊贴上那只不再回攋的手，用我的手搓着它。如今去哪里？如今去哪里？
-“咱们得醒着，”长长一阵沉默后，我像哄孩子似的，往那张睡意沉沉的脸上轻唤。“醒着！”
-他微笑作答，一声叹息把他从头到脚撆了一遍。
-“你渴吗？你外衣上这是什么？瞧，那儿有道门。俺爬过去求援。”我手忙脚乱地起身，去够缰绳，够不着。
-可不；他的头摆了摆它的“不”；左手仍把缰绳攋得死紧。“只……等等。”
-那*是*“等等”吗——那最后一丝微弱的声音？它落进我心里，像一片叶落进激流，我还没来得及认准，声响已经没了。
-
-===Original===
-
-Instinct, neither his nor mine, guided us on through the winding lanes, up hill and down, along the margin of sleeping wood and light-dappled stream, over a level crossing whose dew-rusted rails gleamed in the moon, then up once more, the retreating hillside hollowly echoing to every clap of hoof against stone. There was no strength or will left in me, only thoughts which in the dark within, between waking and sleeping, seemed like hovering flies to veer and dart﻿—fantasies, fragments of dream, rather than thoughts.
-I realized how sorely he was hurt, yet not then in my stupidity and horror﻿—or is it that I refused to confess it to myself?﻿—that his hurt was mortal. Morning would come soon. I grasped tight the hand in mine. Then help. In this monotony and weariness of mind and body, the passing trees seemed to dance and gesticulate before my eyes. A torturing drowsiness crept over me which in vain, thrusting up my eyelids with my fingers, beating my senseless feet on the floor of the cart, I tried to dispel. Once, I remember, I rose and threw my cape over his shoulder. At last I must have slept.
-For the next thing I became conscious of was that the cart was at a standstill, and that the pony stood cropping the thyme-sweet turf by the wayside. I touched the cold dark hand. “Hush, my dear, we are here!”
-But I expected no answer. The head was sunken between the heavy shoulders; the pallid features were set in an empty stare. There wasn’t a sound in the whole world, far or near. “Oh, but you haven’t said a single word to me!” It was the only speech in my mind﻿—a reproach. It died on my lips; I drew away. What was this?﻿—a dreadful fear plucked at my sleeve, fear of the company I was in, of a solitude never so much as tasted before. I leapt out of the cart, stood up in the dust, and in the creeping light stared about me.
-Every window of the creeper-hung cottage was shrouded, its gate latched. I struggled to climb the fence, to fling a stone through the casement. The moon shone glassily in the cold skies, but daybreak was in the east; I must wait till morning. With eyes fixed on the motionless head I sat down in the grass by the wayside. Ever and again, after solemnly turning to survey me, the pony dragged the cart on a foot or two under the willows, nibbling the dewy grass.
-Roused suddenly from stupor by the howling of a dog, I leapt up. Who called? Where was I?
-
-===Chinese===
-
-一种本能——既非他的，也非我的——引着我们穿行在蜿蜒的小巷里，上坡下坡，沿着沉睡的树林和光影斑驳的溪流边缘，越过一道平交道口——露水锈的铁轨在月下闪光——然后再度上坡，节节后退的山坡，把每一次蹄铁磕石的脆响空空地送回来。我身上再没有力气或意志，只剩念头——在内里的黑暗中，在醒与睡之间，它们像盘旋的苍蝇，忽转忽掠——与其说是念头，不如说是幻影、梦的碎片。
-我明白他伤得有多重，却还没有——在我那愚钝与惊惶里——或者，是我拒绝向自己承认？——明白他的伤是致命的。早晨快来了。我紧紧攋住手里那只手。然后就得救了。在这身心两乏的单调里，掠过的树仿佛在我眼前起舞、比划。一种折磨人的睡意爬上我，我用手指撑起眼皮，用失去知觉的脚在车板上乱蹬，都驱它不走。记得有一次，我站起来，把披肩撞上他的肩头。最后，我一定是睡着了。
-因为我再一有知觉时，车已停住，矮马正立在路旁，啃着百里香清甜的草皮。我碰碰那只又冷又暗的手。“嘘，亲爱的，我们到了！”
-可我并不指望回答。头已沉进厚厚的肩膀之间；苍白的面容凝成一副空茫茫的注视。整个世界，远远近近，没有一点声音。“哦，可你连一句话都还没对我说呀！”我脑子里只剩这一句——一句埋怨。它死在我唇边；我缩了回来。这是什么？——一种骇人的恐惧扯住我的衣袖：怕我身边的这个同伴，怕一种我从未尝过的孤独。我跳下车，立在尘土里，在悄悄爬升的光线中环顾四周。
-那座爬满藤蔓的村舍，扇扇窗都遮着，门拴着。我挣扎着想爬上篱笆，想丢块石头进窗。冷天里月亮照得像玻璃，东方却已有破晓；我只好等到天亮。我坐在路旁草里，眼睛定在那颗一动不动的头上。矮马隔一阵便庄严地回头审视我一回，再把车拖上一两英尺，到柳荫下啃沾露的草。
-一声狗嗥把我从木然里骤然惊醒，我跳起来。谁在叫？我在哪里？
-
-===Original===
-
-What had I forgotten? In renewed and dreadful recognition I looked vacantly around me. A strangeness had come. His company was mine no longer.
-Dawn brightened. The voice of a thrush pealed out of the orchard beyond the stone wall﻿—wild and sweet as in Spring. I crouched on the ground, elbows on knees, and now kept steady watch upon those night-hung upper windows. At last a curtain was drawn aside. An invisible face within must have looked down upon us in the lane. The casement was unlatched and thrust open, and a grey, tousled head pushed out as if in alarm into the keen morning. At sight of it a violent hiccuping seized me, so that when an old woman appeared at her door and hobbled out to the cart, I could not make myself understood. Her sleep-bleared, faded eyes surveyed me with horror and suspicion﻿—as if in my smallness there I looked scarcely human. She shook her crooked fingers at me, to scare me off; then stooping, put her head into the cart. I cried out, and ran﻿—
-
-===Chinese===
-
-我忘了什么？在重新袭来的、骇人的领悟里，我茫然四顾。一种陌生降临了。他的陪伴，不再是我的了。
-天色亮开了。石墙那边的果园里，一只歌鸫放声唱起——狂野而甜美，一如春日。我蜷在地上，手肘支膝，目不转睛地守着那几扇还垂着夜幕的楼上窗。终于，一幅窗帘拉开了。屋里一张看不见的脸，必定正俯视着巷中的我们。窗闩一响，窗扇推开，一颗灰白蓬乱的脑袋探出来，仿佛惊惶地扎进凛冽的清晨。一看见它，一阵剧烈的打嗝攋住了我，以致当一位老妇人出现在门口、蹒跚着朝大车走来时，我说的话她一个字也听不懂。她那睡眼惺忪、褪了色的眼睛惊惧而狐疑地打量我——仿佛我这般小地立在彼处，几乎不似人形。她朝我晃着弯曲的手指，要吓走我；随后弯下腰，把头探进车里。我大叫一声，跑了——
-
-### LIV / 五十四
-===Original===
-
-The sun had burned for some hours in the heavens, when bleeding with thorns and on fire with nettles and stinking mayweed, I dragged myself out of the undergrowth into a low-lying corner of the desolate garden. Near by lay a pool of water under an old ruinous wall, swept by the foliage of an ash. On a flat, shelving stone at its brink I knelt down, bathed my face, and drank.
-All that day I spent in the neighbourhood of the water, overhung with the colourless trumpets of convolvulus. Occasionally I edged on, but only to keep pace with the sunbeams, for I was deathly cold, and as soon as shadow drew over me, fits of shivering returned. For some hours I slept, but so shallowly that I heard my own voice gabbling in dreams.
-When I awoke, the western sky was an ocean of saffron and gold. Amidst its haze, stood up the distant clustered chimneys of Wanderslore: and I realized I must be in an outlying hollow of the park﻿—farthest from Beechwood Hill. I sat up, bound back my hair, and, bathing my swollen feet in the dark, ice-cold water, I watched the splendour fade.
-While there was still light in the sky I set out for the cottage again, but soon found myself in such distress amongst the tangled weeds and grasses, which at every movement flung their stifling dust and seeds and pollen over me, that I was compelled to give up the attempt. With senseless tears dropping down my cheeks, I returned to the pool, and made my bed in the withered bracken.
-So passed the next days. When once more the cloudless heat of the sun had diminished, I made another attempt to press back by the way I had come, if only to look up at those windows again. But I was dazed and exhausted; lost my way; and, keeping watch until daybreak, I returned again to the pool. Sitting there, I tried to control my misery and be calm. “Wait, wait; I am coming,” was my one inarticulate thought. Surely that other solitude must be the easier to bear. But it was in vain. He was dead; and I had killed him﻿—pride, vanity, greed, obstinacy, lovelessness. Every flower and fading leaf bore witness against me.
-Now and again I quenched my thirst and rambled off a little way in search of a few fallen hazel nuts and blackberries, and attempted to ease the pain and distress I was in. But I knew in my heart that a few such days must see the last of me, and I had no other desire. Evening came with its faint stars.
-
-===Chinese===
-
-日头在天上已烧了几个钟头，我带着荆棘划破的伤口、被荨麻和臭甘菊烧灼着，从灌木丛里拖出自己，爬进荒园一角低洼的所在。近旁一堵残墙下卧着一泓池水，白蜡树的枝叶在上面拂扫。我在水边一块平斜的石上跪下，洗了脸，喝了水。
-那一整天，我都守在水边，头顶悬着旋花无色的喇叭。偶尔我挪动一下，也只为跟上阳光的脚步——因为我冷得要死，影子一罩上我，阵阵寒颤便卷土重来。我睡了几个钟头，却睡得极浅，浅得听见自己的声音在梦里咭咭呱呱。
-醒来时，西天是一片藏红与黄金的海洋。雾霭之中，耸着旺德斯洛远处成簇的烟囱：我明白了，我必是身在园子最偏的一处洼地里——离山毛榉林山最远的一隅。我坐起身，绾起头发，把肿胀的双足浸进幽暗冰凉的水里，望着那片壮丽褪尽。
-趁天上还有光，我又向那村舍进发，可很快就陷入缠结的野草荒榛之间，苦不堪言——每动一步，它们便把呛人的尘土、草籽和花粉劈头盖脸掷来——只得罢手。麻木的泪珠滚下面颊，我回到池边，在枯蕨里铺了我的床。
-接下来的几天就这样过去。待无云的骄阳再度敛威，我又试图沿来路折返，哪怕只求再仰头望一眼那些窗。可我神思恍惚，气力耗竭；迷了路；提心吊胆挨到天明，又回到池边。坐在那里，我竭力按住悲惨，装出平静。“等着，等着；我就来了，”是我唯一一句不成声的念头。那种别样的孤寂，想必总要好受些。可全是徒然。他死了；是我杀了他——骄傲、虚荣、贪心、执拗、无爱。每一朵花、每一片凋叶，都出言指证我。
-我不时解解渴，蹒跚着走开一小段，寻几颗落地的榛子和黑莓，想缓一缓周身的痛楚与窘迫。可我心里明白，这样的日子再来几天，便要送走我最后的一口气，而我别无所愿。黄昏携着疏星来了。
-
-===Original===
-
-My mind at last seemed to empty itself of thought; and until dark fell, a self sat at the windows of my eyes gazing heedlessly out over that peace and beauty without consciousness even of grief and despair. Nocturnal creatures began to stir in weed and thicket; a thin mist to rise. For a while I kept watch until sense left me, and I slept.
-A waning misshapen moon hung over the garden when I awoke, my mind still, clear, empty. So empty that I might but just have reentered the world after the lapse of ages. In this silvery hush of night, winged shapes were wheeling around and above me, piercing the air with mad, strident cries. With sight strangely sharpened and powerful, I gazed tranquilly up, and supposed for a while these birds were swallows. Idly I watched them, scarcely conscious whether they were real or creatures of the imagination.
-Darting, swooping in the mild blaze of the moonlight, with gaping beaks and whirring wings, they swept, wavered, tumbled above their motionless pastures; ghostly-fluttering, feathery-plumed moths their prey. At last, a continuous churring, like the noise of a rattle, near at hand, betrayed them. I lay in my solitude in the midst of a whirling flock of nightjars, few in number, but beside themselves with joy, on the eve of their autumnal flight.
-I can only grope my way now through vague and baffling memories. Maybe it was the frenzied excitement of these madly happy birds that shed itself into my defenceless mind, after rousing me into the night I knew too well. With full, vigilant eyes I am standing again a few paces from the brink of the pool, looking up into a moonlit bush of deadly nightshade, its noxious flowering over, and hung with its black, gleaming, cherry-like fruit. I cannot recall having ever given a thought to this poisonous plant in Wanderslore during my waking hours, though in my old happy reconnoitrings of the garden I had sometimes chanced on the coral-red clusters of the woody nightshade﻿—the bittersweet, and had afterwards seen it in blossom.
-It may be that only a part of my mind was fully awake, while the rest dreamed on.
-
-===Chinese===
-
-我的心终于仿佛把念头倒空了；天黑之前，一个“我”坐在眼睛的窗后，浑然不觉悲、不觉绝望，茫茫然望着那片安宁与美。夜行的生灵开始在草莽与棘丛里骚动；薄雾升起。我守望了一阵，直到知觉离我而去，睡去。
-再醒来时，一弯残缺畸形的月悬在园子上空，我的心静止、清朗、空空。空得仿佛历经万古，我才重新入世。夜的银色静谧里，有翼的影子绕着我、在我头顶盘旋，以疯狂、尖锐的鸣声刺破空气。我的视力出奇地锐利有力，平静地仰望上去，有一阵还当那些鸟是燕子。我懒懒望着它们，几乎分不清它们是真是心中的造物。
-它们在月光温润的光焰里疾掠、俯冲，张着喙，振翅嗡嗡，在纹丝不动的牧场上空扫荡、摇曳、翻滚；猎物是那些幽灵般扑闪、羽状翅的蛾子。终于，近旁一阵连续的“轧轧”声，像响板般的聒噪，出卖了它们。我躺在孤独里，身处一群回旋飞舞的夜鹰之中——为数不多，却欢喜得忘乎所以——正当它们秋徙前夜。
-如今我只能凭着模糊难解的记忆摸索前行。也许是这些狂喜之鸟的癫狂兴奋，把我唤醒进那个我太熟悉的夜之后，又倾洒进我不设防的心。我又站在离池岸几步远的地方，睁着圆圆的、警醒的眼，仰望月光下一丛颠茄——有毒的花期已过，枝头垂着黑亮、樱桃似的浆果。我不记得清醒时可曾留意过旺德斯洛里的这种毒物，虽说在旧日快活的园中踏勘里，我偶尔撞见过欧白英珊瑚红的果串——那“苦甜藤”——后来也见过它开花。
-也许，我的心只有一角全然醒着，其余部分还在梦。
-
-===Original===
-
-Yet, as I strive to return in imagination to that solitary hour, I am certain that a complete realization was mine of the power distilled into those alluring light-glossed berries; and, slave of my drowsy senses, I fixed gaze and appetite on them as though, from childhood up, they had been my one greed and desire. Even then, as if for proof that they were real, my eyes wandered; recognized, low in the west, glaring Altair amid the faint outspread wings of Aquila; pondered on the spark-like radiance struck out by the moonbeams from the fragments of tile that protruded here and there from the crumbling wall beyond the pool; and softly returned once more to the evil bush.
-Then, for an instant, I fancied that out of the nearer shadows a half-seen form had stolen up close behind me, and was watching me. Fancy or not, it caused me no fear. I turned about where I stood, and from this gentle eminence scanned the immense autumnal garden with its coursing night-birds and distant motionless woods. No; I was alone; by myself; conscious only of an unfathomable quiet; and I stooped and took up one of the ripe fruits that had fallen to the ground. “Ah, ah!” called a faraway voice within me. “Ah, ah! What are you at now?”﻿—a voice like none I had ever heard in the world until that moment. Yet I raised the fruit to my lips.
-Its bitter juices jetted out upon cheek, mouth, and tongue, forever staining me with their dye. Their very rancour shocked my body wide awake. Struck suddenly through with frightful cold and terror, I flung the vile thing down, and scoured my mouth with the draggled hem of my skirt. “Oh God! oh God!” I cried; then turned, ran a few steps, tripped, turned back and cast myself down, crushing my eyes with my hands; and in helpless confusion began to pray.
-Minutes, hours, passed﻿—I know not. But at last, with throat parched and swollen, and hands and cheeks and scalp throbbing with an unnatural heat, I raised my eyes. Two moons were in the sky, hideously revolving amid interwoven arcs of coloured light, and running backward and forward. I called out in the silence. A gigantic nightjar swirled on me, plucking at my hair. A maddening vertigo seized me. I went stumbling and staggering down to my stone and drenched head and breast in the flashing black and silver water.
-It was a momentary refreshment, and in its influence memory began droning of the past.
-
-===Chinese===
-
-然而，当我竭力在想象中重返那孤独的时刻，我确知：那些光泽诱人的浆果里蒸馏出的力量，我当时是完全明了的；而我，成了昏沉感官的奴隶，把目光和馋欲都钉在它们上头，仿佛自幼年起它们便是我唯一的贪念与渴望。即便那样，像是为了求证它们是真，我的眼睛也曾游移；在西天低处，认出了天鹰座淡淡舒展的双翼间那颗灼灼的河鼓二；端详月光从池那边残墙间处处探出的碎瓦上击出的火花般的光芒；然后又软软地回到那丛恶灌木上。
-随后，有一瞬，我恍惚觉得近处的暗影里溜出一个半明半昧的身影，潜到我背后，正注视我。是真是幻，都吓不着我。我在原地转过身，从这道温缓的高地上扫视无垠的秋园——夜鸟疾飞，远处林木凝然不动。不；我独自一人；只我一个人；只觉出一种无底的寂静；我俯身拾起一颗落在地上的熟果。“啊，啊！”我体内一个遥远的声音唤道。“啊，啊！你这是在做什么？”——那嗓音，此前我在世上从未听过。可我还是把果子举到了唇边。
-苦汁喷射到我的脸颊、口腔和舌上，用它的染料把我永远渍污了。那股烈烈的苦恶，把我周身激得彻底清醒。一阵彻骨的寒与恐怖蓦地穿透我，我把那可憎的东西摔在地上，用湿拖的裙裾猛擦嘴。“哦上帝！哦上帝！”我喊；随即转身，跑了几步，绊倒，又折回来扑倒在地，双手死死压住眼睛；在无措的慌乱里开始祷告。
-几分钟，几小时，过去了——我不知多久。终于，喉咙干肿，手、颊和头皮随着一股不自然的热突突跳着，我抬起了眼。天上有两轮月亮，在交织的彩色光弧间可怖地旋转，忽前忽后。我在寂静里喊出声。一只巨大的夜鹰朝我盘旋扑来，扯我的头发。一阵令人发狂的眩晕攋住我。我跌跌撞撞挪到我的石头上，把头和胸口浸进黑银闪烁的水里。
-那只是一晌的清凉；在它的余荫里，记忆开始嗡嗡地低诉往昔。
-
-===Original===
-
-Confused abhorrent images mocked my helpless dreamings. There was a place﻿—beyond﻿—out of these shadows, unattainable. A piercing, vindictive voice was calling me. No hope now. I was damned. In senseless hallucination I began systematically, laboriously, a frenzied search. Leaf, pebble, crawling night-creature﻿—with slow, animal-like care, I turned them over one by one, seeking and seeking.
-
-===Chinese===
-
-混乱而可憎的影像，嘲弄我无助的梦。有一个地方——在彼岸——在这些暗影之外，不可企及。一个尖利的、挟怨的声音在唤我。如今没有指望了。我遭了天罚。在失去知觉的幻觉里，我开始了一场有条不紊、艰苦卓绝、疯狂至极的搜寻。叶片、卵石、爬行的夜虫——我用动物般迟缓的细心，把它们一一翻过来，寻啊，寻啊。
-
-## London / 伦敦
-===Original===
-
-
-
-===Chinese===
-
-（伦敦）
-
-### LV / 五十五
-===Original===
-
-And yet again I pause﻿—long after these last words were written﻿—to look back across the intervening years at that young woman. What, indeed, was her insane mind seeking: what assurance, reconciliation? I know not, but there she herself was found, nails worn to the quick, feet shoeless, a hunted anatomy. Her fret and fever were to pass away; but what has all this experience done for me?﻿—that wildest, happiest, cruellest, dearest, blackest twelvemonth of my life? One more unanswerable question. But, thank God, I live on; have even finished the task I set myself; and in spite of fits and moods of depression, distaste, and weariness, have been happy in it. Even when most contemptuous and ashamed of myself, I have still found comfort in the belief that truth is a wholesome medicine, though in essence it be humanly unattainable. And my work has taught me this too﻿—not to fret so foolishly as once I did, at being small and insignificant in body; to fear a great deal more remaining pygmy-minded, and pygmy-spirited. I used to try to set myself against the World﻿—but no need to enter further into that. We *cannot* see ourselves as others see us, but that is no excuse for not wearing spectacles; and even up here, in my peaceful lonely old Stonecote, I must beware of a mind swept and garnished. Moreover my hour must come again: and his.
-That being so, of this I am certain; that it will be impossible to free myself, to escape from this world, unless in peace and amity I can take every shred of it, every friend and every enemy, all that these eyes have seen, these senses discovered with me. I *know* that. And perhaps for that very reason, in spite of the loving gratitude that overcomes me at the thought of what my existence might have been, I sometimes dread the ease and quiet and seclusion in which I live. And this tale itself? As Mrs. Monnerie had said, what is it but once more to have drifted into being on show again﻿—in a book? That is so; and so I must leave it, hoping against hope that one friend at any rate will consent in his love and wisdom to take me seriously, and to remember me, not with scorn or even with pity, but as if, life for life, we had shared the world on equal terms.
-M.
-
-===Chinese===
-
-而这些字写就许久之后，我又一次停笔——回望隔在中间的那些年，望向那个年轻女子。她那颗疯狂的头脑，究竟在寻找什么：什么担保，什么和解？我不知道。可她自己，就在那里被人寻见：指甲磨秃见肉，双脚无鞋，一副被追猎的骸骨。她的焦灼与热病终将过去；可这一番经历，又为我留下了什么？——我那一生中最狂放、最幸福、最残酷、最亲爱、最黑暗的十二个月？又一个无从作答的问题。但感谢上帝，我还活着；甚至完成了我自己定下的功课；纵有阵阵的消沉、厌倦与疲怠，我在其中仍是幸福的。哪怕最鄙夷自己、最羞惭的时候，我也仍能从这一信念里得安慰：真相是一剂良药，尽管它本质上非人力所能企及。这份功课还教会我——不再像我从前那样，为身体的细小卑微愚魯地焦心；倒是更怕心智侏儒、性灵侏儒得多。我从前总想同这世界对着干——那就不必多说了。我们*不可能*像旁人看我们那样看见自己，可这并不是不戴眼镜的借口；况且哪怕在这高处的、我安宁孤寂的老斯通科特，我也得提防一颗打扫得空空荡荡、装点得体体面面的心。何况，我的时辰必会再来：他的也是。
-既然如此，这一点我便确信：若不能在平和与亲睦中携上这世界的一丝一缕——每一位朋友、每一位仇敌、这双眼睛见过的一切、这些感官同我一道发现的一切——我便不可能脱身，不可能逃离这个世界。这我*知道*。也许正因如此，一想到我的存在本可能何等模样，感激与爱便涌上心头；可有时，我又惧怕我此刻所享的安闲、静谧与幽居。而这一篇故事呢？正如莫纳里太太所说：它算什么，不过是又一次漂流到被观看的境地——在一本书里？确是如此；那我就这样把它留下，怀着无望之望：至少还有一位朋友，肯以他的爱与智慧把我当真，肯记起我——不带轻蔑，甚至也不带怜悯，而是仿佛，生命对生命，我们曾以平等的身分共享过这个世界。
-M.
-
-## Lyme Regis / 莱姆里杰斯
-===Original===
-
-
-
-===Chinese===
-
-（莱姆里杰斯）
-
-## Lyndsey / 琳德赛
-===Original===
-
-
-
-===Chinese===
-
-（琳德赛）
-
-## Monks’ House / 僧侣宅
-===Original===
-
-
-
-===Chinese===
-
-僧侣宅
 
 ### V / V
 ===Original===
@@ -1673,6 +898,15 @@ I held up his biscuit in my hand, laughing and nodding. The whistle knelled, our
 “哦，妈妈，妈妈，我*求求*您了，”他站在月台上，隔着昏暗的长方车窗最后望我一眼，仰头朝她喊，“求求您，求求您，我要她归我；我要她归我嘛！”
 我举起他那块饼干，笑着朝他点头。汽笛一声丧钟，我们窄窄的匣子缓缓驶出车站。他像碎了心似的，最后望我一眼，赌气甩开母亲的手。他永远失去了我；而波莉和我，又单独在一起了。
 
+## Beechwood / 山毛榉林宅
+===Original===
+
+
+
+===Chinese===
+
+山毛榉林宅
+
 ### VIII / VIII
 ===Original===
 
@@ -1748,14 +982,124 @@ But how to arrange them there in a room already over-occupied?
 
 可是，屋子早已挤得满满当当，这些宝贝又该如何安顿呢？
 
-## Wanderslore / 旺德斯洛
+### IX / 九
 ===Original===
 
-
+A carpenter of the name of Bates was called in, so distant a relative of Mrs. Bowater’s apparently that she never by nod, word, or look acknowledged the bond. Mr. Bates held my landlady in almost speechless respect. “A woman in a thousand,” he repeatedly assured me, when we were grown a little accustomed to one another; “a woman in *ten* thousand. And if things hadn’t been what they was, you may understand, they might have turned out different. Ah, miss, there’s one looking down on us could tell a tale.” I looked up past his oblong head at the ceiling, but only a few flies were angling round the chandelier.
+Mrs. Bowater’s compliments were less indirect. “That *Bates*,” she would say, surveying his day’s handiwork after he was gone, “is all thumbs.”
+He was certainly rather snail-like in his movements, and spent most of his time slowly rubbing his hands on the stiff apron that encased him. But I minded his thumbs far less than his gluepot.
+Many years have passed, yet at the very whisper of his name, that inexpressible odour clouds up into my nose. It now occurs to me for the first time that he never sent in his bill. Either his memory failed him, or he carpentered for love. Level with the wide table in the window recess, strewn over with my small Persian mats, whereon I sat, sewed, read, and took my meals, Mr. Bates constructed a broad shelf, curtained off on three sides from the rest of the room. On this wooden stage stood my four-poster, wardrobe, and other belongings. It was my bedchamber. From table to floor he made a staircase, so that I could easily descend and roam the room at large. The latter would have been more commodious if I could have persuaded Mrs. Bowater to empty it a little. If I had *kept on* looking at the things in it I am sure I should have gone mad. Even tact was unavailing. If only there had been the merest tinge of a Cromwell in my character, the baubles that would have been removed!
+There were two simpering plaster figures﻿—a Shepherd and Shepherdess﻿—nearly half my height on the chimneypiece, whom I particularly detested; also an enlarged photograph in a discoloured frame on the wall﻿—that of a thick-necked, formidable man, with a bush of whisker on either cheek, and a high, quarrelsome stare. He made me feel intensely self-conscious. It was like a wolf looking all day into a sheepfold.
 
 ===Chinese===
 
-（旺德斯洛）
+请来了一位木匠，名叫贝茨——看样子是鲍沃特太太极远房的亲戚，远到她从不以点头、言语或眼色认这门亲。贝茨先生对我这位房东太太怀着近乎无言的敬意。“千里挑一的女人，”等我们彼此略略相熟之后，他反复向我保证；“万*里*挑一的女人。要是事情不是那样，您懂的，结果兴许就两样了。唉，小姐，有一位正从上头看着咱们，能讲出一段故事呢。”我越过他那长方形的脑袋望向天花板，可只有几只苍蝇绕着枝形吊灯垂钓。
+鲍沃特太太的夸赞可没这么绕。“*那个*贝茨，”她总在他走后检阅他一天的活计时说，“满手都是大拇指。”
+他的动作确实蜗牛一般，大半工夫都在把双手往那裹住他的硬围裙上慢慢蹭。可他的大拇指，远不如他的胶锅叫我介意。
+许多年过去了，可只要有人低声提到他的名字，那股难以名状的气味便云雾般涌进我的鼻子。此刻我头一回想起：他从来没有送账单来。要么是他忘了，要么他做木工是为了爱。与窗凹里那张宽桌齐平——桌上铺满我的小块波斯毯，我在上面坐、缝纫、读书、用饭——贝茨先生造了一方宽阔的搁架，三面垂帘，与房间其余部分隔开。这座木台之上，立着我的四柱床、衣柜和其他家什。这便是我的卧房。他又从桌面到地板做了一道楼梯，好让我轻易下来，在房间里随意游走。这房间若能劝得鲍沃特太太腾空一点，本会宽敞许多。倘若我*一直*望着屋里那些东西，我准会发疯。婉转相商也毫无用处。我的性子里但凡有一星克伦威尔的影子，那些劳什子怕早就搬走多少了！
+壁炉台上有两尊傻笑的石膏像——牧童与牧女——足有我半人高，我尤其厌恶；墙上还有一张装框放大照片，框子已变色——一个粗脖子、煞气逼人的男人，两颊各一丛连鬓胡，目光高傲好斗。他叫我浑身上下不自在。那就像一头狼，整日整日地望进羊圈。
+
+===Original===
+
+So when I had my meals, I invariably turned my back on his portrait.
+I went early to bed. But now that the autumnal dusks were shortening, an hour or two of artificial light was necessary. The flare of the gas dazzled and stupefied me, and gave me a kind of hunted feeling; so Mrs. Bowater procured for me a couple of fine little glass candlesticks. In bed I sometimes burned a wax-light in a saucer, a companionable thing for night-thoughts in a strange place. Often enough I sat through the evening with no other illumination than that of the smouldering coals, so that I could see out of the window. It was an endless source of amusement to withdraw the muslin curtains, gaze out over the darkened fields beyond the roadway, and let my daydreams wander at will.
+At nine o’clock Mrs. Bowater would bring me my supper﻿—some fragments of rusk, or of bread, and milk. My food was her constant anxiety. The difficulty, as she explained, was to supply me with *little* enough to eat﻿—at least of cooked food: “It dries up in the winking of an eye.” So her cat, Henry, fared more sumptuously than ever, though the jealous creature continued to reject all my advances, and as far as possible ignored my existence. “Simple victuals, by all means, miss,” Mrs. Bowater would admit. “But if it don’t enjoy, the inside languishes; and you are not yet of an age that can fall back on skin and bone.”
+The question of food presently introduced that of money. She insisted on reducing her charges to twenty shillings a week. “There’s the lodging, and there’s the board, the last being as you might say all but unmentionable; and honesty the best policy though I have never tried the reverse.” So, in spite of all my protestations, it was agreed. And I thus found myself mistress of a round fifty-eight pounds a year over and above what I paid to Mrs. Bowater. Messrs. Harris, Harris, and Harris were punctual as quarter-day: and so was I. I “*at once*” paid over to my landlady £13 and whatever other sum was needful. The “charity” my godmother had recommended began, and, alas, remained at home. I stowed the rest under lock and key in one of my grandfather’s boxes which I kept under my bed. This was an imprudent habit, perhaps. Mrs. Bowater advocated the Penny Bank. But the thought of my money being so handy and *palpable* reassured me.
+
+===Chinese===
+
+所以每逢用饭，我一律背过身去，不朝他的相片。
+我早早便上床。可如今秋暮日短，总得有一两个钟点人工的光。煤气灯的火光叫我目眩神昏，生出一种被追捕的感觉；于是鲍沃特太太为我置办了一对精致的小玻璃烛台。床上，我有时点一支碟中蜡灯——在陌生地方，它是夜间思绪的好伴。也有许多晚上，我只凭炉中残煤的微光枯坐，好望得见窗外。拉开平纹纱帘，俯瞰路那边暗下来的田野，任白日梦随意游荡——这是永不枯竭的乐趣。
+九点钟，鲍沃特太太给我送晚饭来——几片脆面包干或面包，还有牛奶。我的吃食是她放不下的心事。难处，照她说，在于给我备的吃食要够*小*——熟食尤其如此：“一眨眼就干没了。”于是她的猫亨利吃得比以往更丰美，尽管这善妒的家伙始终拒我于千里之外，还尽量当我不存在。“吃简单的饭食，完全赞成，小姐，”鲍沃特太太也承认。“可它要不痛快，里头就萎靡；您还没到能光靠皮包骨过活的年纪呢。”
+吃食的问题，接着便引出了钱的问题。她坚持把收费减到每周二十先令。“房租是一桩，伙食是一桩；后一桩嘛，可以说几乎提不得嘴；诚实是上策，虽说反过来我没试过。”于是，任凭我怎样抗议，就此说定。这样，付过鲍沃特太太之外，我一年净得整五十八镑，成了这笔钱的女主人。哈里斯、哈里斯与哈里斯律师事务所准时得如同结账日；我也是。我“*即刻*”付给房东太太十三镑，加上任何其他必需的数目。教母嘱咐的“慈善”，就此开了头——唉，也就此止于家中。余下的钱，我锁进外祖父的一只箱子，收在床底下。这习惯或许不谨慎。鲍沃特太太力主存“便士银行”。可一想到我的钱近在手边、*摸得着*，我便安心。
+
+===Original===
+
+I would count it over in my mind, as if it were a means to salvation; and became, in consequence, near and parsimonious.
+Occasionally when she had “business” to transact, Mrs. Bowater would be off to London. There she would purchase for me any little trifle required for the replenishment of my wardrobe. Needing so little, I could afford the finest materials; my sovereign was worth at least sixty shillings. Rather than “fine,” Mrs. Bowater preferred things “good”; and for this “goodness,” I must confess, she sometimes made rather alarming sacrifices of appearance. Still, I was already possessed of a serviceable stock of clothes, and by aid of one of my dear mother’s last presents to me, a shiny Swiss miniature workbox with an inlaid picture of the Lake of Geneva on the lid, I soon became a passable needlewoman.
+I love bright, pure colours, and, my sweeping and dusting and bedmaking over, and my external mourning for my father at an end, a remarkably festive figure would confront me in my cheval glass of an afternoon. The hours I spent in dressing my hair and matching this bit of colour with that. I would talk to myself in the glass, too, for company’s sake, and make believe I was a dozen different characters. I was young. I pined for life and companionship, and having only my own﻿—for Mrs. Bowater was rather a faithful feature of the landscape than a fellow being﻿—I made as much, and as many, of myself as possible.
+Another question that deeply engaged my landlady was my health. She mistrusted open windows, but strongly recommended “air.” What insidious maladies she spied around me! Indeed that September was unusually hot. I sat on my table in the window like a cricket in an oven, sorely missing my high open balcony, the garden, and the stream. Once and again Mrs. Bowater would take me for a little walk after sunset. Discretion to her was much the better part of valour; nor had I quite recovered from my experiences in the train. But such walks﻿—though solitary enough at that hour of the day﻿—were straggly and irksome. Pollie’s arm had been a kind of second nature to me; but Mrs. Bowater, I think, had almost as fastidious a disinclination to carrying me as I have to being carried. I languished for liberty. Being a light sleeper, I would often awake at daybreak and the first call of the birds.
+
+===Chinese===
+
+我会在心里一遍遍点数它，仿佛那是得救的凭据；结果人变得小气、抠索。
+偶尔，鲍沃特太太有“正事”要办，便上伦敦去。在那里替我购置添补衣橱所需的任何小物件。既然需要的这样少，我便用得起最好的料子；我的一镑，抵得上至少六十先令。比起“精致”，鲍沃特太太更爱“结实”；而为这份“结实”，我得承认，她有时在外观上做出相当吓人的牺牲。好在那时我已有一批顶用的衣裳，又亏得亲爱的母亲最后赠我的礼物之一——一只亮闪闪的瑞士袖珍针线盒，盒盖上嵌着日内瓦湖的画——我不久便成了个过得去的针线女。
+我爱鲜亮纯粹的颜色。扫地、掉灰、铺床做完，为父亲的外在服孝期满，一到下午，穿衣镜里便迎面立着一个出奇喜庆的身影。梳头啊，把这一色配那一色啊，一耗便是几个钟头。我还对着镜中的自己说话，聊以作伴，扮作十来个不同的人物。我年轻。我渴求生命与伴侣，而身边只有我自己——鲍沃特太太与其说是个同类，不如说是这片风景里一个忠实的点缀——于是我把自己尽量地多用、多变出许多个来。
+深深牵动我房东太太的另一桩事，是我的健康。她信不过敞开的窗，却力荐“空气”。她在四下里窥见了多少阴险的病症啊！那年九月也确实热得出奇。我坐在窗内桌上，像炉膛里的一只蟋蟀，苦苦想念我那高敞的阳台、园子和溪水。偶尔，日落之后，鲍沃特太太会带我出去散一小会儿步。于她，谨慎远胜于勇；而我也还没从火车上的那番经历缓过来。可那样的散步——虽说是白日里顶清寂的时辰——拖拖沓沓，磨人得很。波莉的手臂于我曾近乎第二天性；而鲍沃特太太，我想，之于抱我，几乎同我之于被抱一样挑剔地不情愿。我渴慕自由到憔悴。觉又轻，天一亮、鸟儿头一声叫，我便常常醒了。
+
+===Original===
+
+Then the hill﻿—which led to Tyddlesdon End and Love (or Loose) Lane﻿—was deserted. Thought of the beyond haunted me like a passion. At a convenient moment I intimated to Mrs. Bowater how secure was the street at this early hour, how fresh the meadows, and how thirsty for independent outings her lodger. “Besides, Mrs. Bowater, I am not a child, and who could see me?”
+After anxious and arduous discussion, Mr. Bates was once more consulted. He wrapped himself in a veritable blanket of reflection, and all but became unconscious before he proposed a most ingenious device. With Mrs. Bowater’s consent, she being her own landlady and amused at the idea, he cut out of one of the lower panels of her parlour door a round-headed opening just of an easy size to suit me. In this aperture he hung a delicious little door that precisely fitted it. So also with the door into the street﻿—to which he added a Brahmah lock. By cementing a small square stone into the corner of each of the steps down from the porch, he eased *that* little difficulty. May Heaven bless Mr. Bates! With his key round my neck, stoop once, stoop twice, a scamper down his steps, and I was free﻿—as completely mistress of my goings-out and of my comings-in as every self-respecting person should be.
+“That’s what my father would have called a good job, Mr. Bates,” said I cordially.
+He looked yearningly at me, as if about to impart a profound secret; but thought better of it. “Well, miss, what I say is, a job’s a *job*; and if it *is* a job, it’s a job that should be made a job *of*.”
+As I dot the *i*’s and cross the *t*’s of this manuscript, I often think﻿—a little ruefully﻿—of Mr. Bates.
+As soon as daybreak was piercing into my region of the sky, and before Mrs. Bowater or the rest of the world was stirring, I would rise, make my candlelit toilet, and hasten out into the forsaken sweet of the morning. If it broke wet or windy, I could turn over and go to sleep again. A few hundred yards up the hill, the road turned off, as I have said, towards Tyddlesdon End and Loose Lane﻿—very stony and steep. On the left, and before the fork, a wicket gate led into the woods and the park of empty Wanderslore. To the verge of these deserted woods made a comfortable walk for me.
+If, as might happen, any other wayfarer was early abroad, I could conceal myself in the tussocks of grass and bushes that bordered the path.
+
+===Chinese===
+
+那时，通向蒂德尔斯登尾和卢斯（又名“爱”）巷的山道，阒无一人。对“外面”的念想，像一种情热缠着我。挑了个合适时机，我向鲍沃特太太暗示：这般清早，街上何等安稳，草场何等清新，她的房客又何等渴望独自出行。“再说，鲍沃特太太，我不是孩子了，谁看得见我呢？”
+经过焦急而艰苦的商议，又去请教了贝茨先生。他把自己裹进一条名副其实的沉思之毯，几近昏厥，方才献上一计，妙不可言。征得鲍沃特太太同意——她自己是房东，又觉得这主意有趣——他从客厅门的下一块门板上，挖出一个圆顶小门洞，大小恰合我从容出入。洞里安上一扇玲珑的小门，严丝合缝。临街的门也照样办理——还加了一把布拉玛锁。门廊下每级台阶的角上，他各嵌进一方小石墩，*那*点小难题也化解了。愿上天赐福贝茨先生！脖子上挂着他的钥匙，一躬身，两躬身，蹬蹬蹬跑下他的台阶，我便自由了——出门回家全凭自己做主，同每个自重的人应得的一样。
+“这就是我父亲会称作‘漂亮活计’的那种活了，贝茨先生。”我由衷地说。
+他热切地望着我，像要吐露一桩深藏的秘密；又觉不妥。“呢，小姐，我常说：活儿就是*活儿*；既然是活儿，就得把活儿*当活儿*干。”
+如今给这部手稿点i添t的时候，我还常常——略带怅然地——想起贝茨先生。
+天光一刺进我那一隅天空，趁鲍沃特太太和世上其余的人还没动静，我便起身，就着烛光梳洗，急急奔进清晨那被人遗弃的甜香里。若是下雨刮风，翻个身再睡就是。上坡几百码，路便岔开，如我所说，一边通向蒂德尔斯登尾和卢斯巷——石多而陡。左手边、岔口之前，有一道小栅门，通向树林和空寂的旺德斯洛园。走到这些荒林的边上，于我是一段舒坦的散步。
+倘若——这也是难免——另有赶早的行人在外，我可以藏进路边丛生的草墩和灌木里。
+
+===Original===
+
+In my thick veil, with my stout green parasol and inconspicuous shawl, I made a queer and surprising figure no doubt. Indeed, from what I have heard, the ill fame of Wanderslore acquired a still more piquant flavour in the town by reports that elf-folk had been descried on its outskirts. But if I sometimes skipped and capered in these early outings, it was for exercise as well as suppressed high spirits. To be prepared, too, for the want of such facilities in the future, I had the foresight to accustom myself to Mrs. Bowater’s steep steps as well as to my cemented-in “Bateses,” as I called them. My only difficulty was to decide whether to practice on them when I was fresh at the outset of my walk, or fatigued at the end of it. Naturally people grow “peculiar” when much alone: self plays with self, and the mimicry fades.
+These little expeditions, of course, had their spice of danger, and it made them the more agreeable. A strange dog might give me a fright. There was an old vixen which once or twice exchanged glances with me at a distance. But with my parasol I was a match for most of the creatures which humanity has left unslaughtered. My sudden appearance might startle or perplex them. But if few were curious, fewer far were unfriendly. Boys I feared most. A hulking booby once stoned me through the grass, but fortunately he was both a coward and a poor marksman. Until winter came, I doubt if a single sunshine morning was wasted. Many a rainy one, too, found me splashing along, though then I must be a careful walker to avoid a sousing.
+The birds renewed their autumn song, the last flowers were blossoming. Concealed by scattered tufts of bracken where an enormous beech forked its roots and cast a golden light from its withering leaves, I would spend many a solitary hour. Above the eastern treetops my Kent stretched into the distance beneath the early skies. Far to my left and a little behind me rose the chimneys of gloomy Wanderslore. Breathing in the gentle air, the dreamer within would stray at will. There I kept the anniversary of my mother’s birthday; twined a wreath for her of ivy-flowers and winter green; and hid it secretly in a forsaken blackbird’s nest in the woods.
+Still I longed for my old home again. Mrs. Bowater’s was a stuffy and meagre little house, and when meals were in preparation, none too sweet to the nose.
+
+===Chinese===
+
+厚面纱、结实的绿阳伞、不显眼的披巾——我这模样，无疑又怪又惊人。真的，据我所闻，旺德斯洛的恶名，在镇上又添了一味更刺激的作料：据说有人望见小精灵出没在它边上。而我清晨出游时偶尔又蹦又跳，一半为锻炼，一半为压抑不住的兴致。也为日后没了这些便利早作打算，我未雨绸缪，练熟了鲍沃特太太那陡台阶，也练熟了我那几方水泥嵌的“贝茨墩”——我这么叫它们。唯一难以决断的是：该在散步开头腿脚新鲜时练，还是收尾疲乏时练。人久独处，自然要变得“古怪”：自己同自己玩，摹拟的功夫也就钝了。
+这些小小的远征，自然带着几分危险的香料，也正因此更惬意。陌生的狗可能吓我一跳。有一只老雌狐，曾一两回与我隔着老远交换过眼色。可凭我这把阳伞，人类尚未赶尽杀绝的兽类，大半不是我的对手。我突然现身，也许会惊得它们发怔。可好奇的少，不友好的更少。我最怕的是男孩。有个傻大个儿曾隔着草丛朝我扔石头，所幸他既怂又准头差。直到冬天来临，我怕没有一个晴朗的早晨被我浪费。许多个雨天，也有我踩着水洼前行的身影——只是那时我得走得小心，免得挨一场浇。
+鸟儿重新唱起秋歌，最后的花儿还在开。一株巨山毛榉分出根来，萎叶洒下金光，我就藏在那散乱的蕨丛里，独自消磨一个个时辰。东方树梢之上，我那肯特，在破晓的天空下铺向远方。极左方、微偏我身后，耸着阴郁的旺德斯洛的烟囱。呼吸着温软的空气，心里的梦游者便随意飘荡。在那里，我给母亲过了生日：用常春藤花和鹿蹄草给她编了一只花环；悄悄藏进林中一个被遗弃的乌鸫巢里。
+我仍旧渴望着我的老家。鲍沃特太太的宅子又闷又窄，做起饭来，鼻子更受不了。
+
+===Original===
+
+Especially low I felt, when a scrawling letter was now and then delivered by the postman from Pollie. Her spelling and grammar intensified my homesickness. Miss Fenne, too, had not forgotten me. I pored over her spidery epistles till my head ached. Why, if I had been so rash and undutiful, was she so uneasy? Even the texts she chose had a parched look. The thought of her spectacling my minute handwriting and examining the proof that I was still a child of wrath, gave my pride a silly qualm. So Mrs. Bowater came to my rescue, and between us we concocted replies to her which, I am afraid, were not more intelligible for a tendency on my landlady’s part to express my sentiments in the third person.
+This little service set her thinking of Sunday and church. She was not, she told me, “what you might call a religious woman,” having been compelled “to keep her head up in the world, and all not being gold that glitters.” She was none the less a regular attendant at St. Peter’s﻿—a church a mile or so away in the valley, whose five bells of a Sabbath evening never failed to recall my thoughts to Lyndsey and to dip me into the waters of melancholy. I loved their mellow clanging in the lap of the wind, yet it was rather doleful to be left alone with my candles, and only Henry sullenly squatting in the passage awaiting his mistress’s return.
+“Not that you need making any *better*, miss,” Mrs. Bowater assured me. “Even a buttercup﻿—or a retriever dog, for that matter﻿—being no fuller than it can hold of what it is, in a manner of speaking. But there’s the next world to be accounted for, and hopes of reunion on another shore, where, so I understand, mere size, body or station, will not be noticeable in the sight of the Lamb. *Not* that I hold with the notion that only the good so-called will be there.”
+This speech, I must confess, made me exceedingly uncomfortable.
+“Wherever I go, Mrs. Bowater,” I replied hastily, “I shall not be happy unless you are there.”
+“D.V.,” said Mrs. Bowater, grimly, “I will.”
+Still, I remained unconverted to St. Peter’s. Why, I hardly know: perhaps it was her reference to its pew rents, or her description of the vicar’s daughters (who were now nursing their father at Tunbridge Wells), or maybe even it was a stare from her husband which I happened at that precise moment to intercept from the wall.
+
+===Chinese===
+
+尤其当邮差偶尔送来波莉一封歪歪扭扭的信时，我情绪便格外低落。她的拼写和文法，把我的乡愁熬得更浓。芬恩小姐也还没忘了我。我埋头细读她那蛛网般的书札，读到头疼。我若是真那样鲁莽、那样不孝，她何以如此不安？连她选的经文，都带着一副干巴巴的枯相。想到她戴上眼镜辨认我细小的字迹、查验我是否仍是“可怒之子”的证据，我的虚荣心便发一阵傻颤。于是鲍沃特太太前来救驾，我们合谋给她回信——只怕也没好懂多少，因为房东太太有个倾向，爱用第三人称表达我的情感。
+这桩小差事，引她想到礼拜日和教堂。她呢，据她告诉我，“不是您所谓笃信的女人”——她这些年“不得不在世上把头抬着，而发亮的也未必都是金子”。话虽如此，圣彼得教堂——谷中一英里开外的一座教堂——她照去不误；每逢安息日黄昏，那五口钟从不曾忘记把我的心思唤回琳德赛，把我浸进忧郁的水里。我爱它们在风的怀抱里醇厚的鸣响，可独守着我的蜡烛、只有亨利阴沉沉蹲在过道里等女主人回来，终究凄凉了些。
+“倒不是说您还需要变*好*些，小姐，”鲍沃特太太向我保证。“就说毛茛花吧——或者寻回犬，一回事——它是什么，就把它是什么装得满满的，可以说再装不下了。可来世总得有个交代，还盼着彼岸重逢；据我理解，到了羔羊眼前，尺寸啦、身体啦、身份啦，一概显不出来。*不过*我可不同意那套说法，好像只有所谓的善人才到得了那儿。”
+这篇话，我必须承认，叫我极其不自在。
+“无论我去哪儿，鲍沃特太太，”我急忙答道，“您不在，我就不快活。”
+“上帝保佑，”鲍沃特太太斩钉截铁，“我一定到。”
+但我终究没皈依圣彼得教堂。为什么，我自己也难说：也许因为她提到那儿的座位租金，也许因为她描摹牧师家那几位千金（眼下正在坦布里奇韦尔斯侍奉父亲），又或者，竟是因为她丈夫——恰在那一瞬，我从墙上撞见了他的瞪视。
+
+===Original===
+
+Possibly if I myself had taken a “sitting,” this aura of formality would have faded away. Mrs. Bowater was a little reassured, however, to hear that my father and mother, in spite of Miss Fenne, had seldom taken me to church. They had concluded that my absence was best both for me and for the congregation. And I told her of our little evening services in the drawing-room, with Mrs. Ballard, the parlourmaid, Pollie, and the Boy on the sofa, just as it happened to be their respective “Sundays in.”
+This set her mind at rest. Turn and turn about, on one Sunday evening she went to St. Peter’s and brought back with her the text and crucial fragments of Mr. Crimble’s sermon, and on the next we read the lessons together and sang a hymn. Once, indeed, I embarked upon a solo, “As Pants the Hart,” one of my mother’s favourite airs. But I got a little shaky at “O for the Wings,” and there was no rambling, rumbling chorus from my father. But Sunday was not my favourite day on Beechwood Hill. Mrs. Bowater looked a little formal with stiff white “frilling” round her neck. She reminded me of a leg of mutton. To judge from the gloom and absentmindedness into which they sometimes plunged her, quotations from Mr. Crimble could be double-edged. My real joy was to hear her views on the fashions and manners of her fellow-worshippers.
+Well, so the months went by. Winter came with its mists and rains and frosts, and a fire in the polished grate was no longer an evening luxury but a daily need. As often as possible I went out walking. When the weather was too inclement, I danced for an hour or so, for joy and exercise, and went swimming on a chair. I would entertain myself also in watching through the muslin curtains the few passersby; sorting out their gaits, and noses, and clothes, and acquaintances, and guessing their characters, occupations, and circumstances. Certain little looks and movements led me to suppose that, even though I was perfectly concealed, the more sensitive among them were vaguely uneasy under this secret scrutiny. In such cases (though very reluctantly) I always drew my eyes away: first because I did not like the thought of encroaching on their privacy, and next, because I was afraid their uneasiness might prevent them coming again. But this microscopic examination of mankind must cease with dusk, and the candle-hours passed rather heavily at times.
+
+===Chinese===
+
+倘若我自己也订下一个“专座”，这层拘谨的光环或许就散了。不过，听我说起父母虽顶着芬恩小姐，却极少带我上教堂——他们断定，我不去，于我于会众都最好——鲍沃特太太略略放了心。我又给她讲了我们在客厅的小小晚祷：巴拉德太太、客厅女仆、波莉，还有沙发上的“小子”，谁赶上“歇班的礼拜日”谁就参加。
+这下她安了心。两人轮着来：一个礼拜日晚上，她去圣彼得，把克林布尔先生布道的经文和要义片段带回来；下个礼拜日，我们一同读经、唱一首赞美诗。有一回，我真还独唱了一曲《如鹿切慕溪水》——母亲的挚爱之一。可唱到“愿我有翅膀如鸽子”，我的声音发了几分颤，也没有父亲那慢悠悠、嗡隆隆的和声。况且礼拜日算不得我在山毛榉林山的心爱日子。鲍沃特太太脖子上围一圈浆硬的白“褶边”，显得有点拘板，叫我联想到一只羊腿。从她偶尔因此陷入的阴郁与恍惚判断，克林布尔先生的引文是双刃的。我真正的乐事，是听她议论同堂会众的衣裳做派。
+就这样，几个月过去了。冬天带着雾、雨和霜来了，光亮炉膛里的火，不再是晚间的奢侈，而成了每日的必需。我尽量多地出门散步。天气太坏时，我便跳一个来钟头的舞——为欢喜也为锻炼——再在椅子上游泳。我也自娱：隔着纱帘观望稀疏的路人；分拣他们的步态、鼻子、衣装、相识，猜他们的性情、营生与境况。有些细微的眼色和动作让我想到：纵然我藏得严严实实，他们中间较敏感的几位，在这暗中的审视下也隐约不安。逢到这种时候（尽管万分不舍）我总把目光挪开：一是不愿侵扰他们的私隐，二是怕这不安叫他们从此不走这条道。可这番对人世的显微检视，总得随暮色收场，烛下的时辰，有时便过得颇为沉滞。
+
+===Original===
+
+The few books I had brought away from Lyndsey were mine now nearly by heart. So my eye would often wander up to a small bookcase that hung out of reach on the other side of the chimneypiece.
+
+===Chinese===
+
+从琳德赛带出的那几本书，如今我几乎背熟了。于是我的目光，常常游上壁炉台另一侧那只小书柜——挂在够不着的地方。
 
 ### X / X
 ===Original===
@@ -2842,1564 +2186,6 @@ How did I know that for once the serene, theatrical creature was being mortally 
 「哦，不，」范妮平静地说，「*他*不瞎，他只是闭着眼睛。而我的，」她补了一句，仿佛她面对的整个冬日天空的光，都是她那句预言的镜子，「我的会睁得大大的。」
 我哪里知道，这个安详的、做戏的生物，这一次是拿性命在正经。
 
-### XIX / 十九
-===Original===
-
-One of the many perplexing problems that now hemmed me in was brushed away by Fortune that afternoon. Between gloomy bursts of reflection on Fanny’s, Mr. Crimble’s, Mrs. Bowater’s, and my own account, I had been reading Miss Austen; and at about four o’clock was sharing Chapter XXIII with poor Elinor:﻿—
-
-> “The youthful infatuation of nineteen would naturally blind her to everything but her beauty and good nature, but the four succeeding years﻿—years which, if rationally spent, give such improvements to the understanding﻿—must have opened her eyes to her defects of Education, which the same period of time, spent on her side in inferior society and more frivolous pursuits.﻿ ﻿…”
-
-===Chinese===
-
-那天下午，命运之手替我拂去了当时围困我的诸多难题中的一个。在为范妮的、克林布尔先生的、鲍沃特太太的和我自己的账目黯然出神的间隙，我一直在读奥斯丁小姐；四点钟上下，正同可怜的埃莉诺共读第二十三章：——
-
-> “十九岁的少年痴恋，自然使她眼中只余自己的美貌与好性子；可随后四年——若用度得法，本可令悟性大进的四年——想必已使她看清了自己教育上的缺陷，而同一段岁月，在她那厢，却消磨于低一等的交际与更轻浮的营生。……”
-
-===Original===
-
-I say I was reading this passage, and had come to the words﻿—“and more frivolous pursuits,” when an unusually imperative *rat-tat-tat* fell upon the outer door, and I emerged from my book to discover that an impressive white-horsed barouche was drawn up in the street beyond my window. The horse tossed its head and chawed its frothy bit; and the coachman sat up beside his whip in the sparkling frosty afternoon air. My heart gave a thump, and I was still seeking vaguely to connect this event with myself or with Mr. Bowater in Buenos Aires, when the door opened and a lady entered whose plumed and purple bonnet was as much too small for her head as she herself was too large for the room. Yet in sheer dimensions this was not a very large lady. It was her “presence” that augmented her.
-She seemed, too, to be perfectly accustomed to these special proportions, and with a rather haughty, “Thank you,” to Mrs. Bowater, winningly announced that she was Lady Pollacke, “a friend, a mutual friend, as I understand, of dear Mr. Crimble’s.”
-Though a mauvish pink in complexion, Lady Pollacke was so like her own white horse that *whinnyingly* rather than *winningly* would perhaps have been the apter word. I have read somewhere that this human resemblance to horses sometimes accompanies unusual intelligence. The poet, William Wordsworth, was like a horse; I have seen his portrait. And I should like to see Dean Swift’s. Whether or not, the unexpected arrival of this visitor betrayed me into some little gaucherie, and for a moment I still sat on, as she had discovered me, literally “floored” by my novel. Then I scrambled with what dignity I could to my feet, and chased after my manners.
-“And not merely that,” continued my visitor, seating herself on a horsehair easy-chair, “but among my still older friends is Mr. Pellew. So you see﻿—you see,” she repeated, apparently a little dazzled by the light of my window, “that we need no introduction, and that I know all﻿—all the circumstances.” She lowered a plump, white-kidded hand to her lap, as if, providentially, *there* all the circumstances lay.
-Unlike Mr. Crimble, Lady Pollacke had not come to make excuses, but to bring me an invitation﻿—nothing less than to take tea with her on the following Thursday afternoon.
-
-===Chinese===
-
-这么说，我正读到“与更轻浮的营生”几个字，外门上传来一阵异乎寻常、不容分说的*嗒嗒嗒*，我从书里浮出，发现窗外街上停着一辆气派的白马拉的四轮马车。马甩着头，嚼着满是白沫的衔铁；车夫在鞭旁坐得笔直，映着明净生霜的午后空气。我的心咚地一跳，还在隐约试着把这桩事同我自己、或同布宜诺斯艾利斯的鲍沃特先生挂钩，门开了，一位女士进来——她那插羽的紫色软帽于她的头，正如她本人于这个房间，都小了一号。不过单论尺寸，这并非一位高大的女士。是她的“气场”放大了她。
-她似乎也全然惯于这套特殊比例，朝鲍沃特太太略带傲慢地道了声“谢谢”，随即矫満满面地通名：她是波拉克夫人，“据我所知，是亲爱的克林布尔先生的一位朋友，一位共同的朋友。”
-波拉克夫人面色是淡紫的粉，人又太像她那匹白马，以致*嘶声娇语*也许比“矫満满面”更贴切。我在哪儿读到过：人像马，有时伴着超常的智力。诗人威廉·华兹华斯就像一匹马；我见过他的画像。斯威夫特教长的我也想见识见识。且不论这个，这位不速之客的驾到，害我小小失措了一回；被她发现时，我竟还坐着——真真被我的小说“放平”在地板上。随后我竭尽体面地爬起来，去追我的礼数。
-“还不止呢，”来客续道，在一张马毛安乐椅上落座，“我更老的朋友里，还有一位佩卢先生。所以您瞧——您瞧，”她重复道，显然被我窗口的光晃得微眩，“咱们无须引见，而且我全知道——全部底细。”她把一只戴白羊皮手套的丰腴的手放落到膝上，仿佛天意如此，全部底细就摊在那里。
-与克林布尔先生不同，波拉克夫人不是来道歉的，而是来送一份邀约——不是别的，正是请我下星期四下午去她府上用茶。
-
-===Original===
-
-But first she hoped﻿—she was sure, in fact, and she satisfied herself with a candid gaze round my apartment﻿—that I was comfortable with Mrs. Bowater; “a thoroughly trustworthy and sagacious woman, though, perhaps, a little eccentric in address.”
-I assured her that I was so comfortable that some of my happiest hours were spent gossiping with my landlady over my supper.
-“Ah, yes,” she said, “that class of person tells us such very interesting things occasionally, do they not? Yet I am convinced that the crying need in these days is for discrimination. Uplift, by all means, but we mustn’t confuse. What does the old proverb say: *Festina lente*: there’s still truth in that. Now, had I known your father﻿—but there; we must not rake in old ashes. We are clean, I see; and quiet and secluded.”
-Her equine glance made a rapid circuit of the photographs and ornaments that diversified the walls, and I simply couldn’t help thinking what a queer little cage they adorned for so large and handsome a bird, the kind of bird, as one might say, that is less weight than magnitude.
-I was still casting my eye up and down her silk and laces when she abruptly turned upon me with a direct question: “You seldom, I suppose, go *out*?”
-Possibly if Lady Pollacke had not at this so composedly turned her full face on me﻿—with its exceedingly handsome nose﻿—her bonnet might have remained only vaguely familiar. Now as I looked at her, it was as if the full moon had risen. She was, without the least doubt in the world, the lady who had bowed to Mr. Crimble from her carriage that fateful afternoon. A little countenance is not, perhaps, so telltale as a large one. (I remember, at any rate, the horrid shock I once experienced when my father set me up on his hand one day to show me my own face, many times magnified, in his dressing-room shaving-glass.) But my eyes must have narrowed a little, for Lady Pollacke’s at once seemed to set a little harder. And she was still awaiting an answer to her question.
-“ ‘Go out’!” I repeated meditatively, “not very much, Lady Pollacke; at least not in crowded places. The boys, you know.”
-“Ah, yes, the boys.” It was Mr. Crimble’s little dilemma all over again: Lady Pollacke was evidently wondering whether I knew she knew I knew.
-“But still,” I continued cheerfully, “it is the looker-on that sees most of the game, isn’t it?”
-
-===Chinese===
-
-但首先她希望——实际上是确信，她还用坦率的目光环视我的居所，亲自坐实了这一点——我在鲍沃特太太这里住得舒心；“一位彻底可靠、极有见地的女人，虽说谈吐或许有点儿古怪。”
-我向她保证，我舒心得很：我最快活的时光，有一些便是就着晚饭同房东太太闲话家常。
-“啊，是，”她说，“这一类人偶尔讲给我们的事，顶顶有趣，是不是？可我坚信，如今叫得最响的需求，是‘分寸’。提携尽管提携，混淆却使不得。老话怎么说来着：*缓步而疾行*：这话至今是真理。呢，我若认识令尊就好了——罢了；旧灰不必重扒。我看咱们是干净的；又安静，又幽居。”
-她那马一般的目光，绕着点缀四壁的照片与摆设迅疾巡了一圈，我简直忍不住想：这只又大又俊的鸟，被这些装点出的，是怎样一只古怪的小笼啊——那类鸟，可以说，分量轻而体量大。
-我还在上上下下打量她的丝绸与花边，她突然掉头向我，直截了当一问：“我想，您很少*出门*吧？”
-倘若波拉克夫人此刻不曾这样沉着地把整张脸转向我——连同那只极漂亮的鼻子——她那顶软帽，或许还只是隐约眼熟。此刻我一望她，仿佛满月升起。她千真万确、毫无疑问，正是那个命运攸关的下午，从马车里向克林布尔先生领首致意的那位夫人。小脸盘也许不如大脸盘那样藏不住话。（至少我记得，有一回父亲把我托在手上，让我在他梳妆室的刮脸镜里看自己放大许多倍的脸，那一下可怕的惊吓。）可我的眼睛必定眯了一眯，因为波拉克夫人的眼神立时硬了一分。而她还在等她的答案。
-“‘出门’！”我若有所思地复述，“不太多，波拉克夫人；至少不去人多的地方。您知道的，那些男孩。”
-“啊，是，那些男孩。”这又是克林布尔先生那道小难题：波拉克夫人显然在琢磿，我是否知道她知道我知道。
-“不过话又说回来，”我快活地续道，“看棋的才最看得清棋局，不是吗？”
-
-===Original===
-
-Her eyelids descended, though her face was still lifted up. “Well, so the proverb says,” she agreed, with the utmost cordiality. It was at this moment﻿—as I have said﻿—that she invited me to tea.
-She would come for me herself, she promised. “Now wouldn’t that be very nice for us both﻿—quite a little adventure?”
-I was not perfectly certain of the niceness, but might not Mr. Crimble be a fellow-guest; and hadn’t I an urgent and anxious mission with him? I smiled and murmured; and, as if her life had been a series of such little social triumphs, my visitor immediately rose; and, I must confess, in so doing seemed rather a waste of space.
-“Then *that’s* settled: Thursday afternoon. We must wrap up,” she called gaily through her descending veil. “This treacherous month! It has come in like a lamb, but”﻿—and she tugged at her gloves, still scrutinizing me fixedly beneath her eyelids, “but it will probably go out like a lion.” As if to illustrate this prediction, she swept away to the door, leaving Mrs. Bowater’s little parlour and myself to gather our scattered wits together as best we could, while her carriage rolled away.
-Alas, though I love talking and watching and exploring, how could I be, even at that age, a really social creature? Though Lady Pollacke had been politeness itself, the remembrance of her bonnet in less favourable surroundings was still in my mind’s eye. If anything, then, her invitation slightly depressed me. Besides, Thursday never was a favourite day of mine. It is said to have only one lucky hour﻿—the last before dawn. But this is not teatime. Worse still, the coming Thursday seemed to have sucked all the virtue out of the Wednesday in between. I prefer to see the future stretching out boundless and empty in front of me﻿—like the savannas of Robinson Crusoe’s island. Visitors, and I am quite sure *he* would have agreed with me, are hardly at times to be distinguished from visitations.
-All this merely means that I was a rather green and backward young woman, and, far worse, unashamed of being so. Here was one of the greatest ladies of Beechwood lavishing attentions upon me, and all I was thinking was how splendid an appearance she would have made a few days before if she had borrowed his whip from her coachman and dispersed my little mob with it, as had Mrs. Stocks with her duster. But noblesse oblige; Mr.
-
-===Chinese===
-
-她的眼睑垂下来，脸却还仰着。“是啊，谚语正是这么说。”她万分热诚地赞同。就在这时——如我所说——她向我发出了茶邀。
-她许诺，要亲自来接我。“这岂不对咱俩都妙——小小一场历险？”
-妙不妙，我拿不准；可克林布尔先生会不会也在座？我在他手上不是还有一桩急切焦心的大事吗？我微笑，低语；来客随即起身，仿佛她一生便是这样一连串小小的社交凯旋——而且，我必须承认，她这一起立，颇像浪费了一方空间。
-“那就*说*定了：星期四下午。咱们得裹严实。”她隔着放落的面纱欢声喊道。“这反复无常的月份！来时绵羊似的，可是”——她拽紧手套，眼睑底下仍死死端详我——“走时怕要狮子一般。”仿佛要给这句预言作注，她一阵风卷向门口，把鲍沃特太太的小客厅和我，留在原地各自收拾散乱的神智，任她的马车辘辘远去。
-唉，我虽爱说话、爱观察、爱探奇，可即便在那年纪，我又怎能算一个真正的社交动物？波拉克夫人固然礼数周全之至，她那顶软帽在不太体面的环境里留下的记忆，却仍在我眼前。因此，这份邀约反倒让我微微沮丧。何况，星期四从来不是我心爱的日子。据说它只有一个吉时——破晓前的最后一点钟。可那不是用茶的时辰。更糟的是，将至的星期四，似乎把中间那个星期三的精气全吸干了。我情愿望着未来在眼前铺展得无边而空旷——像鲁滨孙·克鲁索那座岛上的莽原。至于访客——我十分肯定*他*也会同意我——有时简直同“天灾”难分彼此。
-这一切无非说明：我是个相当生嫩、晚熟的年轻女子；更糟的是，还并不以此为耻。山毛榉林山数一数二的贵夫人正对我恩宠有加，我心里想的却只是：几天前，她若从车夫手里借过那根鞭子，像斯托克斯太太用她的鸡毛摔子那样，替我驱散那小小一群暴徒，该是何等气派。可是贵族义务所系；克林布尔——
-
-===Original===
-
-Crimble had been compelled to consider my feelings, and no doubt Lady Pollacke had been compelled to consider his.
-The next day was fine, but I overslept myself and was robbed of my morning walk. For many hours I was alone. Mrs. Bowater had departed on one of her shopping bouts. So, whoever knocked, knocked in vain; and I listened to such efforts in secret and unmannerly amusement. I wonder if ever ghosts come knocking like that on the doors of the mind; and it isn’t that one won’t hear, but can’t. My afternoon was spent in an anxious examination of my wardrobe. Four o’clock punctually arrived, and, almost as punctually, Lady Pollacke. Soon, under Mrs. Bowater’s contemplative gaze, I was mounted up on a pile of cushions, and we were bowling along in most inspiriting fashion through the fresh March air. Strangely enough, when during our progress, eyes were now bent in my direction, Lady Pollacke seemed copiously to enjoy their interest. This was especially the case when she was acquainted with their owners; and bowed her bow in return.
-“Quite a little reception for you,” she beamed at me, after a particularly respectable carriage had cast its occupants’ scarcely modulated glances in my direction. How strange is human character! To an intelligent onlooker, my other little reception must have been infinitely more inspiring; and yet she had almost wantonly refused to take any part in it. Now, supposing I *had* been Royalty or a corpse run over in the street.﻿ ﻿… But we were come to our journey’s end.
-Brunswick House was a fine, square, stone-edged edifice, dominating its own “grounds.” Regiments of crocuses stood with mouths wide open in its rich loam. Its gateposts were surmounted by white balls of stone; and the gravel was of so lively a colour that it must have been new laid. Wherever I looked, my eyes were impressed by the best things in the best order. This was as true of Lady Pollacke’s clothes, as of her features, of her gateposts, and her drawing-room. And the next most important thing in the last was its light.
-Light simply *poured* in upon its gilt and brass and pale maroon from two high wide windows staring each other down from between their rich silk damask curtains. It was like entering an enormous bath, and it made me timid.
-
-===Chinese===
-
-——先生不得不顾念我的感受；无疑，波拉克夫人也不得不顾念他的。
-次日天晴，我却睡过了头，晨间散步被劫走了。一连好几个钟头我独自在家。鲍沃特太太出门进行她的一轮采购去了。于是，无论谁来敲门，都是白敲；我便怀着隐秘而无礼的乐趣，静听那些努力。我不知道鬼魂可也曾这样敲人心智的门；而人不是不肯听，是听不见。我的下午全用在忧心忡忡地检阅衣橱上。四点钟准时到来，波拉克夫人也几乎同样准时。不多时，在鲍沃特太太沉吟的注视下，我被安置上一叠软垫，我们便在清新的三月空气里，以最提神的姿态滚滚前行。说来奇怪，一路之上，每当有眼睛朝我这方弯过来，波拉克夫人似乎都大大地受用这份注目。若她认得眼睛的主人，尤其如此；还要还以她那一躬。
-“简直是为您开的小型招待会。”一辆格外体面的马车把车上人几乎不加掩饰的目光掷向我这边之后，她喜洋洋地对我说。人性何其古怪！在明智的旁观者眼里，我那另一场小小“招待会”必定激昂万倍；可她当时几乎是存心不肯沾手。喏，倘若我*当真*是王室成员，或是街上被碾死的尸首。……可我们已到了旅程的尽头。
-布伦斯威克宅是一座方正漂亮、镶着石边的建筑，君临它自家的“园地”。一队队藏红花在沃土里张着大嘴挺立。门柱顶着一颗颗白石球；砾石的颜色鲜亮得必是新铺的。我望向哪里，眼睛都领受着摆布得最得当的上等货色。这话适用于波拉克夫人的衣裳，也适用于她的五官、她的门柱和她的客厅。而客厅里第二要紧的东西，是光。
-光从两扇高阔的窗子里径直*倾泻*在镀金、黄铜和浅褐红的织物上——两扇窗隔着华贵的锦缎窗帘遥遥对峙。那像走进一个巨大的浴池，叫人发悷。
-
-===Original===
-
-In the midst of a large animal’s skin, beneath a fine white marble chimneypiece, and under an ormolu clock, the parlourmaid was directed to place a cherry-coloured stool for me. Here I seated myself. With a fine, encouraging smile my hostess left me for a few minutes to myself. Maybe because an embroidered fire-screen that stood near reminded me of Miss Fenne, I pulled myself together. “Don’t be a ninny,” I heard myself murmur. My one hope and desire in this luxurious solitude was for the opportunity to deliver my message to Mr. Crimble. This was not only a visit, it was an adventure. I looked about the flashing room; and it rather stared back at me.
-The first visitor to appear was none but Miss Bullace, whose recitation of “The Lady’s ‘Yes’ ” had so peculiarly inspirited Fanny. She sat square and dark with her broad lap in front of her, and scrutinized me as if *no* emergency ever daunted her. And Lady Pollacke recounted the complexity of ties that had brought us together. Miss Bullace, alas, knew neither Mr. Ambrose Pellew, nor my godmother, nor even my godmother’s sister, Augusta Fenne. Indeed I seemed to have no claim at all on her recognition until she inquired whether it was not Augusta Fenne’s cousin, Dr. Julius Fenne, who had died suddenly while on a visit to the Bermudas. Apparently it was. We all at once fell into better spirits, which were still more refreshed when Lady Pollacke remarked that Augusta had also “gone off like that,” and that Fennes were a doomed family.
-But merely to smile and smile is not to partake; so I ventured to suggest that to judge from my last letter from my godmother she, at any rate, was in her usual health; and I added, rather more cheerfully perhaps than the fact warranted, that my family seemed to be doomed too, since, so far as I was aware, I myself was the last of it left alive.
-At this a sudden gush of shame welled up in me at the thought that through all my troubles I had never once remembered the kindnesses of my step-grandfather; that he, too, might be dead. I was so rapt away by the thought that I caught only the last three words of Miss Bullace’s murmured aside to Lady Pollacke, viz., “not blush unseen.”
-Lady Pollacke raised her eyebrows and nodded vigorously; and then to my joy Mr. Crimble and a venerable old lady with silver curls clustering out of her bonnet were shown into the room.
-
-===Chinese===
-
-女仆奉命在一张大兽皮中央——白色大理石壁炉台之下、一座镀铜座钟之下——为我安放一张樱桃色小凳。我便在那里落座。女主人给我一个精美的、鼓励的笑，把我独自留了几分钟。也许因为近旁一架绣花炉屏叫我想起芬恩小姐，我振作起来。“别做傻子。”我听见自己喃咕。在这份奢华的孤寂里，我唯一的盼望与心愿，就是得个机会向克林布尔先生传我的话。这不只是一次拜访，这是一场历险。我环顾这闪闪的房间；它也多少瞪了回来。
-现身的第一位宾客，不是别人，正是布拉斯小姐——她朗诵《女士的“愿意”》曾那样奇特地鼓舞过范妮。她端端正正、黑黑壮壮地坐着，宽大的膝头摆在身前，把我细细打量，仿佛*天塌下来*也吓不着她。波拉克夫人便细数把我们聚到一起的那张关系之网。可惜，布拉斯小姐既不认识安布罗斯·佩卢先生，也不认识我的教母，甚至不认识教母的姐姐奥古斯塔·芬恩。说实话，我在她的认亲簿上似乎全无立足之地，直到她问起：突然死在百慕大旅次中的，是否正是奥古斯塔·芬恩的表亲尤利乌斯·芬恩医生。显然正是。我们的兴致顿时高涨；波拉克夫人又补上一句：奥古斯塔也是“那样一下就去了的”，芬恩家是个劫数难逃的家族——大家愈发兴致勃勃。
-可光陪着笑算不得同乐；于是我斗胆进言：就教母最近一信来看，她老人家至少康健如常；我又添上一句——兴许比事实许可的欢快了些——说我家看来也在劫难逃，因为据我所知，我自己便是家里最后一个活着的了。
-这话一出，一阵羞愧葛地涌上我心头：历尽种种忧患，我竟一次也不曾想起继外祖父的种种恩情；他，说不定也已故去。我神游物外，只听得布拉斯小姐对波拉克夫人低声附语的末三个字：“白白无人见。”
-波拉克夫人扬眉，用力点头；随后，令我大喜，克林布尔先生同一位可敬的老太太——银色鬈发一簇簇从帽下探出——被引进屋来。
-
-===Original===
-
-He looked pale and absent as he bent himself down to take my hand. It was almost as if in secret collusion we had breathed the word Fanny together. Mrs. Crimble was supplied with a teacup, and her front teeth were soon unusually busy with a slice of thin bread and butter. Eating or drinking, her intense old eyes dwelt distantly but assiduously on my small shape; and she at last entered into a long story of how, as a girl, she had been taken to a circus﻿—a circus: and there had seen.﻿ ﻿… But *what* she had seen Mr. Crimble refused to let her divulge. He jerked forward so hastily that his fragment of toasted scone rolled off his plate into the wild beast’s skin, and while, with some little difficulty, he was retrieving it, he assured us that his mother’s memory was little short of miraculous, and particularly in relation to the past.
-“I have noticed,” he remarked, in what I thought a rather hollow voice, “that the more advanced in years we﻿—er﻿—happily become, the more closely we return to childhood.”
-“Senile.﻿ ﻿…” I began timidly, remembering Dr. Phelps’s phrase.
-But Mr. Crimble hastened on. “Why, mother,” he appealed to her, with an indulgent laugh, “I suppose to you I am still nothing but a small boy about that height?” He stretched out a ringless left hand about twenty-four inches above the rose-patterned carpet.
-The old lady was not to be so easily smoothed over. “You interrupted me, Harold,” she retorted, with some little show of indignation, “in what I was telling Lady Pollacke. Even a child of that size would have been a perfect monstrosity.”
-A lightning grimace swept over Miss Bullace’s square features.
-“Ah, ah, ah!” laughed Mr. Crimble, “I am rebuked, I am in the corner! Another scone, Lady Pollacke?” Mrs. Crimble was a beautiful old lady; but it was with a rather unfriendly and feline eye that she continued to regard me; and I wondered earnestly if Fanny had ever noticed this characteristic.
-“The fact of the matter is,” said Lady Pollacke, with conviction, “our memories *rust* for want of exercise. Where, physically speaking, would you be, Mr. Crimble, if you hadn’t the parish to tramp over? Precisely the same with the mind. Every day I make a personal effort to commit some salient fact to memory﻿—such a fact, for a *trivial* example, as the date of the Norman Conquest. The consequence is, my husband tells me, I am a veritable encyclopaedia.
-
-===Chinese===
-
-他俯身来攋我的手时，面色苍白，神思恍惚。我们俩简直像串通好了似的，都暗暗呼出“范妮”二字。克林布尔太太得了茶杯，前牙立刻对一片薄薄的黄油面包忙碌得异乎寻常。或吃或饮，她那双灼灼的老眼远远却孜孜地驻在我这小小的身形上；她终于开始一段长长的往事：说她做姑娘时，如何被人带去一家马戏团——马戏团：在那里见过……可她见过*什么*，克林布尔先生说什么也不许她泄露。他猛地前倾，烤饼的碎片滚下盘子、跌进兽皮；他略费了点手脚把它拾回来，一边向我们保证，他母亲的记性几近神迹，尤其在旧事上。
-“我注意到，”他用一种我认为相当空洞的嗓音说，“我们年事愈——呃——欣然愈高，便愈切近地回到童年。”
-“老年性……”我想起菲尔普斯医生的用词，怯怯开口。
-可克林布尔先生赶紧接了下去。“哎呀，妈妈，”他带着纵容的笑向她呼告，“在您眼里，我如今不还是个才这么高的小男孩？”他把一只不戴戒指的左手，伸在玫瑰纹地毯上方约二十四英寸处。
-老太太可没那么好安抚。“你打断了我，哈罗德，”她带着几分怒意反驳，“打断了我正告诉波拉克夫人的话。就算那么高的小孩，也已是十足的怪物了。”
-一道闪电般的怪相掠过布拉斯小姐方方正正的五官。
-“啊，啊，啊！”克林布尔先生笑道，“我挨训了，我罚站墙角啦！再来一块烤饼，波拉克夫人？”克林布尔太太是位美丽的老太太；可她继续望我的那眼神，颇不友善，猫似的；我诚心诚意地纳闷，范妮可曾留意过她这特点。
-“问题的实质，”波拉克夫人斩钉截铁地说，“在于我们的记性缺了操练便会*生锈*。试问克林布尔先生，倘若没有教区供您奔走，您的腿脚会在哪里？心智一理。每天我都亲自下功夫，把某一显著事实记牢——举一个*微不足道*的例子，比如诺曼征服的年份。其结果便是——我丈夫说的——我是一部活百科全书。
-
-===Original===
-
-My father took after me. Alexander the Great, I have read somewhere, could address by name﻿—though one may assume *not* Christian name﻿—every soldier in his army. Thomas Babington Macaulay, a great genius, poor man, knew by heart every book he had ever read. A veritable *mine* of memory. On the other hand, I once had a parlourmaid, Sarah Jakes, who couldn’t remember even the simplest of her duties, and if it hadn’t been for my constant supervision would have given us port with the soup.”
-“Perfectly, perfectly true,” assented Miss Bullace. “Now mine is a verbal memory. My mind is a positive magnet for *words*. Method, of course, is everything. I weld. Let us say that a line of a poem terminates with the word *bower*, and the next line commences with *she*, I commit these to memory as one word﻿—*Bowershee*﻿—and so master the sequence. My old friend, Lady Bovill Porter﻿—we were schoolfellows﻿—recommended this method. It was Edmund Kean’s, I fancy, or some other well-known actor’s. How else indeed, could a great actor *realize* what he was doing? Word-perfect, you see, he is free.”
-“Exactly, exactly,” sagely nodded Mr. Crimble, but with a countenance so colourless and sad that it called back to my remembrance the picture of a martyr﻿—of St. Sebastian, I think﻿—that used to hang up in my mother’s room.
-“And you?”﻿—I discovered Lady Pollacke was rather shrilly inquiring of me. “Is yours a verbal memory like Miss Bullace’s; or are you in my camp?”
-“Ah, there,” cried Mr. Crimble, tilting back his chair in sudden enthusiasm. “Miss M. positively puts me to shame. And poetry, Miss Bullace; even your wonderful repertory!”
-“You mean Miss M. *recites*?” inquired Miss Bullace, leaning forward over her lap. “But how entrancing! It is we, then, who are birds of a feather. And how I should adore to hear a fellow-enthusiast. Now, won’t you, Lady Pollacke, join your entreaties to mine? Just a *stanza* or two!”
-A chill crept through my bones. I had accepted Lady Pollacke’s invitation, thinking my mere presence would be entertainment enough, and because I knew it was important to see life, and immensely important to see Mr. Crimble. In actual fact it seemed I had hopped for a moment not *out* of my cage, but merely, as Fanny had said, into another compartment of it.
-“But Mr. Crimble and I were only talking,” I managed to utter.
-“Oh, now, but do! Delicious!”
-
-===Chinese===
-
-我父亲便随我。亚历山大大帝，我在哪儿读到过，能叫出军中每一名士兵的名字——虽说他叫的多半*不是*教名。托马斯·巴宾顿·麦考莱，一位大天才，可怜人，读过的每一本书都烂熟于心。一座名副其实的记忆*矿*。反过来说，我从前有个客厅女仆，萨拉·杰克斯，连最简单的职责都记不住；若非我时时督查，她怕要把波特酒配汤端上来。”
-“千真万确，千真万确。”布拉斯小姐附和。“我呢，是文字记忆。我的心智对*字词*简直是一块磁铁。方法，自然，是一切。我熔字。比方说，诗的一行收在‘凉亭’这个词，下一行起头是‘她’，我便把两者当作一个词记牢——‘凉亭她’——于是拿下了衔接。我的老友博维尔·波特夫人——我们同过学——推荐的这个法子。我想原是埃德蒙·基恩的，要不就是哪位名演员的。不然，一位大演员又怎能*体悟*自己在做什么？一字不差了，您瞧，他就自由了。”
-“正是，正是。”克林布尔先生贤明地点头，面色却惨白而悲戚，唤回我记忆中一幅殉道者画像——圣塞巴斯蒂安，我记得——从前挂在我母亲房里。
-“那么您呢？”——我发现波拉克夫人正相当刺耳地问我。“您的记性是布拉斯小姐那样的文字记性；还是与我同一阵营？”
-“啊，说这个，”克林布尔先生猛一热忱，把椅背往后一仰。“M小姐实在叫我汗颜。还有诗呢，布拉斯小姐；连您那了不起的保留剧目也比下去！”
-“您是说，M小姐会*朗诵*？”布拉斯小姐隔着膝头探身问。“多醉人！这么说，我们才是同气之鸟。听一位同道倾吐，我不知多渴慕。来吧，波拉克夫人，您不肯同我一起恳求她吗？只消一*节*，两节！”
-一阵寒意爬过我的骨头。我接受波拉克夫人的邀约时，满以为单凭我在场便尽够消遣，又因为我知道见识人世要紧，见克林布尔先生尤其要紧。而实际上，我这会儿似乎并未跳出笼子，只是照范妮的说法，跳进了笼子的另一格。
-“可克林布尔先生同我只是说说话呀。”我好容易吐出一句。
-“哦，来嘛，快诵一段！妙极了！
-
-===Original===
-
-pleaded a trio of voices.
-Their faces had suddenly become a little strained and unnatural. The threat of further persuasion lifted me almost automatically to my feet. With hunted eyes fixed at last on a small marble bust with stooping head and winged brow that stood on a narrow table under the window, I recited the first thing that sprang to remembrance﻿—an old poem my mother had taught me, “Tom o’ Bedlam.”
-
-> “The moon’s my constant mistress,
-
-And the lovely owl my marrow;
-
-The flaming drake,
-
-And the night-crow, make
-
-Me music to my sorrow.
-> I know more than Apollo;
-
-For oft when he lies sleeping,
-
-I behold the stars
-
-At mortal wars,
-
-And the rounded welkin weeping.
-> The moon embraces her shepherd,
-
-And the Queen of Love her warrior;
-
-While the first does horn
-
-The stars of the morn,
-
-And the next the heavenly farrier.﻿ ﻿…”
-
-===Chinese===
-
-三个嗓音齐声夬求。
-他们的脸霎时绷得有点紧张而不自然。再劝下去的威胁，几乎自动把我举到了脚上。被追猎的眼睛最后钉在窗下窄桌上一座小大理石胸像上——俯首、翼额——我便背了跳出记忆的头一样：母亲教过我的一首老诗，《疯子汤姆》。
-
-> “月亮是我恒定的情妇，
-> 可爱的猫头鹰是我的至交；
-> 飞龙的焰，
-> 夜鸦的啼，
-> 为我的哀愁奏乐操。
-> 我比阿波罗懂得更多；
-> 因他酣睡的时候，
-> 我常见群星
-> 恶战方酣，
-> 圆圆的天穹泪雨滂沱。
-> 月亮拥抱她的牧人，
-> 爱之女王拥抱她的勇士；
-> 前者给晨星
-> 装上了角，
-> 后者是天上的蹄铁师。……”
-
-===Original===
-
-Throughout these first three stanzas all went well. So rapt was my audience that I seemed to be breaking the silence of the seas beyond their furthest Hebrides. But at the first line of the fourth﻿—at “With a heart”﻿—my glance unfortunately wandered off from the unheeding face of the image and swam through the air, to be caught, as it were, like fly by spider, by Miss Bullace’s dark, fixed gaze, that lay on me from under her flat hat.
-“ ‘With a heart,’ ” I began; and failed. Some ghost within had risen in rebellion, sealed my tongue. It seemed to my irrational heart that I had﻿—how shall I say it?﻿—betrayed my “stars,” betrayed Fanny, that she and they and I could never be of the same far, quiet company again. So the “furious fancies” were never shared. The blood ran out of my cheek; I stuck fast; and shook my head.
-At which quite a little tempest of applause spent itself against the walls of Lady Pollacke’s drawing-room, an applause reinforced by that of a little round old gentleman, who, unnoticed, had entered the room by a farther door, and was now advancing to greet his guest. He was promptly presented to me on the beast-skin, and with the gentlest courtesy begged me to continue.
-“ ‘With a heart,’ now; ‘with a heart﻿ ﻿…’ ” he prompted me, “a most important organ, though less in use nowadays than when *I* was a boy.”
-But it was in vain. Even if he had asked me only to whisper the rest of the poem into his long, pink ear, for his sake alone, I could not have done so. Moreover, Mr. Crimble was still nodding his head at his mother in confirmation of his applause; and Miss Bullace was assuring me that mine was a poem entirely unknown to her, that, “with a few little *excisions*,” it should be instantly enshrined in her repertory﻿—“though perhaps a little bizarre!” and that if I made trial of Lady Bovill Porter’s *Bowershee* method, my memory would never again play me false.
-“The enunciation﻿—am I not right, Sir Walter?﻿—as distinct from the elocution﻿—was flawless. And really, quite remarkable vocal power!”
-Amidst these smiles and delights, and what with the brassy heat of the fire and the scent of the skin, I thought I should presently faint, and caught, as if at a straw, at the bust in the window.
-“How lovely!” I cried, with pointing finger.﻿ ﻿…
-At that, silence fell, but only for a moment.
-
-===Chinese===
-
-头三节一路顺遂。听众听得如此入神，我仿佛在打破他们最远的赫布里底之外、海上的寂静。可到第四节第一行——到“以一颗心”——我的目光不幸从石像那浑然不觉的脸上游开，在空气里泅着，随即像苍蝇落进蛛网，被布拉斯小姐从扁平帽下投来的、幽暗而定定的凝视逮个正着。
-“‘以一颗心，’”我起了头；便失败了。体内某个幽灵揭竿而起，封住了我的舌。在我那不讲道理的心听来，我已经——怎么说呢？——出卖了我的“星星”，出卖了范妮；她和它们和我，再不能同属那遥远而安静的一伙了。于是“狂乱的痴念”终未共享。血从我脸上褪尽；我卡在那里；摇了摇头。
-这一摇头，竟惹起一小场喝彩的风暴，扑打在波拉克夫人客厅的四壁上；喝彩声中又添了一位圆滚滚小个子老先生的——他悄然从远端一扇门进了屋，此刻正上前迎他的客人。他被当即介绍给兽皮上的我，并以最温柔的礼数，恳我继续。
-“‘以一颗心’，来；‘以一颗心……’”他给我提词，“顶要紧的一个器官，虽说如今用得比*我*做男孩那阵子少喽。”
-可徒劳。哪怕他只求我把余下的诗悄悄送进他那只粉红的长耳朵，单单为他，我也办不到。况且，克林布尔先生还在朝他母亲点头，以确证他的喝彩；布拉斯小姐则向我保证：这首诗她全然未知，“删削几处小小的*枝节*”，便当立即供奉进她的保留剧目——“虽说古怪了些！”——还说我若试一试博维尔·波特夫人的“凉亭她”法，记性便再也不会跟我捣乱。
-“吐字——沃尔特爵士，我说得可对？——有别于朗诵腔——无瑕可指。而且，嗓音的力量着实惊人！”
-置身这些笑靥与欢愉之间，加上炉火铜亮的热与兽皮的气味，我只觉快要晕倒，便像抓救命稻草似的，抓住了窗边那座胸像。
-“多可爱啊！”我伸着手指喊。……
-此语一出，寂静落下——但只一瞬。
-
-===Original===
-
-Lady Pollacke managed to follow the unexpected allusion, and led me off for a closer inspection. In the hushed course of our progress thither I caught out of the distance two quavering words uttered as if in expostulation, “apparent intelligence.” It was Mrs. Crimble addressing Sir Walter Pollacke.
-“Classical, you know,” Lady Pollacke was sonorously informing me, as we stood together before the marble head. “Charming pose, don’t you think? Though, as we see, only a fragment﻿—one of Sir Walter’s little hobbies.”
-I looked up at the serene, winged, sightless face, and a whisper sounded on and on in my mind in its mute presence, “I know more than Apollo; I know more than Apollo.” How strange that this mere deaf-and-dumbness should seem more real, more human even, than anything or anyone else in Lady Pollacke’s elegant drawing-room. But self-possession was creeping back. “Who,” I asked, “*is* he? And who sculped him?”
-“Scalped him?” cried Lady Pollacke, poring down on me in dismay.
-“Cut him out?”
-“Ah, my dear young lady,” said a quiet voice, “that I cannot tell you. It is the head of Hypnos, Sleep, you know, the son of Night and brother of Death. One wing, as you see, has been broken away in preparation for this more active age, and yet﻿ ﻿… only a replica, of course”; the voice trembled into richness, “but an exceedingly pleasant example. It gives me rare pleasure, rare pleasure,” he stood softly rocking, hands under coattails, eyes drinking me in, “to﻿—to have your companionship.”
-What pleasure his words gave *me*, I could not﻿—can never﻿—express. Then and there I was his slave forever.
-“Walter,” murmured Lady Pollacke, as if fondly, smiling down on the rotund old gentleman, “you are a positive peacock over your little toys; is he not, Mr. Crimble? Did you ever hear of a *woman* wasting her affections on the inanimate? Even a doll, I am told, is an infant in disguise.”
-But Mr. Crimble had approached us not to discuss infants or woman, but to tell Lady Pollacke that her carriage was awaiting me.
-“Then pity ’tis, ’tis true,” cried she, as if in Miss Bullace’s words. “But *please*, Miss M., it must be the briefest of adieus. There are so many of my friends who would enjoy your company﻿—and those delightful recitations. Walter, will you see that everything’s quite﻿—er﻿—convenient?”
-
-===Chinese===
-
-波拉克夫人总算跟上这记突如其来的指针，领我过去细看。一路屏息行去时，我远远听得两个颤巍巍的字，仿佛在抗辩：“表面聪明。”那是克林布尔太太在向沃尔特·波拉克爵士进言。
-“古典的，您知道。”我们并肩立在大理石头像前，波拉克夫人朗声教诲我。“姿态多迷人，您说是不是？虽说如我们所见，只是残件——沃尔特爵士的一项小小癖好。”
-我仰望那张安详、生翼、无目的的脸，在它无言的临在中，一句低语在我心里绵绵响起：“我比阿波罗懂得更多；我比阿波罗懂得更多。”怪哉：单是这一份聋哑，竟比波拉克夫人雅致客厅里的一切一切、一切人等，都更真实，甚至更有人味。可镇定正悄悄爬回来。“他，”我问，“*是*谁？又是谁雕塑的他？”
-“剥他头皮？”波拉克夫人俯身向我，惊慌失色。
-“雕他出来的？”
-“啊，亲爱的小姐，”一个安静的嗓音说，“这我可说不上。这是许普诺斯，睡神，您知道，夜之子，死之兄。一只翅膀，您瞧，已为这个更忙碌的时代折断了，然而……当然只是件复制品”；那嗓音颤入丰润，“却是件极惬意的样品。它给了我罕有的乐趣，罕有的乐趣，”他兀自轻轻摇着，双手拢在燕尾下，眼睛把我饮尽，“来——来——来得您的相伴。”
-他的话给了我*何等*快乐，我不能——永远不能——表达。当场，当场我便做了他终生的奴隶。
-“沃尔特，”波拉克夫人喃喃道，仿佛一片深情，含笑俯视这位圆滚滚的老先生，“你摆弄这些小玩具，活脱脱一只孔雀；是不是，克林布尔先生？你可曾听说哪个*女人*把情爱浪费在无生命物上？就连布娃娃，据说也是化了装的婴孩。”
-可克林布尔先生走近我们，不为讨论婴孩或女人，而是告诉波拉克夫人：她的马车正等着我。
-“那么可惜，可惜这是真的了。”她喊道，仿佛借用布拉斯小姐的词。“可是*拜托*，M小姐，道别务必从简。我有那么多朋友乐意与您作伴——还有那些叫人欢喜的朗诵。沃尔特，你来看看是不是一切都——呢——妥帖？”
-
-===Original===
-
-I am sure Lady Pollacke’s was a flawless savoir faire, yet, when I held out my hand in farewell, her cheek crimsoned, it seemed, from some other cause than stooping. The crucial moment had arrived. If one private word was to be mine with Mr. Crimble, it must be now or never. To my relief both gentlemen accompanied me out of the room, addressing their steps to mine. Urgency gave me initiative. I came to a standstill on the tesselated marble of the hall, and this time proffered my hand to Sir Walter. He stooped himself double over it; and I tried in vain to dismiss from remembrance a favourite reference of Pollie’s to the guinea-pig held up by its tail.
-I wonder now what Sir W. would have said of *me* in *his* autobiography: “And *there* stood a flaxen spelican in the midst of the hearthrug; blushing, poor tiny thing, over her little piece like some little bread-and-butter miss fresh from school.” Something to that effect? I wonder still more who taught him so lovable a skill in handling that spelican?
-“There; goodbye,” said he, “and the blessing, my dear young lady, of a fellow fanatic.”
-He turned about and ascended the staircase. Except for the parlourmaid who was awaiting me in the porch, Mr. Crimble and I were alone.
-
-===Chinese===
-
-我确信波拉克夫人的应对无懈可击；然而，当我伸手作别时，她的脸颊红了——看来，并非只为俯身之故。关键时刻到了。倘若我还配得一句同克林布尔先生的私语，此刻不拼，更待何时。令我宽慰的是，两位绅士都陪我出了客厅，步子随我的步子迈。急迫给了我主动。我在厅堂的拼花大理石上停住脚，这一回，把手伸给了沃尔特爵士。他对着它一躬到地；我竭力想从记忆里撵走波莉心爱的一句形容——被拎着尾巴提起来的豚鼠——却是徒劳。
-如今我不禁想，沃爵士在他*自己的*自传里会怎样写*我*：“于是炉毯中央立着一位亚麻色头发的小鹈鹕；念她那一小段，竟红着脸，可怜的小东西，活像刚出校门的黄毛丫头。”诸如此类？我更想问的是：是谁教会了他摆弄那只小鹈鹕的、这般可爱的巧劲？
-“好了；再会，”他说，“并致以一位同道痴人的祝福，亲爱的小姐。”
-他转身上了楼梯。除了门廊里候我的女仆，只剩克林布尔先生与我，单独在一起了。
-
-### XL / XL
-===Original===
-
-In happier circumstances, the next morning’s post might have reassured me. Two letters straddled my breakfast tray, for I always had this meal in my own room. One of them was from Wanderslore﻿—a long, crooked, roundabout letter, that seemed to taunt, upbraid, and entreat me, turn and turn about. It ended with a proposal of marriage.
-In most of the novels I have read, the heroine simply basks in such a proposal, even though scarcely her fingertips are warmed by its rays. For my part, this letter, far from making me happy or even complacent, produced nothing but a feeling of fretfulness and shame. Thrusting it back into its envelope, I listened a while as if an eavesdropper might have overheard my silent reading of it﻿—as if I must hide. Then, with eyes fixed on my small coffeepot, I sank into a low, empty reverie.
-The world had not been so tender to my feelings as to refrain from introducing me to General Tom Thumb and Miss Mercy Lavinia Bump Warren.
-“A pair of them! how quaint! how romantic! how *touching*!” I saw myself﻿—gossamer veil, dwarfed orange-blossom, and gypsophila bouquet, all complete. Perhaps Mr. Pellew﻿—perhaps even Miss Fenne’s bishop, would officiate. Possibly Percy would be persuaded to “give me away.” And what a gay little sniggling note in the *Morning Post*.
-I came out of these sardonic thoughts with cold hands and a sneer on my lips, and the thought that I had seen quite as conspicuously paired human mates even though their size was beyond reproach. Thank goodness, when I read my letter again, slightly better feelings prevailed. After all, the merest cinder of love would have made my darkness light. I shouldn’t have cared for a thousand “touching’s” then. I was still myself, a lightheaded, lighthearted, young woman, for all my troubles and follies. If I had loved him, the rest of the world﻿—much truer and sweeter within than it looks from without﻿—would have vanished like a puff of smoke. But not even love’s ashes were in my heart, except, perhaps, those in which Fanny had scrawled her name.
-I beat about, bruising wings and breast, hating life, hating the friend who had suddenly slammed-to another door in my gilded cage. “You can never, never go back to Wanderslore now,” muttered my romantic heart. Friends we could have remained﻿—only the closer for adversity.
-
-===Chinese===
-
-换在顺遂的境况里，第二天早晨的邮件本可叫我宽心。两封信叉开腿跨在我的早餐托盘上，因为这顿饭我总在自己房里用。一封来自旺德斯洛——一封长长的、歪歪扭扭、绕来绕去的信，讥消、责备、恳求，轮番上阵。末了，是一纸求婚。
-在我读过的大多数小说里，女主人公只需在这样的求婚里晒太阳，哪怕那光辉连她的指尖都焐不热。至于我，这封信非但没叫我快活、连自得也没有，只在我心里搅起一股烦躁与羞惭。我把它塞回信封，屏息听了一阵，仿佛哪个窃听的人方才听见了我无声的诵读——仿佛我必须躲藏。然后，眼睛盯着我的小咖啡壶，我沉入一场低低的、空空的冥想。
-这世界待我的感情，还不算太薄——它不曾不把拇指汤姆将军与默西·拉维尼娅·邦普·沃伦小姐介绍给我认识。
-「天生一对！多别致！多浪漫！多*动人*！」我看见了我自己——蛛丝面纱、缩微的橙花、满天星花束，一应俱全。主婚的，兴许是佩柳先生——说不定连芬恩小姐的主教也会出马。珀西呢，兴许能被劝动来「把我嫁出去」。再给《晨邮报》添一条乐呵呵、窃窃私语式的小简讯。
-我从这些讥消的念头里出来时，双手冰凉，唇边挂着冷笑，心想：配对配得同样惹眼的人夫与人妇，我见得多了，哪怕他们的身材无可指摘。谢天谢地，把信重读一遍后，稍好些的情绪占了上风。说到底，哪怕爱情最小的一粒火星，也足以照亮我的黑暗。那时候，一千个「动人」我才不在乎呢。我依旧是我：一个轻头脑、轻心肠的年轻女子，任凭烦恼与荒唐。我若爱他，其余的世界——内里远比外表看起来更真、更甜——就会像一缕烟似的消散。可我心里连爱的灰烬也没有，除了——也许——范妮曾涂鸦过她名字的那一堆。
-我扑打着，翅膀和胸口都碰伤了，恨这生活，恨这位朋友，她在我这座镀金笼子里又砰地关上了一扇门。「如今你永远、永远回不去旺德斯洛了，」我这颗浪漫的心喃喃道。我们本可以做朋友——患难里愈发亲近的那种。
-
-===Original===
-
-Now all that was over; and two human beings who might have been a refuge and reconciliation to one another, amused﻿—as well as amusing﻿—observers of the world at large, had been by this one piece of foolish excess divided forever. I simply couldn’t bear to look ridiculous in my own eyes.
-My other letter was from Sir W. P. He had seen the Harrises. Those foxy tortoises had advanced a ridiculous £1 19s. 7d. of my September allowance﻿—the price of a pair of Monnerie bedroom slippers! It was enclosed﻿—and Sir Walter begged me not to worry. Might he be my bank? Would I be so kind as to break it as soon as ever I wished? Meanwhile he would be making further inquires into my affairs.
-Perhaps because Sir W. P. was a business man, he was less persuasive with his pen than with his tongue. I thought he was merely humouring me, fell into a violent rage, and tore up not only his letter, but﻿—noodle that I was﻿—the Harris Order too﻿—into the tiniest pieces, and heaped them up, like a soufflé, on my tray. Mr. Anon’s I locked up in my old money-box, with the nightgown and the Miss Austen. Both letters wore like acid into my mind. From that day on﻿—except for a few half-stifled or excited hours﻿—they were never out of remembrance.
----
-Even the most valuable and expensive pet may become a vexation if it is continually showing ill-temper and fractiousness. Mrs. Monnerie merely puckered her lips or shrugged her shoulders at my outbursts of vanity and insolence. But drops of water will wear away a stone. From being Court Favourite I gradually sank to being Court Fool. In sheer ennui and desperation I waggled my bells and brandished my bladder. A cat may look at a Queen, but it should, I am sure, make faces only at her Ladies-in-waiting.
-Fanny inherited yet another sinecure; and it was not envy on my side that helped her to shine in it, though I had my fits of jealousy. She was determined to please; and when Fanny made up her mind, circumstances seemed just to fawn at her feet. Life became a continuous game of chess, the moves of which at times kept me awake and brooding in a far from wholesome fashion in my bed. Pawn of pawns, and one at the point of being sacrificed, I could only squint at the board. Indeed, I deliberately shut my eyes to my own insignificance, strutted about, sulked, sharpened my tongue like a serpent, and became a perfect pest to myself when alone.
-
-===Chinese===
-
-如今这一切都完了；两个本可以互为庇护与和解的人、本可以做个赏世的观察者（顺带也娱人）的人，被这一桩愚妄的过分之举永远分开了。我只是受不了在自己眼里显得可笑。
-另一封信来自沃尔特·P爵士。他见过哈里斯们了。那几只狐狸似的乌龟，垫付了我九月津贴里可笑的一镑十九先令七便士——一双莫纳里家卧室拖鞋的价钱！钱随信附上——沃尔特爵士求我别担心。他可否当我的银行？可否劳驾我什么时候想破开，就破开？与此同时，他将对我的事务作进一步的查问。
-也许因为沃尔特爵士是个生意人，他笔下的说服力不如舌上。我只当他在哄我，勃然大怒，不仅把他的信，还把——我这笨蛋——哈里斯的汇单也撕了，撕成最小的碎片，像舒芙蕾似的堆在托盘上。安农先生的信，我锁进我的旧钱箱，同那件睡衣和那位奥斯汀小姐作伴。两封信像酸一样蚀进我的脑海。从那天起——除了几段半窒息或亢奋的时辰——它们不曾离开过我的记忆。
----
-再名贵再值钱的宠物，若三天两头使性子、发脾气，也会讨人嫌。对我的虚荣与无礼的发作，莫纳里太太不过是抿抿嘴唇，或耸耸肩。可滴水穿石。我从宫廷宠臣，渐渐沦为宫廷弄臣。纯粹出于烦闷与绝望，我摇响我的铃铛，挥舞我的尿泡。猫固然可以望王后一眼，但依我看，它顶多只该冲王后的女官们做鬼脸。
-范妮又承袭了一桩闲差；帮她在这差事上发光的，不是我那点醋意，虽然我的醋意也一阵一阵地来。她打定主意要讨人欢心；而范妮一下了决心，种种情势便仿佛只在她脚边摇尾乞怜。生活成了一盘连绵不断的棋，那一步步走法，有时害我躺在床上醒着，以一种大不利养生的方式想东想西。卒中之卒，而且是一枚行将弃掉的卒，我只配斜眼觑着棋盘。说真的，我存心闭眼不看自己的微不足道，昂首阔步，怄气使性，把舌头磨得像蛇一样尖，独处时成了自己的大祸害。
-
-===Original===
-
-Yet I knew in my heart that those whom I hoped to wound merely laughed at me behind my back, that I was once more proving to the world that the smaller one is the greater is one’s vanity.
-In the midst of this nightmare, by a curious coincidence rose like a jack-in-the-box from out of my past the queerest of phantoms﻿—and proved himself real.
-I was sullenly stewing in my thoughts in the library one morning over a book which to this day I never weary of reading; Gilbert White’s *Natural History of Selborne*. It was the nearest I could get to the country. The whim took me to try and become a little better acquainted with “William Markwick, Esq., F.L.S.,” who had himself seen the *Sphinx stellatarum* inserting its proboscis into the nectary of a flower while “keeping constantly on the wing.” There seemed to be something in common, just then, between myself and the *Sphinx*.
-I pressed my wainscot bell. After an unusual delay in a drastically regulated household, the door behind me gently opened. I began simpering directions over my shoulder in the Percy way with servants﻿—and presently realized that all was not quite as it should be. I turned to look, and saw thrust in at the doorway an apparently bodiless, protuberant head, with black, buttony eyes on either side a long, long nose. Then the remainder of this figure squeezed reluctantly in. It was Adam Waggett.
-Guy Fawkes himself, caught lantern in hand among his powder barrels, must have looked like Adam Waggett at this moment. For a while I could only return his stare from the midst of a vortex of memories. When at last I found my tongue and inquired peremptorily how he came there, and what he was doing in the house, he broke into a long, gurgling, strangulated guffaw of laughter. I was already in a sour temper﻿—in spite of the sweetness of Selborne. As a boy he had been my acute aversion; and here he was a grown man and as doltish and ludicrous as when he had roared at me in the moonlight from outside the kitchen window at Stonecote. His stupidity and disrespect made me almost inarticulate with rage.
-Maybe the foolish creature, feeling as strange as a cat in a new house, was only expressing his joy and affection at sight of a familiar face. But I had no time to consider motives. In a fever of apprehension that his noise might be overheard, my one thought now was to bring him to his senses.
-
-===Chinese===
-
-可我心里知道，那些我想刺伤的人，不过在我背后笑我；我不过再次向世界证明：人越小，虚荣越大。
-就在这场梦魇中央，巧得出奇，我过去里最古怪的一个幽灵像玩偶盒里的玩偶似的蹦了出来——还证明自己是活的。
-一天上午，我正在书房里阴郁地熬着自己的心事，手里捧着一部至今百读不厌的书：吉尔伯特·怀特的《塞尔本自然史》。这是我能离乡野最近的办法了。一时兴起，我想同「威廉·马克威克先生，林奈学会会员」多亲近亲近——此人曾亲眼见过 *Sphinx stellatarum*（小豆长喙天蛾）「振翅悬停不歇」，将长喙探进花的蜜腺。此时此刻，我觉得自己同那只天蛾，倒有几分同病相怜。
-我按了护墙板上的铃。在这户纪律严明的人家，侍应竟一反常态地迟缓，我身后的门才轻轻开了。我学着珀西对仆人打交道的做派，隔着肩膀拿腔拿调地吩咐——随即省悟情形不大对头。我回头一看，只见门口塞进一颗似乎无身的、凸出的脑袋，黑纽扣般的小眼睛分在一只长长长鼻子两侧。随后这身子的其余部分才勉强挤了进来。是亚当·瓦格特。
-盖伊·福克斯本人提着灯笼在火药桶间被拿住的那一刻，想必也就是亚当·瓦格特这副模样。有一阵，我只能在一阵记忆的旋涡里回瞪着他。待我终于找回舌头，厉声质问他怎么来的、在这宅子里做什么，他爆出一阵长长的、咕噜咕噜、憋在喉咙里的大笑。我本来就在坏脾气里——塞尔本的甘甜也无济于事。他还是个孩子的时候，就是我最深恶痛绝的人；如今他是个成年的男人了，还同当年在斯通科特隔着厨房窗户、就着月光冲我吼的时候一样蠢、一样滑稽。他的愚蠢与无礼气得我几乎说不出话。
-也许这蠢货正像初进新居的猫一样浑身不自在，见着一张熟脸，不过是表达他的欢喜与亲热。可我顾不上揣摩动机。唯恐他的嗓门被人听见，我心里烧着一把急火，一门心思只想叫他清醒过来。
-
-===Original===
-
-I shook my fists at him! and stamped my foot on the Turkey carpet﻿—as if in snow. He watched me in a stupefaction of admiration, but at length his face solemnified, and he realized that my angry gestures were not intended for his amusement.
-His mouth stood open, he shook his head, and, unless my eyes deceived me, set back his immense ears.
-“Beg pardon, miss, I’m sure,” he stuttered, “it was the sc-hock, and you inside the book there, and the old times like; and even though they was telling me that there was such a﻿—such a young lady in the house.﻿ ﻿… But I won’t utter a word, miss, not me. Only,” he stared round at the closed door and lowered his voice to an even huskier whisper, “except to tell you that Pollie’s doing very nicely, and whenever I sees her﻿—well, miss, that thunderstorm and the old cow!”
-At this his features gathered together for another outburst, which I succeeded in stifling only by warning him that so long as he remained at Mrs. Monnerie’s he must completely forget the old cow and the thunderstorm, and never address me in company, or even glance in my direction if we happened to be together in the same room.
-“Mrs. Monnerie would be extremely angry, Adam, to hear you laughing in the library; and I am anxious that you should be a credit to Lyndsey in your new situation.”
-“But you rang, miss﻿—at least the library did,” he replied, now thoroughly contrite, “and Mr. Marvell said, ‘You go along, there, Waggett, second door right, first staircase,’ so I come.”
-“Yes,” I said, “but it was a mistake. A mistake, you understand. Now go away; and remember!”
-A few minutes afterwards, Marvell himself discreetly entered the room; merely, as it would appear, to adjust the angles of a copy of the *Spectator* that lay on the table.
-“It’s very close this morning,” I remarked, with as much dignity as I could muster.
-“It is indeed, miss,” said Marvell, stooping sedately to examine my bell-push. He rose and brushed his fingers.
-“They say, miss, the electricity gets into the wires, when thunder’s in the air. A wonderful invention, but not, as I am told, entirely independent of changes in the weather. I hope, miss, you haven’t been disturbed.﻿ ﻿…”
-
-===Chinese===
-
-我朝他挥拳头！还在土耳其地毯上跺脚——仿佛跺在雪里。他望着我，钦佩得发怔；可末了他的脸郑重起来，明白了我的怒容并非供他取乐。
-他张着嘴，摇着头，而且——除非我眼花——把那对大耳朵也朝后收了收。
-「请小姐恕罪，实在对不住，」他结结巴巴地说，「是受、受惊了，您坐在书里头，跟从前一个样；虽说他们同我说过，宅里有这么位——这么位小姐。……我一个字也不会说，小姐，我才不说呢。只是，」他环视紧闭的房门，把嗓门压得更哑更低，「只是告诉您，波莉挺好的，每回我见着她——唉，小姐，那场雷雨，还有那头老母牛！」
-说到这儿，他的五官又聚拢起来预备再爆发一轮，我好不容易才按下去——方法是警告他：只要他还在莫纳里太太府上当差，就必须把老母牛和那场雷雨忘个干净，当着人绝不许同我说话，哪怕我俩碰巧同在一间屋里，连朝我这边看一眼也不许。
-「莫纳里太太要是听见你在书房里大笑，会气坏的，亚当；我盼着你在新差事上给琳德赛争气。」
-「可是您按铃了，小姐——至少书房按了，」他答道，这回是彻底的悔罪，「马维尔先生说：『你去吧，瓦格特，右边第二扇门，第一道楼梯。』我就来了。」
-「是，」我说，「可那是个误会。误会，你明白。走吧；记住！」
-几分钟之后，马维尔本人不动声色地进了屋；看那样子，不过是来摆正桌上一份《旁观者》的角度。
-「今天上午真闷，」我说，尽量端出威严。
-「确实，小姐，」马维尔说着，从容俰身查看我的铃键。他直起身，弹了弹手指。
-「据说，小姐，空气里打雷的时候，电会钻进线路。了不起的发明，不过据我所知，也并非全然不受天气变化的影响。希望小姐没有受扰。……」
-
-===Original===
-
----
-When Susan, even paler and quieter than usual, presently looked into the library, she found its occupant still on the floor and brooding over the browns and greys, the roses and ochres, of a complete congregation of *Sphingidae*. She stooped over me, sprawling in so ungainly a fashion across my book.
-“Moths, this morning? What a very learned person you will become.” Her voice was a little flat, yet tender; but I was still in the sulks, and made no answer.
-“I suppose,” she began again, as if listlessly, and straying over to the window, “I suppose it is very pleasant for you, seeing so much of your friend, Miss Bowater?”
-Caution whispered a warning, and I tried to wriggle out of an answer by remarking that Fanny’s mother was the kindest woman in the whole world.
-“Where is she now?”
-“In Buenos Aires.”
-“Really? How curious family traits are. The very moment I saw Miss Bowater I was quite certain that she was intended for an adventurous life; and didn’t you say that her father was an officer in the merchant service? What is he like?”
-“Mr. Bowater? He died﻿—out there, only a week or two ago.”
-“How very, very sad,” breathed Susan. “And for Miss Bowater. I never even guessed from her manner that she was in trouble of that kind. And that, I suppose, shows a sort of courage. You were perfectly right; she is lovely and clever. The face a little hard, don’t you think, but *very* clever. She seems to be prepared for what Aunt Alice is going to say long before she says it. And I, you know, sometimes don’t notice even the sting till﻿—till the buzzing is over.” She paused. “And you were able to make a real friend of her?”
-Susan had not the patience to wait until I could sort out an answer to this question. “I don’t want to be intrusive,” she went on hurriedly, “to﻿—to ask horrid questions; but is it true, you dear thing, that you may some day be leaving us?”
-“Leaving you?” I echoed, my thoughts crouching together like chicks under a hen.
-The reply came softly and reluctantly in that great cistern of air.
-“Why, I understood﻿—to be married.”
-I leant heavily on my hands, seeing not the plumes and colours of the Sphinxes that swam up at me from the page, but, as if in a mist between them and me, the softly smiling face of Fanny. At last I managed to overcome the slight physical sickness that had swept over me.
-
-===Chinese===
-
----
-不多时，苏珊朝书房里张望，她比平日更白、更静。她看见书房的占用者还趴在地板上，对着一整群 *Sphingidae*（天蛾科）的褐与灰、玫瑰色与赭黄色出神。她俰身看我——我正以那样不雅的姿势横摊在我的书上。
-「今天上午研究蛾子？您将来要成多有学问的人呀。」她的声音有点平，却温柔；可我还在怄气，没有应声。
-「我想，」她又开口，仿佛心不在焉地踱到窗边，「我想，常常见到您的朋友鲍沃特小姐，您一定很快活吧？」
-谨慎在我耳边嘀咕了一句警告，我便想滑开去，只说范妮的母亲是全天下最善良的女人。
-「她现在在哪儿？」
-「布宜诺斯艾利斯。」
-「真的？家族的品性真是奇妙。我一见鲍沃特小姐就断定，她天生该过冒险的日子；您不是说过，她父亲是商船上的军官？他是什么样的人？」
-「鲍沃特先生？他故去了——就在那边，一两个星期之前。」
-「多么、多么伤心啊，」苏珊轻叹。「对鲍沃特小姐更是。我从她的举止里竟一点没猜出她有那样的心事。这想必也算一种勇气。您说得全对；她又可爱又聪明。那张脸稍微硬了点，您不觉得吗，可是*非常*聪明。爱丽丝姨妈要说的话，她好像还没等开口就先有了准备。而我呢，您知道，有时候连那根刺都没觉出来——直到嗡嗡声都过去了。」她顿了顿。「这么说，您同她结成了真正的朋友？」
-苏珊没有耐性等我理出一个答案。「我不想打听，」她急忙接着说，「不——不想问讨厌的问题；可是这是真的吗，亲爱的，您有一天可能要离开我们？」
-「离开你们？」我学了一遍，心思像母鸡翅膀底下的小鸡挤作一团。
-回答在那口巨大的空气蓄水池里轻轻地、不情愿地传来。
-「哦，我听说——要结婚了。」
-我沉沉地撑着双手，眼前浮上来的，不是书页里那些天蛾的羽饰与斑斓，而仿佛是一层雾，隔在我与书之间——雾里是范妮那张柔柔微笑的脸。末了，我才勉强压下那一阵掠过全身的轻微的恶心。
-
-===Original===
-
-“Susan”; I said, “if a friend betrayed the very soul out of your body, what would you do? where would you go?”
-“Betray! I, my dear?” and she broke into a confused explanation.
-It was a remark of Percy’s she had been referring to, a silly, trivial remark, not, she was sure, intended maliciously. Why, everyone teased everyone. Didn’t she know it? And especially about the things that were most personal, “and, well, sacred.” It was nothing. Just that; and she should not have repeated it.
-“Tell me exactly, please,” said I.
-“Well, Aunt Alice was talking of marriage; and Miss Bowater smiled. And Aunt Alice﻿—you know her mocking way﻿—asked how, at her age﻿—Miss Bowater’s﻿—she had learned to look at the same time both charming and cynical. ‘Don’t forget, my dear,’ they were her very words, ‘that the cynicism wears the longer.’ But Miss Bowater laughed, and changed the subject by asking if she could do anything for your headache. It was the afternoon, you remember, when you were lying down. That was all.”
-“And Mr. Maudlen?”
-The fair cheek reddened. “Oh, Percy made a joke﻿—about you. Just one of his usual horrid jokes. My dear”﻿—she came and knelt down beside me and laid her gentle hand on my shoulder; “don’t look so﻿—so awful. It’s only how things go.”
-I drew the hand down. It smelled as fresh and sweet as jessamine.
-“Don’t bother about me, Susan,” I said coldly. “Just leave me to my moths. I could show you scorpions and hornets ten times more dangerous than a mere Death’s Head. You don’t suppose I care? Why, as you say, even God has His little joke with some of us. I’m quite used to it.”
-“Don’t, don’t,” she implored me. “You are overtired, you poor little thing. You go on reading and reading. Why, your teeth are chattering.”
-A faint brazen reverberation from out of the distance increased in intensity and died away. It was Adam performing on the gong. Susan had tried to be kind to me, to treat me as if I were a normal fellow-being. I pressed the cool fingers to my lips.
-“There, Susan,” I said, with cheerful mockery, “except for my father and mother, I do believe you are the first life-size or any-size person I have ever kissed. A midget’s gratitude!”
-Ever so slightly the fingers constricted beneath my touch. No doubt there was a sensation of the spidery in my embrace.
-
-===Chinese===
-
-「苏珊，」我说，「倘若一个朋友把你连魂带身都出卖了，你会怎么做？又会去哪儿？」
-「出卖！我吗，亲爱的？」她慌乱地分辩起来。
-她指的原来是珀西的一句闲话，一句傻乎乎、无关痛痒的话，她敢肯定没有恶意。哎呀，谁都爱打趣谁。这她还能不知道？尤其是拿那些最私人的、「嗯、也最神圣的」事情。没什么大不了。就这些；她本不该学说的。
-「请原原本本告诉我，」我说。
-「嗯，爱丽丝姨妈正说着婚姻；鲍沃特小姐笑了笑。爱丽丝姨妈——您知道她那种嘲弄的口气——问她在她那个年纪——鲍沃特小姐的年纪——是怎么学得又妩媚又愤世的。『别忘了，亲爱的，』这是她的原话，『愤世那一边更经磨。』可鲍沃特小姐笑了，把话岔开，问能不能为您头疼的事帮上什么忙。就是那天下午，您记得吗，您正躺着。就这些。」
-「莫德伦先生呢？」
-那白皙的脸颊红了。「哦，珀西开了句玩笑——关于您的。就是他惯常那种缺德的玩笑之一。亲爱的，」——她走过来跪在我身旁，把温柔的手搭上我的肩；「别这副——这副吓人的样子。事情本来就是这样。」
-我把那只手拉下来。它闻起来像素馨花一样新鲜香甜。
-「不用替我操心，苏珊，」我冷冷地说。「把我留给我的蛾子吧。我可以指给你看蝎子和黄蜂，比一只区区骷髅天蛾凶十倍。你以为我在乎吗？嗐，就像你说的，连上帝对他造的我们中的某些人，也免不了开开小玩笑。我早惯了。」
-「别这样，别这样，」她恳求我。「您太累了，您这可怜的小东西。您读啊读啊读个没完。瞧，您的牙齿都在打架。」
-远处一阵微弱的铜锣回响渐渐增强，又消逝。是亚当在敲锣。苏珊本想待我好，把我当一个正常的同类看待。我把那凉凉的手指按上唇。
-「喏，苏珊，」我说，带着快活的嘲弄，「除了我父亲和母亲，我相信你是我头一个亲吻过的人——不论原尺寸还是任何尺寸。一个侏儒的感激！」
-那手指在我唇下极轻微地蜷了一蜷。毫无疑问，我的拥抱里带着一种蛛丝般的触感。
-
-### XLI / 四十一
-===Original===
-
-But a devil of defiance had entered into me. With a face as snakily sweet as I could make it, I made my daintiest bow to Mrs. Monnerie’s guests﻿—to Lord Chiltern, a tall, stiffish man, who blinked at our introduction almost as solemnly and distastefully as had Mrs. Bowater’s Henry, and to Lady Diana Templeton. A glance at this lady reminded me spitefully of an old suspicion of mine that Mrs. Monnerie usually invited her duller friends to luncheon and the clever to dinner. Not that she failed to enjoy the dull ones, but it was in a different way.
-A long, gilded Queen Anne mirror hung opposite my high chair, so that whenever I glanced across I caught sight not only of myself with cheeks like carnations above my puffed blue gown, but also of Adam Waggett. Ever and again his red hand was thrust over my shoulder﻿—the hand that had held the wren. And I was so sick at heart﻿—on yet another wren’s behalf﻿—that I could hardly repress a shudder. Poor Adam; whenever I think of him it is of a good, yet weak and silly man. He has found his Eden, so I have heard, in New Zealand now, and I hope he has forgiven my little share in his life.
-Throughout that dull luncheon my tongue went mincing on and on﻿—in sheer desperation lest anyone should detect the state of mind I was in. With pale eyes Percy sniggered over his soup. Susan was silent and self-conscious. Captain Valentine frowned and nibbled his small moustache. Lady Diana Templeton smiled like a mauve-pink snapdragon, and Mrs. Monnerie led me on. It was my last little success. Luncheon over, I was helped down from my chair, and allowed “to run away.”
-What was it Lord Chiltern was saying? I paused on the threshold: “An exquisite little performance. But isn’t it a little selfish to hide her light under your admirable bushel, Mrs. Monnerie? The stage, now?”
-“The stage!” exclaimed Mrs. Monnerie in consternation. “The child’s as proud as Lucifer. She would faint at the very suggestion. You have heard her deliciously sharp little tongue, but her tantrums! Still, she’s a friendly and docile little creature, and I am very well satisfied with her.”
-“And not merely that”; paced on the rather official voice. “I was noticing that something in the eyes. Almost disconcertingly absent yet penetrating. She thinks. She comes and goes in them. I noticed the same peculiarity in poor Willie Arbuthnot’s.
-
-===Chinese===
-
-可一股反抗的魔鬼已钻进我心里。我摆出一副蛇一般甜的脸，向莫纳里太太的宾客们行了个我最精致的屈膝礼——给奇尔滕勋爵，一位高挑、略倯的先生，引见时他眨着眼，那份郑重与嫌恶，几乎不亚于鲍沃特太太的亨利；也给黛安娜·坦普尔顿夫人。瞤一眼这位夫人，我便恶毒地想起自己一桩旧疑心：莫纳里太太向来请较乏味的朋友吃午饭，请聪明的吃晚饭。倒不是乏味的她不受用，只是受用的方式不同。
-我高椅对面挂着一面安妮女王时代的镀金长镜，因此每逢望过去，我看见的不单是蓬起的蓝裙上头、康乃馨似的双颊的自己，还有亚当·瓦格特。他的红手时不时从我肩头探过来——那只握过鹪鹩的手。我心中那样作呕——为着又一只鹪鹩——几乎压不住一阵战栗。可怜的亚当；每当想起他，我想起的都是一个善良、却软弱而愚蠢的人。听说他如今已在新西兰找到了他的伊甸园；但愿他已宽恕我在他生命里那小小的一份。
-那顿乏味的午餐里，我的舌头一直细步碎行——纯粹出于绝望，生怕有人察觉我的心境。珀西隔着汤，用苍白的眼窃笑。苏珊沉默而拘谨。瓦伦丁上尉皱着眉，小口咬他的小胡子。黛安娜·坦普尔顿夫人笑着，像一朵淡紫粉的金鱼草；莫纳里太太则一路引逗我。这是我最末一次小小的成功。午餐已毕，我被人从椅上抱下，获准“跑开去玩”。
-奇尔滕勋爵在说什么？我在门槛上停住：“一场精美的小小演出。可是，把她藏进您那只可敬的斗底下，莫纳里太太，岂不有点自私？如今这世道，舞台怎么样？”
-“舞台！”莫纳里太太惊惶失色。“这孩子骄傲得跟路西法一样。光提一句她就要晕倒。您已领教过她那张甜里带刀的小嘴了，可她的脾气！不过，她到底是只友好友驯的小东西，我对她非常满意。”
-“还不止呢”；那副近乎官腔的嗓音踱着方步。“我方才留意到她眼睛里的什么。恍惚得出奇，却又透辟。她会思考。她在那双眼睛里来来去去。可怜的威利·阿巴思诺特眼里，我也见过这同一种特质。
-
-===Original===
-
-And this little creature is scarcely more than a child.”
-“I think it is *perfectly* sad, Lord Chiltern,” broke in a reedy, vibrating voice. “In some circumstances it would be *tragic*. It’s a mercy she does not realize﻿ ﻿… *habit*, you know.﻿ ﻿…”
-Listeners seldom hear such good things of themselves. Why, then, was it so furious an eavesdropper that hastened away with a face and gesture worthy of a Sarah Siddons!
-No: my box remained locked. Yet, thought I, as I examined its contents, any dexterous finger could have opened that tiny lock﻿—with a hairpin. And how else could my secret have been discovered? Fleming or Fanny﻿—or both of them: it maddened me to think of them in collusion. I would take no more risks. I tore Mr. Anon’s letter into fragments, and these again into bits yet smaller, until they were almost like chaff. These I collected together and put into an envelope, which I addressed in sprawling capitals to Miss Fanny Bowater, at No. 2.
-Then for a sombre half-hour I communed intensely at the window with my Tank. It was hot and taciturn company﻿—not a breath of air stirred my silk window-blind﻿—yet it managed to convey a few home truths, and even to increase the light a little in which I could look at the “bushel.” There *were* “mercies,” I suppose. Out of the distance rolled the vague reverberation of the enormous city. I watched the sparrows, and they me. When the time came for my afternoon walk, I put on my hat, with eyes fixed on my letter, and, finally﻿—left it behind me.
-Was it for discretion’s sake, or in shame? I cannot say, but I remember that during my slow descent to the empty hall I kept my eyes fixed with peculiar malignity on the milk-white figure of a Venus (not life-size, thank Heaven), who had been surprised apparently in the very act of entering the water for a bathe. Why I singled her out for contempt I cannot say; for she certainly looked a good deal more natural and modest than many of the fine ladies who heedlessly passed her by. It was merely my old problem of the Social Layers over again. And my mind was in such a state of humiliation and discomfort that I hadn’t the energy even to smile at a marble goddess.
----
-Fanny was awaiting me on my return. A strand of hair was looped demurely and old-fashionedly round each small ear; her clear, unpowdered skin had the faint sheen of a rose.
-
-===Chinese===
-
-——而这个小东西，几乎还是个孩子。”
-“我认为这*十足*可悲，奇尔滕勋爵，”一个细而颤的嗓音插进来。“在某些境况下，这会是*悲剧*。幸而她并不自觉……*习惯*，您知道。……”
-偷听的人难得听见人这样夸自己。那么，何以那个愤然遁去的偷听者，脸上与身段里满是萨拉·西登斯式的悲怆！
-不：我的箱子还锁着。然而，我检视其中物件时想，任何灵巧的手指都能打开那把小锁——用一根发夹。我的秘密还能怎样泄露？弗莱明，或者范妮——或者两人合谋：一想他们串通，我便发狂。我不再冒险了。我把安农先生的信撕成碎片，碎片再撕成更小的碎屑，直到几乎成了谷壳。我把它们拢到一起，装进一只信封，用歪歪扭扭的大写字母写上：范妮·鲍沃特小姐收，二号宅。
-随后，我阴沉地在窗前同我的“水塔”恳谈了半个钟头。那是炎热而缄默的同伴——丝绸窗帘纹丝不动——却仍设法递给我几句逆耳的实话，甚至替我借来看待那只“斗底”的光增添了一点。所谓“幸而”，我想也*确有*。远处滚来庞大城市隐约的回响。我看麻雀，麻雀看我。到了午后散步的时辰，我戴上帽子，眼睛盯着那封信，最后——把它撞在了身后。
-是为谨慎，还是为羞耻？我说不上；只记得缓缓下楼去空荡的门厅时，我的眼睛怀着特别的歹意，死盯住那尊乳白色的维纳斯像（幸而不足真人尺寸）——她显然正要下水沐浴，被抓了个正着。为何单单挑她鄙夷，我说不上；她实在比许多昂然走过她身旁的贵妇，自然得多，也端庄得多。这不过又是我的老难题：“社会阶层”。而我的心正处在一团羞辱与不适里，连对一位大理石女神笑一笑的力气也没有。
----
-我回来时，范妮正等着我。一绺头发端庄而老式地盘绕着每只小耳朵；她洁净无粉的皮肤泛着玫瑰的微光。
-
-===Original===
-
-She stood, still and shimmering, in the height of pleasant spirits, yet, I thought, watchful and furtive through it all. She had come, she said, to congratulate me on my “latest conquest.”
-Mrs. Monnerie, she told me, had been pleased with my entertainment of the late First Commissioner of﻿—was it Good Works? But I must beware. “Once a coquette, Midgetina, soon *quite* heartless,” she twitted me.
-To which I called sourly, as I stood drying my hands, that pretty compliments must be judged by where they come from.
-“Come from, indeed,” laughed Fanny. “He’s a positive Peer of the Realm, and baths, my dear, every morning in the Fount of Honours. You wouldn’t be so flippant if﻿ ﻿… hallo! what’s this? A letter﻿—addressed to *me*! Where on earth did this come from?”
-Heels to head, a sudden heat swept over me. “Oh,” said I hollowly, “that’s nothing, Fanny. Only a little joke. And now you are here﻿—But surely,” I hurried on, “you don’t really like that starched-up creature?”
-But Fanny was holding up my envelope between both her thumbs and forefingers, and steadily smiling at me, over its margin. “A joke, Midgetina; and one of your very own. How exciting. And how bulgy. May I open it? I wouldn’t miss it for the world.”
-“Please, Fanny, I have changed my mind. Let me have it. I don’t feel like jokes now.”
-“But honestly, *I* do. Some jokes have such a deliciously serious side. Besides, as you have just come in, why didn’t this go out with you?” To which I replied stubbornly that it was not her letter; that I had thought better of it; and that she had no right to question me if I didn’t want to answer.
-“I see.” Her voice had glided steadily up the scale of suavity. “It’s a bit more of the dead past, is it? And you don’t like the﻿—the fragrance. But surely, if we are really talking about rights﻿—and, according to my experience, there are none too many of them knocking about in this world﻿—surely I have the right to ask what pulpy mysteries are enclosed in an envelope addressed to me in what appears to be a feigned ca﻿—calligraphy? Look. I am putting the thing on the floor so that we shall be on﻿—well﻿—fairly equal terms. Even your sensitive Sukie could not be more considerate than that, could she? All I want to know is, what’s inside that envelope? If you refuse to say, well and good. I shall retire to my maidenly couch and feed on the blackest suppositions.”
-
-===Chinese===
-
-她亭亭立着，光润明洁，兴致高到了顶点；然而我想，那高兴致底下，处处是警惕与鬼祟。她来，她说，是恭贺我“最新征服”的。
-莫纳里太太，她告诉我，对我款待那位前任总署长官很满意——善政总署，是不是？可我得当心。“一成了卖弄风情的人，小侏儒蒂娜，很快就会*全然*没心没肺。”她打趣我。
-我站在那里擦手，酸酸地回敬：动听的恭维，得看出自何处。
-“出处，说得好，”范妮笑道。“他可是货真价实的王国贵族，亲爱的，每天早晨都在‘荣誉之泉’里沐浴。你就不该这么轻佻，要是……哎呀！这是什么？一封信——写给我的！这到底是哪儿来的？”
-从脚跟到头顶，一股热浪葛地卷过我。“哦，”我空空地说，“没什么，范妮。不过一个小玩笑。既然你来了——不过说真的，”我赶紧往下赶，“你当真喜欢那个浆得笔挺的家伙？”
-可范妮正把我的信封夹在两手的拇指与食指间举着，隔着封缘稳稳地朝我笑。“玩笑，小侏儒蒂娜；还是你自家的独一份。多带劲。还这么鼓。能拆吗？说什么我也不能错过。”
-“求你，范妮，我改主意了。给我吧。我现在没有玩笑的兴致。”
-“可说老实话，*我*有。有的玩笑，庄重的那一面妙不可言。再说，你刚进门——这信怎么没随你一块儿出去？”我倯强地回她：这不是她的信；我已回心转意；我不想答的话，她无权盘问。
-“我明白了。”她的嗓音沿着温文的音阶一路滑升。“又是那死去的过去的一角，是吧？你不喜欢那——那股香气。可说真的，既然讲起权利来——依我的经验，这世上流荡的权利本就不多——我当然有权问问：一只写着我名字、字迹疑似伪装的笔——笔迹的信封里，究竟封着什么湿软的秘密？瞧。我把它搁到地板上，这样咱们就算——呢——大致平等。就连你那位敏感的苏琪，也体贴不过如此了吧？我只想知道：那信封里是什么？你若不肯说，也好。我便退回我的闺榻，以最黑的揣测为食。”
-
-===Original===
-
-It was a cul-de-sac; and the only thing to do was to turn back boldly and get out of it.
-“Well, Fanny; I have told you that I thought better of sending it. But I am not ashamed. Even if I am wrong, I suppose you are at liberty to have your little jokes too, and so is Percy Maudlen. It’s a letter, torn up; that’s all.”
-“A letter﻿—so I guessed. Who from?”
-I gazed at her silently.
-“Yes?”
-“It’s hateful of you, Fanny.﻿ ﻿… From the hunchback.”
-Her astonishment, surely, could not have been pretence. “And what the devil, you dear, stammering little midgelet, has your miserable little hunchback to do with me? Why send his scrawls to *me*﻿—and in bits?”
-“Because,” said I, “I thought you had been making fun of him and me to﻿—the others.”
-The light hands lifted themselves; the dark head tilted a little back and askew. “*What* a roundabout route,” she sighed. But her face was false to the smooth, scornful accents. “So you suspected me of spying on you? *I* see. And gentle Susan Monnerie was kind enough to smear a little poison on the fangs. Well, Midgetina love, I tell you this. It’s safer sometimes to lose your reputation than your temper. But there’s a limit﻿—”
-“Hush,” I whispered, for I had sharper ears than Fanny even when rage had not deafened her own. I pounced on the envelope﻿—but only just in time.
-“It’s Mr. Percy, miss,” announced Fleming, “and may he come in?”
-“Hallo!” said that young man, lounging greyly into view, “a bad penny, Miss M. I happened to be passing Buszard’s just now, and there was the very thing! Miss Bowater says you have a sweet tooth, and they really are rather neat.” He had brought me the daintiest little box of French doll bonbons. I glared at it; I glared at him﻿—hardly in the mood for any more of his little jokes﻿—not even one tied up with pale-blue ribbon.
-“There’s another thing,” he went on. “Susan told us that your birthday was coming along﻿—August 25th, isn’t it? And I have proposed a Grand Birthday Party, sort of general rag. Miss M. in the Chair. Don’t you think it’s a ripping idea of mine, Miss Bowater?”
-“*Most* ripping,” said Fanny, meeting his long, slow, sneaking glance with a slight and seemingly involuntary lift of her narrow shoulder. A long look I could not share passed between them; I might have been a toy on the floor.
-“But you don’t look positively in the pink,” he turned to me. “Now, does she? Late hours, eh?
-
-===Chinese===
-
-这是一条死巷；唯一的法子，是壮着胆折回去，走出它。
-“这样吧，范妮；我已说过，我回心转意没寄它。可我并不羞愧。就算我错了，我想你也尽可以开你的小玩笑，珀西·莫德伦也一样。这是一封信，撕碎的；仅此而已。”
-“一封信——我猜着了。谁的？”
-我默默望她。
-“嗯？”
-“你真可恶，范妮。……那个驼背的。”
-她那份惊讶，决装不出来。“那你这可爱的、结结巴巴的小蠓子儿，你那位可怜的小驼背，同我究竟有哪门子相干？干吗把他的涂鸦送给*我*——还切成碎块？”
-“因为，”我说，“我以为你一直拿他和我取笑——讲给那些人听。”
-那双轻盈的手举了起来；深色的头微微后仰、侧偏。“*多么*迂回的一条路。”她叹道。可她的脸，配不上那副平静轻蔑的语调。“这么说，你疑心我暗中监视你？*我*明白了。温柔的苏珊·莫纳里又好心地在毒牙上抹了一层毒。好吧，小侏儒蒂娜亲爱的，我告诉你这个：有时丢了名声，也比丢了脾气安全。可凡事有个限度——”
-“嘘，”我悄声道，因为纵然怒火烧聋了范妮的耳朵，我的耳朵仍比她尖。我扑向信封——堪堪来得及。
-“是珀西先生，小姐，”弗莱明通传，“他可以进来吗？”
-“哈啰！”那位青年懒散地、灰扑扑地踱进视野，“一块癞钱，又滚回来啦，M小姐。我方才碰巧路过巴扎德，正撞见这玩意儿！鲍沃特小姐说您爱吃甜，这东西也真叫精致。”他给我带来一盒最玲珑的法国娃娃糖果。我瞪那盒子；瞪他——实在没心情再领受他的小玩笑——哪怕是系着淡蓝缎带的也不行。
-“还有一桩，”他续道。“苏珊告诉我们，您的生日快到了——八月二十五，对不对？我提议办一场盛大的生日会，大伙儿胡闹一场那种。M小姐坐主席。您说我的主意妙不妙，鲍沃特小姐？”
-“*妙极*了。”范妮说，迎着他那悠长、迟缓、偷偷摸摸的一瞤，瘦窄的肩膀似是不由自主地微微一耸。一道我无缘分享的长长的对视在他们之间通过；我简直是地板上的一件玩具。
-“可你瞧着实在算不得红润，”他转向我。“是不是啊？熬夜熬的，嗯？
-
-===Original===
-
-You look crumpled, doesn’t she? Cherry, too: we must have in another Vet.” The laugh died on his long lips. His eyes roved stealthily from point to point of the basking afternoon room, then once more sluggishly refastened on Fanny. I sat motionless, watching his every turn and twist, and repeating rapidly to myself, “Go away, my friend; go away, go away.” Some nerve in him must have taken the message at last, or he found Fanny’s silence uneasy. He squinnied a glinting, curious look at me, and as jauntily as self-consciousness permitted, took his departure.
-The door shut. His presence fainted out into a phantasm, and that into nothing at all. And for sole evidence of him basked on my table, beneath a thread of sunlight, his blue-ribboned box.
-“*Is*n’t he a ninny?” sighed Fanny. “And yet, my dear: there﻿—but for the grace of God﻿—goes Mr. Fanny Bowater.”
-Her anger had evaporated. There stood my familiar Fanny again, slim as a mast, her light eyes coldly shining, her bearing, even the set of her foot showing already a faint gilding of Mrs. Monnerie. She laughed﻿—looking straight across at me, as if with a challenge.
-“Yes, my dear, it’s quite true. I’m not a bit cross now. Milk and Honey. So you see even a fool may be a lightning conductor. I forgive,” she pouted a kiss from the tips of her fingers, “I forget.”
-And then she was gone too, and I alone. What an easy, consoling thing﻿—not to care. But though Fanny might forgive, she must have found it unamusing to forget. The next evening’s post brought me an exquisitely written little fable, signed “F. B.,” and entitled *Asteroida and the Yellow Dwarf*. I couldn’t enjoy it very much; though no doubt it must have been exceedingly entertaining when read aloud.
-Still Fanny did not *care*. While I myself was like those railway lines under the green bank I had seen on my journey to Lyme Regis. A day’s neglect, a night’s dews, and I was stained thick with rust. A dull and heedless wretchedness took possession of me. The one thought that kept recurring in every instant of solitude, and most sharply in those instants which pounced on me in the midst of strangers, was, how to escape.
-I put away the envelope and its contents into my box again. And late that night, when I was secure from interruption, I wrote to Wanderslore.
-
-===Chinese===
-
-你瞧着皱巴巴的，是不是？彻丽也是：又得请一位兽医了。”笑声在他长长的唇上熄灭。他的眼睛鬼祟地在这午后暖洋洋的房间里逐点逡巡，随后又懒懒地重新钉住范妮。我一动不动坐着，看他每一扭每一拐，心里飞快地念：“走吧，我的朋友；走吧，走吧。”他体内某根神经想必终于收到了讯息，或是觉得范妮的沉默不好受。他斜眼溜来一道闪亮而好奇的目光，随即在自我意识的许可范围内尽量轻快地告辞了。
-门合上。他的存在感淡成一缕幻影，幻影又淡成乌有。唯一能证明他来过的，是我桌上一缕阳光下沐着的、那系蓝缎带的盒子。
-“他*岂不是*个蠢货？”范妮叹道。“然而，亲爱的：若非上帝恩典，站在那儿的，就是范妮·鲍沃特先生。”
-她的怒气已蒸发殆尽。我熟悉的那个范妮又立在那里：纤瘦如桅杆，浅色的眼睛冷冷发亮，那做派——连站立的脚法——都已镀上莫纳里太太的一层淡金。她笑了——直直望向我，仿佛下一道战书。
-“是，亲爱的，全是真的。我此刻一点不恼了。牛奶与蜂蜜。你瞧，连傻瓜也能当避雷针。我饶恕，”她从指尖啄出一个飞吻，“我忘却。”
-随后她也去了，只剩我一人。不在乎——这是何等轻易、何等慰藉的事。可范妮虽能饶恕，忘却之于她想必乏味。次日傍晚的邮班，送来一篇写得玲珑剔透的小寓言，署名“F. B.”，题名《小行星与黄矮人》。我没大能领受；虽然朗读出来，想必极尽妙趣。
-范妮终究不*在乎*。而我呢，像去莱姆里吉斯路上所见绿堤下那几条铁轨：一天的怠慢、一夜的露水，便锈迹斑斑。一种沉钝而不自知的凄惶占据了我。在每一个独处的瞬间——尤其在那人群中突然扑上我的瞬间——反复浮现的念头只有一个：如何逃走。
-我把信封和里面的碎屑重新收进箱子。当夜深人静、再无人打扰时，我给旺德斯洛写了信。
-
-===Original===
-
-Nibbling a pen is no novelty to me, but never in all my life have I spent so blank and hideous an hour merely in the effort to say No to one simple question so that it should sound almost as pleasant as Yes, and far more unselfish. “Throw the stone,” indeed; when my only desire was to heal the wound it might make.
-Thank goodness my letter was kinder than I felt. My candelabra burned stilly on. Cold, in the blues, I stood in my dressing-gown and spectacling my eyes with my hands, looked out of the chill glass into the London night. Only one high garret window shone out in the dark face of the houses.﻿ ﻿… Who, where, was Willie Arbuthnot with the peculiar eyes? Had Lord Chiltern a tank on his roof﻿—his backyard? What a fool I had been to abandon myself and come here. If they only knew how I despised them. And the whole house asleep. So much I despised them that not until I was dressing the following morning did I stoop into my Indian mirror to see if I could discover what Lord Chiltern had meant.
-During the next few weeks Mrs. Monnerie﻿—with ample provocation﻿—almost yawned at sight of me. In a bitter instant of rebellion our eyes met. She detected the “ill-wish” in mine, and was so much taken aback by it that I should hardly have recognized the set face that glared at me as hers at all. Well, the fancier had wearied of her fancy﻿—that was all. If I had been just an ordinary visitor, she would soon have washed her hands of me. But I was notorious, and not so easily exchanged as bronchitic Cherry had been for her new Pekinese, Plum.
-Possibly, too, the kind of aversion she now felt against me was a closer bond than even virtuosity or affection. She would sit with a sullen stare under her heavy eyelids watching me grow more and more heated and clumsy over my scrap of embroidery or my game of Patience. Meanwhile Chakka would crack his nut, and with stagnant eye sidle thievishly up and down the bars of his cage; while Plum gobbled up dainties or snored on his crimson cushion. We three.
-Usually I was left pretty much alone; and what plans Mrs. Monnerie was turning over to dispose of me were known only to herself. What to do; where to hide; how to “make myself small” during those torpid August days, I hardly knew. My one desire was to keep out of sight.
-
-===Chinese===
-
-咬笔杆于我不是新鲜事；可我平生从未为着把一个简单的“不”字说得几乎同“好”一样悦耳、还远显得无私，熬过如此空白、如此难堪的一个钟头。何止“扔石头”；我唯一的愿望，是治愈它可能砸出的伤。
-谢天谢地，我的信比我的心肠仁慈。烛台静静燃着。又冷又沮丧，我裹着晨袍站着，双手圈在眼上作镜架，隔着冰凉的玻璃望进伦敦的夜。漆黑的楼面上，只有一扇高高的阁楼窗亮着。……那个眼神奇特的威利·阿巴思诺特，是谁？在哪儿？奇尔滕勋爵的屋顶上——后院里——也有一座水塔吗？我竟自暴自弃跑到这里来，多么傻。他们若知道我多么鄙视他们就好了。而满宅都睡着。我鄙视他们鄙视到这步田地：直到次日清晨穿衣，才俯身凑进我的印度镜，看看能否发现奇尔滕勋爵那话的意思。
-随后几个星期，莫纳里太太——也不无充分的缘由——一见我几乎要打哈欠。一次怨苦的反叛瞬间，我们的目光相遇了。她捉到了我眼里那道“凶光”，惊愕得那一张绷紧瞪视我的脸，我简直认不得是她的。唉，收藏家对自己的藏品腻了——不过如此。我若只是寻常宾客，她早净手撞开我了。可我是件名物，不像害支气管炎的彻丽那样，说换就换成她的新京巴“普拉姆”。
-说不定，她此刻对我怀的这层憎厌，比才艺或宠爱还是更紧的一种联结。她会坐在那儿，厚重眼睑下闷闷地瞪着，看我对着一小方刺绣或一局单人牌戏，越来越心浮气躁、笨手笨脚。其间，查卡磕着它的坚果，眼球呆滞，鬼鬼祟祟地在笼栏间蹭来蹭去；普拉姆则吞食珍馐，或猩红垫上打鼾。我们仨。
-通常并没人来扰我；至于莫纳里太太翻来覆去盘算着怎样打发了我的那些计划，只有她自己知道。做什么；藏哪儿；在那八月滞闷的日子里怎样“把自己变小”——我全不知晓。我唯一的愿望，是躲开众人的眼。
-
-===Original===
-
-One afternoon, I remember, after brooding for some hours under a dusty lilac bush in the Square garden, I strayed off﻿—my eyes idly glancing from straw to hairpin to dead match in the dust﻿—down a narrow deserted side street that led to a Mews. A string of washing hung in the sunlight from the windows. Skirting a small public house, from which the smell of beer and spirits vapoured into the sunshine, I presently found myself in a black-green churchyard among tombstones.
-A clear shadow slanted across the porch, the door of the church stood open, and after pausing for a moment on its flagstones, I went in. It was empty. Stone faces gazed sightlessly from its walls. Two red sanctuary lamps hung like faint rubies in the distant chancel. I dragged out a cushion and sat down under the font. The thin, cloudy fragrance that hung in the gloom of the coloured windows stole in through my nostrils, drugged my senses. Propping my chin on my hands, I looked up through the air into the dark roof. A pendulum ticked slowly from on high. Quiet began to steal over me﻿—long centuries of solitude had filled this vacancy as with a dream.
-It was as if some self within me were listening to the unknown﻿—but to whom? I could not answer; I might as well have been born a pagan. Was this church merely the house of a God? There were gods and temples all over the world. Was it a house of *the* God? Or only of “their” God? In a sense I knew it was also *my* God’s, but how much more happily confident of His secret presence I had been in wild-grown Wanderslore. Did this mean that I was actually so much alone in my world as to be different from all other human beings?
-A fluttering panic swept through my mind at the muffled thumping of the invisible pendulum. I had forgotten that time never ceased to be wasting. And the past stretched its panorama before my eyes: No. 2; the public house with the solitary thinking man I had seen, pot in hand, staring into the sawdust; and this empty, cavernous silence. Then back and back﻿—Lyme Regis, Mrs. Bowater’s﻿—and Fanny, Lyndsey, my mother and father, the garden. No sylphs of the air, no trancing music out of the waters now! It was as if the past were surrounded with a great wall; and the future clear and hard as glass. You might explore the past in memory: you couldn’t scale its invisible walls.
-And there was Mr.
-
-===Chinese===
-
-记得一天下午，在广场花园一丛蒙尘的丁香下闷坐了几个钟头之后，我信步走开了——眼睛懒懒地扫过尘土里的草秆、发夹、火柴头——拤进一条通往马厩巷的窄而冷清的侧街。一线晾晒的衣物从窗口垂在阳光里。绕过一家小酒馆——啤酒和烈酒的气味蒸腾进日光——不多时，我发现自己已置身一座黑绿色的教堂墓园，坟碑之间。
-清晰的影子斜过门廊，教堂的门开着，我在石阶上略停了停，走了进去。里面空无一人。石雕的脸从墙上无目地凝望。两盏红色的圣坛灯，悬在远处唱诗班席，像两粒黯淡的红宝石。我拖出一只跪垫，在圣水盆下坐定。彩色玻璃的幽暗里悬浮的那缕稀薄而迷蒙的香气，悄悄钻进我的鼻孔，麻醉了我的感官。我双手支着下巴，透过空气仰望幽暗的屋顶。一具钟摆自高处缓缓滴答。静谧开始偷偷漫上我——漫长的世纪积下的孤寂，已把这份空虚填得像一场梦。
-仿佛我体内某个自我，正在倾听那未知者——可听的是谁？我答不上；我不啻生来就是个异教徒。这座教堂仅仅是一位神明的宅邸吗？世上到处是神明与庙宇。它是*那位*上帝的宅邸吗？还是仅属“他们的”上帝？某种意义上，我知道它也属*我的*上帝；可是在野生的旺德斯洛，我对祂隐秘临在的信心，曾何等快乐笃定。这岂不意味着，我在我的世界里，竟孤独得与全人类都不同了？
-看不见的钟摆闷闷一击，一阵扑翅似的恐慌扫过我心。我竟忘了时间从不停止虚掷。过去在我眼前铺开画卷：二号宅；那家酒馆里我曾见的孤身的沉思者，执杯望进锯末；还有这空洞的寂静。再退，再退——莱姆里吉斯，鲍沃特太太家——还有范妮，琳德赛，我的父母，园子。如今再没有空气的精灵，再没有水面传来的迷醉乐音！仿佛过去围着一道高墙；未来则明澈坚硬如玻璃。过去你尽可以在记忆里探察：你却攀不上它那无形的墙。
-还有克林布尔——
-
-===Original===
-
-Crimble﻿—an immeasurable distance away; yet he had still the strange power to arrest me, to look out on me in my path. Must the future be all of its piece? I stopped thinking again, and my eyes wandered over my silk skirt and shoes.
-My ghost! there was no doubt I was an exceedingly small human being. It may sound absurd, but I had never *vividly* realized it before. And how solemnly sitting there﻿—like a spider in wait for flies. “For goodness’ sake, Miss M.,” I said to myself, “cheer up. You are being deadly dull company﻿—always half afraid. They daren’t really do anything to you, you know. Face it out.” And even while I was muttering, I was reading the words cut into a worn tombstone at my feet: “Jenetta Parker”﻿—only two-and-twenty, a year older than I. Yet she had lain here for two whole centuries and more. And beneath her name I spelled out her epitaph:﻿—
-
-> “Ah, Stranger, breathe a sigh:
-
-For, where I lie,
-
-Is but a handful of bright Beauty cast:
-
-It was; and now is past.”
-
-I repeated the words mechanically again and again; and, as if in obedience to her whisper, a much more niggardly handful of none too bright a beauty did breathe a sigh and a prayer﻿—part pity, part melancholy, and all happiness and relief. I kissed my hand to Jenetta; crossed myself and bowed to the altar﻿—dulled gems of light the glass﻿—and emerged into the graveyard. A lamp had been lit. An old man was shuffling along behind me; he had come to lock up the church. For an instant I debated whether or not to scuttle off down the green-bladed cobbles of the Mews and﻿—trust my luck. No: the sight of a Punch and Judy man gobbling some food out of a newspaper at the further corner scared me out of *that* little enterprise. Dusk was settling; and I edged back as fast as I could to No. 2.
-But it did me good﻿—that visit. It was as if I had been looking back and up at my own small skull on a high shelf in some tranquil and dingy old laboratory﻿—a few bottles, a spider’s web, and an occasional glint of moonlight. How very brief the animation for so protracted a peace.
-
-===Chinese===
-
-——先生，隔着无可计量的远；却仍持有那股奇力，能攋住我，在我路上向外望我。未来必得是浑然一块吗？我又止了思，目光游过我的绸裙和鞋。
-天哪！毫无疑问，我是个极小的人。听着荒唐，可我此前从不曾*鲜活地*意识到这一点。而且坐在那里多么庄严——像一只守候苍蝇的蜘蛛。“看在老天分上，M小姐，”我对自己说，“振作。你这同伴乏味得要命——总是一半在怕。他们其实不敢把你怎样，你知道。撑到底。”我一面咕哝，一面已读起脚边一方磨旧墓碑上镌的字：“珍妮塔·帕克”——年仅二十二，比我大一岁。她却已在此躺了整整两个世纪还多。我在她名字底下，拼出了她的碑铭：——
-
-> “啊，过客，请叹息一声：
-> 因我长眠之处，
-> 不过是一掬明媚的美，撒落尘中：
-> 曾在；而今已成空。”
-
-我机械地把这几句念了一遍又一遍；而仿佛遵着她的低语，一掬远不及她明媚、也吝啬得多的美，果真叹出了一口气、一段祷词——半是怜惜，半是忧郁，而全是幸福与解脱。我朝珍妮塔飞了个吻手；在胸前画了十字，向圣坛一躬身——玻璃是几粒黯淡的光宝石——便步出墓园。灯已点亮。一个老人趿沓着跟在我身后；他是来锁教堂的。有一瞬我盘算要不要顺着马厩巷绿苔卵石一溜了之——碰碰运气。不：远处街角一个潘趣先生正就着报纸大嚼什么，这一幕把我那桩小事业吓黄了。暮色四合；我贴着边，尽快赶回二号宅。
-可这一趟于我有益。仿佛我曾回头仰望，望见自己那小小的头骨，搁在某间安静而昏暗的老实验室的高架上——几只瓶子，一张蛛网，偶尔一缕月光。如此绵长的安宁，衬托得那段生气何其短促。
-
-### XLII / XLII
-===Original===
-
-Susan’s visits to her aunt were now less frequent. Percy’s multiplied. Duty seemed to have become a pleasure to him. Mrs. Monnerie’s gaze would rest on him with a drowsy vigilance which it was almost impossible to distinguish from mere vacancy of mind. He was fortunate in being her only nephew; unfortunate in being himself, and the son of a sister to whom Mrs. Monnerie seemed very little attached. Still, he appeared to be doing his best to cultivate his aunt’s graces, would meander “in attendance” round and round the Square’s square garden, while Fanny’s arm had now almost supplanted Mrs. Monnerie’s ebony cane. When Mrs. Monnerie was too much fatigued for this mild exercise, or otherwise engaged, there was still my health to consider. At least Fanny seemed to think so. But since Percy’s conversation had small attractions for me, it was far rather he who enjoyed the experience; while I sat and stared at nothing under a tree.
-At less than nothing﻿—for I was staring, as usual, chiefly at myself. I seemed to have lost the secret of daydreaming. And if the quantity of aversion that looked out of my eyes had matched its quality, those piebald plane-trees and poisonous laburnums would have been scorched as if with fire. I shall never forget those interminable August days, besieged by the roar and glare and soot and splendour and stare of London. All but friendless, absolutely penniless, I had nothing but bits of clothes for bribes to keep Fleming from mutiny. I shrank from making her an open enemy; though I knew, as time went on, that she disrelished me more and more. She would even keep her nose averted from my clothes.
-As for Fanny, to judge from her animation when Susan and Captain Valentine broke in upon us, I doubt if anybody less complacent than Percy would not have realized that she was often bored. She would look at him with head on one side, as if she had been painted like that forever and ever in a picture. She could idly hide behind her beauty, and Percy might as well have gone hunting Echo or a rainbow. She could make corrosive remarks in so seducing a voice that the poor creature hardly knew where the smart came from. He would exclaim, “Oh, I say, Miss Bowater!” and gape like a goldfish.
-
-===Chinese===
-
-苏珊来探望姑母的次数如今少了。珀西的却成倍增加。尽孝道在他似乎成了一桩乐事。莫纳里太太的目光落在他身上，带着一种昏昏欲睡的警觉，简直无从同纯粹的心不在焉区分开。他幸而是她唯一的侄子；不幸是他这个人本身，又是一位莫纳里太太似乎素来不亲的妹妹的儿子。尽管如此，他显然在竭力培植姑母的欢心，「随侍在侧」，绕着广场那方方整整的花园一圈又一圈地打转；而范妮的手臂，如今几乎取代了莫纳里太太的乌木手杖。莫纳里太太懒得做这项温和的运动、或另有安排时，还有我的健康需要关心。至少范妮似乎是这么想的。可既然珀西的谈话于我少有吸引力，受用这番经历的倒多半是他；而我坐在一棵树下，望着虚空出神。
-比虚空还不如——因为我照例望的主要是我自己。我好像丢失了做白日梦的诀窍。倘若我眼睛里射出的厌恶，分量同它的质地相称，那些斑驳的悬铃木和有毒的金链花早被灼得像过了火。我永远忘不了八月里那些没完没了的日子：被伦敦的吼声、强光、煤烟、浮华与逼视团团围困。朋友几乎绝迹，身无分文，我只剩些零碎衣裳作贿赂，好叫弗莱明不至于喍变。我不敢把她惹成公然的仇敌；虽然我明白，日子越久，她越厌憎我。她甚至连鼻子都不肯朝我的衣裳偏一偏。
-至于范妮——只要看看苏珊和瓦伦丁上尉闯进来时她那股活泛劲儿，我怀疑，凡是不像珀西这么自我感觉良好的人，没有看不出她常常在厌烦。她会歪着头望他，仿佛一幅画里，她被永远永远就画成那个姿势。她可以懒懒地躲进自己的美后面，珀西想追她，不啻去追回声或追彩虹。她能用那样迷人的嗓音说出那样刻薄的话，可怜的家伙简直不知道疼从何来。他只会喊：「哦，我说，鲍沃特小姐！」然后像条金鱼似的张着嘴。
-
-===Original===
-
-Solely, perhaps, to have someone to discuss herself with, Fanny so far forgave and forgot my shortcomings as to pay me an occasional visit, and had yawned how hideously expensive she found it to live with the rich. But the only promise of help I could make was beyond any possibility of performance. I promised, none the less, for my one dread was that she should guess what straits I was in for money.
-It is all very well to accuse Percy Maudlen of goldfishiness. What kind of fish was I? During the few months of my life at Mrs. Monnerie’s﻿—until, that is, Fanny’s arrival﻿—she had transported her “Queen Bee,” as she sometimes called me, to every conceivable social function and ceremony, except a deathbed and a funeral. Why had I not played my cards a little more skilfully? Had not Messrs. de la Rue designed a pack as if expressly for me, and for my own particular little game of Patience? If perhaps I had shown more sense and less sensibility; and had not been, as I suppose, in spite of all my airs and flauntings, such an inward young woman, what altitudes I might have scaled. Mrs. Monnerie, indeed, had once made me a promise to present me at Court in the coming May. It is true that this was a distinction that had been enjoyed by many of my predecessors in my own particular “line”﻿—but I don’t think my patroness would have dished me up in a pie.
-That being so, my proud bosom might at this very moment be heaving beneath a locket adorned with the royal monogram in seed pearls, and inscribed, “To the Least of her Subjects from the Greatest of Queens.” Why, I might have been the most talked-of and photographed débutante of the season. But I must beware of sour grapes. “There was once a Diogenes whom the gods shut up in a tub.”﻿—Poor Mr. Wagginhorne, he had been, after all, comparatively frugal with his azaleas.
-In all seriousness I profited far too little by Mrs. Monnerie’s generosities, by my “chances,” while I was with her. I just grew hostile, and so half-blind. Many of her friends, of course, were merely wealthy or fashionable, but others were just natural human beings. As Fanny had discovered, she not only delighted in people that were pleasant to look at. She enjoyed also what, I suppose, is almost as rare, intelligence.
-The society “Beauties,” now?
-
-===Chinese===
-
-也许纯粹为了找个能谈论她自己的人，范妮多少宽宥并忘却了我的短处，偶尔还来看我一趟，还打着哈欠说过，同阔人住在一起，开销贵得骇人。可我唯一能许诺的帮助，是根本无从兑现的。我还是许了，因为我最怕的，就是让她猜出我在钱上陷得多窘。
-指责珀西·莫德伦金鱼气，倒也容易。我自己又是哪一种鱼呢？在莫纳里太太府上的那几个月——也就是范妮到来之前——她把她那只「蜂王」——她有时这样叫我——载去了想得出的每一种社交应酬与典礼，只除了临终榻和葬礼。我怎么就没把手里的牌打得再精些？德拉鲁公司那副牌，岂不是像是专为我、专为我个人那一局小小的单人牌戏设计的么？倘若我当时多些见识、少些敏感；倘若我尽管百般做张做致，内里却不是这样一个向里的女子，我本可以爬到多高。莫纳里太太确实许过我，来年五月引我进宫觐见。不错，在我这一特别的「行当」里，我的许多前辈都享过这份恩荣——可我不信我的恩主会把我做成肉饼端上去。
-果真那样，此刻我高傲的胸脯底下，可能正起伏着一枚坠盒，缀着细珍珠嵌的皇家花押，刻着「最伟大的女王致她最微末的臣民」。嘐，我本可能成为这一季最惹议论、最上镜的初入社交者。可我得提防酸葡萄。「从前有个第欧根尼，众神把他关进一只木桶。」——可怜的瓦金霍恩先生，如今想来，他在杜鹃花上还算节制的了。
-说正经的，在莫纳里太太身边的那些日子，我对她的慷慨、对我的那些「机会」，受用得太少了。我只是一味树敌，于是半盲了。她的朋友里，固然许多不过是有钱或时髦，可另一些，恰恰是自然的人。正如范妮所发现的，她不仅喜爱耐看的人。她也欣赏智力——我想，这几乎是同样稀罕的东西。
-至于交际场里的那些「美人」呢？
-
-===Original===
-
-To be quite candid, and I hope without the least tinge of jealousy, I think they liked the look of me﻿—well, no better than I liked the look of excessively handsome men. These exotics of either sex reminded me of petunias﻿—the headachy kind, that are neither red nor blue, but a mixture. I always felt when I looked at them that they knew they were making me dizzy. Yet, as a matter of fact, I could hardly see their beauty for their clothes. It must, of course, be extremely difficult to endure *pure* admiration. True, I never remember even the most tactful person examining me for the first time without showing some little symptom of discomposure. But that’s a very different thing.
-There was, however, another kind of beauty which I loved with all my heart. It is difficult to express what I mean, but to see a woman whose face seemed to be the picture of a dream of herself, or a man whose face was absolutely the showing of his own mind﻿—I never wearied of that. Or, at any rate, I do not now; in looking back.
-So much for outsides. Humanity, our old cook, Mrs. Ballard, used to say, is very like a veal and ham pie: its least digestible part is usually the crust. I am only an amateur veal and ham pieist; and the fact remains that I experienced just as much difficulty with what are called “clever” people. They were like Adam Waggett in his Sunday clothes﻿—a little too much of something to be quite all there. I firmly believe that what one means is the best thing to say, and the very last thing, however unaffected, most of these clever people said was seemingly what they meant. Their conversation rarely had more than an intellectual interest. You asked for a penny, and they gave you what only looked like a threepenny bit.
-Perhaps this is nothing but prejudice, but I have certainly always got on very much better with stupid people. Chiefly, perhaps, because I could share experiences with them; and the latest thoughts did not matter so much. Clever men’s﻿—and women’s﻿—experiences all seem to be in their heads; and when I have seen a rich man clamber through the eye of a needle, as poor Mr. Crimble used to say, I shall keep my eyes open for a clever one attempting the same feat. It had been one of my absurd little amusements at Mrs.
-
-===Chinese===
-
-坦白说——但愿不带半点醋意——我想他们喜欢看我的样子，嗯，也就同我喜欢看过分俊美的男人相仿。这两性的奇卉异葩让我想起矮牵牛——叫人头痛的那一种，不红不蓝，红蓝掺半。每逢望着他们，我总觉得他们自己也知道，他们正把我看得发晕。可实际上，他们衣裳底下那点美，我几乎看不出来。当然，忍受*纯粹的*仰慕，必定难乎其难。不错，我从不记得有谁——哪怕最圆通的人——头一回打量我时不露一点小小的失态。但那完全是另一回事。
-然而还有另一种美，是我全心爱着的。这意思很难说清：看见一张女人的脸，仿佛正是她自己一场梦的写照；或一张男人的脸，干脆就是他自己心性的昭示——这样的脸，我看不厌。或者说，如今回首时，看不厌。
-外表就说这么多。人性这东西，我们那位老厨娘巴拉德太太常说，很像牛肉火腿馅饼：最难消化的往往是那层酥皮。我不过是个业余的馅饼品鉴家；而事实是，对付所谓的「聪明」人，我一样地费劲。他们就像穿了礼拜天礼服的亚当·瓦格特——某样东西多了那么一点，人就全然不在场了。我坚信，心里想的就是最好的话；可这些聪明人，无论多么不矫饰，最后才说的、几乎从不说的，偏偏是他们心里想的。他们的谈话难得有超出智识趣味的价值。你讨一便士，他们给你的，只是个看着像三便士的玩意儿。
-也许这纯属成见，可我同笨人相处，向来好得多。多半是因为，同他们我还分享得了经验；最新的思想无关紧要。聪明人——无论男女——的经验仿佛全装在脑袋里；等哪天我看见哪个阔人从针眼里爬了过去——照可怜的克林布尔先生的说法——我一定睁大眼睛，看哪个聪明人也来一试身手。在鲍沃特太太家，我那点荒唐的小消遣之一，便是想象自己置身奇境——
-
-===Original===
-
-Bowater’s to imagine myself in strange places﻿—keeping company with a dishevelled comet in the cold wilds of space, or walking about in the furnaces of the Sun, like Shadrach and Abednego. Not so now. Yet if I had had the patience, and the far better sense, to fix my attention on anyone I disliked at Mrs. Monnerie’s so as to enter *in*; no doubt I should so much have enlarged my inward self as to make it a match at last even for poor Mr. Daniel Lambert.
-On the other hand, I sometimes met people at No. 2, or when I was taken out by Mrs. Monnerie, whose faces looked as if they had been on an almost unbelievably long journey﻿—and one not merely through this world, though that helps. I did try to explore *those* eyes, and mouths, and wrinkles; and solitudes, stranger than any comet’s, I would find myself in at times. Alas, they paid me extremely little attention; though I wonder they did not see in my eyes how hungry I was for it. They were as mysterious as what is called genius. And what would I not give to have set eyes on Sir Isaac Newton, or Nelson, or John Keats﻿—all three of them comparatively little men.
-However absurdly pranked up with conceit I might be, I knew in my heart that outwardly, at any rate, I was nothing much better than a curio. To care for me was therefore a really difficult feat. And apart from there being very little time for anything at Mrs. Monnerie’s, I never caught anyone making the attempt. When the novelty of me had worn off, I used to amuse myself by listening to Mrs. Monnerie’s friends talking to one another﻿—discussing plays and pictures and music and so on﻿—anything that was new, and, of course, each other. Often on these occasions I hardly knew whether I was on my head or my heels.
-Books had always been to me just a part of my life; and music very nearly my death. However much I forgot of it, I wove what I could remember of my small reading round myself, so to speak; and I am sure it made the cocoon more comfortable. As often as not these talkers argued about books as if their authors had made them﻿—certainly not “out of their power and love”﻿—but merely for their readers to pick to pieces; and about “beauty,” too, as if it were something you could eat with a spoon. As for poetry, one might have guessed from what they said that it meant no more than﻿—well, its “meaning.” As if a butterfly were a chrysalis.
-
-===Chinese===
-
-想象自己在陌生的所在——在太空寒冷的荒原上，给一头蓬头垢面的彗星作伴；或在太阳的熔炉里散步，像沙得拉和亚伯尼歌。如今却不然。可倘若我当年有那份耐性、那份好得多的见识，把注意力钉在莫纳里府上哪个我讨厌的人身上，直盯到*钻进去*；毫无疑问，我那内在的自我便会大为膨胀，末了怕是连可怜的丹尼尔·兰伯特先生也匹敌不过。
-另一方面，我在二号宅、或被莫纳里太太带出门时，偶尔也遇上这样一些人：他们的脸望上去，仿佛刚走完一段长得令人难以置信的旅程——而且不止是穿过今世的旅程，虽说穿过今世也有帮助。这样的眼睛、嘴和皱纹，我确实试图探一探；时不时，我会发觉自己置身于比任何彗星都更陌生的孤寂里。唉，他们极少肯分给我一点注意；虽然我奇怪，他们竟看不出我眼里对它是何等饥渴。他们同所谓的天才一样神秘。只要能亲眼见一见艾萨克·牛顿爵士、纳尔逊、或者约翰·济慈——他们三位个头都相当小——我有什么不肯给的。
-任凭我把自己装扮得多么荒唐的自负，我心里知道，至少在外表上，我不过是件古玩。所以，疼爱我实在是一桩难事。何况在莫纳里府上，什么事都缺时间，我也从没撞见谁作过这番尝试。等我这新鲜劲儿一过，我便自娱自乐，听莫纳里太太的朋友们彼此交谈——谈戏剧、绘画、音乐等等——凡是新鲜的，当然还有彼此。在这种场合，我常常搞得头脚不分。
-书对我而言向来只是生活的一部分；音乐差点成了我的死。无论忘掉多少，我总把那点小阅读里记得住的东西，织在自己周身，不妨这么说；而且我相信，这茧因此舒服了些。这些清谈客议论起书来，往往仿佛作者是专为他们写的——绝不是为了「倾其力量与爱」——只为给他们拆解一番；议论起「美」来，也仿佛那是可以拿勺子舀着吃的东西。至于诗，听他们说话，你会以为诗无非是——嗯——它的「意思」。仿佛蝴蝶不过是蝶蛹。
-
-===Original===
-
-I have sometimes all but laughed out. It was so contrary to my own little old-fashioned notions. Certainly it was not my mother’s way.
-But there, what presumption this all is. I had never been to school, never been out of Kent, had never “done” anything, nor “been” anything, except﻿—and that half-heartedly﻿—myself. No wonder I was censorious.
-If I could have foreseen how interminably difficult a task it would prove to tack these memoirs together, I am sure I should have profited a little more by the roarings of my fellow lions. As a matter of fact I used merely to watch them sipping their tea, and devouring their cake amid a languishing circle of admirers, and to wonder if they found the cage as tedious as I did. If they noticed me at all, they were usually polite enough; but﻿—like the Beauties﻿—inclined to be absent and restless in my company. So the odds were against me. I had one advantage over them, however, for when I was no longer a novelty, I could occasionally slip in, unperceived, behind an immense marquetry bureau. There in the dust I could sit at peace, comparing its back with its front, and could enjoy at leisure the conversation beyond.
-Nevertheless, there was one old gentleman, with whom I really made friends. He was a bachelor, and was not only the author of numbers of books, but when he was a little boy had been presented by Charles Dickens himself with a copy of *David Copperfield*, and had actually sat on the young novelist’s knee. No matter who it was he might be talking to, he used to snap his fingers at me in the most exciting fashion whenever we saw each other in the distance, and we often shared a quiet little talk together (I standing on a highish chair, perhaps, and he squatting beside me, his hands on his knees) in some corner of Mrs. Monnerie’s enormous drawing-room, well out of the mob.
-I once ventured to ask him how to write.
-His face grew very solemn. “Lord have mercy upon me,” he said, “*to write*, my dear young lady. Well, there is only one recipe I have ever heard of: Take a quart or more of lifeblood; mix it with a bottle of ink, and a teaspoonful of tears; and ask God to forgive the blots.” Then he laughed at me, and polished his eyeglasses with his silk pocket handkerchief.
-I surveyed this grisly mixture without flinching, and laughed too, and said, tapping his arm with my fan: “But, dear Mr.
-
-===Chinese===
-
-我有几回差点笑出声。这同我自己那套小小的旧式观念太拧着来了。当然，那也不是我母亲的路数。
-可是瞧我，这是何等的僭越。我从来没上过学，从没出过肯特，从没「做」过什么，也从没「当」过什么——除了，而且还是半心半意地，当我自己。难怪我这样好苛评。
-倘若我能预见到，把这部回忆录缀补起来竟是这般没完没了的难事，我敢说，当初定会多受用几分我那些狮子同侪的咆哮。实际上，我只是望着他们啜茶，在围着倾慕者的慵懒圈子里吞食糕点，心想他们是否也觉得这笼子同我觉得的一样乏味。他们若居然留意到我，通常也还客气；可同美人儿们一样——有我在座，他们便心不在焉、坐立不安。所以形势于我不利。不过我比他们多一样好处：等我不再是新鲜玩意儿，我偶尔能悄没声地溜进一张巨大的细木镶嵌书桌后头。在那一方尘土里，我可以安然独坐，比较它的背面与正面，还可以从容享用外面的谈话。
-然而，有一位老先生，我同他真正交上了朋友。他是位单身汉，不仅写过许多许多书，小时候还得过查尔斯·狄更斯亲自赠送的一册《大卫·科波菲尔》，还真在那位年轻小说家的膝头坐过。无论他当时同谁说着话，只要我们远远打上照面，他总会朝我捾一个响指，捾得人心痒难耐；我们还常常在莫纳里太太那间大得没边的客厅的某个角落里，远远躲开人群，共享一小段静静的交谈（也许我立在一把高椅上，他蹲在我旁边，双手搭膝）。
-有一次我斗胆问他，怎么写作。
-他的脸色变得极其郑重。「主啊怜悯我，」他说，「*写作*么，我亲爱的年轻小姐。嗯，我只听说过一个方子：取一夸脱或再多的心头血；兑上一瓶墨水，一茶匙眼泪；再求上帝宽宥那些墨渍。」说完他冲我一笑，用丝质手帕擦拭他的单片眼镜。
-我面不改色地打量着这副吓人的配方，也笑了，用扇子点点他的手臂说：「可是，亲爱的——
-
-===Original===
-
-—﻿—﻿—, would you have me die of anaemia?”
-And he said I was a dear, valuable creature, and, when next “Black Pudding Day” tempted us, we would collaborate.
-Having heard *his* views, I was tempted to push on, and inquired as flatteringly as possible of a young portrait painter how he mixed his paints: “So as to get exactly the colours you want, you know?”
-He gently rubbed one long-fingered hand over the other until there fell a lull in the conversation around us. “What I mix my paints with, Miss M.? Why﻿—merely with brains,” he replied. My old novelist had forgotten the brains. But I discovered in some book or other long afterwards that a still more celebrated artist had said that too; so I suppose the *mot* is traditional.
-And last, how to “act”: for some mysterious reason I never asked any theatrical celebrity, male or female, how to do that?
-More or less intelligent questions, I am afraid, are not the only shortcut to good, or even to polite, conversation. And I was such a dunce that I never really learned what topics are respectable, and whatnot. In consequence, I often amused Mrs. Monnerie’s friends without knowing why. They would exchange a kind of little ogling glance, or with a silvery peal of laughter like bells, cry, “How naive!”
-How I detested the word. Naive﻿—it was simply my ill-bred earnestness. Still, I made one valuable discovery: that you could safely laugh or even titter at things which it was extremely bad manners to be serious about. What you *could* be serious about, without letting skeletons out of the cupboard﻿—that was the riddle. I had been brought up too privately ever to be able to answer it.
-How engrossing it all would have been if only the Harrises could have trebled my income, and if Fanny had not known me so well. There was even a joy in the ladies who shook their lorgnettes at me as if I were deaf, or looked at me with their noses, as one might say, as if I were a bad or unsavoury joke. On my part, I could never succeed in forgetting that, in spite of appearances, they must be of flesh and blood, and therefore the prey of them, and of the World, and the Devil. So I used to amuse myself by imagining how they would look in their bones, or in rags, or in heaven, or as when they were children. Or again, by an effort of fancy I would reduce them, clothes and all, to *my* proportions; or even a little less.
-
-===Chinese===
-
-——先生，您是想叫我死于贫血吗？」
-他说我是个可爱的、宝贵的生灵，还说等下回「血肠日」再来诱惑我们，我们俩就合写一部。
-听了*他的*高见，我胆子大了些，又去问一位年轻的肖像画家——恭维话说尽——他的颜料是怎么调的：「调出分毫不差、正中下怀的颜色来，您知道的？」
-他修长的手指，一只在另一只上轻轻摩挲，等四周的谈话落出一段空档。「我用什么调颜料，M小姐（Miss M.）？唔——只用脑子。」他答。我的老小说家忘了放脑子。可许久之后，我在哪本书里发现，还有一位名气更大的艺术家也说过这话；所以我想，这句妙语是祖传的。
-最后是「演戏」：也不知什么神秘的缘故，任何一位男女戏剧名伶，我竟从没问过是怎么演的？
-只怕光会提问——不论聪明些的还是笨些的——并不是通向好谈吐、乃至通向彬彬有礼的谈吐的捷径。而我又是这样一个笨学生，始终没弄明白哪些话题体面、哪些不体面。结果是，我常把莫纳里太太的朋友们逗乐了，自己还蒙在鼓里。他们彼此交换一种小小的、抛媚眼似的瞥视，或者用银铃般的一串笑声喊道：「多天真呀！」
-我多恨这个词。天真——无非是我那没教养的认真。不过，我也有过一个宝贵的发现：凡是对之严肃便大大失礼的事情，尽管笑、甚至嗤嗤地笑，包管无事。而哪些事情*可以*郑重其事、又不至于放出柜子里的骷髅——那才是谜。我从小受的教养太幽闭，永远答不上来。
-倘若哈里斯们能把我的进项翻上三倍，倘若范妮不那么了解我，这一切本会多么引人入胜。就连那些朝我晃长柄眼镜的太太们——仿佛我是聋子——或像俗话说的，用鼻子看我、仿佛我是个恶劣或倒胃口的笑话的太太们，也自有其可乐之处。至于我，始终没法忘记：她们尽管外表如此，到底是血肉之躯，因此也是它们的猎物，也是世俗与魔鬼的猎物。于是我便自娱，想象她们只剩一把骨头、或衣衫褴褛、或身在天堂、或回到孩提时会是什么模样。或者，再使一把劲，凭想象把她们连同衣裳一并缩到*我的*尺寸；甚至再小一点。
-
-===Original===
-
-And though these little inward exercises made me absentminded, it made them ever so much more interesting and entertaining.
-How I managed not to expire in what, for a country mouse, was extremely like living in a bottle of champagne, I don’t know. And if my silly little preferences suggest cynicism﻿—well, I may be smug enough, but I don’t, and won’t, believe I am a cynic. Remember I was young. Besides I love human beings, especially when they are very human, and I have even tried to forgive Miss M. her Miss M-ishness. How can I be a cynic if I have tried to do that? It is a far more difficult task than to make allowances for the poor, wretched, immortal waxwork creatures in Madame Tussaud’s Chamber of Horrors, or even for the gentleman naturalist who shot and stuffed Kent’s last golden oriole.
-Nor have I ever, for more than a moment, shared with Lemuel Gulliver his none too nice disgust at the people of Brobdingnag, even at kindhearted Glumdalclitch. Am I not myself﻿—not one of the quarrelsome “Fair Folks of the Woods”﻿—but a Yahoo? Gulliver, of course, was purposely made unaccustomed to the gigantic; while I was born and bred, though not to such an extreme, in its midst. And habit is second nature, or, as an old Lyndsey proverb goes, “There’s nowt like eels for eeliness.”
-I am, none the less, ever so thankful that neither my ears, nose, nor eyes, positively magnify, so to speak. I may be a little more sensitive to noises and smells than some people are, but that again is probably only because I was brought up so fresh and quiet and privately. I am far more backward than can be excused, and in some things abominably slow-witted. Whether or not my feelings are pretty much of the usual size, I cannot say. What is more to the point is that in some of my happiest moments my inward self seems to be as remote from my body as the Moon is from Greenland; and, at others﻿—even though that body weighs me down to the earth like a stone﻿—it is as if memory and consciousness stretched away into the ages, far, far beyond my green and dwindling Barrow on Chizzel Hill, and had shaken to the solitary night-cry of Creation, “Let there be Light.”
-But enough and to spare of all this egotism. I must get back to my story.
-
-===Chinese===
-
-这些小小的内心功课虽然使我神情恍惚，却使他们有趣、可喜了不知多少。
-我这样一只乡下老鼠，过的日子极像活在一瓶香槟里，居然没送命，我自己也不知道是怎么撑的。倘若我这些傻乎乎的小偏好显得愤世——嗯，我尽可以自命不凡，可我不信、也不肯信自己是个愤世者。记住，我那时年轻。再说，我爱人类，尤其爱他们非常有人味儿的时候；我甚至试着原谅M小姐她的M小姐气。连这都试过的人，怎么会是愤世者？这可比体谅杜莎夫人恐怖屋里那些可怜的、不幸的、永生的蜡像难得多，也比体谅那位射杀并制成标本的绅士博物学家难——他干掉了肯特郡最后一只金黄鹂。
-对于莱缪尔·格列佛对大人国人的那种说不上多厚道的厌恶，我也从没有超过片刻的共鸣，连对好心的格鲁姆达尔克利奇也是。我自己难道不正是——不是那些好斗的「林中公正之民」——而是一头耶胡么？格列佛当然是被刻意写成不惯于巨大的；而我，虽没到那个极端，却是生在巨大之中、长在巨大之中。习惯是第二天性，或者照琳德赛的一句老话说：「论滑溜，什么都比不上鳝鱼。」
-话虽如此，我仍万分庆幸，自己的耳朵、鼻子和眼睛，可以说并没有当真放大什么。我对噪声和气味也许比有些人敏感些，可那多半也只是因为我从小养得那样新鲜、安静、与世隔绝。我迟钝得难以宽宥，有些事情上蠢笨得可恨。我的感受是否与常人尺寸相仿，我说不上。更要紧的是：在我最幸福的某些时刻，我内在的自我仿佛远离我的身体，远得像月亮远离格陵兰；而在另一些时刻——哪怕那身体像石头一样把我坠向地面——记忆与意识仿佛绵延入亘古，远远、远远超出奇泽尔山上我那座青葱而日就消瘦的坟冢之外，曾经随着创世那一声孤寂的夜呼而震颤：「要有光。」
-但这份自我中心已经够多、够溢了。我得回到我的故事上来。
-
-### XLIII / 四十三
-===Original===
-
-The fact is, Miss M.’s connection with good society was rapidly drawing to a close. My smoky little candle had long since begun to gutter and sputter and enwreathe itself in a winding sheet. It went out at last in a blaze of light. For once in his life Percy had conceived a notion of which his aunt cordially approved﻿—my Birthday Banquet. Heart and soul, all my follies and misdemeanours forgotten, she entered into this new device to give her *Snippety*, her *Moppet*, her *Pusskinetta*, her little *Binbin*, her *Fairy*, her *Petite Sereine*, an exquisite setting.
-Invitations were sent out to the elect on inch-square cards embossed with my family crest and motto﻿—a giant, head and shoulders, brandishing a club, and *Non Omnis Moriar*.1 She not only postponed her annual departure from town, but, as did the great man in the parable, *compelled* her friends to come in. She exhausted her ingenuity on the menu. The great, on this occasion, were to feast on the tiny. A copy of it lies beside me now, though, unfortunately, I did not examine it when I sat down to dinner. Last, but not least, Percy’s pastrycooks, Messrs. Buszard, designed a seven-tiered birthday-cake, surrounded on its lowermost plateau by one-and-twenty sugar-figures, about a quarter life-size, and each of them bearing on high a silver torch.
-Their names were inscribed on their sugar pediments: Lady Morgan (the Windsor Fairy); Queen Elizabeth’s Mrs. Tomysen; the Empress Julia’s Andromeda; the great little, little great Miss Billing of Tilbury; Anne Rouse and poor Ann Colling; the Sicilian Mlle. Caroline Crachami (who went to the anatomists); Nannette Stocker (thirty-three inches, thirty-three lbs. avoirdupois at thirty-three); the blessed and tender Anastasia Boruwlaski; Gaganini; the gentle Miss Selby of Bath; Alethea (the Guernsey Nymph); Madame Teresa (the Corsican Fairy); Mrs. Jeykll Skinner; the appalling Nono; Mrs. Anne Gibson (née Shepherd); and the rest.
-It was a joke, none the worse, maybe, for being old; and Peter the Great must have turned in his grave in envy of Mrs. Monnerie’s ingenuity.
-It may scarcely be believed, but I had become so hardened to such little waggeries that under the genial eye of Mrs. Monnerie I made the circuit of this cake with a smile; and even scolded her for omitting the redoubtable Mrs. Bellamy with her life-size family of nine.
-
-===Chinese===
-
-实情是，M小姐与上流社会的缘分，正迅速走向终局。我那支冒烟的小蜡烛，早已开始淌泪、爆花、给自己裹上殓布。它终于在一团光焰里熄灭。珀西平生头一遭想出的主意，得了他姑母由衷的赞许——我的寿宴。她全心全意，把我一切的荒唐与过失忘个干净，一头扎进这新设计中，要给她的*小剪刀儿*、*小娃娃*、*小猫咪娜*、*小宾宾*、*小仙子*、*小宁芙*，配一个精美的场合。
-请柬印在一寸见方的卡片上，压着我家的纹章与格言——一个巨人，胸像探出，挥舞大棒，配着“*我未必全然消亡*”——发给了入选的贵人们。她不但推迟了每年照例的离城，还像寓言里那位大人一样，*强拉*朋友们入席。她在菜单上耗尽了机智。这一回，是要让大人物们享用小人物。菜单的一份抄件如今就撞在我手边——只可惜，入席落座时我并没有细看。最后但同样要紧的是，珀西的点心铺巴扎德师傅，设计了一座七层的生日蛋糕：最底一层平台上，环立着二十一个糖人，约四分之一真人大小，人人高举一支银火炬。
-名字都刻在各自的糖座上：摩根夫人（温莎仙子）；伊丽莎白女王的托米森夫人；尤利娅女皇的安德洛墨达；蒂尔伯里的那位“伟大的小人、渺小的伟人”比林小姐；安妮·劳斯与可怜的安·科林；西西里的卡罗琳娜·克拉卡米小姐（后来归了解剖学家）；娜内特·斯托克（三十三英寸，三十三岁上体重三十三磅常衡）；有福而温柔的阿纳斯塔西娅·博鲁夫拉斯基；加加尼尼；巴斯那位温婉的塞尔比小姐；阿莱西亚（根西岛宁芙）；特蕾莎夫人（科西嘉仙子）；杰基尔·斯金纳夫人；骇人的“诺诺”；安妮·吉布森夫人（娘家姓谢泼德）；等等。
-这是个玩笑；也许因为陈旧，反倒不减其妙；彼得大帝在坟墓里，怕要羡慕得翻身——羡慕莫纳里太太这份巧思。
-也许难以置信，可我对这类小打小闹已练得心如铁石：在莫纳里太太慈祥的目光下，我含笑绕蛋糕巡视了一周；甚至嗔她漏掉了那位了不得的贝拉米夫人——连同她那九个真人尺寸的儿女。
-
-===Original===
-
-I criticized the images too, as not to be compared, even as sugar, with the alabaster William of Windsor and Blanche, in the Tower.
-The truth is, when real revulsions of body and soul come, they come in a gush, all at once. Fleming, on the Night, was actually putting the last touches to my coiffure when suddenly, with a wicked curse, I turned from the great glass and announced my decision. Tiny tortoiseshell comb uplifted, she stood in the clear lustrousness looking in at my reflection, queer thoughts darting about in her eyes. At first she supposed it was but another fit of petulance. Then her hatred and disgust of me all but overcame her.
-She quietly argued. I insisted. But she was mortally afraid of Mrs. Monnerie, and rather than deliver my message to her, sought out Susan. Poor Susan. She, too, was afraid: and it was her face rather than her love that won me over at last. Then she had to rush away to make what excuse she could for my unpunctuality. It thus came about that Mrs. Monnerie’s guests had already sat down to table, and were one and all being extremely amused by some story she was entertaining them with, when Marvell threw open the great mahogany doors for me, and I made my solitary entry.
-In primrose silk, à la Pompadour, a wreath of tight-shut pimpernels in my hair﻿—it is just possible that Mrs. Monnerie suspected I had chosen to come in late like this merely for effect. But that would have been an even feebler exhibition of vanity than *I* was capable of. All her guests were known to me, even though only one of them was of my choosing; for Mrs. Bowater was in the Argentine, Sir Walter in France, Miss Fenne on her deathbed, Mr. Pellew in retreat, and Mr. Crimble in his grave. Fanny was my all.
-She was sitting four or five chairs away from me on my left, between Percy (who had on his right hand a beautiful long-faced girl in turquoise green) and Captain Valentine. Further down, and on the other side of the table, sat Lady Maudlen﻿—a seal-like lady, who, according to Fanny, disapproved of me on religious grounds﻿—while I was on Mrs. Monnerie’s left, and next to Lord Chiltern. Alas, even my old friend the “Black Pudding” was too far distant to do more than twinkle “Courage!” at me, when our eyes met.
-Recollections of that disastrous evening are clouded. So evil with dreams my nights had been that I hardly knew whether I was awake or asleep.
-
-===Chinese===
-
-我还品评了那些糖像：即便论糖艺，也比不得塔中那对雪花石膏的“温莎的威廉”与“布兰奇”。
-实情是：身心的真正逆转，来时如决堤，倾刻齐至。宴会那晚，弗莱明正给我的发式收尾，我突然从大镜前转过身，恶狠狠咒了一句，宣布了我的决定。她举着小小的玳瑁梳，立在那片清亮的光泽里，望着镜中的我，眼里窜着古怪的念头。起初她只当我又一次使小性子。随后，她对我的憎与厌险些压倒了她。
-她安静地讲理。我固执己见。可她怕莫纳里太太怕得要死，宁可不去传话，转头去寻苏珊。可怜的苏珊。她也怕：最终说服我的，与其说是她的爱，不如说是她的脸。随后她只得飞奔而去，为我的迟到编个说得过去的托辞。于是乎，等马维尔为我敞开那两扇红木大门、我独自入场时，莫纳里太太的宾客早已入席，正被她讲的什么故事逗得前仰后合。
-我穿报春花色的绸裙，蓬巴杜式样，发间一圈紧闭的海绿花环——莫纳里太太很可能疑心，我这样迟迟入场，纯粹为求效果。可那份虚荣，比*我*使得出的还要无力和稀。她的宾客我全都识得，虽说其中只有一位出自我自己的拣选：鲍沃特太太远在阿根廷，沃尔特爵士在法国，芬恩小姐卧在临终的床上，佩卢先生在静修，克林布尔先生已入坟墓。范妮是我的全部。
-她坐在我左手第四五把椅子外，夹在珀西（他右手边是一位绿松石色的、长脸的美人）与瓦伦丁上尉之间。再往下、桌子对面，坐着莫德伦夫人——一位海豹似的贵妇，据范妮说，她出于宗教立场看我不顺眼——而我坐在莫纳里太太左手，紧挨奇尔滕勋爵。唉，连我的老友“黑布丁”也隔得太远，四目相接时，只能朝我眨一声“勇气！”
-对那场灾祸之夜的回忆，一片云翳。我的夜被梦魇缠得太毒，以致我几乎分不清自己是醒是睡。
-
-===Original===
-
-But I recall the long perspective of the table, the beards, the busts, the pearls, the camellias and gardenias, the cornucopias, and that glistening Folly Castle, my Birthday Cake. Marvell is behind me, and Adam Waggett is ducketing in the luminous distance. The clatter of many tongues beats on my ear. Mrs. Monnerie murmurs and gently rocks. The great silver dishes dip and withdraw. Corks pop, and the fumes of meat and wine cloud into the air. In memory it is as if I myself were far away, as if I had read of the scene in a book.
-But two moments stand vividly out of its unreality﻿—and each of them to my shame. A small, wreathed, silver-gilt dish was placed before me. Automatically I thrust my spoon into its jelly, and pecked at the flavourless morsels. Sheer nervousness had deprived me of my sense of taste. But there was something in Mrs. Monnerie’s sly silence, and Lord Chiltern’s solemn monocle, and Percy’s snigger, that set me speculating.
-“Angelic Tomtitiska!” sighed Mrs. Monnerie, “I wager when she returns to Paradise, she will sit in a corner and forget to tune her harp.”
-There was no shade of vexation in her voice, only amiable amusement; but those sitting near had overheard her little pleasantry, and smilingly watched me as, casting my eye down the menu﻿—*Consommé aux Nids d’Hirondelles*, *Filets de Blanchailles à la Diable*, *Ailes de Caille aux petits pois Minnie Stratton*, *Sauterelles aux Caroubes Saint Jean*, it was caught at last by a pretty gilt flourishing around the words, *Suprême de Langues de Rossignols*. This, then, was the dainty jest, the *clou du repas*. The faint gold words shimmered back at me. In an instant I was a child again at Lyndsey, lulling to sleep on my pillow amid the echoing songs of the nightingales that used to nest in its pleasant lanes. I sat flaming, my tongue clotted with disgust. I simply couldn’t swallow; and didn’t. But never mind.
----
-This was my first mishap. Though her own appetite was capricious, ranging from an almost incredible voracity to a scrap of dry toast, nothing vexed Mrs. Monnerie so much as to see my poor, squeamish stomach revolting at the sight of meat. She drew up a naked shoulder against me, and the feast proceeded with its chief guest in the shade. Once I could soon have regained my composure. Now I languished, careless even of the expression on my face.
-
-===Chinese===
-
-可我记得餐桌悠长的透视、胡须、胸像、珍珠、山茶与梔子、丰饶角，还有那座莹亮的“愚人塔”——我的生日蛋糕。马维尔立在我身后，亚当·瓦格特在光亮的远处蹿进蹿出。众舌的嘈切敲打我耳。莫纳里太太低语着，轻轻摇着。大银盘俯仰进退。瓶塞砰响，肉与酒的烟气腾成云。在记忆里，仿佛我自己远在天边，仿佛这场景是我在哪本书里读到过的。
-但有两个时刻，从那片虚幻里灼灼凸出——而每一个，都令我羞惭。一只小小的、编着花环的银镀金盘摆到我面前。我机械地把汤匙插进冻子，啄食那无味的碎块。纯粹的紧张，夺走了我的味觉。可莫纳里太太狡黠的缄默、奇尔滕勋爵庄重的单片眼镜、珀西的窃笑里，总有什么引我猜疑。
-“天使般的小山雀儿！”莫纳里太太叹道，“我敢打赌，她回到天堂，也只会缩在角落里，忘了调她的竖琴。”
-她话里没有一丝愠色，只有和蔼的逗趣；可近座的宾客听见了这句小小的妙语，都含笑看着我；我的目光顺着菜单往下扫——燕窝清汤、魔鬼汁银鱼柳、米妮·斯特拉顿式豌豆鹌鹑翅、圣让角豆蝗虫——终于被一圈漂亮的烫金花体字绊住：夜莺舌至尊。原来这就是那精巧的谐趣，全席的*点睛之笔*。淡淡的金字向我回闪微光。霎时间，我又成了琳德赛的孩子，在栖满夜莺的可爱巷陌的回应歌声里，枕着枕头入睡。我坐在那里，满脸烧红，舌头上恶心凝成一块。我实在咽不下；也当真没咽。不过不必理会。
----
-这是我的第一桩失着。虽说她自己的胃口反复无常——从几乎难以置信的饕餮，到一小片干吐司——可再没有什么比看见我那可怜挑剔的胃一见肉食便造反，更教莫纳里太太恼火了。她朝我耸起一边光溜溜的肩膀，宴席便这样继续，主宾躲在阴翳里。换作从前，我本可以很快恢复镇定。此刻我只管憔悴着，连自己脸上的表情也懒得管了。
-
-===Original===
-
-Not even the little mincing smile Fanny always reserved for me in company could restore me, and it was at her whisper that Percy stole down and filled my acorn glass with a translucent green liquid which he had himself secured from the sideboard. I watched the slow, green flow of it from the lip of the decanter without a thought in my head. Lord Chiltern endeavoured to restore my drooping spirits. I had outrageously misjudged him. He was *not* one of Mrs. Monnerie’s stupid friends, and he really did his utmost to be kind to me. If he should ever read these words, may he be sure that Miss M. is grateful. But his kindness fell on stony ground. And when, at length, he rose to propose my health, I crouched beneath him shameful, haggard, and woebegone.
-It was as minute a speech as was she whom it flattered, and far more graceful. Nothing, of course, would satisfy its audience when the toast had been honoured, but that Miss M. should reply. One single, desperate glance I cast at Mrs. Monnerie. She sat immovable as the Sphinx. There was no help for it. Knees knocking together, utterly tongue-tied, I stood up in my chair, and surveyed the two converging rows of smiling, curious faces. Despair gave me counsel. I stooped, raised my glass, and half in dread, half in bravado, tossed down its burning contents at a gulp.
-The green syrup coursed along vein and artery like molten lead. A horrifying transparency began to spread over my mind. It seemed it had become in that instant empty and radiant as a dome of glass. All sounds hushed away. Things near faded into an infinite distance. Every face, glossed with light as if varnished, became lifeless, brutal, and inhuman, the grotesque caricature of a shadowy countenance that hung somewhere remote in memory, yet was invisible and irrevocable. In this dead moment﻿—the whole blazing scene like a nowhere of the imagination﻿—my wandering eyes met Fanny’s. She was softly languishing up at Captain Valentine, her fingers toying with a rose. And it seemed as though her once loved spirit cried homelessly out at me from space, as if for refuge and recognition; and a long-hidden flood broke bounds in my heart. All else forgotten, and obeying mechanically the force of long habit, I stepped up from my chair on to the table, and staggered towards her, upsetting, as I went, a shallow glass of bubbling wine.
-
-===Chinese===
-
-连范妮在人前专为我备下的那种细细碎碎的微笑，也救不回我；倒是听她一声耳语，珀西溜下来，亲自从备餐柜取了一瓶半透明的绿色液体，斟满我的橡实杯。我望着那酒从瓶口缓缓流出绿光，脑中一片空无。奇尔滕勋爵竭力挽回我委顿的情绪。我当初实在错看了他。他*并非*莫纳里太太那批蠢友之一，而且确确实实待我仁至义尽。他若有朝一日读到这几行字，请他确信：M小姐心怀感激。可他的好意落在了石头地上。终于，他起身提议为我的健康干杯时，我蜷在他底下，羞惭、憔悴、愁苦。
-演说同它所恭维的人一样短小，却远为优雅。祝酒既毕，观众自然非得M小姐答词不可，旁的一概不能餍足。我朝莫纳里太太投去孤注一掷的一瞤。她端坐不动，如斯芬克斯。别无出路。双膝相磕，舌头全然打了结，我在椅中站起，扫视两行渐聚的、含笑而好奇的脸。绝望替我出了主意。我俯身，举杯，半是恐惧、半是逜强，把那燃烧的内容一饮而尽。
-绿色的糖浆顺着静脉动脉奔流，如熔化的铅。一种骇人的透明开始漫过我的心智。它仿佛在那一瞬变成了一座空明晶亮的玻璃穹顶。一切声响悄然退去。近处的物事淡入无限的远。每一张脸，都罩着一层上光似的釉亮，变得无生气、粗暴、非人——是对一张悬在记忆远处、却无从看见也无可挽回的阴翳面孔的荒诞漫画。在这死寂的一刻——整个炽亮的场面宛如想象中的乌有之乡——我游移的目光遇上了范妮的。她正软软地仰望瓦伦丁上尉，手指间玩着一朵玫瑰。仿佛她那曾经可爱的性灵，正从虚空里无家可归地向我哭喊，乞求庇护与相认；一道久藏的洪水在我心里破堤而出。其余一切尽忘，只循着长久习惯的伟力，我从椅凳上迈上桌面，踉跄向她走去，一路撞翻了一浅杯冒着泡的酒。
-
-===Original===
-
-It reeked up in the air around me.
-“Fanny, Fanny,” I called to her out of my swoon, “Ah, Fanny. Holy Dying, Holy Dying! *Sauve qui peut!*” With empty, shocking face, she started back, appalled, like a wounded snake.
-“Oh!” she cried in horror into the sleep that was now mounting my body like a cloud, “oh!” Her hand swept out blindly in my direction as if to fend me off. At best my balance was insecure; and though the velvet petals of her rose scarcely grazed my cheek, the insane glaze of my mind was already darkening, I toppled and fell in a heap beside her plate.
-
-===Chinese===
-
-酒气在我四周的空气里蒸腾。
-“范妮，范妮，”我从晕厥深处向她呼喊，“啊，范妮。圣死，圣死！*各自逃命吧！*”她一脸空洞骇人的神情，猛然后缩，如一条受伤的蛇。
-“哦！”她惊恐地向着那正像云一样漫上我身体的睡眠喊，“哦！”她的手朝我这边盲盲目目地扫来，仿佛要挡开我。本就站立不稳的我；纵然她那玫瑰的天鹅绒花瓣几乎没擦着我的脸颊，我心头那疯癫的釉光已经暗下来——我一头栽倒，跌成一堆，落在她的餐盘旁。
-
-### XLIV / XLIV
-===Original===
-
-Thus then I came of age, though not on St. Rosa’s day. However dramatic and memorable, I grant it was not a courteous method of acknowledging Lord Chiltern’s courtesy. In the good old days the drunken dwarf would have been jovially tossed from hand to hand. From mind to mind was my much milder penalty. And yet this poor little contretemps was of a sort that required “hushing up”; so it kept tongues wagging for many a day. It was little comfort that Percy shared my disgrace, and even Susan, for “giving way.”
-She it was who had lifted my body from the table and carried it up into darkness and quiet. In the half light of my bedroom I remember I opened my eyes for a moment﻿—eyes which refused to stay still in their sockets, but were yet capable of noticing that the left hand which clasped mine had lost its ring. I tried to point it out to her. She was crying.
-Philippina sober was awakened the next morning by the fingers of Mrs. Monnerie herself. She must have withdrawn the kindly sheet from my face, and, with nightmare still babbling on my lips, I looked up into the familiar features, a little grey and anxious, but creased up into every appearance of goodwill.
-“Not so excessively unwisely, then,” she rallied me, “and only the least little thought too well. We have been quite anxious about Bébé, haven’t we, Fleming?”
-“Quite, madam. A little indigestion, that’s all.”
-“Yes, yes; a little indigestion, that’s all,” Mrs. Monnerie agreed: “and I am sure Poppet doesn’t want those tiresome doctors with their horrid physic.”
-I sat up, blinking from one to the other. “I think it was the green stuff,” I muttered, tongue and throat as dry as paper. I could scarcely see out of my eyes for the racking stabs of pain beneath my skull.
-“Yes, yes,” was the soothing response. “But you mustn’t agitate yourself, silly child. Don’t open your eyes like that. The heat of the room, the excitement, some little obstinate dainty. Now, one of those darling little pills, and a cooling draught, perhaps. Thank you, Fleming.”
-The door closed, we were left alone. Mrs. Monnerie’s scrutiny drifted away. Their shutters all but closed down on the black-brown pupils. My head pined for its pillows, my shoulders for some vestige of defence, but pined in vain. For the first time I felt afraid of Mrs. Monnerie. She was thinking so densely and heavily.
-
-===Chinese===
-
-我就这样成了年，虽说不是在圣罗莎节。场面无论多么富于戏剧性、多么难忘，我承认，这可不是答谢奇尔顿勋爵雅意的一种礼貌办法。在往昔的好日子里，喝醉的侏儒会被人兴高采烈地抛来抛去。我的惩罚温和得多：被人在心头传来传去。然而这桩小小的不幸事故属于需要「遮掩」的那一类；于是它让人们的舌头摇了许多天。珀西分担了我的丢脸，连苏珊也因「失态」陪绑——这算不得多少安慰。
-把我从桌上抱起来、抱上楼送进黑暗与安静的，正是她。卧室的半明半暗里，我记得我睁眼开了一瞬——那双眼睛在眼窝里怎么也安定不下来，却还注意到紧握着我的那只左手，戒指不见了。我想指给她看。她在哭。
-第二天早晨，清醒过来的菲利皮娜，是被莫纳里太太本人的手指唤醒的。她必定是掠开了善意地覆在我脸上的床单；我嘴唇上还咕哝着梦魇，抬头望进那张熟悉的脸——微微发灰，透着焦灼，却堆起满面善意的纹路。
-「那么，还不算太失策，」她打趣我，「只是好过了头那么一丁点儿。咱们为贝贝担了不少心，是不是，弗莱明？」
-「可不是，太太。有点消化不良，仅此而已。」
-「是，是；有点消化不良，仅此而已，」莫纳里太太表示同意：「而且我敢说，波佩不想见那些讨厌的医生、喝他们可怕的药水。」
-我坐起来，在两人之间眨着眼。「我想是那个绿玩意儿闹的，」我喃喃道，舌头和喉咙干得像纸。脑壳底下刀扎似的阵阵剧痛，疼得我几乎看不见东西。
-「是，是，」是安抚的答话。「可你别激动，傻孩子。别把眼睛瞪成那样。屋子里热，又兴奋，再加上那么一口任性的小馋。来，吃一粒亲爱的小药丸，再喝点清凉合剂，也许就好了。谢谢，弗莱明。」
-门关上了，只剩我们两人。莫纳里太太的审视飘移开去。那双眼睑几乎阔到了黑棕色的瞳仁上。我的脑袋渴念着枕头，我的肩渴念着哪怕一丝遮护，却徒然渴念。我头一回怕莫纳里太太了。她想得那样密、那样沉。
-
-===Original===
-
-Yet, as if out of a cloud of pure absentmindedness, dropped softly her next remark. “Does pretty Pusskin remember what she *said* to Miss Bowater?﻿ ﻿… No?﻿ ﻿… Well, then, if she can’t, it’s quite certain nobody else can﻿—or wishes to. I inquired merely because the poor thing, who has been really nobly devoting herself to her duties, seems so hurt. Well, it shall be a little lesson﻿—to us all. Though one swallow does not make a summer, my child, one hornet can make things extremely unpleasant. Not that I﻿—” A vast shrug of the shoulders completed the sentence. “A little talk and tact will soon set *that* right; and I am perfectly satisfied, perfectly satisfied with things as they are. So that’s settled. Some day you must tell me a little more about your family history. Meanwhile, rest and quiet. No more excitement, no more company, and no more”﻿—she bent low over me with wagging head﻿—“no more *green stuff*. And then”﻿—her eyes rested on me with a peculiar zest rather than with any actual animosity﻿—“then we must see what can be done for you.”
-There came a tap﻿—and Percy showed in the doorway.
-“I thought, Aunt Alice, I thought﻿—” he began, but at sight of the morose, heavy countenance lifted up to him, he shut his mouth.
-“Thank you,” said Mrs. Monnerie, “thank you, Sir Galahad; you did nothing of the kind.”
-Whereupon her nephew wheeled himself out of the room so swiftly that I could not detect what kind of exotics he was carrying in a little posy in his hand.
-So the invalid, now a burden on the mind of her caretaker many times her own weight, was exiled forever from No. 2. Poor Fleming, sniffier and more disgusted than ever, was deputed to carry me off to the smaller of Mrs. Monnerie’s country retreats, a long, low-roofed, shallow-staired house lying in the green under the downs at Croomham. There I was to vegetate for a time and repent of my sins.
-Percy’s fiery syrup took longer to withdraw its sweet influences than might have been foreseen. Indeed, whenever I think of him, its effects are faintly renewed, though not, I trust, to the detriment of my style! None too strong physically, the Miss M. that sat up at her latticed window at Monk’s House during those few last interminable August days, was very busy with her thoughts.
-
-===Chinese===
-
-然而，仿佛从一团纯粹心不在焉的云里，轻轻落下她的下一句。「漂亮的普斯金可记得自己对鲍沃特小姐*说*了什么？……不记得？……那么，她若记不得，旁人肯定记不得——也没谁想记得。我不过是问问，因为那可怜的人儿——她可是一片赤诚地恪尽职守——瞧着好不伤心。嗯，就算给大家一个小小的教训吧。一燕不成夏，我的孩子，可一只马蜂却能把事情搅得极端不痛快。倒不是我——」她把肩膀猛地一耸，替这句话收了尾。「说句话、使点圆通，*那*很快就摆平了；我十二分满意，对眼下的局面十二分满意。就这样定了。哪天你得给我多讲讲你家的家世。眼下呢，静养。别再兴奋，别再会客，也别再——」她晃着脑袋朝我深深俰下身——「别再碰*绿玩意儿*了。到那时——」她的目光落在我身上，带着一种特别的兴味，倒说不上什么实际的敌意——「到那时，我们得看看能为你们做点什么。」
-门外一叩——珀西在门口露了面。
-「我想，爱丽丝姨妈，我想——」他开了头，可一看见向他抬起的那张阴沉凝重的脸，就把嘴闭上了。
-「谢谢，」莫纳里太太说，「谢谢你，加拉哈德爵士；你可什么也没想。」
-她这位侄子闻声把身子一转，出房快得我竟没看清他手里那一小束花捧的是什么奇花异草。
-于是，这位病人——如今成了她那位看护者心上好几倍于其体重的负担——被永远放逐出二号宅。可怜的弗莱明，比先前更嗤之以鼻、更倒胃口，受命把我运往莫纳里太太乡间别业中较小的一处：一所长长的、屋顶低矮、楼梯平缓的房子，卧在克鲁姆汉丘原脚下的绿意里。我将在那里草木一般发一阵子芽，忏悔我的罪。
-珀西那火辣的糖浆，撤走它的甜性所需要的时间，比预想的要长。说真的，如今每当想起他，那效力还会微微复燃——但愿不致有损我的文风！M小姐体力本不济，在那几个最后的、没完没了的八月日子里，坐在蒙克斯宅格子窗前的她，脑子里可忙得很。
-
-===Original===
-
-As she looked down for hours together on the gnarled, thick-leafed old mulberry-tree in the corner of the lawn that swept up to the very stones of the house, and on the walled, sun-drugged garden beyond, she was forever debating that old, old problem; what could be done *by* herself *with* herself?
-The doves crooned; the cawing rooks flapped black into the blue above the neighbouring woods; the earth drowsed on. It was a scene of peace and decay. But I seemed to have lost the charm that could have made it mine. I was an Ishmael. And worse﻿—I was still a prisoner. No criminal at death’s door can have brooded more laboriously on his chances of escape. No wonder the voices of childhood had whispered, Away!
-There came a long night of rain. I lay listening to the whisper and clucking of its waters. Far away the lapwings called: *Ee-ooeet! Ee-ooeet!* What follies I had been guilty of. How wilily circumstance had connived at them. Yet I was no true penitent. My heart was empty, so parched up that neither love nor remorse had any place in it. Revenge seemed far sweeter. Driven into this corner, I sent a desperate word to Sir W. It remained unanswered, and this friend followed the rest into the wilderness of my ingratitude.
-But that brought me no relief. For of all the sins I have ever committed, envy and hatred seem to me the most unpleasant to practise. I was to learn also that “he who sows hatred shall gather rue,” and “bed with thistles.” With eyes at last as anxious as Jezebel’s, I resumed my watch at the window. But even if Percy had ridden from London solely to order Fleming to throw me down, she would not have “demeaned” herself to set hands on me. She might be bold, but she, too, was fastidious.
-Then Fleming herself one afternoon softly and suddenly vanished away﻿—on her summer’s holiday. Poor thing; so acute was the chronic indigestion caused by *her* obstinate little dainty that she did not even bid me goodbye.
-She left me in charge of the housekeeper, Mrs. French, a stout, flushed, horse-faced woman, who now and then came in and bawled good-humouredly at me as if I were deaf, but otherwise ignored me altogether. I now spent most of my time in the garden, listlessly wandering out of sight of the windows (and gardeners), along its lank-flowered, rose-petalled walks, hating its beauty. Or I would sit where I could hear the water-drops in a well.
-
-===Chinese===
-
-她一连几个钟头俯瞰着草坪一角那虬枝密叶的老桑树——草坪一路漫上去，直抵宅子的墙根——再往外，是围了墙、被太阳晒得昏昏欲睡的园子；她翻来覆去地掂量那个古老又古老的问题：她自己凭她这个人，能做些什么？
-鸽子咕哝；鸦声聒聒的乌鸦扑扇着黑翅，飞进邻林的碧空；大地打着瞌睡。一派安宁与衰败的景象。可我仿佛丢失了能把它据为己有的那道符咒。我是个以实玛利。更糟——我还是个囚徒。就是死到临头的罪犯，盘算越狱的机会，也不见得比我更费苦心。难怪童年的声音早就低语过：走吧！
-下了一整夜的雨。我躺着，听雨水絮语与潺潺。远处田凫叫着：*咿——呦！咿——呦！*我犯过怎样的荒唐啊。环境又是怎样狡猾地纵容了它们。可我不是真悔罪的人。我的心是空的，干涸得连爱与悔恨都无处安放。复仇倒似乎甜得多。逼到这个角落里，我给沃尔特爵士捎去一句孤注一掷的话。它石沉大海，这位朋友也随着其余的人，走进了我不感恩的荒野。
-可这并没让我好受些。因为在我犯过的一切罪里，嫉妒与憎恨，操练起来最不是滋味。我还领教了「种恨者收芸香」「与蓟同床」。末了，我睁着一双同耶洗别一样焦灼的眼睛，重新在窗前守望。可就算珀西专程从伦敦赶来、命令弗莱明把我摔下楼去，她也不会「自贬身价」对我下手。她胆子尽管大，却也讲究。
-后来，一个下午，弗莱明自己也轻轻地、突如其来地消失了——去度她的暑假。可怜的人；由*她*那口任性的小馋引起的慢性消化不良发作得那样凶，连再见也没同我说一声。
-她把我交给了管家弗伦奇太太，一位胖胖的、红脸膛、马脸的妇人，时不时进来朝我好脾气地大喊几声，仿佛我是聋子，其余时候全然当我透明。如今我的光阴大半消磨在园子里，无精打采地游荡到窗子（和园丁）望不见的地方，沿着那些花茎瘦长、落满玫瑰花瓣的小径走，恨着这满园的美。或者，我就坐在听得见井里水滴的地方。
-
-===Original===
-
-The very thought of company was detestable. I sat there half-dead, without book or needle, with scarcely a thought in my head. In my library days at No. 2 I had become a perfect slave to pleasures of the intellect. But now dyspepsia had set in there too.
-My nights were pestered with dreams and my days with their vanishing spectres; and I had no Pollie to tell me what they forecast. I suppose one must be more miserable and hunted in mind even than I was, *never* to be a little sentimental when alone. I would lean over the cold mouth of the well, just able to discern in the cold mirror of water, far beneath, the face I was almost astonished to find reflected there. “Shall I come too?” I would morbidly whisper, and dart away.
-Still, just as with a weed in winter, life was beginning to renew the sap within me; and Monk’s House was not only drowsy with age but gentle with whispers. Once at least in every twenty-four hours I would make a pilgrimage to its wrought-iron gates beside the square white lodge, to gloat out between the metal floriations at the dusty country lane beyond﻿—with its swallows and wagtails and dragonflies beneath the heat-parched tranquil elms. A slim, stilted greyhound on one such visit stalked out from the lodge. Quite unaware of his company, I turned about suddenly and stared clean down his arched throat﻿—white teeth and lolling tongue. It was as if I had glanced into the jaws of destiny. He turned his head, whiningly yawned, and stalked back into the shade.
-A day or two afterwards I made the acquaintance of the lodge-keeper’s daughter, a child named Rose, about five years of age, with a mop of copper-coloured curls bound up with a pale blue bow. At first glimpse of me she had hopped back as if on springs into the house. A moment after, her white-aproned mother appeared in the porch, and with a pleasant nod at me bade the child smile at the pretty little lady. Finger in mouth, Rose wriggled and stared. In a few days she grew accustomed to my small figure. And though I would sometimes discover her saucer-blue eyes fixed on me with a peculiar intensity, we almost came to be friends. She was not a very bright little girl; yet I found myself wooing her with all the arts I knew﻿—in a scarcely conscious attempt, I suppose, to creep back by this small lane into the world’s and my own esteem.
-
-===Chinese===
-
-一想到有人作伴就生厌。我半死不活地坐在那儿，无书无针，脑子里几乎空无一念。在二号宅的书房岁月里，我已彻底沦为智识之乐的奴隶。可如今，那儿也消化不良了。
-我的夜晚被梦搅扰，白天被那些梦褪了色的幽灵搅扰；又没有波莉来告诉我它们预兆什么。我想，人心里得比我更凄惶、更被追猎，才会独处时*从来*不流一点感伤。我会俰身探在冰冷的井口上，勉强能辨出底下远处、水的那面冷镜里映出的一张脸——发现那竟是我的脸，几乎叫我自己吃惊。「我也来吗？」我会病态地低声问，随即飞跑开。
-然而，正如冬天的野草，生命毕竟又开始在我体内回浆；蒙克斯宅不仅老得昏昏欲睡，还满是温柔的低语。每二十四小时，我至少要朝它那方小白屋旁的锻铁大门进香一次，隔着金属的花叶饰，饱览外面那条尘土飞扬的乡路——路上、还有那暑气蒸灼而安宁的榆树下，有燕子和鹆鸰与蜻蜓。一次这样的造访中，一条细腿高挑的灵缇从小屋里踱了出来。我全然不觉有它作伴，猛一转身，一眼直望进它弓起的喉咙深处——白牙与垂吐的舌头。仿佛我窥见了命运的血盆大口。它扭过头，呜呜地打了个哈欠，踱回了荫凉里。
-一两天后，我认识了看门人的女儿，一个叫罗丝的孩子，五岁上下，一头铜色的鬃发，扎着淡蓝的蝴蝶结。乍一看见我，她像装了弹簧似的蹦回屋里。片刻后，她系白围裙的母亲出现在门廊，朝我友好地点点头，叫孩子朝这位漂亮的小姐笑一笑。罗丝含着手指，扭捉着，直勾勾地望。几天下来，她惯了我这小小的身影。虽说我不时会发现她那双碟子似的蓝眼睛以一种特别的专注盯着我，我们几乎算得上朋友了。她不是个顶聪明的姑娘；可我发觉自己在用尽浑身解数讨她欢心——我想，那是一种几乎不自觉的企图：想从这条小径，爬回世人的、也是我自己的敬重里去。
-
-===Original===
-
-I made her wristlets of little flowers, hacked her out cockle boats from the acorns, told her half-forgotten stories, and once had to trespass into the kitchen at the back of the lodge to tell her mother that she was fallen asleep. Was it mere fancy that read in the scared face she twisted round on the pretty little lady from over her saucepan, “Avaunt, Evil Eye!”? I had become abominably self-conscious.
-
-===Chinese===
-
-我给她编小花手镯，用橡子给她削鸟蛤小船，给她讲那些记了一半的故事；有一回还得擅闯门屋后面的厨房，告诉她母亲她睡着了。她从汤锅上扭回头来、望着这位漂亮的小姐的那张惶惶的脸，我从中读出「退去吧，邪眼！」——这只是我的多心吗？我已变得自我意识重得可憎。
-
-### XLIX / 四十九
-===Original===
-
-When next Fanny and I met, it was in the cool grey-green summery drawing-room at Monk’s House, and Mrs. Monnerie and Susan shared tea with us. One covert glance at Mrs. Monnerie’s face had reassured me. That strange mask was as vigilant and secretive, but as serene, as when it had first smiled on me in the mauves and gildings of Brunswick House. She had set her world right again and was at peace with mankind. As complacently as ever she stretched me out her finger. She had not even taken the trouble to forgive me for my little “scene”; had let it perish of its own insignificance. Oh, I thought, if I could be as life-size as that! I did not learn till many days afterwards, however, that she had had news of me from France. *Good* news, which Sir W., trusting in my patience and common-sense, had kept back from me until he could deliver it in person and we could enjoy it together.
-Only one topic of conversation was ours that afternoon﻿—that “amazing Prodigy of Nature,” the Spanish Princess; Mrs. Monnerie’s one regret that she herself had not discovered a star of such ineffably minute magnitude. Yet her teasing and sarcasm were so nimble and good-humoured; she insinuated so pleasantly her little drolleries and innuendoes; that even if Miss M. had had true cause for envy and malice, she could have taken no offence. Far from it.
-I looked out of the long open windows at the dipping, flittering wagtails on the lawn; shrugged my shoulders; made little mouths at her with every appearance of wounded vanity. Did she really think, I inquired earnestly, that that shameless creature was as lovely as the showman’s bills made her out to be? Mightn’t it all be a cheat, a trick? Didn’t they always exaggerate﻿—just to make money? The more jovially she enjoyed my discomfiture, nodding her head, swaying in her chair, the more I enjoyed my duplicity. The real danger was that I should be a little too clever, overact my part, and arouse her suspicions.
-“Ah, you little know, you little know,” I muttered to myself, sharply conscious the while of the still, threatening presence of Fanny. But she meant to let me go﻿—that was enough. It was to be good riddance to bad rubbish. There was nothing to fear from her﻿—yet. Her eyes lightly dwelling on me over her Chelsea teacup, she sat drinking us in. Well, she should never taunt me with not having played up to her conception of me.
-
-===Chinese===
-
-我和范妮再次见面，是在蒙克斯宅那间清凉的灰绿色、一派夏意的客厅里，莫纳里太太和苏珊与我们共进茶点。我朝莫纳里太太的脸偷觑了一眼，便安下心来。那副奇异的假面依旧警醒、依旧讳莫如深，却也依旧安详，一如当初在布伦斯威克宅的淡紫与鎏金之间初次向我微笑时那样。她已把自己的世界重新收拾妥帖，与全人类重归于好。她照旧那般怡然自得地向我伸出手指。她甚至懒得费神原谅我那出小小的「戏」；由它凭自身的无足轻重自生自灭去。唉，我想，我若能像她那样活成足尺足寸的人该多好！然而过了许多天我才知道，她已从法国得到了关于我的消息。是*好*消息——沃尔特爵士信得过我的耐心与见识，特意扣下不告诉我，要等他当面转达，好让我们一同受用。
-那天下午我们只有一个话题——那位「造化的惊人奇珍」、西班牙公主；莫纳里太太唯一的遗憾，是自己不曾发现一颗这般细小得妙不可言的明星。好在她的逗弄与讥诮那样轻快好性儿，那些小小的谐谑与影射又被她说得那样熨帖，纵使 M 小姐真有妒忌怀恨的因由，也断然无从动气。非但无从动气。
-我望着敞开的长窗外草坪上点头翻飞的鹡鸰；耸耸肩；装出一副虚荣受伤的模样朝她撇嘴。我恳切地问，她当真以为那个不要脸的家伙有演出海报吹嘘的那般可爱？这会不会统统是个骗局、一套把戏？他们不是总往大里夸——就为了捞钱？她越是有滋有味地欣赏我的窘态，点着脑袋、在椅里摇来晃去，我越是欣赏自己的两面三刀。真正的危险倒在于我聪明过了头，戏演得太足，惹得她起疑。
-「唉，你有所不知啊，你有所不知，」我喃喃自语，同时锐锐地觉出范妮那份静默而含威的存在。不过她是有意放我走——这就够了。从此甩脱一件废料，眼不见为净。眼下还无须怕她。她端着切尔西茶杯，目光从杯沿上方轻轻栖在我身上，坐着把我们一寸寸饮进眼底。好啊，她永远别想讥诮我，说我没演好她构想中的那个我。
-
-===Original===
-
----
-“Well, well,” Mrs. Monnerie concluded, “all it means, my dear, is that you are not quite such a rarity as we supposed. Who is? There’s nothing unique in this old world; though character, even bad character, never fails to make its mark. Ask Mr. Pellew.”
-“But, surely, Mrs. Monnerie,” said I, “it isn’t character to sell yourself at twopence a look.”
-“Mere scruples, Poppet,” she retorted. “Think of it. If only you could have pocketed that pretty little fastidiousness of yours, the newspapers would now be ringing with your fame. And the fortune! You are too pernickety. Aren’t we all of us on show? And aren’t nine out of ten of us striving to be more on show than we are entitled to be? If man’s first disobedience and the rest of it doesn’t mean that, then what, I ask you, Mademoiselle *Bas Bleu*, was the sour old Puritan so concerned about? Assist me, Susan, if I stumble.”
-“I wish I could, Aunt Alice,” said Susan sweetly, cutting the cake. “You must ask Miss Bowater.”
-“*Please*, Miss Monnerie,” drawled Fanny.
-“Whether or not,” said Mrs. Monnerie crisply, “I beseech you, children, don’t quarrel about it. There is our beloved Sovereign on her throne; and there the last innocent little victim in its cradle; and there’s the old sun waggishly illuminating the whole creaking stage. Blind beggar and dog, Toby, artists, authors, parsons, statesmen﻿—heart and everything else, or everything else but heart, on sleeve﻿—and all on show﻿—every one of them﻿—at *something* a look. No, my dear, there’s only one private life, the next: and, according to some accounts, that will be more public than ever. And so twirls the Merry-go-Round.”
-Her voice relapsed, as it were, into herself again, and she drew in her lips. She looked about her as if in faint surprise; and in returning to its usual expression, it seemed to me that her countenance had paused an instant in an exceedingly melancholy condition. Perhaps she had caught the glint of sympathy in my eye.
-“But isn’t that all choice, Mrs. Monnerie?” I leaned forward to ask. “And aren’t some people what one might call conspicuous, simply because they are really and truly, as it were, superior to other people? I don’t mean better﻿—just superior.”
-“I *think*, Mrs. Monnerie,” murmured Fanny deprecatingly, “she’s referring to that ‘*ad infinitum*’ jingle﻿—about the fleas, you know. Or was it Dr. Watts, Midgetina?”
-
-===Chinese===
-
----
-「好了，好了，」莫纳里太太归结道，「这说明了什么呢，亲爱的？不过说明你并不像我们原先以为的那样稀罕罢了。谁又稀罕呢？这个老世界上没有什么是独一无二的；不过性格嘛——哪怕是坏性格——从来不会不留下印记。问问佩卢先生去。」
-「可是，莫纳里太太，」我说，「按两便士瞧一眼的价钱出卖自己，那可算不得性格。」
-「区区细谨罢了，波佩，」她驳道。「想想吧。只要你当初肯把你那点漂亮的小挑剔揣进腰包，如今报纸早就给你的名声敲得震天响了。还有那笔财呢！你就是太吹毛求疵。我们这些人，哪一个不在展览自己？十个里头有九个，不都在拼命把自己展览得越过应份的地步吗？倘若『人类始祖的第一次违命』以及后面那些名堂说的不是这个，那么请问你，*Bas Bleu* 小姐，那位酸溜溜的老清教徒操的又是什么心呢？我要是说得绊住了，苏珊，你可要扶我一把。」
-「我倒真想呢，爱丽丝姨妈，」苏珊切着蛋糕，甜甜地说。「您得问鲍沃特小姐。」
-「*请*吧，莫纳里小姐，」范妮拖长了调子。
-「且不管这些，」莫纳里太太干脆利落地说，「我恳求你们，孩子们，别为这个拌嘴。我们有敬爱的君主端坐宝座；有最后一个无辜的小牺牲者躺在摇篮里；还有那轮老太阳，促狭地照亮这整座吱嘎作响的舞台。盲丐和他的狗托比，艺人，作家，牧师，政客——有的把心连同其余一切绣在袖口上，有的什么都绣上了、独独漏了心——全都在展览——每一个——看一眼都收*几文钱*。不，亲爱的，私生活只有一种，就是来世：而且照有些说法，那一种还要比现在更公开呢。旋转木马就这么转呀，转呀。」
-她的声音仿佛重新缩回了自身，她抿起嘴唇。她四下里望了望，像是微微有些诧异；而在那张脸回到惯常的表情时，在我眼里，它方才仿佛在一副凄凉已极的境况里停留了一瞬。也许，她瞥见了我眼中同情的光。
-「可这不全是各人的选择吗，莫纳里太太？」我俯身问道。「有些人之所以惹眼——怎么说呢——不正因为他们当真、确实，可以说，高人一等吗？我不是说更好——只是高出一等。」
-「我*想*，莫纳里太太，」范妮带着规劝的口气低声说，「她说的是那个『*ad infinitum*』的顺口溜——讲跳蚤的那支，您知道。再不然，就是沃茨博士了，小侏儒蒂娜？」
-
-===Original===
-
-“Never mind about Dr. Watts,” said Mrs. Monnerie flatly. “The point from which we have strayed, my dear, is that even if you were not born great, you were born exquisite; and now here’s this Angélique rigmarole﻿—” Her face creased up into its old good-humoured facetiousness: “Was it three inches, Miss Bowater?”
-“Four, Mrs. Monnerie,” lipped Fanny suavely.
-“Four! pooh! Still, that’s what they say; half a head or more, my dear, more exquisite! Perfect nonsense, of course. It’s physically impossible. These Radical newspapers! And the absinthe, too.” Her small black-brown eyes roamed round a little emptily. Absinthe! was that a Fanny story? “But there, my child,” she added easily, “you shall see for yourself. We dine with the Padgwick-Steggals; and then go on together. So that’s settled. It will be my first travelling circus since I was a child. Most amusing: if the lion doesn’t get out, and there’s none of those horrible accidents on the trapeze one goes in hope to see. By the way, Miss Bowater, your letter was posted?”
-“Oh, yes, Mrs. Monnerie﻿—this afternoon; but, as you know, I was a little doubtful about the address.” She hastened to pass me a plate of button-sized ratafias; and Mrs. Monnerie slowly turned a smiling but not quite ingenuous face aside.
-“What a curious experience the circus will be for you, Midgetina,” Fanny was murmuring softly, glancing back over her shoulder towards the tea-table. “Personally, I believe the Signorina Angélique and the rest of it is only one of those horrible twisted up prodigies with all the bones out of place. Mightn’t it, Mrs. Monnerie, be a sort of shock, you know, for Miss M.? She’s still a little pale and peaky.”
-“She shall come, I say, and see for herself,” replied Mrs. Monnerie petulantly.
-There was a pause. Mrs. Monnerie gazed vacantly at the tiers of hothouse flowers that decorated the window-recess. Susan sat with a little forked frown between her brows. She never seemed to derive the least enjoyment from this amiable, harmless midget-baiting. Not at any rate one hundredth part as much as I did. Fanny set Plum begging for yet another ratafia. And then, after a long, deep breath, my skin all “gooseflesh,” I looked straight across at my old friend.
-“I don’t think, Mrs. Monnerie,” I said, “if you don’t mind﻿—I don’t think I really *wish* to go.”
-As if Joshua had spoken, the world stood still.
-Mrs.
-
-===Chinese===
-
-「沃茨博士暂且别管，」莫纳里太太平板地说。「亲爱的，我们岔开的那个正题是：你纵然不是生而伟大，却是生而精致；如今又来了这套安杰莉克（Angélique）的闲篇——」她的脸皱起旧日那副和气的诙谐：「是三英寸吗，鲍沃特小姐？」
-「四英寸，莫纳里太太，」范妮轻启朱唇，从容答道。
-「四英寸！呸！不过，人家就是这么说的；高出半个头还多呢，亲爱的，更加精致了！当然是十足的胡说八道。生理上就不可能。这些激进派的报纸！还有苦艾酒。」她那双黑棕色的小眼睛微微空落落地四下逡巡。苦艾酒！那是范妮编出来的故事吗？「不过呢，我的孩子，」她轻描淡写地补了一句，「你自己去看吧。我们到帕德威克-斯特加尔（Padgwick-Steggals）家吃饭；然后一道接着去。就这么定了。这将是我自孩提时代以来的第一场流动马戏。有趣极了：只要狮子别跑出来，也别碰上那种看客们巴望亲眼见到的空中飞人惨祸就好。对了，鲍沃特小姐，你那封信寄出去了？」
-「寄了，莫纳里太太——今天下午；不过您知道的，我对那个地址有点拿不准。」她忙不迭地递给我一碟纽扣大小的拉塔菲亚饼；莫纳里太太缓缓把一张含笑却不甚坦荡的脸转向一旁。
-「马戏团对你该是多稀奇的一场经历啊，小侏儒蒂娜，」范妮柔声絮絮地说，回头朝茶桌这边望了一眼。「就我个人而言，我相信什么安杰莉克小姐之流的，不过是那种骨头全长错了位、拧作一团的可怕怪物罢了。莫纳里太太，这对 M 小姐会不会是一种惊吓，您说呢？她至今还有点苍白憔悴呢。」
-「我说了，她要来，自己看去，」莫纳里太太没好气地答道。
-一时静默。莫纳里太太怔怔地望着装点窗龛的一层层暖房花卉。苏珊坐着，眉心蹙起一道小小的叉状愁纹。她似乎从这种和气的、无伤大雅的逗弄小矮人里，从来不曾得到过丝毫乐趣。无论如何，连我的百分之一也及不上。范妮又撺掇普拉姆讨一块拉塔菲亚饼。随后，长长深深吸了一口气，我一身皮肤尽起了「鸡皮疙瘩」，直直望向对面的老朋友。
-「我想，莫纳里太太，」我说，「要是您不介意的话——我想我其实*不想*去。」
-仿佛约书亚开了金口，世界为之停驻。
-莫
-
-===Original===
-
-Monnerie slowly turned her head. “Another headache?”
-“No, I’m perfectly well, thank you. But, whatever I may have said, I don’t approve of that poor creature showing herself for﻿—for money. She is selling herself. It *must* be because there’s no other way out.”
-Finger and thumb outstretched above the cringing little dog, Fanny was steadily watching me. With a jerk of my whole body I turned on her. “You agreed with me, Fanny, didn’t you, in the garden yesterday afternoon?”
-Placidly drooped her lids: “Trust, Plum, trust!”
-“What!” croaked Mrs. Monnerie, “you, Miss Bowater! Guilty of that silly punctilio! She was merely humouring you, child. It will be a most valuable experience. You shall be perfectly protected. Pride, eh? Or is it jealousy? Now what would you say if I promise to try and ransom the poor creature?﻿—buy her out? pension her off? Would *that* be a nice charitable little thing to do? She might make you quite a pleasant companion.”
-“Ah, Mrs. Monnerie, please let *me* buy her out. Let me be the intermediary!” I found myself, hands clasped in lap, yearningly stooping towards her, just like a passionate young lady in a novel.
-She replied ominously, knitting her thick, dark eyebrows. “And how’s that to be done, pray, if you sulk here at home?”
-“I think, Aunt Alice, it’s an excellent plan,” cried Susan, “much, much more considerate. She could write. Think of all those horrible people! The poor thing may have been kidnapped, forced to do her silly tricks like one of those wretched, little barbered-up French poodles. Anyhow, I don’t suppose she’s there﻿—or anywhere else, for that matter﻿—for *fun*!”
-Even Susan’s sympathy had its sting.
-“Thank you, Susan,” was Mrs. Monnerie’s acid retort. “*Your* delicate soul can always be counted on. But advice, my child, is much the more valuable when asked for.”
-“Of course I mustn’t interfere, Mrs. Monnerie,” interposed Fanny sweetly; “but wouldn’t it perhaps be as well for you to see the poor thing first? She mayn’t be quite﻿—quite a proper kind of person, may she? At least that’s what the newspapers seem to suggest. Not, of course, that Miss M. wouldn’t soon teach her better manners.”
-Mrs. Monnerie’s head wagged gently in time to her shoe. “H’m. There’s something in that, Miss Worldly-Wise. Reports don’t seem to flatter her. But still, I like my own way best. Poppet must *come and see*.
-
-===Chinese===
-
-纳里太太缓缓转过头来。「又头疼了？」
-「不疼，我好得很，谢谢您。可是，不管我从前说过什么，我不赞成那可怜的家伙为——为钱展览自己。她在出卖自己。*一定*是因为没有别的出路了。」
-范妮的指头和拇指伸在那条畏畏缩缩的小狗上方，目不转睛地看着我。我浑身一激灵，猛地转向她。「昨天下午在花园里，你是同意我的，范妮，不是吗？」
-她的眼睑安详地垂下：「要信，普拉姆，要信！」
-「什么！」莫纳里太太哑声喝道，「你，鲍沃特小姐！居然犯了那种傻气的迂礼！她不过是哄哄你罢了，孩子。这将是一段大有教益的经历。你会得到万全的保护。是自尊心作祟，嗯？还是妒忌？要是我答应设法把那可怜虫赎出来呢？——出钱买下她？养她到老？你说，那算不算一桩小小的善举？她倒可以给你做个挺称心的伴儿。」
-「啊，莫纳里太太，求您让*我*来买下她。让我来居中经办！」我发觉自己双手交扣在膝上，热切地朝她俯下身去，活脱小说里一位痴情的年轻小姐。
-她蹙起又浓又黑的眉毛，不祥地答道：「那么请问，你这样闷在家里使性子，事情又怎么办得成呢？」
-「我看，爱丽丝姨妈，这是个极好的主意，」苏珊嚷道，「体贴周到得多啦。她可以写信去呀。想想那一大帮可怕的人！那可怜虫说不定是被拐去的，被迫耍她那些傻把戏，活像那些可怜的、烫剪得漂漂亮亮的小法国狮子狗。再说，我料想她待在那儿——或者随便待在哪儿——总归不是为了*取乐*！」
-连苏珊的同情里也带着刺。
-「谢谢你，苏珊，」莫纳里太太酸溜溜地回敬。「*你*那颗精细的灵魂向来靠得住。不过忠告嘛，我的孩子，总是人家开口来求的时候才值钱得多。」
-「我自然不该多嘴，莫纳里太太，」范妮甜甜地插话，「可您是不是先去见见那可怜虫更好呢？她未必是——未必是个正经人，对吧？至少报纸上是这个意思。当然啦，这并不是说 M 小姐不能很快教会她些好规矩。」
-莫纳里太太的头随着鞋尖点地的节拍轻轻晃着。「哼。这话有点道理，世故小姐。种种报道似乎并不恭维她。不过，我还是最喜欢照我自己的法子。波佩必须*亲眼去看*。
-
-===Original===
-
-After all, she should be the better judge.”
-Never before had Mrs. Monnerie so closely resembled a puffed-out tawny owl.
-I looked at her fixedly: shook my head. “No: no judge,” I spluttered. “I’m sorry, Mrs. Monnerie, but I *won’t* go.”
-There was no misdoubting her anger now. The brows forked. The loose-skinned hands twitched. She lifted herself in her chair. “*Won’t*,” she said. “You vex me, child. And pray don’t wriggle at me in that hysterical fashion. You are beside yourself; trembling like a mouse. You have been mooning alone too much, I can see. Run away and nurse that silly head, and at the same time thank heaven that you have more time and less need of the luxury than someone else we know of. It may be a low life, but it needs courage. I’ll say *that* for her.”
-She swept her hands to her knees over her silken lap, and turned upon Susan.
-
-===Chinese===
-
-毕竟，她该是更高明的裁判。」
-莫纳里太太从没有像此刻这样，活像一只鼓足了羽毛的黄褐色猫头鹰。
-我定定地望着她：摇了摇头。「不：我不当裁判，」我结结巴巴地说。「对不起，莫纳里太太，可我*不*去。」
-这会儿，她的怒火再无可疑。眉毛叉了起来。松皮的手抽搐着。她在椅里撑起了身子。「*不去*，」她说。「你惹恼我了，孩子。也求你别那样歇斯底里地朝我扭来扭去。你失了常态；抖得像只耗子。我看哪，你是独自出神发闷的时候太多了。跑开去，养养你那颗傻脑袋吧，同时感谢上天：比起我们认识的另一位来，你的工夫多得多，也远不那么需要这份奢侈。那兴许是一种卑下的生活，可它需要勇气。这一点，我*替*她说。」
-她双手掠过绸裙，一拢收在膝上，猛地转向苏珊。
-
-### XLV / XLV
-===Original===
-
-One such afternoon Rose and I were sitting quietly together in the sunshine on the green grass bank when a smart, short step sounded in the lane, and who should come springily pacing out of the country through the gates but Adam Waggett﻿—red hands, black boots, and Londonish billycock hat all complete. Adam must have been born in a fit of astonishment; and when he dies, so he will enter Paradise. He halted abruptly, a ring of shifting sunshine through the leaves playing on his purple face, and, after one long glance of theatrical astonishment, he burst into his familiar guffaw.
-This time the roar of him in the open air was nothing but a pleasure, and the mere sound and sight of him set Rose off laughing, too. Her pink mouth was as clustered about with milk-teeth as a fragment of honeycomb is with cells.
-“Well, there I never, miss,” he said at last, with a slow, friendly wink at the child, “Where shall us three meet again, I wonder.” He flicked the dust off his black button boots with his pocket-handkerchief, mopped his high, bald forehead, and then positively exploded into fragments of information﻿—like my father’s fireworks on Guy Fawkes’ Day.
-He talked of young Mr. Percy’s “goings-on,” of the august Mr. Marvell, of life at No. 2. “That Miss Bowater, now, she’s a bit of all right, she’s toffee, she is.” But, his hat! there *had* been a row. And the captain, too. Not that there was anything in that; “just a bit of silly jealousy; *like* the women!” He could make a better guess than that. He didn’t know what “the old lady” would do without that Miss Bowater﻿—the old lady whose carriage would in a few days be rolling in between these very gates. And then﻿—he began whistling a Highland Reel.
-The country air had evidently got into his head. Hand over hand he was swarming up the ladder of success. His *joie de vivre* gleamed at every pore. And I?﻿—I just sat there, passively drinking in this kitchen-talk, without attempting to stop him. After all, he was out of my past; we were children of Israel in a strange land; and that hot face, with its violent pantomime, and hair-plastered temples, was as good as a play.
-He was once more settling his hat on his head and opening his mouth in preparation for a last bray of farewell, when suddenly in the sunny afternoon hush a peculiar, melancholy, whining cry rose over the treetops, and slowly stilled away.
-
-===Chinese===
-
-一个这样的午后，我和罗丝正静静坐在阳光里，坐在青草堤上，忽听得小路上响起一阵干脆利落的小碎步，从乡下蹦蹦跳跳穿过门房走进来的，不是别人，正是亚当·瓦格特——红手、黑靴，加上那顶伦敦气的圆顶毡帽，一样不缺。亚当准是在一阵惊愕之中落生的；等他死时，想必也要这样大惊小怪地跨进天堂。他猛地站住，树叶间晃动的一圈阳光正好落在他紫红的脸上，先来了一记舞台腔十足的长久凝视，随即爆出他那熟悉的哈哈大笑。
-这一回，他在露天里的咆哮只叫人欢喜，单是他的声与影，便逗得罗丝也笑起来。她那张粉红的小嘴里，乳牙密密挨挨，恰似一片蜂巢上密布的巢房。
-“哎哟，可真是稀客，小姐，”他终于开口，朝孩子缓缓地、和气地眨了眨眼，“咱们仨又在这儿碰上啦，你说是撞的什么运。”他用手帕掸去黑扣靴上的尘土，抹了抹光秃秃的高额头，接着便噼里啪啦爆出一串零零碎碎的消息——活像我父亲在盖伊·福克斯日放的烟花。
-他谈起小珀西先生的“种种行径”，谈起威严的马维尔先生，谈起二号宅里的日子。“还有那位鲍沃特小姐，嘿，她可不赖，好得很，顶呱呱。”可是，乖乖！家里*确实*闹了一场。还有那位上尉。倒也不是有什么了不得的；“不过是些傻里傻气的争风吃醋；女人*就*是这样！”他自己可想得更准。“老太”太少了那位鲍沃特小姐可怎么得了——这位老太太的马车，过不了几天就要辚辚地驶进这两扇门了。说完——他吹起了口哨，一支苏格兰里尔舞曲。
-乡下的空气显然钻进了他的脑袋。他正一把一把往上攀着成功的绳梯。他的*生活之乐*从每个毛孔里闪闪发光。而我呢？——我就那么坐着，被动地把这些厨房闲话照单全收，也不想拦他。说到底，他来自我的过去；我们都是流落异乡的以色列子民；而那张热烘烘的脸，连同它夸张的手势和汗湿贴鬓的头发，就好比一场好戏。
-他又一次把帽子扣上头，张大了嘴，正准备最后嘶叫一声道别，忽然，在午后晴日的静谧里，一声古怪、凄凉、呜呜咽咽的喊叫越过树梢升起来，又慢慢消歇下去。
-
-===Original===
-
-As if shot from a bow, Rose’s greyhound leapt out of the lodge and was gone. With head twisted over his shoulder, Adam stood listening. Somewhere﻿—where? when?﻿—that sound had stirred the shadows of my imagination. The day seemed to gather itself about me, as if in a plot.
-In the silence that followed I heard the dust-muffled grinding of heavy wheels approaching, and the low, refreshing talk of homely, Kentish, country voices. Adam stepped to the gate. I clutched Rose’s soft, cool fingers. And spongily, ponderously, there, beyond the bars, debouched into view a huge-shouldered, mole-coloured elephant, its trunk sagging towards the dust, its small, lash-fringed eye gleaming in the sun, its bald, stumpy, tufted tail stiff and still behind it.
-On and on, one after another, in the elm-shaded beams of the first of evening, the outlandish animals, the wheeled dens, the gaudy, piled-up vans of pasteboard scenery, the horses and ponies and riffraff of a travelling circus wound into, and out of, view before my eyes. It was as if the lane itself were moving, and all the rest of the world, with Rose and myself clutched hand in hand on our green bank, had remained stark still. Probably the staring child supposed that this was one of my fairytales come true. My own mind was humming with a thought far more fantastic. Ever and again a swarthy face had glanced in on our quiet garden. The lion had glared into Africa beyond my head. But I was partly screened from view by Rose, and it was a woman, and she all but the last of the dusty, bedraggled company, that alone caught a full, clear sight of me.
-One flash of eye to eye﻿—we knew each other. She was the bird-eyed, ear-ringed gipsy of my railway journey with Pollie from Lyndsey to Beechwood. Even more hawklike, bonier, striding along now like a man in the dust and heat in her dingy coloured petticoats and great boots, with one steel-grey dart of remembrance, she swallowed me up, like flame a moth. Her mouth relaxed into a foxy smile while her gaze tightened on me. She turned herself about and shrilled out a strange word or two to someone who had gone before. A sudden alarm leapt up in me. In an instant I had whisked into hiding, and found myself, half-suffocated with excitement, peeping out of a bush in watch for what was to happen next.
-So swift had been my disappearance she seemed doubtful of her own senses.
-
-===Chinese===
-
-罗丝的灵犬像离弦之箭一般蹿出小屋，转眼没了踪影。亚当歪着头侧过肩，站着倾听。在什么地方——哪里？何时？——这声音曾搅动过我想象深处的暗影。这一天仿佛悄悄围拢到我身边，暗暗酝酿着什么。
-随后的静寂里，我听见沉重的车轮碾着尘土轧轧而来，还有肯特乡下人那种家常、亲切的低语。亚当走到门边。我攥紧罗丝柔软清凉的手指。于是，软塌塌、沉甸甸地，在栅栏外，一头宽肩巨背、鼹鼠灰颜色的大象走进视野，长鼻子垂向尘土，睫毛密缀的小眼睛在太阳底下闪光，光秃短粗、缀着一撮毛的尾巴直挺挺地垂在身后。
-一队接着一队，绵延不绝，在傍晚最初的光束和榆树荫里，那些奇形怪状的兽类、装着轮子的兽笼、堆满花哨布景片的篷车，还有马戏班子的马呀矮马呀杂七杂八的人马，蜿蜒着映入我的眼帘，又蜿蜒出去。仿佛移动的是小路本身，而其余的整个世界，连同手攥着手坐在青草堤上的我和罗丝，都纹丝不动。那孩子看得目瞪口呆，八成以为这是我哪个童话成了真。我自己的头脑里，一个远更离奇的念头正嗡嗡作响。不时有一张黝黑的脸朝我们安静的园子里张一眼。狮子曾越过我的脑袋瞪视非洲。但罗丝的身子遮住了我一部分，只有一个女人——她几乎是这支尘土满身、拖拖沓沓的队伍的最后一个——单单她一个，把我瞧了个真切。
-眼波一闪，四目相对——我们认出了彼此。她就是我同波莉从琳德赛乘火车去比奇伍德途中遇到的那个鸟眼、戴耳环的吉普赛女人。她如今更像鹰隼了，也更瘦骨嶙峋，穿着暗旧的花裙子、蹬着大靴子，在尘土和暑热里像个男人似的大步走着；一道铁灰色的记忆之镖一闪，她便把我吞没了，如同火焰吞没飞蛾。她的嘴角松开来，漾出一丝狐狸似的笑，目光却把我盯得更紧。她转过身，朝走在前头的什么人尖声喊出一两个古怪的字眼。我心里猛地跳起一阵惊慌。转瞬间我已一溜烟躲了起来，憋得心慌气紧，从一丛灌木里探头张望，看接下来会出什么事。
-我消失得那么快，她竟像是疑心起自己的眼睛来。
-
-===Original===
-
-A cage of leopards, with a fair-skinned, gold-haired girl in white stockings lolling asleep on the chained-up tailboard, trundled by; and then my gipsy was joined by a thickset, scowling man. His face was bold and square, and far more lowering than that of the famous pugilist, Mr. Sayers﻿—to whose coloured portrait I had become almost romantically attached in the library at No. 2. This dangerous-looking individual filled me with a tremulous excitement and admiration. If, as in a dream, my past seemed to have been waiting for that solitary elephant; then my future was all of a simmer with *him*.
-He drew his thick hand out of his stomach-pocket and scratched his cheek. The afternoon hung so quiet that I heard the rasp of his finger nail against his sprouting beard. He turned to mutter a sullen word or two at the woman beside him. Then, more civilly, and with a jerk of his squat thumb in my direction, he addressed himself to Adam. Adam listened, his red ears erect on either side of his hat. But his only answer was so violent a wag of his head that it seemed in danger of toppling off his body. Softly I laughed to myself. The woman yelped at him. The man bade her ferociously “shut her gob.” Adam clanged-to the gates. They moved on. Beast, cage, and men were vanished like a daydream. A fitful breeze rustled the dry elm-leaves. The swifts coursed on in the shade.
----
-When the last faint murmur had died away, I came out from behind my bush. “A country circus,” I remarked unconcernedly. “What did the man want, Adam?”
-“That hairy cat frowned at Rosie,” whispered the child, turning from me to catch at Adam’s coattails. “Not *eat* Rosie?”
-Adam bent himself double, and with an almost motherly tenderness stroked her bright red hair. He straightened himself up, spat modestly in the dust, and, with face still mottled by our recent experience, expressed the opinion that the man was “one of them low blackguards﻿—excusing plain English, miss﻿—who’d steal your chickens out of the very saucepan.” As for the woman﻿—words failed him.
-I waited until his small, round eye had rolled back in my direction. “Yes, Adam,” I said, “but what did he *say*? You mean she told him about *me*?”
-“Well, miss, to speak equal-like, that was about the size of it. The old liar said she had seen you before, that you were﻿—well, there you are!﻿—a gold mine, a﻿—a blessed gold mine.
-
-===Chinese===
-
-一笼豹子辚辚推了过去，笼尾上了锁链的挡板上，一个白皮肤金头发的姑娘穿着白长袜，懒洋洋地睡着了；接着，一个矮壮结实、满脸横肉的男人凑到了我那吉普赛女人身边。他那张脸狂悍方正，阴鸷得多，比那位大名鼎鼎的拳师塞耶斯先生还要吓人——在二号宅的书房里，我曾对塞耶斯的彩色画像生出一种近乎痴恋的倾慕。这个面目凶险的人物使我满心又是战栗又是兴奋，还有景仰。倘若说，恍如梦中，我的过去一直在等候那头孤零零的大象；那么我的未来，已是因*他*而微微沸腾。
-他把肥厚的手从肚前的口袋里抽出来，挠了挠脸颊。午后静得那么彻底，我竟听见他的指甲蹭过初生胡茬的沙沙声。他扭头朝身边的女人阴沉沉咕哝了一两句。随后客气了些，用他那粗短的拇指朝我这边一戳，向亚当搭起话来。亚当听着，两只红耳朵在帽子两边直竖竖地支着。可他唯一的回答，是把脑袋猛地一摇，摇得那样厉害，看去大有连脑袋一并摇脱的危险。我暗自轻轻发笑。那女人冲他尖声嚷嚷。男人凶神恶煞地喝令她“闭上臭嘴”。亚当哐当一声关上大门。队伍继续前行。野兽、兽笼和人马，像一场白日梦般消逝了。一阵忽起忽止的微风掀动干榆叶沙沙作响。雨燕在荫翳里继续追逐。
----
-待最后一点隐约的嘈杂也消散了，我从灌木后钻出来。“乡下的马戏班子，”我若无其事地说。“那人想要什么，亚当？”
-“那只有毛的猫朝罗西皱眉头来着，”孩子悄声说，转身去抓亚当的衣角。“不会*吃*罗西吧？”
-亚当弯下腰，带着近乎母亲般的温柔抚摸她那火红的头发。他直起身，斯斯文文朝尘土里啐了一口，脸还被方才的遭遇染得红一块白一块，发表意见说，那家伙是“那种下流坯子——恕我说粗话，小姐——能从你锅里的炖鸡把鸡偷走的主儿”。至于那女人——他简直找不出话来说。
-我等着，直到他那颗滚圆的小眼睛转回到我这方向。“是了，亚当，”我说，“可他到底*说*了什么？你是说，她把*我*的事告诉他了？”
-“这个，小姐，平心而论，事情差不多就是那么回事。那老骗子说，她从前见过你，说你是个——嗐，可不是嘛！——金矿，一——一座天赐的金矿。
-
-===Original===
-
-Her very words nearabout.” At that, in an insuppressible gush of happiness I laughed out with him, like a flageolet in a concourse of bassoons.
-“But he didn’t see me, Adam. I took good care of that.”
-“That’s just,” said Adam, with a tug at his black cravat, “what’s going to give the pair of them a mighty unpleasant afternoon.”
-I dismissed him, smiled at the whimpering greyhound, smiled at Rose, whose shyness at me had unaccountably whelmed over her again, and followed in Adam’s wake towards the house. But not to enter it. “A blessed”﻿—oh, most blessed “*Gold Mine*!” The word so sang in me that the whole garden﻿—espaliered wall, and bird, and flower﻿—leapt into life and beauty before my eyes. Then my prayer (*what* prayer?) had been answered. I squared my shoulders, shuddered﻿—a Lazarus come to life. Away I went, and seating myself in a sunny corner, a few paces from a hive of bees, plucked a nectarine, and surrendered myself to the intoxication of an idea. Not “Your Master is dead,” but “Your mistress is come to life again!” I whispered to the bees. And if I had been wearing a scarlet garter I would have tied it round their skep.
-Money! Money!﻿—a few even of my handfuls of that, and I was free. I would teach “them” a lesson. I would redeem myself. Ah, if only I had had a fraction of Fanny’s courage, should I so long have remained wilting and festering at No. 2? The sweet, sharp juices of the clumsy fruit quenched my thirst. To and fro swept the bees along their airy highway. A spiked tree of late-blooming bugloss streamed its blue and purple into my eyes. A year ago, the very thought of exhibiting myself for filthy (or any kind of) lucre would have filled me with unspeakable shame. But what else had I been doing those long, dragging months? What had Miss M. hired herself out to be but a pot of caviar to the gourmets? Puffed up with conceit and complacency, I had been merely feeding on the world’s contempt sauced up as flattery. Nonsensical child.
-“Ah, I can make honey, too,” I nodded at the bees; whereupon a wasp pounced out of nowhere upon my oozy fruit, and I thrust it away into the weeds. But how refreshing a draught is the thought of action, how comforting the first returning trickle of self-esteem. My body sank into motionlessness. The shadows lengthened. The August sun slid down the sky.
-
-===Chinese===
-
-差不多就是她的原话。”这一说，一阵按捺不住的欢喜涌上来，我跟着他放声笑了，像一群巴松管当中横穿出一支芦笛。
-“可他没瞧见我，亚当。我提防得好好儿的。”
-“那正好，”亚当说着，扯了扯他的黑领结，“够他们俩找一下午，找得够呛。”
-我打发他走了，朝呜呜咽咽的灵犬笑了笑，朝罗丝笑了笑——她对我没来由又害羞起来——便跟在亚当身后往宅子那边去。却没有进去。“天赐的”——哦，最最天赐的“*金矿*”！这个字眼在我心里歌唱，弄得整座园子——墙上的果棚架、鸟儿、花朵——都活生生、鲜灵灵地跳进我眼里。这样说来，我的祈求（*什么*祈求来着？）得到应允了。我挺起肩头，打了个哆嗦——一个死而复生的拉撒路。我一路走开，在一个向阳的角落里坐下，离一座蜂箱只有几步远，摘下一只油桃，任由自己沉醉在一个念头的醺然里。不是“告诉蜂儿，主人死了”，而是“告诉蜂儿，女主人又活过来了”！我向蜜蜂们低语。倘若我腿上正系着一条鲜红的袜带，我定要把它缠上他们的草蜂窝。
-钱！钱！——哪怕只有我小小一把里的几枚，我便是自由身了。我要给“他们”一点颜色瞧瞧。我要赎回我自己。唉，倘若我有范妮勇气的一星半点，我还会在二号宅里枯萎、溃烂这么久吗？那只笨拙果子甜中带涩的汁水解了我的渴。蜜蜂在空中的航路上来来回回地扫过。一株多刺的晚开牛舌草，把一挂蓝紫泻进我的眼睛。一年前，单单想到为着臭钱（或不论什么钱）去展销自己，都会叫我羞惭得无地自容。可是那些漫长的、磨人的月份里，我干的又是别的什么事呢？M小姐受雇做的，除了给老饕们当一罐鱼子酱，还能是什么？醺醺然于虚荣与自满，我一直在吞食世人的轻蔑，只不过那轻蔑调上了奉承的酱汁。真是个傻孩子。
-“啊，我也会酿蜜呢。”我朝蜜蜂点点头；话音未落，一只黄蜂不知从哪里猛扑到我那果汁汪汪的桃子上，我便把它连果子一齐搡进了草窠里。然而，行动的念头是多么提神的一口饮，最初回流的那一涓自尊又是多么熨帖。我的身子沉入静止。影子拉长了。八月的太阳滑下天空。
-
-===Original===
-
-Dusk was abroad in the colder garden, and the last bee home, when, with plans resolved on, I stretched my stiffened limbs and made my way into the house. Excellent augury﻿—so easy had been my daily habits that no one had noticed my absence. Supper was awaiting me. I was ravenous. Up and down I stumped, gnawing my biscuit and sipping my sweet country milk. I had suddenly realized what the world meant to Fanny﻿—an oyster for her sword. Somewhere I have read that every man of genius hides a woman in his breast. Well, perhaps in mine a *man* was now stirring﻿—the man that had occupied my Aunt Kitilda’s skirts. It was high time.
-A moon just past its quarter was sinking in the heavens and silvering the jessamine at my window. My bosom swelled with longing at the breath of the slow night airs. Monk’s House﻿—I, too, had my ghosts and would face them down, would vanquish fate with the very weapons it had forged for my discomfiture. In that sheltered half-light I stood myself before a down-tilted looking-glass. If I had been malshapen, limbless, contorted, I would have drowned myself in mud rather than feed man’s hunger for the monstrous and obscene. No, I was a beautiful thing, even if God had been idly at play when He had shaped me, and had then flung away the mould; even if to Mrs. Monnerie I was nothing much better than a disreputable marionette. So I boasted myself. Percy’s Chartreuse had been mere whey compared with the fleeting glimpse of a tame circus elephant.
----
-I tossed out on to the floor the old Lyndsey finery which some homesick impulse had persuaded me to bring away in my trunk. Seated there with busy needle under the window, sewing in every gewgaw and scrap of tinsel and finery I could lay hands on, I prepared for the morrow. How happy I was. Bats in the dewy dusk-light cast faint, flitting shadows on the casements. A large dark moth hawked to and fro above my head. It seemed I could spend eternity in this gentle ardent busyness. To think that God had given me what might have been so dreadful a thing as solitude, but which in reality, while my thoughts and fingers were thus placidly occupied, could be so sweet. When at length I leaned out on the cold sill, my work done, wrists and shoulders aching with fatigue, Croomham clock struck two. The moon was set. But there, as if in my own happy mind, away to the East shone Orion.
-
-===Chinese===
-
-暮色已在转凉的园子里四下弥漫，最后一只蜜蜂也归了巢，我这才拿定了主意，伸展僵直的手脚，走进宅子去。吉兆——我平日行踪何等不惹眼，竟没有一个人察觉我不在。晚饭正等着我。我饿极了。我一顿一顿地来回踱着，啃饼干，啜甜丝丝的乡下牛奶。我忽然明白了世界之于范妮是什么——一只供她利剑剖开的牡蛎。我在哪儿读到过，每个天才的胸中都藏着一个女人。那么，或许我胸中此刻正有一个*男人*在苏醒——正是当年藏在我姨外婆基蒂尔达裙裾里的那个男人。早该如此了。
-一轮刚过上弦的月亮正向西沉，把我窗前的素馨镀上银光。缓缓的夜气的呼吸，令我胸怀涨满渴望。蒙克斯宅——我也有我的鬼魂，我要把它们一一镇住，要用命运亲手锻造来挫辱我的兵器，反过来降服命运。在那片遮风偃光的微光里，我把自己立在一面俯斜的镜子前。倘若我生得奇形怪状、缺胳膊少腿、扭曲变形，我宁可扎进泥里淹死自己，也不去喂养世人对怪诞与丑秽的饥渴。不，我是一件美的造物，哪怕上帝捏塑我时不过信手游戏，捏完便把模子掷在一旁；哪怕在莫纳里太太眼里，我比一个声名扫地的提线木偶强不到哪儿去。我就这样给自己打气。比起惊鸿一瞥的马戏团驯象，珀西的查特酒算得了什么，不过是乳清罢了。
----
-我把那身琳德赛的旧华服抖落在地板上——当初不知是哪一股乡愁的冲动，说服我把它塞进了行李箱。我在窗下坐定，飞针走线，把能翻出来的每一件花哨小玩意、每一片金银箔、每一样装饰都缝上去，为明天置办行头。我是多么快活。蝙蝠在露水初凝的暝色里，把淡淡掠动的影子投上窗扉。一只深色大蛾在我头顶盘旋往复，像鹰一样巡飞。我仿佛能在这温柔而炽烈的忙碌里度过永恒。想想吧，上帝赐给我的这份孤寂，本来可能是何等可怕的东西，可实际上，当我的思绪和手指这样安然忙碌时，它竟可以这样甘美。待到活计做完，我伏在冰凉的窗台上，手腕肩头都累得酸痛，克鲁姆汉的钟敲了两点。月亮已经落了。可那边，遥远的东方，猎户座正闪闪发亮，仿佛就在我自己欢愉的心里。
-
-===Original===
-
-Why, Sirius, then, must be in hiding under that quiet shoulder of the downs. A dwindling meteor silvered across space; I breathed a wish, shivered, and drew in.
-And there came that night a curious dream. I dreamt that I was a great soldier, and had won an enormous unparalleled battle. Glaring light streamed obliquely across a flat plain, humped and hummocked with the bodies of the dead lying in disorder. I was standing in arrogant reverie alone, a few paces distant﻿—though leagues away in being﻿—from a group of other officers, who were looking at me. And I suffered the streaming light to fall upon me, as I gazed into my joy and triumph with a kind of severe nonchalance. But though my face under my three-cornered hat can have expressed only calmness and resolution, I knew in my heart that my thoughts were merely a thin wisp of smoke above the crater of a suppressed volcano. Lest I should be detected in this weakness, I turned out of the glare, and without premeditation, began to step lightly and abstractedly from huddling mound to mound. And, as these heaps of the dead increased in size in the gloom after the white western light was gone, so I diminished, until I was but a kind of infinitesimal will-o’-the-wisp gliding from peak to peak of an infernal mausoleum of which every eye, though dead, was watching me. But there was *one* Eye.﻿ ﻿…
-And that is all of the dream that I could remember. For then I awoke, looking into the dark. A pencil ray of moonlight was creeping across my bed. Peace unutterable. Over my drowsy eyes once more the clouds descended, and once more I fell asleep.
-
-===Chinese===
-
-哦，那么天狼星，想必正躲在南丘那道安静的肩窝底下。一颗转瞬即逝的流星银光一闪划过天宇；我轻轻许了个愿，一哆嗦，缩回身来。
-当夜，我做了一个古怪的梦。我梦见自己是一位大将军，打赢了一场空前绝后的大仗。耀眼的光斜斜地泻过一片平坦的原野，原野上东一堆西一垛，横七竖八尽是尸首。我独自站着，傲然出神，离那一群正在望我的军官只有几步——论心境却隔着万水千山。我任那倾泻的光落满全身，以一种冷峻的从容，凝望自己心内的欢欣与凯旋。然而，虽说三角帽底下我这张脸想必只写着镇定与决断，我心里明白，我的念头不过是一缕轻烟，袅袅升起在一座压抑火山的火山口上。生怕这软弱被人看破，我转身避开强光，不假思索地、轻轻恍恍地从一座尸堆迈向另一座尸堆。而当西天的白光熄灭，这些亡者的坟垛在幽暗里越来越大，我便越来越小，直到缩成一点微乎其微的鬼火，在一座地狱般陵墓的峰顶与峰顶之间滑行，那陵墓上的每一只眼睛，虽已死去，都在盯着我。可是有*一只*眼。……
-梦里能记起的，就只有这些了。随后我便醒了，望着黑暗。一束笔直的月光正悄悄爬过我的床。说不出的安宁。睡意如云，重新罩上我惺忪的眼，我又一次睡着了。
-
-### XLVI / XLVI
-===Original===
-
-Next day, after a long lying-in-wait, I intercepted Adam Waggett and beckoned him into the shrubbery. First I questioned him. A bill of the circus, he told me, had already been left at the lodge. Its tents and booths and Aunt Sallies were even now being pitched in a meadow three or four miles distant and this side the neighbouring town. So far, so good. I told him my plan. He could do nothing but look at me like a fish, with his little black eyes, as I sat on a tree stump and marshalled my instructions.
-But my first crucial battle had been fought with Adam Waggett in the garden at Lyndsey. He had neither the courage nor even the cowardice to gainsay me. After a tedious siege of his sluggish wits, greed for the reward I promised him, the assurance that if we were discovered the guilt should rest on me, and maybe some soupçon of old sake’s sake won him over. The branches of the trees swayed and creaked above us in the sunshine; and at last, looking down on me with a wry face, Adam promised to do my bidding.
-Six had but just struck that evening when there came the rap of his knuckles on my bedroom door. He found me impatiently striding up and down in a scintillating bodice and skirts of scarlet, lemon, and silver﻿—as gay and gaudy an object as the waxen Russian Princess I had seen in one of Mrs. Monnerie’s cabinets. My flaxen hair was plaited German-wise, and tied in two thumping pigtails with a green ribbon; I stood and looked at him. He fumblingly folded his hands in front of him as he stood and looked back at me. I was quivering like a flame in a lamp. And never have I been so much flattered as by the silly, stupefied stare on his face.
-How I was to be carried to the circus had been one of our most difficult problems. This cunning creature had routed out from some lumber-room in the old house a capacious old cage﻿—now rusty, but stout and solidly made﻿—that must once have housed the aged Chakka.
-“There, miss,” he whispered triumphantly; “that’s the ticket, and right to a hinch.”
-I confess I winced at his “ticket.” But Adam had cushioned and padded it for me, and had hooded it over with a stout piece of sacking, leaving the ring free. Apart from our furtive preparations, evening quiet pervaded the house. The maids were out sweethearting, he explained. Mrs. French had retired as usual to her own sitting-room; Fortune seemed to be smiling upon me.
-
-===Chinese===
-
-第二天，守候了半天之后，我拦住了亚当·瓦格特，招手把他引进灌木丛。我先盘问他。他告诉我，马戏班的一张海报已经送到了门房。那些帐篷、棚摊和打萨莉姨的靶摊，眼下正在三四英里外、邻近镇子这一边的一块草地上搭起来。到此为止，一切顺利。我把我的计划告诉了他。我坐在一个树桩上，一条一条发号施令，他却什么也说不出，只能鼓着两只黑豆眼，像条鱼似的望着我。
-不过，我的第一场关键的硬仗，早在琳德赛的园子里就同亚当·瓦格特打过了。要驳我，他既没有那份勇气，连那份怯懦也没有。对他那迟钝脑筋的一场旷日持久的围攻之后——我许给他的赏钱、万一败露罪责全归我一人的保证，或许还有一丝故人旧情的余温——他终于被说动了。头顶上，树枝在阳光里摇曳，吱吱作响；末了，亚当苦着脸低头看我一眼，答应听我差遣。
-那天傍晚，钟刚敲六点，他的指节便叩响了我的房门。他进来时，我正不耐烦地来回踱步，身上是闪闪发光的紧身衣和大红、柠檬黄、银色三色的裙子——又鲜又艳，活像我在莫纳里太太某口柜子里见过的那个蜡制俄罗斯公主。我的亚麻色头发编成德式辫子，用绿缎带扎成两根粗蓬蓬的辫子；我站着看他。他局局促促地把双手叠在身前，站着回看我。我浑身发颤，像灯芯上一朵火苗。而平生从没有哪次奉承，比得上他脸上那副傻愣愣的呆望更叫我受用。
-怎样把我运到马戏班去，一直是我们最难办的一个难题。这机灵鬼从老宅哪间堆杂物的屋里翻出了一只宽大的旧笼子——如今锈了，可做工结实牢靠——当年准是关老查卡用的。“喏，小姐，”他得意洋洋地低声说；“这就叫恰到好处，一寸不差。”
-我承认，听他这一声“恰到好处”，我心里一缩。不过亚当已在笼里给我垫了软衬，又用一块厚麻布把笼顶罩住，只留提环露在外头。除了我们这些偷偷摸摸的准备，整座宅子一片晚间的宁静。女仆们都出去会情郎了，他解释说。弗伦奇太太照常回了自己的起居室；命运女神似乎正对我微笑。
-
-===Original===
-
-“Then, Adam,” I whispered, “the time has come. Jerk me as little as possible; and if questions are asked, you are taking the cage to be mended, you understand? And when we get there, see no one but the man or the woman who spoke to you at the gates.”
-“Well, miss, it’s a rum go,” said Adam, eyeing me with a grotesque grimace of anxiety.
-I looked up at him from the floor of the cage. “The rummer the go is, Adam, the quicker we ought to be about it.”
-He lowered the wiry dome over my head; I bunched in my skirts; and with the twist of a few hooks I was secure. The faint squeak of his boots told me that he had stolen to the door to listen.
-“All serene,” he whispered hoarsely through the sacking. I felt myself lifted up and up. We were on our way. Then, like flies, a cloud of misgivings settled upon my mind. As best I could I drove them away, and to give myself confidence began to count. A shrill false whistling broke the silence. Adam was approaching the lodge; a mocking screech of its gates, and we were through. After that, apart from the occasional beat of hoofs or shoes, a country “good night,” or a husky cough of encouragement from Adam, I heard nothing more. The gloom deepened. The heat was oppressive; I became a little seasick, and pressing my mouth to a small slit between the bars, sucked in what fresh air I could.
-Midway on our journey Adam climbed over a stile to rest a while, and, pushing back a corner of the sacking, he asked me how I did.
-“Fine, Adam,” said I, panting. “We are getting along famously.”
-The fields were sweet and dusky. It was a clear evening, and refreshingly cool.
-“You may smoke a pipe, Adam, if you wish,” I called softly. And while he puffed, and I listened to the chirping of a cricket, he told me of a young housemaid that was always chaffing and ridiculing him at No. 2. “It may be that she has taken a passing fancy to you,” said I, looking up into the silent oak tree under which we were sitting. “On the other hand, you may deserve it. What is she like, Adam?”
-“Black eyebrows,” said Adam. “Shows her teeth when she laughs. But that’s no reason why she should make a fool of a fellow.”
-“The real question is, is she a nice modest girl?” said I, and my bangles jangled as I raised my hand to my hair. “Come, Adam, there’s no time to waste; are you ready?”
-He grunted, his mind still far away.
-
-===Chinese===
-
-“那么，亚当，”我低声说，“时候到了。尽量别颠着我；若有人盘问，你就说送笼子去修，明白吗？到了那边，只找那天在大门口跟你搭话的男人或女人，别理会任何人。”
-“唉，小姐，这可真是桩蹊跷事，”亚当说，一脸怪模怪样的焦急相瞅着我。
-我从笼底仰头看他。“越是蹊跷，亚当，咱们越得快些办成。”
-他把铁丝穹顶罩落在我头顶；我拢起裙子蜷作一团；几个搭钩一拧，我便关得严严实实。靴子一声轻轻的吱呀告诉我，他已蹑到门边听了听动静。“万事大吉，”他隔着麻布哑着嗓子低语。我感到自己被抬起来，越抬越高。我们上路了。
-接着，一阵疑虑像苍蝇般黑压压落上我的心头。我竭力把它们赶开，为了给自己壮胆，开始数数。一声尖利走调的口哨划破了寂静。亚当走近门房；大门讥请地吱嘎一叫，我们便过去了。此后，除了偶尔的马蹄或鞋履声、一声乡下的“晚上好”，或亚当鼓励似的哑嗓咳嗽，我再没听见什么。
-暮色渐浓。笼里闷热难当；我有点儿晕船似的恶心，便把嘴贴在栏杆间的一道小缝上，能吸多少新鲜空气就吸多少。
-走到半路，亚当跨上一道栅栏梯歇脚，掠开麻布一角，问我怎么样。
-“好得很，亚当，”我喘着说。“咱们进展得再顺利没有。”
-田野香甜而昏暝。那是个晴朗的傍晚，凉爽宜人。
-“你想抽烟斗的话，只管抽，亚当。”我轻声唤道。他一边吞云吐雾，我一边听着蟋蟀的鸣声，他跟我讲起二号宅里一个年轻女仆，老是打趣他、取笑他。“没准儿她一时看上了你呢，”我说，仰头望我们头顶那棵静默的橡树。“可话说回来，兴许是你自找的。她长什么样，亚当？”
-“黑眉毛，”亚当说。“笑起来露牙。可也不能因为这个就拿人当傻子耍呀。”
-“要紧的是，她是不是个端庄的好姑娘？”我说着抬手拢了拢头发，手镯叮当作响。“来吧，亚当，没工夫耽搁了；准备好了吗？”
-他咕哝了一声，心思还在远处。
-
-===Original===
-
-“She’s a fair sneak,” he said, rapping his pipe-bowl on a stone. And so, up and on.
-Time seemed to have ceased to be, in this jolting monotony, unbroken except by an occasional giddying swing of my universe as Adam transferred the cage from hand to hand. Swelteringly hot without, but a little cold within, I was startled by a faraway blare of music. I clutched tight the slender bars; the music ceased, and out of the quiet that followed rose the moaning roar of a wild beast.
-My tongue pressed itself against my teeth; the sacking trembled, and a faint luminousness began to creep through its hempen strands. Shouting and screaming, catcalls and laughter swelled near. And now by the medley of smells and voices, and the glint of naked lights floating in on me, I realized that we had reached our goal.
-Adam came to a standstill. “Where’s the boss?” The tones were thick and muffled. A feeble smile swept over my face: I discovered I was holding my breath.
-A few paces now, the din distanced a little and the glare diminished. Then sounded another voice hoarse and violent, high above my head.
----
-The cage bumped to the ground. And I heard Adam cringingly explain: “I’ve got a bird here for you, mister.”
-“A bird,” rang the jeer, “who wants your bloody bird? Be off.”
-“Ay, but it won’t be a bloody bird,” gasped Adam cajolingly, “when you’ve seen her pretty feathers.”
-At this, apparently, recollection of Adam’s face or voice returned to the showman. He remained silent while with palsied fingers Adam unlatched my bolts and bars. Bent almost double and half-stifled, I sat there in sight, my clothes spread brightly out about me. The cool air swirled in, and for a while my eyes dazzled at the bubbling blaze of a naphtha lamp suspended from the pole of the tent above the crisscross green-bladed grass at my feet. I lifted my head.
-There stood Adam, in his black tailcoat rubbing his arm; and there the showman. Still to the tips of my fingers, I sat motionless, gazing up into the hard, high-boned, narrow-browed face with its small restless eyes voraciously taking me in. Fortunately the choked beating of my heart was too small a sound for his ear; and he was the first to withdraw from the encounter.
-“My God,” he muttered, and spat into a corner of the canvas booth﻿—with its one dripping lamp, its rough table and chair, and a few oddments of his trade.
-
-===Chinese===
-
-“她才鬼得很，”他磕着石块敲了敲烟斗说。于是起身，继续赶路。
-在这颠簸的单调里，时间仿佛不存在了，只有亚当把笼子从一只手换到另一只手时，我的宇宙偶尔天旋地转地一晃，才算打破。外头热得像蒸笼，我心里却有些发冷，忽然，远远一声音乐的喧响吓了我一跳。我紧紧攥住纤细的栏杆；音乐停了，随后的沉静里升起一头野兽呜呜的吼声。
-我的舌头顶住牙齿；麻布颤动起来，一线微光开始从麻缕间渗进来。呐喊与尖叫、嘘声与哄笑在近处涨起来。此刻，凭着气味与嗓音的杂烩，凭着一片片赤裸裸的灯光映进笼来，我知道我们到了。
-亚当站住了。“老板在哪儿？”那嗓音又浊又闷。一丝虚弱的微笑掠过我的脸：我这才发现自己一直屏着气。
-又走了几步，喧声退远了些，强光也弱下来。随后，我头顶高处响起另一个嗓音，嘶哑而暴戾。
----
-笼子咚地落了地。我听见亚当低声下气地解释：“老爷，我给您带了只鸟儿来。”
-“鸟儿，”嘲弄的声音响起，“谁要你那该死的鸟儿？滚。”
-“哎，等您瞧过她那身漂亮羽毛，”亚当哄着，喘着气说，“可就不该死喍。”
-这么一说，班主显然记起了亚当的脸或嗓音。他不作声，亚当用哆哆嗦嗦的手指拉开了我的插销和栏杆。我几乎蜷成对折，憋得半死，就那么坐在众目睽睽之下，一身衣裳鲜亮亮地在四下里铺开。
-凉风卷进来，有一阵子，帐篷支杆上悬着的石脑油灯那团滚沸的火光，晃得我眼花，只照得我脚下草叶交错、一片青绿。我抬起头来。
-亚当站在那儿，穿着黑礼服上衣，揉着胳膊；班主也在那儿。我一动不动地坐着，连指尖都僵住，仰望着那张冷酷、颜骨高耸、额头窄小的脸，一双不安分的小眼睛正贪婪地把我打量。幸亏我那噎住的心跳，对他耳朵来说实在是太小的一点声息；他先从这场对峙里退了阵。
-“我的老天，”他咕哝一声，朝帆布棚的一角啐了一口——棚里一盏滴油的灯、一张粗木桌一把椅子，还有几件他行当里的杂碎。
-
-===Original===
-
-“And what, my handsome young lady,” he went on in a low, carneying tone, and fidgeting with his hands, “what might be your little imbroglio?”
-In a gush, presence of mind returned to me, and fear passed away. I quietly listened to myself explaining without any concealment precisely what was my little imbroglio. He burst out laughing.
-“Stage-struck, eh? There’s a young lady now! Well, who’s to blame ’ee?”
-He asked me my age, my name, where I came from, if I could dance, sing, ride; and stared so roundly at me that I seemed to see my garish colours reflected in the metallic grey of his eyes.
-All this was on his side of the bargain. Now came mine. I folded tight my hands in my lap, glanced up at the flaming lamp. How much would he pay me?
-It was as if a shutter had descended over his face. “Drat me,” said he, “when a young lady comes selling anything, she *asks* her price.”
-So I asked mine﻿—fifteen guineas for four nights’ hire.﻿ ﻿… To look at that human animal you might have supposed the actual guineas had lodged in his throat. It may be that Shylock’s was a more modest bargain. I cannot say.
-At first thought it had seemed to me a monstrous sum, but at that time I was ignorant of what a really fine midget fetched. It was but half my old quarterly allowance, with £2 over for Adam. I should need every penny of it. And I had not come selling my soul without having first decided on its value. The showman fumed and blustered. But I sat close on Chakka’s abandoned stage, perfectly still, making no answer; finding, moreover, in Adam an unexpected stronghold, for the wider gawked his frightened eyes at the showman’s noise and gesticulations, the more resolved I became. With a last dreadful oath, the showman all but kicked a hole in my cage.
-“Take me away, Adam,” I cried quaveringly; “we are wasting this gentleman’s time.”
-I smiled to myself, in spite of the cold tremors that were shaking me all over; with every nerve and sinew of his corpulent body he was coveting me: and with a curse he at last accepted my terms. I shrugged my shoulders, but still refused to stir a finger until our contract had been written down in black and white. Maybe some tiny lovebird of courage roosts beneath every human skull, maybe my mother’s fine French blood had rilled to the surface. However that may be, there could be no turning back.
-He drew out a stump of pencil and a dirty envelope.
-
-===Chinese===
-
-“那么，我漂亮的小姐，”他接着说，声音压得低低的，带着哄诱，两手不闲地摆弄着，“您这点儿小小的难处，究竟是怎么回事？”
-蓦地，镇定回到我身上，恐惧烟消云散。我静静地听着自己把我的小小难处原原本本、毫无遮掩地讲了个明白。他放声大笑。
-“迷上戏台子了，是吧？瞧这位小姐！嘻，这能怪谁呢？”
-他问我的年纪、姓名、来历，会不会跳舞、唱歌、骑马；那双圆溜溜的眼睛死死盯着我，我仿佛看见自己一身扎眼的艳色，映在他那双铁灰色的眼睛里。
-这些都是他那一头的盘算。现在轮到我这一头了。我把双手紧紧叠在膝上，瞥了一眼烈焰腾腾的灯。他肯出多少钱？
-仿佛一副百叶窗哐地落在他脸上。“活见鬼，”他说，“小姐上门卖东西，都是自己*开*价的。”
-于是我开了我的价——租用四晚，十五几尼。……瞧着那头人形的牲口，你会以为那几枚几尼真真卡在了他的喉咙里。也许夏洛克那笔生意还要更谦逊些。我说不好。
-起初一想，这数目大得吓人，可那时候我还不知道一个真正出色的侏儒身价几何。那不过是我旧日每季零用钱的一半，另加给亚当的两镑。每一个铜板我都用得着。我既来出卖自己的灵魂，就早先掂量好了它的价码。
-班主又是冒火又是咋呼。可我紧紧坐在查卡废弃的舞台上，纹丝不动，一声不答；况且亚当还是我意外的一座靠山——他被班主的叫嚷和比划吓得眼睛瞪得越圆，我的决心便越坚定。班主末了发一声可怕的毒誓，差点一脚在我笼子上踹出个窟窿。
-“把我带走，亚当，”我颤声喊道；“咱们耽误这位先生的工夫了。”
-尽管一阵阵寒颤摇遍全身，我仍暗自微笑：他全身上下每一条神经筋肉都在贪图我：末了骂了一句，到底接受了我的条件。我耸了耸肩，却仍不肯动一根指头，直到我们的契约白纸黑字写了下来。也许每个人颅骨底下都栖着一只勇气的小小情鸟，也许是我母亲那优雅的法兰西血液涌上了表面。不管怎样，已经没有回头路了。
-他抽出一截铅笔头和一只脏信封。
-
-===Original===
-
-“That, my fine cock,” he said to Adam, as he wrote, “that’s a woman; and you make no mistake about it. To hell with your fine ladies.”
-It remains, if not the most delicate, certainly one of the most substantial compliments I ever earned in my life.
-“That’s that,” he pretended to groan, presenting me with his scrawl. “Ask a shark for a stamp, and if ruined I must be﻿—ruined I am.”
-I leapt to my feet, shook out my tumbled finery, smiled into his stooping face, and tucked the contract into my bodice. “Thank you, sir,” I said, “and I promise you shan’t be ruined if *I* can help it.” Whereupon Adam became exceedingly merry, the danger now over.
----
-Such are the facts concerning this little transaction, so far as I can recall them; yet I confess to being a little incredulous. Have I, perhaps, gilded my side of the bargaining? If so, I am sure my showman would be the last person to quarrel with me. I am inclined to think he had taken a fancy to me. Anyhow I had won﻿—what is, perhaps, even better﻿—his respect. And though the pay came late, when it was no longer needed, and though it was the blackest money that ever touched my fingers, it came. And if anybody was the defaulter, it was I.
-There was no time to lose. My gipsy woman was sent for from the shooting gallery. I shook hands with her; she shook hands with Adam, who was then told to go about his business and to return to the tent when the circus was over. The three of us, showman, woman, and I, conferred together, and with extreme cordiality agreed what should be my little part in the performance. The booth in which we had made our bargain was hastily prepared for my “reception.” Its table was to be my dais. A loose flap of canvas was hung to one side of it to screen me off from prying eyes when I was not on show. My only dangerous rival, it appeared, was the Spotted Boy.
-There followed a deafening pealing of pan-pipes, drumming of drum, and yelling of voices. In that monstrous din I was past thinking, just *being*; and I bridled to myself like a schoolgirl caught in a delicious naughtiness, to hear the fine things﻿—the charms and marvels﻿—which my showman was bawling about me. Then one by one, at first a little owlishly, the Great Public, at the charge of 6d.
-
-===Chinese===
-
-“老兄，那才叫娘们儿，”他一边写一边对亚当说，“错不了。去他妈的各位贵小姐。”
-这话就算不上最雅致，也无疑是我平生得到的最实在的恭维之一。
-“罢了罢了，”他装出一副呻吟相，把他的涂鸦递给我。“跟鲨鱼讨张邮票，我要是不破产才怪——这下真破产了。”
-我一跃而起，抖开皱巴巴的盛装，朝他俯下的脸一笑，把契约塞进紧身衣里。“谢谢您，先生，”我说，“我答应您，只要*我*还做得了主，您就不会破产。”这一声之后，亚当顿时乐不可支——危机过去了。
----
-关于这桩小小交易，我记得的事实便是这些；可我承认，我有点儿不敢相信自己。莫非我把谈判中自己那一方镀了金？果真如此，我敢说，我的班主是最后一个会跟我计较的人。我倒认为他已经喜欢上了我。无论如何，我赢得了——兴许是更好的东西——他的敬重。而且虽然那笔工钱来得很迟，来时已用不着了，虽然那是我手指碰过的最黑的钱，它到底是来了。若说有谁赖了账，那便是我。
-刻不容缓。有人去打靶棚把我的吉普赛女人唤了来。我同她握手；她同亚当握手；随后吩咐亚当自去办他的事，等马戏散了再回帐篷来。我们三个，班主、那女人和我，一起商议，无比热络地定下了我在演出里担任的小小角色。我们讲价钱的那座棚子，被匆匆布置出来，用作我的“觐见厅”。那张桌子便是我的御座台。桌侧挂了一幅松垂的帆布，不当值时替我挡开窥探的眼睛。看来，我唯一危险的对手，是那个斑点男孩。
-接着便是一阵震耳欲聋的排箫、鼓声和人声的大作。在那震天的喧嚣里我已不及思想，只剩*存在*；听见我的班主正高声吆喝着我的妙处——种种色相与奇观——我像被当场抓住一场甜美恶作剧的女学生，暗自扬扬得意。随后，伟大的公众便一位一位、起初还带着几分猫头鹰似的懵懂，以每人 6 便士
-
-===Original===
-
-per adult and half price for children (or “full-growns under three foot”) were admitted to the presence of the “*Signorina Donna Angélique, the Fairy Princess of Andalusia in Spain*.” So at any rate declares the printed handbill.
-In the attitude of Madame Recamier in the picture, I reclined on a lustrous spread of crimson satin and rabbit-skin draped over a small lump of wood for bolster to give support to my elbow. And out of my paint and powder, from amid this oasis﻿—and with repeated warnings “not to touch” screamed by my gipsy﻿—I met as pleasantly and steadily as I could the eyes of the grinning, smirking, awestruck faces﻿—townsfolk and village folk, all agape and all sound Kentish stock.
-“That isn’t real, she’s a doll,” lisped a crêpe-bonneted little girl who with skimpy legs dangling out of her petticoat had been hoisted up under her armpits for a clearer view. I let a little pause come, then turned my head on my hand and smiled, leaned over and eased my tinselled slipper. An audible sigh, sweet as incense, went up under the hollow of the booth. I looked on softly from face to face﻿—another dream. Some captive beast mewed and brushed against the sides of a cage drawn up a yard or two from where I lay. The lamp poured flame and smoke. The canvas quietly flapped, and was still. Wild ramped the merry-go-round with its bells and hootings; and the pan-pipes sobbed their liquid decoy. The Signorina’s first reception was over.
-News of her spread like wildfire. I could hear the showman bellowing at the press of people. His guineas were fructifying. And a peculiar rapturous gravity spread over me. When one’s very self is wrapt in the ordeal of the passing moment, is lost like that, out of time and space, it seems, well﻿—another presence had stolen into my mind, had taken possession. I cannot explain. But in this, it may be, all men *are* equal, whatever their lot. So, I suppose, a flower breaks out of the bud, and butterflies put off the mask of the chrysalis, and rainbows mount the skies. But I must try not to rhapsodize. All I know is that even in that low self-surrender, some tiny spark of life in me could not be content to let my body remain a mere mute stock for the ignorant wonder of those curious eyes.
-The actual impulse, however, came from a young woman who, when next the people had streamed in, chanced to be standing close beside me.
-
-===Chinese===
-
-大人 6 便士、孩童半价（或称“三英尺以下的全大人”）的票价，获准入内朝觐“*西班牙安达卢西亚仙女公主堂娜·安杰莉卡小姐*”。至少印刷的戏单上是这么写的。
-我照着画里雷卡米埃夫人的姿势，斜倚在一匹光艳的绯红缎子和兔皮上，缎子盖着一块当靠枕的小木头墩，好垫住我的胳膊肘。我敷着脂粉，从这片绿洲中央——伴随我那吉普赛女人一声声尖叫的“不许摸”——尽量又亲切又镇定地迎住那些咧嘴的、嬉皮笑脸的、又惊又畏的目光——镇上人和乡里人，个个张着嘴，个个是纯正的肯特血统。
-“不是真的，她是个娃娃，”一个戴绉纱帽的小女孩口齿不清地说，她被人从腋下架起来看个清楚，两条细腿在衬裙底下悬空晃着。我略停了停，然后手支着头转脸一笑，俯身理了理那只缀满亮片的便鞋。一声听得见的叹息，甜得像熏香，在帐篷的穹窿下升起来。我柔柔地一张脸一张脸看过去——又一场梦。一头囚兽喵喵叫着，蹭着笼壁，那笼子停在我卧处一两码外。灯倾泻着火焰和烟。帆布轻轻拍动，又静止了。旋转木马载着铃铛与呼啸狂野地奔腾；排箫呜呜咽咽，吹着水灵灵的诱饵。安杰莉卡小姐的首场觐见结束了。
-她的名声像野火般传开。我听得见班主对着攒动的人群吼叫。他的几尼正在生息。而一种奇特的、狂喜般的庄重在我周身弥漫。当一个人的自我整个浸没在眼前时刻的煎熬里，就这样迷失了，出了时间和空间，似乎——嗯，另一个存在已悄悄潜入我心，占了位。我说不清。但在这一点上，或许人人*都*是平等的，无论命运如何。我想，花破蕾而出，蝴蝶卸下蛹的假面，虹霓升上天空，也是这样。
-可我得克制，别一味狂想。我只知道，即便在那种卑下的自我交付里，我体内某一点小小的生命火花，也不甘心让我的肉身只做一截哑木，去喂那些好奇眼睛的无知惊叹。
-不过，真正的冲动，来自一位年轻妇人——下一拨人涌进来时，她恰巧紧站在我身旁。
-
-===Original===
-
-She was a weak-looking thing, yet reminded me in a sorrowful fashion of Fanny. Caught back by her melancholy, empty eyes, I seemed to lose myself in their darkness; to realize that she, too, was in trouble. I craned up from my wooden bolster and whispered in her hair: “Patience, patience. There shall be a happy issue, my dear, out of all your afflictions.”
-Only she herself and a weedy, sallow young man in her company could have heard these words. A glint of fright and desperation sprang into her large-pupilled eyes. But I smiled, and we exchanged kindness. She moistened her lips, turned from me, and clutching at the young man’s arm, edged her way out of the throng and vanished.
-“And what sort be this un?” roared an ox-faced, red-haired man from the back. “This un” hung on his shoulder, tiptoe, fair, young, and blowsy.
-“She’ll *coin* you money,” I cried pleasantly, “and spend it. The hand that rocks the cradle rules the world.”
-“And him, and him? the toad!” cried the girl half-angrily at the shout of merriment that had shaken the tent.
-“Why, pretty maid,” piped I, “the nearer the wine the sweeter the cork; the plumper the pig the fatter the pork.” The yell that followed was a better advertisement than drum or pan-pipes. The showman had discovered an oracle! For the next half-hour my booth was a mass of “Sixpennies”﻿—the squirming Threepennies were told to wait. It filled and emptied again and again like a black bottle in the Dog Days. And when the spirit moved me, I singled out a telltale face and told its fortune﻿—not less shrewdly on the whole, I think, than Mrs. Ballard’s *Book of Fate*.
-But it was a strangely exhausting experience. I was inexpressibly relieved when it was over; when the tent-flap descended for the last time, and I could rest from my labours, puffed up, no doubt, with far too rich a conceit of myself, but immeasurably grateful and happy. Comparative quiet descended on the meadows. From a neighbouring tent broke shattering bursts of music, clapping and thumping, the fretful growling of the beasts, the elephant’s trumpeting, the firing of guns, whoops, caterwauling, and the jangling of harness. The Grand Circus was in progress, and fantasy made a picture for me of every sound.
-
-===Chinese===
-
-她看去是个孱弱的人儿，却以一种令人心酸的方式让我想起范妮。我被她那忧郁而空洞的眼睛拉住，仿佛沉进那双眸子的黑暗里；意识到她也有她的苦难。我从木墩靠枕上探起身，对着她的发丝低语：“忍耐，忍耐。亲爱的，你这一切苦难，终会有个美满的结局。”
-这些话，只有她自己和她身边那个瘦弱蜡黄的年轻人听得见。她那瞳仁大大的眼睛里倏地掠过一丝惊惶与绝望。但我一笑，我们彼此传递了善意。她舔了舔嘴唇，转过身去，抓住那年轻人的胳膊，从人堆里侧身挤出去，不见了。
-“这一个又是啥货色？”后排一个牛脸红发汉子大吼。“这一个”吊在他肩上，踞着脚，白肤、年轻、头发蓬乱。
-“她会给您*赚*钱来，”我愉快地喊道，“再替您花掉。摇摇篮的手，统治着世界。”
-“那他呢，他呢？那癞蛤蟆！”姑娘半带恼火地喊，帐篷里已响起一片笑闹。
-“嘻，漂亮的姑娘，”我尖声应道，“离酒越近，木塞越甜；猪越肥壮，肉越喷香。”随后爆发的那阵欢呼，比鼓和排箫都更是好广告。班主发现了一尊神谕！此后半点钟，我的棚子里挤满了“六便士们”——扭来扭去的“三便士们”被打发稍候。棚子满了又空，空了又满，像三伏天里的一只黑瓶子。灵感来时，我便挑中一张藏不住事的脸，给它算命——总的说来，我想，算得不比巴拉德太太那本《命运书》逊色。
-可那是一场奇异的耗人心力的事。了结之后我松了不可名状的一口气；当帐篷的门帘最后一次放下，我能歇下我的劳作，胸中无疑鼓胀着过分丰腴的自负，却也是无可限量的感恩与快活。相对的静谧降临草地。邻近的帐篷里迸出一阵阵震耳的音乐、掌声与跺脚、猛兽烦躁的低吼、大象的鸣叫、枪声、呼哨、猫叫春似的喧哗，还有挽具的叮当。大马戏正演到半场，幻想为每一种声音绘出一幅画。
-
-===Original===
-
-Presently my showman reappeared, leading in a pacing, smooth-skinned, cinnamon-and-milk-dappled pony, bridled and saddled with silver and scarlet, his silky mane daintily plaited, his tail a sweeping plume. He stood, I should guess, about half a hand higher than my childhood’s Mopsa﻿—the prettiest pygmy creature, though obviously morose and unsettled in temper. I took a good long look at his pink Albino eye. But a knack once acquired is quickly recovered. I mounted him. The stirrup was adjusted, one of my German plaits was dandled over my shoulder, and after a leisurely turn or two in the open, I nodded that the highborn Angélique was ready.
-The showman, leering avariciously at me out of his shifty eyes, led us on towards the huge ballooning tent, its pennon fluttering darkly against the stars. I believe if in that spirituous moment he had muttered, “Fly with me, fairest!” all cares forgotten, I’d have been gone. He held his peace.
-The brass band within wrenched and blared into the tune of “The Girl I Left Behind Me.” Chafing, pawing, snorting, my steed, with its rider, paused in the entry. Then with a last smirk of encouragement from the gipsy woman, the rein was loosed, I bowed my head, and the next moment, as if in a floating vat of light, I found myself cantering well-nigh soundlessly round the ring, its circumference thronged tier above tier in the smoke-laden air with ghost-white rings of faces.
-I smiled fixedly, tossing my fingers. A piebald clown came wambling in to meet me, struck his hand on his foolish heart, and fell flat in the tan. Love at first sight. Over his prostrate body we ambled, the ill-tempered little beast naggling at its bit, and doing his utmost to unseat me. The music ceased. The cloud of witnesses loured. Come Night, come Nero, I didn’t care! Edging the furious little creature into the centre of the ring, I mastered him, wheeled him, in a series of obeisances﻿—North, South, East, West. A hurricane﻿—such as even Mr. Bowater can never have outridden﻿—a hurricane of applause burst bounds and all but swept me out of the saddle. “Goodbye, Sweetheart, Goodbye!” sang cornet and trombone. With a toss, I swept my plaits starwards, brandished my whip at the faces, and galloped out into the night.
-My début was over. I confess it﻿—the very memory of it carries me away even now.
-
-===Chinese===
-
-不多时，我的班主又露面了，牵进来一匹踱着步、皮毛光滑、肉桂奶花色的小马，笼头鞍鞯是银红二色，丝缎似的鬃毛编得精巧，马尾如一柄拂地的长羽。我估摸，它比我童年的莫普莎高出约莫半个手幅——是个顶俊俏的小不点儿，只是性子分明阴郁不定。我对着它那只白化种的粉红眼睛细细端详了半天。不过本领一旦学成，很快就能捡回。我跨了上去。镫带调好了，一条德式辫子甩上肩头，在空地上悠悠遛了一两圈后，我一点头：高贵的安杰莉卡准备好了。
-班主用他那双溜溜转的眼睛贪婪地看着我，领我们朝那顶鼓胀如球的大帐走去，帐尖的三角旗在星空下黑黑地飘动。我相信，倘若有那么醺醺然的一刻他咕哝一句“最美人儿，跟我远走高飞吧！”，我便会抛开一切牵挂跟他去了。他没有作声。
-帐内的铜管乐队轰然奏起《我留下的姑娘》。我这坐骑焦躁地刨着蹄、打着响鼻，驮着骑手在入口停了停。随着吉普赛女人最后一记鼓劲的笑，缰绳松开，我垂首致意，下一刻，仿佛置身一瓮浮荡的光里，我已几乎无声地沿着场圈缓缓跑起，圈边一层又一层，挤满了烟霭中一圈圈鬼白的人脸。
-我定定地微笑着，扬了扬手指。一个花斑小丑摇摇晃晃迎上前来，一掌拍在他那颗痴愚的心口，直挺挺扑倒在沙地上。一见钟情。我们缓缓溜过他趴伏的身子，那坏脾气的小畜生咬着嚼子较劲，拼命要把我摔下去。音乐停了。那一大片看客黑压压地俯临。来吧黑夜，来吧尼禄，我全不在乎！我把这暴怒的小东西驱到场心，降住它，带着它转圈行礼——北、南、东、西。一场飓风——就连鲍沃特先生也断然没有驾驭过的飓风——一场掌声的飓风冲破堤界，险些把我从鞍上卷走。《再见，亲爱的，再见！》短号和长号唱道。我一甩头，把辫子甩向星空，朝那一张张脸挥舞马鞭，疾驰而出，奔进夜色。
-我的初次登台结束了。我承认——直到如今，单是回忆也仍教我心驰神荡。
-
-===Original===
-
-And even now I would maintain that it was at least a little more successful than that other less professional début which poor Mr. Crimble and Lady Pollacke had left unacclaimed in Beechwood High Street.
-
-===Chinese===
-
-而且直到如今我仍要说，比起可怜的克林布尔先生和波拉克夫人在比奇伍德大街上那回无人喝彩、更欠专业的首演，这一回至少还要强上一点儿。
-
-### XLVII / 四十七
-===Original===
-
-My showman, his hard face sleek with sweat, insisted on counting out three huge platelike crown pieces into my lap﻿—for a douceur. I brushed them off on to the ground. “Only to clinch the bargain,” he said. His teeth grinned at me as if he would gladly have swallowed me whole.
-“Pick up the money,” said I coldly, determined once and for all to keep him in his place. “It’s early days yet.” But when my back was turned, covetous Adam took charge of it.
-While we trudged along homeward﻿—for in the deserted night the cage was unnecessary, until I was too tired to go further﻿—I listened to the coins clanking softly together in Adam’s pocket. It was an intoxicating lullaby. But such are the revulsions of success, for hours and hours that night I lay sleepless. Once I got up and put my hand in where the crowns were, to assure myself I was awake. But the dream which visited me﻿—between the watches of remorse﻿—I shall keep to myself.
-With next day’s sun, the Signorina had become the talk of the countryside, and Adam’s vacant face must have stood him in good stead. She had been such “a draw,” he told me, that the showman had decided to stay two more nights on the same pitch: which was fortunate for us both. Especially as on the third afternoon heavy rain fell, converting the green field into a morass. With evening the clouds lifted, and a fulling moon glazed the puddles, and dimmed the glowworm lamps. Impulse is a capricious master. I did my best, for even when intuition fails my sex, there’s obstinacy to fall back upon; but all that I had formerly achieved with ease had to be forced out of me that night with endless effort. The Oracle was unwilling. When a genteel yet foxy looking man, with whiskers and a high stiff collar under his chin, sneakishly invited me to tell his fortune, and I replied that “Prudent chickens roost high,” the thrust was a little too deft. My audience was amused, but nobody laughed.
-He seemed to be well known, and the green look he cast me proved that the truth is not always palatable or discreet. Unseduced by the lumps of sugar which I had pilfered for him, my peevish mount jibbed and bucked and all but flung the Princess of Andalusia into the sodden ring. He succeeded in giving a painful wrench to her wrist, which doubled the applause.
-A strange thing happened to me, too, that night.
-
-===Chinese===
-
-我的班主，那张硬脸汗津津地发亮，非要数出三枚碟子似的大克朗银币放进我裙兜——算作赏钱。我把它们拂落在地。「不过是为了把买卖敲定，」他说。他咧着一口牙朝我笑，仿佛巴不得把我一口吞了。
-「把钱捡起来，」我冷冷地说，决意一劳永逸地让他守他的本分。「日子还早呢。」可我一转过背，贪财的亚当就把它收管了。
-我们一路跋涉回家——深夜阒无人迹，笼子已属多余——一直走到我累得再迈不动步。我听着那几枚克朗在亚当口袋里轻轻相磕，叮当作响。那是一支醉人的摇篮曲。可成功之后偏有这种反胃：那一夜我一连好几个钟头躺着睡不着。有一回我爬起来，把手伸到放克朗的地方，好确认自己是醒着的。但那个趁我悔恨的更次之间来访的梦，我要留给自己。
-第二天太阳一出，西尼奥丽娜（Signorina）已成了乡野的谈资，而亚当那张痴木的脸想必帮了他大忙。他告诉我，她太「叫座」了，班主决定原地再演两晚：这对我们俩都是运气。尤其第三天下午下起大雨，把绿野泡成了泥沼。入夜云开了，一轮渐盈的月亮给水洼镀上釉光，却叫萤火虫似的灯盏晦了下去。兴头是位任性的主子。我尽了力——纵使直觉辜负了我们女人，还有执拗可以依仗——可从前轻易便能做好的那些，那晚都得靠无穷的气力从我身上硬逼出来。「神谕」（The Oracle）这匹牲口老大不情愿。当一个文雅而狐狸模样的男人——颊上留着胡子，下巴底下支着又高又硬的领子——鬼鬼祟祟地请我给他算命，我答一句「谨慎的鸡子栖得高」，这一刺未免稍嫌太巧。观众听得有趣，却没人笑出声。
-他似乎颇有名气，他朝我丢来的那个发青的眼色证明：真话未必顺耳，也未必知趣。我为他偷摸来的几块方糖没讨着好，我那匹闹性子的坐骑又是闪避又是尥蹶子，险些把安达卢西亚公主（Princess of Andalusia）甩进湿透的场圈。它到底还是狠狠扭了她的手腕一把，倒把掌声扭了一倍。
-那晚，还发生了一件与我有关的怪事。
-
-===Original===
-
-When for the second or third time the crowd was flocking in to view me, my eyes chanced to fall on a figure standing in the clouded light a little apart. He was dressed in a high-peaked hat and a long and seemingly brown cassock-like garment, with buttoned tunic and silver-buckled leather belt. Spurs were on his boots, a light whip in his hand. Aloof, his head a little bowed down, his face in profile, he stood there, framed in the opening, dusky, level-featured, deep-eyed﻿—a Stranger.
-What in me rushed as if on wings into his silent company? A passionate longing beyond words burned in me. I seemed to be carried away into a boundless wilderness﻿—stunted trees, salt in the air, a low, enormous stretch of night sky, space; and this man, master of soul and solitude.
-He never heeded me; raised not an eyelid to glance into my tent. If he had, what then? I was a nothing. When next, after the press of people, I looked, he was gone; I saw him no more. Yet the girlish remembrance remains, consoling this superannuated heart like a goblet of flowers in that secret chamber of the mind we call the imagination.
-The fall from that giddy moment into this practical world was abrupt. Sulky, tired with the rain and the cumbersome cage and the showman’s insults, on our arrival at Monk’s House Adam was completely unnerved when he found our usual entry locked and bolted.
-He gibbered at me like a mountebank in the windy moonlight, his conical head blotting out half the cloud-wracked sky. These gallivantings were as much as his place was worth. He would wring the showman’s neck. He had a nail in his shoe. He had been respectable all his life; and what was I going to do about it? A nice kettle of fish. Oh, yes, he had had “a lick or two of the old lady’s tongue” already, and he didn’t want another. What’s more, there was the mealymouthed Marvell to reckon with.
-Once free of the cage, I faced him and desired to know whether he would be happier if I wrote at once to Mrs. Monnerie and absolved him there and then. “Look at yourself in your own mind,” I bade him. “What a sight is a coward!” And I fixed him with none too friendly an eye under the moon.
-His clumsiness in opening a window disturbed Mrs. French. She came to the head of the staircase and leaned over, while we crouched in a recess beneath.
-
-===Chinese===
-
-第二批、还是第三批人群涌进来观看我的时候，我的目光偶然落在一个人影上：他站在稍远处一片昏朦的光里。他戴一顶高顶尖帽，穿一件长而近褐、教士袍似的衣裳，束腰上衣扣得严实，腰间一条缀银扣的皮带。靴上带着马刺，手里一根轻鞭。他远远地立在那里，头微微俯着，侧着脸，嵌在那道入口的框子里，黝黑、五官平正、目光深沉——一位「生客」。
-我心里头的什么，仿佛生了翅膀，扑向他那份静默的相伴？一种言语之外的炽热渴望在我心里烧着。我仿佛被卷进一片无垠的荒野——矮曲的树木、空气里的咸味、一低而辽阔的夜空、空间；还有这个人，灵魂与孤独的主人。
-他从不曾留意我；眼皮也不抬一下，朝我的帐篷里望一望。就算望了，又如何？我是个无足轻重的东西。等人群挤过之后我再望去，他已经不在了；我再没见过他。然而那份少女的记忆留了下来，安慰着这颗早已过时的心，像一只供满鲜花的高脚杯，摆在心智里我们唤作想象的那间密室中。
-从那阵眩晕的时分跌回这个实际的世界，是猝然的一跤。到达蒙克斯宅时，亚当又赌着气，又被雨、笨重的笼子和班主的辱骂弄得疲惫不堪，一发现我们惯走的入口上了锁、闩了闩，他便彻底垮了。
-他在风声猎猎的月光里，像耍把戏的江湖客一般朝我叽里呱啦，那颗圆锥形的脑袋遮去了半幅乱云奔涌的天空。这般游荡鬼混，险些抵上他这份饭碗。他要拧断班主的脖子。他鞋里有颗钉子。他规规矩矩做了一辈子人；我打算怎么交代？好一锅烂粥。哦对，他已经挨过「老太太舌头」的一两下舔，可不想再挨了。再说，还有那位说话吞吞吐吐的马维尔要应付。
-一出笼子，我便面对着他，请问若是我立刻写信给莫纳里太太、当场解除他的干系，他会不会快活些。「在你自己心里照照你自己吧，」我命令他。「胆小鬼是副多么难看的嘴脸！」月光下，我用一双不大友善的眼睛钉住了他。
-他开窗时的笨手笨脚惊动了弗伦奇太太。她走到楼梯口，探身俯望，我们则蜷在下面一处凹龛里。
-
-===Original===
-
-But while the beams of the candle she carried were too feeble to pierce the well of darkness between us, by twisting round my head I could see every movement and changing expression of the shape above me﻿—the frilled, red-flannel dressing-gown, the shawl over her head, and her inflamed peering face surmounted with a “front” of hair in pins. She was talking to herself in peculiar guttural mutterings. But soon, either because she was too sleepy or too indolent to search further, she withdrew again; and Adam and I were free to creep up the glooming shallow staircase into safety.
-Last but not least, when I came to undress, I found that my grandfather’s little watch was gone. In a fever I tumbled my clothes over again and again. Then I sat down and in memory went over the events of the evening, and came at last to the thief. There was no doubt of him﻿—a small-headed, puny man, who almost with tears in his eyes had besought me to give him one of my buttons to take home to his crippled little daughter. He had pressed close: my thoughts had been far away. I confess this loss unnerved me﻿—a haggard face looked out of my glass. I scrambled into bed, and sought refuge as quickly as possible from these heartburnings.
-After such depressing experiences Adam’s resolution was at an even lower ebb next morning. We met together under the sunny whispering pine-trees. I wheedled, argued, adjured him in vain. Almost at my wits’ end at last, I solemnly warned him that if we failed the showman the following evening, he would assuredly have the law against us. “A pretty pair we shall look, Adam, standing up there in the dock﻿—with the black cap and the wigs and the policemen and everything. And not a penny for our pains.”
-He squinted at me in unfeigned alarm at this; the lump in his throat went up and down; and though possibly I had painted the picture in rather sombre colours, this settled the matter. I hope it taught Adam to fight shy ever afterwards of adventuresses. It certainly taught *this* adventuress that the mind may be “subdued to what it works in, like the dyer’s hand.” I cast a look of hatred after the weak, silly man as he disappeared between the trees.
-The circus, so the showman had warned me, was moving on that day to another market town, Whippington﻿—six miles or so from its present pitch, though not more than four miles further away from Croomham.
-
-===Chinese===
-
-不过，她手里那支蜡烛的光太弱，穿不透我们之间那口黑暗的井；我把头一扭，倒能把上方那个人影的一举一动、神色变换看得清清楚楚——镶褶的红法兰绒晨衣、头上裹的披巾，还有那张红肿窥探的脸，顶着一副用发针别住的额前假发。她正用一种古怪的喉咙音咕咕哝哝自言自语。但不多时，不知是困得太狠还是懒得再查，她又缩了回去；我和亚当便得着空子，蹑手蹑脚爬上昏暗的浅楼梯，钻进安全里去。
-最后还有一桩，也顶要紧：临睡更衣时，我发现祖父那只小表不见了。我发了狂似的，把衣服翻来覆去抖了一遍又一遍。然后我坐下，在记忆里把当晚的事一一过了一遍，最后落到了贼身上。那是错不了的一个人——脑袋小小的、孱弱的男人，几乎含着眼泪央过我，讨一枚我的纽扣，带回家给他跛足的小女儿。他贴得很近：我的心神却在千里之外。我承认这件损失让我垮了半截——镜子里向外望出一张枯槁的脸。我手脚并用爬上床，尽快寻个躲避，逃开这阵阵的心头灼痛。
-经了这些丧气事，第二天早晨亚当的心气更是落到了底。我们在飒飒低语的松树下、明晃晃的太阳里碰了头。我哄他、同他讲理、恳求他，全不管用。到末了几乎智穷力竭，我郑重警告他：明晚我们若误了班主的场，他一定不会放过告我们一状。「亚当，咱们站在被告席上，那模样可真够俊的——法官的黑帽啦、假发啦、警察啦，样样齐全。辛苦一场，一个子儿也落不着。」
-他听了，斜眼瞅我，惊慌全不是装的；喉结上下滚动；虽说这幅画我也许涂得过于阴沉了些，事情就这么定了。我希望这教会了亚当从此见了女冒险家就绕着走。它倒千真万确教会了*这位*女冒险家：心灵会「受它所操之业的浸染，如染匠之手」。我朝那软弱愚蠢的男人消失在树间的背影，投去憎恨的一瞥。
-马戏班——班主早已知会过我——当天要挪到另一座集市镇惠平顿（Whippington）去：离眼下的场址六英里上下，离克鲁姆汉倒至多再远四英里。
-
-===Original===
-
-This would mean a long and wearisome trudge for us the next evening, as I found on consulting an immense map of Kent. Yet my heart sighed with delight at the discovery that, as the dove flies, we should be a full five miles nearer to Beechwood. If this little church on the map was St. Peter’s, and this faint shading the woody contour of the Hill, why, then, that square dot was Wanderslore. I sprawled over the outspread county with sublime content. My very “last appearance” was at hand; liberty but a few hollow hours away.
-It is true I had promised my showman to think over his invitation to me to sign on as a permanent member of his troupe of clowns, acrobats, wild beasts, and monstrosities. He had engaged in return to pay me in full, “with a bit over,” at the close of the last performance. But I had merely laughed and nodded. Not that I was in any true sense ashamed of what I had done. Not *ashamed*.
-But you cannot swallow your pride and your niceness without any discomfort. I was conscious of a hardening of the skin, of a grimness stealing over my mouth, and of a tendency to stare at the world rather more boldly than modesty should. At least, so it seemed. In reality it may have been that Life was merely scraping off the “cream.” Quite a wholesome experience.
-On the practical side, all was well. Two pounds to Adam, which I had promised to make three if he earned it, would leave me with thirteen or twelve pounds odd, apart from my clumsy “douceur.” I thirsted for my wages. With that sum﻿—two five-pound notes and say, four half-sovereigns﻿—sewn up, if possible, in my petticoat, I should once more be my own mistress; and I asked no more for the moment. The future must take care of itself. On one thing I was utterly resolved﻿—never, never to return to Monk’s House, or to No. 2﻿—to that old squalid luxury, dissembling and humiliation.
-No: my Monnerie days were over; even though it had taken a full pound of their servile honey to secrete this ounce of rebellious wax.
-How oddly chance events knit themselves together. That very morning I had received a belated and re-addressed letter which smote like sunbeams on my hopes and plans. It was from Mrs. Bowater:﻿—
-
-===Chinese===
-
-这就是说，第二天晚上我们得走一段又长又乏的路——这是我对着一幅巨大的肯特郡地图查明了的。可一发现照鸽子飞的直线算，我们将足足朝山毛榉林宅近上五英里，我的心便欢喜得叹了口气。倘若图上这座小教堂是圣彼得堂，这片浅浅的阴影便是那座山的树林轮廓，那么，喏，那个小方块就是旺德斯洛。我心满意足地趴在这摊开的郡图上。我的「告别演出」就在眼前；自由不过还隔着几个空落落的钟头。
-不错，我确曾答应班主，考虑考虑他的邀约——签进他那小丑、杂技、野兽与怪物杂陈的班里，做长久班底。作为交换，他答应最后一场收场时把工钱付清，「外带一点彩头」。可我不过笑了笑，点了点头。倒不是我当真为自己的所作所为害臊。谈不上*害臊*。
-只是自尊和体面生吞下去，总归要有点不受用。我觉出自己脸皮在变硬，嘴角悄悄爬上一股狠劲，还多了种倾向：看这世界时，瞪得比谦逊所许的更放肆了些。至少，看上去是如此。实际呢，也许不过是生活在撇去那层「奶油」罢了。倒是一段挺养人的经历。
-实际的一面上，一切都还顺当。给亚当两镑——我许过他，他挣得起就给三镑——我自己还剩十三镑或十二镑挂零，我那笔硬塞回去的「赏钱」还没算在内。我渴着我的工钱。拿着这笔钱——两张五镑钞，再加，比方说，四枚半镑金币——若来得及就缝进我的衬裙，我便又成了自己的主人；眼下我不求更多。将来且由它自去。只有一件事我拿定了主意——永不、永不回蒙克斯宅，也不回二号宅——不回那套老旧腌臜的奢华、虚与委蛇和屈辱里去。
-不：我在莫纳里家的日子完了；哪怕她们足足花了一磅奴颜婢膝的蜂蜜，才让我分泌出这一盎司反叛的蜂蜡。
-偶然之事彼此勾连，何其古怪。就在那天早晨，我收到一封迟到的、辗转改址的信，它像日光一样照在我的希望和计划上。信是鲍沃特太太写来的：——
-
-===Original===
-
-> “**Dear Miss M.**﻿—I send this line to say that I am still in the land of the living. I have buried my poor husband but have hopes some day of bringing him home. England is England when all’s said and done, and I can’t say I much approve of foreign parts. It’s a fine town and not what you might call foreign to look at the buildings, but moist and flat and the streets like a draughtboard. And the thought of the cattle upsets me. Everything topsy-turvy too with Spring coming along and breaking out and we here on the brink of September. It has been an afflicting time though considering all things he made a peaceful end, with a smile on his face as you would hardly consider possible.
-> “The next fortnight will see me on board the steamer again, which I can scarcely support the thought of, though, please God, I shall see it through. I have spent many days alone here and the strangeness of it all and the foreign faces bring up memories which are happier forgotten. But I’m often thinking what fine things you must be doing in that fine place. Not as I think riches will buy everything in this world﻿—and a mercy too﻿—or that I’m not anxious at times you don’t come to harm with that delicate frame and all. Wrap up warm, miss, be watchful of your victuals and keep early hours. Such being so, I’m still hoping when I come home, if I’m spared, you may be of a mind to come to Beechwood Hill again and maybe settle down.
-> “I may say that I had my suspicions for some time that that young Mr. Anon was consumptive in the lungs. But from what I gathered he isn’t, only suffering from a stomach cough﻿—bad cooking and exposing himself in all weathers. I will say nothing nearer. I shall be easier off as money goes, but you and me needn’t think of that. Fanny doesn’t write much and which I didn’t much expect. She is of an age now which must reap as it has sown, though even allowing for the accident of birth, as they say, a mother’s a mother till the end of the chapter. I must now close. May the Lord bless you, miss, wherever you may be.
-> “Yours truly,
-
-“**E. Bowater (Mrs.).**”
-
-===Chinese===
-
-> 「**亲爱的 M 小姐**——捎上这几行字，好告诉你我还活在世上。我已把我可怜的丈夫安葬了，不过还指望哪一天能把他带回家乡。说到底英格兰还是英格兰，外国地方我说不上多喜欢。这座城倒是座好城，看那些房子，也不像你说的那种外国样儿，只是又潮又平，街道像块棋盘。而且一想到那些牛，我心里就不好受。什么都还颠三倒四的：那边春天正闹着、开着花，我们这儿却已经到了九月的边上。这一阵子实在难熬，不过想想种种，他走得很安详，脸上还带着笑，你简直想不到会有那样的笑。
-> 「再过两个星期，我就又要上轮船了，我一想到这个就有点撑不住，不过，托上帝的福，我会挺过去的。我在这里孤孤单单过了好多天，这满眼的生分劲儿、一张张外国脸，勾起些往事，还是忘掉的好。可我常想，你在那好地方一定正做着好事情呢。我倒不是说钱财能买到这世上的一切——这也是桩好事——也不是不担心，就你那副娇弱的身子骨，千万别受了什么伤害才好。穿暖和点，小姐，吃的上头当心，早睡早起。照这么着，我还盼着等我回国——若上帝容我——你会愿意再上山毛榉林山来，兴许就此安顿下来。
-> 「我不妨说，有一阵子我疑心那位年轻的安农先生肺上有痨病。可据我打听来的，他不是，不过是胃咳——做饭做得不好，再加上什么天气都往外跑。再深的话我就不说了。手头我会宽裕些，不过你我都不必想这些。范妮不大来信，我原先也没大指望。她如今到了这个年纪，种什么收什么，只得自作自受；不过就算把出身那桩意外也考虑进去——像人家说的——做母亲的到底还是母亲，直到最后一章。我这就搁笔了。愿上帝保佑你，小姐，不管你在哪里。
-> 「您真挚的，
-
-「**E. 鲍沃特（Mrs.）**」
-
-===Original===
-
-Surely this letter was a good omen. It cheered me, and yet it was disquieting, too. That afternoon I spent in the garden, wandering irresolutely up and down under the blue sky, and fretting at the impenetrable wall of time that separated me from the longed-for hour of freedom. On a sunny stone near a foresty bed of asparagus I sat down at last, tired, and a little dispirited. I was angry with myself for the last night’s failure, and for a kind of weakness that had come over me. Yet how different a creature was here today from that of only a week ago. From the darkened soil the stalks sprang up, stiffened and green with rain. A snail reared up her horns beneath my stone. An azure butterfly alighted on my knee, slowly fanning its turquoise wings, patterned with a delicate narrow black band on the one side, and spots of black and orange like a paisley shawl beneath. Between silver-knobbed antennae its furry perplexed face and shining eyes looked out at me, sharing my warmth. I watched it idly. How long we had been strangers. And surely the closer one looked at anything that was not of man’s making.﻿ ﻿… My thoughts drifted away. I began daydreaming again.
-And it seemed that life was a thing that had neither any plan nor any purpose; that I was sunk, as if in a bog, in ignorance of why or where or who I truly was. The days melted on, to be lost or remembered, the Spring into Summer, and then Winter and death. What was the meaning of it all﻿—this enormous ocean of time and space in which I was lost? Never else than a stranger. That couldn’t be true of the men and women who really keep the world’s pot boiling. All *I* could pray for was to sit like this for a while, undisturbed and at peace with my own heart. Peace﻿—did I so much as know the meaning of the word? How dingy a patchwork I had made of everything. And how customary were becoming these little passing fits of repining and remorse. The one sole thing that comforted me﻿—apart from my blue butterfly﻿—was an echo in my head of those clapping hands, whoops and catcalls﻿—and the white staring faces in the glare. And a few months ago this would have seemed an incredible degradation.
-There stole into memory that last evening at Wanderslore. What would he think of me now?
-
-===Chinese===
-
-这封信想必是个吉兆。它使我振作，却也令我不安。那天下午我在园子里消磨，在蓝天底下犹犹豫豫地走来走去，为那堵将我与渴望的自由时辰隔开的、穿不透的时间之墙焦躁不已。最后，我在一块向阳的石头上坐了下来——石头挨着一片林子似的芦笋畦——我又累，也有点灰心。我为昨夜的失利生自己的气，也为不知不觉爬上身的一种软弱生自己的气。可今天的这一位，与一星期前的那一位，又是多么不同的造物啊。深色的土里，嫩茎一枝枝蹿起来，被雨水浸得挺硬、碧绿。一只蜗牛在我石头底下竖起了触角。一只蔚蓝的蝴蝶落在我膝上，缓缓扇着它绿松石色的翅膀：一边描着一道纤细的黑窄纹，底下缀着黑橙相间的斑点，像一方佩斯利披肩。两根银头触角之间，它那张毛茸茸、一脸困惑的脸和亮晶晶的眼睛望着我，分享着我的体温。我懒懒地看着它。我们做陌生人已经多久了。况且，对任何不出自人手的东西，你瞧得越近……我的思绪飘走了。我又开始做起梦来。
-生命似乎是一件既无规划亦无目的的东西；我仿佛陷在一片泥沼里，懵然不知为何、何地、我究竟是谁。日子融化着向前，或被遗忘、或被记起，春天融进夏天，然后是冬天与死亡。这一切究竟有何意义——这片我迷失其中的浩瀚时空之海？我从来都只是个陌生人。对那些真正让世界的锅烧滚的男男女女，总不至于如此。*我*所能祈求的，不过是像这样坐上一会儿，不受打扰，与自己的一颗心安然相处。安然——这个词的意思，我当真懂得吗？我把一切拼缀成了一块多么灰暗的百衲布。而这一阵阵转瞬即逝的自怨与悔恨，又已变得多么习以为常。除了我那只蓝蝴蝶，唯一安慰我的，是脑海中那阵掌声、欢呼与嘘声的回响——还有强光里一张张白瞪着的脸。而就在几个月前，这还会显得是难以置信的堕落。
-记忆里悄悄浮起了旺德斯洛的最后一个傍晚。他如今会怎么看我？
-
-===Original===
-
-I had done worse than forget him, had learned in one single instant that forever and ever, however dearly I liked and valued him and delighted in his company, I could not be “in love” with him. I hid my face in my hands. Yet a curious quiet wish for his company sprang up in me. How stiff-necked and affected I had been. Love was nothing but cheating. Let me but confess, explain, ask forgiveness, unburden myself. Those hollow temples, that jutting jaw, the way he stooped on his hands and coughed. My great-aunt, Kitilda, had died in her youth of consumption. A sudden dread, like a skeleton out of the sky, stood up in my mind. There was no time to delay. Tomorrow night, Adam or no Adam, I would set off to find him: all would be well.
-As if in response to my thought, a shadow stole over the stones beside me. I looked up and﻿—aghast﻿—saw Fanny.
-
-===Chinese===
-
-我比忘掉他还糟：我在一瞬间就明白了，天长地久，无论我多么喜欢他、看重他、多么乐于与他作伴，我都无法「爱」上他。我把脸埋进双手。可一种古怪而安静的、想同他作伴的愿望，却在我心里生了出来。我从前多么倔、多么做作啊。爱情无非是自欺。让我去倾诉、去解释、去请求宽恕、卸下心头重担吧。那双凹陷的太阳穴，那副突出的下颌，他撑着双手俯身咳嗽的样子。我的姨外婆基蒂尔达，年纪轻轻就死于痨病。一阵突如其来的恐惧，像从天而降的一具骷髅，在我心里站了起来。没有耽搁的工夫了。明晚，不管亚当跟不跟着，我都要动身去找他：一切都会好起来。
-仿佛应和着我的念头，一道影子悄悄爬上我身边的石头。我抬起头——骇然——看见了范妮。
-
-### XLVIII / XLVIII
-===Original===
-
-Her head was turned away from me, a striped parasol leaned over her shoulder. With a faintly defiant tilt of her beautiful head, as if exclaiming, “See, Strangeness, I come!” she stepped firmly on over the turf. A breath of some delicate indoor perfume was wafted across to my nostrils. I clung to my stone, watching her.
-Simply because it seemed a meanness to play the spy on her in her solitude, I called her name. But her start of surprise was mere feigning. The silk of her parasol encircled her shoulders like an immense nimbus. Her eyes dwelt on me, as if gathering up the strands of an unpleasing memory.
-“Ah, Midgetina,” she called softly, “it is you, is it, on your little stone? Are you better?” The very voice seemed conscious of its own cadences. “What a delicious old garden. The contrast!”
-The contrast. With a cold gathering apprehension at my heart I glanced around me. Why was it that of all people only Fanny could so shrink me up like this into my body? And there floated back to remembrance the vast, dazzling room, the flower-clotted table, and, in that hideous vertigo, a face frenzied with disgust and rage, a hand flung out to cast me off. But I entered her trap none the less.
-“Contrast, Fanny?”
-“No, *no*, now, my dear! Not quite so disingenuous as all that, *please*. You can’t have quite forgotten the last time we met.”
-“There was nothing in that, Fanny. Only that the midge was drunk. You should see the wasps over there in the nectarines.”
-“Only?” she echoed lightly, raising her eyebrows. “I am not sure that everyone would put it quite like that. You couldn’t see yourself, you see. They call you little Miss Cassandra now. Woe! Woe! you know. Mrs. Monnerie asked me if I thought you were﻿—you know﻿—‘all there,’ as they say.”
-“I don’t care what they say.”
-“If I weren’t an old friend,” she returned with crooked lip, “you might be made to care. I have brought the money you were kind enough to lend me; I’ll give it you when I have unpacked﻿—tomorrow night.”
-My body sank into a stillness that might well have betrayed its mind’s confusion to a close observer. *Had* she lingered satirically, meaningly, on those two last words? “I don’t want the money, Fanny: aren’t you generous enough to accept a gift?”
-“Well,” said she, “it needs a good deal of generosity sometimes. Surely, a gift depends upon the spirit in which it is given.
-
-===Chinese===
-
-她的头偏向我看不到的一侧，一把条纹阳伞斜倚在肩头。她那美丽的头微微一扬，带着几分挑衅，仿佛在宣告：“看哪，‘陌生’，我来了！”她踏着草地，坚定地走过来。一缕清雅的室内香水的气息，随风飘进我的鼻息。我抱着我的石头，望着她。
-只因独自窥伺她未免下作，我叫出了她的名字。可她那吃惊的一跳，纯粹是装的。阳伞的绸面围拢她的双肩，像一圈巨大的光环。她的眼睛落在我身上，仿佛在收拢一段不愉快的记忆的丝缕。
-“啊，小侏儒蒂娜，”她轻轻唤道，“是你呀，蹲在你那块小石头上？好些了吗？”单是这嗓音，就仿佛自觉着自己的抑扬顿挫。“多可爱的一座老园子。多有对照！”
-对照。我心中升起一股愈聚愈浓的寒栗，环顾四周。为什么天下人里，唯独范妮能这样把我缩进我的躯壳，缩得这么小？记忆里随之浮起那间巨大、炫目的屋子，堆满花的桌子，还有那阵可怕的眩晕中，一张因憎恶与狂怒而扭曲的脸，一只猛挥过来要把我甩开的手。但我还是一头走进了她的圈套。
-“对照，范妮？”
-“不，*不*，好了，亲爱的！别装得这么没心没肺，*拜托*。你总不至于把我们上回见面的事忘了个干净。”
-“那有什么呀，范妮。不过是那小不点喝醉了。你该看看油桃树那边那些黄蜂。”
-“‘不过’？”她轻轻重复，扬起眉毛。“我不敢说人人都会这么轻描淡写。你要知道，你当时可看不见自己的样子。如今人家都叫你小小卡珊德拉小姐了。灾殃啊！灾殲啊！你是知道的。莫纳里太太还问我，看你是不是——你懂的——像人家说的那样‘脑子齐全’。”
-“他们爱说什么说什么，我不在乎。”
-“要不是看在老朋友份上，”她歪着嘴唇回道，“倒有法子叫你在乎。我带来了你好心借我的那笔钱；等我打开行李就还你——明晚。”
-我的身子沉入一种僵定，落在细心的旁观者眼里，很可以照见其中的心乱如麻。末了那两个字，她*究竟*是有意讥请地、意味深长地拖了一拖？“我不要那钱，范妮：你就不能大方一点，收下这份礼物？”
-“这个嘛，”她说，“有时这可需要相当大的器量。何况，一件礼物行不行，全看赠送时怀着什么心肠。
-
-===Original===
-
-That last little message, now﻿—was that, shall we say, an acceptable gift?” Her tones lost their silkiness. “See here, Midgetina,” she went on harshly, “you and I are going to talk all this out. But I’m thirsty. I hate this spawning sun. Where are the nectarines?”
-Much against my will I turned my back on her, and led her off to the beehives.
-“One for you,” she said, stooping forward, balancing the sheeny toe of her shoe on the brown mould, “and the rest for me. Catch!” She dropped a wasp-bitten, pulpy fruit into my hands. “Now then. It’s shadier here. No eavesdroppers. Just you and me and God. *Please* sit down?”
-There was no choice. Down I sat; and she on a low wooden seat opposite me in the shade, her folded parasol beside her, the leaf-hung wall behind. She bit daintily into the juicy nectarine poised between finger and thumb, and watched me with a peculiar fixed smile, as if of admiration, on her pale face.
-“Tell me, pretty Binbin,” she began again, “what is the name of that spiked red and blue and violet thing behind your back? It colours the edges of your delicate china cheeks. Most becoming!”
-It was viper’s bugloss﻿—a stray, I told her, shifting my head uneasily beneath her scrutiny.
-“Ah, yes, *viper’s* bugloss. Personally I prefer the common variety. Though no doubt that may stray, too. But fie, fie! You naughty thing,” she sprang up and plucked another nectarine, “you have been blacking your eyebrows. I shouldn’t have dreamt it of you. What would mother say?”
-“Listen, Fanny,” I said, pronouncing the words as best I could with a tongue that seemed to be sticking to the roof of my mouth; “I am tired of the garden. What do you really want to say to me? I don’t much care for your﻿—your fun.”
-“And I just beginning to enjoy it! There’s contrariness!﻿—To *say*? Well, now, a good deal, my dear. I thought of writing. But it’s better﻿—safer to talk. The first thing is this. While you have been malingering down here I have had to face the whole Monnerie orchestra. It hasn’t been playing quite in tune; and you know why. That lovesick Susan, now, and her nice young man. But since you seem to be quite yourself again﻿—more of yourself than ever, in fact: listen.” I gazed, almost hypnotized, through the sunshine into her shady face.
-“What I am going to suggest,” she went on smoothly, “concerns only you and me.
-
-===Chinese===
-
-就说你最后那封小小的信吧——那个，咱们能不能说，算一件拿得出手的礼物？”她的腔调褪去了丝绒。“听着，小侏儒蒂娜，”她接着狠狠地说，“你我得把这一切摊开来谈个清楚。可我渴了。我恨这窝孵着虫的太阳。油桃在哪儿？”
-我老大不情愿地转过身，领她往蜂箱那边去。
-“给你一个，”她说着俯身向前，亮闪闪的鞋尖点在褐色泥土上，“剩下的归我。接着！”她把一只被黄蜂咬过、软塌塌的果子丢进我手里。“好了。这儿背阴些。没有偷听的。就你、我，和上帝。*请*坐吧？”
-我没有选择的余地。我坐下了；她坐在对面树荫里一张低低的木凳上，收拢的阳伞搁在手边，身后是爬满枝叶的墙。她指尖拎着一只汁水丰盈的油桃，文雅地咬了一口，苍白的脸上挂着一抹特别的、定定的微笑，像是叹赏，一面望着我。
-“告诉我，漂亮的小宾宾，”她又开了口，“你背后那株红蓝紫三色、浑身是刺的家伙，叫什么名字？它把你那瓷片般娇嫩的脸颊边都映上颜色了。衬得真好看！”
-那是蓝蓟——一株自己飘来的，我告诉她，在她的审视下不安地侧了侧头。
-“啊，不错，*毒蛇*蓝蓟。就我个人，我偏爱寻常的品种。不过毫无疑问，寻常的也可能自个儿飘来。哎呀呀！你这淘气东西，”她跳起身又摘了一只油桃，“你描眉毛了。我可做梦也想不到你会这样。妈妈知道了会怎么说？”
-“听着，范妮，”我说，舌头仿佛粘在上颚，尽力把字咬清楚；“这园子我待腻了。你到底想对我说什么？我不大喜欢你的——你的玩笑。”
-“我才刚品出味儿来呢！真是拧巴！——要*说*的？嘻，多着呢，亲爱的。我本想写信。可当面谈更好——更稳妥。头一件是这个。你躲在这儿装病的工夫，莫纳里家这整支乐队全得我来应付。他们演奏得不大合调；个中缘故你是知道的。还有那个害相思的苏珊，和她那位体面的年轻人。不过既然你瞧上去已经回复如常——事实上比往常更有精神：听着。”我几乎被催眠了似的，穿过阳光，凝望她那背阴的脸。
-“我要提的事，”她从容地接着说，“只关你我二人。
-
-===Original===
-
-If you and I are to go on living in the same house﻿—which heaven forbid﻿—I give you fair warning that we shall have nothing more to do with one another than is absolutely inevitable. I am not so forgiving as I ought to be, Midgetina, and insults rankle. Treachery, still more.” The low voice trembled.
-“Oh, yes, you may roll your innocent little eyes and look as harmless as a Chinese god, but answer me this: Am *I* a hypocrite? Am I? And while you are thinking it over, hadn’t you better tumble that absurd little pumpkin off your knee? It’s staining your charming frock.”
-“I never said you were a hypocrite,” I choked.
-“No?” The light gleamed on the whites of her eyes as they roved to and fro. “Then I say, *you* are. Fair to face, false to back. Who first trapped me out stargazing in the small hours, then played informer? Who wheedled her way on with her mincing humbug﻿—poof! *naivete!*﻿—and set my own mother against me? Who told someone﻿—*you* know who﻿—that I was not to be trusted, and far better cast-off? Who stuffed that lackadaisical idiot of a Sukie Monnerie with all *those* old horrors? Who warned that miserable little piece of deformity that I might come﻿—borrowing? Who hoped to betray me by sending an envelope through the post packed with mousey bits of paper? Who made me a guy, a laughingstock and poisoned﻿—Oh, it’s a long score, Miss M. When I think of it all, what I’ve endured﻿—well, honestly when a wasp crawls out of my jam, I remind myself that it’s stinged.”
-The light smouldering eyes held me fast. “You mean, I suppose, Fanny, that you’d just kill it,” I mumbled, looking up into her distorted face. “I don’t think I should much mind even that. But it’s no use. It would take hours to answer your questions. You have only put them your own way. They may sound true. But in your heart you know they are false. Why should you bother to hurt me? You know﻿—you know how idiotically I loved you.”
-“*Loved me, false, kill*,” echoed Fanny scornfully, with a leer which transformed her beauty into a mere vulgar grimace. “Is there any end to the deceits of the little gaby? Do you really suppose that to be loved is a new experience for me; that I’m not smeared with it wherever I go; that I care a snap of my fingers whether I’m loved or not; that I couldn’t win through without that? Is that what you suppose? Well, then, here’s one more secret. Open your ears.
-
-===Chinese===
-
-倘若你我还得住同一座屋檐下——但愿上天拦住这事——我先警告你，往后除了万躲不开的场合，你我再无瓜葛。我不像该有的那样宽宏，小侏儒蒂娜，羞辱是会烂在心里的。背叛，更甚。”低低的声音发着颤。
-“哦，好啊，你尽管翻你那双无辜的小眼睛，装得像一尊中国神像似的无害，可你回答我：*我*是伪君子吗？我是吗？趁你想的工夫，是不是最好先把你膝上那个可笑的小南瓜挪开？它正污了你那条可爱的裙子。”
-“我从没说你是伪君子，”我哽着嗓子说。
-“没有？”眼白闪闪，她的眼珠溜来溜去。“那我说，*你*才是。面上光鲜，背后使诈。是谁先半夜三更诱我出去看星，转身又当了告密的？是谁装腔作势、连哄带骗——呸！*天真烂漫*！——挑得我亲生母亲跟我作对？是谁对某人——*你*知道是谁——说我不可信，不如趁早丢开？是谁把*那些*陈年鬼话，一股脑儿灌给苏琪·莫纳里那个无病呻吟的傻子？是谁提醒那可怜的小怪物，说我可能上门——借钱？是谁指望靠邮局寄来一只塞满耗子味纸条的信封，出我的卖？是谁把我做成个笑柄，一个现世宝，还下了毒——哦，这笔账长着呢，M小姐。想起这一切，想起我受过的——嘻，老实说，每当一只黄蜂从我的果酱里爬出来，我就提醒自己：它是带刺的。”
-那双阴燃的眼睛牢牢攫住我。“我猜，你的意思是，范妮，你会干脆把它拍死，”我仰望着她扭曲的脸，喃喃道。“我想，连那个我都不会太在乎。可这样没用的。要答清你这些问题，得花上几个钟头。你只是照你自己的说法摆布它们。听着也许像真的。可你心里明白它们是假的。你又何苦费神来伤我？你知道——你知道我当年多么痴愚地爱着你。”
-“*爱过我，假的，拍死*，”范妮讥请地复述，一记斜睨把她的美变成了一副庸俗的怪相。“这小傻子的骗术还有个完吗？你当真以为，被人爱对我是什么新鲜事；以为我走到哪儿不被人糊一身；以为我爱与不爱，屑不在乎打个响指；以为没有这个我就赢不下去？你是这么想的吗？好，那就再给你一个秘密。竖起耳朵。
-
-===Original===
-
-I am going to marry Percy Maudlen. Yes, *that* weed of a creature. You may remember my little prophecy when he brought his Aunt Alice’s manikin some lollipops. Well, the grace of God is too leisurely, and since you and I are both, I suppose, of the same sex, I tell you I care no more for him than that﻿—” She flung the nectarine stone at the beehive. “And I *defy* you, defy you to utter a word. I am glad I was born what I am. All your pretty little triumphs, first to last, what are they?﻿—accidents and insults. Isn’t half the world kicking down the faces of those beneath them on the ladder? *I* have had to fight for a place. And I tell you this: I am going to teach these supercilious money-smelling ladies a lesson. I am going to climb till I can sneer down on *them*. And Mrs. Monnerie is going to help me. She doesn’t care a jot for God or man. But she enjoys intelligence, and loves a fighter. Is that candour? Is it now?”
-“I detest Percy Maudlen,” I replied faintly. “And as for sneering, that only makes another wall. Oh, Fanny, do listen to yourself, to what you are. I swear I’m not the sneak you think me. I’d help you, if I could, to my last breath. Indeed, I would. Yes, and soon I *can*.”
-“Thank you: and I’d rather suffocate than accept your help﻿—now. Listen to myself, indeed! That’s just the pious hypocrite all over. Well, declarations of love you know quite enough about for your﻿—for your age. Now you shall hear one of a different kind. I tell you, Midgetina, I hate you: I can’t endure the sight or sound or creep or thought of you any longer. Why? Because of your unspeakable masquerade. You play the pygmy; pygmy you are: carried about, cosseted, smirked at, fattened on nightingales’ tongues﻿—the last, though, you’ll ever eat. But where have you come from? What are you in your past﻿—in your mind? I ask you that: a thing more everywhere, more thief-like, more detestable than a conscience. Look at me, as we sit here now. *I* am the monstrosity. You see it, you think it, you hate even to touch me. From first moment to last you have secretly despised me﻿—me! I’m not accusing you. You weren’t your own maker. As often as not you don’t know what you are saying. You are just an automaton. But these last nights I have lain awake and thought of it all. It came on me as if my life had been nothing but a filthy, aimless nightmare; and chiefly because of you.
-
-===Chinese===
-
-我要嫁给珀西·莫德伦了。是的，*就是*那棵软骨头。你也许记得我那小小的预言，那回他给他爱丽丝姨妈的小人偶带棒棒糖来着。嘻，上帝的恩典行事太从容，而你我既然——我想——同性同命，我就告诉你，我在乎他，不过这一点——”她把油桃核朝蜂箱掷了过去。“而我*偏要*你看，偏看你敢吐一个字。我庆幸我生来是这样的人。你那些漂亮的小小凯旋，从头到尾，算得了什么？——不过是侥幸与羞辱。世人爬梯子，一半人不都在朝下面的人脸上踩吗？*我*却不得不为一个位置去搏斗。我再告诉你：我要给这些鼻孔里熏着铜臭的傲慢太太们上一课。我要一路爬上去，爬到能俯视着*她们*冷笑。而莫纳里太太会帮我。上帝也罢人也罢，她一概不放在心上。可她欣赏头脑，偏爱斗士。这算不算坦白？算不算？”
-“我厌恶珀西·莫德伦，”我虚弱地答道。“至于冷笑，那不过是再筑一堵墙。哦，范妮，听听你自己吧，看看你成了什么样。我发誓我不是你以为的那种告密鬼。只要做得到，我愿帮你，帮到我咽气。真的，我愿意。而且，很快我*就*做得到了。”
-“多谢了：如今我宁可窒息，也不受你的帮助。听听我自己，亏你说得出！活脱脱一个敬神的伪君子。爱的表白嘛，就你的——就你的年纪而言，你知道的已经够多了。现在听听另一种。我告诉你，小侏儒蒂娜，我恨你：你的影、你的声、你爬动的样子、你这个人的一念，我再也受不了了。为什么？为你那场说不出口的假面戏。你演侏儒；你便是侏儒：被人抱着走来走去，被人娇宠，被人窃笑，拿夜莺的舌头养肥——不过那舌头，也是你最后一回吃了。可你从哪里来？你的过去——你的头脑——又是什么？我问你：一个比良心更无处不在、更贼头贼脑、更可憎的东西。看着我，趁我们此刻同坐这里。*我*才是那个怪物。你看得出，你想得到，你连碰我一下都嫌憎。从最初一刻到最后一刻，你一直在心里鄙夷我——鄙夷我！我不是在控诉你。把你造出来的又不是你自己。你十回有九回不知道自己在说什么。你不过是一具自动人偶。可这几夜我夜夜醒着躺着，把这一切想了又想。我忽然明白过来，我这一生不过是一场肮脏的、无头绪的噩梦；而这场噩梦，多半是你。
-
-===Original===
-
-I’ve worked, I’ve thought, I’ve contrived and forced my way. Oh, that house, the wranglings, the sermons. Did I make myself what I am, ask to be born? No, it’s all a devilish plot. And I say this, that while things are as they are, and this life is life, and this world *my* world, I refuse to be watched and taunted and goaded and defamed.”
-Her face stooped closer, fascinating, chilling me like a cold cloud with its bright, hunted, malevolent stare. She stretched out a hand and wrung my shoulder. “Listen, I say. Come out of that trance! I loathe you, you holy imp. You haunt me!”
-My eyes shut. I sat shivering, empty of self, listening, as if lost in a fog in a place desperately strange to me; and only a distant sea breaking and chafing on its stones far below. Then once more I became conscious of the steady and resolute droning of the bees; felt the breathing of actuality on my hair, on my cheek. My eyes opened on a garden sucked dry of colour and reality, and sought her out. She had left me, was standing a few paces distant now, looking back, as if dazed, her lips pale, her eyes dark-ringed.
-“Perhaps you didn’t quite hear all that, Midgetina. You led me on. You force things out of me till I am sick. But some day, when you are as desperate as I have been, it will come back to you. Then you’ll know what it is to be human. But there can’t be any misunderstanding left now, can there?”
-I shook my head. “No, Fanny. I shall know you hate me.”
-“And I am free?”
-What could she mean? I nodded.
-She turned, pushed up her parasol. “What a talk! But better done with.”
-“Yes, Fanny,” said I obediently. “Much better done with.”
-She gave me an odd glance out of the corner of her eye. “The queer thing is,” she went on, “what I wanted to say was something quite, quite different. To give you a friendly word of warning, entirely on your own account.﻿ ﻿… You have a rival, Midgetina.”
-The words glided away into silence. The doves crooned on the housetop. The sky was empty above the distant hills. I did not stir, and am thankful I had the cowardice to ask no questions.
-“Her name is Angélique. She lives in a Castle in Spain”; sighed the calm, silky voice, with the odd break or rasp in it I knew so well. “Oh, I agree a circus-rider is nothing better than a mongrel, a pariah, worse probably. Yet this one has her little advantages.
-
-===Chinese===
-
-我干过，想过，筹谋过，硬闯出我的路。哦，那座宅子，那些吵嚷，那些说教。我是自愿长成这样、自愿求生的吗？不，这全是恶魔的阴谋。我还要说：只要世事依旧，这日子还是日子，这世界还是*我的*世界，我就拒绝被人监视、被嘲弄、被鞭策、被污蔑。”
-她的脸俯得更近，那明亮、被迫猎的、怨毒的凝视，像一朵冷云，又蛊惑又寒人。她伸出一只手，拤住我的肩。“听着，我说。从你那出神里醒醒！我厌恶你，你这圣洁的小鬼。你缠着我！”
-我闭上眼。坐在那里发抖，自身空空地听着，仿佛在一场浓雾里迷了路，那地方陌生得叫我绝望；只有远处一片海，在很低很低的地方磕磨着它的石头。随后，我又觉出蜜蜂沉着而执拗的嗡鸣；觉出现实的呼吸拂上我的头发、我的脸颊。我睁眼望去，园子像被抽干了颜色和真实，我在其中寻她的身影。她已撇下我，站在几步开外，回头望着，仿佛自己也怔住了，嘴唇发白，眼圈发黑。
-“那些话你也许没全听进去，小侏儒蒂娜。是你引的头。你逼我吐出这些，逼得我作呕。可有朝一日，等你也像我从前那样走投无路，它们会回来找你的。到那时你就知道做人是什么滋味。现在总不会再有什么误会了，对不对？”
-我摇头。“不会了，范妮。我会知道你恨我。”
-“那我是自由的了？”
-她这是什么意思？我点了点头。
-她转过身，撑起阳伞。“好一场谈话！总算说完了。”
-“是的，范妮，”我乖顺地应道。“总算说完了，很好。”
-她从眼角给了我古怪的一瞥。“奇怪的是，”她接着说，“我本来要说的话，完完全全是另一回事。是要给你一句善意的提醒，纯粹为你自己着想。……你有一个对手了，小侏儒蒂娜。”
-这句话滑进寂静里。鸽子在屋脊上咕哝。远山之上的天空空空荡荡。我一动没动，而且庆幸自己当时怯懦得没有发问。
-“她名叫安杰莉卡。她住在一座西班牙的城堡里”；那平静如丝的嗓音叹道，带着我熟悉至极的古怪的顿挫与沙哑。“哦，我承认，马戏骑手不过是条杂种，贱民，说不定更糟。可这一位有她的小小长处。
-
-===Original===
-
-As Midgets go, she beats you by at least four inches, and rides, sings, dances, tells fortunes. Quite a little Woman of the World. The only really troublesome thing about it is that she makes you jiltable, my dear. They are so very seductive, these flounced up, painted things. *No* principle! And, oh, my dear; all this just as dear Mrs. Monnerie has set her heart on finding her Queen Bee a nice little adequate drone for a husband!”
-It was her last taunt. It was over. I had heard the worst. The arrow I had been waiting for had sprung true to its mark. Its barb was sticking there in my side. And yet, as I mutely looked up at her, I knew there was a word between us which neither could utter. The empty air had swallowed up the sound of our voices. Its enormous looking-glass remained placid and indifferent. It was as if all that we had said, or, for that matter, suffered, was of no account, simply because we were not alone. For the first instant in the intimacy of my love and hatred, Fanny seemed to be just any young woman standing there, spiteful, meaningless. The virtue had gone out of her. She made up her mouth, glanced uneasily over her shoulder and turned away.
-We were never again to be alone together, except in remembrance.
----
-I sat on in the garden till the last thin ray of sunlight was gone. Then, in dread that my enemy might be looking down from the windows of the house, I slipped and shuffled from bush to bush in the dusk, and so at last made my way into the house, and climbed the dark polished staircase. As, stealthily, I passed a bedroom door ajar, my look pierced through the crevice. It was a long, stretching, shallow room, and at the end of it, in the crystal quiet, stood Fanny, her arms laid on the chimneypiece, her shoulder blades sticking out of her muslin gown, her face hidden in her hands.
-Why did I not venture in to speak to her? I had never seen a figure so desolate and forsaken. Could things ever be so far gone as to say No to that? I hesitated; turned away: she would think I had come only to beg for mercy.
-For hours I sat dully brooding. What a trap I was in. In my rummagings in the Monnerie library I had once chanced on a few yellow cardboard-covered novels tucked away in a cupboard, and had paddled in one or two of them. Now I realized that my life also was nothing but “a Shocker.”
-
-===Chinese===
-
-就侏儒而论，她至少高出你四英寸，会骑马、唱歌、跳舞，还会算命。十足一个小小的阅世老手。唯一真正麻烦的是，亲爱的，她使你成了可被人甩掉的货色。这些裙裾层层、浓妆艳抹的玩意儿，勾人得很。*毫无*原则！还有，哦，亲爱的；这一切偏偏赶在亲爱的莫纳里太太正一心要给她的蜂后寻一只体面够格的小雄蜂做丈夫的当口！”
-这是她最后的一刺。结束了。最难听的我已听过了。我一直等着的那支箭，终于不偏不倚射中了。倒钩就扎在那里，扎在我肋上。然而，当我默然仰望她时，我知道我们之间还有一个字，谁也说不出口。空茫的空气吞没了我们说话的声音。它那面巨大的镜子依旧平静而无动于衷。仿佛我们说过的一切、经受的一切，都算不得什么，只因为我们并非独处。在我爱与恨的亲密之中，头一回有那么一瞬，范妮看上去不过是随便哪个站在那儿的年轻妇人，刻毒，而没了意义。她身上的魔力散尽了。她抿了抿嘴，不安地回头瞥了一眼，转身走了。
-我们再也没有单独相处过，除了在记忆里。
----
-我在园子里一直坐到最后一缕细弱的日光熄灭。随后，生怕我的冤家正从宅子的窗口俯视，我在暮色里从一丛灌木溜到另一丛灌木，蹭蹭挨挨终于进了宅子，爬上幽暗打蜡的楼梯。蹑手蹑脚经过一扇半开的卧室门时，我的目光穿过门缝。那是一间狭长浅进的屋子，尽头处，一片水晶般的静谧里，站着范妮，双臂支在壁炉台上，肩胛骨从平纹细布裙里支出来，脸埋在双手里。
-我为什么没敢进去同她说句话？我从没见过这样凄惶、这样被弃的身影。事情难道真能糟到对这样一副身影说不吗？我犹豫了；还是转身走了：她会以为我来，不过是讨饶。
-我枯坐发怔了好几个钟头。我陷的是怎样一张网。在莫纳里家书房里乱翻时，我曾碰见几本黄纸板面、塞在柜子深处的小说，涉猎过其中一两本。此刻我才明白，我这一生也不过是一部“惊险小说”。
-
-===Original===
-
-So people actually suffered and endured the horrible things written about in cheap, common books.
-One by one I faced Fanny’s charges in my mind. None was true, yet none was wholly false. And none was of any consequence beside the fact that she execrated the very self in me of which I could not be conscious. And what would she do? What did all those covert threats and insinuations mean? A “husband”﻿—why had that such a dreadful power to wound me? I heard my teeth begin to chatter again. There was no defence, no refuge anywhere. If I could get no quiet, I should go mad. I looked up from my stool. It was dark. It was a scene made for me. I could watch the miserable little occupant of its stage roving to and fro like one of my showman’s cowed, mangy beasts.
-The thought of the day still ahead of me, through which I must somehow press on, keep alive, half stupefied me with dread. We can shut our eyes and our mouths and our hearts; why cannot we stop thinking? The awful passive order of life: its mechanicalness. All that I could see was the blank white face of its clock﻿—but no more of the wheels than of the Winder. No haste, no intervention, no stretching-out beyond one’s finger tips. So the world wore away; life decayed; the dunghill smoked. Mrs. Monnerie there; stepping into her brougham, ebony cane in hand, Marvell at her elbow; Mrs. Bowater languishing on board ship, limp head in stiff frilling; Sir Walter dumb; the showman cursing his wretched men; the bills being posted, the implacable future mutely yawning, the past unutterable. Everything in its orbit. Was there no help, no refuge?
-The door opened and the skimpy little country girl who waited on me in Fleming’s absence, brought in my supper. She bobbed me a scared curtsey, and withdrew. Then she, too, had been poisoned against me. I flung myself down on the floor, crushing my hands against my ears. Yet, through all this dazed helplessness, in one resolve I never faltered. I would keep my word to the showman, and this night that was now in my room should be the last I would spend alive in Monk’s House. Fanny must do her worst. Thoughts of her, of my unhappy love and of her cruelty, could bring no good. Yet I thought of her no less. Her very presence in the house lurked in the air, in the silence, like an apparition’s.
-
-===Chinese===
-
-原来那些廉价书里写的骇人事，人是当真会遭受、会捱过来的。
-我在心里把范妮的指控一条条对过去。没有一条是真的，可也没有一条全然是假。而且同另一件事相比，条条都无足轻重——她切齿痛绝的，正是我身上那个我自己都无从知觉的自我。她会做什么呢？那些遮遮掩掩的威胁与影射，都是什么意思？“丈夫”——为什么这个词有这样可怕的力量来伤我？我听见自己的牙又磕起来。无处可防，无处可逃。若得不到一点安宁，我会疯的。我从凳子上抬起头。天黑了。这是一出专为我布好的场景。我可以看着台上那可怜的小角色来回逡巡，活像我那班主养的胆怯癞皮的畜生。
-想到前面还有一整天，我必须硬撑着捱过去、活过去，恐惧几乎把我砸懵。眼睛、嘴巴、心，我们都能闭上；为什么唯独思想停不下来？生活那可怕的、被动的秩序：它的机械。我看得见的，只是那座钟空白白的钟面——轮子看不见，上发条的那位也看不见。不能催，不能干预，指尖之外一寸也够不着。世界便这样磨蚀下去；生命朽坏；粪堆冒着烟。莫纳里太太在那头；手执乌木手杖，跨进她的四轮轿式马车，马维尔在她肘边；鲍沃特太太在船上恹恹委顿，绵软的头颅架着浆硬的褶边；沃尔特爵士默然；班主咒骂着他那伙倒霉手下；海报一张张贴出去，不肯通融的未来无声地打着哈欠，过去则不可言说。各各沿着各自的轨道。就没有一点援手，一处避难所吗？
-门开了，弗莱明不在时伺候我的那个瘦小小的乡下丫头，端进来我的晚饭。她怯生生地朝我屈膝一福，退了出去。这么说，连她也被人下了毒、防着我了。我扑倒在地板上，双手死死摀住耳朵。
-然而，在这场恍惚的无助里，有一个决心我从没动摇过。我要守住对班主的诺言，眼下降临我房中的这一夜，将是我活着住在蒙克斯宅的最后一夜。范妮要怎么毒就随她去。想她，想我不幸的爱和她的狠心，不会有半点好处。可想还是照想不误。她人在宅子里的这件事本身，就潜伏在空气里、寂静里，像一个幽灵。
-
-===Original===
-
-Still stretched on the floor, I woke to find the September constellations faintly silvering the pale blue crystal of the Northern Lights; and the earth sighing as if for refuge from the rising moon. My fears and troubles had fallen to rest beneath my dreams, and I prepared myself for the morrow’s flight.
-
-===Chinese===
-
-我还那样摊在地板上，一觉醒来，看见九月的星座正把淡淡的银辉洒上北极光那淡蓝色的水晶；大地叹息着，仿佛在躲避冉冉升起的月亮。惊惧与烦忧在我的梦下沉沉睡去，我打点起自己，准备明日的出逃。
-
 ### XV / 十五
 ===Original===
 
@@ -4771,6 +2557,15 @@ Not all my letters to Fanny went into the post. My landlady looked a little aska
 除此以外，鲍沃特太太有时同我玩单人牌、跳棋或纸牌。玩这些她是个铁面执法的人，玩「乞丐戏邻居」时截获一厚沓牌，那份兴致无穷无尽。小房间立得多静啊，只有纸牌的轻响、炉台上水壶的咕嘟，和鲍沃特太太偶尔一声粗哑的「该付四张」。我们简直像在荒岛上。我得承认，这种玩法不久就有点腻人了；可我一直玩下去，只当讨伙伴的欢心，还当她是为自己拣的这游戏。直到一天晚上，她憋住一声叹息，吐出两个字：克里比奇！我那时正洗我自己那副小牌，顿了一顿，眼睛望着牌背，心里一阵说不清是苦是甜的好笑。可命运常常这样给我翻盘；打那以后，一声墓穴般低沉的「他的杰克一分」，比「该付四张」多得多的次数，划破山毛榉林的夜静。
 我给范妮的信，并非封封都投进了邮筒。我的女房东看它们的眼神有点斜；没寄出的那些，多半是在她就寝之后、如有可能便就着月光涂成的。从我对自己少年时代其他信件的记忆来判断，范妮是那号不收藏无用之物的实惠人，我实在该谢天谢地。我至今还记得我那些附言的酸楚。一面是：「我求你给我写信，范妮，我活着就为听你的信。昨夜又是满月。我在她镜中看见了你——只有你。」另一面是：「亨利打过架了。耳朵上缺了一小块。离九个世纪又近了一步！还有，「克拉波先生」可好？」
 
+## Wanderslore / 旺德斯洛
+===Original===
+
+
+
+===Chinese===
+
+（旺德斯洛）
+
 ### XVIII / XVIII
 ===Original===
 
@@ -4898,6 +2693,273 @@ Why, why indeed, I thought angrily, why should I be responsible? Well, I suppose
 ===Chinese===
 
 为什么，到底是为什么，我恼火地想，凭什么要我来负责？嘻，我想，只有那可怜的鱼——鲟鱼也好，刺鱼也好——挣扎起来的时候，才真正知道自己在网里。
+
+### XIX / 十九
+===Original===
+
+One of the many perplexing problems that now hemmed me in was brushed away by Fortune that afternoon. Between gloomy bursts of reflection on Fanny’s, Mr. Crimble’s, Mrs. Bowater’s, and my own account, I had been reading Miss Austen; and at about four o’clock was sharing Chapter XXIII with poor Elinor:﻿—
+
+> “The youthful infatuation of nineteen would naturally blind her to everything but her beauty and good nature, but the four succeeding years﻿—years which, if rationally spent, give such improvements to the understanding﻿—must have opened her eyes to her defects of Education, which the same period of time, spent on her side in inferior society and more frivolous pursuits.﻿ ﻿…”
+
+===Chinese===
+
+那天下午，命运之手替我拂去了当时围困我的诸多难题中的一个。在为范妮的、克林布尔先生的、鲍沃特太太的和我自己的账目黯然出神的间隙，我一直在读奥斯丁小姐；四点钟上下，正同可怜的埃莉诺共读第二十三章：——
+
+> “十九岁的少年痴恋，自然使她眼中只余自己的美貌与好性子；可随后四年——若用度得法，本可令悟性大进的四年——想必已使她看清了自己教育上的缺陷，而同一段岁月，在她那厢，却消磨于低一等的交际与更轻浮的营生。……”
+
+===Original===
+
+I say I was reading this passage, and had come to the words﻿—“and more frivolous pursuits,” when an unusually imperative *rat-tat-tat* fell upon the outer door, and I emerged from my book to discover that an impressive white-horsed barouche was drawn up in the street beyond my window. The horse tossed its head and chawed its frothy bit; and the coachman sat up beside his whip in the sparkling frosty afternoon air. My heart gave a thump, and I was still seeking vaguely to connect this event with myself or with Mr. Bowater in Buenos Aires, when the door opened and a lady entered whose plumed and purple bonnet was as much too small for her head as she herself was too large for the room. Yet in sheer dimensions this was not a very large lady. It was her “presence” that augmented her.
+She seemed, too, to be perfectly accustomed to these special proportions, and with a rather haughty, “Thank you,” to Mrs. Bowater, winningly announced that she was Lady Pollacke, “a friend, a mutual friend, as I understand, of dear Mr. Crimble’s.”
+Though a mauvish pink in complexion, Lady Pollacke was so like her own white horse that *whinnyingly* rather than *winningly* would perhaps have been the apter word. I have read somewhere that this human resemblance to horses sometimes accompanies unusual intelligence. The poet, William Wordsworth, was like a horse; I have seen his portrait. And I should like to see Dean Swift’s. Whether or not, the unexpected arrival of this visitor betrayed me into some little gaucherie, and for a moment I still sat on, as she had discovered me, literally “floored” by my novel. Then I scrambled with what dignity I could to my feet, and chased after my manners.
+“And not merely that,” continued my visitor, seating herself on a horsehair easy-chair, “but among my still older friends is Mr. Pellew. So you see﻿—you see,” she repeated, apparently a little dazzled by the light of my window, “that we need no introduction, and that I know all﻿—all the circumstances.” She lowered a plump, white-kidded hand to her lap, as if, providentially, *there* all the circumstances lay.
+Unlike Mr. Crimble, Lady Pollacke had not come to make excuses, but to bring me an invitation﻿—nothing less than to take tea with her on the following Thursday afternoon.
+
+===Chinese===
+
+这么说，我正读到“与更轻浮的营生”几个字，外门上传来一阵异乎寻常、不容分说的*嗒嗒嗒*，我从书里浮出，发现窗外街上停着一辆气派的白马拉的四轮马车。马甩着头，嚼着满是白沫的衔铁；车夫在鞭旁坐得笔直，映着明净生霜的午后空气。我的心咚地一跳，还在隐约试着把这桩事同我自己、或同布宜诺斯艾利斯的鲍沃特先生挂钩，门开了，一位女士进来——她那插羽的紫色软帽于她的头，正如她本人于这个房间，都小了一号。不过单论尺寸，这并非一位高大的女士。是她的“气场”放大了她。
+她似乎也全然惯于这套特殊比例，朝鲍沃特太太略带傲慢地道了声“谢谢”，随即矫満满面地通名：她是波拉克夫人，“据我所知，是亲爱的克林布尔先生的一位朋友，一位共同的朋友。”
+波拉克夫人面色是淡紫的粉，人又太像她那匹白马，以致*嘶声娇语*也许比“矫満满面”更贴切。我在哪儿读到过：人像马，有时伴着超常的智力。诗人威廉·华兹华斯就像一匹马；我见过他的画像。斯威夫特教长的我也想见识见识。且不论这个，这位不速之客的驾到，害我小小失措了一回；被她发现时，我竟还坐着——真真被我的小说“放平”在地板上。随后我竭尽体面地爬起来，去追我的礼数。
+“还不止呢，”来客续道，在一张马毛安乐椅上落座，“我更老的朋友里，还有一位佩卢先生。所以您瞧——您瞧，”她重复道，显然被我窗口的光晃得微眩，“咱们无须引见，而且我全知道——全部底细。”她把一只戴白羊皮手套的丰腴的手放落到膝上，仿佛天意如此，全部底细就摊在那里。
+与克林布尔先生不同，波拉克夫人不是来道歉的，而是来送一份邀约——不是别的，正是请我下星期四下午去她府上用茶。
+
+===Original===
+
+But first she hoped﻿—she was sure, in fact, and she satisfied herself with a candid gaze round my apartment﻿—that I was comfortable with Mrs. Bowater; “a thoroughly trustworthy and sagacious woman, though, perhaps, a little eccentric in address.”
+I assured her that I was so comfortable that some of my happiest hours were spent gossiping with my landlady over my supper.
+“Ah, yes,” she said, “that class of person tells us such very interesting things occasionally, do they not? Yet I am convinced that the crying need in these days is for discrimination. Uplift, by all means, but we mustn’t confuse. What does the old proverb say: *Festina lente*: there’s still truth in that. Now, had I known your father﻿—but there; we must not rake in old ashes. We are clean, I see; and quiet and secluded.”
+Her equine glance made a rapid circuit of the photographs and ornaments that diversified the walls, and I simply couldn’t help thinking what a queer little cage they adorned for so large and handsome a bird, the kind of bird, as one might say, that is less weight than magnitude.
+I was still casting my eye up and down her silk and laces when she abruptly turned upon me with a direct question: “You seldom, I suppose, go *out*?”
+Possibly if Lady Pollacke had not at this so composedly turned her full face on me﻿—with its exceedingly handsome nose﻿—her bonnet might have remained only vaguely familiar. Now as I looked at her, it was as if the full moon had risen. She was, without the least doubt in the world, the lady who had bowed to Mr. Crimble from her carriage that fateful afternoon. A little countenance is not, perhaps, so telltale as a large one. (I remember, at any rate, the horrid shock I once experienced when my father set me up on his hand one day to show me my own face, many times magnified, in his dressing-room shaving-glass.) But my eyes must have narrowed a little, for Lady Pollacke’s at once seemed to set a little harder. And she was still awaiting an answer to her question.
+“ ‘Go out’!” I repeated meditatively, “not very much, Lady Pollacke; at least not in crowded places. The boys, you know.”
+“Ah, yes, the boys.” It was Mr. Crimble’s little dilemma all over again: Lady Pollacke was evidently wondering whether I knew she knew I knew.
+“But still,” I continued cheerfully, “it is the looker-on that sees most of the game, isn’t it?”
+
+===Chinese===
+
+但首先她希望——实际上是确信，她还用坦率的目光环视我的居所，亲自坐实了这一点——我在鲍沃特太太这里住得舒心；“一位彻底可靠、极有见地的女人，虽说谈吐或许有点儿古怪。”
+我向她保证，我舒心得很：我最快活的时光，有一些便是就着晚饭同房东太太闲话家常。
+“啊，是，”她说，“这一类人偶尔讲给我们的事，顶顶有趣，是不是？可我坚信，如今叫得最响的需求，是‘分寸’。提携尽管提携，混淆却使不得。老话怎么说来着：*缓步而疾行*：这话至今是真理。呢，我若认识令尊就好了——罢了；旧灰不必重扒。我看咱们是干净的；又安静，又幽居。”
+她那马一般的目光，绕着点缀四壁的照片与摆设迅疾巡了一圈，我简直忍不住想：这只又大又俊的鸟，被这些装点出的，是怎样一只古怪的小笼啊——那类鸟，可以说，分量轻而体量大。
+我还在上上下下打量她的丝绸与花边，她突然掉头向我，直截了当一问：“我想，您很少*出门*吧？”
+倘若波拉克夫人此刻不曾这样沉着地把整张脸转向我——连同那只极漂亮的鼻子——她那顶软帽，或许还只是隐约眼熟。此刻我一望她，仿佛满月升起。她千真万确、毫无疑问，正是那个命运攸关的下午，从马车里向克林布尔先生领首致意的那位夫人。小脸盘也许不如大脸盘那样藏不住话。（至少我记得，有一回父亲把我托在手上，让我在他梳妆室的刮脸镜里看自己放大许多倍的脸，那一下可怕的惊吓。）可我的眼睛必定眯了一眯，因为波拉克夫人的眼神立时硬了一分。而她还在等她的答案。
+“‘出门’！”我若有所思地复述，“不太多，波拉克夫人；至少不去人多的地方。您知道的，那些男孩。”
+“啊，是，那些男孩。”这又是克林布尔先生那道小难题：波拉克夫人显然在琢磿，我是否知道她知道我知道。
+“不过话又说回来，”我快活地续道，“看棋的才最看得清棋局，不是吗？”
+
+===Original===
+
+Her eyelids descended, though her face was still lifted up. “Well, so the proverb says,” she agreed, with the utmost cordiality. It was at this moment﻿—as I have said﻿—that she invited me to tea.
+She would come for me herself, she promised. “Now wouldn’t that be very nice for us both﻿—quite a little adventure?”
+I was not perfectly certain of the niceness, but might not Mr. Crimble be a fellow-guest; and hadn’t I an urgent and anxious mission with him? I smiled and murmured; and, as if her life had been a series of such little social triumphs, my visitor immediately rose; and, I must confess, in so doing seemed rather a waste of space.
+“Then *that’s* settled: Thursday afternoon. We must wrap up,” she called gaily through her descending veil. “This treacherous month! It has come in like a lamb, but”﻿—and she tugged at her gloves, still scrutinizing me fixedly beneath her eyelids, “but it will probably go out like a lion.” As if to illustrate this prediction, she swept away to the door, leaving Mrs. Bowater’s little parlour and myself to gather our scattered wits together as best we could, while her carriage rolled away.
+Alas, though I love talking and watching and exploring, how could I be, even at that age, a really social creature? Though Lady Pollacke had been politeness itself, the remembrance of her bonnet in less favourable surroundings was still in my mind’s eye. If anything, then, her invitation slightly depressed me. Besides, Thursday never was a favourite day of mine. It is said to have only one lucky hour﻿—the last before dawn. But this is not teatime. Worse still, the coming Thursday seemed to have sucked all the virtue out of the Wednesday in between. I prefer to see the future stretching out boundless and empty in front of me﻿—like the savannas of Robinson Crusoe’s island. Visitors, and I am quite sure *he* would have agreed with me, are hardly at times to be distinguished from visitations.
+All this merely means that I was a rather green and backward young woman, and, far worse, unashamed of being so. Here was one of the greatest ladies of Beechwood lavishing attentions upon me, and all I was thinking was how splendid an appearance she would have made a few days before if she had borrowed his whip from her coachman and dispersed my little mob with it, as had Mrs. Stocks with her duster. But noblesse oblige; Mr.
+
+===Chinese===
+
+她的眼睑垂下来，脸却还仰着。“是啊，谚语正是这么说。”她万分热诚地赞同。就在这时——如我所说——她向我发出了茶邀。
+她许诺，要亲自来接我。“这岂不对咱俩都妙——小小一场历险？”
+妙不妙，我拿不准；可克林布尔先生会不会也在座？我在他手上不是还有一桩急切焦心的大事吗？我微笑，低语；来客随即起身，仿佛她一生便是这样一连串小小的社交凯旋——而且，我必须承认，她这一起立，颇像浪费了一方空间。
+“那就*说*定了：星期四下午。咱们得裹严实。”她隔着放落的面纱欢声喊道。“这反复无常的月份！来时绵羊似的，可是”——她拽紧手套，眼睑底下仍死死端详我——“走时怕要狮子一般。”仿佛要给这句预言作注，她一阵风卷向门口，把鲍沃特太太的小客厅和我，留在原地各自收拾散乱的神智，任她的马车辘辘远去。
+唉，我虽爱说话、爱观察、爱探奇，可即便在那年纪，我又怎能算一个真正的社交动物？波拉克夫人固然礼数周全之至，她那顶软帽在不太体面的环境里留下的记忆，却仍在我眼前。因此，这份邀约反倒让我微微沮丧。何况，星期四从来不是我心爱的日子。据说它只有一个吉时——破晓前的最后一点钟。可那不是用茶的时辰。更糟的是，将至的星期四，似乎把中间那个星期三的精气全吸干了。我情愿望着未来在眼前铺展得无边而空旷——像鲁滨孙·克鲁索那座岛上的莽原。至于访客——我十分肯定*他*也会同意我——有时简直同“天灾”难分彼此。
+这一切无非说明：我是个相当生嫩、晚熟的年轻女子；更糟的是，还并不以此为耻。山毛榉林山数一数二的贵夫人正对我恩宠有加，我心里想的却只是：几天前，她若从车夫手里借过那根鞭子，像斯托克斯太太用她的鸡毛摔子那样，替我驱散那小小一群暴徒，该是何等气派。可是贵族义务所系；克林布尔——
+
+===Original===
+
+Crimble had been compelled to consider my feelings, and no doubt Lady Pollacke had been compelled to consider his.
+The next day was fine, but I overslept myself and was robbed of my morning walk. For many hours I was alone. Mrs. Bowater had departed on one of her shopping bouts. So, whoever knocked, knocked in vain; and I listened to such efforts in secret and unmannerly amusement. I wonder if ever ghosts come knocking like that on the doors of the mind; and it isn’t that one won’t hear, but can’t. My afternoon was spent in an anxious examination of my wardrobe. Four o’clock punctually arrived, and, almost as punctually, Lady Pollacke. Soon, under Mrs. Bowater’s contemplative gaze, I was mounted up on a pile of cushions, and we were bowling along in most inspiriting fashion through the fresh March air. Strangely enough, when during our progress, eyes were now bent in my direction, Lady Pollacke seemed copiously to enjoy their interest. This was especially the case when she was acquainted with their owners; and bowed her bow in return.
+“Quite a little reception for you,” she beamed at me, after a particularly respectable carriage had cast its occupants’ scarcely modulated glances in my direction. How strange is human character! To an intelligent onlooker, my other little reception must have been infinitely more inspiring; and yet she had almost wantonly refused to take any part in it. Now, supposing I *had* been Royalty or a corpse run over in the street.﻿ ﻿… But we were come to our journey’s end.
+Brunswick House was a fine, square, stone-edged edifice, dominating its own “grounds.” Regiments of crocuses stood with mouths wide open in its rich loam. Its gateposts were surmounted by white balls of stone; and the gravel was of so lively a colour that it must have been new laid. Wherever I looked, my eyes were impressed by the best things in the best order. This was as true of Lady Pollacke’s clothes, as of her features, of her gateposts, and her drawing-room. And the next most important thing in the last was its light.
+Light simply *poured* in upon its gilt and brass and pale maroon from two high wide windows staring each other down from between their rich silk damask curtains. It was like entering an enormous bath, and it made me timid.
+
+===Chinese===
+
+——先生不得不顾念我的感受；无疑，波拉克夫人也不得不顾念他的。
+次日天晴，我却睡过了头，晨间散步被劫走了。一连好几个钟头我独自在家。鲍沃特太太出门进行她的一轮采购去了。于是，无论谁来敲门，都是白敲；我便怀着隐秘而无礼的乐趣，静听那些努力。我不知道鬼魂可也曾这样敲人心智的门；而人不是不肯听，是听不见。我的下午全用在忧心忡忡地检阅衣橱上。四点钟准时到来，波拉克夫人也几乎同样准时。不多时，在鲍沃特太太沉吟的注视下，我被安置上一叠软垫，我们便在清新的三月空气里，以最提神的姿态滚滚前行。说来奇怪，一路之上，每当有眼睛朝我这方弯过来，波拉克夫人似乎都大大地受用这份注目。若她认得眼睛的主人，尤其如此；还要还以她那一躬。
+“简直是为您开的小型招待会。”一辆格外体面的马车把车上人几乎不加掩饰的目光掷向我这边之后，她喜洋洋地对我说。人性何其古怪！在明智的旁观者眼里，我那另一场小小“招待会”必定激昂万倍；可她当时几乎是存心不肯沾手。喏，倘若我*当真*是王室成员，或是街上被碾死的尸首。……可我们已到了旅程的尽头。
+布伦斯威克宅是一座方正漂亮、镶着石边的建筑，君临它自家的“园地”。一队队藏红花在沃土里张着大嘴挺立。门柱顶着一颗颗白石球；砾石的颜色鲜亮得必是新铺的。我望向哪里，眼睛都领受着摆布得最得当的上等货色。这话适用于波拉克夫人的衣裳，也适用于她的五官、她的门柱和她的客厅。而客厅里第二要紧的东西，是光。
+光从两扇高阔的窗子里径直*倾泻*在镀金、黄铜和浅褐红的织物上——两扇窗隔着华贵的锦缎窗帘遥遥对峙。那像走进一个巨大的浴池，叫人发悷。
+
+===Original===
+
+In the midst of a large animal’s skin, beneath a fine white marble chimneypiece, and under an ormolu clock, the parlourmaid was directed to place a cherry-coloured stool for me. Here I seated myself. With a fine, encouraging smile my hostess left me for a few minutes to myself. Maybe because an embroidered fire-screen that stood near reminded me of Miss Fenne, I pulled myself together. “Don’t be a ninny,” I heard myself murmur. My one hope and desire in this luxurious solitude was for the opportunity to deliver my message to Mr. Crimble. This was not only a visit, it was an adventure. I looked about the flashing room; and it rather stared back at me.
+The first visitor to appear was none but Miss Bullace, whose recitation of “The Lady’s ‘Yes’ ” had so peculiarly inspirited Fanny. She sat square and dark with her broad lap in front of her, and scrutinized me as if *no* emergency ever daunted her. And Lady Pollacke recounted the complexity of ties that had brought us together. Miss Bullace, alas, knew neither Mr. Ambrose Pellew, nor my godmother, nor even my godmother’s sister, Augusta Fenne. Indeed I seemed to have no claim at all on her recognition until she inquired whether it was not Augusta Fenne’s cousin, Dr. Julius Fenne, who had died suddenly while on a visit to the Bermudas. Apparently it was. We all at once fell into better spirits, which were still more refreshed when Lady Pollacke remarked that Augusta had also “gone off like that,” and that Fennes were a doomed family.
+But merely to smile and smile is not to partake; so I ventured to suggest that to judge from my last letter from my godmother she, at any rate, was in her usual health; and I added, rather more cheerfully perhaps than the fact warranted, that my family seemed to be doomed too, since, so far as I was aware, I myself was the last of it left alive.
+At this a sudden gush of shame welled up in me at the thought that through all my troubles I had never once remembered the kindnesses of my step-grandfather; that he, too, might be dead. I was so rapt away by the thought that I caught only the last three words of Miss Bullace’s murmured aside to Lady Pollacke, viz., “not blush unseen.”
+Lady Pollacke raised her eyebrows and nodded vigorously; and then to my joy Mr. Crimble and a venerable old lady with silver curls clustering out of her bonnet were shown into the room.
+
+===Chinese===
+
+女仆奉命在一张大兽皮中央——白色大理石壁炉台之下、一座镀铜座钟之下——为我安放一张樱桃色小凳。我便在那里落座。女主人给我一个精美的、鼓励的笑，把我独自留了几分钟。也许因为近旁一架绣花炉屏叫我想起芬恩小姐，我振作起来。“别做傻子。”我听见自己喃咕。在这份奢华的孤寂里，我唯一的盼望与心愿，就是得个机会向克林布尔先生传我的话。这不只是一次拜访，这是一场历险。我环顾这闪闪的房间；它也多少瞪了回来。
+现身的第一位宾客，不是别人，正是布拉斯小姐——她朗诵《女士的“愿意”》曾那样奇特地鼓舞过范妮。她端端正正、黑黑壮壮地坐着，宽大的膝头摆在身前，把我细细打量，仿佛*天塌下来*也吓不着她。波拉克夫人便细数把我们聚到一起的那张关系之网。可惜，布拉斯小姐既不认识安布罗斯·佩卢先生，也不认识我的教母，甚至不认识教母的姐姐奥古斯塔·芬恩。说实话，我在她的认亲簿上似乎全无立足之地，直到她问起：突然死在百慕大旅次中的，是否正是奥古斯塔·芬恩的表亲尤利乌斯·芬恩医生。显然正是。我们的兴致顿时高涨；波拉克夫人又补上一句：奥古斯塔也是“那样一下就去了的”，芬恩家是个劫数难逃的家族——大家愈发兴致勃勃。
+可光陪着笑算不得同乐；于是我斗胆进言：就教母最近一信来看，她老人家至少康健如常；我又添上一句——兴许比事实许可的欢快了些——说我家看来也在劫难逃，因为据我所知，我自己便是家里最后一个活着的了。
+这话一出，一阵羞愧葛地涌上我心头：历尽种种忧患，我竟一次也不曾想起继外祖父的种种恩情；他，说不定也已故去。我神游物外，只听得布拉斯小姐对波拉克夫人低声附语的末三个字：“白白无人见。”
+波拉克夫人扬眉，用力点头；随后，令我大喜，克林布尔先生同一位可敬的老太太——银色鬈发一簇簇从帽下探出——被引进屋来。
+
+===Original===
+
+He looked pale and absent as he bent himself down to take my hand. It was almost as if in secret collusion we had breathed the word Fanny together. Mrs. Crimble was supplied with a teacup, and her front teeth were soon unusually busy with a slice of thin bread and butter. Eating or drinking, her intense old eyes dwelt distantly but assiduously on my small shape; and she at last entered into a long story of how, as a girl, she had been taken to a circus﻿—a circus: and there had seen.﻿ ﻿… But *what* she had seen Mr. Crimble refused to let her divulge. He jerked forward so hastily that his fragment of toasted scone rolled off his plate into the wild beast’s skin, and while, with some little difficulty, he was retrieving it, he assured us that his mother’s memory was little short of miraculous, and particularly in relation to the past.
+“I have noticed,” he remarked, in what I thought a rather hollow voice, “that the more advanced in years we﻿—er﻿—happily become, the more closely we return to childhood.”
+“Senile.﻿ ﻿…” I began timidly, remembering Dr. Phelps’s phrase.
+But Mr. Crimble hastened on. “Why, mother,” he appealed to her, with an indulgent laugh, “I suppose to you I am still nothing but a small boy about that height?” He stretched out a ringless left hand about twenty-four inches above the rose-patterned carpet.
+The old lady was not to be so easily smoothed over. “You interrupted me, Harold,” she retorted, with some little show of indignation, “in what I was telling Lady Pollacke. Even a child of that size would have been a perfect monstrosity.”
+A lightning grimace swept over Miss Bullace’s square features.
+“Ah, ah, ah!” laughed Mr. Crimble, “I am rebuked, I am in the corner! Another scone, Lady Pollacke?” Mrs. Crimble was a beautiful old lady; but it was with a rather unfriendly and feline eye that she continued to regard me; and I wondered earnestly if Fanny had ever noticed this characteristic.
+“The fact of the matter is,” said Lady Pollacke, with conviction, “our memories *rust* for want of exercise. Where, physically speaking, would you be, Mr. Crimble, if you hadn’t the parish to tramp over? Precisely the same with the mind. Every day I make a personal effort to commit some salient fact to memory﻿—such a fact, for a *trivial* example, as the date of the Norman Conquest. The consequence is, my husband tells me, I am a veritable encyclopaedia.
+
+===Chinese===
+
+他俯身来攋我的手时，面色苍白，神思恍惚。我们俩简直像串通好了似的，都暗暗呼出“范妮”二字。克林布尔太太得了茶杯，前牙立刻对一片薄薄的黄油面包忙碌得异乎寻常。或吃或饮，她那双灼灼的老眼远远却孜孜地驻在我这小小的身形上；她终于开始一段长长的往事：说她做姑娘时，如何被人带去一家马戏团——马戏团：在那里见过……可她见过*什么*，克林布尔先生说什么也不许她泄露。他猛地前倾，烤饼的碎片滚下盘子、跌进兽皮；他略费了点手脚把它拾回来，一边向我们保证，他母亲的记性几近神迹，尤其在旧事上。
+“我注意到，”他用一种我认为相当空洞的嗓音说，“我们年事愈——呃——欣然愈高，便愈切近地回到童年。”
+“老年性……”我想起菲尔普斯医生的用词，怯怯开口。
+可克林布尔先生赶紧接了下去。“哎呀，妈妈，”他带着纵容的笑向她呼告，“在您眼里，我如今不还是个才这么高的小男孩？”他把一只不戴戒指的左手，伸在玫瑰纹地毯上方约二十四英寸处。
+老太太可没那么好安抚。“你打断了我，哈罗德，”她带着几分怒意反驳，“打断了我正告诉波拉克夫人的话。就算那么高的小孩，也已是十足的怪物了。”
+一道闪电般的怪相掠过布拉斯小姐方方正正的五官。
+“啊，啊，啊！”克林布尔先生笑道，“我挨训了，我罚站墙角啦！再来一块烤饼，波拉克夫人？”克林布尔太太是位美丽的老太太；可她继续望我的那眼神，颇不友善，猫似的；我诚心诚意地纳闷，范妮可曾留意过她这特点。
+“问题的实质，”波拉克夫人斩钉截铁地说，“在于我们的记性缺了操练便会*生锈*。试问克林布尔先生，倘若没有教区供您奔走，您的腿脚会在哪里？心智一理。每天我都亲自下功夫，把某一显著事实记牢——举一个*微不足道*的例子，比如诺曼征服的年份。其结果便是——我丈夫说的——我是一部活百科全书。
+
+===Original===
+
+My father took after me. Alexander the Great, I have read somewhere, could address by name﻿—though one may assume *not* Christian name﻿—every soldier in his army. Thomas Babington Macaulay, a great genius, poor man, knew by heart every book he had ever read. A veritable *mine* of memory. On the other hand, I once had a parlourmaid, Sarah Jakes, who couldn’t remember even the simplest of her duties, and if it hadn’t been for my constant supervision would have given us port with the soup.”
+“Perfectly, perfectly true,” assented Miss Bullace. “Now mine is a verbal memory. My mind is a positive magnet for *words*. Method, of course, is everything. I weld. Let us say that a line of a poem terminates with the word *bower*, and the next line commences with *she*, I commit these to memory as one word﻿—*Bowershee*﻿—and so master the sequence. My old friend, Lady Bovill Porter﻿—we were schoolfellows﻿—recommended this method. It was Edmund Kean’s, I fancy, or some other well-known actor’s. How else indeed, could a great actor *realize* what he was doing? Word-perfect, you see, he is free.”
+“Exactly, exactly,” sagely nodded Mr. Crimble, but with a countenance so colourless and sad that it called back to my remembrance the picture of a martyr﻿—of St. Sebastian, I think﻿—that used to hang up in my mother’s room.
+“And you?”﻿—I discovered Lady Pollacke was rather shrilly inquiring of me. “Is yours a verbal memory like Miss Bullace’s; or are you in my camp?”
+“Ah, there,” cried Mr. Crimble, tilting back his chair in sudden enthusiasm. “Miss M. positively puts me to shame. And poetry, Miss Bullace; even your wonderful repertory!”
+“You mean Miss M. *recites*?” inquired Miss Bullace, leaning forward over her lap. “But how entrancing! It is we, then, who are birds of a feather. And how I should adore to hear a fellow-enthusiast. Now, won’t you, Lady Pollacke, join your entreaties to mine? Just a *stanza* or two!”
+A chill crept through my bones. I had accepted Lady Pollacke’s invitation, thinking my mere presence would be entertainment enough, and because I knew it was important to see life, and immensely important to see Mr. Crimble. In actual fact it seemed I had hopped for a moment not *out* of my cage, but merely, as Fanny had said, into another compartment of it.
+“But Mr. Crimble and I were only talking,” I managed to utter.
+“Oh, now, but do! Delicious!”
+
+===Chinese===
+
+我父亲便随我。亚历山大大帝，我在哪儿读到过，能叫出军中每一名士兵的名字——虽说他叫的多半*不是*教名。托马斯·巴宾顿·麦考莱，一位大天才，可怜人，读过的每一本书都烂熟于心。一座名副其实的记忆*矿*。反过来说，我从前有个客厅女仆，萨拉·杰克斯，连最简单的职责都记不住；若非我时时督查，她怕要把波特酒配汤端上来。”
+“千真万确，千真万确。”布拉斯小姐附和。“我呢，是文字记忆。我的心智对*字词*简直是一块磁铁。方法，自然，是一切。我熔字。比方说，诗的一行收在‘凉亭’这个词，下一行起头是‘她’，我便把两者当作一个词记牢——‘凉亭她’——于是拿下了衔接。我的老友博维尔·波特夫人——我们同过学——推荐的这个法子。我想原是埃德蒙·基恩的，要不就是哪位名演员的。不然，一位大演员又怎能*体悟*自己在做什么？一字不差了，您瞧，他就自由了。”
+“正是，正是。”克林布尔先生贤明地点头，面色却惨白而悲戚，唤回我记忆中一幅殉道者画像——圣塞巴斯蒂安，我记得——从前挂在我母亲房里。
+“那么您呢？”——我发现波拉克夫人正相当刺耳地问我。“您的记性是布拉斯小姐那样的文字记性；还是与我同一阵营？”
+“啊，说这个，”克林布尔先生猛一热忱，把椅背往后一仰。“M小姐实在叫我汗颜。还有诗呢，布拉斯小姐；连您那了不起的保留剧目也比下去！”
+“您是说，M小姐会*朗诵*？”布拉斯小姐隔着膝头探身问。“多醉人！这么说，我们才是同气之鸟。听一位同道倾吐，我不知多渴慕。来吧，波拉克夫人，您不肯同我一起恳求她吗？只消一*节*，两节！”
+一阵寒意爬过我的骨头。我接受波拉克夫人的邀约时，满以为单凭我在场便尽够消遣，又因为我知道见识人世要紧，见克林布尔先生尤其要紧。而实际上，我这会儿似乎并未跳出笼子，只是照范妮的说法，跳进了笼子的另一格。
+“可克林布尔先生同我只是说说话呀。”我好容易吐出一句。
+“哦，来嘛，快诵一段！妙极了！
+
+===Original===
+
+pleaded a trio of voices.
+Their faces had suddenly become a little strained and unnatural. The threat of further persuasion lifted me almost automatically to my feet. With hunted eyes fixed at last on a small marble bust with stooping head and winged brow that stood on a narrow table under the window, I recited the first thing that sprang to remembrance﻿—an old poem my mother had taught me, “Tom o’ Bedlam.”
+
+> “The moon’s my constant mistress,
+
+And the lovely owl my marrow;
+
+The flaming drake,
+
+And the night-crow, make
+
+Me music to my sorrow.
+> I know more than Apollo;
+
+For oft when he lies sleeping,
+
+I behold the stars
+
+At mortal wars,
+
+And the rounded welkin weeping.
+> The moon embraces her shepherd,
+
+And the Queen of Love her warrior;
+
+While the first does horn
+
+The stars of the morn,
+
+And the next the heavenly farrier.﻿ ﻿…”
+
+===Chinese===
+
+三个嗓音齐声夬求。
+他们的脸霎时绷得有点紧张而不自然。再劝下去的威胁，几乎自动把我举到了脚上。被追猎的眼睛最后钉在窗下窄桌上一座小大理石胸像上——俯首、翼额——我便背了跳出记忆的头一样：母亲教过我的一首老诗，《疯子汤姆》。
+
+> “月亮是我恒定的情妇，
+> 可爱的猫头鹰是我的至交；
+> 飞龙的焰，
+> 夜鸦的啼，
+> 为我的哀愁奏乐操。
+> 我比阿波罗懂得更多；
+> 因他酣睡的时候，
+> 我常见群星
+> 恶战方酣，
+> 圆圆的天穹泪雨滂沱。
+> 月亮拥抱她的牧人，
+> 爱之女王拥抱她的勇士；
+> 前者给晨星
+> 装上了角，
+> 后者是天上的蹄铁师。……”
+
+===Original===
+
+Throughout these first three stanzas all went well. So rapt was my audience that I seemed to be breaking the silence of the seas beyond their furthest Hebrides. But at the first line of the fourth﻿—at “With a heart”﻿—my glance unfortunately wandered off from the unheeding face of the image and swam through the air, to be caught, as it were, like fly by spider, by Miss Bullace’s dark, fixed gaze, that lay on me from under her flat hat.
+“ ‘With a heart,’ ” I began; and failed. Some ghost within had risen in rebellion, sealed my tongue. It seemed to my irrational heart that I had﻿—how shall I say it?﻿—betrayed my “stars,” betrayed Fanny, that she and they and I could never be of the same far, quiet company again. So the “furious fancies” were never shared. The blood ran out of my cheek; I stuck fast; and shook my head.
+At which quite a little tempest of applause spent itself against the walls of Lady Pollacke’s drawing-room, an applause reinforced by that of a little round old gentleman, who, unnoticed, had entered the room by a farther door, and was now advancing to greet his guest. He was promptly presented to me on the beast-skin, and with the gentlest courtesy begged me to continue.
+“ ‘With a heart,’ now; ‘with a heart﻿ ﻿…’ ” he prompted me, “a most important organ, though less in use nowadays than when *I* was a boy.”
+But it was in vain. Even if he had asked me only to whisper the rest of the poem into his long, pink ear, for his sake alone, I could not have done so. Moreover, Mr. Crimble was still nodding his head at his mother in confirmation of his applause; and Miss Bullace was assuring me that mine was a poem entirely unknown to her, that, “with a few little *excisions*,” it should be instantly enshrined in her repertory﻿—“though perhaps a little bizarre!” and that if I made trial of Lady Bovill Porter’s *Bowershee* method, my memory would never again play me false.
+“The enunciation﻿—am I not right, Sir Walter?﻿—as distinct from the elocution﻿—was flawless. And really, quite remarkable vocal power!”
+Amidst these smiles and delights, and what with the brassy heat of the fire and the scent of the skin, I thought I should presently faint, and caught, as if at a straw, at the bust in the window.
+“How lovely!” I cried, with pointing finger.﻿ ﻿…
+At that, silence fell, but only for a moment.
+
+===Chinese===
+
+头三节一路顺遂。听众听得如此入神，我仿佛在打破他们最远的赫布里底之外、海上的寂静。可到第四节第一行——到“以一颗心”——我的目光不幸从石像那浑然不觉的脸上游开，在空气里泅着，随即像苍蝇落进蛛网，被布拉斯小姐从扁平帽下投来的、幽暗而定定的凝视逮个正着。
+“‘以一颗心，’”我起了头；便失败了。体内某个幽灵揭竿而起，封住了我的舌。在我那不讲道理的心听来，我已经——怎么说呢？——出卖了我的“星星”，出卖了范妮；她和它们和我，再不能同属那遥远而安静的一伙了。于是“狂乱的痴念”终未共享。血从我脸上褪尽；我卡在那里；摇了摇头。
+这一摇头，竟惹起一小场喝彩的风暴，扑打在波拉克夫人客厅的四壁上；喝彩声中又添了一位圆滚滚小个子老先生的——他悄然从远端一扇门进了屋，此刻正上前迎他的客人。他被当即介绍给兽皮上的我，并以最温柔的礼数，恳我继续。
+“‘以一颗心’，来；‘以一颗心……’”他给我提词，“顶要紧的一个器官，虽说如今用得比*我*做男孩那阵子少喽。”
+可徒劳。哪怕他只求我把余下的诗悄悄送进他那只粉红的长耳朵，单单为他，我也办不到。况且，克林布尔先生还在朝他母亲点头，以确证他的喝彩；布拉斯小姐则向我保证：这首诗她全然未知，“删削几处小小的*枝节*”，便当立即供奉进她的保留剧目——“虽说古怪了些！”——还说我若试一试博维尔·波特夫人的“凉亭她”法，记性便再也不会跟我捣乱。
+“吐字——沃尔特爵士，我说得可对？——有别于朗诵腔——无瑕可指。而且，嗓音的力量着实惊人！”
+置身这些笑靥与欢愉之间，加上炉火铜亮的热与兽皮的气味，我只觉快要晕倒，便像抓救命稻草似的，抓住了窗边那座胸像。
+“多可爱啊！”我伸着手指喊。……
+此语一出，寂静落下——但只一瞬。
+
+===Original===
+
+Lady Pollacke managed to follow the unexpected allusion, and led me off for a closer inspection. In the hushed course of our progress thither I caught out of the distance two quavering words uttered as if in expostulation, “apparent intelligence.” It was Mrs. Crimble addressing Sir Walter Pollacke.
+“Classical, you know,” Lady Pollacke was sonorously informing me, as we stood together before the marble head. “Charming pose, don’t you think? Though, as we see, only a fragment﻿—one of Sir Walter’s little hobbies.”
+I looked up at the serene, winged, sightless face, and a whisper sounded on and on in my mind in its mute presence, “I know more than Apollo; I know more than Apollo.” How strange that this mere deaf-and-dumbness should seem more real, more human even, than anything or anyone else in Lady Pollacke’s elegant drawing-room. But self-possession was creeping back. “Who,” I asked, “*is* he? And who sculped him?”
+“Scalped him?” cried Lady Pollacke, poring down on me in dismay.
+“Cut him out?”
+“Ah, my dear young lady,” said a quiet voice, “that I cannot tell you. It is the head of Hypnos, Sleep, you know, the son of Night and brother of Death. One wing, as you see, has been broken away in preparation for this more active age, and yet﻿ ﻿… only a replica, of course”; the voice trembled into richness, “but an exceedingly pleasant example. It gives me rare pleasure, rare pleasure,” he stood softly rocking, hands under coattails, eyes drinking me in, “to﻿—to have your companionship.”
+What pleasure his words gave *me*, I could not﻿—can never﻿—express. Then and there I was his slave forever.
+“Walter,” murmured Lady Pollacke, as if fondly, smiling down on the rotund old gentleman, “you are a positive peacock over your little toys; is he not, Mr. Crimble? Did you ever hear of a *woman* wasting her affections on the inanimate? Even a doll, I am told, is an infant in disguise.”
+But Mr. Crimble had approached us not to discuss infants or woman, but to tell Lady Pollacke that her carriage was awaiting me.
+“Then pity ’tis, ’tis true,” cried she, as if in Miss Bullace’s words. “But *please*, Miss M., it must be the briefest of adieus. There are so many of my friends who would enjoy your company﻿—and those delightful recitations. Walter, will you see that everything’s quite﻿—er﻿—convenient?”
+
+===Chinese===
+
+波拉克夫人总算跟上这记突如其来的指针，领我过去细看。一路屏息行去时，我远远听得两个颤巍巍的字，仿佛在抗辩：“表面聪明。”那是克林布尔太太在向沃尔特·波拉克爵士进言。
+“古典的，您知道。”我们并肩立在大理石头像前，波拉克夫人朗声教诲我。“姿态多迷人，您说是不是？虽说如我们所见，只是残件——沃尔特爵士的一项小小癖好。”
+我仰望那张安详、生翼、无目的的脸，在它无言的临在中，一句低语在我心里绵绵响起：“我比阿波罗懂得更多；我比阿波罗懂得更多。”怪哉：单是这一份聋哑，竟比波拉克夫人雅致客厅里的一切一切、一切人等，都更真实，甚至更有人味。可镇定正悄悄爬回来。“他，”我问，“*是*谁？又是谁雕塑的他？”
+“剥他头皮？”波拉克夫人俯身向我，惊慌失色。
+“雕他出来的？”
+“啊，亲爱的小姐，”一个安静的嗓音说，“这我可说不上。这是许普诺斯，睡神，您知道，夜之子，死之兄。一只翅膀，您瞧，已为这个更忙碌的时代折断了，然而……当然只是件复制品”；那嗓音颤入丰润，“却是件极惬意的样品。它给了我罕有的乐趣，罕有的乐趣，”他兀自轻轻摇着，双手拢在燕尾下，眼睛把我饮尽，“来——来——来得您的相伴。”
+他的话给了我*何等*快乐，我不能——永远不能——表达。当场，当场我便做了他终生的奴隶。
+“沃尔特，”波拉克夫人喃喃道，仿佛一片深情，含笑俯视这位圆滚滚的老先生，“你摆弄这些小玩具，活脱脱一只孔雀；是不是，克林布尔先生？你可曾听说哪个*女人*把情爱浪费在无生命物上？就连布娃娃，据说也是化了装的婴孩。”
+可克林布尔先生走近我们，不为讨论婴孩或女人，而是告诉波拉克夫人：她的马车正等着我。
+“那么可惜，可惜这是真的了。”她喊道，仿佛借用布拉斯小姐的词。“可是*拜托*，M小姐，道别务必从简。我有那么多朋友乐意与您作伴——还有那些叫人欢喜的朗诵。沃尔特，你来看看是不是一切都——呢——妥帖？”
+
+===Original===
+
+I am sure Lady Pollacke’s was a flawless savoir faire, yet, when I held out my hand in farewell, her cheek crimsoned, it seemed, from some other cause than stooping. The crucial moment had arrived. If one private word was to be mine with Mr. Crimble, it must be now or never. To my relief both gentlemen accompanied me out of the room, addressing their steps to mine. Urgency gave me initiative. I came to a standstill on the tesselated marble of the hall, and this time proffered my hand to Sir Walter. He stooped himself double over it; and I tried in vain to dismiss from remembrance a favourite reference of Pollie’s to the guinea-pig held up by its tail.
+I wonder now what Sir W. would have said of *me* in *his* autobiography: “And *there* stood a flaxen spelican in the midst of the hearthrug; blushing, poor tiny thing, over her little piece like some little bread-and-butter miss fresh from school.” Something to that effect? I wonder still more who taught him so lovable a skill in handling that spelican?
+“There; goodbye,” said he, “and the blessing, my dear young lady, of a fellow fanatic.”
+He turned about and ascended the staircase. Except for the parlourmaid who was awaiting me in the porch, Mr. Crimble and I were alone.
+
+===Chinese===
+
+我确信波拉克夫人的应对无懈可击；然而，当我伸手作别时，她的脸颊红了——看来，并非只为俯身之故。关键时刻到了。倘若我还配得一句同克林布尔先生的私语，此刻不拼，更待何时。令我宽慰的是，两位绅士都陪我出了客厅，步子随我的步子迈。急迫给了我主动。我在厅堂的拼花大理石上停住脚，这一回，把手伸给了沃尔特爵士。他对着它一躬到地；我竭力想从记忆里撵走波莉心爱的一句形容——被拎着尾巴提起来的豚鼠——却是徒劳。
+如今我不禁想，沃爵士在他*自己的*自传里会怎样写*我*：“于是炉毯中央立着一位亚麻色头发的小鹈鹕；念她那一小段，竟红着脸，可怜的小东西，活像刚出校门的黄毛丫头。”诸如此类？我更想问的是：是谁教会了他摆弄那只小鹈鹕的、这般可爱的巧劲？
+“好了；再会，”他说，“并致以一位同道痴人的祝福，亲爱的小姐。”
+他转身上了楼梯。除了门廊里候我的女仆，只剩克林布尔先生与我，单独在一起了。
 
 ### XX / 二十
 ===Original===
@@ -5647,135 +3709,6 @@ Once more I was cornered. So I steeled myself anew, and stumbled through the bri
 
 > 「我们如今讲过的每一种动物的历史都教导我们：我们仁慈的上帝，眷顾祂最卑微的造物的需要与快乐。我们看到，祂不仅赐给它们捕捉食物所需的灵性与器械，还赐给它们某种自卫的手段。我们从它们的历史得知：那慈惠的眼在浩瀚的水下观看，一如在地上；没有一种造物能违背祂的旨意而行，而不被祂的眼看见。」
 
-### XXIX / XXIX
-===Original===
-
-Out of a cab from a livery stable Mrs. Bowater and I alighted at our London terminus next morning, to find positively awaiting us beside the wooden platform a first-class railway carriage﻿—a palatial apartment. Swept and garnished, padded and varnished﻿—a miracle of wealth! At this very moment I seem to be looking up in awe at the orange-rimmed (I think it was orange) label stuck on the glass whose inscription I afterwards spelled out backwards from within: “Mrs. Bywater and Party.” As soon as we and our luggage were safely settled, an extremely polite and fatherly guard locked the door on us. At this Mrs. Bowater was a little troubled by the thought of how we should fare in the event of an accident. But he reassured her.
-“Never fear, ma’am: accidents are strictly forbidden on this line. Besides *which*,” he added, with a solemn, turtle-like stare, “if I turn the key on the young lady, none of them young a-ogling Don Jooans can force their way in. Strict orders, ma’am.”
-To make assurance doubly sure, Mrs. Bowater pulled down the blinds at every stopping-place. We admired the scenery. We read the warning against pickpockets, and I translated it out of the French. After examining the enormous hotels depicted in the advertisements, we agreed there was nothing like home comforts. Mrs. Bowater continued to lose and find in turn our tickets, her purse, her spectacle-case, her cambric pocket-handkerchief, not to mention a mysterious little screw of paper, containing lozenges I think. She scrutinized our luxury with grim determination. And we giggled like two schoolgirls as we peeped together through the crevices of the blinded windows at the rich, furry passengers who ever and again hurried along, casting angry glances at our shrouded windows.
-It being so early in the year﻿—but how mild and sweet a day﻿—there were few occupants of the coach at Axminster. As I had once made a (frequently broken) vow to do at once what scared me, I asked to be perched up on the box beside the lean, brick-faced driver. Thus giddily exalted above his three cantering roan horses, we bowled merrily along. With his whip he pointed out to me every “object of interest” as it went floating by﻿—church and inn, farm and mansion.
-“Them’s peewits,” he would bawl. “And that’s the selfsame cottage where lived the little old ’ooman what lived in a shoe.”
-
-===Chinese===
-
-第二天早晨，我和鲍沃特太太从出租马行的马车上下来，到了我们伦敦的终点站，竟发现木月台边正有一节头等车厢等着我们——一座宫殿般的房间。打扫一新，装点停当，垫得软软的，漆得亮亮的——财富的奇迹！此刻我仿佛还在敬畏仰望贴在车窗上那张镶橙边的（我记得是橙色）行李签，上面的字我后来在车里倒着拼了出来：「拜沃特太太及随行」。等我们和行李都安顿妥当，一位极其客气、父亲般的乘警把我们锁在了车厢里。对此，鲍沃特太太有点不安，想着万一出事我们可怎么办。他却让她放了心。
-「您只管放心，太太：这条线明令禁止出事故。再说了，」他补上一句，乌龟似的庄严凝视，「我把钥匙一拧，小姐就锁好了，那些眼睛滴溜溜乱瞟的年轻唐璜们，一个也挤不进来。上头严令，太太。」
-为双保险起见，每到一站，鲍沃特太太都把遮帘拉下。我们观赏风景。我们读了防扒手的告示，我还把它从法文翻译了出来。广告上画的那些大旅馆端详过后，我们一致认为，什么都比不上家里的舒适。鲍沃特太太则继续轮流弄丢又找回我们的车票、她的钱袋、眼镜盒、细麻纱手帕，更别提一卷神秘的小纸拧子，我想里头装的是润喉糖。她以铁一般的决心，检阅着我们的奢华。我们又像两个女学生似的吃吃笑着，一同从遮帘的缝里偷看那些毛皮裹身的有钱旅客，他们一趟趟匆匆走过，朝我们遮得严严的窗户投来愠怒的一瞥。
-时值年初——可那天多么和暖明媚——到了阿克斯明斯特，长途马车上没几个乘客。我既曾立过（又屡屡违反的）誓言，凡叫我害怕的事立刻去做，便请求坐上车夫座，待在那位精瘦、砖红脸的车夫旁边。就这样，高高在上、晕晕乎乎地越过他那三匹小跑的栗色马，我们一路轻快地滚向前去。他用马鞭给我指点每一处掠过的「名胜」——教堂与客栈，农庄与宅邱。
-「那是田凫。」他大着嗓门嚷。「那间就是那只鞋，鞋里住的小老太婆，住的就是那间老屋。」
-
-===Original===
-
-He stooped over me, reins in fist, with his seamed red face and fiery little eye, as if I were a small child home for the holidays. Evening sunlight on the hilltops and shadowy in the valleys. And presently the three stepping horses﻿—vapour jetting from their nostrils, their sides panting like bellows﻿—dragged the coach up a hill steeper than ever. “And that there,” said the driver, as we surmounted the crest﻿—and as if for emphasis he gave a prodigious tug at an iron bar beside him, “that there’s the Sea.”
-The Sea. Flat, bow-shaped, hazed, remote, and of a blue stilling my eyes as with a dream﻿—I verily believe the saltest tears I ever shed in my life smarted on my lids as the spirit in me fled away, to be alone with that far loveliness. A desire almost beyond endurance devoured me. “Yes,” cried hidden self to self, “I can never, never love him; but he shall take me away﻿—away﻿—away. Oh, how I have wasted my days, sick for home.”
-But small opportunity was given me for these sentimental reflections. Nearly at the foot of even another hill, and one so precipitous that during its rattling descent I had to cling like a spider to the driver’s strap, we came to a standstill; and in face of a gaping knot of strangers I was lifted down﻿—with a “There! Miss Nantuckety,” from the driver﻿—from my perch to the pavement.
-The lodgings Mrs. Monnerie had taken for us proved to be the sea rooms in a small, white, bow-windowed house on the front, commanding the fishing-boats, the harbour, and the stone Cobb. I tasted my lips, snuffed softly with my nose, stole a look over the Bay, and glanced at Mrs. Bowater. Was she, too, half-demented with this peculiar and ravishing experience? I began to shiver; but not with cold, with delight. Face creased up in a smile (the wind had stiffened the skin), cheeks tingling, and ravenously hungry, I watched the ceremonious civilities that were passing between landlady and landlady: Mrs. Bowater angular and spare; Mrs. Petrie round, dumpy, smooth, and a little bald. My friend Mrs. Monnerie was evidently a lady whose lightest word was Sesame. Every delicacy and luxury that Lyme out of its natural resources can have squandered on King George III was ours without the asking.
-Mrs. Bowater, it is true, at our sea-fish breakfast next morning, referred in the first place to the smell of drains; next to fleas; and last to greasy cooking.
-
-===Chinese===
-
-他一手攥缰绳，俯身向着我，那张刻满皱纹的红脸和火辣辣的小眼睛，仿佛我是放假回家的小孩子。傍晚的日光照着山顶，山谷里一片幽影。不多时，三匹踏着碎步的马——鼻孔喷着白汽，两肋像风箱般起伏——把马车拖上了一道前所未有的陡坡。「那儿，」车夫说，此时我们登上坡顶——他仿佛为了强调，猛拉了一把身边那根铁杆，「那儿就是海。」
-海。平坦的，弓形的，蒙着霭，遥远，蓝得使我的眼睛如入梦境——我确信，我此生洒下的最咸的泪水正在眼睑上刺痛，而我身内的魂灵已飞走，去独享那遥远的可爱。一阵几乎超出忍耐的渴望把我吞噬。「是的，」隐秘的自我向着自我呼喊，「我永远、永远不能爱他；可他要带我走——走——走。哦，我这些日子都虚耗了，害着怀乡的病。」
-可容我这番感伤的工夫少得很。又一座山，几乎是下到山脚时——那坡陡得下行途中我只能蜘蛛般扒住车夫的皮带——我们停了车；当着一小群张口结舌的生人的面，我被从高处抱了下来——车夫道一声「好嘞！楠塔基特小姐」——放到了人行道上。
-莫纳里太太替我们租下的寓所，原来是滨海小街上一座白墙凸窗小屋里的观海房间，渔船、海港和石头防波堤科布，尽收眼底。我舓了舓嘴唇，鼻子轻轻嗅了嗅，偷偷望了一眼海湾，又看鲍沃特太太。她是不是也被这奇特而销魂的经历弄得半疯了呢？我开始发抖；不为冷，为欢喜。脸上堆起笑纹（风把皮肤吹硬了），双颊发烫，肚子饿得发慌，我看着两位女房东之间客套的往还：鲍沃特太太，瘦棱棱一把骨头；皮特里太太，圆滚滚、矮墩墩、光溜溜，脑门还有点秃。我那位朋友莫纳里太太，显见得轻飘飘一句话也是开门咒。莱姆凭借天产在当年乔治三世国王身上挥霍过的每一样精美奢华，我们不问一句便全有了。
-诚然，第二天早晨吃海鱼早餐时，鲍沃特太太先提了阴沟的气味，再提跳蚤，末了提油腻的烹调。
-
-===Original===
-
-But who should have the privilege of calling the Kettle black unless the Pot? Moreover, we were “first-class” visitors, and *had* to complain of something. I say “we”; but since, in the first place, all the human houses that I have ever entered have been less sweet to the nose than mere country out-of-doors; since next (as I discovered when I was a child) there must be some ichor or acid in my body unpleasing to man’s parasites; and since, last, I cannot bear cooked animals; these little inconveniences, even if they had not existed solely in Mrs. Bowater’s fancy, would not have troubled me.
-The days melted away. We would sally out early, while yet many of Lyme’s kitchen chimneys were smokeless, and would return with the shadows of evening. How Mrs. Bowater managed to sustain so large a frame for so many hours together on a few hard biscuits and a bottle of cold tea, I cannot discover. Her mood, like our weather that April, was almost always “set fair,” and her temper never above a comfortable sixty degrees. We hired a goat-chaise, and with my flaxen hair down my back under a sunbonnet, I drove Reuben up and down the Esplanade﻿—both of us passable ten-year-olds to a careless observer. My cheeks and hands were scorched by the sun; Mrs. Bowater added more and more lilac and white to her outdoor attire; and Mrs. Petrie lent her a striped, and once handsome parasol with a stork’s head for handle, which had been left behind by a visitor﻿—otherwise unendeared.
-On warm mornings we would choose some secluded spot on the beach, or on the fragrant, green-turfed cliffs, or in the Uplyme meadows. Though I could never persuade Mrs. Bowater to join me, I sometimes dabbled in the sun in some ice-cold, shallow, seaweedy pool between the rocks. Then, while she read the newspaper, or crocheted, I also, over book or needle, indulged in endless reverie. For hours together, with eyes fixed on the glass-green, tumbling water, I would listen to its enormous, far, phantom bells and voices, happier than words can tell. And I would lie at full length, basking in the heat, for it was a hot May, almost wishing that the huge furnace of the sun would melt me away into a little bit of glass: and what colour would that have been, I wonder? If a small heart can fall in love with the whole world, that heart was mine.
-
-===Chinese===
-
-可罐子不说壶黑，还有谁配说呢？何况我们是「头等」游客，*总得*挑剔点什么。我说「我们」；可一来，我进过的所有人住的房子，闻起来都不及乡下单纯的户外来得清香；二来（这是我小时候发现的），我的身体里必有一种灵液或酸质，人身上的寄生虫不爱；三来，我受不了烧煮的动物。这些小小的不便，纵然不是全然出自鲍沃特太太的想象，也烦扰不着我。
-日子融融地过去了。我们早早出门，那时莱姆许多厨房的烟囱还没冒烟，到暮色四合才回。鲍沃特太太凭几块硬饼干和一瓶冷茶，怎么能把那么大一副身架撑上大半天，我至今不明白。她的心境，像我们四月里的天气，几乎总是「持续晴好」，脾气也从没高过舒舒服服的六十度。我们雇了一辆山羊车，我把亚麻色头发披在背后，戴一顶遮阳帽，赶着鲁本在滨海道上走来走去——在粗心的看客眼里，我们俩都算得上十岁的孩子。我的脸颊和手晒得发烫；鲍沃特太太出行的装束上添了越来越多的丁香紫和白色；皮特里太太借给她一把条纹的、当年想必体面过的阳伞，伞柄是个鹳头，是位客人落下的——此外再无可爱处。
-暖和的早晨，我们会挑海滩上某个僻静的角落，或芳草青青的崖顶，或厄普莱姆的草场。尽管从没能劝动鲍沃特太太同往，我有时也在阳光下，泡进岩石间某个冰凉、浅浅、长满海藻的水洼。那时她读报，或做钩针活，我也在书页或针线上，纵情于无休止的遐想。一连几个钟头，眼睛盯着玻璃绿、翻滚不息的海水，听它那浩大的、遥远的、幽灵般的钟声与人语，那份快乐，言语说不出。我会直挺挺躺倒，晒着热——那是个炎热的五月——几乎盼望太阳这座大熔炉把我熔成一小片玻璃：那又会是什么颜色的呢，我想知道？一颗小小的心若能爱上整个世界，那颗心就是我的。
-
-===Original===
-
-But the very intensity of this greed and delight﻿—and the tiniest shell or pebble on the beach seemed to be all but exploding with it﻿—was a severe test of my strength.
-One late twilight, I remember, as we idled homeward, the planet Venus floating like a luminous water-drop in the primrose of the western sky, we passed by a low white-walled house beneath trees. And from an open window came into the quiet the music of a fiddle. What secret decoy was in that air I cannot say. I stopped dead, looking about me as if for refuge, and drinking in the while the gliding, lamenting sounds.
-Curiously perturbed, I caught at Mrs. Bowater’s skirt. Sky and darkening headland seemed to be spinning around me﻿—melting out into a dream. “Oh, Mrs. Bowater,” I whispered, as if I were drowning, “it is strange for us to be here.”
-She dropped herself on the grass beside me, brushing with her dress the scent of wild thyme into the dewy air, and caught my hands in hers. Her long face close to mine, she gently shook me; “Now, now; now, now!” she called. “Come back, my pretty one. See! It’s me, me, Mrs. Bowater.﻿ ﻿… The love she’s been to me!”
-I smiled, groped with my hand, opened my eyes in the dimness to answer her. But a black cloud came over them; and the next thing I recall is waking to find myself being carried along in her arms, cold and half lifeless; and she actually breaking ever and again into a shambling run, as she searched my face in what seemed, even to my scarcely conscious brain, an extravagant anxiety.
----
-Four days afterwards﻿—and I completely restored﻿—we found on the breakfast table of our quiet sea-room an unusually bountiful post: a broad, impressive-looking letter and a newspaper for Mrs. Bowater, and a parcel, from Fanny, for me. Time and distance had divided me from the past more than I had supposed. The very sight of her handwriting gave me a qualm. “Fanny! Oh, my Heavens,” cried a voice in me, “what’s wrong now?”
-But removing the brown paper I found only a book, and it being near to my size as books go, I opened it with profound relief. My joy was premature. The book Fanny had sent me was by Bishop Jeremy Taylor, *Holy Living and Dying: With Prayers Containing the Whole Duty of a Christian*.
-
-===Chinese===
-
-可这份贪馋与欢悦的烈度——连海滩上最小的一枚贝壳或卵石都仿佛要被它胀破——对我的体力是严峻的考验。
-记得一天向晚的薄暮，我们闲散地往回走，金星像一滴发光的水珠，浮在西天淡黄的报春色里，我们经过树下一座低矮的白墙屋。一扇敞开的窗里，小提琴的乐声流进静谧。那曲调里有什么秘密的诱饵，我说不上。我霍地站住，四下张望，仿佛寻找躲避，一面却把这滑行的、哀诉的声音饮进来。心里古怪地慌乱，我抓住鲍沃特太太的裙子。天空和渐暗的岬角仿佛绕着我旋转——融化成一场梦。「哦，鲍沃特太太，」我低语，像要溺毙的人，「我们在这儿，多奇怪啊。」
-她在我身旁的草地上坐落下来，衣裳把百里香的香气拂进带露的空气，一把攥住我的手。她的长脸凑近我的脸，轻轻地摇我；「好了，好了；好了，好了！」她唤道。「回来吧，我漂亮的宝贝。看！是我，是我，鲍沃特太太。……她对我多亲！」
-我笑了，伸手摸索，在昏暗里睁开眼要应她。可一片黑云蒙上它们；接下来我记得的，是醒来发觉自己正被她抱在怀里走，浑身冰冷，半死不活；她还不时踉踉跄跄地小跑起来，一面端详我的脸，那份焦灼，连我那几乎失去知觉的脑子都觉出过了头。
----
-四天以后——我已完全复原——我们安静的观海房间的早餐桌上，来了格外丰盛的一班邮：给鲍沃特太太一封宽大、来头不小的信和一份报纸，给我一件包裹，范妮寄的。时间与距离把我同过去隔开，比我料想的更深。单看见她的笔迹，我就一阵心悸。「范妮！哦，老天爷，」我心里一个声音喊，「这回又出了什么事？」
-可揭开棕纸，里面只是一本书，而且就书而论同我的身量差不多，我深深松了口气，翻开它。我的欢喜来得太早。范妮寄给我的书，是杰里米·泰勒主教所著的《圣洁的生与死：附祈祷文，涵括基督徒的全部本分》。
-
-===Original===
-
-I read over and over this title with a creeping misgiving and dismay, and almost in the same instant, detected, lightly fastened between its flyleaves, and above its inscription﻿—“To Midgetina: In Memoriam”﻿—an inch or two of paper, pencilled over in Fanny’s minutest characters.
-A slow, furtive glance discovered Mrs. Bowater far too deeply absorbed to have noticed my small movements. She was sitting bolt upright, her forehead drawn crooked in an unusual frown. An open letter lay beside her plate. She was staring into, rather than at, her newspaper. With infinite stealth I slipped Fanny’s scrap of paper under the tablecloth, folded it small, and pushed it into my skirt pocket. “A present from Fanny,” I cried in a clear voice at last.
-But Mrs. Bowater, with drooping, pallid face, and gaze now fixed deep on a glass-case containing three stuffed, aquatic birds, had not heard me. I waited, watching her. She folded the newspaper and removed her spectacles. “On our return,” she began inconsequently, “the honourable Mrs. Monnerie has invited you to stay in her London house﻿—not for a week or two; for good. That’s all as it should be, I suppose, seeing that pay’s pay and mine is no other call on you.”
-The automatic voice ceased with a gasp. Her thoughts appeared to be astray. She pushed her knotted fingers up her cheeks almost to her eyes.
-“It’s said,” she added with long, straight mouth, “that that unfortunate young man, Mr. Crimble﻿—is ill.” She gave a glance at me without appearing to see me, and left the room.
-What was amiss? Oh, this world! I sat trembling in empty dread, listening to her heavy, muffled footfall in the room above. The newspaper, with a scrawling cross on its margin, lay beside Mrs. Monnerie’s large, rough-edged envelope. I could bear the suspense no longer. On hands and knees I craned soundlessly forward over the white tablecloth, across the rank dish of coagulating bacon fat, and stole one or two of the last few lines of grey-black print at the foot of the column: “The reverend gentleman leaves a widowed mother. He was an only son, and was in his twenty-ninth year.”
-“Leaves”; “was”﻿—the dingy letters blurred my sight. Footsteps were approaching. I huddled back to my carpet stool on the chair. Mrs. Petrie had come to clear away the breakfast things.
-
-===Chinese===
-
-我把书名一遍遍读着，一阵寒栗似的不安与惊惶爬上来，而几乎同时，我发现了夹在衬页之间、题辞——「赠小侏儒蒂娜：以为纪念」——上面的那一两寸纸片，密密麻麻是范妮最细小的铅笔字。
-我缓缓地、偷偷一瞥，鲍沃特太太正全神贯注，绝无留意我的小动作。她笔直坐着，额头拧出一道少见的皱，歪着。一封拆开的信搁在她盘子边。她不是在看报纸，是望进报纸里去。我以十二万分的轻巧，把范妮的纸片溜到桌布底下，折小，推进裙子口袋。「范妮送的礼物。」我终于清清亮亮喊了一声。
-可鲍沃特太太没有听见；她脸色发白发垂着，目光深深钉在一只玻璃柜上，柜里立着三只剥制的涉水鸟。我等着，望着她。她折起报纸，摘下眼镜。「等我们回去，」她没头没尾地开了腔，「那位尊贵的莫纳里太太已经邀请你住进她伦敦的宅子——不是一两个礼拜；是长住。我想这也顺理成章，毕竟工钱是工钱，我这份上再没有别的权利拦你。」
-那自动般的声音一口气断了。她的神思仿佛游走了。她把骨节累累的手指抵上脸颊，几乎抵到眼睛。
-「听说，」她补了一句，嘴抿得又长又直，「那个不幸的年轻人，克林布尔先生——病了。」她朝我瞥了一眼，却仿佛并没看见我，随即离开了房间。
-出了什么事？哦，这个世界！我坐在那里，空落落地恐惧着，发抖，听她在楼上房间里沉浊的脚步。那份报纸，边上画着潦草的一个叉，躺在莫纳里太太那只毛边的大信封旁边。我再受不住这份悬心了。我手脚并用地趴下，无声地朝前探过白桌布，越过那盘凝着腥气猪油的培根，偷看了栏末灰黑铅字的最后一两行：「这位牧师先生身后遗有寡母。他是独子，享年二十九岁。」
-「遗有」；「享年」——暗淡的铅字模糊了我的视线。脚步声近了。我缩回椅子上我的毛线凳。皮特里太太来收拾早餐了。
-
-===Original===
-
-Stonily I listened while she cheerfully informed me that the glass was still rising, that she didn’t recollect such weather not for the month for ten years or more. “You must be what I’ve heard called an ’alcyon, miss.” She nodded her congratulations at me, and squinnied at the untasted bacon.
-“I am going for a breath of air, Mrs. Petrie,” came Mrs. Bowater’s voice through the crack of the door. “Will you kindly be ready for your walk, miss, in half an hour?”
-Left once more to myself, I heard the “alarm” clock on the mantelpiece ticking as if every beat were being forced out of its works, and might be its last. An early fly or two﻿—my strange, familiar friends﻿—darted soundlessly beneath the ceiling. The sea was shimmering like an immense looking-glass. More pungent than I had ever remembered it, the refreshing smell of seaweed eddied in at the open window.
-With dry mouth and a heart that jerked my body with its beatings, I unfolded Fanny’s scrap of paper:﻿—
-
-> “**Wise M.**﻿—I have thrown the stone. And now I am fey for my own poor head. Could you﻿—and﻿—will you absolutely secretly send me any money you can spare? £15 if possible. I’m in a hole﻿—full fathom five﻿—but mean to get out of it. I ask *you*, rather than mother, because I remember you said once you were putting money by out of that young lady’s independence of yours. Notes would be best: if not, a Post Office Order to this address, *somehow*. I must trust to luck, and to your wonderful enterprise, if you would be truly a dear. It’s only until my next salary. If you can’t﻿—or won’t﻿—help me, damnation is over my head: but I bequeathe you a kiss all honey and roses none the less, and am, *pro tem.*, your desperate F.
-> “P.S.﻿—Be sure not to give M. this address: and in a week or two we shall all be laughing and weeping together over the prodigal daughter.”
-
-===Chinese===
-
-我木木地听她欢欢喜喜地告诉我，气压计还在升，这天气，十多年没在这个月见过这么好的。「小姐，您准是人家说的那种『太平鸟』。」她朝我点头道贺，又眯眼瞧了瞧没动过的培根。
-「我出去透口气，皮特里太太，」门缝里传来鲍沃特太太的声音。「请小姐半小时后准备好散步。」
-又只剩我一个，我听见壁炉台上那只「闹」钟滴答作响，仿佛每一响都是硬从机括里逼出来的，随时是最后一响。一两只早起的苍蝇——我古怪又熟悉的朋友——在天花板下无声地穿飞。海面微光闪烁，像一面巨镜。海藻的腥凉气味从敞开的窗子旋进来，比我记忆里任何时候都更辛烈提神。
-我口干舌燥，心跳一下一下撞得身子直晃，展开范妮的纸片：——
-
-> 「**聪明的M**——石头我已经扔出去了。如今我这颗可怜的脑袋，怕是命里要遭殃。你能不能——肯不肯，绝对秘密地，把你匀得出来的钱给我寄来？可能的话，15 镑。我陷进坑里了——五噚深——但我打算爬出来。我求*你*，不求母亲，因为我记得你说过，你正从那位小姐赏你的『自立金』里攒钱。现钞最好；不行就寄邮政汇票到这个地址，*想方设法*。你若真心疼我，就全托给运气，和你那份了不起的胆略了。只撑到我下回发薪。你若不能——或不肯——帮我，天谴就悬在我头顶：但我仍遗赠你一吻，满是蜜与玫瑰，且*暂时*是你绝望的范。
-> 「又及——切莫把这个地址告诉M：过一两个礼拜，咱们全要为这浪女又哭又笑，团圆一场。」
-
-===Original===
-
-Fanny, then, had not heard our morning news. I read her scribble again and again for the least inkling of it, my thoughts in disorder. That sprawling cross on the newspaper; this gibbering and dancing as of a skeleton before my eyes; and “the stone,” “the stone.” What did it mean? The word echoed on in my head as if it had been shouted in a vault. I was deadly frightened and sick, stood up as if to escape, and found only my own distorted face in Mrs. Petrie’s flower-and-butterfly-painted chimney glass.
-“You, you!” my eyes cried out on me. And a furious storm﻿—remorse, grief, horror-broke within. I knew the whole awful truth. Like a Shade in the bright light, Mr. Crimble stood there beyond the table, not looking at me, its face turned away. Unspeakable misery bowed my shoulders, chilled my skin.
-“But you said ‘ill,’ ” I whispered angrily up at last at Mrs. Bowater’s bonneted figure in the doorway. “I have looked where the cross is. He is dead!”
-She closed the door with both hands and seated herself on a chair beside it.
-“I’ve trapsed that Front, miss﻿—striving to pick up the ends. It doesn’t bear thinking of: that poor, misguided young man. It’s hid away.﻿ ﻿…”
-“What did he die of, Mrs. Bowater?” I demanded.
-She caught at the newspaper, folded it close, nodded, shook her head. “Four nights ago,” she said. And still, some one last shred of devotion﻿—not of fidelity, not of fear, for I longed to pour out my heart to her﻿—sealed my lips. *Holy Living and Dying*: *Holy Living and Dying*: I read over and over the faded gilt letters on the cover of Fanny’s gift, and she in her mockery, desperate, too. “Damnation”﻿—the word echoed on in my brain.
-But poor Mrs. Bowater was awaiting no confession from me. She had out-trapsed her strength. When next I looked round at her, the bonneted head lay back against the rose-garlanded wallpaper, the mouth ajar, the eyelids fluttering. It was my turn now﻿—to implore her to “come back”: and failing to do so, I managed at last to clamber up and tug at the bellpull.
-
-===Chinese===
-
-这么说，范妮还没听到我们早晨的消息。我一遍遍重读她的涂鸦，想找出半点端倪，心思乱作一团。报纸上那个张牙舞爪的叉；眼前这副咯咯笑着跳舞的骷髅；还有「石头」，「石头」。是什么意思？这个字在我脑子里回响，仿佛在地窖里被人吼出来。我怕得要命，直想呕，站起身仿佛要逃，却只在皮特里太太那面绘满花蝶的壁炉镜里，照见自己扭曲的脸。
-「你，是你！」我的眼睛声讨着我。于是一场狂烈的暴风雨——悔恨、悲恸、惊骇——在心里炸开。我知道了全部可怕的真相。像亮光里的一个影子，克林布尔先生站在桌子那头，不看我，脸转向别处。说不出的凄楚压弯我的肩，凉透我的皮肤。
-「可您说的是『病了』，」我终于朝门口那系帽的鲍沃特太太身影，忿忿地低声说。「我看过画叉的地方了。他死了！」
-她双手关上门，在门边一张椅子上坐下。
-「滨海道我来回跑遍了，小姐——想把头绪理出来。想不得：那个可怜的、走岔了路的年轻人。瞒着呢。……」
-「他是什么病死的，鲍沃特太太？」我追问。
-她一把抓过报纸，折拢，点头，又摇头。「四天前的夜里。」她说。
-而我仍有最后一线忠爱——不是守信，也不是畏怯，因为我多想对她倾吐衷肠——封着我的嘴唇。《圣洁的生与死》：《圣洁的生与死》：我把范妮礼物封面上褪色的烫金字读了又读，而她，戏谑里也一样绝望。「天谴」——这个词在我脑子里回响不绝。
-可可怜的鲍沃特太太并不等着我招认什么。她的力气已在奔走里耗尽了。待我再回头看她，那系帽的头已仰靠在玫瑰环饰的糊墙纸上，嘴微张，眼皮直颤。这回轮到我——求她「回来」了：而她回不来，我末了只好挣扎爬起，去拉那召唤铃。
-
 ### XXV / 二十五
 ===Original===
 
@@ -6511,6 +4444,144 @@ Indeed the “high tea” Mrs. Bowater presided over that afternoon, sitting ab
 这一大段工夫，我竟把鲍沃特太太忘得一干二净。末了我们立在她那铺着油布的过道里，像伊甸园里的亚当和夏娃。她头上顶着最旧的一顶帽子，正要动身去警察局。鲍沃特太太非但没有表示感激——为着她替我悬着的心总算落了地——反而朝我们甩过来最黑的一瞥。我把同她修好的差事丢给安农先生，自己跑去换衣裳。等我再从卧室出来，他正进门，裹一件对他大了好几号的、旧而曳地的航海呢大衣；我吃惊地发现，他同我的女房东已成了顶好的朋友。我惊叹了。安农先生这桩小小的功业，叫我*喜欢*他——猛然间——我相信，十倍于他本会满足于我*爱*他的程度。
 那天下午鲍沃特太太主持的那顿「浓茶」——她端坐在杯碟之上，活像一位牧师——确是我一生最快活的记忆之一。然而——她曾离席片刻，去厨房取东西；趁安农先生同我在一阵自觉的静默里独坐，我瞥见她回来时在门口停住——戴帽的头几乎碰到门楣——朝我们张望，一脸诙谐、慈祥而傻气的表情，像大人俯身窥看孩子的玩偶屋。一见她，一阵那样凶的憎恨与幻灭的旋风扫过我，以致好一阵子我不敢抬眼看安农先生。一切的情爱与感激都逃光了。M 小姐又成了一个以实玛利！
 
+## Lyme Regis / 莱姆里杰斯
+===Original===
+
+
+
+===Chinese===
+
+（莱姆里杰斯）
+
+### XXIX / XXIX
+===Original===
+
+Out of a cab from a livery stable Mrs. Bowater and I alighted at our London terminus next morning, to find positively awaiting us beside the wooden platform a first-class railway carriage﻿—a palatial apartment. Swept and garnished, padded and varnished﻿—a miracle of wealth! At this very moment I seem to be looking up in awe at the orange-rimmed (I think it was orange) label stuck on the glass whose inscription I afterwards spelled out backwards from within: “Mrs. Bywater and Party.” As soon as we and our luggage were safely settled, an extremely polite and fatherly guard locked the door on us. At this Mrs. Bowater was a little troubled by the thought of how we should fare in the event of an accident. But he reassured her.
+“Never fear, ma’am: accidents are strictly forbidden on this line. Besides *which*,” he added, with a solemn, turtle-like stare, “if I turn the key on the young lady, none of them young a-ogling Don Jooans can force their way in. Strict orders, ma’am.”
+To make assurance doubly sure, Mrs. Bowater pulled down the blinds at every stopping-place. We admired the scenery. We read the warning against pickpockets, and I translated it out of the French. After examining the enormous hotels depicted in the advertisements, we agreed there was nothing like home comforts. Mrs. Bowater continued to lose and find in turn our tickets, her purse, her spectacle-case, her cambric pocket-handkerchief, not to mention a mysterious little screw of paper, containing lozenges I think. She scrutinized our luxury with grim determination. And we giggled like two schoolgirls as we peeped together through the crevices of the blinded windows at the rich, furry passengers who ever and again hurried along, casting angry glances at our shrouded windows.
+It being so early in the year﻿—but how mild and sweet a day﻿—there were few occupants of the coach at Axminster. As I had once made a (frequently broken) vow to do at once what scared me, I asked to be perched up on the box beside the lean, brick-faced driver. Thus giddily exalted above his three cantering roan horses, we bowled merrily along. With his whip he pointed out to me every “object of interest” as it went floating by﻿—church and inn, farm and mansion.
+“Them’s peewits,” he would bawl. “And that’s the selfsame cottage where lived the little old ’ooman what lived in a shoe.”
+
+===Chinese===
+
+第二天早晨，我和鲍沃特太太从出租马行的马车上下来，到了我们伦敦的终点站，竟发现木月台边正有一节头等车厢等着我们——一座宫殿般的房间。打扫一新，装点停当，垫得软软的，漆得亮亮的——财富的奇迹！此刻我仿佛还在敬畏仰望贴在车窗上那张镶橙边的（我记得是橙色）行李签，上面的字我后来在车里倒着拼了出来：「拜沃特太太及随行」。等我们和行李都安顿妥当，一位极其客气、父亲般的乘警把我们锁在了车厢里。对此，鲍沃特太太有点不安，想着万一出事我们可怎么办。他却让她放了心。
+「您只管放心，太太：这条线明令禁止出事故。再说了，」他补上一句，乌龟似的庄严凝视，「我把钥匙一拧，小姐就锁好了，那些眼睛滴溜溜乱瞟的年轻唐璜们，一个也挤不进来。上头严令，太太。」
+为双保险起见，每到一站，鲍沃特太太都把遮帘拉下。我们观赏风景。我们读了防扒手的告示，我还把它从法文翻译了出来。广告上画的那些大旅馆端详过后，我们一致认为，什么都比不上家里的舒适。鲍沃特太太则继续轮流弄丢又找回我们的车票、她的钱袋、眼镜盒、细麻纱手帕，更别提一卷神秘的小纸拧子，我想里头装的是润喉糖。她以铁一般的决心，检阅着我们的奢华。我们又像两个女学生似的吃吃笑着，一同从遮帘的缝里偷看那些毛皮裹身的有钱旅客，他们一趟趟匆匆走过，朝我们遮得严严的窗户投来愠怒的一瞥。
+时值年初——可那天多么和暖明媚——到了阿克斯明斯特，长途马车上没几个乘客。我既曾立过（又屡屡违反的）誓言，凡叫我害怕的事立刻去做，便请求坐上车夫座，待在那位精瘦、砖红脸的车夫旁边。就这样，高高在上、晕晕乎乎地越过他那三匹小跑的栗色马，我们一路轻快地滚向前去。他用马鞭给我指点每一处掠过的「名胜」——教堂与客栈，农庄与宅邱。
+「那是田凫。」他大着嗓门嚷。「那间就是那只鞋，鞋里住的小老太婆，住的就是那间老屋。」
+
+===Original===
+
+He stooped over me, reins in fist, with his seamed red face and fiery little eye, as if I were a small child home for the holidays. Evening sunlight on the hilltops and shadowy in the valleys. And presently the three stepping horses﻿—vapour jetting from their nostrils, their sides panting like bellows﻿—dragged the coach up a hill steeper than ever. “And that there,” said the driver, as we surmounted the crest﻿—and as if for emphasis he gave a prodigious tug at an iron bar beside him, “that there’s the Sea.”
+The Sea. Flat, bow-shaped, hazed, remote, and of a blue stilling my eyes as with a dream﻿—I verily believe the saltest tears I ever shed in my life smarted on my lids as the spirit in me fled away, to be alone with that far loveliness. A desire almost beyond endurance devoured me. “Yes,” cried hidden self to self, “I can never, never love him; but he shall take me away﻿—away﻿—away. Oh, how I have wasted my days, sick for home.”
+But small opportunity was given me for these sentimental reflections. Nearly at the foot of even another hill, and one so precipitous that during its rattling descent I had to cling like a spider to the driver’s strap, we came to a standstill; and in face of a gaping knot of strangers I was lifted down﻿—with a “There! Miss Nantuckety,” from the driver﻿—from my perch to the pavement.
+The lodgings Mrs. Monnerie had taken for us proved to be the sea rooms in a small, white, bow-windowed house on the front, commanding the fishing-boats, the harbour, and the stone Cobb. I tasted my lips, snuffed softly with my nose, stole a look over the Bay, and glanced at Mrs. Bowater. Was she, too, half-demented with this peculiar and ravishing experience? I began to shiver; but not with cold, with delight. Face creased up in a smile (the wind had stiffened the skin), cheeks tingling, and ravenously hungry, I watched the ceremonious civilities that were passing between landlady and landlady: Mrs. Bowater angular and spare; Mrs. Petrie round, dumpy, smooth, and a little bald. My friend Mrs. Monnerie was evidently a lady whose lightest word was Sesame. Every delicacy and luxury that Lyme out of its natural resources can have squandered on King George III was ours without the asking.
+Mrs. Bowater, it is true, at our sea-fish breakfast next morning, referred in the first place to the smell of drains; next to fleas; and last to greasy cooking.
+
+===Chinese===
+
+他一手攥缰绳，俯身向着我，那张刻满皱纹的红脸和火辣辣的小眼睛，仿佛我是放假回家的小孩子。傍晚的日光照着山顶，山谷里一片幽影。不多时，三匹踏着碎步的马——鼻孔喷着白汽，两肋像风箱般起伏——把马车拖上了一道前所未有的陡坡。「那儿，」车夫说，此时我们登上坡顶——他仿佛为了强调，猛拉了一把身边那根铁杆，「那儿就是海。」
+海。平坦的，弓形的，蒙着霭，遥远，蓝得使我的眼睛如入梦境——我确信，我此生洒下的最咸的泪水正在眼睑上刺痛，而我身内的魂灵已飞走，去独享那遥远的可爱。一阵几乎超出忍耐的渴望把我吞噬。「是的，」隐秘的自我向着自我呼喊，「我永远、永远不能爱他；可他要带我走——走——走。哦，我这些日子都虚耗了，害着怀乡的病。」
+可容我这番感伤的工夫少得很。又一座山，几乎是下到山脚时——那坡陡得下行途中我只能蜘蛛般扒住车夫的皮带——我们停了车；当着一小群张口结舌的生人的面，我被从高处抱了下来——车夫道一声「好嘞！楠塔基特小姐」——放到了人行道上。
+莫纳里太太替我们租下的寓所，原来是滨海小街上一座白墙凸窗小屋里的观海房间，渔船、海港和石头防波堤科布，尽收眼底。我舓了舓嘴唇，鼻子轻轻嗅了嗅，偷偷望了一眼海湾，又看鲍沃特太太。她是不是也被这奇特而销魂的经历弄得半疯了呢？我开始发抖；不为冷，为欢喜。脸上堆起笑纹（风把皮肤吹硬了），双颊发烫，肚子饿得发慌，我看着两位女房东之间客套的往还：鲍沃特太太，瘦棱棱一把骨头；皮特里太太，圆滚滚、矮墩墩、光溜溜，脑门还有点秃。我那位朋友莫纳里太太，显见得轻飘飘一句话也是开门咒。莱姆凭借天产在当年乔治三世国王身上挥霍过的每一样精美奢华，我们不问一句便全有了。
+诚然，第二天早晨吃海鱼早餐时，鲍沃特太太先提了阴沟的气味，再提跳蚤，末了提油腻的烹调。
+
+===Original===
+
+But who should have the privilege of calling the Kettle black unless the Pot? Moreover, we were “first-class” visitors, and *had* to complain of something. I say “we”; but since, in the first place, all the human houses that I have ever entered have been less sweet to the nose than mere country out-of-doors; since next (as I discovered when I was a child) there must be some ichor or acid in my body unpleasing to man’s parasites; and since, last, I cannot bear cooked animals; these little inconveniences, even if they had not existed solely in Mrs. Bowater’s fancy, would not have troubled me.
+The days melted away. We would sally out early, while yet many of Lyme’s kitchen chimneys were smokeless, and would return with the shadows of evening. How Mrs. Bowater managed to sustain so large a frame for so many hours together on a few hard biscuits and a bottle of cold tea, I cannot discover. Her mood, like our weather that April, was almost always “set fair,” and her temper never above a comfortable sixty degrees. We hired a goat-chaise, and with my flaxen hair down my back under a sunbonnet, I drove Reuben up and down the Esplanade﻿—both of us passable ten-year-olds to a careless observer. My cheeks and hands were scorched by the sun; Mrs. Bowater added more and more lilac and white to her outdoor attire; and Mrs. Petrie lent her a striped, and once handsome parasol with a stork’s head for handle, which had been left behind by a visitor﻿—otherwise unendeared.
+On warm mornings we would choose some secluded spot on the beach, or on the fragrant, green-turfed cliffs, or in the Uplyme meadows. Though I could never persuade Mrs. Bowater to join me, I sometimes dabbled in the sun in some ice-cold, shallow, seaweedy pool between the rocks. Then, while she read the newspaper, or crocheted, I also, over book or needle, indulged in endless reverie. For hours together, with eyes fixed on the glass-green, tumbling water, I would listen to its enormous, far, phantom bells and voices, happier than words can tell. And I would lie at full length, basking in the heat, for it was a hot May, almost wishing that the huge furnace of the sun would melt me away into a little bit of glass: and what colour would that have been, I wonder? If a small heart can fall in love with the whole world, that heart was mine.
+
+===Chinese===
+
+可罐子不说壶黑，还有谁配说呢？何况我们是「头等」游客，*总得*挑剔点什么。我说「我们」；可一来，我进过的所有人住的房子，闻起来都不及乡下单纯的户外来得清香；二来（这是我小时候发现的），我的身体里必有一种灵液或酸质，人身上的寄生虫不爱；三来，我受不了烧煮的动物。这些小小的不便，纵然不是全然出自鲍沃特太太的想象，也烦扰不着我。
+日子融融地过去了。我们早早出门，那时莱姆许多厨房的烟囱还没冒烟，到暮色四合才回。鲍沃特太太凭几块硬饼干和一瓶冷茶，怎么能把那么大一副身架撑上大半天，我至今不明白。她的心境，像我们四月里的天气，几乎总是「持续晴好」，脾气也从没高过舒舒服服的六十度。我们雇了一辆山羊车，我把亚麻色头发披在背后，戴一顶遮阳帽，赶着鲁本在滨海道上走来走去——在粗心的看客眼里，我们俩都算得上十岁的孩子。我的脸颊和手晒得发烫；鲍沃特太太出行的装束上添了越来越多的丁香紫和白色；皮特里太太借给她一把条纹的、当年想必体面过的阳伞，伞柄是个鹳头，是位客人落下的——此外再无可爱处。
+暖和的早晨，我们会挑海滩上某个僻静的角落，或芳草青青的崖顶，或厄普莱姆的草场。尽管从没能劝动鲍沃特太太同往，我有时也在阳光下，泡进岩石间某个冰凉、浅浅、长满海藻的水洼。那时她读报，或做钩针活，我也在书页或针线上，纵情于无休止的遐想。一连几个钟头，眼睛盯着玻璃绿、翻滚不息的海水，听它那浩大的、遥远的、幽灵般的钟声与人语，那份快乐，言语说不出。我会直挺挺躺倒，晒着热——那是个炎热的五月——几乎盼望太阳这座大熔炉把我熔成一小片玻璃：那又会是什么颜色的呢，我想知道？一颗小小的心若能爱上整个世界，那颗心就是我的。
+
+===Original===
+
+But the very intensity of this greed and delight﻿—and the tiniest shell or pebble on the beach seemed to be all but exploding with it﻿—was a severe test of my strength.
+One late twilight, I remember, as we idled homeward, the planet Venus floating like a luminous water-drop in the primrose of the western sky, we passed by a low white-walled house beneath trees. And from an open window came into the quiet the music of a fiddle. What secret decoy was in that air I cannot say. I stopped dead, looking about me as if for refuge, and drinking in the while the gliding, lamenting sounds.
+Curiously perturbed, I caught at Mrs. Bowater’s skirt. Sky and darkening headland seemed to be spinning around me﻿—melting out into a dream. “Oh, Mrs. Bowater,” I whispered, as if I were drowning, “it is strange for us to be here.”
+She dropped herself on the grass beside me, brushing with her dress the scent of wild thyme into the dewy air, and caught my hands in hers. Her long face close to mine, she gently shook me; “Now, now; now, now!” she called. “Come back, my pretty one. See! It’s me, me, Mrs. Bowater.﻿ ﻿… The love she’s been to me!”
+I smiled, groped with my hand, opened my eyes in the dimness to answer her. But a black cloud came over them; and the next thing I recall is waking to find myself being carried along in her arms, cold and half lifeless; and she actually breaking ever and again into a shambling run, as she searched my face in what seemed, even to my scarcely conscious brain, an extravagant anxiety.
+---
+Four days afterwards﻿—and I completely restored﻿—we found on the breakfast table of our quiet sea-room an unusually bountiful post: a broad, impressive-looking letter and a newspaper for Mrs. Bowater, and a parcel, from Fanny, for me. Time and distance had divided me from the past more than I had supposed. The very sight of her handwriting gave me a qualm. “Fanny! Oh, my Heavens,” cried a voice in me, “what’s wrong now?”
+But removing the brown paper I found only a book, and it being near to my size as books go, I opened it with profound relief. My joy was premature. The book Fanny had sent me was by Bishop Jeremy Taylor, *Holy Living and Dying: With Prayers Containing the Whole Duty of a Christian*.
+
+===Chinese===
+
+可这份贪馋与欢悦的烈度——连海滩上最小的一枚贝壳或卵石都仿佛要被它胀破——对我的体力是严峻的考验。
+记得一天向晚的薄暮，我们闲散地往回走，金星像一滴发光的水珠，浮在西天淡黄的报春色里，我们经过树下一座低矮的白墙屋。一扇敞开的窗里，小提琴的乐声流进静谧。那曲调里有什么秘密的诱饵，我说不上。我霍地站住，四下张望，仿佛寻找躲避，一面却把这滑行的、哀诉的声音饮进来。心里古怪地慌乱，我抓住鲍沃特太太的裙子。天空和渐暗的岬角仿佛绕着我旋转——融化成一场梦。「哦，鲍沃特太太，」我低语，像要溺毙的人，「我们在这儿，多奇怪啊。」
+她在我身旁的草地上坐落下来，衣裳把百里香的香气拂进带露的空气，一把攥住我的手。她的长脸凑近我的脸，轻轻地摇我；「好了，好了；好了，好了！」她唤道。「回来吧，我漂亮的宝贝。看！是我，是我，鲍沃特太太。……她对我多亲！」
+我笑了，伸手摸索，在昏暗里睁开眼要应她。可一片黑云蒙上它们；接下来我记得的，是醒来发觉自己正被她抱在怀里走，浑身冰冷，半死不活；她还不时踉踉跄跄地小跑起来，一面端详我的脸，那份焦灼，连我那几乎失去知觉的脑子都觉出过了头。
+---
+四天以后——我已完全复原——我们安静的观海房间的早餐桌上，来了格外丰盛的一班邮：给鲍沃特太太一封宽大、来头不小的信和一份报纸，给我一件包裹，范妮寄的。时间与距离把我同过去隔开，比我料想的更深。单看见她的笔迹，我就一阵心悸。「范妮！哦，老天爷，」我心里一个声音喊，「这回又出了什么事？」
+可揭开棕纸，里面只是一本书，而且就书而论同我的身量差不多，我深深松了口气，翻开它。我的欢喜来得太早。范妮寄给我的书，是杰里米·泰勒主教所著的《圣洁的生与死：附祈祷文，涵括基督徒的全部本分》。
+
+===Original===
+
+I read over and over this title with a creeping misgiving and dismay, and almost in the same instant, detected, lightly fastened between its flyleaves, and above its inscription﻿—“To Midgetina: In Memoriam”﻿—an inch or two of paper, pencilled over in Fanny’s minutest characters.
+A slow, furtive glance discovered Mrs. Bowater far too deeply absorbed to have noticed my small movements. She was sitting bolt upright, her forehead drawn crooked in an unusual frown. An open letter lay beside her plate. She was staring into, rather than at, her newspaper. With infinite stealth I slipped Fanny’s scrap of paper under the tablecloth, folded it small, and pushed it into my skirt pocket. “A present from Fanny,” I cried in a clear voice at last.
+But Mrs. Bowater, with drooping, pallid face, and gaze now fixed deep on a glass-case containing three stuffed, aquatic birds, had not heard me. I waited, watching her. She folded the newspaper and removed her spectacles. “On our return,” she began inconsequently, “the honourable Mrs. Monnerie has invited you to stay in her London house﻿—not for a week or two; for good. That’s all as it should be, I suppose, seeing that pay’s pay and mine is no other call on you.”
+The automatic voice ceased with a gasp. Her thoughts appeared to be astray. She pushed her knotted fingers up her cheeks almost to her eyes.
+“It’s said,” she added with long, straight mouth, “that that unfortunate young man, Mr. Crimble﻿—is ill.” She gave a glance at me without appearing to see me, and left the room.
+What was amiss? Oh, this world! I sat trembling in empty dread, listening to her heavy, muffled footfall in the room above. The newspaper, with a scrawling cross on its margin, lay beside Mrs. Monnerie’s large, rough-edged envelope. I could bear the suspense no longer. On hands and knees I craned soundlessly forward over the white tablecloth, across the rank dish of coagulating bacon fat, and stole one or two of the last few lines of grey-black print at the foot of the column: “The reverend gentleman leaves a widowed mother. He was an only son, and was in his twenty-ninth year.”
+“Leaves”; “was”﻿—the dingy letters blurred my sight. Footsteps were approaching. I huddled back to my carpet stool on the chair. Mrs. Petrie had come to clear away the breakfast things.
+
+===Chinese===
+
+我把书名一遍遍读着，一阵寒栗似的不安与惊惶爬上来，而几乎同时，我发现了夹在衬页之间、题辞——「赠小侏儒蒂娜：以为纪念」——上面的那一两寸纸片，密密麻麻是范妮最细小的铅笔字。
+我缓缓地、偷偷一瞥，鲍沃特太太正全神贯注，绝无留意我的小动作。她笔直坐着，额头拧出一道少见的皱，歪着。一封拆开的信搁在她盘子边。她不是在看报纸，是望进报纸里去。我以十二万分的轻巧，把范妮的纸片溜到桌布底下，折小，推进裙子口袋。「范妮送的礼物。」我终于清清亮亮喊了一声。
+可鲍沃特太太没有听见；她脸色发白发垂着，目光深深钉在一只玻璃柜上，柜里立着三只剥制的涉水鸟。我等着，望着她。她折起报纸，摘下眼镜。「等我们回去，」她没头没尾地开了腔，「那位尊贵的莫纳里太太已经邀请你住进她伦敦的宅子——不是一两个礼拜；是长住。我想这也顺理成章，毕竟工钱是工钱，我这份上再没有别的权利拦你。」
+那自动般的声音一口气断了。她的神思仿佛游走了。她把骨节累累的手指抵上脸颊，几乎抵到眼睛。
+「听说，」她补了一句，嘴抿得又长又直，「那个不幸的年轻人，克林布尔先生——病了。」她朝我瞥了一眼，却仿佛并没看见我，随即离开了房间。
+出了什么事？哦，这个世界！我坐在那里，空落落地恐惧着，发抖，听她在楼上房间里沉浊的脚步。那份报纸，边上画着潦草的一个叉，躺在莫纳里太太那只毛边的大信封旁边。我再受不住这份悬心了。我手脚并用地趴下，无声地朝前探过白桌布，越过那盘凝着腥气猪油的培根，偷看了栏末灰黑铅字的最后一两行：「这位牧师先生身后遗有寡母。他是独子，享年二十九岁。」
+「遗有」；「享年」——暗淡的铅字模糊了我的视线。脚步声近了。我缩回椅子上我的毛线凳。皮特里太太来收拾早餐了。
+
+===Original===
+
+Stonily I listened while she cheerfully informed me that the glass was still rising, that she didn’t recollect such weather not for the month for ten years or more. “You must be what I’ve heard called an ’alcyon, miss.” She nodded her congratulations at me, and squinnied at the untasted bacon.
+“I am going for a breath of air, Mrs. Petrie,” came Mrs. Bowater’s voice through the crack of the door. “Will you kindly be ready for your walk, miss, in half an hour?”
+Left once more to myself, I heard the “alarm” clock on the mantelpiece ticking as if every beat were being forced out of its works, and might be its last. An early fly or two﻿—my strange, familiar friends﻿—darted soundlessly beneath the ceiling. The sea was shimmering like an immense looking-glass. More pungent than I had ever remembered it, the refreshing smell of seaweed eddied in at the open window.
+With dry mouth and a heart that jerked my body with its beatings, I unfolded Fanny’s scrap of paper:﻿—
+
+> “**Wise M.**﻿—I have thrown the stone. And now I am fey for my own poor head. Could you﻿—and﻿—will you absolutely secretly send me any money you can spare? £15 if possible. I’m in a hole﻿—full fathom five﻿—but mean to get out of it. I ask *you*, rather than mother, because I remember you said once you were putting money by out of that young lady’s independence of yours. Notes would be best: if not, a Post Office Order to this address, *somehow*. I must trust to luck, and to your wonderful enterprise, if you would be truly a dear. It’s only until my next salary. If you can’t﻿—or won’t﻿—help me, damnation is over my head: but I bequeathe you a kiss all honey and roses none the less, and am, *pro tem.*, your desperate F.
+> “P.S.﻿—Be sure not to give M. this address: and in a week or two we shall all be laughing and weeping together over the prodigal daughter.”
+
+===Chinese===
+
+我木木地听她欢欢喜喜地告诉我，气压计还在升，这天气，十多年没在这个月见过这么好的。「小姐，您准是人家说的那种『太平鸟』。」她朝我点头道贺，又眯眼瞧了瞧没动过的培根。
+「我出去透口气，皮特里太太，」门缝里传来鲍沃特太太的声音。「请小姐半小时后准备好散步。」
+又只剩我一个，我听见壁炉台上那只「闹」钟滴答作响，仿佛每一响都是硬从机括里逼出来的，随时是最后一响。一两只早起的苍蝇——我古怪又熟悉的朋友——在天花板下无声地穿飞。海面微光闪烁，像一面巨镜。海藻的腥凉气味从敞开的窗子旋进来，比我记忆里任何时候都更辛烈提神。
+我口干舌燥，心跳一下一下撞得身子直晃，展开范妮的纸片：——
+
+> 「**聪明的M**——石头我已经扔出去了。如今我这颗可怜的脑袋，怕是命里要遭殃。你能不能——肯不肯，绝对秘密地，把你匀得出来的钱给我寄来？可能的话，15 镑。我陷进坑里了——五噚深——但我打算爬出来。我求*你*，不求母亲，因为我记得你说过，你正从那位小姐赏你的『自立金』里攒钱。现钞最好；不行就寄邮政汇票到这个地址，*想方设法*。你若真心疼我，就全托给运气，和你那份了不起的胆略了。只撑到我下回发薪。你若不能——或不肯——帮我，天谴就悬在我头顶：但我仍遗赠你一吻，满是蜜与玫瑰，且*暂时*是你绝望的范。
+> 「又及——切莫把这个地址告诉M：过一两个礼拜，咱们全要为这浪女又哭又笑，团圆一场。」
+
+===Original===
+
+Fanny, then, had not heard our morning news. I read her scribble again and again for the least inkling of it, my thoughts in disorder. That sprawling cross on the newspaper; this gibbering and dancing as of a skeleton before my eyes; and “the stone,” “the stone.” What did it mean? The word echoed on in my head as if it had been shouted in a vault. I was deadly frightened and sick, stood up as if to escape, and found only my own distorted face in Mrs. Petrie’s flower-and-butterfly-painted chimney glass.
+“You, you!” my eyes cried out on me. And a furious storm﻿—remorse, grief, horror-broke within. I knew the whole awful truth. Like a Shade in the bright light, Mr. Crimble stood there beyond the table, not looking at me, its face turned away. Unspeakable misery bowed my shoulders, chilled my skin.
+“But you said ‘ill,’ ” I whispered angrily up at last at Mrs. Bowater’s bonneted figure in the doorway. “I have looked where the cross is. He is dead!”
+She closed the door with both hands and seated herself on a chair beside it.
+“I’ve trapsed that Front, miss﻿—striving to pick up the ends. It doesn’t bear thinking of: that poor, misguided young man. It’s hid away.﻿ ﻿…”
+“What did he die of, Mrs. Bowater?” I demanded.
+She caught at the newspaper, folded it close, nodded, shook her head. “Four nights ago,” she said. And still, some one last shred of devotion﻿—not of fidelity, not of fear, for I longed to pour out my heart to her﻿—sealed my lips. *Holy Living and Dying*: *Holy Living and Dying*: I read over and over the faded gilt letters on the cover of Fanny’s gift, and she in her mockery, desperate, too. “Damnation”﻿—the word echoed on in my brain.
+But poor Mrs. Bowater was awaiting no confession from me. She had out-trapsed her strength. When next I looked round at her, the bonneted head lay back against the rose-garlanded wallpaper, the mouth ajar, the eyelids fluttering. It was my turn now﻿—to implore her to “come back”: and failing to do so, I managed at last to clamber up and tug at the bellpull.
+
+===Chinese===
+
+这么说，范妮还没听到我们早晨的消息。我一遍遍重读她的涂鸦，想找出半点端倪，心思乱作一团。报纸上那个张牙舞爪的叉；眼前这副咯咯笑着跳舞的骷髅；还有「石头」，「石头」。是什么意思？这个字在我脑子里回响，仿佛在地窖里被人吼出来。我怕得要命，直想呕，站起身仿佛要逃，却只在皮特里太太那面绘满花蝶的壁炉镜里，照见自己扭曲的脸。
+「你，是你！」我的眼睛声讨着我。于是一场狂烈的暴风雨——悔恨、悲恸、惊骇——在心里炸开。我知道了全部可怕的真相。像亮光里的一个影子，克林布尔先生站在桌子那头，不看我，脸转向别处。说不出的凄楚压弯我的肩，凉透我的皮肤。
+「可您说的是『病了』，」我终于朝门口那系帽的鲍沃特太太身影，忿忿地低声说。「我看过画叉的地方了。他死了！」
+她双手关上门，在门边一张椅子上坐下。
+「滨海道我来回跑遍了，小姐——想把头绪理出来。想不得：那个可怜的、走岔了路的年轻人。瞒着呢。……」
+「他是什么病死的，鲍沃特太太？」我追问。
+她一把抓过报纸，折拢，点头，又摇头。「四天前的夜里。」她说。
+而我仍有最后一线忠爱——不是守信，也不是畏怯，因为我多想对她倾吐衷肠——封着我的嘴唇。《圣洁的生与死》：《圣洁的生与死》：我把范妮礼物封面上褪色的烫金字读了又读，而她，戏谑里也一样绝望。「天谴」——这个词在我脑子里回响不绝。
+可可怜的鲍沃特太太并不等着我招认什么。她的力气已在奔走里耗尽了。待我再回头看她，那系帽的头已仰靠在玫瑰环饰的糊墙纸上，嘴微张，眼皮直颤。这回轮到我——求她「回来」了：而她回不来，我末了只好挣扎爬起，去拉那召唤铃。
+
 ### XXX / XXX
 ===Original===
 
@@ -6868,6 +4939,15 @@ But, thank God, the *die without me* was never uttered. I haven’t *that* to ha
 我坐起来，黑着一张怒脸。我陌生人的脸在幽暗里朦胧地闪着。
 「哦，你要是再窥伺我！」我冲他咬牙切齿，「『没有你活不成』，关我什么事？——你可以滚去——」
 可是感谢上帝，那句*没有你我就得死*终究没有出口。我没有*那*一样缠我的鬼。这几天来一直属于我的某种潜在的力量，像水一样化掉了。「不是现在；不是现在！」我恳求他。我匆匆走开了。
+
+## London / 伦敦
+===Original===
+
+
+
+===Chinese===
+
+（伦敦）
 
 ### XXXII / XXXII
 ===Original===
@@ -7355,221 +5435,6 @@ But the rest of his sentence﻿—and I listened to him only because I hated him
 可他后半句话——我听他，只因恨他——全没入耳，因为我的注意已被苏珊全数吸走。我身旁那只手，忽然攥住了她的绸裙；一抹红晕，鲜艳得像邦德街上女王的国旗，爬上她清白的脸颊；她下巴微侧，坐在那里俯望着池座里的什么人。
 看见她脸红，一片更浓的怜爱照亮我的心。我顺着她的目光寻到那目标，看得入迷，一上，一下，把一粒粒各式各样的小念珠串起来；直到她或许觉出被窥看，转头抓住了我。她的脸颊烧得更旺；我的也烧起来；因为一想起旺德斯洛，想起我那「鬼气森森、贪婪窥伺的小矮怪」，我的魂灵便骤然沉进了鞋底。
 随后，黑暗再一次漫过渐静的大剧厅，大幕重新升起，演的正是罗曼司。
-
-### XXXIX / 三十九
-===Original===
-
-So it was with a deep sigh﻿—half of regret at being called away, and all of joy at the thought of seeing my old friend again﻿—that I followed Marvell’s coattails over the threshold. With a silly, animal-like affection I brushed purposely against Fanny’s skirts as I passed her by; and even smirked in a kind of secret triumph at Percy Maudlen, who happened to be idling on the staircase as I hastened from room to room.
-The door of the library closed gently behind me, as if with a breath of peace. I paused﻿—looked across. Sir Walter was standing at the further end of its high, daylit, solemn spaciousness. He was deep in contemplation of a white marble bust that graced the lofty chimneypiece﻿—so rapt, indeed, that until I had walked up into the full stream of sunshine from a nearer window and had announced my approach with a cough, he did not notice my entrance. Then he flicked round with an exclamation of welcome.
-“My dear, dear young lady,” he cried, beaming down on me from between his peaked collar-tips, over his little black bow, the gold rim of his large eyeglasses pressed to his lip, “a far﻿—far more refreshing sight! Would you believe it, it was the pleasing little hobby of that oiled and curled monstrosity up there﻿—Heliogabalus﻿—to smother his guests in roses﻿—literally, smother them? Now,” and he looked at me quizzically as if through a microscope, “the one question is how have *you* survived what I imagine must have been a similar ordeal? Not quite at the last gasp, I hope? *Comparatively* happy? It’s all we can hope for, my dear, in this world.”
-I nodded, hungrily viewing him, meeting as best I could the bright blue eyes, and realizing all in a moment the dark inward of my mind.
-Those other eyes began thinking as well as looking. “Well, well, that’s right. And now we must have a little quiet talk before his Eminence reappears. So our old friend Mrs. Bowater has gone husband-hunting? Gallant soul: she came to see me.”
-Squatted up on a crimson leather stool, I must have looked the picture of astonishment.
-“Yes,” he assured me, “there are divinities that shape our ends; and Mrs. Bowater is one of them. If anything can hasten her husband’s recovery﻿—But never mind that. She has left me in charge. And here I am. The question is, can we have too many trustees, guardians? Perhaps not. Look at the Koh-i-Noor, now.”
-
-===Chinese===
-
-于是我深深叹了口气——一半叹被唤走的惋惜，全然是喜见老友的欢欣——跟着马维尔的后襟跨过门槛。经过范妮身边时，我怀着一种傻乎乎的、兽性的亲热，故意蹭了蹭她的裙子；还朝恰巧在楼梯上闲荡的珀西·莫德伦，暗自得意地嗤笑了一下。
-书房的门在我身后轻轻合上，仿佛带着一口安宁的气息。我停住——望过去。沃尔特爵士正立在那高旷、昼明、庄严的厅堂尽头。他正对着高烟炉上那尊白大理石胸像出神——那样地入定，直到我走进近窗那一整片阳光里、咳嗽一声报了到，他才察觉我进来。随即他一下子转过身，喊出一声欢迎。
-「亲爱的、亲爱的小姐，」他从尖领尖之间、从他那黑蝴蝶结上朝下对我放光，大眼镜的金边抵着嘴唇，「一幅远——远更提神的景象！您信不信，上头那位油头粉面、烫着卷发的怪物——埃拉加巴卢斯（Heliogabalus）——的可爱小嗜好，就是拿玫瑰闷死他的客人——千真万确，闷死？而现在，」他打趣地望着我，仿佛隔着显微镜，「眼下的问题是：*您*是怎样熬过想必不相上下的一场磨难的呢？总不至于只剩一口气了吧，我希望？*比较地*快活？亲爱的，在这世上咱们也只能指望这个了。」
-我点点头，如饥似渴地望着他，尽力迎住那双明亮的蓝眼睛，一瞬间看透了自己心里的黑暗。
-那双眼睛也边看边想了起来。「好，好，这就对了。趁大人还没再露面，咱们得小小地静谈一回。这么说，咱们的老朋友鲍沃特太太出门猎丈夫去了？勇敢的灵魂：她来看过我。」
-我蹲在一只绯红皮凳上，想必一副惊愕的图画。
-「是的，」他向我保证，「冥冥中自有神明在裁剪我们的结局；鲍沃特太太便是其中一位。倘若有什么能催她丈夫康复——不过这个不提。她把我托付给你了。我也就来了。问题是：受托人、监护人，会嫌多吗？兴许不会。瞧瞧那颗「光山」钻石（Koh-i-Noor）。
-
-===Original===
-
-I much preferred to continue to look at Sir Walter, even though, from the moment I had entered the room, at least five or six voices had begun arguing in my mind. And here, as if positively in answer to them, was his very word﻿—*trustee*. I pounced on it like a wasp on a plum. It was a piece of temerity that saved me from﻿—well, as I sit thinking things over in quiet and leisure in my old Stonecote, the house of my childhood, I don’t know what it hasn’t saved me from.
-“Too many trustees, Sir Walter?” I breathed. “I suppose, not﻿—if they are *honest*.”
-“But bless me, my dear young lady,” his face seemed to be shining like the sun’s in mist; “whose heresies are these? Have they given you a French maid?”
-“Fleming; oh, no,” I replied, laughing out, “she’s a Woman of Kent, all *but*. What I was really thinking is, that I would, if I may﻿—and please forgive me﻿—very much like to show you a letter. I simply can’t make head or tail of it. But it’s dreadfully﻿—suggestive.”
-“My dear, I came in certain hope of being shown nothing less vital than your heart,” he retorted gallantly.
-So off I went﻿—with my visitor all encouraging smiles as he opened the door for me﻿—to fetch my lawyer’s bombshell.
-Glasses on tip of his small, hawklike nose, Sir Walter’s glittering eyes seemed to master this obscure document at one swoop.
-“H’m,” he said cautiously, and once more communed with the bust of Heliogabalus. “Now what did you think of it all? Was it *worth* six and eightpence, do you think?”
-“I couldn’t think. It frightened me. ‘The Shares,’ you know. Whose Shares? Of what? I’m terribly, terribly ignorant.”
-“Ah,” he echoed, “the Shares﻿—as the blackbird said to the Cherry Tree. And there was nobody, you thought, to discuss the letter with? You didn’t answer it?”
-“Nobody,” said I, with a shake of my head, and smoothing my silk skirts over my knees.
-“Why, of course not,” he sparkled. “You see how admirably things work out. Miss Fenne, Mr. Pellew, Mrs. Bowater, my wife, Tom o’ Bedlam, Hypnos, Mrs. Monnerie, Mr. Bowater, Mrs. Bowater, the Harrises, *me*. ’Pon my word, you’d think it was a plot. Now, supposing I keep this letter﻿—could you trust it with me for a while?﻿—and supposing I see these gentlemen, and make a few inquiries; and that in the meantime﻿—we﻿—we bottle the Cherries? But first, I must have a little more information. Your father, my dear.
-
-===Chinese===
-
-我宁可继续看沃尔特爵士，虽说自我进屋那一刻起，心里至少有五六个声音开始争辩。而此刻，仿佛正应着它们，他偏偏说出这个词——*受托人*。我像黄蜂扑李子一样扑上去。正是这一着莽撞，把我从——嗳，如今我在老斯通科特、我童年的宅子里，安安静静从从容容地回想，救出了什么，我已数不清。
-「受托人还嫌多，沃尔特爵士？」我屏息道。「我想，不嫌——倘若他们*诚实*。」
-「可是老天，亲爱的小姐，」他的脸仿佛雾里的太阳那样亮着；「这是谁家的异端？他们可给了您一位法国女仆？」
-「弗莱明；哦不，」我笑出声来，「她是肯特的女人，差*一点点*就是。我真正想的是：倘若可以——请您原谅——我很想给您看一封信。我实在摸不着一点头绪。可它可怕地——含着暗示。」
-「亲爱的，我进门时就笃定地盼着，给我看的东西再没有比您的心更不关紧要的了，」他献媚地回敬。
-于是我去取——客人满面鼓励的笑，替我开了门——取我律师那颗炸弹。
-沃尔特爵士把眼镜架在鹰隼似的小鼻尖上，那双亮晶晶的眼睛仿佛一口吞下了这份深奥的文件。
-「唔，」他审慎地说，又同埃拉加巴卢斯的胸像商量了一回。「那么您怎么看？它值——您想——六先令八便士吗？」
-「我想不了。它吓着我了。『股份』，您知道。谁的股份？什么的股份？我无知得可怕、可怕。」
-「啊，」他应道，「股份——像乌鸫对樱桃树说的那样。而您觉得，没有一个人可以商量这封信？您没有回？」
-「没有，」我说，摇摇头，把绸裙在膝上抚平。
-「咦，当然没回，」他熠熠地说。「您瞧事情办得多妥帖。芬恩小姐、佩卢先生、鲍沃特太太、我内人、《疯子汤姆》、许普诺斯、莫纳里太太、鲍沃特先生、鲍沃特太太、哈里斯们、*我*。说实话，您要以为这是个阴谋呢。这样吧，倘若我把信留下——您能托我保管些时日吗？——倘若我去见见那几位先生，作几点查询；而与此同时——咱们——咱们把樱桃装瓶？可首先，我还得多知道一点。您的父亲，亲爱的。
-
-===Original===
-
-Let’s just unbosom ourselves of all this horrible old money-grubbing, and see exactly how we stand.”
-I needed no second invitation, and poured out helter-skelter all (how very little, in my girlish folly) that I knew about my father’s affairs, and of how I had been “left.”
-“And Miss Fenne, now?” he peered out, as if at my godmother herself. “Why didn’t she send word to France? Where is this providential step-grandfather, Monsieur Pierre de Ronvel, all this time? Not dead too?”
-Shamefully I had to confess that I did not know; had not even inquired. “It is my miserable ingratitude. I just blow hot and cold; that is my nature.”
-“Well, well, it may be so.” He smiled at me, as if out of the distance, with the serenest kindliness. “But you and I are going to share the temperate zone﻿—a cool, steady, trade wind.”
-“If only,” I smiled, taking him up on this familiar ground, “if only I could keep clear of the Tropics﻿—and that Sargasso Sea!”
-At this little sally he gleamed at me as goldenly as the spade guinea that dangled on his waistcoat. Then he rose and surveyed one by one a row of silent, sumptuous tomes in their glazed retreat: “The Sargasso Sea; h’m, h’m, h’m; and one might suppose,” he cast a comprehensive glance at the taciturn shelves around and above us, “one might suppose the tuppenny box would afford some of these a more sociable haven.”
-But this was Greek to me. “Mrs. Monnerie is generous?” he went on, “indulgent? Groundsel, seed, sugar, *and* a Fleming. Yet perhaps the door might be pushed just an inch or two farther open, eh? What I’m meaning, my dear, is, will you perhaps wait in patience a little? And if anything should go amiss, will you make me a promise to send just a wisp of a word and a penny stamp to an old friend who will be doing his best? The first lawyer, you know, was a waif that was adopted by a tortoise and a fox. Now *I*’m going to be a mole﻿—with its fur on the bias, as Miss Rossetti happened to notice﻿—and burrow. So you see, all will come well!”
-I must have been sitting very straight and awkward on my stool, and not heeding what my face was telling.
-“Is there anything else distressing you, my dear?” he asked anxiously, almost timidly.
-“Only myself,” I muttered. “There doesn’t seem to be any end to it all. I grope on and on, and﻿—the kindness only makes it worse. *Can* there be a riddle, Sir Walter, that hasn’t any answer?
-
-===Chinese===
-
-咱们就把这桩可恶的老掉牙的捞钱营生，一五一十全倒出来，看看咱们的脚下究竟站在哪儿。」
-我不需二请，便把我知道的关于我父亲的事务、关于我是怎样被「撇下」的一切（在我少女的痴愚里，何其少啊），一气倒了出来。
-「那么芬恩小姐呢？」他探出目光，仿佛望着我的教母本人。「她为什么不捎信去法国？那位凑巧救场的继外祖父，皮埃尔·德·龙韦尔先生，这一向在哪儿？没也死吧？」
-我不得不羞愧地承认：我不知道；连问也不曾问过。「这是我可鄙的负心。我就是忽冷忽热；这是我的性子。」
-「好啦好啦，兴许如此。」他望着我微笑，仿佛隔着很远，带着最安详的善意。「可您同我，要共居温带——一股凉而稳的信风。」
-「但愿，」我笑着，踏进这片熟地，「但愿我能躲开热带——还有那片马尾藻海！」
-这句小小的俏皮话，他朝我金光一闪，亮得同他背心上晃着的那枚铲形几尼一样。随后他站起身，把玻璃柜里一排缄默的煌煌巨著挨个儿检阅一遍：「马尾藻海；唔，唔，唔；而且兴许可以设想，」他朝我们四周和头顶那些缄默的书架扫了一个圆场，「兴许可以设想，两便士的书匣，倒能给其中几本一个更合群的避风港。」
-可这于我如希腊话。「莫纳里太太慷慨吗？」他继续道，「纵容吗？千里光、种子、白糖，*外带*一位弗莱明。然而那扇门，兴许还可以再推开一两英寸，嗯？我的意思是，亲爱的，您愿不愿稍稍耐心地等一等？倘若有什么出了岔子，您肯不肯答应我，给一位正在尽力的老朋友捎去一缕字、贴一枚一便士的邮票？您可知道，头一位律师，是被一只乌龟和一只狐狸收养的弃儿。如今*我*要做一只鼹鼠——斜纹的皮毛，罗塞蒂小姐恰好注意到过——掘下去。所以您瞧，一切都会好！」
-想必我在凳上坐得太直、太僵，没留意自己的脸说了什么。
-「还有什么别的事让您难过吗，亲爱的？」他几乎是怯生生地问。
-「只有我自己，」我喃喃道。「这一切仿佛没有个头。我摸呀摸，摸个不停，而——好意只叫事情更糟。沃尔特爵士，世上*会*有一道没有谜底的谜吗？
-
-===Original===
-
-I remember reading in a book that was given me that Man ‘comes into the world like morning mushrooms.’ Don’t you think that’s true; even, I mean, of﻿—everybody?”
----
-But his views on this subject were not to be shared with me for many a long day. Our half-hour was over; and there stood Mrs. Monnerie, mushroom-shaped, it is true, but suggesting nothing of the evanescent, as she looked in on us from the mahogany doorway.
-“How d’ye do, Sir Walter,” she greeted him. “If it hadn’t been for an exceedingly interesting young creature disguised, I understand, as a Miss Bowater, I should have had the happiness of seeing you earlier. And how is our Peri looking, do you think?”
-“How is our Peri looking?” he repeated musingly, poising himself, and eyeing me, on his flat, gleaming boots; “why, Mrs. Monnerie, as I suppose a Peri *should* be looking﻿—into Paradise.”
-“Then, my Peri,” said Mrs. Monnerie blandly, “ask Sir Walter to be a complete angel, and stay to luncheon.”
-Mrs. Monnerie, I remember, was in an unusually vivacious humour at that meal; and devoured immense quantities of salmon mayonnaise. One might have supposed that Fanny’s influence had added a slim crescent of silvery light to her habitual earthshine. None the less, when our guest was gone, she seemed to subside into a shallow dejection; and I into a much deeper. We sat on together in an uneasy silence, she pushing out her lips, restlessly prodding Cherry with her foot, and occasionally uttering some inarticulate sound that was certainly not intended as conversation.
-I think Mrs. Monnerie was in secret a more remarkable woman than she affected to be. However thronged a room might be, you could never be unaware that she was in it. And in the gentle syllabub of polite conversation her silence was like that of an ancient rock with the whispering of the wavelets on the sands at its base. I remember once seeing a comic picture of an old lady with a large feather in her bonnet placidly sitting on a campstool beneath a pollard willow on one side of a stream, while a furious, frothing bull stood snorting and rampaging on the other. I think the old lady in the picture was meant to be Britannia; but, whoever or whatever the bull might represent, Mrs. Monnerie reminded me of her. She sat more heavily, more passively, in her chair than anyone I have ever seen.
-
-===Chinese===
-
-我记得在一本送我的书里读到，人是『像清晨的蘑菇一样来到世上的』。您不觉得这是真的吗；我是说，甚至对——每一个人？」
----
-可他在这题目上的高见，许久许久都轮不到同我分享。我们的半个钟头完了：莫纳里太太立在桃花心木的门框里望我们——形状确乎像只蘑菇，却没有半点朝生暮死的意思。
-「您好啊，沃尔特爵士，」她招呼道。「若不是为了一位据说化名鲍沃特小姐的、顶有趣的年轻造物，我本可以更早有福见到您。还有，咱们的佩丽气色如何，您看？」
-「咱们的佩丽气色如何？」他若有所思地复述，在自己的平光锃亮的靴上站稳，端详着我；「嗳，莫纳里太太，正像佩丽*应*有的气色——望着天堂。」
-「那么，我的佩丽，」莫纳里太太和颜道，「请沃尔特爵士做个十全的天使，留下用午饭吧。」
-我记得那顿饭上，莫纳里太太兴致出奇地高；吞下了极大量的蛋黄酱三文鱼。简直可以想见，范妮的影响给她惯常的地光添上了一弯细细的银月。尽管如此，客人一走，她仿佛陷进一层浅浅的消沉；而我陷得更深。我们不安地静坐下去，她撅着嘴，烦躁地用脚捅彻丽，不时发出一声断然无意作为交谈的含混声音。
-我想，莫纳里太太骨子里比她装出来的更是位非凡的女人。屋里人再挤，你也不可能不觉出她在场。在上流谈话那轻柔的甜奶冻里，她的沉默像一块古岩，滩头细浪在它脚下絮语。我记得见过一幅漫画：一位帽上插大羽毛的老太太，安安静静坐在小马扎上，在溪流一边的截头柳下；对岸一头狂怒的、白沫翻卷的公牛，喷着鼻息、暴跳如雷。我想画里的老太太本意是不列颠妮亚；可公牛代表谁、代表什么且不论，莫纳里太太都叫我想起她。她坐进椅子，比我见过的任何人都更沉、更被动。
-
-===Original===
-
-Of course﻿—quite apart from intelligence﻿—there must be many, many *layers* in society, and I cannot say at all how far Mrs. Monnerie was from the topmost. But I am sure she was able to look down on a good many of them; while I was born always to be “looking up.” I was looking up at Mrs. Monnerie now from my stool. Widespread in her chair, she had closed her eyes, and to judge from her face, she was dreaming. It looked more faded than usual. The puckers gave it a prunish look. Queer, contorting expressions were floating across her features. Her soul seemed gently to rock in them, like an empty boat at night on a dark river. In the pride of my youth﻿—and a little uneasy over my confidences with Sir Walter﻿—I examined my patroness with a slight stirring of dismay.
-“Oh, no, no! never to grow old, not me,” a voice was saying in me. Yet, after all, I reminded myself, I was looking only at Mrs. Monnerie’s outer case. But then, after all, *was* it only that? “The Resurrection of the body.” One may see day at a little hole; says an old proverb﻿—I hope a Kentish proverb. And from Mrs. Monnerie, my thoughts drifted away to Fanny. She would grow old too. Should we know one another then? Should we understand, and remember what it was to be young? We had had our secrets.
-I came out of these reflections to find Mrs. Monnerie’s sleepy eyes fixed full upon me; and herself marvellously cheered up by her nap. She had thought very well of Miss Bowater, she told me. So well that she not only very soon found her a charming engagement as a morning governess to the two little girls of a rich fashionable widow﻿—just Fanny’s “sinecure”﻿—but invited her to stay at No. 2 as a “companion” to herself, until a more permanent post offered itself.
-“You and I want more company,” she assured me; “otherwise the flint will use up all the tinder, or vice versa, my dear. A pretty creature and no fool. She sings a little, too, she tells me. So we shall have music wherever she goes.”
-That afternoon both flint and tinder﻿—whichever of us was which﻿—were kept very busy. Mrs. Monnerie fell into one of her long monologues, broken only by Chakka’s griding on his bars, and Cherry’s whimpering in his dreams. It was another kind of “white meat” for me: and though, no doubt, I was incapable of digesting *all* Mrs.
-
-===Chinese===
-
-当然——智力且撇开不论——社会里必有千层万*层*，莫纳里太太离最高一层有多远，我说不上。可我确信，她能朝下看的好几层人是不少的；而我生来就只会「朝上看」。这会儿我便在凳上朝莫纳里太太仰望。她在椅里铺展开来，阖着眼；看那张脸，她是在做梦。那脸比平时更见褪色。皱褶给它一副西梅干的神气。古怪的、扭曲的表情一一浮过她的眉目。她的魂仿佛在其中轻轻摇晃，像夜间黑河上一只空船。在我青春的骄傲里——又为同沃尔特爵士的一番交底微微不安——我打量我的恩主，心头掠过一丝惊惶。
-「哦，不，不！绝不变老，我绝不，」一个声音在我心里说。然而毕竟，我提醒自己，我看的不过是莫纳里太太的外壳。可再一想，*当真*只是外壳吗？「身体的复活。」一粒小孔里也望得见天日；一句老谚这样说——但愿是肯特的谚语。从莫纳里太太，我的思绪又漂到范妮。她也要老的。到那时我们还认得彼此吗？还会体谅、还记得年轻是什么滋味吗？我们有过我们的秘密。
-我从这些思绪里出来，发觉莫纳里太太惺忪的眼睛正定定望住我；她自己也被这一觉养得精神焕发。她对鲍沃特小姐印象极好，她告诉我。好到不但很快替她寻了一桩可人的差事——给一位有钱时髦的寡妇的两个小女孩做晨间家庭教师——正对范妮的「闲差」——还请她住进二号宅做她自己的「女伴」，等更长久的位置出现。
-「你我都需要多点伴，」她向我保证；「不然火石就要把火绒全磨完了，要不就是火绒磨火石，亲爱的。个漂亮人儿，又不傻。她还会唱几句，她告诉我。那她走到哪儿，我们就有音乐了。」
-那天下午，火石同火绒——不管我们谁是哪个——都忙得很。莫纳里太太坠入她那长篇独白的一种，只有查卡在栖木上磨喙、彻丽梦中呜咽，替它断句。那于我是另一种「白肉」：虽说毫无疑问，莫纳里
-
-===Original===
-
-Monnerie’s views on life, society, and the world at large, I realized that if in the course of time it might be my fate to wither and wizen away, I should still have my own company and plenty of internal entertainment. I actually saw myself a little bent-up, old, midget woman creeping down some stone steps out of a porch, with a fanlight, under a street lamp. It curdled my blood, that picture. And yet, I thought, what must be, must be. I will *endure* to be a little, bent-up, old, midget woman, creeping down stone steps out of a porch with a fanlight. And I even nodded up at the street lamp.
-In response to a high-spirited scrawl from Fanny, I sent her all that was left of my savings to purchase “those horrible little etceteras that just feather down the scales, Midgetina. It would be saintlike of you, and you won’t miss it *there*.” It was a desperate wrench to me to see the last of my money disappear. I knew no more than the Man in the Moon where the next was to come from.
-I counted the days to Fanny’s coming; and dressed myself for the occasion in the most expensive gold and blue afternoon gown I possessed. It must have been with a queer, mixed motive in my head. I sat waiting for her, while beyond the gloom-hung window raged a London thunderstorm, with dense torrents of rain. My little silver clock struck three, and she entered my room like a black swan, tossing from her small, velveted head, as she did so, a few beads of rain. From top to toe in deadest black. She must have noticed my glance of wonderment.
-“When you want to make a favourable impression on your social superiors, Midgetina, the meeker you look the better,” she said.
-But this was not the only reason for her black. Only a day or two before, she told me, a letter had come from her mother.﻿ ﻿… “My father is dead.” The words dropped out as if they were quite accustomed to one another’s company. But those which followed﻿—“blood-poisoning,” “mortification,” hung up in my mind﻿—in that interminable gallery﻿—a hideous picture. I could only sit and stare at the motionless figure outlined against the sepulchral window.
-“It is awful, awful, Fanny!” I managed to whisper at last. “It never stops. One after another they all go. Think how he must have longed to be home. And now to be buried﻿—out there﻿—nothing but strangers.”
-A vacancy came over my mind in which I seemed to see the dead Mr.
-
-===Chinese===
-
-太太关于人生、社会同大千世界的种种见解，我没法全数消化，我却明白：倘若日久天长，枯萎干缩是我的命，我也自有自家的陪伴、有吃不完的内心戏。我当真看见自己成了个伛偻、干瘪、矮小的老太婆，在一盏路灯底下，从一座带扇形窗的门廊里，蹭下一级级石阶。那幅图画凝了我的血。然而我想，该来的总要来。我*甘受*做一个伛偻、干瘪、矮小的老太婆，从带扇形窗的门廊里蹭下石阶。我甚至朝那盏路灯点了点头。
-范妮来了一封兴高采烈的涂鸦，我便把积蓄剩下的全部给她寄去，好购置「那些可怕的小零碎，正好给秤盘添几根羽毛的小东西，小侏儒蒂娜。这在你，近乎圣徒，而你在*那边*是不会惦记它的。」眼看我最后的钱化掉，于我是撕心裂肺的一别。下一笔钱从哪儿来，我同月中人一样一无所知。
-我一天天数着范妮来的日子；为这个场合，穿上我那身最贵重的金蓝下午裙。我脑子里想必掺着一种古怪的动机。我坐着等她，窗帘垂暗的窗外，一场伦敦的雷雨正大发脾气，雨下得泼天。我的小银钟敲了三下，她进了我的房间，像一只黑天鹅，从小小的绒帽上，进门时甩下几粒雨珠。从头到脚，死一样的黑。她必定注意到了我诧异的一瞥。
-「想在你的社会尊长们那里讨个好印象的时候，小侏儒蒂娜，你显得越谦卑越好，」她说。
-可她的黑还有另一层缘故。就在前一两天，她告诉我，她母亲来了信。 ……「我父亲死了。」这几个词掉出来，仿佛彼此早已处熟。可紧跟着的词——「血毒」「坏疽」——在我心里——在那条没完没了的长廊里——挂起一幅丑恶的画。我只能坐着，瞪着那个映在坟窗上的、一动不动的身影。
-「可怕啊，可怕，范妮！」我终于设法悄声道。「它停不下来。他们一个接一个地都走了。想想他该多盼着回家。而如今埋了——在外头——身边全是陌生人。」
-一阵空茫罩上我的心，我仿佛看见死了的鲍
-
-===Original===
-
-Bowater of my photograph rising like Lazarus in his grave-cloths out of his foreign tomb, and looking incredulously around him.
-“And your mother, Fanny! Out there, too﻿—those miles and miles of sea away!”
-Fanny made no movement, though I fancied that her eyes wandered uneasily towards the door. “I quite agree, Midgetina; it’s awful!” she said. “But really and truly, it’s worse for me. I think I am like my father in some ways. Mother never really understood him. You can’t *talk* a man different; and for that matter holding your tongue at him is not much good either. You must just lie in wait for him with﻿—well, with your charms, I suppose.”
-The word sounded like a sneer. “Still, I don’t mean to say that it was all pure filial bliss for me when he *was* at home, until, at least, I grew up. Then he and I quarrelled too; but that’s pleasure itself by comparison with listening to other people at it. He did his best to spoil me, I suppose. He wanted to make a lady of me.” She turned and smiled out of the window; her underlip quivering and casting a faint shadow on the smooth skin beneath. “So here I am; though I fear you can’t make ladies of *quite* the correct consistency out of dressmaker’s clothes and a smatter of Latin. The salt will out. But there,” she flung a little gesture with her glove, “as I say, here I am.”
-And as if for welcome, a gleam of lightning danced at the window, illumining us there, and a crackling peal of thunder rolled hollowly off over the rooftops of the square. We listened until the sound had emptied itself into quiet; and only the rain in the gutters gurgled and babbled.
-“Do you know,” she went on, with a faraway challenging thrill in her low, mournful voice, “I don’t think I have a solitary relation left in the world now﻿—except mother. ‘They are all gone into a world of light’﻿—though I’ve now and then suspected that a few of the disreputable ones have been buried alive. There’s nothing very dreadful in that. Life consists, of course, in shedding various kinds of skin﻿—and tanning the remainder.”
-Fanny, then, *was* unaware that Mrs. Bowater was not her real mother. And I think she never guessed it.
-“Nor have I,” I said, “not one.” As I looked at it there, it seemed a fact more curious than tragic.
-
-===Chinese===
-
-沃特先生，穿着寿衣，从他那座异邦的坟里、像拉撒路一样升起来，难以置信地四下张望。
-「还有您母亲，范妮！也在外头——隔着那一程又一程的海！」
-范妮一动不动，虽说我觉得她的眼睛不安地朝门口溜了一下。「我完全同意，小侏儒蒂娜；可怕！」她说。「可实实在在说，对我更糟。我想我有些地方像我父亲。母亲从来就没真正懂得过他。你没法把一个男人*说*得变样；再说，朝他闭嘴也不济事。你只消埋伏着等他——呃，用你的魅力吧，我想。」
-这个词听着像冷笑。「不过我也不是说，他在家的日子于我曾是纯粹的孝悌之乐——至少到我长大以前。后来他同我也吵；可同听别人吵比起来，那简直就是享受。我想他尽力娇惯过我。他想把我造成一位淑女。」她转过脸，朝窗外微笑；下唇发颤，在颌下光滑的皮肤上投下一抹浅影。「所以我成了这样；虽说我怕，靠裁缝的衣服加一知半解的拉丁文，是造不出浓度*恰恰*正确的淑女的。盐总要冒出来的。可是，」她拿手套做了个小手势，「如我所说，我成了这样。」
-仿佛为了欢迎，一道闪电在窗上一舞，照亮了我们；一声炸雷噼啪滚过广场的屋顶，空空地远了。我们听着，直到那声音流尽成静；只剩檐槽里的雨水在汩汩絮语。
-「您可知道，」她继续道，低低的、哀哀的嗓音里带着遥远的挑衅，「我想这世上我如今一个亲人也不剩了——除了妈。『他们都进了光的世界』——不过我时不时疑心，那几个不体面的，是被活埋的。这也没什么大不了。生命嘛，自然就在于蜕掉一层层皮——再把剩下的鞣一鞣。」
-这么说，范妮*并*不知道鲍沃特太太不是她的生母。而且我想她终生不曾起疑。
-「我也一样，」我说，「一个不剩。」此刻望着它，这事实仿佛离奇多于悲惨。
-
-===Original===
-
-Besides, in the brooding darkness of that room it was Fanny and I who were strange, external beings, not the memoried phantoms of my mother and father. We had still to go on, to live things out. “So you see, Fanny,” I continued, after a pause, “I do know what it means﻿—a little; and we must try more than ever to be really one another’s friend, mustn’t we? I mean, if you think I can be.”
-“Why, I owe you pounds and pounds,” cried Fanny gaily, pushing back her handkerchief into her bodice. “Here we are﻿—not quite in the same box, perhaps; still strangers and pilgrims. Of course we must help one another.﻿ ﻿… Just think of this house! The servants! The folly of it, and all for Madame Monnerie﻿—though I wouldn’t mind being in her shoes, even for one season. Socialism, my dear, is all a question of shoes. And this is Poppetkin’s little boudoir? A pygmy palace, my dear, and if only the lightning would last a little longer I might get a real glimpse of that elfin little exquisite over there in her beautiful blue brocade. But then; it will be roses all the way with you, Miss M. You are independent, and valued for yourself alone.”
-“How different people are, Fanny. You always think first of the use of a thing, and I, stupidly, just of it﻿—itself.”
-“Do we?” she said indifferently, and rose from her chair. “Anyhow I’m here to be of use. And who,” she remarked, with a little yawn, as she came to a pause again beside the streaming window. “Who was that prim, colourless girl with the pale blue eyes? Engaged to be married.”
-“But Fanny, she had her gloves on that morning, I remember it as clearly as﻿—as I always remember everything where you are: how could you possibly tell that Susan Monnerie was engaged?”
-It was quite a simple problem, Fanny tranquilly assured me: “The ring bulged under the suede.”
-Her scornfulness piqued me a little. “Anyhow,” I retorted, “Susan’s eyes are not *pale* blue. They are almost cornflower﻿—chicory colour; like the root of a candle-flame.”
-“Please, Midgetina,” Fanny begged me, “don’t let me canker your new adoration. Perhaps you preened your pretty feathers in them when they were fixed on the demigod. ‘Susan’! I thought all the Susans perished in the ’sixties, or had fled down the area. And who is *he*?” But she did not follow up her question.
-
-===Chinese===
-
-再说，在那间屋子沉郁的黑暗里，陌生的、外来的存在是范妮同我，不是我记忆里母亲同父亲的幻影。我们还得走下去，把日子过完。「所以您瞧，范妮，」停了停，我继续道，「那滋味我到底知道一点；咱们得比以往更努力地做彼此真正的朋友，对不对？我是说，倘若您觉得我还行。」
-「嗳，我还欠着你几十镑几十镑呢，」范妮快活地喊，把手绢塞回胸衣。「咱们到了——也许不在同一口箱子里；总算还是客旅，是寄居的。当然得互相帮衬。 ……想想这座宅子！这些仆人！这份荒唐，全是为莫纳里夫人——虽说哪怕只顶她一个季度，我也不嫌穿她的鞋。社会主义，亲爱的，全是个鞋的问题。这就是小波佩的小闺房了？一座侏儒的宫殿，亲爱的；只要闪电再持久一点，我兴许还能把那边那位精灵般的小可人儿，连同她那身漂亮的蓝锦缎，真真切切看上一眼。不过说起来；往后你一路都是玫瑰了，M 小姐。你独立自主，单为你自己就受人看重。」
-「人多不相同啊，范妮。你总先想一样东西的用处，而我，傻气地，只想它——它本身。」
-「是吗？」她淡淡地说，从椅子上起身。「反正我来是为派用场的。还有，」她小小打个哈欠，重新在淌水的窗边停住，「方才那个板正的、没血色的蓝眼睛姑娘是谁？订了婚的。」
-「可是范妮，那天早上她戴着手套，我记得清清楚楚，就像——像我记一切同你有关的事那样清楚：你怎么可能说得出苏珊·莫纳里订了婚？」
-这是个顶简单的问题，范妮安安静静地向我保证：「戒指在麂皮下鼓着呢。」
-她的轻蔑微微刺了我一下。「反正，」我回敬，「苏珊的眼睛不是*浅*蓝。差不多是矢车菊——菊苣色；像烛焰的根。」
-「求您了，小侏儒蒂娜，」范妮求我，「别让我蚀坏了你新的崇拜。他们盯着半神看的时候，兴许你也曾对着那双眼睛理过你漂亮的羽毛。『苏珊』！我还当苏珊们都死绝在六十年代，要不就顺着地下室的台阶逃光了。那男的是谁？」可她没有追问下去。
-
-===Original===
-
-All things come to him who waits, she had rambled on inconsequently, if he waits long enough; and no doubt God would temper the wind to the shorn orphan even if she did look a perfect frump in mourning.
-“You know you could never look a frump,” I replied indignantly, “even if you hadn’t a rag on.”
-Fanny shrugged her dainty shoulders. “Alas!” she said.
-But her “orphan” had brought me back with a guilty shock to what, no doubt, was an extremely fantastic panorama of Buenos Aires; and that swiftly back again to Mr. Crimble. For an instant or two I looked away. Perhaps it was my caution that betrayed me.
-“It’s no use, Midgetina,” she sang across at me from her window. “Whether it’s because the chemical reactions of your pat little brain are more intense than ordinary people’s, or because you and I are *en rapport*, I can’t say. But there’s one thing we must agree upon at once: never, never again to mention his name﻿—at least in *this* house. The Crimble chapter is closed.”
-Closed indeed. But so sharp were her tones I hadn’t the courage to warn her that even Susan had read most of it. Fanny came near, and, stooping as Susan had stooped, began fidgeting with the button of my electric chandelier. The little lamps shone wanly in our faces in the cloud-darkened room.
-“You see, my dear,” she said playfully, “you think me all mockery and heartlessness. And no doubt you are right. But I want ease and security: just like that﻿—as if I were writing an essay﻿—‘ease and security.’ I don’t care a dash about affection﻿—at least without the aforesaid *e* and *s*. I intend to please Mrs. Monnerie, and she is going to be grateful to me. Don’t think I am being ‘candid.’ I should have no objection to saying just the same thing to Mrs. Monnerie herself: she’d enjoy it. Wait, you precious inchy image﻿—wait until you need a sup of fatted calf’s-foot jelly, not because you are sick of husks, but because you are deadly poor. Then you will understand. These sumptuosities! Wait till they haven’t a ha’penny in their pockets, real or moral, for their next meal. They only look at things﻿—if that; they can’t know what they are. Even to be decently charitable one must have been a beggar﻿—and cursed the philanthropists. Oh, I know: and Fanny’s race is for Success.”
-“But surely, Fanny, a thing is its looks, if only you look long enough.
-
-===Chinese===
-
-她信马由缰地还说过：凡是肯等的，只要等得够久，什么都等得来；而且无疑，上帝会把风调得合着剪了毛的孤儿的身——哪怕她披麻戴孝活像个大土包。
-「您知道，您永远不可能看着土气，」我愤愤地答，「哪怕您身上一丝不挂。」
-范妮耸耸她那对秀气的肩。「唉！」她说。
-可她那声「孤儿」带着一记负罪的惊跳，把我带回到——想必是——那幅异想天开的布宜诺斯艾利斯全景里去；又飞快地带回克里姆布尔先生身上。有一两瞬我望向别处。也许正是这份小心出卖了我。
-「瞒也没用，小侏儒蒂娜，」她隔着屋子、就着窗子朝我唱。「不知是因为你那颗利落的小脑袋里化学反应当真比常人剧烈，还是因为你我*心气相通*，我说不上。可有一件事咱们必须立刻说定：永远、永远不再提他的名字——至少在*这*座宅子里。克里姆布尔一章，合上了。」
-合上了，真的。可她的话音那样利，我竟没敢告诉她：连苏珊都读完了那一章的大半。范妮走近前来，像苏珊当日那样俯下身，拨弄起我那盏电烛台上的按钮。云翳的屋里，一盏盏小灯惨白地照在我们脸上。
-「您瞧，亲爱的，」她戏弄地说，「您当我全是讥诮、没心肝。无疑您是对的。可我要安逸与安稳：就那样——仿佛我在写一篇议论文——『安逸与安稳』。感情这类东西，我不当一回事——至少，缺了上述的*安*与*稳*，我不当一回事。我打算讨莫纳里太太的欢喜，而她将要感激我。别当我这是『坦白』。同样这几句话，我当着莫纳里太太本人也照样说得出：她还会听得有趣呢。等着吧，你这尊一英寸的宝贝小像——等你需要一口肥牛蹄冻的时候再说，不是因为空心菜吃腻了，而是因为你穷得要死。到那时你就懂了。这一屋子的豪奢！等他们口袋里连一枚半便士都没有的时候——真的也罢，道德的也罢——等着下一顿饭的时候再说吧。他们只会看东西——顶多如此；他们不可能知道那些是什么。就连像样地慈善一回，你也得当过乞丐——并且咒骂过慈善家。哦，我懂：范妮的赛程，是奔着成功去的。」
-「可是说真的，范妮，一样东西就是它的样子，只要你看得够久。
-
-===Original===
-
-And I should just like to hear you talking if you were in my place. Besides, what is the use of success﻿—in the end, I mean? You should see some of the actresses and singers and authors and that kind of thing Mrs. Monnerie knows? You wouldn’t have realized the actresses were even beautiful unless you had been told so. Why, you couldn’t even say the *World* is a success, except in the country. What is truly the use of it, then?” I had grown so eager in my argument that I had got up from my chair.
-“The use, you poor thing?” laughed Fanny; “why, only as a kind of face-cream to one’s natural pride.”
-The day was lightening now; but at that the whole darkness of my own situation drew close about me. Success, indeed. What was I? Nothing but a halfpennyless, tame pet in No. 2. What salve could restore to me *my* natural pride?
-
-===Chinese===
-
-再说，你若处在我的地位，我倒很想听听你怎么说。何况，成功又有什么用——我是说，到头来？莫纳里太太认识的那班女演员、歌唱家、作家之流，你该见识见识！倘若没人告诉你，你连那些女演员美不美都识不出。嗳，连这*世界*你都说不上是桩成功——除非在乡下。那么它真正的用处是什么？」我争得那样起劲，都从椅子上站起来了。
-「用处，你这可怜的东西？」范妮笑道；「嗳，不过当自己天生的自尊的一层润肤霜罢了。」
-天色这时在放亮；可这一句，把我自己处境的整个黑暗，拢到了我身边。成功，说得倒好。我是什么？不过是二号宅里一只不名一文的家养宠物。又有什么药膏，能还给我*我*天生的自尊？
 
 ### XXXV / XXXV
 ===Original===
@@ -8066,3 +5931,2138 @@ Perhaps I exaggerate. Love, living or dying, even if it is not blind, cannot, I 
 听接下来那场盘问，是一桩奇特的经历。看她那份专注的姿态、侧着的宽大的头、纹丝不动的手，莫纳里太太显然在那立在她面前的、深色的专注身影里，寻到了不少趣味。倘若来的是圣女贞德，受到的接待也不会更一心一意。而我享受着一场决斗：一场不斗智、而斗直觉的决斗——一边是这精明、讥诮、警醒的老太太，浸透了人间的学问，可据我所能探明的，对那学问怀着小得出奇的敬意；一边是——范妮。而依我看，范妮轻松地守住了阵脚；只消做她自己，不露她自己。脸、身段、嗓音；仅此而已。我的眼睛离不开她。但愿，我想，我自己的魂在旁人跟前，也能这样安静、这样藏得深。
 兴许我夸大了。爱情，无论活着还是垂死，即便不瞎，我想也没法把目标对得很准。它只看得见自己，或者幻灭。不管怎样，决斗被打断了。满窗的光里，门一开，范妮轻轻转过身。马维尔正在通报道另一位来客。听见那名字，我的心像威廉·华兹华斯望见彩虹时那样一跃。是沃尔特·波拉克爵士。
 「这可是*您的*客人，波佩，」莫纳里太太促狭地向我保证，「让您来上半个钟头的单独对谈。」
+
+### XXXIX / 三十九
+===Original===
+
+So it was with a deep sigh﻿—half of regret at being called away, and all of joy at the thought of seeing my old friend again﻿—that I followed Marvell’s coattails over the threshold. With a silly, animal-like affection I brushed purposely against Fanny’s skirts as I passed her by; and even smirked in a kind of secret triumph at Percy Maudlen, who happened to be idling on the staircase as I hastened from room to room.
+The door of the library closed gently behind me, as if with a breath of peace. I paused﻿—looked across. Sir Walter was standing at the further end of its high, daylit, solemn spaciousness. He was deep in contemplation of a white marble bust that graced the lofty chimneypiece﻿—so rapt, indeed, that until I had walked up into the full stream of sunshine from a nearer window and had announced my approach with a cough, he did not notice my entrance. Then he flicked round with an exclamation of welcome.
+“My dear, dear young lady,” he cried, beaming down on me from between his peaked collar-tips, over his little black bow, the gold rim of his large eyeglasses pressed to his lip, “a far﻿—far more refreshing sight! Would you believe it, it was the pleasing little hobby of that oiled and curled monstrosity up there﻿—Heliogabalus﻿—to smother his guests in roses﻿—literally, smother them? Now,” and he looked at me quizzically as if through a microscope, “the one question is how have *you* survived what I imagine must have been a similar ordeal? Not quite at the last gasp, I hope? *Comparatively* happy? It’s all we can hope for, my dear, in this world.”
+I nodded, hungrily viewing him, meeting as best I could the bright blue eyes, and realizing all in a moment the dark inward of my mind.
+Those other eyes began thinking as well as looking. “Well, well, that’s right. And now we must have a little quiet talk before his Eminence reappears. So our old friend Mrs. Bowater has gone husband-hunting? Gallant soul: she came to see me.”
+Squatted up on a crimson leather stool, I must have looked the picture of astonishment.
+“Yes,” he assured me, “there are divinities that shape our ends; and Mrs. Bowater is one of them. If anything can hasten her husband’s recovery﻿—But never mind that. She has left me in charge. And here I am. The question is, can we have too many trustees, guardians? Perhaps not. Look at the Koh-i-Noor, now.”
+
+===Chinese===
+
+于是我深深叹了口气——一半叹被唤走的惋惜，全然是喜见老友的欢欣——跟着马维尔的后襟跨过门槛。经过范妮身边时，我怀着一种傻乎乎的、兽性的亲热，故意蹭了蹭她的裙子；还朝恰巧在楼梯上闲荡的珀西·莫德伦，暗自得意地嗤笑了一下。
+书房的门在我身后轻轻合上，仿佛带着一口安宁的气息。我停住——望过去。沃尔特爵士正立在那高旷、昼明、庄严的厅堂尽头。他正对着高烟炉上那尊白大理石胸像出神——那样地入定，直到我走进近窗那一整片阳光里、咳嗽一声报了到，他才察觉我进来。随即他一下子转过身，喊出一声欢迎。
+「亲爱的、亲爱的小姐，」他从尖领尖之间、从他那黑蝴蝶结上朝下对我放光，大眼镜的金边抵着嘴唇，「一幅远——远更提神的景象！您信不信，上头那位油头粉面、烫着卷发的怪物——埃拉加巴卢斯（Heliogabalus）——的可爱小嗜好，就是拿玫瑰闷死他的客人——千真万确，闷死？而现在，」他打趣地望着我，仿佛隔着显微镜，「眼下的问题是：*您*是怎样熬过想必不相上下的一场磨难的呢？总不至于只剩一口气了吧，我希望？*比较地*快活？亲爱的，在这世上咱们也只能指望这个了。」
+我点点头，如饥似渴地望着他，尽力迎住那双明亮的蓝眼睛，一瞬间看透了自己心里的黑暗。
+那双眼睛也边看边想了起来。「好，好，这就对了。趁大人还没再露面，咱们得小小地静谈一回。这么说，咱们的老朋友鲍沃特太太出门猎丈夫去了？勇敢的灵魂：她来看过我。」
+我蹲在一只绯红皮凳上，想必一副惊愕的图画。
+「是的，」他向我保证，「冥冥中自有神明在裁剪我们的结局；鲍沃特太太便是其中一位。倘若有什么能催她丈夫康复——不过这个不提。她把我托付给你了。我也就来了。问题是：受托人、监护人，会嫌多吗？兴许不会。瞧瞧那颗「光山」钻石（Koh-i-Noor）。
+
+===Original===
+
+I much preferred to continue to look at Sir Walter, even though, from the moment I had entered the room, at least five or six voices had begun arguing in my mind. And here, as if positively in answer to them, was his very word﻿—*trustee*. I pounced on it like a wasp on a plum. It was a piece of temerity that saved me from﻿—well, as I sit thinking things over in quiet and leisure in my old Stonecote, the house of my childhood, I don’t know what it hasn’t saved me from.
+“Too many trustees, Sir Walter?” I breathed. “I suppose, not﻿—if they are *honest*.”
+“But bless me, my dear young lady,” his face seemed to be shining like the sun’s in mist; “whose heresies are these? Have they given you a French maid?”
+“Fleming; oh, no,” I replied, laughing out, “she’s a Woman of Kent, all *but*. What I was really thinking is, that I would, if I may﻿—and please forgive me﻿—very much like to show you a letter. I simply can’t make head or tail of it. But it’s dreadfully﻿—suggestive.”
+“My dear, I came in certain hope of being shown nothing less vital than your heart,” he retorted gallantly.
+So off I went﻿—with my visitor all encouraging smiles as he opened the door for me﻿—to fetch my lawyer’s bombshell.
+Glasses on tip of his small, hawklike nose, Sir Walter’s glittering eyes seemed to master this obscure document at one swoop.
+“H’m,” he said cautiously, and once more communed with the bust of Heliogabalus. “Now what did you think of it all? Was it *worth* six and eightpence, do you think?”
+“I couldn’t think. It frightened me. ‘The Shares,’ you know. Whose Shares? Of what? I’m terribly, terribly ignorant.”
+“Ah,” he echoed, “the Shares﻿—as the blackbird said to the Cherry Tree. And there was nobody, you thought, to discuss the letter with? You didn’t answer it?”
+“Nobody,” said I, with a shake of my head, and smoothing my silk skirts over my knees.
+“Why, of course not,” he sparkled. “You see how admirably things work out. Miss Fenne, Mr. Pellew, Mrs. Bowater, my wife, Tom o’ Bedlam, Hypnos, Mrs. Monnerie, Mr. Bowater, Mrs. Bowater, the Harrises, *me*. ’Pon my word, you’d think it was a plot. Now, supposing I keep this letter﻿—could you trust it with me for a while?﻿—and supposing I see these gentlemen, and make a few inquiries; and that in the meantime﻿—we﻿—we bottle the Cherries? But first, I must have a little more information. Your father, my dear.
+
+===Chinese===
+
+我宁可继续看沃尔特爵士，虽说自我进屋那一刻起，心里至少有五六个声音开始争辩。而此刻，仿佛正应着它们，他偏偏说出这个词——*受托人*。我像黄蜂扑李子一样扑上去。正是这一着莽撞，把我从——嗳，如今我在老斯通科特、我童年的宅子里，安安静静从从容容地回想，救出了什么，我已数不清。
+「受托人还嫌多，沃尔特爵士？」我屏息道。「我想，不嫌——倘若他们*诚实*。」
+「可是老天，亲爱的小姐，」他的脸仿佛雾里的太阳那样亮着；「这是谁家的异端？他们可给了您一位法国女仆？」
+「弗莱明；哦不，」我笑出声来，「她是肯特的女人，差*一点点*就是。我真正想的是：倘若可以——请您原谅——我很想给您看一封信。我实在摸不着一点头绪。可它可怕地——含着暗示。」
+「亲爱的，我进门时就笃定地盼着，给我看的东西再没有比您的心更不关紧要的了，」他献媚地回敬。
+于是我去取——客人满面鼓励的笑，替我开了门——取我律师那颗炸弹。
+沃尔特爵士把眼镜架在鹰隼似的小鼻尖上，那双亮晶晶的眼睛仿佛一口吞下了这份深奥的文件。
+「唔，」他审慎地说，又同埃拉加巴卢斯的胸像商量了一回。「那么您怎么看？它值——您想——六先令八便士吗？」
+「我想不了。它吓着我了。『股份』，您知道。谁的股份？什么的股份？我无知得可怕、可怕。」
+「啊，」他应道，「股份——像乌鸫对樱桃树说的那样。而您觉得，没有一个人可以商量这封信？您没有回？」
+「没有，」我说，摇摇头，把绸裙在膝上抚平。
+「咦，当然没回，」他熠熠地说。「您瞧事情办得多妥帖。芬恩小姐、佩卢先生、鲍沃特太太、我内人、《疯子汤姆》、许普诺斯、莫纳里太太、鲍沃特先生、鲍沃特太太、哈里斯们、*我*。说实话，您要以为这是个阴谋呢。这样吧，倘若我把信留下——您能托我保管些时日吗？——倘若我去见见那几位先生，作几点查询；而与此同时——咱们——咱们把樱桃装瓶？可首先，我还得多知道一点。您的父亲，亲爱的。
+
+===Original===
+
+Let’s just unbosom ourselves of all this horrible old money-grubbing, and see exactly how we stand.”
+I needed no second invitation, and poured out helter-skelter all (how very little, in my girlish folly) that I knew about my father’s affairs, and of how I had been “left.”
+“And Miss Fenne, now?” he peered out, as if at my godmother herself. “Why didn’t she send word to France? Where is this providential step-grandfather, Monsieur Pierre de Ronvel, all this time? Not dead too?”
+Shamefully I had to confess that I did not know; had not even inquired. “It is my miserable ingratitude. I just blow hot and cold; that is my nature.”
+“Well, well, it may be so.” He smiled at me, as if out of the distance, with the serenest kindliness. “But you and I are going to share the temperate zone﻿—a cool, steady, trade wind.”
+“If only,” I smiled, taking him up on this familiar ground, “if only I could keep clear of the Tropics﻿—and that Sargasso Sea!”
+At this little sally he gleamed at me as goldenly as the spade guinea that dangled on his waistcoat. Then he rose and surveyed one by one a row of silent, sumptuous tomes in their glazed retreat: “The Sargasso Sea; h’m, h’m, h’m; and one might suppose,” he cast a comprehensive glance at the taciturn shelves around and above us, “one might suppose the tuppenny box would afford some of these a more sociable haven.”
+But this was Greek to me. “Mrs. Monnerie is generous?” he went on, “indulgent? Groundsel, seed, sugar, *and* a Fleming. Yet perhaps the door might be pushed just an inch or two farther open, eh? What I’m meaning, my dear, is, will you perhaps wait in patience a little? And if anything should go amiss, will you make me a promise to send just a wisp of a word and a penny stamp to an old friend who will be doing his best? The first lawyer, you know, was a waif that was adopted by a tortoise and a fox. Now *I*’m going to be a mole﻿—with its fur on the bias, as Miss Rossetti happened to notice﻿—and burrow. So you see, all will come well!”
+I must have been sitting very straight and awkward on my stool, and not heeding what my face was telling.
+“Is there anything else distressing you, my dear?” he asked anxiously, almost timidly.
+“Only myself,” I muttered. “There doesn’t seem to be any end to it all. I grope on and on, and﻿—the kindness only makes it worse. *Can* there be a riddle, Sir Walter, that hasn’t any answer?
+
+===Chinese===
+
+咱们就把这桩可恶的老掉牙的捞钱营生，一五一十全倒出来，看看咱们的脚下究竟站在哪儿。」
+我不需二请，便把我知道的关于我父亲的事务、关于我是怎样被「撇下」的一切（在我少女的痴愚里，何其少啊），一气倒了出来。
+「那么芬恩小姐呢？」他探出目光，仿佛望着我的教母本人。「她为什么不捎信去法国？那位凑巧救场的继外祖父，皮埃尔·德·龙韦尔先生，这一向在哪儿？没也死吧？」
+我不得不羞愧地承认：我不知道；连问也不曾问过。「这是我可鄙的负心。我就是忽冷忽热；这是我的性子。」
+「好啦好啦，兴许如此。」他望着我微笑，仿佛隔着很远，带着最安详的善意。「可您同我，要共居温带——一股凉而稳的信风。」
+「但愿，」我笑着，踏进这片熟地，「但愿我能躲开热带——还有那片马尾藻海！」
+这句小小的俏皮话，他朝我金光一闪，亮得同他背心上晃着的那枚铲形几尼一样。随后他站起身，把玻璃柜里一排缄默的煌煌巨著挨个儿检阅一遍：「马尾藻海；唔，唔，唔；而且兴许可以设想，」他朝我们四周和头顶那些缄默的书架扫了一个圆场，「兴许可以设想，两便士的书匣，倒能给其中几本一个更合群的避风港。」
+可这于我如希腊话。「莫纳里太太慷慨吗？」他继续道，「纵容吗？千里光、种子、白糖，*外带*一位弗莱明。然而那扇门，兴许还可以再推开一两英寸，嗯？我的意思是，亲爱的，您愿不愿稍稍耐心地等一等？倘若有什么出了岔子，您肯不肯答应我，给一位正在尽力的老朋友捎去一缕字、贴一枚一便士的邮票？您可知道，头一位律师，是被一只乌龟和一只狐狸收养的弃儿。如今*我*要做一只鼹鼠——斜纹的皮毛，罗塞蒂小姐恰好注意到过——掘下去。所以您瞧，一切都会好！」
+想必我在凳上坐得太直、太僵，没留意自己的脸说了什么。
+「还有什么别的事让您难过吗，亲爱的？」他几乎是怯生生地问。
+「只有我自己，」我喃喃道。「这一切仿佛没有个头。我摸呀摸，摸个不停，而——好意只叫事情更糟。沃尔特爵士，世上*会*有一道没有谜底的谜吗？
+
+===Original===
+
+I remember reading in a book that was given me that Man ‘comes into the world like morning mushrooms.’ Don’t you think that’s true; even, I mean, of﻿—everybody?”
+---
+But his views on this subject were not to be shared with me for many a long day. Our half-hour was over; and there stood Mrs. Monnerie, mushroom-shaped, it is true, but suggesting nothing of the evanescent, as she looked in on us from the mahogany doorway.
+“How d’ye do, Sir Walter,” she greeted him. “If it hadn’t been for an exceedingly interesting young creature disguised, I understand, as a Miss Bowater, I should have had the happiness of seeing you earlier. And how is our Peri looking, do you think?”
+“How is our Peri looking?” he repeated musingly, poising himself, and eyeing me, on his flat, gleaming boots; “why, Mrs. Monnerie, as I suppose a Peri *should* be looking﻿—into Paradise.”
+“Then, my Peri,” said Mrs. Monnerie blandly, “ask Sir Walter to be a complete angel, and stay to luncheon.”
+Mrs. Monnerie, I remember, was in an unusually vivacious humour at that meal; and devoured immense quantities of salmon mayonnaise. One might have supposed that Fanny’s influence had added a slim crescent of silvery light to her habitual earthshine. None the less, when our guest was gone, she seemed to subside into a shallow dejection; and I into a much deeper. We sat on together in an uneasy silence, she pushing out her lips, restlessly prodding Cherry with her foot, and occasionally uttering some inarticulate sound that was certainly not intended as conversation.
+I think Mrs. Monnerie was in secret a more remarkable woman than she affected to be. However thronged a room might be, you could never be unaware that she was in it. And in the gentle syllabub of polite conversation her silence was like that of an ancient rock with the whispering of the wavelets on the sands at its base. I remember once seeing a comic picture of an old lady with a large feather in her bonnet placidly sitting on a campstool beneath a pollard willow on one side of a stream, while a furious, frothing bull stood snorting and rampaging on the other. I think the old lady in the picture was meant to be Britannia; but, whoever or whatever the bull might represent, Mrs. Monnerie reminded me of her. She sat more heavily, more passively, in her chair than anyone I have ever seen.
+
+===Chinese===
+
+我记得在一本送我的书里读到，人是『像清晨的蘑菇一样来到世上的』。您不觉得这是真的吗；我是说，甚至对——每一个人？」
+---
+可他在这题目上的高见，许久许久都轮不到同我分享。我们的半个钟头完了：莫纳里太太立在桃花心木的门框里望我们——形状确乎像只蘑菇，却没有半点朝生暮死的意思。
+「您好啊，沃尔特爵士，」她招呼道。「若不是为了一位据说化名鲍沃特小姐的、顶有趣的年轻造物，我本可以更早有福见到您。还有，咱们的佩丽气色如何，您看？」
+「咱们的佩丽气色如何？」他若有所思地复述，在自己的平光锃亮的靴上站稳，端详着我；「嗳，莫纳里太太，正像佩丽*应*有的气色——望着天堂。」
+「那么，我的佩丽，」莫纳里太太和颜道，「请沃尔特爵士做个十全的天使，留下用午饭吧。」
+我记得那顿饭上，莫纳里太太兴致出奇地高；吞下了极大量的蛋黄酱三文鱼。简直可以想见，范妮的影响给她惯常的地光添上了一弯细细的银月。尽管如此，客人一走，她仿佛陷进一层浅浅的消沉；而我陷得更深。我们不安地静坐下去，她撅着嘴，烦躁地用脚捅彻丽，不时发出一声断然无意作为交谈的含混声音。
+我想，莫纳里太太骨子里比她装出来的更是位非凡的女人。屋里人再挤，你也不可能不觉出她在场。在上流谈话那轻柔的甜奶冻里，她的沉默像一块古岩，滩头细浪在它脚下絮语。我记得见过一幅漫画：一位帽上插大羽毛的老太太，安安静静坐在小马扎上，在溪流一边的截头柳下；对岸一头狂怒的、白沫翻卷的公牛，喷着鼻息、暴跳如雷。我想画里的老太太本意是不列颠妮亚；可公牛代表谁、代表什么且不论，莫纳里太太都叫我想起她。她坐进椅子，比我见过的任何人都更沉、更被动。
+
+===Original===
+
+Of course﻿—quite apart from intelligence﻿—there must be many, many *layers* in society, and I cannot say at all how far Mrs. Monnerie was from the topmost. But I am sure she was able to look down on a good many of them; while I was born always to be “looking up.” I was looking up at Mrs. Monnerie now from my stool. Widespread in her chair, she had closed her eyes, and to judge from her face, she was dreaming. It looked more faded than usual. The puckers gave it a prunish look. Queer, contorting expressions were floating across her features. Her soul seemed gently to rock in them, like an empty boat at night on a dark river. In the pride of my youth﻿—and a little uneasy over my confidences with Sir Walter﻿—I examined my patroness with a slight stirring of dismay.
+“Oh, no, no! never to grow old, not me,” a voice was saying in me. Yet, after all, I reminded myself, I was looking only at Mrs. Monnerie’s outer case. But then, after all, *was* it only that? “The Resurrection of the body.” One may see day at a little hole; says an old proverb﻿—I hope a Kentish proverb. And from Mrs. Monnerie, my thoughts drifted away to Fanny. She would grow old too. Should we know one another then? Should we understand, and remember what it was to be young? We had had our secrets.
+I came out of these reflections to find Mrs. Monnerie’s sleepy eyes fixed full upon me; and herself marvellously cheered up by her nap. She had thought very well of Miss Bowater, she told me. So well that she not only very soon found her a charming engagement as a morning governess to the two little girls of a rich fashionable widow﻿—just Fanny’s “sinecure”﻿—but invited her to stay at No. 2 as a “companion” to herself, until a more permanent post offered itself.
+“You and I want more company,” she assured me; “otherwise the flint will use up all the tinder, or vice versa, my dear. A pretty creature and no fool. She sings a little, too, she tells me. So we shall have music wherever she goes.”
+That afternoon both flint and tinder﻿—whichever of us was which﻿—were kept very busy. Mrs. Monnerie fell into one of her long monologues, broken only by Chakka’s griding on his bars, and Cherry’s whimpering in his dreams. It was another kind of “white meat” for me: and though, no doubt, I was incapable of digesting *all* Mrs.
+
+===Chinese===
+
+当然——智力且撇开不论——社会里必有千层万*层*，莫纳里太太离最高一层有多远，我说不上。可我确信，她能朝下看的好几层人是不少的；而我生来就只会「朝上看」。这会儿我便在凳上朝莫纳里太太仰望。她在椅里铺展开来，阖着眼；看那张脸，她是在做梦。那脸比平时更见褪色。皱褶给它一副西梅干的神气。古怪的、扭曲的表情一一浮过她的眉目。她的魂仿佛在其中轻轻摇晃，像夜间黑河上一只空船。在我青春的骄傲里——又为同沃尔特爵士的一番交底微微不安——我打量我的恩主，心头掠过一丝惊惶。
+「哦，不，不！绝不变老，我绝不，」一个声音在我心里说。然而毕竟，我提醒自己，我看的不过是莫纳里太太的外壳。可再一想，*当真*只是外壳吗？「身体的复活。」一粒小孔里也望得见天日；一句老谚这样说——但愿是肯特的谚语。从莫纳里太太，我的思绪又漂到范妮。她也要老的。到那时我们还认得彼此吗？还会体谅、还记得年轻是什么滋味吗？我们有过我们的秘密。
+我从这些思绪里出来，发觉莫纳里太太惺忪的眼睛正定定望住我；她自己也被这一觉养得精神焕发。她对鲍沃特小姐印象极好，她告诉我。好到不但很快替她寻了一桩可人的差事——给一位有钱时髦的寡妇的两个小女孩做晨间家庭教师——正对范妮的「闲差」——还请她住进二号宅做她自己的「女伴」，等更长久的位置出现。
+「你我都需要多点伴，」她向我保证；「不然火石就要把火绒全磨完了，要不就是火绒磨火石，亲爱的。个漂亮人儿，又不傻。她还会唱几句，她告诉我。那她走到哪儿，我们就有音乐了。」
+那天下午，火石同火绒——不管我们谁是哪个——都忙得很。莫纳里太太坠入她那长篇独白的一种，只有查卡在栖木上磨喙、彻丽梦中呜咽，替它断句。那于我是另一种「白肉」：虽说毫无疑问，莫纳里
+
+===Original===
+
+Monnerie’s views on life, society, and the world at large, I realized that if in the course of time it might be my fate to wither and wizen away, I should still have my own company and plenty of internal entertainment. I actually saw myself a little bent-up, old, midget woman creeping down some stone steps out of a porch, with a fanlight, under a street lamp. It curdled my blood, that picture. And yet, I thought, what must be, must be. I will *endure* to be a little, bent-up, old, midget woman, creeping down stone steps out of a porch with a fanlight. And I even nodded up at the street lamp.
+In response to a high-spirited scrawl from Fanny, I sent her all that was left of my savings to purchase “those horrible little etceteras that just feather down the scales, Midgetina. It would be saintlike of you, and you won’t miss it *there*.” It was a desperate wrench to me to see the last of my money disappear. I knew no more than the Man in the Moon where the next was to come from.
+I counted the days to Fanny’s coming; and dressed myself for the occasion in the most expensive gold and blue afternoon gown I possessed. It must have been with a queer, mixed motive in my head. I sat waiting for her, while beyond the gloom-hung window raged a London thunderstorm, with dense torrents of rain. My little silver clock struck three, and she entered my room like a black swan, tossing from her small, velveted head, as she did so, a few beads of rain. From top to toe in deadest black. She must have noticed my glance of wonderment.
+“When you want to make a favourable impression on your social superiors, Midgetina, the meeker you look the better,” she said.
+But this was not the only reason for her black. Only a day or two before, she told me, a letter had come from her mother.﻿ ﻿… “My father is dead.” The words dropped out as if they were quite accustomed to one another’s company. But those which followed﻿—“blood-poisoning,” “mortification,” hung up in my mind﻿—in that interminable gallery﻿—a hideous picture. I could only sit and stare at the motionless figure outlined against the sepulchral window.
+“It is awful, awful, Fanny!” I managed to whisper at last. “It never stops. One after another they all go. Think how he must have longed to be home. And now to be buried﻿—out there﻿—nothing but strangers.”
+A vacancy came over my mind in which I seemed to see the dead Mr.
+
+===Chinese===
+
+太太关于人生、社会同大千世界的种种见解，我没法全数消化，我却明白：倘若日久天长，枯萎干缩是我的命，我也自有自家的陪伴、有吃不完的内心戏。我当真看见自己成了个伛偻、干瘪、矮小的老太婆，在一盏路灯底下，从一座带扇形窗的门廊里，蹭下一级级石阶。那幅图画凝了我的血。然而我想，该来的总要来。我*甘受*做一个伛偻、干瘪、矮小的老太婆，从带扇形窗的门廊里蹭下石阶。我甚至朝那盏路灯点了点头。
+范妮来了一封兴高采烈的涂鸦，我便把积蓄剩下的全部给她寄去，好购置「那些可怕的小零碎，正好给秤盘添几根羽毛的小东西，小侏儒蒂娜。这在你，近乎圣徒，而你在*那边*是不会惦记它的。」眼看我最后的钱化掉，于我是撕心裂肺的一别。下一笔钱从哪儿来，我同月中人一样一无所知。
+我一天天数着范妮来的日子；为这个场合，穿上我那身最贵重的金蓝下午裙。我脑子里想必掺着一种古怪的动机。我坐着等她，窗帘垂暗的窗外，一场伦敦的雷雨正大发脾气，雨下得泼天。我的小银钟敲了三下，她进了我的房间，像一只黑天鹅，从小小的绒帽上，进门时甩下几粒雨珠。从头到脚，死一样的黑。她必定注意到了我诧异的一瞥。
+「想在你的社会尊长们那里讨个好印象的时候，小侏儒蒂娜，你显得越谦卑越好，」她说。
+可她的黑还有另一层缘故。就在前一两天，她告诉我，她母亲来了信。 ……「我父亲死了。」这几个词掉出来，仿佛彼此早已处熟。可紧跟着的词——「血毒」「坏疽」——在我心里——在那条没完没了的长廊里——挂起一幅丑恶的画。我只能坐着，瞪着那个映在坟窗上的、一动不动的身影。
+「可怕啊，可怕，范妮！」我终于设法悄声道。「它停不下来。他们一个接一个地都走了。想想他该多盼着回家。而如今埋了——在外头——身边全是陌生人。」
+一阵空茫罩上我的心，我仿佛看见死了的鲍
+
+===Original===
+
+Bowater of my photograph rising like Lazarus in his grave-cloths out of his foreign tomb, and looking incredulously around him.
+“And your mother, Fanny! Out there, too﻿—those miles and miles of sea away!”
+Fanny made no movement, though I fancied that her eyes wandered uneasily towards the door. “I quite agree, Midgetina; it’s awful!” she said. “But really and truly, it’s worse for me. I think I am like my father in some ways. Mother never really understood him. You can’t *talk* a man different; and for that matter holding your tongue at him is not much good either. You must just lie in wait for him with﻿—well, with your charms, I suppose.”
+The word sounded like a sneer. “Still, I don’t mean to say that it was all pure filial bliss for me when he *was* at home, until, at least, I grew up. Then he and I quarrelled too; but that’s pleasure itself by comparison with listening to other people at it. He did his best to spoil me, I suppose. He wanted to make a lady of me.” She turned and smiled out of the window; her underlip quivering and casting a faint shadow on the smooth skin beneath. “So here I am; though I fear you can’t make ladies of *quite* the correct consistency out of dressmaker’s clothes and a smatter of Latin. The salt will out. But there,” she flung a little gesture with her glove, “as I say, here I am.”
+And as if for welcome, a gleam of lightning danced at the window, illumining us there, and a crackling peal of thunder rolled hollowly off over the rooftops of the square. We listened until the sound had emptied itself into quiet; and only the rain in the gutters gurgled and babbled.
+“Do you know,” she went on, with a faraway challenging thrill in her low, mournful voice, “I don’t think I have a solitary relation left in the world now﻿—except mother. ‘They are all gone into a world of light’﻿—though I’ve now and then suspected that a few of the disreputable ones have been buried alive. There’s nothing very dreadful in that. Life consists, of course, in shedding various kinds of skin﻿—and tanning the remainder.”
+Fanny, then, *was* unaware that Mrs. Bowater was not her real mother. And I think she never guessed it.
+“Nor have I,” I said, “not one.” As I looked at it there, it seemed a fact more curious than tragic.
+
+===Chinese===
+
+沃特先生，穿着寿衣，从他那座异邦的坟里、像拉撒路一样升起来，难以置信地四下张望。
+「还有您母亲，范妮！也在外头——隔着那一程又一程的海！」
+范妮一动不动，虽说我觉得她的眼睛不安地朝门口溜了一下。「我完全同意，小侏儒蒂娜；可怕！」她说。「可实实在在说，对我更糟。我想我有些地方像我父亲。母亲从来就没真正懂得过他。你没法把一个男人*说*得变样；再说，朝他闭嘴也不济事。你只消埋伏着等他——呃，用你的魅力吧，我想。」
+这个词听着像冷笑。「不过我也不是说，他在家的日子于我曾是纯粹的孝悌之乐——至少到我长大以前。后来他同我也吵；可同听别人吵比起来，那简直就是享受。我想他尽力娇惯过我。他想把我造成一位淑女。」她转过脸，朝窗外微笑；下唇发颤，在颌下光滑的皮肤上投下一抹浅影。「所以我成了这样；虽说我怕，靠裁缝的衣服加一知半解的拉丁文，是造不出浓度*恰恰*正确的淑女的。盐总要冒出来的。可是，」她拿手套做了个小手势，「如我所说，我成了这样。」
+仿佛为了欢迎，一道闪电在窗上一舞，照亮了我们；一声炸雷噼啪滚过广场的屋顶，空空地远了。我们听着，直到那声音流尽成静；只剩檐槽里的雨水在汩汩絮语。
+「您可知道，」她继续道，低低的、哀哀的嗓音里带着遥远的挑衅，「我想这世上我如今一个亲人也不剩了——除了妈。『他们都进了光的世界』——不过我时不时疑心，那几个不体面的，是被活埋的。这也没什么大不了。生命嘛，自然就在于蜕掉一层层皮——再把剩下的鞣一鞣。」
+这么说，范妮*并*不知道鲍沃特太太不是她的生母。而且我想她终生不曾起疑。
+「我也一样，」我说，「一个不剩。」此刻望着它，这事实仿佛离奇多于悲惨。
+
+===Original===
+
+Besides, in the brooding darkness of that room it was Fanny and I who were strange, external beings, not the memoried phantoms of my mother and father. We had still to go on, to live things out. “So you see, Fanny,” I continued, after a pause, “I do know what it means﻿—a little; and we must try more than ever to be really one another’s friend, mustn’t we? I mean, if you think I can be.”
+“Why, I owe you pounds and pounds,” cried Fanny gaily, pushing back her handkerchief into her bodice. “Here we are﻿—not quite in the same box, perhaps; still strangers and pilgrims. Of course we must help one another.﻿ ﻿… Just think of this house! The servants! The folly of it, and all for Madame Monnerie﻿—though I wouldn’t mind being in her shoes, even for one season. Socialism, my dear, is all a question of shoes. And this is Poppetkin’s little boudoir? A pygmy palace, my dear, and if only the lightning would last a little longer I might get a real glimpse of that elfin little exquisite over there in her beautiful blue brocade. But then; it will be roses all the way with you, Miss M. You are independent, and valued for yourself alone.”
+“How different people are, Fanny. You always think first of the use of a thing, and I, stupidly, just of it﻿—itself.”
+“Do we?” she said indifferently, and rose from her chair. “Anyhow I’m here to be of use. And who,” she remarked, with a little yawn, as she came to a pause again beside the streaming window. “Who was that prim, colourless girl with the pale blue eyes? Engaged to be married.”
+“But Fanny, she had her gloves on that morning, I remember it as clearly as﻿—as I always remember everything where you are: how could you possibly tell that Susan Monnerie was engaged?”
+It was quite a simple problem, Fanny tranquilly assured me: “The ring bulged under the suede.”
+Her scornfulness piqued me a little. “Anyhow,” I retorted, “Susan’s eyes are not *pale* blue. They are almost cornflower﻿—chicory colour; like the root of a candle-flame.”
+“Please, Midgetina,” Fanny begged me, “don’t let me canker your new adoration. Perhaps you preened your pretty feathers in them when they were fixed on the demigod. ‘Susan’! I thought all the Susans perished in the ’sixties, or had fled down the area. And who is *he*?” But she did not follow up her question.
+
+===Chinese===
+
+再说，在那间屋子沉郁的黑暗里，陌生的、外来的存在是范妮同我，不是我记忆里母亲同父亲的幻影。我们还得走下去，把日子过完。「所以您瞧，范妮，」停了停，我继续道，「那滋味我到底知道一点；咱们得比以往更努力地做彼此真正的朋友，对不对？我是说，倘若您觉得我还行。」
+「嗳，我还欠着你几十镑几十镑呢，」范妮快活地喊，把手绢塞回胸衣。「咱们到了——也许不在同一口箱子里；总算还是客旅，是寄居的。当然得互相帮衬。 ……想想这座宅子！这些仆人！这份荒唐，全是为莫纳里夫人——虽说哪怕只顶她一个季度，我也不嫌穿她的鞋。社会主义，亲爱的，全是个鞋的问题。这就是小波佩的小闺房了？一座侏儒的宫殿，亲爱的；只要闪电再持久一点，我兴许还能把那边那位精灵般的小可人儿，连同她那身漂亮的蓝锦缎，真真切切看上一眼。不过说起来；往后你一路都是玫瑰了，M 小姐。你独立自主，单为你自己就受人看重。」
+「人多不相同啊，范妮。你总先想一样东西的用处，而我，傻气地，只想它——它本身。」
+「是吗？」她淡淡地说，从椅子上起身。「反正我来是为派用场的。还有，」她小小打个哈欠，重新在淌水的窗边停住，「方才那个板正的、没血色的蓝眼睛姑娘是谁？订了婚的。」
+「可是范妮，那天早上她戴着手套，我记得清清楚楚，就像——像我记一切同你有关的事那样清楚：你怎么可能说得出苏珊·莫纳里订了婚？」
+这是个顶简单的问题，范妮安安静静地向我保证：「戒指在麂皮下鼓着呢。」
+她的轻蔑微微刺了我一下。「反正，」我回敬，「苏珊的眼睛不是*浅*蓝。差不多是矢车菊——菊苣色；像烛焰的根。」
+「求您了，小侏儒蒂娜，」范妮求我，「别让我蚀坏了你新的崇拜。他们盯着半神看的时候，兴许你也曾对着那双眼睛理过你漂亮的羽毛。『苏珊』！我还当苏珊们都死绝在六十年代，要不就顺着地下室的台阶逃光了。那男的是谁？」可她没有追问下去。
+
+===Original===
+
+All things come to him who waits, she had rambled on inconsequently, if he waits long enough; and no doubt God would temper the wind to the shorn orphan even if she did look a perfect frump in mourning.
+“You know you could never look a frump,” I replied indignantly, “even if you hadn’t a rag on.”
+Fanny shrugged her dainty shoulders. “Alas!” she said.
+But her “orphan” had brought me back with a guilty shock to what, no doubt, was an extremely fantastic panorama of Buenos Aires; and that swiftly back again to Mr. Crimble. For an instant or two I looked away. Perhaps it was my caution that betrayed me.
+“It’s no use, Midgetina,” she sang across at me from her window. “Whether it’s because the chemical reactions of your pat little brain are more intense than ordinary people’s, or because you and I are *en rapport*, I can’t say. But there’s one thing we must agree upon at once: never, never again to mention his name﻿—at least in *this* house. The Crimble chapter is closed.”
+Closed indeed. But so sharp were her tones I hadn’t the courage to warn her that even Susan had read most of it. Fanny came near, and, stooping as Susan had stooped, began fidgeting with the button of my electric chandelier. The little lamps shone wanly in our faces in the cloud-darkened room.
+“You see, my dear,” she said playfully, “you think me all mockery and heartlessness. And no doubt you are right. But I want ease and security: just like that﻿—as if I were writing an essay﻿—‘ease and security.’ I don’t care a dash about affection﻿—at least without the aforesaid *e* and *s*. I intend to please Mrs. Monnerie, and she is going to be grateful to me. Don’t think I am being ‘candid.’ I should have no objection to saying just the same thing to Mrs. Monnerie herself: she’d enjoy it. Wait, you precious inchy image﻿—wait until you need a sup of fatted calf’s-foot jelly, not because you are sick of husks, but because you are deadly poor. Then you will understand. These sumptuosities! Wait till they haven’t a ha’penny in their pockets, real or moral, for their next meal. They only look at things﻿—if that; they can’t know what they are. Even to be decently charitable one must have been a beggar﻿—and cursed the philanthropists. Oh, I know: and Fanny’s race is for Success.”
+“But surely, Fanny, a thing is its looks, if only you look long enough.
+
+===Chinese===
+
+她信马由缰地还说过：凡是肯等的，只要等得够久，什么都等得来；而且无疑，上帝会把风调得合着剪了毛的孤儿的身——哪怕她披麻戴孝活像个大土包。
+「您知道，您永远不可能看着土气，」我愤愤地答，「哪怕您身上一丝不挂。」
+范妮耸耸她那对秀气的肩。「唉！」她说。
+可她那声「孤儿」带着一记负罪的惊跳，把我带回到——想必是——那幅异想天开的布宜诺斯艾利斯全景里去；又飞快地带回克里姆布尔先生身上。有一两瞬我望向别处。也许正是这份小心出卖了我。
+「瞒也没用，小侏儒蒂娜，」她隔着屋子、就着窗子朝我唱。「不知是因为你那颗利落的小脑袋里化学反应当真比常人剧烈，还是因为你我*心气相通*，我说不上。可有一件事咱们必须立刻说定：永远、永远不再提他的名字——至少在*这*座宅子里。克里姆布尔一章，合上了。」
+合上了，真的。可她的话音那样利，我竟没敢告诉她：连苏珊都读完了那一章的大半。范妮走近前来，像苏珊当日那样俯下身，拨弄起我那盏电烛台上的按钮。云翳的屋里，一盏盏小灯惨白地照在我们脸上。
+「您瞧，亲爱的，」她戏弄地说，「您当我全是讥诮、没心肝。无疑您是对的。可我要安逸与安稳：就那样——仿佛我在写一篇议论文——『安逸与安稳』。感情这类东西，我不当一回事——至少，缺了上述的*安*与*稳*，我不当一回事。我打算讨莫纳里太太的欢喜，而她将要感激我。别当我这是『坦白』。同样这几句话，我当着莫纳里太太本人也照样说得出：她还会听得有趣呢。等着吧，你这尊一英寸的宝贝小像——等你需要一口肥牛蹄冻的时候再说，不是因为空心菜吃腻了，而是因为你穷得要死。到那时你就懂了。这一屋子的豪奢！等他们口袋里连一枚半便士都没有的时候——真的也罢，道德的也罢——等着下一顿饭的时候再说吧。他们只会看东西——顶多如此；他们不可能知道那些是什么。就连像样地慈善一回，你也得当过乞丐——并且咒骂过慈善家。哦，我懂：范妮的赛程，是奔着成功去的。」
+「可是说真的，范妮，一样东西就是它的样子，只要你看得够久。
+
+===Original===
+
+And I should just like to hear you talking if you were in my place. Besides, what is the use of success﻿—in the end, I mean? You should see some of the actresses and singers and authors and that kind of thing Mrs. Monnerie knows? You wouldn’t have realized the actresses were even beautiful unless you had been told so. Why, you couldn’t even say the *World* is a success, except in the country. What is truly the use of it, then?” I had grown so eager in my argument that I had got up from my chair.
+“The use, you poor thing?” laughed Fanny; “why, only as a kind of face-cream to one’s natural pride.”
+The day was lightening now; but at that the whole darkness of my own situation drew close about me. Success, indeed. What was I? Nothing but a halfpennyless, tame pet in No. 2. What salve could restore to me *my* natural pride?
+
+===Chinese===
+
+再说，你若处在我的地位，我倒很想听听你怎么说。何况，成功又有什么用——我是说，到头来？莫纳里太太认识的那班女演员、歌唱家、作家之流，你该见识见识！倘若没人告诉你，你连那些女演员美不美都识不出。嗳，连这*世界*你都说不上是桩成功——除非在乡下。那么它真正的用处是什么？」我争得那样起劲，都从椅子上站起来了。
+「用处，你这可怜的东西？」范妮笑道；「嗳，不过当自己天生的自尊的一层润肤霜罢了。」
+天色这时在放亮；可这一句，把我自己处境的整个黑暗，拢到了我身边。成功，说得倒好。我是什么？不过是二号宅里一只不名一文的家养宠物。又有什么药膏，能还给我*我*天生的自尊？
+
+### XL / XL
+===Original===
+
+In happier circumstances, the next morning’s post might have reassured me. Two letters straddled my breakfast tray, for I always had this meal in my own room. One of them was from Wanderslore﻿—a long, crooked, roundabout letter, that seemed to taunt, upbraid, and entreat me, turn and turn about. It ended with a proposal of marriage.
+In most of the novels I have read, the heroine simply basks in such a proposal, even though scarcely her fingertips are warmed by its rays. For my part, this letter, far from making me happy or even complacent, produced nothing but a feeling of fretfulness and shame. Thrusting it back into its envelope, I listened a while as if an eavesdropper might have overheard my silent reading of it﻿—as if I must hide. Then, with eyes fixed on my small coffeepot, I sank into a low, empty reverie.
+The world had not been so tender to my feelings as to refrain from introducing me to General Tom Thumb and Miss Mercy Lavinia Bump Warren.
+“A pair of them! how quaint! how romantic! how *touching*!” I saw myself﻿—gossamer veil, dwarfed orange-blossom, and gypsophila bouquet, all complete. Perhaps Mr. Pellew﻿—perhaps even Miss Fenne’s bishop, would officiate. Possibly Percy would be persuaded to “give me away.” And what a gay little sniggling note in the *Morning Post*.
+I came out of these sardonic thoughts with cold hands and a sneer on my lips, and the thought that I had seen quite as conspicuously paired human mates even though their size was beyond reproach. Thank goodness, when I read my letter again, slightly better feelings prevailed. After all, the merest cinder of love would have made my darkness light. I shouldn’t have cared for a thousand “touching’s” then. I was still myself, a lightheaded, lighthearted, young woman, for all my troubles and follies. If I had loved him, the rest of the world﻿—much truer and sweeter within than it looks from without﻿—would have vanished like a puff of smoke. But not even love’s ashes were in my heart, except, perhaps, those in which Fanny had scrawled her name.
+I beat about, bruising wings and breast, hating life, hating the friend who had suddenly slammed-to another door in my gilded cage. “You can never, never go back to Wanderslore now,” muttered my romantic heart. Friends we could have remained﻿—only the closer for adversity.
+
+===Chinese===
+
+换在顺遂的境况里，第二天早晨的邮件本可叫我宽心。两封信叉开腿跨在我的早餐托盘上，因为这顿饭我总在自己房里用。一封来自旺德斯洛——一封长长的、歪歪扭扭、绕来绕去的信，讥消、责备、恳求，轮番上阵。末了，是一纸求婚。
+在我读过的大多数小说里，女主人公只需在这样的求婚里晒太阳，哪怕那光辉连她的指尖都焐不热。至于我，这封信非但没叫我快活、连自得也没有，只在我心里搅起一股烦躁与羞惭。我把它塞回信封，屏息听了一阵，仿佛哪个窃听的人方才听见了我无声的诵读——仿佛我必须躲藏。然后，眼睛盯着我的小咖啡壶，我沉入一场低低的、空空的冥想。
+这世界待我的感情，还不算太薄——它不曾不把拇指汤姆将军与默西·拉维尼娅·邦普·沃伦小姐介绍给我认识。
+「天生一对！多别致！多浪漫！多*动人*！」我看见了我自己——蛛丝面纱、缩微的橙花、满天星花束，一应俱全。主婚的，兴许是佩柳先生——说不定连芬恩小姐的主教也会出马。珀西呢，兴许能被劝动来「把我嫁出去」。再给《晨邮报》添一条乐呵呵、窃窃私语式的小简讯。
+我从这些讥消的念头里出来时，双手冰凉，唇边挂着冷笑，心想：配对配得同样惹眼的人夫与人妇，我见得多了，哪怕他们的身材无可指摘。谢天谢地，把信重读一遍后，稍好些的情绪占了上风。说到底，哪怕爱情最小的一粒火星，也足以照亮我的黑暗。那时候，一千个「动人」我才不在乎呢。我依旧是我：一个轻头脑、轻心肠的年轻女子，任凭烦恼与荒唐。我若爱他，其余的世界——内里远比外表看起来更真、更甜——就会像一缕烟似的消散。可我心里连爱的灰烬也没有，除了——也许——范妮曾涂鸦过她名字的那一堆。
+我扑打着，翅膀和胸口都碰伤了，恨这生活，恨这位朋友，她在我这座镀金笼子里又砰地关上了一扇门。「如今你永远、永远回不去旺德斯洛了，」我这颗浪漫的心喃喃道。我们本可以做朋友——患难里愈发亲近的那种。
+
+===Original===
+
+Now all that was over; and two human beings who might have been a refuge and reconciliation to one another, amused﻿—as well as amusing﻿—observers of the world at large, had been by this one piece of foolish excess divided forever. I simply couldn’t bear to look ridiculous in my own eyes.
+My other letter was from Sir W. P. He had seen the Harrises. Those foxy tortoises had advanced a ridiculous £1 19s. 7d. of my September allowance﻿—the price of a pair of Monnerie bedroom slippers! It was enclosed﻿—and Sir Walter begged me not to worry. Might he be my bank? Would I be so kind as to break it as soon as ever I wished? Meanwhile he would be making further inquires into my affairs.
+Perhaps because Sir W. P. was a business man, he was less persuasive with his pen than with his tongue. I thought he was merely humouring me, fell into a violent rage, and tore up not only his letter, but﻿—noodle that I was﻿—the Harris Order too﻿—into the tiniest pieces, and heaped them up, like a soufflé, on my tray. Mr. Anon’s I locked up in my old money-box, with the nightgown and the Miss Austen. Both letters wore like acid into my mind. From that day on﻿—except for a few half-stifled or excited hours﻿—they were never out of remembrance.
+---
+Even the most valuable and expensive pet may become a vexation if it is continually showing ill-temper and fractiousness. Mrs. Monnerie merely puckered her lips or shrugged her shoulders at my outbursts of vanity and insolence. But drops of water will wear away a stone. From being Court Favourite I gradually sank to being Court Fool. In sheer ennui and desperation I waggled my bells and brandished my bladder. A cat may look at a Queen, but it should, I am sure, make faces only at her Ladies-in-waiting.
+Fanny inherited yet another sinecure; and it was not envy on my side that helped her to shine in it, though I had my fits of jealousy. She was determined to please; and when Fanny made up her mind, circumstances seemed just to fawn at her feet. Life became a continuous game of chess, the moves of which at times kept me awake and brooding in a far from wholesome fashion in my bed. Pawn of pawns, and one at the point of being sacrificed, I could only squint at the board. Indeed, I deliberately shut my eyes to my own insignificance, strutted about, sulked, sharpened my tongue like a serpent, and became a perfect pest to myself when alone.
+
+===Chinese===
+
+如今这一切都完了；两个本可以互为庇护与和解的人、本可以做个赏世的观察者（顺带也娱人）的人，被这一桩愚妄的过分之举永远分开了。我只是受不了在自己眼里显得可笑。
+另一封信来自沃尔特·P爵士。他见过哈里斯们了。那几只狐狸似的乌龟，垫付了我九月津贴里可笑的一镑十九先令七便士——一双莫纳里家卧室拖鞋的价钱！钱随信附上——沃尔特爵士求我别担心。他可否当我的银行？可否劳驾我什么时候想破开，就破开？与此同时，他将对我的事务作进一步的查问。
+也许因为沃尔特爵士是个生意人，他笔下的说服力不如舌上。我只当他在哄我，勃然大怒，不仅把他的信，还把——我这笨蛋——哈里斯的汇单也撕了，撕成最小的碎片，像舒芙蕾似的堆在托盘上。安农先生的信，我锁进我的旧钱箱，同那件睡衣和那位奥斯汀小姐作伴。两封信像酸一样蚀进我的脑海。从那天起——除了几段半窒息或亢奋的时辰——它们不曾离开过我的记忆。
+---
+再名贵再值钱的宠物，若三天两头使性子、发脾气，也会讨人嫌。对我的虚荣与无礼的发作，莫纳里太太不过是抿抿嘴唇，或耸耸肩。可滴水穿石。我从宫廷宠臣，渐渐沦为宫廷弄臣。纯粹出于烦闷与绝望，我摇响我的铃铛，挥舞我的尿泡。猫固然可以望王后一眼，但依我看，它顶多只该冲王后的女官们做鬼脸。
+范妮又承袭了一桩闲差；帮她在这差事上发光的，不是我那点醋意，虽然我的醋意也一阵一阵地来。她打定主意要讨人欢心；而范妮一下了决心，种种情势便仿佛只在她脚边摇尾乞怜。生活成了一盘连绵不断的棋，那一步步走法，有时害我躺在床上醒着，以一种大不利养生的方式想东想西。卒中之卒，而且是一枚行将弃掉的卒，我只配斜眼觑着棋盘。说真的，我存心闭眼不看自己的微不足道，昂首阔步，怄气使性，把舌头磨得像蛇一样尖，独处时成了自己的大祸害。
+
+===Original===
+
+Yet I knew in my heart that those whom I hoped to wound merely laughed at me behind my back, that I was once more proving to the world that the smaller one is the greater is one’s vanity.
+In the midst of this nightmare, by a curious coincidence rose like a jack-in-the-box from out of my past the queerest of phantoms﻿—and proved himself real.
+I was sullenly stewing in my thoughts in the library one morning over a book which to this day I never weary of reading; Gilbert White’s *Natural History of Selborne*. It was the nearest I could get to the country. The whim took me to try and become a little better acquainted with “William Markwick, Esq., F.L.S.,” who had himself seen the *Sphinx stellatarum* inserting its proboscis into the nectary of a flower while “keeping constantly on the wing.” There seemed to be something in common, just then, between myself and the *Sphinx*.
+I pressed my wainscot bell. After an unusual delay in a drastically regulated household, the door behind me gently opened. I began simpering directions over my shoulder in the Percy way with servants﻿—and presently realized that all was not quite as it should be. I turned to look, and saw thrust in at the doorway an apparently bodiless, protuberant head, with black, buttony eyes on either side a long, long nose. Then the remainder of this figure squeezed reluctantly in. It was Adam Waggett.
+Guy Fawkes himself, caught lantern in hand among his powder barrels, must have looked like Adam Waggett at this moment. For a while I could only return his stare from the midst of a vortex of memories. When at last I found my tongue and inquired peremptorily how he came there, and what he was doing in the house, he broke into a long, gurgling, strangulated guffaw of laughter. I was already in a sour temper﻿—in spite of the sweetness of Selborne. As a boy he had been my acute aversion; and here he was a grown man and as doltish and ludicrous as when he had roared at me in the moonlight from outside the kitchen window at Stonecote. His stupidity and disrespect made me almost inarticulate with rage.
+Maybe the foolish creature, feeling as strange as a cat in a new house, was only expressing his joy and affection at sight of a familiar face. But I had no time to consider motives. In a fever of apprehension that his noise might be overheard, my one thought now was to bring him to his senses.
+
+===Chinese===
+
+可我心里知道，那些我想刺伤的人，不过在我背后笑我；我不过再次向世界证明：人越小，虚荣越大。
+就在这场梦魇中央，巧得出奇，我过去里最古怪的一个幽灵像玩偶盒里的玩偶似的蹦了出来——还证明自己是活的。
+一天上午，我正在书房里阴郁地熬着自己的心事，手里捧着一部至今百读不厌的书：吉尔伯特·怀特的《塞尔本自然史》。这是我能离乡野最近的办法了。一时兴起，我想同「威廉·马克威克先生，林奈学会会员」多亲近亲近——此人曾亲眼见过 *Sphinx stellatarum*（小豆长喙天蛾）「振翅悬停不歇」，将长喙探进花的蜜腺。此时此刻，我觉得自己同那只天蛾，倒有几分同病相怜。
+我按了护墙板上的铃。在这户纪律严明的人家，侍应竟一反常态地迟缓，我身后的门才轻轻开了。我学着珀西对仆人打交道的做派，隔着肩膀拿腔拿调地吩咐——随即省悟情形不大对头。我回头一看，只见门口塞进一颗似乎无身的、凸出的脑袋，黑纽扣般的小眼睛分在一只长长长鼻子两侧。随后这身子的其余部分才勉强挤了进来。是亚当·瓦格特。
+盖伊·福克斯本人提着灯笼在火药桶间被拿住的那一刻，想必也就是亚当·瓦格特这副模样。有一阵，我只能在一阵记忆的旋涡里回瞪着他。待我终于找回舌头，厉声质问他怎么来的、在这宅子里做什么，他爆出一阵长长的、咕噜咕噜、憋在喉咙里的大笑。我本来就在坏脾气里——塞尔本的甘甜也无济于事。他还是个孩子的时候，就是我最深恶痛绝的人；如今他是个成年的男人了，还同当年在斯通科特隔着厨房窗户、就着月光冲我吼的时候一样蠢、一样滑稽。他的愚蠢与无礼气得我几乎说不出话。
+也许这蠢货正像初进新居的猫一样浑身不自在，见着一张熟脸，不过是表达他的欢喜与亲热。可我顾不上揣摩动机。唯恐他的嗓门被人听见，我心里烧着一把急火，一门心思只想叫他清醒过来。
+
+===Original===
+
+I shook my fists at him! and stamped my foot on the Turkey carpet﻿—as if in snow. He watched me in a stupefaction of admiration, but at length his face solemnified, and he realized that my angry gestures were not intended for his amusement.
+His mouth stood open, he shook his head, and, unless my eyes deceived me, set back his immense ears.
+“Beg pardon, miss, I’m sure,” he stuttered, “it was the sc-hock, and you inside the book there, and the old times like; and even though they was telling me that there was such a﻿—such a young lady in the house.﻿ ﻿… But I won’t utter a word, miss, not me. Only,” he stared round at the closed door and lowered his voice to an even huskier whisper, “except to tell you that Pollie’s doing very nicely, and whenever I sees her﻿—well, miss, that thunderstorm and the old cow!”
+At this his features gathered together for another outburst, which I succeeded in stifling only by warning him that so long as he remained at Mrs. Monnerie’s he must completely forget the old cow and the thunderstorm, and never address me in company, or even glance in my direction if we happened to be together in the same room.
+“Mrs. Monnerie would be extremely angry, Adam, to hear you laughing in the library; and I am anxious that you should be a credit to Lyndsey in your new situation.”
+“But you rang, miss﻿—at least the library did,” he replied, now thoroughly contrite, “and Mr. Marvell said, ‘You go along, there, Waggett, second door right, first staircase,’ so I come.”
+“Yes,” I said, “but it was a mistake. A mistake, you understand. Now go away; and remember!”
+A few minutes afterwards, Marvell himself discreetly entered the room; merely, as it would appear, to adjust the angles of a copy of the *Spectator* that lay on the table.
+“It’s very close this morning,” I remarked, with as much dignity as I could muster.
+“It is indeed, miss,” said Marvell, stooping sedately to examine my bell-push. He rose and brushed his fingers.
+“They say, miss, the electricity gets into the wires, when thunder’s in the air. A wonderful invention, but not, as I am told, entirely independent of changes in the weather. I hope, miss, you haven’t been disturbed.﻿ ﻿…”
+
+===Chinese===
+
+我朝他挥拳头！还在土耳其地毯上跺脚——仿佛跺在雪里。他望着我，钦佩得发怔；可末了他的脸郑重起来，明白了我的怒容并非供他取乐。
+他张着嘴，摇着头，而且——除非我眼花——把那对大耳朵也朝后收了收。
+「请小姐恕罪，实在对不住，」他结结巴巴地说，「是受、受惊了，您坐在书里头，跟从前一个样；虽说他们同我说过，宅里有这么位——这么位小姐。……我一个字也不会说，小姐，我才不说呢。只是，」他环视紧闭的房门，把嗓门压得更哑更低，「只是告诉您，波莉挺好的，每回我见着她——唉，小姐，那场雷雨，还有那头老母牛！」
+说到这儿，他的五官又聚拢起来预备再爆发一轮，我好不容易才按下去——方法是警告他：只要他还在莫纳里太太府上当差，就必须把老母牛和那场雷雨忘个干净，当着人绝不许同我说话，哪怕我俩碰巧同在一间屋里，连朝我这边看一眼也不许。
+「莫纳里太太要是听见你在书房里大笑，会气坏的，亚当；我盼着你在新差事上给琳德赛争气。」
+「可是您按铃了，小姐——至少书房按了，」他答道，这回是彻底的悔罪，「马维尔先生说：『你去吧，瓦格特，右边第二扇门，第一道楼梯。』我就来了。」
+「是，」我说，「可那是个误会。误会，你明白。走吧；记住！」
+几分钟之后，马维尔本人不动声色地进了屋；看那样子，不过是来摆正桌上一份《旁观者》的角度。
+「今天上午真闷，」我说，尽量端出威严。
+「确实，小姐，」马维尔说着，从容俰身查看我的铃键。他直起身，弹了弹手指。
+「据说，小姐，空气里打雷的时候，电会钻进线路。了不起的发明，不过据我所知，也并非全然不受天气变化的影响。希望小姐没有受扰。……」
+
+===Original===
+
+---
+When Susan, even paler and quieter than usual, presently looked into the library, she found its occupant still on the floor and brooding over the browns and greys, the roses and ochres, of a complete congregation of *Sphingidae*. She stooped over me, sprawling in so ungainly a fashion across my book.
+“Moths, this morning? What a very learned person you will become.” Her voice was a little flat, yet tender; but I was still in the sulks, and made no answer.
+“I suppose,” she began again, as if listlessly, and straying over to the window, “I suppose it is very pleasant for you, seeing so much of your friend, Miss Bowater?”
+Caution whispered a warning, and I tried to wriggle out of an answer by remarking that Fanny’s mother was the kindest woman in the whole world.
+“Where is she now?”
+“In Buenos Aires.”
+“Really? How curious family traits are. The very moment I saw Miss Bowater I was quite certain that she was intended for an adventurous life; and didn’t you say that her father was an officer in the merchant service? What is he like?”
+“Mr. Bowater? He died﻿—out there, only a week or two ago.”
+“How very, very sad,” breathed Susan. “And for Miss Bowater. I never even guessed from her manner that she was in trouble of that kind. And that, I suppose, shows a sort of courage. You were perfectly right; she is lovely and clever. The face a little hard, don’t you think, but *very* clever. She seems to be prepared for what Aunt Alice is going to say long before she says it. And I, you know, sometimes don’t notice even the sting till﻿—till the buzzing is over.” She paused. “And you were able to make a real friend of her?”
+Susan had not the patience to wait until I could sort out an answer to this question. “I don’t want to be intrusive,” she went on hurriedly, “to﻿—to ask horrid questions; but is it true, you dear thing, that you may some day be leaving us?”
+“Leaving you?” I echoed, my thoughts crouching together like chicks under a hen.
+The reply came softly and reluctantly in that great cistern of air.
+“Why, I understood﻿—to be married.”
+I leant heavily on my hands, seeing not the plumes and colours of the Sphinxes that swam up at me from the page, but, as if in a mist between them and me, the softly smiling face of Fanny. At last I managed to overcome the slight physical sickness that had swept over me.
+
+===Chinese===
+
+---
+不多时，苏珊朝书房里张望，她比平日更白、更静。她看见书房的占用者还趴在地板上，对着一整群 *Sphingidae*（天蛾科）的褐与灰、玫瑰色与赭黄色出神。她俰身看我——我正以那样不雅的姿势横摊在我的书上。
+「今天上午研究蛾子？您将来要成多有学问的人呀。」她的声音有点平，却温柔；可我还在怄气，没有应声。
+「我想，」她又开口，仿佛心不在焉地踱到窗边，「我想，常常见到您的朋友鲍沃特小姐，您一定很快活吧？」
+谨慎在我耳边嘀咕了一句警告，我便想滑开去，只说范妮的母亲是全天下最善良的女人。
+「她现在在哪儿？」
+「布宜诺斯艾利斯。」
+「真的？家族的品性真是奇妙。我一见鲍沃特小姐就断定，她天生该过冒险的日子；您不是说过，她父亲是商船上的军官？他是什么样的人？」
+「鲍沃特先生？他故去了——就在那边，一两个星期之前。」
+「多么、多么伤心啊，」苏珊轻叹。「对鲍沃特小姐更是。我从她的举止里竟一点没猜出她有那样的心事。这想必也算一种勇气。您说得全对；她又可爱又聪明。那张脸稍微硬了点，您不觉得吗，可是*非常*聪明。爱丽丝姨妈要说的话，她好像还没等开口就先有了准备。而我呢，您知道，有时候连那根刺都没觉出来——直到嗡嗡声都过去了。」她顿了顿。「这么说，您同她结成了真正的朋友？」
+苏珊没有耐性等我理出一个答案。「我不想打听，」她急忙接着说，「不——不想问讨厌的问题；可是这是真的吗，亲爱的，您有一天可能要离开我们？」
+「离开你们？」我学了一遍，心思像母鸡翅膀底下的小鸡挤作一团。
+回答在那口巨大的空气蓄水池里轻轻地、不情愿地传来。
+「哦，我听说——要结婚了。」
+我沉沉地撑着双手，眼前浮上来的，不是书页里那些天蛾的羽饰与斑斓，而仿佛是一层雾，隔在我与书之间——雾里是范妮那张柔柔微笑的脸。末了，我才勉强压下那一阵掠过全身的轻微的恶心。
+
+===Original===
+
+“Susan”; I said, “if a friend betrayed the very soul out of your body, what would you do? where would you go?”
+“Betray! I, my dear?” and she broke into a confused explanation.
+It was a remark of Percy’s she had been referring to, a silly, trivial remark, not, she was sure, intended maliciously. Why, everyone teased everyone. Didn’t she know it? And especially about the things that were most personal, “and, well, sacred.” It was nothing. Just that; and she should not have repeated it.
+“Tell me exactly, please,” said I.
+“Well, Aunt Alice was talking of marriage; and Miss Bowater smiled. And Aunt Alice﻿—you know her mocking way﻿—asked how, at her age﻿—Miss Bowater’s﻿—she had learned to look at the same time both charming and cynical. ‘Don’t forget, my dear,’ they were her very words, ‘that the cynicism wears the longer.’ But Miss Bowater laughed, and changed the subject by asking if she could do anything for your headache. It was the afternoon, you remember, when you were lying down. That was all.”
+“And Mr. Maudlen?”
+The fair cheek reddened. “Oh, Percy made a joke﻿—about you. Just one of his usual horrid jokes. My dear”﻿—she came and knelt down beside me and laid her gentle hand on my shoulder; “don’t look so﻿—so awful. It’s only how things go.”
+I drew the hand down. It smelled as fresh and sweet as jessamine.
+“Don’t bother about me, Susan,” I said coldly. “Just leave me to my moths. I could show you scorpions and hornets ten times more dangerous than a mere Death’s Head. You don’t suppose I care? Why, as you say, even God has His little joke with some of us. I’m quite used to it.”
+“Don’t, don’t,” she implored me. “You are overtired, you poor little thing. You go on reading and reading. Why, your teeth are chattering.”
+A faint brazen reverberation from out of the distance increased in intensity and died away. It was Adam performing on the gong. Susan had tried to be kind to me, to treat me as if I were a normal fellow-being. I pressed the cool fingers to my lips.
+“There, Susan,” I said, with cheerful mockery, “except for my father and mother, I do believe you are the first life-size or any-size person I have ever kissed. A midget’s gratitude!”
+Ever so slightly the fingers constricted beneath my touch. No doubt there was a sensation of the spidery in my embrace.
+
+===Chinese===
+
+「苏珊，」我说，「倘若一个朋友把你连魂带身都出卖了，你会怎么做？又会去哪儿？」
+「出卖！我吗，亲爱的？」她慌乱地分辩起来。
+她指的原来是珀西的一句闲话，一句傻乎乎、无关痛痒的话，她敢肯定没有恶意。哎呀，谁都爱打趣谁。这她还能不知道？尤其是拿那些最私人的、「嗯、也最神圣的」事情。没什么大不了。就这些；她本不该学说的。
+「请原原本本告诉我，」我说。
+「嗯，爱丽丝姨妈正说着婚姻；鲍沃特小姐笑了笑。爱丽丝姨妈——您知道她那种嘲弄的口气——问她在她那个年纪——鲍沃特小姐的年纪——是怎么学得又妩媚又愤世的。『别忘了，亲爱的，』这是她的原话，『愤世那一边更经磨。』可鲍沃特小姐笑了，把话岔开，问能不能为您头疼的事帮上什么忙。就是那天下午，您记得吗，您正躺着。就这些。」
+「莫德伦先生呢？」
+那白皙的脸颊红了。「哦，珀西开了句玩笑——关于您的。就是他惯常那种缺德的玩笑之一。亲爱的，」——她走过来跪在我身旁，把温柔的手搭上我的肩；「别这副——这副吓人的样子。事情本来就是这样。」
+我把那只手拉下来。它闻起来像素馨花一样新鲜香甜。
+「不用替我操心，苏珊，」我冷冷地说。「把我留给我的蛾子吧。我可以指给你看蝎子和黄蜂，比一只区区骷髅天蛾凶十倍。你以为我在乎吗？嗐，就像你说的，连上帝对他造的我们中的某些人，也免不了开开小玩笑。我早惯了。」
+「别这样，别这样，」她恳求我。「您太累了，您这可怜的小东西。您读啊读啊读个没完。瞧，您的牙齿都在打架。」
+远处一阵微弱的铜锣回响渐渐增强，又消逝。是亚当在敲锣。苏珊本想待我好，把我当一个正常的同类看待。我把那凉凉的手指按上唇。
+「喏，苏珊，」我说，带着快活的嘲弄，「除了我父亲和母亲，我相信你是我头一个亲吻过的人——不论原尺寸还是任何尺寸。一个侏儒的感激！」
+那手指在我唇下极轻微地蜷了一蜷。毫无疑问，我的拥抱里带着一种蛛丝般的触感。
+
+### XLI / 四十一
+===Original===
+
+But a devil of defiance had entered into me. With a face as snakily sweet as I could make it, I made my daintiest bow to Mrs. Monnerie’s guests﻿—to Lord Chiltern, a tall, stiffish man, who blinked at our introduction almost as solemnly and distastefully as had Mrs. Bowater’s Henry, and to Lady Diana Templeton. A glance at this lady reminded me spitefully of an old suspicion of mine that Mrs. Monnerie usually invited her duller friends to luncheon and the clever to dinner. Not that she failed to enjoy the dull ones, but it was in a different way.
+A long, gilded Queen Anne mirror hung opposite my high chair, so that whenever I glanced across I caught sight not only of myself with cheeks like carnations above my puffed blue gown, but also of Adam Waggett. Ever and again his red hand was thrust over my shoulder﻿—the hand that had held the wren. And I was so sick at heart﻿—on yet another wren’s behalf﻿—that I could hardly repress a shudder. Poor Adam; whenever I think of him it is of a good, yet weak and silly man. He has found his Eden, so I have heard, in New Zealand now, and I hope he has forgiven my little share in his life.
+Throughout that dull luncheon my tongue went mincing on and on﻿—in sheer desperation lest anyone should detect the state of mind I was in. With pale eyes Percy sniggered over his soup. Susan was silent and self-conscious. Captain Valentine frowned and nibbled his small moustache. Lady Diana Templeton smiled like a mauve-pink snapdragon, and Mrs. Monnerie led me on. It was my last little success. Luncheon over, I was helped down from my chair, and allowed “to run away.”
+What was it Lord Chiltern was saying? I paused on the threshold: “An exquisite little performance. But isn’t it a little selfish to hide her light under your admirable bushel, Mrs. Monnerie? The stage, now?”
+“The stage!” exclaimed Mrs. Monnerie in consternation. “The child’s as proud as Lucifer. She would faint at the very suggestion. You have heard her deliciously sharp little tongue, but her tantrums! Still, she’s a friendly and docile little creature, and I am very well satisfied with her.”
+“And not merely that”; paced on the rather official voice. “I was noticing that something in the eyes. Almost disconcertingly absent yet penetrating. She thinks. She comes and goes in them. I noticed the same peculiarity in poor Willie Arbuthnot’s.
+
+===Chinese===
+
+可一股反抗的魔鬼已钻进我心里。我摆出一副蛇一般甜的脸，向莫纳里太太的宾客们行了个我最精致的屈膝礼——给奇尔滕勋爵，一位高挑、略倯的先生，引见时他眨着眼，那份郑重与嫌恶，几乎不亚于鲍沃特太太的亨利；也给黛安娜·坦普尔顿夫人。瞤一眼这位夫人，我便恶毒地想起自己一桩旧疑心：莫纳里太太向来请较乏味的朋友吃午饭，请聪明的吃晚饭。倒不是乏味的她不受用，只是受用的方式不同。
+我高椅对面挂着一面安妮女王时代的镀金长镜，因此每逢望过去，我看见的不单是蓬起的蓝裙上头、康乃馨似的双颊的自己，还有亚当·瓦格特。他的红手时不时从我肩头探过来——那只握过鹪鹩的手。我心中那样作呕——为着又一只鹪鹩——几乎压不住一阵战栗。可怜的亚当；每当想起他，我想起的都是一个善良、却软弱而愚蠢的人。听说他如今已在新西兰找到了他的伊甸园；但愿他已宽恕我在他生命里那小小的一份。
+那顿乏味的午餐里，我的舌头一直细步碎行——纯粹出于绝望，生怕有人察觉我的心境。珀西隔着汤，用苍白的眼窃笑。苏珊沉默而拘谨。瓦伦丁上尉皱着眉，小口咬他的小胡子。黛安娜·坦普尔顿夫人笑着，像一朵淡紫粉的金鱼草；莫纳里太太则一路引逗我。这是我最末一次小小的成功。午餐已毕，我被人从椅上抱下，获准“跑开去玩”。
+奇尔滕勋爵在说什么？我在门槛上停住：“一场精美的小小演出。可是，把她藏进您那只可敬的斗底下，莫纳里太太，岂不有点自私？如今这世道，舞台怎么样？”
+“舞台！”莫纳里太太惊惶失色。“这孩子骄傲得跟路西法一样。光提一句她就要晕倒。您已领教过她那张甜里带刀的小嘴了，可她的脾气！不过，她到底是只友好友驯的小东西，我对她非常满意。”
+“还不止呢”；那副近乎官腔的嗓音踱着方步。“我方才留意到她眼睛里的什么。恍惚得出奇，却又透辟。她会思考。她在那双眼睛里来来去去。可怜的威利·阿巴思诺特眼里，我也见过这同一种特质。
+
+===Original===
+
+And this little creature is scarcely more than a child.”
+“I think it is *perfectly* sad, Lord Chiltern,” broke in a reedy, vibrating voice. “In some circumstances it would be *tragic*. It’s a mercy she does not realize﻿ ﻿… *habit*, you know.﻿ ﻿…”
+Listeners seldom hear such good things of themselves. Why, then, was it so furious an eavesdropper that hastened away with a face and gesture worthy of a Sarah Siddons!
+No: my box remained locked. Yet, thought I, as I examined its contents, any dexterous finger could have opened that tiny lock﻿—with a hairpin. And how else could my secret have been discovered? Fleming or Fanny﻿—or both of them: it maddened me to think of them in collusion. I would take no more risks. I tore Mr. Anon’s letter into fragments, and these again into bits yet smaller, until they were almost like chaff. These I collected together and put into an envelope, which I addressed in sprawling capitals to Miss Fanny Bowater, at No. 2.
+Then for a sombre half-hour I communed intensely at the window with my Tank. It was hot and taciturn company﻿—not a breath of air stirred my silk window-blind﻿—yet it managed to convey a few home truths, and even to increase the light a little in which I could look at the “bushel.” There *were* “mercies,” I suppose. Out of the distance rolled the vague reverberation of the enormous city. I watched the sparrows, and they me. When the time came for my afternoon walk, I put on my hat, with eyes fixed on my letter, and, finally﻿—left it behind me.
+Was it for discretion’s sake, or in shame? I cannot say, but I remember that during my slow descent to the empty hall I kept my eyes fixed with peculiar malignity on the milk-white figure of a Venus (not life-size, thank Heaven), who had been surprised apparently in the very act of entering the water for a bathe. Why I singled her out for contempt I cannot say; for she certainly looked a good deal more natural and modest than many of the fine ladies who heedlessly passed her by. It was merely my old problem of the Social Layers over again. And my mind was in such a state of humiliation and discomfort that I hadn’t the energy even to smile at a marble goddess.
+---
+Fanny was awaiting me on my return. A strand of hair was looped demurely and old-fashionedly round each small ear; her clear, unpowdered skin had the faint sheen of a rose.
+
+===Chinese===
+
+——而这个小东西，几乎还是个孩子。”
+“我认为这*十足*可悲，奇尔滕勋爵，”一个细而颤的嗓音插进来。“在某些境况下，这会是*悲剧*。幸而她并不自觉……*习惯*，您知道。……”
+偷听的人难得听见人这样夸自己。那么，何以那个愤然遁去的偷听者，脸上与身段里满是萨拉·西登斯式的悲怆！
+不：我的箱子还锁着。然而，我检视其中物件时想，任何灵巧的手指都能打开那把小锁——用一根发夹。我的秘密还能怎样泄露？弗莱明，或者范妮——或者两人合谋：一想他们串通，我便发狂。我不再冒险了。我把安农先生的信撕成碎片，碎片再撕成更小的碎屑，直到几乎成了谷壳。我把它们拢到一起，装进一只信封，用歪歪扭扭的大写字母写上：范妮·鲍沃特小姐收，二号宅。
+随后，我阴沉地在窗前同我的“水塔”恳谈了半个钟头。那是炎热而缄默的同伴——丝绸窗帘纹丝不动——却仍设法递给我几句逆耳的实话，甚至替我借来看待那只“斗底”的光增添了一点。所谓“幸而”，我想也*确有*。远处滚来庞大城市隐约的回响。我看麻雀，麻雀看我。到了午后散步的时辰，我戴上帽子，眼睛盯着那封信，最后——把它撞在了身后。
+是为谨慎，还是为羞耻？我说不上；只记得缓缓下楼去空荡的门厅时，我的眼睛怀着特别的歹意，死盯住那尊乳白色的维纳斯像（幸而不足真人尺寸）——她显然正要下水沐浴，被抓了个正着。为何单单挑她鄙夷，我说不上；她实在比许多昂然走过她身旁的贵妇，自然得多，也端庄得多。这不过又是我的老难题：“社会阶层”。而我的心正处在一团羞辱与不适里，连对一位大理石女神笑一笑的力气也没有。
+---
+我回来时，范妮正等着我。一绺头发端庄而老式地盘绕着每只小耳朵；她洁净无粉的皮肤泛着玫瑰的微光。
+
+===Original===
+
+She stood, still and shimmering, in the height of pleasant spirits, yet, I thought, watchful and furtive through it all. She had come, she said, to congratulate me on my “latest conquest.”
+Mrs. Monnerie, she told me, had been pleased with my entertainment of the late First Commissioner of﻿—was it Good Works? But I must beware. “Once a coquette, Midgetina, soon *quite* heartless,” she twitted me.
+To which I called sourly, as I stood drying my hands, that pretty compliments must be judged by where they come from.
+“Come from, indeed,” laughed Fanny. “He’s a positive Peer of the Realm, and baths, my dear, every morning in the Fount of Honours. You wouldn’t be so flippant if﻿ ﻿… hallo! what’s this? A letter﻿—addressed to *me*! Where on earth did this come from?”
+Heels to head, a sudden heat swept over me. “Oh,” said I hollowly, “that’s nothing, Fanny. Only a little joke. And now you are here﻿—But surely,” I hurried on, “you don’t really like that starched-up creature?”
+But Fanny was holding up my envelope between both her thumbs and forefingers, and steadily smiling at me, over its margin. “A joke, Midgetina; and one of your very own. How exciting. And how bulgy. May I open it? I wouldn’t miss it for the world.”
+“Please, Fanny, I have changed my mind. Let me have it. I don’t feel like jokes now.”
+“But honestly, *I* do. Some jokes have such a deliciously serious side. Besides, as you have just come in, why didn’t this go out with you?” To which I replied stubbornly that it was not her letter; that I had thought better of it; and that she had no right to question me if I didn’t want to answer.
+“I see.” Her voice had glided steadily up the scale of suavity. “It’s a bit more of the dead past, is it? And you don’t like the﻿—the fragrance. But surely, if we are really talking about rights﻿—and, according to my experience, there are none too many of them knocking about in this world﻿—surely I have the right to ask what pulpy mysteries are enclosed in an envelope addressed to me in what appears to be a feigned ca﻿—calligraphy? Look. I am putting the thing on the floor so that we shall be on﻿—well﻿—fairly equal terms. Even your sensitive Sukie could not be more considerate than that, could she? All I want to know is, what’s inside that envelope? If you refuse to say, well and good. I shall retire to my maidenly couch and feed on the blackest suppositions.”
+
+===Chinese===
+
+她亭亭立着，光润明洁，兴致高到了顶点；然而我想，那高兴致底下，处处是警惕与鬼祟。她来，她说，是恭贺我“最新征服”的。
+莫纳里太太，她告诉我，对我款待那位前任总署长官很满意——善政总署，是不是？可我得当心。“一成了卖弄风情的人，小侏儒蒂娜，很快就会*全然*没心没肺。”她打趣我。
+我站在那里擦手，酸酸地回敬：动听的恭维，得看出自何处。
+“出处，说得好，”范妮笑道。“他可是货真价实的王国贵族，亲爱的，每天早晨都在‘荣誉之泉’里沐浴。你就不该这么轻佻，要是……哎呀！这是什么？一封信——写给我的！这到底是哪儿来的？”
+从脚跟到头顶，一股热浪葛地卷过我。“哦，”我空空地说，“没什么，范妮。不过一个小玩笑。既然你来了——不过说真的，”我赶紧往下赶，“你当真喜欢那个浆得笔挺的家伙？”
+可范妮正把我的信封夹在两手的拇指与食指间举着，隔着封缘稳稳地朝我笑。“玩笑，小侏儒蒂娜；还是你自家的独一份。多带劲。还这么鼓。能拆吗？说什么我也不能错过。”
+“求你，范妮，我改主意了。给我吧。我现在没有玩笑的兴致。”
+“可说老实话，*我*有。有的玩笑，庄重的那一面妙不可言。再说，你刚进门——这信怎么没随你一块儿出去？”我倯强地回她：这不是她的信；我已回心转意；我不想答的话，她无权盘问。
+“我明白了。”她的嗓音沿着温文的音阶一路滑升。“又是那死去的过去的一角，是吧？你不喜欢那——那股香气。可说真的，既然讲起权利来——依我的经验，这世上流荡的权利本就不多——我当然有权问问：一只写着我名字、字迹疑似伪装的笔——笔迹的信封里，究竟封着什么湿软的秘密？瞧。我把它搁到地板上，这样咱们就算——呢——大致平等。就连你那位敏感的苏琪，也体贴不过如此了吧？我只想知道：那信封里是什么？你若不肯说，也好。我便退回我的闺榻，以最黑的揣测为食。”
+
+===Original===
+
+It was a cul-de-sac; and the only thing to do was to turn back boldly and get out of it.
+“Well, Fanny; I have told you that I thought better of sending it. But I am not ashamed. Even if I am wrong, I suppose you are at liberty to have your little jokes too, and so is Percy Maudlen. It’s a letter, torn up; that’s all.”
+“A letter﻿—so I guessed. Who from?”
+I gazed at her silently.
+“Yes?”
+“It’s hateful of you, Fanny.﻿ ﻿… From the hunchback.”
+Her astonishment, surely, could not have been pretence. “And what the devil, you dear, stammering little midgelet, has your miserable little hunchback to do with me? Why send his scrawls to *me*﻿—and in bits?”
+“Because,” said I, “I thought you had been making fun of him and me to﻿—the others.”
+The light hands lifted themselves; the dark head tilted a little back and askew. “*What* a roundabout route,” she sighed. But her face was false to the smooth, scornful accents. “So you suspected me of spying on you? *I* see. And gentle Susan Monnerie was kind enough to smear a little poison on the fangs. Well, Midgetina love, I tell you this. It’s safer sometimes to lose your reputation than your temper. But there’s a limit﻿—”
+“Hush,” I whispered, for I had sharper ears than Fanny even when rage had not deafened her own. I pounced on the envelope﻿—but only just in time.
+“It’s Mr. Percy, miss,” announced Fleming, “and may he come in?”
+“Hallo!” said that young man, lounging greyly into view, “a bad penny, Miss M. I happened to be passing Buszard’s just now, and there was the very thing! Miss Bowater says you have a sweet tooth, and they really are rather neat.” He had brought me the daintiest little box of French doll bonbons. I glared at it; I glared at him﻿—hardly in the mood for any more of his little jokes﻿—not even one tied up with pale-blue ribbon.
+“There’s another thing,” he went on. “Susan told us that your birthday was coming along﻿—August 25th, isn’t it? And I have proposed a Grand Birthday Party, sort of general rag. Miss M. in the Chair. Don’t you think it’s a ripping idea of mine, Miss Bowater?”
+“*Most* ripping,” said Fanny, meeting his long, slow, sneaking glance with a slight and seemingly involuntary lift of her narrow shoulder. A long look I could not share passed between them; I might have been a toy on the floor.
+“But you don’t look positively in the pink,” he turned to me. “Now, does she? Late hours, eh?
+
+===Chinese===
+
+这是一条死巷；唯一的法子，是壮着胆折回去，走出它。
+“这样吧，范妮；我已说过，我回心转意没寄它。可我并不羞愧。就算我错了，我想你也尽可以开你的小玩笑，珀西·莫德伦也一样。这是一封信，撕碎的；仅此而已。”
+“一封信——我猜着了。谁的？”
+我默默望她。
+“嗯？”
+“你真可恶，范妮。……那个驼背的。”
+她那份惊讶，决装不出来。“那你这可爱的、结结巴巴的小蠓子儿，你那位可怜的小驼背，同我究竟有哪门子相干？干吗把他的涂鸦送给*我*——还切成碎块？”
+“因为，”我说，“我以为你一直拿他和我取笑——讲给那些人听。”
+那双轻盈的手举了起来；深色的头微微后仰、侧偏。“*多么*迂回的一条路。”她叹道。可她的脸，配不上那副平静轻蔑的语调。“这么说，你疑心我暗中监视你？*我*明白了。温柔的苏珊·莫纳里又好心地在毒牙上抹了一层毒。好吧，小侏儒蒂娜亲爱的，我告诉你这个：有时丢了名声，也比丢了脾气安全。可凡事有个限度——”
+“嘘，”我悄声道，因为纵然怒火烧聋了范妮的耳朵，我的耳朵仍比她尖。我扑向信封——堪堪来得及。
+“是珀西先生，小姐，”弗莱明通传，“他可以进来吗？”
+“哈啰！”那位青年懒散地、灰扑扑地踱进视野，“一块癞钱，又滚回来啦，M小姐。我方才碰巧路过巴扎德，正撞见这玩意儿！鲍沃特小姐说您爱吃甜，这东西也真叫精致。”他给我带来一盒最玲珑的法国娃娃糖果。我瞪那盒子；瞪他——实在没心情再领受他的小玩笑——哪怕是系着淡蓝缎带的也不行。
+“还有一桩，”他续道。“苏珊告诉我们，您的生日快到了——八月二十五，对不对？我提议办一场盛大的生日会，大伙儿胡闹一场那种。M小姐坐主席。您说我的主意妙不妙，鲍沃特小姐？”
+“*妙极*了。”范妮说，迎着他那悠长、迟缓、偷偷摸摸的一瞤，瘦窄的肩膀似是不由自主地微微一耸。一道我无缘分享的长长的对视在他们之间通过；我简直是地板上的一件玩具。
+“可你瞧着实在算不得红润，”他转向我。“是不是啊？熬夜熬的，嗯？
+
+===Original===
+
+You look crumpled, doesn’t she? Cherry, too: we must have in another Vet.” The laugh died on his long lips. His eyes roved stealthily from point to point of the basking afternoon room, then once more sluggishly refastened on Fanny. I sat motionless, watching his every turn and twist, and repeating rapidly to myself, “Go away, my friend; go away, go away.” Some nerve in him must have taken the message at last, or he found Fanny’s silence uneasy. He squinnied a glinting, curious look at me, and as jauntily as self-consciousness permitted, took his departure.
+The door shut. His presence fainted out into a phantasm, and that into nothing at all. And for sole evidence of him basked on my table, beneath a thread of sunlight, his blue-ribboned box.
+“*Is*n’t he a ninny?” sighed Fanny. “And yet, my dear: there﻿—but for the grace of God﻿—goes Mr. Fanny Bowater.”
+Her anger had evaporated. There stood my familiar Fanny again, slim as a mast, her light eyes coldly shining, her bearing, even the set of her foot showing already a faint gilding of Mrs. Monnerie. She laughed﻿—looking straight across at me, as if with a challenge.
+“Yes, my dear, it’s quite true. I’m not a bit cross now. Milk and Honey. So you see even a fool may be a lightning conductor. I forgive,” she pouted a kiss from the tips of her fingers, “I forget.”
+And then she was gone too, and I alone. What an easy, consoling thing﻿—not to care. But though Fanny might forgive, she must have found it unamusing to forget. The next evening’s post brought me an exquisitely written little fable, signed “F. B.,” and entitled *Asteroida and the Yellow Dwarf*. I couldn’t enjoy it very much; though no doubt it must have been exceedingly entertaining when read aloud.
+Still Fanny did not *care*. While I myself was like those railway lines under the green bank I had seen on my journey to Lyme Regis. A day’s neglect, a night’s dews, and I was stained thick with rust. A dull and heedless wretchedness took possession of me. The one thought that kept recurring in every instant of solitude, and most sharply in those instants which pounced on me in the midst of strangers, was, how to escape.
+I put away the envelope and its contents into my box again. And late that night, when I was secure from interruption, I wrote to Wanderslore.
+
+===Chinese===
+
+你瞧着皱巴巴的，是不是？彻丽也是：又得请一位兽医了。”笑声在他长长的唇上熄灭。他的眼睛鬼祟地在这午后暖洋洋的房间里逐点逡巡，随后又懒懒地重新钉住范妮。我一动不动坐着，看他每一扭每一拐，心里飞快地念：“走吧，我的朋友；走吧，走吧。”他体内某根神经想必终于收到了讯息，或是觉得范妮的沉默不好受。他斜眼溜来一道闪亮而好奇的目光，随即在自我意识的许可范围内尽量轻快地告辞了。
+门合上。他的存在感淡成一缕幻影，幻影又淡成乌有。唯一能证明他来过的，是我桌上一缕阳光下沐着的、那系蓝缎带的盒子。
+“他*岂不是*个蠢货？”范妮叹道。“然而，亲爱的：若非上帝恩典，站在那儿的，就是范妮·鲍沃特先生。”
+她的怒气已蒸发殆尽。我熟悉的那个范妮又立在那里：纤瘦如桅杆，浅色的眼睛冷冷发亮，那做派——连站立的脚法——都已镀上莫纳里太太的一层淡金。她笑了——直直望向我，仿佛下一道战书。
+“是，亲爱的，全是真的。我此刻一点不恼了。牛奶与蜂蜜。你瞧，连傻瓜也能当避雷针。我饶恕，”她从指尖啄出一个飞吻，“我忘却。”
+随后她也去了，只剩我一人。不在乎——这是何等轻易、何等慰藉的事。可范妮虽能饶恕，忘却之于她想必乏味。次日傍晚的邮班，送来一篇写得玲珑剔透的小寓言，署名“F. B.”，题名《小行星与黄矮人》。我没大能领受；虽然朗读出来，想必极尽妙趣。
+范妮终究不*在乎*。而我呢，像去莱姆里吉斯路上所见绿堤下那几条铁轨：一天的怠慢、一夜的露水，便锈迹斑斑。一种沉钝而不自知的凄惶占据了我。在每一个独处的瞬间——尤其在那人群中突然扑上我的瞬间——反复浮现的念头只有一个：如何逃走。
+我把信封和里面的碎屑重新收进箱子。当夜深人静、再无人打扰时，我给旺德斯洛写了信。
+
+===Original===
+
+Nibbling a pen is no novelty to me, but never in all my life have I spent so blank and hideous an hour merely in the effort to say No to one simple question so that it should sound almost as pleasant as Yes, and far more unselfish. “Throw the stone,” indeed; when my only desire was to heal the wound it might make.
+Thank goodness my letter was kinder than I felt. My candelabra burned stilly on. Cold, in the blues, I stood in my dressing-gown and spectacling my eyes with my hands, looked out of the chill glass into the London night. Only one high garret window shone out in the dark face of the houses.﻿ ﻿… Who, where, was Willie Arbuthnot with the peculiar eyes? Had Lord Chiltern a tank on his roof﻿—his backyard? What a fool I had been to abandon myself and come here. If they only knew how I despised them. And the whole house asleep. So much I despised them that not until I was dressing the following morning did I stoop into my Indian mirror to see if I could discover what Lord Chiltern had meant.
+During the next few weeks Mrs. Monnerie﻿—with ample provocation﻿—almost yawned at sight of me. In a bitter instant of rebellion our eyes met. She detected the “ill-wish” in mine, and was so much taken aback by it that I should hardly have recognized the set face that glared at me as hers at all. Well, the fancier had wearied of her fancy﻿—that was all. If I had been just an ordinary visitor, she would soon have washed her hands of me. But I was notorious, and not so easily exchanged as bronchitic Cherry had been for her new Pekinese, Plum.
+Possibly, too, the kind of aversion she now felt against me was a closer bond than even virtuosity or affection. She would sit with a sullen stare under her heavy eyelids watching me grow more and more heated and clumsy over my scrap of embroidery or my game of Patience. Meanwhile Chakka would crack his nut, and with stagnant eye sidle thievishly up and down the bars of his cage; while Plum gobbled up dainties or snored on his crimson cushion. We three.
+Usually I was left pretty much alone; and what plans Mrs. Monnerie was turning over to dispose of me were known only to herself. What to do; where to hide; how to “make myself small” during those torpid August days, I hardly knew. My one desire was to keep out of sight.
+
+===Chinese===
+
+咬笔杆于我不是新鲜事；可我平生从未为着把一个简单的“不”字说得几乎同“好”一样悦耳、还远显得无私，熬过如此空白、如此难堪的一个钟头。何止“扔石头”；我唯一的愿望，是治愈它可能砸出的伤。
+谢天谢地，我的信比我的心肠仁慈。烛台静静燃着。又冷又沮丧，我裹着晨袍站着，双手圈在眼上作镜架，隔着冰凉的玻璃望进伦敦的夜。漆黑的楼面上，只有一扇高高的阁楼窗亮着。……那个眼神奇特的威利·阿巴思诺特，是谁？在哪儿？奇尔滕勋爵的屋顶上——后院里——也有一座水塔吗？我竟自暴自弃跑到这里来，多么傻。他们若知道我多么鄙视他们就好了。而满宅都睡着。我鄙视他们鄙视到这步田地：直到次日清晨穿衣，才俯身凑进我的印度镜，看看能否发现奇尔滕勋爵那话的意思。
+随后几个星期，莫纳里太太——也不无充分的缘由——一见我几乎要打哈欠。一次怨苦的反叛瞬间，我们的目光相遇了。她捉到了我眼里那道“凶光”，惊愕得那一张绷紧瞪视我的脸，我简直认不得是她的。唉，收藏家对自己的藏品腻了——不过如此。我若只是寻常宾客，她早净手撞开我了。可我是件名物，不像害支气管炎的彻丽那样，说换就换成她的新京巴“普拉姆”。
+说不定，她此刻对我怀的这层憎厌，比才艺或宠爱还是更紧的一种联结。她会坐在那儿，厚重眼睑下闷闷地瞪着，看我对着一小方刺绣或一局单人牌戏，越来越心浮气躁、笨手笨脚。其间，查卡磕着它的坚果，眼球呆滞，鬼鬼祟祟地在笼栏间蹭来蹭去；普拉姆则吞食珍馐，或猩红垫上打鼾。我们仨。
+通常并没人来扰我；至于莫纳里太太翻来覆去盘算着怎样打发了我的那些计划，只有她自己知道。做什么；藏哪儿；在那八月滞闷的日子里怎样“把自己变小”——我全不知晓。我唯一的愿望，是躲开众人的眼。
+
+===Original===
+
+One afternoon, I remember, after brooding for some hours under a dusty lilac bush in the Square garden, I strayed off﻿—my eyes idly glancing from straw to hairpin to dead match in the dust﻿—down a narrow deserted side street that led to a Mews. A string of washing hung in the sunlight from the windows. Skirting a small public house, from which the smell of beer and spirits vapoured into the sunshine, I presently found myself in a black-green churchyard among tombstones.
+A clear shadow slanted across the porch, the door of the church stood open, and after pausing for a moment on its flagstones, I went in. It was empty. Stone faces gazed sightlessly from its walls. Two red sanctuary lamps hung like faint rubies in the distant chancel. I dragged out a cushion and sat down under the font. The thin, cloudy fragrance that hung in the gloom of the coloured windows stole in through my nostrils, drugged my senses. Propping my chin on my hands, I looked up through the air into the dark roof. A pendulum ticked slowly from on high. Quiet began to steal over me﻿—long centuries of solitude had filled this vacancy as with a dream.
+It was as if some self within me were listening to the unknown﻿—but to whom? I could not answer; I might as well have been born a pagan. Was this church merely the house of a God? There were gods and temples all over the world. Was it a house of *the* God? Or only of “their” God? In a sense I knew it was also *my* God’s, but how much more happily confident of His secret presence I had been in wild-grown Wanderslore. Did this mean that I was actually so much alone in my world as to be different from all other human beings?
+A fluttering panic swept through my mind at the muffled thumping of the invisible pendulum. I had forgotten that time never ceased to be wasting. And the past stretched its panorama before my eyes: No. 2; the public house with the solitary thinking man I had seen, pot in hand, staring into the sawdust; and this empty, cavernous silence. Then back and back﻿—Lyme Regis, Mrs. Bowater’s﻿—and Fanny, Lyndsey, my mother and father, the garden. No sylphs of the air, no trancing music out of the waters now! It was as if the past were surrounded with a great wall; and the future clear and hard as glass. You might explore the past in memory: you couldn’t scale its invisible walls.
+And there was Mr.
+
+===Chinese===
+
+记得一天下午，在广场花园一丛蒙尘的丁香下闷坐了几个钟头之后，我信步走开了——眼睛懒懒地扫过尘土里的草秆、发夹、火柴头——拤进一条通往马厩巷的窄而冷清的侧街。一线晾晒的衣物从窗口垂在阳光里。绕过一家小酒馆——啤酒和烈酒的气味蒸腾进日光——不多时，我发现自己已置身一座黑绿色的教堂墓园，坟碑之间。
+清晰的影子斜过门廊，教堂的门开着，我在石阶上略停了停，走了进去。里面空无一人。石雕的脸从墙上无目地凝望。两盏红色的圣坛灯，悬在远处唱诗班席，像两粒黯淡的红宝石。我拖出一只跪垫，在圣水盆下坐定。彩色玻璃的幽暗里悬浮的那缕稀薄而迷蒙的香气，悄悄钻进我的鼻孔，麻醉了我的感官。我双手支着下巴，透过空气仰望幽暗的屋顶。一具钟摆自高处缓缓滴答。静谧开始偷偷漫上我——漫长的世纪积下的孤寂，已把这份空虚填得像一场梦。
+仿佛我体内某个自我，正在倾听那未知者——可听的是谁？我答不上；我不啻生来就是个异教徒。这座教堂仅仅是一位神明的宅邸吗？世上到处是神明与庙宇。它是*那位*上帝的宅邸吗？还是仅属“他们的”上帝？某种意义上，我知道它也属*我的*上帝；可是在野生的旺德斯洛，我对祂隐秘临在的信心，曾何等快乐笃定。这岂不意味着，我在我的世界里，竟孤独得与全人类都不同了？
+看不见的钟摆闷闷一击，一阵扑翅似的恐慌扫过我心。我竟忘了时间从不停止虚掷。过去在我眼前铺开画卷：二号宅；那家酒馆里我曾见的孤身的沉思者，执杯望进锯末；还有这空洞的寂静。再退，再退——莱姆里吉斯，鲍沃特太太家——还有范妮，琳德赛，我的父母，园子。如今再没有空气的精灵，再没有水面传来的迷醉乐音！仿佛过去围着一道高墙；未来则明澈坚硬如玻璃。过去你尽可以在记忆里探察：你却攀不上它那无形的墙。
+还有克林布尔——
+
+===Original===
+
+Crimble﻿—an immeasurable distance away; yet he had still the strange power to arrest me, to look out on me in my path. Must the future be all of its piece? I stopped thinking again, and my eyes wandered over my silk skirt and shoes.
+My ghost! there was no doubt I was an exceedingly small human being. It may sound absurd, but I had never *vividly* realized it before. And how solemnly sitting there﻿—like a spider in wait for flies. “For goodness’ sake, Miss M.,” I said to myself, “cheer up. You are being deadly dull company﻿—always half afraid. They daren’t really do anything to you, you know. Face it out.” And even while I was muttering, I was reading the words cut into a worn tombstone at my feet: “Jenetta Parker”﻿—only two-and-twenty, a year older than I. Yet she had lain here for two whole centuries and more. And beneath her name I spelled out her epitaph:﻿—
+
+> “Ah, Stranger, breathe a sigh:
+
+For, where I lie,
+
+Is but a handful of bright Beauty cast:
+
+It was; and now is past.”
+
+I repeated the words mechanically again and again; and, as if in obedience to her whisper, a much more niggardly handful of none too bright a beauty did breathe a sigh and a prayer﻿—part pity, part melancholy, and all happiness and relief. I kissed my hand to Jenetta; crossed myself and bowed to the altar﻿—dulled gems of light the glass﻿—and emerged into the graveyard. A lamp had been lit. An old man was shuffling along behind me; he had come to lock up the church. For an instant I debated whether or not to scuttle off down the green-bladed cobbles of the Mews and﻿—trust my luck. No: the sight of a Punch and Judy man gobbling some food out of a newspaper at the further corner scared me out of *that* little enterprise. Dusk was settling; and I edged back as fast as I could to No. 2.
+But it did me good﻿—that visit. It was as if I had been looking back and up at my own small skull on a high shelf in some tranquil and dingy old laboratory﻿—a few bottles, a spider’s web, and an occasional glint of moonlight. How very brief the animation for so protracted a peace.
+
+===Chinese===
+
+——先生，隔着无可计量的远；却仍持有那股奇力，能攋住我，在我路上向外望我。未来必得是浑然一块吗？我又止了思，目光游过我的绸裙和鞋。
+天哪！毫无疑问，我是个极小的人。听着荒唐，可我此前从不曾*鲜活地*意识到这一点。而且坐在那里多么庄严——像一只守候苍蝇的蜘蛛。“看在老天分上，M小姐，”我对自己说，“振作。你这同伴乏味得要命——总是一半在怕。他们其实不敢把你怎样，你知道。撑到底。”我一面咕哝，一面已读起脚边一方磨旧墓碑上镌的字：“珍妮塔·帕克”——年仅二十二，比我大一岁。她却已在此躺了整整两个世纪还多。我在她名字底下，拼出了她的碑铭：——
+
+> “啊，过客，请叹息一声：
+> 因我长眠之处，
+> 不过是一掬明媚的美，撒落尘中：
+> 曾在；而今已成空。”
+
+我机械地把这几句念了一遍又一遍；而仿佛遵着她的低语，一掬远不及她明媚、也吝啬得多的美，果真叹出了一口气、一段祷词——半是怜惜，半是忧郁，而全是幸福与解脱。我朝珍妮塔飞了个吻手；在胸前画了十字，向圣坛一躬身——玻璃是几粒黯淡的光宝石——便步出墓园。灯已点亮。一个老人趿沓着跟在我身后；他是来锁教堂的。有一瞬我盘算要不要顺着马厩巷绿苔卵石一溜了之——碰碰运气。不：远处街角一个潘趣先生正就着报纸大嚼什么，这一幕把我那桩小事业吓黄了。暮色四合；我贴着边，尽快赶回二号宅。
+可这一趟于我有益。仿佛我曾回头仰望，望见自己那小小的头骨，搁在某间安静而昏暗的老实验室的高架上——几只瓶子，一张蛛网，偶尔一缕月光。如此绵长的安宁，衬托得那段生气何其短促。
+
+### XLII / XLII
+===Original===
+
+Susan’s visits to her aunt were now less frequent. Percy’s multiplied. Duty seemed to have become a pleasure to him. Mrs. Monnerie’s gaze would rest on him with a drowsy vigilance which it was almost impossible to distinguish from mere vacancy of mind. He was fortunate in being her only nephew; unfortunate in being himself, and the son of a sister to whom Mrs. Monnerie seemed very little attached. Still, he appeared to be doing his best to cultivate his aunt’s graces, would meander “in attendance” round and round the Square’s square garden, while Fanny’s arm had now almost supplanted Mrs. Monnerie’s ebony cane. When Mrs. Monnerie was too much fatigued for this mild exercise, or otherwise engaged, there was still my health to consider. At least Fanny seemed to think so. But since Percy’s conversation had small attractions for me, it was far rather he who enjoyed the experience; while I sat and stared at nothing under a tree.
+At less than nothing﻿—for I was staring, as usual, chiefly at myself. I seemed to have lost the secret of daydreaming. And if the quantity of aversion that looked out of my eyes had matched its quality, those piebald plane-trees and poisonous laburnums would have been scorched as if with fire. I shall never forget those interminable August days, besieged by the roar and glare and soot and splendour and stare of London. All but friendless, absolutely penniless, I had nothing but bits of clothes for bribes to keep Fleming from mutiny. I shrank from making her an open enemy; though I knew, as time went on, that she disrelished me more and more. She would even keep her nose averted from my clothes.
+As for Fanny, to judge from her animation when Susan and Captain Valentine broke in upon us, I doubt if anybody less complacent than Percy would not have realized that she was often bored. She would look at him with head on one side, as if she had been painted like that forever and ever in a picture. She could idly hide behind her beauty, and Percy might as well have gone hunting Echo or a rainbow. She could make corrosive remarks in so seducing a voice that the poor creature hardly knew where the smart came from. He would exclaim, “Oh, I say, Miss Bowater!” and gape like a goldfish.
+
+===Chinese===
+
+苏珊来探望姑母的次数如今少了。珀西的却成倍增加。尽孝道在他似乎成了一桩乐事。莫纳里太太的目光落在他身上，带着一种昏昏欲睡的警觉，简直无从同纯粹的心不在焉区分开。他幸而是她唯一的侄子；不幸是他这个人本身，又是一位莫纳里太太似乎素来不亲的妹妹的儿子。尽管如此，他显然在竭力培植姑母的欢心，「随侍在侧」，绕着广场那方方整整的花园一圈又一圈地打转；而范妮的手臂，如今几乎取代了莫纳里太太的乌木手杖。莫纳里太太懒得做这项温和的运动、或另有安排时，还有我的健康需要关心。至少范妮似乎是这么想的。可既然珀西的谈话于我少有吸引力，受用这番经历的倒多半是他；而我坐在一棵树下，望着虚空出神。
+比虚空还不如——因为我照例望的主要是我自己。我好像丢失了做白日梦的诀窍。倘若我眼睛里射出的厌恶，分量同它的质地相称，那些斑驳的悬铃木和有毒的金链花早被灼得像过了火。我永远忘不了八月里那些没完没了的日子：被伦敦的吼声、强光、煤烟、浮华与逼视团团围困。朋友几乎绝迹，身无分文，我只剩些零碎衣裳作贿赂，好叫弗莱明不至于喍变。我不敢把她惹成公然的仇敌；虽然我明白，日子越久，她越厌憎我。她甚至连鼻子都不肯朝我的衣裳偏一偏。
+至于范妮——只要看看苏珊和瓦伦丁上尉闯进来时她那股活泛劲儿，我怀疑，凡是不像珀西这么自我感觉良好的人，没有看不出她常常在厌烦。她会歪着头望他，仿佛一幅画里，她被永远永远就画成那个姿势。她可以懒懒地躲进自己的美后面，珀西想追她，不啻去追回声或追彩虹。她能用那样迷人的嗓音说出那样刻薄的话，可怜的家伙简直不知道疼从何来。他只会喊：「哦，我说，鲍沃特小姐！」然后像条金鱼似的张着嘴。
+
+===Original===
+
+Solely, perhaps, to have someone to discuss herself with, Fanny so far forgave and forgot my shortcomings as to pay me an occasional visit, and had yawned how hideously expensive she found it to live with the rich. But the only promise of help I could make was beyond any possibility of performance. I promised, none the less, for my one dread was that she should guess what straits I was in for money.
+It is all very well to accuse Percy Maudlen of goldfishiness. What kind of fish was I? During the few months of my life at Mrs. Monnerie’s﻿—until, that is, Fanny’s arrival﻿—she had transported her “Queen Bee,” as she sometimes called me, to every conceivable social function and ceremony, except a deathbed and a funeral. Why had I not played my cards a little more skilfully? Had not Messrs. de la Rue designed a pack as if expressly for me, and for my own particular little game of Patience? If perhaps I had shown more sense and less sensibility; and had not been, as I suppose, in spite of all my airs and flauntings, such an inward young woman, what altitudes I might have scaled. Mrs. Monnerie, indeed, had once made me a promise to present me at Court in the coming May. It is true that this was a distinction that had been enjoyed by many of my predecessors in my own particular “line”﻿—but I don’t think my patroness would have dished me up in a pie.
+That being so, my proud bosom might at this very moment be heaving beneath a locket adorned with the royal monogram in seed pearls, and inscribed, “To the Least of her Subjects from the Greatest of Queens.” Why, I might have been the most talked-of and photographed débutante of the season. But I must beware of sour grapes. “There was once a Diogenes whom the gods shut up in a tub.”﻿—Poor Mr. Wagginhorne, he had been, after all, comparatively frugal with his azaleas.
+In all seriousness I profited far too little by Mrs. Monnerie’s generosities, by my “chances,” while I was with her. I just grew hostile, and so half-blind. Many of her friends, of course, were merely wealthy or fashionable, but others were just natural human beings. As Fanny had discovered, she not only delighted in people that were pleasant to look at. She enjoyed also what, I suppose, is almost as rare, intelligence.
+The society “Beauties,” now?
+
+===Chinese===
+
+也许纯粹为了找个能谈论她自己的人，范妮多少宽宥并忘却了我的短处，偶尔还来看我一趟，还打着哈欠说过，同阔人住在一起，开销贵得骇人。可我唯一能许诺的帮助，是根本无从兑现的。我还是许了，因为我最怕的，就是让她猜出我在钱上陷得多窘。
+指责珀西·莫德伦金鱼气，倒也容易。我自己又是哪一种鱼呢？在莫纳里太太府上的那几个月——也就是范妮到来之前——她把她那只「蜂王」——她有时这样叫我——载去了想得出的每一种社交应酬与典礼，只除了临终榻和葬礼。我怎么就没把手里的牌打得再精些？德拉鲁公司那副牌，岂不是像是专为我、专为我个人那一局小小的单人牌戏设计的么？倘若我当时多些见识、少些敏感；倘若我尽管百般做张做致，内里却不是这样一个向里的女子，我本可以爬到多高。莫纳里太太确实许过我，来年五月引我进宫觐见。不错，在我这一特别的「行当」里，我的许多前辈都享过这份恩荣——可我不信我的恩主会把我做成肉饼端上去。
+果真那样，此刻我高傲的胸脯底下，可能正起伏着一枚坠盒，缀着细珍珠嵌的皇家花押，刻着「最伟大的女王致她最微末的臣民」。嘐，我本可能成为这一季最惹议论、最上镜的初入社交者。可我得提防酸葡萄。「从前有个第欧根尼，众神把他关进一只木桶。」——可怜的瓦金霍恩先生，如今想来，他在杜鹃花上还算节制的了。
+说正经的，在莫纳里太太身边的那些日子，我对她的慷慨、对我的那些「机会」，受用得太少了。我只是一味树敌，于是半盲了。她的朋友里，固然许多不过是有钱或时髦，可另一些，恰恰是自然的人。正如范妮所发现的，她不仅喜爱耐看的人。她也欣赏智力——我想，这几乎是同样稀罕的东西。
+至于交际场里的那些「美人」呢？
+
+===Original===
+
+To be quite candid, and I hope without the least tinge of jealousy, I think they liked the look of me﻿—well, no better than I liked the look of excessively handsome men. These exotics of either sex reminded me of petunias﻿—the headachy kind, that are neither red nor blue, but a mixture. I always felt when I looked at them that they knew they were making me dizzy. Yet, as a matter of fact, I could hardly see their beauty for their clothes. It must, of course, be extremely difficult to endure *pure* admiration. True, I never remember even the most tactful person examining me for the first time without showing some little symptom of discomposure. But that’s a very different thing.
+There was, however, another kind of beauty which I loved with all my heart. It is difficult to express what I mean, but to see a woman whose face seemed to be the picture of a dream of herself, or a man whose face was absolutely the showing of his own mind﻿—I never wearied of that. Or, at any rate, I do not now; in looking back.
+So much for outsides. Humanity, our old cook, Mrs. Ballard, used to say, is very like a veal and ham pie: its least digestible part is usually the crust. I am only an amateur veal and ham pieist; and the fact remains that I experienced just as much difficulty with what are called “clever” people. They were like Adam Waggett in his Sunday clothes﻿—a little too much of something to be quite all there. I firmly believe that what one means is the best thing to say, and the very last thing, however unaffected, most of these clever people said was seemingly what they meant. Their conversation rarely had more than an intellectual interest. You asked for a penny, and they gave you what only looked like a threepenny bit.
+Perhaps this is nothing but prejudice, but I have certainly always got on very much better with stupid people. Chiefly, perhaps, because I could share experiences with them; and the latest thoughts did not matter so much. Clever men’s﻿—and women’s﻿—experiences all seem to be in their heads; and when I have seen a rich man clamber through the eye of a needle, as poor Mr. Crimble used to say, I shall keep my eyes open for a clever one attempting the same feat. It had been one of my absurd little amusements at Mrs.
+
+===Chinese===
+
+坦白说——但愿不带半点醋意——我想他们喜欢看我的样子，嗯，也就同我喜欢看过分俊美的男人相仿。这两性的奇卉异葩让我想起矮牵牛——叫人头痛的那一种，不红不蓝，红蓝掺半。每逢望着他们，我总觉得他们自己也知道，他们正把我看得发晕。可实际上，他们衣裳底下那点美，我几乎看不出来。当然，忍受*纯粹的*仰慕，必定难乎其难。不错，我从不记得有谁——哪怕最圆通的人——头一回打量我时不露一点小小的失态。但那完全是另一回事。
+然而还有另一种美，是我全心爱着的。这意思很难说清：看见一张女人的脸，仿佛正是她自己一场梦的写照；或一张男人的脸，干脆就是他自己心性的昭示——这样的脸，我看不厌。或者说，如今回首时，看不厌。
+外表就说这么多。人性这东西，我们那位老厨娘巴拉德太太常说，很像牛肉火腿馅饼：最难消化的往往是那层酥皮。我不过是个业余的馅饼品鉴家；而事实是，对付所谓的「聪明」人，我一样地费劲。他们就像穿了礼拜天礼服的亚当·瓦格特——某样东西多了那么一点，人就全然不在场了。我坚信，心里想的就是最好的话；可这些聪明人，无论多么不矫饰，最后才说的、几乎从不说的，偏偏是他们心里想的。他们的谈话难得有超出智识趣味的价值。你讨一便士，他们给你的，只是个看着像三便士的玩意儿。
+也许这纯属成见，可我同笨人相处，向来好得多。多半是因为，同他们我还分享得了经验；最新的思想无关紧要。聪明人——无论男女——的经验仿佛全装在脑袋里；等哪天我看见哪个阔人从针眼里爬了过去——照可怜的克林布尔先生的说法——我一定睁大眼睛，看哪个聪明人也来一试身手。在鲍沃特太太家，我那点荒唐的小消遣之一，便是想象自己置身奇境——
+
+===Original===
+
+Bowater’s to imagine myself in strange places﻿—keeping company with a dishevelled comet in the cold wilds of space, or walking about in the furnaces of the Sun, like Shadrach and Abednego. Not so now. Yet if I had had the patience, and the far better sense, to fix my attention on anyone I disliked at Mrs. Monnerie’s so as to enter *in*; no doubt I should so much have enlarged my inward self as to make it a match at last even for poor Mr. Daniel Lambert.
+On the other hand, I sometimes met people at No. 2, or when I was taken out by Mrs. Monnerie, whose faces looked as if they had been on an almost unbelievably long journey﻿—and one not merely through this world, though that helps. I did try to explore *those* eyes, and mouths, and wrinkles; and solitudes, stranger than any comet’s, I would find myself in at times. Alas, they paid me extremely little attention; though I wonder they did not see in my eyes how hungry I was for it. They were as mysterious as what is called genius. And what would I not give to have set eyes on Sir Isaac Newton, or Nelson, or John Keats﻿—all three of them comparatively little men.
+However absurdly pranked up with conceit I might be, I knew in my heart that outwardly, at any rate, I was nothing much better than a curio. To care for me was therefore a really difficult feat. And apart from there being very little time for anything at Mrs. Monnerie’s, I never caught anyone making the attempt. When the novelty of me had worn off, I used to amuse myself by listening to Mrs. Monnerie’s friends talking to one another﻿—discussing plays and pictures and music and so on﻿—anything that was new, and, of course, each other. Often on these occasions I hardly knew whether I was on my head or my heels.
+Books had always been to me just a part of my life; and music very nearly my death. However much I forgot of it, I wove what I could remember of my small reading round myself, so to speak; and I am sure it made the cocoon more comfortable. As often as not these talkers argued about books as if their authors had made them﻿—certainly not “out of their power and love”﻿—but merely for their readers to pick to pieces; and about “beauty,” too, as if it were something you could eat with a spoon. As for poetry, one might have guessed from what they said that it meant no more than﻿—well, its “meaning.” As if a butterfly were a chrysalis.
+
+===Chinese===
+
+想象自己在陌生的所在——在太空寒冷的荒原上，给一头蓬头垢面的彗星作伴；或在太阳的熔炉里散步，像沙得拉和亚伯尼歌。如今却不然。可倘若我当年有那份耐性、那份好得多的见识，把注意力钉在莫纳里府上哪个我讨厌的人身上，直盯到*钻进去*；毫无疑问，我那内在的自我便会大为膨胀，末了怕是连可怜的丹尼尔·兰伯特先生也匹敌不过。
+另一方面，我在二号宅、或被莫纳里太太带出门时，偶尔也遇上这样一些人：他们的脸望上去，仿佛刚走完一段长得令人难以置信的旅程——而且不止是穿过今世的旅程，虽说穿过今世也有帮助。这样的眼睛、嘴和皱纹，我确实试图探一探；时不时，我会发觉自己置身于比任何彗星都更陌生的孤寂里。唉，他们极少肯分给我一点注意；虽然我奇怪，他们竟看不出我眼里对它是何等饥渴。他们同所谓的天才一样神秘。只要能亲眼见一见艾萨克·牛顿爵士、纳尔逊、或者约翰·济慈——他们三位个头都相当小——我有什么不肯给的。
+任凭我把自己装扮得多么荒唐的自负，我心里知道，至少在外表上，我不过是件古玩。所以，疼爱我实在是一桩难事。何况在莫纳里府上，什么事都缺时间，我也从没撞见谁作过这番尝试。等我这新鲜劲儿一过，我便自娱自乐，听莫纳里太太的朋友们彼此交谈——谈戏剧、绘画、音乐等等——凡是新鲜的，当然还有彼此。在这种场合，我常常搞得头脚不分。
+书对我而言向来只是生活的一部分；音乐差点成了我的死。无论忘掉多少，我总把那点小阅读里记得住的东西，织在自己周身，不妨这么说；而且我相信，这茧因此舒服了些。这些清谈客议论起书来，往往仿佛作者是专为他们写的——绝不是为了「倾其力量与爱」——只为给他们拆解一番；议论起「美」来，也仿佛那是可以拿勺子舀着吃的东西。至于诗，听他们说话，你会以为诗无非是——嗯——它的「意思」。仿佛蝴蝶不过是蝶蛹。
+
+===Original===
+
+I have sometimes all but laughed out. It was so contrary to my own little old-fashioned notions. Certainly it was not my mother’s way.
+But there, what presumption this all is. I had never been to school, never been out of Kent, had never “done” anything, nor “been” anything, except﻿—and that half-heartedly﻿—myself. No wonder I was censorious.
+If I could have foreseen how interminably difficult a task it would prove to tack these memoirs together, I am sure I should have profited a little more by the roarings of my fellow lions. As a matter of fact I used merely to watch them sipping their tea, and devouring their cake amid a languishing circle of admirers, and to wonder if they found the cage as tedious as I did. If they noticed me at all, they were usually polite enough; but﻿—like the Beauties﻿—inclined to be absent and restless in my company. So the odds were against me. I had one advantage over them, however, for when I was no longer a novelty, I could occasionally slip in, unperceived, behind an immense marquetry bureau. There in the dust I could sit at peace, comparing its back with its front, and could enjoy at leisure the conversation beyond.
+Nevertheless, there was one old gentleman, with whom I really made friends. He was a bachelor, and was not only the author of numbers of books, but when he was a little boy had been presented by Charles Dickens himself with a copy of *David Copperfield*, and had actually sat on the young novelist’s knee. No matter who it was he might be talking to, he used to snap his fingers at me in the most exciting fashion whenever we saw each other in the distance, and we often shared a quiet little talk together (I standing on a highish chair, perhaps, and he squatting beside me, his hands on his knees) in some corner of Mrs. Monnerie’s enormous drawing-room, well out of the mob.
+I once ventured to ask him how to write.
+His face grew very solemn. “Lord have mercy upon me,” he said, “*to write*, my dear young lady. Well, there is only one recipe I have ever heard of: Take a quart or more of lifeblood; mix it with a bottle of ink, and a teaspoonful of tears; and ask God to forgive the blots.” Then he laughed at me, and polished his eyeglasses with his silk pocket handkerchief.
+I surveyed this grisly mixture without flinching, and laughed too, and said, tapping his arm with my fan: “But, dear Mr.
+
+===Chinese===
+
+我有几回差点笑出声。这同我自己那套小小的旧式观念太拧着来了。当然，那也不是我母亲的路数。
+可是瞧我，这是何等的僭越。我从来没上过学，从没出过肯特，从没「做」过什么，也从没「当」过什么——除了，而且还是半心半意地，当我自己。难怪我这样好苛评。
+倘若我能预见到，把这部回忆录缀补起来竟是这般没完没了的难事，我敢说，当初定会多受用几分我那些狮子同侪的咆哮。实际上，我只是望着他们啜茶，在围着倾慕者的慵懒圈子里吞食糕点，心想他们是否也觉得这笼子同我觉得的一样乏味。他们若居然留意到我，通常也还客气；可同美人儿们一样——有我在座，他们便心不在焉、坐立不安。所以形势于我不利。不过我比他们多一样好处：等我不再是新鲜玩意儿，我偶尔能悄没声地溜进一张巨大的细木镶嵌书桌后头。在那一方尘土里，我可以安然独坐，比较它的背面与正面，还可以从容享用外面的谈话。
+然而，有一位老先生，我同他真正交上了朋友。他是位单身汉，不仅写过许多许多书，小时候还得过查尔斯·狄更斯亲自赠送的一册《大卫·科波菲尔》，还真在那位年轻小说家的膝头坐过。无论他当时同谁说着话，只要我们远远打上照面，他总会朝我捾一个响指，捾得人心痒难耐；我们还常常在莫纳里太太那间大得没边的客厅的某个角落里，远远躲开人群，共享一小段静静的交谈（也许我立在一把高椅上，他蹲在我旁边，双手搭膝）。
+有一次我斗胆问他，怎么写作。
+他的脸色变得极其郑重。「主啊怜悯我，」他说，「*写作*么，我亲爱的年轻小姐。嗯，我只听说过一个方子：取一夸脱或再多的心头血；兑上一瓶墨水，一茶匙眼泪；再求上帝宽宥那些墨渍。」说完他冲我一笑，用丝质手帕擦拭他的单片眼镜。
+我面不改色地打量着这副吓人的配方，也笑了，用扇子点点他的手臂说：「可是，亲爱的——
+
+===Original===
+
+—﻿—﻿—, would you have me die of anaemia?”
+And he said I was a dear, valuable creature, and, when next “Black Pudding Day” tempted us, we would collaborate.
+Having heard *his* views, I was tempted to push on, and inquired as flatteringly as possible of a young portrait painter how he mixed his paints: “So as to get exactly the colours you want, you know?”
+He gently rubbed one long-fingered hand over the other until there fell a lull in the conversation around us. “What I mix my paints with, Miss M.? Why﻿—merely with brains,” he replied. My old novelist had forgotten the brains. But I discovered in some book or other long afterwards that a still more celebrated artist had said that too; so I suppose the *mot* is traditional.
+And last, how to “act”: for some mysterious reason I never asked any theatrical celebrity, male or female, how to do that?
+More or less intelligent questions, I am afraid, are not the only shortcut to good, or even to polite, conversation. And I was such a dunce that I never really learned what topics are respectable, and whatnot. In consequence, I often amused Mrs. Monnerie’s friends without knowing why. They would exchange a kind of little ogling glance, or with a silvery peal of laughter like bells, cry, “How naive!”
+How I detested the word. Naive﻿—it was simply my ill-bred earnestness. Still, I made one valuable discovery: that you could safely laugh or even titter at things which it was extremely bad manners to be serious about. What you *could* be serious about, without letting skeletons out of the cupboard﻿—that was the riddle. I had been brought up too privately ever to be able to answer it.
+How engrossing it all would have been if only the Harrises could have trebled my income, and if Fanny had not known me so well. There was even a joy in the ladies who shook their lorgnettes at me as if I were deaf, or looked at me with their noses, as one might say, as if I were a bad or unsavoury joke. On my part, I could never succeed in forgetting that, in spite of appearances, they must be of flesh and blood, and therefore the prey of them, and of the World, and the Devil. So I used to amuse myself by imagining how they would look in their bones, or in rags, or in heaven, or as when they were children. Or again, by an effort of fancy I would reduce them, clothes and all, to *my* proportions; or even a little less.
+
+===Chinese===
+
+——先生，您是想叫我死于贫血吗？」
+他说我是个可爱的、宝贵的生灵，还说等下回「血肠日」再来诱惑我们，我们俩就合写一部。
+听了*他的*高见，我胆子大了些，又去问一位年轻的肖像画家——恭维话说尽——他的颜料是怎么调的：「调出分毫不差、正中下怀的颜色来，您知道的？」
+他修长的手指，一只在另一只上轻轻摩挲，等四周的谈话落出一段空档。「我用什么调颜料，M小姐（Miss M.）？唔——只用脑子。」他答。我的老小说家忘了放脑子。可许久之后，我在哪本书里发现，还有一位名气更大的艺术家也说过这话；所以我想，这句妙语是祖传的。
+最后是「演戏」：也不知什么神秘的缘故，任何一位男女戏剧名伶，我竟从没问过是怎么演的？
+只怕光会提问——不论聪明些的还是笨些的——并不是通向好谈吐、乃至通向彬彬有礼的谈吐的捷径。而我又是这样一个笨学生，始终没弄明白哪些话题体面、哪些不体面。结果是，我常把莫纳里太太的朋友们逗乐了，自己还蒙在鼓里。他们彼此交换一种小小的、抛媚眼似的瞥视，或者用银铃般的一串笑声喊道：「多天真呀！」
+我多恨这个词。天真——无非是我那没教养的认真。不过，我也有过一个宝贵的发现：凡是对之严肃便大大失礼的事情，尽管笑、甚至嗤嗤地笑，包管无事。而哪些事情*可以*郑重其事、又不至于放出柜子里的骷髅——那才是谜。我从小受的教养太幽闭，永远答不上来。
+倘若哈里斯们能把我的进项翻上三倍，倘若范妮不那么了解我，这一切本会多么引人入胜。就连那些朝我晃长柄眼镜的太太们——仿佛我是聋子——或像俗话说的，用鼻子看我、仿佛我是个恶劣或倒胃口的笑话的太太们，也自有其可乐之处。至于我，始终没法忘记：她们尽管外表如此，到底是血肉之躯，因此也是它们的猎物，也是世俗与魔鬼的猎物。于是我便自娱，想象她们只剩一把骨头、或衣衫褴褛、或身在天堂、或回到孩提时会是什么模样。或者，再使一把劲，凭想象把她们连同衣裳一并缩到*我的*尺寸；甚至再小一点。
+
+===Original===
+
+And though these little inward exercises made me absentminded, it made them ever so much more interesting and entertaining.
+How I managed not to expire in what, for a country mouse, was extremely like living in a bottle of champagne, I don’t know. And if my silly little preferences suggest cynicism﻿—well, I may be smug enough, but I don’t, and won’t, believe I am a cynic. Remember I was young. Besides I love human beings, especially when they are very human, and I have even tried to forgive Miss M. her Miss M-ishness. How can I be a cynic if I have tried to do that? It is a far more difficult task than to make allowances for the poor, wretched, immortal waxwork creatures in Madame Tussaud’s Chamber of Horrors, or even for the gentleman naturalist who shot and stuffed Kent’s last golden oriole.
+Nor have I ever, for more than a moment, shared with Lemuel Gulliver his none too nice disgust at the people of Brobdingnag, even at kindhearted Glumdalclitch. Am I not myself﻿—not one of the quarrelsome “Fair Folks of the Woods”﻿—but a Yahoo? Gulliver, of course, was purposely made unaccustomed to the gigantic; while I was born and bred, though not to such an extreme, in its midst. And habit is second nature, or, as an old Lyndsey proverb goes, “There’s nowt like eels for eeliness.”
+I am, none the less, ever so thankful that neither my ears, nose, nor eyes, positively magnify, so to speak. I may be a little more sensitive to noises and smells than some people are, but that again is probably only because I was brought up so fresh and quiet and privately. I am far more backward than can be excused, and in some things abominably slow-witted. Whether or not my feelings are pretty much of the usual size, I cannot say. What is more to the point is that in some of my happiest moments my inward self seems to be as remote from my body as the Moon is from Greenland; and, at others﻿—even though that body weighs me down to the earth like a stone﻿—it is as if memory and consciousness stretched away into the ages, far, far beyond my green and dwindling Barrow on Chizzel Hill, and had shaken to the solitary night-cry of Creation, “Let there be Light.”
+But enough and to spare of all this egotism. I must get back to my story.
+
+===Chinese===
+
+这些小小的内心功课虽然使我神情恍惚，却使他们有趣、可喜了不知多少。
+我这样一只乡下老鼠，过的日子极像活在一瓶香槟里，居然没送命，我自己也不知道是怎么撑的。倘若我这些傻乎乎的小偏好显得愤世——嗯，我尽可以自命不凡，可我不信、也不肯信自己是个愤世者。记住，我那时年轻。再说，我爱人类，尤其爱他们非常有人味儿的时候；我甚至试着原谅M小姐她的M小姐气。连这都试过的人，怎么会是愤世者？这可比体谅杜莎夫人恐怖屋里那些可怜的、不幸的、永生的蜡像难得多，也比体谅那位射杀并制成标本的绅士博物学家难——他干掉了肯特郡最后一只金黄鹂。
+对于莱缪尔·格列佛对大人国人的那种说不上多厚道的厌恶，我也从没有超过片刻的共鸣，连对好心的格鲁姆达尔克利奇也是。我自己难道不正是——不是那些好斗的「林中公正之民」——而是一头耶胡么？格列佛当然是被刻意写成不惯于巨大的；而我，虽没到那个极端，却是生在巨大之中、长在巨大之中。习惯是第二天性，或者照琳德赛的一句老话说：「论滑溜，什么都比不上鳝鱼。」
+话虽如此，我仍万分庆幸，自己的耳朵、鼻子和眼睛，可以说并没有当真放大什么。我对噪声和气味也许比有些人敏感些，可那多半也只是因为我从小养得那样新鲜、安静、与世隔绝。我迟钝得难以宽宥，有些事情上蠢笨得可恨。我的感受是否与常人尺寸相仿，我说不上。更要紧的是：在我最幸福的某些时刻，我内在的自我仿佛远离我的身体，远得像月亮远离格陵兰；而在另一些时刻——哪怕那身体像石头一样把我坠向地面——记忆与意识仿佛绵延入亘古，远远、远远超出奇泽尔山上我那座青葱而日就消瘦的坟冢之外，曾经随着创世那一声孤寂的夜呼而震颤：「要有光。」
+但这份自我中心已经够多、够溢了。我得回到我的故事上来。
+
+### XLIII / 四十三
+===Original===
+
+The fact is, Miss M.’s connection with good society was rapidly drawing to a close. My smoky little candle had long since begun to gutter and sputter and enwreathe itself in a winding sheet. It went out at last in a blaze of light. For once in his life Percy had conceived a notion of which his aunt cordially approved﻿—my Birthday Banquet. Heart and soul, all my follies and misdemeanours forgotten, she entered into this new device to give her *Snippety*, her *Moppet*, her *Pusskinetta*, her little *Binbin*, her *Fairy*, her *Petite Sereine*, an exquisite setting.
+Invitations were sent out to the elect on inch-square cards embossed with my family crest and motto﻿—a giant, head and shoulders, brandishing a club, and *Non Omnis Moriar*.1 She not only postponed her annual departure from town, but, as did the great man in the parable, *compelled* her friends to come in. She exhausted her ingenuity on the menu. The great, on this occasion, were to feast on the tiny. A copy of it lies beside me now, though, unfortunately, I did not examine it when I sat down to dinner. Last, but not least, Percy’s pastrycooks, Messrs. Buszard, designed a seven-tiered birthday-cake, surrounded on its lowermost plateau by one-and-twenty sugar-figures, about a quarter life-size, and each of them bearing on high a silver torch.
+Their names were inscribed on their sugar pediments: Lady Morgan (the Windsor Fairy); Queen Elizabeth’s Mrs. Tomysen; the Empress Julia’s Andromeda; the great little, little great Miss Billing of Tilbury; Anne Rouse and poor Ann Colling; the Sicilian Mlle. Caroline Crachami (who went to the anatomists); Nannette Stocker (thirty-three inches, thirty-three lbs. avoirdupois at thirty-three); the blessed and tender Anastasia Boruwlaski; Gaganini; the gentle Miss Selby of Bath; Alethea (the Guernsey Nymph); Madame Teresa (the Corsican Fairy); Mrs. Jeykll Skinner; the appalling Nono; Mrs. Anne Gibson (née Shepherd); and the rest.
+It was a joke, none the worse, maybe, for being old; and Peter the Great must have turned in his grave in envy of Mrs. Monnerie’s ingenuity.
+It may scarcely be believed, but I had become so hardened to such little waggeries that under the genial eye of Mrs. Monnerie I made the circuit of this cake with a smile; and even scolded her for omitting the redoubtable Mrs. Bellamy with her life-size family of nine.
+
+===Chinese===
+
+实情是，M小姐与上流社会的缘分，正迅速走向终局。我那支冒烟的小蜡烛，早已开始淌泪、爆花、给自己裹上殓布。它终于在一团光焰里熄灭。珀西平生头一遭想出的主意，得了他姑母由衷的赞许——我的寿宴。她全心全意，把我一切的荒唐与过失忘个干净，一头扎进这新设计中，要给她的*小剪刀儿*、*小娃娃*、*小猫咪娜*、*小宾宾*、*小仙子*、*小宁芙*，配一个精美的场合。
+请柬印在一寸见方的卡片上，压着我家的纹章与格言——一个巨人，胸像探出，挥舞大棒，配着“*我未必全然消亡*”——发给了入选的贵人们。她不但推迟了每年照例的离城，还像寓言里那位大人一样，*强拉*朋友们入席。她在菜单上耗尽了机智。这一回，是要让大人物们享用小人物。菜单的一份抄件如今就撞在我手边——只可惜，入席落座时我并没有细看。最后但同样要紧的是，珀西的点心铺巴扎德师傅，设计了一座七层的生日蛋糕：最底一层平台上，环立着二十一个糖人，约四分之一真人大小，人人高举一支银火炬。
+名字都刻在各自的糖座上：摩根夫人（温莎仙子）；伊丽莎白女王的托米森夫人；尤利娅女皇的安德洛墨达；蒂尔伯里的那位“伟大的小人、渺小的伟人”比林小姐；安妮·劳斯与可怜的安·科林；西西里的卡罗琳娜·克拉卡米小姐（后来归了解剖学家）；娜内特·斯托克（三十三英寸，三十三岁上体重三十三磅常衡）；有福而温柔的阿纳斯塔西娅·博鲁夫拉斯基；加加尼尼；巴斯那位温婉的塞尔比小姐；阿莱西亚（根西岛宁芙）；特蕾莎夫人（科西嘉仙子）；杰基尔·斯金纳夫人；骇人的“诺诺”；安妮·吉布森夫人（娘家姓谢泼德）；等等。
+这是个玩笑；也许因为陈旧，反倒不减其妙；彼得大帝在坟墓里，怕要羡慕得翻身——羡慕莫纳里太太这份巧思。
+也许难以置信，可我对这类小打小闹已练得心如铁石：在莫纳里太太慈祥的目光下，我含笑绕蛋糕巡视了一周；甚至嗔她漏掉了那位了不得的贝拉米夫人——连同她那九个真人尺寸的儿女。
+
+===Original===
+
+I criticized the images too, as not to be compared, even as sugar, with the alabaster William of Windsor and Blanche, in the Tower.
+The truth is, when real revulsions of body and soul come, they come in a gush, all at once. Fleming, on the Night, was actually putting the last touches to my coiffure when suddenly, with a wicked curse, I turned from the great glass and announced my decision. Tiny tortoiseshell comb uplifted, she stood in the clear lustrousness looking in at my reflection, queer thoughts darting about in her eyes. At first she supposed it was but another fit of petulance. Then her hatred and disgust of me all but overcame her.
+She quietly argued. I insisted. But she was mortally afraid of Mrs. Monnerie, and rather than deliver my message to her, sought out Susan. Poor Susan. She, too, was afraid: and it was her face rather than her love that won me over at last. Then she had to rush away to make what excuse she could for my unpunctuality. It thus came about that Mrs. Monnerie’s guests had already sat down to table, and were one and all being extremely amused by some story she was entertaining them with, when Marvell threw open the great mahogany doors for me, and I made my solitary entry.
+In primrose silk, à la Pompadour, a wreath of tight-shut pimpernels in my hair﻿—it is just possible that Mrs. Monnerie suspected I had chosen to come in late like this merely for effect. But that would have been an even feebler exhibition of vanity than *I* was capable of. All her guests were known to me, even though only one of them was of my choosing; for Mrs. Bowater was in the Argentine, Sir Walter in France, Miss Fenne on her deathbed, Mr. Pellew in retreat, and Mr. Crimble in his grave. Fanny was my all.
+She was sitting four or five chairs away from me on my left, between Percy (who had on his right hand a beautiful long-faced girl in turquoise green) and Captain Valentine. Further down, and on the other side of the table, sat Lady Maudlen﻿—a seal-like lady, who, according to Fanny, disapproved of me on religious grounds﻿—while I was on Mrs. Monnerie’s left, and next to Lord Chiltern. Alas, even my old friend the “Black Pudding” was too far distant to do more than twinkle “Courage!” at me, when our eyes met.
+Recollections of that disastrous evening are clouded. So evil with dreams my nights had been that I hardly knew whether I was awake or asleep.
+
+===Chinese===
+
+我还品评了那些糖像：即便论糖艺，也比不得塔中那对雪花石膏的“温莎的威廉”与“布兰奇”。
+实情是：身心的真正逆转，来时如决堤，倾刻齐至。宴会那晚，弗莱明正给我的发式收尾，我突然从大镜前转过身，恶狠狠咒了一句，宣布了我的决定。她举着小小的玳瑁梳，立在那片清亮的光泽里，望着镜中的我，眼里窜着古怪的念头。起初她只当我又一次使小性子。随后，她对我的憎与厌险些压倒了她。
+她安静地讲理。我固执己见。可她怕莫纳里太太怕得要死，宁可不去传话，转头去寻苏珊。可怜的苏珊。她也怕：最终说服我的，与其说是她的爱，不如说是她的脸。随后她只得飞奔而去，为我的迟到编个说得过去的托辞。于是乎，等马维尔为我敞开那两扇红木大门、我独自入场时，莫纳里太太的宾客早已入席，正被她讲的什么故事逗得前仰后合。
+我穿报春花色的绸裙，蓬巴杜式样，发间一圈紧闭的海绿花环——莫纳里太太很可能疑心，我这样迟迟入场，纯粹为求效果。可那份虚荣，比*我*使得出的还要无力和稀。她的宾客我全都识得，虽说其中只有一位出自我自己的拣选：鲍沃特太太远在阿根廷，沃尔特爵士在法国，芬恩小姐卧在临终的床上，佩卢先生在静修，克林布尔先生已入坟墓。范妮是我的全部。
+她坐在我左手第四五把椅子外，夹在珀西（他右手边是一位绿松石色的、长脸的美人）与瓦伦丁上尉之间。再往下、桌子对面，坐着莫德伦夫人——一位海豹似的贵妇，据范妮说，她出于宗教立场看我不顺眼——而我坐在莫纳里太太左手，紧挨奇尔滕勋爵。唉，连我的老友“黑布丁”也隔得太远，四目相接时，只能朝我眨一声“勇气！”
+对那场灾祸之夜的回忆，一片云翳。我的夜被梦魇缠得太毒，以致我几乎分不清自己是醒是睡。
+
+===Original===
+
+But I recall the long perspective of the table, the beards, the busts, the pearls, the camellias and gardenias, the cornucopias, and that glistening Folly Castle, my Birthday Cake. Marvell is behind me, and Adam Waggett is ducketing in the luminous distance. The clatter of many tongues beats on my ear. Mrs. Monnerie murmurs and gently rocks. The great silver dishes dip and withdraw. Corks pop, and the fumes of meat and wine cloud into the air. In memory it is as if I myself were far away, as if I had read of the scene in a book.
+But two moments stand vividly out of its unreality﻿—and each of them to my shame. A small, wreathed, silver-gilt dish was placed before me. Automatically I thrust my spoon into its jelly, and pecked at the flavourless morsels. Sheer nervousness had deprived me of my sense of taste. But there was something in Mrs. Monnerie’s sly silence, and Lord Chiltern’s solemn monocle, and Percy’s snigger, that set me speculating.
+“Angelic Tomtitiska!” sighed Mrs. Monnerie, “I wager when she returns to Paradise, she will sit in a corner and forget to tune her harp.”
+There was no shade of vexation in her voice, only amiable amusement; but those sitting near had overheard her little pleasantry, and smilingly watched me as, casting my eye down the menu﻿—*Consommé aux Nids d’Hirondelles*, *Filets de Blanchailles à la Diable*, *Ailes de Caille aux petits pois Minnie Stratton*, *Sauterelles aux Caroubes Saint Jean*, it was caught at last by a pretty gilt flourishing around the words, *Suprême de Langues de Rossignols*. This, then, was the dainty jest, the *clou du repas*. The faint gold words shimmered back at me. In an instant I was a child again at Lyndsey, lulling to sleep on my pillow amid the echoing songs of the nightingales that used to nest in its pleasant lanes. I sat flaming, my tongue clotted with disgust. I simply couldn’t swallow; and didn’t. But never mind.
+---
+This was my first mishap. Though her own appetite was capricious, ranging from an almost incredible voracity to a scrap of dry toast, nothing vexed Mrs. Monnerie so much as to see my poor, squeamish stomach revolting at the sight of meat. She drew up a naked shoulder against me, and the feast proceeded with its chief guest in the shade. Once I could soon have regained my composure. Now I languished, careless even of the expression on my face.
+
+===Chinese===
+
+可我记得餐桌悠长的透视、胡须、胸像、珍珠、山茶与梔子、丰饶角，还有那座莹亮的“愚人塔”——我的生日蛋糕。马维尔立在我身后，亚当·瓦格特在光亮的远处蹿进蹿出。众舌的嘈切敲打我耳。莫纳里太太低语着，轻轻摇着。大银盘俯仰进退。瓶塞砰响，肉与酒的烟气腾成云。在记忆里，仿佛我自己远在天边，仿佛这场景是我在哪本书里读到过的。
+但有两个时刻，从那片虚幻里灼灼凸出——而每一个，都令我羞惭。一只小小的、编着花环的银镀金盘摆到我面前。我机械地把汤匙插进冻子，啄食那无味的碎块。纯粹的紧张，夺走了我的味觉。可莫纳里太太狡黠的缄默、奇尔滕勋爵庄重的单片眼镜、珀西的窃笑里，总有什么引我猜疑。
+“天使般的小山雀儿！”莫纳里太太叹道，“我敢打赌，她回到天堂，也只会缩在角落里，忘了调她的竖琴。”
+她话里没有一丝愠色，只有和蔼的逗趣；可近座的宾客听见了这句小小的妙语，都含笑看着我；我的目光顺着菜单往下扫——燕窝清汤、魔鬼汁银鱼柳、米妮·斯特拉顿式豌豆鹌鹑翅、圣让角豆蝗虫——终于被一圈漂亮的烫金花体字绊住：夜莺舌至尊。原来这就是那精巧的谐趣，全席的*点睛之笔*。淡淡的金字向我回闪微光。霎时间，我又成了琳德赛的孩子，在栖满夜莺的可爱巷陌的回应歌声里，枕着枕头入睡。我坐在那里，满脸烧红，舌头上恶心凝成一块。我实在咽不下；也当真没咽。不过不必理会。
+---
+这是我的第一桩失着。虽说她自己的胃口反复无常——从几乎难以置信的饕餮，到一小片干吐司——可再没有什么比看见我那可怜挑剔的胃一见肉食便造反，更教莫纳里太太恼火了。她朝我耸起一边光溜溜的肩膀，宴席便这样继续，主宾躲在阴翳里。换作从前，我本可以很快恢复镇定。此刻我只管憔悴着，连自己脸上的表情也懒得管了。
+
+===Original===
+
+Not even the little mincing smile Fanny always reserved for me in company could restore me, and it was at her whisper that Percy stole down and filled my acorn glass with a translucent green liquid which he had himself secured from the sideboard. I watched the slow, green flow of it from the lip of the decanter without a thought in my head. Lord Chiltern endeavoured to restore my drooping spirits. I had outrageously misjudged him. He was *not* one of Mrs. Monnerie’s stupid friends, and he really did his utmost to be kind to me. If he should ever read these words, may he be sure that Miss M. is grateful. But his kindness fell on stony ground. And when, at length, he rose to propose my health, I crouched beneath him shameful, haggard, and woebegone.
+It was as minute a speech as was she whom it flattered, and far more graceful. Nothing, of course, would satisfy its audience when the toast had been honoured, but that Miss M. should reply. One single, desperate glance I cast at Mrs. Monnerie. She sat immovable as the Sphinx. There was no help for it. Knees knocking together, utterly tongue-tied, I stood up in my chair, and surveyed the two converging rows of smiling, curious faces. Despair gave me counsel. I stooped, raised my glass, and half in dread, half in bravado, tossed down its burning contents at a gulp.
+The green syrup coursed along vein and artery like molten lead. A horrifying transparency began to spread over my mind. It seemed it had become in that instant empty and radiant as a dome of glass. All sounds hushed away. Things near faded into an infinite distance. Every face, glossed with light as if varnished, became lifeless, brutal, and inhuman, the grotesque caricature of a shadowy countenance that hung somewhere remote in memory, yet was invisible and irrevocable. In this dead moment﻿—the whole blazing scene like a nowhere of the imagination﻿—my wandering eyes met Fanny’s. She was softly languishing up at Captain Valentine, her fingers toying with a rose. And it seemed as though her once loved spirit cried homelessly out at me from space, as if for refuge and recognition; and a long-hidden flood broke bounds in my heart. All else forgotten, and obeying mechanically the force of long habit, I stepped up from my chair on to the table, and staggered towards her, upsetting, as I went, a shallow glass of bubbling wine.
+
+===Chinese===
+
+连范妮在人前专为我备下的那种细细碎碎的微笑，也救不回我；倒是听她一声耳语，珀西溜下来，亲自从备餐柜取了一瓶半透明的绿色液体，斟满我的橡实杯。我望着那酒从瓶口缓缓流出绿光，脑中一片空无。奇尔滕勋爵竭力挽回我委顿的情绪。我当初实在错看了他。他*并非*莫纳里太太那批蠢友之一，而且确确实实待我仁至义尽。他若有朝一日读到这几行字，请他确信：M小姐心怀感激。可他的好意落在了石头地上。终于，他起身提议为我的健康干杯时，我蜷在他底下，羞惭、憔悴、愁苦。
+演说同它所恭维的人一样短小，却远为优雅。祝酒既毕，观众自然非得M小姐答词不可，旁的一概不能餍足。我朝莫纳里太太投去孤注一掷的一瞤。她端坐不动，如斯芬克斯。别无出路。双膝相磕，舌头全然打了结，我在椅中站起，扫视两行渐聚的、含笑而好奇的脸。绝望替我出了主意。我俯身，举杯，半是恐惧、半是逜强，把那燃烧的内容一饮而尽。
+绿色的糖浆顺着静脉动脉奔流，如熔化的铅。一种骇人的透明开始漫过我的心智。它仿佛在那一瞬变成了一座空明晶亮的玻璃穹顶。一切声响悄然退去。近处的物事淡入无限的远。每一张脸，都罩着一层上光似的釉亮，变得无生气、粗暴、非人——是对一张悬在记忆远处、却无从看见也无可挽回的阴翳面孔的荒诞漫画。在这死寂的一刻——整个炽亮的场面宛如想象中的乌有之乡——我游移的目光遇上了范妮的。她正软软地仰望瓦伦丁上尉，手指间玩着一朵玫瑰。仿佛她那曾经可爱的性灵，正从虚空里无家可归地向我哭喊，乞求庇护与相认；一道久藏的洪水在我心里破堤而出。其余一切尽忘，只循着长久习惯的伟力，我从椅凳上迈上桌面，踉跄向她走去，一路撞翻了一浅杯冒着泡的酒。
+
+===Original===
+
+It reeked up in the air around me.
+“Fanny, Fanny,” I called to her out of my swoon, “Ah, Fanny. Holy Dying, Holy Dying! *Sauve qui peut!*” With empty, shocking face, she started back, appalled, like a wounded snake.
+“Oh!” she cried in horror into the sleep that was now mounting my body like a cloud, “oh!” Her hand swept out blindly in my direction as if to fend me off. At best my balance was insecure; and though the velvet petals of her rose scarcely grazed my cheek, the insane glaze of my mind was already darkening, I toppled and fell in a heap beside her plate.
+
+===Chinese===
+
+酒气在我四周的空气里蒸腾。
+“范妮，范妮，”我从晕厥深处向她呼喊，“啊，范妮。圣死，圣死！*各自逃命吧！*”她一脸空洞骇人的神情，猛然后缩，如一条受伤的蛇。
+“哦！”她惊恐地向着那正像云一样漫上我身体的睡眠喊，“哦！”她的手朝我这边盲盲目目地扫来，仿佛要挡开我。本就站立不稳的我；纵然她那玫瑰的天鹅绒花瓣几乎没擦着我的脸颊，我心头那疯癫的釉光已经暗下来——我一头栽倒，跌成一堆，落在她的餐盘旁。
+
+## Monks’ House / 僧侣宅
+===Original===
+
+
+
+===Chinese===
+
+僧侣宅
+
+### XLIV / XLIV
+===Original===
+
+Thus then I came of age, though not on St. Rosa’s day. However dramatic and memorable, I grant it was not a courteous method of acknowledging Lord Chiltern’s courtesy. In the good old days the drunken dwarf would have been jovially tossed from hand to hand. From mind to mind was my much milder penalty. And yet this poor little contretemps was of a sort that required “hushing up”; so it kept tongues wagging for many a day. It was little comfort that Percy shared my disgrace, and even Susan, for “giving way.”
+She it was who had lifted my body from the table and carried it up into darkness and quiet. In the half light of my bedroom I remember I opened my eyes for a moment﻿—eyes which refused to stay still in their sockets, but were yet capable of noticing that the left hand which clasped mine had lost its ring. I tried to point it out to her. She was crying.
+Philippina sober was awakened the next morning by the fingers of Mrs. Monnerie herself. She must have withdrawn the kindly sheet from my face, and, with nightmare still babbling on my lips, I looked up into the familiar features, a little grey and anxious, but creased up into every appearance of goodwill.
+“Not so excessively unwisely, then,” she rallied me, “and only the least little thought too well. We have been quite anxious about Bébé, haven’t we, Fleming?”
+“Quite, madam. A little indigestion, that’s all.”
+“Yes, yes; a little indigestion, that’s all,” Mrs. Monnerie agreed: “and I am sure Poppet doesn’t want those tiresome doctors with their horrid physic.”
+I sat up, blinking from one to the other. “I think it was the green stuff,” I muttered, tongue and throat as dry as paper. I could scarcely see out of my eyes for the racking stabs of pain beneath my skull.
+“Yes, yes,” was the soothing response. “But you mustn’t agitate yourself, silly child. Don’t open your eyes like that. The heat of the room, the excitement, some little obstinate dainty. Now, one of those darling little pills, and a cooling draught, perhaps. Thank you, Fleming.”
+The door closed, we were left alone. Mrs. Monnerie’s scrutiny drifted away. Their shutters all but closed down on the black-brown pupils. My head pined for its pillows, my shoulders for some vestige of defence, but pined in vain. For the first time I felt afraid of Mrs. Monnerie. She was thinking so densely and heavily.
+
+===Chinese===
+
+我就这样成了年，虽说不是在圣罗莎节。场面无论多么富于戏剧性、多么难忘，我承认，这可不是答谢奇尔顿勋爵雅意的一种礼貌办法。在往昔的好日子里，喝醉的侏儒会被人兴高采烈地抛来抛去。我的惩罚温和得多：被人在心头传来传去。然而这桩小小的不幸事故属于需要「遮掩」的那一类；于是它让人们的舌头摇了许多天。珀西分担了我的丢脸，连苏珊也因「失态」陪绑——这算不得多少安慰。
+把我从桌上抱起来、抱上楼送进黑暗与安静的，正是她。卧室的半明半暗里，我记得我睁眼开了一瞬——那双眼睛在眼窝里怎么也安定不下来，却还注意到紧握着我的那只左手，戒指不见了。我想指给她看。她在哭。
+第二天早晨，清醒过来的菲利皮娜，是被莫纳里太太本人的手指唤醒的。她必定是掠开了善意地覆在我脸上的床单；我嘴唇上还咕哝着梦魇，抬头望进那张熟悉的脸——微微发灰，透着焦灼，却堆起满面善意的纹路。
+「那么，还不算太失策，」她打趣我，「只是好过了头那么一丁点儿。咱们为贝贝担了不少心，是不是，弗莱明？」
+「可不是，太太。有点消化不良，仅此而已。」
+「是，是；有点消化不良，仅此而已，」莫纳里太太表示同意：「而且我敢说，波佩不想见那些讨厌的医生、喝他们可怕的药水。」
+我坐起来，在两人之间眨着眼。「我想是那个绿玩意儿闹的，」我喃喃道，舌头和喉咙干得像纸。脑壳底下刀扎似的阵阵剧痛，疼得我几乎看不见东西。
+「是，是，」是安抚的答话。「可你别激动，傻孩子。别把眼睛瞪成那样。屋子里热，又兴奋，再加上那么一口任性的小馋。来，吃一粒亲爱的小药丸，再喝点清凉合剂，也许就好了。谢谢，弗莱明。」
+门关上了，只剩我们两人。莫纳里太太的审视飘移开去。那双眼睑几乎阔到了黑棕色的瞳仁上。我的脑袋渴念着枕头，我的肩渴念着哪怕一丝遮护，却徒然渴念。我头一回怕莫纳里太太了。她想得那样密、那样沉。
+
+===Original===
+
+Yet, as if out of a cloud of pure absentmindedness, dropped softly her next remark. “Does pretty Pusskin remember what she *said* to Miss Bowater?﻿ ﻿… No?﻿ ﻿… Well, then, if she can’t, it’s quite certain nobody else can﻿—or wishes to. I inquired merely because the poor thing, who has been really nobly devoting herself to her duties, seems so hurt. Well, it shall be a little lesson﻿—to us all. Though one swallow does not make a summer, my child, one hornet can make things extremely unpleasant. Not that I﻿—” A vast shrug of the shoulders completed the sentence. “A little talk and tact will soon set *that* right; and I am perfectly satisfied, perfectly satisfied with things as they are. So that’s settled. Some day you must tell me a little more about your family history. Meanwhile, rest and quiet. No more excitement, no more company, and no more”﻿—she bent low over me with wagging head﻿—“no more *green stuff*. And then”﻿—her eyes rested on me with a peculiar zest rather than with any actual animosity﻿—“then we must see what can be done for you.”
+There came a tap﻿—and Percy showed in the doorway.
+“I thought, Aunt Alice, I thought﻿—” he began, but at sight of the morose, heavy countenance lifted up to him, he shut his mouth.
+“Thank you,” said Mrs. Monnerie, “thank you, Sir Galahad; you did nothing of the kind.”
+Whereupon her nephew wheeled himself out of the room so swiftly that I could not detect what kind of exotics he was carrying in a little posy in his hand.
+So the invalid, now a burden on the mind of her caretaker many times her own weight, was exiled forever from No. 2. Poor Fleming, sniffier and more disgusted than ever, was deputed to carry me off to the smaller of Mrs. Monnerie’s country retreats, a long, low-roofed, shallow-staired house lying in the green under the downs at Croomham. There I was to vegetate for a time and repent of my sins.
+Percy’s fiery syrup took longer to withdraw its sweet influences than might have been foreseen. Indeed, whenever I think of him, its effects are faintly renewed, though not, I trust, to the detriment of my style! None too strong physically, the Miss M. that sat up at her latticed window at Monk’s House during those few last interminable August days, was very busy with her thoughts.
+
+===Chinese===
+
+然而，仿佛从一团纯粹心不在焉的云里，轻轻落下她的下一句。「漂亮的普斯金可记得自己对鲍沃特小姐*说*了什么？……不记得？……那么，她若记不得，旁人肯定记不得——也没谁想记得。我不过是问问，因为那可怜的人儿——她可是一片赤诚地恪尽职守——瞧着好不伤心。嗯，就算给大家一个小小的教训吧。一燕不成夏，我的孩子，可一只马蜂却能把事情搅得极端不痛快。倒不是我——」她把肩膀猛地一耸，替这句话收了尾。「说句话、使点圆通，*那*很快就摆平了；我十二分满意，对眼下的局面十二分满意。就这样定了。哪天你得给我多讲讲你家的家世。眼下呢，静养。别再兴奋，别再会客，也别再——」她晃着脑袋朝我深深俰下身——「别再碰*绿玩意儿*了。到那时——」她的目光落在我身上，带着一种特别的兴味，倒说不上什么实际的敌意——「到那时，我们得看看能为你们做点什么。」
+门外一叩——珀西在门口露了面。
+「我想，爱丽丝姨妈，我想——」他开了头，可一看见向他抬起的那张阴沉凝重的脸，就把嘴闭上了。
+「谢谢，」莫纳里太太说，「谢谢你，加拉哈德爵士；你可什么也没想。」
+她这位侄子闻声把身子一转，出房快得我竟没看清他手里那一小束花捧的是什么奇花异草。
+于是，这位病人——如今成了她那位看护者心上好几倍于其体重的负担——被永远放逐出二号宅。可怜的弗莱明，比先前更嗤之以鼻、更倒胃口，受命把我运往莫纳里太太乡间别业中较小的一处：一所长长的、屋顶低矮、楼梯平缓的房子，卧在克鲁姆汉丘原脚下的绿意里。我将在那里草木一般发一阵子芽，忏悔我的罪。
+珀西那火辣的糖浆，撤走它的甜性所需要的时间，比预想的要长。说真的，如今每当想起他，那效力还会微微复燃——但愿不致有损我的文风！M小姐体力本不济，在那几个最后的、没完没了的八月日子里，坐在蒙克斯宅格子窗前的她，脑子里可忙得很。
+
+===Original===
+
+As she looked down for hours together on the gnarled, thick-leafed old mulberry-tree in the corner of the lawn that swept up to the very stones of the house, and on the walled, sun-drugged garden beyond, she was forever debating that old, old problem; what could be done *by* herself *with* herself?
+The doves crooned; the cawing rooks flapped black into the blue above the neighbouring woods; the earth drowsed on. It was a scene of peace and decay. But I seemed to have lost the charm that could have made it mine. I was an Ishmael. And worse﻿—I was still a prisoner. No criminal at death’s door can have brooded more laboriously on his chances of escape. No wonder the voices of childhood had whispered, Away!
+There came a long night of rain. I lay listening to the whisper and clucking of its waters. Far away the lapwings called: *Ee-ooeet! Ee-ooeet!* What follies I had been guilty of. How wilily circumstance had connived at them. Yet I was no true penitent. My heart was empty, so parched up that neither love nor remorse had any place in it. Revenge seemed far sweeter. Driven into this corner, I sent a desperate word to Sir W. It remained unanswered, and this friend followed the rest into the wilderness of my ingratitude.
+But that brought me no relief. For of all the sins I have ever committed, envy and hatred seem to me the most unpleasant to practise. I was to learn also that “he who sows hatred shall gather rue,” and “bed with thistles.” With eyes at last as anxious as Jezebel’s, I resumed my watch at the window. But even if Percy had ridden from London solely to order Fleming to throw me down, she would not have “demeaned” herself to set hands on me. She might be bold, but she, too, was fastidious.
+Then Fleming herself one afternoon softly and suddenly vanished away﻿—on her summer’s holiday. Poor thing; so acute was the chronic indigestion caused by *her* obstinate little dainty that she did not even bid me goodbye.
+She left me in charge of the housekeeper, Mrs. French, a stout, flushed, horse-faced woman, who now and then came in and bawled good-humouredly at me as if I were deaf, but otherwise ignored me altogether. I now spent most of my time in the garden, listlessly wandering out of sight of the windows (and gardeners), along its lank-flowered, rose-petalled walks, hating its beauty. Or I would sit where I could hear the water-drops in a well.
+
+===Chinese===
+
+她一连几个钟头俯瞰着草坪一角那虬枝密叶的老桑树——草坪一路漫上去，直抵宅子的墙根——再往外，是围了墙、被太阳晒得昏昏欲睡的园子；她翻来覆去地掂量那个古老又古老的问题：她自己凭她这个人，能做些什么？
+鸽子咕哝；鸦声聒聒的乌鸦扑扇着黑翅，飞进邻林的碧空；大地打着瞌睡。一派安宁与衰败的景象。可我仿佛丢失了能把它据为己有的那道符咒。我是个以实玛利。更糟——我还是个囚徒。就是死到临头的罪犯，盘算越狱的机会，也不见得比我更费苦心。难怪童年的声音早就低语过：走吧！
+下了一整夜的雨。我躺着，听雨水絮语与潺潺。远处田凫叫着：*咿——呦！咿——呦！*我犯过怎样的荒唐啊。环境又是怎样狡猾地纵容了它们。可我不是真悔罪的人。我的心是空的，干涸得连爱与悔恨都无处安放。复仇倒似乎甜得多。逼到这个角落里，我给沃尔特爵士捎去一句孤注一掷的话。它石沉大海，这位朋友也随着其余的人，走进了我不感恩的荒野。
+可这并没让我好受些。因为在我犯过的一切罪里，嫉妒与憎恨，操练起来最不是滋味。我还领教了「种恨者收芸香」「与蓟同床」。末了，我睁着一双同耶洗别一样焦灼的眼睛，重新在窗前守望。可就算珀西专程从伦敦赶来、命令弗莱明把我摔下楼去，她也不会「自贬身价」对我下手。她胆子尽管大，却也讲究。
+后来，一个下午，弗莱明自己也轻轻地、突如其来地消失了——去度她的暑假。可怜的人；由*她*那口任性的小馋引起的慢性消化不良发作得那样凶，连再见也没同我说一声。
+她把我交给了管家弗伦奇太太，一位胖胖的、红脸膛、马脸的妇人，时不时进来朝我好脾气地大喊几声，仿佛我是聋子，其余时候全然当我透明。如今我的光阴大半消磨在园子里，无精打采地游荡到窗子（和园丁）望不见的地方，沿着那些花茎瘦长、落满玫瑰花瓣的小径走，恨着这满园的美。或者，我就坐在听得见井里水滴的地方。
+
+===Original===
+
+The very thought of company was detestable. I sat there half-dead, without book or needle, with scarcely a thought in my head. In my library days at No. 2 I had become a perfect slave to pleasures of the intellect. But now dyspepsia had set in there too.
+My nights were pestered with dreams and my days with their vanishing spectres; and I had no Pollie to tell me what they forecast. I suppose one must be more miserable and hunted in mind even than I was, *never* to be a little sentimental when alone. I would lean over the cold mouth of the well, just able to discern in the cold mirror of water, far beneath, the face I was almost astonished to find reflected there. “Shall I come too?” I would morbidly whisper, and dart away.
+Still, just as with a weed in winter, life was beginning to renew the sap within me; and Monk’s House was not only drowsy with age but gentle with whispers. Once at least in every twenty-four hours I would make a pilgrimage to its wrought-iron gates beside the square white lodge, to gloat out between the metal floriations at the dusty country lane beyond﻿—with its swallows and wagtails and dragonflies beneath the heat-parched tranquil elms. A slim, stilted greyhound on one such visit stalked out from the lodge. Quite unaware of his company, I turned about suddenly and stared clean down his arched throat﻿—white teeth and lolling tongue. It was as if I had glanced into the jaws of destiny. He turned his head, whiningly yawned, and stalked back into the shade.
+A day or two afterwards I made the acquaintance of the lodge-keeper’s daughter, a child named Rose, about five years of age, with a mop of copper-coloured curls bound up with a pale blue bow. At first glimpse of me she had hopped back as if on springs into the house. A moment after, her white-aproned mother appeared in the porch, and with a pleasant nod at me bade the child smile at the pretty little lady. Finger in mouth, Rose wriggled and stared. In a few days she grew accustomed to my small figure. And though I would sometimes discover her saucer-blue eyes fixed on me with a peculiar intensity, we almost came to be friends. She was not a very bright little girl; yet I found myself wooing her with all the arts I knew﻿—in a scarcely conscious attempt, I suppose, to creep back by this small lane into the world’s and my own esteem.
+
+===Chinese===
+
+一想到有人作伴就生厌。我半死不活地坐在那儿，无书无针，脑子里几乎空无一念。在二号宅的书房岁月里，我已彻底沦为智识之乐的奴隶。可如今，那儿也消化不良了。
+我的夜晚被梦搅扰，白天被那些梦褪了色的幽灵搅扰；又没有波莉来告诉我它们预兆什么。我想，人心里得比我更凄惶、更被追猎，才会独处时*从来*不流一点感伤。我会俰身探在冰冷的井口上，勉强能辨出底下远处、水的那面冷镜里映出的一张脸——发现那竟是我的脸，几乎叫我自己吃惊。「我也来吗？」我会病态地低声问，随即飞跑开。
+然而，正如冬天的野草，生命毕竟又开始在我体内回浆；蒙克斯宅不仅老得昏昏欲睡，还满是温柔的低语。每二十四小时，我至少要朝它那方小白屋旁的锻铁大门进香一次，隔着金属的花叶饰，饱览外面那条尘土飞扬的乡路——路上、还有那暑气蒸灼而安宁的榆树下，有燕子和鹆鸰与蜻蜓。一次这样的造访中，一条细腿高挑的灵缇从小屋里踱了出来。我全然不觉有它作伴，猛一转身，一眼直望进它弓起的喉咙深处——白牙与垂吐的舌头。仿佛我窥见了命运的血盆大口。它扭过头，呜呜地打了个哈欠，踱回了荫凉里。
+一两天后，我认识了看门人的女儿，一个叫罗丝的孩子，五岁上下，一头铜色的鬃发，扎着淡蓝的蝴蝶结。乍一看见我，她像装了弹簧似的蹦回屋里。片刻后，她系白围裙的母亲出现在门廊，朝我友好地点点头，叫孩子朝这位漂亮的小姐笑一笑。罗丝含着手指，扭捉着，直勾勾地望。几天下来，她惯了我这小小的身影。虽说我不时会发现她那双碟子似的蓝眼睛以一种特别的专注盯着我，我们几乎算得上朋友了。她不是个顶聪明的姑娘；可我发觉自己在用尽浑身解数讨她欢心——我想，那是一种几乎不自觉的企图：想从这条小径，爬回世人的、也是我自己的敬重里去。
+
+===Original===
+
+I made her wristlets of little flowers, hacked her out cockle boats from the acorns, told her half-forgotten stories, and once had to trespass into the kitchen at the back of the lodge to tell her mother that she was fallen asleep. Was it mere fancy that read in the scared face she twisted round on the pretty little lady from over her saucepan, “Avaunt, Evil Eye!”? I had become abominably self-conscious.
+
+===Chinese===
+
+我给她编小花手镯，用橡子给她削鸟蛤小船，给她讲那些记了一半的故事；有一回还得擅闯门屋后面的厨房，告诉她母亲她睡着了。她从汤锅上扭回头来、望着这位漂亮的小姐的那张惶惶的脸，我从中读出「退去吧，邪眼！」——这只是我的多心吗？我已变得自我意识重得可憎。
+
+### XLV / XLV
+===Original===
+
+One such afternoon Rose and I were sitting quietly together in the sunshine on the green grass bank when a smart, short step sounded in the lane, and who should come springily pacing out of the country through the gates but Adam Waggett﻿—red hands, black boots, and Londonish billycock hat all complete. Adam must have been born in a fit of astonishment; and when he dies, so he will enter Paradise. He halted abruptly, a ring of shifting sunshine through the leaves playing on his purple face, and, after one long glance of theatrical astonishment, he burst into his familiar guffaw.
+This time the roar of him in the open air was nothing but a pleasure, and the mere sound and sight of him set Rose off laughing, too. Her pink mouth was as clustered about with milk-teeth as a fragment of honeycomb is with cells.
+“Well, there I never, miss,” he said at last, with a slow, friendly wink at the child, “Where shall us three meet again, I wonder.” He flicked the dust off his black button boots with his pocket-handkerchief, mopped his high, bald forehead, and then positively exploded into fragments of information﻿—like my father’s fireworks on Guy Fawkes’ Day.
+He talked of young Mr. Percy’s “goings-on,” of the august Mr. Marvell, of life at No. 2. “That Miss Bowater, now, she’s a bit of all right, she’s toffee, she is.” But, his hat! there *had* been a row. And the captain, too. Not that there was anything in that; “just a bit of silly jealousy; *like* the women!” He could make a better guess than that. He didn’t know what “the old lady” would do without that Miss Bowater﻿—the old lady whose carriage would in a few days be rolling in between these very gates. And then﻿—he began whistling a Highland Reel.
+The country air had evidently got into his head. Hand over hand he was swarming up the ladder of success. His *joie de vivre* gleamed at every pore. And I?﻿—I just sat there, passively drinking in this kitchen-talk, without attempting to stop him. After all, he was out of my past; we were children of Israel in a strange land; and that hot face, with its violent pantomime, and hair-plastered temples, was as good as a play.
+He was once more settling his hat on his head and opening his mouth in preparation for a last bray of farewell, when suddenly in the sunny afternoon hush a peculiar, melancholy, whining cry rose over the treetops, and slowly stilled away.
+
+===Chinese===
+
+一个这样的午后，我和罗丝正静静坐在阳光里，坐在青草堤上，忽听得小路上响起一阵干脆利落的小碎步，从乡下蹦蹦跳跳穿过门房走进来的，不是别人，正是亚当·瓦格特——红手、黑靴，加上那顶伦敦气的圆顶毡帽，一样不缺。亚当准是在一阵惊愕之中落生的；等他死时，想必也要这样大惊小怪地跨进天堂。他猛地站住，树叶间晃动的一圈阳光正好落在他紫红的脸上，先来了一记舞台腔十足的长久凝视，随即爆出他那熟悉的哈哈大笑。
+这一回，他在露天里的咆哮只叫人欢喜，单是他的声与影，便逗得罗丝也笑起来。她那张粉红的小嘴里，乳牙密密挨挨，恰似一片蜂巢上密布的巢房。
+“哎哟，可真是稀客，小姐，”他终于开口，朝孩子缓缓地、和气地眨了眨眼，“咱们仨又在这儿碰上啦，你说是撞的什么运。”他用手帕掸去黑扣靴上的尘土，抹了抹光秃秃的高额头，接着便噼里啪啦爆出一串零零碎碎的消息——活像我父亲在盖伊·福克斯日放的烟花。
+他谈起小珀西先生的“种种行径”，谈起威严的马维尔先生，谈起二号宅里的日子。“还有那位鲍沃特小姐，嘿，她可不赖，好得很，顶呱呱。”可是，乖乖！家里*确实*闹了一场。还有那位上尉。倒也不是有什么了不得的；“不过是些傻里傻气的争风吃醋；女人*就*是这样！”他自己可想得更准。“老太”太少了那位鲍沃特小姐可怎么得了——这位老太太的马车，过不了几天就要辚辚地驶进这两扇门了。说完——他吹起了口哨，一支苏格兰里尔舞曲。
+乡下的空气显然钻进了他的脑袋。他正一把一把往上攀着成功的绳梯。他的*生活之乐*从每个毛孔里闪闪发光。而我呢？——我就那么坐着，被动地把这些厨房闲话照单全收，也不想拦他。说到底，他来自我的过去；我们都是流落异乡的以色列子民；而那张热烘烘的脸，连同它夸张的手势和汗湿贴鬓的头发，就好比一场好戏。
+他又一次把帽子扣上头，张大了嘴，正准备最后嘶叫一声道别，忽然，在午后晴日的静谧里，一声古怪、凄凉、呜呜咽咽的喊叫越过树梢升起来，又慢慢消歇下去。
+
+===Original===
+
+As if shot from a bow, Rose’s greyhound leapt out of the lodge and was gone. With head twisted over his shoulder, Adam stood listening. Somewhere﻿—where? when?﻿—that sound had stirred the shadows of my imagination. The day seemed to gather itself about me, as if in a plot.
+In the silence that followed I heard the dust-muffled grinding of heavy wheels approaching, and the low, refreshing talk of homely, Kentish, country voices. Adam stepped to the gate. I clutched Rose’s soft, cool fingers. And spongily, ponderously, there, beyond the bars, debouched into view a huge-shouldered, mole-coloured elephant, its trunk sagging towards the dust, its small, lash-fringed eye gleaming in the sun, its bald, stumpy, tufted tail stiff and still behind it.
+On and on, one after another, in the elm-shaded beams of the first of evening, the outlandish animals, the wheeled dens, the gaudy, piled-up vans of pasteboard scenery, the horses and ponies and riffraff of a travelling circus wound into, and out of, view before my eyes. It was as if the lane itself were moving, and all the rest of the world, with Rose and myself clutched hand in hand on our green bank, had remained stark still. Probably the staring child supposed that this was one of my fairytales come true. My own mind was humming with a thought far more fantastic. Ever and again a swarthy face had glanced in on our quiet garden. The lion had glared into Africa beyond my head. But I was partly screened from view by Rose, and it was a woman, and she all but the last of the dusty, bedraggled company, that alone caught a full, clear sight of me.
+One flash of eye to eye﻿—we knew each other. She was the bird-eyed, ear-ringed gipsy of my railway journey with Pollie from Lyndsey to Beechwood. Even more hawklike, bonier, striding along now like a man in the dust and heat in her dingy coloured petticoats and great boots, with one steel-grey dart of remembrance, she swallowed me up, like flame a moth. Her mouth relaxed into a foxy smile while her gaze tightened on me. She turned herself about and shrilled out a strange word or two to someone who had gone before. A sudden alarm leapt up in me. In an instant I had whisked into hiding, and found myself, half-suffocated with excitement, peeping out of a bush in watch for what was to happen next.
+So swift had been my disappearance she seemed doubtful of her own senses.
+
+===Chinese===
+
+罗丝的灵犬像离弦之箭一般蹿出小屋，转眼没了踪影。亚当歪着头侧过肩，站着倾听。在什么地方——哪里？何时？——这声音曾搅动过我想象深处的暗影。这一天仿佛悄悄围拢到我身边，暗暗酝酿着什么。
+随后的静寂里，我听见沉重的车轮碾着尘土轧轧而来，还有肯特乡下人那种家常、亲切的低语。亚当走到门边。我攥紧罗丝柔软清凉的手指。于是，软塌塌、沉甸甸地，在栅栏外，一头宽肩巨背、鼹鼠灰颜色的大象走进视野，长鼻子垂向尘土，睫毛密缀的小眼睛在太阳底下闪光，光秃短粗、缀着一撮毛的尾巴直挺挺地垂在身后。
+一队接着一队，绵延不绝，在傍晚最初的光束和榆树荫里，那些奇形怪状的兽类、装着轮子的兽笼、堆满花哨布景片的篷车，还有马戏班子的马呀矮马呀杂七杂八的人马，蜿蜒着映入我的眼帘，又蜿蜒出去。仿佛移动的是小路本身，而其余的整个世界，连同手攥着手坐在青草堤上的我和罗丝，都纹丝不动。那孩子看得目瞪口呆，八成以为这是我哪个童话成了真。我自己的头脑里，一个远更离奇的念头正嗡嗡作响。不时有一张黝黑的脸朝我们安静的园子里张一眼。狮子曾越过我的脑袋瞪视非洲。但罗丝的身子遮住了我一部分，只有一个女人——她几乎是这支尘土满身、拖拖沓沓的队伍的最后一个——单单她一个，把我瞧了个真切。
+眼波一闪，四目相对——我们认出了彼此。她就是我同波莉从琳德赛乘火车去比奇伍德途中遇到的那个鸟眼、戴耳环的吉普赛女人。她如今更像鹰隼了，也更瘦骨嶙峋，穿着暗旧的花裙子、蹬着大靴子，在尘土和暑热里像个男人似的大步走着；一道铁灰色的记忆之镖一闪，她便把我吞没了，如同火焰吞没飞蛾。她的嘴角松开来，漾出一丝狐狸似的笑，目光却把我盯得更紧。她转过身，朝走在前头的什么人尖声喊出一两个古怪的字眼。我心里猛地跳起一阵惊慌。转瞬间我已一溜烟躲了起来，憋得心慌气紧，从一丛灌木里探头张望，看接下来会出什么事。
+我消失得那么快，她竟像是疑心起自己的眼睛来。
+
+===Original===
+
+A cage of leopards, with a fair-skinned, gold-haired girl in white stockings lolling asleep on the chained-up tailboard, trundled by; and then my gipsy was joined by a thickset, scowling man. His face was bold and square, and far more lowering than that of the famous pugilist, Mr. Sayers﻿—to whose coloured portrait I had become almost romantically attached in the library at No. 2. This dangerous-looking individual filled me with a tremulous excitement and admiration. If, as in a dream, my past seemed to have been waiting for that solitary elephant; then my future was all of a simmer with *him*.
+He drew his thick hand out of his stomach-pocket and scratched his cheek. The afternoon hung so quiet that I heard the rasp of his finger nail against his sprouting beard. He turned to mutter a sullen word or two at the woman beside him. Then, more civilly, and with a jerk of his squat thumb in my direction, he addressed himself to Adam. Adam listened, his red ears erect on either side of his hat. But his only answer was so violent a wag of his head that it seemed in danger of toppling off his body. Softly I laughed to myself. The woman yelped at him. The man bade her ferociously “shut her gob.” Adam clanged-to the gates. They moved on. Beast, cage, and men were vanished like a daydream. A fitful breeze rustled the dry elm-leaves. The swifts coursed on in the shade.
+---
+When the last faint murmur had died away, I came out from behind my bush. “A country circus,” I remarked unconcernedly. “What did the man want, Adam?”
+“That hairy cat frowned at Rosie,” whispered the child, turning from me to catch at Adam’s coattails. “Not *eat* Rosie?”
+Adam bent himself double, and with an almost motherly tenderness stroked her bright red hair. He straightened himself up, spat modestly in the dust, and, with face still mottled by our recent experience, expressed the opinion that the man was “one of them low blackguards﻿—excusing plain English, miss﻿—who’d steal your chickens out of the very saucepan.” As for the woman﻿—words failed him.
+I waited until his small, round eye had rolled back in my direction. “Yes, Adam,” I said, “but what did he *say*? You mean she told him about *me*?”
+“Well, miss, to speak equal-like, that was about the size of it. The old liar said she had seen you before, that you were﻿—well, there you are!﻿—a gold mine, a﻿—a blessed gold mine.
+
+===Chinese===
+
+一笼豹子辚辚推了过去，笼尾上了锁链的挡板上，一个白皮肤金头发的姑娘穿着白长袜，懒洋洋地睡着了；接着，一个矮壮结实、满脸横肉的男人凑到了我那吉普赛女人身边。他那张脸狂悍方正，阴鸷得多，比那位大名鼎鼎的拳师塞耶斯先生还要吓人——在二号宅的书房里，我曾对塞耶斯的彩色画像生出一种近乎痴恋的倾慕。这个面目凶险的人物使我满心又是战栗又是兴奋，还有景仰。倘若说，恍如梦中，我的过去一直在等候那头孤零零的大象；那么我的未来，已是因*他*而微微沸腾。
+他把肥厚的手从肚前的口袋里抽出来，挠了挠脸颊。午后静得那么彻底，我竟听见他的指甲蹭过初生胡茬的沙沙声。他扭头朝身边的女人阴沉沉咕哝了一两句。随后客气了些，用他那粗短的拇指朝我这边一戳，向亚当搭起话来。亚当听着，两只红耳朵在帽子两边直竖竖地支着。可他唯一的回答，是把脑袋猛地一摇，摇得那样厉害，看去大有连脑袋一并摇脱的危险。我暗自轻轻发笑。那女人冲他尖声嚷嚷。男人凶神恶煞地喝令她“闭上臭嘴”。亚当哐当一声关上大门。队伍继续前行。野兽、兽笼和人马，像一场白日梦般消逝了。一阵忽起忽止的微风掀动干榆叶沙沙作响。雨燕在荫翳里继续追逐。
+---
+待最后一点隐约的嘈杂也消散了，我从灌木后钻出来。“乡下的马戏班子，”我若无其事地说。“那人想要什么，亚当？”
+“那只有毛的猫朝罗西皱眉头来着，”孩子悄声说，转身去抓亚当的衣角。“不会*吃*罗西吧？”
+亚当弯下腰，带着近乎母亲般的温柔抚摸她那火红的头发。他直起身，斯斯文文朝尘土里啐了一口，脸还被方才的遭遇染得红一块白一块，发表意见说，那家伙是“那种下流坯子——恕我说粗话，小姐——能从你锅里的炖鸡把鸡偷走的主儿”。至于那女人——他简直找不出话来说。
+我等着，直到他那颗滚圆的小眼睛转回到我这方向。“是了，亚当，”我说，“可他到底*说*了什么？你是说，她把*我*的事告诉他了？”
+“这个，小姐，平心而论，事情差不多就是那么回事。那老骗子说，她从前见过你，说你是个——嗐，可不是嘛！——金矿，一——一座天赐的金矿。
+
+===Original===
+
+Her very words nearabout.” At that, in an insuppressible gush of happiness I laughed out with him, like a flageolet in a concourse of bassoons.
+“But he didn’t see me, Adam. I took good care of that.”
+“That’s just,” said Adam, with a tug at his black cravat, “what’s going to give the pair of them a mighty unpleasant afternoon.”
+I dismissed him, smiled at the whimpering greyhound, smiled at Rose, whose shyness at me had unaccountably whelmed over her again, and followed in Adam’s wake towards the house. But not to enter it. “A blessed”﻿—oh, most blessed “*Gold Mine*!” The word so sang in me that the whole garden﻿—espaliered wall, and bird, and flower﻿—leapt into life and beauty before my eyes. Then my prayer (*what* prayer?) had been answered. I squared my shoulders, shuddered﻿—a Lazarus come to life. Away I went, and seating myself in a sunny corner, a few paces from a hive of bees, plucked a nectarine, and surrendered myself to the intoxication of an idea. Not “Your Master is dead,” but “Your mistress is come to life again!” I whispered to the bees. And if I had been wearing a scarlet garter I would have tied it round their skep.
+Money! Money!﻿—a few even of my handfuls of that, and I was free. I would teach “them” a lesson. I would redeem myself. Ah, if only I had had a fraction of Fanny’s courage, should I so long have remained wilting and festering at No. 2? The sweet, sharp juices of the clumsy fruit quenched my thirst. To and fro swept the bees along their airy highway. A spiked tree of late-blooming bugloss streamed its blue and purple into my eyes. A year ago, the very thought of exhibiting myself for filthy (or any kind of) lucre would have filled me with unspeakable shame. But what else had I been doing those long, dragging months? What had Miss M. hired herself out to be but a pot of caviar to the gourmets? Puffed up with conceit and complacency, I had been merely feeding on the world’s contempt sauced up as flattery. Nonsensical child.
+“Ah, I can make honey, too,” I nodded at the bees; whereupon a wasp pounced out of nowhere upon my oozy fruit, and I thrust it away into the weeds. But how refreshing a draught is the thought of action, how comforting the first returning trickle of self-esteem. My body sank into motionlessness. The shadows lengthened. The August sun slid down the sky.
+
+===Chinese===
+
+差不多就是她的原话。”这一说，一阵按捺不住的欢喜涌上来，我跟着他放声笑了，像一群巴松管当中横穿出一支芦笛。
+“可他没瞧见我，亚当。我提防得好好儿的。”
+“那正好，”亚当说着，扯了扯他的黑领结，“够他们俩找一下午，找得够呛。”
+我打发他走了，朝呜呜咽咽的灵犬笑了笑，朝罗丝笑了笑——她对我没来由又害羞起来——便跟在亚当身后往宅子那边去。却没有进去。“天赐的”——哦，最最天赐的“*金矿*”！这个字眼在我心里歌唱，弄得整座园子——墙上的果棚架、鸟儿、花朵——都活生生、鲜灵灵地跳进我眼里。这样说来，我的祈求（*什么*祈求来着？）得到应允了。我挺起肩头，打了个哆嗦——一个死而复生的拉撒路。我一路走开，在一个向阳的角落里坐下，离一座蜂箱只有几步远，摘下一只油桃，任由自己沉醉在一个念头的醺然里。不是“告诉蜂儿，主人死了”，而是“告诉蜂儿，女主人又活过来了”！我向蜜蜂们低语。倘若我腿上正系着一条鲜红的袜带，我定要把它缠上他们的草蜂窝。
+钱！钱！——哪怕只有我小小一把里的几枚，我便是自由身了。我要给“他们”一点颜色瞧瞧。我要赎回我自己。唉，倘若我有范妮勇气的一星半点，我还会在二号宅里枯萎、溃烂这么久吗？那只笨拙果子甜中带涩的汁水解了我的渴。蜜蜂在空中的航路上来来回回地扫过。一株多刺的晚开牛舌草，把一挂蓝紫泻进我的眼睛。一年前，单单想到为着臭钱（或不论什么钱）去展销自己，都会叫我羞惭得无地自容。可是那些漫长的、磨人的月份里，我干的又是别的什么事呢？M小姐受雇做的，除了给老饕们当一罐鱼子酱，还能是什么？醺醺然于虚荣与自满，我一直在吞食世人的轻蔑，只不过那轻蔑调上了奉承的酱汁。真是个傻孩子。
+“啊，我也会酿蜜呢。”我朝蜜蜂点点头；话音未落，一只黄蜂不知从哪里猛扑到我那果汁汪汪的桃子上，我便把它连果子一齐搡进了草窠里。然而，行动的念头是多么提神的一口饮，最初回流的那一涓自尊又是多么熨帖。我的身子沉入静止。影子拉长了。八月的太阳滑下天空。
+
+===Original===
+
+Dusk was abroad in the colder garden, and the last bee home, when, with plans resolved on, I stretched my stiffened limbs and made my way into the house. Excellent augury﻿—so easy had been my daily habits that no one had noticed my absence. Supper was awaiting me. I was ravenous. Up and down I stumped, gnawing my biscuit and sipping my sweet country milk. I had suddenly realized what the world meant to Fanny﻿—an oyster for her sword. Somewhere I have read that every man of genius hides a woman in his breast. Well, perhaps in mine a *man* was now stirring﻿—the man that had occupied my Aunt Kitilda’s skirts. It was high time.
+A moon just past its quarter was sinking in the heavens and silvering the jessamine at my window. My bosom swelled with longing at the breath of the slow night airs. Monk’s House﻿—I, too, had my ghosts and would face them down, would vanquish fate with the very weapons it had forged for my discomfiture. In that sheltered half-light I stood myself before a down-tilted looking-glass. If I had been malshapen, limbless, contorted, I would have drowned myself in mud rather than feed man’s hunger for the monstrous and obscene. No, I was a beautiful thing, even if God had been idly at play when He had shaped me, and had then flung away the mould; even if to Mrs. Monnerie I was nothing much better than a disreputable marionette. So I boasted myself. Percy’s Chartreuse had been mere whey compared with the fleeting glimpse of a tame circus elephant.
+---
+I tossed out on to the floor the old Lyndsey finery which some homesick impulse had persuaded me to bring away in my trunk. Seated there with busy needle under the window, sewing in every gewgaw and scrap of tinsel and finery I could lay hands on, I prepared for the morrow. How happy I was. Bats in the dewy dusk-light cast faint, flitting shadows on the casements. A large dark moth hawked to and fro above my head. It seemed I could spend eternity in this gentle ardent busyness. To think that God had given me what might have been so dreadful a thing as solitude, but which in reality, while my thoughts and fingers were thus placidly occupied, could be so sweet. When at length I leaned out on the cold sill, my work done, wrists and shoulders aching with fatigue, Croomham clock struck two. The moon was set. But there, as if in my own happy mind, away to the East shone Orion.
+
+===Chinese===
+
+暮色已在转凉的园子里四下弥漫，最后一只蜜蜂也归了巢，我这才拿定了主意，伸展僵直的手脚，走进宅子去。吉兆——我平日行踪何等不惹眼，竟没有一个人察觉我不在。晚饭正等着我。我饿极了。我一顿一顿地来回踱着，啃饼干，啜甜丝丝的乡下牛奶。我忽然明白了世界之于范妮是什么——一只供她利剑剖开的牡蛎。我在哪儿读到过，每个天才的胸中都藏着一个女人。那么，或许我胸中此刻正有一个*男人*在苏醒——正是当年藏在我姨外婆基蒂尔达裙裾里的那个男人。早该如此了。
+一轮刚过上弦的月亮正向西沉，把我窗前的素馨镀上银光。缓缓的夜气的呼吸，令我胸怀涨满渴望。蒙克斯宅——我也有我的鬼魂，我要把它们一一镇住，要用命运亲手锻造来挫辱我的兵器，反过来降服命运。在那片遮风偃光的微光里，我把自己立在一面俯斜的镜子前。倘若我生得奇形怪状、缺胳膊少腿、扭曲变形，我宁可扎进泥里淹死自己，也不去喂养世人对怪诞与丑秽的饥渴。不，我是一件美的造物，哪怕上帝捏塑我时不过信手游戏，捏完便把模子掷在一旁；哪怕在莫纳里太太眼里，我比一个声名扫地的提线木偶强不到哪儿去。我就这样给自己打气。比起惊鸿一瞥的马戏团驯象，珀西的查特酒算得了什么，不过是乳清罢了。
+---
+我把那身琳德赛的旧华服抖落在地板上——当初不知是哪一股乡愁的冲动，说服我把它塞进了行李箱。我在窗下坐定，飞针走线，把能翻出来的每一件花哨小玩意、每一片金银箔、每一样装饰都缝上去，为明天置办行头。我是多么快活。蝙蝠在露水初凝的暝色里，把淡淡掠动的影子投上窗扉。一只深色大蛾在我头顶盘旋往复，像鹰一样巡飞。我仿佛能在这温柔而炽烈的忙碌里度过永恒。想想吧，上帝赐给我的这份孤寂，本来可能是何等可怕的东西，可实际上，当我的思绪和手指这样安然忙碌时，它竟可以这样甘美。待到活计做完，我伏在冰凉的窗台上，手腕肩头都累得酸痛，克鲁姆汉的钟敲了两点。月亮已经落了。可那边，遥远的东方，猎户座正闪闪发亮，仿佛就在我自己欢愉的心里。
+
+===Original===
+
+Why, Sirius, then, must be in hiding under that quiet shoulder of the downs. A dwindling meteor silvered across space; I breathed a wish, shivered, and drew in.
+And there came that night a curious dream. I dreamt that I was a great soldier, and had won an enormous unparalleled battle. Glaring light streamed obliquely across a flat plain, humped and hummocked with the bodies of the dead lying in disorder. I was standing in arrogant reverie alone, a few paces distant﻿—though leagues away in being﻿—from a group of other officers, who were looking at me. And I suffered the streaming light to fall upon me, as I gazed into my joy and triumph with a kind of severe nonchalance. But though my face under my three-cornered hat can have expressed only calmness and resolution, I knew in my heart that my thoughts were merely a thin wisp of smoke above the crater of a suppressed volcano. Lest I should be detected in this weakness, I turned out of the glare, and without premeditation, began to step lightly and abstractedly from huddling mound to mound. And, as these heaps of the dead increased in size in the gloom after the white western light was gone, so I diminished, until I was but a kind of infinitesimal will-o’-the-wisp gliding from peak to peak of an infernal mausoleum of which every eye, though dead, was watching me. But there was *one* Eye.﻿ ﻿…
+And that is all of the dream that I could remember. For then I awoke, looking into the dark. A pencil ray of moonlight was creeping across my bed. Peace unutterable. Over my drowsy eyes once more the clouds descended, and once more I fell asleep.
+
+===Chinese===
+
+哦，那么天狼星，想必正躲在南丘那道安静的肩窝底下。一颗转瞬即逝的流星银光一闪划过天宇；我轻轻许了个愿，一哆嗦，缩回身来。
+当夜，我做了一个古怪的梦。我梦见自己是一位大将军，打赢了一场空前绝后的大仗。耀眼的光斜斜地泻过一片平坦的原野，原野上东一堆西一垛，横七竖八尽是尸首。我独自站着，傲然出神，离那一群正在望我的军官只有几步——论心境却隔着万水千山。我任那倾泻的光落满全身，以一种冷峻的从容，凝望自己心内的欢欣与凯旋。然而，虽说三角帽底下我这张脸想必只写着镇定与决断，我心里明白，我的念头不过是一缕轻烟，袅袅升起在一座压抑火山的火山口上。生怕这软弱被人看破，我转身避开强光，不假思索地、轻轻恍恍地从一座尸堆迈向另一座尸堆。而当西天的白光熄灭，这些亡者的坟垛在幽暗里越来越大，我便越来越小，直到缩成一点微乎其微的鬼火，在一座地狱般陵墓的峰顶与峰顶之间滑行，那陵墓上的每一只眼睛，虽已死去，都在盯着我。可是有*一只*眼。……
+梦里能记起的，就只有这些了。随后我便醒了，望着黑暗。一束笔直的月光正悄悄爬过我的床。说不出的安宁。睡意如云，重新罩上我惺忪的眼，我又一次睡着了。
+
+### XLVI / XLVI
+===Original===
+
+Next day, after a long lying-in-wait, I intercepted Adam Waggett and beckoned him into the shrubbery. First I questioned him. A bill of the circus, he told me, had already been left at the lodge. Its tents and booths and Aunt Sallies were even now being pitched in a meadow three or four miles distant and this side the neighbouring town. So far, so good. I told him my plan. He could do nothing but look at me like a fish, with his little black eyes, as I sat on a tree stump and marshalled my instructions.
+But my first crucial battle had been fought with Adam Waggett in the garden at Lyndsey. He had neither the courage nor even the cowardice to gainsay me. After a tedious siege of his sluggish wits, greed for the reward I promised him, the assurance that if we were discovered the guilt should rest on me, and maybe some soupçon of old sake’s sake won him over. The branches of the trees swayed and creaked above us in the sunshine; and at last, looking down on me with a wry face, Adam promised to do my bidding.
+Six had but just struck that evening when there came the rap of his knuckles on my bedroom door. He found me impatiently striding up and down in a scintillating bodice and skirts of scarlet, lemon, and silver﻿—as gay and gaudy an object as the waxen Russian Princess I had seen in one of Mrs. Monnerie’s cabinets. My flaxen hair was plaited German-wise, and tied in two thumping pigtails with a green ribbon; I stood and looked at him. He fumblingly folded his hands in front of him as he stood and looked back at me. I was quivering like a flame in a lamp. And never have I been so much flattered as by the silly, stupefied stare on his face.
+How I was to be carried to the circus had been one of our most difficult problems. This cunning creature had routed out from some lumber-room in the old house a capacious old cage﻿—now rusty, but stout and solidly made﻿—that must once have housed the aged Chakka.
+“There, miss,” he whispered triumphantly; “that’s the ticket, and right to a hinch.”
+I confess I winced at his “ticket.” But Adam had cushioned and padded it for me, and had hooded it over with a stout piece of sacking, leaving the ring free. Apart from our furtive preparations, evening quiet pervaded the house. The maids were out sweethearting, he explained. Mrs. French had retired as usual to her own sitting-room; Fortune seemed to be smiling upon me.
+
+===Chinese===
+
+第二天，守候了半天之后，我拦住了亚当·瓦格特，招手把他引进灌木丛。我先盘问他。他告诉我，马戏班的一张海报已经送到了门房。那些帐篷、棚摊和打萨莉姨的靶摊，眼下正在三四英里外、邻近镇子这一边的一块草地上搭起来。到此为止，一切顺利。我把我的计划告诉了他。我坐在一个树桩上，一条一条发号施令，他却什么也说不出，只能鼓着两只黑豆眼，像条鱼似的望着我。
+不过，我的第一场关键的硬仗，早在琳德赛的园子里就同亚当·瓦格特打过了。要驳我，他既没有那份勇气，连那份怯懦也没有。对他那迟钝脑筋的一场旷日持久的围攻之后——我许给他的赏钱、万一败露罪责全归我一人的保证，或许还有一丝故人旧情的余温——他终于被说动了。头顶上，树枝在阳光里摇曳，吱吱作响；末了，亚当苦着脸低头看我一眼，答应听我差遣。
+那天傍晚，钟刚敲六点，他的指节便叩响了我的房门。他进来时，我正不耐烦地来回踱步，身上是闪闪发光的紧身衣和大红、柠檬黄、银色三色的裙子——又鲜又艳，活像我在莫纳里太太某口柜子里见过的那个蜡制俄罗斯公主。我的亚麻色头发编成德式辫子，用绿缎带扎成两根粗蓬蓬的辫子；我站着看他。他局局促促地把双手叠在身前，站着回看我。我浑身发颤，像灯芯上一朵火苗。而平生从没有哪次奉承，比得上他脸上那副傻愣愣的呆望更叫我受用。
+怎样把我运到马戏班去，一直是我们最难办的一个难题。这机灵鬼从老宅哪间堆杂物的屋里翻出了一只宽大的旧笼子——如今锈了，可做工结实牢靠——当年准是关老查卡用的。“喏，小姐，”他得意洋洋地低声说；“这就叫恰到好处，一寸不差。”
+我承认，听他这一声“恰到好处”，我心里一缩。不过亚当已在笼里给我垫了软衬，又用一块厚麻布把笼顶罩住，只留提环露在外头。除了我们这些偷偷摸摸的准备，整座宅子一片晚间的宁静。女仆们都出去会情郎了，他解释说。弗伦奇太太照常回了自己的起居室；命运女神似乎正对我微笑。
+
+===Original===
+
+“Then, Adam,” I whispered, “the time has come. Jerk me as little as possible; and if questions are asked, you are taking the cage to be mended, you understand? And when we get there, see no one but the man or the woman who spoke to you at the gates.”
+“Well, miss, it’s a rum go,” said Adam, eyeing me with a grotesque grimace of anxiety.
+I looked up at him from the floor of the cage. “The rummer the go is, Adam, the quicker we ought to be about it.”
+He lowered the wiry dome over my head; I bunched in my skirts; and with the twist of a few hooks I was secure. The faint squeak of his boots told me that he had stolen to the door to listen.
+“All serene,” he whispered hoarsely through the sacking. I felt myself lifted up and up. We were on our way. Then, like flies, a cloud of misgivings settled upon my mind. As best I could I drove them away, and to give myself confidence began to count. A shrill false whistling broke the silence. Adam was approaching the lodge; a mocking screech of its gates, and we were through. After that, apart from the occasional beat of hoofs or shoes, a country “good night,” or a husky cough of encouragement from Adam, I heard nothing more. The gloom deepened. The heat was oppressive; I became a little seasick, and pressing my mouth to a small slit between the bars, sucked in what fresh air I could.
+Midway on our journey Adam climbed over a stile to rest a while, and, pushing back a corner of the sacking, he asked me how I did.
+“Fine, Adam,” said I, panting. “We are getting along famously.”
+The fields were sweet and dusky. It was a clear evening, and refreshingly cool.
+“You may smoke a pipe, Adam, if you wish,” I called softly. And while he puffed, and I listened to the chirping of a cricket, he told me of a young housemaid that was always chaffing and ridiculing him at No. 2. “It may be that she has taken a passing fancy to you,” said I, looking up into the silent oak tree under which we were sitting. “On the other hand, you may deserve it. What is she like, Adam?”
+“Black eyebrows,” said Adam. “Shows her teeth when she laughs. But that’s no reason why she should make a fool of a fellow.”
+“The real question is, is she a nice modest girl?” said I, and my bangles jangled as I raised my hand to my hair. “Come, Adam, there’s no time to waste; are you ready?”
+He grunted, his mind still far away.
+
+===Chinese===
+
+“那么，亚当，”我低声说，“时候到了。尽量别颠着我；若有人盘问，你就说送笼子去修，明白吗？到了那边，只找那天在大门口跟你搭话的男人或女人，别理会任何人。”
+“唉，小姐，这可真是桩蹊跷事，”亚当说，一脸怪模怪样的焦急相瞅着我。
+我从笼底仰头看他。“越是蹊跷，亚当，咱们越得快些办成。”
+他把铁丝穹顶罩落在我头顶；我拢起裙子蜷作一团；几个搭钩一拧，我便关得严严实实。靴子一声轻轻的吱呀告诉我，他已蹑到门边听了听动静。“万事大吉，”他隔着麻布哑着嗓子低语。我感到自己被抬起来，越抬越高。我们上路了。
+接着，一阵疑虑像苍蝇般黑压压落上我的心头。我竭力把它们赶开，为了给自己壮胆，开始数数。一声尖利走调的口哨划破了寂静。亚当走近门房；大门讥请地吱嘎一叫，我们便过去了。此后，除了偶尔的马蹄或鞋履声、一声乡下的“晚上好”，或亚当鼓励似的哑嗓咳嗽，我再没听见什么。
+暮色渐浓。笼里闷热难当；我有点儿晕船似的恶心，便把嘴贴在栏杆间的一道小缝上，能吸多少新鲜空气就吸多少。
+走到半路，亚当跨上一道栅栏梯歇脚，掠开麻布一角，问我怎么样。
+“好得很，亚当，”我喘着说。“咱们进展得再顺利没有。”
+田野香甜而昏暝。那是个晴朗的傍晚，凉爽宜人。
+“你想抽烟斗的话，只管抽，亚当。”我轻声唤道。他一边吞云吐雾，我一边听着蟋蟀的鸣声，他跟我讲起二号宅里一个年轻女仆，老是打趣他、取笑他。“没准儿她一时看上了你呢，”我说，仰头望我们头顶那棵静默的橡树。“可话说回来，兴许是你自找的。她长什么样，亚当？”
+“黑眉毛，”亚当说。“笑起来露牙。可也不能因为这个就拿人当傻子耍呀。”
+“要紧的是，她是不是个端庄的好姑娘？”我说着抬手拢了拢头发，手镯叮当作响。“来吧，亚当，没工夫耽搁了；准备好了吗？”
+他咕哝了一声，心思还在远处。
+
+===Original===
+
+“She’s a fair sneak,” he said, rapping his pipe-bowl on a stone. And so, up and on.
+Time seemed to have ceased to be, in this jolting monotony, unbroken except by an occasional giddying swing of my universe as Adam transferred the cage from hand to hand. Swelteringly hot without, but a little cold within, I was startled by a faraway blare of music. I clutched tight the slender bars; the music ceased, and out of the quiet that followed rose the moaning roar of a wild beast.
+My tongue pressed itself against my teeth; the sacking trembled, and a faint luminousness began to creep through its hempen strands. Shouting and screaming, catcalls and laughter swelled near. And now by the medley of smells and voices, and the glint of naked lights floating in on me, I realized that we had reached our goal.
+Adam came to a standstill. “Where’s the boss?” The tones were thick and muffled. A feeble smile swept over my face: I discovered I was holding my breath.
+A few paces now, the din distanced a little and the glare diminished. Then sounded another voice hoarse and violent, high above my head.
+---
+The cage bumped to the ground. And I heard Adam cringingly explain: “I’ve got a bird here for you, mister.”
+“A bird,” rang the jeer, “who wants your bloody bird? Be off.”
+“Ay, but it won’t be a bloody bird,” gasped Adam cajolingly, “when you’ve seen her pretty feathers.”
+At this, apparently, recollection of Adam’s face or voice returned to the showman. He remained silent while with palsied fingers Adam unlatched my bolts and bars. Bent almost double and half-stifled, I sat there in sight, my clothes spread brightly out about me. The cool air swirled in, and for a while my eyes dazzled at the bubbling blaze of a naphtha lamp suspended from the pole of the tent above the crisscross green-bladed grass at my feet. I lifted my head.
+There stood Adam, in his black tailcoat rubbing his arm; and there the showman. Still to the tips of my fingers, I sat motionless, gazing up into the hard, high-boned, narrow-browed face with its small restless eyes voraciously taking me in. Fortunately the choked beating of my heart was too small a sound for his ear; and he was the first to withdraw from the encounter.
+“My God,” he muttered, and spat into a corner of the canvas booth﻿—with its one dripping lamp, its rough table and chair, and a few oddments of his trade.
+
+===Chinese===
+
+“她才鬼得很，”他磕着石块敲了敲烟斗说。于是起身，继续赶路。
+在这颠簸的单调里，时间仿佛不存在了，只有亚当把笼子从一只手换到另一只手时，我的宇宙偶尔天旋地转地一晃，才算打破。外头热得像蒸笼，我心里却有些发冷，忽然，远远一声音乐的喧响吓了我一跳。我紧紧攥住纤细的栏杆；音乐停了，随后的沉静里升起一头野兽呜呜的吼声。
+我的舌头顶住牙齿；麻布颤动起来，一线微光开始从麻缕间渗进来。呐喊与尖叫、嘘声与哄笑在近处涨起来。此刻，凭着气味与嗓音的杂烩，凭着一片片赤裸裸的灯光映进笼来，我知道我们到了。
+亚当站住了。“老板在哪儿？”那嗓音又浊又闷。一丝虚弱的微笑掠过我的脸：我这才发现自己一直屏着气。
+又走了几步，喧声退远了些，强光也弱下来。随后，我头顶高处响起另一个嗓音，嘶哑而暴戾。
+---
+笼子咚地落了地。我听见亚当低声下气地解释：“老爷，我给您带了只鸟儿来。”
+“鸟儿，”嘲弄的声音响起，“谁要你那该死的鸟儿？滚。”
+“哎，等您瞧过她那身漂亮羽毛，”亚当哄着，喘着气说，“可就不该死喍。”
+这么一说，班主显然记起了亚当的脸或嗓音。他不作声，亚当用哆哆嗦嗦的手指拉开了我的插销和栏杆。我几乎蜷成对折，憋得半死，就那么坐在众目睽睽之下，一身衣裳鲜亮亮地在四下里铺开。
+凉风卷进来，有一阵子，帐篷支杆上悬着的石脑油灯那团滚沸的火光，晃得我眼花，只照得我脚下草叶交错、一片青绿。我抬起头来。
+亚当站在那儿，穿着黑礼服上衣，揉着胳膊；班主也在那儿。我一动不动地坐着，连指尖都僵住，仰望着那张冷酷、颜骨高耸、额头窄小的脸，一双不安分的小眼睛正贪婪地把我打量。幸亏我那噎住的心跳，对他耳朵来说实在是太小的一点声息；他先从这场对峙里退了阵。
+“我的老天，”他咕哝一声，朝帆布棚的一角啐了一口——棚里一盏滴油的灯、一张粗木桌一把椅子，还有几件他行当里的杂碎。
+
+===Original===
+
+“And what, my handsome young lady,” he went on in a low, carneying tone, and fidgeting with his hands, “what might be your little imbroglio?”
+In a gush, presence of mind returned to me, and fear passed away. I quietly listened to myself explaining without any concealment precisely what was my little imbroglio. He burst out laughing.
+“Stage-struck, eh? There’s a young lady now! Well, who’s to blame ’ee?”
+He asked me my age, my name, where I came from, if I could dance, sing, ride; and stared so roundly at me that I seemed to see my garish colours reflected in the metallic grey of his eyes.
+All this was on his side of the bargain. Now came mine. I folded tight my hands in my lap, glanced up at the flaming lamp. How much would he pay me?
+It was as if a shutter had descended over his face. “Drat me,” said he, “when a young lady comes selling anything, she *asks* her price.”
+So I asked mine﻿—fifteen guineas for four nights’ hire.﻿ ﻿… To look at that human animal you might have supposed the actual guineas had lodged in his throat. It may be that Shylock’s was a more modest bargain. I cannot say.
+At first thought it had seemed to me a monstrous sum, but at that time I was ignorant of what a really fine midget fetched. It was but half my old quarterly allowance, with £2 over for Adam. I should need every penny of it. And I had not come selling my soul without having first decided on its value. The showman fumed and blustered. But I sat close on Chakka’s abandoned stage, perfectly still, making no answer; finding, moreover, in Adam an unexpected stronghold, for the wider gawked his frightened eyes at the showman’s noise and gesticulations, the more resolved I became. With a last dreadful oath, the showman all but kicked a hole in my cage.
+“Take me away, Adam,” I cried quaveringly; “we are wasting this gentleman’s time.”
+I smiled to myself, in spite of the cold tremors that were shaking me all over; with every nerve and sinew of his corpulent body he was coveting me: and with a curse he at last accepted my terms. I shrugged my shoulders, but still refused to stir a finger until our contract had been written down in black and white. Maybe some tiny lovebird of courage roosts beneath every human skull, maybe my mother’s fine French blood had rilled to the surface. However that may be, there could be no turning back.
+He drew out a stump of pencil and a dirty envelope.
+
+===Chinese===
+
+“那么，我漂亮的小姐，”他接着说，声音压得低低的，带着哄诱，两手不闲地摆弄着，“您这点儿小小的难处，究竟是怎么回事？”
+蓦地，镇定回到我身上，恐惧烟消云散。我静静地听着自己把我的小小难处原原本本、毫无遮掩地讲了个明白。他放声大笑。
+“迷上戏台子了，是吧？瞧这位小姐！嘻，这能怪谁呢？”
+他问我的年纪、姓名、来历，会不会跳舞、唱歌、骑马；那双圆溜溜的眼睛死死盯着我，我仿佛看见自己一身扎眼的艳色，映在他那双铁灰色的眼睛里。
+这些都是他那一头的盘算。现在轮到我这一头了。我把双手紧紧叠在膝上，瞥了一眼烈焰腾腾的灯。他肯出多少钱？
+仿佛一副百叶窗哐地落在他脸上。“活见鬼，”他说，“小姐上门卖东西，都是自己*开*价的。”
+于是我开了我的价——租用四晚，十五几尼。……瞧着那头人形的牲口，你会以为那几枚几尼真真卡在了他的喉咙里。也许夏洛克那笔生意还要更谦逊些。我说不好。
+起初一想，这数目大得吓人，可那时候我还不知道一个真正出色的侏儒身价几何。那不过是我旧日每季零用钱的一半，另加给亚当的两镑。每一个铜板我都用得着。我既来出卖自己的灵魂，就早先掂量好了它的价码。
+班主又是冒火又是咋呼。可我紧紧坐在查卡废弃的舞台上，纹丝不动，一声不答；况且亚当还是我意外的一座靠山——他被班主的叫嚷和比划吓得眼睛瞪得越圆，我的决心便越坚定。班主末了发一声可怕的毒誓，差点一脚在我笼子上踹出个窟窿。
+“把我带走，亚当，”我颤声喊道；“咱们耽误这位先生的工夫了。”
+尽管一阵阵寒颤摇遍全身，我仍暗自微笑：他全身上下每一条神经筋肉都在贪图我：末了骂了一句，到底接受了我的条件。我耸了耸肩，却仍不肯动一根指头，直到我们的契约白纸黑字写了下来。也许每个人颅骨底下都栖着一只勇气的小小情鸟，也许是我母亲那优雅的法兰西血液涌上了表面。不管怎样，已经没有回头路了。
+他抽出一截铅笔头和一只脏信封。
+
+===Original===
+
+“That, my fine cock,” he said to Adam, as he wrote, “that’s a woman; and you make no mistake about it. To hell with your fine ladies.”
+It remains, if not the most delicate, certainly one of the most substantial compliments I ever earned in my life.
+“That’s that,” he pretended to groan, presenting me with his scrawl. “Ask a shark for a stamp, and if ruined I must be﻿—ruined I am.”
+I leapt to my feet, shook out my tumbled finery, smiled into his stooping face, and tucked the contract into my bodice. “Thank you, sir,” I said, “and I promise you shan’t be ruined if *I* can help it.” Whereupon Adam became exceedingly merry, the danger now over.
+---
+Such are the facts concerning this little transaction, so far as I can recall them; yet I confess to being a little incredulous. Have I, perhaps, gilded my side of the bargaining? If so, I am sure my showman would be the last person to quarrel with me. I am inclined to think he had taken a fancy to me. Anyhow I had won﻿—what is, perhaps, even better﻿—his respect. And though the pay came late, when it was no longer needed, and though it was the blackest money that ever touched my fingers, it came. And if anybody was the defaulter, it was I.
+There was no time to lose. My gipsy woman was sent for from the shooting gallery. I shook hands with her; she shook hands with Adam, who was then told to go about his business and to return to the tent when the circus was over. The three of us, showman, woman, and I, conferred together, and with extreme cordiality agreed what should be my little part in the performance. The booth in which we had made our bargain was hastily prepared for my “reception.” Its table was to be my dais. A loose flap of canvas was hung to one side of it to screen me off from prying eyes when I was not on show. My only dangerous rival, it appeared, was the Spotted Boy.
+There followed a deafening pealing of pan-pipes, drumming of drum, and yelling of voices. In that monstrous din I was past thinking, just *being*; and I bridled to myself like a schoolgirl caught in a delicious naughtiness, to hear the fine things﻿—the charms and marvels﻿—which my showman was bawling about me. Then one by one, at first a little owlishly, the Great Public, at the charge of 6d.
+
+===Chinese===
+
+“老兄，那才叫娘们儿，”他一边写一边对亚当说，“错不了。去他妈的各位贵小姐。”
+这话就算不上最雅致，也无疑是我平生得到的最实在的恭维之一。
+“罢了罢了，”他装出一副呻吟相，把他的涂鸦递给我。“跟鲨鱼讨张邮票，我要是不破产才怪——这下真破产了。”
+我一跃而起，抖开皱巴巴的盛装，朝他俯下的脸一笑，把契约塞进紧身衣里。“谢谢您，先生，”我说，“我答应您，只要*我*还做得了主，您就不会破产。”这一声之后，亚当顿时乐不可支——危机过去了。
+---
+关于这桩小小交易，我记得的事实便是这些；可我承认，我有点儿不敢相信自己。莫非我把谈判中自己那一方镀了金？果真如此，我敢说，我的班主是最后一个会跟我计较的人。我倒认为他已经喜欢上了我。无论如何，我赢得了——兴许是更好的东西——他的敬重。而且虽然那笔工钱来得很迟，来时已用不着了，虽然那是我手指碰过的最黑的钱，它到底是来了。若说有谁赖了账，那便是我。
+刻不容缓。有人去打靶棚把我的吉普赛女人唤了来。我同她握手；她同亚当握手；随后吩咐亚当自去办他的事，等马戏散了再回帐篷来。我们三个，班主、那女人和我，一起商议，无比热络地定下了我在演出里担任的小小角色。我们讲价钱的那座棚子，被匆匆布置出来，用作我的“觐见厅”。那张桌子便是我的御座台。桌侧挂了一幅松垂的帆布，不当值时替我挡开窥探的眼睛。看来，我唯一危险的对手，是那个斑点男孩。
+接着便是一阵震耳欲聋的排箫、鼓声和人声的大作。在那震天的喧嚣里我已不及思想，只剩*存在*；听见我的班主正高声吆喝着我的妙处——种种色相与奇观——我像被当场抓住一场甜美恶作剧的女学生，暗自扬扬得意。随后，伟大的公众便一位一位、起初还带着几分猫头鹰似的懵懂，以每人 6 便士
+
+===Original===
+
+per adult and half price for children (or “full-growns under three foot”) were admitted to the presence of the “*Signorina Donna Angélique, the Fairy Princess of Andalusia in Spain*.” So at any rate declares the printed handbill.
+In the attitude of Madame Recamier in the picture, I reclined on a lustrous spread of crimson satin and rabbit-skin draped over a small lump of wood for bolster to give support to my elbow. And out of my paint and powder, from amid this oasis﻿—and with repeated warnings “not to touch” screamed by my gipsy﻿—I met as pleasantly and steadily as I could the eyes of the grinning, smirking, awestruck faces﻿—townsfolk and village folk, all agape and all sound Kentish stock.
+“That isn’t real, she’s a doll,” lisped a crêpe-bonneted little girl who with skimpy legs dangling out of her petticoat had been hoisted up under her armpits for a clearer view. I let a little pause come, then turned my head on my hand and smiled, leaned over and eased my tinselled slipper. An audible sigh, sweet as incense, went up under the hollow of the booth. I looked on softly from face to face﻿—another dream. Some captive beast mewed and brushed against the sides of a cage drawn up a yard or two from where I lay. The lamp poured flame and smoke. The canvas quietly flapped, and was still. Wild ramped the merry-go-round with its bells and hootings; and the pan-pipes sobbed their liquid decoy. The Signorina’s first reception was over.
+News of her spread like wildfire. I could hear the showman bellowing at the press of people. His guineas were fructifying. And a peculiar rapturous gravity spread over me. When one’s very self is wrapt in the ordeal of the passing moment, is lost like that, out of time and space, it seems, well﻿—another presence had stolen into my mind, had taken possession. I cannot explain. But in this, it may be, all men *are* equal, whatever their lot. So, I suppose, a flower breaks out of the bud, and butterflies put off the mask of the chrysalis, and rainbows mount the skies. But I must try not to rhapsodize. All I know is that even in that low self-surrender, some tiny spark of life in me could not be content to let my body remain a mere mute stock for the ignorant wonder of those curious eyes.
+The actual impulse, however, came from a young woman who, when next the people had streamed in, chanced to be standing close beside me.
+
+===Chinese===
+
+大人 6 便士、孩童半价（或称“三英尺以下的全大人”）的票价，获准入内朝觐“*西班牙安达卢西亚仙女公主堂娜·安杰莉卡小姐*”。至少印刷的戏单上是这么写的。
+我照着画里雷卡米埃夫人的姿势，斜倚在一匹光艳的绯红缎子和兔皮上，缎子盖着一块当靠枕的小木头墩，好垫住我的胳膊肘。我敷着脂粉，从这片绿洲中央——伴随我那吉普赛女人一声声尖叫的“不许摸”——尽量又亲切又镇定地迎住那些咧嘴的、嬉皮笑脸的、又惊又畏的目光——镇上人和乡里人，个个张着嘴，个个是纯正的肯特血统。
+“不是真的，她是个娃娃，”一个戴绉纱帽的小女孩口齿不清地说，她被人从腋下架起来看个清楚，两条细腿在衬裙底下悬空晃着。我略停了停，然后手支着头转脸一笑，俯身理了理那只缀满亮片的便鞋。一声听得见的叹息，甜得像熏香，在帐篷的穹窿下升起来。我柔柔地一张脸一张脸看过去——又一场梦。一头囚兽喵喵叫着，蹭着笼壁，那笼子停在我卧处一两码外。灯倾泻着火焰和烟。帆布轻轻拍动，又静止了。旋转木马载着铃铛与呼啸狂野地奔腾；排箫呜呜咽咽，吹着水灵灵的诱饵。安杰莉卡小姐的首场觐见结束了。
+她的名声像野火般传开。我听得见班主对着攒动的人群吼叫。他的几尼正在生息。而一种奇特的、狂喜般的庄重在我周身弥漫。当一个人的自我整个浸没在眼前时刻的煎熬里，就这样迷失了，出了时间和空间，似乎——嗯，另一个存在已悄悄潜入我心，占了位。我说不清。但在这一点上，或许人人*都*是平等的，无论命运如何。我想，花破蕾而出，蝴蝶卸下蛹的假面，虹霓升上天空，也是这样。
+可我得克制，别一味狂想。我只知道，即便在那种卑下的自我交付里，我体内某一点小小的生命火花，也不甘心让我的肉身只做一截哑木，去喂那些好奇眼睛的无知惊叹。
+不过，真正的冲动，来自一位年轻妇人——下一拨人涌进来时，她恰巧紧站在我身旁。
+
+===Original===
+
+She was a weak-looking thing, yet reminded me in a sorrowful fashion of Fanny. Caught back by her melancholy, empty eyes, I seemed to lose myself in their darkness; to realize that she, too, was in trouble. I craned up from my wooden bolster and whispered in her hair: “Patience, patience. There shall be a happy issue, my dear, out of all your afflictions.”
+Only she herself and a weedy, sallow young man in her company could have heard these words. A glint of fright and desperation sprang into her large-pupilled eyes. But I smiled, and we exchanged kindness. She moistened her lips, turned from me, and clutching at the young man’s arm, edged her way out of the throng and vanished.
+“And what sort be this un?” roared an ox-faced, red-haired man from the back. “This un” hung on his shoulder, tiptoe, fair, young, and blowsy.
+“She’ll *coin* you money,” I cried pleasantly, “and spend it. The hand that rocks the cradle rules the world.”
+“And him, and him? the toad!” cried the girl half-angrily at the shout of merriment that had shaken the tent.
+“Why, pretty maid,” piped I, “the nearer the wine the sweeter the cork; the plumper the pig the fatter the pork.” The yell that followed was a better advertisement than drum or pan-pipes. The showman had discovered an oracle! For the next half-hour my booth was a mass of “Sixpennies”﻿—the squirming Threepennies were told to wait. It filled and emptied again and again like a black bottle in the Dog Days. And when the spirit moved me, I singled out a telltale face and told its fortune﻿—not less shrewdly on the whole, I think, than Mrs. Ballard’s *Book of Fate*.
+But it was a strangely exhausting experience. I was inexpressibly relieved when it was over; when the tent-flap descended for the last time, and I could rest from my labours, puffed up, no doubt, with far too rich a conceit of myself, but immeasurably grateful and happy. Comparative quiet descended on the meadows. From a neighbouring tent broke shattering bursts of music, clapping and thumping, the fretful growling of the beasts, the elephant’s trumpeting, the firing of guns, whoops, caterwauling, and the jangling of harness. The Grand Circus was in progress, and fantasy made a picture for me of every sound.
+
+===Chinese===
+
+她看去是个孱弱的人儿，却以一种令人心酸的方式让我想起范妮。我被她那忧郁而空洞的眼睛拉住，仿佛沉进那双眸子的黑暗里；意识到她也有她的苦难。我从木墩靠枕上探起身，对着她的发丝低语：“忍耐，忍耐。亲爱的，你这一切苦难，终会有个美满的结局。”
+这些话，只有她自己和她身边那个瘦弱蜡黄的年轻人听得见。她那瞳仁大大的眼睛里倏地掠过一丝惊惶与绝望。但我一笑，我们彼此传递了善意。她舔了舔嘴唇，转过身去，抓住那年轻人的胳膊，从人堆里侧身挤出去，不见了。
+“这一个又是啥货色？”后排一个牛脸红发汉子大吼。“这一个”吊在他肩上，踞着脚，白肤、年轻、头发蓬乱。
+“她会给您*赚*钱来，”我愉快地喊道，“再替您花掉。摇摇篮的手，统治着世界。”
+“那他呢，他呢？那癞蛤蟆！”姑娘半带恼火地喊，帐篷里已响起一片笑闹。
+“嘻，漂亮的姑娘，”我尖声应道，“离酒越近，木塞越甜；猪越肥壮，肉越喷香。”随后爆发的那阵欢呼，比鼓和排箫都更是好广告。班主发现了一尊神谕！此后半点钟，我的棚子里挤满了“六便士们”——扭来扭去的“三便士们”被打发稍候。棚子满了又空，空了又满，像三伏天里的一只黑瓶子。灵感来时，我便挑中一张藏不住事的脸，给它算命——总的说来，我想，算得不比巴拉德太太那本《命运书》逊色。
+可那是一场奇异的耗人心力的事。了结之后我松了不可名状的一口气；当帐篷的门帘最后一次放下，我能歇下我的劳作，胸中无疑鼓胀着过分丰腴的自负，却也是无可限量的感恩与快活。相对的静谧降临草地。邻近的帐篷里迸出一阵阵震耳的音乐、掌声与跺脚、猛兽烦躁的低吼、大象的鸣叫、枪声、呼哨、猫叫春似的喧哗，还有挽具的叮当。大马戏正演到半场，幻想为每一种声音绘出一幅画。
+
+===Original===
+
+Presently my showman reappeared, leading in a pacing, smooth-skinned, cinnamon-and-milk-dappled pony, bridled and saddled with silver and scarlet, his silky mane daintily plaited, his tail a sweeping plume. He stood, I should guess, about half a hand higher than my childhood’s Mopsa﻿—the prettiest pygmy creature, though obviously morose and unsettled in temper. I took a good long look at his pink Albino eye. But a knack once acquired is quickly recovered. I mounted him. The stirrup was adjusted, one of my German plaits was dandled over my shoulder, and after a leisurely turn or two in the open, I nodded that the highborn Angélique was ready.
+The showman, leering avariciously at me out of his shifty eyes, led us on towards the huge ballooning tent, its pennon fluttering darkly against the stars. I believe if in that spirituous moment he had muttered, “Fly with me, fairest!” all cares forgotten, I’d have been gone. He held his peace.
+The brass band within wrenched and blared into the tune of “The Girl I Left Behind Me.” Chafing, pawing, snorting, my steed, with its rider, paused in the entry. Then with a last smirk of encouragement from the gipsy woman, the rein was loosed, I bowed my head, and the next moment, as if in a floating vat of light, I found myself cantering well-nigh soundlessly round the ring, its circumference thronged tier above tier in the smoke-laden air with ghost-white rings of faces.
+I smiled fixedly, tossing my fingers. A piebald clown came wambling in to meet me, struck his hand on his foolish heart, and fell flat in the tan. Love at first sight. Over his prostrate body we ambled, the ill-tempered little beast naggling at its bit, and doing his utmost to unseat me. The music ceased. The cloud of witnesses loured. Come Night, come Nero, I didn’t care! Edging the furious little creature into the centre of the ring, I mastered him, wheeled him, in a series of obeisances﻿—North, South, East, West. A hurricane﻿—such as even Mr. Bowater can never have outridden﻿—a hurricane of applause burst bounds and all but swept me out of the saddle. “Goodbye, Sweetheart, Goodbye!” sang cornet and trombone. With a toss, I swept my plaits starwards, brandished my whip at the faces, and galloped out into the night.
+My début was over. I confess it﻿—the very memory of it carries me away even now.
+
+===Chinese===
+
+不多时，我的班主又露面了，牵进来一匹踱着步、皮毛光滑、肉桂奶花色的小马，笼头鞍鞯是银红二色，丝缎似的鬃毛编得精巧，马尾如一柄拂地的长羽。我估摸，它比我童年的莫普莎高出约莫半个手幅——是个顶俊俏的小不点儿，只是性子分明阴郁不定。我对着它那只白化种的粉红眼睛细细端详了半天。不过本领一旦学成，很快就能捡回。我跨了上去。镫带调好了，一条德式辫子甩上肩头，在空地上悠悠遛了一两圈后，我一点头：高贵的安杰莉卡准备好了。
+班主用他那双溜溜转的眼睛贪婪地看着我，领我们朝那顶鼓胀如球的大帐走去，帐尖的三角旗在星空下黑黑地飘动。我相信，倘若有那么醺醺然的一刻他咕哝一句“最美人儿，跟我远走高飞吧！”，我便会抛开一切牵挂跟他去了。他没有作声。
+帐内的铜管乐队轰然奏起《我留下的姑娘》。我这坐骑焦躁地刨着蹄、打着响鼻，驮着骑手在入口停了停。随着吉普赛女人最后一记鼓劲的笑，缰绳松开，我垂首致意，下一刻，仿佛置身一瓮浮荡的光里，我已几乎无声地沿着场圈缓缓跑起，圈边一层又一层，挤满了烟霭中一圈圈鬼白的人脸。
+我定定地微笑着，扬了扬手指。一个花斑小丑摇摇晃晃迎上前来，一掌拍在他那颗痴愚的心口，直挺挺扑倒在沙地上。一见钟情。我们缓缓溜过他趴伏的身子，那坏脾气的小畜生咬着嚼子较劲，拼命要把我摔下去。音乐停了。那一大片看客黑压压地俯临。来吧黑夜，来吧尼禄，我全不在乎！我把这暴怒的小东西驱到场心，降住它，带着它转圈行礼——北、南、东、西。一场飓风——就连鲍沃特先生也断然没有驾驭过的飓风——一场掌声的飓风冲破堤界，险些把我从鞍上卷走。《再见，亲爱的，再见！》短号和长号唱道。我一甩头，把辫子甩向星空，朝那一张张脸挥舞马鞭，疾驰而出，奔进夜色。
+我的初次登台结束了。我承认——直到如今，单是回忆也仍教我心驰神荡。
+
+===Original===
+
+And even now I would maintain that it was at least a little more successful than that other less professional début which poor Mr. Crimble and Lady Pollacke had left unacclaimed in Beechwood High Street.
+
+===Chinese===
+
+而且直到如今我仍要说，比起可怜的克林布尔先生和波拉克夫人在比奇伍德大街上那回无人喝彩、更欠专业的首演，这一回至少还要强上一点儿。
+
+### XLVII / 四十七
+===Original===
+
+My showman, his hard face sleek with sweat, insisted on counting out three huge platelike crown pieces into my lap﻿—for a douceur. I brushed them off on to the ground. “Only to clinch the bargain,” he said. His teeth grinned at me as if he would gladly have swallowed me whole.
+“Pick up the money,” said I coldly, determined once and for all to keep him in his place. “It’s early days yet.” But when my back was turned, covetous Adam took charge of it.
+While we trudged along homeward﻿—for in the deserted night the cage was unnecessary, until I was too tired to go further﻿—I listened to the coins clanking softly together in Adam’s pocket. It was an intoxicating lullaby. But such are the revulsions of success, for hours and hours that night I lay sleepless. Once I got up and put my hand in where the crowns were, to assure myself I was awake. But the dream which visited me﻿—between the watches of remorse﻿—I shall keep to myself.
+With next day’s sun, the Signorina had become the talk of the countryside, and Adam’s vacant face must have stood him in good stead. She had been such “a draw,” he told me, that the showman had decided to stay two more nights on the same pitch: which was fortunate for us both. Especially as on the third afternoon heavy rain fell, converting the green field into a morass. With evening the clouds lifted, and a fulling moon glazed the puddles, and dimmed the glowworm lamps. Impulse is a capricious master. I did my best, for even when intuition fails my sex, there’s obstinacy to fall back upon; but all that I had formerly achieved with ease had to be forced out of me that night with endless effort. The Oracle was unwilling. When a genteel yet foxy looking man, with whiskers and a high stiff collar under his chin, sneakishly invited me to tell his fortune, and I replied that “Prudent chickens roost high,” the thrust was a little too deft. My audience was amused, but nobody laughed.
+He seemed to be well known, and the green look he cast me proved that the truth is not always palatable or discreet. Unseduced by the lumps of sugar which I had pilfered for him, my peevish mount jibbed and bucked and all but flung the Princess of Andalusia into the sodden ring. He succeeded in giving a painful wrench to her wrist, which doubled the applause.
+A strange thing happened to me, too, that night.
+
+===Chinese===
+
+我的班主，那张硬脸汗津津地发亮，非要数出三枚碟子似的大克朗银币放进我裙兜——算作赏钱。我把它们拂落在地。「不过是为了把买卖敲定，」他说。他咧着一口牙朝我笑，仿佛巴不得把我一口吞了。
+「把钱捡起来，」我冷冷地说，决意一劳永逸地让他守他的本分。「日子还早呢。」可我一转过背，贪财的亚当就把它收管了。
+我们一路跋涉回家——深夜阒无人迹，笼子已属多余——一直走到我累得再迈不动步。我听着那几枚克朗在亚当口袋里轻轻相磕，叮当作响。那是一支醉人的摇篮曲。可成功之后偏有这种反胃：那一夜我一连好几个钟头躺着睡不着。有一回我爬起来，把手伸到放克朗的地方，好确认自己是醒着的。但那个趁我悔恨的更次之间来访的梦，我要留给自己。
+第二天太阳一出，西尼奥丽娜（Signorina）已成了乡野的谈资，而亚当那张痴木的脸想必帮了他大忙。他告诉我，她太「叫座」了，班主决定原地再演两晚：这对我们俩都是运气。尤其第三天下午下起大雨，把绿野泡成了泥沼。入夜云开了，一轮渐盈的月亮给水洼镀上釉光，却叫萤火虫似的灯盏晦了下去。兴头是位任性的主子。我尽了力——纵使直觉辜负了我们女人，还有执拗可以依仗——可从前轻易便能做好的那些，那晚都得靠无穷的气力从我身上硬逼出来。「神谕」（The Oracle）这匹牲口老大不情愿。当一个文雅而狐狸模样的男人——颊上留着胡子，下巴底下支着又高又硬的领子——鬼鬼祟祟地请我给他算命，我答一句「谨慎的鸡子栖得高」，这一刺未免稍嫌太巧。观众听得有趣，却没人笑出声。
+他似乎颇有名气，他朝我丢来的那个发青的眼色证明：真话未必顺耳，也未必知趣。我为他偷摸来的几块方糖没讨着好，我那匹闹性子的坐骑又是闪避又是尥蹶子，险些把安达卢西亚公主（Princess of Andalusia）甩进湿透的场圈。它到底还是狠狠扭了她的手腕一把，倒把掌声扭了一倍。
+那晚，还发生了一件与我有关的怪事。
+
+===Original===
+
+When for the second or third time the crowd was flocking in to view me, my eyes chanced to fall on a figure standing in the clouded light a little apart. He was dressed in a high-peaked hat and a long and seemingly brown cassock-like garment, with buttoned tunic and silver-buckled leather belt. Spurs were on his boots, a light whip in his hand. Aloof, his head a little bowed down, his face in profile, he stood there, framed in the opening, dusky, level-featured, deep-eyed﻿—a Stranger.
+What in me rushed as if on wings into his silent company? A passionate longing beyond words burned in me. I seemed to be carried away into a boundless wilderness﻿—stunted trees, salt in the air, a low, enormous stretch of night sky, space; and this man, master of soul and solitude.
+He never heeded me; raised not an eyelid to glance into my tent. If he had, what then? I was a nothing. When next, after the press of people, I looked, he was gone; I saw him no more. Yet the girlish remembrance remains, consoling this superannuated heart like a goblet of flowers in that secret chamber of the mind we call the imagination.
+The fall from that giddy moment into this practical world was abrupt. Sulky, tired with the rain and the cumbersome cage and the showman’s insults, on our arrival at Monk’s House Adam was completely unnerved when he found our usual entry locked and bolted.
+He gibbered at me like a mountebank in the windy moonlight, his conical head blotting out half the cloud-wracked sky. These gallivantings were as much as his place was worth. He would wring the showman’s neck. He had a nail in his shoe. He had been respectable all his life; and what was I going to do about it? A nice kettle of fish. Oh, yes, he had had “a lick or two of the old lady’s tongue” already, and he didn’t want another. What’s more, there was the mealymouthed Marvell to reckon with.
+Once free of the cage, I faced him and desired to know whether he would be happier if I wrote at once to Mrs. Monnerie and absolved him there and then. “Look at yourself in your own mind,” I bade him. “What a sight is a coward!” And I fixed him with none too friendly an eye under the moon.
+His clumsiness in opening a window disturbed Mrs. French. She came to the head of the staircase and leaned over, while we crouched in a recess beneath.
+
+===Chinese===
+
+第二批、还是第三批人群涌进来观看我的时候，我的目光偶然落在一个人影上：他站在稍远处一片昏朦的光里。他戴一顶高顶尖帽，穿一件长而近褐、教士袍似的衣裳，束腰上衣扣得严实，腰间一条缀银扣的皮带。靴上带着马刺，手里一根轻鞭。他远远地立在那里，头微微俯着，侧着脸，嵌在那道入口的框子里，黝黑、五官平正、目光深沉——一位「生客」。
+我心里头的什么，仿佛生了翅膀，扑向他那份静默的相伴？一种言语之外的炽热渴望在我心里烧着。我仿佛被卷进一片无垠的荒野——矮曲的树木、空气里的咸味、一低而辽阔的夜空、空间；还有这个人，灵魂与孤独的主人。
+他从不曾留意我；眼皮也不抬一下，朝我的帐篷里望一望。就算望了，又如何？我是个无足轻重的东西。等人群挤过之后我再望去，他已经不在了；我再没见过他。然而那份少女的记忆留了下来，安慰着这颗早已过时的心，像一只供满鲜花的高脚杯，摆在心智里我们唤作想象的那间密室中。
+从那阵眩晕的时分跌回这个实际的世界，是猝然的一跤。到达蒙克斯宅时，亚当又赌着气，又被雨、笨重的笼子和班主的辱骂弄得疲惫不堪，一发现我们惯走的入口上了锁、闩了闩，他便彻底垮了。
+他在风声猎猎的月光里，像耍把戏的江湖客一般朝我叽里呱啦，那颗圆锥形的脑袋遮去了半幅乱云奔涌的天空。这般游荡鬼混，险些抵上他这份饭碗。他要拧断班主的脖子。他鞋里有颗钉子。他规规矩矩做了一辈子人；我打算怎么交代？好一锅烂粥。哦对，他已经挨过「老太太舌头」的一两下舔，可不想再挨了。再说，还有那位说话吞吞吐吐的马维尔要应付。
+一出笼子，我便面对着他，请问若是我立刻写信给莫纳里太太、当场解除他的干系，他会不会快活些。「在你自己心里照照你自己吧，」我命令他。「胆小鬼是副多么难看的嘴脸！」月光下，我用一双不大友善的眼睛钉住了他。
+他开窗时的笨手笨脚惊动了弗伦奇太太。她走到楼梯口，探身俯望，我们则蜷在下面一处凹龛里。
+
+===Original===
+
+But while the beams of the candle she carried were too feeble to pierce the well of darkness between us, by twisting round my head I could see every movement and changing expression of the shape above me﻿—the frilled, red-flannel dressing-gown, the shawl over her head, and her inflamed peering face surmounted with a “front” of hair in pins. She was talking to herself in peculiar guttural mutterings. But soon, either because she was too sleepy or too indolent to search further, she withdrew again; and Adam and I were free to creep up the glooming shallow staircase into safety.
+Last but not least, when I came to undress, I found that my grandfather’s little watch was gone. In a fever I tumbled my clothes over again and again. Then I sat down and in memory went over the events of the evening, and came at last to the thief. There was no doubt of him﻿—a small-headed, puny man, who almost with tears in his eyes had besought me to give him one of my buttons to take home to his crippled little daughter. He had pressed close: my thoughts had been far away. I confess this loss unnerved me﻿—a haggard face looked out of my glass. I scrambled into bed, and sought refuge as quickly as possible from these heartburnings.
+After such depressing experiences Adam’s resolution was at an even lower ebb next morning. We met together under the sunny whispering pine-trees. I wheedled, argued, adjured him in vain. Almost at my wits’ end at last, I solemnly warned him that if we failed the showman the following evening, he would assuredly have the law against us. “A pretty pair we shall look, Adam, standing up there in the dock﻿—with the black cap and the wigs and the policemen and everything. And not a penny for our pains.”
+He squinted at me in unfeigned alarm at this; the lump in his throat went up and down; and though possibly I had painted the picture in rather sombre colours, this settled the matter. I hope it taught Adam to fight shy ever afterwards of adventuresses. It certainly taught *this* adventuress that the mind may be “subdued to what it works in, like the dyer’s hand.” I cast a look of hatred after the weak, silly man as he disappeared between the trees.
+The circus, so the showman had warned me, was moving on that day to another market town, Whippington﻿—six miles or so from its present pitch, though not more than four miles further away from Croomham.
+
+===Chinese===
+
+不过，她手里那支蜡烛的光太弱，穿不透我们之间那口黑暗的井；我把头一扭，倒能把上方那个人影的一举一动、神色变换看得清清楚楚——镶褶的红法兰绒晨衣、头上裹的披巾，还有那张红肿窥探的脸，顶着一副用发针别住的额前假发。她正用一种古怪的喉咙音咕咕哝哝自言自语。但不多时，不知是困得太狠还是懒得再查，她又缩了回去；我和亚当便得着空子，蹑手蹑脚爬上昏暗的浅楼梯，钻进安全里去。
+最后还有一桩，也顶要紧：临睡更衣时，我发现祖父那只小表不见了。我发了狂似的，把衣服翻来覆去抖了一遍又一遍。然后我坐下，在记忆里把当晚的事一一过了一遍，最后落到了贼身上。那是错不了的一个人——脑袋小小的、孱弱的男人，几乎含着眼泪央过我，讨一枚我的纽扣，带回家给他跛足的小女儿。他贴得很近：我的心神却在千里之外。我承认这件损失让我垮了半截——镜子里向外望出一张枯槁的脸。我手脚并用爬上床，尽快寻个躲避，逃开这阵阵的心头灼痛。
+经了这些丧气事，第二天早晨亚当的心气更是落到了底。我们在飒飒低语的松树下、明晃晃的太阳里碰了头。我哄他、同他讲理、恳求他，全不管用。到末了几乎智穷力竭，我郑重警告他：明晚我们若误了班主的场，他一定不会放过告我们一状。「亚当，咱们站在被告席上，那模样可真够俊的——法官的黑帽啦、假发啦、警察啦，样样齐全。辛苦一场，一个子儿也落不着。」
+他听了，斜眼瞅我，惊慌全不是装的；喉结上下滚动；虽说这幅画我也许涂得过于阴沉了些，事情就这么定了。我希望这教会了亚当从此见了女冒险家就绕着走。它倒千真万确教会了*这位*女冒险家：心灵会「受它所操之业的浸染，如染匠之手」。我朝那软弱愚蠢的男人消失在树间的背影，投去憎恨的一瞥。
+马戏班——班主早已知会过我——当天要挪到另一座集市镇惠平顿（Whippington）去：离眼下的场址六英里上下，离克鲁姆汉倒至多再远四英里。
+
+===Original===
+
+This would mean a long and wearisome trudge for us the next evening, as I found on consulting an immense map of Kent. Yet my heart sighed with delight at the discovery that, as the dove flies, we should be a full five miles nearer to Beechwood. If this little church on the map was St. Peter’s, and this faint shading the woody contour of the Hill, why, then, that square dot was Wanderslore. I sprawled over the outspread county with sublime content. My very “last appearance” was at hand; liberty but a few hollow hours away.
+It is true I had promised my showman to think over his invitation to me to sign on as a permanent member of his troupe of clowns, acrobats, wild beasts, and monstrosities. He had engaged in return to pay me in full, “with a bit over,” at the close of the last performance. But I had merely laughed and nodded. Not that I was in any true sense ashamed of what I had done. Not *ashamed*.
+But you cannot swallow your pride and your niceness without any discomfort. I was conscious of a hardening of the skin, of a grimness stealing over my mouth, and of a tendency to stare at the world rather more boldly than modesty should. At least, so it seemed. In reality it may have been that Life was merely scraping off the “cream.” Quite a wholesome experience.
+On the practical side, all was well. Two pounds to Adam, which I had promised to make three if he earned it, would leave me with thirteen or twelve pounds odd, apart from my clumsy “douceur.” I thirsted for my wages. With that sum﻿—two five-pound notes and say, four half-sovereigns﻿—sewn up, if possible, in my petticoat, I should once more be my own mistress; and I asked no more for the moment. The future must take care of itself. On one thing I was utterly resolved﻿—never, never to return to Monk’s House, or to No. 2﻿—to that old squalid luxury, dissembling and humiliation.
+No: my Monnerie days were over; even though it had taken a full pound of their servile honey to secrete this ounce of rebellious wax.
+How oddly chance events knit themselves together. That very morning I had received a belated and re-addressed letter which smote like sunbeams on my hopes and plans. It was from Mrs. Bowater:﻿—
+
+===Chinese===
+
+这就是说，第二天晚上我们得走一段又长又乏的路——这是我对着一幅巨大的肯特郡地图查明了的。可一发现照鸽子飞的直线算，我们将足足朝山毛榉林宅近上五英里，我的心便欢喜得叹了口气。倘若图上这座小教堂是圣彼得堂，这片浅浅的阴影便是那座山的树林轮廓，那么，喏，那个小方块就是旺德斯洛。我心满意足地趴在这摊开的郡图上。我的「告别演出」就在眼前；自由不过还隔着几个空落落的钟头。
+不错，我确曾答应班主，考虑考虑他的邀约——签进他那小丑、杂技、野兽与怪物杂陈的班里，做长久班底。作为交换，他答应最后一场收场时把工钱付清，「外带一点彩头」。可我不过笑了笑，点了点头。倒不是我当真为自己的所作所为害臊。谈不上*害臊*。
+只是自尊和体面生吞下去，总归要有点不受用。我觉出自己脸皮在变硬，嘴角悄悄爬上一股狠劲，还多了种倾向：看这世界时，瞪得比谦逊所许的更放肆了些。至少，看上去是如此。实际呢，也许不过是生活在撇去那层「奶油」罢了。倒是一段挺养人的经历。
+实际的一面上，一切都还顺当。给亚当两镑——我许过他，他挣得起就给三镑——我自己还剩十三镑或十二镑挂零，我那笔硬塞回去的「赏钱」还没算在内。我渴着我的工钱。拿着这笔钱——两张五镑钞，再加，比方说，四枚半镑金币——若来得及就缝进我的衬裙，我便又成了自己的主人；眼下我不求更多。将来且由它自去。只有一件事我拿定了主意——永不、永不回蒙克斯宅，也不回二号宅——不回那套老旧腌臜的奢华、虚与委蛇和屈辱里去。
+不：我在莫纳里家的日子完了；哪怕她们足足花了一磅奴颜婢膝的蜂蜜，才让我分泌出这一盎司反叛的蜂蜡。
+偶然之事彼此勾连，何其古怪。就在那天早晨，我收到一封迟到的、辗转改址的信，它像日光一样照在我的希望和计划上。信是鲍沃特太太写来的：——
+
+===Original===
+
+> “**Dear Miss M.**﻿—I send this line to say that I am still in the land of the living. I have buried my poor husband but have hopes some day of bringing him home. England is England when all’s said and done, and I can’t say I much approve of foreign parts. It’s a fine town and not what you might call foreign to look at the buildings, but moist and flat and the streets like a draughtboard. And the thought of the cattle upsets me. Everything topsy-turvy too with Spring coming along and breaking out and we here on the brink of September. It has been an afflicting time though considering all things he made a peaceful end, with a smile on his face as you would hardly consider possible.
+> “The next fortnight will see me on board the steamer again, which I can scarcely support the thought of, though, please God, I shall see it through. I have spent many days alone here and the strangeness of it all and the foreign faces bring up memories which are happier forgotten. But I’m often thinking what fine things you must be doing in that fine place. Not as I think riches will buy everything in this world﻿—and a mercy too﻿—or that I’m not anxious at times you don’t come to harm with that delicate frame and all. Wrap up warm, miss, be watchful of your victuals and keep early hours. Such being so, I’m still hoping when I come home, if I’m spared, you may be of a mind to come to Beechwood Hill again and maybe settle down.
+> “I may say that I had my suspicions for some time that that young Mr. Anon was consumptive in the lungs. But from what I gathered he isn’t, only suffering from a stomach cough﻿—bad cooking and exposing himself in all weathers. I will say nothing nearer. I shall be easier off as money goes, but you and me needn’t think of that. Fanny doesn’t write much and which I didn’t much expect. She is of an age now which must reap as it has sown, though even allowing for the accident of birth, as they say, a mother’s a mother till the end of the chapter. I must now close. May the Lord bless you, miss, wherever you may be.
+> “Yours truly,
+
+“**E. Bowater (Mrs.).**”
+
+===Chinese===
+
+> 「**亲爱的 M 小姐**——捎上这几行字，好告诉你我还活在世上。我已把我可怜的丈夫安葬了，不过还指望哪一天能把他带回家乡。说到底英格兰还是英格兰，外国地方我说不上多喜欢。这座城倒是座好城，看那些房子，也不像你说的那种外国样儿，只是又潮又平，街道像块棋盘。而且一想到那些牛，我心里就不好受。什么都还颠三倒四的：那边春天正闹着、开着花，我们这儿却已经到了九月的边上。这一阵子实在难熬，不过想想种种，他走得很安详，脸上还带着笑，你简直想不到会有那样的笑。
+> 「再过两个星期，我就又要上轮船了，我一想到这个就有点撑不住，不过，托上帝的福，我会挺过去的。我在这里孤孤单单过了好多天，这满眼的生分劲儿、一张张外国脸，勾起些往事，还是忘掉的好。可我常想，你在那好地方一定正做着好事情呢。我倒不是说钱财能买到这世上的一切——这也是桩好事——也不是不担心，就你那副娇弱的身子骨，千万别受了什么伤害才好。穿暖和点，小姐，吃的上头当心，早睡早起。照这么着，我还盼着等我回国——若上帝容我——你会愿意再上山毛榉林山来，兴许就此安顿下来。
+> 「我不妨说，有一阵子我疑心那位年轻的安农先生肺上有痨病。可据我打听来的，他不是，不过是胃咳——做饭做得不好，再加上什么天气都往外跑。再深的话我就不说了。手头我会宽裕些，不过你我都不必想这些。范妮不大来信，我原先也没大指望。她如今到了这个年纪，种什么收什么，只得自作自受；不过就算把出身那桩意外也考虑进去——像人家说的——做母亲的到底还是母亲，直到最后一章。我这就搁笔了。愿上帝保佑你，小姐，不管你在哪里。
+> 「您真挚的，
+
+「**E. 鲍沃特（Mrs.）**」
+
+===Original===
+
+Surely this letter was a good omen. It cheered me, and yet it was disquieting, too. That afternoon I spent in the garden, wandering irresolutely up and down under the blue sky, and fretting at the impenetrable wall of time that separated me from the longed-for hour of freedom. On a sunny stone near a foresty bed of asparagus I sat down at last, tired, and a little dispirited. I was angry with myself for the last night’s failure, and for a kind of weakness that had come over me. Yet how different a creature was here today from that of only a week ago. From the darkened soil the stalks sprang up, stiffened and green with rain. A snail reared up her horns beneath my stone. An azure butterfly alighted on my knee, slowly fanning its turquoise wings, patterned with a delicate narrow black band on the one side, and spots of black and orange like a paisley shawl beneath. Between silver-knobbed antennae its furry perplexed face and shining eyes looked out at me, sharing my warmth. I watched it idly. How long we had been strangers. And surely the closer one looked at anything that was not of man’s making.﻿ ﻿… My thoughts drifted away. I began daydreaming again.
+And it seemed that life was a thing that had neither any plan nor any purpose; that I was sunk, as if in a bog, in ignorance of why or where or who I truly was. The days melted on, to be lost or remembered, the Spring into Summer, and then Winter and death. What was the meaning of it all﻿—this enormous ocean of time and space in which I was lost? Never else than a stranger. That couldn’t be true of the men and women who really keep the world’s pot boiling. All *I* could pray for was to sit like this for a while, undisturbed and at peace with my own heart. Peace﻿—did I so much as know the meaning of the word? How dingy a patchwork I had made of everything. And how customary were becoming these little passing fits of repining and remorse. The one sole thing that comforted me﻿—apart from my blue butterfly﻿—was an echo in my head of those clapping hands, whoops and catcalls﻿—and the white staring faces in the glare. And a few months ago this would have seemed an incredible degradation.
+There stole into memory that last evening at Wanderslore. What would he think of me now?
+
+===Chinese===
+
+这封信想必是个吉兆。它使我振作，却也令我不安。那天下午我在园子里消磨，在蓝天底下犹犹豫豫地走来走去，为那堵将我与渴望的自由时辰隔开的、穿不透的时间之墙焦躁不已。最后，我在一块向阳的石头上坐了下来——石头挨着一片林子似的芦笋畦——我又累，也有点灰心。我为昨夜的失利生自己的气，也为不知不觉爬上身的一种软弱生自己的气。可今天的这一位，与一星期前的那一位，又是多么不同的造物啊。深色的土里，嫩茎一枝枝蹿起来，被雨水浸得挺硬、碧绿。一只蜗牛在我石头底下竖起了触角。一只蔚蓝的蝴蝶落在我膝上，缓缓扇着它绿松石色的翅膀：一边描着一道纤细的黑窄纹，底下缀着黑橙相间的斑点，像一方佩斯利披肩。两根银头触角之间，它那张毛茸茸、一脸困惑的脸和亮晶晶的眼睛望着我，分享着我的体温。我懒懒地看着它。我们做陌生人已经多久了。况且，对任何不出自人手的东西，你瞧得越近……我的思绪飘走了。我又开始做起梦来。
+生命似乎是一件既无规划亦无目的的东西；我仿佛陷在一片泥沼里，懵然不知为何、何地、我究竟是谁。日子融化着向前，或被遗忘、或被记起，春天融进夏天，然后是冬天与死亡。这一切究竟有何意义——这片我迷失其中的浩瀚时空之海？我从来都只是个陌生人。对那些真正让世界的锅烧滚的男男女女，总不至于如此。*我*所能祈求的，不过是像这样坐上一会儿，不受打扰，与自己的一颗心安然相处。安然——这个词的意思，我当真懂得吗？我把一切拼缀成了一块多么灰暗的百衲布。而这一阵阵转瞬即逝的自怨与悔恨，又已变得多么习以为常。除了我那只蓝蝴蝶，唯一安慰我的，是脑海中那阵掌声、欢呼与嘘声的回响——还有强光里一张张白瞪着的脸。而就在几个月前，这还会显得是难以置信的堕落。
+记忆里悄悄浮起了旺德斯洛的最后一个傍晚。他如今会怎么看我？
+
+===Original===
+
+I had done worse than forget him, had learned in one single instant that forever and ever, however dearly I liked and valued him and delighted in his company, I could not be “in love” with him. I hid my face in my hands. Yet a curious quiet wish for his company sprang up in me. How stiff-necked and affected I had been. Love was nothing but cheating. Let me but confess, explain, ask forgiveness, unburden myself. Those hollow temples, that jutting jaw, the way he stooped on his hands and coughed. My great-aunt, Kitilda, had died in her youth of consumption. A sudden dread, like a skeleton out of the sky, stood up in my mind. There was no time to delay. Tomorrow night, Adam or no Adam, I would set off to find him: all would be well.
+As if in response to my thought, a shadow stole over the stones beside me. I looked up and﻿—aghast﻿—saw Fanny.
+
+===Chinese===
+
+我比忘掉他还糟：我在一瞬间就明白了，天长地久，无论我多么喜欢他、看重他、多么乐于与他作伴，我都无法「爱」上他。我把脸埋进双手。可一种古怪而安静的、想同他作伴的愿望，却在我心里生了出来。我从前多么倔、多么做作啊。爱情无非是自欺。让我去倾诉、去解释、去请求宽恕、卸下心头重担吧。那双凹陷的太阳穴，那副突出的下颌，他撑着双手俯身咳嗽的样子。我的姨外婆基蒂尔达，年纪轻轻就死于痨病。一阵突如其来的恐惧，像从天而降的一具骷髅，在我心里站了起来。没有耽搁的工夫了。明晚，不管亚当跟不跟着，我都要动身去找他：一切都会好起来。
+仿佛应和着我的念头，一道影子悄悄爬上我身边的石头。我抬起头——骇然——看见了范妮。
+
+### XLVIII / XLVIII
+===Original===
+
+Her head was turned away from me, a striped parasol leaned over her shoulder. With a faintly defiant tilt of her beautiful head, as if exclaiming, “See, Strangeness, I come!” she stepped firmly on over the turf. A breath of some delicate indoor perfume was wafted across to my nostrils. I clung to my stone, watching her.
+Simply because it seemed a meanness to play the spy on her in her solitude, I called her name. But her start of surprise was mere feigning. The silk of her parasol encircled her shoulders like an immense nimbus. Her eyes dwelt on me, as if gathering up the strands of an unpleasing memory.
+“Ah, Midgetina,” she called softly, “it is you, is it, on your little stone? Are you better?” The very voice seemed conscious of its own cadences. “What a delicious old garden. The contrast!”
+The contrast. With a cold gathering apprehension at my heart I glanced around me. Why was it that of all people only Fanny could so shrink me up like this into my body? And there floated back to remembrance the vast, dazzling room, the flower-clotted table, and, in that hideous vertigo, a face frenzied with disgust and rage, a hand flung out to cast me off. But I entered her trap none the less.
+“Contrast, Fanny?”
+“No, *no*, now, my dear! Not quite so disingenuous as all that, *please*. You can’t have quite forgotten the last time we met.”
+“There was nothing in that, Fanny. Only that the midge was drunk. You should see the wasps over there in the nectarines.”
+“Only?” she echoed lightly, raising her eyebrows. “I am not sure that everyone would put it quite like that. You couldn’t see yourself, you see. They call you little Miss Cassandra now. Woe! Woe! you know. Mrs. Monnerie asked me if I thought you were﻿—you know﻿—‘all there,’ as they say.”
+“I don’t care what they say.”
+“If I weren’t an old friend,” she returned with crooked lip, “you might be made to care. I have brought the money you were kind enough to lend me; I’ll give it you when I have unpacked﻿—tomorrow night.”
+My body sank into a stillness that might well have betrayed its mind’s confusion to a close observer. *Had* she lingered satirically, meaningly, on those two last words? “I don’t want the money, Fanny: aren’t you generous enough to accept a gift?”
+“Well,” said she, “it needs a good deal of generosity sometimes. Surely, a gift depends upon the spirit in which it is given.
+
+===Chinese===
+
+她的头偏向我看不到的一侧，一把条纹阳伞斜倚在肩头。她那美丽的头微微一扬，带着几分挑衅，仿佛在宣告：“看哪，‘陌生’，我来了！”她踏着草地，坚定地走过来。一缕清雅的室内香水的气息，随风飘进我的鼻息。我抱着我的石头，望着她。
+只因独自窥伺她未免下作，我叫出了她的名字。可她那吃惊的一跳，纯粹是装的。阳伞的绸面围拢她的双肩，像一圈巨大的光环。她的眼睛落在我身上，仿佛在收拢一段不愉快的记忆的丝缕。
+“啊，小侏儒蒂娜，”她轻轻唤道，“是你呀，蹲在你那块小石头上？好些了吗？”单是这嗓音，就仿佛自觉着自己的抑扬顿挫。“多可爱的一座老园子。多有对照！”
+对照。我心中升起一股愈聚愈浓的寒栗，环顾四周。为什么天下人里，唯独范妮能这样把我缩进我的躯壳，缩得这么小？记忆里随之浮起那间巨大、炫目的屋子，堆满花的桌子，还有那阵可怕的眩晕中，一张因憎恶与狂怒而扭曲的脸，一只猛挥过来要把我甩开的手。但我还是一头走进了她的圈套。
+“对照，范妮？”
+“不，*不*，好了，亲爱的！别装得这么没心没肺，*拜托*。你总不至于把我们上回见面的事忘了个干净。”
+“那有什么呀，范妮。不过是那小不点喝醉了。你该看看油桃树那边那些黄蜂。”
+“‘不过’？”她轻轻重复，扬起眉毛。“我不敢说人人都会这么轻描淡写。你要知道，你当时可看不见自己的样子。如今人家都叫你小小卡珊德拉小姐了。灾殃啊！灾殲啊！你是知道的。莫纳里太太还问我，看你是不是——你懂的——像人家说的那样‘脑子齐全’。”
+“他们爱说什么说什么，我不在乎。”
+“要不是看在老朋友份上，”她歪着嘴唇回道，“倒有法子叫你在乎。我带来了你好心借我的那笔钱；等我打开行李就还你——明晚。”
+我的身子沉入一种僵定，落在细心的旁观者眼里，很可以照见其中的心乱如麻。末了那两个字，她*究竟*是有意讥请地、意味深长地拖了一拖？“我不要那钱，范妮：你就不能大方一点，收下这份礼物？”
+“这个嘛，”她说，“有时这可需要相当大的器量。何况，一件礼物行不行，全看赠送时怀着什么心肠。
+
+===Original===
+
+That last little message, now﻿—was that, shall we say, an acceptable gift?” Her tones lost their silkiness. “See here, Midgetina,” she went on harshly, “you and I are going to talk all this out. But I’m thirsty. I hate this spawning sun. Where are the nectarines?”
+Much against my will I turned my back on her, and led her off to the beehives.
+“One for you,” she said, stooping forward, balancing the sheeny toe of her shoe on the brown mould, “and the rest for me. Catch!” She dropped a wasp-bitten, pulpy fruit into my hands. “Now then. It’s shadier here. No eavesdroppers. Just you and me and God. *Please* sit down?”
+There was no choice. Down I sat; and she on a low wooden seat opposite me in the shade, her folded parasol beside her, the leaf-hung wall behind. She bit daintily into the juicy nectarine poised between finger and thumb, and watched me with a peculiar fixed smile, as if of admiration, on her pale face.
+“Tell me, pretty Binbin,” she began again, “what is the name of that spiked red and blue and violet thing behind your back? It colours the edges of your delicate china cheeks. Most becoming!”
+It was viper’s bugloss﻿—a stray, I told her, shifting my head uneasily beneath her scrutiny.
+“Ah, yes, *viper’s* bugloss. Personally I prefer the common variety. Though no doubt that may stray, too. But fie, fie! You naughty thing,” she sprang up and plucked another nectarine, “you have been blacking your eyebrows. I shouldn’t have dreamt it of you. What would mother say?”
+“Listen, Fanny,” I said, pronouncing the words as best I could with a tongue that seemed to be sticking to the roof of my mouth; “I am tired of the garden. What do you really want to say to me? I don’t much care for your﻿—your fun.”
+“And I just beginning to enjoy it! There’s contrariness!﻿—To *say*? Well, now, a good deal, my dear. I thought of writing. But it’s better﻿—safer to talk. The first thing is this. While you have been malingering down here I have had to face the whole Monnerie orchestra. It hasn’t been playing quite in tune; and you know why. That lovesick Susan, now, and her nice young man. But since you seem to be quite yourself again﻿—more of yourself than ever, in fact: listen.” I gazed, almost hypnotized, through the sunshine into her shady face.
+“What I am going to suggest,” she went on smoothly, “concerns only you and me.
+
+===Chinese===
+
+就说你最后那封小小的信吧——那个，咱们能不能说，算一件拿得出手的礼物？”她的腔调褪去了丝绒。“听着，小侏儒蒂娜，”她接着狠狠地说，“你我得把这一切摊开来谈个清楚。可我渴了。我恨这窝孵着虫的太阳。油桃在哪儿？”
+我老大不情愿地转过身，领她往蜂箱那边去。
+“给你一个，”她说着俯身向前，亮闪闪的鞋尖点在褐色泥土上，“剩下的归我。接着！”她把一只被黄蜂咬过、软塌塌的果子丢进我手里。“好了。这儿背阴些。没有偷听的。就你、我，和上帝。*请*坐吧？”
+我没有选择的余地。我坐下了；她坐在对面树荫里一张低低的木凳上，收拢的阳伞搁在手边，身后是爬满枝叶的墙。她指尖拎着一只汁水丰盈的油桃，文雅地咬了一口，苍白的脸上挂着一抹特别的、定定的微笑，像是叹赏，一面望着我。
+“告诉我，漂亮的小宾宾，”她又开了口，“你背后那株红蓝紫三色、浑身是刺的家伙，叫什么名字？它把你那瓷片般娇嫩的脸颊边都映上颜色了。衬得真好看！”
+那是蓝蓟——一株自己飘来的，我告诉她，在她的审视下不安地侧了侧头。
+“啊，不错，*毒蛇*蓝蓟。就我个人，我偏爱寻常的品种。不过毫无疑问，寻常的也可能自个儿飘来。哎呀呀！你这淘气东西，”她跳起身又摘了一只油桃，“你描眉毛了。我可做梦也想不到你会这样。妈妈知道了会怎么说？”
+“听着，范妮，”我说，舌头仿佛粘在上颚，尽力把字咬清楚；“这园子我待腻了。你到底想对我说什么？我不大喜欢你的——你的玩笑。”
+“我才刚品出味儿来呢！真是拧巴！——要*说*的？嘻，多着呢，亲爱的。我本想写信。可当面谈更好——更稳妥。头一件是这个。你躲在这儿装病的工夫，莫纳里家这整支乐队全得我来应付。他们演奏得不大合调；个中缘故你是知道的。还有那个害相思的苏珊，和她那位体面的年轻人。不过既然你瞧上去已经回复如常——事实上比往常更有精神：听着。”我几乎被催眠了似的，穿过阳光，凝望她那背阴的脸。
+“我要提的事，”她从容地接着说，“只关你我二人。
+
+===Original===
+
+If you and I are to go on living in the same house﻿—which heaven forbid﻿—I give you fair warning that we shall have nothing more to do with one another than is absolutely inevitable. I am not so forgiving as I ought to be, Midgetina, and insults rankle. Treachery, still more.” The low voice trembled.
+“Oh, yes, you may roll your innocent little eyes and look as harmless as a Chinese god, but answer me this: Am *I* a hypocrite? Am I? And while you are thinking it over, hadn’t you better tumble that absurd little pumpkin off your knee? It’s staining your charming frock.”
+“I never said you were a hypocrite,” I choked.
+“No?” The light gleamed on the whites of her eyes as they roved to and fro. “Then I say, *you* are. Fair to face, false to back. Who first trapped me out stargazing in the small hours, then played informer? Who wheedled her way on with her mincing humbug﻿—poof! *naivete!*﻿—and set my own mother against me? Who told someone﻿—*you* know who﻿—that I was not to be trusted, and far better cast-off? Who stuffed that lackadaisical idiot of a Sukie Monnerie with all *those* old horrors? Who warned that miserable little piece of deformity that I might come﻿—borrowing? Who hoped to betray me by sending an envelope through the post packed with mousey bits of paper? Who made me a guy, a laughingstock and poisoned﻿—Oh, it’s a long score, Miss M. When I think of it all, what I’ve endured﻿—well, honestly when a wasp crawls out of my jam, I remind myself that it’s stinged.”
+The light smouldering eyes held me fast. “You mean, I suppose, Fanny, that you’d just kill it,” I mumbled, looking up into her distorted face. “I don’t think I should much mind even that. But it’s no use. It would take hours to answer your questions. You have only put them your own way. They may sound true. But in your heart you know they are false. Why should you bother to hurt me? You know﻿—you know how idiotically I loved you.”
+“*Loved me, false, kill*,” echoed Fanny scornfully, with a leer which transformed her beauty into a mere vulgar grimace. “Is there any end to the deceits of the little gaby? Do you really suppose that to be loved is a new experience for me; that I’m not smeared with it wherever I go; that I care a snap of my fingers whether I’m loved or not; that I couldn’t win through without that? Is that what you suppose? Well, then, here’s one more secret. Open your ears.
+
+===Chinese===
+
+倘若你我还得住同一座屋檐下——但愿上天拦住这事——我先警告你，往后除了万躲不开的场合，你我再无瓜葛。我不像该有的那样宽宏，小侏儒蒂娜，羞辱是会烂在心里的。背叛，更甚。”低低的声音发着颤。
+“哦，好啊，你尽管翻你那双无辜的小眼睛，装得像一尊中国神像似的无害，可你回答我：*我*是伪君子吗？我是吗？趁你想的工夫，是不是最好先把你膝上那个可笑的小南瓜挪开？它正污了你那条可爱的裙子。”
+“我从没说你是伪君子，”我哽着嗓子说。
+“没有？”眼白闪闪，她的眼珠溜来溜去。“那我说，*你*才是。面上光鲜，背后使诈。是谁先半夜三更诱我出去看星，转身又当了告密的？是谁装腔作势、连哄带骗——呸！*天真烂漫*！——挑得我亲生母亲跟我作对？是谁对某人——*你*知道是谁——说我不可信，不如趁早丢开？是谁把*那些*陈年鬼话，一股脑儿灌给苏琪·莫纳里那个无病呻吟的傻子？是谁提醒那可怜的小怪物，说我可能上门——借钱？是谁指望靠邮局寄来一只塞满耗子味纸条的信封，出我的卖？是谁把我做成个笑柄，一个现世宝，还下了毒——哦，这笔账长着呢，M小姐。想起这一切，想起我受过的——嘻，老实说，每当一只黄蜂从我的果酱里爬出来，我就提醒自己：它是带刺的。”
+那双阴燃的眼睛牢牢攫住我。“我猜，你的意思是，范妮，你会干脆把它拍死，”我仰望着她扭曲的脸，喃喃道。“我想，连那个我都不会太在乎。可这样没用的。要答清你这些问题，得花上几个钟头。你只是照你自己的说法摆布它们。听着也许像真的。可你心里明白它们是假的。你又何苦费神来伤我？你知道——你知道我当年多么痴愚地爱着你。”
+“*爱过我，假的，拍死*，”范妮讥请地复述，一记斜睨把她的美变成了一副庸俗的怪相。“这小傻子的骗术还有个完吗？你当真以为，被人爱对我是什么新鲜事；以为我走到哪儿不被人糊一身；以为我爱与不爱，屑不在乎打个响指；以为没有这个我就赢不下去？你是这么想的吗？好，那就再给你一个秘密。竖起耳朵。
+
+===Original===
+
+I am going to marry Percy Maudlen. Yes, *that* weed of a creature. You may remember my little prophecy when he brought his Aunt Alice’s manikin some lollipops. Well, the grace of God is too leisurely, and since you and I are both, I suppose, of the same sex, I tell you I care no more for him than that﻿—” She flung the nectarine stone at the beehive. “And I *defy* you, defy you to utter a word. I am glad I was born what I am. All your pretty little triumphs, first to last, what are they?﻿—accidents and insults. Isn’t half the world kicking down the faces of those beneath them on the ladder? *I* have had to fight for a place. And I tell you this: I am going to teach these supercilious money-smelling ladies a lesson. I am going to climb till I can sneer down on *them*. And Mrs. Monnerie is going to help me. She doesn’t care a jot for God or man. But she enjoys intelligence, and loves a fighter. Is that candour? Is it now?”
+“I detest Percy Maudlen,” I replied faintly. “And as for sneering, that only makes another wall. Oh, Fanny, do listen to yourself, to what you are. I swear I’m not the sneak you think me. I’d help you, if I could, to my last breath. Indeed, I would. Yes, and soon I *can*.”
+“Thank you: and I’d rather suffocate than accept your help﻿—now. Listen to myself, indeed! That’s just the pious hypocrite all over. Well, declarations of love you know quite enough about for your﻿—for your age. Now you shall hear one of a different kind. I tell you, Midgetina, I hate you: I can’t endure the sight or sound or creep or thought of you any longer. Why? Because of your unspeakable masquerade. You play the pygmy; pygmy you are: carried about, cosseted, smirked at, fattened on nightingales’ tongues﻿—the last, though, you’ll ever eat. But where have you come from? What are you in your past﻿—in your mind? I ask you that: a thing more everywhere, more thief-like, more detestable than a conscience. Look at me, as we sit here now. *I* am the monstrosity. You see it, you think it, you hate even to touch me. From first moment to last you have secretly despised me﻿—me! I’m not accusing you. You weren’t your own maker. As often as not you don’t know what you are saying. You are just an automaton. But these last nights I have lain awake and thought of it all. It came on me as if my life had been nothing but a filthy, aimless nightmare; and chiefly because of you.
+
+===Chinese===
+
+我要嫁给珀西·莫德伦了。是的，*就是*那棵软骨头。你也许记得我那小小的预言，那回他给他爱丽丝姨妈的小人偶带棒棒糖来着。嘻，上帝的恩典行事太从容，而你我既然——我想——同性同命，我就告诉你，我在乎他，不过这一点——”她把油桃核朝蜂箱掷了过去。“而我*偏要*你看，偏看你敢吐一个字。我庆幸我生来是这样的人。你那些漂亮的小小凯旋，从头到尾，算得了什么？——不过是侥幸与羞辱。世人爬梯子，一半人不都在朝下面的人脸上踩吗？*我*却不得不为一个位置去搏斗。我再告诉你：我要给这些鼻孔里熏着铜臭的傲慢太太们上一课。我要一路爬上去，爬到能俯视着*她们*冷笑。而莫纳里太太会帮我。上帝也罢人也罢，她一概不放在心上。可她欣赏头脑，偏爱斗士。这算不算坦白？算不算？”
+“我厌恶珀西·莫德伦，”我虚弱地答道。“至于冷笑，那不过是再筑一堵墙。哦，范妮，听听你自己吧，看看你成了什么样。我发誓我不是你以为的那种告密鬼。只要做得到，我愿帮你，帮到我咽气。真的，我愿意。而且，很快我*就*做得到了。”
+“多谢了：如今我宁可窒息，也不受你的帮助。听听我自己，亏你说得出！活脱脱一个敬神的伪君子。爱的表白嘛，就你的——就你的年纪而言，你知道的已经够多了。现在听听另一种。我告诉你，小侏儒蒂娜，我恨你：你的影、你的声、你爬动的样子、你这个人的一念，我再也受不了了。为什么？为你那场说不出口的假面戏。你演侏儒；你便是侏儒：被人抱着走来走去，被人娇宠，被人窃笑，拿夜莺的舌头养肥——不过那舌头，也是你最后一回吃了。可你从哪里来？你的过去——你的头脑——又是什么？我问你：一个比良心更无处不在、更贼头贼脑、更可憎的东西。看着我，趁我们此刻同坐这里。*我*才是那个怪物。你看得出，你想得到，你连碰我一下都嫌憎。从最初一刻到最后一刻，你一直在心里鄙夷我——鄙夷我！我不是在控诉你。把你造出来的又不是你自己。你十回有九回不知道自己在说什么。你不过是一具自动人偶。可这几夜我夜夜醒着躺着，把这一切想了又想。我忽然明白过来，我这一生不过是一场肮脏的、无头绪的噩梦；而这场噩梦，多半是你。
+
+===Original===
+
+I’ve worked, I’ve thought, I’ve contrived and forced my way. Oh, that house, the wranglings, the sermons. Did I make myself what I am, ask to be born? No, it’s all a devilish plot. And I say this, that while things are as they are, and this life is life, and this world *my* world, I refuse to be watched and taunted and goaded and defamed.”
+Her face stooped closer, fascinating, chilling me like a cold cloud with its bright, hunted, malevolent stare. She stretched out a hand and wrung my shoulder. “Listen, I say. Come out of that trance! I loathe you, you holy imp. You haunt me!”
+My eyes shut. I sat shivering, empty of self, listening, as if lost in a fog in a place desperately strange to me; and only a distant sea breaking and chafing on its stones far below. Then once more I became conscious of the steady and resolute droning of the bees; felt the breathing of actuality on my hair, on my cheek. My eyes opened on a garden sucked dry of colour and reality, and sought her out. She had left me, was standing a few paces distant now, looking back, as if dazed, her lips pale, her eyes dark-ringed.
+“Perhaps you didn’t quite hear all that, Midgetina. You led me on. You force things out of me till I am sick. But some day, when you are as desperate as I have been, it will come back to you. Then you’ll know what it is to be human. But there can’t be any misunderstanding left now, can there?”
+I shook my head. “No, Fanny. I shall know you hate me.”
+“And I am free?”
+What could she mean? I nodded.
+She turned, pushed up her parasol. “What a talk! But better done with.”
+“Yes, Fanny,” said I obediently. “Much better done with.”
+She gave me an odd glance out of the corner of her eye. “The queer thing is,” she went on, “what I wanted to say was something quite, quite different. To give you a friendly word of warning, entirely on your own account.﻿ ﻿… You have a rival, Midgetina.”
+The words glided away into silence. The doves crooned on the housetop. The sky was empty above the distant hills. I did not stir, and am thankful I had the cowardice to ask no questions.
+“Her name is Angélique. She lives in a Castle in Spain”; sighed the calm, silky voice, with the odd break or rasp in it I knew so well. “Oh, I agree a circus-rider is nothing better than a mongrel, a pariah, worse probably. Yet this one has her little advantages.
+
+===Chinese===
+
+我干过，想过，筹谋过，硬闯出我的路。哦，那座宅子，那些吵嚷，那些说教。我是自愿长成这样、自愿求生的吗？不，这全是恶魔的阴谋。我还要说：只要世事依旧，这日子还是日子，这世界还是*我的*世界，我就拒绝被人监视、被嘲弄、被鞭策、被污蔑。”
+她的脸俯得更近，那明亮、被迫猎的、怨毒的凝视，像一朵冷云，又蛊惑又寒人。她伸出一只手，拤住我的肩。“听着，我说。从你那出神里醒醒！我厌恶你，你这圣洁的小鬼。你缠着我！”
+我闭上眼。坐在那里发抖，自身空空地听着，仿佛在一场浓雾里迷了路，那地方陌生得叫我绝望；只有远处一片海，在很低很低的地方磕磨着它的石头。随后，我又觉出蜜蜂沉着而执拗的嗡鸣；觉出现实的呼吸拂上我的头发、我的脸颊。我睁眼望去，园子像被抽干了颜色和真实，我在其中寻她的身影。她已撇下我，站在几步开外，回头望着，仿佛自己也怔住了，嘴唇发白，眼圈发黑。
+“那些话你也许没全听进去，小侏儒蒂娜。是你引的头。你逼我吐出这些，逼得我作呕。可有朝一日，等你也像我从前那样走投无路，它们会回来找你的。到那时你就知道做人是什么滋味。现在总不会再有什么误会了，对不对？”
+我摇头。“不会了，范妮。我会知道你恨我。”
+“那我是自由的了？”
+她这是什么意思？我点了点头。
+她转过身，撑起阳伞。“好一场谈话！总算说完了。”
+“是的，范妮，”我乖顺地应道。“总算说完了，很好。”
+她从眼角给了我古怪的一瞥。“奇怪的是，”她接着说，“我本来要说的话，完完全全是另一回事。是要给你一句善意的提醒，纯粹为你自己着想。……你有一个对手了，小侏儒蒂娜。”
+这句话滑进寂静里。鸽子在屋脊上咕哝。远山之上的天空空空荡荡。我一动没动，而且庆幸自己当时怯懦得没有发问。
+“她名叫安杰莉卡。她住在一座西班牙的城堡里”；那平静如丝的嗓音叹道，带着我熟悉至极的古怪的顿挫与沙哑。“哦，我承认，马戏骑手不过是条杂种，贱民，说不定更糟。可这一位有她的小小长处。
+
+===Original===
+
+As Midgets go, she beats you by at least four inches, and rides, sings, dances, tells fortunes. Quite a little Woman of the World. The only really troublesome thing about it is that she makes you jiltable, my dear. They are so very seductive, these flounced up, painted things. *No* principle! And, oh, my dear; all this just as dear Mrs. Monnerie has set her heart on finding her Queen Bee a nice little adequate drone for a husband!”
+It was her last taunt. It was over. I had heard the worst. The arrow I had been waiting for had sprung true to its mark. Its barb was sticking there in my side. And yet, as I mutely looked up at her, I knew there was a word between us which neither could utter. The empty air had swallowed up the sound of our voices. Its enormous looking-glass remained placid and indifferent. It was as if all that we had said, or, for that matter, suffered, was of no account, simply because we were not alone. For the first instant in the intimacy of my love and hatred, Fanny seemed to be just any young woman standing there, spiteful, meaningless. The virtue had gone out of her. She made up her mouth, glanced uneasily over her shoulder and turned away.
+We were never again to be alone together, except in remembrance.
+---
+I sat on in the garden till the last thin ray of sunlight was gone. Then, in dread that my enemy might be looking down from the windows of the house, I slipped and shuffled from bush to bush in the dusk, and so at last made my way into the house, and climbed the dark polished staircase. As, stealthily, I passed a bedroom door ajar, my look pierced through the crevice. It was a long, stretching, shallow room, and at the end of it, in the crystal quiet, stood Fanny, her arms laid on the chimneypiece, her shoulder blades sticking out of her muslin gown, her face hidden in her hands.
+Why did I not venture in to speak to her? I had never seen a figure so desolate and forsaken. Could things ever be so far gone as to say No to that? I hesitated; turned away: she would think I had come only to beg for mercy.
+For hours I sat dully brooding. What a trap I was in. In my rummagings in the Monnerie library I had once chanced on a few yellow cardboard-covered novels tucked away in a cupboard, and had paddled in one or two of them. Now I realized that my life also was nothing but “a Shocker.”
+
+===Chinese===
+
+就侏儒而论，她至少高出你四英寸，会骑马、唱歌、跳舞，还会算命。十足一个小小的阅世老手。唯一真正麻烦的是，亲爱的，她使你成了可被人甩掉的货色。这些裙裾层层、浓妆艳抹的玩意儿，勾人得很。*毫无*原则！还有，哦，亲爱的；这一切偏偏赶在亲爱的莫纳里太太正一心要给她的蜂后寻一只体面够格的小雄蜂做丈夫的当口！”
+这是她最后的一刺。结束了。最难听的我已听过了。我一直等着的那支箭，终于不偏不倚射中了。倒钩就扎在那里，扎在我肋上。然而，当我默然仰望她时，我知道我们之间还有一个字，谁也说不出口。空茫的空气吞没了我们说话的声音。它那面巨大的镜子依旧平静而无动于衷。仿佛我们说过的一切、经受的一切，都算不得什么，只因为我们并非独处。在我爱与恨的亲密之中，头一回有那么一瞬，范妮看上去不过是随便哪个站在那儿的年轻妇人，刻毒，而没了意义。她身上的魔力散尽了。她抿了抿嘴，不安地回头瞥了一眼，转身走了。
+我们再也没有单独相处过，除了在记忆里。
+---
+我在园子里一直坐到最后一缕细弱的日光熄灭。随后，生怕我的冤家正从宅子的窗口俯视，我在暮色里从一丛灌木溜到另一丛灌木，蹭蹭挨挨终于进了宅子，爬上幽暗打蜡的楼梯。蹑手蹑脚经过一扇半开的卧室门时，我的目光穿过门缝。那是一间狭长浅进的屋子，尽头处，一片水晶般的静谧里，站着范妮，双臂支在壁炉台上，肩胛骨从平纹细布裙里支出来，脸埋在双手里。
+我为什么没敢进去同她说句话？我从没见过这样凄惶、这样被弃的身影。事情难道真能糟到对这样一副身影说不吗？我犹豫了；还是转身走了：她会以为我来，不过是讨饶。
+我枯坐发怔了好几个钟头。我陷的是怎样一张网。在莫纳里家书房里乱翻时，我曾碰见几本黄纸板面、塞在柜子深处的小说，涉猎过其中一两本。此刻我才明白，我这一生也不过是一部“惊险小说”。
+
+===Original===
+
+So people actually suffered and endured the horrible things written about in cheap, common books.
+One by one I faced Fanny’s charges in my mind. None was true, yet none was wholly false. And none was of any consequence beside the fact that she execrated the very self in me of which I could not be conscious. And what would she do? What did all those covert threats and insinuations mean? A “husband”﻿—why had that such a dreadful power to wound me? I heard my teeth begin to chatter again. There was no defence, no refuge anywhere. If I could get no quiet, I should go mad. I looked up from my stool. It was dark. It was a scene made for me. I could watch the miserable little occupant of its stage roving to and fro like one of my showman’s cowed, mangy beasts.
+The thought of the day still ahead of me, through which I must somehow press on, keep alive, half stupefied me with dread. We can shut our eyes and our mouths and our hearts; why cannot we stop thinking? The awful passive order of life: its mechanicalness. All that I could see was the blank white face of its clock﻿—but no more of the wheels than of the Winder. No haste, no intervention, no stretching-out beyond one’s finger tips. So the world wore away; life decayed; the dunghill smoked. Mrs. Monnerie there; stepping into her brougham, ebony cane in hand, Marvell at her elbow; Mrs. Bowater languishing on board ship, limp head in stiff frilling; Sir Walter dumb; the showman cursing his wretched men; the bills being posted, the implacable future mutely yawning, the past unutterable. Everything in its orbit. Was there no help, no refuge?
+The door opened and the skimpy little country girl who waited on me in Fleming’s absence, brought in my supper. She bobbed me a scared curtsey, and withdrew. Then she, too, had been poisoned against me. I flung myself down on the floor, crushing my hands against my ears. Yet, through all this dazed helplessness, in one resolve I never faltered. I would keep my word to the showman, and this night that was now in my room should be the last I would spend alive in Monk’s House. Fanny must do her worst. Thoughts of her, of my unhappy love and of her cruelty, could bring no good. Yet I thought of her no less. Her very presence in the house lurked in the air, in the silence, like an apparition’s.
+
+===Chinese===
+
+原来那些廉价书里写的骇人事，人是当真会遭受、会捱过来的。
+我在心里把范妮的指控一条条对过去。没有一条是真的，可也没有一条全然是假。而且同另一件事相比，条条都无足轻重——她切齿痛绝的，正是我身上那个我自己都无从知觉的自我。她会做什么呢？那些遮遮掩掩的威胁与影射，都是什么意思？“丈夫”——为什么这个词有这样可怕的力量来伤我？我听见自己的牙又磕起来。无处可防，无处可逃。若得不到一点安宁，我会疯的。我从凳子上抬起头。天黑了。这是一出专为我布好的场景。我可以看着台上那可怜的小角色来回逡巡，活像我那班主养的胆怯癞皮的畜生。
+想到前面还有一整天，我必须硬撑着捱过去、活过去，恐惧几乎把我砸懵。眼睛、嘴巴、心，我们都能闭上；为什么唯独思想停不下来？生活那可怕的、被动的秩序：它的机械。我看得见的，只是那座钟空白白的钟面——轮子看不见，上发条的那位也看不见。不能催，不能干预，指尖之外一寸也够不着。世界便这样磨蚀下去；生命朽坏；粪堆冒着烟。莫纳里太太在那头；手执乌木手杖，跨进她的四轮轿式马车，马维尔在她肘边；鲍沃特太太在船上恹恹委顿，绵软的头颅架着浆硬的褶边；沃尔特爵士默然；班主咒骂着他那伙倒霉手下；海报一张张贴出去，不肯通融的未来无声地打着哈欠，过去则不可言说。各各沿着各自的轨道。就没有一点援手，一处避难所吗？
+门开了，弗莱明不在时伺候我的那个瘦小小的乡下丫头，端进来我的晚饭。她怯生生地朝我屈膝一福，退了出去。这么说，连她也被人下了毒、防着我了。我扑倒在地板上，双手死死摀住耳朵。
+然而，在这场恍惚的无助里，有一个决心我从没动摇过。我要守住对班主的诺言，眼下降临我房中的这一夜，将是我活着住在蒙克斯宅的最后一夜。范妮要怎么毒就随她去。想她，想我不幸的爱和她的狠心，不会有半点好处。可想还是照想不误。她人在宅子里的这件事本身，就潜伏在空气里、寂静里，像一个幽灵。
+
+===Original===
+
+Still stretched on the floor, I woke to find the September constellations faintly silvering the pale blue crystal of the Northern Lights; and the earth sighing as if for refuge from the rising moon. My fears and troubles had fallen to rest beneath my dreams, and I prepared myself for the morrow’s flight.
+
+===Chinese===
+
+我还那样摊在地板上，一觉醒来，看见九月的星座正把淡淡的银辉洒上北极光那淡蓝色的水晶；大地叹息着，仿佛在躲避冉冉升起的月亮。惊惧与烦忧在我的梦下沉沉睡去，我打点起自己，准备明日的出逃。
+
+### XLIX / 四十九
+===Original===
+
+When next Fanny and I met, it was in the cool grey-green summery drawing-room at Monk’s House, and Mrs. Monnerie and Susan shared tea with us. One covert glance at Mrs. Monnerie’s face had reassured me. That strange mask was as vigilant and secretive, but as serene, as when it had first smiled on me in the mauves and gildings of Brunswick House. She had set her world right again and was at peace with mankind. As complacently as ever she stretched me out her finger. She had not even taken the trouble to forgive me for my little “scene”; had let it perish of its own insignificance. Oh, I thought, if I could be as life-size as that! I did not learn till many days afterwards, however, that she had had news of me from France. *Good* news, which Sir W., trusting in my patience and common-sense, had kept back from me until he could deliver it in person and we could enjoy it together.
+Only one topic of conversation was ours that afternoon﻿—that “amazing Prodigy of Nature,” the Spanish Princess; Mrs. Monnerie’s one regret that she herself had not discovered a star of such ineffably minute magnitude. Yet her teasing and sarcasm were so nimble and good-humoured; she insinuated so pleasantly her little drolleries and innuendoes; that even if Miss M. had had true cause for envy and malice, she could have taken no offence. Far from it.
+I looked out of the long open windows at the dipping, flittering wagtails on the lawn; shrugged my shoulders; made little mouths at her with every appearance of wounded vanity. Did she really think, I inquired earnestly, that that shameless creature was as lovely as the showman’s bills made her out to be? Mightn’t it all be a cheat, a trick? Didn’t they always exaggerate﻿—just to make money? The more jovially she enjoyed my discomfiture, nodding her head, swaying in her chair, the more I enjoyed my duplicity. The real danger was that I should be a little too clever, overact my part, and arouse her suspicions.
+“Ah, you little know, you little know,” I muttered to myself, sharply conscious the while of the still, threatening presence of Fanny. But she meant to let me go﻿—that was enough. It was to be good riddance to bad rubbish. There was nothing to fear from her﻿—yet. Her eyes lightly dwelling on me over her Chelsea teacup, she sat drinking us in. Well, she should never taunt me with not having played up to her conception of me.
+
+===Chinese===
+
+我和范妮再次见面，是在蒙克斯宅那间清凉的灰绿色、一派夏意的客厅里，莫纳里太太和苏珊与我们共进茶点。我朝莫纳里太太的脸偷觑了一眼，便安下心来。那副奇异的假面依旧警醒、依旧讳莫如深，却也依旧安详，一如当初在布伦斯威克宅的淡紫与鎏金之间初次向我微笑时那样。她已把自己的世界重新收拾妥帖，与全人类重归于好。她照旧那般怡然自得地向我伸出手指。她甚至懒得费神原谅我那出小小的「戏」；由它凭自身的无足轻重自生自灭去。唉，我想，我若能像她那样活成足尺足寸的人该多好！然而过了许多天我才知道，她已从法国得到了关于我的消息。是*好*消息——沃尔特爵士信得过我的耐心与见识，特意扣下不告诉我，要等他当面转达，好让我们一同受用。
+那天下午我们只有一个话题——那位「造化的惊人奇珍」、西班牙公主；莫纳里太太唯一的遗憾，是自己不曾发现一颗这般细小得妙不可言的明星。好在她的逗弄与讥诮那样轻快好性儿，那些小小的谐谑与影射又被她说得那样熨帖，纵使 M 小姐真有妒忌怀恨的因由，也断然无从动气。非但无从动气。
+我望着敞开的长窗外草坪上点头翻飞的鹡鸰；耸耸肩；装出一副虚荣受伤的模样朝她撇嘴。我恳切地问，她当真以为那个不要脸的家伙有演出海报吹嘘的那般可爱？这会不会统统是个骗局、一套把戏？他们不是总往大里夸——就为了捞钱？她越是有滋有味地欣赏我的窘态，点着脑袋、在椅里摇来晃去，我越是欣赏自己的两面三刀。真正的危险倒在于我聪明过了头，戏演得太足，惹得她起疑。
+「唉，你有所不知啊，你有所不知，」我喃喃自语，同时锐锐地觉出范妮那份静默而含威的存在。不过她是有意放我走——这就够了。从此甩脱一件废料，眼不见为净。眼下还无须怕她。她端着切尔西茶杯，目光从杯沿上方轻轻栖在我身上，坐着把我们一寸寸饮进眼底。好啊，她永远别想讥诮我，说我没演好她构想中的那个我。
+
+===Original===
+
+---
+“Well, well,” Mrs. Monnerie concluded, “all it means, my dear, is that you are not quite such a rarity as we supposed. Who is? There’s nothing unique in this old world; though character, even bad character, never fails to make its mark. Ask Mr. Pellew.”
+“But, surely, Mrs. Monnerie,” said I, “it isn’t character to sell yourself at twopence a look.”
+“Mere scruples, Poppet,” she retorted. “Think of it. If only you could have pocketed that pretty little fastidiousness of yours, the newspapers would now be ringing with your fame. And the fortune! You are too pernickety. Aren’t we all of us on show? And aren’t nine out of ten of us striving to be more on show than we are entitled to be? If man’s first disobedience and the rest of it doesn’t mean that, then what, I ask you, Mademoiselle *Bas Bleu*, was the sour old Puritan so concerned about? Assist me, Susan, if I stumble.”
+“I wish I could, Aunt Alice,” said Susan sweetly, cutting the cake. “You must ask Miss Bowater.”
+“*Please*, Miss Monnerie,” drawled Fanny.
+“Whether or not,” said Mrs. Monnerie crisply, “I beseech you, children, don’t quarrel about it. There is our beloved Sovereign on her throne; and there the last innocent little victim in its cradle; and there’s the old sun waggishly illuminating the whole creaking stage. Blind beggar and dog, Toby, artists, authors, parsons, statesmen﻿—heart and everything else, or everything else but heart, on sleeve﻿—and all on show﻿—every one of them﻿—at *something* a look. No, my dear, there’s only one private life, the next: and, according to some accounts, that will be more public than ever. And so twirls the Merry-go-Round.”
+Her voice relapsed, as it were, into herself again, and she drew in her lips. She looked about her as if in faint surprise; and in returning to its usual expression, it seemed to me that her countenance had paused an instant in an exceedingly melancholy condition. Perhaps she had caught the glint of sympathy in my eye.
+“But isn’t that all choice, Mrs. Monnerie?” I leaned forward to ask. “And aren’t some people what one might call conspicuous, simply because they are really and truly, as it were, superior to other people? I don’t mean better﻿—just superior.”
+“I *think*, Mrs. Monnerie,” murmured Fanny deprecatingly, “she’s referring to that ‘*ad infinitum*’ jingle﻿—about the fleas, you know. Or was it Dr. Watts, Midgetina?”
+
+===Chinese===
+
+---
+「好了，好了，」莫纳里太太归结道，「这说明了什么呢，亲爱的？不过说明你并不像我们原先以为的那样稀罕罢了。谁又稀罕呢？这个老世界上没有什么是独一无二的；不过性格嘛——哪怕是坏性格——从来不会不留下印记。问问佩卢先生去。」
+「可是，莫纳里太太，」我说，「按两便士瞧一眼的价钱出卖自己，那可算不得性格。」
+「区区细谨罢了，波佩，」她驳道。「想想吧。只要你当初肯把你那点漂亮的小挑剔揣进腰包，如今报纸早就给你的名声敲得震天响了。还有那笔财呢！你就是太吹毛求疵。我们这些人，哪一个不在展览自己？十个里头有九个，不都在拼命把自己展览得越过应份的地步吗？倘若『人类始祖的第一次违命』以及后面那些名堂说的不是这个，那么请问你，*Bas Bleu* 小姐，那位酸溜溜的老清教徒操的又是什么心呢？我要是说得绊住了，苏珊，你可要扶我一把。」
+「我倒真想呢，爱丽丝姨妈，」苏珊切着蛋糕，甜甜地说。「您得问鲍沃特小姐。」
+「*请*吧，莫纳里小姐，」范妮拖长了调子。
+「且不管这些，」莫纳里太太干脆利落地说，「我恳求你们，孩子们，别为这个拌嘴。我们有敬爱的君主端坐宝座；有最后一个无辜的小牺牲者躺在摇篮里；还有那轮老太阳，促狭地照亮这整座吱嘎作响的舞台。盲丐和他的狗托比，艺人，作家，牧师，政客——有的把心连同其余一切绣在袖口上，有的什么都绣上了、独独漏了心——全都在展览——每一个——看一眼都收*几文钱*。不，亲爱的，私生活只有一种，就是来世：而且照有些说法，那一种还要比现在更公开呢。旋转木马就这么转呀，转呀。」
+她的声音仿佛重新缩回了自身，她抿起嘴唇。她四下里望了望，像是微微有些诧异；而在那张脸回到惯常的表情时，在我眼里，它方才仿佛在一副凄凉已极的境况里停留了一瞬。也许，她瞥见了我眼中同情的光。
+「可这不全是各人的选择吗，莫纳里太太？」我俯身问道。「有些人之所以惹眼——怎么说呢——不正因为他们当真、确实，可以说，高人一等吗？我不是说更好——只是高出一等。」
+「我*想*，莫纳里太太，」范妮带着规劝的口气低声说，「她说的是那个『*ad infinitum*』的顺口溜——讲跳蚤的那支，您知道。再不然，就是沃茨博士了，小侏儒蒂娜？」
+
+===Original===
+
+“Never mind about Dr. Watts,” said Mrs. Monnerie flatly. “The point from which we have strayed, my dear, is that even if you were not born great, you were born exquisite; and now here’s this Angélique rigmarole﻿—” Her face creased up into its old good-humoured facetiousness: “Was it three inches, Miss Bowater?”
+“Four, Mrs. Monnerie,” lipped Fanny suavely.
+“Four! pooh! Still, that’s what they say; half a head or more, my dear, more exquisite! Perfect nonsense, of course. It’s physically impossible. These Radical newspapers! And the absinthe, too.” Her small black-brown eyes roamed round a little emptily. Absinthe! was that a Fanny story? “But there, my child,” she added easily, “you shall see for yourself. We dine with the Padgwick-Steggals; and then go on together. So that’s settled. It will be my first travelling circus since I was a child. Most amusing: if the lion doesn’t get out, and there’s none of those horrible accidents on the trapeze one goes in hope to see. By the way, Miss Bowater, your letter was posted?”
+“Oh, yes, Mrs. Monnerie﻿—this afternoon; but, as you know, I was a little doubtful about the address.” She hastened to pass me a plate of button-sized ratafias; and Mrs. Monnerie slowly turned a smiling but not quite ingenuous face aside.
+“What a curious experience the circus will be for you, Midgetina,” Fanny was murmuring softly, glancing back over her shoulder towards the tea-table. “Personally, I believe the Signorina Angélique and the rest of it is only one of those horrible twisted up prodigies with all the bones out of place. Mightn’t it, Mrs. Monnerie, be a sort of shock, you know, for Miss M.? She’s still a little pale and peaky.”
+“She shall come, I say, and see for herself,” replied Mrs. Monnerie petulantly.
+There was a pause. Mrs. Monnerie gazed vacantly at the tiers of hothouse flowers that decorated the window-recess. Susan sat with a little forked frown between her brows. She never seemed to derive the least enjoyment from this amiable, harmless midget-baiting. Not at any rate one hundredth part as much as I did. Fanny set Plum begging for yet another ratafia. And then, after a long, deep breath, my skin all “gooseflesh,” I looked straight across at my old friend.
+“I don’t think, Mrs. Monnerie,” I said, “if you don’t mind﻿—I don’t think I really *wish* to go.”
+As if Joshua had spoken, the world stood still.
+Mrs.
+
+===Chinese===
+
+「沃茨博士暂且别管，」莫纳里太太平板地说。「亲爱的，我们岔开的那个正题是：你纵然不是生而伟大，却是生而精致；如今又来了这套安杰莉克（Angélique）的闲篇——」她的脸皱起旧日那副和气的诙谐：「是三英寸吗，鲍沃特小姐？」
+「四英寸，莫纳里太太，」范妮轻启朱唇，从容答道。
+「四英寸！呸！不过，人家就是这么说的；高出半个头还多呢，亲爱的，更加精致了！当然是十足的胡说八道。生理上就不可能。这些激进派的报纸！还有苦艾酒。」她那双黑棕色的小眼睛微微空落落地四下逡巡。苦艾酒！那是范妮编出来的故事吗？「不过呢，我的孩子，」她轻描淡写地补了一句，「你自己去看吧。我们到帕德威克-斯特加尔（Padgwick-Steggals）家吃饭；然后一道接着去。就这么定了。这将是我自孩提时代以来的第一场流动马戏。有趣极了：只要狮子别跑出来，也别碰上那种看客们巴望亲眼见到的空中飞人惨祸就好。对了，鲍沃特小姐，你那封信寄出去了？」
+「寄了，莫纳里太太——今天下午；不过您知道的，我对那个地址有点拿不准。」她忙不迭地递给我一碟纽扣大小的拉塔菲亚饼；莫纳里太太缓缓把一张含笑却不甚坦荡的脸转向一旁。
+「马戏团对你该是多稀奇的一场经历啊，小侏儒蒂娜，」范妮柔声絮絮地说，回头朝茶桌这边望了一眼。「就我个人而言，我相信什么安杰莉克小姐之流的，不过是那种骨头全长错了位、拧作一团的可怕怪物罢了。莫纳里太太，这对 M 小姐会不会是一种惊吓，您说呢？她至今还有点苍白憔悴呢。」
+「我说了，她要来，自己看去，」莫纳里太太没好气地答道。
+一时静默。莫纳里太太怔怔地望着装点窗龛的一层层暖房花卉。苏珊坐着，眉心蹙起一道小小的叉状愁纹。她似乎从这种和气的、无伤大雅的逗弄小矮人里，从来不曾得到过丝毫乐趣。无论如何，连我的百分之一也及不上。范妮又撺掇普拉姆讨一块拉塔菲亚饼。随后，长长深深吸了一口气，我一身皮肤尽起了「鸡皮疙瘩」，直直望向对面的老朋友。
+「我想，莫纳里太太，」我说，「要是您不介意的话——我想我其实*不想*去。」
+仿佛约书亚开了金口，世界为之停驻。
+莫
+
+===Original===
+
+Monnerie slowly turned her head. “Another headache?”
+“No, I’m perfectly well, thank you. But, whatever I may have said, I don’t approve of that poor creature showing herself for﻿—for money. She is selling herself. It *must* be because there’s no other way out.”
+Finger and thumb outstretched above the cringing little dog, Fanny was steadily watching me. With a jerk of my whole body I turned on her. “You agreed with me, Fanny, didn’t you, in the garden yesterday afternoon?”
+Placidly drooped her lids: “Trust, Plum, trust!”
+“What!” croaked Mrs. Monnerie, “you, Miss Bowater! Guilty of that silly punctilio! She was merely humouring you, child. It will be a most valuable experience. You shall be perfectly protected. Pride, eh? Or is it jealousy? Now what would you say if I promise to try and ransom the poor creature?﻿—buy her out? pension her off? Would *that* be a nice charitable little thing to do? She might make you quite a pleasant companion.”
+“Ah, Mrs. Monnerie, please let *me* buy her out. Let me be the intermediary!” I found myself, hands clasped in lap, yearningly stooping towards her, just like a passionate young lady in a novel.
+She replied ominously, knitting her thick, dark eyebrows. “And how’s that to be done, pray, if you sulk here at home?”
+“I think, Aunt Alice, it’s an excellent plan,” cried Susan, “much, much more considerate. She could write. Think of all those horrible people! The poor thing may have been kidnapped, forced to do her silly tricks like one of those wretched, little barbered-up French poodles. Anyhow, I don’t suppose she’s there﻿—or anywhere else, for that matter﻿—for *fun*!”
+Even Susan’s sympathy had its sting.
+“Thank you, Susan,” was Mrs. Monnerie’s acid retort. “*Your* delicate soul can always be counted on. But advice, my child, is much the more valuable when asked for.”
+“Of course I mustn’t interfere, Mrs. Monnerie,” interposed Fanny sweetly; “but wouldn’t it perhaps be as well for you to see the poor thing first? She mayn’t be quite﻿—quite a proper kind of person, may she? At least that’s what the newspapers seem to suggest. Not, of course, that Miss M. wouldn’t soon teach her better manners.”
+Mrs. Monnerie’s head wagged gently in time to her shoe. “H’m. There’s something in that, Miss Worldly-Wise. Reports don’t seem to flatter her. But still, I like my own way best. Poppet must *come and see*.
+
+===Chinese===
+
+纳里太太缓缓转过头来。「又头疼了？」
+「不疼，我好得很，谢谢您。可是，不管我从前说过什么，我不赞成那可怜的家伙为——为钱展览自己。她在出卖自己。*一定*是因为没有别的出路了。」
+范妮的指头和拇指伸在那条畏畏缩缩的小狗上方，目不转睛地看着我。我浑身一激灵，猛地转向她。「昨天下午在花园里，你是同意我的，范妮，不是吗？」
+她的眼睑安详地垂下：「要信，普拉姆，要信！」
+「什么！」莫纳里太太哑声喝道，「你，鲍沃特小姐！居然犯了那种傻气的迂礼！她不过是哄哄你罢了，孩子。这将是一段大有教益的经历。你会得到万全的保护。是自尊心作祟，嗯？还是妒忌？要是我答应设法把那可怜虫赎出来呢？——出钱买下她？养她到老？你说，那算不算一桩小小的善举？她倒可以给你做个挺称心的伴儿。」
+「啊，莫纳里太太，求您让*我*来买下她。让我来居中经办！」我发觉自己双手交扣在膝上，热切地朝她俯下身去，活脱小说里一位痴情的年轻小姐。
+她蹙起又浓又黑的眉毛，不祥地答道：「那么请问，你这样闷在家里使性子，事情又怎么办得成呢？」
+「我看，爱丽丝姨妈，这是个极好的主意，」苏珊嚷道，「体贴周到得多啦。她可以写信去呀。想想那一大帮可怕的人！那可怜虫说不定是被拐去的，被迫耍她那些傻把戏，活像那些可怜的、烫剪得漂漂亮亮的小法国狮子狗。再说，我料想她待在那儿——或者随便待在哪儿——总归不是为了*取乐*！」
+连苏珊的同情里也带着刺。
+「谢谢你，苏珊，」莫纳里太太酸溜溜地回敬。「*你*那颗精细的灵魂向来靠得住。不过忠告嘛，我的孩子，总是人家开口来求的时候才值钱得多。」
+「我自然不该多嘴，莫纳里太太，」范妮甜甜地插话，「可您是不是先去见见那可怜虫更好呢？她未必是——未必是个正经人，对吧？至少报纸上是这个意思。当然啦，这并不是说 M 小姐不能很快教会她些好规矩。」
+莫纳里太太的头随着鞋尖点地的节拍轻轻晃着。「哼。这话有点道理，世故小姐。种种报道似乎并不恭维她。不过，我还是最喜欢照我自己的法子。波佩必须*亲眼去看*。
+
+===Original===
+
+After all, she should be the better judge.”
+Never before had Mrs. Monnerie so closely resembled a puffed-out tawny owl.
+I looked at her fixedly: shook my head. “No: no judge,” I spluttered. “I’m sorry, Mrs. Monnerie, but I *won’t* go.”
+There was no misdoubting her anger now. The brows forked. The loose-skinned hands twitched. She lifted herself in her chair. “*Won’t*,” she said. “You vex me, child. And pray don’t wriggle at me in that hysterical fashion. You are beside yourself; trembling like a mouse. You have been mooning alone too much, I can see. Run away and nurse that silly head, and at the same time thank heaven that you have more time and less need of the luxury than someone else we know of. It may be a low life, but it needs courage. I’ll say *that* for her.”
+She swept her hands to her knees over her silken lap, and turned upon Susan.
+
+===Chinese===
+
+毕竟，她该是更高明的裁判。」
+莫纳里太太从没有像此刻这样，活像一只鼓足了羽毛的黄褐色猫头鹰。
+我定定地望着她：摇了摇头。「不：我不当裁判，」我结结巴巴地说。「对不起，莫纳里太太，可我*不*去。」
+这会儿，她的怒火再无可疑。眉毛叉了起来。松皮的手抽搐着。她在椅里撑起了身子。「*不去*，」她说。「你惹恼我了，孩子。也求你别那样歇斯底里地朝我扭来扭去。你失了常态；抖得像只耗子。我看哪，你是独自出神发闷的时候太多了。跑开去，养养你那颗傻脑袋吧，同时感谢上天：比起我们认识的另一位来，你的工夫多得多，也远不那么需要这份奢侈。那兴许是一种卑下的生活，可它需要勇气。这一点，我*替*她说。」
+她双手掠过绸裙，一拢收在膝上，猛地转向苏珊。
+
+## Wanderslore / 旺德斯洛
+===Original===
+
+
+
+===Chinese===
+
+旺德斯洛
+
+### L / L
+===Original===
+
+I had been dismissed. But Mrs. Monnerie’s anger had a curious potency. For a moment I could scarcely see out of my eyes, and the floor swayed under me as I scrambled down from my chair. It took me at least a minute, even with the help of a stool, to open the door.
+Like a naughty child I had been put in the corner and then sent to bed. Good. There could be no going back now. I could count on Fanny﻿—the one thing she asked was to be free of me. As for Mrs. Monnerie, her flushed and sullen countenance convinced me that my respite would be undisturbed. There was only impulsive Susan to think of. And as if in answer, there came a faint tap, and the door softly opened to admit her gentle head and shoulders.
+“Ah, my dear,” she whispered across at me. “I’m *so* sorry; and so helpless. Don’t take it too hardly. I have been having my turn, too.”
+I twisted round, wet face and hands, as I stood stooping over my washbowl on its stool, scrutinized her speechlessly, and shook a dizzy head. The door shut. Dearest Susan: as I think of her I seem to see one of those tiny, tiny “building rotifers” collecting out of reality its exquisite house. Grace, courage, loving-kindness. If I had been the merest Miss Hop-o’-my-Thumb, I should still have been the coarsest little monster by comparison.
+Scarce three safe hours remained to me; I must be off at once. To go looking for Adam was out of the question. Even if I could find him, I dared not risk him. Would it be possible for me to cover my six miles or more across undiscovered country in a hundred and eighty minutes? In my Bowater days, perhaps; but there had been months of idle, fatted, indoor No. 2 in between. A last forlorn dishonest project, banished already more than once from my mind, again thrust itself up﻿—to creep off to the nearest Post Office and with one of my crown pieces for a telegram, cast myself on the generosity of Mr. Anon. No, no: I couldn’t cheat myself like that.
+I was ready. I pinned to the carpet a message for Adam, in case he should dare to be faithful to me﻿—just four scribbled uncompromising words: “The Bird is flown.” With eyes fixed on a starry knot of wood at the threshold, I stood for a while, with head bent, listening at my door. I might have been pausing between two worlds. The house was quiet. No voice cried “Stay.”
+
+===Chinese===
+
+我被辞退了。可莫纳里太太（Mrs. Monnerie）的怒气有着一种奇异的效力。有一阵子我几乎两眼发黑，从椅子上爬下来时，地板在我脚下摇晃。即便踩着脚凳，我也足足花了一分钟才把门打开。
+我像个淘气的孩子，先被罚站墙角，随后被打发上床。很好。事已至此，再无回头路了。范妮（Fanny）那儿我可以放心——她唯一的心愿就是摆脱我。至于莫纳里太太，她那张涨红而愠怒的脸叫我确信，我这段缓用期内不会再受搅扰。只有任性的苏珊（Susan）须得提防。仿佛在应答我这念头似的，门外传来轻轻一叩，门悄然开了半扇，探进她温柔的头部和肩膀。
+「啊，亲爱的，」她隔着房间对我低语。「我*太*难过了；可又这么无能为力。别把这事太往心里去。我呢，方才也挨了我那顿数落。」
+我正俯身对着凳上的洗脸盆，湿着脸和手，闻声扭转过来，默默端详了她一阵，摇了摇发晕的头。门又合上了。最亲爱的苏珊：如今想起她，我眼前便浮现出那些小小的、小小的「筑巢轮虫」，从现实中采集材料，筑成它精巧的小屋。优雅，勇毅，慈爱。即便我当真只是个大拇指小姐，同她一比，也仍是个最粗鄙的小怪物。
+留给我安稳的时辰不足三个；我必须立刻动身。去找亚当（Adam）是万万不能的。纵然找得到他，我也不敢连累他。三小时之内，徒步六英里多、横穿一片全然陌生的乡野，我做得到吗？在鲍沃特家（Bowater）当日的光景，或许还成；可这中间隔了好几个月无所事事、养尊处优的二号宅生涯。最后一线孤注一掷的诡计——它已不止一次被我逐出脑海，此刻又冒了上来——悄悄摸去最近的邮局，用我的一枚克朗硬币拍份电报，把自己托付给安农先生（Mr. Anon）的慷慨。不，不：我不能那样自欺。
+我收拾停当。为了防亚当当真对我忠心，我在地毯上别了一张字条给他——潦草四个字，不留余地：「鸟儿已飞。」我眼睛盯着门槛上一块星形木结，低着头，在门内静立了片刻，聆听着。我恍如仁立在两个世界之间。宅子里静悄悄的。没有一声呼唤说「留下」。
+
+===Original===
+
+I bowed solemnly to the gentle, silent room behind me, and, with a prayer between my teeth, bundle in hand, stepped out into the future.
+Unchallenged, unobserved, I slipped along the blue-carpeted corridor, down the wide stairs and out of the porch. After dodging from tree to tree, from shrub to shrub, along the meandering drive, I turned off, and, skirting the lodge through a seeding forest of weeds and grasses, squeezed through the railings and was in the lane. From my map of Kent I had traced out a rough little sketch of the route I must follow. With the sun on my left hand I set off almost due north. How still the world was. In that silk-blue sky with its placid, mountainous clouds there was no heed of human doings.
+The shoes I had chosen were good sound Bowaters, and as I trudged on my spirits rose high. I breathed in deep draughts of the sweet September air. Thomasina of Bedlam had been “summoned to tourney.” “The wide world’s end.﻿ ﻿… No journey!” In sober fact, it was a sorry little wretch of a young female, scarcely more than a girl, that went panting along in the dust and stones, scrambling into cover of ditch and hedge at every sound or sight of life. I look at her now, and smile. Poor thing; it needed at any rate a pinch of “courage.”
+Cottages came into sight. At an open door I heard the clatter of crockery, and a woman scolding a child. Two gates beyond, motionless as a block of wood, an old, old man stood leaning out of his garden of dahlias and tarnishing goldenrod. In an instant in the dumb dust I was under his nose. His clay pipe shattered on the stone. Like a wagtail I flitted and scampered all in a breath. That little danger was safely over; but it was not ruminating old gentlemen who caused me apprehension. Youthful Adam Waggetts were my dread.
+At the foot of the slope there came a stile, and a footpath winding off N.W. but still curving in my direction. I hesitated. Any risk seemed better than the hedged-in publicity of this dusty lane. Ducking under the stile, I climbed the hill and presently found myself clambering across an immense hummocky field, part stubble, part fresh plough. Then a meadow and cows. Then once more downhill, a drowsy farmyard, with its stacks and calves and chickens, to the left, and at bottom of the slope a filthy quagmire where an immense sow wallowed, giving suck to her squalling piglets.
+
+===Chinese===
+
+我朝身后那间温存而缄默的屋子郑重鞠了一躬，齿缝间含着一句祷告，提着小包襁，跨进了未来。
+无人盘问，无人察觉，我溜过铺蓝地毯的走廊，下了宽宽的楼梯，出了门廊。沿着蜿蜒的车道，我从一棵树后闪到另一棵树后，一丛灌木躲到另一丛灌木，而后拐离车道，穿过一片结籽的野草丛绕开门房，从栅栏缝里挤了过去，上了小路。凭着一张肯特（Kent）地图，我早已勾出一条须循的大致路线。太阳在我左手，我几乎正北而行。世界多么静谧。那丝绸般的蓝天，浮着安详的、山峦般的云，全不理会人间的营营。
+我挑的鞋是鲍沃特家的旧宝贝，结实合脚；一路跋涉，我的兴致越发高昂。我大口大口吸着九月甜美的空气。「疯人院的托马西娜」应召赴了比武大会。「到世界的尽头去。……哪里是旅程！」——一本正经说起来，那不过是个可怜巴巴的小女子，勉强算个姑娘，在尘土和石子间一路喘息奔突，一有人声人影便慌忙钻进沟渠树篱的掩体。如今我望着她，不禁莞尔。可怜的东西；好歹她还得捏着一撮「勇气」。
+村舍在望了。一扇敞开的门里传出陶器的磕碰声，一个女人在骂孩子。再过去两道院门，一个老得不能再老的人一动不动立在栏杆后，从他满园大丽花和黯淡的金光菊间探出身来。转瞬之间，我已在哑默的尘土里到了他的鼻子底下。他的陶土烟斗跌碎在石头上。我像鹆鸰似的，一口气又掠又蹿。这场小小的险情安然度过；可叫我悬心的并非这些沉思的老先生。年幼的亚当·瓦格特（Adam Waggett）们才是我的忧惧。
+坡脚下有一道跨梯，一条小径朝西北蜿蜒而去，却仍向着我这个方向弯。我犹豫了。冒什么险似乎都强过这尘埃扑面、树篱夹峙的小路上的众目睽睽。我猫腰钻过跨梯，爬上山坡，不多时已置身一片广袤的丘阜之野，一半是割剩的麦茬，一半是新翻的犁沟。接着是一片草场和奶牛。接着再度下坡，一座昏昏欲睡的农家场院在左，草垛、牛犊、鸡群，而坡底是一滩污浊的泥沼，一头巨大的母猪在里头打滚，给她的猪崽子们喂奶。
+
+===Original===
+
+Her glinting, amorous eyes took me in. Stone on to stone, I skipped across a brook, dowsing one leg to the thigh in its bubbling water. It was balm in Gilead, for I was in a perfect fume of heat, and my lungs were panting like bellows.
+I sat down for a breathing space on the sunset side of a haystack. In the shade of the hazels, on the verge of the green descending field, rabbits were feeding and playing. And I began to think. Supposing I did reach the new pitch in time: the wreck I should be. Then Mrs. Monnerie﻿—and Fanny: my thoughts skimmed hastily on. What then? As soon as my showman had paid me I must creep away by myself out of sight *at once*; that was certain. I must tell him that Adam was waiting for me. And then? Well, after a few hours’ rest in some shed or under a haystack, somehow or other I should have to find out the way, and press on to Wanderslore. There’d be a full moon. That would be a comfort. I knew the night. Once safely there, with money in my pocket, I could with a perfectly free conscience ask Mr. Anon to find me a lodging, perhaps not very far from his own. A laughable situation. But we would be the best of friends; now that all that﻿—that nonsense was over. A deep sigh, drawn, as it were, from the depths of my bowels, rose up and subsided. What a strange thing that one must fall in love, couldn’t jump into it. And then? Well, Mrs. Bowater would soon be home, and perhaps Sir Walter had circumvented the Harrises. Suppose not. Well, even at the very worst, at say ten, say even fifteen shillings a week, my thirteen pounds would last me for months and months.﻿ ﻿… Say *four*.
+And as I said “four,” a gate clacked-to not many yards distant and a slow footfall sounded. Fortunately for me, the path I had been following skirted the other side of my haystack. Gathering myself close under the hay, I peeped out. A tall, spare man, in a low, peaked cap and leather leggings, came cautiously swinging along. His face was long, lean, severe. His eyes were fixed in a steady gaze as if he were a human automaton stalking on. And the black barrel of a gun sloped down from under his arm. I drew in closer. His footsteps passed; died away; the evening breeze blew chill. A few moments afterwards a shattering report came echoing on from wood to wood, seeming to knock on my very breastbone. This was no place for me.
+
+===Chinese===
+
+她那闪亮而多情的眼睛把我从头到脚打量了一遍。踩着一块又一块石头，我蹦过一条小溪，一条腿在汩汨的水里直浸到大腿。这简直是基列的乳香，因为我浑身正热得像着了火，两肺喘得像风箱。
+我在草垛背阴的一侧坐下歇口气。榛树的荫翳下，在那片绿坡的边上，兔子们正吃草嬉戏。我开始盘算。假定我当真按时赶到了新场子：那时的我该是何等狼狈。然后是莫纳里太太——还有范妮：我的思绪慌忙掠过去。再然后呢？班主一付我钱，我就得*立刻*独自悄悄躲开人们的视线；这是铁定的。我得告诉他，亚当在等我。再然后呢？唔，在哪个棚子里或哪个草垛下歇上几个钟头，然后不管怎样我得摸清道路，径直赶往旺德斯洛（Wanderslore）。那晚该是满月。那会是个安慰。那片夜色我是认得的。一旦平安抵达，口袋里有了钱，我便能问心无愧地请安农先生替我寻一处住所，兴许离他自己的不远。一个可笑的处境。可我们将是最好的朋友；如今那一切——那一切胡闹都已经过去了。一声长叹，仿佛从脏腑深处抽起，升上来，又落下去。爱这件事多么奇怪：人只能坠入，却不能跃入。再然后呢？唔，鲍沃特太太（Mrs. Bowater）快回来了，说不定沃尔特爵士（Sir Walter）已经摆平了哈里斯一家。万一没有呢。唔，就算最不济，就算一礼拜十先令、甚至十五先令，我那十三镑也够撑上好几个月好几个月。……就算*四*个月吧。
+我「四」字刚出口，几步开外一扇门闩咔嗒扣上，一阵迟缓的脚步声传来。算我走运，我循着的小径恰从草垛的另一侧绕过。我把自己紧紧拢进干草底下，向外窥探。一个瘦高个男人，戴低低的尖顶帽，打着皮绑腿，谨慎地大步走来。他的脸又长又瘦又严峻。目光凝定直视，仿佛一具人形自动机在潜行。一管黑黢黢的枪筒从他腋下斜垂下来。我缩得更紧。脚步声过去了；远去了；晚风飕飕生寒。片刻之后，一声震裂的枪响从林子传到林子，仿佛敲在我自己的胸骨上。此地不可久留。
+
+===Original===
+
+With one scared glance at the huddling wood, I took to my heels, nor paused until the path through the spinney became so rutted that I was compelled to pick my way.
+A cold gloom had closed in on my mind. I cursed clod-hopping shoes and bundle; envied the dead rabbit that had danced its airy dance and was done. As likely as not, I had already lost my way. And I plodded on along the stony paths, pausing only to quench my thirst with the rough juice of the blackberries that straggled at the wayside. I wonder if the “Knight of Furious Fancies” was as volatile!
+But yet another shock was awaiting me. The footpath dipped, there came a hedge and another stile, and I scuffled down the bank into the very lane which I had left more than an hour ago. I knew that white house on the hill; had seen it with Adam under the moon. It stood not much more than a mile from the lodge gates. My shortcut had been a detour; and now the sun was down.
+I drew back and examined my scribble of map. There was no help for it. Henceforward I must keep to the road. My thick shoes beat up the dust, one of my heels had blistered, my bundle grew heavier with every step. But fear had left me. Some other master cracked his whip at me as I shambled on, as doggedly and devil-may-care as a tramp.
+I was stooping in the wayside ditch in one more attempt to ease my foot, when once again I heard hoofs approaching. With head pushed between the dusty tussocks, I stared along the flat, white road. A small and seemingly empty cart was bowling along in the dust. As it drew near, my ears began to sing, my heart stood still. I knew that battered cart, that rough-haired, thick-legged pony. Suddenly I craned up in horror, for it seemed that the face peering low over the splashboard in my direction was that of a death’s-head, grinning at me out of its gloom. Then with a cry of joy I was up and out into the road. “Hi, hi!” I screamed up at him.
+It was Mr. Anon. The pony was reined back on to its haunches; the cart stood still. And my stranger and I were incredulously gazing at one another as if across eternity, as if all the world beside were a dream that asked no awakening.
+Half dragged and half lifted into the cart, by what signs I could, for speech was impossible, I bade him turn back. It unmanned me to see the quiet and love in his face.
+
+===Chinese===
+
+我朝那黑压压挤作一团的树林惊惶地望了一眼，撒腿便跑，一口气奔到杂树林中的小径车辙纵横、不得不择路而行的地方才停下。
+一团冰冷的阴翳笼上了我的心头。我咒骂这双笨重的鞋和这个包襁；艳羡那只死去的兔子——它跳完那轻盈的一舞，便万事皆休。十有八九，我早已迷了路。而我仍在石径上踽踽而行，只在路旁蔓生的黑莓丛前驻足，用那粗涩的浆汁解渴。不知那位「狂想骑士」可也曾这样反复无常！
+可还有一重惊骇在等着我。小径下伏，现出一道树篱又一座跨梯，我趔趄着溜下土坡，竟落在了一条小路上——正是一个多钟头前我离开的那条。山上那所白房子我认得；曾同亚当在月下见过它。它离庄园大门不过一英里出头。我的捷径绕成了远路；而此刻太阳已经落山。
+我退后一步，摊开我那涂鸦般的地图。别无他法了。从今往后我只得沿大路走。厚鞋底踏起尘土，一只脚后跟磨出了水泡，包襁每一步都在变沉。可恐惧已离我而去。当我踉跄前行，像流浪汉那样倔强而满不在乎时，又有另一位主人在我头顶甩响了鞭子。
+我正弯腰伏在路旁的沟里，再一次想把脚松快松快，忽又听得蹄声临近。我把脑袋挤进尘封的草丛之间，顺着平坦的白色大路望去。一辆小小的、望过去空无一人的马车，正碾着尘土轻快驶来。它驶近时，我耳中嗡嗡作响，心脏停了半拍。那辆破车、那匹粗毛短腿的矮马，我都认得。骤然间我恐惧地直起身子——那张从挡泥板上低低探向我这边的脸，竟像一颗骷髅头，从幽暗里对我狞笑。随即我一声欢呼，跳起来冲上大路。「嘿，嘿！」我朝他尖声喊。
+是安农先生。矮马被勒得后退坐了臀；车停住了。我的陌生人和我面面相觑，彼此不敢相信，仿佛隔着永恒，仿佛此外的整个世界都是一场无须醒来的梦。
+我被半拖半抱进车里，话是说不出的，只尽力用手势求他掉头。看见他脸上那般宁静与爱意，我险些支撑不住。
+
+===Original===
+
+Without a word he wheeled the rearing pony round under the elm-boughs, and for many minutes we swung on together at an ungainly gallop, swaying from this side to that, the astonishment of every wayfarer we met or overtook on our way. At length he turned into a grass-track under a rusting hedge festooned with woodbine and feathery travellers’ joy; and we smiled at one another as if in all history there had never been anything quite so strange as this.
+“You are ill,” he said. “Oh, my dear, what have they done to you?”
+I denied it emphatically, wiping my cheeks and forehead with the hem of my skirt﻿—for my handkerchief was stuffed into my shoe. “Look at me!” I smiled up at him, confident and happy. Was my face lying about me? Oh, I knew what a dreadful object I must be, but then, “I’ve been tramping for hours and hours in the dust; and why!﻿—haven’t you come to meet me; to give me a *lift*?”
+What foolish speeches makes a happy heart. Indeed Mr. Anon *had* come to meet me, but not exactly there and then. He fetched out of his pocket the minute note that had summoned him. Here it is, still faintly scented:﻿—
+
+> “Mrs. Monnerie sends her compliments, and would Miss M.’s friend very kindly call at Monk’s House, Croomham, at three o’clock on Friday afternoon. Mrs. Monnerie is anxious about Miss M.’s health.”
+
+===Chinese===
+
+他一言不发，将人立起来的矮马在榆树枝下兜了个圈，此后好几分钟，我们便这样笨拙地疾驰同去，车身这边那边地摇，惊呆了沿途遇见的和我们赶上的每一个行路人。末了，他拐上一条草径，径边一道锈色的树篱，垂挂着忍冬和羽毛般的铁线莲；我们相视而笑，仿佛古往今来，天下再没有比这更奇的事。
+「你病了，」他说。「哦，亲爱的，他们把你怎么样了？」
+我断然否认，用裙裾抹着脸和额头——手绢塞在鞋里呢。「瞧瞧我！」我仰头朝他笑，又自信又快活。我的脸替我撒谎了吗？哦，我自知此刻必是一副可怕的样子，可是，「我在尘土里走了好几个钟头好几个钟头；再说！——您这不就是来接我了嘛；捎我*一程*？」
+一颗快活的心，说出的尽是傻话。安农先生*确实*是来接我的，只是不早不晚，不偏不倚。他从口袋里掏出那张召他前来的小小便笺。它还在这里，至今留着淡淡的香气：——
+
+> 「莫纳里太太谨致问候，可否请M小姐的朋友于星期五下午三点惠临克鲁姆汉蒙克斯宅（Monk's House, Croomham）一叙。莫纳里太太对M小姐的健康深为挂念。」
+
+===Original===
+
+Oh, Fanny, Fanny! Precisely how far she had taken Mrs. Monnerie’s name in vain in this letter I have never inquired. And now, I suppose, Mrs. Percy Maudlen would not trouble to tell me. But I can vow that in spite of the grime on my face the happiest smile shone through as I stuffed it into my bodice. So this was all that her harrowing “husband” had come to﻿—a summoning of friend to friend. If every little malicious plot ended like this, what a paradise the world would be. All tiredness passed away, though perhaps it continued to effervesce in my head a little. It seemed that I had been climbing on and on; and now suddenly the mist had vanished, and mountain and snow lay spread out around me in eternal peace and solitude. If Susan Monnerie’s was my first stranger’s kiss, Mr. Anon’s were my quietest tears.
+His crazy cart seemed more magical than all the carpets of Arabia. I poured out my story﻿—though not quite to its dregs. “This very afternoon,” I told him, “I was writing to you﻿—in my mind. And you see, you have come.” The shaggy pony tugged at the coarse grass. I could hear the trickling sands in the great hour glass, and chattered on in vain hope to hold them back.
+“You are not listening, only watching,” I blamed him.
+His lips moved; he glanced away. Yet I had already foreseen the conflict awaiting me. And all his arguments and entreaties that I should throw over the showman, and drive straight on with him into the gathering evening towards Wanderslore, were in vain.
+“Look,” he said, as if for straw to break the camel’s back, and drew out by its ribbon my Bowater latchkey.
+“No,” said I, “not even that. I sleep out tonight.” And surely, surely I kept repeating, he must understand. How could I possibly be at rest with a broken promise? What cared I now for what was past and gone? Think what a joy, what sheer fun it would be to face Mrs. Monnerie for the last time, and she unaware of it! Nothing, nothing could amuse her more when she hears of it. He should come and see; hear the crowd yell. He mustn’t be so solemn about things. “Do try and see the humour of it,” I besought him.
+But the money﻿—that little incentive﻿—I kept to myself.
+He stared heavily into the silvery copse that bordered the track. Motionless in their bright, withering leaves, its trees hung down their tasselled branches beneath the darkening sky.
+
+===Chinese===
+
+哦，范妮，范妮！这封信里，她究竟冒用莫纳里太太的名义到了什么地步，我从未深究。如今想来，珀西·莫德伦太太（Mrs. Percy Maudlen）大约也懒得告诉我了。可我能起誓，我把它塞进胸衣时，尽管满面尘灰，脸上却透出最幸福的笑。原来她那桩斯心裂肺的「丈夫」之事，到头来不过如此——请一位朋友去见另一位朋友。倘若每一桩小小的恶意算计都这样收场，人间岂不是天堂。一切疲惫都消散了，虽说它兴许还在我脑子里微微冒着泡。仿佛我一直在往上攀登；此刻云雾骤然散尽，山峦与积雪在我四周铺展，一片永恒的宁静与孤寂。如果说苏珊·莫纳里的吻是我头一个陌生人的吻，安农先生的则是我最安静的泪。
+他这辆破车，比阿拉伯所有的飞毯还神奇。我把我的经历倾倒出来——只是没倒到底。「就在今天下午，」我告诉他，「我还给你写信来着——在心里写。您瞧，您这不是来了。」粗毛的矮马扯着嚼子啃粗草。我听得见大沙漏里沙子簌簌流泻，便喋喋不休地说下去，妄想拦住它们。
+「您没有在听，您只顾看我，」我嗔他。
+他的嘴唇动了动；把目光移开了。然而等待我的那场交锋，我早已料到。他再三劝我恳我，要我把那班主丢开，同他径直驶入渐浓的暮色、直奔旺德斯洛——一切都是徒劳。
+「看，」他说，仿佛要给骆驼压上最后一根稻草，说着拽着丝带抽出了我的鲍沃特家门钥匙。
+「不，」我说，「连这个也不行。我今晚睡在外头。」千真万确，我一遍遍对自己说，他一定懂的。一个背弃的承诺，叫我如何安枕？过去的事，如今与我何干？想想吧，最后一回直面莫纳里太太，而她蒙在鼓里——这将是何等的乐事，何等纯粹的趣剧！待她日后再听说，再没有什么、没有什么能比这更逗她一乐的了。他该来亲眼看看；听听人群的呐喊。他不该把事情看得这么郑重其事。「千万试着看看其中好玩的地方，」我恳求他。
+可钱——那一点小小的动力——我留在了自己心里。
+他沉甸甸地凝望着草径旁银灰色的杂树林。天色渐暗，林中的树木静止不动，亮黄的枯叶间，穗状的枝条低垂着。
+
+===Original===
+
+Then, much against his will, he turned his pony towards the high road. The wheel gridded on a stone, he raised his whip.
+“Hst!” I whispered, clutching at the arm that held the rein. Crouching low, we watched the great Monnerie carriage, with its stiff-necked, blinkered, stepping greys and gleaming lamps sweep by.
+“There,” I laughed up at him, lifting myself, one hand upon his knee, “there but for the Grace of God goes Miss M.”
+The queer creature frowned into my smiling face and flicked the pony with his whip. “And here,” he muttered moodily, “who knows but by the Grace of God go I?”
+---
+Anxiety gone now, and responsibility but a light thing, my tongue rattled on quite as noisily as the cart. Kent’s rich cornfields were around us, their stubble a pale washed-out gold in the last light of evening. Here and there on the hills a row or two of ungarnered stooks stood solemnly carved out against the sky. Most of the hop-gardens, too, had been dismantled, though a few we passed, with their slow-twirling dusky vistas and labyrinths, were still wreathed with bines. Their scent drifted headily on the stillness. And as with eyes peeping over the edge of the cart I watched these beloved, homelike hills and fields and orchards glide by, I shrilled joyfully at my companion every thought and fancy that came into my head, many of them, no doubt, recent deposits from the library at No. 2.
+I told him, I remember, how tired I was of the pernicketiness of my life; and amused him with a description of my Tank. “You would hardly believe it, but I have never once heard the least faint whisper of water in it, and if I had been a nice, simple savage, I dare say I should have prayed to it. Instead of which, when one night I saw a star over the housetop I merely shrugged my shoulders. My mind was so rancid I hated it. I was so shut in; that’s what it was.”
+He stroked the little, thick-coated horse with the lash of his whip, and smiled round at me.
+On I went. Shouldn’t life be a High Road, didn’t he think; surely not a hot, silly zigzag of shortcuts leading back to the place you started from, and you too old or stupid, perhaps, to begin again? Didn’t he hunger, too, to see the *great* things of the world, the ruins of Babylon, the Wall of China, the Himalayas, and the Pyramids﻿—at night﻿—black; and sand?
+“My ghost!”
+
+===Chinese===
+
+于是，尽管百般不愿，他还是把矮马转向了大路。车轮碾过一块石头，他扬起了鞭子。
+「嘘！」我悄声说，一把攥住他执缰的臂膀。我们低低伏下身，望着莫纳里家气派的大马车隆隆驶过——几匹灰马昂着僵直的脖颈，戴着遮眼罩，踏着盛装的步子，车灯晶亮。
+「瞧，」我一只手撑着他的膝盖，直起身子朝他笑，「若非上帝恩典，坐在那车里的就是M小姐（Miss M.）了。」
+这古怪的家伙对我笑吟吟的脸皱起眉头，扬鞭策马。「而坐在这儿的我，」他闷闷地咕哝，「谁知不也是承了上帝的恩典？」
+---
+焦虑既去，责任又不过一桩轻事，我的舌头便像破车一样咯咯作响，响个不停。肯特丰饶的麦田环绕着我们，麦茬在暮色最后的光里泛着水洗过的淡金。山上四处，一两行未收的麦束庄重地镂刻在天幕上。啤酒花圃也大半已采收一空，可我们经过的少数几座，那缓缓盘旋的幽暗景深与迷宫，藤蔓犹自缠萦。它们的香气在静谧中熏人欲醉。我眼睛从车沿上探出去，望着这些亲爱的、家园般的丘野、田帲与果园一一滑过，把脑海里闪过的每一个念头和遐想，尖声欢快地嚷给我的旅伴——其中不少，想必是二号宅书房里新近的存项。
+我记得我告诉他，我对这鸡零狗碎的生活厌倦透了；还把我的「水槽」描述给他逗乐。「您简直不会相信，我在里面从未听见过一丝一毫水的低语；我要是个心地单纯的野蛮人，说不得早对它祷告了。可实际呢，有天夜里我望见屋顶上一颗星，只耸了耸肩。我的心智酸腐透了，我自己都嫌它。我被关得太死了；症结就在这儿。」
+他用鞭梢抚了抚那匹粗毛的小马，回头朝我微笑。
+我还说个不停。人生就该是一条通衢大道，他想是不是；总不该是一条火急火燎、傻里傻气的之字捷径，绕来绕去又绕回起点，而人呢，兴许已经太老、太笨，无力重新上路了吧？他难道不也渴望看看世上的*伟大*事物——巴比伦的废墟，中国的长城，喜马拉雅，还有金字塔——在夜里——黑黢黢的；还有沙？
+「我的幽灵！」
+
+===Original===
+
+said I, had he ever thought of the enormous solitudes of the Sahara, or those remote places where gigantic images stare blindly through the centuries at the stars﻿—their builders just a pinch of dust? Some day, I promised him out of the abandonment of my heart, we would sail away, he and I, to his Pygmy Land. Surf and snow and singing sand-dunes, and fruits on the trees and birds in the air: we would live﻿—“Oh, happy as all this!” (and I swept my hands across hill and dale), “ever, ever afterwards. As they do, Mr. Anon, in those absurd, incredible fairytales, you know.”
+He smiled again, cast a look into the distance, touched my hand.
+Perhaps he was wishing the while that that piercing, pining voice of mine would keep silence, so that my presence might not disturb his own brooding thoughts. I could only guess at pleasing him. Yet I felt, still feel, that he was glad of my company and never for a moment sorry we had met.
+
+===Chinese===
+
+我说；他可曾想过撒哈拉那浩瀚的岑寂，想过那些辽远的地方——巨大的石像越过漫长的世纪，茫然凝望着群星，而它们的建造者，不过一撮尘土？总有一天，我出自内心的放浪向他许诺，我们要扬帆远航，他和我，去他的俾格米人国度。浪花与白雪与歌唱的沙丘，树上结着果子，空中飞着禽鸟：我们要生活——「哦，就像眼前这一切这样快活！」（我张开双臂扫过山峦与溪谷），「从此以后，永远永远。就像那些荒唐的、难以置信的童话里那样，您知道的，安农先生。」
+他又一笑，朝远处投去一瞥，碰了碰我的手。
+也许他那一刻正盼着我这尖利而凄切的嗓音安歇下来，好让我的在场不去搅扰他自己沉思的默想。我只能揣摩着取悦他。然而我感觉到——至今仍感觉到——有我做伴他是欢喜的，对我们的相遇，他一刻也不曾后悔。
+
+### LI / 五十一
+===Original===
+
+But our brief hour was drawing to an end. We were now passing little groups of country people and children in the quiet evening. We ourselves talked no more. The old pony plodded up yet another hill; we went clattering down its deep descent; and there, in the green bowl of a meadow sloping down from its woody fringes above, lay scattered the bellying booths, the gaudy wagons and cages of the circus. All but hidden in the trees above them, a crooked, tarnished weathercock glinted in the sunset afterglow. Lights twinkled against the dying daylight. The bright-painted merry-go-round with its staring, motionless, galloping horses was bathed in the shine of its flares, a thin plume of steam softly ascending from its brass-rimmed funnel.
+A knot of country boys, gabbling at one another like starlings, shrilled a cheer as we came rattling over a stone bridge beneath which a stream shallowly washed its bank of osiers. I laughed at them, waved my hand. At this they yelled, danced in the road, threw dust into the air. Not, perhaps, a very friendly return; but how happy I was, all anxiety and responsibility gone now.
+The faint, rank smell of the wild beasts mingling with the evening air, was instilling its intoxication in my brain. I longed for darkness, the din and glare; longed for my tent and the gaping faces, for the smoky wind to fan my cheek as I bobbed cantering round the ring. It must have been a ridiculously childish face that ever and again scrutinized my companion’s. Nothing for me in *that* looking-glass! How slow a face his was; he was refusing to look at me. It dismayed and fretted me to find him so sombre and dour.
+His glance shifted to and fro under a frown that expressed a restless anxiety. His silence seemed to reproach me. Oh, well, when the day was over, and Mademoiselle’s finery packed up in its bundle again, and the paint washed off, and the last echo of applause from the crowded benches had died away, and my pay was safe in my pocket, then he would know that the stake I had played for had been my freedom, my very self. Then surely his heart would lighten, and he would praise me, and we could go in peace. Would he not realize, too, that even my small body had its value, and was admired in a dismal world that cared not a jot for the spirit that inhabited it?
+The showman stood by the tent, a gaudy silk scarf knotted round his neck.
+
+===Chinese===
+
+可我们这短短的时辰将近尾声了。静谧的暮色里，我们已驶过三三两两的乡人和孩童。我们自己也没再说话。老矮马又啃上一道坡；再一路咯噠咯噠冲下深深的坡底；便见那里，一片草场如绿碗，从上缘的林木间斜斜倾下，散落着鼓蓬蓬的棚帐、花花绿绿的马戏团大车和兽笼。几乎全藏进棚帐上方的树里，一只歪扭褪色的风信鸡，在落日余晖里闪着微光。灯光在渐熄的天色里眨眼。漆色鲜亮的旋转木马，那群瞪眼扬蹄却纹丝不动的木马，浸在火炬的光里，黄铜包边的烟囱口裊裊升起一缕淡淡的蒸汽。
+一伙村童像椋鸟般叽叽喳喳，见我们咯咯碾过一座石桥——桥下溪水浅浅地洗刷着柳条岸——尖着嗓子欢呼起来。我朝他们笑，挥手。他们便叫喊起来，在路上蹦跳，把尘土扬上半空。这回报，或许算不得友善；可我多么快活，一切忧惧与责任此刻全都卸下了。
+野兽淡淡的腥臊混进晚气里，正把它的醉意一滴滴注进我的脑子。我渴盼黑暗，渴盼喧声与火光；渴盼我的帐篷和那一双双张大的嘴脸，渴盼我绕场小跑、颠颠跃动时，带烟的风扑上我的面颊。那张一遍遍端详我同伴的脸，想必稚气得可笑。*那面*镜子里没有我的影子！他的脸多么迟缓；他不肯看我。见他这样阴沉执拗，我又慌又恼。
+他眉头紧蹙，眼底焦灼不安，目光来回游移。他的沉默像在责备我。唉，罢了——等这一天结束，等小姐儿的行头重新打好包袱、油彩洗净、满座掌声的最后一缕回响散尽、工钱稳稳落进我口袋，那时他就会明白：我孤注一掷赢的，是我的自由，是我的本真自身。那时他的心必定一宽，会夸我，我们便可以安然同行。他岂不也将承认：就连我这小小的身体也有它的价值，也在这凄凉世间受人赞叹——虽然这世间对寓居其中的性灵，毫厘也不挂心？
+班主立在帐篷旁，脖子上系一条花哨的绸巾。
+
+===Original===
+
+My lean-breasted gipsy woman spangled there beside him, with her black hair looped round her narrow bony head, and her loose, dusty, puckered boots showing beneath her skirts. There was a clear lustre in the lamp-starred air; and the spectacle of man and woman, of resting wheel and cropping horse, meadow and hill, poured a livelong blessing into my heart. Even the cowed, enfeebled lion with the mange of age and captivity in his skin, seemed to drowse content, and the satin-skinned leopards﻿—almost within pat of paw of the flaxen-haired girl in the white stockings who leaned idly against the wheel﻿—paced their den as if in pride. It was the same old story: my heart could not contain it all. Yet to whom tell its secrets?
+A roomier tent had been prepared for me. We were ushered into it by the showman with a mock obeisance that swelled the veins on his forehead almost to bursting. The gipsy’s birdlike eyes pierced and darted from one to the other of us, her skinny hand concealing her mouth. I felt as light as a feather, and thankful that my mud-caked shoes and petticoats were hardly discernible as none too elegantly I scrambled down from the cart.
+The showman watched me with that sly, covetous grin about his mouth that I knew so well, though the stare with which he had greeted Mr. Anon had been more insolent than friendly. I had cut the time rather close, he told me, but better late than never! As for that long-nosed rat with the cage, he hadn’t been much smitten with the looks of him; and he was not the man to ask questions of a lady, not he. Here I was, and he hoped I had come for good. A rough life but a merry. Up with the lark until down under the daisies; and every man jack of them ready to kiss the ground I walked on. And the Fat Woman﻿—just pining good money away she was, with longing to mother the little stranger!
+I nodded my head at him with a smile as worldly-wise as I could make it. “It’s the last taste that counts, Mr. Showman,” I said politely. “Everyone has been exceedingly kind to me; and my love, please, to the Fat Woman. This is my friend, Mr. Anon. He has come to take care of me. We shall go back﻿—go on together.”
+The showman broke into a laugh, but his face hardened again, as, grinding one jaw slowly on the other, he turned to Mr. Anon. Maybe “the young gentleman” was anxious to enjoy a taste of the life on his own account, he asked me.
+
+===Chinese===
+
+我那瘦胸脯的吉卜赛女人，缀着亮片立在他身旁，黑发一圈圈盘在窄窄的骨头架上，裙下露出宽松、蒙尘、打褶的靴子。灯如繁星的空气里一片清亮的光泽；这男人与女人、歇着的车轮与啃草的马、草场与山丘的一幅图景，把一整天的祝福灌进我心里。就连那头圈得衰老羸弱、皮毛带着岁数与囚禁的疥癣的狮子，也像睡得餍足；缎子皮的豹——几乎在亚麻色头发、白袜子姑娘伸爪可及的范围内，她就懒懒倚着车轮——踱着兽笼，仿佛满含骄傲。还是那句老话：我的心装不下这一切。可是这满心的秘密，向谁去说？
+为我备下了一顶宽敞些的帐篷。班主打着滑稽的躬把我们让进去，那躬躬得他额上的青筋几乎爆裂。吉卜赛女人鸟一样的眼睛在我们俩身上刺来刺去，瘦手掩着嘴。我轻得像根羽毛，暗自庆幸满腿泥的鞋子和衬裙没大惹眼——我从车上爬下来时，姿势实在算不得雅观。
+班主望着我，嘴角挂着那副我熟透了的狡黢贪馋的笑——尽管他迎接安农先生的瞪视，无礼多过友善。我把时间拑得真紧，他说，可迟来总比不来强！至于那只带笼子的长鼻子耗子，他没怎么瞧上那副长相；他也从来不是向女士盘问底细的人，他才不是呢。人到了，他盼着我这一来就不走了。粗是粗了点，可快活。云雀一起床，快活到雏菊下长眠；那帮家伙，个个肯亲我走过的地皮。还有胖女人——想认这小客人做闺女，想得正把白花花的钱往亏里赔呢！
+我朝他点头，脸上尽量堆出老于世故的笑。“最后尝的那一口才算数，班主先生，”我客气地说。“大家待我一直好极了；请替我问候胖女人，致上我的爱。这位是我的朋友，安农先生。他是来照应我的。我们这就回去——一同上路。”
+班主哈哈一笑，随即又板起脸，一边让两片下巴骨慢慢互磨，一边转向安农先生。他问我：“这位少爷”莫非也想亲自尝尝这份日子的滋味？
+
+===Original===
+
+Could he ride? A bit of steeplechasing? There was plenty of horseflesh﻿—a double turn: Beauty and the Beast, now? Or perhaps another Spotted Boy? Love or money; just name the figure. Treat him fair and square, and he wouldn’t refuse a genuine offer; though, naturally, every inch made a difference, and a foot twelve times as much. And looks were looks.
+There was little enough to enjoy in the sound of all this. Apparently the mere sight of Mr. Anon had soured the showman. Many of his words were Greek to me, and to judge from the woman’s yelps of laughter their meaning was none of the daintiest. I shrugged my shoulders, smiled, spread out my hands, and with a word or two fenced him off, pretending to be flattered. He looked at the woman as if to say, There’s manners for you! She made a sudden, ferocious grimace. We were a singular four in the tent.
+But it would be false to profess that I hadn’t a sneaking admiration for the man; and I kept glancing uneasily at the “young gentleman” who was so blackly ignoring his advances. To say the least of it, it was a little unintelligent of Mr. Anon not to take things as they came, if only for my sake.
+“But you must please try and help me a little,” I pleaded, when the showman and the gipsy had left us to ourselves for a moment. “It’s only his fun. He’s really not a bad sort of man underneath. You can’t say there’s a Spirit of Evil in that great hulking creature, now can you? I am not the least bit afraid of him.”
+He glanced at me without turning his head. Involuntarily I sighed. Things never were so easy as one supposed or hoped they would be.
+Already my fingers were busy at the knots of my bundle, and for a while, simply because what Mr. Anon was saying was so monstrous and incredible, I continued to fumble at them without attempting to answer him. He was forbidding me to keep my word; forbidding me to show myself; just ordering me to come away. No, no; he must be crazy; I had never understood him. There must be some old worm in his mind. He was telling me in so many words that to lie a prey to the mob’s curiosity had been a disgrace﻿—soiling me forever.
+---
+The cruel stupidity of it! With head bent low and burning cheek I heard his harsh voice knell on and on﻿—not persuading or conciliating, or pleading with me﻿—I could have forgiven him that easily enough; but flatly commanding me to listen and obey.
+
+===Chinese===
+
+他会骑马吗？懂点越野障碍赛？马匹有的是——来个双档如何：美女与野兽，来不来？或者再来个“花斑男孩”？为情为钱都行；只管开个价。只要价钱公道、货真价实，正经买卖他不会回绝；虽说嘛，自然，身高每差一寸，价就差一截，差一英尺就差十二截。长相归长相。
+这一片言语，几乎没什么可享受的。显然，光是见了安农先生，班主就酸了。他的许多话于我如希腊语；而从那女人尖声尖气的哄笑判断，意思也决不高雅。我耸耸肩，笑着摊开双手，用一两句应酬把他挡开，还装出受宠若惊的样子。他望向那女人，仿佛在说：瞧这派头！她猛地做了个凶巴巴的鬼脸。帐篷里的我们四个，好生古怪。
+但若说我心里没有一份偷偷的叹服，那是假话；我不安地一次次瞤向那位对班主的示好黑着脸全不理会的“少爷”。往轻里说，安农先生不肯随遇而安——哪怕只为我着想——也实在有点不聪明。
+“可你千万想法儿帮我一把，”趁班主和吉卜赛女人暂时走开，我夬求道。“他不过闹着玩。皮底下实在不算坏人。你总不能说那么大一座金刚肚里住着恶灵吧，能吗？我一点不怕他。”
+他头也不回，只眼风一扫。我不由叹了口气。事情从来不像人以为或指望的那样容易。
+我的手指已在解包袱上的结；有一阵子，只因为安农先生的话太荒唐、太不可思议，我竟一味摩挲着绳结，没有试图作答。他不许我守信；不许我露面；干脆命令我跟他走。不，不；他准是疯了；我从没懂过他。他心里一定盘着条什么老蛆。他是在明明白白告诉我：做众人好奇心的猎物，是一桩耻辱——把我永远玷污了。
+---
+这愚蠢何其残忍！我低着头、脸颊滚烫，听他粗厉的嗓音如丧钟般一声连一声——不是劝说，不是安抚，不是恳求——若肯恳求，我原可以轻易饶他；而是直截了当地命我听着、服从。
+
+===Original===
+
+“For mercy’s sake,” I broke in hurriedly at last, “that’s enough of that. If just sitting here and talking to one’s fellow-creatures has smeared me over, as you say it has, why, I must wait till Jordan to be clean. You should have seen that great wallowing sow this evening. *She* wasn’t ashamed of herself. Can’t you understand that I simply had to get free? You’d see it was for your sake, too, perhaps, if you had had the patience to listen. But there; never mind. I understand. You can’t endure my company any longer. That’s what it means. Well, then, if that is so, there’s no help for it. You must just go. And I must be alone again.”
+But no: there was a difference, he stubbornly maintained. What was done, was done. He was not speaking of the past. I knew nothing about the world. It was my very innocence that had kept me safe; “and﻿—well, the courage.” My innocence! and the “courage” thrown in! But couldn’t I, wouldn’t I *see*? he argued. The need was over now; he was with me; there was nothing to be afraid of; he would protect me. “Surely﻿—oh, you know in your heart you couldn’t have enjoyed all that!”
+“Oh,” said I poisonously, “so you don’t think that to cheat the blackguard, as you call him, at the last moment﻿—and please don’t suppose I have forgotten what you have called other friends of mine﻿—you don’t think that to break every promise I have made wouldn’t be wallowing worse than﻿—Oh, thank you for the *wallowing*, I shall remember that.”
+“But, my dear, my dear,” he began, “I never﻿—”
+“I say I am *not* your dear,” I broke in furiously. “One moment you dictate to me as if I were a child, and the next﻿—As if I hadn’t been used to that pretence, that wheedling all my life long. As if I had ever been treated like an ordinary human being﻿—coddled up, smuggled about, whispered at! Why, a scullery maid’s is Paradise compared with the life *I’ve* led. And as for the vile mob and the rest of it, I tell you I’ve enjoyed every minute of them. I *make* them clap their great ugly hands: I *make* them ashamed of themselves; they can’t help themselves; they just﻿—And I’ve comforted some of them too. What’s more, I tell you I love them. They are my own people; and I’d die for them if they would only forget what’s between us and﻿—and share it all. You be careful; maybe I shall stay here for good. *They* don’t wince at my company; *they* don’t come creeping and crawling.
+
+===Chinese===
+
+“行行好，”我终于急忙插进去，“这话够了。倘若照你说，光坐在这儿同同类说说话就把我抹脏了，那我只好等约旦河再洗干净了。你该看看今晚那头打滚的大母猪。*她*可没为自己害臊。你就不明白吗，我是非自由不可的？你若有耐性听完，或许还会看出，这也是为了你。算了，不说了。我懂了。你再也受不住同我作伴了。就是这么回事。好吧，既然如此，没法子。你只管走。我只好再一个人。”
+可不：有分别，他固执地坚持。做过的事，做了便是。他说的不是过去。我对世界一无所知。保我平安的，恰是我的天真；“还有——唔，还有胆量。”我的天真！还饶上一份“胆量”！可我就不能、就不肯*看清*吗？他争辩。如今 necessity 已经过了；有他在；没什么可怕的；他会护着我。“难道——哦，你心里明知，那一切你不可能真享受！”
+“哦，”我刻毒地说，“照你说，最后一刻甩了你所谓的那个无赖——请别以为我忘了你管我另一些朋友叫过什么——照你说，把我许下的承诺尽数毁掉，就不会比——比打滚更不堪？哦，多谢你这声*打滚*，我会记住的。”
+“可是，亲爱的，亲爱的，”他开口，“我从没有——”
+“我说了我*不是*你的亲爱的，”我勃然大怒地打断。“你一忽儿对我发号施令，当我是个孩子，一忽儿又——好像我这一辈子还没受够那套假装、那套哄诱似的。好像谁把我当过寻常人待过——娇裹着、私运着、私语着！哼，比起*我*过的日子，洗碗女佣的日子就是乐园。至于那群可鄙的乌合之众什么的，我告诉你，他们那每一分钟我都受用了。是我*叫*他们拍响那些丑大手：是我*叫*他们自惭形秽；他们自己管不住自己；他们就——我还安慰过他们中的一些呢。再说一层，我告诉你：我爱他们。他们是我自己的人；只要他们肯忘掉横在我们之间的东西，肯——肯同我分享一切，我肯为他们死。你小心点；说不定我就此不走了。*他们*不嫌同我作伴；*他们*不来偷偷摸摸、爬爬跪跪。
+
+===Original===
+
+Why! aren’t we all on show? Who set the world spinning? I tell you I hate that﻿—that hypocrisy. What does it amount to, pray, but that you’d like the pretty, simpering doll all to yourself?”
+A hooting screech broke the quiet that followed. The merry-go-round had set to its evening’s labours. Faster and faster jangled the pipes and chiming:﻿—
+
+> “I dreampt that I dwe‑elt in mar‑ar‑ble halls,
+
+With vassals and serfs by my si‑i‑ide.﻿ ﻿…”
+
+===Chinese===
+
+哼！我们不都在被观看吗？是谁叫这世界团团转的？我告诉你，我恨那种——那种伪善。说破了天，不就是你想把那假笑的漂亮娃娃独占吗？”
+一声呜呜的锐响划破随后的寂静。旋转木马开始了它晚间的劳作。笛管与钟铃越敲越急：——
+
+> “我梦见呀我住在大——大理石殿堂，
+> 有仆从和农奴在我身——身旁。……”
+
+===Original===
+
+And at the sound, anger and pride died down in me. I lifted my face from the ground.
+“I’m sorry,” I muttered. “But you don’t know what I have gone through these last weeks. And even if I were a hundred times as ashamed of myself as you think I ought to be, I couldn’t﻿—I can’t go back. I have promised. It’s written down. Only once more﻿—this one night, and I swear it shall be the last.” My mouth crooked itself into a smile. “You shall pray for me on the hill,” I said, “then lead me off to a Nunnery yourself.”
+And still I could not whisper﻿—Money. The word stuck in my throat.
+He seemed not to have heard the miserable things I had been saying. Without a syllable of retaliation, he came a little nearer, and stood over me. We were all but in darkness now, though lights were beating on the canvas of our tent. It was quite, quite simple, he said. The showman was no fool. He couldn’t compel me to exhibit myself against my will. A contract was a contract, of course, but what if both parties to it agreed to break it? And supposing the showman refused to agree﻿—what then? There was a far better plan, if only I would listen. As soon as he had been made to realize that nothing on earth could persuade me to show myself again, he would accept any alternative: “I’ll take your place,” smiled Mr. Anon.
+Take my place!
+So this was the plan he had been brooding over on our journey. No wonder he had been absentminded. Cold with dread I gazed at him in the obscurity of the tent. A glimpse of Adam’s rabbit face as he had stood brazening out his fears of the showman on that first night of adventure had darted through my mind. And this man﻿—dwarfed, shrunken, emaciated.
+A terrifying compassion gushed up into my heart, breaking down barriers that I never knew were there. It was the instant in my life, I think, when I came nearest to being a mother.
+“S-sh,” I implored him. “You don’t understand. You can have no notion of what you are saying. I am a woman. They daren’t harm me. But you! They﻿—and besides,” the craftier argument floated into my mind, “besides, Mrs. Monnerie.﻿ ﻿…”
+But the sentence remained unfinished. The flap of the tent had lifted. The figure of the showman loomed up in the entry against the lights and the darkening sky. He was in excellent humour.
+
+===Chinese===
+
+这乐声一响，我心里的怒与骄便熄了。我从地上抬起脸。
+“对不起，”我喃喃道。“可你不知道这几星期我是怎么熬的。就算我照你认定的那样，比该羞的再多羞一百倍，我也不能——我不能回头。我答应过了。白纸黑字。只再来一回——就这一夜，我发誓是最后一夜。”我的嘴角扭出一个笑。“你且上山去为我祈祷，”我说，“然后亲自把我领进修道院去。”
+可我仍旧说不出那个字——钱。这个字卡在我喉咙里。
+我方才那些可怜话，他仿佛全没听见。他一个回驳的字也没有，只走近了些，立在我上方。此刻我们几乎全在暗里，只有灯光打在帐篷的帆布上。事情非常、非常简单，他说。班主不是傻子。他不能逼我违背意愿抛头露面。契约自然是契约，可倘若立约的两造都情愿作废呢？倘若班主不肯——那又如何？还有个好得多的法子，只要我肯听。一旦让他明白，天塌下来也别想再劝我露面，他便什么替代方案都肯接受：“我替你上场。”安农先生微笑道。
+替我上场！
+原来这一路上他闷头盘算的，是这个。难怪他魂不守舍。我满怀寒惧，在帐篷的幽暗里凝望他。我心里闪过亚当那副兔子脸——冒险头一夜，他站在那里强撐着遮掩对班主的害怕。而眼前这个人——萎缩、干瘪、形销骨立。
+一种骇人的怜惜涌上我心头，冲垮了我从不知存在的堤防。我想，那是我此生离做母亲最近的一刻。
+“嘘——”我恳求他。“你不懂。你根本想不到自己在说什么。我是个女人。他们不敢伤我。可你！他们——再说了，”一个更狡黢的理由浮进我脑海，“再说，还有莫纳里太太。……”
+话没说完。帐篷的门帘掀起了。班主的身影映着灯光与渐暗的天色，在门口耸起。他兴致极佳。
+
+===Original===
+
+He rattled the money in his pocket and breathed the smell of whisky into the tent, peering into it as if he were uncertain whether it was occupied or not.
+“That’s right, then,” he began huskily, “that’s as it should be. Ten minutes, your ladyship! And maybe the young gentleman would give a hand with the drum outside, while you get through with the titivating.”
+His shape was only vaguely discernible as he stood gently rocking there. It was Mr. Anon who answered him. For a little while the showman seemed to be too much astounded to reply. Then he lost control of himself. A torrent of imprecations spouted out of his mouth. He threatened to call in the police, the mob. He shook his brass-ringed whip in our faces. I had never seen a man of his kind really angry before. He looked like a beast, like the Apollyon straddling the path in my *Pilgrim’s Progress*. His roaring all but stunned me, swept over me, as if I were nothing﻿—a leaf in the wind. I think I could have listened to him all but in mere curiosity﻿—as to an equinoctial gale when one is safe in bed﻿—if he had not been so near, and the tent so small and gloomy, and if Mr. Anon had not been standing in silence within reach of his hands. But his fury spent itself at last. Slowly his head turned on his heavy shoulders. He seemed suddenly to have forgotten his rage and became coaxing and conciliatory. He had a sounding, calf-like voice, and it rose up and down. An eavesdropper outside the tent would have supposed he was on the verge of tears.
+He was sure the young lady had no intention of cheating him, of “doing the dirty.” Why he’d as lief send off there and then to the great house for the flunkey and the cage. What had I to complain of? Wasn’t it private enough? Should he make it a level bob-a-nob, and no thruppenies? There was nothing to be afraid of. “God bless you, sir, she wouldn’t cheat an honest man, not she.”
+People were swarming into the Fair from miles around, and real gentry in their carriages amongst them, like as had never been seen before. Did we want to ruin him? What should we think now, if we had paid down good money to come and see the neatest little piece of female shape as ever God Almighty smuggled out of heaven; and in we went, and stuck up there was a gent.
+
+===Chinese===
+
+他把口袋里的钱摇得哗啦响，一股威士忌的气味呼进帐篷，眼睛往里睃，仿佛拿不准里头有没有人。
+“这就对了，”他哑着嗓子开腔，“就该这样。十分钟，夫人！趁您拾掇的工夫，少爷兴许肯到外头搭把手敲敲鼓。”
+他站在那里轻轻摇晃，身形只约略可辨。答话的是安农先生。班主有一阵子惊得答不上来。随后他失了控。咒骂如洪流从他嘴里喷出。他威胁要去叫警察、叫人群。他攋着黄铜箍环的马鞭在我们脸前抖。我从没见过他这路人真正动怒。他像一头野兽，像我的《天路历程》里跨踞路中的亚玻伦。他的咆哮几乎把我震昏，从我头顶碾过，仿佛我什么也不是——风里一片叶。我想，倘若他不是站得这样近，帐篷不是这样小、这样阴，安农先生不是正默立在他一伸手就够得着的地方，我本可以几乎是纯然好奇地听他吼——像安安稳稳躺在床上听一场秋分风暴。可他的狂怒终于泄尽了。他的头在厚重的肩膀上缓缓转过来。他仿佛忽然忘了怒，变得又哄又劝。他有一副瓮响的、牛犊似的嗓音，忽高忽低。帐篷外偷听的人，准会当他就要哭了。
+他确信，小姐绝没有骗他的意思，绝没有“做脏事”的意思。瞧，他这就打发人去大宅把那听差和笼子取来。我还有什么可抱怨的？还不够清净吗？要不要改成宾主平起平坐，连三便士的零头也免了？没什么可怕的。“上帝保佑您，先生，她不会骗老实人，她不会的。”
+方圆多少英里的人正涌进集市，其中还有坐马车的真正的上等人，这样的场面从未见过。我们是要毁了他吗？换作是我们，採了白花花的好钱，来看全能的上帝偷运出天国的最纤巧的一段女儿身；进门一看，台上戳着的却是一位绅士——我们作何感想？
+
+===Original===
+
+﻿—“a nice-spoken, respectable gent,” he agreed, with a contemptuous heave of his massive shoulders, “but a gent no less, and him gowked up on the table, there, why, half as big again, and mouthing, mouthing like a﻿ ﻿… ?” The hideous words poured on.
+His great body gently rocked above me; his thumbs hooked-in under his armpits, his whip dangling. Till that moment I had scarcely realized that the scene in which I sat was real, I had been so harassed and stupefied by his noise. But now he had begun to think of what he was saying. In those last words an unnameable insult lurked. He was looking at us, *seeing* us, approaching us as if in a dream.
+A horror of the spirit came over me, and, as if rapt away from myself, I stared sheer up at him.
+“Beware, my friend,” I cried up at him. “Have a care. I see a rope around your neck.”
+It was the truth. In the gloom, actually with my own eyes, I saw a noose loosely dangling there over his round, heavy shoulders.
+So to this day I see my showman. His circus, I believe, continues to roam the English countryside, and by the mercy of heaven he will die in his bed, or, better still, in the bracken. But I suppose, like most of us, he was a slave to his own superstitions, or perhaps it was my very littleness, combined with the memory of some old story he had heard as a boy, that intimidated him. His mouth opened; his whip shook; the grin of a wild beast swept over his face. But he said no more.
+Yet his, none the less, was half the victory. Nothing on earth could now have dissuaded me from keeping my bargain. His words had bitterly frightened me. No one else should be “gowked” up there. I turned my back on him. He could go; I was ready.
+But if I could be obstinate, so too could Mr. Anon. And when at last our argument was over, I in sheer weariness had agreed to a compromise. It was that I should show myself; and he take my place in the circus. The showman’s money was safe; that was all *he* cared about. If “Humpty” liked to petticoat himself up like a doxy and take my turn in the ring﻿—why, it was a rank smelling robbery, but let him﻿—let him. He bawled for the woman, flung a last curse at us, and withdrew.
+We were alone﻿—only the vacancy of the tent between us. Beyond the narrow slit I could see the merry jostling crowds, hoydens and hobbledehoys, with their penny squirts and pasteboard noses and tin trumpets.
+
+===Chinese===
+
+——“一位谈吐斯文、体面正派的绅士，”他表示同意，厚实的肩膀轻蔑地一耸，“可绅士终究是绅士，让他呆头呆脑戳在桌上，在那儿，嘿，个头再大上半倍，嘴一张一合、一张一合，活像只……？”污言秽语滔滔不绝。
+他庞大的身躯在我头顶轻轻摇晃；两根拇指勾在腋下，马鞭垂荡。直到那一刻，我几乎没意识到我置身的一幕是真的——他的聒噪把我震得又烦又木。可如今他开始掂量自己嘴里的话了。末尾那几句里，潜伏着一桩叫不出名的侮辱。他望着我们，*看见*我们，仿佛在梦里一般朝我们逼近。
+一种性灵上的恐怖攋住了我；我仿佛被摄出自身，直直仰视着他。
+“当心，我的朋友，”我朝他仰面喊。“留神。我看见你脖子上有一根绳子。”
+这是真的。幽暗里，我实实在在亲眼看见，一副绳圈松松地悬在他浑圆厚重的肩膀上方。
+直到今天，我眼里仍是这副班主的模样。他的马戏班，我相信，仍在英格兰乡间游荡；托上天的仁慈，他会死在自家床上，或者更好——死在蕨丛里。可我想，同我们大多数人一样，他做自己迷信的奴隶；又或许，威住他的，正是我的微小，再掺上他儿时听来的某个老故事的记忆。他的嘴张开了；马鞭颤了；野兽狞笑掠过他的脸。可他没再说什么。
+然而胜利仍有一半归他。如今天塌下来也拦不住我践约了。他的话把我狠狠吓着了。再不许任何人“呆头呆脑”戳在那上头。我背过身去。他可以走了；我准备好了。
+可我拗，安农先生也一样拗。等争吵终于了结，我出于彻底的疲惫，同意了一个折中：我照旧露面；他顶替我进马戏班。班主的钱保住了；他关心的只这一桩。“矮胖子”要是乐意穿起娘们裙装、扮成轻佻女子替我登场——嘿，那可是股冲鼻子的劫案，可随他——随他去。他吼来那女人，朝我们甩下最后一句咒骂，退了出去。
+只剩我们两个——中间隔着帐篷的空寂。窄缝之外，我看得见欢闹推搡的人群，野丫头和愣小子们，拿着一便士水枪、纸板鼻子和锡喇叭。
+
+===Original===
+
+A strange luminousness bathed their faces and clothes, beautifying them with light and shadow, carpeting with its soft radiance the rough grey-green grass. The harvest moon was brightening. I went near to him and touched his sleeve. His lips contracted, his shoulder drew in from my touch.
+“Listen,” I pleaded. “One hour﻿—that is all. That evening in Wanderslore﻿—do you remember? All my troubles over. Yes, I know. I have brought you to this. But then we can talk. Then you shall forgive me.”
+He stretched out his hand. A shuffling step, a light were approaching. I fled back, snatched up my bundle, and climbed up into the darkness behind my canvas curtain. The next moment gigantic shadows rushed furiously into hiding, the tent was swamped with the flaring of the naphtha-lamp which the gipsy-woman had come to hang to the tent-pole to light my last séance.
+A few hasty minutes, and, stealing out, I bade Mr. Anon look. All Angélique’s fair hair had been tied into a bob and draped mantilla-fashion with a thick black veil. A black, coarse fringe torn from the head of a doll which I had found in the bottom of my trunk, dangled over her forehead. Her eyebrows were angled up like a Chinaman’s. Her cheeks were chalk-white, except for a dab of red on the bone, and she was dressed in a flounced gown, jet black and yellow, which I had cobbled up overnight and had padded out, bust, hips, and shoulders to nearly double my natural size. A spreading topaz brooch was on her breast, chains of beads and coral dangled to her waist, and a silk fan lay on her arm.
+I swept him a curtsey. “I dreamt that I dwe‑elt in mar‑arble halls,” I piped out in a quavering falsetto. The folly of taking things so solemnly. What was humanity but a dressed-up ape? Had not my fair saint, Isobel de Flores, painted her cheeks, and garlanded her hair? And all his answer was to clench his teeth. He turned away with a shudder.
+The drum reverberated, the pan-pipes squealed. I signed to him to hide himself in the recess among my discarded clothes, out of sight of peeping eyes, and arranged my person on the satin and rabbit-skins.
+The tent flap lifted and the mob pressed in. Stretching out in a queue like a serpent, I caught a glimpse in the pale saffron moonlight of the crowd beyond. The sixpences danced in the tray. Once more the flap descended; my audience stilled.
+
+===Chinese===
+
+一种奇异的清辉漫浴着他们的脸和衣裳，用光影替他们添美，用柔光铺满粗粝的灰绿草皮。收获的月亮正渐渐盈亮。我走近他，碰了碰他的衣袖。他双唇一缩，肩膀从我的触碰里躲开。
+“听着，”我夬求。“一个钟头——只此而已。旺德斯洛的那个傍晚——你可记得？我一切烦恼都了了。是，我知道。是我把你带到这一步。可过后我们就能谈谈了。过后你就饶恕我。”
+他伸出手来。一阵趿沓的脚步、一点灯光正走近。我奔回去，抓起包袱，爬进帆布帘后我的暗处。转瞬之间，硕大的影子仓皇四匿；吉卜赛女人来把石脑油灯挂上帐杆，点亮我最后一场降神会——帐篷里顿时灌满煌煌的火光。
+勿勿几分钟，我悄悄出来，唤安农先生看。安热莉克那头金发全绾成一个髻，厚厚的黑纱按马尼拉披纱的样式罩住。一绺黑而粗的刘海——从箱底一只玩偶头上扯下来的——垂在她额前。她的眉毛挑成中国人的样子。两颊白得像粉笔，唯有颧骨上一抹红。她穿一条荷叶边长裙，乌黑配明黄，是我连夜赶缀的，胸、臀、肩都垫了衬，几乎是我天然尺寸的两倍。胸前一枚铺张的黄玉胸针，珠串和珊瑚链垂到腰际，臂上搭一柄丝扇。
+我朝他深深一屈膝。“我梦见呀我住在大——大理石殿堂，”我用发颤的假嗓尖声唱出。把事情看得这般严重，何其愚啊。人类不就是穿衣打扮的猿猴？我那位白皙的圣女伊莎贝尔·德·弗洛雷斯，不也曾涂过脸颊、簪过花环？而他全部的回答，是咬紧牙关。他一颤，转过身去。
+鼓声咚咚，排箫吱嘎。我示意他躲进我换下的衣裳堆成的凹处，避开窥视的眼睛，自己则端坐到绸缎和兔皮上。
+门帘掀起，人群涌进。队伍蜿蜒如蛇，一直排出帐篷；淡黄如藏红的月光里，我瞥见了外头的人潮。六便士在托盘里蹦跳。帘子再度落下；我的观众静了下来。
+
+===Original===
+
+I looked from one to the other, smiling, defiant.
+“Why, Bob said she was a pale, pinched-up snippet of a thing with golden hair,” whispered a slip of a girl to a smooth little woman at her side.
+“Ay, my Goff! And a waist like a wedding-ring,” responded a wide mouth in a large red face, peering over.
+“Ah, lady,” warbled the Signorina, “fair today and foul tomorrow. ‘Believe what you are told,’ clanked the bell in the churchyard. Stuffing, my pretty; ask the goose!”
+So went the Signorina’s last little orgy. It would be a lie to profess that she, or rather some black hidden ghost in her, did not enjoy it. My monstrous disguise, that ferment of humanity, those owlish faces, the lurking shame, the danger, the poisonous excitement swept me clean out of myself. Anything to be free for a while from “pernickety” Miss M. But that, I suppose, is the experience of every gambler and wastrel and jezebel in the world, every one of his kind. One must not open the door too wide.
+But this was not all. On other nights I had been alone. Now I was fervidly conscious of unseen, hungering eyes, watching every turn, and glance, and gesture. My dingy dais was no longer in actuality. I lived in that one watcher’s mind﻿—in his imagination. And deep beneath this insane excitement lay a gentle, longing happiness. Oh, when this vile tinsel show was over, and these swarming faces had melted into thin air, and the moonlit empty night was ours, what would I not pour out for his peace and comfort. What gratitude and tenderness for all that he had been to me, and done, and said. Why, we seemed never even to have spoken to each other﻿—not self to self, and there was all the world to tell.
+Hotter, ranker grew the fetid atmosphere. I could scarcely breathe in my monstrous mummery. But clearly, the showman was making a rich bargain of me, and rumour of a Midget that was golden as Aphrodite one night, and black as pitch the next, only thickened the swarm. At length﻿—long expected﻿—there came a pause. Yet another country urchin flat on his stomach in the grass, with head goggling up at me from the hem of the canvas, was dragged out, screeching and laughing, by his breeches. But I had caught the accents of a well-known voice, and, crouching, with head wrenched aside to listen, I heard the gipsy’s whining reply.
+My moment had come. A pulse began its tattoo in my head.
+
+===Chinese===
+
+我从一张脸望到另一张脸，笑着，挑衅着。
+“咦，鲍勃不是说，她是个苍白干瘪的小不点儿，一头金发嘛，”一个瘦条条姑娘悄声对她身旁圆顺的小妇人说。
+“可不是嘛，老天！腰细得跟结婚戒指似的，”一张大红脸上咧着的宽嘴探过头来应道。
+“哎，太太，”瑟诺莉娜莺声道，“今日天晴明日雨。‘人家说啥你信啥’，墓园里的钟当啷说。肚里的干货嘛，小可爱；去问问鹅！”
+瑟诺莉娜最后一场小小的狂欢，就这样过去了。若说她——或者说她体内某个幽黑的鬼——不曾享受它，那是撒谎。我那骇人的伪装、那发酵的人潮、那些猫头鹰般的脸、潜伏的羞耻、危险、带毒的兴奋，把我整个卷出了自身。哪怕只一时半刻，能逃离“斤斤计较”的M小姐，怎样都行。可这，我想，也是世间每个赌徒、浪子、荡妇的经历，每个这一类人的经历。那扇门，不可开得太大。
+但还不止此。别的夜晚，我总是独自一人。此刻我却灼灼地觉出一只看不见的、饥渴的眼睛，守着我的一颦一动、一姿一势。我那昏暗的小台，不再真实。我活在那位守望者的心里——活在他的想象里。而这疯狂的兴奋底下，静静躺着一份温柔的、渴盼的幸福。哦，等这俗艳的廉价戏收场，这些人潮的面孔化入空无，月下空寂的夜归我们所有，为了他的安宁与安适，我还有什么不肯倾吐的。为了他之于我的一切、他所做、他所说，该有多少感激与柔情。说来，我们竟像还从未真正交谈过——不曾以本真对本真——而有整个世界可讲。
+浊热的空气愈发腥秽。裹在这副骇人的行头里，我几乎透不过气。可显然，班主正拿我做一笔肥买卖；而“侏儒一夜金如阿芙洛狄忒，转夜黑如沥青”的传闻，只让人越围越厚。终于——盼了许久——来了一个间歇。又一个乡下顽童趴在草里、从帆布边沿探头瞪我，被人拤着裤腰拖了出去，尖叫着、大笑着。可我已辨出一个熟悉的嗓音的口音；我蜷起身子，把头扭向一边细听，听见了吉卜赛女人呜呜咽咽的回话。
+我的时刻到了。一记脉搏开始在我头里敲起鼓点。
+
+===Original===
+
+To remain helplessly lying there was impossible. I thrust myself on to my feet and, drawing back a pace or two, stood hunched up on the crimson spread of satin beside my wooden bolster. The canvas lifted, and one by one, the little party of “gentry” stooped and filed in.
+
+===Chinese===
+
+无助地赖在那里，是不可能的。我攋起身子，退后一两步，佝偻着立在猩红绸缎的铺面上、我的木枕旁边。帆布掀起，一小队“贵客”躬着身，鱼贯而入。
+
+### LII / LII
+===Original===
+
+Mrs. Monnerie had paid for elbow room. It was the last “Private View” in this world we were to share together. The sight of her capacious figure with its great bonnet and the broad, dark face beneath, now suddenly become strange and hostile, filled me with a vague sense of desolation. Yet I know she has forgiven me. Had I not pocketed my “pretty little fastidiousness”?
+What Fanny had planned to do if Miss M., plain and simple, had occupied the Signorina’s table I cannot even guess. For the spectacle of the squat, black, gloating guy she actually found there, she was utterly unprepared. It seemed, as I looked at her, that myself had fainted﻿—had withdrawn out of my body﻿—like the spirit in sleep. Or, maybe, not to be too nice about it, I merely “became” my disguise. With mind emptied of every thought, I sank into an almost lifeless stagnancy, and with a heavy settled stare out of my black and yellow, from under the coarse fringe that brushed my brows, I met her eyes. Out of time and place, in a lightless, vacant solitude, we wrestled for mastery. At length the sneering, incredulous smile slowly faded from the pale, lovely face, leaving it twisted up as if after a nauseous draught of physic. Her gaze faltered, and fell. Her bosom rose; she coughed and turned away.
+“Hideous! monstrous!” murmured Mrs. Monnerie to the tall, expressionless figure that stood beside her. “The abject evil of the creature!”
+Her dark, appraising glance travelled over me﻿—feet, hands, body, lace-draped head. It swept across my eyes as if they were less significant than bits of china stuck in a coconut.
+“No, Miss Bowater,” she turned massively round on her, “you were perfectly right, it seems. As usual﻿—but a dangerous habit, my dear. My little ransoming scheme must wait a bit. Just as well, perhaps, that our patient’s dainty nerves should have been spared this particular little initiation﻿—. Could one have imagined it?”
+Mr. Padgwick-Steggall merely raised his eyebrows. “I shouldn’t have cared to try,” he drawled. And the lady beside him made a little mouth and laid her gloved hand on his arm.
+“But, Madame is forgetting,” whined the Signorina in a broken nosy English over her outspread fan, “Madame is forgetting. It’s alive! Oh, truly!” and I clasped my arms even tighter across my padded chest, my body involuntarily rocking to and fro, though not with amusement.
+
+===Chinese===
+
+莫纳里太太花钱包下了专场。这是我们在人世共度的最后一场「预展」。望着她那宽阔的身影、那顶大软帽和帽下宽阔黝黑的脸——此刻骤然变得陌生而敌对——我心里漫起一阵茫然的荒凉。然而我知道，她已原谅了我。我不是把那点「精致的小挑剔」装进口袋了吗？
+倘若今晚占着西尼奥里娜（Signorina）台子的，是清清爽爽、素面朝天的M小姐（Miss M.），范妮打算怎么办——这我连猜也猜不出。因为她实际见到的那副景象——一个蹲坐的、涂黑的、目光贪婪的假人——她全无心理准备。我望着她，仿佛我自己晕了过去——从躯壳里退了出去——像睡梦中的魂灵。或者，不必说得太细，我只是「变成了」我的伪装。心里掣空了一切念头，我沉入一种近乎无生的滞钝，从粗刘海底下，用我那黑黄相间的一双眼睛，沉沉定定地迎住她的目光。出了时，出了空，在一处无光无人的孤寂里，我们角力着争胜。终于，那苍白可爱的脸上讥消的、不敢相信的笑慢慢褪尽了，只剩下五官扭作一团，仿佛刚灌下一剂令人作呕的药。她的目光乱了，垂了。她胸脯一起伏，咳嗽一声，转过脸去。
+「丑极了！怪极了！」莫纳里太太对她身旁那个高挑而无表情的身影咕哝道。「这东西下贱得恶毒！」
+她那双幽黑的、估价的目光把我巡视了一遍——脚、手、身子、蒙着花边纱的头。它扫过我的双眼，仿佛它们还比不上嵌在椰壳上的两片瓷。
+「不，鲍沃特小姐，」她大身子缓缓转向她，「看来您说得一点不错。一如既往——不过这习惯可危险哪，亲爱的。我那小小的赎人计划只好缓一缓了。也好，说不定——免得咱们那位病人的娇神经再受这场小小的入门礼——。谁想得到呢？」
+帕奇威克-斯特加尔先生只扬了扬眉。「换了我可不愿一试，」他慢吞吞地说。他身旁那位女士撇了撇嘴，把戴手套的手搭上他的手臂。
+「可是，夫人忘了，」西尼奥里娜隔着摊开的扇子，用蹩脚的、鼻音浓重的英语哀声说，「夫人忘了。它是活的哟！哦，真的！」我把双臂在塞得鼓鼓的胸前搂得更紧，身子不由自主地前后摇晃——虽然并非出于快活。
+
+===Original===
+
+“Madame is forgetting nothing of the kind,” retorted Mrs. Monnerie heartily. “The princess is an angel﻿—Angélique﻿—adorable.” She turned to the gipsy woman and slipped a coin into the clawlike fingers. “Well, good night,” she nodded at me. “We are perfectly satisfied.”
+“La, la, Madame,” my stuttering voice called after her, the words leaping out from some old hiding-place in my mind. “*Je vous remercie, madame. Rien ne va plus.﻿ ﻿… Noir gagne!*”
+Her ebony stick shook beneath her hand. “Unspeakable,” she angrily ejaculated, stumping her way out. “A positive outrage against humanity.”
+I shut my eyes, but the silent laughter that had once overtaken me in my bedroom at Mrs. Bowater’s scarcely sounded in my head. And Mrs. Monnerie could more easily survive the little exchange than I. My body was dull and aching as if after a severe fall. The booth was filling for the last time.
+Little life was left in the inert figure that faced this new assortment of her fellow-creatures: how strangely dissimilar one from another; how horrifyingly alike. A faint premonition bade me be on my guard. Under the wavering flame of the lamp, my glance moved slowly on from face to face, eye on to eye; and behind everyone a watcher whom now I dared not wait to challenge. Empty or cynical, disgusted, malevolent, or blankly curious, they met me: none pitiful; none saddened or afflicted. On former nights﻿—Why had they grown so hostile? This, then, was to smother in the bog.
+But one face there was known to me, and that known well. Hoping, perhaps, to take me unaware, or may it have been to snatch a secret word with me; Fanny had slipped back into the tent again, and was now steadily regarding me from behind the throng. A throng so densely packed together that the canvas walls bulged behind them, and the tent-pole bent beneath the strain. Yet so much alone were she and I in that last infinite moment that we might have been whispering together after death. And this time, suddenly overwhelmed with self-loathing, it was I who turned away.
+When, stretching my cramped limbs, I drew back, exhausted and shivering, from the empty tent, I thought for an instant that the figure which sat crouching in the corner of the recess was asleep. But no: with head averted, sweat gleaming on his forehead, he rose to his feet. His consciousness had been my theatre in a degree past even my realization.
+
+===Chinese===
+
+「夫人什么也没忘，」莫纳里太太热辣辣地回敬。「这位公主是个天使——安杰莉克——可爱极了。」她转向那吉普赛女人，把一枚硬币塞进她爪子般的手指间。「好吧，晚安，」她朝我点点头。「我们十二分满意。」
+「啦，啦，夫人，」我结结巴巴的嗓音在她背后响起，那些字眼从我脑海里某个藏了很久的旮旯里蹦了出来。「*Je vous remercie, madame. Rien ne va plus. … Noir gagne!*（谢谢您，夫人。停止下注。……黑方赢了！）」
+她乌木手杖在掌下直颤。「不堪言说，」她怒冲冲地迸出一句，咚咚地顿着杖出去了。「对人类的公然冒犯。」
+我闭上眼，可当年在鲍沃特太太卧室里攫住我的那种无声的笑，此刻在我脑中几乎响不起来。何况，同莫纳里太太相比，我更不容易从这场小小的交锋里全身而退。我的身子又钝又痛，仿佛狠狠摔了一跤。棚子最后一次满了起来。
+面对这一批新凑拢的同类，那具呆滞的身影里已剩不下多少生气：人与人何其异样地互不相同；又何其骇人地彼此相像。一丝模糊的预感告诫我警惕。在摇曳的灯光下，我的目光缓缓地一张脸一张脸移过去，一双眼睛一双眼睛望过去；每张脸背后都立着一个窥视者，此刻我已不敢等下去与他对质。空洞的，或玩世的，憎厌的，恶毒的，或全然好奇的，它们迎着我：没有一张怜悯；没有一张哀伤或悲恸。先前的那些夜里——他们怎么变得这样敌对了？原来，这就是沉入泥沼窒息的感觉。
+可有一张脸是我认得的，而且认得很熟。也许是想乘我不备，也许——谁知道呢——是想同我偷说一句体己话：范妮又溜回了帐篷，正从人堆后面定定地望着我。人堆挤得那样密，身后的帆布壁都鼓了起来，帐杆都被压得弯了。可在那最后的无边的一刻里，她和我又是那样孤单，孤单得仿佛死后还在彼此耳语。而这一回，突然被自我厌憎淹没、转过脸去的，是我。
+等我伸展僵麻的四肢，拖着疲惫与寒战，从空下来的帐篷里退出来，有一瞬我以为蜷在帷幄角落里的人影睡着了。却不是：他偏着头，额上汗光闪闪，站起身来。他这一路的意识，一直是我的一座剧场，其程度之深，连我自己都不曾察觉。
+
+===Original===
+
+“Then, that is over,” was all he said. “Now it is my turn.”
+The voice was flat and indifferent, but he could not conceal his disgust of what had passed, nor his dread of what was to come. Why, I thought angrily once more as I looked at him, why did he exaggerate things like this? Even a drowning man can sink three times, and still cheat the water. What cared I?﻿—the night was nearly over. We should have won release. Why consider it so deeply? But even while I pleaded with him to let me finish the wretched business﻿—every savour of adventure and daring and romance gone from it now﻿—I was conscious of the trussed-up monstrosity that confronted him. He could not endure even a glance at my painted face. I stepped back from him with a hidden grimace. Past even praying for, then. So be it.
+I heard the nimble stepping of the pony’s hoofs on the worn turf. A sullen malice smouldered in its reddish, luminous eyes. When I clutched at its bridle it jerked back its sensitive head as if teased with a gadfly. The gipsy daubed vermilion on my friend’s sallow cheeks. She shook out the tarnished finery she had brought with her and hung it round the stooping shoulders. She plastered down his black hair above his eyes, and thrust a riding-whip into his hand.
+“There, my fine pretty gentleman,” she smirked at him. “King of the Carrots! I lay even your own mammie wouldn’t know you now, not even if you tried it straddle-legs. Tug at the knot, lovey; it’s fast, but it won’t strangle you. As for you, you﻿—!” she suddenly flamed at me, “all very fly and cunning, but if I’d had the fixing of it, you wouldn’t have diddled me: not you. I know *your* shop. Slick off double quick, I warn you, or you’ll have the mob at your heels. Now then, master!”
+She grasped at the bridle, slapped the tooth-bared sensitive muzzle with her hand. I drew back, cowed and speechless. The sour thought died in my mind﻿—Better, perhaps, if we had missed each other on the road. The pony jerked and snatched back its head.
+---
+He was gone, and now I was quite alone. What was there to fear? Only his contempt, his loathing of this last humiliation? But that, too, would soon be nothing but a memory. As always, the present would glide into the past. Yet a dreadful foreboding daunted me. Coarse canvas, walls and roof, table, beaten grass, my very hands and clothes had become menacing and unreal.
+
+===Chinese===
+
+「那么，那一场完了，」他只说了这一句。「现在轮到我。」
+嗓音平直而冷淡，可他掩不住对方才种种的憎恶，也掩不住对将临之事的恐惧。为什么，我望着他又一次恼火地想，为什么他把事情夸张成这样？就连溺水的人也能沉三次，还能骗过水。我管它呢？——夜快完了。我们就要赢得解脱了。何必想得这么深？可就在我恳求他让我把这桩倒霉的营生做完的时候——那里面冒险、胆气与传奇的滋味如今已荡然无存——我也意识到，同他面对面的，是怎样一副捆扎起来的怪物。连看一眼我这张涂画的脸，他都受不住。我藏着个鬼脸，从他身边退开。连求也不必求了。那就这样吧。
+我听见矮马的蹄子踏上磨损的草皮，步子轻捷。它那双泛红的亮眼里闷烧着愠怒的恶意。我去抓它的笼头，它猛地甩回那敏感的头，仿佛被牛虻揽扰。吉普赛女人往我朋友蜡黄的脸上涂抹朱红。她抖开带来的那身黯旧的行头，披上他佝偻的双肩。她把他眼睛上面的黑发抹平，把一根马鞭塞进他手里。
+「瞧，我的漂亮阔少爷，」她朝他假笑。「胡萝卜王！我看这会儿连你亲妈也认不得你啦，任你叉开腿装也没用。拽拽那个结儿，宝贝；打得紧，可勒不死你。至于你，你——！」她忽然冲我发起火来，「鬼精鬼灵的，可要是由我来安排，你甭想蒙我：你甭想。*你*那家铺子我清楚。麻利点儿赶紧开溜，我警告你，不然暴民要追你的脚后跟了。来吧，爷！」
+她抓住笼头，一巴掌拍在那號着牙的敏感口鼻上。我畏缩后退，噤若寒蝉。心里那股酸涩的念头死掉了——兴许，路上彼此错过反倒好。矮马一颠，又猛地夺回了头。
+---
+他走了，如今我孤身一人。还有什么可怕的呢？无非是他的轻蔑，他对这最后一桩羞辱的憎厌？可那也很快将不过是一段记忆。一如既往，现在自会滑成过去。然而一种可怕的预感使我胆寒。粗帆布，四壁与顶棚，桌子，踩塌的草，连我自己的手和衣裳，都变得凶险而不真实。
+
+===Original===
+
+The lamp hissed and bubbled as if at any moment it would burst asunder. Alone, afraid, ashamed, in the foulness of the tent, I looked around me in the silence; and beyond, above﻿—the Universe of night and space. All my life but the feeble rustlings of a mouse in straw.
+As I stripped off my miserable gewgaws I discovered myself talking into my solitude; weeping, beseeching, though eyes were dry and tongue silent. I scoured away the chalk and paint: and cleansed as far as possible my travel-stained clothes. From my bit of looking-glass a scared and shining face looked out. “Oh, my dear,” I whispered, but not to its reflection, “it is as clean now and forever as I can make it.” I tied up my bundle.
+It was impossible to cheat away the moments any longer. I sat down and listened. A distant roar of welcome, like that of a wave breaking over a wreck, had been borne across as the band broke into its welcoming tune. I saw the ring, its tall, lank-cheeked “master” in his white shirt and coattails, the lights, the sidling, squalling clown, and the slim, exquisite creature with its ungainly rider ambling on and on. Where sat Fanny amidst that rabble? What were her thoughts? Was Mrs. Monnerie already yawning over the low, beggarly scene? A few minutes now. I began to count. A scream, human or animal, rose faint and awful in the distance, and died away.
+I climbed down the ladder and looked out of the tent. Far-spread the fields and wooded hills lay, as if in a swoon beneath the blazing moonlight. The scattered lamps on the slope shone dim as glowworms. Only a few figures loitered in the gleam of the sideshows, and so engrossed and still sat the watching multitude beneath the enormous mushroom of the tent, so thinly floated out its strains of music, that the hollow clucking of the stream over its pebbles beneath the wan-stoned bridge was audible. A few isolated stars glittered faintly in the heights of the sky. What was happening now? Why did he not hasten? I was ready: my life prepared. I could bear no more waiting. A whip cracked. The music ceased: silence. One moment now.
+Again the whip cracked. And then, as if at a signal, a vast, protracted, unanimous bawl poured up into space, a spout of sound, like a gigantic, invisible flower. “That wasn’t applause. But, you know, that wasn’t applause,” I heard myself muttering.
+
+===Chinese===
+
+油灯嘶嘶地冒着泡，仿佛随时要炸裂开来。孤单，害怕，羞惭，置身于帐篷的污浊里，我在寂静中环顾四周；而更远处、更高处——是夜与空间的宇宙。我这一生，不过是稻草里一只老鼠的窸窣。
+剥下那一身可怜的花哨玩意儿时，我发现自己在对着孤寂说话；哭泣着，哀告着，尽管眼睛是干的，舌头是哑的。我把白垩和油彩擦刮干净：又把风尘仆仆的衣裳尽量收拾了。小镜子里探出一张惊惶而光洁的脸。「哦，亲爱的，」我轻声说，却不是说给镜中人，「如今它已经干净了，而且永远干净，尽我所能了。」我把包襁系好。
+再也没法把此刻搪塞过去了。我坐下细听。乐队奏起迎客的曲子时，远处传来一阵欢迎的吼声，像浪头砸上失事船。我看见那圆场：瘦长脸颊的「班主」穿着白衬衫和燕尾服，灯彩，侧身挪步、哇哇怪叫的小丑，还有那匹纤秀俊美的小兽驮着笨拙的骑手，一圈一圈地溜着蹄。范妮坐在那群乌合之众中间的哪儿？她想些什么？莫纳里太太是否已对着这低贱寒酸的场面打起呵欠？就剩几分钟了。我开始数数。一声尖叫，分不清是人还是兽，在远处微弱而可怕地升起，又消逝。
+我爬下梯凳，朝帐篷外张望。田帲和树木葱茏的山丘远远铺展，仿佛在炽亮的月光下晕了过去。坡上零星的灯火暗得像萤火虫。只有几个人影还在杂耍棚的光亮边闲荡；帐幕那朵巨菌底下，围观的众人坐得那样出神、那样安静，音乐那样轻薄地飘散出来，以致灰白石桥下溪水漫过卵石的空洞的淙淙声都听得见。高天上几颗孤星幽幽闪烁。此刻进行到哪儿了？他为什么还不快点？我已就绪：一生都收拾停当。再等不下去了。鞭子一响。乐声止了：寂静。就是此刻了。
+鞭子又是一响。随即，仿佛一声令下，一片浩大的、绵延的、万众齐发的吼啸灌入夜空，一柱声音的喷泉，像一朵巨大而无形的花。「那不是喝彩。可是你知道，那不是喝彩，」我听见自己喃喃。
+
+===Original===
+
+There can be no mistaking the sound of human mockery. There can be no mistaking that brutal wrench at the heart, under one’s very ribs. I leapt round where I stood, in a kind of giddiness.
+The shout died away. An indiscriminate clamour broke out﻿—clapping of hands, beating of feet, whistling, hootings, booings, catcalls, and these all but drowned by cymbal, drum, trombone: “Goodbye, Sweetheart, Goodbye.” It was over. Unlike Mrs. Monnerie, the mob was imperfectly satisfied. But all was well. The elephant, massive, imperturbable﻿—the sagacious elephant with the hurdy-gurdy, must now be swinging into the ring.
+I ran out over the trampled grass to meet the approaching group﻿—showman, gipsy, trembling, sweating pony. Its rider stooped forward on the saddle, clutching its pommel, as if afraid of falling. He pushed himself off, lurched unsteadily, lifted and let fall his arm in an attempt to stroke the milk-white snapping muzzle. The strings of his cloak were already broken. He edged from beneath it, and with his left hand clumsily brushed the dust and damp from his face.
+“He hadn’t quite the knack of it,” the showman was explaining. “Stirrup a morsel too short, maybe. All the strength, lady, and the ginger, by God, but not the knack, you understand. And we offered him a quieter little animal too. But what I say is, a bargain’s a bargain, that’s what I say. A bit dazed-like, sir, eh? My, you did come a cropper.”
+“Sst! are you hurt?” I whispered.
+The head shook; his moon-washed face smiled at me.
+“Come now, come *now*,” I implored him, tugging at his arm, “before the crowd.﻿ ﻿…”
+He recoiled as if my touch had scalded him.
+“We go﻿—” I turned to the showman.
+Hands thrust under his leathern belt, he looked fixedly at me, and then at the woman. Her eyes glittered glassily back at him.
+“That’s it. The young lady knows best. He’s twisted his shoulder, lady; wrenched it; more weight than size, as you might say. She’ll know where to make her friend comfortable. Trust the ladies. Never you be afraid of that. Now, then, Mary, fetch up the gentleman’s cart.”
+The woman, with one wolfish glance into his face, obeyed.
+“There, sir! Is that easier? Push the rags in there behind his back. It’ll save the jolts. Lord love you, I wouldn’t split on the pair of you, not me. I know the old, old story. There, that’s it! Now, then, your ladyship. No more weight in the hand than a mushroom!
+
+===Chinese===
+
+人类嘲弄的声音是不会听错的。那一下残忍的拧绞，就在心口、在肋骨底下，也是不会错认的。我在原地打着旋跳了起来，一阵晕眩。
+吼声沉下去了。一阵不分青红皂白的喧闹炸开——拍手的，跺脚的，吹哨的，喝倒彩的，嘘的，猫叫的，而这些又几乎全被铙钹、鼓和长号淹没：《再见，爱人，再见》。结束了。同莫纳里太太不一样，这帮乌合之众是不大容易满足的。可一切都好。那头大象——沉稳不可撼动的——那头携着手摇琴的睿智的大象，此刻该摇摇摆摆进场了。
+我跑过践踏过的草地，去迎那走近来的一伙——班主、吉普赛女人、还有那匹发着抖、冒着汗的矮马。骑手俯身伏在鞍上，攥着鞍头，仿佛怕跌下来。他撑身下马，踉跄了几步，抬起手臂又垂下，想抚一抚那乳白的、咬着空气的口鼻，却没够着。斗篷的系带早断了。他从斗篷底下侧身挣出来，用左手笨拙地抹去脸上的尘土和湿汗。
+「他还差着点儿诀窍，」班主正解释着。「马镫兴许短了一丁点儿。力气嘛，太太，还有那股猛劲儿，天知道，就是没诀窍，您明白。我们还备了匹性子稳当点儿的呢。可我这个人讲：买卖就是买卖，我就这话。有点儿发懵是不是，先生，呃？嚯，您可实实在在栽了个跟头。」
+「嘘！伤着没有？」我悄声问。
+他摇摇头；月光洗过的脸朝我微笑。
+「这就走，这就*走*，」我拽着他的手臂恳求，「趁人还没围上来。……」
+他猛地缩回手，仿佛我的触碰烫了他。
+「我们走——」我转向班主。
+班主双手插在皮腰带底下，定定看看我，又看看那女人。她的眼睛朝他亮晶晶地瞪回去。
+「这就对了。还是小姐最明白。他扭了肩膀，太太；拧的；俗话说的，个头不大分量沉。该把朋友安顿在哪儿，她自有数。信太太们没错。这您只管放心。好嘞，玛丽，去把先生的马车牵来。」
+那女人狼也似地朝他脸上扫了一眼，照办了。
+「好，先生！这可松快点？把破布塞到他背后。颠簸能轻些。老天爱您，俺可不会出卖你们俩，俺不干那事儿。这种老掉牙的故事俺见多了。得，这就成了！好，小姐您的。手上轻得跟朵蘑菇似的！
+
+===Original===
+
+All serene, Mary. Home sweet home; that’s the tune, sir, ain’t it? Drive easy now: and off we go.”
+
+===Chinese===
+
+「一路太平，玛丽。家呀甜蜜的家——就是这支曲儿吧，先生，是不是？慢慢赶车：咱们这就走喙。」
+
+### LIII / 五十三
+===Original===
+
+Noiselessly turned the wheels in the grass. We were descending the hill. A jolt, and we were in the road. A hedgerow shut us out from the two shrouded watchers by the tent. The braying music fainted away; and apart from the trotting hoofs and the grinding of the wheels in the dust, the only sound I heard was an occasional lofty crackle in space, as a rocket﻿—our last greeting from the circus﻿—stooping on its fiery course, strewed its coloured stars into the moonlight. Then the rearing hillside shut us out.
+Speechlessly, from the floor of the cart, I watched the stooping figure above me. Ever and again, at any sudden lurch against a stone, he shrank down, then slowly lifted himself, turned his head and smiled.
+“That’s the tune, sir; that’s the tune, sir.” The words aimlessly repeated themselves in my brain, as if bringing me a message I could not grasp or understand. “What was I thinking about?” a voice kept asking me. A strange, sluggish look dwelt in the dilated pupils under the drooping lids when the moonbeams struck in on us from between the branches. His right hand hung loosely down. I clasped it﻿—stone-cold.
+“Listen, tell me,” I entreated, “you fell? I heard them calling, and﻿—and the clapping, what then?” I could speak no louder, but he seemed scarcely able to hear me.
+“My shoulder,” he answered thickly, as if the words came sluggishly and were half-strange to him. “I fell.﻿ ﻿… Nothing: nothing. Only that I love you.”
+The breath sighed itself away. I leaned my cheek against the unanswering hand, and chafed it with mine. Where now? Where now?
+“We must keep awake,” I called beguilingly into the slumbrous face, after a long silence, as if to a child. “Awake!”
+A sigh, as he smiled in answer, shook him from head to foot.
+“You are thirsty? What’s this on your coat? Look, there is a gate. I’ll creep through and get help.” I scrambled up, endeavouring in vain to clutch at the reins.
+But no; his head stirred its No; the left hand still held them fast. “Only﻿ ﻿… wait.”
+*Was* it “wait”﻿—that last faint word? It fell into my mind like a leaf into a torrent, and before I could be sure of it, the sound was gone.
+
+===Chinese===
+
+车轮在草上无声地转。我们正下山。一颠，便上了大路。一道树篱，把帐篷旁那两个裹着罩衣的守望者隔在了我们身后。喧闹的乐声淡去；除了嘚嘚的蹄声和轮子碾尘的磨响，我听见的唯一声响，是空中偶尔一声高高的爆裂——一支焰火，马戏班对我们的最后致意——俯冲下它火红的弹道，把彩色的星子撒进月光。随后，高耸的山坡把我们掩没了。
+我坐在车板上，无声地望着上方那俯身的身影。每逢车轮猛地磕上石头，他便一缩，随即又缓缓直起来，回过头，笑一笑。
+“就是这个调子，先生；就是这个调子，先生。”这几个字在我脑子里无目的地翻来覆去，仿佛捎来一封我抓不住、也读不懂的信。“我在想来着？”一个声音一遍遍问我。月光从枝隙间打进车来时，我看见他低垂的眼睑下，放大的瞳孔里驻着一种奇怪的、迟滞的神情。他的右手松松垂着。我攋住它——冷得像石头。
+“听着，告诉我，”我恳求，“你摔了？我听见他们喊，还——还有鼓掌，然后呢？”我的声音再也高不上去，可他似乎也几乎听不见我。
+“我的肩膀，”他含混地答，字句仿佛来得迟缓，于他自己也半是陌生。“我摔了。……没什么：没什么。只是，我爱你。”
+那口气叹息着自己散了。我把脸颊贴上那只不再回攋的手，用我的手搓着它。如今去哪里？如今去哪里？
+“咱们得醒着，”长长一阵沉默后，我像哄孩子似的，往那张睡意沉沉的脸上轻唤。“醒着！”
+他微笑作答，一声叹息把他从头到脚撆了一遍。
+“你渴吗？你外衣上这是什么？瞧，那儿有道门。俺爬过去求援。”我手忙脚乱地起身，去够缰绳，够不着。
+可不；他的头摆了摆它的“不”；左手仍把缰绳攋得死紧。“只……等等。”
+那*是*“等等”吗——那最后一丝微弱的声音？它落进我心里，像一片叶落进激流，我还没来得及认准，声响已经没了。
+
+===Original===
+
+Instinct, neither his nor mine, guided us on through the winding lanes, up hill and down, along the margin of sleeping wood and light-dappled stream, over a level crossing whose dew-rusted rails gleamed in the moon, then up once more, the retreating hillside hollowly echoing to every clap of hoof against stone. There was no strength or will left in me, only thoughts which in the dark within, between waking and sleeping, seemed like hovering flies to veer and dart﻿—fantasies, fragments of dream, rather than thoughts.
+I realized how sorely he was hurt, yet not then in my stupidity and horror﻿—or is it that I refused to confess it to myself?﻿—that his hurt was mortal. Morning would come soon. I grasped tight the hand in mine. Then help. In this monotony and weariness of mind and body, the passing trees seemed to dance and gesticulate before my eyes. A torturing drowsiness crept over me which in vain, thrusting up my eyelids with my fingers, beating my senseless feet on the floor of the cart, I tried to dispel. Once, I remember, I rose and threw my cape over his shoulder. At last I must have slept.
+For the next thing I became conscious of was that the cart was at a standstill, and that the pony stood cropping the thyme-sweet turf by the wayside. I touched the cold dark hand. “Hush, my dear, we are here!”
+But I expected no answer. The head was sunken between the heavy shoulders; the pallid features were set in an empty stare. There wasn’t a sound in the whole world, far or near. “Oh, but you haven’t said a single word to me!” It was the only speech in my mind﻿—a reproach. It died on my lips; I drew away. What was this?﻿—a dreadful fear plucked at my sleeve, fear of the company I was in, of a solitude never so much as tasted before. I leapt out of the cart, stood up in the dust, and in the creeping light stared about me.
+Every window of the creeper-hung cottage was shrouded, its gate latched. I struggled to climb the fence, to fling a stone through the casement. The moon shone glassily in the cold skies, but daybreak was in the east; I must wait till morning. With eyes fixed on the motionless head I sat down in the grass by the wayside. Ever and again, after solemnly turning to survey me, the pony dragged the cart on a foot or two under the willows, nibbling the dewy grass.
+Roused suddenly from stupor by the howling of a dog, I leapt up. Who called? Where was I?
+
+===Chinese===
+
+一种本能——既非他的，也非我的——引着我们穿行在蜿蜒的小巷里，上坡下坡，沿着沉睡的树林和光影斑驳的溪流边缘，越过一道平交道口——露水锈的铁轨在月下闪光——然后再度上坡，节节后退的山坡，把每一次蹄铁磕石的脆响空空地送回来。我身上再没有力气或意志，只剩念头——在内里的黑暗中，在醒与睡之间，它们像盘旋的苍蝇，忽转忽掠——与其说是念头，不如说是幻影、梦的碎片。
+我明白他伤得有多重，却还没有——在我那愚钝与惊惶里——或者，是我拒绝向自己承认？——明白他的伤是致命的。早晨快来了。我紧紧攋住手里那只手。然后就得救了。在这身心两乏的单调里，掠过的树仿佛在我眼前起舞、比划。一种折磨人的睡意爬上我，我用手指撑起眼皮，用失去知觉的脚在车板上乱蹬，都驱它不走。记得有一次，我站起来，把披肩撞上他的肩头。最后，我一定是睡着了。
+因为我再一有知觉时，车已停住，矮马正立在路旁，啃着百里香清甜的草皮。我碰碰那只又冷又暗的手。“嘘，亲爱的，我们到了！”
+可我并不指望回答。头已沉进厚厚的肩膀之间；苍白的面容凝成一副空茫茫的注视。整个世界，远远近近，没有一点声音。“哦，可你连一句话都还没对我说呀！”我脑子里只剩这一句——一句埋怨。它死在我唇边；我缩了回来。这是什么？——一种骇人的恐惧扯住我的衣袖：怕我身边的这个同伴，怕一种我从未尝过的孤独。我跳下车，立在尘土里，在悄悄爬升的光线中环顾四周。
+那座爬满藤蔓的村舍，扇扇窗都遮着，门拴着。我挣扎着想爬上篱笆，想丢块石头进窗。冷天里月亮照得像玻璃，东方却已有破晓；我只好等到天亮。我坐在路旁草里，眼睛定在那颗一动不动的头上。矮马隔一阵便庄严地回头审视我一回，再把车拖上一两英尺，到柳荫下啃沾露的草。
+一声狗嗥把我从木然里骤然惊醒，我跳起来。谁在叫？我在哪里？
+
+===Original===
+
+What had I forgotten? In renewed and dreadful recognition I looked vacantly around me. A strangeness had come. His company was mine no longer.
+Dawn brightened. The voice of a thrush pealed out of the orchard beyond the stone wall﻿—wild and sweet as in Spring. I crouched on the ground, elbows on knees, and now kept steady watch upon those night-hung upper windows. At last a curtain was drawn aside. An invisible face within must have looked down upon us in the lane. The casement was unlatched and thrust open, and a grey, tousled head pushed out as if in alarm into the keen morning. At sight of it a violent hiccuping seized me, so that when an old woman appeared at her door and hobbled out to the cart, I could not make myself understood. Her sleep-bleared, faded eyes surveyed me with horror and suspicion﻿—as if in my smallness there I looked scarcely human. She shook her crooked fingers at me, to scare me off; then stooping, put her head into the cart. I cried out, and ran﻿—
+
+===Chinese===
+
+我忘了什么？在重新袭来的、骇人的领悟里，我茫然四顾。一种陌生降临了。他的陪伴，不再是我的了。
+天色亮开了。石墙那边的果园里，一只歌鸫放声唱起——狂野而甜美，一如春日。我蜷在地上，手肘支膝，目不转睛地守着那几扇还垂着夜幕的楼上窗。终于，一幅窗帘拉开了。屋里一张看不见的脸，必定正俯视着巷中的我们。窗闩一响，窗扇推开，一颗灰白蓬乱的脑袋探出来，仿佛惊惶地扎进凛冽的清晨。一看见它，一阵剧烈的打嗝攋住了我，以致当一位老妇人出现在门口、蹒跚着朝大车走来时，我说的话她一个字也听不懂。她那睡眼惺忪、褪了色的眼睛惊惧而狐疑地打量我——仿佛我这般小地立在彼处，几乎不似人形。她朝我晃着弯曲的手指，要吓走我；随后弯下腰，把头探进车里。我大叫一声，跑了——
+
+### LIV / 五十四
+===Original===
+
+The sun had burned for some hours in the heavens, when bleeding with thorns and on fire with nettles and stinking mayweed, I dragged myself out of the undergrowth into a low-lying corner of the desolate garden. Near by lay a pool of water under an old ruinous wall, swept by the foliage of an ash. On a flat, shelving stone at its brink I knelt down, bathed my face, and drank.
+All that day I spent in the neighbourhood of the water, overhung with the colourless trumpets of convolvulus. Occasionally I edged on, but only to keep pace with the sunbeams, for I was deathly cold, and as soon as shadow drew over me, fits of shivering returned. For some hours I slept, but so shallowly that I heard my own voice gabbling in dreams.
+When I awoke, the western sky was an ocean of saffron and gold. Amidst its haze, stood up the distant clustered chimneys of Wanderslore: and I realized I must be in an outlying hollow of the park﻿—farthest from Beechwood Hill. I sat up, bound back my hair, and, bathing my swollen feet in the dark, ice-cold water, I watched the splendour fade.
+While there was still light in the sky I set out for the cottage again, but soon found myself in such distress amongst the tangled weeds and grasses, which at every movement flung their stifling dust and seeds and pollen over me, that I was compelled to give up the attempt. With senseless tears dropping down my cheeks, I returned to the pool, and made my bed in the withered bracken.
+So passed the next days. When once more the cloudless heat of the sun had diminished, I made another attempt to press back by the way I had come, if only to look up at those windows again. But I was dazed and exhausted; lost my way; and, keeping watch until daybreak, I returned again to the pool. Sitting there, I tried to control my misery and be calm. “Wait, wait; I am coming,” was my one inarticulate thought. Surely that other solitude must be the easier to bear. But it was in vain. He was dead; and I had killed him﻿—pride, vanity, greed, obstinacy, lovelessness. Every flower and fading leaf bore witness against me.
+Now and again I quenched my thirst and rambled off a little way in search of a few fallen hazel nuts and blackberries, and attempted to ease the pain and distress I was in. But I knew in my heart that a few such days must see the last of me, and I had no other desire. Evening came with its faint stars.
+
+===Chinese===
+
+日头在天上已烧了几个钟头，我带着荆棘划破的伤口、被荨麻和臭甘菊烧灼着，从灌木丛里拖出自己，爬进荒园一角低洼的所在。近旁一堵残墙下卧着一泓池水，白蜡树的枝叶在上面拂扫。我在水边一块平斜的石上跪下，洗了脸，喝了水。
+那一整天，我都守在水边，头顶悬着旋花无色的喇叭。偶尔我挪动一下，也只为跟上阳光的脚步——因为我冷得要死，影子一罩上我，阵阵寒颤便卷土重来。我睡了几个钟头，却睡得极浅，浅得听见自己的声音在梦里咭咭呱呱。
+醒来时，西天是一片藏红与黄金的海洋。雾霭之中，耸着旺德斯洛远处成簇的烟囱：我明白了，我必是身在园子最偏的一处洼地里——离山毛榉林山最远的一隅。我坐起身，绾起头发，把肿胀的双足浸进幽暗冰凉的水里，望着那片壮丽褪尽。
+趁天上还有光，我又向那村舍进发，可很快就陷入缠结的野草荒榛之间，苦不堪言——每动一步，它们便把呛人的尘土、草籽和花粉劈头盖脸掷来——只得罢手。麻木的泪珠滚下面颊，我回到池边，在枯蕨里铺了我的床。
+接下来的几天就这样过去。待无云的骄阳再度敛威，我又试图沿来路折返，哪怕只求再仰头望一眼那些窗。可我神思恍惚，气力耗竭；迷了路；提心吊胆挨到天明，又回到池边。坐在那里，我竭力按住悲惨，装出平静。“等着，等着；我就来了，”是我唯一一句不成声的念头。那种别样的孤寂，想必总要好受些。可全是徒然。他死了；是我杀了他——骄傲、虚荣、贪心、执拗、无爱。每一朵花、每一片凋叶，都出言指证我。
+我不时解解渴，蹒跚着走开一小段，寻几颗落地的榛子和黑莓，想缓一缓周身的痛楚与窘迫。可我心里明白，这样的日子再来几天，便要送走我最后的一口气，而我别无所愿。黄昏携着疏星来了。
+
+===Original===
+
+My mind at last seemed to empty itself of thought; and until dark fell, a self sat at the windows of my eyes gazing heedlessly out over that peace and beauty without consciousness even of grief and despair. Nocturnal creatures began to stir in weed and thicket; a thin mist to rise. For a while I kept watch until sense left me, and I slept.
+A waning misshapen moon hung over the garden when I awoke, my mind still, clear, empty. So empty that I might but just have reentered the world after the lapse of ages. In this silvery hush of night, winged shapes were wheeling around and above me, piercing the air with mad, strident cries. With sight strangely sharpened and powerful, I gazed tranquilly up, and supposed for a while these birds were swallows. Idly I watched them, scarcely conscious whether they were real or creatures of the imagination.
+Darting, swooping in the mild blaze of the moonlight, with gaping beaks and whirring wings, they swept, wavered, tumbled above their motionless pastures; ghostly-fluttering, feathery-plumed moths their prey. At last, a continuous churring, like the noise of a rattle, near at hand, betrayed them. I lay in my solitude in the midst of a whirling flock of nightjars, few in number, but beside themselves with joy, on the eve of their autumnal flight.
+I can only grope my way now through vague and baffling memories. Maybe it was the frenzied excitement of these madly happy birds that shed itself into my defenceless mind, after rousing me into the night I knew too well. With full, vigilant eyes I am standing again a few paces from the brink of the pool, looking up into a moonlit bush of deadly nightshade, its noxious flowering over, and hung with its black, gleaming, cherry-like fruit. I cannot recall having ever given a thought to this poisonous plant in Wanderslore during my waking hours, though in my old happy reconnoitrings of the garden I had sometimes chanced on the coral-red clusters of the woody nightshade﻿—the bittersweet, and had afterwards seen it in blossom.
+It may be that only a part of my mind was fully awake, while the rest dreamed on.
+
+===Chinese===
+
+我的心终于仿佛把念头倒空了；天黑之前，一个“我”坐在眼睛的窗后，浑然不觉悲、不觉绝望，茫茫然望着那片安宁与美。夜行的生灵开始在草莽与棘丛里骚动；薄雾升起。我守望了一阵，直到知觉离我而去，睡去。
+再醒来时，一弯残缺畸形的月悬在园子上空，我的心静止、清朗、空空。空得仿佛历经万古，我才重新入世。夜的银色静谧里，有翼的影子绕着我、在我头顶盘旋，以疯狂、尖锐的鸣声刺破空气。我的视力出奇地锐利有力，平静地仰望上去，有一阵还当那些鸟是燕子。我懒懒望着它们，几乎分不清它们是真是心中的造物。
+它们在月光温润的光焰里疾掠、俯冲，张着喙，振翅嗡嗡，在纹丝不动的牧场上空扫荡、摇曳、翻滚；猎物是那些幽灵般扑闪、羽状翅的蛾子。终于，近旁一阵连续的“轧轧”声，像响板般的聒噪，出卖了它们。我躺在孤独里，身处一群回旋飞舞的夜鹰之中——为数不多，却欢喜得忘乎所以——正当它们秋徙前夜。
+如今我只能凭着模糊难解的记忆摸索前行。也许是这些狂喜之鸟的癫狂兴奋，把我唤醒进那个我太熟悉的夜之后，又倾洒进我不设防的心。我又站在离池岸几步远的地方，睁着圆圆的、警醒的眼，仰望月光下一丛颠茄——有毒的花期已过，枝头垂着黑亮、樱桃似的浆果。我不记得清醒时可曾留意过旺德斯洛里的这种毒物，虽说在旧日快活的园中踏勘里，我偶尔撞见过欧白英珊瑚红的果串——那“苦甜藤”——后来也见过它开花。
+也许，我的心只有一角全然醒着，其余部分还在梦。
+
+===Original===
+
+Yet, as I strive to return in imagination to that solitary hour, I am certain that a complete realization was mine of the power distilled into those alluring light-glossed berries; and, slave of my drowsy senses, I fixed gaze and appetite on them as though, from childhood up, they had been my one greed and desire. Even then, as if for proof that they were real, my eyes wandered; recognized, low in the west, glaring Altair amid the faint outspread wings of Aquila; pondered on the spark-like radiance struck out by the moonbeams from the fragments of tile that protruded here and there from the crumbling wall beyond the pool; and softly returned once more to the evil bush.
+Then, for an instant, I fancied that out of the nearer shadows a half-seen form had stolen up close behind me, and was watching me. Fancy or not, it caused me no fear. I turned about where I stood, and from this gentle eminence scanned the immense autumnal garden with its coursing night-birds and distant motionless woods. No; I was alone; by myself; conscious only of an unfathomable quiet; and I stooped and took up one of the ripe fruits that had fallen to the ground. “Ah, ah!” called a faraway voice within me. “Ah, ah! What are you at now?”﻿—a voice like none I had ever heard in the world until that moment. Yet I raised the fruit to my lips.
+Its bitter juices jetted out upon cheek, mouth, and tongue, forever staining me with their dye. Their very rancour shocked my body wide awake. Struck suddenly through with frightful cold and terror, I flung the vile thing down, and scoured my mouth with the draggled hem of my skirt. “Oh God! oh God!” I cried; then turned, ran a few steps, tripped, turned back and cast myself down, crushing my eyes with my hands; and in helpless confusion began to pray.
+Minutes, hours, passed﻿—I know not. But at last, with throat parched and swollen, and hands and cheeks and scalp throbbing with an unnatural heat, I raised my eyes. Two moons were in the sky, hideously revolving amid interwoven arcs of coloured light, and running backward and forward. I called out in the silence. A gigantic nightjar swirled on me, plucking at my hair. A maddening vertigo seized me. I went stumbling and staggering down to my stone and drenched head and breast in the flashing black and silver water.
+It was a momentary refreshment, and in its influence memory began droning of the past.
+
+===Chinese===
+
+然而，当我竭力在想象中重返那孤独的时刻，我确知：那些光泽诱人的浆果里蒸馏出的力量，我当时是完全明了的；而我，成了昏沉感官的奴隶，把目光和馋欲都钉在它们上头，仿佛自幼年起它们便是我唯一的贪念与渴望。即便那样，像是为了求证它们是真，我的眼睛也曾游移；在西天低处，认出了天鹰座淡淡舒展的双翼间那颗灼灼的河鼓二；端详月光从池那边残墙间处处探出的碎瓦上击出的火花般的光芒；然后又软软地回到那丛恶灌木上。
+随后，有一瞬，我恍惚觉得近处的暗影里溜出一个半明半昧的身影，潜到我背后，正注视我。是真是幻，都吓不着我。我在原地转过身，从这道温缓的高地上扫视无垠的秋园——夜鸟疾飞，远处林木凝然不动。不；我独自一人；只我一个人；只觉出一种无底的寂静；我俯身拾起一颗落在地上的熟果。“啊，啊！”我体内一个遥远的声音唤道。“啊，啊！你这是在做什么？”——那嗓音，此前我在世上从未听过。可我还是把果子举到了唇边。
+苦汁喷射到我的脸颊、口腔和舌上，用它的染料把我永远渍污了。那股烈烈的苦恶，把我周身激得彻底清醒。一阵彻骨的寒与恐怖蓦地穿透我，我把那可憎的东西摔在地上，用湿拖的裙裾猛擦嘴。“哦上帝！哦上帝！”我喊；随即转身，跑了几步，绊倒，又折回来扑倒在地，双手死死压住眼睛；在无措的慌乱里开始祷告。
+几分钟，几小时，过去了——我不知多久。终于，喉咙干肿，手、颊和头皮随着一股不自然的热突突跳着，我抬起了眼。天上有两轮月亮，在交织的彩色光弧间可怖地旋转，忽前忽后。我在寂静里喊出声。一只巨大的夜鹰朝我盘旋扑来，扯我的头发。一阵令人发狂的眩晕攋住我。我跌跌撞撞挪到我的石头上，把头和胸口浸进黑银闪烁的水里。
+那只是一晌的清凉；在它的余荫里，记忆开始嗡嗡地低诉往昔。
+
+===Original===
+
+Confused abhorrent images mocked my helpless dreamings. There was a place﻿—beyond﻿—out of these shadows, unattainable. A piercing, vindictive voice was calling me. No hope now. I was damned. In senseless hallucination I began systematically, laboriously, a frenzied search. Leaf, pebble, crawling night-creature﻿—with slow, animal-like care, I turned them over one by one, seeking and seeking.
+
+===Chinese===
+
+混乱而可憎的影像，嘲弄我无助的梦。有一个地方——在彼岸——在这些暗影之外，不可企及。一个尖利的、挟怨的声音在唤我。如今没有指望了。我遭了天罚。在失去知觉的幻觉里，我开始了一场有条不紊、艰苦卓绝、疯狂至极的搜寻。叶片、卵石、爬行的夜虫——我用动物般迟缓的细心，把它们一一翻过来，寻啊，寻啊。
+
+## Lyndsey / 琳德赛
+===Original===
+
+
+
+===Chinese===
+
+琳德赛
+
+### LV / 五十五
+===Original===
+
+And yet again I pause﻿—long after these last words were written﻿—to look back across the intervening years at that young woman. What, indeed, was her insane mind seeking: what assurance, reconciliation? I know not, but there she herself was found, nails worn to the quick, feet shoeless, a hunted anatomy. Her fret and fever were to pass away; but what has all this experience done for me?﻿—that wildest, happiest, cruellest, dearest, blackest twelvemonth of my life? One more unanswerable question. But, thank God, I live on; have even finished the task I set myself; and in spite of fits and moods of depression, distaste, and weariness, have been happy in it. Even when most contemptuous and ashamed of myself, I have still found comfort in the belief that truth is a wholesome medicine, though in essence it be humanly unattainable. And my work has taught me this too﻿—not to fret so foolishly as once I did, at being small and insignificant in body; to fear a great deal more remaining pygmy-minded, and pygmy-spirited. I used to try to set myself against the World﻿—but no need to enter further into that. We *cannot* see ourselves as others see us, but that is no excuse for not wearing spectacles; and even up here, in my peaceful lonely old Stonecote, I must beware of a mind swept and garnished. Moreover my hour must come again: and his.
+That being so, of this I am certain; that it will be impossible to free myself, to escape from this world, unless in peace and amity I can take every shred of it, every friend and every enemy, all that these eyes have seen, these senses discovered with me. I *know* that. And perhaps for that very reason, in spite of the loving gratitude that overcomes me at the thought of what my existence might have been, I sometimes dread the ease and quiet and seclusion in which I live. And this tale itself? As Mrs. Monnerie had said, what is it but once more to have drifted into being on show again﻿—in a book? That is so; and so I must leave it, hoping against hope that one friend at any rate will consent in his love and wisdom to take me seriously, and to remember me, not with scorn or even with pity, but as if, life for life, we had shared the world on equal terms.
+M.
+
+===Chinese===
+
+而这些字写就许久之后，我又一次停笔——回望隔在中间的那些年，望向那个年轻女子。她那颗疯狂的头脑，究竟在寻找什么：什么担保，什么和解？我不知道。可她自己，就在那里被人寻见：指甲磨秃见肉，双脚无鞋，一副被追猎的骸骨。她的焦灼与热病终将过去；可这一番经历，又为我留下了什么？——我那一生中最狂放、最幸福、最残酷、最亲爱、最黑暗的十二个月？又一个无从作答的问题。但感谢上帝，我还活着；甚至完成了我自己定下的功课；纵有阵阵的消沉、厌倦与疲怠，我在其中仍是幸福的。哪怕最鄙夷自己、最羞惭的时候，我也仍能从这一信念里得安慰：真相是一剂良药，尽管它本质上非人力所能企及。这份功课还教会我——不再像我从前那样，为身体的细小卑微愚魯地焦心；倒是更怕心智侏儒、性灵侏儒得多。我从前总想同这世界对着干——那就不必多说了。我们*不可能*像旁人看我们那样看见自己，可这并不是不戴眼镜的借口；况且哪怕在这高处的、我安宁孤寂的老斯通科特，我也得提防一颗打扫得空空荡荡、装点得体体面面的心。何况，我的时辰必会再来：他的也是。
+既然如此，这一点我便确信：若不能在平和与亲睦中携上这世界的一丝一缕——每一位朋友、每一位仇敌、这双眼睛见过的一切、这些感官同我一道发现的一切——我便不可能脱身，不可能逃离这个世界。这我*知道*。也许正因如此，一想到我的存在本可能何等模样，感激与爱便涌上心头；可有时，我又惧怕我此刻所享的安闲、静谧与幽居。而这一篇故事呢？正如莫纳里太太所说：它算什么，不过是又一次漂流到被观看的境地——在一本书里？确是如此；那我就这样把它留下，怀着无望之望：至少还有一位朋友，肯以他的爱与智慧把我当真，肯记起我——不带轻蔑，甚至也不带怜悯，而是仿佛，生命对生命，我们曾以平等的身分共享过这个世界。
+M.
+
+## Endnotes / 尾注
+===Original===
+
+1. To be truthful, this is not my family motto (*nor* crest); but the real motto seemed a little too satirical to share with Mrs. Monnerie; and however overweening its substitute may appear, I have now hopes, and now misgivings, that it is true. ↩︎
+
+===Chinese===
+
+1. 说实话，这并非我家的家训（纹章也*不*是）；只是真正的家训拿去同莫纳里太太分享，未免太带讥诮；而这替代的一条不管显得多么自负，我如今时而怀着指望、时而生出疑惧，但愿它属实。 ↩︎

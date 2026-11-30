@@ -1,3 +1,61 @@
+===Original===
+To
+
+**G. Calthrop**
+
+with a good deal of gratitude
+
+===Chinese===
+谨以
+
+**G. 卡尔索普（G. Calthrop）**
+
+满怀感激之意
+
+## Dramatis Personae / 剧中人物
+
+===Original===
+- Preston
+
+- Helen Saville
+
+- Pauncefort Quentin
+
+- Clara Hibbert
+
+- Florence Lancaster
+
+- Tom Veryan
+
+- Nicky Lancaster
+
+- David Lancaster
+
+- Bunty Mainwaring
+
+- Bruce Fairlight
+
+===Chinese===
+- 普雷斯顿（Preston）
+
+- 海伦·萨维尔（Helen Saville）
+
+- 庞斯福特·昆廷（Pauncefort Quentin）
+
+- 克拉拉·希伯特（Clara Hibbert）
+
+- 弗洛伦斯·兰开斯特（Florence Lancaster）
+
+- 汤姆·维里安（Tom Veryan）
+
+- 尼基·兰开斯特（Nicky Lancaster）
+
+- 大卫·兰开斯特（David Lancaster）
+
+- 邦蒂·曼纳林（Bunty Mainwaring）
+
+- 布鲁斯·费尔莱特（Bruce Fairlight）
+
 ## Act I / 第一幕
 
 ===Original===
@@ -7021,61 +7079,3 @@ That doesn’t make it any better.
 *（她一动不动地坐着，直勾勾望着前方——泪水顺着双颊滚落，一只手机械地抚着尼基的头发，想让他平静下来。）*
 
 *（幕落。）*
-
-===Original===
-To
-
-**G. Calthrop**
-
-with a good deal of gratitude
-
-===Chinese===
-谨以
-
-**G. 卡尔索普（G. Calthrop）**
-
-满怀感激之意
-
-## Dramatis Personae / 剧中人物
-
-===Original===
-- Preston
-
-- Helen Saville
-
-- Pauncefort Quentin
-
-- Clara Hibbert
-
-- Florence Lancaster
-
-- Tom Veryan
-
-- Nicky Lancaster
-
-- David Lancaster
-
-- Bunty Mainwaring
-
-- Bruce Fairlight
-
-===Chinese===
-- 普雷斯顿（Preston）
-
-- 海伦·萨维尔（Helen Saville）
-
-- 庞斯福特·昆廷（Pauncefort Quentin）
-
-- 克拉拉·希伯特（Clara Hibbert）
-
-- 弗洛伦斯·兰开斯特（Florence Lancaster）
-
-- 汤姆·维里安（Tom Veryan）
-
-- 尼基·兰开斯特（Nicky Lancaster）
-
-- 大卫·兰开斯特（David Lancaster）
-
-- 邦蒂·曼纳林（Bunty Mainwaring）
-
-- 布鲁斯·费尔莱特（Bruce Fairlight）

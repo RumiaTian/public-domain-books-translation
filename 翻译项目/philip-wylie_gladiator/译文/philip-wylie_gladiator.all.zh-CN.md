@@ -1,3 +1,13 @@
+===Original===
+For
+
+			**Michael Shepard**
+
+===Chinese===
+献给
+
+			**迈克尔·谢泼德（Michael Shepard）**
+
 ## I / 一
 
 ===Original===
@@ -8767,13 +8777,3 @@ After three days of frantic searching, Daniel Hardin came upon the incredible pa
 疯狂搜寻了三天之后，丹尼尔·哈丁撞见了那条穿越丛林的、令人难以置信的通道，循着它一路走到山顶。在那里他找到了雨果·丹纳焦黑的尸身，面朝下卧着。他的衣衫已烧成灰烬，一小堆积灰便是那些笔记本的全部遗存。发现这一切之后，哈丁教授禁不住抬头望了一眼太阳和天空。他的面容悲戚而惶惑。
 
 「我们把他运到那边的乌克托托尔安葬，」他终于开口；「然后——工作将继续下去。」
-
-===Original===
-For
-
-			**Michael Shepard**
-
-===Chinese===
-献给
-
-			**迈克尔·谢泼德（Michael Shepard）**

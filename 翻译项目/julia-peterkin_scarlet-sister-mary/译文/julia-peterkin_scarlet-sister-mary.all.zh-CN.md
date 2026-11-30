@@ -1,3 +1,13 @@
+===Original===
+To
+
+			**William George Peterkin**
+
+===Chinese===
+献给
+
+			**威廉·乔治·彼得金**（William George Peterkin）
+
 ## I / 第一章
 
 ===Original===
@@ -7181,13 +7191,3 @@ Mary looked straight into his eyes and smiled as she shook her head.
 玛丽直直望进他的眼睛，一边摇头一边笑了。
 
 「你要用的时候，我借给你，老爹，可我不能把我的爱情符咒白白送人。它是我如今用来保住年轻的全部家当了。」
-
-===Original===
-To
-
-			**William George Peterkin**
-
-===Chinese===
-献给
-
-			**威廉·乔治·彼得金**（William George Peterkin）

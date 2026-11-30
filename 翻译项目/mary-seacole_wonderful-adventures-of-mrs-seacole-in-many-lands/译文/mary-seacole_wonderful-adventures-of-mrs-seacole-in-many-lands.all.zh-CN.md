@@ -1,65 +1,3 @@
-## Conclusion / 结语
-
-===Original===
-I did not return to England by the most direct route, but took the opportunity of seeing more of men and manners in yet other lands. Arrived in England at last, we set to work bravely at Aldershott to retrieve our fallen fortunes, and stem off the ruin originated in the Crimea, but all in vain; and at last defeated by fortune, but not I think disgraced, we were obliged to capitulate on very honourable conditions. In plain truth, the old Crimean firm of Seacole and Day was dissolved finally, and its partners had to recommence the world anew. And so ended *our* campaign. One of us started only the other day for the Antipodes, while the other is ready to take any journey to any place where a stout heart and two experienced hands may be of use.
-
-Perhaps it would be right if I were to express more shame and annoyance than I really feel at the pecuniarily disastrous issue of my Crimean adventures, but I cannot﻿—I really cannot. When I would try and feel ashamed of myself for being poor and helpless, I only experience a glow of pride at the other and more pleasing events of my career; when I think of the few whom I failed to pay in full (and so far from blaming me some of them are now my firmest friends), I cannot help remembering also the many who profess themselves indebted to me.
-
-===Chinese===
-我不是取最直接的路回英国的，而是趁此机会，再到些别的国度，多看看世人与风土。终于抵达英国后，我们雄心勃勃地在奥尔德肖特（Aldershott）重整旗鼓，想挽回败落的家业，堵住在克里米亚种下的祸根，可一切徒劳；最后，我们被命运击垮——但我想并无辱没名誉——不得不在十分体面的条件下投降了事。说白了，克里米亚的老商号「西科尔与戴」就此彻底解散，合伙人只得从头另起炉灶。我们这场征战就这样收了场。一位合伙人前些天刚动身去了对跖之地（the Antipodes，即澳洲），另一位呢，随时准备上路，去任何地方——只要一颗结实的心和两只历练过的手用得上。
-
-倘若我对克里米亚冒险在钱财上的惨淡结局，表现出比真实感受更多的羞愧与懊恼，或许才算得体；可我不能——实在不能。当我试着为自己的穷困无助害臊时，心里反而涌起一阵自豪的热流，为的是我生涯里那些更愉快的遭际；想起少数几个我没能够全额偿付的人（他们非但不怪我，有几个如今还是我最铁的朋友），我便不由得也想起那许多自称欠着我情的人。
-
-===Original===
-Let me, in as few words as possible, state the results of my Crimean campaign. To be sure, I returned from it shaken in health. I came home wounded, as many others did. Few constitutions, indeed, were the better for those winters before Sebastopol, and I was too hard worked not to feel their effects; for a little labour fatigues me now﻿—I cannot watch by sickbeds as I could﻿—a week’s want of rest quite knocks me up now. Then I returned bankrupt in fortune. Whereas others in my position may have come back to England rich and prosperous, I found myself poor﻿—beggared. So few words can tell what I have lost.
-
-But what have I gained? I should need a volume to describe that fairly; so much is it, and so cheaply purchased by suffering ten times worse than what I have experienced. I have more than once heard people say that they would gladly suffer illness to enjoy the delights of convalescence, and so, by enduring a few days’ pain, gain the tender love of relatives and sympathy of friends. And on this principle I rejoice in the trials which have borne me such pleasures as those I now enjoy, for wherever I go I am sure to meet some smiling face; every step I take in the crowded London streets may bring me in contact with some friend, forgotten by me, perhaps, but who soon reminds me of our old life before Sebastopol; it seems very long ago now, when I was of use to him and he to me.
-
-===Chinese===
-让我用尽量少的几句话，交代我克里米亚征战的成绩。的确，我回来时身体垮了。我是带着伤回家的，同其他许多人一样。说实话，谁的身子骨经得起塞瓦斯托波尔城前那几个冬天还更好？我操劳过度，不可能不落下印记；如今一点小劳作就叫我不堪疲倦——再不能像从前那样守在病榻边——缺上一星期的觉，就能把我彻底撂倒。其次，我回来时钱财上破了产。别人处在我这位置，或许个个衣锦还乡、富足兴旺，我却发现自己一贫如洗——彻底赤贫。寥寥数语，就道尽了我的所失。
-
-可我得了什么呢？要公道地说清这个，恐怕得写上一整卷书；所得如此之多，而代价不过是比我经历过的苦十倍的苦难——何其廉价。我不止一次听人说，他们甘愿生病，好享受康复的欢愉，好以忍受几日的疼痛，换来亲人的疼爱与朋友的同情。循着这个道理，我为那些磨难而欢喜，正是它们给我带来了如今享受的这些快乐；因为无论走到哪里，我准会撞见一张笑脸；在伦敦拥挤的街头，我每走一步，都可能遇见哪位朋友——或许我已忘了他，他很快便提醒我想起我们在塞瓦斯托波尔城前的旧日生涯；如今想来恍如隔世，那时我于他有助，他于我有用。
-
-===Original===
-Where, indeed, do I not find friends. In omnibuses, in river steamboats, in places of public amusement, in quiet streets and courts, where taking shortcuts I lose my way ofttimes, spring up old familiar faces to remind me of the months spent on Spring Hill. The sentries at Whitehall relax from the discharge of their important duty of guarding nothing to give me a smile of recognition; the very newspaper offices look friendly as I pass them by; busy Printing-house Yard puts on a cheering smile, and the *Punch* office in Fleet Street sometimes laughs outright. Now, would all this have happened if I had returned to England a rich woman? Surely not.
-
-A few words more ere I bring these egotistical remarks to a close. It is naturally with feelings of pride and pleasure that I allude to the committee recently organized to aid me; and if I indulge in the vanity of placing their names before my readers, it is simply because every one of the following noblemen and gentlemen knew me in the Crimea, and by consenting to assist me now record publicly their opinion of my services there. And yet I may reasonably on other grounds be proud of the fact, that it has been stated publicly that my present embarrassments originated in my charities and incessant labours among the army, by
-
-- Major-General Lord Rokeby, K.C.B.
-- H.S.H. Prince Edward of Saxe Weimar, C.B.
-- His Grace the Duke of Wellington.
-- His Grace the Duke of Newcastle.
-- The Right Hon. Lord Ward.
-- General Sir John Burgoyne, K.C.B.
-- Major-General Sir Richard Airey, K.C.B.
-- Rear-Admiral Sir Stephen Lushington, K.C.B.
-- Colonel M’Murdo, C.B.
-- Colonel Chapman, C.B.
-- Lieutenant-Colonel Ridley, C.B.
-- Major the Hon. F. Keane.
-- W. H. Russell, Esq. (*Times* Correspondent).
-- W. T. Doyne, Esq.
-
-===Chinese===
-说真的，哪里没有我的朋友呢？在公共马车上，在河轮上，在公共游乐场里，在僻静的街巷和院落——抄近道时我常常在那儿迷路——一张张熟悉的老面孔会突然冒出来，让我想起斯普林希尔上的岁月。白厅（Whitehall）的哨兵，也从他们守着空无一物的重大职责里缓过神来，朝我投来相识的微笑；连报馆的门面，我走过时也显得友善；忙碌的印刷所院子（Printing-house Yard）堆起鼓舞人的笑意，舰队街（Fleet Street）的《笨拙》编辑部有时索性大笑出声。喏，倘若我是作为阔太太回英国的，这一切还会发生吗？断然不会。
-
-收住这些自夸的话之前，再啰嗦几句。提到新近成立来资助我的委员会，我心里自然是又骄傲又欢喜；倘若我放纵这点虚荣，把他们的名字陈列在读者面前，那仅仅因为，下列每一位贵族和绅士都在克里米亚认识我，他们慨然允诺相助，即是公开记录下他们对我当年效劳的评断。而这件事，我还有另一层理由引以为豪：已有公开的说法道明，我今日的窘迫，正源于我对大军的慈善施与和不辍劳瘁。签名者如下：——
-
-- 少将罗克比勋爵（Major-General Lord Rokeby, K.C.B.）
-- 萨克森-魏玛的爱德华亲王殿下（H.S.H. Prince Edward of Saxe Weimar, C.B.）
-- 威灵顿公爵阁下（His Grace the Duke of Wellington）
-- 纽卡斯尔公爵阁下（His Grace the Duke of Newcastle）
-- 沃德勋爵阁下（The Right Hon. Lord Ward）
-- 上将约翰·伯戈因爵士（General Sir John Burgoyne, K.C.B.）
-- 少将理查德·艾尔利爵士（Major-General Sir Richard Airey, K.C.B.）
-- 海军少将斯蒂芬·卢欣顿爵士（Rear-Admiral Sir Stephen Lushington, K.C.B.）
-- 麦克默多上校（Colonel M'Murdo, C.B.）
-- 查普曼上校（Colonel Chapman, C.B.）
-- 里德利中校（Lieutenant-Colonel Ridley, C.B.）
-- 贵族 F. 基恩少校（Major the Hon. F. Keane）
-- W. H. 拉塞尔先生（《泰晤士报》记者）
-- W. T. 多因先生（W. T. Doyne）
-
 ===Original===
 Dedicated, by permission, 
 
@@ -82,15 +20,31 @@ Mary Seacole.
 卑微而万分感激的仆人
 玛丽·西科尔
 
-## Endnotes / 尾注
+## To the Reader / 致读者
 
 ===Original===
-1. Mrs. Seacole very likely refers to Macbeth. But it was the witches he abused. —Ed. ↩︎
-2. Subsequently I saw much of Miss Nightingale, at Balaclava. ↩︎
+I should have thought that no preface would have been required to introduce Mrs. Seacole to the British public, or to recommend a book which must, from the circumstances in which the subject of it was placed, be unique in literature.
+
+If singleness of heart, true charity, and Christian works; if trials and sufferings, dangers and perils, encountered boldly by a helpless woman on her errand of mercy in the camp and in the battlefield, can excite sympathy or move curiosity, Mary Seacole will have many friends and many readers.
 
 ===Chinese===
-1. 西科尔夫人所指极可能是《麦克白》（Macbeth）。但他咒骂的是那几个女巫。——编者 ↩︎
-2. 后来在巴拉克拉瓦，我常常见到南丁格尔小姐。 ↩︎
+我本以为，要把西科尔夫人介绍给英国公众，本不需要任何序言；要推荐这样一本书，也无需多言——考虑到书中主人公当时所处的境况，它在文学中必然是独一无二的。
+
+倘若赤诚之心、真正的仁爱、基督徒的善行；倘若一位孤立无援的女子，在军营中、在战场上，怀着慈悲使命勇敢迎受的种种磨难与苦楚、危险与艰险——倘若这些能够激起同情、打动好奇之心，那么玛丽·西科尔将会有许多朋友、许多读者。
+
+===Original===
+She is no Anna Comnena, who presents us with a verbose history, but a plain truth-speaking woman, who has lived an adventurous life amid scenes which have never yet found a historian among the actors on the stage where they passed.
+
+I have witnessed her devotion and her courage; I have already borne testimony to her services to all who needed them. She is the first who has redeemed the name of "sutler" from the suspicion of worthlessness, mercenary baseness, and plunder; and I trust that England will not forget one who nursed her sick, who sought out her wounded to aid and succour them, and who performed the last offices for some of her illustrious dead.
+
+W. H. Russell.
+
+===Chinese===
+她不是安娜·科穆宁娜（Anna Comnena），给我们捧出一部絮絮叨叨的史书；她是一个朴实的、说实话的女人，在种种奇险的经历中生活过——而那些场景，虽曾有演员亲身登台，却还从未出过一位演员之中的历史学家。
+
+我亲眼见证了她的奉献与她的勇气；对于她向一切需要帮助之人提供的援手，我已经作过证。她是第一个为「随军商贩」（sutler）这个名号洗刷嫌疑的人——那嫌疑即无用、唯利是图的卑劣与趁乱劫掠；而且我相信，英国不会忘记这样一个人：她护理过英国的病患，寻访过英国的伤员去扶助救济他们，还为英国几位显赫的亡者料理了最后的身后之事。
+
+W. H. 罗素（W. H. Russell）
 
 ## I / I
 
@@ -395,178 +349,6 @@ The agitation and excitement of this scene had affected me as no previous horror
 那正是霍乱最猖獗的时候，他却丢下——也许有什么要紧营生——妻子和一家老小，去巴拿马待三天。他走后第二天，瘟疫便在他家中发作，立刻就需要我出力了。我发现那凄凄惶惶的一家人陷入了极大的惊恐，忙来忙去也只是对着一个穿黑色法衣的粗俗黑人神父祷告；那神父跪在西班牙太太的卧榻旁，（轮着他）向克鲁塞斯某位得宠的圣徒祈祷。患者是个美丽的妇人，霍乱正凶猛地发作，身边无人相助，甚至连她怀里那个被大家准许她留着的小孩子，也无人从她臂弯里接过去。在她相对缓解的间歇里，她对圣母、对丈夫的声声哭喊，听得人肝肠寸断。我费了九牛二虎之力，才轰走那愚蠢的神父和他同样愚蠢的信众，能为病人做的，我尽力做了。可实在太少，没过多久，那位毫不知情的西班牙人便做了鳏夫。随后当局来收尸。她的亲属和仆役，老老少少，对这闯入所表现的暴怒与绝望，我从未见过——他们愤恨的是：她生前何等尊贵，死后竟要像她本就是的、那可怜又可怜的泥土一样进坟墓。他们下令顶住大门，抵挡前来履行这不愉快差事的苦役队；正当所有人都忙着给那无知无觉的尸体穿戴最华丽的衣饰时，没有一个人理会我抱着那个没了娘的孩子俯在火边——孩子正快步赶去追随它死去的母亲。我不止一次设法脱身，因为我觉得比在任何类似的惨景中都要恶心难受；但发觉无路可出，我便转过身去背对他们，照料那垂死的孩子。直到听见吩咐放掩埋队进来，我才留意起他们的举动——这时我才发现，他们已给尸体穿上了华贵的白缎子，头上簪满了花。
 
 这一场面的激动与刺激，对我胜过了此前任何一场恐怖，我不由得疑心，那些我在别人身上再熟悉不过的症状，正在我自己身上显形。我把垂死的婴儿交给它的亲属照管（那位西班牙人回来时，发现自己妻死子亡），便匆匆赶回兄弟家。一到那里，我就感到一阵不适的寒意袭来，立刻上了床。其他症状接踵而至，天黑之前，我已完全明白：终于轮到我了，霍乱找上了我——也许，找上了它在克鲁塞斯最大的对头。
-
-## IX / IX
-
-===Original===
-Voyage to Constantinople—Malta—Gibraltar—Constantinople, and what I thought of it—Visit to Scutari Hospital—Miss Nightingale.
-
-I am not going to risk the danger of wearying the reader with a long account of the voyage to Constantinople, already worn threadbare by book-making tourists. It was a very interesting one, and, as I am a good sailor, I had not even the temporary horrors of seasickness to mar it. The weather, although cold, was fine, and the sea good-humouredly calm, and I enjoyed the voyage amazingly. And as day by day we drew nearer to the scene of action, my doubts of success grew less and less, until I had a conviction of the rightness of the step I had taken, which would have carried me buoyantly through any difficulties.
-
-On the way, of course, I was called up from my berth at an unreasonable hour to gaze upon the Cape of St. Vincent, and expected to feel duly impressed when the long bay where Trafalgar's fight was won came in view, with the white convent walls on the cliffs above bathed in the early sunlight. I never failed to take an almost childish interest in the signals which passed between the *Hollander* and the fleet of vessels whose sails whitened the track to and from the Crimea, trying to puzzle out the language these children of the ocean spoke in their hurried course, and wondering whether any, or what sufficiently important thing *could* happen which would warrant their stopping on their busy way.
-
-===Chinese===
-君士坦丁堡之旅——马耳他——直布罗陀——君士坦丁堡，以及我对它的观感——探访斯库塔里医院——南丁格尔小姐。
-
-我不打算冒乏倒读者的险，把去君士坦丁堡（Constantinople）的航程细细道来——出书攒稿子的游客们早把它写烂了。这一路十分有趣，而且我天生不晕船，连晕船那点暂时的罪也没受，旅程毫无瑕疵。天气虽冷却晴好，海面脾气好得风平浪静，这一程我过得快活极了。而随着我们一天天驶近战场，我对成败的疑虑也一天天消减，直到我笃信自己迈出的这一步没有走错——这份笃信，本可以轻快地驮着我越过任何艰难。
-
-一路上，我照例在不成体统的时辰被人从铺位上叫起来，去瞻望圣文森特角（Cape of St. Vincent）；特拉法尔加大捷赢得的那道长湾映入眼帘时，我还被指望要肃然起敬一番——崖顶白色的修道院高墙，正浸在清晨的日光里。「荷兰人号」同那些帆船队之间的旗语，我一向抱着近乎孩子气的兴致盯住不放——那些船帆把往来克里米亚的航道染得雪白；我总想猜出这些海洋的儿女们行色匆匆间说的是什么话，又纳闷究竟有没有、有什么了不得的大事*当真*会发生，值得他们在忙碌的航程中停一停船。
-
-===Original===
-We spent a short time at Gibraltar, and you may imagine that I was soon on shore making the best use of the few hours' reprieve granted to the *Hollander*'s weary engines. I had an idea that I should do better alone, so I declined all offers of companionship, and selecting a brisk young fellow from the mob of cicerones who offered their services, saw more of the art of fortification in an hour or so than I could understand in as many years. The pleasure was rather fatiguing, and I was not sorry to return to the marketplace, where I stood curiously watching its strange and motley population. While so engaged, I heard for the first time an exclamation which became familiar enough to me afterwards.
-
-"Why, bless my soul, old fellow, if this is not our good old Mother Seacole!" I turned round, and saw two officers, whose features, set in a broad frame of Crimean beard, I had some difficulty in recognising. But I soon remembered that they were two of the 48th, who had been often in my house at Kingston. Glad were the kindhearted fellows, and not a little surprised withal, to meet their old hostess in the marketplace of Gibraltar, bound for the scene of action which they had left invalided; and it was not long before we were talking old times over some wine—Spanish, I suppose—but it was very nasty.
-
-===Chinese===
-我们在直布罗陀（Gibraltar）作短暂停留，你可以想象，我很快便上了岸，把赏给「荷兰人号」疲惫机器的这几个钟头缓刑用到十足。我有个成见：独自一人逛得更划算，于是谢绝了一切作伴的美意，从那群蜂拥上前揽生意的导游里挑了个麻利的小伙子；个把钟头里，我看的筑城学问，比拿同样多的年头去钻研还多。这份乐趣相当累人，所以回到市集上我也不觉可惜；我站在那里，好奇地打量着市集上那群古怪、杂色的人群。正看着，我头一回听见了一声日后听熟了的惊呼。
-
-「哎呀，我的老天，老伙计，这不是咱们的好老人家西科尔妈妈吗！」我回过身，看见两位军官；他们的五官镶在一圈宽宽的克里米亚大胡子里，我费了些劲才认出来。但我很快想起，他们是第 48 团的两位，在金斯敦时常到我家来。这两位好心肠的汉子在直布罗陀的市集上撞见他们的老房东——正要奔赴他们养伤离开的那个战场——又惊又喜；不多时，我们便就着一瓶葡萄酒——我想是西班牙的——叙起旧来；那酒可真难喝。
-
-===Original===
-"And you are going to the front, old lady—you, of all people in the world?"
-
-"Why not, my sons?—won't they be glad to have me there?"
-
-"By Jove! yes, mother," answered one, an Irishman. "It isn't many women—God bless them!—we've had to spoil us out there. But it's not the place even for you, who know what hardship is. You'll never get a roof to cover you at Balaclava, nor on the road either." So they rattled on, telling me of the difficulties that were in store for me. But they could not shake my resolution.
-
-"Do you think I shall be of any use to you when I get there?"
-
-"Surely."
-
-"Then I'll go, were the place a hundred times worse than you describe it. Can't I rig up a hut with the packing-cases, and sleep, if need be, on straw, like Margery Daw?"
-
-So they laughed, and drank success to me, and to our next meeting; for, although they were going home invalided, the brave fellows' hearts were with their companions, for all the hardships they had passed through.
-
-===Chinese===
-「这么说你要上前线去了，老夫人——普天之下，偏偏是你？」
-
-「为什么不呢，我的儿子们？——他们在那边见了我，还不乐坏了？」
-
-「天哪！可不是嘛，妈妈，」其中一个答道，是个爱尔兰人。「疼我们、惯着我们的女人——上帝保佑她们！——在那边可没几个。可那地方连您也去不得，您是吃过苦的人哪。在巴拉克拉瓦，您休想找着一处遮头的屋顶，路上也一样。」他们就这样滔滔不绝，把等在前头的种种难处一一数给我听。可他们动摇不了我的决心。
-
-「你们觉得我到了那边，能帮上你们的忙吗？」
-
-「准能。」
-
-「那我就去，哪怕那地方比你们讲的再糟上一百倍。我难道不能拿包装箱搭个棚子，必要的话睡草铺，跟玛杰丽·多（Margery Daw）一个样？」
-
-他们于是大笑，为我的成功、为我们的重逢干了杯；因为这两位勇敢的汉子虽是伤病回国，心却还留在伙伴们身边——吃过的那些苦，一样也没有冷了它。
-
-===Original===
-We stopped at Malta also, where, of course, I landed, and stared about me, and submitted to be robbed by the lazy Maltese with all a traveller's resignation. Here, also, I met friends—some medical officers who had known me in Kingston; and one of them, Dr. F——, lately arrived from Scutari, gave me, when he heard my plans, a letter of introduction to Miss Nightingale, then hard at work, evoking order out of confusion, and bravely resisting the despotism of death, at the hospital of Scutari.
-
-So on, past beautiful islands and shores, until we are steaming against a swift current, and an adverse wind, between two tower-crested promontories of rock, which they tell me stand in Europe and in Asia, and are connected with some pretty tale of love in days long gone by. Ah! travel where a woman may, in the New World, or the Old, she meets this old, old tale everywhere. It is the one bond of sympathy which I have found existing in three quarters of the world alike. So on, until the cable rattles over the windlass, as the good ship's anchor plunges down fathoms deep into the blue waters of the Bosphorus—her voyage ended.
-
-===Chinese===
-我们在马耳他（Malta）也停了一站；我自然上了岸，四下里张望，又以旅人应有的顺从，任凭懒惰的马耳他人宰了一刀。在这里我又遇见了朋友——几位在金斯敦就认得我的军医；其中一位 F——医生（Dr. F——）刚从斯库塔里过来，一听我的计划，便给了我引荐信，把我引荐给南丁格尔小姐——她当时正在斯库塔里医院没日没夜地苦干，从一团乱麻中唤出秩序，勇敢地抗击着死神的暴虐。
-
-就这样继续前行，掠过美丽的岛屿和海岸，直到我们顶着一股湍急的洋流和逆风，在两座塔顶高耸的岩石海角之间破浪而行——他们告诉我，这两座海角，一座立在欧洲，一座立在亚洲，还连着一段久远年代里的旖旎情史。啊！一个女人走到哪里——新大陆也罢，旧大陆也罢——到处都撞见这段老而又老的故事。这是我发现的世界三大洲共通的那一条同情之链。就这样走下去，直到锚链哗啦啦卷过起锚机，好船的铁锚一头扎下几英寻深，落进博斯普鲁斯海峡（Bosphorus）的碧水——它的航程到头了。
-
-===Original===
-I do not think that Constantinople impressed me so much as I had expected; and I thought its streets would match those of Navy Bay not unfairly. The caïques, also, of which I had ample experience—for I spent six days here, wandering about Pera and Stamboul in the daytime, and returning to the *Hollander* at nightfall—might be made more safe and commodious for stout ladies, even if the process interfered a little with their ornament. Time and trouble combined have left me with a well-filled-out, portly form—the envy of many an angular Yankee female—and, more than once, it was in no slight danger of becoming too intimately acquainted with the temperature of the Bosphorus. But I will do the Turkish boatmen the justice to say that they were as politely careful of my safety as their astonishment and regard for the well-being of their caïques (which they appear to love as an Arab does his horse, or an Eskimo his dogs, and for the same reason perhaps) would admit. Somewhat surprised, also, seemed the cunning-eyed Greeks, who throng the streets of Pera, at the unprotected Creole woman, who took Constantinople so coolly (it would require something more to surprise her); while the grave English raised their eyebrows wonderingly, and the more vivacious French shrugged their pliant shoulders into the strangest contortions. I accepted it all as a compliment to a stout female tourist, neatly dressed in a red or yellow dress, a plain shawl of some other colour, and a simple straw wide-awake, with bright red streamers. I flatter myself that I woke up sundry sleepy-eyed Turks, who seemed to think that the great object of life was to avoid showing surprise at anything; while the Turkish women gathered around me, and jabbered about me, in the most flattering manner.
-
-How I ever succeeded in getting Mr. Day's letters from the Post-office, Constantinople, puzzles me now; but I did—and I shall ever regard my success as one of the great triumphs of my life. Their contents were not very cheering. He gave a very dreary account of Balaclava and of camp life, and almost dissuaded me from continuing my journey; but his last letter ended by giving me instructions as to the purchases I had best make, if I still determined upon making the adventure; so I forgot all the rest, and busied myself in laying in the stores he recommended.
-
-===Chinese===
-君士坦丁堡给我的印象，我看并没有我预想的那么深；依我看，它的街道同海军湾的比一比，也不算太落下风。那些土耳其小划艇（caïque）也是——这方面我经验十足，因为我在这里待了六天，白天在培拉（Pera）和斯坦布尔（Stamboul）四处游逛，日暮时分回「荷兰人号」上去——便是少点装饰，也大可以造得再稳当些、宽绰些，好容得下富态的太太们。岁月同操劳联手，给我留下了一副丰腴富态的身段——叫多少瘦骨嶙峋的北方佬女人眼红——而这身段不止一回，险些同博斯普鲁斯海峡的水温结下太亲密的交情。不过我得为土耳其船夫说句公道话：在他们的惊愕、以及他们对小划艇安康的爱惜（他们爱那船，看来就像阿拉伯人爱他的马、爱斯基摩人爱他的狗，缘故或许也相同）容许的范围之内，他们待我的安全，实在是礼数周到之至。培拉街头熙熙攘攘、眼珠精明的希腊人，对这位把君士坦丁堡看得这样云淡风轻的无人护佑的克里奥尔女人（要惊动她，得来点更大的动静），似乎也颇为讶异；严肃的英国人惊奇地扬起眉毛，活泼些的法国人则把柔韧的肩膀耸成最古怪的形状。这一切，我都当作献给一位富态的女游客的恭维收下了——她穿一身红色或黄色的衣裙，打扮得清清爽爽，披一条别色的素披肩，戴一顶简朴的阔檐草帽（wide-awake），帽上飘着鲜红的帽带。我敢自夸，我惊醒了不少睡眼惺忪的土耳其人——他们似乎认定人生头等大事，便是不为任何事发吃惊之态；土耳其女人们则团团围住我，叽叽喳喳地议论我，那架势奉承极了。
-
-我到底是怎样从君士坦丁堡邮局取出戴先生的信的，如今想来还纳闷；可我取到了——而且我要永远把这份成功列为我生平的大捷之一。信的内容不太提气。他把巴拉克拉瓦和营中生活描得一片凄凉，几乎要劝我别再往下走了；可他最后一封信的结尾，还是交代了我若仍执意冒险、最好采买些什么；于是其余的我一概忘光，一门心思张罗他推荐的那些货色去了。
-
-===Original===
-But I found time, before I left the *Hollander*, to charter a crazy caicque, to carry me to Scutari, intending to present Dr. F——'s letter to Miss Nightingale.
-
-It was afternoon when the boatmen set me down in safety at the landing-place of Scutari, and I walked up the slight ascent, to the great dull-looking hospital. Thinking of the many noble fellows who had been borne, or had painfully crept along this path, only to die within that dreary building, I felt rather dull; and directly I entered the hospital, and came upon the long wards of sufferers, lying there so quiet and still, a rush of tears came to my eyes, and blotted out the sight for a few minutes. But I soon felt at home, and looked about me with great interest. The men were, many of them, very quiet. Some of the convalescent formed themselves into little groups around one who read a newspaper; others had books in their hands, or by their side, where they had fallen when slumber overtook the readers, while hospital orderlies moved to and fro, and now and then the female nurses, in their quiet uniform, passed noiselessly on some mission of kindness.
-
-===Chinese===
-但离开「荷兰人号」之前，我还匀得出工夫，雇了一条摇摇晃晃的小划艇送我去斯库塔里，打算把 F——医生的引荐信面呈南丁格尔小姐。
-
-船夫们把我平平安安送到斯库塔里码头时，已是下午；我走上那道缓坡，走向那座灰扑扑的大医院。想到多少高贵的汉子曾被抬着、或是一步一挪痛苦地爬过这条小路，只为进到那座阴惨惨的楼里死去，我心里便沉沉的；一进医院，撞见一条条长长的病房里躺着的病人，那样安静、那样一动不动，一股热泪涌上我的眼眶，好几分钟糊住了视线。但我很快就自在起来，兴味十足地四下打量。这些人里，许多都极安静。有些康复期的病人围着一位读报的，围成一小圈一小圈；别的手里拿着书，或是书落在身旁——读着读着睡着了，书就那么滑落；医院的勤务兵来来去去，身穿素净制服的女护士不时悄没声地走过，去办哪一桩善事。
-
-===Original===
-I was fortunate enough to find an old acquaintance, who accompanied me through the wards, and rendered it unnecessary for me to trouble the busy nurses. This was an old 97th man—a Sergeant T——, whom I had known in Kingston, and who was slowly recovering from an attack of dysentery, and making himself of use here until the doctors should let him go back and have another "shy at the Rooshians." He is very glad to meet me, and tells me his history very socially, and takes me to the bedsides of some comrades, who had also known me at Up-Park Camp. My poor fellows! how their eyes glisten when they light upon an old friend's face in these Turkish barracks—put to so sad a use, three thousand miles from home. Here is one of them—"hurt in the trenches," says the Sergeant, with shaven bandaged head, and bright, restless, Irish eyes, who hallooes out, "Mother Seacole! Mother Seacole!" in such an excited tone of voice; and when he has shaken hands a score of times, falls back upon his pillow very wearily. But I sit by his side, and try to cheer him with talk about the future, when he shall grow well, and see home, and hear them all thank him for what he has been helping to do, so that he grows all right in a few minutes; but, hearing that I am on the way to the front, gets excited again; for, you see, illness and weakness make these strong men as children, not least in the patient unmurmuring resignation with which they suffer. I think my Irish friend had an indistinct idea of a "muddle" somewhere, which had kept him for weeks on salt meat and biscuit, until it gave him the "scurvy," for he is very anxious that I should take over plenty of vegetables, of every sort. "And, oh! mother!"—and it is strange to hear his almost plaintive tone as he urges this—"take them plenty of eggs, mother; we never saw eggs over there."
-
-At some slight risk of giving offence, I cannot resist the temptation of lending a helping hand here and there—replacing a slipped bandage, or easing a stiff one. But I do not think anyone was offended; and one doctor, who had with some surprise and, at first, alarm on his face, watched me replace a bandage, which was giving pain, said, very kindly, when I had finished, "Thank you, ma'am."
-
-One thought never left my mind as I walked through the fearful miles of suffering in that great hospital. If it is so here, what must it not be at the scene of war—on the spot where the poor fellows are stricken down by pestilence or Russian bullets, and days and nights of agony must be passed before a woman's hand can dress their wounds. And I felt happy in the conviction that *I must* be useful three or four days nearer to their pressing wants than this.
-
-===Chinese===
-我运气好，寻到一位旧识，由他领着我在各病房穿行，省得我去搅扰那些忙得团团转的护士。这是第 97 团的一位老人马——T——中士（Sergeant T——），我在金斯敦就认得他；他害了一场痢疾，正在慢慢将养，趁医生放他回营再去「撩一回那帮俄佬」之前，在这里派些用场。他见了我高兴得很，一团热络地给我讲他的经历，又领我到几张病榻前——躺着的也都是在上帕克军营就认得我的人。我可怜的孩子们！在这座被派上这般悲惨用场的土耳其兵营里、在离家 3000 英里的地方，他们一照见一张老朋友的脸，眼睛便怎样地放光啊。这里就有一个——「堑壕里受的伤，」中士说——剃光的头缠着绷带，一双明亮不安分的爱尔兰眼睛，高声喊出来：「西科尔妈妈！西科尔妈妈！」那嗓门激动成那样；握了二十来回手之后，才乏乏地倒回枕上。我在他身边坐下，拿将来的日子宽他的心——说他好起来、回了家，听大家为着他出过力的这桩事业道谢——不出几分钟他便缓过来了；可一听说我正要上前线去，又激动起来；因为你们知道，疾病和虚弱把这些壮汉变回了孩子，尤其是他们受苦时那份不吭一声的忍耐顺从。我想，我这位爱尔兰朋友心里对某处的「一团乱子」有个模模糊糊的影子，就是那乱子叫他们一连几个礼拜嚼咸肉啃饼干，嚼出了「坏血病」；因为他千叮万嘱，要我带足各色蔬菜过去。「还有，哎呀，妈妈！」——他催这一条时，那近乎哀恳的声调听得人心酸——「给他们带足鸡蛋，妈妈；我们在那边从来没见过鸡蛋。」
-
-冒着些许开罪于人的风险，我抵制不了诱惑，这里那里搭一把手——把滑脱的绷带重新缠好，或是把缠得过紧的松上一松。但我看谁也没有见怪；有位医生，先是脸上带着几分惊奇、起初还有点惊慌，看我替一条勒得生痛的绷带换了位置；等我弄完，他很和气地说了一句：「谢谢您，太太。」
-
-走遍那座大医院里令人胆寒的、绵延数英里的苦难，有一个念头再没离开过我：这里尚且如此，到了战争的现场——那可怜人被瘟疫或俄国枪弹击倒的地方，要熬过几天几夜的剧痛，才等得到一双女人的手来裹伤——又该是怎样。而我心中笃定，我*必定*能在比这里近三四天路程的地方、对他们迫在眉睫的需要派上用场，这念头让我快活。
-
-===Original===
-It was growing late before I felt tired, or thought of leaving Scutari, and Dr. S——, another Jamaica friend, who had kindly borne me company for the last half-hour agreed with me that the caicque was not the safest conveyance by night on the Bosphorus, and recommended me to present my letter to Miss Nightingale, and perhaps a lodging for the night could be found for me. So, still under the Sergeant's patient guidance, we thread our way through passages and corridors, all used as sick-wards, until we reach the corner tower of the building, in which are the nurses' quarters.
-
-I think Mrs. B——, who saw me, felt more surprise than she could politely show (I never found women so quick to understand me as the men) when I handed her Dr. F——'s kind letter respecting me, and apologized for troubling Miss Nightingale. There is that in the Doctor's letter (he had been much at Scutari) which prevents my request being refused, and I am asked to wait until Miss Nightingale, whose every moment is valuable, can see me. Meanwhile Mrs. B. questions me very kindly, but with the same look of curiosity and surprise.
-
-What object has Mrs. Seacole in coming out? This is the purport of her questions. And I say, frankly, to be of use somewhere; for other considerations I had not, until necessity forced them upon me. Willingly, had they accepted me, I would have worked for the wounded, in return for bread and water. I fancy Mrs. B—— thought that I sought for employment at Scutari, for she said, very kindly—
-
-"Miss Nightingale has the entire management of our hospital staff, but I do not think that any vacancy—"
-
-"Excuse me, ma'am," I interrupt her with, "but I am bound for the front in a few days;" and my questioner leaves me, more surprised than ever. The room I waited in was used as a kitchen. Upon the stoves were cans of soup, broth, and arrowroot, while nurses passed in and out with noiseless tread and subdued manner. I thought many of them had that strange expression of the eyes which those who have gazed long on scenes of woe or horror seldom lose.
-
-===Chinese===
-等我觉出乏、想起该离开斯库塔里时，天色已晚；最后半个钟头一直好心陪着我的另一位牙买加朋友 S——医生（Dr. S——）也同意，夜里坐小划艇走博斯普鲁斯海峡实在算不得最稳妥的去处，便劝我把引荐信呈给南丁格尔小姐，兴许还能替我寻一处过夜的地方。于是，仍在那位中士耐心的引领下，我们穿行在一条条过道和长廊之间——它们全都充作了病房——最后到了大楼的角塔，护士们的住处便在那里。
-
-我想，出来见我的 B——夫人（Mrs. B——），心头的惊奇远多过礼数上显示得出的那份（我从不曾发现女人有男人那样快地读懂我）——当我把 F——医生写到我的那封好心的信递给她、为叨扰南丁格尔小姐致歉的时候。医生信里有些话（他在斯库塔里待了很久），叫我的请求无法被拒；他们请我稍候，等南丁格尔小姐——她的每一刻都金贵——得空见我。等候期间，B——夫人很和气地问我话，眼里却仍是那副又好奇又惊奇的神色。
-
-西科尔夫人漂洋过海出来，图的是什么？这便是她那些问题的要旨。而我坦白答道：图的是在哪里派上点用场；别的盘算我原本没有——直到境遇逼上门来才有了。只要他们肯收，我甘愿为伤兵做工，换一口面包一杯白水。我料想 B——夫人以为我是想在斯库塔里谋份差事，因为她很客气地说——
-
-「南丁格尔小姐统管着我们医院的全部护士，可我想眼下并没有空缺——」
-
-「恕我打断您，夫人，」我插话说，「我几天之内就要上前线去了；」于是这位问话的人撇下我走了，比先前更惊奇了。我候见的那间屋子是间厨房。炉灶上坐着一只只汤锅，炖着肉汤、菜汤和竹芋粉糊；护士们脚步无声、举止收敛地进进出出。我看她们许多人眼里都有那种奇异的神情——久久凝望过愁苦或恐怖场面的人，很少能褪掉的那种。
-
-===Original===
-In half an hour's time I am admitted to Miss Nightingale's presence. A slight figure, in the nurses' dress; with a pale, gentle, and withal firm face, resting lightly in the palm of one white hand, while the other supports the elbow—a position which gives to her countenance a keen inquiring expression, which is rather marked. Standing thus in repose, and yet keenly observant—the greatest sign of impatience at any time2 a slight, perhaps unwitting motion of the firmly planted right foot—was Florence Nightingale—that Englishwoman whose name shall never die, but sound like music on the lips of British men until the hour of doom.
-
-She has read Dr. F——'s letter, which lies on the table by her side, and asks, in her gentle but eminently practical and businesslike way, "What do you want, Mrs. Seacole—anything that we can do for you? If it lies in my power, I shall be very happy."
-
-So I tell her of my dread of the night journey by caicque, and the improbability of my finding the *Hollander* in the dark; and, with some diffidence, threw myself upon the hospitality of Scutari, offering to nurse the sick for the night. Now unfortunately, for many reasons, room even for one in Scutari Hospital was at that time no easy matter to find; but at last a bed was discovered to be unoccupied at the hospital washerwomen's quarters.
-
-===Chinese===
-半个钟头后，我被领到南丁格尔小姐面前。一个纤细的身影，穿着护士的制服；一张苍白、温和、却又坚定的脸，轻轻倚在一只白皙手掌的掌心里，另一只手托着臂肘——这个姿势给她面容添上一副锐利的探询神情，相当显眼。就这样静立着安歇，却依然敏锐地观察四方——她任何时刻最明显的不耐烦迹象2，不过是那只坚定站定的右脚一阵轻微的、或许并不自觉的挪动——这就是弗洛伦斯·南丁格尔——这位英国女人的名字永远不会消亡，它将像音乐一样在英国人的唇边回响，直到末日审判的时辰。
-
-她已读过 F——医生的信，信就搁在她手边的桌上；她用她那温和却又极其务实、公事公办的口吻问：「您想要什么，西科尔夫人——有什么我们能为您效劳的？但凡在我权力之内，我很乐意。」
-
-于是我告诉她，我怕夜里坐小划艇赶路，天一黑也多半寻不见「荷兰人号」；又带着几分忐忑，把自己托付给斯库塔里的款待，主动提出值一夜的班、看护病人。不巧的是，出于种种缘故，那时节斯库塔里医院里连一个人的铺位都不好找；但最后还是发现，医院洗衣妇的住处有一张床空着。
-
-===Original===
-My experience of washerwomen, all the world over, is the same—that they are kind softhearted folks. Possibly the soapsuds they almost live in find their way into their hearts and tempers, and soften them. This Scutari washerwoman is no exception to the rule, and welcomes me most heartily. With her, also, are some invalid nurses; and after they have gone to bed, we spend some hours of the night talking over our adventures, and giving one another scraps of our respective biographies. I hadn't long retired to my couch before I wished most heartily that we had continued our chat; for unbidden and most unwelcome companions took the washerwoman's place, and persisted not only in dividing my bed, but my plump person also. Upon my word, I believe the fleas are the only industrious creatures in all Turkey. Some of their relatives would seem to have migrated into Russia; for I found them in the Crimea equally prosperous and ubiquitous.
-
-In the morning, a breakfast is sent to my mangled remains, and a kind message from Mrs. B——, having reference to how I spent the night. And, after an interview with some other medical men, whose acquaintance I had made in Jamaica, I shake hands with the softhearted washerwoman, up to her shoulders in soapsuds already, and start for the *Hollander*.
-
-===Chinese===
-普天之下，我对洗衣妇的阅历都是一个样——她们都是心软和善的一路人。兴许是她们差不多日夜泡在其中的肥皂沫，渗进了她们的心和脾气，把它们泡软了。这位斯库塔里的洗衣妇也不出这个规律，热热乎乎地欢迎了我。同她住在一起的，还有几位养病的护士；等她们睡下之后，我们又聊了半夜的奇遇，你一段我一段地交换各自的生平。我上床没多久，就衷心希望我们那场闲谈继续下去才好；因为一群不请自来、极不受欢迎的伙伴，占据了洗衣妇的位置，不但执意要同我分享那张床，还要分享我丰腴的身子。说句实在话，我相信跳蚤是全土耳其仅有的勤勉生灵。它们的一部分亲戚看来还迁居去了俄国；因为在克里米亚，我发现它们同样兴旺，同样无处不在。
-
-第二天早晨，一份早餐送到我这副被折腾得七零八落的残躯跟前，B——夫人还捎来一句关切的问候，问我这一夜过得如何。随后，又会见了几位别的医生——都是我在牙买加结识的熟人——我便同那位心软的洗衣妇道了别（她已泡在肥皂沫里，没到了肩膀），动身回「荷兰人号」去了。
-
-## To the Reader / 致读者
-
-===Original===
-I should have thought that no preface would have been required to introduce Mrs. Seacole to the British public, or to recommend a book which must, from the circumstances in which the subject of it was placed, be unique in literature.
-
-If singleness of heart, true charity, and Christian works; if trials and sufferings, dangers and perils, encountered boldly by a helpless woman on her errand of mercy in the camp and in the battlefield, can excite sympathy or move curiosity, Mary Seacole will have many friends and many readers.
-
-===Chinese===
-我本以为，要把西科尔夫人介绍给英国公众，本不需要任何序言；要推荐这样一本书，也无需多言——考虑到书中主人公当时所处的境况，它在文学中必然是独一无二的。
-
-倘若赤诚之心、真正的仁爱、基督徒的善行；倘若一位孤立无援的女子，在军营中、在战场上，怀着慈悲使命勇敢迎受的种种磨难与苦楚、危险与艰险——倘若这些能够激起同情、打动好奇之心，那么玛丽·西科尔将会有许多朋友、许多读者。
-
-===Original===
-She is no Anna Comnena, who presents us with a verbose history, but a plain truth-speaking woman, who has lived an adventurous life amid scenes which have never yet found a historian among the actors on the stage where they passed.
-
-I have witnessed her devotion and her courage; I have already borne testimony to her services to all who needed them. She is the first who has redeemed the name of "sutler" from the suspicion of worthlessness, mercenary baseness, and plunder; and I trust that England will not forget one who nursed her sick, who sought out her wounded to aid and succour them, and who performed the last offices for some of her illustrious dead.
-
-W. H. Russell.
-
-===Chinese===
-她不是安娜·科穆宁娜（Anna Comnena），给我们捧出一部絮絮叨叨的史书；她是一个朴实的、说实话的女人，在种种奇险的经历中生活过——而那些场景，虽曾有演员亲身登台，却还从未出过一位演员之中的历史学家。
-
-我亲眼见证了她的奉献与她的勇气；对于她向一切需要帮助之人提供的援手，我已经作过证。她是第一个为「随军商贩」（sutler）这个名号洗刷嫌疑的人——那嫌疑即无用、唯利是图的卑劣与趁乱劫掠；而且我相信，英国不会忘记这样一个人：她护理过英国的病患，寻访过英国的伤员去扶助救济他们，还为英国几位显赫的亡者料理了最后的身后之事。
-
-W. H. 罗素（W. H. Russell）
 
 ## V / V
 
@@ -1077,6 +859,152 @@ So, cheerily! the good ship ploughed its way eastward ho! for Turkey.
 有这样一番鼓舞开局，我望着英格兰的海岸在平静的海面后沉下去，心里没有一丝绞痛，又把目光满怀希望地投向那还没有陆地的天际线——天际线外，卧着那小小的半岛，全英格兰的眼睛和心，正那样殷切地投向它。
 
 就这样，兴冲冲地！好船犁开波浪，向东，嘿嗬！直奔土耳其而去。
+
+## IX / IX
+
+===Original===
+Voyage to Constantinople—Malta—Gibraltar—Constantinople, and what I thought of it—Visit to Scutari Hospital—Miss Nightingale.
+
+I am not going to risk the danger of wearying the reader with a long account of the voyage to Constantinople, already worn threadbare by book-making tourists. It was a very interesting one, and, as I am a good sailor, I had not even the temporary horrors of seasickness to mar it. The weather, although cold, was fine, and the sea good-humouredly calm, and I enjoyed the voyage amazingly. And as day by day we drew nearer to the scene of action, my doubts of success grew less and less, until I had a conviction of the rightness of the step I had taken, which would have carried me buoyantly through any difficulties.
+
+On the way, of course, I was called up from my berth at an unreasonable hour to gaze upon the Cape of St. Vincent, and expected to feel duly impressed when the long bay where Trafalgar's fight was won came in view, with the white convent walls on the cliffs above bathed in the early sunlight. I never failed to take an almost childish interest in the signals which passed between the *Hollander* and the fleet of vessels whose sails whitened the track to and from the Crimea, trying to puzzle out the language these children of the ocean spoke in their hurried course, and wondering whether any, or what sufficiently important thing *could* happen which would warrant their stopping on their busy way.
+
+===Chinese===
+君士坦丁堡之旅——马耳他——直布罗陀——君士坦丁堡，以及我对它的观感——探访斯库塔里医院——南丁格尔小姐。
+
+我不打算冒乏倒读者的险，把去君士坦丁堡（Constantinople）的航程细细道来——出书攒稿子的游客们早把它写烂了。这一路十分有趣，而且我天生不晕船，连晕船那点暂时的罪也没受，旅程毫无瑕疵。天气虽冷却晴好，海面脾气好得风平浪静，这一程我过得快活极了。而随着我们一天天驶近战场，我对成败的疑虑也一天天消减，直到我笃信自己迈出的这一步没有走错——这份笃信，本可以轻快地驮着我越过任何艰难。
+
+一路上，我照例在不成体统的时辰被人从铺位上叫起来，去瞻望圣文森特角（Cape of St. Vincent）；特拉法尔加大捷赢得的那道长湾映入眼帘时，我还被指望要肃然起敬一番——崖顶白色的修道院高墙，正浸在清晨的日光里。「荷兰人号」同那些帆船队之间的旗语，我一向抱着近乎孩子气的兴致盯住不放——那些船帆把往来克里米亚的航道染得雪白；我总想猜出这些海洋的儿女们行色匆匆间说的是什么话，又纳闷究竟有没有、有什么了不得的大事*当真*会发生，值得他们在忙碌的航程中停一停船。
+
+===Original===
+We spent a short time at Gibraltar, and you may imagine that I was soon on shore making the best use of the few hours' reprieve granted to the *Hollander*'s weary engines. I had an idea that I should do better alone, so I declined all offers of companionship, and selecting a brisk young fellow from the mob of cicerones who offered their services, saw more of the art of fortification in an hour or so than I could understand in as many years. The pleasure was rather fatiguing, and I was not sorry to return to the marketplace, where I stood curiously watching its strange and motley population. While so engaged, I heard for the first time an exclamation which became familiar enough to me afterwards.
+
+"Why, bless my soul, old fellow, if this is not our good old Mother Seacole!" I turned round, and saw two officers, whose features, set in a broad frame of Crimean beard, I had some difficulty in recognising. But I soon remembered that they were two of the 48th, who had been often in my house at Kingston. Glad were the kindhearted fellows, and not a little surprised withal, to meet their old hostess in the marketplace of Gibraltar, bound for the scene of action which they had left invalided; and it was not long before we were talking old times over some wine—Spanish, I suppose—but it was very nasty.
+
+===Chinese===
+我们在直布罗陀（Gibraltar）作短暂停留，你可以想象，我很快便上了岸，把赏给「荷兰人号」疲惫机器的这几个钟头缓刑用到十足。我有个成见：独自一人逛得更划算，于是谢绝了一切作伴的美意，从那群蜂拥上前揽生意的导游里挑了个麻利的小伙子；个把钟头里，我看的筑城学问，比拿同样多的年头去钻研还多。这份乐趣相当累人，所以回到市集上我也不觉可惜；我站在那里，好奇地打量着市集上那群古怪、杂色的人群。正看着，我头一回听见了一声日后听熟了的惊呼。
+
+「哎呀，我的老天，老伙计，这不是咱们的好老人家西科尔妈妈吗！」我回过身，看见两位军官；他们的五官镶在一圈宽宽的克里米亚大胡子里，我费了些劲才认出来。但我很快想起，他们是第 48 团的两位，在金斯敦时常到我家来。这两位好心肠的汉子在直布罗陀的市集上撞见他们的老房东——正要奔赴他们养伤离开的那个战场——又惊又喜；不多时，我们便就着一瓶葡萄酒——我想是西班牙的——叙起旧来；那酒可真难喝。
+
+===Original===
+"And you are going to the front, old lady—you, of all people in the world?"
+
+"Why not, my sons?—won't they be glad to have me there?"
+
+"By Jove! yes, mother," answered one, an Irishman. "It isn't many women—God bless them!—we've had to spoil us out there. But it's not the place even for you, who know what hardship is. You'll never get a roof to cover you at Balaclava, nor on the road either." So they rattled on, telling me of the difficulties that were in store for me. But they could not shake my resolution.
+
+"Do you think I shall be of any use to you when I get there?"
+
+"Surely."
+
+"Then I'll go, were the place a hundred times worse than you describe it. Can't I rig up a hut with the packing-cases, and sleep, if need be, on straw, like Margery Daw?"
+
+So they laughed, and drank success to me, and to our next meeting; for, although they were going home invalided, the brave fellows' hearts were with their companions, for all the hardships they had passed through.
+
+===Chinese===
+「这么说你要上前线去了，老夫人——普天之下，偏偏是你？」
+
+「为什么不呢，我的儿子们？——他们在那边见了我，还不乐坏了？」
+
+「天哪！可不是嘛，妈妈，」其中一个答道，是个爱尔兰人。「疼我们、惯着我们的女人——上帝保佑她们！——在那边可没几个。可那地方连您也去不得，您是吃过苦的人哪。在巴拉克拉瓦，您休想找着一处遮头的屋顶，路上也一样。」他们就这样滔滔不绝，把等在前头的种种难处一一数给我听。可他们动摇不了我的决心。
+
+「你们觉得我到了那边，能帮上你们的忙吗？」
+
+「准能。」
+
+「那我就去，哪怕那地方比你们讲的再糟上一百倍。我难道不能拿包装箱搭个棚子，必要的话睡草铺，跟玛杰丽·多（Margery Daw）一个样？」
+
+他们于是大笑，为我的成功、为我们的重逢干了杯；因为这两位勇敢的汉子虽是伤病回国，心却还留在伙伴们身边——吃过的那些苦，一样也没有冷了它。
+
+===Original===
+We stopped at Malta also, where, of course, I landed, and stared about me, and submitted to be robbed by the lazy Maltese with all a traveller's resignation. Here, also, I met friends—some medical officers who had known me in Kingston; and one of them, Dr. F——, lately arrived from Scutari, gave me, when he heard my plans, a letter of introduction to Miss Nightingale, then hard at work, evoking order out of confusion, and bravely resisting the despotism of death, at the hospital of Scutari.
+
+So on, past beautiful islands and shores, until we are steaming against a swift current, and an adverse wind, between two tower-crested promontories of rock, which they tell me stand in Europe and in Asia, and are connected with some pretty tale of love in days long gone by. Ah! travel where a woman may, in the New World, or the Old, she meets this old, old tale everywhere. It is the one bond of sympathy which I have found existing in three quarters of the world alike. So on, until the cable rattles over the windlass, as the good ship's anchor plunges down fathoms deep into the blue waters of the Bosphorus—her voyage ended.
+
+===Chinese===
+我们在马耳他（Malta）也停了一站；我自然上了岸，四下里张望，又以旅人应有的顺从，任凭懒惰的马耳他人宰了一刀。在这里我又遇见了朋友——几位在金斯敦就认得我的军医；其中一位 F——医生（Dr. F——）刚从斯库塔里过来，一听我的计划，便给了我引荐信，把我引荐给南丁格尔小姐——她当时正在斯库塔里医院没日没夜地苦干，从一团乱麻中唤出秩序，勇敢地抗击着死神的暴虐。
+
+就这样继续前行，掠过美丽的岛屿和海岸，直到我们顶着一股湍急的洋流和逆风，在两座塔顶高耸的岩石海角之间破浪而行——他们告诉我，这两座海角，一座立在欧洲，一座立在亚洲，还连着一段久远年代里的旖旎情史。啊！一个女人走到哪里——新大陆也罢，旧大陆也罢——到处都撞见这段老而又老的故事。这是我发现的世界三大洲共通的那一条同情之链。就这样走下去，直到锚链哗啦啦卷过起锚机，好船的铁锚一头扎下几英寻深，落进博斯普鲁斯海峡（Bosphorus）的碧水——它的航程到头了。
+
+===Original===
+I do not think that Constantinople impressed me so much as I had expected; and I thought its streets would match those of Navy Bay not unfairly. The caïques, also, of which I had ample experience—for I spent six days here, wandering about Pera and Stamboul in the daytime, and returning to the *Hollander* at nightfall—might be made more safe and commodious for stout ladies, even if the process interfered a little with their ornament. Time and trouble combined have left me with a well-filled-out, portly form—the envy of many an angular Yankee female—and, more than once, it was in no slight danger of becoming too intimately acquainted with the temperature of the Bosphorus. But I will do the Turkish boatmen the justice to say that they were as politely careful of my safety as their astonishment and regard for the well-being of their caïques (which they appear to love as an Arab does his horse, or an Eskimo his dogs, and for the same reason perhaps) would admit. Somewhat surprised, also, seemed the cunning-eyed Greeks, who throng the streets of Pera, at the unprotected Creole woman, who took Constantinople so coolly (it would require something more to surprise her); while the grave English raised their eyebrows wonderingly, and the more vivacious French shrugged their pliant shoulders into the strangest contortions. I accepted it all as a compliment to a stout female tourist, neatly dressed in a red or yellow dress, a plain shawl of some other colour, and a simple straw wide-awake, with bright red streamers. I flatter myself that I woke up sundry sleepy-eyed Turks, who seemed to think that the great object of life was to avoid showing surprise at anything; while the Turkish women gathered around me, and jabbered about me, in the most flattering manner.
+
+How I ever succeeded in getting Mr. Day's letters from the Post-office, Constantinople, puzzles me now; but I did—and I shall ever regard my success as one of the great triumphs of my life. Their contents were not very cheering. He gave a very dreary account of Balaclava and of camp life, and almost dissuaded me from continuing my journey; but his last letter ended by giving me instructions as to the purchases I had best make, if I still determined upon making the adventure; so I forgot all the rest, and busied myself in laying in the stores he recommended.
+
+===Chinese===
+君士坦丁堡给我的印象，我看并没有我预想的那么深；依我看，它的街道同海军湾的比一比，也不算太落下风。那些土耳其小划艇（caïque）也是——这方面我经验十足，因为我在这里待了六天，白天在培拉（Pera）和斯坦布尔（Stamboul）四处游逛，日暮时分回「荷兰人号」上去——便是少点装饰，也大可以造得再稳当些、宽绰些，好容得下富态的太太们。岁月同操劳联手，给我留下了一副丰腴富态的身段——叫多少瘦骨嶙峋的北方佬女人眼红——而这身段不止一回，险些同博斯普鲁斯海峡的水温结下太亲密的交情。不过我得为土耳其船夫说句公道话：在他们的惊愕、以及他们对小划艇安康的爱惜（他们爱那船，看来就像阿拉伯人爱他的马、爱斯基摩人爱他的狗，缘故或许也相同）容许的范围之内，他们待我的安全，实在是礼数周到之至。培拉街头熙熙攘攘、眼珠精明的希腊人，对这位把君士坦丁堡看得这样云淡风轻的无人护佑的克里奥尔女人（要惊动她，得来点更大的动静），似乎也颇为讶异；严肃的英国人惊奇地扬起眉毛，活泼些的法国人则把柔韧的肩膀耸成最古怪的形状。这一切，我都当作献给一位富态的女游客的恭维收下了——她穿一身红色或黄色的衣裙，打扮得清清爽爽，披一条别色的素披肩，戴一顶简朴的阔檐草帽（wide-awake），帽上飘着鲜红的帽带。我敢自夸，我惊醒了不少睡眼惺忪的土耳其人——他们似乎认定人生头等大事，便是不为任何事发吃惊之态；土耳其女人们则团团围住我，叽叽喳喳地议论我，那架势奉承极了。
+
+我到底是怎样从君士坦丁堡邮局取出戴先生的信的，如今想来还纳闷；可我取到了——而且我要永远把这份成功列为我生平的大捷之一。信的内容不太提气。他把巴拉克拉瓦和营中生活描得一片凄凉，几乎要劝我别再往下走了；可他最后一封信的结尾，还是交代了我若仍执意冒险、最好采买些什么；于是其余的我一概忘光，一门心思张罗他推荐的那些货色去了。
+
+===Original===
+But I found time, before I left the *Hollander*, to charter a crazy caicque, to carry me to Scutari, intending to present Dr. F——'s letter to Miss Nightingale.
+
+It was afternoon when the boatmen set me down in safety at the landing-place of Scutari, and I walked up the slight ascent, to the great dull-looking hospital. Thinking of the many noble fellows who had been borne, or had painfully crept along this path, only to die within that dreary building, I felt rather dull; and directly I entered the hospital, and came upon the long wards of sufferers, lying there so quiet and still, a rush of tears came to my eyes, and blotted out the sight for a few minutes. But I soon felt at home, and looked about me with great interest. The men were, many of them, very quiet. Some of the convalescent formed themselves into little groups around one who read a newspaper; others had books in their hands, or by their side, where they had fallen when slumber overtook the readers, while hospital orderlies moved to and fro, and now and then the female nurses, in their quiet uniform, passed noiselessly on some mission of kindness.
+
+===Chinese===
+但离开「荷兰人号」之前，我还匀得出工夫，雇了一条摇摇晃晃的小划艇送我去斯库塔里，打算把 F——医生的引荐信面呈南丁格尔小姐。
+
+船夫们把我平平安安送到斯库塔里码头时，已是下午；我走上那道缓坡，走向那座灰扑扑的大医院。想到多少高贵的汉子曾被抬着、或是一步一挪痛苦地爬过这条小路，只为进到那座阴惨惨的楼里死去，我心里便沉沉的；一进医院，撞见一条条长长的病房里躺着的病人，那样安静、那样一动不动，一股热泪涌上我的眼眶，好几分钟糊住了视线。但我很快就自在起来，兴味十足地四下打量。这些人里，许多都极安静。有些康复期的病人围着一位读报的，围成一小圈一小圈；别的手里拿着书，或是书落在身旁——读着读着睡着了，书就那么滑落；医院的勤务兵来来去去，身穿素净制服的女护士不时悄没声地走过，去办哪一桩善事。
+
+===Original===
+I was fortunate enough to find an old acquaintance, who accompanied me through the wards, and rendered it unnecessary for me to trouble the busy nurses. This was an old 97th man—a Sergeant T——, whom I had known in Kingston, and who was slowly recovering from an attack of dysentery, and making himself of use here until the doctors should let him go back and have another "shy at the Rooshians." He is very glad to meet me, and tells me his history very socially, and takes me to the bedsides of some comrades, who had also known me at Up-Park Camp. My poor fellows! how their eyes glisten when they light upon an old friend's face in these Turkish barracks—put to so sad a use, three thousand miles from home. Here is one of them—"hurt in the trenches," says the Sergeant, with shaven bandaged head, and bright, restless, Irish eyes, who hallooes out, "Mother Seacole! Mother Seacole!" in such an excited tone of voice; and when he has shaken hands a score of times, falls back upon his pillow very wearily. But I sit by his side, and try to cheer him with talk about the future, when he shall grow well, and see home, and hear them all thank him for what he has been helping to do, so that he grows all right in a few minutes; but, hearing that I am on the way to the front, gets excited again; for, you see, illness and weakness make these strong men as children, not least in the patient unmurmuring resignation with which they suffer. I think my Irish friend had an indistinct idea of a "muddle" somewhere, which had kept him for weeks on salt meat and biscuit, until it gave him the "scurvy," for he is very anxious that I should take over plenty of vegetables, of every sort. "And, oh! mother!"—and it is strange to hear his almost plaintive tone as he urges this—"take them plenty of eggs, mother; we never saw eggs over there."
+
+At some slight risk of giving offence, I cannot resist the temptation of lending a helping hand here and there—replacing a slipped bandage, or easing a stiff one. But I do not think anyone was offended; and one doctor, who had with some surprise and, at first, alarm on his face, watched me replace a bandage, which was giving pain, said, very kindly, when I had finished, "Thank you, ma'am."
+
+One thought never left my mind as I walked through the fearful miles of suffering in that great hospital. If it is so here, what must it not be at the scene of war—on the spot where the poor fellows are stricken down by pestilence or Russian bullets, and days and nights of agony must be passed before a woman's hand can dress their wounds. And I felt happy in the conviction that *I must* be useful three or four days nearer to their pressing wants than this.
+
+===Chinese===
+我运气好，寻到一位旧识，由他领着我在各病房穿行，省得我去搅扰那些忙得团团转的护士。这是第 97 团的一位老人马——T——中士（Sergeant T——），我在金斯敦就认得他；他害了一场痢疾，正在慢慢将养，趁医生放他回营再去「撩一回那帮俄佬」之前，在这里派些用场。他见了我高兴得很，一团热络地给我讲他的经历，又领我到几张病榻前——躺着的也都是在上帕克军营就认得我的人。我可怜的孩子们！在这座被派上这般悲惨用场的土耳其兵营里、在离家 3000 英里的地方，他们一照见一张老朋友的脸，眼睛便怎样地放光啊。这里就有一个——「堑壕里受的伤，」中士说——剃光的头缠着绷带，一双明亮不安分的爱尔兰眼睛，高声喊出来：「西科尔妈妈！西科尔妈妈！」那嗓门激动成那样；握了二十来回手之后，才乏乏地倒回枕上。我在他身边坐下，拿将来的日子宽他的心——说他好起来、回了家，听大家为着他出过力的这桩事业道谢——不出几分钟他便缓过来了；可一听说我正要上前线去，又激动起来；因为你们知道，疾病和虚弱把这些壮汉变回了孩子，尤其是他们受苦时那份不吭一声的忍耐顺从。我想，我这位爱尔兰朋友心里对某处的「一团乱子」有个模模糊糊的影子，就是那乱子叫他们一连几个礼拜嚼咸肉啃饼干，嚼出了「坏血病」；因为他千叮万嘱，要我带足各色蔬菜过去。「还有，哎呀，妈妈！」——他催这一条时，那近乎哀恳的声调听得人心酸——「给他们带足鸡蛋，妈妈；我们在那边从来没见过鸡蛋。」
+
+冒着些许开罪于人的风险，我抵制不了诱惑，这里那里搭一把手——把滑脱的绷带重新缠好，或是把缠得过紧的松上一松。但我看谁也没有见怪；有位医生，先是脸上带着几分惊奇、起初还有点惊慌，看我替一条勒得生痛的绷带换了位置；等我弄完，他很和气地说了一句：「谢谢您，太太。」
+
+走遍那座大医院里令人胆寒的、绵延数英里的苦难，有一个念头再没离开过我：这里尚且如此，到了战争的现场——那可怜人被瘟疫或俄国枪弹击倒的地方，要熬过几天几夜的剧痛，才等得到一双女人的手来裹伤——又该是怎样。而我心中笃定，我*必定*能在比这里近三四天路程的地方、对他们迫在眉睫的需要派上用场，这念头让我快活。
+
+===Original===
+It was growing late before I felt tired, or thought of leaving Scutari, and Dr. S——, another Jamaica friend, who had kindly borne me company for the last half-hour agreed with me that the caicque was not the safest conveyance by night on the Bosphorus, and recommended me to present my letter to Miss Nightingale, and perhaps a lodging for the night could be found for me. So, still under the Sergeant's patient guidance, we thread our way through passages and corridors, all used as sick-wards, until we reach the corner tower of the building, in which are the nurses' quarters.
+
+I think Mrs. B——, who saw me, felt more surprise than she could politely show (I never found women so quick to understand me as the men) when I handed her Dr. F——'s kind letter respecting me, and apologized for troubling Miss Nightingale. There is that in the Doctor's letter (he had been much at Scutari) which prevents my request being refused, and I am asked to wait until Miss Nightingale, whose every moment is valuable, can see me. Meanwhile Mrs. B. questions me very kindly, but with the same look of curiosity and surprise.
+
+What object has Mrs. Seacole in coming out? This is the purport of her questions. And I say, frankly, to be of use somewhere; for other considerations I had not, until necessity forced them upon me. Willingly, had they accepted me, I would have worked for the wounded, in return for bread and water. I fancy Mrs. B—— thought that I sought for employment at Scutari, for she said, very kindly—
+
+"Miss Nightingale has the entire management of our hospital staff, but I do not think that any vacancy—"
+
+"Excuse me, ma'am," I interrupt her with, "but I am bound for the front in a few days;" and my questioner leaves me, more surprised than ever. The room I waited in was used as a kitchen. Upon the stoves were cans of soup, broth, and arrowroot, while nurses passed in and out with noiseless tread and subdued manner. I thought many of them had that strange expression of the eyes which those who have gazed long on scenes of woe or horror seldom lose.
+
+===Chinese===
+等我觉出乏、想起该离开斯库塔里时，天色已晚；最后半个钟头一直好心陪着我的另一位牙买加朋友 S——医生（Dr. S——）也同意，夜里坐小划艇走博斯普鲁斯海峡实在算不得最稳妥的去处，便劝我把引荐信呈给南丁格尔小姐，兴许还能替我寻一处过夜的地方。于是，仍在那位中士耐心的引领下，我们穿行在一条条过道和长廊之间——它们全都充作了病房——最后到了大楼的角塔，护士们的住处便在那里。
+
+我想，出来见我的 B——夫人（Mrs. B——），心头的惊奇远多过礼数上显示得出的那份（我从不曾发现女人有男人那样快地读懂我）——当我把 F——医生写到我的那封好心的信递给她、为叨扰南丁格尔小姐致歉的时候。医生信里有些话（他在斯库塔里待了很久），叫我的请求无法被拒；他们请我稍候，等南丁格尔小姐——她的每一刻都金贵——得空见我。等候期间，B——夫人很和气地问我话，眼里却仍是那副又好奇又惊奇的神色。
+
+西科尔夫人漂洋过海出来，图的是什么？这便是她那些问题的要旨。而我坦白答道：图的是在哪里派上点用场；别的盘算我原本没有——直到境遇逼上门来才有了。只要他们肯收，我甘愿为伤兵做工，换一口面包一杯白水。我料想 B——夫人以为我是想在斯库塔里谋份差事，因为她很客气地说——
+
+「南丁格尔小姐统管着我们医院的全部护士，可我想眼下并没有空缺——」
+
+「恕我打断您，夫人，」我插话说，「我几天之内就要上前线去了；」于是这位问话的人撇下我走了，比先前更惊奇了。我候见的那间屋子是间厨房。炉灶上坐着一只只汤锅，炖着肉汤、菜汤和竹芋粉糊；护士们脚步无声、举止收敛地进进出出。我看她们许多人眼里都有那种奇异的神情——久久凝望过愁苦或恐怖场面的人，很少能褪掉的那种。
+
+===Original===
+In half an hour's time I am admitted to Miss Nightingale's presence. A slight figure, in the nurses' dress; with a pale, gentle, and withal firm face, resting lightly in the palm of one white hand, while the other supports the elbow—a position which gives to her countenance a keen inquiring expression, which is rather marked. Standing thus in repose, and yet keenly observant—the greatest sign of impatience at any time2 a slight, perhaps unwitting motion of the firmly planted right foot—was Florence Nightingale—that Englishwoman whose name shall never die, but sound like music on the lips of British men until the hour of doom.
+
+She has read Dr. F——'s letter, which lies on the table by her side, and asks, in her gentle but eminently practical and businesslike way, "What do you want, Mrs. Seacole—anything that we can do for you? If it lies in my power, I shall be very happy."
+
+So I tell her of my dread of the night journey by caicque, and the improbability of my finding the *Hollander* in the dark; and, with some diffidence, threw myself upon the hospitality of Scutari, offering to nurse the sick for the night. Now unfortunately, for many reasons, room even for one in Scutari Hospital was at that time no easy matter to find; but at last a bed was discovered to be unoccupied at the hospital washerwomen's quarters.
+
+===Chinese===
+半个钟头后，我被领到南丁格尔小姐面前。一个纤细的身影，穿着护士的制服；一张苍白、温和、却又坚定的脸，轻轻倚在一只白皙手掌的掌心里，另一只手托着臂肘——这个姿势给她面容添上一副锐利的探询神情，相当显眼。就这样静立着安歇，却依然敏锐地观察四方——她任何时刻最明显的不耐烦迹象2，不过是那只坚定站定的右脚一阵轻微的、或许并不自觉的挪动——这就是弗洛伦斯·南丁格尔——这位英国女人的名字永远不会消亡，它将像音乐一样在英国人的唇边回响，直到末日审判的时辰。
+
+她已读过 F——医生的信，信就搁在她手边的桌上；她用她那温和却又极其务实、公事公办的口吻问：「您想要什么，西科尔夫人——有什么我们能为您效劳的？但凡在我权力之内，我很乐意。」
+
+于是我告诉她，我怕夜里坐小划艇赶路，天一黑也多半寻不见「荷兰人号」；又带着几分忐忑，把自己托付给斯库塔里的款待，主动提出值一夜的班、看护病人。不巧的是，出于种种缘故，那时节斯库塔里医院里连一个人的铺位都不好找；但最后还是发现，医院洗衣妇的住处有一张床空着。
+
+===Original===
+My experience of washerwomen, all the world over, is the same—that they are kind softhearted folks. Possibly the soapsuds they almost live in find their way into their hearts and tempers, and soften them. This Scutari washerwoman is no exception to the rule, and welcomes me most heartily. With her, also, are some invalid nurses; and after they have gone to bed, we spend some hours of the night talking over our adventures, and giving one another scraps of our respective biographies. I hadn't long retired to my couch before I wished most heartily that we had continued our chat; for unbidden and most unwelcome companions took the washerwoman's place, and persisted not only in dividing my bed, but my plump person also. Upon my word, I believe the fleas are the only industrious creatures in all Turkey. Some of their relatives would seem to have migrated into Russia; for I found them in the Crimea equally prosperous and ubiquitous.
+
+In the morning, a breakfast is sent to my mangled remains, and a kind message from Mrs. B——, having reference to how I spent the night. And, after an interview with some other medical men, whose acquaintance I had made in Jamaica, I shake hands with the softhearted washerwoman, up to her shoulders in soapsuds already, and start for the *Hollander*.
+
+===Chinese===
+普天之下，我对洗衣妇的阅历都是一个样——她们都是心软和善的一路人。兴许是她们差不多日夜泡在其中的肥皂沫，渗进了她们的心和脾气，把它们泡软了。这位斯库塔里的洗衣妇也不出这个规律，热热乎乎地欢迎了我。同她住在一起的，还有几位养病的护士；等她们睡下之后，我们又聊了半夜的奇遇，你一段我一段地交换各自的生平。我上床没多久，就衷心希望我们那场闲谈继续下去才好；因为一群不请自来、极不受欢迎的伙伴，占据了洗衣妇的位置，不但执意要同我分享那张床，还要分享我丰腴的身子。说句实在话，我相信跳蚤是全土耳其仅有的勤勉生灵。它们的一部分亲戚看来还迁居去了俄国；因为在克里米亚，我发现它们同样兴旺，同样无处不在。
+
+第二天早晨，一份早餐送到我这副被折腾得七零八落的残躯跟前，B——夫人还捎来一句关切的问候，问我这一夜过得如何。随后，又会见了几位别的医生——都是我在牙买加结识的熟人——我便同那位心软的洗衣妇道了别（她已泡在肥皂沫里，没到了肩膀），动身回「荷兰人号」去了。
 
 ## X / X
 
@@ -1766,94 +1694,6 @@ At first we kept our store open on Sunday from sheer necessity, but after a litt
 
 起初，纯粹出于不得已，我们星期日照常营业；但过了不久，卡迪科伊等地货源充裕的铺子纷纷开张，这层绝对的必要不复存在，星期日便成了斯普林希尔最感惬意的安息日。这一举措也遭到士兵们的反对；但我们再度下定决心，也再度大获全胜。我敢说我们确实需要休息。我后来常纳闷，我怎么就从没病倒，也从没「因紧急私事」回国一趟。恐怕我对上苍不够感恩——是它给了我气力，去做我如此热爱、做得如此欢喜的工作；虽说整个征战期间我不曾病过一个星期，但那番劳碌、忧煎，加上后来经历的几重磨难，毕竟在我身上留下了印痕。从那以后，我再不曾恢复当年那个健壮硬朗的自己——当年我毫发无伤地闯过了海军湾和克鲁塞斯的疫疠。搁到如今，它轻易就能要了我的命。
 
-## XIX / XIX
-
-===Original===
-New Year in the Crimea﻿—Good news﻿—The armistice﻿—Barter with the Russians﻿—War and peace﻿—Tidings of peace﻿—Excursions into the interior of the Crimea﻿—To Simpheropol, Baktchiserai, etc.﻿—The troops begin to leave the Crimea﻿—Friends’ farewells﻿—The cemeteries﻿—We remove from Spring Hill to Balaclava﻿—Alarming sacrifice of our stock﻿—A last glimpse of Sebastopol﻿—Home!
-
-===Chinese===
-克里米亚的新年——好消息——停战——同俄国人以物易物——战争与和平——和平的音讯——克里米亚腹地之行——到辛菲罗波尔、巴赫奇萨赖等地——大军开始撤离克里米亚——朋友们的道别——墓园——我们从斯普林希尔迁往巴拉克拉瓦——存货触目惊心的贱卖——塞瓦斯托波尔的最后一瞥——回家！
-
-===Original===
-Before the New Year was far advanced we all began to think of going home, making sure that peace would soon be concluded. And never did more welcome message come anywhere than that which brought us intelligence of the armistice, and the firing, which had grown more and more slack lately, ceased altogether. Of course the army did not desire peace because they had any distaste for fighting; so far from it, I believe the only more welcome intelligence would have been news of a campaign in the field, but they were most heartily weary of sieges, and the prospect of another year before the gloomy north of Sebastopol damped the ardour of the most sanguine. Before the armistice was signed, the Russians and their old foes made advances of friendship, and the banks of the Tchernaya used to be thronged with strangers, and many strange acquaintances were thus began. I was one of the first to ride down to the Tchernaya, and very much delighted seemed the Russians to see an English woman. I wonder if they thought they all had my complexion. I soon entered heartily into the then current amusement﻿—that of exchanging coin, etc., with the Russians. I stole a march upon my companions by making the sign of the cross upon my bosom, upon which a Russian threw me, in exchange for some pence, a little metal figure of some ugly saint. Then we wrapped up halfpence in clay, and received coins of less value in exchange. Seeing a soldier eating some white bread, I made signs of wanting some, and threw over a piece of money. I had great difficulty in making the man understand me, but after considerable pantomime, with surprise in his round bullet eyes, he wrapped up his bread in some paper, then coated it with clay and sent it over to me. I thought it would look well beside my brown bread taken from the strange oven in the terrible Redan, and that the two would typify war and peace. There was a great traffic going on in such things, and a wag of an officer, who could talk Russian imperfectly, set himself to work to persuade an innocent Russian that I was his wife, and having succeeded in doing so promptly offered to dispose of me for the medal hanging at his breast.
-
-The last firing of any consequence was the salutes with which the good tidings of peace were received by army and navy. After this soon began the home-going with happy faces and light hearts, and some kind thoughts and warm tears for the comrades left behind.
-
-I was very glad to hear of peace, also, although it must have been apparent to everyone that it would cause our ruin. We had lately made extensive additions to our store and outhouses﻿—our shelves were filled with articles laid in at a great cost, and which were now unsaleable, and which it would be equally impossible to carry home. Everything, from our stud of horses and mules down to our latest consignments from home, must be sold for any price; and, as it happened, for many things, worth a year ago their weight in gold, no purchaser could now be found. However, more of this hereafter.
-
-===Chinese===
-新年刚过不久，我们便都开始惦记回家，笃定和平很快就要缔结。再没有比带来停战消息的音讯更受欢迎的了；炮声本来日渐稀落，至此完全止息。当然，大军盼望和平，并非厌倦了打仗；远非如此，我相信，唯一比这更受欢迎的音讯，就是转入开阔野战的消息；只是他们对围城战实在是衷心地倦了，而要在塞瓦斯托波尔阴沉的北岸再熬一年的前景，把最乐观的人的热情也浇灭了。停战协定签字之前，俄国人和他们的老对头已互相递出了友谊之手；切尔纳亚河两岸常常挤满陌生人，许多奇奇怪怪的交情就此开端。我属于最早骑马下到切尔纳亚河的那批人，俄国人见到一个英国女人，显得高兴极了。我纳闷他们是不是以为英国人都生着我这样一副面色。我很快便全心投入了当时风行的消遣——同俄国人交换钱币等等。我抢在同伴前头，在胸前画了个十字，立时便有一个俄国人丢过来一尊什么丑圣徒的小金属像，换走了我几个便士。随后我们用黏土包裹半便士硬币抛过去，换回来些价值更低的铜钱。看见一个士兵在吃白面包，我比划着想要一些，抛过去一块硬币。我费了好大劲才让他明白我的意思，比划了半天，他那双圆滚滚的弹丸眼睛里满是惊奇，把面包用纸包好，再裹上一层泥，给我送了过来。我想，把它同我从可怕的棱堡那座奇怪炉子里拿出的黑面包摆在一处一定好看，两块面包，正好一喻战争，一喻和平。这类买卖做得热火朝天，有个会说几句蹩脚俄语的爱打趣的军官，卖力地劝说一个老实的俄国人，说我是他老婆；这事儿一办成，他随即提出，愿拿我换他胸前挂着的那枚勋章。
-
-最后一次像样的炮声，是陆海军迎接和平喜讯的礼炮。此后不久，人们便开始带着快活的面孔、轻快的心踏上归途，只把几分惦念和热泪，留给身后的战友。
-
-听到和平，我也很高兴，尽管它必令我们破产，这一点人人看得分明。我们新近大肆扩充了铺面和库房——货架上摆满了高价购进的各色货品，如今既卖不出去，也绝无可能运回家去。从我们的马骡牲口，到最近一批国内发来的货，一切都必须不计价钱地脱手；而事实是，许多一年前还贵比黄金的东西，如今连个买主都寻不着。不过这些且待后文再讲。
-
-===Original===
-Before leaving the Crimea, I made various excursions into the interior, visiting Simpheropol and Baktchiserai. I travelled to Simpheropol with a pretty large party, and had a very amusing journey. My companions were young and full of fun, and tried hard to persuade the Russians that I was Queen Victoria, by paying me the most absurd reverence. When this failed they fell back a little, and declared that I was the Queen’s first cousin. Anyhow, they attracted crowds about me, and I became quite a lioness in the streets of Simpheropol, until the arrival of some Highlanders in their uniform cut me out.
-
-My excursion to Baktchiserai was still more amusing and pleasant. I found it necessary to go to beat up a Russian merchant, who, after the declaration of peace, had purchased stores of us, and some young officers made up a party for the purpose. We hired an araba, filled it with straw, and some boxes to sit upon, and set out very early, with two old umbrellas to shield us from the midday sun and the night dews. We had with us a hamper carefully packed, before parting, with a cold duck, some cold meat, a tart, etc. The Tartar’s two horses were soon knocked up, and the fellow obtained a third at a little village, and so we rolled on until midday, when, thoroughly exhausted, we left our clumsy vehicle and carried our hamper beneath the shade of a beautiful cherry-tree, and determined to lunch. Upon opening it the first thing that met our eyes was a fine rat, who made a speedy escape. Somewhat gravely, we proceeded to unpack its contents, without caring to express our fears to one another, and quite soon enough we found them realized. How or where the rat had gained access to our hamper it was impossible to say, but he had made no bad use of his time, and both wings of the cold duck had flown, while the tart was considerably mangled. Sad discovery this for people who, although, hungry, were still squeamish. We made out as well as we could with the cold beef, and gave the rest to our Tartar driver, who had apparently no disinclination to eating after the rat, and would very likely have despised us heartily for such weakness. After dinner we went on more briskly, and succeeded in reaching Baktchiserai. My journey was perfectly unavailing. I could not find my debtor at home, and if I had I was told it would take three weeks before the Russian law would assist me to recover my claim. Determined, however, to have some compensation, I carried off a raven, who had been croaking angrily at my intrusion. Before we had been long on our homeward journey, however, Lieut. C﻿—﻿— sat upon it, of course accidentally, and we threw it to its relatives﻿—the crows.
-
-===Chinese===
-离开克里米亚之前，我往腹地做了几次远足，游了辛菲罗波尔（Simpheropol）和巴赫奇萨赖（Baktchiserai）。去辛菲罗波尔那趟同行的人不少，一路趣味盎然。同伴们都年轻，满肚子恶作剧，卖力地向俄国人游说，硬说我是维多利亚女王（Queen Victoria），对我行那荒唐透顶的大礼。此计不成，他们退了一步，改口说我是女王的表亲。不管怎样，他们在我身边聚起了围观的人群，一时间我成了辛菲罗波尔街头的名角，直到几个穿军装的高地兵到来，才抢了我的风头。
-
-去巴赫奇萨赖那趟更有趣、更惬意。我得去寻一个俄国商人催账——和平宣布之后，他从我们手里购走了大宗货——几位年轻军官便凑成一队同去。我们雇了一辆阿拉巴（araba，俄式篷车），铺上稻草，搁几只箱子当座，一早出发，随身带两把旧伞，一遮正午的日头，一挡夜里的露水。我们还仔细装好一只食篮，临行前塞进一只冻鸭、几样冷肉、一只果挞等等。鞑靼车夫的两匹马很快就跑垮了，那家伙在一个小村子里又弄来第三匹，我们就这么一路滚到正午，人人精疲力竭，撇下那辆笨车，把食篮搬到一棵美丽的樱桃树荫下，决定用午饭。一打开篮子，头一样迎着我们的是一只肥硕的老鼠，一溜烟跑了。我们神色凝重地把篮中的东西一样样取出来，谁也不肯把心里的担忧说出口，而不多时便发现担忧桩桩应验。那老鼠是怎么、从哪儿钻进食篮的，无从说起，可它没有虚度光阴：冻鸭的两只翅膀已经飞了，果挞也被撕扯得七零八落。这对几个虽然饿着、却还嘴刁的人，实在是悲惨的发现。我们凑合着吃冷牛肉，把余下的统统给了我们的鞑靼车夫——他对跟着老鼠后面用饭显然毫无芥蒂，八成还在心里好好笑话了我们一顿软弱。饭后我们赶路赶得轻快了些，终于抵达巴赫奇萨赖。我这趟远行全然白费。债主不在家；即便在，人家告诉我，俄国法律要过三个星期才谈得上帮我讨回欠款。不过我打定主意要讨回一点补偿，便掳走了一只渡鸦——它正为我的闯入愤怒地聒噪。然而归程没走多远，C——中尉一屁股坐上了它——当然是失手的——我们便把它抛给了它的亲戚们：乌鸦。
-
-===Original===
-As the spring advanced, the troops began to move away at a brisk pace. As they passed the Iron House upon the Col﻿—old for the Crimea, where so much of life’s action had been compressed into so short a space of time﻿—they would stop and give us a parting cheer, while very often the band struck up some familiar tune of that home they were so gladly seeking. And very often the kindhearted officers would find time to run into the British Hotel to bid us goodbye, and give us a farewell shake of the hand; for you see war, like death, is a great leveller, and mutual suffering and endurance had made us all friends. “My dear Mrs. Seacole, and my dear Mr. Day,” wrote one on a scrap of paper left on the counter, “I have called here four times this day, to wish you goodbye. I am so sorry I was not fortunate enough to see you. I shall still hope to see you tomorrow morning. We march at seven a.m.”
-
-And yet all this going home seemed strange and somewhat sad, and sometimes I felt that I could not sympathise with the glad faces and happy hearts of those who were looking forward to the delights of home, and the joy of seeing once more the old familiar faces remembered so fondly in the fearful trenches and the hard-fought battlefields. Now and then we would see a lounger with a blank face, taking no interest in the bustle of departure, and with him I acknowledged to have more fellow-feeling than with the others, for he, as well as I, clearly had no home to go to. He was a soldier by choice and necessity, as well as by profession. He had no home, no loved friends; the peace would bring no particular pleasure to him, whereas war and action were necessary to his existence, gave him excitement, occupation, the chance of promotion. Now and then, but seldom, however, you came across such a disappointed one. Was it not so with me? Had I not been happy through the months of toil and danger, never knowing what fear or depression was, finding every moment of the day mortgaged hours in advance, and earning sound sleep and contentment by sheer hard work? What better or happier lot could possibly befall me? And, alas! how likely was it that my present occupation gone, I might long in vain for another so stirring and so useful. Besides which, it was pretty sure that I should go to England poorer than I left it, and although I was not ashamed of poverty, beginning life again in the autumn﻿—I mean late in the summer of life﻿—is hard uphill work.
-
-===Chinese===
-春色渐深，军队开始加快撤离的步子。路过山口上的铁皮屋时——在克里米亚它已算是老建筑了，多少人生的波澜被压缩进如此短促的时空间——他们会停下来，向我们道一声离别的欢呼，乐队还常常奏起他们正欢天喜地奔赴的那个家园的熟悉曲调。好心的军官们也常抽空跑进不列颠旅馆，同我们道别，握一握惜别的手；要知道，战争同死亡一样，是了不起的削平器，共有的苦难与坚忍，早已把我们统统变成了朋友。「亲爱的西科尔夫人，亲爱的戴先生，」一位在柜台上留的字条里写道，「今日我来了四趟，想同你们道别。真遗憾没能见着。我仍指望明早见到你们。我们上午 7 点开拔。」
-
-然而这满营的回家气象，看着又古怪又有些凄然；有时我觉得，自己实在无法与那些向往家园之乐、盼着重见故人笑面的人同喜——那些面孔，在那可怕的战壕里、在浴血的战场上，曾被那样深情地记挂。我们不时会见到一张木然的脸，对启程的喧腾毫无兴致；说实话，我对这种人心底的共情，比对旁人更多，因为他同我一样，分明是无家可归的人。他是出于自愿也是出于无奈的士兵，一如出于本行。他没有家，没有亲爱的朋友；和平于他无甚乐趣，而战争与行动却是他生存的必需，给他刺激、给他营生、给他升迁的机会。不过这样的人——失意的人——也只是偶尔、难得一见。我何尝不是如此？那劳苦与凶险的几个月里，我不一直很快活么？从不知恐惧或消沉为何物，一天的每一刻都预先派定了用场，靠实打实的辛苦挣来酣眠与满足？还能有什么比这更好、更幸福的命运落在我头上？唉！眼下的营生一去，再想寻一份这样轰轰烈烈又有益的差事，多半是望穿了也枉然。何况还有一层几乎是笃定的：我回英国时，注定比离开时更穷；贫穷我并不羞于承认，可人生的秋天——我是说生命迟暮的夏末——再从头起家，是桩吃力的上坡路。
-
-===Original===
-Peace concluded, the little jealousies which may have sprung up between the French and their allies seemed forgotten, and everyone was anxious, ere the parting came, to make the most of the time yet left in improving old friendships and founding new. Among others, the 47th, encamped near the Woronzoff Road, gave a grand parting entertainment to a large company of their French neighbours, at which many officers of high rank were present. I was applied to by the committee of management to superintend the affair, and, for the last time in the Crimea, the health of Madame Seacole was proposed and duly honoured. I had grown so accustomed to the honour that I had no difficulty in returning thanks in a speech which Colonel B﻿—﻿— interpreted amid roars of laughter to the French guests.
-
-As the various regiments moved off, I received many acknowledgments from those who thought they owed me gratitude. Little presents, warm farewell words, kind letters full of grateful acknowledgments for services so small that I had forgotten them long, long ago﻿—how easy it is to reach warm hearts!﻿—little thoughtful acts of kindness, even from the humblest. And these touched me the most. I value the letters received from the working men far more than the testimonials of their officers. I had nothing to gain from the former, and can point to their testimony fearlessly. I am strongly tempted to insert some of these acknowledgments, but I will confine myself to one:﻿—
-
-> “My dear Mrs. Seacole﻿—As you are about to leave the Crimea, I avail myself of the only opportunity which may occur for some time, to acknowledge my gratitude to you, and to thank you for the kindness which I, in common with many others, received at your hands, when attacked with cholera in the spring of 1855. But I have no language to do it suitably.
-> “I am truly sensible that your kindness far exceeded my claims upon your sympathy. It is said by some of your friends, I hope truly, that you are going to England. There can be none from the Crimea more welcome there, for your kindness in the sick-tent, and your heroism in the battlefield, have endeared you to the whole army.
-> “I am sure when her most gracious Majesty the Queen shall have become acquainted with the service you have gratuitously rendered to so many of her brave soldiers, her generous heart will thank you. For you have been an instrument in the hands of the Almighty to preserve many a gallant heart to the empire, to fight and win her battles, if ever again war may become a necessity. Please to accept this from your most grateful humble servant,
-> W. J. Tynan.”
-
-===Chinese===
-和平既成，法军与盟军之间或许生过的那点龃龉，似乎尽被忘却；人人只盼在离别之前，抓紧剩下的光阴，旧谊添厚，新交缔成。其中，驻在沃龙佐夫大道附近的第 47 团（47th），为左邻的一大拨法国客人办了一场盛大的临别盛宴，到场的有许多高级军官。筹办委员会来请我主持其事；于是，在克里米亚的最后一次，宾客们提议为西科尔夫人（Madame Seacole）的健康举杯，礼数周全。这等荣宠我已受惯，从容起立致答辞，一点不觉得难；那篇致辞由 B——上校翻译给法国客人听，惹来阵阵哄堂大笑。
-
-各团队陆续开拔时，我收到了许多自认欠我情分的人的谢仪。小小的赠礼、滚烫的临别赠言、满纸感激的书信——为的那些效劳实在微末，我早已忘到爪哇国去了——人心是多容易焐热啊！——还有种种体贴入微的小殷勤，甚至来自最低微的人。而这些最叫我感动。工人兄弟们写来的信，我看得远比军官们的证词重。我从前者身上无利可图，所以可以毫无畏惧地指着自己的清白，引他们的证言为凭。我很想多抄几封这样的谢函，但只录一封为限：——
-
-> 「亲爱的西科尔夫人——您即将离开克里米亚，我趁这段时日里或许仅有的机会，向您申致谢忱，感谢您在我——连同其他许多人——1855 年春天染上霍乱时，得自您手中的照拂。但我的笔墨实在配不上这份谢意。
-> 「我真心觉得，您的好意远远超出了我对您同情心的任何指望。您的朋友们说——我希望属实——您将前往英国。克里米亚再没有谁的去到，会比您更受欢迎；您在病帐中的仁慈，您在战场上的英勇，已让您深受全军爱戴。
-> 「我确信，一旦至仁至慈的女王陛下得悉您为她那么多勇敢的士兵无偿奉献的服务，她宽厚的心必会向您致谢。因为您一直是全能上帝手中的器皿，为帝国保全了多少颗英勇的心，日后若战争再度成为必需，他们还要为女王征战、为她打赢。请收下您最感恩的卑微仆人的这一点心意，
-> 「W. J. 泰南（W. J. Tynan）。」
-
-===Original===
-But I had other friends in the Crimea﻿—friends who could never thank me. Some of them lay in their last sleep, beneath indistinguishable mounds of earth; some in the half-filled trenches, a few beneath the blue waters of the Euxine. I might in vain attempt to gather the wild flowers which sprung up above many of their graves, but I knew where some lay, and could visit their last homes on earth. And to all the cemeteries where friends rested so calmly, sleeping well after a life’s work nobly done, I went many times, lingering long over many a mound that bore the names of those whom I had been familiar with in life, thinking of what they had been, and what I had known of them. Over some I planted shrubs and flowers, little lilac trees, obtained with no small trouble, and flowering evergreens, which looked quite gay and pretty ere I left, and may in time become great trees, and witness strange scenes, or be cut down as fuel for another besieging army﻿—who can tell? And from many graves I picked up pebbles, and plucked simple wildflowers, or tufts of grass, as memorials for relatives at home. How pretty the cemeteries used to look beneath the blue peaceful sky; neatly enclosed with stone walls, and full of the gravestones reared by friends over friends. I met many here, thoughtfully taking their last look of the resting-places of those they knew and loved. I saw many a proud head bowed down above them. I knew that many a proud heart laid aside its pride here, and stood in the presence of death, humble and childlike. And by the clasped hand and moistened eye, I knew that from many a heart sped upward a grateful prayer to the Providence which had thought fit in his judgment to take some, and in his mercy to spare the rest.
-
-===Chinese===
-但我在克里米亚还有另一些朋友——一些永远无法向我道谢的朋友。有的长眠在辨识不清的土冢之下；有的躺在填了一半的战壕里；有几个，沉在黑海湛蓝的水底。他们许多人的坟头开出的野花，我想采也无处可采了；但有几个长眠之处我是知道的，还能去探访他们在人世最后的家。凡有故人安然长眠的墓园——他们做完了一生高尚的活计，从此睡得安稳——我都去过许多回，在一座座刻着我生前熟识之人名字的坟茔前流连良久，想着他们生前的模样，想着我识得的他们。我在几座坟上栽了灌木和花，几棵小丁香树——费了好大周折才弄来的——还有开花的常青树，我离开时它们已出落得欢快好看，说不定日后会长成大树，见识些奇怪的场面，或者被另一支围城的军队砍去当柴烧——谁说得准呢？我还从许多坟头拾了卵石，采了朴素的野花，或一撮撮青草，好带给国内的亲眷作纪念。那些墓园在湛蓝宁静的天空下，从前看上去多么美；石墙圈得整整齐齐，满园都是朋友们为朋友们立的墓碑。我在这里遇见许多人，若有所思地最后一眼凝望他们相识相爱者的安息之地。我看见多少颗高傲的头颅在碑前低垂。我知道，多少颗高傲的心在这里收起了骄傲，立在死亡面前，谦卑得像个孩子。而从那紧握的双手和湿润的眼睛里，我知道，多少颗心底正向上飞出一声感恩的祷告，感谢上天的裁断——他凭自己的公义取走了一些人，又凭自己的慈悲留下了其余的人。
-
-===Original===
-Some three weeks before the Crimea was finally evacuated, we moved from our old quarters to Balaclava, where we had obtained permission to fit up a store for the short time which would elapse before the last red coat left Russian soil. The poor old British Hotel! We could do nothing with it. The iron house was pulled down, and packed up for conveyance home, but the Russians got all of the outhouses and sheds which was not used as fuel. All the kitchen fittings and stoves, that had cost us so much, fell also into their hands. I only wish some cook worthy to possess them has them now. We could sell nothing. Our horses were almost given away, our large stores of provisions, etc., were at anyone’s service. It makes my heart sick to talk of the really alarming sacrifices we made. The Russians crowded down ostensibly to purchase, in reality to plunder. Prime cheeses, which had cost us tenpence a pound, were sold to them for less than a penny a pound; for wine, for which we had paid forty-eight shillings a dozen, they bid four shillings. I could not stand this, and in a fit of desperation, I snatched up a hammer and broke up case after case, while the bystanders held out their hands and caught the ruby stream. It may have been wrong, but I was too excited to think. There was no more of my own people to give it to, and I would rather not present it to our old foes.
-
-===Chinese===
-克里米亚最终撤空之前约三个星期，我们从老营盘迁到了巴拉克拉瓦，获准在那里开一间小铺，撑到最后一件红军服离开俄国土地的那段短日子。可怜的不列颠旅馆！我们对它无能为力。铁皮屋拆卸打包，预备运回国去；至于那些库房棚舍，俄国人把没当柴烧的全拿走了。那些花费我们血本的厨房成套家什和炉灶，也统统落入他们手中。我只盼如今占有它们的，是配得上它们的厨子。我们什么也卖不掉。马几乎是白送的，库存的大宗吃食等等，谁要谁拿。说起我们那些真正触目惊心的贱卖，我心里就发呕。俄国人名义上蜂拥而来购买，实际上前来劫掠。上等奶酪，我们 10 便士一磅买进，卖给他们不到 1 便士一磅；我们 48 先令一打购进的酒，他们出价 4 先令。这我受不了，一时绝望性起，抓起一把锤子，一箱接一箱地砸，旁观的人纷纷伸手，去接那红宝石色的酒流。这或许不对，可我激动得顾不上想。自己人已一个不剩，无从相送，这份东西，我又宁肯不给我们的老对头。
-
-===Original===
-We were among the last to leave the Crimea. Before going I borrowed a horse, easy enough now, and rode up the old well-known road﻿—how unfamiliar in its loneliness and quiet﻿—to Cathcart’s Hill. I wished once more to impress the scene upon my mind. It was a beautifully clear evening, and we could see miles away across the darkening sea. I spent some time there with my companions, pointing out to each other the sites of scenes we all remembered so well. There were the trenches, already becoming indistinguishable, out of which, on the 8th of September, we had seen the storming parties tumble in confused and scattered bodies, before they ran up the broken height of the Redan. There the Malakhoff, into which we had also seen the luckier French pour in one unbroken stream; below lay the crumbling city and the quiet harbour, with scarce a ripple on its surface, while around stretched away the deserted huts for miles. It was with something like regret that we said to one another that the play was fairly over, that peace had rung the curtain down, and that we, humble actors in some of its most stirring scenes, must seek engagements elsewhere.
-
-I lingered behind, and stooping down, once more gathered little tufts of grass, and some simple blossoms from above the graves of some who in life had been very kind to me, and I left behind, in exchange, a few tears which were sincere.
-
-A few days latter, and I stood on board a crowded steamer, taking my last look of the shores of the Crimea.
-
-===Chinese===
-我们属于最后撤离克里米亚的一批。临行前，我借了一匹马——如今这再容易不过——沿那条熟得不能再熟的老路——在它的冷清与寂静里又何其陌生——骑上卡斯卡特山。我想把这里的景象最后一次刻进心里。那是一个澄澈美丽的傍晚，越过渐暗的海面，我们望得见数英里之外。我与同伴们在山上盘桓了一阵，彼此指点着人人都铭记于心的那些旧战场的所在。那边是战壕，已渐渐辨识不清，9 月 8 日那天，我们正是看见突击队从那里翻涌而出，队形散乱，扑向棱堡破碎的高坡。那边是马拉霍夫，我们也曾看见运气更好的法国人，像一道不断的洪流灌了进去；脚下躺着坍圮的城和静谧的港，海面几乎不起一丝涟漪，四周废弃的营房绵延数英里。我们彼此说，这出戏当真演完了，和平已经鸣铃落幕，而我们——它几幕最惊心动魄的场景里的卑微演员——该到别处另谋戏约了；说这话时，心里竟有种近乎怅惘的滋味。
-
-我落在后面，俯下身，从几个生前待我极好的人的坟头，再采了一撮撮青草、几朵朴素的花；作为交换，我留下了几滴眼泪——那是真诚的。
-
-几天之后，我已站在一艘挤满人的轮船上，最后一眼望着克里米亚的海岸。
-
 ## XV / XV
 
 ===Original===
@@ -2293,3 +2133,163 @@ There was one patient who had been a most industrious and honest fellow, and who
 元旦那天，我又大煮特煮了一回葡萄干布丁和肉馅饼；这一回是自掏腰包。我把它们送到陆运军团的医院，好让病人们想起他们朝思暮想的家中温情。看着那些昔日的好汉，穿着蓝色病号袍，安安静静躺着，衰弱无助到这般田地，真是叫人难过。他们见了我捎去的那点家乡的念想，个个都欢喜。
 
 有一个病人，一向是最勤恳最本分的人，直到久病缠身、拖无可拖才进医院。我格外上心照看他，却见他已虚弱病重。我陪他到傍晚；临走之前，温情的幻想象已把他的妻子儿女，从英格兰村子里的家，唤到了他的床边，我听得见他低低地、喜滋滋地同他们说话。可怜、可怜的人！那个满怀希望与幸福的元旦在他头上亮起来了，可他没能活着看见野花静静开遍塞瓦斯托波尔城前那片被战火踩烂的草皮。
+
+## XIX / XIX
+
+===Original===
+New Year in the Crimea﻿—Good news﻿—The armistice﻿—Barter with the Russians﻿—War and peace﻿—Tidings of peace﻿—Excursions into the interior of the Crimea﻿—To Simpheropol, Baktchiserai, etc.﻿—The troops begin to leave the Crimea﻿—Friends’ farewells﻿—The cemeteries﻿—We remove from Spring Hill to Balaclava﻿—Alarming sacrifice of our stock﻿—A last glimpse of Sebastopol﻿—Home!
+
+===Chinese===
+克里米亚的新年——好消息——停战——同俄国人以物易物——战争与和平——和平的音讯——克里米亚腹地之行——到辛菲罗波尔、巴赫奇萨赖等地——大军开始撤离克里米亚——朋友们的道别——墓园——我们从斯普林希尔迁往巴拉克拉瓦——存货触目惊心的贱卖——塞瓦斯托波尔的最后一瞥——回家！
+
+===Original===
+Before the New Year was far advanced we all began to think of going home, making sure that peace would soon be concluded. And never did more welcome message come anywhere than that which brought us intelligence of the armistice, and the firing, which had grown more and more slack lately, ceased altogether. Of course the army did not desire peace because they had any distaste for fighting; so far from it, I believe the only more welcome intelligence would have been news of a campaign in the field, but they were most heartily weary of sieges, and the prospect of another year before the gloomy north of Sebastopol damped the ardour of the most sanguine. Before the armistice was signed, the Russians and their old foes made advances of friendship, and the banks of the Tchernaya used to be thronged with strangers, and many strange acquaintances were thus began. I was one of the first to ride down to the Tchernaya, and very much delighted seemed the Russians to see an English woman. I wonder if they thought they all had my complexion. I soon entered heartily into the then current amusement﻿—that of exchanging coin, etc., with the Russians. I stole a march upon my companions by making the sign of the cross upon my bosom, upon which a Russian threw me, in exchange for some pence, a little metal figure of some ugly saint. Then we wrapped up halfpence in clay, and received coins of less value in exchange. Seeing a soldier eating some white bread, I made signs of wanting some, and threw over a piece of money. I had great difficulty in making the man understand me, but after considerable pantomime, with surprise in his round bullet eyes, he wrapped up his bread in some paper, then coated it with clay and sent it over to me. I thought it would look well beside my brown bread taken from the strange oven in the terrible Redan, and that the two would typify war and peace. There was a great traffic going on in such things, and a wag of an officer, who could talk Russian imperfectly, set himself to work to persuade an innocent Russian that I was his wife, and having succeeded in doing so promptly offered to dispose of me for the medal hanging at his breast.
+
+The last firing of any consequence was the salutes with which the good tidings of peace were received by army and navy. After this soon began the home-going with happy faces and light hearts, and some kind thoughts and warm tears for the comrades left behind.
+
+I was very glad to hear of peace, also, although it must have been apparent to everyone that it would cause our ruin. We had lately made extensive additions to our store and outhouses﻿—our shelves were filled with articles laid in at a great cost, and which were now unsaleable, and which it would be equally impossible to carry home. Everything, from our stud of horses and mules down to our latest consignments from home, must be sold for any price; and, as it happened, for many things, worth a year ago their weight in gold, no purchaser could now be found. However, more of this hereafter.
+
+===Chinese===
+新年刚过不久，我们便都开始惦记回家，笃定和平很快就要缔结。再没有比带来停战消息的音讯更受欢迎的了；炮声本来日渐稀落，至此完全止息。当然，大军盼望和平，并非厌倦了打仗；远非如此，我相信，唯一比这更受欢迎的音讯，就是转入开阔野战的消息；只是他们对围城战实在是衷心地倦了，而要在塞瓦斯托波尔阴沉的北岸再熬一年的前景，把最乐观的人的热情也浇灭了。停战协定签字之前，俄国人和他们的老对头已互相递出了友谊之手；切尔纳亚河两岸常常挤满陌生人，许多奇奇怪怪的交情就此开端。我属于最早骑马下到切尔纳亚河的那批人，俄国人见到一个英国女人，显得高兴极了。我纳闷他们是不是以为英国人都生着我这样一副面色。我很快便全心投入了当时风行的消遣——同俄国人交换钱币等等。我抢在同伴前头，在胸前画了个十字，立时便有一个俄国人丢过来一尊什么丑圣徒的小金属像，换走了我几个便士。随后我们用黏土包裹半便士硬币抛过去，换回来些价值更低的铜钱。看见一个士兵在吃白面包，我比划着想要一些，抛过去一块硬币。我费了好大劲才让他明白我的意思，比划了半天，他那双圆滚滚的弹丸眼睛里满是惊奇，把面包用纸包好，再裹上一层泥，给我送了过来。我想，把它同我从可怕的棱堡那座奇怪炉子里拿出的黑面包摆在一处一定好看，两块面包，正好一喻战争，一喻和平。这类买卖做得热火朝天，有个会说几句蹩脚俄语的爱打趣的军官，卖力地劝说一个老实的俄国人，说我是他老婆；这事儿一办成，他随即提出，愿拿我换他胸前挂着的那枚勋章。
+
+最后一次像样的炮声，是陆海军迎接和平喜讯的礼炮。此后不久，人们便开始带着快活的面孔、轻快的心踏上归途，只把几分惦念和热泪，留给身后的战友。
+
+听到和平，我也很高兴，尽管它必令我们破产，这一点人人看得分明。我们新近大肆扩充了铺面和库房——货架上摆满了高价购进的各色货品，如今既卖不出去，也绝无可能运回家去。从我们的马骡牲口，到最近一批国内发来的货，一切都必须不计价钱地脱手；而事实是，许多一年前还贵比黄金的东西，如今连个买主都寻不着。不过这些且待后文再讲。
+
+===Original===
+Before leaving the Crimea, I made various excursions into the interior, visiting Simpheropol and Baktchiserai. I travelled to Simpheropol with a pretty large party, and had a very amusing journey. My companions were young and full of fun, and tried hard to persuade the Russians that I was Queen Victoria, by paying me the most absurd reverence. When this failed they fell back a little, and declared that I was the Queen’s first cousin. Anyhow, they attracted crowds about me, and I became quite a lioness in the streets of Simpheropol, until the arrival of some Highlanders in their uniform cut me out.
+
+My excursion to Baktchiserai was still more amusing and pleasant. I found it necessary to go to beat up a Russian merchant, who, after the declaration of peace, had purchased stores of us, and some young officers made up a party for the purpose. We hired an araba, filled it with straw, and some boxes to sit upon, and set out very early, with two old umbrellas to shield us from the midday sun and the night dews. We had with us a hamper carefully packed, before parting, with a cold duck, some cold meat, a tart, etc. The Tartar’s two horses were soon knocked up, and the fellow obtained a third at a little village, and so we rolled on until midday, when, thoroughly exhausted, we left our clumsy vehicle and carried our hamper beneath the shade of a beautiful cherry-tree, and determined to lunch. Upon opening it the first thing that met our eyes was a fine rat, who made a speedy escape. Somewhat gravely, we proceeded to unpack its contents, without caring to express our fears to one another, and quite soon enough we found them realized. How or where the rat had gained access to our hamper it was impossible to say, but he had made no bad use of his time, and both wings of the cold duck had flown, while the tart was considerably mangled. Sad discovery this for people who, although, hungry, were still squeamish. We made out as well as we could with the cold beef, and gave the rest to our Tartar driver, who had apparently no disinclination to eating after the rat, and would very likely have despised us heartily for such weakness. After dinner we went on more briskly, and succeeded in reaching Baktchiserai. My journey was perfectly unavailing. I could not find my debtor at home, and if I had I was told it would take three weeks before the Russian law would assist me to recover my claim. Determined, however, to have some compensation, I carried off a raven, who had been croaking angrily at my intrusion. Before we had been long on our homeward journey, however, Lieut. C﻿—﻿— sat upon it, of course accidentally, and we threw it to its relatives﻿—the crows.
+
+===Chinese===
+离开克里米亚之前，我往腹地做了几次远足，游了辛菲罗波尔（Simpheropol）和巴赫奇萨赖（Baktchiserai）。去辛菲罗波尔那趟同行的人不少，一路趣味盎然。同伴们都年轻，满肚子恶作剧，卖力地向俄国人游说，硬说我是维多利亚女王（Queen Victoria），对我行那荒唐透顶的大礼。此计不成，他们退了一步，改口说我是女王的表亲。不管怎样，他们在我身边聚起了围观的人群，一时间我成了辛菲罗波尔街头的名角，直到几个穿军装的高地兵到来，才抢了我的风头。
+
+去巴赫奇萨赖那趟更有趣、更惬意。我得去寻一个俄国商人催账——和平宣布之后，他从我们手里购走了大宗货——几位年轻军官便凑成一队同去。我们雇了一辆阿拉巴（araba，俄式篷车），铺上稻草，搁几只箱子当座，一早出发，随身带两把旧伞，一遮正午的日头，一挡夜里的露水。我们还仔细装好一只食篮，临行前塞进一只冻鸭、几样冷肉、一只果挞等等。鞑靼车夫的两匹马很快就跑垮了，那家伙在一个小村子里又弄来第三匹，我们就这么一路滚到正午，人人精疲力竭，撇下那辆笨车，把食篮搬到一棵美丽的樱桃树荫下，决定用午饭。一打开篮子，头一样迎着我们的是一只肥硕的老鼠，一溜烟跑了。我们神色凝重地把篮中的东西一样样取出来，谁也不肯把心里的担忧说出口，而不多时便发现担忧桩桩应验。那老鼠是怎么、从哪儿钻进食篮的，无从说起，可它没有虚度光阴：冻鸭的两只翅膀已经飞了，果挞也被撕扯得七零八落。这对几个虽然饿着、却还嘴刁的人，实在是悲惨的发现。我们凑合着吃冷牛肉，把余下的统统给了我们的鞑靼车夫——他对跟着老鼠后面用饭显然毫无芥蒂，八成还在心里好好笑话了我们一顿软弱。饭后我们赶路赶得轻快了些，终于抵达巴赫奇萨赖。我这趟远行全然白费。债主不在家；即便在，人家告诉我，俄国法律要过三个星期才谈得上帮我讨回欠款。不过我打定主意要讨回一点补偿，便掳走了一只渡鸦——它正为我的闯入愤怒地聒噪。然而归程没走多远，C——中尉一屁股坐上了它——当然是失手的——我们便把它抛给了它的亲戚们：乌鸦。
+
+===Original===
+As the spring advanced, the troops began to move away at a brisk pace. As they passed the Iron House upon the Col﻿—old for the Crimea, where so much of life’s action had been compressed into so short a space of time﻿—they would stop and give us a parting cheer, while very often the band struck up some familiar tune of that home they were so gladly seeking. And very often the kindhearted officers would find time to run into the British Hotel to bid us goodbye, and give us a farewell shake of the hand; for you see war, like death, is a great leveller, and mutual suffering and endurance had made us all friends. “My dear Mrs. Seacole, and my dear Mr. Day,” wrote one on a scrap of paper left on the counter, “I have called here four times this day, to wish you goodbye. I am so sorry I was not fortunate enough to see you. I shall still hope to see you tomorrow morning. We march at seven a.m.”
+
+And yet all this going home seemed strange and somewhat sad, and sometimes I felt that I could not sympathise with the glad faces and happy hearts of those who were looking forward to the delights of home, and the joy of seeing once more the old familiar faces remembered so fondly in the fearful trenches and the hard-fought battlefields. Now and then we would see a lounger with a blank face, taking no interest in the bustle of departure, and with him I acknowledged to have more fellow-feeling than with the others, for he, as well as I, clearly had no home to go to. He was a soldier by choice and necessity, as well as by profession. He had no home, no loved friends; the peace would bring no particular pleasure to him, whereas war and action were necessary to his existence, gave him excitement, occupation, the chance of promotion. Now and then, but seldom, however, you came across such a disappointed one. Was it not so with me? Had I not been happy through the months of toil and danger, never knowing what fear or depression was, finding every moment of the day mortgaged hours in advance, and earning sound sleep and contentment by sheer hard work? What better or happier lot could possibly befall me? And, alas! how likely was it that my present occupation gone, I might long in vain for another so stirring and so useful. Besides which, it was pretty sure that I should go to England poorer than I left it, and although I was not ashamed of poverty, beginning life again in the autumn﻿—I mean late in the summer of life﻿—is hard uphill work.
+
+===Chinese===
+春色渐深，军队开始加快撤离的步子。路过山口上的铁皮屋时——在克里米亚它已算是老建筑了，多少人生的波澜被压缩进如此短促的时空间——他们会停下来，向我们道一声离别的欢呼，乐队还常常奏起他们正欢天喜地奔赴的那个家园的熟悉曲调。好心的军官们也常抽空跑进不列颠旅馆，同我们道别，握一握惜别的手；要知道，战争同死亡一样，是了不起的削平器，共有的苦难与坚忍，早已把我们统统变成了朋友。「亲爱的西科尔夫人，亲爱的戴先生，」一位在柜台上留的字条里写道，「今日我来了四趟，想同你们道别。真遗憾没能见着。我仍指望明早见到你们。我们上午 7 点开拔。」
+
+然而这满营的回家气象，看着又古怪又有些凄然；有时我觉得，自己实在无法与那些向往家园之乐、盼着重见故人笑面的人同喜——那些面孔，在那可怕的战壕里、在浴血的战场上，曾被那样深情地记挂。我们不时会见到一张木然的脸，对启程的喧腾毫无兴致；说实话，我对这种人心底的共情，比对旁人更多，因为他同我一样，分明是无家可归的人。他是出于自愿也是出于无奈的士兵，一如出于本行。他没有家，没有亲爱的朋友；和平于他无甚乐趣，而战争与行动却是他生存的必需，给他刺激、给他营生、给他升迁的机会。不过这样的人——失意的人——也只是偶尔、难得一见。我何尝不是如此？那劳苦与凶险的几个月里，我不一直很快活么？从不知恐惧或消沉为何物，一天的每一刻都预先派定了用场，靠实打实的辛苦挣来酣眠与满足？还能有什么比这更好、更幸福的命运落在我头上？唉！眼下的营生一去，再想寻一份这样轰轰烈烈又有益的差事，多半是望穿了也枉然。何况还有一层几乎是笃定的：我回英国时，注定比离开时更穷；贫穷我并不羞于承认，可人生的秋天——我是说生命迟暮的夏末——再从头起家，是桩吃力的上坡路。
+
+===Original===
+Peace concluded, the little jealousies which may have sprung up between the French and their allies seemed forgotten, and everyone was anxious, ere the parting came, to make the most of the time yet left in improving old friendships and founding new. Among others, the 47th, encamped near the Woronzoff Road, gave a grand parting entertainment to a large company of their French neighbours, at which many officers of high rank were present. I was applied to by the committee of management to superintend the affair, and, for the last time in the Crimea, the health of Madame Seacole was proposed and duly honoured. I had grown so accustomed to the honour that I had no difficulty in returning thanks in a speech which Colonel B﻿—﻿— interpreted amid roars of laughter to the French guests.
+
+As the various regiments moved off, I received many acknowledgments from those who thought they owed me gratitude. Little presents, warm farewell words, kind letters full of grateful acknowledgments for services so small that I had forgotten them long, long ago﻿—how easy it is to reach warm hearts!﻿—little thoughtful acts of kindness, even from the humblest. And these touched me the most. I value the letters received from the working men far more than the testimonials of their officers. I had nothing to gain from the former, and can point to their testimony fearlessly. I am strongly tempted to insert some of these acknowledgments, but I will confine myself to one:﻿—
+
+> “My dear Mrs. Seacole﻿—As you are about to leave the Crimea, I avail myself of the only opportunity which may occur for some time, to acknowledge my gratitude to you, and to thank you for the kindness which I, in common with many others, received at your hands, when attacked with cholera in the spring of 1855. But I have no language to do it suitably.
+> “I am truly sensible that your kindness far exceeded my claims upon your sympathy. It is said by some of your friends, I hope truly, that you are going to England. There can be none from the Crimea more welcome there, for your kindness in the sick-tent, and your heroism in the battlefield, have endeared you to the whole army.
+> “I am sure when her most gracious Majesty the Queen shall have become acquainted with the service you have gratuitously rendered to so many of her brave soldiers, her generous heart will thank you. For you have been an instrument in the hands of the Almighty to preserve many a gallant heart to the empire, to fight and win her battles, if ever again war may become a necessity. Please to accept this from your most grateful humble servant,
+> W. J. Tynan.”
+
+===Chinese===
+和平既成，法军与盟军之间或许生过的那点龃龉，似乎尽被忘却；人人只盼在离别之前，抓紧剩下的光阴，旧谊添厚，新交缔成。其中，驻在沃龙佐夫大道附近的第 47 团（47th），为左邻的一大拨法国客人办了一场盛大的临别盛宴，到场的有许多高级军官。筹办委员会来请我主持其事；于是，在克里米亚的最后一次，宾客们提议为西科尔夫人（Madame Seacole）的健康举杯，礼数周全。这等荣宠我已受惯，从容起立致答辞，一点不觉得难；那篇致辞由 B——上校翻译给法国客人听，惹来阵阵哄堂大笑。
+
+各团队陆续开拔时，我收到了许多自认欠我情分的人的谢仪。小小的赠礼、滚烫的临别赠言、满纸感激的书信——为的那些效劳实在微末，我早已忘到爪哇国去了——人心是多容易焐热啊！——还有种种体贴入微的小殷勤，甚至来自最低微的人。而这些最叫我感动。工人兄弟们写来的信，我看得远比军官们的证词重。我从前者身上无利可图，所以可以毫无畏惧地指着自己的清白，引他们的证言为凭。我很想多抄几封这样的谢函，但只录一封为限：——
+
+> 「亲爱的西科尔夫人——您即将离开克里米亚，我趁这段时日里或许仅有的机会，向您申致谢忱，感谢您在我——连同其他许多人——1855 年春天染上霍乱时，得自您手中的照拂。但我的笔墨实在配不上这份谢意。
+> 「我真心觉得，您的好意远远超出了我对您同情心的任何指望。您的朋友们说——我希望属实——您将前往英国。克里米亚再没有谁的去到，会比您更受欢迎；您在病帐中的仁慈，您在战场上的英勇，已让您深受全军爱戴。
+> 「我确信，一旦至仁至慈的女王陛下得悉您为她那么多勇敢的士兵无偿奉献的服务，她宽厚的心必会向您致谢。因为您一直是全能上帝手中的器皿，为帝国保全了多少颗英勇的心，日后若战争再度成为必需，他们还要为女王征战、为她打赢。请收下您最感恩的卑微仆人的这一点心意，
+> 「W. J. 泰南（W. J. Tynan）。」
+
+===Original===
+But I had other friends in the Crimea﻿—friends who could never thank me. Some of them lay in their last sleep, beneath indistinguishable mounds of earth; some in the half-filled trenches, a few beneath the blue waters of the Euxine. I might in vain attempt to gather the wild flowers which sprung up above many of their graves, but I knew where some lay, and could visit their last homes on earth. And to all the cemeteries where friends rested so calmly, sleeping well after a life’s work nobly done, I went many times, lingering long over many a mound that bore the names of those whom I had been familiar with in life, thinking of what they had been, and what I had known of them. Over some I planted shrubs and flowers, little lilac trees, obtained with no small trouble, and flowering evergreens, which looked quite gay and pretty ere I left, and may in time become great trees, and witness strange scenes, or be cut down as fuel for another besieging army﻿—who can tell? And from many graves I picked up pebbles, and plucked simple wildflowers, or tufts of grass, as memorials for relatives at home. How pretty the cemeteries used to look beneath the blue peaceful sky; neatly enclosed with stone walls, and full of the gravestones reared by friends over friends. I met many here, thoughtfully taking their last look of the resting-places of those they knew and loved. I saw many a proud head bowed down above them. I knew that many a proud heart laid aside its pride here, and stood in the presence of death, humble and childlike. And by the clasped hand and moistened eye, I knew that from many a heart sped upward a grateful prayer to the Providence which had thought fit in his judgment to take some, and in his mercy to spare the rest.
+
+===Chinese===
+但我在克里米亚还有另一些朋友——一些永远无法向我道谢的朋友。有的长眠在辨识不清的土冢之下；有的躺在填了一半的战壕里；有几个，沉在黑海湛蓝的水底。他们许多人的坟头开出的野花，我想采也无处可采了；但有几个长眠之处我是知道的，还能去探访他们在人世最后的家。凡有故人安然长眠的墓园——他们做完了一生高尚的活计，从此睡得安稳——我都去过许多回，在一座座刻着我生前熟识之人名字的坟茔前流连良久，想着他们生前的模样，想着我识得的他们。我在几座坟上栽了灌木和花，几棵小丁香树——费了好大周折才弄来的——还有开花的常青树，我离开时它们已出落得欢快好看，说不定日后会长成大树，见识些奇怪的场面，或者被另一支围城的军队砍去当柴烧——谁说得准呢？我还从许多坟头拾了卵石，采了朴素的野花，或一撮撮青草，好带给国内的亲眷作纪念。那些墓园在湛蓝宁静的天空下，从前看上去多么美；石墙圈得整整齐齐，满园都是朋友们为朋友们立的墓碑。我在这里遇见许多人，若有所思地最后一眼凝望他们相识相爱者的安息之地。我看见多少颗高傲的头颅在碑前低垂。我知道，多少颗高傲的心在这里收起了骄傲，立在死亡面前，谦卑得像个孩子。而从那紧握的双手和湿润的眼睛里，我知道，多少颗心底正向上飞出一声感恩的祷告，感谢上天的裁断——他凭自己的公义取走了一些人，又凭自己的慈悲留下了其余的人。
+
+===Original===
+Some three weeks before the Crimea was finally evacuated, we moved from our old quarters to Balaclava, where we had obtained permission to fit up a store for the short time which would elapse before the last red coat left Russian soil. The poor old British Hotel! We could do nothing with it. The iron house was pulled down, and packed up for conveyance home, but the Russians got all of the outhouses and sheds which was not used as fuel. All the kitchen fittings and stoves, that had cost us so much, fell also into their hands. I only wish some cook worthy to possess them has them now. We could sell nothing. Our horses were almost given away, our large stores of provisions, etc., were at anyone’s service. It makes my heart sick to talk of the really alarming sacrifices we made. The Russians crowded down ostensibly to purchase, in reality to plunder. Prime cheeses, which had cost us tenpence a pound, were sold to them for less than a penny a pound; for wine, for which we had paid forty-eight shillings a dozen, they bid four shillings. I could not stand this, and in a fit of desperation, I snatched up a hammer and broke up case after case, while the bystanders held out their hands and caught the ruby stream. It may have been wrong, but I was too excited to think. There was no more of my own people to give it to, and I would rather not present it to our old foes.
+
+===Chinese===
+克里米亚最终撤空之前约三个星期，我们从老营盘迁到了巴拉克拉瓦，获准在那里开一间小铺，撑到最后一件红军服离开俄国土地的那段短日子。可怜的不列颠旅馆！我们对它无能为力。铁皮屋拆卸打包，预备运回国去；至于那些库房棚舍，俄国人把没当柴烧的全拿走了。那些花费我们血本的厨房成套家什和炉灶，也统统落入他们手中。我只盼如今占有它们的，是配得上它们的厨子。我们什么也卖不掉。马几乎是白送的，库存的大宗吃食等等，谁要谁拿。说起我们那些真正触目惊心的贱卖，我心里就发呕。俄国人名义上蜂拥而来购买，实际上前来劫掠。上等奶酪，我们 10 便士一磅买进，卖给他们不到 1 便士一磅；我们 48 先令一打购进的酒，他们出价 4 先令。这我受不了，一时绝望性起，抓起一把锤子，一箱接一箱地砸，旁观的人纷纷伸手，去接那红宝石色的酒流。这或许不对，可我激动得顾不上想。自己人已一个不剩，无从相送，这份东西，我又宁肯不给我们的老对头。
+
+===Original===
+We were among the last to leave the Crimea. Before going I borrowed a horse, easy enough now, and rode up the old well-known road﻿—how unfamiliar in its loneliness and quiet﻿—to Cathcart’s Hill. I wished once more to impress the scene upon my mind. It was a beautifully clear evening, and we could see miles away across the darkening sea. I spent some time there with my companions, pointing out to each other the sites of scenes we all remembered so well. There were the trenches, already becoming indistinguishable, out of which, on the 8th of September, we had seen the storming parties tumble in confused and scattered bodies, before they ran up the broken height of the Redan. There the Malakhoff, into which we had also seen the luckier French pour in one unbroken stream; below lay the crumbling city and the quiet harbour, with scarce a ripple on its surface, while around stretched away the deserted huts for miles. It was with something like regret that we said to one another that the play was fairly over, that peace had rung the curtain down, and that we, humble actors in some of its most stirring scenes, must seek engagements elsewhere.
+
+I lingered behind, and stooping down, once more gathered little tufts of grass, and some simple blossoms from above the graves of some who in life had been very kind to me, and I left behind, in exchange, a few tears which were sincere.
+
+A few days latter, and I stood on board a crowded steamer, taking my last look of the shores of the Crimea.
+
+===Chinese===
+我们属于最后撤离克里米亚的一批。临行前，我借了一匹马——如今这再容易不过——沿那条熟得不能再熟的老路——在它的冷清与寂静里又何其陌生——骑上卡斯卡特山。我想把这里的景象最后一次刻进心里。那是一个澄澈美丽的傍晚，越过渐暗的海面，我们望得见数英里之外。我与同伴们在山上盘桓了一阵，彼此指点着人人都铭记于心的那些旧战场的所在。那边是战壕，已渐渐辨识不清，9 月 8 日那天，我们正是看见突击队从那里翻涌而出，队形散乱，扑向棱堡破碎的高坡。那边是马拉霍夫，我们也曾看见运气更好的法国人，像一道不断的洪流灌了进去；脚下躺着坍圮的城和静谧的港，海面几乎不起一丝涟漪，四周废弃的营房绵延数英里。我们彼此说，这出戏当真演完了，和平已经鸣铃落幕，而我们——它几幕最惊心动魄的场景里的卑微演员——该到别处另谋戏约了；说这话时，心里竟有种近乎怅惘的滋味。
+
+我落在后面，俯下身，从几个生前待我极好的人的坟头，再采了一撮撮青草、几朵朴素的花；作为交换，我留下了几滴眼泪——那是真诚的。
+
+几天之后，我已站在一艘挤满人的轮船上，最后一眼望着克里米亚的海岸。
+
+## Conclusion / 结语
+
+===Original===
+I did not return to England by the most direct route, but took the opportunity of seeing more of men and manners in yet other lands. Arrived in England at last, we set to work bravely at Aldershott to retrieve our fallen fortunes, and stem off the ruin originated in the Crimea, but all in vain; and at last defeated by fortune, but not I think disgraced, we were obliged to capitulate on very honourable conditions. In plain truth, the old Crimean firm of Seacole and Day was dissolved finally, and its partners had to recommence the world anew. And so ended *our* campaign. One of us started only the other day for the Antipodes, while the other is ready to take any journey to any place where a stout heart and two experienced hands may be of use.
+
+Perhaps it would be right if I were to express more shame and annoyance than I really feel at the pecuniarily disastrous issue of my Crimean adventures, but I cannot﻿—I really cannot. When I would try and feel ashamed of myself for being poor and helpless, I only experience a glow of pride at the other and more pleasing events of my career; when I think of the few whom I failed to pay in full (and so far from blaming me some of them are now my firmest friends), I cannot help remembering also the many who profess themselves indebted to me.
+
+===Chinese===
+我不是取最直接的路回英国的，而是趁此机会，再到些别的国度，多看看世人与风土。终于抵达英国后，我们雄心勃勃地在奥尔德肖特（Aldershott）重整旗鼓，想挽回败落的家业，堵住在克里米亚种下的祸根，可一切徒劳；最后，我们被命运击垮——但我想并无辱没名誉——不得不在十分体面的条件下投降了事。说白了，克里米亚的老商号「西科尔与戴」就此彻底解散，合伙人只得从头另起炉灶。我们这场征战就这样收了场。一位合伙人前些天刚动身去了对跖之地（the Antipodes，即澳洲），另一位呢，随时准备上路，去任何地方——只要一颗结实的心和两只历练过的手用得上。
+
+倘若我对克里米亚冒险在钱财上的惨淡结局，表现出比真实感受更多的羞愧与懊恼，或许才算得体；可我不能——实在不能。当我试着为自己的穷困无助害臊时，心里反而涌起一阵自豪的热流，为的是我生涯里那些更愉快的遭际；想起少数几个我没能够全额偿付的人（他们非但不怪我，有几个如今还是我最铁的朋友），我便不由得也想起那许多自称欠着我情的人。
+
+===Original===
+Let me, in as few words as possible, state the results of my Crimean campaign. To be sure, I returned from it shaken in health. I came home wounded, as many others did. Few constitutions, indeed, were the better for those winters before Sebastopol, and I was too hard worked not to feel their effects; for a little labour fatigues me now﻿—I cannot watch by sickbeds as I could﻿—a week’s want of rest quite knocks me up now. Then I returned bankrupt in fortune. Whereas others in my position may have come back to England rich and prosperous, I found myself poor﻿—beggared. So few words can tell what I have lost.
+
+But what have I gained? I should need a volume to describe that fairly; so much is it, and so cheaply purchased by suffering ten times worse than what I have experienced. I have more than once heard people say that they would gladly suffer illness to enjoy the delights of convalescence, and so, by enduring a few days’ pain, gain the tender love of relatives and sympathy of friends. And on this principle I rejoice in the trials which have borne me such pleasures as those I now enjoy, for wherever I go I am sure to meet some smiling face; every step I take in the crowded London streets may bring me in contact with some friend, forgotten by me, perhaps, but who soon reminds me of our old life before Sebastopol; it seems very long ago now, when I was of use to him and he to me.
+
+===Chinese===
+让我用尽量少的几句话，交代我克里米亚征战的成绩。的确，我回来时身体垮了。我是带着伤回家的，同其他许多人一样。说实话，谁的身子骨经得起塞瓦斯托波尔城前那几个冬天还更好？我操劳过度，不可能不落下印记；如今一点小劳作就叫我不堪疲倦——再不能像从前那样守在病榻边——缺上一星期的觉，就能把我彻底撂倒。其次，我回来时钱财上破了产。别人处在我这位置，或许个个衣锦还乡、富足兴旺，我却发现自己一贫如洗——彻底赤贫。寥寥数语，就道尽了我的所失。
+
+可我得了什么呢？要公道地说清这个，恐怕得写上一整卷书；所得如此之多，而代价不过是比我经历过的苦十倍的苦难——何其廉价。我不止一次听人说，他们甘愿生病，好享受康复的欢愉，好以忍受几日的疼痛，换来亲人的疼爱与朋友的同情。循着这个道理，我为那些磨难而欢喜，正是它们给我带来了如今享受的这些快乐；因为无论走到哪里，我准会撞见一张笑脸；在伦敦拥挤的街头，我每走一步，都可能遇见哪位朋友——或许我已忘了他，他很快便提醒我想起我们在塞瓦斯托波尔城前的旧日生涯；如今想来恍如隔世，那时我于他有助，他于我有用。
+
+===Original===
+Where, indeed, do I not find friends. In omnibuses, in river steamboats, in places of public amusement, in quiet streets and courts, where taking shortcuts I lose my way ofttimes, spring up old familiar faces to remind me of the months spent on Spring Hill. The sentries at Whitehall relax from the discharge of their important duty of guarding nothing to give me a smile of recognition; the very newspaper offices look friendly as I pass them by; busy Printing-house Yard puts on a cheering smile, and the *Punch* office in Fleet Street sometimes laughs outright. Now, would all this have happened if I had returned to England a rich woman? Surely not.
+
+A few words more ere I bring these egotistical remarks to a close. It is naturally with feelings of pride and pleasure that I allude to the committee recently organized to aid me; and if I indulge in the vanity of placing their names before my readers, it is simply because every one of the following noblemen and gentlemen knew me in the Crimea, and by consenting to assist me now record publicly their opinion of my services there. And yet I may reasonably on other grounds be proud of the fact, that it has been stated publicly that my present embarrassments originated in my charities and incessant labours among the army, by
+
+- Major-General Lord Rokeby, K.C.B.
+- H.S.H. Prince Edward of Saxe Weimar, C.B.
+- His Grace the Duke of Wellington.
+- His Grace the Duke of Newcastle.
+- The Right Hon. Lord Ward.
+- General Sir John Burgoyne, K.C.B.
+- Major-General Sir Richard Airey, K.C.B.
+- Rear-Admiral Sir Stephen Lushington, K.C.B.
+- Colonel M’Murdo, C.B.
+- Colonel Chapman, C.B.
+- Lieutenant-Colonel Ridley, C.B.
+- Major the Hon. F. Keane.
+- W. H. Russell, Esq. (*Times* Correspondent).
+- W. T. Doyne, Esq.
+
+===Chinese===
+说真的，哪里没有我的朋友呢？在公共马车上，在河轮上，在公共游乐场里，在僻静的街巷和院落——抄近道时我常常在那儿迷路——一张张熟悉的老面孔会突然冒出来，让我想起斯普林希尔上的岁月。白厅（Whitehall）的哨兵，也从他们守着空无一物的重大职责里缓过神来，朝我投来相识的微笑；连报馆的门面，我走过时也显得友善；忙碌的印刷所院子（Printing-house Yard）堆起鼓舞人的笑意，舰队街（Fleet Street）的《笨拙》编辑部有时索性大笑出声。喏，倘若我是作为阔太太回英国的，这一切还会发生吗？断然不会。
+
+收住这些自夸的话之前，再啰嗦几句。提到新近成立来资助我的委员会，我心里自然是又骄傲又欢喜；倘若我放纵这点虚荣，把他们的名字陈列在读者面前，那仅仅因为，下列每一位贵族和绅士都在克里米亚认识我，他们慨然允诺相助，即是公开记录下他们对我当年效劳的评断。而这件事，我还有另一层理由引以为豪：已有公开的说法道明，我今日的窘迫，正源于我对大军的慈善施与和不辍劳瘁。签名者如下：——
+
+- 少将罗克比勋爵（Major-General Lord Rokeby, K.C.B.）
+- 萨克森-魏玛的爱德华亲王殿下（H.S.H. Prince Edward of Saxe Weimar, C.B.）
+- 威灵顿公爵阁下（His Grace the Duke of Wellington）
+- 纽卡斯尔公爵阁下（His Grace the Duke of Newcastle）
+- 沃德勋爵阁下（The Right Hon. Lord Ward）
+- 上将约翰·伯戈因爵士（General Sir John Burgoyne, K.C.B.）
+- 少将理查德·艾尔利爵士（Major-General Sir Richard Airey, K.C.B.）
+- 海军少将斯蒂芬·卢欣顿爵士（Rear-Admiral Sir Stephen Lushington, K.C.B.）
+- 麦克默多上校（Colonel M'Murdo, C.B.）
+- 查普曼上校（Colonel Chapman, C.B.）
+- 里德利中校（Lieutenant-Colonel Ridley, C.B.）
+- 贵族 F. 基恩少校（Major the Hon. F. Keane）
+- W. H. 拉塞尔先生（《泰晤士报》记者）
+- W. T. 多因先生（W. T. Doyne）
+
+## Endnotes / 尾注
+
+===Original===
+1. Mrs. Seacole very likely refers to Macbeth. But it was the witches he abused. —Ed. ↩︎
+2. Subsequently I saw much of Miss Nightingale, at Balaclava. ↩︎
+
+===Chinese===
+1. 西科尔夫人所指极可能是《麦克白》（Macbeth）。但他咒骂的是那几个女巫。——编者 ↩︎
+2. 后来在巴拉克拉瓦，我常常见到南丁格尔小姐。 ↩︎

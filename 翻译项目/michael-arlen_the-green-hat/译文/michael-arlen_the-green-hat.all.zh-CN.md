@@ -1,3 +1,15 @@
+===Original===
+
+To
+
+**F. M. Atkinson**, Esquire
+
+===Chinese===
+
+致
+
+F·M·阿特金森（F. M. Atkinson）阁下
+
 ## I / 第一章 绿礼帽
 ===Original===
 
@@ -8406,15 +8418,3 @@ Suddenly the moaning of the wrecked car ceased, and in the silence Hilary walked
 “这是她的帽子。”我喃喃自语，当莫里斯爵士转过头来看时，他的脸像个受委屈的孩子般皱缩成一团。
 
 突然间，失事汽车的呻吟声止息了，在寂静之中，希拉里迈步走向那棵大树周围的黑暗。
-
-===Original===
-
-To
-
-**F. M. Atkinson**, Esquire
-
-===Chinese===
-
-致
-
-F·M·阿特金森（F. M. Atkinson）阁下

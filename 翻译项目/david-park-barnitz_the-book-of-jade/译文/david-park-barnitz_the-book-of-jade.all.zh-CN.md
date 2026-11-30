@@ -1,224 +1,486 @@
-## After-Life1 / 来世1
-
 ===Original===
-I leave the sound, the sorrow, and the strife;
+To the Memory
 
- Long long ago
+ of
 
- I lived within the hopeless world of life;
-
- Now on my heart forever stilled from strife
-
- Slow falls the snow.
+ **Charles Baudelaire**
 
 ===Chinese===
-我别却喧嚣、悲苦与纷争；
+谨以纪念
 
- 很久很久以前
+ 
 
- 我曾栖居于人生这绝望的世界；
+ **夏尔·波德莱尔（Charles Baudelaire）**
 
- 如今我心永寂、再无争斗，
-
- 雪缓缓落下。
+## Prelude / 序曲
 
 ===Original===
-My heart is still at last, mine eyes no more
+I am a little tired of all things mortal;
 
- Their lids unclose;
+ I see through half-shut eyelids languorous
 
- I lie low in the house without a door;
+ The old monotonous
 
- While I forever sleep, my spirit sore
+ Gold sun set slowly through the western portal,
 
- Grows in a rose.
+ Where I recline upon my deep dîwân,
+
+ In Ispahân.
 
 ===Chinese===
-我的心终得安息，我的双眼不再
+我对一切属人之物都有些厌倦了；
 
- 启开眼睑；
+ 我透过慵懒半阖的眼睫，
 
- 我低卧在没有门的屋宇里；
+ 望见那轮古老而单调的
 
- 在我长眠之际，我疲惫的灵魂
+ 金色太阳从西边的门户缓缓沉落，
 
- 在一朵玫瑰中生长。
+ 我斜倚在深深的软榻上，
 
-### Dedication / 献词
+ 在伊斯法罕（Ispahân）。
 
 ===Original===
-These paltry rhymes, which loftier shall pursue
+I am a little weary of the Persian
 
- Than aught America of high or great
+ Girl that I lov’d; I am quite tir’d of love;
 
- Hath seen since first began her world-wide state,
+ And I am weary of
 
- I dedicate, my brother, unto you.
+ The smoking censers, and the sweet diversion
+
+ Of stroking Leila’s jasmine-scented hair,
+
+ I thought so fair.
 
 ===Chinese===
-这些微末的诗句，其志趣所追慕的，
+我对我爱过的那位波斯
 
- 比自 America 开启她那泱泱大国以来
+ 少女有些厌倦了；我对爱情已全然厌倦；
 
- 所曾有过的任何崇高与伟大都更高远，
+ 我也厌倦了
 
- 我把它们，我的兄弟，献给你。
+ 那些燃烟的香炉，厌倦了抚弄
 
-## Song Cometh a Day and a Night / 歌 有一日与一夜终将来临
+ 蕾拉（Leila）茉莉香长发的甜蜜消遣——
+
+ 我曾以为那是那么美。
 
 ===Original===
-Cometh a day and a night,
+At last I think I am quite tired of beauty;
 
- When the lamps of life burn dim,
+ Why do the stars shine always in the sky?
 
- When peace is secur’d for delight,
+ I think if I might die,
 
- And poppies for the red-rose flower;
+ Something more sweet, less tiring than the duty
 
- When the lamps of life burn dim,
+ Of kissing her, might be; I am tired of myrrh,
 
- Cometh a day and a night,
-
- A day and a night and an hour.
+ And kissing her.
 
 ===Chinese===
-有一日与一夜终将来临，
+终于，我想我对美也全然厌倦了；
 
- 那时生命的灯盏燃得昏暗，
+ 星星为什么总在天上闪耀？
 
- 那时安宁换下了欢愉，
+ 我想，倘若我可以死去，
 
- 罂粟换下了红玫瑰；
+ 也许会有比吻她这件职责
 
- 那时生命的灯盏燃得昏暗，
+ 更甜、更不累人的事；我厌倦了没药，
 
- 有一日与一夜终将来临，
-
- 一日，一夜，又一个时辰。
+ 也厌倦了吻她。
 
 ===Original===
-Cometh the end of the years,
+Khaled, come, come, and slowly move the scented
 
- When the cheeks have the lilies’ bloom,
+ Gold narghilé away; let the lyres cease.
 
- When slumber is given for tears,
+ And now a little peace!
 
- And the breasts to the worm belong;
+ For see, moon-faced Leila hath repented
 
- When the cheeks have the lilies’ bloom,
+ Of singing Hafiz’ songs melodiously,
 
- Cometh the end of the years,
-
- As silence after the song.
+ And languidly.
 
 ===Chinese===
-岁月的尽头终将来临，
+哈立德（Khaled），来，来，把那香气氤氲的
 
- 那时双颊染上百合的颜色，
+ 金水烟管慢慢移开吧；让里拉琴停止。
 
- 那时睡眠换下了泪水，
+ 现在且享受片刻安宁！
 
- 胸膛归于蛆虫所有；
+ 因为你看，月面般的蕾拉已经悔了
 
- 那时双颊染上百合的颜色，
+ 不再用婉转的歌喉、慵懒的调子
 
- 岁月的尽头终将来临，
-
- 如歌声之后的沉寂。
+ 唱哈菲兹（Hafiz）的歌。
 
 ===Original===
-Cometh a day and a night
+Surely all things are vain, and great thanksgiving
 
- For him to whom all is thrown,
+ Is due not; surely all things now are vain;
 
- Whose own is the bosom white,
+ And all my heart is fain
 
- Whose own are the lips of gold;
+ Of something, something, far too great for living;
 
- For him to whom all is thrown,
+ Nothing is very sad, nor wonderful,
 
- Cometh a day and a night,
-
- To have and to own and to hold.
+ Nor beautiful.
 
 ===Chinese===
-有一日与一夜终将来临，
+万物确然皆虚妄，也不必献上
 
- 为那一切都被抛却的人，
+ 盛大的感恩；万物如今确然皆虚妄；
 
- 素白的胸脯曾归他所有，
+ 而我的心渴慕着
 
- 金色的唇曾归他所有；
+ 某种、某种远非凡生所能承载的东西；
 
- 为那一切都被抛却的人，
+ 没有什么是极可悲的，或奇异的，
 
- 有一日与一夜终将来临，
-
- 去拥有、去占有、去紧握。
-
-## Sonnet Be Not Cast Down My Heart, and Be Not Sad / 十四行 我的心啊，不要沮丧，不要悲伤
+ 或美丽的。
 
 ===Original===
-Be not cast down my heart, and be not sad,
+Well now, since all things are not worth the winning,
 
- That thou like common men must sorrow know;
+ Goodbye! With these I have a little play’d;
 
- Not only they that live and die below,
+ And once, alas, I pray’d
 
- But ev’n the gods thy supreme sorrow had;
+ That gorgeous, golden sins be mine for sinning;
+
+ But now I would not leave my palanquin
+
+ For any sin.
 
 ===Chinese===
-我的心啊，不要沮丧，不要悲伤，
+好了，既然万物都不值得赢取，
 
- 悲伤你竟像凡人一样须识愁苦；
+ 别了！这些我曾稍事嬉玩；
 
- 不只那些生于尘世、死于尘世的人，
+ 有一次，唉，我还曾祈祷
 
- 连众神也曾有你这至深的悲恸；
+ 让华美金色的罪孽归我去犯；
+
+ 可如今，为了任何罪我也不会走下
+
+ 我的轿辇。
 
 ===Original===
-Not unto Tammuz was this fortune given,
+And long ago I prov’d in great compassion
 
- Not to know grief; whom starry Ashtoreth
+ For man, that Brahm is not nor ever was;
 
- Sought through the seven-gated realm of death,
+ But now, alas, alas
 
- Far from the great moon and the stars of heaven.
+ I would he were, that in the olden fashion
+
+ I might laugh once again ere all is said;
+
+ But Brahm is dead.
 
 ===Chinese===
-塔穆兹（Tammuz）并未蒙受这样的命运，
+很久以前，我曾怀着对人类的
 
- 得以不识忧伤；星辰般的阿施塔特（Ashtoreth）
+ 大慈悲，证明了梵天（Brahm）不存在、从未存在；
 
- 曾追寻他，穿越七重门的死亡之国，
+ 可如今，唉，唉，
 
- 远离了浩大的月亮与天上的群星。
+ 我倒希望他在，好让我照古老的方式
+
+ 在一切终结之前再大笑一场；
+
+ 可梵天死了。
 
 ===Original===
-Osiris also could not but to die;
+Then with philosophy I bor’d me duly;
 
- He reigneth king among the perisht dead;
+ And since I could not slumber all the time,
 
- And Christ, when his long grief was finished,
+ I, in sweet golden rhyme,
 
-Hid his great glory in the lowly ground.
+ On white papyrus scented with patchouli
 
- All these had sorrow, that were great and high;
+ Wrote masterpieces starry-beautiful.
 
- These also were august, these also crown’d.
+ The earth was full.
 
 ===Chinese===
-奥西里斯（Osiris）也不免一死；
+后来我又以哲学按时地磨蚀自己；
 
- 他在亡殁者中为王称尊；
+ 既然不能整天酣睡，
 
- 而基督（Christ），当他漫长的哀恸完结，
+ 我便以甜美的金色韵律，
 
- 便将他盛大的荣光藏于卑微的尘土之下。
+ 在广藿香熏染的白纸草上
 
- 这些伟大而崇高者都曾饱经忧伤；
+ 写下星辰般美丽的杰作。
 
- 他们同样庄严，同样戴过冠冕。
+ 这尘世已经满了。
+
+===Original===
+So beauty wearied me; in order slowly
+
+ Love, Joy, and Victory came unto me;
+
+ I kiss’d them languidly;
+
+ And Virtue came, and Duty, stiff and holy;
+
+ To these I said﻿—Pray come another day;
+
+ And turn’d away.
+
+===Chinese===
+就这样美也使我厌倦了；随后缓缓地
+
+ 爱情、欢乐与胜利一一来到我这里；
+
+ 我慵懒地吻了它们；
+
+ 美德也来了，还有责任，僵硬而神圣；
+
+ 我对这些说——请改天再来吧；
+
+ 便转过身去。
+
+===Original===
+Now since of all I am a little weary,
+
+ And since on earth I must a while sojourn,
+
+ And since a while must burn
+
+ The censer of my long existence dreary,
+
+ All things shall walk, that own my mastery,
+
+ In luxury.
+
+===Chinese===
+如今既然我对一切都有些厌倦，
+
+ 既然我还须在尘世暂居一时，
+
+ 既然我漫长而阴郁的存在这只香炉
+
+ 还须再燃片刻，
+
+ 那么凡受我主宰的一切，
+
+ 都要在奢靡中行走。
+
+===Original===
+My Ennui shall in vestments falling lowly,
+
+ Stiff, purple, trailing, long, episcopal
+
+ Sweep through her palace hall,
+
+ Like to a consecrated bishop holy;
+
+ My Sin from golden goblets of Byzant
+
+ Shall drink absinthe.
+
+===Chinese===
+我的倦怠将穿着低垂的法衣，
+
+ 僵挺、紫红、曳地、悠长、主教一般，
+
+ 巡扫过她的宫殿大厅，
+
+ 宛如一位祝圣的主教；
+
+ 我的罪将从拜占庭的金杯里
+
+ 痛饮苦艾酒。
+
+===Original===
+And my gold-crowned wanton goddess Pleasure,
+
+ (My candles are all burning at her shrine)
+
+ Shall be made drunk with wine,
+
+ And walk unto the velvet-falling measure
+
+ Of golden-voiced, solemn-sounding shawms.
+
+ No rhyme for shawms.
+
+===Chinese===
+而我那金冠加冕、淫逸的快乐女神，
+
+ （我的蜡烛都在她的神龛前燃着）
+
+ 将被灌得酩酊大醉，
+
+ 和着金嗓、庄严鸣响的肖姆管
+
+ 那天鹅绒般流泻的节拍起舞。
+
+ 「肖姆管」无韵可押。
+
+===Original===
+All they that wait upon me in my glory,
+
+ My purple Pride, and my Luxuriousness,
+
+ And my Voluptuousness,
+
+ Shall show within their faces transitory
+
+ Something more subtile than all life can give,
+
+ While I shall live﻿  ﻿…
+
+===Chinese===
+所有在我荣光里侍奉我的人——
+
+ 我的紫衣的骄傲、我的穷奢极侈、
+
+ 和我的耽于声色，
+
+ 都将在他们倏忽即逝的脸上
+
+ 显出比整个生命所能给予的更精微的东西，
+
+ 当我还活着的时候……
+
+===Original===
+Ah, all is liv’d, all eaten, all is drunken!
+
+ Soul, is there anything now left for thee
+
+ Excepting sanctity?
+
+ Nay, ev’n we too have been in virtue sunken,
+
+ We have been holy priest, we have confess’d,
+
+ Said, *Missa Est*.
+
+===Chinese===
+啊，一切都活过了，吃尽了，喝干了！
+
+ 灵魂啊，如今留给你的还有什么，
+
+ 除了圣洁？
+
+ 不，就连我们也曾浸沉于美德，
+
+ 我们当过神圣的祭司，我们听过告解，
+
+ 唱过《弥撒礼成》（*Missa Est*）。
+
+===Original===
+I have drunk out of heavy goblets golden,
+
+ As from some hellish tabernaculum
+
+ Cannabis, conium;
+
+ I know quite all the poisons, all the olden
+
+ Sins, all the ténébreux dark secrets hid,
+
+ And things forbid.
+
+===Chinese===
+我曾从沉重的金盏里畅饮，
+
+ 仿佛从某个地狱的圣体柜里
+
+ 饮下大麻与毒芹；
+
+ 我熟知所有的毒药、所有古老的
+
+ 罪孽、所有幽暗（ténébreux）的隐秘，
+
+ 和一切禁物。
+
+===Original===
+I have had all things unto mortals given,
+
+ I all the women, all the passion I,
+
+ All the satiety;
+
+ I have had all the pleasures known in heaven,
+
+ Paradisiacal, purpureal,
+
+ Exstatical.
+
+===Chinese===
+凡赐予凡人的我都已拥有，
+
+ 我拥有所有的女人、所有的激情，
+
+ 所有的餍足；
+
+ 我享尽天上已知的一切欢愉，
+
+ 天堂般的，紫红的，
+
+ 醉狂的。
+
+===Original===
+With all the sciences I am acquainted,
+
+ Alas! I know quite all the languages,
+
+ All the philosophies,
+
+ Alas! and all the pictures that are painted,
+
+ And all the palac’d capitals that be
+
+ Have wearied me.
+
+===Chinese===
+所有的学问我都通晓，
+
+ 唉！所有的语言我全都知道，
+
+ 所有的哲学，
+
+ 唉！还有所有绘成的画作，
+
+ 以及世上所有宫殿林立的都城，
+
+ 都已使我厌倦。
+
+===Original===
+Alas, all art, all knowledge, and all passion
+
+ I have had: I have heard all the symphonies;
+
+ I have sail’d all the seas;
+
+ I have drain’d all life’s cup in languid fashion;
+
+ And I am come to Persiä again,
+
+ Land of cocagne.
+
+===Chinese===
+唉，所有的艺术、所有的知识、所有的激情
+
+ 我都已拥有：我听遍了所有的交响乐；
+
+ 我航行过所有的海洋；
+
+ 我以慵懒的姿态饮干了生命之杯；
+
+ 而我又回到了波斯，
+
+ 这安乐乡（cocagne）。
 
 ### Ashtoreth / 阿施塔特
 
@@ -286,287 +548,1299 @@ So I prostrate before thy deity,
 
  手中摇曳着一只黄金的香炉。
 
-### Aubade / 晨别曲
+### Parfait Amour / 至臻之爱
 
 ===Original===
-The lady awoke before the cold gray dawn,
+It is not that thy face is fair
 
- And had no joy thereof;
+ As dying sunsets are,
 
- —What joy is mine of all the joy of love,
+ Nor that thy lovely eyelids wear
 
- When love is gone?
+ The splendour of a star;
 
 ===Chinese===
-女子在清冷的灰色黎明前醒来，
+并非因为你的脸美，
 
- 却于此中得不到半点欢欣；
+ 美如垂死的落日，
 
- ——爱情所有的欢愉里还剩什么属于我，
+ 也不因你可爱的眼睫
 
- 当爱已远去？
+ 佩着星辰的光华；
 
 ===Original===
-Lo, all the air is strange unto mine eyes,
+ ’Tis the deep sadness of thine eyes
 
- Lo, all the stars are dead;
+ Hath my heart captive led,
 
- Only the moon appeareth overhead
+ And that within thy soul I prize
 
- As one that dies.
+ The calmness of the dead.
 
 ===Chinese===
-看啊，这空气在我眼中何其陌生，
+ 是你眼中深藏的哀愁
 
- 看啊，满天星辰都已死灭；
+ 俘获了我的心，
 
- 唯有月亮悬在头顶，
+ 是你灵魂里那一份
 
- 仿佛一个垂死之人。
+ 死者般的沉静令我珍爱。
 
 ===Original===
-Lo, all the garden lieth desolate,
+O holy love, O fair white face,
 
- And very strange to see,
+ O sweet lost soul of thine!
 
- Wherein, the roses and the grass for me
+ Thy bosom is an altar-place,
 
- Blossom’d of late.
+ Thy kisses holy wine;
 
 ===Chinese===
-看啊，整座花园荒凉地躺着，
+啊，神圣的爱，啊，美丽的白脸，
 
- 看上去如此陌生，
+ 啊，你那甜美的沉沦之魂！
 
- 不久前，那里的玫瑰与青草还曾
+ 你的胸膛是一座祭坛，
 
- 为我绽放。
+ 你的吻是圣餐的酒；
 
 ===Original===
-O rose-garden wherein my roses grew,
+ Sweet incense offer’d for my bliss
 
- O odorous dim ways,
+ Is thy corrupted breath,
 
- Why are ye strange to me as perish’d days,
+ And on thy stained lips I kiss
 
- And cold with dew?
+ The holy lips of Death!
 
 ===Chinese===
-啊，玫瑰在其中生长的玫瑰园，
+ 为我的至福献上的甜香
 
- 啊，芬芳而幽暗的小径，
+ 是你腐坏的气息，
 
- 你们为何对我如此陌生，如逝去的日子，
+ 在你玷污的唇上，我吻着
 
- 又为何带着露水的寒意？
+ 死亡那神圣的唇！
 
 ===Original===
-Through the wide window creeps the cold sweet air,
+Wherefore because thy heart is all
 
- Faint with sweet rose-perfume,
+ Fill’d full of mournfulness,
 
- It stealeth o’er my body in the gloom,
+ And thy gold head as with a pall
 
- And o’er my hair.
+ Hung o’er with sinfulness;
 
 ===Chinese===
-清冷而芬芳的空气从宽阔的窗口潜入，
+所以，因为你的心
 
- 带着玫瑰甜香的微息，
+ 已盛满了悲愁，
 
- 它在幽暗中悄悄漫过我的身躯，
+ 你金色的头颅如蒙尸衣，
 
- 漫过我的长发。
+ 笼罩在罪孽之下；
 
 ===Original===
-Surely I have drunk full of love’s delight,
+ Because thy soul is utterly
 
- But now my lips are cold,
+ Sinful unto the core﻿—
 
- While the pale day in silence doth behold
+ Therefore my heart is bound to thee,
 
- The dying night.
+ Dear love, forevermore!
 
 ===Chinese===
-我确曾痛饮过爱情的欢愉，
+ 因为你的灵魂
 
- 可如今我的唇已经冰凉，
+ 已从里到外彻底有罪——
 
- 苍白的白昼正默默注视着
+ 所以我的心才系于你，
 
- 垂死的黑夜。
+ 亲爱的爱人，直到永远！
 
-### Autumn Burial / 秋日葬礼
+### Opium / 鸦片
 
 ===Original===
-The moon shone full that night,
+Naught is more sweet than gently to let dream
 
- And fill’d with misty light
+ The pallid flower of life asleep alway;
 
- The solemn clouds hung white
+ Where the dim censer sends up far from day
 
- Above her pall;
-
- Waiting the golden dawn
-
- The silent woods stood wan,
-
- While through their aisles mov’d on
-
- Her funeral.
+ Unceasingly its still-ascending stream,
 
 ===Chinese===
-那夜月轮圆满，
+没有什么比这更甜美：任生命苍白的
 
- 雾蒙蒙的光华洒满，
+ 花朵永远安睡在梦里；
 
- 庄重的白云惨白地悬在
+ 那里幽暗的香炉远离白昼，
 
- 她的棺罩上方；
-
- 静默的树林惨淡地伫立，
-
- 等候金色的黎明，
-
- 而她的送葬行列
-
- 正穿过林间的长廊。
+ 不停地送出袅袅上升的烟，
 
 ===Original===
-Palely their torches flare,
+O where the air winds its myrrh-scented steam
 
- While rob’d in white they bear
+ About thy naked body’s disarray,
 
- Her corpse that was most fair
+ Shall not today’s gold to thy shut eyes seem
 
- Of them that die,
-
- By sleeping forests tall
-
- And woods funereal
-
- Through the decaying fall
-
- Beneath the sky.
+ Born and forgot in the dead ages gray?
 
 ===Chinese===
-他们的火把惨淡地燃烧，
+啊，那里空气把没药香的暖雾
 
- 他们一身白衣，抬着
+ 缠绕在你裸身慵散的玉体上，
 
- 她的遗体——死者中
+ 今天的金光在你阖上的眼里，
 
- 最美的那一个，
-
- 经过沉睡的高林
-
- 与送葬的树林，
-
- 穿过凋败的秋天，
-
- 在天穹之下。
+ 岂不像生于又遗忘在灰色死寂的世代？
 
 ===Original===
-The orbed moon looks down
+Sunk from life’s mournful loud processional,
 
- Upon her golden crown,
+ For thee shall not with high uplifted urn
 
- From out the forest brown
-
- The wood-things stare;
-
- The holy stars behold
-
- Her woven hair of gold,
-
- And slumbering and cold
-
- Her bosom bare.
+ The Night pour out dreams that awake and say,
 
 ===Chinese===
-浑圆的月亮俯视着
+从人生喧闹悲愁的行列中沉落，
 
- 她金色的花冠，
+ 难道黑夜不会为你高举琼瓶，
 
- 褐色的森林深处，
-
- 林间之物睁眼凝望；
-
- 神圣的星辰注视着
-
- 她金丝织就的长发，
-
- 还有那沉睡而冰凉的
-
- 她袒露的胸膛。
+ 斟出那些醒来便诉说的梦，
 
 ===Original===
-The moon shines full o’erhead,
+—We were, O pallid maiden vesperal,
 
- And they with bowed head
+ Before the world; we also in our turn
 
- About her body dead
-
- In silence stand;
-
- There where no foot hath trod
-
- They bury her with sod
-
- Alone with only God
-
- In all the land.
+ By the vain morning gold scatter’d away.
 
 ===Chinese===
-月亮在头顶圆满地照耀，
+——我们曾在世界之前存在，啊，晚祷时分
 
- 他们垂着头
+ 苍白的少女；我们也终将在轮到我们时
 
- 围着她死去的身躯，
+ 被虚妄的晨光金辉驱散。
 
- 默默伫立；
-
- 在那无人踏足的地方，
-
- 他们以草皮将她埋葬，
-
- 整片土地上只她独眠，
-
- 唯有上帝相伴。
+### Sombre Sonnet / 阴郁十四行
 
 ===Original===
-Tall forests stand around
+I love all sombre and autumnal things,
 
- About her grassy mound
+ Regal and mournful and funereal,
 
- And over all the ground
+ Things strange and curious and majestical,
 
- Lie shadows hoar.
-
- She ’neath the passing moon
-
- Sees not the shadows strewn
-
- Sunk in her golden swoon
-
- Forevermore.
+ Whereto a solemn savor of death clings:
 
 ===Chinese===
-高高的树林环立
+我爱一切阴郁而秋意的事物，
 
- 在她青草的坟丘四周，
+ 帝王般、哀恸般、丧葬般的事物，
 
- 整片地面上
+ 奇异、古怪而威严的事物，
 
- 铺满灰白的暗影。
+ 死亡庄严的气味粘附其上：
 
- 她在流转的月下，
+===Original===
+Coerulian serpents mark’d with azure rings;
 
- 再看不见遍地的阴影，
+ Awful cathedrals where rich shadows fall;
 
- 沉入她金色的酣眠，
+ Hoarse symphonies sepulchral as a pall;
 
- 直到永远。
+ Mad crimes adorn’d with bestial blazonings.
+
+===Chinese===
+缀着蔚蓝环纹的深青色巨蟒；
+
+ 浓影层叠的可畏大教堂；
+
+ 嘶哑如棺罩般丧葬的交响乐；
+
+ 饰着兽形纹章的疯狂罪案。
+
+===Original===
+Therefore I love thee more than aught that dies,
+
+ Within whose subtile beauty slumbereth
+
+ The twain solemnity of life and death;
+
+===Chinese===
+所以我爱你胜过一切会死之物，
+
+ 在你精微的美里沉睡着
+
+ 生与死双重的庄严；
+
+===Original===
+Therefore I sit beside thee far from day
+
+ And look into thy holy eyes alway,
+
+ Thy desolate eyes, thine unillumin’d eyes.
+
+===Chinese===
+因此我坐在你身旁，远离白昼，
+
+ 永远凝望你神圣的眼睛，
+
+ 你荒凉的眼睛，你无光的眼睛。
+
+### Languor / 慵倦
+
+===Original===
+Although thy face be whiter than the dawn,
+
+ Fairer than aught the dawning hath descried,
+
+ Hast thou not now, O dear love deified,
+
+ Enough of kisses upon thy forehead wan?
+
+===Chinese===
+尽管你的脸比黎明更白，
+
+ 比晨曦所见的一切更美，
+
+ 可你不已有够多的吻，
+
+ 落在你苍白的额头上了吗，啊，被神化的亲爱爱人？
+
+===Original===
+The days and nights, like beads to pray upon,
+
+ Pass by before our eyes and not abide,
+
+ And so these things shall be till we have died,
+
+ Until our bodies to the earth are gone.
+
+===Chinese===
+白昼与黑夜，像一串念珠，
+
+ 在我们眼前掠过而不停留，
+
+ 事情将一直如此，直到我们死去，
+
+ 直到我们的身躯归入尘土。
+
+===Original===
+I think how pleasant such a thing must be,
+
+ That all thy lovely limbs should fall away,
+
+ And drop to nothing in their soft decay.
+
+===Chinese===
+我想那该是多么惬意的事啊，
+
+ 你可爱的四肢渐渐凋残，
+
+ 在温柔的腐朽中消散成无。
+
+===Original===
+Then may thy buried body turn to me,
+
+ With new love on thy changed lips like fire,
+
+ And kiss me with a kiss that shall not tire.
+
+===Chinese===
+那时愿你入土的身躯转向我，
+
+ 你已变的唇上燃着新的爱，如火，
+
+ 给我一个永不知疲倦的吻。
+
+### Ennui / 倦怠
+
+===Original===
+I sat in tall Gomorrah on a day,
+
+ Boring myself with solitude and dreams,
+
+ When, like strange priests, with sacerdotal tread,
+
+ The seven mortal sins, in rich array,
+
+Came in and knelt: one old, and weak, and gray,
+
+ One that was shrouded like a person dead,
+
+ And one whose robes cast reddish-purple gleams
+
+ Upon her scornful face at peace alway.
+
+===Chinese===
+有一天我坐在高耸的蛾摩拉城里，
+
+ 以孤独和梦幻消磨自己，
+
+ 这时，像一群异样的祭司，踏着司祭的步伐，
+
+ 七宗死罪盛装华服，
+
+ 进来跪下：一个苍老、衰弱、灰白，
+
+ 一个裹着殓布如死人一般，
+
+ 还有一个，她的衣袍将红紫的微光
+
+ 投在她那永远安详而轻蔑的脸上。
+
+===Original===
+They swung before me amschirs of strange gold,
+
+ And one most beautiful began to pray,
+
+ Dreamily garmented in pallid blue.
+
+===Chinese===
+他们在我面前摇着奇异的黄金香炉，
+
+ 那最美的一个开始祈祷，
+
+ 身着幽蓝的长裙，如梦似幻。
+
+===Original===
+But I said only﻿—I have dream’d of you.
+
+ Naught really is; all things are very old,
+
+ 
+
+ And very foolish.
+
+ Please to go away.
+
+===Chinese===
+可我只是说——我早已梦见过你们。
+
+ 万物皆非真有；一切都太陈旧了，
+
+ 
+
+ 而且太愚蠢。
+
+ 请回吧。
+
+### Litany / 连祷文
+
+===Original===
+All the authors that there are bore Me;
+
+ All the philosophies bore Me;
+
+ All the statues and all the temples bore Me;
+
+—All the authors that there are bore Thee;
+
+ All the philosophies bore Thee;
+
+ All the statues and all the temples bore Thee.
+
+===Chinese===
+世间所有的著作者都生下了我；
+
+ 所有的哲学都生下了我；
+
+ 所有的雕像和所有的神庙都生下了我；
+
+——世间所有的著作者都生下了你；
+
+ 所有的哲学都生下了你；
+
+ 所有的雕像和所有的神庙都生下了你。
+
+===Original===
+All the women of the earth weary Me;
+
+ The fruit of the vine wearieth Me;
+
+ All the symphonies weary Me.
+
+—All the women of the earth weary Thee;
+
+ The fruit of the vine wearieth Thee;
+
+ All the symphonies weary Thee.
+
+===Chinese===
+尘世所有的女子都令我厌倦；
+
+ 葡萄的果实令我厌倦；
+
+ 所有的交响乐都令我厌倦。
+
+——尘世所有的女子都令你厌倦；
+
+ 葡萄的果实令你厌倦；
+
+ 所有的交响乐都令你厌倦。
+
+===Original===
+Victory and defeat fatigue Me;
+
+ Gladness and sorrowing fatigue Me;
+
+ Life and death fatigue Me.
+
+—Victory and defeat fatigue Thee;
+
+ Gladness and sorrowing fatigue Thee;
+
+ Life and death fatigue Thee.
+
+===Chinese===
+胜利与失败都使我疲乏；
+
+ 欢欣与悲愁都使我疲乏；
+
+ 生与死都使我疲乏。
+
+——胜利与失败都使你疲乏；
+
+ 欢欣与悲愁都使你疲乏；
+
+ 生与死都使你疲乏。
+
+===Original===
+The earth and the heavens weary Me;
+
+ The sun by day and the moon by night weary Me;
+
+ All the great stars of heaven weary Me.
+
+—The earth and the heavens weary Thee;
+
+ The sun by day and the moon by night weary Thee;
+
+ All the great stars of heaven weary Thee.
+
+===Chinese===
+大地与苍天令我厌倦；
+
+ 白昼的太阳与黑夜的月亮令我厌倦；
+
+ 天上所有伟大的星辰都令我厌倦。
+
+——大地与苍天令你厌倦；
+
+ 白昼的太阳与黑夜的月亮令你厌倦；
+
+ 天上所有伟大的星辰都令你厌倦。
+
+===Original===
+The glorious company of the Apostles tireth Me;
+
+ The goodly fellowship of the Prophets tireth Me;
+
+ The noble army of Martyrs tireth Me.
+
+—The glorious company of the Apostles tireth Thee
+
+ The goodly fellowship of the Prophets tireth Thee;
+
+ The noble army of Martyrs tireth Thee.
+
+===Chinese===
+众使徒光荣的团契使我倦怠；
+
+ 众先知美好的团契使我倦怠；
+
+ 众殉道者尊贵的军旅使我倦怠。
+
+——众使徒光荣的团契使你倦怠；
+
+ 众先知美好的团契使你倦怠；
+
+ 众殉道者尊贵的军旅使你倦怠。
+
+===Original===
+All the race of men weary Me;
+
+ The Cherubim and the Seraphim weary Me;
+
+ Myself wearieth Me.
+
+—All the race of men weary Thee;
+
+ The Cherubim and the Seraphim weary Thee;
+
+ Thyself wearieth Thee.
+
+===Chinese===
+整个人类都令我厌倦；
+
+ 智天使与炽天使令我厌倦；
+
+ 我自己令我厌倦。
+
+——整个人类都令你厌倦；
+
+ 智天使与炽天使令你厌倦；
+
+ 你自己令你厌倦。
+
+## Harvard On His Twenty-First Year / 哈佛 值他二十一岁
+
+===Original===
+Tired Muse, put faded roses on thy brow,
+
+ Put thy bare arms about the harp, and sing:
+
+ —I am a little bor’d with everything.
+
+ Past the clos’d jalousies the mlengkas go;
+
+They are not beautiful; no Greek they know;
+
+ They go about and howl and make a fuss;
+
+ I gaze through *sâd*-shap’d eyelids languorous,
+
+ Far off from Ispahân where roses blow.
+
+===Chinese===
+疲惫的缪斯，把凋谢的玫瑰戴上你的额头，
+
+ 用你裸露的手臂环抱竖琴，唱吧：
+
+ ——我对一切都有些厌倦了。
+
+ 百叶窗紧闭之外，学究们来来去去；
+
+ 他们并不美；也不懂希腊文；
+
+ 他们四处走动，喧哗骚嚷；
+
+ 我透过慵懒的、如「sâd」字形般低垂的眼睫凝望，
+
+ 远离那玫瑰盛放的伊斯法罕（Ispahân）。
+
+===Original===
+Professors sit on lofty stools upcurl’d,
+
+ Through Yankee noses drooling all day long;
+
+ I find all these things quite ridiculous.
+
+Before despis’d old age comes over us,
+
+ Let us step into the great world ere long.
+
+ We shall be very grand in the great world!
+
+===Chinese===
+教授们蜷坐在高高的凳子上，
+
+ 整天从扬基鼻子里流着涎水；
+
+ 我觉得这一切实在荒唐。
+
+趁可憎的暮年还没有降临到我们身上，
+
+ 让我们尽早踏进那大千世界。
+
+ 在大千世界里，我们将何等气派！
+
+### Pride / 骄傲
+
+===Original===
+They come and go, they pass before my soul,
+
+ Desire and Love, weak Anguish and Distress,
+
+ Shame and Despair: in phantom crowds they press,
+
+ Life’s poor processional, Time’s lowly dole.
+
+===Chinese===
+它们来来去去，在我灵魂面前经过，
+
+ 欲望与爱，孱弱的痛楚与悲苦，
+
+ 羞惭与绝望：它们如魅影成群挤涌，
+
+ 生命可怜的行列，时间卑微的施舍。
+
+===Original===
+Mournful their voices as slow bells that toll,
+
+ Voices of them that curse and do not bless;
+
+ Ineffable things wrapp’d round with loathsomeness,
+
+ The deeds that I have done in Fate’s control.
+
+===Chinese===
+它们的声音哀恸，如缓缓敲响的丧钟，
+
+ 是那些只诅咒、不祝祷者的声音；
+
+ 是包缠着可憎外衣的不可言说之物，
+
+ 是我在命运辖制下做下的种种行迹。
+
+===Original===
+They leer and moan, they shriek and threat and lower,
+
+ Ignoble faces that the sky do mar;
+
+ My changeless soul from her high pride of power
+
+Looks down unmov’d.
+ So the calm evening star
+
+ 
+
+ Upon the wallowing peaceless sea looks down,
+
+ Set far aloft within the heaven’s crown.
+
+===Chinese===
+它们斜眼狞视、哀鸣、尖啸、恫吓、阴沉着脸，
+
+ 一张张卑污的脸玷污着天穹；
+
+ 我不变的灵魂带着她权柄的高傲，
+
+漠然俯视这一切。
+ 就如那安详的昏星
+
+ 
+
+ 俯视着翻滚而无安宁的海面，
+
+ 它远远高悬在天穹的冠冕之中。
+
+### Song of Golden Youth / 金色青春之歌
+
+===Original===
+Quelle bêtise! O Muse, no longer lappt in sadness let us lie,
+
+ Bring the jars of old Falernum, bring the roses ere they die!
+
+ I love laughter, I love kisses, I love Lili, I love love,
+
+ But these dingy funeral dirges ennuyer us by-and-by;
+
+===Chinese===
+多么愚蠢！啊，缪斯，别再让我们裹在忧愁里躺着，
+
+ 拿法勒纳姆（Falernum）陈酒的坛子来，趁玫瑰未谢把玫瑰采来！
+
+ 我爱笑声，我爱亲吻，我爱莉莉（Lili），我爱爱情，
+
+ 可这些晦暗的丧葬哀歌迟早要让我们厌倦；
+
+===Original===
+
+ Fellows, disinvoltamente, when the lords of life depart,
+
+ Lift the wine-cup to your haughty lips, and sing, Goodbye, goodbye!
+
+===Chinese===
+
+ 伙计们，洒脱些，当生命的主人们纷纷离去，
+
+ 便举起酒杯贴近你们高傲的唇，唱吧：再见，再见！
+
+===Original===
+
+ We have laughter on our lips, and in our hearts the laughing spring,
+
+ Nothing greatly can afflict us, nor our spirits mortify;
+
+ All the laws and regulations under scornful feet we tread,
+
+ We laugh loud at all the virtues underneath the shining sky;
+
+===Chinese===
+
+ 我们唇上挂着笑，心里装着欢笑的春天，
+
+ 没有什么能真正折磨我们，或令我们的精神羞愧；
+
+ 一切法律条规都被我们踩在轻蔑的脚下，
+
+ 我们放声嘲笑朗朗天穹下的所有美德；
+
+===Original===
+
+ I have heard, when haughty Tarquin did his horrid deed of sin,
+
+ That Lucretia’s lily fingers slapp’d his face vivaciously;
+
+ Though of all my life dear Lili make a gay dégringolade,
+
+ Yet to my ennuis doth Lili sing an endless lullaby;
+
+===Chinese===
+
+ 我听说，当高傲的塔昆（Tarquin）行他那可怖的罪孽之时，
+
+ 卢克蕾霞（Lucretia）百合般的手指利落地掴了他的脸；
+
+ 纵然亲爱的莉莉把我的一生变成一场欢快的崩塌，
+
+ 莉莉仍为我的倦怠唱着一支无尽摇篮曲；
+
+===Original===
+
+ We are Greeks and we are Tartars, we know all the languages,
+
+ To the girls of Persia, India, China, we know how to sigh;
+
+ If the heartless heart of Lili tediously cruel prove,
+
+ Go and dance the tarantella with the girls of Hôkusai!
+
+===Chinese===
+
+ 我们是希腊人也是鞑靼人，我们通晓所有的语言，
+
+ 对波斯、印度、中国的姑娘，我们都懂得如何叹息；
+
+ 倘若莉莉那无心的心变得乏味地残忍，
+
+ 就去和北斋（Hôkusai）画中的姑娘们跳塔兰泰拉舞吧！
+
+===Original===
+
+ In the golden-citied world from Paris unto Tokiô
+
+ We are quite at home, we saunter languidly through tall Shanghai;
+
+ Chairete! the shaw of rosy Persia is a gentleman,
+
+ Charming people in Benares where the Ganges loiters by;
+
+===Chinese===
+
+ 从巴黎到东京（Tokiô）这黄金都会的世界里，
+
+ 我们如鱼得水，慵懒地漫步在高耸的上海；
+
+ 欢迎啊！玫瑰色波斯的沙赫（Shah）是位绅士，
+
+ 在恒河悠然流过的贝拿勒斯（Benares），人人 charming（迷人）；
+
+===Original===
+
+ Allah akbar! O great world, O golden-tower’d cities gay,
+
+ Into all your gates with laughter and with roses enter I!
+
+===Chinese===
+
+ 真主至大！啊，伟大的世界，啊，金塔矗立的欢乐都城，
+
+ 带着笑声与玫瑰，我正走进你们所有的城门！
+
+===Original===
+Kalliste, your Persian ghazal cease to sing: the sun is low,
+
+ And the sacred hour of absinthe now is very very nigh.
+
+===Chinese===
+卡莉丝忒（Kalliste），别再唱你那波斯的伽扎尔（ghazal）了：太阳已低，
+
+ 苦艾酒的神圣时刻，如今已近在眼前。
+
+### Mais Moi Je Vis La Vie en Rouge / 而我，把日子过成绯红
+
+===Original===
+Your soul is like a purple flower,
+
+ Mary, whose eyes are amethyst,
+
+ Whose lips are like red wine when kist,
+
+ With sweet life and sweet death for dower;
+
+===Chinese===
+你的灵魂像一朵紫色的花，
+
+ 玛丽（Mary），你的双眼是紫水晶，
+
+ 你的唇被吻时如红酒一般，
+
+ 嫁妆是甜的生命与甜的死亡；
+
+===Original===
+ There are who will have none of these,
+
+ Who walk in peace all day upright,
+
+ And in the night pray on their knees﻿—
+
+ The pleasures of the life in white.
+
+===Chinese===
+ 有些人对这些一概不要，
+
+ 他们白日端庄安步、行走坦荡，
+
+ 夜里便跪下祈祷——
+
+ 这是素白人生的欢愉。
+
+===Original===
+All cloth’d with virtues manifold
+
+ Are these﻿—their souls are like white snow;
+
+ Fair love, around thy heart I know
+
+ My heart is bound with chains of gold.
+
+===Chinese===
+这些人浑身裹着数不清的美德——
+
+ 他们的灵魂洁白如雪；
+
+ 美丽的爱人，我知道我的心
+
+ 被金链锁在你的心旁。
+
+===Original===
+ Sweet youths whose life is in the spring,
+
+ The water is all wine they drink,
+
+ They sorrow not at anything﻿—
+
+ The pleasures of the life in pink.
+
+===Chinese===
+ 还有青春正处春天的甜美少年，
+
+ 他们喝的水全是酒，
+
+ 他们不为任何事忧伤——
+
+ 这是粉红人生的欢愉。
+
+===Original===
+Your gold hair’s like an aureole,
+
+ Your lips are gold wine bought and sold,
+
+ Pure golden kisses bought for gold;
+
+ Each breast is like a golden bowl.
+
+===Chinese===
+你的金发如一轮光环，
+
+ 你的唇是买来卖去的金色美酒，
+
+ 纯金的吻用黄金买就；
+
+ 你的双乳像一对金碗。
+
+===Original===
+ These things are for a scorn to those
+
+ That read great books both night and day,
+
+ That say, Joy dieth as the rose﻿—
+
+ The pleasures of the life in gray.
+
+===Chinese===
+ 这些事在那等人眼里只配嗤笑——
+
+ 他们日夜攻读伟大的典籍，
+
+ 他们说，欢乐如玫瑰终会凋谢——
+
+ 这是灰暗人生的欢愉。
+
+===Original===
+Sweet youths, white ladies, scholars sour,
+
+ Rejoice, and hasten on your way;
+
+ Mary, whose skin is white as whey,
+
+ Your soul is like a purple flower.
+
+===Chinese===
+甜美的少年、素白的女士、酸腐的学者，
+
+ 欢欣吧，加快你们的路程；
+
+ 玛丽，你的肌肤白如乳浆，
+
+ 你的灵魂像一朵紫色的花。
+
+### Louanges d’Elle / 赞她
+
+===Original===
+—O Muse of mine that sittest orientally
+
+ With a green emerald snake about the waist of thee,
+
+ With henna-tinted feet, and almond eyes that dream,
+
+ Put down the opium-pipe of jade and ivory,
+
+ For she that is most fair is fain to hear thy song:
+
+ Awake, O Muse, and sing her praises solemnly,
+
+ That to the laughing heart of California
+
+ Hath added all the grace of France and Italy;
+
+===Chinese===
+——啊，我的缪斯，你那样东方地端坐着，
+
+ 腰间缠着一条碧绿的翡翠蛇，
+
+ 指尖染着凤仙花的红，杏眼里含着梦，
+
+ 放下那翡翠与象牙的鸦片烟管吧，
+
+ 因为那最美的人渴望听你的歌：
+
+ 醒来吧，缪斯，庄重地唱赞她，
+
+ 她给加利福尼亚那颗欢笑的心
+
+ 又添上了法兰西与意大利全部的风致；
+
+===Original===
+ She who, to put to sleep my pitiless ennuis
+
+ Is come from distant Paris and from Varsovie;
+
+ Athens is in her heart, and Paris in her eyes,
+
+ Dear European angel from beyond the sea!
+
+===Chinese===
+ 她为了催眠我那无情无休的倦怠，
+
+ 从遥远的巴黎、从华沙（Varsovie）而来；
+
+ 雅典在她心里，巴黎在她眼中，
+
+ 亲爱的、来自海那边的欧洲天使！
+
+===Original===
+—There is no use to sing; she is not to be sung;
+
+ What mortal praise can come unto her glory near?
+
+ And she hath quite forgot her natal English tongue;
+
+ She is too far, too high, thy languid praise to hear,
+
+ Too delicate, too strange, too wicked, too divine,
+
+ Too heavenly, too sweet, too bad, too fair, too dear!
+
+===Chinese===
+——唱也无用；她非歌咏所能及；
+
+ 凡人的赞颂哪能企及她的荣光？
+
+ 况且她早已忘了自己生来的英语；
+
+ 她太远、太高，听不见你慵懒的赞歌，
+
+ 太精致、太陌生、太邪恶、太神圣，
+
+ 太天上、太甜美、太坏、太美、太亲爱！
+
+===Original===
+ “*N’est-elle pas l’oasis où tu rêves et la gourde*
+
+ *Où tu humes à longs traits le vin du souvenir?*”
+
+===Chinese===
+ 「她岂不是你梦中的绿洲，岂不是那葫芦，
+
+ 你深深啜饮追忆之酒的葫芦？」
+
+### Hélas / 唉
+
+===Original===
+—Why sittest thou, O Muse, in grief enfolden?
+
+ —Thou hast me promis’d jewels rich and rare
+
+ To wear within my hair;
+
+ And for my slaves the kings of kingdoms olden;
+
+===Chinese===
+——缪斯啊，你为何坐在那里，被忧伤包裹？
+
+ ——你曾应许我华美珍奇的宝石
+
+ 让我佩在发间；
+
+ 还应许让古老王国的君王做我的奴仆；
+
+===Original===
+And to abide in lofty castles golden,
+
+ Because I am most fair.
+
+ And lo, I have no sandals for my feet,
+
+ And little bread to eat.
+
+===Chinese===
+还许我栖居于高耸的黄金城堡，
+
+ 因为我最美貌。
+
+ 可看啊，我脚上连双凉鞋都没有，
+
+ 连果腹的面包也少得可怜。
+
+===Original===
+Of that far golden Irem I am dreaming,
+
+ Whence for few kisses I did follow thee;
+
+ Fair is that spot to see,
+
+With far-off waving palms and towers gleaming;
+
+ Great deserts round that isle of blissful seeming
+
+ Lie stretching endlessly.
+
+===Chinese===
+我还在梦想着那遥远黄金的伊拉姆（Irem），
+
+ 为了寥寥几个吻，我曾从那里追随你；
+
+ 那地方看上去多么美好，
+
+ 挥曳的棕榈远隔天涯，塔楼闪着微光；
+
+ 围绕那座看似极乐的岛屿，
+
+ 大漠茫茫，铺展无边。
+
+## Sonnet When I Contemplate How My State Is Low / 十四行 当我思量我境遇之卑微
+
+===Original===
+When I contemplate how my state is low,
+
+ And how my pride that had the earth for throne
+
+ In this dark city sitteth all alone,
+
+ My heart is fain for death to end its woe;
+
+===Chinese===
+当我思量我境遇之卑微，
+
+ 想我曾以大地为宝座的骄傲，
+
+ 如今在这昏暗的城里茕茕独坐，
+
+ 我的心便渴望死亡来终结它的悲苦；
+
+===Original===
+Then when I think how all the great below
+
+ Had only sorrow and grief through all their days,
+
+ I, that with these shall some time stand in place,
+
+ My fortune like their bitter fortune know.
+
+===Chinese===
+又当我想到尘世间所有的伟人
+
+ 一生也只得悲哀与忧伤，
+
+ 我这终将与他们并立的人，
+
+ 便认了我的命运，如他们苦涩的命运一般。
+
+===Original===
+Among whom also holy Baudelaire,
+
+ Though unto him the loftiest lot was given
+
+ To hear the blessed muses sing in heaven,
+
+Past his few days in anguish and despair;
+
+ Yet did he not bow down his mournful head
+
+ Until Peace found him in his glory dead.
+
+===Chinese===
+其中也有神圣的波德莱尔（Baudelaire），
+
+ 尽管他蒙受了至高的命运，
+
+ 得以聆听蒙福的缪斯在天上歌唱，
+
+ 他仍将在剧痛与绝望中度尽短短时日；
+
+ 但他从不曾低垂他哀愁的头颅，
+
+ 直到安宁发现他死去，死在他的荣光里。
+
+===Original===
+So thou in this low lair,
+
+ Although in sorrow and grief thou dost remain,
+
+ Though of all things whereof thy soul was fain
+
+ Remaineth only pain,
+
+===Chinese===
+所以你，在这低矮的巢穴里，
+
+ 尽管仍在忧伤与悲苦中逗留，
+
+ 尽管你灵魂曾渴慕的一切，
+
+ 只剩下了痛苦，
+
+===Original===
+Yet be not thou, O soul, disconsolate:
+
+ Forget not thou thy far-exalted state.
+
+===Chinese===
+但你也不要郁郁寡欢，啊，灵魂：
+
+ 别忘了你那高远尊贵的位分。
+
+## Sonnet Be Not Cast Down My Heart, and Be Not Sad / 十四行 我的心啊，不要沮丧，不要悲伤
+
+===Original===
+Be not cast down my heart, and be not sad,
+
+ That thou like common men must sorrow know;
+
+ Not only they that live and die below,
+
+ But ev’n the gods thy supreme sorrow had;
+
+===Chinese===
+我的心啊，不要沮丧，不要悲伤，
+
+ 悲伤你竟像凡人一样须识愁苦；
+
+ 不只那些生于尘世、死于尘世的人，
+
+ 连众神也曾有你这至深的悲恸；
+
+===Original===
+Not unto Tammuz was this fortune given,
+
+ Not to know grief; whom starry Ashtoreth
+
+ Sought through the seven-gated realm of death,
+
+ Far from the great moon and the stars of heaven.
+
+===Chinese===
+塔穆兹（Tammuz）并未蒙受这样的命运，
+
+ 得以不识忧伤；星辰般的阿施塔特（Ashtoreth）
+
+ 曾追寻他，穿越七重门的死亡之国，
+
+ 远离了浩大的月亮与天上的群星。
+
+===Original===
+Osiris also could not but to die;
+
+ He reigneth king among the perisht dead;
+
+ And Christ, when his long grief was finished,
+
+Hid his great glory in the lowly ground.
+
+ All these had sorrow, that were great and high;
+
+ These also were august, these also crown’d.
+
+===Chinese===
+奥西里斯（Osiris）也不免一死；
+
+ 他在亡殁者中为王称尊；
+
+ 而基督（Christ），当他漫长的哀恸完结，
+
+ 便将他盛大的荣光藏于卑微的尘土之下。
+
+ 这些伟大而崇高者都曾饱经忧伤；
+
+ 他们同样庄严，同样戴过冠冕。
+
+### Rondeau / 回旋诗
+
+===Original===
+As shadows pass, in the misty night,
+
+ Over the wan and moonlit grass,
+
+ So passeth our glory out of sight,
+
+ As shadows pass.
+
+===Chinese===
+如影子掠过，在雾蒙蒙的夜里，
+
+ 掠过月光下惨淡的草地，
+
+ 我们的荣光也就这样隐没于视野，
+
+ 如影子掠过。
+
+===Original===
+A little darkness, a little light,
+
+ Sorrow and gladness, a weary mass,
+
+ Glimmer and falter and pass in blight.
+
+===Chinese===
+一点黑暗，一点光亮，
+
+ 悲哀与欢欣，疲惫的一团，
+
+ 微光闪烁、摇曳，又在凋败中消逝。
+
+===Original===
+So all our life, in waning flight,
+
+ Fadeth and faltereth, alas;
+
+ Passeth our sorrow and our delight,
+
+ As shadows pass.
+
+===Chinese===
+我们的一生也如此，在衰减的飞行中，
+
+ 褪色、摇坠，唉；
+
+ 我们的悲哀与欢欣都将过去，
+
+ 如影子掠过。
 
 ### Autumn Song / 秋歌
 
@@ -868,6 +2142,342 @@ Though all things beneath the sky above
 
  只永恒不变地长存，无穷无尽。
 
+### Madonna / 圣母
+
+===Original===
+Anguish and Mourning are as gold to her;
+
+ She weareth Pain upon her as a gem,
+
+ And on her head Grief like a diadem;
+
+ And as with frankincense and tropic myrrh
+
+Her face is fragrant made with utter Woe;
+
+ And on her purple gorgeous garment’s hem
+
+ Madness and Death and all the ways of them
+
+ Emblazoned in strange carousal show.
+
+===Chinese===
+痛楚与哀悼于她如黄金；
+
+ 她把苦痛当宝石佩戴在身，
+
+ 头上戴着悲恸，如一顶王冠；
+
+ 而仿佛熏上了乳香与热带的没药，
+
+ 她的脸因彻底的悲苦而芬芳；
+
+ 在她华贵紫袍的裙裾上，
+
+ 疯狂与死亡及它们的一切行迹，
+
+ 都以奇诡的狂欢图景织绣生辉。
+
+===Original===
+Within her delicate face are all things met,
+
+ And all the sad years and the dolorous days
+
+ Are but as jewels round her forehead set,
+
+===Chinese===
+她那精致的脸容里万物汇聚，
+
+ 而所有凄凉的岁月与哀愁的日子，
+
+ 不过是她额前环缀的珠宝，
+
+===Original===
+Add but a little glory to her face,
+
+ A little languor to her half-clos’d eyes,
+
+ That smile so strangely under the far skies.
+
+===Chinese===
+只为她的脸再添一分荣光，
+
+ 为她半阖的双眼再添一分慵倦——
+
+ 那双眼在辽远的天空下笑得如此奇异。
+
+### Poppy Song / 罂粟之歌
+
+===Original===
+O poppy-buds, that in the golden air
+
+ Wave heavy hanging censers of delight,
+
+ Give me an anodyne for my despair;
+
+ O crimson poppy-blooms, O golden blight,
+
+ O careless drunken heavy poppy-flowers,
+
+ Make that the day for me be as the night.
+
+===Chinese===
+啊，罂粟花蕾，你们在金色的空气里
+
+ 摇着沉垂的欢愉香炉，
+
+ 请给我一剂镇痛我绝望的良药；
+
+ 啊，绯红的罂粟花，啊，金色的疫病，
+
+ 啊，无忧无虑、酣醉沉坠的罂粟花，
+
+ 请让白昼于我如同黑夜。
+
+===Original===
+
+ Give me to lie down in your drowsy bowers,
+
+ That having breathed of your rich perfume,
+
+ My soul may have all-rest through all the hours;
+
+ So shall I lie within my little room,
+
+ While the poor tyrants of the world go by,
+
+ Restfully shrouded in your velvet gloom,
+
+ Beneath the wide face of the cloudless sky.
+
+===Chinese===
+
+ 让我卧进你们催眠的花棚，
+
+ 吸饱你们浓郁的芬芳，
+
+ 好让我的灵魂时时刻刻得享全然的安息；
+
+ 我将这样躺在我的小屋里，
+
+ 当尘世可怜的暴君们一一走过，
+
+ 我安然裹在你天鹅绒的幽暗里，
+
+ 在无云苍穹辽阔的面容之下。
+
+===Original===
+—Even so, when thou shalt eat of us,
+
+ Even so, thy life shall be a sleep,
+
+ Empty of all things fierce and piteous;
+
+ Even as a sailor on the tossing deep
+
+ Hears vaguely the vain tumult on the shore,
+
+ Shouts of the fighters, songs of them that reap.
+
+===Chinese===
+——就这样，当你吞食了我们，
+
+ 就这样，你的生命将成一场酣眠，
+
+ 空空如也，再无凶暴与可哀之事；
+
+ 正如颠簸深海上的水手
+
+ 隐约听见岸上徒然的喧嚣，
+
+ 战斗者的呐喊，收割者的歌谣。
+
+===Original===
+
+ Life is all vanity, a loathed sore,
+
+ A scatter’d dust, a vain and soiled heap.﻿—
+
+ Thou shalt have golden rest forevermore.
+
+===Chinese===
+
+ 生命尽是虚妄，一处可憎的溃疮，
+
+ 一把散乱的尘土，一堆虚妄而污浊的东西。——
+
+ 你将永远得享金色的安息。
+
+===Original===
+O poppy-flowers, golden, sleepy, sweet,
+
+ O yellow tawny fading blooms of gold,
+
+ Give unto me your holy fruit to eat;
+
+ Make me forget all things above the mould;
+
+===Chinese===
+啊，罂粟花，金色的、催眠的、甜美的，
+
+ 啊，黄褐色的、正在褪谢的金色花朵，
+
+ 请给我你们神圣的果实品尝；
+
+ 让我忘却黄土之上的一切；
+
+===Original===
+
+ Make me forget that dolorous vow that sears,
+
+ Not to be lesser than the great of old;
+
+ Make me forget the heavy old dead years,
+
+ And all that lives from out the writhing past,
+
+ Old struggles, dead ambitions, buried tears;
+
+ And that white face that I shall see the last.
+
+===Chinese===
+
+ 让我忘却那灼人的悲苦誓言，
+
+ 那誓不逊于古代伟人的宏愿；
+
+ 让我忘却那些沉重死去的旧岁，
+
+ 和一切从扭曲挣扎的往昔里活下来的东西，
+
+ 旧日的苦斗、死灭的抱负、埋葬的泪水；
+
+ 还有那张我将最后看见的白脸。
+
+===Original===
+—Sweet is forgetfulness, most sweet to lie,
+
+ Sunken from sorrow, in our pleasant vale,
+
+ Where but the sun shines, and the clouds go by;
+
+===Chinese===
+——遗忘是甜美的，最甜美的是躺卧，
+
+ 从悲伤中沉落，在我们宜人的山谷里，
+
+ 那里只有阳光照耀，云朵飘过；
+
+===Original===
+
+ Even as to them that through deep waters sail
+
+ The toiling shore fades and becomes a sky,
+
+ And evermore behind the billows fail.
+
+===Chinese===
+
+ 正如对那些航行深水的人，
+
+ 劳苦的海岸渐渐淡去，化作一片天空，
+
+ 永远消失在层层巨浪的后面。
+
+===Original===
+
+ Sweet to forget the death-like things that were,
+
+ Green pastures where the clouds sail by on high,
+
+ Dead sundawns over pathless prairies fair,
+
+ And suns long sunk beneath the wall of the sky.
+
+===Chinese===
+
+ 甜美的是忘却那些死一般死去的往事，
+
+ 忘却云朵在高上航行的绿色牧场，
+
+ 忘却无径的美丽草原上死灭的日出，
+
+ 和早已沉落在天墙之下的太阳。
+
+===Original===
+Under the sun my spirit lies alone,
+
+ Drunken with slumber and mild exstasy﻿  ﻿…
+
+ Sleep, sweet sleep, long unto mine eyes unknown.
+
+ Drops on me as ripe fruit drops from a tree;
+
+===Chinese===
+阳光下，我的灵魂独自躺着，
+
+ 沉醉于睡眠与温和的迷狂……
+
+ 睡眠，甜美的睡眠，久违我双眼的睡眠。
+
+ 它落在我身上，如熟果从枝头坠落；
+
+===Original===
+
+ My dim eyes see the valley poppy-strown;
+
+ The clouds fade and the gold sun over me,
+
+ And the world’s murmur sounds within my lair
+
+ Like the far tossing of some infinite sea;
+
+===Chinese===
+
+ 我朦胧的眼看见罂粟铺满的山谷；
+
+ 云消散了，金色的太阳照在我身上，
+
+ 尘世的嘈响在我的巢穴里回荡，
+
+ 宛如某片无边大海遥远的翻涌；
+
+===Original===
+
+ Within the heavy slumber-laden air
+
+ All fades, all fades, and grows afar afar,
+
+ Leaving my soul alone, empty of care,
+
+ Even as happy long-dead bodies are.
+
+===Chinese===
+
+ 在沉甸甸满载睡意的空气里，
+
+ 一切都在消隐，消隐，远去，远去，
+
+ 只留下我的灵魂独自一人，无忧无虑，
+
+ 一如那些幸福而久死的人。
+
+===Original===
+
+ Even so I slumber in my tireless close,
+
+ While the whole world fades like a fading star,
+
+ Dies like the perfume of a dying rose.
+
+===Chinese===
+
+ 我就这样在我不眠的围闭中沉睡，
+
+ 而整个世界如一颗黯淡的星渐渐隐没，
+
+ 如一朵垂死的玫瑰的芬芳，慢慢消亡。
+
 ### Consolation / 慰藉
 
 ===Original===
@@ -934,6 +2544,688 @@ And endless weariness in all the lands,
 
  而安宁将掌有山谷与高岗。
 
+### Liebes-Tod / 爱之死
+
+#### I / 一
+
+===Original===
+Thy splendour-lighted face before mine eyes
+
+ Shines like a flaming sunset evermore;
+
+ Thee only I behold on the earth’s floor,
+
+ Thee only I behold within the skies;
+
+===Chinese===
+你那被荣光照亮的脸在我眼前
+
+ 永远如一场燃烧的落日般闪耀；
+
+ 在大地上我只看见你，
+
+ 在天空中我只看见你；
+
+===Original===
+Thy coming on is like a conqueror,
+
+ Before thy footsteps the world’s glory dies,
+
+ Within mine ears thy voice doth ever rise
+
+ Like a loud ocean beating on the shore.
+
+===Chinese===
+你的降临如一位征服者，
+
+ 你的脚步之前，世界的荣光尽皆凋灭，
+
+ 你的声音在我耳中不断升起，
+
+ 如轰响的海洋拍击着海岸。
+
+===Original===
+Thou art made kindred with eternity,
+
+ Daughter of glory, daughter of consolations;
+
+ Thy face is set above the constellations;
+
+===Chinese===
+你已与永恒结了亲缘，
+
+ 荣耀之女，慰藉之女；
+
+ 你的脸高悬于诸星座之上；
+
+===Original===
+Of Death! O love! be I made one with thee,
+
+ That on thy holy lips and in thy love
+
+ The world may perish and the light thereof!
+
+===Chinese===
+死亡之属！啊爱！愿我与你也结为一体，
+
+ 好让世界连同它的光，
+
+ 在你圣洁的唇上、在你的爱里消亡！
+
+#### II / 二
+
+===Original===
+Lo, now my life is gone unto eclipse
+
+ Upon thy perilous bosom; lo, I die,
+
+ Faint with the utter whole of exstasy,
+
+ With unassuaged lips against thy lips,
+
+===Chinese===
+看啊，如今我的生命已黯然陨没
+
+ 在你那险象环生的胸怀里；看啊，我死去，
+
+ 因极乐的完满而昏晕，
+
+ 我难以餍足的唇贴着你的唇，
+
+===Original===
+That can give no more joy; lo, at the place
+
+ Of utter joy, lo, at joy’s far-off throne,
+
+ Which none shall reach, with eyes now weary grown,
+
+ I lie slain at its utmost golden base.
+
+===Chinese===
+你的唇再给不出更多欢愉；看啊，在至乐
+
+ 之境，看啊，在欢乐那遥远的宝座前——
+
+ 那无人能够抵达之地——双眼已倦极的我，
+
+ 横陈在它最尽头的金座之下，被击毙。
+
+===Original===
+Yea, we have call’d the white stars to behold
+
+ Our pale and fainting faces sick with joy;
+
+ O regal lips that shall death’s sting destroy,
+
+I have suck’d bare life’s cup upon thy breath!
+
+ 
+
+ Kiss me to death!
+ Lo, now our lips are cold,
+
+ 
+
+Wilt thou not bring new joy, O Death, O Death?
+
+===Chinese===
+是啊，我们曾唤来苍白的星辰，看我们
+
+ 因欢乐而病的苍白昏晕的脸；
+
+ 啊，帝王的唇，你将摧毁死亡的螫刺，
+
+ 我已在你的气息上吸干了生命之杯！
+
+ 
+
+ 吻我至死吧！
+ 看啊，如今我们的唇已冰冷，
+
+ 
+
+你还不带来新的欢乐吗，啊死亡，啊死亡？
+
+### Evening Song / 晚歌
+
+===Original===
+Lo, all the passionate pale evening
+
+ I lay between the breasts of my beloved,
+
+ Among the lilies, in the lily garden.
+
+ The sky was pale, and all the sunset faded,
+
+ And all the stars I saw not in the heaven,
+
+ Because the glory of her face above me
+
+ I saw alone, wrapt in a dream of slumber;
+
+ And lo, she was more fair than all the lilies,
+
+ Among the lilies, in the lily garden.
+
+===Chinese===
+看啊，整个炽烈而苍白的夜晚
+
+ 我卧在我爱人的双乳之间，
+
+ 在百合丛中，在百合园里。
+
+ 天色苍白，落日已尽数褪尽，
+
+ 天上的群星我一颗也不曾看见，
+
+ 因为我只望着她俯向我的脸的光华，
+
+ 沉浸在酣眠的梦境里；
+
+ 看啊，她比所有的百合都美，
+
+ 在百合丛中，在百合园里。
+
+===Original===
+ And all her hair was golden chains to bind me,
+
+ And all her mouth was crimson fire to burn me,
+
+ And all the world became as wind before me,
+
+ But as the wind before her face that passes,
+
+ Among the lilies, in the lily garden.
+
+===Chinese===
+ 她的全部长发是缚住我的金链，
+
+ 她的整个唇是灼烧我的绯红火焰，
+
+ 整个世界在我面前化作一阵风，
+
+ 只如拂过她面容而逝的风，
+
+ 在百合丛中，在百合园里。
+
+===Original===
+ And lo, her face was fairer than the stars are,
+
+ And lo, her breasts were whiter than the moon is,
+
+ Whiter than the moon, and tipp’d with crimson coral.
+
+===Chinese===
+ 看啊，她的脸比星辰更美，
+
+ 看啊，她的胸乳比月亮更白，
+
+ 比月亮更白，缀着绯红的珊瑚。
+
+===Original===
+ And low she bow’d her body, low before me,
+
+ And gave me of her joy unto fulfilling:
+
+ She bow’d her head whereto the stars do homage,
+
+ Before whose face the years wax dim and fading,
+
+ Before whose eyes the ages pass and vanish;
+
+ Bow’d her low down before me like a lily,
+
+ Among the lilies, in the lily garden.
+
+===Chinese===
+ 她低低地俯下身躯，低低地俯向我，
+
+ 将她的欢愉倾予我，直至圆满：
+
+ 她低下了连星辰都要致敬的头颅，
+
+ 在她的容颜前，岁月黯然消隐，
+
+ 在她的眼眸前，世代流转湮灭；
+
+ 她像一株百合般向我深深低垂，
+
+ 在百合丛中，在百合园里。
+
+===Original===
+ And now at last I care not if the morning
+
+ Come at all, or the pale stars have setting,
+
+ Nay I care not if the whole world perish,
+
+ Perish and die, or if the white stars falter,
+
+ Nay I care not if the night forever
+
+ Hold me by her, and all things have ceasing;
+
+ Yea, because her lips are more than roses,
+
+ Yea, because her breasts are more than Heaven,
+
+ Yea, because her face is more than God is,
+
+ Among the lilies, in the lily garden.
+
+===Chinese===
+ 而如今我已不在乎清晨
+
+ 是否还会到来，或苍白的星辰是否西沉，
+
+ 不，哪怕整个世界毁灭我也不在乎，
+
+ 毁灭并死去，或白星摇摇欲坠，
+
+ 不，哪怕黑夜永远
+
+ 将我留在她身旁，万物就此终了，我也不在乎；
+
+ 是啊，因为她的唇胜过玫瑰，
+
+ 是啊，因为她的胸乳胜过天堂，
+
+ 是啊，因为她的脸胜过上帝，
+
+ 在百合丛中，在百合园里。
+
+### Song of the Stars in Praise of Her / 众星赞她之歌
+
+===Original===
+O starry light of the dim universe!
+
+ The night adoreth thee, the planets high
+
+ That reign far off within the desert sky
+
+ Praise thee as with the sound of dulcimers,
+
+ And all the temples of the night rehearse
+
+ Thy solemn glory everlastingly!
+
+===Chinese===
+啊，幽暗宇宙的星光！
+
+ 黑夜崇拜你，那些高远的行星，
+
+ 在荒漠般的天空深处称尊，
+
+ 它们如扬琴之声赞美你，
+
+ 而黑夜所有的殿堂都在永远
+
+ 传诵你不朽的庄严荣光！
+
+===Original===
+O thou for whom the moon’s pale-lighted star
+
+ And all the planets and the milky gleam,
+
+ But as a little of thy praising seem,
+
+ And the great lights that swim through heaven afar
+
+ But the reflection of thy glory are;
+
+ Thou only art; these are but shine and dream;
+
+===Chinese===
+啊，为了你，月色苍白的星，
+
+ 所有的行星与银河的微光，
+
+ 都只像对你赞颂的一鳞半爪，
+
+ 那些远游天穹的伟大光体，
+
+ 不过是你荣光的倒影；
+
+ 唯有你是真实；这些不过是光焰与幻梦；
+
+===Original===
+Thou art that light that doth the stars illume,
+
+ Thou art the glimmer of the moon divine;
+
+ All these are but the garment that is thine;
+
+ Thou art the wonder and the glow, the bloom,
+
+ Thou art the lonely lamp in night’s great gloom,
+
+ Thou art the skyey light, the starry shine.
+
+===Chinese===
+你是点亮群星的那道光，
+
+ 你是神圣月亮的清辉；
+
+ 这一切都不过是你的衣裳；
+
+ 你是奇迹与光焰，是繁花，
+
+ 你是黑夜大幽暗里孤独的灯，
+
+ 你是天界之光，是星辰的闪耀。
+
+===Original===
+Starlight is but the glory of thy face,
+
+ The shimmer of the silver planets pale
+
+ Is but the dim effulgence of thy veil;
+
+ And the great passing of the nights and days
+
+ Is all but as the perfume of thy praise.
+
+ O Holy, Holy, Holy, hail, O hail!
+
+===Chinese===
+星光不过是你脸上的荣光，
+
+ 银白行星的微颤闪烁
+
+ 不过是你面纱幽淡的光华；
+
+ 而昼夜伟大的更迭流转，
+
+ 也全如颂赞你的馨香。
+
+ 啊，圣哉，圣哉，圣哉，万岁，啊万岁！
+
+### Aubade / 晨别曲
+
+===Original===
+The lady awoke before the cold gray dawn,
+
+ And had no joy thereof;
+
+ —What joy is mine of all the joy of love,
+
+ When love is gone?
+
+===Chinese===
+女子在清冷的灰色黎明前醒来，
+
+ 却于此中得不到半点欢欣；
+
+ ——爱情所有的欢愉里还剩什么属于我，
+
+ 当爱已远去？
+
+===Original===
+Lo, all the air is strange unto mine eyes,
+
+ Lo, all the stars are dead;
+
+ Only the moon appeareth overhead
+
+ As one that dies.
+
+===Chinese===
+看啊，这空气在我眼中何其陌生，
+
+ 看啊，满天星辰都已死灭；
+
+ 唯有月亮悬在头顶，
+
+ 仿佛一个垂死之人。
+
+===Original===
+Lo, all the garden lieth desolate,
+
+ And very strange to see,
+
+ Wherein, the roses and the grass for me
+
+ Blossom’d of late.
+
+===Chinese===
+看啊，整座花园荒凉地躺着，
+
+ 看上去如此陌生，
+
+ 不久前，那里的玫瑰与青草还曾
+
+ 为我绽放。
+
+===Original===
+O rose-garden wherein my roses grew,
+
+ O odorous dim ways,
+
+ Why are ye strange to me as perish’d days,
+
+ And cold with dew?
+
+===Chinese===
+啊，玫瑰在其中生长的玫瑰园，
+
+ 啊，芬芳而幽暗的小径，
+
+ 你们为何对我如此陌生，如逝去的日子，
+
+ 又为何带着露水的寒意？
+
+===Original===
+Through the wide window creeps the cold sweet air,
+
+ Faint with sweet rose-perfume,
+
+ It stealeth o’er my body in the gloom,
+
+ And o’er my hair.
+
+===Chinese===
+清冷而芬芳的空气从宽阔的窗口潜入，
+
+ 带着玫瑰甜香的微息，
+
+ 它在幽暗中悄悄漫过我的身躯，
+
+ 漫过我的长发。
+
+===Original===
+Surely I have drunk full of love’s delight,
+
+ But now my lips are cold,
+
+ While the pale day in silence doth behold
+
+ The dying night.
+
+===Chinese===
+我确曾痛饮过爱情的欢愉，
+
+ 可如今我的唇已经冰凉，
+
+ 苍白的白昼正默默注视着
+
+ 垂死的黑夜。
+
+### Remember / 记住
+
+===Original===
+Remember, ye whom the skies delight,
+
+ Whose faces flame with the falling sun,
+
+ That after sunset cometh the night,
+
+ That sorrow followeth all delight,
+
+ When love, and lover, and lov’d are one.
+
+===Chinese===
+记住，你们这些为天穹所宠爱的人，
+
+ 你们的脸随西沉的太阳燃烧，
+
+ 日落之后黑夜便会降临，
+
+ 悲哀会跟随一切欢愉，
+
+ 当爱、爱者与被爱者合而为一。
+
+===Original===
+O ye whose days are as sands that run,
+
+ One house there is unknown of delight,
+
+ One garden is there belov’d of none,
+
+ One place there is unseen of the sun,
+
+ Remember, ye whom the skies delight.
+
+===Chinese===
+啊，你们这些日子如流沙飞逝的人，
+
+ 有一座房屋，欢愉对它一无所知，
+
+ 有一座花园，无一人爱它，
+
+ 有一个地方，太阳从未见过它，
+
+ 记住，你们这些为天穹所宠爱的人。
+
+## Song She Hath Liv’d the Life of a Rose / 歌 她曾活过玫瑰的一生
+
+===Original===
+She hath liv’d the life of a rose,
+
+ She that was fair,
+
+ Blown on by the summer air,
+
+ Grown tall in a golden close.
+
+===Chinese===
+她曾活过玫瑰的一生，
+
+ 她曾是那样美，
+
+ 被夏日的风吹拂，
+
+ 在金色的园圃里长高。
+
+===Original===
+An ending is set to delight;
+
+ Now thou art as grass,
+
+ As the leaves, as the blossoms that pass,
+
+ Made pale at the touch of the night.
+
+===Chinese===
+欢愉终有尽时；
+
+ 如今你已如青草，
+
+ 如落叶，如匆匆而逝的花朵，
+
+ 被黑夜一触便褪成苍白。
+
+## Song Cometh a Day and a Night / 歌 有一日与一夜终将来临
+
+===Original===
+Cometh a day and a night,
+
+ When the lamps of life burn dim,
+
+ When peace is secur’d for delight,
+
+ And poppies for the red-rose flower;
+
+ When the lamps of life burn dim,
+
+ Cometh a day and a night,
+
+ A day and a night and an hour.
+
+===Chinese===
+有一日与一夜终将来临，
+
+ 那时生命的灯盏燃得昏暗，
+
+ 那时安宁换下了欢愉，
+
+ 罂粟换下了红玫瑰；
+
+ 那时生命的灯盏燃得昏暗，
+
+ 有一日与一夜终将来临，
+
+ 一日，一夜，又一个时辰。
+
+===Original===
+Cometh the end of the years,
+
+ When the cheeks have the lilies’ bloom,
+
+ When slumber is given for tears,
+
+ And the breasts to the worm belong;
+
+ When the cheeks have the lilies’ bloom,
+
+ Cometh the end of the years,
+
+ As silence after the song.
+
+===Chinese===
+岁月的尽头终将来临，
+
+ 那时双颊染上百合的颜色，
+
+ 那时睡眠换下了泪水，
+
+ 胸膛归于蛆虫所有；
+
+ 那时双颊染上百合的颜色，
+
+ 岁月的尽头终将来临，
+
+ 如歌声之后的沉寂。
+
+===Original===
+Cometh a day and a night
+
+ For him to whom all is thrown,
+
+ Whose own is the bosom white,
+
+ Whose own are the lips of gold;
+
+ For him to whom all is thrown,
+
+ Cometh a day and a night,
+
+ To have and to own and to hold.
+
+===Chinese===
+有一日与一夜终将来临，
+
+ 为那一切都被抛却的人，
+
+ 素白的胸脯曾归他所有，
+
+ 金色的唇曾归他所有；
+
+ 为那一切都被抛却的人，
+
+ 有一日与一夜终将来临，
+
+ 去拥有、去占有、去紧握。
+
 ### Constancy / 坚贞
 
 ===Original===
@@ -998,71 +3290,1143 @@ And the worms shall consume thy perfect face;
 
  我向星辰呼喊：你最是美丽！
 
-### Corpse / 死尸
+### Requiem / 安魂曲
 
 ===Original===
-A dead corpse crowned with a crown of gold
+White-rose perfume
 
- Sits thron’d beneath the sky’s gigantic pall;
+ Go with thee on thy way
 
- Gold garments from its rotted shoulders fall,
+ Unto thy shaded tomb;
 
- And regal purple robes funereal.
+ Low music fall
+
+ Lightly as autumn leaves
+
+ About thy solemn pall;
 
 ===Chinese===
-一具戴着黄金冠冕的死尸
+白玫瑰的芬芳
 
- 端坐在天穹巨幅幕罩下的宝座上；
+ 伴你一路行去，
 
- 金色的衣袍从它腐烂的肩头垂落，
+ 走向你的幽暗坟墓；
 
- 还有帝王紫的丧礼服。
+ 低回的乐声如秋叶
+
+ 一般轻轻飘落，
+
+ 绕着你庄严的棺罩；
 
 ===Original===
-Before its face a vast processional
 
- Goes by with offerings for its great knees cold;
+ Faint incense rise
 
- Its soft hand doth a golden sceptre hold;
+ From many a censer swung
 
- And in its flesh lie sleeping worms uproll’d.
+ Above thy closed eyes;
+
+ And the sounds of them that pray
+
+ Make thy low bier an holy thing to be,
+
+ That all the beauty underneath the sun
+
+ Carries unto the clay.
 
 ===Chinese===
-在它面前，浩荡的仪仗
 
- 络绎经过，向它冰冷的双膝献上祭品；
+ 淡淡的香烟升起，
 
- 它柔软的手握着一柄黄金权杖；
+ 从多少摇曳的香炉里，
 
- 它的皮肉里蜷卧着沉睡的蛆虫。
+ 在你阖上的双眼上方；
+
+ 祈祷者的声音
+
+ 使你低矮的灵床成为圣物，
+
+ 阳光之下的一切美
+
+ 都随它归于黏土。
 
 ===Original===
-They that pass ceaseless by see not at all;
+Odour of musk and roses
 
- They know not that beneath its garments’ fold
+ Make sweet thy crimson lips
 
- Is but a corpse, rotted, and dead, and tall.
+ Whereon my soul hath gone to deep eclipse;
+
+ Poppies’ and violets’ scent
+
+ Be for thy burial lent
+
+ And every flower that sweetest smell discloses.
 
 ===Chinese===
-那些川流不息经过的人什么也看不见；
+麝香与玫瑰的气息
 
- 他们不知道那层层衣袍之下
+ 熏香你绯红的双唇，
 
- 只不过是一具腐烂、死去、高大的尸身。
+ 我的灵魂曾在那上面黯然沉没；
+
+ 罂粟与紫罗兰的芬芳
+
+ 借给你的葬礼，
+
+ 还有每一朵吐露至甜香气 的花。
 
 ===Original===
-He is accurst that sees it dead and old;
 
- He is accurst that sees: the white worms call
+ Upon thy breast,
 
- For him: for him have funeral dirges toll’d.
+ Before which all my spirit hath bow’d down,
+
+ White lilies rest;
+
+ And for a crown upon thy mortal head
+
+ Be poppies red.
 
 ===Chinese===
-看见它死朽面目的人必受诅咒；
 
- 看见的人必受诅咒：白蛆正在
+ 在你的胸膛上——
 
- 呼唤他：为他敲响的丧钟哀歌已经鸣起。
+ 我全部的灵魂都曾在它面前拜伏——
+
+ 安卧着白百合；
+
+ 而作为你凡人头颅上的冠冕，
+
+ 是红罂粟。
+
+===Original===
+And for eternal peace
+
+ Be poppies strown upon thy holy eyes,
+
+ Till also these shall cease
+
+ Turning to that which man is when he dies.
+
+===Chinese===
+而为了永恒的安宁，
+
+ 让罂粟撒满你神圣的眼睛，
+
+ 直到它们也归于止息，
+
+ 化为人死后的模样。
+
+===Original===
+
+ And poppies on thine unassuaged mouth
+
+ Be strown, until death shall be done with thee,
+
+ Until the white worms shall be one with thee.
+
+===Chinese===
+
+ 让罂粟也撒在你那难以餍足的唇上，
+
+ 直到死亡把你处置完毕，
+
+ 直到白色的蛆虫与你合为一体。
+
+### Autumn Burial / 秋日葬礼
+
+===Original===
+The moon shone full that night,
+
+ And fill’d with misty light
+
+ The solemn clouds hung white
+
+ Above her pall;
+
+ Waiting the golden dawn
+
+ The silent woods stood wan,
+
+ While through their aisles mov’d on
+
+ Her funeral.
+
+===Chinese===
+那夜月轮圆满，
+
+ 雾蒙蒙的光华洒满，
+
+ 庄重的白云惨白地悬在
+
+ 她的棺罩上方；
+
+ 静默的树林惨淡地伫立，
+
+ 等候金色的黎明，
+
+ 而她的送葬行列
+
+ 正穿过林间的长廊。
+
+===Original===
+Palely their torches flare,
+
+ While rob’d in white they bear
+
+ Her corpse that was most fair
+
+ Of them that die,
+
+ By sleeping forests tall
+
+ And woods funereal
+
+ Through the decaying fall
+
+ Beneath the sky.
+
+===Chinese===
+他们的火把惨淡地燃烧，
+
+ 他们一身白衣，抬着
+
+ 她的遗体——死者中
+
+ 最美的那一个，
+
+ 经过沉睡的高林
+
+ 与送葬的树林，
+
+ 穿过凋败的秋天，
+
+ 在天穹之下。
+
+===Original===
+The orbed moon looks down
+
+ Upon her golden crown,
+
+ From out the forest brown
+
+ The wood-things stare;
+
+ The holy stars behold
+
+ Her woven hair of gold,
+
+ And slumbering and cold
+
+ Her bosom bare.
+
+===Chinese===
+浑圆的月亮俯视着
+
+ 她金色的花冠，
+
+ 褐色的森林深处，
+
+ 林间之物睁眼凝望；
+
+ 神圣的星辰注视着
+
+ 她金丝织就的长发，
+
+ 还有那沉睡而冰凉的
+
+ 她袒露的胸膛。
+
+===Original===
+The moon shines full o’erhead,
+
+ And they with bowed head
+
+ About her body dead
+
+ In silence stand;
+
+ There where no foot hath trod
+
+ They bury her with sod
+
+ Alone with only God
+
+ In all the land.
+
+===Chinese===
+月亮在头顶圆满地照耀，
+
+ 他们垂着头
+
+ 围着她死去的身躯，
+
+ 默默伫立；
+
+ 在那无人踏足的地方，
+
+ 他们以草皮将她埋葬，
+
+ 整片土地上只她独眠，
+
+ 唯有上帝相伴。
+
+===Original===
+Tall forests stand around
+
+ About her grassy mound
+
+ And over all the ground
+
+ Lie shadows hoar.
+
+ She ’neath the passing moon
+
+ Sees not the shadows strewn
+
+ Sunk in her golden swoon
+
+ Forevermore.
+
+===Chinese===
+高高的树林环立
+
+ 在她青草的坟丘四周，
+
+ 整片地面上
+
+ 铺满灰白的暗影。
+
+ 她在流转的月下，
+
+ 再看不见遍地的阴影，
+
+ 沉入她金色的酣眠，
+
+ 直到永远。
+
+### Sonnet of Burial / 埋葬十四行
+
+===Original===
+Now that the earth thy buried corpse doth hold,
+
+ Now that thy soul that hath so much desired,
+
+ Is gone down to the places of the tired,
+
+ Far from the dawning and the star-light cold;
+
+===Chinese===
+如今大地已收殓你入土的尸身，
+
+ 如今你那曾渴求过这么多的一切的灵魂，
+
+ 已沉落到倦者的居所，
+
+ 远离了黎明与清冷的星光；
+
+===Original===
+Thine eyes shall not again the sun behold;
+
+ Now shall thy body that all men hath fired
+
+ Have ceasing, and thy grave shall be admired,
+
+ That doth the fairest thing o’ the earth enfold.
+
+===Chinese===
+你的双眼再不会看见太阳；
+
+ 你那令众生为之燃动的身躯
+
+ 终得安歇，而你的坟茔将受人赞叹，
+
+ 因为它怀抱着尘世上最美的东西。
+
+===Original===
+Now that thine ashes are all buried,
+
+ And thou art gone to slumber with the blessed,
+
+ Thy buried body shall be no more distressed;
+
+===Chinese===
+如今你的灰烬已尽数入土，
+
+ 你已去与蒙福者同眠，
+
+ 你入土的身躯再不会受苦；
+
+===Original===
+Being now number’d with the placid dead,
+
+ Thine eyes forever more have ceas’d from weeping,
+
+ For evermore thy spirit shall have sleeping.
+
+===Chinese===
+如今你已名列安宁的死者之中，
+
+ 你的眼睛从此永远止住了哭泣，
+
+ 你的灵魂将永远享有长眠。
+
+### Nocturne / 夜曲
+
+===Original===
+Lo, how the moon, beloved,
+
+ Far in the heavens gleaming,
+
+ Over the ocean dreaming
+
+ Her pallid light doth throw;
+
+===Chinese===
+看啊，那月亮，爱人，
+
+ 在遥远的天穹上闪烁，
+
+ 向着沉梦的大海
+
+ 撒下她苍白的光；
+
+===Original===
+Lo, where the endless ocean,
+
+ Where softly the night wind bloweth,
+
+ Into the darkness floweth,
+
+ Thither at last I go.
+
+===Chinese===
+看啊，那无边的大海，
+
+ 夜风在那里轻轻吹拂，
+
+ 流进那黑暗里去的地方，
+
+ 我终将去往那里。
+
+===Original===
+Listen, how sweet the ocean
+
+ Unto our spirits sigheth,
+
+ And lo, where our pinnace lieth
+
+ Awaiting, with sails unfurl’d;
+
+===Chinese===
+听啊，大海多么甜美地
+
+ 向我们的灵魂叹息，
+
+ 看啊，我们的小船正泊在那里，
+
+ 张满了帆，静候着；
+
+===Original===
+Come thou with me, beloved,
+
+ Come thou with heart unquailing,
+
+ There where no ships come sailing,
+
+ Out of the dreary world.
+
+===Chinese===
+随我来吧，爱人，
+
+ 带着一颗无所畏惧的心，
+
+ 去那再没有船帆驶来的地方，
+
+ 逃离这沉闷的世界。
+
+===Original===
+Come thou with me, beloved,
+
+ Out of the world and its seeming,
+
+ Where all things are only dreaming,
+
+ And shadows all we know;
+
+===Chinese===
+随我来吧，爱人，
+
+ 走出这世界和它的表象，
+
+ 那里万物都只是幻梦，
+
+ 我们所知的一切皆是阴影；
+
+===Original===
+The heart hath not found its longing
+
+ Here, nor shall find it ever;
+
+ Behold of my life’s endeavour
+
+ Remaineth only woe.
+
+===Chinese===
+心在这里不曾寻见它的渴慕，
+
+ 今后也永远寻不见；
+
+ 看啊，我毕生的奋斗
+
+ 只剩下悲苦。
+
+===Original===
+Behold, my desire, my anguish,
+
+ Trouble and toil surpassing,
+
+ Are all but as shadows passing,
+
+ Shadows the fame thereof;
+
+===Chinese===
+看啊，我的渴望，我的痛楚，
+
+ 无尽的烦扰与劳瘁，
+
+ 都不过是掠过的阴影，
+
+ 连同它们名声的影子；
+
+===Original===
+Here, where the heart attaineth
+
+ Not, what the heart desireth,
+
+ Where beauty too early tireth,
+
+ And kisses mean not love.
+
+===Chinese===
+在这里，心永远得不到
+
+ 心所渴望的东西，
+
+ 美总是凋谢得太早，
+
+ 吻也不代表爱。
+
+===Original===
+Here where what man hath desired,
+
+ He shall not find forever,
+
+ But ever and only ever
+
+ Unending vanity;
+
+===Chinese===
+在这里，人所渴求的一切，
+
+ 他将永远寻不到，
+
+ 寻到的永远只是、只是
+
+ 无穷无尽的虚妄；
+
+===Original===
+Not in this world, beloved,
+
+ My only longing hideth,
+
+ But in farther lands abideth
+
+ And over a wider sea.
+
+===Chinese===
+不在这尘世间，爱人，
+
+ 藏着我唯一的渴慕，
+
+ 它栖居在更远的土地上，
+
+ 在更辽阔的海那边。
+
+===Original===
+There, when the spring shall blossom,
+
+ There, when the winter is vanisht,
+
+ My spirit that long was banisht
+
+ Shall come to its home, though late;
+
+===Chinese===
+在那里，当春花绽放，
+
+ 在那里，当冬雪消尽，
+
+ 我那长久放逐的灵魂
+
+ 终将归家，纵然已迟；
+
+===Original===
+There in mine olden kingdom,
+
+ Where nothing is transitory,
+
+ I in exceeding glory
+
+ Shall hold mine ancient state.
+
+===Chinese===
+在那里，在我古老的国度，
+
+ 没有什么是转瞬即逝的，
+
+ 我将以无上的荣光
+
+ 重执我昔日的尊位。
+
+===Original===
+Here let us leave our anguish,
+
+ Here at the hour of leaving,
+
+ Leave we our woe and grieving
+
+ Like garments long outworn;
+
+===Chinese===
+在这里让我们抛下痛楚，
+
+ 就在此刻启程之时，
+
+ 抛下我们的悲苦与哀恸，
+
+ 如同早已穿旧的衣裳；
+
+===Original===
+Leave we our mortal sorrow,
+
+ Our longing and our repenting,
+
+ The anguish and the lamenting
+
+ That made our hearts to mourn.
+
+===Chinese===
+抛下我们凡人的忧愁，
+
+ 我们的渴慕与悔恨，
+
+ 那些煎熬与哀叹，
+
+ 那些曾使我们的心悲鸣的一切。
+
+===Original===
+Others may weep and anguish,
+
+ Others may talk of laughter,
+
+ And ever a little after
+
+ Sorrow is theirs the more;
+
+===Chinese===
+旁人尽可去哭泣悲苦，
+
+ 旁人尽可去笑谈欢声，
+
+ 而每过不多久，
+
+ 更深的悲哀便归他们所有；
+
+===Original===
+But we two have done with laughter
+
+ And sadness that hath no reason,
+
+ We two in the springtime season
+
+ Push out from the weary shore.
+
+===Chinese===
+而我们两个已与欢笑无缘，
+
+ 也与那无缘无故的悲伤了断，
+
+ 我们两个趁着春日的时节，
+
+ 离开这令人厌倦的海岸出航。
+
+===Original===
+Past are the storms of winter,
+
+ Past is the rainy weather,
+
+ Past are the snows, together
+
+ With sadness and sorrowing;
+
+===Chinese===
+冬天的风暴已经过去，
+
+ 雨季已经过去，
+
+ 积雪也已过去，连同
+
+ 悲愁与哀恸一同过去；
+
+===Original===
+Past are the rains, beloved,
+
+ Past is the time of weeping,
+
+ And lo, o’er the green earth sleeping,
+
+ Laugheth the world-wide Spring!
+
+===Chinese===
+雨已经过去，爱人，
+
+ 哭泣的时候已经过去，
+
+ 看啊，沉睡的绿色大地上，
+
+ 遍地的春天正在欢笑！
+
+===Original===
+Come thou with me, beloved,
+
+ O let us now be starting!
+
+ All things, at the hour of parting,
+
+ Shall be made new for thee;
+
+===Chinese===
+随我来吧，爱人，
+
+ 啊，让我们这就启程！
+
+ 在这别离的时刻，万物
+
+ 都将为你焕然一新；
+
+===Original===
+Listen, how sweet the ocean
+
+ Unto our spirits calleth;
+
+ Softly the starlight falleth
+
+ Over the dreaming sea.
+
+===Chinese===
+听啊，大海多么甜美地
+
+ 向我们的灵魂呼唤；
+
+ 星光轻轻洒落
+
+ 在沉梦的海面上。
+
+===Original===
+Fadeth the land, beloved,
+
+ That long hath our spirits tired,
+
+ Before us lies that desired
+
+ Far country, strange and new;
+
+===Chinese===
+陆地正在退隐，爱人，
+
+ 那早已令我们灵魂疲惫的陆地，
+
+ 我们面前躺着那令人渴慕的
+
+ 遥远国度，陌生而崭新；
+
+===Original===
+Far off lies that dream’d-of country
+
+ Eternally fair and blessed
+
+ Eternally undistressed,
+
+ Far over the ocean blue.
+
+===Chinese===
+远远躺着那梦中的国度，
+
+ 永恒地美好而有福，
+
+ 永恒地无忧无虑，
+
+ 在湛蓝大海的远方。
+
+===Original===
+Knowst thou the land, beloved?
+
+ Year-long with gentle motion
+
+ There the unending ocean
+
+ Batheth the tropic shore;
+
+===Chinese===
+你可知道那片土地，爱人？
+
+ 终年以温柔的涌动，
+
+ 那里无边的大海
+
+ 沐浴着热带的海岸；
+
+===Original===
+There never storms blow loudly,
+
+ There never wet rain falleth,
+
+ There never loud wind calleth,
+
+ Nor stormy waters roar.
+
+===Chinese===
+那里风暴从不呼啸，
+
+ 那里湿雨从不降落，
+
+ 那里狂风从不高吼，
+
+ 汹涌的水也不咆哮。
+
+===Original===
+Fairer the stars that lighten
+
+ There, than to us is given,
+
+ There in a fairer heaven
+
+ Shineth a larger moon;
+
+===Chinese===
+那里闪耀的星辰，
+
+ 比赐予我们的更美，
+
+ 在那更美好的天穹里，
+
+ 照着一轮更圆满的月亮；
+
+===Original===
+Fair stand the castles golden
+
+ There, and o’er stranger flowers
+
+ There through the long long hours
+
+ The wandering breezes swoon.
+
+===Chinese===
+那里矗立着美好的黄金城堡，
+
+ 还有那奇异的繁花之上，
+
+ 漫长的、漫长的时辰里，
+
+ 流连的微风沉醉低回。
+
+===Original===
+There in that land, beloved,
+
+ Is never a sound of living,
+
+ Never is heard thanksgiving
+
+ There, nor the noise of moan;
+
+===Chinese===
+在那片土地上，爱人，
+
+ 再没有一丝生人的声响，
+
+ 那里永远听不见感恩，
+
+ 也听不见哀号的嘈杂；
+
+===Original===
+There naught is heard of sorrow,
+
+ And nothing is there begotten;
+
+ There, with all life forgotten,
+
+ We two shall come alone.
+
+===Chinese===
+那里再听不见悲伤，
+
+ 也没有任何东西在那里孕育；
+
+ 在那里，忘却全部生命，
+
+ 只我们两人独自到来。
+
+===Original===
+There, O my one beloved,
+
+ Through twilight never-closing,
+
+ We two shall sit reposing,
+
+ Forever, thou with me;
+
+===Chinese===
+在那里，啊，我唯一的爱人，
+
+ 穿过永不合拢的暮色，
+
+ 我们两人将安坐憩息，
+
+ 永远，你与我相依；
+
+===Original===
+There ’neath the stars eternal,
+
+ We two shall sit, we only,
+
+ While from the heavens, lonely,
+
+ The moon sinks in the sea.
+
+===Chinese===
+在那永恒的星辰之下，
+
+ 只我们两人静静坐守，
+
+ 而月亮从天穹上
+
+ 孤寂地沉入大海。
+
+### Mad Sonnet / 疯狂十四行
+
+===Original===
+Lo, in the night I cry out, in the night,
+
+ God! and my voice shall howl into the sky!
+
+ I am weary of seeing shapeless things that fly,
+
+ And flap into my face in their vile flight;
+
+===Chinese===
+看啊，我在黑夜里呼喊，在黑夜里，
+
+ 上帝！我的声音要嚎进天穹！
+
+ 我厌倦了看见那些飞掠的无形之物，
+
+ 在卑污的飞翔中扑打到我的脸上；
+
+===Original===
+I am weary of dead things that crowd into my sight,
+
+ I am weary of hearing horrible corpses that cry,
+
+ God! I am weary of that lidless Eye
+
+ That comes and stares at me, O God of light!
+
+===Chinese===
+我厌倦了那些挤进我视野的死物，
+
+ 我厌倦了听见可怖的尸身在哀号，
+
+ 上帝！我厌倦了那只无睑的眼睛，
+
+ 它凑过来死盯着我，啊，光明之上帝！
+
+===Original===
+All, all the world is become a dead blur,
+
+ God! God! and I, stricken with hideous blight,
+
+ Crouch in the black corners, and I dare not stir.
+
+===Chinese===
+整个、整个世界已成了一团死的模糊，
+
+ 上帝！上帝！而我，中了可憎的疫病，
+
+ 蜷缩在黑暗的角落里，不敢动弹。
+
+===Original===
+I am aweary of my evil plight.
+
+ If thou art not a dead corpse in thy sky,
+
+ Send thou down Death into my loathed sty!
+
+===Chinese===
+我受够了我这凶厄的困境。
+
+ 倘若你在你的天上也并非一具死尸，
+
+ 就请把死亡降进我这可憎的猪圈吧！
+
+### The House of Youth / 青春之屋
+
+===Original===
+Far in the melancholy hills it stands,
+
+ Far off; and through the vista of the years,
+
+ Down which my soul its helpless journey steers,
+
+ It flames a fire to lighten all the lands,
+
+===Chinese===
+它远远矗立在忧郁的群山之中，
+
+ 遥不可及；透过岁月的长廊——
+
+ 我的灵魂正沿它无力地驶下旅程——
+
+ 它燃成一团火，照亮所有大地，
+
+===Original===
+
+ A fire that burns me and a flame that brands
+
+ Me, whose dead days pass slow as heavy tears.
+
+===Chinese===
+
+ 一团灼烧我的火，一道烙印我
+
+ 的烈焰，我死去的岁月如沉重的泪，缓缓流过。
+
+===Original===
+The road my footsteps tread is dim and still,
+
+ There darkness abides and silence endlessly,
+
+ And the low way mine eyes can scarcely see;
+
+ And yet the light and sound from that far hill
+
+ Like the sky’s fire my weary pathway fill,
+
+ So that it seems a place of life to be.
+
+===Chinese===
+我脚步踏着的路昏暗而寂静，
+
+ 那里黑暗常驻，寂静无边，
+
+ 低矮的路我的眼睛几乎看不见；
+
+ 然而那远山传来的光与声，
+
+ 如天火一般充满我疲惫的路途，
+
+ 使它看起来像一处生命之地。
+
+===Original===
+The world is but a background for it there,
+
+ There where it stands, loud like a beaten lyre,
+
+ And flames blood-red like some vast funeral-pyre,
+
+ Whereat my heart to fail doth not forbear;
+
+===Chinese===
+世界只是它在那里的背景，
+
+ 它伫立之处，喧响如一张被敲击的里拉琴，
+
+ 血红地燃烧，如一座巨大的火葬柴堆，
+
+ 令我心脏几乎停止跳动；
+
+===Original===
+
+ Of all the things that have been made soe’er
+
+ Only the House remains, a quenchless fire.
+
+===Chinese===
+
+ 古往今来造就的一切之中，
+
+ 唯有那座屋宇尚存，一团不灭的火。
+
+===Original===
+Ah God, that this thing were not in the world﻿—
+
+ The hateful House that flames with light and song
+
+ And weary singing all the ages long;
+
+===Chinese===
+啊，上帝，愿这东西不曾存在于世上——
+
+ 那可憎的屋宇，燃着光与歌，
+
+ 唱着厌倦的歌，唱尽漫长世代；
+
+===Original===
+
+ Ah that ev’n this might in the dust be hurl’d,
+
+ And crush’d and slain, even as my heart, where curl’d
+
+ The kindly armies of the worm do throng.
+
+===Chinese===
+
+ 啊，愿连它也被掷入尘埃，
+
+ 被碾碎、被杀死，一如我的心，在那里
+
+ 温存的蛆虫大军正蜷拥成群。
+
+===Original===
+Yea, surely I have seen it long ago,
+
+ Far sunken in the weary dust of time;
+
+ Yea surely even that stair so hard to climb
+
+ I climb’d, and strode its hallways to and fro;
+
+===Chinese===
+是啊，我确曾在很久以前见过它，
+
+ 它深深沉落在时间疲惫的尘埃里；
+
+ 是啊，就连那难以攀爬的阶梯，
+
+ 我也爬过，也在它的廊道里来回踱步；
+
+===Original===
+
+ The which were bright with many lamps aglow,
+
+ And loud with choristers in ceaseless chime.
+
+===Chinese===
+
+ 那里许多灯盏齐明，一片璀璨，
+
+ 唱诗班的歌声不绝，一片喧响。
 
 ### De Profundis / 自深渊
 
@@ -1195,6 +4559,1504 @@ Lo, from my body all my might is fled,
  我已如同一个缓缓死去的人；
 
  我已如同一个死去的人。
+
+## Prayer In Time of Plague / 瘟疫时代的祈祷
+
+===Original===
+Holy Pestilence, holy Pestilence, gird thee with might,
+
+ Holy Pestilence, come thou upon them, come thou at night,
+
+ Holy Pestilence, put on thy mantle, put on thy crown,
+
+ Holy Pestilence, come on the cities, come and strike down,
+
+===Chinese===
+神圣的瘟疫，神圣的瘟疫，束上你的伟力，
+
+ 神圣的瘟疫，降临到他们身上，趁夜降临，
+
+ 神圣的瘟疫，披上你的斗篷，戴上你的王冠，
+
+ 神圣的瘟疫，扑向那些城池，去击倒它们，
+
+===Original===
+
+ Holy Pestilence, let them all perish, touch’d with thy breath,
+
+ Holy Pestilence, let them grow rotten, moulding in death,
+
+ Holy Pestilence, put on thy garments, a crown on thy head,
+
+ Holy Pestilence, let all the nations fall at thy tread,
+
+ Holy Pestilence, let them all perish, let them be dead.
+
+===Chinese===
+
+ 神圣的瘟疫，让他们全部死灭，沾上你的气息，
+
+ 神圣的瘟疫，让他们溃烂腐朽，在死亡中生霉，
+
+ 神圣的瘟疫，穿起你的衣袍，冠冕加于头上，
+
+ 神圣的瘟疫，让万国都在你的脚下倾覆，
+
+ 神圣的瘟疫，让他们全部死灭，让他们死尽。
+
+===Original===
+Holy Pestilence, then shall the cities sink with thy might,
+
+ Holy Pestilence, they shall lie desert, plague-struck at night,
+
+ Holy Pestilence, then shall the rulers, crown’d with a crown,
+
+ Holy Pestilence, feeling them stricken, reel and fall down,
+
+===Chinese===
+神圣的瘟疫，那时城池将随你的伟力沉沦，
+
+ 神圣的瘟疫，它们将荒凉地躺着，夜里中疫而倒，
+
+ 神圣的瘟疫，那时戴着王冠的君王们，
+
+ 神圣的瘟疫，感到疫病加身，将踉跄扑倒，
+
+===Original===
+
+ Holy Pestilence, then shall the nations faint with thy breath,
+
+ Holy Pestilence, then shall the valleys be cover’d with death,
+
+ Holy Pestilence, peasant with ruler, body with head,
+
+ Holy Pestilence, all shall be stricken under thy tread,
+
+ Holy Pestilence, all shall be rotten, all shall be dead.
+
+===Chinese===
+
+ 神圣的瘟疫，那时万国将在你的气息里昏厥，
+
+ 神圣的瘟疫，那时山谷将覆满死亡，
+
+ 神圣的瘟疫，农人连着君王，躯体连着头颅，
+
+ 神圣的瘟疫，一切都将被你的脚步踏中，
+
+ 神圣的瘟疫，一切都将腐烂，一切都将死去。
+
+### Sestettes / 六行诗组
+
+#### I / 一
+
+===Original===
+Thou shalt rejoice for woe:
+
+ The pallid goblet old,
+
+ That holds thy life’s dull wine,
+
+ Is made thereby divine;
+
+ Stain’d with a purpler glow,
+
+ And wrought in stranger gold.
+
+===Chinese===
+你要为悲苦而欢欣：
+
+ 那只苍白的旧酒杯，
+
+ 盛着你生命沉闷的酒，
+
+ 却因此而成神圣；
+
+ 染上了一层更紫的光晕，
+
+ 铸成了更奇异的黄金。
+
+#### II / 二
+
+===Original===
+From the suck’d lees of pain,
+
+ We have won joy again:
+
+ Death shall thee not distress:
+
+ That sleepy bitterness
+
+ To thy kist lips shall be
+
+ The supreme exstasy.
+
+===Chinese===
+从吮尽的痛苦酒渣里，
+
+ 我们又赢得了欢愉：
+
+ 死亡将不再使你忧惧：
+
+ 那睡意沉沉的苦涩
+
+ 对你被吻过的唇将是
+
+ 至高无上的迷醉。
+
+#### III / 三
+
+===Original===
+Put ashes on your golden body bare,
+
+ Puissant as musk, bitter-sweet as to die,
+
+ Ashes upon your arms that grow not old,
+
+ And on your unassuaged lips of gold:
+
+ So we will wanton in love’s sepulchre,
+
+ And mock the face of Death with blasphemy.
+
+===Chinese===
+把香灰撒上你赤裸的金色身躯，
+
+ 浓烈如麝香，甘苦如赴死，
+
+ 香灰撒上你不会衰老的手臂，
+
+ 撒上你难以餍足的金色嘴唇：
+
+ 我们就这样在爱的坟墓里恣情纵欲，
+
+ 用渎神之言嘲笑死亡的面孔。
+
+#### IV / 四
+
+===Original===
+I love you more than Death: your mournful head,
+
+ Your shrouding hair, and your unfathom’d eyes,
+
+ And your white body beautiful, alas,
+
+ Priestess and victim in love’s holy mass﻿  ﻿…
+
+ Your flesh that loves, and loving ever dies﻿  ﻿…
+
+ I could not love you more if you were dead.
+
+===Chinese===
+我爱你胜过死亡：你哀愁的头颅，
+
+ 你如殓衣披覆的长发，你深不可测的眼，
+
+ 还有你美丽的白皙身体，唉，
+
+ 爱之圣弥撒中的女祭司与祭品……
+
+ 你那爱着的、爱着便永远死去的肉身……
+
+ 即便你死了，我也不能爱你更多。
+
+#### V / 五
+
+===Original===
+Death is death; the little host that squirms,
+
+ The smell, the dark, the coffin clos’d, and I
+
+ So soft, so soft; no movement, and no breath;
+
+ No ears, no nose, no eyeballs; Death is Death;
+
+ The sepulchre, no sight, no sound, no cry,
+
+ And always; Death is Death; the worms! the worms
+
+===Chinese===
+死就是死；那蠕动的一小群，
+
+ 那气味，那黑暗，合拢的棺材，还有我
+
+ 这样柔软，这样柔软；没有动静，没有呼吸；
+
+ 没有耳朵，没有鼻子，没有眼球；死就是死；
+
+ 坟墓，没有视觉，没有声音，没有呼喊，
+
+ 而且永远如此；死就是死；蛆虫！蛆虫
+
+#### VI / 六
+
+===Original===
+Not for your evil is my spirit sad﻿—
+
+ I mourn because you are not really bad;
+
+ Because your beauty’s perfect cruelty
+
+ Is ever marr’d with pity and distress,
+
+ And you still show within your wickedness
+
+ The poor stale weakness of humanity.
+
+===Chinese===
+我的灵魂忧伤并非为了你的恶——
+
+ 我哀恸是因为你并不真正坏；
+
+ 因为你美貌中那完美的残忍，
+
+ 总被怜悯与悲苦败坏，
+
+ 而你的邪恶之中仍时时显露
+
+ 人性那可怜而陈腐的软弱。
+
+#### VII / 七
+
+===Original===
+I am as one that thirsteth for all things,
+
+ As one that holdeth to his lips the cup,
+
+ With lower’d eyes searching the wine’s dull flame.
+
+===Chinese===
+我像一个渴求万物的人，
+
+ 像一个把酒杯举到唇边的人，
+
+ 垂着眼眸探看酒中沉暗的火焰。
+
+===Original===
+
+ No thing may I refuse among all things,
+
+ Till, having drain’d unto its dregs the cup,
+
+ I may return into the astral flame.
+
+===Chinese===
+
+ 万物之中没有一样我能拒绝，
+
+ 直到我把这杯酒饮到最后的渣滓，
+
+ 才能归返那星辰的火焰。
+
+#### VIII / 八
+
+===Original===
+Heart, we have wholly drain’d the cup of sadness,
+
+ And found in sadness no reality;
+
+ Now from the night of sadness let us go.
+
+===Chinese===
+心啊，我们已饮尽了悲伤之杯，
+
+ 在悲伤里没有找到任何真实；
+
+ 现在让我们走出悲伤之夜吧。
+
+===Original===
+
+ Henceforward let us drain the cup of gladness,
+
+ And find in gladness no reality;
+
+ From sadness then and gladness let us go.
+
+===Chinese===
+
+ 从今往后让我们饮尽欢愉之杯，
+
+ 在欢愉里也找不到任何真实；
+
+ 那就让我们离开悲伤、也离开欢愉吧。
+
+### Sonnet of the Instruments of Death / 死亡刑具十四行
+
+===Original===
+Adorned daggers, ruby-hilted swords;
+
+ Huge mortal serpents in gold volumes roll’d;
+
+ All-holy poisons in wrought cups of gold;
+
+ Unfailing crucifixes of strong cords;
+
+===Chinese===
+华饰的匕首，红宝石柄的长剑；
+
+ 蜷成金色环圈的巨毒蟒；
+
+ 盛在雕金杯中的至圣毒药；
+
+ 坚绳结成、永不失手的十字架；
+
+===Original===
+Mortal baptismal waters without fords,
+
+ Wherein lie death’s communicants untold﻿—
+
+ Which of these instruments blessed and old,
+
+ Is meetest for life’s purple-robed lords?
+
+===Chinese===
+无滩可渡的致死洗礼之水，
+
+ 其中卧着死亡难以计数的领圣餐者——
+
+ 这些蒙福而古老的刑具之中，
+
+ 哪一样最配生命的紫袍君王？
+
+===Original===
+Ye that commune in death’s ciborium,
+
+ Of all the vessels in his sacristy
+
+ Which will ye choose to make of you a clod﻿—
+
+===Chinese===
+你们这些在死亡的圣体柜中领餐的人，
+
+ 在他圣器室里的所有器皿之中，
+
+ 你们会选哪一样把自己化为一块土——
+
+===Original===
+Sharp swords, bright lightnings, orient opium?﻿—
+
+ All these, brave souls, are of one sanctity;
+
+ All ways are good whereby ye pass to God.
+
+===Chinese===
+利剑、闪电，还是东方的鸦片？——
+
+ 这些，勇敢的灵魂们，都具有同一种神圣；
+
+ 凡能引你们归于上帝的路，皆是坦途。
+
+### Truth / 真理
+
+===Original===
+It is not that I have not sought thy face
+
+ Ceaselessly through the world’s eternal lie,
+
+ More than all things and throughout every place,
+
+ Which having seen I were content to die.
+
+===Chinese===
+并非我不曾寻求你的脸，
+
+ 不曾在这世界永恒的谎言里
+
+ 无休止地寻求，胜过一切，遍及每个角落，
+
+ 只要见上一面，我便甘愿死去。
+
+===Original===
+But I have sought thee and I have not found;
+
+ Wherefore my soul is banish’d from delight,
+
+ And sitteth joyless as a madman bound
+
+ Seeing vain visions in the loathed night.
+
+===Chinese===
+可我寻求了你，却没有寻见；
+
+ 因此我的灵魂被逐出了欢愉，
+
+ 如一个被缚的疯子般无喜地坐着，
+
+ 在可憎的黑夜里看着徒然的幻象。
+
+===Original===
+I know not even that I do not know,
+
+ But all things waver before me to and fro;
+
+ As one half head that would be dead I lie.
+
+===Chinese===
+我甚至不知道自己的无知，
+
+ 万物只在我面前来回摇曳；
+
+ 我像一颗只求死去的半个头颅般躺着。
+
+===Original===
+And thou, Death, if thy face be really fair,
+
+ I know not, or but renewal of vanity;
+
+ Wherefore mine eyes have seen the last despair.
+
+===Chinese===
+而你，死亡，你的脸是否真的美，
+
+ 我不知道，或不过是虚妄的重演；
+
+ 因此我的双眼已看过了最后的绝望。
+
+### Hegel / 黑格尔
+
+===Original===
+Because my hope is dead, my heart a stone,
+
+ I read the words that Hegel once did write﻿—
+
+ An idiot gibbering in the dark alone﻿—
+
+ Till on my heart and vision fell the night.
+
+===Chinese===
+因为我的希望已死，我的心已硬如石头，
+
+ 我读着黑格尔（Hegel）当年写下的文字——
+
+ 一个白痴独自在黑暗中喃喃呓语——
+
+ 直到夜幕落上我的心头与眼帘。
+
+### Monotony / 单调
+
+===Original===
+A dead corpse full of wormy questionings,
+
+ Beneath the open sky my soul lies dead,
+
+ Shameless and rotten and unburied,
+
+ For whom eternity no difference brings.
+
+===Chinese===
+一具塞满蛆虫般疑问的死尸，
+
+ 我的灵魂躺在露天下死了，
+
+ 无耻、腐烂、无人收殓，
+
+ 永恒对它也带不来任何分别。
+
+===Original===
+Only the wind my loathed incense flings
+
+ Afar afar; only above my head
+
+ Day passes, night returns when day is fled,
+
+ Unchangeable return of changeless things.
+
+===Chinese===
+唯有风把我憎恶的香炉
+
+ 甩向远远的远方；唯有在我头顶上
+
+ 白昼经过，白昼一逃黑夜便归来，
+
+ 万古不变之物一成不变的轮回。
+
+===Original===
+Unto the dead all things bring only pain,
+
+ And evermore my perish’d heart is woe
+
+ For the vile worms that gnaw it lying low;
+
+===Chinese===
+对死者来说万物只带来痛苦，
+
+ 我那已死的 心永远悲切，
+
+ 为了那些低低噬咬它的恶蛆；
+
+===Original===
+While the dead days, like to an endless chain,
+
+ Pass ever o’er my body cruelly slow,
+
+ And evermore with pain return again.
+
+===Chinese===
+而死去的日子，像一条无尽的锁链，
+
+ 残忍而缓慢地不断碾过我的身躯，
+
+ 又带着痛苦一遍遍归来。
+
+### Sepulture / 埋葬
+
+===Original===
+My heart is but a tomb, where vain and cold
+
+ My dead hopes lie: encoffin’d there my Pride
+
+ Lies dead, and my Life’s Gladness crucified,
+
+ And there my Morning Joy long turn’d to mould;
+
+===Chinese===
+我的心不过是一座坟墓，在那里
+
+ 我死去的希望徒然而冰冷地躺着：入殓其中的我的骄傲
+
+ 早已死去，我生命的欢欣被钉上了十字架，
+
+ 我清晨的欢乐也早已化为尘土；
+
+===Original===
+And there like once-lov’d corpses dead and old
+
+ My Victory that long long since hath died,
+
+ And all my Hopes lie shrouded side by side,
+
+ For whom no eyes have wept, no dirges toll’d.
+
+===Chinese===
+在那里，像曾经被爱过而今老朽的尸身，
+
+ 躺着我那早已死去的胜利，
+
+ 我所有的希望裹着殓衣并肩而卧，
+
+ 没有眼睛为它们哭泣，没有哀歌为它们敲响。
+
+===Original===
+And there insensate on the darken’d floor
+
+ Despair a maniac still doth howl and scream,
+
+ Among all these long dead alive alone;
+
+===Chinese===
+而在那暗沉沉的地面上，绝望
+
+ 这个疯子还在又嚎又叫，
+
+ 在久死的一切中间独自活着；
+
+===Original===
+Among these things I sit upon a throne,
+
+ In endless contemplation evermore;
+
+ Nor these suffice to break my iron dream.
+
+===Chinese===
+在这些东西中间，我端坐于王座之上，
+
+ 永远沉入无尽的凝思；
+
+ 就连这些也不足以打破我铁一般的梦。
+
+### Miserrimus / 至不幸者
+
+===Original===
+In the last hopeless depth of hell’s dark tomb
+
+ Wherein I sit for aye with bowed head
+
+ In anguish and great sorrow buried
+
+ Where never sun the blackness doth illume,
+
+===Chinese===
+在地狱幽暗坟墓那最绝望的深处，
+
+ 我在其中永远垂首而坐，
+
+ 被埋在剧痛与巨大的悲恸里，
+
+ 那里的黑暗永无太阳照亮，
+
+===Original===
+I saw pass by me through the bitter gloom
+
+ All them whom life with deepest grief hath fed,
+
+ Whom also here among the hopeless dead
+
+ Through hell pursueth maniac, gnashing doom.
+
+===Chinese===
+我看见他们穿过苦涩的幽暗从我身旁经过，
+
+ 那些被生命以最深的悲愁喂养的人，
+
+ 那癫狂的、咬牙切齿的劫数，
+
+ 在这里仍穿过地狱追逐着他们，在这绝望的死者中间。
+
+===Original===
+Me there forever crusht to hopeless stone
+
+ They passt by, all the damn’d; they shall not know
+
+ Through all eternity but only woe,
+
+ Now hear no sound but sound of them that groan.
+
+===Chinese===
+他们，所有被诅咒者，从我身边走过——
+
+ 我已在那里被永远压成一块绝望的石头；
+
+ 他们永永远远只识得悲苦，
+
+ 如今再听不见别的声音，只有哀呻之声。
+
+===Original===
+And unto me that sat than these more low,
+
+ These seem’d like happy gods that heaven own;
+
+ They past away; and there in hell alone
+
+ My heart took up again its ancient woe.
+
+===Chinese===
+而对我这坐得比他们更低的人来说，
+
+ 他们竟像上天眷顾的幸福诸神；
+
+ 他们远去了；在地狱的孤独里，
+
+ 我的心又拾起了它古老的悲恸。
+
+### Scorn / 蔑视
+
+===Original===
+Dead am I, and ye triumph o’er me dead,
+
+ Ye that within mine eyes have found your home,
+
+ Ye that are soft and blind and white like foam,
+
+ Ye that have made of me your meat and bread.
+
+===Chinese===
+我死了，而你们在我尸身上奏凯，
+
+ 你们这些在我眼中安下家来的人，
+
+ 你们这些柔软、盲目、白如泡沫的人，
+
+ 你们这些把我当作你们肉和面包的人。
+
+===Original===
+Unto the worms I am abandoned;
+
+ Over my flesh their loathed cohorts roam;
+
+ Upon my heart whereto their hosts have clomb
+
+ Their hungry lips shall evermore be fed.
+
+===Chinese===
+我被丢弃给了蛆虫；
+
+ 它们可憎的队伍在我的血肉上游荡；
+
+ 在我那已被它们的大军攀满的心上，
+
+ 它们饥饿的唇将永远得到喂养。
+
+===Original===
+Here am I but a dead corpse in a tomb;
+
+ I shall not out from my accurs’d abode,
+
+ Inhabited by the dull worm and the toad;
+
+===Chinese===
+在这里我只是墓中的一具死尸；
+
+ 我再走不出我被诅咒的居所，
+
+ 那里住着迟钝的蛆虫和蟾蜍；
+
+===Original===
+Ye vile sojourners in my rotten room,
+
+ Torment me with your everlasting goad!
+
+ I scorn you till the end shall come of doom.
+
+===Chinese===
+你们这些我腐烂房间里卑劣的寄居者，
+
+ 用你们永不停歇的刺棒折磨我吧！
+
+ 我蔑视你们，直到末日终结的降临。
+
+### The Grave / 坟墓
+
+===Original===
+The loathed worms are crawling over me
+
+ All the dead hours; about my buried head
+
+ Their soft intolerable mouths are gathered,
+
+ And in my dead eyes that have ceas’d to see.
+
+ 
+
+ I am full of worms and rotten utterly,
+
+ Dead, dead, dead, dead, dead, dead, dead, dead, dead, dead.
+
+===Chinese===
+可憎的蛆虫整日整夜
+
+ 在我身上爬行；在我埋着的头颅四周，
+
+ 聚拢着它们柔软而难以忍受的嘴，
+
+ 钻进我那早已不再看的死眼。
+
+ 
+
+ 我浑身是蛆，彻底烂透，
+
+ 死了，死了，死了，死了，死了，死了，死了，死了，死了，死了。
+
+===Original===
+The lifeless earth lies close against mine eyes;
+
+ I know that I have rotted long ago;
+
+ My limbs are made one with the worms I know
+
+ Where all my head and body putrifies.
+
+ 
+
+ So in the earth my coffin’d ordure lies
+
+ Within my loathed shambles strait and low.
+
+===Chinese===
+无生命的泥土紧贴着我的双眼；
+
+ 我知道自己早已腐烂；
+
+ 我的四肢已与蛆虫融为一体，我知道，
+
+ 在那里我的头颅和躯体正在溃烂。
+
+ 
+
+ 就这样，我的棺中秽物躺在土里，
+
+ 躺在我又窄又低的可惜屠窖中。
+
+===Original===
+There is no thing now where my face hath been,
+
+ And all my flesh lies soft upon the floor;
+
+ Unto my heart the worms have found a door,
+
+ And all my body is to the worms akin;
+
+ 
+
+ They long time since their feasting did begin,
+
+ And they shall part not from me evermore.
+
+===Chinese===
+我的脸曾经在的地方如今空无一物，
+
+ 我全部的血肉软软地摊在地上；
+
+ 蛆虫已经找到了通往我心脏的门，
+
+ 我整个身体都已与蛆虫同宗；
+
+ 
+
+ 它们的盛宴早已开始，
+
+ 而且再不会离开我，直到永远。
+
+===Original===
+Here lie I stretch’d out through the rotting years,
+
+ And I am surely weary of the grave,
+
+ And I have sometimes thought that I might rave,
+
+ And my two perish’d eyes almost shed tears.
+
+ 
+
+ There is no one that sees and none that hears;
+
+ I shall not out from my corrupted cave.
+
+===Chinese===
+我就这样伸展着躺过腐烂的岁月，
+
+ 我确实已对坟墓厌倦，
+
+ 有时我想我几乎要发狂，
+
+ 我那双毁坏的眼睛几乎落下泪来。
+
+ 
+
+ 没有人看见，也没有人听见；
+
+ 我再走不出我这腐坏的洞穴。
+
+===Original===
+Here now forever with the lustful worms
+
+ I lie within my putrid sunken sty,
+
+ And through eternity my soul shall die.
+
+ 
+
+ O thou toward whom all my dead spirit squirms!
+
+ 
+
+ Forevermore I love thee through all terms
+
+ Until the dead stars rot in the black sky.
+
+===Chinese===
+如今在这里，我永远与淫欲的蛆虫
+
+ 同躺在我这腐臭塌陷的猪圈里，
+
+ 而我的灵魂将贯穿永恒，一直死去。
+
+ 
+
+ 啊你，我全部死去的灵魂正向你蠕动屈伸！
+
+ 
+
+ 我将永远爱你，历尽一切境遇，
+
+ 直到死去的星辰在黑色天穹里烂尽。
+
+### Mummy / 木乃伊
+
+===Original===
+Thou art at last made perfect; from the estate
+
+ Of mushy life Death hath thee petrified.
+
+ The soft the flowing and the putrified
+
+ That made thee up, is by that artist great
+
+===Chinese===
+你终于被造得完满；从那软烂生命
+
+ 的境地里，死亡把你化成了顽石。
+
+ 那构成你的柔软的、流动的
+
+ 和腐朽的一切，已被那位伟大的艺术家
+
+===Original===
+Now crystalliz’d unto a changeless state.
+
+ That thing thou walkedst, nos’d and ear’d and eyed,
+
+ Eternally severely doth abide,
+
+ Sunk from the bands of them that drank and ate.
+
+===Chinese===
+结晶成一成不变的状态。
+
+ 你曾经行走的那东西，有鼻有耳有眼，
+
+ 如今严峻地永驻长存，
+
+ 从那吃喝的人群中沉落了出来。
+
+===Original===
+Green mummies walk above thy walled gloom,
+
+ Unripen’d mummies; they intemperate
+
+ Seek in life’s beauty their high-crowned doom
+
+===Chinese===
+青涩的木乃伊们在你四壁的幽暗上方行走，
+
+ 未曾熟透的木乃伊；他们恣纵地
+
+ 在生命的美貌里寻求他们高冠的劫数，
+
+===Original===
+In vain. But thee no passion doth illume
+
+ Stiff in the musked darkness of the tomb
+
+ Hard in stiff bands of red and nacarat.
+
+===Chinese===
+终是徒劳。而你，再没有情欲照亮你，
+
+ 你僵卧在坟墓麝香的黑暗里，
+
+ 紧束在红色与橘红的硬质绷带中。
+
+### Sepulchral Life / 坟墓生涯
+
+===Original===
+Lo, all the world as some vast corpse long dead,
+
+ Fadeth and perisheth and doth decay,
+
+ Even as a corpse, in whose unhonor’d clay
+
+ The worms have long the inmost secrets read;
+
+===Chinese===
+看啊，整个世界如一具死去已久的巨大尸身，
+
+ 褪色、消亡、腐朽，
+
+ 就像一具尸身，蛆虫在它无人敬重的泥土里
+
+ 早已读尽了它最深处的秘密；
+
+===Original===
+Even as a corpse, upon whose lowly head
+
+ The sun beats, and the holy rain doth play;
+
+ Even as a corpse, whereof the people say,
+
+ —We would that these dead bones were buried.
+
+===Chinese===
+就像一具尸身，太阳敲打着
+
+ 它卑微的头颅，圣洁的雨水在它身上嬉戏；
+
+ 就像一具尸身，人们对它说：
+
+ ——但愿这些枯骨早点入土。
+
+===Original===
+Even so: and in the earth’s vast sepulchre
+
+ Our fainting souls their doubtful footsteps bear,
+
+ Dreaming of that which no dead men may see;
+
+===Chinese===
+正是如此：在大地巨大的陵墓里，
+
+ 我们昏厥的灵魂迈着迟疑的脚步，
+
+ 梦想着死者再无缘得见的东西；
+
+===Original===
+And in our passage to the second death,
+
+ We whisper strange names with our pesty breath,
+
+ Of Love, and Honour, and great Victory.
+
+===Chinese===
+而在走向第二次死亡的途中，
+
+ 我们用瘟疫般的气息低语着奇异的名字：
+
+ 爱情、荣誉，和伟大的胜利。
+
+### Corpse / 死尸
+
+===Original===
+A dead corpse crowned with a crown of gold
+
+ Sits thron’d beneath the sky’s gigantic pall;
+
+ Gold garments from its rotted shoulders fall,
+
+ And regal purple robes funereal.
+
+===Chinese===
+一具戴着黄金冠冕的死尸
+
+ 端坐在天穹巨幅幕罩下的宝座上；
+
+ 金色的衣袍从它腐烂的肩头垂落，
+
+ 还有帝王紫的丧礼服。
+
+===Original===
+Before its face a vast processional
+
+ Goes by with offerings for its great knees cold;
+
+ Its soft hand doth a golden sceptre hold;
+
+ And in its flesh lie sleeping worms uproll’d.
+
+===Chinese===
+在它面前，浩荡的仪仗
+
+ 络绎经过，向它冰冷的双膝献上祭品；
+
+ 它柔软的手握着一柄黄金权杖；
+
+ 它的皮肉里蜷卧着沉睡的蛆虫。
+
+===Original===
+They that pass ceaseless by see not at all;
+
+ They know not that beneath its garments’ fold
+
+ Is but a corpse, rotted, and dead, and tall.
+
+===Chinese===
+那些川流不息经过的人什么也看不见；
+
+ 他们不知道那层层衣袍之下
+
+ 只不过是一具腐烂、死去、高大的尸身。
+
+===Original===
+He is accurst that sees it dead and old;
+
+ He is accurst that sees: the white worms call
+
+ For him: for him have funeral dirges toll’d.
+
+===Chinese===
+看见它死朽面目的人必受诅咒；
+
+ 看见的人必受诅咒：白蛆正在
+
+ 呼唤他：为他敲响的丧钟哀歌已经鸣起。
+
+### Mankind / 人类
+
+===Original===
+They do not know that they are wholly dead,
+
+ Nor that their bodies are to the worm given o’er;
+
+ They pass beneath the sky forevermore;
+
+ With their dead flesh the earth is cumbered.
+
+===Chinese===
+他们不知道自己早已彻底死了，
+
+ 也不知道他们的躯体已交付给蛆虫；
+
+ 他们永远在天穹下走来走去；
+
+ 大地被他们的死肉拖累着。
+
+===Original===
+Each day they drink of wine and eat of bread,
+
+ And do the things that they have done before;
+
+ And yet their hearts are rotten to the core,
+
+ And from their eyes the light of life is fled.
+
+===Chinese===
+他们日日饮酒、吃面包，
+
+ 做着他们从前做过的事；
+
+ 然而他们的心已烂到了芯里，
+
+ 他们眼中的生命之光早已逃遁。
+
+===Original===
+Surely the sun is weary of their breath;
+
+ They have no ears, and they are dumb and blind;
+
+ Long time their bodies hunger for the grave.
+
+===Chinese===
+太阳一定厌倦了他们的气息；
+
+ 他们没有耳朵，又哑又盲；
+
+ 他们的躯体早已对坟墓饥渴。
+
+===Original===
+How long, O God, shall these dead corpses rave?
+
+ When shall the earth be clean of humankind?
+
+ When shall the sky cease to behold this death?
+
+===Chinese===
+这些死尸还要嚎闹多久，上帝啊？
+
+ 大地何时才能涤净人类？
+
+ 天空何时才能不再目睹这场死亡？
+
+### The Defilers / 亵渎者
+
+===Original===
+O endless idiocy of humankind!
+
+ O blatant dead that howl and scream and roar!
+
+ O strange dead things the worms have gambled for!
+
+ O dull and senseless, foolish, mad and blind!
+
+===Chinese===
+啊，人类无尽的愚妄！
+
+ 啊，喧嚣的死尸，嚎叫、尖喊、咆哮！
+
+ 啊，被蛆虫当作赌注赢来赢去的怪异死物！
+
+ 啊，迟钝而无情、愚蠢、癫狂而盲目！
+
+===Original===
+How long now shall your scent defile the wind?
+
+ How long shall you make vile the earth’s wide floor?
+
+ How long, how long, O waiting ages hoar,
+
+ Shall the white dawn their gaping faces find?
+
+===Chinese===
+你们的气味还要玷污清风多久？
+
+ 你们还要把大地辽阔的地面弄脏多久？
+
+ 还要多久，多久，啊，等待中的灰白世纪，
+
+ 苍白的黎明才会找到他们洞开的死脸？
+
+===Original===
+O vile and simple, blind of heart and mind,
+
+ When shall your last wave roll forevermore
+
+ Back from the sick and long-defiled shore?
+
+===Chinese===
+啊，卑污而愚鲁的、心与智皆盲的人们，
+
+ 你们的最后一浪几时才能永远
+
+ 从这病态而久被玷污的海岸上退去？
+
+===Original===
+When shall the grave the last dead carcass bind?
+
+ O shameless humankind! O dead! O dead!
+
+ When shall your rottenness be buried?
+
+===Chinese===
+坟墓几时才能捆住最后的一具尸身？
+
+ 啊，无耻的人类！啊，死者！啊，死者！
+
+ 你们的腐烂几时才能入土？
+
+### The Grotesques / 怪诞录
+
+#### I / 一
+
+===Original===
+I saw a dead corpse lying in a tomb,
+
+ Long buried and rotten to the core;
+
+ Behold this corpse shall know not evermore
+
+ Aught that may be outside its wormy room;
+
+===Chinese===
+我看见一具死尸躺在坟墓里，
+
+ 埋葬已久，烂到了芯里；
+
+ 看啊，这具尸体永远不会再知晓
+
+ 它那蛆虫之室外的任何东西；
+
+===Original===
+It lies uncover’d in the pesty gloom,
+
+ Eyeless and earless, on the charnel-floor,
+
+ While in its nameless corpse the wormlets hoar
+
+ Make in its suppurated brain their room.
+
+===Chinese===
+它无遮无盖地躺在瘟臭的幽暗里，
+
+ 无眼无耳，在藏尸堂的地面上，
+
+ 而灰白的小蛆在这具无名的尸身里，
+
+ 在它溃脓的脑中筑起了居所。
+
+===Original===
+And in that charnel that no lights illume,
+
+ It shriek’d of things that lay outside its door;
+
+ And while the still worms through its soft heart bore,
+
+It lay and reason’d of the ways of doom,
+
+ And in its head thoughts mov’d as in a womb;
+
+ And in its heart the worms lie evermore.
+
+===Chinese===
+在那没有一线光照亮的藏尸堂里，
+
+ 它尖声叫着门外的事物；
+
+ 当安静的蛆虫钻过它柔软的心，
+
+它躺着，推究着劫数的道理，
+
+ 它的头颅里，思绪如在子宫中蠕动；
+
+ 而它的心里，蛆虫永远卧着。
+
+#### II / 二
+
+===Original===
+I saw a dead corpse in a haughty car,
+
+ Whom in a high tomb phantom horses bore,
+
+ Aye to and fro upon the scatter’d floor;
+
+ His dead eyes star’d as though they look’d afar,
+
+===Chinese===
+我看见一具死尸在高傲的战车里，
+
+ 幽灵的马拉着它，在那高耸的墓中，
+
+ 在狼藉的地面上往返不停；
+
+ 它死去的眼睛瞪着，仿佛望向远方，
+
+===Original===
+His gold wheels myriad perish’d souls did mar,
+
+ While through his flesh the ravenous wormlets tore;
+
+ He in whose eyes the worm was conqueror,
+
+ Held his high head unmoved like a star.
+
+===Chinese===
+它金色的车轮碾损了千万个亡魂，
+
+ 而贪婪的小蛆在它的皮肉里撕扯；
+
+ 它这被蛆虫征服了双眼的人，
+
+ 仍高擎着头颅，岿然如一颗星。
+
+===Original===
+And as with loud sound and reverberant jar,
+
+ And as with splash of crusht flesh and dull roar,
+
+ The death-car thunder’d past the tomb-walls hoar,
+
+===Chinese===
+随着震耳的轰响与回荡的撞击，
+
+ 随着碾烂的皮肉的飞溅与沉闷的咆哮，
+
+ 死亡之车雷鸣着驶过灰白的墓墙，
+
+===Original===
+Within those dead dominions the dead tsar
+
+ Receiv’d his plaudits where dead bodies are;
+
+ And in his heart the worms lie evermore.
+
+===Chinese===
+在那些死寂的疆域里，死去的沙皇
+
+ 在尸骸丛生之处接受他的喝彩；
+
+ 而他的心里，蛆虫永远卧着。
+
+#### III / 三
+
+===Original===
+I saw a dead corpse making a strange cry,
+
+ With dead feet planted on a high tomb’s floor;
+
+ The dead stand round, with faces that implore;
+
+ His dead hands bless them, stretched forth on high.
+
+===Chinese===
+我看见一具死尸发出奇异的呼喊，
+
+ 死去的双足立在高墓的地面上；
+
+ 死者们环立四周，满脸哀恳；
+
+ 他伸展死手高举着，为他们祝福。
+
+===Original===
+—And art thou God?﻿—and art thou majesty?﻿—
+
+ And art thou he whom all the dead adore?﻿—
+
+ And art thou he that hath the skies in store?﻿—
+
+ Nay, nay, dead dust, dead dust, and vanity.
+
+===Chinese===
+——你是上帝吗？——你是威严的君主吗？——
+
+ 你是全体死者所崇拜的那位吗？——
+
+ 你是掌管诸天的那位吗？——
+
+ 不，不，死灰、死灰，与虚妄。
+
+===Original===
+And wouldst thou rise up to the lighted sky?﻿—
+
+ Nay, nay, thy limbs are rotten on the floor;
+
+ Thou shalt not out from thy polluted sty;
+
+===Chinese===
+你还想升上那光明的天空吗？——
+
+ 不，不，你的四肢已烂在地面；
+
+ 你走不出你这污浊的猪圈；
+
+===Original===
+Thou wouldst become divinity once more,
+
+ Thou dreamest of splendour that shall never die;
+
+ And in thy heart the worms lie evermore.
+
+===Chinese===
+你还想再度成为神明，
+
+ 你梦想着永不死灭的辉煌；
+
+ 而你的心里，蛆虫永远卧着。
+
+#### IV / 四
+
+===Original===
+I saw a dead corpse lying on the floor
+
+ Of a tomb; worms were in its woman’s head,
+
+ Its black flesh lay about it shred on shred,
+
+ And the dead things slept in its bosom hoar.
+
+===Chinese===
+我看见一具死尸躺在坟墓的
+
+ 地面上；蛆虫在那女人的头颅里，
+
+ 她黑色的皮肉一片片散在四周，
+
+ 死物睡在她灰白的胸怀里。
+
+===Original===
+And evermore inside that loathed door,
+
+ It turn’d itself as one upon a bed,
+
+ It turn’d itself as one whom sleep hath fled,
+
+ As one that the sweet pangs of passion bore.
+
+===Chinese===
+在那扇可憎的门内，永远地，
+
+ 它像床上的人一样翻着身，
+
+ 它像被睡眠抛弃的人一样辗转，
+
+ 像一个承受着情欲甜美刺痛的人。
+
+===Original===
+And from its passionate mouth’s corrupted sore,
+
+ And from its lips that are no longer red,
+
+ Came forth love’s accents; and it spake, and said.
+
+===Chinese===
+从它炽烈口中溃烂的疮里，
+
+ 从它那不再红润的唇里，
+
+ 传出爱的语调；它开口说道。
+
+===Original===
+—The Pleiades and night’s noon-hours are o’er,
+
+ And I am left alone in wearyhead.
+
+ 
+
+ And in its heart the worms lie evermore.
+
+===Chinese===
+——昴星与夜的午时都已过去，
+
+ 只剩我一人，在倦怠里孤守。
+
+ 
+
+ 而它的心里，蛆虫永远卧着。
 
 ### Dead Dialogue / 死者对话
 
@@ -1487,394 +6349,6 @@ And thy heart is of fine gold!
 低低地、长长地垂落，
 环着你圣洁的胸脯；
 而你的心是纯金铸成！
-
-===Original===
-To the Memory
-
- of
-
- **Charles Baudelaire**
-
-===Chinese===
-谨以纪念
-
- 
-
- **夏尔·波德莱尔（Charles Baudelaire）**
-
-## Endnotes / 尾注
-
-===Original===
-1. The poem “After-Life” was published in *Overland Monthly, vol. 37, no. 1*, and was not included in the original publication of *The Book of Jade*. —S.E. Editor ↩︎
-
-===Chinese===
-1. 诗《来世》（After-Life）发表于《陆路月刊》（*Overland Monthly*）第 37 卷第 1 期，未收入《玉书》（*The Book of Jade*）初版。——S.E. 编辑 ↩︎
-
-### Ennui / 倦怠
-
-===Original===
-I sat in tall Gomorrah on a day,
-
- Boring myself with solitude and dreams,
-
- When, like strange priests, with sacerdotal tread,
-
- The seven mortal sins, in rich array,
-
-Came in and knelt: one old, and weak, and gray,
-
- One that was shrouded like a person dead,
-
- And one whose robes cast reddish-purple gleams
-
- Upon her scornful face at peace alway.
-
-===Chinese===
-有一天我坐在高耸的蛾摩拉城里，
-
- 以孤独和梦幻消磨自己，
-
- 这时，像一群异样的祭司，踏着司祭的步伐，
-
- 七宗死罪盛装华服，
-
- 进来跪下：一个苍老、衰弱、灰白，
-
- 一个裹着殓布如死人一般，
-
- 还有一个，她的衣袍将红紫的微光
-
- 投在她那永远安详而轻蔑的脸上。
-
-===Original===
-They swung before me amschirs of strange gold,
-
- And one most beautiful began to pray,
-
- Dreamily garmented in pallid blue.
-
-===Chinese===
-他们在我面前摇着奇异的黄金香炉，
-
- 那最美的一个开始祈祷，
-
- 身着幽蓝的长裙，如梦似幻。
-
-===Original===
-But I said only﻿—I have dream’d of you.
-
- Naught really is; all things are very old,
-
- 
-
- And very foolish.
-
- Please to go away.
-
-===Chinese===
-可我只是说——我早已梦见过你们。
-
- 万物皆非真有；一切都太陈旧了，
-
- 
-
- 而且太愚蠢。
-
- 请回吧。
-
-## Envoi At the End of the Century / 卷终曲 在世纪的尽头
-
-===Original===
-Now I am come to the nadir at last, to the absolute sorrow,
-
- Now all the stars are gone out of my sky;
-
- Night everlasting is mine without hope or desire of the morrow,
-
- All my life’s hopes are gone tombwards to die.
-
-===Chinese===
-如今我终于降到了最低点，降到绝对的悲苦，
-
- 如今我天空中的星辰都已熄灭；
-
- 永夜属于我，再无对明日的希冀或渴求，
-
- 我毕生的希望都已走向坟墓，去死。
-
-===Original===
- All my life’s glories lie perisht around me; and lo with great laughing
-
- Laugh I out loud, and I care not at all;
-
- Here with mine Anguish, my Sorrow, my Madness, my Grief, I sit quaffing
-
- Wine, in high state in my echoing hall.
-
-===Chinese===
- 我毕生的荣光都已破灭在我四周；看啊，我放声
-
- 大笑，全然无所顾忌；
-
- 在这里，与我的痛楚、我的悲恸、我的癫狂、我的哀伤同坐，我畅饮着
-
- 美酒，在我回声激荡的殿堂里，仪态万方。
-
-===Original===
- This is the last night I drink with you, maniac wassailers dreary!
-
- Lift up your goblets and drink ere I go!
-
- Lo, I am easily bor’d, I am easily tired and made weary;
-
- Now at the last I am weary of Woe.
-
-===Chinese===
- 这是我与你们对饮的最后一夜，阴郁的狂欢疯子们！
-
- 举起你们的酒杯，趁我未去痛饮吧！
-
- 看啊，我极易厌倦，极易疲惫劳顿；
-
- 如今到了尽头，我连愁苦本身都已厌倦。
-
-===Original===
- Lo, I that walk in the flower crown’d season of youthfulness golden,
-
- Think ye that all things my gladness can slay?
-
- Sorrow is fitting for dotards and them that are loathsome and olden;
-
- *I* am as one that goes ever away.
-
-===Chinese===
- 看啊，我行走在繁花加冕的金色青春时节，
-
- 你们以为万物都能杀死我的欢愉？
-
- 悲伤只配那些老朽和可憎的迟暮之人；
-
- 我则像一个永远在离去的人。
-
-===Original===
- Lo, I laugh out at Grief, lo, I laugh in unending rejoicing,
-
- I that have nightshade entwin’d in my hair;
-
- Heart of me, what dost thou here in the wearisome darkness, revoicing
-
- Yesterday’s stale and forgotten despair?
-
-===Chinese===
- 看啊，我嘲笑哀伤，看啊，我在无尽的欢腾中大笑，
-
- 我的发间缠着颠茄；
-
- 我的心啊，你在这恼人的黑暗里做什么，还翻唱着
-
- 昨日那陈腐而被遗忘的绝望？
-
-===Original===
- Now it is midnight; but soon shall the wakening glory of morning
-
- Shine in the East, when the darkness is gone;
-
- Now in my spirit that sat for a time in the darkness of mourning
-
- Waketh in gladness the mystical dawn.
-
-===Chinese===
- 此刻是午夜；但不久苏醒的晨光荣耀
-
- 便将照耀东方，当黑暗散尽；
-
- 此刻在我那曾一度坐在服丧黑暗中的灵魂里，
-
- 神秘的黎明正欣然醒来。
-
-===Original===
- New spring laugheth without﻿—to thy heart it is calling! and o’er thee
-
- Soon shall the banners of dawn be unfurl’d;
-
- Wait thou no longer, O heart, O heart that art strong, for before thee
-
- Lieth the pomp of the great high world!
-
-===Chinese===
-新春在外面欢笑——它正向你的心呼唤！而你的上空
-
- 不久将展开黎明的旌旗；
-
- 不必再等待，啊心啊，强壮的心啊，因为在你面前
-
- 铺展着恢弘大千世界的盛景！
-
-===Original===
- Now it is midnight; my Anguish, my Mourning, my Sadness, my Sorrow,
-
- Crown you with nightshade, and once more with me
-
- Drink and make merry; farewell! I am here with you now; on the morrow
-
- Sail I over the mighty sea.
-
-===Chinese===
- 此刻是午夜；我的痛楚、我的哀悼、我的忧伤、我的悲恸，
-
- 我为你们戴上颠茄之冠，再与我同饮
-
- 一杯，尽欢；别了！此刻我与你们同在；明日
-
- 我将扬帆渡过浩瀚的大海。
-
-### Evening Song / 晚歌
-
-===Original===
-Lo, all the passionate pale evening
-
- I lay between the breasts of my beloved,
-
- Among the lilies, in the lily garden.
-
- The sky was pale, and all the sunset faded,
-
- And all the stars I saw not in the heaven,
-
- Because the glory of her face above me
-
- I saw alone, wrapt in a dream of slumber;
-
- And lo, she was more fair than all the lilies,
-
- Among the lilies, in the lily garden.
-
-===Chinese===
-看啊，整个炽烈而苍白的夜晚
-
- 我卧在我爱人的双乳之间，
-
- 在百合丛中，在百合园里。
-
- 天色苍白，落日已尽数褪尽，
-
- 天上的群星我一颗也不曾看见，
-
- 因为我只望着她俯向我的脸的光华，
-
- 沉浸在酣眠的梦境里；
-
- 看啊，她比所有的百合都美，
-
- 在百合丛中，在百合园里。
-
-===Original===
- And all her hair was golden chains to bind me,
-
- And all her mouth was crimson fire to burn me,
-
- And all the world became as wind before me,
-
- But as the wind before her face that passes,
-
- Among the lilies, in the lily garden.
-
-===Chinese===
- 她的全部长发是缚住我的金链，
-
- 她的整个唇是灼烧我的绯红火焰，
-
- 整个世界在我面前化作一阵风，
-
- 只如拂过她面容而逝的风，
-
- 在百合丛中，在百合园里。
-
-===Original===
- And lo, her face was fairer than the stars are,
-
- And lo, her breasts were whiter than the moon is,
-
- Whiter than the moon, and tipp’d with crimson coral.
-
-===Chinese===
- 看啊，她的脸比星辰更美，
-
- 看啊，她的胸乳比月亮更白，
-
- 比月亮更白，缀着绯红的珊瑚。
-
-===Original===
- And low she bow’d her body, low before me,
-
- And gave me of her joy unto fulfilling:
-
- She bow’d her head whereto the stars do homage,
-
- Before whose face the years wax dim and fading,
-
- Before whose eyes the ages pass and vanish;
-
- Bow’d her low down before me like a lily,
-
- Among the lilies, in the lily garden.
-
-===Chinese===
- 她低低地俯下身躯，低低地俯向我，
-
- 将她的欢愉倾予我，直至圆满：
-
- 她低下了连星辰都要致敬的头颅，
-
- 在她的容颜前，岁月黯然消隐，
-
- 在她的眼眸前，世代流转湮灭；
-
- 她像一株百合般向我深深低垂，
-
- 在百合丛中，在百合园里。
-
-===Original===
- And now at last I care not if the morning
-
- Come at all, or the pale stars have setting,
-
- Nay I care not if the whole world perish,
-
- Perish and die, or if the white stars falter,
-
- Nay I care not if the night forever
-
- Hold me by her, and all things have ceasing;
-
- Yea, because her lips are more than roses,
-
- Yea, because her breasts are more than Heaven,
-
- Yea, because her face is more than God is,
-
- Among the lilies, in the lily garden.
-
-===Chinese===
- 而如今我已不在乎清晨
-
- 是否还会到来，或苍白的星辰是否西沉，
-
- 不，哪怕整个世界毁灭我也不在乎，
-
- 毁灭并死去，或白星摇摇欲坠，
-
- 不，哪怕黑夜永远
-
- 将我留在她身旁，万物就此终了，我也不在乎；
-
- 是啊，因为她的唇胜过玫瑰，
-
- 是啊，因为她的胸乳胜过天堂，
-
- 是啊，因为她的脸胜过上帝，
-
- 在百合丛中，在百合园里。
 
 ### Fragments / 断章
 
@@ -2810,3627 +7284,151 @@ Then from the world I turn’d my steps afar;
 
  永远盈亏消长的日月星辰。
 
-### Hélas / 唉
+## Envoi At the End of the Century / 卷终曲 在世纪的尽头
 
 ===Original===
-—Why sittest thou, O Muse, in grief enfolden?
+Now I am come to the nadir at last, to the absolute sorrow,
 
- —Thou hast me promis’d jewels rich and rare
+ Now all the stars are gone out of my sky;
 
- To wear within my hair;
+ Night everlasting is mine without hope or desire of the morrow,
 
- And for my slaves the kings of kingdoms olden;
+ All my life’s hopes are gone tombwards to die.
 
 ===Chinese===
-——缪斯啊，你为何坐在那里，被忧伤包裹？
+如今我终于降到了最低点，降到绝对的悲苦，
 
- ——你曾应许我华美珍奇的宝石
+ 如今我天空中的星辰都已熄灭；
 
- 让我佩在发间；
+ 永夜属于我，再无对明日的希冀或渴求，
 
- 还应许让古老王国的君王做我的奴仆；
+ 我毕生的希望都已走向坟墓，去死。
 
 ===Original===
-And to abide in lofty castles golden,
+ All my life’s glories lie perisht around me; and lo with great laughing
 
- Because I am most fair.
+ Laugh I out loud, and I care not at all;
 
- And lo, I have no sandals for my feet,
+ Here with mine Anguish, my Sorrow, my Madness, my Grief, I sit quaffing
 
- And little bread to eat.
+ Wine, in high state in my echoing hall.
 
 ===Chinese===
-还许我栖居于高耸的黄金城堡，
+ 我毕生的荣光都已破灭在我四周；看啊，我放声
 
- 因为我最美貌。
+ 大笑，全然无所顾忌；
 
- 可看啊，我脚上连双凉鞋都没有，
+ 在这里，与我的痛楚、我的悲恸、我的癫狂、我的哀伤同坐，我畅饮着
 
- 连果腹的面包也少得可怜。
+ 美酒，在我回声激荡的殿堂里，仪态万方。
 
 ===Original===
-Of that far golden Irem I am dreaming,
+ This is the last night I drink with you, maniac wassailers dreary!
 
- Whence for few kisses I did follow thee;
+ Lift up your goblets and drink ere I go!
 
- Fair is that spot to see,
+ Lo, I am easily bor’d, I am easily tired and made weary;
 
-With far-off waving palms and towers gleaming;
+ Now at the last I am weary of Woe.
 
- Great deserts round that isle of blissful seeming
-
- Lie stretching endlessly.
-
-===Chinese===
-我还在梦想着那遥远黄金的伊拉姆（Irem），
-
- 为了寥寥几个吻，我曾从那里追随你；
-
- 那地方看上去多么美好，
-
- 挥曳的棕榈远隔天涯，塔楼闪着微光；
-
- 围绕那座看似极乐的岛屿，
-
- 大漠茫茫，铺展无边。
-
-## Harvard On His Twenty-First Year / 哈佛 值他二十一岁
-
-===Original===
-Tired Muse, put faded roses on thy brow,
-
- Put thy bare arms about the harp, and sing:
-
- —I am a little bor’d with everything.
-
- Past the clos’d jalousies the mlengkas go;
-
-They are not beautiful; no Greek they know;
-
- They go about and howl and make a fuss;
-
- I gaze through *sâd*-shap’d eyelids languorous,
-
- Far off from Ispahân where roses blow.
-
-===Chinese===
-疲惫的缪斯，把凋谢的玫瑰戴上你的额头，
-
- 用你裸露的手臂环抱竖琴，唱吧：
-
- ——我对一切都有些厌倦了。
-
- 百叶窗紧闭之外，学究们来来去去；
-
- 他们并不美；也不懂希腊文；
-
- 他们四处走动，喧哗骚嚷；
-
- 我透过慵懒的、如「sâd」字形般低垂的眼睫凝望，
-
- 远离那玫瑰盛放的伊斯法罕（Ispahân）。
-
-===Original===
-Professors sit on lofty stools upcurl’d,
-
- Through Yankee noses drooling all day long;
-
- I find all these things quite ridiculous.
-
-Before despis’d old age comes over us,
-
- Let us step into the great world ere long.
-
- We shall be very grand in the great world!
-
-===Chinese===
-教授们蜷坐在高高的凳子上，
-
- 整天从扬基鼻子里流着涎水；
-
- 我觉得这一切实在荒唐。
-
-趁可憎的暮年还没有降临到我们身上，
-
- 让我们尽早踏进那大千世界。
-
- 在大千世界里，我们将何等气派！
-
-### Hegel / 黑格尔
-
-===Original===
-Because my hope is dead, my heart a stone,
-
- I read the words that Hegel once did write﻿—
-
- An idiot gibbering in the dark alone﻿—
-
- Till on my heart and vision fell the night.
-
-===Chinese===
-因为我的希望已死，我的心已硬如石头，
-
- 我读着黑格尔（Hegel）当年写下的文字——
-
- 一个白痴独自在黑暗中喃喃呓语——
-
- 直到夜幕落上我的心头与眼帘。
-
-### Languor / 慵倦
-
-===Original===
-Although thy face be whiter than the dawn,
-
- Fairer than aught the dawning hath descried,
-
- Hast thou not now, O dear love deified,
-
- Enough of kisses upon thy forehead wan?
-
-===Chinese===
-尽管你的脸比黎明更白，
-
- 比晨曦所见的一切更美，
-
- 可你不已有够多的吻，
-
- 落在你苍白的额头上了吗，啊，被神化的亲爱爱人？
-
-===Original===
-The days and nights, like beads to pray upon,
-
- Pass by before our eyes and not abide,
-
- And so these things shall be till we have died,
-
- Until our bodies to the earth are gone.
-
-===Chinese===
-白昼与黑夜，像一串念珠，
-
- 在我们眼前掠过而不停留，
-
- 事情将一直如此，直到我们死去，
-
- 直到我们的身躯归入尘土。
-
-===Original===
-I think how pleasant such a thing must be,
-
- That all thy lovely limbs should fall away,
-
- And drop to nothing in their soft decay.
-
-===Chinese===
-我想那该是多么惬意的事啊，
-
- 你可爱的四肢渐渐凋残，
-
- 在温柔的腐朽中消散成无。
-
-===Original===
-Then may thy buried body turn to me,
-
- With new love on thy changed lips like fire,
-
- And kiss me with a kiss that shall not tire.
-
-===Chinese===
-那时愿你入土的身躯转向我，
-
- 你已变的唇上燃着新的爱，如火，
-
- 给我一个永不知疲倦的吻。
-
-### Liebes-Tod / 爱之死
-
-#### I / 一
-
-===Original===
-Thy splendour-lighted face before mine eyes
-
- Shines like a flaming sunset evermore;
-
- Thee only I behold on the earth’s floor,
-
- Thee only I behold within the skies;
-
-===Chinese===
-你那被荣光照亮的脸在我眼前
-
- 永远如一场燃烧的落日般闪耀；
-
- 在大地上我只看见你，
-
- 在天空中我只看见你；
-
-===Original===
-Thy coming on is like a conqueror,
-
- Before thy footsteps the world’s glory dies,
-
- Within mine ears thy voice doth ever rise
-
- Like a loud ocean beating on the shore.
-
-===Chinese===
-你的降临如一位征服者，
-
- 你的脚步之前，世界的荣光尽皆凋灭，
-
- 你的声音在我耳中不断升起，
-
- 如轰响的海洋拍击着海岸。
-
-===Original===
-Thou art made kindred with eternity,
-
- Daughter of glory, daughter of consolations;
-
- Thy face is set above the constellations;
-
-===Chinese===
-你已与永恒结了亲缘，
-
- 荣耀之女，慰藉之女；
-
- 你的脸高悬于诸星座之上；
-
-===Original===
-Of Death! O love! be I made one with thee,
-
- That on thy holy lips and in thy love
-
- The world may perish and the light thereof!
-
-===Chinese===
-死亡之属！啊爱！愿我与你也结为一体，
-
- 好让世界连同它的光，
-
- 在你圣洁的唇上、在你的爱里消亡！
-
-#### II / 二
-
-===Original===
-Lo, now my life is gone unto eclipse
-
- Upon thy perilous bosom; lo, I die,
-
- Faint with the utter whole of exstasy,
-
- With unassuaged lips against thy lips,
-
-===Chinese===
-看啊，如今我的生命已黯然陨没
-
- 在你那险象环生的胸怀里；看啊，我死去，
-
- 因极乐的完满而昏晕，
-
- 我难以餍足的唇贴着你的唇，
-
-===Original===
-That can give no more joy; lo, at the place
-
- Of utter joy, lo, at joy’s far-off throne,
-
- Which none shall reach, with eyes now weary grown,
-
- I lie slain at its utmost golden base.
-
-===Chinese===
-你的唇再给不出更多欢愉；看啊，在至乐
-
- 之境，看啊，在欢乐那遥远的宝座前——
-
- 那无人能够抵达之地——双眼已倦极的我，
-
- 横陈在它最尽头的金座之下，被击毙。
-
-===Original===
-Yea, we have call’d the white stars to behold
-
- Our pale and fainting faces sick with joy;
-
- O regal lips that shall death’s sting destroy,
-
-I have suck’d bare life’s cup upon thy breath!
-
- 
-
- Kiss me to death!
- Lo, now our lips are cold,
-
- 
-
-Wilt thou not bring new joy, O Death, O Death?
-
-===Chinese===
-是啊，我们曾唤来苍白的星辰，看我们
-
- 因欢乐而病的苍白昏晕的脸；
-
- 啊，帝王的唇，你将摧毁死亡的螫刺，
-
- 我已在你的气息上吸干了生命之杯！
-
- 
-
- 吻我至死吧！
- 看啊，如今我们的唇已冰冷，
-
- 
-
-你还不带来新的欢乐吗，啊死亡，啊死亡？
-
-### Litany / 连祷文
-
-===Original===
-All the authors that there are bore Me;
-
- All the philosophies bore Me;
-
- All the statues and all the temples bore Me;
-
-—All the authors that there are bore Thee;
-
- All the philosophies bore Thee;
-
- All the statues and all the temples bore Thee.
-
-===Chinese===
-世间所有的著作者都生下了我；
-
- 所有的哲学都生下了我；
-
- 所有的雕像和所有的神庙都生下了我；
-
-——世间所有的著作者都生下了你；
-
- 所有的哲学都生下了你；
-
- 所有的雕像和所有的神庙都生下了你。
-
-===Original===
-All the women of the earth weary Me;
-
- The fruit of the vine wearieth Me;
-
- All the symphonies weary Me.
-
-—All the women of the earth weary Thee;
-
- The fruit of the vine wearieth Thee;
-
- All the symphonies weary Thee.
-
-===Chinese===
-尘世所有的女子都令我厌倦；
-
- 葡萄的果实令我厌倦；
-
- 所有的交响乐都令我厌倦。
-
-——尘世所有的女子都令你厌倦；
-
- 葡萄的果实令你厌倦；
-
- 所有的交响乐都令你厌倦。
-
-===Original===
-Victory and defeat fatigue Me;
-
- Gladness and sorrowing fatigue Me;
-
- Life and death fatigue Me.
-
-—Victory and defeat fatigue Thee;
-
- Gladness and sorrowing fatigue Thee;
-
- Life and death fatigue Thee.
-
-===Chinese===
-胜利与失败都使我疲乏；
-
- 欢欣与悲愁都使我疲乏；
-
- 生与死都使我疲乏。
-
-——胜利与失败都使你疲乏；
-
- 欢欣与悲愁都使你疲乏；
-
- 生与死都使你疲乏。
-
-===Original===
-The earth and the heavens weary Me;
-
- The sun by day and the moon by night weary Me;
-
- All the great stars of heaven weary Me.
-
-—The earth and the heavens weary Thee;
-
- The sun by day and the moon by night weary Thee;
-
- All the great stars of heaven weary Thee.
-
-===Chinese===
-大地与苍天令我厌倦；
-
- 白昼的太阳与黑夜的月亮令我厌倦；
-
- 天上所有伟大的星辰都令我厌倦。
-
-——大地与苍天令你厌倦；
-
- 白昼的太阳与黑夜的月亮令你厌倦；
-
- 天上所有伟大的星辰都令你厌倦。
-
-===Original===
-The glorious company of the Apostles tireth Me;
-
- The goodly fellowship of the Prophets tireth Me;
-
- The noble army of Martyrs tireth Me.
-
-—The glorious company of the Apostles tireth Thee
-
- The goodly fellowship of the Prophets tireth Thee;
-
- The noble army of Martyrs tireth Thee.
-
-===Chinese===
-众使徒光荣的团契使我倦怠；
-
- 众先知美好的团契使我倦怠；
-
- 众殉道者尊贵的军旅使我倦怠。
-
-——众使徒光荣的团契使你倦怠；
-
- 众先知美好的团契使你倦怠；
-
- 众殉道者尊贵的军旅使你倦怠。
-
-===Original===
-All the race of men weary Me;
-
- The Cherubim and the Seraphim weary Me;
-
- Myself wearieth Me.
-
-—All the race of men weary Thee;
-
- The Cherubim and the Seraphim weary Thee;
-
- Thyself wearieth Thee.
-
-===Chinese===
-整个人类都令我厌倦；
-
- 智天使与炽天使令我厌倦；
-
- 我自己令我厌倦。
-
-——整个人类都令你厌倦；
-
- 智天使与炽天使令你厌倦；
-
- 你自己令你厌倦。
-
-### Louanges d’Elle / 赞她
-
-===Original===
-—O Muse of mine that sittest orientally
-
- With a green emerald snake about the waist of thee,
-
- With henna-tinted feet, and almond eyes that dream,
-
- Put down the opium-pipe of jade and ivory,
-
- For she that is most fair is fain to hear thy song:
-
- Awake, O Muse, and sing her praises solemnly,
-
- That to the laughing heart of California
-
- Hath added all the grace of France and Italy;
-
-===Chinese===
-——啊，我的缪斯，你那样东方地端坐着，
-
- 腰间缠着一条碧绿的翡翠蛇，
-
- 指尖染着凤仙花的红，杏眼里含着梦，
-
- 放下那翡翠与象牙的鸦片烟管吧，
-
- 因为那最美的人渴望听你的歌：
-
- 醒来吧，缪斯，庄重地唱赞她，
-
- 她给加利福尼亚那颗欢笑的心
-
- 又添上了法兰西与意大利全部的风致；
-
-===Original===
- She who, to put to sleep my pitiless ennuis
-
- Is come from distant Paris and from Varsovie;
-
- Athens is in her heart, and Paris in her eyes,
-
- Dear European angel from beyond the sea!
-
-===Chinese===
- 她为了催眠我那无情无休的倦怠，
-
- 从遥远的巴黎、从华沙（Varsovie）而来；
-
- 雅典在她心里，巴黎在她眼中，
-
- 亲爱的、来自海那边的欧洲天使！
-
-===Original===
-—There is no use to sing; she is not to be sung;
-
- What mortal praise can come unto her glory near?
-
- And she hath quite forgot her natal English tongue;
-
- She is too far, too high, thy languid praise to hear,
-
- Too delicate, too strange, too wicked, too divine,
-
- Too heavenly, too sweet, too bad, too fair, too dear!
-
-===Chinese===
-——唱也无用；她非歌咏所能及；
-
- 凡人的赞颂哪能企及她的荣光？
-
- 况且她早已忘了自己生来的英语；
-
- 她太远、太高，听不见你慵懒的赞歌，
-
- 太精致、太陌生、太邪恶、太神圣，
-
- 太天上、太甜美、太坏、太美、太亲爱！
-
-===Original===
- “*N’est-elle pas l’oasis où tu rêves et la gourde*
-
- *Où tu humes à longs traits le vin du souvenir?*”
-
-===Chinese===
- 「她岂不是你梦中的绿洲，岂不是那葫芦，
-
- 你深深啜饮追忆之酒的葫芦？」
-
-### Mad Sonnet / 疯狂十四行
-
-===Original===
-Lo, in the night I cry out, in the night,
-
- God! and my voice shall howl into the sky!
-
- I am weary of seeing shapeless things that fly,
-
- And flap into my face in their vile flight;
-
-===Chinese===
-看啊，我在黑夜里呼喊，在黑夜里，
-
- 上帝！我的声音要嚎进天穹！
-
- 我厌倦了看见那些飞掠的无形之物，
-
- 在卑污的飞翔中扑打到我的脸上；
-
-===Original===
-I am weary of dead things that crowd into my sight,
-
- I am weary of hearing horrible corpses that cry,
-
- God! I am weary of that lidless Eye
-
- That comes and stares at me, O God of light!
-
-===Chinese===
-我厌倦了那些挤进我视野的死物，
-
- 我厌倦了听见可怖的尸身在哀号，
-
- 上帝！我厌倦了那只无睑的眼睛，
-
- 它凑过来死盯着我，啊，光明之上帝！
-
-===Original===
-All, all the world is become a dead blur,
-
- God! God! and I, stricken with hideous blight,
-
- Crouch in the black corners, and I dare not stir.
-
-===Chinese===
-整个、整个世界已成了一团死的模糊，
-
- 上帝！上帝！而我，中了可憎的疫病，
-
- 蜷缩在黑暗的角落里，不敢动弹。
-
-===Original===
-I am aweary of my evil plight.
-
- If thou art not a dead corpse in thy sky,
-
- Send thou down Death into my loathed sty!
-
-===Chinese===
-我受够了我这凶厄的困境。
-
- 倘若你在你的天上也并非一具死尸，
-
- 就请把死亡降进我这可憎的猪圈吧！
-
-### Madonna / 圣母
-
-===Original===
-Anguish and Mourning are as gold to her;
-
- She weareth Pain upon her as a gem,
-
- And on her head Grief like a diadem;
-
- And as with frankincense and tropic myrrh
-
-Her face is fragrant made with utter Woe;
-
- And on her purple gorgeous garment’s hem
-
- Madness and Death and all the ways of them
-
- Emblazoned in strange carousal show.
-
-===Chinese===
-痛楚与哀悼于她如黄金；
-
- 她把苦痛当宝石佩戴在身，
-
- 头上戴着悲恸，如一顶王冠；
-
- 而仿佛熏上了乳香与热带的没药，
-
- 她的脸因彻底的悲苦而芬芳；
-
- 在她华贵紫袍的裙裾上，
-
- 疯狂与死亡及它们的一切行迹，
-
- 都以奇诡的狂欢图景织绣生辉。
-
-===Original===
-Within her delicate face are all things met,
-
- And all the sad years and the dolorous days
-
- Are but as jewels round her forehead set,
-
-===Chinese===
-她那精致的脸容里万物汇聚，
-
- 而所有凄凉的岁月与哀愁的日子，
-
- 不过是她额前环缀的珠宝，
-
-===Original===
-Add but a little glory to her face,
-
- A little languor to her half-clos’d eyes,
-
- That smile so strangely under the far skies.
-
-===Chinese===
-只为她的脸再添一分荣光，
-
- 为她半阖的双眼再添一分慵倦——
-
- 那双眼在辽远的天空下笑得如此奇异。
-
-### Mais Moi Je Vis La Vie en Rouge / 而我，把日子过成绯红
-
-===Original===
-Your soul is like a purple flower,
-
- Mary, whose eyes are amethyst,
-
- Whose lips are like red wine when kist,
-
- With sweet life and sweet death for dower;
-
-===Chinese===
-你的灵魂像一朵紫色的花，
-
- 玛丽（Mary），你的双眼是紫水晶，
-
- 你的唇被吻时如红酒一般，
-
- 嫁妆是甜的生命与甜的死亡；
-
-===Original===
- There are who will have none of these,
-
- Who walk in peace all day upright,
-
- And in the night pray on their knees﻿—
-
- The pleasures of the life in white.
-
-===Chinese===
- 有些人对这些一概不要，
-
- 他们白日端庄安步、行走坦荡，
-
- 夜里便跪下祈祷——
-
- 这是素白人生的欢愉。
-
-===Original===
-All cloth’d with virtues manifold
-
- Are these﻿—their souls are like white snow;
-
- Fair love, around thy heart I know
-
- My heart is bound with chains of gold.
-
-===Chinese===
-这些人浑身裹着数不清的美德——
-
- 他们的灵魂洁白如雪；
-
- 美丽的爱人，我知道我的心
-
- 被金链锁在你的心旁。
-
-===Original===
- Sweet youths whose life is in the spring,
-
- The water is all wine they drink,
-
- They sorrow not at anything﻿—
-
- The pleasures of the life in pink.
-
-===Chinese===
- 还有青春正处春天的甜美少年，
-
- 他们喝的水全是酒，
-
- 他们不为任何事忧伤——
-
- 这是粉红人生的欢愉。
-
-===Original===
-Your gold hair’s like an aureole,
-
- Your lips are gold wine bought and sold,
-
- Pure golden kisses bought for gold;
-
- Each breast is like a golden bowl.
-
-===Chinese===
-你的金发如一轮光环，
-
- 你的唇是买来卖去的金色美酒，
-
- 纯金的吻用黄金买就；
-
- 你的双乳像一对金碗。
-
-===Original===
- These things are for a scorn to those
-
- That read great books both night and day,
-
- That say, Joy dieth as the rose﻿—
-
- The pleasures of the life in gray.
-
-===Chinese===
- 这些事在那等人眼里只配嗤笑——
-
- 他们日夜攻读伟大的典籍，
-
- 他们说，欢乐如玫瑰终会凋谢——
-
- 这是灰暗人生的欢愉。
-
-===Original===
-Sweet youths, white ladies, scholars sour,
-
- Rejoice, and hasten on your way;
-
- Mary, whose skin is white as whey,
-
- Your soul is like a purple flower.
-
-===Chinese===
-甜美的少年、素白的女士、酸腐的学者，
-
- 欢欣吧，加快你们的路程；
-
- 玛丽，你的肌肤白如乳浆，
-
- 你的灵魂像一朵紫色的花。
-
-### Mankind / 人类
-
-===Original===
-They do not know that they are wholly dead,
-
- Nor that their bodies are to the worm given o’er;
-
- They pass beneath the sky forevermore;
-
- With their dead flesh the earth is cumbered.
-
-===Chinese===
-他们不知道自己早已彻底死了，
-
- 也不知道他们的躯体已交付给蛆虫；
-
- 他们永远在天穹下走来走去；
-
- 大地被他们的死肉拖累着。
-
-===Original===
-Each day they drink of wine and eat of bread,
-
- And do the things that they have done before;
-
- And yet their hearts are rotten to the core,
-
- And from their eyes the light of life is fled.
-
-===Chinese===
-他们日日饮酒、吃面包，
-
- 做着他们从前做过的事；
-
- 然而他们的心已烂到了芯里，
-
- 他们眼中的生命之光早已逃遁。
-
-===Original===
-Surely the sun is weary of their breath;
-
- They have no ears, and they are dumb and blind;
-
- Long time their bodies hunger for the grave.
-
-===Chinese===
-太阳一定厌倦了他们的气息；
-
- 他们没有耳朵，又哑又盲；
-
- 他们的躯体早已对坟墓饥渴。
-
-===Original===
-How long, O God, shall these dead corpses rave?
-
- When shall the earth be clean of humankind?
-
- When shall the sky cease to behold this death?
-
-===Chinese===
-这些死尸还要嚎闹多久，上帝啊？
-
- 大地何时才能涤净人类？
-
- 天空何时才能不再目睹这场死亡？
-
-### Miserrimus / 至不幸者
-
-===Original===
-In the last hopeless depth of hell’s dark tomb
-
- Wherein I sit for aye with bowed head
-
- In anguish and great sorrow buried
-
- Where never sun the blackness doth illume,
-
-===Chinese===
-在地狱幽暗坟墓那最绝望的深处，
-
- 我在其中永远垂首而坐，
-
- 被埋在剧痛与巨大的悲恸里，
-
- 那里的黑暗永无太阳照亮，
-
-===Original===
-I saw pass by me through the bitter gloom
-
- All them whom life with deepest grief hath fed,
-
- Whom also here among the hopeless dead
-
- Through hell pursueth maniac, gnashing doom.
-
-===Chinese===
-我看见他们穿过苦涩的幽暗从我身旁经过，
-
- 那些被生命以最深的悲愁喂养的人，
-
- 那癫狂的、咬牙切齿的劫数，
-
- 在这里仍穿过地狱追逐着他们，在这绝望的死者中间。
-
-===Original===
-Me there forever crusht to hopeless stone
-
- They passt by, all the damn’d; they shall not know
-
- Through all eternity but only woe,
-
- Now hear no sound but sound of them that groan.
-
-===Chinese===
-他们，所有被诅咒者，从我身边走过——
-
- 我已在那里被永远压成一块绝望的石头；
-
- 他们永永远远只识得悲苦，
-
- 如今再听不见别的声音，只有哀呻之声。
-
-===Original===
-And unto me that sat than these more low,
-
- These seem’d like happy gods that heaven own;
-
- They past away; and there in hell alone
-
- My heart took up again its ancient woe.
-
-===Chinese===
-而对我这坐得比他们更低的人来说，
-
- 他们竟像上天眷顾的幸福诸神；
-
- 他们远去了；在地狱的孤独里，
-
- 我的心又拾起了它古老的悲恸。
-
-### Monotony / 单调
-
-===Original===
-A dead corpse full of wormy questionings,
-
- Beneath the open sky my soul lies dead,
-
- Shameless and rotten and unburied,
-
- For whom eternity no difference brings.
-
-===Chinese===
-一具塞满蛆虫般疑问的死尸，
-
- 我的灵魂躺在露天下死了，
-
- 无耻、腐烂、无人收殓，
-
- 永恒对它也带不来任何分别。
-
-===Original===
-Only the wind my loathed incense flings
-
- Afar afar; only above my head
-
- Day passes, night returns when day is fled,
-
- Unchangeable return of changeless things.
-
-===Chinese===
-唯有风把我憎恶的香炉
-
- 甩向远远的远方；唯有在我头顶上
-
- 白昼经过，白昼一逃黑夜便归来，
-
- 万古不变之物一成不变的轮回。
-
-===Original===
-Unto the dead all things bring only pain,
-
- And evermore my perish’d heart is woe
-
- For the vile worms that gnaw it lying low;
-
-===Chinese===
-对死者来说万物只带来痛苦，
-
- 我那已死的 心永远悲切，
-
- 为了那些低低噬咬它的恶蛆；
-
-===Original===
-While the dead days, like to an endless chain,
-
- Pass ever o’er my body cruelly slow,
-
- And evermore with pain return again.
-
-===Chinese===
-而死去的日子，像一条无尽的锁链，
-
- 残忍而缓慢地不断碾过我的身躯，
-
- 又带着痛苦一遍遍归来。
-
-### Mummy / 木乃伊
-
-===Original===
-Thou art at last made perfect; from the estate
-
- Of mushy life Death hath thee petrified.
-
- The soft the flowing and the putrified
-
- That made thee up, is by that artist great
-
-===Chinese===
-你终于被造得完满；从那软烂生命
-
- 的境地里，死亡把你化成了顽石。
-
- 那构成你的柔软的、流动的
-
- 和腐朽的一切，已被那位伟大的艺术家
-
-===Original===
-Now crystalliz’d unto a changeless state.
-
- That thing thou walkedst, nos’d and ear’d and eyed,
-
- Eternally severely doth abide,
-
- Sunk from the bands of them that drank and ate.
-
-===Chinese===
-结晶成一成不变的状态。
-
- 你曾经行走的那东西，有鼻有耳有眼，
-
- 如今严峻地永驻长存，
-
- 从那吃喝的人群中沉落了出来。
-
-===Original===
-Green mummies walk above thy walled gloom,
-
- Unripen’d mummies; they intemperate
-
- Seek in life’s beauty their high-crowned doom
-
-===Chinese===
-青涩的木乃伊们在你四壁的幽暗上方行走，
-
- 未曾熟透的木乃伊；他们恣纵地
-
- 在生命的美貌里寻求他们高冠的劫数，
-
-===Original===
-In vain. But thee no passion doth illume
-
- Stiff in the musked darkness of the tomb
-
- Hard in stiff bands of red and nacarat.
-
-===Chinese===
-终是徒劳。而你，再没有情欲照亮你，
-
- 你僵卧在坟墓麝香的黑暗里，
-
- 紧束在红色与橘红的硬质绷带中。
-
-### Nocturne / 夜曲
-
-===Original===
-Lo, how the moon, beloved,
-
- Far in the heavens gleaming,
-
- Over the ocean dreaming
-
- Her pallid light doth throw;
-
-===Chinese===
-看啊，那月亮，爱人，
-
- 在遥远的天穹上闪烁，
-
- 向着沉梦的大海
-
- 撒下她苍白的光；
-
-===Original===
-Lo, where the endless ocean,
-
- Where softly the night wind bloweth,
-
- Into the darkness floweth,
-
- Thither at last I go.
-
-===Chinese===
-看啊，那无边的大海，
-
- 夜风在那里轻轻吹拂，
-
- 流进那黑暗里去的地方，
-
- 我终将去往那里。
-
-===Original===
-Listen, how sweet the ocean
-
- Unto our spirits sigheth,
-
- And lo, where our pinnace lieth
-
- Awaiting, with sails unfurl’d;
-
-===Chinese===
-听啊，大海多么甜美地
-
- 向我们的灵魂叹息，
-
- 看啊，我们的小船正泊在那里，
-
- 张满了帆，静候着；
-
-===Original===
-Come thou with me, beloved,
-
- Come thou with heart unquailing,
-
- There where no ships come sailing,
-
- Out of the dreary world.
-
-===Chinese===
-随我来吧，爱人，
-
- 带着一颗无所畏惧的心，
-
- 去那再没有船帆驶来的地方，
-
- 逃离这沉闷的世界。
-
-===Original===
-Come thou with me, beloved,
-
- Out of the world and its seeming,
-
- Where all things are only dreaming,
-
- And shadows all we know;
-
-===Chinese===
-随我来吧，爱人，
-
- 走出这世界和它的表象，
-
- 那里万物都只是幻梦，
-
- 我们所知的一切皆是阴影；
-
-===Original===
-The heart hath not found its longing
-
- Here, nor shall find it ever;
-
- Behold of my life’s endeavour
-
- Remaineth only woe.
-
-===Chinese===
-心在这里不曾寻见它的渴慕，
-
- 今后也永远寻不见；
-
- 看啊，我毕生的奋斗
-
- 只剩下悲苦。
-
-===Original===
-Behold, my desire, my anguish,
-
- Trouble and toil surpassing,
-
- Are all but as shadows passing,
-
- Shadows the fame thereof;
-
-===Chinese===
-看啊，我的渴望，我的痛楚，
-
- 无尽的烦扰与劳瘁，
-
- 都不过是掠过的阴影，
-
- 连同它们名声的影子；
-
-===Original===
-Here, where the heart attaineth
-
- Not, what the heart desireth,
-
- Where beauty too early tireth,
-
- And kisses mean not love.
-
-===Chinese===
-在这里，心永远得不到
-
- 心所渴望的东西，
-
- 美总是凋谢得太早，
-
- 吻也不代表爱。
-
-===Original===
-Here where what man hath desired,
-
- He shall not find forever,
-
- But ever and only ever
-
- Unending vanity;
-
-===Chinese===
-在这里，人所渴求的一切，
-
- 他将永远寻不到，
-
- 寻到的永远只是、只是
-
- 无穷无尽的虚妄；
-
-===Original===
-Not in this world, beloved,
-
- My only longing hideth,
-
- But in farther lands abideth
-
- And over a wider sea.
-
-===Chinese===
-不在这尘世间，爱人，
-
- 藏着我唯一的渴慕，
-
- 它栖居在更远的土地上，
-
- 在更辽阔的海那边。
-
-===Original===
-There, when the spring shall blossom,
-
- There, when the winter is vanisht,
-
- My spirit that long was banisht
-
- Shall come to its home, though late;
-
-===Chinese===
-在那里，当春花绽放，
-
- 在那里，当冬雪消尽，
-
- 我那长久放逐的灵魂
-
- 终将归家，纵然已迟；
-
-===Original===
-There in mine olden kingdom,
-
- Where nothing is transitory,
-
- I in exceeding glory
-
- Shall hold mine ancient state.
-
-===Chinese===
-在那里，在我古老的国度，
-
- 没有什么是转瞬即逝的，
-
- 我将以无上的荣光
-
- 重执我昔日的尊位。
-
-===Original===
-Here let us leave our anguish,
-
- Here at the hour of leaving,
-
- Leave we our woe and grieving
-
- Like garments long outworn;
-
-===Chinese===
-在这里让我们抛下痛楚，
-
- 就在此刻启程之时，
-
- 抛下我们的悲苦与哀恸，
-
- 如同早已穿旧的衣裳；
-
-===Original===
-Leave we our mortal sorrow,
-
- Our longing and our repenting,
-
- The anguish and the lamenting
-
- That made our hearts to mourn.
-
-===Chinese===
-抛下我们凡人的忧愁，
-
- 我们的渴慕与悔恨，
-
- 那些煎熬与哀叹，
-
- 那些曾使我们的心悲鸣的一切。
-
-===Original===
-Others may weep and anguish,
-
- Others may talk of laughter,
-
- And ever a little after
-
- Sorrow is theirs the more;
-
-===Chinese===
-旁人尽可去哭泣悲苦，
-
- 旁人尽可去笑谈欢声，
-
- 而每过不多久，
-
- 更深的悲哀便归他们所有；
-
-===Original===
-But we two have done with laughter
-
- And sadness that hath no reason,
-
- We two in the springtime season
-
- Push out from the weary shore.
-
-===Chinese===
-而我们两个已与欢笑无缘，
-
- 也与那无缘无故的悲伤了断，
-
- 我们两个趁着春日的时节，
-
- 离开这令人厌倦的海岸出航。
-
-===Original===
-Past are the storms of winter,
-
- Past is the rainy weather,
-
- Past are the snows, together
-
- With sadness and sorrowing;
-
-===Chinese===
-冬天的风暴已经过去，
-
- 雨季已经过去，
-
- 积雪也已过去，连同
-
- 悲愁与哀恸一同过去；
-
-===Original===
-Past are the rains, beloved,
-
- Past is the time of weeping,
-
- And lo, o’er the green earth sleeping,
-
- Laugheth the world-wide Spring!
-
-===Chinese===
-雨已经过去，爱人，
-
- 哭泣的时候已经过去，
-
- 看啊，沉睡的绿色大地上，
-
- 遍地的春天正在欢笑！
-
-===Original===
-Come thou with me, beloved,
-
- O let us now be starting!
-
- All things, at the hour of parting,
-
- Shall be made new for thee;
-
-===Chinese===
-随我来吧，爱人，
-
- 啊，让我们这就启程！
-
- 在这别离的时刻，万物
-
- 都将为你焕然一新；
-
-===Original===
-Listen, how sweet the ocean
-
- Unto our spirits calleth;
-
- Softly the starlight falleth
-
- Over the dreaming sea.
-
-===Chinese===
-听啊，大海多么甜美地
-
- 向我们的灵魂呼唤；
-
- 星光轻轻洒落
-
- 在沉梦的海面上。
-
-===Original===
-Fadeth the land, beloved,
-
- That long hath our spirits tired,
-
- Before us lies that desired
-
- Far country, strange and new;
-
-===Chinese===
-陆地正在退隐，爱人，
-
- 那早已令我们灵魂疲惫的陆地，
-
- 我们面前躺着那令人渴慕的
-
- 遥远国度，陌生而崭新；
-
-===Original===
-Far off lies that dream’d-of country
-
- Eternally fair and blessed
-
- Eternally undistressed,
-
- Far over the ocean blue.
-
-===Chinese===
-远远躺着那梦中的国度，
-
- 永恒地美好而有福，
-
- 永恒地无忧无虑，
-
- 在湛蓝大海的远方。
-
-===Original===
-Knowst thou the land, beloved?
-
- Year-long with gentle motion
-
- There the unending ocean
-
- Batheth the tropic shore;
-
-===Chinese===
-你可知道那片土地，爱人？
-
- 终年以温柔的涌动，
-
- 那里无边的大海
-
- 沐浴着热带的海岸；
-
-===Original===
-There never storms blow loudly,
-
- There never wet rain falleth,
-
- There never loud wind calleth,
-
- Nor stormy waters roar.
-
-===Chinese===
-那里风暴从不呼啸，
-
- 那里湿雨从不降落，
-
- 那里狂风从不高吼，
-
- 汹涌的水也不咆哮。
-
-===Original===
-Fairer the stars that lighten
-
- There, than to us is given,
-
- There in a fairer heaven
-
- Shineth a larger moon;
-
-===Chinese===
-那里闪耀的星辰，
-
- 比赐予我们的更美，
-
- 在那更美好的天穹里，
-
- 照着一轮更圆满的月亮；
-
-===Original===
-Fair stand the castles golden
-
- There, and o’er stranger flowers
-
- There through the long long hours
-
- The wandering breezes swoon.
-
-===Chinese===
-那里矗立着美好的黄金城堡，
-
- 还有那奇异的繁花之上，
-
- 漫长的、漫长的时辰里，
-
- 流连的微风沉醉低回。
-
-===Original===
-There in that land, beloved,
-
- Is never a sound of living,
-
- Never is heard thanksgiving
-
- There, nor the noise of moan;
-
-===Chinese===
-在那片土地上，爱人，
-
- 再没有一丝生人的声响，
-
- 那里永远听不见感恩，
-
- 也听不见哀号的嘈杂；
-
-===Original===
-There naught is heard of sorrow,
-
- And nothing is there begotten;
-
- There, with all life forgotten,
-
- We two shall come alone.
-
-===Chinese===
-那里再听不见悲伤，
-
- 也没有任何东西在那里孕育；
-
- 在那里，忘却全部生命，
-
- 只我们两人独自到来。
-
-===Original===
-There, O my one beloved,
-
- Through twilight never-closing,
-
- We two shall sit reposing,
-
- Forever, thou with me;
-
-===Chinese===
-在那里，啊，我唯一的爱人，
-
- 穿过永不合拢的暮色，
-
- 我们两人将安坐憩息，
-
- 永远，你与我相依；
-
-===Original===
-There ’neath the stars eternal,
-
- We two shall sit, we only,
-
- While from the heavens, lonely,
-
- The moon sinks in the sea.
-
-===Chinese===
-在那永恒的星辰之下，
-
- 只我们两人静静坐守，
-
- 而月亮从天穹上
-
- 孤寂地沉入大海。
-
-### Opium / 鸦片
-
-===Original===
-Naught is more sweet than gently to let dream
-
- The pallid flower of life asleep alway;
-
- Where the dim censer sends up far from day
-
- Unceasingly its still-ascending stream,
-
-===Chinese===
-没有什么比这更甜美：任生命苍白的
-
- 花朵永远安睡在梦里；
-
- 那里幽暗的香炉远离白昼，
-
- 不停地送出袅袅上升的烟，
-
-===Original===
-O where the air winds its myrrh-scented steam
-
- About thy naked body’s disarray,
-
- Shall not today’s gold to thy shut eyes seem
-
- Born and forgot in the dead ages gray?
-
-===Chinese===
-啊，那里空气把没药香的暖雾
-
- 缠绕在你裸身慵散的玉体上，
-
- 今天的金光在你阖上的眼里，
-
- 岂不像生于又遗忘在灰色死寂的世代？
-
-===Original===
-Sunk from life’s mournful loud processional,
-
- For thee shall not with high uplifted urn
-
- The Night pour out dreams that awake and say,
-
-===Chinese===
-从人生喧闹悲愁的行列中沉落，
-
- 难道黑夜不会为你高举琼瓶，
-
- 斟出那些醒来便诉说的梦，
-
-===Original===
-—We were, O pallid maiden vesperal,
-
- Before the world; we also in our turn
-
- By the vain morning gold scatter’d away.
-
-===Chinese===
-——我们曾在世界之前存在，啊，晚祷时分
-
- 苍白的少女；我们也终将在轮到我们时
-
- 被虚妄的晨光金辉驱散。
-
-### Parfait Amour / 至臻之爱
-
-===Original===
-It is not that thy face is fair
-
- As dying sunsets are,
-
- Nor that thy lovely eyelids wear
-
- The splendour of a star;
-
-===Chinese===
-并非因为你的脸美，
-
- 美如垂死的落日，
-
- 也不因你可爱的眼睫
-
- 佩着星辰的光华；
-
-===Original===
- ’Tis the deep sadness of thine eyes
-
- Hath my heart captive led,
-
- And that within thy soul I prize
-
- The calmness of the dead.
-
-===Chinese===
- 是你眼中深藏的哀愁
-
- 俘获了我的心，
-
- 是你灵魂里那一份
-
- 死者般的沉静令我珍爱。
-
-===Original===
-O holy love, O fair white face,
-
- O sweet lost soul of thine!
-
- Thy bosom is an altar-place,
-
- Thy kisses holy wine;
-
-===Chinese===
-啊，神圣的爱，啊，美丽的白脸，
-
- 啊，你那甜美的沉沦之魂！
-
- 你的胸膛是一座祭坛，
-
- 你的吻是圣餐的酒；
-
-===Original===
- Sweet incense offer’d for my bliss
-
- Is thy corrupted breath,
-
- And on thy stained lips I kiss
-
- The holy lips of Death!
-
-===Chinese===
- 为我的至福献上的甜香
-
- 是你腐坏的气息，
-
- 在你玷污的唇上，我吻着
-
- 死亡那神圣的唇！
-
-===Original===
-Wherefore because thy heart is all
-
- Fill’d full of mournfulness,
-
- And thy gold head as with a pall
-
- Hung o’er with sinfulness;
-
-===Chinese===
-所以，因为你的心
-
- 已盛满了悲愁，
-
- 你金色的头颅如蒙尸衣，
-
- 笼罩在罪孽之下；
-
-===Original===
- Because thy soul is utterly
-
- Sinful unto the core﻿—
-
- Therefore my heart is bound to thee,
-
- Dear love, forevermore!
-
-===Chinese===
- 因为你的灵魂
-
- 已从里到外彻底有罪——
-
- 所以我的心才系于你，
-
- 亲爱的爱人，直到永远！
-
-### Poppy Song / 罂粟之歌
-
-===Original===
-O poppy-buds, that in the golden air
-
- Wave heavy hanging censers of delight,
-
- Give me an anodyne for my despair;
-
- O crimson poppy-blooms, O golden blight,
-
- O careless drunken heavy poppy-flowers,
-
- Make that the day for me be as the night.
-
-===Chinese===
-啊，罂粟花蕾，你们在金色的空气里
-
- 摇着沉垂的欢愉香炉，
-
- 请给我一剂镇痛我绝望的良药；
-
- 啊，绯红的罂粟花，啊，金色的疫病，
-
- 啊，无忧无虑、酣醉沉坠的罂粟花，
-
- 请让白昼于我如同黑夜。
-
-===Original===
-
- Give me to lie down in your drowsy bowers,
-
- That having breathed of your rich perfume,
-
- My soul may have all-rest through all the hours;
-
- So shall I lie within my little room,
-
- While the poor tyrants of the world go by,
-
- Restfully shrouded in your velvet gloom,
-
- Beneath the wide face of the cloudless sky.
-
-===Chinese===
-
- 让我卧进你们催眠的花棚，
-
- 吸饱你们浓郁的芬芳，
-
- 好让我的灵魂时时刻刻得享全然的安息；
-
- 我将这样躺在我的小屋里，
-
- 当尘世可怜的暴君们一一走过，
-
- 我安然裹在你天鹅绒的幽暗里，
-
- 在无云苍穹辽阔的面容之下。
-
-===Original===
-—Even so, when thou shalt eat of us,
-
- Even so, thy life shall be a sleep,
-
- Empty of all things fierce and piteous;
-
- Even as a sailor on the tossing deep
-
- Hears vaguely the vain tumult on the shore,
-
- Shouts of the fighters, songs of them that reap.
-
-===Chinese===
-——就这样，当你吞食了我们，
-
- 就这样，你的生命将成一场酣眠，
-
- 空空如也，再无凶暴与可哀之事；
-
- 正如颠簸深海上的水手
-
- 隐约听见岸上徒然的喧嚣，
-
- 战斗者的呐喊，收割者的歌谣。
-
-===Original===
-
- Life is all vanity, a loathed sore,
-
- A scatter’d dust, a vain and soiled heap.﻿—
-
- Thou shalt have golden rest forevermore.
-
-===Chinese===
-
- 生命尽是虚妄，一处可憎的溃疮，
-
- 一把散乱的尘土，一堆虚妄而污浊的东西。——
-
- 你将永远得享金色的安息。
-
-===Original===
-O poppy-flowers, golden, sleepy, sweet,
-
- O yellow tawny fading blooms of gold,
-
- Give unto me your holy fruit to eat;
-
- Make me forget all things above the mould;
-
-===Chinese===
-啊，罂粟花，金色的、催眠的、甜美的，
-
- 啊，黄褐色的、正在褪谢的金色花朵，
-
- 请给我你们神圣的果实品尝；
-
- 让我忘却黄土之上的一切；
-
-===Original===
-
- Make me forget that dolorous vow that sears,
-
- Not to be lesser than the great of old;
-
- Make me forget the heavy old dead years,
-
- And all that lives from out the writhing past,
-
- Old struggles, dead ambitions, buried tears;
-
- And that white face that I shall see the last.
-
-===Chinese===
-
- 让我忘却那灼人的悲苦誓言，
-
- 那誓不逊于古代伟人的宏愿；
-
- 让我忘却那些沉重死去的旧岁，
-
- 和一切从扭曲挣扎的往昔里活下来的东西，
-
- 旧日的苦斗、死灭的抱负、埋葬的泪水；
-
- 还有那张我将最后看见的白脸。
-
-===Original===
-—Sweet is forgetfulness, most sweet to lie,
-
- Sunken from sorrow, in our pleasant vale,
-
- Where but the sun shines, and the clouds go by;
-
-===Chinese===
-——遗忘是甜美的，最甜美的是躺卧，
-
- 从悲伤中沉落，在我们宜人的山谷里，
-
- 那里只有阳光照耀，云朵飘过；
-
-===Original===
-
- Even as to them that through deep waters sail
-
- The toiling shore fades and becomes a sky,
-
- And evermore behind the billows fail.
-
-===Chinese===
-
- 正如对那些航行深水的人，
-
- 劳苦的海岸渐渐淡去，化作一片天空，
-
- 永远消失在层层巨浪的后面。
-
-===Original===
-
- Sweet to forget the death-like things that were,
-
- Green pastures where the clouds sail by on high,
-
- Dead sundawns over pathless prairies fair,
-
- And suns long sunk beneath the wall of the sky.
-
-===Chinese===
-
- 甜美的是忘却那些死一般死去的往事，
-
- 忘却云朵在高上航行的绿色牧场，
-
- 忘却无径的美丽草原上死灭的日出，
-
- 和早已沉落在天墙之下的太阳。
-
-===Original===
-Under the sun my spirit lies alone,
-
- Drunken with slumber and mild exstasy﻿  ﻿…
-
- Sleep, sweet sleep, long unto mine eyes unknown.
-
- Drops on me as ripe fruit drops from a tree;
-
-===Chinese===
-阳光下，我的灵魂独自躺着，
-
- 沉醉于睡眠与温和的迷狂……
-
- 睡眠，甜美的睡眠，久违我双眼的睡眠。
-
- 它落在我身上，如熟果从枝头坠落；
-
-===Original===
-
- My dim eyes see the valley poppy-strown;
-
- The clouds fade and the gold sun over me,
-
- And the world’s murmur sounds within my lair
-
- Like the far tossing of some infinite sea;
-
-===Chinese===
-
- 我朦胧的眼看见罂粟铺满的山谷；
-
- 云消散了，金色的太阳照在我身上，
-
- 尘世的嘈响在我的巢穴里回荡，
-
- 宛如某片无边大海遥远的翻涌；
-
-===Original===
-
- Within the heavy slumber-laden air
-
- All fades, all fades, and grows afar afar,
-
- Leaving my soul alone, empty of care,
-
- Even as happy long-dead bodies are.
-
-===Chinese===
-
- 在沉甸甸满载睡意的空气里，
-
- 一切都在消隐，消隐，远去，远去，
-
- 只留下我的灵魂独自一人，无忧无虑，
-
- 一如那些幸福而久死的人。
-
-===Original===
-
- Even so I slumber in my tireless close,
-
- While the whole world fades like a fading star,
-
- Dies like the perfume of a dying rose.
-
-===Chinese===
-
- 我就这样在我不眠的围闭中沉睡，
-
- 而整个世界如一颗黯淡的星渐渐隐没，
-
- 如一朵垂死的玫瑰的芬芳，慢慢消亡。
-
-## Prayer In Time of Plague / 瘟疫时代的祈祷
-
-===Original===
-Holy Pestilence, holy Pestilence, gird thee with might,
-
- Holy Pestilence, come thou upon them, come thou at night,
-
- Holy Pestilence, put on thy mantle, put on thy crown,
-
- Holy Pestilence, come on the cities, come and strike down,
-
-===Chinese===
-神圣的瘟疫，神圣的瘟疫，束上你的伟力，
-
- 神圣的瘟疫，降临到他们身上，趁夜降临，
-
- 神圣的瘟疫，披上你的斗篷，戴上你的王冠，
-
- 神圣的瘟疫，扑向那些城池，去击倒它们，
-
-===Original===
-
- Holy Pestilence, let them all perish, touch’d with thy breath,
-
- Holy Pestilence, let them grow rotten, moulding in death,
-
- Holy Pestilence, put on thy garments, a crown on thy head,
-
- Holy Pestilence, let all the nations fall at thy tread,
-
- Holy Pestilence, let them all perish, let them be dead.
-
-===Chinese===
-
- 神圣的瘟疫，让他们全部死灭，沾上你的气息，
-
- 神圣的瘟疫，让他们溃烂腐朽，在死亡中生霉，
-
- 神圣的瘟疫，穿起你的衣袍，冠冕加于头上，
-
- 神圣的瘟疫，让万国都在你的脚下倾覆，
-
- 神圣的瘟疫，让他们全部死灭，让他们死尽。
-
-===Original===
-Holy Pestilence, then shall the cities sink with thy might,
-
- Holy Pestilence, they shall lie desert, plague-struck at night,
-
- Holy Pestilence, then shall the rulers, crown’d with a crown,
-
- Holy Pestilence, feeling them stricken, reel and fall down,
-
-===Chinese===
-神圣的瘟疫，那时城池将随你的伟力沉沦，
-
- 神圣的瘟疫，它们将荒凉地躺着，夜里中疫而倒，
-
- 神圣的瘟疫，那时戴着王冠的君王们，
-
- 神圣的瘟疫，感到疫病加身，将踉跄扑倒，
-
-===Original===
-
- Holy Pestilence, then shall the nations faint with thy breath,
-
- Holy Pestilence, then shall the valleys be cover’d with death,
-
- Holy Pestilence, peasant with ruler, body with head,
-
- Holy Pestilence, all shall be stricken under thy tread,
-
- Holy Pestilence, all shall be rotten, all shall be dead.
-
-===Chinese===
-
- 神圣的瘟疫，那时万国将在你的气息里昏厥，
-
- 神圣的瘟疫，那时山谷将覆满死亡，
-
- 神圣的瘟疫，农人连着君王，躯体连着头颅，
-
- 神圣的瘟疫，一切都将被你的脚步踏中，
-
- 神圣的瘟疫，一切都将腐烂，一切都将死去。
-
-## Prelude / 序曲
-
-===Original===
-I am a little tired of all things mortal;
-
- I see through half-shut eyelids languorous
-
- The old monotonous
-
- Gold sun set slowly through the western portal,
-
- Where I recline upon my deep dîwân,
-
- In Ispahân.
-
-===Chinese===
-我对一切属人之物都有些厌倦了；
-
- 我透过慵懒半阖的眼睫，
-
- 望见那轮古老而单调的
-
- 金色太阳从西边的门户缓缓沉落，
-
- 我斜倚在深深的软榻上，
-
- 在伊斯法罕（Ispahân）。
-
-===Original===
-I am a little weary of the Persian
-
- Girl that I lov’d; I am quite tir’d of love;
-
- And I am weary of
-
- The smoking censers, and the sweet diversion
-
- Of stroking Leila’s jasmine-scented hair,
-
- I thought so fair.
-
-===Chinese===
-我对我爱过的那位波斯
-
- 少女有些厌倦了；我对爱情已全然厌倦；
-
- 我也厌倦了
-
- 那些燃烟的香炉，厌倦了抚弄
-
- 蕾拉（Leila）茉莉香长发的甜蜜消遣——
-
- 我曾以为那是那么美。
-
-===Original===
-At last I think I am quite tired of beauty;
-
- Why do the stars shine always in the sky?
-
- I think if I might die,
-
- Something more sweet, less tiring than the duty
-
- Of kissing her, might be; I am tired of myrrh,
-
- And kissing her.
-
-===Chinese===
-终于，我想我对美也全然厌倦了；
-
- 星星为什么总在天上闪耀？
-
- 我想，倘若我可以死去，
-
- 也许会有比吻她这件职责
-
- 更甜、更不累人的事；我厌倦了没药，
-
- 也厌倦了吻她。
-
-===Original===
-Khaled, come, come, and slowly move the scented
-
- Gold narghilé away; let the lyres cease.
-
- And now a little peace!
-
- For see, moon-faced Leila hath repented
-
- Of singing Hafiz’ songs melodiously,
-
- And languidly.
-
-===Chinese===
-哈立德（Khaled），来，来，把那香气氤氲的
-
- 金水烟管慢慢移开吧；让里拉琴停止。
-
- 现在且享受片刻安宁！
-
- 因为你看，月面般的蕾拉已经悔了
-
- 不再用婉转的歌喉、慵懒的调子
-
- 唱哈菲兹（Hafiz）的歌。
-
-===Original===
-Surely all things are vain, and great thanksgiving
-
- Is due not; surely all things now are vain;
-
- And all my heart is fain
-
- Of something, something, far too great for living;
-
- Nothing is very sad, nor wonderful,
-
- Nor beautiful.
-
-===Chinese===
-万物确然皆虚妄，也不必献上
-
- 盛大的感恩；万物如今确然皆虚妄；
-
- 而我的心渴慕着
-
- 某种、某种远非凡生所能承载的东西；
-
- 没有什么是极可悲的，或奇异的，
-
- 或美丽的。
-
-===Original===
-Well now, since all things are not worth the winning,
-
- Goodbye! With these I have a little play’d;
-
- And once, alas, I pray’d
-
- That gorgeous, golden sins be mine for sinning;
-
- But now I would not leave my palanquin
-
- For any sin.
-
-===Chinese===
-好了，既然万物都不值得赢取，
-
- 别了！这些我曾稍事嬉玩；
-
- 有一次，唉，我还曾祈祷
-
- 让华美金色的罪孽归我去犯；
-
- 可如今，为了任何罪我也不会走下
-
- 我的轿辇。
-
-===Original===
-And long ago I prov’d in great compassion
-
- For man, that Brahm is not nor ever was;
-
- But now, alas, alas
-
- I would he were, that in the olden fashion
-
- I might laugh once again ere all is said;
-
- But Brahm is dead.
-
-===Chinese===
-很久以前，我曾怀着对人类的
-
- 大慈悲，证明了梵天（Brahm）不存在、从未存在；
-
- 可如今，唉，唉，
-
- 我倒希望他在，好让我照古老的方式
-
- 在一切终结之前再大笑一场；
-
- 可梵天死了。
-
-===Original===
-Then with philosophy I bor’d me duly;
-
- And since I could not slumber all the time,
-
- I, in sweet golden rhyme,
-
- On white papyrus scented with patchouli
-
- Wrote masterpieces starry-beautiful.
-
- The earth was full.
-
-===Chinese===
-后来我又以哲学按时地磨蚀自己；
-
- 既然不能整天酣睡，
-
- 我便以甜美的金色韵律，
-
- 在广藿香熏染的白纸草上
-
- 写下星辰般美丽的杰作。
-
- 这尘世已经满了。
-
-===Original===
-So beauty wearied me; in order slowly
-
- Love, Joy, and Victory came unto me;
-
- I kiss’d them languidly;
-
- And Virtue came, and Duty, stiff and holy;
-
- To these I said﻿—Pray come another day;
-
- And turn’d away.
-
-===Chinese===
-就这样美也使我厌倦了；随后缓缓地
-
- 爱情、欢乐与胜利一一来到我这里；
-
- 我慵懒地吻了它们；
-
- 美德也来了，还有责任，僵硬而神圣；
-
- 我对这些说——请改天再来吧；
-
- 便转过身去。
-
-===Original===
-Now since of all I am a little weary,
-
- And since on earth I must a while sojourn,
-
- And since a while must burn
-
- The censer of my long existence dreary,
-
- All things shall walk, that own my mastery,
-
- In luxury.
-
-===Chinese===
-如今既然我对一切都有些厌倦，
-
- 既然我还须在尘世暂居一时，
-
- 既然我漫长而阴郁的存在这只香炉
-
- 还须再燃片刻，
-
- 那么凡受我主宰的一切，
-
- 都要在奢靡中行走。
-
-===Original===
-My Ennui shall in vestments falling lowly,
-
- Stiff, purple, trailing, long, episcopal
-
- Sweep through her palace hall,
-
- Like to a consecrated bishop holy;
-
- My Sin from golden goblets of Byzant
-
- Shall drink absinthe.
-
-===Chinese===
-我的倦怠将穿着低垂的法衣，
-
- 僵挺、紫红、曳地、悠长、主教一般，
-
- 巡扫过她的宫殿大厅，
-
- 宛如一位祝圣的主教；
-
- 我的罪将从拜占庭的金杯里
-
- 痛饮苦艾酒。
-
-===Original===
-And my gold-crowned wanton goddess Pleasure,
-
- (My candles are all burning at her shrine)
-
- Shall be made drunk with wine,
-
- And walk unto the velvet-falling measure
-
- Of golden-voiced, solemn-sounding shawms.
-
- No rhyme for shawms.
-
-===Chinese===
-而我那金冠加冕、淫逸的快乐女神，
-
- （我的蜡烛都在她的神龛前燃着）
-
- 将被灌得酩酊大醉，
-
- 和着金嗓、庄严鸣响的肖姆管
-
- 那天鹅绒般流泻的节拍起舞。
-
- 「肖姆管」无韵可押。
-
-===Original===
-All they that wait upon me in my glory,
-
- My purple Pride, and my Luxuriousness,
-
- And my Voluptuousness,
-
- Shall show within their faces transitory
-
- Something more subtile than all life can give,
-
- While I shall live﻿  ﻿…
-
-===Chinese===
-所有在我荣光里侍奉我的人——
-
- 我的紫衣的骄傲、我的穷奢极侈、
-
- 和我的耽于声色，
-
- 都将在他们倏忽即逝的脸上
-
- 显出比整个生命所能给予的更精微的东西，
-
- 当我还活着的时候……
-
-===Original===
-Ah, all is liv’d, all eaten, all is drunken!
-
- Soul, is there anything now left for thee
-
- Excepting sanctity?
-
- Nay, ev’n we too have been in virtue sunken,
-
- We have been holy priest, we have confess’d,
-
- Said, *Missa Est*.
-
-===Chinese===
-啊，一切都活过了，吃尽了，喝干了！
-
- 灵魂啊，如今留给你的还有什么，
-
- 除了圣洁？
-
- 不，就连我们也曾浸沉于美德，
-
- 我们当过神圣的祭司，我们听过告解，
-
- 唱过《弥撒礼成》（*Missa Est*）。
-
-===Original===
-I have drunk out of heavy goblets golden,
-
- As from some hellish tabernaculum
-
- Cannabis, conium;
-
- I know quite all the poisons, all the olden
-
- Sins, all the ténébreux dark secrets hid,
-
- And things forbid.
-
-===Chinese===
-我曾从沉重的金盏里畅饮，
-
- 仿佛从某个地狱的圣体柜里
-
- 饮下大麻与毒芹；
-
- 我熟知所有的毒药、所有古老的
-
- 罪孽、所有幽暗（ténébreux）的隐秘，
-
- 和一切禁物。
-
-===Original===
-I have had all things unto mortals given,
-
- I all the women, all the passion I,
-
- All the satiety;
-
- I have had all the pleasures known in heaven,
-
- Paradisiacal, purpureal,
-
- Exstatical.
-
-===Chinese===
-凡赐予凡人的我都已拥有，
-
- 我拥有所有的女人、所有的激情，
-
- 所有的餍足；
-
- 我享尽天上已知的一切欢愉，
-
- 天堂般的，紫红的，
-
- 醉狂的。
-
-===Original===
-With all the sciences I am acquainted,
-
- Alas! I know quite all the languages,
-
- All the philosophies,
-
- Alas! and all the pictures that are painted,
-
- And all the palac’d capitals that be
-
- Have wearied me.
-
-===Chinese===
-所有的学问我都通晓，
-
- 唉！所有的语言我全都知道，
-
- 所有的哲学，
-
- 唉！还有所有绘成的画作，
-
- 以及世上所有宫殿林立的都城，
-
- 都已使我厌倦。
-
-===Original===
-Alas, all art, all knowledge, and all passion
-
- I have had: I have heard all the symphonies;
-
- I have sail’d all the seas;
-
- I have drain’d all life’s cup in languid fashion;
-
- And I am come to Persiä again,
-
- Land of cocagne.
-
-===Chinese===
-唉，所有的艺术、所有的知识、所有的激情
-
- 我都已拥有：我听遍了所有的交响乐；
-
- 我航行过所有的海洋；
-
- 我以慵懒的姿态饮干了生命之杯；
-
- 而我又回到了波斯，
-
- 这安乐乡（cocagne）。
-
-### Pride / 骄傲
-
-===Original===
-They come and go, they pass before my soul,
-
- Desire and Love, weak Anguish and Distress,
-
- Shame and Despair: in phantom crowds they press,
-
- Life’s poor processional, Time’s lowly dole.
-
-===Chinese===
-它们来来去去，在我灵魂面前经过，
-
- 欲望与爱，孱弱的痛楚与悲苦，
-
- 羞惭与绝望：它们如魅影成群挤涌，
-
- 生命可怜的行列，时间卑微的施舍。
-
-===Original===
-Mournful their voices as slow bells that toll,
-
- Voices of them that curse and do not bless;
-
- Ineffable things wrapp’d round with loathsomeness,
-
- The deeds that I have done in Fate’s control.
-
-===Chinese===
-它们的声音哀恸，如缓缓敲响的丧钟，
-
- 是那些只诅咒、不祝祷者的声音；
-
- 是包缠着可憎外衣的不可言说之物，
-
- 是我在命运辖制下做下的种种行迹。
-
-===Original===
-They leer and moan, they shriek and threat and lower,
-
- Ignoble faces that the sky do mar;
-
- My changeless soul from her high pride of power
-
-Looks down unmov’d.
- So the calm evening star
-
- 
-
- Upon the wallowing peaceless sea looks down,
-
- Set far aloft within the heaven’s crown.
-
-===Chinese===
-它们斜眼狞视、哀鸣、尖啸、恫吓、阴沉着脸，
-
- 一张张卑污的脸玷污着天穹；
-
- 我不变的灵魂带着她权柄的高傲，
-
-漠然俯视这一切。
- 就如那安详的昏星
-
- 
-
- 俯视着翻滚而无安宁的海面，
-
- 它远远高悬在天穹的冠冕之中。
-
-### Remember / 记住
-
-===Original===
-Remember, ye whom the skies delight,
-
- Whose faces flame with the falling sun,
-
- That after sunset cometh the night,
-
- That sorrow followeth all delight,
-
- When love, and lover, and lov’d are one.
-
-===Chinese===
-记住，你们这些为天穹所宠爱的人，
-
- 你们的脸随西沉的太阳燃烧，
-
- 日落之后黑夜便会降临，
-
- 悲哀会跟随一切欢愉，
-
- 当爱、爱者与被爱者合而为一。
-
-===Original===
-O ye whose days are as sands that run,
-
- One house there is unknown of delight,
-
- One garden is there belov’d of none,
-
- One place there is unseen of the sun,
-
- Remember, ye whom the skies delight.
-
-===Chinese===
-啊，你们这些日子如流沙飞逝的人，
-
- 有一座房屋，欢愉对它一无所知，
-
- 有一座花园，无一人爱它，
-
- 有一个地方，太阳从未见过它，
-
- 记住，你们这些为天穹所宠爱的人。
-
-### Requiem / 安魂曲
-
-===Original===
-White-rose perfume
-
- Go with thee on thy way
-
- Unto thy shaded tomb;
-
- Low music fall
-
- Lightly as autumn leaves
-
- About thy solemn pall;
-
-===Chinese===
-白玫瑰的芬芳
-
- 伴你一路行去，
-
- 走向你的幽暗坟墓；
-
- 低回的乐声如秋叶
-
- 一般轻轻飘落，
-
- 绕着你庄严的棺罩；
-
-===Original===
-
- Faint incense rise
-
- From many a censer swung
-
- Above thy closed eyes;
-
- And the sounds of them that pray
-
- Make thy low bier an holy thing to be,
-
- That all the beauty underneath the sun
-
- Carries unto the clay.
-
-===Chinese===
-
- 淡淡的香烟升起，
-
- 从多少摇曳的香炉里，
-
- 在你阖上的双眼上方；
-
- 祈祷者的声音
-
- 使你低矮的灵床成为圣物，
-
- 阳光之下的一切美
-
- 都随它归于黏土。
-
-===Original===
-Odour of musk and roses
-
- Make sweet thy crimson lips
-
- Whereon my soul hath gone to deep eclipse;
-
- Poppies’ and violets’ scent
-
- Be for thy burial lent
-
- And every flower that sweetest smell discloses.
-
-===Chinese===
-麝香与玫瑰的气息
-
- 熏香你绯红的双唇，
-
- 我的灵魂曾在那上面黯然沉没；
-
- 罂粟与紫罗兰的芬芳
-
- 借给你的葬礼，
-
- 还有每一朵吐露至甜香气 的花。
-
-===Original===
-
- Upon thy breast,
-
- Before which all my spirit hath bow’d down,
-
- White lilies rest;
-
- And for a crown upon thy mortal head
-
- Be poppies red.
-
-===Chinese===
-
- 在你的胸膛上——
-
- 我全部的灵魂都曾在它面前拜伏——
-
- 安卧着白百合；
-
- 而作为你凡人头颅上的冠冕，
-
- 是红罂粟。
-
-===Original===
-And for eternal peace
-
- Be poppies strown upon thy holy eyes,
-
- Till also these shall cease
-
- Turning to that which man is when he dies.
-
-===Chinese===
-而为了永恒的安宁，
-
- 让罂粟撒满你神圣的眼睛，
-
- 直到它们也归于止息，
-
- 化为人死后的模样。
-
-===Original===
-
- And poppies on thine unassuaged mouth
-
- Be strown, until death shall be done with thee,
-
- Until the white worms shall be one with thee.
-
-===Chinese===
-
- 让罂粟也撒在你那难以餍足的唇上，
-
- 直到死亡把你处置完毕，
-
- 直到白色的蛆虫与你合为一体。
-
-### Rondeau / 回旋诗
-
-===Original===
-As shadows pass, in the misty night,
-
- Over the wan and moonlit grass,
-
- So passeth our glory out of sight,
-
- As shadows pass.
-
-===Chinese===
-如影子掠过，在雾蒙蒙的夜里，
-
- 掠过月光下惨淡的草地，
-
- 我们的荣光也就这样隐没于视野，
-
- 如影子掠过。
-
-===Original===
-A little darkness, a little light,
-
- Sorrow and gladness, a weary mass,
-
- Glimmer and falter and pass in blight.
-
-===Chinese===
-一点黑暗，一点光亮，
-
- 悲哀与欢欣，疲惫的一团，
-
- 微光闪烁、摇曳，又在凋败中消逝。
-
-===Original===
-So all our life, in waning flight,
-
- Fadeth and faltereth, alas;
-
- Passeth our sorrow and our delight,
-
- As shadows pass.
-
-===Chinese===
-我们的一生也如此，在衰减的飞行中，
-
- 褪色、摇坠，唉；
-
- 我们的悲哀与欢欣都将过去，
-
- 如影子掠过。
-
-### Scorn / 蔑视
-
-===Original===
-Dead am I, and ye triumph o’er me dead,
-
- Ye that within mine eyes have found your home,
-
- Ye that are soft and blind and white like foam,
-
- Ye that have made of me your meat and bread.
-
-===Chinese===
-我死了，而你们在我尸身上奏凯，
-
- 你们这些在我眼中安下家来的人，
-
- 你们这些柔软、盲目、白如泡沫的人，
-
- 你们这些把我当作你们肉和面包的人。
-
-===Original===
-Unto the worms I am abandoned;
-
- Over my flesh their loathed cohorts roam;
-
- Upon my heart whereto their hosts have clomb
-
- Their hungry lips shall evermore be fed.
-
-===Chinese===
-我被丢弃给了蛆虫；
-
- 它们可憎的队伍在我的血肉上游荡；
-
- 在我那已被它们的大军攀满的心上，
-
- 它们饥饿的唇将永远得到喂养。
-
-===Original===
-Here am I but a dead corpse in a tomb;
-
- I shall not out from my accurs’d abode,
-
- Inhabited by the dull worm and the toad;
-
-===Chinese===
-在这里我只是墓中的一具死尸；
-
- 我再走不出我被诅咒的居所，
-
- 那里住着迟钝的蛆虫和蟾蜍；
-
-===Original===
-Ye vile sojourners in my rotten room,
-
- Torment me with your everlasting goad!
-
- I scorn you till the end shall come of doom.
-
-===Chinese===
-你们这些我腐烂房间里卑劣的寄居者，
-
- 用你们永不停歇的刺棒折磨我吧！
-
- 我蔑视你们，直到末日终结的降临。
-
-### Sepulchral Life / 坟墓生涯
-
-===Original===
-Lo, all the world as some vast corpse long dead,
-
- Fadeth and perisheth and doth decay,
-
- Even as a corpse, in whose unhonor’d clay
-
- The worms have long the inmost secrets read;
-
-===Chinese===
-看啊，整个世界如一具死去已久的巨大尸身，
-
- 褪色、消亡、腐朽，
-
- 就像一具尸身，蛆虫在它无人敬重的泥土里
-
- 早已读尽了它最深处的秘密；
-
-===Original===
-Even as a corpse, upon whose lowly head
-
- The sun beats, and the holy rain doth play;
-
- Even as a corpse, whereof the people say,
-
- —We would that these dead bones were buried.
-
-===Chinese===
-就像一具尸身，太阳敲打着
-
- 它卑微的头颅，圣洁的雨水在它身上嬉戏；
-
- 就像一具尸身，人们对它说：
-
- ——但愿这些枯骨早点入土。
-
-===Original===
-Even so: and in the earth’s vast sepulchre
-
- Our fainting souls their doubtful footsteps bear,
-
- Dreaming of that which no dead men may see;
-
-===Chinese===
-正是如此：在大地巨大的陵墓里，
-
- 我们昏厥的灵魂迈着迟疑的脚步，
-
- 梦想着死者再无缘得见的东西；
-
-===Original===
-And in our passage to the second death,
-
- We whisper strange names with our pesty breath,
-
- Of Love, and Honour, and great Victory.
-
-===Chinese===
-而在走向第二次死亡的途中，
-
- 我们用瘟疫般的气息低语着奇异的名字：
-
- 爱情、荣誉，和伟大的胜利。
-
-### Sepulture / 埋葬
-
-===Original===
-My heart is but a tomb, where vain and cold
-
- My dead hopes lie: encoffin’d there my Pride
-
- Lies dead, and my Life’s Gladness crucified,
-
- And there my Morning Joy long turn’d to mould;
-
-===Chinese===
-我的心不过是一座坟墓，在那里
-
- 我死去的希望徒然而冰冷地躺着：入殓其中的我的骄傲
-
- 早已死去，我生命的欢欣被钉上了十字架，
-
- 我清晨的欢乐也早已化为尘土；
-
-===Original===
-And there like once-lov’d corpses dead and old
-
- My Victory that long long since hath died,
-
- And all my Hopes lie shrouded side by side,
-
- For whom no eyes have wept, no dirges toll’d.
-
-===Chinese===
-在那里，像曾经被爱过而今老朽的尸身，
-
- 躺着我那早已死去的胜利，
-
- 我所有的希望裹着殓衣并肩而卧，
-
- 没有眼睛为它们哭泣，没有哀歌为它们敲响。
-
-===Original===
-And there insensate on the darken’d floor
-
- Despair a maniac still doth howl and scream,
-
- Among all these long dead alive alone;
-
-===Chinese===
-而在那暗沉沉的地面上，绝望
-
- 这个疯子还在又嚎又叫，
-
- 在久死的一切中间独自活着；
-
-===Original===
-Among these things I sit upon a throne,
-
- In endless contemplation evermore;
-
- Nor these suffice to break my iron dream.
-
-===Chinese===
-在这些东西中间，我端坐于王座之上，
-
- 永远沉入无尽的凝思；
-
- 就连这些也不足以打破我铁一般的梦。
-
-### Sestettes / 六行诗组
-
-#### I / 一
-
-===Original===
-Thou shalt rejoice for woe:
-
- The pallid goblet old,
-
- That holds thy life’s dull wine,
-
- Is made thereby divine;
-
- Stain’d with a purpler glow,
-
- And wrought in stranger gold.
-
-===Chinese===
-你要为悲苦而欢欣：
-
- 那只苍白的旧酒杯，
-
- 盛着你生命沉闷的酒，
-
- 却因此而成神圣；
-
- 染上了一层更紫的光晕，
-
- 铸成了更奇异的黄金。
-
-#### II / 二
-
-===Original===
-From the suck’d lees of pain,
-
- We have won joy again:
-
- Death shall thee not distress:
-
- That sleepy bitterness
-
- To thy kist lips shall be
-
- The supreme exstasy.
-
-===Chinese===
-从吮尽的痛苦酒渣里，
-
- 我们又赢得了欢愉：
-
- 死亡将不再使你忧惧：
-
- 那睡意沉沉的苦涩
-
- 对你被吻过的唇将是
-
- 至高无上的迷醉。
-
-#### III / 三
-
-===Original===
-Put ashes on your golden body bare,
-
- Puissant as musk, bitter-sweet as to die,
-
- Ashes upon your arms that grow not old,
-
- And on your unassuaged lips of gold:
-
- So we will wanton in love’s sepulchre,
-
- And mock the face of Death with blasphemy.
-
-===Chinese===
-把香灰撒上你赤裸的金色身躯，
-
- 浓烈如麝香，甘苦如赴死，
-
- 香灰撒上你不会衰老的手臂，
-
- 撒上你难以餍足的金色嘴唇：
-
- 我们就这样在爱的坟墓里恣情纵欲，
-
- 用渎神之言嘲笑死亡的面孔。
-
-#### IV / 四
-
-===Original===
-I love you more than Death: your mournful head,
-
- Your shrouding hair, and your unfathom’d eyes,
-
- And your white body beautiful, alas,
-
- Priestess and victim in love’s holy mass﻿  ﻿…
-
- Your flesh that loves, and loving ever dies﻿  ﻿…
-
- I could not love you more if you were dead.
-
-===Chinese===
-我爱你胜过死亡：你哀愁的头颅，
-
- 你如殓衣披覆的长发，你深不可测的眼，
-
- 还有你美丽的白皙身体，唉，
-
- 爱之圣弥撒中的女祭司与祭品……
-
- 你那爱着的、爱着便永远死去的肉身……
-
- 即便你死了，我也不能爱你更多。
-
-#### V / 五
-
-===Original===
-Death is death; the little host that squirms,
-
- The smell, the dark, the coffin clos’d, and I
-
- So soft, so soft; no movement, and no breath;
-
- No ears, no nose, no eyeballs; Death is Death;
-
- The sepulchre, no sight, no sound, no cry,
-
- And always; Death is Death; the worms! the worms
-
-===Chinese===
-死就是死；那蠕动的一小群，
-
- 那气味，那黑暗，合拢的棺材，还有我
-
- 这样柔软，这样柔软；没有动静，没有呼吸；
-
- 没有耳朵，没有鼻子，没有眼球；死就是死；
-
- 坟墓，没有视觉，没有声音，没有呼喊，
-
- 而且永远如此；死就是死；蛆虫！蛆虫
-
-#### VI / 六
-
-===Original===
-Not for your evil is my spirit sad﻿—
-
- I mourn because you are not really bad;
-
- Because your beauty’s perfect cruelty
-
- Is ever marr’d with pity and distress,
-
- And you still show within your wickedness
-
- The poor stale weakness of humanity.
-
-===Chinese===
-我的灵魂忧伤并非为了你的恶——
-
- 我哀恸是因为你并不真正坏；
-
- 因为你美貌中那完美的残忍，
-
- 总被怜悯与悲苦败坏，
-
- 而你的邪恶之中仍时时显露
-
- 人性那可怜而陈腐的软弱。
-
-#### VII / 七
-
-===Original===
-I am as one that thirsteth for all things,
-
- As one that holdeth to his lips the cup,
-
- With lower’d eyes searching the wine’s dull flame.
-
-===Chinese===
-我像一个渴求万物的人，
-
- 像一个把酒杯举到唇边的人，
-
- 垂着眼眸探看酒中沉暗的火焰。
-
-===Original===
-
- No thing may I refuse among all things,
-
- Till, having drain’d unto its dregs the cup,
-
- I may return into the astral flame.
-
-===Chinese===
-
- 万物之中没有一样我能拒绝，
-
- 直到我把这杯酒饮到最后的渣滓，
-
- 才能归返那星辰的火焰。
-
-#### VIII / 八
-
-===Original===
-Heart, we have wholly drain’d the cup of sadness,
-
- And found in sadness no reality;
-
- Now from the night of sadness let us go.
-
-===Chinese===
-心啊，我们已饮尽了悲伤之杯，
-
- 在悲伤里没有找到任何真实；
-
- 现在让我们走出悲伤之夜吧。
-
-===Original===
-
- Henceforward let us drain the cup of gladness,
-
- And find in gladness no reality;
-
- From sadness then and gladness let us go.
-
-===Chinese===
-
- 从今往后让我们饮尽欢愉之杯，
-
- 在欢愉里也找不到任何真实；
-
- 那就让我们离开悲伤、也离开欢愉吧。
-
-### Sombre Sonnet / 阴郁十四行
-
-===Original===
-I love all sombre and autumnal things,
-
- Regal and mournful and funereal,
-
- Things strange and curious and majestical,
-
- Whereto a solemn savor of death clings:
-
-===Chinese===
-我爱一切阴郁而秋意的事物，
-
- 帝王般、哀恸般、丧葬般的事物，
-
- 奇异、古怪而威严的事物，
-
- 死亡庄严的气味粘附其上：
-
-===Original===
-Coerulian serpents mark’d with azure rings;
-
- Awful cathedrals where rich shadows fall;
-
- Hoarse symphonies sepulchral as a pall;
-
- Mad crimes adorn’d with bestial blazonings.
-
-===Chinese===
-缀着蔚蓝环纹的深青色巨蟒；
-
- 浓影层叠的可畏大教堂；
-
- 嘶哑如棺罩般丧葬的交响乐；
-
- 饰着兽形纹章的疯狂罪案。
-
-===Original===
-Therefore I love thee more than aught that dies,
-
- Within whose subtile beauty slumbereth
-
- The twain solemnity of life and death;
-
-===Chinese===
-所以我爱你胜过一切会死之物，
-
- 在你精微的美里沉睡着
-
- 生与死双重的庄严；
-
-===Original===
-Therefore I sit beside thee far from day
-
- And look into thy holy eyes alway,
-
- Thy desolate eyes, thine unillumin’d eyes.
-
 ===Chinese===
-因此我坐在你身旁，远离白昼，
+ 这是我与你们对饮的最后一夜，阴郁的狂欢疯子们！
 
- 永远凝望你神圣的眼睛，
+ 举起你们的酒杯，趁我未去痛饮吧！
 
- 你荒凉的眼睛，你无光的眼睛。
+ 看啊，我极易厌倦，极易疲惫劳顿；
 
-### Song of Golden Youth / 金色青春之歌
+ 如今到了尽头，我连愁苦本身都已厌倦。
 
 ===Original===
-Quelle bêtise! O Muse, no longer lappt in sadness let us lie,
+ Lo, I that walk in the flower crown’d season of youthfulness golden,
 
- Bring the jars of old Falernum, bring the roses ere they die!
+ Think ye that all things my gladness can slay?
 
- I love laughter, I love kisses, I love Lili, I love love,
+ Sorrow is fitting for dotards and them that are loathsome and olden;
 
- But these dingy funeral dirges ennuyer us by-and-by;
+ *I* am as one that goes ever away.
 
 ===Chinese===
-多么愚蠢！啊，缪斯，别再让我们裹在忧愁里躺着，
-
- 拿法勒纳姆（Falernum）陈酒的坛子来，趁玫瑰未谢把玫瑰采来！
-
- 我爱笑声，我爱亲吻，我爱莉莉（Lili），我爱爱情，
-
- 可这些晦暗的丧葬哀歌迟早要让我们厌倦；
-
-===Original===
+ 看啊，我行走在繁花加冕的金色青春时节，
 
- Fellows, disinvoltamente, when the lords of life depart,
+ 你们以为万物都能杀死我的欢愉？
 
- Lift the wine-cup to your haughty lips, and sing, Goodbye, goodbye!
+ 悲伤只配那些老朽和可憎的迟暮之人；
 
-===Chinese===
-
- 伙计们，洒脱些，当生命的主人们纷纷离去，
+ 我则像一个永远在离去的人。
 
- 便举起酒杯贴近你们高傲的唇，唱吧：再见，再见！
-
 ===Original===
-
- We have laughter on our lips, and in our hearts the laughing spring,
+ Lo, I laugh out at Grief, lo, I laugh in unending rejoicing,
 
- Nothing greatly can afflict us, nor our spirits mortify;
+ I that have nightshade entwin’d in my hair;
 
- All the laws and regulations under scornful feet we tread,
+ Heart of me, what dost thou here in the wearisome darkness, revoicing
 
- We laugh loud at all the virtues underneath the shining sky;
+ Yesterday’s stale and forgotten despair?
 
 ===Chinese===
+ 看啊，我嘲笑哀伤，看啊，我在无尽的欢腾中大笑，
 
- 我们唇上挂着笑，心里装着欢笑的春天，
+ 我的发间缠着颠茄；
 
- 没有什么能真正折磨我们，或令我们的精神羞愧；
+ 我的心啊，你在这恼人的黑暗里做什么，还翻唱着
 
- 一切法律条规都被我们踩在轻蔑的脚下，
+ 昨日那陈腐而被遗忘的绝望？
 
- 我们放声嘲笑朗朗天穹下的所有美德；
-
 ===Original===
-
- I have heard, when haughty Tarquin did his horrid deed of sin,
+ Now it is midnight; but soon shall the wakening glory of morning
 
- That Lucretia’s lily fingers slapp’d his face vivaciously;
+ Shine in the East, when the darkness is gone;
 
- Though of all my life dear Lili make a gay dégringolade,
+ Now in my spirit that sat for a time in the darkness of mourning
 
- Yet to my ennuis doth Lili sing an endless lullaby;
+ Waketh in gladness the mystical dawn.
 
 ===Chinese===
+ 此刻是午夜；但不久苏醒的晨光荣耀
 
- 我听说，当高傲的塔昆（Tarquin）行他那可怖的罪孽之时，
+ 便将照耀东方，当黑暗散尽；
 
- 卢克蕾霞（Lucretia）百合般的手指利落地掴了他的脸；
+ 此刻在我那曾一度坐在服丧黑暗中的灵魂里，
 
- 纵然亲爱的莉莉把我的一生变成一场欢快的崩塌，
+ 神秘的黎明正欣然醒来。
 
- 莉莉仍为我的倦怠唱着一支无尽摇篮曲；
-
 ===Original===
-
- We are Greeks and we are Tartars, we know all the languages,
+ New spring laugheth without﻿—to thy heart it is calling! and o’er thee
 
- To the girls of Persia, India, China, we know how to sigh;
+ Soon shall the banners of dawn be unfurl’d;
 
- If the heartless heart of Lili tediously cruel prove,
+ Wait thou no longer, O heart, O heart that art strong, for before thee
 
- Go and dance the tarantella with the girls of Hôkusai!
+ Lieth the pomp of the great high world!
 
 ===Chinese===
+新春在外面欢笑——它正向你的心呼唤！而你的上空
 
- 我们是希腊人也是鞑靼人，我们通晓所有的语言，
+ 不久将展开黎明的旌旗；
 
- 对波斯、印度、中国的姑娘，我们都懂得如何叹息；
+ 不必再等待，啊心啊，强壮的心啊，因为在你面前
 
- 倘若莉莉那无心的心变得乏味地残忍，
+ 铺展着恢弘大千世界的盛景！
 
- 就去和北斋（Hôkusai）画中的姑娘们跳塔兰泰拉舞吧！
-
 ===Original===
-
- In the golden-citied world from Paris unto Tokiô
-
- We are quite at home, we saunter languidly through tall Shanghai;
-
- Chairete! the shaw of rosy Persia is a gentleman,
-
- Charming people in Benares where the Ganges loiters by;
-
-===Chinese===
-
- 从巴黎到东京（Tokiô）这黄金都会的世界里，
+ Now it is midnight; my Anguish, my Mourning, my Sadness, my Sorrow,
 
- 我们如鱼得水，慵懒地漫步在高耸的上海；
+ Crown you with nightshade, and once more with me
 
- 欢迎啊！玫瑰色波斯的沙赫（Shah）是位绅士，
+ Drink and make merry; farewell! I am here with you now; on the morrow
 
- 在恒河悠然流过的贝拿勒斯（Benares），人人 charming（迷人）；
+ Sail I over the mighty sea.
 
-===Original===
-
- Allah akbar! O great world, O golden-tower’d cities gay,
-
- Into all your gates with laughter and with roses enter I!
-
 ===Chinese===
+ 此刻是午夜；我的痛楚、我的哀悼、我的忧伤、我的悲恸，
 
- 真主至大！啊，伟大的世界，啊，金塔矗立的欢乐都城，
+ 我为你们戴上颠茄之冠，再与我同饮
 
- 带着笑声与玫瑰，我正走进你们所有的城门！
-
-===Original===
-Kalliste, your Persian ghazal cease to sing: the sun is low,
-
- And the sacred hour of absinthe now is very very nigh.
-
-===Chinese===
-卡莉丝忒（Kalliste），别再唱你那波斯的伽扎尔（ghazal）了：太阳已低，
+ 一杯，尽欢；别了！此刻我与你们同在；明日
 
- 苦艾酒的神圣时刻，如今已近在眼前。
+ 我将扬帆渡过浩瀚的大海。
 
 ### Song of India / 印度之歌
 
@@ -6902,1074 +7900,76 @@ It is the starting hour, O most melancholy!
 
  梦中神圣的海市蜃楼。
 
-### Song of the Stars in Praise of Her / 众星赞她之歌
+### Dedication / 献词
 
 ===Original===
-O starry light of the dim universe!
+These paltry rhymes, which loftier shall pursue
 
- The night adoreth thee, the planets high
+ Than aught America of high or great
 
- That reign far off within the desert sky
+ Hath seen since first began her world-wide state,
 
- Praise thee as with the sound of dulcimers,
-
- And all the temples of the night rehearse
-
- Thy solemn glory everlastingly!
+ I dedicate, my brother, unto you.
 
 ===Chinese===
-啊，幽暗宇宙的星光！
+这些微末的诗句，其志趣所追慕的，
 
- 黑夜崇拜你，那些高远的行星，
+ 比自 America 开启她那泱泱大国以来
 
- 在荒漠般的天空深处称尊，
+ 所曾有过的任何崇高与伟大都更高远，
 
- 它们如扬琴之声赞美你，
+ 我把它们，我的兄弟，献给你。
 
- 而黑夜所有的殿堂都在永远
-
- 传诵你不朽的庄严荣光！
+## After-Life1 / 来世1
 
 ===Original===
-O thou for whom the moon’s pale-lighted star
+I leave the sound, the sorrow, and the strife;
 
- And all the planets and the milky gleam,
+ Long long ago
 
- But as a little of thy praising seem,
+ I lived within the hopeless world of life;
 
- And the great lights that swim through heaven afar
+ Now on my heart forever stilled from strife
 
- But the reflection of thy glory are;
-
- Thou only art; these are but shine and dream;
+ Slow falls the snow.
 
 ===Chinese===
-啊，为了你，月色苍白的星，
+我别却喧嚣、悲苦与纷争；
 
- 所有的行星与银河的微光，
+ 很久很久以前
 
- 都只像对你赞颂的一鳞半爪，
+ 我曾栖居于人生这绝望的世界；
 
- 那些远游天穹的伟大光体，
+ 如今我心永寂、再无争斗，
 
- 不过是你荣光的倒影；
-
- 唯有你是真实；这些不过是光焰与幻梦；
+ 雪缓缓落下。
 
 ===Original===
-Thou art that light that doth the stars illume,
+My heart is still at last, mine eyes no more
 
- Thou art the glimmer of the moon divine;
+ Their lids unclose;
 
- All these are but the garment that is thine;
+ I lie low in the house without a door;
 
- Thou art the wonder and the glow, the bloom,
+ While I forever sleep, my spirit sore
 
- Thou art the lonely lamp in night’s great gloom,
-
- Thou art the skyey light, the starry shine.
+ Grows in a rose.
 
 ===Chinese===
-你是点亮群星的那道光，
+我的心终得安息，我的双眼不再
 
- 你是神圣月亮的清辉；
+ 启开眼睑；
 
- 这一切都不过是你的衣裳；
+ 我低卧在没有门的屋宇里；
 
- 你是奇迹与光焰，是繁花，
+ 在我长眠之际，我疲惫的灵魂
 
- 你是黑夜大幽暗里孤独的灯，
+ 在一朵玫瑰中生长。
 
- 你是天界之光，是星辰的闪耀。
+## Endnotes / 尾注
 
 ===Original===
-Starlight is but the glory of thy face,
-
- The shimmer of the silver planets pale
-
- Is but the dim effulgence of thy veil;
-
- And the great passing of the nights and days
-
- Is all but as the perfume of thy praise.
-
- O Holy, Holy, Holy, hail, O hail!
+1. The poem “After-Life” was published in *Overland Monthly, vol. 37, no. 1*, and was not included in the original publication of *The Book of Jade*. —S.E. Editor ↩︎
 
 ===Chinese===
-星光不过是你脸上的荣光，
-
- 银白行星的微颤闪烁
-
- 不过是你面纱幽淡的光华；
-
- 而昼夜伟大的更迭流转，
-
- 也全如颂赞你的馨香。
-
- 啊，圣哉，圣哉，圣哉，万岁，啊万岁！
-
-## Song She Hath Liv’d the Life of a Rose / 歌 她曾活过玫瑰的一生
-
-===Original===
-She hath liv’d the life of a rose,
-
- She that was fair,
-
- Blown on by the summer air,
-
- Grown tall in a golden close.
-
-===Chinese===
-她曾活过玫瑰的一生，
-
- 她曾是那样美，
-
- 被夏日的风吹拂，
-
- 在金色的园圃里长高。
-
-===Original===
-An ending is set to delight;
-
- Now thou art as grass,
-
- As the leaves, as the blossoms that pass,
-
- Made pale at the touch of the night.
-
-===Chinese===
-欢愉终有尽时；
-
- 如今你已如青草，
-
- 如落叶，如匆匆而逝的花朵，
-
- 被黑夜一触便褪成苍白。
-
-### Sonnet of Burial / 埋葬十四行
-
-===Original===
-Now that the earth thy buried corpse doth hold,
-
- Now that thy soul that hath so much desired,
-
- Is gone down to the places of the tired,
-
- Far from the dawning and the star-light cold;
-
-===Chinese===
-如今大地已收殓你入土的尸身，
-
- 如今你那曾渴求过这么多的一切的灵魂，
-
- 已沉落到倦者的居所，
-
- 远离了黎明与清冷的星光；
-
-===Original===
-Thine eyes shall not again the sun behold;
-
- Now shall thy body that all men hath fired
-
- Have ceasing, and thy grave shall be admired,
-
- That doth the fairest thing o’ the earth enfold.
-
-===Chinese===
-你的双眼再不会看见太阳；
-
- 你那令众生为之燃动的身躯
-
- 终得安歇，而你的坟茔将受人赞叹，
-
- 因为它怀抱着尘世上最美的东西。
-
-===Original===
-Now that thine ashes are all buried,
-
- And thou art gone to slumber with the blessed,
-
- Thy buried body shall be no more distressed;
-
-===Chinese===
-如今你的灰烬已尽数入土，
-
- 你已去与蒙福者同眠，
-
- 你入土的身躯再不会受苦；
-
-===Original===
-Being now number’d with the placid dead,
-
- Thine eyes forever more have ceas’d from weeping,
-
- For evermore thy spirit shall have sleeping.
-
-===Chinese===
-如今你已名列安宁的死者之中，
-
- 你的眼睛从此永远止住了哭泣，
-
- 你的灵魂将永远享有长眠。
-
-### Sonnet of the Instruments of Death / 死亡刑具十四行
-
-===Original===
-Adorned daggers, ruby-hilted swords;
-
- Huge mortal serpents in gold volumes roll’d;
-
- All-holy poisons in wrought cups of gold;
-
- Unfailing crucifixes of strong cords;
-
-===Chinese===
-华饰的匕首，红宝石柄的长剑；
-
- 蜷成金色环圈的巨毒蟒；
-
- 盛在雕金杯中的至圣毒药；
-
- 坚绳结成、永不失手的十字架；
-
-===Original===
-Mortal baptismal waters without fords,
-
- Wherein lie death’s communicants untold﻿—
-
- Which of these instruments blessed and old,
-
- Is meetest for life’s purple-robed lords?
-
-===Chinese===
-无滩可渡的致死洗礼之水，
-
- 其中卧着死亡难以计数的领圣餐者——
-
- 这些蒙福而古老的刑具之中，
-
- 哪一样最配生命的紫袍君王？
-
-===Original===
-Ye that commune in death’s ciborium,
-
- Of all the vessels in his sacristy
-
- Which will ye choose to make of you a clod﻿—
-
-===Chinese===
-你们这些在死亡的圣体柜中领餐的人，
-
- 在他圣器室里的所有器皿之中，
-
- 你们会选哪一样把自己化为一块土——
-
-===Original===
-Sharp swords, bright lightnings, orient opium?﻿—
-
- All these, brave souls, are of one sanctity;
-
- All ways are good whereby ye pass to God.
-
-===Chinese===
-利剑、闪电，还是东方的鸦片？——
-
- 这些，勇敢的灵魂们，都具有同一种神圣；
-
- 凡能引你们归于上帝的路，皆是坦途。
-
-## Sonnet When I Contemplate How My State Is Low / 十四行 当我思量我境遇之卑微
-
-===Original===
-When I contemplate how my state is low,
-
- And how my pride that had the earth for throne
-
- In this dark city sitteth all alone,
-
- My heart is fain for death to end its woe;
-
-===Chinese===
-当我思量我境遇之卑微，
-
- 想我曾以大地为宝座的骄傲，
-
- 如今在这昏暗的城里茕茕独坐，
-
- 我的心便渴望死亡来终结它的悲苦；
-
-===Original===
-Then when I think how all the great below
-
- Had only sorrow and grief through all their days,
-
- I, that with these shall some time stand in place,
-
- My fortune like their bitter fortune know.
-
-===Chinese===
-又当我想到尘世间所有的伟人
-
- 一生也只得悲哀与忧伤，
-
- 我这终将与他们并立的人，
-
- 便认了我的命运，如他们苦涩的命运一般。
-
-===Original===
-Among whom also holy Baudelaire,
-
- Though unto him the loftiest lot was given
-
- To hear the blessed muses sing in heaven,
-
-Past his few days in anguish and despair;
-
- Yet did he not bow down his mournful head
-
- Until Peace found him in his glory dead.
-
-===Chinese===
-其中也有神圣的波德莱尔（Baudelaire），
-
- 尽管他蒙受了至高的命运，
-
- 得以聆听蒙福的缪斯在天上歌唱，
-
- 他仍将在剧痛与绝望中度尽短短时日；
-
- 但他从不曾低垂他哀愁的头颅，
-
- 直到安宁发现他死去，死在他的荣光里。
-
-===Original===
-So thou in this low lair,
-
- Although in sorrow and grief thou dost remain,
-
- Though of all things whereof thy soul was fain
-
- Remaineth only pain,
-
-===Chinese===
-所以你，在这低矮的巢穴里，
-
- 尽管仍在忧伤与悲苦中逗留，
-
- 尽管你灵魂曾渴慕的一切，
-
- 只剩下了痛苦，
-
-===Original===
-Yet be not thou, O soul, disconsolate:
-
- Forget not thou thy far-exalted state.
-
-===Chinese===
-但你也不要郁郁寡欢，啊，灵魂：
-
- 别忘了你那高远尊贵的位分。
-
-### The Defilers / 亵渎者
-
-===Original===
-O endless idiocy of humankind!
-
- O blatant dead that howl and scream and roar!
-
- O strange dead things the worms have gambled for!
-
- O dull and senseless, foolish, mad and blind!
-
-===Chinese===
-啊，人类无尽的愚妄！
-
- 啊，喧嚣的死尸，嚎叫、尖喊、咆哮！
-
- 啊，被蛆虫当作赌注赢来赢去的怪异死物！
-
- 啊，迟钝而无情、愚蠢、癫狂而盲目！
-
-===Original===
-How long now shall your scent defile the wind?
-
- How long shall you make vile the earth’s wide floor?
-
- How long, how long, O waiting ages hoar,
-
- Shall the white dawn their gaping faces find?
-
-===Chinese===
-你们的气味还要玷污清风多久？
-
- 你们还要把大地辽阔的地面弄脏多久？
-
- 还要多久，多久，啊，等待中的灰白世纪，
-
- 苍白的黎明才会找到他们洞开的死脸？
-
-===Original===
-O vile and simple, blind of heart and mind,
-
- When shall your last wave roll forevermore
-
- Back from the sick and long-defiled shore?
-
-===Chinese===
-啊，卑污而愚鲁的、心与智皆盲的人们，
-
- 你们的最后一浪几时才能永远
-
- 从这病态而久被玷污的海岸上退去？
-
-===Original===
-When shall the grave the last dead carcass bind?
-
- O shameless humankind! O dead! O dead!
-
- When shall your rottenness be buried?
-
-===Chinese===
-坟墓几时才能捆住最后的一具尸身？
-
- 啊，无耻的人类！啊，死者！啊，死者！
-
- 你们的腐烂几时才能入土？
-
-### The Grave / 坟墓
-
-===Original===
-The loathed worms are crawling over me
-
- All the dead hours; about my buried head
-
- Their soft intolerable mouths are gathered,
-
- And in my dead eyes that have ceas’d to see.
-
- 
-
- I am full of worms and rotten utterly,
-
- Dead, dead, dead, dead, dead, dead, dead, dead, dead, dead.
-
-===Chinese===
-可憎的蛆虫整日整夜
-
- 在我身上爬行；在我埋着的头颅四周，
-
- 聚拢着它们柔软而难以忍受的嘴，
-
- 钻进我那早已不再看的死眼。
-
- 
-
- 我浑身是蛆，彻底烂透，
-
- 死了，死了，死了，死了，死了，死了，死了，死了，死了，死了。
-
-===Original===
-The lifeless earth lies close against mine eyes;
-
- I know that I have rotted long ago;
-
- My limbs are made one with the worms I know
-
- Where all my head and body putrifies.
-
- 
-
- So in the earth my coffin’d ordure lies
-
- Within my loathed shambles strait and low.
-
-===Chinese===
-无生命的泥土紧贴着我的双眼；
-
- 我知道自己早已腐烂；
-
- 我的四肢已与蛆虫融为一体，我知道，
-
- 在那里我的头颅和躯体正在溃烂。
-
- 
-
- 就这样，我的棺中秽物躺在土里，
-
- 躺在我又窄又低的可惜屠窖中。
-
-===Original===
-There is no thing now where my face hath been,
-
- And all my flesh lies soft upon the floor;
-
- Unto my heart the worms have found a door,
-
- And all my body is to the worms akin;
-
- 
-
- They long time since their feasting did begin,
-
- And they shall part not from me evermore.
-
-===Chinese===
-我的脸曾经在的地方如今空无一物，
-
- 我全部的血肉软软地摊在地上；
-
- 蛆虫已经找到了通往我心脏的门，
-
- 我整个身体都已与蛆虫同宗；
-
- 
-
- 它们的盛宴早已开始，
-
- 而且再不会离开我，直到永远。
-
-===Original===
-Here lie I stretch’d out through the rotting years,
-
- And I am surely weary of the grave,
-
- And I have sometimes thought that I might rave,
-
- And my two perish’d eyes almost shed tears.
-
- 
-
- There is no one that sees and none that hears;
-
- I shall not out from my corrupted cave.
-
-===Chinese===
-我就这样伸展着躺过腐烂的岁月，
-
- 我确实已对坟墓厌倦，
-
- 有时我想我几乎要发狂，
-
- 我那双毁坏的眼睛几乎落下泪来。
-
- 
-
- 没有人看见，也没有人听见；
-
- 我再走不出我这腐坏的洞穴。
-
-===Original===
-Here now forever with the lustful worms
-
- I lie within my putrid sunken sty,
-
- And through eternity my soul shall die.
-
- 
-
- O thou toward whom all my dead spirit squirms!
-
- 
-
- Forevermore I love thee through all terms
-
- Until the dead stars rot in the black sky.
-
-===Chinese===
-如今在这里，我永远与淫欲的蛆虫
-
- 同躺在我这腐臭塌陷的猪圈里，
-
- 而我的灵魂将贯穿永恒，一直死去。
-
- 
-
- 啊你，我全部死去的灵魂正向你蠕动屈伸！
-
- 
-
- 我将永远爱你，历尽一切境遇，
-
- 直到死去的星辰在黑色天穹里烂尽。
-
-### The Grotesques / 怪诞录
-
-#### I / 一
-
-===Original===
-I saw a dead corpse lying in a tomb,
-
- Long buried and rotten to the core;
-
- Behold this corpse shall know not evermore
-
- Aught that may be outside its wormy room;
-
-===Chinese===
-我看见一具死尸躺在坟墓里，
-
- 埋葬已久，烂到了芯里；
-
- 看啊，这具尸体永远不会再知晓
-
- 它那蛆虫之室外的任何东西；
-
-===Original===
-It lies uncover’d in the pesty gloom,
-
- Eyeless and earless, on the charnel-floor,
-
- While in its nameless corpse the wormlets hoar
-
- Make in its suppurated brain their room.
-
-===Chinese===
-它无遮无盖地躺在瘟臭的幽暗里，
-
- 无眼无耳，在藏尸堂的地面上，
-
- 而灰白的小蛆在这具无名的尸身里，
-
- 在它溃脓的脑中筑起了居所。
-
-===Original===
-And in that charnel that no lights illume,
-
- It shriek’d of things that lay outside its door;
-
- And while the still worms through its soft heart bore,
-
-It lay and reason’d of the ways of doom,
-
- And in its head thoughts mov’d as in a womb;
-
- And in its heart the worms lie evermore.
-
-===Chinese===
-在那没有一线光照亮的藏尸堂里，
-
- 它尖声叫着门外的事物；
-
- 当安静的蛆虫钻过它柔软的心，
-
-它躺着，推究着劫数的道理，
-
- 它的头颅里，思绪如在子宫中蠕动；
-
- 而它的心里，蛆虫永远卧着。
-
-#### II / 二
-
-===Original===
-I saw a dead corpse in a haughty car,
-
- Whom in a high tomb phantom horses bore,
-
- Aye to and fro upon the scatter’d floor;
-
- His dead eyes star’d as though they look’d afar,
-
-===Chinese===
-我看见一具死尸在高傲的战车里，
-
- 幽灵的马拉着它，在那高耸的墓中，
-
- 在狼藉的地面上往返不停；
-
- 它死去的眼睛瞪着，仿佛望向远方，
-
-===Original===
-His gold wheels myriad perish’d souls did mar,
-
- While through his flesh the ravenous wormlets tore;
-
- He in whose eyes the worm was conqueror,
-
- Held his high head unmoved like a star.
-
-===Chinese===
-它金色的车轮碾损了千万个亡魂，
-
- 而贪婪的小蛆在它的皮肉里撕扯；
-
- 它这被蛆虫征服了双眼的人，
-
- 仍高擎着头颅，岿然如一颗星。
-
-===Original===
-And as with loud sound and reverberant jar,
-
- And as with splash of crusht flesh and dull roar,
-
- The death-car thunder’d past the tomb-walls hoar,
-
-===Chinese===
-随着震耳的轰响与回荡的撞击，
-
- 随着碾烂的皮肉的飞溅与沉闷的咆哮，
-
- 死亡之车雷鸣着驶过灰白的墓墙，
-
-===Original===
-Within those dead dominions the dead tsar
-
- Receiv’d his plaudits where dead bodies are;
-
- And in his heart the worms lie evermore.
-
-===Chinese===
-在那些死寂的疆域里，死去的沙皇
-
- 在尸骸丛生之处接受他的喝彩；
-
- 而他的心里，蛆虫永远卧着。
-
-#### III / 三
-
-===Original===
-I saw a dead corpse making a strange cry,
-
- With dead feet planted on a high tomb’s floor;
-
- The dead stand round, with faces that implore;
-
- His dead hands bless them, stretched forth on high.
-
-===Chinese===
-我看见一具死尸发出奇异的呼喊，
-
- 死去的双足立在高墓的地面上；
-
- 死者们环立四周，满脸哀恳；
-
- 他伸展死手高举着，为他们祝福。
-
-===Original===
-—And art thou God?﻿—and art thou majesty?﻿—
-
- And art thou he whom all the dead adore?﻿—
-
- And art thou he that hath the skies in store?﻿—
-
- Nay, nay, dead dust, dead dust, and vanity.
-
-===Chinese===
-——你是上帝吗？——你是威严的君主吗？——
-
- 你是全体死者所崇拜的那位吗？——
-
- 你是掌管诸天的那位吗？——
-
- 不，不，死灰、死灰，与虚妄。
-
-===Original===
-And wouldst thou rise up to the lighted sky?﻿—
-
- Nay, nay, thy limbs are rotten on the floor;
-
- Thou shalt not out from thy polluted sty;
-
-===Chinese===
-你还想升上那光明的天空吗？——
-
- 不，不，你的四肢已烂在地面；
-
- 你走不出你这污浊的猪圈；
-
-===Original===
-Thou wouldst become divinity once more,
-
- Thou dreamest of splendour that shall never die;
-
- And in thy heart the worms lie evermore.
-
-===Chinese===
-你还想再度成为神明，
-
- 你梦想着永不死灭的辉煌；
-
- 而你的心里，蛆虫永远卧着。
-
-#### IV / 四
-
-===Original===
-I saw a dead corpse lying on the floor
-
- Of a tomb; worms were in its woman’s head,
-
- Its black flesh lay about it shred on shred,
-
- And the dead things slept in its bosom hoar.
-
-===Chinese===
-我看见一具死尸躺在坟墓的
-
- 地面上；蛆虫在那女人的头颅里，
-
- 她黑色的皮肉一片片散在四周，
-
- 死物睡在她灰白的胸怀里。
-
-===Original===
-And evermore inside that loathed door,
-
- It turn’d itself as one upon a bed,
-
- It turn’d itself as one whom sleep hath fled,
-
- As one that the sweet pangs of passion bore.
-
-===Chinese===
-在那扇可憎的门内，永远地，
-
- 它像床上的人一样翻着身，
-
- 它像被睡眠抛弃的人一样辗转，
-
- 像一个承受着情欲甜美刺痛的人。
-
-===Original===
-And from its passionate mouth’s corrupted sore,
-
- And from its lips that are no longer red,
-
- Came forth love’s accents; and it spake, and said.
-
-===Chinese===
-从它炽烈口中溃烂的疮里，
-
- 从它那不再红润的唇里，
-
- 传出爱的语调；它开口说道。
-
-===Original===
-—The Pleiades and night’s noon-hours are o’er,
-
- And I am left alone in wearyhead.
-
- 
-
- And in its heart the worms lie evermore.
-
-===Chinese===
-——昴星与夜的午时都已过去，
-
- 只剩我一人，在倦怠里孤守。
-
- 
-
- 而它的心里，蛆虫永远卧着。
-
-### The House of Youth / 青春之屋
-
-===Original===
-Far in the melancholy hills it stands,
-
- Far off; and through the vista of the years,
-
- Down which my soul its helpless journey steers,
-
- It flames a fire to lighten all the lands,
-
-===Chinese===
-它远远矗立在忧郁的群山之中，
-
- 遥不可及；透过岁月的长廊——
-
- 我的灵魂正沿它无力地驶下旅程——
-
- 它燃成一团火，照亮所有大地，
-
-===Original===
-
- A fire that burns me and a flame that brands
-
- Me, whose dead days pass slow as heavy tears.
-
-===Chinese===
-
- 一团灼烧我的火，一道烙印我
-
- 的烈焰，我死去的岁月如沉重的泪，缓缓流过。
-
-===Original===
-The road my footsteps tread is dim and still,
-
- There darkness abides and silence endlessly,
-
- And the low way mine eyes can scarcely see;
-
- And yet the light and sound from that far hill
-
- Like the sky’s fire my weary pathway fill,
-
- So that it seems a place of life to be.
-
-===Chinese===
-我脚步踏着的路昏暗而寂静，
-
- 那里黑暗常驻，寂静无边，
-
- 低矮的路我的眼睛几乎看不见；
-
- 然而那远山传来的光与声，
-
- 如天火一般充满我疲惫的路途，
-
- 使它看起来像一处生命之地。
-
-===Original===
-The world is but a background for it there,
-
- There where it stands, loud like a beaten lyre,
-
- And flames blood-red like some vast funeral-pyre,
-
- Whereat my heart to fail doth not forbear;
-
-===Chinese===
-世界只是它在那里的背景，
-
- 它伫立之处，喧响如一张被敲击的里拉琴，
-
- 血红地燃烧，如一座巨大的火葬柴堆，
-
- 令我心脏几乎停止跳动；
-
-===Original===
-
- Of all the things that have been made soe’er
-
- Only the House remains, a quenchless fire.
-
-===Chinese===
-
- 古往今来造就的一切之中，
-
- 唯有那座屋宇尚存，一团不灭的火。
-
-===Original===
-Ah God, that this thing were not in the world﻿—
-
- The hateful House that flames with light and song
-
- And weary singing all the ages long;
-
-===Chinese===
-啊，上帝，愿这东西不曾存在于世上——
-
- 那可憎的屋宇，燃着光与歌，
-
- 唱着厌倦的歌，唱尽漫长世代；
-
-===Original===
-
- Ah that ev’n this might in the dust be hurl’d,
-
- And crush’d and slain, even as my heart, where curl’d
-
- The kindly armies of the worm do throng.
-
-===Chinese===
-
- 啊，愿连它也被掷入尘埃，
-
- 被碾碎、被杀死，一如我的心，在那里
-
- 温存的蛆虫大军正蜷拥成群。
-
-===Original===
-Yea, surely I have seen it long ago,
-
- Far sunken in the weary dust of time;
-
- Yea surely even that stair so hard to climb
-
- I climb’d, and strode its hallways to and fro;
-
-===Chinese===
-是啊，我确曾在很久以前见过它，
-
- 它深深沉落在时间疲惫的尘埃里；
-
- 是啊，就连那难以攀爬的阶梯，
-
- 我也爬过，也在它的廊道里来回踱步；
-
-===Original===
-
- The which were bright with many lamps aglow,
-
- And loud with choristers in ceaseless chime.
-
-===Chinese===
-
- 那里许多灯盏齐明，一片璀璨，
-
- 唱诗班的歌声不绝，一片喧响。
-
-### Truth / 真理
-
-===Original===
-It is not that I have not sought thy face
-
- Ceaselessly through the world’s eternal lie,
-
- More than all things and throughout every place,
-
- Which having seen I were content to die.
-
-===Chinese===
-并非我不曾寻求你的脸，
-
- 不曾在这世界永恒的谎言里
-
- 无休止地寻求，胜过一切，遍及每个角落，
-
- 只要见上一面，我便甘愿死去。
-
-===Original===
-But I have sought thee and I have not found;
-
- Wherefore my soul is banish’d from delight,
-
- And sitteth joyless as a madman bound
-
- Seeing vain visions in the loathed night.
-
-===Chinese===
-可我寻求了你，却没有寻见；
-
- 因此我的灵魂被逐出了欢愉，
-
- 如一个被缚的疯子般无喜地坐着，
-
- 在可憎的黑夜里看着徒然的幻象。
-
-===Original===
-I know not even that I do not know,
-
- But all things waver before me to and fro;
-
- As one half head that would be dead I lie.
-
-===Chinese===
-我甚至不知道自己的无知，
-
- 万物只在我面前来回摇曳；
-
- 我像一颗只求死去的半个头颅般躺着。
-
-===Original===
-And thou, Death, if thy face be really fair,
-
- I know not, or but renewal of vanity;
-
- Wherefore mine eyes have seen the last despair.
-
-===Chinese===
-而你，死亡，你的脸是否真的美，
-
- 我不知道，或不过是虚妄的重演；
-
- 因此我的双眼已看过了最后的绝望。
+1. 诗《来世》（After-Life）发表于《陆路月刊》（*Overland Monthly*）第 37 卷第 1 期，未收入《玉书》（*The Book of Jade*）初版。——S.E. 编辑 ↩︎

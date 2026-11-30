@@ -1,379 +1,3 @@
-## XIX / 十九
-
-===Original===
-They stood confronting one another, two men with murder in their hearts.
-
-“It is a lie!” repeated Jim. “Miss Weldon is either here or she has been taken to that hell house of yours in Somerset!”
-
-For the time being Digby Groat was less concerned by Jim’s vehement insult than he was by the presence of the lawyer.
-
-“So you lend yourself to this blackguardly outrage,” he sneered. “I should have thought a man of your experience would have refused to have been made a dupe of by this fellow. Anyway,” he turned to Jim, “Miss Weldon wants no more to do with you. She has told me about that quarrel, and really, Steele, you have behaved very badly.”
-===Chinese===
-两人面对面站着，彼此心里都存着杀机。
-
-「这是谎话！」吉姆（Jim）又说了一遍。「韦尔登小姐（Miss Weldon）要么就在这儿，要么就是被你弄到你萨默塞特郡（Somerset）那座地狱宅子里去了！」
-
-一时之间，迪格比·格罗特（Digby Groat）倒没把吉姆这通劈头盖脸的辱骂太放在心上，更让他上心的，是在场的那位律师。
-
-「原来您也甘愿掺和进这桩下流的暴行。」他冷笑道。「我本以为，凭您这样的阅历，早该拒绝让这家伙把您当傻子耍。不管怎么说，」他转向吉姆，「韦尔登小姐不想再跟你有任何瓜葛了。那场吵架她都告诉我了。说实在的，斯蒂尔（Steele），你的所作所为实在很不像话。」
-
-===Original===
-The man was lying. Jim did not think twice about that. Eunice would never have made a confidant of him.
-
-“What is your interest in Miss Weldon?” asked Digby, addressing the lawyer.
-
-“Outside of a human interest, none,” said old Salter, and Jim was staggered.
-
-“But﻿—” he began.
-===Chinese===
-这人在撒谎。吉姆对这一点想都不必多想。尤妮斯（Eunice）绝不会把他引为知心人。
-
-「您对韦尔登小姐有什么利害关系？」迪格比冲着律师问道。
-
-「除了一般人的道义关切之外，毫无关系。」老索尔特（Salter）说。吉姆听得一愣。
-
-「可是——」他刚开口。
-
-===Original===
-“I think we had better go, Steele,” Salter interrupted him with a warning glance.
-
-They were some distance from the house before Jim spoke.
-
-“But why didn’t you tell him, Mr. Salter, that Eunice was the heiress of the Danton fortune?”
-
-Salter looked at him with an odd queer expression in his bright blue eyes.
-===Chinese===
-「我看我们还是走吧，斯蒂尔。」索尔特递过一个警告的眼色，打断了他。
-
-两人走出好一段路，离宅子已经远了，吉姆才开口。
-
-「可是您为什么不告诉他呢，索尔特先生？尤妮斯是丹顿（Danton）家财产的继承人啊。」
-
-索尔特望着他，明亮的蓝眼睛里透出一丝古怪的神情。
-
-===Original===
-“Suppose all you fear has happened,” he said gently. “Suppose this man is the villain that we both believe he is, and the girl is in his power. What would be the consequence of my telling him that Eunice Weldon was in a position to strip him of every penny he possesses, to turn him out of his house and reduce him to penury?”
-
-Jim bit his lip.
-
-“I’m sorry, sir,” he said humbly. “I’m an impetuous fool.”
-
-“So long as Digby Groat does not know that Eunice threatens his position she is comparatively safe. At any rate, her life is safe. Once we let him learn all that we know, she is doomed.”
-===Chinese===
-「假如你担心的事全都发生了呢，」他温和地说。「假如这人真像我们俩都认定的那样是个恶棍，而姑娘又落在他掌心里。这时我去告诉他，尤妮斯·韦尔登（Eunice Weldon）有能力剥光他的每一个铜板，把他赶出宅门，贬入赤贫——那会是什么后果？」
-
-吉姆咬了咬嘴唇。
-
-「对不起，先生。」他低声下气地说。「我是个沉不住气的傻瓜。」
-
-「只要迪格比·格罗特不知道尤妮斯威胁到他的地位，她就相对安全。至少，性命无虞。一旦让他知道了我们掌握的一切，她就死定了。」
-
-===Original===
-Jim nodded.
-
-“Do you think, then, that she is in real danger?” he asked.
-
-“I am certain that Mr. Digby Groat would not hesitate at murder to serve his ends,” said the lawyer gruffly.
-
-They did not speak again until they were in the office in Marlborough Street, and then Jim threw himself down in a chair with a groan and covered his face with his hands.
-===Chinese===
-吉姆点了点头。
-
-「那么，您认为她真的身处险境？」他问。
-
-「我敢肯定，为了达到目的，迪格比·格罗特先生连杀人都不会有半分迟疑。」律师粗声粗气地说。
-
-直到两人回到马尔伯勒街（Marlborough Street）的事务所，才又重新说起话来。吉姆一声呻吟，颓然跌进椅子里，双手捂住了脸。
-
-===Original===
-“It seems as if we are powerless,” he said bitterly, and then, looking up, “Surely, Mr. Salter, the law is greater than Digby Groat. Are there no processes we can set in motion to pull him down?”
-
-It was very seldom old Septimus Salter smoked in his office, but this was an occasion for an extraordinary happening. He took from a cabinet an old meerschaum pipe and polishing it on the sleeve of his broadcloth coat, slowly filled it, packing down the straggling strands of tobacco which overflowed the pipe, with exasperating calmness.
-
-“The law, my boy, is greater than Digby Groat, and greater than you or I. Sometimes ignorant people laugh at it, sometimes they sneer at it, generally they curse it. But there it is, the old dilatory machinery, grinding slow and grinding exceedingly small. It is not confined to the issue of search warrants, of arrest and judgments. It has a thousand weapons to strike at the cheat and the villain, and, by God, every one of those weapons shall be employed against Digby Groat!”
-
-Jim sprang to his feet and gripped the old man’s hand.
-===Chinese===
-「看来我们是使不上力气了。」他愤愤地说，随后又抬起头来，「索尔特先生，法律总归比迪格比·格罗特大吧？就没有什么程序可以启动，把他扳倒吗？」
-
-老塞普蒂默斯·索尔特（Septimus Salter）平日极少在办公室里抽烟，可今天这个日子，正宜破一回例。他从柜子里取出一柄旧海泡石烟斗，在宽幅呢外套的袖子上擦了擦，随即不紧不慢地装起烟丝来，把溢出斗口的那几绺散乱烟丝一点一点按下去——那份从容，简直要把人急死。
-
-「法律，我的孩子，比迪格比·格罗特大，也比你我大。无知的人们有时讥笑它，有时冷嘲它，多半还要咒骂它。可它就立在那儿——一部老旧迟缓的机器，磨得慢，磨得却极细。它绝不止于签发搜查令、执行逮捕、作出判决这几样。它手里有一千种武器，专打骗子和恶棍，而且，上帝作证，这一千件武器，每一件都要用到迪格比·格罗特身上！」
-
-吉姆一跃而起，紧紧握住老人的手。
-
-===Original===
-“And if the law cannot touch him,” he said, “I will make a law of these two hands and strangle the life out of him.”
-
-Mr. Salter looked at him admiringly, but a little amused.
-
-“In which case, my dear Steele,” he said dryly, “the law will take you in her two hands and strangle the life out of you, and it doesn’t seem worth while, when a few little pieces of paper will probably bring about as effective a result as your wilful murder of this damnable scoundrel.”
-
-Immediately Jim began his inquiries. To his surprise he learnt that the party had actually been driven to Victoria Station. It consisted of Eunice and old Mrs. Groat. Moreover, two tickets for Paris had been taken by Digby and two seats reserved in the Pullman. It was through these Pullman reservations that the names of Eunice and the old woman were easy to trace, as Digby Groat intended they should be.
-===Chinese===
-「要是法律动不了他，」他说，「我就用这双手自成一条法律，掐死他。」
-
-索尔特先生望着他，既钦佩，又觉得有几分好笑。
-
-「果真那样的话，我亲爱的斯蒂尔，」他干巴巴地说，「法律就会用它那双手掐死你。区区几张小纸片，多半就能收到跟你蓄意弄死这个万恶恶棍同样有效的结果——那又何苦呢。」
-
-吉姆立刻着手查访。令他吃惊的是，他打听到那一行人果真被车载去了维多利亚车站（Victoria Station），成员是尤妮斯和格罗特老太太两人。此外，迪格比买了两张去巴黎的车票，还在普尔曼（Pullman）车厢订了两个座位。正是凭这些普尔曼车厢的订座记录，尤妮斯和老太太的名字才一查便着——而这正是迪格比·格罗特存心要人查到的。
-
-===Original===
-Whether they had left by the train, he could not discover.
-
-He returned to the lawyer and reported progress.
-
-“The fact that Jane Groat has gone does not prove that our client has also gone,” said the lawyer sensibly.
-
-“Our client?” said Jim, puzzled.
-===Chinese===
-至于她们是否真搭那班火车走了，他无从查证。
-
-他回到律师那里，汇报了进展。
-
-「简·格罗特（Jane Groat）走了，并不能证明我们的委托人也走了。」律师头头是道地说。
-
-「我们的委托人？」吉姆一头雾水。
-
-===Original===
-“Our client,” repeated Septimus Salter with a smile. “Do not forget that Miss Danton is our client, and until she authorizes me to hand her interests elsewhere﻿—”
-
-“Mr. Salter,” interrupted Jim, “when was the Danton estate handed over to Bennetts?”
-
-“This morning,” was the staggering reply, though Mr. Salter did not seem particularly depressed.
-
-“Good heavens,” gasped Jim, “then the estate is in Digby Groat’s hands?”
-===Chinese===
-「我们的委托人。」塞普蒂默斯·索尔特含笑又说了一遍。「别忘了，丹顿小姐才是我们的委托人。在她授权我把她的权益移往别处之前——」
-
-「索尔特先生，」吉姆插嘴道，「丹顿家的产业是什么时候移交给贝内特（Bennett）律师事务所的？」
-
-「今天早上。」这个回答石破天惊，索尔特先生本人却似乎并不怎么沮丧。
-
-「天哪，」吉姆倒抽一口气，「那么产业已经落在迪格比·格罗特手里了？」
-
-===Original===
-The lawyer nodded.
-
-“For a while,” he said, “but don’t let that worry you at all. You get along with your search. Have you heard from Lady Mary?”
-
-“Who, sir?” said Jim, again staggered.
-
-“Lady Mary Danton,” said the lawyer, enjoying his surprise. “Your mysterious woman in black. Obviously it was Lady Mary. I never had any doubt of it, but when I learnt about the Blue Hand, I was certain. You see, my boy,” he said with a twinkle in his eyes, “I have been making a few inquiries in a direction which you have neglected.”
-===Chinese===
-律师点了点头。
-
-「暂时而已。」他说，「不过你一点也不用为此操心。你只管接着查你的。玛丽小姐（Lady Mary）那边，你有她的消息吗？」
-
-「谁，先生？」吉姆又是一愣。
-
-「玛丽·丹顿小姐（Lady Mary Danton）。」律师说，眼见他吃惊，心里颇为受用。「就是你那位神秘的黑衣女人。显然那就是玛丽小姐。我从来没有怀疑过，而等我听说了蓝手的事，就更确凿无疑了。你要知道，我的孩子，」他眼里闪着一丝狡黠，「我在一个被你忽略了的方向上，做了几番小小的查访。」
-
-===Original===
-“What does the Blue Hand mean?” asked Jim.
-
-“Lady Mary will tell you one of these days, and until she does, I do not feel at liberty to take you into my confidence. Have you ever been to a dyer’s, Steele?”
-
-“A dyer’s, sir; yes, I’ve been to a dye-works, if that is what you mean.”
-
-“Have you ever seen the hands of the women who use indigo?”
-===Chinese===
-「蓝手到底是什么意思？」吉姆问。
-
-「玛丽小姐早晚有一天会告诉你的。在她开口之前，我不便向你交底。你去过染坊吗，斯蒂尔？」
-
-「染坊，先生？去过。我去过染料厂，如果您指的是这个的话。」
-
-「你见过那些摆弄靛蓝的女工的手吗？」
-
-===Original===
-“Do you suggest that when she disappeared she went to a dye-works?” said Jim incredulously.
-
-“She will tell you,” replied the lawyer, and with that he had to be content.
-
-The work was now too serious and the strings were too widely distributed to carry on alone. Salter enlisted the services of two ex-officers of the Metropolitan Police who had established a detective agency, and at a conference that afternoon the whole of the story, as far as it was known, was revealed to Jim’s new helpers, ex-Inspector Holder and ex-Sergeant Field.
-
-That afternoon Digby Groat, looking impatiently out of the window, saw a bearded man strolling casually along the garden side of the square, a pipe in his mouth, apparently absorbed in the contemplation of nature and the architectural beauty of Grosvenor Square. He did not pay as much attention to the lounger as he might have done, had not his scrutiny been interrupted by the arrival of Mr. Bennett, an angular, sandy-haired Scotsman, who was not particularly enamoured of his new employer.
-===Chinese===
-「您是想说，她失踪那阵子进了染料厂？」吉姆难以置信地说。
-
-「她会告诉你的。」律师答道。吉姆也只好满足于这一句。
-
-如今这桩事非同小可，各条线头又撒得太开，单枪匹马撑不住了。索尔特延请两位自办侦探社的伦敦警察厅（Metropolitan Police）退役警官效力。当天下午的碰头会上，目前所知的全部案情，都摊给了吉姆的两位新帮手：前探长霍尔德（Holder）与前巡佐菲尔德（Field）。
-
-同一天下午，迪格比·格罗特正不耐烦地朝窗外张望，看见一个蓄须的男人叼着烟斗，沿着广场靠花园的一侧信步溜达，一副沉醉于自然风物与格罗夫纳广场（Grosvenor Square）建筑之美的样子。若不是贝内特先生的到来打断了他的注视，这个闲逛的人本可以得到他更多几分留意。贝内特先生是个瘦削刻板、沙色头发的苏格兰人，对这位新东家谈不上有多少热忱。
-
-===Original===
-“Well, Mr. Bennett, has old Salter handed over all the documents?”
-
-“Yes, sir,” said Bennett, “every one.”
-
-“You are sure he has not been up to any trickery?”
-
-Mr. Bennett regarded him coldly.
-===Chinese===
-「怎么样，贝内特先生，老索尔特把文件全都交出来了吗？」
-
-「是的，先生，」贝内特说，「一份不落。」
-
-「你敢担保他没耍什么花招？」
-
-贝内特先生冷冷地看着他。
-
-===Original===
-“Mr. Septimus Salter, sir,” he said quietly, “is an eminent lawyer, whose name is respected wherever it is mentioned. Great lawyers do not indulge in trickery.”
-
-“Well, you needn’t get offended. Good Lord, you don’t suppose he feels friendly towards you, do you?”
-
-“What he feels to me, sir,” said Mr. Bennett, his strong northern accent betraying his annoyance, “is a matter of complete indifference. It is what I think of him that we are discussing. The leases of the Lakeside Property have been prepared for transfer. You are not losing much time, Mr. Groat.”
-
-“No,” said Digby, after a moment’s thought. “The fact is, the people in the syndicate which is purchasing this property are very anxious to take possession. What is the earliest you can transfer?”
-===Chinese===
-「先生，塞普蒂默斯·索尔特先生是位声名卓著的律师，他的名字无论在哪里被提起，都受人敬重。大律师是不屑耍花招的。」
-
-「得，犯不上动气。老天爷，你总不至于以为他对你怀有好感吧？」
-
-「他对我是什么态度，先生，」贝内特先生说，浓重的北方口音泄露了他的恼火，「我全无所谓。我们眼下谈论的，是我对他的看法。湖畔地产（Lakeside Property）的租约已经备妥，随时可以移交。您的手脚倒是一点也不慢哪，格罗特先生。」
-
-「可不是。」迪格比沉吟片刻，说道。「实情是，买下这片地产的那家辛迪加里的人，急着想接管产业。最早什么时候能办移交？」
-
-===Original===
-“Tomorrow,” was the reply. “I suppose”﻿—he hesitated﻿—“I suppose there is no question of the original heiress of the will﻿—Dorothy Danton, I think her name is﻿—turning up unexpectedly at the last moment?”
-
-Digby smiled.
-
-“Dorothy Danton, as you call her, has been food for the fishes these twenty years,” he said. “Don’t you worry your head about her.”
-
-“Very good,” said Bennett, producing a number of papers from a black leather portfolio. “Your signature will be required on four of these, and the signature of your mother on the fifth.”
-===Chinese===
-「明天。」对方答道。「我想」——他迟疑了一下——「我想，遗嘱上原本的那位继承人——多萝西·丹顿（Dorothy Danton），我记得是这个名字——总不至于在最后一刻突然冒出来吧？」
-
-迪格比微微一笑。
-
-「你说的那个多萝西·丹顿，二十年前就喂了鱼了。」他说。「这个你就别操心了吧。」
-
-「很好。」贝内特说着，从一只黑皮公文包里取出几份文书。「其中四份需要您签字，第五份要令堂签字。」
-
-===Original===
-Digby frowned.
-
-“My mother? I thought it was unnecessary that she should sign anything. I have her Power of Attorney.”
-
-“Unfortunately the Power of Attorney is not sufficiently comprehensive to allow you to sign away certain royalty rights which descended to her through her father. They are not very valuable,” said the lawyer, “but they give her lien upon Kennett Hall, and in these circumstances, I think you had better not depend upon the Power of Attorney in case there is any dispute. Mr. Salter is a very shrewd man, and when the particulars of this transaction are brought to his notice, I think it is very likely that, feeling his responsibility as Mr. Danton’s late lawyer, he will enter a caveat.”
-
-“What is a caveat?”
-===Chinese===
-迪格比皱起了眉头。
-
-「我母亲？我还以为她什么都不用签呢。我手里有她的授权委托书（Power of Attorney）。」
-
-「可惜那份授权委托书的权限不够宽，有些从她父亲名下传给她的权益收益，您无权代她签字出让。这些收益值不了几个钱，」律师说，「但它们使她对肯尼特庄园（Kennett Hall）享有留置权。眼下这种情形，我看您最好不要仰仗那份授权委托书，免得日后生出争议。索尔特先生是个极其精明的人，等这笔交易的细节摆到他眼前，我想他十有八九会念着自己身为丹顿先生生前律师的那份责任，提出一份异议通知（caveat）。」
-
-「什么是异议通知？」
-
-===Original===
-“Literally,” said Mr. Bennett, “a caveat emptor means ‘let the purchaser beware,’ and if a caveat is entered, your syndicate would not dare take the risk of paying you for the property, even though the caveat had no effect upon the estate which were transferred by virtue of your Power of Attorney.”
-
-Digby tugged at his little moustache and stared out of the window for a long time.
-
-“All right, I’ll get her signature.”
-
-“She is in Paris, I understand.”
-===Chinese===
-「从字面上讲，」贝内特先生说，「caveat emptor 的意思是『让买主当心』。一旦提出了异议通知，您的辛迪加就不敢冒险把地款付给您，哪怕这份异议对于凭您那份授权委托书移转的产业并无效力。」
-
-迪格比捻着唇上那撇小胡子，久久地望着窗外。
-
-「好吧，我去弄她的签名。」
-
-「据我所知，她在巴黎。」
-
-===Original===
-Digby shot a quick glance at him.
-
-“How do you know?” he asked.
-
-“I had to call at Mr. Salter’s office today,” he said, “to verify and agree to the list of securities which he handed me, and he mentioned the matter in passing.”
-
-Digby growled something under his breath.
-===Chinese===
-迪格比倏地瞥了他一眼。
-
-「你怎么知道的？」他问。
-
-「我今天不得不去了一趟索尔特先生的事务所，」他说，「核验并认可他交给我的那份证券清单，他顺口提起了这件事。」
-
-迪格比压着嗓子咕哝了一句什么。
-
-===Original===
-“Is it necessary that you should see Salter at all?” he asked with asperity.
-
-“It is necessary that I should conduct my own business in my own way,” said Mr. Bennett with that acid smile of his.
-
-Digby shot an angry glance at him and resolved that as soon as the business was completed, he would have little use for this uncompromising Scotsman. He hated the law and he hated lawyers, and he had been under the impression that Messrs. Bennett would be so overwhelmed with joy at the prospect of administering his estate, that they would agree to any suggestion he made. He had yet to learn that the complacent lawyer is a figure of fiction, and if he is found at all, it is in the character of the seedy broken-down old solicitor who hangs about Police Courts and who interviews his clients in the bar parlour of the nearest public-house.
-
-“Very good,” he said, “give me the paper. I will get her to sign it.”
-===Chinese===
-「你到底有没有必要见索尔特？」他语气尖刻地问。
-
-「我有必要照我自己的路子，办我自己的事。」贝内特先生说，脸上挂着他那副尖酸的微笑。
-
-迪格比恼怒地瞪了他一眼，暗自拿定主意：等这桩买卖一了结，这个不肯通融的苏格兰人对他就再没什么用处了。他厌恶法律，也厌恶律师，而且他原以为，贝内特律师事务所一想到有望接管他的产业，定会喜不自胜，对他的任何提议无不照准。他还有待明白：那种百依百顺的律师纯属小说里虚构的人物；真要有的话，也只会是那种衣衫寒酸、潦倒不堪、专在违警法庭门口打转、就在最近一家酒馆雅座里会见委托人的老讼棍。
-
-「很好，」他说，「文件给我。我去让她签字。」
-
-===Original===
-“Will you go to Paris?”
-
-“Yes,” said Digby. “I’ll send it across by﻿—er﻿—aeroplane.”
-
-The lawyer gathered up the papers and thrust them back into the wallet.
-
-“Then I will see you at twelve o’clock tomorrow at the office of the Northern Land Syndicate.”
-===Chinese===
-「您要亲自去巴黎？」
-
-「是啊。」迪格比说。「我会用——呃——飞机把它送过去。」
-
-律师把文书归拢，塞回皮夹。
-
-「那就明天十二点，北方土地辛迪加（Northern Land Syndicate）的办公室见。」
-
-===Original===
-Digby nodded.
-
-“Oh, by the way, Bennett”﻿—he called the lawyer back﻿—“I wish you to put this house in the market. I shall be spending a great deal of my time abroad and I have no use for this costly property. I want a quick sale, by the way.”
-
-“A quick sale is a bad sale for the seller,” quoth the lawyer, “but I’ll do what I can for you, Mr. Groat. Do you want to dispose of the furniture?”
-
-Digby nodded.
-===Chinese===
-迪格比点了点头。
-
-「哦，对了，贝内特。」——他把律师叫了回来——「我要你把这座宅子挂牌出售。我往后大部分时间都待在国外，用不着这份昂贵的产业。对了，我要尽快脱手。」
-
-「快卖就是贱卖，吃亏的是卖家。」律师曰，「不过我会尽力替您办的，格罗特先生。家具也要一并处理掉吗？」
-
-迪格比点头示意。
-
-===Original===
-“And you have another house in the country?”
-
-“That is not for sale,” said Digby shortly.
-
-When the lawyer had gone he went up to his room and changed, taking his time over his toilet.
-
-“Now,” he said as he drew on his gloves with a quiet smile, “I have to induce Eunice to be a good girl!”
-===Chinese===
-「您在乡下另有一座宅子？」
-
-「那座不卖。」迪格比没好气地说。
-
-律师走后，他上楼回房更衣，慢条斯理地梳洗打扮了一阵。
-
-「好了，」他一边戴上手套，一边唇边挂着一丝平静的微笑，说道，「我得去劝尤妮斯做个乖女孩了！」
-
 ## I / 一
 
 ===Original===
@@ -1563,110 +1187,6 @@ He turned his face as the door opened, and in the light from the hall he was rev
 
 门一开，那人回过脸来。门厅的灯光照出了他的面目——竟是吉姆·斯蒂尔！
 
-## IX / 九
-
-===Original===
-"I shall not be in the office today, sir. I have several appointments which may keep me occupied," said Jim Steele, and Mr. Salter sniffed.
-
-"Business, Steele?" he asked politely.
-
-"Not all of them, sir," said Jim. He had a shrewd idea that Mr. Salter guessed what that business was.
-
-"Very good," said Salter, putting on his glasses and addressing himself to the work on his desk.
-
-===Chinese===
-「先生，我今天不到事务所来了。有几处约见，怕要占去大半天工夫。」吉姆·斯蒂尔（Jim Steele）说，索尔特先生（Mr. Salter）鼻子里轻轻哼了一声。
-
-「是公事吗，斯蒂尔？」他客气地问。
-
-「不算全是公事，先生。」吉姆说。他心里明镜似的：那是什么事，索尔特先生多半已经猜着了。
-
-「很好。」索尔特说罢戴上眼镜，自顾自办起桌上的公事。
-
-===Original===
-"There is one thing I wanted to ask, and that is partly why I came, because I could have explained my absence by telephone."
-
-Mr. Salter put down his pen patiently.
-
-"I cannot understand why this fellow Groat has so many Spanish friends," said Jim. "For example, there is a girl he sees a great deal, the Comtessa Manzana; you have heard of her, sir?"
-
-"I see her name in the papers occasionally," said Mr. Salter.
-
-"And there are several Spaniards he knows. One in particular named Villa. Groat speaks Spanish fluently, too."
-
-===Chinese===
-「还有件事想请教您，这也是我特意跑一趟的缘故——不然光为请假，打个电话也就交代了。」
-
-索尔特先生耐着性子搁下了笔。
-
-「我一直想不明白，格罗特这家伙怎么会有这么多西班牙朋友。」吉姆说，「比方说，有位姑娘他见得极勤——曼扎纳伯爵夫人（Comtessa Manzana）。您听说过她吗，先生？」
-
-「她的名字，报上偶尔见过。」索尔特先生说。
-
-「他还结识了好几个西班牙人，其中有个叫比利亚（Villa）的过从尤密。格罗特的西班牙语也说得十分流利。」
-
-===Original===
-"That is curious," said Mr. Salter, leaning back in his chair. "His grandfather had a very large number of Spanish friends. I think that somewhere in the background there may have been some Spanish family connection. Old man Danton, that is, Jonathan Danton's father, made most of his money in Spain and in Central America, and was always entertaining a houseful of grandees. They were a strange family, the Dantons. They lived in little watertight compartments, and I believe on the day of his death Jonathan Danton hadn't spoken more than a dozen words to his sister for twenty years. They weren't bad friends, if you understand. It was just the way of the Dantons. There are other families whom I know who do exactly the same thing. A reticent family, with a keen sense of honour."
-
-"Didn't Grandfather Danton leave Mrs. Groat any money? She was one of his two children, wasn't she?"
-
-Septimus Salter nodded.
-
-"He never left her a penny," he said. "She practically lived on the charity of her brother. I never understood why, but the old man took a sudden dislike to her. Jonathan was as much in the dark as I am. He used to discuss it with me and wondered what his sister had done to incur the old man's enmity. His father never told him—would never even discuss the sister with him. It was partly due to the old man's niggardly treatment of Mrs. Groat that Jonathan Danton made his will as he did.
-
-"Probably her marriage with Groat was one of the causes of the old man's anger. Groat was nothing, a shipping clerk in Danton's Liverpool office. A man ill at ease in good society, without an *h* to his name, and desperately scared of his wife. The only person who was ever nice to him was poor Lady Mary. His wife hated him for some reason or other. Curiously enough when he died, too, he left all his money to a distant cousin—and he left about £5,000. Where he got it from heaven knows. And now be off, Steele. The moment you come into this office," said Mr. Salter in despair, "you start me on a string of reminiscences that are deplorably out of keeping with a lawyer's office."
-
-===Chinese===
-「这倒蹊跷。」索尔特先生说，身子往椅背上一靠。「他的外祖父当年就有一大帮西班牙朋友。我想这背后，八成沾着点什么西班牙的亲缘。丹顿老太爷——就是乔纳森·丹顿（Jonathan Danton）的父亲——家财大半是在西班牙和中美洲挣下的，家里总是高朋满座，住着一屋子西班牙显贵。丹顿这一家人，古怪。一家人各居一格、密不透风，互不相通；我记得乔纳森·丹顿咽气那天，他跟妹妹二十年里说过的话拢共不超过十来句。你别误会，他们兄妹并不是不睦——丹顿家的做派向来如此。我认识别的人家，行事一模一样。一户沉默寡言的人家，把名节却看得极重。」
-
-「丹顿老太爷竟没给格罗特老太太留下一个子儿？她不是他两个孩子中的一个吗？」
-
-塞普蒂默斯·索尔特点了点头。
-
-「他一个便士也没留给她。」他说。「她的日子，实际上全靠哥哥发善心接济。缘故我始终没有弄明白，反正老太爷忽然就嫌弃起她来。乔纳森跟我一样蒙在鼓里。他生前常同我议论这件事，纳闷妹妹到底做下了什么，惹得老人家这般记恨。他父亲至死没有对他说破——甚至连妹妹这个人都不肯同他多提。乔纳森·丹顿立下那样一份遗嘱，一部分缘故，正是老太爷待格罗特老太太过于悭吝。
-
-「她嫁给老格罗特，多半也是老太爷动怒的原因之一。老格罗特算个什么人物？丹顿家利物浦办事处里的一个船务小文书罢了。在上流社会里浑身不自在，开口连个 h 音都发不利索，偏又怕老婆怕得要死。待他好过的，从头到尾只有可怜的玛丽小姐（Lady Mary）一个。他老婆不知为了什么缘故，打心眼里厌恶他。说来也怪，到他自己死时，也把全部钱财留给了一个远房堂亲——数目约莫 5,000 英镑。这钱他从哪儿弄来的，天晓得。好了，快走吧，斯蒂尔。你一踏进这间办公室，」索尔特先生一脸绝望地说，「就勾得我滔滔不绝讲起一串陈年旧话，同律师楼的气氛实在不相称得可怜。」
-
-===Original===
-Jim's first call that morning was at the Home Office. He was anxious to clear up the mystery of Madge Benson. Neither Scotland Yard nor the Prisons Commissioners were willing to supply an unofficial investigator with the information he had sought, and in desperation he had applied to the Secretary of State's Department. Fortunately he had a "friend at court" in that building, a middle-aged barrister he had met in France, and his inquiry, backed by proof that he was not merely satisfying his personal curiosity, had brought him a note asking him to call.
-
-Mr. Fenningleigh received him in his room with a warmth which showed that he had not forgotten the fact that on one occasion Jim had saved him from what might have been a serious injury, if not death, for Jim had dragged him to cover one night when the British headquarters were receiving the unwelcome attentions of ten German bombers.
-
-"Sit down, Steele. I can't tell you much," said the official, picking up a slip of paper from his blotting-pad, "and I'm not sure that I ought to tell you anything! But this is the information which 'prisons' have supplied."
-
-Jim took the slip from the barrister's hand and read the three lines.
-
-===Chinese===
-那天上午，吉姆头一处拜访的是内政部（Home Office）。他急于解开玛奇·本森（Madge Benson）这个谜。苏格兰场也好，监狱委员会（Prisons Commissioners）也罢，都不肯把消息提供给一个非官方的调查员；他没了法子，索性直接向内政大臣的部门递了申请。所幸那栋楼里他有位「朝中故人」——一个他在法国结识的中年律师——他递上的申请又附了凭据，证明此行并非只为满足个人好奇，于是便得了张便条，请他过去一叙。
-
-芬宁利先生（Mr. Fenningleigh）在自己房里热络地接待了他。这份热络表明，当年吉姆救他脱险的那桩事他并没有忘怀——那一夜，英军司令部正被十架德国轰炸机「重点关照」，是吉姆把他拖进掩体的，不然他纵然不死，也得落个重伤。
-
-「坐吧，斯蒂尔。我能告诉你的不多，」这位官员说着，从吸墨纸台上拈起一张纸条，「而且该不该告诉你，连我自己都拿不准！不过，『监狱』方面提供的材料，就是这份。」
-
-吉姆从律师手里接过纸条，读了那三行字。
-
-===Original===
-> "Madge Benson, age 26. Domestic Servant. One month with H.L. for theft. Sentenced at Marylebone Police Court. June 5th, 1898. Committed to Holloway. Released July 2nd, 1898."
-
-"Theft?" said Jim thoughtfully. "I suppose there is no way of learning the nature of the theft?"
-
-Mr. Fenningleigh shook his head.
-
-"I should advise you to interview the gaoler at Marylebone. These fellows have extraordinary memories for faces, and besides, there is certain to be a record of the conviction at the court. You had better ask Salter to apply; they will give permission to a lawyer."
-
-But this was the very thing Jim did not want to do.
-
-===Chinese===
-> 「玛奇·本森，26 岁，家庭女佣。因盗窃罪判处一个月苦役监禁。1898 年 6 月 5 日于马里波恩治安法庭（Marylebone Police Court）宣判，解送霍洛韦监狱（Holloway）。1898 年 7 月 2 日获释。」
-
-「盗窃？」吉姆若有所思。「偷的到底是什么东西，这内情恐怕没法查明了罢？」
-
-芬宁利先生摇了摇头。
-
-「我劝你去见一见马里波恩的狱卒。这号人记面孔的本事出奇地好；再者，法庭那边必定存着定罪的案卷。你不如请索尔特出面申请——对律师，人家是肯给许可的。」
-
-可吉姆最不愿做的，恰恰就是这一着。
-
 ## V / 五
 
 ===Original===
@@ -2538,6 +2058,110 @@ It was another blank wall.
 吉姆觉得这消息十分要紧，索性打电话到索尔特先生府上请教。可索尔特先生对布雷德街大楼一无所知，只晓得那是丹顿个人投机置下的一处产业。当初那家公司清盘时，这份产业落到丹顿手里；他脱手时，也未曾同索尔特与索尔特（Salter & Salter）律师事务所商量过。
 
 又是一堵死墙。
+
+## IX / 九
+
+===Original===
+"I shall not be in the office today, sir. I have several appointments which may keep me occupied," said Jim Steele, and Mr. Salter sniffed.
+
+"Business, Steele?" he asked politely.
+
+"Not all of them, sir," said Jim. He had a shrewd idea that Mr. Salter guessed what that business was.
+
+"Very good," said Salter, putting on his glasses and addressing himself to the work on his desk.
+
+===Chinese===
+「先生，我今天不到事务所来了。有几处约见，怕要占去大半天工夫。」吉姆·斯蒂尔（Jim Steele）说，索尔特先生（Mr. Salter）鼻子里轻轻哼了一声。
+
+「是公事吗，斯蒂尔？」他客气地问。
+
+「不算全是公事，先生。」吉姆说。他心里明镜似的：那是什么事，索尔特先生多半已经猜着了。
+
+「很好。」索尔特说罢戴上眼镜，自顾自办起桌上的公事。
+
+===Original===
+"There is one thing I wanted to ask, and that is partly why I came, because I could have explained my absence by telephone."
+
+Mr. Salter put down his pen patiently.
+
+"I cannot understand why this fellow Groat has so many Spanish friends," said Jim. "For example, there is a girl he sees a great deal, the Comtessa Manzana; you have heard of her, sir?"
+
+"I see her name in the papers occasionally," said Mr. Salter.
+
+"And there are several Spaniards he knows. One in particular named Villa. Groat speaks Spanish fluently, too."
+
+===Chinese===
+「还有件事想请教您，这也是我特意跑一趟的缘故——不然光为请假，打个电话也就交代了。」
+
+索尔特先生耐着性子搁下了笔。
+
+「我一直想不明白，格罗特这家伙怎么会有这么多西班牙朋友。」吉姆说，「比方说，有位姑娘他见得极勤——曼扎纳伯爵夫人（Comtessa Manzana）。您听说过她吗，先生？」
+
+「她的名字，报上偶尔见过。」索尔特先生说。
+
+「他还结识了好几个西班牙人，其中有个叫比利亚（Villa）的过从尤密。格罗特的西班牙语也说得十分流利。」
+
+===Original===
+"That is curious," said Mr. Salter, leaning back in his chair. "His grandfather had a very large number of Spanish friends. I think that somewhere in the background there may have been some Spanish family connection. Old man Danton, that is, Jonathan Danton's father, made most of his money in Spain and in Central America, and was always entertaining a houseful of grandees. They were a strange family, the Dantons. They lived in little watertight compartments, and I believe on the day of his death Jonathan Danton hadn't spoken more than a dozen words to his sister for twenty years. They weren't bad friends, if you understand. It was just the way of the Dantons. There are other families whom I know who do exactly the same thing. A reticent family, with a keen sense of honour."
+
+"Didn't Grandfather Danton leave Mrs. Groat any money? She was one of his two children, wasn't she?"
+
+Septimus Salter nodded.
+
+"He never left her a penny," he said. "She practically lived on the charity of her brother. I never understood why, but the old man took a sudden dislike to her. Jonathan was as much in the dark as I am. He used to discuss it with me and wondered what his sister had done to incur the old man's enmity. His father never told him—would never even discuss the sister with him. It was partly due to the old man's niggardly treatment of Mrs. Groat that Jonathan Danton made his will as he did.
+
+"Probably her marriage with Groat was one of the causes of the old man's anger. Groat was nothing, a shipping clerk in Danton's Liverpool office. A man ill at ease in good society, without an *h* to his name, and desperately scared of his wife. The only person who was ever nice to him was poor Lady Mary. His wife hated him for some reason or other. Curiously enough when he died, too, he left all his money to a distant cousin—and he left about £5,000. Where he got it from heaven knows. And now be off, Steele. The moment you come into this office," said Mr. Salter in despair, "you start me on a string of reminiscences that are deplorably out of keeping with a lawyer's office."
+
+===Chinese===
+「这倒蹊跷。」索尔特先生说，身子往椅背上一靠。「他的外祖父当年就有一大帮西班牙朋友。我想这背后，八成沾着点什么西班牙的亲缘。丹顿老太爷——就是乔纳森·丹顿（Jonathan Danton）的父亲——家财大半是在西班牙和中美洲挣下的，家里总是高朋满座，住着一屋子西班牙显贵。丹顿这一家人，古怪。一家人各居一格、密不透风，互不相通；我记得乔纳森·丹顿咽气那天，他跟妹妹二十年里说过的话拢共不超过十来句。你别误会，他们兄妹并不是不睦——丹顿家的做派向来如此。我认识别的人家，行事一模一样。一户沉默寡言的人家，把名节却看得极重。」
+
+「丹顿老太爷竟没给格罗特老太太留下一个子儿？她不是他两个孩子中的一个吗？」
+
+塞普蒂默斯·索尔特点了点头。
+
+「他一个便士也没留给她。」他说。「她的日子，实际上全靠哥哥发善心接济。缘故我始终没有弄明白，反正老太爷忽然就嫌弃起她来。乔纳森跟我一样蒙在鼓里。他生前常同我议论这件事，纳闷妹妹到底做下了什么，惹得老人家这般记恨。他父亲至死没有对他说破——甚至连妹妹这个人都不肯同他多提。乔纳森·丹顿立下那样一份遗嘱，一部分缘故，正是老太爷待格罗特老太太过于悭吝。
+
+「她嫁给老格罗特，多半也是老太爷动怒的原因之一。老格罗特算个什么人物？丹顿家利物浦办事处里的一个船务小文书罢了。在上流社会里浑身不自在，开口连个 h 音都发不利索，偏又怕老婆怕得要死。待他好过的，从头到尾只有可怜的玛丽小姐（Lady Mary）一个。他老婆不知为了什么缘故，打心眼里厌恶他。说来也怪，到他自己死时，也把全部钱财留给了一个远房堂亲——数目约莫 5,000 英镑。这钱他从哪儿弄来的，天晓得。好了，快走吧，斯蒂尔。你一踏进这间办公室，」索尔特先生一脸绝望地说，「就勾得我滔滔不绝讲起一串陈年旧话，同律师楼的气氛实在不相称得可怜。」
+
+===Original===
+Jim's first call that morning was at the Home Office. He was anxious to clear up the mystery of Madge Benson. Neither Scotland Yard nor the Prisons Commissioners were willing to supply an unofficial investigator with the information he had sought, and in desperation he had applied to the Secretary of State's Department. Fortunately he had a "friend at court" in that building, a middle-aged barrister he had met in France, and his inquiry, backed by proof that he was not merely satisfying his personal curiosity, had brought him a note asking him to call.
+
+Mr. Fenningleigh received him in his room with a warmth which showed that he had not forgotten the fact that on one occasion Jim had saved him from what might have been a serious injury, if not death, for Jim had dragged him to cover one night when the British headquarters were receiving the unwelcome attentions of ten German bombers.
+
+"Sit down, Steele. I can't tell you much," said the official, picking up a slip of paper from his blotting-pad, "and I'm not sure that I ought to tell you anything! But this is the information which 'prisons' have supplied."
+
+Jim took the slip from the barrister's hand and read the three lines.
+
+===Chinese===
+那天上午，吉姆头一处拜访的是内政部（Home Office）。他急于解开玛奇·本森（Madge Benson）这个谜。苏格兰场也好，监狱委员会（Prisons Commissioners）也罢，都不肯把消息提供给一个非官方的调查员；他没了法子，索性直接向内政大臣的部门递了申请。所幸那栋楼里他有位「朝中故人」——一个他在法国结识的中年律师——他递上的申请又附了凭据，证明此行并非只为满足个人好奇，于是便得了张便条，请他过去一叙。
+
+芬宁利先生（Mr. Fenningleigh）在自己房里热络地接待了他。这份热络表明，当年吉姆救他脱险的那桩事他并没有忘怀——那一夜，英军司令部正被十架德国轰炸机「重点关照」，是吉姆把他拖进掩体的，不然他纵然不死，也得落个重伤。
+
+「坐吧，斯蒂尔。我能告诉你的不多，」这位官员说着，从吸墨纸台上拈起一张纸条，「而且该不该告诉你，连我自己都拿不准！不过，『监狱』方面提供的材料，就是这份。」
+
+吉姆从律师手里接过纸条，读了那三行字。
+
+===Original===
+> "Madge Benson, age 26. Domestic Servant. One month with H.L. for theft. Sentenced at Marylebone Police Court. June 5th, 1898. Committed to Holloway. Released July 2nd, 1898."
+
+"Theft?" said Jim thoughtfully. "I suppose there is no way of learning the nature of the theft?"
+
+Mr. Fenningleigh shook his head.
+
+"I should advise you to interview the gaoler at Marylebone. These fellows have extraordinary memories for faces, and besides, there is certain to be a record of the conviction at the court. You had better ask Salter to apply; they will give permission to a lawyer."
+
+But this was the very thing Jim did not want to do.
+
+===Chinese===
+> 「玛奇·本森，26 岁，家庭女佣。因盗窃罪判处一个月苦役监禁。1898 年 6 月 5 日于马里波恩治安法庭（Marylebone Police Court）宣判，解送霍洛韦监狱（Holloway）。1898 年 7 月 2 日获释。」
+
+「盗窃？」吉姆若有所思。「偷的到底是什么东西，这内情恐怕没法查明了罢？」
+
+芬宁利先生摇了摇头。
+
+「我劝你去见一见马里波恩的狱卒。这号人记面孔的本事出奇地好；再者，法庭那边必定存着定罪的案卷。你不如请索尔特出面申请——对律师，人家是肯给许可的。」
+
+可吉姆最不愿做的，恰恰就是这一着。
 
 ## X / 十
 
@@ -3693,2890 +3317,6 @@ She was nearly in tears when she went into her room and shut the door behind her
 
 「我倒希望他别这么乖君子，」她说，「要么，就索性再多几分英雄气概！」
 
-## XIX / 十九
-
-===Original===
-“Who are you, and what do you want?” she asked.
-He saw her hand drop to the fold of her dress, then: “Mr. Steele,” she said as she recognized him.
-“I’m sorry to disturb you,” said Jim as he closed the door behind him, “but I wanted to see you pretty badly.”
-“Sit down, Mr. Steele. Did you see my﻿—” she hesitated, “see my face?”
-He nodded gravely.
-“And did you recognize me?”
-
-===Chinese===
-「你是谁？来做什么？」她问。
-他看见她的手垂到裙褶旁，随即——「斯蒂尔先生。」她认出了他，说道。
-「抱歉这么晚打扰您，」吉姆说着，随手在身后关上门，「可我实在太想见您一面了。」
-「请坐，斯蒂尔先生。您看见我的——」她迟疑了一下，「看见我的脸了吗？」
-他神色凝重地点了点头。
-「也认出是我了吗？」
-
-===Original===
-He nodded again.
-“Yes, you are Mrs. Fane,” he said quietly.
-Slowly her hands rose and she unpinned the veil.
-“You may lock the door,” she said; “yes, I am Mrs. Fane.”
-He was so bewildered, despite his seeming self-possession, that he had nothing to say.
-
-===Chinese===
-他又点了点头。
-「是的，您是范恩太太。」他平静地说。
-她缓缓抬起双手，取下了面纱。
-「您可以把门锁上，」她说，「是的，我就是范恩太太。」
-他表面上镇定自若，心里却慌乱至极，竟一句话也说不出。
-
-===Original===
-“You probably think that I have been practising a wicked and mean deception,” she said, “but there are reasons﻿—excellent reasons﻿—why I should not be abroad in the daytime, and why, if I were traced to Featherdale Mansions, I should not be identified with the woman who walks at night.”
-“Then it was you who left the key?” he said.
-She nodded, and all the time her eyes never left his face.
-“I am afraid I cannot enlighten you any farther,” she said, “partly because I am not prepared at this moment to reveal my hand and partly because there is so little that I could reveal if I did.”
-
-===Chinese===
-「您多半在想，我一直在耍一套歹毒卑劣的骗术，」她说，「可我有缘由——极好的缘由——白天不能在外露面；而且，万一被人追到费瑟代尔公寓，我也不能让人认出自己就是那个夜里走动的女人。」
-「那么，留下那把钥匙的是您？」他说。
-她点点头，目光自始至终没离开过他的脸。
-「恐怕我没法再向您说明什么了，」她说，「一来，此刻我还不打算摊开自己的底牌；二来，就算摊开，我能说的也实在寥寥。」
-
-===Original===
-And only a few minutes before he had been thinking how jolly it would be if he could lay all his troubles and perplexities before her. It was incredible that he should be talking with her at this midnight hour in a prosaic city office. He looked at the delicate white hand which rested against her breast and smiled, and she, with her quick perceptions, guessed the cause of his amusement.
-“You are thinking of the Blue Hand?” she said quickly.
-“Yes, I am thinking of the Blue Hand,” said Jim.
-
-===Chinese===
-而就在几分钟之前，他还在想：若能把自己满腹的烦恼困惑都向她倾吐，该是何等快事。此刻竟在这间乏味的城中写字楼里、在这午夜时分同她说话，简直难以置信。他望着贴在她胸前的那只纤纤素手，莞尔一笑；她感觉敏锐，立刻猜中了他发笑的缘由。
-「您在想蓝手的事？」她急忙问。
-「是的，我正是在想蓝手。」吉姆说。
-
-===Original===
-“You have an idea that that is just a piece of chicanery and that the hand has no significance?” she asked quietly.
-“Curiously enough, I don’t think that,” said Jim. “I believe behind that symbol is a very interesting story, but you must tell it in your own time, Mrs. Fane.”
-She paced the room deep in thought, her hands clasped before her, her chin on her breast, and he waited, wondering how this strange discovery would develop.
-
-===Chinese===
-「您是不是觉得，那不过是区区骗术，那只手本身并无深意？」她轻声问。
-「说来奇怪，我并不这么想，」吉姆说。「我相信那个标记背后藏着一个非常耐人寻味的故事，不过得等您自己愿意的时候再讲，范恩太太。」
-她双手交握垂在身前，下巴抵着胸口，在屋里踱步沉思；他等待着，好奇这桩离奇的发现将如何发展。
-
-===Original===
-“You came because you heard from South Africa that I had been making inquiries about the girl﻿—she is not in danger?”
-“No,” said Jim with a wry face. “At present I am in danger of having offended her beyond pardon.”
-She looked at him sharply, but did not ask for an explanation.
-
-===Chinese===
-「您来，是因为听说我在南非一直打听那姑娘的消息——她没遭遇什么危险吧？」
-「没有，」吉姆苦着脸说。「眼下有危险的是我——我把她得罪得只怕无可饶恕了。」
-她锐利地看了他一眼，却没有要求他解释。
-
-===Original===
-“If you had thought my warnings were theatrical and meaningless, I should not have blamed you,” she said after a while, “but I had to reach her in some way that would impress her.”
-“There is something I cannot understand, Mrs. Fane,” said Jim. “Suppose Eunice had told Digby Groat of this warning?”
-She smiled.
-“He knows,” she said quietly, and Jim remembered the hand on the laboratory door. “No, he is not the person who will understand what it all means,” she said. “As to your Eunice,” her lips parted in a dazzling little smile, “I would not like any harm to come to the child.”
-
-===Chinese===
-「倘若您认为我的警告矫揉造作、毫无意义，我不会怪您，」过了一会儿她说，「可我总得设法让她收到这警告，而且要让她印象深刻。」
-「有件事我不明白，范恩太太，」吉姆说。「假如尤妮丝把这个警告告诉了迪格比·格罗特呢？」
-她微微一笑。
-「他知道，」她平静地说，吉姆想起了实验室门上那只手。「不，他不是能明白这一切含义的人，」她说。「至于你的尤妮丝，」她唇边绽开一个炫目的小小笑容，「我不愿这孩子受到任何伤害。」
-
-===Original===
-“Have you any special reason for wishing to protect her?” asked Jim.
-She shook her head.
-“I thought I had a month ago,” she said. “I thought she was somebody whom I was seeking. A chance resemblance, fleeting and elusive, brought me to her; she was one of the shadows I pursued,” she said with a bitter little smile, “one of the ghosts that led nowhere. She interested me. Her beauty, her fresh innocence and her character have fascinated me, even though she has ceased to be the real object of my search. And you, Mr. Steele. She interests you too?” She eyed him keenly.
-
-===Chinese===
-「您想保护她，有什么特别的缘由吗？」吉姆问。
-她摇了摇头。
-「一个月前我以为有，」她说。「我以为她就是我要找的人。一次偶然的相像，飘忽又捉摸不定，把我引到了她跟前；她是我追寻的影子之一，」她带着一丝苦笑说，「是那些到头来一场空的幽魂之一。她让我起了兴致。她的美貌、她的清新无邪和她的品性把我迷住了，哪怕她已不再是我真正追寻的目标。还有您，斯蒂尔先生。她也让您起了兴致，不是吗？」她目光锐利地打量着他。
-
-===Original===
-“Yes,” said Jim, “she interests me too.”
-“Do you love her?”
-The question was so unexpected that Jim for once was not prepared with an answer. He was a reticent man ordinarily, and now that the opportunity presented he could not discuss the state of his feelings towards Eunice.
-“If you do not really love her,” said the woman, “do not hurt her, Mr. Steele. She is a very young girl, too good to be the passing amusement that Digby Groat intends she shall be.”
-
-===Chinese===
-「是的，」吉姆说，「她也让我感兴趣。」
-「您爱她吗？」
-这一问来得太突然，吉姆这回竟没备好答案。他平日沉默寡言，此刻真到了可以开口的时候，反倒无法细说自己对尤妮丝的感情。
-「倘若您不是真心爱她，」那女人说，「就不要伤害她，斯蒂尔先生。她是个非常年轻的姑娘，心性太好，不该沦为迪格比·格罗特打算让她充当的一时消遣。」
-
-===Original===
-“Does he?” said Jim between his teeth.
-She nodded.
-“There is a great future for you, and I hope that you will not ruin that career by an infatuation which has the appearance at the moment of being love.”
-He looked at the flushed and animated face and thought that next to Eunice she was the most beautiful woman he had ever seen.
-
-===Chinese===
-「哦，是吗？」吉姆从牙缝里挤出一句。
-她点点头。
-「您前程远大，我希望您不要让一段此刻看似爱情的痴迷，毁掉那份前程。」
-他望着那张红润生动的脸，心想：除了尤妮丝，这是他平生所见最美的女人。
-
-===Original===
-“I am almost at the end of my pursuit,” she went on, “and once we can bring Digby Groat and his mother to book, my work will be done.” She shook her head sadly. “I have no further hope, no further hope,” she said.
-“Hope of what?” asked Jim.
-“Finding what I sought,” said Mrs. Fane, and her luminous eyes were fixed on his. “But I was mad, I sought that which is beyond recall, and I must use the remaining years of my life for such happiness as God will send to me. Forty-three years of waste!” she threw out her arms with a passionate gesture. “Forty-three years of suffering. A loveless childhood, a loveless marriage, a bitter betrayal. I have lost everything, Mr. Steele, everything. Husband and child and hope.”
-
-===Chinese===
-「我的追寻已近尾声，」她接着说，「一旦我们能将迪格比·格罗特母子二人依法惩办，我的事就成了。」她黯然摇头。「我再无指望了，再无指望了。」她说。
-「指望什么？」吉姆问。
-「指望找到我追寻的东西，」范恩太太说，那双明亮的眸子定定地望着他。「可我疯了，我追寻的是无可挽回之物，余下的岁月，我只能指望上苍赐我几分幸福，便受用几分。四十三年，全虚掷了！」她激愤地张开双臂。「四十三年的苦楚。无爱的童年，无爱的婚姻，一场辛酸的背叛。我失去了一切，斯蒂尔先生，一切。丈夫、孩子，还有希望。」
-
-===Original===
-Jim started back.
-“Good God!” he said, “then you are﻿—”
-“I am Lady Mary Danton.” She looked at him strangely. “I thought you had guessed that.”
-Lady Mary Danton!
-
-===Chinese===
-吉姆惊退了一步。
-「天哪！」他说，「那么您就是——」
-「我就是玛丽·丹顿小姐。」她异样地望着他。「我还当您早就猜到了。」
-玛丽·丹顿小姐！
-
-===Original===
-Then his search was ended, thought Jim with dismay. A queer unsatisfactory ending, which brought him no nearer to reward or advancement, both of which were so vitally necessary now.
-“You look disappointed,” she said, “and yet you had set yourself out to find Lady Mary.”
-He nodded.
-“And you have found her. Is she less attractive than you had imagined?”
-
-===Chinese===
-这么说，他的搜寻到头了，吉姆沮丧地想。一个古怪而难惬人意的结局，既没让他离酬报更近一步，也没让他离升迁更近一步，而这两样如今都万不可少。
-「您瞧着很失望，」她说，「可您原本就是铁了心要找玛丽小姐的呀。」
-他点了点头。
-「您也找到她了。难道她不及您想象中那般动人？」
-
-===Original===
-He did not reply. He could not tell her that his real search had not been for her, but for her dead child.
-“Do you know I have been seeing you every day for months, Mr. Steele?” she asked. “I have sat by your side in railway trains, in tube trains, and even stood by your side in tube lifts,” she said with the ghost of a smile. “I have watched you and studied you and I have liked you.”
-She said the last words deliberately and her beautiful hand rested for a second on his shoulder.
-“Search your heart about Eunice,” she said, “and if you find that you are mistaken in your sentiments, remember that there is a great deal of happiness to be found in this world.”
-
-===Chinese===
-他没有作答。他无法告诉她，他真正的搜寻对象并不是她，而是她死去的孩子。
-「您可知道，几个月来我天天都见到您，斯蒂尔先生？」她问。「我曾在火车上、地铁列车里坐在您身旁，甚至在地铁的升降电梯里与您并肩站过，」她说着，唇边掠过一丝若有若无的笑意。「我观察过您，研究过您，也喜欢上了您。」
-最后几个字，她说得郑重其事，那只美丽的手在他肩上停留了一瞬。
-「好好叩问一下您对尤妮丝的心意，」她说，「倘若您发现自己的感情是一场误会，请记住，这世上还能寻得许许多多幸福。」
-
-===Original===
-There was no mistaking her meaning.
-“I love Eunice,” said Jim quietly, and the hand that rested on his shoulder was withdrawn, “I love her as I shall never love any other woman in life. She is the beginning and end of my dreams.” He did not look up at the woman, but he could hear her quick breathing.
-Presently she said in a low voice:
-“I was afraid so﻿—I was afraid so.”
-
-===Chinese===
-她的意思一望便知。
-「我爱尤妮丝，」吉姆平静地说，搁在他肩上的那只手缩了回去，「我爱她，此生再不会这样爱任何别的女人。她是我全部梦想的起点和归宿。」他没有抬眼看那女人，却听得见她急促的呼吸。
-过了片刻，她低声开口：
-「我就怕是这样——我就怕是这样。」
-
-===Original===
-And then Jim, whose moral courage was beyond question, rose and faced her.
-“Lady Mary,” he said quietly, “you have abandoned hope that you will ever find your daughter?”
-She nodded.
-“Suppose Eunice were your daughter? Would you give her to me?”
-
-===Chinese===
-接着，吉姆——他的道德勇气从来无可置疑——站起身来，正视着她。
-「玛丽小姐，」他平静地说，「您已经不再指望找回自己的女儿了？」
-她点点头。
-「假如尤妮丝就是您的女儿呢？您肯把她交给我吗？」
-
-===Original===
-She raised her eyes to his.
-“I would give her to you with thankfulness,” she said, “for you are the one man in the world whom I would desire any girl I loved to marry”﻿—she shook her head. “But you, too, are pursuing shadows,” she said. “Eunice is not my daughter﻿—I have traced her parentage and there is no doubt at all upon the matter. She is the daughter of a South African musician.”
-“Have you seen the scar on her wrist?” he asked slowly. It was his last hope of identification, and when she shook her head, his heart sank.
-
-===Chinese===
-她抬眼望向他。
-「我会满怀感激地把她交给您，」她说，「因为这世上我唯一愿意让我心爱的姑娘下嫁的男人，就是您」——她摇了摇头。「可是，您也在追影逐幻，」她说。「尤妮丝不是我的女儿——我查过她的家世，此事毫无疑义。她是南非一位音乐家的女儿。」
-「您见过她手腕上的疤吗？」他缓缓地问。这是他辨认身份的最后一线希望；见她摇头，他的心沉了下去。
-
-===Original===
-“I did not know that she had a scar on her wrist. What kind of a scar is it?” she asked.
-“A small round burn the size of a sixpence,” said Jim.
-“My baby had no such mark﻿—she had no blemish whatever.”
-“Nothing that would have induced some evilly disposed person to remove?”
-
-===Chinese===
-「我不知道她手腕上有疤。那是怎样的疤？」她问。
-「一个六便士硬币大小的圆形灼疤。」吉姆说。
-「我的孩子身上没有这样的记号——她通身上下毫无瑕疵。」
-「也没有什么会引得哪个心术不正之徒动手除去的东西吧？」
-
-===Original===
-Lady Mary shook her head.
-“Oh, no,” she said faintly. “You are chasing shadows, Mr. Steele, almost as persistently as I have done. Now let me tell you something about myself,” she said, “and I warn you that I am not going to elucidate the mystery of my disappearance﻿—that can wait. This building is mine,” she said. “I am the proprietor of the whole block. My husband bought it and in a moment of unexampled generosity presented it to me the day after its purchase. In fact, it was mine when it was supposed to be his. He was not a generous man,” she said sadly, “but I will not speak of his treatment of me. This property has provided me with an income ample for my needs, and I have, too, a fortune which I inherited from my father. We were desperately poor when I married Mr. Danton,” she explained, “and only a week or two later my father’s cousin, Lord Pethingham, died, and father inherited a very large sum of money, the greater portion of which came to me.”
-“Who is Madge Benson?” he demanded.
-“Need you ask that?” she said. “She is my servant.”
-
-===Chinese===
-玛丽小姐摇了摇头。
-「哦，没有，」她轻声说。「斯蒂尔先生，您在追影逐幻，那份锲而不舍，几乎不亚于我。现在让我跟您讲讲我自己的事吧，」她说，「不过我先把话说在前面：眼下我并不打算解释我失踪之谜——那可以再等等。这座楼是我的，」她说。「整栋大楼，业主就是我。我丈夫买下它，又在难得一见的慷慨一刻，于买进的第二天把它赠给了我。实际上，在旁人以为楼属于他的那些日子里，它早已是我的了。他不是个慷慨的人，」她伤感地说，「但他待我的种种，我不愿多提。这份产业给我的进项足以应付我的一切用度，此外我还继承了我父亲的一笔财产。我嫁给丹顿先生的时候，我们一贫如洗，」她解释道，「婚后才一两个星期，我父亲的表亲佩辛厄姆勋爵过世，父亲继承了一大笔钱，其中大头都落到了我手里。」
-「玛奇·本森是谁？」他问。
-「这还用问？」她说。「她是我的女仆。」
-
-===Original===
-“Why did she go to prison?”
-He saw the woman’s lips close tight.
-“You must promise not to ask questions about the past until I am ready to tell you, Mr. Steele,” she said, “and now I think you can see me home.” She looked round the office. “There are usually a dozen cablegrams to be seen and answered. A confidential clerk of mine comes in the morning to attend to the dispatch of wires which I leave for him. I have made myself a nuisance to every town clerk in the world, from Buenos Aires to Shanghai,” she said with a whimsical laugh in which there was a note of pain. “ ‘The shadow he pursueth﻿—’ You know the old Biblical lines, Mr. Steele, and I am so tired of my pursuit, so very tired!”
-
-===Chinese===
-「她为什么坐过牢？」
-他看见那女人的双唇紧紧抿住。
-「您必须答应我，在我愿意讲之前，绝不追问过去的事，斯蒂尔先生，」她说，「现在，我想您可以送我回家了。」她环视这间办公室。「通常总有十来封越洋电报要看要回。我的一名机要文书每天早晨来，处理我留给他的那些电报的拍发。从布宜诺斯艾利斯到上海，全世界的市镇书记官都被我搅得不胜其烦，」她说着，发出一声古怪的笑，笑里带着一丝痛楚。「『他所追逐的，尽是影子——』斯蒂尔先生，您知道《圣经》里那些古老的句子。而我已追得倦透了，实在是倦透了！」
-
-===Original===
-“And is it ended now?” asked Jim.
-“Not yet,” said Lady Mary, and suddenly her voice grew hard and determined. “No, we’ve still got a lot of work before us, Jim﻿—” She used the word shyly and laughed like a child when she saw him colour. “Even Eunice will not mind my calling you Jim,” she said, “and it is such a nice name, easily remembered, and it has the advantage of not being a popular nickname for dogs and cats.”
-He was dying to ask her why, if she was so well off, she had taken up her residence in a little flat overlooking a railway line, and it was probable that had he asked her, he would have received an unsatisfactory reply.
-
-===Chinese===
-「那么现在结束了吗？」吉姆问。
-「还没有，」玛丽小姐说，嗓音陡然变得冷硬而决断。「不，我们面前还有一大摊子事要做呢，吉姆——」她说出这个称呼时带着几分赧然，见他红了脸，便孩子似的笑起来。「连尤妮丝也不会介意我叫你吉姆，」她说，「这名字多好听，容易记，还有个好处——它不是满大街猫儿狗儿都在叫的俗名字。」
-他憋着极想问她：既然日子这么宽裕，何苦搬到一间望得见铁路线的小公寓去住；而倘若真问出口，多半也只会得到一个不能令人满意的回答。
-
-===Original===
-He took leave of her at her door.
-“Good night, neighbour,” he smiled.
-“Good night, Jim,” she said softly.
-And Jim was still sitting in his big armchair pondering the events of the night when the first rays of the rising sun made a golden pattern upon the blind.
-
-===Chinese===
-他在她门口道了别。
-「晚安，邻居。」他微笑道。
-「晚安，吉姆。」她柔声说。
-初升旭日的第一缕光在窗帘上织出金色图样时，吉姆还坐在他那把大扶手椅里，思量着这一夜的种种。
-
-## XL / 四十
-
-===Original===
-Under menace of Jim Steele’s pistol, Mr. Bronson stripped and shivered. The morning was raw, and the clothes that Jim in his mercy handed to the man to change were not very dry. Bronson said as much, but evoked no sympathy from Jim. He stood shivering and shaking in the wet clothes, whilst his captor strapped his wrists behind.
-
-“Just like they do when they hang you,” said Jim to cheer him up. “Now, my lad, I think this handkerchief round your mouth and a nearly dry spot under a hedge is all that is required to make the end of a perfect night.”
-
-“You’re damned funny,” growled Bronson in a fury, “but one of these days—”
-
-“Don’t make me sing,” said Jim, “or you’ll be sorry.”
-
-He found him a spot under a hedge, which was fairly dry and sheltered from observation, and there he entertained his guest until the grey in the sky warned him that it was time to wake Villa.
-
-===Chinese===
-在吉姆·斯蒂尔的枪口威逼之下，布朗森先生脱了衣裳，冻得直打哆嗦。清晨寒气砭骨，吉姆开恩递给他替换的那身衣裳也没怎么干。布朗森照实抱怨了，却没从吉姆那里讨得半分同情。他穿着一身湿衣裳站在那里瑟瑟发抖，擒他的人则把他双腕反剪着捆了起来。
-
-「就跟绞死你时的那套排场一个样，」吉姆说着给他打气。「好了，小伙子，依我看，再往你嘴上缠一块手帕，把你安置到树篱下头一块差不多干的地方，这圆满的一夜就功德告成了。」
-
-「你他妈真会逗趣，」布朗森狂怒地咆哮，「可总有那么一天——」
-
-「别惹得我唱起来，」吉姆说，「不然有你后悔的。」
-
-他给他在树篱底下找了个地方，还算干燥，又避人耳目，便在那里「款待」起这位客人来，直到天色泛出灰白，提醒他该去叫醒比利亚了。
-
-===Original===
-Mr. Villa woke with a curse.
-
-“Come in and have some cocoa.”
-
-“Bring it out here,” said Jim. He heard the man fumbling with the lock of the door and raised his pistol.
-
-Something inside Jim Steele whispered:
-
-“Put that pistol away,” and he obeyed the impulse, as with profit he had obeyed a hundred others.
-
-Men who fight in the air and who win their battles in the great spaces of the heavens are favoured with instincts which are denied to the other mortals who walk the earth.
-
-===Chinese===
-比利亚先生一觉醒来，先骂了一句。
-
-「进来喝点可可吧。」
-
-「端到外头来。」吉姆说。他听得那人在摸索门锁，便举起了手枪。
-
-吉姆·斯蒂尔心里有什么在低语：
-
-「把手枪收起来。」他听从了这股冲动，正如从前听从过上百次类似的冲动、且次次得益一样。
-
-在空中搏杀、在浩瀚天宇间赢得胜利的人，得天独厚地怀有一种直觉——那是地上行走的凡人们无缘得到的。
-
-===Original===
-He had time to slip the pistol in his pocket and pull the goggles down over his eyes before the door opened and Villa sleepily surveyed him in the half-light.
-
-“Hullo, you’re ready to fly, are you?” he said with a guffaw. “Well, I shan’t keep you long.”
-
-Jim strolled away from the house, pacing the road as Bronson had done the night before.
-
-What had made him put the pistol away? he wondered. He took it out furtively and slipped the cover. It was unloaded!
-
-He heard the man calling.
-
-===Chinese===
-他还来得及把手枪塞进口袋、把风镜拉下来罩住双眼，门这才打开，比利亚在熹微的晨光里睡眼惺忪地打量着他。
-
-「哟，这就准备上天啦，是吗？」他哈哈一笑说。「放心，我不耽搁你多久。」
-
-吉姆从屋前踱开去，在路上来回踱步，正像头天夜里布朗森做的那样。
-
-是什么让他把手枪收了起来？他暗自纳闷。他偷偷把枪掏出来，拨开套盖一瞧——枪里竟没装子弹！
-
-他听见那人在喊他。
-
-===Original===
-“Put it down,” he said, when he saw the cup in his hand.
-
-He drank the cocoa at a gulp, and making his way across the field to the aeroplane he pulled off the waterproof cover, tested the engine and pulled over the prop.
-
-Eunice had swallowed the hot cocoa and was waiting when Villa came in. What the day would bring forth she could only guess. Evidently there was some reason why Digby Groat should not wait for her, and amongst the many theories she had formed was one that he had gone on in order to lead his pursuers from her track. She felt better now than she had done since she left the house in Grosvenor Square, for the effect of the drug had completely gone, save for a tiredness which made walking a wearisome business. Her mind was clear, and the demoralizing fearfulness which the presence of Digby evoked had altogether dissipated.
-
-“Now, young miss, are you ready?” asked Villa. He was, at any rate. He wore a heavy coat and upon his head was a skin cap. This, with his hairy face and his broad stumpy figure, gave him the appearance of a Russian in winter attire. Why did he wrap himself up so on a warm morning? she wondered. He carried another heavy coat in his hand and held it up for her to put on.
-
-“Hurry up, I can’t wait for you all day. Get that coat on.”
-
-She obeyed.
-
-===Chinese===
-他见那人手里端着杯子，便说：「搁在那儿吧。」
-
-他一口气喝干可可，随后穿过田野走向飞机，掀掉防水罩，试了试引擎，又拨转了螺旋桨。
-
-比利亚进屋时，尤妮斯已把热可可咽下，正在等候。这一天会生出什么事来，她只能暗自猜测。迪格比·格罗特分明有什么缘故不能等她同行；在她想出的种种揣测之中，有一条便是：他先走一步，为的是把追兵从她的踪迹上引开。自打离开格罗夫纳广场的宅子，她此刻感觉比任何时候都好——药力已散得干干净净，只剩下一种疲乏，使得走路都成了苦差。她头脑清明；迪格比在场时那种令人丧胆的恐惧感，也已消散得无影无踪。
-
-「喂，小小姐，准备好了吗？」比利亚问。他自己反正一切齐备。他穿着一件厚大衣，头上扣着一顶皮帽，配上那张毛茸茸的脸和宽阔敦实的身量，活脱脱一个一身冬装的俄国人。这么暖和的早晨，他干吗裹得这样严实？她暗自奇怪。他手里还拎着另一件厚大衣，举起来让她穿上。
-
-「快着点，我可不能整天等你。把大衣穿上。」
-
-她依言穿了。
-
-===Original===
-“I am ready,” she said coldly.
-
-“Now, my dear, step lively!”
-
-Jim, who had taken his place in the pilot’s seat, heard Villa’s deep voice and looking round saw the woman he loved.
-
-She looked divinely beautiful by the side of that squat, bearded man who was holding her forearm and urging her forward.
-
-“Now, up with you.”
-
-He pushed her roughly into one of the two seats behind the pilot, and Jim dared not trust himself to look back.
-
-===Chinese===
-「我准备好了。」她冷冷地说。
-
-「这就对了，亲爱的，脚下麻利点儿！」
-
-吉姆已在驾驶员座上坐定，听得比利亚低沉的嗓音，回头一看——正是他心爱的姑娘。
-
-在那抓住她前臂、催她上前的矮壮络腮胡男人身旁，她显得美得不似凡尘。
-
-「好啦，上去吧。」
-
-他把她朝驾驶员身后两个座位中的一个里粗鲁地一推；吉姆唯恐自己回头便沉不住气，竟不敢回顾。
-
-===Original===
-“I’ll swing the prop, for you, Bronson,” said Villa, making his way to the propeller, and Jim, whose face was almost covered by the huge fur-lined goggles, nodded. The engine started with a splutter and a roar and Jim slowed it.
-
-“Strap the lady,” he shouted above the sound of the engine, and Villa nodded and climbed into the fuselage with extraordinary agility for a man of his build.
-
-Jim waited until the broad strap was buckled about the girl’s waist, and then he let out the engine to its top speed. It was ideal ground for taking off, and the plane ran smoothly across the grass, faster and faster with every second. And then, with a touch of the lever, Jim set the elevator down and the girl suddenly realized that the bumping had stopped and all conscious motion had ceased. The Scout had taken the air.
-
-===Chinese===
-「布朗森，螺旋桨我替你转。」比利亚说着便朝螺旋桨走去。吉姆的脸几乎整个罩在那副硕大的毛边风镜后面，点了点头。引擎噼啪一响，随即轰然发动，吉姆把它收慢了下来。
-
-「给小姐把带子系上。」他顶着引擎的轰鸣喊道。比利亚点点头，爬进了机身——以他那样一副身量，动作敏捷得出奇。
-
-吉姆直等到那条宽皮带在姑娘腰间扣牢，这才把引擎放到全速。这地面起飞再理想不过，飞机平稳地掠过草地，一秒快似一秒。接着吉姆把杆轻轻一推，压下升降舵，姑娘突然发觉颠簸停了，一切能察觉的运动都终止了。侦察机已经腾空而起。
-
----
-
-===Original===
-Eunice had never flown in an aeroplane before, and for a moment she forgot her perilous position in the fascination of her new and wonderful experience. The machine did not seem to leave the earth. Rather it appeared as though the earth suddenly receded from the aeroplane and was sinking slowly away from them. She had a wonderful feeling of exhilaration as the powerful Scout shot through the air at a hundred miles an hour, rising higher and higher as it circled above the field it had left, a manoeuvre which set Villa wondering, for Bronson should have known the way back to Kennett Hall without bothering to find his landmark.
-
-But Bronson, so far from being at the wheel, at that moment was lying bound hand and feet beneath a bush in the field below, and had Villa looked carefully through his field glasses he would not have failed to see the figure of the man wearing Jim’s muddy clothes. Villa could not suspect that the pilot was Jim Steele, the airman whose exploits in the abstract he had admired, but whose life he would not at this moment have hesitated to take.
-
-“It is lovely!” gasped Eunice, but her voice was drowned in the deafening thunder of the engines.
-
-They were soaring in great circles, and above were floating the scarves of mist that trailed their ravelled edges to the sun, which tinted them so that it seemed to her the sky’s clear blue was laced with golden tissue. And beneath she saw a world of wonder: here was spread a marvellous mosaic, green and brown and grey, each little pattern rigidly defined by darked lines, fence and hedge and wall. She saw the bloodred roof of house and the spread of silver lakes irregular in shape, and to her eye like gouts of mercury that some enormous hand had shaken haphazard on the earth.
-
-“Glorious!” her lips said, but the man who sat beside her had no eye for the beauty of the scene.
-
-===Chinese===
-尤妮斯从没坐过飞机，一时之间，这份新奇美妙的体验竟让她忘了自身的险境。机器仿佛不是离开地面，倒像是大地突然从飞机脚下退去，慢慢向他们身下沉落。强劲的侦察机以每小时一百英里的速度掠过空中，在刚刚离开的田野上空盘旋着越升越高，她心里涌起一阵妙不可言的振奋。这番盘旋却叫比利亚起了疑：布朗森本该认得回肯尼特庄园的路，何须费事去找地标。
-
-可布朗森哪里在操纵杆前，此刻他正被捆了手脚，躺在下面田野里一丛灌木底下。倘若比利亚肯用望远镜仔细看看，绝不会看不见那个穿着吉姆泥污衣裳的人影。比利亚万万疑不到，驾驶员竟是吉姆·斯蒂尔——此人的空战伟绩他虽素来隔空钦佩，可此刻若要取其性命，他也绝不会迟疑半分。
-
-「太美了！」尤妮斯赞叹出声，可她的声音淹没在震耳欲聋的引擎轰鸣里。
-
-他们盘旋着扶摇直上，头顶漂浮着一条条雾的纱巾，散乱的边缘曳向太阳，被阳光染上颜色；在她看来，晴空的湛蓝仿佛织进了金色的罗纱。脚下则是一个奇境：一幅奇妙的镶嵌画铺展开来，绿、棕、灰相间，每一小块图案都被深色的线条——栅栏、树篱、垣墙——勾得轮廓分明。她看见血红的屋顶，看见形状各异的银色湖泊漫布开来，在她眼里，就像一只巨手把水银珠子随手抖落在大地上。
-
-「壮丽极了！」她唇间轻轻吐出，可坐在她身旁的那个男人，对眼前美景全无心思。
-
-===Original===
-Communication between the pilot and his passengers was only possible through the little telephone, the receiver of which Jim had mechanically strapped to his ear, and after awhile he heard Villa’s voice asking:
-
-“What are you waiting for? You know the way?”
-
-Jim nodded.
-
-He knew the way back to London just as soon as he saw the railway.
-
-The girl looked down in wonder on the huge chequer-board intercepted by tiny white and blue ribbons.
-
-They must be roads, and canals, she decided, and those little green and brown patches were the fields and the pastures of Warwickshire. How glorious it was on this early summer morning to be soaring through the cloud-wisps that necked the sky, wrack from the storm that had passed overnight. And how amazingly soothing was the loneliness of wings! She felt aloof from the world and all its meanness. Digby Groat was no more than that black speck she could see, seemingly stationary, on the white tape of a road. She knew that speck was a man and he was walking. And within that circle alone was love and hate, desire and sacrifice.
-
-===Chinese===
-驾驶员与乘客之间只能靠那部小通话器传话，吉姆机械地把听筒缚在了耳边；过了一会儿，他听见比利亚的声音在问：
-
-「你还等什么？路认得吗？」
-
-吉姆点点头。
-
-他一望见铁路，立刻就认得了回伦敦的路。
-
-姑娘惊异地俯瞰下面那巨大的棋盘格，一条条细小的白色和蓝色缎带穿插其间。
-
-那些想必是公路和运河，她断定；而那一小块一小块的绿和棕，便是沃里克郡的田野与牧场。初夏的清晨，翱翔在如项链般萦绕天际的云絮之间——那是昨夜风雨留下的残云——何其壮美！而这双翼之间的孤寂，又是何等奇异地抚慰人心！她觉得自己远离了尘世，远离了尘世的一切卑琐。迪格比·格罗特不过是她望见的那一点黑斑，在白色缎带般的公路上，仿佛静止不动。她知道那黑点是一个人，正步行赶路。而在这圈子之内的，唯有爱与恨、欲望与牺牲。
-
-===Original===
-Then her attention was directed to Villa. He was red in the face and shouting something into the telephone receiver, something she could not hear, for the noise of the engines was deafening.
-
-She saw the pilot nod and turn to the right and the movement seemed to satisfy Villa, for he sank back in his seat.
-
-Little by little, the nose of the aeroplane came back to the south, and for a long time Villa did not realize the fact. It was the sight of the town which he recognized that brought the receiver of the telephone to his lips.
-
-“Keep to the right, damn you, Bronson. Have you lost your sense of direction?”
-
-Jim nodded, and again the machine banked over, only to return gradually to the southerly course; but now Villa, who had directed the manoeuvre, was alert.
-
-===Chinese===
-随后她的注意力转向比利亚。他涨红了脸，正对着通话器的听筒嚷些什么，她听不见——引擎声震耳欲聋。
-
-她看见驾驶员点了点头，向右转去，这动作似乎让比利亚满意了，他靠回座位里。
-
-机头一点一点转回朝南，很长时间里比利亚都没察觉。直到认出下方那座城镇，他才把听筒凑到唇边。
-
-「往右飞，该死的，布朗森。你的方向感丢了不成？」
-
-吉姆点点头，飞机再度侧倾，却又渐渐转回朝南的航线；可刚刚指挥过这番机动的比利亚，此刻已经警觉起来。
-
-===Original===
-“What is wrong with you, Bronson?” and Jim heard the menace in his voice.
-
-“Nothing, only I am avoiding a bad air current,” he answered, and exaggerated as the voice was by the telephone. Villa did not dream that it was anybody but Bronson to whom he was speaking.
-
-Jim kept a steady course westward, and all the time he was wondering where his destination was supposed to have been. He was a raving lunatic, he thought, not to have questioned Bronson before he left him, but it had never occurred to him that his ignorance on the subject would present any difficulties.
-
-He was making for London, and to London he intended going. That had been his plan from the first, and now, without disguise, he banked left, accelerated his engines and the Scout literally leapt forward.
-
-“Are you mad?” It was Villa’s voice in his ear, and he made no reply, and then the voice sank to a hiss: “Obey my instructions or we crash together!”
-
-===Chinese===
-「你搞什么名堂，布朗森？」吉姆听出了他话里的威胁。
-
-「没什么，只是避开一股坏气流。」他答道。声音虽被通话器放大失真，比利亚却做梦也想不到，同他说话的并非布朗森。
-
-吉姆稳稳朝西飞去，心里一直在嘀咕：此行的目的地究竟该是哪里。真是个十足的疯子，他想，临丢下布朗森之前竟没想到盘问个明白；只是他先前压根不曾想到，这份不知情竟会带来什么难处。
-
-他要飞向伦敦，而且打定主意飞到伦敦。这从一开始就是他的计划；此刻他索性不再掩饰，向左侧倾，引擎加速，侦察机简直是向前一跃。
-
-「你疯了？」是比利亚在他耳边喝问。他没有作声。随后那声音压成了嘶嘶的低语：「服从我的指令，不然咱们一起坠机！」
-
-===Original===
-The barrel of an automatic was resting on his shoulder. He looked round, and at that moment Eunice recognized him and gave a cry.
-
-Villa shot a swift glance at her, and then leapt forward and jerked at Jim’s shoulders, bringing his head round.
-
-“Steele!” he roared, and this time the pistol was under Jim’s ear. “You obey my instructions, do you hear?”
-
-Jim nodded.
-
-“Go right, pick up Oxford and keep it to your left until I tell you to land.”
-
-===Chinese===
-一支自动手枪的枪管正抵在他肩头。他回头望去，恰在此时，尤妮斯认出了他，失声叫了出来。
-
-比利亚朝她疾扫了一眼，随即纵身向前，一把拽住吉姆的双肩，将他的头硬扳过来。
-
-「斯蒂尔！」他吼道，这一回手枪顶在了吉姆耳下。「服从我的指令，听见没有？」
-
-吉姆点了点头。
-
-「向右飞，找到牛津，让它保持在你的左侧，直到我吩咐你降落。」
-
-===Original===
-There was nothing for it now but to obey. But Jim did not fear. Had the man allowed him to reach London it might have been well for all parties. As Villa was taking an aggressive line, and had apparently recognized him, there could be only one end to this adventure, pistol or no pistol. He half twisted in his narrow seat, and looked back at Eunice with an encouraging smile, and the look he saw in her eyes amply repaid him for all the discomfort he had suffered.
-
-But it was not to look at her eyes that he had turned. His glance lingered for awhile on her waist, and then on the waist of Villa, and he saw all that he wanted to know. He must wait until the man put his pistol away; at present Villa held the ugly-looking automatic in his hand. They passed over Oxford, a blur of grey and green, for a mist lay upon the city, making it difficult to pick out the buildings.
-
-Soon Jim’s attention was directed elsewhere. One of his engines had begun to miss and he suspected water was in the cylinder. Still, he might keep the machine going for awhile. A direction was roared in his ear, and he bore a little more west. It seemed that the engine difficulty had been overcome, for she was running sweetly. Again he glanced back. The pistol was tucked in the breast of Villa’s leather jacket, and probably would remain there till the end of the journey. To wait any longer would be madness.
-
-Eunice, watching the scene below in a whirl of wonder, suddenly felt the nose of the aeroplane dive down, as though it were aiming directly for earth. She experienced no sense of fear, only a startled wonder, for as suddenly the nose of the aeroplane came up again with a rush and the sky seemed to turn topsy-turvy. There was a tremendous strain at the leather belt about her waist, and looking “down” she found she was staring at the sky! Then she was dimly conscious of some commotion on her right and shut her eyes in instinctive apprehension. When she opened them again Villa was gone! Jim had looped the loop, and, unprepared for this form of attack, Villa, who was not secured to the machine, had lost his balance and fallen. Down, down, the tiny fly shape twirled and rolled with outstretched arms and legs, tragically comic in its grotesqueness. …
-
-===Chinese===
-如今除了服从，别无他法。但吉姆并不害怕。倘若这人肯由他飞到伦敦，对各造的结局兴许都好些。如今比利亚摆出咄咄逼人的架势，又分明认出了他，这场历险便只能有一个结局，有没有手枪都一样。他在狭窄的座位里侧过半个身子，回头朝尤妮斯投去一个鼓励的微笑；他从她眼中看到的神情，足使他受过的所有苦楚都得到了加倍的报偿。
-
-但他回头，却不是为了看她的眼睛。他的目光先在她的腰间流连片刻，又落到比利亚的腰间，于是想知道的全都知道了。他必须等那人把枪收起来再说；此刻比利亚手里还握着那支样子凶险的自动手枪。他们飞过牛津上空——一团灰绿的模糊影子，雾气罩着那座城，建筑物难以辨认。
-
-不多时，吉姆的注意力便被引向别处。一台引擎开始断火，他疑心汽缸里进了水。不过飞机还能撑上一阵。一道指令在他耳边吼来，他便再偏西了一些。引擎的毛病似乎已经过去，机器运转得又平顺了。他再次回头瞥了一眼：手枪插在了比利亚皮夹克的怀里，多半要一直插到旅程终了。再等下去就是发疯。
-
-尤妮斯正目眩神迷地看着下面的景致，突然感到机头直扎下去，仿佛要对准大地俯冲。她并不害怕，只有一阵惊愕，因为机头又猛地一下抬起，天空仿佛翻了个底朝天。腰间的皮带陡然一紧，朝「下」一看，她发现自己瞪着的是天空！接着她隐约觉察右边一阵骚动，本能地心惊，闭上了眼睛。再睁开眼时，比利亚不见了！吉姆翻了个筋斗；比利亚对这种形式的袭击毫无防备，人又没有系在机上，顿时失去平衡跌了出去。落啊，落啊，那小小的飞虫般的身影手脚摊开，翻滚着打转，怪诞得既可悲又可笑。……
-
-===Original===
-Jim turned his head away and this time swung completely round to the girl, and she saw his lips move and his eyes glance at the telephone which the man had left.
-
-She picked up the mouthpiece with trembling hands. Something dreadful had happened. She dare not look down: she would have fainted if she had made the attempt.
-
-“What has happened?” she asked in a quavering voice.
-
-“Villa has parachuted to the ground,” lied Jim soothingly. “Don’t worry about him. He’s not in any danger—in this world,” he added under his breath.
-
-“But, Jim, how did you come here?”
-
-“I’ll have to explain that later,” he shouted back, “my engine is misbehaving.”
-
-===Chinese===
-吉姆别过头去，这一回整个人完全转向姑娘。她看见他嘴唇翕动，眼睛朝那人丢下的通话器瞟了一下。
-
-她双手发颤，拿起话筒。出了可怕的事。她不敢往下看：真要看的话，她准会晕过去。
-
-「出什么事了？」她声音发颤地问。
-
-「比利亚跳伞落地了。」吉姆宽慰地撒了个谎。「别为他担心。他不会有任何危险——在这个世界上。」他又低声补了一句。
-
-「可是吉姆，你怎么会在这儿？」
-
-「这个回头再解释，」他回头喊道，「我的引擎在闹脾气。」
-
-===Original===
-This time the trouble was much more serious, and he knew that the journey to London he had contemplated would be too dangerous to attempt. He was not at sufficient height to command any ground he might choose, and he began to search the countryside for a likely landing. Ahead of him, fifteen miles away, was a broad expanse of green, and a pinpoint flicker of white caught his eye. It must be an aerodrome, he thought, and the white was the ground signal showing the direction of the winds. He must reach that haven, though, had he been alone, he would not have hesitated to land on one of the small fields beneath him.
-
-Here the country is cut up into smaller pastures than in any other part of England, and to land on one of those fields with its high hedges, stiff and stout stone walls, would mean the risk of a crash, and that was a risk he did not care to take.
-
-As he grew nearer to the green expanse he saw that he had not been mistaken. The sheet was obviously planted for the purpose of signalling, and a rough attempt had been made to form an arrow. He shut off his engines and began to glide down, and the wheels touched the earth so lightly that Eunice did not realize that the flight was ended.
-
-“Oh, it was wonderful, Jim,” she cried as soon as she could make herself heard, “but what happened to that poor man? Did you—”
-
-===Chinese===
-这回的故障严重得多，他知道，原本打算的伦敦之行已危险得无法一试。他飞得不够高，随便挑哪块场地都无从掌控，便开始在地面上搜寻合适的降落处。前方十五英里外有一大片绿色，一点针尖大的白色闪光映入眼帘。那想必是个机场，他想，那白色是标示风向的地面信号。他必须抵达那处安身之所；不过，倘若机上只有他一人，下面那些小块田地随便挑一块，他都会毫不犹豫地降下去。
-
-这一带的乡野，被圈成的小牧场比英格兰别处都更零碎；要降进那种围着高树篱和坚厚石墙的田里，就等于冒摔机的风险——这个险他不愿冒。
-
-待到飞近那片绿色，他明白自己没有看错。那块布显然是专为信号而设，还草草地摆出了箭头的模样。他关掉引擎，开始下滑，机轮触地轻得让尤妮斯都没意识到飞行已经结束。
-
-「啊，太美妙了，吉姆。」她一等自己的声音能让人听见便喊道，「可那个可怜的人怎么样了？你是不是——」
-
-===Original===
-There was a flippant reply on Jim’s lips, but when he saw the white face and the sorrowful eyes he decided it was not a moment for flippancy. He, who had seen so many better men than Villa die in the high execution of their duty, was not distressed by the passing of a blackguard who would have killed him and the girl without mercy.
-
-He lifted Eunice and felt her shaking under the coat she wore. And so they met again in these strange circumstances, after the parting which she had thought was final. They spoke no word to one another. He did not kiss her, nor did she want that evidence of his love. His very presence, the grip of his hands, each was a dear caress which the meeting of lips could not enhance.
-
-“There’s a house here,” said Jim, recovering his breath. “I must take you there and then go and telegraph dear old Salter.”
-
-He put his arm about her shoulder, and slowly they walked across the grasses gemmed with wild flowers. Knee-deep they paced through the wondrous meadowland, and the scent of the red earth was incense to the benediction which had fallen on them.
-
-“This house doesn’t seem to be occupied,” said Jim, “and it is a big one, too.”
-
-===Chinese===
-一句轻俏的答话已滚到吉姆嘴边，可一看见那张苍白的脸和那双哀伤的眼睛，他便断定此刻不是轻佻的时候。他见过多少远胜比利亚的好人，在崇高履行职责的高空殒命，却并不为一个恶棍的死而心怀哀恻——这人若是得了手，是会毫不容情地结果他和这姑娘性命的。
-
-他扶起尤妮斯，隔着大衣觉出她在发抖。就这样，在她原以为此生不复相见的别离之后，两人又在这般奇特的境况里重逢了。他们彼此一言不发。他没有吻她，她也并不需要那种爱的凭据。他人就在身边，他的手紧紧握着，每一件都是珍贵的爱抚，唇齿相接也增益不了分毫。
-
-「这儿有座宅子。」吉姆缓过气来说。「我得先送你进去，然后去给老索尔特发电报。」
-
-他揽住她的肩，两人缓缓走过缀满野花的草地，在奇妙的草场中蹚着齐膝的深草而行；红土的芬芳，恰似为他们身上降临的祝福焚起的馨香。
-
-「这宅子看着不像有人住，」吉姆说，「而且还是座大宅。」
-
-===Original===
-He led the way along a broad terrace, and they came to the front of the building. The door stood open, and there the invitation ended. Jim looked into a big dreary barn of a hall, uncarpeted and neglected.
-
-“I wonder what place this is,” said Jim, puzzled.
-
-He opened a door that led from the hall to the left. The room into which he walked was unfurnished and bore the same evidence of decay as the hall had shown. He crossed the floor and entered a second room, with no other result. Then he found a passageway.
-
-“Is anybody here?” he called, and turned immediately. He thought he heard a cry from Eunice, whom he had left outside on the terrace admiring the beauty of the Somerset landscape. “Was that you, Eunice?” he shouted, and his voice reverberated through the silent house.
-
-===Chinese===
-他在前面引路，沿着一条宽阔的露台走过去，来到楼前。门敞开着，迎客之意也就到此为止。吉姆朝里望去：一间大而凄清、谷仓似的门厅，地上没有地毯，一片荒废。
-
-「不知道这是什么地方。」吉姆纳闷地说。
-
-他打开门厅左侧的一扇门。走进的这间屋子没有家具，处处是和门厅一样的败落景象。他穿过地板，又走进第二间屋子，结果依旧一无所获。随后他发现了一条过道。
-
-「有人吗？」他喊了一声，立刻回过头去。他仿佛听见尤妮斯叫了一声——方才他把她留在门外露台上，让她独自欣赏萨默塞特郡的美景。「是你吗，尤妮斯？」他大声喊道，声音在寂静的宅子里回荡。
-
-===Original===
-There was no reply. He returned quickly by the way he had come, but when he reached the terrace Eunice was gone! He ran to the end, thinking she had strolled back to the machine, but there was no sign of her. He called her again, at the top of his voice, but only the echoes answered. Perhaps she had gone into the other room. He opened the front door and again stepped in.
-
-As he did so Xavier Silva crept from the room on the left and poised his loaded cane. Jim heard the swish of the stick and, half turning, took the blow short on his shoulder. For a second he was staggered, and then driving left and right to the face of the man he sent him spinning.
-
-Before he could turn, the noose of a rope dropped over his head and he was jerked to the ground, fighting for breath.
-
-===Chinese===
-没有回应。他顺原路疾步赶回，可一到露台，尤妮斯已不见了！他奔到露台尽头，只当她踱回飞机那儿去了，却全无踪影。他又唤她，扯开嗓子喊，应答他的只有回声。也许她进了另一间屋子。他推开前门，重新走了进去。
-
-就在这时，泽维尔·席尔瓦（Xavier Silva）从左边那间屋子里蹿了出来，举起了他那灌铅的手杖。吉姆听得手杖破空而来，侧身半转，让这记重击半途落在自己肩头。他踉跄了一瞬，随即左右开弓，双拳直捣那人面门，打得他旋转着跌开。
-
-他还来不及转身，一个绳圈便套落在他头上，他被人猛地拽倒在地，气都透不上来。
-
-## XLI / 四十一
-
-===Original===
-Whilst Jim had been making his search of the deserted house, Eunice had strolled to the edge of the terrace, and, leaning on the broken balustrade, was drinking in the beauty of the scene. Thin wraiths of mist still lingered in the purple shadows of the woods and lay like finest muslin in the hollows. In the still air the blue-grey smoke of the cottagers’ fires showed above the treetops, and the sun had touched the surface of a stream that wound through a distant valley, so that it showed as a thread of bubbling gold amidst the verdant green.
-
-Somebody touched her gently on the shoulder. She thought it was Jim.
-
-“Isn’t it lovely, Jim?”
-
-“Very lovely, but not half as lovely as you, my dear.”
-
-She could have collapsed at the voice. Swinging round she came face to face with Digby Groat, and uttered a little cry.
-
-===Chinese===
-吉姆在那座荒宅里搜查的时候，尤妮斯信步走到平台边上，倚着残破的石栏，饱览眼前的美景。一缕缕薄雾还缭绕在树林的紫色阴影里，像最细密的轻纱铺在洼地间。凝滞的空气中，村户人家炊火的青灰色烟霭浮出树梢；太阳照到了远处山谷里那条蜿蜒溪流的水面，使它在一片青翠之间亮出一线翻涌的金光。
-
-有人轻轻碰了碰她的肩膀。她以为是吉姆。
-
-「这景色多美啊，吉姆？」
-
-「美极了，可还不及你的一半美，亲爱的。」
-
-听到这个声音，她几乎瘫倒在地。她猛一转身，正与迪格比·格罗特打了个照面，不由得轻呼了一声。
-
-===Original===
-“If you want to save Steele’s life,” said Digby in a low urgent tone, “you will not cry out, you understand?”
-
-She nodded.
-
-He put his arm round her shoulder and she shivered, but it was no caress he offered. He was guiding her swiftly into the house. He swung open a door and, pushing her through, followed.
-
-There was a man in the room, a tall, dour man, who held a rope in his hand.
-
-“Wait, Masters,” whispered Digby. “We’ll get him as he comes back.” He had heard the footsteps of Jim in the hall and then suddenly there was a scuffle.
-
-===Chinese===
-「你要是想救斯蒂尔的命，」迪格比用低促的声调说，「就别喊出声，明白吗？」
-
-她点了点头。
-
-他伸手揽住她的肩头，她打了个寒战——他可没有半点温存的意思。他正引着她疾步走进宅子。他推开一扇门，把她搡了进去，自己跟着进屋。
-
-屋里有一个男人，个子高高、面色阴沉，手里握着一根绳子。
-
-「等着，马斯特斯，」迪格比低声说，「等他回来我们就动手。」他已听见吉姆在门厅里的脚步声，接着突然响起一阵扭打。
-
-===Original===
-Eunice opened her lips to cry a warning, but Digby’s hand covered her mouth and his face was against her ear.
-
-“Remember what I told you,” he whispered.
-
-There was a shout outside, it was from Xavier, and Masters dashed out ahead of his employer. Jim’s back was turned to the open door, and Digby signalled. Immediately the rope slipped round Jim’s neck and he was pulled breathlessly to the ground; his face grew purple and his hands were tearing at the cruel noose. They might have choked him then and there, but that Eunice, who had stood for a moment paralysed, flew out of the room and, thrusting Masters aside, knelt down and with her own trembling hands released the noose about her lover’s neck.
-
-“You beasts, you beasts!” she cried, her eyes flashing her hate.
-
-===Chinese===
-尤妮斯张口想喊出警告，但迪格比的手捂住了她的嘴，他的脸贴着她的耳朵。
-
-「记住我说过的话。」他低声道。
-
-外面传来一声呼喝，是泽维尔喊的，马斯特斯抢在主人前头冲了出去。吉姆背朝着敞开的房门，迪格比打了个手势。绳子旋即套上吉姆的脖颈，他被勒得气也透不过来，一下子被拽倒在地；他的脸涨成了紫色，双手死命撕扯那道狠毒的绳圈。若不是尤妮斯——她先是吓得呆立了片刻——飞奔出屋，一把推开马斯特斯，跪下用自己颤抖的双手解开爱人脖颈上的绳套，他们当场就能把他活活勒死。
-
-「你们这些畜生，畜生！」她叫道，双眼喷着仇恨的光。
-
-===Original===
-In an instant Digby was on her and had lifted her clear.
-
-“Rope him,” he said laconically, and gave his attention to the struggling girl. For now Eunice was no longer quiescent. She fought with all her might, striking at his face with her hands, striving madly to free herself of his grip.
-
-“You little devil!” he cried breathlessly, when he had secured her wrists and had thrust her against the wall. There was an ugly red mark where her nails had caught his face, but in his eyes there was nothing but admiration.
-
-“That is how I like you best,” he breathed. “My dear, I have never regretted my choice of you! I regret it least at this moment!”
-
-===Chinese===
-转瞬之间迪格比已扑到她跟前，把她整个人架开。
-
-「把他捆上。」他言简意赅地说，随即把心思放到那个挣扎的姑娘身上。此刻的尤妮斯再也不肯就范了。她拼尽全力搏斗，双手直往他脸上打，发了疯似的要挣脱他的钳制。
-
-「你这个小魔鬼！」他喘着气喊道——那时他已钳住她的双腕，把她抵在墙上。她指甲抓过的地方留下一道难看的红痕，可他眼里流露的唯有赞叹。
-
-「我就最爱你这个样子。」他低声道，「亲爱的，我挑中了你，从没后悔过！此刻更是半点儿也不后悔！」
-
-===Original===
-“Release my hands!” she stormed. She was panting painfully, and, judging that she was incapable of further mischief, he obeyed.
-
-“Where have you taken Jim? What have you done with him?” she asked, her wide eyes fixed on his. There was no fear in them now. He had told her that he had seen the devil in her. Now it was fully aroused.
-
-“We have taken your young friend to a place of safety,” said Digby. “What happened this morning, Eunice?”
-
-She made no reply.
-
-“Where is Villa?”
-
-===Chinese===
-「放开我的手！」她怒喝。她喘得胸口生疼，他估量她再也使不出什么坏来，便依从了。
-
-「你们把吉姆带到哪儿去了？你们把他怎么了？」她问，一双睁大的眼睛直盯着他。此刻那里面已没有半分惧意。他曾对她说过，他在她身上看见了魔鬼。如今这魔鬼已全然醒了。
-
-「我们把你那位年轻朋友送到一个稳妥的地方去了。」迪格比说，「今天早上出了什么事，尤妮丝？」
-
-她不作声。
-
-「比利亚在哪儿？」
-
-===Original===
-Still she did not answer.
-
-“Very good,” he said. “If you won’t speak I’ll find a way of making your young man very valuable.”
-
-“You’d make him speak!” she said scornfully. “You don’t know the man you’re dealing with. I don’t think you’ve ever met that type in the drawing-rooms you visited during the war. The real men were away in France, Digby Groat. They were running the risks you shirked, facing the dangers you feared. If you think you can make Jim Steele talk, go along and try!”
-
-“You don’t know what you’re saying,” he said, white to the lips, for her calculated insult had touched him on the raw. “I can make him scream for mercy.”
-
-She shook her head.
-
-===Chinese===
-她仍旧不答。
-
-「很好，」他说，「你既然不肯开口，我就自有法子，叫你那位年轻人变得大有价值。」
-
-「就凭你也能叫他开口！」她轻蔑地说，「你根本不知道自己打交道的是什么样的人。我想，打仗那几年你去作客的那些客厅里，你可从没见过这种人。真正的男人都在法国呢，迪格比·格罗特。他们冒着你躲避的风险，迎着你畏惧的危险。你要是以为能叫吉姆·斯蒂尔吐一个字，那就去试试吧！」
-
-「你不知道自己在说些什么。」他说，嘴唇都发白了，因为她这番处心积虑的辱骂正戳中他的痛处。「我能叫他哀号着讨饶。」
-
-她摇了摇头。
-
-===Original===
-“You judge all men by yourself,” she said, “and all women by the poor little shopgirls you have broken for your amusement.”
-
-“Do you know what you’re saying?” he said, quivering with rage. “You seem to forget that I am—”
-
-“I forget what you are!” she scoffed. The colour had come back to her face and her eyes were bright with anger. “You’re a half-breed, a man of no country and no class, and you have all the attributes of a half-breed. Digby Groat, a threatener of women and an assassin of men, a thief who employs other thieves to take the risks whilst he takes the lion’s share of the loot. A quack experimenter, who knows enough of medicines to drug women and enough of surgery to torture animals—I have no doubt about *you*!”
-
-For a long time he could not speak. She had insulted him beyond forgiveness, and with an uncanny instinct had discovered just the things to say that would hurt him most.
-
-===Chinese===
-「你拿自己来度量一切男人，」她说，「又拿那些供你取乐、被你作践坏了的穷苦小店员姑娘来度量一切女人。」
-
-「你知道自己在说什么吗？」他说，气得浑身直抖。「你似乎忘了我是——」
-
-「我忘得了你是什么东西！」她讥笑道。血色回到了她脸上，双眼燃着怒火。「你是个混血杂种，一个无国无籍、无门无第的人，混血杂种该有的品性你一样不缺。迪格比·格罗特——一个恐吓女人的恶棍、暗害男人的凶手，一个雇别的贼去冒险卖命、赃物的大头却归自己的贼。一个不学无术的冒牌实验家，药物的知识刚够迷倒女人，外科的本事刚够折磨动物——对你这号人，我可没有半点疑问！」
-
-好半天他说不出话来。她把他辱骂到了无可饶恕的地步，而且凭着一种不可思议的本能，偏偏挑中了最能伤他的话来说。
-
-===Original===
-“Put out your hands,” he almost yelled, and she obeyed, watching him contemptuously as he bound them together with the cravat which he had torn from his neck.
-
-He took her by the shoulders and, pushing her feet from under her ungently, sat her in a corner.
-
-“I’ll come back and deal with you, my lady,” he growled.
-
-Outside in the hall Masters was waiting for him, and the big, uncouth man was evidently troubled.
-
-===Chinese===
-「把手伸出来。」他几乎是吼出来的。她照办了，冷眼看着他扯下自己颈间的领巾，把她的双手捆在一处。
-
-他攫住她的双肩，毫不客气地把她的脚一带，让她跌坐在一个角落里。
-
-「回头我再来收拾你，我的大小姐。」他咬牙道。
-
-外面门厅里，马斯特斯正等着他，这个粗鲁的大块头显然心绪不宁。
-
-===Original===
-“Where have you put him?”
-
-“In the east wing, in the old butler’s rooms,” he said, ill at ease. “Mr. Groat, isn’t this a bad business?”
-
-“What do you mean, bad business?” snarled Digby.
-
-“I’ve never been mixed up in this kind of thing before,” said Masters. “Isn’t there a chance that they will have the law on us?”
-
-“Don’t you worry, you’ll be well paid,” snapped his employer, and was going away when the man detained him.
-
-===Chinese===
-「你把他搁在哪儿了？」
-
-「在东翼，老管家住的那几间屋里。」他答得局促不安。「格罗特先生，这桩买卖不妙吧？」
-
-「什么叫不妙？」迪格比咆哮道。
-
-「我从前从来没搅进过这种事。」马斯特斯说，「他们会不会叫官府来治咱们的罪？」
-
-「你少操心，少不了你的好处。」他的雇主厉声说，转身正要走，却被那人拦住了。
-
-===Original===
-“Being well paid won’t keep me out of prison, if this is a prison job,” he said. “I come of respectable people, and I’ve never been in trouble all my life. I’m well-known in the country, and although I’m not very popular in the village, yet nobody can point to me and say that I’ve done a prison job.”
-
-“You’re a fool,” said Digby, glad to have someone to vent his rage upon. “Haven’t I told you that this man has been trying to run off with my wife?”
-
-“You didn’t say anything about her being your wife,” said Masters, shaking his head and looking suspiciously at the other, “and, besides, she’s got no wedding-ring. That’s the first thing I noticed. And that foreign man hadn’t any right to strike with his cane—it might have killed him.”
-
-“Now look here, Masters,” said Digby, controlling himself, for it was necessary that the man should be humoured, “don’t trouble your head about affairs that you can’t understand. I tell you this man Steele is a scoundrel who has run away with my wife and has stolen a lot of money. My wife is not quite normal, and I am taking her away for a voyage …” He checked himself. “Anyway, Steele is a scoundrel,” he said.
-
-===Chinese===
-「好处再多，也保不住我不蹲监狱，要是这真是桩坐牢的买卖。」他说，「我出身清白人家，一辈子没惹过是非。在这乡里我也算有头有脸，虽说村里人缘不怎么样，可谁也不能指着我，说我干过坐牢的勾当。」
-
-「你是个蠢货。」迪格比说，巴不得有个人让他撒撒火气。「我不是告诉过你，这个人一直在打主意拐走我的妻子吗？」
-
-「您可只字没提过她是您的妻子。」马斯特斯摇着头，满腹狐疑地打量对方，「再说，她手上没戴结婚戒指，这是我头一眼就瞧出来的。还有，那个外国男人也不该抡手杖打人——那一下险些要了人命。」
-
-「你听好，马斯特斯，」迪格比强自按捺，因为这个人非哄着不可，「你弄不明白的事，就别去伤那个脑筋。我告诉你，这个斯蒂尔是个恶棍，拐跑了我的妻子，还偷了一大笔钱。我妻子头脑不大正常，我要带她出海远行……」他话到半截收住了。「总之，斯蒂尔是个恶棍。」他说。
-
-===Original===
-“Then why not hand him over to the police,” said the uneasy Masters, “and bring him before the justices? That seems to me the best thing to do, Mr. Groat. You’re going to get a bad name if it comes out that you treated this gentleman as roughly as you did.”
-
-“I didn’t treat him roughly,” said Digby coolly, “and it was you who slipped the rope round his neck.”
-
-“I tried to get it over his shoulders,” explained Masters hastily; “besides, you told me to do it.”
-
-“You’d have to prove that,” said Digby, knowing that he was on the right track. “Now listen to me, Masters. The only person who has committed any crime so far has been you!”
-
-“Me?” gasped the man. “I only carried out your orders.”
-
-===Chinese===
-「那干吗不把他交给警察，」心神不定的马斯特斯说，「扭送到治安官跟前呢？要我说，格罗特先生，这么办最妥当。要是传出去您对这位先生下过这样的狠手，您的名声可就要坏了。」
-
-「我可没对他下狠手，」迪格比冷冷地说，「把绳子套上他脖子的，是你。」
-
-「我原想套在他肩膀上的。」马斯特斯急忙辩白，「再说，是您吩咐我干的。」
-
-「这话可得你拿出证据来。」迪格比说，心里明白路子走对了。「现在你听好，马斯特斯。到眼下为止，唯一犯了罪的人，就是你自己！」
-
-「我？」那人倒抽一口气。「我不过是照您的吩咐办事。」
-
-===Original===
-“You’d have to prove that before your precious justices,” said Digby, with a laugh, and dropped his hand on the man’s shoulder, a piece of familiarity which came strangely to Masters, who had never known his employer in such an amiable mood. “Go along and get some food ready for the young lady,” he said, “and if there is any trouble, I’ll see that you get clear of it. And here.” He put his hand in his pocket and took out a wad of notes, picked two of them out and pressed them into the man’s hand. “They are twenty-pound banknotes, my boy, and don’t forget it and try to change them as fivers. Now hurry along and get your wife to find some refreshment for the young lady.”
-
-“I don’t know what my wife’s going to say about it,” grumbled the man, “when I tell her—”
-
-“Tell her nothing,” said Digby sharply. “Damn you, don’t you understand plain English?”
-
-===Chinese===
-「到了你那些宝贝治安官面前，这话你也得拿出证据来。」迪格比笑着说，一只手搭上那人的肩头——这般亲热让马斯特斯好生诧异，他从没见雇主这么和颜悦色过。「去给小姐备些吃食，」他说，「真出了乱子，我保你脱得了干系。还有，接着。」他把手伸进衣袋，掏出一沓钞票，捡出两张塞进那人手里。「这可是二十英镑一张的大票，老弟，记牢了，别当五镑的票子去使。快去吧，叫你太太给小姐张罗些点心。」
-
-「不知道我老婆听了会怎么说。」那人嘟囔道，「等我一告诉她——」
-
-「什么也别告诉她。」迪格比厉声说，「该死的，你听不懂人话吗？」
-
-===Original===
-At three o’clock that afternoon a hired car brought two passengers before the ornamental gate of Kennett Hall, and the occupants, failing to secure admission, climbed the high wall and came trudging up towards the house.
-
-Digby saw them from a distance and went down to meet the bedraggled Bronson and the dark-skinned Spaniard who was his companion. They met at the end of the drive, and Bronson and his master, speaking together, made the same inquiry in identical terms:
-
-“Where is Villa?”
-
-===Chinese===
-当天下午三点，一辆雇来的汽车载着两名乘客，停在肯尼特庄园那扇装饰华美的大门前。车上的人叫门不应，便翻过高墙，一路深一脚浅一脚地朝宅子走来。
-
-迪格比远远望见他们，便走下去迎那浑身泥污的布朗森，还有同他作伴的那个黑皮肤西班牙人。双方在车道尽头碰了面，布朗森和他的主子同时开口，问出的是一字不差的一句话：
-
-「比利亚在哪儿？」
-
-## XLII / 四十二
-
-===Original===
-The room into which Jim was thrust differed little from those chambers he had already seen, save that it was smaller. The floorboards were broken, and there were holes in the wainscot which he understood long before he heard the scamper of the rats’ feet.
-
-He was trussed like a fowl, his hands were so tightly corded together that he could not move them, and his ankles roped so that it was next to impossible to lever himself to his feet.
-
-“What a life!” said Jim philosophically, and prepared himself for a long, long wait.
-
-He did not doubt that Digby would leave immediately, and Jim faced the prospect of being left alone in the house, to make his escape or die. He was fully determined not to die, and already his busy mind had evolved a plan which he would put into execution as soon as he knew he was not under observation.
-
-But Digby remained in the house, as he was to learn.
-
-===Chinese===
-吉姆被推进的那间屋子，与他先前见过的那些房间大同小异，只是更小些。地板破烂，护壁板上尽是窟窿——还没听见老鼠窸窸窣窣的爪子声，他就明白这些洞是怎么回事了。
-
-他被捆得像只待宰的鸡：双手被绳子勒得死紧，动弹不得；脚踝也绑着，想撑起身来站直几乎不可能。
-
-「这叫什么日子！」吉姆一副认命的达观口气，做好了长久等待的准备。
-
-他毫不怀疑迪格比马上就会离开，而他将独自被撇在这幢房子里，要么逃生，要么等死。他打定了主意绝不死，那颗不肯闲着的脑袋早已盘算出一个计划，只等确认没人监视，便立即付诸行动。
-
-可迪格比偏偏留在了这幢房子里——这是他随后才知道的。
-
-===Original===
-An hour passed, and then the door was snapped open and Digby came in, followed by a man at the sight of whom Jim grinned. It was Bronson, looking ludicrous in Jim’s clothes, which were two sizes too large for him.
-
-“They discovered you, did they, Bronson!” he chuckled. “Well, here am I as you were, and presently somebody will discover me, and then I shall be calling on you in Dartmoor, some time this year, to see how you are going along. Nice place Dartmoor, and the best part of the prison is Block ‘B’﻿—central heating, gas, hot water laid on, and every modern convenience except tennis﻿—”
-
-“Where is Villa?” asked Digby.
-
-“I don’t know for a fact,” said Jim pleasantly, “but I can guess.”
-
-===Chinese===
-一个钟头过去了，房门忽然啪地推开，迪格比走了进来，身后跟着一个人——一见来人，吉姆便咧嘴笑了。是布朗森，穿着吉姆的衣服，看上去滑稽可笑：那衣服比他的身量足足大了两号。
-
-「他们把你看穿了，是吧，布朗森！」他轻声笑道。「瞧，我如今成了原先的你，过不了多久也会有人把我看穿，然后今年之内某一天，我就要到达特穆尔去探望你，看看你混得怎么样。达特穆尔可是个好地方，监狱里最舒服的莫过于『B』区——中央供暖、煤气、热水管直通牢房，除了网球场，现代化便利设施一应俱全——」
-
-「比利亚在哪儿？」迪格比问。
-
-「确切位置我说不上，」吉姆和颜悦色地说，「不过我猜得出来。」
-
-===Original===
-“Where is he?” roared Bronson, his face purple with rage.
-
-Jim smiled, and in another minute the man’s open hand had struck him across the face, but still Jim smiled, though there was something in his eyes that made Bronson quail.
-
-“Now, Steele, there’s no sense in your refusing to answer,” said Digby. “We want to know what you have done with Villa. Where is he?”
-
-“In hell,” said Jim calmly. “I’m not a whale on theology, Groat, but if men are punished according to their deserts, then undoubtedly your jovial pal is in the place where the bad men go and there is little or no flying.”
-
-“Do you mean that he is dead?” asked Digby, livid.
-
-===Chinese===
-「他在哪儿？」布朗森咆哮道，脸都气紫了。
-
-吉姆微微一笑；顷刻之间，那人一巴掌扇在他脸上，可吉姆还是微笑着，只是他眼里有种东西，叫布朗森心头发毛。
-
-「行了，斯蒂尔，硬扛着不答可没意思，」迪格比说。「我们想知道你把比利亚怎么了。他在哪儿？」
-
-「在地狱里，」吉姆平静地说。「我对神学算不上行家，格罗特，不过要是人遭报应全按罪孽论处，那你那位快活的老兄眼下无疑已经到了坏蛋们去的地方——那儿可几乎没有飞行这回事。」
-
-「你是说，他死了？」迪格比问，脸色铁青。
-
-===Original===
-“I should think he is,” said Jim carefully. “We were over five thousand feet when I looped the loop from sheer happiness at finding myself once again with a joystick in my hand, and I don’t think your friend Villa had taken certain elementary precautions. At any rate, when I looked round, where was Villa? He was flying through the air on his own, Groat, and my experience is that when a man starts flying without his machine, the possibility of making a good landing is fairly remote.”
-
-“You killed him,” said Bronson between his teeth, “damn you!”
-
-“Shut up,” snapped Digby. “We know what we want to know. Where did you throw him out?”
-
-“Somewhere around,” said Jim carelessly. “I chose a deserted spot. I should have hated it if he had hurt anybody when he fell.”
-
-Digby went out of the room without a word, and locked the door behind him, and did not speak until he was back in the room where he had left Villa less than a week before. He shuddered as he thought of the man’s dreadful end.
-
-===Chinese===
-「我想是死了，」吉姆字斟句酌地说。「我翻筋斗那会儿，高度还在五千英尺以上——重又手握操纵杆，我一高兴，就翻了个筋斗——而我想，你那位朋友比利亚没做某些起码的防护措施。总之，等我回头一看，比利亚人呢？他正独自在半空里飞呢，格罗特。依我的经验，一个人撇下飞机自个儿飞的时候，想稳稳当当着陆，可能性实在渺茫。」
-
-「你杀了他，」布朗森咬牙切齿地说，「该死的！」
-
-「闭嘴，」迪格比厉声道。「想知道的我们已经知道了。你把他在哪儿扔下去的？」
-
-「就在附近一带，」吉姆漫不经心地说。「我特意挑了处荒僻地方。他要是砸伤了什么人，我心里才过意不去呢。」
-
-迪格比一言不发地走出房间，随手锁上门，直到回到那间屋子——不到一周前，他就是把比利亚留在那里的——都没有开口。想到那人可怕的结局，他打了个寒噤。
-
-===Original===
-The two Spaniards were there, and they had business which could not be postponed. Digby had hoped they would rely on his promise and wait until he had reached a place of safety before they insisted on a share-out, but they were not inclined to place too high a value upon their chief’s word. Their share was a large one, and Digby hated the thought of paying them off, but it had to be done. He had still a considerable fortune. No share had gone to the other members of the gang.
-
-“What are your plans?” asked Xavier Silva.
-
-“I’m going to Canada,” replied Digby. “You may watch the agony columns of the newspapers for my address.”
-
-The Spaniard grinned.
-
-“I shall be watching for something more interesting,” he said, “for my friend and I are returning to Spain. And Bronson, does he go with you?”
-
-Digby nodded.
-
-===Chinese===
-两个西班牙人正在那里等着，他们有一桩推脱不得的买卖。迪格比原指望他们信得过他的许诺，等他到了安全地面再坚持分赃，可他们不大肯把他们头儿的承诺太当回事。他们的份子不小，一想到要掏钱打发他们，迪格比就满心厌恶，可这笔账非清不可。他手里还有一笔可观的财产。匪帮其余成员则分文未得。
-
-「你有什么打算？」泽维尔·席尔瓦问。
-
-「我要去加拿大，」迪格比答道。「想打听我的地址，只管去盯着报纸的寻人启事栏。」
-
-那西班牙人咧嘴一笑。
-
-「我要盯的是更有趣的东西，」他说，「因为我跟我这位朋友要回西班牙去了。布朗森呢，他跟你走吗？」
-
-迪格比点了点头。
-
-===Original===
-It was necessary, now that Villa had gone, to take the airman into his confidence. He had intended leaving his shadow in the lurch, a fact which Bronson did not suspect. He sent the two men into the grounds to give the machine an examination, and Jim, sitting in his room, heard the noise of the engine and struggled desperately to free his hands. If he could only get up to his feet! All his efforts must be concentrated upon that attempt.
-
-Presently the noise ceased; Xavier Silva was a clever mechanic, and he had detected that something was wrong with one of the cylinders.
-
-“Tuning up!” murmured Jim.
-
-So he had more time than he had hoped for.
-
-He heard a step on the stone terrace, and through the window caught a glimpse of Bronson passing. Digby had sent the man into the village to make judicious inquiries as to Villa’s fate.
-
-===Chinese===
-如今比利亚已死，他不得不把这个飞行员引为心腹。他本打算到时候把自己的「影子」扔下不管——这一点布朗森毫不起疑。他派那两人到园子里检查飞机去了；吉姆坐在自己房里，听见发动机的声响，拼命挣扎着想挣脱双手。只要能站起来就好！他必须把全部力气都用在这一点上。
-
-不久响声停了；泽维尔·席尔瓦是个好机匠，查出了一个汽缸出了毛病。
-
-「在调试呢！」吉姆喃喃道。
-
-这么一来，他的时间比原先指望的更宽裕了。
-
-他听见石露台上一声脚步，从窗口瞥见布朗森走了过去。迪格比派这人进村子，去不动声色地打探比利亚的下落。
-
-===Original===
-Curiously enough, the three men who had watched the approaching aeroplane from the terrace of Kennett Hall had been unconscious of Villa’s doom, although they were witnesses of the act. They had seen the loop in the sky and Digby had thought no more than that Bronson was showing off to the girl, and had cursed him roundly for his folly. Villa’s body must be near at hand. How near, Bronson was to discover at the village inn.
-
-After the man had left, Digby went to look at his second prisoner, and found her walking up and down the room into which she had been put for safety.
-
-“Did you like your aeroplane journey, Eunice?” he asked blandly.
-
-She did not reply.
-
-===Chinese===
-说来奇怪，当初在肯尼特庄园露台上望着飞机驶近的那三个人，虽然亲眼目睹了那一幕，对比利亚的横死却浑然不觉。他们看见空中的筋斗，迪格比只当是布朗森在向姑娘卖弄，还把他的蠢行狠狠骂了一通。比利亚的尸体想必就在左近。至于究竟有多近，布朗森就要在乡村酒馆里见分晓了。
-
-这人走后，迪格比去看他的第二号囚徒，只见她正在那间为「安全」起见把她关进去的屋子里来回踱步。
-
-「这趟空中旅行你还满意吗，尤妮丝？」他装出一副和颜悦色问道。
-
-她没有答话。
-
-===Original===
-“Rather thrilling and exciting, wasn’t it? And were you a witness to the murder of my friend Villa?”
-
-She looked up at him.
-
-“I don’t remember that your friend Villa was murdered,” she said, ready to defend Jim of any charge that this man might trump up against him.
-
-He read her thoughts.
-
-===Chinese===
-「相当惊险刺激，是不是？那么，我朋友比利亚被害，你是亲眼目睹了？」
-
-她抬眼看他。
-
-「我不记得你朋友比利亚遭过什么谋杀，」她说，随时准备驳斥这人可能给吉姆捏造的任何罪名。
-
-他看穿了她的心思。
-
-===Original===
-“Don’t worry about Mr. Steele,” he said dryly. “I am not charging him with murder. In fact, I have no time. I am leaving tomorrow night as soon as it is dark, and you are coming with me by aeroplane.”
-
-She did not answer this.
-
-“I am hoping that you won’t mind a brief immersion in the sea,” he said. “I cannot guarantee that we can land on my yacht.”
-
-She turned round. On his yacht! That, then, was the plan. She was to be carried off to a yacht, and the yacht was to take her﻿—where?
-
-===Chinese===
-「不必替斯蒂尔先生操心，」他冷冷地说。「我没打算指控他杀人。事实上，我也没那闲工夫。明晚天一擦黑我就走，你跟我一起坐飞机。」
-
-这一句她也没有回答。
-
-「希望你不介意在海里短暂浸泡一下，」他说。「我可不敢保证咱们准能降落到我的游艇上。」
-
-她转过身去。他的游艇！原来如此，这就是计划：先把她掳上游艇，再由游艇把她载往——哪儿呢？
-
-===Original===
-There was a clatter of feet in the outer room and he opened the door. One glance at Bronson’s face told him that he had important news.
-
-“Well?” he asked sharply.
-
-“They’ve found Villa’s body. I saw a reporter at the inn,” said the man breathlessly.
-
-“Do they know who it is?” asked Digby, and Bronson nodded.
-
-“What?” asked Digby startled. “They know his name is Villa?”
-
-===Chinese===
-外间响起一阵杂沓的脚步声，他开了门。朝布朗森的脸上一瞥，他便知道有重要消息。
-
-「怎么样？」他厉声问。
-
-「他们发现比利亚的尸体了。我在酒馆里见到一个记者。」那人上气不接下气地说。
-
-「他们知道那是谁吗？」迪格比问。布朗森点了点头。
-
-「什么？」迪格比吃了一惊。「他们知道他叫比利亚？」
-
-===Original===
-Again the man nodded.
-
-“They found a paper in his pocket, a receipt for the sale of a yacht,” he said, and through the open doorway Eunice saw the man shrink back.
-
-“Then they know about the yacht?”
-
-The news confounded him and shook him from his calm. If the police knew about the yacht his difficulties became all but insuperable, and the danger which threatened him loomed up like a monstrous overwhelming shape. Digby Groat was not built to meet such stunning emergencies and he went all to pieces under the shock.
-
-Eunice, watching him through the open door, saw his pitiable collapse. In a second he had changed from the cool, self-possessed man who had sneered at danger into a babbling fretful child who cursed and wrung his hands, issuing incoherent orders only to countermand them before his messenger had left the room.
-
-===Chinese===
-那人又点了点头。
-
-「他们在他口袋里搜出一张纸，一张游艇出售收据。」他说。透过敞开的房门，尤妮斯看见那人直往后缩。
-
-「这么说，游艇的事他们也知道了？」
-
-这消息叫他方寸大乱，把他从镇定中震了出来。倘若警方知道了游艇，他的难处就近乎无解，威胁着他的危险就像一头庞大骇人的怪物压顶而来。迪格比·格罗特天生不是应对这种晴天霹雳的材料，打击之下整个人垮了下来。
-
-尤妮斯从敞开的门口望着他，目睹了这场可悲的崩溃。转瞬之间，他已经从那个冷眼讥嘲危险、镇定自若的人，变成了一个语无伦次、焦躁撒泼的孩子，又是咒骂又是绞扭双手，颠三倒四地发号施令，传话人还没走出房门就又被他收回成命。
-
-===Original===
-“Kill Steele!” he screamed. “Kill him, Bronson. Damn him﻿—no, no, stay! Get the machine ready … we leave tonight.”
-
-He turned to the girl, glaring at her.
-
-“We leave tonight, Eunice! Tonight you and I will settle accounts!”
-
-===Chinese===
-「杀了斯蒂尔！」他尖声叫道。「杀了他，布朗森。该死的——不，不，等等！去把飞机准备好……我们今夜就走。」
-
-他转向姑娘，恶狠狠地瞪着她。
-
-「我们今夜就走，尤妮丝！今夜你我之间就把账算清！」
-
-## XLIII / 四十三
-
-===Original===
-
-Her heart sank, and it came to her, with terrifying force, that her great trial was near at hand. She had taunted Digby with his cowardice, but she knew that he would show no mercy to her, and unwillingly she had played into his hands by admitting that she knew she was the heiress to the Danton fortune and that she had known his character, and yet had elected to stay in his house.
-
-The door was slammed and locked, and she was left alone. Later she heard for the second time the splutter and crash of the aeroplane’s engines as the Spaniard tuned them up.
-
-She must get away﻿—she must, she must! She looked round wildly for some means of escape. The windows were fastened. There was no other door from the room. Her only hope was Jim, and Jim, she guessed, was a close prisoner.
-
-Digby lost no time. He dispatched Silva in the car, telling him to make the coast as quickly as possible, and to warn the captain of the *Pealigo* to be ready to receive him that night. He wrote rapidly a code of signals. When in sight of the sea Bronson was to fire a green signal light, to which the yacht must respond. A boat must be lowered on the shoreward side of the yacht ready to pick them up. After the messenger had left he remembered that he had already given the same orders to the captain, and that it was humanly impossible for the Spaniard to reach the yacht that night.
-
-===Chinese===
-
-她的心沉了下去，并且以一种骇人的力量意识到：她的大考验已近在眼前。她曾讥诮迪格比怯懦，可她知道他绝不会对她留情；而她已在无意间落入他的掌心——她亲口承认，自己明知是丹顿家财产的继承人，明知他的为人，却仍选择住进他的宅邸。
-
-门砰地关上，落了锁，只剩下她孤零零一个人。后来，她第二次听见飞机引擎噼啪炸响、轰鸣起来——那西班牙人又在调试发动机。
-
-她必须逃出去——必须，必须！她狂乱地四下张望，寻找脱身的办法。窗户都闩死了。这屋里再没有第二扇门。她唯一的指望是吉姆，而吉姆，她料想，正被人严严实实地囚禁着。
-
-迪格比一刻也不耽搁。他派席尔瓦开车出发，吩咐他尽快赶到海岸，通知「皮亚里戈号」船长当夜做好接人的准备。他飞快写下一套信号：望见大海时，由布朗森发射一发绿色信号灯，游艇必须回应；游艇要在靠岸一侧放下一只小艇，随时准备接他们上船。信使走后他才想起，同样的命令他早已吩咐过船长，而且那西班牙人当夜无论如何也赶不到游艇那儿。
-
-===Original===
-
-Digby had in his calmer moments made other preparations. Two inflated life-belts were taken to the aeroplane and tested, signal pistols, landing lights, and other paraphernalia connected with night flying were stowed in the fuselage. Bronson was now fully occupied with the motor of the aeroplane, for the trouble had not been wholly eradicated, and Digby Groat paced up and down the terrace of the house, fuming with impatience and sick with fear.
-
-He had not told the girl to prepare, that must be left to the very last. He did not want another scene. For the last time he would use his little hypodermic syringe and the rest would be easy.
-
-Fuentes joined him on the terrace, for Fuentes was curious for information.
-
-“Do you think that the finding of Villa’s body will bring them after us here?”
-
-===Chinese===
-
-迪格比在心神较为镇定的时候还做了其他准备。两只充足了气的救生圈被搬上飞机试过，信号枪、降落灯和夜间飞行要用的其他零碎都装进了机身。布朗森这时正一门心思对付飞机的发动机——那毛病还没根治；迪格比·格罗特则在宅子的平台上来回踱步，急得冒火，又怕得心慌。
-
-他还没叫姑娘收拾行装——那必须留到最后一刻。他不想再闹一场。他要最后一次用上他那支小小的皮下注射器，接下来的一切就都容易了。
-
-富恩特斯来到平台上与他作伴，因为富恩特斯正想打听点消息。
-
-「你以为发现了比利亚的尸首，会把他们引到这儿来抓我们吗？」
-
-===Original===
-
-“How do I know?” snapped Digby, “and what does it matter, anyway? We shall be gone in an hour.”
-
-“You will,” said the Spaniard pointedly, “but I shan’t. I have no machine to carry me out of the country, and neither has Xavier, though he is better off than I am﻿—he has the car. Couldn’t you take me?”
-
-“It is utterly impossible,” said Digby irritably. “They won’t be here tonight, and you needn’t worry yourself. Before the morning, you will have put a long way between you and Kennett Hall.”
-
-He spoke in Spanish, the language which the man was employing, but Fuentes was not impressed.
-
-===Chinese===
-
-「我怎么知道？」迪格比厉声说，「再说，这又有什么要紧？不出一个钟头我们就走了。」
-
-「你走得了，」西班牙人话里有话地说，「我可走不了。我没有机器载我出国，泽维尔也没有——不过他的处境比我强，他有那辆汽车。你就不能带上我？」
-
-「万万不能。」迪格比烦躁地说。「他们今夜到不了这儿，你犯不着自寻烦恼。天亮之前，你和肯尼特庄园之间就隔着老远的路程了。」
-
-他说的是西班牙语——那人用的正是这种语言——可富恩特斯不为所动。
-
-===Original===
-
-“What about that man?” He jerked his thumb to the west wing, and a thought occurred to Digby.
-
-Could he persuade his hitherto willing slave to carry out a final instruction?
-
-“He is your danger,” he said. “Do you realize, my dear Fuentes, that this man can bring us all to destruction? And nobody knows he is here, except you and me.”
-
-“And that ugly Englishman,” corrected Fuentes.
-
-===Chinese===
-
-「那个人怎么办？」他朝西厢那边翘了翘大拇指。迪格比灵机一动。
-
-他能不能说动这个至今百依百顺的奴才，去执行最后一道指令？
-
-「他正是你的祸患。」他说。「亲爱的富恩特斯，你可明白，这人能把我们统统毁了？除了你我，没有人知道他在这儿。」
-
-「还有那个丑陋的英国人。」富恩特斯纠正道。
-
-===Original===
-
-“Masters doesn’t know what has happened to him. We could tell him that he went with us!”
-
-He looked at the other keenly, but Fuentes was purposely stupid.
-
-“Now what do you say, my dear Fuentes,” said Digby, “shall we allow this man to live and give evidence against us, when a little knock on the head would remove him forever?”
-
-Fuentes turned his dark eyes to Digby’s, and he winked.
-
-===Chinese===
-
-「马斯特斯不知道他出了什么事。我们满可以说他是跟我们一起走的！」
-
-他目光锐利地盯着对方，富恩特斯却故意装傻。
-
-「怎么样，亲爱的富恩特斯，」迪格比说，「是让这人活着出庭指证我们，还是往他脑袋上轻轻一敲，叫他永远消失？」
-
-富恩特斯把那双黑眼睛转向迪格比，挤了挤眼。
-
-===Original===
-
-“Well, kill him, my dear Groat,” he mocked. “Do not ask me to stay behind and be found with the body, for I have a wholesome horror of English gaols, and an unspeakable fear of death.”
-
-“Are you afraid?” asked Digby.
-
-“As afraid as you,” said the Spaniard. “If you wish to kill him, by all means do so. And yet, I do not know that I would allow you to do that,” he mused, “for you would be gone and I should be left. No, no, we will not interfere with our courageous Englishman. He is rather a fine fellow.”
-
-Digby turned away in disgust.
-
-===Chinese===
-
-「好啊，杀了他吧，亲爱的格罗特。」他嘲弄道。「可别叫我留下来跟尸首一道被人撞见，我对英国的监狱怕得要命，对死亡更是怕得没法形容。」
-
-「你害怕了？」迪格比问。
-
-「跟你一样怕。」西班牙人说。「你想杀他，尽管动手。不过，我还真不知道该不该让你下手，」他沉吟道，「因为你会一走了之，被留下的是我。不，不，咱们别去招惹那位勇敢的英国人。他倒是条好汉。」
-
-迪格比厌恶地转过身去。
-
-===Original===
-
-The “fine fellow” at that moment had, by almost superhuman effort, raised himself to his feet. It had required something of the skill of an acrobat and the suppleness and ingenuity of a contortionist, and it involved supporting himself with his head against the wall for a quarter of an hour whilst he brought his feet to the floor; but he had succeeded.
-
-The day was wearing through and the afternoon was nearly gone before he had accomplished this result. His trained ear told him that the aeroplane was now nearly ready for departure, and once he had caught a glimpse of Digby wearing a lined leather jacket. But there was no sign of the girl. As to Eunice, he steadfastly kept her out of his thoughts. He needed all his courage and coolness, and even the thought of her, which, in spite of his resolution, flashed across his mind, brought him agonizing distress.
-
-He hopped cautiously to the window and listened. There was no sound and he waited until Bronson﻿—he guessed it was Bronson﻿—started the engines again. Then with his elbow he smashed out a pane of glass, leaving a jagged triangular piece firmly fixed in the ancient putty. Carefully he lifted up his bound hands, straining at the rope which connected them with the bonds about his feet, and which was intended to prevent his raising his hands higher than the level of his waist.
-
-By straining at the rope and standing on tiptoe, he brought the end of the connecting link across the sharp jagged edge of the glass. Two strokes, and the rope was severed. His hands were still bound and to cut through them without injury to himself was a delicate operation. Carefully he sawed away, and first one and then the other cord was cut through. His hands were red and swollen, his wrists had no power until he had massaged them.
-
-===Chinese===
-
-这时，那位「好汉」正凭着近乎超人的努力，使自己重新站了起来。这既需要几分杂技演员的功夫，又需要柔身术士的柔韧和机巧：他得用头顶住墙壁支撑身体，足足撑了一刻钟，才把双脚挪到地板上——但他成功了。
-
-等他大功告成，这一天已近尾声，下午差不多过完了。他那对训练有素的耳朵告诉他，飞机眼看就可以启程；有一回他还瞥见迪格比穿着一件夹里皮飞行服。可姑娘踪影全无。至于尤妮斯，他执意不去想她。他需要拿出全部的勇气和冷静；哪怕有关她的念头——不管他如何下定决心——在脑际一闪而过，也会给他带来难忍的痛楚。
-
-他小心翼翼地单脚蹦到窗边，侧耳细听。毫无声息，他便等着，直到布朗森——他猜那是布朗森——再次发动引擎。然后他用胳膊肘捣碎了一格窗玻璃，留下一块尖角嶙峋的三角碎片，牢牢嵌在年深日久的油灰里。他小心抬起被捆的双手，绷紧那根连接手腕与脚上绳圈的绳子——那绳子正是为了不让他把手抬过腰际而设的。
-
-他绷紧绳子，踮起脚尖，把连接处的绳头拉到玻璃锋利的锯齿边上。拉了两下，绳子断了。他的双手还捆着，要割断它们又不伤到自己，是桩精细活儿。他小心地来回锯磨，先割断一根，又割断另一根。他的双手红肿不堪，手腕一点儿力气也没有，揉搓了好一阵才使上劲。
-
-===Original===
-
-He snapped off the triangular piece of glass and applied it to the cords about his feet, and in a minute he was free. Free, but in a locked room. Still, the window-sash should not prove an insuperable obstacle. There was nothing which he could use as a weapon, but his handy feet smashed at the frames, only to discover that they were of iron. Jonathan Danton’s father had had a horror of burglars, and all the window-frames on the lower floor had been made in a foundry. The door was the only egress left and it was too stout to smash.
-
-He listened at the keyhole. There was no sound. The light was passing from the sky and night was coming on. They would be leaving soon, he guessed, and grew frantic. Discarding all caution, he kicked at the panels, but they resisted his heavy boots, and then he heard a sound that almost stopped his heart beating.
-
-A shrill scream from Eunice. Again and again he flung his weight at the door, but it remained immovable, and then came a shout from the ground outside. He ran to the window and listened.
-
-“They are coming, the police!”
-
-===Chinese===
-
-他掰断那块三角玻璃，拿去割脚上的绳索，不大一会儿便脱了身。脱了身，却还在一间上了锁的屋子里。不过，窗扇应该不至于成为无法逾越的障碍。屋里没有任何可以当武器使的东西，他只好用灵便的双脚踹砸窗框，这才发现窗框是铁铸的。乔纳森·丹顿的父亲当年对窃贼怕得厉害，底层所有的窗框都是在铸造厂里打造的。剩下的出路只有房门，可门太结实，砸不破。
-
-他把耳朵贴在锁孔上。没有一点声响。天光正从天际褪去，夜色将临。他们眼看就要动身了——他这么一想，急得几乎发狂。他把谨慎抛到脑后，抬脚猛踢门板，可沉重的靴子奈何它不得。就在这时，他听见一个声音，几乎叫他心跳停摆。
-
-尤妮斯一声尖利的惨叫。他一次又一次拿身子去撞门，门却纹丝不动。接着，外面地面上传来一声呼喊。他奔到窗边细听。
-
-「来了，警察来了！」
-
-===Original===
-
-It was the Spaniard’s throbbing voice. He had run until he was exhausted. Jim saw him stagger past the window and heard Digby say something to him sharply. There was a patter of feet and silence.
-
-Jim wiped the sweat from his forehead with the sleeve of his coat and looked round desperately for some means of getting out of the room. The fireplace! It was a big, old-fashioned fire-basket, that stood on four legs in a yawning gap of chimney. He looked at it; it was red with rust and it had the appearance of being fixed, but he lifted it readily. Twice he smashed at the door and the second time it gave way, and dropping the grate with a crash he flew down the passage out of the house.
-
-As he turned the corner he heard the roar of the aeroplane and above its drone the sound of a shot. He leapt the balustrade, sped through the garden and came in sight of the aeroplane as it was speeding from him.
-
-“My God!” said Jim with a groan, for the machine had left the ground and was zooming steeply up into the darkening sky.
-
-===Chinese===
-
-是那西班牙人突突直跳的嗓音。他一路狂奔，跑得筋疲力尽。吉姆看见他从窗前踉跄走过，听见迪格比厉声对他说了句什么。随后是一阵急促的脚步声，继而是寂静。
-
-吉姆用上衣袖子抹去额头上的汗，绝望地环顾四周，想找出一条出路。壁炉！那是一只老式的大炉栅，四条腿立在大敞的烟道口里。他打量着它：锈得通红，一副固定在原处的模样，可他一提便提了起来。他抡起炉栅砸门，砸了两下，第二下门便垮了；他当啷一声丢下炉栅，飞奔着穿过走廊，冲出宅子。
-
-他转过墙角时，听见了飞机的轰鸣，还听见轰鸣之上响了一枪。他跃过栏杆，疾速穿过花园，正好望见那架飞机正远远地离他而去。
-
-「我的天哪！」吉姆呻吟道，飞机已经离地，正陡直爬升，冲入渐浓的暮色里。
-
-===Original===
-
-And then he saw something. From the long grass near where the machine had been a hand rose feebly and fell again. He ran across to where he had seen this strange sight. In a few minutes he was kneeling by the side of Fuentes. The man was dying. He knew that long before he had seen the wound in his breast.
-
-“He shot me, señor,” gasped Fuentes, “and I was his friend﻿ ﻿… I asked him to take me to safety﻿ ﻿… and he shot me!”
-
-The man was still alive when the police came on the spot; still alive when Septimus Salter, in his capacity of Justice of the Peace, took down his dying statement.
-
-“Digby Groat shall hang for this, Steele,” said the lawyer; but Jim made no reply. He had his own idea as to how Digby Groat would die.
-
-===Chinese===
-
-接着他看见了什么。飞机原先停着的地方，深草丛中伸出一只手，无力地扬起，又落了下去。他朝那幕怪景奔过去。几分钟后，他已跪在富恩特斯身旁。这人快死了。早在看见他胸口的伤口之前，他就已经知道。
-
-「他开枪打了我，先生。」富恩特斯喘着气说，「我是他的朋友……我求他带我逃命……他却开枪打了我！」
-
-警察赶到现场时，这人还活着；塞普蒂默斯·索尔特以治安官的身份录下他的临终供述时，他还活着。
-
-「迪格比·格罗特这件事足够上绞架了，斯蒂尔。」律师说。可吉姆没有答话。迪格比·格罗特会怎么个死法，他自有主意。
-
-## XLIV / 四十四
-
-===Original===
-The lawyer explained his presence without preliminary, and Jim listened moodily.
-
-“I came with them myself because I know the place,” said Mr. Salter, looking at Jim anxiously. “You look ghastly, Steele. Can’t you lie down and get some sleep?”
-
-“I feel that I shall never sleep until I have got my hand on Digby Groat. What was it you saw in the paper? Tell me again. How did they know it was Villa?”
-
-“By a receipt in his pocket,” replied Salter. “It appears that Villa, probably acting on behalf of Digby Groat, had purchased from Maxilla, the Brazilian gambler, his yacht, the *Pealigo*﻿—”
-
-Jim uttered a cry.
-
-“That is where he has gone,” he said. “Where is the *Pealigo*?”
-
-===Chinese===
-律师开门见山，没一句寒暄就说明了自己为何在此，吉姆闷闷地听着。
-
-「我是亲自跟他们来的，因为这地方我认得。」索尔特先生说，一边焦急地打量着吉姆。「你脸色难看极了，斯蒂尔。就不能躺下睡一会儿么？」
-
-「不亲手抓住迪格比·格罗特，我怕是再也睡不成了。你在报上看到的是什么来着？再给我讲一遍。他们是怎么认出那是比利亚的？」
-
-「凭他口袋里的一张收据。」索尔特答道。「看来比利亚多半是替迪格比·格罗特出面，从巴西赌徒马克西拉（Maxilla）手里买下了他的游艇「皮亚里戈号」——」
-
-吉姆叫出了声。
-
-「他上那儿去了。」他说。「皮亚里戈号现在在哪儿？」
-
-===Original===
-“That I have been trying to find out,” replied the lawyer, shaking his head, “but nobody seems to know. She left Havre a few days ago, but what her destination was, nobody knows. She has certainly not put in to any British port so far as we can ascertain. Lloyd’s were certain of this, and every ship, whether it is a yacht, a liner, or a cargo tramp, is reported to Lloyd’s.”
-
-“That is where he has gone,” said Jim.
-
-“Then she must be in port,” said old Salter eagerly. “We can telegraph to every likely place﻿—”
-
-Jim interrupted him with a shake of his head.
-
-===Chinese===
-「我一直在打听的正是这个。」律师摇着头答道，「可似乎谁也不知道。几天前它驶离了勒阿弗尔（Havre），但目的地是哪儿，无人知晓。就我们所能查明，它肯定没有靠泊过任何英国港口。这一点劳合社（Lloyd’s）可以打包票——无论游艇、邮轮还是不定期货船，每一条船的动向都会报到劳合社。」
-
-「他上那儿去了。」吉姆说。
-
-「那它准是还泊在港里。」老索尔特急切地说。「我们可以给每一处可能的港口都拍电报——」
-
-吉姆摇了摇头，打断了他。
-
-===Original===
-“Bronson would land on the water and sink the machine. It is a very simple matter,” he said. “I have been in the sea many times and there is really no danger, if you are provided with life-belts, and are not strapped to the seat. It is foul luck your not coming before.”
-
-He walked wearily from the comfortable parlour of the inn where the conversation had taken place.
-
-“Do you mind if I am alone for a little while? I want to think,” he said.
-
-He turned as he was leaving the room.
-
-“In order not to waste time, Mr. Salter,” he said quietly, “have you any influence with the Admiralty? I want the loan of a seaplane.”
-
-Mr. Salter looked thoughtful.
-
-===Chinese===
-「布朗森会把飞机降落到水面上，再把机器沉掉。这不过是举手之劳的事。」他说。「我落过许多回海，只要备有救生衣、人没被绑在座位上，其实毫无危险。你们没能早来一步，真是倒霉透顶。」
-
-他疲惫地走出客栈那间舒适的客厅——方才这番话就是在那里说的。
-
-「让我一个人待一会儿，行吗？我要想一想。」他说。
-
-正要出门，他又回转身来。
-
-「为了不耽搁工夫，索尔特先生，」他轻声说，「您在海军部（the Admiralty）说得上话么？我想借一架水上飞机。」
-
-索尔特先生露出了深思的神情。
-
-===Original===
-“That can be fixed,” he said. “I will get on to the phone straight away to the Admiralty and try to get the First Sea Lord. He will do all that he can to help us.”
-
-Whilst the lawyer telephoned, Jim made a hasty meal. The pace had told on him and despair was in his heart.
-
-The knowledge that Digby Groat would eventually be brought to justice did not comfort him. If Eunice had only been spared he would have been content to see Digby make his escape, and would not have raised his hand to stop him going. He would have been happy even if, in getting away, the man had been successful in carrying off the girl’s fortune. But Eunice was in his wicked hands and the thought of it was unendurable.
-
-===Chinese===
-「这事好办。」他说。「我这就打电话给海军部，设法接通第一海务大臣（First Sea Lord）。凡是他帮得上的，他都会帮。」
-
-律师打电话的当口，吉姆匆匆吃了一餐。这一连串的奔忙拖垮了他，绝望沉甸甸地压在心头。
-
-即便明知迪格比·格罗特终有一天会被绳之以法，也不能给他丝毫安慰。只要尤妮丝能逃过这一劫，哪怕眼睁睁看着迪格比远走高飞，他也心甘情愿，绝不会抬一根手指去拦。就算那人脱身之际连姑娘的财产一并卷走，他也不会计较。可尤妮丝此刻正攥在那恶人手里，这个念头令他无法忍受。
-
-===Original===
-He was invited by the local police-sergeant to step across to the little lockup to interview the man Masters, who was under arrest, and as Mr. Salter had not finished telephoning, he crossed the village street and found the dour man in a condition of abject misery.
-
-“I knew he’d bring me into this,” he wailed, “and me with a wife and three children and not so much as a poaching case against me! Can’t you speak a word for me, sir?”
-
-Jim’s sense of humour was never wholly smothered and the cool request amused him.
-
-“I can only say that you tried to strangle me,” he said. “I doubt whether that good word will be of much service to you.”
-
-“I swear I didn’t mean to,” pleaded the man. “He told me to put the rope round your shoulders and it slipped. How was I to know that the lady wasn’t his wife who’d run away with you?”
-
-===Chinese===
-当地警察所的巡佐请他移步到那间小拘留所，见一见在押的马斯特斯；索尔特先生的电话还没打完，他便独自穿过村街，发现那个阴沉的汉子正一副愁苦不堪的可怜相。
-
-「我早知道他会把我拖进这号事里。」他哭丧着说，「我上有老婆、下有三个孩子，从前连桩偷猎的官司都没沾过！您就不能替我说句好话么，先生？」
-
-吉姆的幽默感从不曾完全泯灭，这个大言不惭的请求倒把他逗乐了。
-
-「我能说的只是：你想要勒死我。」他说。「这句好话能帮你多大忙，我可拿不准。」
-
-「我赌咒，我原先没那个意思。」那人央告道。「是他叫我把绳子套上您的肩膀，谁知绳子滑了。我哪知道那位太太不是跟您私奔出来的他家娘子？」
-
-===Original===
-“So that is the story he told you?” said Jim.
-
-“Yes, sir,” the man said eagerly. “I pointed out to Mr. Groat that the lady hadn’t a wedding-ring, but he said that he was married all right and he was taking her to sea﻿—”
-
-“To sea?”
-
-Masters nodded.
-
-“That’s what he said, sir﻿—he said she wasn’t right in her head and the sea voyage would do her a lot of good.”
-
-Jim questioned him closely without getting any further information. Masters knew nothing of the steamer on which Digby and his “wife” were to sail, or the port at which he would embark.
-
-===Chinese===
-「他跟你说的是这么一套？」吉姆道。
-
-「是这么一套，先生。」那人忙不迭地说。「我还向格罗特先生指出，那位太太手上没戴结婚戒指，可他咬定自己确已完婚，正要带她出海——」
-
-「出海？」
-
-马斯特斯点了点头。
-
-「他正是这么说的，先生——他说她脑子不大正常，出海走一趟能治好她许多病。」
-
-吉姆细细盘问了一通，再没有问出别的。迪格比要带着他的「太太」搭乘哪条轮船、从哪个港口上船，马斯特斯一概不知。
-
-===Original===
-Outside the police station Jim interviewed the sergeant.
-
-“I don’t think this man was any more than a dupe of Groat’s,” he said, “and I certainly have no charge to make against him.”
-
-The sergeant shook his head.
-
-“We must hold him until we have had the inquest on the Spaniard,” he said, and then, gloomily, “To think that I had a big case like this right under my nose and hadn’t the sense to see it!”
-
-Jim smiled a little sadly.
-
-“We have all had the case under our noses, sergeant, and we have been blinder than you!”
-
-===Chinese===
-在警察所外面，吉姆同巡佐谈了谈。
-
-「依我看，这人不过是上了格罗特的当、被他当枪使罢了。」他说，「我是绝不会对他提出什么控告的。」
-
-巡佐摇了摇头。
-
-「在对那个西班牙人的验尸审讯有了结果之前，我们只好先押着他。」他说完，又阴郁地补了一句：「想想吧，这么大一桩案子就摆在我眼皮子底下，我竟没那个眼力看出来！」
-
-吉姆笑了笑，笑意里带着些怅然。
-
-「这案子一直就压在我们大家鼻子底下，巡佐，我们这些人，瞎得比你还厉害呢！」
-
----
-
-===Original===
-The threat of a renewed dose of the drug had been sufficient to make Eunice acquiescent. Resistance, she knew, was useless. Digby could easily overpower her for long enough to jab his devilish needle into her arm.
-
-She had struggled at first and had screamed at the first prick from the needlepoint. It was that scream Jim had heard.
-
-“I’ll go with you; I promise you I will not give you any trouble,” she said. “Please don’t use that dreadful thing again.”
-
-Time was pressing and it would be easier to make his escape if the girl did not resist than if she gave him trouble.
-
-The propeller was ticking slowly round when they climbed into the fuselage.
-
-===Chinese===
-再挨一针那种药的威胁，已足以叫尤妮丝屈服。她知道反抗是无用的：迪格比不费什么力气就能按住她，腾出工夫把那支魔鬼似的针头扎进她的胳膊。
-
-起初她挣扎过，针尖头一下刺进去时她尖叫了一声。吉姆听见的就是那一声尖叫。
-
-「我跟你走，我答应你，绝不给你添麻烦。」她说。「求你，别再用那可怕的东西了。」
-
-时间紧迫，姑娘若不抵抗、不来搅局，他脱身也要容易得多。
-
-他们爬进机舱时，螺旋桨正慢悠悠地转着圈。
-
-===Original===
-“There is room for me, señor. There must be room for me!”
-
-Digby looked down into the distorted face of the Spaniard who had come running after him.
-
-“There is no room for you, Fuentes,” he said. “I have told you before. You must get away as well as you can.”
-
-“I am going with you!”
-
-To Digby’s horror, the man clung desperately to the side of the fuselage. Every moment was increasing their peril, and in a frenzy he whipped out his pistol.
-
-===Chinese===
-「有我的位子，先生。一定得有我的位子！」
-
-迪格比俯视着那个一路追跑过来的西班牙人扭曲的脸。
-
-「没有你的位子，富恩特斯。」他说。「我早跟你说过。你自己想法子逃命去吧。」
-
-「我就跟你走！」
-
-迪格比惊骇地看到，那人拼死扒住机身一侧不撒手。每拖一刻，险情便添一分，他狂乱之下唰地拔出了手枪。
-
-===Original===
-“Let go,” he hissed, “or I’ll kill you,” but still the man held on.
-
-There were voices coming from the lower path, and, in his panic, Digby fired. He saw the man crumple and fall and yelled to Bronson:
-
-“Go, go!”
-
-Eunice, a horrified spectator, could only stare at the thing which had been Digby Groat, for the change which had come over him was extraordinary. He seemed to have shrunk in stature. His face was twisted, like a man who had had a stroke of paralysis.
-
-===Chinese===
-「松手，」他嘶声狠道，「不然我毙了你。」可那人仍死抓着不放。
-
-下面的小径上传来人声，迪格比慌了神，扣动了扳机。他眼见那人瘫软倒下，便冲布朗森大喊：
-
-「走，走！」
-
-尤妮斯这个吓呆了的旁观者，只能怔怔盯住那个曾经是迪格比·格罗特的东西——他身上发生的变化实在非同小可。他仿佛整矮了一截，脸也扭歪了，活像个中了风的人。
-
-===Original===
-She thought this was the case, but slowly he began to recover.
-
-He had killed a man! The horror of this act was upon him, the fear of the consequence which would follow overwhelmed him and drove him into a momentary frenzy. He had killed a man! He could have shrieked at the thought. He, who had so carefully guarded himself against punishment, who had manoeuvred his associates into danger, whilst he himself stood in a safe place, was now a fugitive from a justice which would not rest until it had lain him by the heel.
-
-And she had seen him, she, the woman at his side, and would go into the box and testify against him! And they would hang him! In that brick-lined pit of which Jim Steele had spoken. All these thoughts flashed through his mind in a second, even before the machine left the ground, but with the rush of cold air and the inevitable exhilaration of flight, he began to think calmly again.
-
-===Chinese===
-她当真以为他中了风，可他又慢慢缓了过来。
-
-他杀了人！这桩罪行的恐怖攫住了他，对随之而来的后果的恐惧将他吞没，逼得他一时陷进癫狂。他杀了人！单是这么一想，他就要尖声叫出来。他——这个处处小心不让自己沾上刑责、惯于把同伙设计送进险地而自己稳站安全之所的人——如今成了在逃的凶犯，而那正义不将他缉拿归案，绝不肯罢休。
-
-而她看见了——她，他身边的这个女人——还会登上证人席，指证他！他们会绞死他！就在吉姆·斯蒂尔说起过的那个砖砌深坑里。这些念头一眨眼便从他脑中闪过——那时飞机还没有离地；但随着扑面的冷风和飞行必然带来的振奋，他又渐渐冷静下来，恢复了思考。
-
-## XLIX / 四十九
-
-===Original===
-A little smudge of smoke far away to the south sent Jim Steele racing away on a fool's errand, for the ship proved to be nothing more interesting than a fruit-boat which had ignored his wireless inquiry because the only man who operated the instrument was asleep in his bunk. Jim saw the character of the ship when he was within two miles of it, and banked over, cutting a diagonal course northwest.
-
-Once or twice he glanced back at his "passenger," but Inspector Maynard was thoroughly at home and apparently comfortable.
-
-Jim was growing anxious. At the longest he could not keep in the air for more than four hours, and two of those precious hours were already gone. He must leave himself sufficient "juice" to make the land and this new zigzag must not occupy more than half an hour.
-
-He had purposely taken the machine to a great height to enlarge his field of vision, and that meant a still further burden upon his limited supply of petrol.
-
-He was almost despairing when he saw in the far distance a tiny white arrow of foam﻿—the ship whose wake it was he could not see. His hand strayed to the key of his little wireless and he sent a message quivering through the ether. There was no response. He waited a minute and again the key clattered and clicked. Again a silence and he flashed an angry message. Then through his earpieces he heard a shrill wail of sound﻿—the steamer was responding.
-
-===Chinese===
-远方南面天上的一小抹烟迹，害得吉姆·斯蒂尔白跑了一趟：那艘船不过是条水果货轮，没什么稀奇，它之所以没理会他的无线电询问，只因船上唯一会摆弄那台机器的人正在铺位上呼呼大睡。离船还有两英里时，吉姆看清了它的底细，随即压坡侧转，取一道斜航线朝西北飞去。
-
-他有一两回回头瞟了眼自己的「乘客」，可探长梅纳德（Maynard）怡然自得，看样子相当舒坦。
-
-吉姆渐渐焦躁起来。撑到最长，他在空中也待不过四个钟头，而那宝贵的钟头已经过去了两个。他必须给自己留足返岸的「油料」，这新一轮的之字形搜索，断不能超过半个钟头。
-
-他有意把飞机拉到很高的地方，好扩大视野，可这意味着他那点有限的汽油又添了一层负担。
-
-他几乎要绝望了，恰在此时，极远处现出一小枝白箭羽似的浪花——拖出这道航迹的船却还望不见。他的手不由自主地摸到小无线电的电键，一通电文颤着穿过以太发了出去。没有回音。他等了一分钟，电键又噼里啪啦地响了一阵。依旧是一片沉寂，他气冲冲地又发出一通电文。随后，耳机里传来一声尖啸——轮船回话了。
-
-===Original===
-"What ship is that?"
-
-He waited, never doubting that he would learn it was some small merchant vessel. There was a whine, and then:
-
-"*P*-*e*-*a*-*l*-*i*-*g*-*o*," was the reply.
-
-===Chinese===
-「你是哪条船？」
-
-他等着，深信不疑对方会报出某条小商船的名号。耳机里呜地一响，接着：
-
-「*P*-*e*-*a*-*l*-*i*-*g*-*o*，」对方答道。
-
----
-
-===Original===
-Digby had gone forward to see what the men were doing who were swung over the side. He was delighted to discover that they were painting out the word *Pealigo* and were substituting *Malaga*.
-
-He went up to the captain in his most amiable mood.
-
-"That is a good thought of yours," he said, "changing the name, I mean."
-
-The captain nodded.
-
-"By your orders, of course," he said.
-
-"Of course," smiled Digby, "by my orders."
-
-===Chinese===
-迪格比早先已到船头去了，看那些吊在舷外作业的人在干什么。他欣喜地发现，他们正在漆掉「皮亚里戈」（*Pealigo*）几个字，改漆成「马拉加」（*Malaga*）。
-
-他一副再和气不过的神气，走到船长跟前。
-
-「你这个念头出得好，」他说，「我是说改船名这事。」
-
-船长点点头。
-
-「自然是奉你的命令。」他说。
-
-「自然，」迪格比微笑道，「奉我的命令。」
-
-===Original===
-All the time he was standing there chatting to the Brazilian he noticed that the man constantly turned his eyes to the north, scanning the sky.
-
-"You don't think that the aeroplane will come so far out, do you? How far are we from the coast?"
-
-"We are a hundred and twelve miles from the English coast," said the skipper, "and that isn't any great distance for a seaplane."
-
-Digby with unusual joviality slapped him on the back.
-
-"You are getting nervous," he said. "He won't come now."
-
-===Chinese===
-他站在那里同这个巴西人攀谈的当口，始终留意到对方的眼珠不住地往北瞟，扫视着天空。
-
-「你总不至于以为那飞机会追到这么远的海上来吧？我们离海岸有多远？」
-
-「我们离英国海岸一百一十二英里，」船长说，「对一架水上飞机来说，这点路程算不得什么。」
-
-迪格比一反常态地兴致高涨，拍了拍他的后背。
-
-「你紧张起来了，」他说。「他如今是不会来的了。」
-
-===Original===
-A man had come on to the bridge whom Digby recognized as the wireless operator. He handed a message to the captain, and he saw the captain's face change.
-
-"What is it?" he asked quickly.
-
-Without a word the man handed the written slip:
-
-> "Ship heading south, send me your name and number."
-
-"Who is it from?" asked Digby, startled at this voice from nowhere.
-
-===Chinese===
-有个人上了驾驶台，迪格比认出是那报务员。他把一封电文递给船长，迪格比眼见船长的脸色变了。
-
-「什么事？」他急急问道。
-
-那人一言不发，递过那张抄好的电条：
-
-> 「向南航行的船只，报上你的船名和编号。」
-
-「这是谁发来的？」迪格比问，这凭空而至的声音叫他吃了一惊。
-
-===Original===
-The captain, supporting his telescope against a stanchion, scanned the northern skies.
-
-"I see nothing," he said with a frown. "Possibly it came from one of the land stations; there is no ship in sight."
-
-"Let us ask him who he is," said Digby.
-
-The three went back to the wireless room and the operator adjusted his earpieces. Presently he began writing, after a glance up at the captain, and Digby watched fascinated the movements of the pencil.
-
-> "Heave to. I am coming aboard you."
-
-"What does it mean?" said Digby.
-
-===Chinese===
-船长把望远镜支在栏杆立柱上，扫视北面的天空。
-
-「我什么也看不见。」他皱着眉说。「或许是从哪个陆上电台发来的；视野里一条船也没有。」
-
-「那就问问他是什么人。」迪格比说。
-
-三人回到无线电室，报务员戴好耳机。不多时，他抬头朝船长望了一眼，便动笔写了起来，迪格比出神地盯着那支铅笔的动静。
-
-> 「停船。我这就到你船上来。」
-
-「这是什么意思？」迪格比说。
-
-===Original===
-The captain went out on the deck and again made a careful examination of the sky.
-
-"I can't understand it," he said.
-
-"The signal was close, senhor captain﻿—it was less than three miles away," broke in the operator.
-
-The captain rubbed his nose.
-
-"I had better stop," he said.
-
-===Chinese===
-船长走到甲板上，又仔细察看了一遍天空。
-
-「我闹不明白。」他说。
-
-「信号离得很近，船长先生——不到三英里。」报务员插嘴道。
-
-船长揉了揉鼻子。
-
-「我最好还是停船。」他说。
-
-===Original===
-"You'll do nothing of the kind," stormed Digby.
-
-"You'll go on until I tell you to stop."
-
-They returned to the bridge, and the captain stood with one hand on the telegraph, undecided.
-
-And then right ahead of them, less than half a mile away, something fell into the water with a splash.
-
-"What was that?" said Digby.
-
-He was answered immediately. From the place where the splashing had occurred arose a great mass of billowing smoke which sped along the sea, presenting an impenetrable veil. Smoke was rising from the sea to their right, and the captain, shading his eyes, looked up. Directly over them it seemed was a silvery shape, so small as to be almost invisible if the sun had not caught the wing-tips and painted them silver.
-
-===Chinese===
-「这种事你想都别想，」迪格比大发雷霆。
-
-「你只管往前开，等我叫你停再停。」
-
-他们回到驾驶台，船长一只手按在车钟上，迟疑不决。
-
-就在这时，正前方不到半英里的地方，有什么东西扑通一声落进了水里。
-
-「那是什么？」迪格比说。
-
-回答立刻就有了。落水处腾起一大团翻滚的浓烟，贴着海面疾扫过去，织成一道无法穿透的帷幕。他们右方的海面上也有烟升起，船长手搭凉棚，抬头仰望。他们的正上方似乎悬着一个银色的东西，小得几乎看不见，若不是太阳照上翼尖、给它们涂了一层银光的话。
-
-===Original===
-"This, my friend," said the captain, "is where many things happen." He jerked over the telegraph to stop.
-
-"What is it?" asked Digby.
-
-"It was a smoke-bomb, and I prefer a smoke-bomb half a mile away to a real bomb on my beautiful ship," said the captain.
-
-For a moment Digby stared at him, and then with a scream of rage he sprang at the telegraph and thrust it over to full-ahead. Immediately he was seized from behind by two sailors, and the captain brought the telegraph back to its original position.
-
-"You will signal to the senhor aviator, to whom you have already told the name of the ship, if you have obeyed my orders," he said to the operator, "and say that I have put Mr. Digby Groat in irons!"
-
-And five minutes later this statement was nearly true.
-
-===Chinese===
-「我的朋友，」船长说，「这可是个多事之地。」他一把扳过车钟，打到停车。
-
-「那是什么？」迪格比问。
-
-「是颗烟雾弹。烟雾弹落在半英里外，总比真炸弹落到我这条漂亮的船上强。」船长说。
-
-迪格比瞪着他看了片刻，随即狂怒地尖叫一声，扑向车钟，把它推到全速前进。转瞬便有两名水手从背后把他抓住了，船长又把车钟扳回原位。
-
-「你去给那位飞行员先生发个信号——你要是奉了我的命令，就已经把船名告诉他了，」他对报务员说，「并且告诉他，我已经给迪格比·格罗特先生戴上了镣铐！」
-
-五分钟后，这句话差不多就成了事实。
-
-===Original===
-Down from the blue dropped that silvery dragonfly, first sweeping round the stationary vessel in great circles until it settled like a bird upon the water close to the yacht's side.
-
-The captain had already lowered a boat, and whilst they were fixing the shackles on a man who was behaving like a raving madman in his cabin below, Jim Steele came lightly up the side of the ship and followed the captain down the companionway.
-
-Above the rumble of the yacht's machinery Eunice had heard the faint buzz of the descending seaplane, but had been unable to distinguish it until the yacht stopped, then she heard it plainly enough and ran to the porthole, pulling aside the silk curtain.
-
-===Chinese===
-那只银色的蜻蜓从蓝天上俯冲而下，先绕着停住的船兜了几个大圈，然后像一只鸟似的落在游艇船舷近旁的水面上。
-
-船长早已放下一条小艇，趁着人们在下面舱室里给一个疯子般狂喊乱叫的人上镣铐的工夫，吉姆·斯蒂尔轻捷地攀上船舷，跟着船长走下了舱梯。
-
-游艇机器的隆隆声之上，尤妮斯原本隐约听见那架水上飞机降落下来的嗡嗡声，却分辨不出，直到游艇停了车，她这才听得真真切切，奔到舷窗前，拉开了丝帘。
-
-===Original===
-Yes, there it was, a buzzing insect of a thing, that presently passed out of sight on the other side. What did it mean? What did it mean, she wondered. Was it﻿—and then the door flew open and a man stood there. He was without collar or waistcoat, his hair was rumpled, his face bleeding, and one link of a steel handcuff was fastened about his wrist. It was Digby Groat, and his face was the face of a devil.
-
-She shrank back against the bed as he came stealthily toward her, the light of madness in his eyes, and then somebody else came in, and he swung round to meet the cold level scrutiny of Jim Steele.
-
-With a yell like a wild beast, Digby sprang at the man he hated, but the whirling steel of the manacle upon his hand never struck home. Twice Jim hit him, and he fell an inert heap on the ground. In another second Eunice was in her lover's arms, sobbing her joy upon the breast of his leather jacket.
-
-===Chinese===
-是的，就在那里，一个嗡嗡作响的小虫子似的东西，不一会儿便从另一侧驶出了视线。这意味着什么？这意味着什么呢，她想。难道是——就在这时，房门猛地开了，一个人站在门口。他没戴领子，也没穿背心，头发蓬乱，脸上淌着血，手腕上还扣着一只钢手铐的链环。是迪格比·格罗特，那张脸是一张魔鬼的脸。
-
-他眼里燃着疯狂的光，蹑手蹑脚地朝她逼来，她退缩到床边，这时又进来一个人，他霍地转身，迎上吉姆·斯蒂尔那道冷冷地直射过来的审视。
-
-迪格比野兽般一声狂吼，朝他恨的那个人扑去，可他手上抡起的那截钢镣终究没能落到实处。吉姆两拳打去，他便瘫作一堆死肉倒在地上。转眼之间，尤妮斯已扑进情人的怀抱，伏在他皮夹克的胸口，把满心的欢喜哭了出来。
-
-## XLV / 四十五
-
-===Original===
-
-Bronson had killed him, that was the comforting defence. Bronson, who was now guiding him to safety, and who would, if necessary, give his life for him. Bronson should bear the onus of that act.
-
-They were well up now, and the engines were a smooth *b‑r‑r!* of sound. A night wind was blowing and the plane rocked from side to side. It made the girl feel a little sick, but she commanded her brain to grow accustomed to the motion, and after a while the feeling of nausea wore off.
-
-They could see the sea now. The flashing signals of the lighthouses came from left and right. Bristol, a tangle of fiery spots, lay to their left, and there were tiny gleams of light on the river and estuary.
-
-They skirted the northern shore of the Bristol Channel and headed west, following the coastline. Presently the machine turned due south, leaving behind them the land and its girdle of lights. Twenty minutes later Bronson fired his signal pistol. A ball of brilliant green fire curved up and down and almost immediately, from the sea, came an answering signal. Digby strapped the girl’s life-belt tighter, and saw to the fastening of his own.
-
-“Fix my belt.” It was Bronson shouting through the telephone, and Digby, leaning forward, fastened the life-belt about the pilot’s waist. He fastened it carefully and added a stout strap, tying the loose end of the leather in a knot.
-
-Down went the machine in a long glide toward the light which still burnt, and now the girl could see the outlines of the graceful yacht and the green and red lights it showed.
-
-===Chinese===
-
-是布朗森杀了他——这就是那句聊以自慰的辩词。布朗森此刻正领着他飞向安全之地，必要时甘愿为他舍出性命。这笔血债，就让布朗森去背负吧。
-
-此刻他们已升上高空，引擎的声响化作平稳的一串「噗噗」声。夜风劲吹，机身左右摇摆。姑娘觉得有点恶心，但她强令自己的头脑习惯这种颠簸，过了一阵，晕眩感便退去了。
-
-现在他们望得见大海了。左右两侧都传来灯塔闪烁的信号。布里斯托尔像一团纠结的火点，躺在他们左翼，河面与河口上闪着细碎的微光。
-
-他们掠过布里斯托尔海峡的北岸，循着海岸线向西飞去。不多时，机身转向正南，把陆地和陆地那一圈灯环抛在了身后。二十分钟后，布朗森打出信号枪。一团璀璨的绿火划着弧线腾起又落下；几乎同时，海面上传来了回应的信号。迪格比把姑娘的救生带勒紧了些，又把自己那条系牢。
-
-「把我的带子系上。」是布朗森在传话筒里喊。迪格比俯身向前，把救生带系上飞行员的腰。他系得非常仔细，还另添了一条结实的皮带，把皮革的松头打成了结。
-
-机身一沉，长长的滑翔直向那点仍在燃烧的灯光降去；这时姑娘已能看清那艘秀美游艇的轮廓，以及艇上亮出的红绿两色灯。
-
-===Original===
-
-They made a circle, coming lower and lower every second, until they were spinning about the yacht not more than a dozen feet from the sea. Bronson shut off his engines and brought the machine upon the water, less than fifty feet from the waiting boat.
-
-Instantly the aeroplane sank under them, leaving them in the sea. It was a strange sensation, thought the girl, for the water was unusually warm.
-
-She heard a shriek and turned, and then Digby caught her hand.
-
-“Keep close to me,” he said in a whimpering voice; “you might be lost in the darkness.”
-
-She knew that he was thinking of himself. A light flared from the oncoming boat, and she looked round. In spite of herself, she asked:
-
-“Where is the man?”
-
-===Chinese===
-
-他们兜了个圈子，一秒比一秒降得更低，直到围着游艇盘旋，离海面不过十几英尺。布朗森关掉引擎，让机身落到水面上，离那只等候的小艇不到五十英尺。
-
-转眼间飞机便在他们身下沉没，把他们撂进了海里。这感觉真怪，姑娘心想，因为海水暖得出奇。
-
-她听见一声惨叫，回过头去，这时迪格比一把攥住了她的手。
-
-「贴紧我。」他用带着哭腔的声音说，「黑暗里你会走失的。」
-
-她知道他惦记的是他自己。驶来的小艇上亮起一盏灯，她四下张望，不由得问道：
-
-「那个人呢？」
-
-===Original===
-
-Bronson was nowhere in sight. Digby did not trouble to turn his head or answer. He reached up and gripped the gunwale of the boat and in a minute Eunice was lifted out of the water. She found herself in a small cutter which was manned by brown-faced men, whom she thought at first were Japanese.
-
-“Where is Bronson?” she asked again in a panic, but Digby did not reply. He sat immovable, avoiding her eyes, and she could have shrieked her horror. Bronson had gone down with the aeroplane! The strap which Digby had fastened about his waist, he had cunningly attached to the seat itself, and had fastened it so that it was impossible for the pilot to escape.
-
-He was the first up the gangway on to the white deck of the yacht, and turning, he offered his hand to her.
-
-“Welcome to the *Pealigo*,” he said in his mocking voice.
-
-Then it was not fear that had kept him silent. She could only look at him.
-
-===Chinese===
-
-哪儿也看不见布朗森的影子。迪格比懒得回头，也懒得回答。他伸手抓住小艇的舷缘，转眼间尤妮斯就被从水里拉了上去。她发现自己坐在一条小艇上，操艇的是些棕色面孔的汉子，起初她还以为是日本人。
-
-「布朗森在哪儿？」她又惊慌地问了一遍，迪格比却不答。他一动不动地坐着，避开她的目光，她简直要惊叫出声。布朗森跟飞机一同沉下去了！迪格比系在他腰上的那条皮带，早被他狡诈地拴在了座椅上，而且系得让飞行员根本无从脱身。
-
-他第一个登上舷梯，走上游艇白色的甲板，回过身来向她伸出手。
-
-「欢迎登上皮亚里戈号。」他用他那讥诮的腔调说。
-
-这么说，方才让他缄口不言的并不是恐惧。她只能怔怔地望着他。
-
-===Original===
-
-“Welcome to the *Pealigo*, my little bride,” he said, and she knew that the man who had not hesitated to murder his two comrades in cold blood would have no mercy on her.
-
-A white-coated stewardess came forward, and said something in a language which Eunice did not understand. She gathered that the woman was deputed to show her the way to the cabin. Glad to be free from the association of Digby, she passed down the companionway, through a lobby panelled in rosewood, into a cabin, the luxury of which struck her, even though her nerves were shattered, and she was incapable of taking an interest in anything outside the terrible fact that she was alone on a yacht with Digby Groat.
-
-Extravagance had run riot here, and the Brazilian must have lavished a fortune in the decoration and appointments.
-
-The saloon ran the width of the ship and was as deep as it was broad. Light was admitted from portholes cunningly designed, so that they had the appearance of old-fashioned casement windows. A great divan, covered in silk, ran the length of the cabin on one side, whilst the other was occupied by a silver bedstead, hung with rose silk curtains. Rose-shaded lights supplied the illumination, and the lamps were fashioned like torches and were held by beautiful classical figures placed in niches about the room.
-
-She came to the conclusion that it was a woman’s room and wondered if there were any other women on board but the stewardess. She asked that woman, but apparently she knew no English, and the few words in Spanish which she had learnt did not serve her to any extent.
-
-===Chinese===
-
-「欢迎登上皮亚里戈号，我的小新娘。」他说。她心里明白：这个连自己的两个同伙都毫不迟疑、冷血杀害的人，对她也决不会有半分怜悯。
-
-一位白衣女侍走上前来，用尤妮斯听不懂的语言说了几句。她猜这女人是奉命引她去舱房的。能摆脱迪格比的纠缠再好不过，她顺着升降口的梯子走下去，穿过一间镶着花梨木壁板的门厅，走进一间舱房。尽管她神经已经崩溃，尽管除了「自己与迪格比·格罗特单独待在一艘游艇上」这个可怕的事实，她对什么都提不起兴致，这舱房的奢华仍令她震动。
-
-这里的奢华泛滥无度，那位巴西船主在装潢陈设上一定一掷千金。
-
-这间大厅横贯船身的全宽，进深与宽度相当。光线从设计巧妙的舷窗透入，那些舷窗看上去就像老式的竖铰窗。一侧沿舱壁通长摆着一张罩着丝绸的长沙发，另一侧则是一张银床，悬着玫瑰色丝幔。照明用的是罩着玫瑰色灯罩的灯，灯盏塑成火炬模样，由嵌在四壁壁龛里的美丽古典人像擎着。
-
-她断定这是一间女人的房间，心里纳闷船上除了那女侍之外还有没有别的女人。她问那女人，可对方显然不懂英语，而她学过的那几句西班牙语也全然派不上用场。
-
-===Original===
-
-The suite was complete, she discovered, for behind the heavy silken curtains at the far end of the cabin there was a door which gave to a small sitting-room and a bathroom. It must be a woman’s. In truth, it was designed especially by Señor Maxilla for his own comfort.
-
-Lying on the bed was a complete change of clothing. It was brand-new and complete to the last detail. Digby Groat could be very thorough.
-
-She dismissed the woman, and bolting the door, made a complete change, for the third time since she had left Grosvenor Square.
-
-The boat was under way now. She could feel the throb of its engines, and the slight motion that it made in the choppy sea. The *Pealigo* was one of the best sea boats afloat, and certainly one of the fastest yachts in commission.
-
-She had finished her changing when a knock came at the door and she opened it to find Digby standing on the mat.
-
-===Chinese===
-
-她发现这套舱房一应俱全，因为舱房尽头厚厚的丝帘后面有一扇门，通向一间小起居室和一间浴室。这一定是女人用的房间。其实，这是马克西拉先生特意为自己的舒适设计的。
-
-床上放着一整套换洗衣裳，崭新崭新的，直到最后一处细节都齐备。迪格比·格罗特做起事来可以非常周全。
-
-她打发走那女人，闩上门，从头到脚换了一身——自离开格罗夫纳广场以来，这已是第三回。
-
-船已经开动了。她能觉出引擎的震动，觉出船在浪头起伏的海面上轻微的摇晃。皮亚里戈号是当今海上航船中最耐浪的之一，也确实是现役游艇中最快的之一。
-
-她刚换好衣裳，门上便响起敲门声；她开了门，只见迪格比站在门垫上。
-
-===Original===
-
-“You had better come and have some dinner,” he said. He was quite his old self, and whatever emotions had disturbed him were now completely under control.
-
-She shrank back and tried to close the door, but now he was not standing on ceremony. Grasping her arm roughly, he dragged her out into the passage.
-
-“You’re going to behave yourself while you’re on this ship,” he said. “I’m master here, and there is no especial reason why I should show you any politeness.”
-
-“You brute, you beast!” she flamed at him, and he smiled.
-
-“Don’t think that because you’re a woman it is going to save you anything in the way of punishment,” he warned her. “Now be sensible and come along to the dining-saloon.”
-
-“I don’t want to eat,” she said.
-
-===Chinese===
-
-「你最好来吃点晚饭。」他说。他又完全是老样子了，方才搅扰他的无论什么情绪，如今都已收束得服服帖帖。
-
-她缩身后退，想关上门，可这会儿他不讲客套了。他粗鲁地抓住她的胳膊，把她拖进走廊。
-
-「在这条船上，你给我放规矩点。」他说，「这里我做主，我没有丝毫理由要对你讲礼数。」
-
-「你这恶棍，你这畜生！」她冲他发起火来，他却微微一笑。
-
-「别以为你是个女人，就能在受罚上讨到什么便宜。」他警告她，「放聪明点，跟我上餐厅去。」
-
-「我不想吃东西。」她说。
-
-===Original===
-
-“You will come into the dining-saloon whether you want to or not.”
-
-The saloon was empty save for the two and a dark-skinned waiter, and, like her own cabin, it was gorgeously decorated, a veritable palace in miniature, with its dangling electrolier, its flowers, and its marble mantelpiece at the far end.
-
-The table was laid with a delicious meal, but Eunice felt she would choke if she took a morsel.
-
-“Eat,” said Digby, attacking the soup which had been placed before him.
-
-She shook her head.
-
-“If you don’t,” and his eyes narrowed, “if you don’t, my good soul, I will find a way of making you eat,” he said. “Remember,” he put his hand in his pocket, pulled out the hateful little black case (it was wet, she noticed) and laid it on the table, “at any rate, you will be obedient enough when I use this!”
-
-===Chinese===
-
-「不管你想不想，你都得进餐厅。」
-
-餐厅里除了他们二人，只有一个黑皮肤侍者；同她那间舱房一样，这里也装点得富丽堂皇，俨然一座微缩的宫殿——垂悬的吊灯、四处的鲜花，还有尽头那座大理石壁炉。
-
-桌上摆好了一席美餐，可尤妮斯觉得，一口下去自己都会噎住。
-
-「吃。」迪格比说着，动手喝起摆在他面前的汤。
-
-她摇了摇头。
-
-「你要是不吃，」他眯起眼睛，「你要是不吃，我的好人儿，我自有法子叫你吃下去。」他说。「记住，」他把手伸进口袋，掏出那只可恶的小黑盒（她注意到盒子是湿的），搁在桌上，「不管怎样，等我用上这家伙，你准会乖乖听话！」
-
-===Original===
-
-She picked up her spoon meekly and began to drink the soup, and he watched her with an amused smile.
-
-She was surprised to find how hungry she was, and made no attempt to deny the chicken en casserole, nor the sweet that followed, but resolutely she refused to touch the wine that the steward poured out for her, and Digby did not press her.
-
-“You’re a fool, you know, Eunice.” Digby lit a cigar without asking permission, and leaning back in his chair, looked at her critically. “There is a wonderful life ahead for you if you are only intelligent. Why worry about a man like Steele? A poor beggar, without a penny in the world﻿—”
-
-“You forget that I have no need of money, Mr. Groat,” she said with spirit. Any reference to Jim aroused all that was savage in her. “I have not only the money which you have not stolen from my estate, but when you are arrested and in prison, I shall recover all that you have now, including this yacht, if it is yours.”
-
-Her answer made him chuckle.
-
-“I like spirit,” he said. “You can’t annoy me, Eunice, my darling. So you like our yacht﻿—our honeymoon yacht?” he added.
-
-===Chinese===
-
-她温顺地拿起汤匙，开始喝汤，他则带着觉得有趣的笑意望着她。
-
-她惊讶地发现自己竟那么饿，那道炖鸡和随后的甜点都来者不拒，可侍者为她斟的酒她坚决不碰，迪格比也没有勉强她。
-
-「你是个傻瓜，知道吗，尤妮斯。」迪格比也不问一声，自顾自点上一支雪茄，往椅背上一靠，用挑剔的眼光打量她。「只要你脑子活络些，眼前有的是美妙的日子。何必为一个斯蒂尔那样的男人操心？一个穷要饭的，天底下连一个便士也没有——」
-
-「你忘了，我根本不需要钱，格罗特先生。」她气性十足地说。任何提到吉姆的话，都会唤起她全部的野性。「我不但握有你还没能从我产业里偷走的那些钱，等你被捕下狱，你如今占着的一切我都要追回来，包括这艘游艇——如果它真是你的话。」
-
-她的回答倒引得他咯咯直笑。
-
-「我就喜欢有脾气的。」他说，「你气不着我，尤妮斯，我的宝贝。这么说，你喜欢咱们这条船——咱们的蜜月游艇？」他又添了一句。
-
-===Original===
-
-To this she made no reply.
-
-“But suppose you realized how much I love you”﻿—he leant over and caught her hand in both of his and his eyes devoured her. “Suppose you realize that, Eunice, and knew I would give my life﻿—my very soul﻿—to make you happy, wouldn’t that make a difference?”
-
-“Nothing would make a difference to my feelings, Mr. Groat,” she said. “The only chance you have of earning my gratitude is to put in at the nearest port and set me ashore.”
-
-“And where do I set myself?” he asked coolly. “Be as intelligent as you are beautiful, Eunice. No, no, I shall be very glad to make you happy so long as I get a little of the happiness myself, but I do not risk imprisonment and death﻿—” He shivered, and hated himself that he had been surprised into this symptom of fear, and hated her worse for having noticed it.
-
-“Where are we going?” she asked.
-
-“We are bound for South America,” said Digby, “and it may interest you to learn that we are following a track which is not usually taken by the South American traffic. We shall skirt Ireland and take what the mariners call the western ocean route, until we are within a thousand miles of Long Island, when we shall turn due south. By this way we avoid being sighted by the American ships, and we also avoid﻿—” The man who came in at that moment, Eunice thought, must be the captain.
-
-===Chinese===
-
-对这话她不作回答。
-
-「可要是你明白我有多爱你呢？」——他探过身来，双手把她的一只手攥住，那双眼睛几乎要把她吞了下去。「要是你明白了这一点，尤妮斯，知道我肯舍出性命——舍出灵魂——来让你幸福，难道那也不会让你改观吗？」
-
-「什么都改变不了我的心意，格罗特先生。」她说，「你想赢得我的感激，唯一的指望就是在最近的港口靠岸，把我送上岸去。」
-
-「那把我自己安顿到哪儿去？」他冷冷地问。「让你的头脑也像你的容貌一样出众吧，尤妮斯。不，不，只要我自己也能分到一点甜头，我是很乐意让你幸福的，可我不肯拿监禁和死亡去冒险——」他打了个寒噤，恨自己竟猝不及防露出这副怯态，更恨她把这看在了眼里。
-
-「我们要去哪儿？」她问。
-
-「我们的目的地是南美洲。」迪格比说，「也许你有兴趣知道，我们走的这条航线，开往南美的船只通常是不走的。我们将掠过爱尔兰，走水手们所说的『西大洋航线』，直到距长岛不足一千英里，再转向正南。这样既躲得开美国船只的望哨，我们也躲得开——」这时走进来的那个人，尤妮斯想，准是船长。
-
-===Original===
-
-He wore three rings of gold about his wrist, but he was not her ideal of a seaman. Undersized, lame in one foot, his parchment face and stiff black hair almost convinced her that this was a Japanese boat after all.
-
-“You must meet the captain,” said Digby, introducing him, “and you had better make friends with him.”
-
-Eunice thought that the chances of her making friends with that uncompromising little man were remote.
-
-“What is it, captain?” asked Digby in Portuguese.
-
-“We have just picked up a wireless; I thought you’d like to see it.”
-
-===Chinese===
-
-他腕上套着三只金环，可他全然不是她理想中水手的模样。个子矮小，一只脚跛着，那张羊皮纸似的脸和一头硬邦邦的黑发，几乎让她认定这终究是条日本船。
-
-「你得见见船长。」迪格比介绍道，「你最好跟他交个朋友。」
-
-尤妮斯觉得，自己要同那个不容分说的小个子交上朋友，机会实在渺茫。
-
-「什么事，船长？」迪格比用葡萄牙语问。
-
-「我们刚收到一份无线电报；我想您该看一看。」
-
-===Original===
-
-“I had forgotten we had wireless,” said Digby as he took the message from the man’s hand.
-
-It was ill-spelt, having been written by a Brazilian who had no knowledge of English and had set down the message letter by letter as he received it. Slipping the errors of transmission, Digby read:
-
-> “To all ships westward, southward, and homeward bound. Keep a sharp look out for the yacht *Pealigo* and report by wireless, position and bearing, to Inspector Rite, Scotland Yard.”
-
-Eunice did not understand what they were talking about, but she saw a frown settle on Digby’s forehead, and guessed that the news was bad. If it was bad for him, then it was very good for her, she thought, and her spirits began to rise.
-
-“You had better go to bed, Eunice,” said Digby. “I want to talk to the captain.”
-
-===Chinese===
-
-「我都忘了咱们船上有无线电。」迪格比说着，从那人手里接过电报。
-
-电文拼写错讹百出——收电的巴西人不懂英语，是照着字母一个一个记下来的。迪格比略过传抄的错误，读道：
-
-> 「致所有西行、南行及返航英国的船只：密切搜索游艇皮亚里戈号，一经发现，立即以无线电报告其方位与航向，呈苏格兰场赖特探长。」
-
-尤妮斯听不懂他们在说些什么，可她看见一道愁纹落上迪格比的额头，猜到这消息不妙。于他不利，便是于她大吉，她想，精神也随之振作起来。
-
-「你最好去睡吧，尤妮斯。」迪格比说，「我要跟船长谈谈。」
-
-===Original===
-
-She rose, and only the captain rose with her.
-
-“Sit down,” said Digby testily. “You are not here to do the honours to Mrs. Digby Groat.”
-
-She did not hear the last words, for she was out of the saloon as quickly as she could go. She went back to her own cabin, shut the door, and put up her hand to shoot home the bolt, but while she had been at dinner somebody had been busy. The bolt was removed and the key of the door was gone!
-
-===Chinese===
-
-她站起身，随她起立的只有船长一人。
-
-「坐下。」迪格比不耐烦地说，「用不着你对迪格比·格罗特太太尽什么地主之谊。」
-
-最后那几个字她没有听见，因为她早已飞快地出了餐厅。她回到自己的舱房，关上门，抬手要推上门闩，却发现趁她吃饭的当口有人动过了手脚——门闩被卸了下来，门上的钥匙也不见了！
-
-## XLVI / 四十六
-
-===Original===
-Eunice stared at the door. There was no mistake. The bolts had recently been removed and the raw wood showed where the screws had been taken out.
-
-The *Pealigo* was rolling now, and she had a difficulty in keeping her balance, but she made her way round the cabin, gathering chairs, tables, everything that was movable, and piling them up against the door. She searched the drawers of the bureau for some weapon which might have been left by its former occupant, but there was nothing more formidable than a golden-backed hairbrush which the plutocratic Maxilla had overlooked.
-
-The bathroom yielded nothing more than a long-handled brush, whilst her sitting-room made no return for her search.
-
-She sat watching the door as the hours passed, but no attempt was made to enter the cabin. A bell rang at intervals on the deck: she counted eight. It was midnight. How long would it be before Digby Groat came?
-===Chinese===
-尤妮斯死死盯着那扇门。没有弄错。门闩是新近拆去的，螺丝起出的地方露出白生生的木茬。
-
-皮亚里戈号（*Pealigo*）此刻摇晃起来，她连站稳都吃力，却还是扶着东西绕舱一周，把椅子、桌子，一切搬得动的物件统统收拢来，堆在门后。她翻遍了写字台的抽屉，想找一件前任船主可能落下的家伙，可翻来翻去，只有一把金背发刷还算唬人——那是豪阔的马克西拉（Maxilla）漏下的。
-
-浴室里也只寻出一把长柄刷子，至于外间的客厅，更搜不出半点东西。
-
-她坐着盯住那扇门，钟点一个一个过去，却始终没有人来动这扇门。甲板上的钟声隔一阵敲一回：她数到八下。已是午夜。还要多久，迪格比·格罗特才会来？
-
-===Original===
-At that moment a pale-faced Digby Groat, his teeth chattering, sat in the cabin of the wireless operator, reading a message which had been picked up. Part was in code, and evidently addressed to the Admiralty ships cruising in the vicinity, but the longer message was in plain English and was addressed:
-
-> “To the chief officers of all ships. To the Commanders of H.M. ships: to all Justices of the Peace, officers of the police Great Britain and Ireland. To all Inspectors, sub-inspectors of the Royal Irish Constabulary:
-> “Arrest and detain Digby Groat, height five foot nine, stoutly built, complexion sallow, had small moustache but believed to have shaven. Speaks Spanish, French, Portuguese, and is a qualified surgeon and physician, believed to be travelling on the S.Y. *Pealigo*, No. XVM. This man is wanted on a charge of wilful murder and conspiracy; a reward of five thousand pounds will be paid by Messrs. Salter & Salter, Solicitors, of London, for his arrest and detention. Believe he has travelling with him, under compulsion, Dorothy Danton, age 22. Groat is a dangerous man and carries firearms.”
-
-The little captain of the *Pealigo* took the thin cigar from his teeth and regarded the grey ash attentively, though he was also looking at the white-faced man by the operator’s side.
-===Chinese===
-就在此时，脸色惨白的迪格比·格罗特正牙齿打战，坐在无线电报务员的舱室里，读着一封截获的电文。一部分是密码，显然发给在这片海域巡弋的海军部军舰，但较长的一封却是明码英文，抬头写道：
-
-> 「致所有船只的高级船员。致英王陛下各舰舰长：致大不列颠及爱尔兰全体治安法官与警务人员。致皇家爱尔兰警队全体督察、副督察：
-> 「逮捕并羁押迪格比·格罗特，身高五英尺九英寸，体格壮实，面色灰黄，原蓄小髭，据信现已剃去。通西班牙语、法语、葡萄牙语，领有外科兼内科医师资格，据信现乘蒸汽游艇皮亚里戈号，编号XVM。此人因蓄意谋杀及阴谋罪遭通缉；伦敦索尔特与索尔特律师事务所悬赏五千英镑，缉拿归案。据信有多萝西·丹顿，现年 22 岁，被其胁迫同行。格罗特系危险人物，携带枪械。」
-
-皮亚里戈号的小个子船长把细雪茄从牙间取下，端详着烟上灰白的烟灰，眼角却也在打量报务员身旁那个面无人色的男人。
-
-===Original===
-“So you see, senhor,” he said suavely, “I am in a most difficult position.”
-
-“I thought you did not speak English,” said Digby, finding his voice at last.
-
-The little captain smiled.
-
-“I read enough English to understand a reward of five thousand pounds, senhor,” he said significantly. “And if I did not, my wireless operator speaks many languages, English included, and he would have explained to me, even if I had not been able to understand the message myself.”
-
-Digby looked at him bleakly.
-
-“What are you going to do?” he asked.
-===Chinese===
-「您瞧，塞尼奥尔（senhor），」他温文尔雅地说，「我这处境可真是难办极了。」
-
-「我还当你不会说英语呢。」迪格比总算找回了自己的声音。
-
-小个子船长微微一笑。
-
-「英语嘛，我读得懂，至少五千英镑的赏格我看得明白，塞尼奥尔，」他话里有话地说。「就算我读不懂，我的报务员通晓多国语言，英语也在其列，哪怕我自己看不明白电文，他也会讲给我听的。」
-
-迪格比冷冷地望着他。
-
-「你打算怎么办？」他问。
-
-===Original===
-“That depends upon what you are going to do,” said the Brazilian. “I am no traitor to my salt, and I should like to serve you, but you readily understand that this would mean a terrible thing for me, if, knowing that you were wanted by the English police, I assisted you to make an escape? I am not a stickler for small things,” he shrugged his shoulders, “and Senhor Maxilla did much that I closed my eyes to. Women came into his calculations, but murder never.”
-
-“I am not a murderer, I tell you,” stormed Digby vehemently, “and you are under my orders. Do you understand that?”
-
-He jumped up and stood menacingly above the unperturbed Brazilian, and in his hand had appeared an ugly-looking weapon.
-
-“You will carry out my instructions to the letter, or, by God, you’ll know all about it!”
-
-But the captain of the *Pealigo* had returned to the contemplation of his cigar. He reminded Digby somewhat of Bronson, and the yellow-faced man shivered as at an unpleasant thought.
-===Chinese===
-「那要看您打算怎么办了，」巴西人说。「我领人薪水，绝无二心，也乐意伺候您，可您一定明白：倘若我明知您被英国警方通缉，还相助您脱逃，这对我岂不是塌天的祸事？我这人不拘小节，」他耸了耸肩，「塞尼奥尔·马克西拉干的种种事，我多有闭眼装看不见的时候。女人向来在他的盘算之内，杀人却从来没有。」
-
-「我告诉你，我不是杀人犯，」迪格比怒气冲冲地嚷道，「你得听我号令。你明白不明白？」
-
-他跳起身来，气势汹汹地俯临着那个不动声色的巴西人，手里不知几时多了一支样子凶恶的枪。
-
-「你给我一字不差地照吩咐办，不然，老天在上，有你好看的！」
-
-可皮亚里戈号的船长又低头端详起他的雪茄来。他让迪格比隐约想起布朗森（Bronson），这张蜡黄脸不由得一哆嗦，像是想起了什么不痛快的事。
-
-===Original===
-“It is not the first time I have been threatened with a revolver,” said the captain coolly. “Years ago when I was very young, such things might have frightened me, but today I am not young. I have a family in Brazil who are very expensive; my pay is small, otherwise I would not follow the sea and be every man’s dog to kick and bully as he wishes. If I had a hundred thousand pounds, senhor, I should settle down on a plantation which I have bought and be a happy and a silent man for the rest of my life.”
-
-He emphasized “silent,” and Digby understood.
-
-“Couldn’t you do that for a little less than a hundred thousand?” he asked.
-
-“I have been thinking the matter out very carefully. We shipmen have plenty of time to think, and that is the conclusion that I have reached, that a hundred thousand pounds would make all the difference between a life of work and a life of ease.” He was silent for a moment and then went on. “That is why I hesitated about the reward. If the radio had said a hundred thousand pounds, senhor, I should have been tempted.”
-===Chinese===
-「拿左轮枪吓唬我，这不是头一回了，」船长冷冷地说。「多年前我还很年轻的时候，这种事兴许吓得住我，可如今我不再年轻。我在巴西有一大家子人，个个花销惊人；我的薪水微薄，不然我何至于跑船，做一条人人得随意踢打作践的狗。我要是有十万英镑，塞尼奥尔，我就到我早已买下的种植园里安居度日，做一个快活人，一个守口如瓶的人，了此余生。」
-
-他把「守口如瓶」四个字咬得格外重，迪格比听懂了。
-
-「就不能便宜些，不到十万也行？」他问。
-
-「这件事我已经翻来覆去掂量得极细。我们跑船的有的是工夫想心思，我得出的结论是：十万英镑，恰是操劳一世与安逸一世的分界。」他沉默片刻，又接下去。「方才我对那笔赏格迟疑，正为此故。倘若无线电里报的是十万英镑，塞尼奥尔，我说不定真会动心。」
-
-===Original===
-Digby turned on him with a snarl.
-
-“Talk straight, will you?” he said. “You want me to pay you a hundred thousand pounds, and that is the price for carrying me to safety; otherwise you will return to port and give me up.”
-
-The captain shrugged his shoulders.
-
-“I said nothing of the sort, senhor,” he said. “I merely mentioned a little private matter in which I am glad to see you take an interest. The senhor also wishes for a happy life in Brazil with the beautiful lady he brought on board, and the senhor is not a poor man, and if it is true that the beautiful lady is an heiress, he could be richer.”
-===Chinese===
-迪格比一声低吼，猛地转向他。
-
-「有话直说，行不行？」他说。「你要我付你十万英镑，这就是送我安然脱险的价钱；要不然，你就掉头回港，把我交出去。」
-
-船长耸了耸肩。
-
-「我可一个字也没那么说，塞尼奥尔，」他说。「我不过提了一桩小小的私事，眼见您对它有了兴致，我很高兴。塞尼奥尔您不也盼着在巴西过上好日子，同您带上船来的那位漂亮太太一道？况且塞尼奥尔并非穷汉，倘若那位漂亮太太真是位女继承人，您本可以更有钱的。」
-
-===Original===
-The operator looked in. He was anxious to come back to his own cabin, but the captain, with a jerk of his head, sent him out again.
-
-He dropped his voice a tone.
-
-“Would it not be possible for me to go to the young lady and say: ‘Miss, you are in great danger, and I too am in danger of losing my liberty, what would you pay me to put a sentry outside your door; to place Senhor Digby Groat in irons, in the strongroom?’ Do you think she would say a hundred thousand pounds, or even a half of her fortune, senhor?”
-===Chinese===
-报务员探头进来。他急着回自己舱里去，船长朝外一摆头，又把他打发了出去。
-
-他把嗓音压低了一档。
-
-「要是让我到那位小姐跟前说一句：『小姐，您身陷大险，我也冒着失去自由的干系；您肯出多少钱，请我在您门外设一名哨卫，把塞尼奥尔·迪格比·格罗特戴上镣铐，关进保险库？』——塞尼奥尔，您想，她会不会一口应承十万英镑，甚至她家产的一半？」
-
-===Original===
-Digby was silent.
-
-The threat was real and definite. It was not camouflaged by any fine phrases; as plainly as the little Brazilian could state his demands, he had done so.
-
-“Very good.” Digby got up from the edge of the table where he had sat, with downcast eyes, turning this and that and the other plan over in his mind. “I’ll pay you.”
-
-“Wait, wait,” said the captain. “Because there is another alternative that I wish to put to you, senhor,” he said. “Suppose that I am her friend, or pretend to be, and offer her protection until we reach a port where she can be landed? Should we not both receive a share of the great reward?”
-
-“I will not give her up,” said Digby between his teeth. “You can cut that idea out of your head, and also the notion about putting me in irons. By God, if I thought you meant it﻿—” He glowered at the little man, and the captain smiled.
-===Chinese===
-迪格比不作声了。
-
-这威胁实实在在，毫不含糊。没有一句漂亮话遮遮掩掩；这个小个子巴西人能把开价说到多露骨，就已经说到了多露骨。
-
-「好吧。」迪格比从方才坐着的桌沿上起身，垂着眼，把这条、那条、再一条的算计在心里翻来覆去。「我付给你。」
-
-「慢着，慢着，」船长说。「因为我还有一个别的路子要摆给您，塞尼奥尔，」他说。「假如我是她的朋友，或者装作她的朋友，一路护着她，直到船进某个能让她登岸的港口呢？那笔巨额赏格，你我岂不是可以对半分了？」
-
-「我绝不交出她，」迪格比咬着牙说。「趁早把这个念头从你脑子里剜出去，还有给我上镣铐那一出，也一并忘掉。老天在上，我若当真疑你是有意的——」他狠狠瞪着那个小个子，船长只是微笑。
-
-===Original===
-“Who means anything in this horrible climate?” he said lazily. “You will bring the money tomorrow to my cabin, perhaps﻿—no, no, tonight,” he said thoughtfully.
-
-“You can have it tomorrow.”
-
-The captain shrugged his shoulders; he did not insist, and Digby was left alone with his thoughts.
-
-There was still a hope; there were two. They could not prove that he shot Fuentes, and it would be a difficult matter to pick up the yacht if it followed the course that the captain had marked for it, and in the meantime there was Eunice. His lips twisted, and the colour came into his face. Eunice! He went along the deck and down the companionway, but there was a man standing in the front of the door of the girl’s cabin, a broad-shouldered brown-faced man, who touched his cap as the owner appeared, but did not budge.
-===Chinese===
-「在这要命的世道里，谁的话当得了真？」他懒洋洋地说。「您明天把钱送到我舱里来吧，也许——不，不，就今晚。」他若有所思地说。
-
-「明天才能给你。」
-
-船长耸了耸肩，没有再坚持；迪格比独自留在那里，同满腹心思作伴。
-
-希望还有，有两条。其一，枪杀富恩特斯（Fuentes）这事他们拿不出实证；其二，游艇若照船长标定的航线走，要把它搜出来也难乎其难。而在这期间，还有尤妮斯。他的嘴唇扭了扭，脸上泛起了血色。尤妮斯！他顺着甲板走去，下了舱梯，可是姑娘的舱室门前站着一个汉子，宽肩膀，棕红脸孔，见船主来了碰了碰帽檐，人却纹丝不动。
-
-===Original===
-“Stand out of the way,” said Digby impatiently. “I want to go into that room.”
-
-“It is not permitted,” said the sailor.
-
-Digby stepped back a pace, crimson with anger.
-
-“Who gave orders that I should not pass?”
-
-“The capitano,” said the man.
-===Chinese===
-「让开，」迪格比不耐烦地说。「我要进那间屋。」
-
-「这是不许的。」水手说。
-
-迪格比退后一步，气得满脸通红。
-
-「是谁下的令，不许我过去？」
-
-「是船长（capitano）。」那人答道。
-
-===Original===
-Digby flew up the companion-ladder and went in search of the captain. He found him on the bridge.
-
-“What is this?” he began, and the captain snapped something at him in Portuguese, and Digby, looking ahead, saw a white-fan-shaped light stealing along the sea.
-
-“It is a warship, and she may be engaged in manoeuvres,” said the captain, “but she may also be looking for us.”
-
-He gave an order, and suddenly all the lights on the ship were extinguished. The *Pealigo* swung round in a semicircle and headed back the way she had come.
-
-“We can make a detour and get past her,” explained the captain, and Digby forgot the sentry at the door in the distress of this new danger.
-===Chinese===
-迪格比噔噔噔冲上舱梯，去找船长。他在舰桥上找到了人。
-
-「这是搞什么？」他刚一开口，船长便用葡萄牙语朝他厉声呵斥了一句。迪格比朝前方望去，只见一柄白扇似的光正悄悄贴着海面扫过来。
-
-「那是艘军舰，兴许是在演习，」船长说，「可它也可能正是在找我们。」
-
-他下令一声，全船灯火霎时熄灭。皮亚里戈号划出半个圆圈掉转头，朝来路开了回去。
-
-「咱们可以绕个弯，从它旁边溜过去。」船长解释道。迪格比被这新一轮凶险搅得心慌意乱，把门口那名哨卫忘到了脑后。
-
-===Original===
-Left and right wheeled the searchlight, but never once did it touch the *Pealigo*. It was searching for her, though they must have seen her lights, and now the big white ray was groping at the spot where the yacht had turned. It missed them by yards.
-
-“Where are we going?” asked Digby fretfully.
-
-“We are going back for ten miles, and then we’ll strike between the ship and Ireland, which is there.” He pointed to the horizon, where a splash of light trembled for a second and was gone.
-
-“We are losing valuable time,” said Digby fretfully.
-
-“It is better to lose time than to lose your liberty,” said the philosophical captain.
-===Chinese===
-探照灯左一扫右一扫，却始终不曾碰到皮亚里戈号。它分明是在找她——尽管对方必定看见过它的灯火——此刻那道巨大的白光正在游艇转向的地方摸索，只差几码就扫中了。
-
-「咱们这是往哪儿去？」迪格比焦躁地问。
-
-「先倒退十英里，然后从那军舰和爱尔兰之间穿过去——爱尔兰就在那边。」他指向天际，那边有一抹微光颤了一瞬，随即隐没。
-
-「咱们正白白搭上宝贵的工夫。」迪格比焦躁地说。
-
-「搭上工夫，总好过搭上自由。」这位豁达的船长说。
-
-===Original===
-Digby clutched the rail and his heart turned to water, as the searchlight of the warship again swung round. But fortune was with them. It might, as the captain said, be only a ship carrying out searchlight practice, but on the other hand, in view of the wireless messages which had been received, it seemed certain that the cruiser had a special reason for its scrutiny.
-
-It was not until they were out of the danger zone that Digby remembered the mission that had brought him to the bridge.
-
-“What do you mean by putting a man on guard outside that girl’s door?” he asked.
-
-The captain had gone to the deckhouse, and was bending over the table examining an Admiralty chart. He did not answer until Digby had repeated the question, then he looked up and straightened his back.
-
-“The future of the lady is dependent, entirely, on the fulfilment of your promise, illustrious,” he said in the flamboyant terminology of his motherland.
-===Chinese===
-军舰的探照灯再度扫过来时，迪格比紧抓栏杆，一颗心都化成了水。但运气站在他们这边。也许真如船长所说，那不过是艘操练探照灯的军舰；可另一面，想到已收到的那几通电文，这艘巡洋舰如此细究，分明是另有来由。
-
-直到驶出险区，迪格比才想起自己上舰桥来的正事。
-
-「你派个人守在那姑娘门外，算是什么意思？」他问。
-
-船长已经进了舱面室，正俯身对着桌上一张海军部海图细看。直到迪格比把问题又问了一遍，他才抬起头，直起腰。
-
-「那位小姐的前程，完完全全，系于您践诺与否，尊贵的阁下。」他用起了母国那套华艳的称谓。
-
-===Original===
-“But I promised﻿—”
-
-“You have not performed.”
-
-“Do you doubt my words?” stormed Digby.
-
-“I do not doubt, but I do not understand,” said the captain. “If you will come to my cabin I will settle with you.”
-===Chinese===
-「可我已经答应了——」
-
-「可您还没有兑现。」
-
-「你怀疑我的话？」迪格比勃然发作。
-
-「我不怀疑，只是不明白，」船长说。「您若肯赏光到我舱里来，咱们就此了结。」
-
-===Original===
-Digby thought a while; his interest in Eunice had evaporated with the coming of this new danger, and there was no reason why he should settle that night. Suppose he was captured, the money would be wasted. It would be useless to him also, but this, in his parsimonious way, did not influence him.
-
-He went down to his cabin, a smaller and less beautifully furnished one than that occupied by Eunice, and pulling an armchair to the neat little desk, he sat down to think matters over. And as the hours passed, his perspective shifted. Somehow, the danger seemed very remote, and Eunice was very near, and if any real danger came, why, there would be an end of all things, Eunice included, and his money would be of no more value to him than the spray which flapped against the closed porthole.
-
-Beneath the bureau was a small, strong safe, and this he unlocked, taking out the broad money-belt which he had fastened about his waist before he began the journey. He emptied one bulging pocket, and laid a wad of bills upon the desk. They were gold bonds of ten thousand dollar denomination, and he counted forty, put the remainder back in the pocket from whence he had taken it, and locked the belt in the safe.
-===Chinese===
-迪格比寻思了一阵；这场新凶险一来，他对尤妮斯的那点心思早已烟消云散，今晚也没有什么非结账不可的道理。他若被擒，这钱就白扔了。到那时，钱对他本人同样无用——只是他生性吝啬，这个道理偏偏说服不了他。
-
-他下到自己的舱室——比尤妮斯住的那间小些，陈设也逊色些——把一张扶手椅拖到整洁的小书桌前，坐下来把事情通盘想一遍。随着钟点过去，他心里的念头渐渐变了。不知怎么，危险显得很远很远，尤妮斯却近在咫尺；倘若真有大难临头，嘿，那便万事皆休，尤妮斯也在其列，他的钱对他将不比扑打在紧闭舷窗上的浪花更值钱。
-
-写字台底下嵌着一只坚固的小保险箱，他开了锁，取出那条动身前曾系在腰间的宽幅钱腰带。他把一只鼓鼓囊囊的口袋倒空，将一沓票据摊在桌上——都是面额一万美元的金债券。他点出四十张，余下的放回原袋，再把腰带锁进保险箱。
-
-===Original===
-It was half-past five and the grey of the new day showed through the portholes. He thrust the money in his pocket and went out to talk to the captain.
-
-He shivered in the chill wind of morning as he stepped out on the deck and made his way for’ard. The little Brazilian, a grotesque figure, wrapped in his overcoat and muffled to the chin, was standing moodily staring across the grey waste. Without a word Digby stepped up to him and thrust the bundle of notes into his hand. The Brazilian looked at the money, counted it mechanically, and put it into his pocket.
-
-“Your excellency is munificent,” he said.
-
-“Now take your sentry from the door,” said Digby sharply.
-
-“Wait here,” said the captain, and went below.
-
-He returned in a few minutes.
-===Chinese===
-五点半，新一天的灰白透进了舷窗。他把钱往衣袋里一塞，出去找船长。
-
-他踏上甲板朝船头走去，清晨的寒风冻得他一哆嗦。小个子巴西人裹着大衣，围裹到下巴，一副怪模怪样的身形，正闷闷地望着灰蒙蒙的茫茫海面。迪格比一言不发走到他跟前，把那捆票据塞进他手里。巴西人看了看钱，机械地点过数目，塞进了口袋。
-
-「阁下真是慷慨大方。」他说。
-
-「现在把你派在门口的哨卫撤掉。」迪格比厉声说。
-
-「在这儿等着。」船长说完，便下了舱。
-
-几分钟后，他回来了。
-
-## XLVII / 四十七
-
-===Original===
-She had heard the tap of her first visitor at one o’clock in the morning. It had come when Digby Groat was sitting in his cabin turning over the possibilities of misfortune which the future held, and she had thought it was he.
-
-The handle of the door turned and it opened an inch; beyond that it could not go without a crash, for the chairs and tables that Eunice had piled against it. She watched with a stony face and despair in her heart, as the opening of the door increased.
-
-“Please do not be afraid,” said a voice.
-
-Then it was not Digby! She sprang to her feet. It might be someone worse, but that was impossible.
-
-“Who is it?” she asked.
-
-===Chinese===
-清晨一点钟，她听见了头一位来访者叩门的声音。那是在迪格比·格罗特还坐在自己舱室里、翻来覆去盘算着前途可能埋着什么灾祸的时候；她当时还以为是他。
-
-门把手转动，门开了一寸；再往里推就非发出轰响不可，因为尤妮斯已在门后堆满了桌椅。她面如石色、心内绝望，眼看那道门缝一点点变宽。
-
-「请别害怕。」一个声音说。
-
-那就不是迪格比了！她一跃而起。来的也可能是更糟的人——不过那不可能。
-
-「是谁？」她问。
-
-===Original===
-“It is I, the captain,” said a voice in laboured English.
-
-“What is it you want?”
-
-“I wish to speak to you, mademoiselle, but you must put away these things from behind the door, otherwise I will call two of my sailors, and it will be a simple matter to push them aside.”
-
-Already he had prized open the door to the extent of two or three inches, and with a groan Eunice realized the futility of her barricade. She dragged the furniture aside and the little captain came in smiling, hat in hand, closing the door after him.
-
-“Permit me, mademoiselle,” he said politely, and moved her aside while he replaced the furniture; then he opened the door and looked out, and Eunice saw that there was a tall sailor standing with his back to her, evidently on guard. What did this mean, she wondered? The captain did not leave her long in ignorance.
-
-===Chinese===
-「是我，船长。」一个声音用生硬费力的英语说。
-
-「你要干什么？」
-
-「我想同您说句话，小姐。可您得先把这些东西从门后挪开，不然我就要叫上两名水手，把这些桌椅推开——那不过是小事一桩。」
-
-此时他已把门撬开了两三寸宽，尤妮斯一声哀叹，明白自己这道街垒全然无用。她把家具拖开，小个子船长微笑着走了进来，帽子拿在手里，随手关上了门。
-
-「恕我代劳，小姐。」他客气地说，把她轻轻让到一旁，自己动手把家具归回原位；随后他开门向外张望，尤妮斯看见一个高个水手背对着她站在外头，分明是在站岗。这是什么意思？她心里纳闷。船长没有让她疑惑多久。
-
-===Original===
-“Lady,” he said in an accent which it was almost impossible to reproduce, “I am a poor sailor-man who works at his hazardous calling for two hundred miserable milreis a month. But because I am poor, and of humble﻿—” he hesitated and used the Portuguese word for origin﻿—which she guessed at﻿—“it does not mean that I am without a heart.” He struck his breast violently. “I have a *repugnancio* to hurting female women!”
-
-She was wondering what was coming next: would he offer to sell his master at a price? If he did, she would gladly agree, but the new hope which surged up within her was dissipated by his next words.
-
-“My friend Groat,” he said, “is my master. I must obey his orders, and if he says ‘Go to Callio,’ or to Rio de Janeiro, I must go.”
-
-Her hopes sunk, but evidently he had something more to say.
-
-“As the captain I must do as I am told,” he said, “but I cannot and will not see a female hurted. You understand?”
-
-===Chinese===
-「夫人，」他开口了，那口音简直难以描摹，「我是个穷水手，干着这份玩命的营生，一个月才挣两百个可怜的米尔雷伊斯。可是穷，再加上出身卑——」他顿了顿，用了个葡萄牙语词说「出身」——她大致猜出了意思——「这并不等于我没有心肝。」他猛捶自己的胸口。「我对伤害女性女人家，怀有一种天生的 *repugnancio*——嫌恶！」
-
-她正猜下面是什么：他是不是要开个价钱，把主人卖了她？若是这样，她乐于应承。可他接下来的话，把刚涌上她心头的希望又浇灭了。
-
-「我的朋友格罗特，」他说，「是我的主人。我必须服从他的命令。他说『去卡利奥』，或者去里约热内卢，我就得去。」
-
-她的心沉了下去，不过他显然还有话要说。
-
-「身为船长，我必须听命行事，」他说，「可是我不能、也决不肯眼看一位女士被伤害了去。您明白？」
-
-===Original===
-She nodded, and the spark of hope kindled afresh.
-
-“I myself cannot be here all the time, nor can my inconquerable sailors, to see that you are not hurted, and it would look bad for me if you were hurted﻿—very bad!”
-
-Evidently the worthy captain was taking a very farsighted view of the situation, and had hit upon a compromise which relieved him at least of his responsibility toward his master.
-
-“If the young lady will take this, remembering that José Montigano was the good friend of hers, I shall be repaid.”
-
-“This” was a silvery weapon. She took the weapon in her hand with a glad cry.
-
-===Chinese===
-她点了点头，希望的火星重新燃起。
-
-「我本人不能时时刻刻守在这儿，我那些不可征服的水手也不能，好叫您不被伤害了去。您若是被伤害了去，我面上就难看了——非常难看！」
-
-显然，这位可敬的船长把局势看得很远，想出了一条折中之策，至少把他对主人的一份责任摘了出去。
-
-「只要小姐肯收下这个，并且记住若泽·蒙蒂加诺（José Montigano）是她的好朋友，我就算得到报偿了。」
-
-「这个」是一件银亮的武器。她一声欢喜的轻呼，把武器握进手里。
-
-===Original===
-“Oh, thank you, thank you, captain,” she said, seizing his hand.
-
-“Remember,” he raised a warning finger. “I cannot do more. I speak now as man to woman. Presently I speak as captain to owner. You understand the remarkable difference?”
-
-He confused her a little, but she could guess what he meant.
-
-He bowed and made his exit, but presently he returned.
-
-“To put the chairs and tables against the door is no use,” he said, shaking his head. “It is better﻿—” He pointed significantly to the revolver, and with a broad grin closed the door behind him.
-
-===Chinese===
-「噢，谢谢您，谢谢您，船长。」她说着，一把抓住他的手。
-
-「记住，」他竖起一根手指告诫她，「我能做的只有这么多。此刻我是以男人对女人说话。待会儿我就要以船长对船东的身份说话了。您明白这非同小可的差别么？」
-
-他把她说得有点糊涂，不过他的意思她还能猜到。
-
-他鞠了一躬，退了出去，可不大一会儿又回来了。
-
-「把桌椅顶在门后没有用。」他摇着头说，「不如——」他意味深长地指了指那把左轮枪，咧嘴一笑，随手带上了门。
-
-===Original===
-Digby Groat knew nothing of this visit: it satisfied him that the sentry had been withdrawn, and that now nothing stood between him and the woman whom, in his distorted, evil way, he loved, but her own frail strength. He tapped again. It pleased him to observe these threadbare conventions for the time being, yet when no answer came to his knock, he opened the door slowly and walked in.
-
-Eunice was standing at the far end of the cabin; the silken curtains had been drawn aside, and the door leading to her sitting saloon was open. Her hands were behind her and she was fully dressed.
-
-“My dear,” said Digby, in his most expansive manner, “why are you tiring your pretty eyes? You should have been in bed and asleep.”
-
-“What do you want?” she demanded.
-
-“What else could a man want, who had such a beautiful wife, but the pleasure of her conversation and companionship,” he said with an air of gaiety.
-
-===Chinese===
-迪格比·格罗特对这次造访一无所知：哨兵撤走了，正合他的心意——如今挡在他和那个女人之间的，只剩她单弱的力气；他以自己那副歪曲歹毒的方式爱着这个女人。他又敲了敲门。眼下他且乐于守着这套寒酸的旧规矩；可敲门无人应答，他便慢慢推开门走了进去。
-
-尤妮斯站在舱室最里头；丝帘已经拉开，通往她起居客厅的门敞着。她双手背在身后，身上穿戴得整整齐齐。
-
-「亲爱的，」迪格比用他最豪放亲热的腔调说，「干吗熬坏你那双漂亮的眼睛？你早该上床睡着了。」
-
-「你想干什么？」她质问。
-
-「一个男人有了这么美丽的太太，除了同她说说话、陪陪她，还能有什么别的想头？」他一副兴致勃勃的样子说。
-
-===Original===
-“Stand where you are,” she called sharply as he advanced, and the authority in her tone made him halt.
-
-“Now, Eunice,” he said, shaking his head, “you are making a lot of trouble when trouble is foolish. You have only to be sensible, and there is nothing in the world that I will not give you.”
-
-“There is nothing in the world that you have to give, except the money which you have stolen from me,” she said calmly. “Why do you talk of giving, when I am the giver, and there is nothing for you to take but my mercy?”
-
-He stared at her, stricken dumb by the coolness at the moment of her most deadly danger, and then with a laugh he recovered his self-possession and strolled towards her, his dark eyes aflame.
-
-“Stand where you are,” said Eunice again, and this time she had the means to enforce her command.
-
-===Chinese===
-「站在原地别动。」他往前走时她厉声喝道，语气里的威严让他停住了脚。
-
-「好了，尤妮斯，」他摇着头说，「你这是在自找麻烦，而这麻烦实在犯不上。你只要放明白些，天底下就没有我不肯给你的东西。」
-
-「天底下你根本没有什么可给的，除了你从我身上偷走的那些钱。」她平静地说。「凭什么谈『给』？给的人是我，你能拿走的，除了我的怜悯之外什么也没有。」
-
-他瞪着她——她在最致命的危险关头竟还如此镇定，这让他一时语塞；随即他一笑，恢复了自持，朝她踱过来，黑眼睛里燃着火。
-
-「站在原地别动。」尤妮斯又说了一遍，这一回她有了让人服从命令的手段。
-
-===Original===
-Digby could only stare at the muzzle of the pistol pointed towards his heart, and then he shrank back.
-
-“Put that thing away!” he said harshly. “Damn you, put it away! You are not used to firearms, and it may explode.”
-
-“It will explode,” said Eunice. Her voice was deep and intense, and all the resentment she had smothered poured forth in her words. “I tell you, Digby Groat, that I will shoot you like a dog, and glory in the act. Shoot you more mercilessly than you killed that poor Spaniard, and look upon your body with less horror than you showed.”
-
-“Put it away, put it away! Where did you get it?” he cried. “For God’s sake, Eunice, don’t fool with that pistol; you don’t want to kill me, do you?”
-
-“There are times when I want to kill you very badly,” she said, and lowered the point of the revolver at the sight of the man’s abject cowardice.
-
-===Chinese===
-迪格比只能干瞪着那对准他心口的枪口，然后缩了回去。
-
-「把那玩意儿收起来！」他恶声说。「该死的，收起来！你又不惯使枪，它会走火的。」
-
-「它就是会走火。」尤妮斯说。她的嗓音低沉而激烈，久积的怨愤尽数从话里倾泻出来。「我告诉你，迪格比·格罗特，我会像打一条狗一样毙了你，还要为这一举称快。毙你的时候，比你杀那个可怜的西班牙人更不留情；看你的尸首时，也不会像你那样露出惧色。」
-
-「收起来，快收起来！你从哪儿弄来的？」他叫道。「看在上帝份上，尤妮斯，别拿那枪闹着玩；你总不想杀了我，是不是？」
-
-「有些时候，我恨不得杀了你。」她说；眼见这男人一副卑劣的怯态，她放低了枪口。
-
-===Original===
-He wiped his forehead with a silk handkerchief, and she could see his knees trembling.
-
-“Who gave you that pistol?” he demanded violently. “You didn’t have it when you left Kennett Hall, that I’ll swear. Where did you find it? In one of those drawers?” He looked at the bureau, one of the drawers of which was half open.
-
-“Does it matter?” she asked. “Now, Mr. Groat, you will please go out of my cabin and leave me in peace.”
-
-“I had no intention of hurting you,” he growled. He was still very pale. “There was no need for you to flourish your revolver so melodramatically. I only came in to say good night.”
-
-“You might have come about six hours earlier,” she said. “Now go.”
-
-===Chinese===
-他掏出丝手帕抹了抹额头，她看得见他的膝盖在发抖。
-
-「谁给你的这把枪？」他恶狠狠地质问。「你离开肯尼特庄园的时候身上没有枪，这个我可以起誓。你是在哪儿找着的？那些抽屉里的一只？」他望向那个柜子，有一只抽屉正半开着。
-
-「这要紧么？」她问。「好了，格罗特先生，请你出去，离开我的舱房，让我清净清净。」
-
-「我没打算伤害你。」他咕哝道。他脸上依旧惨白。「犯不着这么戏文腔地挥舞你的左轮枪。我进来不过是道个晚安。」
-
-「道晚安嘛，你大可以早上六个钟头来。」她说。「现在走吧。」
-
-===Original===
-“Listen to me, Eunice,” said Digby Groat; he edged forward, but her pistol covered him, and he jumped. “If you’re going to play the fool, I’ll go,” he said, and followed the action by the deed, slamming the door behind him.
-
-She heard the outer door open and close, and leant against the brass column of the bed for support, for she was near to the end of her courage. She must sleep, she thought, but first she must secure the outer door. There was a lock on the lobby door; she had not noticed that before. She had hardly taken two steps through the cabin door before an arm was flung round her, she was pressed back, and a hand gripped the wrist which still carried the weapon. With a wrench he flung it to the floor, and in another moment she was in his arms.
-
-“You thought I’d gone”﻿—he lifted her, still struggling, and carried her back to the saloon. “I want to see you,” he breathed; “to see your face, your glorious eyes, that wonderful mouth of yours, Eunice.” He pressed his lips against hers; he smothered with kisses her cheeks, her neck, her eyes.
-
-She felt herself slipping from consciousness; the very horror of his caresses froze and paralysed her will to struggle. She could only gaze at the eyes so close to hers, fascinated as by the glare of the deadly snake.
-
-“You are mine now, mine, do you hear?” he murmured into her ear. “You will forget Jim Steele, forget everything except that I adore you,” and then he saw her wild gaze pass him to the door, and turned.
-
-===Chinese===
-「听我说，尤妮斯。」迪格比·格罗特说；他侧着身子往前蹭，可枪口始终罩着他，他吓了一跳。「你要是存心犯傻，那我就走。」他说着当即照办，砰的一声摔上了门。
-
-她听见外间的门开了又关上，便倚着黄铜床柱支撑身子——她的勇气已经快到尽头。得睡一觉了，她想，可先得把外间的门锁好。门厅那扇门上有锁，这点她先前没留意。她刚出舱房门走了不到两步，一条胳膊便拦腰抱住了她，把她向后按去，一只手死死攥住她还握着枪的手腕。他一拧，把枪摔在地上，转眼间她已落在他怀里。
-
-「你当我走了」——他抱起仍在挣扎的她，把她抱回答厅。「我要看看你，」他喘息道，「看你的脸，你那双光彩夺目的眼睛，你那张美妙的嘴，尤妮斯。」他将嘴唇压上她的唇；一阵狂吻，密密地盖满她的脸颊、她的脖颈、她的眼睛。
-
-她感到自己的意识正在溜走；他那爱抚本身令人毛骨悚然的恐怖，冻结并麻痹了她挣扎的意志。她只能呆望着近在咫尺的那双眼睛，像被毒蛇慑人的目光迷住了一般。
-
-「现在你是我的了，我的，听见没有？」他对着她耳朵低语。「你会忘掉吉姆·斯蒂尔，忘掉一切，只记得我爱你爱得发狂。」就在这时，他看见她狂乱的目光越过他投向门口，便回过头去。
-
-===Original===
-The little captain stood there, his hands on his hips, watching, his brown face a mask.
-
-Digby released his hold of the girl, and turned on the sailor.
-
-“What the hell are you doing here? Get out,” he almost screamed.
-
-“There is an aeroplane looking for us,” said the captain. “We have just picked up her wireless.”
-
-Digby’s jaw dropped. That possibility had not occurred to him.
-
-===Chinese===
-小个子船长站在那里，双手叉腰，望着这一幕，棕色的脸像一张面具。
-
-迪格比放开姑娘，转身冲向那水手。
-
-「你他妈的在这儿干什么？滚出去。」他几乎是尖叫着喊出来的。
-
-「有一架飞机在找我们。」船长说。「我们刚收到了它的无线电讯。」
-
-迪格比惊得下巴都合不拢。这种可能他压根没有想到过。
-
-===Original===
-“Who is she? What does the wireless say?”
-
-“It is a message we picked up saying, ‘Nothing sighted. Am heading due south.’ It gave her position,” added the captain, “and if she is coming due south I think Mr. Steele will find us.”
-
-Digby fell back a pace, his face blanched.
-
-“Steele,” he gasped.
-
-The captain nodded.
-
-===Chinese===
-「是哪来的飞机？电文上说什么？」
-
-「我们截到的一份电文，写着：『一无所见。正向正南飞行。』电文报出了它的方位，」船长补充道，「它要是朝正南来，我看斯蒂尔先生就会找着我们。」
-
-迪格比退了一步，脸色刷地白了。
-
-「斯蒂尔。」他倒抽一口气。
-
-船长点了点头。
-
-===Original===
-“That is the gentleman who signs the message. I think it would be advisable for you to come on deck.”
-
-“I’ll come on deck when I want,” growled Digby. There was a devil in him now. He was at the end of his course, and he was not to be thwarted.
-
-“Will the good gentleman come on deck?”
-
-“I will come later. I have some business to attend to here.”
-
-“You can attend to it on deck,” said the little captain calmly.
-
-===Chinese===
-「电文落款的就是那位先生。我看您还是上甲板去为好。」
-
-「我想上甲板的时候自然会上。」迪格比咆哮道。此刻他心里冒出了一个魔鬼。他已经走到路的尽头，绝不容人阻挠。
-
-「这位好先生肯赏光上甲板么？」
-
-「我等会儿再去。我在这儿还有点事要办。」
-
-「到甲板上去办也一样。」小个子船长不动声色地说。
-
-===Original===
-“Get out,” shouted Digby.
-
-The captain’s hand did not seem to move; there was a shot, the deafening explosion of which filled the cabin, and a panel behind Digby’s head splintered into a thousand pieces.
-
-He glared at the revolver in the Brazilian’s hand, unable to realize what had happened.
-
-“I could have shot you just as easily,” said the Brazilian calmly, “but I preferred to send the little bullet near your ear. Will you come on deck, please?”
-
-Digby Groat obeyied.
-
-===Chinese===
-「滚出去！」迪格比吼道。
-
-船长的手好像动也没动；一声枪响，震耳欲聋的爆响灌满了舱房，迪格比脑后的一块壁板碎成了千百片。
-
-他死死盯着那个巴西人手里的左轮枪，还没弄明白发生了什么。
-
-「我本来可以一样轻而易举地打中你，」那巴西人不慌不忙地说，「不过我更愿意让这颗小子弹打你耳朵边上过。请您上甲板来吧？」
-
-迪格比·格罗特从命了。
-
-## XLVIII / 四十八
-
-===Original===
-
-White and breathless he leant against the bulwark glowering at the Brazilian, who had come between him and the woman whose ruin he had planned.
-
-“Now,” he said, “you will tell me what you mean by this, you swine!”
-
-“I will tell you many things that you will not like to hear,” said the captain.
-
-A light dawned upon Digby.
-
-“Did you give the girl that revolver?”
-
-The Brazilian nodded.
-
-===Chinese===
-
-他脸色煞白、气喘吁吁地倚着舷墙，怒视着那个巴西人——这家伙横插一杠，隔开了他和他处心积虑要毁掉的那个女人。
-
-「好哇，」他说，「你倒给我说说，这算是什么意思，你这头猪！」
-
-「我会告诉你许多你不爱听的事。」船长说。
-
-迪格比恍然大悟。
-
-「那把左轮枪，是你给那姑娘的？」
-
-巴西人点了点头。
-
-===Original===
-
-“I desired to save you from yourself, my friend,” he said. “In an hour the gentleman Steele will be within sight of us; I can tell where he is within a few miles. Do you wish that he should come on board and discover that you have added something to murder that is worse than murder?”
-
-“That is my business,” said Digby Groat, breathing so quickly that he felt he would suffocate unless the pent-up rage in him found some vent.
-
-“And mine,” said the captain, tapping him on the chest. “I tell you, my fine fellow, that that is my business also, for I do not intend to live within an English gaol. It is too cold in England and I would not survive one winter. No, my fine fellow, there is only one thing to do. It is to run due west in the hope that we escape the observation of the airship man; if we do not, then we are—” He snapped his fingers.
-
-“Do as you like,” said Digby, and turning abruptly walked down to his cabin.
-
-===Chinese===
-
-「我想把你从你自己手里救出来，我的朋友。」他说，「一个钟头之内，斯蒂尔先生就会进入我们的视界；他此刻的方位，我说得出个几海里的准头。你难道愿意让他登上船来，发现你在谋杀之外又添了一桩比谋杀更糟的罪名？」
-
-「那是我的事。」迪格比·格罗特说。他喘息急促，只觉得胸中积压的狂怒若找不到一个出口，自己就要活活憋死。
-
-「也是我的事。」船长说着，伸手点了点他的胸口。「我告诉你，我漂亮的朋友，这也是我的事，因为我可不打算蹲英国的监狱。英国太冷，我熬不过一个冬天。不，我漂亮的朋友，眼下只有一条路可走：朝正西开，指望躲开那架飞机上的人的耳目；若是躲不开，那我们可就——」他打了个响指。
-
-「随你的便。」迪格比说罢，猛一转身，下舱去了。
-
-===Original===
-
-He was beaten, and the end was near. He took from a drawer a small bottle of colourless liquid, and emptied its contents into a glass. This he placed in a rack conveniently to his hand. The effect would not be violent. One gulp, and he would pass to sleep and there the matter would end for him. That was a comforting thought to Digby Groat. If they escaped—! His mind turned to Eunice. She could wait; perhaps they would dodge through all these guards that the police had put, and they would reach that land for which he yearned. He could not expect the captain, after receiving the wireless messages of warning, to take the risks. He was playing for safety, thought Digby, and did not wholly disapprove of the man’s attitude.
-
-When they were on the high seas away from the ocean traffic, the little Brazilian would change his attitude, and then—Digby nodded. The captain was wise; it would have been madness on his part to force the issue so soon.
-
-Eunice could not get away; they were moving in the same direction to a common destination, and there were weeks, hot and sunny weeks, when they could sit under the awning on this beautiful yacht and talk. He would be rational and drop that caveman method of wooing. A week’s proximity and freedom from restraint might make all the difference in the world, if—There was a big if, he recognized. Steele would not rest until he had found him, but by that time Eunice might be a complacent partner.
-
-He felt a little more cheerful, locked away the glass and its contents in a cupboard, and strolled up to the deck. He saw the ship now for the first time in daylight, and it was a model of what a yacht should be. The deck was snowy white; every piece of brass-work glittered, the coiled sheets looked to have been dipped in chalk, and under that identical awning great basket chairs awaited him invitingly.
-
-===Chinese===
-
-他败局已定，末日将临。他从抽屉里取出一小瓶无色的液体，把里面的东西倒进一只玻璃杯，再把杯子搁进手边伸手可及的一个架格里。那东西发作起来不会很猛烈：一口吞下，他便沉沉睡去，一切也就此了结。这个念头对迪格比·格罗特不无安慰。若是他们逃得脱——！他的心思转到了尤妮斯身上。她可以等；也许他们能从警方布下的重重关卡里钻过去，抵达那片他梦寐以求的土地。收到了那一封封示警的无线电报之后，他总不能指望船长再去冒险。迪格比想，此人这是在求稳，他倒也并不全然反感这份态度。
-
-等他们驶到远海，避开了航道上的船只，那个小个子巴西人就会换一副面孔，到那时——迪格比点了点头。船长是聪明的；这么早就摊牌，那才是发疯。
-
-尤妮斯跑不掉；他们正朝着同一个目的地并进，往后还有几个星期——炎热晴朗的几个星期——可以坐在这艘漂亮游艇的天篷底下谈天。他要讲点理性，把那套野人式的求爱手段丢开。一个星期的朝夕相处，再加上不再受拘束，也许会让事情有天壤之别的转机，只要——这是个大大的「只要」，他心里明白。斯蒂尔一天不找到他，一天不会罢休，可到那时候，尤妮斯说不定已成了一位心甘情愿的伴侣。
-
-他觉得精神略略一振，便把那杯东西锁进柜子，信步踱上甲板。这是他头一回在白昼里看清这艘船——真不愧是游艇中的典范。甲板雪白，铜件件件闪光，一盘盘卷起的帆索像是浸过白垩；还是那顶天篷底下，几把宽大的藤椅正殷勤地候着他。
-
-===Original===
-
-He glanced round the horizon; there was no ship in sight. The sea sparkled in the rays of the sun, and over the white wake of the steamer lay a deep black pall of smoke, for the *Pealigo* was racing forward at twenty-two knots an hour. The captain, at any rate, was not playing him false. He was heading west, judged Digby.
-
-Far away on the right was an irregular purple strip, the line of the Irish coast; the only traffic they would meet now, he considered, was the western-bound steamers on the New York route. But the only sign of a steamer was a blob of smoke on the far-off eastern horizon.
-
-The chairs invited him, and he sat down and stretched his legs luxuriously.
-
-Yes, this was a better plan, he thought, and as his mind turned again to Eunice, she appeared at the head of the companionway. At first she did not see him, and walking to the rail, seemed to be breathing in the beauties of the morning.
-
-===Chinese===
-
-他朝海平线上扫了一圈，视野里一艘船的影子也没有。阳光底下海面波光潋滟，轮船白色航迹的上空拖着一幅浓黑的烟幕——皮亚里戈号正以每小时二十二海里的速度破浪疾驰。至少船长没有糊弄他。迪格比判断，船头正对着西方。
-
-右边远处横着一条参差的紫色长带，那是爱尔兰海岸的轮廓。他估摸着，如今他们会碰上的航船，也只有纽约航线上西去的轮船了。可眼下轮船的踪迹，只有遥远东方海平线上一团模糊的烟影。
-
-藤椅在向他招手，他坐了下去，惬意地舒展开双腿。
-
-是啊，这样安排倒更好，他想。他的心思刚又转到尤妮斯身上，她就在舱梯口上端露面了。起初她没有看见他，径直走到栏杆边，像是要把清晨的美景一并吸进胸中。
-
-===Original===
-
-How exquisite she looked! He did not remember seeing a woman who held herself as she did. The virginal purity of her face, the glory of her colouring, the svelte woman figure of her—they were worth waiting for, he told himself again.
-
-She turned her head and saw him and made a movement as though she were going back to her cabin, but he beckoned to her, and to his surprise, she walked slowly toward him.
-
-“Don’t get up,” she said coldly. “I can find a chair myself. I want to speak to you, Mr. Groat.”
-
-“You want to speak to me,” he said in amazement, and she nodded.
-
-===Chinese===
-
-她看上去何等动人！他不记得见过哪个女人有她这样的仪态。那张脸上处子般的纯净，那份容色的光彩，那副窈窕成熟的身段——都值得等待，他又一次对自己说。
-
-她转过头来看见了他，身子一缩，像是打算回舱房去，但他朝她招了招手，而令他意外的是，她竟缓缓朝他走来。
-
-「不必起来。」她冷冷地说，「椅子我自己找得着。我要跟你谈谈，格罗特先生。」
-
-「你要跟我谈谈？」他惊讶地说。她点了点头。
-
-===Original===
-
-“I have been thinking that perhaps I can induce you to turn this yacht about and land me in England.”
-
-“Oh, you have, have you?” he said sharply. “What inducement can you offer other than your gracious self?”
-
-“Money,” she answered. “I do not know by what miracle it has happened, but I believe I am an heiress, and worth”—she hesitated—“a great deal of money. If that is the case, Mr. Groat, you are poor.”
-
-“I’m not exactly a pauper,” he said, apparently amused. “What are you offering me?”
-
-“I’m offering you half my fortune to take me back to England,” she said.
-
-===Chinese===
-
-「我一直在想，也许我能劝你把游艇掉个头，送我回英国上岸。」
-
-「哦，是吗，你想过了？」他尖刻地说，「除了你这位可人儿自身，你还能拿出什么诱饵来？」
-
-「钱。」她答道，「我不知道这是怎样的奇迹促成的，但我相信我是个女继承人，身家——」她迟疑了一下——「值一大笔钱。倘若真是这样，格罗特先生，你就是个穷人了。」
-
-「我倒也算不上穷光蛋。」他说，看上去颇觉有趣，「你打算出多少？」
-
-「我拿我一半的家产，换你带我回英国。」她说。
-
-===Original===
-
-“And what would you do with the other half of your fortune?” he mocked her. “Save me from the gallows? No, no, my young friend, I have committed myself too deeply to make your plan even feasible. I’m not going to bother you again, and I promise you I will wait until we have reached our destination before I ask you to share my lot. I appreciate your offer and I dare say it is an honest one,” he went on, “but I have gone too far literally and figuratively to turn back. You hate me now, but that feeling will change.”
-
-“It will never change,” she said as she rose. “But I see that I am wasting my time with you,” and with a little nod, she would have gone had he not caught her hand and drew her back.
-
-“You love somebody else, I suppose?”
-
-“That is an impertinence,” she said. “You have no right to question me.”
-
-“I am not questioning you, I am merely making a statement which is beyond dispute. You love somebody else, and that somebody is Jim Steele.” He leant forward. “You can make up your mind for this, that sooner than give you to Jim Steele, I will kill you. Is that plain?”
-
-“It is the kindest thing you have said,” she smiled contemptuously as she rose.
-
-===Chinese===
-
-「那你拿另外那一半家产做什么用呢？」他讥讽道，「留着救我逃绞架？不，不，我年轻的朋友，我陷得太深，你这条计策连行通的余地都没有。我不会再来纠缠你，我向你保证，抵达目的地之前，我绝不提让你与我共命运的话。你这番好意我心领了，而且我敢说它是诚心诚意的。」他接着道，「可是无论从字面还是从实情上说，我都走得回不了头了。你现在恨我，可这份感情是会变的。」
-
-「永远不会变。」她起身说道，「不过我明白了，跟你说话是白费工夫。」她微微颔首，本要走开，却被他一把抓住手，拽了回来。
-
-「我猜，你另有所爱？」
-
-「这话太放肆了。」她说，「你无权盘问我。」
-
-「我不是在盘问你，我只是陈述一个无可争辩的事实。你另有所爱，那个人就是吉姆·斯蒂尔。」他俯身向前，「这件事你只管认定：与其把你让给吉姆·斯蒂尔，我宁可杀了你。听明白了吗？」
-
-「这是你说过的最客气的一句话。」她轻蔑地一笑，站起身来。
-
 ## XV / 十五
 
 ===Original===
@@ -7016,6 +3756,262 @@ As he had entered a woman, dressed from head to foot in black, was passing to a 
 他置身的是一间办公室，除了一张桌子和一把椅子外别无陈设，然而攫住他目光的，并非这屋子的荒凉景象。
 
 他进屋时，一个从头到脚一身黑衣的女人正朝第二间屋子走去，听见门响，她倏地转过身来，把面纱罩上脸。可她这一下慢了些许，吉姆已经倒抽一口冷气，看清了那位「不治之症」缠身的病人、范恩太太的面孔！
+
+## XIX / 十九
+
+===Original===
+“Who are you, and what do you want?” she asked.
+He saw her hand drop to the fold of her dress, then: “Mr. Steele,” she said as she recognized him.
+“I’m sorry to disturb you,” said Jim as he closed the door behind him, “but I wanted to see you pretty badly.”
+“Sit down, Mr. Steele. Did you see my﻿—” she hesitated, “see my face?”
+He nodded gravely.
+“And did you recognize me?”
+
+===Chinese===
+「你是谁？来做什么？」她问。
+他看见她的手垂到裙褶旁，随即——「斯蒂尔先生。」她认出了他，说道。
+「抱歉这么晚打扰您，」吉姆说着，随手在身后关上门，「可我实在太想见您一面了。」
+「请坐，斯蒂尔先生。您看见我的——」她迟疑了一下，「看见我的脸了吗？」
+他神色凝重地点了点头。
+「也认出是我了吗？」
+
+===Original===
+He nodded again.
+“Yes, you are Mrs. Fane,” he said quietly.
+Slowly her hands rose and she unpinned the veil.
+“You may lock the door,” she said; “yes, I am Mrs. Fane.”
+He was so bewildered, despite his seeming self-possession, that he had nothing to say.
+
+===Chinese===
+他又点了点头。
+「是的，您是范恩太太。」他平静地说。
+她缓缓抬起双手，取下了面纱。
+「您可以把门锁上，」她说，「是的，我就是范恩太太。」
+他表面上镇定自若，心里却慌乱至极，竟一句话也说不出。
+
+===Original===
+“You probably think that I have been practising a wicked and mean deception,” she said, “but there are reasons﻿—excellent reasons﻿—why I should not be abroad in the daytime, and why, if I were traced to Featherdale Mansions, I should not be identified with the woman who walks at night.”
+“Then it was you who left the key?” he said.
+She nodded, and all the time her eyes never left his face.
+“I am afraid I cannot enlighten you any farther,” she said, “partly because I am not prepared at this moment to reveal my hand and partly because there is so little that I could reveal if I did.”
+
+===Chinese===
+「您多半在想，我一直在耍一套歹毒卑劣的骗术，」她说，「可我有缘由——极好的缘由——白天不能在外露面；而且，万一被人追到费瑟代尔公寓，我也不能让人认出自己就是那个夜里走动的女人。」
+「那么，留下那把钥匙的是您？」他说。
+她点点头，目光自始至终没离开过他的脸。
+「恐怕我没法再向您说明什么了，」她说，「一来，此刻我还不打算摊开自己的底牌；二来，就算摊开，我能说的也实在寥寥。」
+
+===Original===
+And only a few minutes before he had been thinking how jolly it would be if he could lay all his troubles and perplexities before her. It was incredible that he should be talking with her at this midnight hour in a prosaic city office. He looked at the delicate white hand which rested against her breast and smiled, and she, with her quick perceptions, guessed the cause of his amusement.
+“You are thinking of the Blue Hand?” she said quickly.
+“Yes, I am thinking of the Blue Hand,” said Jim.
+
+===Chinese===
+而就在几分钟之前，他还在想：若能把自己满腹的烦恼困惑都向她倾吐，该是何等快事。此刻竟在这间乏味的城中写字楼里、在这午夜时分同她说话，简直难以置信。他望着贴在她胸前的那只纤纤素手，莞尔一笑；她感觉敏锐，立刻猜中了他发笑的缘由。
+「您在想蓝手的事？」她急忙问。
+「是的，我正是在想蓝手。」吉姆说。
+
+===Original===
+“You have an idea that that is just a piece of chicanery and that the hand has no significance?” she asked quietly.
+“Curiously enough, I don’t think that,” said Jim. “I believe behind that symbol is a very interesting story, but you must tell it in your own time, Mrs. Fane.”
+She paced the room deep in thought, her hands clasped before her, her chin on her breast, and he waited, wondering how this strange discovery would develop.
+
+===Chinese===
+「您是不是觉得，那不过是区区骗术，那只手本身并无深意？」她轻声问。
+「说来奇怪，我并不这么想，」吉姆说。「我相信那个标记背后藏着一个非常耐人寻味的故事，不过得等您自己愿意的时候再讲，范恩太太。」
+她双手交握垂在身前，下巴抵着胸口，在屋里踱步沉思；他等待着，好奇这桩离奇的发现将如何发展。
+
+===Original===
+“You came because you heard from South Africa that I had been making inquiries about the girl﻿—she is not in danger?”
+“No,” said Jim with a wry face. “At present I am in danger of having offended her beyond pardon.”
+She looked at him sharply, but did not ask for an explanation.
+
+===Chinese===
+「您来，是因为听说我在南非一直打听那姑娘的消息——她没遭遇什么危险吧？」
+「没有，」吉姆苦着脸说。「眼下有危险的是我——我把她得罪得只怕无可饶恕了。」
+她锐利地看了他一眼，却没有要求他解释。
+
+===Original===
+“If you had thought my warnings were theatrical and meaningless, I should not have blamed you,” she said after a while, “but I had to reach her in some way that would impress her.”
+“There is something I cannot understand, Mrs. Fane,” said Jim. “Suppose Eunice had told Digby Groat of this warning?”
+She smiled.
+“He knows,” she said quietly, and Jim remembered the hand on the laboratory door. “No, he is not the person who will understand what it all means,” she said. “As to your Eunice,” her lips parted in a dazzling little smile, “I would not like any harm to come to the child.”
+
+===Chinese===
+「倘若您认为我的警告矫揉造作、毫无意义，我不会怪您，」过了一会儿她说，「可我总得设法让她收到这警告，而且要让她印象深刻。」
+「有件事我不明白，范恩太太，」吉姆说。「假如尤妮丝把这个警告告诉了迪格比·格罗特呢？」
+她微微一笑。
+「他知道，」她平静地说，吉姆想起了实验室门上那只手。「不，他不是能明白这一切含义的人，」她说。「至于你的尤妮丝，」她唇边绽开一个炫目的小小笑容，「我不愿这孩子受到任何伤害。」
+
+===Original===
+“Have you any special reason for wishing to protect her?” asked Jim.
+She shook her head.
+“I thought I had a month ago,” she said. “I thought she was somebody whom I was seeking. A chance resemblance, fleeting and elusive, brought me to her; she was one of the shadows I pursued,” she said with a bitter little smile, “one of the ghosts that led nowhere. She interested me. Her beauty, her fresh innocence and her character have fascinated me, even though she has ceased to be the real object of my search. And you, Mr. Steele. She interests you too?” She eyed him keenly.
+
+===Chinese===
+「您想保护她，有什么特别的缘由吗？」吉姆问。
+她摇了摇头。
+「一个月前我以为有，」她说。「我以为她就是我要找的人。一次偶然的相像，飘忽又捉摸不定，把我引到了她跟前；她是我追寻的影子之一，」她带着一丝苦笑说，「是那些到头来一场空的幽魂之一。她让我起了兴致。她的美貌、她的清新无邪和她的品性把我迷住了，哪怕她已不再是我真正追寻的目标。还有您，斯蒂尔先生。她也让您起了兴致，不是吗？」她目光锐利地打量着他。
+
+===Original===
+“Yes,” said Jim, “she interests me too.”
+“Do you love her?”
+The question was so unexpected that Jim for once was not prepared with an answer. He was a reticent man ordinarily, and now that the opportunity presented he could not discuss the state of his feelings towards Eunice.
+“If you do not really love her,” said the woman, “do not hurt her, Mr. Steele. She is a very young girl, too good to be the passing amusement that Digby Groat intends she shall be.”
+
+===Chinese===
+「是的，」吉姆说，「她也让我感兴趣。」
+「您爱她吗？」
+这一问来得太突然，吉姆这回竟没备好答案。他平日沉默寡言，此刻真到了可以开口的时候，反倒无法细说自己对尤妮丝的感情。
+「倘若您不是真心爱她，」那女人说，「就不要伤害她，斯蒂尔先生。她是个非常年轻的姑娘，心性太好，不该沦为迪格比·格罗特打算让她充当的一时消遣。」
+
+===Original===
+“Does he?” said Jim between his teeth.
+She nodded.
+“There is a great future for you, and I hope that you will not ruin that career by an infatuation which has the appearance at the moment of being love.”
+He looked at the flushed and animated face and thought that next to Eunice she was the most beautiful woman he had ever seen.
+
+===Chinese===
+「哦，是吗？」吉姆从牙缝里挤出一句。
+她点点头。
+「您前程远大，我希望您不要让一段此刻看似爱情的痴迷，毁掉那份前程。」
+他望着那张红润生动的脸，心想：除了尤妮丝，这是他平生所见最美的女人。
+
+===Original===
+“I am almost at the end of my pursuit,” she went on, “and once we can bring Digby Groat and his mother to book, my work will be done.” She shook her head sadly. “I have no further hope, no further hope,” she said.
+“Hope of what?” asked Jim.
+“Finding what I sought,” said Mrs. Fane, and her luminous eyes were fixed on his. “But I was mad, I sought that which is beyond recall, and I must use the remaining years of my life for such happiness as God will send to me. Forty-three years of waste!” she threw out her arms with a passionate gesture. “Forty-three years of suffering. A loveless childhood, a loveless marriage, a bitter betrayal. I have lost everything, Mr. Steele, everything. Husband and child and hope.”
+
+===Chinese===
+「我的追寻已近尾声，」她接着说，「一旦我们能将迪格比·格罗特母子二人依法惩办，我的事就成了。」她黯然摇头。「我再无指望了，再无指望了。」她说。
+「指望什么？」吉姆问。
+「指望找到我追寻的东西，」范恩太太说，那双明亮的眸子定定地望着他。「可我疯了，我追寻的是无可挽回之物，余下的岁月，我只能指望上苍赐我几分幸福，便受用几分。四十三年，全虚掷了！」她激愤地张开双臂。「四十三年的苦楚。无爱的童年，无爱的婚姻，一场辛酸的背叛。我失去了一切，斯蒂尔先生，一切。丈夫、孩子，还有希望。」
+
+===Original===
+Jim started back.
+“Good God!” he said, “then you are﻿—”
+“I am Lady Mary Danton.” She looked at him strangely. “I thought you had guessed that.”
+Lady Mary Danton!
+
+===Chinese===
+吉姆惊退了一步。
+「天哪！」他说，「那么您就是——」
+「我就是玛丽·丹顿小姐。」她异样地望着他。「我还当您早就猜到了。」
+玛丽·丹顿小姐！
+
+===Original===
+Then his search was ended, thought Jim with dismay. A queer unsatisfactory ending, which brought him no nearer to reward or advancement, both of which were so vitally necessary now.
+“You look disappointed,” she said, “and yet you had set yourself out to find Lady Mary.”
+He nodded.
+“And you have found her. Is she less attractive than you had imagined?”
+
+===Chinese===
+这么说，他的搜寻到头了，吉姆沮丧地想。一个古怪而难惬人意的结局，既没让他离酬报更近一步，也没让他离升迁更近一步，而这两样如今都万不可少。
+「您瞧着很失望，」她说，「可您原本就是铁了心要找玛丽小姐的呀。」
+他点了点头。
+「您也找到她了。难道她不及您想象中那般动人？」
+
+===Original===
+He did not reply. He could not tell her that his real search had not been for her, but for her dead child.
+“Do you know I have been seeing you every day for months, Mr. Steele?” she asked. “I have sat by your side in railway trains, in tube trains, and even stood by your side in tube lifts,” she said with the ghost of a smile. “I have watched you and studied you and I have liked you.”
+She said the last words deliberately and her beautiful hand rested for a second on his shoulder.
+“Search your heart about Eunice,” she said, “and if you find that you are mistaken in your sentiments, remember that there is a great deal of happiness to be found in this world.”
+
+===Chinese===
+他没有作答。他无法告诉她，他真正的搜寻对象并不是她，而是她死去的孩子。
+「您可知道，几个月来我天天都见到您，斯蒂尔先生？」她问。「我曾在火车上、地铁列车里坐在您身旁，甚至在地铁的升降电梯里与您并肩站过，」她说着，唇边掠过一丝若有若无的笑意。「我观察过您，研究过您，也喜欢上了您。」
+最后几个字，她说得郑重其事，那只美丽的手在他肩上停留了一瞬。
+「好好叩问一下您对尤妮丝的心意，」她说，「倘若您发现自己的感情是一场误会，请记住，这世上还能寻得许许多多幸福。」
+
+===Original===
+There was no mistaking her meaning.
+“I love Eunice,” said Jim quietly, and the hand that rested on his shoulder was withdrawn, “I love her as I shall never love any other woman in life. She is the beginning and end of my dreams.” He did not look up at the woman, but he could hear her quick breathing.
+Presently she said in a low voice:
+“I was afraid so﻿—I was afraid so.”
+
+===Chinese===
+她的意思一望便知。
+「我爱尤妮丝，」吉姆平静地说，搁在他肩上的那只手缩了回去，「我爱她，此生再不会这样爱任何别的女人。她是我全部梦想的起点和归宿。」他没有抬眼看那女人，却听得见她急促的呼吸。
+过了片刻，她低声开口：
+「我就怕是这样——我就怕是这样。」
+
+===Original===
+And then Jim, whose moral courage was beyond question, rose and faced her.
+“Lady Mary,” he said quietly, “you have abandoned hope that you will ever find your daughter?”
+She nodded.
+“Suppose Eunice were your daughter? Would you give her to me?”
+
+===Chinese===
+接着，吉姆——他的道德勇气从来无可置疑——站起身来，正视着她。
+「玛丽小姐，」他平静地说，「您已经不再指望找回自己的女儿了？」
+她点点头。
+「假如尤妮丝就是您的女儿呢？您肯把她交给我吗？」
+
+===Original===
+She raised her eyes to his.
+“I would give her to you with thankfulness,” she said, “for you are the one man in the world whom I would desire any girl I loved to marry”﻿—she shook her head. “But you, too, are pursuing shadows,” she said. “Eunice is not my daughter﻿—I have traced her parentage and there is no doubt at all upon the matter. She is the daughter of a South African musician.”
+“Have you seen the scar on her wrist?” he asked slowly. It was his last hope of identification, and when she shook her head, his heart sank.
+
+===Chinese===
+她抬眼望向他。
+「我会满怀感激地把她交给您，」她说，「因为这世上我唯一愿意让我心爱的姑娘下嫁的男人，就是您」——她摇了摇头。「可是，您也在追影逐幻，」她说。「尤妮丝不是我的女儿——我查过她的家世，此事毫无疑义。她是南非一位音乐家的女儿。」
+「您见过她手腕上的疤吗？」他缓缓地问。这是他辨认身份的最后一线希望；见她摇头，他的心沉了下去。
+
+===Original===
+“I did not know that she had a scar on her wrist. What kind of a scar is it?” she asked.
+“A small round burn the size of a sixpence,” said Jim.
+“My baby had no such mark﻿—she had no blemish whatever.”
+“Nothing that would have induced some evilly disposed person to remove?”
+
+===Chinese===
+「我不知道她手腕上有疤。那是怎样的疤？」她问。
+「一个六便士硬币大小的圆形灼疤。」吉姆说。
+「我的孩子身上没有这样的记号——她通身上下毫无瑕疵。」
+「也没有什么会引得哪个心术不正之徒动手除去的东西吧？」
+
+===Original===
+Lady Mary shook her head.
+“Oh, no,” she said faintly. “You are chasing shadows, Mr. Steele, almost as persistently as I have done. Now let me tell you something about myself,” she said, “and I warn you that I am not going to elucidate the mystery of my disappearance﻿—that can wait. This building is mine,” she said. “I am the proprietor of the whole block. My husband bought it and in a moment of unexampled generosity presented it to me the day after its purchase. In fact, it was mine when it was supposed to be his. He was not a generous man,” she said sadly, “but I will not speak of his treatment of me. This property has provided me with an income ample for my needs, and I have, too, a fortune which I inherited from my father. We were desperately poor when I married Mr. Danton,” she explained, “and only a week or two later my father’s cousin, Lord Pethingham, died, and father inherited a very large sum of money, the greater portion of which came to me.”
+“Who is Madge Benson?” he demanded.
+“Need you ask that?” she said. “She is my servant.”
+
+===Chinese===
+玛丽小姐摇了摇头。
+「哦，没有，」她轻声说。「斯蒂尔先生，您在追影逐幻，那份锲而不舍，几乎不亚于我。现在让我跟您讲讲我自己的事吧，」她说，「不过我先把话说在前面：眼下我并不打算解释我失踪之谜——那可以再等等。这座楼是我的，」她说。「整栋大楼，业主就是我。我丈夫买下它，又在难得一见的慷慨一刻，于买进的第二天把它赠给了我。实际上，在旁人以为楼属于他的那些日子里，它早已是我的了。他不是个慷慨的人，」她伤感地说，「但他待我的种种，我不愿多提。这份产业给我的进项足以应付我的一切用度，此外我还继承了我父亲的一笔财产。我嫁给丹顿先生的时候，我们一贫如洗，」她解释道，「婚后才一两个星期，我父亲的表亲佩辛厄姆勋爵过世，父亲继承了一大笔钱，其中大头都落到了我手里。」
+「玛奇·本森是谁？」他问。
+「这还用问？」她说。「她是我的女仆。」
+
+===Original===
+“Why did she go to prison?”
+He saw the woman’s lips close tight.
+“You must promise not to ask questions about the past until I am ready to tell you, Mr. Steele,” she said, “and now I think you can see me home.” She looked round the office. “There are usually a dozen cablegrams to be seen and answered. A confidential clerk of mine comes in the morning to attend to the dispatch of wires which I leave for him. I have made myself a nuisance to every town clerk in the world, from Buenos Aires to Shanghai,” she said with a whimsical laugh in which there was a note of pain. “ ‘The shadow he pursueth﻿—’ You know the old Biblical lines, Mr. Steele, and I am so tired of my pursuit, so very tired!”
+
+===Chinese===
+「她为什么坐过牢？」
+他看见那女人的双唇紧紧抿住。
+「您必须答应我，在我愿意讲之前，绝不追问过去的事，斯蒂尔先生，」她说，「现在，我想您可以送我回家了。」她环视这间办公室。「通常总有十来封越洋电报要看要回。我的一名机要文书每天早晨来，处理我留给他的那些电报的拍发。从布宜诺斯艾利斯到上海，全世界的市镇书记官都被我搅得不胜其烦，」她说着，发出一声古怪的笑，笑里带着一丝痛楚。「『他所追逐的，尽是影子——』斯蒂尔先生，您知道《圣经》里那些古老的句子。而我已追得倦透了，实在是倦透了！」
+
+===Original===
+“And is it ended now?” asked Jim.
+“Not yet,” said Lady Mary, and suddenly her voice grew hard and determined. “No, we’ve still got a lot of work before us, Jim﻿—” She used the word shyly and laughed like a child when she saw him colour. “Even Eunice will not mind my calling you Jim,” she said, “and it is such a nice name, easily remembered, and it has the advantage of not being a popular nickname for dogs and cats.”
+He was dying to ask her why, if she was so well off, she had taken up her residence in a little flat overlooking a railway line, and it was probable that had he asked her, he would have received an unsatisfactory reply.
+
+===Chinese===
+「那么现在结束了吗？」吉姆问。
+「还没有，」玛丽小姐说，嗓音陡然变得冷硬而决断。「不，我们面前还有一大摊子事要做呢，吉姆——」她说出这个称呼时带着几分赧然，见他红了脸，便孩子似的笑起来。「连尤妮丝也不会介意我叫你吉姆，」她说，「这名字多好听，容易记，还有个好处——它不是满大街猫儿狗儿都在叫的俗名字。」
+他憋着极想问她：既然日子这么宽裕，何苦搬到一间望得见铁路线的小公寓去住；而倘若真问出口，多半也只会得到一个不能令人满意的回答。
+
+===Original===
+He took leave of her at her door.
+“Good night, neighbour,” he smiled.
+“Good night, Jim,” she said softly.
+And Jim was still sitting in his big armchair pondering the events of the night when the first rays of the rising sun made a golden pattern upon the blind.
+
+===Chinese===
+他在她门口道了别。
+「晚安，邻居。」他微笑道。
+「晚安，吉姆。」她柔声说。
+初升旭日的第一缕光在窗帘上织出金色图样时，吉姆还坐在他那把大扶手椅里，思量着这一夜的种种。
 
 ## XX / 二十
 
@@ -9309,6 +6305,382 @@ Digby was looking at him straightly; his whole attitude, thought Jim, was one of
 
 「这是一句该死的谎话！」吉姆·斯蒂尔平平静静地说。
 
+## XIX / 十九
+
+===Original===
+They stood confronting one another, two men with murder in their hearts.
+
+“It is a lie!” repeated Jim. “Miss Weldon is either here or she has been taken to that hell house of yours in Somerset!”
+
+For the time being Digby Groat was less concerned by Jim’s vehement insult than he was by the presence of the lawyer.
+
+“So you lend yourself to this blackguardly outrage,” he sneered. “I should have thought a man of your experience would have refused to have been made a dupe of by this fellow. Anyway,” he turned to Jim, “Miss Weldon wants no more to do with you. She has told me about that quarrel, and really, Steele, you have behaved very badly.”
+===Chinese===
+两人面对面站着，彼此心里都存着杀机。
+
+「这是谎话！」吉姆（Jim）又说了一遍。「韦尔登小姐（Miss Weldon）要么就在这儿，要么就是被你弄到你萨默塞特郡（Somerset）那座地狱宅子里去了！」
+
+一时之间，迪格比·格罗特（Digby Groat）倒没把吉姆这通劈头盖脸的辱骂太放在心上，更让他上心的，是在场的那位律师。
+
+「原来您也甘愿掺和进这桩下流的暴行。」他冷笑道。「我本以为，凭您这样的阅历，早该拒绝让这家伙把您当傻子耍。不管怎么说，」他转向吉姆，「韦尔登小姐不想再跟你有任何瓜葛了。那场吵架她都告诉我了。说实在的，斯蒂尔（Steele），你的所作所为实在很不像话。」
+
+===Original===
+The man was lying. Jim did not think twice about that. Eunice would never have made a confidant of him.
+
+“What is your interest in Miss Weldon?” asked Digby, addressing the lawyer.
+
+“Outside of a human interest, none,” said old Salter, and Jim was staggered.
+
+“But﻿—” he began.
+===Chinese===
+这人在撒谎。吉姆对这一点想都不必多想。尤妮斯（Eunice）绝不会把他引为知心人。
+
+「您对韦尔登小姐有什么利害关系？」迪格比冲着律师问道。
+
+「除了一般人的道义关切之外，毫无关系。」老索尔特（Salter）说。吉姆听得一愣。
+
+「可是——」他刚开口。
+
+===Original===
+“I think we had better go, Steele,” Salter interrupted him with a warning glance.
+
+They were some distance from the house before Jim spoke.
+
+“But why didn’t you tell him, Mr. Salter, that Eunice was the heiress of the Danton fortune?”
+
+Salter looked at him with an odd queer expression in his bright blue eyes.
+===Chinese===
+「我看我们还是走吧，斯蒂尔。」索尔特递过一个警告的眼色，打断了他。
+
+两人走出好一段路，离宅子已经远了，吉姆才开口。
+
+「可是您为什么不告诉他呢，索尔特先生？尤妮斯是丹顿（Danton）家财产的继承人啊。」
+
+索尔特望着他，明亮的蓝眼睛里透出一丝古怪的神情。
+
+===Original===
+“Suppose all you fear has happened,” he said gently. “Suppose this man is the villain that we both believe he is, and the girl is in his power. What would be the consequence of my telling him that Eunice Weldon was in a position to strip him of every penny he possesses, to turn him out of his house and reduce him to penury?”
+
+Jim bit his lip.
+
+“I’m sorry, sir,” he said humbly. “I’m an impetuous fool.”
+
+“So long as Digby Groat does not know that Eunice threatens his position she is comparatively safe. At any rate, her life is safe. Once we let him learn all that we know, she is doomed.”
+===Chinese===
+「假如你担心的事全都发生了呢，」他温和地说。「假如这人真像我们俩都认定的那样是个恶棍，而姑娘又落在他掌心里。这时我去告诉他，尤妮斯·韦尔登（Eunice Weldon）有能力剥光他的每一个铜板，把他赶出宅门，贬入赤贫——那会是什么后果？」
+
+吉姆咬了咬嘴唇。
+
+「对不起，先生。」他低声下气地说。「我是个沉不住气的傻瓜。」
+
+「只要迪格比·格罗特不知道尤妮斯威胁到他的地位，她就相对安全。至少，性命无虞。一旦让他知道了我们掌握的一切，她就死定了。」
+
+===Original===
+Jim nodded.
+
+“Do you think, then, that she is in real danger?” he asked.
+
+“I am certain that Mr. Digby Groat would not hesitate at murder to serve his ends,” said the lawyer gruffly.
+
+They did not speak again until they were in the office in Marlborough Street, and then Jim threw himself down in a chair with a groan and covered his face with his hands.
+===Chinese===
+吉姆点了点头。
+
+「那么，您认为她真的身处险境？」他问。
+
+「我敢肯定，为了达到目的，迪格比·格罗特先生连杀人都不会有半分迟疑。」律师粗声粗气地说。
+
+直到两人回到马尔伯勒街（Marlborough Street）的事务所，才又重新说起话来。吉姆一声呻吟，颓然跌进椅子里，双手捂住了脸。
+
+===Original===
+“It seems as if we are powerless,” he said bitterly, and then, looking up, “Surely, Mr. Salter, the law is greater than Digby Groat. Are there no processes we can set in motion to pull him down?”
+
+It was very seldom old Septimus Salter smoked in his office, but this was an occasion for an extraordinary happening. He took from a cabinet an old meerschaum pipe and polishing it on the sleeve of his broadcloth coat, slowly filled it, packing down the straggling strands of tobacco which overflowed the pipe, with exasperating calmness.
+
+“The law, my boy, is greater than Digby Groat, and greater than you or I. Sometimes ignorant people laugh at it, sometimes they sneer at it, generally they curse it. But there it is, the old dilatory machinery, grinding slow and grinding exceedingly small. It is not confined to the issue of search warrants, of arrest and judgments. It has a thousand weapons to strike at the cheat and the villain, and, by God, every one of those weapons shall be employed against Digby Groat!”
+
+Jim sprang to his feet and gripped the old man’s hand.
+===Chinese===
+「看来我们是使不上力气了。」他愤愤地说，随后又抬起头来，「索尔特先生，法律总归比迪格比·格罗特大吧？就没有什么程序可以启动，把他扳倒吗？」
+
+老塞普蒂默斯·索尔特（Septimus Salter）平日极少在办公室里抽烟，可今天这个日子，正宜破一回例。他从柜子里取出一柄旧海泡石烟斗，在宽幅呢外套的袖子上擦了擦，随即不紧不慢地装起烟丝来，把溢出斗口的那几绺散乱烟丝一点一点按下去——那份从容，简直要把人急死。
+
+「法律，我的孩子，比迪格比·格罗特大，也比你我大。无知的人们有时讥笑它，有时冷嘲它，多半还要咒骂它。可它就立在那儿——一部老旧迟缓的机器，磨得慢，磨得却极细。它绝不止于签发搜查令、执行逮捕、作出判决这几样。它手里有一千种武器，专打骗子和恶棍，而且，上帝作证，这一千件武器，每一件都要用到迪格比·格罗特身上！」
+
+吉姆一跃而起，紧紧握住老人的手。
+
+===Original===
+“And if the law cannot touch him,” he said, “I will make a law of these two hands and strangle the life out of him.”
+
+Mr. Salter looked at him admiringly, but a little amused.
+
+“In which case, my dear Steele,” he said dryly, “the law will take you in her two hands and strangle the life out of you, and it doesn’t seem worth while, when a few little pieces of paper will probably bring about as effective a result as your wilful murder of this damnable scoundrel.”
+
+Immediately Jim began his inquiries. To his surprise he learnt that the party had actually been driven to Victoria Station. It consisted of Eunice and old Mrs. Groat. Moreover, two tickets for Paris had been taken by Digby and two seats reserved in the Pullman. It was through these Pullman reservations that the names of Eunice and the old woman were easy to trace, as Digby Groat intended they should be.
+===Chinese===
+「要是法律动不了他，」他说，「我就用这双手自成一条法律，掐死他。」
+
+索尔特先生望着他，既钦佩，又觉得有几分好笑。
+
+「果真那样的话，我亲爱的斯蒂尔，」他干巴巴地说，「法律就会用它那双手掐死你。区区几张小纸片，多半就能收到跟你蓄意弄死这个万恶恶棍同样有效的结果——那又何苦呢。」
+
+吉姆立刻着手查访。令他吃惊的是，他打听到那一行人果真被车载去了维多利亚车站（Victoria Station），成员是尤妮斯和格罗特老太太两人。此外，迪格比买了两张去巴黎的车票，还在普尔曼（Pullman）车厢订了两个座位。正是凭这些普尔曼车厢的订座记录，尤妮斯和老太太的名字才一查便着——而这正是迪格比·格罗特存心要人查到的。
+
+===Original===
+Whether they had left by the train, he could not discover.
+
+He returned to the lawyer and reported progress.
+
+“The fact that Jane Groat has gone does not prove that our client has also gone,” said the lawyer sensibly.
+
+“Our client?” said Jim, puzzled.
+===Chinese===
+至于她们是否真搭那班火车走了，他无从查证。
+
+他回到律师那里，汇报了进展。
+
+「简·格罗特（Jane Groat）走了，并不能证明我们的委托人也走了。」律师头头是道地说。
+
+「我们的委托人？」吉姆一头雾水。
+
+===Original===
+“Our client,” repeated Septimus Salter with a smile. “Do not forget that Miss Danton is our client, and until she authorizes me to hand her interests elsewhere﻿—”
+
+“Mr. Salter,” interrupted Jim, “when was the Danton estate handed over to Bennetts?”
+
+“This morning,” was the staggering reply, though Mr. Salter did not seem particularly depressed.
+
+“Good heavens,” gasped Jim, “then the estate is in Digby Groat’s hands?”
+===Chinese===
+「我们的委托人。」塞普蒂默斯·索尔特含笑又说了一遍。「别忘了，丹顿小姐才是我们的委托人。在她授权我把她的权益移往别处之前——」
+
+「索尔特先生，」吉姆插嘴道，「丹顿家的产业是什么时候移交给贝内特（Bennett）律师事务所的？」
+
+「今天早上。」这个回答石破天惊，索尔特先生本人却似乎并不怎么沮丧。
+
+「天哪，」吉姆倒抽一口气，「那么产业已经落在迪格比·格罗特手里了？」
+
+===Original===
+The lawyer nodded.
+
+“For a while,” he said, “but don’t let that worry you at all. You get along with your search. Have you heard from Lady Mary?”
+
+“Who, sir?” said Jim, again staggered.
+
+“Lady Mary Danton,” said the lawyer, enjoying his surprise. “Your mysterious woman in black. Obviously it was Lady Mary. I never had any doubt of it, but when I learnt about the Blue Hand, I was certain. You see, my boy,” he said with a twinkle in his eyes, “I have been making a few inquiries in a direction which you have neglected.”
+===Chinese===
+律师点了点头。
+
+「暂时而已。」他说，「不过你一点也不用为此操心。你只管接着查你的。玛丽小姐（Lady Mary）那边，你有她的消息吗？」
+
+「谁，先生？」吉姆又是一愣。
+
+「玛丽·丹顿小姐（Lady Mary Danton）。」律师说，眼见他吃惊，心里颇为受用。「就是你那位神秘的黑衣女人。显然那就是玛丽小姐。我从来没有怀疑过，而等我听说了蓝手的事，就更确凿无疑了。你要知道，我的孩子，」他眼里闪着一丝狡黠，「我在一个被你忽略了的方向上，做了几番小小的查访。」
+
+===Original===
+“What does the Blue Hand mean?” asked Jim.
+
+“Lady Mary will tell you one of these days, and until she does, I do not feel at liberty to take you into my confidence. Have you ever been to a dyer’s, Steele?”
+
+“A dyer’s, sir; yes, I’ve been to a dye-works, if that is what you mean.”
+
+“Have you ever seen the hands of the women who use indigo?”
+===Chinese===
+「蓝手到底是什么意思？」吉姆问。
+
+「玛丽小姐早晚有一天会告诉你的。在她开口之前，我不便向你交底。你去过染坊吗，斯蒂尔？」
+
+「染坊，先生？去过。我去过染料厂，如果您指的是这个的话。」
+
+「你见过那些摆弄靛蓝的女工的手吗？」
+
+===Original===
+“Do you suggest that when she disappeared she went to a dye-works?” said Jim incredulously.
+
+“She will tell you,” replied the lawyer, and with that he had to be content.
+
+The work was now too serious and the strings were too widely distributed to carry on alone. Salter enlisted the services of two ex-officers of the Metropolitan Police who had established a detective agency, and at a conference that afternoon the whole of the story, as far as it was known, was revealed to Jim’s new helpers, ex-Inspector Holder and ex-Sergeant Field.
+
+That afternoon Digby Groat, looking impatiently out of the window, saw a bearded man strolling casually along the garden side of the square, a pipe in his mouth, apparently absorbed in the contemplation of nature and the architectural beauty of Grosvenor Square. He did not pay as much attention to the lounger as he might have done, had not his scrutiny been interrupted by the arrival of Mr. Bennett, an angular, sandy-haired Scotsman, who was not particularly enamoured of his new employer.
+===Chinese===
+「您是想说，她失踪那阵子进了染料厂？」吉姆难以置信地说。
+
+「她会告诉你的。」律师答道。吉姆也只好满足于这一句。
+
+如今这桩事非同小可，各条线头又撒得太开，单枪匹马撑不住了。索尔特延请两位自办侦探社的伦敦警察厅（Metropolitan Police）退役警官效力。当天下午的碰头会上，目前所知的全部案情，都摊给了吉姆的两位新帮手：前探长霍尔德（Holder）与前巡佐菲尔德（Field）。
+
+同一天下午，迪格比·格罗特正不耐烦地朝窗外张望，看见一个蓄须的男人叼着烟斗，沿着广场靠花园的一侧信步溜达，一副沉醉于自然风物与格罗夫纳广场（Grosvenor Square）建筑之美的样子。若不是贝内特先生的到来打断了他的注视，这个闲逛的人本可以得到他更多几分留意。贝内特先生是个瘦削刻板、沙色头发的苏格兰人，对这位新东家谈不上有多少热忱。
+
+===Original===
+“Well, Mr. Bennett, has old Salter handed over all the documents?”
+
+“Yes, sir,” said Bennett, “every one.”
+
+“You are sure he has not been up to any trickery?”
+
+Mr. Bennett regarded him coldly.
+===Chinese===
+「怎么样，贝内特先生，老索尔特把文件全都交出来了吗？」
+
+「是的，先生，」贝内特说，「一份不落。」
+
+「你敢担保他没耍什么花招？」
+
+贝内特先生冷冷地看着他。
+
+===Original===
+“Mr. Septimus Salter, sir,” he said quietly, “is an eminent lawyer, whose name is respected wherever it is mentioned. Great lawyers do not indulge in trickery.”
+
+“Well, you needn’t get offended. Good Lord, you don’t suppose he feels friendly towards you, do you?”
+
+“What he feels to me, sir,” said Mr. Bennett, his strong northern accent betraying his annoyance, “is a matter of complete indifference. It is what I think of him that we are discussing. The leases of the Lakeside Property have been prepared for transfer. You are not losing much time, Mr. Groat.”
+
+“No,” said Digby, after a moment’s thought. “The fact is, the people in the syndicate which is purchasing this property are very anxious to take possession. What is the earliest you can transfer?”
+===Chinese===
+「先生，塞普蒂默斯·索尔特先生是位声名卓著的律师，他的名字无论在哪里被提起，都受人敬重。大律师是不屑耍花招的。」
+
+「得，犯不上动气。老天爷，你总不至于以为他对你怀有好感吧？」
+
+「他对我是什么态度，先生，」贝内特先生说，浓重的北方口音泄露了他的恼火，「我全无所谓。我们眼下谈论的，是我对他的看法。湖畔地产（Lakeside Property）的租约已经备妥，随时可以移交。您的手脚倒是一点也不慢哪，格罗特先生。」
+
+「可不是。」迪格比沉吟片刻，说道。「实情是，买下这片地产的那家辛迪加里的人，急着想接管产业。最早什么时候能办移交？」
+
+===Original===
+“Tomorrow,” was the reply. “I suppose”﻿—he hesitated﻿—“I suppose there is no question of the original heiress of the will﻿—Dorothy Danton, I think her name is﻿—turning up unexpectedly at the last moment?”
+
+Digby smiled.
+
+“Dorothy Danton, as you call her, has been food for the fishes these twenty years,” he said. “Don’t you worry your head about her.”
+
+“Very good,” said Bennett, producing a number of papers from a black leather portfolio. “Your signature will be required on four of these, and the signature of your mother on the fifth.”
+===Chinese===
+「明天。」对方答道。「我想」——他迟疑了一下——「我想，遗嘱上原本的那位继承人——多萝西·丹顿（Dorothy Danton），我记得是这个名字——总不至于在最后一刻突然冒出来吧？」
+
+迪格比微微一笑。
+
+「你说的那个多萝西·丹顿，二十年前就喂了鱼了。」他说。「这个你就别操心了吧。」
+
+「很好。」贝内特说着，从一只黑皮公文包里取出几份文书。「其中四份需要您签字，第五份要令堂签字。」
+
+===Original===
+Digby frowned.
+
+“My mother? I thought it was unnecessary that she should sign anything. I have her Power of Attorney.”
+
+“Unfortunately the Power of Attorney is not sufficiently comprehensive to allow you to sign away certain royalty rights which descended to her through her father. They are not very valuable,” said the lawyer, “but they give her lien upon Kennett Hall, and in these circumstances, I think you had better not depend upon the Power of Attorney in case there is any dispute. Mr. Salter is a very shrewd man, and when the particulars of this transaction are brought to his notice, I think it is very likely that, feeling his responsibility as Mr. Danton’s late lawyer, he will enter a caveat.”
+
+“What is a caveat?”
+===Chinese===
+迪格比皱起了眉头。
+
+「我母亲？我还以为她什么都不用签呢。我手里有她的授权委托书（Power of Attorney）。」
+
+「可惜那份授权委托书的权限不够宽，有些从她父亲名下传给她的权益收益，您无权代她签字出让。这些收益值不了几个钱，」律师说，「但它们使她对肯尼特庄园（Kennett Hall）享有留置权。眼下这种情形，我看您最好不要仰仗那份授权委托书，免得日后生出争议。索尔特先生是个极其精明的人，等这笔交易的细节摆到他眼前，我想他十有八九会念着自己身为丹顿先生生前律师的那份责任，提出一份异议通知（caveat）。」
+
+「什么是异议通知？」
+
+===Original===
+“Literally,” said Mr. Bennett, “a caveat emptor means ‘let the purchaser beware,’ and if a caveat is entered, your syndicate would not dare take the risk of paying you for the property, even though the caveat had no effect upon the estate which were transferred by virtue of your Power of Attorney.”
+
+Digby tugged at his little moustache and stared out of the window for a long time.
+
+“All right, I’ll get her signature.”
+
+“She is in Paris, I understand.”
+===Chinese===
+「从字面上讲，」贝内特先生说，「caveat emptor 的意思是『让买主当心』。一旦提出了异议通知，您的辛迪加就不敢冒险把地款付给您，哪怕这份异议对于凭您那份授权委托书移转的产业并无效力。」
+
+迪格比捻着唇上那撇小胡子，久久地望着窗外。
+
+「好吧，我去弄她的签名。」
+
+「据我所知，她在巴黎。」
+
+===Original===
+Digby shot a quick glance at him.
+
+“How do you know?” he asked.
+
+“I had to call at Mr. Salter’s office today,” he said, “to verify and agree to the list of securities which he handed me, and he mentioned the matter in passing.”
+
+Digby growled something under his breath.
+===Chinese===
+迪格比倏地瞥了他一眼。
+
+「你怎么知道的？」他问。
+
+「我今天不得不去了一趟索尔特先生的事务所，」他说，「核验并认可他交给我的那份证券清单，他顺口提起了这件事。」
+
+迪格比压着嗓子咕哝了一句什么。
+
+===Original===
+“Is it necessary that you should see Salter at all?” he asked with asperity.
+
+“It is necessary that I should conduct my own business in my own way,” said Mr. Bennett with that acid smile of his.
+
+Digby shot an angry glance at him and resolved that as soon as the business was completed, he would have little use for this uncompromising Scotsman. He hated the law and he hated lawyers, and he had been under the impression that Messrs. Bennett would be so overwhelmed with joy at the prospect of administering his estate, that they would agree to any suggestion he made. He had yet to learn that the complacent lawyer is a figure of fiction, and if he is found at all, it is in the character of the seedy broken-down old solicitor who hangs about Police Courts and who interviews his clients in the bar parlour of the nearest public-house.
+
+“Very good,” he said, “give me the paper. I will get her to sign it.”
+===Chinese===
+「你到底有没有必要见索尔特？」他语气尖刻地问。
+
+「我有必要照我自己的路子，办我自己的事。」贝内特先生说，脸上挂着他那副尖酸的微笑。
+
+迪格比恼怒地瞪了他一眼，暗自拿定主意：等这桩买卖一了结，这个不肯通融的苏格兰人对他就再没什么用处了。他厌恶法律，也厌恶律师，而且他原以为，贝内特律师事务所一想到有望接管他的产业，定会喜不自胜，对他的任何提议无不照准。他还有待明白：那种百依百顺的律师纯属小说里虚构的人物；真要有的话，也只会是那种衣衫寒酸、潦倒不堪、专在违警法庭门口打转、就在最近一家酒馆雅座里会见委托人的老讼棍。
+
+「很好，」他说，「文件给我。我去让她签字。」
+
+===Original===
+“Will you go to Paris?”
+
+“Yes,” said Digby. “I’ll send it across by﻿—er﻿—aeroplane.”
+
+The lawyer gathered up the papers and thrust them back into the wallet.
+
+“Then I will see you at twelve o’clock tomorrow at the office of the Northern Land Syndicate.”
+===Chinese===
+「您要亲自去巴黎？」
+
+「是啊。」迪格比说。「我会用——呃——飞机把它送过去。」
+
+律师把文书归拢，塞回皮夹。
+
+「那就明天十二点，北方土地辛迪加（Northern Land Syndicate）的办公室见。」
+
+===Original===
+Digby nodded.
+
+“Oh, by the way, Bennett”﻿—he called the lawyer back﻿—“I wish you to put this house in the market. I shall be spending a great deal of my time abroad and I have no use for this costly property. I want a quick sale, by the way.”
+
+“A quick sale is a bad sale for the seller,” quoth the lawyer, “but I’ll do what I can for you, Mr. Groat. Do you want to dispose of the furniture?”
+
+Digby nodded.
+===Chinese===
+迪格比点了点头。
+
+「哦，对了，贝内特。」——他把律师叫了回来——「我要你把这座宅子挂牌出售。我往后大部分时间都待在国外，用不着这份昂贵的产业。对了，我要尽快脱手。」
+
+「快卖就是贱卖，吃亏的是卖家。」律师曰，「不过我会尽力替您办的，格罗特先生。家具也要一并处理掉吗？」
+
+迪格比点头示意。
+
+===Original===
+“And you have another house in the country?”
+
+“That is not for sale,” said Digby shortly.
+
+When the lawyer had gone he went up to his room and changed, taking his time over his toilet.
+
+“Now,” he said as he drew on his gloves with a quiet smile, “I have to induce Eunice to be a good girl!”
+===Chinese===
+「您在乡下另有一座宅子？」
+
+「那座不卖。」迪格比没好气地说。
+
+律师走后，他上楼回房更衣，慢条斯理地梳洗打扮了一阵。
+
+「好了，」他一边戴上手套，一边唇边挂着一丝平静的微笑，说道，「我得去劝尤妮斯做个乖女孩了！」
+
 ## XXX / 三十
 
 ===Original===
@@ -10483,306 +7855,6 @@ Salter had listened in silence to the recital of this strange story which Lady M
 
 「最后一个谜团解开了。」他说。
 
-## XXXIX / 三十九
-
-===Original===
-Jim Steele had had as narrow an escape from death as he had experienced in the whole course of his adventurous life. It was not a river into which he tumbled, but a deep pool, the bottom of which was a yard thick with viscid mud, in which his feet and legs were held as by hidden hands.
-
-Struggle as he did, he could not release their grip, and he was on the point of suffocation when his groping hands found a branch of a tree which, growing on the edge of the pond, had drooped one branch until its end was under water. With the strength of despair, he gripped, and drew himself up by sheer force of muscle. He had enough strength left to drag himself to the edge of the pond, and there he lay, oblivious to the rain, panting and fighting for his breath.
-
-In the old days of the war, his comrades of the Scout Squadron used to tick off his lives on a special chart which was kept in the mess-room. He had exhausted the nine lives, with which they had credited him, when the war ended, and all further risk seemed to an end.
-
-“There go two more!” he gasped to himself. His words must have been inspired, for as he drew himself painfully to his bruised knees he heard a voice not a dozen yards away, and thanked God again. It was Digby Groat speaking.
-
-“Keep close to my side,” said Digby.
-
-===Chinese===
-吉姆·斯蒂尔这一遭死里逃生，险得不亚于他整个冒险生涯中的任何一次。他跌进去的不是一条河，而是一口深潭，潭底积着厚达一码的黏泥，他的双脚双腿陷在泥里，像被一双双看不见的手死死攥住。
-
-他拼命挣扎，也挣不脱那股钳制；眼看就要窒息，乱摸的手忽然触到一根树枝——塘边长着一棵树，有一根枝条垂得极低，梢头没入了水里。他凭绝望中生出的力气攥住树枝，全凭一股肌肉的蛮力把自己拽了上去。他余力尚存，又挣扎着爬到塘沿，就那么躺着，雨淋在身上浑然不觉，只顾大口喘气，拼命争那一口气。
-
-早在大战年间，侦察机中队的战友们就在军官食堂里挂着一张特制的表格，专门给他记命。到战争结束时，他们给他记上的九条命已用得精光，此后的种种风险似乎也告一了百了。
-
-「又搭进去两条！」他喘着气自言自语。这话想必有如神助，因为他忍痛撑起擦伤的膝盖时，听见十来码外有人说话，于是又一次谢天谢地。说话的正是迪格比·格罗特。
-
-「紧跟在我身边。」迪格比说。
-
----
-
-===Original===
-“I will,” muttered Jim, and walked cautiously in the direction where he had heard the voice, but there was nobody in sight. The train, which had been stationary on the embankment above—he had forgotten the train—began to move, and in the rumble of its wheels, any sound might well be drowned.
-
-He increased his pace, but still he did not catch sight of the two people he was tracking. Presently he heard footsteps on a roadway, but only of a man.
-
-They had reached better going than the field, thought Jim, and moved over in the same direction. He found the lane, and as he heard the footsteps receding at the far end he ran lightly forward, hoping to overtake them before they reached the car, the red rear-light of which he could see. The wheels were moving as he reached the open road, and he felt for his revolver. If he could burst the rear tyres he could hold them. Jim was a deadly shot. Once, twice, he pressed the trigger, but there was no more than a “click,” as the hammer struck the sodden cartridge, and before he could extract the dud and replace it the car was out of range.
-
-He was aching in every limb. His arms and legs were cramped painfully, but he was not deterred. Putting the useless pistol in his pocket, he stepped off at a jog-trot, following in the wake of the car.
-
-He was a magnificent athlete and he had, too, the intangible gift of class, that imponderable quality which distinguishes the great racehorse from the merely good. It served a double purpose, this exercise. It freed the cramped muscles, it warmed his chilled body and it cleared the mind. He had not been running for ten minutes before he had forgotten that within the space of an hour he had nearly been hurled to death from the roof of a train and had all but choked to death in the muddy depths of a pond.
-
-===Chinese===
-「好。」吉姆低声应着，朝听见话音的方向小心走去，却连个人影也不见。那列方才停在高处路堤上的火车——他早把火车忘到脑后了——开动起来，车轮轰隆作响，什么声音都可能被盖过去。
-
-他加快脚步，却仍追不着那两个人的影子。不多时，他听见大路上有脚步声，却只有一个人的。
-
-他们上到比田野好走的路了，吉姆想着，也朝那边挪了过去。他找到了那条小道，听见脚步声在道口尽头渐渐远去，便放轻脚步跑了起来，指望赶在他们上车前追上——那辆车的红色尾灯已经望得见。待他奔上开阔的大路，车轮已经转动，他伸手去摸左轮枪。只要打爆后轮胎，就能把他们摁住。吉姆是个百发百中的神枪手。他扣了一次扳机，又扣了一次，击锤打在受潮的子弹上，却只「咔哒」一声；等不及他退出哑弹换上新的，汽车已经跑出了射程。
-
-他四肢无处不酸痛，胳膊腿抽得生疼，却没有半分气馁。他把那把不中用的手枪揣进口袋，迈开小步慢跑，顺着汽车的去迹追了下去。
-
-他是顶呱呱的运动健将，还有一种无形的「上品」天赋——那种难以衡量的气质，正是它把伟大的赛马与寻常的良驹区分开来。这番奔跑一举两得：松开了抽紧的肌肉，暖和了冻透的身子，又让头脑清明起来。跑了不到十分钟，他就已经忘了：不过一个钟头之内，他先是在火车顶上险些摔个粉身碎骨，又差点闷死在池塘的烂泥深处。
-
----
-
-===Original===
-On, on, without either slackening or increasing his pace, the same steady lop-lopping stride that had broken the heart of the Oxford crack when he had brought victory to the light-blue side at Queen’s Park.
-
-It was half an hour before he came in sight of the car, and he felt well rewarded, although he had scarcely glimpsed it before it had moved on again.
-
-Why had it stopped? he wondered, checking his pace to a walk. It may have been tyre trouble. On the other hand, they might have stopped at a house, one of Digby Groat’s numerous depots through the country.
-
-He saw the house at last and went forward with greater caution, as he heard a man’s voice asking the time.
-
-===Chinese===
-跑啊，跑啊，步子不放慢也不加快，还是那种稳健悠长、一起一伏的步子——当年在皇后公园，正是这步子让牛津名将心灰意冷，为浅蓝队（剑桥）赢得了胜利。
-
-过了半个钟头，他才又望见那辆汽车，只觉得这番辛苦总算没有白费，虽然才瞥见一眼，车又开动了。
-
-它方才为什么停下？他纳闷着，放慢步子改成行走。也许是轮胎出了毛病。要不然，他们可能在哪座宅子歇过脚——迪格比·格罗特在全国各地有数不清的落脚点。
-
-他终于望见了那座宅子，正要加倍小心地上前，忽听得一个男人在问几点钟。
-
----
-
-===Original===
-He did not recognize either Villa or Bronson, for though he had heard Villa speak, he had no very keen recollection of the fact. “What to do?” murmured Jim.
-
-The house was easily approachable, but to rush in with a defective revolver would help neither him nor the girl. If that infernal pond had not been there! He groaned in the spirit. That he was wise in his caution he was soon to discover. Suddenly a man loomed up before him and Jim stopped dead on the road. The man’s back was towards him, and he was smoking as he walked up and down, taking his constitutional, for the rain had suddenly ceased. He passed so close as he turned back that, had he stretched out his hand towards the bushes under which Jim was crouching, he would not have failed to touch him.
-
-In a little while a low voice called:
-
-“Bronson!”
-
-“Bronson!” thought Jim. “I must remember that name!”
-
-===Chinese===
-比利亚也好，布朗森也好，他一个也没认出来；虽说听过比利亚说话，他对那嗓音却没留下多深的印象。「怎么办？」吉姆喃喃自语。
-
-那宅子本不难靠近，可揣着一把打不响的左轮枪硬闯，救不了他，也救不了姑娘。要是没有那口要命的池塘就好了！他心里一阵呻吟。他这份谨慎究竟有多明智，很快便见分晓。忽然，一个人影在他面前晃出，吉姆在路上猛地钉住脚。那人背朝着他，一边踱来踱去一边抽烟，算是例行的散步——雨已经骤然停了。他转身往回走时离得那么近，只要朝吉姆蹲伏的灌木丛伸一只手，就准能碰着他。
-
-不多时，一个低低的声音喊道：
-
-「布朗森！」
-
-「布朗森！」吉姆心想，「这名字可得记牢！」
-
----
-
-===Original===
-The man turned and walked quickly back to the house, and the two talked in a tone so low that not a syllable reached Jim.
-
-At the risk of discovery he must hear more, and crept up to the house. There was a tiny porch before the door and under this the two men were standing.
-
-“I will sleep in the passage,” said the deep-throated Villa. “You can take the other room if you like.”
-
-“Not me,” said the man called Bronson. “I’d rather stand by the machine all night. I don’t want to sleep anyway.”
-
-“What machine?” wondered Jim. “Was there another motorcar here?”
-
-===Chinese===
-那人转过身，快步走回宅子，两人压着嗓子说话，一个音节也传不进吉姆耳中。
-
-纵有暴露的风险，他也非再听下去不可，于是朝宅子跟前匍匐过去。门前有个小小的门廊，那两个人就站在廊下。
-
-「我睡过道。」嗓音低沉的比利亚说，「你要愿意，另一间屋让给你。」
-
-「我才不睡。」那个被称做布朗森的人说，「我宁可整夜守着机器。反正我也睡不着。」
-
-「什么机器？」吉姆暗自纳闷，「这儿还有另一辆汽车？」
-
----
-
-===Original===
-“Will the boss get there tonight?” asked Villa.
-
-“I can’t tell you, Mr. Villa,” replied Bronson. “He might not, of course, but if there are no obstacles he’ll be at the Hall before daybreak. It is not a very good road.”
-
-At the Hall! In a flash it dawned upon Jim. Kennett Hall! The pile of buildings which Mrs. Weatherwale had pointed out to him as the onetime ancestral home of the Dantons. What a fool he had been not to remember that place when they were discussing the possible shelters that Digby Groat might use!
-
-Both Villa and Bronson were smoking now and the fragrance of the former man’s cigar came to the envious Jim.
-
-“She won’t give any trouble, will she, Mr. Villa?” asked Bronson.
-
-===Chinese===
-「老板今夜到得了吗？」比利亚问。
-
-「这我说不准，比利亚先生。」布朗森答道，「当然，也可能到不了；可只要路上没岔子，天亮前他准能到庄园。那条路不大好走。」
-
-庄园！吉姆霎时恍然大悟。肯尼特庄园！就是韦瑟韦尔太太指给他看的那一大片宅子——丹顿家昔日的祖宅。众人揣摩迪格比·格罗特可能借用的藏身之所时，他竟没想到那个地方，真是糊涂透顶！
-
-这会儿比利亚和布朗森都抽上了烟，雪茄的香气飘到吉姆鼻端，馋得他直眼热。
-
-「她不会闹事吧，比利亚先生？」布朗森问。
-
----
-
-===Original===
-“Trouble?” Villa laughed. “Not she. She’ll be frightened to death. I don’t suppose she’s ever been in an aeroplane before.”
-
-So that was the machine. Jim’s eyes danced. An aeroplane … where? He strained his eyes to beyond the house, but it was too dark to distinguish anything.
-
-“Nothing funny will happen to that machine of yours in the rain?”
-
-“Oh no,” said Bronson. “I have put the sheet over the engines. I have frequently kept her out all night.”
-
-Then you’re a bad man, thought Jim, to whom an aeroplane was a living, palpitating thing. So Eunice was there and they were going to take her by aeroplane somewhere. What should he do? There was time for him to go back to Rugby and inform the police, but—
-
-===Chinese===
-「闹事？」比利亚笑了，「她才不会呢。她会吓得半死。我看她压根儿没坐过飞机。」
-
-原来那「机器」是架飞机。吉姆眼睛一亮。飞机……在哪儿？他极力朝宅子后面张望，可夜色太浓，什么也分辨不出。
-
-「你那架机器淋了雨，不会出什么岔子吧？」
-
-「不会。」布朗森说，「发动机上罩了帆布。我常让它在外头过夜。」
-
-那你可是个作孽的家伙，吉姆想——在他眼里，飞机是活生生、有脉搏的生命。这么说，尤妮斯就在这里，他们要用飞机把她运到什么地方去。他该怎么办？时间还够赶回拉格比报警，可是——
-
----
-
-===Original===
-“Where is Fuentes?” asked Bronson. “Mr. G. said he would be here.”
-
-“He’s along the Rugby Road,” replied Villa. “I gave him a signal pistol to let us know in case they send a police-car after us. If you aren’t going to bed, Bronson, I will, and you can wait out here and keep your eye open for any danger.”
-
-Fuentes was in it, too, and his plan to get back to Rugby would not work. Nevertheless, the watchful Fuentes had allowed Jim to pass, though it was likely that he was nearer to Rugby than the place where he had come out on to the road. They might not get the girl away on the machine in the darkness, but who knows what orders Digby Groat had left for her disposal in case a rescue was attempted? He decided to wait near, hoping against hope that a policeman cyclist would pass.
-
-Villa struck a match to start a new cigar and in its light Jim had a momentary glimpse of the two men. Bronson was in regulation air-kit. A leather coat reached to his hips, his legs were encased in leather breeches and top-boots. He was about his height, Jim thought, as an idea took shape in his mind. What an end to that adventure! Jim came as near to being excited as ever he had been in his life.
-
-===Chinese===
-「富恩特斯在哪儿？」布朗森问，「格先生说他要来的。」
-
-「他在拉格比大道上。」比利亚答道，「我给了他一把信号枪，万一他们派警车追来，好叫我们知道。你要是不睡，布朗森，我可睡了；你就在外头待着，睁大眼睛防着点儿危险。」
-
-富恩特斯也在局中，他折回拉格比的打算就此泡汤。不过话说回来，那个警觉的富恩特斯先前竟放他过来了——虽说富恩特斯所在的位置，多半比他冒头出来的那截路更靠近拉格比。天黑里他们未必能用飞机把姑娘运走，可谁知道迪格比·格罗特留没留下什么吩咐，万一有人动手来救，该把她如何发落？他决定就在近处守候，明知希望渺茫，还是盼着能有个骑车的巡警经过。
-
-比利亚划了根火柴点新雪茄，火光一闪，吉姆把那两人瞄了一眼。布朗森穿着一身标准飞行装：皮上衣齐到胯部，两条腿裹在皮马裤和长筒靴里。他跟我个头相仿，吉姆想，一个主意在他脑子里渐渐成形。这场历险竟会这样收场！吉姆平生几乎从没这么兴奋过。
-
----
-
-===Original===
-Presently Villa yawned.
-
-“I’m going to lie down in the passage, and if that dame comes out, she’s going to have a shock,” he said. “Good night. Wake me at half-past four.”
-
-Bronson grunted something and continued his perambulations up and down the road. Ten minutes passed, a quarter of an hour, half an hour, and the only sound was the dripping of the rain from the trees, and the distant clatter and rumble of the trains as they passed through Rugby.
-
-To the north were the white lights of the railway sidings and workshops; to the west, the faint glow in the sky marked the position of a town. Jim pulled his useless pistol from his pocket and stepped on to the roadway, crouching down, so that when he did rise, he seemed to the astonished Bronson to have sprung out of the ground. Something cold and hard was pushed under the spy’s nose.
-
-“If you make a sound, you son of a thief!” said Jim, “I’ll blow your face off! Do you understand that?”
-
-===Chinese===
-过了一会儿，比利亚打了个哈欠。
-
-「我去过道里躺下，那女人要是出来，准得吓她一大跳。」他说，「晚安。四点半叫醒我。」
-
-布朗森咕哝了一句什么，照旧在路上踱来踱去。十分钟过去了，一刻钟，半个钟头，四下里只有雨水从树上滴落的声响，还有火车驶过拉格比时远处的哐当轰隆。
-
-北面是铁路侧线和厂区的白色灯光；西边天际一团微光，标出一座城镇的方位。吉姆从兜里掏出那把不中用的手枪，猫着腰踏上大路——待他直起身来，在惊愕的布朗森眼里，他就像从地底下蹦出来的一般。一件又冷又硬的东西顶到了这个望风者的鼻子底下。
-
-「你要敢出声，你这贼养的！」吉姆说，「我就把你的脸轰烂！听明白了没有？」
-
----
-
-===Original===
-“Yes,” muttered the man, shivering with fright.
-
-Jim’s left hand gripped his collar. The automatic pistol under his nose was all too obvious, and Felix Bronson, a fearful man for whom the air alone had no terror, was cowed and beaten.
-
-“Where is the bus?” asked Jim in a whisper.
-
-“In the field behind the house,” the man answered in the same tone. “What are you going to do? Who are you? How did you get past—”
-
-“Don’t ask so many questions,” said Jim; “lead the way—not that way,” as the man turned to pass the house.
-
-===Chinese===
-「明白。」那人嘟囔着，吓得直哆嗦。
-
-吉姆左手揪住他的衣领。顶在鼻子底下的自动手枪明摆着没跑，费利克斯·布朗森——这个生性多惧、唯独上天吓不倒的家伙——就此威风扫地，彻底降服。
-
-「那辆『巴士』在哪儿？」吉姆悄声问。
-
-「宅子后面的田野里。」那人用同样的低声答道，「你要干什么？你是谁？你是怎么过来的——」
-
-「少问这么多。」吉姆说，「前头带路——不走那边。」那人正要转身从宅子边上绕过去。
-
----
-
-===Original===
-“I shall have to climb the fence if I don’t go that way,” said Bronson sullenly.
-
-“Then climb it,” said Jim, “it will do you good, you lazy devil!”
-
-They walked across the field, and presently Jim saw a graceful outline against the dark sky.
-
-“Now take off your clothes,” he said peremptorily.
-
-===Chinese===
-「不走那边，我就得翻栅栏了。」布朗森没好气地说。
-
-「那就翻。」吉姆说，「活动活动筋骨对你有好处，你这懒鬼！」
-
-两人穿过田野，不多时，吉姆望见黑暗的天幕上现出一个优美的轮廓。
-
-「现在，把你的衣裳脱了。」他不容分说。
-
----
-
-===Original===
-“What do you mean?” demanded the startled Bronson. “I can’t undress here!”
-
-“I’m sorry to shock your modesty, but that is just what you are going to do,” said Jim; “and it will be easier to undress you alive than to undress you dead, as I know from my sorrowful experience in France.”
-
-Reluctantly Bronson stripped his leather coat.
-
-“Don’t drop it on the grass,” said Jim, “I want something dry to wear.”
-
-In the darkness Bronson utilized an opportunity that he had already considered. His hand stole stealthily to the hip-pocket of his leather breeches, but before it closed on its objective Jim had gripped it and spun him round, for Jim possessed other qualities of the cat besides its lives.
-
-===Chinese===
-「你什么意思？」布朗森吃了一惊，「我可不能在这儿脱衣裳！」
-
-「抱歉有伤你的大雅，可你偏就得这么办。」吉姆说，「给活人剥衣裳总比给死人剥容易——这一点，我在法国有过惨痛的经验。」
-
-布朗森老大不情愿地脱下了皮上衣。
-
-「别扔草地上。」吉姆说，「我正缺件干衣裳穿。」
-
-黑暗里，布朗森使出了他早已盘算好的一个机会。他的手悄悄摸向皮马裤的臀袋，还没等碰到目标，吉姆已经一把攥住，猛地把他拧了个转身——猫的能耐，吉姆身上可不止九条命这一样。
-
----
-
-===Original===
-“Let me see that lethal weapon. Good,” said Jim, and flung his own to the grass. “I am afraid mine is slightly damaged, but I’ll swear that yours is in good trim. Now, off with those leggings and boots.”
-
-“I shall catch my death of cold.” Bronson’s teeth were chattering.
-
-“In which case,” said the sardonic Jim, “I shall send a wreath; but I fear you are not born to die of cold in the head, but of a short sharp jerk to your cervical vertebra.”
-
-“What is that?” asked Bronson.
-
-“It is German for neck,” said Jim, “and if you think I am going to stand here giving you lectures on anatomy whilst you deliver the goods, you have made a mistake—strip!”
-
-===Chinese===
-「让我瞧瞧那件要命的玩意儿。很好。」吉姆说着，把自己那把扔到了草地上。「我这把怕是有点儿坏了，你这把我敢打保票好使。来，把绑腿和靴子也脱了。」
-
-「我会活活冻死的。」布朗森牙齿直打颤。
-
-「真到那一步，」吉姆讥诮地说，「我就送你个花圈。不过依我看，你天生就不是伤风感冒死的命，倒该吃那么干脆利落的一下——颈椎猛折。」
-
-「那是什么意思？」布朗森问。
-
-「那是德语里『脖子』的意思。」吉姆说，「你要以为我会站在这儿给你开解剖课、慢悠悠等你交货，那就打错了主意——脱！」
-
 ## XXXV / 三十五
 
 ===Original===
@@ -11740,3 +8812,2931 @@ She lay down, not intending to sleep, but the warmth of the room and her own tir
 「飞行？」她惊愕地重复了一遍。
 
 「飞行。」比利亚说，很得意自己惹起的这阵惊愕，「您要坐飞机出一趟远门。」
+
+## XXXIX / 三十九
+
+===Original===
+Jim Steele had had as narrow an escape from death as he had experienced in the whole course of his adventurous life. It was not a river into which he tumbled, but a deep pool, the bottom of which was a yard thick with viscid mud, in which his feet and legs were held as by hidden hands.
+
+Struggle as he did, he could not release their grip, and he was on the point of suffocation when his groping hands found a branch of a tree which, growing on the edge of the pond, had drooped one branch until its end was under water. With the strength of despair, he gripped, and drew himself up by sheer force of muscle. He had enough strength left to drag himself to the edge of the pond, and there he lay, oblivious to the rain, panting and fighting for his breath.
+
+In the old days of the war, his comrades of the Scout Squadron used to tick off his lives on a special chart which was kept in the mess-room. He had exhausted the nine lives, with which they had credited him, when the war ended, and all further risk seemed to an end.
+
+“There go two more!” he gasped to himself. His words must have been inspired, for as he drew himself painfully to his bruised knees he heard a voice not a dozen yards away, and thanked God again. It was Digby Groat speaking.
+
+“Keep close to my side,” said Digby.
+
+===Chinese===
+吉姆·斯蒂尔这一遭死里逃生，险得不亚于他整个冒险生涯中的任何一次。他跌进去的不是一条河，而是一口深潭，潭底积着厚达一码的黏泥，他的双脚双腿陷在泥里，像被一双双看不见的手死死攥住。
+
+他拼命挣扎，也挣不脱那股钳制；眼看就要窒息，乱摸的手忽然触到一根树枝——塘边长着一棵树，有一根枝条垂得极低，梢头没入了水里。他凭绝望中生出的力气攥住树枝，全凭一股肌肉的蛮力把自己拽了上去。他余力尚存，又挣扎着爬到塘沿，就那么躺着，雨淋在身上浑然不觉，只顾大口喘气，拼命争那一口气。
+
+早在大战年间，侦察机中队的战友们就在军官食堂里挂着一张特制的表格，专门给他记命。到战争结束时，他们给他记上的九条命已用得精光，此后的种种风险似乎也告一了百了。
+
+「又搭进去两条！」他喘着气自言自语。这话想必有如神助，因为他忍痛撑起擦伤的膝盖时，听见十来码外有人说话，于是又一次谢天谢地。说话的正是迪格比·格罗特。
+
+「紧跟在我身边。」迪格比说。
+
+---
+
+===Original===
+“I will,” muttered Jim, and walked cautiously in the direction where he had heard the voice, but there was nobody in sight. The train, which had been stationary on the embankment above—he had forgotten the train—began to move, and in the rumble of its wheels, any sound might well be drowned.
+
+He increased his pace, but still he did not catch sight of the two people he was tracking. Presently he heard footsteps on a roadway, but only of a man.
+
+They had reached better going than the field, thought Jim, and moved over in the same direction. He found the lane, and as he heard the footsteps receding at the far end he ran lightly forward, hoping to overtake them before they reached the car, the red rear-light of which he could see. The wheels were moving as he reached the open road, and he felt for his revolver. If he could burst the rear tyres he could hold them. Jim was a deadly shot. Once, twice, he pressed the trigger, but there was no more than a “click,” as the hammer struck the sodden cartridge, and before he could extract the dud and replace it the car was out of range.
+
+He was aching in every limb. His arms and legs were cramped painfully, but he was not deterred. Putting the useless pistol in his pocket, he stepped off at a jog-trot, following in the wake of the car.
+
+He was a magnificent athlete and he had, too, the intangible gift of class, that imponderable quality which distinguishes the great racehorse from the merely good. It served a double purpose, this exercise. It freed the cramped muscles, it warmed his chilled body and it cleared the mind. He had not been running for ten minutes before he had forgotten that within the space of an hour he had nearly been hurled to death from the roof of a train and had all but choked to death in the muddy depths of a pond.
+
+===Chinese===
+「好。」吉姆低声应着，朝听见话音的方向小心走去，却连个人影也不见。那列方才停在高处路堤上的火车——他早把火车忘到脑后了——开动起来，车轮轰隆作响，什么声音都可能被盖过去。
+
+他加快脚步，却仍追不着那两个人的影子。不多时，他听见大路上有脚步声，却只有一个人的。
+
+他们上到比田野好走的路了，吉姆想着，也朝那边挪了过去。他找到了那条小道，听见脚步声在道口尽头渐渐远去，便放轻脚步跑了起来，指望赶在他们上车前追上——那辆车的红色尾灯已经望得见。待他奔上开阔的大路，车轮已经转动，他伸手去摸左轮枪。只要打爆后轮胎，就能把他们摁住。吉姆是个百发百中的神枪手。他扣了一次扳机，又扣了一次，击锤打在受潮的子弹上，却只「咔哒」一声；等不及他退出哑弹换上新的，汽车已经跑出了射程。
+
+他四肢无处不酸痛，胳膊腿抽得生疼，却没有半分气馁。他把那把不中用的手枪揣进口袋，迈开小步慢跑，顺着汽车的去迹追了下去。
+
+他是顶呱呱的运动健将，还有一种无形的「上品」天赋——那种难以衡量的气质，正是它把伟大的赛马与寻常的良驹区分开来。这番奔跑一举两得：松开了抽紧的肌肉，暖和了冻透的身子，又让头脑清明起来。跑了不到十分钟，他就已经忘了：不过一个钟头之内，他先是在火车顶上险些摔个粉身碎骨，又差点闷死在池塘的烂泥深处。
+
+---
+
+===Original===
+On, on, without either slackening or increasing his pace, the same steady lop-lopping stride that had broken the heart of the Oxford crack when he had brought victory to the light-blue side at Queen’s Park.
+
+It was half an hour before he came in sight of the car, and he felt well rewarded, although he had scarcely glimpsed it before it had moved on again.
+
+Why had it stopped? he wondered, checking his pace to a walk. It may have been tyre trouble. On the other hand, they might have stopped at a house, one of Digby Groat’s numerous depots through the country.
+
+He saw the house at last and went forward with greater caution, as he heard a man’s voice asking the time.
+
+===Chinese===
+跑啊，跑啊，步子不放慢也不加快，还是那种稳健悠长、一起一伏的步子——当年在皇后公园，正是这步子让牛津名将心灰意冷，为浅蓝队（剑桥）赢得了胜利。
+
+过了半个钟头，他才又望见那辆汽车，只觉得这番辛苦总算没有白费，虽然才瞥见一眼，车又开动了。
+
+它方才为什么停下？他纳闷着，放慢步子改成行走。也许是轮胎出了毛病。要不然，他们可能在哪座宅子歇过脚——迪格比·格罗特在全国各地有数不清的落脚点。
+
+他终于望见了那座宅子，正要加倍小心地上前，忽听得一个男人在问几点钟。
+
+---
+
+===Original===
+He did not recognize either Villa or Bronson, for though he had heard Villa speak, he had no very keen recollection of the fact. “What to do?” murmured Jim.
+
+The house was easily approachable, but to rush in with a defective revolver would help neither him nor the girl. If that infernal pond had not been there! He groaned in the spirit. That he was wise in his caution he was soon to discover. Suddenly a man loomed up before him and Jim stopped dead on the road. The man’s back was towards him, and he was smoking as he walked up and down, taking his constitutional, for the rain had suddenly ceased. He passed so close as he turned back that, had he stretched out his hand towards the bushes under which Jim was crouching, he would not have failed to touch him.
+
+In a little while a low voice called:
+
+“Bronson!”
+
+“Bronson!” thought Jim. “I must remember that name!”
+
+===Chinese===
+比利亚也好，布朗森也好，他一个也没认出来；虽说听过比利亚说话，他对那嗓音却没留下多深的印象。「怎么办？」吉姆喃喃自语。
+
+那宅子本不难靠近，可揣着一把打不响的左轮枪硬闯，救不了他，也救不了姑娘。要是没有那口要命的池塘就好了！他心里一阵呻吟。他这份谨慎究竟有多明智，很快便见分晓。忽然，一个人影在他面前晃出，吉姆在路上猛地钉住脚。那人背朝着他，一边踱来踱去一边抽烟，算是例行的散步——雨已经骤然停了。他转身往回走时离得那么近，只要朝吉姆蹲伏的灌木丛伸一只手，就准能碰着他。
+
+不多时，一个低低的声音喊道：
+
+「布朗森！」
+
+「布朗森！」吉姆心想，「这名字可得记牢！」
+
+---
+
+===Original===
+The man turned and walked quickly back to the house, and the two talked in a tone so low that not a syllable reached Jim.
+
+At the risk of discovery he must hear more, and crept up to the house. There was a tiny porch before the door and under this the two men were standing.
+
+“I will sleep in the passage,” said the deep-throated Villa. “You can take the other room if you like.”
+
+“Not me,” said the man called Bronson. “I’d rather stand by the machine all night. I don’t want to sleep anyway.”
+
+“What machine?” wondered Jim. “Was there another motorcar here?”
+
+===Chinese===
+那人转过身，快步走回宅子，两人压着嗓子说话，一个音节也传不进吉姆耳中。
+
+纵有暴露的风险，他也非再听下去不可，于是朝宅子跟前匍匐过去。门前有个小小的门廊，那两个人就站在廊下。
+
+「我睡过道。」嗓音低沉的比利亚说，「你要愿意，另一间屋让给你。」
+
+「我才不睡。」那个被称做布朗森的人说，「我宁可整夜守着机器。反正我也睡不着。」
+
+「什么机器？」吉姆暗自纳闷，「这儿还有另一辆汽车？」
+
+---
+
+===Original===
+“Will the boss get there tonight?” asked Villa.
+
+“I can’t tell you, Mr. Villa,” replied Bronson. “He might not, of course, but if there are no obstacles he’ll be at the Hall before daybreak. It is not a very good road.”
+
+At the Hall! In a flash it dawned upon Jim. Kennett Hall! The pile of buildings which Mrs. Weatherwale had pointed out to him as the onetime ancestral home of the Dantons. What a fool he had been not to remember that place when they were discussing the possible shelters that Digby Groat might use!
+
+Both Villa and Bronson were smoking now and the fragrance of the former man’s cigar came to the envious Jim.
+
+“She won’t give any trouble, will she, Mr. Villa?” asked Bronson.
+
+===Chinese===
+「老板今夜到得了吗？」比利亚问。
+
+「这我说不准，比利亚先生。」布朗森答道，「当然，也可能到不了；可只要路上没岔子，天亮前他准能到庄园。那条路不大好走。」
+
+庄园！吉姆霎时恍然大悟。肯尼特庄园！就是韦瑟韦尔太太指给他看的那一大片宅子——丹顿家昔日的祖宅。众人揣摩迪格比·格罗特可能借用的藏身之所时，他竟没想到那个地方，真是糊涂透顶！
+
+这会儿比利亚和布朗森都抽上了烟，雪茄的香气飘到吉姆鼻端，馋得他直眼热。
+
+「她不会闹事吧，比利亚先生？」布朗森问。
+
+---
+
+===Original===
+“Trouble?” Villa laughed. “Not she. She’ll be frightened to death. I don’t suppose she’s ever been in an aeroplane before.”
+
+So that was the machine. Jim’s eyes danced. An aeroplane … where? He strained his eyes to beyond the house, but it was too dark to distinguish anything.
+
+“Nothing funny will happen to that machine of yours in the rain?”
+
+“Oh no,” said Bronson. “I have put the sheet over the engines. I have frequently kept her out all night.”
+
+Then you’re a bad man, thought Jim, to whom an aeroplane was a living, palpitating thing. So Eunice was there and they were going to take her by aeroplane somewhere. What should he do? There was time for him to go back to Rugby and inform the police, but—
+
+===Chinese===
+「闹事？」比利亚笑了，「她才不会呢。她会吓得半死。我看她压根儿没坐过飞机。」
+
+原来那「机器」是架飞机。吉姆眼睛一亮。飞机……在哪儿？他极力朝宅子后面张望，可夜色太浓，什么也分辨不出。
+
+「你那架机器淋了雨，不会出什么岔子吧？」
+
+「不会。」布朗森说，「发动机上罩了帆布。我常让它在外头过夜。」
+
+那你可是个作孽的家伙，吉姆想——在他眼里，飞机是活生生、有脉搏的生命。这么说，尤妮斯就在这里，他们要用飞机把她运到什么地方去。他该怎么办？时间还够赶回拉格比报警，可是——
+
+---
+
+===Original===
+“Where is Fuentes?” asked Bronson. “Mr. G. said he would be here.”
+
+“He’s along the Rugby Road,” replied Villa. “I gave him a signal pistol to let us know in case they send a police-car after us. If you aren’t going to bed, Bronson, I will, and you can wait out here and keep your eye open for any danger.”
+
+Fuentes was in it, too, and his plan to get back to Rugby would not work. Nevertheless, the watchful Fuentes had allowed Jim to pass, though it was likely that he was nearer to Rugby than the place where he had come out on to the road. They might not get the girl away on the machine in the darkness, but who knows what orders Digby Groat had left for her disposal in case a rescue was attempted? He decided to wait near, hoping against hope that a policeman cyclist would pass.
+
+Villa struck a match to start a new cigar and in its light Jim had a momentary glimpse of the two men. Bronson was in regulation air-kit. A leather coat reached to his hips, his legs were encased in leather breeches and top-boots. He was about his height, Jim thought, as an idea took shape in his mind. What an end to that adventure! Jim came as near to being excited as ever he had been in his life.
+
+===Chinese===
+「富恩特斯在哪儿？」布朗森问，「格先生说他要来的。」
+
+「他在拉格比大道上。」比利亚答道，「我给了他一把信号枪，万一他们派警车追来，好叫我们知道。你要是不睡，布朗森，我可睡了；你就在外头待着，睁大眼睛防着点儿危险。」
+
+富恩特斯也在局中，他折回拉格比的打算就此泡汤。不过话说回来，那个警觉的富恩特斯先前竟放他过来了——虽说富恩特斯所在的位置，多半比他冒头出来的那截路更靠近拉格比。天黑里他们未必能用飞机把姑娘运走，可谁知道迪格比·格罗特留没留下什么吩咐，万一有人动手来救，该把她如何发落？他决定就在近处守候，明知希望渺茫，还是盼着能有个骑车的巡警经过。
+
+比利亚划了根火柴点新雪茄，火光一闪，吉姆把那两人瞄了一眼。布朗森穿着一身标准飞行装：皮上衣齐到胯部，两条腿裹在皮马裤和长筒靴里。他跟我个头相仿，吉姆想，一个主意在他脑子里渐渐成形。这场历险竟会这样收场！吉姆平生几乎从没这么兴奋过。
+
+---
+
+===Original===
+Presently Villa yawned.
+
+“I’m going to lie down in the passage, and if that dame comes out, she’s going to have a shock,” he said. “Good night. Wake me at half-past four.”
+
+Bronson grunted something and continued his perambulations up and down the road. Ten minutes passed, a quarter of an hour, half an hour, and the only sound was the dripping of the rain from the trees, and the distant clatter and rumble of the trains as they passed through Rugby.
+
+To the north were the white lights of the railway sidings and workshops; to the west, the faint glow in the sky marked the position of a town. Jim pulled his useless pistol from his pocket and stepped on to the roadway, crouching down, so that when he did rise, he seemed to the astonished Bronson to have sprung out of the ground. Something cold and hard was pushed under the spy’s nose.
+
+“If you make a sound, you son of a thief!” said Jim, “I’ll blow your face off! Do you understand that?”
+
+===Chinese===
+过了一会儿，比利亚打了个哈欠。
+
+「我去过道里躺下，那女人要是出来，准得吓她一大跳。」他说，「晚安。四点半叫醒我。」
+
+布朗森咕哝了一句什么，照旧在路上踱来踱去。十分钟过去了，一刻钟，半个钟头，四下里只有雨水从树上滴落的声响，还有火车驶过拉格比时远处的哐当轰隆。
+
+北面是铁路侧线和厂区的白色灯光；西边天际一团微光，标出一座城镇的方位。吉姆从兜里掏出那把不中用的手枪，猫着腰踏上大路——待他直起身来，在惊愕的布朗森眼里，他就像从地底下蹦出来的一般。一件又冷又硬的东西顶到了这个望风者的鼻子底下。
+
+「你要敢出声，你这贼养的！」吉姆说，「我就把你的脸轰烂！听明白了没有？」
+
+---
+
+===Original===
+“Yes,” muttered the man, shivering with fright.
+
+Jim’s left hand gripped his collar. The automatic pistol under his nose was all too obvious, and Felix Bronson, a fearful man for whom the air alone had no terror, was cowed and beaten.
+
+“Where is the bus?” asked Jim in a whisper.
+
+“In the field behind the house,” the man answered in the same tone. “What are you going to do? Who are you? How did you get past—”
+
+“Don’t ask so many questions,” said Jim; “lead the way—not that way,” as the man turned to pass the house.
+
+===Chinese===
+「明白。」那人嘟囔着，吓得直哆嗦。
+
+吉姆左手揪住他的衣领。顶在鼻子底下的自动手枪明摆着没跑，费利克斯·布朗森——这个生性多惧、唯独上天吓不倒的家伙——就此威风扫地，彻底降服。
+
+「那辆『巴士』在哪儿？」吉姆悄声问。
+
+「宅子后面的田野里。」那人用同样的低声答道，「你要干什么？你是谁？你是怎么过来的——」
+
+「少问这么多。」吉姆说，「前头带路——不走那边。」那人正要转身从宅子边上绕过去。
+
+---
+
+===Original===
+“I shall have to climb the fence if I don’t go that way,” said Bronson sullenly.
+
+“Then climb it,” said Jim, “it will do you good, you lazy devil!”
+
+They walked across the field, and presently Jim saw a graceful outline against the dark sky.
+
+“Now take off your clothes,” he said peremptorily.
+
+===Chinese===
+「不走那边，我就得翻栅栏了。」布朗森没好气地说。
+
+「那就翻。」吉姆说，「活动活动筋骨对你有好处，你这懒鬼！」
+
+两人穿过田野，不多时，吉姆望见黑暗的天幕上现出一个优美的轮廓。
+
+「现在，把你的衣裳脱了。」他不容分说。
+
+---
+
+===Original===
+“What do you mean?” demanded the startled Bronson. “I can’t undress here!”
+
+“I’m sorry to shock your modesty, but that is just what you are going to do,” said Jim; “and it will be easier to undress you alive than to undress you dead, as I know from my sorrowful experience in France.”
+
+Reluctantly Bronson stripped his leather coat.
+
+“Don’t drop it on the grass,” said Jim, “I want something dry to wear.”
+
+In the darkness Bronson utilized an opportunity that he had already considered. His hand stole stealthily to the hip-pocket of his leather breeches, but before it closed on its objective Jim had gripped it and spun him round, for Jim possessed other qualities of the cat besides its lives.
+
+===Chinese===
+「你什么意思？」布朗森吃了一惊，「我可不能在这儿脱衣裳！」
+
+「抱歉有伤你的大雅，可你偏就得这么办。」吉姆说，「给活人剥衣裳总比给死人剥容易——这一点，我在法国有过惨痛的经验。」
+
+布朗森老大不情愿地脱下了皮上衣。
+
+「别扔草地上。」吉姆说，「我正缺件干衣裳穿。」
+
+黑暗里，布朗森使出了他早已盘算好的一个机会。他的手悄悄摸向皮马裤的臀袋，还没等碰到目标，吉姆已经一把攥住，猛地把他拧了个转身——猫的能耐，吉姆身上可不止九条命这一样。
+
+---
+
+===Original===
+“Let me see that lethal weapon. Good,” said Jim, and flung his own to the grass. “I am afraid mine is slightly damaged, but I’ll swear that yours is in good trim. Now, off with those leggings and boots.”
+
+“I shall catch my death of cold.” Bronson’s teeth were chattering.
+
+“In which case,” said the sardonic Jim, “I shall send a wreath; but I fear you are not born to die of cold in the head, but of a short sharp jerk to your cervical vertebra.”
+
+“What is that?” asked Bronson.
+
+“It is German for neck,” said Jim, “and if you think I am going to stand here giving you lectures on anatomy whilst you deliver the goods, you have made a mistake—strip!”
+
+===Chinese===
+「让我瞧瞧那件要命的玩意儿。很好。」吉姆说着，把自己那把扔到了草地上。「我这把怕是有点儿坏了，你这把我敢打保票好使。来，把绑腿和靴子也脱了。」
+
+「我会活活冻死的。」布朗森牙齿直打颤。
+
+「真到那一步，」吉姆讥诮地说，「我就送你个花圈。不过依我看，你天生就不是伤风感冒死的命，倒该吃那么干脆利落的一下——颈椎猛折。」
+
+「那是什么意思？」布朗森问。
+
+「那是德语里『脖子』的意思。」吉姆说，「你要以为我会站在这儿给你开解剖课、慢悠悠等你交货，那就打错了主意——脱！」
+
+## XL / 四十
+
+===Original===
+Under menace of Jim Steele’s pistol, Mr. Bronson stripped and shivered. The morning was raw, and the clothes that Jim in his mercy handed to the man to change were not very dry. Bronson said as much, but evoked no sympathy from Jim. He stood shivering and shaking in the wet clothes, whilst his captor strapped his wrists behind.
+
+“Just like they do when they hang you,” said Jim to cheer him up. “Now, my lad, I think this handkerchief round your mouth and a nearly dry spot under a hedge is all that is required to make the end of a perfect night.”
+
+“You’re damned funny,” growled Bronson in a fury, “but one of these days—”
+
+“Don’t make me sing,” said Jim, “or you’ll be sorry.”
+
+He found him a spot under a hedge, which was fairly dry and sheltered from observation, and there he entertained his guest until the grey in the sky warned him that it was time to wake Villa.
+
+===Chinese===
+在吉姆·斯蒂尔的枪口威逼之下，布朗森先生脱了衣裳，冻得直打哆嗦。清晨寒气砭骨，吉姆开恩递给他替换的那身衣裳也没怎么干。布朗森照实抱怨了，却没从吉姆那里讨得半分同情。他穿着一身湿衣裳站在那里瑟瑟发抖，擒他的人则把他双腕反剪着捆了起来。
+
+「就跟绞死你时的那套排场一个样，」吉姆说着给他打气。「好了，小伙子，依我看，再往你嘴上缠一块手帕，把你安置到树篱下头一块差不多干的地方，这圆满的一夜就功德告成了。」
+
+「你他妈真会逗趣，」布朗森狂怒地咆哮，「可总有那么一天——」
+
+「别惹得我唱起来，」吉姆说，「不然有你后悔的。」
+
+他给他在树篱底下找了个地方，还算干燥，又避人耳目，便在那里「款待」起这位客人来，直到天色泛出灰白，提醒他该去叫醒比利亚了。
+
+===Original===
+Mr. Villa woke with a curse.
+
+“Come in and have some cocoa.”
+
+“Bring it out here,” said Jim. He heard the man fumbling with the lock of the door and raised his pistol.
+
+Something inside Jim Steele whispered:
+
+“Put that pistol away,” and he obeyed the impulse, as with profit he had obeyed a hundred others.
+
+Men who fight in the air and who win their battles in the great spaces of the heavens are favoured with instincts which are denied to the other mortals who walk the earth.
+
+===Chinese===
+比利亚先生一觉醒来，先骂了一句。
+
+「进来喝点可可吧。」
+
+「端到外头来。」吉姆说。他听得那人在摸索门锁，便举起了手枪。
+
+吉姆·斯蒂尔心里有什么在低语：
+
+「把手枪收起来。」他听从了这股冲动，正如从前听从过上百次类似的冲动、且次次得益一样。
+
+在空中搏杀、在浩瀚天宇间赢得胜利的人，得天独厚地怀有一种直觉——那是地上行走的凡人们无缘得到的。
+
+===Original===
+He had time to slip the pistol in his pocket and pull the goggles down over his eyes before the door opened and Villa sleepily surveyed him in the half-light.
+
+“Hullo, you’re ready to fly, are you?” he said with a guffaw. “Well, I shan’t keep you long.”
+
+Jim strolled away from the house, pacing the road as Bronson had done the night before.
+
+What had made him put the pistol away? he wondered. He took it out furtively and slipped the cover. It was unloaded!
+
+He heard the man calling.
+
+===Chinese===
+他还来得及把手枪塞进口袋、把风镜拉下来罩住双眼，门这才打开，比利亚在熹微的晨光里睡眼惺忪地打量着他。
+
+「哟，这就准备上天啦，是吗？」他哈哈一笑说。「放心，我不耽搁你多久。」
+
+吉姆从屋前踱开去，在路上来回踱步，正像头天夜里布朗森做的那样。
+
+是什么让他把手枪收了起来？他暗自纳闷。他偷偷把枪掏出来，拨开套盖一瞧——枪里竟没装子弹！
+
+他听见那人在喊他。
+
+===Original===
+“Put it down,” he said, when he saw the cup in his hand.
+
+He drank the cocoa at a gulp, and making his way across the field to the aeroplane he pulled off the waterproof cover, tested the engine and pulled over the prop.
+
+Eunice had swallowed the hot cocoa and was waiting when Villa came in. What the day would bring forth she could only guess. Evidently there was some reason why Digby Groat should not wait for her, and amongst the many theories she had formed was one that he had gone on in order to lead his pursuers from her track. She felt better now than she had done since she left the house in Grosvenor Square, for the effect of the drug had completely gone, save for a tiredness which made walking a wearisome business. Her mind was clear, and the demoralizing fearfulness which the presence of Digby evoked had altogether dissipated.
+
+“Now, young miss, are you ready?” asked Villa. He was, at any rate. He wore a heavy coat and upon his head was a skin cap. This, with his hairy face and his broad stumpy figure, gave him the appearance of a Russian in winter attire. Why did he wrap himself up so on a warm morning? she wondered. He carried another heavy coat in his hand and held it up for her to put on.
+
+“Hurry up, I can’t wait for you all day. Get that coat on.”
+
+She obeyed.
+
+===Chinese===
+他见那人手里端着杯子，便说：「搁在那儿吧。」
+
+他一口气喝干可可，随后穿过田野走向飞机，掀掉防水罩，试了试引擎，又拨转了螺旋桨。
+
+比利亚进屋时，尤妮斯已把热可可咽下，正在等候。这一天会生出什么事来，她只能暗自猜测。迪格比·格罗特分明有什么缘故不能等她同行；在她想出的种种揣测之中，有一条便是：他先走一步，为的是把追兵从她的踪迹上引开。自打离开格罗夫纳广场的宅子，她此刻感觉比任何时候都好——药力已散得干干净净，只剩下一种疲乏，使得走路都成了苦差。她头脑清明；迪格比在场时那种令人丧胆的恐惧感，也已消散得无影无踪。
+
+「喂，小小姐，准备好了吗？」比利亚问。他自己反正一切齐备。他穿着一件厚大衣，头上扣着一顶皮帽，配上那张毛茸茸的脸和宽阔敦实的身量，活脱脱一个一身冬装的俄国人。这么暖和的早晨，他干吗裹得这样严实？她暗自奇怪。他手里还拎着另一件厚大衣，举起来让她穿上。
+
+「快着点，我可不能整天等你。把大衣穿上。」
+
+她依言穿了。
+
+===Original===
+“I am ready,” she said coldly.
+
+“Now, my dear, step lively!”
+
+Jim, who had taken his place in the pilot’s seat, heard Villa’s deep voice and looking round saw the woman he loved.
+
+She looked divinely beautiful by the side of that squat, bearded man who was holding her forearm and urging her forward.
+
+“Now, up with you.”
+
+He pushed her roughly into one of the two seats behind the pilot, and Jim dared not trust himself to look back.
+
+===Chinese===
+「我准备好了。」她冷冷地说。
+
+「这就对了，亲爱的，脚下麻利点儿！」
+
+吉姆已在驾驶员座上坐定，听得比利亚低沉的嗓音，回头一看——正是他心爱的姑娘。
+
+在那抓住她前臂、催她上前的矮壮络腮胡男人身旁，她显得美得不似凡尘。
+
+「好啦，上去吧。」
+
+他把她朝驾驶员身后两个座位中的一个里粗鲁地一推；吉姆唯恐自己回头便沉不住气，竟不敢回顾。
+
+===Original===
+“I’ll swing the prop, for you, Bronson,” said Villa, making his way to the propeller, and Jim, whose face was almost covered by the huge fur-lined goggles, nodded. The engine started with a splutter and a roar and Jim slowed it.
+
+“Strap the lady,” he shouted above the sound of the engine, and Villa nodded and climbed into the fuselage with extraordinary agility for a man of his build.
+
+Jim waited until the broad strap was buckled about the girl’s waist, and then he let out the engine to its top speed. It was ideal ground for taking off, and the plane ran smoothly across the grass, faster and faster with every second. And then, with a touch of the lever, Jim set the elevator down and the girl suddenly realized that the bumping had stopped and all conscious motion had ceased. The Scout had taken the air.
+
+===Chinese===
+「布朗森，螺旋桨我替你转。」比利亚说着便朝螺旋桨走去。吉姆的脸几乎整个罩在那副硕大的毛边风镜后面，点了点头。引擎噼啪一响，随即轰然发动，吉姆把它收慢了下来。
+
+「给小姐把带子系上。」他顶着引擎的轰鸣喊道。比利亚点点头，爬进了机身——以他那样一副身量，动作敏捷得出奇。
+
+吉姆直等到那条宽皮带在姑娘腰间扣牢，这才把引擎放到全速。这地面起飞再理想不过，飞机平稳地掠过草地，一秒快似一秒。接着吉姆把杆轻轻一推，压下升降舵，姑娘突然发觉颠簸停了，一切能察觉的运动都终止了。侦察机已经腾空而起。
+
+---
+
+===Original===
+Eunice had never flown in an aeroplane before, and for a moment she forgot her perilous position in the fascination of her new and wonderful experience. The machine did not seem to leave the earth. Rather it appeared as though the earth suddenly receded from the aeroplane and was sinking slowly away from them. She had a wonderful feeling of exhilaration as the powerful Scout shot through the air at a hundred miles an hour, rising higher and higher as it circled above the field it had left, a manoeuvre which set Villa wondering, for Bronson should have known the way back to Kennett Hall without bothering to find his landmark.
+
+But Bronson, so far from being at the wheel, at that moment was lying bound hand and feet beneath a bush in the field below, and had Villa looked carefully through his field glasses he would not have failed to see the figure of the man wearing Jim’s muddy clothes. Villa could not suspect that the pilot was Jim Steele, the airman whose exploits in the abstract he had admired, but whose life he would not at this moment have hesitated to take.
+
+“It is lovely!” gasped Eunice, but her voice was drowned in the deafening thunder of the engines.
+
+They were soaring in great circles, and above were floating the scarves of mist that trailed their ravelled edges to the sun, which tinted them so that it seemed to her the sky’s clear blue was laced with golden tissue. And beneath she saw a world of wonder: here was spread a marvellous mosaic, green and brown and grey, each little pattern rigidly defined by darked lines, fence and hedge and wall. She saw the bloodred roof of house and the spread of silver lakes irregular in shape, and to her eye like gouts of mercury that some enormous hand had shaken haphazard on the earth.
+
+“Glorious!” her lips said, but the man who sat beside her had no eye for the beauty of the scene.
+
+===Chinese===
+尤妮斯从没坐过飞机，一时之间，这份新奇美妙的体验竟让她忘了自身的险境。机器仿佛不是离开地面，倒像是大地突然从飞机脚下退去，慢慢向他们身下沉落。强劲的侦察机以每小时一百英里的速度掠过空中，在刚刚离开的田野上空盘旋着越升越高，她心里涌起一阵妙不可言的振奋。这番盘旋却叫比利亚起了疑：布朗森本该认得回肯尼特庄园的路，何须费事去找地标。
+
+可布朗森哪里在操纵杆前，此刻他正被捆了手脚，躺在下面田野里一丛灌木底下。倘若比利亚肯用望远镜仔细看看，绝不会看不见那个穿着吉姆泥污衣裳的人影。比利亚万万疑不到，驾驶员竟是吉姆·斯蒂尔——此人的空战伟绩他虽素来隔空钦佩，可此刻若要取其性命，他也绝不会迟疑半分。
+
+「太美了！」尤妮斯赞叹出声，可她的声音淹没在震耳欲聋的引擎轰鸣里。
+
+他们盘旋着扶摇直上，头顶漂浮着一条条雾的纱巾，散乱的边缘曳向太阳，被阳光染上颜色；在她看来，晴空的湛蓝仿佛织进了金色的罗纱。脚下则是一个奇境：一幅奇妙的镶嵌画铺展开来，绿、棕、灰相间，每一小块图案都被深色的线条——栅栏、树篱、垣墙——勾得轮廓分明。她看见血红的屋顶，看见形状各异的银色湖泊漫布开来，在她眼里，就像一只巨手把水银珠子随手抖落在大地上。
+
+「壮丽极了！」她唇间轻轻吐出，可坐在她身旁的那个男人，对眼前美景全无心思。
+
+===Original===
+Communication between the pilot and his passengers was only possible through the little telephone, the receiver of which Jim had mechanically strapped to his ear, and after awhile he heard Villa’s voice asking:
+
+“What are you waiting for? You know the way?”
+
+Jim nodded.
+
+He knew the way back to London just as soon as he saw the railway.
+
+The girl looked down in wonder on the huge chequer-board intercepted by tiny white and blue ribbons.
+
+They must be roads, and canals, she decided, and those little green and brown patches were the fields and the pastures of Warwickshire. How glorious it was on this early summer morning to be soaring through the cloud-wisps that necked the sky, wrack from the storm that had passed overnight. And how amazingly soothing was the loneliness of wings! She felt aloof from the world and all its meanness. Digby Groat was no more than that black speck she could see, seemingly stationary, on the white tape of a road. She knew that speck was a man and he was walking. And within that circle alone was love and hate, desire and sacrifice.
+
+===Chinese===
+驾驶员与乘客之间只能靠那部小通话器传话，吉姆机械地把听筒缚在了耳边；过了一会儿，他听见比利亚的声音在问：
+
+「你还等什么？路认得吗？」
+
+吉姆点点头。
+
+他一望见铁路，立刻就认得了回伦敦的路。
+
+姑娘惊异地俯瞰下面那巨大的棋盘格，一条条细小的白色和蓝色缎带穿插其间。
+
+那些想必是公路和运河，她断定；而那一小块一小块的绿和棕，便是沃里克郡的田野与牧场。初夏的清晨，翱翔在如项链般萦绕天际的云絮之间——那是昨夜风雨留下的残云——何其壮美！而这双翼之间的孤寂，又是何等奇异地抚慰人心！她觉得自己远离了尘世，远离了尘世的一切卑琐。迪格比·格罗特不过是她望见的那一点黑斑，在白色缎带般的公路上，仿佛静止不动。她知道那黑点是一个人，正步行赶路。而在这圈子之内的，唯有爱与恨、欲望与牺牲。
+
+===Original===
+Then her attention was directed to Villa. He was red in the face and shouting something into the telephone receiver, something she could not hear, for the noise of the engines was deafening.
+
+She saw the pilot nod and turn to the right and the movement seemed to satisfy Villa, for he sank back in his seat.
+
+Little by little, the nose of the aeroplane came back to the south, and for a long time Villa did not realize the fact. It was the sight of the town which he recognized that brought the receiver of the telephone to his lips.
+
+“Keep to the right, damn you, Bronson. Have you lost your sense of direction?”
+
+Jim nodded, and again the machine banked over, only to return gradually to the southerly course; but now Villa, who had directed the manoeuvre, was alert.
+
+===Chinese===
+随后她的注意力转向比利亚。他涨红了脸，正对着通话器的听筒嚷些什么，她听不见——引擎声震耳欲聋。
+
+她看见驾驶员点了点头，向右转去，这动作似乎让比利亚满意了，他靠回座位里。
+
+机头一点一点转回朝南，很长时间里比利亚都没察觉。直到认出下方那座城镇，他才把听筒凑到唇边。
+
+「往右飞，该死的，布朗森。你的方向感丢了不成？」
+
+吉姆点点头，飞机再度侧倾，却又渐渐转回朝南的航线；可刚刚指挥过这番机动的比利亚，此刻已经警觉起来。
+
+===Original===
+“What is wrong with you, Bronson?” and Jim heard the menace in his voice.
+
+“Nothing, only I am avoiding a bad air current,” he answered, and exaggerated as the voice was by the telephone. Villa did not dream that it was anybody but Bronson to whom he was speaking.
+
+Jim kept a steady course westward, and all the time he was wondering where his destination was supposed to have been. He was a raving lunatic, he thought, not to have questioned Bronson before he left him, but it had never occurred to him that his ignorance on the subject would present any difficulties.
+
+He was making for London, and to London he intended going. That had been his plan from the first, and now, without disguise, he banked left, accelerated his engines and the Scout literally leapt forward.
+
+“Are you mad?” It was Villa’s voice in his ear, and he made no reply, and then the voice sank to a hiss: “Obey my instructions or we crash together!”
+
+===Chinese===
+「你搞什么名堂，布朗森？」吉姆听出了他话里的威胁。
+
+「没什么，只是避开一股坏气流。」他答道。声音虽被通话器放大失真，比利亚却做梦也想不到，同他说话的并非布朗森。
+
+吉姆稳稳朝西飞去，心里一直在嘀咕：此行的目的地究竟该是哪里。真是个十足的疯子，他想，临丢下布朗森之前竟没想到盘问个明白；只是他先前压根不曾想到，这份不知情竟会带来什么难处。
+
+他要飞向伦敦，而且打定主意飞到伦敦。这从一开始就是他的计划；此刻他索性不再掩饰，向左侧倾，引擎加速，侦察机简直是向前一跃。
+
+「你疯了？」是比利亚在他耳边喝问。他没有作声。随后那声音压成了嘶嘶的低语：「服从我的指令，不然咱们一起坠机！」
+
+===Original===
+The barrel of an automatic was resting on his shoulder. He looked round, and at that moment Eunice recognized him and gave a cry.
+
+Villa shot a swift glance at her, and then leapt forward and jerked at Jim’s shoulders, bringing his head round.
+
+“Steele!” he roared, and this time the pistol was under Jim’s ear. “You obey my instructions, do you hear?”
+
+Jim nodded.
+
+“Go right, pick up Oxford and keep it to your left until I tell you to land.”
+
+===Chinese===
+一支自动手枪的枪管正抵在他肩头。他回头望去，恰在此时，尤妮斯认出了他，失声叫了出来。
+
+比利亚朝她疾扫了一眼，随即纵身向前，一把拽住吉姆的双肩，将他的头硬扳过来。
+
+「斯蒂尔！」他吼道，这一回手枪顶在了吉姆耳下。「服从我的指令，听见没有？」
+
+吉姆点了点头。
+
+「向右飞，找到牛津，让它保持在你的左侧，直到我吩咐你降落。」
+
+===Original===
+There was nothing for it now but to obey. But Jim did not fear. Had the man allowed him to reach London it might have been well for all parties. As Villa was taking an aggressive line, and had apparently recognized him, there could be only one end to this adventure, pistol or no pistol. He half twisted in his narrow seat, and looked back at Eunice with an encouraging smile, and the look he saw in her eyes amply repaid him for all the discomfort he had suffered.
+
+But it was not to look at her eyes that he had turned. His glance lingered for awhile on her waist, and then on the waist of Villa, and he saw all that he wanted to know. He must wait until the man put his pistol away; at present Villa held the ugly-looking automatic in his hand. They passed over Oxford, a blur of grey and green, for a mist lay upon the city, making it difficult to pick out the buildings.
+
+Soon Jim’s attention was directed elsewhere. One of his engines had begun to miss and he suspected water was in the cylinder. Still, he might keep the machine going for awhile. A direction was roared in his ear, and he bore a little more west. It seemed that the engine difficulty had been overcome, for she was running sweetly. Again he glanced back. The pistol was tucked in the breast of Villa’s leather jacket, and probably would remain there till the end of the journey. To wait any longer would be madness.
+
+Eunice, watching the scene below in a whirl of wonder, suddenly felt the nose of the aeroplane dive down, as though it were aiming directly for earth. She experienced no sense of fear, only a startled wonder, for as suddenly the nose of the aeroplane came up again with a rush and the sky seemed to turn topsy-turvy. There was a tremendous strain at the leather belt about her waist, and looking “down” she found she was staring at the sky! Then she was dimly conscious of some commotion on her right and shut her eyes in instinctive apprehension. When she opened them again Villa was gone! Jim had looped the loop, and, unprepared for this form of attack, Villa, who was not secured to the machine, had lost his balance and fallen. Down, down, the tiny fly shape twirled and rolled with outstretched arms and legs, tragically comic in its grotesqueness. …
+
+===Chinese===
+如今除了服从，别无他法。但吉姆并不害怕。倘若这人肯由他飞到伦敦，对各造的结局兴许都好些。如今比利亚摆出咄咄逼人的架势，又分明认出了他，这场历险便只能有一个结局，有没有手枪都一样。他在狭窄的座位里侧过半个身子，回头朝尤妮斯投去一个鼓励的微笑；他从她眼中看到的神情，足使他受过的所有苦楚都得到了加倍的报偿。
+
+但他回头，却不是为了看她的眼睛。他的目光先在她的腰间流连片刻，又落到比利亚的腰间，于是想知道的全都知道了。他必须等那人把枪收起来再说；此刻比利亚手里还握着那支样子凶险的自动手枪。他们飞过牛津上空——一团灰绿的模糊影子，雾气罩着那座城，建筑物难以辨认。
+
+不多时，吉姆的注意力便被引向别处。一台引擎开始断火，他疑心汽缸里进了水。不过飞机还能撑上一阵。一道指令在他耳边吼来，他便再偏西了一些。引擎的毛病似乎已经过去，机器运转得又平顺了。他再次回头瞥了一眼：手枪插在了比利亚皮夹克的怀里，多半要一直插到旅程终了。再等下去就是发疯。
+
+尤妮斯正目眩神迷地看着下面的景致，突然感到机头直扎下去，仿佛要对准大地俯冲。她并不害怕，只有一阵惊愕，因为机头又猛地一下抬起，天空仿佛翻了个底朝天。腰间的皮带陡然一紧，朝「下」一看，她发现自己瞪着的是天空！接着她隐约觉察右边一阵骚动，本能地心惊，闭上了眼睛。再睁开眼时，比利亚不见了！吉姆翻了个筋斗；比利亚对这种形式的袭击毫无防备，人又没有系在机上，顿时失去平衡跌了出去。落啊，落啊，那小小的飞虫般的身影手脚摊开，翻滚着打转，怪诞得既可悲又可笑。……
+
+===Original===
+Jim turned his head away and this time swung completely round to the girl, and she saw his lips move and his eyes glance at the telephone which the man had left.
+
+She picked up the mouthpiece with trembling hands. Something dreadful had happened. She dare not look down: she would have fainted if she had made the attempt.
+
+“What has happened?” she asked in a quavering voice.
+
+“Villa has parachuted to the ground,” lied Jim soothingly. “Don’t worry about him. He’s not in any danger—in this world,” he added under his breath.
+
+“But, Jim, how did you come here?”
+
+“I’ll have to explain that later,” he shouted back, “my engine is misbehaving.”
+
+===Chinese===
+吉姆别过头去，这一回整个人完全转向姑娘。她看见他嘴唇翕动，眼睛朝那人丢下的通话器瞟了一下。
+
+她双手发颤，拿起话筒。出了可怕的事。她不敢往下看：真要看的话，她准会晕过去。
+
+「出什么事了？」她声音发颤地问。
+
+「比利亚跳伞落地了。」吉姆宽慰地撒了个谎。「别为他担心。他不会有任何危险——在这个世界上。」他又低声补了一句。
+
+「可是吉姆，你怎么会在这儿？」
+
+「这个回头再解释，」他回头喊道，「我的引擎在闹脾气。」
+
+===Original===
+This time the trouble was much more serious, and he knew that the journey to London he had contemplated would be too dangerous to attempt. He was not at sufficient height to command any ground he might choose, and he began to search the countryside for a likely landing. Ahead of him, fifteen miles away, was a broad expanse of green, and a pinpoint flicker of white caught his eye. It must be an aerodrome, he thought, and the white was the ground signal showing the direction of the winds. He must reach that haven, though, had he been alone, he would not have hesitated to land on one of the small fields beneath him.
+
+Here the country is cut up into smaller pastures than in any other part of England, and to land on one of those fields with its high hedges, stiff and stout stone walls, would mean the risk of a crash, and that was a risk he did not care to take.
+
+As he grew nearer to the green expanse he saw that he had not been mistaken. The sheet was obviously planted for the purpose of signalling, and a rough attempt had been made to form an arrow. He shut off his engines and began to glide down, and the wheels touched the earth so lightly that Eunice did not realize that the flight was ended.
+
+“Oh, it was wonderful, Jim,” she cried as soon as she could make herself heard, “but what happened to that poor man? Did you—”
+
+===Chinese===
+这回的故障严重得多，他知道，原本打算的伦敦之行已危险得无法一试。他飞得不够高，随便挑哪块场地都无从掌控，便开始在地面上搜寻合适的降落处。前方十五英里外有一大片绿色，一点针尖大的白色闪光映入眼帘。那想必是个机场，他想，那白色是标示风向的地面信号。他必须抵达那处安身之所；不过，倘若机上只有他一人，下面那些小块田地随便挑一块，他都会毫不犹豫地降下去。
+
+这一带的乡野，被圈成的小牧场比英格兰别处都更零碎；要降进那种围着高树篱和坚厚石墙的田里，就等于冒摔机的风险——这个险他不愿冒。
+
+待到飞近那片绿色，他明白自己没有看错。那块布显然是专为信号而设，还草草地摆出了箭头的模样。他关掉引擎，开始下滑，机轮触地轻得让尤妮斯都没意识到飞行已经结束。
+
+「啊，太美妙了，吉姆。」她一等自己的声音能让人听见便喊道，「可那个可怜的人怎么样了？你是不是——」
+
+===Original===
+There was a flippant reply on Jim’s lips, but when he saw the white face and the sorrowful eyes he decided it was not a moment for flippancy. He, who had seen so many better men than Villa die in the high execution of their duty, was not distressed by the passing of a blackguard who would have killed him and the girl without mercy.
+
+He lifted Eunice and felt her shaking under the coat she wore. And so they met again in these strange circumstances, after the parting which she had thought was final. They spoke no word to one another. He did not kiss her, nor did she want that evidence of his love. His very presence, the grip of his hands, each was a dear caress which the meeting of lips could not enhance.
+
+“There’s a house here,” said Jim, recovering his breath. “I must take you there and then go and telegraph dear old Salter.”
+
+He put his arm about her shoulder, and slowly they walked across the grasses gemmed with wild flowers. Knee-deep they paced through the wondrous meadowland, and the scent of the red earth was incense to the benediction which had fallen on them.
+
+“This house doesn’t seem to be occupied,” said Jim, “and it is a big one, too.”
+
+===Chinese===
+一句轻俏的答话已滚到吉姆嘴边，可一看见那张苍白的脸和那双哀伤的眼睛，他便断定此刻不是轻佻的时候。他见过多少远胜比利亚的好人，在崇高履行职责的高空殒命，却并不为一个恶棍的死而心怀哀恻——这人若是得了手，是会毫不容情地结果他和这姑娘性命的。
+
+他扶起尤妮斯，隔着大衣觉出她在发抖。就这样，在她原以为此生不复相见的别离之后，两人又在这般奇特的境况里重逢了。他们彼此一言不发。他没有吻她，她也并不需要那种爱的凭据。他人就在身边，他的手紧紧握着，每一件都是珍贵的爱抚，唇齿相接也增益不了分毫。
+
+「这儿有座宅子。」吉姆缓过气来说。「我得先送你进去，然后去给老索尔特发电报。」
+
+他揽住她的肩，两人缓缓走过缀满野花的草地，在奇妙的草场中蹚着齐膝的深草而行；红土的芬芳，恰似为他们身上降临的祝福焚起的馨香。
+
+「这宅子看着不像有人住，」吉姆说，「而且还是座大宅。」
+
+===Original===
+He led the way along a broad terrace, and they came to the front of the building. The door stood open, and there the invitation ended. Jim looked into a big dreary barn of a hall, uncarpeted and neglected.
+
+“I wonder what place this is,” said Jim, puzzled.
+
+He opened a door that led from the hall to the left. The room into which he walked was unfurnished and bore the same evidence of decay as the hall had shown. He crossed the floor and entered a second room, with no other result. Then he found a passageway.
+
+“Is anybody here?” he called, and turned immediately. He thought he heard a cry from Eunice, whom he had left outside on the terrace admiring the beauty of the Somerset landscape. “Was that you, Eunice?” he shouted, and his voice reverberated through the silent house.
+
+===Chinese===
+他在前面引路，沿着一条宽阔的露台走过去，来到楼前。门敞开着，迎客之意也就到此为止。吉姆朝里望去：一间大而凄清、谷仓似的门厅，地上没有地毯，一片荒废。
+
+「不知道这是什么地方。」吉姆纳闷地说。
+
+他打开门厅左侧的一扇门。走进的这间屋子没有家具，处处是和门厅一样的败落景象。他穿过地板，又走进第二间屋子，结果依旧一无所获。随后他发现了一条过道。
+
+「有人吗？」他喊了一声，立刻回过头去。他仿佛听见尤妮斯叫了一声——方才他把她留在门外露台上，让她独自欣赏萨默塞特郡的美景。「是你吗，尤妮斯？」他大声喊道，声音在寂静的宅子里回荡。
+
+===Original===
+There was no reply. He returned quickly by the way he had come, but when he reached the terrace Eunice was gone! He ran to the end, thinking she had strolled back to the machine, but there was no sign of her. He called her again, at the top of his voice, but only the echoes answered. Perhaps she had gone into the other room. He opened the front door and again stepped in.
+
+As he did so Xavier Silva crept from the room on the left and poised his loaded cane. Jim heard the swish of the stick and, half turning, took the blow short on his shoulder. For a second he was staggered, and then driving left and right to the face of the man he sent him spinning.
+
+Before he could turn, the noose of a rope dropped over his head and he was jerked to the ground, fighting for breath.
+
+===Chinese===
+没有回应。他顺原路疾步赶回，可一到露台，尤妮斯已不见了！他奔到露台尽头，只当她踱回飞机那儿去了，却全无踪影。他又唤她，扯开嗓子喊，应答他的只有回声。也许她进了另一间屋子。他推开前门，重新走了进去。
+
+就在这时，泽维尔·席尔瓦（Xavier Silva）从左边那间屋子里蹿了出来，举起了他那灌铅的手杖。吉姆听得手杖破空而来，侧身半转，让这记重击半途落在自己肩头。他踉跄了一瞬，随即左右开弓，双拳直捣那人面门，打得他旋转着跌开。
+
+他还来不及转身，一个绳圈便套落在他头上，他被人猛地拽倒在地，气都透不上来。
+
+## XLI / 四十一
+
+===Original===
+Whilst Jim had been making his search of the deserted house, Eunice had strolled to the edge of the terrace, and, leaning on the broken balustrade, was drinking in the beauty of the scene. Thin wraiths of mist still lingered in the purple shadows of the woods and lay like finest muslin in the hollows. In the still air the blue-grey smoke of the cottagers’ fires showed above the treetops, and the sun had touched the surface of a stream that wound through a distant valley, so that it showed as a thread of bubbling gold amidst the verdant green.
+
+Somebody touched her gently on the shoulder. She thought it was Jim.
+
+“Isn’t it lovely, Jim?”
+
+“Very lovely, but not half as lovely as you, my dear.”
+
+She could have collapsed at the voice. Swinging round she came face to face with Digby Groat, and uttered a little cry.
+
+===Chinese===
+吉姆在那座荒宅里搜查的时候，尤妮斯信步走到平台边上，倚着残破的石栏，饱览眼前的美景。一缕缕薄雾还缭绕在树林的紫色阴影里，像最细密的轻纱铺在洼地间。凝滞的空气中，村户人家炊火的青灰色烟霭浮出树梢；太阳照到了远处山谷里那条蜿蜒溪流的水面，使它在一片青翠之间亮出一线翻涌的金光。
+
+有人轻轻碰了碰她的肩膀。她以为是吉姆。
+
+「这景色多美啊，吉姆？」
+
+「美极了，可还不及你的一半美，亲爱的。」
+
+听到这个声音，她几乎瘫倒在地。她猛一转身，正与迪格比·格罗特打了个照面，不由得轻呼了一声。
+
+===Original===
+“If you want to save Steele’s life,” said Digby in a low urgent tone, “you will not cry out, you understand?”
+
+She nodded.
+
+He put his arm round her shoulder and she shivered, but it was no caress he offered. He was guiding her swiftly into the house. He swung open a door and, pushing her through, followed.
+
+There was a man in the room, a tall, dour man, who held a rope in his hand.
+
+“Wait, Masters,” whispered Digby. “We’ll get him as he comes back.” He had heard the footsteps of Jim in the hall and then suddenly there was a scuffle.
+
+===Chinese===
+「你要是想救斯蒂尔的命，」迪格比用低促的声调说，「就别喊出声，明白吗？」
+
+她点了点头。
+
+他伸手揽住她的肩头，她打了个寒战——他可没有半点温存的意思。他正引着她疾步走进宅子。他推开一扇门，把她搡了进去，自己跟着进屋。
+
+屋里有一个男人，个子高高、面色阴沉，手里握着一根绳子。
+
+「等着，马斯特斯，」迪格比低声说，「等他回来我们就动手。」他已听见吉姆在门厅里的脚步声，接着突然响起一阵扭打。
+
+===Original===
+Eunice opened her lips to cry a warning, but Digby’s hand covered her mouth and his face was against her ear.
+
+“Remember what I told you,” he whispered.
+
+There was a shout outside, it was from Xavier, and Masters dashed out ahead of his employer. Jim’s back was turned to the open door, and Digby signalled. Immediately the rope slipped round Jim’s neck and he was pulled breathlessly to the ground; his face grew purple and his hands were tearing at the cruel noose. They might have choked him then and there, but that Eunice, who had stood for a moment paralysed, flew out of the room and, thrusting Masters aside, knelt down and with her own trembling hands released the noose about her lover’s neck.
+
+“You beasts, you beasts!” she cried, her eyes flashing her hate.
+
+===Chinese===
+尤妮斯张口想喊出警告，但迪格比的手捂住了她的嘴，他的脸贴着她的耳朵。
+
+「记住我说过的话。」他低声道。
+
+外面传来一声呼喝，是泽维尔喊的，马斯特斯抢在主人前头冲了出去。吉姆背朝着敞开的房门，迪格比打了个手势。绳子旋即套上吉姆的脖颈，他被勒得气也透不过来，一下子被拽倒在地；他的脸涨成了紫色，双手死命撕扯那道狠毒的绳圈。若不是尤妮斯——她先是吓得呆立了片刻——飞奔出屋，一把推开马斯特斯，跪下用自己颤抖的双手解开爱人脖颈上的绳套，他们当场就能把他活活勒死。
+
+「你们这些畜生，畜生！」她叫道，双眼喷着仇恨的光。
+
+===Original===
+In an instant Digby was on her and had lifted her clear.
+
+“Rope him,” he said laconically, and gave his attention to the struggling girl. For now Eunice was no longer quiescent. She fought with all her might, striking at his face with her hands, striving madly to free herself of his grip.
+
+“You little devil!” he cried breathlessly, when he had secured her wrists and had thrust her against the wall. There was an ugly red mark where her nails had caught his face, but in his eyes there was nothing but admiration.
+
+“That is how I like you best,” he breathed. “My dear, I have never regretted my choice of you! I regret it least at this moment!”
+
+===Chinese===
+转瞬之间迪格比已扑到她跟前，把她整个人架开。
+
+「把他捆上。」他言简意赅地说，随即把心思放到那个挣扎的姑娘身上。此刻的尤妮斯再也不肯就范了。她拼尽全力搏斗，双手直往他脸上打，发了疯似的要挣脱他的钳制。
+
+「你这个小魔鬼！」他喘着气喊道——那时他已钳住她的双腕，把她抵在墙上。她指甲抓过的地方留下一道难看的红痕，可他眼里流露的唯有赞叹。
+
+「我就最爱你这个样子。」他低声道，「亲爱的，我挑中了你，从没后悔过！此刻更是半点儿也不后悔！」
+
+===Original===
+“Release my hands!” she stormed. She was panting painfully, and, judging that she was incapable of further mischief, he obeyed.
+
+“Where have you taken Jim? What have you done with him?” she asked, her wide eyes fixed on his. There was no fear in them now. He had told her that he had seen the devil in her. Now it was fully aroused.
+
+“We have taken your young friend to a place of safety,” said Digby. “What happened this morning, Eunice?”
+
+She made no reply.
+
+“Where is Villa?”
+
+===Chinese===
+「放开我的手！」她怒喝。她喘得胸口生疼，他估量她再也使不出什么坏来，便依从了。
+
+「你们把吉姆带到哪儿去了？你们把他怎么了？」她问，一双睁大的眼睛直盯着他。此刻那里面已没有半分惧意。他曾对她说过，他在她身上看见了魔鬼。如今这魔鬼已全然醒了。
+
+「我们把你那位年轻朋友送到一个稳妥的地方去了。」迪格比说，「今天早上出了什么事，尤妮丝？」
+
+她不作声。
+
+「比利亚在哪儿？」
+
+===Original===
+Still she did not answer.
+
+“Very good,” he said. “If you won’t speak I’ll find a way of making your young man very valuable.”
+
+“You’d make him speak!” she said scornfully. “You don’t know the man you’re dealing with. I don’t think you’ve ever met that type in the drawing-rooms you visited during the war. The real men were away in France, Digby Groat. They were running the risks you shirked, facing the dangers you feared. If you think you can make Jim Steele talk, go along and try!”
+
+“You don’t know what you’re saying,” he said, white to the lips, for her calculated insult had touched him on the raw. “I can make him scream for mercy.”
+
+She shook her head.
+
+===Chinese===
+她仍旧不答。
+
+「很好，」他说，「你既然不肯开口，我就自有法子，叫你那位年轻人变得大有价值。」
+
+「就凭你也能叫他开口！」她轻蔑地说，「你根本不知道自己打交道的是什么样的人。我想，打仗那几年你去作客的那些客厅里，你可从没见过这种人。真正的男人都在法国呢，迪格比·格罗特。他们冒着你躲避的风险，迎着你畏惧的危险。你要是以为能叫吉姆·斯蒂尔吐一个字，那就去试试吧！」
+
+「你不知道自己在说些什么。」他说，嘴唇都发白了，因为她这番处心积虑的辱骂正戳中他的痛处。「我能叫他哀号着讨饶。」
+
+她摇了摇头。
+
+===Original===
+“You judge all men by yourself,” she said, “and all women by the poor little shopgirls you have broken for your amusement.”
+
+“Do you know what you’re saying?” he said, quivering with rage. “You seem to forget that I am—”
+
+“I forget what you are!” she scoffed. The colour had come back to her face and her eyes were bright with anger. “You’re a half-breed, a man of no country and no class, and you have all the attributes of a half-breed. Digby Groat, a threatener of women and an assassin of men, a thief who employs other thieves to take the risks whilst he takes the lion’s share of the loot. A quack experimenter, who knows enough of medicines to drug women and enough of surgery to torture animals—I have no doubt about *you*!”
+
+For a long time he could not speak. She had insulted him beyond forgiveness, and with an uncanny instinct had discovered just the things to say that would hurt him most.
+
+===Chinese===
+「你拿自己来度量一切男人，」她说，「又拿那些供你取乐、被你作践坏了的穷苦小店员姑娘来度量一切女人。」
+
+「你知道自己在说什么吗？」他说，气得浑身直抖。「你似乎忘了我是——」
+
+「我忘得了你是什么东西！」她讥笑道。血色回到了她脸上，双眼燃着怒火。「你是个混血杂种，一个无国无籍、无门无第的人，混血杂种该有的品性你一样不缺。迪格比·格罗特——一个恐吓女人的恶棍、暗害男人的凶手，一个雇别的贼去冒险卖命、赃物的大头却归自己的贼。一个不学无术的冒牌实验家，药物的知识刚够迷倒女人，外科的本事刚够折磨动物——对你这号人，我可没有半点疑问！」
+
+好半天他说不出话来。她把他辱骂到了无可饶恕的地步，而且凭着一种不可思议的本能，偏偏挑中了最能伤他的话来说。
+
+===Original===
+“Put out your hands,” he almost yelled, and she obeyed, watching him contemptuously as he bound them together with the cravat which he had torn from his neck.
+
+He took her by the shoulders and, pushing her feet from under her ungently, sat her in a corner.
+
+“I’ll come back and deal with you, my lady,” he growled.
+
+Outside in the hall Masters was waiting for him, and the big, uncouth man was evidently troubled.
+
+===Chinese===
+「把手伸出来。」他几乎是吼出来的。她照办了，冷眼看着他扯下自己颈间的领巾，把她的双手捆在一处。
+
+他攫住她的双肩，毫不客气地把她的脚一带，让她跌坐在一个角落里。
+
+「回头我再来收拾你，我的大小姐。」他咬牙道。
+
+外面门厅里，马斯特斯正等着他，这个粗鲁的大块头显然心绪不宁。
+
+===Original===
+“Where have you put him?”
+
+“In the east wing, in the old butler’s rooms,” he said, ill at ease. “Mr. Groat, isn’t this a bad business?”
+
+“What do you mean, bad business?” snarled Digby.
+
+“I’ve never been mixed up in this kind of thing before,” said Masters. “Isn’t there a chance that they will have the law on us?”
+
+“Don’t you worry, you’ll be well paid,” snapped his employer, and was going away when the man detained him.
+
+===Chinese===
+「你把他搁在哪儿了？」
+
+「在东翼，老管家住的那几间屋里。」他答得局促不安。「格罗特先生，这桩买卖不妙吧？」
+
+「什么叫不妙？」迪格比咆哮道。
+
+「我从前从来没搅进过这种事。」马斯特斯说，「他们会不会叫官府来治咱们的罪？」
+
+「你少操心，少不了你的好处。」他的雇主厉声说，转身正要走，却被那人拦住了。
+
+===Original===
+“Being well paid won’t keep me out of prison, if this is a prison job,” he said. “I come of respectable people, and I’ve never been in trouble all my life. I’m well-known in the country, and although I’m not very popular in the village, yet nobody can point to me and say that I’ve done a prison job.”
+
+“You’re a fool,” said Digby, glad to have someone to vent his rage upon. “Haven’t I told you that this man has been trying to run off with my wife?”
+
+“You didn’t say anything about her being your wife,” said Masters, shaking his head and looking suspiciously at the other, “and, besides, she’s got no wedding-ring. That’s the first thing I noticed. And that foreign man hadn’t any right to strike with his cane—it might have killed him.”
+
+“Now look here, Masters,” said Digby, controlling himself, for it was necessary that the man should be humoured, “don’t trouble your head about affairs that you can’t understand. I tell you this man Steele is a scoundrel who has run away with my wife and has stolen a lot of money. My wife is not quite normal, and I am taking her away for a voyage …” He checked himself. “Anyway, Steele is a scoundrel,” he said.
+
+===Chinese===
+「好处再多，也保不住我不蹲监狱，要是这真是桩坐牢的买卖。」他说，「我出身清白人家，一辈子没惹过是非。在这乡里我也算有头有脸，虽说村里人缘不怎么样，可谁也不能指着我，说我干过坐牢的勾当。」
+
+「你是个蠢货。」迪格比说，巴不得有个人让他撒撒火气。「我不是告诉过你，这个人一直在打主意拐走我的妻子吗？」
+
+「您可只字没提过她是您的妻子。」马斯特斯摇着头，满腹狐疑地打量对方，「再说，她手上没戴结婚戒指，这是我头一眼就瞧出来的。还有，那个外国男人也不该抡手杖打人——那一下险些要了人命。」
+
+「你听好，马斯特斯，」迪格比强自按捺，因为这个人非哄着不可，「你弄不明白的事，就别去伤那个脑筋。我告诉你，这个斯蒂尔是个恶棍，拐跑了我的妻子，还偷了一大笔钱。我妻子头脑不大正常，我要带她出海远行……」他话到半截收住了。「总之，斯蒂尔是个恶棍。」他说。
+
+===Original===
+“Then why not hand him over to the police,” said the uneasy Masters, “and bring him before the justices? That seems to me the best thing to do, Mr. Groat. You’re going to get a bad name if it comes out that you treated this gentleman as roughly as you did.”
+
+“I didn’t treat him roughly,” said Digby coolly, “and it was you who slipped the rope round his neck.”
+
+“I tried to get it over his shoulders,” explained Masters hastily; “besides, you told me to do it.”
+
+“You’d have to prove that,” said Digby, knowing that he was on the right track. “Now listen to me, Masters. The only person who has committed any crime so far has been you!”
+
+“Me?” gasped the man. “I only carried out your orders.”
+
+===Chinese===
+「那干吗不把他交给警察，」心神不定的马斯特斯说，「扭送到治安官跟前呢？要我说，格罗特先生，这么办最妥当。要是传出去您对这位先生下过这样的狠手，您的名声可就要坏了。」
+
+「我可没对他下狠手，」迪格比冷冷地说，「把绳子套上他脖子的，是你。」
+
+「我原想套在他肩膀上的。」马斯特斯急忙辩白，「再说，是您吩咐我干的。」
+
+「这话可得你拿出证据来。」迪格比说，心里明白路子走对了。「现在你听好，马斯特斯。到眼下为止，唯一犯了罪的人，就是你自己！」
+
+「我？」那人倒抽一口气。「我不过是照您的吩咐办事。」
+
+===Original===
+“You’d have to prove that before your precious justices,” said Digby, with a laugh, and dropped his hand on the man’s shoulder, a piece of familiarity which came strangely to Masters, who had never known his employer in such an amiable mood. “Go along and get some food ready for the young lady,” he said, “and if there is any trouble, I’ll see that you get clear of it. And here.” He put his hand in his pocket and took out a wad of notes, picked two of them out and pressed them into the man’s hand. “They are twenty-pound banknotes, my boy, and don’t forget it and try to change them as fivers. Now hurry along and get your wife to find some refreshment for the young lady.”
+
+“I don’t know what my wife’s going to say about it,” grumbled the man, “when I tell her—”
+
+“Tell her nothing,” said Digby sharply. “Damn you, don’t you understand plain English?”
+
+===Chinese===
+「到了你那些宝贝治安官面前，这话你也得拿出证据来。」迪格比笑着说，一只手搭上那人的肩头——这般亲热让马斯特斯好生诧异，他从没见雇主这么和颜悦色过。「去给小姐备些吃食，」他说，「真出了乱子，我保你脱得了干系。还有，接着。」他把手伸进衣袋，掏出一沓钞票，捡出两张塞进那人手里。「这可是二十英镑一张的大票，老弟，记牢了，别当五镑的票子去使。快去吧，叫你太太给小姐张罗些点心。」
+
+「不知道我老婆听了会怎么说。」那人嘟囔道，「等我一告诉她——」
+
+「什么也别告诉她。」迪格比厉声说，「该死的，你听不懂人话吗？」
+
+===Original===
+At three o’clock that afternoon a hired car brought two passengers before the ornamental gate of Kennett Hall, and the occupants, failing to secure admission, climbed the high wall and came trudging up towards the house.
+
+Digby saw them from a distance and went down to meet the bedraggled Bronson and the dark-skinned Spaniard who was his companion. They met at the end of the drive, and Bronson and his master, speaking together, made the same inquiry in identical terms:
+
+“Where is Villa?”
+
+===Chinese===
+当天下午三点，一辆雇来的汽车载着两名乘客，停在肯尼特庄园那扇装饰华美的大门前。车上的人叫门不应，便翻过高墙，一路深一脚浅一脚地朝宅子走来。
+
+迪格比远远望见他们，便走下去迎那浑身泥污的布朗森，还有同他作伴的那个黑皮肤西班牙人。双方在车道尽头碰了面，布朗森和他的主子同时开口，问出的是一字不差的一句话：
+
+「比利亚在哪儿？」
+
+## XLII / 四十二
+
+===Original===
+The room into which Jim was thrust differed little from those chambers he had already seen, save that it was smaller. The floorboards were broken, and there were holes in the wainscot which he understood long before he heard the scamper of the rats’ feet.
+
+He was trussed like a fowl, his hands were so tightly corded together that he could not move them, and his ankles roped so that it was next to impossible to lever himself to his feet.
+
+“What a life!” said Jim philosophically, and prepared himself for a long, long wait.
+
+He did not doubt that Digby would leave immediately, and Jim faced the prospect of being left alone in the house, to make his escape or die. He was fully determined not to die, and already his busy mind had evolved a plan which he would put into execution as soon as he knew he was not under observation.
+
+But Digby remained in the house, as he was to learn.
+
+===Chinese===
+吉姆被推进的那间屋子，与他先前见过的那些房间大同小异，只是更小些。地板破烂，护壁板上尽是窟窿——还没听见老鼠窸窸窣窣的爪子声，他就明白这些洞是怎么回事了。
+
+他被捆得像只待宰的鸡：双手被绳子勒得死紧，动弹不得；脚踝也绑着，想撑起身来站直几乎不可能。
+
+「这叫什么日子！」吉姆一副认命的达观口气，做好了长久等待的准备。
+
+他毫不怀疑迪格比马上就会离开，而他将独自被撇在这幢房子里，要么逃生，要么等死。他打定了主意绝不死，那颗不肯闲着的脑袋早已盘算出一个计划，只等确认没人监视，便立即付诸行动。
+
+可迪格比偏偏留在了这幢房子里——这是他随后才知道的。
+
+===Original===
+An hour passed, and then the door was snapped open and Digby came in, followed by a man at the sight of whom Jim grinned. It was Bronson, looking ludicrous in Jim’s clothes, which were two sizes too large for him.
+
+“They discovered you, did they, Bronson!” he chuckled. “Well, here am I as you were, and presently somebody will discover me, and then I shall be calling on you in Dartmoor, some time this year, to see how you are going along. Nice place Dartmoor, and the best part of the prison is Block ‘B’﻿—central heating, gas, hot water laid on, and every modern convenience except tennis﻿—”
+
+“Where is Villa?” asked Digby.
+
+“I don’t know for a fact,” said Jim pleasantly, “but I can guess.”
+
+===Chinese===
+一个钟头过去了，房门忽然啪地推开，迪格比走了进来，身后跟着一个人——一见来人，吉姆便咧嘴笑了。是布朗森，穿着吉姆的衣服，看上去滑稽可笑：那衣服比他的身量足足大了两号。
+
+「他们把你看穿了，是吧，布朗森！」他轻声笑道。「瞧，我如今成了原先的你，过不了多久也会有人把我看穿，然后今年之内某一天，我就要到达特穆尔去探望你，看看你混得怎么样。达特穆尔可是个好地方，监狱里最舒服的莫过于『B』区——中央供暖、煤气、热水管直通牢房，除了网球场，现代化便利设施一应俱全——」
+
+「比利亚在哪儿？」迪格比问。
+
+「确切位置我说不上，」吉姆和颜悦色地说，「不过我猜得出来。」
+
+===Original===
+“Where is he?” roared Bronson, his face purple with rage.
+
+Jim smiled, and in another minute the man’s open hand had struck him across the face, but still Jim smiled, though there was something in his eyes that made Bronson quail.
+
+“Now, Steele, there’s no sense in your refusing to answer,” said Digby. “We want to know what you have done with Villa. Where is he?”
+
+“In hell,” said Jim calmly. “I’m not a whale on theology, Groat, but if men are punished according to their deserts, then undoubtedly your jovial pal is in the place where the bad men go and there is little or no flying.”
+
+“Do you mean that he is dead?” asked Digby, livid.
+
+===Chinese===
+「他在哪儿？」布朗森咆哮道，脸都气紫了。
+
+吉姆微微一笑；顷刻之间，那人一巴掌扇在他脸上，可吉姆还是微笑着，只是他眼里有种东西，叫布朗森心头发毛。
+
+「行了，斯蒂尔，硬扛着不答可没意思，」迪格比说。「我们想知道你把比利亚怎么了。他在哪儿？」
+
+「在地狱里，」吉姆平静地说。「我对神学算不上行家，格罗特，不过要是人遭报应全按罪孽论处，那你那位快活的老兄眼下无疑已经到了坏蛋们去的地方——那儿可几乎没有飞行这回事。」
+
+「你是说，他死了？」迪格比问，脸色铁青。
+
+===Original===
+“I should think he is,” said Jim carefully. “We were over five thousand feet when I looped the loop from sheer happiness at finding myself once again with a joystick in my hand, and I don’t think your friend Villa had taken certain elementary precautions. At any rate, when I looked round, where was Villa? He was flying through the air on his own, Groat, and my experience is that when a man starts flying without his machine, the possibility of making a good landing is fairly remote.”
+
+“You killed him,” said Bronson between his teeth, “damn you!”
+
+“Shut up,” snapped Digby. “We know what we want to know. Where did you throw him out?”
+
+“Somewhere around,” said Jim carelessly. “I chose a deserted spot. I should have hated it if he had hurt anybody when he fell.”
+
+Digby went out of the room without a word, and locked the door behind him, and did not speak until he was back in the room where he had left Villa less than a week before. He shuddered as he thought of the man’s dreadful end.
+
+===Chinese===
+「我想是死了，」吉姆字斟句酌地说。「我翻筋斗那会儿，高度还在五千英尺以上——重又手握操纵杆，我一高兴，就翻了个筋斗——而我想，你那位朋友比利亚没做某些起码的防护措施。总之，等我回头一看，比利亚人呢？他正独自在半空里飞呢，格罗特。依我的经验，一个人撇下飞机自个儿飞的时候，想稳稳当当着陆，可能性实在渺茫。」
+
+「你杀了他，」布朗森咬牙切齿地说，「该死的！」
+
+「闭嘴，」迪格比厉声道。「想知道的我们已经知道了。你把他在哪儿扔下去的？」
+
+「就在附近一带，」吉姆漫不经心地说。「我特意挑了处荒僻地方。他要是砸伤了什么人，我心里才过意不去呢。」
+
+迪格比一言不发地走出房间，随手锁上门，直到回到那间屋子——不到一周前，他就是把比利亚留在那里的——都没有开口。想到那人可怕的结局，他打了个寒噤。
+
+===Original===
+The two Spaniards were there, and they had business which could not be postponed. Digby had hoped they would rely on his promise and wait until he had reached a place of safety before they insisted on a share-out, but they were not inclined to place too high a value upon their chief’s word. Their share was a large one, and Digby hated the thought of paying them off, but it had to be done. He had still a considerable fortune. No share had gone to the other members of the gang.
+
+“What are your plans?” asked Xavier Silva.
+
+“I’m going to Canada,” replied Digby. “You may watch the agony columns of the newspapers for my address.”
+
+The Spaniard grinned.
+
+“I shall be watching for something more interesting,” he said, “for my friend and I are returning to Spain. And Bronson, does he go with you?”
+
+Digby nodded.
+
+===Chinese===
+两个西班牙人正在那里等着，他们有一桩推脱不得的买卖。迪格比原指望他们信得过他的许诺，等他到了安全地面再坚持分赃，可他们不大肯把他们头儿的承诺太当回事。他们的份子不小，一想到要掏钱打发他们，迪格比就满心厌恶，可这笔账非清不可。他手里还有一笔可观的财产。匪帮其余成员则分文未得。
+
+「你有什么打算？」泽维尔·席尔瓦问。
+
+「我要去加拿大，」迪格比答道。「想打听我的地址，只管去盯着报纸的寻人启事栏。」
+
+那西班牙人咧嘴一笑。
+
+「我要盯的是更有趣的东西，」他说，「因为我跟我这位朋友要回西班牙去了。布朗森呢，他跟你走吗？」
+
+迪格比点了点头。
+
+===Original===
+It was necessary, now that Villa had gone, to take the airman into his confidence. He had intended leaving his shadow in the lurch, a fact which Bronson did not suspect. He sent the two men into the grounds to give the machine an examination, and Jim, sitting in his room, heard the noise of the engine and struggled desperately to free his hands. If he could only get up to his feet! All his efforts must be concentrated upon that attempt.
+
+Presently the noise ceased; Xavier Silva was a clever mechanic, and he had detected that something was wrong with one of the cylinders.
+
+“Tuning up!” murmured Jim.
+
+So he had more time than he had hoped for.
+
+He heard a step on the stone terrace, and through the window caught a glimpse of Bronson passing. Digby had sent the man into the village to make judicious inquiries as to Villa’s fate.
+
+===Chinese===
+如今比利亚已死，他不得不把这个飞行员引为心腹。他本打算到时候把自己的「影子」扔下不管——这一点布朗森毫不起疑。他派那两人到园子里检查飞机去了；吉姆坐在自己房里，听见发动机的声响，拼命挣扎着想挣脱双手。只要能站起来就好！他必须把全部力气都用在这一点上。
+
+不久响声停了；泽维尔·席尔瓦是个好机匠，查出了一个汽缸出了毛病。
+
+「在调试呢！」吉姆喃喃道。
+
+这么一来，他的时间比原先指望的更宽裕了。
+
+他听见石露台上一声脚步，从窗口瞥见布朗森走了过去。迪格比派这人进村子，去不动声色地打探比利亚的下落。
+
+===Original===
+Curiously enough, the three men who had watched the approaching aeroplane from the terrace of Kennett Hall had been unconscious of Villa’s doom, although they were witnesses of the act. They had seen the loop in the sky and Digby had thought no more than that Bronson was showing off to the girl, and had cursed him roundly for his folly. Villa’s body must be near at hand. How near, Bronson was to discover at the village inn.
+
+After the man had left, Digby went to look at his second prisoner, and found her walking up and down the room into which she had been put for safety.
+
+“Did you like your aeroplane journey, Eunice?” he asked blandly.
+
+She did not reply.
+
+===Chinese===
+说来奇怪，当初在肯尼特庄园露台上望着飞机驶近的那三个人，虽然亲眼目睹了那一幕，对比利亚的横死却浑然不觉。他们看见空中的筋斗，迪格比只当是布朗森在向姑娘卖弄，还把他的蠢行狠狠骂了一通。比利亚的尸体想必就在左近。至于究竟有多近，布朗森就要在乡村酒馆里见分晓了。
+
+这人走后，迪格比去看他的第二号囚徒，只见她正在那间为「安全」起见把她关进去的屋子里来回踱步。
+
+「这趟空中旅行你还满意吗，尤妮丝？」他装出一副和颜悦色问道。
+
+她没有答话。
+
+===Original===
+“Rather thrilling and exciting, wasn’t it? And were you a witness to the murder of my friend Villa?”
+
+She looked up at him.
+
+“I don’t remember that your friend Villa was murdered,” she said, ready to defend Jim of any charge that this man might trump up against him.
+
+He read her thoughts.
+
+===Chinese===
+「相当惊险刺激，是不是？那么，我朋友比利亚被害，你是亲眼目睹了？」
+
+她抬眼看他。
+
+「我不记得你朋友比利亚遭过什么谋杀，」她说，随时准备驳斥这人可能给吉姆捏造的任何罪名。
+
+他看穿了她的心思。
+
+===Original===
+“Don’t worry about Mr. Steele,” he said dryly. “I am not charging him with murder. In fact, I have no time. I am leaving tomorrow night as soon as it is dark, and you are coming with me by aeroplane.”
+
+She did not answer this.
+
+“I am hoping that you won’t mind a brief immersion in the sea,” he said. “I cannot guarantee that we can land on my yacht.”
+
+She turned round. On his yacht! That, then, was the plan. She was to be carried off to a yacht, and the yacht was to take her﻿—where?
+
+===Chinese===
+「不必替斯蒂尔先生操心，」他冷冷地说。「我没打算指控他杀人。事实上，我也没那闲工夫。明晚天一擦黑我就走，你跟我一起坐飞机。」
+
+这一句她也没有回答。
+
+「希望你不介意在海里短暂浸泡一下，」他说。「我可不敢保证咱们准能降落到我的游艇上。」
+
+她转过身去。他的游艇！原来如此，这就是计划：先把她掳上游艇，再由游艇把她载往——哪儿呢？
+
+===Original===
+There was a clatter of feet in the outer room and he opened the door. One glance at Bronson’s face told him that he had important news.
+
+“Well?” he asked sharply.
+
+“They’ve found Villa’s body. I saw a reporter at the inn,” said the man breathlessly.
+
+“Do they know who it is?” asked Digby, and Bronson nodded.
+
+“What?” asked Digby startled. “They know his name is Villa?”
+
+===Chinese===
+外间响起一阵杂沓的脚步声，他开了门。朝布朗森的脸上一瞥，他便知道有重要消息。
+
+「怎么样？」他厉声问。
+
+「他们发现比利亚的尸体了。我在酒馆里见到一个记者。」那人上气不接下气地说。
+
+「他们知道那是谁吗？」迪格比问。布朗森点了点头。
+
+「什么？」迪格比吃了一惊。「他们知道他叫比利亚？」
+
+===Original===
+Again the man nodded.
+
+“They found a paper in his pocket, a receipt for the sale of a yacht,” he said, and through the open doorway Eunice saw the man shrink back.
+
+“Then they know about the yacht?”
+
+The news confounded him and shook him from his calm. If the police knew about the yacht his difficulties became all but insuperable, and the danger which threatened him loomed up like a monstrous overwhelming shape. Digby Groat was not built to meet such stunning emergencies and he went all to pieces under the shock.
+
+Eunice, watching him through the open door, saw his pitiable collapse. In a second he had changed from the cool, self-possessed man who had sneered at danger into a babbling fretful child who cursed and wrung his hands, issuing incoherent orders only to countermand them before his messenger had left the room.
+
+===Chinese===
+那人又点了点头。
+
+「他们在他口袋里搜出一张纸，一张游艇出售收据。」他说。透过敞开的房门，尤妮斯看见那人直往后缩。
+
+「这么说，游艇的事他们也知道了？」
+
+这消息叫他方寸大乱，把他从镇定中震了出来。倘若警方知道了游艇，他的难处就近乎无解，威胁着他的危险就像一头庞大骇人的怪物压顶而来。迪格比·格罗特天生不是应对这种晴天霹雳的材料，打击之下整个人垮了下来。
+
+尤妮斯从敞开的门口望着他，目睹了这场可悲的崩溃。转瞬之间，他已经从那个冷眼讥嘲危险、镇定自若的人，变成了一个语无伦次、焦躁撒泼的孩子，又是咒骂又是绞扭双手，颠三倒四地发号施令，传话人还没走出房门就又被他收回成命。
+
+===Original===
+“Kill Steele!” he screamed. “Kill him, Bronson. Damn him﻿—no, no, stay! Get the machine ready … we leave tonight.”
+
+He turned to the girl, glaring at her.
+
+“We leave tonight, Eunice! Tonight you and I will settle accounts!”
+
+===Chinese===
+「杀了斯蒂尔！」他尖声叫道。「杀了他，布朗森。该死的——不，不，等等！去把飞机准备好……我们今夜就走。」
+
+他转向姑娘，恶狠狠地瞪着她。
+
+「我们今夜就走，尤妮丝！今夜你我之间就把账算清！」
+
+## XLIII / 四十三
+
+===Original===
+
+Her heart sank, and it came to her, with terrifying force, that her great trial was near at hand. She had taunted Digby with his cowardice, but she knew that he would show no mercy to her, and unwillingly she had played into his hands by admitting that she knew she was the heiress to the Danton fortune and that she had known his character, and yet had elected to stay in his house.
+
+The door was slammed and locked, and she was left alone. Later she heard for the second time the splutter and crash of the aeroplane’s engines as the Spaniard tuned them up.
+
+She must get away﻿—she must, she must! She looked round wildly for some means of escape. The windows were fastened. There was no other door from the room. Her only hope was Jim, and Jim, she guessed, was a close prisoner.
+
+Digby lost no time. He dispatched Silva in the car, telling him to make the coast as quickly as possible, and to warn the captain of the *Pealigo* to be ready to receive him that night. He wrote rapidly a code of signals. When in sight of the sea Bronson was to fire a green signal light, to which the yacht must respond. A boat must be lowered on the shoreward side of the yacht ready to pick them up. After the messenger had left he remembered that he had already given the same orders to the captain, and that it was humanly impossible for the Spaniard to reach the yacht that night.
+
+===Chinese===
+
+她的心沉了下去，并且以一种骇人的力量意识到：她的大考验已近在眼前。她曾讥诮迪格比怯懦，可她知道他绝不会对她留情；而她已在无意间落入他的掌心——她亲口承认，自己明知是丹顿家财产的继承人，明知他的为人，却仍选择住进他的宅邸。
+
+门砰地关上，落了锁，只剩下她孤零零一个人。后来，她第二次听见飞机引擎噼啪炸响、轰鸣起来——那西班牙人又在调试发动机。
+
+她必须逃出去——必须，必须！她狂乱地四下张望，寻找脱身的办法。窗户都闩死了。这屋里再没有第二扇门。她唯一的指望是吉姆，而吉姆，她料想，正被人严严实实地囚禁着。
+
+迪格比一刻也不耽搁。他派席尔瓦开车出发，吩咐他尽快赶到海岸，通知「皮亚里戈号」船长当夜做好接人的准备。他飞快写下一套信号：望见大海时，由布朗森发射一发绿色信号灯，游艇必须回应；游艇要在靠岸一侧放下一只小艇，随时准备接他们上船。信使走后他才想起，同样的命令他早已吩咐过船长，而且那西班牙人当夜无论如何也赶不到游艇那儿。
+
+===Original===
+
+Digby had in his calmer moments made other preparations. Two inflated life-belts were taken to the aeroplane and tested, signal pistols, landing lights, and other paraphernalia connected with night flying were stowed in the fuselage. Bronson was now fully occupied with the motor of the aeroplane, for the trouble had not been wholly eradicated, and Digby Groat paced up and down the terrace of the house, fuming with impatience and sick with fear.
+
+He had not told the girl to prepare, that must be left to the very last. He did not want another scene. For the last time he would use his little hypodermic syringe and the rest would be easy.
+
+Fuentes joined him on the terrace, for Fuentes was curious for information.
+
+“Do you think that the finding of Villa’s body will bring them after us here?”
+
+===Chinese===
+
+迪格比在心神较为镇定的时候还做了其他准备。两只充足了气的救生圈被搬上飞机试过，信号枪、降落灯和夜间飞行要用的其他零碎都装进了机身。布朗森这时正一门心思对付飞机的发动机——那毛病还没根治；迪格比·格罗特则在宅子的平台上来回踱步，急得冒火，又怕得心慌。
+
+他还没叫姑娘收拾行装——那必须留到最后一刻。他不想再闹一场。他要最后一次用上他那支小小的皮下注射器，接下来的一切就都容易了。
+
+富恩特斯来到平台上与他作伴，因为富恩特斯正想打听点消息。
+
+「你以为发现了比利亚的尸首，会把他们引到这儿来抓我们吗？」
+
+===Original===
+
+“How do I know?” snapped Digby, “and what does it matter, anyway? We shall be gone in an hour.”
+
+“You will,” said the Spaniard pointedly, “but I shan’t. I have no machine to carry me out of the country, and neither has Xavier, though he is better off than I am﻿—he has the car. Couldn’t you take me?”
+
+“It is utterly impossible,” said Digby irritably. “They won’t be here tonight, and you needn’t worry yourself. Before the morning, you will have put a long way between you and Kennett Hall.”
+
+He spoke in Spanish, the language which the man was employing, but Fuentes was not impressed.
+
+===Chinese===
+
+「我怎么知道？」迪格比厉声说，「再说，这又有什么要紧？不出一个钟头我们就走了。」
+
+「你走得了，」西班牙人话里有话地说，「我可走不了。我没有机器载我出国，泽维尔也没有——不过他的处境比我强，他有那辆汽车。你就不能带上我？」
+
+「万万不能。」迪格比烦躁地说。「他们今夜到不了这儿，你犯不着自寻烦恼。天亮之前，你和肯尼特庄园之间就隔着老远的路程了。」
+
+他说的是西班牙语——那人用的正是这种语言——可富恩特斯不为所动。
+
+===Original===
+
+“What about that man?” He jerked his thumb to the west wing, and a thought occurred to Digby.
+
+Could he persuade his hitherto willing slave to carry out a final instruction?
+
+“He is your danger,” he said. “Do you realize, my dear Fuentes, that this man can bring us all to destruction? And nobody knows he is here, except you and me.”
+
+“And that ugly Englishman,” corrected Fuentes.
+
+===Chinese===
+
+「那个人怎么办？」他朝西厢那边翘了翘大拇指。迪格比灵机一动。
+
+他能不能说动这个至今百依百顺的奴才，去执行最后一道指令？
+
+「他正是你的祸患。」他说。「亲爱的富恩特斯，你可明白，这人能把我们统统毁了？除了你我，没有人知道他在这儿。」
+
+「还有那个丑陋的英国人。」富恩特斯纠正道。
+
+===Original===
+
+“Masters doesn’t know what has happened to him. We could tell him that he went with us!”
+
+He looked at the other keenly, but Fuentes was purposely stupid.
+
+“Now what do you say, my dear Fuentes,” said Digby, “shall we allow this man to live and give evidence against us, when a little knock on the head would remove him forever?”
+
+Fuentes turned his dark eyes to Digby’s, and he winked.
+
+===Chinese===
+
+「马斯特斯不知道他出了什么事。我们满可以说他是跟我们一起走的！」
+
+他目光锐利地盯着对方，富恩特斯却故意装傻。
+
+「怎么样，亲爱的富恩特斯，」迪格比说，「是让这人活着出庭指证我们，还是往他脑袋上轻轻一敲，叫他永远消失？」
+
+富恩特斯把那双黑眼睛转向迪格比，挤了挤眼。
+
+===Original===
+
+“Well, kill him, my dear Groat,” he mocked. “Do not ask me to stay behind and be found with the body, for I have a wholesome horror of English gaols, and an unspeakable fear of death.”
+
+“Are you afraid?” asked Digby.
+
+“As afraid as you,” said the Spaniard. “If you wish to kill him, by all means do so. And yet, I do not know that I would allow you to do that,” he mused, “for you would be gone and I should be left. No, no, we will not interfere with our courageous Englishman. He is rather a fine fellow.”
+
+Digby turned away in disgust.
+
+===Chinese===
+
+「好啊，杀了他吧，亲爱的格罗特。」他嘲弄道。「可别叫我留下来跟尸首一道被人撞见，我对英国的监狱怕得要命，对死亡更是怕得没法形容。」
+
+「你害怕了？」迪格比问。
+
+「跟你一样怕。」西班牙人说。「你想杀他，尽管动手。不过，我还真不知道该不该让你下手，」他沉吟道，「因为你会一走了之，被留下的是我。不，不，咱们别去招惹那位勇敢的英国人。他倒是条好汉。」
+
+迪格比厌恶地转过身去。
+
+===Original===
+
+The “fine fellow” at that moment had, by almost superhuman effort, raised himself to his feet. It had required something of the skill of an acrobat and the suppleness and ingenuity of a contortionist, and it involved supporting himself with his head against the wall for a quarter of an hour whilst he brought his feet to the floor; but he had succeeded.
+
+The day was wearing through and the afternoon was nearly gone before he had accomplished this result. His trained ear told him that the aeroplane was now nearly ready for departure, and once he had caught a glimpse of Digby wearing a lined leather jacket. But there was no sign of the girl. As to Eunice, he steadfastly kept her out of his thoughts. He needed all his courage and coolness, and even the thought of her, which, in spite of his resolution, flashed across his mind, brought him agonizing distress.
+
+He hopped cautiously to the window and listened. There was no sound and he waited until Bronson﻿—he guessed it was Bronson﻿—started the engines again. Then with his elbow he smashed out a pane of glass, leaving a jagged triangular piece firmly fixed in the ancient putty. Carefully he lifted up his bound hands, straining at the rope which connected them with the bonds about his feet, and which was intended to prevent his raising his hands higher than the level of his waist.
+
+By straining at the rope and standing on tiptoe, he brought the end of the connecting link across the sharp jagged edge of the glass. Two strokes, and the rope was severed. His hands were still bound and to cut through them without injury to himself was a delicate operation. Carefully he sawed away, and first one and then the other cord was cut through. His hands were red and swollen, his wrists had no power until he had massaged them.
+
+===Chinese===
+
+这时，那位「好汉」正凭着近乎超人的努力，使自己重新站了起来。这既需要几分杂技演员的功夫，又需要柔身术士的柔韧和机巧：他得用头顶住墙壁支撑身体，足足撑了一刻钟，才把双脚挪到地板上——但他成功了。
+
+等他大功告成，这一天已近尾声，下午差不多过完了。他那对训练有素的耳朵告诉他，飞机眼看就可以启程；有一回他还瞥见迪格比穿着一件夹里皮飞行服。可姑娘踪影全无。至于尤妮斯，他执意不去想她。他需要拿出全部的勇气和冷静；哪怕有关她的念头——不管他如何下定决心——在脑际一闪而过，也会给他带来难忍的痛楚。
+
+他小心翼翼地单脚蹦到窗边，侧耳细听。毫无声息，他便等着，直到布朗森——他猜那是布朗森——再次发动引擎。然后他用胳膊肘捣碎了一格窗玻璃，留下一块尖角嶙峋的三角碎片，牢牢嵌在年深日久的油灰里。他小心抬起被捆的双手，绷紧那根连接手腕与脚上绳圈的绳子——那绳子正是为了不让他把手抬过腰际而设的。
+
+他绷紧绳子，踮起脚尖，把连接处的绳头拉到玻璃锋利的锯齿边上。拉了两下，绳子断了。他的双手还捆着，要割断它们又不伤到自己，是桩精细活儿。他小心地来回锯磨，先割断一根，又割断另一根。他的双手红肿不堪，手腕一点儿力气也没有，揉搓了好一阵才使上劲。
+
+===Original===
+
+He snapped off the triangular piece of glass and applied it to the cords about his feet, and in a minute he was free. Free, but in a locked room. Still, the window-sash should not prove an insuperable obstacle. There was nothing which he could use as a weapon, but his handy feet smashed at the frames, only to discover that they were of iron. Jonathan Danton’s father had had a horror of burglars, and all the window-frames on the lower floor had been made in a foundry. The door was the only egress left and it was too stout to smash.
+
+He listened at the keyhole. There was no sound. The light was passing from the sky and night was coming on. They would be leaving soon, he guessed, and grew frantic. Discarding all caution, he kicked at the panels, but they resisted his heavy boots, and then he heard a sound that almost stopped his heart beating.
+
+A shrill scream from Eunice. Again and again he flung his weight at the door, but it remained immovable, and then came a shout from the ground outside. He ran to the window and listened.
+
+“They are coming, the police!”
+
+===Chinese===
+
+他掰断那块三角玻璃，拿去割脚上的绳索，不大一会儿便脱了身。脱了身，却还在一间上了锁的屋子里。不过，窗扇应该不至于成为无法逾越的障碍。屋里没有任何可以当武器使的东西，他只好用灵便的双脚踹砸窗框，这才发现窗框是铁铸的。乔纳森·丹顿的父亲当年对窃贼怕得厉害，底层所有的窗框都是在铸造厂里打造的。剩下的出路只有房门，可门太结实，砸不破。
+
+他把耳朵贴在锁孔上。没有一点声响。天光正从天际褪去，夜色将临。他们眼看就要动身了——他这么一想，急得几乎发狂。他把谨慎抛到脑后，抬脚猛踢门板，可沉重的靴子奈何它不得。就在这时，他听见一个声音，几乎叫他心跳停摆。
+
+尤妮斯一声尖利的惨叫。他一次又一次拿身子去撞门，门却纹丝不动。接着，外面地面上传来一声呼喊。他奔到窗边细听。
+
+「来了，警察来了！」
+
+===Original===
+
+It was the Spaniard’s throbbing voice. He had run until he was exhausted. Jim saw him stagger past the window and heard Digby say something to him sharply. There was a patter of feet and silence.
+
+Jim wiped the sweat from his forehead with the sleeve of his coat and looked round desperately for some means of getting out of the room. The fireplace! It was a big, old-fashioned fire-basket, that stood on four legs in a yawning gap of chimney. He looked at it; it was red with rust and it had the appearance of being fixed, but he lifted it readily. Twice he smashed at the door and the second time it gave way, and dropping the grate with a crash he flew down the passage out of the house.
+
+As he turned the corner he heard the roar of the aeroplane and above its drone the sound of a shot. He leapt the balustrade, sped through the garden and came in sight of the aeroplane as it was speeding from him.
+
+“My God!” said Jim with a groan, for the machine had left the ground and was zooming steeply up into the darkening sky.
+
+===Chinese===
+
+是那西班牙人突突直跳的嗓音。他一路狂奔，跑得筋疲力尽。吉姆看见他从窗前踉跄走过，听见迪格比厉声对他说了句什么。随后是一阵急促的脚步声，继而是寂静。
+
+吉姆用上衣袖子抹去额头上的汗，绝望地环顾四周，想找出一条出路。壁炉！那是一只老式的大炉栅，四条腿立在大敞的烟道口里。他打量着它：锈得通红，一副固定在原处的模样，可他一提便提了起来。他抡起炉栅砸门，砸了两下，第二下门便垮了；他当啷一声丢下炉栅，飞奔着穿过走廊，冲出宅子。
+
+他转过墙角时，听见了飞机的轰鸣，还听见轰鸣之上响了一枪。他跃过栏杆，疾速穿过花园，正好望见那架飞机正远远地离他而去。
+
+「我的天哪！」吉姆呻吟道，飞机已经离地，正陡直爬升，冲入渐浓的暮色里。
+
+===Original===
+
+And then he saw something. From the long grass near where the machine had been a hand rose feebly and fell again. He ran across to where he had seen this strange sight. In a few minutes he was kneeling by the side of Fuentes. The man was dying. He knew that long before he had seen the wound in his breast.
+
+“He shot me, señor,” gasped Fuentes, “and I was his friend﻿ ﻿… I asked him to take me to safety﻿ ﻿… and he shot me!”
+
+The man was still alive when the police came on the spot; still alive when Septimus Salter, in his capacity of Justice of the Peace, took down his dying statement.
+
+“Digby Groat shall hang for this, Steele,” said the lawyer; but Jim made no reply. He had his own idea as to how Digby Groat would die.
+
+===Chinese===
+
+接着他看见了什么。飞机原先停着的地方，深草丛中伸出一只手，无力地扬起，又落了下去。他朝那幕怪景奔过去。几分钟后，他已跪在富恩特斯身旁。这人快死了。早在看见他胸口的伤口之前，他就已经知道。
+
+「他开枪打了我，先生。」富恩特斯喘着气说，「我是他的朋友……我求他带我逃命……他却开枪打了我！」
+
+警察赶到现场时，这人还活着；塞普蒂默斯·索尔特以治安官的身份录下他的临终供述时，他还活着。
+
+「迪格比·格罗特这件事足够上绞架了，斯蒂尔。」律师说。可吉姆没有答话。迪格比·格罗特会怎么个死法，他自有主意。
+
+## XLIV / 四十四
+
+===Original===
+The lawyer explained his presence without preliminary, and Jim listened moodily.
+
+“I came with them myself because I know the place,” said Mr. Salter, looking at Jim anxiously. “You look ghastly, Steele. Can’t you lie down and get some sleep?”
+
+“I feel that I shall never sleep until I have got my hand on Digby Groat. What was it you saw in the paper? Tell me again. How did they know it was Villa?”
+
+“By a receipt in his pocket,” replied Salter. “It appears that Villa, probably acting on behalf of Digby Groat, had purchased from Maxilla, the Brazilian gambler, his yacht, the *Pealigo*﻿—”
+
+Jim uttered a cry.
+
+“That is where he has gone,” he said. “Where is the *Pealigo*?”
+
+===Chinese===
+律师开门见山，没一句寒暄就说明了自己为何在此，吉姆闷闷地听着。
+
+「我是亲自跟他们来的，因为这地方我认得。」索尔特先生说，一边焦急地打量着吉姆。「你脸色难看极了，斯蒂尔。就不能躺下睡一会儿么？」
+
+「不亲手抓住迪格比·格罗特，我怕是再也睡不成了。你在报上看到的是什么来着？再给我讲一遍。他们是怎么认出那是比利亚的？」
+
+「凭他口袋里的一张收据。」索尔特答道。「看来比利亚多半是替迪格比·格罗特出面，从巴西赌徒马克西拉（Maxilla）手里买下了他的游艇「皮亚里戈号」——」
+
+吉姆叫出了声。
+
+「他上那儿去了。」他说。「皮亚里戈号现在在哪儿？」
+
+===Original===
+“That I have been trying to find out,” replied the lawyer, shaking his head, “but nobody seems to know. She left Havre a few days ago, but what her destination was, nobody knows. She has certainly not put in to any British port so far as we can ascertain. Lloyd’s were certain of this, and every ship, whether it is a yacht, a liner, or a cargo tramp, is reported to Lloyd’s.”
+
+“That is where he has gone,” said Jim.
+
+“Then she must be in port,” said old Salter eagerly. “We can telegraph to every likely place﻿—”
+
+Jim interrupted him with a shake of his head.
+
+===Chinese===
+「我一直在打听的正是这个。」律师摇着头答道，「可似乎谁也不知道。几天前它驶离了勒阿弗尔（Havre），但目的地是哪儿，无人知晓。就我们所能查明，它肯定没有靠泊过任何英国港口。这一点劳合社（Lloyd’s）可以打包票——无论游艇、邮轮还是不定期货船，每一条船的动向都会报到劳合社。」
+
+「他上那儿去了。」吉姆说。
+
+「那它准是还泊在港里。」老索尔特急切地说。「我们可以给每一处可能的港口都拍电报——」
+
+吉姆摇了摇头，打断了他。
+
+===Original===
+“Bronson would land on the water and sink the machine. It is a very simple matter,” he said. “I have been in the sea many times and there is really no danger, if you are provided with life-belts, and are not strapped to the seat. It is foul luck your not coming before.”
+
+He walked wearily from the comfortable parlour of the inn where the conversation had taken place.
+
+“Do you mind if I am alone for a little while? I want to think,” he said.
+
+He turned as he was leaving the room.
+
+“In order not to waste time, Mr. Salter,” he said quietly, “have you any influence with the Admiralty? I want the loan of a seaplane.”
+
+Mr. Salter looked thoughtful.
+
+===Chinese===
+「布朗森会把飞机降落到水面上，再把机器沉掉。这不过是举手之劳的事。」他说。「我落过许多回海，只要备有救生衣、人没被绑在座位上，其实毫无危险。你们没能早来一步，真是倒霉透顶。」
+
+他疲惫地走出客栈那间舒适的客厅——方才这番话就是在那里说的。
+
+「让我一个人待一会儿，行吗？我要想一想。」他说。
+
+正要出门，他又回转身来。
+
+「为了不耽搁工夫，索尔特先生，」他轻声说，「您在海军部（the Admiralty）说得上话么？我想借一架水上飞机。」
+
+索尔特先生露出了深思的神情。
+
+===Original===
+“That can be fixed,” he said. “I will get on to the phone straight away to the Admiralty and try to get the First Sea Lord. He will do all that he can to help us.”
+
+Whilst the lawyer telephoned, Jim made a hasty meal. The pace had told on him and despair was in his heart.
+
+The knowledge that Digby Groat would eventually be brought to justice did not comfort him. If Eunice had only been spared he would have been content to see Digby make his escape, and would not have raised his hand to stop him going. He would have been happy even if, in getting away, the man had been successful in carrying off the girl’s fortune. But Eunice was in his wicked hands and the thought of it was unendurable.
+
+===Chinese===
+「这事好办。」他说。「我这就打电话给海军部，设法接通第一海务大臣（First Sea Lord）。凡是他帮得上的，他都会帮。」
+
+律师打电话的当口，吉姆匆匆吃了一餐。这一连串的奔忙拖垮了他，绝望沉甸甸地压在心头。
+
+即便明知迪格比·格罗特终有一天会被绳之以法，也不能给他丝毫安慰。只要尤妮丝能逃过这一劫，哪怕眼睁睁看着迪格比远走高飞，他也心甘情愿，绝不会抬一根手指去拦。就算那人脱身之际连姑娘的财产一并卷走，他也不会计较。可尤妮丝此刻正攥在那恶人手里，这个念头令他无法忍受。
+
+===Original===
+He was invited by the local police-sergeant to step across to the little lockup to interview the man Masters, who was under arrest, and as Mr. Salter had not finished telephoning, he crossed the village street and found the dour man in a condition of abject misery.
+
+“I knew he’d bring me into this,” he wailed, “and me with a wife and three children and not so much as a poaching case against me! Can’t you speak a word for me, sir?”
+
+Jim’s sense of humour was never wholly smothered and the cool request amused him.
+
+“I can only say that you tried to strangle me,” he said. “I doubt whether that good word will be of much service to you.”
+
+“I swear I didn’t mean to,” pleaded the man. “He told me to put the rope round your shoulders and it slipped. How was I to know that the lady wasn’t his wife who’d run away with you?”
+
+===Chinese===
+当地警察所的巡佐请他移步到那间小拘留所，见一见在押的马斯特斯；索尔特先生的电话还没打完，他便独自穿过村街，发现那个阴沉的汉子正一副愁苦不堪的可怜相。
+
+「我早知道他会把我拖进这号事里。」他哭丧着说，「我上有老婆、下有三个孩子，从前连桩偷猎的官司都没沾过！您就不能替我说句好话么，先生？」
+
+吉姆的幽默感从不曾完全泯灭，这个大言不惭的请求倒把他逗乐了。
+
+「我能说的只是：你想要勒死我。」他说。「这句好话能帮你多大忙，我可拿不准。」
+
+「我赌咒，我原先没那个意思。」那人央告道。「是他叫我把绳子套上您的肩膀，谁知绳子滑了。我哪知道那位太太不是跟您私奔出来的他家娘子？」
+
+===Original===
+“So that is the story he told you?” said Jim.
+
+“Yes, sir,” the man said eagerly. “I pointed out to Mr. Groat that the lady hadn’t a wedding-ring, but he said that he was married all right and he was taking her to sea﻿—”
+
+“To sea?”
+
+Masters nodded.
+
+“That’s what he said, sir﻿—he said she wasn’t right in her head and the sea voyage would do her a lot of good.”
+
+Jim questioned him closely without getting any further information. Masters knew nothing of the steamer on which Digby and his “wife” were to sail, or the port at which he would embark.
+
+===Chinese===
+「他跟你说的是这么一套？」吉姆道。
+
+「是这么一套，先生。」那人忙不迭地说。「我还向格罗特先生指出，那位太太手上没戴结婚戒指，可他咬定自己确已完婚，正要带她出海——」
+
+「出海？」
+
+马斯特斯点了点头。
+
+「他正是这么说的，先生——他说她脑子不大正常，出海走一趟能治好她许多病。」
+
+吉姆细细盘问了一通，再没有问出别的。迪格比要带着他的「太太」搭乘哪条轮船、从哪个港口上船，马斯特斯一概不知。
+
+===Original===
+Outside the police station Jim interviewed the sergeant.
+
+“I don’t think this man was any more than a dupe of Groat’s,” he said, “and I certainly have no charge to make against him.”
+
+The sergeant shook his head.
+
+“We must hold him until we have had the inquest on the Spaniard,” he said, and then, gloomily, “To think that I had a big case like this right under my nose and hadn’t the sense to see it!”
+
+Jim smiled a little sadly.
+
+“We have all had the case under our noses, sergeant, and we have been blinder than you!”
+
+===Chinese===
+在警察所外面，吉姆同巡佐谈了谈。
+
+「依我看，这人不过是上了格罗特的当、被他当枪使罢了。」他说，「我是绝不会对他提出什么控告的。」
+
+巡佐摇了摇头。
+
+「在对那个西班牙人的验尸审讯有了结果之前，我们只好先押着他。」他说完，又阴郁地补了一句：「想想吧，这么大一桩案子就摆在我眼皮子底下，我竟没那个眼力看出来！」
+
+吉姆笑了笑，笑意里带着些怅然。
+
+「这案子一直就压在我们大家鼻子底下，巡佐，我们这些人，瞎得比你还厉害呢！」
+
+---
+
+===Original===
+The threat of a renewed dose of the drug had been sufficient to make Eunice acquiescent. Resistance, she knew, was useless. Digby could easily overpower her for long enough to jab his devilish needle into her arm.
+
+She had struggled at first and had screamed at the first prick from the needlepoint. It was that scream Jim had heard.
+
+“I’ll go with you; I promise you I will not give you any trouble,” she said. “Please don’t use that dreadful thing again.”
+
+Time was pressing and it would be easier to make his escape if the girl did not resist than if she gave him trouble.
+
+The propeller was ticking slowly round when they climbed into the fuselage.
+
+===Chinese===
+再挨一针那种药的威胁，已足以叫尤妮丝屈服。她知道反抗是无用的：迪格比不费什么力气就能按住她，腾出工夫把那支魔鬼似的针头扎进她的胳膊。
+
+起初她挣扎过，针尖头一下刺进去时她尖叫了一声。吉姆听见的就是那一声尖叫。
+
+「我跟你走，我答应你，绝不给你添麻烦。」她说。「求你，别再用那可怕的东西了。」
+
+时间紧迫，姑娘若不抵抗、不来搅局，他脱身也要容易得多。
+
+他们爬进机舱时，螺旋桨正慢悠悠地转着圈。
+
+===Original===
+“There is room for me, señor. There must be room for me!”
+
+Digby looked down into the distorted face of the Spaniard who had come running after him.
+
+“There is no room for you, Fuentes,” he said. “I have told you before. You must get away as well as you can.”
+
+“I am going with you!”
+
+To Digby’s horror, the man clung desperately to the side of the fuselage. Every moment was increasing their peril, and in a frenzy he whipped out his pistol.
+
+===Chinese===
+「有我的位子，先生。一定得有我的位子！」
+
+迪格比俯视着那个一路追跑过来的西班牙人扭曲的脸。
+
+「没有你的位子，富恩特斯。」他说。「我早跟你说过。你自己想法子逃命去吧。」
+
+「我就跟你走！」
+
+迪格比惊骇地看到，那人拼死扒住机身一侧不撒手。每拖一刻，险情便添一分，他狂乱之下唰地拔出了手枪。
+
+===Original===
+“Let go,” he hissed, “or I’ll kill you,” but still the man held on.
+
+There were voices coming from the lower path, and, in his panic, Digby fired. He saw the man crumple and fall and yelled to Bronson:
+
+“Go, go!”
+
+Eunice, a horrified spectator, could only stare at the thing which had been Digby Groat, for the change which had come over him was extraordinary. He seemed to have shrunk in stature. His face was twisted, like a man who had had a stroke of paralysis.
+
+===Chinese===
+「松手，」他嘶声狠道，「不然我毙了你。」可那人仍死抓着不放。
+
+下面的小径上传来人声，迪格比慌了神，扣动了扳机。他眼见那人瘫软倒下，便冲布朗森大喊：
+
+「走，走！」
+
+尤妮斯这个吓呆了的旁观者，只能怔怔盯住那个曾经是迪格比·格罗特的东西——他身上发生的变化实在非同小可。他仿佛整矮了一截，脸也扭歪了，活像个中了风的人。
+
+===Original===
+She thought this was the case, but slowly he began to recover.
+
+He had killed a man! The horror of this act was upon him, the fear of the consequence which would follow overwhelmed him and drove him into a momentary frenzy. He had killed a man! He could have shrieked at the thought. He, who had so carefully guarded himself against punishment, who had manoeuvred his associates into danger, whilst he himself stood in a safe place, was now a fugitive from a justice which would not rest until it had lain him by the heel.
+
+And she had seen him, she, the woman at his side, and would go into the box and testify against him! And they would hang him! In that brick-lined pit of which Jim Steele had spoken. All these thoughts flashed through his mind in a second, even before the machine left the ground, but with the rush of cold air and the inevitable exhilaration of flight, he began to think calmly again.
+
+===Chinese===
+她当真以为他中了风，可他又慢慢缓了过来。
+
+他杀了人！这桩罪行的恐怖攫住了他，对随之而来的后果的恐惧将他吞没，逼得他一时陷进癫狂。他杀了人！单是这么一想，他就要尖声叫出来。他——这个处处小心不让自己沾上刑责、惯于把同伙设计送进险地而自己稳站安全之所的人——如今成了在逃的凶犯，而那正义不将他缉拿归案，绝不肯罢休。
+
+而她看见了——她，他身边的这个女人——还会登上证人席，指证他！他们会绞死他！就在吉姆·斯蒂尔说起过的那个砖砌深坑里。这些念头一眨眼便从他脑中闪过——那时飞机还没有离地；但随着扑面的冷风和飞行必然带来的振奋，他又渐渐冷静下来，恢复了思考。
+
+## XLV / 四十五
+
+===Original===
+
+Bronson had killed him, that was the comforting defence. Bronson, who was now guiding him to safety, and who would, if necessary, give his life for him. Bronson should bear the onus of that act.
+
+They were well up now, and the engines were a smooth *b‑r‑r!* of sound. A night wind was blowing and the plane rocked from side to side. It made the girl feel a little sick, but she commanded her brain to grow accustomed to the motion, and after a while the feeling of nausea wore off.
+
+They could see the sea now. The flashing signals of the lighthouses came from left and right. Bristol, a tangle of fiery spots, lay to their left, and there were tiny gleams of light on the river and estuary.
+
+They skirted the northern shore of the Bristol Channel and headed west, following the coastline. Presently the machine turned due south, leaving behind them the land and its girdle of lights. Twenty minutes later Bronson fired his signal pistol. A ball of brilliant green fire curved up and down and almost immediately, from the sea, came an answering signal. Digby strapped the girl’s life-belt tighter, and saw to the fastening of his own.
+
+“Fix my belt.” It was Bronson shouting through the telephone, and Digby, leaning forward, fastened the life-belt about the pilot’s waist. He fastened it carefully and added a stout strap, tying the loose end of the leather in a knot.
+
+Down went the machine in a long glide toward the light which still burnt, and now the girl could see the outlines of the graceful yacht and the green and red lights it showed.
+
+===Chinese===
+
+是布朗森杀了他——这就是那句聊以自慰的辩词。布朗森此刻正领着他飞向安全之地，必要时甘愿为他舍出性命。这笔血债，就让布朗森去背负吧。
+
+此刻他们已升上高空，引擎的声响化作平稳的一串「噗噗」声。夜风劲吹，机身左右摇摆。姑娘觉得有点恶心，但她强令自己的头脑习惯这种颠簸，过了一阵，晕眩感便退去了。
+
+现在他们望得见大海了。左右两侧都传来灯塔闪烁的信号。布里斯托尔像一团纠结的火点，躺在他们左翼，河面与河口上闪着细碎的微光。
+
+他们掠过布里斯托尔海峡的北岸，循着海岸线向西飞去。不多时，机身转向正南，把陆地和陆地那一圈灯环抛在了身后。二十分钟后，布朗森打出信号枪。一团璀璨的绿火划着弧线腾起又落下；几乎同时，海面上传来了回应的信号。迪格比把姑娘的救生带勒紧了些，又把自己那条系牢。
+
+「把我的带子系上。」是布朗森在传话筒里喊。迪格比俯身向前，把救生带系上飞行员的腰。他系得非常仔细，还另添了一条结实的皮带，把皮革的松头打成了结。
+
+机身一沉，长长的滑翔直向那点仍在燃烧的灯光降去；这时姑娘已能看清那艘秀美游艇的轮廓，以及艇上亮出的红绿两色灯。
+
+===Original===
+
+They made a circle, coming lower and lower every second, until they were spinning about the yacht not more than a dozen feet from the sea. Bronson shut off his engines and brought the machine upon the water, less than fifty feet from the waiting boat.
+
+Instantly the aeroplane sank under them, leaving them in the sea. It was a strange sensation, thought the girl, for the water was unusually warm.
+
+She heard a shriek and turned, and then Digby caught her hand.
+
+“Keep close to me,” he said in a whimpering voice; “you might be lost in the darkness.”
+
+She knew that he was thinking of himself. A light flared from the oncoming boat, and she looked round. In spite of herself, she asked:
+
+“Where is the man?”
+
+===Chinese===
+
+他们兜了个圈子，一秒比一秒降得更低，直到围着游艇盘旋，离海面不过十几英尺。布朗森关掉引擎，让机身落到水面上，离那只等候的小艇不到五十英尺。
+
+转眼间飞机便在他们身下沉没，把他们撂进了海里。这感觉真怪，姑娘心想，因为海水暖得出奇。
+
+她听见一声惨叫，回过头去，这时迪格比一把攥住了她的手。
+
+「贴紧我。」他用带着哭腔的声音说，「黑暗里你会走失的。」
+
+她知道他惦记的是他自己。驶来的小艇上亮起一盏灯，她四下张望，不由得问道：
+
+「那个人呢？」
+
+===Original===
+
+Bronson was nowhere in sight. Digby did not trouble to turn his head or answer. He reached up and gripped the gunwale of the boat and in a minute Eunice was lifted out of the water. She found herself in a small cutter which was manned by brown-faced men, whom she thought at first were Japanese.
+
+“Where is Bronson?” she asked again in a panic, but Digby did not reply. He sat immovable, avoiding her eyes, and she could have shrieked her horror. Bronson had gone down with the aeroplane! The strap which Digby had fastened about his waist, he had cunningly attached to the seat itself, and had fastened it so that it was impossible for the pilot to escape.
+
+He was the first up the gangway on to the white deck of the yacht, and turning, he offered his hand to her.
+
+“Welcome to the *Pealigo*,” he said in his mocking voice.
+
+Then it was not fear that had kept him silent. She could only look at him.
+
+===Chinese===
+
+哪儿也看不见布朗森的影子。迪格比懒得回头，也懒得回答。他伸手抓住小艇的舷缘，转眼间尤妮斯就被从水里拉了上去。她发现自己坐在一条小艇上，操艇的是些棕色面孔的汉子，起初她还以为是日本人。
+
+「布朗森在哪儿？」她又惊慌地问了一遍，迪格比却不答。他一动不动地坐着，避开她的目光，她简直要惊叫出声。布朗森跟飞机一同沉下去了！迪格比系在他腰上的那条皮带，早被他狡诈地拴在了座椅上，而且系得让飞行员根本无从脱身。
+
+他第一个登上舷梯，走上游艇白色的甲板，回过身来向她伸出手。
+
+「欢迎登上皮亚里戈号。」他用他那讥诮的腔调说。
+
+这么说，方才让他缄口不言的并不是恐惧。她只能怔怔地望着他。
+
+===Original===
+
+“Welcome to the *Pealigo*, my little bride,” he said, and she knew that the man who had not hesitated to murder his two comrades in cold blood would have no mercy on her.
+
+A white-coated stewardess came forward, and said something in a language which Eunice did not understand. She gathered that the woman was deputed to show her the way to the cabin. Glad to be free from the association of Digby, she passed down the companionway, through a lobby panelled in rosewood, into a cabin, the luxury of which struck her, even though her nerves were shattered, and she was incapable of taking an interest in anything outside the terrible fact that she was alone on a yacht with Digby Groat.
+
+Extravagance had run riot here, and the Brazilian must have lavished a fortune in the decoration and appointments.
+
+The saloon ran the width of the ship and was as deep as it was broad. Light was admitted from portholes cunningly designed, so that they had the appearance of old-fashioned casement windows. A great divan, covered in silk, ran the length of the cabin on one side, whilst the other was occupied by a silver bedstead, hung with rose silk curtains. Rose-shaded lights supplied the illumination, and the lamps were fashioned like torches and were held by beautiful classical figures placed in niches about the room.
+
+She came to the conclusion that it was a woman’s room and wondered if there were any other women on board but the stewardess. She asked that woman, but apparently she knew no English, and the few words in Spanish which she had learnt did not serve her to any extent.
+
+===Chinese===
+
+「欢迎登上皮亚里戈号，我的小新娘。」他说。她心里明白：这个连自己的两个同伙都毫不迟疑、冷血杀害的人，对她也决不会有半分怜悯。
+
+一位白衣女侍走上前来，用尤妮斯听不懂的语言说了几句。她猜这女人是奉命引她去舱房的。能摆脱迪格比的纠缠再好不过，她顺着升降口的梯子走下去，穿过一间镶着花梨木壁板的门厅，走进一间舱房。尽管她神经已经崩溃，尽管除了「自己与迪格比·格罗特单独待在一艘游艇上」这个可怕的事实，她对什么都提不起兴致，这舱房的奢华仍令她震动。
+
+这里的奢华泛滥无度，那位巴西船主在装潢陈设上一定一掷千金。
+
+这间大厅横贯船身的全宽，进深与宽度相当。光线从设计巧妙的舷窗透入，那些舷窗看上去就像老式的竖铰窗。一侧沿舱壁通长摆着一张罩着丝绸的长沙发，另一侧则是一张银床，悬着玫瑰色丝幔。照明用的是罩着玫瑰色灯罩的灯，灯盏塑成火炬模样，由嵌在四壁壁龛里的美丽古典人像擎着。
+
+她断定这是一间女人的房间，心里纳闷船上除了那女侍之外还有没有别的女人。她问那女人，可对方显然不懂英语，而她学过的那几句西班牙语也全然派不上用场。
+
+===Original===
+
+The suite was complete, she discovered, for behind the heavy silken curtains at the far end of the cabin there was a door which gave to a small sitting-room and a bathroom. It must be a woman’s. In truth, it was designed especially by Señor Maxilla for his own comfort.
+
+Lying on the bed was a complete change of clothing. It was brand-new and complete to the last detail. Digby Groat could be very thorough.
+
+She dismissed the woman, and bolting the door, made a complete change, for the third time since she had left Grosvenor Square.
+
+The boat was under way now. She could feel the throb of its engines, and the slight motion that it made in the choppy sea. The *Pealigo* was one of the best sea boats afloat, and certainly one of the fastest yachts in commission.
+
+She had finished her changing when a knock came at the door and she opened it to find Digby standing on the mat.
+
+===Chinese===
+
+她发现这套舱房一应俱全，因为舱房尽头厚厚的丝帘后面有一扇门，通向一间小起居室和一间浴室。这一定是女人用的房间。其实，这是马克西拉先生特意为自己的舒适设计的。
+
+床上放着一整套换洗衣裳，崭新崭新的，直到最后一处细节都齐备。迪格比·格罗特做起事来可以非常周全。
+
+她打发走那女人，闩上门，从头到脚换了一身——自离开格罗夫纳广场以来，这已是第三回。
+
+船已经开动了。她能觉出引擎的震动，觉出船在浪头起伏的海面上轻微的摇晃。皮亚里戈号是当今海上航船中最耐浪的之一，也确实是现役游艇中最快的之一。
+
+她刚换好衣裳，门上便响起敲门声；她开了门，只见迪格比站在门垫上。
+
+===Original===
+
+“You had better come and have some dinner,” he said. He was quite his old self, and whatever emotions had disturbed him were now completely under control.
+
+She shrank back and tried to close the door, but now he was not standing on ceremony. Grasping her arm roughly, he dragged her out into the passage.
+
+“You’re going to behave yourself while you’re on this ship,” he said. “I’m master here, and there is no especial reason why I should show you any politeness.”
+
+“You brute, you beast!” she flamed at him, and he smiled.
+
+“Don’t think that because you’re a woman it is going to save you anything in the way of punishment,” he warned her. “Now be sensible and come along to the dining-saloon.”
+
+“I don’t want to eat,” she said.
+
+===Chinese===
+
+「你最好来吃点晚饭。」他说。他又完全是老样子了，方才搅扰他的无论什么情绪，如今都已收束得服服帖帖。
+
+她缩身后退，想关上门，可这会儿他不讲客套了。他粗鲁地抓住她的胳膊，把她拖进走廊。
+
+「在这条船上，你给我放规矩点。」他说，「这里我做主，我没有丝毫理由要对你讲礼数。」
+
+「你这恶棍，你这畜生！」她冲他发起火来，他却微微一笑。
+
+「别以为你是个女人，就能在受罚上讨到什么便宜。」他警告她，「放聪明点，跟我上餐厅去。」
+
+「我不想吃东西。」她说。
+
+===Original===
+
+“You will come into the dining-saloon whether you want to or not.”
+
+The saloon was empty save for the two and a dark-skinned waiter, and, like her own cabin, it was gorgeously decorated, a veritable palace in miniature, with its dangling electrolier, its flowers, and its marble mantelpiece at the far end.
+
+The table was laid with a delicious meal, but Eunice felt she would choke if she took a morsel.
+
+“Eat,” said Digby, attacking the soup which had been placed before him.
+
+She shook her head.
+
+“If you don’t,” and his eyes narrowed, “if you don’t, my good soul, I will find a way of making you eat,” he said. “Remember,” he put his hand in his pocket, pulled out the hateful little black case (it was wet, she noticed) and laid it on the table, “at any rate, you will be obedient enough when I use this!”
+
+===Chinese===
+
+「不管你想不想，你都得进餐厅。」
+
+餐厅里除了他们二人，只有一个黑皮肤侍者；同她那间舱房一样，这里也装点得富丽堂皇，俨然一座微缩的宫殿——垂悬的吊灯、四处的鲜花，还有尽头那座大理石壁炉。
+
+桌上摆好了一席美餐，可尤妮斯觉得，一口下去自己都会噎住。
+
+「吃。」迪格比说着，动手喝起摆在他面前的汤。
+
+她摇了摇头。
+
+「你要是不吃，」他眯起眼睛，「你要是不吃，我的好人儿，我自有法子叫你吃下去。」他说。「记住，」他把手伸进口袋，掏出那只可恶的小黑盒（她注意到盒子是湿的），搁在桌上，「不管怎样，等我用上这家伙，你准会乖乖听话！」
+
+===Original===
+
+She picked up her spoon meekly and began to drink the soup, and he watched her with an amused smile.
+
+She was surprised to find how hungry she was, and made no attempt to deny the chicken en casserole, nor the sweet that followed, but resolutely she refused to touch the wine that the steward poured out for her, and Digby did not press her.
+
+“You’re a fool, you know, Eunice.” Digby lit a cigar without asking permission, and leaning back in his chair, looked at her critically. “There is a wonderful life ahead for you if you are only intelligent. Why worry about a man like Steele? A poor beggar, without a penny in the world﻿—”
+
+“You forget that I have no need of money, Mr. Groat,” she said with spirit. Any reference to Jim aroused all that was savage in her. “I have not only the money which you have not stolen from my estate, but when you are arrested and in prison, I shall recover all that you have now, including this yacht, if it is yours.”
+
+Her answer made him chuckle.
+
+“I like spirit,” he said. “You can’t annoy me, Eunice, my darling. So you like our yacht﻿—our honeymoon yacht?” he added.
+
+===Chinese===
+
+她温顺地拿起汤匙，开始喝汤，他则带着觉得有趣的笑意望着她。
+
+她惊讶地发现自己竟那么饿，那道炖鸡和随后的甜点都来者不拒，可侍者为她斟的酒她坚决不碰，迪格比也没有勉强她。
+
+「你是个傻瓜，知道吗，尤妮斯。」迪格比也不问一声，自顾自点上一支雪茄，往椅背上一靠，用挑剔的眼光打量她。「只要你脑子活络些，眼前有的是美妙的日子。何必为一个斯蒂尔那样的男人操心？一个穷要饭的，天底下连一个便士也没有——」
+
+「你忘了，我根本不需要钱，格罗特先生。」她气性十足地说。任何提到吉姆的话，都会唤起她全部的野性。「我不但握有你还没能从我产业里偷走的那些钱，等你被捕下狱，你如今占着的一切我都要追回来，包括这艘游艇——如果它真是你的话。」
+
+她的回答倒引得他咯咯直笑。
+
+「我就喜欢有脾气的。」他说，「你气不着我，尤妮斯，我的宝贝。这么说，你喜欢咱们这条船——咱们的蜜月游艇？」他又添了一句。
+
+===Original===
+
+To this she made no reply.
+
+“But suppose you realized how much I love you”﻿—he leant over and caught her hand in both of his and his eyes devoured her. “Suppose you realize that, Eunice, and knew I would give my life﻿—my very soul﻿—to make you happy, wouldn’t that make a difference?”
+
+“Nothing would make a difference to my feelings, Mr. Groat,” she said. “The only chance you have of earning my gratitude is to put in at the nearest port and set me ashore.”
+
+“And where do I set myself?” he asked coolly. “Be as intelligent as you are beautiful, Eunice. No, no, I shall be very glad to make you happy so long as I get a little of the happiness myself, but I do not risk imprisonment and death﻿—” He shivered, and hated himself that he had been surprised into this symptom of fear, and hated her worse for having noticed it.
+
+“Where are we going?” she asked.
+
+“We are bound for South America,” said Digby, “and it may interest you to learn that we are following a track which is not usually taken by the South American traffic. We shall skirt Ireland and take what the mariners call the western ocean route, until we are within a thousand miles of Long Island, when we shall turn due south. By this way we avoid being sighted by the American ships, and we also avoid﻿—” The man who came in at that moment, Eunice thought, must be the captain.
+
+===Chinese===
+
+对这话她不作回答。
+
+「可要是你明白我有多爱你呢？」——他探过身来，双手把她的一只手攥住，那双眼睛几乎要把她吞了下去。「要是你明白了这一点，尤妮斯，知道我肯舍出性命——舍出灵魂——来让你幸福，难道那也不会让你改观吗？」
+
+「什么都改变不了我的心意，格罗特先生。」她说，「你想赢得我的感激，唯一的指望就是在最近的港口靠岸，把我送上岸去。」
+
+「那把我自己安顿到哪儿去？」他冷冷地问。「让你的头脑也像你的容貌一样出众吧，尤妮斯。不，不，只要我自己也能分到一点甜头，我是很乐意让你幸福的，可我不肯拿监禁和死亡去冒险——」他打了个寒噤，恨自己竟猝不及防露出这副怯态，更恨她把这看在了眼里。
+
+「我们要去哪儿？」她问。
+
+「我们的目的地是南美洲。」迪格比说，「也许你有兴趣知道，我们走的这条航线，开往南美的船只通常是不走的。我们将掠过爱尔兰，走水手们所说的『西大洋航线』，直到距长岛不足一千英里，再转向正南。这样既躲得开美国船只的望哨，我们也躲得开——」这时走进来的那个人，尤妮斯想，准是船长。
+
+===Original===
+
+He wore three rings of gold about his wrist, but he was not her ideal of a seaman. Undersized, lame in one foot, his parchment face and stiff black hair almost convinced her that this was a Japanese boat after all.
+
+“You must meet the captain,” said Digby, introducing him, “and you had better make friends with him.”
+
+Eunice thought that the chances of her making friends with that uncompromising little man were remote.
+
+“What is it, captain?” asked Digby in Portuguese.
+
+“We have just picked up a wireless; I thought you’d like to see it.”
+
+===Chinese===
+
+他腕上套着三只金环，可他全然不是她理想中水手的模样。个子矮小，一只脚跛着，那张羊皮纸似的脸和一头硬邦邦的黑发，几乎让她认定这终究是条日本船。
+
+「你得见见船长。」迪格比介绍道，「你最好跟他交个朋友。」
+
+尤妮斯觉得，自己要同那个不容分说的小个子交上朋友，机会实在渺茫。
+
+「什么事，船长？」迪格比用葡萄牙语问。
+
+「我们刚收到一份无线电报；我想您该看一看。」
+
+===Original===
+
+“I had forgotten we had wireless,” said Digby as he took the message from the man’s hand.
+
+It was ill-spelt, having been written by a Brazilian who had no knowledge of English and had set down the message letter by letter as he received it. Slipping the errors of transmission, Digby read:
+
+> “To all ships westward, southward, and homeward bound. Keep a sharp look out for the yacht *Pealigo* and report by wireless, position and bearing, to Inspector Rite, Scotland Yard.”
+
+Eunice did not understand what they were talking about, but she saw a frown settle on Digby’s forehead, and guessed that the news was bad. If it was bad for him, then it was very good for her, she thought, and her spirits began to rise.
+
+“You had better go to bed, Eunice,” said Digby. “I want to talk to the captain.”
+
+===Chinese===
+
+「我都忘了咱们船上有无线电。」迪格比说着，从那人手里接过电报。
+
+电文拼写错讹百出——收电的巴西人不懂英语，是照着字母一个一个记下来的。迪格比略过传抄的错误，读道：
+
+> 「致所有西行、南行及返航英国的船只：密切搜索游艇皮亚里戈号，一经发现，立即以无线电报告其方位与航向，呈苏格兰场赖特探长。」
+
+尤妮斯听不懂他们在说些什么，可她看见一道愁纹落上迪格比的额头，猜到这消息不妙。于他不利，便是于她大吉，她想，精神也随之振作起来。
+
+「你最好去睡吧，尤妮斯。」迪格比说，「我要跟船长谈谈。」
+
+===Original===
+
+She rose, and only the captain rose with her.
+
+“Sit down,” said Digby testily. “You are not here to do the honours to Mrs. Digby Groat.”
+
+She did not hear the last words, for she was out of the saloon as quickly as she could go. She went back to her own cabin, shut the door, and put up her hand to shoot home the bolt, but while she had been at dinner somebody had been busy. The bolt was removed and the key of the door was gone!
+
+===Chinese===
+
+她站起身，随她起立的只有船长一人。
+
+「坐下。」迪格比不耐烦地说，「用不着你对迪格比·格罗特太太尽什么地主之谊。」
+
+最后那几个字她没有听见，因为她早已飞快地出了餐厅。她回到自己的舱房，关上门，抬手要推上门闩，却发现趁她吃饭的当口有人动过了手脚——门闩被卸了下来，门上的钥匙也不见了！
+
+## XLVI / 四十六
+
+===Original===
+Eunice stared at the door. There was no mistake. The bolts had recently been removed and the raw wood showed where the screws had been taken out.
+
+The *Pealigo* was rolling now, and she had a difficulty in keeping her balance, but she made her way round the cabin, gathering chairs, tables, everything that was movable, and piling them up against the door. She searched the drawers of the bureau for some weapon which might have been left by its former occupant, but there was nothing more formidable than a golden-backed hairbrush which the plutocratic Maxilla had overlooked.
+
+The bathroom yielded nothing more than a long-handled brush, whilst her sitting-room made no return for her search.
+
+She sat watching the door as the hours passed, but no attempt was made to enter the cabin. A bell rang at intervals on the deck: she counted eight. It was midnight. How long would it be before Digby Groat came?
+===Chinese===
+尤妮斯死死盯着那扇门。没有弄错。门闩是新近拆去的，螺丝起出的地方露出白生生的木茬。
+
+皮亚里戈号（*Pealigo*）此刻摇晃起来，她连站稳都吃力，却还是扶着东西绕舱一周，把椅子、桌子，一切搬得动的物件统统收拢来，堆在门后。她翻遍了写字台的抽屉，想找一件前任船主可能落下的家伙，可翻来翻去，只有一把金背发刷还算唬人——那是豪阔的马克西拉（Maxilla）漏下的。
+
+浴室里也只寻出一把长柄刷子，至于外间的客厅，更搜不出半点东西。
+
+她坐着盯住那扇门，钟点一个一个过去，却始终没有人来动这扇门。甲板上的钟声隔一阵敲一回：她数到八下。已是午夜。还要多久，迪格比·格罗特才会来？
+
+===Original===
+At that moment a pale-faced Digby Groat, his teeth chattering, sat in the cabin of the wireless operator, reading a message which had been picked up. Part was in code, and evidently addressed to the Admiralty ships cruising in the vicinity, but the longer message was in plain English and was addressed:
+
+> “To the chief officers of all ships. To the Commanders of H.M. ships: to all Justices of the Peace, officers of the police Great Britain and Ireland. To all Inspectors, sub-inspectors of the Royal Irish Constabulary:
+> “Arrest and detain Digby Groat, height five foot nine, stoutly built, complexion sallow, had small moustache but believed to have shaven. Speaks Spanish, French, Portuguese, and is a qualified surgeon and physician, believed to be travelling on the S.Y. *Pealigo*, No. XVM. This man is wanted on a charge of wilful murder and conspiracy; a reward of five thousand pounds will be paid by Messrs. Salter & Salter, Solicitors, of London, for his arrest and detention. Believe he has travelling with him, under compulsion, Dorothy Danton, age 22. Groat is a dangerous man and carries firearms.”
+
+The little captain of the *Pealigo* took the thin cigar from his teeth and regarded the grey ash attentively, though he was also looking at the white-faced man by the operator’s side.
+===Chinese===
+就在此时，脸色惨白的迪格比·格罗特正牙齿打战，坐在无线电报务员的舱室里，读着一封截获的电文。一部分是密码，显然发给在这片海域巡弋的海军部军舰，但较长的一封却是明码英文，抬头写道：
+
+> 「致所有船只的高级船员。致英王陛下各舰舰长：致大不列颠及爱尔兰全体治安法官与警务人员。致皇家爱尔兰警队全体督察、副督察：
+> 「逮捕并羁押迪格比·格罗特，身高五英尺九英寸，体格壮实，面色灰黄，原蓄小髭，据信现已剃去。通西班牙语、法语、葡萄牙语，领有外科兼内科医师资格，据信现乘蒸汽游艇皮亚里戈号，编号XVM。此人因蓄意谋杀及阴谋罪遭通缉；伦敦索尔特与索尔特律师事务所悬赏五千英镑，缉拿归案。据信有多萝西·丹顿，现年 22 岁，被其胁迫同行。格罗特系危险人物，携带枪械。」
+
+皮亚里戈号的小个子船长把细雪茄从牙间取下，端详着烟上灰白的烟灰，眼角却也在打量报务员身旁那个面无人色的男人。
+
+===Original===
+“So you see, senhor,” he said suavely, “I am in a most difficult position.”
+
+“I thought you did not speak English,” said Digby, finding his voice at last.
+
+The little captain smiled.
+
+“I read enough English to understand a reward of five thousand pounds, senhor,” he said significantly. “And if I did not, my wireless operator speaks many languages, English included, and he would have explained to me, even if I had not been able to understand the message myself.”
+
+Digby looked at him bleakly.
+
+“What are you going to do?” he asked.
+===Chinese===
+「您瞧，塞尼奥尔（senhor），」他温文尔雅地说，「我这处境可真是难办极了。」
+
+「我还当你不会说英语呢。」迪格比总算找回了自己的声音。
+
+小个子船长微微一笑。
+
+「英语嘛，我读得懂，至少五千英镑的赏格我看得明白，塞尼奥尔，」他话里有话地说。「就算我读不懂，我的报务员通晓多国语言，英语也在其列，哪怕我自己看不明白电文，他也会讲给我听的。」
+
+迪格比冷冷地望着他。
+
+「你打算怎么办？」他问。
+
+===Original===
+“That depends upon what you are going to do,” said the Brazilian. “I am no traitor to my salt, and I should like to serve you, but you readily understand that this would mean a terrible thing for me, if, knowing that you were wanted by the English police, I assisted you to make an escape? I am not a stickler for small things,” he shrugged his shoulders, “and Senhor Maxilla did much that I closed my eyes to. Women came into his calculations, but murder never.”
+
+“I am not a murderer, I tell you,” stormed Digby vehemently, “and you are under my orders. Do you understand that?”
+
+He jumped up and stood menacingly above the unperturbed Brazilian, and in his hand had appeared an ugly-looking weapon.
+
+“You will carry out my instructions to the letter, or, by God, you’ll know all about it!”
+
+But the captain of the *Pealigo* had returned to the contemplation of his cigar. He reminded Digby somewhat of Bronson, and the yellow-faced man shivered as at an unpleasant thought.
+===Chinese===
+「那要看您打算怎么办了，」巴西人说。「我领人薪水，绝无二心，也乐意伺候您，可您一定明白：倘若我明知您被英国警方通缉，还相助您脱逃，这对我岂不是塌天的祸事？我这人不拘小节，」他耸了耸肩，「塞尼奥尔·马克西拉干的种种事，我多有闭眼装看不见的时候。女人向来在他的盘算之内，杀人却从来没有。」
+
+「我告诉你，我不是杀人犯，」迪格比怒气冲冲地嚷道，「你得听我号令。你明白不明白？」
+
+他跳起身来，气势汹汹地俯临着那个不动声色的巴西人，手里不知几时多了一支样子凶恶的枪。
+
+「你给我一字不差地照吩咐办，不然，老天在上，有你好看的！」
+
+可皮亚里戈号的船长又低头端详起他的雪茄来。他让迪格比隐约想起布朗森（Bronson），这张蜡黄脸不由得一哆嗦，像是想起了什么不痛快的事。
+
+===Original===
+“It is not the first time I have been threatened with a revolver,” said the captain coolly. “Years ago when I was very young, such things might have frightened me, but today I am not young. I have a family in Brazil who are very expensive; my pay is small, otherwise I would not follow the sea and be every man’s dog to kick and bully as he wishes. If I had a hundred thousand pounds, senhor, I should settle down on a plantation which I have bought and be a happy and a silent man for the rest of my life.”
+
+He emphasized “silent,” and Digby understood.
+
+“Couldn’t you do that for a little less than a hundred thousand?” he asked.
+
+“I have been thinking the matter out very carefully. We shipmen have plenty of time to think, and that is the conclusion that I have reached, that a hundred thousand pounds would make all the difference between a life of work and a life of ease.” He was silent for a moment and then went on. “That is why I hesitated about the reward. If the radio had said a hundred thousand pounds, senhor, I should have been tempted.”
+===Chinese===
+「拿左轮枪吓唬我，这不是头一回了，」船长冷冷地说。「多年前我还很年轻的时候，这种事兴许吓得住我，可如今我不再年轻。我在巴西有一大家子人，个个花销惊人；我的薪水微薄，不然我何至于跑船，做一条人人得随意踢打作践的狗。我要是有十万英镑，塞尼奥尔，我就到我早已买下的种植园里安居度日，做一个快活人，一个守口如瓶的人，了此余生。」
+
+他把「守口如瓶」四个字咬得格外重，迪格比听懂了。
+
+「就不能便宜些，不到十万也行？」他问。
+
+「这件事我已经翻来覆去掂量得极细。我们跑船的有的是工夫想心思，我得出的结论是：十万英镑，恰是操劳一世与安逸一世的分界。」他沉默片刻，又接下去。「方才我对那笔赏格迟疑，正为此故。倘若无线电里报的是十万英镑，塞尼奥尔，我说不定真会动心。」
+
+===Original===
+Digby turned on him with a snarl.
+
+“Talk straight, will you?” he said. “You want me to pay you a hundred thousand pounds, and that is the price for carrying me to safety; otherwise you will return to port and give me up.”
+
+The captain shrugged his shoulders.
+
+“I said nothing of the sort, senhor,” he said. “I merely mentioned a little private matter in which I am glad to see you take an interest. The senhor also wishes for a happy life in Brazil with the beautiful lady he brought on board, and the senhor is not a poor man, and if it is true that the beautiful lady is an heiress, he could be richer.”
+===Chinese===
+迪格比一声低吼，猛地转向他。
+
+「有话直说，行不行？」他说。「你要我付你十万英镑，这就是送我安然脱险的价钱；要不然，你就掉头回港，把我交出去。」
+
+船长耸了耸肩。
+
+「我可一个字也没那么说，塞尼奥尔，」他说。「我不过提了一桩小小的私事，眼见您对它有了兴致，我很高兴。塞尼奥尔您不也盼着在巴西过上好日子，同您带上船来的那位漂亮太太一道？况且塞尼奥尔并非穷汉，倘若那位漂亮太太真是位女继承人，您本可以更有钱的。」
+
+===Original===
+The operator looked in. He was anxious to come back to his own cabin, but the captain, with a jerk of his head, sent him out again.
+
+He dropped his voice a tone.
+
+“Would it not be possible for me to go to the young lady and say: ‘Miss, you are in great danger, and I too am in danger of losing my liberty, what would you pay me to put a sentry outside your door; to place Senhor Digby Groat in irons, in the strongroom?’ Do you think she would say a hundred thousand pounds, or even a half of her fortune, senhor?”
+===Chinese===
+报务员探头进来。他急着回自己舱里去，船长朝外一摆头，又把他打发了出去。
+
+他把嗓音压低了一档。
+
+「要是让我到那位小姐跟前说一句：『小姐，您身陷大险，我也冒着失去自由的干系；您肯出多少钱，请我在您门外设一名哨卫，把塞尼奥尔·迪格比·格罗特戴上镣铐，关进保险库？』——塞尼奥尔，您想，她会不会一口应承十万英镑，甚至她家产的一半？」
+
+===Original===
+Digby was silent.
+
+The threat was real and definite. It was not camouflaged by any fine phrases; as plainly as the little Brazilian could state his demands, he had done so.
+
+“Very good.” Digby got up from the edge of the table where he had sat, with downcast eyes, turning this and that and the other plan over in his mind. “I’ll pay you.”
+
+“Wait, wait,” said the captain. “Because there is another alternative that I wish to put to you, senhor,” he said. “Suppose that I am her friend, or pretend to be, and offer her protection until we reach a port where she can be landed? Should we not both receive a share of the great reward?”
+
+“I will not give her up,” said Digby between his teeth. “You can cut that idea out of your head, and also the notion about putting me in irons. By God, if I thought you meant it﻿—” He glowered at the little man, and the captain smiled.
+===Chinese===
+迪格比不作声了。
+
+这威胁实实在在，毫不含糊。没有一句漂亮话遮遮掩掩；这个小个子巴西人能把开价说到多露骨，就已经说到了多露骨。
+
+「好吧。」迪格比从方才坐着的桌沿上起身，垂着眼，把这条、那条、再一条的算计在心里翻来覆去。「我付给你。」
+
+「慢着，慢着，」船长说。「因为我还有一个别的路子要摆给您，塞尼奥尔，」他说。「假如我是她的朋友，或者装作她的朋友，一路护着她，直到船进某个能让她登岸的港口呢？那笔巨额赏格，你我岂不是可以对半分了？」
+
+「我绝不交出她，」迪格比咬着牙说。「趁早把这个念头从你脑子里剜出去，还有给我上镣铐那一出，也一并忘掉。老天在上，我若当真疑你是有意的——」他狠狠瞪着那个小个子，船长只是微笑。
+
+===Original===
+“Who means anything in this horrible climate?” he said lazily. “You will bring the money tomorrow to my cabin, perhaps﻿—no, no, tonight,” he said thoughtfully.
+
+“You can have it tomorrow.”
+
+The captain shrugged his shoulders; he did not insist, and Digby was left alone with his thoughts.
+
+There was still a hope; there were two. They could not prove that he shot Fuentes, and it would be a difficult matter to pick up the yacht if it followed the course that the captain had marked for it, and in the meantime there was Eunice. His lips twisted, and the colour came into his face. Eunice! He went along the deck and down the companionway, but there was a man standing in the front of the door of the girl’s cabin, a broad-shouldered brown-faced man, who touched his cap as the owner appeared, but did not budge.
+===Chinese===
+「在这要命的世道里，谁的话当得了真？」他懒洋洋地说。「您明天把钱送到我舱里来吧，也许——不，不，就今晚。」他若有所思地说。
+
+「明天才能给你。」
+
+船长耸了耸肩，没有再坚持；迪格比独自留在那里，同满腹心思作伴。
+
+希望还有，有两条。其一，枪杀富恩特斯（Fuentes）这事他们拿不出实证；其二，游艇若照船长标定的航线走，要把它搜出来也难乎其难。而在这期间，还有尤妮斯。他的嘴唇扭了扭，脸上泛起了血色。尤妮斯！他顺着甲板走去，下了舱梯，可是姑娘的舱室门前站着一个汉子，宽肩膀，棕红脸孔，见船主来了碰了碰帽檐，人却纹丝不动。
+
+===Original===
+“Stand out of the way,” said Digby impatiently. “I want to go into that room.”
+
+“It is not permitted,” said the sailor.
+
+Digby stepped back a pace, crimson with anger.
+
+“Who gave orders that I should not pass?”
+
+“The capitano,” said the man.
+===Chinese===
+「让开，」迪格比不耐烦地说。「我要进那间屋。」
+
+「这是不许的。」水手说。
+
+迪格比退后一步，气得满脸通红。
+
+「是谁下的令，不许我过去？」
+
+「是船长（capitano）。」那人答道。
+
+===Original===
+Digby flew up the companion-ladder and went in search of the captain. He found him on the bridge.
+
+“What is this?” he began, and the captain snapped something at him in Portuguese, and Digby, looking ahead, saw a white-fan-shaped light stealing along the sea.
+
+“It is a warship, and she may be engaged in manoeuvres,” said the captain, “but she may also be looking for us.”
+
+He gave an order, and suddenly all the lights on the ship were extinguished. The *Pealigo* swung round in a semicircle and headed back the way she had come.
+
+“We can make a detour and get past her,” explained the captain, and Digby forgot the sentry at the door in the distress of this new danger.
+===Chinese===
+迪格比噔噔噔冲上舱梯，去找船长。他在舰桥上找到了人。
+
+「这是搞什么？」他刚一开口，船长便用葡萄牙语朝他厉声呵斥了一句。迪格比朝前方望去，只见一柄白扇似的光正悄悄贴着海面扫过来。
+
+「那是艘军舰，兴许是在演习，」船长说，「可它也可能正是在找我们。」
+
+他下令一声，全船灯火霎时熄灭。皮亚里戈号划出半个圆圈掉转头，朝来路开了回去。
+
+「咱们可以绕个弯，从它旁边溜过去。」船长解释道。迪格比被这新一轮凶险搅得心慌意乱，把门口那名哨卫忘到了脑后。
+
+===Original===
+Left and right wheeled the searchlight, but never once did it touch the *Pealigo*. It was searching for her, though they must have seen her lights, and now the big white ray was groping at the spot where the yacht had turned. It missed them by yards.
+
+“Where are we going?” asked Digby fretfully.
+
+“We are going back for ten miles, and then we’ll strike between the ship and Ireland, which is there.” He pointed to the horizon, where a splash of light trembled for a second and was gone.
+
+“We are losing valuable time,” said Digby fretfully.
+
+“It is better to lose time than to lose your liberty,” said the philosophical captain.
+===Chinese===
+探照灯左一扫右一扫，却始终不曾碰到皮亚里戈号。它分明是在找她——尽管对方必定看见过它的灯火——此刻那道巨大的白光正在游艇转向的地方摸索，只差几码就扫中了。
+
+「咱们这是往哪儿去？」迪格比焦躁地问。
+
+「先倒退十英里，然后从那军舰和爱尔兰之间穿过去——爱尔兰就在那边。」他指向天际，那边有一抹微光颤了一瞬，随即隐没。
+
+「咱们正白白搭上宝贵的工夫。」迪格比焦躁地说。
+
+「搭上工夫，总好过搭上自由。」这位豁达的船长说。
+
+===Original===
+Digby clutched the rail and his heart turned to water, as the searchlight of the warship again swung round. But fortune was with them. It might, as the captain said, be only a ship carrying out searchlight practice, but on the other hand, in view of the wireless messages which had been received, it seemed certain that the cruiser had a special reason for its scrutiny.
+
+It was not until they were out of the danger zone that Digby remembered the mission that had brought him to the bridge.
+
+“What do you mean by putting a man on guard outside that girl’s door?” he asked.
+
+The captain had gone to the deckhouse, and was bending over the table examining an Admiralty chart. He did not answer until Digby had repeated the question, then he looked up and straightened his back.
+
+“The future of the lady is dependent, entirely, on the fulfilment of your promise, illustrious,” he said in the flamboyant terminology of his motherland.
+===Chinese===
+军舰的探照灯再度扫过来时，迪格比紧抓栏杆，一颗心都化成了水。但运气站在他们这边。也许真如船长所说，那不过是艘操练探照灯的军舰；可另一面，想到已收到的那几通电文，这艘巡洋舰如此细究，分明是另有来由。
+
+直到驶出险区，迪格比才想起自己上舰桥来的正事。
+
+「你派个人守在那姑娘门外，算是什么意思？」他问。
+
+船长已经进了舱面室，正俯身对着桌上一张海军部海图细看。直到迪格比把问题又问了一遍，他才抬起头，直起腰。
+
+「那位小姐的前程，完完全全，系于您践诺与否，尊贵的阁下。」他用起了母国那套华艳的称谓。
+
+===Original===
+“But I promised﻿—”
+
+“You have not performed.”
+
+“Do you doubt my words?” stormed Digby.
+
+“I do not doubt, but I do not understand,” said the captain. “If you will come to my cabin I will settle with you.”
+===Chinese===
+「可我已经答应了——」
+
+「可您还没有兑现。」
+
+「你怀疑我的话？」迪格比勃然发作。
+
+「我不怀疑，只是不明白，」船长说。「您若肯赏光到我舱里来，咱们就此了结。」
+
+===Original===
+Digby thought a while; his interest in Eunice had evaporated with the coming of this new danger, and there was no reason why he should settle that night. Suppose he was captured, the money would be wasted. It would be useless to him also, but this, in his parsimonious way, did not influence him.
+
+He went down to his cabin, a smaller and less beautifully furnished one than that occupied by Eunice, and pulling an armchair to the neat little desk, he sat down to think matters over. And as the hours passed, his perspective shifted. Somehow, the danger seemed very remote, and Eunice was very near, and if any real danger came, why, there would be an end of all things, Eunice included, and his money would be of no more value to him than the spray which flapped against the closed porthole.
+
+Beneath the bureau was a small, strong safe, and this he unlocked, taking out the broad money-belt which he had fastened about his waist before he began the journey. He emptied one bulging pocket, and laid a wad of bills upon the desk. They were gold bonds of ten thousand dollar denomination, and he counted forty, put the remainder back in the pocket from whence he had taken it, and locked the belt in the safe.
+===Chinese===
+迪格比寻思了一阵；这场新凶险一来，他对尤妮斯的那点心思早已烟消云散，今晚也没有什么非结账不可的道理。他若被擒，这钱就白扔了。到那时，钱对他本人同样无用——只是他生性吝啬，这个道理偏偏说服不了他。
+
+他下到自己的舱室——比尤妮斯住的那间小些，陈设也逊色些——把一张扶手椅拖到整洁的小书桌前，坐下来把事情通盘想一遍。随着钟点过去，他心里的念头渐渐变了。不知怎么，危险显得很远很远，尤妮斯却近在咫尺；倘若真有大难临头，嘿，那便万事皆休，尤妮斯也在其列，他的钱对他将不比扑打在紧闭舷窗上的浪花更值钱。
+
+写字台底下嵌着一只坚固的小保险箱，他开了锁，取出那条动身前曾系在腰间的宽幅钱腰带。他把一只鼓鼓囊囊的口袋倒空，将一沓票据摊在桌上——都是面额一万美元的金债券。他点出四十张，余下的放回原袋，再把腰带锁进保险箱。
+
+===Original===
+It was half-past five and the grey of the new day showed through the portholes. He thrust the money in his pocket and went out to talk to the captain.
+
+He shivered in the chill wind of morning as he stepped out on the deck and made his way for’ard. The little Brazilian, a grotesque figure, wrapped in his overcoat and muffled to the chin, was standing moodily staring across the grey waste. Without a word Digby stepped up to him and thrust the bundle of notes into his hand. The Brazilian looked at the money, counted it mechanically, and put it into his pocket.
+
+“Your excellency is munificent,” he said.
+
+“Now take your sentry from the door,” said Digby sharply.
+
+“Wait here,” said the captain, and went below.
+
+He returned in a few minutes.
+===Chinese===
+五点半，新一天的灰白透进了舷窗。他把钱往衣袋里一塞，出去找船长。
+
+他踏上甲板朝船头走去，清晨的寒风冻得他一哆嗦。小个子巴西人裹着大衣，围裹到下巴，一副怪模怪样的身形，正闷闷地望着灰蒙蒙的茫茫海面。迪格比一言不发走到他跟前，把那捆票据塞进他手里。巴西人看了看钱，机械地点过数目，塞进了口袋。
+
+「阁下真是慷慨大方。」他说。
+
+「现在把你派在门口的哨卫撤掉。」迪格比厉声说。
+
+「在这儿等着。」船长说完，便下了舱。
+
+几分钟后，他回来了。
+
+## XLVII / 四十七
+
+===Original===
+She had heard the tap of her first visitor at one o’clock in the morning. It had come when Digby Groat was sitting in his cabin turning over the possibilities of misfortune which the future held, and she had thought it was he.
+
+The handle of the door turned and it opened an inch; beyond that it could not go without a crash, for the chairs and tables that Eunice had piled against it. She watched with a stony face and despair in her heart, as the opening of the door increased.
+
+“Please do not be afraid,” said a voice.
+
+Then it was not Digby! She sprang to her feet. It might be someone worse, but that was impossible.
+
+“Who is it?” she asked.
+
+===Chinese===
+清晨一点钟，她听见了头一位来访者叩门的声音。那是在迪格比·格罗特还坐在自己舱室里、翻来覆去盘算着前途可能埋着什么灾祸的时候；她当时还以为是他。
+
+门把手转动，门开了一寸；再往里推就非发出轰响不可，因为尤妮斯已在门后堆满了桌椅。她面如石色、心内绝望，眼看那道门缝一点点变宽。
+
+「请别害怕。」一个声音说。
+
+那就不是迪格比了！她一跃而起。来的也可能是更糟的人——不过那不可能。
+
+「是谁？」她问。
+
+===Original===
+“It is I, the captain,” said a voice in laboured English.
+
+“What is it you want?”
+
+“I wish to speak to you, mademoiselle, but you must put away these things from behind the door, otherwise I will call two of my sailors, and it will be a simple matter to push them aside.”
+
+Already he had prized open the door to the extent of two or three inches, and with a groan Eunice realized the futility of her barricade. She dragged the furniture aside and the little captain came in smiling, hat in hand, closing the door after him.
+
+“Permit me, mademoiselle,” he said politely, and moved her aside while he replaced the furniture; then he opened the door and looked out, and Eunice saw that there was a tall sailor standing with his back to her, evidently on guard. What did this mean, she wondered? The captain did not leave her long in ignorance.
+
+===Chinese===
+「是我，船长。」一个声音用生硬费力的英语说。
+
+「你要干什么？」
+
+「我想同您说句话，小姐。可您得先把这些东西从门后挪开，不然我就要叫上两名水手，把这些桌椅推开——那不过是小事一桩。」
+
+此时他已把门撬开了两三寸宽，尤妮斯一声哀叹，明白自己这道街垒全然无用。她把家具拖开，小个子船长微笑着走了进来，帽子拿在手里，随手关上了门。
+
+「恕我代劳，小姐。」他客气地说，把她轻轻让到一旁，自己动手把家具归回原位；随后他开门向外张望，尤妮斯看见一个高个水手背对着她站在外头，分明是在站岗。这是什么意思？她心里纳闷。船长没有让她疑惑多久。
+
+===Original===
+“Lady,” he said in an accent which it was almost impossible to reproduce, “I am a poor sailor-man who works at his hazardous calling for two hundred miserable milreis a month. But because I am poor, and of humble﻿—” he hesitated and used the Portuguese word for origin﻿—which she guessed at﻿—“it does not mean that I am without a heart.” He struck his breast violently. “I have a *repugnancio* to hurting female women!”
+
+She was wondering what was coming next: would he offer to sell his master at a price? If he did, she would gladly agree, but the new hope which surged up within her was dissipated by his next words.
+
+“My friend Groat,” he said, “is my master. I must obey his orders, and if he says ‘Go to Callio,’ or to Rio de Janeiro, I must go.”
+
+Her hopes sunk, but evidently he had something more to say.
+
+“As the captain I must do as I am told,” he said, “but I cannot and will not see a female hurted. You understand?”
+
+===Chinese===
+「夫人，」他开口了，那口音简直难以描摹，「我是个穷水手，干着这份玩命的营生，一个月才挣两百个可怜的米尔雷伊斯。可是穷，再加上出身卑——」他顿了顿，用了个葡萄牙语词说「出身」——她大致猜出了意思——「这并不等于我没有心肝。」他猛捶自己的胸口。「我对伤害女性女人家，怀有一种天生的 *repugnancio*——嫌恶！」
+
+她正猜下面是什么：他是不是要开个价钱，把主人卖了她？若是这样，她乐于应承。可他接下来的话，把刚涌上她心头的希望又浇灭了。
+
+「我的朋友格罗特，」他说，「是我的主人。我必须服从他的命令。他说『去卡利奥』，或者去里约热内卢，我就得去。」
+
+她的心沉了下去，不过他显然还有话要说。
+
+「身为船长，我必须听命行事，」他说，「可是我不能、也决不肯眼看一位女士被伤害了去。您明白？」
+
+===Original===
+She nodded, and the spark of hope kindled afresh.
+
+“I myself cannot be here all the time, nor can my inconquerable sailors, to see that you are not hurted, and it would look bad for me if you were hurted﻿—very bad!”
+
+Evidently the worthy captain was taking a very farsighted view of the situation, and had hit upon a compromise which relieved him at least of his responsibility toward his master.
+
+“If the young lady will take this, remembering that José Montigano was the good friend of hers, I shall be repaid.”
+
+“This” was a silvery weapon. She took the weapon in her hand with a glad cry.
+
+===Chinese===
+她点了点头，希望的火星重新燃起。
+
+「我本人不能时时刻刻守在这儿，我那些不可征服的水手也不能，好叫您不被伤害了去。您若是被伤害了去，我面上就难看了——非常难看！」
+
+显然，这位可敬的船长把局势看得很远，想出了一条折中之策，至少把他对主人的一份责任摘了出去。
+
+「只要小姐肯收下这个，并且记住若泽·蒙蒂加诺（José Montigano）是她的好朋友，我就算得到报偿了。」
+
+「这个」是一件银亮的武器。她一声欢喜的轻呼，把武器握进手里。
+
+===Original===
+“Oh, thank you, thank you, captain,” she said, seizing his hand.
+
+“Remember,” he raised a warning finger. “I cannot do more. I speak now as man to woman. Presently I speak as captain to owner. You understand the remarkable difference?”
+
+He confused her a little, but she could guess what he meant.
+
+He bowed and made his exit, but presently he returned.
+
+“To put the chairs and tables against the door is no use,” he said, shaking his head. “It is better﻿—” He pointed significantly to the revolver, and with a broad grin closed the door behind him.
+
+===Chinese===
+「噢，谢谢您，谢谢您，船长。」她说着，一把抓住他的手。
+
+「记住，」他竖起一根手指告诫她，「我能做的只有这么多。此刻我是以男人对女人说话。待会儿我就要以船长对船东的身份说话了。您明白这非同小可的差别么？」
+
+他把她说得有点糊涂，不过他的意思她还能猜到。
+
+他鞠了一躬，退了出去，可不大一会儿又回来了。
+
+「把桌椅顶在门后没有用。」他摇着头说，「不如——」他意味深长地指了指那把左轮枪，咧嘴一笑，随手带上了门。
+
+===Original===
+Digby Groat knew nothing of this visit: it satisfied him that the sentry had been withdrawn, and that now nothing stood between him and the woman whom, in his distorted, evil way, he loved, but her own frail strength. He tapped again. It pleased him to observe these threadbare conventions for the time being, yet when no answer came to his knock, he opened the door slowly and walked in.
+
+Eunice was standing at the far end of the cabin; the silken curtains had been drawn aside, and the door leading to her sitting saloon was open. Her hands were behind her and she was fully dressed.
+
+“My dear,” said Digby, in his most expansive manner, “why are you tiring your pretty eyes? You should have been in bed and asleep.”
+
+“What do you want?” she demanded.
+
+“What else could a man want, who had such a beautiful wife, but the pleasure of her conversation and companionship,” he said with an air of gaiety.
+
+===Chinese===
+迪格比·格罗特对这次造访一无所知：哨兵撤走了，正合他的心意——如今挡在他和那个女人之间的，只剩她单弱的力气；他以自己那副歪曲歹毒的方式爱着这个女人。他又敲了敲门。眼下他且乐于守着这套寒酸的旧规矩；可敲门无人应答，他便慢慢推开门走了进去。
+
+尤妮斯站在舱室最里头；丝帘已经拉开，通往她起居客厅的门敞着。她双手背在身后，身上穿戴得整整齐齐。
+
+「亲爱的，」迪格比用他最豪放亲热的腔调说，「干吗熬坏你那双漂亮的眼睛？你早该上床睡着了。」
+
+「你想干什么？」她质问。
+
+「一个男人有了这么美丽的太太，除了同她说说话、陪陪她，还能有什么别的想头？」他一副兴致勃勃的样子说。
+
+===Original===
+“Stand where you are,” she called sharply as he advanced, and the authority in her tone made him halt.
+
+“Now, Eunice,” he said, shaking his head, “you are making a lot of trouble when trouble is foolish. You have only to be sensible, and there is nothing in the world that I will not give you.”
+
+“There is nothing in the world that you have to give, except the money which you have stolen from me,” she said calmly. “Why do you talk of giving, when I am the giver, and there is nothing for you to take but my mercy?”
+
+He stared at her, stricken dumb by the coolness at the moment of her most deadly danger, and then with a laugh he recovered his self-possession and strolled towards her, his dark eyes aflame.
+
+“Stand where you are,” said Eunice again, and this time she had the means to enforce her command.
+
+===Chinese===
+「站在原地别动。」他往前走时她厉声喝道，语气里的威严让他停住了脚。
+
+「好了，尤妮斯，」他摇着头说，「你这是在自找麻烦，而这麻烦实在犯不上。你只要放明白些，天底下就没有我不肯给你的东西。」
+
+「天底下你根本没有什么可给的，除了你从我身上偷走的那些钱。」她平静地说。「凭什么谈『给』？给的人是我，你能拿走的，除了我的怜悯之外什么也没有。」
+
+他瞪着她——她在最致命的危险关头竟还如此镇定，这让他一时语塞；随即他一笑，恢复了自持，朝她踱过来，黑眼睛里燃着火。
+
+「站在原地别动。」尤妮斯又说了一遍，这一回她有了让人服从命令的手段。
+
+===Original===
+Digby could only stare at the muzzle of the pistol pointed towards his heart, and then he shrank back.
+
+“Put that thing away!” he said harshly. “Damn you, put it away! You are not used to firearms, and it may explode.”
+
+“It will explode,” said Eunice. Her voice was deep and intense, and all the resentment she had smothered poured forth in her words. “I tell you, Digby Groat, that I will shoot you like a dog, and glory in the act. Shoot you more mercilessly than you killed that poor Spaniard, and look upon your body with less horror than you showed.”
+
+“Put it away, put it away! Where did you get it?” he cried. “For God’s sake, Eunice, don’t fool with that pistol; you don’t want to kill me, do you?”
+
+“There are times when I want to kill you very badly,” she said, and lowered the point of the revolver at the sight of the man’s abject cowardice.
+
+===Chinese===
+迪格比只能干瞪着那对准他心口的枪口，然后缩了回去。
+
+「把那玩意儿收起来！」他恶声说。「该死的，收起来！你又不惯使枪，它会走火的。」
+
+「它就是会走火。」尤妮斯说。她的嗓音低沉而激烈，久积的怨愤尽数从话里倾泻出来。「我告诉你，迪格比·格罗特，我会像打一条狗一样毙了你，还要为这一举称快。毙你的时候，比你杀那个可怜的西班牙人更不留情；看你的尸首时，也不会像你那样露出惧色。」
+
+「收起来，快收起来！你从哪儿弄来的？」他叫道。「看在上帝份上，尤妮斯，别拿那枪闹着玩；你总不想杀了我，是不是？」
+
+「有些时候，我恨不得杀了你。」她说；眼见这男人一副卑劣的怯态，她放低了枪口。
+
+===Original===
+He wiped his forehead with a silk handkerchief, and she could see his knees trembling.
+
+“Who gave you that pistol?” he demanded violently. “You didn’t have it when you left Kennett Hall, that I’ll swear. Where did you find it? In one of those drawers?” He looked at the bureau, one of the drawers of which was half open.
+
+“Does it matter?” she asked. “Now, Mr. Groat, you will please go out of my cabin and leave me in peace.”
+
+“I had no intention of hurting you,” he growled. He was still very pale. “There was no need for you to flourish your revolver so melodramatically. I only came in to say good night.”
+
+“You might have come about six hours earlier,” she said. “Now go.”
+
+===Chinese===
+他掏出丝手帕抹了抹额头，她看得见他的膝盖在发抖。
+
+「谁给你的这把枪？」他恶狠狠地质问。「你离开肯尼特庄园的时候身上没有枪，这个我可以起誓。你是在哪儿找着的？那些抽屉里的一只？」他望向那个柜子，有一只抽屉正半开着。
+
+「这要紧么？」她问。「好了，格罗特先生，请你出去，离开我的舱房，让我清净清净。」
+
+「我没打算伤害你。」他咕哝道。他脸上依旧惨白。「犯不着这么戏文腔地挥舞你的左轮枪。我进来不过是道个晚安。」
+
+「道晚安嘛，你大可以早上六个钟头来。」她说。「现在走吧。」
+
+===Original===
+“Listen to me, Eunice,” said Digby Groat; he edged forward, but her pistol covered him, and he jumped. “If you’re going to play the fool, I’ll go,” he said, and followed the action by the deed, slamming the door behind him.
+
+She heard the outer door open and close, and leant against the brass column of the bed for support, for she was near to the end of her courage. She must sleep, she thought, but first she must secure the outer door. There was a lock on the lobby door; she had not noticed that before. She had hardly taken two steps through the cabin door before an arm was flung round her, she was pressed back, and a hand gripped the wrist which still carried the weapon. With a wrench he flung it to the floor, and in another moment she was in his arms.
+
+“You thought I’d gone”﻿—he lifted her, still struggling, and carried her back to the saloon. “I want to see you,” he breathed; “to see your face, your glorious eyes, that wonderful mouth of yours, Eunice.” He pressed his lips against hers; he smothered with kisses her cheeks, her neck, her eyes.
+
+She felt herself slipping from consciousness; the very horror of his caresses froze and paralysed her will to struggle. She could only gaze at the eyes so close to hers, fascinated as by the glare of the deadly snake.
+
+“You are mine now, mine, do you hear?” he murmured into her ear. “You will forget Jim Steele, forget everything except that I adore you,” and then he saw her wild gaze pass him to the door, and turned.
+
+===Chinese===
+「听我说，尤妮斯。」迪格比·格罗特说；他侧着身子往前蹭，可枪口始终罩着他，他吓了一跳。「你要是存心犯傻，那我就走。」他说着当即照办，砰的一声摔上了门。
+
+她听见外间的门开了又关上，便倚着黄铜床柱支撑身子——她的勇气已经快到尽头。得睡一觉了，她想，可先得把外间的门锁好。门厅那扇门上有锁，这点她先前没留意。她刚出舱房门走了不到两步，一条胳膊便拦腰抱住了她，把她向后按去，一只手死死攥住她还握着枪的手腕。他一拧，把枪摔在地上，转眼间她已落在他怀里。
+
+「你当我走了」——他抱起仍在挣扎的她，把她抱回答厅。「我要看看你，」他喘息道，「看你的脸，你那双光彩夺目的眼睛，你那张美妙的嘴，尤妮斯。」他将嘴唇压上她的唇；一阵狂吻，密密地盖满她的脸颊、她的脖颈、她的眼睛。
+
+她感到自己的意识正在溜走；他那爱抚本身令人毛骨悚然的恐怖，冻结并麻痹了她挣扎的意志。她只能呆望着近在咫尺的那双眼睛，像被毒蛇慑人的目光迷住了一般。
+
+「现在你是我的了，我的，听见没有？」他对着她耳朵低语。「你会忘掉吉姆·斯蒂尔，忘掉一切，只记得我爱你爱得发狂。」就在这时，他看见她狂乱的目光越过他投向门口，便回过头去。
+
+===Original===
+The little captain stood there, his hands on his hips, watching, his brown face a mask.
+
+Digby released his hold of the girl, and turned on the sailor.
+
+“What the hell are you doing here? Get out,” he almost screamed.
+
+“There is an aeroplane looking for us,” said the captain. “We have just picked up her wireless.”
+
+Digby’s jaw dropped. That possibility had not occurred to him.
+
+===Chinese===
+小个子船长站在那里，双手叉腰，望着这一幕，棕色的脸像一张面具。
+
+迪格比放开姑娘，转身冲向那水手。
+
+「你他妈的在这儿干什么？滚出去。」他几乎是尖叫着喊出来的。
+
+「有一架飞机在找我们。」船长说。「我们刚收到了它的无线电讯。」
+
+迪格比惊得下巴都合不拢。这种可能他压根没有想到过。
+
+===Original===
+“Who is she? What does the wireless say?”
+
+“It is a message we picked up saying, ‘Nothing sighted. Am heading due south.’ It gave her position,” added the captain, “and if she is coming due south I think Mr. Steele will find us.”
+
+Digby fell back a pace, his face blanched.
+
+“Steele,” he gasped.
+
+The captain nodded.
+
+===Chinese===
+「是哪来的飞机？电文上说什么？」
+
+「我们截到的一份电文，写着：『一无所见。正向正南飞行。』电文报出了它的方位，」船长补充道，「它要是朝正南来，我看斯蒂尔先生就会找着我们。」
+
+迪格比退了一步，脸色刷地白了。
+
+「斯蒂尔。」他倒抽一口气。
+
+船长点了点头。
+
+===Original===
+“That is the gentleman who signs the message. I think it would be advisable for you to come on deck.”
+
+“I’ll come on deck when I want,” growled Digby. There was a devil in him now. He was at the end of his course, and he was not to be thwarted.
+
+“Will the good gentleman come on deck?”
+
+“I will come later. I have some business to attend to here.”
+
+“You can attend to it on deck,” said the little captain calmly.
+
+===Chinese===
+「电文落款的就是那位先生。我看您还是上甲板去为好。」
+
+「我想上甲板的时候自然会上。」迪格比咆哮道。此刻他心里冒出了一个魔鬼。他已经走到路的尽头，绝不容人阻挠。
+
+「这位好先生肯赏光上甲板么？」
+
+「我等会儿再去。我在这儿还有点事要办。」
+
+「到甲板上去办也一样。」小个子船长不动声色地说。
+
+===Original===
+“Get out,” shouted Digby.
+
+The captain’s hand did not seem to move; there was a shot, the deafening explosion of which filled the cabin, and a panel behind Digby’s head splintered into a thousand pieces.
+
+He glared at the revolver in the Brazilian’s hand, unable to realize what had happened.
+
+“I could have shot you just as easily,” said the Brazilian calmly, “but I preferred to send the little bullet near your ear. Will you come on deck, please?”
+
+Digby Groat obeyied.
+
+===Chinese===
+「滚出去！」迪格比吼道。
+
+船长的手好像动也没动；一声枪响，震耳欲聋的爆响灌满了舱房，迪格比脑后的一块壁板碎成了千百片。
+
+他死死盯着那个巴西人手里的左轮枪，还没弄明白发生了什么。
+
+「我本来可以一样轻而易举地打中你，」那巴西人不慌不忙地说，「不过我更愿意让这颗小子弹打你耳朵边上过。请您上甲板来吧？」
+
+迪格比·格罗特从命了。
+
+## XLVIII / 四十八
+
+===Original===
+
+White and breathless he leant against the bulwark glowering at the Brazilian, who had come between him and the woman whose ruin he had planned.
+
+“Now,” he said, “you will tell me what you mean by this, you swine!”
+
+“I will tell you many things that you will not like to hear,” said the captain.
+
+A light dawned upon Digby.
+
+“Did you give the girl that revolver?”
+
+The Brazilian nodded.
+
+===Chinese===
+
+他脸色煞白、气喘吁吁地倚着舷墙，怒视着那个巴西人——这家伙横插一杠，隔开了他和他处心积虑要毁掉的那个女人。
+
+「好哇，」他说，「你倒给我说说，这算是什么意思，你这头猪！」
+
+「我会告诉你许多你不爱听的事。」船长说。
+
+迪格比恍然大悟。
+
+「那把左轮枪，是你给那姑娘的？」
+
+巴西人点了点头。
+
+===Original===
+
+“I desired to save you from yourself, my friend,” he said. “In an hour the gentleman Steele will be within sight of us; I can tell where he is within a few miles. Do you wish that he should come on board and discover that you have added something to murder that is worse than murder?”
+
+“That is my business,” said Digby Groat, breathing so quickly that he felt he would suffocate unless the pent-up rage in him found some vent.
+
+“And mine,” said the captain, tapping him on the chest. “I tell you, my fine fellow, that that is my business also, for I do not intend to live within an English gaol. It is too cold in England and I would not survive one winter. No, my fine fellow, there is only one thing to do. It is to run due west in the hope that we escape the observation of the airship man; if we do not, then we are—” He snapped his fingers.
+
+“Do as you like,” said Digby, and turning abruptly walked down to his cabin.
+
+===Chinese===
+
+「我想把你从你自己手里救出来，我的朋友。」他说，「一个钟头之内，斯蒂尔先生就会进入我们的视界；他此刻的方位，我说得出个几海里的准头。你难道愿意让他登上船来，发现你在谋杀之外又添了一桩比谋杀更糟的罪名？」
+
+「那是我的事。」迪格比·格罗特说。他喘息急促，只觉得胸中积压的狂怒若找不到一个出口，自己就要活活憋死。
+
+「也是我的事。」船长说着，伸手点了点他的胸口。「我告诉你，我漂亮的朋友，这也是我的事，因为我可不打算蹲英国的监狱。英国太冷，我熬不过一个冬天。不，我漂亮的朋友，眼下只有一条路可走：朝正西开，指望躲开那架飞机上的人的耳目；若是躲不开，那我们可就——」他打了个响指。
+
+「随你的便。」迪格比说罢，猛一转身，下舱去了。
+
+===Original===
+
+He was beaten, and the end was near. He took from a drawer a small bottle of colourless liquid, and emptied its contents into a glass. This he placed in a rack conveniently to his hand. The effect would not be violent. One gulp, and he would pass to sleep and there the matter would end for him. That was a comforting thought to Digby Groat. If they escaped—! His mind turned to Eunice. She could wait; perhaps they would dodge through all these guards that the police had put, and they would reach that land for which he yearned. He could not expect the captain, after receiving the wireless messages of warning, to take the risks. He was playing for safety, thought Digby, and did not wholly disapprove of the man’s attitude.
+
+When they were on the high seas away from the ocean traffic, the little Brazilian would change his attitude, and then—Digby nodded. The captain was wise; it would have been madness on his part to force the issue so soon.
+
+Eunice could not get away; they were moving in the same direction to a common destination, and there were weeks, hot and sunny weeks, when they could sit under the awning on this beautiful yacht and talk. He would be rational and drop that caveman method of wooing. A week’s proximity and freedom from restraint might make all the difference in the world, if—There was a big if, he recognized. Steele would not rest until he had found him, but by that time Eunice might be a complacent partner.
+
+He felt a little more cheerful, locked away the glass and its contents in a cupboard, and strolled up to the deck. He saw the ship now for the first time in daylight, and it was a model of what a yacht should be. The deck was snowy white; every piece of brass-work glittered, the coiled sheets looked to have been dipped in chalk, and under that identical awning great basket chairs awaited him invitingly.
+
+===Chinese===
+
+他败局已定，末日将临。他从抽屉里取出一小瓶无色的液体，把里面的东西倒进一只玻璃杯，再把杯子搁进手边伸手可及的一个架格里。那东西发作起来不会很猛烈：一口吞下，他便沉沉睡去，一切也就此了结。这个念头对迪格比·格罗特不无安慰。若是他们逃得脱——！他的心思转到了尤妮斯身上。她可以等；也许他们能从警方布下的重重关卡里钻过去，抵达那片他梦寐以求的土地。收到了那一封封示警的无线电报之后，他总不能指望船长再去冒险。迪格比想，此人这是在求稳，他倒也并不全然反感这份态度。
+
+等他们驶到远海，避开了航道上的船只，那个小个子巴西人就会换一副面孔，到那时——迪格比点了点头。船长是聪明的；这么早就摊牌，那才是发疯。
+
+尤妮斯跑不掉；他们正朝着同一个目的地并进，往后还有几个星期——炎热晴朗的几个星期——可以坐在这艘漂亮游艇的天篷底下谈天。他要讲点理性，把那套野人式的求爱手段丢开。一个星期的朝夕相处，再加上不再受拘束，也许会让事情有天壤之别的转机，只要——这是个大大的「只要」，他心里明白。斯蒂尔一天不找到他，一天不会罢休，可到那时候，尤妮斯说不定已成了一位心甘情愿的伴侣。
+
+他觉得精神略略一振，便把那杯东西锁进柜子，信步踱上甲板。这是他头一回在白昼里看清这艘船——真不愧是游艇中的典范。甲板雪白，铜件件件闪光，一盘盘卷起的帆索像是浸过白垩；还是那顶天篷底下，几把宽大的藤椅正殷勤地候着他。
+
+===Original===
+
+He glanced round the horizon; there was no ship in sight. The sea sparkled in the rays of the sun, and over the white wake of the steamer lay a deep black pall of smoke, for the *Pealigo* was racing forward at twenty-two knots an hour. The captain, at any rate, was not playing him false. He was heading west, judged Digby.
+
+Far away on the right was an irregular purple strip, the line of the Irish coast; the only traffic they would meet now, he considered, was the western-bound steamers on the New York route. But the only sign of a steamer was a blob of smoke on the far-off eastern horizon.
+
+The chairs invited him, and he sat down and stretched his legs luxuriously.
+
+Yes, this was a better plan, he thought, and as his mind turned again to Eunice, she appeared at the head of the companionway. At first she did not see him, and walking to the rail, seemed to be breathing in the beauties of the morning.
+
+===Chinese===
+
+他朝海平线上扫了一圈，视野里一艘船的影子也没有。阳光底下海面波光潋滟，轮船白色航迹的上空拖着一幅浓黑的烟幕——皮亚里戈号正以每小时二十二海里的速度破浪疾驰。至少船长没有糊弄他。迪格比判断，船头正对着西方。
+
+右边远处横着一条参差的紫色长带，那是爱尔兰海岸的轮廓。他估摸着，如今他们会碰上的航船，也只有纽约航线上西去的轮船了。可眼下轮船的踪迹，只有遥远东方海平线上一团模糊的烟影。
+
+藤椅在向他招手，他坐了下去，惬意地舒展开双腿。
+
+是啊，这样安排倒更好，他想。他的心思刚又转到尤妮斯身上，她就在舱梯口上端露面了。起初她没有看见他，径直走到栏杆边，像是要把清晨的美景一并吸进胸中。
+
+===Original===
+
+How exquisite she looked! He did not remember seeing a woman who held herself as she did. The virginal purity of her face, the glory of her colouring, the svelte woman figure of her—they were worth waiting for, he told himself again.
+
+She turned her head and saw him and made a movement as though she were going back to her cabin, but he beckoned to her, and to his surprise, she walked slowly toward him.
+
+“Don’t get up,” she said coldly. “I can find a chair myself. I want to speak to you, Mr. Groat.”
+
+“You want to speak to me,” he said in amazement, and she nodded.
+
+===Chinese===
+
+她看上去何等动人！他不记得见过哪个女人有她这样的仪态。那张脸上处子般的纯净，那份容色的光彩，那副窈窕成熟的身段——都值得等待，他又一次对自己说。
+
+她转过头来看见了他，身子一缩，像是打算回舱房去，但他朝她招了招手，而令他意外的是，她竟缓缓朝他走来。
+
+「不必起来。」她冷冷地说，「椅子我自己找得着。我要跟你谈谈，格罗特先生。」
+
+「你要跟我谈谈？」他惊讶地说。她点了点头。
+
+===Original===
+
+“I have been thinking that perhaps I can induce you to turn this yacht about and land me in England.”
+
+“Oh, you have, have you?” he said sharply. “What inducement can you offer other than your gracious self?”
+
+“Money,” she answered. “I do not know by what miracle it has happened, but I believe I am an heiress, and worth”—she hesitated—“a great deal of money. If that is the case, Mr. Groat, you are poor.”
+
+“I’m not exactly a pauper,” he said, apparently amused. “What are you offering me?”
+
+“I’m offering you half my fortune to take me back to England,” she said.
+
+===Chinese===
+
+「我一直在想，也许我能劝你把游艇掉个头，送我回英国上岸。」
+
+「哦，是吗，你想过了？」他尖刻地说，「除了你这位可人儿自身，你还能拿出什么诱饵来？」
+
+「钱。」她答道，「我不知道这是怎样的奇迹促成的，但我相信我是个女继承人，身家——」她迟疑了一下——「值一大笔钱。倘若真是这样，格罗特先生，你就是个穷人了。」
+
+「我倒也算不上穷光蛋。」他说，看上去颇觉有趣，「你打算出多少？」
+
+「我拿我一半的家产，换你带我回英国。」她说。
+
+===Original===
+
+“And what would you do with the other half of your fortune?” he mocked her. “Save me from the gallows? No, no, my young friend, I have committed myself too deeply to make your plan even feasible. I’m not going to bother you again, and I promise you I will wait until we have reached our destination before I ask you to share my lot. I appreciate your offer and I dare say it is an honest one,” he went on, “but I have gone too far literally and figuratively to turn back. You hate me now, but that feeling will change.”
+
+“It will never change,” she said as she rose. “But I see that I am wasting my time with you,” and with a little nod, she would have gone had he not caught her hand and drew her back.
+
+“You love somebody else, I suppose?”
+
+“That is an impertinence,” she said. “You have no right to question me.”
+
+“I am not questioning you, I am merely making a statement which is beyond dispute. You love somebody else, and that somebody is Jim Steele.” He leant forward. “You can make up your mind for this, that sooner than give you to Jim Steele, I will kill you. Is that plain?”
+
+“It is the kindest thing you have said,” she smiled contemptuously as she rose.
+
+===Chinese===
+
+「那你拿另外那一半家产做什么用呢？」他讥讽道，「留着救我逃绞架？不，不，我年轻的朋友，我陷得太深，你这条计策连行通的余地都没有。我不会再来纠缠你，我向你保证，抵达目的地之前，我绝不提让你与我共命运的话。你这番好意我心领了，而且我敢说它是诚心诚意的。」他接着道，「可是无论从字面还是从实情上说，我都走得回不了头了。你现在恨我，可这份感情是会变的。」
+
+「永远不会变。」她起身说道，「不过我明白了，跟你说话是白费工夫。」她微微颔首，本要走开，却被他一把抓住手，拽了回来。
+
+「我猜，你另有所爱？」
+
+「这话太放肆了。」她说，「你无权盘问我。」
+
+「我不是在盘问你，我只是陈述一个无可争辩的事实。你另有所爱，那个人就是吉姆·斯蒂尔。」他俯身向前，「这件事你只管认定：与其把你让给吉姆·斯蒂尔，我宁可杀了你。听明白了吗？」
+
+「这是你说过的最客气的一句话。」她轻蔑地一笑，站起身来。
+
+## XLIX / 四十九
+
+===Original===
+A little smudge of smoke far away to the south sent Jim Steele racing away on a fool's errand, for the ship proved to be nothing more interesting than a fruit-boat which had ignored his wireless inquiry because the only man who operated the instrument was asleep in his bunk. Jim saw the character of the ship when he was within two miles of it, and banked over, cutting a diagonal course northwest.
+
+Once or twice he glanced back at his "passenger," but Inspector Maynard was thoroughly at home and apparently comfortable.
+
+Jim was growing anxious. At the longest he could not keep in the air for more than four hours, and two of those precious hours were already gone. He must leave himself sufficient "juice" to make the land and this new zigzag must not occupy more than half an hour.
+
+He had purposely taken the machine to a great height to enlarge his field of vision, and that meant a still further burden upon his limited supply of petrol.
+
+He was almost despairing when he saw in the far distance a tiny white arrow of foam﻿—the ship whose wake it was he could not see. His hand strayed to the key of his little wireless and he sent a message quivering through the ether. There was no response. He waited a minute and again the key clattered and clicked. Again a silence and he flashed an angry message. Then through his earpieces he heard a shrill wail of sound﻿—the steamer was responding.
+
+===Chinese===
+远方南面天上的一小抹烟迹，害得吉姆·斯蒂尔白跑了一趟：那艘船不过是条水果货轮，没什么稀奇，它之所以没理会他的无线电询问，只因船上唯一会摆弄那台机器的人正在铺位上呼呼大睡。离船还有两英里时，吉姆看清了它的底细，随即压坡侧转，取一道斜航线朝西北飞去。
+
+他有一两回回头瞟了眼自己的「乘客」，可探长梅纳德（Maynard）怡然自得，看样子相当舒坦。
+
+吉姆渐渐焦躁起来。撑到最长，他在空中也待不过四个钟头，而那宝贵的钟头已经过去了两个。他必须给自己留足返岸的「油料」，这新一轮的之字形搜索，断不能超过半个钟头。
+
+他有意把飞机拉到很高的地方，好扩大视野，可这意味着他那点有限的汽油又添了一层负担。
+
+他几乎要绝望了，恰在此时，极远处现出一小枝白箭羽似的浪花——拖出这道航迹的船却还望不见。他的手不由自主地摸到小无线电的电键，一通电文颤着穿过以太发了出去。没有回音。他等了一分钟，电键又噼里啪啦地响了一阵。依旧是一片沉寂，他气冲冲地又发出一通电文。随后，耳机里传来一声尖啸——轮船回话了。
+
+===Original===
+"What ship is that?"
+
+He waited, never doubting that he would learn it was some small merchant vessel. There was a whine, and then:
+
+"*P*-*e*-*a*-*l*-*i*-*g*-*o*," was the reply.
+
+===Chinese===
+「你是哪条船？」
+
+他等着，深信不疑对方会报出某条小商船的名号。耳机里呜地一响，接着：
+
+「*P*-*e*-*a*-*l*-*i*-*g*-*o*，」对方答道。
+
+---
+
+===Original===
+Digby had gone forward to see what the men were doing who were swung over the side. He was delighted to discover that they were painting out the word *Pealigo* and were substituting *Malaga*.
+
+He went up to the captain in his most amiable mood.
+
+"That is a good thought of yours," he said, "changing the name, I mean."
+
+The captain nodded.
+
+"By your orders, of course," he said.
+
+"Of course," smiled Digby, "by my orders."
+
+===Chinese===
+迪格比早先已到船头去了，看那些吊在舷外作业的人在干什么。他欣喜地发现，他们正在漆掉「皮亚里戈」（*Pealigo*）几个字，改漆成「马拉加」（*Malaga*）。
+
+他一副再和气不过的神气，走到船长跟前。
+
+「你这个念头出得好，」他说，「我是说改船名这事。」
+
+船长点点头。
+
+「自然是奉你的命令。」他说。
+
+「自然，」迪格比微笑道，「奉我的命令。」
+
+===Original===
+All the time he was standing there chatting to the Brazilian he noticed that the man constantly turned his eyes to the north, scanning the sky.
+
+"You don't think that the aeroplane will come so far out, do you? How far are we from the coast?"
+
+"We are a hundred and twelve miles from the English coast," said the skipper, "and that isn't any great distance for a seaplane."
+
+Digby with unusual joviality slapped him on the back.
+
+"You are getting nervous," he said. "He won't come now."
+
+===Chinese===
+他站在那里同这个巴西人攀谈的当口，始终留意到对方的眼珠不住地往北瞟，扫视着天空。
+
+「你总不至于以为那飞机会追到这么远的海上来吧？我们离海岸有多远？」
+
+「我们离英国海岸一百一十二英里，」船长说，「对一架水上飞机来说，这点路程算不得什么。」
+
+迪格比一反常态地兴致高涨，拍了拍他的后背。
+
+「你紧张起来了，」他说。「他如今是不会来的了。」
+
+===Original===
+A man had come on to the bridge whom Digby recognized as the wireless operator. He handed a message to the captain, and he saw the captain's face change.
+
+"What is it?" he asked quickly.
+
+Without a word the man handed the written slip:
+
+> "Ship heading south, send me your name and number."
+
+"Who is it from?" asked Digby, startled at this voice from nowhere.
+
+===Chinese===
+有个人上了驾驶台，迪格比认出是那报务员。他把一封电文递给船长，迪格比眼见船长的脸色变了。
+
+「什么事？」他急急问道。
+
+那人一言不发，递过那张抄好的电条：
+
+> 「向南航行的船只，报上你的船名和编号。」
+
+「这是谁发来的？」迪格比问，这凭空而至的声音叫他吃了一惊。
+
+===Original===
+The captain, supporting his telescope against a stanchion, scanned the northern skies.
+
+"I see nothing," he said with a frown. "Possibly it came from one of the land stations; there is no ship in sight."
+
+"Let us ask him who he is," said Digby.
+
+The three went back to the wireless room and the operator adjusted his earpieces. Presently he began writing, after a glance up at the captain, and Digby watched fascinated the movements of the pencil.
+
+> "Heave to. I am coming aboard you."
+
+"What does it mean?" said Digby.
+
+===Chinese===
+船长把望远镜支在栏杆立柱上，扫视北面的天空。
+
+「我什么也看不见。」他皱着眉说。「或许是从哪个陆上电台发来的；视野里一条船也没有。」
+
+「那就问问他是什么人。」迪格比说。
+
+三人回到无线电室，报务员戴好耳机。不多时，他抬头朝船长望了一眼，便动笔写了起来，迪格比出神地盯着那支铅笔的动静。
+
+> 「停船。我这就到你船上来。」
+
+「这是什么意思？」迪格比说。
+
+===Original===
+The captain went out on the deck and again made a careful examination of the sky.
+
+"I can't understand it," he said.
+
+"The signal was close, senhor captain﻿—it was less than three miles away," broke in the operator.
+
+The captain rubbed his nose.
+
+"I had better stop," he said.
+
+===Chinese===
+船长走到甲板上，又仔细察看了一遍天空。
+
+「我闹不明白。」他说。
+
+「信号离得很近，船长先生——不到三英里。」报务员插嘴道。
+
+船长揉了揉鼻子。
+
+「我最好还是停船。」他说。
+
+===Original===
+"You'll do nothing of the kind," stormed Digby.
+
+"You'll go on until I tell you to stop."
+
+They returned to the bridge, and the captain stood with one hand on the telegraph, undecided.
+
+And then right ahead of them, less than half a mile away, something fell into the water with a splash.
+
+"What was that?" said Digby.
+
+He was answered immediately. From the place where the splashing had occurred arose a great mass of billowing smoke which sped along the sea, presenting an impenetrable veil. Smoke was rising from the sea to their right, and the captain, shading his eyes, looked up. Directly over them it seemed was a silvery shape, so small as to be almost invisible if the sun had not caught the wing-tips and painted them silver.
+
+===Chinese===
+「这种事你想都别想，」迪格比大发雷霆。
+
+「你只管往前开，等我叫你停再停。」
+
+他们回到驾驶台，船长一只手按在车钟上，迟疑不决。
+
+就在这时，正前方不到半英里的地方，有什么东西扑通一声落进了水里。
+
+「那是什么？」迪格比说。
+
+回答立刻就有了。落水处腾起一大团翻滚的浓烟，贴着海面疾扫过去，织成一道无法穿透的帷幕。他们右方的海面上也有烟升起，船长手搭凉棚，抬头仰望。他们的正上方似乎悬着一个银色的东西，小得几乎看不见，若不是太阳照上翼尖、给它们涂了一层银光的话。
+
+===Original===
+"This, my friend," said the captain, "is where many things happen." He jerked over the telegraph to stop.
+
+"What is it?" asked Digby.
+
+"It was a smoke-bomb, and I prefer a smoke-bomb half a mile away to a real bomb on my beautiful ship," said the captain.
+
+For a moment Digby stared at him, and then with a scream of rage he sprang at the telegraph and thrust it over to full-ahead. Immediately he was seized from behind by two sailors, and the captain brought the telegraph back to its original position.
+
+"You will signal to the senhor aviator, to whom you have already told the name of the ship, if you have obeyed my orders," he said to the operator, "and say that I have put Mr. Digby Groat in irons!"
+
+And five minutes later this statement was nearly true.
+
+===Chinese===
+「我的朋友，」船长说，「这可是个多事之地。」他一把扳过车钟，打到停车。
+
+「那是什么？」迪格比问。
+
+「是颗烟雾弹。烟雾弹落在半英里外，总比真炸弹落到我这条漂亮的船上强。」船长说。
+
+迪格比瞪着他看了片刻，随即狂怒地尖叫一声，扑向车钟，把它推到全速前进。转瞬便有两名水手从背后把他抓住了，船长又把车钟扳回原位。
+
+「你去给那位飞行员先生发个信号——你要是奉了我的命令，就已经把船名告诉他了，」他对报务员说，「并且告诉他，我已经给迪格比·格罗特先生戴上了镣铐！」
+
+五分钟后，这句话差不多就成了事实。
+
+===Original===
+Down from the blue dropped that silvery dragonfly, first sweeping round the stationary vessel in great circles until it settled like a bird upon the water close to the yacht's side.
+
+The captain had already lowered a boat, and whilst they were fixing the shackles on a man who was behaving like a raving madman in his cabin below, Jim Steele came lightly up the side of the ship and followed the captain down the companionway.
+
+Above the rumble of the yacht's machinery Eunice had heard the faint buzz of the descending seaplane, but had been unable to distinguish it until the yacht stopped, then she heard it plainly enough and ran to the porthole, pulling aside the silk curtain.
+
+===Chinese===
+那只银色的蜻蜓从蓝天上俯冲而下，先绕着停住的船兜了几个大圈，然后像一只鸟似的落在游艇船舷近旁的水面上。
+
+船长早已放下一条小艇，趁着人们在下面舱室里给一个疯子般狂喊乱叫的人上镣铐的工夫，吉姆·斯蒂尔轻捷地攀上船舷，跟着船长走下了舱梯。
+
+游艇机器的隆隆声之上，尤妮斯原本隐约听见那架水上飞机降落下来的嗡嗡声，却分辨不出，直到游艇停了车，她这才听得真真切切，奔到舷窗前，拉开了丝帘。
+
+===Original===
+Yes, there it was, a buzzing insect of a thing, that presently passed out of sight on the other side. What did it mean? What did it mean, she wondered. Was it﻿—and then the door flew open and a man stood there. He was without collar or waistcoat, his hair was rumpled, his face bleeding, and one link of a steel handcuff was fastened about his wrist. It was Digby Groat, and his face was the face of a devil.
+
+She shrank back against the bed as he came stealthily toward her, the light of madness in his eyes, and then somebody else came in, and he swung round to meet the cold level scrutiny of Jim Steele.
+
+With a yell like a wild beast, Digby sprang at the man he hated, but the whirling steel of the manacle upon his hand never struck home. Twice Jim hit him, and he fell an inert heap on the ground. In another second Eunice was in her lover's arms, sobbing her joy upon the breast of his leather jacket.
+
+===Chinese===
+是的，就在那里，一个嗡嗡作响的小虫子似的东西，不一会儿便从另一侧驶出了视线。这意味着什么？这意味着什么呢，她想。难道是——就在这时，房门猛地开了，一个人站在门口。他没戴领子，也没穿背心，头发蓬乱，脸上淌着血，手腕上还扣着一只钢手铐的链环。是迪格比·格罗特，那张脸是一张魔鬼的脸。
+
+他眼里燃着疯狂的光，蹑手蹑脚地朝她逼来，她退缩到床边，这时又进来一个人，他霍地转身，迎上吉姆·斯蒂尔那道冷冷地直射过来的审视。
+
+迪格比野兽般一声狂吼，朝他恨的那个人扑去，可他手上抡起的那截钢镣终究没能落到实处。吉姆两拳打去，他便瘫作一堆死肉倒在地上。转眼之间，尤妮斯已扑进情人的怀抱，伏在他皮夹克的胸口，把满心的欢喜哭了出来。

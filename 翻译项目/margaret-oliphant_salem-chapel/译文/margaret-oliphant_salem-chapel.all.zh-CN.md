@@ -675,161 +675,6 @@ And She was Lady Western﻿—the gayest and brightest and highest luminary in a
 
 而她，竟是韦斯顿夫人——卡灵福德整个社交界里最欢快、最明亮、地位最高的一颗明星。爱她，如同去爱那不再降临恩底弥翁的月亮；抬眼痴望那颗更甜蜜的行星，也是同样的僭妄——它同这非国教牧师的距离，一样的遥远。可怜的人！当他把门关在世界之外、坐下来面对自己的心事时，他的房间迎接的，可不是一位快活的住客。
 
-## IX / 九
-===Original===
-
-It was a January night on which Vincent emerged abruptly from Tozer’s door, the evening of that lecture﻿—a winter night, not very cold, but very dark, the skies looking not blue, but black overhead, and the light of the lamps gleaming dismally on the pavement, which had received a certain squalid power of reflection from the recent rain; for a sharp, sudden shower had fallen while Vincent had been seated at the hospitable table of the butterman, which had chased everybody from the darkling streets. All the shops were closed, a policeman marched along with heavy tread, and the wet pavement glimmered round his solitary figure. Nothing more uncomfortable could be supposed after the warmth and light of a snug interior, however humble; and the minister turned his face hastily in the direction of his lodging. But the next moment he turned back again, and looked wistfully in the other direction. It was not to gaze along the dark length of street to where the garden-walls of Grange Lane, undiscernible in the darkness, added a far-withdrawing perspective of gentility and aristocratic seclusion to the vulgar pretensions of George Street; it was to look at a female figure which came slowly up, dimming out the reflection on the wet stones as it crossed one streak of lamplight after another. Vincent was excited and curious, and had enough in his own mind to make him wistful for sympathy, if it were to be had from any understanding heart. He recognised Mrs. Hilyard instinctively as she came forward, not conscious of him, walking, strange woman as she was, with the air of a person walking by choice at that melancholy hour in that dismal night. She was evidently not going anywhere: her step was firm and distinct, like the step of a person thoroughly self-possessed and afraid of nothing﻿—but it lingered with a certain meditative sound in the steady firm footfall. Vincent felt a kind of conviction that she had come out here to think over some problem of that mysterious life into which he could not penetrate, and he connected this strange walk involuntarily with the appearance of Lady Western and her careless companion. To his roused fancy, some incomprehensible link existed between himself and the equally incomprehensible woman before him. He turned back almost in spite of himself, and went to meet her. Mrs. Hilyard looked up when she heard his step.
-
-===Chinese===
-
-那是一个一月的夜晚，文森特从托泽家突然出门——正是他讲演的那个晚上；一个冬夜，不很冷，却很黑，头顶的天不是蓝，而是黑的，灯光惨淡地闪在人行道上；路面经了方才那阵雨，获得了一种湿漉漉的、发汙的反光——文森特坐在黄油商好客的餐桌旁时，一场急骤的阵雨落下来，把行人全都赶离了昏暗的街道。店铺全都上了门板，一个警察迈着沉重的步子巡行，湿漉漉的人行道在他孤零零的身影四围发着微光。无论多寒酸的暖屋亮室，出来之后还有什么比这更不舒服的；牧师急忙把脸转向寓所的方向。可下一刻他又转回身，怡然望向另一个方向。不是去沿着黑黢黢的长街望到格兰奇巷的园墙——黑暗里那些墙看也看不见，只在想象中给乔治街庸俗的自命添上一重渐远渐高的体面与贵胄的幽深；而是去看一个慢慢走近的女人身影：她穿过一条又一条灯光带，把湿石上的反光一段段抹暗。文森特正亢奋而好奇，心里装的心事也够多，倘若哪颗善解的心肯给，他正渴望一点同情。她走上前来时，他本能地认出了希利亚德太太；她没有察觉他，走路的气派——这古怪的女人——像一个人特意挑了这凄凉时辰、在这阴郁的夜里散步。她显然不是要去哪儿：步子坚定而分明，像那种浑身是主、什么也不怕的人的步子——只是在沉稳扎实的足音里，又带着一种沉思的流连。文森特几乎确信，她是出来思索她那神秘生活里的什么难题——那生活他无从窥入；他又不由自主地把这次古怪的散步，同韦斯顿夫人和她那位漫不经心的同伴的露面联在一起。在他这被撩起的想象里，他自己与眼前这个同样不可解的女人之间，存在某种说不清的链环。他几乎不由自主地转身，迎着她走去。希利亚德太太听见脚步声，抬起了头。
-
-===Original===
-
-She recognised him also on the spot. They approached each other much as if they had arranged a meeting at eleven o’clock of that wet January night in the gleaming, deserted streets.
-“It is you, Mr. Vincent!” she said. “I wonder why I happen to meet you, of all persons in the world, tonight. It is very odd. What, I wonder, can have brought us both together at such an hour and in such a place? You never came to see me that Monday﻿—nor any Monday. You went to see my beauty instead, and you were so lucky as to be affronted with the syren at the first glance. Had you been less fortunate, I think I might have partly taken you into my confidence tonight.”
-“Perhaps I *am* less fortunate, if that is all that hinders,” said Vincent; “but it is strange to see you out here so late in such a dismal night. Let me go with you, and see you safe home.”
-“Thank you. I am perfectly safe﻿—nobody can possibly be safer than such a woman as I am, in poverty and middle age,” said his strange acquaintance. “It is an immunity that women don’t often prize, Mr. Vincent, but it is very valuable in its way. If anybody saw you talking to an equivocal female figure at eleven o’clock in George Street, think what the butterman would say; but a single glimpse of my face would explain matters better than a volume. I am going down towards Grange Lane, principally because I am restless tonight, and don’t know what to do with myself. I shall tell you what I thought of your lecture if you will walk with me to the end of the street.”
-“Ah, my lecture?﻿—never mind,” said the hapless young minister; “I forget all about that. What is it that brings you here, and me to your side?﻿—what is there in that dark-veiled house yonder that draws your steps and mine to it? It is not accidental, our meeting here.”
-“You are talking romance and nonsense, quite inconceivable in a man who has just come from the society of deacons,” said Mrs. Hilyard, glancing up at him with that habitual gleam of her eyes. “We have met, my dear Mr. Vincent, because, after refreshing my mind with your lecture, I thought of refreshing my body by a walk this fresh night. One saves candles, you know, when one does one’s exercise at night: whereas walking by day one wastes everything﻿—time, tissue, daylight, invaluable treasures: the only light that hurts nobody’s eyes, and costs nobody money, is the light of day.
-
-===Chinese===
-
-她也当场认出了他。两人相迎走近，倒像是事先约好了一般——在这样一个湿漉漉的一月夜晚、十一点钟，在亮闪闪的空街上。
-
-“是您哪，文森特先生！”她说。“真奇怪，天底下这么多人，我今晚偏偏遇上您。太蹊跷了。是什么把我们两个凑到这个时辰、这个地方？那个星期一您没来看我——哪个星期一都没来。您倒去看我那位美人了，又那么走运，头一眼就跟那位塞壬生了嫌隙。您要是没那么走运，我想今晚我倒可以让您分担我一半的心事。”
-
-“倘若拦着的只有这一层，那我也许没那么走运呢，”文森特说；“可这样的凄风苦夜，这么晚还见您在外面，太奇怪了。让我陪您走，把您平平安安送到家。”
-
-“谢谢。我安全得很——又穷、又上了年纪的女人，谁也不会比我更安全，”他这位古怪的相识说。“这种免役，女人们不大知道珍惜，文森特先生，可它自有它的贵重。要是有人瞧见您十一点钟在乔治街上跟一个来历可疑的女人形说话，想想黄油商会怎么说；可只消看我一眼，比一整本书更能把事情说明白。我朝格兰奇巷那边走，主要因为今晚心绪不定，不知道把自己怎么办好。您肯陪我走到街尾，我就告诉您，我对您那场讲演怎么看。”
-
-“啊，我的讲演？——别管它了，”倒霉的年轻牧师说；“我全忘了。是什么把您带到这儿，把我带到您身边？——那边那所蒙着暗影的房子里，有什么东西牵着您的脚步，也牵着我的？我们在这儿相遇，不是偶然。”
-
-“您这是在讲传奇、讲胡话了——一个刚从执事们的交际场里出来的人，说出这种话，真不可想象，”希利亚德太太说，抬眼望他，眼里闪着惯常的光。“我们相遇，亲爱的文森特先生，是因为我用您的讲演提了神之后，又想在这清新的夜里散散步，提一提身体。夜里锻炼，您知道，省蜡烛：白天散步可就样样都浪费了——时间、气力、日光，都是无价之宝：唯独日光这东西，不伤任何人的眼睛，也不花任何人的钱。
-
-===Original===
-
-That illustration of yours about the clouds and the sun was very pretty. I assure you I thought the whole exceedingly effective. I should not wonder if it made a revolution in Carlingford.”
-“Why do you speak to me so? I know you did not go to listen to my lecture,” said the young minister, to whom sundry gleams of enlightenment had come since his last interview with the poor needlewoman of Back Grove Street.
-“Ah! how can you tell that?” she said, sharply, looking at him in the streak of lamplight. “But to tell the truth,” she continued, “I did actually go to hear you, and to look at other people’s faces, just to see whether the world at large﻿—so far as that exists in Carlingford﻿—was like what it used to be; and if I confess I saw something there more interesting than the lecture, I say no more than the lecturer could agree in, Mr. Vincent. You, too, saw something that made you forget the vexed question of Church and State.”
-“Tell me,” said Vincent, with an earnestness he was himself surprised at, “who was that man?”
-His companion started as if she had received a blow, turned round upon him with a glance in her dark eyes such as he had never seen there before, and in a sudden momentary passion drew her breath hard, and stopped short on the way. But the spark of intense and passionate emotion was as shortlived as it was vivid. “I do not suppose he is anything to interest you,” she answered the next moment, with a movement of her thin mouth, letting the hands that she had clasped together drop to her side. “Nay, make yourself quite easy; he is not a lover of my lady’s. He is only a near relation:﻿—and,” she continued, lingering on the words with a force of subdued scorn and rage, which Vincent dimly apprehended, but could not understand, “a very fascinating fine gentleman﻿—a man who can twist a woman round his fingers when he likes, and break all her heartstrings﻿—if she has any﻿—so daintily afterwards, that it would be a pleasure to see him do it. Ah, a wonderful man!”
-“You know him then? I saw you knew him,” said the young man, surprised and disturbed, thrusting the first commonplace words he could think of into the silence, which seemed to tingle with the restrained meaning of this brief speech.
-“I don’t think we are lucky in choosing our subjects tonight,” said the strange woman. “How about the ladies in Lonsdale, Mr. Vincent? They don’t keep a school?
-
-===Chinese===
-
-您那个云与太阳的比方，很漂亮。我向您担保，我认为整场好极了。它要在卡灵福德掀起一场革命，我也不会奇怪。”
-
-“您为什么这样同我说话？我知道您不是去听我讲演的，”年轻牧师说——自上次与后格罗夫街那可怜的缝衣妇见面之后，他心里已亮起了几线灵光。
-
-“啊！您怎么知道？”她厉声说，在灯光带里看着他。“不过说实话，”她接着说，“我确实去听了您，也去看了别人的脸，只想看看大世界——就卡灵福德还存得下的那一部分——是不是还像从前那样；我若承认在那里看见了比讲演更有趣的东西，文森特先生，我说得也超不过讲道人自己肯承认的。您不也看见了什么，把教会与国家那桩恼人的公案都忘了吗。”
-
-“告诉我，”文森特说，那份恳切连他自己都吃惊，“那个人是谁？”
-
-他的同伴猛地一震，像挨了一记打，转身向他，黑眼睛里的那一瞥，是他从未在那里见过的；一阵骤起的激愤里，她重重吸了口气，在路当中站住了。可那簇炽烈情感的火花，亮得多短暂，熄得也多快。“我想他不值得您关心，”转瞬她便答道，薄薄的嘴角动了动，把紧握的双手放回身侧。“不，您尽管放心；他不是我那位夫人的情人。他只是个近亲：——而且，”她接着说，在这几个字上流连，带着一股压住的轻蔑与怒火，文森特隐约感到了，却不能明白，“是一位非常迷人的漂亮绅士——一个男人，高兴起来，能把一个女人绕着手指玩，事后又那样精巧地绷断她所有的心弦——如果她有心弦的话——那手法，看着简直是一种享受。啊，一个了不起的男人！”
-
-“那么您认识他？我看见您认识他，”年轻人说，又惊又乱，把想得到的头一句淡话塞进沉默里——那沉默似乎还在嗡嗡震响，满是这段短话压着的意思。
-
-“我看我们今晚选话题的手气不佳，”这古怪的女人说。“朗斯代尔（Lonsdale）那几位女眷怎么样，文森特先生？她们没有办学校吧？
-
-===Original===
-
-I am glad they don’t keep a school. Teaching, you know, unless when one has a vocation for it, as you had a few weeks ago, is uphill work. I am sorry to see you are not so sure about your work as you were then. Your sister is pretty, I suppose? and does your mother take great care of her and keep her out of harm’s way? Lambs have a silly faculty of running directly in the wolf’s road. Why don’t you take a holiday and go to see them, or have them here to live with you?”
-“You know something about them,” said Vincent, alarmed. “What has happened?﻿—tell me. It will be the greatest kindness to say it out at once.”
-“Hush,” said Mrs. Hilyard; “now you are absurd. I speak out of my own thoughts, as most persons do, and you, like all young people, make personal applications. How can I possibly know about them? I am not a fanciful woman, but there are some things that wake one’s imagination. In such a dark night as this, with such wet gleams about the streets, when I think of people at a distance, I always think of something uncomfortable happening. Misfortune seems to lie in wait about those black corners. I think of women wandering along dismal solitary roads with babies in their shameful arms﻿—and of dreadful messengers of evil approaching unconscious houses, and looking in at peaceful windows upon the comfort they are about to destroy; and I think,” she continued, crossing the road so rapidly (they were now opposite Lady Western’s house) that Vincent, who had not anticipated the movement, had to quicken his pace suddenly to keep up with her, “of evil creatures pondering in the dark vile schemes against the innocent﻿—” Here she broke off all at once, and, looking up in Vincent’s face with that gleam of secret mockery in her eyes and movement of her mouth to which he was accustomed, added, suddenly changing her tone, “Or of fine gentlemen, Mr. Vincent, profoundly bored with their own society, promenading in a dreary garden and smoking a disconsolate cigar. Look there!”
-The young minister, much startled and rather nervous, mechanically looked, as she bade him, through the little grated loophole in Lady Western’s garden-door. He saw the lights shining in the windows, and a red spark moving about before the house, as, with a little shame for his undignified position, he withdrew his eyes from that point of vantage. But Mrs. Hilyard was moved by no such sentiment.
-
-===Chinese===
-
-我很高兴她们没办学校。教书这行，您知道，除非真有那份天职——像您几个星期前那样——不然就是爬坡的苦活。我很遗憾地看到，您对自己的职分，不像那时那么有把握了。您妹妹长得俊吧，我猜？您母亲把她照看得紧，不让她走近是非？羔羊有种傻本事，专会一头跑进狼走的道。您怎么不趁假期去看看她们，或者把她们接到这儿来，同您一起住？”
-
-“您知道她们的一些事，”文森特警觉起来。“出什么事了？——告诉我。痛痛快快说出来，就是最大的好心。”
-
-“嘘，”希利亚德太太说；“您这就荒唐了。我是从自己的心思里说话，像大多数人一样；您呢，跟一切年轻人一样，句句往自己身上揽。我怎么会知道她们？我不是个想入非非的女人，可有些事情就是会唤醒人的想象。像这样漆黑的夜，街上这样湿漉漉地闪光，我一想起远处的人，就总想到要出什么不舒服的事。厄运仿佛就埋伏在那些黑角落里。我想起怀抱婴儿、走在凄凉荒路上的女人——婴儿抱在见不得人的臂弯里——想起传递凶信的可怖使者逼近懵然无觉的人家，隔着安宁的窗子，张望他们即将毁掉的温暖；我还想起，”她说着飞快地横穿马路（此刻他们正走到韦斯顿夫人宅子对面），文森特没料到这一下，只得骤然加快脚步才跟上她，“想起邪恶的东西在黑暗里盘算着对付无辜者的毒计——”说到这里她屃然打住，抬眼望着文森特的脸，眼里和嘴角带着他惯见的那种暗藏讥诮的光，又忽然换了个声调补上一句：“或者想起一位漂亮绅士，文森特先生，跟自己做伴实在腻透了，只好在凄凉的花园里踱步，抽一支愁闷的雪茄。瞧那儿！”
-
-年轻的牧师大吃一惊，心里发毛，依着她的话，机械地凑到韦斯顿夫人花园门上那个装了栅栏的小窥孔前往里看。他看见窗子里灯火通明，屋前有一点红火星在移动；他为自己这副不体面的姿势微微害臊，把眼睛从这处有利地势收了回来。希利亚德太太可全无这种顾忌。
-
-===Original===
-
-She planted herself opposite the door, and, bending her head to the little grating, gazed long and steadfastly. In the deep silence of the night, standing with some uneasiness at her side, and not insensible to the fact that his position, if he were seen by anybody who knew him, would be rather absurd and slightly equivocal, Vincent heard the footsteps of the man inside, the fragrance of whose cigar faintly penetrated the damp air. The stranger was evidently walking up and down before the house in enjoyment of that luxury which the feminine arrangements of the young Dowager’s household would not permit indoors; but the steady eagerness with which this strange woman gazed﻿—the way in which she had managed to interweave Mrs. Vincent and pretty Susan at Lonsdale into the conversation﻿—the suggestions of coming danger and evil with which her words had invested the very night, all heightened by the instinctive repugnance and alarm of which the young man had himself been conscious whenever he met the eye of Lady Western’s companion﻿—filled him with discomfort and dread. His mind, which had been lately too much occupied in his own concerns to think much of Susan, reverted now with sudden uneasiness to his mother’s cottage, from which Susan’s betrothed had lately departed to arrange matters for their speedy marriage. But how Lady Western’s “near relation”﻿—this man whom Mrs. Hilyard watched with an intense regard which looked like hatred, but might be dead love﻿—could be connected with Lonsdale, or Susan, or himself, or the poor needlewoman in Back Grove Street, Vincent could not form the remotest idea. He stood growing more and more impatient by that dark closed door, which had once looked a gate of paradise﻿—which, he felt in his heart, half-a-dozen words or a single smile could any day make again a gate of the paradise of fools to his bewildered feet﻿—the steps of the unseen stranger within, and the quick breath of agitation from the watcher by his side, being the only sounds audible in the silence of the night. At last some restless movement he made disturbed Mrs. Hilyard in her watch. She left the door noiselessly and rapidly, and turned to recross the wet road. Vincent accompanied her without saying a word.
-
-===Chinese===
-
-她在门对面站定，低下头凑着小栅孔，久久地、一动不动地凝望。在夜的深寂里，文森特略感不安地立在她身旁，并非感觉不到：他这副位置，若被哪个熟人看见，未免可笑，还有几分暖昧——他听见里面那人的脚步声，雪茄的香气淡淡地渗过潮气飘出来。那生客显然在屋前来回踱步，享受着年轻太夫人家的女性格局不许他在室内享受的那份奢侈；可这古怪女人凝望时那份持续的急切——她把文森特太太和朗斯代尔的漂亮苏珊织进谈话里的手段——她的话给这夜色蒙上的那层迫近的凶险与邪恶，再加上年轻人自己每与韦斯顿夫人那同伴目光相接便本能感到的憎恶与惊惶——这一切使他满心不适与恐惧。他的心思，近来尽被自己的事占满，无暇多想苏珊；此刻却带着突然的不安，回到母亲的小屋——苏珊的未婚夫不久前刚离开那里，去安排早日成婚的事。可韦斯顿夫人的那位“近亲”——这个希利亚德太太用一种似恨、也许还是死了的爱般的炽烈目光盯着的男人——怎么会同朗斯代尔、同苏珊、同他自己、同后格罗夫街那可怜的缝衣妇牵上关系，文森特连最遥远的影子也想不出。他在那扇紧闭的暗门前站着，越来越不耐烦；这门曾像一座天堂之门——他心里明白，只消三言两语、或一个微笑，哪一天都能再把它变成一道愚人天堂之门，引他昏乱的脚步进去——门内看不见的生客的脚步声，与身旁守望者激动的急促呼吸，是夜的寂静里仅有的声息。最后，他烦躁的一动搅扰了守望中的希利亚德太太。她悄然疾步离开那扇门，转身重新横过湿漉漉的马路。文森特一言不发地跟上。
-
-===Original===
-
-The two walked along together half the length of Grange Lane without breaking silence, without even looking at each other, till they came to the large placid white lamp at Dr. Marjoribanks’s gate, which cleared a little oasis of light out of the heart of the gloom. There she looked up at him with a face full of agitated life and motion﻿—kindled eyes, elevated head, nostril and lips swelling with feelings which were totally undecipherable to Vincent; her whole aspect changed by an indescribable inspiration which awoke remnants of what might have been beauty in that thin, dark, middle-aged face.
-“You are surprised at me and my curiosity,” she said, “and indeed you have good reason; but it is astonishing, when one is shut up in one’s self and knows nobody, how excited one gets over the sudden apparition of a person one has known in the other world. Some people die two or three times in a lifetime, Mr. Vincent. There is a real transmigration of souls, or bodies, or both if you please. This is my third life I am going through at present. I knew that man, as I was saying, in the other world.”
-“The world *does* change strangely,” said Vincent, who could not tell what to say; “but you put it very strongly﻿—more strongly than I﻿—”
-“More strongly than you can understand; I know that very well,” said Mrs. Hilyard; “but you perceive you are speaking to a woman who has died twice. Coming to life is a bitter process, but one gets over it. If you ever should have such a thing to go through with﻿—and survive it,” she added, giving him a wistful glance, “I should like to tell you my experiences. However, I hope better things. You are very well looked after at Salem Chapel, Mr. Vincent. I think of you sometimes when I look out of my window and see your tabernacle. It is not so pretty as Mr. Wentworth’s at St. Roque’s, but you have the advantage of the curate otherwise. So far as I can see, he never occupies himself with anything higher than his prayerbook and his poor people. I doubt much whether he would ever dream of replying to what you told us tonight.”
-“Probably he holds a Dissenting minister in too much contempt,” said Vincent, with an uncomfortable smile on his lips.
-“Don’t sneer﻿—never sneer﻿—no gentleman does,” said his companion. “I like you, though you are only a Dissenting minister.
-
-===Chinese===
-
-两人沿格兰奇巷默默走了半程，谁也不开口，甚至互不看一眼，直到马乔里班克斯医生家门前那盏安然的大白灯前——它从幽暗的中心清出一小片光的绿洲。在那里她抬头望他，一张脸满是激荡的生气与活动——燃亮的眼睛，扬起的头，鼻翼与嘴唇涨着文森特全然读不懂的情绪；整个面容被一种难以形容的灵烎改换了，把那瘦削、黝黑、中年的脸上一息尚存的美唤醒了。
-
-“您对我、对我的好奇感到惊讶，”她说，“也实在难怪；可是，当一个人把自己关在自己里面、谁也不认识的时候，一个前世认识的人忽然显形，人会兴奋成什么样，您就不知道了。有的人一辈子要死两三回，文森特先生。灵魂、或者肉体、或者两者一起，是真的会转世的。我眼下过的，已经是我的第三辈子了。方才我说了，那个人，是我在前世认识的。”
-
-“世界也确实变得古怪，”文森特说，不知该说什么；“可您把这说得太重了——比我——”
-
-“比您所能懂得的还重；这我知道得很清楚，”希利亚德太太说；“可您想想，您说话的对象，是个死过两回的女人。还魂是桩苦事，可人熬得过去。您哪天若也要走这么一遭——还能活下来，”她添了一句，怡然望了他一眼，“我倒愿意把我的经验讲给您听。不过，我盼着您交更好的运。塞勒姆礼拜堂把您照看得很好呢，文森特先生。我有时从窗口望见你们那座会堂，就想起您。它不如圣罗克温特沃斯先生的那座漂亮，可论别的，您比那位牧师占便宜。据我看，他操心的事，从没高过他的祈祷书和他的穷人。今晚您讲的那些，他做梦也未必想回敬一句，我深表怀疑。”
-
-“多半是他太看不起非国教牧师，”文森特说，唇边带着一丝不自在的笑。
-
-“别讥诮——永远别讥诮——绅士不干这个，”他的同伴说。“我喜欢您，虽然您不过是个非国教牧师。
-
-===Original===
-
-You know me to be very poor, and you have seen me in very odd circumstances tonight; yet you walk home with me﻿—I perceive you are steering towards Back Grove Street, Mr. Vincent﻿—without an illusion which could make me feel myself an equivocal person, and just as if this was the most reasonable thing in the world which I have been doing tonight. Thank you. You are a paladin in some things, though in others only a Dissenting minister. If I were a fairy, the gift I would endow you with would be just that same unconsciousness of your own disadvantages, which courtesy makes you show of mine.”
-“Indeed,” said Vincent, with natural gratification, “it required no discrimination on my part to recognise at once that I was addressing﻿—”
-“Hush! you have never even insinuated that an explanation was necessary, which is the very height and climax of fine manners,” said Mrs. Hilyard; “and I speak who am, or used to be, an authority in such matters. I don’t mean to give you any explanation either. Now, you must turn back and go home. Good night. One thing I may tell you, however,” she continued, with a little warmth; “don’t mistake me. There is no reason in this world why you might not introduce me to the ladies in Lonsdale, if any accident brought it about that we should meet. I say this to make your mind easy about your penitent; and now, my good young father in the faith, good night.”
-“Let me see you to your door first,” said the wondering young man.
-“No﻿—no farther. Good night,” she said, hastily, shaking hands, and leaving him. The parting was so sudden that it took Vincent a minute to stop short, under way and walking quickly as he was. When she had made one or two rapid steps in advance, Mrs. Hilyard turned back, as if with a sudden impulse.
-“Do you know I have an uneasiness about these ladies in Lonsdale?” she said; “I know nothing whatever about them﻿—not so much as their names; but you are their natural protector; and it does not do for women to be as magnanimous and generous in the reception of strangers as you are. There! don’t be alarmed. I told you I knew nothing. They may be as safe, and as middle-aged, and as ugly as I am; instead of a guileless widow and a pretty little girl, they may be hardened old campaigners like myself; but they come into my mind, I cannot tell why. Have them here to live beside you, and they will do you good.”
-
-===Chinese===
-
-您知道我很穷，今晚又见了我那样古怪的行状；可您还是陪我走回家——我看得出，您正朝后格罗夫街拐，文森特先生——不带一丝错觉，不让我觉得自己是个可疑的人，就仿佛我今晚做的这一切，是天下最合情合理的事。谢谢您。有些事上，您是位游侠骑士，虽然另一些事上不过是个非国教牧师。我要是仙女，我最想赐给您的礼物，正是您对自己短处的那份浑然不觉——正如礼数使您对我的短处浑然不觉一样。”
-
-“真的，”文森特说，带着受用的得意，“我一眼便认出我面对的是一位——这可无须什么眼力——”
-
-“嘘！您甚至从不曾暗示一句‘这需要解释’，这正是风雅的极顶与巅峰，”希利亚德太太说；“我在这方面，从前可是个权威，这话由我来说最合适。我也不打算给您任何解释。好了，您该回头回家了。晚安。不过有一句话我可以说，”她接着说，带了点热气；“别误会我。倘若机缘凑巧让我们相遇，您尽管把我引见给朗斯代尔那几位女眷，这世上没有任何说不过去的地方。我说这话，好让您对您那位忏悔者放心；现在，我善良的年轻神父，晚安。”
-
-“让我至少送您到门口，”惊异的年轻人说。
-
-“不——不用再送了。晚安，”她匆匆说完，握了握手，撇下他走了。分手来得那么突然，正迈开大步疾行的文森特，过了一分钟才煞住脚。她快步走出两三步，又忽然像凭一股冲动似的转回身来。
-
-“您可知道，我心里为朗斯代尔那几位女眷悬着？”她说；“她们的事我一概不知——连名字都不知道；可您是她们天生的保护人；而女人家接待生人，像您这样宽宏大度、慷慨热诚，是要不得的。好了！别惊慌。我说过了，我什么都不知道。她们也许像我一样安稳、一样上了年纪、一样不好看；说不定不是个没有心眼的寡妇加一个俊丫头，而是像我这样久经沙场的老卒；可她们偏偏往我心里来，我说不清为什么。把她们接来住在您身边吧，于您有好处。”
-
-“我妹妹就要出嫁了，”文森特说，愈发惊讶，就着灯光紧紧端详她的脸，想看出她是否真的一无所知、所言即所知。
-
-===Original===
-
-“My sister is about to be married,” said Vincent, more and more surprised, and looking very sharply into her face in the lamplight, to see whether she really did not know anything more than she said.
-A certain expression of relief came over her face.
-“Then all is well,” she said, with strange cordiality, and again held out her hand to him. Then they parted, and pursued their several ways through the perfectly silent and dimly-lighted streets. Vincent walked home with the most singular agitation in his mind. Whether to give any weight to such vague but alarming suggestions﻿—whether to act immediately upon the indefinite terror thus insinuated into his thoughts﻿—or to write, and wait till he heard whether any real danger existed﻿—or to cast it from him altogether as a fantastic trick of imagination, he could not tell. Eventful and exciting as the evening had been, he postponed the other matters to this. If any danger threatened Susan, his simple mother could suffer with her, but was ill qualified to protect her: but what danger could threaten Susan? He consoled himself with the thought that these were not the days of abductions or violent lovemaking. To think of an innocent English girl in her mother’s house as threatened with mysterious danger, such as might have surrounded a heroine of the last century, was impossible. If there are Squire Thornhills nowadays, their operations are of a different character. Walking rapidly home, with now and then a blast of chill rain in his face, and the lamplight gleaming in the wet streets, Vincent found less and less reason for attaching any importance to Mrs. Hilyard’s hints and alarms. It was the sentiment of the night, and her own thoughts, which had suggested such fears to her mind﻿—a mind evidently experienced in paths more crooked than any which Vincent himself, much less simple Susan, had ever known. When he reached home, he found his little fire burning brightly, his room arranged with careful nicety, which was his landlady’s appropriate and sensible manner of showing her appreciation of the night’s lecture, and her devotion to the minister; and, lastly, on the table a letter from that little house in Lonsdale, round which such fanciful fears had gathered. Never was there a letter which breathed more of the peaceful security and tranquillity of home. Mrs.
-
-===Chinese===
-
-她脸上掠过一丝释然。
-
-“那就都好了，”她说，带着一种奇怪的诚恳，又把手伸给他。于是两人分手，各自穿过彻底寂静、灯影稀疏的街道，走各自的路。
-
-文森特走在回家的路上，心里一阵异样的纷乱。这些含糊却骇人的暗示，要不要当真——要不要立刻照着这渗进他思绪的无名恐怖行动——还是先写封信，等听到真有危险再作道理——还是干脆把它当作想象的怪把戏，整个抛开，他拿不定主意。这晚上事情虽多、虽热闹，他把旁的事都押后，先想这一件。倘有凶险临到苏珊，他那位单纯的母亲只能陪着她受，保护却是保护不了的：可是，有什么凶险能临到苏珊头上呢？他拿这样的想法宽慰自己：如今可不是抢亲、逼婚的年代了。一个清白的英国姑娘，在亲生母亲家里，竟被什么神秘凶险威胁着——像上个世纪传奇女主人公身边可能围绕的那种——想都想不通。就算如今还有索恩希尔乡绅那样的人，他们的手段也换了路数了。
-
-文森特大步往家走，寒雨时不时扑一脸，灯光在湿街上闪烁；他越走越觉得，希利亚德太太的那些暗示与警报，实在没有多少分量。那不过是夜的情绪、她自己的心事，在她心里勾出的这些怕——那颗心，显然在比文森特本人、更比单纯的苏珊所知的任何路数都曲折的小径上走过。到家时，他见自己的小炉火烧得正旺，屋子收拾得妥妥帖帖——这是女房东表示她赞赏今晚的讲演、敬爱牧师的得体而懂事的方式；最后，桌上还有一封信，来自朗斯代尔那所小屋——方才种种想入非非的疑惧，正是围着它聚拢的。再没有一封信比它更透着家的安稳与宁静了。文森特
-
-===Original===
-
-Vincent wrote to her Arthur in mingled rejoicing and admonition, curious and delighted to hear of his lectures, but not more anxious about his fame and success than about his flannels and precautions against wet feet; while Susan’s postscript﻿—a half longer than the letter to which it was appended﻿—furnished her affectionate brother with sundry details, totally incomprehensible to him, of her wedding preparations, and, more shyly, of her perfect girlish happiness. Vincent laughed aloud as he folded up that woman’s letter. No mysterious horror, no whispering doubtful gloom, surrounded that house from which the pure, full daylight atmosphere, untouched by any darkness, breathed fresh upon him out of these simple pages. Here, in this humble virtuous world, were no mysteries. It was a deliverance to a heart which had begun to falter. Wherever fate might be lingering in the wild darkness of that January night, it was not on the threshold of his mother’s house.
-
-===Chinese===
-
-太太给她的阿瑟写信，欢喜与叮咛交织：听他讲演的事，又好奇又高兴；可对他的名声与成功，并不比对他的法兰绒内衣、对他防湿脚的种种嘱咐更挂心；苏珊的附言——比它所附的那封信还长出一半——给她亲爱的哥哥送来种种细节，婚礼的筹备，他全然看不懂，还有她那份少女的圆满幸福，说得更加羞怯。文森特折起这封女人的信，放声笑了。那所房子四周，没有一丝神秘的恐怖，没有一缕耳语般的可疑阴霾；一股纯粹的、满满的白昼气息，不曾沾染任何黑暗，从这几页素笺里向他拂拂吹来。在这个卑微而善良的世界里，没有秘密。对一颗已经开始发颤的心，这是一场解救。无论命运在那个一月之夜的狂乱黑暗里何处盘桓，它不在他母亲家的门槛上。
-
 ## V / 五
 ===Original===
 
@@ -1367,6 +1212,161 @@ But Mrs. Pigeon shook her head. It was the first cloud that had risen on the fi
 “我倒看不出他的头长歪了，”托泽本人权威地说。“他是累了，就这么回事——还有几分亢奋，我一点不奇怪：一个人不能既要像他这样用功，又要处处讨人喜欢——不，不——满一年他就沉下性子了，咱们心里也就有数了；至于塞勒姆和咱们这一会，我告诉你们，像眼下要有的这般机遇，从前想都别想。”
 
 可皮金太太直摇头。就文森特先生而论，这是塞勒姆礼拜堂的天上升起的第一朵云。
+
+## IX / 九
+===Original===
+
+It was a January night on which Vincent emerged abruptly from Tozer’s door, the evening of that lecture﻿—a winter night, not very cold, but very dark, the skies looking not blue, but black overhead, and the light of the lamps gleaming dismally on the pavement, which had received a certain squalid power of reflection from the recent rain; for a sharp, sudden shower had fallen while Vincent had been seated at the hospitable table of the butterman, which had chased everybody from the darkling streets. All the shops were closed, a policeman marched along with heavy tread, and the wet pavement glimmered round his solitary figure. Nothing more uncomfortable could be supposed after the warmth and light of a snug interior, however humble; and the minister turned his face hastily in the direction of his lodging. But the next moment he turned back again, and looked wistfully in the other direction. It was not to gaze along the dark length of street to where the garden-walls of Grange Lane, undiscernible in the darkness, added a far-withdrawing perspective of gentility and aristocratic seclusion to the vulgar pretensions of George Street; it was to look at a female figure which came slowly up, dimming out the reflection on the wet stones as it crossed one streak of lamplight after another. Vincent was excited and curious, and had enough in his own mind to make him wistful for sympathy, if it were to be had from any understanding heart. He recognised Mrs. Hilyard instinctively as she came forward, not conscious of him, walking, strange woman as she was, with the air of a person walking by choice at that melancholy hour in that dismal night. She was evidently not going anywhere: her step was firm and distinct, like the step of a person thoroughly self-possessed and afraid of nothing﻿—but it lingered with a certain meditative sound in the steady firm footfall. Vincent felt a kind of conviction that she had come out here to think over some problem of that mysterious life into which he could not penetrate, and he connected this strange walk involuntarily with the appearance of Lady Western and her careless companion. To his roused fancy, some incomprehensible link existed between himself and the equally incomprehensible woman before him. He turned back almost in spite of himself, and went to meet her. Mrs. Hilyard looked up when she heard his step.
+
+===Chinese===
+
+那是一个一月的夜晚，文森特从托泽家突然出门——正是他讲演的那个晚上；一个冬夜，不很冷，却很黑，头顶的天不是蓝，而是黑的，灯光惨淡地闪在人行道上；路面经了方才那阵雨，获得了一种湿漉漉的、发汙的反光——文森特坐在黄油商好客的餐桌旁时，一场急骤的阵雨落下来，把行人全都赶离了昏暗的街道。店铺全都上了门板，一个警察迈着沉重的步子巡行，湿漉漉的人行道在他孤零零的身影四围发着微光。无论多寒酸的暖屋亮室，出来之后还有什么比这更不舒服的；牧师急忙把脸转向寓所的方向。可下一刻他又转回身，怡然望向另一个方向。不是去沿着黑黢黢的长街望到格兰奇巷的园墙——黑暗里那些墙看也看不见，只在想象中给乔治街庸俗的自命添上一重渐远渐高的体面与贵胄的幽深；而是去看一个慢慢走近的女人身影：她穿过一条又一条灯光带，把湿石上的反光一段段抹暗。文森特正亢奋而好奇，心里装的心事也够多，倘若哪颗善解的心肯给，他正渴望一点同情。她走上前来时，他本能地认出了希利亚德太太；她没有察觉他，走路的气派——这古怪的女人——像一个人特意挑了这凄凉时辰、在这阴郁的夜里散步。她显然不是要去哪儿：步子坚定而分明，像那种浑身是主、什么也不怕的人的步子——只是在沉稳扎实的足音里，又带着一种沉思的流连。文森特几乎确信，她是出来思索她那神秘生活里的什么难题——那生活他无从窥入；他又不由自主地把这次古怪的散步，同韦斯顿夫人和她那位漫不经心的同伴的露面联在一起。在他这被撩起的想象里，他自己与眼前这个同样不可解的女人之间，存在某种说不清的链环。他几乎不由自主地转身，迎着她走去。希利亚德太太听见脚步声，抬起了头。
+
+===Original===
+
+She recognised him also on the spot. They approached each other much as if they had arranged a meeting at eleven o’clock of that wet January night in the gleaming, deserted streets.
+“It is you, Mr. Vincent!” she said. “I wonder why I happen to meet you, of all persons in the world, tonight. It is very odd. What, I wonder, can have brought us both together at such an hour and in such a place? You never came to see me that Monday﻿—nor any Monday. You went to see my beauty instead, and you were so lucky as to be affronted with the syren at the first glance. Had you been less fortunate, I think I might have partly taken you into my confidence tonight.”
+“Perhaps I *am* less fortunate, if that is all that hinders,” said Vincent; “but it is strange to see you out here so late in such a dismal night. Let me go with you, and see you safe home.”
+“Thank you. I am perfectly safe﻿—nobody can possibly be safer than such a woman as I am, in poverty and middle age,” said his strange acquaintance. “It is an immunity that women don’t often prize, Mr. Vincent, but it is very valuable in its way. If anybody saw you talking to an equivocal female figure at eleven o’clock in George Street, think what the butterman would say; but a single glimpse of my face would explain matters better than a volume. I am going down towards Grange Lane, principally because I am restless tonight, and don’t know what to do with myself. I shall tell you what I thought of your lecture if you will walk with me to the end of the street.”
+“Ah, my lecture?﻿—never mind,” said the hapless young minister; “I forget all about that. What is it that brings you here, and me to your side?﻿—what is there in that dark-veiled house yonder that draws your steps and mine to it? It is not accidental, our meeting here.”
+“You are talking romance and nonsense, quite inconceivable in a man who has just come from the society of deacons,” said Mrs. Hilyard, glancing up at him with that habitual gleam of her eyes. “We have met, my dear Mr. Vincent, because, after refreshing my mind with your lecture, I thought of refreshing my body by a walk this fresh night. One saves candles, you know, when one does one’s exercise at night: whereas walking by day one wastes everything﻿—time, tissue, daylight, invaluable treasures: the only light that hurts nobody’s eyes, and costs nobody money, is the light of day.
+
+===Chinese===
+
+她也当场认出了他。两人相迎走近，倒像是事先约好了一般——在这样一个湿漉漉的一月夜晚、十一点钟，在亮闪闪的空街上。
+
+“是您哪，文森特先生！”她说。“真奇怪，天底下这么多人，我今晚偏偏遇上您。太蹊跷了。是什么把我们两个凑到这个时辰、这个地方？那个星期一您没来看我——哪个星期一都没来。您倒去看我那位美人了，又那么走运，头一眼就跟那位塞壬生了嫌隙。您要是没那么走运，我想今晚我倒可以让您分担我一半的心事。”
+
+“倘若拦着的只有这一层，那我也许没那么走运呢，”文森特说；“可这样的凄风苦夜，这么晚还见您在外面，太奇怪了。让我陪您走，把您平平安安送到家。”
+
+“谢谢。我安全得很——又穷、又上了年纪的女人，谁也不会比我更安全，”他这位古怪的相识说。“这种免役，女人们不大知道珍惜，文森特先生，可它自有它的贵重。要是有人瞧见您十一点钟在乔治街上跟一个来历可疑的女人形说话，想想黄油商会怎么说；可只消看我一眼，比一整本书更能把事情说明白。我朝格兰奇巷那边走，主要因为今晚心绪不定，不知道把自己怎么办好。您肯陪我走到街尾，我就告诉您，我对您那场讲演怎么看。”
+
+“啊，我的讲演？——别管它了，”倒霉的年轻牧师说；“我全忘了。是什么把您带到这儿，把我带到您身边？——那边那所蒙着暗影的房子里，有什么东西牵着您的脚步，也牵着我的？我们在这儿相遇，不是偶然。”
+
+“您这是在讲传奇、讲胡话了——一个刚从执事们的交际场里出来的人，说出这种话，真不可想象，”希利亚德太太说，抬眼望他，眼里闪着惯常的光。“我们相遇，亲爱的文森特先生，是因为我用您的讲演提了神之后，又想在这清新的夜里散散步，提一提身体。夜里锻炼，您知道，省蜡烛：白天散步可就样样都浪费了——时间、气力、日光，都是无价之宝：唯独日光这东西，不伤任何人的眼睛，也不花任何人的钱。
+
+===Original===
+
+That illustration of yours about the clouds and the sun was very pretty. I assure you I thought the whole exceedingly effective. I should not wonder if it made a revolution in Carlingford.”
+“Why do you speak to me so? I know you did not go to listen to my lecture,” said the young minister, to whom sundry gleams of enlightenment had come since his last interview with the poor needlewoman of Back Grove Street.
+“Ah! how can you tell that?” she said, sharply, looking at him in the streak of lamplight. “But to tell the truth,” she continued, “I did actually go to hear you, and to look at other people’s faces, just to see whether the world at large﻿—so far as that exists in Carlingford﻿—was like what it used to be; and if I confess I saw something there more interesting than the lecture, I say no more than the lecturer could agree in, Mr. Vincent. You, too, saw something that made you forget the vexed question of Church and State.”
+“Tell me,” said Vincent, with an earnestness he was himself surprised at, “who was that man?”
+His companion started as if she had received a blow, turned round upon him with a glance in her dark eyes such as he had never seen there before, and in a sudden momentary passion drew her breath hard, and stopped short on the way. But the spark of intense and passionate emotion was as shortlived as it was vivid. “I do not suppose he is anything to interest you,” she answered the next moment, with a movement of her thin mouth, letting the hands that she had clasped together drop to her side. “Nay, make yourself quite easy; he is not a lover of my lady’s. He is only a near relation:﻿—and,” she continued, lingering on the words with a force of subdued scorn and rage, which Vincent dimly apprehended, but could not understand, “a very fascinating fine gentleman﻿—a man who can twist a woman round his fingers when he likes, and break all her heartstrings﻿—if she has any﻿—so daintily afterwards, that it would be a pleasure to see him do it. Ah, a wonderful man!”
+“You know him then? I saw you knew him,” said the young man, surprised and disturbed, thrusting the first commonplace words he could think of into the silence, which seemed to tingle with the restrained meaning of this brief speech.
+“I don’t think we are lucky in choosing our subjects tonight,” said the strange woman. “How about the ladies in Lonsdale, Mr. Vincent? They don’t keep a school?
+
+===Chinese===
+
+您那个云与太阳的比方，很漂亮。我向您担保，我认为整场好极了。它要在卡灵福德掀起一场革命，我也不会奇怪。”
+
+“您为什么这样同我说话？我知道您不是去听我讲演的，”年轻牧师说——自上次与后格罗夫街那可怜的缝衣妇见面之后，他心里已亮起了几线灵光。
+
+“啊！您怎么知道？”她厉声说，在灯光带里看着他。“不过说实话，”她接着说，“我确实去听了您，也去看了别人的脸，只想看看大世界——就卡灵福德还存得下的那一部分——是不是还像从前那样；我若承认在那里看见了比讲演更有趣的东西，文森特先生，我说得也超不过讲道人自己肯承认的。您不也看见了什么，把教会与国家那桩恼人的公案都忘了吗。”
+
+“告诉我，”文森特说，那份恳切连他自己都吃惊，“那个人是谁？”
+
+他的同伴猛地一震，像挨了一记打，转身向他，黑眼睛里的那一瞥，是他从未在那里见过的；一阵骤起的激愤里，她重重吸了口气，在路当中站住了。可那簇炽烈情感的火花，亮得多短暂，熄得也多快。“我想他不值得您关心，”转瞬她便答道，薄薄的嘴角动了动，把紧握的双手放回身侧。“不，您尽管放心；他不是我那位夫人的情人。他只是个近亲：——而且，”她接着说，在这几个字上流连，带着一股压住的轻蔑与怒火，文森特隐约感到了，却不能明白，“是一位非常迷人的漂亮绅士——一个男人，高兴起来，能把一个女人绕着手指玩，事后又那样精巧地绷断她所有的心弦——如果她有心弦的话——那手法，看着简直是一种享受。啊，一个了不起的男人！”
+
+“那么您认识他？我看见您认识他，”年轻人说，又惊又乱，把想得到的头一句淡话塞进沉默里——那沉默似乎还在嗡嗡震响，满是这段短话压着的意思。
+
+“我看我们今晚选话题的手气不佳，”这古怪的女人说。“朗斯代尔（Lonsdale）那几位女眷怎么样，文森特先生？她们没有办学校吧？
+
+===Original===
+
+I am glad they don’t keep a school. Teaching, you know, unless when one has a vocation for it, as you had a few weeks ago, is uphill work. I am sorry to see you are not so sure about your work as you were then. Your sister is pretty, I suppose? and does your mother take great care of her and keep her out of harm’s way? Lambs have a silly faculty of running directly in the wolf’s road. Why don’t you take a holiday and go to see them, or have them here to live with you?”
+“You know something about them,” said Vincent, alarmed. “What has happened?﻿—tell me. It will be the greatest kindness to say it out at once.”
+“Hush,” said Mrs. Hilyard; “now you are absurd. I speak out of my own thoughts, as most persons do, and you, like all young people, make personal applications. How can I possibly know about them? I am not a fanciful woman, but there are some things that wake one’s imagination. In such a dark night as this, with such wet gleams about the streets, when I think of people at a distance, I always think of something uncomfortable happening. Misfortune seems to lie in wait about those black corners. I think of women wandering along dismal solitary roads with babies in their shameful arms﻿—and of dreadful messengers of evil approaching unconscious houses, and looking in at peaceful windows upon the comfort they are about to destroy; and I think,” she continued, crossing the road so rapidly (they were now opposite Lady Western’s house) that Vincent, who had not anticipated the movement, had to quicken his pace suddenly to keep up with her, “of evil creatures pondering in the dark vile schemes against the innocent﻿—” Here she broke off all at once, and, looking up in Vincent’s face with that gleam of secret mockery in her eyes and movement of her mouth to which he was accustomed, added, suddenly changing her tone, “Or of fine gentlemen, Mr. Vincent, profoundly bored with their own society, promenading in a dreary garden and smoking a disconsolate cigar. Look there!”
+The young minister, much startled and rather nervous, mechanically looked, as she bade him, through the little grated loophole in Lady Western’s garden-door. He saw the lights shining in the windows, and a red spark moving about before the house, as, with a little shame for his undignified position, he withdrew his eyes from that point of vantage. But Mrs. Hilyard was moved by no such sentiment.
+
+===Chinese===
+
+我很高兴她们没办学校。教书这行，您知道，除非真有那份天职——像您几个星期前那样——不然就是爬坡的苦活。我很遗憾地看到，您对自己的职分，不像那时那么有把握了。您妹妹长得俊吧，我猜？您母亲把她照看得紧，不让她走近是非？羔羊有种傻本事，专会一头跑进狼走的道。您怎么不趁假期去看看她们，或者把她们接到这儿来，同您一起住？”
+
+“您知道她们的一些事，”文森特警觉起来。“出什么事了？——告诉我。痛痛快快说出来，就是最大的好心。”
+
+“嘘，”希利亚德太太说；“您这就荒唐了。我是从自己的心思里说话，像大多数人一样；您呢，跟一切年轻人一样，句句往自己身上揽。我怎么会知道她们？我不是个想入非非的女人，可有些事情就是会唤醒人的想象。像这样漆黑的夜，街上这样湿漉漉地闪光，我一想起远处的人，就总想到要出什么不舒服的事。厄运仿佛就埋伏在那些黑角落里。我想起怀抱婴儿、走在凄凉荒路上的女人——婴儿抱在见不得人的臂弯里——想起传递凶信的可怖使者逼近懵然无觉的人家，隔着安宁的窗子，张望他们即将毁掉的温暖；我还想起，”她说着飞快地横穿马路（此刻他们正走到韦斯顿夫人宅子对面），文森特没料到这一下，只得骤然加快脚步才跟上她，“想起邪恶的东西在黑暗里盘算着对付无辜者的毒计——”说到这里她屃然打住，抬眼望着文森特的脸，眼里和嘴角带着他惯见的那种暗藏讥诮的光，又忽然换了个声调补上一句：“或者想起一位漂亮绅士，文森特先生，跟自己做伴实在腻透了，只好在凄凉的花园里踱步，抽一支愁闷的雪茄。瞧那儿！”
+
+年轻的牧师大吃一惊，心里发毛，依着她的话，机械地凑到韦斯顿夫人花园门上那个装了栅栏的小窥孔前往里看。他看见窗子里灯火通明，屋前有一点红火星在移动；他为自己这副不体面的姿势微微害臊，把眼睛从这处有利地势收了回来。希利亚德太太可全无这种顾忌。
+
+===Original===
+
+She planted herself opposite the door, and, bending her head to the little grating, gazed long and steadfastly. In the deep silence of the night, standing with some uneasiness at her side, and not insensible to the fact that his position, if he were seen by anybody who knew him, would be rather absurd and slightly equivocal, Vincent heard the footsteps of the man inside, the fragrance of whose cigar faintly penetrated the damp air. The stranger was evidently walking up and down before the house in enjoyment of that luxury which the feminine arrangements of the young Dowager’s household would not permit indoors; but the steady eagerness with which this strange woman gazed﻿—the way in which she had managed to interweave Mrs. Vincent and pretty Susan at Lonsdale into the conversation﻿—the suggestions of coming danger and evil with which her words had invested the very night, all heightened by the instinctive repugnance and alarm of which the young man had himself been conscious whenever he met the eye of Lady Western’s companion﻿—filled him with discomfort and dread. His mind, which had been lately too much occupied in his own concerns to think much of Susan, reverted now with sudden uneasiness to his mother’s cottage, from which Susan’s betrothed had lately departed to arrange matters for their speedy marriage. But how Lady Western’s “near relation”﻿—this man whom Mrs. Hilyard watched with an intense regard which looked like hatred, but might be dead love﻿—could be connected with Lonsdale, or Susan, or himself, or the poor needlewoman in Back Grove Street, Vincent could not form the remotest idea. He stood growing more and more impatient by that dark closed door, which had once looked a gate of paradise﻿—which, he felt in his heart, half-a-dozen words or a single smile could any day make again a gate of the paradise of fools to his bewildered feet﻿—the steps of the unseen stranger within, and the quick breath of agitation from the watcher by his side, being the only sounds audible in the silence of the night. At last some restless movement he made disturbed Mrs. Hilyard in her watch. She left the door noiselessly and rapidly, and turned to recross the wet road. Vincent accompanied her without saying a word.
+
+===Chinese===
+
+她在门对面站定，低下头凑着小栅孔，久久地、一动不动地凝望。在夜的深寂里，文森特略感不安地立在她身旁，并非感觉不到：他这副位置，若被哪个熟人看见，未免可笑，还有几分暖昧——他听见里面那人的脚步声，雪茄的香气淡淡地渗过潮气飘出来。那生客显然在屋前来回踱步，享受着年轻太夫人家的女性格局不许他在室内享受的那份奢侈；可这古怪女人凝望时那份持续的急切——她把文森特太太和朗斯代尔的漂亮苏珊织进谈话里的手段——她的话给这夜色蒙上的那层迫近的凶险与邪恶，再加上年轻人自己每与韦斯顿夫人那同伴目光相接便本能感到的憎恶与惊惶——这一切使他满心不适与恐惧。他的心思，近来尽被自己的事占满，无暇多想苏珊；此刻却带着突然的不安，回到母亲的小屋——苏珊的未婚夫不久前刚离开那里，去安排早日成婚的事。可韦斯顿夫人的那位“近亲”——这个希利亚德太太用一种似恨、也许还是死了的爱般的炽烈目光盯着的男人——怎么会同朗斯代尔、同苏珊、同他自己、同后格罗夫街那可怜的缝衣妇牵上关系，文森特连最遥远的影子也想不出。他在那扇紧闭的暗门前站着，越来越不耐烦；这门曾像一座天堂之门——他心里明白，只消三言两语、或一个微笑，哪一天都能再把它变成一道愚人天堂之门，引他昏乱的脚步进去——门内看不见的生客的脚步声，与身旁守望者激动的急促呼吸，是夜的寂静里仅有的声息。最后，他烦躁的一动搅扰了守望中的希利亚德太太。她悄然疾步离开那扇门，转身重新横过湿漉漉的马路。文森特一言不发地跟上。
+
+===Original===
+
+The two walked along together half the length of Grange Lane without breaking silence, without even looking at each other, till they came to the large placid white lamp at Dr. Marjoribanks’s gate, which cleared a little oasis of light out of the heart of the gloom. There she looked up at him with a face full of agitated life and motion﻿—kindled eyes, elevated head, nostril and lips swelling with feelings which were totally undecipherable to Vincent; her whole aspect changed by an indescribable inspiration which awoke remnants of what might have been beauty in that thin, dark, middle-aged face.
+“You are surprised at me and my curiosity,” she said, “and indeed you have good reason; but it is astonishing, when one is shut up in one’s self and knows nobody, how excited one gets over the sudden apparition of a person one has known in the other world. Some people die two or three times in a lifetime, Mr. Vincent. There is a real transmigration of souls, or bodies, or both if you please. This is my third life I am going through at present. I knew that man, as I was saying, in the other world.”
+“The world *does* change strangely,” said Vincent, who could not tell what to say; “but you put it very strongly﻿—more strongly than I﻿—”
+“More strongly than you can understand; I know that very well,” said Mrs. Hilyard; “but you perceive you are speaking to a woman who has died twice. Coming to life is a bitter process, but one gets over it. If you ever should have such a thing to go through with﻿—and survive it,” she added, giving him a wistful glance, “I should like to tell you my experiences. However, I hope better things. You are very well looked after at Salem Chapel, Mr. Vincent. I think of you sometimes when I look out of my window and see your tabernacle. It is not so pretty as Mr. Wentworth’s at St. Roque’s, but you have the advantage of the curate otherwise. So far as I can see, he never occupies himself with anything higher than his prayerbook and his poor people. I doubt much whether he would ever dream of replying to what you told us tonight.”
+“Probably he holds a Dissenting minister in too much contempt,” said Vincent, with an uncomfortable smile on his lips.
+“Don’t sneer﻿—never sneer﻿—no gentleman does,” said his companion. “I like you, though you are only a Dissenting minister.
+
+===Chinese===
+
+两人沿格兰奇巷默默走了半程，谁也不开口，甚至互不看一眼，直到马乔里班克斯医生家门前那盏安然的大白灯前——它从幽暗的中心清出一小片光的绿洲。在那里她抬头望他，一张脸满是激荡的生气与活动——燃亮的眼睛，扬起的头，鼻翼与嘴唇涨着文森特全然读不懂的情绪；整个面容被一种难以形容的灵烎改换了，把那瘦削、黝黑、中年的脸上一息尚存的美唤醒了。
+
+“您对我、对我的好奇感到惊讶，”她说，“也实在难怪；可是，当一个人把自己关在自己里面、谁也不认识的时候，一个前世认识的人忽然显形，人会兴奋成什么样，您就不知道了。有的人一辈子要死两三回，文森特先生。灵魂、或者肉体、或者两者一起，是真的会转世的。我眼下过的，已经是我的第三辈子了。方才我说了，那个人，是我在前世认识的。”
+
+“世界也确实变得古怪，”文森特说，不知该说什么；“可您把这说得太重了——比我——”
+
+“比您所能懂得的还重；这我知道得很清楚，”希利亚德太太说；“可您想想，您说话的对象，是个死过两回的女人。还魂是桩苦事，可人熬得过去。您哪天若也要走这么一遭——还能活下来，”她添了一句，怡然望了他一眼，“我倒愿意把我的经验讲给您听。不过，我盼着您交更好的运。塞勒姆礼拜堂把您照看得很好呢，文森特先生。我有时从窗口望见你们那座会堂，就想起您。它不如圣罗克温特沃斯先生的那座漂亮，可论别的，您比那位牧师占便宜。据我看，他操心的事，从没高过他的祈祷书和他的穷人。今晚您讲的那些，他做梦也未必想回敬一句，我深表怀疑。”
+
+“多半是他太看不起非国教牧师，”文森特说，唇边带着一丝不自在的笑。
+
+“别讥诮——永远别讥诮——绅士不干这个，”他的同伴说。“我喜欢您，虽然您不过是个非国教牧师。
+
+===Original===
+
+You know me to be very poor, and you have seen me in very odd circumstances tonight; yet you walk home with me﻿—I perceive you are steering towards Back Grove Street, Mr. Vincent﻿—without an illusion which could make me feel myself an equivocal person, and just as if this was the most reasonable thing in the world which I have been doing tonight. Thank you. You are a paladin in some things, though in others only a Dissenting minister. If I were a fairy, the gift I would endow you with would be just that same unconsciousness of your own disadvantages, which courtesy makes you show of mine.”
+“Indeed,” said Vincent, with natural gratification, “it required no discrimination on my part to recognise at once that I was addressing﻿—”
+“Hush! you have never even insinuated that an explanation was necessary, which is the very height and climax of fine manners,” said Mrs. Hilyard; “and I speak who am, or used to be, an authority in such matters. I don’t mean to give you any explanation either. Now, you must turn back and go home. Good night. One thing I may tell you, however,” she continued, with a little warmth; “don’t mistake me. There is no reason in this world why you might not introduce me to the ladies in Lonsdale, if any accident brought it about that we should meet. I say this to make your mind easy about your penitent; and now, my good young father in the faith, good night.”
+“Let me see you to your door first,” said the wondering young man.
+“No﻿—no farther. Good night,” she said, hastily, shaking hands, and leaving him. The parting was so sudden that it took Vincent a minute to stop short, under way and walking quickly as he was. When she had made one or two rapid steps in advance, Mrs. Hilyard turned back, as if with a sudden impulse.
+“Do you know I have an uneasiness about these ladies in Lonsdale?” she said; “I know nothing whatever about them﻿—not so much as their names; but you are their natural protector; and it does not do for women to be as magnanimous and generous in the reception of strangers as you are. There! don’t be alarmed. I told you I knew nothing. They may be as safe, and as middle-aged, and as ugly as I am; instead of a guileless widow and a pretty little girl, they may be hardened old campaigners like myself; but they come into my mind, I cannot tell why. Have them here to live beside you, and they will do you good.”
+
+===Chinese===
+
+您知道我很穷，今晚又见了我那样古怪的行状；可您还是陪我走回家——我看得出，您正朝后格罗夫街拐，文森特先生——不带一丝错觉，不让我觉得自己是个可疑的人，就仿佛我今晚做的这一切，是天下最合情合理的事。谢谢您。有些事上，您是位游侠骑士，虽然另一些事上不过是个非国教牧师。我要是仙女，我最想赐给您的礼物，正是您对自己短处的那份浑然不觉——正如礼数使您对我的短处浑然不觉一样。”
+
+“真的，”文森特说，带着受用的得意，“我一眼便认出我面对的是一位——这可无须什么眼力——”
+
+“嘘！您甚至从不曾暗示一句‘这需要解释’，这正是风雅的极顶与巅峰，”希利亚德太太说；“我在这方面，从前可是个权威，这话由我来说最合适。我也不打算给您任何解释。好了，您该回头回家了。晚安。不过有一句话我可以说，”她接着说，带了点热气；“别误会我。倘若机缘凑巧让我们相遇，您尽管把我引见给朗斯代尔那几位女眷，这世上没有任何说不过去的地方。我说这话，好让您对您那位忏悔者放心；现在，我善良的年轻神父，晚安。”
+
+“让我至少送您到门口，”惊异的年轻人说。
+
+“不——不用再送了。晚安，”她匆匆说完，握了握手，撇下他走了。分手来得那么突然，正迈开大步疾行的文森特，过了一分钟才煞住脚。她快步走出两三步，又忽然像凭一股冲动似的转回身来。
+
+“您可知道，我心里为朗斯代尔那几位女眷悬着？”她说；“她们的事我一概不知——连名字都不知道；可您是她们天生的保护人；而女人家接待生人，像您这样宽宏大度、慷慨热诚，是要不得的。好了！别惊慌。我说过了，我什么都不知道。她们也许像我一样安稳、一样上了年纪、一样不好看；说不定不是个没有心眼的寡妇加一个俊丫头，而是像我这样久经沙场的老卒；可她们偏偏往我心里来，我说不清为什么。把她们接来住在您身边吧，于您有好处。”
+
+“我妹妹就要出嫁了，”文森特说，愈发惊讶，就着灯光紧紧端详她的脸，想看出她是否真的一无所知、所言即所知。
+
+===Original===
+
+“My sister is about to be married,” said Vincent, more and more surprised, and looking very sharply into her face in the lamplight, to see whether she really did not know anything more than she said.
+A certain expression of relief came over her face.
+“Then all is well,” she said, with strange cordiality, and again held out her hand to him. Then they parted, and pursued their several ways through the perfectly silent and dimly-lighted streets. Vincent walked home with the most singular agitation in his mind. Whether to give any weight to such vague but alarming suggestions﻿—whether to act immediately upon the indefinite terror thus insinuated into his thoughts﻿—or to write, and wait till he heard whether any real danger existed﻿—or to cast it from him altogether as a fantastic trick of imagination, he could not tell. Eventful and exciting as the evening had been, he postponed the other matters to this. If any danger threatened Susan, his simple mother could suffer with her, but was ill qualified to protect her: but what danger could threaten Susan? He consoled himself with the thought that these were not the days of abductions or violent lovemaking. To think of an innocent English girl in her mother’s house as threatened with mysterious danger, such as might have surrounded a heroine of the last century, was impossible. If there are Squire Thornhills nowadays, their operations are of a different character. Walking rapidly home, with now and then a blast of chill rain in his face, and the lamplight gleaming in the wet streets, Vincent found less and less reason for attaching any importance to Mrs. Hilyard’s hints and alarms. It was the sentiment of the night, and her own thoughts, which had suggested such fears to her mind﻿—a mind evidently experienced in paths more crooked than any which Vincent himself, much less simple Susan, had ever known. When he reached home, he found his little fire burning brightly, his room arranged with careful nicety, which was his landlady’s appropriate and sensible manner of showing her appreciation of the night’s lecture, and her devotion to the minister; and, lastly, on the table a letter from that little house in Lonsdale, round which such fanciful fears had gathered. Never was there a letter which breathed more of the peaceful security and tranquillity of home. Mrs.
+
+===Chinese===
+
+她脸上掠过一丝释然。
+
+“那就都好了，”她说，带着一种奇怪的诚恳，又把手伸给他。于是两人分手，各自穿过彻底寂静、灯影稀疏的街道，走各自的路。
+
+文森特走在回家的路上，心里一阵异样的纷乱。这些含糊却骇人的暗示，要不要当真——要不要立刻照着这渗进他思绪的无名恐怖行动——还是先写封信，等听到真有危险再作道理——还是干脆把它当作想象的怪把戏，整个抛开，他拿不定主意。这晚上事情虽多、虽热闹，他把旁的事都押后，先想这一件。倘有凶险临到苏珊，他那位单纯的母亲只能陪着她受，保护却是保护不了的：可是，有什么凶险能临到苏珊头上呢？他拿这样的想法宽慰自己：如今可不是抢亲、逼婚的年代了。一个清白的英国姑娘，在亲生母亲家里，竟被什么神秘凶险威胁着——像上个世纪传奇女主人公身边可能围绕的那种——想都想不通。就算如今还有索恩希尔乡绅那样的人，他们的手段也换了路数了。
+
+文森特大步往家走，寒雨时不时扑一脸，灯光在湿街上闪烁；他越走越觉得，希利亚德太太的那些暗示与警报，实在没有多少分量。那不过是夜的情绪、她自己的心事，在她心里勾出的这些怕——那颗心，显然在比文森特本人、更比单纯的苏珊所知的任何路数都曲折的小径上走过。到家时，他见自己的小炉火烧得正旺，屋子收拾得妥妥帖帖——这是女房东表示她赞赏今晚的讲演、敬爱牧师的得体而懂事的方式；最后，桌上还有一封信，来自朗斯代尔那所小屋——方才种种想入非非的疑惧，正是围着它聚拢的。再没有一封信比它更透着家的安稳与宁静了。文森特
+
+===Original===
+
+Vincent wrote to her Arthur in mingled rejoicing and admonition, curious and delighted to hear of his lectures, but not more anxious about his fame and success than about his flannels and precautions against wet feet; while Susan’s postscript﻿—a half longer than the letter to which it was appended﻿—furnished her affectionate brother with sundry details, totally incomprehensible to him, of her wedding preparations, and, more shyly, of her perfect girlish happiness. Vincent laughed aloud as he folded up that woman’s letter. No mysterious horror, no whispering doubtful gloom, surrounded that house from which the pure, full daylight atmosphere, untouched by any darkness, breathed fresh upon him out of these simple pages. Here, in this humble virtuous world, were no mysteries. It was a deliverance to a heart which had begun to falter. Wherever fate might be lingering in the wild darkness of that January night, it was not on the threshold of his mother’s house.
+
+===Chinese===
+
+太太给她的阿瑟写信，欢喜与叮咛交织：听他讲演的事，又好奇又高兴；可对他的名声与成功，并不比对他的法兰绒内衣、对他防湿脚的种种嘱咐更挂心；苏珊的附言——比它所附的那封信还长出一半——给她亲爱的哥哥送来种种细节，婚礼的筹备，他全然看不懂，还有她那份少女的圆满幸福，说得更加羞怯。文森特折起这封女人的信，放声笑了。那所房子四周，没有一丝神秘的恐怖，没有一缕耳语般的可疑阴霾；一股纯粹的、满满的白昼气息，不曾沾染任何黑暗，从这几页素笺里向他拂拂吹来。在这个卑微而善良的世界里，没有秘密。对一颗已经开始发颤的心，这是一场解救。无论命运在那个一月之夜的狂乱黑暗里何处盘桓，它不在他母亲家的门槛上。
 
 ## X / 十
 ===Original===
@@ -2417,501 +2417,6 @@ He could not speak as he supported her downstairs; she, clinging to him with dou
 
 “告诉我，阿瑟，告诉我！”她不觉呜咽出来，一遍又一遍，他才听清她在说什么。可他能告诉她什么？“我们得去找苏珊——可怜的苏珊！”是这年轻人说得出的一切。
 
-## XIX / 十九
-===Original===
-
-Vincent had shaken hands with his friend at the door, and hurried past, saying something about losing the train, in order to escape conversation; but, with the vivid perceptions of excitement, he heard the delivery of Phoebe’s message, and saw the complacence with which the Homerton man regarded the invitation which had anticipated his arrival. The young Nonconformist had enough to think of as he took his way once more to the railway, and tea at Mrs. Tozer’s was anything but attractive to his own fancy; yet in the midst of his wretchedness he could not overcome the personal sense of annoyance which this trifling incident produced. It came like a prick of irritating pain, to aggravate the dull horror which throbbed through him. He despised himself for being able to think of it at all, but at the same time it came back to him, darting unawares again and again into his thoughts. Little as he cared for the entertainments and attention of his flock, he was conscious of a certain exasperation in discovering their eagerness to entertain another. He was disgusted with Phoebe for bringing the message, and disgusted with Beecher for looking pleased to receive it. “Probably he thinks he will supersede me,” Vincent thought, in sudden gusts of disdain now and then, with a sardonic smile on his lip, waking up afterwards with a thrill of deeper self-disgust, to think that anything so insignificant had power to move him. When he plunged off from Carlingford at last, in the early falling darkness of the winter afternoon, and looked back upon the few lights struggling red through the evening mists, it was with a sense of belonging to the place where he had left an interloper who might take his post over his head, which, perhaps, no other possible stimulant could have given him. He thought with a certain pang of Salem, and that pulpit which was his own, but in which another man should stand tomorrow, with a quickened thrill of something that was almost jealousy; he wondered what might be the sentiments of the connection about his deputy﻿—perhaps Brown and Pigeon would prefer that florid voice to his own﻿—perhaps Phoebe might find the substitute more practicable than the incumbent. Nothing before had ever made Salem so interesting to the young pastor as Beecher’s complacence over that invitation to tea.
-But he had much more serious matters to consider in his rapid journey.
-
-===Chinese===
-
-文森特在门口同朋友握了手，匆匆而过，咝哝了一句怕误了火车，好躲开寒暄；可亢奋中的知觉格外鲜明，菲比口信的内容他听见了，那位霍默顿人望着这张抢在他到达之前送到的请帖时的那副得意，他也看见了。这位年轻的非国教徒再次走向车站，心事已经够多了；托泽太太的茶会，在他自己想象里更是毫无引诱力；可就在这般凄苦之中，他偏偏克服不了这桩小事惹起的个人不快。它像一根恼人的刺，扎得他周身搏动的那种钝钝的恐怖愈发难熬。他鄙夷自己竟还会想它；可同时它又一再回来，冷不防扎进他的思绪。他对羊群的款待与殷勤本没放在心上，可发现他们巴不得款待别人，心里却升起一股说不出的恼火。菲比来传这个口信，他嫌恶；比彻（Beecher）接帖时那副欢喜相，他也嫌恶。“多半他还想着取我而代之呢，”文森特不时突发地这样想，唇边挂着讥诮，随后又怀着更深的自厌一凛：这样微不足道的事，竟也有力量撼动他。当他终于离开卡灵福德，在冬日下午早早垂落的暮色里，回头望着几点红灯挣扎着穿过夜雾时，心里怀着一种归属感——属于那个他掠下一个僭越者、那人兴许会爬到他头上顶了他的位置的地方；这份刺激，恐怕别的什么都给不了他。他带着一阵隐痛想起塞勒姆，想起那座属于他自己的讲坛——明天站上去的却是另一个人——心头掠过一阵近乎嫉妒的悸动；他寻思“本会”对他的代理人会作何感想——说不定布朗和皮金更爱那副华丽嗓门——说不定菲比会觉得，那位替补比在职的更实惠。打从前来，没有什么让这位年轻牧师觉得塞勒姆这样有趣过——全亏比彻对那张茶帖的那份得意。
-
-但在这趟疾驰的旅途上，他还有沉重得多的事情要想。
-
-===Original===
-
-Vincent was but a man, though he was Susan’s brother. He did not share those desperate hopes which afforded a kind of forlorn comfort and agony of expectation to his mother’s heart. No thought that Susan would come home either to Carlingford or Lonsdale was in his mind. In what way soever the accursed villain, whom his face blanched with deadly rage to think of, had managed to get her in his power, Susan’s sweet life was lost, her brother knew. He gave her up with unspeakable anguish and pity; but he did give her up, and hoped for no deliverance. Shame had taken possession of that image which fancy kept presenting in double tenderness and brightness to him as his heart burned in the darkness. He might find her indeed; he might snatch her out of these polluting arms, and bring home the sullied lily to her mother, but never henceforward could hope or honour blossom about his sister’s name. He made up his mind to this in grim misery, with his teeth clenched, and a desperation of rage and horror in his heart. But in proportion to his conviction that Susan would not return, was his eagerness to find her, and snatch her away. To think of her in horror and despair was easier than to think of her deluded and happy, as might be﻿—as most probably was the case. This latter possibility made Vincent frantic. He could scarcely endure the slowness of the motion which was the highest pitch of speed that skill and steam had yet made possible. No express train could travel so fast as the thoughts which went before him, dismal pioneers penetrating the most dread abysses. To think of Susan happy in her horrible downfall and ruin was more than flesh or blood could bear.
-When Vincent reached town, he took his way without a moment’s hesitation to the street in Piccadilly where he had once sought Mr. Fordham. He approached the place now with no precautions; he had his cab driven up to the door, and boldly entered as soon as it was opened. The house was dark and silent but for the light in the narrow hall; nobody there at that dead hour, while it was still too early for dinner. And it was not the vigilant owner of the place, but a drowsy helper in a striped jacket who presented himself at the door, and replied to Vincent’s inquiry for Colonel Mildmay, that the Colonel was not at home﻿—never was at home at that hour﻿—but was not unwilling to inquire, if the gentleman would wait.
-
-===Chinese===
-
-文森特虽是苏珊的哥哥，终究只是个男人。母亲心里靠着那种孤注一掷的希望，得着一种凄凉的安慰和煎熬的期待，他没有份。苏珊还会回到卡灵福德或朗斯代尔的家——这样的念头，他心里没有。那个该诅咒的恶棍——只要想到他，他的脸便因死一般的狂怒而发白——不论用什么手段把她攥进了手心，哥哥知道，苏珊那甜美的性命算是毁了。他怀着言语无法形容的剧痛与怜惜舍弃了她；他是真的舍弃了她，不指望什么解救。污名已经占据了那个形象——在黑暗中焚烧的心里，想象还总把它加倍温柔、加倍明亮地捧到他面前。他也许真能找到她；也许能把她从那双玷污人的臂膀里夺出来，把这株蒙尘的百合带回家交给母亲；可从此以后，希望与清白再不能在他妹妹的名字上开花。他在狰狞的悲苦里认了命，咬紧牙关，心里一团狂怒与恐怖的绝望。可他越是确信苏珊回不来，就越急于找到她，把她夺走。想她在恐怖与绝望里，倒还容易些；难的是想她受了骗还快快活活——兴许是这样——多半是这样。后面这一种可能，把文森特逼得发狂。这已是技术与蒸汽至今所能达到的极速，他却几乎忍受不了这运动的迟缓。任何特快列车也追不上跑在他前头的那些念头——阴郁的先锋，正凿穿最可怕的深渊。想到苏珊在那可怕的沉沦与毁灭里竟然幸福，血肉之躯受不了。
-
-文森特一到伦敦，片刻也不迟疑，径直奔向皮卡迪利那条他寻访过福德姆先生的街。这回他全无顾忌；叫马车一直赶到门口，门一开便径直闯了进去。屋里黑洞洞、静悄悄，只有窄门厅里一点灯；这个死寂的时辰谁也不在，离晚饭又还太早。出现在门口的不是那位警觉的宅子主人，而是一个穿条纹外套、睡眼惺忪的帮仆；他回答文森特对米尔德梅上校的询问：上校不在家——这个钟点从不在家——不过要是先生肯等，他倒可以进去问问。
-
-===Original===
-
-Vincent put up the collar of his coat about his ears, and stood back with eager attention, intently alive to everything. Evidently the ruler of the house was absent as well as the Colonel. The man lounged to the staircase and shouted down, leaning upon the bannisters. No aside or concealment was possible in this perfectly easy method of communication. With an anxiety strongly at variance with the colloquy thus going on, and an intensification of all his faculties which only the height of excitement could give, Vincent stood back and listened. He heard every step that passed outside; the pawing of the horse in the cab that waited for him, the chance voices of the passengers, all chimed in, without interrupting the conversation between the man who admitted him and his fellow-servant downstairs.
-“Jim, is the Colonel at home?﻿—he ain’t, to be sure, but we wants to know particklar. Here,” in a slightly lowered voice, “his mother’s been took bad, and the parson’s sent for him. When is he a-going to be in to dinner? Ask Cookie; she’ll be sure to know.”
-“The Colonel ain’t coming in to dinner, stoopid,” answered the unseen interlocutor; “he ain’t been here all day. Out o’ town. Couldn’t you say so, instead of jabbering? Out o’ town. It’s allays safe to say, and this time it’s true.”
-“What’s he a-doing of, in case the gen’leman should want to know?” said the fellow at the head of the stair.
-“After mischief,” was the brief and emphatic answer. “You come along down to your work, and let the Colonel alone.”
-“Any mischief in particklar?” continued the man, tossing a dirty napkin in his hand, and standing in careless contempt, with his back to the minister. “It’s a pleasant way the Colonel’s got, that is: any more particklars, Jim?﻿—the gen’leman’ll stand something if you’ll let him know.”
-“Hold your noise, stoopid﻿—it ain’t no concern o’ yours﻿—my master’s my master, and I ain’t a-going to tell his secrets,” said the voice below. Vincent had made a step forward, divided between his impulse to kick the impertinent fellow who had admitted him downstairs, and the equally strong impulse which prompted him to offer any bribe to the witness who knew his master’s secrets; but he was suddenly arrested in both by a step on the street outside, and the grating of a latchkey in the door. A long light step, firm and steady, with a certain sentiment of rapid silent progress in it.
-
-===Chinese===
-
-文森特把大衣领子竖起来护住耳朵，退在一旁，热切地注意着，样样不肯放过。显然，宅子的主人同上校一样不在。那人懒洋洋踱到楼梯口，趴在栏杆上朝下面喊。这样全无遮拦的通话法，什么低语密谈都无从谈起。那场闲谈与此刻文森特的焦灼全不相称；他退在一旁听着，全副官能都绷紧了——只有亢奋到极点才有的绷紧。外面走过的每一步他都听得见；候着他的马车上马蹄刨地，过路人的偶然人语，全都融在一片声里，并不打断开门人与楼下同伴的交谈。
-
-“吉姆，上校在家不？——不在，这是自然；可我们有要紧事得问准了。听着，”声音压低了些，“他老太太病重了，牧师派人来叫他。他几时回来吃晚饭？问问厨娘；她保准知道。”
-
-“上校不回来吃晚饭，蠢货，”看不见的答话人说；“他一整天没露面。出城了。你就不能这么答一句，省得瞎嚷嚷？出城了。这话怎么说都保险，这回还是真的。”
-
-“他干什么去了？兴许那位先生要问，”楼梯口的家伙说。
-
-“干祸害人的事去了，”回答简短而重。“你下来干你的活，少管上校的事。”
-
-“有什么特别的祸害不？”那人接着问，手里颠着一条脏餐巾，背对牧师，一副满不在乎的轻慢。“上校这路子倒痛快，没错：还有细节没有，吉姆？——那位先生肯出钱，只要你透给他。”
-
-“闭嘴，蠢货——不关你的事——我的主子是我的主子，他的秘密我不往外说，”楼下的声音说。
-
-文森特上前一步，一半想踹那放他进来的无礼家伙，一半又想贿赂这位知晓主人秘密的证人，两股冲动同样强烈；可街上一阵脚步、门里弹簧钥匙的一声摩擦，把两股冲动一齐钉住了。一记轻长的脚步，坚定沉稳，带着某种迅疾无声、长驱直入的意味。
-
-===Original===
-
-Vincent could not tell what strange fascination it was that made him turn round to watch this newcomer. The stranger’s approach thrilled him vaguely, he could not tell how. Then the door opened, and a man appeared like the footstep﻿—a very tall slight figure, stooping forward a little; a pale oval face, too long to be handsome, adorned with a long brown beard; thoughtful eyes, with a distant gleam in them, now and then flashing into sudden penetrating glances﻿—a loose dress too light for the season, which somehow carried out all the peculiarities of the long light step, the thin sinewy form, the thoughtful softness and keenness of the eye. Even in the height of his own suspense and excitement, Vincent paused to ask himself who this could be. He came in with one sudden glance at the stranger in the hall, passed him, and calling to the man, who became on the moment respectful and attentive, asked if there were any letters. “What name, sir?﻿—beg your pardon﻿—my place ain’t upstairs,” said the fellow. What was the name? Vincent rushed forward when he heard it, and seized the newcomer by the shoulder with the fierceness of a tiger. “Fordham!” cried the young man, with boiling rage and hatred. Next moment he had let go his grasp, and was gazing bewildered upon the calm stranger, who looked at him with merely a thoughtful inquiry in his eyes. “Fordham﻿—at your service﻿—do you want anything with me?” he asked, meeting with undiminished calm the young man’s excited looks. This composure put a sudden curb on Vincent’s passion.
-“My name is Vincent,” he said, restraining himself with an effort; “do you know now what I want with you? No? Am I to believe your looks or your name? If you are the man,” cried the young Nonconformist, with a groan out of his distracted heart, “whom Lady Western could trust with life, to death﻿—or if you are a fiend incarnate, making misery and ruin, you shall not escape me till I know the truth. Where is Susan? Here is where her innocent letters came﻿—they were addressed to your name. Where is she now? Answer me! For you, as well as the rest of us, it is life or death.”
-“You are raving,” said the stranger, keeping his awakened eyes fixed upon Vincent; “but this is easily settled. I returned from the East only yesterday. I don’t know you. What was that you said about Lady﻿—Lady﻿—what lady? Come in: and my name?
-
-===Chinese===
-
-文森特说不清是什么古怪的磁力，叫他转过身去看这位来客。那生人临近的脚步让他没来由地一颤，怎么颤的他也说不清。随后门开了，进来一个同那脚步声一样的人——极高极瘦的身影，微微前倾；一张苍白的鹅蛋脸，长了些，算不上俊，蓄着一部棕色长须；一双沉思的眼睛，目光里有一层邈远的光，间或忽地闪成锐利的一瞥；一身宽松的衣裳，对这个季节太单薄了些，却不知怎的正合着那轻长步态的全部特质、那精瘦多筋的身形、那目光中沉思的柔和与犀利。即便在悬念与亢奋的顶点，文森特也顿了一顿，暗问这能是谁。他进来时对门厅里的生人屃然一瞥，走了过去，唤住那仆人——那人登时恭敬殷勤起来——问有没有信。
-
-“贵姓，先生？——您恕罪——我不管楼上的事，”那家伙说。
-
-报的是什么姓？文森特一听，猛冲上前，像老虎一样攥住来人的肩膀。“福德姆！”年轻人喊道，怒火与仇恨一齐沸腾。
-
-下一刻他已松开手，怔怔望着这位平静的生人——对方看他，眼里只有一点沉思的探询。“福德姆——听您吩咐——您找我有事？”他问，迎着年轻人激愤的神色，平静不减分毫。这份镇定给文森特的怒火突然套上了笼头。
-
-“我叫文森特，”他强自按捺着说；“现在您知道我找您做什么了？不知道？我该信您这张脸，还是信您这个姓？您若是那个人，”年轻非国教徒喊道，一颗慌乱的心里迸出一声呻吟，“韦斯顿夫人能拿性命相托、至死不渝的那个人——或者您是个现世的恶鬼，专门制造苦难与毁灭——不弄清真相，您别想从我手里走脱。苏珊在哪儿？她那些清白的信就是寄到这儿来的——收信人是您的名字。她现在在哪儿？回答我！对您同对我们所有人一样，这是人命关天。”
-
-“您在说胡话，”生人说，那双惊醒的眼睛盯住文森特；“可这容易说清。我昨天才从东方回来。我不认识您。您方才说到一位夫人——夫人——什么夫人？进来：还有我的名字，
-
-===Original===
-
-﻿—my name has been unheard in this country, so far as I know, for ten years. Lady﻿—?﻿—come in and explain what you mean.”
-The two stood together confronting each other in the little parlour of the house, where the striped jacket quickly and humbly lighted the gas. Vincent’s face, haggard with misery and want of rest, looked wild in that sudden light. The stranger stood opposite him, leaning forward with a strange eagerness and inquiry. He did not care for Vincent’s anxiety, who was a stranger to him; he cared only to hear again that name﻿—Lady﻿—? He had heard it already, or he would have been less curious; he wanted to understand this wonderful message wafted to him out of his old life. What did it matter to Herbert Fordham, used to the danger of the deserts and mountains, whether it was a maniac who brought this chance seed of a new existence to his wondering heart?
-“A man called Fordham has gone into my mother’s house,” said Vincent, fixing his eyes upon those keen but visionary orbs which were fixed on him﻿—“and won the love of my sister. She wrote to him here﻿—to this house; yesterday he carried her away, to her shame and destruction. Answer me,” cried the young man, making another fierce step forward, growing hoarse with passion, and clenching his hands in involuntary rage﻿—“was it you?”
-“There are other men called Fordham in existence besides me,” cried the stranger, with a little irritation; then seizing his loose coat by its pockets, he shook out, with a sudden impatient motion, a cloud of letters from these receptacles. “Because you seem in great excitement and distress, and yet are not, as far as I can judge,” said Mr. Fordham, with another glance at Vincent, “mad, I will take pains to satisfy you. Look at my letters; their dates and postmarks will convince you that what you say is simply impossible, for that I was not here.”
-Vincent clutched and took them up with a certain blind eagerness, not knowing what he did. He did not look at them to satisfy himself that what Fordham said was true. A wild, half-conscious idea that there must be something in them about Susan possessed him; he saw neither dates nor postmark, though he held them up to the light, as if they were proofs of something. “No,” he said at last, “it was not you﻿—it was that fiend Mildmay, Rachel Russell’s husband. Where is he?
-
-===Chinese===
-
-——就我所知，这十年里，没有人在这国度提起过我的名字。夫人——？——进来，把您的意思说明白。”
-
-两人在宅子的小客厅里对面而立；穿条纹外套的仆人赶紧奴颜婢膝地点亮了煤气灯。文森特那张被悲苦与不眠折磨得憔悴的脸，在骤亮的灯光里显得狂乱。生人立在他对面，带着一种古怪的急切与探询，微微前倾。文森特的焦灼他并不挂心——那不过是个生人；他一心只想再听一遍那个称呼——夫人——？他已经听见过一次，否则还不会这样好奇；他想弄明白这条从他的旧生命里飘来的奇异的音信。对赫伯特·福德姆（Herbert Fordham）——惯于沙漠与群山之险的人——来说，把这样一粒新生的偶然种子送进他讶异心里的，是个疯子不是，又有什么要紧？
-
-“一个叫福德姆的人进了我们家，”文森特说，眼睛盯住那双也盯着他的、锐利而恍惚的眼球——“骗走了我妹妹的爱情。她往这里给他写信——就是这所房子；昨天他把她带走了，带向她的耻辱与毁灭。回答我，”年轻人喊道，又狠狠抢前一步，怒得声音嘶哑，双手不由自主地攥紧——“是您不是？”
-
-“世上叫福德姆的，又不是只有我一个，”生人喊道，带一点火气；随即抓住宽松外衣的两只口袋，猛地一抖，从那两个容身之处抖出一大蓬信来。“看您激动悲苦成这样，可据我判断，还不至于，”福德姆先生又瞥了文森特一眼，说，“是疯子；我就费点神，叫您信服。看看我的信；它们的日期和邮戳会叫您明白，您说的事根本不可能——因为我不在这里。”
-
-文森特一把抓起那些信，带着一种盲目的急切，不知自己在做什么。他看它们，不是为了确证福德姆所言不虚。一个狂乱而半清醒的念头攫住了他：里面必定有关于苏珊的东西；他把信举向灯光，却既没看见日期也没看见邮戳——仿佛它们是什么证物似的。“不，”他终于说，“不是您——是那个恶鬼米尔德梅，蕾切尔·拉塞尔（Rachel Russell）的丈夫。他在哪儿？
-
-===Original===
-
-he has taken your name, and made you responsible for his devilish deeds. Help me, if you are a Christian! My sister is in his hands, curse him! Help me, for the sake of your name, to find them out. I am a stranger, and they will give me no information; but they will tell you. For God’s sake, ask and let me go after them. If ever you were beholden to the help of Christian men, help me! for it is life and death!”
-“Mildmay! Rachel Russell’s husband? under my name?” said Mr. Fordham, slowly. “I *have* been beholden to Christian men, and that for very life. You make a strong appeal: who are you that are so desperate? and what was that you said?”
-“I am Susan Vincent’s brother,” said the young Nonconformist; “that is enough. This devil has taken your name; help me, for heaven’s sake, to find him out!”
-“Mildmay?﻿—devil? yes, he is a devil! you are right enough: I owe him no love,” said Fordham; then he paused and turned away, as if in momentary perplexity. “To help that villain to his reward would be a man’s duty; but,” said the stranger, with a heavy sigh, upon which his words came involuntarily, spoken to himself, breathing out of his heart﻿—“he is *her* brother, devil though he is!”
-“Yes!” cried Vincent, with passion, “he is *her* brother.” When he had said the words, the young man groaned aloud. Partly he forgot that this man, who looked upon him with so much curiosity, was the man who had brought tears and trembling to Her; partly he remembered it, and forgot his jealousy for the moment in a bitter sense of fellow-feeling. In his heart he could see her, waving her hand to him out of her passing carriage, with that smile for which he would have risked his life. Oh, hideous fate! it was *her* brother whom he was bound to pursue to the end of the world. He buried his face in his hands, in a momentary madness of anguish and passion. Susan floated away like a mist from that burning personal horizon. The love and the despair were too much for Vincent. The hope that had always been impossible was frantic now. When he recovered himself, the stranger whom he had thus unawares taken into his confidence was regarding him haughtily from the other side of the table, with a fiery light in his thoughtful eyes. Suspicion, jealousy, resentment, had begun to sparkle in those orbs, which in repose looked so far away and lay so calm. Mr.
-
-===Chinese===
-
-他盗用了您的名字，叫您替他的魔行背名。您若是个基督徒，帮帮我！我妹妹在他手里，诅咒他！看在您名字的分上，帮我把他们找出来。我是个外乡人，他们什么都不肯告诉我；可他们会告诉您。看上帝分上，去问出来，让我去追他们。您若也曾受过基督徒的扶助，帮帮我！这是人命关天！”
-
-“米尔德梅！蕾切尔·拉塞尔的丈夫？顶着我的名字？”福德姆先生缓缓地说。“我确实受过基督徒的扶助，还是救命的扶助。您这请求够分量：您是谁，这样拼命？方才说的是什么？”
-
-“我是苏珊·文森特的哥哥，”年轻非国教徒说；“这就够了。这个魔鬼盗了您的名字；看老天分上，帮我找到他！”
-
-“米尔德梅？——魔鬼？对，他是个魔鬼！您说得一点不错：我不欠他半点情，”福德姆说；随后他顿住，转过身去，像一时陷入了为难。“帮着送那个恶棍去领他应得的报应，是男人的本分；可是，”生人重重叹了一声，话随着这声叹息不由自主地涌出来，是说给自己听的，从心里呼出来的——“他是她的哥哥，虽则是魔鬼！”
-
-“正是！”文森特激懷地喊道，“他是她的哥哥。”
-
-话一出口，年轻人失声呻吟起来。一半是忘了：这个满怀好奇打量他的人，正是曾把眼泪与颤抖带给她的那个人；一半又是记起了，于是一时的醋意，消在了一份苦涩的同病相怜里。他心里看得见她，从驶过的马车里向他挥手，带着那一抹他甘愿拿性命去换的微笑。哦，可憎的命运！他必须追到天涯海角的，竟是她的哥哥。他把脸埋进双手，一阵伤痛与激情交攻的短暂的癫狂。苏珊像雾一样，从他燃烧的心界上飘散了。爱与绝望，文森特承受不住。那从来无望的希望，此刻疯了。等他回过神，那位被他不知不觉引为心腹的生人，正从桌子另一头傲然打量他，沉思的眼睛里燃着火光。猜疑、嫉妒、怨怼，已在那对眼球里闪起来——静定时，它们那样邈远、那样安然。
-
-===Original===
-
-Fordham measured the haggard and worn-out young man with a look of rising dislike and animosity. He was at least ten years older than the young Nonconformist, who stood there in his wretchedness and exhaustion entirely at disadvantage, looking, in his half-clerical dress, which he had not changed for four-and-twenty hours, as different as can be conceived from the scrupulously dressed gentleman in his easy morning habiliments, which would not have been out of place in the rudest scene, yet spoke of personal nicety and high-breeding in every easy fold. Vincent himself felt the contrast with an instant flush of answering jealousy and passion. For a moment the two glanced at each other, conscious rivals, though not a word of explanation had been spoken. It was Mr. Fordham who spoke first, and in a somewhat hasty and imperious tone.
-“You spoke of a lady﻿—Lady Western, I think. As it was you yourself who sought this interview, I may be pardoned if I stumble on a painful subject,” he said, with some bitterness. “I presume you know that lady by your tone﻿—was it she who sent you to me? No? Then I confess your appeal to a total stranger seems to me singular, to say the least of it. Where is your proof that Colonel Mildmay has used my name?”
-“Proof is unnecessary,” said Vincent, firing with kindred resentment; “I have told you the fact, but I do not press my appeal, though it was made to your honour. Pardon me for intruding on you so long. I have now no time to lose.”
-He turned away, stung in his hasty youthfulness by the appearance of contempt. He would condescend to ask no farther. When he was once more outside the parlour, he held up the half-sovereign, which he had kept ready in his hand, to the slovenly fellow in the striped jacket. “Twice as much if you will tell where Colonel Mildmay is gone,” he said, hurriedly. The man winked and nodded and pointed outside, but before Vincent could leave the room a hasty summons came from the parlour which he had just left. Then Mr. Fordham appeared at the door.
-“If you will wait I will make what inquiries I can,” said the stranger, with distant courtesy and seriousness. “Excuse me﻿—I was taken by surprise: but if you have suffered injury under my name, it is my business to vindicate myself. Come in. If you will take my advice, you will rest and refresh yourself before you pursue a man with all his wits about him.
-
-===Chinese===
-
-福德姆把这位憔悴疲惫的年轻人从头到脚量了一遍，眼里的嫌恶与敌意节节上升。他比这位年轻非国教徒至少年长十岁；年轻人立在那样，凄惶、疲惫，全然落于下风：一身半牧师式的装束，二十四小时没换过，同对面那位一丝不苟的绅相比——绅士一身闲适的晨装，哪怕置身最荒野的场合也不失体，而每一道宽松的褶皱都透着个人的洁癖与高门的教养——其差别不可以道里计。文森特自己也感到了这层对比，应声涌起一阵嫉妒与激愤的红潮。一时间两人对视着，彼此心照的对手，虽然一句挑明的话也没有。先开口的是福德姆先生，语气不免急躁专断。
-
-“您提到一位夫人——我想，是韦斯顿夫人。既然是您自己寻上门来的，我无意撞进一桩痛楚的话题，还望见谅，”他说，带着几分酸意。“听您的口气，我料您认识那位夫人——是地差您来找我的？不是？那我得承认，您对素不相识的人发这样的请求，说得轻些，也未免蹊跷。您有什么凭据，说米尔德梅上校盗用了我的名字？”
-
-“凭据不必要，”文森特说，同款的怨怼也蹿了上来；“事实我已告诉了您。我的请求虽是向您的荣誉发出的，如今也不坚持了。原谅我搅扰您这么久。我现在一刻也耽搁不起了。”
-
-他转身走开，年轻人的急脾气被那副轻蔑之色蜇着了。他再不肯低声下气地多求一句。一出客厅，他就把早握在手里的半镑金币举给那个穿条纹外套的遢遢家伙。“说出米尔德梅上校去了哪儿，加一倍，”他急急地说。那人眨眨眼，点点头，朝外一指；可文森特还没走脱，他刚离开的客厅里传出急急一声唤。福德姆先生出现在门口。
-
-“您若肯等，我这就去尽力打听，”生人说，客气而郑重，却不失疏远。“恕我失礼——我方才措手不及：可您既然在我的名字下受了损害，洗刷我自己便是我的事。进来。您若肯听我一句，去追一个精明十足的人之前，先歇一歇，缓一缓。
-
-===Original===
-
-Wait for me here and I will bring you what information I can. You don’t suppose I mean to play you false?” he added, with prompt irritation, seeing that Vincent hesitated and did not at once return to the room. It was no relenting of heart that moved him to make this offer. It was with no softening of feeling that the young Nonconformist went back again and accepted it. They met like enemies, each on his honour. Mr. Fordham hastened out to acquit himself of that obligation. Vincent threw himself into a chair, and waited for the result.
-It was the first moment of rest and quiet he had known since the morning of the previous day, when he and his mother, alarmed but comparatively calm, had gone to see Mrs. Hilyard, who was now, like himself, wandering, with superior knowledge and more desperate passion, on the same track. To sit in this house in the suspicious silence, hearing the distant thrill of voices which might guide or foil him in his search; to think who it was whom he had engaged to help him in his terrible mission; to go over again in distracted gleams and snatches the brief little circle of time which had brought all this about, the group of figures into which his life had been absorbed﻿—rapt the young man into a maze of excited musing, which his exhausted frame at once dulled and intensified. They seemed to stand round him, with their faces so new, yet so familiar﻿—that needlewoman with her emphatic mouth﻿—Mildmay﻿—Lady Western﻿—last of all, this man, who was not Susan’s lover﻿—not Susan’s destroyer﻿—but a man to be trusted “with life﻿—to death!” Vincent put up his hands to put away from him that wonderful circle of strangers who shut out everything else in the world﻿—even his own life﻿—from his eyes. What were they to him? he asked, with an unspeakable bitterness in his heart. Heaven help him! they were the real creatures for whom life and the world were made﻿—he and his poor Susan the shadows to be absorbed into, and under them; and then, with a wild, bitter, hopeless rivalry, the mind of the poor Dissenting minister came round once more to the immediate contact in which he stood﻿—to Fordham, in whose name his sister’s life had been shipwrecked, and by whom, as he divined with cruel foresight, his own hopeless love and dreams were to be made an end of. Well! what better could they come to?
-
-===Chinese===
-
-在这儿等我，我把能打听到的都带给您。您总不至于疑心我要耍花招？”见文森特迟疑着没有立刻回屋，他又添上一句，火气来得快。促成他这番提议的，不是心肠发软。年轻的非国教徒回身领了这份好意，心里也没有半点软化。他们像敌人一样相会，各自押上自己的名誉。福德姆先生匆匆出去履行那桩义务。文森特跌进椅子里，等着结果。
-
-这是他自前一天早晨以来头一刻安歇——那天早晨，他同母亲惊惶未定却还算镇静，去见了希利亚德太太；此刻她也同他一样奔波着，循着同一条线索，带着比他更深的内情和更绝望的激情。坐在这所房子可疑的寂静里，听着远处人语的震颤——那些话可能给他指路，也可能断他的路；想着自己请来同担这桩可怕使命的竟是何人；再在纷乱的浮光与片段里，把酿成这一切的那一小圈时光、把他整个人生被吸进去的那一小群身影重过一遍——年轻人被卷入一片亢奋的冥想迷宫，疲惫的身体把它钝化，又把它烧得更旺。他们仿佛环立在他四周，一张张脸那样陌生，又那样熟稳——那个嘴唇刚烈的缝衣妇——米尔德梅——韦斯顿夫人——最后是这个人：他不是苏珊的情人——不是苏珊的毁灭者——而是个“拿性命相托——至死不渝”信得过的人。文森特举起双手，想把这一圈奇异的陌生人从眼前推开——他们挡住了世上其余的一切，连他自己的生活也挡在了外面。他们与他何干？他问，心里一阵说不出的苦。老天救他！他们才是生命与世界为其造成的真实造物——他同他可怜的苏珊，不过是影子，要被吸进他们里面、垫在他们底下；而后，带着一阵狂乱、苦涩、无望的争胜之心，这可怜的非国教牧师的思绪，又转回到他眼下正面对的这个人——福德姆：顶着他的名字，他妹妹的一生触了礁；而凭着一副残忍的先见，文森特料定，自己那无望的爱与梦，也将断送在此人手里。罢了！他们还能落到什么更好的下场？
-
-===Original===
-
-but it was hard to think of him, with his patrician looks, his negligent grace, his conscious superiority, and to submit to accept assistance from him even in his sorest need. These thoughts were in his mind when Mr. Fordham hastily reentered the room. A thrill of excitement now was in the long, lightly-falling step, which already Vincent, with the keen ear of rivalry almost as quick as that of love, could recognise as it approached. The stranger was disturbed out of his composure. He shut the door and came up to the young man, who rose to meet him, with a certain excited repugnance and attraction much like Vincent’s own feelings.
-“You are quite right,” he said, hastily; “I find letters have been coming here for some months, addressed as if to me, which Mildmay has had. The man of the house is absent, or I should never have heard of it. I don’t know what injury he may have done *you*; but this is an insult I don’t forgive. Stop! I have every reason to believe that he has gone,” said Fordham, growing darkly red, “to a house of mine, to confirm this slander upon me. To prove that I am innocent of all share of it﻿—I don’t mean to you﻿—you believe me, I presume?” he said, with a haughty sudden pause, looking straight in Vincent’s face﻿—“I will go﻿—” Here Mr. Fordham stopped again, and once more looked at Vincent with that indescribable mixture of curiosity, dislike, resentment, and interest, which the eyes of the young Nonconformist repaid him fully﻿—“with you﻿—if you choose. At all events, I will go tonight﻿—to Fordham, where the scoundrel is. I cannot permit it to be believed for an hour that it is I who have done this villany. The lady you mentioned, I presume, knows?”﻿—he added, sharply﻿—“knows what has happened, and whom you suspect? This must be set right at once. If you choose, we can go together.”
-“Where is the place?” asked Vincent, without any answer to this proposition.
-Fordham looked at him with a certain haughty offence: he had made the offer as though it were a very disagreeable expedient, but resented instantly the tacit neglect of it shown by his companion.
-“In Northumberland﻿—seven miles from the railway,” he said, with a kind of gratification. “Once more, I say, you can go with me if you will, which may serve us both. I don’t pretend to be disinterested. My object is to have my reputation clear of this, at all events.
-
-===Chinese===
-
-——可想到此人那副贵胄的仪表、闲雅的风度、自觉高人一等的气派，哪怕在最痛的关口要受他的援手，也还是难。这些念头正盘桓在心里，福德姆先生匆匆回到了屋里。那记轻长的脚步里如今多了一阵激动的震颤——凭着嫉妒的锐耳（几乎同爱情的耳朵一样灵），文森特听得出它走近来。生人的镇定乱了。他关上门，走向年轻人；年轻人起身相迎，带着几分激动的排斥与吸引——同文森特自己的心绪如出一辙。
-
-“您说得全对，”他急急地说；“我发现几个月来，一直有信寄到这里，抬头像是写给我的，全教米尔德梅收了。宅子的主人不在，否则我根本无从知道。他伤了您多少，我不知道；可这番羞辱，我不饷。慢着！我有十足的理由相信，他去了，”福德姆说着，脸涨成了暗红，“我的一处宅子，去把这桩栽赃坐实。为了证明我与此事毫无干系——我不是对您说——您信我，我料定？”他傲然一顿，直望文森特的脸——“我要去——”福德姆先生又停住，再一次打量文森特，那种好奇、嫌恶、怨怼与关切的难言混合，年轻人的一双眼睛也原样奉还——“同您一道——您若愿意。无论如何，我今夜就走——去福德姆，那恶棍就在那儿。哪怕一个钟头，也不能容人相信这桩恶行是我干的。您提到的那位夫人，想必知情？”他尖利地补上一句——“知道出了什么事，也知道您疑的是谁？这事必须立刻澄清。您若愿意，我们可以同行。”
-
-“那地方在哪儿？”文森特问，对这提议不作任何回答。
-
-福德姆带着一点受了冒犯的高傲看他：那提议，他提得像是走一步极不情愿的权宜之计；可对方这般无声的漠视，他又立刻记恨起来。
-
-“在诺森伯兰——离铁路七英里，”他说，带着几分快意。“再说一遍：您愿意，就同我一道走，于你我都有用。我不装无私。我的目的，是把我的名声从这个泥潭里摘出来，无论如何。
-
-===Original===
-
-Your object, I presume, is to get to your journey’s end as early as may be. Choose for yourself. Fordham is between Durham and Morpeth﻿—seven miles from Lamington station. You will find difficulty in getting there by yourself, and still greater difficulty in getting admission; and I repeat, if you choose it, you can go with me﻿—or I will accompany you, if that pleases you better. Either way, there is little time to consider. The train goes at eight or nine o’clock﻿—I forget which. I have not dined. What shall you do?”
-“Thank you,” said Vincent. It was perhaps a greater effort to him to overcome his involuntary repugnance than it was to the stranger beside him, who had all the superior ease of superior rank and age. The Nonconformist turned away his eyes from his new companion, and made a pretence of consulting his watch. “I will take advantage of your offer,” he said, coldly, withdrawing a step with instinctive reserve. On these diplomatic terms their engagement was made. Vincent declined to share the dinner which the other offered him, as one duellist might offer hospitality to another. He drove away in his hansom, with a restrained gravity of excitement, intent upon the hour’s rest and the meal which were essential to make him anything like a match for this unexpected travelling companion. Every morsel he attempted to swallow when in Carlingford under his mother’s anxious eyes, choked the excited young man, but now he ate with a certain stern appetite, and even snatched an hour’s sleep and changed his dress, under this novel stimulant. Poor Susan, for whom her mother sat hopelessly watching with many a thrill of agony at home! Poor lost one, far away in the depths of the strange country in the night and darkness! Whether despair and horror enveloped her, or delirious false happiness and delusion, again she stood secondary even in her brother’s thoughts. He tried to imagine it was she who occupied his mind, and wrote a hurried note to his mother to that purport; but with guilt and self-disgust, knew in his own mind how often another shadow stood between him and his lost sister﻿—a shadow bitterly veiled from him, turning its sweetness and its smiles upon the man who was about to help him, against whom he gnashed his teeth in the anguish of his heart.
-
-===Chinese===
-
-您的目的，我料想，是尽早赶到您的终点。您自己挑。福德姆在达勒姆与莫佩斯之间——离拉明顿车站七英里。您一个人，路上难，进门更难；我再说一遍：您愿意，就同我走——您若更乐意，我陪您走也行。哪样都成，琢磨的工夫不多了。火车八点或九点开——哪一点我忘了。我还没吃饭。您怎么办？”
-
-“谢谢您，”文森特说。对他来说，压下那不由自主的反感，也许比对方费更大的力——那位身边人占着身份与年齿的双重从容。非国教徒把眼睛从新同伴身上挪开，装作看了看表。“我就领受您的好意，”他冷冷地说，本能地保留着，退开一步。他们的同行之约，就在这样的外交条款上立定了。
-
-对对方那顿晚饭的邀请，文森特谢绝了——像一个决斗者招待另一个决斗者那样的一餐。他坐上双轮马车走了，怀着按捺住的郑重的亢奋，一心要抓住这一个钟头的休息和一顿饭——非如此，他断断及不上这位不期而至的旅伴。在卡灵福德、在母亲焦虑的眼皮底下，他强咽的每一口都喳得这位亢奋的年轻人透不过气；此刻在这样一股新奇的刺激下，他却吃得狠而香，甚至抓紧睡了一个钟头，换了一身衣裳。
-
-可怜的苏珊——母亲正为她守在家里，一阵阵地锥心，无望地张望！可怜的迷途人，远在陌生腹地的深处，在黑夜里，在黑暗中！不论裹着她的是绝望与恐怖，还是癫狂的假幸福与迷障，连在哥哥的心思里，她又一次退居了次位。他竭力想让自己相信，占满他心的是她，还给他母亲草草写了封这个意思的信；可带着负疚与自厌，他心里清楚，横在他同他失落的妹妹之间的，多常是另一道影子——一道苦涩地对他遮掩着的影子，正把她的甜、她的笑，转向那个将要帮他的人——对那人，他在心底的绞痛里咬牙切齿。
-
-## XL / 四十
-===Original===
-
-“I hope, sir, as I haven’t said anything to give offence?﻿—it was far from my meaning,” said Tozer; “not as the﻿—person﻿—is a church-member, being only a seat-holder for one sittin’, as is down in the books. I wouldn’t have come over, not so early, Mr. Vincent, if it wasn’t as I was wishful to try if you’d listen to reason about the meetin’ as is appointed to be tonight. It ain’t no interest of mine, not so far as money goes, nor nothing of that kind. It’s you as I’m a-thinking of. I don’t mind standing the expense out of my own pocket, if so be as you’d give in to make it a tea-meetin’. I don’t know as you’d need to do nothing but take the chair and make yourself agreeable. Me and Brown and the women would manage the rest. It would be a pleasant surprise, that’s what it would be,” said the good butterman; “and Phoebe and some more would go down directly to make ready: and I don’t doubt as there’s cakes and buns enough in Carlingford, Mr. Vincent, sir, if you’d but bend your mind to it and consent.”
-“I am going out,” said Vincent; “I have﻿—something to do; don’t detain me, Tozer. I must have this morning to myself.”
-“I’ll walk with you, sir, if I ain’t in the way,” said the deacon, accompanying the young man’s restless steps downstairs. “They tell me Miss is a deal better, and all things is going on well. I wouldn’t be meddlesome, Mr. Vincent, not of my own will; but when matters is settling, sir, if you’d but hear reason! There can’t nothing but harm come of more explanations. I never had no confidence in explanations, for my part; but pleasant looks and the urns a-smoking, and a bit of green on the wall, as Phoebe and the rest could put up in no time! and just a speech as was agreeable to wind up with﻿—a bit of an anecdote, or poetry about friends as is better friends after they’ve spoke their minds and had it out﻿—that’s the thing as would settle Salem, Mr. Vincent. I don’t speak, not to bother you, sir, but for your good. There ain’t no difficulty in it; it’s easier a deal than being serious and opening up all things over again; and as for them as would like to dictate﻿—”
-“I am not thinking of Salem,” said the minister; “I have many other things to distract me; for heaven’s sake, if you have any pity, leave me alone today.”
-“But you’ll give in to make it a tea-meetin’?” said the anxious butterman, pausing at his own door.
-
-===Chinese===
-
-“但愿我没有说出什么得罪您的话吧，先生？——我决没有那个意思，”托泽说；“至于那位——人——也不是领圣餐的会友，不过是个包一个座位的坐客，簿子上记着的。要不是一心想试试能不能劝您回心转意、依了今晚定下的那场大会，我才不会这么老早过来呢，文森特先生。这里面没有我的私利——论钱一利没有，那一类的事一概没有。我心里惦的是您。您若肯点头把它改成茶会，这笔开销我情愿自家腰包里出。您什么都不用作，只消入座主持、和颜悦色就成。余下的事，我和布朗同女眷们自会张罗。那会成为一场叫人惊喜的乐事，准是的，”这位好心的卖黄油人说；“菲比她们几个立马就能过去收拾：卡灵福德的糕和甜面包管够，文森特先生，只要您肯上点心、点个头。”
-
-“我要出门，”文森特说；“我——有点事；别耽搁我，托泽。今天早晨我必须独自待着。”
-
-“我陪您走一程，先生，若不碍事的话，”执事说着，跟上年轻人不安的脚步下了楼。“听说小姐好多了，一切都顺顺当当。我不是爱管闲事的人，文森特先生，本心并不想管；可是到了该了结的时候，先生，您只要肯听劝！再解释来解释去，只会越描越黑。解释这东西，我从来没信过；可一张张笑脸、一把把冒气的茶汤壶，墙上再点缀点青绿——菲比她们转眼就能挂上！临了再来一篇叫人舒坦的讲话——一段小趣闻，或者一首咏朋友的诗，说说朋友把话说开了、掏尽了，反倒更是朋友——这才是能把塞勒姆了结平息的东西啊，文森特先生。我说这些，不是要聒噪您，先生，是为您好。这又不费什么难；比板起脸、把一切再从头抖搂一遍容易多了；至于那些想发号施令的人嘛——”
-
-“我没有想塞勒姆，”牧师说；“我有许许多多别的事分着心；看在上天份上，您若还有半分怜悯，今天就让我一个人待着。”
-
-“可您肯点这个头，把大会改成茶会了吧？”焦虑的卖黄油人立在自己门口问。
-
-===Original===
-
-Tozer did not make out the minister’s reply. It is difficult to distinguish between a nod and a shake of the head, under some circumstances﻿—and Vincent did not pause to give an articulate answer, but left his champion to his own devices. It seemed to Vincent to be a long time since Fordham left his house﻿—and he was possessed with a fever of impatience to see for himself what was being transacted down yonder in the sunshine, where the spire of St. Roque’s appeared in the distance through the ruddy morning haze. The bells had ceased, and all was quiet enough in Grange Lane. Quite quiet﻿—a few ordinary passengers in the tranquil road, nursemaids and children﻿—and the calm green doors closing in the concealed houses, as if no passion or agitation could penetrate them. The door of Lady Western’s garden was ajar. The minister crossed over and looked in with a wistful, despairing hope of seeing something that would contradict his conclusion. The house was basking in the spring sunshine﻿—the door open, some of the windows open, eager servants hovering about, an air of expectation over all. With eyes full of memories, the minister looked in at the half-open door, which one time and another had been to him the gate of paradise. Within, where the red geraniums and verbenas had once brightened all the borders, were pale crocuses and flowers of early spring﻿—the limes were beginning to bud, the daisies to grow among the grass. The winter was over in that sheltered and sunny place; Nature herself stood sweet within the protecting walls, and gathered all the tenderest sweets of spring to greet the bride in the new beginning of her life. It was but a glance, but the spectator, in the bitterness of his heart, did not lose a single tint or line; and just then the joy-bells burst out once more from St. Roque’s. Poor Vincent drew back from the door as the sudden sound stung him to the heart. Nothing had any pity for him﻿—all the world, and every voice and breath therein, sided with the others in their joy. He went on blindly, without thinking where he was going, with a kind of dull, stubborn determination in his heart, not to turn back in his wretchedness even from the sight of the happy procession which he knew must be advancing to meet him. A pang more or less, what did it matter?
-
-===Chinese===
-
-托泽没有听清牧师的答复。有些情形之下，点头同摇头是难分辨的——文森特也没有停下来给一个清楚的说法，把他的守护人撂在原地自想办法。在文森特感觉里，福德姆离开他家已经很久了——他心里烧着一阵急火，要亲眼去看看那边太阳底下正在办着什么事；那边，圣罗克的尖塔远远地从红彤彤的晨霭里露出来。钟声停了，格兰奇巷里静得很。十分安静——那条平静的路上只有几个寻常的行人，保姆和孩子——一扇扇绿门把深藏的宅子关得严严实实，仿佛什么激情与骚动也钻不进去。韦斯顿夫人家园子的门虚掩着。牧师穿过街，向里张望，怀着一线怅惘而绝望的希望，想看见一点什么，推翻他的结论。宅子正沐在春日的阳光里——门开着，有几扇窗也开着，急切的仆人们进进出出，满宅笼着一层等候的气象。牧师含着满怀旧忆，向那扇半开的门里望去——这扇门，曾一度又一度，是他进天堂的门。里面，天竺葵和马鞭草曾经映亮全部花境的地方，如今是苍白的番红花和早春的花朵——菩提树正在发芽，雏菊在草间生长。在那个背风向阳的园子里，冬天过完了；大自然亲自立在护墙之内，甜甜地集齐春天最娇嫩的芬芳，来迎新娘人生新的开端。这只是匆匆一瞥，可这旁观的人，在心里那阵苦楚里，一色一线也没有漏掉；正在这时，圣罗克的喜钟又迸响了。可怜的文森特从门前猛地退回来，那骤然的声音刺进他的心。没有一样东西可怜他——全世界，和世间每个声音每口气息，都站在欢乐的他们那一边。他盲目前行，不想自己走向哪里，心里带着一股沉闷而倔强的决意：哪怕撞上他知道必会迎面而来的欢乐的行列，也不在这凄苦里回头。多一记痛，少一记痛，又算得了什么？
-
-===Original===
-
-And for the last time he would look on Her who was nothing in the world to him now﻿—who never could have been anything﻿—yet who had somehow shed such streams of light upon the poor minister’s humble path, as no reality in all his life had ever shed before. He paused on the edge of the road as he saw the carriage coming. It was one of those moments when a man’s entire life becomes apparent to him in long perspective of past and future, he himself and all the world standing still between. The bells rang on his heart, with echoes from the wheels and the horses’ feet coming up in superb pride and triumph. Heaven and earth were glad for her in her joy. He, in his great trouble, stood dark in the sunshine and looked on.
-It was only a moment, and no more. He would have seen nothing but the white mist of the veil which surrounded her, had not she in her loveliness and kindness perceived him, and bent forward in the carriage with a little motion of her hand calling the attention of her unseen bridegroom to that figure on the way. At sight of that movement, the unhappy young man started with an intolerable pang, and went on heedless where he was going. He could not control the momentary passion. She had never harmed him﻿—never meant to dazzle him with her beauty, or trifle with his love, or break his heart. It was kind as the sunshine, this sweet bridal face leaning out with that momentary glance of recognition. She would have given him her kind hand, her sweet smile as of old, had they met more closely﻿—no remorseful consciousness was in *her* eyes; but neither the bells, nor the flowers, nor the sunshine, went with such a pang to poor Vincent’s heart as did that look of kindness. It was all unreal then﻿—no foundation at all in it? not enough to call a passing colour to her cheek, or to dim her sweet eyes on her bridal day? He went down the long road in the insensibility of passion﻿—seeing nothing, caring for nothing﻿—stung to the heart. No look of triumph, no female dart of conscious cruelty, could have given the poor minister so bitter a wound. All her treasured looks and smiles﻿—the touch of her hand﻿—her words, of which he had scarcely forgotten one﻿—did they mean nothing after all? nothing but kindness? He had laid his heart at her feet; if she had trodden on it he could have forgiven her; but she only went on smiling, and never saw the treasure in her way.
-
-===Chinese===
-
-他要最后看她一眼——她如今于他已是世上无关的人——本来也永远不可能是别的——可她不知怎么，曾把那样的光流，泼在可怜的牧师卑微的路上，是他一生中任何真实从不曾泼下过的。望见马车驶来，他在路边停住。那是这样的一刻：一个人整个的一生，在过往与未来的长景里一齐显了形，他本人同全世界都静止在中间。钟在他的心上敲着，车轮与马蹄的回声，挟着堂皇的骄傲与凯旋迎面而来。天与地都为她的欢乐而欢喜。他，在他巨大的苦难里，黑黑地立在阳光中望着。
-
-只是一瞬，仅此而已。若不是她，以她的可爱与好心，望见了他，在车里俯身向前，小小说了句什么，一只手微微一动，把那路边的人影指给她看不见的新郎——他本会什么也看不见，只有罩着她的那片面纱的白雾。见了那一动，这不幸的年轻人被一阵难忍的剧痛惊得跳起，顾不得脚下的路，径自走去。他管不住那一阵骤起的激情。她从不曾伤害他——从不曾有意用美貌炫惑他、拿他的爱情耍弄、碎他的心。这张甜蜜的新娘的脸探出车窗、带着那一瞬认出他的顾盼，是和阳光一样的好心。倘若他们挨得更近，她会照旧把好心的手伸给他、把甜甜的微笑给他——她的眼睛里没有半点愧疚的自觉；可是钟声也好，花也好，阳光也好，都不及那一眼的好心，更尖锐地刺进可怜的文森特的心。那么这一切全是虚的——全无一点根底？不值到叫她脸上添一抹转瞬的红、不值到叫她甜蜜的眼睛在婚礼这天蒙一层雾？他沿着长路走去，处在激情的麻木里——什么也看不见，什么都不在乎——心上扎着刺。没有任何得胜的眼色、没有任何女子自觉残忍的一掷，能给这可怜的牧师这样苦的伤。她所有那些珍藏的眼色与微笑——她的手的触碰——她的话，他几乎没有一句忘得掉——到头来竟什么都不是？只是好心而已？他曾把他的心放在她脚边；她若踩了它，他倒还能饶恕她；可她只是照旧微笑着，从没有看见路上这份珍宝。
-
-===Original===
-
-And this was the end. The unfortunate young man could not give way to any outbreak of the passion that consumed him; he could but go on hotly﻿—on past St. Roque’s, where flowers still lay in the porch, and the open doors invited strangers, to the silent country, where the fields lay callow under the touch of spring. Spring! everlasting mockery of human trouble! Here were the hedgerows stirring, the secret grain beginning to throb conscious in the old furrows; but life itself standing still﻿—coming to a sudden end in this heart which filled the young man’s entire frame with pulsations of anguish. All his existence had flowed towards this day, and took its termination here. His love﻿—heaven help him! he had but one heart, and had thrown it away; his work﻿—that too was to come to nothing, and be ended; all his traditions, all his hopes, were they to be buried in one grave? and what was to become after of the posthumous and nameless life?
-
-===Chinese===
-
-而这便是结局了。这不幸的年轻人，发作不出吞噬他的那场激情；他只能灼灼地往前走——走过圣罗克，门廊里还堆着花，敞开的大门迎着外客——走进寂静的乡野，那里的田地在春的抚触下还是光秃新嫩。春天！对人间苦难永久的嘲弄！这里树篱在萌动，古老的犁沟里，沉睡的种子开始搏动着苏醒；而生命本身却停住了——在这颗心里戛然而止，这颗心以苦痛的搏动，涨满了年轻人的全副身躯。他整个的存在都朝这一天流来，也在这里到了尽头。他的爱——上天可怜他！他只有一颗心，却把它抛掉了；他的事业——那也要落空、要完了；他全部的信念、全部的希望，难道也要埋进同一座坟？往后，那身后无名的日子，又怎么过？
-
-## XLI / 四十一
-===Original===
-
-When the minister fully came to himself, it was after a long rapid walk of many miles through the silent fields and hazy country. There the clouds cleared off from him in the quietness. When he began to see clearly he turned back towards Carlingford. Nothing now stood between him and the crisis which henceforward must determine his personal affairs. He turned in the long country road, which he had been pursuing eagerly without knowing what he was doing, and gazed back towards the distant roofs. His heart ached and throbbed with the pangs that were past. He had a consciousness that it stirred within his breast, still smarting and thrilling with that violent access of agony﻿—but the climax was over. The strong pulsations fell into dull beats of indefinite pain. Now for the other world﻿—the neutral-coloured life. Vincent did not very well know which road he had taken, for he had not been thinking of where he was going; but it roused him a little to perceive that his homeward way brought him through Grove Street, and past Siloam Cottage, where Mr. Tufton lived.
-Mrs. Tufton was at the window, behind the great geranium, when the minister came in sight. When she saw him she tapped upon the pane and beckoned him to go in. He obeyed the summons, almost without impatience, in the languor of his mind. He went in to find them all by the fire, just as they had been when he came first to Carlingford. The old minister, in his armchair, holding out his flabby white hand to his dear young brother; the invalid daughter still knitting, with cold blue eyes, always vigilant and alert, investigating everything. It was a mild day, and Mrs. Tufton herself had shifted her seat to the window, where she had been reading aloud as usual the *Carlingford Gazette*. The motionless warm air of the little parlour, the prints of the brethren on the walls, the attitudes of the living inhabitants, were all unchanged from the time when the young minister of Salem paid his first visit, and chafed at Mr. Tufton’s advice, and heard with a secret shiver the prophecy of Adelaide, that “they would kill him in six months.” He took the same chair, again making a little commotion among the furniture, which the size of the room made it difficult to displace. It was with a bewildering sensation that he sat down in that unchangeable house.
-
-===Chinese===
-
-等牧师完全醒回自己，他已在寂静的田野和雾蒙蒙的乡间疾走了许多英里。在那份安静里，云从他头上散尽了。等到看清楚时，他转身回卡灵福德去。如今再没有什么隔在他同那场危机之间了——从此刻起，他的个人事务必由它来定夺。他在乡间的长路上折返——方才他只顾急急赶路，全不知自己在做什么——回头遥望那远远的屋脊。他的心还在为方才那阵阵剧痛酸着、悸着。他自觉它还在胸中翻动，还带着那场暴烈的苦痛的灼痛与震颤——可顶点过去了。剧烈的搏动，落成了隐隐的、无边疼痛的钝跳。如今轮到另一个世界了——那无彩的人生。文森特说不清自己走的是哪条路，因为他全没想过要去哪里；可是发觉归途要穿过格罗夫街、经过塔夫顿先生住的西罗亚小屋，他微微醒了一点。牧师走进视野时，塔夫顿太太正坐在那株大天竺葵后面的窗前。她一看见他，便敲敲窗玻璃，招手叫他进去。他领了这召唤，几乎不带不耐——他的心正倦着。进屋见他们全都围在炉边，同他初来卡灵福德那时一模一样。老牧师坐在扶手椅里，把松软的白手伸给他亲爱的小同工；患病的女儿依旧织着毛线，一双冷冷的蓝眼睛，永远警醒，侦查着一切。天气温和，塔夫顿太太自己把座位挪到了窗边，方才正照例朗读着《卡灵福德公报》。小客厅里纹丝不动的暖空气，墙上诸同工的画像，活人们的姿势，自塞勒姆的年轻牧师头一回来访——为塔夫顿先生的劝告窝火、打着寒噤听阿德莱德那句“不出六个月他们就会弄死你”的预言——以来，一概未变。他坐上同一把椅子，又在家具中间小小折腾了一阵——屋子窄小，挪动不易。他在这间一成不变的屋子里坐下，心头一片恍惚。
-
-===Original===
-
-Had time really gone on through all these passions and pains, of which he was conscious in his heart? or had it stood still, and were they only dreams? Adelaide Tufton, immovable in her padded chair, with pale blue eyes that searched through everything, had surely never once altered her position, but had knitted away the days with a mystic thread like one of the Fates. Even the geranium did not seem to have gained or shed a single leaf.
-“I have just been reading in the *Gazette* the report of last night’s meeting,” said good Mrs. Tufton. “Oh, Mr. Vincent, I was so glad﻿—your dear mother herself, if she had been there, could not have been happier than I was. I hope she has seen the *Gazette* this morning. You young men always like the *Times*; but they never put in anything that is interesting to me in the *Times*. Perhaps, if she has not seen it, you will put the paper in your pocket. Indeed, it made me as happy as if you had been my own son. I always say that is very much how Mr. Tufton and I feel for you.”
-“Yes, it went off very well,” said the old minister. “My dear young brother, it all depends on whether you have friends that know how to deal with a flock; nothing can teach you that but experience. I am sorry I dare not go out again tonight﻿—it cost me my night’s rest last night, as Mrs. Tufton will tell you; but that is nothing in consideration of duty. Never think of ease to yourself, my dear young friend, when you can serve a brother; it has always been my rule through life﻿—”
-“Mr. Vincent understands all that,” said Adelaide; “that will do, papa﻿—we know. Tell me about Lady Western’s marriage, Mr. Vincent. I daresay you were invited, as she was such a friend of yours. It must have made an awkwardness between you when she turned out to be Colonel Mildmay’s sister; but, to be sure, those things don’t matter among people in high life. It was delightful that she should marry her old love after all, don’t you think? Poor Sir Joseph would have left a different will if he had known. Parted for ten years and coming together again! it is like a story in a book﻿—”
-“I do not know the circumstances,” said poor Vincent. He turned to Mr. Tufton with a vain hope of escaping. “I shall have to bid you goodbye shortly,” said the minister; “though it was very good of the Salem people not to dismiss me, I prefer﻿—”
-“You mean to go away?”
-
-===Chinese===
-
-时间当真在这一切他心头自觉的激情与苦痛里流过去了吗？还是它站住了，那些不过是一场场梦？阿德莱德·塔夫顿，钉在她的软垫椅里，一双看穿一切的淡蓝眼睛，想必从不曾变过一次姿势，只用一根神秘的线，像命运三女神里的一位，把日子织了过去。连那株天竺葵，也像一叶未增、一叶未落。
-
-“我方才正在《公报》上读昨晚大会的报道，”好心的塔夫顿太太说。“哦，文森特先生，我太高兴了——便是您亲爱的母亲本人在场，也不会比我更欢喜。但愿她今早看到《公报》了。你们年轻人总爱看《泰晤士报》；可《泰晤士报》从来不登我感兴趣的东西。她若还没看到，您就把这张报纸揣在口袋里带回去。真的，这叫我欢喜得就像您是我亲生儿子。我总说，塔夫顿先生和我疼您，就是那个疼法。”
-
-“是啊，进行得很顺利，”老牧师说。“亲爱的小同工，全看你有没有懂得对付一群羊的朋友；这个，除了经验，谁也教不会你。可惜今晚我不敢再出门了——昨晚搭上了一整夜的安眠，塔夫顿太太可以作证；可为了职分，这算不得什么。只要能服事一位弟兄，就永远别想自己的安逸，亲爱的小朋友；这是我毕生的守则——”
-
-“这些文森特先生全懂，”阿德莱德说；“够了，爸爸——我们知道了。给我讲讲韦斯顿夫人的婚事吧，文森特先生。您必定受了请帖，她是您那么好的朋友。她原来是米尔德梅上校的妹妹，这想必叫你们之间尴尬了一阵；不过，当然啦，上流人家里，这类事不算什么。她到底还是嫁了旧日的情人，多美，您说是不是？可怜的约瑟夫爵士若是早知道，遗嘱可就另写一份了。分离十年又重聚！像书里的故事——”
-
-“内情我不知道，”可怜的文森特说。他转向塔夫顿先生，妄想脱身。“我不久就得向诸位道别了，”牧师说；“塞勒姆的人没有辞退我，固然是他们的好意，可我情愿——”
-
-“您是要走了？”
-
-===Original===
-
-said Adelaide; “that will be a wonderful piece of news in the connection; but I don’t think you will go away: there will be a deputation, and they will give you a piece of plate, and you will remain﻿—you will not be able to resist. Papa never was a preacher to speak of,” continued the dauntless invalid, “but they gave him a purse and a testimonial when he retired; and you are softhearted, and they will get the better of you﻿—”
-“Adelaide!” said Mrs. Tufton, “Mr. Vincent will think you out of your senses: indeed, Mr. Vincent, she does not mind what she says; and she has had so much ill-health, poor child, that both her papa and I have given in to her too much; but as for my husband’s preaching, it is well known he could have had many other charges if his duty had not called him to stay at Salem; invitations used to come﻿—”
-“Oh, stuff!” said the irreverent Adelaide﻿—“as if Mr. Vincent did not know. But I will tell you about Lady Western﻿—that is the romance of the day. Mr. Fordham was very poor, you know, when they first saw each other﻿—only a poor barrister﻿—and the friends interfered. Friends always interfere,” said the sick woman, fixing her pale eyes on Vincent’s face as she went on with her knitting; “and they married her to old Sir Joseph Western; and so, after a while, she became the young dowager. She must have been very pretty then﻿—she is beautiful now; but I would not have married a widow, had I been Mr. Fordham, after I came into my fortune. His elder brother died, you know. I would not have married her, however lovely she had been. Mr. Vincent, would you?”
-“Adelaide!” cried Mrs. Tufton, again in dismay. The poor minister thrust back his chair from the table, and came roughly against the stand of the great geranium, which had to be adjusted, and covered his retreat. He glanced at his conscious tormentor with the contemptuous rage and aggravation which men sometimes feel towards a weak creature who insults them with impunity. But she did not show any pleasurable consciousness of her triumph; she kept knitting on, looking at him with her pale blue eyes. There was something in that loveless eagerness of curiosity which appalled Vincent. He got up hastily to his feet, and said he had something to do and must go away.
-“Goodbye, my dear brother,” said Mr. Tufton slowly, shaking the young minister’s hand; “you will be judicious tonight?
-
-===Chinese===
-
-阿德莱德说；“这可要成为教友圈里一大新闻了；不过我看您走不成：会来一个代表团，送您一件银器，您就留下了——您招架不住的。爸爸当年算不上什么讲道的人才，”这位无所畏惧的病人接着说，“可他退职时也得了钱袋和纪念品；您心软，他们会占您上风的——”
-
-“阿德莱德！”塔夫顿太太说，“文森特先生要当您失心疯了：真的，文森特先生，她说话不知道轻重；她身体坏成这样，可怜的孩子，她爸爸和我都太依她了；不过说到我丈夫的讲道，谁都知道，若不是职责叫他守着塞勒姆，他本可以领好些别的堂；从前请帖是常来的——”
-
-“哦，废话！”大不敬的阿德莱德说——“好像文森特先生不知道似的。可我来讲韦斯顿夫人——这才是眼下的罗曼司。福德姆先生当年很穷，您知道，他们初见的时候——不过是个穷状师——于是亲友们出面了。亲友们永远出面，”这患病的女人说，淡色的眼睛盯着文森特的脸，手上织个不停；“他们把她嫁给了老约瑟夫·韦斯顿爵士；于是，过了一些年，她成了年轻的太夫人。她那时候一定非常美——现在也美；可我要是福德姆先生，继承了财产之后，是不会娶一个寡妇的。他哥哥死了，您知道。任凭她多美，我也不娶。文森特先生，您呢？”
-
-“阿德莱德！”塔夫顿太太又惊慌地喊。可怜的牧师把椅子从桌边猛地一撤，重重撞上大天竺葵的花架——正好借着扶正花架，遮掩了他的撤退。他斜睨他这位存心的折磨者，带着男人有时对那种可以随意侮辱他而不受惩罚的弱者所生的、轻蔑的狂怒与恼恨。可她脸上并无得胜的快意；她只是织个不停，用她淡蓝的眼睛望着他。那副没有爱意的、火热的好奇里，有一种叫文森特胆寒的东西。他霍地起身，说有事在身，必须告辞。
-
-“再见，亲爱的弟兄，”塔夫顿先生缓缓地说，握着年轻牧师的手；“今晚您会有分寸的吧？
-
-===Original===
-
-The flock have stood by you, and been indulgent to your inexperience. They see you never meant to hurt any of their feelings. It is what I always trained my dear people to be﻿—considerate to the young preachers. Take my advice, my beloved young brother, and dear Tozer’s advice. We do all we can for you here, and dear Tozer is a tower of strength. And you have our prayers; we are but a little assembly﻿—I and my dear partner in life and our afflicted child﻿—but two or three, you know﻿—and we never forget you at the throne of grace.”
-With this parting blessing Vincent hastened away. Poor little Mrs. Tufton had added some little effusion of motherly kindness which he did not listen to. He came away with a strange impression on his mind of that knitting woman, pale and curious, in her padded chair. Adelaide Tufton was not old﻿—not a great many years older than himself. To him, with the life beating so strong in his veins, the sight of that life in death was strange, almost awful. The despair, the anguish, the vivid uncertainty and reality of his own existence, appeared to him in wonderful relief against that motionless background. If he came back here ten years hence, he might still find as now the old man by the fire, the pale woman knitting in her chair, as they had been for these six months which had brought to the young minister a greater crowd of events than all his previous years. When he thought of that helpless woman, with her lively thoughts and curious eyes, always busy and speculating about the life from which she was utterly shut out, a strange sensation of thankfulness stole over the young man; though he was miserable he was alive. Between him and the lovely figure on which his heart had dwelt too long, rose up now this other figure which was not lovely. He grew stronger as he went home along the streets in the changed light of the afternoon. Siloam Cottage interposed between him and that ineffable moment at the bridal doors; presently Salem too would interpose, and all the difficulties and troubles of his career. He had taken up life again, after that pause when the sun and the moon stood still and the battle raged. Now it was all over, and the world’s course had begun anew.
-Mrs. Vincent was looking out for him when he reached his own door. He could see her disappear from the window above, where she had been standing watching.
-
-===Chinese===
-
-羊群站在您这一边，也宽容了您的没有经验。他们看得出来，您从没有存心伤过谁的感情。我一向就是这样训练我亲爱的教民的——体恤年轻的传道人。听我的劝，亲爱的小同工，也听亲爱的托泽的劝。我们在这里为您竭尽所能，亲爱的托泽是一座力量之塔。您还有我们的祷告；我们不过小小一窝——我、我亲爱的终身伴侣、和我们受苦的孩子——两三个人，您知道——可在施恩宝座前，我们从不忘记您。”
-
-文森特领了这临别的祝福，匆匆去了。可怜的小个子塔夫顿太太又添了几句母爱的温言，他没有听进。他走时，心里带着那织毛线女人的一幅怪印象——苍白，好奇，坐在她的软垫椅里。阿德莱德·塔夫顿不老——比他自己大不了多少岁。在他这血脉里生命跳动得这样强的人看来，那一副生中之死，古怪得几乎可怖。他自己存在的那些绝望、剧痛、鲜明的无常与真实，衬着那纹丝不动的背景，显出惊人的浮雕。倘若十年后他再来，多半还会看见同如今一样的炉边老人、椅中织毛线的苍白女人，一如这六个月来的样子——而这六个月，给这年轻牧师带来的事件，比他此前全部的年月还多。想到那个无助的女人，怀着活泼的心思和好奇的眼睛，永远忙碌着、揣度着那份她被彻底关在外面的人生，这年轻人心里悄悄爬过一阵奇异的感激：他虽然苦，可他活着。在他同他心魂萦系过久的那可爱身影之间，如今升起了这另一个并不可爱的身影。他沿着街回家，午后的光线已换了颜色，他一路走，一路强壮起来。西罗亚小屋横隔在他同婚门前那无以言传的一刻之间；不久塞勒姆也会横进来，还有他前程的一切艰难与烦恼。太阳月亮停住、战事正酣的那一停之后，他把人生重新拾起来了。如今一切都结束了，世界的行程重新开始。
-
-他到自家门口时，文森特太太正张望着他。他望得见她从楼上窗口消失——她方才正立在那里守望。
-
-===Original===
-
-She came to meet him as he went up to the sitting-room. There was nobody now in that room, where the widow had been making everything smile for her son. The table was spread; the fire bright; the lamp ready to be lighted on the table. Mrs. Vincent had been alarmed by Arthur’s long absence, but she did not say so. She only made haste to tell him that Susan was so much better, and that the doctor was in such high spirits about her. “After we come back from the meeting you are to go in and sit with your sister for an hour, my dear boy,” said his mother. “Till that was over, we knew your mind would be occupied, and Susan would like to see you. Oh, Arthur! it will make you happy only to look at her. She remembers everything now; she has asked me even all about the flock, and cried with joy to hear how things had gone off last night﻿—not for joy only,” said the truthful widow, “with indignation, too, that you ever should have been doubted﻿—for Susan thinks there is nobody like her brother; but, my dear, we ought to be very thankful that things have happened so well. Everybody must learn to put up with a little injustice in this world, particularly the pastor of a flock. If you will go and get ready for dinner, Arthur,” said Mrs. Vincent, “I will light the lamp. I have taken it into my own hands, dear; it is better to put it right at first than to be always arranging it after it has been put wrong. Dinner is quite ready, and make haste, my dear boy. I have got a little fish for you, and you know it will spoil if you keep it waiting; and I have so much to tell you before we go out to the meeting tonight.”
-Vincent made no answer to the wistful inquiring look which his mother turned to his face as she mentioned this meeting. He went away with an impatient exclamation about that lamp, which seemed to him to occupy half her thoughts. Mrs. Vincent was full of many cares and much news which she had to give her son; she was also deeply anxious and curious to know what he was going to do that night; but still she spared a little time for the lamp, to set the screw right, and light to a delicate evenness the well-trimmed wick. When she had placed it on the table, it gave her a certain satisfaction to see how clearly it burned, and how bright it made the table.
-
-===Chinese===
-
-他上客厅去，她迎着他走来。屋里此刻没有别人；寡妇方才在这里为儿子把一切布置得笑意盈盈。桌子摆好了；炉火旺着；灯在桌上待点。文森特太太早为阿瑟的久出不归惊慌过，可她没有说。她只急着告诉他：苏珊好多了，医生为她欢欣得很。“开完会回来，你就要进去陪你妹妹坐一个钟头，亲爱的孩子，”他母亲说，“我们知道，这一关过去之前，你心里悬着事；苏珊也想见你。哦，阿瑟！只要看上她一眼，你就会快活起来。她如今什么都记得了；连教民的事她都问了我个遍，听说昨晚事情这样了结，她欢喜得哭了——不只是欢喜，”这实心的寡妇说，“还气恼——气恼竟有人疑心过你——苏珊认为天底下没有人比得上她哥哥；可是，亲爱的，事情这样圆满，我们真该感恩。在这个世上，人人都得学着受一点冤屈，做牧师的尤其如此。你去换饭衣吧，阿瑟，”文森特太太说，“我来点灯。这事我揽到自己手里了，亲爱的；先摆正，总比摆歪了再整天去扶强。饭全好了，快些，亲爱的孩子。我给你弄了点鱼，你知道，搁久了要坏的；今晚去开会之前，我有那么多话要同你讲。”
-
-提到这大会，他母亲把一双探询而悬念的眼睛转向他的脸，文森特没有作答。他为那盏灯不耐烦地嚷了一句走开了——那盏灯在他看来占了她半个心思。文森特太太心里装满了要告诉儿子的许多挂虑和许多新闻；她也深深焦灼、深深好奇，想知道他今晚要做什么；可她仍匀出一点工夫给那盏灯：紧一紧螺钮，把剪好的灯芯点出一焰匀净的光。把灯摆上桌后，看它烧得那样清亮、把桌子照得那样明亮，她心里有一种满足。
-
-===Original===
-
-“If I only knew what Arthur was going to do,” she said to herself, with a little sigh, as she rang the bell for the dinner, and warned the little maid to be very careful with the fish; “for if it is not put very nicely on the table Mr. Vincent will not have any of it,” said the minister’s mother, with that feminine mingling of small cares and great which was so incomprehensible to her son. When he came back and seated himself listlessly at the table, he never thought of observing the light, or taking note of the brightness of the room. To think of this business of dinner at all, interjected into such a day, was almost too much for Arthur; and he was half disgusted with himself when he found that, after all, he could eat, and that not only for his mother’s sake. Mrs. Vincent talked only of Susan while the little maid was going and coming into the room; but when they were alone she drew her chair a little nearer and entered upon other things.
-“Arthur, I had a great deal of conversation with Mrs. Mildmay; she told me﻿—everything,” said the widow, growing pale. “Oh, my dear! when God leaves us alone to our own devices, what dreadful things a sinful creature may do! I said you would do nothing to harm her now when Susan was safe. Hush, dear! we must never breathe a word of it to Susan, or anyone. Susan is changed, Arthur; sometimes I am glad of it, sometimes I could cry. She is not an innocent girl now. She is a woman﻿—oh, Arthur! a great deal stronger than her mother; she would clear herself somehow if she knew; she would not bear that suspicion. She is more like your dear papa,” said the mother, wiping her eyes, “than I ever thought to see one of my children. I can see his high-minded ways in her, Arthur﻿—and steadier than you and me; for you have my quick temper, dear. Wait just another moment, Arthur. This poor child dotes upon Susan; and her mother asked me,” said poor Mrs. Vincent, pausing, and looking her son in the face, “if﻿—I would keep her with me.”
-“Keep her with *you*! Let us be rid of them,” cried the minister; “they have brought us nothing but misery ever since we heard their names.”
-“Yes, Arthur dear; but the poor child never did anyone any harm. They have made her a ward in Chancery now. It should have been done long ago but for the wickedness and the disputes; and, my dear boy,” said Mrs.
-
-===Chinese===
-
-“但愿我知道阿瑟要做什么，”她叹了口气，自言自语，一面摇铃开饭，一面叮嘱小女仆端鱼要格外小心；“要是摆得不好看，文森特先生就一口也不吃了。”这位牧师的母亲说——那种小事与大事交织的女人心，她的儿子全然不懂。他回到桌边无精打采地坐下时，从没想过看一眼灯，或留意屋里的明亮。在这样的日子里竟还插进一顿晚饭，这对阿瑟几乎过分；等到发觉自己毕竟吃得下——不光是为讨母亲欢心——他又对自己生出一半厌恶。小女仆在屋里进进出出时，文森特太太只谈苏珊；等只剩他们两个，她把椅子挪近了些，谈起了别的。
-
-“阿瑟，我同米尔德梅太太谈了很多；她把——一切都告诉了我，”寡妇说，脸白了。“哦，亲爱的！当上帝撒手任凭我们自专的时候，一个有罪的人会做出多么可怕的事！我说，如今苏珊既已安全，你就不会再害她了。嘘，亲爱的！这件事我们对苏珊，对任何人，永远不能透一字风。苏珊变了，阿瑟；有时我为之庆幸，有时我又想哭。她不再是天真的姑娘了。她是个女人——哦，阿瑟！比她母亲坚强得多；她若知道了，总会想法子洗清自己；她受不得那样的猜疑。她像你亲爱的爸爸，”母亲擦着眼说，“我从没想到能在我哪个孩子身上看见他。我在她身上看见他的高洁心性，阿瑟——比你我都沉稳；因为你性子急，像我，亲爱的。再等一小会儿，阿瑟。这可怜的孩子疼苏珊疼得什么似的；她母亲问我，”可怜的文森特太太顿了顿，直望着儿子的脸，“问我——肯不肯把她留在我身边。”
-
-“留在您身边！快打发他们走，”牧师喊道；“自打听见他们的名字，他们带给我们的只有祸事。”
-
-“是啊，亲爱的阿瑟；可这可怜的孩子从没害过任何人。他们如今把她立为大法官法庭的监护人了。若不是那些邪恶与争闹，这事早该办了；而且，亲爱的孩子，”文森特
-
-===Original===
-
-Vincent, anxiously, “I will have to leave Lonsdale, you know, my poor child could not go back there; and we will not stay with you in Carlingford to get you into trouble with your flock,” continued the widow, gazing wistfully in his face to see if she could gather anything of his purpose from his looks; “and with my little income, you know, it would be hard work without coming on you; but all the difficulty is cleared away if we take this child. I was thinking I might take Susan abroad,” said the widow, with a little sigh; “it is the best thing, I have always heard, after such trouble; and it would be an occupation for her when she got better. My dear boy, don’t be hasty; your dear father always took a little time to think upon a thing before he would speak; but you have always had my temper, Arthur. I won’t say any more; we will speak of it, dear, in your sister’s room, when we come home from the meeting tonight.”
-“I think you had better not go to the meeting tonight; there will be nothing said to please you, mother,” said the minister, rising from the table, and taking his favourite position on the hearthrug. His mother turned round frightened, but afraid to show her fright, determined still to look as if she believed everything was going well.
-“No fine speeches, Arthur? My dear boy, I always like to hear you speak. I know you will say what you ought,” said the widow, smiling, with a patient determination in her face. Then there was a pause. “Perhaps you will give me a little sketch of what you are going to say,” she went on, with a tender artifice, concealing her anxiety. “Your dear papa often did, Arthur, when anything was going on among the flock.”
-But Arthur made no reply. His clouded face filled his mother with a host of indefinite fears. But she saw, as she had seen so often, that womanish entreaties were not practicable, and that he must be left to himself. “He will tell me as we go to Salem,” she said in her heart, to quiet its anxious throbbing. “Perhaps you would like to have the room to yourself a little, dear,” she said aloud. “I will go to Susan till it is time to leave; and I know my Arthur will ask the counsel of God,” she added softly, just touching his hand with a tender momentary clasp.
-
-===Chinese===
-
-太太焦灼地说，“你知道，我得离开朗斯代尔了，我可怜的孩子不能回那儿去；我们也不住在卡灵福德你这儿，给你在教民那里招麻烦，”寡妇接着说，怅惘地望着他的脸，想从脸色里探出一点他的打算；“靠我那点小小的进项，不拖累你，日子会很紧；可只要收下这孩子，一切难处就都解开了。我在想，兴许我可以带苏珊出国，”寡妇轻轻叹了口气说；“遭了这样的祸事之后，听说这是顶好的法子；等她好些了，也算有个事做。亲爱的孩子，别急；你亲爱的爸爸从前遇到事，总要先想一等再开口；可你偏偏性子像我，阿瑟。我不再多说了；这件事，亲爱的，等今晚开会回来，到你妹妹房里再谈。”
-
-“我看您今晚还是别去开会了；那里不会有什么叫您爱听的话，妈妈，”牧师说着，从桌边起身，站到他惯常的炉前地毯的位置上。他母亲惊得转过身，却不敢露出惊慌，仍旧决意装作一切顺利的样子。
-
-“不会有漂亮的演说么，阿瑟？亲爱的孩子，我一向爱听你讲话。我知道你会说得得体，”寡妇微笑着说，脸上带着一种耐心的坚决。随后是一阵沉默。“兴许你愿意先给我说说你打算讲什么，”她接着说，用一种温柔的机巧，掩住心里的焦虑。“你亲爱的爸爸从前常这样，阿瑟，羊群里有什么事的时候。”
-
-可阿瑟不作答。他阴沉的脸，叫他母亲心里生出一大群无名的恐惧。可她看出来了——她已这样看过多少回——女人的恳求行不通，只能由他自己去。“去塞勒姆的路上他会告诉我的，”她心里说，好平息那焦灼的悸动。“兴许你想独自在这屋里待一会儿，亲爱的，”她出声说，“我到苏珊那儿去，到该走的时候再来；我知道我的阿瑟会求上帝指教的，”她轻轻地补了一句，柔情地、一瞬地握了握他的手。
-
-===Original===
-
-It was all the minister could do to resist the look of anxious inquiry with which this little caress was accompanied; and then she left him to prepare for his meeting. Whether he asked advice or not of his Father in heaven, the widow asked it for him with tears in her anxious eyes. She had done all that she could do. When the minister was left to himself, he opened his desk and took out the manuscript with which he had been busy last night. It was the speech he had intended to deliver, and he had been pleased with it. He sat down now and read it over to himself, by the white-covered table, on which his mother’s lamp burned bright. Sheet by sheet, as he read it over, the impatient young man tossed into the fire, with hasty exclamations of disgust. He was excited; his mind was in fiery action; his heart moved to the depths. No turgid Homerton eloquence would do now. What he said must be not from the lips, but from the heart.
-
-===Chinese===
-
-这小小的爱抚伴着那样焦灼的探询的眼色，牧师好不容易才顶住；随后她留下他去预备他的大会。他求不求他天上的父指教，不得而知；寡妇替他求了，焦灼的眼里含着泪。她能做的都做了。牧师独自留下后，打开写字台，取出他昨夜忙碌的那份讲稿。那是他打算发表的演说，他曾对它很得意。此刻他在白桌布的桌边坐下，就着母亲那盏点得明亮的灯，独自把它读了一遍。读一页，这不耐烦的年轻人便往火里扔一页，嘴里发出厌恶的急叫。他兴奋着；他的头脑在烈火般地运转；他的心深深撼动。此刻，霍默顿那套浮夸的雄辩再不中用了。他要说的，必须不是出自唇，而是出自心。
-
-## XLII / 四十二
-===Original===
-
-Mrs. Vincent was ready in very good time for the meeting; she brought her son a cup of coffee with her own hand when she was dressed in her bonnet and shawl. She had put on her best bonnet﻿—her newest black silk dress. Perhaps she knew that device of Tozer’s, of which the minister yet was not aware; but Arthur for once was too peremptory and decided for his mother. She who knew how to yield when resistance was impossible, had to give in to him at last. It was better to stay at home, anxious as her heart was, than to exasperate her boy, who had so many other things to trouble him. With much heroism the widow took off her bonnet again and returned to Susan’s room. There could be little doubt now what the minister was going to do. While she seated herself once more by her daughter’s bedside, in a patience which was all but unbearable, her son went alone to his last meeting with his flock. He walked rapidly through Grove Street, going through the stream of Salem people, who were moving in twos and threes in the same direction. A little excitement had sprung up in Carlingford on the occasion. The public in general had begun to find out, as the public generally does, that here was a man who was apt to make disclosures not only of his opinions but of himself wherever he appeared, and that a chance was hereby afforded to the common eye of seeing that curious phenomenon, a human spirit in action﻿—a human heart as it throbbed and changed﻿—a sight more interesting than any other dramatic performance under heaven. There was an unusual throng that night in Grove Street, and the audience was not less amazed than the minister when they found what awaited them in the Salem schoolroom. There Phoebe Tozer and her sister-spirits had been busy all day. Again there were evergreen wreaths on the walls, and the stiff iron gaslights were bristling with holly. Phoebe’s genius had even gone further than on the last great occasion, for there were pink and white roses among the green leaves, and one of the texts which hung on the wall had been temporarily elevated over the platform, framed in wreaths and supported by extempore fastenings, the doubtful security of which filled Phoebe’s artless soul with many a pang of terror.
-
-===Chinese===
-
-文森特太太很早就为大会收拾停当了；她戴好帽子、披上披肩，亲手给儿子端来一杯咖啡。她戴上的是她最好的帽子——她最新的黑绸衣裙。托泽的那个计策，牧师本人还不知道，她或许已经知道了；可这一回，阿瑟的专断与决绝压过了母亲。她深知大势不可抗时便顺从的门道，最后只得依了他。与其惹恼她的男孩——他已有那么多别的事烦心——不如怀着悬心待在家里。寡妇英勇地摘下帽子，回到苏珊房里。牧师要做什么，此刻已几乎没有疑问了。她重新在女儿床边坐下，怀着一份几乎忍不住的忍耐；她的儿子独自去赴他同羊群的最后一次大会。他快步穿过格罗夫街，汇进塞勒姆人流——人们三三两两朝同一方向涌去。这件事在卡灵福德激起了一点轰动。公众，同公众一贯的做派一样，已开始发觉：这里有这么一个人，走到哪里都爱剖白，剖白的不止他的见解，还有他本人；于是凡人的眼睛借此得着一个机会，看看那桩奇观——一颗行动中的人的心灵——一颗搏动着、变幻着的人心——比天底下任何戏剧演出都好看的一景。那晚格罗夫街人头罕有地拥挤；而当人们发觉塞勒姆学堂里等着他们的是什么时，会众的惊愕也不下于牧师。菲比·托泽和她的姊妹们已经忙了一整天。墙上又挂起了常青藤的花环，僵硬的铁煤气灯上插满了冬青。菲比的天才这回比上回那场大典还更进了一步：绿叶间缀上了粉白两色的纸玫瑰，墙上挂着的一条经文还被临时升上了讲台上方，用花环镶了框，靠几处临时性的系挂撑着——那悬悬不稳的样子，一想起它随时会轰然砸在她父亲焦虑的头顶上，菲比天真的心里就一阵阵发慌。
-
-===Original===
-
-It was the tender injunction, “Love one another,” which had been elevated to this post of honour, and this was the first thing which met Vincent’s eye as he entered the room. Underneath, the platform table was already filled with the elite of the flock. The ladies were all in their best bonnets in that favoured circle, and Tozer stood glorious in his Sunday attire﻿—but in his own mind privately a little anxious as to the effect of all this upon the sensitive mind of the minister﻿—by the side of the empty chair which had been left for the president of the assembly. When Vincent was seen to enter, it was Tozer who gave the signal for a burst of cheering, which the pleased assembly, newly aware of the treat thus provided for it, performed heartily with all its boots and umbrellas. Through this applause the minister made his way to the platform with abstracted looks. The cheer made no difference upon the stubborn displeasure and annoyance of his face. Nothing that could possibly have been done to aggravate his impatient spirit and make his resolve unalterable, could have been more entirely successful than poor Tozer’s expedient for the conciliation of the flock. Angry, displeased, humbled in his own estimation, the unfortunate pastor made his way through the people, who were all smiles and conscious favour. A curt general bow and cold courtesy was all he had even for his friends on the platform, who beamed upon him as he advanced. He was not mollified by the universal applause; he was not to be moved to complaisance by any such argument. He would not take the chair, though Tozer, with anxious officiousness, put it ready for him, and Phoebe looked up with looks of entreaty from behind the urn. In the sight of all the people he refused the honour, and sat down on a little supernumerary seat behind, where he was not visible to the increasing crowd. This refusal sent a thrill through all the anxious deacons on the platform. They gathered round him to make remonstrances, to which the minister paid no regard. It was a dreadful moment. Nobody knew what to do in the emergency. The throng streamed in till there was no longer an inch of standing-ground, nor a single seat vacant, except that one empty chair which perplexed the assembly. The urns began to smoke less hotly; the crowd gave murmurous indications of impatience as the deacons cogitated﻿—What was to be done?
-
-===Chinese===
-
-被升上这个荣誉位置的，是那条温情的诫命：“彼此相爱”；文森特一进屋，头一眼撞上的便是它。下面，讲台的桌上已坐满了羊群的精华。那个受宠的圈子里，女士们个个戴着最好的帽子，托泽穿着礼拜天的礼服，神采奕奕地立在留给大会主席的空椅旁——只是心里暗暗有点担心，这一切会对牧师敏感的心思起什么作用。人们望见文森特进来，是托泽发的信号，引出一阵欢呼；兴高采烈的会众——方才醒悟到自己竟有这样一场好戏可看——用他们的靴子和阳伞敲出一片，热烈地应和。牧师神情恍惚地穿过这片掌声走上讲台。欢呼对他脸上那股执拗的不快与恼怒，没有起一点作用。要说有什么办法能把他不耐的心境激到极处、把他的决心钉死，那么可怜的托泽这个安抚羊群的妙计，真是再成功不过了。这倒霉的牧师又怒、又恼、又在自尊上受了贬，从那一脸堆笑、自觉恩宠的人们中间穿行而过。对台上那些迎着他满面生辉的朋友，他也只还了一个简慢的总鞠躬和冷冷的客套。普世的掌声软化不了他；这样的道理打动不了他，叫他随和。他不肯入主席的座，尽管托泽殷勤而慌忙地替他把椅子摆好，菲比在茶汤壶后面仰起恳求的脸。他当着全体会众的面辞了这份荣典，在后面一张多余的小凳上坐下——渐渐增多的人群已经看不见他了。这一拒绝叫台上所有焦灼的执事们周身一颤。他们围拢来劝阻，牧师毫不理会。这是可怕的一刻。谁都不知道这变局该怎么办。人流涌进来，直到没有一寸立足之地，没有一个空位——只剩那把叫全会众犯疑的空椅。茶汤壶冒的汽渐渐弱了；执事们苦苦思索，人群发出不满的嗡嗡——怎么办？
-
-===Original===
-
-﻿—the tea at least must not be permitted to get cold. At last Mr. Brown stood up and proposed feebly, that as Mr. Vincent did not wish to preside, Mr. Tozer should be chairman on this joyful occasion. The Salem folks, who thought it a pity to neglect the good things before them, assented with some perplexity, and then the business of the evening began.
-It was very lively business for the first half-hour. Poor Mrs. Tufton, who was seated immediately in front of the minister, disturbed by his impatient movements, took fright for the young man; and could not but wonder in herself how people managed to eat cake and drink tea in such an impromptu fashion, who doubtless had partaken of that meal before leaving home, as she justly reflected. The old minister’s wife stood by the young minister with a natural esprit the corps, and was more anxious than she could account for. A certain cloud subdued the hilarity of the table altogether; everybody was aware of the dark visage of the minister, indignant and annoyed, behind. A certain hush was upon the talk, and Tozer himself had grown pale in the chair, where the good butterman by no means enjoyed his dignity. Tozer was not so eloquent as usual when he got up to speak. He told the refreshed and exhilarated flock that he had made bold to give them a little treat, out of his own head, seeing that everything had gone off satisfactory last night; and they would agree with him as the minister had no call to take no further trouble in the way of explanations. A storm of applause was the response of the Salem folks to this suggestion; they were in the highest good-humour both with themselves and the minister﻿—ready to vote him a silver tea-service on the spot, if anybody had been prompt enough to suggest it. But a certain awe stole over even that delighted assembly when Mr. Vincent came forward to the front of the table and confronted them all, turning his back upon his loyal supporters. They did not know what to make of the dark aspect and clouded face of the pastor, relieved as it was against the alarmed and anxious countenances behind him. A panic seized upon Salem: something which they had not anticipated﻿—something very different from the programme﻿—was in the minister’s eye.
-The Pigeons were in a back seat﻿—very far back, where Mrs.
-
-===Chinese===
-
-——至少，茶是万万不能叫它凉了的。末了布朗先生站起来，怯怯地提议：既然文森特先生不愿主持，这个欢乐的场合便请托泽先生担任主席。塞勒姆的众人觉得眼前的好东西可惜辜负，便带着几分惶惑应了；于是晚间的正事开场了。
-
-头半个钟头，正事进行得非常热闹。可怜的塔夫顿太太恰好坐在牧师正前方，被他烦躁的动静扰着，替这年轻人捏一把汗；她心里也不免纳闷：这些人家里想来出发前都用过茶点了——她这样想是公正的——怎么还能这样即兴地吃糕喝茶。老牧师的妻子本着天然的同袍之道，站在年轻牧师一边，焦急得自己也说不清缘故。一片阴云整个罩住了台上的欢闹：人人都觉出背后那阴沉的、愠怒的牧师的脸面。谈话带着一层压低，连托泽本人坐在主席位上也发了白——这位好心的卖黄油人在他的尊严里一点也享受不着。托泽起身讲话时，不及往常雄辩。他告诉重新振作、兴致勃勃的羊群：他自作主张，给他们备了一点小乐子，因为昨晚一切进行得圆满；再说，牧师既不必再费心解释什么，大家也都会赞成他。这个提议博得塞勒姆众人一阵暴风雨般的掌声；他们对他们自己、对牧师，都怀着十二分的好意——谁若当场提议赠牧师一套银茶具，他们当场就表决通过。可是当文森特先生走到桌前、背对忠诚的拥护者、面对他们全体时，连这欢喜的会众也悄悄爬上一层敬畏。他们捉摸不透牧师那阴沉的面色和罩云的脸——衬着身后那一张张惊惶焦灼的面孔。一阵恐慌攫住了塞勒姆：一件他们不曾料到的事——一件同节目单大相径庭的事——在牧师眼里。
-
-皮金一家坐在后排——顶后头，前一晚文森特太太
-
-===Original===
-
-Vincent had been the previous evening﻿—spies to see what was going on, plotting the Temperance Hall and an opposition preacher in their treacherous hearts; but even Mrs. Pigeon bent forward with excitement in the general flutter. When the minister said “My friends,” you could have heard a pin drop in the crowded meeting; and when, a minute after, a leaf of holly detached itself and fluttered down from one of the gaslights, the whole row of people among whom it fell thrilled as if they had received a blow. Hush! perhaps it is not going to be so bad after all. He is talking of the text there over the platform, in its evergreen frame, which Phoebe trembles to think may come down any moment with a crash upon her father’s anxious head. “Love one another!” Is Mr. Vincent telling them that he is not sure what that means, though he is a minister﻿—that he is not very sure what anything means﻿—that life is a great wonder, and that he only faintly guesses how God, being pitiful, had the heart to make man and leave him on this sad earth? Is that what he says as he stands pale before the silent assembly, which scarcely dares draw breath, and is ashamed of its own lightness of heart and vulgar satisfaction with things in general? That is what the minister says. “The way is full of such pitfalls﻿—the clouds so heavy overhead﻿—the heavens, so calm and indifferent, out of reach﻿—cannot we take hands and help each other through this troubled journey?” says the orator, with a low voice and solemn eyes. When he pauses thus and looks them all in the face, the heart of Salem fails. The very gaslights seem to darken in the air, in the silence, and there is not one of the managers who does not hear the beating of his own heart. Then suddenly the speaker raises his voice, raises his hand, storms over their heads in a burst of indignation not loud but grand. He says “No.”﻿—“No!” exclaims the minister﻿—“not in the world, not in the church, nowhere on earth can we be unanimous except by moments. We throw our brother down, and then extend a hand to him in charity﻿—but we have lost the art of standing side by side. Love! it means that you secure a certain woman to yourself to make your hearth bright, and to be yours forever; it means that you have children who are yours, to perpetuate your name and your tastes and feelings.
-
-===Chinese===
-
-坐过的位置——是来窥探动静的奸细，他们那条奸心里正盘算着戒酒会堂和一位对着干的传道人；可连皮金太太也在普遍的骚动里兴奋地探身向前。牧师说出“我的朋友们”时，满场拥挤的会众静得针落可闻；一分钟后，一片冬青叶从一盏煤气灯上脱开，飘飘落下，落进的那一排人浑身一颤，仿佛挨了一记打。嘘！也许事情到底不至于那样糟。他在讲台上方那条经文——那框着常青藤、害得菲比时刻担心它会轰隆砸在她父亲焦虑头顶上的经文。“彼此相爱！”文森特先生是在告诉他们：他虽是牧师，却拿不准这话什么意思——他不大拿得准任何话什么意思——人生是一桩大奇观，他只约略猜到，上帝既有怜悯，怎么忍心造了人、又把他撇在这片愁苦的大地上？他站在默然的会众面前，脸色苍白——那会众几乎不敢喘气，为自己方才的轻浮欢畅、为自己对世事的庸俗满足暗自羞愧——他说的是这个么？牧师说的就是这个。“路上处处是这样的陷坑——头顶的云这样沉——高天那样平静、那样冷漠、够又够不着——我们难道不能携起手来，彼此扶助，走完这段多难的旅程？”这位演说家用低低的声音、庄重的眼睛说。他这样停顿、把每个人的脸都望过一遍时，塞勒姆的心怯了。寂静里，连煤气灯也仿佛在空气里暗了下去；理事们个个听得见自己的心跳。随后，演讲人陡然扬起声音，扬起手，一阵不高却庄严的义愤，从他们头顶上滚过。他说“不。”——“不！”牧师喊道——“在世上，在教会里，普天之下，我们除了转瞬的时刻，永远做不到一致。我们把弟兄打翻在地，再发慈善心伸一只手给他——可是并肩而立的艺术，我们已经失传了。爱！它的意思不过是：你把某个女人弄到手，好叫你的炉火明亮，叫她永远归你；它的意思不过是：你有了儿女，儿女是你的，好传你的姓氏、你的趣味和感情。
-
-===Original===
-
-It does not mean that you stand by your brother for him and not for you!”
-Then there followed another pause. The Salem people drew a long breath and looked in each other’s faces. They were guilty, self-convicted; but they could not tell what was to come of it, nor guess what the speaker meant. The anxious faces behind, gazing at him and his audience, were blank and horror-stricken, like so many conspirators whose leader was betraying their cause. They could not tell what accusation he might be going to make against them, to be confirmed by their consciences; but nobody except Tozer had the least conception what he was about to say.
-The minister resumed his interrupted speech. Nobody had ventured to cheer him; but during this last pause, seeing that he himself waited, and by way of cheering up their own troubled hearts, a few feeble and timid plaudits rose from the further end of the room. Mr. Vincent hurriedly resumed to stop this, with characteristic impatience. “Wait before you applaud me,” said the Nonconformist. “I have said nothing that calls for applause. I have something more to tell you﻿—more novel than what I have been saying. I am going to leave Carlingford. It was you who elected me, it is you who have censured me, it was you last night who consented to look over my faults and give me a new trial. I am one of those who have boasted in my day that I received my title to ordination from no bishop, from no temporal provision, from no traditionary church, but from the hands of the people. Perhaps I am less sure than I was at first, when you were all disposed to praise me, that the voice of the people is the voice of God; but, however that may be, what I received from you I can but render up to you. I resign into your hands your pulpit, which you have erected with your money, and hold as your property. I cannot hold it as your vassal. If there is any truth in the old phrase which calls a church a cure of souls, it is certain that no cure of souls can be delegated to a preacher by the souls themselves who are to be his care. I find my old theories inadequate to the position in which I find myself, and all I can do is to give up the post where they have left me in the lurch. I am either your servant, responsible to you, or God’s servant, responsible to Him﻿—which is it? I cannot tell; but no man can serve two masters, as you know.
-
-===Chinese===
-
-却不意味着：你站在弟兄身旁，是为着他，而不是为着你自己！”
-
-随后又是一次停顿。塞勒姆的众人长长抽了口气，面面相觑。他们有罪，自我定罪了；可他们猜不到这将引向何方，也猜不出演讲人是什么用意。他身后那些焦灼的脸，望着他又望着会众，一片茫然、一片惊骇，像一群首领正出卖着他们大业的同谋。他们猜不到他可能就要对他们提出怎样的控诉，由他们自己的良心来作证；可是除了托泽，没有一个人对他要说的话有半点概念。
-
-牧师接着他那被打断的演说讲下去。没有人敢给他喝彩；可趁着这最近一次停顿，见他本人也在等待，为给自己慌乱的心壮胆，屋子那头升起几声微弱胆怯的掌声。文森特先生急急抢着往下讲，好止住它们——这是他特有的急躁。“先别急着给我鼓掌，”这非国教徒说。“我还没有说什么值得鼓掌的话。我还有话要告诉你们——比我方才说的更新鲜。我要离开卡灵福德了。选举我的是你们，责难我的是你们，昨夜肯不计我过、再给我一次机会的也是你们。我是曾经夸过口的那种人：我的圣职受任，不来自任何主教，不来自任何世俸，不来自任何因袭的教会，只来自人民的手。也许，比起当初你们人人称许我的时候，我如今不那么笃定了——人民的声音就是上帝的声音；可不管怎样，我从你们手里领受的，我只能交还你们。我把你们的讲坛归还你们之手——那是你们出钱建起的，是你们的产业。我不能做你们的封臣来据有它。倘若教会乃灵魂之医治这句老话里有半点真，那么，任何灵魂之医治，都断不能由那些受他照管的灵魂自己委派给一位传道人。我发觉我的旧理论，配不上我此刻的处境；我所能做的，只有交出这个岗位——正是那些理论，把我撂在了它的半路。我要么是你们的仆人，向你们负责；要么是上帝的仆人，向祂负责——究竟是哪个？我说不清；可是一个人不能侍奉两个主人，这你们是知道的。
-
-===Original===
-
-Many of you have been kind to me﻿—chief among all,” said Vincent, turning once round to look in Tozer’s anxious face, “my friend here, who has spared no pains either to make me such a pastor as you wished, or to content me with that place when he had secured it. I cannot be content. It is no longer possible. So there remains nothing but to say goodbye﻿—goodbye!﻿—farewell! I will see you again to say it more formally. I only wish you to understand now that this is the decision I have come to, and that I consider myself no longer the minister of Salem from this night.”
-Vincent drew back instantly when he had said these words, but not before half the people on the platform had got up on their feet, and many had risen in the body of the room. The women stretched out their hands to him with gestures of remonstrance and entreaty. “He don’t mean it; he’s not going for to leave us; he’s in a little pet, that’s all,” cried Mrs. Brown, loud out. Phoebe Tozer, forgetting all about the text and the evergreens, had buried her face in her handkerchief and was weeping, not without demonstration of the fact. Tozer himself grasped at the minister’s shoulder, and called out to the astonished assembly that “they weren’t to take no notice. Mr. Vincent would hear reason. They weren’t a-going to let him go, not like this.” The minister had almost to struggle through the group of remonstrant deacons. “You don’t mean it, Mr. Vincent?” said Mrs. Tozer; “only say as it’s a bit o’ temper, and you don’t mean it!” Phoebe, on her part, raised a tear-wet cheek to listen to the pastor’s reply; but the pastor only shook his head, and made no answer to the eager appeals which assailed him. When he had extricated himself from their hands and outcries, he hastened down the tumultuous and narrow passage between the benches, where he would not hear anything that was addressed to him, but passed through with a brief nod to his anxious friends. Just as Vincent reached the door, he perceived, with eyes which excitement had made clearer than usual, that his enemy, Pigeon, had just got to his feet, who shouted out that the pastor had spoken up handsome, and that there wasn’t one in Salem, whatever was their inclination, as did not respect him that day.
-
-===Chinese===
-
-你们许多人待我很好——尤其突出的，”文森特说着，回身望了一眼托泽焦灼的脸，“是我这位朋友，他不遗余力，既要把我造成你们期望的那种牧师，又要在把位子保住之后，叫我安于那个位子。我安不下去。再没有可能了。所以别无他法，只有道别了——再见了！——珍重！我还会同你们再见，正式作别。此刻我只要你们明白：这是我已定的决意，从今夜起，我不再自认是塞勒姆的牧师。”
-
-文森特说完这几句，立刻退下；可还没退完，台上已有一半人站起，屋里也有许多人立了起来。女人们朝他伸出手，做出劝阻与恳求的姿势。“他不是那个意思；他不会撇下我们走的；他有点小性子，就这么回事，”布朗太太大声喊出来。菲比·托泽把经文和常青藤忘了个干净，把脸埋在手帕里哭，还哭得颇有声势。托泽本人一把抓住牧师的肩膀，向惊愕的会众喊话说“大家不要理会。文森特先生会听劝的。他们不会就这样放他走的。”牧师几乎是从那群劝阻的执事中间挤出去的。“您不是那个意思吧，文森特先生？”托泽太太说；“只消说一句这是一时使性，您不是那个意思！”菲比呢，也仰起泪湿的脸颊，候着牧师的回答；可牧师只摇了摇头，对劈头而来的恳求不作一声。等他挣脱出他们的手和喊声，便顺着长凳间那条骚动的窄道疾步而去——一路上人们对他说什么他一概不听，只对焦灼的朋友们略一颔首，径直穿过。文森特刚到门口，便以兴奋中分外清亮的眼睛看见：他的仇敌皮金刚刚站起身来，高声喊道，牧师这番话讲得漂亮，塞勒姆里无论人心向背如何，今天没有一个不敬重他的。
-
-===Original===
-
-Though he paid no visible attention to the words, perhaps the submission of his adversary gave a certain satisfaction to the minister’s soul; but he took no notice of this nor anything else, as he hurried out into the silent street, where the lamps were lighted, and the stars shining unobserved overhead. Not less dark than the night were the prospects which lay before him. He did not know what he was to do﻿—could not see a day before him of his new career; but, nevertheless, took his way out of Salem with a sense of freedom, and a thrill of new power and vigour in his heart.
-Behind he left a most tumultuous and disorderly meeting. After the first outburst of dismay and sudden popular desire to retain the impossible possession which had thus slid out of their hands﻿—after Tozer’s distressed entreaty that they would all wait and see if Mr. Vincent didn’t hear reason﻿—after Pigeon’s reluctant withdrawal of enmity and burst of admiration, the meeting broke up into knots, and became not one meeting, but a succession of groups, all buzzing in different tones over the great event. Resolutions, however, were proposed and carried all the same. Another deputation was appointed to wait on Mr. Vincent. A proposal was made to raise his “salary,” and a subscription instituted on the spot to present him with a testimonial. When all these things were concluded, nothing remained but to dismiss the assembly, which dispersed not without hopes of a satisfactory conclusion. The deacons remained for a final consultation, perplexed with alarms and doubts. The repentant Pigeon, restored to them by this emergency, was the most hopeful of all. Circumstances which had changed *his* mind must surely influence the pastor. An additional fifty pounds of “salary”﻿—a piece of plate﻿—a congregational ovation﻿—was it to be supposed that any Dissenting minister bred at Homerton could withstand such conciliatory overtures as these?
-
-===Chinese===
-
-这些话他表面上没有理会；可是仇敌的降服，或许也给牧师的灵魂一份满足；但他对这个、对别的一切都未加理会，匆匆出到寂静的街上——街灯已点，星星在头顶无人注意地亮着。同夜色一样暗的，是他面前的前程。他不知道自己要做什么——望不见新人生前面的哪怕一天；然而，他走出塞勒姆时，怀着一种自由之感，心头掠过一阵新的力量与生机。
-
-他身后留下的是一场大乱的大会。先是那一阵惊惶，和大众骤起的、想留住这件已经滑出手心的无法占有之物的愿望——接着是托泽痛苦的恳求，请大家且等一等，看文森特先生是不是会听劝——接着是皮金勉强收起的敌意和迸发的赞赏——这以后，大会散成一小团一小团，不再是一个大会，而成了一连串的小圈子，各自用不同的调门为这件大事嗡嗡不休。然而决议照提照通过。又指定了一个代表团去谒见文森特先生。有人提议给他加“薪”，当场发起了一份赠他纪念品的认捐。这些统统办完，剩下的只有散会了；会众散去时，并非不怀着圆满解决的希望。执事们留下来作最后的商议，被惊惶与疑虑搅得团团转。悔改的皮金——这场变故把他重新送回到他们中间——是所有人里最有指望的。连他都能回心转意的事，必定也劝得动牧师。加“薪”五十镑——一件银器——一场会众的欢呼——难道还能设想，霍默顿出身的非国教牧师，抵得住这样一套修好的厚礼么？
-
-## XLIII / 四十三
-===Original===
-
-But the deputation and the increased salary and the silver salver were all ineffectual. Arthur would not hear reason, as his mother knew. It was with bitter restrained tears of disappointment and vexation that she heard from him, when he returned to that conference in Susan’s room, the events of the evening. It came hard upon the widow, who had invited her son to his sister’s bedside that they might for the first time talk together as of old over all their plans. But though her heart ached over the opportunity thus thrown away, and though she asked herself with terror, “What was Arthur to do now?” his mother knew he was not to be persuaded. She smiled on Tozer next morning, ready to cry with vexation and anxiety as she was. “When my son has made up his mind, it will be vain for anyone to try to move him,” said the widow, proud of him in spite of all, though her heart cried out against his imprudence and foolishness; and so it proved. The minister made his acknowledgments so heartily to the good butterman, that Tozer’s disclaimer of any special merit, and declaration that he had but tried to “do his dooty,” was made with great faltering and unsteadiness; but the Nonconformist himself never wavered in his resolve. Half of Carlingford sat in tears to hear Mr. Vincent’s last sermon. Such a discourse had never been heard in Salem. Scarcely one of the deacons could find a place in the crowded chapel to which all the world rushed; and Tozer himself listened to the last address of his minister from one of the doors of the gallery, where his face formed the apex and culminating point of the crowd to Mr. Vincent’s eyes. When Tozer brushed his red handkerchief across his face, as he was moved to do two or three times in the course of the sermon, the gleam seemed to the minister, who was himself somewhat excited, to redden over the entire throng. It was thus that Mr. Vincent ended his connection with Salem Chapel. It was a heavy blow to the congregation for the time﻿—so heavy that the spirit of the butterman yielded; he was not seen in his familiar seat for three full Sundays after; but the place was mismanaged in Pigeon’s hands, and regard for the connection brought Tozer to the rescue. They had Mr. Beecher down from Homerton, who made a very good impression.
-
-===Chinese===
-
-可代表团也好，加薪也好，银盘也好，一概无用。阿瑟听不进劝——这一点他母亲早知道。他回到苏珊房里那场聚谈中，把晚间的事讲给她听时，她听着，失望与恼恼的苦泪忍了又忍。这对寡妇是个沉重的打击——她请儿子到妹妹床边，本为了让他们头一回像从前一样，把所有的打算摊开来一家人商量。机会就这样丢了，她心里作痛；她惶惶自问“阿瑟如今可怎么办？”——可母亲知道，劝是劝不动他的。第二天早晨，她对托泽强笑着，其实一腔的恼恼焦灼，随时要哭出来。“我儿子既已拿定主意，谁想扳动他都是枉然，”寡妇说——尽管心里连连叫着他的莽撞糊涂，到底还是为他骄傲。事实也正如此。牧师向好心的黄油商致谢，谢得那样恳切，托泽连声申明自己没什么功劳、“不过是尽了本分”，说得结结巴巴、颠三倒四；可这位非国教徒自己的决心，纹丝没动。
-
-文森特先生的告别讲道，半座卡灵福德的人是含泪听完的。塞勒姆从未听过这样一篇道。万人空巷涌进礼拜堂，拥挤得连执事们几乎也寻不到座位；托泽本人是从楼廊的一扇门里听完他牧师的临别讲道的——在文森特先生眼里，那张脸恰是整个人海的顶点与绝顶。讲道中间，托泽两三次忍不住举起红手帕抹脸；在也颇为激动的牧师看来，那手帕一闪，仿佛整个人海都泛起了红。文森特先生同塞勒姆礼拜堂的缘分，就这样了结了。对会众，这是一时沉重的打击——沉重得黄油商的精神都垮了：此后整整三个星期天，他惯常的座位上不见他的人；可摊子交到皮金手里治理得一塌糊涂，对“本会”的责任心又把托泽召回来救场。他们从霍默顿请来了比彻先生，此人留下的印象很不错。
-
-===Original===
-
-The subsequent events are so well known in Carlingford, that it is hardly necessary to mention the marriage of the new minister, which took place about six months afterwards. Old Mr. Tufton blessed the union of his dear young brother with the blushing Phoebe, who made a most suitable minister’s wife in Salem after the first disagreeables were over; and Mr. Beecher proved a great deal more tractable than any man of genius. If he was not quite equal to Mr. Vincent in the pulpit, he was much more complaisant at all the tea-parties; and, after a year’s experience, was fully acknowledged, both by himself and others, to have made an ’it.
-Vincent meanwhile plunged into that world of life which the young man did not know; not that matters looked badly for him when he left Carlingford﻿—on the contrary, the connection in general thrilled to hear of his conduct and his speech. The enthusiasm in Homerton was too great to be kept within bounds. Such a demonstration of the rightful claims of the preacher had not been made before in the memory of man; and the enlightened Nonconforming community did honour to the martyr. Three vacant congregations at least wooed him to their pulpits; his fame spread over the country: but he did not accept any of these invitations; and after a while the eminent Dissenting families who invited him to dinner, found so many other independencies cropping out in the young man, that the light of their countenances dimmed upon him. It began to be popularly reported, that a man so apt to hold opinions of his own, and so convinced of the dignity of his office, had best have been in the Church where people knew no better. Such, perhaps, might have been the conclusion to which he came himself; but education and prejudice and Homerton stood invincible in the way. A Church of the Future﻿—an ideal corporation, grand and primitive, not yet realised, but surely real, to be come at one day﻿—shone before his eyes, as it shines before so many; but, in the meantime, the Nonconformist went into literature, as was natural, and was, it is believed in Carlingford, the founder of the *Philosophical Review*, that new organ of public opinion. He had his battle to fight, and fought it out in silence, saying little to anyone.
-
-===Chinese===
-
-后来的事在卡灵福德人所共知，新牧师的婚礼简直无须一提——那是在大约六个月之后。老塔夫顿先生为他亲爱的年轻弟兄同红着脸的菲比的结合祝了福；头几桩别扭过去之后，菲比在塞勒姆做了一位再合适不过的牧师太太；而比彻先生也证明，比任何天才都好使得多。讲坛上他虽比不得文森特先生，各家的茶会上却殷勤得多；一年的经验之后，他自己和众人都完全公认：他“成”了。
-
-与此同时，文森特一头扎进了那个年轻人尚不认识的生命世界；倒不是说他离开卡灵福德时光景不佳——恰恰相反，“本会”上下听说他的行止与言论，无不为之振奋。霍默顿的热忱更是涨破了堤。记忆所及，还从未有过这样一场运动，为传道人的正当权利张目；开明的非国教社群向这位殉道者致敬。至少有三家出缺的会众向他发出聘书，请他登坛；他的名声传遍全国：可这些邀请他一概没有应；过不多久，那些请他吃饭的显贵非国教人家，发现这年轻人身上层出不穷地冒出别的种种“独立”，脸上的光对他便渐渐淡了。流行起一种说法：一个这样惯于自持己见、又这样笃信自身职分尊严的人，当初最好进国教会去——那儿的人不懂这些。这或许也是他自己得出的结论；可是教育、成见和霍默顿，不可战胜地拦在路上。一座“未来的教会”——一个理想的大团体，崇高而古朴，尚未实现，却确然真实，终有一日可达——在他眼前闪耀，一如它在许多人眼前闪耀；但与此同时，这位非国教徒进了文学界，也是自然——卡灵福德的人相信，那份新的舆论喉舌《哲学评论》（Philosophical Review），便是他创办的。他有他的仗要打，便默默地打到底，对谁也不多说。
-
-===Original===
-
-Sundry old arrows were in his heart, still quivering by times as he fought with the devil and the world in his desert; but he thought himself almost prosperous, and perfectly composed and eased of all fanciful and sentimental sorrows, when he went, two or three years after these events, to Folkestone, to meet his mother and sister, who had been living abroad, away from him, with their charge, and to bring them to the little house he had prepared for them in London, and where he said to himself he was prepared, along with them﻿—a contented but neutral-coloured household﻿—to live out his life.
-But when Mr. Vincent met his mother at Folkestone, not even the haze of the spring evening, nor the agitation of the meeting, which brought back again so forcibly all the events which accompanied the parting, could soften to him the wonderful thrill of surprise, almost a shock, with which he looked upon two of the party. The widow, in her close white cap and black bonnet, was unchanged as when she fell, worn out, into his arms on her first visit to Carlingford. She gave a little cry of joy as she saw her son. She trembled so with emotion and happiness, that he had to steady her on his arm and restrain his own feelings till another time. The other two walked by their side to the hotel where they were to rest all night. He had kissed Susan in the faint evening light, but her brother did not know that grand figure, large and calm and noble like a Roman woman, at whom the other passengers paused to look as they went on; and his first glance at the younger face by her side sent the blood back to his heart with a sudden pang and thrill which filled him with amazement at himself. He heard the two talking to each other, as they went up the crowded pier in the twilight, like a man walking in a dream. What his mother said, leaning on his arm, scarcely caught his attention. He answered to her in monosyllables, and listened to the voices﻿—the low, sweet laughter, the sound of the familiar names. Nothing in Susan’s girlish looks had prophesied that majestic figure, that air of quiet command and power. And a wilder wonder still attracted the young man’s heart as he listened to the beautiful young voice which kept calling on Susan, Susan, like some sweet echo of a song. These two, had they been into another world, an enchanted country?
-
-===Chinese===
-
-几支旧箭还留在他心里，在他于自己的荒野里与魔鬼与世界缠斗时，仍不时颤动；可这些事过去两三年后，他去福克斯通接母亲和妹妹——她们带着她们监护的那孩子，旅居国外，远离着他——要把她们接进他在伦敦备下的小宅，并自忖已准备好同她们一起、守着一个安稳而无色彩的家、度完此生时，他自觉已近乎顺遂，已全然平静，一切绮丽感伤的哀愁都已纤解。
-
-可是，当文森特先生在福克斯通见到母亲时，任是春夜的薄霭，任是重逢的激动——那激动把别离前后的种种事件又那样猛地带了回来——都磨不掉他望见一行人中那两位时，那阵近乎震荡的惊奇之颤。寡妇裹着紧紧的白便帽、戴着黑色出门帽，同她头一回去卡灵福德、力竭跌进他怀里时一模一样，全无改变。一见儿子，她轻轻欢呼了一声。她激动与幸福得直颤，他只得扶稳她，也把自己的一腔情感捺到日后。另外两位走在他们身旁，一同去歇夜的那家旅馆。暮色微茫中他吻过苏珊，可做哥哥的已认不出那雍容的身影——高大、沉静、高贵，像一位罗马妇人，路过的旅客都要驻足看一看；而他对她身旁那张更年轻的脸的第一瞥，让血液带着一阵骤痛与震颤涌回心脏，他为自己的失态暗暗惊愕。暮色里走上拥挤的码头时，他听那两个彼此说话，像行在梦中。母亲倚着他臂说的话，几乎没进他耳朵。他单字应答着，只顾听那两个声音——低低的、甜的笑声，熟稳的名字的音。苏珊少女时的容貌里，没有一分预示过这样雍容的身影、这样静穆的号令与力量之气。而听着那一直唤着“苏珊、苏珊”的美丽年轻嗓音——像一支歌的甜美回声——年轻人的心被更狂放的惊异攫住了。这两个人，莫不是去过另一个世界、一座施了魔法的国度？
-
-===Original===
-
-When they came into the lighted room, and he saw them divest themselves of their wrappings, and beheld them before him, visible tangible creatures and no dreams, Vincent was struck dumb. He seemed to himself to have been suddenly carried out of the meaner struggles of his own life into the air of a court, the society of princes. When Susan came up to him and laid her two beautiful hands on his shoulders, and looked with her blue eyes into his face, it was all he could do to preserve his composure, and conceal the almost awe which possessed him. The wide sleeve had fallen back from her round beautiful arm. It was the same arm that used to lie stretched out uncovered upon her sickbed like a glorious piece of marble. Her brother could scarcely rejoice in the change, it struck him with so much wonder, and was so different from his thoughts. Poor Susan! he had said in his heart for many a day. He could not say poor Susan now.
-“Arthur does not know me,” she said, with a low, liquid voice, fuller than the common tones of women. “He forgets how long it is ago since we went away. He thinks you cannot have anything so big belonging to you, my little mother. But it is me, Arthur. Susan all the same.”
-“Susan perhaps, since you say so﻿—but not all the same,” said Arthur, with his astonished eyes.
-“And I daresay you don’t know Alice either,” said his sister. “I was little and Alice was foolish when we went away. At least I was little in Lonsdale, where nobody minded me. Somehow most people mind me now, because I am so big, I suppose; and Alice, instead of being foolish, is a little wise woman. Come here, Alice, and let my brother see you. You have heard of him every day for three years. At last here is Arthur; but what am I to do if he has forgotten me?”
-“I have forgotten neither of you,” said the young man. He was glad to escape from Susan’s eyes, which somehow looked as if they were a bit of the sky, a deep serene of blue; and the little Alice imagined he did not look at her at all, and was a little mortified in her tender heart. Things began to grow familiar to him after a while.
-
-===Chinese===
-
-走进灯亮的房间，看着她们卸下包裹的斗篷，眼见她们立在面前——看得见、摸得着的血肉，不是梦影——文森特哑然了。他仿佛忽然被抬出了自己那场寒碜的人生苦斗，抬进一座宫廷的空气里、亲王贵胄的社交中。苏珊走上前来，把两只美丽的手搭上他的肩，用那双蓝眼睛望着他的脸，他竭尽全力才守住镇定，掩住那几乎攫住他的敬畏。宽大的衣袖从她圆润美丽的手臂上滑落。还是那条手臂——从前在病床上，总那样裸着伸直，像一段华美的大理石。做哥哥的简直欢喜不起来——这变化给他的惊异太重，同他心里的影子相去太远。多少天来，他心里念的都是“可怜的苏珊！”如今，他再也说不出“可怜的苏珊”了。
-
-“阿瑟认不得我了，”她说，声音低而圆润，比寻常女子的声口更饱满。“他忘了我们走后过了多久。他想着您不可能有这么高大的家里人，我的小妈妈。可是我呀，阿瑟。还是那个苏珊。”
-
-“苏珊兴许是，既然你这么说——可不是‘还是那个’了，”阿瑟说，眼睛里满是惊奇。
-
-“我敢说你也不认得艾丽斯了，”他妹妹说。“我们走的时候，我小，艾丽斯傻。至少在朗斯代尔我小，谁也不把我放在眼里。不知怎么，如今大多数人都不敢怠慢我了，大概因为我长这么高大；艾丽斯呢，不傻了，成了个小小的明白人。过来，艾丽斯，让我哥哥瞧瞧你。三年里你天天听人说起他。阿瑟总算来了；可他要是把我忘了，我可怎么办？”
-
-“你们俩我谁也没忘，”年轻人说。他巴不得逃开苏珊的眼睛——那双眼睛不知怎的像一爿天空，一片深湛的安蓝；小艾丽斯却以为他压根没看她，柔嫩的心里微微受了点委屈。过了一阵，一切渐渐对他熟稳起来。
-
-===Original===
-
-However wonderful they were, they were real creatures, who did not vanish away, but were close by him all the evening, moving about﻿—this with lovely fairy lightness, that with majestic maiden grace﻿—talking in a kind of dual, harmonious movement of sound, filling the soft spring night with a world of vague and strange fascination. The window was opened in their sitting-room, where they could see the lights and moving figures, and, farther off, the sea﻿—and hear outside the English voices, which were sweet to hear to the strangers newly come home. Vincent, while he recovered himself, stood near this window by his mother’s chair, paying her such stray filial attentions as he could in the bewilderment of his soul, and slowly becoming used to the two beautiful young women, unexpected apparitions, who transformed life itself and everything in it. Was one his real sister, strange as it seemed? and the other﻿—? Vincent fell back and resigned himself to the strange, sweet, unlooked-for influence. They went up to London together next day. Sunshine did not disperse them into beautiful mists, as he had almost feared. It came upon him by glimpses to see that fiery sorrow and passion had acted like some tropical tempestuous sun upon his sister’s youth; and the face of his love looked back upon him from the storm in which it died, as if somehow what was impossible might be possible again. Mrs. Mildmay, a wandering restless soul as she was, happened to be absent from London just then. Alice was still to stay with her dearest friends. The Nonconformist went back to his little home with the sensation of an enchanted prince in a fairy tale. Instead of the mud-coloured existence, what a glowing, brilliant firmament! Life became glorious again under their touch. As for Mrs. Vincent, she was too happy in getting home﻿—in seeing Susan, after all the anguishes and struggles which no one knew of fully but herself, rising up in all the strength of her youth to this renewed existence﻿—to feel as much distressed as she had expected about Arthur’s temporary withdrawal from his profession. It was only a temporary withdrawal, she hoped. He still wore his clerical coat, and called himself “clergyman” in the Blue Book﻿—and he was doing well, though he was not preaching. The Nonconformist himself naturally was less sober in his thoughts.
-
-===Chinese===
-
-她们再怎么神异，终究是真实的血肉，不散不灭，整晚都在他近旁走动——这一个带着仙子般的可爱轻盈，那一个带着少女的雍容风致——用一种二重奏般和谐的声音流转交谈，把柔软的春夜灌满一世界的迷离奇魅。客厅的窗开着，望得见灯火与人影，再远处是海——还听得见外面英国人的语音，对刚归来的游子，这声音听来何其甜美。文森特缓神的当口，就站在窗边母亲的椅子旁，在灵魂的迷乱里零零星星尽一点孝心，又慢慢习惯这两位美丽的年轻女子——两位不速的显形，她们把生活本身连同生活里的一切都改换了。一个当真是他的妹妹吗，虽说奇怪？那另一个呢——？文森特退后一步，把自己交给这股奇异、甜美、不期而至的力量。
-
-第二天，他们一同上了伦敦。日光并没有把她们化成美丽的雾——他原本几乎这样担心。他渐渐看出：那场火烈的悲伤与激情，像热带狂暴的太阳一样，催熟了妹妹的青春；而他心上那张脸，正从它殒没的那场风暴里回望他，仿佛那不可能的，不知怎的又可以可能了。米尔德梅夫人——她本就是个飘泊不定的灵魂——恰在那时不在伦敦。艾丽斯则还要在她最亲爱的朋友这里小住。这位非国教徒回到自己的小家，那感觉像童话里中了魔的王子。泥色的日子不见了，代之是一片何等灼灼生辉的天！生活经她们一触，又辉煌起来。
-
-至于文森特太太，归家的欢喜太满了——看着苏珊经过那一切无人尽知、唯有她自知的心碎与挣扎之后，以青春的全部元气挺立起来，投入这重获的生活——以至对阿瑟暂离圣职一事，她竟没有自己预想的那样难过。只是暂离，她盼着。他仍穿着他的牧师服，在《蓝皮书》里仍自称“clergyman”（教职人员）——而且营生不坏，虽说不再讲道。这位非国教徒自己，心思自然就没这么持重了。
-
-===Original===
-
-He could not tell what wonderful thing he might not yet do in this wonderful elevation and new inspiring of his heart. His genius broke forth out of the clouds. Seeing these two as they went about the house, hearing their voices as they talked in perpetual sweet accord, with sweeter jars of difference, surprised the young man’s life out of all its shadows;﻿—one of them his sister﻿—the other﻿—. After all his troubles, the loves and the hopes came back with the swallows to build under his eaves and stir in his heart.
-
-===Chinese===
-
-在这奇妙的升腾与心旌的新振里，他说不准自己还有什么奇事做不出来。他的才情破云而出。看这两人在屋里走动，听她们永在甜美和谐中交谈、又在和谐里夹着更甜的小小磕碰——年轻人的生命被惊出重重暗影；——一个是他的妹妹——另一个呢——。历尽磨难之后，爱与希望随燕子一同归来了，到他的檐下筑巢，在他心里翻动。
-
 ## XV / 十五
 ===Original===
 
@@ -3632,6 +3137,185 @@ Even in the midst of her misery, the mother was woman enough to think that Phoeb
 即便身处悲苦的深渊，这位母亲也还是个女人，看得出菲比对牧师的心思过了头。她温婉而明白地辞了这番邀请。那个热情的吻印上来，她没有回。“我很乏了，谢谢你，”文森特太太说。“星期一，倘若一切安好，我去拜访你妈妈。这么薄的衣裳出门，别着了凉。你的心意我知道，真好；可我今晚实在乏了。星期——星期一。”
 
 唉，星期一！这场恐怖能熬那么久，而她不死吗？还是到那时一切都会好了，苏珊已在她渴念的怀抱里？那可怕的问题迎面瞪着她，眼中的光、心里的气，一齐熄了。菲比怎么退出去的，她几乎没看见；她瘫回椅子里，陷入一种可怕的恍惚，直到那些踉跄的脚步与过往的马车再度响起，才把她唤回痛苦的生与无望的希望里。
+
+## XIX / 十九
+===Original===
+
+Vincent had shaken hands with his friend at the door, and hurried past, saying something about losing the train, in order to escape conversation; but, with the vivid perceptions of excitement, he heard the delivery of Phoebe’s message, and saw the complacence with which the Homerton man regarded the invitation which had anticipated his arrival. The young Nonconformist had enough to think of as he took his way once more to the railway, and tea at Mrs. Tozer’s was anything but attractive to his own fancy; yet in the midst of his wretchedness he could not overcome the personal sense of annoyance which this trifling incident produced. It came like a prick of irritating pain, to aggravate the dull horror which throbbed through him. He despised himself for being able to think of it at all, but at the same time it came back to him, darting unawares again and again into his thoughts. Little as he cared for the entertainments and attention of his flock, he was conscious of a certain exasperation in discovering their eagerness to entertain another. He was disgusted with Phoebe for bringing the message, and disgusted with Beecher for looking pleased to receive it. “Probably he thinks he will supersede me,” Vincent thought, in sudden gusts of disdain now and then, with a sardonic smile on his lip, waking up afterwards with a thrill of deeper self-disgust, to think that anything so insignificant had power to move him. When he plunged off from Carlingford at last, in the early falling darkness of the winter afternoon, and looked back upon the few lights struggling red through the evening mists, it was with a sense of belonging to the place where he had left an interloper who might take his post over his head, which, perhaps, no other possible stimulant could have given him. He thought with a certain pang of Salem, and that pulpit which was his own, but in which another man should stand tomorrow, with a quickened thrill of something that was almost jealousy; he wondered what might be the sentiments of the connection about his deputy﻿—perhaps Brown and Pigeon would prefer that florid voice to his own﻿—perhaps Phoebe might find the substitute more practicable than the incumbent. Nothing before had ever made Salem so interesting to the young pastor as Beecher’s complacence over that invitation to tea.
+But he had much more serious matters to consider in his rapid journey.
+
+===Chinese===
+
+文森特在门口同朋友握了手，匆匆而过，咝哝了一句怕误了火车，好躲开寒暄；可亢奋中的知觉格外鲜明，菲比口信的内容他听见了，那位霍默顿人望着这张抢在他到达之前送到的请帖时的那副得意，他也看见了。这位年轻的非国教徒再次走向车站，心事已经够多了；托泽太太的茶会，在他自己想象里更是毫无引诱力；可就在这般凄苦之中，他偏偏克服不了这桩小事惹起的个人不快。它像一根恼人的刺，扎得他周身搏动的那种钝钝的恐怖愈发难熬。他鄙夷自己竟还会想它；可同时它又一再回来，冷不防扎进他的思绪。他对羊群的款待与殷勤本没放在心上，可发现他们巴不得款待别人，心里却升起一股说不出的恼火。菲比来传这个口信，他嫌恶；比彻（Beecher）接帖时那副欢喜相，他也嫌恶。“多半他还想着取我而代之呢，”文森特不时突发地这样想，唇边挂着讥诮，随后又怀着更深的自厌一凛：这样微不足道的事，竟也有力量撼动他。当他终于离开卡灵福德，在冬日下午早早垂落的暮色里，回头望着几点红灯挣扎着穿过夜雾时，心里怀着一种归属感——属于那个他掠下一个僭越者、那人兴许会爬到他头上顶了他的位置的地方；这份刺激，恐怕别的什么都给不了他。他带着一阵隐痛想起塞勒姆，想起那座属于他自己的讲坛——明天站上去的却是另一个人——心头掠过一阵近乎嫉妒的悸动；他寻思“本会”对他的代理人会作何感想——说不定布朗和皮金更爱那副华丽嗓门——说不定菲比会觉得，那位替补比在职的更实惠。打从前来，没有什么让这位年轻牧师觉得塞勒姆这样有趣过——全亏比彻对那张茶帖的那份得意。
+
+但在这趟疾驰的旅途上，他还有沉重得多的事情要想。
+
+===Original===
+
+Vincent was but a man, though he was Susan’s brother. He did not share those desperate hopes which afforded a kind of forlorn comfort and agony of expectation to his mother’s heart. No thought that Susan would come home either to Carlingford or Lonsdale was in his mind. In what way soever the accursed villain, whom his face blanched with deadly rage to think of, had managed to get her in his power, Susan’s sweet life was lost, her brother knew. He gave her up with unspeakable anguish and pity; but he did give her up, and hoped for no deliverance. Shame had taken possession of that image which fancy kept presenting in double tenderness and brightness to him as his heart burned in the darkness. He might find her indeed; he might snatch her out of these polluting arms, and bring home the sullied lily to her mother, but never henceforward could hope or honour blossom about his sister’s name. He made up his mind to this in grim misery, with his teeth clenched, and a desperation of rage and horror in his heart. But in proportion to his conviction that Susan would not return, was his eagerness to find her, and snatch her away. To think of her in horror and despair was easier than to think of her deluded and happy, as might be﻿—as most probably was the case. This latter possibility made Vincent frantic. He could scarcely endure the slowness of the motion which was the highest pitch of speed that skill and steam had yet made possible. No express train could travel so fast as the thoughts which went before him, dismal pioneers penetrating the most dread abysses. To think of Susan happy in her horrible downfall and ruin was more than flesh or blood could bear.
+When Vincent reached town, he took his way without a moment’s hesitation to the street in Piccadilly where he had once sought Mr. Fordham. He approached the place now with no precautions; he had his cab driven up to the door, and boldly entered as soon as it was opened. The house was dark and silent but for the light in the narrow hall; nobody there at that dead hour, while it was still too early for dinner. And it was not the vigilant owner of the place, but a drowsy helper in a striped jacket who presented himself at the door, and replied to Vincent’s inquiry for Colonel Mildmay, that the Colonel was not at home﻿—never was at home at that hour﻿—but was not unwilling to inquire, if the gentleman would wait.
+
+===Chinese===
+
+文森特虽是苏珊的哥哥，终究只是个男人。母亲心里靠着那种孤注一掷的希望，得着一种凄凉的安慰和煎熬的期待，他没有份。苏珊还会回到卡灵福德或朗斯代尔的家——这样的念头，他心里没有。那个该诅咒的恶棍——只要想到他，他的脸便因死一般的狂怒而发白——不论用什么手段把她攥进了手心，哥哥知道，苏珊那甜美的性命算是毁了。他怀着言语无法形容的剧痛与怜惜舍弃了她；他是真的舍弃了她，不指望什么解救。污名已经占据了那个形象——在黑暗中焚烧的心里，想象还总把它加倍温柔、加倍明亮地捧到他面前。他也许真能找到她；也许能把她从那双玷污人的臂膀里夺出来，把这株蒙尘的百合带回家交给母亲；可从此以后，希望与清白再不能在他妹妹的名字上开花。他在狰狞的悲苦里认了命，咬紧牙关，心里一团狂怒与恐怖的绝望。可他越是确信苏珊回不来，就越急于找到她，把她夺走。想她在恐怖与绝望里，倒还容易些；难的是想她受了骗还快快活活——兴许是这样——多半是这样。后面这一种可能，把文森特逼得发狂。这已是技术与蒸汽至今所能达到的极速，他却几乎忍受不了这运动的迟缓。任何特快列车也追不上跑在他前头的那些念头——阴郁的先锋，正凿穿最可怕的深渊。想到苏珊在那可怕的沉沦与毁灭里竟然幸福，血肉之躯受不了。
+
+文森特一到伦敦，片刻也不迟疑，径直奔向皮卡迪利那条他寻访过福德姆先生的街。这回他全无顾忌；叫马车一直赶到门口，门一开便径直闯了进去。屋里黑洞洞、静悄悄，只有窄门厅里一点灯；这个死寂的时辰谁也不在，离晚饭又还太早。出现在门口的不是那位警觉的宅子主人，而是一个穿条纹外套、睡眼惺忪的帮仆；他回答文森特对米尔德梅上校的询问：上校不在家——这个钟点从不在家——不过要是先生肯等，他倒可以进去问问。
+
+===Original===
+
+Vincent put up the collar of his coat about his ears, and stood back with eager attention, intently alive to everything. Evidently the ruler of the house was absent as well as the Colonel. The man lounged to the staircase and shouted down, leaning upon the bannisters. No aside or concealment was possible in this perfectly easy method of communication. With an anxiety strongly at variance with the colloquy thus going on, and an intensification of all his faculties which only the height of excitement could give, Vincent stood back and listened. He heard every step that passed outside; the pawing of the horse in the cab that waited for him, the chance voices of the passengers, all chimed in, without interrupting the conversation between the man who admitted him and his fellow-servant downstairs.
+“Jim, is the Colonel at home?﻿—he ain’t, to be sure, but we wants to know particklar. Here,” in a slightly lowered voice, “his mother’s been took bad, and the parson’s sent for him. When is he a-going to be in to dinner? Ask Cookie; she’ll be sure to know.”
+“The Colonel ain’t coming in to dinner, stoopid,” answered the unseen interlocutor; “he ain’t been here all day. Out o’ town. Couldn’t you say so, instead of jabbering? Out o’ town. It’s allays safe to say, and this time it’s true.”
+“What’s he a-doing of, in case the gen’leman should want to know?” said the fellow at the head of the stair.
+“After mischief,” was the brief and emphatic answer. “You come along down to your work, and let the Colonel alone.”
+“Any mischief in particklar?” continued the man, tossing a dirty napkin in his hand, and standing in careless contempt, with his back to the minister. “It’s a pleasant way the Colonel’s got, that is: any more particklars, Jim?﻿—the gen’leman’ll stand something if you’ll let him know.”
+“Hold your noise, stoopid﻿—it ain’t no concern o’ yours﻿—my master’s my master, and I ain’t a-going to tell his secrets,” said the voice below. Vincent had made a step forward, divided between his impulse to kick the impertinent fellow who had admitted him downstairs, and the equally strong impulse which prompted him to offer any bribe to the witness who knew his master’s secrets; but he was suddenly arrested in both by a step on the street outside, and the grating of a latchkey in the door. A long light step, firm and steady, with a certain sentiment of rapid silent progress in it.
+
+===Chinese===
+
+文森特把大衣领子竖起来护住耳朵，退在一旁，热切地注意着，样样不肯放过。显然，宅子的主人同上校一样不在。那人懒洋洋踱到楼梯口，趴在栏杆上朝下面喊。这样全无遮拦的通话法，什么低语密谈都无从谈起。那场闲谈与此刻文森特的焦灼全不相称；他退在一旁听着，全副官能都绷紧了——只有亢奋到极点才有的绷紧。外面走过的每一步他都听得见；候着他的马车上马蹄刨地，过路人的偶然人语，全都融在一片声里，并不打断开门人与楼下同伴的交谈。
+
+“吉姆，上校在家不？——不在，这是自然；可我们有要紧事得问准了。听着，”声音压低了些，“他老太太病重了，牧师派人来叫他。他几时回来吃晚饭？问问厨娘；她保准知道。”
+
+“上校不回来吃晚饭，蠢货，”看不见的答话人说；“他一整天没露面。出城了。你就不能这么答一句，省得瞎嚷嚷？出城了。这话怎么说都保险，这回还是真的。”
+
+“他干什么去了？兴许那位先生要问，”楼梯口的家伙说。
+
+“干祸害人的事去了，”回答简短而重。“你下来干你的活，少管上校的事。”
+
+“有什么特别的祸害不？”那人接着问，手里颠着一条脏餐巾，背对牧师，一副满不在乎的轻慢。“上校这路子倒痛快，没错：还有细节没有，吉姆？——那位先生肯出钱，只要你透给他。”
+
+“闭嘴，蠢货——不关你的事——我的主子是我的主子，他的秘密我不往外说，”楼下的声音说。
+
+文森特上前一步，一半想踹那放他进来的无礼家伙，一半又想贿赂这位知晓主人秘密的证人，两股冲动同样强烈；可街上一阵脚步、门里弹簧钥匙的一声摩擦，把两股冲动一齐钉住了。一记轻长的脚步，坚定沉稳，带着某种迅疾无声、长驱直入的意味。
+
+===Original===
+
+Vincent could not tell what strange fascination it was that made him turn round to watch this newcomer. The stranger’s approach thrilled him vaguely, he could not tell how. Then the door opened, and a man appeared like the footstep﻿—a very tall slight figure, stooping forward a little; a pale oval face, too long to be handsome, adorned with a long brown beard; thoughtful eyes, with a distant gleam in them, now and then flashing into sudden penetrating glances﻿—a loose dress too light for the season, which somehow carried out all the peculiarities of the long light step, the thin sinewy form, the thoughtful softness and keenness of the eye. Even in the height of his own suspense and excitement, Vincent paused to ask himself who this could be. He came in with one sudden glance at the stranger in the hall, passed him, and calling to the man, who became on the moment respectful and attentive, asked if there were any letters. “What name, sir?﻿—beg your pardon﻿—my place ain’t upstairs,” said the fellow. What was the name? Vincent rushed forward when he heard it, and seized the newcomer by the shoulder with the fierceness of a tiger. “Fordham!” cried the young man, with boiling rage and hatred. Next moment he had let go his grasp, and was gazing bewildered upon the calm stranger, who looked at him with merely a thoughtful inquiry in his eyes. “Fordham﻿—at your service﻿—do you want anything with me?” he asked, meeting with undiminished calm the young man’s excited looks. This composure put a sudden curb on Vincent’s passion.
+“My name is Vincent,” he said, restraining himself with an effort; “do you know now what I want with you? No? Am I to believe your looks or your name? If you are the man,” cried the young Nonconformist, with a groan out of his distracted heart, “whom Lady Western could trust with life, to death﻿—or if you are a fiend incarnate, making misery and ruin, you shall not escape me till I know the truth. Where is Susan? Here is where her innocent letters came﻿—they were addressed to your name. Where is she now? Answer me! For you, as well as the rest of us, it is life or death.”
+“You are raving,” said the stranger, keeping his awakened eyes fixed upon Vincent; “but this is easily settled. I returned from the East only yesterday. I don’t know you. What was that you said about Lady﻿—Lady﻿—what lady? Come in: and my name?
+
+===Chinese===
+
+文森特说不清是什么古怪的磁力，叫他转过身去看这位来客。那生人临近的脚步让他没来由地一颤，怎么颤的他也说不清。随后门开了，进来一个同那脚步声一样的人——极高极瘦的身影，微微前倾；一张苍白的鹅蛋脸，长了些，算不上俊，蓄着一部棕色长须；一双沉思的眼睛，目光里有一层邈远的光，间或忽地闪成锐利的一瞥；一身宽松的衣裳，对这个季节太单薄了些，却不知怎的正合着那轻长步态的全部特质、那精瘦多筋的身形、那目光中沉思的柔和与犀利。即便在悬念与亢奋的顶点，文森特也顿了一顿，暗问这能是谁。他进来时对门厅里的生人屃然一瞥，走了过去，唤住那仆人——那人登时恭敬殷勤起来——问有没有信。
+
+“贵姓，先生？——您恕罪——我不管楼上的事，”那家伙说。
+
+报的是什么姓？文森特一听，猛冲上前，像老虎一样攥住来人的肩膀。“福德姆！”年轻人喊道，怒火与仇恨一齐沸腾。
+
+下一刻他已松开手，怔怔望着这位平静的生人——对方看他，眼里只有一点沉思的探询。“福德姆——听您吩咐——您找我有事？”他问，迎着年轻人激愤的神色，平静不减分毫。这份镇定给文森特的怒火突然套上了笼头。
+
+“我叫文森特，”他强自按捺着说；“现在您知道我找您做什么了？不知道？我该信您这张脸，还是信您这个姓？您若是那个人，”年轻非国教徒喊道，一颗慌乱的心里迸出一声呻吟，“韦斯顿夫人能拿性命相托、至死不渝的那个人——或者您是个现世的恶鬼，专门制造苦难与毁灭——不弄清真相，您别想从我手里走脱。苏珊在哪儿？她那些清白的信就是寄到这儿来的——收信人是您的名字。她现在在哪儿？回答我！对您同对我们所有人一样，这是人命关天。”
+
+“您在说胡话，”生人说，那双惊醒的眼睛盯住文森特；“可这容易说清。我昨天才从东方回来。我不认识您。您方才说到一位夫人——夫人——什么夫人？进来：还有我的名字，
+
+===Original===
+
+﻿—my name has been unheard in this country, so far as I know, for ten years. Lady﻿—?﻿—come in and explain what you mean.”
+The two stood together confronting each other in the little parlour of the house, where the striped jacket quickly and humbly lighted the gas. Vincent’s face, haggard with misery and want of rest, looked wild in that sudden light. The stranger stood opposite him, leaning forward with a strange eagerness and inquiry. He did not care for Vincent’s anxiety, who was a stranger to him; he cared only to hear again that name﻿—Lady﻿—? He had heard it already, or he would have been less curious; he wanted to understand this wonderful message wafted to him out of his old life. What did it matter to Herbert Fordham, used to the danger of the deserts and mountains, whether it was a maniac who brought this chance seed of a new existence to his wondering heart?
+“A man called Fordham has gone into my mother’s house,” said Vincent, fixing his eyes upon those keen but visionary orbs which were fixed on him﻿—“and won the love of my sister. She wrote to him here﻿—to this house; yesterday he carried her away, to her shame and destruction. Answer me,” cried the young man, making another fierce step forward, growing hoarse with passion, and clenching his hands in involuntary rage﻿—“was it you?”
+“There are other men called Fordham in existence besides me,” cried the stranger, with a little irritation; then seizing his loose coat by its pockets, he shook out, with a sudden impatient motion, a cloud of letters from these receptacles. “Because you seem in great excitement and distress, and yet are not, as far as I can judge,” said Mr. Fordham, with another glance at Vincent, “mad, I will take pains to satisfy you. Look at my letters; their dates and postmarks will convince you that what you say is simply impossible, for that I was not here.”
+Vincent clutched and took them up with a certain blind eagerness, not knowing what he did. He did not look at them to satisfy himself that what Fordham said was true. A wild, half-conscious idea that there must be something in them about Susan possessed him; he saw neither dates nor postmark, though he held them up to the light, as if they were proofs of something. “No,” he said at last, “it was not you﻿—it was that fiend Mildmay, Rachel Russell’s husband. Where is he?
+
+===Chinese===
+
+——就我所知，这十年里，没有人在这国度提起过我的名字。夫人——？——进来，把您的意思说明白。”
+
+两人在宅子的小客厅里对面而立；穿条纹外套的仆人赶紧奴颜婢膝地点亮了煤气灯。文森特那张被悲苦与不眠折磨得憔悴的脸，在骤亮的灯光里显得狂乱。生人立在他对面，带着一种古怪的急切与探询，微微前倾。文森特的焦灼他并不挂心——那不过是个生人；他一心只想再听一遍那个称呼——夫人——？他已经听见过一次，否则还不会这样好奇；他想弄明白这条从他的旧生命里飘来的奇异的音信。对赫伯特·福德姆（Herbert Fordham）——惯于沙漠与群山之险的人——来说，把这样一粒新生的偶然种子送进他讶异心里的，是个疯子不是，又有什么要紧？
+
+“一个叫福德姆的人进了我们家，”文森特说，眼睛盯住那双也盯着他的、锐利而恍惚的眼球——“骗走了我妹妹的爱情。她往这里给他写信——就是这所房子；昨天他把她带走了，带向她的耻辱与毁灭。回答我，”年轻人喊道，又狠狠抢前一步，怒得声音嘶哑，双手不由自主地攥紧——“是您不是？”
+
+“世上叫福德姆的，又不是只有我一个，”生人喊道，带一点火气；随即抓住宽松外衣的两只口袋，猛地一抖，从那两个容身之处抖出一大蓬信来。“看您激动悲苦成这样，可据我判断，还不至于，”福德姆先生又瞥了文森特一眼，说，“是疯子；我就费点神，叫您信服。看看我的信；它们的日期和邮戳会叫您明白，您说的事根本不可能——因为我不在这里。”
+
+文森特一把抓起那些信，带着一种盲目的急切，不知自己在做什么。他看它们，不是为了确证福德姆所言不虚。一个狂乱而半清醒的念头攫住了他：里面必定有关于苏珊的东西；他把信举向灯光，却既没看见日期也没看见邮戳——仿佛它们是什么证物似的。“不，”他终于说，“不是您——是那个恶鬼米尔德梅，蕾切尔·拉塞尔（Rachel Russell）的丈夫。他在哪儿？
+
+===Original===
+
+he has taken your name, and made you responsible for his devilish deeds. Help me, if you are a Christian! My sister is in his hands, curse him! Help me, for the sake of your name, to find them out. I am a stranger, and they will give me no information; but they will tell you. For God’s sake, ask and let me go after them. If ever you were beholden to the help of Christian men, help me! for it is life and death!”
+“Mildmay! Rachel Russell’s husband? under my name?” said Mr. Fordham, slowly. “I *have* been beholden to Christian men, and that for very life. You make a strong appeal: who are you that are so desperate? and what was that you said?”
+“I am Susan Vincent’s brother,” said the young Nonconformist; “that is enough. This devil has taken your name; help me, for heaven’s sake, to find him out!”
+“Mildmay?﻿—devil? yes, he is a devil! you are right enough: I owe him no love,” said Fordham; then he paused and turned away, as if in momentary perplexity. “To help that villain to his reward would be a man’s duty; but,” said the stranger, with a heavy sigh, upon which his words came involuntarily, spoken to himself, breathing out of his heart﻿—“he is *her* brother, devil though he is!”
+“Yes!” cried Vincent, with passion, “he is *her* brother.” When he had said the words, the young man groaned aloud. Partly he forgot that this man, who looked upon him with so much curiosity, was the man who had brought tears and trembling to Her; partly he remembered it, and forgot his jealousy for the moment in a bitter sense of fellow-feeling. In his heart he could see her, waving her hand to him out of her passing carriage, with that smile for which he would have risked his life. Oh, hideous fate! it was *her* brother whom he was bound to pursue to the end of the world. He buried his face in his hands, in a momentary madness of anguish and passion. Susan floated away like a mist from that burning personal horizon. The love and the despair were too much for Vincent. The hope that had always been impossible was frantic now. When he recovered himself, the stranger whom he had thus unawares taken into his confidence was regarding him haughtily from the other side of the table, with a fiery light in his thoughtful eyes. Suspicion, jealousy, resentment, had begun to sparkle in those orbs, which in repose looked so far away and lay so calm. Mr.
+
+===Chinese===
+
+他盗用了您的名字，叫您替他的魔行背名。您若是个基督徒，帮帮我！我妹妹在他手里，诅咒他！看在您名字的分上，帮我把他们找出来。我是个外乡人，他们什么都不肯告诉我；可他们会告诉您。看上帝分上，去问出来，让我去追他们。您若也曾受过基督徒的扶助，帮帮我！这是人命关天！”
+
+“米尔德梅！蕾切尔·拉塞尔的丈夫？顶着我的名字？”福德姆先生缓缓地说。“我确实受过基督徒的扶助，还是救命的扶助。您这请求够分量：您是谁，这样拼命？方才说的是什么？”
+
+“我是苏珊·文森特的哥哥，”年轻非国教徒说；“这就够了。这个魔鬼盗了您的名字；看老天分上，帮我找到他！”
+
+“米尔德梅？——魔鬼？对，他是个魔鬼！您说得一点不错：我不欠他半点情，”福德姆说；随后他顿住，转过身去，像一时陷入了为难。“帮着送那个恶棍去领他应得的报应，是男人的本分；可是，”生人重重叹了一声，话随着这声叹息不由自主地涌出来，是说给自己听的，从心里呼出来的——“他是她的哥哥，虽则是魔鬼！”
+
+“正是！”文森特激懷地喊道，“他是她的哥哥。”
+
+话一出口，年轻人失声呻吟起来。一半是忘了：这个满怀好奇打量他的人，正是曾把眼泪与颤抖带给她的那个人；一半又是记起了，于是一时的醋意，消在了一份苦涩的同病相怜里。他心里看得见她，从驶过的马车里向他挥手，带着那一抹他甘愿拿性命去换的微笑。哦，可憎的命运！他必须追到天涯海角的，竟是她的哥哥。他把脸埋进双手，一阵伤痛与激情交攻的短暂的癫狂。苏珊像雾一样，从他燃烧的心界上飘散了。爱与绝望，文森特承受不住。那从来无望的希望，此刻疯了。等他回过神，那位被他不知不觉引为心腹的生人，正从桌子另一头傲然打量他，沉思的眼睛里燃着火光。猜疑、嫉妒、怨怼，已在那对眼球里闪起来——静定时，它们那样邈远、那样安然。
+
+===Original===
+
+Fordham measured the haggard and worn-out young man with a look of rising dislike and animosity. He was at least ten years older than the young Nonconformist, who stood there in his wretchedness and exhaustion entirely at disadvantage, looking, in his half-clerical dress, which he had not changed for four-and-twenty hours, as different as can be conceived from the scrupulously dressed gentleman in his easy morning habiliments, which would not have been out of place in the rudest scene, yet spoke of personal nicety and high-breeding in every easy fold. Vincent himself felt the contrast with an instant flush of answering jealousy and passion. For a moment the two glanced at each other, conscious rivals, though not a word of explanation had been spoken. It was Mr. Fordham who spoke first, and in a somewhat hasty and imperious tone.
+“You spoke of a lady﻿—Lady Western, I think. As it was you yourself who sought this interview, I may be pardoned if I stumble on a painful subject,” he said, with some bitterness. “I presume you know that lady by your tone﻿—was it she who sent you to me? No? Then I confess your appeal to a total stranger seems to me singular, to say the least of it. Where is your proof that Colonel Mildmay has used my name?”
+“Proof is unnecessary,” said Vincent, firing with kindred resentment; “I have told you the fact, but I do not press my appeal, though it was made to your honour. Pardon me for intruding on you so long. I have now no time to lose.”
+He turned away, stung in his hasty youthfulness by the appearance of contempt. He would condescend to ask no farther. When he was once more outside the parlour, he held up the half-sovereign, which he had kept ready in his hand, to the slovenly fellow in the striped jacket. “Twice as much if you will tell where Colonel Mildmay is gone,” he said, hurriedly. The man winked and nodded and pointed outside, but before Vincent could leave the room a hasty summons came from the parlour which he had just left. Then Mr. Fordham appeared at the door.
+“If you will wait I will make what inquiries I can,” said the stranger, with distant courtesy and seriousness. “Excuse me﻿—I was taken by surprise: but if you have suffered injury under my name, it is my business to vindicate myself. Come in. If you will take my advice, you will rest and refresh yourself before you pursue a man with all his wits about him.
+
+===Chinese===
+
+福德姆把这位憔悴疲惫的年轻人从头到脚量了一遍，眼里的嫌恶与敌意节节上升。他比这位年轻非国教徒至少年长十岁；年轻人立在那样，凄惶、疲惫，全然落于下风：一身半牧师式的装束，二十四小时没换过，同对面那位一丝不苟的绅相比——绅士一身闲适的晨装，哪怕置身最荒野的场合也不失体，而每一道宽松的褶皱都透着个人的洁癖与高门的教养——其差别不可以道里计。文森特自己也感到了这层对比，应声涌起一阵嫉妒与激愤的红潮。一时间两人对视着，彼此心照的对手，虽然一句挑明的话也没有。先开口的是福德姆先生，语气不免急躁专断。
+
+“您提到一位夫人——我想，是韦斯顿夫人。既然是您自己寻上门来的，我无意撞进一桩痛楚的话题，还望见谅，”他说，带着几分酸意。“听您的口气，我料您认识那位夫人——是地差您来找我的？不是？那我得承认，您对素不相识的人发这样的请求，说得轻些，也未免蹊跷。您有什么凭据，说米尔德梅上校盗用了我的名字？”
+
+“凭据不必要，”文森特说，同款的怨怼也蹿了上来；“事实我已告诉了您。我的请求虽是向您的荣誉发出的，如今也不坚持了。原谅我搅扰您这么久。我现在一刻也耽搁不起了。”
+
+他转身走开，年轻人的急脾气被那副轻蔑之色蜇着了。他再不肯低声下气地多求一句。一出客厅，他就把早握在手里的半镑金币举给那个穿条纹外套的遢遢家伙。“说出米尔德梅上校去了哪儿，加一倍，”他急急地说。那人眨眨眼，点点头，朝外一指；可文森特还没走脱，他刚离开的客厅里传出急急一声唤。福德姆先生出现在门口。
+
+“您若肯等，我这就去尽力打听，”生人说，客气而郑重，却不失疏远。“恕我失礼——我方才措手不及：可您既然在我的名字下受了损害，洗刷我自己便是我的事。进来。您若肯听我一句，去追一个精明十足的人之前，先歇一歇，缓一缓。
+
+===Original===
+
+Wait for me here and I will bring you what information I can. You don’t suppose I mean to play you false?” he added, with prompt irritation, seeing that Vincent hesitated and did not at once return to the room. It was no relenting of heart that moved him to make this offer. It was with no softening of feeling that the young Nonconformist went back again and accepted it. They met like enemies, each on his honour. Mr. Fordham hastened out to acquit himself of that obligation. Vincent threw himself into a chair, and waited for the result.
+It was the first moment of rest and quiet he had known since the morning of the previous day, when he and his mother, alarmed but comparatively calm, had gone to see Mrs. Hilyard, who was now, like himself, wandering, with superior knowledge and more desperate passion, on the same track. To sit in this house in the suspicious silence, hearing the distant thrill of voices which might guide or foil him in his search; to think who it was whom he had engaged to help him in his terrible mission; to go over again in distracted gleams and snatches the brief little circle of time which had brought all this about, the group of figures into which his life had been absorbed﻿—rapt the young man into a maze of excited musing, which his exhausted frame at once dulled and intensified. They seemed to stand round him, with their faces so new, yet so familiar﻿—that needlewoman with her emphatic mouth﻿—Mildmay﻿—Lady Western﻿—last of all, this man, who was not Susan’s lover﻿—not Susan’s destroyer﻿—but a man to be trusted “with life﻿—to death!” Vincent put up his hands to put away from him that wonderful circle of strangers who shut out everything else in the world﻿—even his own life﻿—from his eyes. What were they to him? he asked, with an unspeakable bitterness in his heart. Heaven help him! they were the real creatures for whom life and the world were made﻿—he and his poor Susan the shadows to be absorbed into, and under them; and then, with a wild, bitter, hopeless rivalry, the mind of the poor Dissenting minister came round once more to the immediate contact in which he stood﻿—to Fordham, in whose name his sister’s life had been shipwrecked, and by whom, as he divined with cruel foresight, his own hopeless love and dreams were to be made an end of. Well! what better could they come to?
+
+===Chinese===
+
+在这儿等我，我把能打听到的都带给您。您总不至于疑心我要耍花招？”见文森特迟疑着没有立刻回屋，他又添上一句，火气来得快。促成他这番提议的，不是心肠发软。年轻的非国教徒回身领了这份好意，心里也没有半点软化。他们像敌人一样相会，各自押上自己的名誉。福德姆先生匆匆出去履行那桩义务。文森特跌进椅子里，等着结果。
+
+这是他自前一天早晨以来头一刻安歇——那天早晨，他同母亲惊惶未定却还算镇静，去见了希利亚德太太；此刻她也同他一样奔波着，循着同一条线索，带着比他更深的内情和更绝望的激情。坐在这所房子可疑的寂静里，听着远处人语的震颤——那些话可能给他指路，也可能断他的路；想着自己请来同担这桩可怕使命的竟是何人；再在纷乱的浮光与片段里，把酿成这一切的那一小圈时光、把他整个人生被吸进去的那一小群身影重过一遍——年轻人被卷入一片亢奋的冥想迷宫，疲惫的身体把它钝化，又把它烧得更旺。他们仿佛环立在他四周，一张张脸那样陌生，又那样熟稳——那个嘴唇刚烈的缝衣妇——米尔德梅——韦斯顿夫人——最后是这个人：他不是苏珊的情人——不是苏珊的毁灭者——而是个“拿性命相托——至死不渝”信得过的人。文森特举起双手，想把这一圈奇异的陌生人从眼前推开——他们挡住了世上其余的一切，连他自己的生活也挡在了外面。他们与他何干？他问，心里一阵说不出的苦。老天救他！他们才是生命与世界为其造成的真实造物——他同他可怜的苏珊，不过是影子，要被吸进他们里面、垫在他们底下；而后，带着一阵狂乱、苦涩、无望的争胜之心，这可怜的非国教牧师的思绪，又转回到他眼下正面对的这个人——福德姆：顶着他的名字，他妹妹的一生触了礁；而凭着一副残忍的先见，文森特料定，自己那无望的爱与梦，也将断送在此人手里。罢了！他们还能落到什么更好的下场？
+
+===Original===
+
+but it was hard to think of him, with his patrician looks, his negligent grace, his conscious superiority, and to submit to accept assistance from him even in his sorest need. These thoughts were in his mind when Mr. Fordham hastily reentered the room. A thrill of excitement now was in the long, lightly-falling step, which already Vincent, with the keen ear of rivalry almost as quick as that of love, could recognise as it approached. The stranger was disturbed out of his composure. He shut the door and came up to the young man, who rose to meet him, with a certain excited repugnance and attraction much like Vincent’s own feelings.
+“You are quite right,” he said, hastily; “I find letters have been coming here for some months, addressed as if to me, which Mildmay has had. The man of the house is absent, or I should never have heard of it. I don’t know what injury he may have done *you*; but this is an insult I don’t forgive. Stop! I have every reason to believe that he has gone,” said Fordham, growing darkly red, “to a house of mine, to confirm this slander upon me. To prove that I am innocent of all share of it﻿—I don’t mean to you﻿—you believe me, I presume?” he said, with a haughty sudden pause, looking straight in Vincent’s face﻿—“I will go﻿—” Here Mr. Fordham stopped again, and once more looked at Vincent with that indescribable mixture of curiosity, dislike, resentment, and interest, which the eyes of the young Nonconformist repaid him fully﻿—“with you﻿—if you choose. At all events, I will go tonight﻿—to Fordham, where the scoundrel is. I cannot permit it to be believed for an hour that it is I who have done this villany. The lady you mentioned, I presume, knows?”﻿—he added, sharply﻿—“knows what has happened, and whom you suspect? This must be set right at once. If you choose, we can go together.”
+“Where is the place?” asked Vincent, without any answer to this proposition.
+Fordham looked at him with a certain haughty offence: he had made the offer as though it were a very disagreeable expedient, but resented instantly the tacit neglect of it shown by his companion.
+“In Northumberland﻿—seven miles from the railway,” he said, with a kind of gratification. “Once more, I say, you can go with me if you will, which may serve us both. I don’t pretend to be disinterested. My object is to have my reputation clear of this, at all events.
+
+===Chinese===
+
+——可想到此人那副贵胄的仪表、闲雅的风度、自觉高人一等的气派，哪怕在最痛的关口要受他的援手，也还是难。这些念头正盘桓在心里，福德姆先生匆匆回到了屋里。那记轻长的脚步里如今多了一阵激动的震颤——凭着嫉妒的锐耳（几乎同爱情的耳朵一样灵），文森特听得出它走近来。生人的镇定乱了。他关上门，走向年轻人；年轻人起身相迎，带着几分激动的排斥与吸引——同文森特自己的心绪如出一辙。
+
+“您说得全对，”他急急地说；“我发现几个月来，一直有信寄到这里，抬头像是写给我的，全教米尔德梅收了。宅子的主人不在，否则我根本无从知道。他伤了您多少，我不知道；可这番羞辱，我不饷。慢着！我有十足的理由相信，他去了，”福德姆说着，脸涨成了暗红，“我的一处宅子，去把这桩栽赃坐实。为了证明我与此事毫无干系——我不是对您说——您信我，我料定？”他傲然一顿，直望文森特的脸——“我要去——”福德姆先生又停住，再一次打量文森特，那种好奇、嫌恶、怨怼与关切的难言混合，年轻人的一双眼睛也原样奉还——“同您一道——您若愿意。无论如何，我今夜就走——去福德姆，那恶棍就在那儿。哪怕一个钟头，也不能容人相信这桩恶行是我干的。您提到的那位夫人，想必知情？”他尖利地补上一句——“知道出了什么事，也知道您疑的是谁？这事必须立刻澄清。您若愿意，我们可以同行。”
+
+“那地方在哪儿？”文森特问，对这提议不作任何回答。
+
+福德姆带着一点受了冒犯的高傲看他：那提议，他提得像是走一步极不情愿的权宜之计；可对方这般无声的漠视，他又立刻记恨起来。
+
+“在诺森伯兰——离铁路七英里，”他说，带着几分快意。“再说一遍：您愿意，就同我一道走，于你我都有用。我不装无私。我的目的，是把我的名声从这个泥潭里摘出来，无论如何。
+
+===Original===
+
+Your object, I presume, is to get to your journey’s end as early as may be. Choose for yourself. Fordham is between Durham and Morpeth﻿—seven miles from Lamington station. You will find difficulty in getting there by yourself, and still greater difficulty in getting admission; and I repeat, if you choose it, you can go with me﻿—or I will accompany you, if that pleases you better. Either way, there is little time to consider. The train goes at eight or nine o’clock﻿—I forget which. I have not dined. What shall you do?”
+“Thank you,” said Vincent. It was perhaps a greater effort to him to overcome his involuntary repugnance than it was to the stranger beside him, who had all the superior ease of superior rank and age. The Nonconformist turned away his eyes from his new companion, and made a pretence of consulting his watch. “I will take advantage of your offer,” he said, coldly, withdrawing a step with instinctive reserve. On these diplomatic terms their engagement was made. Vincent declined to share the dinner which the other offered him, as one duellist might offer hospitality to another. He drove away in his hansom, with a restrained gravity of excitement, intent upon the hour’s rest and the meal which were essential to make him anything like a match for this unexpected travelling companion. Every morsel he attempted to swallow when in Carlingford under his mother’s anxious eyes, choked the excited young man, but now he ate with a certain stern appetite, and even snatched an hour’s sleep and changed his dress, under this novel stimulant. Poor Susan, for whom her mother sat hopelessly watching with many a thrill of agony at home! Poor lost one, far away in the depths of the strange country in the night and darkness! Whether despair and horror enveloped her, or delirious false happiness and delusion, again she stood secondary even in her brother’s thoughts. He tried to imagine it was she who occupied his mind, and wrote a hurried note to his mother to that purport; but with guilt and self-disgust, knew in his own mind how often another shadow stood between him and his lost sister﻿—a shadow bitterly veiled from him, turning its sweetness and its smiles upon the man who was about to help him, against whom he gnashed his teeth in the anguish of his heart.
+
+===Chinese===
+
+您的目的，我料想，是尽早赶到您的终点。您自己挑。福德姆在达勒姆与莫佩斯之间——离拉明顿车站七英里。您一个人，路上难，进门更难；我再说一遍：您愿意，就同我走——您若更乐意，我陪您走也行。哪样都成，琢磨的工夫不多了。火车八点或九点开——哪一点我忘了。我还没吃饭。您怎么办？”
+
+“谢谢您，”文森特说。对他来说，压下那不由自主的反感，也许比对方费更大的力——那位身边人占着身份与年齿的双重从容。非国教徒把眼睛从新同伴身上挪开，装作看了看表。“我就领受您的好意，”他冷冷地说，本能地保留着，退开一步。他们的同行之约，就在这样的外交条款上立定了。
+
+对对方那顿晚饭的邀请，文森特谢绝了——像一个决斗者招待另一个决斗者那样的一餐。他坐上双轮马车走了，怀着按捺住的郑重的亢奋，一心要抓住这一个钟头的休息和一顿饭——非如此，他断断及不上这位不期而至的旅伴。在卡灵福德、在母亲焦虑的眼皮底下，他强咽的每一口都喳得这位亢奋的年轻人透不过气；此刻在这样一股新奇的刺激下，他却吃得狠而香，甚至抓紧睡了一个钟头，换了一身衣裳。
+
+可怜的苏珊——母亲正为她守在家里，一阵阵地锥心，无望地张望！可怜的迷途人，远在陌生腹地的深处，在黑夜里，在黑暗中！不论裹着她的是绝望与恐怖，还是癫狂的假幸福与迷障，连在哥哥的心思里，她又一次退居了次位。他竭力想让自己相信，占满他心的是她，还给他母亲草草写了封这个意思的信；可带着负疚与自厌，他心里清楚，横在他同他失落的妹妹之间的，多常是另一道影子——一道苦涩地对他遮掩着的影子，正把她的甜、她的笑，转向那个将要帮他的人——对那人，他在心底的绞痛里咬牙切齿。
 
 ## XX / 二十
 ===Original===
@@ -4517,185 +4201,6 @@ When Vincent thrust aside a lad who happened to be in his way, asking, with unco
 
 文森特把一个恰好挡路的少年拨开，按不住地恼怒着问他要干什么，他嗓音一响，门突然开了。里面一片激动与混乱——寻常的生活，连同它安静的呼应，都完了。狂乱的纷扰、激动与责难，围住这倒霉的牧师。他的女房东迎上前来，哭自己的不幸，数落他加给她的害。“我收牧师做房客，图的就是他必定稳重体面，瞧他给我招来了这个！”这歇斯底里的女人喊道。“这一切都是什么意思？”文森特喊道，压着怒火环顾四周；可他不待回答。他上楼去他的房间，去领受那最坏的。他气喘吁吁冲上楼时，高声的谵语的喊叫传进他耳里。他又骇又痛，认不出那嗓音——是母亲在那可怕的重担下垮了么？他撞开那间他在其中度过多少安静时辰的客厅的门——母亲和妹妹都不在；代替她们的，是一个蓝旅行大衣的粗豪汉子，和涨红着脸、争着理的托泽，立在桌边。文森特来不及问两人之间进行着什么争执。卖黄油的人几乎用力地攥住他的手，又挽住那陌生人的胳膊。“恕我在您房里，文森特先生，我和这位先生有一点小事。我这就回来解释，”这位好执事说，怜悯地望了望这年轻人——他倦乏的眼睛怀着本能的疑虑，搜寻着那张陌生的脸。“我是您的朋友，文森特先生——从来都是；我不是那号朋友有难就扔下不管的人，”托泽又握了握他的手，压低嗓音说。随后他带着他那位奇怪的同伴消失了。牧师独自对着那些喊叫、这阵激动。他一时绝望地倒了下去。看来，最坏的已经发生了——那恐怖赶在他前头到了。那一刻的剧痛里，他把一切都放弃了。似乎再没有争斗的用处。对这个敏感、无瑕、不谙世故的家来说，嫌疑比死更可怕。
 
-## XXIX / 二十九
-===Original===
-
-When Vincent entered the house, the sensation of quiet in it struck him with a vague consolation which he could scarcely explain. Perhaps only because it was Sunday, but there was no reproachful landlady, no distracting sound from above﻿—all quiet, Sunday leisure, Sunday decorum, as of old. When he went up hurriedly to his sitting-room, he found two letters lying on his table﻿—one a telegraphic despatch from Dover, the other a dainty little note, which he opened as a man opens the first written communication he receives from the woman of all women. He knew what was in it; but he read it as eagerly as if he expected to find something new in the mild little epistle, with its gentle attempt at congratulation. The news was true. Either remorse had seized upon Mildmay in the prospect of death, or the lingering traditions of honour in his heart had asserted themselves on Susan’s behalf. He had declared her entirely innocent; he had even gone farther, he had sworn that it was only as the companion of his daughter that Susan had accompanied them, and as such that he had treated her. The deposition taken by the magistrates was sent to Vincent in an abridged form, but what it conveyed was clear beyond dispute. So far as the words of this apparently dying man could be received, Susan was spotless﻿—without blood on her hand, or speck upon her good fame. The lesser and the greater guilt were both cleared from that young head which had not been strong enough to wait for this vindication. Though he said, Thank God, from the bottom of his heart, an unspeakable bitterness filled Vincent’s soul as he read. Here was a deliverance, full, lavish, unlooked for; but who could tell that the poor girl, crazed with misery, would ever be any the better for it? who could tell whether this vindication might be of any further use than to lighten the cloud upon Susan’s grave?
-With this thought in his mind he went to the sickroom, where everything seemed quiet, not quite sure that his mother, absorbed as she was in Susan’s present danger, could be able to realise the wonderful deliverance which had come to them. But matters were changed there as elsewhere. Between the door and the bed on which Susan lay, a large folding-screen had been set up, and in the darkened space between this and the door sat Mrs. Vincent, with Dr.
-
-===Chinese===
-
-文森特走进家门，屋里的静谧给了他一种难以言喻的安慰。也许只因是星期天：没有责难声声的房东太太，楼上没有搅人的声响——一片安静，星期天的闲适，星期天的端凝，一如往昔。他匆匆上楼进客厅，见桌上躺着两封信——一封是来自多佛的电报，一封是精致的小笺；他拆后者时的样子，像一个男人拆开他此生从万女之女手里收到的第一封信。他早知里面写的什么，可还是读得那样急切，仿佛指望从那封温婉的小信、连同它那声轻轻的道贺里，找出什么新东西来。消息是真的。或是死亡的前景勾起了米尔德梅的悔恨，或是他心底残存的荣誉古义，为苏珊醒了过来。他声明她全然无罪；他甚至更进一步，起誓说苏珊只是作为他女儿的女伴随行，他待她也始终只是女伴。治安法官录下的证词，以节略本寄给了文森特，但它传达的意思清楚无争。就这个显然将死之人的话而言，苏珊是清白的——手上无血，名上无点。那颗不曾坚强到等来这一昭雪的年轻的头，大小罪嫌一齐洗清了。虽然他从心底说了声感谢上帝，可读信时，一股说不出的苦涩灌满了文森特的灵魂。这是一场拯救，圆满、慷慨、不期而至；可谁能说，那被苦难逼疯的可怜姑娘，从此就会好起来？谁能说这昭雪还有什么用，除了减轻苏珊坟头的那片云？
-
-带着这个念头他走进病房，里面一切似乎安静，他并不很有把握：母亲全副心神都在苏珊眼前的危险上，未必能领会降临到他们头上的这场奇妙的拯救。可那里的局面也同别处一样变了。房门与苏珊躺卧的床之间，立起了一架大折屏；屏与门之间的暗处，坐着文森特太太，赖德医生和他的太太分坐两旁，显然正在哪一点上劝说她，而她不肯松口。他们屏息低语，那间噤声的屋里，有一种文森特几乎不能理解的静定、安宁与歇息的气息。
-
-===Original===
-
-Rider and his wife on each side, evidently persuading and arguing with her on some point which she was reluctant to yield to them. They were talking in whispers under their breath, and a certain air of stillness, of calm and repose, which Vincent could scarcely comprehend, was in the hushed room.
-“I assure you, on my word,” said Dr. Rider, lifting his eyes as Vincent opened the door, and beckoning him softly to come in, “that this change is more than I dared hope for. The chances are she will wake up out of danger. Nothing can be done for her but to keep her perfectly quiet; and my wife will watch, if you will rest;﻿—for our patient’s sake!” said the anxious doctor, still motioning Vincent forward, and appealing to him with his eyes.
-“Mr. Vincent has something to tell you,” said the quick little woman, impetuous even in her whisper, who was Dr. Rider’s wife. “He must not come and talk here. He might wake her. Take him away. Edward, take them both away. Mrs. Vincent, you must go and hear what he has to say.”
-“Oh, Arthur! my dear boy,” cried his mother, looking up to him with moist eyes. “It is I who have something to tell. My child is perhaps to get well, Arthur. Oh! my own boy, after all, she is going to get better. We shall have Susan again. Hush! doctor, please let me go back again; something stirred﻿—I think something stirred; and perhaps she might want something, and the nurse would not observe. Tired?﻿—no, no; I am not tired. I have always watched them when they were ill, all their lives. They never had any nurse in sickness but their mother. Arthur, you know I am not tired. Oh! doctor, perhaps you would order something while he is here, for my son; he has been agitated and anxious, and he is not so strong﻿—not nearly so strong as I am; but, my dear,” said the widow, looking up in her son’s face with a wistful eagerness, “when Susan gets better, all will be﻿—well.”
-She said the last words with a trembling, prolonged sigh. Poor mother, in that very moment she had recalled almost for the first time how far from well everything would be. Her face darkened over piteously as she spoke. She rose up, stung into new energy by this dreadful thought, which had been hitherto mercifully obscured by Susan’s danger. “Let me go back﻿—don’t say anything. Nobody can watch my child but me,” said the heartbroken woman; and once more she looked in her son’s face.
-
-===Chinese===
-
-“我向您担保，凭我的名誉，”文森特推门时，赖德医生抬眼说，轻声招手让他进来，“这一好转，超出了我敢指望的。她大有希望脱险醒来。什么也不能为她做，只有让她绝对安静；您若肯歇息，我太太来守夜——看在病人的分上！”焦急的医生说，一面仍示意文森特上前，眼睛里满是恳求。
-
-“文森特先生有话要告诉您，”利落的小妇人急急地悄声说——她是赖德太太。“不能让他在这里说话。他会吵醒她。把他带走。爱德华，把两个都带走。文森特太太，您得去听听他要说什么。”
-
-“哦，阿瑟！我亲爱的孩子，”母亲抬头望他，眼里含着泪。“是我有话要说呢。我的孩子兴许要好了，阿瑟。哦！我的乖孩子，她到底要好起来了。我们又能有苏珊了。嘘！医生，让我回去吧；有东西动了一下——我想有东西动了一下；兴许她要什么，看护未必留意。累？——不，不；我不累。她们病了一辈子，都是我看的。她们生病从来没请过看护，只有她们的妈妈。阿瑟，你知道我不累。哦！医生，趁他在，给他也开点什么吧，为我儿子；他又激动又焦急，身子不结实——远不如我结实；可是，亲爱的，”寡妇抬头望儿子的脸，眼里是殷切的恳求，“等苏珊好了，一切就都——都好了。”
-
-最后几个字，她说得颤巍巍、拖得长长一声叹息。可怜的母亲，恰恰在说这话的一刻，头一回几乎想了起来：一切离“好了”还差多远。她说话时，脸色凄惨地暗了下去。她站起身，被这个可怕的念头刺出了新的力气——此前它一直被苏珊的危险仁慈地遮着。“让我回去——别说话。除了我，谁也看不好我的孩子，”心碎的女人说；又再一次望进儿子的脸。
-
-===Original===
-
-She wanted to read there what had happened﻿—to ascertain from him, without anyone else being the wiser, all the dreadful particulars which now, in the first relief of Susan’s recovery, had burst into sudden shape upon her sight. “Doctor, we will not detain you; her brother and I will watch my child,” said Mrs. Vincent. The light forsook her eyes as she rose in that new and darker depth of anxiety; her little figure tottered trying to stand as she held out her hand to her son. “You and me﻿—only you and me, Arthur﻿—we must never leave her; though everybody is so kind﻿—” said the minister’s mother, turning with her smile of martyrdom, though her eyes were blind and she could not see them, to Dr. Rider and his wife.
-Vincent took his mother’s hands and put her tenderly back in her chair. “I have good news, too,” he said; “all will be well, mother dear. This man who has wrought us so much trouble is not dead. I told you, but you did not understand it; and he declares that Susan﻿—”
-“Arthur!” cried Mrs. Vincent, with a sharp outcry of alarm and remonstrance. “Oh, God forgive me! I shall wake my child. Arthur! The doctor is very good,” added the widow, looking round upon them always with the instinct of conciliating Arthur’s friends; “and so is Mrs. Rider; but every family has its private affairs,” she concluded, with a wistful, deprecating smile, all the time making signs to Arthur to stop him in his indiscreet revelations. “My dear, you will tell me presently when we are alone.”
-“Ah, mother,” said Vincent, with a suppressed groan, “there is nothing private now in our family affairs. Hush! listen﻿—Susan is cleared; he swears she had nothing to do with it; he swears that she was his daughter’s companion only. Mother! Good heavens! doctor, what has happened? She looks as if she were dying. Mother! What have I done? I have killed her with my good news.”
-“Hush, hush﻿—she has fainted﻿—all will come right; let us get her away,” cried Dr. Rider under his breath. Between them the two young men carried her out of the room, which Mrs. Rider closed after them with a certain triumph. The widow was not in so deep a faint but the fresher air outside and the motion revived her. It was more a sudden failing of her faculties in the height of emotion than actual insensibility. She made a feeble effort to resist and return into Susan’s room. “You will wake her,” said Dr.
-
-===Chinese===
-
-她要在那里读出发生了什么——不惊动任何人，从他这里查明那些可怕的细节；如今，在苏珊初现好转的第一阵宽慰里，那些细节猛地在她眼前现出了形。“医生，不留您了；她哥哥同我来守我的孩子，”文森特太太说。她在这一重更新、更黑的焦虑里站起身，眼中的光散了；小身个摇摇欲坠，把手伸向儿子。“你和我——只有你和我，阿瑟——我们永远不能离开她；虽然人人都这样好——”牧师的母亲说着，转向赖德医生夫妇，带着她殉道者的笑，虽然她眼已昏花，看不清他们。
-
-文森特握住母亲的双手，温存地把她按回椅子里。“我也有好消息，”他说；“一切都会好的，亲爱的妈妈。这个给我们惹了这么多祸的人没有死。我说过了，只是您没听明白；他声明苏珊——”
-
-“阿瑟！”文森特太太发出一声尖利的惊呼。“哦，上帝恕罪！我要吵醒我的孩子了。阿瑟！医生人很好，”寡妇又添一句，环顾他们，始终本能地要拢住阿瑟的朋友们；“赖德太太也是；只是家家都有自己的私事，”她下了结论，带着恳求告铙的微笑，一面连连向阿瑟打手势，拦住他不知轻重的话头。“亲爱的，等会儿咱们单独时再说。”
-
-“唉，妈妈，”文森特压着一声呻吟说，“我们家的事，如今再没有什么私事了。嘘！听着——苏珊洗清了；他起誓说这事与她无干；他起誓说她只是他女儿的女伴。妈妈！老天！医生，出了什么事？她的样子像在死去。妈妈！我做了什么？我的好消息把她杀死了。”
-
-“嘘，嘘——她晕过去了——会缓过来的；把她拾出去，”赖德医生压着嗓子喊。两个年轻人把她架出房间，赖德太太随后关上门，带着几分得胜。寡妇晕得不深，外面的新气与挪动便唤她回了魂。那与其说是真正的昏迷，不如说是情绪顶点里官能的骤然失灵。她虚弱地挣着要回苏珊的房间。“你要吵醒她了，”赖德
-
-===Original===
-
-Rider in her ear; and the poor mother sank back in their arms, fixing her wistful misty eyes, in which everything swam, upon her son. Her lips moved as she looked at him, though he could not hear her say a word; but the expression in her face, half awakened only from the incomprehension of her swoon, was not to be mistaken or resisted. Vincent bent down over her, and repeated what he had said as he carried her to another room. “Susan is safe﻿—Susan is innocent. It is all over; mother, you understand me?” he said, repeating it again and again. Mrs. Vincent leaned back upon his shoulder with a yielding of all her fatigued frame and worn-out mind. She understood him, not with her understanding as yet, but with her heart, which melted into unspeakable relief and comfort without knowing why. She closed her eyes in that wonderful consciousness of some great mercy that had happened to her; the first time she had closed them voluntarily for many nights and days. When they laid her down on the bed which had been hurriedly prepared for her, her eyes were still closed, and tears stealing softly out under the lids. She could not break out into expressions of thankfulness﻿—the joy went to her heart.
-Dr. Rider thought it judicious to leave her so, and retired from the bedside with Vincent, not without some anxious curiosity in his own mind to hear all “the rights” of the matter. Perhaps the hum of their voices, quietly though they spoke, aroused her from her trance of silent gratitude. When she called Arthur faintly, and when they both hurried to her, Mrs. Vincent was sitting up in her bed wiping off the tears from her cheeks. “Arthur dear,” said the widow, “I am quite sure Dr. Rider will understand that what he has heard is in the strictest confidence; for to be sure,” she continued, with a faint smile breaking over her wan face, “nobody could have any doubt about my Susan. It only had to be set right﻿—and I knew when my son came home he would set it right,” said Mrs. Vincent, looking full in Dr. Rider’s face. “It has all happened because I had not my wits about me as I ought to have had, and was not used to act for myself; but when my son came back﻿—Arthur, my own boy, it was all my fault, but I knew you would set it right﻿—and as for my Susan, nobody could have any doubt; and you will both forgive your poor mother.
-
-===Chinese===
-
-医生在她耳边说；可怜的母亲瘫回他们臂弯，把那双泪雾蒙矇、万物皆在其中的殷切眼睛，钉在儿子脸上。她望着他，唇在动，他却听不见一个字；可她脸上那副才从昏迷的懵懂里半醒过来的神情，错认不得，也违逆不得。文森特俯向她，抱她去另一间屋时，把话又重复了一遍。“苏珊安全了——苏珊是清白的。都结束了；妈妈，您听懂了吗？”他一遍又一遍地说。文森特太太偎在他肩上，疲惫的身与耗竭的心一齐缴了械。她懂了，还不是用理解，是用心——那颗心在不知所以中，化作了说不出的宽慰与安帖。她在“一场大恩已临到我”的奇妙自觉里合上了眼；许多个日夜以来，这是她头一回自愿合眼。等他们把她放倒在那张匆匆铺好的床上，她的眼还闭着，泪水从眼脸下悄悄渗出。她迸不出感恩的话——那欢喜直灌进心里去了。
-
-赖德医生觉得就让她这样最好，同文森特一起从床边退开，心里不免也焦灼地好奇，想听听这件事的“全部情由”。也许正是他们低语的嗡嗡声，把她从无言感激的出神里唤了回来。她轻声唤阿瑟，两人赶紧过去，见文森特太太已在床上坐起，拭着颊上的泪。“亲爱的阿瑟，”寡妇说，“我敢肯定，赖德医生明白他听到的一切须严守秘密；因为，说真的，”她接着说，苍白的脸上泛起一丝淡淡的笑，“谁也不可能怀疑我的苏珊。只消把它摆正——我就知道，我儿子一回家，自会把它摆正，”文森特太太说，直望着赖德医生的脸。“这一切发生，都因为我当时没像该有的那样心里有数，也不惯自己拿事；可我儿子回来了——阿瑟，我的乖孩子，全是我的错，可我就知道你会把它摆正——至于我的苏珊，谁也不可能怀疑；你们两个都会宽恕你们可怜的妈妈。
-
-===Original===
-
-I don’t mind saying this before the doctor,” she repeated again once more, looking in his face; “because he has seen us in all our trouble, and I am sure we may trust Dr. Rider; but, my dear, you know our private affairs are not to be talked of before strangers﻿—especially,” said the widow, with a long trembling sigh of relief and comfort, “when God has been so good to us, and all is to be well.”
-The two young men looked at each other in silence with a certain awe. All the dreadful interval which had passed between this Sunday afternoon and the day of Susan’s return, had been a blank to Mrs. Vincent so far as the outer world was concerned. Her daughter’s illness and danger had rapt her altogether out of ordinary life. She took up her burden only where it had dropped off from her in the consuming anxiety for Susan’s life and reason, in which all other fears had been lost. Just at the point where she had forgotten it, where she had still faced the world with the despairing assumption that all would be right when Arthur returned, she bethought herself now of that frightful shadow which had never been revealed in its full horror to her eyes. Now that Arthur’s assurance relieved her heart of that, the widow took up her old position instinctively. She knew nothing of the comments in the newspapers, the vulgar publicity to which poor Susan’s story had come. She wanted to impress upon Dr. Rider’s mind, by way of making up for her son’s imprudence, that he was specially trusted, and that she did not mind speaking before him because he had seen all their trouble. Such was the poor mother’s idea as she sat upon the bed where they had carried her, wiping the tears of joy from her wan and worn face. She forgot all the weary days that had come and gone. She took up the story just at the point where she, after all her martyrdom and strenuous upholding of Arthur’s cause, had suddenly sunk into Susan’s sickroom and left it. Now she reappeared with Arthur’s banner once more in her hands﻿—always strong in that assumption that nobody could doubt as to Susan, and that Arthur had but to come home to set all right. Dr. Rider held up his warning finger when he saw Vincent about to speak. This delusion was salvation to the widow.
-“But I must go back to Susan, doctor,” said Mrs. Vincent. “If she should wake and find a stranger there!﻿—though Mrs. Rider is so kind.
-
-===Chinese===
-
-当着医生的面说这话，我不介意，”她又望着他的脸，重复了一遍；“因为他见过我们所有的难处，我信得过赖德医生；可是，亲爱的，你知道，我们的私事不能当着生人谈——尤其，”寡妇说着，发出一声长长颤抖的、宽慰安帖的叹息，“在上帝这样恩待我们、一切都将好起来的时候。”
-
-两个年轻人无言对望，带着几分敬畏。从苏珊归来的那一天到这个星期日下午，中间那段可怕的时光，对外面的世界而言，在文森特太太是一片空白。女儿的病与险，把她整个人摄出了日常的生活。她只在担子脱落的地方重新拾起它——那时对苏珊性命与神智的噬心焦虑，吞掉了一切别的恐惧。恰恰在她把它忘掉的地方——她仍以绝望的臆断面对着世界：等阿瑟回来，一切自会摆正——此刻她重新想起了那道她从未看清全部狰狞的可怖暗影。如今阿瑟的保证把它从她心上卸了下来，寡妇本能地回到了她的旧阵地。报上的议论、可怜苏珊的故事落到的那份庸俗的公开，她一概不知。她只想让赖德医生明白——算是弥补儿子的不谨慎——他受了特别的信任，她肯当着他说话，因为他见过他们全部的难处。这便是可怜的母亲坐在那张他们抬她去的床上、拭去枯槁脸上欢喜的泪时的念头。那些熬过的漫长日子，她全忘了。她把她的故事，恰恰从她受难到底、苦苦撑着阿瑟的名声、骤然倒进苏珊病房的那个断点接起。此刻她重现，手中又擎着阿瑟的大旗——始终坚信：谁也不会疑苏珊，阿瑟只消回家，万事自正。见文森特要开口，赖德医生竖起了警示的手指。这份错觉，于寡妇是救赎。
-
-“可我必须回到苏珊身边去，医生，”文森特太太说。“万一她醒来，见旁边是个生人！——虽然赖德太太这样好。
-
-===Original===
-
-But I am much stronger than I look﻿—watching never does me any harm; and now that my mind is easy﻿—People don’t require much sleep at my time of life. And, Arthur, when my dear child sees me, she will know that all is well﻿—all is well,” repeated the widow, with trembling lips. “I must go to Susan, doctor; think if she should wake!”
-“But she must not wake,” said Dr. Rider; “and if you stay quietly here she will not wake, for my wife will keep everything still. You will have a great deal to do for her when she is awake and conscious. Now you must rest.”
-“I shall have a great deal to do for her? Dr. Rider means she will want nursing, Arthur,” said Mrs. Vincent, “after such an illness; but she might miss me even in her sleep, or she might﻿—”
-“Mother, you must rest, for Susan’s sake; if you make yourself ill, who will be able to take care of her?” said Vincent, who felt her hand tremble in his, and saw with how much difficulty she sustained the nervous shivering of her frame. She looked up into his face with those anxious eyes which strove to read his without being able to comprehend all the meanings there. Then the widow turned with a feminine artifice to Dr. Rider.
-“Doctor, if you will bring me word that my child is still asleep﻿—if you will tell me exactly what you think, and that she is going on well,” said Mrs. Vincent; “you are always so kind. Oh, Arthur, my dear boy,” cried the widow, taking his hand and caressing it between her own, “now that he is gone, tell me. Is it quite true?﻿—is all well again? but you must never bring in Susan’s name. Nobody must have it in their power to say a word about your sister, Arthur dear. And, oh, I hope you have been prudent and not said anything among your people. Hush! he will be coming back; is it quite true, Arthur? Tell me that my dear child has come safe out of it all, and nothing has happened. Tell me! Oh, speak to me, Arthur dear!”
-“It is quite true,” said Vincent, meeting his mothers eyes with a strange blending of pity and thankfulness. He did not say enough to satisfy her. She drew him closer, looking wistfully into his face. The winter afternoon was darkening, the room was cold, the atmosphere dreary. The widow held her son close, and fixed upon him her anxious inquiring eyes. “It is quite true, Arthur! There is nothing behind that you are hiding from me?”
-
-===Chinese===
-
-可我比看上去结实得多——守夜从来不伤我；如今心里安了——到我这个年纪，本来也睡不了多少。还有，阿瑟，等我亲爱的孩子看见我，她就知道一切都好了——一切都好了，”寡妇嘴唇发颤，又重复一遍。“我必须去苏珊那儿，医生；想想万一她醒了！”
-
-“可她不能醒，”赖德医生说；“您安安静静待在这里，她就不会醒，我太太会把一切保持静谧。等她醒来、有了知觉，您有大把的事要为她做。现在您必须休息。”
-
-“我有大把的事要为她做？赖德医生的意思是她要人护理，阿瑟，”文森特太太说，“这样一场病之后；可她睡着也可能会找我，或者她可能会——”
-
-“妈妈，为了苏珊，您也必须休息；您若累垮了，谁来照看她？”文森特说；他感到她的手在他手里发抖，也看见她支撑那一身神经性的战栗多么吃力。她抬眼望他的脸，那双焦灼的眼睛竭力要读他的眼睛，却读不全里面的意思。随后寡妇带着女性的心计，转向赖德医生。
-
-“医生，您若肯去带个信，说我孩子还睡着——您若肯把您的判断原原本本告诉我，说她情形很好，”文森特太太说；“您一向这样好。哦，阿瑟，我亲爱的孩子，”寡妇喊着，拉过他的手，夹在自己两手中间爱抚，“现在他走了，告诉我。是真的吗？——一切又都好了？只是你万万不可再提苏珊的名字。谁也不许有那个本事，说你妹妹一个字，亲爱的阿瑟。还有，哦，我望你谨慎了，没在你的人中间说过什么。嘘！他要回来了；是真的吗，阿瑟？告诉我，我亲爱的孩子平平安安从那一切里出来了，什么都没有发生。告诉我！哦，跟我说呀，亲爱的阿瑟！”
-
-“是真的，”文森特说，迎住母亲的眼睛，怜悯与感激奇异地交融。他说得不够，不能叫她满足。她把他拉近，殷殷望他的脸。冬日的下午沉入昏暗，屋里冷了，空气凄凉。寡妇搂紧儿子，把焦灼探询的眼睛钉在他身上。“是真的，阿瑟！没有什么瞒在后头，瞒着我？”
-
-===Original===
-
-she said, with her lips almost touching his cheek, and her wistful eyes searching his meaning. “Oh, my dear boy, don’t hide anything from me. I am able to bear it, Arthur. Whatever it is, I ought to know.”
-“What I have told you is the simple truth, mother,” said Vincent, not without a pang. “He has made a declaration before the magistrates﻿—”
-Mrs. Vincent started so much that the bed on which she sat shook. “Before the magistrates!” she said, with a faint cry. Then after a pause﻿—“But, thank God, it is not here, Arthur, nor at Lonsdale, nor anywhere where we are known. And he said that﻿—that﻿—he had never harmed my child? Oh, Arthur, Arthur﻿—your sister!﻿—that she should ever be spoken of so! And he was not killed? I do not understand it, my dear. I cannot see all the rights of it; but it is a great comfort to have you to myself for a moment, and to feel as if perhaps things might come right again. Hush! I think the doctor must be coming. Speak very low. My dear boy, you don’t mean it, but you are imprudent; and, oh, Arthur, with a troublesome flock like yours you must not commit yourself! You must not let your sister’s name be talked of among the people. Hush, hush, I hear the doctor at the door.”
-And the widow put her son away from her, and leant her head upon her hands instead of on his shoulder. She would not even let the doctor suppose that she had seized that moment to inquire further, or that she was anything but sure and confident that all was going well.
-“She is in the most beautiful sleep,” said the enthusiastic doctor, “and Nettie is by her. Now, Mrs. Vincent, here is something you must take; and when you wake up again I will take you to your daughter, and I have very little doubt you will find her on the fair way for recovery﻿—recovery in every sense,” added Dr. Rider, incautiously; “twice saved﻿—and I hope you will have no more of such uneasiness as you have suffered on her behalf.”
-“Indeed, I have had very little uneasiness with my children,” said Mrs. Vincent, drawing up her little figure on the bed. “Susan never had a severe illness before. When she came here first she was suffering from a﻿—a bad fright, doctor. I told you so at the time; and I was so weak and so alarmed, Arthur dear, that I fear Dr. Rider has misunderstood me.
-
-===Chinese===
-
-她说，嘴唇几乎贴上他的面颊，殷切的眼睛搜索着他的意思。“哦，好孩子，什么也别瞒我。我受得住，阿瑟。无论是什么，我都该知道。”
-
-“我告诉您的，就是简单的实情，妈妈，”文森特说，不无一阵刺痛。“他在治安法官面前作了一份声明——”
-
-文森特太太惊得那样厉害，连她坐的床都摇了。“在治安法官面前！”她轻轻惊呼。顿了顿，又说——“可是，感谢上帝，不在这儿，阿瑟，不在朗斯代尔，不在任何认得我们的地方。他说了——说——他从未伤害过我的孩子？哦，阿瑟，阿瑟——你的妹妹！——她竟被人这样议论！还有他没有死？我不明白了，亲爱的。这里头的情由我看不全；可这一刻能同你单独在一起，觉得事情兴许又能好起来，已是莫大的安慰。嘘！医生怕是来了。说轻声点。好孩子，你不是有意的，可你不知轻重；还有，哦，阿瑟，你那群羊这么难缠，你可千万不能授人以柄！千万不能让你妹妹的名字在那些人嘴里传。嘘，嘘，我听见医生在门口了。”
-
-寡妇把儿子推开，把头从他的肩上挪到自己的手上。她连医生也不肯让他疑心：她曾抓住那一刻追问过什么，或她对一切向好有过半分不确定。
-
-“她睡得香极了，”热忱的医生说，“奈蒂守着她。好了，文森特太太，有一样东西您必须服；等您再醒来，我就带您去见女儿；她正走在康复的大道上——从一切意义上康复——我毫不怀疑，”赖德医生又欠考虑地补上一句，“两度获救——但愿您再不用为她受这样的悬心了。”
-
-“说真的，我的孩子们从来没叫我操过什么心，”文森特太太说，在床上挺了挺小身个。“苏珊从前没生过重病。她初来的时候，是受了一场——一场大惊吓，医生。我当时就这么说的；而我那时又虚弱又惊惶，亲爱的阿瑟，只怕赖德医生误会了我。
-
-===Original===
-
-When one is not much used to illness,” said the mother, with her pathetic Jesuitry, “one thinks there never was anything so bad as one’s own case, and I was foolish and upset. Yes, I will take it, doctor. Now that I am easy in my mind, I will take anything you please; and you will let me know if she wakes, or if she stirs. Whatever happens, you will let me know that moment? Arthur, you will see that they let me know.”
-The doctor promised, anxiously putting the draught into her hands: he would have promised any impossible thing at the moment, so eager was he to get her persuaded to rest.
-“I have not talked so much for﻿—I wonder how long it is?” said the widow, with a faint smile. “Oh, Arthur dear, I feel as if somehow a millstone had been on my heart, and God had taken it off. Doctor, it is﻿—it is﻿—all your doing, under Providence,” said the little woman, looking full in his face. Perhaps she believed it﻿—at least she meant him to believe so. She swallowed the draught he gave her with that smile upon her face, and laid down her throbbing head in the quietness and darkness. “Go with the doctor, Arthur dear,” she said, denying the yearning in her heart to question her son farther, lest Dr. Rider might perhaps suppose all was not so well as she said; “and, oh be sure to tell me the very moment that Susan wakes?” She watched them gliding noiselessly out of the room, two dark figures, in the darkness. She lay down alone, throbbing all over with thrills of pain, which were half pleasure. She began to be conscious again of her own body and life; and the wistful curiosity that possessed her was not strong enough to neutralise the positive unmistakable joy. Susan was recovering. Susan was innocent. What trouble could there be heavy enough to take away the comfort out of words like these!
-“Now she will sleep. Mr. Vincent, I congratulate you on having such pure blood in your veins; not robust, you know, but far better﻿—such sweet, perfect health as one rarely meets with nowadays,” said the doctor, under his breath, with professional enthusiasm; “all the better for your sister that she came of such a stock. My wife, now, is another example﻿—not robust, as I say﻿—natures delicately organised, but in such exquisite adjustment, and with such elasticity! Mrs. Vincent will go to sleep like a baby, and wake able for﻿—anything that God may please to send her,” said Dr.
-
-===Chinese===
-
-“人不惯生病，”母亲带着她那凄婉的耶稣会士做派说，“总觉得自己的病是最重的；我那时又傻又乱。好，我服，医生。如今心里安了，您给什么我服什么；她一醒、一动，您都要知会我。无论出什么事，您都即刻知会我，好不好？阿瑟，你要盯住，叫他们知会我。”
-
-医生答应了，急急把药水递到她手里：那一刻为了劝她安歇，办不到的事他也肯答应。
-
-“我许久没说这么多话了——不知有多久了？”寡妇说，挂一丝淡笑。“哦，亲爱的阿瑟，我觉得好像心头压着一块磨盘，上帝把它挪走了。医生，这是——这是——全亏了您，在上帝的安排之下，”小妇人说着，直望他的脸。也许她真信——至少她有心叫他信。她把那剂药就着脸上的笑咽了下去，把悸动的头安放进寂静与黑暗。“跟医生去吧，亲爱的阿瑟，”她说，压下心里还想追问儿子的渴望，只怕赖德医生疑心一切并不像她说的那样好；“还有，哦，务必：苏珊一醒，那一刻就告诉我？”她望着他们悄悄滑出房间——黑暗中两条黑影。她独自躺下，浑身一阵阵悸痛，那痛里一半是甜。她重新觉出了自己的身体与性命；占据她的那点殷切的好奇，压不倒那份实实在在、错不了的欢喜。苏珊在好转。苏珊是清白的。还有什么祸事重得起来，能夺走这样两句话里的安慰呢！
-
-“这下她要睡了。文森特先生，恭喜您有这样纯正的血液——不算强健，您知道，可比强健好得多——这样甜美完善的健康，如今少见，”医生压着嗓子说，带着职业的热忱；“她出自这样的门庭，对她也是好事。我太太就是另一个例证——也如我所说，不算强健——组织纤细的天性，可调配得这样精妙，弹性又这样好！文森特太太会像婴孩一样睡去，醒来便承受得了——上帝乐于降给她的一切，”赖德
-
-===Original===
-
-Rider with reverence. “They will both sleep till tomorrow if all goes well. Hush!﻿—Well, I may be absurd, for neither of them could hear us here; but still it is best to err on the safe side.”
-“But Susan﻿—you are not deceiving us﻿—Susan is﻿—” said Vincent, with sudden alarm.
-“She is asleep,” said Dr. Rider; “and, if I can, I will remain till she wakes; it is life or death.”
-They parted thus﻿—the doctor to the little room below-stairs, where Vincent’s dinner awaited him, and the young minister himself to his own room, where he went into the darkness with a kind of bewildered uncertainty and incomprehension of the events about him. To think that this day, with all its strange encounters and unexpected incidents, was Sunday, as he suddenly remembered it to be﻿—that this morning he had preached, and this evening had to preach again, completed in Vincent’s mind the utter chaos and disturbance of ordinary life. It struck him dumb to remember that by-and-by he must again ascend the pulpit, and go through all his duties. Was he an impostor, doing all this mechanically? He debated the question dully in his own mind, as he sat too much bewildered to do anything else in the dark in his bedchamber, pondering with a certain confused gravity and consolation over all that had happened. But faculties, which are confused by sudden comfort and relief, are very different from faculties obscured and confounded by suffering. He sat vaguely in the dark, wondering over his strange position. This morning, even in the height of his despair, he had at least some idea what he was going to do in that pulpit of Salem. It was a sacrifice﻿—a martyrdom to accomplish﻿—a wild outcry and complaint to pour forth to the world. This evening he sat wasting the precious moments in the soft darkness, without knowing a word of what he was to say﻿—without being able to realise the fact, that by-and-by he should have to go out through the sharp air echoing with church-bells﻿—to see once more all those watchful faces turned upon him, and to communicate such instruction as was in him to his flock. A sense of exhaustion and satisfaction was in Vincent’s heart. He sat listless in a vague comfort and weariness, his head throbbing with the fumes of his past excitement, yet not aching. It was only now that he realised the rolling off from his head of this dark cloud of horror and shame.
-
-===Chinese===
-
-医生虔敬地说。“顺利的话，母女俩都要一觉睡到明天。嘘！——也好，我这是傻了，她们在这儿谁也听不见；可稳妥总归不会错。”
-
-“可是苏珊——您没有哄我们——苏珊她——”文森特猛然惊慌起来。
-
-“她睡着了，”赖德医生说；“可以的话，我要守到她醒；这是生死攸关。”
-
-他们就这样分手——医生去楼下那间小屋，文森特的晚饭在那里候着；年轻的牧师自己回房，走进黑暗，带着一种恍惚的不定，对周遭的事象全然不能领会。想起这一整天——连同它种种奇遇与不测——竟是星期天，他猛然记起——想起今早他讲过道，今晚还得再讲——寻常生活在文森特心里彻底成了混沌与崩乱。想到过一会儿他还得再登讲坛、把职分一一履行，他哑然了。他是个骗子么，机械地做这一切？他昏昏地在心里辩着这个问题，坐得太迷惑，别的什么也做不了，在那间黑卧室里，带着某种混乱的郑重与安慰，把发生的一切掂了又掂。可是，被骤然的宽慰与解脱搅乱的官能，同被苦难遮蔽、搅昏的官能，是大不相同的。他恍惚坐在黑暗里，惊叹自己奇特的处境。今天早晨，哪怕在绝望的顶点，他至少还知道要上塞勒姆那座讲坛讲什么。那是一场牺牲——一场要完成的殉道——一腔要向世界倾倒的狂呼与控诉。今晚他却坐在温柔的黑暗里虚掷着宝贵的时刻，不知道要说的一个字——不能设想这个事实：过一会儿他就得穿过响彻教堂钟声的凛冽空气走出去——再去面对那一双双警觉的眼睛，再向他的羊群传讲他里面装着的教训。文森特心里是一阵耗竭与满足。他无精打采地坐着，泡在一片朦胧的安逸与倦怠里，头还在往日亢奋的余烟中悸动，却不疼了。直到此刻他才觉出，那团恐怖与耻辱的黑云，从他的头上滚开了。
-
-===Original===
-
-Susan was recovering﻿—Susan was innocent. He became aware of the facts much in the same way as his mother became aware of them ere she dropped to sleep in the blessed darkness of the adjoining room. Confused as he was, with his brain still full of the pulsations of the past, he was so far conscious of what had happened. He sat in his reverie, regardless of the time, and everything else that he ought to have attended to. The little maid came and knocked at his door to say his dinner had been waiting for an hour, and he answered, “Yes; he was coming,” but sat still in the darkness. Then the landlady herself, compunctious, beginning to feel the thrills of returning comfort which had entered her house, came tapping softly to say it was near six, and wouldn’t Mr. Vincent take something before it was time for chapel? Mr. Vincent said “Yes” again, but did not move; and it was only when he heard the church-bells tingling into the night air that he got up at last, and, stealing first to the door of Susan’s room, where he ascertained that she still slept, and then to his mother’s, where he could hear her soft regular breathing in the darkness, he went away in an indescribably exalted condition of mind to Salem and his duty. There is a kind of weakness incident to excitement of mind and neglect of body, which is akin to the ecstatic state in which men dream dreams and see visions. Vincent was in that condition tonight. He was not careful what anybody would say or think; he no longer pictured to himself the upturned faces in Salem, all conscious of the tragedy which was connected with his name. The sense of deliverance in his heart emancipated him, and gave a contrary impulse to his thoughts. In the weakness of an excited and exhausted frame, a certain gleam of the ineffable and miraculous came over the young man. He was again in the world where God stoops down to change with one touch of His finger the whole current of man’s life﻿—the world of childhood, of genius, of faith; that other world, dark sphere of necessity and fate, where nothing could stay the development into dread immortality of the obstinate human intelligence, and where dreary echoes of speculation still questioned whether any change were possible in heart and spirit, or if saving souls were a mere figure of speech, floated away far off over his head, a dark fiction of despair.
-
-===Chinese===
-
-苏珊在好转——苏珊是清白的。他获知这两件事的方式，同他母亲在隔壁那间蒙福的黑暗里入睡前的获知，几乎一样。他心里仍乱，脑中仍满漾着往日的搏动，但事已如此，他是明白的。他坐在遐想里，忘了时间，忘了他该照应的一切。小女仆来叩门，说他的晚饭已候了一个钟头，他应了声“就来”，人还坐在黑暗里。随后房东太太亲自来了，心里过意不去，也初初尝到那重新渗进宅子的安慰的悸动，轻轻敲门说快六点了，文森特先生不去礼拜堂之前，要不要用点什么？文森特先生又应了声“好”，却没有动；直到教堂的钟声叮泠泠荡进夜的空气，他才起身，先蹑到苏珊门口探得她仍睡着，又到母亲门口，听见她在黑暗里匀细的呼吸，这才怀着一种无可名状的亢奋心境，往塞勒姆、往他的职分去了。心智亢奋、身体怠忽的人，会生一种虚弱，近于人类做梦见异象的迷狂之境。文森特今晚就在那境界里。他不再计较谁会说什么、想什么；不再想象塞勒姆里那一张张仰起的脸——全都晓得与他名字相连的那场悲剧。心里的解脱感解放了他，给了他的思绪一个反向的冲力。在这亢奋而耗竭的躯体的虚弱里，一种不可言说、近乎奇迹的光，漫上了年轻人。他又回到了那个上帝俯身、只消一指便拨转人一生命运的世界——童年的世界，天才的世界，信心的世界；另一个世界——那必然与命运的黑暗球域，在那里，顽执的人类理智任什么也拦不住它长成可怖的不朽，在那里，思辨的阴冷回声仍在追问：心灵与精神可有一丝改变的可能，拯救灵魂莫非只是一句修辞——它远远地从他头顶飘散了，一段绝望的黑色虚构。
-
-===Original===
-
-In this state of mind he went back to the pulpit where, in the morning, he had thrilled his audience with all those wild complications of thought which end in nothing. Salem was again crowded﻿—not a corner of the chapel remained unfilled; and again, many of the more zealous members were driven out of their seats by the influx of the crowd. Vincent, who had no sermon to preach, and nothing except the fullness that was in his heart to say, took up again his subject of the morning. He told his audience with the unpremeditated skill of a natural orator, that while Reason considered all the desperate chances, and concluded that wonderful work impossible, God, with the lifting of His countenance, with the touch of His power, made the darkness light before Him, and changed the very earth and heavens around the wondering soul. Lifted out of the region of reasonableness himself, he explained to his astonished audience how Reason halts in her conclusions, how miracle and wonder are of all occurrences the most natural, and how, between God and man, there are no boundaries of possibility. It was a strange sermon, without any text or divisions, irregular in its form, sometimes broken in its utterance; but the man who spoke was in a “rapture”﻿—a state of fasting and ecstasy. He saw indistinctly that there were glistening eyes in the crowd, and felt what was somewhat an unusual consciousness﻿—that his heart had made communications to other hearts in his audience almost without his knowing it; but he did not observe that nobody came to the vestry to congratulate him, that Tozer looked disturbed, and that the deacons averted their benign countenances. When he had done his work, he went home without waiting to talk to anybody﻿—without, indeed, thinking any more of Salem﻿—through the crowd, in the darkness, passing group after group in earnest discussion of the minister. He went back still in that exalted condition of mind, unaware that he passed Mrs. Tozer and Phoebe, who were much disposed to join him﻿—and was in his own house sooner than most of his congregation. All within was quiet, lost in the most grateful and profound stillness. Sleep seemed to brood over the delivered house. Vincent spoke to the doctor, who still waited, and whose hopes were rising higher and higher, and then ate something, and said his prayers, and went to rest like a child.
-
-===Chinese===
-
-就带着这副心肠，他回到讲坛——早晨，就在这里，他曾以那些终归于空的狂乱思绪，令满场震颤。塞勒姆又满了——礼拜堂一个角落也不曾空着；热心的会友中，又有好些被涌入的人流挤出了座位。文森特没有讲章可讲，除了满心的充实，无话可备，便接过了早晨的题目。他以天生演说家不假思索的技艺，告诉他的听众：当理性权衡着一切绝境的可能、断定那奇妙的工作万难成就时，上帝只消抬起圣颜、一触祂的大能，黑暗便在祂面前化为光明，惊愕的灵魂四围，天地为之改换。他自己既已被抬出理性的疆域，便向他愕然的听众讲解：理性如何在结论前驻足；奇迹与神异，如何在万事中最属自然；上帝与人之间，可能性的疆界又如何荡然无存。那是一篇古怪的道，没有经文，没有分题，形式不合规矩，语时时而中断；但讲道的人正处在“迷狂”里——一种禁食与出神的状态。他模糊地看见人群里的莹莹泪眼，感到一种颇为不常有的自觉——他的心，几乎不等他知道，已向听众的心作了交流；可他没有留意：没有人到小会议室来贺他；托泽神色不安；执事们掉开了他们慈祥的面孔。讲完了他的工，他便回家，不等同谁交谈——实在说，也再没想塞勒姆——穿过人群，穿过黑暗，一组一组擦身而过的人正热烈议论着牧师。他回去时仍怀着那副亢奋的心境，没觉出自己掠过了托泽太太和菲比——她们本很想同他结伴——竟比他大部分的会众还先到了家。门内一片安静，沉浸在最深切的感激与安谧里。睡眠仿佛伏在这获救的宅子上空。文森特同仍在守候、希望愈涨愈高的医生说了几句话，吃了点东西，作了祷告，便像个孩子一样安息了。
-
-===Original===
-
-The family, so worn out with labour, and trial, and sorrow, slept profoundly under the quiet stars. Those hard heavens, from which an indifferent God saw the Innocents murdered and made no sign, had melted into the sweet natural firmament, above which the great Father watches unwearied. The sudden change was more than mere deliverance to the young Nonconformist. He slept and took rest in the sweet surprise and thankfulness of his soul. His life and heart, still young and incapable of despair, had got back out of hard anguishes and miseries which no one could soften, to the sweet miraculous world in which circumstances are always changing, and God interferes forever.
-
-===Chinese===
-
-这一家人，被劳顿、试炼与忧伤耗尽了，在静静的星天下沉沉睡去。那些冷硬的天——一位漠然的上帝在其下看着无辜者被杀而不置一词——已融化为甘美的自然穹苍，伟大的父亲在它之上不倦地守望。对这位年轻的非国教徒，这场骤变不只是拯救。他在灵魂甜美的惊喜与感恩里，睡去，歇息。他的生命与心，尚年轻、尚不知绝望为何物，已从无人能软化的惨痛与悲惨里脱身，回到了那个甘美的奇迹世界——在那里，境遇永远在变，上帝永远干预。
-
 ## XXV / 二十五
 ===Original===
 
@@ -5101,6 +4606,185 @@ Vincent neither comprehended himself nor the hours, full of strange fate, which 
 ===Chinese===
 
 文森特既弄不明白自己，也弄不明白这几个滑过去的光阴——满是奇特命运的光阴。他回了家，精疲力竭，像经历了一场大搏斗；心里自觉松了一口气，却又有半分不愿承认，也不愿去细想，这口气是借着怎样的途径亮到他心头的。
+
+## XXIX / 二十九
+===Original===
+
+When Vincent entered the house, the sensation of quiet in it struck him with a vague consolation which he could scarcely explain. Perhaps only because it was Sunday, but there was no reproachful landlady, no distracting sound from above﻿—all quiet, Sunday leisure, Sunday decorum, as of old. When he went up hurriedly to his sitting-room, he found two letters lying on his table﻿—one a telegraphic despatch from Dover, the other a dainty little note, which he opened as a man opens the first written communication he receives from the woman of all women. He knew what was in it; but he read it as eagerly as if he expected to find something new in the mild little epistle, with its gentle attempt at congratulation. The news was true. Either remorse had seized upon Mildmay in the prospect of death, or the lingering traditions of honour in his heart had asserted themselves on Susan’s behalf. He had declared her entirely innocent; he had even gone farther, he had sworn that it was only as the companion of his daughter that Susan had accompanied them, and as such that he had treated her. The deposition taken by the magistrates was sent to Vincent in an abridged form, but what it conveyed was clear beyond dispute. So far as the words of this apparently dying man could be received, Susan was spotless﻿—without blood on her hand, or speck upon her good fame. The lesser and the greater guilt were both cleared from that young head which had not been strong enough to wait for this vindication. Though he said, Thank God, from the bottom of his heart, an unspeakable bitterness filled Vincent’s soul as he read. Here was a deliverance, full, lavish, unlooked for; but who could tell that the poor girl, crazed with misery, would ever be any the better for it? who could tell whether this vindication might be of any further use than to lighten the cloud upon Susan’s grave?
+With this thought in his mind he went to the sickroom, where everything seemed quiet, not quite sure that his mother, absorbed as she was in Susan’s present danger, could be able to realise the wonderful deliverance which had come to them. But matters were changed there as elsewhere. Between the door and the bed on which Susan lay, a large folding-screen had been set up, and in the darkened space between this and the door sat Mrs. Vincent, with Dr.
+
+===Chinese===
+
+文森特走进家门，屋里的静谧给了他一种难以言喻的安慰。也许只因是星期天：没有责难声声的房东太太，楼上没有搅人的声响——一片安静，星期天的闲适，星期天的端凝，一如往昔。他匆匆上楼进客厅，见桌上躺着两封信——一封是来自多佛的电报，一封是精致的小笺；他拆后者时的样子，像一个男人拆开他此生从万女之女手里收到的第一封信。他早知里面写的什么，可还是读得那样急切，仿佛指望从那封温婉的小信、连同它那声轻轻的道贺里，找出什么新东西来。消息是真的。或是死亡的前景勾起了米尔德梅的悔恨，或是他心底残存的荣誉古义，为苏珊醒了过来。他声明她全然无罪；他甚至更进一步，起誓说苏珊只是作为他女儿的女伴随行，他待她也始终只是女伴。治安法官录下的证词，以节略本寄给了文森特，但它传达的意思清楚无争。就这个显然将死之人的话而言，苏珊是清白的——手上无血，名上无点。那颗不曾坚强到等来这一昭雪的年轻的头，大小罪嫌一齐洗清了。虽然他从心底说了声感谢上帝，可读信时，一股说不出的苦涩灌满了文森特的灵魂。这是一场拯救，圆满、慷慨、不期而至；可谁能说，那被苦难逼疯的可怜姑娘，从此就会好起来？谁能说这昭雪还有什么用，除了减轻苏珊坟头的那片云？
+
+带着这个念头他走进病房，里面一切似乎安静，他并不很有把握：母亲全副心神都在苏珊眼前的危险上，未必能领会降临到他们头上的这场奇妙的拯救。可那里的局面也同别处一样变了。房门与苏珊躺卧的床之间，立起了一架大折屏；屏与门之间的暗处，坐着文森特太太，赖德医生和他的太太分坐两旁，显然正在哪一点上劝说她，而她不肯松口。他们屏息低语，那间噤声的屋里，有一种文森特几乎不能理解的静定、安宁与歇息的气息。
+
+===Original===
+
+Rider and his wife on each side, evidently persuading and arguing with her on some point which she was reluctant to yield to them. They were talking in whispers under their breath, and a certain air of stillness, of calm and repose, which Vincent could scarcely comprehend, was in the hushed room.
+“I assure you, on my word,” said Dr. Rider, lifting his eyes as Vincent opened the door, and beckoning him softly to come in, “that this change is more than I dared hope for. The chances are she will wake up out of danger. Nothing can be done for her but to keep her perfectly quiet; and my wife will watch, if you will rest;﻿—for our patient’s sake!” said the anxious doctor, still motioning Vincent forward, and appealing to him with his eyes.
+“Mr. Vincent has something to tell you,” said the quick little woman, impetuous even in her whisper, who was Dr. Rider’s wife. “He must not come and talk here. He might wake her. Take him away. Edward, take them both away. Mrs. Vincent, you must go and hear what he has to say.”
+“Oh, Arthur! my dear boy,” cried his mother, looking up to him with moist eyes. “It is I who have something to tell. My child is perhaps to get well, Arthur. Oh! my own boy, after all, she is going to get better. We shall have Susan again. Hush! doctor, please let me go back again; something stirred﻿—I think something stirred; and perhaps she might want something, and the nurse would not observe. Tired?﻿—no, no; I am not tired. I have always watched them when they were ill, all their lives. They never had any nurse in sickness but their mother. Arthur, you know I am not tired. Oh! doctor, perhaps you would order something while he is here, for my son; he has been agitated and anxious, and he is not so strong﻿—not nearly so strong as I am; but, my dear,” said the widow, looking up in her son’s face with a wistful eagerness, “when Susan gets better, all will be﻿—well.”
+She said the last words with a trembling, prolonged sigh. Poor mother, in that very moment she had recalled almost for the first time how far from well everything would be. Her face darkened over piteously as she spoke. She rose up, stung into new energy by this dreadful thought, which had been hitherto mercifully obscured by Susan’s danger. “Let me go back﻿—don’t say anything. Nobody can watch my child but me,” said the heartbroken woman; and once more she looked in her son’s face.
+
+===Chinese===
+
+“我向您担保，凭我的名誉，”文森特推门时，赖德医生抬眼说，轻声招手让他进来，“这一好转，超出了我敢指望的。她大有希望脱险醒来。什么也不能为她做，只有让她绝对安静；您若肯歇息，我太太来守夜——看在病人的分上！”焦急的医生说，一面仍示意文森特上前，眼睛里满是恳求。
+
+“文森特先生有话要告诉您，”利落的小妇人急急地悄声说——她是赖德太太。“不能让他在这里说话。他会吵醒她。把他带走。爱德华，把两个都带走。文森特太太，您得去听听他要说什么。”
+
+“哦，阿瑟！我亲爱的孩子，”母亲抬头望他，眼里含着泪。“是我有话要说呢。我的孩子兴许要好了，阿瑟。哦！我的乖孩子，她到底要好起来了。我们又能有苏珊了。嘘！医生，让我回去吧；有东西动了一下——我想有东西动了一下；兴许她要什么，看护未必留意。累？——不，不；我不累。她们病了一辈子，都是我看的。她们生病从来没请过看护，只有她们的妈妈。阿瑟，你知道我不累。哦！医生，趁他在，给他也开点什么吧，为我儿子；他又激动又焦急，身子不结实——远不如我结实；可是，亲爱的，”寡妇抬头望儿子的脸，眼里是殷切的恳求，“等苏珊好了，一切就都——都好了。”
+
+最后几个字，她说得颤巍巍、拖得长长一声叹息。可怜的母亲，恰恰在说这话的一刻，头一回几乎想了起来：一切离“好了”还差多远。她说话时，脸色凄惨地暗了下去。她站起身，被这个可怕的念头刺出了新的力气——此前它一直被苏珊的危险仁慈地遮着。“让我回去——别说话。除了我，谁也看不好我的孩子，”心碎的女人说；又再一次望进儿子的脸。
+
+===Original===
+
+She wanted to read there what had happened﻿—to ascertain from him, without anyone else being the wiser, all the dreadful particulars which now, in the first relief of Susan’s recovery, had burst into sudden shape upon her sight. “Doctor, we will not detain you; her brother and I will watch my child,” said Mrs. Vincent. The light forsook her eyes as she rose in that new and darker depth of anxiety; her little figure tottered trying to stand as she held out her hand to her son. “You and me﻿—only you and me, Arthur﻿—we must never leave her; though everybody is so kind﻿—” said the minister’s mother, turning with her smile of martyrdom, though her eyes were blind and she could not see them, to Dr. Rider and his wife.
+Vincent took his mother’s hands and put her tenderly back in her chair. “I have good news, too,” he said; “all will be well, mother dear. This man who has wrought us so much trouble is not dead. I told you, but you did not understand it; and he declares that Susan﻿—”
+“Arthur!” cried Mrs. Vincent, with a sharp outcry of alarm and remonstrance. “Oh, God forgive me! I shall wake my child. Arthur! The doctor is very good,” added the widow, looking round upon them always with the instinct of conciliating Arthur’s friends; “and so is Mrs. Rider; but every family has its private affairs,” she concluded, with a wistful, deprecating smile, all the time making signs to Arthur to stop him in his indiscreet revelations. “My dear, you will tell me presently when we are alone.”
+“Ah, mother,” said Vincent, with a suppressed groan, “there is nothing private now in our family affairs. Hush! listen﻿—Susan is cleared; he swears she had nothing to do with it; he swears that she was his daughter’s companion only. Mother! Good heavens! doctor, what has happened? She looks as if she were dying. Mother! What have I done? I have killed her with my good news.”
+“Hush, hush﻿—she has fainted﻿—all will come right; let us get her away,” cried Dr. Rider under his breath. Between them the two young men carried her out of the room, which Mrs. Rider closed after them with a certain triumph. The widow was not in so deep a faint but the fresher air outside and the motion revived her. It was more a sudden failing of her faculties in the height of emotion than actual insensibility. She made a feeble effort to resist and return into Susan’s room. “You will wake her,” said Dr.
+
+===Chinese===
+
+她要在那里读出发生了什么——不惊动任何人，从他这里查明那些可怕的细节；如今，在苏珊初现好转的第一阵宽慰里，那些细节猛地在她眼前现出了形。“医生，不留您了；她哥哥同我来守我的孩子，”文森特太太说。她在这一重更新、更黑的焦虑里站起身，眼中的光散了；小身个摇摇欲坠，把手伸向儿子。“你和我——只有你和我，阿瑟——我们永远不能离开她；虽然人人都这样好——”牧师的母亲说着，转向赖德医生夫妇，带着她殉道者的笑，虽然她眼已昏花，看不清他们。
+
+文森特握住母亲的双手，温存地把她按回椅子里。“我也有好消息，”他说；“一切都会好的，亲爱的妈妈。这个给我们惹了这么多祸的人没有死。我说过了，只是您没听明白；他声明苏珊——”
+
+“阿瑟！”文森特太太发出一声尖利的惊呼。“哦，上帝恕罪！我要吵醒我的孩子了。阿瑟！医生人很好，”寡妇又添一句，环顾他们，始终本能地要拢住阿瑟的朋友们；“赖德太太也是；只是家家都有自己的私事，”她下了结论，带着恳求告铙的微笑，一面连连向阿瑟打手势，拦住他不知轻重的话头。“亲爱的，等会儿咱们单独时再说。”
+
+“唉，妈妈，”文森特压着一声呻吟说，“我们家的事，如今再没有什么私事了。嘘！听着——苏珊洗清了；他起誓说这事与她无干；他起誓说她只是他女儿的女伴。妈妈！老天！医生，出了什么事？她的样子像在死去。妈妈！我做了什么？我的好消息把她杀死了。”
+
+“嘘，嘘——她晕过去了——会缓过来的；把她拾出去，”赖德医生压着嗓子喊。两个年轻人把她架出房间，赖德太太随后关上门，带着几分得胜。寡妇晕得不深，外面的新气与挪动便唤她回了魂。那与其说是真正的昏迷，不如说是情绪顶点里官能的骤然失灵。她虚弱地挣着要回苏珊的房间。“你要吵醒她了，”赖德
+
+===Original===
+
+Rider in her ear; and the poor mother sank back in their arms, fixing her wistful misty eyes, in which everything swam, upon her son. Her lips moved as she looked at him, though he could not hear her say a word; but the expression in her face, half awakened only from the incomprehension of her swoon, was not to be mistaken or resisted. Vincent bent down over her, and repeated what he had said as he carried her to another room. “Susan is safe﻿—Susan is innocent. It is all over; mother, you understand me?” he said, repeating it again and again. Mrs. Vincent leaned back upon his shoulder with a yielding of all her fatigued frame and worn-out mind. She understood him, not with her understanding as yet, but with her heart, which melted into unspeakable relief and comfort without knowing why. She closed her eyes in that wonderful consciousness of some great mercy that had happened to her; the first time she had closed them voluntarily for many nights and days. When they laid her down on the bed which had been hurriedly prepared for her, her eyes were still closed, and tears stealing softly out under the lids. She could not break out into expressions of thankfulness﻿—the joy went to her heart.
+Dr. Rider thought it judicious to leave her so, and retired from the bedside with Vincent, not without some anxious curiosity in his own mind to hear all “the rights” of the matter. Perhaps the hum of their voices, quietly though they spoke, aroused her from her trance of silent gratitude. When she called Arthur faintly, and when they both hurried to her, Mrs. Vincent was sitting up in her bed wiping off the tears from her cheeks. “Arthur dear,” said the widow, “I am quite sure Dr. Rider will understand that what he has heard is in the strictest confidence; for to be sure,” she continued, with a faint smile breaking over her wan face, “nobody could have any doubt about my Susan. It only had to be set right﻿—and I knew when my son came home he would set it right,” said Mrs. Vincent, looking full in Dr. Rider’s face. “It has all happened because I had not my wits about me as I ought to have had, and was not used to act for myself; but when my son came back﻿—Arthur, my own boy, it was all my fault, but I knew you would set it right﻿—and as for my Susan, nobody could have any doubt; and you will both forgive your poor mother.
+
+===Chinese===
+
+医生在她耳边说；可怜的母亲瘫回他们臂弯，把那双泪雾蒙矇、万物皆在其中的殷切眼睛，钉在儿子脸上。她望着他，唇在动，他却听不见一个字；可她脸上那副才从昏迷的懵懂里半醒过来的神情，错认不得，也违逆不得。文森特俯向她，抱她去另一间屋时，把话又重复了一遍。“苏珊安全了——苏珊是清白的。都结束了；妈妈，您听懂了吗？”他一遍又一遍地说。文森特太太偎在他肩上，疲惫的身与耗竭的心一齐缴了械。她懂了，还不是用理解，是用心——那颗心在不知所以中，化作了说不出的宽慰与安帖。她在“一场大恩已临到我”的奇妙自觉里合上了眼；许多个日夜以来，这是她头一回自愿合眼。等他们把她放倒在那张匆匆铺好的床上，她的眼还闭着，泪水从眼脸下悄悄渗出。她迸不出感恩的话——那欢喜直灌进心里去了。
+
+赖德医生觉得就让她这样最好，同文森特一起从床边退开，心里不免也焦灼地好奇，想听听这件事的“全部情由”。也许正是他们低语的嗡嗡声，把她从无言感激的出神里唤了回来。她轻声唤阿瑟，两人赶紧过去，见文森特太太已在床上坐起，拭着颊上的泪。“亲爱的阿瑟，”寡妇说，“我敢肯定，赖德医生明白他听到的一切须严守秘密；因为，说真的，”她接着说，苍白的脸上泛起一丝淡淡的笑，“谁也不可能怀疑我的苏珊。只消把它摆正——我就知道，我儿子一回家，自会把它摆正，”文森特太太说，直望着赖德医生的脸。“这一切发生，都因为我当时没像该有的那样心里有数，也不惯自己拿事；可我儿子回来了——阿瑟，我的乖孩子，全是我的错，可我就知道你会把它摆正——至于我的苏珊，谁也不可能怀疑；你们两个都会宽恕你们可怜的妈妈。
+
+===Original===
+
+I don’t mind saying this before the doctor,” she repeated again once more, looking in his face; “because he has seen us in all our trouble, and I am sure we may trust Dr. Rider; but, my dear, you know our private affairs are not to be talked of before strangers﻿—especially,” said the widow, with a long trembling sigh of relief and comfort, “when God has been so good to us, and all is to be well.”
+The two young men looked at each other in silence with a certain awe. All the dreadful interval which had passed between this Sunday afternoon and the day of Susan’s return, had been a blank to Mrs. Vincent so far as the outer world was concerned. Her daughter’s illness and danger had rapt her altogether out of ordinary life. She took up her burden only where it had dropped off from her in the consuming anxiety for Susan’s life and reason, in which all other fears had been lost. Just at the point where she had forgotten it, where she had still faced the world with the despairing assumption that all would be right when Arthur returned, she bethought herself now of that frightful shadow which had never been revealed in its full horror to her eyes. Now that Arthur’s assurance relieved her heart of that, the widow took up her old position instinctively. She knew nothing of the comments in the newspapers, the vulgar publicity to which poor Susan’s story had come. She wanted to impress upon Dr. Rider’s mind, by way of making up for her son’s imprudence, that he was specially trusted, and that she did not mind speaking before him because he had seen all their trouble. Such was the poor mother’s idea as she sat upon the bed where they had carried her, wiping the tears of joy from her wan and worn face. She forgot all the weary days that had come and gone. She took up the story just at the point where she, after all her martyrdom and strenuous upholding of Arthur’s cause, had suddenly sunk into Susan’s sickroom and left it. Now she reappeared with Arthur’s banner once more in her hands﻿—always strong in that assumption that nobody could doubt as to Susan, and that Arthur had but to come home to set all right. Dr. Rider held up his warning finger when he saw Vincent about to speak. This delusion was salvation to the widow.
+“But I must go back to Susan, doctor,” said Mrs. Vincent. “If she should wake and find a stranger there!﻿—though Mrs. Rider is so kind.
+
+===Chinese===
+
+当着医生的面说这话，我不介意，”她又望着他的脸，重复了一遍；“因为他见过我们所有的难处，我信得过赖德医生；可是，亲爱的，你知道，我们的私事不能当着生人谈——尤其，”寡妇说着，发出一声长长颤抖的、宽慰安帖的叹息，“在上帝这样恩待我们、一切都将好起来的时候。”
+
+两个年轻人无言对望，带着几分敬畏。从苏珊归来的那一天到这个星期日下午，中间那段可怕的时光，对外面的世界而言，在文森特太太是一片空白。女儿的病与险，把她整个人摄出了日常的生活。她只在担子脱落的地方重新拾起它——那时对苏珊性命与神智的噬心焦虑，吞掉了一切别的恐惧。恰恰在她把它忘掉的地方——她仍以绝望的臆断面对着世界：等阿瑟回来，一切自会摆正——此刻她重新想起了那道她从未看清全部狰狞的可怖暗影。如今阿瑟的保证把它从她心上卸了下来，寡妇本能地回到了她的旧阵地。报上的议论、可怜苏珊的故事落到的那份庸俗的公开，她一概不知。她只想让赖德医生明白——算是弥补儿子的不谨慎——他受了特别的信任，她肯当着他说话，因为他见过他们全部的难处。这便是可怜的母亲坐在那张他们抬她去的床上、拭去枯槁脸上欢喜的泪时的念头。那些熬过的漫长日子，她全忘了。她把她的故事，恰恰从她受难到底、苦苦撑着阿瑟的名声、骤然倒进苏珊病房的那个断点接起。此刻她重现，手中又擎着阿瑟的大旗——始终坚信：谁也不会疑苏珊，阿瑟只消回家，万事自正。见文森特要开口，赖德医生竖起了警示的手指。这份错觉，于寡妇是救赎。
+
+“可我必须回到苏珊身边去，医生，”文森特太太说。“万一她醒来，见旁边是个生人！——虽然赖德太太这样好。
+
+===Original===
+
+But I am much stronger than I look﻿—watching never does me any harm; and now that my mind is easy﻿—People don’t require much sleep at my time of life. And, Arthur, when my dear child sees me, she will know that all is well﻿—all is well,” repeated the widow, with trembling lips. “I must go to Susan, doctor; think if she should wake!”
+“But she must not wake,” said Dr. Rider; “and if you stay quietly here she will not wake, for my wife will keep everything still. You will have a great deal to do for her when she is awake and conscious. Now you must rest.”
+“I shall have a great deal to do for her? Dr. Rider means she will want nursing, Arthur,” said Mrs. Vincent, “after such an illness; but she might miss me even in her sleep, or she might﻿—”
+“Mother, you must rest, for Susan’s sake; if you make yourself ill, who will be able to take care of her?” said Vincent, who felt her hand tremble in his, and saw with how much difficulty she sustained the nervous shivering of her frame. She looked up into his face with those anxious eyes which strove to read his without being able to comprehend all the meanings there. Then the widow turned with a feminine artifice to Dr. Rider.
+“Doctor, if you will bring me word that my child is still asleep﻿—if you will tell me exactly what you think, and that she is going on well,” said Mrs. Vincent; “you are always so kind. Oh, Arthur, my dear boy,” cried the widow, taking his hand and caressing it between her own, “now that he is gone, tell me. Is it quite true?﻿—is all well again? but you must never bring in Susan’s name. Nobody must have it in their power to say a word about your sister, Arthur dear. And, oh, I hope you have been prudent and not said anything among your people. Hush! he will be coming back; is it quite true, Arthur? Tell me that my dear child has come safe out of it all, and nothing has happened. Tell me! Oh, speak to me, Arthur dear!”
+“It is quite true,” said Vincent, meeting his mothers eyes with a strange blending of pity and thankfulness. He did not say enough to satisfy her. She drew him closer, looking wistfully into his face. The winter afternoon was darkening, the room was cold, the atmosphere dreary. The widow held her son close, and fixed upon him her anxious inquiring eyes. “It is quite true, Arthur! There is nothing behind that you are hiding from me?”
+
+===Chinese===
+
+可我比看上去结实得多——守夜从来不伤我；如今心里安了——到我这个年纪，本来也睡不了多少。还有，阿瑟，等我亲爱的孩子看见我，她就知道一切都好了——一切都好了，”寡妇嘴唇发颤，又重复一遍。“我必须去苏珊那儿，医生；想想万一她醒了！”
+
+“可她不能醒，”赖德医生说；“您安安静静待在这里，她就不会醒，我太太会把一切保持静谧。等她醒来、有了知觉，您有大把的事要为她做。现在您必须休息。”
+
+“我有大把的事要为她做？赖德医生的意思是她要人护理，阿瑟，”文森特太太说，“这样一场病之后；可她睡着也可能会找我，或者她可能会——”
+
+“妈妈，为了苏珊，您也必须休息；您若累垮了，谁来照看她？”文森特说；他感到她的手在他手里发抖，也看见她支撑那一身神经性的战栗多么吃力。她抬眼望他的脸，那双焦灼的眼睛竭力要读他的眼睛，却读不全里面的意思。随后寡妇带着女性的心计，转向赖德医生。
+
+“医生，您若肯去带个信，说我孩子还睡着——您若肯把您的判断原原本本告诉我，说她情形很好，”文森特太太说；“您一向这样好。哦，阿瑟，我亲爱的孩子，”寡妇喊着，拉过他的手，夹在自己两手中间爱抚，“现在他走了，告诉我。是真的吗？——一切又都好了？只是你万万不可再提苏珊的名字。谁也不许有那个本事，说你妹妹一个字，亲爱的阿瑟。还有，哦，我望你谨慎了，没在你的人中间说过什么。嘘！他要回来了；是真的吗，阿瑟？告诉我，我亲爱的孩子平平安安从那一切里出来了，什么都没有发生。告诉我！哦，跟我说呀，亲爱的阿瑟！”
+
+“是真的，”文森特说，迎住母亲的眼睛，怜悯与感激奇异地交融。他说得不够，不能叫她满足。她把他拉近，殷殷望他的脸。冬日的下午沉入昏暗，屋里冷了，空气凄凉。寡妇搂紧儿子，把焦灼探询的眼睛钉在他身上。“是真的，阿瑟！没有什么瞒在后头，瞒着我？”
+
+===Original===
+
+she said, with her lips almost touching his cheek, and her wistful eyes searching his meaning. “Oh, my dear boy, don’t hide anything from me. I am able to bear it, Arthur. Whatever it is, I ought to know.”
+“What I have told you is the simple truth, mother,” said Vincent, not without a pang. “He has made a declaration before the magistrates﻿—”
+Mrs. Vincent started so much that the bed on which she sat shook. “Before the magistrates!” she said, with a faint cry. Then after a pause﻿—“But, thank God, it is not here, Arthur, nor at Lonsdale, nor anywhere where we are known. And he said that﻿—that﻿—he had never harmed my child? Oh, Arthur, Arthur﻿—your sister!﻿—that she should ever be spoken of so! And he was not killed? I do not understand it, my dear. I cannot see all the rights of it; but it is a great comfort to have you to myself for a moment, and to feel as if perhaps things might come right again. Hush! I think the doctor must be coming. Speak very low. My dear boy, you don’t mean it, but you are imprudent; and, oh, Arthur, with a troublesome flock like yours you must not commit yourself! You must not let your sister’s name be talked of among the people. Hush, hush, I hear the doctor at the door.”
+And the widow put her son away from her, and leant her head upon her hands instead of on his shoulder. She would not even let the doctor suppose that she had seized that moment to inquire further, or that she was anything but sure and confident that all was going well.
+“She is in the most beautiful sleep,” said the enthusiastic doctor, “and Nettie is by her. Now, Mrs. Vincent, here is something you must take; and when you wake up again I will take you to your daughter, and I have very little doubt you will find her on the fair way for recovery﻿—recovery in every sense,” added Dr. Rider, incautiously; “twice saved﻿—and I hope you will have no more of such uneasiness as you have suffered on her behalf.”
+“Indeed, I have had very little uneasiness with my children,” said Mrs. Vincent, drawing up her little figure on the bed. “Susan never had a severe illness before. When she came here first she was suffering from a﻿—a bad fright, doctor. I told you so at the time; and I was so weak and so alarmed, Arthur dear, that I fear Dr. Rider has misunderstood me.
+
+===Chinese===
+
+她说，嘴唇几乎贴上他的面颊，殷切的眼睛搜索着他的意思。“哦，好孩子，什么也别瞒我。我受得住，阿瑟。无论是什么，我都该知道。”
+
+“我告诉您的，就是简单的实情，妈妈，”文森特说，不无一阵刺痛。“他在治安法官面前作了一份声明——”
+
+文森特太太惊得那样厉害，连她坐的床都摇了。“在治安法官面前！”她轻轻惊呼。顿了顿，又说——“可是，感谢上帝，不在这儿，阿瑟，不在朗斯代尔，不在任何认得我们的地方。他说了——说——他从未伤害过我的孩子？哦，阿瑟，阿瑟——你的妹妹！——她竟被人这样议论！还有他没有死？我不明白了，亲爱的。这里头的情由我看不全；可这一刻能同你单独在一起，觉得事情兴许又能好起来，已是莫大的安慰。嘘！医生怕是来了。说轻声点。好孩子，你不是有意的，可你不知轻重；还有，哦，阿瑟，你那群羊这么难缠，你可千万不能授人以柄！千万不能让你妹妹的名字在那些人嘴里传。嘘，嘘，我听见医生在门口了。”
+
+寡妇把儿子推开，把头从他的肩上挪到自己的手上。她连医生也不肯让他疑心：她曾抓住那一刻追问过什么，或她对一切向好有过半分不确定。
+
+“她睡得香极了，”热忱的医生说，“奈蒂守着她。好了，文森特太太，有一样东西您必须服；等您再醒来，我就带您去见女儿；她正走在康复的大道上——从一切意义上康复——我毫不怀疑，”赖德医生又欠考虑地补上一句，“两度获救——但愿您再不用为她受这样的悬心了。”
+
+“说真的，我的孩子们从来没叫我操过什么心，”文森特太太说，在床上挺了挺小身个。“苏珊从前没生过重病。她初来的时候，是受了一场——一场大惊吓，医生。我当时就这么说的；而我那时又虚弱又惊惶，亲爱的阿瑟，只怕赖德医生误会了我。
+
+===Original===
+
+When one is not much used to illness,” said the mother, with her pathetic Jesuitry, “one thinks there never was anything so bad as one’s own case, and I was foolish and upset. Yes, I will take it, doctor. Now that I am easy in my mind, I will take anything you please; and you will let me know if she wakes, or if she stirs. Whatever happens, you will let me know that moment? Arthur, you will see that they let me know.”
+The doctor promised, anxiously putting the draught into her hands: he would have promised any impossible thing at the moment, so eager was he to get her persuaded to rest.
+“I have not talked so much for﻿—I wonder how long it is?” said the widow, with a faint smile. “Oh, Arthur dear, I feel as if somehow a millstone had been on my heart, and God had taken it off. Doctor, it is﻿—it is﻿—all your doing, under Providence,” said the little woman, looking full in his face. Perhaps she believed it﻿—at least she meant him to believe so. She swallowed the draught he gave her with that smile upon her face, and laid down her throbbing head in the quietness and darkness. “Go with the doctor, Arthur dear,” she said, denying the yearning in her heart to question her son farther, lest Dr. Rider might perhaps suppose all was not so well as she said; “and, oh be sure to tell me the very moment that Susan wakes?” She watched them gliding noiselessly out of the room, two dark figures, in the darkness. She lay down alone, throbbing all over with thrills of pain, which were half pleasure. She began to be conscious again of her own body and life; and the wistful curiosity that possessed her was not strong enough to neutralise the positive unmistakable joy. Susan was recovering. Susan was innocent. What trouble could there be heavy enough to take away the comfort out of words like these!
+“Now she will sleep. Mr. Vincent, I congratulate you on having such pure blood in your veins; not robust, you know, but far better﻿—such sweet, perfect health as one rarely meets with nowadays,” said the doctor, under his breath, with professional enthusiasm; “all the better for your sister that she came of such a stock. My wife, now, is another example﻿—not robust, as I say﻿—natures delicately organised, but in such exquisite adjustment, and with such elasticity! Mrs. Vincent will go to sleep like a baby, and wake able for﻿—anything that God may please to send her,” said Dr.
+
+===Chinese===
+
+“人不惯生病，”母亲带着她那凄婉的耶稣会士做派说，“总觉得自己的病是最重的；我那时又傻又乱。好，我服，医生。如今心里安了，您给什么我服什么；她一醒、一动，您都要知会我。无论出什么事，您都即刻知会我，好不好？阿瑟，你要盯住，叫他们知会我。”
+
+医生答应了，急急把药水递到她手里：那一刻为了劝她安歇，办不到的事他也肯答应。
+
+“我许久没说这么多话了——不知有多久了？”寡妇说，挂一丝淡笑。“哦，亲爱的阿瑟，我觉得好像心头压着一块磨盘，上帝把它挪走了。医生，这是——这是——全亏了您，在上帝的安排之下，”小妇人说着，直望他的脸。也许她真信——至少她有心叫他信。她把那剂药就着脸上的笑咽了下去，把悸动的头安放进寂静与黑暗。“跟医生去吧，亲爱的阿瑟，”她说，压下心里还想追问儿子的渴望，只怕赖德医生疑心一切并不像她说的那样好；“还有，哦，务必：苏珊一醒，那一刻就告诉我？”她望着他们悄悄滑出房间——黑暗中两条黑影。她独自躺下，浑身一阵阵悸痛，那痛里一半是甜。她重新觉出了自己的身体与性命；占据她的那点殷切的好奇，压不倒那份实实在在、错不了的欢喜。苏珊在好转。苏珊是清白的。还有什么祸事重得起来，能夺走这样两句话里的安慰呢！
+
+“这下她要睡了。文森特先生，恭喜您有这样纯正的血液——不算强健，您知道，可比强健好得多——这样甜美完善的健康，如今少见，”医生压着嗓子说，带着职业的热忱；“她出自这样的门庭，对她也是好事。我太太就是另一个例证——也如我所说，不算强健——组织纤细的天性，可调配得这样精妙，弹性又这样好！文森特太太会像婴孩一样睡去，醒来便承受得了——上帝乐于降给她的一切，”赖德
+
+===Original===
+
+Rider with reverence. “They will both sleep till tomorrow if all goes well. Hush!﻿—Well, I may be absurd, for neither of them could hear us here; but still it is best to err on the safe side.”
+“But Susan﻿—you are not deceiving us﻿—Susan is﻿—” said Vincent, with sudden alarm.
+“She is asleep,” said Dr. Rider; “and, if I can, I will remain till she wakes; it is life or death.”
+They parted thus﻿—the doctor to the little room below-stairs, where Vincent’s dinner awaited him, and the young minister himself to his own room, where he went into the darkness with a kind of bewildered uncertainty and incomprehension of the events about him. To think that this day, with all its strange encounters and unexpected incidents, was Sunday, as he suddenly remembered it to be﻿—that this morning he had preached, and this evening had to preach again, completed in Vincent’s mind the utter chaos and disturbance of ordinary life. It struck him dumb to remember that by-and-by he must again ascend the pulpit, and go through all his duties. Was he an impostor, doing all this mechanically? He debated the question dully in his own mind, as he sat too much bewildered to do anything else in the dark in his bedchamber, pondering with a certain confused gravity and consolation over all that had happened. But faculties, which are confused by sudden comfort and relief, are very different from faculties obscured and confounded by suffering. He sat vaguely in the dark, wondering over his strange position. This morning, even in the height of his despair, he had at least some idea what he was going to do in that pulpit of Salem. It was a sacrifice﻿—a martyrdom to accomplish﻿—a wild outcry and complaint to pour forth to the world. This evening he sat wasting the precious moments in the soft darkness, without knowing a word of what he was to say﻿—without being able to realise the fact, that by-and-by he should have to go out through the sharp air echoing with church-bells﻿—to see once more all those watchful faces turned upon him, and to communicate such instruction as was in him to his flock. A sense of exhaustion and satisfaction was in Vincent’s heart. He sat listless in a vague comfort and weariness, his head throbbing with the fumes of his past excitement, yet not aching. It was only now that he realised the rolling off from his head of this dark cloud of horror and shame.
+
+===Chinese===
+
+医生虔敬地说。“顺利的话，母女俩都要一觉睡到明天。嘘！——也好，我这是傻了，她们在这儿谁也听不见；可稳妥总归不会错。”
+
+“可是苏珊——您没有哄我们——苏珊她——”文森特猛然惊慌起来。
+
+“她睡着了，”赖德医生说；“可以的话，我要守到她醒；这是生死攸关。”
+
+他们就这样分手——医生去楼下那间小屋，文森特的晚饭在那里候着；年轻的牧师自己回房，走进黑暗，带着一种恍惚的不定，对周遭的事象全然不能领会。想起这一整天——连同它种种奇遇与不测——竟是星期天，他猛然记起——想起今早他讲过道，今晚还得再讲——寻常生活在文森特心里彻底成了混沌与崩乱。想到过一会儿他还得再登讲坛、把职分一一履行，他哑然了。他是个骗子么，机械地做这一切？他昏昏地在心里辩着这个问题，坐得太迷惑，别的什么也做不了，在那间黑卧室里，带着某种混乱的郑重与安慰，把发生的一切掂了又掂。可是，被骤然的宽慰与解脱搅乱的官能，同被苦难遮蔽、搅昏的官能，是大不相同的。他恍惚坐在黑暗里，惊叹自己奇特的处境。今天早晨，哪怕在绝望的顶点，他至少还知道要上塞勒姆那座讲坛讲什么。那是一场牺牲——一场要完成的殉道——一腔要向世界倾倒的狂呼与控诉。今晚他却坐在温柔的黑暗里虚掷着宝贵的时刻，不知道要说的一个字——不能设想这个事实：过一会儿他就得穿过响彻教堂钟声的凛冽空气走出去——再去面对那一双双警觉的眼睛，再向他的羊群传讲他里面装着的教训。文森特心里是一阵耗竭与满足。他无精打采地坐着，泡在一片朦胧的安逸与倦怠里，头还在往日亢奋的余烟中悸动，却不疼了。直到此刻他才觉出，那团恐怖与耻辱的黑云，从他的头上滚开了。
+
+===Original===
+
+Susan was recovering﻿—Susan was innocent. He became aware of the facts much in the same way as his mother became aware of them ere she dropped to sleep in the blessed darkness of the adjoining room. Confused as he was, with his brain still full of the pulsations of the past, he was so far conscious of what had happened. He sat in his reverie, regardless of the time, and everything else that he ought to have attended to. The little maid came and knocked at his door to say his dinner had been waiting for an hour, and he answered, “Yes; he was coming,” but sat still in the darkness. Then the landlady herself, compunctious, beginning to feel the thrills of returning comfort which had entered her house, came tapping softly to say it was near six, and wouldn’t Mr. Vincent take something before it was time for chapel? Mr. Vincent said “Yes” again, but did not move; and it was only when he heard the church-bells tingling into the night air that he got up at last, and, stealing first to the door of Susan’s room, where he ascertained that she still slept, and then to his mother’s, where he could hear her soft regular breathing in the darkness, he went away in an indescribably exalted condition of mind to Salem and his duty. There is a kind of weakness incident to excitement of mind and neglect of body, which is akin to the ecstatic state in which men dream dreams and see visions. Vincent was in that condition tonight. He was not careful what anybody would say or think; he no longer pictured to himself the upturned faces in Salem, all conscious of the tragedy which was connected with his name. The sense of deliverance in his heart emancipated him, and gave a contrary impulse to his thoughts. In the weakness of an excited and exhausted frame, a certain gleam of the ineffable and miraculous came over the young man. He was again in the world where God stoops down to change with one touch of His finger the whole current of man’s life﻿—the world of childhood, of genius, of faith; that other world, dark sphere of necessity and fate, where nothing could stay the development into dread immortality of the obstinate human intelligence, and where dreary echoes of speculation still questioned whether any change were possible in heart and spirit, or if saving souls were a mere figure of speech, floated away far off over his head, a dark fiction of despair.
+
+===Chinese===
+
+苏珊在好转——苏珊是清白的。他获知这两件事的方式，同他母亲在隔壁那间蒙福的黑暗里入睡前的获知，几乎一样。他心里仍乱，脑中仍满漾着往日的搏动，但事已如此，他是明白的。他坐在遐想里，忘了时间，忘了他该照应的一切。小女仆来叩门，说他的晚饭已候了一个钟头，他应了声“就来”，人还坐在黑暗里。随后房东太太亲自来了，心里过意不去，也初初尝到那重新渗进宅子的安慰的悸动，轻轻敲门说快六点了，文森特先生不去礼拜堂之前，要不要用点什么？文森特先生又应了声“好”，却没有动；直到教堂的钟声叮泠泠荡进夜的空气，他才起身，先蹑到苏珊门口探得她仍睡着，又到母亲门口，听见她在黑暗里匀细的呼吸，这才怀着一种无可名状的亢奋心境，往塞勒姆、往他的职分去了。心智亢奋、身体怠忽的人，会生一种虚弱，近于人类做梦见异象的迷狂之境。文森特今晚就在那境界里。他不再计较谁会说什么、想什么；不再想象塞勒姆里那一张张仰起的脸——全都晓得与他名字相连的那场悲剧。心里的解脱感解放了他，给了他的思绪一个反向的冲力。在这亢奋而耗竭的躯体的虚弱里，一种不可言说、近乎奇迹的光，漫上了年轻人。他又回到了那个上帝俯身、只消一指便拨转人一生命运的世界——童年的世界，天才的世界，信心的世界；另一个世界——那必然与命运的黑暗球域，在那里，顽执的人类理智任什么也拦不住它长成可怖的不朽，在那里，思辨的阴冷回声仍在追问：心灵与精神可有一丝改变的可能，拯救灵魂莫非只是一句修辞——它远远地从他头顶飘散了，一段绝望的黑色虚构。
+
+===Original===
+
+In this state of mind he went back to the pulpit where, in the morning, he had thrilled his audience with all those wild complications of thought which end in nothing. Salem was again crowded﻿—not a corner of the chapel remained unfilled; and again, many of the more zealous members were driven out of their seats by the influx of the crowd. Vincent, who had no sermon to preach, and nothing except the fullness that was in his heart to say, took up again his subject of the morning. He told his audience with the unpremeditated skill of a natural orator, that while Reason considered all the desperate chances, and concluded that wonderful work impossible, God, with the lifting of His countenance, with the touch of His power, made the darkness light before Him, and changed the very earth and heavens around the wondering soul. Lifted out of the region of reasonableness himself, he explained to his astonished audience how Reason halts in her conclusions, how miracle and wonder are of all occurrences the most natural, and how, between God and man, there are no boundaries of possibility. It was a strange sermon, without any text or divisions, irregular in its form, sometimes broken in its utterance; but the man who spoke was in a “rapture”﻿—a state of fasting and ecstasy. He saw indistinctly that there were glistening eyes in the crowd, and felt what was somewhat an unusual consciousness﻿—that his heart had made communications to other hearts in his audience almost without his knowing it; but he did not observe that nobody came to the vestry to congratulate him, that Tozer looked disturbed, and that the deacons averted their benign countenances. When he had done his work, he went home without waiting to talk to anybody﻿—without, indeed, thinking any more of Salem﻿—through the crowd, in the darkness, passing group after group in earnest discussion of the minister. He went back still in that exalted condition of mind, unaware that he passed Mrs. Tozer and Phoebe, who were much disposed to join him﻿—and was in his own house sooner than most of his congregation. All within was quiet, lost in the most grateful and profound stillness. Sleep seemed to brood over the delivered house. Vincent spoke to the doctor, who still waited, and whose hopes were rising higher and higher, and then ate something, and said his prayers, and went to rest like a child.
+
+===Chinese===
+
+就带着这副心肠，他回到讲坛——早晨，就在这里，他曾以那些终归于空的狂乱思绪，令满场震颤。塞勒姆又满了——礼拜堂一个角落也不曾空着；热心的会友中，又有好些被涌入的人流挤出了座位。文森特没有讲章可讲，除了满心的充实，无话可备，便接过了早晨的题目。他以天生演说家不假思索的技艺，告诉他的听众：当理性权衡着一切绝境的可能、断定那奇妙的工作万难成就时，上帝只消抬起圣颜、一触祂的大能，黑暗便在祂面前化为光明，惊愕的灵魂四围，天地为之改换。他自己既已被抬出理性的疆域，便向他愕然的听众讲解：理性如何在结论前驻足；奇迹与神异，如何在万事中最属自然；上帝与人之间，可能性的疆界又如何荡然无存。那是一篇古怪的道，没有经文，没有分题，形式不合规矩，语时时而中断；但讲道的人正处在“迷狂”里——一种禁食与出神的状态。他模糊地看见人群里的莹莹泪眼，感到一种颇为不常有的自觉——他的心，几乎不等他知道，已向听众的心作了交流；可他没有留意：没有人到小会议室来贺他；托泽神色不安；执事们掉开了他们慈祥的面孔。讲完了他的工，他便回家，不等同谁交谈——实在说，也再没想塞勒姆——穿过人群，穿过黑暗，一组一组擦身而过的人正热烈议论着牧师。他回去时仍怀着那副亢奋的心境，没觉出自己掠过了托泽太太和菲比——她们本很想同他结伴——竟比他大部分的会众还先到了家。门内一片安静，沉浸在最深切的感激与安谧里。睡眠仿佛伏在这获救的宅子上空。文森特同仍在守候、希望愈涨愈高的医生说了几句话，吃了点东西，作了祷告，便像个孩子一样安息了。
+
+===Original===
+
+The family, so worn out with labour, and trial, and sorrow, slept profoundly under the quiet stars. Those hard heavens, from which an indifferent God saw the Innocents murdered and made no sign, had melted into the sweet natural firmament, above which the great Father watches unwearied. The sudden change was more than mere deliverance to the young Nonconformist. He slept and took rest in the sweet surprise and thankfulness of his soul. His life and heart, still young and incapable of despair, had got back out of hard anguishes and miseries which no one could soften, to the sweet miraculous world in which circumstances are always changing, and God interferes forever.
+
+===Chinese===
+
+这一家人，被劳顿、试炼与忧伤耗尽了，在静静的星天下沉沉睡去。那些冷硬的天——一位漠然的上帝在其下看着无辜者被杀而不置一词——已融化为甘美的自然穹苍，伟大的父亲在它之上不倦地守望。对这位年轻的非国教徒，这场骤变不只是拯救。他在灵魂甜美的惊喜与感恩里，睡去，歇息。他的生命与心，尚年轻、尚不知绝望为何物，已从无人能软化的惨痛与悲惨里脱身，回到了那个甘美的奇迹世界——在那里，境遇永远在变，上帝永远干预。
 
 ## XXX / 三十
 ===Original===
@@ -5522,179 +5206,6 @@ The poor minister felt very conscious of the fact, but could not help it. He was
 ===Chinese===
 
 可怜的牧师自己也分明觉出来了，却没法子。那个星期五晚上回到家，被那些轻慢与委屈的小小毒箭刺得火辣辣的，他一时想把它丢进火里，从头再写；可是来不及了：而这正是托泽寄予厚望的那门「课」的开头。文森特在这篇铺排极工的成品末尾添了几句锋利的话收束——他自己心里也明白，这几句救不了它；随后他告诉母亲，当晚不去托泽家拜访了，主意改了——她只当他使性子。文森特太太回到苏珊房里时，实在冤枉了亚瑟；那屋里，情形又一次显得很不妙。这多难的一周，就这样到了头。
-
-## XXXIX / 三十九
-===Original===
-
-The next day dawned amid the agitations natural to such a crisis of affairs. Almost before it was daylight, before Susan had woke, or the young stranger stirred upon her sofa, Miss Smith, troubled and exemplary, had returned to see after her charge. Miss Smith was in a state of much anxiety and discomfort till she had explained to Mrs. Vincent all the strange circumstances in which she found herself; and the widow, who had ventured to rise from Susan’s side, and had been noiselessly busy putting the room in order, that her child might see nothing that was not cheerful and orderly when she woke, was not without curiosity to hear, and gladly took this opportunity, before even Arthur was stirring, to understand, if she could, the story which was so connected with that of her children. She ventured to go into the next room with Miss Smith, where she could hear every movement in the sick-chamber. The widow found it hard to understand all the tale. That Mrs. Hilyard was Mildmay’s wife, and that it was their child who had sought protection of all the world from Susan Vincent, whom the crimes of her father and mother had driven to the very verge of the grave, was so hard and difficult to comprehend, that all the governess’s anxious details of how little Alice first came into her hands, of her mother’s motives for concealing her from Colonel Mildmay, even of the ill-fated flight to Lonsdale, which, instead of keeping her safe, had carried the child into her father’s very presence﻿—and all the subsequent events which Miss Smith had already confided to the minister, fell but dully upon the ears of Susan’s mother. “*Her* daughter﻿—and *his* daughter﻿—and she comes to take refuge with *my* child,” said the widow, with a swelling heart. Mrs. Vincent did not know what secret it was that lay heavy on the soul of the desperate woman who had followed her last night from Grove Street, but somehow, with a female instinct, felt, though she did not understand, that Mrs. Hilyard or Mrs. Mildmay, whatever her name might be, was as guilty in respect to Susan as was her guilty husband﻿—the man who had stolen like a serpent into the Lonsdale cottage and won the poor girl’s simple heart. Full of curiosity as she was, the widow’s thoughts wandered off from Miss Smith’s narrative; her heart swelled within her with an innocent triumph; the good had overcome the evil.
-
-===Chinese===
-
-第二天在这样的危机里自然而然的一片激动中破晓了。天还没大亮，苏珊还没醒，沙发上那个年轻的外乡人还没有动弹，史密斯小姐已经又忧心忡忡、又克尽职守地回来看顾她的被监护人来了。史密斯小姐心里又焦急又别扭，非得把她落到这步田地的一切离奇情由向文森特太太说明白不可；寡妇呢——她大着胆子从苏珊床边起身，一直在不出声地收拾屋子，好让孩子醒来时看见的件件都齐整明快——听这故事也不是不好奇，便乐得趁亚瑟还没起来的当口，把这件同她儿女们牵扯得这样深的事情弄个明白。她大着胆子随史密斯小姐进了隔壁房间，那边病房里一点动静也听得见。寡妇听这故事，听得实在吃力。希利亚德太太竟是米尔德梅的妻子，而他们那个孩子，普天之下偏偏投奔苏珊·文森特来求庇护——这孩子的父母造下的罪孽，把苏珊逼到了坟墓的边上——这件事又硬又难，实在叫人转不过弯来；所以这位家庭女教师怎样焦心地细讲小爱丽丝起初如何到她手里，孩子母亲为什么瞒着米尔德梅上校，乃至那趟倒毒的朗斯代尔之行——非但没保住孩子平安，反倒把孩子径直送到了父亲眼皮底下——以及史密斯小姐早已向牧师吐露过的后话种种，落在苏珊母亲的耳朵里，都显得隔膜而沉闷。「她的女儿——又是他的女儿——偏偏跑到我的孩子这儿来避难，」寡妇心口发胀地说。文森特太太并不知道，昨夜从格罗夫街一路跟她来的那个绝望女人，灵魂上究竟压着什么秘密；可是不知怎么，凭着女性的直觉，她觉出——虽然说不明白——这位希利亚德太太也好，米尔德梅太太也罢，不管她姓什么，在对苏珊的罪责上，同她那有罪的丈夫是一样有份的——那人像条蛇似的溜进朗斯代尔的小屋，骗取了可怜姑娘那颗单纯的心。寡妇尽管满心好奇，心思却从史密斯小姐的叙述上飘开了；她心里涨满一种天真的得胜。善战胜了恶。
-
-===Original===
-
-This child, over whom its father and mother had fought with so deadly a struggle, had flown for protection to Susan, whom that father and mother had done their utmost to ruin and destroy. They had not succeeded, thank God! Through the desert and the lions the widow’s Una had come victorious, stretching her tender virgin shield over this poor child of passion and sorrow. While Miss Smith maundered through the entire history, starting from the time when Miss Russell married Colonel Mildmay, the widow’s mind was entirely occupied with this wonderful victory of innocence over wickedness. She forgot the passionate despair of the mother whose child did not recognise her. She began immediately to contrive, with unguarded generosity, how Susan and she, when they left Carlingford, should carry the stranger along with them, and nurse her clouded mind into full development. Mrs. Vincent’s trials had not yet taught her any practical lessons of worldly wisdom. Her heart was still as open as when, unthinking of evil, she admitted the false Mr. Fordham into her cottage, and made a beginning of all the misery which seemed now, to her sanguine heart, to be passing away. She went back to Susan’s room full of this plan﻿—full of tender thoughts towards the girl who had chosen Susan for her protector, and of pride and joy still more tender in her own child, who had overcome evil. It was, perhaps, the sweetest solace which could have been offered, after all her troubles, to the minister’s mother. It was at once a vindication of the hard “dealings” of Providence, and of that strength of innocence and purity, in which the little woman believed with all her heart.
-The minister himself was much less agreeably moved when he found the governess in possession of his sitting-room. Anything more utterly vexatious could hardly have occurred to Vincent than to find this troubled good woman, herself much embarrassed and disturbed by her own position, seated at his breakfast-table on this eventful morning. Miss Smith was as primly uncomfortable as it was natural for an elderly single woman, still conscious of the fact that she was unmarried, to be, in an absolute tête-à-tête with a young man. She, poor lady, was as near blushing as her grey and composed non-complexion would permit.
-
-===Chinese===
-
-这个孩子，他的父母为他打得那样你死我活，如今飞来向苏珊求庇护——正是这对父母，为毁掉苏珊使尽了一切手段。他们没有得逞，感谢上帝！穿过荒漠和狮群，寡妇的尤娜得胜而归，把她温柔的处女的盾，张开罩住了这个激情与悲哀结成的苦命孩子。史密斯小姐絮絮地从头讲起，从拉塞尔小姐嫁给米尔德梅上校那阵子讲起，寡妇的心思却整个被这桩清白战胜邪恶的奇迹占满了。她忘了那位母亲——她的孩子认不得她——那如焚的绝望。她当场就冒冒失失地慷慨盘算起来：等她们离开卡灵福德时，怎样把这个外乡人也一并带上，把她昏昧的心智调养到豁然开朗。文森特太太经历的种种磨难，至今没教会她半点涉世的精明。她的心还是那样不设防，同当初不疑有他、把那个假福德姆先生让进自家小屋时一模一样——一切灾祸都是从那时候开的头，而在她这颗乐天的心看来，如今这一切仿佛正在消散。她满怀着这个盘算回到苏珊房里——满怀着对那个挑中苏珊做保护人的姑娘的柔情，更满怀着一层更柔的自豪与欢喜：她自己的孩子战胜了邪恶。这也许正是历尽忧患之后，上天赐给牧师母亲的最甜的安慰。它一下子替天意那些严酷的「处置」做了辩白，也替清白与纯洁的力量做了辩白——这小妇人对此素来是全心相信的。
-牧师本人看见家庭女教师占了他的起居室，心里的滋味可远远没有这样受用。对文森特来说，几乎再没有比这更叫人窝火的事了：在这个多事的早晨，这位好心的、被自己的处境弄得又窘又乱的女人，竟坐在了他的早餐桌旁。史密斯小姐拘拘谨谨地浑身不自在——一个上了年纪的老小姐，心里还惦着自己未嫁的身份，同一个年轻男人面对面单独相处，自然是这副样子。她，可怜的人，那张灰扑扑、素来镇定的脸上，已经红到了它能容许的限度。
-
-===Original===
-
-She moved uneasily in her seat, and made tremulous explanations, as Vincent, who was too young and inexperienced to be absolutely uncourteous, took his place opposite to her. “I am sure I feel quite an intruder,” said poor Miss Smith; “but your mother, Mr. Vincent, and little Alice﻿—and indeed I did not know I was to be left here alone. It must seem so odd to you to find a lady﻿—dear, dear me! I feel I am quite in the way,” said the embarrassed governess; “but Mrs. Mildmay will be here presently. I know she will be here directly. I am sure she would have come with me had she known. But she sat up half the night hearing what I had to tell her, and dropped asleep just in the morning. She is wonderfully changed, Mr. Vincent﻿—very, very much changed. She is so nervous﻿—a thing I never could have looked for. I suppose, after all, married ladies, however much they may object to their husbands, can’t help feeling a little when anything happens,” continued Miss Smith, primly; “and there is something so dreadful in such an accident. How do you think it can have happened? Could it be his groom, or who could it be? but I understand he is getting better now?”
-“Yes, I believe so,” said Vincent.
-“I am so glad,” said Miss Smith, “not that if it had been the will of Providence.﻿—I would make the tea for you, Mr. Vincent, if you would not think it odd, and I am sure Mrs. Mildmay will be here directly. They were in a great commotion at Grange Lane. Just now, you know, there is an excitement. Though she is not a young girl, to be sure it is always natural. But for that I am sure they would all have come this morning; but perhaps Mr. Fordham﻿—”
-“Not any tea, thank you. If you have breakfasted, I will have the things removed. I have only one sitting-room, you perceive,” said the minister, rather bitterly. He could not be positively uncivil﻿—his heart was too young and fresh to be rude to any woman; but he rang the bell with a little unnecessary sharpness when Miss Smith protested that she had breakfasted long before. Her words excited him with a touch beyond telling. He could not, would not ask what was the cause of the commotion in Grange Lane; but he walked to the window to collect himself while the little maid cleared the table, and, throwing it open, looked out with the heart beating loud in his breast. Were these the bells of St.
-
-===Chinese===
-
-她在座位上不安地挪动，颤颤地做着解释；文森特——他到底年轻，历练浅，还做不出十足的失礼——在她对面坐了下来。「我实在觉得自己是闯进来了，」可怜的史密斯小姐说；「可是您母亲，文森特先生，还有小爱丽丝——说实在的，我不知道会把我一个人留在这儿。您看见一位女客，一定觉得蹊跷极了——哎呀呀！我觉得我实在碍事，」这位窘迫的家庭女教师说；「不过米尔德梅太太马上就来了。我知道她立刻就到。她要是早知道，准会同我一起来的。可她坐了半夜听我说那些事，天亮才眯着。她变得厉害极了，文森特先生——变得非常、非常厉害。她那样神经紧张——我从前怎么也想不到。我看哪，做太太的，不管对丈夫怎么样不满意，出了事情，总免不了要动一动心，」史密斯小姐端端正正地说；「况且这样一桩祸事，又实在吓人。您想这究竟是怎么出的？会是他马厩里的人干的，还能是谁呢？不过我听说他现在好起来了？」
-「是，我听说好些了，」文森特说。
-「那我真高兴，」史密斯小姐说，「当然，那也得看是不是天意。——要不我来给您沏茶吧，文森特先生，您别见怪的话；米尔德梅太太我保准立刻就到。格兰奇巷那边乱成了一团。您知道，眼下正有一桩热闹。她虽说不是年轻姑娘了，这种事到底总是人之常情。要不为这个，他们今天早晨准都过来了；不过也许福德姆先生——」
-「不用茶了，谢谢。您要是用过早餐了，我就叫人撤下去。您看，我只有这一间起居室，」牧师说，话音里带着点辛酸。他做不出真正的不客气——他的心还太年轻、太鲜活，对哪个女人也粗暴不起来；可是史密斯小姐连声说她早就用过早饭之后，他拉铃的时候，那声响里带着一点不必要的急躁。她的话在他心上搔着说不出的一下。他不能、也不肯问格兰奇巷那场忙乱是为了什么；小女仆收拾桌子的时候，他走到窗前去定神，一把推开窗，向外望去，心在胸腔里咚咚地跳。那些是圣罗克的钟
-
-===Original===
-
-Roque’s chiming into the ruddy sunny air with a confused jangle of joy? It was a saint’s day, no doubt﻿—a festival which the perpetual curate took delight in proclaiming his observance of; or﻿—if it might happen to be anything else, what was that to the minister of Salem, who had so many other things on his mind? As he looked out a cab drove rapidly up to the door﻿—a cab from which he saw emerge Mrs. Hilyard and another figure, which he recognised with a start of resentment. What possible right had this man to intrude upon him in this moment of fate? The minister left the window hastily, and stationed himself with a gloomy countenance on the hearthrug. He might be impatient of the women; but Fordham, inexcusable as his intrusion was, had to be met face to face. With a flash of sudden recollection, he recalled all his previous intercourse with the stranger whose name was so bitterly interwoven with the history of the last six months. What had he ever done to wake so sharp a pang of dislike and injury in Vincent’s mind? It was not for Susan’s sake that her brother’s heart closed and his countenance clouded against the man whose name had wrought her so much sorrow. Vincent had arrived at such a climax of personal existence that Susan had but a dim and secondary place in his thoughts. He was absorbed in his own troubles and plans and miseries. On the eve of striking out for himself into that bitter and unknown life in which his inexperienced imagination rejected the thought of any solace yet remaining, what malicious influence brought this man here?
-They came in together into the room, “Mrs. Mildmay and Mr. Fordham”﻿—not Mrs. Hilyard: that was over; and, preoccupied as the minister was, he could not but perceive the sudden change which had come over the Back Grove Street needlewoman. Perhaps her despair had lasted as long as was possible for such an impatient spirit. She came in with the firm, steady step which he had observed long ago, before she had begun to tremble at his eye. Another new stage had commenced in her strange life. She went up to him without any hesitation, clear and decisive as of old.
-“I am going away,” she said, holding out her hand to him, “and so I presume are you, Mr. Vincent. I have come to explain everything and see your mother. Let me see your mother. Mr. Fordham has come with me to explain to *you*.
-
-===Chinese===
-
-在红艳艳的晴空里叮叮当当地乱响着欢声么？想必是个圣徒节——那位常驻牧师最爱标榜自己恪守的节期；再不然——倘若碰巧是别的什么，那又与塞勒姆的牧师何干？他心上压着许许多多别的事呢。他正望着，一辆马车飞快地驶到门口——车上下来的是希利亚德太太，还有另一个人影，他一见，憎恶地一怔。这个人有什么权利，偏偏在他命运攸关的时刻闯到他面前来？牧师急忙离开窗口，一脸阴沉地在炉毯上站定了。对女人们他尽可以不耐烦；可是福德姆——哪怕他的闯来再不可原谅——却必须面对面地见。他忽然记起同这个陌生人打过的一切交道，那名字同这半年的历史苦涩地绞在一起。他到底做过什么，叫文森特心里起这样尖利的憎恶与创痛？不是为了苏珊——她哥哥的心才不为这个人关闭，脸才不为这个人阴沉，虽然正是这名字给苏珊带来了那许多苦楚。文森特此刻的自我已经涨到了极处，苏珊在他心里只占一个模糊的、次要的位置。他整个儿陷在自己的烦恼、盘算和苦难里。他正要只身闯进那片苦涩未知的生涯——以他不谙世事的天真，认定那里再容不得半点慰藉——在这节骨眼上，是什么恶毒的力量把这个人引了来？
-两个人一道进了屋，「米尔德梅太太和福德姆先生」——不再是希利亚德太太：那一页翻过去了；牧师虽然满腹心事，也不能不着出后格罗夫街那位做针线的女人身上起的突变。也许她的绝望，在那样一副烈性子里，已经熬到了头。她迈着一贯坚实沉稳的步子走进来——那是他很久以前见过的步子，比她开始在他目光下发抖的时日早得多。她那奇异的人生又翻开了新的一页。她毫不犹豫地径直走到他跟前，同从前一样明快决断。
-「我要走了，」她说，向他伸出手来，「我想您也要走了，文森特先生。我是来把一切说明白、见一见您母亲的。让我见见您母亲。福德姆先生陪我一道来，是要向您解释。
-
-===Original===
-
-They think in Grange Lane that it is only a man who can speak to a man,” she went on, with the old movement of her thin lips; “and that now I have come to life again, I must not manage my own affairs. I am going back to society and the world, Mr. Vincent. I do not know where you are going, but here is somebody come to answer for me. Do they accept bail in a court of honour? or will you still hold a woman to her parole? for it must be settled now.”
-“Why must it be settled now?” said Vincent. He had dropped her hand and turned away from her with a certain repugnance. She had lost her power over him. At that moment the idea of being cruel, tyrannical to somebody﻿—using his power harshly, balancing the pain in his own heart by inflicting pain on another﻿—was not unagreeable to the minister’s excited mind. He could have steeled himself just then to bring down upon her all the horrible penalties of the law. “Why must it be settled?” he repeated; “why must you leave Carlingford? I will not permit it.” He spoke to her, but he looked at Fordham. The stranger was wrapped in a large overcoat which concealed all his dress. What was his dress, or his aspect, or the restrained brightness in his eyes to the minister of Salem? But Vincent watched him narrowly with a jealous inspection. In Fordham’s whole appearance there was the air of a man to whom something was about to happen, which aggravated to the fever-point the dislike and opposition in Vincent’s heart.
-“I will be answerable for Mrs. Mildmay,” said Fordham, with an evident response on his side to that opposition and dislike. Then he paused, evidently perceiving the necessity of conciliation. “Mr. Vincent,” he continued, with some earnestness, “we all understand and regret deeply the inconvenience﻿—I mean the suffering﻿—that is to say, the injury and misery which these late occurrences must have caused you. I know how well﻿—that is, how generously, how nobly﻿—you have behaved﻿—”
-Here Mr. Fordham came to a pause in some confusion. To express calm acknowledgments to a man for his conduct in a matter which has been to him one of unmitigated disaster and calamity, requires an amount of composure which few people possess when at the height of personal happiness.
-
-===Chinese===
-
-格兰奇巷那边的人认为，只有男人才配同男人说话，」她接着说，薄薄的嘴唇又做出那个旧日的撇动；「认为我如今还了阳，就不该再自己料理自己的事。我要回到社交界和世上去了，文森特先生。我不知道您要去哪里，可这儿有一位来替我作保。荣誉的法庭收不收保人？还是您仍要一个女人守她的假释？因为这事现在就得有个了断。」
-「为什么现在就得有个了断？」文森特说。他放开了她的手，带着几分嫌恶从她面前转过身去。她已经镇不住他了。此时此刻，对什么人残忍一下、专制一下——狠狠使一回自己的权力，把痛加在别人身上来抵自己心上的痛——在牧师那亢奋的心里并非滋味不好。他真能狠下心，把法律那些可怕的刑罚一齐降到她头上。「为什么非了断不可？」他重复道；「为什么您一定要离开卡灵福德？我不答应。」他是对她说话，眼睛却望着福德姆。那陌生人裹在一件宽大的外套里，把周身的衣着遮得严严实实。他的衣着、他的仪表、他眼睛里那克制着的光彩，与塞勒姆的牧师何干？可是文森特带着醋意细细地打量他。福德姆通身上下有一股气派——一个马上就要有什么大喜事临头的人的气派——这股气派把文森特心里的憎恶与敌意煽到了沸点。
-「米尔德梅太太，由我担保，」福德姆说，那边的心思显然也起了同样的敌意与憎恶。说到这儿他顿住，显然觉出有打圆场的必要。「文森特先生，」他接着说，带着几分恳切，「我们大家都明白，也深感遗憾，这些不便——我是说这番苦楚——也就是说，最近这些事给您带来的伤害和磨难。我知道您表现得多么好——多么宽厚，多么高尚——」
-福德姆先生说到这里，乱了一阵，说不下去了。在一桩于对方纯属飞灾横祸的事情上，心平气和地称谢，这需要多大的镇定——正当个人幸福的极顶，能有这份镇定的人，天下没有几个。
-
-===Original===
-
-The minister drew back, and, with a slight bow, and a restraint which was very natural and not unbecoming in his circumstances, looked on at the confusion of the speaker without any attempt to relieve it. He had offered seats to his visitors, but he himself stood on the hearthrug, dark and silent, giving no assistance in the explanation. He had not invited the explanation﻿—it must be managed now as the others might, without any help from him.
-“I have seen Colonel Mildmay,” continued Mr. Fordham, after a confused pause. “If it can be any atonement to you to know how much he regrets all that has happened, so far as your family is concerned﻿—how fully he exonerates Miss Vincent, who was all along deceived, and who would not have remained a moment with him had she not been forcibly detained. Mildmay declares she met with nothing but respect at his hands,” continued the embarrassed advocate, lowering his voice; “he says﻿—”
-“Enough has been said on the subject,” said Vincent, restraining himself with a violent effort.
-“Yes﻿—I beg your pardon, it is quite true﻿—enough has been said,” cried Fordham, with an appearance of relief. Here, at least, was one part of his difficult mediation over. “Mildmay will not,” he resumed, after a pause, “tell me or anyone else who it was that gave him his wound﻿—that is a secret, he says, between him and his God﻿—and another. Whoever that other may be,” continued Fordham, with a quick look towards Mrs. Mildmay, “he is conscious of having wronged﻿—him﻿—and will take no steps against﻿—him. This culprit, it appears, must be permitted to escape﻿—you think so?﻿—worse evils might be involved if we were to demand﻿—his﻿—punishment. Mr. Vincent, I beg you to take this into consideration. It could be no advantage to you; the innocent shall not suffer﻿—but﻿—the criminal﻿—must be permitted to escape.”
-“I do not see the necessity,” said Vincent between his teeth.
-“No, no,” said Mrs. Mildmay, suddenly. “Escape! who believes in escape? Mr. Vincent knows better. Hush, you are a happy man just now﻿—you are not qualified to judge; but we know better. Escape!﻿—he means from prisons, and suchlike,” she continued, turning to Vincent with a half-disdainful wave of her hand towards her companion. “But you know, and so do I, that there is no escape﻿—not in this world.
-
-===Chinese===
-
-牧师退后一步，微微一躬，带着他那处境里极其自然也并不失身份的克制，冷眼看着说话的人慌乱，全不想替他解围。他让了座给来客，自己却站在炉毯上，阴沉而缄默，在这场解释里一点忙也不帮。解释又不是他请来的——这会儿要怎么解释，由他们自己去想办法。
-「我见过来尔德梅上校了，」福德姆先生乱了一阵之后接着说。「倘若您知道，这一切已经发生的事，就您府上而论，他有多痛心，他对文森特小姐有多彻底地还了清白——她自始至终受了蒙骗，若不是被强行动住，她一一会儿也不会留在他身边——倘若知道这个于您也算一点补偿的话。米尔德梅声明，她在他手里没受过半点轻慢，」这位窘迫的代言人压低了嗓音接着说；「他说——」
-「这个话头已经说得够了，」文森特强压着满腔的火说。
-「是——请原谅，正是——说得够了，」福德姆喊道，一脸如释重负的样子。他这场艰难的调停，至少这一部分过去了。「米尔德梅不肯告诉我，也不肯告诉任何人，是谁给了他那一刀——他说，那是他同他的上帝——同另外一个人之间的秘密。不管那另外一个人是谁，」福德姆朝米尔德梅太太很快地瞥了一眼，接着说，「他自知亏负了——那个人——不会对——那个人——采取任何手段。看来，这个罪人必须放他过去——您也这样看吧？——倘若我们要求——惩办——他，也许会牵出更坏的祸事来。文森特先生，我求您把这一点掂量掂量。这于您没有半点好处；清白的人不该受连累——可是——罪犯——必须放他过去。」
-「我看不出有什么必要，」文森特从牙缝里挤出一句话。
-「不，不，」米尔德梅太太突然开口了。「逃跑！谁信什么逃跑？文森特先生比这明白。嘘——您眼下是个幸福的人——您没资格断案；我们可比您明白。逃跑！——他说的是从监狱里逃出去，诸如此类，」她转向文森特，朝她的同伴半轻蔑地摆了摆手，接着说。「可是您知道，我也知道，逃是逃不掉的——在这个世界上逃不掉。
-
-===Original===
-
-I know nothing about the next,” said the strange woman, curbing once more the flush of excitement which had overpowered her as she spoke﻿—“nothing; neither do you, though you are a priest. But there is enough of retribution here. The criminal﻿—Mr. Vincent﻿—you know﻿—will not escape.”
-She spoke these last words panting, with pauses between, for breath. She was afraid of him again; his blankness, his passive opposition, drove her out of her composure. She put her hands together under her shawl with a certain dumb entreaty, and fixed upon him her eager eyes. They were a strange group altogether. Miss Smith, who had still lingered at the door, notwithstanding Mrs. Mildmay’s imperative gesture of dismissal﻿—out of hearing, but not out of sight﻿—suffered some little sound to escape her at this critical moment; and when her patroness turned round upon her with those dreadful eyes, fled with precipitation, taking refuge in Mrs. Vincent’s room. The table, still covered with its white cloth, stood between that dismayed spectator before she disappeared finally, and the little company who were engaged in this silent conflict. Beside it sat Mrs. Mildmay, with a renewed panic of fear rising in her face. Fordham, considerably disturbed, and not knowing what to say, stood near her buttoning and unbuttoning his overcoat with impatient fingers, anxious to help her, but still more anxious to be gone. The minister stood facing them all, with compressed lips, and eyes which looked at nobody. He was wrapt in a silent dumb resistance to all entreaties and arguments, watching Fordham’s gestures, Fordham’s looks, with a jealous but secret suspicion. His heart was cruel in its bitterness. He for whom Providence had no joys in store, to whom the light was fading which made life sweet, was for this moment superior to the happy man who stood embarrassed and impatient before him; and generous as his real nature was, it was not in him, in this moment of darkness, to let the opportunity go.
-“The innocent have suffered already,” said Vincent, “all but madness, all but death. Why should the criminal escape?﻿—go back into society, the society of good people, perhaps strike someone else more effectually? Why should I betray justice, and let the criminal escape? My sister’s honour and safety are mine, and shall be guarded, whoever suffers. I will not permit her to go.”
-
-===Chinese===
-
-下一个世界的事，我一无所知，」这奇异的女人说，又把方才讲话时烧起来的那阵激动强压了下去——「一无所知；您也一无所知，尽管您是个教士。可单在这个世界里，报应已经够多的了。那个罪人——文森特先生——您知道——逃不掉的。」
-她喘着气说完最后几个字，说一阵，停下来换一口气。她又怕起他来了；他那副漠然、那副消极的抵抗，把她从镇定里逼了出来。她把双手拢在披巾底下，带着一种无言的恳求，把那双急切的眼睛钉在他身上。这一群人真是古怪到了家。史密斯小姐本来还赖在门口——尽管米尔德梅太太打了个不容分说的手势叫她走——听是听不见了，看还看得见——在这个要紧的当口憋不住弄出了一点声响，她的女主人一回身，用那双吓人的眼睛盯住她，她拔脚就逃，一头躲进了文森特太太的屋里。那张还铺着白桌布的桌子，隔着那个吓呆的旁观者——在她终于消失之前——同这一小群正在进行无声角斗的人。桌边坐着米尔德梅太太，脸上又升起一阵新的惊惶。福德姆大大地乱了方寸，不知道说什么好，站在她近旁，焦躁的手指扣上又解开外套的扣子，一心想帮她的忙，更一心想脱身。牧师面对着他们全体站着，抿紧了嘴，眼睛谁也不看。他裹在一团沉默喑哑的抗拒里，抗拒一切恳求与开导，一面带着暗暗的、醋意十足的猜疑，注视着福德姆的一举一动、一颦一笑。他的心在苦毒里变得残忍起来。他——上天不曾为他存留半点欢乐的人，那盏使人生甘美的灯正在他眼前熄灭的人——在这一刻，反倒压倒了那个局促不安、心急火燎地立在他面前的幸福的人；他天性原是宽厚的，可在这黑暗的一刻，他天性里没有放过这个机会的那份狠。
-「清白的人已经受够了，」文森特说，「险些疯了，险些死了。为什么罪人倒要放他过去？——放他回到社交界去，回到好人堆里去，也许更利索地再捅倒哪一个？为什么我要出卖公道，放走罪人？我妹妹的名节和安危就是我的名节和安危，无论谁受苦，都要保全。我不放她走。」
-
-===Original===
-
-“But I offer to be answerable for her appearance,” said Fordham, hastily. “I undertake to produce her if need be. You know me. I am a﻿—a relation of the family. I am a man sufficiently known to satisfy any magistrate. You have no legal right to detain her. What would you have more? Is not my guarantee enough for you?”
-“No,” said Vincent, slowly. The two men stood defiant opposite to each other, contending for this woman, whom neither of them looked at, for whom neither of them cared. She, in the meantime, sat still in an agony of suspense and concealed anguish, with her eyes fixed on Vincent’s face. She knew very well it was not of her that either of the two was thinking; yet it was her fate, perhaps her very life, which hung trembling in the balance. A smothered sighing sob came from her breast. She was silenced for the first time in her life. She had escaped her crime; but all its material consequences, shame and punishment, still hung over her head. After God himself had freed her from the guilt of blood﻿—after the injured man himself had forgiven her﻿—when all was clear for her escape into another life﻿—was this an indignant angel, with flaming sword and averted face, that barred the way of the fugitive? Beyond him, virtue and goodness, and all the fruits of repentance, shone before the eyes which had up to this time seen but little attraction in them﻿—all so sweet, so easy, so certain, if but she were free. Her worn heart sighed to get forth into that way of peace. She could have fallen on her knees before the stern judge who kept her back, and held over her head the cloud of her own ill-doings, but dared not, in her paroxysm of fear and half-despair. A groaning, sighing sob, interrupted and broken, came from her exhausted breast. Just as she had recovered herself﻿—as she had escaped﻿—as remorse and misery had driven her to yearn after a better life, to be cast down again into this abyss of guilt and punishment! She trembled violently as she clasped her poor hands under her shawl. Composure and self-restraint were impossible in this terrible suspense.
-Her cry went to Fordham’s heart; and, besides, he was in desperate haste, and could afford to sink his pride, and make an appeal for once. He made a step forward, and put out his hand with an entreating gesture. “Do you hear her?” he cried, suddenly.
-
-===Chinese===
-
-「可是我担保她随传随到，」福德姆急忙说。「需要的时候，我负责把她带到。您知道我。我是这一家的一门——亲戚。我是个人们熟识的人，足以叫任何一位治安官满意。您没有扣留她的合法权利。您还要怎样？我的担保还不让您放心么？」
-「不，」文森特慢悠悠地说。两个男人针尖对麦芒地站着，为这个女人相争——两个人的眼睛都不看她，两个人心里都没有她。她呢，在这段时间里一动不动地坐着，在悬心的煎熬和压住的剧痛里，一双眼睛死死盯住文森特的脸。她心里明镜似的：两个人心里想的都不是她；可悬在秤上直晃的，偏偏是她的命运，兴许还是她的性命。她胸中憋出一声呜咽似的抽气。她生平头一回没话了。她的罪是脱掉了；可它一切实实的后果——羞辱与刑罚——还悬在她头顶上。上帝亲自洗掉了她手上的血——受害者本人也饶恕了她——她脱身去开始新生活的一切路都亮堂了——莫非这是位震怒的天使，举着火剑、别过脸去，拦住了这逃亡者的去路？在他身后，德行与良善、悔改的一切果实，都在她眼前闪着光——那双迄今为止很少觉得它们可爱的眼睛——一切都那样甜美，那样轻易，那样稳当，只要她能自由。她那颗磨旧了的心叹着要踏上那条平安的路。她几乎要跪倒在这拦路的严峻法官面前——他把那片由她自己的恶行凝成的阴云悬在她头顶——可是在那阵恐惧与半绝望的发作里，她不敢。一声哼哼似的、断断续续的抽气，从她耗尽了的胸膛里挤出来。正当她刚刚缓过来——刚刚脱了身——正当悔恨与苦难逼得她渴慕一种更好的生活，偏又被打回这罪与罚的深渊里去！她把两只可怜的手拢在披巾底下，抖得厉害。在这样的千钧一发里，镇定与自持是做不到的。
-她的哭声传到了福德姆心上；况且他心急如焚，豁得出压下自尊，破例恳求一回。他抢上一步，伸出手来，做出恳求的姿势。「您听见她了么？」他突然喊道。
-
-===Original===
-
-“You have had much to bear yourself; have pity on *her*. Let her off﻿—leave her to God. She has been ill, and will die if you have no mercy. You who are a minister﻿—”
-In his energy his overcoat fell back for a moment; underneath he was in full dress, which showed strangely in that grey spring morning. Vincent turned round upon him with a smile. The young man’s face was utterly pale, white to the lips. The bells were jangling joy in his ears. He was not master of himself. “We detain you, Mr. Fordham; you have other affairs in hand,” he said. “I am a minister only﻿—a Dissenting minister﻿—unworthy to have such an intercessor pleading with me; but you, at least,” cried poor Vincent, with an attempt at sarcasm, “do not want my pity; there is nothing between us that requires explanation. I will arrange with Mrs. Mildmay alone.” He turned away and went to the window when he had spoken. There he stood, with his back to them, listening to the bells of St. Roque’s, as they came and went in irregular breaks upon the wind. His heart was bursting with wild throbs of bitterness and despair; it was all he could do to keep the tumult down, and contain himself in that flush of passion. He turned away from them, and stood gazing out at that tedious window into the blank world. What did it matter? Let her escape if she would﻿—let things go as they might; nothing was of any further importance﻿—certainly on earth﻿—perhaps even in heaven.
-“I will go away﻿—I can do you no good﻿—I should only lose my temper; and time presses,” said Mr. Fordham, with a flush of resentment on his face, as he turned to the anxious woman behind him. What could he do? He could not quarrel with this angry man in his own house on such a day. He could not keep happier matters waiting. He would not risk the losing of his temper and his time at this moment of all others. He went away with a sensation of defeat, which for half an hour materially mitigated his happiness. But he *was* happy, and the happy are indulgent judges both of their own conduct and of others. As for the minister, he was roused again when he saw his rival jump into the cab at the door, and drive off alone down the street, which was lively with the early stir of day. The sun had just broken through the morning clouds, and it was into a ruddy perspective of light that the stranger disappeared as he went off towards Grange Lane.
-
-===Chinese===
-
-「您自己也受了许多苦；怜恤怜恤她吧。放她过去——把她交给上帝。她病了一场，您若不发慈悲，她会死的。您是当牧师的——」
-他说得用力，外套敞开了一霎；底下竟是一身大礼服，在那灰蒙蒙的春晨里显得说不出的怪。文森特回过身来，朝他一笑。年轻人的脸彻底苍白，白到了嘴唇。钟声在他耳边一片片地响着欢。他管不住自己了。「我们耽搁您了，福德姆先生；您手上还有别的事，」他说。「我不过是个牧师——个非国教的牧师——不配劳动这样一位说情的人向我求恳；不过您，至少，」可怜的文森特喊道，讥诮了一下没有讥诮成，「用不着我的怜悯；我们之间没有什么需要解释的。米尔德梅太太的事，我单独同她了结。」说完他就转身走向窗口。他背朝着他们站在那里，听着圣罗克的钟声顺风一阵一阵、断断续续地传来。他的心在狂野的苦楚与绝望的搏动里几乎要裂开；他好不容易才把这场翻腾压下去，在那阵激流的冲刷里把持住自己。他从他们面前转开去，站在那里，从那扇叫人发闷的窗子望着外面空茫茫的世界。有什么要紧呢？她要走就让她走——事情要怎样就怎样——什么都不再要紧了——在这世上自然是如此——兴许在天上也是一样。
-「我走了——我帮不上您什么——再待下去我只会发火；时间又紧，」福德姆先生说，脸上涨起一股怒意，转身对着身后那个焦急的女人。他有什么办法？他不能在今天这样的日子，在这个人的家里同这个怒气冲冲的人吵架。他不能叫那些更喜庆的事等他。他不能在这个节骨眼上，冒火气与工夫两失的危险。他走了，带着一股败下阵来的滋味，这滋味足足有半个钟头，实实在在地冲淡了他的幸福。可他到底是幸福的，而幸福的人无论对自己还是对别人的行为，都是宽厚的裁判。至于牧师，当他看见他的情敌跳上门前的马车、独自一人顺着街道驰去——街上正涨着清晨的头一阵生气——他又被激起来了。太阳刚刚钻出晨云，那陌生人朝格兰奇巷驰去，消失在一片红艳艳的光里。
-命运的对照何其奇异！福德姆匆匆赶下坡去沐日光、赴他那满眼等候着的喜事；托泽——红光里一个家常而实际的身影——却正穿过街，朝牧师家门口走来。文森特又从窗口走开，一阵对自己命运的不耐与不能容受，在心头绞痛，任何心力都压不下去。在卡灵福德曾照亮过他路上的一切不可能的欢乐的光，如今全都熄了，把他撇在黑暗里；而他个人命运里一切比较寒碜的境况，又原封不动地回来了。梦的残骸里只剩下一个塞勒姆；只有当他回过头，才又看见她——这桩琐碎历史里唯一一根悲剧的线——这个女人，她后半生的善恶，都握在他这双复仇的手里。
-
-===Original===
-
-Strange contrast of fate! While Fordham hastened down into the sunshine to all the joy that awaited him there, Tozer, a homely, matter-of-fact figure in the ruddy light, was crossing the street towards the minister’s door. Vincent went away from the window again, with pangs of an impatience and intolerance of his own lot which no strength of mind could subdue. All the gleams of impossible joy which had lighted his path in Carlingford had now gone out, and left him in darkness; and here came back, in undisturbed possession, all the meaner circumstances of his individual destiny. Salem alone remained to him out of the wreck of his dreams; except when he turned back and discovered *her*﻿—the one tragic thread in the petty history﻿—this woman whose future life for good or for evil he held in his avenging hands.
-Mrs. Mildmay was still seated by the table. She had regained command of herself. She looked up to him with gleaming eyes when he approached her. “Mr. Vincent, I keep my parole﻿—I am waiting your pleasure,” she said, never removing her eyes from his face. It was at this moment that Mrs. Vincent, who had from the window of Susan’s chamber seen the cab arrive and go away with some curiosity, came into the room. The widow wanted to know who her son’s visitors were, and what had brought them. She came in with a little eagerness, but was brought to a sudden standstill by the appearance of Mrs. Mildmay. Why was this woman here? what had she to do with the minister? Mrs. Vincent put on her little air of simple dignity. She said, “I beg your pardon; I did not know my son was engaged,” with a curtsy of disapproving politeness to the unwelcome visitor. With a troubled look at Arthur, who looked excited and gloomy enough to justify any uncomfortable imaginations about him, his mother turned away somewhat reluctantly. She did not feel that it was quite right to leave him exposed to the wiles of this “designing woman;” but the widow’s own dignity was partly at stake. All along she had disapproved of this strange friendship, and she could not countenance it now.
-“Your mother is going away,” said Mrs. Mildmay, with a restrained outcry of despair: “is no one to be permitted to mediate between us? You are a man and cruel; you are in trouble, and you think you will avenge yourself. No, no﻿—I don’t mean what I say. Your son is a﻿—a true knight, Mrs.
-
-===Chinese===
-
-米尔德梅太太还坐在桌边。她已经恢复了自制。他走近时，她抬起一双发亮的眼睛望着他。「文森特先生，我守着我的假释——我听候您的发落，」她说，一双眼始终不离他的脸。也就在这时，文森特太太进来了——她从苏珊病房的窗口，怀着几分好奇，看见那辆马车到了又走了。寡妇想知道儿子的客人是谁，来做什么。她带着一点急切走进来，却被米尔德梅太太的模样钉在了原地。这个女人怎么在这儿？她同牧师有什么相干？文森特太太端出了她那小小的、朴素的尊严。「请原谅；我不知道我儿子有客，」她朝那位不受欢迎的客人行了个含着不满的礼。她忧虑地看了亚瑟一眼——他那副亢奋阴沉的样子，足够叫人对起任何不安的猜想来——然后有些恋恋不舍地转身走开。她觉得就这样把儿子撂给这个「有心计的女人」摆布，未免不妥；可是寡妇自己的体面也有一半押在上面。她向来就不赞成这段古怪的交情，此刻更不能认可它。
-「您母亲要走了，」米尔德梅太太喊道，那绝望压在一声抽噎底下；「就许没有一个人来为我们居中调停么？您是个男人，心肠狠；您遭了难，就想找人报仇。不，不——我不是这个意思。您的儿子是位——真正的骑士，文森特
-
-===Original===
-
-Vincent; I told you so before. He will never be hard upon a woman: if I had not known that, why should I have trusted him? I came back, as he knows, of my own will. Don’t go away; I am willing you should know﻿—the whole,” said the excited woman, with a sudden pause, turning upon Vincent, her face blanching into deadly whiteness﻿—“the whole﻿—I consent; let her be the judge. Women are more cruel than men; but I saved her daughter﻿—I am willing that she should hear it all.”
-She sat down again on the seat from which she had risen. A certain comfort and relief stole over her face. She was appealing to the general heart of humanity against this one man who knew her secret. It might be hard to hear the story of her own sin﻿—but it was harder to be under the stifling sway of one who knew it, and who had it in his power to denounce her. She ceased to tremble as she looked at the widow’s troubled face. It was a new tribunal before which she stood; perhaps here her provocations might be acknowledged﻿—her soul acquitted of the burden from which it could never escape. As the slow moments passed on, and the minister did not speak, she grew impatient of the silence. “Tell her,” she said, faintly﻿—it was a new hope which thus awoke in her heart.
-But while Mrs. Mildmay sat waiting, and while the widow drew near, not without some judicial state in the poise of her little figure, to hear the explanation which she felt she was entitled to, Tozer’s honest troubled face looked in at the door. It put a climax upon the confusion of the morning. The good butterman looked on in some surprise at this strange assemblage, recognising dimly the haze of an excitement of which he knew nothing. He was acquainted, to some extent, with the needlewoman of Back Grove Street. He had gone to call on her once at the solicitation of the anxious Brown, who had charge of her district but did not feel himself competent to deal with the spiritual necessities of such a penitent; and Tozer remembered well that her state of mind had not been satisfactory﻿—“not what was to be looked for in a person as had the means of grace close at hand, and attended regular at Salem.”
-
-===Chinese===
-
-太太；我从前就这样告诉过您。他永远不会苛待一个女人：我要不知道这个，我凭什么信得过他？我是自己回来的，他知道。别走；我愿意让您知道——全部，」这激动的女人说，猛地顿住，转向文森特，脸白得没了人色——「全部——我同意；让她来做裁判。女人比男人狠；可我救过她的女儿——我愿意让她听个明白。」
-她又在她方才起身的椅子上坐下了。一层安宁与宽慰悄悄爬上她的脸。她是在向人类共同的心上诉冤，控告这个独独知道她秘密的男人。听人细数自己的罪，也许难堪；可是被一个知道这罪、又能告发她的人捏在手心里透不过气，更难堪。她望着寡妇那张不安的脸，渐渐不抖了。这是一座新的法庭，她站在它面前；也许在这里，她的种种事出有因会得到承认——她的灵魂能卸下那副再也逃不脱的重担。时间一刻一刻地过去，牧师不说话，她受不住这份沉默了。「告诉她吧，」她轻轻地说——一颗新的希望就这样在她心里醒了过来。
-可是，米尔德梅太太坐着等，寡妇迈着步子走近——那小小的身子微微摆出一点公堂上的气派，来听这场她自觉有权听个明白的解释——就在这时，托泽那张忠厚而烦恼的脸在门口探了进来。这给这个乱糟糟的早晨又添了一笔乱中之乱。好心的卖黄油人诧异地望着这一屋子古怪的人，影影绰绰觉出四下里浮动着一场他毫不知情的风波。那后格罗夫街做针线的女人，他多少认得。焦虑的布朗——她管的教区地段归她管，可她自认对付不了这样一位忏悔者的灵性需要——曾经撺掇他去访过她一回；托泽至今记得清楚，她那时的心境就不能叫人满意——「不像一个蒙恩之道近在手边、又常到塞勒姆来听道的人该有的样子。」
-
-===Original===
-
-He thought she must have come at this unlucky moment to get assistance of some kind from the minister﻿—“as if he had not troubles enough of his own,” Tozer said to himself; but the deacon was not disposed to let his pastor be victimised in any such fashion. This, at least, was a matter in which he felt fully entitled to interfere.
-“Good mornin’, ma’am,” said the worthy butterman; “good mornin’, Mr. Vincent﻿—it’s cold, but it’s seasonable for the time of year. What I wanted was a word or two with the pastor, ma’am, if he’s disengaged. It ain’t what I approve,” continued Tozer, fixing his eyes with some sternness upon the visitor, “to take up a minister’s time in the morning when he has the work of a flock on his hands. My business, being such as can’t wait, is different; but them as are in want of assistance, one way or another, which is a thing as belongs to the deacons, have no excuse, not as I can see, for disturbing the pastor. It ain’t a thing as I would put up with,” continued Tozer, with increasing severity; “the charities of the flock ain’t in Mr. Vincent’s hands; it’s a swindling of his time to come in upon him of a morning if there ain’t a good reason; and, as far as I am concerned, it would be enough to shut my heart up again’ giving help﻿—that’s how it would work on me.”
-Mrs. Mildmay was entirely inattentive to the first few words of this address, but the pointed application given by the speaker’s eyes called her attention presently. She gazed at him, as he proceeded, with a gradual lightening of her worn and anxious face. While Mrs. Vincent did all she could, with anxious looks and little deprecatory gestures, to stop the butterman, the countenance of her visitor cleared by one of those strange sudden changes which the minister had noted so often. Her lips relaxed, her eyes gleamed with a sudden flash of amusement. Then she glanced around, seeing with quick observation not only the absurdity of Tozer’s mistake, but the infallible effect it had in changing the aspect of affairs. The minister had turned away, not without a grim, impatient smile at the corner of his mouth. The minister’s mother, shocked in all her gentle politeness, was eagerly watching her opportunity to break in and set the perplexed deacon right. The culprit, who had been on her trial a moment before, drew a long breath of utter relief. Now she had escaped﻿—the crisis was over.
-
-===Chinese===
-
-他想她一定是挑了这个倒霉时辰来找牧师讨什么救助——「倒像他自己的麻烦还不够多似的，」托泽心里说；可这位执事可不能眼看着牧师受这样的糟践。至少这一件事，他自觉有十足的权利出面干涉。
-「早晨好，太太，」这位忠厚的卖黄油人说；「早晨好，文森特先生——天冷，可这个节令也该冷了。我想同牧师说一两句话，太太，要是他得空的话。我一向不赞成，」托泽接着说，把眼睛相当严厉地钉住那位女客，「大清早地占牧师的工夫，他手上压着一群羊呢。我的事，因为耽搁不得，另当别论；可那些要求助济的，这样那样，那是执事们管的，依我看就没有半点理由来搅扰牧师。这样的事我不能容，」托泽接着说，口气越来越重；「羊群的慈善款项不在文森特先生手里；没有正经缘由就大清早闯到他这儿来，那是在剜他的工夫；再说，就我而论，这么一来我的心就关上了，再也不肯施帮衬——搁在我身上就是这个效果。」
-米尔德梅太太起初全没留意这段话，可是说话人眼睛里那一点名堂，不久就把她的注意勾住了。他往下说，她便瞪着他，那张憔悴焦灼的脸渐渐开朗起来。文森特太太使着眼色、做着小小的赔情手势，千方百计想拦住卖黄油人，她这位女客的脸色却起了那种牧师见惯了的突兀的变化。她的嘴唇松开了，眼睛里闪过一道突然觉得好笑的光。接着她扫视四座，以敏捷的观察看出：不仅托泽闹了个天大的误会，而且这误会改换全局的效力万无一失。牧师已经转过身去，嘴角挂着一丝冷冷的、不耐烦的笑。牧师的母亲在温文尔雅里惊得六神无主，正急急瞅着空子想插进去，把那位糊涂执事点拨明白。方才还在受审的那个罪人，长长地、彻彻底底地舒了一口气。这下她脱身了——危机过去了。
-
-===Original===
-
-Her quick spirit rose with a sense of triumph﻿—a sensation of amusement. She entered eagerly into it, leaning forward with eyes that shone and gleamed upon her accuser, and a mock solemnity of attention which only her desperate strain of mind and faculties could have enabled her to assume so quickly. When the butterman came to a pause, Mrs. Vincent rushed in breathlessly to the rescue.
-“Mr. Tozer﻿—Mr. Tozer! this lady is﻿—a﻿—a friend of ours,” cried the minister’s mother, with looks that were much more eloquent of her distress and horror than any words. She had no time to say more, when the aggrieved individual herself broke in﻿—
-“Mr. Tozer knows I have been one of the flock since ever Mr. Vincent came,” said the strange woman. “I have gone to all the meetings, and listened faithfully to the pastor every time he has preached; and would you judge me unworthy of relief because I once came to see him in a morning? That is hard laws; but the minister will speak for me. The minister knows me,” she went on, turning to Vincent, “and he and his mother have been very charitable to a poor woman, Mr. Tozer. You will not exclude me from the Salem charities for this one offence? Remember that I am a member of the flock.”
-“Not a church-member as I know,” said the sturdy deacon﻿—“not meaning no offence, if I’ve made a mistake﻿—one sitting, as far as I remember; but a﻿—lady﻿—as is a friend of Mrs. Vincent’s﻿—”
-Here Tozer paused, abashed but suspicious, not disposed to make any further apology. That moment was enough to drive this lighter interlude from the vigilant soul which, in all its moods, watched what was going on with a quick apprehension of the opportunities of the moment. All her perceptions, quickened as they were by anxiety and fear, were bent on discovering an outlet for her escape, and she saw her chance now. She got up wearily, leaning on the table, as indeed she needed to lean, and looked into Mrs. Vincent’s face: “May I see my child?” she said, in a voice that went to the heart of the widow. The minister’s mother could not resist this appeal. She saw the trembling in her limbs, the anxiety in her eye. “Arthur, I will see to Mrs. Mildmay. Mr. Tozer has something to say to you, and we must not occupy your time,” said the tender little woman, in whose gentle presence there was protection and shelter even for the passionate spirit beside her.
-
-===Chinese===
-
-她那敏捷的心性涨起一股得胜之感——一阵好笑。她一头扎进这场戏，身子前倾，眼睛在她那位控告人身上灼灼地闪，装出一副煞有介事的恭听——若不是她那副心神绷到极限的境地，谁也装不了这么快。卖黄油人话音一落，文森特太太便上气不接下气地抢上去救场。
-「托泽先生——托泽先生！这位女士是——我们的——一位朋友，」牧师的母亲喊道，那副神色比任何言语都更活地说出了她的惊惶与骇怪。她还没来得及多说，那位受屈的当事人自己开了口——
-「托泽先生知道，打文森特先生来的那天起，我就是羊群里的一只，」这奇异的女人说。「各处的聚会我都到，牧师每回讲道我都恭恭敬敬地听；难道因为我有一回大清早来看他，你们就断我不配领救济？这样的章程太苛了；不过牧师会替我说话的。牧师认识我，」她转向文森特接着说，「他同他母亲待一个穷女人一直很大方，托泽先生。你们不至于为了这一回的错处，就把我革出塞勒姆的慈善名册吧？请记住，我是羊群里的一员。」
-「据我所知，不是领圣餐的会友，」这位结实的执事说——「要是我闹了误会，请您别见怪——记得只包过一个座位；不过既是位——女士——又是文森特太太的朋友——」
-托泽说到这里停住了，讪讪的，却仍存着疑心，不打算再赔什么不是。这一点工夫，已足够把这段小小的插科打诨，从那颗警觉的灵魂上驱开——那灵魂无论什么心境，都在睁着眼看这场局面，飞快地掂量着眼前的机会。她的一切知觉，被焦虑与恐惧磨得雪亮，全扑在找一条脱身的门路上，此刻她看见了自己的机会。她倦倦地站起身，撑着桌子——她实在也需要撑着——望着文森特太太的脸：「我可以看看我的孩子么？」她说，那嗓音一直进了寡妇的心底。牧师的母亲挡不住这一声恳求。她看见她四肢的颤抖、眼里的焦灼。「亚瑟，我来照应米尔德梅太太。托泽先生有话同你说，我们不能占你的工夫，」这温存的小妇人说——她那温柔的气场，连她身边这团烈性的魂灵也能得着庇护和荫蔽。
-
-===Original===
-
-Thus the two went away together. If there had ever been any revengeful intention in Vincent’s mind, it had disappeared by this time. He too breathed deep with relief. The criminal had escaped, at least out of his hands. He was no longer compelled to take upon himself the office of an avenger.
-
-===Chinese===
-
-这两个人就这样一同出去了。倘若文森特心里真起过什么复仇的念头，此刻也烟消云散了。他也深深地、深深地舒了一口气。罪犯逃脱了——至少是从他手里逃脱了。他再不必被迫把复仇者的职分担在自己身上了。
 
 ## XXXV / 三十五
 ===Original===
@@ -6158,3 +5669,492 @@ Even in his sleep the uneasy perplexity pursued him;﻿—a matter momentous eno
 ===Chinese===
 
 连睡着了，那不安的困惑还追着他不放；——这是够重大的一件事，虽然除了托泽——他同牧师一样不得安生，唉声叹气、咕咕哝哝地搅得他老婆睡不着；等老婆气冲冲地叫醒他要他说个明白，他又讲不出个所以然——谁也不知道、谁也不疑心。要不要索性拔起锚来，驶上人生那片大海？那海，他在讲道里谈得虽多，这位年轻的非国教牧师却几乎一无所知。寡妇若是知道亚瑟心里正进行着怎样的辩论，她就不会在隔壁暗屋里睁着无眠的眼睛那样安闲地出神了。至于塞勒姆的会众，他们睡得香甜，带着一份慷慨为善、自我陶醉的快意——只除了皮金家，他们正阴谋分裂，眼里已经瞅上了一座空着的禁酒会堂，可以在某位能同文森特分庭抗礼的人主持下，在那里另立一个讲道点。不过得胜的大多数人只把那家禽贩子笑话一场，怀着愉快的期待，盼着明晚的大会，盼着牧师的宽慰与欢喜——他将发现他什么解释都用不着作，只消向慷慨的羊群道谢。好心的人们商量定了，事情完了大家都要留下来同他握手。“因为这就等于重新接纳他，向他伸出团契的右手，”奶品店的布朗太太说，她已经完全站到牧师这一边来了。只有托泽，在他半夜的幻梦里呻吟，搅扰着他那位贤德太太的清睡，疑心到悬在塞勒姆上空的那朵新乌云。因为天亮以前，牧师的主意，最后拿定了。
+
+## XXXIX / 三十九
+===Original===
+
+The next day dawned amid the agitations natural to such a crisis of affairs. Almost before it was daylight, before Susan had woke, or the young stranger stirred upon her sofa, Miss Smith, troubled and exemplary, had returned to see after her charge. Miss Smith was in a state of much anxiety and discomfort till she had explained to Mrs. Vincent all the strange circumstances in which she found herself; and the widow, who had ventured to rise from Susan’s side, and had been noiselessly busy putting the room in order, that her child might see nothing that was not cheerful and orderly when she woke, was not without curiosity to hear, and gladly took this opportunity, before even Arthur was stirring, to understand, if she could, the story which was so connected with that of her children. She ventured to go into the next room with Miss Smith, where she could hear every movement in the sick-chamber. The widow found it hard to understand all the tale. That Mrs. Hilyard was Mildmay’s wife, and that it was their child who had sought protection of all the world from Susan Vincent, whom the crimes of her father and mother had driven to the very verge of the grave, was so hard and difficult to comprehend, that all the governess’s anxious details of how little Alice first came into her hands, of her mother’s motives for concealing her from Colonel Mildmay, even of the ill-fated flight to Lonsdale, which, instead of keeping her safe, had carried the child into her father’s very presence﻿—and all the subsequent events which Miss Smith had already confided to the minister, fell but dully upon the ears of Susan’s mother. “*Her* daughter﻿—and *his* daughter﻿—and she comes to take refuge with *my* child,” said the widow, with a swelling heart. Mrs. Vincent did not know what secret it was that lay heavy on the soul of the desperate woman who had followed her last night from Grove Street, but somehow, with a female instinct, felt, though she did not understand, that Mrs. Hilyard or Mrs. Mildmay, whatever her name might be, was as guilty in respect to Susan as was her guilty husband﻿—the man who had stolen like a serpent into the Lonsdale cottage and won the poor girl’s simple heart. Full of curiosity as she was, the widow’s thoughts wandered off from Miss Smith’s narrative; her heart swelled within her with an innocent triumph; the good had overcome the evil.
+
+===Chinese===
+
+第二天在这样的危机里自然而然的一片激动中破晓了。天还没大亮，苏珊还没醒，沙发上那个年轻的外乡人还没有动弹，史密斯小姐已经又忧心忡忡、又克尽职守地回来看顾她的被监护人来了。史密斯小姐心里又焦急又别扭，非得把她落到这步田地的一切离奇情由向文森特太太说明白不可；寡妇呢——她大着胆子从苏珊床边起身，一直在不出声地收拾屋子，好让孩子醒来时看见的件件都齐整明快——听这故事也不是不好奇，便乐得趁亚瑟还没起来的当口，把这件同她儿女们牵扯得这样深的事情弄个明白。她大着胆子随史密斯小姐进了隔壁房间，那边病房里一点动静也听得见。寡妇听这故事，听得实在吃力。希利亚德太太竟是米尔德梅的妻子，而他们那个孩子，普天之下偏偏投奔苏珊·文森特来求庇护——这孩子的父母造下的罪孽，把苏珊逼到了坟墓的边上——这件事又硬又难，实在叫人转不过弯来；所以这位家庭女教师怎样焦心地细讲小爱丽丝起初如何到她手里，孩子母亲为什么瞒着米尔德梅上校，乃至那趟倒毒的朗斯代尔之行——非但没保住孩子平安，反倒把孩子径直送到了父亲眼皮底下——以及史密斯小姐早已向牧师吐露过的后话种种，落在苏珊母亲的耳朵里，都显得隔膜而沉闷。「她的女儿——又是他的女儿——偏偏跑到我的孩子这儿来避难，」寡妇心口发胀地说。文森特太太并不知道，昨夜从格罗夫街一路跟她来的那个绝望女人，灵魂上究竟压着什么秘密；可是不知怎么，凭着女性的直觉，她觉出——虽然说不明白——这位希利亚德太太也好，米尔德梅太太也罢，不管她姓什么，在对苏珊的罪责上，同她那有罪的丈夫是一样有份的——那人像条蛇似的溜进朗斯代尔的小屋，骗取了可怜姑娘那颗单纯的心。寡妇尽管满心好奇，心思却从史密斯小姐的叙述上飘开了；她心里涨满一种天真的得胜。善战胜了恶。
+
+===Original===
+
+This child, over whom its father and mother had fought with so deadly a struggle, had flown for protection to Susan, whom that father and mother had done their utmost to ruin and destroy. They had not succeeded, thank God! Through the desert and the lions the widow’s Una had come victorious, stretching her tender virgin shield over this poor child of passion and sorrow. While Miss Smith maundered through the entire history, starting from the time when Miss Russell married Colonel Mildmay, the widow’s mind was entirely occupied with this wonderful victory of innocence over wickedness. She forgot the passionate despair of the mother whose child did not recognise her. She began immediately to contrive, with unguarded generosity, how Susan and she, when they left Carlingford, should carry the stranger along with them, and nurse her clouded mind into full development. Mrs. Vincent’s trials had not yet taught her any practical lessons of worldly wisdom. Her heart was still as open as when, unthinking of evil, she admitted the false Mr. Fordham into her cottage, and made a beginning of all the misery which seemed now, to her sanguine heart, to be passing away. She went back to Susan’s room full of this plan﻿—full of tender thoughts towards the girl who had chosen Susan for her protector, and of pride and joy still more tender in her own child, who had overcome evil. It was, perhaps, the sweetest solace which could have been offered, after all her troubles, to the minister’s mother. It was at once a vindication of the hard “dealings” of Providence, and of that strength of innocence and purity, in which the little woman believed with all her heart.
+The minister himself was much less agreeably moved when he found the governess in possession of his sitting-room. Anything more utterly vexatious could hardly have occurred to Vincent than to find this troubled good woman, herself much embarrassed and disturbed by her own position, seated at his breakfast-table on this eventful morning. Miss Smith was as primly uncomfortable as it was natural for an elderly single woman, still conscious of the fact that she was unmarried, to be, in an absolute tête-à-tête with a young man. She, poor lady, was as near blushing as her grey and composed non-complexion would permit.
+
+===Chinese===
+
+这个孩子，他的父母为他打得那样你死我活，如今飞来向苏珊求庇护——正是这对父母，为毁掉苏珊使尽了一切手段。他们没有得逞，感谢上帝！穿过荒漠和狮群，寡妇的尤娜得胜而归，把她温柔的处女的盾，张开罩住了这个激情与悲哀结成的苦命孩子。史密斯小姐絮絮地从头讲起，从拉塞尔小姐嫁给米尔德梅上校那阵子讲起，寡妇的心思却整个被这桩清白战胜邪恶的奇迹占满了。她忘了那位母亲——她的孩子认不得她——那如焚的绝望。她当场就冒冒失失地慷慨盘算起来：等她们离开卡灵福德时，怎样把这个外乡人也一并带上，把她昏昧的心智调养到豁然开朗。文森特太太经历的种种磨难，至今没教会她半点涉世的精明。她的心还是那样不设防，同当初不疑有他、把那个假福德姆先生让进自家小屋时一模一样——一切灾祸都是从那时候开的头，而在她这颗乐天的心看来，如今这一切仿佛正在消散。她满怀着这个盘算回到苏珊房里——满怀着对那个挑中苏珊做保护人的姑娘的柔情，更满怀着一层更柔的自豪与欢喜：她自己的孩子战胜了邪恶。这也许正是历尽忧患之后，上天赐给牧师母亲的最甜的安慰。它一下子替天意那些严酷的「处置」做了辩白，也替清白与纯洁的力量做了辩白——这小妇人对此素来是全心相信的。
+牧师本人看见家庭女教师占了他的起居室，心里的滋味可远远没有这样受用。对文森特来说，几乎再没有比这更叫人窝火的事了：在这个多事的早晨，这位好心的、被自己的处境弄得又窘又乱的女人，竟坐在了他的早餐桌旁。史密斯小姐拘拘谨谨地浑身不自在——一个上了年纪的老小姐，心里还惦着自己未嫁的身份，同一个年轻男人面对面单独相处，自然是这副样子。她，可怜的人，那张灰扑扑、素来镇定的脸上，已经红到了它能容许的限度。
+
+===Original===
+
+She moved uneasily in her seat, and made tremulous explanations, as Vincent, who was too young and inexperienced to be absolutely uncourteous, took his place opposite to her. “I am sure I feel quite an intruder,” said poor Miss Smith; “but your mother, Mr. Vincent, and little Alice﻿—and indeed I did not know I was to be left here alone. It must seem so odd to you to find a lady﻿—dear, dear me! I feel I am quite in the way,” said the embarrassed governess; “but Mrs. Mildmay will be here presently. I know she will be here directly. I am sure she would have come with me had she known. But she sat up half the night hearing what I had to tell her, and dropped asleep just in the morning. She is wonderfully changed, Mr. Vincent﻿—very, very much changed. She is so nervous﻿—a thing I never could have looked for. I suppose, after all, married ladies, however much they may object to their husbands, can’t help feeling a little when anything happens,” continued Miss Smith, primly; “and there is something so dreadful in such an accident. How do you think it can have happened? Could it be his groom, or who could it be? but I understand he is getting better now?”
+“Yes, I believe so,” said Vincent.
+“I am so glad,” said Miss Smith, “not that if it had been the will of Providence.﻿—I would make the tea for you, Mr. Vincent, if you would not think it odd, and I am sure Mrs. Mildmay will be here directly. They were in a great commotion at Grange Lane. Just now, you know, there is an excitement. Though she is not a young girl, to be sure it is always natural. But for that I am sure they would all have come this morning; but perhaps Mr. Fordham﻿—”
+“Not any tea, thank you. If you have breakfasted, I will have the things removed. I have only one sitting-room, you perceive,” said the minister, rather bitterly. He could not be positively uncivil﻿—his heart was too young and fresh to be rude to any woman; but he rang the bell with a little unnecessary sharpness when Miss Smith protested that she had breakfasted long before. Her words excited him with a touch beyond telling. He could not, would not ask what was the cause of the commotion in Grange Lane; but he walked to the window to collect himself while the little maid cleared the table, and, throwing it open, looked out with the heart beating loud in his breast. Were these the bells of St.
+
+===Chinese===
+
+她在座位上不安地挪动，颤颤地做着解释；文森特——他到底年轻，历练浅，还做不出十足的失礼——在她对面坐了下来。「我实在觉得自己是闯进来了，」可怜的史密斯小姐说；「可是您母亲，文森特先生，还有小爱丽丝——说实在的，我不知道会把我一个人留在这儿。您看见一位女客，一定觉得蹊跷极了——哎呀呀！我觉得我实在碍事，」这位窘迫的家庭女教师说；「不过米尔德梅太太马上就来了。我知道她立刻就到。她要是早知道，准会同我一起来的。可她坐了半夜听我说那些事，天亮才眯着。她变得厉害极了，文森特先生——变得非常、非常厉害。她那样神经紧张——我从前怎么也想不到。我看哪，做太太的，不管对丈夫怎么样不满意，出了事情，总免不了要动一动心，」史密斯小姐端端正正地说；「况且这样一桩祸事，又实在吓人。您想这究竟是怎么出的？会是他马厩里的人干的，还能是谁呢？不过我听说他现在好起来了？」
+「是，我听说好些了，」文森特说。
+「那我真高兴，」史密斯小姐说，「当然，那也得看是不是天意。——要不我来给您沏茶吧，文森特先生，您别见怪的话；米尔德梅太太我保准立刻就到。格兰奇巷那边乱成了一团。您知道，眼下正有一桩热闹。她虽说不是年轻姑娘了，这种事到底总是人之常情。要不为这个，他们今天早晨准都过来了；不过也许福德姆先生——」
+「不用茶了，谢谢。您要是用过早餐了，我就叫人撤下去。您看，我只有这一间起居室，」牧师说，话音里带着点辛酸。他做不出真正的不客气——他的心还太年轻、太鲜活，对哪个女人也粗暴不起来；可是史密斯小姐连声说她早就用过早饭之后，他拉铃的时候，那声响里带着一点不必要的急躁。她的话在他心上搔着说不出的一下。他不能、也不肯问格兰奇巷那场忙乱是为了什么；小女仆收拾桌子的时候，他走到窗前去定神，一把推开窗，向外望去，心在胸腔里咚咚地跳。那些是圣罗克的钟
+
+===Original===
+
+Roque’s chiming into the ruddy sunny air with a confused jangle of joy? It was a saint’s day, no doubt﻿—a festival which the perpetual curate took delight in proclaiming his observance of; or﻿—if it might happen to be anything else, what was that to the minister of Salem, who had so many other things on his mind? As he looked out a cab drove rapidly up to the door﻿—a cab from which he saw emerge Mrs. Hilyard and another figure, which he recognised with a start of resentment. What possible right had this man to intrude upon him in this moment of fate? The minister left the window hastily, and stationed himself with a gloomy countenance on the hearthrug. He might be impatient of the women; but Fordham, inexcusable as his intrusion was, had to be met face to face. With a flash of sudden recollection, he recalled all his previous intercourse with the stranger whose name was so bitterly interwoven with the history of the last six months. What had he ever done to wake so sharp a pang of dislike and injury in Vincent’s mind? It was not for Susan’s sake that her brother’s heart closed and his countenance clouded against the man whose name had wrought her so much sorrow. Vincent had arrived at such a climax of personal existence that Susan had but a dim and secondary place in his thoughts. He was absorbed in his own troubles and plans and miseries. On the eve of striking out for himself into that bitter and unknown life in which his inexperienced imagination rejected the thought of any solace yet remaining, what malicious influence brought this man here?
+They came in together into the room, “Mrs. Mildmay and Mr. Fordham”﻿—not Mrs. Hilyard: that was over; and, preoccupied as the minister was, he could not but perceive the sudden change which had come over the Back Grove Street needlewoman. Perhaps her despair had lasted as long as was possible for such an impatient spirit. She came in with the firm, steady step which he had observed long ago, before she had begun to tremble at his eye. Another new stage had commenced in her strange life. She went up to him without any hesitation, clear and decisive as of old.
+“I am going away,” she said, holding out her hand to him, “and so I presume are you, Mr. Vincent. I have come to explain everything and see your mother. Let me see your mother. Mr. Fordham has come with me to explain to *you*.
+
+===Chinese===
+
+在红艳艳的晴空里叮叮当当地乱响着欢声么？想必是个圣徒节——那位常驻牧师最爱标榜自己恪守的节期；再不然——倘若碰巧是别的什么，那又与塞勒姆的牧师何干？他心上压着许许多多别的事呢。他正望着，一辆马车飞快地驶到门口——车上下来的是希利亚德太太，还有另一个人影，他一见，憎恶地一怔。这个人有什么权利，偏偏在他命运攸关的时刻闯到他面前来？牧师急忙离开窗口，一脸阴沉地在炉毯上站定了。对女人们他尽可以不耐烦；可是福德姆——哪怕他的闯来再不可原谅——却必须面对面地见。他忽然记起同这个陌生人打过的一切交道，那名字同这半年的历史苦涩地绞在一起。他到底做过什么，叫文森特心里起这样尖利的憎恶与创痛？不是为了苏珊——她哥哥的心才不为这个人关闭，脸才不为这个人阴沉，虽然正是这名字给苏珊带来了那许多苦楚。文森特此刻的自我已经涨到了极处，苏珊在他心里只占一个模糊的、次要的位置。他整个儿陷在自己的烦恼、盘算和苦难里。他正要只身闯进那片苦涩未知的生涯——以他不谙世事的天真，认定那里再容不得半点慰藉——在这节骨眼上，是什么恶毒的力量把这个人引了来？
+两个人一道进了屋，「米尔德梅太太和福德姆先生」——不再是希利亚德太太：那一页翻过去了；牧师虽然满腹心事，也不能不着出后格罗夫街那位做针线的女人身上起的突变。也许她的绝望，在那样一副烈性子里，已经熬到了头。她迈着一贯坚实沉稳的步子走进来——那是他很久以前见过的步子，比她开始在他目光下发抖的时日早得多。她那奇异的人生又翻开了新的一页。她毫不犹豫地径直走到他跟前，同从前一样明快决断。
+「我要走了，」她说，向他伸出手来，「我想您也要走了，文森特先生。我是来把一切说明白、见一见您母亲的。让我见见您母亲。福德姆先生陪我一道来，是要向您解释。
+
+===Original===
+
+They think in Grange Lane that it is only a man who can speak to a man,” she went on, with the old movement of her thin lips; “and that now I have come to life again, I must not manage my own affairs. I am going back to society and the world, Mr. Vincent. I do not know where you are going, but here is somebody come to answer for me. Do they accept bail in a court of honour? or will you still hold a woman to her parole? for it must be settled now.”
+“Why must it be settled now?” said Vincent. He had dropped her hand and turned away from her with a certain repugnance. She had lost her power over him. At that moment the idea of being cruel, tyrannical to somebody﻿—using his power harshly, balancing the pain in his own heart by inflicting pain on another﻿—was not unagreeable to the minister’s excited mind. He could have steeled himself just then to bring down upon her all the horrible penalties of the law. “Why must it be settled?” he repeated; “why must you leave Carlingford? I will not permit it.” He spoke to her, but he looked at Fordham. The stranger was wrapped in a large overcoat which concealed all his dress. What was his dress, or his aspect, or the restrained brightness in his eyes to the minister of Salem? But Vincent watched him narrowly with a jealous inspection. In Fordham’s whole appearance there was the air of a man to whom something was about to happen, which aggravated to the fever-point the dislike and opposition in Vincent’s heart.
+“I will be answerable for Mrs. Mildmay,” said Fordham, with an evident response on his side to that opposition and dislike. Then he paused, evidently perceiving the necessity of conciliation. “Mr. Vincent,” he continued, with some earnestness, “we all understand and regret deeply the inconvenience﻿—I mean the suffering﻿—that is to say, the injury and misery which these late occurrences must have caused you. I know how well﻿—that is, how generously, how nobly﻿—you have behaved﻿—”
+Here Mr. Fordham came to a pause in some confusion. To express calm acknowledgments to a man for his conduct in a matter which has been to him one of unmitigated disaster and calamity, requires an amount of composure which few people possess when at the height of personal happiness.
+
+===Chinese===
+
+格兰奇巷那边的人认为，只有男人才配同男人说话，」她接着说，薄薄的嘴唇又做出那个旧日的撇动；「认为我如今还了阳，就不该再自己料理自己的事。我要回到社交界和世上去了，文森特先生。我不知道您要去哪里，可这儿有一位来替我作保。荣誉的法庭收不收保人？还是您仍要一个女人守她的假释？因为这事现在就得有个了断。」
+「为什么现在就得有个了断？」文森特说。他放开了她的手，带着几分嫌恶从她面前转过身去。她已经镇不住他了。此时此刻，对什么人残忍一下、专制一下——狠狠使一回自己的权力，把痛加在别人身上来抵自己心上的痛——在牧师那亢奋的心里并非滋味不好。他真能狠下心，把法律那些可怕的刑罚一齐降到她头上。「为什么非了断不可？」他重复道；「为什么您一定要离开卡灵福德？我不答应。」他是对她说话，眼睛却望着福德姆。那陌生人裹在一件宽大的外套里，把周身的衣着遮得严严实实。他的衣着、他的仪表、他眼睛里那克制着的光彩，与塞勒姆的牧师何干？可是文森特带着醋意细细地打量他。福德姆通身上下有一股气派——一个马上就要有什么大喜事临头的人的气派——这股气派把文森特心里的憎恶与敌意煽到了沸点。
+「米尔德梅太太，由我担保，」福德姆说，那边的心思显然也起了同样的敌意与憎恶。说到这儿他顿住，显然觉出有打圆场的必要。「文森特先生，」他接着说，带着几分恳切，「我们大家都明白，也深感遗憾，这些不便——我是说这番苦楚——也就是说，最近这些事给您带来的伤害和磨难。我知道您表现得多么好——多么宽厚，多么高尚——」
+福德姆先生说到这里，乱了一阵，说不下去了。在一桩于对方纯属飞灾横祸的事情上，心平气和地称谢，这需要多大的镇定——正当个人幸福的极顶，能有这份镇定的人，天下没有几个。
+
+===Original===
+
+The minister drew back, and, with a slight bow, and a restraint which was very natural and not unbecoming in his circumstances, looked on at the confusion of the speaker without any attempt to relieve it. He had offered seats to his visitors, but he himself stood on the hearthrug, dark and silent, giving no assistance in the explanation. He had not invited the explanation﻿—it must be managed now as the others might, without any help from him.
+“I have seen Colonel Mildmay,” continued Mr. Fordham, after a confused pause. “If it can be any atonement to you to know how much he regrets all that has happened, so far as your family is concerned﻿—how fully he exonerates Miss Vincent, who was all along deceived, and who would not have remained a moment with him had she not been forcibly detained. Mildmay declares she met with nothing but respect at his hands,” continued the embarrassed advocate, lowering his voice; “he says﻿—”
+“Enough has been said on the subject,” said Vincent, restraining himself with a violent effort.
+“Yes﻿—I beg your pardon, it is quite true﻿—enough has been said,” cried Fordham, with an appearance of relief. Here, at least, was one part of his difficult mediation over. “Mildmay will not,” he resumed, after a pause, “tell me or anyone else who it was that gave him his wound﻿—that is a secret, he says, between him and his God﻿—and another. Whoever that other may be,” continued Fordham, with a quick look towards Mrs. Mildmay, “he is conscious of having wronged﻿—him﻿—and will take no steps against﻿—him. This culprit, it appears, must be permitted to escape﻿—you think so?﻿—worse evils might be involved if we were to demand﻿—his﻿—punishment. Mr. Vincent, I beg you to take this into consideration. It could be no advantage to you; the innocent shall not suffer﻿—but﻿—the criminal﻿—must be permitted to escape.”
+“I do not see the necessity,” said Vincent between his teeth.
+“No, no,” said Mrs. Mildmay, suddenly. “Escape! who believes in escape? Mr. Vincent knows better. Hush, you are a happy man just now﻿—you are not qualified to judge; but we know better. Escape!﻿—he means from prisons, and suchlike,” she continued, turning to Vincent with a half-disdainful wave of her hand towards her companion. “But you know, and so do I, that there is no escape﻿—not in this world.
+
+===Chinese===
+
+牧师退后一步，微微一躬，带着他那处境里极其自然也并不失身份的克制，冷眼看着说话的人慌乱，全不想替他解围。他让了座给来客，自己却站在炉毯上，阴沉而缄默，在这场解释里一点忙也不帮。解释又不是他请来的——这会儿要怎么解释，由他们自己去想办法。
+「我见过来尔德梅上校了，」福德姆先生乱了一阵之后接着说。「倘若您知道，这一切已经发生的事，就您府上而论，他有多痛心，他对文森特小姐有多彻底地还了清白——她自始至终受了蒙骗，若不是被强行动住，她一一会儿也不会留在他身边——倘若知道这个于您也算一点补偿的话。米尔德梅声明，她在他手里没受过半点轻慢，」这位窘迫的代言人压低了嗓音接着说；「他说——」
+「这个话头已经说得够了，」文森特强压着满腔的火说。
+「是——请原谅，正是——说得够了，」福德姆喊道，一脸如释重负的样子。他这场艰难的调停，至少这一部分过去了。「米尔德梅不肯告诉我，也不肯告诉任何人，是谁给了他那一刀——他说，那是他同他的上帝——同另外一个人之间的秘密。不管那另外一个人是谁，」福德姆朝米尔德梅太太很快地瞥了一眼，接着说，「他自知亏负了——那个人——不会对——那个人——采取任何手段。看来，这个罪人必须放他过去——您也这样看吧？——倘若我们要求——惩办——他，也许会牵出更坏的祸事来。文森特先生，我求您把这一点掂量掂量。这于您没有半点好处；清白的人不该受连累——可是——罪犯——必须放他过去。」
+「我看不出有什么必要，」文森特从牙缝里挤出一句话。
+「不，不，」米尔德梅太太突然开口了。「逃跑！谁信什么逃跑？文森特先生比这明白。嘘——您眼下是个幸福的人——您没资格断案；我们可比您明白。逃跑！——他说的是从监狱里逃出去，诸如此类，」她转向文森特，朝她的同伴半轻蔑地摆了摆手，接着说。「可是您知道，我也知道，逃是逃不掉的——在这个世界上逃不掉。
+
+===Original===
+
+I know nothing about the next,” said the strange woman, curbing once more the flush of excitement which had overpowered her as she spoke﻿—“nothing; neither do you, though you are a priest. But there is enough of retribution here. The criminal﻿—Mr. Vincent﻿—you know﻿—will not escape.”
+She spoke these last words panting, with pauses between, for breath. She was afraid of him again; his blankness, his passive opposition, drove her out of her composure. She put her hands together under her shawl with a certain dumb entreaty, and fixed upon him her eager eyes. They were a strange group altogether. Miss Smith, who had still lingered at the door, notwithstanding Mrs. Mildmay’s imperative gesture of dismissal﻿—out of hearing, but not out of sight﻿—suffered some little sound to escape her at this critical moment; and when her patroness turned round upon her with those dreadful eyes, fled with precipitation, taking refuge in Mrs. Vincent’s room. The table, still covered with its white cloth, stood between that dismayed spectator before she disappeared finally, and the little company who were engaged in this silent conflict. Beside it sat Mrs. Mildmay, with a renewed panic of fear rising in her face. Fordham, considerably disturbed, and not knowing what to say, stood near her buttoning and unbuttoning his overcoat with impatient fingers, anxious to help her, but still more anxious to be gone. The minister stood facing them all, with compressed lips, and eyes which looked at nobody. He was wrapt in a silent dumb resistance to all entreaties and arguments, watching Fordham’s gestures, Fordham’s looks, with a jealous but secret suspicion. His heart was cruel in its bitterness. He for whom Providence had no joys in store, to whom the light was fading which made life sweet, was for this moment superior to the happy man who stood embarrassed and impatient before him; and generous as his real nature was, it was not in him, in this moment of darkness, to let the opportunity go.
+“The innocent have suffered already,” said Vincent, “all but madness, all but death. Why should the criminal escape?﻿—go back into society, the society of good people, perhaps strike someone else more effectually? Why should I betray justice, and let the criminal escape? My sister’s honour and safety are mine, and shall be guarded, whoever suffers. I will not permit her to go.”
+
+===Chinese===
+
+下一个世界的事，我一无所知，」这奇异的女人说，又把方才讲话时烧起来的那阵激动强压了下去——「一无所知；您也一无所知，尽管您是个教士。可单在这个世界里，报应已经够多的了。那个罪人——文森特先生——您知道——逃不掉的。」
+她喘着气说完最后几个字，说一阵，停下来换一口气。她又怕起他来了；他那副漠然、那副消极的抵抗，把她从镇定里逼了出来。她把双手拢在披巾底下，带着一种无言的恳求，把那双急切的眼睛钉在他身上。这一群人真是古怪到了家。史密斯小姐本来还赖在门口——尽管米尔德梅太太打了个不容分说的手势叫她走——听是听不见了，看还看得见——在这个要紧的当口憋不住弄出了一点声响，她的女主人一回身，用那双吓人的眼睛盯住她，她拔脚就逃，一头躲进了文森特太太的屋里。那张还铺着白桌布的桌子，隔着那个吓呆的旁观者——在她终于消失之前——同这一小群正在进行无声角斗的人。桌边坐着米尔德梅太太，脸上又升起一阵新的惊惶。福德姆大大地乱了方寸，不知道说什么好，站在她近旁，焦躁的手指扣上又解开外套的扣子，一心想帮她的忙，更一心想脱身。牧师面对着他们全体站着，抿紧了嘴，眼睛谁也不看。他裹在一团沉默喑哑的抗拒里，抗拒一切恳求与开导，一面带着暗暗的、醋意十足的猜疑，注视着福德姆的一举一动、一颦一笑。他的心在苦毒里变得残忍起来。他——上天不曾为他存留半点欢乐的人，那盏使人生甘美的灯正在他眼前熄灭的人——在这一刻，反倒压倒了那个局促不安、心急火燎地立在他面前的幸福的人；他天性原是宽厚的，可在这黑暗的一刻，他天性里没有放过这个机会的那份狠。
+「清白的人已经受够了，」文森特说，「险些疯了，险些死了。为什么罪人倒要放他过去？——放他回到社交界去，回到好人堆里去，也许更利索地再捅倒哪一个？为什么我要出卖公道，放走罪人？我妹妹的名节和安危就是我的名节和安危，无论谁受苦，都要保全。我不放她走。」
+
+===Original===
+
+“But I offer to be answerable for her appearance,” said Fordham, hastily. “I undertake to produce her if need be. You know me. I am a﻿—a relation of the family. I am a man sufficiently known to satisfy any magistrate. You have no legal right to detain her. What would you have more? Is not my guarantee enough for you?”
+“No,” said Vincent, slowly. The two men stood defiant opposite to each other, contending for this woman, whom neither of them looked at, for whom neither of them cared. She, in the meantime, sat still in an agony of suspense and concealed anguish, with her eyes fixed on Vincent’s face. She knew very well it was not of her that either of the two was thinking; yet it was her fate, perhaps her very life, which hung trembling in the balance. A smothered sighing sob came from her breast. She was silenced for the first time in her life. She had escaped her crime; but all its material consequences, shame and punishment, still hung over her head. After God himself had freed her from the guilt of blood﻿—after the injured man himself had forgiven her﻿—when all was clear for her escape into another life﻿—was this an indignant angel, with flaming sword and averted face, that barred the way of the fugitive? Beyond him, virtue and goodness, and all the fruits of repentance, shone before the eyes which had up to this time seen but little attraction in them﻿—all so sweet, so easy, so certain, if but she were free. Her worn heart sighed to get forth into that way of peace. She could have fallen on her knees before the stern judge who kept her back, and held over her head the cloud of her own ill-doings, but dared not, in her paroxysm of fear and half-despair. A groaning, sighing sob, interrupted and broken, came from her exhausted breast. Just as she had recovered herself﻿—as she had escaped﻿—as remorse and misery had driven her to yearn after a better life, to be cast down again into this abyss of guilt and punishment! She trembled violently as she clasped her poor hands under her shawl. Composure and self-restraint were impossible in this terrible suspense.
+Her cry went to Fordham’s heart; and, besides, he was in desperate haste, and could afford to sink his pride, and make an appeal for once. He made a step forward, and put out his hand with an entreating gesture. “Do you hear her?” he cried, suddenly.
+
+===Chinese===
+
+「可是我担保她随传随到，」福德姆急忙说。「需要的时候，我负责把她带到。您知道我。我是这一家的一门——亲戚。我是个人们熟识的人，足以叫任何一位治安官满意。您没有扣留她的合法权利。您还要怎样？我的担保还不让您放心么？」
+「不，」文森特慢悠悠地说。两个男人针尖对麦芒地站着，为这个女人相争——两个人的眼睛都不看她，两个人心里都没有她。她呢，在这段时间里一动不动地坐着，在悬心的煎熬和压住的剧痛里，一双眼睛死死盯住文森特的脸。她心里明镜似的：两个人心里想的都不是她；可悬在秤上直晃的，偏偏是她的命运，兴许还是她的性命。她胸中憋出一声呜咽似的抽气。她生平头一回没话了。她的罪是脱掉了；可它一切实实的后果——羞辱与刑罚——还悬在她头顶上。上帝亲自洗掉了她手上的血——受害者本人也饶恕了她——她脱身去开始新生活的一切路都亮堂了——莫非这是位震怒的天使，举着火剑、别过脸去，拦住了这逃亡者的去路？在他身后，德行与良善、悔改的一切果实，都在她眼前闪着光——那双迄今为止很少觉得它们可爱的眼睛——一切都那样甜美，那样轻易，那样稳当，只要她能自由。她那颗磨旧了的心叹着要踏上那条平安的路。她几乎要跪倒在这拦路的严峻法官面前——他把那片由她自己的恶行凝成的阴云悬在她头顶——可是在那阵恐惧与半绝望的发作里，她不敢。一声哼哼似的、断断续续的抽气，从她耗尽了的胸膛里挤出来。正当她刚刚缓过来——刚刚脱了身——正当悔恨与苦难逼得她渴慕一种更好的生活，偏又被打回这罪与罚的深渊里去！她把两只可怜的手拢在披巾底下，抖得厉害。在这样的千钧一发里，镇定与自持是做不到的。
+她的哭声传到了福德姆心上；况且他心急如焚，豁得出压下自尊，破例恳求一回。他抢上一步，伸出手来，做出恳求的姿势。「您听见她了么？」他突然喊道。
+
+===Original===
+
+“You have had much to bear yourself; have pity on *her*. Let her off﻿—leave her to God. She has been ill, and will die if you have no mercy. You who are a minister﻿—”
+In his energy his overcoat fell back for a moment; underneath he was in full dress, which showed strangely in that grey spring morning. Vincent turned round upon him with a smile. The young man’s face was utterly pale, white to the lips. The bells were jangling joy in his ears. He was not master of himself. “We detain you, Mr. Fordham; you have other affairs in hand,” he said. “I am a minister only﻿—a Dissenting minister﻿—unworthy to have such an intercessor pleading with me; but you, at least,” cried poor Vincent, with an attempt at sarcasm, “do not want my pity; there is nothing between us that requires explanation. I will arrange with Mrs. Mildmay alone.” He turned away and went to the window when he had spoken. There he stood, with his back to them, listening to the bells of St. Roque’s, as they came and went in irregular breaks upon the wind. His heart was bursting with wild throbs of bitterness and despair; it was all he could do to keep the tumult down, and contain himself in that flush of passion. He turned away from them, and stood gazing out at that tedious window into the blank world. What did it matter? Let her escape if she would﻿—let things go as they might; nothing was of any further importance﻿—certainly on earth﻿—perhaps even in heaven.
+“I will go away﻿—I can do you no good﻿—I should only lose my temper; and time presses,” said Mr. Fordham, with a flush of resentment on his face, as he turned to the anxious woman behind him. What could he do? He could not quarrel with this angry man in his own house on such a day. He could not keep happier matters waiting. He would not risk the losing of his temper and his time at this moment of all others. He went away with a sensation of defeat, which for half an hour materially mitigated his happiness. But he *was* happy, and the happy are indulgent judges both of their own conduct and of others. As for the minister, he was roused again when he saw his rival jump into the cab at the door, and drive off alone down the street, which was lively with the early stir of day. The sun had just broken through the morning clouds, and it was into a ruddy perspective of light that the stranger disappeared as he went off towards Grange Lane.
+
+===Chinese===
+
+「您自己也受了许多苦；怜恤怜恤她吧。放她过去——把她交给上帝。她病了一场，您若不发慈悲，她会死的。您是当牧师的——」
+他说得用力，外套敞开了一霎；底下竟是一身大礼服，在那灰蒙蒙的春晨里显得说不出的怪。文森特回过身来，朝他一笑。年轻人的脸彻底苍白，白到了嘴唇。钟声在他耳边一片片地响着欢。他管不住自己了。「我们耽搁您了，福德姆先生；您手上还有别的事，」他说。「我不过是个牧师——个非国教的牧师——不配劳动这样一位说情的人向我求恳；不过您，至少，」可怜的文森特喊道，讥诮了一下没有讥诮成，「用不着我的怜悯；我们之间没有什么需要解释的。米尔德梅太太的事，我单独同她了结。」说完他就转身走向窗口。他背朝着他们站在那里，听着圣罗克的钟声顺风一阵一阵、断断续续地传来。他的心在狂野的苦楚与绝望的搏动里几乎要裂开；他好不容易才把这场翻腾压下去，在那阵激流的冲刷里把持住自己。他从他们面前转开去，站在那里，从那扇叫人发闷的窗子望着外面空茫茫的世界。有什么要紧呢？她要走就让她走——事情要怎样就怎样——什么都不再要紧了——在这世上自然是如此——兴许在天上也是一样。
+「我走了——我帮不上您什么——再待下去我只会发火；时间又紧，」福德姆先生说，脸上涨起一股怒意，转身对着身后那个焦急的女人。他有什么办法？他不能在今天这样的日子，在这个人的家里同这个怒气冲冲的人吵架。他不能叫那些更喜庆的事等他。他不能在这个节骨眼上，冒火气与工夫两失的危险。他走了，带着一股败下阵来的滋味，这滋味足足有半个钟头，实实在在地冲淡了他的幸福。可他到底是幸福的，而幸福的人无论对自己还是对别人的行为，都是宽厚的裁判。至于牧师，当他看见他的情敌跳上门前的马车、独自一人顺着街道驰去——街上正涨着清晨的头一阵生气——他又被激起来了。太阳刚刚钻出晨云，那陌生人朝格兰奇巷驰去，消失在一片红艳艳的光里。
+命运的对照何其奇异！福德姆匆匆赶下坡去沐日光、赴他那满眼等候着的喜事；托泽——红光里一个家常而实际的身影——却正穿过街，朝牧师家门口走来。文森特又从窗口走开，一阵对自己命运的不耐与不能容受，在心头绞痛，任何心力都压不下去。在卡灵福德曾照亮过他路上的一切不可能的欢乐的光，如今全都熄了，把他撇在黑暗里；而他个人命运里一切比较寒碜的境况，又原封不动地回来了。梦的残骸里只剩下一个塞勒姆；只有当他回过头，才又看见她——这桩琐碎历史里唯一一根悲剧的线——这个女人，她后半生的善恶，都握在他这双复仇的手里。
+
+===Original===
+
+Strange contrast of fate! While Fordham hastened down into the sunshine to all the joy that awaited him there, Tozer, a homely, matter-of-fact figure in the ruddy light, was crossing the street towards the minister’s door. Vincent went away from the window again, with pangs of an impatience and intolerance of his own lot which no strength of mind could subdue. All the gleams of impossible joy which had lighted his path in Carlingford had now gone out, and left him in darkness; and here came back, in undisturbed possession, all the meaner circumstances of his individual destiny. Salem alone remained to him out of the wreck of his dreams; except when he turned back and discovered *her*﻿—the one tragic thread in the petty history﻿—this woman whose future life for good or for evil he held in his avenging hands.
+Mrs. Mildmay was still seated by the table. She had regained command of herself. She looked up to him with gleaming eyes when he approached her. “Mr. Vincent, I keep my parole﻿—I am waiting your pleasure,” she said, never removing her eyes from his face. It was at this moment that Mrs. Vincent, who had from the window of Susan’s chamber seen the cab arrive and go away with some curiosity, came into the room. The widow wanted to know who her son’s visitors were, and what had brought them. She came in with a little eagerness, but was brought to a sudden standstill by the appearance of Mrs. Mildmay. Why was this woman here? what had she to do with the minister? Mrs. Vincent put on her little air of simple dignity. She said, “I beg your pardon; I did not know my son was engaged,” with a curtsy of disapproving politeness to the unwelcome visitor. With a troubled look at Arthur, who looked excited and gloomy enough to justify any uncomfortable imaginations about him, his mother turned away somewhat reluctantly. She did not feel that it was quite right to leave him exposed to the wiles of this “designing woman;” but the widow’s own dignity was partly at stake. All along she had disapproved of this strange friendship, and she could not countenance it now.
+“Your mother is going away,” said Mrs. Mildmay, with a restrained outcry of despair: “is no one to be permitted to mediate between us? You are a man and cruel; you are in trouble, and you think you will avenge yourself. No, no﻿—I don’t mean what I say. Your son is a﻿—a true knight, Mrs.
+
+===Chinese===
+
+米尔德梅太太还坐在桌边。她已经恢复了自制。他走近时，她抬起一双发亮的眼睛望着他。「文森特先生，我守着我的假释——我听候您的发落，」她说，一双眼始终不离他的脸。也就在这时，文森特太太进来了——她从苏珊病房的窗口，怀着几分好奇，看见那辆马车到了又走了。寡妇想知道儿子的客人是谁，来做什么。她带着一点急切走进来，却被米尔德梅太太的模样钉在了原地。这个女人怎么在这儿？她同牧师有什么相干？文森特太太端出了她那小小的、朴素的尊严。「请原谅；我不知道我儿子有客，」她朝那位不受欢迎的客人行了个含着不满的礼。她忧虑地看了亚瑟一眼——他那副亢奋阴沉的样子，足够叫人对起任何不安的猜想来——然后有些恋恋不舍地转身走开。她觉得就这样把儿子撂给这个「有心计的女人」摆布，未免不妥；可是寡妇自己的体面也有一半押在上面。她向来就不赞成这段古怪的交情，此刻更不能认可它。
+「您母亲要走了，」米尔德梅太太喊道，那绝望压在一声抽噎底下；「就许没有一个人来为我们居中调停么？您是个男人，心肠狠；您遭了难，就想找人报仇。不，不——我不是这个意思。您的儿子是位——真正的骑士，文森特
+
+===Original===
+
+Vincent; I told you so before. He will never be hard upon a woman: if I had not known that, why should I have trusted him? I came back, as he knows, of my own will. Don’t go away; I am willing you should know﻿—the whole,” said the excited woman, with a sudden pause, turning upon Vincent, her face blanching into deadly whiteness﻿—“the whole﻿—I consent; let her be the judge. Women are more cruel than men; but I saved her daughter﻿—I am willing that she should hear it all.”
+She sat down again on the seat from which she had risen. A certain comfort and relief stole over her face. She was appealing to the general heart of humanity against this one man who knew her secret. It might be hard to hear the story of her own sin﻿—but it was harder to be under the stifling sway of one who knew it, and who had it in his power to denounce her. She ceased to tremble as she looked at the widow’s troubled face. It was a new tribunal before which she stood; perhaps here her provocations might be acknowledged﻿—her soul acquitted of the burden from which it could never escape. As the slow moments passed on, and the minister did not speak, she grew impatient of the silence. “Tell her,” she said, faintly﻿—it was a new hope which thus awoke in her heart.
+But while Mrs. Mildmay sat waiting, and while the widow drew near, not without some judicial state in the poise of her little figure, to hear the explanation which she felt she was entitled to, Tozer’s honest troubled face looked in at the door. It put a climax upon the confusion of the morning. The good butterman looked on in some surprise at this strange assemblage, recognising dimly the haze of an excitement of which he knew nothing. He was acquainted, to some extent, with the needlewoman of Back Grove Street. He had gone to call on her once at the solicitation of the anxious Brown, who had charge of her district but did not feel himself competent to deal with the spiritual necessities of such a penitent; and Tozer remembered well that her state of mind had not been satisfactory﻿—“not what was to be looked for in a person as had the means of grace close at hand, and attended regular at Salem.”
+
+===Chinese===
+
+太太；我从前就这样告诉过您。他永远不会苛待一个女人：我要不知道这个，我凭什么信得过他？我是自己回来的，他知道。别走；我愿意让您知道——全部，」这激动的女人说，猛地顿住，转向文森特，脸白得没了人色——「全部——我同意；让她来做裁判。女人比男人狠；可我救过她的女儿——我愿意让她听个明白。」
+她又在她方才起身的椅子上坐下了。一层安宁与宽慰悄悄爬上她的脸。她是在向人类共同的心上诉冤，控告这个独独知道她秘密的男人。听人细数自己的罪，也许难堪；可是被一个知道这罪、又能告发她的人捏在手心里透不过气，更难堪。她望着寡妇那张不安的脸，渐渐不抖了。这是一座新的法庭，她站在它面前；也许在这里，她的种种事出有因会得到承认——她的灵魂能卸下那副再也逃不脱的重担。时间一刻一刻地过去，牧师不说话，她受不住这份沉默了。「告诉她吧，」她轻轻地说——一颗新的希望就这样在她心里醒了过来。
+可是，米尔德梅太太坐着等，寡妇迈着步子走近——那小小的身子微微摆出一点公堂上的气派，来听这场她自觉有权听个明白的解释——就在这时，托泽那张忠厚而烦恼的脸在门口探了进来。这给这个乱糟糟的早晨又添了一笔乱中之乱。好心的卖黄油人诧异地望着这一屋子古怪的人，影影绰绰觉出四下里浮动着一场他毫不知情的风波。那后格罗夫街做针线的女人，他多少认得。焦虑的布朗——她管的教区地段归她管，可她自认对付不了这样一位忏悔者的灵性需要——曾经撺掇他去访过她一回；托泽至今记得清楚，她那时的心境就不能叫人满意——「不像一个蒙恩之道近在手边、又常到塞勒姆来听道的人该有的样子。」
+
+===Original===
+
+He thought she must have come at this unlucky moment to get assistance of some kind from the minister﻿—“as if he had not troubles enough of his own,” Tozer said to himself; but the deacon was not disposed to let his pastor be victimised in any such fashion. This, at least, was a matter in which he felt fully entitled to interfere.
+“Good mornin’, ma’am,” said the worthy butterman; “good mornin’, Mr. Vincent﻿—it’s cold, but it’s seasonable for the time of year. What I wanted was a word or two with the pastor, ma’am, if he’s disengaged. It ain’t what I approve,” continued Tozer, fixing his eyes with some sternness upon the visitor, “to take up a minister’s time in the morning when he has the work of a flock on his hands. My business, being such as can’t wait, is different; but them as are in want of assistance, one way or another, which is a thing as belongs to the deacons, have no excuse, not as I can see, for disturbing the pastor. It ain’t a thing as I would put up with,” continued Tozer, with increasing severity; “the charities of the flock ain’t in Mr. Vincent’s hands; it’s a swindling of his time to come in upon him of a morning if there ain’t a good reason; and, as far as I am concerned, it would be enough to shut my heart up again’ giving help﻿—that’s how it would work on me.”
+Mrs. Mildmay was entirely inattentive to the first few words of this address, but the pointed application given by the speaker’s eyes called her attention presently. She gazed at him, as he proceeded, with a gradual lightening of her worn and anxious face. While Mrs. Vincent did all she could, with anxious looks and little deprecatory gestures, to stop the butterman, the countenance of her visitor cleared by one of those strange sudden changes which the minister had noted so often. Her lips relaxed, her eyes gleamed with a sudden flash of amusement. Then she glanced around, seeing with quick observation not only the absurdity of Tozer’s mistake, but the infallible effect it had in changing the aspect of affairs. The minister had turned away, not without a grim, impatient smile at the corner of his mouth. The minister’s mother, shocked in all her gentle politeness, was eagerly watching her opportunity to break in and set the perplexed deacon right. The culprit, who had been on her trial a moment before, drew a long breath of utter relief. Now she had escaped﻿—the crisis was over.
+
+===Chinese===
+
+他想她一定是挑了这个倒霉时辰来找牧师讨什么救助——「倒像他自己的麻烦还不够多似的，」托泽心里说；可这位执事可不能眼看着牧师受这样的糟践。至少这一件事，他自觉有十足的权利出面干涉。
+「早晨好，太太，」这位忠厚的卖黄油人说；「早晨好，文森特先生——天冷，可这个节令也该冷了。我想同牧师说一两句话，太太，要是他得空的话。我一向不赞成，」托泽接着说，把眼睛相当严厉地钉住那位女客，「大清早地占牧师的工夫，他手上压着一群羊呢。我的事，因为耽搁不得，另当别论；可那些要求助济的，这样那样，那是执事们管的，依我看就没有半点理由来搅扰牧师。这样的事我不能容，」托泽接着说，口气越来越重；「羊群的慈善款项不在文森特先生手里；没有正经缘由就大清早闯到他这儿来，那是在剜他的工夫；再说，就我而论，这么一来我的心就关上了，再也不肯施帮衬——搁在我身上就是这个效果。」
+米尔德梅太太起初全没留意这段话，可是说话人眼睛里那一点名堂，不久就把她的注意勾住了。他往下说，她便瞪着他，那张憔悴焦灼的脸渐渐开朗起来。文森特太太使着眼色、做着小小的赔情手势，千方百计想拦住卖黄油人，她这位女客的脸色却起了那种牧师见惯了的突兀的变化。她的嘴唇松开了，眼睛里闪过一道突然觉得好笑的光。接着她扫视四座，以敏捷的观察看出：不仅托泽闹了个天大的误会，而且这误会改换全局的效力万无一失。牧师已经转过身去，嘴角挂着一丝冷冷的、不耐烦的笑。牧师的母亲在温文尔雅里惊得六神无主，正急急瞅着空子想插进去，把那位糊涂执事点拨明白。方才还在受审的那个罪人，长长地、彻彻底底地舒了一口气。这下她脱身了——危机过去了。
+
+===Original===
+
+Her quick spirit rose with a sense of triumph﻿—a sensation of amusement. She entered eagerly into it, leaning forward with eyes that shone and gleamed upon her accuser, and a mock solemnity of attention which only her desperate strain of mind and faculties could have enabled her to assume so quickly. When the butterman came to a pause, Mrs. Vincent rushed in breathlessly to the rescue.
+“Mr. Tozer﻿—Mr. Tozer! this lady is﻿—a﻿—a friend of ours,” cried the minister’s mother, with looks that were much more eloquent of her distress and horror than any words. She had no time to say more, when the aggrieved individual herself broke in﻿—
+“Mr. Tozer knows I have been one of the flock since ever Mr. Vincent came,” said the strange woman. “I have gone to all the meetings, and listened faithfully to the pastor every time he has preached; and would you judge me unworthy of relief because I once came to see him in a morning? That is hard laws; but the minister will speak for me. The minister knows me,” she went on, turning to Vincent, “and he and his mother have been very charitable to a poor woman, Mr. Tozer. You will not exclude me from the Salem charities for this one offence? Remember that I am a member of the flock.”
+“Not a church-member as I know,” said the sturdy deacon﻿—“not meaning no offence, if I’ve made a mistake﻿—one sitting, as far as I remember; but a﻿—lady﻿—as is a friend of Mrs. Vincent’s﻿—”
+Here Tozer paused, abashed but suspicious, not disposed to make any further apology. That moment was enough to drive this lighter interlude from the vigilant soul which, in all its moods, watched what was going on with a quick apprehension of the opportunities of the moment. All her perceptions, quickened as they were by anxiety and fear, were bent on discovering an outlet for her escape, and she saw her chance now. She got up wearily, leaning on the table, as indeed she needed to lean, and looked into Mrs. Vincent’s face: “May I see my child?” she said, in a voice that went to the heart of the widow. The minister’s mother could not resist this appeal. She saw the trembling in her limbs, the anxiety in her eye. “Arthur, I will see to Mrs. Mildmay. Mr. Tozer has something to say to you, and we must not occupy your time,” said the tender little woman, in whose gentle presence there was protection and shelter even for the passionate spirit beside her.
+
+===Chinese===
+
+她那敏捷的心性涨起一股得胜之感——一阵好笑。她一头扎进这场戏，身子前倾，眼睛在她那位控告人身上灼灼地闪，装出一副煞有介事的恭听——若不是她那副心神绷到极限的境地，谁也装不了这么快。卖黄油人话音一落，文森特太太便上气不接下气地抢上去救场。
+「托泽先生——托泽先生！这位女士是——我们的——一位朋友，」牧师的母亲喊道，那副神色比任何言语都更活地说出了她的惊惶与骇怪。她还没来得及多说，那位受屈的当事人自己开了口——
+「托泽先生知道，打文森特先生来的那天起，我就是羊群里的一只，」这奇异的女人说。「各处的聚会我都到，牧师每回讲道我都恭恭敬敬地听；难道因为我有一回大清早来看他，你们就断我不配领救济？这样的章程太苛了；不过牧师会替我说话的。牧师认识我，」她转向文森特接着说，「他同他母亲待一个穷女人一直很大方，托泽先生。你们不至于为了这一回的错处，就把我革出塞勒姆的慈善名册吧？请记住，我是羊群里的一员。」
+「据我所知，不是领圣餐的会友，」这位结实的执事说——「要是我闹了误会，请您别见怪——记得只包过一个座位；不过既是位——女士——又是文森特太太的朋友——」
+托泽说到这里停住了，讪讪的，却仍存着疑心，不打算再赔什么不是。这一点工夫，已足够把这段小小的插科打诨，从那颗警觉的灵魂上驱开——那灵魂无论什么心境，都在睁着眼看这场局面，飞快地掂量着眼前的机会。她的一切知觉，被焦虑与恐惧磨得雪亮，全扑在找一条脱身的门路上，此刻她看见了自己的机会。她倦倦地站起身，撑着桌子——她实在也需要撑着——望着文森特太太的脸：「我可以看看我的孩子么？」她说，那嗓音一直进了寡妇的心底。牧师的母亲挡不住这一声恳求。她看见她四肢的颤抖、眼里的焦灼。「亚瑟，我来照应米尔德梅太太。托泽先生有话同你说，我们不能占你的工夫，」这温存的小妇人说——她那温柔的气场，连她身边这团烈性的魂灵也能得着庇护和荫蔽。
+
+===Original===
+
+Thus the two went away together. If there had ever been any revengeful intention in Vincent’s mind, it had disappeared by this time. He too breathed deep with relief. The criminal had escaped, at least out of his hands. He was no longer compelled to take upon himself the office of an avenger.
+
+===Chinese===
+
+这两个人就这样一同出去了。倘若文森特心里真起过什么复仇的念头，此刻也烟消云散了。他也深深地、深深地舒了一口气。罪犯逃脱了——至少是从他手里逃脱了。他再不必被迫把复仇者的职分担在自己身上了。
+
+## XL / 四十
+===Original===
+
+“I hope, sir, as I haven’t said anything to give offence?﻿—it was far from my meaning,” said Tozer; “not as the﻿—person﻿—is a church-member, being only a seat-holder for one sittin’, as is down in the books. I wouldn’t have come over, not so early, Mr. Vincent, if it wasn’t as I was wishful to try if you’d listen to reason about the meetin’ as is appointed to be tonight. It ain’t no interest of mine, not so far as money goes, nor nothing of that kind. It’s you as I’m a-thinking of. I don’t mind standing the expense out of my own pocket, if so be as you’d give in to make it a tea-meetin’. I don’t know as you’d need to do nothing but take the chair and make yourself agreeable. Me and Brown and the women would manage the rest. It would be a pleasant surprise, that’s what it would be,” said the good butterman; “and Phoebe and some more would go down directly to make ready: and I don’t doubt as there’s cakes and buns enough in Carlingford, Mr. Vincent, sir, if you’d but bend your mind to it and consent.”
+“I am going out,” said Vincent; “I have﻿—something to do; don’t detain me, Tozer. I must have this morning to myself.”
+“I’ll walk with you, sir, if I ain’t in the way,” said the deacon, accompanying the young man’s restless steps downstairs. “They tell me Miss is a deal better, and all things is going on well. I wouldn’t be meddlesome, Mr. Vincent, not of my own will; but when matters is settling, sir, if you’d but hear reason! There can’t nothing but harm come of more explanations. I never had no confidence in explanations, for my part; but pleasant looks and the urns a-smoking, and a bit of green on the wall, as Phoebe and the rest could put up in no time! and just a speech as was agreeable to wind up with﻿—a bit of an anecdote, or poetry about friends as is better friends after they’ve spoke their minds and had it out﻿—that’s the thing as would settle Salem, Mr. Vincent. I don’t speak, not to bother you, sir, but for your good. There ain’t no difficulty in it; it’s easier a deal than being serious and opening up all things over again; and as for them as would like to dictate﻿—”
+“I am not thinking of Salem,” said the minister; “I have many other things to distract me; for heaven’s sake, if you have any pity, leave me alone today.”
+“But you’ll give in to make it a tea-meetin’?” said the anxious butterman, pausing at his own door.
+
+===Chinese===
+
+“但愿我没有说出什么得罪您的话吧，先生？——我决没有那个意思，”托泽说；“至于那位——人——也不是领圣餐的会友，不过是个包一个座位的坐客，簿子上记着的。要不是一心想试试能不能劝您回心转意、依了今晚定下的那场大会，我才不会这么老早过来呢，文森特先生。这里面没有我的私利——论钱一利没有，那一类的事一概没有。我心里惦的是您。您若肯点头把它改成茶会，这笔开销我情愿自家腰包里出。您什么都不用作，只消入座主持、和颜悦色就成。余下的事，我和布朗同女眷们自会张罗。那会成为一场叫人惊喜的乐事，准是的，”这位好心的卖黄油人说；“菲比她们几个立马就能过去收拾：卡灵福德的糕和甜面包管够，文森特先生，只要您肯上点心、点个头。”
+
+“我要出门，”文森特说；“我——有点事；别耽搁我，托泽。今天早晨我必须独自待着。”
+
+“我陪您走一程，先生，若不碍事的话，”执事说着，跟上年轻人不安的脚步下了楼。“听说小姐好多了，一切都顺顺当当。我不是爱管闲事的人，文森特先生，本心并不想管；可是到了该了结的时候，先生，您只要肯听劝！再解释来解释去，只会越描越黑。解释这东西，我从来没信过；可一张张笑脸、一把把冒气的茶汤壶，墙上再点缀点青绿——菲比她们转眼就能挂上！临了再来一篇叫人舒坦的讲话——一段小趣闻，或者一首咏朋友的诗，说说朋友把话说开了、掏尽了，反倒更是朋友——这才是能把塞勒姆了结平息的东西啊，文森特先生。我说这些，不是要聒噪您，先生，是为您好。这又不费什么难；比板起脸、把一切再从头抖搂一遍容易多了；至于那些想发号施令的人嘛——”
+
+“我没有想塞勒姆，”牧师说；“我有许许多多别的事分着心；看在上天份上，您若还有半分怜悯，今天就让我一个人待着。”
+
+“可您肯点这个头，把大会改成茶会了吧？”焦虑的卖黄油人立在自己门口问。
+
+===Original===
+
+Tozer did not make out the minister’s reply. It is difficult to distinguish between a nod and a shake of the head, under some circumstances﻿—and Vincent did not pause to give an articulate answer, but left his champion to his own devices. It seemed to Vincent to be a long time since Fordham left his house﻿—and he was possessed with a fever of impatience to see for himself what was being transacted down yonder in the sunshine, where the spire of St. Roque’s appeared in the distance through the ruddy morning haze. The bells had ceased, and all was quiet enough in Grange Lane. Quite quiet﻿—a few ordinary passengers in the tranquil road, nursemaids and children﻿—and the calm green doors closing in the concealed houses, as if no passion or agitation could penetrate them. The door of Lady Western’s garden was ajar. The minister crossed over and looked in with a wistful, despairing hope of seeing something that would contradict his conclusion. The house was basking in the spring sunshine﻿—the door open, some of the windows open, eager servants hovering about, an air of expectation over all. With eyes full of memories, the minister looked in at the half-open door, which one time and another had been to him the gate of paradise. Within, where the red geraniums and verbenas had once brightened all the borders, were pale crocuses and flowers of early spring﻿—the limes were beginning to bud, the daisies to grow among the grass. The winter was over in that sheltered and sunny place; Nature herself stood sweet within the protecting walls, and gathered all the tenderest sweets of spring to greet the bride in the new beginning of her life. It was but a glance, but the spectator, in the bitterness of his heart, did not lose a single tint or line; and just then the joy-bells burst out once more from St. Roque’s. Poor Vincent drew back from the door as the sudden sound stung him to the heart. Nothing had any pity for him﻿—all the world, and every voice and breath therein, sided with the others in their joy. He went on blindly, without thinking where he was going, with a kind of dull, stubborn determination in his heart, not to turn back in his wretchedness even from the sight of the happy procession which he knew must be advancing to meet him. A pang more or less, what did it matter?
+
+===Chinese===
+
+托泽没有听清牧师的答复。有些情形之下，点头同摇头是难分辨的——文森特也没有停下来给一个清楚的说法，把他的守护人撂在原地自想办法。在文森特感觉里，福德姆离开他家已经很久了——他心里烧着一阵急火，要亲眼去看看那边太阳底下正在办着什么事；那边，圣罗克的尖塔远远地从红彤彤的晨霭里露出来。钟声停了，格兰奇巷里静得很。十分安静——那条平静的路上只有几个寻常的行人，保姆和孩子——一扇扇绿门把深藏的宅子关得严严实实，仿佛什么激情与骚动也钻不进去。韦斯顿夫人家园子的门虚掩着。牧师穿过街，向里张望，怀着一线怅惘而绝望的希望，想看见一点什么，推翻他的结论。宅子正沐在春日的阳光里——门开着，有几扇窗也开着，急切的仆人们进进出出，满宅笼着一层等候的气象。牧师含着满怀旧忆，向那扇半开的门里望去——这扇门，曾一度又一度，是他进天堂的门。里面，天竺葵和马鞭草曾经映亮全部花境的地方，如今是苍白的番红花和早春的花朵——菩提树正在发芽，雏菊在草间生长。在那个背风向阳的园子里，冬天过完了；大自然亲自立在护墙之内，甜甜地集齐春天最娇嫩的芬芳，来迎新娘人生新的开端。这只是匆匆一瞥，可这旁观的人，在心里那阵苦楚里，一色一线也没有漏掉；正在这时，圣罗克的喜钟又迸响了。可怜的文森特从门前猛地退回来，那骤然的声音刺进他的心。没有一样东西可怜他——全世界，和世间每个声音每口气息，都站在欢乐的他们那一边。他盲目前行，不想自己走向哪里，心里带着一股沉闷而倔强的决意：哪怕撞上他知道必会迎面而来的欢乐的行列，也不在这凄苦里回头。多一记痛，少一记痛，又算得了什么？
+
+===Original===
+
+And for the last time he would look on Her who was nothing in the world to him now﻿—who never could have been anything﻿—yet who had somehow shed such streams of light upon the poor minister’s humble path, as no reality in all his life had ever shed before. He paused on the edge of the road as he saw the carriage coming. It was one of those moments when a man’s entire life becomes apparent to him in long perspective of past and future, he himself and all the world standing still between. The bells rang on his heart, with echoes from the wheels and the horses’ feet coming up in superb pride and triumph. Heaven and earth were glad for her in her joy. He, in his great trouble, stood dark in the sunshine and looked on.
+It was only a moment, and no more. He would have seen nothing but the white mist of the veil which surrounded her, had not she in her loveliness and kindness perceived him, and bent forward in the carriage with a little motion of her hand calling the attention of her unseen bridegroom to that figure on the way. At sight of that movement, the unhappy young man started with an intolerable pang, and went on heedless where he was going. He could not control the momentary passion. She had never harmed him﻿—never meant to dazzle him with her beauty, or trifle with his love, or break his heart. It was kind as the sunshine, this sweet bridal face leaning out with that momentary glance of recognition. She would have given him her kind hand, her sweet smile as of old, had they met more closely﻿—no remorseful consciousness was in *her* eyes; but neither the bells, nor the flowers, nor the sunshine, went with such a pang to poor Vincent’s heart as did that look of kindness. It was all unreal then﻿—no foundation at all in it? not enough to call a passing colour to her cheek, or to dim her sweet eyes on her bridal day? He went down the long road in the insensibility of passion﻿—seeing nothing, caring for nothing﻿—stung to the heart. No look of triumph, no female dart of conscious cruelty, could have given the poor minister so bitter a wound. All her treasured looks and smiles﻿—the touch of her hand﻿—her words, of which he had scarcely forgotten one﻿—did they mean nothing after all? nothing but kindness? He had laid his heart at her feet; if she had trodden on it he could have forgiven her; but she only went on smiling, and never saw the treasure in her way.
+
+===Chinese===
+
+他要最后看她一眼——她如今于他已是世上无关的人——本来也永远不可能是别的——可她不知怎么，曾把那样的光流，泼在可怜的牧师卑微的路上，是他一生中任何真实从不曾泼下过的。望见马车驶来，他在路边停住。那是这样的一刻：一个人整个的一生，在过往与未来的长景里一齐显了形，他本人同全世界都静止在中间。钟在他的心上敲着，车轮与马蹄的回声，挟着堂皇的骄傲与凯旋迎面而来。天与地都为她的欢乐而欢喜。他，在他巨大的苦难里，黑黑地立在阳光中望着。
+
+只是一瞬，仅此而已。若不是她，以她的可爱与好心，望见了他，在车里俯身向前，小小说了句什么，一只手微微一动，把那路边的人影指给她看不见的新郎——他本会什么也看不见，只有罩着她的那片面纱的白雾。见了那一动，这不幸的年轻人被一阵难忍的剧痛惊得跳起，顾不得脚下的路，径自走去。他管不住那一阵骤起的激情。她从不曾伤害他——从不曾有意用美貌炫惑他、拿他的爱情耍弄、碎他的心。这张甜蜜的新娘的脸探出车窗、带着那一瞬认出他的顾盼，是和阳光一样的好心。倘若他们挨得更近，她会照旧把好心的手伸给他、把甜甜的微笑给他——她的眼睛里没有半点愧疚的自觉；可是钟声也好，花也好，阳光也好，都不及那一眼的好心，更尖锐地刺进可怜的文森特的心。那么这一切全是虚的——全无一点根底？不值到叫她脸上添一抹转瞬的红、不值到叫她甜蜜的眼睛在婚礼这天蒙一层雾？他沿着长路走去，处在激情的麻木里——什么也看不见，什么都不在乎——心上扎着刺。没有任何得胜的眼色、没有任何女子自觉残忍的一掷，能给这可怜的牧师这样苦的伤。她所有那些珍藏的眼色与微笑——她的手的触碰——她的话，他几乎没有一句忘得掉——到头来竟什么都不是？只是好心而已？他曾把他的心放在她脚边；她若踩了它，他倒还能饶恕她；可她只是照旧微笑着，从没有看见路上这份珍宝。
+
+===Original===
+
+And this was the end. The unfortunate young man could not give way to any outbreak of the passion that consumed him; he could but go on hotly﻿—on past St. Roque’s, where flowers still lay in the porch, and the open doors invited strangers, to the silent country, where the fields lay callow under the touch of spring. Spring! everlasting mockery of human trouble! Here were the hedgerows stirring, the secret grain beginning to throb conscious in the old furrows; but life itself standing still﻿—coming to a sudden end in this heart which filled the young man’s entire frame with pulsations of anguish. All his existence had flowed towards this day, and took its termination here. His love﻿—heaven help him! he had but one heart, and had thrown it away; his work﻿—that too was to come to nothing, and be ended; all his traditions, all his hopes, were they to be buried in one grave? and what was to become after of the posthumous and nameless life?
+
+===Chinese===
+
+而这便是结局了。这不幸的年轻人，发作不出吞噬他的那场激情；他只能灼灼地往前走——走过圣罗克，门廊里还堆着花，敞开的大门迎着外客——走进寂静的乡野，那里的田地在春的抚触下还是光秃新嫩。春天！对人间苦难永久的嘲弄！这里树篱在萌动，古老的犁沟里，沉睡的种子开始搏动着苏醒；而生命本身却停住了——在这颗心里戛然而止，这颗心以苦痛的搏动，涨满了年轻人的全副身躯。他整个的存在都朝这一天流来，也在这里到了尽头。他的爱——上天可怜他！他只有一颗心，却把它抛掉了；他的事业——那也要落空、要完了；他全部的信念、全部的希望，难道也要埋进同一座坟？往后，那身后无名的日子，又怎么过？
+
+## XLI / 四十一
+===Original===
+
+When the minister fully came to himself, it was after a long rapid walk of many miles through the silent fields and hazy country. There the clouds cleared off from him in the quietness. When he began to see clearly he turned back towards Carlingford. Nothing now stood between him and the crisis which henceforward must determine his personal affairs. He turned in the long country road, which he had been pursuing eagerly without knowing what he was doing, and gazed back towards the distant roofs. His heart ached and throbbed with the pangs that were past. He had a consciousness that it stirred within his breast, still smarting and thrilling with that violent access of agony﻿—but the climax was over. The strong pulsations fell into dull beats of indefinite pain. Now for the other world﻿—the neutral-coloured life. Vincent did not very well know which road he had taken, for he had not been thinking of where he was going; but it roused him a little to perceive that his homeward way brought him through Grove Street, and past Siloam Cottage, where Mr. Tufton lived.
+Mrs. Tufton was at the window, behind the great geranium, when the minister came in sight. When she saw him she tapped upon the pane and beckoned him to go in. He obeyed the summons, almost without impatience, in the languor of his mind. He went in to find them all by the fire, just as they had been when he came first to Carlingford. The old minister, in his armchair, holding out his flabby white hand to his dear young brother; the invalid daughter still knitting, with cold blue eyes, always vigilant and alert, investigating everything. It was a mild day, and Mrs. Tufton herself had shifted her seat to the window, where she had been reading aloud as usual the *Carlingford Gazette*. The motionless warm air of the little parlour, the prints of the brethren on the walls, the attitudes of the living inhabitants, were all unchanged from the time when the young minister of Salem paid his first visit, and chafed at Mr. Tufton’s advice, and heard with a secret shiver the prophecy of Adelaide, that “they would kill him in six months.” He took the same chair, again making a little commotion among the furniture, which the size of the room made it difficult to displace. It was with a bewildering sensation that he sat down in that unchangeable house.
+
+===Chinese===
+
+等牧师完全醒回自己，他已在寂静的田野和雾蒙蒙的乡间疾走了许多英里。在那份安静里，云从他头上散尽了。等到看清楚时，他转身回卡灵福德去。如今再没有什么隔在他同那场危机之间了——从此刻起，他的个人事务必由它来定夺。他在乡间的长路上折返——方才他只顾急急赶路，全不知自己在做什么——回头遥望那远远的屋脊。他的心还在为方才那阵阵剧痛酸着、悸着。他自觉它还在胸中翻动，还带着那场暴烈的苦痛的灼痛与震颤——可顶点过去了。剧烈的搏动，落成了隐隐的、无边疼痛的钝跳。如今轮到另一个世界了——那无彩的人生。文森特说不清自己走的是哪条路，因为他全没想过要去哪里；可是发觉归途要穿过格罗夫街、经过塔夫顿先生住的西罗亚小屋，他微微醒了一点。牧师走进视野时，塔夫顿太太正坐在那株大天竺葵后面的窗前。她一看见他，便敲敲窗玻璃，招手叫他进去。他领了这召唤，几乎不带不耐——他的心正倦着。进屋见他们全都围在炉边，同他初来卡灵福德那时一模一样。老牧师坐在扶手椅里，把松软的白手伸给他亲爱的小同工；患病的女儿依旧织着毛线，一双冷冷的蓝眼睛，永远警醒，侦查着一切。天气温和，塔夫顿太太自己把座位挪到了窗边，方才正照例朗读着《卡灵福德公报》。小客厅里纹丝不动的暖空气，墙上诸同工的画像，活人们的姿势，自塞勒姆的年轻牧师头一回来访——为塔夫顿先生的劝告窝火、打着寒噤听阿德莱德那句“不出六个月他们就会弄死你”的预言——以来，一概未变。他坐上同一把椅子，又在家具中间小小折腾了一阵——屋子窄小，挪动不易。他在这间一成不变的屋子里坐下，心头一片恍惚。
+
+===Original===
+
+Had time really gone on through all these passions and pains, of which he was conscious in his heart? or had it stood still, and were they only dreams? Adelaide Tufton, immovable in her padded chair, with pale blue eyes that searched through everything, had surely never once altered her position, but had knitted away the days with a mystic thread like one of the Fates. Even the geranium did not seem to have gained or shed a single leaf.
+“I have just been reading in the *Gazette* the report of last night’s meeting,” said good Mrs. Tufton. “Oh, Mr. Vincent, I was so glad﻿—your dear mother herself, if she had been there, could not have been happier than I was. I hope she has seen the *Gazette* this morning. You young men always like the *Times*; but they never put in anything that is interesting to me in the *Times*. Perhaps, if she has not seen it, you will put the paper in your pocket. Indeed, it made me as happy as if you had been my own son. I always say that is very much how Mr. Tufton and I feel for you.”
+“Yes, it went off very well,” said the old minister. “My dear young brother, it all depends on whether you have friends that know how to deal with a flock; nothing can teach you that but experience. I am sorry I dare not go out again tonight﻿—it cost me my night’s rest last night, as Mrs. Tufton will tell you; but that is nothing in consideration of duty. Never think of ease to yourself, my dear young friend, when you can serve a brother; it has always been my rule through life﻿—”
+“Mr. Vincent understands all that,” said Adelaide; “that will do, papa﻿—we know. Tell me about Lady Western’s marriage, Mr. Vincent. I daresay you were invited, as she was such a friend of yours. It must have made an awkwardness between you when she turned out to be Colonel Mildmay’s sister; but, to be sure, those things don’t matter among people in high life. It was delightful that she should marry her old love after all, don’t you think? Poor Sir Joseph would have left a different will if he had known. Parted for ten years and coming together again! it is like a story in a book﻿—”
+“I do not know the circumstances,” said poor Vincent. He turned to Mr. Tufton with a vain hope of escaping. “I shall have to bid you goodbye shortly,” said the minister; “though it was very good of the Salem people not to dismiss me, I prefer﻿—”
+“You mean to go away?”
+
+===Chinese===
+
+时间当真在这一切他心头自觉的激情与苦痛里流过去了吗？还是它站住了，那些不过是一场场梦？阿德莱德·塔夫顿，钉在她的软垫椅里，一双看穿一切的淡蓝眼睛，想必从不曾变过一次姿势，只用一根神秘的线，像命运三女神里的一位，把日子织了过去。连那株天竺葵，也像一叶未增、一叶未落。
+
+“我方才正在《公报》上读昨晚大会的报道，”好心的塔夫顿太太说。“哦，文森特先生，我太高兴了——便是您亲爱的母亲本人在场，也不会比我更欢喜。但愿她今早看到《公报》了。你们年轻人总爱看《泰晤士报》；可《泰晤士报》从来不登我感兴趣的东西。她若还没看到，您就把这张报纸揣在口袋里带回去。真的，这叫我欢喜得就像您是我亲生儿子。我总说，塔夫顿先生和我疼您，就是那个疼法。”
+
+“是啊，进行得很顺利，”老牧师说。“亲爱的小同工，全看你有没有懂得对付一群羊的朋友；这个，除了经验，谁也教不会你。可惜今晚我不敢再出门了——昨晚搭上了一整夜的安眠，塔夫顿太太可以作证；可为了职分，这算不得什么。只要能服事一位弟兄，就永远别想自己的安逸，亲爱的小朋友；这是我毕生的守则——”
+
+“这些文森特先生全懂，”阿德莱德说；“够了，爸爸——我们知道了。给我讲讲韦斯顿夫人的婚事吧，文森特先生。您必定受了请帖，她是您那么好的朋友。她原来是米尔德梅上校的妹妹，这想必叫你们之间尴尬了一阵；不过，当然啦，上流人家里，这类事不算什么。她到底还是嫁了旧日的情人，多美，您说是不是？可怜的约瑟夫爵士若是早知道，遗嘱可就另写一份了。分离十年又重聚！像书里的故事——”
+
+“内情我不知道，”可怜的文森特说。他转向塔夫顿先生，妄想脱身。“我不久就得向诸位道别了，”牧师说；“塞勒姆的人没有辞退我，固然是他们的好意，可我情愿——”
+
+“您是要走了？”
+
+===Original===
+
+said Adelaide; “that will be a wonderful piece of news in the connection; but I don’t think you will go away: there will be a deputation, and they will give you a piece of plate, and you will remain﻿—you will not be able to resist. Papa never was a preacher to speak of,” continued the dauntless invalid, “but they gave him a purse and a testimonial when he retired; and you are softhearted, and they will get the better of you﻿—”
+“Adelaide!” said Mrs. Tufton, “Mr. Vincent will think you out of your senses: indeed, Mr. Vincent, she does not mind what she says; and she has had so much ill-health, poor child, that both her papa and I have given in to her too much; but as for my husband’s preaching, it is well known he could have had many other charges if his duty had not called him to stay at Salem; invitations used to come﻿—”
+“Oh, stuff!” said the irreverent Adelaide﻿—“as if Mr. Vincent did not know. But I will tell you about Lady Western﻿—that is the romance of the day. Mr. Fordham was very poor, you know, when they first saw each other﻿—only a poor barrister﻿—and the friends interfered. Friends always interfere,” said the sick woman, fixing her pale eyes on Vincent’s face as she went on with her knitting; “and they married her to old Sir Joseph Western; and so, after a while, she became the young dowager. She must have been very pretty then﻿—she is beautiful now; but I would not have married a widow, had I been Mr. Fordham, after I came into my fortune. His elder brother died, you know. I would not have married her, however lovely she had been. Mr. Vincent, would you?”
+“Adelaide!” cried Mrs. Tufton, again in dismay. The poor minister thrust back his chair from the table, and came roughly against the stand of the great geranium, which had to be adjusted, and covered his retreat. He glanced at his conscious tormentor with the contemptuous rage and aggravation which men sometimes feel towards a weak creature who insults them with impunity. But she did not show any pleasurable consciousness of her triumph; she kept knitting on, looking at him with her pale blue eyes. There was something in that loveless eagerness of curiosity which appalled Vincent. He got up hastily to his feet, and said he had something to do and must go away.
+“Goodbye, my dear brother,” said Mr. Tufton slowly, shaking the young minister’s hand; “you will be judicious tonight?
+
+===Chinese===
+
+阿德莱德说；“这可要成为教友圈里一大新闻了；不过我看您走不成：会来一个代表团，送您一件银器，您就留下了——您招架不住的。爸爸当年算不上什么讲道的人才，”这位无所畏惧的病人接着说，“可他退职时也得了钱袋和纪念品；您心软，他们会占您上风的——”
+
+“阿德莱德！”塔夫顿太太说，“文森特先生要当您失心疯了：真的，文森特先生，她说话不知道轻重；她身体坏成这样，可怜的孩子，她爸爸和我都太依她了；不过说到我丈夫的讲道，谁都知道，若不是职责叫他守着塞勒姆，他本可以领好些别的堂；从前请帖是常来的——”
+
+“哦，废话！”大不敬的阿德莱德说——“好像文森特先生不知道似的。可我来讲韦斯顿夫人——这才是眼下的罗曼司。福德姆先生当年很穷，您知道，他们初见的时候——不过是个穷状师——于是亲友们出面了。亲友们永远出面，”这患病的女人说，淡色的眼睛盯着文森特的脸，手上织个不停；“他们把她嫁给了老约瑟夫·韦斯顿爵士；于是，过了一些年，她成了年轻的太夫人。她那时候一定非常美——现在也美；可我要是福德姆先生，继承了财产之后，是不会娶一个寡妇的。他哥哥死了，您知道。任凭她多美，我也不娶。文森特先生，您呢？”
+
+“阿德莱德！”塔夫顿太太又惊慌地喊。可怜的牧师把椅子从桌边猛地一撤，重重撞上大天竺葵的花架——正好借着扶正花架，遮掩了他的撤退。他斜睨他这位存心的折磨者，带着男人有时对那种可以随意侮辱他而不受惩罚的弱者所生的、轻蔑的狂怒与恼恨。可她脸上并无得胜的快意；她只是织个不停，用她淡蓝的眼睛望着他。那副没有爱意的、火热的好奇里，有一种叫文森特胆寒的东西。他霍地起身，说有事在身，必须告辞。
+
+“再见，亲爱的弟兄，”塔夫顿先生缓缓地说，握着年轻牧师的手；“今晚您会有分寸的吧？
+
+===Original===
+
+The flock have stood by you, and been indulgent to your inexperience. They see you never meant to hurt any of their feelings. It is what I always trained my dear people to be﻿—considerate to the young preachers. Take my advice, my beloved young brother, and dear Tozer’s advice. We do all we can for you here, and dear Tozer is a tower of strength. And you have our prayers; we are but a little assembly﻿—I and my dear partner in life and our afflicted child﻿—but two or three, you know﻿—and we never forget you at the throne of grace.”
+With this parting blessing Vincent hastened away. Poor little Mrs. Tufton had added some little effusion of motherly kindness which he did not listen to. He came away with a strange impression on his mind of that knitting woman, pale and curious, in her padded chair. Adelaide Tufton was not old﻿—not a great many years older than himself. To him, with the life beating so strong in his veins, the sight of that life in death was strange, almost awful. The despair, the anguish, the vivid uncertainty and reality of his own existence, appeared to him in wonderful relief against that motionless background. If he came back here ten years hence, he might still find as now the old man by the fire, the pale woman knitting in her chair, as they had been for these six months which had brought to the young minister a greater crowd of events than all his previous years. When he thought of that helpless woman, with her lively thoughts and curious eyes, always busy and speculating about the life from which she was utterly shut out, a strange sensation of thankfulness stole over the young man; though he was miserable he was alive. Between him and the lovely figure on which his heart had dwelt too long, rose up now this other figure which was not lovely. He grew stronger as he went home along the streets in the changed light of the afternoon. Siloam Cottage interposed between him and that ineffable moment at the bridal doors; presently Salem too would interpose, and all the difficulties and troubles of his career. He had taken up life again, after that pause when the sun and the moon stood still and the battle raged. Now it was all over, and the world’s course had begun anew.
+Mrs. Vincent was looking out for him when he reached his own door. He could see her disappear from the window above, where she had been standing watching.
+
+===Chinese===
+
+羊群站在您这一边，也宽容了您的没有经验。他们看得出来，您从没有存心伤过谁的感情。我一向就是这样训练我亲爱的教民的——体恤年轻的传道人。听我的劝，亲爱的小同工，也听亲爱的托泽的劝。我们在这里为您竭尽所能，亲爱的托泽是一座力量之塔。您还有我们的祷告；我们不过小小一窝——我、我亲爱的终身伴侣、和我们受苦的孩子——两三个人，您知道——可在施恩宝座前，我们从不忘记您。”
+
+文森特领了这临别的祝福，匆匆去了。可怜的小个子塔夫顿太太又添了几句母爱的温言，他没有听进。他走时，心里带着那织毛线女人的一幅怪印象——苍白，好奇，坐在她的软垫椅里。阿德莱德·塔夫顿不老——比他自己大不了多少岁。在他这血脉里生命跳动得这样强的人看来，那一副生中之死，古怪得几乎可怖。他自己存在的那些绝望、剧痛、鲜明的无常与真实，衬着那纹丝不动的背景，显出惊人的浮雕。倘若十年后他再来，多半还会看见同如今一样的炉边老人、椅中织毛线的苍白女人，一如这六个月来的样子——而这六个月，给这年轻牧师带来的事件，比他此前全部的年月还多。想到那个无助的女人，怀着活泼的心思和好奇的眼睛，永远忙碌着、揣度着那份她被彻底关在外面的人生，这年轻人心里悄悄爬过一阵奇异的感激：他虽然苦，可他活着。在他同他心魂萦系过久的那可爱身影之间，如今升起了这另一个并不可爱的身影。他沿着街回家，午后的光线已换了颜色，他一路走，一路强壮起来。西罗亚小屋横隔在他同婚门前那无以言传的一刻之间；不久塞勒姆也会横进来，还有他前程的一切艰难与烦恼。太阳月亮停住、战事正酣的那一停之后，他把人生重新拾起来了。如今一切都结束了，世界的行程重新开始。
+
+他到自家门口时，文森特太太正张望着他。他望得见她从楼上窗口消失——她方才正立在那里守望。
+
+===Original===
+
+She came to meet him as he went up to the sitting-room. There was nobody now in that room, where the widow had been making everything smile for her son. The table was spread; the fire bright; the lamp ready to be lighted on the table. Mrs. Vincent had been alarmed by Arthur’s long absence, but she did not say so. She only made haste to tell him that Susan was so much better, and that the doctor was in such high spirits about her. “After we come back from the meeting you are to go in and sit with your sister for an hour, my dear boy,” said his mother. “Till that was over, we knew your mind would be occupied, and Susan would like to see you. Oh, Arthur! it will make you happy only to look at her. She remembers everything now; she has asked me even all about the flock, and cried with joy to hear how things had gone off last night﻿—not for joy only,” said the truthful widow, “with indignation, too, that you ever should have been doubted﻿—for Susan thinks there is nobody like her brother; but, my dear, we ought to be very thankful that things have happened so well. Everybody must learn to put up with a little injustice in this world, particularly the pastor of a flock. If you will go and get ready for dinner, Arthur,” said Mrs. Vincent, “I will light the lamp. I have taken it into my own hands, dear; it is better to put it right at first than to be always arranging it after it has been put wrong. Dinner is quite ready, and make haste, my dear boy. I have got a little fish for you, and you know it will spoil if you keep it waiting; and I have so much to tell you before we go out to the meeting tonight.”
+Vincent made no answer to the wistful inquiring look which his mother turned to his face as she mentioned this meeting. He went away with an impatient exclamation about that lamp, which seemed to him to occupy half her thoughts. Mrs. Vincent was full of many cares and much news which she had to give her son; she was also deeply anxious and curious to know what he was going to do that night; but still she spared a little time for the lamp, to set the screw right, and light to a delicate evenness the well-trimmed wick. When she had placed it on the table, it gave her a certain satisfaction to see how clearly it burned, and how bright it made the table.
+
+===Chinese===
+
+他上客厅去，她迎着他走来。屋里此刻没有别人；寡妇方才在这里为儿子把一切布置得笑意盈盈。桌子摆好了；炉火旺着；灯在桌上待点。文森特太太早为阿瑟的久出不归惊慌过，可她没有说。她只急着告诉他：苏珊好多了，医生为她欢欣得很。“开完会回来，你就要进去陪你妹妹坐一个钟头，亲爱的孩子，”他母亲说，“我们知道，这一关过去之前，你心里悬着事；苏珊也想见你。哦，阿瑟！只要看上她一眼，你就会快活起来。她如今什么都记得了；连教民的事她都问了我个遍，听说昨晚事情这样了结，她欢喜得哭了——不只是欢喜，”这实心的寡妇说，“还气恼——气恼竟有人疑心过你——苏珊认为天底下没有人比得上她哥哥；可是，亲爱的，事情这样圆满，我们真该感恩。在这个世上，人人都得学着受一点冤屈，做牧师的尤其如此。你去换饭衣吧，阿瑟，”文森特太太说，“我来点灯。这事我揽到自己手里了，亲爱的；先摆正，总比摆歪了再整天去扶强。饭全好了，快些，亲爱的孩子。我给你弄了点鱼，你知道，搁久了要坏的；今晚去开会之前，我有那么多话要同你讲。”
+
+提到这大会，他母亲把一双探询而悬念的眼睛转向他的脸，文森特没有作答。他为那盏灯不耐烦地嚷了一句走开了——那盏灯在他看来占了她半个心思。文森特太太心里装满了要告诉儿子的许多挂虑和许多新闻；她也深深焦灼、深深好奇，想知道他今晚要做什么；可她仍匀出一点工夫给那盏灯：紧一紧螺钮，把剪好的灯芯点出一焰匀净的光。把灯摆上桌后，看它烧得那样清亮、把桌子照得那样明亮，她心里有一种满足。
+
+===Original===
+
+“If I only knew what Arthur was going to do,” she said to herself, with a little sigh, as she rang the bell for the dinner, and warned the little maid to be very careful with the fish; “for if it is not put very nicely on the table Mr. Vincent will not have any of it,” said the minister’s mother, with that feminine mingling of small cares and great which was so incomprehensible to her son. When he came back and seated himself listlessly at the table, he never thought of observing the light, or taking note of the brightness of the room. To think of this business of dinner at all, interjected into such a day, was almost too much for Arthur; and he was half disgusted with himself when he found that, after all, he could eat, and that not only for his mother’s sake. Mrs. Vincent talked only of Susan while the little maid was going and coming into the room; but when they were alone she drew her chair a little nearer and entered upon other things.
+“Arthur, I had a great deal of conversation with Mrs. Mildmay; she told me﻿—everything,” said the widow, growing pale. “Oh, my dear! when God leaves us alone to our own devices, what dreadful things a sinful creature may do! I said you would do nothing to harm her now when Susan was safe. Hush, dear! we must never breathe a word of it to Susan, or anyone. Susan is changed, Arthur; sometimes I am glad of it, sometimes I could cry. She is not an innocent girl now. She is a woman﻿—oh, Arthur! a great deal stronger than her mother; she would clear herself somehow if she knew; she would not bear that suspicion. She is more like your dear papa,” said the mother, wiping her eyes, “than I ever thought to see one of my children. I can see his high-minded ways in her, Arthur﻿—and steadier than you and me; for you have my quick temper, dear. Wait just another moment, Arthur. This poor child dotes upon Susan; and her mother asked me,” said poor Mrs. Vincent, pausing, and looking her son in the face, “if﻿—I would keep her with me.”
+“Keep her with *you*! Let us be rid of them,” cried the minister; “they have brought us nothing but misery ever since we heard their names.”
+“Yes, Arthur dear; but the poor child never did anyone any harm. They have made her a ward in Chancery now. It should have been done long ago but for the wickedness and the disputes; and, my dear boy,” said Mrs.
+
+===Chinese===
+
+“但愿我知道阿瑟要做什么，”她叹了口气，自言自语，一面摇铃开饭，一面叮嘱小女仆端鱼要格外小心；“要是摆得不好看，文森特先生就一口也不吃了。”这位牧师的母亲说——那种小事与大事交织的女人心，她的儿子全然不懂。他回到桌边无精打采地坐下时，从没想过看一眼灯，或留意屋里的明亮。在这样的日子里竟还插进一顿晚饭，这对阿瑟几乎过分；等到发觉自己毕竟吃得下——不光是为讨母亲欢心——他又对自己生出一半厌恶。小女仆在屋里进进出出时，文森特太太只谈苏珊；等只剩他们两个，她把椅子挪近了些，谈起了别的。
+
+“阿瑟，我同米尔德梅太太谈了很多；她把——一切都告诉了我，”寡妇说，脸白了。“哦，亲爱的！当上帝撒手任凭我们自专的时候，一个有罪的人会做出多么可怕的事！我说，如今苏珊既已安全，你就不会再害她了。嘘，亲爱的！这件事我们对苏珊，对任何人，永远不能透一字风。苏珊变了，阿瑟；有时我为之庆幸，有时我又想哭。她不再是天真的姑娘了。她是个女人——哦，阿瑟！比她母亲坚强得多；她若知道了，总会想法子洗清自己；她受不得那样的猜疑。她像你亲爱的爸爸，”母亲擦着眼说，“我从没想到能在我哪个孩子身上看见他。我在她身上看见他的高洁心性，阿瑟——比你我都沉稳；因为你性子急，像我，亲爱的。再等一小会儿，阿瑟。这可怜的孩子疼苏珊疼得什么似的；她母亲问我，”可怜的文森特太太顿了顿，直望着儿子的脸，“问我——肯不肯把她留在我身边。”
+
+“留在您身边！快打发他们走，”牧师喊道；“自打听见他们的名字，他们带给我们的只有祸事。”
+
+“是啊，亲爱的阿瑟；可这可怜的孩子从没害过任何人。他们如今把她立为大法官法庭的监护人了。若不是那些邪恶与争闹，这事早该办了；而且，亲爱的孩子，”文森特
+
+===Original===
+
+Vincent, anxiously, “I will have to leave Lonsdale, you know, my poor child could not go back there; and we will not stay with you in Carlingford to get you into trouble with your flock,” continued the widow, gazing wistfully in his face to see if she could gather anything of his purpose from his looks; “and with my little income, you know, it would be hard work without coming on you; but all the difficulty is cleared away if we take this child. I was thinking I might take Susan abroad,” said the widow, with a little sigh; “it is the best thing, I have always heard, after such trouble; and it would be an occupation for her when she got better. My dear boy, don’t be hasty; your dear father always took a little time to think upon a thing before he would speak; but you have always had my temper, Arthur. I won’t say any more; we will speak of it, dear, in your sister’s room, when we come home from the meeting tonight.”
+“I think you had better not go to the meeting tonight; there will be nothing said to please you, mother,” said the minister, rising from the table, and taking his favourite position on the hearthrug. His mother turned round frightened, but afraid to show her fright, determined still to look as if she believed everything was going well.
+“No fine speeches, Arthur? My dear boy, I always like to hear you speak. I know you will say what you ought,” said the widow, smiling, with a patient determination in her face. Then there was a pause. “Perhaps you will give me a little sketch of what you are going to say,” she went on, with a tender artifice, concealing her anxiety. “Your dear papa often did, Arthur, when anything was going on among the flock.”
+But Arthur made no reply. His clouded face filled his mother with a host of indefinite fears. But she saw, as she had seen so often, that womanish entreaties were not practicable, and that he must be left to himself. “He will tell me as we go to Salem,” she said in her heart, to quiet its anxious throbbing. “Perhaps you would like to have the room to yourself a little, dear,” she said aloud. “I will go to Susan till it is time to leave; and I know my Arthur will ask the counsel of God,” she added softly, just touching his hand with a tender momentary clasp.
+
+===Chinese===
+
+太太焦灼地说，“你知道，我得离开朗斯代尔了，我可怜的孩子不能回那儿去；我们也不住在卡灵福德你这儿，给你在教民那里招麻烦，”寡妇接着说，怅惘地望着他的脸，想从脸色里探出一点他的打算；“靠我那点小小的进项，不拖累你，日子会很紧；可只要收下这孩子，一切难处就都解开了。我在想，兴许我可以带苏珊出国，”寡妇轻轻叹了口气说；“遭了这样的祸事之后，听说这是顶好的法子；等她好些了，也算有个事做。亲爱的孩子，别急；你亲爱的爸爸从前遇到事，总要先想一等再开口；可你偏偏性子像我，阿瑟。我不再多说了；这件事，亲爱的，等今晚开会回来，到你妹妹房里再谈。”
+
+“我看您今晚还是别去开会了；那里不会有什么叫您爱听的话，妈妈，”牧师说着，从桌边起身，站到他惯常的炉前地毯的位置上。他母亲惊得转过身，却不敢露出惊慌，仍旧决意装作一切顺利的样子。
+
+“不会有漂亮的演说么，阿瑟？亲爱的孩子，我一向爱听你讲话。我知道你会说得得体，”寡妇微笑着说，脸上带着一种耐心的坚决。随后是一阵沉默。“兴许你愿意先给我说说你打算讲什么，”她接着说，用一种温柔的机巧，掩住心里的焦虑。“你亲爱的爸爸从前常这样，阿瑟，羊群里有什么事的时候。”
+
+可阿瑟不作答。他阴沉的脸，叫他母亲心里生出一大群无名的恐惧。可她看出来了——她已这样看过多少回——女人的恳求行不通，只能由他自己去。“去塞勒姆的路上他会告诉我的，”她心里说，好平息那焦灼的悸动。“兴许你想独自在这屋里待一会儿，亲爱的，”她出声说，“我到苏珊那儿去，到该走的时候再来；我知道我的阿瑟会求上帝指教的，”她轻轻地补了一句，柔情地、一瞬地握了握他的手。
+
+===Original===
+
+It was all the minister could do to resist the look of anxious inquiry with which this little caress was accompanied; and then she left him to prepare for his meeting. Whether he asked advice or not of his Father in heaven, the widow asked it for him with tears in her anxious eyes. She had done all that she could do. When the minister was left to himself, he opened his desk and took out the manuscript with which he had been busy last night. It was the speech he had intended to deliver, and he had been pleased with it. He sat down now and read it over to himself, by the white-covered table, on which his mother’s lamp burned bright. Sheet by sheet, as he read it over, the impatient young man tossed into the fire, with hasty exclamations of disgust. He was excited; his mind was in fiery action; his heart moved to the depths. No turgid Homerton eloquence would do now. What he said must be not from the lips, but from the heart.
+
+===Chinese===
+
+这小小的爱抚伴着那样焦灼的探询的眼色，牧师好不容易才顶住；随后她留下他去预备他的大会。他求不求他天上的父指教，不得而知；寡妇替他求了，焦灼的眼里含着泪。她能做的都做了。牧师独自留下后，打开写字台，取出他昨夜忙碌的那份讲稿。那是他打算发表的演说，他曾对它很得意。此刻他在白桌布的桌边坐下，就着母亲那盏点得明亮的灯，独自把它读了一遍。读一页，这不耐烦的年轻人便往火里扔一页，嘴里发出厌恶的急叫。他兴奋着；他的头脑在烈火般地运转；他的心深深撼动。此刻，霍默顿那套浮夸的雄辩再不中用了。他要说的，必须不是出自唇，而是出自心。
+
+## XLII / 四十二
+===Original===
+
+Mrs. Vincent was ready in very good time for the meeting; she brought her son a cup of coffee with her own hand when she was dressed in her bonnet and shawl. She had put on her best bonnet﻿—her newest black silk dress. Perhaps she knew that device of Tozer’s, of which the minister yet was not aware; but Arthur for once was too peremptory and decided for his mother. She who knew how to yield when resistance was impossible, had to give in to him at last. It was better to stay at home, anxious as her heart was, than to exasperate her boy, who had so many other things to trouble him. With much heroism the widow took off her bonnet again and returned to Susan’s room. There could be little doubt now what the minister was going to do. While she seated herself once more by her daughter’s bedside, in a patience which was all but unbearable, her son went alone to his last meeting with his flock. He walked rapidly through Grove Street, going through the stream of Salem people, who were moving in twos and threes in the same direction. A little excitement had sprung up in Carlingford on the occasion. The public in general had begun to find out, as the public generally does, that here was a man who was apt to make disclosures not only of his opinions but of himself wherever he appeared, and that a chance was hereby afforded to the common eye of seeing that curious phenomenon, a human spirit in action﻿—a human heart as it throbbed and changed﻿—a sight more interesting than any other dramatic performance under heaven. There was an unusual throng that night in Grove Street, and the audience was not less amazed than the minister when they found what awaited them in the Salem schoolroom. There Phoebe Tozer and her sister-spirits had been busy all day. Again there were evergreen wreaths on the walls, and the stiff iron gaslights were bristling with holly. Phoebe’s genius had even gone further than on the last great occasion, for there were pink and white roses among the green leaves, and one of the texts which hung on the wall had been temporarily elevated over the platform, framed in wreaths and supported by extempore fastenings, the doubtful security of which filled Phoebe’s artless soul with many a pang of terror.
+
+===Chinese===
+
+文森特太太很早就为大会收拾停当了；她戴好帽子、披上披肩，亲手给儿子端来一杯咖啡。她戴上的是她最好的帽子——她最新的黑绸衣裙。托泽的那个计策，牧师本人还不知道，她或许已经知道了；可这一回，阿瑟的专断与决绝压过了母亲。她深知大势不可抗时便顺从的门道，最后只得依了他。与其惹恼她的男孩——他已有那么多别的事烦心——不如怀着悬心待在家里。寡妇英勇地摘下帽子，回到苏珊房里。牧师要做什么，此刻已几乎没有疑问了。她重新在女儿床边坐下，怀着一份几乎忍不住的忍耐；她的儿子独自去赴他同羊群的最后一次大会。他快步穿过格罗夫街，汇进塞勒姆人流——人们三三两两朝同一方向涌去。这件事在卡灵福德激起了一点轰动。公众，同公众一贯的做派一样，已开始发觉：这里有这么一个人，走到哪里都爱剖白，剖白的不止他的见解，还有他本人；于是凡人的眼睛借此得着一个机会，看看那桩奇观——一颗行动中的人的心灵——一颗搏动着、变幻着的人心——比天底下任何戏剧演出都好看的一景。那晚格罗夫街人头罕有地拥挤；而当人们发觉塞勒姆学堂里等着他们的是什么时，会众的惊愕也不下于牧师。菲比·托泽和她的姊妹们已经忙了一整天。墙上又挂起了常青藤的花环，僵硬的铁煤气灯上插满了冬青。菲比的天才这回比上回那场大典还更进了一步：绿叶间缀上了粉白两色的纸玫瑰，墙上挂着的一条经文还被临时升上了讲台上方，用花环镶了框，靠几处临时性的系挂撑着——那悬悬不稳的样子，一想起它随时会轰然砸在她父亲焦虑的头顶上，菲比天真的心里就一阵阵发慌。
+
+===Original===
+
+It was the tender injunction, “Love one another,” which had been elevated to this post of honour, and this was the first thing which met Vincent’s eye as he entered the room. Underneath, the platform table was already filled with the elite of the flock. The ladies were all in their best bonnets in that favoured circle, and Tozer stood glorious in his Sunday attire﻿—but in his own mind privately a little anxious as to the effect of all this upon the sensitive mind of the minister﻿—by the side of the empty chair which had been left for the president of the assembly. When Vincent was seen to enter, it was Tozer who gave the signal for a burst of cheering, which the pleased assembly, newly aware of the treat thus provided for it, performed heartily with all its boots and umbrellas. Through this applause the minister made his way to the platform with abstracted looks. The cheer made no difference upon the stubborn displeasure and annoyance of his face. Nothing that could possibly have been done to aggravate his impatient spirit and make his resolve unalterable, could have been more entirely successful than poor Tozer’s expedient for the conciliation of the flock. Angry, displeased, humbled in his own estimation, the unfortunate pastor made his way through the people, who were all smiles and conscious favour. A curt general bow and cold courtesy was all he had even for his friends on the platform, who beamed upon him as he advanced. He was not mollified by the universal applause; he was not to be moved to complaisance by any such argument. He would not take the chair, though Tozer, with anxious officiousness, put it ready for him, and Phoebe looked up with looks of entreaty from behind the urn. In the sight of all the people he refused the honour, and sat down on a little supernumerary seat behind, where he was not visible to the increasing crowd. This refusal sent a thrill through all the anxious deacons on the platform. They gathered round him to make remonstrances, to which the minister paid no regard. It was a dreadful moment. Nobody knew what to do in the emergency. The throng streamed in till there was no longer an inch of standing-ground, nor a single seat vacant, except that one empty chair which perplexed the assembly. The urns began to smoke less hotly; the crowd gave murmurous indications of impatience as the deacons cogitated﻿—What was to be done?
+
+===Chinese===
+
+被升上这个荣誉位置的，是那条温情的诫命：“彼此相爱”；文森特一进屋，头一眼撞上的便是它。下面，讲台的桌上已坐满了羊群的精华。那个受宠的圈子里，女士们个个戴着最好的帽子，托泽穿着礼拜天的礼服，神采奕奕地立在留给大会主席的空椅旁——只是心里暗暗有点担心，这一切会对牧师敏感的心思起什么作用。人们望见文森特进来，是托泽发的信号，引出一阵欢呼；兴高采烈的会众——方才醒悟到自己竟有这样一场好戏可看——用他们的靴子和阳伞敲出一片，热烈地应和。牧师神情恍惚地穿过这片掌声走上讲台。欢呼对他脸上那股执拗的不快与恼怒，没有起一点作用。要说有什么办法能把他不耐的心境激到极处、把他的决心钉死，那么可怜的托泽这个安抚羊群的妙计，真是再成功不过了。这倒霉的牧师又怒、又恼、又在自尊上受了贬，从那一脸堆笑、自觉恩宠的人们中间穿行而过。对台上那些迎着他满面生辉的朋友，他也只还了一个简慢的总鞠躬和冷冷的客套。普世的掌声软化不了他；这样的道理打动不了他，叫他随和。他不肯入主席的座，尽管托泽殷勤而慌忙地替他把椅子摆好，菲比在茶汤壶后面仰起恳求的脸。他当着全体会众的面辞了这份荣典，在后面一张多余的小凳上坐下——渐渐增多的人群已经看不见他了。这一拒绝叫台上所有焦灼的执事们周身一颤。他们围拢来劝阻，牧师毫不理会。这是可怕的一刻。谁都不知道这变局该怎么办。人流涌进来，直到没有一寸立足之地，没有一个空位——只剩那把叫全会众犯疑的空椅。茶汤壶冒的汽渐渐弱了；执事们苦苦思索，人群发出不满的嗡嗡——怎么办？
+
+===Original===
+
+﻿—the tea at least must not be permitted to get cold. At last Mr. Brown stood up and proposed feebly, that as Mr. Vincent did not wish to preside, Mr. Tozer should be chairman on this joyful occasion. The Salem folks, who thought it a pity to neglect the good things before them, assented with some perplexity, and then the business of the evening began.
+It was very lively business for the first half-hour. Poor Mrs. Tufton, who was seated immediately in front of the minister, disturbed by his impatient movements, took fright for the young man; and could not but wonder in herself how people managed to eat cake and drink tea in such an impromptu fashion, who doubtless had partaken of that meal before leaving home, as she justly reflected. The old minister’s wife stood by the young minister with a natural esprit the corps, and was more anxious than she could account for. A certain cloud subdued the hilarity of the table altogether; everybody was aware of the dark visage of the minister, indignant and annoyed, behind. A certain hush was upon the talk, and Tozer himself had grown pale in the chair, where the good butterman by no means enjoyed his dignity. Tozer was not so eloquent as usual when he got up to speak. He told the refreshed and exhilarated flock that he had made bold to give them a little treat, out of his own head, seeing that everything had gone off satisfactory last night; and they would agree with him as the minister had no call to take no further trouble in the way of explanations. A storm of applause was the response of the Salem folks to this suggestion; they were in the highest good-humour both with themselves and the minister﻿—ready to vote him a silver tea-service on the spot, if anybody had been prompt enough to suggest it. But a certain awe stole over even that delighted assembly when Mr. Vincent came forward to the front of the table and confronted them all, turning his back upon his loyal supporters. They did not know what to make of the dark aspect and clouded face of the pastor, relieved as it was against the alarmed and anxious countenances behind him. A panic seized upon Salem: something which they had not anticipated﻿—something very different from the programme﻿—was in the minister’s eye.
+The Pigeons were in a back seat﻿—very far back, where Mrs.
+
+===Chinese===
+
+——至少，茶是万万不能叫它凉了的。末了布朗先生站起来，怯怯地提议：既然文森特先生不愿主持，这个欢乐的场合便请托泽先生担任主席。塞勒姆的众人觉得眼前的好东西可惜辜负，便带着几分惶惑应了；于是晚间的正事开场了。
+
+头半个钟头，正事进行得非常热闹。可怜的塔夫顿太太恰好坐在牧师正前方，被他烦躁的动静扰着，替这年轻人捏一把汗；她心里也不免纳闷：这些人家里想来出发前都用过茶点了——她这样想是公正的——怎么还能这样即兴地吃糕喝茶。老牧师的妻子本着天然的同袍之道，站在年轻牧师一边，焦急得自己也说不清缘故。一片阴云整个罩住了台上的欢闹：人人都觉出背后那阴沉的、愠怒的牧师的脸面。谈话带着一层压低，连托泽本人坐在主席位上也发了白——这位好心的卖黄油人在他的尊严里一点也享受不着。托泽起身讲话时，不及往常雄辩。他告诉重新振作、兴致勃勃的羊群：他自作主张，给他们备了一点小乐子，因为昨晚一切进行得圆满；再说，牧师既不必再费心解释什么，大家也都会赞成他。这个提议博得塞勒姆众人一阵暴风雨般的掌声；他们对他们自己、对牧师，都怀着十二分的好意——谁若当场提议赠牧师一套银茶具，他们当场就表决通过。可是当文森特先生走到桌前、背对忠诚的拥护者、面对他们全体时，连这欢喜的会众也悄悄爬上一层敬畏。他们捉摸不透牧师那阴沉的面色和罩云的脸——衬着身后那一张张惊惶焦灼的面孔。一阵恐慌攫住了塞勒姆：一件他们不曾料到的事——一件同节目单大相径庭的事——在牧师眼里。
+
+皮金一家坐在后排——顶后头，前一晚文森特太太
+
+===Original===
+
+Vincent had been the previous evening﻿—spies to see what was going on, plotting the Temperance Hall and an opposition preacher in their treacherous hearts; but even Mrs. Pigeon bent forward with excitement in the general flutter. When the minister said “My friends,” you could have heard a pin drop in the crowded meeting; and when, a minute after, a leaf of holly detached itself and fluttered down from one of the gaslights, the whole row of people among whom it fell thrilled as if they had received a blow. Hush! perhaps it is not going to be so bad after all. He is talking of the text there over the platform, in its evergreen frame, which Phoebe trembles to think may come down any moment with a crash upon her father’s anxious head. “Love one another!” Is Mr. Vincent telling them that he is not sure what that means, though he is a minister﻿—that he is not very sure what anything means﻿—that life is a great wonder, and that he only faintly guesses how God, being pitiful, had the heart to make man and leave him on this sad earth? Is that what he says as he stands pale before the silent assembly, which scarcely dares draw breath, and is ashamed of its own lightness of heart and vulgar satisfaction with things in general? That is what the minister says. “The way is full of such pitfalls﻿—the clouds so heavy overhead﻿—the heavens, so calm and indifferent, out of reach﻿—cannot we take hands and help each other through this troubled journey?” says the orator, with a low voice and solemn eyes. When he pauses thus and looks them all in the face, the heart of Salem fails. The very gaslights seem to darken in the air, in the silence, and there is not one of the managers who does not hear the beating of his own heart. Then suddenly the speaker raises his voice, raises his hand, storms over their heads in a burst of indignation not loud but grand. He says “No.”﻿—“No!” exclaims the minister﻿—“not in the world, not in the church, nowhere on earth can we be unanimous except by moments. We throw our brother down, and then extend a hand to him in charity﻿—but we have lost the art of standing side by side. Love! it means that you secure a certain woman to yourself to make your hearth bright, and to be yours forever; it means that you have children who are yours, to perpetuate your name and your tastes and feelings.
+
+===Chinese===
+
+坐过的位置——是来窥探动静的奸细，他们那条奸心里正盘算着戒酒会堂和一位对着干的传道人；可连皮金太太也在普遍的骚动里兴奋地探身向前。牧师说出“我的朋友们”时，满场拥挤的会众静得针落可闻；一分钟后，一片冬青叶从一盏煤气灯上脱开，飘飘落下，落进的那一排人浑身一颤，仿佛挨了一记打。嘘！也许事情到底不至于那样糟。他在讲台上方那条经文——那框着常青藤、害得菲比时刻担心它会轰隆砸在她父亲焦虑头顶上的经文。“彼此相爱！”文森特先生是在告诉他们：他虽是牧师，却拿不准这话什么意思——他不大拿得准任何话什么意思——人生是一桩大奇观，他只约略猜到，上帝既有怜悯，怎么忍心造了人、又把他撇在这片愁苦的大地上？他站在默然的会众面前，脸色苍白——那会众几乎不敢喘气，为自己方才的轻浮欢畅、为自己对世事的庸俗满足暗自羞愧——他说的是这个么？牧师说的就是这个。“路上处处是这样的陷坑——头顶的云这样沉——高天那样平静、那样冷漠、够又够不着——我们难道不能携起手来，彼此扶助，走完这段多难的旅程？”这位演说家用低低的声音、庄重的眼睛说。他这样停顿、把每个人的脸都望过一遍时，塞勒姆的心怯了。寂静里，连煤气灯也仿佛在空气里暗了下去；理事们个个听得见自己的心跳。随后，演讲人陡然扬起声音，扬起手，一阵不高却庄严的义愤，从他们头顶上滚过。他说“不。”——“不！”牧师喊道——“在世上，在教会里，普天之下，我们除了转瞬的时刻，永远做不到一致。我们把弟兄打翻在地，再发慈善心伸一只手给他——可是并肩而立的艺术，我们已经失传了。爱！它的意思不过是：你把某个女人弄到手，好叫你的炉火明亮，叫她永远归你；它的意思不过是：你有了儿女，儿女是你的，好传你的姓氏、你的趣味和感情。
+
+===Original===
+
+It does not mean that you stand by your brother for him and not for you!”
+Then there followed another pause. The Salem people drew a long breath and looked in each other’s faces. They were guilty, self-convicted; but they could not tell what was to come of it, nor guess what the speaker meant. The anxious faces behind, gazing at him and his audience, were blank and horror-stricken, like so many conspirators whose leader was betraying their cause. They could not tell what accusation he might be going to make against them, to be confirmed by their consciences; but nobody except Tozer had the least conception what he was about to say.
+The minister resumed his interrupted speech. Nobody had ventured to cheer him; but during this last pause, seeing that he himself waited, and by way of cheering up their own troubled hearts, a few feeble and timid plaudits rose from the further end of the room. Mr. Vincent hurriedly resumed to stop this, with characteristic impatience. “Wait before you applaud me,” said the Nonconformist. “I have said nothing that calls for applause. I have something more to tell you﻿—more novel than what I have been saying. I am going to leave Carlingford. It was you who elected me, it is you who have censured me, it was you last night who consented to look over my faults and give me a new trial. I am one of those who have boasted in my day that I received my title to ordination from no bishop, from no temporal provision, from no traditionary church, but from the hands of the people. Perhaps I am less sure than I was at first, when you were all disposed to praise me, that the voice of the people is the voice of God; but, however that may be, what I received from you I can but render up to you. I resign into your hands your pulpit, which you have erected with your money, and hold as your property. I cannot hold it as your vassal. If there is any truth in the old phrase which calls a church a cure of souls, it is certain that no cure of souls can be delegated to a preacher by the souls themselves who are to be his care. I find my old theories inadequate to the position in which I find myself, and all I can do is to give up the post where they have left me in the lurch. I am either your servant, responsible to you, or God’s servant, responsible to Him﻿—which is it? I cannot tell; but no man can serve two masters, as you know.
+
+===Chinese===
+
+却不意味着：你站在弟兄身旁，是为着他，而不是为着你自己！”
+
+随后又是一次停顿。塞勒姆的众人长长抽了口气，面面相觑。他们有罪，自我定罪了；可他们猜不到这将引向何方，也猜不出演讲人是什么用意。他身后那些焦灼的脸，望着他又望着会众，一片茫然、一片惊骇，像一群首领正出卖着他们大业的同谋。他们猜不到他可能就要对他们提出怎样的控诉，由他们自己的良心来作证；可是除了托泽，没有一个人对他要说的话有半点概念。
+
+牧师接着他那被打断的演说讲下去。没有人敢给他喝彩；可趁着这最近一次停顿，见他本人也在等待，为给自己慌乱的心壮胆，屋子那头升起几声微弱胆怯的掌声。文森特先生急急抢着往下讲，好止住它们——这是他特有的急躁。“先别急着给我鼓掌，”这非国教徒说。“我还没有说什么值得鼓掌的话。我还有话要告诉你们——比我方才说的更新鲜。我要离开卡灵福德了。选举我的是你们，责难我的是你们，昨夜肯不计我过、再给我一次机会的也是你们。我是曾经夸过口的那种人：我的圣职受任，不来自任何主教，不来自任何世俸，不来自任何因袭的教会，只来自人民的手。也许，比起当初你们人人称许我的时候，我如今不那么笃定了——人民的声音就是上帝的声音；可不管怎样，我从你们手里领受的，我只能交还你们。我把你们的讲坛归还你们之手——那是你们出钱建起的，是你们的产业。我不能做你们的封臣来据有它。倘若教会乃灵魂之医治这句老话里有半点真，那么，任何灵魂之医治，都断不能由那些受他照管的灵魂自己委派给一位传道人。我发觉我的旧理论，配不上我此刻的处境；我所能做的，只有交出这个岗位——正是那些理论，把我撂在了它的半路。我要么是你们的仆人，向你们负责；要么是上帝的仆人，向祂负责——究竟是哪个？我说不清；可是一个人不能侍奉两个主人，这你们是知道的。
+
+===Original===
+
+Many of you have been kind to me﻿—chief among all,” said Vincent, turning once round to look in Tozer’s anxious face, “my friend here, who has spared no pains either to make me such a pastor as you wished, or to content me with that place when he had secured it. I cannot be content. It is no longer possible. So there remains nothing but to say goodbye﻿—goodbye!﻿—farewell! I will see you again to say it more formally. I only wish you to understand now that this is the decision I have come to, and that I consider myself no longer the minister of Salem from this night.”
+Vincent drew back instantly when he had said these words, but not before half the people on the platform had got up on their feet, and many had risen in the body of the room. The women stretched out their hands to him with gestures of remonstrance and entreaty. “He don’t mean it; he’s not going for to leave us; he’s in a little pet, that’s all,” cried Mrs. Brown, loud out. Phoebe Tozer, forgetting all about the text and the evergreens, had buried her face in her handkerchief and was weeping, not without demonstration of the fact. Tozer himself grasped at the minister’s shoulder, and called out to the astonished assembly that “they weren’t to take no notice. Mr. Vincent would hear reason. They weren’t a-going to let him go, not like this.” The minister had almost to struggle through the group of remonstrant deacons. “You don’t mean it, Mr. Vincent?” said Mrs. Tozer; “only say as it’s a bit o’ temper, and you don’t mean it!” Phoebe, on her part, raised a tear-wet cheek to listen to the pastor’s reply; but the pastor only shook his head, and made no answer to the eager appeals which assailed him. When he had extricated himself from their hands and outcries, he hastened down the tumultuous and narrow passage between the benches, where he would not hear anything that was addressed to him, but passed through with a brief nod to his anxious friends. Just as Vincent reached the door, he perceived, with eyes which excitement had made clearer than usual, that his enemy, Pigeon, had just got to his feet, who shouted out that the pastor had spoken up handsome, and that there wasn’t one in Salem, whatever was their inclination, as did not respect him that day.
+
+===Chinese===
+
+你们许多人待我很好——尤其突出的，”文森特说着，回身望了一眼托泽焦灼的脸，“是我这位朋友，他不遗余力，既要把我造成你们期望的那种牧师，又要在把位子保住之后，叫我安于那个位子。我安不下去。再没有可能了。所以别无他法，只有道别了——再见了！——珍重！我还会同你们再见，正式作别。此刻我只要你们明白：这是我已定的决意，从今夜起，我不再自认是塞勒姆的牧师。”
+
+文森特说完这几句，立刻退下；可还没退完，台上已有一半人站起，屋里也有许多人立了起来。女人们朝他伸出手，做出劝阻与恳求的姿势。“他不是那个意思；他不会撇下我们走的；他有点小性子，就这么回事，”布朗太太大声喊出来。菲比·托泽把经文和常青藤忘了个干净，把脸埋在手帕里哭，还哭得颇有声势。托泽本人一把抓住牧师的肩膀，向惊愕的会众喊话说“大家不要理会。文森特先生会听劝的。他们不会就这样放他走的。”牧师几乎是从那群劝阻的执事中间挤出去的。“您不是那个意思吧，文森特先生？”托泽太太说；“只消说一句这是一时使性，您不是那个意思！”菲比呢，也仰起泪湿的脸颊，候着牧师的回答；可牧师只摇了摇头，对劈头而来的恳求不作一声。等他挣脱出他们的手和喊声，便顺着长凳间那条骚动的窄道疾步而去——一路上人们对他说什么他一概不听，只对焦灼的朋友们略一颔首，径直穿过。文森特刚到门口，便以兴奋中分外清亮的眼睛看见：他的仇敌皮金刚刚站起身来，高声喊道，牧师这番话讲得漂亮，塞勒姆里无论人心向背如何，今天没有一个不敬重他的。
+
+===Original===
+
+Though he paid no visible attention to the words, perhaps the submission of his adversary gave a certain satisfaction to the minister’s soul; but he took no notice of this nor anything else, as he hurried out into the silent street, where the lamps were lighted, and the stars shining unobserved overhead. Not less dark than the night were the prospects which lay before him. He did not know what he was to do﻿—could not see a day before him of his new career; but, nevertheless, took his way out of Salem with a sense of freedom, and a thrill of new power and vigour in his heart.
+Behind he left a most tumultuous and disorderly meeting. After the first outburst of dismay and sudden popular desire to retain the impossible possession which had thus slid out of their hands﻿—after Tozer’s distressed entreaty that they would all wait and see if Mr. Vincent didn’t hear reason﻿—after Pigeon’s reluctant withdrawal of enmity and burst of admiration, the meeting broke up into knots, and became not one meeting, but a succession of groups, all buzzing in different tones over the great event. Resolutions, however, were proposed and carried all the same. Another deputation was appointed to wait on Mr. Vincent. A proposal was made to raise his “salary,” and a subscription instituted on the spot to present him with a testimonial. When all these things were concluded, nothing remained but to dismiss the assembly, which dispersed not without hopes of a satisfactory conclusion. The deacons remained for a final consultation, perplexed with alarms and doubts. The repentant Pigeon, restored to them by this emergency, was the most hopeful of all. Circumstances which had changed *his* mind must surely influence the pastor. An additional fifty pounds of “salary”﻿—a piece of plate﻿—a congregational ovation﻿—was it to be supposed that any Dissenting minister bred at Homerton could withstand such conciliatory overtures as these?
+
+===Chinese===
+
+这些话他表面上没有理会；可是仇敌的降服，或许也给牧师的灵魂一份满足；但他对这个、对别的一切都未加理会，匆匆出到寂静的街上——街灯已点，星星在头顶无人注意地亮着。同夜色一样暗的，是他面前的前程。他不知道自己要做什么——望不见新人生前面的哪怕一天；然而，他走出塞勒姆时，怀着一种自由之感，心头掠过一阵新的力量与生机。
+
+他身后留下的是一场大乱的大会。先是那一阵惊惶，和大众骤起的、想留住这件已经滑出手心的无法占有之物的愿望——接着是托泽痛苦的恳求，请大家且等一等，看文森特先生是不是会听劝——接着是皮金勉强收起的敌意和迸发的赞赏——这以后，大会散成一小团一小团，不再是一个大会，而成了一连串的小圈子，各自用不同的调门为这件大事嗡嗡不休。然而决议照提照通过。又指定了一个代表团去谒见文森特先生。有人提议给他加“薪”，当场发起了一份赠他纪念品的认捐。这些统统办完，剩下的只有散会了；会众散去时，并非不怀着圆满解决的希望。执事们留下来作最后的商议，被惊惶与疑虑搅得团团转。悔改的皮金——这场变故把他重新送回到他们中间——是所有人里最有指望的。连他都能回心转意的事，必定也劝得动牧师。加“薪”五十镑——一件银器——一场会众的欢呼——难道还能设想，霍默顿出身的非国教牧师，抵得住这样一套修好的厚礼么？
+
+## XLIII / 四十三
+===Original===
+
+But the deputation and the increased salary and the silver salver were all ineffectual. Arthur would not hear reason, as his mother knew. It was with bitter restrained tears of disappointment and vexation that she heard from him, when he returned to that conference in Susan’s room, the events of the evening. It came hard upon the widow, who had invited her son to his sister’s bedside that they might for the first time talk together as of old over all their plans. But though her heart ached over the opportunity thus thrown away, and though she asked herself with terror, “What was Arthur to do now?” his mother knew he was not to be persuaded. She smiled on Tozer next morning, ready to cry with vexation and anxiety as she was. “When my son has made up his mind, it will be vain for anyone to try to move him,” said the widow, proud of him in spite of all, though her heart cried out against his imprudence and foolishness; and so it proved. The minister made his acknowledgments so heartily to the good butterman, that Tozer’s disclaimer of any special merit, and declaration that he had but tried to “do his dooty,” was made with great faltering and unsteadiness; but the Nonconformist himself never wavered in his resolve. Half of Carlingford sat in tears to hear Mr. Vincent’s last sermon. Such a discourse had never been heard in Salem. Scarcely one of the deacons could find a place in the crowded chapel to which all the world rushed; and Tozer himself listened to the last address of his minister from one of the doors of the gallery, where his face formed the apex and culminating point of the crowd to Mr. Vincent’s eyes. When Tozer brushed his red handkerchief across his face, as he was moved to do two or three times in the course of the sermon, the gleam seemed to the minister, who was himself somewhat excited, to redden over the entire throng. It was thus that Mr. Vincent ended his connection with Salem Chapel. It was a heavy blow to the congregation for the time﻿—so heavy that the spirit of the butterman yielded; he was not seen in his familiar seat for three full Sundays after; but the place was mismanaged in Pigeon’s hands, and regard for the connection brought Tozer to the rescue. They had Mr. Beecher down from Homerton, who made a very good impression.
+
+===Chinese===
+
+可代表团也好，加薪也好，银盘也好，一概无用。阿瑟听不进劝——这一点他母亲早知道。他回到苏珊房里那场聚谈中，把晚间的事讲给她听时，她听着，失望与恼恼的苦泪忍了又忍。这对寡妇是个沉重的打击——她请儿子到妹妹床边，本为了让他们头一回像从前一样，把所有的打算摊开来一家人商量。机会就这样丢了，她心里作痛；她惶惶自问“阿瑟如今可怎么办？”——可母亲知道，劝是劝不动他的。第二天早晨，她对托泽强笑着，其实一腔的恼恼焦灼，随时要哭出来。“我儿子既已拿定主意，谁想扳动他都是枉然，”寡妇说——尽管心里连连叫着他的莽撞糊涂，到底还是为他骄傲。事实也正如此。牧师向好心的黄油商致谢，谢得那样恳切，托泽连声申明自己没什么功劳、“不过是尽了本分”，说得结结巴巴、颠三倒四；可这位非国教徒自己的决心，纹丝没动。
+
+文森特先生的告别讲道，半座卡灵福德的人是含泪听完的。塞勒姆从未听过这样一篇道。万人空巷涌进礼拜堂，拥挤得连执事们几乎也寻不到座位；托泽本人是从楼廊的一扇门里听完他牧师的临别讲道的——在文森特先生眼里，那张脸恰是整个人海的顶点与绝顶。讲道中间，托泽两三次忍不住举起红手帕抹脸；在也颇为激动的牧师看来，那手帕一闪，仿佛整个人海都泛起了红。文森特先生同塞勒姆礼拜堂的缘分，就这样了结了。对会众，这是一时沉重的打击——沉重得黄油商的精神都垮了：此后整整三个星期天，他惯常的座位上不见他的人；可摊子交到皮金手里治理得一塌糊涂，对“本会”的责任心又把托泽召回来救场。他们从霍默顿请来了比彻先生，此人留下的印象很不错。
+
+===Original===
+
+The subsequent events are so well known in Carlingford, that it is hardly necessary to mention the marriage of the new minister, which took place about six months afterwards. Old Mr. Tufton blessed the union of his dear young brother with the blushing Phoebe, who made a most suitable minister’s wife in Salem after the first disagreeables were over; and Mr. Beecher proved a great deal more tractable than any man of genius. If he was not quite equal to Mr. Vincent in the pulpit, he was much more complaisant at all the tea-parties; and, after a year’s experience, was fully acknowledged, both by himself and others, to have made an ’it.
+Vincent meanwhile plunged into that world of life which the young man did not know; not that matters looked badly for him when he left Carlingford﻿—on the contrary, the connection in general thrilled to hear of his conduct and his speech. The enthusiasm in Homerton was too great to be kept within bounds. Such a demonstration of the rightful claims of the preacher had not been made before in the memory of man; and the enlightened Nonconforming community did honour to the martyr. Three vacant congregations at least wooed him to their pulpits; his fame spread over the country: but he did not accept any of these invitations; and after a while the eminent Dissenting families who invited him to dinner, found so many other independencies cropping out in the young man, that the light of their countenances dimmed upon him. It began to be popularly reported, that a man so apt to hold opinions of his own, and so convinced of the dignity of his office, had best have been in the Church where people knew no better. Such, perhaps, might have been the conclusion to which he came himself; but education and prejudice and Homerton stood invincible in the way. A Church of the Future﻿—an ideal corporation, grand and primitive, not yet realised, but surely real, to be come at one day﻿—shone before his eyes, as it shines before so many; but, in the meantime, the Nonconformist went into literature, as was natural, and was, it is believed in Carlingford, the founder of the *Philosophical Review*, that new organ of public opinion. He had his battle to fight, and fought it out in silence, saying little to anyone.
+
+===Chinese===
+
+后来的事在卡灵福德人所共知，新牧师的婚礼简直无须一提——那是在大约六个月之后。老塔夫顿先生为他亲爱的年轻弟兄同红着脸的菲比的结合祝了福；头几桩别扭过去之后，菲比在塞勒姆做了一位再合适不过的牧师太太；而比彻先生也证明，比任何天才都好使得多。讲坛上他虽比不得文森特先生，各家的茶会上却殷勤得多；一年的经验之后，他自己和众人都完全公认：他“成”了。
+
+与此同时，文森特一头扎进了那个年轻人尚不认识的生命世界；倒不是说他离开卡灵福德时光景不佳——恰恰相反，“本会”上下听说他的行止与言论，无不为之振奋。霍默顿的热忱更是涨破了堤。记忆所及，还从未有过这样一场运动，为传道人的正当权利张目；开明的非国教社群向这位殉道者致敬。至少有三家出缺的会众向他发出聘书，请他登坛；他的名声传遍全国：可这些邀请他一概没有应；过不多久，那些请他吃饭的显贵非国教人家，发现这年轻人身上层出不穷地冒出别的种种“独立”，脸上的光对他便渐渐淡了。流行起一种说法：一个这样惯于自持己见、又这样笃信自身职分尊严的人，当初最好进国教会去——那儿的人不懂这些。这或许也是他自己得出的结论；可是教育、成见和霍默顿，不可战胜地拦在路上。一座“未来的教会”——一个理想的大团体，崇高而古朴，尚未实现，却确然真实，终有一日可达——在他眼前闪耀，一如它在许多人眼前闪耀；但与此同时，这位非国教徒进了文学界，也是自然——卡灵福德的人相信，那份新的舆论喉舌《哲学评论》（Philosophical Review），便是他创办的。他有他的仗要打，便默默地打到底，对谁也不多说。
+
+===Original===
+
+Sundry old arrows were in his heart, still quivering by times as he fought with the devil and the world in his desert; but he thought himself almost prosperous, and perfectly composed and eased of all fanciful and sentimental sorrows, when he went, two or three years after these events, to Folkestone, to meet his mother and sister, who had been living abroad, away from him, with their charge, and to bring them to the little house he had prepared for them in London, and where he said to himself he was prepared, along with them﻿—a contented but neutral-coloured household﻿—to live out his life.
+But when Mr. Vincent met his mother at Folkestone, not even the haze of the spring evening, nor the agitation of the meeting, which brought back again so forcibly all the events which accompanied the parting, could soften to him the wonderful thrill of surprise, almost a shock, with which he looked upon two of the party. The widow, in her close white cap and black bonnet, was unchanged as when she fell, worn out, into his arms on her first visit to Carlingford. She gave a little cry of joy as she saw her son. She trembled so with emotion and happiness, that he had to steady her on his arm and restrain his own feelings till another time. The other two walked by their side to the hotel where they were to rest all night. He had kissed Susan in the faint evening light, but her brother did not know that grand figure, large and calm and noble like a Roman woman, at whom the other passengers paused to look as they went on; and his first glance at the younger face by her side sent the blood back to his heart with a sudden pang and thrill which filled him with amazement at himself. He heard the two talking to each other, as they went up the crowded pier in the twilight, like a man walking in a dream. What his mother said, leaning on his arm, scarcely caught his attention. He answered to her in monosyllables, and listened to the voices﻿—the low, sweet laughter, the sound of the familiar names. Nothing in Susan’s girlish looks had prophesied that majestic figure, that air of quiet command and power. And a wilder wonder still attracted the young man’s heart as he listened to the beautiful young voice which kept calling on Susan, Susan, like some sweet echo of a song. These two, had they been into another world, an enchanted country?
+
+===Chinese===
+
+几支旧箭还留在他心里，在他于自己的荒野里与魔鬼与世界缠斗时，仍不时颤动；可这些事过去两三年后，他去福克斯通接母亲和妹妹——她们带着她们监护的那孩子，旅居国外，远离着他——要把她们接进他在伦敦备下的小宅，并自忖已准备好同她们一起、守着一个安稳而无色彩的家、度完此生时，他自觉已近乎顺遂，已全然平静，一切绮丽感伤的哀愁都已纤解。
+
+可是，当文森特先生在福克斯通见到母亲时，任是春夜的薄霭，任是重逢的激动——那激动把别离前后的种种事件又那样猛地带了回来——都磨不掉他望见一行人中那两位时，那阵近乎震荡的惊奇之颤。寡妇裹着紧紧的白便帽、戴着黑色出门帽，同她头一回去卡灵福德、力竭跌进他怀里时一模一样，全无改变。一见儿子，她轻轻欢呼了一声。她激动与幸福得直颤，他只得扶稳她，也把自己的一腔情感捺到日后。另外两位走在他们身旁，一同去歇夜的那家旅馆。暮色微茫中他吻过苏珊，可做哥哥的已认不出那雍容的身影——高大、沉静、高贵，像一位罗马妇人，路过的旅客都要驻足看一看；而他对她身旁那张更年轻的脸的第一瞥，让血液带着一阵骤痛与震颤涌回心脏，他为自己的失态暗暗惊愕。暮色里走上拥挤的码头时，他听那两个彼此说话，像行在梦中。母亲倚着他臂说的话，几乎没进他耳朵。他单字应答着，只顾听那两个声音——低低的、甜的笑声，熟稳的名字的音。苏珊少女时的容貌里，没有一分预示过这样雍容的身影、这样静穆的号令与力量之气。而听着那一直唤着“苏珊、苏珊”的美丽年轻嗓音——像一支歌的甜美回声——年轻人的心被更狂放的惊异攫住了。这两个人，莫不是去过另一个世界、一座施了魔法的国度？
+
+===Original===
+
+When they came into the lighted room, and he saw them divest themselves of their wrappings, and beheld them before him, visible tangible creatures and no dreams, Vincent was struck dumb. He seemed to himself to have been suddenly carried out of the meaner struggles of his own life into the air of a court, the society of princes. When Susan came up to him and laid her two beautiful hands on his shoulders, and looked with her blue eyes into his face, it was all he could do to preserve his composure, and conceal the almost awe which possessed him. The wide sleeve had fallen back from her round beautiful arm. It was the same arm that used to lie stretched out uncovered upon her sickbed like a glorious piece of marble. Her brother could scarcely rejoice in the change, it struck him with so much wonder, and was so different from his thoughts. Poor Susan! he had said in his heart for many a day. He could not say poor Susan now.
+“Arthur does not know me,” she said, with a low, liquid voice, fuller than the common tones of women. “He forgets how long it is ago since we went away. He thinks you cannot have anything so big belonging to you, my little mother. But it is me, Arthur. Susan all the same.”
+“Susan perhaps, since you say so﻿—but not all the same,” said Arthur, with his astonished eyes.
+“And I daresay you don’t know Alice either,” said his sister. “I was little and Alice was foolish when we went away. At least I was little in Lonsdale, where nobody minded me. Somehow most people mind me now, because I am so big, I suppose; and Alice, instead of being foolish, is a little wise woman. Come here, Alice, and let my brother see you. You have heard of him every day for three years. At last here is Arthur; but what am I to do if he has forgotten me?”
+“I have forgotten neither of you,” said the young man. He was glad to escape from Susan’s eyes, which somehow looked as if they were a bit of the sky, a deep serene of blue; and the little Alice imagined he did not look at her at all, and was a little mortified in her tender heart. Things began to grow familiar to him after a while.
+
+===Chinese===
+
+走进灯亮的房间，看着她们卸下包裹的斗篷，眼见她们立在面前——看得见、摸得着的血肉，不是梦影——文森特哑然了。他仿佛忽然被抬出了自己那场寒碜的人生苦斗，抬进一座宫廷的空气里、亲王贵胄的社交中。苏珊走上前来，把两只美丽的手搭上他的肩，用那双蓝眼睛望着他的脸，他竭尽全力才守住镇定，掩住那几乎攫住他的敬畏。宽大的衣袖从她圆润美丽的手臂上滑落。还是那条手臂——从前在病床上，总那样裸着伸直，像一段华美的大理石。做哥哥的简直欢喜不起来——这变化给他的惊异太重，同他心里的影子相去太远。多少天来，他心里念的都是“可怜的苏珊！”如今，他再也说不出“可怜的苏珊”了。
+
+“阿瑟认不得我了，”她说，声音低而圆润，比寻常女子的声口更饱满。“他忘了我们走后过了多久。他想着您不可能有这么高大的家里人，我的小妈妈。可是我呀，阿瑟。还是那个苏珊。”
+
+“苏珊兴许是，既然你这么说——可不是‘还是那个’了，”阿瑟说，眼睛里满是惊奇。
+
+“我敢说你也不认得艾丽斯了，”他妹妹说。“我们走的时候，我小，艾丽斯傻。至少在朗斯代尔我小，谁也不把我放在眼里。不知怎么，如今大多数人都不敢怠慢我了，大概因为我长这么高大；艾丽斯呢，不傻了，成了个小小的明白人。过来，艾丽斯，让我哥哥瞧瞧你。三年里你天天听人说起他。阿瑟总算来了；可他要是把我忘了，我可怎么办？”
+
+“你们俩我谁也没忘，”年轻人说。他巴不得逃开苏珊的眼睛——那双眼睛不知怎的像一爿天空，一片深湛的安蓝；小艾丽斯却以为他压根没看她，柔嫩的心里微微受了点委屈。过了一阵，一切渐渐对他熟稳起来。
+
+===Original===
+
+However wonderful they were, they were real creatures, who did not vanish away, but were close by him all the evening, moving about﻿—this with lovely fairy lightness, that with majestic maiden grace﻿—talking in a kind of dual, harmonious movement of sound, filling the soft spring night with a world of vague and strange fascination. The window was opened in their sitting-room, where they could see the lights and moving figures, and, farther off, the sea﻿—and hear outside the English voices, which were sweet to hear to the strangers newly come home. Vincent, while he recovered himself, stood near this window by his mother’s chair, paying her such stray filial attentions as he could in the bewilderment of his soul, and slowly becoming used to the two beautiful young women, unexpected apparitions, who transformed life itself and everything in it. Was one his real sister, strange as it seemed? and the other﻿—? Vincent fell back and resigned himself to the strange, sweet, unlooked-for influence. They went up to London together next day. Sunshine did not disperse them into beautiful mists, as he had almost feared. It came upon him by glimpses to see that fiery sorrow and passion had acted like some tropical tempestuous sun upon his sister’s youth; and the face of his love looked back upon him from the storm in which it died, as if somehow what was impossible might be possible again. Mrs. Mildmay, a wandering restless soul as she was, happened to be absent from London just then. Alice was still to stay with her dearest friends. The Nonconformist went back to his little home with the sensation of an enchanted prince in a fairy tale. Instead of the mud-coloured existence, what a glowing, brilliant firmament! Life became glorious again under their touch. As for Mrs. Vincent, she was too happy in getting home﻿—in seeing Susan, after all the anguishes and struggles which no one knew of fully but herself, rising up in all the strength of her youth to this renewed existence﻿—to feel as much distressed as she had expected about Arthur’s temporary withdrawal from his profession. It was only a temporary withdrawal, she hoped. He still wore his clerical coat, and called himself “clergyman” in the Blue Book﻿—and he was doing well, though he was not preaching. The Nonconformist himself naturally was less sober in his thoughts.
+
+===Chinese===
+
+她们再怎么神异，终究是真实的血肉，不散不灭，整晚都在他近旁走动——这一个带着仙子般的可爱轻盈，那一个带着少女的雍容风致——用一种二重奏般和谐的声音流转交谈，把柔软的春夜灌满一世界的迷离奇魅。客厅的窗开着，望得见灯火与人影，再远处是海——还听得见外面英国人的语音，对刚归来的游子，这声音听来何其甜美。文森特缓神的当口，就站在窗边母亲的椅子旁，在灵魂的迷乱里零零星星尽一点孝心，又慢慢习惯这两位美丽的年轻女子——两位不速的显形，她们把生活本身连同生活里的一切都改换了。一个当真是他的妹妹吗，虽说奇怪？那另一个呢——？文森特退后一步，把自己交给这股奇异、甜美、不期而至的力量。
+
+第二天，他们一同上了伦敦。日光并没有把她们化成美丽的雾——他原本几乎这样担心。他渐渐看出：那场火烈的悲伤与激情，像热带狂暴的太阳一样，催熟了妹妹的青春；而他心上那张脸，正从它殒没的那场风暴里回望他，仿佛那不可能的，不知怎的又可以可能了。米尔德梅夫人——她本就是个飘泊不定的灵魂——恰在那时不在伦敦。艾丽斯则还要在她最亲爱的朋友这里小住。这位非国教徒回到自己的小家，那感觉像童话里中了魔的王子。泥色的日子不见了，代之是一片何等灼灼生辉的天！生活经她们一触，又辉煌起来。
+
+至于文森特太太，归家的欢喜太满了——看着苏珊经过那一切无人尽知、唯有她自知的心碎与挣扎之后，以青春的全部元气挺立起来，投入这重获的生活——以至对阿瑟暂离圣职一事，她竟没有自己预想的那样难过。只是暂离，她盼着。他仍穿着他的牧师服，在《蓝皮书》里仍自称“clergyman”（教职人员）——而且营生不坏，虽说不再讲道。这位非国教徒自己，心思自然就没这么持重了。
+
+===Original===
+
+He could not tell what wonderful thing he might not yet do in this wonderful elevation and new inspiring of his heart. His genius broke forth out of the clouds. Seeing these two as they went about the house, hearing their voices as they talked in perpetual sweet accord, with sweeter jars of difference, surprised the young man’s life out of all its shadows;﻿—one of them his sister﻿—the other﻿—. After all his troubles, the loves and the hopes came back with the swallows to build under his eaves and stir in his heart.
+
+===Chinese===
+
+在这奇妙的升腾与心旌的新振里，他说不准自己还有什么奇事做不出来。他的才情破云而出。看这两人在屋里走动，听她们永在甜美和谐中交谈、又在和谐里夹着更甜的小小磕碰——年轻人的生命被惊出重重暗影；——一个是他的妹妹——另一个呢——。历尽磨难之后，爱与希望随燕子一同归来了，到他的檐下筑巢，在他心里翻动。

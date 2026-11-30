@@ -1,3 +1,117 @@
+## Introduction / 导言
+
+===Original===
+*The Country Wife* was written, according to its author’s own statement, about the year 1671 or 1672. Its production upon the stage was subsequent to that of *The Gentleman Dancing-Master*, to which allusion is made in the prologue, and antecedent to that of the earlier-written *Plain Dealer*, in the second act of which the author inserted some critical observations upon *The Country Wife*. The first performance of *The Plain Dealer*, as will afterwards appear, admits not of a later date than that of March, or the very beginning of April, 1674; it follows then that *The Country Wife* was brought forward some time between the early spring of 1672 and that of 1674. It was acted by the King’s Company, established during these two years at the theatre in Portugal Street, Lincoln’s Inn Fields, and was published in the year 1675.
+
+===Chinese===
+据作者自述，《乡村妻子》约写于 1671 或 1672 年。它搬上舞台，晚于《绅士舞蹈教师》（The Gentleman Dancing-Master）——开场诗中曾暗指此剧——而早于动笔在先的《直率人》（The Plain Dealer）；作者在后者第二幕里，插入了针对《乡村妻子》的若干批评性议论。《直率人》的首演之期，如下文将见，不会迟于 1674 年 3 月或 4 月之初；由此可知，《乡村妻子》的搬演当在 1672 年早春至 1674 年早春之间。该剧由国王剧团（the King’s Company）演出——那两年间该团常驻林肯律师学院广场（Lincoln’s Inn Fields）葡萄牙街（Portugal Street）的剧场——并于 1675 年出版。
+
+===Original===
+If we can overlook the immorality which, in this play, is more offensive and pronounced than in any of Wycherley’s other dramas, we shall find in *The Country Wife* a brilliantly written and skilfully constructed comedy, superior to either of the preceding dramas from the same pen, and surpassed, among comedies of the Restoration, only by its author’s own masterpiece, *The Plain Dealer*. The plot of *The Country Wife* is partly based upon two comedies by Molière—*L’Ecole des Femmes* and *L’Ecole des Maris*. From the former of these Wycherley derived his conception of the jealous man who keeps under close restraint a young and ignorant woman, with the vain hope of thereby securing her fidelity to him. Agnes’s innocent confessions to Arnolphe of her lover’s stratagems and her own esteem for him find a counterpart in the Country Wife’s frankness on a similar occasion, but beyond these points of coincidence there is little resemblance between the two plays. From *L’Ecole des Maris*, again, Wycherley has borrowed one or two incidents: the imprisoned girl’s device of making her would-be husband (in the English play, her actual husband) the bearer of a letter to her gallant, and the trick by which Isabella causes her tyrant, under the impression that she is another woman, to consign her with his own hands to his rival.
+
+===Chinese===
+倘若我们能够放过这部剧中的不道德成分——它比威彻利其他任何剧作都更刺眼、更露骨——我们便会在《乡村妻子》中读到一部笔致辉煌、结构巧妙的喜剧：它出自同一支笔，胜过此前的两部剧作，而在王政复辟时期的喜剧之中，也只有作者自己的杰作《直率人》能压过它。《乡村妻子》的情节部分取材于莫里哀的两部喜剧——《妇人学堂》（L’Ecole des Femmes）与《丈夫学堂》（L’Ecole des Maris）。从前一部，威彻利得来了他的醋精构想：把一个年轻无知的女人严严实实看管起来，徒然指望以此保住她对自己的忠贞。阿涅丝（Agnes）向阿尔诺尔夫（Arnolphe）天真坦白情人的种种巧计以及她自己的倾心，恰与乡村妻子在类似场合的坦率互为对照；但除了这几处暗合，两剧并无多少相似之处。从《丈夫学堂》，威彻利又借来了一两个情节：被禁闭的姑娘设下巧计，叫她那位未来的丈夫（在英文剧里是她现任的丈夫）充当给情人送信的信使；还有伊莎贝拉（Isabella）用的那条妙计——叫她的暴君误把她当作另一个女人，亲手把她交到情敌的手里。
+
+===Original===
+Steele has published, in the *Tatler* of April 16, 1709, a very just criticism upon this play, which, as it cannot fail to interest the reader, I venture to subjoin.
+
+> “Will’s Coffeehouse, April 14.
+> “This evening the Comedy, called *The Country Wife*, was acted in Drury Lane, for the benefit of Mrs. Bignell. The part which gives name to the Play was performed by herself. Through the whole action she made a very pretty figure, and exactly entered into the nature of the part. Her husband, in the Drama, is represented to be one of those debauchees who run through the vices of the town, and believe, when they think fit, they can marry and settle at their ease. His own knowledge of the iniquity of the age makes him choose a wife wholly ignorant of it, and place his security in her want of skill to abuse him. The Poet, on many occasions, where the propriety of the character will admit of it, insinuates that there is no defence against vice but the contempt of it: and has, in the natural ideas of an untainted innocent, shown the gradual steps to ruin and destruction which persons of condition run into, without the help of a good education to form their conduct. The torment of a jealous coxcomb, which arises from his own false maxims, and the aggravation of his pain by the very words in which he sees her innocence, makes a very pleasant and instructive satire. The character of Horner, and the design of it, is a good representation of the age in which that Comedy was written: at which time love and wenching were the business of life, and the gallant manner of pursuing women was the best recommendation at Court. To this only it is to be imputed that a Gentleman of Mr. Wycherley’s character and sense condescends to represent the insults done to the honour of the bed without just reproof; but to have drawn a man of probity with regard to such considerations had been a monster, and a Poet had at that time discovered his want of knowing the manners of the Court he lived in, by a virtuous character in his fine gentleman, as he would show his ignorance by drawing a vicious one to please the present audience.”
+
+===Chinese===
+斯蒂尔（Steele）在 1709 年 4 月 16 日的《闲谈者》（The Tatler）上，刊出了一篇对此剧极为公允的评论，谅必能为读者添趣，谨冒昧转录于下。
+
+> 「威尔咖啡馆（Will’s Coffeehouse），4 月 14 日。
+> 「今晚在德鲁里巷（Drury Lane），为比格内尔夫人（Mrs. Bignell）义演了名为《乡村妻子》的喜剧。给剧名点题的那个角色，由她本人扮演。全剧之中，她身段仪态甚美，而且恰到好处地进入了角色的内里。剧中的丈夫，被写成那样一种浪荡子：把城里的种种罪恶尝了个遍，还自信只要愿意，随时可以娶妻成家、安享清福。他既深知这个时代的种种邪僻，便挑了一个对此全然无知的妻子，把自家的安稳，安放在她不谙骗术这一点上。诗人在许多人物性格许可的场合，都暗指御恶之法，唯有轻蔑一途；又借一个未曾玷污的天真者自然而然的心思，写出了体面人家若无良好教养规范其行止，便会一步步滑进的覆灭深渊。一个醋劲十足的草包所受的煎熬——这煎熬生于他自家的谬误信条，而她言语之间处处显露的天真，又把他这份苦楚越搅越深——构成一段既逗趣又益人的讽刺。霍纳这个人物，连同设计这一人物的用意，正是那部喜剧所写时代的一幅绝好写照：彼时谈情说爱、追蜂逐蝶便是人生的正业，而追求女人时那副情场功夫，是在宫廷里最好的荐书。惟其如此，像威彻利先生这样人品与见识的绅士，才肯俯就着去描摹床笫之荣所受的种种侵犯，而不施以正当的斥责；但在当时，若把一个在这些事上有操守的男人画出来，反倒是怪物了；那时的诗人若在自己笔下的风雅绅士身上安一副美德，便如画一个恶棍来讨好眼前的观众一般，恰恰自曝其对所居宫廷风尚的无知。」
+
+===Original===
+> Indignor quidquam reprehendi, non quia crasse
+> Compositum illepideve putetur, sed quia nuper:
+> Nec veniam antiquis, sed honorem et praemia posci.1
+> — Horat.
+
+===Chinese===
+> 任何作品一受指摘我便按捺不住——并非因为它被认作写得粗陋失雅，而只因它是新出的：如今对古人，求的已不是宽纵，而是尊崇与奖赏。1
+> ——贺拉斯（Horat.）
+
+## Prologue / 开场诗
+
+===Original===
+Spoken by Mr. Hart.2
+
+Poets, like cudgelled bullies, never do
+At first or second blow submit to you;
+But will provoke you still, and ne’er have done,
+Till you are weary first with laying on.
+
+===Chinese===
+由哈特先生（Mr. Hart）2朗诵。
+
+诗人，同挨了棍棒的恶棍一样，绝不
+挨一下两下就向你低头；
+偏要一味撩拨你，永无休止，
+直等你先抡累了胳膊。
+
+===Original===
+The late so baffled scribbler of this day,
+Though he stands trembling, bids me boldly say,
+What we before most plays are used to do,
+For poets out of fear first draw on you;
+In a fierce prologue the still pit defy,
+And, ere you speak, like Castril3 give the lie.
+
+===Chinese===
+近日那个刚被哄倒的蹩脚写家，
+虽浑身打颤，却命我放胆放言，
+往常多数戏开演之前我们如何行事——
+因为诗人总是出于害怕，先动手的是他；
+借一篇凶巴巴的开场白挑衅安静的池座，
+还没等你开口，就像卡斯提尔（Castril）3那样骂你撒谎。
+
+===Original===
+But though our Bayes’s battles oft I’ve fought,
+And with bruised knuckles their dear conquests bought;
+Nay, never yet feared odds upon the stage,
+In prologue dare not hector with the age;
+But would take quarter from your saving hands,
+Though Bayes within all yielding countermands,
+Says, you confederate wits no quarter give,
+Therefore his play shan’t ask your leave to live.
+
+===Chinese===
+可我虽常替咱们的贝斯（Bayes）打仗，
+指节都打青了，才买下他们金贵的胜利；
+不错，在戏台上我从没怕过寡不敌众，
+在开场白里却不敢同这个时代逞威风；
+只愿从你们留情的手里受降讨生，
+虽说贝斯在里头传令寸土不让，
+说你们结党的才子们从不留活口，
+因此他这出戏休想求你们恩准活命。
+
+===Original===
+Well, let the vain rash fop, by huffing so,
+Think to obtain the better terms of you;
+But we, the actors, humbly will submit,
+Now, and at any time, to a full pit;
+Nay, often we anticipate your rage,
+And murder poets for you on our stage:
+We set no guards upon our tiring-room,
+But when with dying colours there you come,
+We patiently, you see, give up to you
+Our poets, virgins, nay, our matrons too.
+
+===Chinese===
+好罢，由那虚荣莽撞的花花公子去咋呼，
+只当他能从你们手里讨来更宽的条款；
+可我们这些做演员的，只有恭顺，
+此刻也好，往后任何时候也好，向满座的池座低头；
+不但如此，我们还常赶在你们发作之前，
+在咱们的戏台上替你们杀诗人：
+我们的后台从不设一兵一卒把守，
+等你们打着「欲仙欲死」的旗号杀到，你们瞧，
+我们耐耐烦烦，双手奉上
+我们的诗人、我们的少女，连我们的妇人也一并奉上。
+
 ## Act I / 第一幕
 
 ### Scene I / 第一场
@@ -8651,6 +8765,94 @@ First by the men, you see, must be despised.
 
 *（同下。）*
 
+## Epilogue / 收场白
+
+===Original===
+Spoken by Mrs. Knep.17
+
+Now you the vigorous, who daily here
+O’er vizard-mask in public domineer,
+And what you’d do to her, if in place where;
+Nay, have the confidence to cry, “Come out!”
+Yet when she says, “Lead on!” you are not stout;
+But to your well-dressed brother straight turn round,
+And cry “Pox on her, Ned, she can’t be sound!”
+Then slink away, a fresh one to engage,
+With so much seeming heat and loving rage,
+You’d frighten listening actress on the stage;
+Till she at last has seen you huffing come,
+And talk of keeping in the tiring-room,
+Yet cannot be provoked to lead her home.
+
+===Chinese===
+由克奈普夫人（Mrs. Knep）17 朗诵。
+
+此刻你们这些雄风勃勃的，天天在这儿
+当众对面罩女郎发号施令，
+放话说一旦到了得手的去处，想拿她怎样便怎样；
+不，还敢扯开嗓子喊「出来！」
+可她一说「带路！」，你们立马就泄了气；
+转身便凑向你那位衣冠楚楚的兄弟，
+嚷道「她准不干净，内德，去她的！」
+随后溜之大吉，另去钓一个新鲜的人，
+那副火急火燎、情热似怒的模样，
+能把戏台上侧耳倾听的女伶都吓着；
+直到她末了见惯了你咋咋呼呼地上门，
+听惯了你说要把她包养进后台，
+却怎么也激不出你送她回家。
+
+===Original===
+Next, you Falstaffs of fifty, who beset
+Your buckram maidenheads, which your friends get;
+And whilst to them you of achievements boast,
+They share the booty, and laugh at your cost.
+
+===Chinese===
+再有，你们这些五十岁的福斯塔夫们，围猎着
+你们那些硬布浆的贞操，进账却全归朋友；
+你们还对着他们自夸战功赫赫，
+他们分了赃，回头还笑话你们破费。
+
+===Original===
+In fine, you essenced boys, both old and young,
+Who would be thought so eager, brisk, and strong,
+Yet do the ladies, not their husbands wrong;
+Whose purses for your manhood make excuse,
+And keep your Flanders mares for show not use;
+Encouraged by our woman’s man today,
+A Horner’s part may vainly think to play;
+And may intrigues so bashfully disown,
+That they may doubted be by few or none;
+May kiss the cards at picquet, ombre, loo,
+And so be taught to kiss the lady too;
+But, gallants, have a care, faith, what you do.
+
+===Chinese===
+总而言之，你们这些熏香的小子们，老的小的一起算，
+个个想叫人瞧着那么起劲、那么麻利、那么强壮，
+干的却是对不起太太们、而非她们丈夫的勾当；
+那些钱袋替你们的男子气概打圆场，
+养着你们的佛兰德母马，只摆样子，不派用场；
+受了我们今日这位「女人的男人」的鼓舞，
+你们大可以妄想扮演一回霍纳；
+可以把私情推得那样羞羞答答，
+惹得几乎无人、或竟无一人起疑；
+可以在皮克牌、奥姆布雷牌、卢牌上亲吻牌张，
+就此学会亲吻牌桌边的太太；
+可是，情郎们，千万当心，说真的，别做过头。
+
+===Original===
+The world, which to no man his due will give,
+You by experience know you can deceive,
+And men may still believe you vigorous,
+But then we women—there’s no cozening us.
+
+===Chinese===
+这世道不肯把各人应得的给他，
+你们凭经验知道，世人尽可受你们欺骗，
+男人们也尽可继续信你们雄风不减——
+可我们女人嘛——想糊弄我们，没门。
+
 ## Endnotes / 尾注
 
 ===Original===
@@ -8754,205 +8956,3 @@ First by the men, you see, must be despised.
 
 ===Chinese===
 17. 又作克尼普（Knipp），佩皮斯先生的朋友。她扮演菲吉特夫人一角。↩︎
-
-===Original===
-> Indignor quidquam reprehendi, non quia crasse
-> Compositum illepideve putetur, sed quia nuper:
-> Nec veniam antiquis, sed honorem et praemia posci.1
-> — Horat.
-
-===Chinese===
-> 任何作品一受指摘我便按捺不住——并非因为它被认作写得粗陋失雅，而只因它是新出的：如今对古人，求的已不是宽纵，而是尊崇与奖赏。1
-> ——贺拉斯（Horat.）
-
-## Epilogue / 收场白
-
-===Original===
-Spoken by Mrs. Knep.17
-
-Now you the vigorous, who daily here
-O’er vizard-mask in public domineer,
-And what you’d do to her, if in place where;
-Nay, have the confidence to cry, “Come out!”
-Yet when she says, “Lead on!” you are not stout;
-But to your well-dressed brother straight turn round,
-And cry “Pox on her, Ned, she can’t be sound!”
-Then slink away, a fresh one to engage,
-With so much seeming heat and loving rage,
-You’d frighten listening actress on the stage;
-Till she at last has seen you huffing come,
-And talk of keeping in the tiring-room,
-Yet cannot be provoked to lead her home.
-
-===Chinese===
-由克奈普夫人（Mrs. Knep）17 朗诵。
-
-此刻你们这些雄风勃勃的，天天在这儿
-当众对面罩女郎发号施令，
-放话说一旦到了得手的去处，想拿她怎样便怎样；
-不，还敢扯开嗓子喊「出来！」
-可她一说「带路！」，你们立马就泄了气；
-转身便凑向你那位衣冠楚楚的兄弟，
-嚷道「她准不干净，内德，去她的！」
-随后溜之大吉，另去钓一个新鲜的人，
-那副火急火燎、情热似怒的模样，
-能把戏台上侧耳倾听的女伶都吓着；
-直到她末了见惯了你咋咋呼呼地上门，
-听惯了你说要把她包养进后台，
-却怎么也激不出你送她回家。
-
-===Original===
-Next, you Falstaffs of fifty, who beset
-Your buckram maidenheads, which your friends get;
-And whilst to them you of achievements boast,
-They share the booty, and laugh at your cost.
-
-===Chinese===
-再有，你们这些五十岁的福斯塔夫们，围猎着
-你们那些硬布浆的贞操，进账却全归朋友；
-你们还对着他们自夸战功赫赫，
-他们分了赃，回头还笑话你们破费。
-
-===Original===
-In fine, you essenced boys, both old and young,
-Who would be thought so eager, brisk, and strong,
-Yet do the ladies, not their husbands wrong;
-Whose purses for your manhood make excuse,
-And keep your Flanders mares for show not use;
-Encouraged by our woman’s man today,
-A Horner’s part may vainly think to play;
-And may intrigues so bashfully disown,
-That they may doubted be by few or none;
-May kiss the cards at picquet, ombre, loo,
-And so be taught to kiss the lady too;
-But, gallants, have a care, faith, what you do.
-
-===Chinese===
-总而言之，你们这些熏香的小子们，老的小的一起算，
-个个想叫人瞧着那么起劲、那么麻利、那么强壮，
-干的却是对不起太太们、而非她们丈夫的勾当；
-那些钱袋替你们的男子气概打圆场，
-养着你们的佛兰德母马，只摆样子，不派用场；
-受了我们今日这位「女人的男人」的鼓舞，
-你们大可以妄想扮演一回霍纳；
-可以把私情推得那样羞羞答答，
-惹得几乎无人、或竟无一人起疑；
-可以在皮克牌、奥姆布雷牌、卢牌上亲吻牌张，
-就此学会亲吻牌桌边的太太；
-可是，情郎们，千万当心，说真的，别做过头。
-
-===Original===
-The world, which to no man his due will give,
-You by experience know you can deceive,
-And men may still believe you vigorous,
-But then we women—there’s no cozening us.
-
-===Chinese===
-这世道不肯把各人应得的给他，
-你们凭经验知道，世人尽可受你们欺骗，
-男人们也尽可继续信你们雄风不减——
-可我们女人嘛——想糊弄我们，没门。
-
-## Introduction / 导言
-
-===Original===
-*The Country Wife* was written, according to its author’s own statement, about the year 1671 or 1672. Its production upon the stage was subsequent to that of *The Gentleman Dancing-Master*, to which allusion is made in the prologue, and antecedent to that of the earlier-written *Plain Dealer*, in the second act of which the author inserted some critical observations upon *The Country Wife*. The first performance of *The Plain Dealer*, as will afterwards appear, admits not of a later date than that of March, or the very beginning of April, 1674; it follows then that *The Country Wife* was brought forward some time between the early spring of 1672 and that of 1674. It was acted by the King’s Company, established during these two years at the theatre in Portugal Street, Lincoln’s Inn Fields, and was published in the year 1675.
-
-===Chinese===
-据作者自述，《乡村妻子》约写于 1671 或 1672 年。它搬上舞台，晚于《绅士舞蹈教师》（The Gentleman Dancing-Master）——开场诗中曾暗指此剧——而早于动笔在先的《直率人》（The Plain Dealer）；作者在后者第二幕里，插入了针对《乡村妻子》的若干批评性议论。《直率人》的首演之期，如下文将见，不会迟于 1674 年 3 月或 4 月之初；由此可知，《乡村妻子》的搬演当在 1672 年早春至 1674 年早春之间。该剧由国王剧团（the King’s Company）演出——那两年间该团常驻林肯律师学院广场（Lincoln’s Inn Fields）葡萄牙街（Portugal Street）的剧场——并于 1675 年出版。
-
-===Original===
-If we can overlook the immorality which, in this play, is more offensive and pronounced than in any of Wycherley’s other dramas, we shall find in *The Country Wife* a brilliantly written and skilfully constructed comedy, superior to either of the preceding dramas from the same pen, and surpassed, among comedies of the Restoration, only by its author’s own masterpiece, *The Plain Dealer*. The plot of *The Country Wife* is partly based upon two comedies by Molière—*L’Ecole des Femmes* and *L’Ecole des Maris*. From the former of these Wycherley derived his conception of the jealous man who keeps under close restraint a young and ignorant woman, with the vain hope of thereby securing her fidelity to him. Agnes’s innocent confessions to Arnolphe of her lover’s stratagems and her own esteem for him find a counterpart in the Country Wife’s frankness on a similar occasion, but beyond these points of coincidence there is little resemblance between the two plays. From *L’Ecole des Maris*, again, Wycherley has borrowed one or two incidents: the imprisoned girl’s device of making her would-be husband (in the English play, her actual husband) the bearer of a letter to her gallant, and the trick by which Isabella causes her tyrant, under the impression that she is another woman, to consign her with his own hands to his rival.
-
-===Chinese===
-倘若我们能够放过这部剧中的不道德成分——它比威彻利其他任何剧作都更刺眼、更露骨——我们便会在《乡村妻子》中读到一部笔致辉煌、结构巧妙的喜剧：它出自同一支笔，胜过此前的两部剧作，而在王政复辟时期的喜剧之中，也只有作者自己的杰作《直率人》能压过它。《乡村妻子》的情节部分取材于莫里哀的两部喜剧——《妇人学堂》（L’Ecole des Femmes）与《丈夫学堂》（L’Ecole des Maris）。从前一部，威彻利得来了他的醋精构想：把一个年轻无知的女人严严实实看管起来，徒然指望以此保住她对自己的忠贞。阿涅丝（Agnes）向阿尔诺尔夫（Arnolphe）天真坦白情人的种种巧计以及她自己的倾心，恰与乡村妻子在类似场合的坦率互为对照；但除了这几处暗合，两剧并无多少相似之处。从《丈夫学堂》，威彻利又借来了一两个情节：被禁闭的姑娘设下巧计，叫她那位未来的丈夫（在英文剧里是她现任的丈夫）充当给情人送信的信使；还有伊莎贝拉（Isabella）用的那条妙计——叫她的暴君误把她当作另一个女人，亲手把她交到情敌的手里。
-
-===Original===
-Steele has published, in the *Tatler* of April 16, 1709, a very just criticism upon this play, which, as it cannot fail to interest the reader, I venture to subjoin.
-
-> “Will’s Coffeehouse, April 14.
-> “This evening the Comedy, called *The Country Wife*, was acted in Drury Lane, for the benefit of Mrs. Bignell. The part which gives name to the Play was performed by herself. Through the whole action she made a very pretty figure, and exactly entered into the nature of the part. Her husband, in the Drama, is represented to be one of those debauchees who run through the vices of the town, and believe, when they think fit, they can marry and settle at their ease. His own knowledge of the iniquity of the age makes him choose a wife wholly ignorant of it, and place his security in her want of skill to abuse him. The Poet, on many occasions, where the propriety of the character will admit of it, insinuates that there is no defence against vice but the contempt of it: and has, in the natural ideas of an untainted innocent, shown the gradual steps to ruin and destruction which persons of condition run into, without the help of a good education to form their conduct. The torment of a jealous coxcomb, which arises from his own false maxims, and the aggravation of his pain by the very words in which he sees her innocence, makes a very pleasant and instructive satire. The character of Horner, and the design of it, is a good representation of the age in which that Comedy was written: at which time love and wenching were the business of life, and the gallant manner of pursuing women was the best recommendation at Court. To this only it is to be imputed that a Gentleman of Mr. Wycherley’s character and sense condescends to represent the insults done to the honour of the bed without just reproof; but to have drawn a man of probity with regard to such considerations had been a monster, and a Poet had at that time discovered his want of knowing the manners of the Court he lived in, by a virtuous character in his fine gentleman, as he would show his ignorance by drawing a vicious one to please the present audience.”
-
-===Chinese===
-斯蒂尔（Steele）在 1709 年 4 月 16 日的《闲谈者》（The Tatler）上，刊出了一篇对此剧极为公允的评论，谅必能为读者添趣，谨冒昧转录于下。
-
-> 「威尔咖啡馆（Will’s Coffeehouse），4 月 14 日。
-> 「今晚在德鲁里巷（Drury Lane），为比格内尔夫人（Mrs. Bignell）义演了名为《乡村妻子》的喜剧。给剧名点题的那个角色，由她本人扮演。全剧之中，她身段仪态甚美，而且恰到好处地进入了角色的内里。剧中的丈夫，被写成那样一种浪荡子：把城里的种种罪恶尝了个遍，还自信只要愿意，随时可以娶妻成家、安享清福。他既深知这个时代的种种邪僻，便挑了一个对此全然无知的妻子，把自家的安稳，安放在她不谙骗术这一点上。诗人在许多人物性格许可的场合，都暗指御恶之法，唯有轻蔑一途；又借一个未曾玷污的天真者自然而然的心思，写出了体面人家若无良好教养规范其行止，便会一步步滑进的覆灭深渊。一个醋劲十足的草包所受的煎熬——这煎熬生于他自家的谬误信条，而她言语之间处处显露的天真，又把他这份苦楚越搅越深——构成一段既逗趣又益人的讽刺。霍纳这个人物，连同设计这一人物的用意，正是那部喜剧所写时代的一幅绝好写照：彼时谈情说爱、追蜂逐蝶便是人生的正业，而追求女人时那副情场功夫，是在宫廷里最好的荐书。惟其如此，像威彻利先生这样人品与见识的绅士，才肯俯就着去描摹床笫之荣所受的种种侵犯，而不施以正当的斥责；但在当时，若把一个在这些事上有操守的男人画出来，反倒是怪物了；那时的诗人若在自己笔下的风雅绅士身上安一副美德，便如画一个恶棍来讨好眼前的观众一般，恰恰自曝其对所居宫廷风尚的无知。」
-
-## Prologue / 开场诗
-
-===Original===
-Spoken by Mr. Hart.2
-
-Poets, like cudgelled bullies, never do
-At first or second blow submit to you;
-But will provoke you still, and ne’er have done,
-Till you are weary first with laying on.
-
-===Chinese===
-由哈特先生（Mr. Hart）2朗诵。
-
-诗人，同挨了棍棒的恶棍一样，绝不
-挨一下两下就向你低头；
-偏要一味撩拨你，永无休止，
-直等你先抡累了胳膊。
-
-===Original===
-The late so baffled scribbler of this day,
-Though he stands trembling, bids me boldly say,
-What we before most plays are used to do,
-For poets out of fear first draw on you;
-In a fierce prologue the still pit defy,
-And, ere you speak, like Castril3 give the lie.
-
-===Chinese===
-近日那个刚被哄倒的蹩脚写家，
-虽浑身打颤，却命我放胆放言，
-往常多数戏开演之前我们如何行事——
-因为诗人总是出于害怕，先动手的是他；
-借一篇凶巴巴的开场白挑衅安静的池座，
-还没等你开口，就像卡斯提尔（Castril）3那样骂你撒谎。
-
-===Original===
-But though our Bayes’s battles oft I’ve fought,
-And with bruised knuckles their dear conquests bought;
-Nay, never yet feared odds upon the stage,
-In prologue dare not hector with the age;
-But would take quarter from your saving hands,
-Though Bayes within all yielding countermands,
-Says, you confederate wits no quarter give,
-Therefore his play shan’t ask your leave to live.
-
-===Chinese===
-可我虽常替咱们的贝斯（Bayes）打仗，
-指节都打青了，才买下他们金贵的胜利；
-不错，在戏台上我从没怕过寡不敌众，
-在开场白里却不敢同这个时代逞威风；
-只愿从你们留情的手里受降讨生，
-虽说贝斯在里头传令寸土不让，
-说你们结党的才子们从不留活口，
-因此他这出戏休想求你们恩准活命。
-
-===Original===
-Well, let the vain rash fop, by huffing so,
-Think to obtain the better terms of you;
-But we, the actors, humbly will submit,
-Now, and at any time, to a full pit;
-Nay, often we anticipate your rage,
-And murder poets for you on our stage:
-We set no guards upon our tiring-room,
-But when with dying colours there you come,
-We patiently, you see, give up to you
-Our poets, virgins, nay, our matrons too.
-
-===Chinese===
-好罢，由那虚荣莽撞的花花公子去咋呼，
-只当他能从你们手里讨来更宽的条款；
-可我们这些做演员的，只有恭顺，
-此刻也好，往后任何时候也好，向满座的池座低头；
-不但如此，我们还常赶在你们发作之前，
-在咱们的戏台上替你们杀诗人：
-我们的后台从不设一兵一卒把守，
-等你们打着「欲仙欲死」的旗号杀到，你们瞧，
-我们耐耐烦烦，双手奉上
-我们的诗人、我们的少女，连我们的妇人也一并奉上。

@@ -1,8 +1,9 @@
 file,size_kb,status
-chapter-1.md,20.5,done
 epigraph-1.md,0.1,done
-chapter-2.md,20.9,done
+dedication.md,0.1,done
 epigraph-2.md,1.1,done
+chapter-1.md,20.5,done
+chapter-2.md,20.9,done
 chapter-3.md,24.2,done
 chapter-4.md,32.2,done
 chapter-5.md,9.7,done
@@ -20,4 +21,3 @@ chapter-16.md,41.2,done
 chapter-17.md,13.7,done
 chapter-18.md,24.8,done
 chapter-19.md,32.7,done
-dedication.md,0.1,done

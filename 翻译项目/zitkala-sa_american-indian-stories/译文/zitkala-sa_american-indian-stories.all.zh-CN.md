@@ -1,382 +1,8 @@
-## A Dream of Her Grandfather / 梦见祖父
-
 ===Original===
-Her grandfather was a Dakota "medicine man." Among the Indians of his day he was widely known for his successful healing work. He was one of the leading men of the tribe and came to Washington, DC, with one of the first delegations relative to affairs concerning the Indian people and the United States government.
-
-His was the first band of the Great Sioux Nation to make treaties with the government in the hope of bringing about an amicable arrangement between the red and white Americans. The journey to the nation's capital was made almost entirely on pony-back, there being no railroads, and the Sioux delegation was beset with many hardships on the trail. His visit to Washington, in behalf of peace among men, proved to be his last earthly mission. From a sudden illness, he died and was buried here.
+> “There is no great; there is no small; in the mind that causeth all”
 
 ===Chinese===
-她的祖父是一位达科他（Dakota）「巫医」（medicine man）。在他那个年代的印第安人中间，他因治病屡屡见效而名闻遐迩。他是部落里的头面人物之一，曾随最早的一批代表团前往华盛顿（Washington, DC），商谈印第安民众与美国政府之间的事务。
-
-他的部落是大苏族（Great Sioux Nation）中最早与政府缔结条约的一支，盼着在美国的红种人与白种人之间达成一项和睦的安排。当时还没有铁路，去国都的这一路几乎全程骑着小马，苏族代表团沿途饱尝艰辛。他这趟为人类和平奔走的华盛顿之行，竟成了他在人世间的最后一项使命。他因突患急病去世，就安葬在那里。
-
-===Original===
-When his small granddaughter grew up she learned the white man's tongue, and followed in the footsteps of her grandfather to the very seat of government to carry on his humanitarian work. Though her days were filled with problems for welfare work among her people, she had a strange dream one night during her stay in Washington. The dream was this: Returning from an afternoon out, she found a large cedar chest had been delivered to her home in her absence. She sniffed the sweet perfume of the red wood, which reminded her of the breath of the forest﻿—and admired the box so neatly made, without trimmings. It looked so clean, strong and durable in its native genuineness. With elation, she took the tag in her hand and read her name aloud. "Who sent me this cedar chest?" she asked, and was told it came from her grandfather.
-
-Wondering what gift it could be her grandfather wished now to confer upon her, wholly disregarding his death years ago, she was all eagerness to open the mystery chest.
-
-She remembered her childhood days and the stories she loved to hear about the unusual powers of her grandfather﻿—recalled how she, the wee girl, had coveted the medicine bags, beaded and embroidered in porcupine quills, in symbols designed by the great "medicine man," her grandfather. Well did she remember her merited rebuke that such things were never made for relics. Treasures came in due time to those ready to receive them.
-
-===Chinese===
-待他的小孙女长大成人，她学会了白人的语言，追随祖父的足迹来到政府所在地，继续他的人道事业。她在华盛顿逗留期间，白天尽管满是为族民福利事业操劳的种种难题，一天夜里却做了一个奇怪的梦。梦是这样的：午后外出归来，她发现一只大雪松木箱趁她不在家时送到了门上。红雪松木的甜香扑鼻，让她想起森林的气息——箱子做工齐整、不施雕饰，令人赞叹，朴素本真之中显得那么洁净、坚固、耐久。她兴冲冲拿起标签，大声念出自己的名字。「是谁给我送来这只雪松木箱？」她问道，得到的回答是：它来自她的祖父。
-
-祖父多年前已经去世，如今却仿佛全然不顾这一层，还要赐给她一件礼物——她一面猜想那会是什么，一面迫不及待地要打开这只神秘的木箱。
-
-她想起自己的童年，想起那些她最爱听的、关于祖父非凡神力的故事——想起自己这个小小的女娃，当年如何眼馋那些药袋（medicine bag）：缀着珠串、用豪猪刺（porcupine quill）绣出纹样，图样出自伟大的「巫医」——她的祖父——之手。她也分明记得自己挨的那顿应得的训斥：这样的物件，从来就不是做来当遗物收藏的。宝物自会在恰当的时机，降临到有备而来的人手中。
-
-===Original===
-In great expectancy, she lifted the heavy lid of the cedar chest. "Oh!" she exclaimed, with a note of disappointment, seeing no beaded Indian regalia or trinkets. "Why does my grandfather send such a light gift in a heavy, large box?" She was mystified and much perplexed.
-
-The gift was a fantastic thing, of texture far more delicate than a spider's filmy web. It was a vision! A picture of an Indian camp, not painted on canvas nor yet written. It was dream-stuff, suspended in the thin air, filling the enclosure of the cedar wood container. As she looked upon it, the picture grew more and more real, exceeding the proportions of the chest. It was all so illusive a breath might have blown it away; yet there it was, real as life﻿—a circular camp of white cone-shaped teepees, astir with Indian people. The village crier, with flowing headdress of eagle plumes, mounted on a prancing white pony, rode within the arena. Indian men, women and children stopped in groups and clusters, while bright painted faces peered out of teepee doors, to listen to the chieftain's crier.
-
-===Chinese===
-她满怀期待地掀开雪松木箱沉重的箱盖。「哦！」她惊叹一声，带着几分失望——里面既没有缀珠的印第安盛装，也没有什么小饰品。「祖父为什么用一只又大又沉的箱子，装这么轻的一份礼物？」她大惑不解，满心困惑。
-
-这件礼物是个奇妙的东西，质地比蜘蛛的薄纱网还要纤巧得多。那是一个幻象！一幅印第安营地的图景，不是画在画布上，也不是用文字写成。那是梦的材料，悬在稀薄的空气里，满满充盈着雪松木箱内的整个空间。她凝望之下，那画面越来越真切，渐渐超出木箱的轮廓。它是那样虚幻，一口气就能吹散；可它就在那里，栩栩如生——一座环形营地，白色的圆锥形梯皮帐篷（teepee）环列四周，印第安人来来往往，一片喧腾。传令人（village crier）头戴飘垂的鹰羽冠，骑着一匹腾跃的白马，在营地当中驰骋。印第安男人、女人和孩子们三五成群地停下脚步，涂着鲜亮彩绘的面孔从梯皮帐篷门口探出来，聆听首领的传令人宣讲。
-
-===Original===
-At this point, she, too, heard the full melodious voice. She heard distinctly the Dakota words he proclaimed to the people. "Be glad! Rejoice! Look up, and see the new day dawning! Help is near! Hear me, everyone."
-
-She caught the glad tidings and was thrilled with new hope for her people.
-
-===Chinese===
-这时，她也听见了那浑厚悦耳的嗓音。她清楚地听见他向众人宣讲的达科他语：「高兴起来吧！欢欣吧！抬起头，看新的一天正在破晓！援手已近！大家听我说。」
-
-她接住这喜讯，为自己的族民涌起新的希望，心潮激荡。
-
-## A Warrior's Daughter / 勇士的女儿
-
-===Original===
-In the afternoon shadow of a large teepee, with red-painted smoke lapels, sat a warrior father with crossed shins. His head was so poised that his eye swept easily the vast level land to the eastern horizon line.
-
-He was the chieftain's bravest warrior. He had won by heroic deeds the privilege of staking his wigwam within the great circle of teepees.
-
-He was also one of the most generous gift givers to the toothless old people. For this he was entitled to the red-painted smoke lapels on his cone-shaped dwelling. He was proud of his honors. He never wearied of rehearsing nightly his own brave deeds. Though by wigwam fires he prated much of his high rank and widespread fame, his great joy was a wee black-eyed daughter of eight sturdy winters. Thus as he sat upon the soft grass, with his wife at his side, bent over her bead work, he was singing a dance song, and beat lightly the rhythm with his slender hands.
-
-His shrewd eyes softened with pleasure as he watched the easy movements of the small body dancing on the green before him.
-
-===Chinese===
-一座高大的梯皮帐篷（teepee）立在午后的日影里，顶上涂着红漆的烟盖（smoke lapel）格外醒目；一位身为父亲的勇士盘着腿坐在帐前阴影里。他的头微微扬起，目光从容扫过辽阔平坦的原野，一直望到东方的地平线。
-
-他是首领麾下最勇猛的勇士。他屡建英雄功勋，赢得了把棚屋（wigwam）扎进众帐篷围成的大圈之内的特权。
-
-他还是对掉了牙的老人们最慷慨赠礼的人之一。凭此，他那圆锥形的居所才配得上涂红的烟盖。他为自己的荣誉自豪，夜夜不倦地历数自己的英勇事迹。虽然在棚屋火边，他常高谈自己的高位和广布的名声，可他最大的欢喜，却是一个黑眼睛的小女儿——她已结结实实地过了八个冬天。这时他坐在柔软的草地上，妻子在身旁低头做着珠饰活计，他唱着一支舞歌，用修长的手轻轻打着拍子。
-
-看着眼前绿草地上小小的身影轻盈起舞，他精明的双眼因愉悦而柔和了。
-
-===Original===
-Tusee is taking her first dancing lesson. Her tightly-braided hair curves over both brown ears like a pair of crooked little horns which glisten in the summer sun.
-
-With her snugly moccasined feet close together, and a wee hand at her belt to stay the long string of beads which hang from her bare neck, she bends her knees gently to the rhythm of her father's voice.
-
-Now she ventures upon the earnest movement, slightly upward and sidewise, in a circle. At length the song drops into a closing cadence, and the little woman, clad in beaded deerskin, sits down beside the elder one. Like her mother, she sits upon her feet. In a brief moment the warrior repeats the last refrain. Again Tusee springs to her feet and dances to the swing of the few final measures.
-
-===Chinese===
-图西（Tusee）正在上她人生的第一堂舞蹈课。她编得紧紧的发辫贴着两只棕色耳朵弯垂下来，像一对弯弯的小角，在夏日阳光里闪闪发亮。
-
-她穿着合脚的鹿皮鞋（moccasin），双脚并拢，一只小手按在腰带上，拢住从光脖颈垂下的长串珠链，随着父亲歌声的节拍，轻轻屈起膝盖。
-
-如今她胆子大了些，做起认真的动作——微微向上、向侧，绕着圈。终于歌声落入收束的尾调，这个穿着缀珠鹿皮衣的小小人儿，挨着大的那位坐下来。像她母亲一样，她跪坐在自己的脚上。片刻之后，勇士又重复起最后一段副歌，图西再度一跃而起，应和着结尾几小节的旋律舞动。
-
-===Original===
-Just as the dance was finished, an elderly man, with short, thick hair loose about his square shoulders, rode into their presence from the rear, and leaped lightly from his pony's back. Dropping the rawhide rein to the ground, he tossed himself lazily on the grass. "Hunhe, you have returned soon," said the warrior, while extending a hand to his little daughter.
-
-Quickly the child ran to her father's side and cuddled close to him, while he tenderly placed a strong arm about her. Both father and child, eyeing the figure on the grass, waited to hear the man's report.
-
-"It is true," began the man, with a stranger's accent. "This is the night of the dance."
-
-"Hunha!" muttered the warrior with some surprise.
-
-===Chinese===
-舞刚一跳完，一个上了年纪的男人从后面骑马来到他们跟前，又轻巧地从马背上翻身跃下。他短发浓密，披散在方正的肩头。他把生皮缰绳往地上一丢，懒洋洋地往草地上一躺。「哼嘿（Hunhe），你回来得挺快。」勇士说道，一面把手伸向小女儿。
-
-孩子急忙跑到父亲身边，紧紧偎着他；勇士温存地用一条结实的胳膊搂住她。父女俩望着草地上躺着的那个人，等他开口回话。
-
-「是真的，」那人开口，带着外乡口音，「今晚就跳舞。」
-
-「嗯哈（Hunha）！」勇士低声惊呼。
-
-===Original===
-Propping himself upon his elbows, the man raised his face. His features were of the Southern type. From an enemy's camp he was taken captive long years ago by Tusee's father. But the unusual qualities of the slave had won the Sioux warrior's heart, and for the last three winters the man had had his freedom. He was made real man again. His hair was allowed to grow. However, he himself had chosen to stay in the warrior's family.
-
-"Hunha!" again ejaculated the warrior father. Then turning to his little daughter, he asked, "Tusee, do you hear that?"
-
-"Yes, father, and I am going to dance tonight!"
-
-With these words she bounded out of his arm and frolicked about in glee. Hereupon the proud mother's voice rang out in a chiding laugh.
-
-===Chinese===
-那人用双肘撑起身子，抬起了脸。他的相貌属于南方部族一型。多年以前，他被图西的父亲从敌营里俘来。但这奴隶的过人品性赢得了这位苏族勇士的心，最近三个冬天，他已恢复了自由。他重新成了真正的人，头发也获准蓄了起来。不过他自己情愿留在勇士家中。
-
-「嗯哈！」勇士父亲又脱口喊了一声。随后他转向小女儿，问道：「图西，听见了吗？」
-
-「听见了，爸爸，今晚我要去跳舞！」
-
-说着，她从父亲怀里蹦出来，欢天喜地地蹦跳嬉闹。这一来，骄傲的母亲发出一声嗔笑。
-
-===Original===
-"My child, in honor of your first dance your father must give a generous gift. His ponies are wild, and roam beyond the great hill. Pray, what has he fit to offer?" she questioned, the pair of puzzled eyes fixed upon her.
-
-"A pony from the herd, mother, a fleet-footed pony from the herd!" Tusee shouted with sudden inspiration.
-
-Pointing a small forefinger toward the man lying on the grass, she cried, "Uncle, you will go after the pony tomorrow!" And pleased with her solution of the problem, she skipped wildly about. Her childish faith in her elders was not conditioned by a knowledge of human limitations, but thought all things possible to grownups.
-
-"Hähob!" exclaimed the mother, with a rising inflection, implying by the expletive that her child's buoyant spirit be not weighted with a denial.
-
-===Chinese===
-「孩子，为庆贺你的第一支舞，你父亲得送一份像样的礼物。可他的小马都是野性子，放牧在大山那头。你说说，他拿得出什么合适的东西？」她问；小姑娘那双困惑的眼睛定定地望着她。
-
-「马群里挑一匹小马呀，妈妈，马群里挑一匹快腿的小马！」图西灵机一动，大声喊道。
-
-她伸出小小的食指，指着躺在草地上的那人，喊道：「叔叔，明天你就去牵小马！」她对自己想出的办法满心得意，欢跳个不停。孩子对长辈的信赖，还不曾被「人力有限」的见识约束过；在她看来，大人们无所不能。
-
-「哈霍布（Hähob）！」母亲扬着声调惊叹了一声，这感叹词里含着这样的意思：别让一口回绝压住孩子雀跃的心。
-
-===Original===
-Quickly to the hard request the man replied, "How! I go if Tusee tells me so!"
-
-This delighted the little one, whose black eyes brimmed over with light. Standing in front of the strong man, she clapped her small, brown hands with joy.
-
-"That makes me glad! My heart is good! Go, uncle, and bring a handsome pony!" she cried. In an instant she would have frisked away, but an impulse held her tilting where she stood. In the man's own tongue, for he had taught her many words and phrases, she exploded, "Thank you, good uncle, thank you!" then tore away from sheer excess of glee.
-
-The proud warrior father, smiling and narrowing his eyes, muttered approval, "Howo! Hechetu!"
-
-===Chinese===
-对这桩难办的差事，那人立刻答道：「嗯哪！图西叫我去的，我就去！」
-
-这话叫小家伙欢喜极了，黑眼睛里盛满了光彩。她站到那壮实汉子面前，棕色的小手欢喜地拍个不停。
-
-「这可太好了！我心里真高兴！去吧，叔叔，牵一匹漂亮的小马来！」她喊道。转眼间她就要欢跳着跑开，可一时兴起，又踮着脚站在原地。那人的母语——他教过她许多词句——她张口便是一串：「谢谢你，好叔叔，谢谢你！」说完，乐得没了着落，一溜烟跑走了。
-
-骄傲的勇士父亲眯起眼睛笑了，低声赞许道：「嚯喔（Howo）！正是这样（Hechetu）！」
-
-===Original===
-Like her mother, Tusee has finely pencilled eyebrows and slightly extended nostrils; but in her sturdiness of form she resembles her father.
-
-A loyal daughter, she sits within her teepee making beaded deerskins for her father, while he longs to stave off her every suitor as all unworthy of his old heart's pride. But Tusee is not alone in her dwelling. Near the entranceway a young brave is half reclining on a mat. In silence he watches the petals of a wild rose growing on the soft buckskin. Quickly the young woman slips the beads on the silvery sinew thread, and works them into the pretty flower design. Finally, in a low, deep voice, the young man begins:
-
-"The sun is far past the zenith. It is now only a man's height above the western edge of land. I hurried hither to tell you tomorrow I join the war party."
-
-He pauses for reply, but the maid's head drops lower over her deerskin, and her lips are more firmly drawn together. He continues:
-
-===Chinese===
-图西像她母亲，眉毛如描画般纤细，鼻翼微微张开；可她结实的身形，却随了父亲。
-
-转眼图西已长大成人。这个孝顺的女儿坐在自己的梯皮帐篷里，为父亲缝制缀珠的鹿皮衣；而父亲呢，一心想挡回每一个求婚者，觉得他们全配不上他这颗老来心头的骄傲。可图西的住处里并不是她一个人。靠近入口的地方，一个年轻的勇士半躺在席子上，默默看着柔软鹿皮（buckskin）上渐渐绽出的一朵野玫瑰的花瓣。年轻女子敏捷地把珠子穿上有银光的腱线，缀成那朵好看的花样。终于，年轻人用低沉的嗓音开口了：
-
-「太阳早过了头顶，如今离大地的西缘只余一人高了。我急匆匆赶来，是要告诉你：明天我就随出征队出发。」
-
-他停下来等她回答，可姑娘的头垂得更低，伏在鹿皮活计上，嘴唇也抿得更紧了。他接着说：
-
-===Original===
-"Last night in the moonlight I met your warrior father. He seemed to know I had just stepped forth from your teepee. I fear he did not like it, for though I greeted him, he was silent. I halted in his pathway. With what boldness I dared, while my heart was beating hard and fast, I asked him for his only daughter.
-
-"Drawing himself erect to his tallest height, and gathering his loose robe more closely about his proud figure, he flashed a pair of piercing eyes upon me.
-
-"'Young man,' said he, with a cold, slow voice that chilled me to the marrow of my bones, 'hear me. Naught but an enemy's scalp-lock, plucked fresh with your own hand, will buy Tusee for your wife,' Then he turned on his heel and stalked away."
-
-===Chinese===
-「昨夜月光下，我遇见了你那位勇士父亲。他像是知道我刚从你的帐篷里出来。我怕他不乐意，因为虽然我向他问好，他却一言不发。我拦在他的路上，鼓足了平生最大的胆子——心口擂鼓般又急又响——向他求娶他唯一的女儿。
-
-「他直挺挺立起身，把松披的袍子往那副傲岸的身架上拢了拢，一双锐利的眼睛霍地逼视着我。
-
-「『年轻人，』他说，嗓音又冷又慢，寒气直渗进我的骨髓，『听着。除非你亲手新拔下敌人的头皮发绺（scalp-lock），别的什么都换不来图西做你的妻子。』说完他转身便走，昂然去了。」
-
-===Original===
-Tusee thrusts her work aside. With earnest eyes she scans her lover's face.
-
-"My father's heart is really kind. He would know if you are brave and true," murmured the daughter, who wished no ill-will between her two loved ones.
-
-Then rising to go, the youth holds out a right hand. "Grasp my hand once firmly before I go, Hoye. Pray tell me, will you wait and watch for my return?"
-
-Tusee only nods assent, for mere words are vain.
-
-===Chinese===
-图西把活计推到一边，用恳切的眼光细细端详爱人的脸。
-
-「我父亲的心其实是善良的。他不过是想弄清，你敢不敢、真不真。」女儿喃喃道；她不愿自己爱着的两个人心存芥蒂。
-
-年轻人起身要走，伸出右手。「走之前，用力握一握我的手吧，霍耶（Hoye）。告诉我，你会等着我、盼着我回来吗？」
-
-图西只点头应允——言语在此已是多余。
-
-===Original===
-At early dawn the round campground awakes into song. Men and women sing of bravery and of triumph. They inspire the swelling breasts of the painted warriors mounted on prancing ponies bedecked with the green branches of trees.
-
-Riding slowly around the great ring of cone-shaped teepees, here and there, a loud-singing warrior swears to avenge a former wrong, and thrusts a bare brown arm against the purple east, calling the Great Spirit to hear his vow. All having made the circuit, the singing war party gallops away southward.
-
-Astride their ponies laden with food and deerskins, brave elderly women follow after their warriors. Among the foremost rides a young woman in elaborately beaded buckskin dress. Proudly mounted, she curbs with the single rawhide loop a wild-eyed pony.
-
-It is Tusee on her father's warhorse. Thus the war party of Indian men and their faithful women vanish beyond the southern skyline.
-
-===Chinese===
-拂晓时分，环形营地醒来，歌声四起。男男女女唱着勇武，唱着凯旋，唱得那些跨在腾跃小马上、浑身彩绘的勇士胸膛起伏；马身上缀满青翠的树枝。
-
-他们绕着圆锥形梯皮帐篷围成的大圈缓缓骑行，到处有高声歌唱的勇士发誓要报仇雪耻，把赤裸的棕色手臂直指紫色的东方，呼喊大神灵（Great Spirit）听见他的誓言。绕行完毕，这支唱着歌的出征队伍纵马向南飞驰而去。
-
-勇敢的老妇人们骑着驮满食物和鹿皮的小马，跟在自家勇士身后。走在最前面的，是一个穿着精工缀珠鹿皮裙的年轻女子。她高傲地跨在马上，只用一根生皮缰环，就勒住了一匹眼神狂野的小马。
-
-那是图西，骑着她父亲的战马。就这样，这支由印第安男人们和他们的忠贞女子组成的出征队伍，消失在南方的天际线外。
-
-===Original===
-A day's journey brings them very near the enemy's borderland. Nightfall finds a pair of twin teepees nestled in a deep ravine. Within one lounge the painted warriors, smoking their pipes and telling weird stories by the firelight, while in the other watchful women crouch uneasily about their center fire.
-
-By the first gray light in the east the teepees are banished. They are gone. The warriors are in the enemy's camp, breaking dreams with their tomahawks. The women are hid away in secret places in the long thicketed ravine.
-
-The day is far spent, the red sun is low over the west.
-
-At length straggling warriors return, one by one, to the deep hollow. In the twilight they number their men. Three are missing. Of these absent ones two are dead; but the third one, a young man, is a captive to the foe.
-
-===Chinese===
-一天的行程把他们带到敌族边界附近。夜幕降临时，两座成对的梯皮帐篷藏进一道深深的峡谷。一座帐篷里，彩绘的勇士们懒懒地躺着，抽着烟斗，就着火光讲些神奇怪异的故事；另一座里，警醒的妇人们围着中央的火堆，不安地蜷伏着。
-
-东方初露灰白，帐篷便收起了。他们走了。勇士们摸进敌营，用战斧（tomahawk）劈碎敌人的酣梦；妇人们则藏进长满灌木的深谷中隐秘的角落。
-
-白日将尽，红日低垂在西天。
-
-终于，零落的勇士们一个接一个回到深谷。暮色里他们清点人数，少了三个。失踪者中两个已死；第三个是个年轻人，落入了敌人手里做了俘虏。
-
-===Original===
-"He-he!" lament the warriors, taking food in haste.
-
-In silence each woman, with long strides, hurries to and fro, tying large bundles on her pony's back. Under cover of night the war party must hasten homeward. Motionless, with bowed head, sits a woman in her hiding-place. She grieves for her lover.
-
-In bitterness of spirit she hears the warriors' murmuring words. With set teeth she plans to cheat the hated enemy of their captive. In the meanwhile low signals are given, and the war party, unaware of Tusee's absence, steal quietly away. The soft thud of pony-hoofs grows fainter and fainter. The gradual hush of the empty ravine whirrs noisily in the ear of the young woman. Alert for any sound of footfalls nigh, she holds her breath to listen. Her right hand rests on a long knife in her belt. Ah, yes, she knows where her pony is hid, but not yet has she need of him. Satisfied that no danger is nigh, she prowls forth from her place of hiding. With a panther's tread and pace she climbs the high ridge beyond the low ravine. From thence she spies the enemy's campfires.
-
-===Chinese===
-「咳嘿！」勇士们悲叹着，匆匆吞咽食物。
-
-妇人们个个沉默，迈着大步来回奔忙，把大包大包的行李捆上马背。趁着夜色掩护，出征队伍必须赶紧回程。有个女子在藏身之处一动不动地坐着，垂着头。她在为爱人悲伤。
-
-她怀着满腔苦楚，听着勇士们低低的议论。她咬紧牙关，打定主意要从那可恨的敌人手里骗回他们的俘虏。这当儿，低低的暗号一声声传来，出征队伍悄悄开拔了，谁也没有察觉图西不在。小马蹄的轻响越来越远、越来越弱。空谷渐渐的寂静，在年轻女子的耳中嗡嗡作响。她警惕着近处的任何脚步声，屏息聆听。右手按在腰间的长刀上。啊，不错，她知道自己的小马藏在哪里，只是眼下还用不着它。确信近处没有危险之后，她从藏身之处悄然潜出。她迈着豹子般的步子和速度，攀上低谷之外的高岭，从那里窥望敌人的营火。
-
-===Original===
-Rooted to the barren bluff the slender woman's figure stands on the pinnacle of night, outlined against a starry sky. The cool night breeze wafts to her burning ear snatches of song and drum. With desperate hate she bites her teeth.
-
-Tusee beckons the stars to witness. With impassioned voice and uplifted face she pleads:
-
-"Great Spirit, speed me to my lover's rescue! Give me swift cunning for a weapon this night! All-powerful Spirit, grant me my warrior-father's heart, strong to slay a foe and mighty to save a friend!"
-
-===Chinese===
-纤细的身影钉在荒凉的高崖上，伫立在夜之绝顶，衬着满天星斗的夜空。清凉的夜风把断续的歌声和鼓声送进她滚烫的耳朵。她咬紧牙关，恨到极处。
-
-图西召唤群星作证。她仰起脸，声音激越地祈求：
-
-「大神灵啊，助我快去救我的爱人！今夜赐我机敏做兵器！全能的神灵啊，赐我勇士父亲的那颗心——杀敌时刚强，救友时豪雄！」
-
-===Original===
-In the midst of the enemy's campground, underneath a temporary dance-house, are men and women in gala-day dress. It is late in the night, but the merry warriors bend and bow their nude, painted bodies before a bright center fire. To the lusty men's voices and the rhythmic throbbing drum, they leap and rebound with feathered headgears waving.
-
-Women with red-painted cheeks and long, braided hair sit in a large half-circle against the willow railing. They, too, join in the singing, and rise to dance with their victorious warriors.
-
-Amid this circular dance arena stands a prisoner bound to a post, haggard with shame and sorrow. He hangs his disheveled head.
-
-He stares with unseeing eyes upon the bare earth at his feet. With jeers and smirking faces the dancers mock the Dakota captive. Rowdy braves and small boys hoot and yell in derision.
-
-===Chinese===
-敌营中央，一座临时搭起的舞屋（dance-house）下面，是盛装的男男女女。夜已深了，欢腾的勇士们还在明亮的中央火堆前俯仰屈伸，赤裸的彩绘身体起伏舞动。应和着男人们高亢的嗓音和节奏铿锵的鼓点，他们腾跃弹跳，羽冠挥舞。
-
-双颊涂红、长发编辫的妇人们靠着柳条围栏（willow railing）坐成一个大半圆。她们也加入歌唱，起身与她们得胜的勇士共舞。
-
-环形舞场的中央立着一个被绑在柱上的俘虏，因羞辱和悲伤而形容枯槁。他蓬乱的头垂着。
-
-他茫然睁着眼，呆望脚下光秃秃的土地。舞者们挤眉弄脸，嘲弄这个达科他俘虏。撒野的勇士和小男孩们叫嚣起哄，百般讥笑。
-
-===Original===
-Silent among the noisy mob, a tall woman, leaning both elbows on the round willow railing, peers into the lighted arena. The dancing center fire shines bright into her handsome face, intensifying the night in her dark eyes. It breaks into myriad points upon her beaded dress. Unmindful of the surging throng jostling her at either side, she glares in upon the hateful, scoffing men. Suddenly she turns her head. Tittering maids whisper near her ear:
-
-"There! There! See him now, sneering in the captive's face. 'Tis he who sprang upon the young man and dragged him by his long hair to yonder post. See! He is handsome! How gracefully he dances!"
-
-The silent young woman looks toward the bound captive. She sees a warrior, scarce older than the captive, flourishing a tomahawk in the Dakota's face. A burning rage darts forth from her eyes and brands him for a victim of revenge. Her heart mutters within her breast, "Come, I wish to meet you, vile foe, who captured my lover and tortures him now with a living death."
-
-===Chinese===
-喧嚣的人群里，一个高挑的女子默默无言，双肘支在环形的柳条围栏上，向灯火通明的舞场里凝望。舞动的中央火堆照得她俊美的脸庞发亮，把她黑眸里的夜色衬得更深。火光在她的缀珠裙上碎成万点光斑。两旁涌动的人群推推搡搡，她浑然不觉，只狠狠瞪着场内那些可恨的、讥笑不休的男人。忽然她转过头去。窃笑着姑娘们附在她耳边低语：
-
-「看！看！瞧见他了吧，正冲着俘虏的脸冷笑呢。就是他扑向那年轻人，揪着长头发把人拖到那根柱子上的。瞧！他多俊！舞跳得多潇洒！」
-
-沉默的年轻女子朝那被绑的俘虏望去。她看见一个几乎不比俘虏年长的勇士，正朝达科他人的脸上挥舞战斧。炽烈的怒火从她眼中射出，把他烙上了复仇对象的印记。她的心在胸中暗自低语：「来吧，我要会一会你，卑鄙的仇敌——你掳走我的爱人，如今又叫他受着生不如死的折磨。」
-
-===Original===
-Here the singers hush their voices, and the dancers scatter to their various resting-places along the willow ring. The victor gives a reluctant last twirl of his tomahawk, then, like the others, he leaves the center ground. With head and shoulders swaying from side to side, he carries a high-pointing chin toward the willow railing. Sitting down upon the ground with crossed legs, he fans himself with an outspread turkey wing.
-
-Now and then he stops his haughty blinking to peep out of the corners of his eyes. He hears someone clearing her throat gently. It is unmistakably for his ear. The wing-fan swings irregularly to and fro. At length he turns a proud face over a bare shoulder and beholds a handsome woman smiling.
-
-"Ah, she would speak to a hero!" thumps his heart wildly.
-
-===Chinese===
-这时歌手们收了嗓音，舞者们散回柳条环旁各自的歇处。那得胜者恋恋不舍地把战斧最后旋了一下，也像众人一样离了场中。他头和肩膀左右摇摆着，高翘的下巴扬着，一路朝柳条围栏走去。到了地方，他盘腿往地上一坐，张开一面火鸡翅给自己扇风。
-
-他不时停下那倨傲的眨眼，用眼角余光瞟一瞟。他听见有人轻轻清了清嗓子，分明是说给他听的。鸡翅扇子开始不规律地摇来晃去。终于，他隔着光裸的肩膀转过头来，露出一张傲慢的脸，看见一个俊美的女子正在微笑。
-
-「啊，她要跟英雄说话呢！」他的心狂跳起来。
-
-===Original===
-The singers raise their voices in unison. The music is irresistible. Again lunges the victor into the open arena. Again he leers into the captive's face. At every interval between the songs he returns to his resting-place. Here the young woman awaits him. As he approaches she smiles boldly into his eyes. He is pleased with her face and her smile.
-
-Waving his wing-fan spasmodically in front of his face, he sits with his ears pricked up. He catches a low whisper. A hand taps him lightly on the shoulder. The handsome woman speaks to him in his own tongue. "Come out into the night. I wish to tell you who I am."
-
-He must know what sweet words of praise the handsome woman has for him. With both hands he spreads the meshes of the loosely woven willows, and crawls out unnoticed into the dark.
-
-===Chinese===
-歌手们齐声亮开嗓子。乐声令人无法抗拒。得胜者又一步抢进空旷的舞场，又斜眼去觑俘虏的脸。每支歌的间歇，他都回到自己的歇处。年轻女子就在那里等他。他走近时，她大胆地迎着他的眼睛微笑。他喜欢上了她的脸和她的笑。
-
-他把鸡翅扇子痉挛似的在脸前挥着，竖起耳朵坐着。他捕捉到一句低低的耳语。一只手在他肩上轻轻一点。俊美的女子用他本族的语言对他说：「出来到夜色里吧。我想告诉你我是谁。」
-
-他非得听听这俊美女子要给他什么甜言蜜语不可。他伸出双手扒开编织稀疏的柳条，趁人不备，爬进了黑暗里。
-
-===Original===
-Before him stands the young woman. Beckoning him with a slender hand, she steps backward, away from the light and the restless throng of onlookers. He follows with impatient strides. She quickens her pace. He lengthens his strides. Then suddenly the woman turns from him and darts away with amazing speed. Clinching his fists and biting his lower lip, the young man runs after the fleeing woman. In his maddened pursuit he forgets the dance arena.
-
-Beside a cluster of low bushes the woman halts. The young man, panting for breath and plunging headlong forward, whispers loud, "Pray tell me, are you a woman or an evil spirit to lure me away?"
-
-Turning on heels firmly planted in the earth, the woman gives a wild spring forward, like a panther for its prey. In a husky voice she hissed between her teeth, "I am a Dakota woman!"
-
-From her unerring long knife the enemy falls heavily at her feet. The Great Spirit heard Tusee's prayer on the hilltop. He gave her a warrior's strong heart to lessen the foe by one.
-
-===Chinese===
-年轻女子立在他面前。她用一只纤细的手招了招，便向后退去，离开灯火和探头探脑、躁动不安的人群。他迈着迫不及待的大步跟上。她加快脚步。他放长步子。忽然，女子转身从他面前一闪，以惊人的速度飞掠而去。年轻人攥紧拳头，咬住下唇，拔腿追那逃遁的女子。追得失魂落魄，他早忘了舞场。
-
-在一丛低矮的灌木旁，女子停住了。年轻人气喘吁吁，一头抢到跟前，大声低问道：「快告诉我，你是女人，还是诱我出来的恶灵？」
-
-女子双脚牢牢钉在地上，猛一发力向前暴起，像扑食的豹子。她嗓音沙哑，从齿缝里嘶声道：「我是个达科他女人！」
-
-长刀不偏不倚，敌人重重地栽倒在她脚边。大神灵听见了图西在山冈上的祈祷，赐给她一颗勇士的强健之心，让敌人少了一个。
-
-===Original===
-A bent old woman's figure, with a bundle like a grandchild slung on her back, walks round and round the dance-house. The wearied onlookers are leaving in twos and threes. The tired dancers creep out of the willow railing, and some go out at the entrance way, till the singers, too, rise from the drum and are trudging drowsily homeward. Within the arena the center fire lies broken in red embers. The night no longer lingers about the willow railing, but, hovering into the dance-house, covers here and there a snoring man whom sleep has overpowered where he sat.
-
-The captive in his tight-binding rawhide ropes hangs in hopeless despair. Close about him the gloom of night is slowly crouching. Yet the last red, crackling embers cast a faint light upon his long black hair, and, shining through the thick mats, caress his wan face with undying hope.
-
-Still about the dance-house the old woman prowls. Now the embers are gray with ashes.
-
-The old bent woman appears at the entrance way. With a cautious, groping foot she enters. Whispering between her teeth a lullaby for her sleeping child in her blanket, she searches for something forgotten.
-
-===Chinese===
-一个佝偻老妇的身影，背上驮着一个像小孙儿似的包袱，绕着舞屋一圈一圈地走。看热闹的人们倦了，三三两两散去。跳累的舞者们从柳条围栏里爬出来，有的从入口走出去；最后歌手们也起身离了鼓，睡眼惺忪地拖着步子回家。舞场中央的火堆塌成一堆红炭。夜不再在柳条围栏边逗留，它盘旋着进了舞屋，这里那里，罩住一个坐着便被睡意击倒、鼾声大作的男人。
-
-俘虏被勒得紧紧的生皮绳吊着，陷入绝望。夜的幽暗正在他四周慢慢蹲拢过来。然而，最后几点噼啪作响的红炭，把微光投在他长长的黑发上，又透过厚厚的发绺，带着不灭的希望抚上他苍白的脸。
-
-老妇还在舞屋四周逡巡。这会儿炭火已被灰烬盖成了灰白。
-
-佝偻的老妇出现在入口。她小心翼翼，一步一探地走进来。齿缝间低哼着摇篮曲，哄着毯子里睡着的「孩子」，四下寻找一件被落下的东西。
-
-===Original===
-Noisily snored the dreaming men in the darkest parts. As the lisping old woman draws nigh, the captive again opens his eyes.
-
-A forefinger she presses to her lip. The young man arouses himself from his stupor. His senses belie him. Before his wide-open eyes the old bent figure straightens into its youthful stature. Tusee herself is beside him. With a stroke upward and downward she severs the cruel cords with her sharp blade. Dropping her blanket from her shoulders, so that it hangs from her girdled waist like a skirt, she shakes the large bundle into a light shawl for her lover. Quickly she spreads it over his bare back.
-
-"Come!" she whispers, and turns to go; but the young man, numb and helpless, staggers nigh to falling.
-
-The sight of his weakness makes her strong. A mighty power thrills her body. Stooping beneath his outstretched arms grasping at the air for support, Tusee lifts him upon her broad shoulders. With half-running, triumphant steps she carries him away into the open night.
-
-===Chinese===
-最暗处，做着梦的男人们鼾声大作。口齿含糊的老妇走近时，俘虏又睁开了眼睛。
-
-她把食指按在唇上。年轻人从昏迷中醒转。他的感官骗了他。在圆睁的双眼前，佝偻的身影挺直成了年轻的身量——图西本人就在他身旁。锋利的刀刃向上一挑、向下一割，斩断了那无情的绳索。她把毯子从肩上褪下，让它像裙子一样垂在束着腰带的腰间，又把那个大包袱一抖，抖成一件轻披肩，飞快地罩上爱人赤裸的背。
-
-「走！」她低声说，转身要走；可年轻人麻木无力，一个踉跄几乎跌倒。
-
-见他这般虚弱，她反倒生出力气。一股神力涌遍全身。图西弯下腰，钻进他在空中乱抓、想寻支撑的双臂之下，把他扛上自己宽阔的肩膀。她半跑着，踏着凯旋的步伐，把他带进了空旷的夜色里。
+> 「没有伟大，也没有渺小；一切皆由那心灵造成」
 
 ## Acknowledgments / 致谢
 
@@ -393,300 +19,6 @@ To *Everybody’s Magazine* for permission to reprint from its 1902 issue, “A 
 谨此感谢《哈泼斯杂志》（Harper’s Magazine）允许本书从其 1901 年号转载〈审判之路〉（The Trial Path）与〈心软的苏族人〉（The Softhearted Sioux）。
 
 谨此感谢《人人杂志》（Everybody’s Magazine）允许本书从其 1902 年号转载〈勇士的女儿〉（A Warrior’s Daughter）。
-
-## America’s Indian Problem / 美国的印第安问题
-
-===Original===
-The hospitality of the American aborigine, it is told, saved the early settlers from starvation during the first bleak winters. In commemoration of having been so well received, Newport erected “a cross as a sign of English dominion.” With sweet words he quieted the suspicions of Chief Powhatan, his friend. He “told him that the arms (of the cross) represented Powhatan and himself, and the middle their united league.”
-
-De Soto and his Spaniards were graciously received by the Indian Princess Cofachiqui in the South. While on a sightseeing tour they entered the ancestral tombs of those Indians. De Soto “dipped into the pearls and gave his two joined hands full to each cavalier to make rosaries of, he said, to say prayers for their sins on. We imagine if their prayers were in proportion to their sins they must have spent the most of their time at their devotions.”
-
-===Chinese===
-据传，美洲原住民的殷勤好客，使早期移民在最凄凉的头几个冬天里免于饿死。为了纪念自己受到如此盛情的款待，纽波特（Newport）竖起了一座「十字架，作为英国统治的标志」。他用甜言蜜语，平息了他的朋友波瓦坦酋长（Chief Powhatan）心头的疑虑。他「告诉他，十字架的两臂分别代表波瓦坦和他自己，中间相交之处则代表他们结成的同盟」。
-
-在南方，德索托（De Soto）和他的西班牙随从受到印第安公主科法奇奎（Cofachiqui）的礼遇。观光游览之际，他们走进了那些印第安人的先祖墓室。德索托「把手伸进珍珠堆里，双手合捧，满满一捧捧给每一位骑士，说是拿去做念珠，好在上面为自己的罪孽祈祷。我们可以想见，倘若他们的祈祷须与罪孽相当，他们大半的光阴就都得耗在灵修上了」。
-
-===Original===
-It was in this fashion that the old world snatched away the fee in the land of the new. It was in this fashion that America was divided between the powers of Europe and the aborigines were dispossessed of their country. The barbaric rule of might from which the paleface had fled hither for refuge caught up with him again, and in the melee the hospitable native suffered “legal disability.”
-
-History tells that it was from the English and the Spanish our government inherited its legal victims, the American Indians, whom to this day we hold as wards and not as citizens of their own freedom loving land. A long century of dishonor followed this inheritance of somebody’s loot. Now the time is at hand when the American Indian shall have his day in court through the help of the women of America. The stain upon America’s fair name is to be removed, and the remnant of the Indian nation, suffering from malnutrition, is to number among the invited invisible guests at your dinner tables.
-
-===Chinese===
-旧世界就是这样攫取了新大陆土地的产权。就是这样，美洲被欧洲列强瓜分，原住民被剥夺了自己的国土。白脸人（paleface）当年正是为了逃离弱肉强食的野蛮统治，才逃到这片土地上来避难，如今那套强权的蛮横又追上了他们；而在这一场混战之中，好客的主人反倒落得个「法律上的无行为能力」。
-
-历史告诉我们，我国政府正是从英国人和西班牙人手中，继承了它法律上的牺牲品——美洲印第安人；时至今日，我们仍把他们当作受监护者，而不当作他们自己这片热爱自由之国土的公民。这份从他人赃物继承来的遗产之后，紧随着一个漫长的耻辱世纪。如今时候将到，美洲印第安人将借美国妇女之力，在法庭上迎来属于自己的申辩之日。美国清名上的这个污点终将被拭去，而饱受营养不良之苦的印第安民族余裔，也将名列诸位餐桌上有幸受邀却无人得见的宾客之间。
-
-===Original===
-In this undertaking there must be cooperation of head, heart and hand. We serve both our own government and a voiceless people within our midst. We would open the door of American opportunity to the red man and encourage him to find his rightful place in our American life. We would remove the barriers that hinder his normal development.
-
-Wardship is no substitute for American citizenship, therefore we seek his enfranchisement. The many treaties made in good faith with the Indian by our government we would like to see equitably settled. By a constructive program we hope to do away with the “piecemeal legislation” affecting Indians here and there which has proven an exceedingly expensive and disappointing method.
-
-===Chinese===
-在这项事业中，头脑、心灵与双手必须协力同心。我们既服务于我们自己的政府，也服务于我们中间一个无声无息的民族。我们愿向红种人敞开美国机会之门，鼓励他们在我们的美国生活中找到应有的位置。我们愿扫除阻碍他们正常发展的重重壁垒。
-
-监护制代替不了美国公民身份，因此我们谋求让他们获得参政之权。我国政府本着诚意与印第安人订立的诸多条约，我们希望看到得到公平的了结。我们希望通过一项建设性的方案，废除那种东一处西一处零零碎碎影响印第安人的「零碎立法」——事实证明，那是一种代价极其高昂而又令人失望的办法。
-
-===Original===
-Do you know what *your* Bureau of Indian Affairs, in Washington, DC, really is? How it is organized and how it deals with wards of the nation? This is our first study. Let us be informed of facts and then we may formulate our opinions. In the remaining space allowed me I shall quote from the report of the Bureau of Municipal Research, in their investigation of the Indian Bureau, published by them in the September issue, 1915, No. 65, *Municipal Research*, 261 Broadway, New York City. This report is just as good for our use today as when it was first made, for very little, if any, change has been made in the administration of Indian Affairs since then.
-
-===Chinese===
-你可知道，设在华盛顿（Washington, DC）的那个属于「你们的」印第安事务局（Bureau of Indian Affairs），究竟是个什么机构？它是如何组织起来的，又是如何对待这个国家的受监护者的？这是我们的第一项研究。让我们先弄清事实，然后再形成见解。在容许我使用的剩余篇幅里，我将引用市政研究局（Bureau of Municipal Research）调查印第安事务局的那份报告。该报告刊登于他们 1915 年 9 月出版的第 65 期《市政研究》（Municipal Research），社址为纽约市百老汇 261 号。这份报告放在今天对我们仍然合用，一如它最初问世之时，因为自那以后，印第安事务的管理即便有变动，也是微乎其微。
-
-## An Indian Teacher Among Indians / 印第安人中的印第安教师
-
-## I My First Day / 一、我的第一天
-
-===Original===
-Though an illness left me unable to continue my college course, my pride kept me from returning to my mother. Had she known of my worn condition, she would have said the white man’s papers were not worth the freedom and health I had lost by them. Such a rebuke from my mother would have been unbearable, and as I felt then it would be far too true to be comfortable.
-
-Since the winter when I had my first dreams about red apples I had been traveling slowly toward the morning horizon. There had been no doubt about the direction in which I wished to go to spend my energies in a work for the Indian race. Thus I had written my mother briefly, saying my plan for the year was to teach in an Eastern Indian school. Sending this message to her in the West, I started at once eastward.
-
-Thus I found myself, tired and hot, in a black veiling of car smoke, as I stood wearily on a street corner of an old-fashioned town, waiting for a car. In a few moments more I should be on the school grounds, where a new work was ready for my inexperienced hands.
-
-===Chinese===
-一场病使我无力继续大学学业，可自尊心又让我不肯回到母亲身边。倘若她知道我形容枯槁的样子，她准会说：白人的纸片文凭，抵不上我为它们失去的自由和健康。母亲这样责备我，我是承受不起的；而且依我那时的心情，这话太真了，真得让人难堪。
-
-自从那个冬天我第一次梦见红苹果，我便一直朝着清晨的地平线缓缓前行。我要把精力投向为印第安民族效力的事业，对这个方向我从未有过怀疑。于是我简短地写信告诉母亲，说我这一年的计划是到东部的一所印第安学校教书。把这句话捎给远在西部的她之后，我立刻动身东行。
-
-就这样，我又累又热，蒙着一层火车煤烟的黑纱，疲惫地站在一座老式小镇的街角等车。再过片刻，我就要踏进校园，一样新的工作正等着我这双毫无经验的双手。
-
-===Original===
-Upon entering the school campus, I was surprised at the thickly clustered buildings which made it a quaint little village, much more interesting than the town itself. The large trees among the houses gave the place a cool, refreshing shade, and the grass a deeper green. Within this large court of grass and trees stood a low green pump. The queer boxlike case had a revolving handle on its side, which clanked and creaked constantly.
-
-I made myself known, and was shown to my room﻿—a small, carpeted room, with ghastly walls and ceiling. The two windows, both on the same side, were curtained with heavy muslin yellowed with age. A clean white bed was in one corner of the room, and opposite it was a square pine table covered with a black woolen blanket.
-
-Without removing my hat from my head, I seated myself in one of the two stiff-backed chairs that were placed beside the table. For several heart throbs I sat still looking from ceiling to floor, from wall to wall, trying hard to imagine years of contentment there. Even while I was wondering if my exhausted strength would sustain me through this undertaking, I heard a heavy tread stop at my door. Opening it, I met the imposing figure of a stately gray-haired man. With a light straw hat in one hand, and the right hand extended for greeting, he smiled kindly upon me. For some reason I was awed by his wondrous height and his strong square shoulders, which I felt were a finger’s length above my head.
-
-===Chinese===
-一进校园，我便惊讶于那片房舍密集的样子——简直是一座古雅的小村子，比镇子本身有趣得多。屋舍之间的大树给这个地方投下清凉宜人的荫翳，草色也显得更绿。在这片草坪与树木围成的大院当中，立着一台低矮的绿色水泵。那古怪的方箱壳子侧面装着一根旋转摇柄，不停地哐啷作响、吱呀呻吟。
-
-我报明了来意，被人领到我的房间——一间铺着地毯的小屋，墙壁和天花板惨白得怕人。两扇窗户开在同一侧，挂着厚重的平纹纱帘，已经年久发黄。房间一角是一张洁净的白床，对面是一张方松木桌，桌上罩着一条黑色毛毯。
-
-我没有摘下头上的帽子，在桌边两把高背硬椅中的一把上坐了下来。有那么几下心跳的工夫，我一动不动地坐着，视线从天花板到地板、从这面墙到那面墙来回打量，竭力想象自己能在这里心满意足地度过经年累月。就在我暗自怀疑耗尽的体力能否支撑我完成这份差事的时候，我听见一阵沉重的脚步声在我门口停住。开了门，我迎面见到一位气度威严、头发花白的男子。他一手拿着浅色草帽，右手伸过来向我致意，朝我慈祥地微笑。不知怎的，他那惊人的身高和结实方正的肩膀令我心生敬畏——我感觉那肩膀比我头顶还要高出一指。
-
-===Original===
-I was always slight, and my serious illness in the early spring had made me look rather frail and languid. His quick eye measured my height and breadth. Then he looked into my face. I imagined that a visible shadow flitted across his countenance as he let my hand fall. I knew he was no other than my employer.
-
-“Ah ha! so you are the little Indian girl who created the excitement among the college orators!” he said, more to himself than to me. I thought I heard a subtle note of disappointment in his voice. Looking in from where he stood, with one sweeping glance, he asked if I lacked anything for my room.
-
-After he turned to go, I listened to his step until it grew faint and was lost in the distance. I was aware that my car-smoked appearance had not concealed the lines of pain on my face.
-
-===Chinese===
-我生来瘦小，早春那场大病更让我显得虚弱倦怠。他目光敏锐地估量了我的身高和肩宽，然后端详我的脸。当他的手放开我的手时，我仿佛看见一道看得见的阴影掠过他的面容。我知道，他不是别人，正是我的雇主。
-
-「啊哈！原来你就是那个在大学雄辩家们中间引起轰动的小印第安姑娘！」他说，这话更像是对他自己说的，不是说给我听。我觉得我在他的嗓音里听出一丝隐隐的失望。他从站着的地方朝屋里望进来，扫视了一圈，问我房间里还缺什么。
-
-他转身走后，我一直听着他的脚步声，直到它渐渐微弱、消失在远处。我心里明白，我那副蒙着煤烟的容颜，遮不住脸上痛苦的痕迹。
-
-===Original===
-For a short moment my spirit laughed at my ill fortune, and I entertained the idea of exerting myself to make an improvement. But as I tossed my hat off a leaden weakness came over me, and I felt as if years of weariness lay like water-soaked logs upon me. I threw myself upon the bed, and, closing my eyes, forgot my good intention.
-
-===Chinese===
-短短片刻，我的精神还嘲笑着自己的厄运，还动着念头要打起精神来改善一番。可当我把帽子一甩，一种铅一般沉重的虚弱便压了下来，我觉得仿佛经年的疲惫像浸透了水的圆木，一根根压在我身上。我倒在床上，闭上眼睛，把那点好念头忘了个干净。
-
-## II A Trip Westward / 二、西行之旅
-
-===Original===
-One sultry month I sat at a desk heaped up with work. Now, as I recall it, I wonder how I could have dared to disregard nature’s warning with such recklessness. Fortunately, my inheritance of a marvelous endurance enabled me to bend without breaking.
-
-Though I had gone to and fro, from my room to the office, in an unhappy silence, I was watched by those around me. On an early morning I was summoned to the superintendent’s office. For a half-hour I listened to his words, and when I returned to my room I remembered one sentence above the rest. It was this: “I am going to turn you loose to pasture!” He was sending me West to gather Indian pupils for the school, and this was his way of expressing it.
-
-I needed nourishment, but the midsummer’s travel across the continent to search the hot prairies for overconfident parents who would entrust their children to strangers was a lean pasturage. However, I dwelt on the hope of seeing my mother. I tried to reason that a change was a rest. Within a couple of days I started toward my mother’s home.
-
-===Chinese===
-整整一个闷热的月头，我坐在堆满事务的书桌前。如今回想起来，我真不明白自己当时怎么敢那样鲁莽地无视大自然的警告。所幸我继承了一份惊人的耐力，使我弯而不折。
-
-虽然我来来去去——从房间到办公室——一路郁郁沉默，周围的人却都看在眼里。一天清早，我被叫到督学的办公室。听他讲了半个钟头，回到房间后，其余的话都忘了，只记住了一句。就是这句：「我要放你出去吃草！」他要派我到西部去为学校招收印第安学生，这就是他表达这件事的方式。
-
-我需要的是滋养，可盛夏时节横穿大陆、到酷热的大草原上去寻找那些肯把孩子托付给陌生人的、过分自信的父母，实在是一块贫瘠的牧场。不过，我心里一直惦着能见到母亲的盼头。我竭力说服自己：换换环境就是休息。不出两三天，我便朝母亲的家出发了。
-
-===Original===
-The intense heat and the sticky car smoke that followed my homeward trail did not noticeably restore my vitality. Hour after hour I gazed upon the country which was receding rapidly from me. I noticed the gradual expansion of the horizon as we emerged out of the forests into the plains. The great high buildings, whose towers overlooked the dense woodlands, and whose gigantic clusters formed large cities, diminished, together with the groves, until only little log cabins lay snugly in the bosom of the vast prairie. The cloud shadows which drifted about on the waving yellow of long-dried grasses thrilled me like the meeting of old friends.
-
-At a small station, consisting of a single frame house with a rickety boardwalk around it, I alighted from the iron horse, just thirty miles from my mother and my brother Dawée. A strong hot wind seemed determined to blow my hat off, and return me to olden days when I roamed bareheaded over the hills. After the puffing engine of my train was gone, I stood on the platform in deep solitude. In the distance I saw the gently rolling land leap up into bare hills. At their bases a broad gray road was winding itself round about them until it came by the station. Among these hills I rode in a light conveyance, with a trusty driver, whose unkempt flaxen hair hung shaggy about his ears and his leather neck of reddish tan. From accident or decay he had lost one of his long front teeth.
-
-Though I call him a paleface, his cheeks were of a brick red. His moist blue eyes, blurred and bloodshot, twitched involuntarily. For a long time he had driven through grass and snow from this solitary station to the Indian village. His weather-stained clothes fitted badly his warped shoulders. He was stooped, and his protruding chin, with its tuft of dry flax, nodded as monotonously as did the head of his faithful beast.
-
-All the morning I looked about me, recognizing old familiar sky lines of rugged bluffs and round-topped hills. By the roadside I caught glimpses of various plants whose sweet roots were delicacies among my people. When I saw the first cone-shaped wigwam, I could not help uttering an exclamation which caused my driver a sudden jump out of his drowsy nodding.
-
-===Chinese===
-一路尾随我归途的酷热和黏腻的煤烟，并没有明显地恢复我的元气。一小时又一小时，我凝望着从我身边迅速退去的原野。当我们驶出森林、进入平原，我注意到地平线渐渐开阔起来。那些高楼大厦——塔顶俯瞰着茂密的林地、巨大的楼群聚成大城市——连同小树林一起渐渐缩小，最后只剩下小小的木屋，安卧在茫茫大草原的怀抱里。云影在久已干黄的草浪上飘移游荡，让我心头一振，宛如故人重逢。
-
-在一座小站——只有一栋木板房、四周围着摇摇晃晃的木栈道——我下了这趟铁马，离母亲和弟弟达维（Dawée）还有整整三十英里。一阵灼热的大风像打定了主意要掀掉我的帽子，把我送回往昔光着脑袋满山漫游的日子。等我那趟火车喷着气驶远之后，我孤零零地站在站台上，四周一片深深的岑寂。远处，平缓起伏的大地蓦地隆起成一座座光秃的山丘。山脚下，一条宽阔的灰白道路绕着群山蜿蜒，一直通到车站旁。我就坐着一辆轻便马车，行在这些山丘之间，赶车的是个可靠的马车夫，他那蓬乱的亚麻色头发乱蓬蓬地垂在耳朵和晒成红褐色的、皮革般的脖颈周围。不知是事故还是蛀蚀，他那长长的门牙已缺了一颗。
-
-虽然我管他叫白脸人（paleface），他的脸颊却是砖一样的红色。他一双湿润的蓝眼睛昏花而布满血丝，不时不由自主地抽动。多年来，他就这样穿过草丛与积雪，从这个孤零零的车站赶车到印第安村子。他那些饱经风霜的衣服，穿在他扭曲的双肩上很不合身。他佝偻着身子，突出的下巴上翘着一撮干枯的亚麻色胡须，一点一点，同他那匹忠实牲口的脑袋一样单调。
-
-一整个上午，我环顾四周，认出了那一道道熟悉的旧日天际线——崎岖的断崖和圆顶的山丘。路边，我瞥见一丛丛草木，它们的甜根在我们族人中间是难得的美味。当我望见第一座圆锥形的棚屋（wigwam）时，忍不住惊呼出声，吓得正打着瞌睡频频点头的车夫猛地一跳。
-
-===Original===
-At noon, as we drove through the eastern edge of the reservation, I grew very impatient and restless. Constantly I wondered what my mother would say upon seeing her little daughter grown tall. I had not written her the day of my arrival, thinking I would surprise her. Crossing a ravine thicketed with low shrubs and plum bushes, we approached a large yellow acre of wild sunflowers. Just beyond this nature’s garden we drew near to my mother’s cottage. Close by the log cabin stood a little canvas-covered wigwam. The driver stopped in front of the open door, and in a long moment my mother appeared at the threshold.
-
-I had expected her to run out to greet me, but she stood still, all the while staring at the weather-beaten man at my side. At length, when her loftiness became unbearable, I called to her, “Mother, why do you stop?”
-
-This seemed to break the evil moment, and she hastened out to hold my head against her cheek.
-
-“My daughter, what madness possessed you to bring home such a fellow?” she asked, pointing at the driver, who was fumbling in his pockets for change while he held the bill I gave him between his jagged teeth.
-
-“Bring him! Why, no, mother, he has brought me! He is a driver!” I exclaimed.
-
-===Chinese===
-正午时分，我们的车驶过保留地（reservation）的东缘，我变得十分急切，坐立不安。我一直在想，母亲见到长高了的小女儿会说些什么。我没有写信告诉她我到达的日子，想着要给她一个惊喜。穿过一道生满低矮灌木和李子丛的沟壑，我们来到一大片金黄的野生向日葵前。刚越过这座天然的花园，我们就到了母亲的小屋近旁。木屋旁边立着一座小小的帆布棚屋。车夫在敞开的门前停了车，好一阵子之后，母亲才出现在门槛上。
-
-我原以为她会跑出来迎接我，可她一动不动地站着，只顾盯着身旁那个饱经风霜的男人。到最后，她那副高高在上的样子实在让人受不住了，我朝她喊道：「母亲，您怎么站着不动？」
-
-这一声似乎打破了那尴尬的时刻，她急忙迎出来，把我的头搂在她的脸颊边。
-
-「女儿啊，你着了什么魔，把这么个家伙带回家来？」她指着车夫问道。那车夫正用参差不齐的牙齿咬着我给他的钞票，两只手在口袋里摸索着找零钱。
-
-「带他回来！哎呀，不是的，母亲，是他把我带回来的！他是车夫！」我叫道。
-
-===Original===
-Upon this revelation, my mother threw her arms about me and apologized for her mistaken inference. We laughed away the momentary hurt. Then she built a brisk fire on the ground in the teepee, and hung a blackened coffeepot on one of the prongs of a forked pole which leaned over the flames. Placing a pan on a heap of red embers, she baked some unleavened bread. This light luncheon she brought into the cabin, and arranged on a table covered with a checkered oilcloth.
-
-My mother had never gone to school, and though she meant always to give up her own customs for such of the white man’s ways as pleased her, she made only compromises. Her two windows, directly opposite each other, she curtained with a pink-flowered print. The naked logs were unstained, and rudely carved with the axe so as to fit into one another. The sod roof was trying to boast of tiny sunflowers, the seeds of which had probably been planted by the constant wind. As I leaned my head against the logs, I discovered the peculiar odor that I could not forget. The rains had soaked the earth and roof so that the smell of damp clay was but the natural breath of such a dwelling.
-
-“Mother, why is not your house cemented? Do you have no interest in a more comfortable shelter?” I asked, when the apparent inconveniences of her home seemed to suggest indifference on her part.
-
-“You forget, my child, that I am now old, and I do not work with beads any more. Your brother Dawée, too, has lost his position, and we are left without means to buy even a morsel of food,” she replied.
-
-Dawée was a government clerk in our reservation when I last heard from him. I was surprised upon hearing what my mother said concerning his lack of employment. Seeing the puzzled expression on my face, she continued: “Dawée! Oh, has he not told you that the Great Father at Washington sent a white son to take your brother’s pen from him? Since then Dawée has not been able to make use of the education the Eastern school has given him.”
-
-I found no words with which to answer satisfactorily. I found no reason with which to cool my inflamed feelings.
-
-===Chinese===
-一听这话，母亲张开双臂搂住我，为她弄错的推断道歉。我们笑了一阵，把方才那点小小的不快笑散了。随后她在梯皮帐篷（teepee）里的地上生起一旺火，把一只熏得乌黑的咖啡壶挂在一根斜倚在火焰上的分叉木杆的一个叉齿上。又把一只平底锅架在一堆红彤彤的炭火上，烤了几张死面饼。这顿简单的午饭，她端进木屋，摆在那张罩着格子油布的桌子上。
-
-母亲从没上过学；虽然她一心想舍弃自己的习俗、换上那些让她中意的白人生活方式，她也只能做到几分折中。那两扇正相对着的窗户，她用粉红印花的布帘了起来。裸露的原木没有上色，只用斧头粗粗砍凿，一根嵌进另一根。那草皮屋顶还竭力想炫耀几株小小的向日葵，种子多半是那常年不息的风播下的。当我把头靠在这些原木上时，我又闻到那股特有的、令我无法忘怀的气味。雨水浸透了泥土和屋顶，湿黏土的气息，正是这样一所居所自然的呼吸。
-
-「母亲，您的房子为什么不抹上灰泥？您就不想住得舒服些、遮蔽得好些吗？」我问道——她家中这些明显的不便，似乎显出她对这一切并不上心。
-
-「你忘了，孩子，我已经老了，再也不做穿珠的活计了。你弟弟达维也丢了差事，我们如今连买一口吃食的钱都没有。」她回答说。
-
-我最后一次得到消息时，达维还是我们保留地上的政府文书。听母亲说起他失了业，我很是吃惊。见我一脸困惑，她接着说：「达维！哦，他没告诉过你吗？华盛顿的大父亲（Great Father）派来了一个白人儿子，把你弟弟手里的笔夺走了。打那以后，达维在东部学校受的那点教育就一直没用武之地。」
-
-我找不出一句妥帖的话来回答，也找不出一个道理来平息我心中烧起的怒火。
-
-===Original===
-Dawée was a whole day’s journey off on the prairie, and my mother did not expect him until the next day. We were silent.
-
-When, at length, I raised my head to hear more clearly the moaning of the wind in the corner logs, I noticed the daylight streaming into the dingy room through several places where the logs fitted unevenly. Turning to my mother, I urged her to tell me more about Dawée’s trouble, but she only said: “Well, my daughter, this village has been these many winters a refuge for white robbers. The Indian cannot complain to the Great Father in Washington without suffering outrage for it here. Dawée tried to secure justice for our tribe in a small matter, and today you see the folly of it.”
-
-Again, though she stopped to hear what I might say, I was silent.
-
-“My child, there is only one source of justice, and I have been praying steadfastly to the Great Spirit to avenge our wrongs,” she said, seeing I did not move my lips.
-
-My shattered energy was unable to hold longer any faith, and I cried out desperately: “Mother, don’t pray again! The Great Spirit does not care if we live or die! Let us not look for good or justice: then we shall not be disappointed!”
-
-“Sh! my child, do not talk so madly. There is Taku Iyotan Wasaka,1 to which I pray,” she answered, as she stroked my head again as she used to do when I was a smaller child.
-
-===Chinese===
-达维在草原上整整一天的路程之外，母亲要第二天才能盼到他回来。我们沉默着。
-
-后来，当我抬起头，想更清楚地听听风在墙角原木间的呜咽时，我看见日光正从原木咬合不严的几处缝隙里，一股股流进这昏暗的屋子。我转向母亲，央求她多讲讲达维的遭遇，可她只说：「唉，女儿，这些个冬天，这村子一直是白人强盗的避风港。印第安人若到华盛顿的大父亲那里去告状，就要在这里为此遭受凌辱。达维想在一桩小事上为咱们部落讨个公道，今天你也看到这有多愚蠢了。」
-
-她又停下来，想听听我会说什么，可我还是沉默。
-
-「孩子，公道只有一个源头，我一直恳切地向大神灵（Great Spirit）祈祷，求他为我们所受的冤屈复仇。」她见我嘴唇不动，便这样说。
-
-我支离破碎的心力再也无法守住任何信念，我绝望地喊道：「母亲，别再祈祷了！大神灵才不管我们是死是活！咱们别指望什么善、什么公道：这样也就不会失望了！」
-
-「嘘！孩子，别说这样的疯话。还有塔库·约坦·瓦萨卡（Taku Iyotan Wasaka）1，我就是向它祈祷的。」她一边回答，一边又像我还是个小孩子的时候那样，抚着我的头。
-
-## III My Mother’s Curse Upon White Settlers / 三、母亲对白人移民的诅咒
-
-===Original===
-One black night mother and I sat alone in the dim starlight, in front of our wigwam. We were facing the river, as we talked about the shrinking limits of the village. She told me about the poverty-stricken white settlers, who lived in caves dug in the long ravines of the high hills across the river.
-
-A whole tribe of broad-footed white beggars had rushed hither to make claims on those wild lands. Even as she was telling this I spied a small glimmering light in the bluffs.
-
-“That is a white man’s lodge where you see the burning fire,” she said. Then, a short distance from it, only a little lower than the first, was another light. As I became accustomed to the night, I saw more and more twinkling lights, here and there, scattered all along the wide black margin of the river.
-
-Still looking toward the distant firelight, my mother continued: “My daughter, beware of the paleface. It was the cruel paleface who caused the death of your sister and your uncle, my brave brother. It is this same paleface who offers in one palm the holy papers, and with the other gives a holy baptism of firewater. He is the hypocrite who reads with one eye, ‘Thou shalt not kill,’ and with the other gloats upon the sufferings of the Indian race.” Then suddenly discovering a new fire in the bluffs, she exclaimed, “Well, well, my daughter, there is the light of another white rascal!”
-
-She sprang to her feet, and, standing firm beside her wigwam, she sent a curse upon those who sat around the hated white man’s light. Raising her right arm forcibly into line with her eye, she threw her whole might into her doubled fist as she shot it vehemently at the strangers. Long she held her outstretched fingers toward the settler’s lodge, as if an invisible power passed from them to the evil at which she aimed.
-
-===Chinese===
-一个漆黑的夜里，母亲和我单独坐在我们棚屋前，就着微弱的星光。我们面朝大河，说着村子地界日渐缩窄的事。她给我讲起那些穷苦不堪的白人移民，他们就住在河对岸高丘长长的沟壑里挖出的洞穴中。
-
-整整一族宽脚板的白人乞丐蜂拥到这里，对那些荒地提出占有的要求。她正说着，我便瞥见断崖间一点微微闪烁的火光。
-
-「你看见烧着火的地方，那便是一个白人的棚屋。」她说。离它不远，只比头一处略低一点，又有一点火光。待我的眼睛习惯了夜色，我看见越来越多的火光在闪烁，东一处西一处，散布在大河宽阔的黑色边缘一路。
-
-母亲仍旧望着远处的火光，继续说道：「女儿啊，当心白脸人。正是残忍的白脸人害死了你的姐姐，也害死了你的舅舅——我那勇敢的弟弟。正是这同一个白脸人，一只手奉上神圣的文书，另一只手却施一场火水（firewater）的圣洗。他就是那样的伪君子：一只眼睛读着『不可杀人』，另一只眼睛却对着印第安民族的苦难幸灾乐祸。」这时她忽然又发现断崖间新起了一处火，便感叹道：「瞧啊，瞧啊，女儿，那儿又亮起了一个白人流氓的灯火！」
-
-她霍地站起身，稳稳立在棚屋旁，向那些围坐在可恨的白人灯火边的人发出诅咒。她猛地抬起右臂，抬到与目光齐平，攥紧拳头用尽全身之力，朝那些陌生人狠狠掷去。她朝着移民的棚屋伸直手指，久久不放，仿佛一股无形的力量正从指尖涌出，直逼她所指向的那邪恶。
-
-## IV Retrospection / 四、回望
-
-===Original===
-Leaving my mother, I returned to the school in the East. As months passed over me, I slowly comprehended that the large army of white teachers in Indian schools had a larger missionary creed than I had suspected.
-
-It was one which included self-preservation quite as much as Indian education. When I saw an opium-eater holding a position as teacher of Indians, I did not understand what good was expected, until a Christian in power replied that this pumpkin-colored creature had a feeble mother to support. An inebriate paleface sat stupid in a doctor’s chair, while Indian patients carried their ailments to untimely graves, because his fair wife was dependent upon him for her daily food.
-
-I find it hard to count that white man a teacher who tortured an ambitious Indian youth by frequently reminding the brave changeling that he was nothing but a “government pauper.”
-
-===Chinese===
-辞别母亲，我回到东部的学校。几个月过去，我才慢慢明白：印第安学校里那支白人教师的大军，奉行着一套比我原先猜想更庞大的传教信条。
-
-那套信条里，自谋生计与教化印第安人各占一半。当我看到一个吸食鸦片的人占着印第安教师的位置时，我实在不明白能指望他有什么用处，直到一位当权的基督徒回答说：这个南瓜肤色的家伙还有个孱弱的老母亲要养活。一个醉醺醺的白脸人呆坐在医生的椅子上，印第安病人只好带着各自的病痛过早地进了坟墓——因为他那白皙的妻子还得靠他挣一日三餐。
-
-有的白人屡屡提醒一个胸怀大志的印第安青年：他不过是个「政府贫民」（government pauper），以此折磨这个勇敢的、脱胎换骨的孩子——我很难把这样的人也称作教师。
-
-===Original===
-Though I burned with indignation upon discovering on every side instances no less shameful than those I have mentioned, there was no present help. Even the few rare ones who have worked nobly for my race were powerless to choose workmen like themselves. To be sure, a man was sent from the Great Father to inspect Indian schools, but what he saw was usually the students’ sample work *made* for exhibition. I was nettled by this sly cunning of the workmen who hookwinked the Indian’s pale Father at Washington.
-
-My illness, which prevented the conclusion of my college course, together with my mother’s stories of the encroaching frontier settlers, left me in no mood to strain my eyes in searching for latent good in my white co-workers.
-
-At this stage of my own evolution, I was ready to curse men of small capacity for being the dwarfs their God had made them. In the process of my education I had lost all consciousness of the nature world about me. Thus, when a hidden rage took me to the small white-walled prison which I then called my room, I unknowingly turned away from my one salvation.
-
-===Chinese===
-虽然我发现四面八方尽是些不比我上面提到的更光彩的行径，胸中怒火中烧，可眼前全无救助。就连那寥寥几位为我的民族高贵地出力的好人，也无权挑选和他们一样正直的工人。诚然，大父亲也派人来视察印第安学校，可来人所见的，通常是学生们专「为」展览赶制的样品作业。这些工人耍的滑头伎俩，竟蒙住了华盛顿那位印第安人的苍白父亲，叫我火冒三丈。
-
-我的病痛断送了我的大学学业，母亲讲的边疆移民步步进逼的故事，又添在一处——我实在无心再去费眼力，从白人同事身上搜寻什么潜藏的好处了。
-
-在我自身蜕变的这个阶段，我已经到了要咒骂那些气量狭小之人的地步——咒骂他们的上帝把他们造成了侏儒。在受教育的整个过程里，我早已丧失了对周围自然世界的一切感知。就这样，当一股无名的怒火把我赶进那间我那时称作「我的房间」的白色小牢狱时，我在不知不觉之间，背弃了自己唯一的救赎。
-
-===Original===
-Alone in my room, I sat like the petrified Indian woman of whom my mother used to tell me. I wished my heart’s burdens would turn me to unfeeling stone. But alive, in my tomb, I was destitute!
-
-For the white man’s papers I had given up my faith in the Great Spirit. For these same papers I had forgotten the healing in trees and brooks. On account of my mother’s simple view of life, and my lack of any, I gave her up, also. I made no friends among the race of people I loathed. Like a slender tree, I had been uprooted from my mother, nature, and God. I was shorn of my branches, which had waved in sympathy and love for home and friends. The natural coat of bark which had protected my oversensitive nature was scraped off to the very quick.
-
-Now a cold bare pole I seemed to be, planted in a strange earth. Still, I seemed to hope a day would come when my mute aching head, reared upward to the sky, would flash a zigzag lightning across the heavens. With this dream of vent for a long-pent consciousness, I walked again amid the crowds.
-
-===Chinese===
-我独自坐在房间里，像母亲从前讲过的那个化为石头的印第安女人。但愿我心中的重负也能把我变成没有知觉的石头。可我活着，在我的坟墓里，我一无所有！
-
-为了白人的纸片文凭，我舍弃了对大神灵的信仰。为了这些纸片，我忘记了树木与溪流的疗愈之力。因为母亲对人生的那份朴素见解，也因为我自己一无见解，我把她也舍弃了。在我所厌恶的那个人种中间，我没有交一个朋友。我像一株细瘦的树，被连根拔离了我的母亲、自然和上帝。我的枝条被尽数剪去——那些曾在同情与爱里、为家园与亲友招摇的枝条；那层护卫着我过分敏感天性的天然树皮，被刮得见了活肉。
-
-如今我仿佛成了一根冰冷的光秃木杆，插在一片陌生的土里。可我似乎仍怀着指望，盼着有朝一日，我那沉默疼痛、仰向天空的头颅，会划出一道闪电，蜿蜒照亮长空。怀着这个让久积的心绪得以一泻的梦想，我重新走进人群之中。
-
-===Original===
-At last, one weary day in the schoolroom, a new idea presented itself to me. It was a new way of solving the problem of my inner self. I liked it. Thus I resigned my position as teacher; and now I am in an Eastern city, following the long course of study I have set for myself. Now, as I look back upon the recent past, I see it from a distance, as a whole. I remember how, from morning till evening, many specimens of civilized peoples visited the Indian school. The city folks with canes and eyeglasses, the countrymen with sunburnt cheeks and clumsy feet, forgot their relative social ranks in an ignorant curiosity. Both sorts of these Christian palefaces were alike astounded at seeing the children of savage warriors so docile and industrious.
-
-As answers to their shallow inquiries they received the students’ sample work to look upon. Examining the neatly figured pages, and gazing upon the Indian girls and boys bending over their books, the white visitors walked out of the schoolhouse well satisfied: they were educating the children of the red man! They were paying a liberal fee to the government employees in whose able hands lay the small forest of Indian timber.
-
-In this fashion many have passed idly through the Indian schools during the last decade, afterward to boast of their charity to the North American Indian. But few there are who have paused to question whether real life or long-lasting death lies beneath this semblance of civilization.
-
-===Chinese===
-终于，在教室里度过的某个疲乏的日子，一个新的念头自己找上了门。那是解决我内心自我问题的一条新路子。我喜欢它。于是我辞去了教师的职位；如今我住在一座东部城市里，修着自己定下的漫长课程。此刻回望不久前的往事，我隔着距离把它看作一个整体。我记得，从早到晚，有多少文明人类的标本到印第安学校来参观。拄手杖、戴眼镜的城市人，面颊晒得黝黑、手脚粗笨的乡下人，在一种无知的好奇心里忘掉了彼此的社会等第。这两类基督徒白脸人无不惊愕万分：野蛮勇士的孩子们，竟这般温顺勤勉。
-
-作为对他们那些浅薄问话的回答，他们看到的是学生们的样品作业。翻看那一页页演算齐整的作业，望着印第安男孩女孩们埋头书本，白人参观者们心满意足地走出校舍：他们正在教化红种人的孩子！他们正慷慨付着薪水给政府的雇员们——那一小片印第安木材，就握在那些能干的双手里。
-
-十年来，多少人就这样无所用心地穿行于印第安学校之间，事后还夸耀自己对北美印第安人的慈善。可是，曾有几人停下来问一问：在这层文明的表象底下，埋着的是真正的生机，还是漫长的死亡？
-
-## Endnotes / 尾注
-
-===Original===
-1. An absolute Power. ↩︎
-
-===Chinese===
-1. 一种至高无上的力量。 ↩︎
-
-===Original===
-> “There is no great; there is no small; in the mind that causeth all”
-
-===Chinese===
-> 「没有伟大，也没有渺小；一切皆由那心灵造成」
 
 ## Impressions of an Indian Childhood / 印第安童年的印象
 
@@ -1640,6 +972,346 @@ Leaving the crowd as quickly as possible, I was soon in my room. The rest of the
 
 我尽快离开人群，很快回到了自己的房间。那天夜里剩下的时间，我坐在扶手椅里，凝望噼啪作响的炉火。独自一人时，我不再得意地笑了。胜利的这一点点滋味，填不满我心里的饥渴。在心里，我看见母亲远在西部平原上，她还记着我的一桩过错。
 
+## An Indian Teacher Among Indians / 印第安人中的印第安教师
+
+## I My First Day / 一、我的第一天
+
+===Original===
+Though an illness left me unable to continue my college course, my pride kept me from returning to my mother. Had she known of my worn condition, she would have said the white man’s papers were not worth the freedom and health I had lost by them. Such a rebuke from my mother would have been unbearable, and as I felt then it would be far too true to be comfortable.
+
+Since the winter when I had my first dreams about red apples I had been traveling slowly toward the morning horizon. There had been no doubt about the direction in which I wished to go to spend my energies in a work for the Indian race. Thus I had written my mother briefly, saying my plan for the year was to teach in an Eastern Indian school. Sending this message to her in the West, I started at once eastward.
+
+Thus I found myself, tired and hot, in a black veiling of car smoke, as I stood wearily on a street corner of an old-fashioned town, waiting for a car. In a few moments more I should be on the school grounds, where a new work was ready for my inexperienced hands.
+
+===Chinese===
+一场病使我无力继续大学学业，可自尊心又让我不肯回到母亲身边。倘若她知道我形容枯槁的样子，她准会说：白人的纸片文凭，抵不上我为它们失去的自由和健康。母亲这样责备我，我是承受不起的；而且依我那时的心情，这话太真了，真得让人难堪。
+
+自从那个冬天我第一次梦见红苹果，我便一直朝着清晨的地平线缓缓前行。我要把精力投向为印第安民族效力的事业，对这个方向我从未有过怀疑。于是我简短地写信告诉母亲，说我这一年的计划是到东部的一所印第安学校教书。把这句话捎给远在西部的她之后，我立刻动身东行。
+
+就这样，我又累又热，蒙着一层火车煤烟的黑纱，疲惫地站在一座老式小镇的街角等车。再过片刻，我就要踏进校园，一样新的工作正等着我这双毫无经验的双手。
+
+===Original===
+Upon entering the school campus, I was surprised at the thickly clustered buildings which made it a quaint little village, much more interesting than the town itself. The large trees among the houses gave the place a cool, refreshing shade, and the grass a deeper green. Within this large court of grass and trees stood a low green pump. The queer boxlike case had a revolving handle on its side, which clanked and creaked constantly.
+
+I made myself known, and was shown to my room﻿—a small, carpeted room, with ghastly walls and ceiling. The two windows, both on the same side, were curtained with heavy muslin yellowed with age. A clean white bed was in one corner of the room, and opposite it was a square pine table covered with a black woolen blanket.
+
+Without removing my hat from my head, I seated myself in one of the two stiff-backed chairs that were placed beside the table. For several heart throbs I sat still looking from ceiling to floor, from wall to wall, trying hard to imagine years of contentment there. Even while I was wondering if my exhausted strength would sustain me through this undertaking, I heard a heavy tread stop at my door. Opening it, I met the imposing figure of a stately gray-haired man. With a light straw hat in one hand, and the right hand extended for greeting, he smiled kindly upon me. For some reason I was awed by his wondrous height and his strong square shoulders, which I felt were a finger’s length above my head.
+
+===Chinese===
+一进校园，我便惊讶于那片房舍密集的样子——简直是一座古雅的小村子，比镇子本身有趣得多。屋舍之间的大树给这个地方投下清凉宜人的荫翳，草色也显得更绿。在这片草坪与树木围成的大院当中，立着一台低矮的绿色水泵。那古怪的方箱壳子侧面装着一根旋转摇柄，不停地哐啷作响、吱呀呻吟。
+
+我报明了来意，被人领到我的房间——一间铺着地毯的小屋，墙壁和天花板惨白得怕人。两扇窗户开在同一侧，挂着厚重的平纹纱帘，已经年久发黄。房间一角是一张洁净的白床，对面是一张方松木桌，桌上罩着一条黑色毛毯。
+
+我没有摘下头上的帽子，在桌边两把高背硬椅中的一把上坐了下来。有那么几下心跳的工夫，我一动不动地坐着，视线从天花板到地板、从这面墙到那面墙来回打量，竭力想象自己能在这里心满意足地度过经年累月。就在我暗自怀疑耗尽的体力能否支撑我完成这份差事的时候，我听见一阵沉重的脚步声在我门口停住。开了门，我迎面见到一位气度威严、头发花白的男子。他一手拿着浅色草帽，右手伸过来向我致意，朝我慈祥地微笑。不知怎的，他那惊人的身高和结实方正的肩膀令我心生敬畏——我感觉那肩膀比我头顶还要高出一指。
+
+===Original===
+I was always slight, and my serious illness in the early spring had made me look rather frail and languid. His quick eye measured my height and breadth. Then he looked into my face. I imagined that a visible shadow flitted across his countenance as he let my hand fall. I knew he was no other than my employer.
+
+“Ah ha! so you are the little Indian girl who created the excitement among the college orators!” he said, more to himself than to me. I thought I heard a subtle note of disappointment in his voice. Looking in from where he stood, with one sweeping glance, he asked if I lacked anything for my room.
+
+After he turned to go, I listened to his step until it grew faint and was lost in the distance. I was aware that my car-smoked appearance had not concealed the lines of pain on my face.
+
+===Chinese===
+我生来瘦小，早春那场大病更让我显得虚弱倦怠。他目光敏锐地估量了我的身高和肩宽，然后端详我的脸。当他的手放开我的手时，我仿佛看见一道看得见的阴影掠过他的面容。我知道，他不是别人，正是我的雇主。
+
+「啊哈！原来你就是那个在大学雄辩家们中间引起轰动的小印第安姑娘！」他说，这话更像是对他自己说的，不是说给我听。我觉得我在他的嗓音里听出一丝隐隐的失望。他从站着的地方朝屋里望进来，扫视了一圈，问我房间里还缺什么。
+
+他转身走后，我一直听着他的脚步声，直到它渐渐微弱、消失在远处。我心里明白，我那副蒙着煤烟的容颜，遮不住脸上痛苦的痕迹。
+
+===Original===
+For a short moment my spirit laughed at my ill fortune, and I entertained the idea of exerting myself to make an improvement. But as I tossed my hat off a leaden weakness came over me, and I felt as if years of weariness lay like water-soaked logs upon me. I threw myself upon the bed, and, closing my eyes, forgot my good intention.
+
+===Chinese===
+短短片刻，我的精神还嘲笑着自己的厄运，还动着念头要打起精神来改善一番。可当我把帽子一甩，一种铅一般沉重的虚弱便压了下来，我觉得仿佛经年的疲惫像浸透了水的圆木，一根根压在我身上。我倒在床上，闭上眼睛，把那点好念头忘了个干净。
+
+## II A Trip Westward / 二、西行之旅
+
+===Original===
+One sultry month I sat at a desk heaped up with work. Now, as I recall it, I wonder how I could have dared to disregard nature’s warning with such recklessness. Fortunately, my inheritance of a marvelous endurance enabled me to bend without breaking.
+
+Though I had gone to and fro, from my room to the office, in an unhappy silence, I was watched by those around me. On an early morning I was summoned to the superintendent’s office. For a half-hour I listened to his words, and when I returned to my room I remembered one sentence above the rest. It was this: “I am going to turn you loose to pasture!” He was sending me West to gather Indian pupils for the school, and this was his way of expressing it.
+
+I needed nourishment, but the midsummer’s travel across the continent to search the hot prairies for overconfident parents who would entrust their children to strangers was a lean pasturage. However, I dwelt on the hope of seeing my mother. I tried to reason that a change was a rest. Within a couple of days I started toward my mother’s home.
+
+===Chinese===
+整整一个闷热的月头，我坐在堆满事务的书桌前。如今回想起来，我真不明白自己当时怎么敢那样鲁莽地无视大自然的警告。所幸我继承了一份惊人的耐力，使我弯而不折。
+
+虽然我来来去去——从房间到办公室——一路郁郁沉默，周围的人却都看在眼里。一天清早，我被叫到督学的办公室。听他讲了半个钟头，回到房间后，其余的话都忘了，只记住了一句。就是这句：「我要放你出去吃草！」他要派我到西部去为学校招收印第安学生，这就是他表达这件事的方式。
+
+我需要的是滋养，可盛夏时节横穿大陆、到酷热的大草原上去寻找那些肯把孩子托付给陌生人的、过分自信的父母，实在是一块贫瘠的牧场。不过，我心里一直惦着能见到母亲的盼头。我竭力说服自己：换换环境就是休息。不出两三天，我便朝母亲的家出发了。
+
+===Original===
+The intense heat and the sticky car smoke that followed my homeward trail did not noticeably restore my vitality. Hour after hour I gazed upon the country which was receding rapidly from me. I noticed the gradual expansion of the horizon as we emerged out of the forests into the plains. The great high buildings, whose towers overlooked the dense woodlands, and whose gigantic clusters formed large cities, diminished, together with the groves, until only little log cabins lay snugly in the bosom of the vast prairie. The cloud shadows which drifted about on the waving yellow of long-dried grasses thrilled me like the meeting of old friends.
+
+At a small station, consisting of a single frame house with a rickety boardwalk around it, I alighted from the iron horse, just thirty miles from my mother and my brother Dawée. A strong hot wind seemed determined to blow my hat off, and return me to olden days when I roamed bareheaded over the hills. After the puffing engine of my train was gone, I stood on the platform in deep solitude. In the distance I saw the gently rolling land leap up into bare hills. At their bases a broad gray road was winding itself round about them until it came by the station. Among these hills I rode in a light conveyance, with a trusty driver, whose unkempt flaxen hair hung shaggy about his ears and his leather neck of reddish tan. From accident or decay he had lost one of his long front teeth.
+
+Though I call him a paleface, his cheeks were of a brick red. His moist blue eyes, blurred and bloodshot, twitched involuntarily. For a long time he had driven through grass and snow from this solitary station to the Indian village. His weather-stained clothes fitted badly his warped shoulders. He was stooped, and his protruding chin, with its tuft of dry flax, nodded as monotonously as did the head of his faithful beast.
+
+All the morning I looked about me, recognizing old familiar sky lines of rugged bluffs and round-topped hills. By the roadside I caught glimpses of various plants whose sweet roots were delicacies among my people. When I saw the first cone-shaped wigwam, I could not help uttering an exclamation which caused my driver a sudden jump out of his drowsy nodding.
+
+===Chinese===
+一路尾随我归途的酷热和黏腻的煤烟，并没有明显地恢复我的元气。一小时又一小时，我凝望着从我身边迅速退去的原野。当我们驶出森林、进入平原，我注意到地平线渐渐开阔起来。那些高楼大厦——塔顶俯瞰着茂密的林地、巨大的楼群聚成大城市——连同小树林一起渐渐缩小，最后只剩下小小的木屋，安卧在茫茫大草原的怀抱里。云影在久已干黄的草浪上飘移游荡，让我心头一振，宛如故人重逢。
+
+在一座小站——只有一栋木板房、四周围着摇摇晃晃的木栈道——我下了这趟铁马，离母亲和弟弟达维（Dawée）还有整整三十英里。一阵灼热的大风像打定了主意要掀掉我的帽子，把我送回往昔光着脑袋满山漫游的日子。等我那趟火车喷着气驶远之后，我孤零零地站在站台上，四周一片深深的岑寂。远处，平缓起伏的大地蓦地隆起成一座座光秃的山丘。山脚下，一条宽阔的灰白道路绕着群山蜿蜒，一直通到车站旁。我就坐着一辆轻便马车，行在这些山丘之间，赶车的是个可靠的马车夫，他那蓬乱的亚麻色头发乱蓬蓬地垂在耳朵和晒成红褐色的、皮革般的脖颈周围。不知是事故还是蛀蚀，他那长长的门牙已缺了一颗。
+
+虽然我管他叫白脸人（paleface），他的脸颊却是砖一样的红色。他一双湿润的蓝眼睛昏花而布满血丝，不时不由自主地抽动。多年来，他就这样穿过草丛与积雪，从这个孤零零的车站赶车到印第安村子。他那些饱经风霜的衣服，穿在他扭曲的双肩上很不合身。他佝偻着身子，突出的下巴上翘着一撮干枯的亚麻色胡须，一点一点，同他那匹忠实牲口的脑袋一样单调。
+
+一整个上午，我环顾四周，认出了那一道道熟悉的旧日天际线——崎岖的断崖和圆顶的山丘。路边，我瞥见一丛丛草木，它们的甜根在我们族人中间是难得的美味。当我望见第一座圆锥形的棚屋（wigwam）时，忍不住惊呼出声，吓得正打着瞌睡频频点头的车夫猛地一跳。
+
+===Original===
+At noon, as we drove through the eastern edge of the reservation, I grew very impatient and restless. Constantly I wondered what my mother would say upon seeing her little daughter grown tall. I had not written her the day of my arrival, thinking I would surprise her. Crossing a ravine thicketed with low shrubs and plum bushes, we approached a large yellow acre of wild sunflowers. Just beyond this nature’s garden we drew near to my mother’s cottage. Close by the log cabin stood a little canvas-covered wigwam. The driver stopped in front of the open door, and in a long moment my mother appeared at the threshold.
+
+I had expected her to run out to greet me, but she stood still, all the while staring at the weather-beaten man at my side. At length, when her loftiness became unbearable, I called to her, “Mother, why do you stop?”
+
+This seemed to break the evil moment, and she hastened out to hold my head against her cheek.
+
+“My daughter, what madness possessed you to bring home such a fellow?” she asked, pointing at the driver, who was fumbling in his pockets for change while he held the bill I gave him between his jagged teeth.
+
+“Bring him! Why, no, mother, he has brought me! He is a driver!” I exclaimed.
+
+===Chinese===
+正午时分，我们的车驶过保留地（reservation）的东缘，我变得十分急切，坐立不安。我一直在想，母亲见到长高了的小女儿会说些什么。我没有写信告诉她我到达的日子，想着要给她一个惊喜。穿过一道生满低矮灌木和李子丛的沟壑，我们来到一大片金黄的野生向日葵前。刚越过这座天然的花园，我们就到了母亲的小屋近旁。木屋旁边立着一座小小的帆布棚屋。车夫在敞开的门前停了车，好一阵子之后，母亲才出现在门槛上。
+
+我原以为她会跑出来迎接我，可她一动不动地站着，只顾盯着身旁那个饱经风霜的男人。到最后，她那副高高在上的样子实在让人受不住了，我朝她喊道：「母亲，您怎么站着不动？」
+
+这一声似乎打破了那尴尬的时刻，她急忙迎出来，把我的头搂在她的脸颊边。
+
+「女儿啊，你着了什么魔，把这么个家伙带回家来？」她指着车夫问道。那车夫正用参差不齐的牙齿咬着我给他的钞票，两只手在口袋里摸索着找零钱。
+
+「带他回来！哎呀，不是的，母亲，是他把我带回来的！他是车夫！」我叫道。
+
+===Original===
+Upon this revelation, my mother threw her arms about me and apologized for her mistaken inference. We laughed away the momentary hurt. Then she built a brisk fire on the ground in the teepee, and hung a blackened coffeepot on one of the prongs of a forked pole which leaned over the flames. Placing a pan on a heap of red embers, she baked some unleavened bread. This light luncheon she brought into the cabin, and arranged on a table covered with a checkered oilcloth.
+
+My mother had never gone to school, and though she meant always to give up her own customs for such of the white man’s ways as pleased her, she made only compromises. Her two windows, directly opposite each other, she curtained with a pink-flowered print. The naked logs were unstained, and rudely carved with the axe so as to fit into one another. The sod roof was trying to boast of tiny sunflowers, the seeds of which had probably been planted by the constant wind. As I leaned my head against the logs, I discovered the peculiar odor that I could not forget. The rains had soaked the earth and roof so that the smell of damp clay was but the natural breath of such a dwelling.
+
+“Mother, why is not your house cemented? Do you have no interest in a more comfortable shelter?” I asked, when the apparent inconveniences of her home seemed to suggest indifference on her part.
+
+“You forget, my child, that I am now old, and I do not work with beads any more. Your brother Dawée, too, has lost his position, and we are left without means to buy even a morsel of food,” she replied.
+
+Dawée was a government clerk in our reservation when I last heard from him. I was surprised upon hearing what my mother said concerning his lack of employment. Seeing the puzzled expression on my face, she continued: “Dawée! Oh, has he not told you that the Great Father at Washington sent a white son to take your brother’s pen from him? Since then Dawée has not been able to make use of the education the Eastern school has given him.”
+
+I found no words with which to answer satisfactorily. I found no reason with which to cool my inflamed feelings.
+
+===Chinese===
+一听这话，母亲张开双臂搂住我，为她弄错的推断道歉。我们笑了一阵，把方才那点小小的不快笑散了。随后她在梯皮帐篷（teepee）里的地上生起一旺火，把一只熏得乌黑的咖啡壶挂在一根斜倚在火焰上的分叉木杆的一个叉齿上。又把一只平底锅架在一堆红彤彤的炭火上，烤了几张死面饼。这顿简单的午饭，她端进木屋，摆在那张罩着格子油布的桌子上。
+
+母亲从没上过学；虽然她一心想舍弃自己的习俗、换上那些让她中意的白人生活方式，她也只能做到几分折中。那两扇正相对着的窗户，她用粉红印花的布帘了起来。裸露的原木没有上色，只用斧头粗粗砍凿，一根嵌进另一根。那草皮屋顶还竭力想炫耀几株小小的向日葵，种子多半是那常年不息的风播下的。当我把头靠在这些原木上时，我又闻到那股特有的、令我无法忘怀的气味。雨水浸透了泥土和屋顶，湿黏土的气息，正是这样一所居所自然的呼吸。
+
+「母亲，您的房子为什么不抹上灰泥？您就不想住得舒服些、遮蔽得好些吗？」我问道——她家中这些明显的不便，似乎显出她对这一切并不上心。
+
+「你忘了，孩子，我已经老了，再也不做穿珠的活计了。你弟弟达维也丢了差事，我们如今连买一口吃食的钱都没有。」她回答说。
+
+我最后一次得到消息时，达维还是我们保留地上的政府文书。听母亲说起他失了业，我很是吃惊。见我一脸困惑，她接着说：「达维！哦，他没告诉过你吗？华盛顿的大父亲（Great Father）派来了一个白人儿子，把你弟弟手里的笔夺走了。打那以后，达维在东部学校受的那点教育就一直没用武之地。」
+
+我找不出一句妥帖的话来回答，也找不出一个道理来平息我心中烧起的怒火。
+
+===Original===
+Dawée was a whole day’s journey off on the prairie, and my mother did not expect him until the next day. We were silent.
+
+When, at length, I raised my head to hear more clearly the moaning of the wind in the corner logs, I noticed the daylight streaming into the dingy room through several places where the logs fitted unevenly. Turning to my mother, I urged her to tell me more about Dawée’s trouble, but she only said: “Well, my daughter, this village has been these many winters a refuge for white robbers. The Indian cannot complain to the Great Father in Washington without suffering outrage for it here. Dawée tried to secure justice for our tribe in a small matter, and today you see the folly of it.”
+
+Again, though she stopped to hear what I might say, I was silent.
+
+“My child, there is only one source of justice, and I have been praying steadfastly to the Great Spirit to avenge our wrongs,” she said, seeing I did not move my lips.
+
+My shattered energy was unable to hold longer any faith, and I cried out desperately: “Mother, don’t pray again! The Great Spirit does not care if we live or die! Let us not look for good or justice: then we shall not be disappointed!”
+
+“Sh! my child, do not talk so madly. There is Taku Iyotan Wasaka,1 to which I pray,” she answered, as she stroked my head again as she used to do when I was a smaller child.
+
+===Chinese===
+达维在草原上整整一天的路程之外，母亲要第二天才能盼到他回来。我们沉默着。
+
+后来，当我抬起头，想更清楚地听听风在墙角原木间的呜咽时，我看见日光正从原木咬合不严的几处缝隙里，一股股流进这昏暗的屋子。我转向母亲，央求她多讲讲达维的遭遇，可她只说：「唉，女儿，这些个冬天，这村子一直是白人强盗的避风港。印第安人若到华盛顿的大父亲那里去告状，就要在这里为此遭受凌辱。达维想在一桩小事上为咱们部落讨个公道，今天你也看到这有多愚蠢了。」
+
+她又停下来，想听听我会说什么，可我还是沉默。
+
+「孩子，公道只有一个源头，我一直恳切地向大神灵（Great Spirit）祈祷，求他为我们所受的冤屈复仇。」她见我嘴唇不动，便这样说。
+
+我支离破碎的心力再也无法守住任何信念，我绝望地喊道：「母亲，别再祈祷了！大神灵才不管我们是死是活！咱们别指望什么善、什么公道：这样也就不会失望了！」
+
+「嘘！孩子，别说这样的疯话。还有塔库·约坦·瓦萨卡（Taku Iyotan Wasaka）1，我就是向它祈祷的。」她一边回答，一边又像我还是个小孩子的时候那样，抚着我的头。
+
+## III My Mother’s Curse Upon White Settlers / 三、母亲对白人移民的诅咒
+
+===Original===
+One black night mother and I sat alone in the dim starlight, in front of our wigwam. We were facing the river, as we talked about the shrinking limits of the village. She told me about the poverty-stricken white settlers, who lived in caves dug in the long ravines of the high hills across the river.
+
+A whole tribe of broad-footed white beggars had rushed hither to make claims on those wild lands. Even as she was telling this I spied a small glimmering light in the bluffs.
+
+“That is a white man’s lodge where you see the burning fire,” she said. Then, a short distance from it, only a little lower than the first, was another light. As I became accustomed to the night, I saw more and more twinkling lights, here and there, scattered all along the wide black margin of the river.
+
+Still looking toward the distant firelight, my mother continued: “My daughter, beware of the paleface. It was the cruel paleface who caused the death of your sister and your uncle, my brave brother. It is this same paleface who offers in one palm the holy papers, and with the other gives a holy baptism of firewater. He is the hypocrite who reads with one eye, ‘Thou shalt not kill,’ and with the other gloats upon the sufferings of the Indian race.” Then suddenly discovering a new fire in the bluffs, she exclaimed, “Well, well, my daughter, there is the light of another white rascal!”
+
+She sprang to her feet, and, standing firm beside her wigwam, she sent a curse upon those who sat around the hated white man’s light. Raising her right arm forcibly into line with her eye, she threw her whole might into her doubled fist as she shot it vehemently at the strangers. Long she held her outstretched fingers toward the settler’s lodge, as if an invisible power passed from them to the evil at which she aimed.
+
+===Chinese===
+一个漆黑的夜里，母亲和我单独坐在我们棚屋前，就着微弱的星光。我们面朝大河，说着村子地界日渐缩窄的事。她给我讲起那些穷苦不堪的白人移民，他们就住在河对岸高丘长长的沟壑里挖出的洞穴中。
+
+整整一族宽脚板的白人乞丐蜂拥到这里，对那些荒地提出占有的要求。她正说着，我便瞥见断崖间一点微微闪烁的火光。
+
+「你看见烧着火的地方，那便是一个白人的棚屋。」她说。离它不远，只比头一处略低一点，又有一点火光。待我的眼睛习惯了夜色，我看见越来越多的火光在闪烁，东一处西一处，散布在大河宽阔的黑色边缘一路。
+
+母亲仍旧望着远处的火光，继续说道：「女儿啊，当心白脸人。正是残忍的白脸人害死了你的姐姐，也害死了你的舅舅——我那勇敢的弟弟。正是这同一个白脸人，一只手奉上神圣的文书，另一只手却施一场火水（firewater）的圣洗。他就是那样的伪君子：一只眼睛读着『不可杀人』，另一只眼睛却对着印第安民族的苦难幸灾乐祸。」这时她忽然又发现断崖间新起了一处火，便感叹道：「瞧啊，瞧啊，女儿，那儿又亮起了一个白人流氓的灯火！」
+
+她霍地站起身，稳稳立在棚屋旁，向那些围坐在可恨的白人灯火边的人发出诅咒。她猛地抬起右臂，抬到与目光齐平，攥紧拳头用尽全身之力，朝那些陌生人狠狠掷去。她朝着移民的棚屋伸直手指，久久不放，仿佛一股无形的力量正从指尖涌出，直逼她所指向的那邪恶。
+
+## IV Retrospection / 四、回望
+
+===Original===
+Leaving my mother, I returned to the school in the East. As months passed over me, I slowly comprehended that the large army of white teachers in Indian schools had a larger missionary creed than I had suspected.
+
+It was one which included self-preservation quite as much as Indian education. When I saw an opium-eater holding a position as teacher of Indians, I did not understand what good was expected, until a Christian in power replied that this pumpkin-colored creature had a feeble mother to support. An inebriate paleface sat stupid in a doctor’s chair, while Indian patients carried their ailments to untimely graves, because his fair wife was dependent upon him for her daily food.
+
+I find it hard to count that white man a teacher who tortured an ambitious Indian youth by frequently reminding the brave changeling that he was nothing but a “government pauper.”
+
+===Chinese===
+辞别母亲，我回到东部的学校。几个月过去，我才慢慢明白：印第安学校里那支白人教师的大军，奉行着一套比我原先猜想更庞大的传教信条。
+
+那套信条里，自谋生计与教化印第安人各占一半。当我看到一个吸食鸦片的人占着印第安教师的位置时，我实在不明白能指望他有什么用处，直到一位当权的基督徒回答说：这个南瓜肤色的家伙还有个孱弱的老母亲要养活。一个醉醺醺的白脸人呆坐在医生的椅子上，印第安病人只好带着各自的病痛过早地进了坟墓——因为他那白皙的妻子还得靠他挣一日三餐。
+
+有的白人屡屡提醒一个胸怀大志的印第安青年：他不过是个「政府贫民」（government pauper），以此折磨这个勇敢的、脱胎换骨的孩子——我很难把这样的人也称作教师。
+
+===Original===
+Though I burned with indignation upon discovering on every side instances no less shameful than those I have mentioned, there was no present help. Even the few rare ones who have worked nobly for my race were powerless to choose workmen like themselves. To be sure, a man was sent from the Great Father to inspect Indian schools, but what he saw was usually the students’ sample work *made* for exhibition. I was nettled by this sly cunning of the workmen who hookwinked the Indian’s pale Father at Washington.
+
+My illness, which prevented the conclusion of my college course, together with my mother’s stories of the encroaching frontier settlers, left me in no mood to strain my eyes in searching for latent good in my white co-workers.
+
+At this stage of my own evolution, I was ready to curse men of small capacity for being the dwarfs their God had made them. In the process of my education I had lost all consciousness of the nature world about me. Thus, when a hidden rage took me to the small white-walled prison which I then called my room, I unknowingly turned away from my one salvation.
+
+===Chinese===
+虽然我发现四面八方尽是些不比我上面提到的更光彩的行径，胸中怒火中烧，可眼前全无救助。就连那寥寥几位为我的民族高贵地出力的好人，也无权挑选和他们一样正直的工人。诚然，大父亲也派人来视察印第安学校，可来人所见的，通常是学生们专「为」展览赶制的样品作业。这些工人耍的滑头伎俩，竟蒙住了华盛顿那位印第安人的苍白父亲，叫我火冒三丈。
+
+我的病痛断送了我的大学学业，母亲讲的边疆移民步步进逼的故事，又添在一处——我实在无心再去费眼力，从白人同事身上搜寻什么潜藏的好处了。
+
+在我自身蜕变的这个阶段，我已经到了要咒骂那些气量狭小之人的地步——咒骂他们的上帝把他们造成了侏儒。在受教育的整个过程里，我早已丧失了对周围自然世界的一切感知。就这样，当一股无名的怒火把我赶进那间我那时称作「我的房间」的白色小牢狱时，我在不知不觉之间，背弃了自己唯一的救赎。
+
+===Original===
+Alone in my room, I sat like the petrified Indian woman of whom my mother used to tell me. I wished my heart’s burdens would turn me to unfeeling stone. But alive, in my tomb, I was destitute!
+
+For the white man’s papers I had given up my faith in the Great Spirit. For these same papers I had forgotten the healing in trees and brooks. On account of my mother’s simple view of life, and my lack of any, I gave her up, also. I made no friends among the race of people I loathed. Like a slender tree, I had been uprooted from my mother, nature, and God. I was shorn of my branches, which had waved in sympathy and love for home and friends. The natural coat of bark which had protected my oversensitive nature was scraped off to the very quick.
+
+Now a cold bare pole I seemed to be, planted in a strange earth. Still, I seemed to hope a day would come when my mute aching head, reared upward to the sky, would flash a zigzag lightning across the heavens. With this dream of vent for a long-pent consciousness, I walked again amid the crowds.
+
+===Chinese===
+我独自坐在房间里，像母亲从前讲过的那个化为石头的印第安女人。但愿我心中的重负也能把我变成没有知觉的石头。可我活着，在我的坟墓里，我一无所有！
+
+为了白人的纸片文凭，我舍弃了对大神灵的信仰。为了这些纸片，我忘记了树木与溪流的疗愈之力。因为母亲对人生的那份朴素见解，也因为我自己一无见解，我把她也舍弃了。在我所厌恶的那个人种中间，我没有交一个朋友。我像一株细瘦的树，被连根拔离了我的母亲、自然和上帝。我的枝条被尽数剪去——那些曾在同情与爱里、为家园与亲友招摇的枝条；那层护卫着我过分敏感天性的天然树皮，被刮得见了活肉。
+
+如今我仿佛成了一根冰冷的光秃木杆，插在一片陌生的土里。可我似乎仍怀着指望，盼着有朝一日，我那沉默疼痛、仰向天空的头颅，会划出一道闪电，蜿蜒照亮长空。怀着这个让久积的心绪得以一泻的梦想，我重新走进人群之中。
+
+===Original===
+At last, one weary day in the schoolroom, a new idea presented itself to me. It was a new way of solving the problem of my inner self. I liked it. Thus I resigned my position as teacher; and now I am in an Eastern city, following the long course of study I have set for myself. Now, as I look back upon the recent past, I see it from a distance, as a whole. I remember how, from morning till evening, many specimens of civilized peoples visited the Indian school. The city folks with canes and eyeglasses, the countrymen with sunburnt cheeks and clumsy feet, forgot their relative social ranks in an ignorant curiosity. Both sorts of these Christian palefaces were alike astounded at seeing the children of savage warriors so docile and industrious.
+
+As answers to their shallow inquiries they received the students’ sample work to look upon. Examining the neatly figured pages, and gazing upon the Indian girls and boys bending over their books, the white visitors walked out of the schoolhouse well satisfied: they were educating the children of the red man! They were paying a liberal fee to the government employees in whose able hands lay the small forest of Indian timber.
+
+In this fashion many have passed idly through the Indian schools during the last decade, afterward to boast of their charity to the North American Indian. But few there are who have paused to question whether real life or long-lasting death lies beneath this semblance of civilization.
+
+===Chinese===
+终于，在教室里度过的某个疲乏的日子，一个新的念头自己找上了门。那是解决我内心自我问题的一条新路子。我喜欢它。于是我辞去了教师的职位；如今我住在一座东部城市里，修着自己定下的漫长课程。此刻回望不久前的往事，我隔着距离把它看作一个整体。我记得，从早到晚，有多少文明人类的标本到印第安学校来参观。拄手杖、戴眼镜的城市人，面颊晒得黝黑、手脚粗笨的乡下人，在一种无知的好奇心里忘掉了彼此的社会等第。这两类基督徒白脸人无不惊愕万分：野蛮勇士的孩子们，竟这般温顺勤勉。
+
+作为对他们那些浅薄问话的回答，他们看到的是学生们的样品作业。翻看那一页页演算齐整的作业，望着印第安男孩女孩们埋头书本，白人参观者们心满意足地走出校舍：他们正在教化红种人的孩子！他们正慷慨付着薪水给政府的雇员们——那一小片印第安木材，就握在那些能干的双手里。
+
+十年来，多少人就这样无所用心地穿行于印第安学校之间，事后还夸耀自己对北美印第安人的慈善。可是，曾有几人停下来问一问：在这层文明的表象底下，埋着的是真正的生机，还是漫长的死亡？
+
+## Why I Am a Pagan / 我为什么是异教徒
+
+===Original===
+When the spirit swells my breast I love to roam leisurely among the green hills; or sometimes, sitting on the brink of the murmuring Missouri, I marvel at the great blue overhead. With half-closed eyes I watch the huge cloud shadows in their noiseless play upon the high bluffs opposite me, while into my ear ripple the sweet, soft cadences of the river’s song. Folded hands lie in my lap, for the time forgot. My heart and I lie small upon the earth like a grain of throbbing sand. Drifting clouds and tinkling waters, together with the warmth of a genial summer day, bespeak with eloquence the loving Mystery round about us. During the idle while I sat upon the sunny river brink, I grew somewhat, though my response be not so clearly manifest as in the green grass fringing the edge of the high bluff back of me.
+
+At length retracing the uncertain footpath scaling the precipitous embankment, I seek the level lands where grow the wild prairie flowers. And they, the lovely little folk, soothe my soul with their perfumed breath.
+
+Their quaint round faces of varied hue convince the heart which leaps with glad surprise that they, too, are living symbols of omnipotent thought. With a child’s eager eye I drink in the myriad star shapes wrought in luxuriant color upon the green. Beautiful is the spiritual essence they embody.
+
+===Chinese===
+当性灵涨满我的胸膛，我爱在青山间从容漫游；有时，我坐在低语的密苏里河岸边，惊叹头顶那一片浩大的蓝。我半阖着眼，望巨大的云影在对岸高崖上无声嬉戏，河水之歌甜柔的旋律汩汩流进我的耳朵。交握的双手搁在膝上，一时忘了它们。我的心和我小小的伏在大地上，像一粒悸动的沙。漂移的云、琤琮的水，连同宜人夏日的温暖，都在雄辩地诉说着环绕我们的那慈爱的奥秘。坐在洒满阳光的河岸上闲坐的这一晌，我也长了些个头，虽说我的长势不如身后高崖边缘那一圈青草来得显明。
+
+终于，我循着那条攀上陡坡的说不准的小径折返回去，寻那长着野草原之花的平地。它们，这些可爱的小小人儿，用芬芳的气息安抚我的灵魂。
+
+它们那些各色各样的古怪圆脸，让欢跳惊喜的心确信：它们也是全能思想的活象征。我用孩子般急切的眼睛，饱饮绿地上用繁盛色彩织出的万千星形。它们所体现的性灵本质，真美。
+
+===Original===
+I leave them nodding in the breeze, but take along with me their impress upon my heart. I pause to rest me upon a rock embedded on the side of a foothill facing the low river bottom. Here the Stone-Boy, of whom the American aborigine tells, frolics about, shooting his baby arrows and shouting aloud with glee at the tiny shafts of lightning that flash from the flying arrow-beaks. What an ideal warrior he became, baffling the siege of the pests of all the land till he triumphed over their united attack. And here he lay—Inyan our great-great-grandfather, older than the hill he rested on, older than the race of men who love to tell of his wonderful career.
+
+Interwoven with the thread of this Indian legend of the rock, I fain would trace a subtle knowledge of the native folk which enabled them to recognize a kinship to any and all parts of this vast universe. By the leading of an ancient trail I move toward the Indian village.
+
+With the strong, happy sense that both great and small are so surely enfolded in His magnitude that, without a miss, each has his allotted individual ground of opportunities, I am buoyant with good nature.
+
+Yellow Breast, swaying upon the slender stem of a wild sunflower, warbles a sweet assurance of this as I pass near by. Breaking off the clear crystal song, he turns his wee head from side to side eyeing me wisely as slowly I plod with moccasined feet. Then again he yields himself to his song of joy. Flit, flit hither and yon, he fills the summer sky with his swift, sweet melody. And truly does it seem his vigorous freedom lies more in his little spirit than in his wing.
+
+===Chinese===
+我留下它们在微风中点头，心里却带走了它们的印记。我在一块嵌在山麓边坡上的岩石旁停下来歇脚，岩石面对着低低的河滩洼地。美洲原住民传说里的石童（Stone-Boy），就在这里嬉闹，射着他的小弓小箭，看见箭头飞出处闪出细小的电光，便快活地大声欢呼。他后来成了多么完美的一位勇士，搅得天下害物的围攻一筹莫展，直到他战胜了它们的联手进攻。他就躺在这里——因扬（Inyan），我们的高祖父，比他枕着的山还老，比爱讲他奇妙经历的整个人类种族还老。
+
+沿着这则印第安岩石传说的线头，我很想探寻原住民的一种微妙的知识——是它，让他们认出自己与这浩瀚宇宙的任何部分、全部部分，都有亲缘。循着一条古老小径的指引，我朝印第安村庄走去。
+
+怀着一种强烈而快乐的感觉——大者小者都确实被包容在祂的浩大之中，谁都无一遗漏，各有一方分派给自己的机会之地——我心性轻快，一片和善。
+
+我打旁边经过时，黄胸鸟（Yellow Breast）正栖在一株野向日葵细弱的茎上摇曳，鸣啭出对这事的甜美应许。他中断了清亮如水晶的歌，小小的脑袋转来转去，聪慧地打量着我这双鹿皮鞋（moccasin）缓缓跋涉的脚步。然后他又沉入他的欢乐之歌。扑棱，扑棱，飞东飞西，他用敏捷甜美的旋律充满夏日的天空。真让人觉得，他那旺盛的自由，与其说在翅膀上，不如说在他小小的性灵里。
+
+===Original===
+With these thoughts I reach the log cabin whither I am strongly drawn by the tie of a child to an aged mother. Out bounds my four-footed friend to meet me, frisking about my path with unmistakable delight. Chän is a black shaggy dog, “a thoroughbred little mongrel” of whom I am very fond. Chän seems to understand many words in Sioux, and will go to her mat even when I whisper the word, though generally I think she is guided by the tone of the voice. Often she tries to imitate the sliding inflection and long-drawn-out voice to the amusement of our guests, but her articulation is quite beyond my ear. In both my hands I hold her shaggy head and gaze into her large brown eyes. At once the dilated pupils contract into tiny black dots, as if the roguish spirit within would evade my questioning.
+
+Finally resuming the chair at my desk I feel in keen sympathy with my fellow-creatures, for I seem to see clearly again that all are akin. The racial lines, which once were bitterly real, now serve nothing more than marking out a living mosaic of human beings. And even here men of the same color are like the ivory keys of one instrument where each resembles all the rest, yet varies from them in pitch and quality of voice. And those creatures who are for a time mere echoes of another’s note are not unlike the fable of the thin sick man whose distorted shadow, dressed like a real creature, came to the old master to make him follow as a shadow. Thus with a compassion for all echoes in human guise, I greet the solemn-faced “native preacher” whom I find awaiting me. I listen with respect for God’s creature, though he mouth most strangely the jangling phrases of a bigoted creed.
+
+===Chinese===
+带着这些念头，我到了原木小屋——像孩子系着老母亲那样，我被牢牢地牵向那里。我的四脚朋友蹦出来迎我，在我脚边欢蹦乱跳，那欢喜错不了。恰恩（Chän）是一只黑色长毛狗，「一只纯种的小杂种」，我非常喜欢她。恰恩似乎听得懂好些苏族（Sioux）话，哪怕我压低声音说那个词，她也会走到自己的席子上去，不过我总觉得她靠的是说话的声调。她常常学人那种滑动的语调和拖长的嗓音，逗得客人直乐，可她的咬字实在超出我耳朵的分辨。我双手捧住她毛茸茸的头，望进她棕色的大眼睛。那放大的瞳孔立刻缩成两个小黑点，仿佛里头那个淘气的性灵想躲开我的盘问。
+
+终于在书桌前重新坐下，我对我的同类众生怀着深切的同情，因为我似乎又清楚地看见：万物都是亲属。曾经苦涩地真实存在的种族界线，如今不过是用来标出一幅活生生的人类镶嵌图。就连同一肤色的人，也像同一架琴上的象牙琴键——每一枚都与其余的相像，却又在音高音质上各不相同。而那些一时只做别人音符的回声的生灵，则像那个寓言——瘦病汉歪扭的影子，穿戴得像个真的生灵，来到老主人跟前，要他像影子一样跟随。就这样，我怀着对一切人身形之回声的怜悯，招呼那位我发现正在等我的、板着面孔的「本地传道人」。我出于对上帝造物的敬重听他说，虽然他嘴里念念有词的，尽是偏执信条那些刺耳聒噪的套话。
+
+===Original===
+As our tribe is one large family, where every person is related to all the others, he addressed me:—
+
+“Cousin, I came from the morning church service to talk with you.”
+
+“Yes?” I said interrogatively, as he paused for some word from me.
+
+Shifting uneasily about in the straight-backed chair he sat upon, he began: “Every holy day (Sunday) I look about our little God’s house, and not seeing you there, I am disappointed. This is why I come today. Cousin, as I watch you from afar, I see no unbecoming behavior and hear only good reports of you, which all the more burns me with the wish that you were a church member. Cousin, I was taught long years ago by kind missionaries to read the holy book. These godly men taught me also the folly of our old beliefs.
+
+===Chinese===
+因为我们部落是一个大家族，人人互为亲属，他这样称呼我：
+
+「表妹，我上午做完礼拜，来同你谈谈。」
+
+「哦？」我带着疑问应了一声，因为他停下来等我开口。
+
+他在那把直背椅上不安地挪来挪去，开口道：「每个圣日（礼拜天）我都往我们那座小小的上帝之屋里张望，见不到你在那里，我就失望。这就是我今天来的缘故。表妹，我从远处看着你，没见你有什么不像样的行止，听到的也净是说你好的话，这越发烧得我心里盼着你成为教会的一员。表妹，多年前，好心的传教士们教我读圣书。这些敬虔的人还教我明白，我们古老的信仰是愚妄。
+
+===Original===
+“There is one God who gives reward or punishment to the race of dead men. In the upper region the Christian dead are gathered in unceasing song and prayer. In the deep pit below, the sinful ones dance in torturing flames.
+
+“Think upon these things, my cousin, and choose now to avoid the after-doom of hell fire!” Then followed a long silence in which he clasped tighter and unclasped again his interlocked fingers.
+
+Like instantaneous lightning flashes came pictures of my own mother’s making, for she, too, is now a follower of the new superstition.
+
+“Knocking out the chinking of our log cabin, some evil hand thrust in a burning taper of braided dry grass, but failed of his intent, for the fire died out and the half-burned brand fell inward to the floor. Directly above it, on a shelf, lay the holy book. This is what we found after our return from a several days’ visit. Surely some great power is hid in the sacred book!”
+
+===Chinese===
+「有一位上帝，给死了的人类赏罚。在高处的天域，死了的基督徒聚在一起，唱诗祷告，永不停歇。在下面深深的坑里，有罪的人在煎熬的火焰中跳舞。
+
+「想想这些事吧，我的表妹，趁现在做个选择，躲开地狱之火的身后劫数！」随后是长久的沉默，他交扣的十指扣紧了，又松开。
+
+一幅幅我母亲亲手绘下的画面，像瞬间的闪电般掠过，因为如今她也皈依了这新的迷信。
+
+「有人敲掉我们原木小屋墙缝里的泥封，一只邪恶的手伸进一束编好的干草火把，点上火，可他没有得逞，火自己灭了，烧了一半的草把子掉进屋里地上。火把正上方的架子上，躺着那本圣书。这是我们出门做客几天回来后发现的。圣书里必定藏着某种伟大的力量！」
+
+===Original===
+Brushing away from my eyes many like pictures, I offered midday meal to the converted Indian sitting wordless and with downcast face. No sooner had he risen from the table with “Cousin, I have relished it,” than the church bell rang.
+
+Thither he hurried forth with his afternoon sermon. I watched him as he hastened along, his eyes bent fast upon the dusty road till he disappeared at the end of a quarter of a mile.
+
+The little incident recalled to mind the copy of a missionary paper brought to my notice a few days ago, in which a “Christian” pugilist commented upon a recent article of mine, grossly perverting the spirit of my pen. Still I would not forget that the pale-faced missionary and the hoodooed aborigine are both God’s creatures, though small indeed their own conceptions of Infinite Love. A wee child toddling in a wonder world, I prefer to their dogma my excursions into the natural gardens where the voice of the Great Spirit is heard in the twittering of birds, the rippling of mighty waters, and the sweet breathing of flowers.
+
+Here, in a fleeting quiet, I am awakened by the fluttering robe of the Great Spirit. To my innermost consciousness the phenomenal universe is a royal mantle, vibrating with His divine breath. Caught in its flowing fringes are the spangles and oscillating brilliants of sun, moon, and stars.
+
+===Chinese===
+我从眼前拂去许多这样的画面，给这位低头无言坐着的皈依的印第安人端上午饭。他刚从桌边起身，说了句「表妹，我吃得很香」，教堂的钟就响了。
+
+他匆匆赶去那里，带着他下午的布道。我望着他一路疾行，眼睛牢牢盯着尘土飞扬的路，直到他在四分之一英里外消失。
+
+这桩小事让我想起几天前送到我眼前的一份传教士报纸，报上一位「基督徒」拳击家对我最近的一篇文章评头论足，大大歪曲了我笔下之意。可我仍然不忘：白脸的传教士和遭了邪祟的原住民，同为上帝的造物，虽然他们自己对无限之爱的领会实在微小。像一个在奇妙世界里蹒跚学步的小小孩童，比起他们的教条，我更爱往天然的园囿里漫游——在那里，大神灵（Great Spirit）的声音在鸟儿的啁啾里、在浩大水流的涟漪里、在花朵甜柔的呼吸里被听见。
+
+这里，在片刻的宁静中，大神灵飘动的衣袍将我唤醒。在我最内在的意识里，这万象的宇宙是一件王袍，随祂神圣的呼吸振颤。袍裾飘垂的缘边上，缀满了太阳、月亮和群星的亮片与摇曳的宝光。
+
 ## The Softhearted Sioux / 心软的苏族人
 
 ### I / 一
@@ -2038,6 +1710,386 @@ Nestling into her bed of sweet-scented grass, she dozed away into another dream.
 
 她往香草铺的床里偎了偎，又朦朦胧胧进入了另一个梦。夜空里那颗守护星，依旧悲悯地照着平原上这座小小的帐篷。
 
+## A Warrior's Daughter / 勇士的女儿
+
+===Original===
+In the afternoon shadow of a large teepee, with red-painted smoke lapels, sat a warrior father with crossed shins. His head was so poised that his eye swept easily the vast level land to the eastern horizon line.
+
+He was the chieftain's bravest warrior. He had won by heroic deeds the privilege of staking his wigwam within the great circle of teepees.
+
+He was also one of the most generous gift givers to the toothless old people. For this he was entitled to the red-painted smoke lapels on his cone-shaped dwelling. He was proud of his honors. He never wearied of rehearsing nightly his own brave deeds. Though by wigwam fires he prated much of his high rank and widespread fame, his great joy was a wee black-eyed daughter of eight sturdy winters. Thus as he sat upon the soft grass, with his wife at his side, bent over her bead work, he was singing a dance song, and beat lightly the rhythm with his slender hands.
+
+His shrewd eyes softened with pleasure as he watched the easy movements of the small body dancing on the green before him.
+
+===Chinese===
+一座高大的梯皮帐篷（teepee）立在午后的日影里，顶上涂着红漆的烟盖（smoke lapel）格外醒目；一位身为父亲的勇士盘着腿坐在帐前阴影里。他的头微微扬起，目光从容扫过辽阔平坦的原野，一直望到东方的地平线。
+
+他是首领麾下最勇猛的勇士。他屡建英雄功勋，赢得了把棚屋（wigwam）扎进众帐篷围成的大圈之内的特权。
+
+他还是对掉了牙的老人们最慷慨赠礼的人之一。凭此，他那圆锥形的居所才配得上涂红的烟盖。他为自己的荣誉自豪，夜夜不倦地历数自己的英勇事迹。虽然在棚屋火边，他常高谈自己的高位和广布的名声，可他最大的欢喜，却是一个黑眼睛的小女儿——她已结结实实地过了八个冬天。这时他坐在柔软的草地上，妻子在身旁低头做着珠饰活计，他唱着一支舞歌，用修长的手轻轻打着拍子。
+
+看着眼前绿草地上小小的身影轻盈起舞，他精明的双眼因愉悦而柔和了。
+
+===Original===
+Tusee is taking her first dancing lesson. Her tightly-braided hair curves over both brown ears like a pair of crooked little horns which glisten in the summer sun.
+
+With her snugly moccasined feet close together, and a wee hand at her belt to stay the long string of beads which hang from her bare neck, she bends her knees gently to the rhythm of her father's voice.
+
+Now she ventures upon the earnest movement, slightly upward and sidewise, in a circle. At length the song drops into a closing cadence, and the little woman, clad in beaded deerskin, sits down beside the elder one. Like her mother, she sits upon her feet. In a brief moment the warrior repeats the last refrain. Again Tusee springs to her feet and dances to the swing of the few final measures.
+
+===Chinese===
+图西（Tusee）正在上她人生的第一堂舞蹈课。她编得紧紧的发辫贴着两只棕色耳朵弯垂下来，像一对弯弯的小角，在夏日阳光里闪闪发亮。
+
+她穿着合脚的鹿皮鞋（moccasin），双脚并拢，一只小手按在腰带上，拢住从光脖颈垂下的长串珠链，随着父亲歌声的节拍，轻轻屈起膝盖。
+
+如今她胆子大了些，做起认真的动作——微微向上、向侧，绕着圈。终于歌声落入收束的尾调，这个穿着缀珠鹿皮衣的小小人儿，挨着大的那位坐下来。像她母亲一样，她跪坐在自己的脚上。片刻之后，勇士又重复起最后一段副歌，图西再度一跃而起，应和着结尾几小节的旋律舞动。
+
+===Original===
+Just as the dance was finished, an elderly man, with short, thick hair loose about his square shoulders, rode into their presence from the rear, and leaped lightly from his pony's back. Dropping the rawhide rein to the ground, he tossed himself lazily on the grass. "Hunhe, you have returned soon," said the warrior, while extending a hand to his little daughter.
+
+Quickly the child ran to her father's side and cuddled close to him, while he tenderly placed a strong arm about her. Both father and child, eyeing the figure on the grass, waited to hear the man's report.
+
+"It is true," began the man, with a stranger's accent. "This is the night of the dance."
+
+"Hunha!" muttered the warrior with some surprise.
+
+===Chinese===
+舞刚一跳完，一个上了年纪的男人从后面骑马来到他们跟前，又轻巧地从马背上翻身跃下。他短发浓密，披散在方正的肩头。他把生皮缰绳往地上一丢，懒洋洋地往草地上一躺。「哼嘿（Hunhe），你回来得挺快。」勇士说道，一面把手伸向小女儿。
+
+孩子急忙跑到父亲身边，紧紧偎着他；勇士温存地用一条结实的胳膊搂住她。父女俩望着草地上躺着的那个人，等他开口回话。
+
+「是真的，」那人开口，带着外乡口音，「今晚就跳舞。」
+
+「嗯哈（Hunha）！」勇士低声惊呼。
+
+===Original===
+Propping himself upon his elbows, the man raised his face. His features were of the Southern type. From an enemy's camp he was taken captive long years ago by Tusee's father. But the unusual qualities of the slave had won the Sioux warrior's heart, and for the last three winters the man had had his freedom. He was made real man again. His hair was allowed to grow. However, he himself had chosen to stay in the warrior's family.
+
+"Hunha!" again ejaculated the warrior father. Then turning to his little daughter, he asked, "Tusee, do you hear that?"
+
+"Yes, father, and I am going to dance tonight!"
+
+With these words she bounded out of his arm and frolicked about in glee. Hereupon the proud mother's voice rang out in a chiding laugh.
+
+===Chinese===
+那人用双肘撑起身子，抬起了脸。他的相貌属于南方部族一型。多年以前，他被图西的父亲从敌营里俘来。但这奴隶的过人品性赢得了这位苏族勇士的心，最近三个冬天，他已恢复了自由。他重新成了真正的人，头发也获准蓄了起来。不过他自己情愿留在勇士家中。
+
+「嗯哈！」勇士父亲又脱口喊了一声。随后他转向小女儿，问道：「图西，听见了吗？」
+
+「听见了，爸爸，今晚我要去跳舞！」
+
+说着，她从父亲怀里蹦出来，欢天喜地地蹦跳嬉闹。这一来，骄傲的母亲发出一声嗔笑。
+
+===Original===
+"My child, in honor of your first dance your father must give a generous gift. His ponies are wild, and roam beyond the great hill. Pray, what has he fit to offer?" she questioned, the pair of puzzled eyes fixed upon her.
+
+"A pony from the herd, mother, a fleet-footed pony from the herd!" Tusee shouted with sudden inspiration.
+
+Pointing a small forefinger toward the man lying on the grass, she cried, "Uncle, you will go after the pony tomorrow!" And pleased with her solution of the problem, she skipped wildly about. Her childish faith in her elders was not conditioned by a knowledge of human limitations, but thought all things possible to grownups.
+
+"Hähob!" exclaimed the mother, with a rising inflection, implying by the expletive that her child's buoyant spirit be not weighted with a denial.
+
+===Chinese===
+「孩子，为庆贺你的第一支舞，你父亲得送一份像样的礼物。可他的小马都是野性子，放牧在大山那头。你说说，他拿得出什么合适的东西？」她问；小姑娘那双困惑的眼睛定定地望着她。
+
+「马群里挑一匹小马呀，妈妈，马群里挑一匹快腿的小马！」图西灵机一动，大声喊道。
+
+她伸出小小的食指，指着躺在草地上的那人，喊道：「叔叔，明天你就去牵小马！」她对自己想出的办法满心得意，欢跳个不停。孩子对长辈的信赖，还不曾被「人力有限」的见识约束过；在她看来，大人们无所不能。
+
+「哈霍布（Hähob）！」母亲扬着声调惊叹了一声，这感叹词里含着这样的意思：别让一口回绝压住孩子雀跃的心。
+
+===Original===
+Quickly to the hard request the man replied, "How! I go if Tusee tells me so!"
+
+This delighted the little one, whose black eyes brimmed over with light. Standing in front of the strong man, she clapped her small, brown hands with joy.
+
+"That makes me glad! My heart is good! Go, uncle, and bring a handsome pony!" she cried. In an instant she would have frisked away, but an impulse held her tilting where she stood. In the man's own tongue, for he had taught her many words and phrases, she exploded, "Thank you, good uncle, thank you!" then tore away from sheer excess of glee.
+
+The proud warrior father, smiling and narrowing his eyes, muttered approval, "Howo! Hechetu!"
+
+===Chinese===
+对这桩难办的差事，那人立刻答道：「嗯哪！图西叫我去的，我就去！」
+
+这话叫小家伙欢喜极了，黑眼睛里盛满了光彩。她站到那壮实汉子面前，棕色的小手欢喜地拍个不停。
+
+「这可太好了！我心里真高兴！去吧，叔叔，牵一匹漂亮的小马来！」她喊道。转眼间她就要欢跳着跑开，可一时兴起，又踮着脚站在原地。那人的母语——他教过她许多词句——她张口便是一串：「谢谢你，好叔叔，谢谢你！」说完，乐得没了着落，一溜烟跑走了。
+
+骄傲的勇士父亲眯起眼睛笑了，低声赞许道：「嚯喔（Howo）！正是这样（Hechetu）！」
+
+===Original===
+Like her mother, Tusee has finely pencilled eyebrows and slightly extended nostrils; but in her sturdiness of form she resembles her father.
+
+A loyal daughter, she sits within her teepee making beaded deerskins for her father, while he longs to stave off her every suitor as all unworthy of his old heart's pride. But Tusee is not alone in her dwelling. Near the entranceway a young brave is half reclining on a mat. In silence he watches the petals of a wild rose growing on the soft buckskin. Quickly the young woman slips the beads on the silvery sinew thread, and works them into the pretty flower design. Finally, in a low, deep voice, the young man begins:
+
+"The sun is far past the zenith. It is now only a man's height above the western edge of land. I hurried hither to tell you tomorrow I join the war party."
+
+He pauses for reply, but the maid's head drops lower over her deerskin, and her lips are more firmly drawn together. He continues:
+
+===Chinese===
+图西像她母亲，眉毛如描画般纤细，鼻翼微微张开；可她结实的身形，却随了父亲。
+
+转眼图西已长大成人。这个孝顺的女儿坐在自己的梯皮帐篷里，为父亲缝制缀珠的鹿皮衣；而父亲呢，一心想挡回每一个求婚者，觉得他们全配不上他这颗老来心头的骄傲。可图西的住处里并不是她一个人。靠近入口的地方，一个年轻的勇士半躺在席子上，默默看着柔软鹿皮（buckskin）上渐渐绽出的一朵野玫瑰的花瓣。年轻女子敏捷地把珠子穿上有银光的腱线，缀成那朵好看的花样。终于，年轻人用低沉的嗓音开口了：
+
+「太阳早过了头顶，如今离大地的西缘只余一人高了。我急匆匆赶来，是要告诉你：明天我就随出征队出发。」
+
+他停下来等她回答，可姑娘的头垂得更低，伏在鹿皮活计上，嘴唇也抿得更紧了。他接着说：
+
+===Original===
+"Last night in the moonlight I met your warrior father. He seemed to know I had just stepped forth from your teepee. I fear he did not like it, for though I greeted him, he was silent. I halted in his pathway. With what boldness I dared, while my heart was beating hard and fast, I asked him for his only daughter.
+
+"Drawing himself erect to his tallest height, and gathering his loose robe more closely about his proud figure, he flashed a pair of piercing eyes upon me.
+
+"'Young man,' said he, with a cold, slow voice that chilled me to the marrow of my bones, 'hear me. Naught but an enemy's scalp-lock, plucked fresh with your own hand, will buy Tusee for your wife,' Then he turned on his heel and stalked away."
+
+===Chinese===
+「昨夜月光下，我遇见了你那位勇士父亲。他像是知道我刚从你的帐篷里出来。我怕他不乐意，因为虽然我向他问好，他却一言不发。我拦在他的路上，鼓足了平生最大的胆子——心口擂鼓般又急又响——向他求娶他唯一的女儿。
+
+「他直挺挺立起身，把松披的袍子往那副傲岸的身架上拢了拢，一双锐利的眼睛霍地逼视着我。
+
+「『年轻人，』他说，嗓音又冷又慢，寒气直渗进我的骨髓，『听着。除非你亲手新拔下敌人的头皮发绺（scalp-lock），别的什么都换不来图西做你的妻子。』说完他转身便走，昂然去了。」
+
+===Original===
+Tusee thrusts her work aside. With earnest eyes she scans her lover's face.
+
+"My father's heart is really kind. He would know if you are brave and true," murmured the daughter, who wished no ill-will between her two loved ones.
+
+Then rising to go, the youth holds out a right hand. "Grasp my hand once firmly before I go, Hoye. Pray tell me, will you wait and watch for my return?"
+
+Tusee only nods assent, for mere words are vain.
+
+===Chinese===
+图西把活计推到一边，用恳切的眼光细细端详爱人的脸。
+
+「我父亲的心其实是善良的。他不过是想弄清，你敢不敢、真不真。」女儿喃喃道；她不愿自己爱着的两个人心存芥蒂。
+
+年轻人起身要走，伸出右手。「走之前，用力握一握我的手吧，霍耶（Hoye）。告诉我，你会等着我、盼着我回来吗？」
+
+图西只点头应允——言语在此已是多余。
+
+===Original===
+At early dawn the round campground awakes into song. Men and women sing of bravery and of triumph. They inspire the swelling breasts of the painted warriors mounted on prancing ponies bedecked with the green branches of trees.
+
+Riding slowly around the great ring of cone-shaped teepees, here and there, a loud-singing warrior swears to avenge a former wrong, and thrusts a bare brown arm against the purple east, calling the Great Spirit to hear his vow. All having made the circuit, the singing war party gallops away southward.
+
+Astride their ponies laden with food and deerskins, brave elderly women follow after their warriors. Among the foremost rides a young woman in elaborately beaded buckskin dress. Proudly mounted, she curbs with the single rawhide loop a wild-eyed pony.
+
+It is Tusee on her father's warhorse. Thus the war party of Indian men and their faithful women vanish beyond the southern skyline.
+
+===Chinese===
+拂晓时分，环形营地醒来，歌声四起。男男女女唱着勇武，唱着凯旋，唱得那些跨在腾跃小马上、浑身彩绘的勇士胸膛起伏；马身上缀满青翠的树枝。
+
+他们绕着圆锥形梯皮帐篷围成的大圈缓缓骑行，到处有高声歌唱的勇士发誓要报仇雪耻，把赤裸的棕色手臂直指紫色的东方，呼喊大神灵（Great Spirit）听见他的誓言。绕行完毕，这支唱着歌的出征队伍纵马向南飞驰而去。
+
+勇敢的老妇人们骑着驮满食物和鹿皮的小马，跟在自家勇士身后。走在最前面的，是一个穿着精工缀珠鹿皮裙的年轻女子。她高傲地跨在马上，只用一根生皮缰环，就勒住了一匹眼神狂野的小马。
+
+那是图西，骑着她父亲的战马。就这样，这支由印第安男人们和他们的忠贞女子组成的出征队伍，消失在南方的天际线外。
+
+===Original===
+A day's journey brings them very near the enemy's borderland. Nightfall finds a pair of twin teepees nestled in a deep ravine. Within one lounge the painted warriors, smoking their pipes and telling weird stories by the firelight, while in the other watchful women crouch uneasily about their center fire.
+
+By the first gray light in the east the teepees are banished. They are gone. The warriors are in the enemy's camp, breaking dreams with their tomahawks. The women are hid away in secret places in the long thicketed ravine.
+
+The day is far spent, the red sun is low over the west.
+
+At length straggling warriors return, one by one, to the deep hollow. In the twilight they number their men. Three are missing. Of these absent ones two are dead; but the third one, a young man, is a captive to the foe.
+
+===Chinese===
+一天的行程把他们带到敌族边界附近。夜幕降临时，两座成对的梯皮帐篷藏进一道深深的峡谷。一座帐篷里，彩绘的勇士们懒懒地躺着，抽着烟斗，就着火光讲些神奇怪异的故事；另一座里，警醒的妇人们围着中央的火堆，不安地蜷伏着。
+
+东方初露灰白，帐篷便收起了。他们走了。勇士们摸进敌营，用战斧（tomahawk）劈碎敌人的酣梦；妇人们则藏进长满灌木的深谷中隐秘的角落。
+
+白日将尽，红日低垂在西天。
+
+终于，零落的勇士们一个接一个回到深谷。暮色里他们清点人数，少了三个。失踪者中两个已死；第三个是个年轻人，落入了敌人手里做了俘虏。
+
+===Original===
+"He-he!" lament the warriors, taking food in haste.
+
+In silence each woman, with long strides, hurries to and fro, tying large bundles on her pony's back. Under cover of night the war party must hasten homeward. Motionless, with bowed head, sits a woman in her hiding-place. She grieves for her lover.
+
+In bitterness of spirit she hears the warriors' murmuring words. With set teeth she plans to cheat the hated enemy of their captive. In the meanwhile low signals are given, and the war party, unaware of Tusee's absence, steal quietly away. The soft thud of pony-hoofs grows fainter and fainter. The gradual hush of the empty ravine whirrs noisily in the ear of the young woman. Alert for any sound of footfalls nigh, she holds her breath to listen. Her right hand rests on a long knife in her belt. Ah, yes, she knows where her pony is hid, but not yet has she need of him. Satisfied that no danger is nigh, she prowls forth from her place of hiding. With a panther's tread and pace she climbs the high ridge beyond the low ravine. From thence she spies the enemy's campfires.
+
+===Chinese===
+「咳嘿！」勇士们悲叹着，匆匆吞咽食物。
+
+妇人们个个沉默，迈着大步来回奔忙，把大包大包的行李捆上马背。趁着夜色掩护，出征队伍必须赶紧回程。有个女子在藏身之处一动不动地坐着，垂着头。她在为爱人悲伤。
+
+她怀着满腔苦楚，听着勇士们低低的议论。她咬紧牙关，打定主意要从那可恨的敌人手里骗回他们的俘虏。这当儿，低低的暗号一声声传来，出征队伍悄悄开拔了，谁也没有察觉图西不在。小马蹄的轻响越来越远、越来越弱。空谷渐渐的寂静，在年轻女子的耳中嗡嗡作响。她警惕着近处的任何脚步声，屏息聆听。右手按在腰间的长刀上。啊，不错，她知道自己的小马藏在哪里，只是眼下还用不着它。确信近处没有危险之后，她从藏身之处悄然潜出。她迈着豹子般的步子和速度，攀上低谷之外的高岭，从那里窥望敌人的营火。
+
+===Original===
+Rooted to the barren bluff the slender woman's figure stands on the pinnacle of night, outlined against a starry sky. The cool night breeze wafts to her burning ear snatches of song and drum. With desperate hate she bites her teeth.
+
+Tusee beckons the stars to witness. With impassioned voice and uplifted face she pleads:
+
+"Great Spirit, speed me to my lover's rescue! Give me swift cunning for a weapon this night! All-powerful Spirit, grant me my warrior-father's heart, strong to slay a foe and mighty to save a friend!"
+
+===Chinese===
+纤细的身影钉在荒凉的高崖上，伫立在夜之绝顶，衬着满天星斗的夜空。清凉的夜风把断续的歌声和鼓声送进她滚烫的耳朵。她咬紧牙关，恨到极处。
+
+图西召唤群星作证。她仰起脸，声音激越地祈求：
+
+「大神灵啊，助我快去救我的爱人！今夜赐我机敏做兵器！全能的神灵啊，赐我勇士父亲的那颗心——杀敌时刚强，救友时豪雄！」
+
+===Original===
+In the midst of the enemy's campground, underneath a temporary dance-house, are men and women in gala-day dress. It is late in the night, but the merry warriors bend and bow their nude, painted bodies before a bright center fire. To the lusty men's voices and the rhythmic throbbing drum, they leap and rebound with feathered headgears waving.
+
+Women with red-painted cheeks and long, braided hair sit in a large half-circle against the willow railing. They, too, join in the singing, and rise to dance with their victorious warriors.
+
+Amid this circular dance arena stands a prisoner bound to a post, haggard with shame and sorrow. He hangs his disheveled head.
+
+He stares with unseeing eyes upon the bare earth at his feet. With jeers and smirking faces the dancers mock the Dakota captive. Rowdy braves and small boys hoot and yell in derision.
+
+===Chinese===
+敌营中央，一座临时搭起的舞屋（dance-house）下面，是盛装的男男女女。夜已深了，欢腾的勇士们还在明亮的中央火堆前俯仰屈伸，赤裸的彩绘身体起伏舞动。应和着男人们高亢的嗓音和节奏铿锵的鼓点，他们腾跃弹跳，羽冠挥舞。
+
+双颊涂红、长发编辫的妇人们靠着柳条围栏（willow railing）坐成一个大半圆。她们也加入歌唱，起身与她们得胜的勇士共舞。
+
+环形舞场的中央立着一个被绑在柱上的俘虏，因羞辱和悲伤而形容枯槁。他蓬乱的头垂着。
+
+他茫然睁着眼，呆望脚下光秃秃的土地。舞者们挤眉弄脸，嘲弄这个达科他俘虏。撒野的勇士和小男孩们叫嚣起哄，百般讥笑。
+
+===Original===
+Silent among the noisy mob, a tall woman, leaning both elbows on the round willow railing, peers into the lighted arena. The dancing center fire shines bright into her handsome face, intensifying the night in her dark eyes. It breaks into myriad points upon her beaded dress. Unmindful of the surging throng jostling her at either side, she glares in upon the hateful, scoffing men. Suddenly she turns her head. Tittering maids whisper near her ear:
+
+"There! There! See him now, sneering in the captive's face. 'Tis he who sprang upon the young man and dragged him by his long hair to yonder post. See! He is handsome! How gracefully he dances!"
+
+The silent young woman looks toward the bound captive. She sees a warrior, scarce older than the captive, flourishing a tomahawk in the Dakota's face. A burning rage darts forth from her eyes and brands him for a victim of revenge. Her heart mutters within her breast, "Come, I wish to meet you, vile foe, who captured my lover and tortures him now with a living death."
+
+===Chinese===
+喧嚣的人群里，一个高挑的女子默默无言，双肘支在环形的柳条围栏上，向灯火通明的舞场里凝望。舞动的中央火堆照得她俊美的脸庞发亮，把她黑眸里的夜色衬得更深。火光在她的缀珠裙上碎成万点光斑。两旁涌动的人群推推搡搡，她浑然不觉，只狠狠瞪着场内那些可恨的、讥笑不休的男人。忽然她转过头去。窃笑着姑娘们附在她耳边低语：
+
+「看！看！瞧见他了吧，正冲着俘虏的脸冷笑呢。就是他扑向那年轻人，揪着长头发把人拖到那根柱子上的。瞧！他多俊！舞跳得多潇洒！」
+
+沉默的年轻女子朝那被绑的俘虏望去。她看见一个几乎不比俘虏年长的勇士，正朝达科他人的脸上挥舞战斧。炽烈的怒火从她眼中射出，把他烙上了复仇对象的印记。她的心在胸中暗自低语：「来吧，我要会一会你，卑鄙的仇敌——你掳走我的爱人，如今又叫他受着生不如死的折磨。」
+
+===Original===
+Here the singers hush their voices, and the dancers scatter to their various resting-places along the willow ring. The victor gives a reluctant last twirl of his tomahawk, then, like the others, he leaves the center ground. With head and shoulders swaying from side to side, he carries a high-pointing chin toward the willow railing. Sitting down upon the ground with crossed legs, he fans himself with an outspread turkey wing.
+
+Now and then he stops his haughty blinking to peep out of the corners of his eyes. He hears someone clearing her throat gently. It is unmistakably for his ear. The wing-fan swings irregularly to and fro. At length he turns a proud face over a bare shoulder and beholds a handsome woman smiling.
+
+"Ah, she would speak to a hero!" thumps his heart wildly.
+
+===Chinese===
+这时歌手们收了嗓音，舞者们散回柳条环旁各自的歇处。那得胜者恋恋不舍地把战斧最后旋了一下，也像众人一样离了场中。他头和肩膀左右摇摆着，高翘的下巴扬着，一路朝柳条围栏走去。到了地方，他盘腿往地上一坐，张开一面火鸡翅给自己扇风。
+
+他不时停下那倨傲的眨眼，用眼角余光瞟一瞟。他听见有人轻轻清了清嗓子，分明是说给他听的。鸡翅扇子开始不规律地摇来晃去。终于，他隔着光裸的肩膀转过头来，露出一张傲慢的脸，看见一个俊美的女子正在微笑。
+
+「啊，她要跟英雄说话呢！」他的心狂跳起来。
+
+===Original===
+The singers raise their voices in unison. The music is irresistible. Again lunges the victor into the open arena. Again he leers into the captive's face. At every interval between the songs he returns to his resting-place. Here the young woman awaits him. As he approaches she smiles boldly into his eyes. He is pleased with her face and her smile.
+
+Waving his wing-fan spasmodically in front of his face, he sits with his ears pricked up. He catches a low whisper. A hand taps him lightly on the shoulder. The handsome woman speaks to him in his own tongue. "Come out into the night. I wish to tell you who I am."
+
+He must know what sweet words of praise the handsome woman has for him. With both hands he spreads the meshes of the loosely woven willows, and crawls out unnoticed into the dark.
+
+===Chinese===
+歌手们齐声亮开嗓子。乐声令人无法抗拒。得胜者又一步抢进空旷的舞场，又斜眼去觑俘虏的脸。每支歌的间歇，他都回到自己的歇处。年轻女子就在那里等他。他走近时，她大胆地迎着他的眼睛微笑。他喜欢上了她的脸和她的笑。
+
+他把鸡翅扇子痉挛似的在脸前挥着，竖起耳朵坐着。他捕捉到一句低低的耳语。一只手在他肩上轻轻一点。俊美的女子用他本族的语言对他说：「出来到夜色里吧。我想告诉你我是谁。」
+
+他非得听听这俊美女子要给他什么甜言蜜语不可。他伸出双手扒开编织稀疏的柳条，趁人不备，爬进了黑暗里。
+
+===Original===
+Before him stands the young woman. Beckoning him with a slender hand, she steps backward, away from the light and the restless throng of onlookers. He follows with impatient strides. She quickens her pace. He lengthens his strides. Then suddenly the woman turns from him and darts away with amazing speed. Clinching his fists and biting his lower lip, the young man runs after the fleeing woman. In his maddened pursuit he forgets the dance arena.
+
+Beside a cluster of low bushes the woman halts. The young man, panting for breath and plunging headlong forward, whispers loud, "Pray tell me, are you a woman or an evil spirit to lure me away?"
+
+Turning on heels firmly planted in the earth, the woman gives a wild spring forward, like a panther for its prey. In a husky voice she hissed between her teeth, "I am a Dakota woman!"
+
+From her unerring long knife the enemy falls heavily at her feet. The Great Spirit heard Tusee's prayer on the hilltop. He gave her a warrior's strong heart to lessen the foe by one.
+
+===Chinese===
+年轻女子立在他面前。她用一只纤细的手招了招，便向后退去，离开灯火和探头探脑、躁动不安的人群。他迈着迫不及待的大步跟上。她加快脚步。他放长步子。忽然，女子转身从他面前一闪，以惊人的速度飞掠而去。年轻人攥紧拳头，咬住下唇，拔腿追那逃遁的女子。追得失魂落魄，他早忘了舞场。
+
+在一丛低矮的灌木旁，女子停住了。年轻人气喘吁吁，一头抢到跟前，大声低问道：「快告诉我，你是女人，还是诱我出来的恶灵？」
+
+女子双脚牢牢钉在地上，猛一发力向前暴起，像扑食的豹子。她嗓音沙哑，从齿缝里嘶声道：「我是个达科他女人！」
+
+长刀不偏不倚，敌人重重地栽倒在她脚边。大神灵听见了图西在山冈上的祈祷，赐给她一颗勇士的强健之心，让敌人少了一个。
+
+===Original===
+A bent old woman's figure, with a bundle like a grandchild slung on her back, walks round and round the dance-house. The wearied onlookers are leaving in twos and threes. The tired dancers creep out of the willow railing, and some go out at the entrance way, till the singers, too, rise from the drum and are trudging drowsily homeward. Within the arena the center fire lies broken in red embers. The night no longer lingers about the willow railing, but, hovering into the dance-house, covers here and there a snoring man whom sleep has overpowered where he sat.
+
+The captive in his tight-binding rawhide ropes hangs in hopeless despair. Close about him the gloom of night is slowly crouching. Yet the last red, crackling embers cast a faint light upon his long black hair, and, shining through the thick mats, caress his wan face with undying hope.
+
+Still about the dance-house the old woman prowls. Now the embers are gray with ashes.
+
+The old bent woman appears at the entrance way. With a cautious, groping foot she enters. Whispering between her teeth a lullaby for her sleeping child in her blanket, she searches for something forgotten.
+
+===Chinese===
+一个佝偻老妇的身影，背上驮着一个像小孙儿似的包袱，绕着舞屋一圈一圈地走。看热闹的人们倦了，三三两两散去。跳累的舞者们从柳条围栏里爬出来，有的从入口走出去；最后歌手们也起身离了鼓，睡眼惺忪地拖着步子回家。舞场中央的火堆塌成一堆红炭。夜不再在柳条围栏边逗留，它盘旋着进了舞屋，这里那里，罩住一个坐着便被睡意击倒、鼾声大作的男人。
+
+俘虏被勒得紧紧的生皮绳吊着，陷入绝望。夜的幽暗正在他四周慢慢蹲拢过来。然而，最后几点噼啪作响的红炭，把微光投在他长长的黑发上，又透过厚厚的发绺，带着不灭的希望抚上他苍白的脸。
+
+老妇还在舞屋四周逡巡。这会儿炭火已被灰烬盖成了灰白。
+
+佝偻的老妇出现在入口。她小心翼翼，一步一探地走进来。齿缝间低哼着摇篮曲，哄着毯子里睡着的「孩子」，四下寻找一件被落下的东西。
+
+===Original===
+Noisily snored the dreaming men in the darkest parts. As the lisping old woman draws nigh, the captive again opens his eyes.
+
+A forefinger she presses to her lip. The young man arouses himself from his stupor. His senses belie him. Before his wide-open eyes the old bent figure straightens into its youthful stature. Tusee herself is beside him. With a stroke upward and downward she severs the cruel cords with her sharp blade. Dropping her blanket from her shoulders, so that it hangs from her girdled waist like a skirt, she shakes the large bundle into a light shawl for her lover. Quickly she spreads it over his bare back.
+
+"Come!" she whispers, and turns to go; but the young man, numb and helpless, staggers nigh to falling.
+
+The sight of his weakness makes her strong. A mighty power thrills her body. Stooping beneath his outstretched arms grasping at the air for support, Tusee lifts him upon her broad shoulders. With half-running, triumphant steps she carries him away into the open night.
+
+===Chinese===
+最暗处，做着梦的男人们鼾声大作。口齿含糊的老妇走近时，俘虏又睁开了眼睛。
+
+她把食指按在唇上。年轻人从昏迷中醒转。他的感官骗了他。在圆睁的双眼前，佝偻的身影挺直成了年轻的身量——图西本人就在他身旁。锋利的刀刃向上一挑、向下一割，斩断了那无情的绳索。她把毯子从肩上褪下，让它像裙子一样垂在束着腰带的腰间，又把那个大包袱一抖，抖成一件轻披肩，飞快地罩上爱人赤裸的背。
+
+「走！」她低声说，转身要走；可年轻人麻木无力，一个踉跄几乎跌倒。
+
+见他这般虚弱，她反倒生出力气。一股神力涌遍全身。图西弯下腰，钻进他在空中乱抓、想寻支撑的双臂之下，把他扛上自己宽阔的肩膀。她半跑着，踏着凯旋的步伐，把他带进了空旷的夜色里。
+
+## A Dream of Her Grandfather / 梦见祖父
+
+===Original===
+Her grandfather was a Dakota "medicine man." Among the Indians of his day he was widely known for his successful healing work. He was one of the leading men of the tribe and came to Washington, DC, with one of the first delegations relative to affairs concerning the Indian people and the United States government.
+
+His was the first band of the Great Sioux Nation to make treaties with the government in the hope of bringing about an amicable arrangement between the red and white Americans. The journey to the nation's capital was made almost entirely on pony-back, there being no railroads, and the Sioux delegation was beset with many hardships on the trail. His visit to Washington, in behalf of peace among men, proved to be his last earthly mission. From a sudden illness, he died and was buried here.
+
+===Chinese===
+她的祖父是一位达科他（Dakota）「巫医」（medicine man）。在他那个年代的印第安人中间，他因治病屡屡见效而名闻遐迩。他是部落里的头面人物之一，曾随最早的一批代表团前往华盛顿（Washington, DC），商谈印第安民众与美国政府之间的事务。
+
+他的部落是大苏族（Great Sioux Nation）中最早与政府缔结条约的一支，盼着在美国的红种人与白种人之间达成一项和睦的安排。当时还没有铁路，去国都的这一路几乎全程骑着小马，苏族代表团沿途饱尝艰辛。他这趟为人类和平奔走的华盛顿之行，竟成了他在人世间的最后一项使命。他因突患急病去世，就安葬在那里。
+
+===Original===
+When his small granddaughter grew up she learned the white man's tongue, and followed in the footsteps of her grandfather to the very seat of government to carry on his humanitarian work. Though her days were filled with problems for welfare work among her people, she had a strange dream one night during her stay in Washington. The dream was this: Returning from an afternoon out, she found a large cedar chest had been delivered to her home in her absence. She sniffed the sweet perfume of the red wood, which reminded her of the breath of the forest﻿—and admired the box so neatly made, without trimmings. It looked so clean, strong and durable in its native genuineness. With elation, she took the tag in her hand and read her name aloud. "Who sent me this cedar chest?" she asked, and was told it came from her grandfather.
+
+Wondering what gift it could be her grandfather wished now to confer upon her, wholly disregarding his death years ago, she was all eagerness to open the mystery chest.
+
+She remembered her childhood days and the stories she loved to hear about the unusual powers of her grandfather﻿—recalled how she, the wee girl, had coveted the medicine bags, beaded and embroidered in porcupine quills, in symbols designed by the great "medicine man," her grandfather. Well did she remember her merited rebuke that such things were never made for relics. Treasures came in due time to those ready to receive them.
+
+===Chinese===
+待他的小孙女长大成人，她学会了白人的语言，追随祖父的足迹来到政府所在地，继续他的人道事业。她在华盛顿逗留期间，白天尽管满是为族民福利事业操劳的种种难题，一天夜里却做了一个奇怪的梦。梦是这样的：午后外出归来，她发现一只大雪松木箱趁她不在家时送到了门上。红雪松木的甜香扑鼻，让她想起森林的气息——箱子做工齐整、不施雕饰，令人赞叹，朴素本真之中显得那么洁净、坚固、耐久。她兴冲冲拿起标签，大声念出自己的名字。「是谁给我送来这只雪松木箱？」她问道，得到的回答是：它来自她的祖父。
+
+祖父多年前已经去世，如今却仿佛全然不顾这一层，还要赐给她一件礼物——她一面猜想那会是什么，一面迫不及待地要打开这只神秘的木箱。
+
+她想起自己的童年，想起那些她最爱听的、关于祖父非凡神力的故事——想起自己这个小小的女娃，当年如何眼馋那些药袋（medicine bag）：缀着珠串、用豪猪刺（porcupine quill）绣出纹样，图样出自伟大的「巫医」——她的祖父——之手。她也分明记得自己挨的那顿应得的训斥：这样的物件，从来就不是做来当遗物收藏的。宝物自会在恰当的时机，降临到有备而来的人手中。
+
+===Original===
+In great expectancy, she lifted the heavy lid of the cedar chest. "Oh!" she exclaimed, with a note of disappointment, seeing no beaded Indian regalia or trinkets. "Why does my grandfather send such a light gift in a heavy, large box?" She was mystified and much perplexed.
+
+The gift was a fantastic thing, of texture far more delicate than a spider's filmy web. It was a vision! A picture of an Indian camp, not painted on canvas nor yet written. It was dream-stuff, suspended in the thin air, filling the enclosure of the cedar wood container. As she looked upon it, the picture grew more and more real, exceeding the proportions of the chest. It was all so illusive a breath might have blown it away; yet there it was, real as life﻿—a circular camp of white cone-shaped teepees, astir with Indian people. The village crier, with flowing headdress of eagle plumes, mounted on a prancing white pony, rode within the arena. Indian men, women and children stopped in groups and clusters, while bright painted faces peered out of teepee doors, to listen to the chieftain's crier.
+
+===Chinese===
+她满怀期待地掀开雪松木箱沉重的箱盖。「哦！」她惊叹一声，带着几分失望——里面既没有缀珠的印第安盛装，也没有什么小饰品。「祖父为什么用一只又大又沉的箱子，装这么轻的一份礼物？」她大惑不解，满心困惑。
+
+这件礼物是个奇妙的东西，质地比蜘蛛的薄纱网还要纤巧得多。那是一个幻象！一幅印第安营地的图景，不是画在画布上，也不是用文字写成。那是梦的材料，悬在稀薄的空气里，满满充盈着雪松木箱内的整个空间。她凝望之下，那画面越来越真切，渐渐超出木箱的轮廓。它是那样虚幻，一口气就能吹散；可它就在那里，栩栩如生——一座环形营地，白色的圆锥形梯皮帐篷（teepee）环列四周，印第安人来来往往，一片喧腾。传令人（village crier）头戴飘垂的鹰羽冠，骑着一匹腾跃的白马，在营地当中驰骋。印第安男人、女人和孩子们三五成群地停下脚步，涂着鲜亮彩绘的面孔从梯皮帐篷门口探出来，聆听首领的传令人宣讲。
+
+===Original===
+At this point, she, too, heard the full melodious voice. She heard distinctly the Dakota words he proclaimed to the people. "Be glad! Rejoice! Look up, and see the new day dawning! Help is near! Hear me, everyone."
+
+She caught the glad tidings and was thrilled with new hope for her people.
+
+===Chinese===
+这时，她也听见了那浑厚悦耳的嗓音。她清楚地听见他向众人宣讲的达科他语：「高兴起来吧！欢欣吧！抬起头，看新的一天正在破晓！援手已近！大家听我说。」
+
+她接住这喜讯，为自己的族民涌起新的希望，心潮激荡。
+
 ## The Widespread Enigma Concerning Blue-Star Woman / 关于蓝星女人的广传之谜
 
 ===Original===
@@ -2288,100 +2340,48 @@ The old chieftain sighed, but made no comment. Words were vain. He pressed his i
 
 老酋长叹了口气，没有说什么。言语已是徒劳。他在地契上按下洗不掉的拇指印——那就是他的签名——同儿子坐车回家了。
 
-## Why I Am a Pagan / 我为什么是异教徒
+## America’s Indian Problem / 美国的印第安问题
 
 ===Original===
-When the spirit swells my breast I love to roam leisurely among the green hills; or sometimes, sitting on the brink of the murmuring Missouri, I marvel at the great blue overhead. With half-closed eyes I watch the huge cloud shadows in their noiseless play upon the high bluffs opposite me, while into my ear ripple the sweet, soft cadences of the river’s song. Folded hands lie in my lap, for the time forgot. My heart and I lie small upon the earth like a grain of throbbing sand. Drifting clouds and tinkling waters, together with the warmth of a genial summer day, bespeak with eloquence the loving Mystery round about us. During the idle while I sat upon the sunny river brink, I grew somewhat, though my response be not so clearly manifest as in the green grass fringing the edge of the high bluff back of me.
+The hospitality of the American aborigine, it is told, saved the early settlers from starvation during the first bleak winters. In commemoration of having been so well received, Newport erected “a cross as a sign of English dominion.” With sweet words he quieted the suspicions of Chief Powhatan, his friend. He “told him that the arms (of the cross) represented Powhatan and himself, and the middle their united league.”
 
-At length retracing the uncertain footpath scaling the precipitous embankment, I seek the level lands where grow the wild prairie flowers. And they, the lovely little folk, soothe my soul with their perfumed breath.
-
-Their quaint round faces of varied hue convince the heart which leaps with glad surprise that they, too, are living symbols of omnipotent thought. With a child’s eager eye I drink in the myriad star shapes wrought in luxuriant color upon the green. Beautiful is the spiritual essence they embody.
+De Soto and his Spaniards were graciously received by the Indian Princess Cofachiqui in the South. While on a sightseeing tour they entered the ancestral tombs of those Indians. De Soto “dipped into the pearls and gave his two joined hands full to each cavalier to make rosaries of, he said, to say prayers for their sins on. We imagine if their prayers were in proportion to their sins they must have spent the most of their time at their devotions.”
 
 ===Chinese===
-当性灵涨满我的胸膛，我爱在青山间从容漫游；有时，我坐在低语的密苏里河岸边，惊叹头顶那一片浩大的蓝。我半阖着眼，望巨大的云影在对岸高崖上无声嬉戏，河水之歌甜柔的旋律汩汩流进我的耳朵。交握的双手搁在膝上，一时忘了它们。我的心和我小小的伏在大地上，像一粒悸动的沙。漂移的云、琤琮的水，连同宜人夏日的温暖，都在雄辩地诉说着环绕我们的那慈爱的奥秘。坐在洒满阳光的河岸上闲坐的这一晌，我也长了些个头，虽说我的长势不如身后高崖边缘那一圈青草来得显明。
+据传，美洲原住民的殷勤好客，使早期移民在最凄凉的头几个冬天里免于饿死。为了纪念自己受到如此盛情的款待，纽波特（Newport）竖起了一座「十字架，作为英国统治的标志」。他用甜言蜜语，平息了他的朋友波瓦坦酋长（Chief Powhatan）心头的疑虑。他「告诉他，十字架的两臂分别代表波瓦坦和他自己，中间相交之处则代表他们结成的同盟」。
 
-终于，我循着那条攀上陡坡的说不准的小径折返回去，寻那长着野草原之花的平地。它们，这些可爱的小小人儿，用芬芳的气息安抚我的灵魂。
-
-它们那些各色各样的古怪圆脸，让欢跳惊喜的心确信：它们也是全能思想的活象征。我用孩子般急切的眼睛，饱饮绿地上用繁盛色彩织出的万千星形。它们所体现的性灵本质，真美。
+在南方，德索托（De Soto）和他的西班牙随从受到印第安公主科法奇奎（Cofachiqui）的礼遇。观光游览之际，他们走进了那些印第安人的先祖墓室。德索托「把手伸进珍珠堆里，双手合捧，满满一捧捧给每一位骑士，说是拿去做念珠，好在上面为自己的罪孽祈祷。我们可以想见，倘若他们的祈祷须与罪孽相当，他们大半的光阴就都得耗在灵修上了」。
 
 ===Original===
-I leave them nodding in the breeze, but take along with me their impress upon my heart. I pause to rest me upon a rock embedded on the side of a foothill facing the low river bottom. Here the Stone-Boy, of whom the American aborigine tells, frolics about, shooting his baby arrows and shouting aloud with glee at the tiny shafts of lightning that flash from the flying arrow-beaks. What an ideal warrior he became, baffling the siege of the pests of all the land till he triumphed over their united attack. And here he lay—Inyan our great-great-grandfather, older than the hill he rested on, older than the race of men who love to tell of his wonderful career.
+It was in this fashion that the old world snatched away the fee in the land of the new. It was in this fashion that America was divided between the powers of Europe and the aborigines were dispossessed of their country. The barbaric rule of might from which the paleface had fled hither for refuge caught up with him again, and in the melee the hospitable native suffered “legal disability.”
 
-Interwoven with the thread of this Indian legend of the rock, I fain would trace a subtle knowledge of the native folk which enabled them to recognize a kinship to any and all parts of this vast universe. By the leading of an ancient trail I move toward the Indian village.
-
-With the strong, happy sense that both great and small are so surely enfolded in His magnitude that, without a miss, each has his allotted individual ground of opportunities, I am buoyant with good nature.
-
-Yellow Breast, swaying upon the slender stem of a wild sunflower, warbles a sweet assurance of this as I pass near by. Breaking off the clear crystal song, he turns his wee head from side to side eyeing me wisely as slowly I plod with moccasined feet. Then again he yields himself to his song of joy. Flit, flit hither and yon, he fills the summer sky with his swift, sweet melody. And truly does it seem his vigorous freedom lies more in his little spirit than in his wing.
+History tells that it was from the English and the Spanish our government inherited its legal victims, the American Indians, whom to this day we hold as wards and not as citizens of their own freedom loving land. A long century of dishonor followed this inheritance of somebody’s loot. Now the time is at hand when the American Indian shall have his day in court through the help of the women of America. The stain upon America’s fair name is to be removed, and the remnant of the Indian nation, suffering from malnutrition, is to number among the invited invisible guests at your dinner tables.
 
 ===Chinese===
-我留下它们在微风中点头，心里却带走了它们的印记。我在一块嵌在山麓边坡上的岩石旁停下来歇脚，岩石面对着低低的河滩洼地。美洲原住民传说里的石童（Stone-Boy），就在这里嬉闹，射着他的小弓小箭，看见箭头飞出处闪出细小的电光，便快活地大声欢呼。他后来成了多么完美的一位勇士，搅得天下害物的围攻一筹莫展，直到他战胜了它们的联手进攻。他就躺在这里——因扬（Inyan），我们的高祖父，比他枕着的山还老，比爱讲他奇妙经历的整个人类种族还老。
+旧世界就是这样攫取了新大陆土地的产权。就是这样，美洲被欧洲列强瓜分，原住民被剥夺了自己的国土。白脸人（paleface）当年正是为了逃离弱肉强食的野蛮统治，才逃到这片土地上来避难，如今那套强权的蛮横又追上了他们；而在这一场混战之中，好客的主人反倒落得个「法律上的无行为能力」。
 
-沿着这则印第安岩石传说的线头，我很想探寻原住民的一种微妙的知识——是它，让他们认出自己与这浩瀚宇宙的任何部分、全部部分，都有亲缘。循着一条古老小径的指引，我朝印第安村庄走去。
-
-怀着一种强烈而快乐的感觉——大者小者都确实被包容在祂的浩大之中，谁都无一遗漏，各有一方分派给自己的机会之地——我心性轻快，一片和善。
-
-我打旁边经过时，黄胸鸟（Yellow Breast）正栖在一株野向日葵细弱的茎上摇曳，鸣啭出对这事的甜美应许。他中断了清亮如水晶的歌，小小的脑袋转来转去，聪慧地打量着我这双鹿皮鞋（moccasin）缓缓跋涉的脚步。然后他又沉入他的欢乐之歌。扑棱，扑棱，飞东飞西，他用敏捷甜美的旋律充满夏日的天空。真让人觉得，他那旺盛的自由，与其说在翅膀上，不如说在他小小的性灵里。
+历史告诉我们，我国政府正是从英国人和西班牙人手中，继承了它法律上的牺牲品——美洲印第安人；时至今日，我们仍把他们当作受监护者，而不当作他们自己这片热爱自由之国土的公民。这份从他人赃物继承来的遗产之后，紧随着一个漫长的耻辱世纪。如今时候将到，美洲印第安人将借美国妇女之力，在法庭上迎来属于自己的申辩之日。美国清名上的这个污点终将被拭去，而饱受营养不良之苦的印第安民族余裔，也将名列诸位餐桌上有幸受邀却无人得见的宾客之间。
 
 ===Original===
-With these thoughts I reach the log cabin whither I am strongly drawn by the tie of a child to an aged mother. Out bounds my four-footed friend to meet me, frisking about my path with unmistakable delight. Chän is a black shaggy dog, “a thoroughbred little mongrel” of whom I am very fond. Chän seems to understand many words in Sioux, and will go to her mat even when I whisper the word, though generally I think she is guided by the tone of the voice. Often she tries to imitate the sliding inflection and long-drawn-out voice to the amusement of our guests, but her articulation is quite beyond my ear. In both my hands I hold her shaggy head and gaze into her large brown eyes. At once the dilated pupils contract into tiny black dots, as if the roguish spirit within would evade my questioning.
+In this undertaking there must be cooperation of head, heart and hand. We serve both our own government and a voiceless people within our midst. We would open the door of American opportunity to the red man and encourage him to find his rightful place in our American life. We would remove the barriers that hinder his normal development.
 
-Finally resuming the chair at my desk I feel in keen sympathy with my fellow-creatures, for I seem to see clearly again that all are akin. The racial lines, which once were bitterly real, now serve nothing more than marking out a living mosaic of human beings. And even here men of the same color are like the ivory keys of one instrument where each resembles all the rest, yet varies from them in pitch and quality of voice. And those creatures who are for a time mere echoes of another’s note are not unlike the fable of the thin sick man whose distorted shadow, dressed like a real creature, came to the old master to make him follow as a shadow. Thus with a compassion for all echoes in human guise, I greet the solemn-faced “native preacher” whom I find awaiting me. I listen with respect for God’s creature, though he mouth most strangely the jangling phrases of a bigoted creed.
+Wardship is no substitute for American citizenship, therefore we seek his enfranchisement. The many treaties made in good faith with the Indian by our government we would like to see equitably settled. By a constructive program we hope to do away with the “piecemeal legislation” affecting Indians here and there which has proven an exceedingly expensive and disappointing method.
 
 ===Chinese===
-带着这些念头，我到了原木小屋——像孩子系着老母亲那样，我被牢牢地牵向那里。我的四脚朋友蹦出来迎我，在我脚边欢蹦乱跳，那欢喜错不了。恰恩（Chän）是一只黑色长毛狗，「一只纯种的小杂种」，我非常喜欢她。恰恩似乎听得懂好些苏族（Sioux）话，哪怕我压低声音说那个词，她也会走到自己的席子上去，不过我总觉得她靠的是说话的声调。她常常学人那种滑动的语调和拖长的嗓音，逗得客人直乐，可她的咬字实在超出我耳朵的分辨。我双手捧住她毛茸茸的头，望进她棕色的大眼睛。那放大的瞳孔立刻缩成两个小黑点，仿佛里头那个淘气的性灵想躲开我的盘问。
+在这项事业中，头脑、心灵与双手必须协力同心。我们既服务于我们自己的政府，也服务于我们中间一个无声无息的民族。我们愿向红种人敞开美国机会之门，鼓励他们在我们的美国生活中找到应有的位置。我们愿扫除阻碍他们正常发展的重重壁垒。
 
-终于在书桌前重新坐下，我对我的同类众生怀着深切的同情，因为我似乎又清楚地看见：万物都是亲属。曾经苦涩地真实存在的种族界线，如今不过是用来标出一幅活生生的人类镶嵌图。就连同一肤色的人，也像同一架琴上的象牙琴键——每一枚都与其余的相像，却又在音高音质上各不相同。而那些一时只做别人音符的回声的生灵，则像那个寓言——瘦病汉歪扭的影子，穿戴得像个真的生灵，来到老主人跟前，要他像影子一样跟随。就这样，我怀着对一切人身形之回声的怜悯，招呼那位我发现正在等我的、板着面孔的「本地传道人」。我出于对上帝造物的敬重听他说，虽然他嘴里念念有词的，尽是偏执信条那些刺耳聒噪的套话。
+监护制代替不了美国公民身份，因此我们谋求让他们获得参政之权。我国政府本着诚意与印第安人订立的诸多条约，我们希望看到得到公平的了结。我们希望通过一项建设性的方案，废除那种东一处西一处零零碎碎影响印第安人的「零碎立法」——事实证明，那是一种代价极其高昂而又令人失望的办法。
 
 ===Original===
-As our tribe is one large family, where every person is related to all the others, he addressed me:—
-
-“Cousin, I came from the morning church service to talk with you.”
-
-“Yes?” I said interrogatively, as he paused for some word from me.
-
-Shifting uneasily about in the straight-backed chair he sat upon, he began: “Every holy day (Sunday) I look about our little God’s house, and not seeing you there, I am disappointed. This is why I come today. Cousin, as I watch you from afar, I see no unbecoming behavior and hear only good reports of you, which all the more burns me with the wish that you were a church member. Cousin, I was taught long years ago by kind missionaries to read the holy book. These godly men taught me also the folly of our old beliefs.
+Do you know what *your* Bureau of Indian Affairs, in Washington, DC, really is? How it is organized and how it deals with wards of the nation? This is our first study. Let us be informed of facts and then we may formulate our opinions. In the remaining space allowed me I shall quote from the report of the Bureau of Municipal Research, in their investigation of the Indian Bureau, published by them in the September issue, 1915, No. 65, *Municipal Research*, 261 Broadway, New York City. This report is just as good for our use today as when it was first made, for very little, if any, change has been made in the administration of Indian Affairs since then.
 
 ===Chinese===
-因为我们部落是一个大家族，人人互为亲属，他这样称呼我：
+你可知道，设在华盛顿（Washington, DC）的那个属于「你们的」印第安事务局（Bureau of Indian Affairs），究竟是个什么机构？它是如何组织起来的，又是如何对待这个国家的受监护者的？这是我们的第一项研究。让我们先弄清事实，然后再形成见解。在容许我使用的剩余篇幅里，我将引用市政研究局（Bureau of Municipal Research）调查印第安事务局的那份报告。该报告刊登于他们 1915 年 9 月出版的第 65 期《市政研究》（Municipal Research），社址为纽约市百老汇 261 号。这份报告放在今天对我们仍然合用，一如它最初问世之时，因为自那以后，印第安事务的管理即便有变动，也是微乎其微。
 
-「表妹，我上午做完礼拜，来同你谈谈。」
-
-「哦？」我带着疑问应了一声，因为他停下来等我开口。
-
-他在那把直背椅上不安地挪来挪去，开口道：「每个圣日（礼拜天）我都往我们那座小小的上帝之屋里张望，见不到你在那里，我就失望。这就是我今天来的缘故。表妹，我从远处看着你，没见你有什么不像样的行止，听到的也净是说你好的话，这越发烧得我心里盼着你成为教会的一员。表妹，多年前，好心的传教士们教我读圣书。这些敬虔的人还教我明白，我们古老的信仰是愚妄。
+## Endnotes / 尾注
 
 ===Original===
-“There is one God who gives reward or punishment to the race of dead men. In the upper region the Christian dead are gathered in unceasing song and prayer. In the deep pit below, the sinful ones dance in torturing flames.
-
-“Think upon these things, my cousin, and choose now to avoid the after-doom of hell fire!” Then followed a long silence in which he clasped tighter and unclasped again his interlocked fingers.
-
-Like instantaneous lightning flashes came pictures of my own mother’s making, for she, too, is now a follower of the new superstition.
-
-“Knocking out the chinking of our log cabin, some evil hand thrust in a burning taper of braided dry grass, but failed of his intent, for the fire died out and the half-burned brand fell inward to the floor. Directly above it, on a shelf, lay the holy book. This is what we found after our return from a several days’ visit. Surely some great power is hid in the sacred book!”
+1. An absolute Power. ↩︎
 
 ===Chinese===
-「有一位上帝，给死了的人类赏罚。在高处的天域，死了的基督徒聚在一起，唱诗祷告，永不停歇。在下面深深的坑里，有罪的人在煎熬的火焰中跳舞。
-
-「想想这些事吧，我的表妹，趁现在做个选择，躲开地狱之火的身后劫数！」随后是长久的沉默，他交扣的十指扣紧了，又松开。
-
-一幅幅我母亲亲手绘下的画面，像瞬间的闪电般掠过，因为如今她也皈依了这新的迷信。
-
-「有人敲掉我们原木小屋墙缝里的泥封，一只邪恶的手伸进一束编好的干草火把，点上火，可他没有得逞，火自己灭了，烧了一半的草把子掉进屋里地上。火把正上方的架子上，躺着那本圣书。这是我们出门做客几天回来后发现的。圣书里必定藏着某种伟大的力量！」
-
-===Original===
-Brushing away from my eyes many like pictures, I offered midday meal to the converted Indian sitting wordless and with downcast face. No sooner had he risen from the table with “Cousin, I have relished it,” than the church bell rang.
-
-Thither he hurried forth with his afternoon sermon. I watched him as he hastened along, his eyes bent fast upon the dusty road till he disappeared at the end of a quarter of a mile.
-
-The little incident recalled to mind the copy of a missionary paper brought to my notice a few days ago, in which a “Christian” pugilist commented upon a recent article of mine, grossly perverting the spirit of my pen. Still I would not forget that the pale-faced missionary and the hoodooed aborigine are both God’s creatures, though small indeed their own conceptions of Infinite Love. A wee child toddling in a wonder world, I prefer to their dogma my excursions into the natural gardens where the voice of the Great Spirit is heard in the twittering of birds, the rippling of mighty waters, and the sweet breathing of flowers.
-
-Here, in a fleeting quiet, I am awakened by the fluttering robe of the Great Spirit. To my innermost consciousness the phenomenal universe is a royal mantle, vibrating with His divine breath. Caught in its flowing fringes are the spangles and oscillating brilliants of sun, moon, and stars.
-
-===Chinese===
-我从眼前拂去许多这样的画面，给这位低头无言坐着的皈依的印第安人端上午饭。他刚从桌边起身，说了句「表妹，我吃得很香」，教堂的钟就响了。
-
-他匆匆赶去那里，带着他下午的布道。我望着他一路疾行，眼睛牢牢盯着尘土飞扬的路，直到他在四分之一英里外消失。
-
-这桩小事让我想起几天前送到我眼前的一份传教士报纸，报上一位「基督徒」拳击家对我最近的一篇文章评头论足，大大歪曲了我笔下之意。可我仍然不忘：白脸的传教士和遭了邪祟的原住民，同为上帝的造物，虽然他们自己对无限之爱的领会实在微小。像一个在奇妙世界里蹒跚学步的小小孩童，比起他们的教条，我更爱往天然的园囿里漫游——在那里，大神灵（Great Spirit）的声音在鸟儿的啁啾里、在浩大水流的涟漪里、在花朵甜柔的呼吸里被听见。
-
-这里，在片刻的宁静中，大神灵飘动的衣袍将我唤醒。在我最内在的意识里，这万象的宇宙是一件王袍，随祂神圣的呼吸振颤。袍裾飘垂的缘边上，缀满了太阳、月亮和群星的亮片与摇曳的宝光。
+1. 一种至高无上的力量。 ↩︎

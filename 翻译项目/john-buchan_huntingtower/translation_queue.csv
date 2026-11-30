@@ -1,4 +1,6 @@
 file,size_kb,status
+dedication.md,1.7,done
+prologue.md,6.9,done
 chapter-1.md,15.5,done
 chapter-2.md,25.8,done
 chapter-3.md,35.1,done
@@ -15,6 +17,4 @@ chapter-13.md,17.8,done
 chapter-14.md,42.5,done
 chapter-15.md,28.4,done
 chapter-16.md,15.6,done
-dedication.md,1.7,done
 endnotes.md,0.1,done
-prologue.md,6.9,done

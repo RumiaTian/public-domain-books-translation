@@ -1,3 +1,279 @@
+## Authors’ Preface / 作者序
+
+===Original===
+This play is written for the stage. It is written with a desire to convey to the audience that the builders of the foundation of the American Republic were real people, and not merely a procession of nice gray-headed old gentlemen who were mainly occupied in sitting for their portraits to Gilbert Stuart and John Trumbull.
+
+===Chinese===
+本剧是为舞台而写的。作者希望借它向观众传达这样一点：美利坚共和国基业的缔造者们是有血有肉的真人，而不只是一列和蔼可亲的白发老绅士，成天主要忙于坐着让吉尔伯特·斯图尔特和约翰·特朗布尔替他们画像。
+
+===Original===
+Probably no keen admirer of Alexander Hamilton will be fully satisfied with the play. But the authors console themselves with the reflection that no playwright could do justice to the power and scope of this remarkable man within the limits of an evening’s entertainment. In writing a play dealing with a great historical figure it is necessary to select an incident that brings out boldly the predominant characteristics of the hero. Having decided upon the incident, it is advisable not to befog it by the introduction of other important episodes however much they may redound to the credit of the central figure, or however much you may be tempted to use them. Alexander Hamilton achieved distinction in so many different directions—as a shipping clerk, as a soldier, as a powerful and graceful writer, as an orator, as a tactician, as a master of the financial policy of Nations—that to the casual reader of history it might seem difficult to discover this dominant characteristic. But to the student and lover of Hamilton it stands out clear and well-defined—Courage. Not the courage of the blind egoist or of the imperious politician, but the courage which had its roots in love of truth and of honorable dealing.
+
+===Chinese===
+亚历山大·汉密尔顿的热忱崇拜者当中，恐怕没有谁会对这个剧本完全满意。但两位作者聊以自慰地想：在区区一晚演出的限度之内，任何剧作家都无法公平展现这位非凡人物的魄力与格局。写作一部以伟大历史人物为主角的剧本，必须选取一件事，让它鲜明地凸显主人公最主要的特质。选定了这件事之后，明智的做法是不要再引入其他重要插曲把它搅得含混不清——无论那些插曲多么能为传主增光，也无论你多么忍不住想用它们。亚历山大·汉密尔顿在如此众多的领域卓有建树——当过航运账房职员，当过军人，是一位雄健而优雅的作家、一位演说家、一位战术家，还是国家金融政策的大师——以致随手翻翻史书的读者也许很难看出他那居于主导地位的特质。但在研究与热爱汉密尔顿的人看来，这一特质清晰而分明地凸现出来——勇气。不是盲目的利己者或专横的政客的那种勇气，而是植根于对真理与光明磊落之行事的热爱之中的勇气。
+
+===Original===
+And so the authors chose the incident which forms the basis of this play. In their opinion, no single event could be found that displays this fine quality of courage more surely and more definitely than the course adopted by Hamilton in the face of the attack by his political enemies. Those descendants of Alexander Hamilton whom the authors have had the honor of meeting, have expressed their satisfaction at the selection of this incident; and the authors feel that it is no breach of confidence to record that they have received words of praise from the two men who know more about Hamilton than perhaps anybody in America—two of his keenest admirers—Senator Lodge and Nicholas Murray Butler.
+
+===Chinese===
+于是，作者们选定了构成本剧基础的那件事。在他们看来，再没有哪一件事，能比汉密尔顿面对政敌攻击时所采取的方针更确凿、更分明地显示这种可贵的勇气了。作者们有幸会见过几位亚历山大·汉密尔顿的后人，他们都对选取这一事件表示满意；作者们也觉得，披露下面这件事并不算辜负什么人的信任——他们曾得到两位或许比全美国任何人都更了解汉密尔顿的人、也是他最热忱的两位崇拜者的称许：洛奇参议员与尼古拉斯·默里·巴特勒。
+
+===Original===
+The historical record on which the play is founded can be seen by any student who is so far interested, by applying to the Lenox Library in New York. It is known as the “Reynolds Pamphlet” and is the document written by Alexander Hamilton himself.
+
+===Chinese===
+本剧所依据的那份史料，凡有兴趣的读者均可向纽约的伦诺克斯图书馆申请查阅。它就是世称「雷诺兹小册子」的文献，出自亚历山大·汉密尔顿本人手笔。
+
+===Original===
+The play keeps very close to history. The main incidents are, in all essential details, historically correct. It has been necessary to take some few liberties but these are of minor importance. The dialogue is not written precisely as it might have been spoken at the end of the eighteenth century. The authors believed that a slavish attempt to eliminate all words and phrases that were probably not in vogue at the time would result in many instances in tedious phraseology and a certain artificiality, which they particularly desired to avoid. They have however endeavored on the whole to maintain the atmosphere of the period.
+
+===Chinese===
+本剧紧扣史实。主要情节在一切关键细节上均于史有据。有少数几处不得不有所变通，但都无关宏旨。剧中的对话并非严格照十八世纪末可能的口吻写成。作者们相信，若死板地非要剔除当时多半尚未流行的字眼与措辞，许多地方势必落入冗赘迂腐、矫揉造作——这正是他们特别想避免的。不过大体而言，他们仍力求保持那个时代的氛围。
+
+===Original===
+The stage directions are designed and intended for the guidance of the actors and not for the entertainment of the reader. There is a growing tendency amongst writers of plays to introduce long and humorous stage directions that are often very entertaining in the library but very dangerous and misleading for the stage. They are misleading to a producer because they frequently make a scene appear to be very sparkling, while it is in reality exceedingly dull—the sparkle being confined exclusively to the stage-directions. They are dangerous for the actor because they make him believe that his part is a great deal better than it really is, and so he is apt to regard his audience as stupid because their intelligence fails to appreciate subtleties that he detected at the reading. In reality it is the author who is to blame; he has let the actors into certain dark secrets connected with their characters, without giving them the ghost of an opportunity, through the dialogue or situation, of conveying these confidences to the audience.
+
+===Chinese===
+舞台说明是为指导演员而设计编写的，不是为了给读者解闷。剧作家当中渐有一种风气：喜欢写进冗长诙谐的舞台说明，这些说明在书斋里读来往往妙趣横生，搬上舞台却十分危险、误人不浅。它们误导制作人，因为常常让一场戏看上去火花四溅，实则沉闷之极——火花全都留在舞台说明里了。它们对演员也是危险的，因为会让演员以为自己的角色远比实际上高明，于是容易怪罪观众愚蠢，怪他们的智力领略不了他读剧本时察觉出的种种微妙之处。实际上，该受责备的是作者：他向演员们泄露了与角色相关的某些隐秘底细，却不给他们一丝一毫的机会，借对白或情境把这些底细传达给观众。
+
+## Characters / 人物表
+
+===Original===
+Alexander Hamilton
+
+General Philip Schuyler
+
+Thomas Jefferson
+
+James Monroe
+
+William B. Giles
+
+Count Tallyrand
+
+John Jay, Chief Justice
+
+Zekiel
+
+James Reynolds
+
+Colonel Lear
+
+First Man
+
+Betsy Hamilton
+
+Angelica Church
+
+Mrs. Reynolds
+
+Soldier’s Wife
+
+Melissa
+
+Second Citizen
+
+Quaker
+
+Marshall
+
+Morris
+
+Livingston
+
+Muhlenburg
+
+===Chinese===
+亚历山大·汉密尔顿
+
+菲利普·斯凯勒将军
+
+托马斯·杰斐逊
+
+詹姆斯·门罗
+
+威廉·B·贾尔斯
+
+塔列朗伯爵
+
+约翰·杰伊，首席大法官
+
+泽基尔
+
+詹姆斯·雷诺兹
+
+利尔上校
+
+男甲
+
+贝特西·汉密尔顿
+
+安杰莉卡·丘奇
+
+雷诺兹夫人
+
+士兵之妻
+
+梅利莎
+
+市民乙
+
+贵格会教徒
+
+马歇尔
+
+莫里斯
+
+利文斯顿
+
+米伦伯格
+
+## Costumes / 服装表
+
+===Original===
+Act I
+
+**Jefferson**. Cutaway coat of period, dark, heavy material brown corduroy breeches and vest; top boots to knees, plain leather, not polished; stock and plain fall; three-cornered black hat; wig as in plates or paintings.
+
+**Monroe**. Dark green cutaway coat and breeches, light fancy vest; silk stockings, colonial shoes with buckles, stock and lace fall, three-cornered black hat; walking stick. Dark tie wig.
+
+**Giles**. Light brown corduroy, long square cut coat, knee-breeches, snuff-colored plaid vest, stock and fall and hat. Dark tie wig.
+
+**Tallyrand**. Cinnamon cutaway coat; silk vest, black silk stockings and white stripes, black silk knee-breeches, shoes; long black cane with tassel; large Napoleonic hat with black feather; white stock and elaborate lace fall; jewelry, chains, rings, etc. Auburn wig not tied.
+
+**Schuyler**. Wine colored coat and breeches; dark green flowered vest, silk stockings and shoes; stock and lace fall; three-cornered beaver hat trimmed with silk ribbon; walking stick, white tie wig.
+
+**Reynolds**. Prussian blue coat with tails; fancy flowered vest; buff colored riding breeches; top boots, plain leather; stock and fall; gray, three-cornered hat; dark tie wig.
+
+**Melissa**. Buff colored skirt, three-quarters length; short armed, black bodice, laced down centre; fancy apron; shoes and stockings.
+
+**Citizens and Quakers**. Costumes of period.
+
+===Chinese===
+第一幕
+
+**杰斐逊**。当时样式的燕尾式外套，深色厚重料子；棕色灯芯绒马裤与背心；及膝长筒靴，素皮，不抛光；领巾配素色胸饰；黑色三角帽；假发照版画或油画中的样式。
+
+**门罗**。深绿色燕尾式外套与马裤，浅色花哨背心；丝袜，带鞋扣的殖民地式鞋子，领巾与蕾丝胸饰，黑色三角帽；手杖。深色束发式假发。
+
+**贾尔斯**。浅棕色灯芯绒，方襟长外套，及膝马裤，鼻烟色格纹背心，领巾、胸饰与帽子。深色束发式假发。
+
+**塔列朗**。肉桂色燕尾式外套；丝绸背心，缀白条纹的黑丝袜，黑色丝质及膝马裤，鞋子；带流苏的黑色长手杖；缀黑羽的大号拿破仑式帽子；白色领巾与繁复的蕾丝胸饰；珠宝、链子、戒指等。赤褐色假发，散披不束。
+
+**斯凯勒**。酒红色外套与马裤；深绿色绣花背心，丝袜与鞋子；领巾与蕾丝胸饰；缀丝带饰边的河狸皮三角帽；手杖，白色束发式假发。
+
+**雷诺兹**。普鲁士蓝带尾外套；花哨的绣花背心；米黄色骑马马裤；素皮长筒靴；领巾与胸饰；灰色三角帽；深色束发式假发。
+
+**梅利莎**。米黄色裙子，长及小腿；黑色短袖紧身胸衣，胸前当中系带收紧；花哨的围裙；鞋子与长袜。
+
+**市民与贵格会教徒**。当时样式的服装。
+
+===Original===
+Act II
+
+**Hamilton**. Light gray moire silk coat and knee-breeches, lightish green fancy vest; handsome stock and lace fall, gray silk stockings and colonial shoes with buckles. Medium fair tie wig.
+
+**Schuyler**. As in Act I, with dark colonial cloak.
+
+**Zekiel**. Snuff brown long square coat trimmed with black and steel buttons; breeches of same material; black stockings and shoes.
+
+**Mrs. Whalen**. Long skirt, old dark material; short sleeved bodice of same; headdress, a piece of worn-out lace; shoes and stockings.
+
+**Jefferson**. As in Act I.
+
+**Monroe**. As in Act I.
+
+**Tallyrand**. Rich champagne colored coat with dark red velvet collar; yellow silk breeches; fancy vest of yellow material with pattern; yellow silk stockings; dark shoes; long white cane with tassel; champagne gloves; hat as in Act I.
+
+**Mrs. Reynolds**. Very low coat, cream colored gown of empire style without sleeves and of a very light filmy material with silk petticoat to match; stockings to match and shoes with straps across instep; dark blue cloak of light material with hood, lined with emerald green silk.
+
+===Chinese===
+第二幕
+
+**汉密尔顿**。浅灰色云纹绸外套与及膝马裤，淡绿色花哨背心；讲究的领巾与蕾丝胸饰，灰色丝袜与带鞋扣的殖民地式鞋子。中等浅色的束发式假发。
+
+**斯凯勒**。同第一幕，外加深色殖民地式斗篷。
+
+**泽基尔**。鼻烟色方襟长外套，缀黑色与钢质纽扣；同料马裤；黑色长袜与鞋子。
+
+**惠伦太太**。长裙，深色旧料子；同料短袖紧身胸衣；头上一方磨旧的蕾丝头饰；鞋子与长袜。
+
+**杰斐逊**。同第一幕。
+
+**门罗**。同第一幕。
+
+**塔列朗**。华贵的香槟色外套，暗红丝绒领；黄色丝质马裤；带花纹的黄色料子花哨背心；黄色丝袜；深色鞋子；带流苏的白色长手杖；香槟色手套；帽子同第一幕。
+
+**雷诺兹夫人**。领口极低的奶油色帝政式无袖长裙，料子极轻薄通透，配同色丝绸衬裙；同色长袜与足背绊带的鞋子；轻质料子的深蓝色带兜帽斗篷，翡翠绿绸里子。
+
+===Original===
+Act III
+
+**Betsy Hamilton**. Pale pink dress of fine light silk, low cut and without sleeves; shoes and stockings.
+
+**Angelica**. Street costume light brown silk with faint yellow plaid pattern; a dress of pale yellow voile which hangs in a panel down front; bodice with long sleeves and tulle trimming; large picture hat with tulle and marabou trimming; light blue silk shawl with black tassels and jet buttons on corners.
+
+**Hamilton**. Old rose suit of fine silk; fancy vest with delicate pink pattern; black hat and cane.
+
+**Jefferson**. Tight-fitting dark cutaway coat with knee-breeches and buff colored vest; black silk stockings and shoes; stock and lace fall and hat.
+
+**Monroe**. Slate gray coat and knee-breeches; light fancy vest.
+
+**Schuyler**. Dark green coat, flowered waistcoat; black silk breeches.
+
+**Giles**. As in Act I.
+
+**Judge Jay**. Blue coat and breeches, gray vest; blue stockings, shoes; stock and fall; gray tie wig.
+
+===Chinese===
+第三幕
+
+**贝特西·汉密尔顿**。浅粉色细薄丝绸长裙，低领无袖；鞋子与长袜。
+
+**安杰莉卡**。外出服为浅棕色丝绸，带隐约的黄色格纹；一幅浅黄色巴里纱垂挂在身前作长条饰片；长袖紧身胸衣，缀网眼纱花边；大号阔边装饰帽，饰以网眼纱与马罗羽毛；浅蓝色丝绸披肩，四角缀黑色流苏与黑玉纽扣。
+
+**汉密尔顿**。暗玫瑰色细绸套装；缀淡雅粉色花纹的背心；黑色帽子与手杖。
+
+**杰斐逊**。贴身的深色燕尾式外套，配及膝马裤与米黄色背心；黑色丝袜与鞋子；领巾、蕾丝胸饰与帽子。
+
+**门罗**。石板灰外套与及膝马裤；浅色花哨背心。
+
+**斯凯勒**。深绿色外套，绣花背心；黑色丝质马裤。
+
+**贾尔斯**。同第一幕。
+
+**杰伊法官**。蓝色外套与马裤，灰色背心；蓝色长袜，鞋子；领巾与胸饰；灰色束发式假发。
+
+===Original===
+Act IV
+
+**Betsy**. Street costume of heavy dark blue silk with thin violet stripes; hat with feather, gloves and silk shawl.
+
+**Angelica**. Rich gown of heavy yellow silk with brocaded buff showing a panel in front of pale violet tulle; short sleeves to elbow with lace trimmings.
+
+**Hamilton**. Black velvet suit.
+
+**Colonel Lear**. Military costume of period.
+
+**Jefferson, Monroe, Schuyler and Jay**. As in Act III.
+
+**Mrs. Reynolds**. Long trailing skirt of white messaline with polka dot pattern and red stripe; light gray tight fitting bodice with red tulle shawl; light green bonnet with rose in front on long stem; large feather muff.
+
+===Chinese===
+第四幕
+
+**贝特西**。外出服为深蓝色厚绸，带纤细的紫色条纹；饰羽帽子、手套与丝绸披肩。
+
+**安杰莉卡**。华贵的黄色厚绸长裙，米黄色锦纹，身前露出浅紫色网眼纱饰片；短袖及肘，缀蕾丝花边。
+
+**汉密尔顿**。黑色丝绒套装。
+
+**利尔上校**。当时样式的军装。
+
+**杰斐逊、门罗、斯凯勒与杰伊**。同第三幕。
+
+**雷诺兹夫人**。白色梅斯林软缎曳地长裙，带波点花纹与红色条纹；浅灰色贴身紧身胸衣，配红色网眼纱披巾；浅绿色软帽，前面簪一朵长茎玫瑰；大号羽毛手筒。
+
 ## Act I / 第一幕
 
 ===Original===
@@ -5352,279 +5628,3 @@ Scene.﻿—A room in **Hamilton’s** house; the next morning. It is a lofty an
 **Hamilton**：Mr. Jefferson, Mr. Monroe, gentlemen. I am deeply moved by the expression of your sentiment toward me, but your decision to support this bill has stirred within me a still deeper feeling. By that decision you have established the credit and the honor of the United States. You have opened the floodgates of prosperity, a prosperity that will reach far beyond our present vision, a prosperity that will one day make America the market of the world. This is what I have striven for, and so, gentlemen, I tender you my felicitations and my thanks. *（Turns to **Betsy**.）*
 ===Chinese===
 **汉密尔顿**：杰斐逊先生，门罗先生，诸位先生。诸位对我的这番心意，我深受感动；而诸位支持这项法案的决定，更在我心中激起一股更深的情感。正是这一决定，确立了合众国的信用与荣誉。你们打开了繁荣的闸门——那繁荣将远远超出我们今日的目力，终有一日会使美利坚成为全世界的市场。这正是我奋斗以求的。所以，诸位先生，请接受我的祝贺与我的感谢。*（转向贝特西）*
-
-## Authors’ Preface / 作者序
-
-===Original===
-This play is written for the stage. It is written with a desire to convey to the audience that the builders of the foundation of the American Republic were real people, and not merely a procession of nice gray-headed old gentlemen who were mainly occupied in sitting for their portraits to Gilbert Stuart and John Trumbull.
-
-===Chinese===
-本剧是为舞台而写的。作者希望借它向观众传达这样一点：美利坚共和国基业的缔造者们是有血有肉的真人，而不只是一列和蔼可亲的白发老绅士，成天主要忙于坐着让吉尔伯特·斯图尔特和约翰·特朗布尔替他们画像。
-
-===Original===
-Probably no keen admirer of Alexander Hamilton will be fully satisfied with the play. But the authors console themselves with the reflection that no playwright could do justice to the power and scope of this remarkable man within the limits of an evening’s entertainment. In writing a play dealing with a great historical figure it is necessary to select an incident that brings out boldly the predominant characteristics of the hero. Having decided upon the incident, it is advisable not to befog it by the introduction of other important episodes however much they may redound to the credit of the central figure, or however much you may be tempted to use them. Alexander Hamilton achieved distinction in so many different directions—as a shipping clerk, as a soldier, as a powerful and graceful writer, as an orator, as a tactician, as a master of the financial policy of Nations—that to the casual reader of history it might seem difficult to discover this dominant characteristic. But to the student and lover of Hamilton it stands out clear and well-defined—Courage. Not the courage of the blind egoist or of the imperious politician, but the courage which had its roots in love of truth and of honorable dealing.
-
-===Chinese===
-亚历山大·汉密尔顿的热忱崇拜者当中，恐怕没有谁会对这个剧本完全满意。但两位作者聊以自慰地想：在区区一晚演出的限度之内，任何剧作家都无法公平展现这位非凡人物的魄力与格局。写作一部以伟大历史人物为主角的剧本，必须选取一件事，让它鲜明地凸显主人公最主要的特质。选定了这件事之后，明智的做法是不要再引入其他重要插曲把它搅得含混不清——无论那些插曲多么能为传主增光，也无论你多么忍不住想用它们。亚历山大·汉密尔顿在如此众多的领域卓有建树——当过航运账房职员，当过军人，是一位雄健而优雅的作家、一位演说家、一位战术家，还是国家金融政策的大师——以致随手翻翻史书的读者也许很难看出他那居于主导地位的特质。但在研究与热爱汉密尔顿的人看来，这一特质清晰而分明地凸现出来——勇气。不是盲目的利己者或专横的政客的那种勇气，而是植根于对真理与光明磊落之行事的热爱之中的勇气。
-
-===Original===
-And so the authors chose the incident which forms the basis of this play. In their opinion, no single event could be found that displays this fine quality of courage more surely and more definitely than the course adopted by Hamilton in the face of the attack by his political enemies. Those descendants of Alexander Hamilton whom the authors have had the honor of meeting, have expressed their satisfaction at the selection of this incident; and the authors feel that it is no breach of confidence to record that they have received words of praise from the two men who know more about Hamilton than perhaps anybody in America—two of his keenest admirers—Senator Lodge and Nicholas Murray Butler.
-
-===Chinese===
-于是，作者们选定了构成本剧基础的那件事。在他们看来，再没有哪一件事，能比汉密尔顿面对政敌攻击时所采取的方针更确凿、更分明地显示这种可贵的勇气了。作者们有幸会见过几位亚历山大·汉密尔顿的后人，他们都对选取这一事件表示满意；作者们也觉得，披露下面这件事并不算辜负什么人的信任——他们曾得到两位或许比全美国任何人都更了解汉密尔顿的人、也是他最热忱的两位崇拜者的称许：洛奇参议员与尼古拉斯·默里·巴特勒。
-
-===Original===
-The historical record on which the play is founded can be seen by any student who is so far interested, by applying to the Lenox Library in New York. It is known as the “Reynolds Pamphlet” and is the document written by Alexander Hamilton himself.
-
-===Chinese===
-本剧所依据的那份史料，凡有兴趣的读者均可向纽约的伦诺克斯图书馆申请查阅。它就是世称「雷诺兹小册子」的文献，出自亚历山大·汉密尔顿本人手笔。
-
-===Original===
-The play keeps very close to history. The main incidents are, in all essential details, historically correct. It has been necessary to take some few liberties but these are of minor importance. The dialogue is not written precisely as it might have been spoken at the end of the eighteenth century. The authors believed that a slavish attempt to eliminate all words and phrases that were probably not in vogue at the time would result in many instances in tedious phraseology and a certain artificiality, which they particularly desired to avoid. They have however endeavored on the whole to maintain the atmosphere of the period.
-
-===Chinese===
-本剧紧扣史实。主要情节在一切关键细节上均于史有据。有少数几处不得不有所变通，但都无关宏旨。剧中的对话并非严格照十八世纪末可能的口吻写成。作者们相信，若死板地非要剔除当时多半尚未流行的字眼与措辞，许多地方势必落入冗赘迂腐、矫揉造作——这正是他们特别想避免的。不过大体而言，他们仍力求保持那个时代的氛围。
-
-===Original===
-The stage directions are designed and intended for the guidance of the actors and not for the entertainment of the reader. There is a growing tendency amongst writers of plays to introduce long and humorous stage directions that are often very entertaining in the library but very dangerous and misleading for the stage. They are misleading to a producer because they frequently make a scene appear to be very sparkling, while it is in reality exceedingly dull—the sparkle being confined exclusively to the stage-directions. They are dangerous for the actor because they make him believe that his part is a great deal better than it really is, and so he is apt to regard his audience as stupid because their intelligence fails to appreciate subtleties that he detected at the reading. In reality it is the author who is to blame; he has let the actors into certain dark secrets connected with their characters, without giving them the ghost of an opportunity, through the dialogue or situation, of conveying these confidences to the audience.
-
-===Chinese===
-舞台说明是为指导演员而设计编写的，不是为了给读者解闷。剧作家当中渐有一种风气：喜欢写进冗长诙谐的舞台说明，这些说明在书斋里读来往往妙趣横生，搬上舞台却十分危险、误人不浅。它们误导制作人，因为常常让一场戏看上去火花四溅，实则沉闷之极——火花全都留在舞台说明里了。它们对演员也是危险的，因为会让演员以为自己的角色远比实际上高明，于是容易怪罪观众愚蠢，怪他们的智力领略不了他读剧本时察觉出的种种微妙之处。实际上，该受责备的是作者：他向演员们泄露了与角色相关的某些隐秘底细，却不给他们一丝一毫的机会，借对白或情境把这些底细传达给观众。
-
-## Characters / 人物表
-
-===Original===
-Alexander Hamilton
-
-General Philip Schuyler
-
-Thomas Jefferson
-
-James Monroe
-
-William B. Giles
-
-Count Tallyrand
-
-John Jay, Chief Justice
-
-Zekiel
-
-James Reynolds
-
-Colonel Lear
-
-First Man
-
-Betsy Hamilton
-
-Angelica Church
-
-Mrs. Reynolds
-
-Soldier’s Wife
-
-Melissa
-
-Second Citizen
-
-Quaker
-
-Marshall
-
-Morris
-
-Livingston
-
-Muhlenburg
-
-===Chinese===
-亚历山大·汉密尔顿
-
-菲利普·斯凯勒将军
-
-托马斯·杰斐逊
-
-詹姆斯·门罗
-
-威廉·B·贾尔斯
-
-塔列朗伯爵
-
-约翰·杰伊，首席大法官
-
-泽基尔
-
-詹姆斯·雷诺兹
-
-利尔上校
-
-男甲
-
-贝特西·汉密尔顿
-
-安杰莉卡·丘奇
-
-雷诺兹夫人
-
-士兵之妻
-
-梅利莎
-
-市民乙
-
-贵格会教徒
-
-马歇尔
-
-莫里斯
-
-利文斯顿
-
-米伦伯格
-
-## Costumes / 服装表
-
-===Original===
-Act I
-
-**Jefferson**. Cutaway coat of period, dark, heavy material brown corduroy breeches and vest; top boots to knees, plain leather, not polished; stock and plain fall; three-cornered black hat; wig as in plates or paintings.
-
-**Monroe**. Dark green cutaway coat and breeches, light fancy vest; silk stockings, colonial shoes with buckles, stock and lace fall, three-cornered black hat; walking stick. Dark tie wig.
-
-**Giles**. Light brown corduroy, long square cut coat, knee-breeches, snuff-colored plaid vest, stock and fall and hat. Dark tie wig.
-
-**Tallyrand**. Cinnamon cutaway coat; silk vest, black silk stockings and white stripes, black silk knee-breeches, shoes; long black cane with tassel; large Napoleonic hat with black feather; white stock and elaborate lace fall; jewelry, chains, rings, etc. Auburn wig not tied.
-
-**Schuyler**. Wine colored coat and breeches; dark green flowered vest, silk stockings and shoes; stock and lace fall; three-cornered beaver hat trimmed with silk ribbon; walking stick, white tie wig.
-
-**Reynolds**. Prussian blue coat with tails; fancy flowered vest; buff colored riding breeches; top boots, plain leather; stock and fall; gray, three-cornered hat; dark tie wig.
-
-**Melissa**. Buff colored skirt, three-quarters length; short armed, black bodice, laced down centre; fancy apron; shoes and stockings.
-
-**Citizens and Quakers**. Costumes of period.
-
-===Chinese===
-第一幕
-
-**杰斐逊**。当时样式的燕尾式外套，深色厚重料子；棕色灯芯绒马裤与背心；及膝长筒靴，素皮，不抛光；领巾配素色胸饰；黑色三角帽；假发照版画或油画中的样式。
-
-**门罗**。深绿色燕尾式外套与马裤，浅色花哨背心；丝袜，带鞋扣的殖民地式鞋子，领巾与蕾丝胸饰，黑色三角帽；手杖。深色束发式假发。
-
-**贾尔斯**。浅棕色灯芯绒，方襟长外套，及膝马裤，鼻烟色格纹背心，领巾、胸饰与帽子。深色束发式假发。
-
-**塔列朗**。肉桂色燕尾式外套；丝绸背心，缀白条纹的黑丝袜，黑色丝质及膝马裤，鞋子；带流苏的黑色长手杖；缀黑羽的大号拿破仑式帽子；白色领巾与繁复的蕾丝胸饰；珠宝、链子、戒指等。赤褐色假发，散披不束。
-
-**斯凯勒**。酒红色外套与马裤；深绿色绣花背心，丝袜与鞋子；领巾与蕾丝胸饰；缀丝带饰边的河狸皮三角帽；手杖，白色束发式假发。
-
-**雷诺兹**。普鲁士蓝带尾外套；花哨的绣花背心；米黄色骑马马裤；素皮长筒靴；领巾与胸饰；灰色三角帽；深色束发式假发。
-
-**梅利莎**。米黄色裙子，长及小腿；黑色短袖紧身胸衣，胸前当中系带收紧；花哨的围裙；鞋子与长袜。
-
-**市民与贵格会教徒**。当时样式的服装。
-
-===Original===
-Act II
-
-**Hamilton**. Light gray moire silk coat and knee-breeches, lightish green fancy vest; handsome stock and lace fall, gray silk stockings and colonial shoes with buckles. Medium fair tie wig.
-
-**Schuyler**. As in Act I, with dark colonial cloak.
-
-**Zekiel**. Snuff brown long square coat trimmed with black and steel buttons; breeches of same material; black stockings and shoes.
-
-**Mrs. Whalen**. Long skirt, old dark material; short sleeved bodice of same; headdress, a piece of worn-out lace; shoes and stockings.
-
-**Jefferson**. As in Act I.
-
-**Monroe**. As in Act I.
-
-**Tallyrand**. Rich champagne colored coat with dark red velvet collar; yellow silk breeches; fancy vest of yellow material with pattern; yellow silk stockings; dark shoes; long white cane with tassel; champagne gloves; hat as in Act I.
-
-**Mrs. Reynolds**. Very low coat, cream colored gown of empire style without sleeves and of a very light filmy material with silk petticoat to match; stockings to match and shoes with straps across instep; dark blue cloak of light material with hood, lined with emerald green silk.
-
-===Chinese===
-第二幕
-
-**汉密尔顿**。浅灰色云纹绸外套与及膝马裤，淡绿色花哨背心；讲究的领巾与蕾丝胸饰，灰色丝袜与带鞋扣的殖民地式鞋子。中等浅色的束发式假发。
-
-**斯凯勒**。同第一幕，外加深色殖民地式斗篷。
-
-**泽基尔**。鼻烟色方襟长外套，缀黑色与钢质纽扣；同料马裤；黑色长袜与鞋子。
-
-**惠伦太太**。长裙，深色旧料子；同料短袖紧身胸衣；头上一方磨旧的蕾丝头饰；鞋子与长袜。
-
-**杰斐逊**。同第一幕。
-
-**门罗**。同第一幕。
-
-**塔列朗**。华贵的香槟色外套，暗红丝绒领；黄色丝质马裤；带花纹的黄色料子花哨背心；黄色丝袜；深色鞋子；带流苏的白色长手杖；香槟色手套；帽子同第一幕。
-
-**雷诺兹夫人**。领口极低的奶油色帝政式无袖长裙，料子极轻薄通透，配同色丝绸衬裙；同色长袜与足背绊带的鞋子；轻质料子的深蓝色带兜帽斗篷，翡翠绿绸里子。
-
-===Original===
-Act III
-
-**Betsy Hamilton**. Pale pink dress of fine light silk, low cut and without sleeves; shoes and stockings.
-
-**Angelica**. Street costume light brown silk with faint yellow plaid pattern; a dress of pale yellow voile which hangs in a panel down front; bodice with long sleeves and tulle trimming; large picture hat with tulle and marabou trimming; light blue silk shawl with black tassels and jet buttons on corners.
-
-**Hamilton**. Old rose suit of fine silk; fancy vest with delicate pink pattern; black hat and cane.
-
-**Jefferson**. Tight-fitting dark cutaway coat with knee-breeches and buff colored vest; black silk stockings and shoes; stock and lace fall and hat.
-
-**Monroe**. Slate gray coat and knee-breeches; light fancy vest.
-
-**Schuyler**. Dark green coat, flowered waistcoat; black silk breeches.
-
-**Giles**. As in Act I.
-
-**Judge Jay**. Blue coat and breeches, gray vest; blue stockings, shoes; stock and fall; gray tie wig.
-
-===Chinese===
-第三幕
-
-**贝特西·汉密尔顿**。浅粉色细薄丝绸长裙，低领无袖；鞋子与长袜。
-
-**安杰莉卡**。外出服为浅棕色丝绸，带隐约的黄色格纹；一幅浅黄色巴里纱垂挂在身前作长条饰片；长袖紧身胸衣，缀网眼纱花边；大号阔边装饰帽，饰以网眼纱与马罗羽毛；浅蓝色丝绸披肩，四角缀黑色流苏与黑玉纽扣。
-
-**汉密尔顿**。暗玫瑰色细绸套装；缀淡雅粉色花纹的背心；黑色帽子与手杖。
-
-**杰斐逊**。贴身的深色燕尾式外套，配及膝马裤与米黄色背心；黑色丝袜与鞋子；领巾、蕾丝胸饰与帽子。
-
-**门罗**。石板灰外套与及膝马裤；浅色花哨背心。
-
-**斯凯勒**。深绿色外套，绣花背心；黑色丝质马裤。
-
-**贾尔斯**。同第一幕。
-
-**杰伊法官**。蓝色外套与马裤，灰色背心；蓝色长袜，鞋子；领巾与胸饰；灰色束发式假发。
-
-===Original===
-Act IV
-
-**Betsy**. Street costume of heavy dark blue silk with thin violet stripes; hat with feather, gloves and silk shawl.
-
-**Angelica**. Rich gown of heavy yellow silk with brocaded buff showing a panel in front of pale violet tulle; short sleeves to elbow with lace trimmings.
-
-**Hamilton**. Black velvet suit.
-
-**Colonel Lear**. Military costume of period.
-
-**Jefferson, Monroe, Schuyler and Jay**. As in Act III.
-
-**Mrs. Reynolds**. Long trailing skirt of white messaline with polka dot pattern and red stripe; light gray tight fitting bodice with red tulle shawl; light green bonnet with rose in front on long stem; large feather muff.
-
-===Chinese===
-第四幕
-
-**贝特西**。外出服为深蓝色厚绸，带纤细的紫色条纹；饰羽帽子、手套与丝绸披肩。
-
-**安杰莉卡**。华贵的黄色厚绸长裙，米黄色锦纹，身前露出浅紫色网眼纱饰片；短袖及肘，缀蕾丝花边。
-
-**汉密尔顿**。黑色丝绒套装。
-
-**利尔上校**。当时样式的军装。
-
-**杰斐逊、门罗、斯凯勒与杰伊**。同第三幕。
-
-**雷诺兹夫人**。白色梅斯林软缎曳地长裙，带波点花纹与红色条纹；浅灰色贴身紧身胸衣，配红色网眼纱披巾；浅绿色软帽，前面簪一朵长茎玫瑰；大号羽毛手筒。

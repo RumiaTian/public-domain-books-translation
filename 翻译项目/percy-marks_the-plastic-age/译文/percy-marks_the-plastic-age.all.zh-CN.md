@@ -590,248 +590,6 @@ Hugh looked at him bewildered. He was finding Carl more and more a conundrum. He
 
 休一头雾水地望着他。他越发觉得卡尔像一道解不开的谜。这家伙一口一个“老太太”称呼自己的母亲，咬定她烦死人了——却每天晚上都给她写信。休给自己母亲写信，一星期不过两封。真是叫人犯糊涂。……
 
-## IX / 第九章
-
-===Original===
-Hugh was by no means continuously depressed; as a matter of fact, most of the time he was agog with delight, especially over the rallies that were occurring with increasing frequency as the football season progressed. Sometimes the rallies were carefully prepared ceremonies held in the gymnasium; sometimes they were entirely spontaneous.
-
-===Chinese===
-休的心情绝没有一直低落下去；说实在的，他大部分时间都欢喜得心痒难耐，尤其是对那一场场助威大会（rallies）——随着橄榄球赛季的推进，它们开得一次比一次勤。这些大会有时是在体育馆里精心筹备的仪式，有时又完全是自发的。
-
-===Original===
-A group of men would rush out of a dormitory or fraternity house yelling, “Peerade, peerade!” Instantly everyone within hearing would drop his books﻿—or his cards﻿—and rush to the yelling group, which would line up in fours and begin circling the campus, the line ever getting longer as more men came running out of the dormitories and fraternity houses. On, on they would go, arm in arm, dancing, singing Sanford songs, past every dormitory on the campus, past every fraternity house﻿—pausing occasionally to give a cheer, always, however, keeping one goal in mind, the fraternity house where the team lived during the football season. Then when the cheerleaders and the team were heading the procession, the mob would make for the football field, with the cry of “Wood, freshmen, wood!” ringing down the line.
-
-===Chinese===
-常常会有那么一群人，从哪栋宿舍楼或兄弟会宅子里冲出来，高喊着“游行喽！游行喽！”顷刻之间，凡是听得见的人都会丢下手里的书——或者牌——朝喊声奔去；那群人便四人一排排好队伍，开始绕着校园行进，随着宿舍楼和兄弟会宅子里不断有人跑出来，队伍越拉越长。他们就这么走下去，走下去，臂挽着臂，边舞边唱着桑福德的歌，走过校园里的每一栋宿舍楼，走过每一座兄弟会宅子——时不时停下来喊上一通欢呼，心里却始终惦着同一个目标，也就是橄榄球赛季期间球队住的那座兄弟会宅子。等到啦啦队长们和球队领头走在队伍前头，人群便朝橄榄球场进发，“柴火，新生们，柴火！”的喊声顺着队伍一路传下去。
-
-===Original===
-Hugh was always one of the first freshmen to break from the line in his eagerness to get wood. In an incredibly short time he and his classmates had found a large quantity of old lumber, empty boxes, rotten planks, and not very rotten gates. When a light was applied to the clumsy pile of wood, the flames leaped up quickly﻿—someone always seemed to have a supply of kerosene ready﻿—and revealed the excited upper-classmen sitting on the bleachers.
-
-===Chinese===
-抢柴火的时候，休总是最先脱队的几个新生之一。在短得叫人难以置信的时间里，他和同学们就搜罗来一大堆旧木料、空箱子、烂木板，还有不算太烂的栅栏门。火苗一触到那堆笨重的柴垛，火头便腾地蹿起——总好像有谁早就备下了一桶煤油——照出看台上坐得兴奋不已的高年级学生。
-
-===Original===
-“Dance, freshmen, dance!”
-
-===Chinese===
-“跳起来，新生们，跳起来！”
-
-===Original===
-Then the freshmen danced around the fire, holding hands and spreading into an ever widening circle as the fire crackled and the flames leaped upward. Slowly, almost impressively, the upper-classmen chanted:
-
-===Chinese===
-于是新生们手拉着手，围着火堆跳起舞来；柴火噼啪作响，火苗向上蹿腾，他们的圈子越扩越大。高年级学生缓缓地、近乎肃穆地吟唱起来：
-
-===Original===
-> “Round the fire, the freshmen go,
- 
-
- Freshmen go,
- 
-
- Freshmen go;
- 
-
- Round the fire the freshmen go
- 
-
- To cheer Sanford.”
-
-===Chinese===
-> “绕着篝火，新生走，
- 
-
- 新生走，
- 
-
- 新生走；
- 
-
- 绕着篝火新生走
- 
-
- 为桑福德欢呼。”
-
-===Original===
-The song had a dozen stanzas, only the last line of each being different. The freshmen danced until the last verse was sung, which ended with the Sanford cheer:
-
-===Chinese===
-这首歌共有十二段，每段只有末一行不同。新生们一直跳到最后一遍唱完，那一段以桑福德的欢呼收尾：
-
-===Original===
-> “Closer now the freshmen go,
- 
-
- Freshmen go,
- 
-
- Freshmen go;
- 
-
- Closer now the freshmen go
- 
-
- To cheer﻿—
-
-> *Sanford!*
- 
- 
-
- Sanford! Rah, rah!
- 
-
- Sanford! Sanford!
- 
-
- San﻿—San﻿—San﻿—
- 
-
- San﻿—ford, San﻿—ford﻿—San﻿—*ford*!”
-
-===Chinese===
-> “越凑越近，新生走，
- 
-
- 新生走，
- 
-
- 新生走；
- 
-
- 越凑越近新生走
- 
-
- 来欢呼——
-
-> *桑福德！*
- 
- 
-
- 桑福德！啦，啦！
- 
-
- 桑福德！桑福德！
- 
-
- 桑——桑——桑——
- 
-
- 桑——福德，桑——福德——桑——*福德*！”
-
-===Original===
-While the upper-classmen were singing the last stanza the freshmen slowly closed in on the dying fire. At the first word of the cheer, they stopped, turned toward the grand stand, and joined the cheering. That over, they broke and ran for the bleachers, scrambling up the wooden stands, shoving each other out of the way, laughing and shouting.
-
-===Chinese===
-高年级学生唱最后一段的时候，新生们朝着渐渐熄灭的火堆慢慢围拢过去。欢呼的第一个字一出口，他们便停下脚步，转向大看台，跟着喝彩起来。那一通完了，他们一哄而散，朝看台奔去，手脚并用地爬上木头看台，你推我搡，又笑又喊。
-
-===Original===
-The football captain usually made a short and very awkward speech, which was madly applauded; perhaps the coach said a few words; two or three cheers were given; and finally everyone rose, took off his hat if he wore one﻿—nearly everyone but the freshmen went bareheaded﻿—and sang the college hymn, simply and religiously. Then the crowd broke, straggling in groups across the campus, chatting, singing, shouting to each other. Suddenly lights began to flash in the dormitory windows. In less than an hour after the first cry of “Peerade!” the men were back in their rooms, once more studying, talking, or playing cards.
-
-===Chinese===
-橄榄球队队长照例来一篇简短而十分笨拙的讲话，博得疯狂的掌声；教练或许也说上几句；再喊上两三通欢呼；最后全体起立，戴帽子的——除了新生，几乎人人光着脑袋——把帽子摘下，朴素而虔敬地唱起学院圣歌。随后人群散开，三三两两、零零落落地穿过校园，一路聊天、唱歌、彼此喊话。蓦然间，宿舍楼的窗户里灯光一盏接一盏亮了起来。从第一声“游行喽！”喊响算起，不出一个钟头，大家已经回到各自的房里，重新念书的念书，聊天的聊天，打牌的打牌。
-
-===Original===
-It was the smoker rallies, though, that Hugh found the most thrilling, especially the last one before the final game of the season, the “big game” with Raleigh College. There were 1123 students in Sanford, and more than 1000 were at the rally. A rough platform had been built at one end of the gymnasium. On one side of it sat the band, on the other side the Glee Club﻿—and before it the mass of students, smoking cigarettes, corncob pipes, and, occasionally, a cigar. The “smokes” had been furnished free by a local tobacconist; so everybody smoked violently and too much. In half an hour it was almost impossible to see the ceiling through the dull blue haze, and the men in the rear of the gymnasium saw the speakers on the platform dimly through a wavering mist.
-
-===Chinese===
-不过，最让休觉得惊心动魄的，还是“烟会”助威大会（smoker rallies），尤其是赛季最后一场比赛——同罗利学院（Raleigh College）的“大赛”——之前的那最后一次。桑福德共有 1123 名学生，到会的超过 1000 人。体育馆的一端搭起了一座粗陋的主席台。台的一侧坐着乐队，另一侧坐着男声合唱团（Glee Club）——台前则是黑压压的一大片学生，抽着香烟、玉米芯烟斗，偶尔还有人抽一支雪茄。“烟”是镇上一家烟商免费供应的；于是人人抽得起劲，抽过了量。不到半个钟头，暗蓝色的烟霭已浓得几乎望不见天花板，体育馆后排的人看台上的演讲者，得透过一层晃动的烟雾，只见影影绰绰的影子。
-
-===Original===
-The band played various Sanford songs, and everybody sang. Occasionally Wayne Gifford, the cheerleader, leaped upon the platform, raised a megaphone to his mouth, and shouted, “A regular cheer for Sanford﻿—a regular cheer for Sanford.” Then he lifted his arms above his head, flinging the megaphone aside with the same motion, and waited tense and rigid until the students were on their feet. Suddenly he turned into a mad dervish, twisting, bending, gesticulating, leaping, running back and forth across the platform, shouting, and finally throwing his hands above his head and springing high into the air at the concluding “San﻿—*ford*!”
-
-===Chinese===
-乐队奏起一支又一支桑福德的歌，人人放声齐唱。啦啦队长韦恩·吉福德（Wayne Gifford）时不时跃上主席台，举起扩音喇叭喊道：“给桑福德来一支正彩——给桑福德来一支正彩。”随即双臂举过头顶，顺势把喇叭甩向一旁，绷紧了身子直挺挺地候着，直到学生们全体起立。刹那间，他化作一个疯魔的旋转托钵僧，拧腰、屈身、比画、腾跃，在台上来回疾走，高声呐喊，末了随着收尾那声“桑——*福德*！”双手抛过头顶，高高蹦起。
-
-===Original===
-The Glee Club sang to mad applause; a tenor twanged a ukulele and moaned various blues; a popular professor told stories, some of them funny, most of them slightly off color; a former cheerleader told of the triumphs of former Sanford teams﻿—and the atmosphere grew denser and denser, bluer and bluer, as the smoke wreathed upward. The thousand boys leaned intently forward, occasionally jumping to their feet to shout and cheer, and then sinking back into their chairs, tense and excited. As each speaker mounted the platform they shouted: “Off with your coat! Off with your coat!” And the speakers, even the professor, had to shed their coats before they were permitted to say a word.
-
-===Chinese===
-男声合唱团的演唱博得狂热的掌声；一位男高音拨响尤克里里，呜呜咽咽地唱了几段布鲁斯；一位广得人心的教授讲了几个故事，有的好笑，多数稍稍带了点颜色；一位前任啦啦队长历数历届桑福德球队的赫赫战功——烟雾袅袅上升，空气越来越浓，越来越蓝。上千个男孩全神贯注地前倾着身子，不时跳起来喊叫喝彩，随即又跌回椅中，绷得紧紧的，亢奋不已。每逢有人登台演讲，他们便齐声大喊：“脱掉外衣！脱掉外衣！”于是演讲的人，连教授也在内，都得先把外衣脱了，才被允许开口说一个字。
-
-===Original===
-When the team entered, bedlam broke loose. Every student stood on his chair, waved his arms, slapped his neighbor on the back or hugged him wildly, threw his hat in the air, if he had one﻿—and, so great was his training, keeping an eye on the cheerleader, who was on the platform going through a series of indescribable contortions. Suddenly he straightened up, held his hands above his head again, and shouted through his megaphone: “A regular cheer for the team﻿—a regular cheer for the team. Make it big﻿—*big*! Ready﻿—!” Away whirled the megaphone, and he went through exactly the same performance that he had used before in conducting the regular cheer. Gifford looked like an inspired madman, but he knew exactly what he was doing. The students cheered lustily, so lustily that some of them were hoarse the next day. They continued to yell after the cheer was completed, ceasing only when Gifford signaled for silence.
-
-===Chinese===
-球队一进场，全场顿时闹翻了天。每个学生都站到椅子上，挥舞手臂，拍邻座的背，或是忘情地搂住他，把帽子抛向空中——如果头上有帽子的话——同时，到底是训练有素，谁都不忘盯住台上的啦啦队长，他正在那里做出一连串难以言状的扭曲动作。突然，他直起身来，重新把双手举过头顶，对着喇叭喊道：“给球队来一支正彩——给球队来一支正彩。喊响亮些——*响亮*！预备——！”喇叭嗖地飞开，他又分毫不差地把方才指挥正彩的那一套从头演了一遍。吉福德看上去像个神灵附体的疯子，可他对自己在做什么知道得一清二楚。学生们纵情欢呼，卖力到第二天有些人嗓子都哑了。欢呼结束后喊声仍不停歇，直到吉福德示意肃静，才渐渐止住。
-
-===Original===
-Then there were speeches by each member of the team, all enthusiastically applauded, and finally the speech of the evening, that of the coach, Jack Price. He was a big, compactly built man with regular features, heavy blond hair, and pale, cold blue eyes. He threw off his coat with a belligerent gesture, stuck his hands into his trousers pockets, and waited rigidly until the cheering had subsided. Then he began:
-
-===Chinese===
-接着，球队的每名队员都讲了话，个个博得热烈的掌声；最后是当晚压轴的讲话——教练杰克·普赖斯（Jack Price）的演讲。他生得高大敦实，五官端正，一头浓密的金发，一双淡蓝色的冷眼睛。他带着挑衅的姿态甩掉外衣，双手插进裤袋，直挺挺地立着，直等到欢呼平息下去才开口：
-
-===Original===
-“Go ahead and yell. It’s easy as hell to cheer here in the gym; but what are you going to do Saturday afternoon?”
-
-===Chinese===
-“喊吧，尽管喊。在体育馆里喊两嗓子，容易得要死；可到星期六下午，你们打算干什么？”
-
-===Original===
-His voice was sharp with sarcasm, and to the shouts of “Yell! Fight!” that came from all over the gymnasium, he answered, “Yeah, maybe﻿—maybe.” He shifted his position, stepping toward the front of the platform, thrusting his hands deeper into his pockets.
-
-===Chinese===
-他的嗓音尖利，满是讥诮；体育馆四面八方涌来“喊呀！拼呀！”的喊声，他只应了一句：“是啊，也许——也许。”他换了个姿势，朝台前跨出一步，双手往裤袋里插得更深。
-
-===Original===
-“I’ve seen a lot of football games, and I’ve seen lots of rooters, but this is the goddamndest gang of yellow-bellied quitters that I’ve ever seen. What happened last Saturday when we were behind? I’m asking you; what happened? You quit! Quit like a bunch of whipped curs. God! you’re yellow, yellow as hell. But the team went on fighting﻿—and it won, won in spite of you, won for a bunch of yellow pups. And why? Because the team’s got guts. And when it was all over, you cheered and howled and serpentined and felt big as hell. Lord Almighty! you acted as if you’d done something.”
-
-===Chinese===
-“橄榄球赛我见得多了，看台上呐喊助威的我也见得多了，可你们这帮家伙，是我见过的最他妈没种、最爱撂挑子的一群孬种。上星期六咱们落后的时候，出了什么事？我问你们；到底出了什么事？你们撂了挑子！像一帮被打怕了的癞皮狗似的撂了挑子。天哪！你们这些胆小鬼，胆小得没治了。可球队照样在拼——而且赢了，不顾你们赢的，替一帮胆小的狗崽子赢的。为什么？因为球队有种。等到一切收了场，你们倒又欢呼、又吼叫、又拉起长蛇阵扭了个痛快，觉得自己了不起得要命。全能的主啊！瞧你们那副样子，倒像真立了什么大功似的。”
-
-===Original===
-His right hand came out of his pocket with a jerk, and he extended a fighting, clenched fist toward his breathless audience. “I’ll tell you something,” he said slowly, viciously; “the team can’t win alone day after tomorrow. *It can’t win alone!* You’ve got to fight. Damn it! *You’ve got to fight!* Raleigh’s good, damn good; it hasn’t lost a game this season﻿—and we’ve got to win, *win*! Do you hear? We’ve got to win! And there’s only one way that we can win, and that’s with every man back of the team. Every goddamned mother’s son of you. The team’s good, but it can’t win unless you fight﻿—*fight*!”
-
-===Chinese===
-他的右手猛地从裤袋里抽了出来，朝屏息无声的听众伸出一只攥紧的、好斗的拳头。“我告诉你们一件事，”他说得又慢又狠；“后天，球队孤军奋战是赢不了的。*它孤军奋战是赢不了的！*你们得去拼。妈的！*你们必须去拼！*罗利很强，强得要命；这个赛季它一场都没输——而我们必须赢，*赢*！听见没有？我们必须赢！我们要赢，只有一条路：每一个人都站在球队身后撑腰。你们中间每一个人，他妈的一个都不能少。球队是好，可你们不拼，它就赢不了——*拼*！”
-
-===Original===
-Suddenly his voice grew softer, almost gentle. He held out both hands to the boys, who had become so tense that they had forgotten to smoke. “We’ve got to win, fellows, for old Sanford. Are you back of us?”
-
-===Chinese===
-突然，他的嗓音柔和了下来，几乎带着温情。他向男孩们伸出双手——他们早已紧张得忘了抽烟。“咱们必须赢，伙计们，为了老桑福德。你们给我们撑腰吗？”
-
-===Original===
-“Yes!” The tension shattered into a thousand yells. The boys leaped on the chairs and shouted until they could shout no more. When Gifford called for “a regular cheer for Jack Price” and then one for the team﻿—“Make it the biggest you ever gave”﻿—they could respond with only a hoarse croak.
-
-===Chinese===
-“愿意！”满场紧绷的张力哗然碎作千百声呐喊。男孩们跳上椅子，喊到再也喊不动为止。等到吉福德号召“给杰克·普赖斯来一支正彩”、接着再给球队来一支——“喊出你们从来没有过的大动静”——他们能回应的，只剩一声嘶哑的嘎叫。
-
-===Original===
-Finally the hymn was sung﻿—at least, the boys tried loyally to sing it﻿—and they stood silent and almost reverent as the team filed out of the gymnasium.
-
-===Chinese===
-最后，圣歌也唱了——至少，男孩们忠心耿耿地试着唱了——球队鱼贯走出体育馆时，他们肃立无言，近乎虔敬。
-
-===Original===
-Hugh walked back to Surrey Hall with several men. No one said a word except a quiet good night as they parted. Carl was in the room when he arrived. He sank into a chair and was silent for a few minutes.
-
-===Chinese===
-休同几个人一路走回萨里楼。分手时除了轻轻道一声晚安，谁也没有说话。他回到房里时，卡尔已经在屋里。他一屁股陷进椅子，好几分钟没有作声。
-
-===Original===
-Finally he said in a happy whisper, “Wasn’t it wonderful, Carl?”
-
-===Chinese===
-末了，他喜不自胜地悄声说：“简直妙极了，卡尔，是不是？”
-
-===Original===
-“Un-huh. Damn good.”
-
-===Chinese===
-“嗯呐。真他妈棒。”
-
-===Original===
-“Gosh, I hope we win. We’ve *got* to!”
-
-===Chinese===
-“天哪，真希望咱们能赢。咱们*非*赢不可！”
-
-===Original===
-Carl looked up, his cheeks redder than usual, his eyes glittering. “God, yes!” he breathed piously.
-
-===Chinese===
-卡尔抬起头来，脸颊比平时更红，眼睛闪闪发亮。“上帝啊，是啊！”他像做祷告似的低声说。
-
 ## V / 第五章
 
 ===Original===
@@ -1928,6 +1686,248 @@ That talk was returning to Hugh repeatedly. He wondered if Sanford had changed s
 
 ===Chinese===
 那场谈话一次又一次地回到休的心头。他纳闷：究竟是桑福德在父亲那个年代之后变了样，还是父亲压根儿忘了大学是什么光景。样样事情似乎都同他被灌输的那番指望那么不一样。也许只是他自己太娇气，而有些同学也并不像他想的那样粗野。
+
+## IX / 第九章
+
+===Original===
+Hugh was by no means continuously depressed; as a matter of fact, most of the time he was agog with delight, especially over the rallies that were occurring with increasing frequency as the football season progressed. Sometimes the rallies were carefully prepared ceremonies held in the gymnasium; sometimes they were entirely spontaneous.
+
+===Chinese===
+休的心情绝没有一直低落下去；说实在的，他大部分时间都欢喜得心痒难耐，尤其是对那一场场助威大会（rallies）——随着橄榄球赛季的推进，它们开得一次比一次勤。这些大会有时是在体育馆里精心筹备的仪式，有时又完全是自发的。
+
+===Original===
+A group of men would rush out of a dormitory or fraternity house yelling, “Peerade, peerade!” Instantly everyone within hearing would drop his books﻿—or his cards﻿—and rush to the yelling group, which would line up in fours and begin circling the campus, the line ever getting longer as more men came running out of the dormitories and fraternity houses. On, on they would go, arm in arm, dancing, singing Sanford songs, past every dormitory on the campus, past every fraternity house﻿—pausing occasionally to give a cheer, always, however, keeping one goal in mind, the fraternity house where the team lived during the football season. Then when the cheerleaders and the team were heading the procession, the mob would make for the football field, with the cry of “Wood, freshmen, wood!” ringing down the line.
+
+===Chinese===
+常常会有那么一群人，从哪栋宿舍楼或兄弟会宅子里冲出来，高喊着“游行喽！游行喽！”顷刻之间，凡是听得见的人都会丢下手里的书——或者牌——朝喊声奔去；那群人便四人一排排好队伍，开始绕着校园行进，随着宿舍楼和兄弟会宅子里不断有人跑出来，队伍越拉越长。他们就这么走下去，走下去，臂挽着臂，边舞边唱着桑福德的歌，走过校园里的每一栋宿舍楼，走过每一座兄弟会宅子——时不时停下来喊上一通欢呼，心里却始终惦着同一个目标，也就是橄榄球赛季期间球队住的那座兄弟会宅子。等到啦啦队长们和球队领头走在队伍前头，人群便朝橄榄球场进发，“柴火，新生们，柴火！”的喊声顺着队伍一路传下去。
+
+===Original===
+Hugh was always one of the first freshmen to break from the line in his eagerness to get wood. In an incredibly short time he and his classmates had found a large quantity of old lumber, empty boxes, rotten planks, and not very rotten gates. When a light was applied to the clumsy pile of wood, the flames leaped up quickly﻿—someone always seemed to have a supply of kerosene ready﻿—and revealed the excited upper-classmen sitting on the bleachers.
+
+===Chinese===
+抢柴火的时候，休总是最先脱队的几个新生之一。在短得叫人难以置信的时间里，他和同学们就搜罗来一大堆旧木料、空箱子、烂木板，还有不算太烂的栅栏门。火苗一触到那堆笨重的柴垛，火头便腾地蹿起——总好像有谁早就备下了一桶煤油——照出看台上坐得兴奋不已的高年级学生。
+
+===Original===
+“Dance, freshmen, dance!”
+
+===Chinese===
+“跳起来，新生们，跳起来！”
+
+===Original===
+Then the freshmen danced around the fire, holding hands and spreading into an ever widening circle as the fire crackled and the flames leaped upward. Slowly, almost impressively, the upper-classmen chanted:
+
+===Chinese===
+于是新生们手拉着手，围着火堆跳起舞来；柴火噼啪作响，火苗向上蹿腾，他们的圈子越扩越大。高年级学生缓缓地、近乎肃穆地吟唱起来：
+
+===Original===
+> “Round the fire, the freshmen go,
+ 
+
+ Freshmen go,
+ 
+
+ Freshmen go;
+ 
+
+ Round the fire the freshmen go
+ 
+
+ To cheer Sanford.”
+
+===Chinese===
+> “绕着篝火，新生走，
+ 
+
+ 新生走，
+ 
+
+ 新生走；
+ 
+
+ 绕着篝火新生走
+ 
+
+ 为桑福德欢呼。”
+
+===Original===
+The song had a dozen stanzas, only the last line of each being different. The freshmen danced until the last verse was sung, which ended with the Sanford cheer:
+
+===Chinese===
+这首歌共有十二段，每段只有末一行不同。新生们一直跳到最后一遍唱完，那一段以桑福德的欢呼收尾：
+
+===Original===
+> “Closer now the freshmen go,
+ 
+
+ Freshmen go,
+ 
+
+ Freshmen go;
+ 
+
+ Closer now the freshmen go
+ 
+
+ To cheer﻿—
+
+> *Sanford!*
+ 
+ 
+
+ Sanford! Rah, rah!
+ 
+
+ Sanford! Sanford!
+ 
+
+ San﻿—San﻿—San﻿—
+ 
+
+ San﻿—ford, San﻿—ford﻿—San﻿—*ford*!”
+
+===Chinese===
+> “越凑越近，新生走，
+ 
+
+ 新生走，
+ 
+
+ 新生走；
+ 
+
+ 越凑越近新生走
+ 
+
+ 来欢呼——
+
+> *桑福德！*
+ 
+ 
+
+ 桑福德！啦，啦！
+ 
+
+ 桑福德！桑福德！
+ 
+
+ 桑——桑——桑——
+ 
+
+ 桑——福德，桑——福德——桑——*福德*！”
+
+===Original===
+While the upper-classmen were singing the last stanza the freshmen slowly closed in on the dying fire. At the first word of the cheer, they stopped, turned toward the grand stand, and joined the cheering. That over, they broke and ran for the bleachers, scrambling up the wooden stands, shoving each other out of the way, laughing and shouting.
+
+===Chinese===
+高年级学生唱最后一段的时候，新生们朝着渐渐熄灭的火堆慢慢围拢过去。欢呼的第一个字一出口，他们便停下脚步，转向大看台，跟着喝彩起来。那一通完了，他们一哄而散，朝看台奔去，手脚并用地爬上木头看台，你推我搡，又笑又喊。
+
+===Original===
+The football captain usually made a short and very awkward speech, which was madly applauded; perhaps the coach said a few words; two or three cheers were given; and finally everyone rose, took off his hat if he wore one﻿—nearly everyone but the freshmen went bareheaded﻿—and sang the college hymn, simply and religiously. Then the crowd broke, straggling in groups across the campus, chatting, singing, shouting to each other. Suddenly lights began to flash in the dormitory windows. In less than an hour after the first cry of “Peerade!” the men were back in their rooms, once more studying, talking, or playing cards.
+
+===Chinese===
+橄榄球队队长照例来一篇简短而十分笨拙的讲话，博得疯狂的掌声；教练或许也说上几句；再喊上两三通欢呼；最后全体起立，戴帽子的——除了新生，几乎人人光着脑袋——把帽子摘下，朴素而虔敬地唱起学院圣歌。随后人群散开，三三两两、零零落落地穿过校园，一路聊天、唱歌、彼此喊话。蓦然间，宿舍楼的窗户里灯光一盏接一盏亮了起来。从第一声“游行喽！”喊响算起，不出一个钟头，大家已经回到各自的房里，重新念书的念书，聊天的聊天，打牌的打牌。
+
+===Original===
+It was the smoker rallies, though, that Hugh found the most thrilling, especially the last one before the final game of the season, the “big game” with Raleigh College. There were 1123 students in Sanford, and more than 1000 were at the rally. A rough platform had been built at one end of the gymnasium. On one side of it sat the band, on the other side the Glee Club﻿—and before it the mass of students, smoking cigarettes, corncob pipes, and, occasionally, a cigar. The “smokes” had been furnished free by a local tobacconist; so everybody smoked violently and too much. In half an hour it was almost impossible to see the ceiling through the dull blue haze, and the men in the rear of the gymnasium saw the speakers on the platform dimly through a wavering mist.
+
+===Chinese===
+不过，最让休觉得惊心动魄的，还是“烟会”助威大会（smoker rallies），尤其是赛季最后一场比赛——同罗利学院（Raleigh College）的“大赛”——之前的那最后一次。桑福德共有 1123 名学生，到会的超过 1000 人。体育馆的一端搭起了一座粗陋的主席台。台的一侧坐着乐队，另一侧坐着男声合唱团（Glee Club）——台前则是黑压压的一大片学生，抽着香烟、玉米芯烟斗，偶尔还有人抽一支雪茄。“烟”是镇上一家烟商免费供应的；于是人人抽得起劲，抽过了量。不到半个钟头，暗蓝色的烟霭已浓得几乎望不见天花板，体育馆后排的人看台上的演讲者，得透过一层晃动的烟雾，只见影影绰绰的影子。
+
+===Original===
+The band played various Sanford songs, and everybody sang. Occasionally Wayne Gifford, the cheerleader, leaped upon the platform, raised a megaphone to his mouth, and shouted, “A regular cheer for Sanford﻿—a regular cheer for Sanford.” Then he lifted his arms above his head, flinging the megaphone aside with the same motion, and waited tense and rigid until the students were on their feet. Suddenly he turned into a mad dervish, twisting, bending, gesticulating, leaping, running back and forth across the platform, shouting, and finally throwing his hands above his head and springing high into the air at the concluding “San﻿—*ford*!”
+
+===Chinese===
+乐队奏起一支又一支桑福德的歌，人人放声齐唱。啦啦队长韦恩·吉福德（Wayne Gifford）时不时跃上主席台，举起扩音喇叭喊道：“给桑福德来一支正彩——给桑福德来一支正彩。”随即双臂举过头顶，顺势把喇叭甩向一旁，绷紧了身子直挺挺地候着，直到学生们全体起立。刹那间，他化作一个疯魔的旋转托钵僧，拧腰、屈身、比画、腾跃，在台上来回疾走，高声呐喊，末了随着收尾那声“桑——*福德*！”双手抛过头顶，高高蹦起。
+
+===Original===
+The Glee Club sang to mad applause; a tenor twanged a ukulele and moaned various blues; a popular professor told stories, some of them funny, most of them slightly off color; a former cheerleader told of the triumphs of former Sanford teams﻿—and the atmosphere grew denser and denser, bluer and bluer, as the smoke wreathed upward. The thousand boys leaned intently forward, occasionally jumping to their feet to shout and cheer, and then sinking back into their chairs, tense and excited. As each speaker mounted the platform they shouted: “Off with your coat! Off with your coat!” And the speakers, even the professor, had to shed their coats before they were permitted to say a word.
+
+===Chinese===
+男声合唱团的演唱博得狂热的掌声；一位男高音拨响尤克里里，呜呜咽咽地唱了几段布鲁斯；一位广得人心的教授讲了几个故事，有的好笑，多数稍稍带了点颜色；一位前任啦啦队长历数历届桑福德球队的赫赫战功——烟雾袅袅上升，空气越来越浓，越来越蓝。上千个男孩全神贯注地前倾着身子，不时跳起来喊叫喝彩，随即又跌回椅中，绷得紧紧的，亢奋不已。每逢有人登台演讲，他们便齐声大喊：“脱掉外衣！脱掉外衣！”于是演讲的人，连教授也在内，都得先把外衣脱了，才被允许开口说一个字。
+
+===Original===
+When the team entered, bedlam broke loose. Every student stood on his chair, waved his arms, slapped his neighbor on the back or hugged him wildly, threw his hat in the air, if he had one﻿—and, so great was his training, keeping an eye on the cheerleader, who was on the platform going through a series of indescribable contortions. Suddenly he straightened up, held his hands above his head again, and shouted through his megaphone: “A regular cheer for the team﻿—a regular cheer for the team. Make it big﻿—*big*! Ready﻿—!” Away whirled the megaphone, and he went through exactly the same performance that he had used before in conducting the regular cheer. Gifford looked like an inspired madman, but he knew exactly what he was doing. The students cheered lustily, so lustily that some of them were hoarse the next day. They continued to yell after the cheer was completed, ceasing only when Gifford signaled for silence.
+
+===Chinese===
+球队一进场，全场顿时闹翻了天。每个学生都站到椅子上，挥舞手臂，拍邻座的背，或是忘情地搂住他，把帽子抛向空中——如果头上有帽子的话——同时，到底是训练有素，谁都不忘盯住台上的啦啦队长，他正在那里做出一连串难以言状的扭曲动作。突然，他直起身来，重新把双手举过头顶，对着喇叭喊道：“给球队来一支正彩——给球队来一支正彩。喊响亮些——*响亮*！预备——！”喇叭嗖地飞开，他又分毫不差地把方才指挥正彩的那一套从头演了一遍。吉福德看上去像个神灵附体的疯子，可他对自己在做什么知道得一清二楚。学生们纵情欢呼，卖力到第二天有些人嗓子都哑了。欢呼结束后喊声仍不停歇，直到吉福德示意肃静，才渐渐止住。
+
+===Original===
+Then there were speeches by each member of the team, all enthusiastically applauded, and finally the speech of the evening, that of the coach, Jack Price. He was a big, compactly built man with regular features, heavy blond hair, and pale, cold blue eyes. He threw off his coat with a belligerent gesture, stuck his hands into his trousers pockets, and waited rigidly until the cheering had subsided. Then he began:
+
+===Chinese===
+接着，球队的每名队员都讲了话，个个博得热烈的掌声；最后是当晚压轴的讲话——教练杰克·普赖斯（Jack Price）的演讲。他生得高大敦实，五官端正，一头浓密的金发，一双淡蓝色的冷眼睛。他带着挑衅的姿态甩掉外衣，双手插进裤袋，直挺挺地立着，直等到欢呼平息下去才开口：
+
+===Original===
+“Go ahead and yell. It’s easy as hell to cheer here in the gym; but what are you going to do Saturday afternoon?”
+
+===Chinese===
+“喊吧，尽管喊。在体育馆里喊两嗓子，容易得要死；可到星期六下午，你们打算干什么？”
+
+===Original===
+His voice was sharp with sarcasm, and to the shouts of “Yell! Fight!” that came from all over the gymnasium, he answered, “Yeah, maybe﻿—maybe.” He shifted his position, stepping toward the front of the platform, thrusting his hands deeper into his pockets.
+
+===Chinese===
+他的嗓音尖利，满是讥诮；体育馆四面八方涌来“喊呀！拼呀！”的喊声，他只应了一句：“是啊，也许——也许。”他换了个姿势，朝台前跨出一步，双手往裤袋里插得更深。
+
+===Original===
+“I’ve seen a lot of football games, and I’ve seen lots of rooters, but this is the goddamndest gang of yellow-bellied quitters that I’ve ever seen. What happened last Saturday when we were behind? I’m asking you; what happened? You quit! Quit like a bunch of whipped curs. God! you’re yellow, yellow as hell. But the team went on fighting﻿—and it won, won in spite of you, won for a bunch of yellow pups. And why? Because the team’s got guts. And when it was all over, you cheered and howled and serpentined and felt big as hell. Lord Almighty! you acted as if you’d done something.”
+
+===Chinese===
+“橄榄球赛我见得多了，看台上呐喊助威的我也见得多了，可你们这帮家伙，是我见过的最他妈没种、最爱撂挑子的一群孬种。上星期六咱们落后的时候，出了什么事？我问你们；到底出了什么事？你们撂了挑子！像一帮被打怕了的癞皮狗似的撂了挑子。天哪！你们这些胆小鬼，胆小得没治了。可球队照样在拼——而且赢了，不顾你们赢的，替一帮胆小的狗崽子赢的。为什么？因为球队有种。等到一切收了场，你们倒又欢呼、又吼叫、又拉起长蛇阵扭了个痛快，觉得自己了不起得要命。全能的主啊！瞧你们那副样子，倒像真立了什么大功似的。”
+
+===Original===
+His right hand came out of his pocket with a jerk, and he extended a fighting, clenched fist toward his breathless audience. “I’ll tell you something,” he said slowly, viciously; “the team can’t win alone day after tomorrow. *It can’t win alone!* You’ve got to fight. Damn it! *You’ve got to fight!* Raleigh’s good, damn good; it hasn’t lost a game this season﻿—and we’ve got to win, *win*! Do you hear? We’ve got to win! And there’s only one way that we can win, and that’s with every man back of the team. Every goddamned mother’s son of you. The team’s good, but it can’t win unless you fight﻿—*fight*!”
+
+===Chinese===
+他的右手猛地从裤袋里抽了出来，朝屏息无声的听众伸出一只攥紧的、好斗的拳头。“我告诉你们一件事，”他说得又慢又狠；“后天，球队孤军奋战是赢不了的。*它孤军奋战是赢不了的！*你们得去拼。妈的！*你们必须去拼！*罗利很强，强得要命；这个赛季它一场都没输——而我们必须赢，*赢*！听见没有？我们必须赢！我们要赢，只有一条路：每一个人都站在球队身后撑腰。你们中间每一个人，他妈的一个都不能少。球队是好，可你们不拼，它就赢不了——*拼*！”
+
+===Original===
+Suddenly his voice grew softer, almost gentle. He held out both hands to the boys, who had become so tense that they had forgotten to smoke. “We’ve got to win, fellows, for old Sanford. Are you back of us?”
+
+===Chinese===
+突然，他的嗓音柔和了下来，几乎带着温情。他向男孩们伸出双手——他们早已紧张得忘了抽烟。“咱们必须赢，伙计们，为了老桑福德。你们给我们撑腰吗？”
+
+===Original===
+“Yes!” The tension shattered into a thousand yells. The boys leaped on the chairs and shouted until they could shout no more. When Gifford called for “a regular cheer for Jack Price” and then one for the team﻿—“Make it the biggest you ever gave”﻿—they could respond with only a hoarse croak.
+
+===Chinese===
+“愿意！”满场紧绷的张力哗然碎作千百声呐喊。男孩们跳上椅子，喊到再也喊不动为止。等到吉福德号召“给杰克·普赖斯来一支正彩”、接着再给球队来一支——“喊出你们从来没有过的大动静”——他们能回应的，只剩一声嘶哑的嘎叫。
+
+===Original===
+Finally the hymn was sung﻿—at least, the boys tried loyally to sing it﻿—and they stood silent and almost reverent as the team filed out of the gymnasium.
+
+===Chinese===
+最后，圣歌也唱了——至少，男孩们忠心耿耿地试着唱了——球队鱼贯走出体育馆时，他们肃立无言，近乎虔敬。
+
+===Original===
+Hugh walked back to Surrey Hall with several men. No one said a word except a quiet good night as they parted. Carl was in the room when he arrived. He sank into a chair and was silent for a few minutes.
+
+===Chinese===
+休同几个人一路走回萨里楼。分手时除了轻轻道一声晚安，谁也没有说话。他回到房里时，卡尔已经在屋里。他一屁股陷进椅子，好几分钟没有作声。
+
+===Original===
+Finally he said in a happy whisper, “Wasn’t it wonderful, Carl?”
+
+===Chinese===
+末了，他喜不自胜地悄声说：“简直妙极了，卡尔，是不是？”
+
+===Original===
+“Un-huh. Damn good.”
+
+===Chinese===
+“嗯呐。真他妈棒。”
+
+===Original===
+“Gosh, I hope we win. We’ve *got* to!”
+
+===Chinese===
+“天哪，真希望咱们能赢。咱们*非*赢不可！”
+
+===Original===
+Carl looked up, his cheeks redder than usual, his eyes glittering. “God, yes!” he breathed piously.
+
+===Chinese===
+卡尔抬起头来，脸颊比平时更红，眼睛闪闪发亮。“上帝啊，是啊！”他像做祷告似的低声说。
 
 ## X / 第十章
 
@@ -4141,272 +4141,6 @@ Once in bed, he rolled over on his stomach and buried his face in the pillow. �
 ===Chinese===
 一上床，他就翻过身俯卧着，把脸埋进枕头里。“上帝！”他低声唤道。“上帝！”
 
-## XIX / 第十九章
-
-===Original===
-Hugh found real happiness in Norry Parker’s companionship, and such men as Burbank and Winsor were giving him a more robust but no less pleasant friendship. They were earnest youths, eager and alive, curious about the world, reading, discussing all sorts of topics vigorously, and yet far more of the earth earthy than Parker, who was so mystical and dreamy that constant association with him would have been something of a strain.
-
-===Chinese===
-与诺里·帕克（Norry Parker）作伴，休找到了真正的快乐；而伯班克（Burbank）、温瑟（Winsor）这班人给他的友谊则更为粗犷健旺，却也一样叫人愉快。他们都是诚挚的青年，热切而富有生气，对世界满怀好奇，读书，起劲地讨论各种话题；只是比起帕克来，他们要食人间烟火得多——帕克这人太神秘、太爱梦想，若同他终日厮守，倒有点叫人吃不消。
-
-===Original===
-For a time life seemed to settle down into a pleasant groove of studies that took not too much time, movies, concerts, an occasional play by the Dramatic Society, perhaps a slumming party to a dance in Hastings Saturday nights, bull sessions, long talks with Henley in his office or at his home, running on the track, and some reading.
-
-===Chinese===
-有一段日子，生活似乎安顿进了一条惬意的轨道：花不了太多工夫的功课，电影，音乐会，间或看一场戏剧社的戏，星期六晚上也许结伙到黑斯廷斯的舞会上去“猎奇”，开“闲扯会”，到亨利（Henley）的办公室或他家里去长谈，到跑道上跑跑步，再读些书。
-
-===Original===
-For a week or two life was lifted out of the groove by a professor’s daughter. Burbank introduced Hugh to her, and at first he was attracted by her calm dignity. He called three times and then gave her up in despair. Her dignity hid an utterly blank mind. She was as uninteresting as her father, and he had the reputation, well deserved, of being the dullest lecturer on the campus.
-
-===Chinese===
-有一位教授的女儿，把生活提出了这条轨道一两个星期。伯班克把她介绍给休，起初她那端凝的气度很吸引他。他登门拜访了三次，便绝望地放弃了。她的气度底下，藏着一颗彻底空空如也的脑袋。她跟她父亲一样乏味，而她父亲在全院是公认最没劲的讲课人——这名声名副其实。
-
-===Original===
-Only one event disturbed the pleasant calm of Hugh’s life after his argument with Tucker. He did not attend Prom because he knew no girl whom he cared to ask; he failed again to make his letter and took his failure philosophically; and he received a note from Janet Harton telling him that she was engaged to “the most wonderful man in the world”﻿—and he didn’t give a hoot if she was.
-
-===Chinese===
-同塔克（Tucker）那场争论之后，只有一件事搅扰了休平静惬意的生活。他没有去参加正式舞会，因为他认识不出一位想邀请的姑娘；他又一次没能挣得校队字徽，对失败也泰然处之；他还收到珍妮特·哈顿的一张便条，说她跟“世上最了不起的男人”订了婚——她订不订婚，他才懒得管呢。
-
-===Original===
-Just after Easter vacation the Nu Deltas gave their annual house dance. Hugh looked forward to it with considerable pleasure. True, he was not “dragging a woman,” but several of the brothers were going “stag”; so he felt completely at ease.
-
-===Chinese===
-复活节假期刚过，“纽德尔塔”就举办了他们一年一度的“宅舞会”。休满怀兴致地盼着它。不错，他不是“带女伴”去的，可好几位兄弟也打算“打光棍”出席；于是他心里全然自在。
-
-===Original===
-The freshmen were put to work cleaning the house, the curtains were sent to the laundry, bedroom closets and dresser drawers were emptied of anything the girls might find too interesting, and an enormously expensive orchestra was imported from New York. Finally a number of young alumni, the four patronesses, and the girls appeared.
-
-===Chinese===
-新生们被派去打扫宅子，窗帘送了洗衣店，卧室的衣柜和五斗柜抽屉里凡是姑娘们可能觉得太有意思的东西都清了空，还从纽约请来一支贵得吓人的乐队。末了，一批年轻的校友、四位女主宾（patronesses）和姑娘们陆续到了。
-
-===Original===
-Getting dressed for the dance was a real event in Hugh’s life. He had worn evening clothes only a few times before, but those occasions, fraternity banquets and glee club concerts, were, he felt, relatively unimportant. The dance, however, was different, and he felt that he must look his best, his very “smoothest.” He was a rare undergraduate; he owned everything necessary to wear to an evening function﻿—at least, everything an undergraduate considered necessary. He did not own a dress-suit, and he would have had no use for it if he had; only tuxedos were worn.
-
-===Chinese===
-为舞会穿戴起来，在休的一生中是件了不得的大事。他以前只穿过几回晚礼服，但那些场合——兄弟会的宴会和男声合唱团的音乐会——他总觉得无关紧要。这场舞会却不同，他觉得自己必须拿出最好的模样，顶“光鲜”的模样。他是本科生中少见的人物：晚间社交所需穿戴的行头他一应俱全——至少，本科生认为必要的东西他样样都有。他没有燕尾服，就算有也没用处；这种场合只穿无尾礼服（tuxedo）。
-
-===Original===
-He dressed with great care, tying and retying his tie until it was knotted perfectly. When at last he drew on his jacket, he looked himself over in the mirror with considerable satisfaction. He knew that he was dressed right.
-
-===Chinese===
-他穿衣装束得极为经心，领带系了又解、解了又系，直到结得十全十美。最后他套上外衣，对着镜子把自己上上下下打量一番，相当满意。他知道，自己穿对了。
-
-===Original===
-It hardly entered his mind that he was an exceedingly good-looking young man. Vanity was not one of his faults. But he had good reason to be pleased with the image he was examining for any sartorial defects. He had brushed his sandy brown hair until it shone; his shave had left his slender cheeks almost as smooth as a girl’s; his blue eyes were very bright and clear; and the black suit emphasized his blond cleanness: it was a wholesome-looking, attractive youth who finally pulled on his topcoat and started happily across the campus for the Nu Delta house.
-
-===Chinese===
-他几乎从未想过，自己是个出奇英俊的青年。爱慕虚荣不在他的毛病之列。不过，对着镜中那具正受他检视、查找衣冠破绽的形象，他确实有理由满意。他把沙棕色的头发刷得发亮；脸剃得干干净净，瘦削的面颊几乎同姑娘的一样光滑；蓝眼睛湛亮清澈；黑色礼服又衬出他金发白肤的干净：末了披上大衣、快快活活穿过校园往“纽德尔塔”宅子去的，就是这么一个看上去健爽讨喜的青年。
-
-===Original===
-The dance was just starting when he arrived. The patronesses were in the library, a small room off the living-room. Hugh learned later that six men had been delegated to keep the patronesses in the library and adequately entertained. The men worked in shifts, and although the dance lasted until three the next morning, not a patroness got a chance to wander unchaperoned around the house.
-
-===Chinese===
-他到的时候，舞会刚刚开始。女主宾们都在图书室里——起居室旁边的一个小间。休后来才知道，有六个人受命专门把女主宾们陪在图书室里，殷勤款待。他们轮班当值，因此尽管舞会开到第二天凌晨三点，哪一位女主宾也没得到机会在宅子里无人陪伴地乱逛。
-
-===Original===
-The living-room of the Nu Delta house was so large that it was unnecessary to use the dining-room for a dance. Therefore, most of the big chairs and divans had been moved into the dining-room﻿—and the dining-room was dark.
-
-===Chinese===
-“纽德尔塔”宅子的起居室很大，用不着再把饭厅腾出来跳舞。于是，大部分大扶手椅和长沙发都搬进了饭厅——而饭厅里黑着灯。
-
-===Original===
-Hugh permitted himself to be presented to the patronesses, mumbled a few polite words, and then joined the stag line, waiting for a chance to cut in. Presently a couple moved slowly by, so slowly that they did not seem to move at all. The girl was Hester Sheville, and Hugh had been introduced to her in the afternoon. Despite rather uneven features and red hair, she was almost pretty; and in her green evening gown, which was cut daringly low, she was flashing and attractive.
-
-===Chinese===
-休由着人把自己引见给女主宾们，含含糊糊说了几句客气话，便加入了“光棍”行列，等着机会插进哪一对舞伴中去。不多时，一对舞伴缓缓挪过，慢得几乎看不出在动。姑娘是海斯特·谢维尔（Hester Sheville），下午休已被介绍给她。尽管五官不太端正、又是红头发，她也算得上标致；一身绿色晚礼服，领口开得泼辣地低，整个人光艳照人，惹人注目。
-
-===Original===
-Hugh stepped forward and tapped her partner on the shoulder. The brother released her with a grimace at Hugh, and Hester, without a word, put her right hand in Hugh’s left and slipped her left arm around his neck. They danced in silence for a time, bodies pressed close together, swaying in place, hardly advancing. Presently, however, Hester drew her head back and spoke.
-
-===Chinese===
-休上前拍了拍她舞伴的肩膀。那位兄弟朝休做了个苦脸，把她放开了。海斯特一言不发，右手递进休的左手，左臂环上他的脖颈。两人默默跳了一会儿，身子紧贴，原地摇荡，几乎不往前进。不过过了一会儿，海斯特把头往后一仰，开口说话了。
-
-===Original===
-“Hot stuff, isn’t it?” she asked lazily.
-
-===Chinese===
-“带劲，是吧？”她懒洋洋地问。
-
-===Original===
-Hugh was startled. Her breath was redolent of whisky.
-
-===Chinese===
-休吓了一跳。她呼吸里泛着威士忌的气味。
-
-===Original===
-“Sure is,” he replied and executed a difficult step, the girl following him without the slightest difficulty. She danced remarkably, but he was glad when he was tapped on the shoulder and another brother claimed Hester. The whisky breath had repelled him.
-
-===Chinese===
-“可不。”他答道，同时使出一串繁难的舞步，姑娘跟得毫不费力。她舞跳得出奇地好，可是等有人拍了拍他的肩、另一位兄弟把海斯特接过去时，他还是高兴的。那股威士忌的口气叫他生厌。
-
-===Original===
-As the evening wore on he danced with a good many girls who had whisky breaths. One girl clung to him as they danced and whispered, “Hold me up, kid; I’m ginned.” He had to rush a third, a dainty blond child, to the porch railing. She wasn’t a pretty sight as she vomited into the garden; nor did Hugh find her gasped comment, “The seas are rough tonight,” amusing. Another girl went sound asleep in a chair and had to be carried upstairs and put to bed.
-
-===Chinese===
-随着夜晚渐渐深了，他同好些满口威士忌气的姑娘跳了舞。有一个姑娘边跳边紧紧挂在他身上，悄声说：“扶着我点儿，小哥儿；我金酒喝多了。”还有一个娇小金发、孩子似的姑娘，他只得赶紧把她搀到游廊栏杆边。她朝花园里呕吐的那副样子可不好看；她喘着气说出的那句“今晚海上风浪真大”，休也不觉得有什么可笑。又一个姑娘在椅子里睡得死沉，只好被人抬上楼去放倒在床上。
-
-===Original===
-A number of the brothers were hilarious; a few had drunk too much and were sick; one had a “crying jag.” There were men there, however, who were not drinking at all, and they were making gallant efforts to keep the sober girls away from the less sober girls and the inebriated brothers.
-
-===Chinese===
-好几位兄弟乐得忘乎所以；有几个喝多了，吐了；还有一个发起了“哭酒疯”。不过也有滴酒不沾的人在场，他们正英勇地尽力把清醒的姑娘们同不那么清醒的姑娘以及醉醺醺的兄弟们隔开。
-
-===Original===
-Hugh was not drinking. The idea of drinking at a dance was offensive to him; he thought it insulting to the girls. The fact that some of the girls were drinking horrified him. He didn’t mind their smoking﻿—well, not very much; but drinking? That was going altogether too far.
-
-===Chinese===
-休没有喝酒。在舞会上喝酒这个念头本身就叫他反感；他觉得那是对姑娘们的侮辱。有些姑娘居然也在喝，这个事实叫他骇然。她们抽烟他倒不介意——唔，不算太介意；可是喝酒？那就太出格了。
-
-===Original===
-About midnight he danced again with Hester Sheville, not because he wanted to but because she had insisted. He had been standing gloomily in the doorway watching the bacchanalian scene, listening to the tom-tom of the drums when she came up to him.
-
-===Chinese===
-午夜时分，他又同海斯特·谢维尔跳了一回舞，不是他想跳，是她非缠着不可。他正郁郁地站在门口，望着那酒神祭一般狂欢的场面，听着鼓“咚咚”的闷响，她朝他走了过来。
-
-===Original===
-“I wanta dance,” she said huskily. “I wanta dance with you﻿—you﻿—you blond beast.” Seeing no way to decline to dance with the half-drunk girl, he put his arm around her and started off. Hester’s tongue was no longer in control, but her feet followed his unerringly. When the music stopped, she whispered, “Take me﻿—ta-take me to th’ th’ dining-room.” Wonderingly, Hugh led her across the hall. He had not been in the dining-room since the dance started, and he was amazed and shocked to find half a dozen couples in the big chairs or on the divans in close embrace. He paused, but Hester led him to an empty chair, shoved him clumsily down into it, and then flopped down on his lap.
-
-===Chinese===
-“我要跳舞，”她嗓音沙哑地说。“我要跟你跳——你——你——你这个金发野兽。”同这半醉的姑娘没法推辞，他只得搂住她跳了起来。海斯特的舌头已经不听管束，一双脚却分毫不差地跟着他走。音乐停下时，她悄声说：“带我去——带、带我去那、那个饭厅。”休纳着闷，领她穿过门厅。舞会开始后他还没进过饭厅，一看之下又惊又愕：大扶手椅上、长沙发上，六对男女紧紧搂作一团。他停住脚，海斯特却把他领到一张空椅子前，笨手笨脚把他往里一按，自己一屁股坐到了他腿上。
-
-===Original===
-“Le’s﻿—le’s pet,” she whispered. “I wanna pet.”
-
-===Chinese===
-“咱们——咱们亲热亲热，”她悄声说。“我要亲热。”
-
-===Original===
-Again Hugh smelled the whisky fumes as she put her hot mouth to his and kissed him hungrily. He was angry, angry and humiliated. He tried to get up, to force the girl off of his lap, but she clung tenaciously to him, striving insistently to kiss him on the mouth. Finally Hugh’s anger got the better of his manners; he stood up, the girl hanging to his neck, literally tore her arms off of him, took her by the waist and set her down firmly in the chair.
-
-===Chinese===
-她把滚烫的嘴贴上他的嘴，饥渴地吻他，那股威士忌酒气又扑进休的鼻孔。他愤怒了，又怒又辱。他想站起身，把她从腿上撑开，她却死死缠住他，一个劲儿还要来吻他的嘴。最后，休的怒气压倒了他的礼貌；他站起身，姑娘还挂在他脖子上，他简直是把她两条胳膊硬撕了下来，攥住她的腰，把她稳稳地按回椅子里。
-
-===Original===
-“Sit there,” he said softly, viciously; “sit there.”
-
-===Chinese===
-“坐在那儿，”他轻声说，狠巴巴的，“坐在那儿。”
-
-===Original===
-She began to cry, and he walked rapidly out of the dining-room, his cheeks flaming and his eyes flashing; and the embracing couples paid no attention to him at all. He had to pass the door of the library to get his topcoat﻿—he made up his mind to get out of the “goddamned house”﻿—and was walking quickly by the door when one of the patronesses called to him.
-
-===Chinese===
-她哭了起来。他快步走出饭厅，双颊烧得通红，两眼冒着火光；那些搂作一团的男女压根儿没理会他。去取大衣得经过图书室的门——他已打定主意要离开这“他妈的宅子”——正快步走过门口时，一位女主宾唤住了他。
-
-===Original===
-“Oh, Mr. Carver. Will you come here a minute?”
-
-===Chinese===
-“哦，卡弗先生。请过来一下好吗？”
-
-===Original===
-“Surely, Mrs. Reynolds.” He entered the library and waited before the dowager.
-
-===Chinese===
-“好的，雷诺兹夫人（Mrs. Reynolds）。”他走进图书室，在这位老夫人面前站定恭候。
-
-===Original===
-“I left my wrap upstairs﻿—in Mr. Merrill’s room, I think it is. I am getting a little chilly. Won’t you get it for me?”
-
-===Chinese===
-“我把披肩落在楼上了——我想是在梅里尔（Merrill）先生的房间里。我有点儿冷了。麻烦你去给我拿来，好不好？”
-
-===Original===
-“Of course. It’s in Merrill’s room?”
-
-===Chinese===
-“当然。是在梅里尔的房间里？”
-
-===Original===
-“I think it is. It’s right at the head of the stairs. The wrap’s blue with white fur.”
-
-===Chinese===
-“我想是。就在楼梯口。那件披肩是蓝的，镶着白毛。”
-
-===Original===
-Hugh ran up the stairs, opened Merrill’s door, switched on the lights, and immediately spotted the wrap lying over the back of a chair. He picked it up and was about to leave the room when a noise behind him attracted his attention. He turned and saw a man and a girl lying on the bed watching him.
-
-===Chinese===
-休跑上楼，推开梅里尔的房门，拧亮电灯，一眼就看见披肩搭在一把椅背上。他拾起披肩正要出房，身后一点动静引起了他的注意。他回过头，看见一男一女躺在床上望着他。
-
-===Original===
-Hugh stared blankly at them, his mouth half open.
-
-===Chinese===
-休直瞪瞪地望着他们，嘴半张着。
-
-===Original===
-“Get th’ hell out of here,” the man said roughly.
-
-===Chinese===
-“滚他妈的出去。”那男人粗声恶气地说。
-
-===Original===
-For an instant Hugh continued to stare; then he whirled about, walked out of the room, slammed the door behind him, and hurried down the stairs. He delivered the wrap to Mrs. Reynolds, and two minutes later he was out of the house walking, almost running, across the campus to Surrey Hall. Once there, he tore off his topcoat, his jacket, his collar and tie, and threw himself down into a chair.
-
-===Chinese===
-休又直瞪了一瞬；随即猛地转身，走出房间，反手摔上门，匆匆下楼。他把披肩交到雷诺兹夫人手里，两分钟后他已经出了宅子，几乎是跑着穿过校园，直奔萨里楼。一进房间，他就扯掉大衣、外套、硬领和领带，一头跌坐进椅子里。
-
-===Original===
-So this was college! This was the fraternity﻿—that goddamned rat house! That was what he had pledged allegiance to, was it? Those were his brothers, were they? Brothers! Brothers!
-
-===Chinese===
-这就是大学！这就是兄弟会——那座他妈的鼠窝！他宣誓效忠的就是这个，是吗？那些就是他的兄弟，是吗？兄弟！兄弟！
-
-===Original===
-He fairly leaped out of his chair and began to pace the floor. College! Gentlemen! A lot of muckers chasing around with a bunch of rats; that’s what they were. Great thing﻿—fraternities. No doubt about it, they were a great institution.
-
-===Chinese===
-他简直是从椅子里蹦了起来，开始来回踱步。大学！绅士！一群粗坯追着一帮老鼠团团转；他们就是这么号东西。好得很——兄弟会。毫无疑问，真是个了不起的机构。
-
-===Original===
-He paused in his mental tirade, suddenly conscious of the fact that he wasn’t fair. Some of the fraternities, he knew, would never stand for any such performance as he had witnessed that evening; most of them, he was sure, wouldn’t. It was just the Nu Deltas and one or two others; well, maybe three or four. So that’s what he had joined, was it?
-
-===Chinese===
-他这番心里的痛骂说到一半停了下来，忽然意识到自己有欠公道。他知道，有几家兄弟会决容不下他今晚目睹的这般行径；他敢肯定，大多数都容不下。不过是“纽德尔塔”和另外一两家罢了；唔，兴许三四家。他加入的原来就是这么一家，是吗？
-
-===Original===
-He thought of Hester Sheville, of her whisky breath, her lascivious pawing﻿—and his hands clenched. “Filthy little rat,” he said aloud, “the stinkin’, rotten rat.”
-
-===Chinese===
-他想起海斯特·谢维尔，想起她的威士忌口气、她那淫荡的乱摸乱抓——他的双手攥紧了。“龌龊的小老鼠，”他出声骂道，“那只臭烘烘、烂了心的老鼠。”
-
-===Original===
-Then he remembered that there had been girls there who hadn’t drunk anything, girls who somehow managed to move through the whole orgy calm and sweet. His anger mounted. It was a hell of a way to treat a decent girl, to ask her to a dance with a lot of drunkards and soused rats.
-
-===Chinese===
-接着他想起，场子里也有些滴酒未沾的姑娘，有些竟能从容娴静地穿行过那整场荒唐。他的火气直往上冒。请一位正派的姑娘来赴舞会，叫她同一帮醉鬼和灌得稀烂的老鼠厮混，这算哪门子待人之道。
-
-===Original===
-He was warm with anger. Reckless of the buttons, he tore off his waistcoat and threw it on a chair. The jeweled fraternity pin by the pocket caught his eye. He stared at it for a moment and then slowly unpinned it. He let it lie in his hand and addressed it aloud, hardly aware of the fact that he was speaking at all.
-
-===Chinese===
-他浑身是火。他顾不得纽扣，扯下马甲摔在椅子上。口袋旁边那枚镶宝石的兄弟会徽章刺进他的眼睛。他盯着它看了一会儿，慢慢把它摘了下来。他让它躺在手心里，对着它高声说起话来，几乎没意识到自己在开口。
-
-===Original===
-“So that’s what you stand for, is it? For snobs and politicians and muckers. Well, I don’t want any more of you﻿—not﻿—one﻿—damn﻿—bit﻿—more﻿—of﻿—you.”
-
-===Chinese===
-“原来你代表的就是这些，是吗？代表势利眼、钻营客和粗坯。好吧，我可不要再要你了——一——丁——点——也——不——要——了。”
-
-===Original===
-He tossed the pin indifferently upon the center-table, making up his mind that he would resign from the fraternity the next day.
-
-===Chinese===
-他漠然把徽章往屋子当中的桌上一抛，打定主意第二天就退出兄弟会。
-
-===Original===
-When the next day came he found, however, that his anger had somewhat abated. He was still indignant, but he didn’t have the courage to go through with his resignation. Such an action, he knew, would mean a great deal of publicity, publicity impossible to avoid. The fraternity would announce its acceptance of his resignation in “The Sanford Daily News”; and then he would either have to lie or start a scandal.
-
-===Chinese===
-可是第二天到来时，他发现自己的火气已经消了几分。他仍旧义愤难平，却没有勇气把退会的事进行到底。他知道，这样的举动势必招来满城风雨，想避也避不开的风雨。兄弟会会在《桑福德每日新闻》上登出接受他退会的通告；到那时，他要就得撒谎，要就得掀起一场风波。
-
-===Original===
-As the days went by and he thought more and more about the dance, he began to doubt his indignation. Wasn’t he after all a prude to get so hot? Wasn’t he perhaps a prig, a sissy? At times he thought that he was; at other times he was sure that he wasn’t. He could be permanently sure of only one thing, that he was a cynic.
-
-===Chinese===
-日子一天天过去，他对那场舞会越想越多，渐渐开始怀疑起自己的义愤来。自己发这么大的火，说到底岂不就是个假正经？自己会不会是个道学先生、个娘娘腔？有时候他觉得自己是；另一些时候又确信自己不是。他能有把握的只有一件事，而且是永远有把握：他是个愤世嫉俗的人。
-
 ## XV / 第十五章
 
 ===Original===
@@ -5775,6 +5509,272 @@ Norry made Hugh feel very old and a little crude and hard. He realized that ther
 
 ===Chinese===
 诺里让休觉得自己非常苍老，还有几分粗粝、冷硬。他意识到这孩子身上有种罕有的、近乎精美的气质，意识到他大半生活在一个自己想象出来的美丽世界里。倘若有人告诉诺里，他的兄弟会弟兄们对他心怀敬畏、把他当作天才，他准会大吃一惊。他们中间有些人，原是用相当平常的黏土捏出来的，却都感觉得到这位被他们纳为兄弟的少年身上那种近乎超凡脱俗的纯净；而他们中间最硬的心肠、最粗粝的那一个，则默默自封为这份纯净的守护人。
+
+## XIX / 第十九章
+
+===Original===
+Hugh found real happiness in Norry Parker’s companionship, and such men as Burbank and Winsor were giving him a more robust but no less pleasant friendship. They were earnest youths, eager and alive, curious about the world, reading, discussing all sorts of topics vigorously, and yet far more of the earth earthy than Parker, who was so mystical and dreamy that constant association with him would have been something of a strain.
+
+===Chinese===
+与诺里·帕克（Norry Parker）作伴，休找到了真正的快乐；而伯班克（Burbank）、温瑟（Winsor）这班人给他的友谊则更为粗犷健旺，却也一样叫人愉快。他们都是诚挚的青年，热切而富有生气，对世界满怀好奇，读书，起劲地讨论各种话题；只是比起帕克来，他们要食人间烟火得多——帕克这人太神秘、太爱梦想，若同他终日厮守，倒有点叫人吃不消。
+
+===Original===
+For a time life seemed to settle down into a pleasant groove of studies that took not too much time, movies, concerts, an occasional play by the Dramatic Society, perhaps a slumming party to a dance in Hastings Saturday nights, bull sessions, long talks with Henley in his office or at his home, running on the track, and some reading.
+
+===Chinese===
+有一段日子，生活似乎安顿进了一条惬意的轨道：花不了太多工夫的功课，电影，音乐会，间或看一场戏剧社的戏，星期六晚上也许结伙到黑斯廷斯的舞会上去“猎奇”，开“闲扯会”，到亨利（Henley）的办公室或他家里去长谈，到跑道上跑跑步，再读些书。
+
+===Original===
+For a week or two life was lifted out of the groove by a professor’s daughter. Burbank introduced Hugh to her, and at first he was attracted by her calm dignity. He called three times and then gave her up in despair. Her dignity hid an utterly blank mind. She was as uninteresting as her father, and he had the reputation, well deserved, of being the dullest lecturer on the campus.
+
+===Chinese===
+有一位教授的女儿，把生活提出了这条轨道一两个星期。伯班克把她介绍给休，起初她那端凝的气度很吸引他。他登门拜访了三次，便绝望地放弃了。她的气度底下，藏着一颗彻底空空如也的脑袋。她跟她父亲一样乏味，而她父亲在全院是公认最没劲的讲课人——这名声名副其实。
+
+===Original===
+Only one event disturbed the pleasant calm of Hugh’s life after his argument with Tucker. He did not attend Prom because he knew no girl whom he cared to ask; he failed again to make his letter and took his failure philosophically; and he received a note from Janet Harton telling him that she was engaged to “the most wonderful man in the world”﻿—and he didn’t give a hoot if she was.
+
+===Chinese===
+同塔克（Tucker）那场争论之后，只有一件事搅扰了休平静惬意的生活。他没有去参加正式舞会，因为他认识不出一位想邀请的姑娘；他又一次没能挣得校队字徽，对失败也泰然处之；他还收到珍妮特·哈顿的一张便条，说她跟“世上最了不起的男人”订了婚——她订不订婚，他才懒得管呢。
+
+===Original===
+Just after Easter vacation the Nu Deltas gave their annual house dance. Hugh looked forward to it with considerable pleasure. True, he was not “dragging a woman,” but several of the brothers were going “stag”; so he felt completely at ease.
+
+===Chinese===
+复活节假期刚过，“纽德尔塔”就举办了他们一年一度的“宅舞会”。休满怀兴致地盼着它。不错，他不是“带女伴”去的，可好几位兄弟也打算“打光棍”出席；于是他心里全然自在。
+
+===Original===
+The freshmen were put to work cleaning the house, the curtains were sent to the laundry, bedroom closets and dresser drawers were emptied of anything the girls might find too interesting, and an enormously expensive orchestra was imported from New York. Finally a number of young alumni, the four patronesses, and the girls appeared.
+
+===Chinese===
+新生们被派去打扫宅子，窗帘送了洗衣店，卧室的衣柜和五斗柜抽屉里凡是姑娘们可能觉得太有意思的东西都清了空，还从纽约请来一支贵得吓人的乐队。末了，一批年轻的校友、四位女主宾（patronesses）和姑娘们陆续到了。
+
+===Original===
+Getting dressed for the dance was a real event in Hugh’s life. He had worn evening clothes only a few times before, but those occasions, fraternity banquets and glee club concerts, were, he felt, relatively unimportant. The dance, however, was different, and he felt that he must look his best, his very “smoothest.” He was a rare undergraduate; he owned everything necessary to wear to an evening function﻿—at least, everything an undergraduate considered necessary. He did not own a dress-suit, and he would have had no use for it if he had; only tuxedos were worn.
+
+===Chinese===
+为舞会穿戴起来，在休的一生中是件了不得的大事。他以前只穿过几回晚礼服，但那些场合——兄弟会的宴会和男声合唱团的音乐会——他总觉得无关紧要。这场舞会却不同，他觉得自己必须拿出最好的模样，顶“光鲜”的模样。他是本科生中少见的人物：晚间社交所需穿戴的行头他一应俱全——至少，本科生认为必要的东西他样样都有。他没有燕尾服，就算有也没用处；这种场合只穿无尾礼服（tuxedo）。
+
+===Original===
+He dressed with great care, tying and retying his tie until it was knotted perfectly. When at last he drew on his jacket, he looked himself over in the mirror with considerable satisfaction. He knew that he was dressed right.
+
+===Chinese===
+他穿衣装束得极为经心，领带系了又解、解了又系，直到结得十全十美。最后他套上外衣，对着镜子把自己上上下下打量一番，相当满意。他知道，自己穿对了。
+
+===Original===
+It hardly entered his mind that he was an exceedingly good-looking young man. Vanity was not one of his faults. But he had good reason to be pleased with the image he was examining for any sartorial defects. He had brushed his sandy brown hair until it shone; his shave had left his slender cheeks almost as smooth as a girl’s; his blue eyes were very bright and clear; and the black suit emphasized his blond cleanness: it was a wholesome-looking, attractive youth who finally pulled on his topcoat and started happily across the campus for the Nu Delta house.
+
+===Chinese===
+他几乎从未想过，自己是个出奇英俊的青年。爱慕虚荣不在他的毛病之列。不过，对着镜中那具正受他检视、查找衣冠破绽的形象，他确实有理由满意。他把沙棕色的头发刷得发亮；脸剃得干干净净，瘦削的面颊几乎同姑娘的一样光滑；蓝眼睛湛亮清澈；黑色礼服又衬出他金发白肤的干净：末了披上大衣、快快活活穿过校园往“纽德尔塔”宅子去的，就是这么一个看上去健爽讨喜的青年。
+
+===Original===
+The dance was just starting when he arrived. The patronesses were in the library, a small room off the living-room. Hugh learned later that six men had been delegated to keep the patronesses in the library and adequately entertained. The men worked in shifts, and although the dance lasted until three the next morning, not a patroness got a chance to wander unchaperoned around the house.
+
+===Chinese===
+他到的时候，舞会刚刚开始。女主宾们都在图书室里——起居室旁边的一个小间。休后来才知道，有六个人受命专门把女主宾们陪在图书室里，殷勤款待。他们轮班当值，因此尽管舞会开到第二天凌晨三点，哪一位女主宾也没得到机会在宅子里无人陪伴地乱逛。
+
+===Original===
+The living-room of the Nu Delta house was so large that it was unnecessary to use the dining-room for a dance. Therefore, most of the big chairs and divans had been moved into the dining-room﻿—and the dining-room was dark.
+
+===Chinese===
+“纽德尔塔”宅子的起居室很大，用不着再把饭厅腾出来跳舞。于是，大部分大扶手椅和长沙发都搬进了饭厅——而饭厅里黑着灯。
+
+===Original===
+Hugh permitted himself to be presented to the patronesses, mumbled a few polite words, and then joined the stag line, waiting for a chance to cut in. Presently a couple moved slowly by, so slowly that they did not seem to move at all. The girl was Hester Sheville, and Hugh had been introduced to her in the afternoon. Despite rather uneven features and red hair, she was almost pretty; and in her green evening gown, which was cut daringly low, she was flashing and attractive.
+
+===Chinese===
+休由着人把自己引见给女主宾们，含含糊糊说了几句客气话，便加入了“光棍”行列，等着机会插进哪一对舞伴中去。不多时，一对舞伴缓缓挪过，慢得几乎看不出在动。姑娘是海斯特·谢维尔（Hester Sheville），下午休已被介绍给她。尽管五官不太端正、又是红头发，她也算得上标致；一身绿色晚礼服，领口开得泼辣地低，整个人光艳照人，惹人注目。
+
+===Original===
+Hugh stepped forward and tapped her partner on the shoulder. The brother released her with a grimace at Hugh, and Hester, without a word, put her right hand in Hugh’s left and slipped her left arm around his neck. They danced in silence for a time, bodies pressed close together, swaying in place, hardly advancing. Presently, however, Hester drew her head back and spoke.
+
+===Chinese===
+休上前拍了拍她舞伴的肩膀。那位兄弟朝休做了个苦脸，把她放开了。海斯特一言不发，右手递进休的左手，左臂环上他的脖颈。两人默默跳了一会儿，身子紧贴，原地摇荡，几乎不往前进。不过过了一会儿，海斯特把头往后一仰，开口说话了。
+
+===Original===
+“Hot stuff, isn’t it?” she asked lazily.
+
+===Chinese===
+“带劲，是吧？”她懒洋洋地问。
+
+===Original===
+Hugh was startled. Her breath was redolent of whisky.
+
+===Chinese===
+休吓了一跳。她呼吸里泛着威士忌的气味。
+
+===Original===
+“Sure is,” he replied and executed a difficult step, the girl following him without the slightest difficulty. She danced remarkably, but he was glad when he was tapped on the shoulder and another brother claimed Hester. The whisky breath had repelled him.
+
+===Chinese===
+“可不。”他答道，同时使出一串繁难的舞步，姑娘跟得毫不费力。她舞跳得出奇地好，可是等有人拍了拍他的肩、另一位兄弟把海斯特接过去时，他还是高兴的。那股威士忌的口气叫他生厌。
+
+===Original===
+As the evening wore on he danced with a good many girls who had whisky breaths. One girl clung to him as they danced and whispered, “Hold me up, kid; I’m ginned.” He had to rush a third, a dainty blond child, to the porch railing. She wasn’t a pretty sight as she vomited into the garden; nor did Hugh find her gasped comment, “The seas are rough tonight,” amusing. Another girl went sound asleep in a chair and had to be carried upstairs and put to bed.
+
+===Chinese===
+随着夜晚渐渐深了，他同好些满口威士忌气的姑娘跳了舞。有一个姑娘边跳边紧紧挂在他身上，悄声说：“扶着我点儿，小哥儿；我金酒喝多了。”还有一个娇小金发、孩子似的姑娘，他只得赶紧把她搀到游廊栏杆边。她朝花园里呕吐的那副样子可不好看；她喘着气说出的那句“今晚海上风浪真大”，休也不觉得有什么可笑。又一个姑娘在椅子里睡得死沉，只好被人抬上楼去放倒在床上。
+
+===Original===
+A number of the brothers were hilarious; a few had drunk too much and were sick; one had a “crying jag.” There were men there, however, who were not drinking at all, and they were making gallant efforts to keep the sober girls away from the less sober girls and the inebriated brothers.
+
+===Chinese===
+好几位兄弟乐得忘乎所以；有几个喝多了，吐了；还有一个发起了“哭酒疯”。不过也有滴酒不沾的人在场，他们正英勇地尽力把清醒的姑娘们同不那么清醒的姑娘以及醉醺醺的兄弟们隔开。
+
+===Original===
+Hugh was not drinking. The idea of drinking at a dance was offensive to him; he thought it insulting to the girls. The fact that some of the girls were drinking horrified him. He didn’t mind their smoking﻿—well, not very much; but drinking? That was going altogether too far.
+
+===Chinese===
+休没有喝酒。在舞会上喝酒这个念头本身就叫他反感；他觉得那是对姑娘们的侮辱。有些姑娘居然也在喝，这个事实叫他骇然。她们抽烟他倒不介意——唔，不算太介意；可是喝酒？那就太出格了。
+
+===Original===
+About midnight he danced again with Hester Sheville, not because he wanted to but because she had insisted. He had been standing gloomily in the doorway watching the bacchanalian scene, listening to the tom-tom of the drums when she came up to him.
+
+===Chinese===
+午夜时分，他又同海斯特·谢维尔跳了一回舞，不是他想跳，是她非缠着不可。他正郁郁地站在门口，望着那酒神祭一般狂欢的场面，听着鼓“咚咚”的闷响，她朝他走了过来。
+
+===Original===
+“I wanta dance,” she said huskily. “I wanta dance with you﻿—you﻿—you blond beast.” Seeing no way to decline to dance with the half-drunk girl, he put his arm around her and started off. Hester’s tongue was no longer in control, but her feet followed his unerringly. When the music stopped, she whispered, “Take me﻿—ta-take me to th’ th’ dining-room.” Wonderingly, Hugh led her across the hall. He had not been in the dining-room since the dance started, and he was amazed and shocked to find half a dozen couples in the big chairs or on the divans in close embrace. He paused, but Hester led him to an empty chair, shoved him clumsily down into it, and then flopped down on his lap.
+
+===Chinese===
+“我要跳舞，”她嗓音沙哑地说。“我要跟你跳——你——你——你这个金发野兽。”同这半醉的姑娘没法推辞，他只得搂住她跳了起来。海斯特的舌头已经不听管束，一双脚却分毫不差地跟着他走。音乐停下时，她悄声说：“带我去——带、带我去那、那个饭厅。”休纳着闷，领她穿过门厅。舞会开始后他还没进过饭厅，一看之下又惊又愕：大扶手椅上、长沙发上，六对男女紧紧搂作一团。他停住脚，海斯特却把他领到一张空椅子前，笨手笨脚把他往里一按，自己一屁股坐到了他腿上。
+
+===Original===
+“Le’s﻿—le’s pet,” she whispered. “I wanna pet.”
+
+===Chinese===
+“咱们——咱们亲热亲热，”她悄声说。“我要亲热。”
+
+===Original===
+Again Hugh smelled the whisky fumes as she put her hot mouth to his and kissed him hungrily. He was angry, angry and humiliated. He tried to get up, to force the girl off of his lap, but she clung tenaciously to him, striving insistently to kiss him on the mouth. Finally Hugh’s anger got the better of his manners; he stood up, the girl hanging to his neck, literally tore her arms off of him, took her by the waist and set her down firmly in the chair.
+
+===Chinese===
+她把滚烫的嘴贴上他的嘴，饥渴地吻他，那股威士忌酒气又扑进休的鼻孔。他愤怒了，又怒又辱。他想站起身，把她从腿上撑开，她却死死缠住他，一个劲儿还要来吻他的嘴。最后，休的怒气压倒了他的礼貌；他站起身，姑娘还挂在他脖子上，他简直是把她两条胳膊硬撕了下来，攥住她的腰，把她稳稳地按回椅子里。
+
+===Original===
+“Sit there,” he said softly, viciously; “sit there.”
+
+===Chinese===
+“坐在那儿，”他轻声说，狠巴巴的，“坐在那儿。”
+
+===Original===
+She began to cry, and he walked rapidly out of the dining-room, his cheeks flaming and his eyes flashing; and the embracing couples paid no attention to him at all. He had to pass the door of the library to get his topcoat﻿—he made up his mind to get out of the “goddamned house”﻿—and was walking quickly by the door when one of the patronesses called to him.
+
+===Chinese===
+她哭了起来。他快步走出饭厅，双颊烧得通红，两眼冒着火光；那些搂作一团的男女压根儿没理会他。去取大衣得经过图书室的门——他已打定主意要离开这“他妈的宅子”——正快步走过门口时，一位女主宾唤住了他。
+
+===Original===
+“Oh, Mr. Carver. Will you come here a minute?”
+
+===Chinese===
+“哦，卡弗先生。请过来一下好吗？”
+
+===Original===
+“Surely, Mrs. Reynolds.” He entered the library and waited before the dowager.
+
+===Chinese===
+“好的，雷诺兹夫人（Mrs. Reynolds）。”他走进图书室，在这位老夫人面前站定恭候。
+
+===Original===
+“I left my wrap upstairs﻿—in Mr. Merrill’s room, I think it is. I am getting a little chilly. Won’t you get it for me?”
+
+===Chinese===
+“我把披肩落在楼上了——我想是在梅里尔（Merrill）先生的房间里。我有点儿冷了。麻烦你去给我拿来，好不好？”
+
+===Original===
+“Of course. It’s in Merrill’s room?”
+
+===Chinese===
+“当然。是在梅里尔的房间里？”
+
+===Original===
+“I think it is. It’s right at the head of the stairs. The wrap’s blue with white fur.”
+
+===Chinese===
+“我想是。就在楼梯口。那件披肩是蓝的，镶着白毛。”
+
+===Original===
+Hugh ran up the stairs, opened Merrill’s door, switched on the lights, and immediately spotted the wrap lying over the back of a chair. He picked it up and was about to leave the room when a noise behind him attracted his attention. He turned and saw a man and a girl lying on the bed watching him.
+
+===Chinese===
+休跑上楼，推开梅里尔的房门，拧亮电灯，一眼就看见披肩搭在一把椅背上。他拾起披肩正要出房，身后一点动静引起了他的注意。他回过头，看见一男一女躺在床上望着他。
+
+===Original===
+Hugh stared blankly at them, his mouth half open.
+
+===Chinese===
+休直瞪瞪地望着他们，嘴半张着。
+
+===Original===
+“Get th’ hell out of here,” the man said roughly.
+
+===Chinese===
+“滚他妈的出去。”那男人粗声恶气地说。
+
+===Original===
+For an instant Hugh continued to stare; then he whirled about, walked out of the room, slammed the door behind him, and hurried down the stairs. He delivered the wrap to Mrs. Reynolds, and two minutes later he was out of the house walking, almost running, across the campus to Surrey Hall. Once there, he tore off his topcoat, his jacket, his collar and tie, and threw himself down into a chair.
+
+===Chinese===
+休又直瞪了一瞬；随即猛地转身，走出房间，反手摔上门，匆匆下楼。他把披肩交到雷诺兹夫人手里，两分钟后他已经出了宅子，几乎是跑着穿过校园，直奔萨里楼。一进房间，他就扯掉大衣、外套、硬领和领带，一头跌坐进椅子里。
+
+===Original===
+So this was college! This was the fraternity﻿—that goddamned rat house! That was what he had pledged allegiance to, was it? Those were his brothers, were they? Brothers! Brothers!
+
+===Chinese===
+这就是大学！这就是兄弟会——那座他妈的鼠窝！他宣誓效忠的就是这个，是吗？那些就是他的兄弟，是吗？兄弟！兄弟！
+
+===Original===
+He fairly leaped out of his chair and began to pace the floor. College! Gentlemen! A lot of muckers chasing around with a bunch of rats; that’s what they were. Great thing﻿—fraternities. No doubt about it, they were a great institution.
+
+===Chinese===
+他简直是从椅子里蹦了起来，开始来回踱步。大学！绅士！一群粗坯追着一帮老鼠团团转；他们就是这么号东西。好得很——兄弟会。毫无疑问，真是个了不起的机构。
+
+===Original===
+He paused in his mental tirade, suddenly conscious of the fact that he wasn’t fair. Some of the fraternities, he knew, would never stand for any such performance as he had witnessed that evening; most of them, he was sure, wouldn’t. It was just the Nu Deltas and one or two others; well, maybe three or four. So that’s what he had joined, was it?
+
+===Chinese===
+他这番心里的痛骂说到一半停了下来，忽然意识到自己有欠公道。他知道，有几家兄弟会决容不下他今晚目睹的这般行径；他敢肯定，大多数都容不下。不过是“纽德尔塔”和另外一两家罢了；唔，兴许三四家。他加入的原来就是这么一家，是吗？
+
+===Original===
+He thought of Hester Sheville, of her whisky breath, her lascivious pawing﻿—and his hands clenched. “Filthy little rat,” he said aloud, “the stinkin’, rotten rat.”
+
+===Chinese===
+他想起海斯特·谢维尔，想起她的威士忌口气、她那淫荡的乱摸乱抓——他的双手攥紧了。“龌龊的小老鼠，”他出声骂道，“那只臭烘烘、烂了心的老鼠。”
+
+===Original===
+Then he remembered that there had been girls there who hadn’t drunk anything, girls who somehow managed to move through the whole orgy calm and sweet. His anger mounted. It was a hell of a way to treat a decent girl, to ask her to a dance with a lot of drunkards and soused rats.
+
+===Chinese===
+接着他想起，场子里也有些滴酒未沾的姑娘，有些竟能从容娴静地穿行过那整场荒唐。他的火气直往上冒。请一位正派的姑娘来赴舞会，叫她同一帮醉鬼和灌得稀烂的老鼠厮混，这算哪门子待人之道。
+
+===Original===
+He was warm with anger. Reckless of the buttons, he tore off his waistcoat and threw it on a chair. The jeweled fraternity pin by the pocket caught his eye. He stared at it for a moment and then slowly unpinned it. He let it lie in his hand and addressed it aloud, hardly aware of the fact that he was speaking at all.
+
+===Chinese===
+他浑身是火。他顾不得纽扣，扯下马甲摔在椅子上。口袋旁边那枚镶宝石的兄弟会徽章刺进他的眼睛。他盯着它看了一会儿，慢慢把它摘了下来。他让它躺在手心里，对着它高声说起话来，几乎没意识到自己在开口。
+
+===Original===
+“So that’s what you stand for, is it? For snobs and politicians and muckers. Well, I don’t want any more of you﻿—not﻿—one﻿—damn﻿—bit﻿—more﻿—of﻿—you.”
+
+===Chinese===
+“原来你代表的就是这些，是吗？代表势利眼、钻营客和粗坯。好吧，我可不要再要你了——一——丁——点——也——不——要——了。”
+
+===Original===
+He tossed the pin indifferently upon the center-table, making up his mind that he would resign from the fraternity the next day.
+
+===Chinese===
+他漠然把徽章往屋子当中的桌上一抛，打定主意第二天就退出兄弟会。
+
+===Original===
+When the next day came he found, however, that his anger had somewhat abated. He was still indignant, but he didn’t have the courage to go through with his resignation. Such an action, he knew, would mean a great deal of publicity, publicity impossible to avoid. The fraternity would announce its acceptance of his resignation in “The Sanford Daily News”; and then he would either have to lie or start a scandal.
+
+===Chinese===
+可是第二天到来时，他发现自己的火气已经消了几分。他仍旧义愤难平，却没有勇气把退会的事进行到底。他知道，这样的举动势必招来满城风雨，想避也避不开的风雨。兄弟会会在《桑福德每日新闻》上登出接受他退会的通告；到那时，他要就得撒谎，要就得掀起一场风波。
+
+===Original===
+As the days went by and he thought more and more about the dance, he began to doubt his indignation. Wasn’t he after all a prude to get so hot? Wasn’t he perhaps a prig, a sissy? At times he thought that he was; at other times he was sure that he wasn’t. He could be permanently sure of only one thing, that he was a cynic.
+
+===Chinese===
+日子一天天过去，他对那场舞会越想越多，渐渐开始怀疑起自己的义愤来。自己发这么大的火，说到底岂不就是个假正经？自己会不会是个道学先生、个娘娘腔？有时候他觉得自己是；另一些时候又确信自己不是。他能有把握的只有一件事，而且是永远有把握：他是个愤世嫉俗的人。
 
 ## XX / 第二十章
 

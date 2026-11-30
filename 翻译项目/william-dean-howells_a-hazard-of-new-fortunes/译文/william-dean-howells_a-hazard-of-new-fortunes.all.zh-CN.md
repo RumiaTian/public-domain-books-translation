@@ -1,3 +1,1657 @@
+## Bibliographical / 书志小记
+===Original===
+
+The following story was the first fruit of my New York life when I began to live it after my quarter of a century in Cambridge and Boston, ending in 1889; and I used my own transition to the commercial metropolis in framing the experience which was wholly that of my supposititious literary adventurer. He was a character whom, with his wife, I have employed in some six or eight other stories, and whom I made as much the hero and heroine of *Their Wedding Journey* as the slight fable would bear. In venturing out of my adoptive New England, where I had found myself at home with many imaginary friends, I found it natural to ask the company of these familiar acquaintances, but their company was not to be had at once for the asking. When I began speaking of them as Basil and Isabel, in the fashion of *Their Wedding Journey*, they would not respond with the effect of early middle age which I desired in them. They remained wilfully, not to say woodenly, the young bridal pair of that romance, without the promise of novel functioning. It was not till I tried addressing them as March and Mrs. March that they stirred under my hand with fresh impulse, and set about the work assigned them as people in something more than their second youth.
+The scene into which I had invited them to figure filled the largest canvas I had yet allowed myself; and, though *A Hazard of New Fortunes* was not the first story I had written with the printer at my heels, it was the first which took its own time to prescribe its own dimensions. I had the general design well in mind when I began to write it, but as it advanced it compelled into its course incidents, interests, individualities, which I had not known lay near, and it specialized and amplified at points which I had not always meant to touch, though I should not like to intimate anything mystical in the fact. It became, to my thinking, the most vital of my fictions, through my quickened interest in the life about me, at a moment of great psychological import. We had passed through a period of strong emotioning in the direction of the humaner economics, if I may phrase it so; the rich seemed not so much to despise the poor, the poor did not so hopelessly repine.
+
+===Chinese===
+
+下面这个故事，是我结束了在剑桥和波士顿的四分之一个世纪、于1889年开始纽约生活之后结出的第一批果实；我在虚构这位假想的文学冒险家的经历时，用的正是我自己迁入这座商业都会的过渡体验。这个人物，连同他的妻子，我在另外六到八个故事里用过；在《他们的新婚之旅》里，就那单薄的小故事所能承受的限度而言，我尽量让他们当了男女主角。在我离开寄居的新英格兰——在那儿我同许多想象中的朋友处得如同在家——冒险出走之际，我觉得请这几位旧识作伴再自然不过；可他们的伴，不是一请就请得来的。当我按照《他们的新婚之旅》的老例，管他们叫巴兹尔和伊莎贝尔时，他们却不肯拿出我要的刚入中年那种神态来应我。他们执拗地——简直说得上木然地——依旧是那部罗曼司里的年轻新人，不见有一点新的作为的指望。直到我试着改称他们为马奇和马奇太太，他们才在我手下动起来，来了新的劲头，着手去干派给他们的活计，像是两个岁数早已不止第二青春的人。
+我请他们登场的那幅场景，铺在我到此为止容许自己动用的最大画布上；《新财富的危害》虽不是我赶着印刷机写成的第一部小说，却是第一部自己从容定下自己尺度的小说。动笔时总体设计早已成竹在胸，可随着它推进，它把一些我原不知道近在咫尺的事件、兴味、人物强行揽入自己的行程，在一些我本不总打算触碰的地方细化铺展开来；不过我不愿就此暗示什么玄妙。由于我对身周的生活兴趣正浓，又赶上一个入心极重的时刻，它便成了我的小说中——按我的想法——最有生命力的一部。我们刚经历过一个朝向更人道的经济学的强烈抒情期，倘许我这样措辞；富人似乎不那么鄙薄穷人了，穷人也不那么绝望地哀叹了。
+
+===Original===
+
+The solution of the riddle of the painful earth through the dreams of Henry George, through the dreams of Edward Bellamy, through the dreams of all the generous visionaries of the past, seemed not impossibly far off. That shedding of blood which is for the remission of sins had been symbolized by the bombs and scaffolds of Chicago, and the hearts of those who felt the wrongs bound up with our rights, the slavery implicated in our liberty, were thrilling with griefs and hopes hitherto strange to the average American breast. Opportunely for me there was a great streetcar strike in New York, and the story began to find its way to issues nobler and larger than those of the love-affairs common to fiction. I was in my fifty-second year when I took it up, and in the prime, such as it was, of my powers. The scene which I had chosen appealed prodigiously to me, and the action passed as nearly without my conscious agency as I ever allow myself to think such things happen.
+The opening chapters were written in a fine, old-fashioned apartment house which had once been a family house, and in an uppermost room of which I could look from my work across the trees of the little park in Stuyvesant Square to the towers of St. George’s Church. Then later in the spring of 1889 the unfinished novel was carried to a country house on the Belmont border of Cambridge. There I must have written very rapidly to have pressed it to conclusion before the summer ended. It came, indeed, so easily from the pen that I had the misgiving which I always have of things which do not cost me great trouble.
+There is nothing in the book with which I amused myself more than the house-hunting of the Marches when they were placing themselves in New York; and if the contemporary reader should turn for instruction to the pages in which their experience is detailed I assure him that he may trust their fidelity and accuracy in the article of New York housing as it was early in the last decade of the last century: I mean, the housing of people of such moderate means as the Marches. In my zeal for truth I did not distinguish between reality and actuality in this or other matters﻿—that is, one was as precious to me as the other. But the types here portrayed are as true as ever they were, though the world in which they were finding their habitat is wonderfully, almost incredibly different.
+
+===Chinese===
+
+通过亨利·乔治的梦想，通过爱德华·贝拉米的梦想，通过往昔一切慷慨的梦想家的梦想，苦难尘世之谜的解答，似乎并非遥不可及。那为赦罪而流的血，已由芝加哥的炸弹和绞架作了预表；那些感到我们的权利里捆绑着不义、我们的自由里牵连着奴役的人，他们的心正为至今美国人的寻常胸怀所陌生的悲苦与希望而震颤。凑巧得很，纽约正爆发一场大规模街车罢工，故事便开始走向比言情小说惯见的情爱纠葛更高贵、更宏大的结局。我提笔时五十一岁，正当年力——就算它当得——的盛期。我选的场景极大地打动了我，情节的展开几乎不经我的有意识摆布——我平素只肯容许自己相信事情竟会这样。
+开头的几章，写在一座精美的老式公寓楼里——那楼原是一座独户宅邸——在最高的一间屋里，我从案头抬眼，越过斯图伊弗森特广场小公园的树梢，望得见圣乔治教堂的塔楼。后来，1889年春，未完的小说稿搬到剑桥与贝尔蒙特交界处的一座乡宅。在那儿我必定写得飞快，才能赶在夏末之前把它逼出个结局。它从笔下涌出来竟如此容易，以至我生出我一向会生的疑心：凡不怎么叫我吃苦的东西，总靠不住。
+书中再没有哪部分比马奇夫妇安家纽约时找房子的那几章更叫我自娱的了；倘若当代的读者想去那几页详载他们经历的地方讨一点指点，我敢向他保证，就上世纪九十年代初纽约的居住情形而论——我是说马奇夫妇这种中等家底的人家的居住——那几页的可靠与翔实尽可放心。我出于求真的热忱，在这件事和别的事情上并不分辨现实与实况——就是说，此一桩同彼一桩在我同样珍贵。可是书中描写的那些典型，至今仍同当年一样真实，虽然他们当年赖以安身的那个世界，已经变得惊人地、几乎难以置信地不同。
+
+===Original===
+
+Yet it is not wholly different, for a young literary pair now adventuring in New York might easily parallel the experience of the Marches with their own, if not for so little money; many phases of New York housing are better, but all are dearer. Other aspects of the material city have undergone a transformation much more wonderful. I find that in my book its population is once modestly spoken of as two millions, but now in twenty years it is twice as great, and the grandeur as well as grandiosity of its forms is doubly apparent. The transitional public that then moped about in mildly tinkling horsecars is now hurried back and forth in clanging trolleys, in honking and whirring motors; the Elevated road which was the last word of speed is undermined by the Subway, shooting its swift shuttles through the subterranean woof of the city’s haste. From these feet let the witness infer our whole massive Hercules, a bulk that sprawls and stretches beyond the rivers through the tunnels piercing their beds and that towers into the skies with innumerable tops﻿—a Hercules blent of Briareus and Cerberus, but not so bad a monster as it seemed then to threaten becoming.
+Certain hopes of truer and better conditions on which my heart was fixed twenty years ago are not less dear, and they are by no means touched with despair, though they have not yet found the fulfilment which I would then have prophesied for them. Events have not wholly played them false; events have not halted, though they have marched with a slowness that might affect a younger observer as marking time. They who were then mindful of the poor have not forgotten them, and what is better the poor have not often forgotten themselves in violences such as offered me the material of tragedy and pathos in my story. In my quality of artist I could not regret these, and I gratefully realize that they offered me the opportunity of a more strenuous action, a more impressive catastrophe than I could have achieved without them. They tended to give the whole fable dignity and doubtless made for its success as a book.
+
+===Chinese===
+
+然而也不全然不同；如今到纽约闯荡的一对文学小夫妇，花不了马奇夫妇那么少的钱也罢，是不难拿自己的经历同他们的经历一一对照的；纽约居住的许多方面好了，可样样都贵了。物质的城市在别的方面的变化更为奇妙。我发现我的书里有一次谦逊地说它的人口是两百万，如今过了二十年，人口翻了一番，它形态的宏伟与浮夸也加了一倍地显眼。当年在那丁冬轻响的街车里闷坐的过渡期公众，如今被铛铛作响的电车、叭叭轰鸣、嗡嗡飞旋的汽车载来载去；当年作为速度的极限的高架铁路，如今被地铁掘到了脚下，地铁把飞快的梭子射过城市匆忙的地底织机。从这一双脚，见证人尽可推知我们整座巨大的赫拉克勒斯：一副庞大的身躯，穿过凿入河床的隧道向两河之外伸展蔓延，又带着数不清的头颅高耸入云——一位布里阿瑞俄斯与刻耳柏洛斯合体的赫拉克勒斯，却不像当年它威胁着要变成的那副怪物模样那么糟。
+二十年前任我心思系之的对更真实、更美好的境况的某些希望，如今一样亲；它们绝没有沾上绝望，虽然还不曾得到我当年会替它们预言的实现。事态没有全然辜负它们；事态没有停步，虽然行进得那样慢，慢得足以叫年轻些的观察者以为是原地踏步。当年顾念穷人的人不曾忘记他们；更好的是，穷人也绝少再像在我故事里供给了我悲剧与哀感的素材的那种暴行里忘乎所以。以我艺术家的身份，我不能惋惜这些；我感激地意识到，它们供给了我一个更紧张的动作、一个更震撼的灾变，没有它们我便无由达成。它们给了整个寓言以尊严，无疑也促成了它作为一本书的成功。
+
+===Original===
+
+As a serial it had crept a sluggish course before a public apparently so unmindful of it that no rumor of its acceptance or rejection reached the writer during the half year of its publication; but it rose in book form from that failure and stood upon its feet and went its way to greater favor than any book of his had yet enjoyed. I hope that my recognition of the fact will not seem like boasting, but that the reader will regard it as a special confidence from the author and will let it go no farther.
+Kittery Point, Maine, July, 1909.
+
+===Chinese===
+
+作为连载，它在显然全不理会的公众面前拖着迟缓的进程爬行，刊出的半年里，作者连一句它被接受或被拒斥的传闻也没听到；可是化成书，它从那场失败里站起身来，站立起来，走上了比他此前任何一本书都更得人心的路。我希望，我对这个事实的认识不至于像自夸；但愿读者把它看作作者的一次特别的知心话，别往外传。
+缅因州基特里角，1909年7月。
+
+## Part First / 第一部
+===Original===
+
+
+
+===Chinese===
+
+第一部
+
+### I / 一
+===Original===
+
+“Now, you think this thing over, March, and let me know the last of next week,” said Fulkerson. He got up from the chair which he had been sitting astride, with his face to its back, and tilting toward March on its hind-legs, and came and rapped upon his table with his thin bamboo stick. “What you want to do is to get out of the insurance business, anyway. You acknowledge that yourself. You never liked it, and now it makes you sick; in other words, it’s killing you. You ain’t an insurance man by nature. You’re a natural-born literary man, and you’ve been going against the grain. Now, I offer you a chance to go with the grain. I don’t say you’re going to make your everlasting fortune, but I’ll give you a living salary, and if the thing succeeds you’ll share in its success. We’ll all share in its success. That’s the beauty of it. I tell you, March, this is the greatest idea that has been struck since”﻿—Fulkerson stopped and searched his mind for a fit image﻿—“since the creation of man.”
+He put his leg up over the corner of March’s table and gave himself a sharp cut on the thigh, and leaned forward to get the full effect of his words upon his listener.
+March had his hands clasped together behind his head, and he took one of them down long enough to put his inkstand and mucilage-bottle out of Fulkerson’s way. After many years’ experiment of a mustache and whiskers, he now wore his grizzled beard full, but cropped close; it gave him a certain grimness, corrected by the gentleness of his eyes.
+“Some people don’t think much of the creation of man nowadays. Why stop at that? Why not say since the morning stars sang together?”
+“No, sir; no, sir! I don’t want to claim too much, and I draw the line at the creation of man. I’m satisfied with that. But if you want to ring the morning stars into the prospectus all right; I won’t go back on you.”
+“But I don’t understand why you’ve set your mind on *me*,” March said. “I haven’t had any magazine experience, you know that; and I haven’t seriously attempted to do anything in literature since I was married. I gave up smoking and the Muse together. I suppose I could still manage a cigar, but I don’t believe I could﻿—”
+“Muse worth a cent.” Fulkerson took the thought out of his mouth and put it into his own words. “I know. Well, I don’t want you to.
+
+===Chinese===
+
+“这个事你好好想想，马奇，下周末以前给我个信儿，”富尔克森说。他从椅子上站起来——他一直跨坐在那椅子上，脸对着椅背，两条后椅腿翘着朝马奇倾过来——走到马奇桌前，拿他那根细竹手杖寫寫敲了敲桌面。“反正你想做的就是摆脱保险这一行。这你自己也认了。你从来就不喜欢它，如今它叫你恶心；换句话说，它正在要你的命。你天生不是个保险人。你是个天生的文人，一直逆着纹理活。如今我给你一个顺着纹理活的机会。我不说你能发大财，可我给你一份过得去的薪水，这事情要是成了，好处有你一份。好处大家有份。妙就妙在这儿。我告诉你，马奇，这是——”富尔克森停住，在脑子里搜罗一个贴切的比方——“自开天辟地造人以来最伟大的点子。”
+他把一条腿翘到马奇桌角上，往自己大腿上狠狠抽了一记，又朝前倾着身子，好叫他这番话对听的人发挥十足的效力。
+马奇双手交叠垫在脑后，腾出一只手来，把墨水瓶和胶水瓶挪到富尔克森够不着的地方。他留入字胡和连鬓胡试了许多年，如今全蓄了花白的络腮胡，剪得短短的；这给他平添几分威严，又被他那双眼睛的温和冲淡了。
+“如今有些人对开天辟地造人可不大瞧得上。何必打那儿打住？何不说自‘晨星一同歌唱’以来？”
+“不，先生；不，先生！我不想把牛皮吹破，造人就是我的底线。我就满足于此。可你要是把晨星也拉进招股章程，请便；我不拆你的台。”
+“可我不明白，你为什么偏偏看中*我*，”马奇说。“我没有办杂志的经验，这你知道；结了婚以后，我认真说就没在文学上试过什么身手。烟和缪斯我是同时戒的。雪茄我想还对付得了，缪斯嘛——我不信我还能——”
+“值一个大子儿的缪斯。”富尔克森把他的话头接了过去，用自己嘴里的话说完。“我知道。喏，我不要你——”
+
+===Original===
+
+I don’t care if you never write a line for the thing, though you needn’t reject anything of yours, if it happens to be good, on that account. And I don’t want much experience in my editor; rather not have it. You told me, didn’t you, that you used to do some newspaper work before you settled down?”
+“Yes; I thought my lines were permanently cast in those places once. It was more an accident than anything else that I got into the insurance business. I suppose I secretly hoped that if I made my living by something utterly different, I could come more freshly to literature proper in my leisure.”
+“I see; and you found the insurance business too many for you. Well, anyway, you’ve always had a hankering for the inkpots; and the fact that you first gave me the idea of this thing shows that you’ve done more or less thinking about magazines.”
+“Yes﻿—less.”
+“Well, all right. Now don’t you be troubled. I know what I want, generally speaking, and in this particular instance I want *you*. I might get a man of more experience, but I should probably get a man of more prejudice and self-conceit along with him, and a man with a following of the literary hangers-on that are sure to get round an editor sooner or later. I want to start fair, and I’ve found out in the syndicate business all the men that are worth having. But they know me, and they don’t know you, and that’s where we shall have the pull on them. They won’t be able to work the thing. Don’t you be anxious about the experience. I’ve got experience enough of my own to run a dozen editors. What I want is an editor who has taste, and you’ve got it; and conscience, and you’ve got it; and horse sense, and you’ve got that. And I like you because you’re a Western man, and I’m another. I do cotton to a Western man when I find him off East here, holding his own with the best of ’em, and showing ’em that he’s just as much civilized as they are. We both know what it is to have our bright home in the setting sun; heigh?”
+“I think we Western men who’ve come East are apt to take ourselves a little too objectively and to feel ourselves rather more representative than we need,” March remarked.
+Fulkerson was delighted. “You’ve hit it! We do! We are!”
+“And as for holding my own, I’m not very proud of what I’ve done in that way; it’s been very little to hold.
+
+===Chinese===
+
+那东西你一行不写我也不在乎，虽说你自己碰巧写出好东西来，也别因为这个就往外推。我这位主编，经验多也不要——宁可少些。你从前跟我说过，你安顿下来之前，做过一阵报馆的事？”
+“做过；我一度以为我这一辈子就钉死在那行了。进保险这行，多半是阴差阳错。我大概私下里指望：靠一门截然不同的营生吃饭，闲暇时回到纯粹的文学，能来得更新鲜些。”
+“我明白；结果你发现保险这行应付不来。呃，反正你这心里一直惦着墨水瓶；头一回是你自己叫我起的这个念头，可见你对杂志多少也动过脑子。”
+“是啊——多少‘少’些。”
+“好，这就对了。你甭犯愁。我要什么，大体上心里有数；眼下这一桩，我要的就是*你*。经验多的人我也许找得着，可多半连人带回来一大堆成见和自满，还带回一群文人清客——这路人早晚要围上编辑的。我要从头清清白白起家；办稿件联合社这些年，值得要的人我全摸清了。可他们认得我，不认得你——咱们就这儿占他们的上风。他们没处使绊子。经验的事你甭操心。我自己的经验，够摆布一打编辑还富余。我要的是一位有鉴赏力的编辑，你有；有良心的编辑，你有；还有有常识的编辑，你也有。再说我喜欢你，因为你是西部人，我也是。在东部这儿碰上个西部人，同顶儿尖儿的人物平起平坐，叫他们瞧瞧他同他们一样文明，我打心眼里亲。咱们俩都知道，落日那边有个亮堂堂的家；是不？”
+“我看咱们这些来东部的西部人，容易把自己看得太客观了些，觉得自己比需要的还要更代表点什么，”马奇说。
+富尔克森乐坏了。“你说着了！咱们就是！咱们就是！”
+“说到平起平坐，我对自己那方面的成绩并不得意；拢共也没什么可守的。
+
+===Original===
+
+But I know what you mean, Fulkerson, and I’ve felt the same thing myself; it warmed me toward you when we first met. I can’t help suffusing a little to any man when I hear that he was born on the other side of the Alleghanies. It’s perfectly stupid. I despise the same thing when I see it in Boston people.”
+Fulkerson pulled first one of his blond whiskers and then the other, and twisted the end of each into a point, which he left to untwine itself. He fixed March with his little eyes, which had a curious innocence in their cunning, and tapped the desk immediately in front of him. “What I like about you is that you’re broad in your sympathies. The first time I saw you, that night on the Quebec boat, I said to myself: ‘There’s a man I want to know. There’s a human being.’ I was a little afraid of Mrs. March and the children, but I felt at home with you﻿—thoroughly domesticated﻿—before I passed a word with you; and when you spoke first, and opened up with a joke over that fellow’s tableful of light literature and Indian moccasins and birch-bark toy canoes and stereoscopic views, I knew that we were brothers﻿—spiritual twins. I recognized the Western style of fun, and I thought, when you said you were from Boston, that it was some of the same. But I see now that its being a cold fact, as far as the last fifteen or twenty years count, is just so much gain. You know both sections, and you can make this thing go, from ocean to ocean.”
+“We might ring that into the prospectus, too,” March suggested, with a smile. “You might call the thing *From Sea to Sea*. By the way, what are you going to call it?”
+“I haven’t decided yet; that’s one of the things I wanted to talk with you about. I *had* thought of *The Syndicate*; but it sounds kind of dry, and doesn’t seem to cover the ground exactly. I should like something that would express the cooperative character of the thing, but I don’t know as I can get it.”
+“Might call it *The Mutual*.”
+“They’d think it was an insurance paper. No, that won’t do. But *Mutual* comes pretty near the idea. If we could get something like that, it would pique curiosity; and then if we could get paragraphs afloat explaining that the contributors were to be paid according to the sales, it would be a first-rate ad.”
+He bent a wide, anxious, inquiring smile upon March, who suggested, lazily: “You might call it *The Round-Robin*.
+
+===Chinese===
+
+可你的意思我懂，富尔克森，我自己也有同感；咱们头回见面，就为这个我对你热了心。听见谁生在阿勒格尼山那边，我就不由得对他热三分。蠢透了。这种做派我瞧在波士顿人身上，就噘之以鼻。”
+富尔克森先捻捻左边那縷金黄络腮胡，又捻捻右边，把每縷梢头捻成个尖，捻完撒手任它们自己散开。他那双小眼睛——狡黠里透着一种古怪的天真——直盯着马奇，手指寫寫敲着面前的书桌。“我喜欢你，就喜欢你兴味宽。头一回见你，那晚在去魁北克的船上，我就对自己说：‘这人我想结交。这是个真人。’马奇太太和孩子们我有点怵，可同你呢，一句话没说就觉得到家了——彻底自家人了；等你先开了口，冲着那家伙一桌子通俗读物、印第安鹿皮鞋、桦皮玩具小船和立体镜画片说起笑话来，我就知道咱们是弟兄——心灵上的孪生。我认出了西部式的玩笑路数；当时你说你是波士顿人，我还当那是同一路数。可如今我算明白了：那是个冷冰冰的事实——单算过去十五到二十年——这只有赚头。两个地域你都懂，这桩事你就能办得开，从这边大洋到那边大洋。”
+“这个也可以写进招股章程，”马奇含笑提议。“杂志干脆叫《从海到海》。对了，你打算叫它什么？”
+“还没定；这正是我要同你商量的事之一。我*本来*想过《联合社》；可听着有点干巴巴，罩不住全盘。我想要个能点出这桩事业合作性质的词儿，就是不知道逮不逮得着。”
+“可以叫《互助》。”
+“人家当是保险业的报纸。不行，这个不成。不过‘互助’倒离意思不远。要是能弄着这么个词儿，能勾人的好奇心；再放些小消息出去，说明撰稿人按销量分红，那就是头等的广告。”
+他朝马奇堆起一个咧到耳根的、急切的、探询的笑，马奇懒懒地出主意：“可以叫《联名信》嘛。
+
+===Original===
+
+That would express the central idea of irresponsibility. As I understand, everybody is to share the profits and be exempt from the losses. Or, if I’m wrong, and the reverse is true, you might call it *The Army of Martyrs*. Come, that sounds attractive, Fulkerson! Or what do you think of *The Fifth Wheel*? That would forestall the criticism that there are too many literary periodicals already. Or, if you want to put forward the idea of complete independence, you could call it *The Free Lance*; or﻿—”
+“Or The *Hog on Ice*﻿—either stand up or fall down, you know,” Fulkerson broke in coarsely. “But we’ll leave the name of the magazine till we get the editor. I see the poison’s beginning to work in you, March; and if I had time I’d leave the result to time. But I haven’t. I’ve got to know inside of the next week. To come down to business with you, March, I shan’t start this thing unless I can get you to take hold of it.”
+He seemed to expect some acknowledgment, and March said, “Well, that’s very nice of you, Fulkerson.”
+“No, sir; no, sir! I’ve always liked you and wanted you ever since we met that first night. I had this thing inchoately in my mind then, when I was telling you about the newspaper syndicate business﻿—beautiful vision of a lot of literary fellows breaking loose from the bondage of publishers and playing it alone﻿—”
+“You might call it *The Lone Hand*; that would be attractive,” March interrupted. “The whole West would know what you meant.”
+Fulkerson was talking seriously, and March was listening seriously; but they both broke off and laughed. Fulkerson got down off the table and made some turns about the room. It was growing late; the October sun had left the top of the tall windows; it was still clear day, but it would soon be twilight; they had been talking a long time. Fulkerson came and stood with his little feet wide apart, and bent his little lean, square face on March. “See here! How much do you get out of this thing here, anyway?”
+“The insurance business?” March hesitated a moment and then said, with a certain effort of reserve, “At present about three thousand.” He looked up at Fulkerson with a glance, as if he had a mind to enlarge upon the fact, and then dropped his eyes without saying more.
+Whether Fulkerson had not thought it so much or not, he said: “Well, I’ll give you thirty-five hundred. Come! And your chances in the success.”
+
+===Chinese===
+
+这能把‘谁也不担责任’这个核心意思点出来。据我理解，人人共享利润、豁免亏损。要不，是我说反了，实情倒个个儿，那就叫《烈士大军》。来，这个听着叫人心动，富尔克森！或者《第五个轮子》如何？先把‘文学期刊已经太多’的批评堵在头里。要是想标榜彻底独立，可以叫《自由佣兵》；或者——”
+“或者《冰上的猪》——要么站起来，要么滑下去，你懂的，”富尔克森粗声打断。“不过杂志的名字，等编辑到手再说。我看毒汁在你身上起效了，马奇；要是我有工夫，我就把结果交给时间。可我没有。下一个礼拜之内就得有准信。跟你摊开了说，马奇，你不来掌这个舵，我这桩事就不办。”
+他像是等一句领情的话，马奇便说：“呃，你太抬举我了，富尔克森。”
+“不，先生；不，先生！打头天晚上见面起，我就一直喜欢你，一直想要你。那时这桩事在我脑子里已有个雏形，就是我跟你讲报纸稿件联合社那会儿——一大群文人挣脱出版商的枷锁、单干的美丽幻象——”
+“可以叫《孤掌》；这个招人，”马奇插嘴。“整个西部都懂你的意思。”
+富尔克森说得正经，马奇听得正经；两人却又都断了话头，笑起来。富尔克森从桌上下来，在屋里转了几圈。天渐渐晚了；十月的太阳已经离开高窗的窗顶；天色还明明亮亮，可眼看就要黄昏；他们已经谈了好久。富尔克森走过来，两只小脚叉得开开的站着，把那张瘦小的方脸朝马奇低下来。“我说！你在这儿这摊子，一年到底进多少？”
+“保险这行？”马奇迟疑了一下，带着几分矜持说：“眼下大约三千。”他抬眼瞥了富尔克森一下，像是有心把这话说详细些，随即又垂下眼皮，不再多说。
+富尔克森不论原本觉得多不多，只说：“呃，我给你三千五。来！外加你成功里头的份子。”
+
+===Original===
+
+“We won’t count the chances in the success. And I don’t believe thirty-five hundred would go any further in New York than three thousand in Boston.”
+“But you don’t live on three thousand here?”
+“No; my wife has a little property.”
+“Well, she won’t lose the income if you go to New York. I suppose you pay ten or twelve hundred a year for your house here. You can get plenty of flats in New York for the same money; and I understand you can get all sorts of provisions for less than you pay now﻿—three or four cents on the pound. Come!”
+This was by no means the first talk they had had about the matter; every three or four months during the past two years the syndicate man had dropped in upon March to air the scheme and to get his impressions of it. This had happened so often that it had come to be a sort of joke between them. But now Fulkerson clearly meant business, and March had a struggle to maintain himself in a firm poise of refusal.
+“I dare say it wouldn’t﻿—or it needn’t﻿—cost so very much more, but I don’t want to go to New York; or my wife doesn’t. It’s the same thing.”
+“A good deal samer,” Fulkerson admitted.
+March did not quite like his candor, and he went on with dignity. “It’s very natural she shouldn’t. She has always lived in Boston; she’s attached to the place. Now, if you were going to start *The Fifth Wheel* in Boston﻿—”
+Fulkerson slowly and sadly shook his head, but decidedly. “Wouldn’t do. You might as well say St. Louis or Cincinnati. There’s only one city that belongs to the whole country, and that’s New York.”
+“Yes, I know,” sighed March; “and Boston belongs to the Bostonians, but they like you to make yourself at home while you’re visiting.”
+“If you’ll agree to make phrases like that, right along, and get them into *The Round-Robin* somehow, I’ll say four thousand,” said Fulkerson. “You think it over now, March. You *talk* it over with Mrs. March; I know you will, anyway; and I might as well make a virtue of advising you to do it. Tell her I advised you to do it, and you let me know before next Saturday what you’ve decided.”
+March shut down the rolling top of his desk in the corner of the room, and walked Fulkerson out before him.
+
+===Chinese===
+
+“成功的份子我们不算数。再说三千五在纽约，我不信比三千在波士顿经花。”
+“可你们也不是靠三千过活吧？”
+“不；我太太有点产业。”
+“呃，你去了纽约，她那份进项也丢不了。我料你这儿这房子一年得一千一二。同样的钱，纽约的公寓有的是；吃的嘛，我了解，样样比你这儿便宜——一磅便宜三四分。来！”
+这远不是他们头一回谈这件事；过去两年里，每隔三四个月，这位联合社人就上马奇这儿来一趟，把方案吹一遍，听听他的观感。来的次数多了，两人中间成了个玩笑。可这回富尔克森是当真的，马奇得较着劲才守得住一副回绝的定力。
+“我谅想多花不了——也不必多花——多少钱，可我不想去纽约；或者是我太太不想去。一回事。”
+“简直更是一回事，”富尔克森承认。
+马奇不大爱听他这份直率，端着架子往下说：“她不想去，很自然。她一向住在波士顿；她恋这个地方。你要是在波士顿办《第五个轮子》——”
+富尔克森缓缓地、怏怏地、却斩钉截铁地摇头。“不中。你还不如说圣路易斯或者辛辛那提。属于全美国的城市只有一座，就是纽约。”
+“是，我知道，”马奇叹道；“波士顿是波士顿人的，可你去作客，他们倒喜欢你宾至如归。”
+“你要肯一直造这样的句子，还想方设法塞进《联名信》，我就出四千，”富尔克森说。“你现在想想，马奇。同马奇太太*商量商量*；我知道你横竖要商量的；不如落个人情，劝你去商量。就说这是我劝的，下星期六以前把你们的定夺告诉我。”
+马奇按下屋角书桌的卷盖，送富尔克森出去。
+
+===Original===
+
+It was so late that the last of the chore-women who washed down the marble halls and stairs of the great building had wrung out her floor-cloth and departed, leaving spotless stone and a clean, damp smell in the darkening corridors behind her.
+“Couldn’t offer you such swell quarters in New York, March,” Fulkerson said, as he went tack-tacking down the steps with his small boot-heels. “But I’ve got my eye on a little house round in West Eleventh Street that I’m going to fit up for my bachelor’s hall in the third story, and adapt for *The Lone Hand* in the first and second, if this thing goes through; and I guess we’ll be pretty comfortable. It’s right on the Sand Strip﻿—no malaria of *any* kind.”
+“I don’t know that I’m going to share its salubrity with you yet,” March sighed, in an obvious travail which gave Fulkerson hopes.
+“Oh yes, you are,” he coaxed. “Now, you talk it over with your wife. You give her a fair, unprejudiced chance at the thing on its merits, and I’m very much mistaken in Mrs. March if she doesn’t tell you to go in and win. We’re bound to win!”
+They stood on the outside steps of the vast edifice beetling like a granite crag above them, with the stone groups of an allegory of life-insurance foreshortened in the bas-relief overhead. March absently lifted his eyes to it. It was suddenly strange after so many years’ familiarity, and so was the well-known street in its Saturday-evening solitude. He asked himself, with prophetic homesickness, if it were an omen of what was to be. But he only said, musingly: “A fortnightly. You know that didn’t work in England. *The Fortnightly* is published once a month now.”
+“It works in France,” Fulkerson retorted. “The *Revue des Deux Mondes* is still published twice a month. I guess we can make it work in America﻿—with illustrations.”
+“Going to have illustrations?”
+“My dear boy! What are you giving me? Do I look like the sort of lunatic who would start a thing in the twilight of the nineteenth century *without* illustrations? *Come* off!”
+“Ah, that complicates it! I don’t know anything about art.” March’s look of discouragement confessed the hold the scheme had taken upon him.
+“I don’t want you to!” Fulkerson retorted. “Don’t you suppose I shall have an art man?”
+“And will they﻿—the artists﻿—work at a reduced rate, too, like the writers, with the hopes of a share in the success?”
+“Of course they will!
+
+===Chinese===
+
+天已这么晚，大楼里擦洗大理石门厅和楼梯的打杂女工，最后一个也拧干抹布走了，在渐暗的走廊里留下一色的洁净和一股清爽的湿气。
+“在纽约我可提供不了这么气派的办公室，马奇，”富尔克森说，小鞋跟寫寫地敲着台阶往下走。“不过西十一街拐角上一座小房子，我盯上了，打算三楼拾掇出我的单身汉据点，一楼二楼布置给《孤掌》，这事要是成的话；咱们会住得挺舒坦。正坐在沙带上——什么瘴气都没有。”
+“我还没说要同你共享那块宝地的卫生呢，”马奇叹道，那副显而易见的临盆之苦给了富尔克森指望。
+“哦，你会的，”他哄道。“回头你同太太好好谈谈。你把这事好处坏处原原本本、不带偏见摆给她，我对马奇太太要是没看走眼，她准叫你放手去赢。咱们赢定了！”
+两人站在大厦外宽大的台阶上；大厦像一方花岗岩峭壁在他们头顶突兀耸峙，头顶的浮雕上，一组人寿保险的寓言石像被透视得变了形。马奇恍恍惚惚抬起眼看。相识多年之后，它忽然变得陌生起来；那条熟悉的街，在星期六黄昏的寂寥里也一样陌生。他带着预兆性的乡愁问自己：这是不是将来的兆头。可他只喃喃说：“半月刊。你知道那在英国没办成。《双周评论》如今一个月才出一回。”
+“在法国办得成，”富尔克森反驳。“《两世界评论》如今还是半月一出。我料咱们在美国也办得成——带插图。”
+“打算带插图？”
+“老兄！你把我当什么人？你看我像那种疯子吗——十九世纪的暮色里办刊物不带插图？醒醒吧！”
+“啊，这就复杂了！艺术我可一窍不通。”马奇那副丧气相，招认了这套方案在他身上已经扎了多深的根。
+“我用不着你懂！”富尔克森回敬。“你当我不会请一位美术先生？”
+“那么他们——画家们——也肯降格受酬，跟作家一样，指望成功里分红？”
+“当然肯！
+
+===Original===
+
+And if I want any particular man, for a card, I’ll pay him big money besides. But I can get plenty of first-rate sketches on my own terms. You’ll see! They’ll *pour* in!”
+“Look here, Fulkerson,” said March, “you’d better call this fortnightly of yours *The Madness of the Half-Moon*; or *Bedlam Broke Loose* wouldn’t be bad! Why do you throw away all your hard earnings on such a crazy venture? Don’t do it!” The kindness which March had always felt, in spite of his wife’s first misgivings and reservations, for the merry, hopeful, slangy, energetic little creature trembled in his voice. They had both formed a friendship for Fulkerson during the week they were together in Quebec. When he was not working the newspapers there, he went about with them over the familiar ground they were showing their children, and was simply grateful for the chance, as well as very entertaining about it all. The children liked him, too; when they got the clue to his intention, and found that he was not quite serious in many of the things he said, they thought he was great fun. They were always glad when their father brought him home on the occasion of Fulkerson’s visits to Boston; and Mrs. March, though of a charier hospitality, welcomed Fulkerson with a grateful sense of his admiration for her husband. He had a way of treating March with deference, as an older and abler man, and of qualifying the freedom he used toward everyone with an implication that March tolerated it voluntarily, which she thought very sweet and even refined.
+“Ah, *now* you’re talking like a man and a brother,” said Fulkerson. “Why, March, old man, do you suppose I’d come on here and try to talk you into this thing if I wasn’t morally, if I wasn’t perfectly, *sure* of success? There isn’t any if or and about it. I know my ground, every inch; and I don’t stand alone on it,” he added, with a significance which did not escape March. “When you’ve made up your mind I can give you the proof; but I’m not at liberty now to say anything more. I tell you it’s going to be a triumphal march from the word go, with coffee and lemonade for the procession along the whole line. All you’ve got to do is to fall in.” He stretched out his hand to March. “You let me know as soon as you can.”
+March deferred taking his hand till he could ask, “Where are you going?”
+“Parker House. Take the eleven for New York tonight.”
+
+===Chinese===
+
+我要点哪位特别的人物当招牌，我还额外出大价钱。可头等的速写，凭我开的价有的是。你瞧着！管保*哗哗*地来！”
+“我说，富尔克森，”马奇道，“你这份半月刊，最好叫《半月癨》；要么《疯人院大暴动》也不赖！你何苦把辛苦攒下的家底全押在这么个发疯的买卖上？别干！”尽管妻子起先满腹狐疑、诸多保留，马奇对这快活的、满怀希望的、满嘴行话的、精力充沛的小个子人物素来怀着的好意，此刻在他声音里发颤。在魁北克同处的那一个礼拜，他们夫妇俩都同富尔克森结下了友谊。他不在那儿钻营报馆的时候，就陪着他们重游他们领孩子们看熟的旧地，光是有这个机会他就领情不尽，一路上还妙语不断。孩子们也喜欢他；摸清了他的路数、发现他许多话不当真之后，孩子们觉得他好玩极了。富尔克森每回上波士顿，父亲把他领回家来，孩子们总是欢喜；马奇太太虽然待客矜持些，可富尔克森敬重她丈夫，她也带着感激欢迎他。他对马奇总有一副敬重的样子，当他是个年长而更能干的人；他待谁都随便，可这随便里带着一层意思：是马奇自愿容他如此。她觉得这一点很可爱，简直雅致。
+“啊，*这*才像句爷们儿、弟兄的话，”富尔克森说。“嗐，马奇老兄，你当我若不是从道义上、若不是十拿九稳地*认定*能成，会大老远跑来劝你入伙？这里头没有什么如果和但是。这块地我每一寸都踩实了；而且我不是一个人站在上面，”他添了一句，那话里的分量马奇没有漏过。“等你拿定了主意，我把凭证给你；眼下我不便多说。我告诉你，从起跑那一刻起，这就是一场得胜大游行，沿路全程给游行队伍备着咖啡和柠檬水。你只管入列。”他朝马奇伸出手来。“你尽早给我个信儿。”
+马奇把手悬着没接，先问：“你上哪儿去？”
+“帕克旅馆。赶十一点的火车回纽约。”
+
+===Original===
+
+“I thought I might walk your way.” March looked at his watch. “But I shouldn’t have time. Goodbye!”
+He now let Fulkerson have his hand, and they exchanged a cordial pressure. Fulkerson started away at a quick, light pace. Half a block off he stopped, turned round, and, seeing March still standing where he had left him, he called back, joyously, “I’ve got the name!”
+“What?”
+“*Every Other Week*.”
+“It isn’t bad.”
+“Ta-ta!”
+
+===Chinese===
+
+“我本想陪你走一段。”马奇看看表。“可来不及了。再见！”
+他这才把手给富尔克森，两人热热地一握。富尔克森迈开轻快的碎步走了。走出半条街，他停住，回过头，见马奇还站在他撇下他的地方，便欢天喜地地喊回来：“名字有了！”
+“什么？”
+“*《隔周刊》*。”
+“不赖。”
+“回见！”
+
+### II / 二
+===Original===
+
+All the way up to the South End March mentally prolonged his talk with Fulkerson, and at his door in Nankeen Square he closed the parley with a plump refusal to go to New York on any terms. His daughter Bella was lying in wait for him in the hall, and she threw her arms round his neck with the exuberance of her fourteen years and with something of the histrionic intention of her sex. He pressed on, with her clinging about him, to the library, and, in the glow of his decision against Fulkerson, kissed his wife, where she sat by the study lamp reading the *Transcript* through her first pair of eyeglasses: it was agreed in the family that she looked distinguished in them, or, at any rate, cultivated. She took them off to give him a glance of question, and their son Tom looked up from his book for a moment; he was in his last year at the high school, and was preparing for Harvard.
+“I didn’t get away from the office till half-past five,” March explained to his wife’s glance, “and then I walked. I suppose dinner’s waiting. I’m sorry, but I won’t do it anymore.”
+At table he tried to be gay with Bella, who babbled at him with a voluble pertness which her brother had often advised her parents to check in her, unless they wanted her to be universally despised.
+“Papa!” she shouted at last, “you’re not listening!”
+As soon as possible his wife told the children they might be excused. Then she asked, “What *is* it, Basil?”
+“What is what?” he retorted, with a specious brightness that did not avail.
+“What is on your mind?”
+“How do you know there’s anything?”
+“Your kissing me so when you came in, for one thing.”
+“Don’t I always kiss you when I come in?”
+“Not now. I suppose it isn’t necessary anymore. *Cela va sans baiser.*”
+“Yes, I guess it’s so; we get along without the symbolism now.” He stopped, but she knew that he had not finished.
+“Is it about your business? Have they done anything more?”
+“No; I’m still in the dark. I don’t know whether they mean to supplant me, or whether they ever did. But I wasn’t thinking about that. Fulkerson has been to see me again.”
+“Fulkerson?” She brightened at the name, and March smiled, too. “Why didn’t you bring him to dinner?”
+“I wanted to talk with you. Then you do like him?”
+“What has that got to do with it, Basil?”
+“Nothing! nothing! That is, he was boring away about that scheme of his again. He’s got it into definite shape at last.”
+
+===Chinese===
+
+去南端区的一路上，马奇在心里同富尔克森接着谈；到了南京广场家门口，这场谈判以他斩钉截铁的回绝收了尾：什么条件也不去纽约。女儿贝拉在过道里埋伏着他；她拔住他的脖子，带着十四岁小姑娘的欢腾，也带着她那个性别的一点戏剧腔。他挟着缠在身上的她一路进了书房，趁着回绝富尔克森的那股决断之勇，吻了妻子——她正坐在书房灯下，戴着她的第一副眼镜读《抄报》：家里公认她戴上眼镜气度不凡，至少算得有学问。她摘下眼镜，询问地看了他一眼；儿子汤姆从书本上抬头望了望；他念中学最后一年，正备考哈佛。
+“我五点半才离开办公室，”马奇对着妻子的眼色解释道，“然后一路走回来的。我料想晚饭等急了。对不住，往后再不了。”
+饭桌上他打起精神同贝拉逗笑；贝拉冲他叽叽喳喳，伶牙俐齿得不像话，她哥哥常劝父母管管她这毛病，除非想叫她人见人嫌。
+“爸爸！”她终于嚷起来，“你根本没在听！”
+他妻子赶紧找了个由头让孩子们退席。随后她问：“什么事，巴兹尔？”
+“什么事是什么事？”他顶了一句，装出一副机灵相，却不济事。
+“你心上压着什么事？”
+“你怎么知道我压着事？”
+“单说你进门那样亲我的一个劲儿。”
+“我进门不总是亲你吗？”
+“如今不了。我谅想是不再需要了。这就叫尽在不吻之中。”
+“是，我看也是；如今咱们不用这些个象征了。”他顿住，可她知道他没说完。
+“是生意上的事？他们又有什么动作了？”
+“没有；我还蒙在鼓里。我不知道他们是不是打算撤我，也不知道他们是否真有过这打算。可我想的不是这个。富尔克森又来找我了。”
+“富尔克森？”这名字叫她眼睛一亮，马奇也笑了。“怎么不带他来吃饭？”
+“我想先同你谈谈。这么说你真喜欢他？”
+“这同那个有什么相干，巴兹尔？”
+“不相干！不相干！就是说，他又缠着我讲他那个方案。如今总算有个定形了。”
+
+===Original===
+
+“What shape?”
+March outlined it for her, and his wife seized its main features with the intuitive sense of affairs which makes women such good businessmen when they will let it.
+“It *sounds* perfectly crazy,” she said, finally. “But it mayn’t be. The only thing I didn’t like about Mr. Fulkerson was his always wanting to chance things. But what have you got to do with it?”
+“What have I got to do with it?” March toyed with the delay the question gave him; then he said, with a sort of deprecatory laugh: “It seems that Fulkerson has had his eye on me ever since we met that night on the Quebec boat. I opened up pretty freely to him, as you do to a man you never expect to see again, and when I found he was in that newspaper syndicate business I told him about my early literary ambitions﻿—”
+“You can’t say that *I* ever discouraged them, Basil,” his wife put in. “I should have been willing, any time, to give up everything for them.”
+“Well, he says that I first suggested this brilliant idea to him. Perhaps I did; I don’t remember. When he told me about his supplying literature to newspapers for simultaneous publication, he says I asked: ‘Why not apply the principle of cooperation to a magazine, and run it in the interest of the contributors?’ and that set him to thinking, and he thought out his plan of a periodical which should pay authors and artists a low price outright for their work and give them a chance of the profits in the way of a percentage. After all, it isn’t so very different from the chances an author takes when he publishes a book. And Fulkerson thinks that the novelty of the thing would pique public curiosity, if it didn’t arouse public sympathy. And the long and short of it is, Isabel, that he wants me to help edit it.”
+“To edit it?” His wife caught her breath, and she took a little time to realize the fact, while she stared hard at her husband to make sure he was not joking.
+“Yes. He says he owes it all to me; that I invented the idea﻿—the germ﻿—the microbe.”
+His wife had now realized the fact, at least in a degree that excluded trifling with it. “That is very honorable of Mr. Fulkerson; and if he owes it to you, it was the least he could do.” Having recognized her husband’s claim to the honor done him, she began to kindle with a sense of the honor itself and the value of the opportunity.
+
+===Chinese===
+
+“什么形？”
+马奇给她勾了个轮廓；他妻子凭着女人对事务的直觉——这直觉只要她们肯用，就使她们个个是生意好手——一把抓住了它的要点。
+“听着*完全*是发疯，”她末了说。“可也未必。富尔克森先生唯一叫我犯嘀咕的，就是他总想赌运气。可这同你有什么相干？”
+“同我有什么相干？”马奇就着这问题给他的缓冲磨踢了一会儿，随即带着一点赔笑说：“看这样子，打魁北克船上那晚起，富尔克森就把我盯上了。我对他掏得挺痛快——人对一个指望再也见不着的人，照例如此——等我知道他干的是报纸稿件联合社那一行，我就把我早年的文学抱负告诉了他——”
+“你可不能说*我*泼过那些抱负的冷水，巴兹尔，”他妻子插进来。“随便什么时候，我都甘愿为它们撇下一切。”
+“呃，他说这个好点子最早还是我提示的。也许吧；我不记得了。他跟我讲他给各家报纸供稿件、同时刊行的事，他说我问了一句：‘干吗不把合作的原则用到杂志上，为撰稿人的利益来办？’这一问引他上了心，他琢磨出他的方案：办一种期刊，给作家画家们的作品一次付一笔低价，再让他们凭百分比沾利润的光。说到底，这同作者出书时冒的险也差不了多少。富尔克森认为，单凭这桩事的新奇就够勾公众的好奇，闹得好还能赢得公众的同情。长话短说，伊莎贝尔，他要我帮他编辑。”
+“编辑它？”他妻子屏住一口气，盯着丈夫端详了好一会儿，拿准他不是开玩笑，才慢慢消化这个事实。
+“是。他说这全都亏了我；说这主意——这胚芽——这微生物——是我发明的。”
+他妻子此刻消化完了这个事实，至少消化到不容再拿它当玩笑的程度。“富尔克森先生这很高尚；他既然亏了你，这也是他至少该做的。”她承认了丈夫受抬举的权利，随即就为这抬举本身、为这机会的价值热乎起来。
+
+===Original===
+
+“It’s a very high compliment to *you*, Basil﻿—a *very* high compliment. And you could give up this wretched insurance business that you’ve always hated so, and that’s making you so unhappy now that you think they’re going to take it from you. Give it up and take Mr. Fulkerson’s offer! It’s a perfect interposition, coming just at this time! Why, do it! Mercy!” she suddenly arrested herself, “he wouldn’t expect *you* to get along on the possible profits?” Her face expressed the awfulness of the notion.
+March smiled reassuringly, and waited to give himself the pleasure of the sensation he meant to give her. “If I’ll make striking phrases for it and edit it, too, he’ll give me four thousand dollars.”
+He leaned back in his chair, and stuck his hands deep into his pockets, and watched his wife’s face, luminous with the emotions that flashed through her mind﻿—doubt, joy, anxiety.
+“Basil! You don’t mean it! Why, *take* it! Take it *instantly*! *Oh*, what a thing to happen! *Oh*, what luck! But you deserve it, if you first suggested it. What an escape, what a triumph over all those hateful insurance people! Oh, Basil, I’m afraid he’ll change his mind! You ought to have accepted on the spot. You might have *known* I would approve, and you could *so* easily have taken it back if I didn’t. Telegraph him now! Run right out with the despatch﻿—Or we can send Tom!”
+In these imperatives of Mrs. March’s there was always much of the conditional. She meant that he should do what she said, if it were entirely right; and she never meant to be considered as having urged him.
+“And suppose his enterprise went wrong?” her husband suggested.
+“It won’t *go* wrong. Hasn’t he made a success of his syndicate?”
+“He says so﻿—yes.”
+“Very well, then, it stands to reason that he’ll succeed in this, too. He wouldn’t undertake it if he didn’t know it would succeed; he must have capital.”
+“It will take a great deal to get such a thing going; and even if he’s got an Angel behind him﻿—”
+She caught at the word﻿—“An Angel?”
+“It’s what the theatrical people call a financial backer. He dropped a hint of something of that kind.”
+“Of course, he’s got an Angel,” said his wife, promptly adopting the word. “And even if he hadn’t, still, Basil, I should be willing to have you risk it. The risk isn’t so great, is it? We shouldn’t be ruined if it failed altogether.
+
+===Chinese===
+
+“这是对你极高的恭维，巴兹尔——*顶*高的恭维。你正好可以撇下这倒胃口的保险行——你一向那么恨它，如今又以为人家要夺你的饭碗，愁成这样。撇下它，接富尔克森先生的聘！这真是天赐的转机，来得正是时候！哎，答应下来！天哪！”她忽然刹住自己，“他总不至于指望*你*指着那没影儿的红利过活吧？”她脸上的神色把这念头的可怕都写明了。
+马奇宽慰地笑了笑，且慢说破，好叫那句要给她的话给她个痛快。“要是我肯给它造警句、又给它当编辑，他出四千块一年。”
+他朝椅背上一靠，两手深深插进裤袋，看妻子的脸随着心里一道道闪过的情绪发亮——疑惑，欢喜，忧虑。
+“巴兹尔！你说的是真的！哎呀，*接着呀*！立刻接下！*哦*，这是多大的事！*哦*，多大的运气！可你配得上，谁叫这主意是你先出的。多大的翻身，对那伙讨厌的保险人多大的胜仗！哦，巴兹尔，我怕他变卦！你当时就该一口应下。你本该*知道*我会点头的；就算我不点头，你收回去也*容易得很*。现在就拍电报去！这就拿着电文跑出去——要不打发汤姆去！”
+马奇太太这些祈使句里，从来带着许多虚拟语气。她的意思是：倘若完全妥当，他就该照办；而她也从不打算被人当成是催逼过他的人。
+“倘若他这番事业砸了呢？”她丈夫提了一句。
+“它*不会*砸。他的联合社不是办成了吗？”
+“他说成了——是。”
+“那不就得了，照理这桩他也成。他若没有必成的把握就不会揽；他一定有本钱。”
+“要把这么一桩事张罗起来，要的本钱可不少；就算他背后真有位‘天使’——”
+她一把抓住这个词——“天使？”
+“就是戏班子的人管出钱后台的叫法。他漏过这么一句。”
+“当然，他有位天使，”他妻子说，立刻收编了这个词。“就算没有，巴兹尔，我也甘愿叫你去冒这个险。险不算大，是不是？就算全砸了，咱们也破产不了。”
+
+===Original===
+
+With our stocks we have two thousand a year, anyway, and we could pinch through on that till you got into some other business afterward, especially if we’d saved something out of your salary while it lasted. Basil, I want you to try it! I know it will give you a new lease of life to have a congenial occupation.” March laughed, but his wife persisted. “I’m all for your trying it, Basil; indeed I am. If it’s an experiment, you can give it up.”
+“It can give me up, too.”
+“Oh, nonsense! I guess there’s not much fear of that. Now, I want you to telegraph Mr. Fulkerson, so that he’ll find the despatch waiting for him when he gets to New York. I’ll take the whole responsibility, Basil, and I’ll risk all the consequences.”
+
+===Chinese===
+
+咱们这些股票，一年稳稳两千块，勒紧裤带靠它撑过去，等你日后另谋营生；再说那几年薪水里要是还能攒下几个，就更宽裕。巴兹尔，我要你去试！我知道，得一宗投合性子的营生，等于给你再活一场。”马奇笑了，他妻子却还往下逼。“我是全力主张你试的，巴兹尔；真心实意。就算是试验，还可以撒手嘛。”
+“它也可以撒我的手。”
+“哦，胡说！我谅这个没什么可怕的。听我说，你这就给富尔克森先生拍电报，叫他到纽约就见着电报在等着他。全责我来担，巴兹尔，一切后果我来当。”
+
+### III / 三
+===Original===
+
+March’s face had sobered more and more as she followed one hopeful burst with another, and now it expressed a positive pain. But he forced a smile and said: “There’s a little condition attached. Where did you suppose it was to be published?”
+“Why, in Boston, of course. Where else should it be published?”
+She looked at him for the intention of his question so searchingly that he quite gave up the attempt to be gay about it. “No,” he said, gravely, “it’s to be published in New York.”
+She fell back in her chair. “In New York?” She leaned forward over the table toward him, as if to make sure that she heard aright, and said, with all the keen reproach that he could have expected: “*In New York*, Basil! Oh, how *could* you have let me go on?”
+He had a sufficiently rueful face in owning: “I oughtn’t to have done it, but I got started wrong. I couldn’t help putting the best foot, forward at first﻿—or as long as the whole thing was in the air. I didn’t know that you would take so much to the general enterprise, or else I should have mentioned the New York condition at once; but, of course, that puts an end to it.”
+“Oh, of course,” she assented, sadly. “We *couldn’t* go to New York.”
+“No, I know that,” he said; and with this a perverse desire to tempt her to the impossibility awoke in him, though he was really quite cold about the affair himself now. “Fulkerson thought we could get a nice flat in New York for about what the interest and taxes came to here, and provisions are cheaper. But I should rather not experiment at my time of life. If I could have been caught younger, I might have been inured to New York, but I don’t believe I could stand it now.”
+“How I hate to have you talk that way, Basil! You are young enough to try anything﻿—anywhere; but you know I don’t like New York. I don’t approve of it. It’s so *big*, and *so* hideous! Of course I shouldn’t mind that; but I’ve always lived in Boston, and the children were born and have all their friendships and associations here.” She added, with the helplessness that discredited her good sense and did her injustice, “I have just got them both into the Friday afternoon class at Papanti’s, and you know how difficult that is.”
+March could not fail to take advantage of an occasion like this. “Well, that alone ought to settle it. Under the circumstances, it would be flying in the face of Providence to leave Boston.
+
+===Chinese===
+
+她一阵欢喜接着一阵欢喜地说下去，马奇的脸却越说越沉，此刻已是一片实实在在的痛楚。可他强挤出一个笑来：“这里头还有个小条件。你当它打算在哪儿出版？”
+“呃，当然是波士顿。不在波士顿出版在哪儿？”
+她探询地望着他，想看透这问话的用意，看得他全然放弃了拿它开玩笑的打算。“不，”他郑重地说，“它要在纽约出版。”
+她跌回椅子里。“在纽约？”她又隔着桌子朝前探过身去，像要确认自己没有听错，然后带着他意料得到的那份尖利的责备说：“*在纽约*，巴兹尔！哦，你怎么竟容我说下去？”
+他认错的脸上写满懊丧：“我本不该容你，可我一开头就错起。起初——整桩事还悬在半空的时候——我总忍不住把好脚往前伸。我不知道你对这桩大事业会热成这样，不然我早把纽约这一条讲了；当然，这一讲就全完了。”
+“哦，当然，”她悲切切地附和。“咱们*不能*去纽约。”
+“不，我知道，”他说；话说到这儿，他心里偏偏醒过来一股欲望，想引她去试试这不可能——虽然他自己对这桩事如今已经相当冷淡。“富尔克森算计着，纽约一套好公寓，同这儿付的利息加税钱差不离，吃食还便宜些。可到了我这个年纪，我不愿再作试验了。要是趁年轻被它逮住，兴许就熬成纽约人了；如今再受，我怕是受不住。”
+“你这样说真叫我难受，巴兹尔！你年轻得很，什么都试得——在哪儿都试得；可你知道我不喜欢纽约。我看不惯它。它那么*大*，又*那么*丑！这个我倒不计较；可我一向住在波士顿，孩子们也生在这儿，交情根基全在这儿。”她又添上一句，那份无助叫她的好见识落了空，也叫她受了冤屈：“我刚刚把姐儿俩都塞进帕潘蒂家的星期五下午班，你知道那有多难。”
+马奇断不会错过这样的机会。“呃，光这一条就够定案了。这情形下离开波士顿，简直是往天意脸上啐唾沫。
+
+===Original===
+
+The mere fact of a brilliant opening like that offered me on *The Microbe*, and the halcyon future which Fulkerson promises if we’ll come to New York, is as dust in the balance against the advantages of the Friday afternoon class.”
+“Basil,” she appealed, solemnly, “have I ever interfered with your career?”
+“I never had any for you to interfere with, my dear.”
+“Basil! Haven’t I always had faith in you? And don’t you suppose that if I thought it would really be for your advancement I would go to New York or anywhere with you?”
+“No, my dear, I don’t,” he teased. “If it would be for my salvation, yes, perhaps; but not short of that; and I should have to prove by a cloud of witnesses that it would. I don’t blame you. I wasn’t born in Boston, but I understand how you feel. And really, my dear,” he added, without irony, “I never seriously thought of asking you to go to New York. I *was* dazzled by Fulkerson’s offer, I’ll own that; but his choice of me as editor sapped my confidence in him.”
+“I don’t like to hear you say that, Basil,” she entreated.
+“Well, of course there were mitigating circumstances. I could see that Fulkerson meant to keep the whip-hand himself, and that was reassuring. And, besides, if the Reciprocity Life should happen not to want my services any longer, it wouldn’t be quite like giving up a certainty; though, as a matter of business, I let Fulkerson get that impression; I felt rather sneaking to do it. But if the worst comes to the worst, I can look about for something to do in Boston; and, anyhow, people don’t starve on two thousand a year, though it’s convenient to have five. The fact is, I’m too old to change so radically. If you don’t like my saying that, then *you* are, Isabel, and so are the children. I’ve no right to take them from the home we’ve made, and to change the whole course of their lives, unless I can assure them of something, and I can’t assure them of anything. Boston is big enough for us, and it’s certainly prettier than New York. I always feel a little proud of hailing from Boston; my pleasure in the place mounts the farther I get away from it. But I do appreciate it, my dear; I’ve no more desire to leave it than you have. You may be sure that if you don’t want to take the children out of the Friday afternoon class, I don’t want to leave my library here, and all the ways I’ve got set in. We’ll keep on.
+
+===Chinese===
+
+《微生物》给我那么一个光鲜的位子，富尔克森许下的太平盛世——只要我们肯去纽约——同比起星期五下午班的种种好处，天平上轻得同尘土一般。”
+“巴兹尔，”她郑重地质问，“我几时耽误过你的前程？”
+“我压根儿没有什么前程给你耽误，亲爱的。”
+“巴兹尔！我不是一向对你有信心么？你当我不认为这真是你的高升，就肯陪你上纽约、上哪儿都行么？”
+“不，亲爱的，我不当，”他逗她。“要是救我的灵魂，兴许行；不到那一步不行；而且我还得拉来一大群证人证明这层。我不怪你。我不是生在波士顿，可你的心思我懂。说真的，亲爱的，”他加了一句，不带讥诮，“我从来没认真想过叫你去纽约。富尔克森的开价叫*我*眼花，这我认账；可他挑中我当编辑，倒叫我对他的信心泄了气。”
+“你这样说我可不爱听，巴兹尔，”她恳求道。
+“呃，当然也有从轻的情节。我看得出来，富尔克森打算把缰绳攥在自己手里，这倒叫人放心。再说，万一互惠人寿当真不再用我，这也算不得丢掉一只到手的饭碗；不过论生意经，我故意让富尔克森得了那个印象；为这个我心里还真有点儿发虚。可真到了山穷水尽，我可以在波士顿另寻个事由；再说，一年两千块也饿不死人，虽然有五千当然更宽裕。实情是，我太老了，变不动这么大的根了。你不喜欢听我说老，那*你*老了，伊莎贝尔，孩子们也老了。我没有权利把他们从咱们一手建起的家里带走，把他们一辈子的路整个改掉，除非我保得他们什么，可我什么也保不了。波士顿对咱们够大了，也实在比纽约像样。我一向以波士顿人自居，心里有点得意；离它越远，越觉得它可亲。可我真是领它的情，亲爱的；我不想离开它，同你一样不想。你放心，你舍不得把孩子们拉出星期五下午班，我也舍不得我这书房，舍不得我在这里落定的一切规矩。咱们就这么过下去。
+
+===Original===
+
+Very likely the company won’t supplant me, and if it does, and Watkins gets the place, he’ll give me a subordinate position of some sort. Cheer up, Isabel! I have put Satan and his angel, Fulkerson, behind me, and it’s all right. Let’s go in to the children.”
+He came round the table to Isabel, where she sat in a growing distraction, and lifted her by the waist from her chair.
+She sighed deeply. “Shall we tell the children about it?”
+“No. What’s the use, now?”
+“There wouldn’t be any,” she assented. When they entered the family room, where the boy and girl sat on either side of the lamp working out the lessons for Monday which they had left over from the day before, she asked, “Children, how would you like to live in New York?”
+Bella made haste to get in her word first. “And give up the Friday afternoon class?” she wailed.
+Tom growled from his book, without lifting his eyes: “I shouldn’t want to go to Columbia. They haven’t got any dormitories, and you have to board round anywhere. Are you going to New York?” He now deigned to look up at his father.
+“No, Tom. You and Bella have decided me against it. Your perspective shows the affair in its true proportions. I had an offer to go to New York, but I’ve refused it.”
+
+===Chinese===
+
+多半公司不会撤我；真撤了，沃特金斯接了位子，也会给我个什么属员的差事。高兴点儿，伊莎贝尔！我已经把撒旦和他的天使富尔克森都甩在背后，没事了。去看孩子们吧。”
+他绕过桌子走到伊莎贝尔身边——她越坐越失魂落魄——拦腰把她从椅子里摊起来。
+她长叹一声。“要告诉孩子们吗？”
+“不。事已如此，还告诉什么？”
+“也是，”她应道。进了孩子们那间屋——姐弟俩分坐灯的两边，赶做前一天留下的星期一的功课——她问：“孩子们，去纽约住，你们喜欢吗？”
+贝拉抢着先开口：“那星期五下午班呢？”她哭丧着腔。
+汤姆埋在书里咕哝，眼也不抬：“我可不想上哥伦比亚。他们连宿舍都没有，还得自己四处找地方搭伙。你们要去纽约？”他这才肯抬眼看父亲。
+“不去，汤姆。你和贝拉替我拿定主意了。你们的见识把这桩事照出了原比例。有人请我去纽约，我回绝了。”
+
+### IV / 四
+===Original===
+
+March’s irony fell harmless from the children’s preoccupation with their own affairs, but he knew that his wife felt it, and this added to the bitterness which prompted it. He blamed her for letting her provincial narrowness prevent his accepting Fulkerson’s offer quite as much as if he had otherwise entirely wished to accept it. His world, like most worlds, had been superficially a disappointment. He was no richer than at the beginning, though in marrying he had given up some tastes, some preferences, some aspirations, in the hope of indulging them later, with larger means and larger leisure. His wife had not urged him to do it; in fact, her pride, as she said, was in his fitness for the life he had renounced; but she had acquiesced, and they had been very happy together. That is to say, they made up their quarrels or ignored them.
+They often accused each other of being selfish and indifferent, but she knew that he would always sacrifice himself for her and the children; and he, on his part, with many gibes and mockeries, wholly trusted in her. They had grown practically tolerant of each other’s disagreeable traits; and the danger that really threatened them was that they should grow too well satisfied with themselves, if not with each other. They were not sentimental, they were rather matter-of-fact in their motives; but they had both a sort of humorous fondness for sentimentality. They liked to play with the romantic, from the safe vantage-ground of their real practicality, and to divine the poetry of the commonplace. Their peculiar point of view separated them from most other people, with whom their means of self-comparison were not so good since their marriage as before. Then they had travelled and seen much of the world, and they had formed tastes which they had not always been able to indulge, but of which they felt that the possession reflected distinction on them. It enabled them to look down upon those who were without such tastes; but they were not ill-natured, and so they did not look down so much with contempt as with amusement. In their unfashionable neighborhood they had the fame of being not exclusive precisely, but very much wrapped up in themselves and their children.
+Mrs. March was reputed to be very cultivated, and Mr. March even more so, among the simpler folk around them.
+
+===Chinese===
+
+马奇的讥诣落在孩子们身上，无害——他们一心忙着各自的事；可他知道妻子感觉得到，这就给那讥诣之下的怨气又添了苦味。他怪她，怪她的乡土气、小心眼妨碍了他接受富尔克森的聘请，怪得那么理直气壮，倒仿佛若非如此他就真会一口应承似的。他那个世界，同大多数世界一样，表面看是一场失望。他不比当初更有钱，虽然结婚时他放弃了几种趣味、几样偏好、几个抱负，指望日后钱更宽、闲更大时再痛快满足它们。他妻子并没有撺撳他这样做；说实在的，她的得意——她自己讲——正在于他本配得上他舍弃的那种生活；可她默认了，而他们也一直过得很幸福。这就是说，他们吵了架就言归于好，或者干脆当它没有。
+他们常互斥自私、互斥冷漠，可她知道，为了她和孩子们他随时肯牺牲自己；他这一面呢，虽然连嘲带讥，对她却是全然信任。他们已经实际上互相容忍了彼此讨嫌的脾性；真正威胁着他们的危险是：就算彼此还没太满意，自己对自己却要太满意了。他们不感伤，动机上倒相当实际；可两个人都对感伤主义有一种带笑的偏爱。他们喜欢从自己坚实的实际这块安全高地上，拿罗曼蒂克当玩意儿耍，喜欢从平凡里嗅出诗意来。这个独特的视角把他们同大多数人分开；结婚以后，拿来自我攀比的对象，也不如婚前那么趁手了。当年他们游历过，见过世面，养成了一些趣味——未必总能满足，却自觉占有着它们就足以显得高人一等。这使他们能够瞧不起没有这些趣味的人；好在他们心肠不坏，所以那瞧不起里讥诣多而轻蔑少。在他们那个不入时的街区，他们有个名声：倒不说是孤高，只是极其缠在自己和孩子们身上。
+在他们周围那些淳朴街坊眼里，马奇太太算得极有教养，马奇先生更是。
+
+===Original===
+
+Their house had some good pictures, which her aunt had brought home from Europe in more affluent days, and it abounded in books on which he spent more than he ought. They had beautified it in every way, and had unconsciously taken credit to themselves for it. They felt, with a glow almost of virtue, how perfectly it fitted their lives and their children’s, and they believed that somehow it expressed their characters﻿—that it was like them. They went out very little; she remained shut up in its refinement, working the good of her own; and he went to his business, and hurried back to forget it, and dream his dream of intellectual achievement in the flattering atmosphere of her sympathy. He could not conceal from himself that his divided life was somewhat like Charles Lamb’s, and there were times when, as he had expressed to Fulkerson, he believed that its division was favorable to the freshness of his interest in literature. It certainly kept it a high privilege, a sacred refuge. Now and then he wrote something, and got it printed after long delays, and when they met on the St. Lawrence Fulkerson had some of March’s verses in his pocketbook, which he had cut out of a stray newspaper and carried about for years, because they pleased his fancy so much; they formed an immediate bond of union between the men when their authorship was traced and owned, and this gave a pretty color of romance to their acquaintance. But, for the most part, March was satisfied to read. He was proud of reading critically, and he kept in the current of literary interests and controversies. It all seemed to him, and to his wife at secondhand, very meritorious; he could not help contrasting his life and its inner elegance with that of other men who had no such resources. He thought that he was not arrogant about it, because he did full justice to the good qualities of those other people; he congratulated himself upon the democratic instincts which enabled him to do this; and neither he nor his wife supposed that they were selfish persons. On the contrary, they were very sympathetic; there was no good cause that they did not wish well; they had a generous scorn of all kinds of narrow-heartedness; if it had ever come into their way to sacrifice themselves for others, they thought they would have done so, but they never asked why it had not come in their way.
+
+===Chinese===
+
+他们的宅子里挂着几幅好画，是她姑母当年家境殷实时从欧洲带回来的；屋里满是书，他买书花的钱总过了头。他们把它处处装点起来，又不知不觉为此记了自己一功。他们怀着一种近乎德行的暖意，感到它同他们的日子、同孩子们的日子合辙合卵；他们相信它冥冥中表达着他们的性格——相信它像他们。他们极少出门；她闭在它的高雅里，修她自己的善；他去上他的班，巴不得早些回来把它忘掉，在她那片助兴的同情里，做他学问功名的梦。他瞒不过自己：他这份一分为二的日子，有点像查尔斯·兰姆；有些时候——他也对富尔克森这么说过——他相信这一分为二，恰使他保持着对文学的新鲜兴味。它确实使文学始终是一项高贵的特惠、一座神圣的避难所。他偶尔写点什么，搁置许久才登出来；两人在圣劳伦斯河上相遇时，富尔克森皮夹子里就存着马奇的几行诗——从一张流落的报纸上剪下来的，揣了好几年，因为实在合他的意；查明作者是谁、本人也认账之后，这几行诗立时成了两人结交的纽带，给他们的相识添了一抹漂亮的罗曼司色彩。可大部分时候，马奇满足于读。他以能批评地读书自负，始终追踪着文坛的兴趣与论战。这一切在他看来——在他妻子看来是二手的——都非常可称道；他不由得拿自己的日子、拿它内里的风雅，同比不上他这般家底的人比。他自认于此并不傲慢，因为他对别人的好处也充分作价；他还庆幸自己有民主的天性，容得他如此作价；他和妻子都不认为自己是自私的人。恰恰相反，他们极富同情；凡是好事业他们无不愿它兴旺；他们对一切心地狭隘报以慷慨的鄙夷；倘若舍己为人的机会真送到他们面前，他们想自己也是肯的——只是从不问一句，为什么从来不曾送到面前。
+
+===Original===
+
+They were very gentle and kind, even when most elusive; and they taught their children to loathe all manner of social cruelty. March was of so watchful a conscience in some respects that he denied himself the pensive pleasure of lapsing into the melancholy of unfulfilled aspirations; but he did not see that, if he had abandoned them, it had been for what he held dearer; generally he felt as if he had turned from them with a high, altruistic aim. The practical expression of his life was that it was enough to provide well for his family; to have cultivated tastes, and to gratify them to the extent of his means; to be rather distinguished, even in the simplification of his desires. He believed, and his wife believed, that if the time ever came when he really wished to make a sacrifice to the fulfilment of the aspirations so long postponed, she would be ready to join with heart and hand.
+When he went to her room from his library, where she left him the whole evening with the children, he found her before the glass thoughtfully removing the first dismantling pin from her back hair.
+“I can’t help feeling,” she grieved into the mirror, “that it’s I who keep you from accepting that offer. I know it is! I could go West with you, or into a new country﻿—anywhere; but New York terrifies me. I don’t like New York, I never did; it disheartens and distracts me; I can’t find myself in it; I shouldn’t know how to shop. I know I’m foolish and narrow and provincial,” she went on, “but I could never have any inner quiet in New York; I couldn’t live in the spirit there. I suppose people do. It can’t be that all these millions﻿—”
+“Oh, not so bad as that!” March interposed, laughing. “There aren’t quite two.”
+“I thought there were four or five. Well, no matter. You see what I am, Basil. I’m terribly limited. I couldn’t make my sympathies go round two million people; I should be wretched. I suppose I’m standing in the way of your highest interest, but I can’t help it. We took each other for better or worse, and you must try to bear with me﻿—” She broke off and began to cry.
+“*Stop* it!” shouted March. “I tell you I never cared anything for Fulkerson’s scheme or entertained it seriously, and I shouldn’t if he’d proposed to carry it out in Boston.” This was not quite true, but in the retrospect it seemed sufficiently so for the purposes of argument. “Don’t say another word about it.
+
+===Chinese===
+
+他们非常温柔和善，哪怕在最不易捉摸的时候；他们教孩子们憎恶一切社会上的残忍。马奇的良心在某些方面警惕得很，连沉入未遂抱负的忧郁这种悱恻的乐趣，他都不给自己；可他没有看到：他若真抛弃了那些抱负，也是拿它们换了他更珍爱的东西；大体上，他倒觉得自己是怀着一种高尚的、利他的目的从它们跟前转过身去的。他生活的实际表达是：把家养好就尽够了；有教养的趣味，并在财力之内满足它们；连在欲望的简化里，也显得相当出众。他相信，他妻子也相信：一旦他真想为这些久搁的抱负作一次牺牲，她会全心全意同他合力的。
+他从书房到她房里去时——整个晚上她把他和孩子们留在书房——见她正对着镜子若有所思地从后发髻上拔下第一根卸妆的簪针。
+“我没法不想，”她对着镜子发愁，“是我拖住了你，没让你应下那个聘。我知道就是！跟你去西部、去生地方，我都行——哪儿都行；就是纽约叫我怕。我不喜欢纽约，从来不喜欢；它叫我丧气，叫我乱；我在里头找不着自己；我连东西都不会买。我知道我又蠢又窄又土，”她接着说，“可我在纽约永远得不着内心的安静；我在那儿没法活在灵里。我谅人们也照样活。总不见得这几百万人都——”
+“哦，没那么糟！”马奇笑着打断。“不到两百万呢。”
+“我还当有四五百万。喍，不管它。你瞧我这个人，巴兹尔。我有限得很。我的同情心照管不了两百万人；我会苦死。我谅我正挡着你顶高的利益，可我没办法。咱们好歹祸福都认了，你得多担待我——”她断了话头，哭起来。
+“*别*哭了！”马奇喝道。“我告诉你，富尔克森那套方案我从没放在心上，从没认真考虑过，就算他打算在波士顿办，我也不考虑。”这不太是真话，可回头想来，拿去争辩，也够真的了。“这事再提一个字也休。
+
+===Original===
+
+The thing’s over now, and I don’t want to think of it anymore. We couldn’t change its nature if we talked all night. But I want you to understand that it isn’t your limitations that are in the way. It’s mine. I shouldn’t have the courage to take such a place; I don’t think I’m fit for it, and that’s the long and short of it.”
+“Oh, you don’t know how it hurts me to have you say that, Basil.”
+---
+The next morning, as they sat together at breakfast, without the children, whom they let lie late on Sunday, Mrs. March said to her husband, silent over his fish-balls and baked beans: “We will go to New York. I’ve decided it.”
+“Well, it takes two to decide that,” March retorted. “We are not going to New York.”
+“Yes, we are. I’ve thought it out. Now, listen.”
+“Oh, I’m willing to listen,” he consented, airily.
+“You’ve always wanted to get out of the insurance business, and now with that fear of being turned out which you have you mustn’t neglect this offer. I suppose it has its risks, but it’s a risk keeping on as we are; and perhaps you will make a great success of it. I do want you to try, Basil. If I could once feel that you had fairly seen what you could do in literature, I should die happy.”
+“Not immediately after, I hope,” he suggested, taking the second cup of coffee she had been pouring out for him. “And Boston?”
+“We needn’t make a complete break. We can keep this place for the present, anyway; we could let it for the winter, and come back in the summer next year. It would be change enough from New York.”
+“Fulkerson and I hadn’t got as far as to talk of a vacation.”
+“No matter. The children and I could come. And if you didn’t like New York, or the enterprise failed, you could get into something in Boston again; and we have enough to live on till you did. Yes, Basil, I’m going.”
+“I can see by the way your chin trembles that nothing could stop you. *You* may go to New York if you *wish*, Isabel, but I shall stay here.”
+“Be serious, Basil. I’m in earnest.”
+“Serious? If I were any more serious I should shed tears. Come, my dear, I know what you mean, and if I had my heart set on this thing﻿—Fulkerson always calls it ‘this thing’﻿—I would cheerfully accept any sacrifice you could make to it. But I’d rather not offer you up on a shrine I don’t feel any particular faith in.
+
+===Chinese===
+
+如今事情完了，我不想再想它。咱们就是谈上一整夜，也改不了它的性质。可我要你明白：挡道的不是你的限度，是我的。这样的位子我没胆子接；我看我干不了，一句话说尽。”
+“哦，你说这话，你不知道多伤我心，巴兹尔。”
+---
+第二天早晨，夫妇俩没有孩子作伴——星期天他们由着孩子们赖床——坐下用早餐，马奇对着鱼肉丸和烤豆闷头不语，马奇太太对他说：“咱们去纽约。我定了。”
+“呃，这可得两个人才能定，”马奇回敬。“咱们不去纽约。”
+“去的。我想透了。你听我说。”
+“哦，我听着呢，”他轻飘飘地应承。
+“你一直想脱离保险这行；如今又添了这份怕被撵的心思，这个机会你千万不能怠慢。风险自然有，可照旧撑下去一样是风险；兴许你还大获全成呢。我实在要你去试，巴兹尔。我只要能亲眼看你公平地试一回你在文学上到底能干什么，我就死也瞑目了。”
+“可别紧跟着就死，”他接口说，接过她正给他斟的第二杯咖啡。“那波士顿呢？”
+“咱们不必断得那么绝。眼前这宅子先留着；冬天可以租出去，明年夏天回来住。同纽约比，换换空气也够了。”
+“富尔克森同我还没谈到休假这一层。”
+“不要紧。我和孩子们自管回来。倘若你不喜欢纽约，或那桩事业砸了，你在波士顿再寻个事由也不难；在寻着以前，咱们的嚼谷尽够。是的，巴兹尔，我去定了。”
+“瞧你下巴直颤，我就知道什么都拦不住你了。你*要*去纽约就去吧，伊莎贝尔，我可是留在这儿。”
+“正经点儿，巴兹尔。我说的是正经话。”
+“正经？再正经一点我就要掉泪了。得啦，亲爱的，你的意思我懂；倘若我一心扑在这桩事上——富尔克森总管它叫‘这桩事’——你肯为它作什么牺牲我都甘心领受。可我不愿意把你献在一座我自己都不大信的神坛上。
+
+===Original===
+
+I’m very comfortable where I am; that is, I know just where the pinch comes, and if it comes harder, why, I’ve got used to bearing that kind of pinch. I’m too old to change pinches.”
+“Now, that *does* decide me.”
+“It decides me, too.”
+“I will take all the responsibility, Basil,” she pleaded.
+“Oh yes; but you’ll hand it back to me as soon as you’ve carried your point with it. There’s nothing mean about you, Isabel, where responsibility is concerned. No; if I do this thing﻿—Fulkerson again! I can’t get away from ‘this thing’; it’s ominous﻿—I must do it because I want to do it, and not because you wish that you wanted me to do it. I understand your position, Isabel, and that you’re really acting from a generous impulse, but there’s nothing so precarious at our time of life as a generous impulse. When we were younger we could stand it; we could give way to it and take the consequences. But now we can’t bear it. We must act from cold reason even in the ardor of self-sacrifice.”
+“Oh, as if you did that!” his wife retorted.
+“Is that any cause why you shouldn’t?” She could not say that it was, and he went on triumphantly: “No, I won’t take you away from the only safe place on the planet and plunge you into the most perilous, and then have you say in your revulsion of feeling that you were all against it from the first, and you gave way because you saw I had my heart set on it.” He supposed he was treating the matter humorously, but in this sort of banter between husband and wife there is always much more than the joking. March had seen some pretty feminine inconsistencies and trepidations which once charmed him in his wife hardening into traits of middle-age which were very like those of less interesting older women. The sight moved him with a kind of pathos, but he felt the result hindering and vexatious.
+She now retorted that if he did not choose to take her at her word he need not, but that whatever he did she should have nothing to reproach herself with; and, at least, he could not say that she had trapped him into anything.
+“What do you mean by trapping?” he demanded.
+“I don’t know what *you* call it,” she answered; “but when you get me to commit myself to a thing by leaving out the most essential point, *I* call it trapping.”
+“I wonder you stop at trapping, if you think I got you to favor Fulkerson’s scheme and then sprung New York on you.
+
+===Chinese===
+
+我如今待得挺舒坦；就是说，我知道难处打哪儿来；难处来得再狠些，呃，这类难处我也受惯了。我这岁数，换一种难处，换不动喽。”
+“听你这话，我*算*拿定主意了。”
+“也算替我拿定了。”
+“全责我来担，巴兹尔，”她央告。
+“哦，是；等你拿它把你的理讲赢了，转头就双手奉还给我。论担责任，你可大方得很，伊莎贝尔。不；我若干这桩事——又是富尔克森的词！我甩不掉‘这桩事’了；兆头不好——也得是我自己想干才干，不能是你巴望我想干我就干。你的处境我懂，伊莎贝尔，我也知道你实在是一片慷慨的冲动；可到了咱们这年纪，天下再没有比慷慨的冲动更悬的东西了。年轻时咱们经得起；由着它来，后果认下就是。如今受不了了。哪怕在自我牺牲的热火里，咱们也得凭冷静的理性行事。”
+“哦，说得好像你倒做得到似的！”他妻子顶了一句。
+“难道这就成了你不做的理由？”她说不出这算理由，他便乘胜追击：“不，我不把你从地球上唯一稳妥的地方拖走，扔进顶凶险的地方，回头等你情意一翻，说你从头就反对，说你是看我铁了心才让的步。”他自以为在拿这桩事打趣，可夫妇间这类调侃，从来不只全是玩笑。马奇眼见妻子身上几样一度叫他着迷的、女性的出尔反尔与惊惊乍乍，正凝成中年的习性，同那些乏味的老妇人愈来愈像。这光景叫他生出几分哀怜，可也觉得这后果碍事、气人。
+她回敬说：他若不肯把她的话当话，随他；只是无论他做什么，她自己无可自责；至少他不能说，她是设了套叫他钻的。
+“你说设套是什么意思？”他质问。
+“你们管这个叫什么我不管，”她答道，“可你把顶要紧的一条瞒掉，哄我上了这条船，*我*就叫它设套。”
+“你既认到我先哄你赞成了富尔克森的方案、又冷不丁把纽约抖出来，我倒奇怪你只说个设套。
+
+===Original===
+
+I don’t suppose you do, though. But I guess we won’t talk about it anymore.”
+He went out for a long walk, and she went to her room. They lunched silently together in the presence of their children, who knew that they had been quarrelling, but were easily indifferent to the fact, as children get to be in such cases; nature defends their youth, and the unhappiness which they behold does not infect them. In the evening, after the boy and girl had gone to bed, the father and mother resumed their talk. He would have liked to take it up at the point from which it wandered into hostilities, for he felt it lamentable that a matter which so seriously concerned them should be confused in the fumes of senseless anger; and he was willing to make a tacit acknowledgment of his own error by recurring to the question, but she would not be content with this, and he had to concede explicitly to her weakness that she really meant it when she had asked him to accept Fulkerson’s offer. He said he knew that; and he began soberly to talk over their prospects in the event of their going to New York.
+“Oh, I see you are going!” she twitted.
+“I’m going to stay,” he answered, “and let them turn me out of my agency here,” and in this bitterness their talk ended.
+
+===Chinese===
+
+不过我谅你不是那个意思。算了，这事咱们不谈了。”
+他出门长走去了，她回自己房里。当着孩子们的面，两人默然共进午餐；孩子们知道他们吵了架，却照例轻易地不把它当回事——这种事上孩子们都是如此；天性护着他们的青春，他们眼见的这份不快传染不上他们。晚上，姐弟俩睡下之后，父母把话头又续上。他本想从误入敌意的那一点上接起，因为他觉得，一桩如此切身的大事竟搅在无谓的怒气烟雾里，实在可叹；他也愿意用回到这个问题上来的方式，默认自己一方之失；可她不肯就此满足，他只好把话挑明，迁就她的软弱，承认她劝他接受富尔克森的聘那时是真心的。他说他知道是真心；随后他郑重其事地同她盘算起去纽约之后的种种前景。
+“哦，我看你是去定了！”她逴他。
+“我是留定了，”他答，“留在这儿叫他们撵出我的代理位子”；话就在这点苦味里收了场。
+
+### V / 五
+===Original===
+
+His wife made no attempt to renew their talk before March went to his business in the morning, and they parted in dry offence. Their experience was that these things always came right of themselves at last, and they usually let them. He knew that she had really tried to consent to a thing that was repugnant to her, and in his heart he gave her more credit for the effort than he had allowed her openly. She knew that she had made it with the reservation he accused her of, and that he had a right to feel sore at what she could not help. But he left her to brood over his ingratitude, and she suffered him to go heavy and unfriended to meet the chances of the day. He said to himself that if she had assented cordially to the conditions of Fulkerson’s offer, he would have had the courage to take all the other risks himself, and would have had the satisfaction of resigning his place. As it was, he must wait till he was removed; and he figured with bitter pleasure the pain she would feel when he came home some day and told her he had been supplanted, after it was too late to close with Fulkerson.
+He found a letter on his desk from the secretary, “Dictated,” in typewriting, which briefly informed him that Mr. Hubbell, the Inspector of Agencies, would be in Boston on Wednesday, and would call at his office during the forenoon. The letter was not different in tone from many that he had formerly received; but the visit announced was out of the usual order, and March believed he read his fate in it. During the eighteen years of his connection with it﻿—first as a subordinate in the Boston office, and finally as its general agent there﻿—he had seen a good many changes in the Reciprocity; presidents, vice-presidents, actuaries, and general agents had come and gone, but there had always seemed to be a recognition of his efficiency, or at least sufficiency, and there had never been any manner of trouble, no question of accounts, no apparent dissatisfaction with his management, until latterly, when there had begun to come from headquarters some suggestions of enterprise in certain ways, which gave him his first suspicions of his clerk Watkins’s willingness to succeed him; they embodied some of Watkins’s ideas.
+
+===Chinese===
+
+第二天早上马奇去上班前，妻子没有再提他们那场话，两人干巴巴地怄着气分了手。凭他们的经验，这类事情到头来总会自己好起来，他们通常也就由它去。他知道她方才真努力过，想应承一件她厌恶的事；他心里给这份努力记的功，比当面给她的多。她知道自己应承时确实留着被他指责的那点保留，也知道自己管不住的地方，他有权利感到痛。可他由她去反刍他的忘恩负义，她也由他带着一肚子沉重、没个亲近的人，去迎接这一天里种种的变数。他对自己说：倘若她当时痛痛快快应承了富尔克森开出的条件，他就有胆子把别的风险一肩挑，还能享受辞职的痛快。如今呢，只好等人家来撤他；他苦中带甜地想象：哪天他回家告诉她自己被人顶了，而同富尔克森成交已经太迟，她该多么心疼。
+他在桌上发现一封秘书的来信，打字机打的，注明“口授”，简短通知他：代理稽查哈贝尔先生星期三到波士顿，上午将到他办公室来访。这封信的口气同他往常收到的许多没有两样；可宣布的这次来访不合常规，马奇相信他在里头读出了自己的命运。他同这家公司相连十八年——先当波士顿分处的属员，最后当上这里的总代理——这十八年里他眼见互惠人寿换了不少花样；总裁、副总裁、精算师、总代理来了又去，可上层似乎一向认可他的能干，至少认可他的胜任，从来没有闹过什么别扭：账目没有问题，对他的经营也看不出不满；直到近来，总部开始送来某些方面“进取”的建议，才叫他头一回疑心他的文书沃特金斯有接替他的意思；那些建议里有几条正是沃特金斯的主意。
+
+===Original===
+
+The things proposed seemed to March undignified, and even vulgar; he had never thought himself wanting in energy, though probably he had left the business to take its own course in the old lines more than he realized. Things had always gone so smoothly that he had sometimes fancied a peculiar regard for him in the management, which he had the weakness to attribute to an appreciation of what he occasionally did in literature, though in saner moments he felt how impossible this was. Beyond a reference from Mr. Hubbell to some piece of March’s which had happened to meet his eye, no one in the management ever gave a sign of consciousness that their service was adorned by an obscure literary man; and Mr. Hubbell himself had the effect of regarding the excursions of March’s pen as a sort of joke, and of winking at them; as he might have winked if once in a way he had found him a little the gayer for dining.
+March wore through the day gloomily, but he had it on his conscience not to show any resentment toward Watkins, whom he suspected of wishing to supplant him, and even of working to do so. Through this self-denial he reached a better mind concerning his wife. He determined not to make her suffer needlessly, if the worst came to the worst; she would suffer enough, at the best, and till the worst came he would spare her, and not say anything about the letter he had got.
+But when they met, her first glance divined that something had happened, and her first question frustrated his generous intention. He had to tell her about the letter. She would not allow that it had any significance, but she wished him to make an end of his anxieties and forestall whatever it might portend by resigning his place at once. She said she was quite ready to go to New York; she had been thinking it all over, and now she really wanted to go. He answered, soberly, that he had thought it over, too; and he did not wish to leave Boston, where he had lived so long, or try a new way of life if he could help it. He insisted that he was quite selfish in this; in their concessions their quarrel vanished; they agreed that whatever happened would be for the best; and the next day he went to his office fortified for any event.
+His destiny, if tragical, presented itself with an aspect which he might have found comic if it had been another’s destiny. Mr.
+
+===Chinese===
+
+那些提议的事在马奇看来有失体面，简直流俗；他从不觉得自己缺魄力，虽然多半他把这摊生意放任在旧轨道上滑行，比他自己意识到的还多。事情一向顺遂，以致他有时幻想上层对他有一份特别的眷顾；他有个弱点，把这份眷顾归因于上层赏识他偶尔弄弄文学，虽然神志清明的时候他也觉得这不可能。上层里除了哈贝尔先生有一回提过一句恰好入他眼的马奇的什么文章，谁也不曾露出一点知觉，知道他们的机构里点缀着一位无名的文人；而哈贝尔先生本人的态度，是把马奇的笔头出游当作一类玩笑，睷一只眼闭一只眼——好比偶尔发现他哪天喝了两盅、兴致略高，也就眨一眨眼那样。
+马奇阴沉地挨过了这一天；可他心里记着一条：不能对沃特金斯露一点怨色——他疑心这人想顶他，甚至正在钻营。熬过这份克己，他对妻子的气也顺了些。他打定主意：真到山穷水尽，也不叫她白受罪；最好的情形她受的罪也够多了；在水尽之前他要护着她，收到的信一个字也不提。
+可两人一见面，她第一眼就看出出了事，第一问就把他那番美意问垮了。他只好把信的事说了。她不认这信有什么深意，只希望他把焦虑一刀了断，先发制人，立刻辞职。她说她已经完全预备好去纽约；这事她翻来覆去想了个透，如今是真心想去了。他郑重地答：他也想了个透；他不愿离开住了这么久的波士顿，能不另起一行炉灶就不另起。他一口咬定这上头他自私得很；两人各自退了一步，那场气也散了；他们一致认为，无论怎样都是好的；第二天他去上班，任什么变故都扛得住了。
+他的命运，倘若是出悲剧，那它摆出的那副架子，落在别人身上他多半会觉得是喜剧。哈贝尔
+
+===Original===
+
+Hubbell brought March’s removal, softened in the guise of a promotion. The management at New York, it appeared, had acted upon a suggestion of Mr. Hubbell’s, and now authorized him to offer March the editorship of the monthly paper published in the interest of the company; his office would include the authorship of circulars and leaflets in behalf of life-insurance, and would give play to the literary talent which Mr. Hubbell had brought to the attention of the management; his salary would be nearly as much as at present, but the work would not take his whole time, and in a place like New York he could get a great deal of outside writing, which they would not object to his doing.
+Mr. Hubbell seemed so sure of his acceptance of a place in every way congenial to a man of literary tastes that March was afterward sorry he dismissed the proposition with obvious irony, and had needlessly hurt Hubbell’s feelings; but Mrs. March had no such regrets. She was only afraid that he had not made his rejection contemptuous enough. “And now,” she said, “telegraph Mr. Fulkerson, and we will go at once.”
+“I suppose I could still get Watkins’s former place,” March suggested.
+“Never!” she retorted. “Telegraph instantly!”
+They were only afraid now that Fulkerson might have changed his mind, and they had a wretched day in which they heard nothing from him. It ended with his answering March’s telegram in person. They were so glad of his coming, and so touched by his satisfaction with his bargain, that they laid all the facts of the case before him. He entered fully into March’s sense of the joke latent in Mr. Hubbell’s proposition, and he tried to make Mrs. March believe that he shared her resentment of the indignity offered her husband.
+March made a show of willingness to release him in view of the changed situation, saying that he held him to nothing. Fulkerson laughed, and asked him how soon he thought he could come on to New York. He refused to reopen the question of March’s fitness with him; he said they had gone into that thoroughly, but he recurred to it with Mrs. March, and confirmed her belief in his good sense on all points. She had been from the first moment defiantly confident of her husband’s ability, but till she had talked the matter over with Fulkerson she was secretly not sure of it; or, at least, she was not sure that March was not right in distrusting himself.
+
+===Chinese===
+
+先生带来的，是马奇的罢免，却包装成升迁，裹了一层软和。原来纽约总管理层采纳了哈贝尔先生的一项建议，授权他向马奇提出：请他出任公司所办宣传月刊的主编；这职位还兼管为人寿保险撰写传单、小册子，正好让哈贝尔先生引荐给上层的文学才华有个用武之地；薪水同眼下差不多，事务又不占全副工夫，在纽约那种地方，外头的写作活计他能接一大堆，公司也不会反对。
+哈贝尔先生那么有把握，认定这样一个处处投合文人趣味的位子必定被接受，事后马奇很后悔自己只用一眼讥诣就打发了这提议，无缘无故伤了哈贝尔的感情；马奇太太可没有这份悔意。她只怕他回绝得不够轻蔑。“这下，”她说，“给富尔克森先生拍电报，咱们这就走。”
+“我谅我还捞得着沃特金斯原先的位子，”马奇提议。
+“想也别想！”她顶回去。“立刻拍！”
+如今他们只怕富尔克森变了卦；音讯全无地熬了倒霉的一天，末了是他亲自登门，回了马奇的电报。他的到来叫他们那么欢喜，他对这笔买卖的那份得意又那么叫人感动，他们就把事情的原原本本都摆给了他。马奇觉得哈贝尔先生的提议里埋着笑话，富尔克森全盘会意；他又极力叫马奇太太相信，她丈夫受的这一份侮辱，他也义愤填膦。
+马奇做出一副愿意放手的姿态，说局面既已变了，他不追究他什么责任。富尔克森哈哈一笑，问他多快能来纽约。马奇够不够格的问题，他拒绝重开；说那个他们早掰扯透了；可他在马奇太太那边又绕回来，处处印证了她对丈夫见识的信心。她打第一刻起就对丈夫的才干摆出一副挑衅式的笃定；可在同富尔克森谈透之前，她私下并没有底；至少，她拿不准马奇信不过自己是不是信得有理。
+
+===Original===
+
+When she clearly understood, now, what Fulkerson intended, she had no longer a doubt. He explained how the enterprise differed from others, and how he needed for its direction a man who combined general business experience and business ideas with a love for the thing and a natural aptness for it. He did not want a young man, and yet he wanted youth﻿—its freshness, its zest﻿—such as March would feel in a thing he could put his whole heart into. He would not run in ruts, like an old fellow who had got hackneyed; he would not have any hobbies; he would not have any friends or any enemies. Besides, he would have to meet people, and March was a man that people took to; she knew that herself; he had a kind of charm. The editorial management was going to be kept in the background, as far as the public was concerned; the public was to suppose that the thing ran itself. Fulkerson did not care for a great literary reputation in his editor﻿—he implied that March had a very pretty little one. At the same time the relations between the contributors and the management were to be much more intimate than usual. Fulkerson felt his personal disqualification for working the thing socially, and he counted upon Mr. March for that; that was to say, he counted upon Mrs. March.
+She protested he must not count upon her; but it by no means disabled Fulkerson’s judgment in her view that March really seemed more than anything else a fancy of his. He had been a fancy of hers; and the sort of affectionate respect with which Fulkerson spoke of him laid forever some doubt she had of the fineness of Fulkerson’s manners and reconciled her to the graphic slanginess of his speech.
+The affair was now irretrievable, but she gave her approval to it as superbly as if it were submitted in its inception. Only, Mr. Fulkerson must not suppose she should ever like New York. She would not deceive him on that point. She never should like it. She did not conceal, either, that she did not like taking the children out of the Friday afternoon class; and she did not believe that Tom would ever be reconciled to going to Columbia. She took courage from Fulkerson’s suggestion that it was possible for Tom to come to Harvard even from New York; and she heaped him with questions concerning the domiciliation of the family in that city.
+
+===Chinese===
+
+如今她清清楚楚明白了富尔克森的打算，疑心全消。他讲清这桩事业同别桩怎么个不同法，讲清他需要怎样一个人来掌舵：既要有一般的生意历练、生意头脑，又要爱好这一行，天生对路。他不要年轻人，可又要年轻——要那份新鲜、那份兴头——马奇碰上一件能掏整颗心的事，自会有这一口。他不会像跑惯了辙的老家伙那样墨守成规；他没有什么癖好；他没什么朋友，也没什么冤家。再说，还得会应酬人，而马奇是人缘好的人；这个她自己知道；他有一种说不出的招人喜欢。编辑那边，对公众要尽量往后站；公众要以为这桩事是自己转起来的。富尔克森不稀罕他的主编有多大的文学名声——他暗示马奇那一小点儿名声怪不错——但同时，撰稿人同管理层的关系又要比寻常亲密得多。富尔克森自知这桩事的社交应酬他玩不转，他把这一层指望在马奇先生身上；也就是说，指望在马奇太太身上。
+她抗议说可别指望她；可在她看来，马奇实在是富尔克森的一件偏爱，这丝毫也不折损富尔克森的眼力。他原是她的一件偏爱；富尔克森说起他来那份又亲又敬的口气，把她心里对富尔克森风度的几分疑虑永远压平了，也叫她听得惯他满口生动的行话。
+事到如今已无回头路，可她批起这桩事来还是那般雍容，仿佛它刚起头送来给她裁夺似的。只是富尔克森先生休想她将来会喜欢纽约。这一点她不哄他。她永远不会喜欢它。她也不隐瞒：把孩子们拉出星期五下午班，她不甘心；汤姆肯不肯认哥伦比亚的命，她也不信。听富尔克森说汤姆住纽约也照样能考哈佛，她才壮起来；跟着就拿全家在那座城里如何落脚的事，把他问了个底朝天。
+
+===Original===
+
+He tried to know something about the matter, and he succeeded in seeming interested in points necessarily indifferent to him.
+
+===Chinese===
+
+这桩事他尽力装懂，在那些于他本无所谓的问题上，也果然装出了兴味。
+
+### VI / 六
+===Original===
+
+In the uprooting and transplanting of their home that followed, Mrs. March often trembled before distant problems and possible contingencies, but she was never troubled by present difficulties. She kept up with tireless energy; and in the moments of dejection and misgiving which harassed her husband she remained dauntless, and put heart into him when he had lost it altogether.
+She arranged to leave the children in the house with the servants, while she went on with March to look up a dwelling of some sort in New York. It made him sick to think of it; and, when it came to the point, he would rather have given up the whole enterprise. She had to nerve him to it, to represent more than once that now they had no choice but to make this experiment. Every detail of parting was anguish to him. He got consolation out of the notion of letting the house furnished for the winter; that implied their return to it, but it cost him pangs of the keenest misery to advertise it; and, when a tenant was actually found, it was all he could do to give him the lease. He tried his wife’s love and patience as a man must to whom the future is easy in the mass but terrible as it translates itself piecemeal into the present. He experienced remorse in the presence of inanimate things he was going to leave as if they had sensibly reproached him, and an anticipative homesickness that seemed to stop his heart. Again and again his wife had to make him reflect that his depression was not prophetic. She convinced him of what he already knew, and persuaded him against his knowledge that he could be keeping an eye out for something to take hold of in Boston if they could not stand New York. She ended by telling him that it was too bad to make her comfort him in a trial that was really so much more a trial to her. She had to support him in a last access of despair on their way to the Albany depot the morning they started to New York; but when the final details had been dealt with, the tickets bought, the trunks checked, and the handbags hung up in their car, and the future had massed itself again at a safe distance and was seven hours and two hundred miles away, his spirits began to rise and hers to sink. He would have been willing to celebrate the taste, the domestic refinement, of the ladies’ waiting-room in the depot, where they had spent a quarter of an hour before the train started.
+
+===Chinese===
+
+随后那场拔根移居的工程里，马奇太太在远虑和可能的意外面前常常发怵，眼前的难处却从不叫她为难。她撑持得不倦；丈夫被沮丧疑虑纠缠的时刻，她始终无畏，他彻底泄了气，她就给他打气。
+她安排孩子们同仆人留在宅子里，自己随马奇先去纽约寻个落脚处。一想这个他就发怵；事到临头，他宁可把整桩事业撒手。得她给他鼓劲，还得不止一回地开导：如今他们已别无选择，只剩这一试。离别的一枝一节，对他都是苦刑。把房子带家具过冬租出去，这主意叫他得着一点安慰：那意味着他们还要回来；可登出租启事，又剜心剜肺地疼；等真寻着了租客，把租约交出去，他已是尽了全力。他这样磨妻子的爱心和耐性——未来这东西，笼统看是轻松的，一星一点落到眼前就可怕。他面对要留下的那些器物竟会愧疚，仿佛它们有知觉、在无声地责备他；一阵先期的乡愁涌上来，几乎堵住他的心。妻子只得一遍遍叫他醒悟：他的颓丧不是什么先兆。她叫他信服了他本就知道的道理，又劝得他违背自己的见识，相信万一纽约立不住，他还能在波士顿留意着别的门路。末了她只得说：这场磨难对她实在是磨难得多，还要她来宽慰他，未免说不过去。动身去纽约那天早晨，去奥尔巴尼车站的路上，她还得架住他最后一阵绝望；可等一切手续办完，票买了，行李托运了，手提包挂上车厢的钩子，未来又缩回安全距离之外——隔着七个钟头、两百英里——他的兴致升起来，她的兴致沉下去。开车前他们在车站的女宾候车室里坐过一刻钟，他简直愿意为那间屋子的品味、那股居家的高雅写一篇颂文。
+
+===Original===
+
+He said he did not believe there was another station in the world where mahogany rocking-chairs were provided; that the dull-red warmth of the walls was as cozy as an evening lamp, and that he always hoped to see a fire kindled on that vast hearth and under that aesthetic mantel, but he supposed now he never should. He said it was all very different from that tunnel, the old Albany depot, where they had waited the morning they went to New York when they were starting on their wedding journey.
+“The *morning*, Basil!” cried his wife. “We went at *night*; and we were going to take the boat, but it stormed so!” She gave him a glance of such reproach that he could not answer anything, and now she asked him whether he supposed their cook and second girl would be contented with one of those dark holes where they put girls to sleep in New York flats, and what she should do if Margaret, especially, left her. He ventured to suggest that Margaret would probably like the city; but, if she left, there were plenty of other girls to be had in New York. She replied that there were none she could trust, and that she knew Margaret would not stay. He asked her why she took her, then﻿—why she did not give her up at once; and she answered that it would be inhuman to give her up just in the edge of the winter. She had promised to keep her; and Margaret was pleased with the notion of going to New York, where she had a cousin.
+“Then perhaps she’ll be pleased with the notion of staying,” he said.
+“Oh, much you know about it!” she retorted; and, in view of the hypothetical difficulty and his want of sympathy, she fell into a gloom, from which she roused herself at last by declaring that, if there was nothing else in the flat they took, there should be a light kitchen and a bright, sunny bedroom for Margaret. He expressed the belief that they could easily find such a flat as that, and she denounced his fatal optimism, which buoyed him up in the absence of an undertaking and let him drop into the depths of despair in its presence.
+He owned this defect of temperament, but he said that it compensated the opposite in her character. “I suppose that’s one of the chief uses of marriage; people supplement one another, and form a pretty fair sort of human being together. The only drawback to the theory is that unmarried people seem each as complete and whole as a married pair.”
+
+===Chinese===
+
+他说他不信世上还有第二个车站备着红木摇椅；说墙上那暗红的暖意，温馨得如同一盏夜灯；说他一直盼着哪天望见那巨大的壁炉里、那美观的壁炉架下生起火来，可如今怕是盼不到了。他说这同那个地窖似的旧奥尔巴尼车站全然两样——当年他们动身去纽约、开始新婚之旅的那个早晨，就在那儿候车。
+“*早晨*，巴兹尔！”他妻子叫起来。“咱们是*夜里*走的；本打算搭船，可雨下得那么大！”她那记责备的眼色，叫他一句话也答不上来。随后她问他：他当真以为，厨娘和二丫头会住得惯纽约公寓里那种塞女孩儿们睡觉的黑洞吗？万一玛格丽特——尤其她——撩挑子，她可怎么办？他斗胆进言说，玛格丽特多半会喜欢城里；她若真走，纽约有的是别的女孩儿可雇。她答：可靠的半个也没有；又说她料定玛格丽特待不长。他问，那为什么还带上她——为什么不趍早辞掉；她答：眼看要入冬，这时候辞人，不仁义。她答应过留她；玛格丽特倒是一心想去纽约，她有个表姐妹在那儿。
+“那她说不定也一心想留下呢，”他说。
+“哦，你懂得什么！”她顶回来；为着这个假想的难题，也为着他这份不同情，她坠入一阵阴郁；末了自己挣扎出来，宣布说：他们租的公寓里别的可以没有，玛格丽特必须有一间亮堂的厨房、一间向阳的好卧室。他表示相信这样的公寓好找；她痛斥他这致命的乐观——没影儿的事它托着他，真有了事，它倒撒手叫他跌进绝望的深渊。
+他认领这笔脾气上的亏欠，可说它正好补她性格里相反的那一笔。“我想这是婚姻的主要用途之一：人同人互补，合起来凑成一个还像样的人。这理论唯一的漏洞是，没结婚的人瞧着也个个囫囵，同一对夫妻一样齐全。”
+
+===Original===
+
+She refused to be amused; she turned her face to the window and put her handkerchief up under her veil.
+It was not till the dining-car was attached to their train that they were both able to escape for an hour into the carefree mood of their earlier travels, when they were so easily taken out of themselves. The time had been when they could have found enough in the conjectural fortunes and characters of their fellow-passengers to occupy them. This phase of their youth had lasted long, and the world was still full of novelty and interest for them; but it required all the charm of the dining-car now to lay the anxieties that beset them. It was so potent for the moment, however, that they could take an objective view at their sitting cozily down there together, as if they had only themselves in the world. They wondered what the children were doing, the children who possessed them so intensely when present, and now, by a fantastic operation of absence, seemed almost nonexistent. They tried to be homesick for them, but failed; they recognized with comfortable self-abhorrence that this was terrible, but owned a fascination in being alone; at the same time, they could not imagine how people felt who never had any children. They contrasted the luxury of dining that way, with every advantage except a band of music, and the old way of rushing out to snatch a fearful joy at the lunch-counters of the Worcester and Springfield and New Haven stations. They had not gone often to New York since their wedding journey, but they had gone often enough to have noted the change from the lunch-counter to the lunch-basket brought in the train, from which you could subsist with more ease and dignity, but seemed destined to a superabundance of pickles, whatever you ordered.
+They thought well of themselves now that they could be both critical and tolerant of flavors not very sharply distinguished from one another in their dinner, and they lingered over their coffee and watched the autumn landscape through the windows.
+“Not quite so loud a pattern of calico this year,” he said, with patronizing forbearance toward the painted woodlands whirling by. “Do you see how the foreground next the train rushes from us and the background keeps ahead of us, while the middle distance seems stationary? I don’t think I ever noticed that effect before.
+
+===Chinese===
+
+她不肯被逗笑；把脸转向车窗，把手帕掩到面纱底下。
+直到餐车挂上他们的列车，两人才得着一个钟头，逃回早年旅行里那种无忧无虑的心境——当年他们多么容易就被带出了自我。也曾有过那样的年月：光凭猜想同车旅客的身世脾性，就够他们消磨一路。他们青春里的这个阶段延续了许久，世界对他们还满处新鲜有趣；可如今，非得餐车全套的魅力，才压得住围攻他们的焦虑。好在那一刻它真灵验，两人竟能客观地打量自己这么舒舒服服对坐着，仿佛天地间只剩他们俩。他们纳闷孩子们这会儿在干什么——在场时把他们占得满满登登的孩子们，如今一别，仿佛隔着一层奇妙的虚空，几乎不存在了。他们想为孩子们害一点相思，却害不成；他们带着惬意的自我嫌恶承认这太不像话，可又认账：两个人单独在一处自有一股迷醉；同时又想象不出，没有儿女的人心里是副什么滋味。他们把这样进餐的奢华——除了一支乐队，样样俱全——同老日子比了比：从前只能冲下站台，在伍斯特、斯普林菲尔德、纽黑文各站的便餐柜前抢一口提心吊胆的快活。新婚之旅以后他们不常去纽约，可也去得够多，见得出从便餐柜到送上车的便餐篮的那番变化：靠便餐篮过活，体面从容得多，只是不论你点什么，仿佛命中注定要就一大把酸黄瓜。
+此刻他们对自己颇为满意：面对一顿滋味彼此不大分得清的饭菜，居然既挑剔得出又容得下；他们慢条斯理喝着咖啡，隔窗望秋天的景致。
+“今年的印花布花样没去年那么吵，”他说，带着长者般的宽容，看着窗外飞旋的彩绘林莽。“你看出来没有：紧贴火车的近景朝我们身后飞逃，远景一路跑在我们前头，中景却像不动？这个效果我从前竟没留意过。
+
+===Original===
+
+There ought to be something literary in it: retreating past and advancing future and deceitfully permanent present﻿—something like that?”
+His wife brushed some crumbs from her lap before rising. “Yes. You mustn’t waste any of these ideas now.”
+“Oh no; it would be money out of Fulkerson’s pocket.”
+
+===Chinese===
+
+这里头该有点文章可做：后撤的过去，挺进的未来，还有貌似恒久的现在——诸如此类？”
+他妻子起身前掸了掸裙裾上的面包屑。“是该做点什么。如今这些念头，一个也不许糟蹋。”
+“哦不；糟蹋一个，就是从富尔克森口袋里掏钱。”
+
+### VII / 七
+===Original===
+
+They went to a quiet hotel far downtown, and took a small apartment which they thought they could easily afford for the day or two they need spend in looking up a furnished flat. They were used to staying at this hotel when they came on for a little outing in New York, after some rigid winter in Boston, at the time of the spring exhibitions. They were remembered there from year to year; the colored call-boys, who never seemed to get any older, smiled upon them, and the clerk called March by name even before he registered. He asked if Mrs. March were with him, and said then he supposed they would want their usual quarters; and in a moment they were domesticated in a far interior that seemed to have been waiting for them in a clean, quiet, patient disoccupation ever since they left it two years before. The little parlor, with its gilt paper and ebonized furniture, was the lightest of the rooms, but it was not very light at noonday without the gas, which the bellboy now flared up for them. The uproar of the city came to it in a soothing murmur, and they took possession of its peace and comfort with open celebration. After all, they agreed, there *was* no place in the world so delightful as a hotel apartment like that; the boasted charms of home were nothing to it; and then the magic of its being always there, ready for anyone, everyone, just as if it were for someone alone: it was like the experience of an *Arabian Nights* hero come true for all the race.
+“Oh, *why* can’t we always stay here, just we two!” Mrs. March sighed to her husband, as he came out of his room rubbing his face red with the towel, while she studied a new arrangement of her bonnet and handbag on the mantel.
+“And ignore the past? I’m willing. I’ve no doubt that the children could get on perfectly well without us, and could find some lot in the scheme of Providence that would really be just as well for them.”
+“Yes; or could contrive somehow never to have existed. I should insist upon that. If they *are*, don’t you see that we couldn’t wish them *not to be*?”
+“Oh yes; I see your point; it’s simply incontrovertible.”
+She laughed and said: “Well, at any rate, if we can’t find a flat to suit us we can all crowd into these three rooms somehow, for the winter, and then browse about for meals. By the week we could get them much cheaper; and we could save on the eating, as they do in Europe.
+
+===Chinese===
+
+他们住进下城远处一家清静的旅馆，开了个小套间——找带家具公寓不过一两天的事，这个他们觉得满住得起。从前波士顿的严冬过后，趁春季画展的时节来纽约小游，他们惯住这家旅馆。旅馆一年一年记得他们；那些仿佛永远不老的侍应生朝他们微笑；账房先生没等马奇登记就唤出了他的名字。他问马奇太太可同来，随即说想必还是要老房间；不一刻，他们就在旅馆深处安顿下来，那地方干净、清静、闲适地空守着，仿佛自他们两年前离开后一直在等他们。金壁纸、乌木家具的小客厅是几间屋里顶亮堂的，可正午不点煤气灯也不见得多亮，侍应生这时替他们把灯点得雪亮。城市的喧嚣传到这里，成了一种安神的絮语；他们敞开胸怀庆祝着占有了它的安宁与舒适。说到底，两人都承认，世上再没有比这样一套旅馆房间更可爱的去处了；家那被夸耀的魅力在它面前不值一提；何况它那点魔法——永远守在那儿，为任何人、每个人备着，又仿佛单为某一个人备着：这简直是《一千零一夜》男主角的奇遇，落到了全人类头上。
+“哦，干吗咱们不能老住在这儿，就咱们俩！”马奇从房里出来，拿毛巾把脸搓得通红，马奇太太正对着壁炉架打量她帽子和手袋的新摆法，冲他叹道。
+“把过去一笔勾销？我乐意。孩子们离了咱们保准过得好好儿的，也能在造化的安排里寻着一桩对他们真正同样好的日子。”
+“是；要不就想个法子压根儿不曾存在过。这一点我非坚持不可。他们既然*存在*了，你懂吗，咱们就不能盼他们*不曾存在*。”
+“哦是；你这论点我懂；简直驳无可驳。”
+她笑了，说：“呃，起码这样：倘若找不着合意的公寓，咱们全家就把这三间屋挤它一冬，吃饭四处打游击。按周算房钱便宜得多；吃的上也省得起，像在欧洲那样。
+
+===Original===
+
+Or on something else.”
+“Something else, probably,” said March. “But we won’t take this apartment till the ideal furnished flat winks out altogether. We shall not have any trouble. We can easily find someone who is going South for the winter and will be glad to give up their flat ‘to the right party’ at a nominal rent. That’s my notion. That’s what the Evanses did one winter when they came on here in February. All but the nominality of the rent.”
+“Yes, and we could pay a very good rent and still save something on letting our house. You can settle yourselves in a hundred different ways in New York, that is one merit of the place. But if everything else fails, we can come back to this. I want you to take the refusal of it, Basil. And we’ll commence looking this very evening as soon as we’ve had dinner. I cut a lot of things out of the *Herald* as we came on. See here!”
+She took a long strip of paper out of her handbag with minute advertisements pinned transversely upon it, and forming the effect of some glittering nondescript vertebrate.
+“Looks something like the sea-serpent,” said March, drying his hands on the towel, while he glanced up and down the list. “But we shan’t have any trouble. I’ve no doubt there are half a dozen things there that will do. You haven’t gone uptown? Because we must be near the *Every Other Week* office.”
+“No; but I *wish* Mr. Fulkerson hadn’t called it that! It always makes one think of ‘jam yesterday and jam tomorrow, but never jam today,’ in *Through the Looking-Glass*. They’re all in this region.”
+They were still at their table, beside a low window, where some sort of never-blooming shrub symmetrically balanced itself in a large pot, with a leaf to the right and a leaf to the left and a spear up the middle, when Fulkerson came stepping square-footedly over the thick dining-room carpet. He wagged in the air a gay hand of salutation at sight of them, and of repression when they offered to rise to meet him; then, with an apparent simultaneity of action he gave a hand to each, pulled up a chair from the next table, put his hat and stick on the floor beside it, and seated himself.
+“Well, you’ve burned your ships behind you, sure enough,” he said, beaming his satisfaction upon them from eyes and teeth.
+“The ships are burned,” said March, “though I’m not sure we alone did it.
+
+===Chinese===
+
+要不从别处省。”
+“多半得从别处省，”马奇说。“可不到带家具的理想公寓彻底绝了迹，咱们不订这套。麻烦不了。找一位要去南方过冬的人家，乐意把公寓‘让给合适的主顾’，只收个象征性的租金——这样的容易找。我是这么盘算的。埃文斯家当年二月里来，就是这么办的。只是那租金没象征成。”
+“是；咱们哪怕付一笔顶体面的租金，比起自家房子租出去还是省。在纽约安家有一百样安法，这是此地的一德。可万般不成，咱们还回这儿来。这套你要去说定，巴兹尔。今晚一吃过饭咱们就动手找。来的路上我从《先驱报》上铰下一大批。瞧！”
+她从手袋里抽出一条长纸带，上面横别着一条条小小的广告，拼出一种鱻光闪闪、不伦不类的脊椎动物的效果。
+“倒像条大海蛇，”马奇说，一面拿毛巾擦手，一面上下扫那张单子。“可咱们麻烦不了。这里头总有五六样中用的。你没挑上城的？咱们可得离《隔周刊》办公室近。”
+“没；可我真巴不得富尔克森先生没起那个名字！它总叫人想起《镜中世界》里那句‘昨天有果酱，明天有果酱，就是今天没果酱’。要找的全在这一片。”
+他们还坐在桌边，旁边一扇矮窗前，一株永不开花的观叶植物在大瓦盆里左右对称地平衡着自己——右边一叶，左边一叶，中间直挺一矛；富尔克森踩着方方正正的步子，穿过厚厚的餐厅地毯过来了。望见他们，他扬起一只欢快的手致意，见他们要起身相迎，又扬手止住；随后几个动作仿佛同时并举：一手一个握过，从邻桌拖过一把椅子，帽子和手杖往旁边地板上一放，落了座。
+“好啊，后路你们是真烧断了，”他说，眼睛和牙齿一齐放光，把他的满意照在他们身上。
+“船是烧了，”马奇说，“只是拿不准是不是光咱们烧的。”
+
+===Original===
+
+But here we are, looking for shelter, and a little anxious about the disposition of the natives.”
+“Oh, they’re an awful peaceable lot,” said Fulkerson. “I’ve been round among the caciques a little, and I think I’ve got two or three places that will just suit you, Mrs. March. How did you leave the children?”
+“Oh, how kind of you! Very well, and very proud to be left in charge of the smoking wrecks.”
+Fulkerson naturally paid no attention to what she said, being but secondarily interested in the children at the best. “Here are some things right in this neighborhood, within gunshot of the office, and if you want you can go and look at them tonight; the agents gave me houses where the people would be in.”
+“We will go and look at them instantly,” said Mrs. March. “Or, as soon as you’ve had coffee with us.”
+“Never do,” Fulkerson replied. He gathered up his hat and stick. “Just rushed in to say Hello, and got to run right away again. I tell you, March, things are humming. I’m after those fellows with a sharp stick all the while to keep them from loafing on my house, and at the same time I’m just bubbling over with ideas about *The Lone Hand*﻿—wish we *could* call it that!﻿—that I want to talk up with you.”
+“Well, come to breakfast,” said Mrs. March, cordially.
+“No; the ideas will keep till you’ve secured your lodge in this vast wilderness. Goodbye.”
+“You’re as nice as you can be, Mr. Fulkerson,” she said, “to keep us in mind when you have so much to occupy you.”
+“I wouldn’t have *any*thing to occupy me if I *hadn’t* kept you in mind, Mrs. March,” said Fulkerson, going off upon as good a speech as he could apparently hope to make.
+“Why, Basil,” said Mrs. March, when he was gone, “he’s charming! But now we mustn’t lose an instant. Let’s see where the places are.” She ran over the half-dozen agents’ permits. “Capital﻿—first-rate﻿—the very thing﻿—every one. Well, I consider ourselves settled! We can go back to the children tomorrow if we like, though I rather think I should like to stay over another day and get a little rested for the final pulling up that’s got to come. But this simplifies everything enormously, and Mr. Fulkerson is as thoughtful and as sweet as he can be. I know you will get on well with him. He has such a good heart. And his attitude toward you, Basil, is beautiful always﻿—so respectful; or not that so much as appreciative.
+
+===Chinese===
+
+反正人到这儿了，正寻安身之处，心里对土人的脾性还有点打鼓。”
+“哦，土人安分得很，”富尔克森说。“我在几位酋长中间转了转，手里攥着两三处，保管正合您的意，马奇太太。孩子们都好？”
+“哦，多谢您记挂！都好，留守这片冒烟的残骸，得意得很。”
+富尔克森照例没听她说什么——孩子们的事他顶多只有第二等的兴味。“这几处就在左近，办公室一枪打得着；你们乐意今晚就去看；中介给我的都是人在家里的人家。”
+“这就去看，”马奇太太说。“要不，先陪我们喝杯咖啡。”
+“那可不成，”富尔克森答，拾起帽子和手杖。“进去道个好就得，马上还得跑。告诉你，马奇，事情嗡嗡转。我整天拿根小棍儿赶着那帮家伙，不许他们在我的房子上磨洋工；同时《孤掌》的点子在我肚子里直冒泡——真能叫这个名字就好了！——正要找你好好摆一摆。”
+“那来吃早饭，”马奇太太热切地说。
+“不；点子搁得住，等你们在这片大荒野里把营盘扎稳再说。再见。”
+“您真是好极了，富尔克森先生，”她说，“您这么多事缠身，还把我们记在心上。”
+“我要不把您记在心上，就*什么*事也没有了，马奇太太，”富尔克森说着走掉，这大约是他指望作得出的顶漂亮的一篇演说。
+“喍，巴兹尔，”他走后马奇太太说，“这人真招人爱！可这会儿一刻也误不得了。看看地方都在哪儿。”她把六七张中介准看单过了一遍。“好——真好——正是要找的——张张都是。呃，我看咱们算安顿下了！乐意的话明天就能回孩子们那儿去；不过我倒想多住一天，缓一缓，好挨那最后一场连根拔。这一来什么都简单了，富尔克森先生又想得周到、和气得没法说。我知道你同他处得来。他心眼好。他对你那份态度，巴兹尔，一向美得很——那么恭敬；倒不如说是赏识。
+
+===Original===
+
+Yes, appreciative﻿—that’s the word; I must always keep that in mind.”
+“It’s quite important to do so,” said March.
+“Yes,” she assented, seriously, “and we must not forget just what kind of flat we are going to look for. The sine qua nons are an elevator and steam heat, not above the third floor, to begin with. Then we must each have a room, and you must have your study and I must have my parlor; and the two girls must each have a room. With the kitchen and dining room, how many does that make?”
+“Ten.”
+“I thought eight. Well, no matter. You can work in the parlor, and run into your bedroom when anybody comes; and I can sit in mine, and the girls must put up with one, if it’s large and sunny, though I’ve always given them two at home. And the kitchen must be sunny, so they can sit in it. And the rooms must *all* have outside light. And the rent must not be over eight hundred for the winter. We only get a thousand for our whole house, and we *must* save something out of that, so as to cover the expenses of moving. Now, do you think you can remember all that?”
+“Not the half of it,” said March. “But *you* can; or if you forget a third of it, I can come in with my partial half and more than make it up.”
+She had brought her bonnet and sacque downstairs with her, and was transferring them from the hat rack to her person while she talked. The friendly door-boy let them into the street, and the clear October evening air brightened her so that as she tucked her hand under her husband’s arm and began to pull him along she said, “If we find something right away﻿—and we’re just as likely to get the right flat soon as late; it’s all a lottery﻿—we’ll go to the theatre somewhere.”
+She had a moment’s panic about having left the agents’ permits on the table, and after remembering that she had put them into her little shopping-bag, where she kept her money (each note crushed into a round wad), and had left it on the hat rack, where it would certainly be stolen, she found it on her wrist. She did not think that very funny; but after a first impulse to inculpate her husband, she let him laugh, while they stopped under a lamp and she held the permits half a yard away to read the numbers on them.
+“Where are your glasses, Isabel?”
+“On the mantel in our room, of course.”
+“Then you ought to have brought a pair of tongs.”
+
+===Chinese===
+
+对，赏识——就是这个字眼；我得时刻记着。”
+“记着确有必要，”马奇说。
+“是，”她郑重地附和，“咱们也不能忘了要找的是哪一号公寓。头一条硬杠杠：有电梯，有暖气，不过三楼。其次一人一间：你得有书房，我得有客厅；两个姑娘一人一间。加上厨房饭厅，一共几间？”
+“十间。”
+“我算的是八。喍，不管它。你可以就在客厅干活，来了人钻进卧室；我坐我那间；两个姑娘将就一间，只要又大又向阳——虽然在家里我一向给她们两间。厨房也得向阳，好叫她们坐得住。还有，间间都得有外面的光。租金过冬不得超过八百。咱们整座宅子才收一千；这里头非抠出点儿富余不可，好抵搬家的开销。这些你记得住吗？”
+“记不住一半，”马奇说。“可*你*记得住；你忘了三分之一，我拿我这一半凑上去，还富余。”
+她把帽子和短外衣随身带到了楼下，边说边从衣帽架上把它们移到自己身上。和气的门童放他们到了街上。十月清朗的晚风叫她精神一爽，她把手往丈夫臂弯里一插，拽着他走，说：“要是当场找着——早找着晚找着，机会一样；全凭彩票——咱们就上剧院。”
+她一时着慌，只当把准看单落在了桌上；先是想起放进了那只随身购货袋——里头还摛着她的钱，一张张揉成团；又想起落在了衣帽架上，准得被偷；末了发现就挂在自己手腕上。她不觉得这有多好笑；先是想赖到丈夫头上，忍住了，由他笑；两人停在路灯下，她把准看单举得半码远，辨认上面的门牌。
+“你的眼镜呢，伊莎贝尔？”
+“自然在咱们房里壁炉架上。”
+“那你该带把火钳来。”
+
+===Original===
+
+“I wouldn’t get off secondhand jokes, Basil,” she said; and “Why, here!” she cried, whirling round to the door before which they had halted, “this is the very number. Well, I do believe it’s a sign!”
+One of those colored men who soften the trade of janitor in many of the smaller apartment-houses in New York by the sweetness of their race let the Marches in, or, rather, welcomed them to the possession of the premises by the bow with which he acknowledged their permit. It was a large, old mansion cut up into five or six dwellings, but it had kept some traits of its former dignity, which pleased people of their sympathetic tastes. The dark-mahogany trim, of sufficiently ugly design, gave a rich gloom to the hallway, which was wide and paved with marble; the carpeted stairs curved aloft through a generous space.
+“There is no elevator?” Mrs. March asked of the janitor.
+He answered, “No, ma’am; only two flights up,” so winningly that she said,
+“Oh!” in courteous apology, and whispered to her husband, as she followed lightly up, “We’ll take it, Basil, if it’s like the rest.”
+“If it’s like him, you mean.”
+“I don’t wonder they wanted to own them,” she hurriedly philosophized. “If I had such a creature, nothing but death should part us, and I should no more think of giving him his *freedom*!”
+“No; we couldn’t afford it,” returned her husband.
+The apartment which the janitor unlocked for them, and lit up from those chandeliers and brackets of gilt brass in the form of vine bunches, leaves, and tendrils in which the early gas-fitter realized most of his conceptions of beauty, had rather more of the ugliness than the dignity of the hall. But the rooms were large, and they grouped themselves in a reminiscence of the time when they were part of a dwelling that had its charm, its pathos, its impressiveness. Where they were cut up into smaller spaces, it had been done with the frankness with which a proud old family of fallen fortunes practises its economies.
+
+===Chinese===
+
+“二手的俏皮话少说，巴兹尔，”她说；随即：“咦，就是这儿！”她朝他们停下的那扇门转过身去叫道，“正是这个门牌。呃，我相信这是兆头！”
+纽约许多小公寓楼里，那种凭着一副种族的好性子把门房这行苦差软化下来的有色人，放马奇夫妇进了门——不如说，他朝他们的准看单一躬，算是欢迎他们领有这座宅子。那是一座切成五六户住家的大旧宅邸，却还留着几分昔日的尊贵，正合他们这类人的同情口味。深色红木的装修，式样够丑的，给门厅镀上一层厚重的幽暗；门厅宽敞，铺着大理石；铺毯的楼梯在大方的一段空间里盘旋而上。
+“没有电梯？”马奇太太问门房。
+“没有，太太；才两层，”他答得那么讨喜，她“哦！”了一声，客气地致了歉，轻快地上楼时对丈夫耳语：“就它了，巴兹尔，只要别处也这样。”
+“你是说，只要都像他。”
+“难怪从前人们想把他们都买下来，”她赶忙发了一番议论。“我要有这么个造物，除了死什么也别想拆散我们；要我给他*自由*，我想都不想！”
+“不；咱们出不起，”她丈夫回敬。
+门房为他们打开的那套公寓，点亮的是早期煤气匠用来实现他大部分美感构思的那种镀金黄铜枝灯壁灯——葡萄串、叶子和卷须的样式——它承袭的门厅的丑，比承袭的尊严还多些。可房间都大，彼此的组合还令人回想它当年作为独户宅邸的时光，自有它的迷人、它的辛酸、它的威严。凡隔小的地方，都隔得坦然，像破落的旧世家行节俭之道那样坦率。
+
+===Original===
+
+The rough pine floors showed a black border of tack-heads where carpets had been lifted and put down for generations; the white paint was yellow with age; the apartment had light at the front and at the back, and two or three rooms had glimpses of the day through small windows let into their corners; another one seemed lifting an appealing eye to heaven through a glass circle in its ceiling; the rest must darkle in perpetual twilight. Yet something pleased in it all, and Mrs. March had gone far to adapt the different rooms to the members of her family, when she suddenly thought (and for her to think was to say), “Why, but there’s no steam heat!”
+“No, ma’am,” the janitor admitted; “but dere’s grates in most o’ de rooms, and dere’s furnace heat in de halls.”
+“That’s true,” she admitted, and, having placed her family in the apartments, it was hard to get them out again. “Could we manage?” she referred to her husband.
+“Why, *I* shouldn’t care for the steam heat if﻿—What is the rent?” he broke off to ask the janitor.
+“Nine hundred, sir.”
+March concluded to his wife, “If it were furnished.”
+“Why, of course! What could I have been thinking of? We’re looking for a furnished flat,” she explained to the janitor, “and this was so pleasant and homelike that I never thought whether it was furnished or not.”
+She smiled upon the janitor, and he entered into the joke and chuckled so amiably at her flattering oversight on the way downstairs that she said, as she pinched her husband’s arm, “Now, if you don’t give him a quarter I’ll never speak to you again, Basil!”
+“I would have given half a dollar willingly to get you beyond his glamour,” said March, when they were safely on the pavement outside. “If it hadn’t been for my strength of character, you’d have taken an unfurnished flat without heat and with no elevator, at nine hundred a year, when you had just sworn me to steam heat, an elevator, furniture, and eight hundred.”
+“Yes! How could I have lost my head so completely?” she said, with a lenient amusement in her aberration which she was not always able to feel in her husband’s.
+“The next time a colored janitor opens the door to us, I’ll tell him the apartment doesn’t suit at the threshold. It’s the only way to manage you, Isabel.”
+“It’s true. I *am* in love with the whole race. I never saw one of them that didn’t have perfectly angelic manners.
+
+===Chinese===
+
+粗糙的松木地板上，图钉头排出一条黑边——地毯在这儿掠起又铺下，几代人了；白漆已陈得发黄；公寓前有光，后有光；有两三间屋从嵌在墙角的小窗里窥见天日；另一间像是透过天花板上一个玻璃圆洞，朝天抬着一只恳求的眼睛；余下的只好在永恒的暮色里发暗。可这里头自有一种讨人喜欢的劲儿，马奇太太已经着手把各间屋分派给家里各个成员，忽然想起（她一想就说）：“咦，这儿没有暖气！”
+“没有，太太，”门房认了；“可多半屋里都有壁炉，门厅里有火炉热风。”
+“这倒是，”她承认；家里人既已住进了这套公寓，再请出去就难了。“咱们对付得了？”她请示丈夫。
+“呃，*我*倒不在乎暖气，只要——租金多少？”他转头问门房。
+“九百，先生。”
+马奇向他妻子宣布结论：“假如带家具的话。”
+“咦，可不是！我方才想什么去了？我们找的是带家具的公寓，”她向门房解释，“这套这么可喜、这么像家，我压根儿没想到它带不带家具。”
+她朝门房一笑；门房也入了这个玩笑，下楼一路为她这番讨喜的失察笑得那么和气，她拧着丈夫的胳膊说：“这会儿你不给他两毛五，我就再不跟你说话，巴兹尔！”
+“我心甘情愿出五毛，把你从他魔法里弄出来，”到了外面人行道上，马奇说。“不是我性格坚强，你就租下一套不带家具、没有暖气、没有电梯、一年九百的公寓了——你刚起誓非要暖气、电梯、家具外加八百不可。”
+“可不是！我怎么晕头到这个地步？”她说，对自己这番出岔带着宽厚的兴味——这份宽厚，落在丈夫出岔的时候她可不一定拿得出。
+“下回再有个有色门房开门，我就在门槛上告诉他这公寓不合适。对付你只有这一个法子，伊莎贝尔。”
+“真的。我*就是*爱这一整个种族。我见过的他们，个个礼貌都天使一样。我想到了天堂咱们全得变黑——我是说，灵魂黑。”
+“那可不是通行的那套理论，”马奇说。
+“呃，也许不是，”她应道。“这会儿上哪儿？哦对，上‘色诺芬’去！”
+
+===Original===
+
+I think we shall all be black in heaven﻿—that is, black-souled.”
+“That isn’t the usual theory,” said March.
+“Well, perhaps not,” she assented. “Where are we going now? Oh yes, to the Xenophon!”
+She pulled him gayly along again, and after they had walked a block down and half a block over they stood before the apartment-house of that name, which was cut on the gas-lamps on either side of the heavily spiked, aesthetic-hinged black door. The titter of an electric-bell brought a large, fat Buttons, with a stage effect of being dressed to look small, who said he would call the janitor, and they waited in the dimly splendid, copper-colored interior, admiring the whorls and waves into which the wall-paint was combed, till the janitor came in his gold-banded cap, like a Continental *portier*. When they said they would like to see Mrs. Grosvenor Green’s apartment, he owned his inability to cope with the affair, and said he must send for the superintendent; he was either in the Herodotus or the Thucydides, and would be there in a minute. The Buttons brought him﻿—a Yankee of browbeating presence in plain clothes﻿—almost before they had time to exchange a frightened whisper in recognition of the fact that there could be no doubt of the steam heat and elevator in this case. Half stifled in the one, they mounted in the other eight stories, while they tried to keep their self-respect under the gaze of the superintendent, which they felt was classing and assessing them with unfriendly accuracy. They could not, and they faltered abashed at the threshold of Mrs. Grosvenor Green’s apartment, while the superintendent lit the gas in the gangway that he called a private hall, and in the drawing-room and the succession of chambers stretching rearward to the kitchen. Everything had been done by the architect to save space, and everything to waste it by Mrs. Grosvenor Green. She had conformed to a law for the necessity of turning round in each room, and had folding-beds in the chambers, but there her subordination had ended, and wherever you might have turned round she had put a gimcrack so that you would knock it over if you did turn. The place was rather pretty and even imposing at first glance, and it took several joint ballots for March and his wife to make sure that with the kitchen there were only six rooms.
+
+===Chinese===
+
+她又欢欢喜喜拽着他走；往南隔一个街区，再横半个街区，他们站到了那座以此为名的公寓楼前——楼名刻在两盏煤气灯上，分立在那扇重钉密排、铰链考究的黑门两侧。电铃一响，出来一个大块头的胖门僮，一身号衣显然是为显得他小而裁的；他说去叫门房；他们在古铜色的堂皇里等着，赞叹墙面梳出的涡纹波纹，直到门房戴着金箍帽进来，像大陆式的门房头儿。他们说要看看格罗夫纳·格林太太的公寓，他自认办不了这桩事，说必须去请协理；协理不在“希罗多德”就在“修昔底德”，一喊就到。门僮把人带来了——便服的一个扬基佬，一副逼人的气概——几乎没容他们交换一句惊惶的耳语，两人已经认准：这回的暖气和电梯是没跑的了。他们在前一种里半窒息着，乘后一种升了八层楼，一路在那协理的注视下努力维持自尊——他们觉出那目光正不怀好意地、精确地给他们定着级别、估着身价。维持不住；在格罗夫纳·格林太太公寓的门槛上，他们汕汕地放低了声音；协理点起过道里的煤气——他把那过道唤作私家门厅——又点起客厅和一间间朝后一直排到厨房的卧房。建筑师为省地方所做的一切，都被格罗夫纳·格林太太为糟蹋地方所抵消。她服从了“每间屋里必须转得开身”的规程，在卧房里装了翻床；可她的服从到此为止：凡是你说不定要在那儿转个身的地方，她都搁上一件脆货，叫你真转起来非碰倒不可。这地方乍一看还挺漂亮，甚至有派头；马奇夫妇投了好几回联票，才数确实连厨房一共六间。
+
+===Original===
+
+At every door hung a portiere from large rings on a brass rod; every shelf and dressing-case and mantel was littered with gimcracks, and the corners of the tiny rooms were curtained off, and behind these portieres swarmed more gimcracks. The front of the upright piano had what March called a short-skirted portiere on it, and the top was covered with vases, with dragon candlesticks and with Jap fans, which also expanded themselves bat-wise on the walls between the etchings and the watercolors. The floors were covered with filling, and then rugs and then skins; the easy-chairs all had tidies, Armenian and Turkish and Persian; the lounges and sofas had embroidered cushions hidden under tidies.
+The radiator was concealed by a Jap screen, and over the top of this some Arab scarfs were flung. There was a superabundance of clocks. China pugs guarded the hearth; a brass sunflower smiled from the top of either andiron, and a brass peacock spread its tail before them inside a high filigree fender; on one side was a coal-hod in repoussé brass, and on the other a wrought iron wood-basket. Some red Japanese bird-kites were stuck about in the necks of spelter vases, a crimson Jap umbrella hung opened beneath the chandelier, and each globe had a shade of yellow silk.
+March, when he had recovered his self-command a little in the presence of the agglomeration, comforted himself by calling the bric-a-brac Jamescracks, as if this was their full name.
+The disrespect he was able to show the whole apartment by means of this joke strengthened him to say boldly to the superintendent that it was altogether too small; then he asked carelessly what the rent was.
+“Two hundred and fifty.”
+The Marches gave a start, and looked at each other.
+“Don’t you think we could make it do?” she asked him, and he could see that she had mentally saved five hundred dollars as the difference between the rent of their house and that of this flat. “It has some very pretty features, and we could manage to squeeze in, couldn’t we?”
+“You won’t find another furnished flat like it for no two-fifty a month in the whole city,” the superintendent put in.
+They exchanged glances again, and March said, carelessly, “It’s too small.”
+
+===Chinese===
+
+每道门上都从黄铜杆的大环上垂下一幅门帘；每个搁架、妆台、壁炉架都堆满脆货；小房间的墙角都帘幔围出小间，帘后涌动着更多的脆货。立式钢琴正面罩着马奇称之为短裙门帘的玩意儿；琴顶摆满花瓶、龙形烛台和日本折扇——那些扇子还蝙蝠似的张开在墙上，夹在蚀刻画和水彩画中间。地板上铺了底席，再铺地毯，再铺兽皮；安乐椅个个戴着椅披，亚美尼亚式、土耳其式、波斯式；躺椅沙发上，绣花靠垫藏在椅披底下。
+暖气片藏在一架日本屏风后面，屏风顶上又搭着几条阿拉伯纱巾。钟多得成了灾。瓷哈巴狗守着炉床；壁炉柴架两头各有一朵黄铜向日葵从顶上微笑；一只黄铜孔雀在它们前面、高高的镂空炉围里张着尾巴；一侧是一只用錾花黄铜做的煤斗，另一侧是熟铁的柴篮。几只日本红纸鸟风筝斜插在合金花瓶颈口；一柄绯红的日本伞在枝灯底下张开；每个灯罩都套着黄绸灯伞。
+马奇在那堆荟萃跟前稍稍回过神来之后，靠管这些脆货叫“詹姆斯货”聊以自慰——仿佛这才是它们的学名。
+靠这句玩笑，他获得了对整套公寓大不敬的气力，放大胆子对协理宣称：这套实在太小；又漫不经心地问租金几何。
+“两百五。”
+马奇夫妇一惊，面面相觑。
+“你看咱们能凑合吗？”她问他；他看得出，她心里已经把自家宅子的租金同这套公寓的租金之间的差额——五百块——存下了。“它有几处怪漂亮的；咱们挤一挤总能挤下，是不是？”
+“全城你再找不出第二套这样的带家具公寓月租只收两百五的，”协理插嘴。
+两人又交换了个眼色，马奇漫不经心地说：“太小了。”
+
+===Original===
+
+“There’s a vacant flat in the Herodotus for eighteen hundred a year, and one in the Thucydides for fifteen,” the superintendent suggested, clicking his keys together as they sank down in the elevator; “seven rooms and bath.”
+“Thank you,” said March; “we’re looking for a furnished flat.”
+They felt that the superintendent parted from them with repressed sarcasm.
+“Oh, Basil, do you think we *really* made him think it was the smallness and not the dearness?”
+“No, but we saved our self-respect in the attempt; and that’s a great deal.”
+“Of course, I *wouldn’t* have taken it, anyway, with only six rooms, and so high up. But what prices! Now, we must be very circumspect about the next place.”
+It was a janitress, large, fat, with her arms wound up in her apron, who received them there. Mrs. March gave her a succinct but perfect statement of their needs. She failed to grasp the nature of them, or feigned to do so. She shook her head, and said that her son would show them the flat. There was a radiator visible in the narrow hall, and Isabel tacitly compromised on steam heat without an elevator, as the flat was only one flight up. When the son appeared from below with a small kerosene hand-lamp, it appeared that the flat was unfurnished, but there was no stopping him till he had shown it in all its impossibility. When they got safely away from it and into the street March said: “Well, have you had enough for tonight, Isabel? Shall we go to the theatre now?”
+“Not on any account. I want to see the whole list of flats that Mr. Fulkerson thought would be the very thing for us.” She laughed, but with a certain bitterness.
+“You’ll be calling him my Mr. Fulkerson next, Isabel.”
+“Oh no!”
+The fourth address was a furnished flat without a kitchen, in a house with a general restaurant. The fifth was a furnished house. At the sixth a pathetic widow and her pretty daughter wanted to take a family to board, and would give them a private table at a rate which the Marches would have thought low in Boston.
+Mrs. March came away tingling with compassion for their evident anxiety, and this pity naturally soured into a sense of injury. “Well, I must say I have completely lost confidence in Mr. Fulkerson’s judgment. Anything more utterly different from what I told him we wanted I couldn’t imagine.
+
+===Chinese===
+
+“‘希罗多德’里有一套空的，一年一千八；‘修昔底德’里一套，一千五，”他们乘电梯往下降时，协理把钥匙拨得叮当响，建议道；“七间带浴室。”
+“谢谢，”马奇说；“我们找带家具的。”
+他们觉出协理同他们分手时咽下了一肚子讥诣。
+“哦，巴兹尔，你说咱们*当真*叫他信了是嫌小、不是嫌贵？”
+“没有；可这一来保住了自尊；这就值不少。”
+“当然，反正我也*不会*要它，统共六间，又那么高。可这价钱！下一处咱们可得把稳了。”
+这一处开门的是位女门房，大块头，胖，两条胳膊在围裙里拢着。马奇太太把他们要什么，简明而完备地说了一遍。她没听懂，或装没听懂，摇摇头，说她儿子会领他们看。窄过道里立着一组暖气片，伊莎贝尔不言不语地就暖气一项让了步——没有电梯，反正才一层楼。等儿子提着一盏小煤油灯从底下上来，才知道公寓不带家具；可拦不住他，他把那套绝无可取的公寓里里外外领他们看了个透。脱身到街上，马奇说：“怎么样，今晚看够了没有，伊莎贝尔？这上剧院去？”
+“万万不。富尔克森先生以为件件合意的单子，我要一张张看个遍。”她笑了，笑里带几分苦味。
+“再往下你该管他叫‘我的富尔克森先生’了，伊莎贝尔。”
+“哦不！”
+第四处是一套没有厨房的带家具公寓，楼里附设包伙食堂。第五处是带家具的独宅。第六处，一对怪可怜的寡母带着漂亮女儿想招一家人包住，单开一桌，开价之低，马奇夫妇在波士顿听着都要嫌贱。
+马奇太太带着对她们那份显而易见的焦灼的一腔热辣辣的怜悯走开，这份怜悯自然又酸成了委屈。“呃，我得说，我对富尔克森先生的判断力算是彻底没了信心。同我告诉他咱们要的差得这么远的东西，我想都想不出来。
+
+===Original===
+
+If he doesn’t manage any better about his business than he has done about this, it will be a perfect failure.”
+“Well, well, let’s hope he’ll be more circumspect about that,” her husband returned, with ironical propitiation. “But I don’t think it’s Fulkerson’s fault altogether. Perhaps it’s the house-agents’. They’re a very illusory generation. There seems to be something in the human habitation that corrupts the natures of those who deal in it, to buy or sell it, to hire or let it. You go to an agent and tell him what kind of a house you want. He has no such house, and he sends you to look at something altogether different, upon the well-ascertained principle that if you can’t get what you want you will take what you can get. You don’t suppose the ‘party’ that took our house in Boston was looking for any such house? He was looking for a totally different kind of house in another part of the town.”
+“I don’t believe that!” his wife broke in.
+“Well, no matter. But see what a scandalous rent you asked for it.”
+“We didn’t get much more than half; and, besides, the agent told me to ask fourteen hundred.”
+“Oh, I’m not blaming you, Isabel. I’m only analyzing the house-agent and exonerating Fulkerson.”
+“Well, I don’t believe he told them just what we wanted; and, at any rate, I’m done with agents. Tomorrow I’m going entirely by advertisements.”
+
+===Chinese===
+
+他办正事要是也这么个办法，那可要一败涂地了。”
+“呃，呃，但愿他办那个把稳些，”她丈夫带着讥诣的安抚回了她一句。“可我看这不全是富尔克森的错。兴许是房产中介的错。那是一代虚幻的人。人类居所这东西里，仿佛自有一种什么，专门腐蚀经手它的人的天性——买的、卖的、租的、赁的，一概。你去找中介，告诉他你要什么样的房子。他没有那样的房子，便打发你去看一处全然两样的，依据的是一条经过充分验证的原理：你要不到想要的，就将就得到的。你以为波士顿租咱们房子的那位‘主顾’，找的是咱们那样一座房子？他找的是城另一头另一路房子。”
+“我不信！”他妻子打断。
+“呃，好，不提。可你想想你要的那份租金多气人。”
+“我们到手的多一半都没到；再说，是中介叫我开一千四的。”
+“哦，我不是怪你，伊莎贝尔。我只是在解剖房产中介，开脱富尔克森。”
+“呃，反正我不信他把咱们要的如实告诉了人家；再说，中介我算是使够了。明天我全凭广告来。”
+
+### VIII / 八
+===Original===
+
+Mrs. March took the vertebrate with her to the Vienna Coffeehouse, where they went to breakfast next morning. She made March buy her the *Herald* and the *World*, and she added to its spiny convolutions from them. She read the new advertisements aloud with ardor and with faith to believe that the apartments described in them were every one truthfully represented, and that any one of them was richly responsive to their needs. “Elegant, light, large, single and outside flats” were offered with “all improvements﻿—bath, icebox, etc.”﻿—for twenty-five to thirty dollars a month. The cheapness was amazing. The Wagram, the Esmeralda, the Jacinth, advertised them for forty dollars and sixty dollars, “with steam heat and elevator,” rent free till November. Others, attractive from their air of conscientious scruple, announced “first-class flats; good order; reasonable rents.” The Helena asked the reader if she had seen the “cabinet finish, hardwood floors, and frescoed ceilings” of its fifty-dollar flats; the Asteroid affirmed that such apartments, with “six light rooms and bath, porcelain washtubs, electric bells, and hall-boy,” as it offered for seventy-five dollars were unapproached by competition. There was a sameness in the jargon which tended to confusion. Mrs. March got several flats on her list which promised neither steam heat nor elevators; she forgot herself so far as to include two or three as remote from the downtown region of her choice as Harlem. But after she had rejected these the nondescript vertebrate was still voluminous enough to sustain her buoyant hopes.
+The waiter, who remembered them from year to year, had put them at a window giving a pretty good section of Broadway, and before they set out on their search they had a moment of reminiscence. They recalled the Broadway of five, of ten, of twenty years ago, swelling and roaring with a tide of gayly painted omnibuses and of picturesque traffic that the horsecars have now banished from it. The grind of their wheels and the clash of their harsh bells imperfectly fill the silence that the omnibuses have left, and the eye misses the tumultuous perspective of former times.
+They went out and stood for a moment before Grace Church, and looked down the stately thoroughfare, and found it no longer impressive, no longer characteristic. It is still Broadway in name, but now it is like any other street.
+
+===Chinese===
+
+第二天早晨，马奇太太带着那条脊椎动物去了维也纳咖啡馆——他们的早餐在那儿吃。她叫马奇买了《先驱报》和《世界报》，往它多刺的盘曲上又添了几节。她热切地、怀着信仰朗读新的广告，相信广告里描绘的公寓句句属实，随便哪一套都圆满地回应他们的需要。“优雅、明亮、宽敞、单套全外景公寓”，“改良设施齐备——浴室、冰柜等”——月租二十五到三十块。便宜得惊人。华格拉姆、埃斯梅拉达、贾辛斯几家公寓登的是四十块、六十块，“带暖气电梯”，十一月前免租。另一些凭着那副一丝不苟的良心腔招揽：“头等公寓；井然有序；租金公道。”海伦娜问读者可曾见过它五十块公寓的“细木装修、硬木地板、彩绘顶棚”；小行星公寓则断言，它七十五块供应的这种“六间明房带浴室、瓷浴盆、电铃、门厅侍应”的公寓，同行无可企及。这套行话彼此雷同，看得人发懵。马奇太太的单子上列进了几套既无暖气也无电梯的；她忘乎所以，连远在哈莱姆——离她属意的下城差着十万八千里——的两三套也列了进去。可等她把这些划掉，那条不伦不类的脊椎动物仍然够长，撑得住她鼓胀的希望。
+那侍者年年记得他们，把他们安排在一扇窗边，正望得见百老汇不小的一段；出发寻房之前，两人追了一会儿旧。他们回想五年前、十年前、二十年前的百老汇：满街涨潮似的、轰鸣着的彩绘公共马车，和如今已被街车逐走的如画的市声。街车轮子的碾磨和刺耳的铃声，填不满公共马车留下的寂静；眼睛也再寻不见旧日那种沸腾的透视。
+他们出门，在恩典堂前站了一会儿，朝下望那条庄严的大道，觉得它不再动人，不再有性格。它名义上还是百老汇，如今却同随便哪条街没了两样。
+如今横穿它不必再提着性命；那位百老汇警察——用戴棉手套的手心托住怯生生的美人的胳膊肘，领着那双畏怯的小靴子过街，同时一记威严的眼风叫两侧浪涛般的公共马车停住——也去了；那地方旧日一路行进的、蛮荒的欢乐，也都去了。
+“帕尔米拉，巴勒贝克，荒漠里的蒂穆尔，”马奇说，替两人道出了对这个变迁的共同感受。
+
+===Original===
+
+You do not now take your life in your hand when you attempt to cross it; the Broadway policeman who supported the elbow of timorous beauty in the hollow of his cotton-gloved palm and guided its little fearful boots over the crossing, while he arrested the billowy omnibuses on either side with an imperious glance, is gone, and all that certain processional, barbaric gayety of the place is gone.
+“Palmyra, Baalbec, Timour of the Desert,” said March, voicing their common feeling of the change.
+They turned and went into the beautiful church, and found themselves in time for the matin service. Rapt far from New York, if not from earth, in the dim richness of the painted light, the hallowed music took them with solemn ecstasy; the aerial, aspiring Gothic forms seemed to lift them heavenward. They came out, reluctant, into the dazzle and bustle of the street, with a feeling that they were too good for it, which they confessed to each other with whimsical consciousness.
+“But no matter how consecrated we feel now,” he said, “we mustn’t forget that we went into the church for precisely the same reason that we went to the Vienna Café for breakfast﻿—to gratify an aesthetic sense, to renew the faded pleasure of travel for a moment, to get back into the Europe of our youth. It was a purely Pagan impulse, Isabel, and we’d better own it.”
+“I don’t know,” she returned. “I think we reduce ourselves to the bare bones too much. I wish we didn’t always recognize the facts as we do. Sometimes I should like to blink them. I should like to think I was devouter than I am, and younger and prettier.”
+“Better not; you couldn’t keep it up. Honesty is the best policy even in such things.”
+“No; I don’t like it, Basil. I should rather wait till the last day for some of my motives to come to the top. I know they’re always mixed, but do let me give them the benefit of a doubt sometimes.”
+“Well, well, have it your own way, my dear. But I prefer not to lay up so many disagreeable surprises for myself at that time.”
+She would not consent. “I know I am a good deal younger than I was. I feel quite in the mood of that morning when we walked down Broadway on our wedding journey. Don’t you?”
+“Oh yes. But I know I’m not younger; I’m only prettier.”
+She laughed for pleasure in his joke, and also for unconscious joy in the gay New York weather, in which there was no arrière-pensée of the east wind.
+
+===Chinese===
+
+两人转身进了那座美丽的教堂，正赶上午间礼拜。彩绘玻璃透下的微光里，那被祝圣的音乐带着庄严的狂喜把他们摄住——远离了纽约，若非远离了尘世；那轻盈升腾的哥特式身形仿佛把他们举向天上。他们依依不舍地出来，回到街上的炫目与喧腾里，自觉配不上那里面的人——这一点两人带着俏皮的自觉互相招认了。
+“可不管咱们此刻多像受过祝圣，”他说，“别忘了，咱们进这座教堂，同进维也纳咖啡馆吃早饭，缘由恰恰一样——为满足一点美感，为重温一回褪了色的旅兴，为回到咱们年轻时的欧洲一步。这是一桩纯然异教的冲动，伊莎贝尔，咱们还是认了好。”
+“我不知道，”她答。“我看咱们把自己剥得太见骨了。但愿咱们别总把事实认得这么死。有时我倒乐意对它们眨一眨眼。我乐意想我自己比实际虔诚些，年轻些，俊俏些。”
+“还是不想的好；你保不住的。连这类事情上，诚实也是上策。”
+“不；我不喜欢这样，巴兹尔。我有些动机，宁可等到最后审判那天再叫它们浮上来。我知道它们总是杂的，可容我有时候给它们一个疑罪从无。”
+“好，好，随你，亲爱的。我可不愿到那时给自己存下那么多不快的意外。”
+她不肯依。“我知道我比从前年轻多了。我这心境，倒像咱们新婚之旅那天早晨走下百老汇。你不像？”
+“哦，像。可我知道自己不是年轻了；只是更俊了。”
+她为他的玩笑笑起来，也为纽约这快活的天气暗自欢喜——这里没有东风埋伏的后患。
+
+===Original===
+
+They had crossed Broadway, and were walking over to Washington Square, in the region of which they now hoped to place themselves. The *primo tenore* statue of Garibaldi had already taken possession of the place in the name of Latin progress, and they met Italian faces, French faces, Spanish faces, as they strolled over the asphalt walks, under the thinning shadows of the autumn-stricken sycamores. They met the familiar picturesque raggedness of Southern Europe with the old kindly illusion that somehow it existed for their appreciation, and that it found adequate compensation for poverty in this. March thought he sufficiently expressed his tacit sympathy in sitting down on one of the iron benches with his wife and letting a little Neapolitan put a superfluous shine on his boots, while their desultory comment wandered with equal esteem to the old-fashioned American respectability which keeps the north side of the square in vast mansions of red brick, and the international shabbiness which has invaded the southern border, and broken it up into lodging-houses, shops, beer-gardens, and studios.
+They noticed the sign of an apartment to let on the north side, and as soon as the little bootblack could be bought off they went over to look at it. The janitor met them at the door and examined them. Then he said, as if still in doubt, “It has ten rooms, and the rent is twenty-eight hundred dollars.”
+“It wouldn’t do, then,” March replied, and left him to divide the responsibility between the paucity of the rooms and the enormity of the rent as he best might. But their self-love had received a wound, and they questioned each other what it was in their appearance made him doubt their ability to pay so much.
+“Of course, we don’t look like New Yorkers,” sighed Mrs. March, “and we’ve walked through the Square. That might be as if we had walked along the Park Street mall in the Common before we came out on Beacon. Do you suppose he could have seen you getting your boots blacked in that way?”
+“It’s useless to ask,” said March. “But I never can recover from this blow.”
+“Oh, pshaw! You know you hate such things as badly as I do. It was very impertinent of him.”
+“Let us go back and *écrasez l’infâme* by paying him a year’s rent in advance and taking immediate possession. Nothing else can soothe my wounded feelings.
+
+===Chinese===
+
+他们过了百老汇，朝华盛顿广场走去——那一带如今成了他们指望安身的地方。加里波第那尊首席男高音似的铜像，早已以拉丁进步的名义占领了那地方；他们在秋意侵凌的悬铃木稀疏的树影下，踱过沥青小径，迎面遇上意大利面孔、法国面孔、西班牙面孔。他们遇上南欧那熟识的、如画的褴褛，怀着旧日的好心幻觉：它仿佛专为供他们鉴赏而存在，它靠这个便足偿其贫穷。马奇觉得，同妻子在铁椅上坐下，任一个小那不勒斯人往自己靴子上加一层多余的油光，便足以表达他无言的同情；两人东拉西扯的品评，对二者等量齐观：一边是守着广场北侧、以成片红砖大宅维持着的旧式美国体面，一边是侵占了南侧一线、把它拆解成寄宿舍、铺子、啤酒园和画室的国际式寒酸。
+他们注意到北侧有块公寓出租的牌子，等把小擦靴童打发开，便过去看。门房在门口迎住他们，上下打量。随后带着将信将疑说：“十间房，租金两千八。”
+“那就不合适了，”马奇答，撩下他去把这份责任在房间之少与租金之巨之间随意分摊。可他们的自尊挨了一记，两人互相盘问：外貌上是什么叫他疑心他们付不起这个数？
+“当然，咱们不像纽约人，”马奇太太叹道，“何况咱们是穿广场走过来的。这就好比在波士顿先沿公园街的林荫道遛了一遭，再折上比肯山。你说，他会不会正瞧见你擦皮鞋来着？”
+“问也无益，”马奇说。“可这一下我是缓不过来了。”
+“喍，去你的！你明知道自己同我一样见不得这种事。他太放肆了。”
+“咱们这就回去，先付他一年租金、当场接管，把那个‘卑劣东西’碾碎。只有这样能抚平我受伤的感情。
+
+===Original===
+
+*You* were not having your boots blacked: why shouldn’t he have supposed you were a New Yorker, and I a country cousin?”
+“They always know. Don’t you remember Mrs. Williams’s going to a Fifth Avenue milliner in a Worth dress, and the woman’s asking her instantly what hotel she should send her hat to?”
+“Yes; these things drive one to despair. I don’t wonder the bodies of so many genteel strangers are found in the waters around New York. Shall we try the south side, my dear? or had we better go back to our rooms and rest awhile?”
+Mrs. March had out the vertebrate, and was consulting one of its glittering ribs and glancing up from it at a house before which they stood. “Yes, it’s the number; but do they call *this* being ready October first?” The little area in front of the basement was heaped with a mixture of mortar, bricks, laths, and shavings from the interior; the brownstone steps to the front door were similarly bestrewn; the doorway showed the half-open, rough pine carpenter’s sketch of an unfinished house; the sashless windows of every story showed the activity of workmen within; the clatter of hammers and the hiss of saws came out to them from every opening.
+“They may call it October first,” said March, “because it’s too late to contradict them. But they’d better not call it December first in my presence; I’ll let them say January first, at a pinch.”
+“We will go in and look at it, anyway,” said his wife; and he admired how, when she was once within, she began provisionally to settle the family in each of the several floors with the female instinct for domiciliation which never failed her. She had the help of the landlord, who was present to urge forward the workmen apparently; he lent a hopeful fancy to the solution of all her questions. To get her from under his influence March had to represent that the place was damp from undried plastering, and that if she stayed she would probably be down with that New York pneumonia which visiting Bostonians are always dying of. Once safely on the pavement outside, she realized that the apartment was not only unfinished, but unfurnished, and had neither steam heat nor elevator. “But I thought we had better look at everything,” she explained.
+“Yes, but not take everything.
+
+===Chinese===
+
+擦靴的是*你*又不是我：他凭什么不把你当纽约人，把我当乡下表亲？”
+“他们一猜一个准。你不记得威廉姆斯太太穿着沃斯礼服上第五大道的帽庄，那女人劈头就问帽子送到哪家旅馆？”
+“记得；这种事真叫人绝望。难怪纽约四下的水里老捞起体面外乡人的尸首。咱们试试南侧怎么样，亲爱的？还是先回旅馆歇一歇？”
+马奇太太掏出那条脊椎动物，对准一根鱻光闪闪的肋，再抬眼对照他们面前的那座房子。“不错，是这个门牌；可这也叫‘十月一日即可入住’？”地下室前的小空场上堆着灰浆、砖头、板条和屋里的刨花；褐石台阶到前门一路同样狼藉；门洞里张着半开的松木毛坯，是一栋未完工房子的木匠草稿；每一层的窗都没有窗框，露着里头工人的忙碌；每一处开口都朝他们送出锤子的敲打和锤子的嘶声。
+“他们尽可以管它叫十月一日，”马奇说，“因为要驳也来不及了。可最好别当着我的面叫它十二月一日；逼急了我也容他们说一月一日。”
+“不管怎样，进去看看，”他妻子说；他心里叹服：她一进门就着手把这家人临时安顿进各个楼层，那股安家的女性本能从不误事。帮她的还有房东——他在场，显然是来催工人的；他给她的每个问题都借去一线乐观的想象。要把她从他的影响下拽出来，马奇只得搬出：屋里没干的灰浆潮气重，再待下去，怕要染上纽约肺炎——波士顿游客一贯死的那种。一到外面人行道上脱了险，她才想起来，这套公寓不但没完工，还不带家具，既无暖气也无电梯。“可我想咱们还是什么都看看的好，”她解释。
+“是，可不是什么都定下来。
+
+===Original===
+
+If I hadn’t pulled you away from there by main force you’d have not only died of New York pneumonia on the spot, but you’d have had us all settled there before we knew what we were about.”
+“Well, that’s what I can’t help, Basil. It’s the only way I can realize whether it will do for us. I have to dramatize the whole thing.”
+She got a deal of pleasure as well as excitement out of this, and he had to own that the process of setting up housekeeping in so many different places was not only entertaining, but tended, through association with their first beginnings in housekeeping, to restore the image of their early married days and to make them young again.
+It went on all day, and continued far into the night, until it was too late to go to the theatre, too late to do anything but tumble into bed and simultaneously fall asleep. They groaned over their reiterated disappointments, but they could not deny that the interest was unfailing, and that they got a great deal of fun out of it all. Nothing could abate Mrs. March’s faith in her advertisements. One of them sent her to a flat of ten rooms which promised to be the solution of all their difficulties; it proved to be over a livery-stable, a liquor store, and a milliner’s shop, none of the first fashion. Another led them far into old Greenwich Village to an apartment-house, which she refused to enter behind a small girl with a loaf of bread under one arm and a quart can of milk under the other.
+In their search they were obliged, as March complained, to the acquisition of useless information in a degree unequalled in their experience. They came to excel in the sad knowledge of the line at which respectability distinguishes itself from shabbiness. Flattering advertisements took them to numbers of huge apartment-houses chiefly distinguishable from tenement-houses by the absence of fire-escapes on their façades, till Mrs. March refused to stop at any door where there were more than six bell-ratchets and speaking-tubes on either hand. Before the middle of the afternoon she decided against ratchets altogether, and confined herself to knobs, neatly set in the door-trim. Her husband was still sunk in the superstition that you can live anywhere you like in New York, and he would have paused at some places where her quicker eye caught the fatal sign of “Modes” in the ground-floor windows.
+
+===Chinese===
+
+不是我拿蛮力把你拽开，你不但当场死在纽约肺炎上，还要趍咱们不明白怎么回事，把全家都安到那儿去。”
+“呃，这个我管不住，巴兹尔。要弄清它合不合适，我只有这一个法子。我得把整件事演出来。”
+她从中得了不少乐趣，也得了不少刺激；他也不得不认：在这么多地方一一开伙安家，这过程不但有趣，还借着同他们当年起家的联想，恢复了新婚岁月的影像，叫他们重新年轻。
+这营生进行了整整一天，还延续到深夜；上剧院是来不及了，什么都来不及，只有栽到床上同时睡着。他们为一再的失望唉声叹气，却不能否认兴味始终未减，从里头得了不少乐子。什么也挫不了马奇太太对她那些广告的信仰。其中一条把她引到一套十间的公寓，眼看要解决他们全部的困难；结果它在一家车马行、一家酒铺和一家帽庄楼上——三样都不入时。另一条把他们远远引进老格林尼治村的一座公寓楼；她跟在一个小姑娘后头——胳肢窝夹一只面包，另一只拎一夸脱的牛奶罐——说什么也不肯进去了。
+这趟搜寻，照马奇的抱怨，逼他们积攒的无用知识，多到平生未见。他们渐渐精通了一门凄凉的学问：体面同寒酸的分界线划在哪里。谄媚的广告把他们领到一座座巨型公寓楼前，同出租房唯一的分别便是正面没有防火梯；到后来，凡是门两边拉铃机关和对讲管子多过六只的门，马奇太太一概拒绝停留。下午过半，她对机关铃整个判了死刑，专攻门上嵌得齐整的圆钮。她丈夫还沉在“纽约随你爱住哪儿就住哪儿”的迷信里；有些门口他还想停一停，她眼快，早捉到底层窗口“女帽时装”那道催命的招牌。
+
+===Original===
+
+She found that there was an east and west line beyond which they could not go if they wished to keep their self-respect, and that within the region to which they had restricted themselves there was a choice of streets. At first all the New York streets looked to them ill-paved, dirty, and repulsive; the general infamy imparted itself in their casual impression to streets in no wise guilty. But they began to notice that some streets were quiet and clean, and, though never so quiet and clean as Boston streets, that they wore an air of encouraging reform, and suggested a future of greater and greater domesticity. Whole blocks of these downtown cross-streets seemed to have been redeemed from decay, and even in the midst of squalor a dwelling here and there had been seized, painted a dull red as to its brickwork, and a glossy black as to its woodwork, and with a bright brass bellpull and doorknob and a large brass plate for its keyhole escutcheon, had been endowed with an effect of purity and pride which removed its shabby neighborhood far from it.
+Some of these houses were quite small, and imaginably within their means; but, as March said, some body seemed always to be living there himself, and the fact that none of them was to rent kept Mrs. March true to her ideal of a flat. Nothing prevented its realization so much as its difference from the New York ideal of a flat, which was inflexibly seven rooms and a bath. One or two rooms might be at the front, the rest crooked and cornered backward through increasing and then decreasing darkness till they reached a light bedroom or kitchen at the rear. It might be the one or the other, but it was always the seventh room with the bath; or if, as sometimes happened, it was the eighth, it was so after having counted the bath as one; in this case the janitor said you always counted the bath as one. If the flats were advertised as having “all light rooms,” he explained that any room with a window giving into the open air of a court or shaft was counted a light room.
+The Marches tried to make out why it was that these flats were so much more repulsive than the apartments which everyone lived in abroad; but they could only do so upon the supposition that in their European days they were too young, too happy, too full of the future, to notice whether rooms were inside or outside, light or dark, big or little, high or low.
+
+===Chinese===
+
+她发现有那么一条东西分界线，越过去自尊就保不住；也发现在他们自限的那个地段之内，街道还有得挑。起初，纽约的街道在他们眼里一律铺得烂、脏得慌、面目可憎；这满城的恶名，顺带染到了几条全然无辜的街上。可他们渐渐看出，有些街安静、干净——虽然怎么也安静干净不过波士顿——却带着一股向上改良的气象，预示一个家宅气愈来愈重的未来。下城这些横街，有整段整段像是从颓败里赎回来的；即便在污秽中间，也时不时有一户人家被夺过来，砖墙漆作暗红，木作漆得乌亮，配一只黄澄澄的拉铃、门钮，再配一块黄铜大钥匙孔牌，霎时赋予它一种洁净高傲的神气，把它那寒碜的四邻远远甩开。
+这些房子有几座相当小，想象起来倒在他们财力之内；可是，照马奇的说法，仿佛总有谁自己住在里头；一座也不出租这个事实，叫马奇太太牢牢守住了公寓的理想。最能拦阻它实现的，是它同纽约的公寓理想之差：纽约的理想铁打不动——七间带一浴室。前头兴许有一两间，余下的曲曲折折、拐拐角角，穿过愈来愈深又愈来愈浅的暗处，直抵后头一间见光的卧室或厨房。是这间或是那间都行，可第七间永远连着浴室；倘若偶尔是第八间，那也是把浴室数作一间之后的事；这种情形下门房就说了，浴室从来都数一间。公寓广告若称“间间明房”，他解释说：凡有窗户开向天井或井道露天空气的房间，就算明房。
+马奇夫妇想弄明白，这些公寓何以比欧洲人人住惯的那几间更叫人嫌恶；想来想去只有一条：他们的欧洲岁月里，人太年轻、太幸福、心里装满未来，顾不上计较房间是里是外、是明是暗、是大是小、是高是低。
+
+===Original===
+
+“Now we’re imprisoned in the present,” he said, “and we have to make the worst of it.”
+In their despair he had an inspiration, which she declared worthy of him: it was to take two small flats, of four or five rooms and a bath, and live in both. They tried this in a great many places, but they never could get two flats of the kind on the same floor where there was steam heat and an elevator. At one place they almost did it. They had resigned themselves to the humility of the neighborhood, to the prevalence of modistes and livery-stablemen (they seem to consort much in New York), to the garbage in the gutters and the litter of paper in the streets, to the faltering slats in the surrounding window-shutters and the crumbled brownstone steps and sills, when it turned out that one of the apartments had been taken between two visits they made. Then the only combination left open to them was of a ground-floor flat to the right and a third-floor flat to the left.
+Still they kept this inspiration in reserve for use at the first opportunity. In the meantime there were several flats which they thought they could almost make do: notably one where they could get an extra servant’s room in the basement four flights down, and another where they could get it in the roof five flights up. At the first the janitor was respectful and enthusiastic; at the second he had an effect of ironical pessimism. When they trembled on the verge of taking his apartment, he pointed out a spot in the kalsomining of the parlor ceiling, and gratuitously said, Now such a thing as that he should not agree to put in shape unless they took the apartment for a term of years. The apartment was unfurnished, and they recurred to the fact that they wanted a furnished apartment, and made their escape. This saved them in several other extremities; but short of extremity they could not keep their different requirements in mind, and were always about to decide without regard to some one of them.
+They went to several places twice without intending: once to that old-fashioned house with the pleasant colored janitor, and wandered all over the apartment again with a haunting sense of familiarity, and then recognized the janitor and laughed; and to that house with the pathetic widow and the pretty daughter who wished to take them to board.
+
+===Chinese===
+
+“如今咱们被囚在现在里，”他说，“只好把现在往坏里过。”
+绝望中他得了一道灵感——她宣称这灵感配得上他：租两套四五间带浴室的小公寓，两套都住。他们拿这个主意到许多地方试过；可带暖气带电梯的楼层上，从来凑不齐同一层的两套。有一处几乎成了。街区的不起眼、女帽匠和车马行伙计之众（这两行在纽约仿佛过从甚密）、阴沟里的垃圾、街上的纸屑、四邻窗板摇摇欲坠的板条、酥了边的褐石台阶和窗台——这一切他们都已经认了；偏偏两次拜访之间，其中一套叫人租去了。剩下的唯一组合，是右边底层一套、左边三楼一套。
+这灵感他们仍旧揣着，备着逮着机会就用。这中间倒有几套，他们觉得几乎可以将就：一套能额外在底下四层楼之下弄间佣人房，另一套能在顶上五层楼之上的屋顶弄一间。头一处的门房恭敬而热心；第二处的门房一副讥诣的悲观相。等他们在租与不租之间打颤，他指着客厅顶棚刷粉上一块斑，无偿地放话：这样的毛病，除非他们一租几年，他概不管修。那公寓不带家具；他们便重申要的是带家具的，逃了出来。这一招后来又救了他们几回急；可不到急处，他们总记不全自己开的那一串条件，动不动就撇下其中一条要拍板。
+有几处他们无意中去了两回：一回是那座旧式宅子、和气的有色门房——他们在那套公寓里又漫游了一遭，一路纳闷怎么这样眼熟，末了认出门房，笑了；还有那座寡母带漂亮女儿想招他们包住的宅子。
+
+===Original===
+
+They stayed to excuse their blunder, and easily came by the fact that the mother had taken the house that the girl might have a home while she was in New York studying art, and they hoped to pay their way by taking boarders. Her daughter was at her class now, the mother concluded; and they encouraged her to believe that it could only be a few days till the rest of her scheme was realized.
+“I dare say we could be perfectly comfortable there,” March suggested when they had got away. “Now if we were truly humane we would modify our desires to meet their needs and end this sickening search, wouldn’t we?”
+“Yes, but we’re *not* truly humane,” his wife answered, “or at least not in that sense. You know you hate boarding; and if we went there I should have them on my sympathies the whole time.”
+“I see. And then you would take it out of me.”
+“Then I should take it out of you. And if you are going to be so weak, Basil, and let every little thing work upon you in that way, you’d better not come to New York. You’ll see enough misery here.”
+“Well, don’t take that superior tone with me, as if I were a child that had its mind set on an undesirable toy, Isabel.”
+“Ah, don’t you suppose it’s because you *are* such a child in some respects that I like you, dear?” she demanded, without relenting.
+“But I don’t find so much misery in New York. I don’t suppose there’s any more suffering here to the population than there is in the country. And they’re so gay about it all. I think the outward aspect of the place and the hilarity of the sky and air must get into the people’s blood. The weather is simply unapproachable; and I don’t care if it is the ugliest place in the world, as you say. I suppose it is. It shrieks and yells with ugliness here and there but it never loses its spirits. That widow is from the country. When she’s been a year in New York she’ll be as gay﻿—as gay as an L road.” He celebrated a satisfaction they both had in the L roads. “They kill the streets and avenues, but at least they partially hide them, and that is some comfort; and they do triumph over their prostrate forms with a savage exultation that is intoxicating. Those bends in the L that you get in the corner of Washington Square, or just below the Cooper Institute﻿—they’re the gayest things in the world. Perfectly atrocious, of course, but incomparably picturesque!
+
+===Chinese===
+
+他们留下赔了不是，顺势得知：母亲赁下这座宅子，为的是女儿在纽约学画期间有个家；招几个包客，指望把日子撑下去。女儿这会儿上课去了，母亲说；他们便鼓励她相信，她的宏图余下的部分，不出几天必能实现。
+“我看咱们住那儿保管舒坦，”脱身后马奇说。“咱们要是真有人道精神，就该把欲望削一削去凑人家的需要，结束这场叫人恶心的搜寻，是不是？”
+“是，可咱们*不*是真有人道精神，”他妻子答，“至少不是那个意思上的。你知道你受不了包伙；真住过去，我的同情心就得整日吊在他们身上。”
+“我明白了。回头你就从我身上找补。”
+“回头我就从你身上找补。巴兹尔，你要是这么软，件件小事都这么牵着你，顶好别来纽约。这儿够你看的苦楚。”
+“喍，别拿那副居高临下的腔调对我，仿佛我是死缠着一件要不得的玩具的小孩，伊莎贝尔。”
+“啊，亲爱的，你以为我喜欢你，不正因为你在有些地方*就是*这样一个小孩？”她问，并不心软。
+“可我在纽约并没见着那么多苦楚。我看这里按人头算的苦，不见得比乡下多。何况他们对什么都那么快活。我想是这地方的外相、这天和空气的欢腾，都渗进了人的血里。这天气简直无可挑剔；就算它像你说的，是天下顶丑的城，我也不在乎。也许真是。它四处尖叫着丑，可从不泄气。那位寡妇是乡下刚来的。等她在纽约住满一年，她也会快活——快活得像一条高架铁路。”他庆贺了一件事：高架铁路他们俩都喜爱。“它们把街道大道都杀了，可至少遮了它们半边，也算一点安慰；而且它们踩着这些伏地的尸身得胜狂欢，那股野蛮的得意叫人醉。高架铁路打华盛顿广场拐角、库珀学院底下那几处急弯——是天底下最快活的东西。当然狰狞之至，可无与伦比地入画！
+
+===Original===
+
+And the whole city is so,” said March, “or else the L would never have got built here. New York may be splendidly gay or squalidly gay; but, prince or pauper, it’s gay always.”
+“Yes, gay is the word,” she admitted, with a sigh. “But frantic. I can’t get used to it. They forget death, Basil; they forget death in New York.”
+“Well, I don’t know that I’ve ever found much advantage in remembering it.”
+“Don’t say such a thing, dearest.”
+He could see that she had got to the end of her nervous strength for the present, and he proposed that they should take the Elevated road as far as it would carry them into the country, and shake off their nightmare of flat-hunting for an hour or two; but her conscience would not let her. She convicted him of levity equal to that of the New Yorkers in proposing such a thing; and they dragged through the day. She was too tired to care for dinner, and in the night she had a dream from which she woke herself with a cry that roused him, too. It was something about the children at first, whom they had talked of wistfully before falling asleep, and then it was of a hideous thing with two square eyes and a series of sections growing darker and then lighter, till the tail of the monstrous articulate was quite luminous again. She shuddered at the vague description she was able to give; but he asked, “Did it offer to bite you?”
+“No. That was the most frightful thing about it; it had no mouth.”
+March laughed. “Why, my dear, it was nothing but a harmless New York flat﻿—seven rooms and a bath.”
+“I really believe it was,” she consented, recognizing an architectural resemblance, and she fell asleep again, and woke renewed for the work before them.
+
+===Chinese===
+
+“整座城也如此，”马奇说，“不然高架铁路根本造不起来。纽约可以阔气地快活，也可以寒酸地快活；可是王子也罢，乞丐也罢，它永远快活。”
+“是，快活正是那个字眼，”她叹道。“可是癫狂。我习惯不了。他们忘了死，巴兹尔；纽约的人忘了死。”
+“呃，我可不知道记住死曾给过我多少好处。”
+“别说这种话，最亲爱的。”
+他看得出她的神经已经撑到了头，提议乘高架铁路到它带得到的最远处、乡下去，把找房这场噩梦抖落一两个钟头；可她的良心不依。她判他这一提议轻佻得同纽约人不相上下；两人挨过了这一天。她累得连晚饭都无心用；夜里她做了一个梦，一声喊把自己喊醒，也惊醒了他。起先梦的是孩子们——睡前两人还怅惘地念叨过；后来是一个可怕的东西，两只方眼睛，一节节的身子，一节暗似一节，又一节亮似一节，直到那条巨大的节肢动物的尾巴重新亮得发光。她凭自己能描述的那点轮廓直打寒噤；他问：“它咬你没有？”
+“没有。最可怕的正是这个；它没有嘴。”
+马奇笑了。“喍，亲爱的，那不过是纽约一套于人无害的公寓——七间带一浴室。”
+“真叫你说着了，就是它，”她认可道，认出了那份建筑上的相似；她重新睡去，醒来又有了应付眼前这摊活计的精神。
+
+### IX / 九
+===Original===
+
+Their house-hunting no longer had novelty, but it still had interest; and they varied their day by taking a coupé, by renouncing advertisements, and by reverting to agents. Some of these induced them to consider the idea of furnished houses; and Mrs. March learned tolerance for Fulkerson by accepting permits to visit flats and houses which had none of the qualifications she desired in either, and were as far beyond her means as they were out of the region to which she had geographically restricted herself. They looked at three-thousand and four-thousand dollar apartments, and rejected them for one reason or another which had nothing to do with the rent; the higher the rent was, the more critical they were of the slippery inlaid floors and the arrangement of the richly decorated rooms. They never knew whether they had deceived the janitor or not; as they came in a coupé, they hoped they had.
+They drove accidentally through one street that seemed gayer in the perspective than an L road. The fire-escapes, with their light iron balconies and ladders of iron, decorated the lofty house fronts; the roadway and sidewalks and doorsteps swarmed with children; women’s heads seemed to show at every window. In the basements, over which flights of high stone steps led to the tenements, were greengrocers’ shops abounding in cabbages, and provision stores running chiefly to bacon and sausages, and cobblers’ and tinners’ shops, and the like, in proportion to the small needs of a poor neighborhood. Ash barrels lined the sidewalks, and garbage heaps filled the gutters; teams of all trades stood idly about; a peddler of cheap fruit urged his cart through the street, and mixed his cry with the joyous screams and shouts of the children and the scolding and gossiping voices of the women; the burly blue bulk of a policeman defined itself at the corner; a drunkard zigzagged down the sidewalk toward him. It was not the abode of the extremest poverty, but of a poverty as hopeless as any in the world, transmitting itself from generation to generation, and establishing conditions of permanency to which human life adjusts itself as it does to those of some incurable disease, like leprosy.
+
+===Chinese===
+
+他们找房子已经找得不新鲜了，兴味却还在；日子换着花样过：有时雇一辆轿式马车，有时不看广告，有时又回头去找中介。有几家中介劝他们考虑带家具的房子这个路数；马奇太太拿着一张张准看单，去看那些公寓和宅子——论哪一样都不合她的要求，价钱远超她的财力，地段也远在她给自己划定的地理圈子之外——凭这个，她学会了容忍富尔克森。他们看了三千块、四千块一年的公寓，嫌这嫌那地回绝了，嫌弃的缘故都同房租不相干；房租越高，他们越挑剔那打滑的镶木地板和满堂富丽堂皇的房间格局。那门房到底有没有被他们唬住，他们始终不知道；既然坐轿式马车来的，他们但愿唬住了。
+有一条街，他们不经意驱车穿过，那透视图里的欢腾劲儿赛过了高架铁路。防火梯带着轻铁的阳台和铁梯，装点着高高的房屋正面；车行道、人行道、门台阶上满是孩子；妇女的头仿佛开在每一扇窗口。高高的石阶踏步凌空跨过地下室，通到住户门口；地下室里是菜铺，白菜堆得冒尖；是食杂铺，主打咸肉香肠；还有修鞋铺、白铁铺之类，配着穷街坊的小小需求。灰桶沿人行道排成一列，垃圾堆满阴沟；各行各业的货车闲散地停着；一个卖贱水果的小贩推车穿街，叫卖声同孩子们的欢呼尖叫、女人们的责骂闲话搅在一处；街角立着警察壮实的蓝大个儿；一个醉汉在人行道上歪歪斜斜朝他走去。这不是赤贫的巢穴，却是一种同世上任何贫困一样无望的贫困，一代传一代，立下永久的格局，人命把自己安进去，就像安进某种不治之症——比如麻风——的格局里一样。
+
+===Original===
+
+The time had been when the Marches would have taken a purely aesthetic view of the facts as they glimpsed them in this street of tenement-houses; when they would have contented themselves with saying that it was as picturesque as a street in Naples or Florence, and with wondering why nobody came to paint it; they would have thought they were sufficiently serious about it in blaming the artists for their failure to appreciate it, and going abroad for the picturesque when they had it here under their noses. It was to the nose that the street made one of its strongest appeals, and Mrs. March pulled up her window of the coupé. “Why does he take us through such a disgusting street?” she demanded, with an exasperation of which her husband divined the origin.
+“This driver may be a philanthropist in disguise,” he answered, with dreamy irony, “and may want us to think about the people who are not merely carried through this street in a coupé, but have to spend their whole lives in it, winter and summer, with no hopes of driving out of it, except in a hearse. I must say they don’t seem to mind it. I haven’t seen a jollier crowd anywhere in New York. They seem to have forgotten death a little more completely than any of their fellow-citizens, Isabel. And I wonder what they think of us, making this gorgeous progress through their midst. I suppose they think we’re rich, and hate us﻿—if they hate rich people; they don’t look as if they hated anybody. Should we be as patient as they are with their discomfort? I don’t believe there’s steam heat or an elevator in the whole block. Seven rooms and a bath would be more than the largest and genteelest family would know what to do with. They wouldn’t know what to do with the bath, anyway.”
+His monologue seemed to interest his wife apart from the satirical point it had for themselves. “You ought to get Mr. Fulkerson to let you work some of these New York sights up for *Every Other Week*, Basil; you could do them very nicely.”
+“Yes; I’ve thought of that. But don’t let’s leave the personal ground. Doesn’t it make you feel rather small and otherwise unworthy when you see the kind of street these fellow-beings of yours live in, and then think how particular you are about locality and the number of bellpulls? I don’t see even ratchets and speaking-tubes at these doors.”
+
+===Chinese===
+
+换作从前，马奇夫妇对这条出租房街上瞥见的景象，会取一种纯然审美的看法；会满足于说它同那不勒斯或佛罗伦萨的一条街一样入画，再纳闷怎么没人来画它；他们会怪画家们有眼无珠，舍着鼻子底下的画境漂洋过海去找，还当自己是够严肃的了。这条街向鼻子发出的呼吁也顶强烈，马奇太太拉起了轿式马车的车窗。“他干吗带咱们穿这么条恶心的街？”她质问，那股怒气，丈夫一望便知来历。
+“这位车夫兴许是位化装的慈善家，”他带着悠悠的讥诣答道，“想叫咱们惦记惦记那些不光坐轿式马车路过这条街、而是冬夏全年得在里头过一辈子的人——想坐车出去，除非躺柩车。我得说，他们倒像并不在意。全纽约再没见过比他们更快活的一群。他们把死亡忘得比他们的同胞都彻底些，伊莎贝尔。我倒纳闷他们怎么看咱们——乘着这堂皇的排场从他们中间开过去。我谅他们当咱们是有钱人，恨咱们——倘若他们恨有钱人的话；他们瞧着可不像恨谁。换了咱们，受他们那份罪，能受得像他们那样耐性吗？我不信这一整片楼里有一处暖气或一部电梯。七间房带浴室，只怕顶大、顶体面的人家也不知道怎么消受。反正浴室他们是消受不来的。”
+他这篇独白，撇开扎他们自己的那点讽刺，倒像引起了她另一番兴味。“你该去求富尔克森先生，让你把这些纽约景观给《隔周刊》写一写，巴兹尔；你能写得漂亮。”
+“是；我也想过。可先别说离题的话。看见你的同类们住的这种街，再想想你对地段多讲究、门上拉铃非几根不可——你不觉得自己渺小，而且别的方面也不体面吗？这些门上，我连拉铃机关和对讲管都没看见一根。”
+
+===Original===
+
+He craned his neck out of the window for a better look, and the children of discomfort cheered him, out of sheer good feeling and high spirits. “I didn’t know I was so popular. Perhaps it’s a recognition of my humane sentiments.”
+“Oh, it’s very easy to have humane sentiments, and to satirize ourselves for wanting eight rooms and a bath in a good neighborhood, when we see how these wretched creatures live,” said his wife. “But if we shared all we have with them, and then settled down among them, what good would it do?”
+“Not the least in the world. It might help us for the moment, but it wouldn’t keep the wolf from their doors for a week; and then they would go on just as before, only they wouldn’t be on such good terms with the wolf. The only way for them is to keep up an unbroken intimacy with the wolf; then they can manage him somehow. I don’t know how, and I’m afraid I don’t want to. Wouldn’t you like to have this fellow drive us round among the halls of pride somewhere for a little while? Fifth Avenue or Madison, uptown?”
+“No; we’ve no time to waste. I’ve got a place near Third Avenue, on a nice cross street, and I want him to take us there.” It proved that she had several addresses near together, and it seemed best to dismiss their coupé and do the rest of their afternoon’s work on foot. It came to nothing; she was not humbled in the least by what she had seen in the tenement-house street; she yielded no point in her ideal of a flat, and the flats persistently refused to lend themselves to it. She lost all patience with them.
+“Oh, I don’t say the flats are in the right of it,” said her husband, when she denounced their stupid inadequacy to the purposes of a Christian home. “But I’m not so sure that we are, either. I’ve been thinking about that home business ever since my sensibilities were dragged﻿—in a coupé﻿—through that tenement-house street. Of course, no child born and brought up in such a place as that could have any conception of home. But that’s because those poor people can’t give character to their habitations. They have to take what they can get. But people like us﻿—that is, of our means﻿—do give character to the average flat. It’s made to meet their tastes, or their supposed tastes; and so it’s made for social show, not for family life at all. Think of a baby in a flat! It’s a contradiction in terms; the flat is the negation of motherhood.
+
+===Chinese===
+
+他伸长脖子探出窗外想看个仔细，那些苦孩子冲他欢呼，纯粹出于好意和高兴。“我不知道自己这么有人缘。也许这是表彰我的人道情怀。”
+“哦，人道情怀，说说多容易；见了这些可怜人怎么活，再讥笑自己非要八间房带浴室、还要好地段，这多容易，”他妻子说。“可就算把咱们的家当全分给他们，再搬去同他们一块儿住，又顶什么用？”
+“顶不了一点儿用。眼下兴许救救咱们自己；可挡不住狼进他们家门一个礼拜；往后他们照旧过，只是同狼的交情不像原先那么好了。他们唯一的法子，是同狼维持一种不间断的亲密；这样狼总还有法子对付。怎么对付，我不知道，我怕也不想学。想不想叫这家伙带咱们到豪门的街上去兜一兜？第五大道或者麦迪逊大道，往上城去？”
+“不；咱们没工夫白耗。第三大道近边我有个地方，在一条不错的横街上，我要他带咱们去。”原来她手里有好几处地址，凑在一块儿；看来顶好把轿式马车打发掉，下午剩下的活儿靠两条腿。结果一无所获；出租房街里那番见闻一点没有叫她放低身段；公寓的理想她一寸不让，公寓们又顽固地不肯俯就她的理想。她对它们忍无可忍了。
+“哦，我也不是说公寓占理，”她数落它们配不上一个基督徒家庭的需求时，她丈夫说。“可咱们占不占理，我也拿不准。打从我的多情善感被装在轿式马车里拖过那条出租房街，我就一直琢磨‘家’这桩买卖。当然，生在、长在那样地方的孩子，对‘家’不可能有个概念。可那是因为那些可怜人给不了他们的住处一点性格。他们只能给什么住什么。可像咱们这样的人——就是说，咱们这种家底——倒真能给寻常公寓一点性格。它是照着这路人——或想当然的这路人——的口味造的；所以它为的是社交的排场，根本不是家庭生活。想想公寓里的婴儿！这词儿本身就自相矛盾；公寓是母性的否定。
+
+===Original===
+
+The flat means society life; that is, the pretence of social life. It’s made to give artificial people a society basis on a little money﻿—too much money, of course, for what they get. So the cost of the building is put into marble halls and idiotic decoration of all kinds. I don’t object to the conveniences, but none of these flats has a living-room. They have drawing-rooms to foster social pretence, and they have dining-rooms and bedrooms; but they have no room where the family can all come together and feel the sweetness of being a family. The bedrooms are black-holes mostly, with a sinful waste of space in each. If it were not for the marble halls, and the decorations, and the foolishly expensive finish, the houses could be built round a court, and the flats could be shaped something like a Pompeiian house, with small sleeping-closets﻿—only lit from the outside﻿—and the rest of the floor thrown into two or three large cheerful halls, where all the family life could go on, and society could be transacted unpretentiously. Why, those tenements are better and humaner than those flats! There the whole family lives in the kitchen, and has its consciousness of being; but the flat abolishes the family consciousness. It’s confinement without coziness; it’s cluttered without being snug. You couldn’t keep a self-respecting cat in a flat; you couldn’t go down cellar to get cider. No! the Anglo-Saxon home, as we know it in the Anglo-Saxon house, is simply impossible in the Franco-American flat, not because it’s humble, but because it’s false.”
+“Well, then,” said Mrs. March, “let’s look at houses.”
+He had been denouncing the flat in the abstract, and he had not expected this concrete result. But he said, “We will look at houses, then.”
+
+===Chinese===
+
+公寓意味着社交生活；也就是社交生活的装样子。它是造来叫做作的人拿一点钱买个社交底子的——这钱当然太贵，买不来他们要的。所以盖楼的钱全砸在大理石门厅和各式愚蠢的装潢上。便利我不反对，可这些公寓没有一间起坐间。它们有客厅，专供社交的虚荣滋长；有饭厅、有卧室；就是没有一间屋子，能让全家聚在一处，尝一尝做一家人的甜头。卧室多半是黑洞，间间都罪过地糟蹋着地方。要不是大理石门厅、装潢，还有那些蠢贵的收尾，这些楼本可以围着一方院子盖，公寓也可以造得有点像庞贝的宅子——小小的卧室只从外头采光——余下的楼面并成两三间敞亮的大堂屋，全家的日子都在里头过，社交也过得毫不装模作样。喍，那些出租房反倒比这些公寓强、比它们合人性！在那儿一家人全住在厨房里，还知道自己存在着；公寓却把一家人的意识取消掉。它是拘禁而不温馨；是拥塞而不安适。公寓里连一只有自尊的猫都养不住；想下地窖取苹果酒也不行。不行！盎格鲁-撒克逊的家，咱们在盎格鲁-撒克逊宅子里认得的那个家，在法美式的公寓里根本不可能——不是因为它寒碜，是因为它虚假。”
+“那么，”马奇太太说，“咱们看宅子去。”
+他原是就抽象而骂公寓，没料到落下这么个具体结果。可他说：“那就看宅子去。”
+
+### X / 十
+===Original===
+
+Nothing mystifies a man more than a woman’s aberrations from some point at which he supposes her fixed as a star. In these unfurnished houses, without steam or elevator, March followed his wife about with patient wonder. She rather liked the worst of them best: but she made him go down into the cellars and look at the furnaces; she exacted from him a rigid inquest of the plumbing. She followed him into one of the cellars by the fitful glare of successively lighted matches, and they enjoyed a moment in which the anomaly of their presence there on that errand, so remote from all the facts of their long-established life in Boston, realized itself for them.
+“Think how easily we might have been murdered and nobody been any the wiser!” she said when they were comfortably outdoors again.
+“Yes, or made way with ourselves in an access of emotional insanity, supposed to have been induced by unavailing flat-hunting,” he suggested.
+She fell in with the notion. “I’m beginning to *feel* crazy. But I don’t want *you* to lose your head, Basil. And I don’t want you to sentimentalize any of the things you see in New York. I think you were disposed to do it in that street we drove through. I don’t believe there’s any *real* suffering﻿—not real *suffering*﻿—among those people; that is, it would be suffering from our point of view, but they’ve been used to it all their lives, and they don’t feel their discomfort so much.”
+“Of course, I understand that, and I don’t propose to sentimentalize them. I think when people get used to a bad state of things they had better stick to it; in fact, they don’t usually like a better state so well, and I shall keep that firmly in mind.”
+She laughed with him, and they walked along the L-bestridden avenue, exhilarated by their escape from murder and suicide in that cellar, toward the nearest cross town track, which they meant to take home to their hotel. “Now tonight we will go to the theatre,” she said, “and get this whole house business out of our minds, and be perfectly fresh for a new start in the morning.” Suddenly she clutched his arm. “Why, did you *see* that man?” and she signed with her head toward a decently dressed person who walked beside them, next the gutter, stooping over as if to examine it, and half halting at times.
+“No. What?”
+
+===Chinese===
+
+再没有比这更叫男人迷惑的了：他以为女人像星辰一样钉在某个点上，她偏偏从那个点旁逸斜出。在这些不带家具、没有暖气没有电梯的宅子里，马奇怀着耐心的惊奇跟在妻子身后转。那些顶糟的她反倒顶喜欢；她偏叫他下地窖看锅炉；硬要他对管道作一番严格查验。有一回她跟着他下地窖，靠一根接一根划亮的火柴那忽明忽暗的光，两人在里面享受了一刻：他们为这桩差事身在此地，同他们在波士顿多年生根的生活全然脱节，这层荒诞忽然在他们心里坐实了。
+“想想看，咱们多容易叫人谋害了，还没有一个人知情！”重又舒舒服服到了露天，她说。
+“是，或者干脆情感性的疯狂发作，自我了断——外界就说是找房无果、急火攻心，”他提议。
+她顺着这个话头。“我倒真开始*觉着*疯了。可我不许*你*晕头，巴兹尔。也不许你把纽约见到的什么多愁善感化。我看你在咱们车过的那条街上就有这个倾向。我不信那些人里头有什么*真正的*苦难——不是真*受苦*；就是说，照咱们的标准是受苦，可他们一辈子习惯了，不怎么觉得那份罪。”
+“这我懂，我也不打算替他们感伤。我看人既惯了坏日子，顶好守着它；事实上换了好日子他们多半还嫌不合适，这条我牢记在心。”
+她同他一起笑了；两人沿着那条被高架铁路跨骑的大道走，为从那间地窖的凶杀和自杀里脱身而精神抖攱，朝最近的横城轨道走去，打算乘车回旅馆。“今晚咱们上剧院，”她说，“把房子这一摊整个抛出脑子，明早清清爽爽重新开头。”忽然她抓住他的胳膊。“咦，你*看见*那个人没有？”她朝旁边努了努头——一个衣着齐整的人走在他们旁边、贴着阴沟，弓着身像在察看什么，不时半停下来。
+“没看见。怎么？”
+
+===Original===
+
+“Why, I saw him pick up a dirty bit of cracker from the pavement and cram it into his mouth and eat it down as if he were famished. And look! he’s actually hunting for more in those garbage heaps!”
+This was what the decent-looking man with the hard hands and broken nails of a workman was doing﻿—like a hungry dog. They kept up with him, in the fascination of the sight, to the next corner, where he turned down the side street still searching the gutter.
+They walked on a few paces. Then March said, “I must go after him,” and left his wife standing.
+“Are you in want﻿—hungry?” he asked the man.
+The man said he could not speak English, Monsieur.
+March asked his question in French.
+The man shrugged a pitiful, desperate shrug, “*Mais, Monsieur﻿—*”
+March put a coin in his hand, and then suddenly the man’s face twisted up; he caught the hand of this almsgiver in both of his and clung to it. “Monsieur! Monsieur!” he gasped, and the tears rained down his face.
+His benefactor pulled himself away, shocked and ashamed, as one is by such a chance, and got back to his wife, and the man lapsed back into the mystery of misery out of which he had emerged.
+March felt it laid upon him to console his wife for what had happened. “Of course, we might live here for years and not see another case like that; and, of course, there are twenty places where he could have gone for help if he had known where to find them.”
+“Ah, but it’s the possibility of his needing the help so badly as that,” she answered. “That’s what I can’t bear, and I shall not come to a place where such things are possible, and we may as well stop our house-hunting here at once.”
+“Yes? And what part of Christendom will you live in? Such things are possible everywhere in our conditions.”
+“Then we must change the conditions﻿—”
+“Oh no; we must go to the theatre and forget them. We can stop at Brentano’s for our tickets as we pass through Union Square.”
+“I am not going to the theatre, Basil. I am going home to Boston tonight. You can stay and find a flat.”
+He convinced her of the absurdity of her position, and even of its selfishness; but she said that her mind was quite made up irrespective of what had happened; that she had been away from the children long enough; that she ought to be at home to finish up the work of leaving it. The word brought a sigh.
+
+===Chinese===
+
+“呃，我看见他从人行道上掠起一块脏饼干，塞进嘴里三口咽了，像饿疯了似的。瞧！他真在那些垃圾堆里翻找呢！”
+那个模样齐整的人——一双工人的硬手、豁裂的指甲——正这么干着，像条饿狗。两人被这景象摄住，一路跟他到下一个街角，他拐进横街，还在阴沟里寻。
+他们朝前走了几步。马奇说：“我得跟上去。”撩下妻子站定。
+“你是不是缺——饿了？”他问那人。
+那人说不会讲英语，先生。
+马奇用法语又问了一遍。
+那人耸了耸肩，一副可怜的、走投无路的耸肩，“*可是，先生——*”
+马奇把一枚硬币放进他手里；那人的脸霎时扭作一团，两只手抓住这位施主的手，紧紧攝住。“先生！先生！”他喘着说，泪水泼满脸。
+恩主把身子挣脱出来，又惊又臊——这种场合人都是这样——回到妻子身边；那人重新沉回他刚才浮出来的那团苦难之谜。
+马奇觉得，安慰妻子这件事落在了他头上。“当然，咱们在这儿住上几年，也未必再见着一桩这样的；当然，他若有门路，二十个地方都能讨到救济。”
+“啊，可他竟需要救济到这个地步——这个*可能*才叫人受不住，”她答。“这样的地方我住不下去；咱们干脆就在此地收兵，别找房了。”
+“是吗？那你打算住在基督教世界的哪一角？照咱们这世道，这样的事哪儿都可能。”
+“那咱们就得改世道——”
+“哦不；咱们得去剧院，把它忘了。路过联合广场，正好在布伦塔诺买票。”
+“我不上剧院，巴兹尔。我今晚就回波士顿。你留下找公寓吧。”
+他说服了她，叫她明白这立场多么荒唐，甚至自私；可她说她主意已定，同方才那桩事不相干；孩子们那边她离开得够久了；收尾离家的那些活计也该她回去料理。“离家的活计”这几个字引出一声叹息。
+
+===Original===
+
+“Ah, I don’t know why we should see nothing but sad and ugly things now. When we were young﻿—”
+“Younger,” he put in. “We’re still young.”
+“That’s what we pretend, but we know better. But I was thinking how pretty and pleasant things used to be turning up all the time on our travels in the old days. Why, when we were in New York here on our wedding journey the place didn’t seem half so dirty as it does now, and none of these dismal things happened.”
+“It was a good deal dirtier,” he answered; “and I fancy worse in every way﻿—hungrier, raggeder, more wretchedly housed. But that wasn’t the period of life for us to notice it. Don’t you remember, when we started to Niagara the last time, how everybody seemed middle-aged and commonplace; and when we got there there were no evident brides; nothing but elderly married people?”
+“At least they weren’t starving,” she rebelled.
+“No, you don’t starve in parlor-cars and first-class hotels; but if you step out of them you run your chance of seeing those who do, if you’re getting on pretty well in the forties. If it’s the unhappy who see unhappiness, think what misery must be revealed to people who pass their lives in the really squalid tenement-house streets﻿—I don’t mean picturesque avenues like that we passed through.”
+“But we are *not* unhappy,” she protested, bringing the talk back to the personal base again, as women must to get any good out of talk. “We’re really no unhappier than we were when we were young.”
+“We’re more serious.”
+“Well, I hate it; and I wish you *wouldn’t* be so serious, if that’s what it brings us to.”
+“I will be trivial from this on,” said March. “Shall we go to the *Hole in the Ground* tonight?”
+“I am going to Boston.”
+“It’s much the same thing. How do you like that for triviality? It’s a little blasphemous, I’ll allow.”
+“It’s very silly,” she said.
+At the hotel they found a letter from the agent who had sent them the permit to see Mrs. Grosvenor Green’s apartment. He wrote that she had heard they were pleased with her apartment, and that she thought she could make the terms to suit. She had taken her passage for Europe, and was very anxious to let the flat before she sailed. She would call that evening at seven.
+“Mrs. Grosvenor Green!” said Mrs. March. “Which of the ten thousand flats is it, Basil?”
+“The gimcrackery,” he answered. “In the Xenophon, you know.”
+
+===Chinese===
+
+“唉，怎么如今咱们眼里就剩凄凉和丑东西了吧。咱们年轻那会儿——”
+“‘年轻些’那会儿，”他插嘴。“咱们现在也年轻。”
+“那是咱们嘴上说的，心里都有数。我是在想，从前旅行，漂亮舒心的事儿怎么老是一桩接一桩。喍，咱们新婚之旅到纽约那会儿，这地方瞧着还没现在一半脏，这些败兴的事一件也没碰上。”
+“那时候脏得多，”他答；“样样只怕更糟——更饿、更破、住得更惨。只是那时候不是咱们留意这些的年纪。你不记得，后来那回去尼亚加拉，一路上人人都是中年、平庸；到了地方，一个新娘也看不见；清一色的老夫老妻？”
+“至少他们不捱饿，”她怄道。
+“是，豪华车厢和头等旅馆里捱不着饿；可只要迈出车门，又添了四十岁上下这份眼界，就保不准撞见捱饿的。若说看见不幸的只有不幸的人，想想那些一辈子真正住在寒碜出租房街上的人，得看见多少苦难——我说的还不是咱们车过的那种入画的大道。”
+“可咱们*并不*不幸，”她抗议，又把话拖回个人的地界——女人要从谈话里得着好处，非这样不可。“咱们不见得比年轻时更不幸。”
+“咱们更严肃了。”
+“哼，我讨厌这个；要是严肃的下场是这个，我巴不得你*别*那么严肃。”
+“从今往后我就浅薄，”马奇说。“今晚咱们上《地窟》去？”
+“我要回波士顿。”
+“也差不多是一回事。这个浅薄劲儿如何？我承认有点渎神。”
+“蠢得很，”她说。
+回到旅馆，他们发现一封信，是发给他们格罗夫纳·格林太太公寓准看单的那家中介写来的。信上说，格林太太听说他们对她的公寓中意，自忖条件好商量。她已订好去欧洲的船票，巴不得开船前把公寓租出去。当晚七点她来拜访。
+“格罗夫纳·格林太太！”马奇太太说。“一万套公寓里这是哪一套，巴兹尔？”
+“满屋脆货那套，”他答。“在色诺芬楼，你知道的。”
+
+===Original===
+
+“Well, she may save herself the trouble. I shall not see her. Or yes﻿—I must. I *couldn’t* go away without seeing what sort of creature could have planned that flyaway flat. She must be a perfect﻿—”
+“Parachute,” March suggested.
+“No: anybody so light as that couldn’t come down.”
+“Well, toy balloon.”
+“Toy balloon will do for the present,” Mrs. March admitted. “But I feel that naught but herself can be her parallel for volatility.”
+When Mrs. Grosvenor Green’s card came up they both descended to the hotel parlor, which March said looked like the saloon of a Moorish day-boat; not that he knew of any such craft, but the decorations were so Saracenic and the architecture so Hudson Riverish. They found there on the grand central divan a large lady whose vast smoothness, placidity, and plumpness set at defiance all their preconceptions of Mrs. Grosvenor Green, so that Mrs. March distinctly paused with her card in her hand before venturing even tentatively to address her. Then she was astonished at the low, calm voice in which Mrs. Green acknowledged herself, and slowly proceeded to apologize for calling. It was not quite true that she had taken her passage for Europe, but she hoped soon to do so, and she confessed that in the meantime she was anxious to let her flat. She was a little worn out with the care of housekeeping﻿—Mrs. March breathed, “Oh yes!” in the sigh with which ladies recognize one another’s martyrdom﻿—and Mrs. Green had business abroad, and she was going to pursue her art studies in Paris; she drew in Mr. Ilcomb’s class now, but the instruction was so much better in Paris; and as the superintendent seemed to think the price was the only objection, she had ventured to call.
+“Then we didn’t deceive him in the least,” thought Mrs. March, while she answered, sweetly: “No; we were only afraid that it would be too small for our family. We require a good many rooms.” She could not forego the opportunity of saying, “My husband is coming to New York to take charge of a literary periodical, and he will have to have a room to write in,” which made Mrs. Green bow to March, and made March look sheepish. “But we did think the apartment very charming” (It *was* architecturally charming, she protested to her conscience), “and we should have been so glad if we could have got into it.”
+
+===Chinese===
+
+“呃，她省得跑一趟。我不见她。哦不——还是得见。不看看能设计出那套轻飘飘公寓的活物长什么样，我*走*都走不安生。她准是个十成的——”
+“降落伞，”马奇提议。
+“不：那么轻的东西降不下来。”
+“呃，玩具气球。”
+“眼下就叫玩具气球吧，”马奇太太认了。“可我总觉得，论飘忽，只有她自己能同自己比。”
+格罗夫纳·格林太太的名片送上来，两人一同下楼到旅馆客厅；马奇说那客厅活像一艢摩尔人日船的沙龙——倒不是他真见过那种船，实在因为装潢那么萨拉森、结构那么哈德逊河。当中那张大卧榻上端坐一位大块头的太太，那副浩瀚的光滑、安详、丰腴，把他们关于格罗夫纳·格林太太的一切预设立场都打破了，马奇太太捏着名片分明顿了一顿，才敢试探着招呼。随后她吃了一惊：格林太太应声的嗓音低而平静；她慢慢为冒昧来访道歉。说订好船票并非实情，但盼着很快订妥；她招认，眼下她急于把公寓租出去。操持家务把她磨得有点撑不住了——马奇太太应了一声“哦，是！”，女士们互相认领殉难时都这么叹息——格林太太在国外有事务，还要去巴黎进修艺术；眼下在伊尔科姆先生班里画素描，可巴黎的教益好得多；协理似乎觉得价钱是唯一的障碍，她才冒昧登门。
+“那咱们一点也没骗他，”马奇太太心里说，嘴上甜甜地答：“不；我们只是怕它对我们一家太小。我们要的房间不少。”她不肯放过这个机会：“我丈夫来纽约接手一份文学期刊，总得有间屋写作。”这话叫格林太太朝马奇一躬，也叫马奇汕汕的。“不过那套公寓我们实在觉得可爱”（建筑上它*确乎*可爱，她向自己的良心抗议），“能住进去的话我们本来不知多高兴。”
+
+===Original===
+
+She followed this with some account of their house-hunting, amid soft murmurs of sympathy from Mrs. Green, who said that she had been through all that, and that if she could have shown her apartment to them she felt sure that she could have explained it so that they would have seen its capabilities better, Mrs. March assented to this, and Mrs. Green added that if they found nothing exactly suitable she would be glad to have them look at it again; and then Mrs. March said that she was going back to Boston herself, but she was leaving Mr. March to continue the search; and she had no doubt he would be only *too* glad to see the apartment by daylight. “But if you take it, Basil,” she warned him, when they were alone, “I shall simply renounce you. I wouldn’t live in that junk-shop if you gave it to me. But who would have thought she was that kind of looking person? Though of course I might have known if I had stopped to think once. It’s because the place doesn’t express her at all that it’s so unlike her. It couldn’t be like anybody, or anything that flies in the air, or creeps upon the earth, or swims in the waters under the earth. I wonder where in the world she’s from; she’s no New Yorker; even we can see that; and she’s not quite a country person, either; she seems like a person from some large town, where she’s been an aesthetic authority. And she can’t find good enough art instruction in New York, and has to go to Paris for it! Well, it’s pathetic, after all, Basil. I can’t help feeling sorry for a person who mistakes herself to that extent.”
+“I can’t help feeling sorry for the husband of a person who mistakes herself to that extent. What is Mr. Grosvenor Green going to do in Paris while she’s working her way into the Salon?”
+“Well, you keep away from her apartment, Basil; that’s all I’ve got to say to *you*. And yet I do like some things about her.”
+“I like everything about her but her apartment,” said March.
+“I like her going to be out of the country,” said his wife. “We shouldn’t be overlooked. And the place was prettily shaped, you can’t deny it. And there was an elevator and steam heat. And the location *is* very convenient. And there was a hall-boy to bring up cards. The halls and stairs were kept very clean and nice. But it wouldn’t do. I could put you a folding bed in the room where you wrote, and we could even have one in the parlor.”
+
+===Chinese===
+
+接着她把找房的经历讲了一截，格林太太软声软气地应着同情，说自己也全经历过；又说，倘若当时她能在场亲自讲解，保管他们能把那套公寓的潜能看得更透。马奇太太附和了；格林太太又添一句，倘若他们找不着十全的，欢迎再去看看；马奇太太便说，她自己就要回波士顿，把马奇先生撜下接着找；还说她毫不怀疑，他*巴不得*在白天再看看那套公寓。“可你要是租下它，巴兹尔，”只剩两人时她警告道，“我就同你一刀两断。你把它白送我，我也不住那家旧货铺。可谁想得到她是那么一副长相呢？不过细想一层也该想到。正因为那地方一点不表达她，它才同她那么不相像。它没法像任何人，没法像任何天上飞的、地上爬的、水里游的。我纳闷她到底是哪里人；不是纽约人，咱们也看得出；也不全然是乡下人；像是从什么大城来的，在那儿当过美学权威。纽约的艺术教育居然喂不饱她，还得去巴黎！唉，说到底也怪可怜的，巴兹尔。一个人自我错位到这个地步，我没法不替她难过。”
+“我是没法不替她的丈夫难过。等她在沙龙里一步步往上爬的工夫，格罗夫纳·格林先生在巴黎干什么呢？”
+“反正你离她那套公寓远点儿，巴兹尔；这便是*我*要对你说的话。不过她这个人，有几处我倒真喜欢。”
+“除了她的公寓，她哪儿我都喜欢，”马奇说。
+“我喜欢她要出国这一点，”他妻子说。“咱们头顶上没人俯视。再说那地方格局确实漂亮，这你抹不掉。又有电梯有暖气。地段又*实在*方便。还有个门厅侍应往上递名片。楼道楼梯拾掇得又干净又好。可就是不成。我可以在你写作那间屋里给你安一张翻床，客厅里甚至也能安一张——”
+
+===Original===
+
+“Behind a portiere? I couldn’t stand any more portieres!”
+“And we could squeeze the two girls into one room, or perhaps only bring Margaret, and put out the whole of the wash. Basil!” she almost shrieked, “it isn’t to be thought of!”
+He retorted, “I’m not thinking of it, my dear.”
+Fulkerson came in just before they started for Mrs. March’s train, to find out what had become of them, he said, and to see whether they had got anything to live in yet.
+“Not a thing,” she said. “And I’m just going back to Boston, and leaving Mr. March here to do anything he pleases about it. He has carte blanche.”
+“But freedom brings responsibility, you know, Fulkerson, and it’s the same as if I’d no choice. I’m staying behind because I’m left, not because I expect to do anything.”
+“Is that so?” asked Fulkerson. “Well, we must see what can be done. I supposed you would be all settled by this time, or I should have humped myself to find you something. None of those places I gave you amounts to anything?”
+“As much as forty thousand others we’ve looked at,” said Mrs. March. “Yes, one of them *does* amount to something. It comes so near being what we want that I’ve given Mr. March particular instructions not to go near it.”
+She told him about Mrs. Grosvenor Green and her flats, and at the end he said:
+“Well, well, we must look out for that. I’ll keep an eye on him, Mrs. March, and see that he doesn’t do anything rash, and I won’t leave him till he’s found just the right thing. It exists, of course; it must in a city of eighteen hundred thousand people, and the only question is where to find it. You leave him to me, Mrs. March; I’ll watch out for him.”
+Fulkerson showed some signs of going to the station when he found they were not driving, but she bade him a peremptory goodbye at the hotel door.
+“He’s very nice, Basil, and his way with you is perfectly charming. It’s very sweet to see how really fond of you he is. But I didn’t want him stringing along with us up to Forty-second Street and spoiling our last moments together.”
+At Third Avenue they took the Elevated, for which she confessed an infatuation. She declared it the most ideal way of getting about in the world, and was not ashamed when he reminded her of how she used to say that nothing under the sun could induce her to travel on it.
+
+===Chinese===
+
+“帘子后头？再挂帘子我可爱不了！”
+“两个姑娘挤一间，或者干脆只带玛格丽特来，浆洗一概外送。巴兹尔！”她几乎尖叫，“这想都不用想！”
+他回敬：“我也没想，亲爱的。”
+他们送马奇太太上火车之前，富尔克森来了，说是看看他们怎么样了，看找到住处没有。
+“什么也没有，”她说。“我这就回波士顿，把马奇先生撜在这儿随他怎么办。他全权在握。”
+“可自由就带着责任，富尔克森；这同我没得挑是一回事。我撜下是因为被撜下了，不是指望干什么。”
+“当真？”富尔克森问。“呃，咱们得想想办法。我原当你们这会儿全安顿好了，不然我早豁出老脸给你们寻摸去了。我给的那几处，一处也不成？”
+“同咱们看过的大约四万处一样，”马奇太太说。“哦不，有一处*倒是*成。它离咱们要的那么近，我特意叮嘱马奇先生千万别走近它。”
+她把格罗夫纳·格林太太和她那套公寓讲给他听；末了他说：
+“好，好，这个得防着。我替您盯住他，马奇太太，保管他不犯浑；找不着十全的我不撒手。它当然存在；一百八十万人的城里还能没有？只看上哪儿找。您把他交给我，马奇太太；我看着他。”
+富尔克森见他们不雇车，颇有陪着去车站的意思，被她在旅馆门口斩钉截铁地辞了。
+“这人真好，巴兹尔，他对你那副样子可爱极了。看他真心疼你，真甜。可我不愿意他一路黏到四十二街，把咱们最后这点相处搅了。”
+到第三大道他们乘上高架铁路——她招认自己对它着了迷。她宣称这是全世界顶理想的走法；他提醒她，从前她说过普天之下没有任何东西能引她坐它，她也并不臊。
+
+===Original===
+
+She now said that the night transit was even more interesting than the day, and that the fleeing intimacy you formed with people in second and third floor interiors, while all the usual street life went on underneath, had a domestic intensity mixed with a perfect repose that was the last effect of good society with all its security and exclusiveness. He said it was better than the theatre, of which it reminded him, to see those people through their windows: a family party of work-folk at a late tea, some of the men in their shirtsleeves; a woman sewing by a lamp; a mother laying her child in its cradle; a man with his head fallen on his hands upon a table; a girl and her lover leaning over the windowsill together. What suggestion! what drama! what infinite interest! At the Forty-second Street station they stopped a minute on the bridge that crosses the track to the branch road for the Central Depot, and looked up and down the long stretch of the Elevated to north and south. The track that found and lost itself a thousand times in the flare and tremor of the innumerable lights; the moony sheen of the electrics mixing with the reddish points and blots of gas far and near; the architectural shapes of houses and churches and towers, rescued by the obscurity from all that was ignoble in them, and the coming and going of the trains marking the stations with vivider or fainter plumes of flame-shot steam﻿—formed an incomparable perspective. They often talked afterward of the superb spectacle, which in a city full of painters nightly works its unrecorded miracles; and they were just to the Arachne roof spun in iron over the cross street on which they ran to the depot; but for the present they were mostly inarticulate before it. They had another moment of rich silence when they paused in the gallery that leads from the Elevated station to the waiting-rooms in the Central Depot and looked down upon the great night trains lying on the tracks dim under the rain of gaslights that starred without dispersing the vast darkness of the place. What forces, what fates, slept in these bulks which would soon be hurling themselves north and south and west through the night! Now they waited there like fabled monsters of Arab story ready for the magician’s touch, tractable, reckless, will-less﻿—organized lifelessness full of a strange semblance of life.
+
+===Chinese===
+
+她这会儿说，夜行比日行更有味儿；在二层三层的室内同人们结成的、转瞬即逝的亲密——脚底下照旧过着寻常的街面生活——有一种家常的浓烈，又掺着十足的安恬，正是好社会连同它全部的安全与排外所能有的最后一层境界。他说，隔窗看这些人，比看戏还强，叫他想起了戏：一伙做工人家吃晚茶，几个男人只穿衬衫；一个女人凑着灯做针线；一位母亲把婴儿放进摇篮；一个男人两手抱着头伏在桌上；一个姑娘同她的情人并肩倚着窗台。多少暗示！多少戏剧！多少无穷的兴味！在四十二街车站，他们朝通往支线车站的跨桥上停了一分钟，顺着高架铁路南北两端的长阵望去。那轨道在数不清的灯火的光焰与摇曳里千遍万遍地隐而复现；电灯月亮似的清辉，同远远近近煤气灯红红的点与斑搅在一处；房屋、教堂、塔楼的轮廓，被夜色从一切卑俗里赎了回来；来来往往的列车，用或浓或淡的火焰织成的蒸汽羽翎标出一个个车站——合成一幅无可比拟的透视。他们后来常常谈起这幕壮丽的奇观——在这座满城画家的城里，它夜夜上演着无人记录的奇迹；对那条横街上空铁铸的蛛网穹顶——他们去车站就从它底下跑过——他们也给了公道；可眼下两人站在它面前，多半说不出话。随后在从高架车站通往中央车站候车室的那条廊桥上，他们又得了一刻丰足的沉默：俯望卧在轨道上的夜行列车，煤灯光雨朦朦胧胧地点着这浩大的黑暗，却不驱散它。怎样的大力，怎样的命数，沉睡在这一列列躯壳里——不消几时，它们就要吼着扑向北方、南方、西方，彻夜奔驰！此刻它们卧在那儿，像阿拉伯故事里的神兽，只等法师一触；驯顺，莽撞，无我——一种组织起来的无生命，满怀着对生命古怪的拟态。
+
+===Original===
+
+The Marches admired the impressive sight with a thrill of patriotic pride in the fact that the whole world perhaps could not afford just the like. Then they hurried down to the ticket-offices, and he got her a lower berth in the Boston sleeper, and went with her to the car. They made the most of the fact that her berth was in the very middle of the car; and she promised to write as soon as she reached home. She promised also that, having seen the limitations of New York in respect to flats, she would not be hard on him if he took something not quite ideal. Only he must remember that it was not to be above Twentieth Street nor below Washington Square; it must not be higher than the third floor; it must have an elevator, steam heat, hall-boys, and a pleasant janitor. These were essentials; if he could not get them, then they must do without. But he must get them.
+
+===Chinese===
+
+马奇夫妇怀着一种爱国的自豪激赏这幅景象：只怕全世界也未必养得起同样的一份。随后他们赶到售票处，他给她在波士顿卧车里订了下铺，送她上车。她的铺位正在车厢正中，他们把这点好处利用到十足；她答应一到家就写信。她还答应：既已亲眼见过纽约公寓的限度，万一他租下的不够十全，她也不苛责他。只是务必记住：不可高于二十街，也不可低于华盛顿广场；不过三楼；要有电梯、暖气、门厅侍应和一位和气的门房。这些是必不可少的；他若办不到，那就只好不要了。可他务必办到。
+
+### XI / 十一
+===Original===
+
+Mrs. March was one of those wives who exact a more rigid adherence to their ideals from their husbands than from themselves. Early in their married life she had taken charge of him in all matters which she considered practical. She did not include the business of bread-winning in these; that was an affair that might safely be left to his absentminded, dreamy inefficiency, and she did not interfere with him there. But in such things as rehanging the pictures, deciding on a summer boarding-place, taking a seaside cottage, repapering rooms, choosing seats at the theatre, seeing what the children ate when she was not at table, shutting the cat out at night, keeping run of calls and invitations, and seeing if the furnace was dampered, he had failed her so often that she felt she could not leave him the slightest discretion in regard to a flat. Her total distrust of his judgment in the matters cited and others like them consisted with the greatest admiration of his mind and respect for his character. She often said that if he would only bring these to bear in such exigencies he would be simply perfect; but she had long given up his ever doing so. She subjected him, therefore, to an iron code, but after proclaiming it she was apt to abandon him to the native lawlessness of his temperament. She expected him in this event to do as he pleased, and she resigned herself to it with considerable comfort in holding him accountable. He learned to expect this, and after suffering keenly from her disappointment with whatever he did he waited patiently till she forgot her grievance and began to extract what consolation lurks in the irreparable. She would almost admit at moments that what he had done was a very good thing, but she reserved the right to return in full force to her original condemnation of it; and she accumulated each act of independent volition in witness and warning against him. Their mass oppressed but never deterred him. He expected to do the wrong thing when left to his own devices, and he did it without any apparent recollection of his former misdeeds and their consequences. There was a good deal of comedy in it all, and some tragedy.
+He now experienced a certain expansion, such as husbands of his kind will imagine, on going back to his hotel alone. It was, perhaps, a revulsion from the pain of parting; and he toyed with the idea of Mrs.
+
+===Chinese===
+
+马奇太太属于那一类妻子：要求丈夫恪守理想，比要求自己严格得多。婚后不久，凡她认为实际的事务，她就一手管起了他。挣钱吃饭不在其列；那一摊尽管交给他那副心不在焉、想入非非的低能去对付，她不加干涉。可另一些事——重新挂画、选定消夏的寄宿处、租海滨小屋、给房间换墙纸、在剧院挑座位、她不在饭桌时盯孩子们吃了什么、夜里把猫关在外头、记录拜会和请帖、查看锅炉风门关没关——他误了她太多回，她觉得，在公寓这件事上，一丝一毫的裁量权也不能留给他。她在上述种种以及同类事情上对他判断力的全然不信任，同对他才智的极大钦佩、对他人格的莫大敬重，并行不悖。她常说，他若肯把这两样挪用到这些急务上，他简直十全十美；可她早不指望他有那一天了。于是她给他套上一部铁的法典；可宣布完之后，往往又把他扔给天性里那份野，由他自便。她料定这种时候他爱怎么干就怎么干，也安然认了命——只是账记在他头上，这份权利她攥得舒舒服服。他也习惯了这一套：无论干什么先领受她一顿失望，痛过之后，耐心等她忘了这茲委屈，开始从无可挽回里榨取那点潜藏的安慰。她有时几乎要承认他干的其实是件好事，可她保留全力回到原先判决的权利；他每一次自作主张，她都存档在案，留作对证和警戒。这一大堆账压得他喘气，却从没拦住过他。独自做主时他料定自己会办错事，也果真办了，先前那些过错和后果，他像全然不记得。这里头喜剧不少，也有几分悲剧。
+此刻独自回旅馆，他体验到某一种舒张——他这号的丈夫都会想象的舒张。这多半是对离别之痛的反动；他拿格罗夫纳·格林太太
+
+===Original===
+
+Grosvenor Green’s apartment, which, in its preposterous unsuitability, had a strange attraction. He felt that he could take it with less risk than anything else they had seen, but he said he would look at all the other places in town first. He really spent the greater part of the next day in hunting up the owner of an apartment that had neither steam heat nor an elevator, but was otherwise perfect, and trying to get him to take less than the agent asked. By a curious psychical operation he was able, in the transaction, to work himself into quite a passionate desire for the apartment, while he held the Grosvenor Green apartment in the background of his mind as something that he could return to as altogether more suitable. He conducted some simultaneous negotiation for a furnished house, which enhanced still more the desirability of the Grosvenor Green apartment. Toward evening he went off at a tangent far uptown, so as to be able to tell his wife how utterly preposterous the best there would be as compared even with this ridiculous Grosvenor Green gimcrackery. It is hard to report the processes of his sophistication; perhaps this, again, may best be left to the marital imagination.
+He rang at the last of these uptown apartments as it was falling dusk, and it was long before the janitor appeared. Then the man was very surly, and said if he looked at the flat now he would say it was too dark, like all the rest. His reluctance irritated March in proportion to his insincerity in proposing to look at it at all. He knew he did not mean to take it under any circumstances; that he was going to use his inspection of it in dishonest justification of his disobedience to his wife; but he put on an air of offended dignity. “If you don’t wish to show the apartment,” he said, “I don’t care to see it.”
+The man groaned, for he was heavy, and no doubt dreaded the stairs. He scratched a match on his thigh, and led the way up. March was sorry for him, and he put his fingers on a quarter in his waistcoat-pocket to give him at parting. At the same time, he had to trump up an objection to the flat. This was easy, for it was advertised as containing ten rooms, and he found the number eked out with the bathroom and two large closets. “It’s light enough,” said March, “but I don’t see how you make out ten rooms.”
+“There’s ten rooms,” said the man, deigning no proof.
+
+===Chinese===
+
+那套公寓消遣起这个念头来——它荒唐得不合用，却有一股古怪的吸引力。他觉得，租下它比租他们看过的任何一套都少担风险；可他说，他要先把城里别处统统看遍。第二天他大半个日子果然花在追一套公寓的房东上——那套没有暖气没有电梯，别的倒十全十美——想叫他把中介开的价压一压。凭着一宗古怪的心理运作，他在这场交涉里竟给自己鼓捣出一股热望，热烈地要那套公寓；同时又把格罗夫纳·格林那套压在心底当退路，当作回头还去得、而且各方面更合适的东西。他还同时洽谈着一座带家具的宅子，这愈发抬高了格罗夫纳·格林那套的可取。傍晚他一头拐到很远的上城，好回头对妻子说：连那儿顶好的，比起格罗夫纳·格林那套荒唐的脆货铺来，也荒唐得没边。他这一路自欺的心路，难以尽述；这一层，或许也顶好留给婚姻中的想象力。
+暮色四合时他按响了上城最后那套公寓的门铃，门房好半天才露面。那人一脸的不耐，说这会儿看房，他准会嫌太暗，同所有别的人一样。他的推托激恼了马奇，激恼的程度正比于他自己提议看房的虚伪程度。他知道自己在任何情形下都不会租它；他此行的查验，是要拿去给他的抗命作一次不老实的辩白；可他摆出一副受辱的尊严。“你要是不乐意让人看，”他说，“我还不乐意看呢。”
+那人哼了一声——他块头大，想必怵那几层楼梯。他在裤腿上划了根火柴，领路上楼。马奇可怜他，手指已经搭上背心口袋里那枚两毛五，预备临别给他。可同时他又必须给这套公寓捏一条毛病。这不难：广告说十间，他发现这个数是拿浴室和两个大壁橱凑出来的。“光线倒够，”马奇说，“可我不明白你们怎么算出十间来。”
+“就是十间，”那人说，不屑举证。
+
+===Original===
+
+March took his fingers off the quarter, and went downstairs and out of the door without another word. It would be wrong, it would be impossible, to give the man anything after such insolence. He reflected, with shame, that it was also cheaper to punish than forgive him.
+He returned to his hotel prepared for any desperate measure, and convinced now that the Grosvenor Green apartment was not merely the only thing left for him, but was, on its own merits, the best thing in New York.
+Fulkerson was waiting for him in the reading-room, and it gave March the curious thrill with which a man closes with temptation when he said: “Look here! Why don’t you take that woman’s flat in the Xenophon? She’s been at the agents again, and they’ve been at me. She likes your look﻿—or Mrs. March’s﻿—and I guess you can have it at a pretty heavy discount from the original price. I’m authorized to say you can have it for one seventy-five a month, and I don’t believe it would be safe for you to offer one fifty.”
+March shook his head, and dropped a mask of virtuous rejection over his corrupt acquiescence. “It’s too small for us﻿—we couldn’t squeeze into it.”
+“Why, look here!” Fulkerson persisted. “How many rooms do you people want?”
+“I’ve got to have a place to work﻿—”
+“Of course! And you’ve got to have it at the *Fifth Wheel* office.”
+“I hadn’t thought of that,” March began. “I suppose I *could* do my work at the office, as there’s not much writing﻿—”
+“Why, of course you can’t do your work at home. You just come round with me now, and look at that again.”
+“No; I can’t do it.”
+“Why?”
+“I﻿—I’ve got to dine.”
+“All right,” said Fulkerson. “Dine with me. I want to take you round to a little Italian place that I know.”
+One may trace the successive steps of March’s descent in this simple matter with the same edification that would attend the study of the self-delusions and obfuscations of a man tempted to crime. The process is probably not at all different, and to the philosophical mind the kind of result is unimportant; the process is everything.
+Fulkerson led him down one block and half across another to the steps of a small dwelling-house, transformed, like many others, into a restaurant of the Latin ideal, with little or no structural change from the pattern of the lower middle-class New York home.
+
+===Chinese===
+
+马奇把手指从两毛五上挪开，一言不发下楼出了门。遭了这等无礼，再给他钱，就是错的，也办不到。他惭愧地想道：惩罚他还比原谅他便宜。
+他回到旅馆，什么孤注一掷的准备都做下了，如今深信：格罗夫纳·格林那套公寓不但是他仅剩的路，而且论它本身，就是纽约最好的。
+富尔克森在阅览室等他，一开口就叫马奇经历了那种人向诱惑举手投降时的古怪颤栗：“我说！你怎么不把色诺芬楼那位太太的公寓租下来？她又找过中介，中介又找过我。她中意你们的相貌——或是马奇太太的——我谅你从原价大折还拿得下。我受权告诉你，月租一百七十五就可以成交；你出一百五，我看也不保险。”
+马奇摇摇头，在他那败坏的默许上罩了一副道德拒绝的面具。“对我们太小了——挤不进去。”
+“喍，我说！”富尔克森追着不放。“你们到底要几间？”
+“我总得有个干活的地方——”
+“当然！而这你有《第五个轮子》办公室。”
+“这我倒没想到，”马奇开口。“我想我*可以*在办公室干活，反正写的东西不多——”
+“呃，你当然不能在家里干活。这就跟我走一趟，再去看它一眼。”
+“不；去不得。”
+“为什么？”
+“我——我得吃晚饭。”
+“好啊，”富尔克森说。“跟我吃。我要领你去一家我知道的意大利小馆。”
+马奇在这件小事上一步步下坠的阶阶足迹，尽可以逐一寻访，其教益不亚于研究一个受引诱犯罪者的自欺与昏聩。这过程恐怕并无二致；在哲学的心眼看来，结果的种类无关紧要；过程才是一切。
+富尔克森领他沿街走了一个街区，又横过半个，登上一座小住宅的台阶——它同许多别的宅子一样，改成了拉丁理想式的餐馆，对纽约中下等人家住宅的格局，几乎未作结构上的更动。
+
+===Original===
+
+There were the corroded brownstone steps, the mean little front door, and the cramped entry with its narrow stairs by which ladies could go up to a dining-room appointed for them on the second floor; the parlors on the first were set about with tables, where men smoked cigarettes between the courses, and a single waiter ran swiftly to and fro with plates and dishes, and, exchanged unintelligible outcries with a cook beyond a slide in the back parlor. He rushed at the newcomers, brushed the soiled tablecloth before them with a towel on his arm, covered its worst stains with a napkin, and brought them, in their order, the vermicelli soup, the fried fish, the cheese-strewn spaghetti, the veal cutlets, the tepid roast fowl and salad, and the wizened pear and coffee which form the dinner at such places.
+“Ah, this is *nice*!” said Fulkerson, after the laying of the charitable napkin, and he began to recognize acquaintances, some of whom he described to March as young literary men and artists with whom they should probably have to do; others were simply frequenters of the place, and were of all nationalities and religions apparently﻿—at least, several were Hebrews and Cubans. “You get a pretty good slice of New York here,” he said, “all except the frosting on top. That you won’t find much at Maroni’s, though you will occasionally. I don’t mean the ladies ever, of course.” The ladies present seemed harmless and reputable-looking people enough, but certainly they were not of the first fashion, and, except in a few instances, not Americans. “It’s like cutting straight down through a fruitcake,” Fulkerson went on, “or a mince-pie, when you don’t know who made the pie; you get a little of everything.” He ordered a small flask of Chianti with the dinner, and it came in its pretty wicker jacket. March smiled upon it with tender reminiscence, and Fulkerson laughed. “Lights you up a little. I brought old Dryfoos here one day, and he thought it was sweet-oil; that’s the kind of bottle they used to have it in at the country drugstores.”
+“Yes, I remember now; but I’d totally forgotten it,” said March. “How far back that goes! Who’s Dryfoos?”
+“Dryfoos?” Fulkerson, still smiling, tore off a piece of the half-yard of French loaf which had been supplied them, with two pale, thin disks of butter, and fed it into himself. “Old Dryfoos? Well, of course!
+
+===Chinese===
+
+褐石台阶蚀旧了，前门窄小寒酸，进门是局促的门厅，一道窄楼梯，太太们可以上二楼专为她们设的餐室；一楼的客厅里摆开一张张桌子，男人们在两道菜之间抽烟，独一个侍者端着盘碟往来如飞，同后客厅滑动窗后头的厨子交换着谁也不懂的呼喊。他朝新来的客人冲过去，用臂上的毛巾把他们面前弄脏的桌布抹一把，拿一条餐巾盖上顶脏的几块渍，按次序给他们端上：细面汤、煎鱼、撒奶酪的意面、小牛肉排、温吞的烤鸡配生菜、干瘪的梨和咖啡——这类馆子的全席。
+“啊，这才*叫*舒服！”铺完那条积德的餐巾，富尔克森说，接着认起熟人来；有几个他指给马奇：年轻文人和画家，往后怕要打交道的；其余只是这儿的常客，国籍宗教五花八门——至少有几个是犹太人、古巴人。“纽约这一大块，你在这儿切得不坏，”他说，“就是上头的糖霜没有。糖霜你在马罗尼家不大见得着，偶尔也有。当然，太太们是永远没有的。”在座的太太们瞧着都本分体面，只是显然不入时兴，而且除少数例外都不是美国人。“像直着切开一只水果蛋糕，”富尔克森接着说，“要不一块肉馅饼——还不知是谁做的饼；什么都切着一点。”他随晚餐叫了一小瓶基安蒂酒，酒裹着它那件好看的柳条外套来了。马奇望着它温柔地忆旧，笑了；富尔克森也笑。“点亮你一点旧念想。有一天我带老德赖富斯来，他还当是擦机器的油；乡下药铺从前就拿这种瓶子装油。”
+“是，这我想起来了；先前全忘了，”马奇说。“多么久远的事！德赖富斯是谁？”
+“德赖富斯？”富尔克森仍笑着，从他们那份半码长的法式长面包上撕下一块——随面包还给了两片苍白稀薄的黄油——填进嘴里。“老德赖富斯？呃，这个嘛！
+
+===Original===
+
+I call him old, but he ain’t so very. About fifty, or along there.”
+“No,” said March, “that isn’t very old﻿—or not so old as it used to be.”
+“Well, I suppose you’ve got to know about him, anyway,” said Fulkerson, thoughtfully. “And I’ve been wondering just how I should tell you. Can’t always make out exactly how much of a Bostonian you really *are*! Ever been out in the natural-gas country?”
+“No,” said March. “I’ve had a good deal of curiosity about it, but I’ve never been able to get away except in summer, and then we always preferred to go over the old ground, out to Niagara and back through Canada, the route we took on our wedding journey. The children like it as much as we do.”
+“Yes, yes,” said Fulkerson. “Well, the natural-gas country is worth seeing. I don’t mean the Pittsburg gas-fields, but out in Northern Ohio and Indiana around Moffitt﻿—that’s the place in the heart of the gas region that they’ve been booming so. Yes, you ought to see that country. If you haven’t been West for a good many years, you haven’t got any idea how old the country looks. You remember how the fields used to be all full of stumps?”
+“I should think so.”
+“Well, you won’t see any stumps now. All that country out around Moffitt is just as smooth as a checkerboard, and looks as old as England. You know how we used to burn the stumps out; and then somebody invented a stump-extractor, and we pulled them out with a yoke of oxen. Now they just touch ’em off with a little dynamite, and they’ve got a cellar dug and filled up with kindling ready for housekeeping whenever you want it. Only they haven’t got any use for kindling in that country﻿—all gas. I rode along on the cars through those level black fields at corn-planting time, and every once in a while I’d come to a place with a piece of ragged old stovepipe stickin’ up out of the ground, and blazing away like forty, and a fellow ploughing all round it and not minding it any more than if it was spring violets. Horses didn’t notice it, either. Well, they’ve always known about the gas out there; they say there are places in the woods where it’s been burning ever since the country was settled.
+“But when you come in sight of Moffitt﻿—my, oh, my! Well, you come in smell of it about as soon.
+
+===Chinese===
+
+我管他叫老的，其实也没多老。五十上下，那一带吧。”
+“不，”马奇说，“五十不算老——或者说，不比从前那么老了。”
+“呃，反正你早晚得知道他，”富尔克森若有所思地说。“我也正琢磨怎么跟你讲。弄不清你到底算几分波士顿人！去过天然气乡没有？”
+“没有，”马奇说。“一直好奇得很，可除了夏天总脱不开身；夏天我们又总情愿走老路，去尼亚加拉，回程穿加拿大——我们新婚之旅的那条道。孩子们同我们一样喜欢。”
+“是，是，”富尔克森说。“呃，天然气乡值得看。我说的不是匹兹堡气田，是北边俄亥俄、印第安纳那一带，莫菲特周围——气田肚子里那座城，他们炒得正凶。是，那地方你该看看。你多年没去西部的话，就想不到那地方看着有多老。记得从前地里尽是树桩吧？”
+“怎么不记得。”
+“呃，如今一个树桩也看不见了。莫菲特周围那一带，平得像棋盘，看着同英格兰一样老。你知道我们从前怎么烧树桩；后来有人发明了拔桩机，我们拿一轭牛拔；如今他们拿一点炸药一崩，地窖就挖好了，还填满了引火柴，你想安家随到随住。只是那地方用不着引火柴——全是气。种玉米的时节我坐火车穿过那些平展的黑地，隔一阵就到一处，一截破炉筒子戳出地里，烧得旺得像四十堆火；一个人围着它犁地，只当它是一丛紫罗兰。马也不理它。呃，那边的气，人们早就知道；说林子里有些地方，打殖民那年起就一直在烧。
+“可等你望见莫菲特——我的老天！呃，你先闻见它。
+
+===Original===
+
+That gas out there ain’t odorless, like the Pittsburg gas, and so it’s perfectly safe; but the smell isn’t bad﻿—about as bad as the finest kind of benzine. Well, the first thing that strikes you when you come to Moffitt is the notion that there has been a good warm, growing rain, and the town’s come up overnight. That’s in the suburbs, the annexes, and additions. But it ain’t shabby﻿—no shantytown business; nice brick and frame houses, some of ’em Queen Anne style, and all of ’em looking as if they had come to stay. And when you drive up from the depot you think everybody’s moving. Everything seems to be piled into the street; old houses made over, and new ones going up everywhere. You know the kind of street Main Street always used to be in our section﻿—half plank-road and turnpike, and the rest mud-hole, and a lot of stores and doggeries strung along with false fronts a story higher than the back, and here and there a decent building with the gable end to the public; and a courthouse and jail and two taverns and three or four churches. Well, they’re all there in Moffitt yet, but architecture has struck it hard, and they’ve got a lot of new buildings that needn’t be ashamed of themselves anywhere; the new courthouse is as big as St. Peter’s, and the Grand Opera-House is in the highest style of the art. You can’t buy a lot on that street for much less than you can buy a lot in New York﻿—or you couldn’t when the boom was on; I saw the place just when the boom was in its prime. I went out there to work the newspapers in the syndicate business, and I got one of their men to write me a real bright, snappy account of the gas; and they just took me in their arms and showed me everything. Well, it *was* wonderful, and it was beautiful, too! To see a whole community stirred up like that was﻿—just like a big boy, all hope and high spirits, and no discount on the remotest future; nothing but perpetual boom to the end of time﻿—I tell you it warmed your blood. Why, there were some things about it that made you think what a nice kind of world this would be if people ever took hold together, instead of each fellow fighting it out on his own hook, and devil take the hindmost. They made up their minds at Moffitt that if they wanted their town to grow they’d got to keep their gas public property.
+
+===Chinese===
+
+那边的气不像匹兹堡的无味气，所以反倒保险；那味儿也不坏——顶多像上好的汽油。呃，到了莫菲特，头一个感觉是：夜里下了一场温乎乎、催长的雨，城一夜之间冒出来了。这是在城郊，那些‘联并区’‘开发区’。可它不寒碜——没有棚户区那一套；漂亮的砖房木房，有几座还是安妮女王式，座座一副来久住的架势。从车站驱车进城，你当全城都在搬家。家什全堆到街上；老房子翻新，新房子四起。你知道咱们那一带正街的老样子——半截木板路加收税大道，半截泥塘，一串铺子酒馆，脸面比后身虚高一层，偶尔一座像样的房子拿山墙朝着大街；外加法院、监狱、两家客栈、三四座教堂。呃，这些莫菲特如今全在，只是建筑之风狠狠刮过了它；新起的一大片楼，搁哪儿都不含糊；新法院有圣彼得教堂那么大，大歌剧院是这门艺术的最高格调。那条街上的一块地皮，便宜不了纽约多少——兴旺那阵子是这么个价；我正赶在兴旺的极盛期去看了那地方。我去是为联合社的事运动报馆，请他们一位先生给我写了一篇地道漂亮、干脆利落的气田纪事；他们干脆把我抱在怀里，什么都让我看。呃，那*真是*壮观，也真美！看一整个社会这样沸腾——就像一个大男孩，浑身是盼头、是兴头，对再远的将来也不打一分折扣；从今到时间尽头只有永远的兴旺——我告诉你，那叫人血都是热的。喍，里头有些光景真叫人想：要是人们肯齐心，而不是各干各的、落后头的一概遭殃，这个世界会多好。莫菲特人拿定了主意：要城长大，就得把气收作公共财产。
+
+===Original===
+
+So they extended their corporation line so as to take in pretty much the whole gas region round there; and then the city took possession of every well that was put down, and held it for the common good. Anybody that’s a mind to come to Moffitt and start any kind of manufacture can have all the gas he wants *free*; and for fifteen dollars a year you can have all the gas you want to heat and light your private house. The people hold on to it for themselves, and, as I say, it’s a grand sight to see a whole community hanging together and working for the good of all, instead of splitting up into as many different cutthroats as there are able-bodied citizens. See that fellow?” Fulkerson broke off, and indicated with a twirl of his head a short, dark, foreign-looking man going out of the door. “They say that fellow’s a Socialist. I think it’s a shame they’re allowed to come here. If they don’t like the way we manage our affairs let ’em stay at home,” Fulkerson continued. “They do a lot of mischief, shooting off their mouths round here. I believe in free speech and all that; but I’d like to see these fellows shut up in jail and left to jaw one another to death. *We* don’t want any of their poison.”
+March did not notice the vanishing Socialist. He was watching, with a teasing sense of familiarity, a tall, shabbily dressed, elderly man, who had just come in. He had the aquiline profile uncommon among Germans, and yet March recognized him at once as German. His long, soft beard and mustache had once been fair, and they kept some tone of their yellow in the gray to which they had turned. His eyes were full, and his lips and chin shaped the beard to the noble outline which shows in the beards the Italian masters liked to paint for their Last Suppers. His carriage was erect and soldierly, and March presently saw that he had lost his left hand. He took his place at a table where the overworked waiter found time to cut up his meat and put everything in easy reach of his right hand.
+“Well,” Fulkerson resumed, “they took me round everywhere in Moffitt, and showed me their big wells﻿—lit ’em up for a private view, and let me hear them purr with the soft accents of a mass-meeting of locomotives.
+
+===Chinese===
+
+于是他们把市界往外一扩，把周围差不多整片气田圈了进来；随后，凡是打下的井，一概归市有，为公益持有。谁乐意来莫菲特办实业，要多少气，*白给*；一年十五块，私宅取暖照明要多少气有多少。老百姓自己攝着它不放；我说呀，看一整个社会这样抱成团、为大家伙儿出力，而不是散伙成多少壮劳力就多少路劫道的——这景象才叫壮观。瞧见那位没有？”富尔克森忽然打住，头一甩，指着一个正出门的矮个子、黑皮肤、外国人模样的人。“都说那家伙是个社会主义者。这种人也让进来，真是岂有此理。他们要不喜欢我们办事的路数，就待在家里好啦，”富尔克森接着说。“他们在这儿满嘴放炮，坏透了。言论自由我是赞成的，那些全赞成；可我真乐意看见这帮家伙关进牢里，由着他们彼此嚼舌头到死。*咱们*不要他们那套毒药。”
+马奇没留意那个远去的社会主义者。他正被一种磨人的似曾相识牵着，望一个刚进来的高个子、衣衫寒素的上了年纪的人。那人是德国人中少见的鹰钩侧影，马奇却一眼认出他是德国人。他一部柔软的长须，一度是淡色的，如今灰了，灰里还存着一星黄。他眼睛饱满；唇和下巴把胡须撑出一种高贵的轮廓，正像意大利大师们爱在《最后的晚餐》里画的那种须髯。他身板笔挺，带着军人的架势；马奇随即看出，他没了左手。他在一张桌边落座，那个忙不过来的侍者竟还匀出工夫替他切肉，把样样东西安到他右手够得着的地方。
+“呃，”富尔克森接着讲，“莫菲特人领我四处看，看他们的大井——专门为我点亮了，让我听它们咕咕地吼，那嗓音像一大群机车的群众大会。
+
+===Original===
+
+Why, when they let one of these wells loose in a meadow that they’d piped it into temporarily, it drove the flame away forty feet from the mouth of the pipe and blew it over half an acre of ground. They say when they let one of their big wells burn away all winter before they had learned how to control it, that well kept up a little summer all around it; the grass stayed green, and the flowers bloomed all through the winter. *I* don’t know whether it’s so or not. But I can believe anything of natural gas. My! but it was beautiful when they turned on the full force of that well and shot a roman candle into the gas﻿—that’s the way they light it﻿—and a plume of fire about twenty feet wide and seventy-five feet high, all red and yellow and violet, jumped into the sky, and that big roar shook the ground under your feet! You felt like saying:
+“ ‘Don’t trouble yourself; I’m perfectly convinced. I believe in Moffitt.’ We‑e‑e‑ll!” drawled Fulkerson, with a long breath, “that’s where I met old Dryfoos.”
+“Oh yes!﻿—Dryfoos,” said March. He observed that the waiter had brought the old one-handed German a towering glass of beer.
+“Yes,” Fulkerson laughed. “We’ve got round to Dryfoos again. I thought I could cut a long story short, but I seem to be cutting a short story long. If you’re not in a hurry, though﻿—”
+“Not in the least. Go on as long as you like.”
+“I met him there in the office of a real-estate man﻿—speculator, of course; everybody was, in Moffitt; but a first-rate fellow, and public-spirited as all get-out; and when Dryfoos left he told me about him. Dryfoos was an old Pennsylvania Dutch farmer, about three or four miles out of Moffitt, and he’d lived there pretty much all his life; father was one of the first settlers. Everybody knew he had the right stuff in him, but he was slower than molasses in January, like those Pennsylvania Dutch. He’d got together the largest and handsomest farm anywhere around there; and he was making money on it, just like he was in some business somewhere; he was a very intelligent man; he took the papers and kept himself posted; but he was awfully old-fashioned in his ideas. He hung on to the doctrines as well as the dollars of the dads; it was a real thing with him. Well, when the boom began to come he hated it awfully, and he fought it.
+
+===Chinese===
+
+喍，他们把一口井临时用管子引进一片草地放开，火焰叫气流推出管口四十尺，扫过半英亩地面。他们说，有一口还没学会控制的大井，任它烧了一冬，井的四周竟守着一小片夏天；草一直是绿的，花开了一冬。*我*不知真假。可天然气什么事我都信。乖乖！他们把那口井开足，朝气流里打一发焰火弹——他们就这么点井——一支火翎子，约莫二十尺宽、七十五尺高，通红、金黄、泛紫，一下蹿上天，那声大吼震得你脚下发麻！你只想说：
+“‘不用费心了；我心服口服。我信仰莫菲特。’好——啦——！”富尔克森长出一口气，拖长了腔，“我就是在那儿认识老德赖富斯的。”
+“哦对！——德赖富斯，”马奇说。他看见侍者给那独臂的德国老人端来一大高脚杯啤酒。
+“是，”富尔克森笑了。“绕来绕去又绕回德赖富斯。我本想长话短说，看来是短话长说了。你不着急吧——”
+“一点也不。爱讲多长讲多长。”
+“我是在一个地产商的办公室里碰见他的——投机商，当然；莫菲特人人都是；可那是个顶好的人，热心公益没得说；德赖富斯一走他就把他的事讲给我听。德赖富斯是个宾夕法尼亚荷兰种的老农，住在莫菲特外头三四英里，差不多一辈子都在那儿；他爹是第一批拓荒的。人人都知道他肚里有真货，就是慢——慢得像一月的糖浆，那路荷兰人就这脾气。他攒下了那一带最大最气派的庄园；庄上的钱挣得同在城里做什么买卖一样红火；他是个很有头脑的人；订着报纸，见闻不落；可思想旧得厉害。祖宗的教条他抱着，祖宗的银钱他也抱着；在他那是真事。呃，兴旺气一来，他恨透了，跟它斗。
+
+===Original===
+
+He used to write communications to the weekly newspaper in Moffitt﻿—they’ve got three dailies there now﻿—and throw cold water on the boom. He couldn’t catch on no way. It made him sick to hear the clack that went on about the gas the whole while, and that stirred up the neighborhood and got into his family. Whenever he’d hear of a man that had been offered a big price for his land and was going to sell out and move into town, he’d go and labor with him and try to talk him out of it, and tell him how long his fifteen or twenty thousand would last him to live on, and shake the Standard Oil Company before him, and try to make him believe it wouldn’t be five years before the Standard owned the whole region.
+“Of course, he couldn’t do anything with them. When a man’s offered a big price for his farm, he don’t care whether it’s by a secret emissary from the Standard Oil or not; he’s going to sell and get the better of the other fellow if he can. Dryfoos couldn’t keep the boom out of his own family even. His wife was with him. She thought whatever he said and did was just as right as if it had been thundered down from Sinai. But the young folks were sceptical, especially the girls that had been away to school. The boy that had been kept at home because he couldn’t be spared from helping his father manage the farm was more like him, but they contrived to stir the boy up with the hot end of the boom, too. So when a fellow came along one day and offered old Dryfoos a cool hundred thousand for his farm, it was all up with Dryfoos. He’d ’a’ liked to ’a’ kept the offer to himself and not done anything about it, but his vanity wouldn’t let him do that; and when he let it out in his family the girls outvoted him. They just *made* him sell.
+“He wouldn’t sell all. He kept about eighty acres that was off in some piece by itself, but the three hundred that had the old brick house on it, and the big barn﻿—that went, and Dryfoos bought him a place in Moffitt and moved into town to live on the interest of his money. Just what he had scolded and ridiculed everybody else for doing. Well, they say that at first he seemed like he would go crazy. He hadn’t anything to do. He took a fancy to that land-agent, and he used to go and set in his office and ask him what he should do. ‘I hain’t got any horses, I hain’t got any cows, I hain’t got any pigs, I hain’t got any chickens.
+
+===Chinese===
+
+他常给莫菲特那张周报写读者来信——如今那儿有三张日报——给兴旺气泼冷水。他怎么也拐不过弯来。成天满耳朵的天然气长天然气短，搅得四邻不宁、闹进他家里，叫他恶心。每逢听说谁的地卖了大价钱、打算进城的，他就登门苦劝，掰着指头给人家算那万把块钱够吃几年，把美孚石油公司抬出来吓唬人，非叫人相信不出五年美孚就把整个这片买断了不可。
+“当然，他谁也劝不动。人家地卖大价钱，管你是美孚的密探不是；卖，还要占对方的便宜。德赖富斯连自己家里也没守住。太太同他一条心。他说的做的，在她看来都同西奈山雷下来的一样对。可年轻人不买账，尤其是出外上过学的两个姑娘。留在家里帮父亲管庄子的那个小子更像他，可他们到底也拿兴旺气的热烙铁头把这小子烫醒了。于是有一天，一个人找上门，给老德赖富斯的地出整整十万块——德赖富斯这下完了。他原想把这个出价揣在自己怀里、不动声色；可那份虚荣不依；一在家里漏了风，姑娘们投了他反对票。硬是*逼*着他卖了。
+“他没全卖。留下了八十来英亩孤零零的地；那三百英亩连着老砖房、连着大谷仓的——出手了；德赖富斯在莫菲特城里置了处宅子，搬进城里吃利息去了。净干他先前又骂又笑别人的那一套。呃，据说起先他像要疯。他没营生干。他喜欢上了那个地产商，常去他办公室坐着，问他该怎么办。‘我没马了，没牛了，没猪了，没鸡了。日头出到日头落，我没一样事干。’那家伙说，老头的眼泪顺着腮帮子淌；他自己要不是忙得脚不沾地，也要跟着哭。可多半人当老德赖富斯茨头砣脑，是嫌地卖贱了——等他想赎回来，人家咬定十五万不放。人们不信他就是单纯舍不得老宅、心里熬得慌。呃，兴许他*也*真悔卖贱了；这也是人性，*也是*。
+
+===Original===
+
+I hain’t got anything to do from sunup to sundown.’ The fellow said the tears used to run down the old fellow’s cheeks, and if he hadn’t been so busy himself he believed he should ’a’ cried, too. But most o’ people thought old Dryfoos was down in the mouth because he hadn’t asked more for his farm, when he wanted to buy it back and found they held it at a hundred and fifty thousand. People couldn’t believe he was just homesick and heartsick for the old place. Well, perhaps he *was* sorry he hadn’t asked more; that’s human nature, *too*.
+“After a while something happened. That land-agent used to tell Dryfoos to get out to Europe with his money and see life a little, or go and live in Washington, where he could *be* somebody; but Dryfoos wouldn’t, and he kept listening to the talk there, and all of a sudden he caught on. He came into that fellow’s one day with a plan for cutting up the eighty acres he’d kept into town lots; and he’d got it all plotted out so well, and had so many practical ideas about it, that the fellow was astonished. He went right in with him, as far as Dryfoos would let him, and glad of the chance; and they were working the thing for all it was worth when I struck Moffitt. Old Dryfoos wanted me to go out and see the Dryfoos & Hendry Addition﻿—guess he thought maybe I’d write it up; and he drove me out there himself. Well, it was funny to see a town made: streets driven through; two rows of shadetrees, hard and soft, planted; cellars dug and houses put up﻿—regular Queen Anne style, too, with stained glass﻿—all at once. Dryfoos apologized for the streets because they were handmade; said they expected their street-making machine Tuesday, and then they intended to *push* things.”
+Fulkerson enjoyed the effect of his picture on March for a moment, and then went on: “He was mighty intelligent, too, and he questioned me up about my business as sharp as *I* ever was questioned; seemed to kind of strike his fancy; I guess he wanted to find out if there was any money in it. He was making money, hand over hand, then; and he never stopped speculating and improving till he’d scraped together three or four hundred thousand dollars, they said a million, but they like round numbers at Moffitt, and I guess half a million would lay over it comfortably and leave a few thousands to spare, probably. Then he came on to New York.”
+
+===Chinese===
+
+“过些日子，事情来了。那地产商劝德赖富斯揣着钱去欧洲见见世面，要不搬华盛顿去住，好*当个人物*；德赖富斯不肯，只是天天听城里的议论，忽然有一天，他开了窍。他进了那人的办公室，拿出一份计划：把他留下的八十英亩切成宅基出售；图都画得妥妥帖帖，主意一条条全是行家的，把那人惊着了。他立马入伙——德赖富斯让他掺多少他掺多少——正求之不得；等我到莫菲特，他们正把这桩买卖往足里做。老德赖富斯要我去看‘德赖富斯—亨德里开发区’——多半想叫我写它一笔；他亲自赶车拉我去。喍，看一座城造出来才叫有趣：街道一路开通；两行遮阳树，硬木软木都栽上了；地窖挖好，房子立起——还是地道的安妮女王式，带彩绘玻璃——一眨眼全来了。德赖富斯替街道道歉，说是手工做的；说造路机星期二就到，到那时他们可要*大干*了。”
+富尔克森享受了一会儿这幅图景在马奇身上的效果，接着说：“他脑子也灵得很，盘问起我的行当，刀子似的，我平生没叫人盘问得那么利；像是看对了眼；我谅他是想探探里头有没有钱。那阵子他钱挣得手都接不过来；投机改良一步没停，据说刮了三四十万——他们说一百万；莫菲特人爱整数；我估摸五十万稳稳压过它还有富余。后来他就上纽约来了。”
+
+===Original===
+
+Fulkerson struck a match against the ribbed side of the porcelain cup that held the matches in the centre of the table, and lit a cigarette, which he began to smoke, throwing his head back with a leisurely effect, as if he had got to the end of at least as much of his story as he meant to tell without prompting.
+March asked him the desired question. “What in the world for?”
+Fulkerson took out his cigarette and said, with a smile: “To spend his money, and get his daughters into the old Knickerbocker society. Maybe he thought they were all the same kind of Dutch.”
+“And has he succeeded?”
+“Well, they’re not social leaders yet. But it’s only a question of time﻿—generation or two﻿—especially if time’s money, and if *Every Other Week* is the success it’s bound to be.”
+“You don’t mean to say, Fulkerson,” said March, with a half-doubting, half-daunted laugh, “that *he’s* your Angel?”
+“That’s what I mean to say,” returned Fulkerson. “I ran onto him in Broadway one day last summer. If you ever saw anybody in your life; you’re sure to meet him in Broadway again, sooner or later. That’s the philosophy of the bunco business; country people from the same neighborhood are sure to run up against each other the first time they come to New York. I put out my hand, and I said, ‘Isn’t this Mr. Dryfoos from Moffitt?’ He didn’t seem to have any use for my hand; he let me keep it, and he squared those old lips of his till his imperial stuck straight out. Ever see Bernhardt in *L’Etrangère*? Well, the American husband is old Dryfoos all over; no mustache; and hay-colored chin-whiskers cut slanting from the corners of his mouth. He cocked his little gray eyes at me, and says he: ‘Yes, young man; my name *is* Dryfoos, and I’m from Moffitt. But I don’t want no present of Longfellow’s Works, illustrated; and I don’t want to taste no fine teas; but I know a policeman that does; and if you’re the son of my old friend Squire Strohfeldt, you’d better get out.’ ‘Well, then,’ said I, ‘how would you like to go into the newspaper syndicate business?’ He gave another look at me, and then he burst out laughing, and he grabbed my hand, and he just froze to it. I never saw anybody so glad.
+“Well, the long and the short of it was that I asked him round here to Maroni’s to dinner; and before we broke up for the night we had settled the financial side of the plan that’s brought you to New York.
+
+===Chinese===
+
+富尔克森在桌子当中那只带棱纹的瓷火柴杯上划着火柴，点上一支烟，头往后一仰，抽起来，一副从容的懒散神气，仿佛至少这一段——他不等提示打算讲的那一段——已经到了头。
+马奇问了他盼着的那一问：“到底为的什么？”
+富尔克森取下烟，笑着说：“为花钱哪，还为把女儿们送进老纽约的荷兰人社会。兴许他当那都是一路荷兰人。”
+“他成了没有？”
+“呃，还没当上社交领袖。可那只是时间问题——一两代人——尤其要是时间就是金钱，要是《隔周刊》必定成它一场。”
+“你不会是说，富尔克森，”马奇半疑半怯地笑道，“*他*就是你的天使？”
+“我正是这个意思，”富尔克森回道。“去年夏天有一天我在百老汇撞见他。这辈子只要见过谁一面，早晚会在百老汇再撞上，这是定数。这就是马路骗子行的哲学；乡下人初来纽约，同乡的准保头一天就撞个满怀。我伸出手去，说：‘这位不是莫菲特来的德赖富斯先生吗？’他像用不上我的手；由我举着；把那张老嘴一抿，唇须直戳出去。看过伯恩哈特演《异乡女》没有？呃，那位美国丈夫就是老德赖富斯的活画像：没髭；干草色的下巴胡，从嘴角斜着剪下来。他把那双灰色小眼睛朝我一吊，说：‘是，年轻人；我是姓德赖富斯，是从莫菲特来的。可我不受人送朗费罗全集带插图；也不要尝什么高级茶叶；我倒认得个警察他要；你要是我老朋友斯特罗费尔特法官的儿子，趍早滚。’我说：‘那么，您肯不肯入股报纸稿件联合社？’他又看了我一眼，跟着放声大笑，一把攝住我的手，攝住就不撒了。我没见过谁那么高兴。
+“长话短说：我请他到马罗尼这儿来吃饭；当夜没散伙，就把把你带来纽约的这个方案的钱这一面谈妥了。
+
+===Original===
+
+I can see,” said Fulkerson, who had kept his eyes fast on March’s face, “that you don’t more than half like the idea of Dryfoos. It ought to give you more confidence in the thing than you ever had. You needn’t be afraid,” he added, with some feeling, “that I talked Dryfoos into the thing for my own advantage.”
+“Oh, my dear Fulkerson!” March protested, all the more fervently because he was really a little guilty.
+“Well, of course not! I didn’t mean you were. But I just happened to tell him what I wanted to go into when I could see my way to it, and he caught on of his own accord. The fact is,” said Fulkerson, “I guess I’d better make a clean breast of it, now I’m at it. Dryfoos wanted to get something for that boy of his to do. He’s in railroads himself, and he’s in mines and other things, and he keeps busy, and he can’t bear to have his boy hanging round the house doing nothing, like as if he was a girl. I told him that the great object of a rich man was to get his son into just that fix, but he couldn’t seem to see it, and the boy hated it himself. He’s got a good head, and he wanted to study for the ministry when they were all living together out on the farm; but his father had the old-fashioned ideas about that. You know they used to think that any sort of stuff was good enough to make a preacher out of; but they wanted the good timber for business; and so the old man wouldn’t let him. You’ll see the fellow; you’ll like him; he’s no fool, I can tell you; and he’s going to be our publisher, nominally at first and actually when I’ve taught him the ropes a little.”
+
+===Chinese===
+
+我看得出来，”富尔克森说，眼睛一直盯着马奇的脸，“你对德赖富斯这个主意，喜欢得不够。这本该叫你比任何时候更放心才是。你不必担心，”他带着几分感情添道，“是我为了自己的好处把他证进来的。”
+“哦，我亲爱的富尔克森！”马奇抗议，抗议得那么热烈，正因为他心里真有几分亏欠。
+“呃，当然不是！我不是说你。我只是碰巧告诉他，等我看得清路数了，我想干什么；他自己就接过去了。实情是，”富尔克森说，“事到如今，我索性和盘托出吧。德赖富斯想给他那小子寻个事由。他自己搞铁路，还搞矿、搞别的，忙得很；儿子成天吊在家里无所事事，跟个大姑娘似的，他看不下去。我对他说，富人的头等目标就是把儿子安到那步田地；可他开不了这个窍，小子自己也腻味。那孩子脑子好，当年一家子还住庄子上时就想读神学；可他老子有那一套老思想。你知道，从前人们当什么下脚料都配当牧师；好木料得留着做生意；老头子就不放。你会见到这孩子的；你会喜欢他；他可不是傻子，我告诉你；他要当我们的发行人——起先挂个名，等我把他带出点门道，就真管事。”
+
+### XII / 十二
+===Original===
+
+Fulkerson stopped and looked at March, whom he saw lapsing into a serious silence. Doubtless he divined his uneasiness with the facts that had been given him to digest. He pulled out his watch and glanced at it. “See here, how would you like to go up to Forty-sixth street with me, and drop in on old Dryfoos? Now’s your chance. He’s going West tomorrow, and won’t be back for a month or so. They’ll all be glad to see you, and you’ll understand things better when you’ve seen him and his family. I can’t explain.”
+March reflected a moment. Then he said, with a wisdom that surprised him, for he would have liked to yield to the impulse of his curiosity: “Perhaps we’d better wait till Mrs. March comes down, and let things take the usual course. The Dryfoos ladies will want to call on her as the last-comer, and if I treated myself *en garçon* now, and paid the first visit, it might complicate matters.”
+“Well, perhaps you’re right,” said Fulkerson. “I don’t know much about these things, and I don’t believe Ma Dryfoos does, either.” He was on his legs lighting another cigarette. “I suppose the girls are getting themselves up in etiquette, though. Well, then, let’s have a look at the *Every Other Week* building, and then, if you like your quarters there, you can go round and close for Mrs. Green’s flat.”
+March’s dormant allegiance to his wife’s wishes had been roused by his decision in favor of good social usage. “I don’t think I shall take the flat,” he said.
+“Well, don’t reject it without giving it another look, anyway. Come on!”
+He helped March on with his light overcoat, and the little stir they made for their departure caught the notice of the old German; he looked up from his beer at them. March was more than ever impressed with something familiar in his face. In compensation for his prudence in regard to the Dryfooses he now indulged an impulse. He stepped across to where the old man sat, with his bald head shining like ivory under the gas-jet, and his fine patriarchal length of bearded mask taking picturesque lights and shadows, and put out his hand to him.
+“Lindau! Isn’t this Mr. Lindau?”
+The old man lifted himself slowly to his feet with mechanical politeness, and cautiously took March’s hand. “Yes, my name is Lindau,” he said, slowly, while he scanned March’s face. Then he broke into a long cry. “Ah‑h‑h‑h‑h, my dear poy! my gong friendt!
+
+===Chinese===
+
+富尔克森停下来看着马奇，见他陷入一种正经的沉默。他多半猜到了，落给马奇消化的这些事实叫他为难。他掏出表看了一眼。“我说，跟我上四十六街去，上老德赖富斯家坐坐怎么样？机会正好。他明天去西部，个把月不回来。他们全家见了你都高兴；你见过他、见过他一家，事情就明白多了。我讲不清。”
+马奇想了想，随即说出一句叫他本人都吃惊的明智话来——他本来倒想顺着好奇心的冲动：“也许咱们顶好等马奇太太下来，一切按常规走。德赖富斯家的女眷们照例要来拜她这个新来的；我如今*光棍一条*先去登门，头一个拜访，倒把事情弄复杂了。”
+“呃，兴许你对，”富尔克森说。“这些讲究我不大懂，德赖富斯老太太谅来也不懂。”他已经站起身点第二支烟。“不过姑娘们正恶补礼节呢，我料着。那好，去看看《隔周刊》的房子；那边你要是中意，就可以去把格林太太的公寓定下来。”
+马奇那股对妻子之命的潜伏忠诚，被这番偏向社交常规的决断唤醒了。“我不想租那套公寓，”他说。
+“呃，可别看也不看就回绝。走！”
+他帮马奇穿上轻便大衣；两人起身的小小动静引起了那位德国老人的注意；他从啤酒上抬起眼来望他们。马奇对他脸上那点熟识，印象更深了。作为对德赖富斯那件事上谨慎的补偿，这会儿他纵了一个冲动。他跨到老人坐的桌前——秃头在煤气灯下亮得像象牙，族长似的长须面具罩着半张脸，受着如画的光影——朝他伸出手去。
+“林道！这位不是林道先生吗？”
+老人带着机械的礼貌慢慢站起身，小心地握了握马奇的手。“是，我叫林道，”他慢慢说着，一面端详马奇的脸。随后他迸出一声长呼。“啊——我的好孩子！我的老朋友！
+
+===Original===
+
+my﻿—my﻿—Idt is Passil Marge, not zo? Ah, ha, ha, ha! How gladt I am to zee you! Why, I am gladt! And you rememberdt me? You remember Schiller, and Goethe, and Uhland? And Indianapolis? You still lif in Indianapolis? It sheers my hardt to zee you. But you are lidtle oldt, too? Tventy-five years makes a difference. Ah, I am gladt! Dell me, idt is Passil Marge, not zo?”
+He looked anxiously into March’s face, with a gentle smile of mixed hope and doubt, and March said: “As sure as it’s Berthold Lindau, and I guess it’s you. And you remember the old times? You were as much of a boy as I was, Lindau. Are you living in New York? Do you recollect how you tried to teach me to fence? I don’t know how to this day, Lindau. How good you were, and how patient! Do you remember how we used to sit up in the little parlor back of your printing-office, and read *Die Räuber* and *Die Theilung der Erde* and *Die Glocke*? And Mrs. Lindau? Is she with﻿—”
+“Deadt﻿—deadt long ago. Right after I got home from the war﻿—tventy years ago. But tell me, you are married? Children? Yes! Goodt! And how oldt are you now?”
+“It makes me seventeen to see you, Lindau, but I’ve got a son nearly as old.”
+“Ah, ha, ha! Goodt! And where do you lif?”
+“Well, I’m just coming to live in New York,” March said, looking over at Fulkerson, who had been watching his interview with the perfunctory smile of sympathy that people put on at the meeting of old friends. “I want to introduce you to my friend Mr. Fulkerson. He and I are going into a literary enterprise here.”
+“Ah! zo?” said the old man, with polite interest. He took Fulkerson’s proffered hand, and they all stood talking a few moments together.
+Then Fulkerson said, with another look at his watch, “Well, March, we’re keeping Mr. Lindau from his dinner.”
+“Dinner!” cried the old man. “Idt’s better than breadt and meadt to see Mr. Marge!”
+“I must be going, anyway,” said March. “But I must see you again soon, Lindau. Where do you live? I want a long talk.”
+“And I. You will find me here at dinnertime,” said the old man. “It is the best place”; and March fancied him reluctant to give another address.
+To cover his consciousness he answered, gayly: “Then, it’s auf Wiedersehen with us. Well!”
+“*Also!*” The old man took his hand, and made a mechanical movement with his mutilated arm, as if he would have taken it in a double clasp. He laughed at himself.
+
+===Chinese===
+
+我的——我的——你是巴西尔·马奇，*是不是*？啊，哈哈，哈哈！见到你我多高兴！呃，我就是高兴！你还记得我？记得席勒、歌德、乌兰德？还有印第安纳波利斯？你还住印第安纳波利斯？见到你，我这心眼里*喜*滋滋的。可你也有一点儿*老*了，呃？二十五年，到底不一样啊。啊，我高兴！说给我，你是巴西尔·马奇，*是不是*？”
+他带着一半希望一半疑虑的温柔的笑，急切地端详马奇的脸；马奇说：“只看你是贝特霍尔德·林道，就准没错——我猜就是你。旧日的事你都记得？你当年同我一样是个半大孩子呢，林道。你如今住纽约？还记得你想教我击剑来着？林道，我到今天也没学会。你那时候多好，多有耐心！还记得咱们坐在你印刷铺后头那间小客厅里读《强盗》、《大地的分配》和《钟歌》吗？林道太太呢？她同——”
+“过世了——早就过世了。打我从战场上回家就——二十年前了。可你说，你成家了？有孩子？有！好！你如今多大岁数？”
+“见了你我就十七岁，林道；可我有个儿子差不多那么大了。”
+“啊，哈哈！好！你住哪儿？”
+“呃，我这就搬来纽约住，”马奇说，望了望富尔克森——他一直带着人们在老友重逢时刻惯常敷行的同情笑意旁观。“我给你引见我的朋友富尔克森先生。他同我打算在这儿办一份文学事业。”
+“啊！是吗？”老人带着客气的兴致说。他握过富尔克森伸来的手，三人站着谈了一会儿。
+随后富尔克森又看了看表，说：“呃，马奇，咱们耽误林道先生吃饭了。”
+“吃饭！”老人叫起来。“见到马奇先生，比面包和肉还好！”
+“反正我该走了，”马奇说。“可我得很快再见你，林道。你住哪儿？咱们得长谈。”
+“我也这么想。晚饭的时候你上这儿找得着我，”老人说。“这是顶好的地方”；马奇觉得他不愿再给出别的地址。
+为遮掩这份会意，他轻快地答：“那咱们就‘后会有期’了。好！”
+“*一言为定！*”老人握住他的手，那只残臂作了一个机械的动作，仿佛要两手合握；他自嘲地笑了。
+
+===Original===
+
+“I wanted to gif you the other handt, too, but I gafe it to your gountry a goodt while ago.”
+“To *my* country?” asked March, with a sense of pain, and yet lightly, as if it were a joke of the old man’s. “Your country, too, Lindau?”
+The old man turned very grave, and said, almost coldly, “What gountry hass a poor man got, Mr. Marge?”
+“Well, *you* ought to have a share in the one you helped to save for us rich men, Lindau,” March returned, still humoring the joke.
+The old man smiled sadly, but made no answer as he sat down again.
+“Seems to be a little soured,” said Fulkerson, as they went down the steps. He was one of those Americans whose habitual conception of life is unalloyed prosperity. When any experience or observation of his went counter to it he suffered something like physical pain. He eagerly shrugged away the impression left upon his buoyancy by Lindau, and added to March’s continued silence, “What did I tell you about meeting every man in New York that you ever knew before?”
+“I never expected to meat Lindau in the world again,” said March, more to himself than to Fulkerson. “I had an impression that he had been killed in the war. I almost wish he had been.”
+“Oh, hello, now!” cried Fulkerson.
+March laughed, but went on soberly: “He was a man predestined to adversity, though. When I first knew him out in Indianapolis he was starving along with a sick wife and a sick newspaper. It was before the Germans had come over to the Republicans generally, but Lindau was fighting the anti-slavery battle just as naturally at Indianapolis in 1858 as he fought behind the barricades at Berlin in 1848. And yet he was always such a gentle soul! And so generous! He taught me German for the love of it; he wouldn’t spoil his pleasure by taking a cent from me; he seemed to get enough out of my being young and enthusiastic, and out of prophesying great things for me. I wonder what the poor old fellow is doing here, with that one hand of his?”
+“Not amassing a very ‘handsome pittance,’ I guess, as Artemus Ward would say,” said Fulkerson, getting back some of his lightness. “There are lots of two-handed fellows in New York that are not doing much better, I guess. Maybe he gets some writing on the German papers.”
+“I hope so. He’s one of the most accomplished men! He used to be a splendid musician﻿—pianist﻿—and knows eight or ten languages.”
+
+===Chinese===
+
+“本想那只手也给你，可它早给*你们的国家*了——好些年前。”
+“给*我的*国家？”马奇问，带着一点痛感，却仍旧轻轻的，当它是老人的玩笑。“也是你的国家呀，林道？”
+老人脸色一沉，几乎冷冷地说：“穷人还有国家吗，马奇先生？”
+“呃，你替咱们这些富人保下来的那个国家，总该有*你*一份，林道，”马奇还顺着玩笑打趣。
+老人凄然一笑，重新坐下，不再作答。
+“像是有点酸劲儿，”下台阶时富尔克森说。他是那类美国人：习惯里的人生观是一味的兴旺。凡有阅历观察与此相逆，他就近乎肉体地疼。他急急耸掉林道落在他轻快劲儿上的那点印子，对着马奇的继续沉默又添一句：“我怎么说来着——纽约城里你从前认识的每个人，早晚撞上？”
+“我没想到这辈子还能再见着林道，”马奇说，多半是对自己说。“我总当他死在战场上了。我几乎情愿他真是。”
+“哦，喍，别介！”富尔克森叫起来。
+马奇笑了，却正经说下去：“他天生就是个倒煾的人。我在印第安纳波利斯认识他那会儿，他守着一个病妻子和一张病报纸捱饿。那时德国人还没普遍投共和党，可林道在1858年的印第安纳波利斯打反奴隶制的仗，同1848年在柏林街垒后头打的一样出于天性。可他又永远是那么个温柔的人！那么慷慨！他教我德文，纯为爱这门语言；收我一个子儿就糟蹋了他的乐趣；他仿佛从我的年轻和热劲里、从给我预言锦绣前程里就受用够了。我纳闷这可怜的老人如今拿那一只手在这儿干什么？”
+“谅来攒不下什么‘体体面面的一小笔’，照阿蒂默斯·沃德的说法，”富尔克森说，找回了几分轻快。“纽约有的是双手齐全的家伙，混得也不见得好多少。兴许他在德文报上寻点写写。”
+“但愿如此。他是顶顶有学问的人之一！从前是位出色的音乐家——钢琴师——懂八九种语言。”
+
+===Original===
+
+“Well, it’s astonishing,” said Fulkerson, “how much lumber those Germans can carry around in their heads all their lives, and never work it up into anything. It’s a pity they couldn’t do the acquiring, and let out the use of their learning to a few bright Americans. We could make things hum, if we could arrange ’em that way.”
+He talked on, unheeded by March, who went along half-consciously tormented by his lightness in the pensive memories the meeting with Lindau had called up. Was this all that sweet, unselfish nature could come to? What a homeless old age at that meagre Italian table d’hôte, with that tall glass of beer for a half-hour’s oblivion! That shabby dress, that pathetic mutilation! He must have a pension, twelve dollars a month, or eighteen, from a grateful country. But what else did he eke out with?
+“Well, here we are,” said Fulkerson, cheerily. He ran up the steps before March, and opened the carpenter’s temporary valve in the door frame, and led the way into a darkness smelling sweetly of unpainted woodwork and newly dried plaster; their feet slipped on shavings and grated on sand. He scratched a match, and found a candle, and then walked about up and down stairs, and lectured on the advantages of the place. He had fitted up bachelor apartments for himself in the house, and said that he was going to have a flat to let on the top floor. “I didn’t offer it to you because I supposed you’d be too proud to live over your shop; and it’s too small, anyway; only five rooms.”
+“Yes, that’s too small,” said March, shirking the other point.
+“Well, then, here’s the room I intend for your office,” said Fulkerson, showing him into a large back parlor one flight up. “You’ll have it quiet from the street noises here, and you can be at home or not, as you please. There’ll be a boy on the stairs to find out. Now, you see, this makes the Grosvenor Green flat practicable, if you want it.”
+March felt the forces of fate closing about him and pushing him to a decision. He feebly fought them off till he could have another look at the flat. Then, baked and subdued still more by the unexpected presence of Mrs. Grosvenor Green herself, who was occupying it so as to be able to show it effectively, he took it.
+
+===Chinese===
+
+“呃，真叫人惊叹，”富尔克森说，“那些德国人一辈子脑袋里装着多少木料，却从不打成什么家具。可惜不能叫他们只管进料，把学问的使用权租给几个精明的美国人。真能这么安排，咱们保管叫东西嗡嗡转。”
+他一路讲下去，马奇没听；重逢唤起的种种沉郁回忆里，他被自己这份轻飘煎熬着，半意识地走。那副甜美无私的天性，到头来就落到这步？在那张寒素的意大利包饭桌上怎样一个无家的晚年，靠一大高脚杯啤酒换半个钟头的忘却！那身寒衣，那可怜的残缺！他该有一份抚恤，一个月十二块，或十八块，感念的国家给的。可他还拿什么贴补？
+“好，到啦，”富尔克森喜洋洋地说。他抢在马奇前头蹿上台阶，拉开门框上木匠的临时挡板，领路走进一片香甜的黑暗——未上漆的木活和新干的灰浆的香；脚下打滑的刨花，磨砂的硌响。他划了根火柴找到一支蜡烛，随即楼上楼下走来走去，宣讲这地方的好处。他在这楼里给自己拾掇了一套单身房间，还说顶楼要腾出一套出租。“我没向你提，因为料你架子大，不肯住在铺子楼上；再说也太小；统共五间。”
+“是，太小了，”马奇说，避开了另一层。
+“那好，这间是我给你留的办公室，”富尔克森说着，领他上楼进一间大后厅。“这儿不临街，清静；你来不来随你便，自有楼梯上的小听应探问。你看，这一来，格罗夫纳·格林那套公寓就可行了——你要是想要。”
+马奇觉得命运之力正围拢来，把他往决断上推。他软弱地抵挡着，只求再看那套公寓一眼。随后，被格罗夫纳·格林太太本人的意外在场又烤又压——她住在这套公寓里，专为随时展示得体——他把它租下了。
+
+===Original===
+
+He was aware more than ever of its absurdities; he knew that his wife would never cease to hate it; but he had suffered one of those eclipses of the imagination to which men of his temperament are subject, and into which he could see no future for his desires. He felt a comfort in irretrievably committing himself, and exchanging the burden of indecision for the burden of responsibility.
+“I don’t know,” said Fulkerson, as they walked back to his hotel together, “but you might fix it up with that lone widow and her pretty daughter to take part of *their* house here.” He seemed to be reminded of it by the fact of passing the house, and March looked up at its dark front. He could not have told exactly why he felt a pang of remorse at the sight, and doubtless it was more regret for having taken the Grosvenor Green flat than for not having taken the widow’s rooms. Still, he could not forget her wistfulness when his wife and he were looking at them, and her disappointment when they decided against them. He had toyed, in his after-talk to Mrs. March, with a sort of hypothetical obligation they had to modify their plans so as to meet the widow’s want of just such a family as theirs; they had both said what a blessing it would be to her, and what a pity they could not do it; but they had decided very distinctly that they could not. Now it seemed to him that they might; and he asked himself whether he had not actually departed as much from their ideal as if he had taken board with the widow. Suddenly it seemed to him that his wife asked him this, too.
+“I reckon,” said Fulkerson, “that she could have arranged to give you your meals in your rooms, and it would have come to about the same thing as housekeeping.”
+“No sort of boarding can be the same as housekeeping,” said March. “I want my little girl to have the run of a kitchen, and I want the whole family to have the moral effect of housekeeping. It’s demoralizing to board, in every way; it isn’t a home, if anybody else takes the care of it off your hands.”
+“Well, I suppose so,” Fulkerson assented; but March’s words had a hollow ring to himself, and in his own mind he began to retaliate his dissatisfaction upon Fulkerson.
+He parted from him on the usual terms outwardly, but he felt obscurely abused by Fulkerson in regard to the Dryfooses, father and son.
+
+===Chinese===
+
+他比任何时候都清楚它的荒唐；他知道妻子对它的恨永远不会平息；可他刚经了一场他这气质的人常有的想象力的日蚀，在那日蚀里，他望不见自己的愿望还有什么前途。他感到一种安慰：不可挽回地把自己交出去，拿决定的担子换责任的担子。
+“我在想，”两人一路走回旅馆时富尔克森说，“你何不同那位孤零零的寡母和她那漂亮女儿商量，把他们*那座*宅子分租一半。”像是路过那座宅子才想起来的；马奇抬头望了望它幽暗的正面。他说不清为什么望见它心口便一刺悔意；无疑，那悔多一半是为租了格罗夫纳·格林的公寓，不是为没租寡母的房间。可他还忘不了他们夫妇看房时她的殷切，和他们回绝时她的失望。在后来同马奇太太的谈话里，他玩味过一种假想的义务：他们理该把计划改一改，去凑那位寡母正缺他们这样一户人家的急需；两人都说过那对她会是多大的福气，多可惜他们办不到；可他们清清楚楚地定下了：办不到。如今倒像是办得到了；他问自己：他如今这样偏离他们的理想，同住进寡母家包伙，是不是其实已不相上下。忽然间，仿佛妻子也在这样问他。
+“我谅她满可以安排把饭送到你屋里，”富尔克森说，“那同自己开伙也就差不多了。”
+“任何形式的包伙都同开伙不是一回事，”马奇说。“我要我小姑娘有厨房可跑；我要全家受开伙的道德陶冶。包伙处处败坏人心；家这个担子叫旁人从你手里接过去，那就不成其为家。”
+“呃，我也这么看，”富尔克森附和；可马奇自己的耳朵里，这话空空地响；他心里开始把这股不满往富尔克森身上发泄。
+分手时他表面上同往常一样；可他隐隐觉得，在德赖富斯父子这件事上，自己叫富尔克森占了便宜。
+
+===Original===
+
+He did not know but Fulkerson had taken an advantage of him in allowing him to commit himself to their enterprise without fully and frankly telling him who and what his backer was; he perceived that with young Dryfoos as the publisher and Fulkerson as the general director of the paper there might be very little play for his own ideas of its conduct. Perhaps it was the hurt to his vanity involved by the recognition of this fact that made him forget how little choice he really had in the matter, and how, since he had not accepted the offer to edit the insurance paper, nothing remained for him but to close with Fulkerson. In this moment of suspicion and resentment he accused Fulkerson of hastening his decision in regard to the Grosvenor Green apartment; he now refused to consider it a decision, and said to himself that if he felt disposed to do so he would send Mrs. Green a note reversing it in the morning. But he put it all off till morning with his clothes, when he went to bed, he put off even thinking what his wife would say; he cast Fulkerson and his constructive treachery out of his mind, too, and invited into it some pensive reveries of the past, when he still stood at the parting of the ways, and could take this path or that. In his middle life this was not possible; he must follow the path chosen long ago, wherever it led. He was not master of himself, as he once seemed, but the servant of those he loved; if he could do what he liked, perhaps he might renounce this whole New York enterprise, and go off somewhere out of the reach of care; but he could not do what he liked, that was very clear. In the pathos of this conviction he dwelt compassionately upon the thought of poor old Lindau; he resolved to make him accept a handsome sum of money﻿—more than he could spare, something that he would feel the loss of﻿—in payment of the lessons in German and fencing given so long ago. At the usual rate for such lessons, his debt, with interest for twenty-odd years, would run very far into the hundreds. Too far, he perceived, for his wife’s joyous approval; he determined not to add the interest; or he believed that Lindau would refuse the interest; he put a fine speech in his mouth, making him do so; and after that he got Lindau employment on *Every Other Week*, and took care of him till he died.
+
+===Chinese===
+
+他说不准，富尔克森容他认下这桩事业、却没把后台是谁什么样和盘托出，算不算拿了他一道；他看明白，小德赖富斯当发行人、富尔克森当总管，这份刊物怎么办，他自己的主张怕没有多少用武之地。兴许正是这一认里伤着的虚荣，叫他忘了自己在这件事上其实没多少选择；忘了他既没接下编辑保险刊物的那份聘，除了同富尔克森成交本已无路。在这疑心和怨气的当口，他指控富尔克森催促了他对格罗夫纳·格林公寓的决定；如今他不认那算决定了，心想只要他乐意，明早就能给格林太太一张便条把它翻过来。可上床的时候，他连同衣裳把一切推迟到早晨；连妻子会怎么说，他也推迟着想；他把富尔克森和他那建设性的背信赶出脑子，请进来一些对旧日的沉思——那时他还站在岔路口，这条路那条路随他挑。到中年这就不可能了；他必须沿着很久以前选定的路走到底，不管它通到哪里。他不再是自己以为主的主人，而是他所爱的人们的仆人；他若能随心所欲，兴许会把纽约这桩事业整个撩开，找个什么地方躲到操心的射程之外；可他不能随心所欲，这再清楚不过。在这层悲凉的确信里，他慈悲地想到了可怜的老林道；他决意叫他收下一笔可观的钱——比他匀得出的多，一笔丢了会心疼的钱——算作偿清那么多年前德文课和击剑课的学费。照这类功课的常价，加上二十多年的利息，他这笔债要滚进好几百块。太远了，他看出来，远得别想妻子欢天喜地地准；他决定不算利息了；或者说他相信林道会拒收利息；他替林道编好了一篇漂亮的推辞，叫他如此这般；随后他又给林道在《隔周刊》安排了事由，一直照应到他去世。
+
+===Original===
+
+Through all his melancholy and munificence he was aware of sordid anxieties for having taken the Grosvenor Green apartment. These began to assume visible, tangible shapes as he drowsed, and to became personal entities, from which he woke, with little starts, to a realization of their true nature, and then suddenly fell fast asleep.
+In the accomplishment of the events which his reverie played with, there was much that retroactively stamped it with prophecy, but much also that was better than he forboded. He found that with regard to the Grosvenor Green apartment he had not allowed for his wife’s willingness to get any sort of roof over her head again after the removal from their old home, or for the alleviations that grow up through mere custom. The practical workings of the apartment were not so bad; it had its good points, and after the first sensation of oppression in it they began to feel the convenience of its arrangement. They were at that time of life when people first turn to their children’s opinion with deference, and, in the loss of keenness in their own likes and dislikes, consult the young preferences which are still so sensitive. It went far to reconcile Mrs. March to the apartment that her children were pleased with its novelty; when this wore off for them, she had herself begun to find it much more easily manageable than a house. After she had put away several barrels of gimcracks, and folded up screens and rugs and skins, and carried them all off to the little dark storeroom which the flat developed, she perceived at once a roominess and coziness in it unsuspected before. Then, when people began to call, she had a pleasure, a superiority, in saying that it was a furnished apartment, and in disclaiming all responsibility for the upholstery and decoration. If March was by, she always explained that it was Mr. March’s fancy, and amiably laughed it off with her callers as a mannish eccentricity. Nobody really seemed to think it otherwise than pretty; and this again was a triumph for Mrs. March, because it showed how inferior the New York taste was to the Boston taste in such matters.
+March submitted silently to his punishment, and laughed with her before company at his own eccentricity.
+
+===Chinese===
+
+在这一切哀愁与慷慨之下，他还为租下格罗夫纳·格林的公寓怀着一份寒酸的忧惧。它们在他打盹时开始现出可见可触的形状，成了一个个活物；他一次次惊跳着醒来，认清它们的本相，随即又沉沉睡去。
+他的遐想戏弄着的那些事，后来兑现时，有不少倒给那遐想追加了预言的印记，也有不少比他卜的要好。就格罗夫纳·格林公寓而论，他没有料到：离开老宅之后，妻子巴不得随便什么屋顶先盖到头上；也没有料到习惯自然生出的宽解。这套公寓实际用起来并不那么糟；它自有好处；初进门的压迫感一过，他们开始尝到它布局的方便。他们正到了这个年纪：人开始毕恭毕敬地请教儿女的意见，自己好恶的锋头钝了，便去咨询依然敏锐的少年的偏好。孩子们喜欢公寓的新鲜，这一层大大安了马奇太太的心；孩子们的新鲜劲儿一过，她自己已开始觉得它比一座宅子好打理得多。她把几桶脆货收起来，屏风、地毯、兽皮一一折好搬走，全塞进这套公寓开出的一间小暗储物室，随即立刻觉出先前未曾疑心的一派宽绰与温馨。随后客人上门了，她又得一重得意、一分优越：说明这是带家具的公寓，装潢布置一概概不负责。马奇在旁边时，她总解释这是马奇先生的雅兴，当着客人一团和气地笑掉，算作男人的怪癖。谁也真没觉得它不漂亮；这于马奇太太又是一重胜利，因为它证明，这类事情上纽约的趣味比起波士顿来差着多远。
+马奇默默领受他的惩罚，当着客人同她一起笑自己的怪癖。
+
+===Original===
+
+She had been so preoccupied with the adjustment of the family to its new quarters and circumstances that the time passed for laying his misgivings, if they were misgivings, about Fulkerson before her, and when an occasion came for expressing them they had themselves passed in the anxieties of getting forward the first number of *Every Other Week*. He kept these from her, too, and the business that brought them to New York had apparently dropped into abeyance before the questions of domestic economy that presented and absented themselves. March knew his wife to be a woman of good mind and in perfect sympathy with him, but he understood the limitations of her perspective; and if he was not too wise, he was too experienced to intrude upon it any affairs of his till her own were reduced to the right order and proportion. It would have been folly to talk to her of Fulkerson’s conjecturable uncandor while she was in doubt whether her cook would like the kitchen, or her two servants would consent to room together; and till it was decided what school Tom should go to, and whether Bella should have lessons at home or not, the relation which March was to bear to the Dryfooses, as owner and publisher, was not to be discussed with his wife. He might drag it in, but he was aware that with her mind distracted by more immediate interests he could not get from her that judgment, that reasoned divination, which he relied upon so much. She would try, she would do her best, but the result would be a view clouded and discolored by the effort she must make.
+He put the whole matter by, and gave himself to the details of the work before him. In this he found not only escape, but reassurance, for it became more and more apparent that whatever was nominally the structure of the business, a man of his qualifications and his instincts could not have an insignificant place in it. He had also the consolation of liking his work, and of getting an instant grasp of it that grew constantly firmer and closer. The joy of knowing that he had not made a mistake was great. In giving rein to ambitions long forborne he seemed to get back to the youth when he had indulged them first; and after half a lifetime passed in pursuits alien to his nature, he was feeling the serene happiness of being mated through his work to his early love.
+
+===Chinese===
+
+她一心扑在全家适应新居新境上，把富尔克森那笔账——如果那是疑虑的话——摊到她面前的时机错过了；等到有了倾吐的由头，那疑虑自己也过去了，消失在赶办《隔周刊》创刊号的焦灼里。这一层他也瞒着她；那桩把他们带来纽约的营业，在家计问题来了又去之间，显然已掠进了悬置。马奇知道妻子是个心智优良、同他完全一心的人；可他懂得她眼界的限度；他纵然不够聪明，却够老练，不会在自己一摊事还没理顺之前，把自己的事务塞进她的眼界。她正拿不准厨娘中不中意那间厨房、两个女仆肯不肯同住一间屋的当口，同她谈论富尔克森揣想中的不坦白，是愚蠢的；汤姆上哪个学校、贝拉在家听课还是不上，没定下来之前，马奇对德赖富斯父子——身为东家和发行人——该当什么关系，也不能同妻子商量。他尽可以硬扯进来；可他明白，她的心思被更近身的利害牵住时，他得不着他所深深倚仗的那份判断、那份有理有据的洞察。她会尽力，会全力以赴；可结果必然是一幅叫她的费劲搅得昏暗失色的图景。
+他把整桩事放下，埋头手头工作的细节。在这里面他不但得着逃避，还得着安顿；事情越来越分明：不论这门营业名义上的格局如何，凭他的资质和本能，他在里头的位置不可能无足轻重。他还有一重安慰：他喜欢他的工作，而且一上手就抓住它，越抓越牢越抓越紧。知道自己没有走错这一步的那份欢喜，是大的。放松久束的抱负，他仿佛回到了初纵它们时的青春；在违逆天性的事务里过了半生之后，他正尝着经由工作同初恋结璃的那种静穆的幸福。
+
+===Original===
+
+From the outside the spectacle might have had its pathos, and it is not easy to justify such an experiment as he had made at his time of life, except upon the ground where he rested from its consideration﻿—the ground of necessity.
+His work was more in his thoughts than himself, however; and as the time for the publication of the first number of his periodical came nearer, his cares all centred upon it. Without fixing any date, Fulkerson had announced it, and pushed his announcements with the shameless vigor of a born advertiser. He worked his interest with the press to the utmost, and paragraphs of a variety that did credit to his ingenuity were afloat everywhere. Some of them were speciously unfavorable in tone; they criticised and even ridiculed the principles on which the new departure in literary journalism was based. Others defended it; others yet denied that this rumored principle was really the principle. All contributed to make talk. All proceeded from the same fertile invention.
+March observed with a degree of mortification that the talk was very little of it in the New York press; there the references to the novel enterprise were slight and cold. But Fulkerson said: “Don’t mind that, old man. It’s the whole country that makes or breaks a thing like this; New York has very little to do with it. Now if it were a play, it would be different. New York does make or break a play; but it doesn’t make or break a book; it doesn’t make or break a magazine. The great mass of the readers are outside of New York, and the rural districts are what we have got to go for. They don’t read much in New York; they write, and talk about what they’ve written. Don’t you worry.”
+The rumor of Fulkerson’s connection with the enterprise accompanied many of the paragraphs, and he was able to stay March’s thirst for employment by turning over to him from day to day heaps of the manuscripts which began to pour in from his old syndicate writers, as well as from adventurous volunteers all over the country. With these in hand March began practically to plan the first number, and to concrete a general scheme from the material and the experience they furnished. They had intended to issue the first number with the new year, and if it had been an affair of literature alone, it would have been very easy; but it was the art leg they limped on, as Fulkerson phrased it.
+
+===Chinese===
+
+从外面看，这幅光景自有它的辛酸；他这把年纪作的这样一场试验，不容易辩护，除非站在他掠置这考虑时站的地上——必要之地。
+不过他心里想的是工作多，是自己少；刊物创刊的日子越近，他的操劳越往它一处聚。富尔克森没有定日子，却已经宣布了它，又以天生广告人那股无耻的劲头把宣布铺开。他把报界的关系使到十二分；五花八门的小段文字四处漂流，花样之多，给他那点巧思增光。有几段语气装作不利；批评甚至讥笑这新闻业新尝试所依据的原则。有的替它辩护；有的干脆否认传闻中的原则就是真正的原则。齐上阵造声势。全出自同一副多产的头脑。
+马奇多少有点气煾地注意到，那声势很少落在纽约报界；那里对这桩新事业的提及又轻又冷。富尔克森却说：“别介意，老兄。成全或毁掉这类东西的是整个国家；纽约插不上多少手。要换一出戏，那就不同了。成全或毁掉一出戏的，确实是纽约；可它成全或毁不了一本书，成全或毁不了一份杂志。读者的大头在纽约城外；咱们要抓的是乡区。纽约人不怎么读书；他们写，谈他们写下的东西。你放心。”
+许多段文字附带着富尔克森同这桩事业有瓜葛的传闻；他又得以日复一日把成堆的稿子转给马奇，解他的文渴——稿件开始从他那些旧联合社作家、也从全国四面八方胆大的志愿投稿人那里倾泻而来。手头有了这些，马奇开始实打实地编排创刊号，从材料和经验里凝出一个总体方案。他们本打算随新年出创刊号；倘若单是文字的事，轻而易举；可正如富尔克森的说法，他们瘸的是美术这条腿。
+
+===Original===
+
+They had not merely to deal with the question of specific illustrations for this article or that, but to decide the whole character of their illustrations, and first of all to get a design for a cover which should both ensnare the heedless and captivate the fastidious. These things did not come properly within March’s province﻿—that had been clearly understood﻿—and for a while Fulkerson tried to run the art leg himself. The phrase was again his, but it was simpler to make the phrase than to run the leg. The difficult generation, at once stiff-backed and slippery, with which he had to do in this endeavor, reduced even so buoyant an optimist to despair, and after wasting some valuable weeks in trying to work the artists himself, he determined to get an artist to work them. But what artist? It could not be a man with fixed reputation and a following: he would be too costly, and would have too many enemies among his brethren, even if he would consent to undertake the job. Fulkerson had a man in mind, an artist, too, who would have been the very thing if he had been the thing at all. He had talent enough, and his sort of talent would reach round the whole situation, but, as Fulkerson said, he was as many kinds of an ass as he was kinds of an artist.
+
+===Chinese===
+
+他们不但要解决这篇文章那篇文章配不配插图的问题，还得定他们插图的整个路数；头一件，要弄出一个封面设计，既要勾住粗心的，又要迷住讲究的。这些本不入马奇的职分——这早讲定了；有一阵富尔克森想亲自跑美术这条腿。这话又是他的；可惜造话容易，跑腿难。他在这番努力里打交道的那一代人物——又僵又滑——连这么个轻快的乐天派也给磨没了指望；亲自运动美术家们白费了几个宝贵的礼拜之后，他决意请一位美术家来运动他们。可请哪一位？成名成家带一帮信众的不行：太贵，同道里的冤家也太多，就算肯应承。富尔克森心里有个人，也是干美术的；他要真成，本是不二之选。他才气有；他那路才气罩得住整个局面；可照富尔克森的说法，他是几种美术家，也是几种蠢驴。
+
+## Part Second / 第二部
+===Original===
+
+
+
+===Chinese===
+
+第二部
+
 ### I / 一
 ===Original===
 
@@ -567,131 +2221,6 @@ The widow met him with a welcome neatly marked by resentment; she meant him to f
 “你还不*知道*？可你哪能知道呢？他有一双顶漂亮的眼睛，额前梳着一绺刘海，说起英语来像说着别的什么语言，他叫比顿先生。”
 “他——问起我了？”阿尔玛说，声音恍恍惚惚。她把手搭在楼梯扶手上，一阵轻轻的战栗掠过全身。
 “我不是说了吗？当然问起你了！你要想救那可怜人的命，就赶紧下去；你妈都快把他冻死了。”
-
-### IX / 九
-===Original===
-
-“Ah! hello! hello!” Fulkerson said, in recognition of the Marches. “Regular gathering of the clans. How are you, Mrs. Dryfoos? How do you do, Mrs. Mandel, Miss Christine, Mela, Aunt Hitty, and all the folks? How you wuz?” He shook hands gayly all round, and took a chair next the old lady, whose hand he kept in his own, and left Conrad to introduce Beaton. But he would not let the shadow of Beaton’s solemnity fall upon the company. He began to joke with Mrs. Dryfoos, and to match rheumatisms with her, and he included all the ladies in the range of appropriate pleasantries. “I’ve brought Mr. Beaton along tonight, and I want you to make him feel at home, like you do me, Mrs. Dryfoos. He hasn’t got any rheumatism to speak of; but his parents live in Syracuse, and he’s a kind of an orphan, and we’ve just adopted him down at the office. When you going to bring the young ladies down there, Mrs. Mandel, for a champagne lunch? I will have some hydro-Mela, and Christine it, heigh? How’s that for a little starter? We dropped in at your place a moment, Mrs. March, and gave the young folks a few pointers about their studies. My goodness! it does me good to see a boy like that of yours; business, from the word go; and your girl just scoops *my* youthful affections. She’s a beauty, and I guess she’s good, too. Well, well, what a world it is! Miss Christine, won’t you show Mr. Beaton that seal ring of yours? He knows about such things, and I brought him here to see it as much as anything. It’s an intaglio I brought from the other side,” he explained to Mrs. March, “and I guess you’ll like to look at it. Tried to *give* it to the Dryfoos family, and when I couldn’t, I sold it to ’em. Bound to see it on Miss Christine’s hand somehow! Hold on! Let him see it where it belongs, first!”
-He arrested the girl in the motion she made to take off the ring, and let her have the pleasure of showing her hand to the company with the ring on it. Then he left her to hear the painter’s words about it, which he continued to deliver dissyllabically as he stood with her under a gas-jet, twisting his elastic figure and bending his head over the ring.
-“Well, Mely, child,” Fulkerson went on, with an open travesty of her mother’s habitual address, “and how are *you* getting along? Mrs. Mandel hold you up to the proprieties pretty strictly? Well, that’s right.
-
-===Chinese===
-
-“啊！哈罗！哈罗！”富尔克森认出了马奇一家，招呼道。“正儿八经的全族大聚会啊。您好吗，德赖富斯（Dryfoos）太太？您好，曼德尔（Mandel）太太、克里斯汀（Christine）小姐、米拉（Mela）、希蒂（Hitty）姑妈，各位老少都好？你们都咋样啊？”他兴致勃勃地挨个握手，在那位老太太身旁落了座，一只手始终攥着她的手，把介绍比顿的事留给了康拉德（Conrad）。可他不肯让比顿那副庄严的影子罩住满座宾客。他开始同德赖富斯太太打趣，同她对攀风湿病痛，又把在座的太太小姐全都纳入得体玩笑的射程。“今晚我把比顿先生捎来了，德赖富斯太太，您要让他像待我一样自在。他的风湿病不值一提；可他爹娘住在雪城，他算得上半个孤儿，我们办公室刚把他认养了。曼德尔太太，您几时带两位小姐下楼来，吃一顿香槟午餐？我再点上些汽水米拉，叫香槟克里斯汀——晶萤起来，嘿，怎么样？这一道开胃小菜如何？马奇太太，我们方才上您那儿打了个转，给两个小的功课指点了几手。我的天！瞧见您家那样一个男孩子，我打心眼儿里舒坦；开口第一个词就是生意；您家姑娘更是把我*年轻人*的心一勺舀走了。她是个美人，我猜心眼儿也好。哎呀呀，这世道！克里斯汀小姐，不把您那枚图章戒指给比顿先生瞧瞧？他懂这些玩意儿，我领他来，一半就是为看它。那是一颗凹雕宝石，我从大洋彼岸带回来的，”他向马奇太太解释，“我想您也会乐意看看。我本想*白送*给德赖富斯家，送不出去，就卖给了他们。横竖要看着它戴上克里斯汀小姐的手！慢着！先让它戴在本来的地方给他看！”
-他拦住姑娘摘戒指的动作，让她先享受戴着戒指把一只手展示给满座的乐趣。然后才由她去听画家对它的评点——画家同她站在一盏煤气灯下，扭动着弹性的身躯，俯头端详戒指，评语照旧两个字两个字地往外蹦。
-“那么，米莉，孩子，”富尔克森接着来，公然滑稽地学她母亲的惯常口吻，“*你*过得怎么样？曼德尔太太还逼着你守规矩吧？很好，这就对了。
-
-===Original===
-
-You know you’d be roaming all over the pasture if she didn’t.”
-The girl gurgled out her pleasure in his funning, and everybody took him on his own ground of privileged character. He brought them all together in their friendliness for himself, and before the evening was over he had inspired Mrs. Mandel to have them served with coffee, and had made both the girls feel that they had figured brilliantly in society, and that two young men had been devoted to them.
-“Oh, I think he’s just as lovely as he can live!” said Mela, as she stood a moment with her sister on the scene of her triumph, where the others had left them after the departure of their guests.
-“Who?” asked Christine, deeply. As she glanced down at her ring, her eyes burned with a softened fire. She had allowed Beaton to change it himself from the finger where she had worn it to the finger on which he said she ought to wear it. She did not know whether it was right to let him, but she was glad she had done it.
-“Who? Mr. Fulkerson, goosie-poosie! Not that old stuck-up Mr. Beaton of yours!”
-“He *is* proud,” assented Christine, with a throb of exultation.
-Beaton and Fulkerson went to the Elevated station with the Marches; but the painter said he was going to walk home, and Fulkerson let him go alone.
-“One way is enough for me,” he explained. “When I walk up, I don’t walk down. Bye-bye, my son!” He began talking about Beaton to the Marches as they climbed the station stairs together. “That fellow puzzles me. I don’t know anybody that I have such a desire to kick, and at the same time that I want to flatter up so much. Affect you that way?” he asked of March.
-“Well, as far as the kicking goes, yes.”
-“And how is it with you, Mrs. March?”
-“Oh, I want to flatter him up.”
-“No; really? Why?﻿—Hold on! I’ve got the change.”
-Fulkerson pushed March away from the ticket-office window; and made them his guests, with the inexorable American hospitality, for the ride downtown. “Three!” he said to the ticket-seller; and, when he had walked them before him out on the platform and dropped his tickets into the urn, he persisted in his inquiry, “Why?”
-“Why, because you always want to flatter conceited people, don’t you?” Mrs. March answered, with a laugh.
-“Do you? Yes, I guess you do. You think Beaton is conceited?”
-“Well, *slightly*, Mr. Fulkerson.”
-
-===Chinese===
-
-明摆着，不得她管着，你早满牧场乱跑了。”
-姑娘被他逗得咕咕直乐，人人都按他给自己定下的特权身份接纳他。他把大家在他身上的好感拧成了一股；晚会还没完，他已经撺掇曼德尔太太给他们端上咖啡，还叫两个姑娘都觉得自己在社交场上大放异彩，觉得有两位年轻先生为她们倾倒。
-“哦，我看他真是好得没法再好了！”客人散后，别人都走了，米拉同姐姐在那块得胜的场地上站了一会儿，说。
-“谁？”克里斯汀深沉地问。她垂眼看了看戒指，目光里烧着一团软化的火。她已由着比顿亲手把戒指从原先戴的手指，换到他说的那只该戴的手指上。她不知道让他换对不对，可她庆幸自己这么做了。
-“谁？富尔克森先生呗，傻宝儿！可不是你那位眼高于顶的比顿老爷！”
-“他*是*傲气，”克里斯汀应道，心头得意得一颤。
-比顿和富尔克森陪马奇一家去高架车站；画家却说要步行回家，富尔克森便放他独自走了。
-“一条道对我来说就够了，”他解释。“走上去了，就不走下来。再见，我的孩子！”上车站楼梯时，他同马奇夫妇讲起比顿来。“这家伙叫我犯疑。要说想踹的人，我没见过第二个；可要说想捧的人，又没见过更想捧的。他也这么硌应你？”他问马奇。
-“嗯，要论踹，是的。”
-“那您呢，马奇太太？”
-“哦，我想捧他。”
-“不；真的？为什么？——慢着！我有零钱。”
-富尔克森把马奇从售票窗口挤开，以美国人那股不容分说的好客，请了他们进城的车票。“三张！”他对售票员说；领着他们走到站台，把车票投进票桶之后，仍不依不饶地追问：“为什么？”
-“这还用问，自负的人你老想捧着，不是吗？”马奇太太笑着答。
-“是吗？对，我看是。你们觉得比顿自负？”
-“嗯，*有一点*，富尔克森先生。”
-
-===Original===
-
-“I guess you’re partly right,” said Fulkerson, with a sigh, so unaccountable in its connection that they all laughed.
-“An ideal ‘busted’?” March suggested.
-“No, not that, exactly,” said Fulkerson. “But I had a notion maybe Beaton wasn’t conceited all the time.”
-“Oh!” Mrs. March exulted, “nobody could be so conceited all the time as Mr. Beaton is most of the time. He must have moments of the direst modesty, when he’d be quite flattery-proof.”
-“Yes, that’s what I mean. I guess that’s what makes me want to kick him. He’s left compliments on my hands that no decent man would.”
-“Oh! that’s tragical,” said March.
-“Mr. Fulkerson,” Mrs. March began, with change of subject in her voice, “who *is* Mrs. Mandel?”
-“Who? What do you think of her?” he rejoined. “I’ll tell you about her when we get in the cars. *Look* at that thing! Ain’t it beautiful?”
-They leaned over the track and looked up at the next station, where the train, just starting, throbbed out the flame-shot steam into the white moonlight.
-“The most beautiful thing in New York﻿—the one always and certainly beautiful thing here,” said March; and his wife sighed, “Yes, yes.” She clung to him, and remained rapt by the sight till the train drew near, and then pulled him back in a panic.
-“Well, there ain’t really much to tell about her,” Fulkerson resumed when they were seated in the car. “She’s an invention of mine.”
-“Of yours?” cried Mrs. March.
-“Of course!” exclaimed her husband.
-“Yes﻿—at least in her present capacity. She sent me a story for the syndicate, back in July some time, along about the time I first met old Dryfoos here. It was a little too long for my purpose, and I thought I could explain better how I wanted it cut in a call than I could in a letter. She gave a Brooklyn address, and I went to see her. I found her,” said Fulkerson, with a vague defiance, “a perfect lady. She was living with an aunt over there; and she had seen better days, when she was a girl, and worse ones afterward. I don’t mean to say her husband was a bad fellow; I guess he was pretty good; he was her music-teacher; she met him in Germany, and they got married there, and got through her property before they came over here. Well, she didn’t strike me like a person that could make much headway in literature. Her story was well enough, but it hadn’t much sand in it; kind of﻿—well, academic, you know.
-
-===Chinese===
-
-“我猜你们也对了一半，”富尔克森叹口气说，这声叹气接得没头没脑，大家都笑了。
-“一个理想‘泡汤’了？”马奇提醒道。
-“不，倒也不全是，”富尔克森说。“只是我原有个念头，兴许比顿不是时时刻刻都自负。”
-“哦！”马奇太太得意了，“谁能像比顿先生大部分时间那样，还自负得全天候呢。他一定也有最要命的谦逊时刻，那时他便是刀枪不入的马屁了。”
-“对，我说的就是这个。我猜这就是我想踹他的缘故。他老把恭维话剩在我手里，换个体面人可干不出这个。”
-“哦！这可悲惨了，”马奇说。
-“富尔克森先生，”马奇太太换了话题的口气，“曼德尔太太*到底*是谁？”
-“谁？您看她怎么样？”他反问。“上了车我再讲给您听。*瞧*那个！美不美？”
-他们凭栏俯望线路，眺望下一站：一列火车正启动，把喷着火星的蒸汽悸动着吐进皎白的月光里。
-“这是纽约最美的事物——此地唯一恒定而必然美的事物，”马奇说；他太太叹道：“是啊，是啊。”她偎着他，望得出神，直到火车临近，才慌忙把他拽回来。
-“嗯，她的事其实没什么可讲的，”上了车坐定后，富尔克森接着说。“她是我的一个发明。”
-“您的？”马奇太太叫起来。
-“当然！”她丈夫喊道。
-“是的——至少就她现在的身份而言。七月里的什么时候，大约我刚在这儿认识老德赖富斯那阵子，她给我寄过一篇小说给辛迪加。对我来说稍长了点，我想当面讲怎么删，比写信讲得清。她留的是布鲁克林的地址，我便去见了她。我发现她，”富尔克森带着含糊的挑衅说，“是位十足的淑女。她同一位姑母住在那边；做姑娘时见过好日子，后来又见过坏日子。我不是说她丈夫是坏人；我猜人还不错；他是她的音乐教师；她在德国认识他，两人在那儿结了婚，还没过来就把她的财产折腾光了。反正，她不像能在文学上闯出多大名堂的人。小说写得还过得去，就是没什么沙性；有点儿——嗯，学院派，你懂。
-
-===Original===
-
-I told her so, and she understood, and cried a little; but she did the best she could with the thing, and I took it and syndicated it. She kind of stuck in my mind, and the first time I went to see the Dryfooses﻿—they were stopping at a sort of family hotel then till they could find a house﻿—” Fulkerson broke off altogether, and said, “I don’t know as I know just how the Dryfooses struck you, Mrs. March?”
-“Can’t you imagine?” she answered, with a kindly smile.
-“Yes; but I don’t believe I could guess how they would have struck you last summer when I first saw them. My! oh my! *there* was the native earth for you. Mely is a pretty wild colt now, but you ought to have seen her before she was broken to harness. And Christine? Ever see that black leopard they got up there in the Central Park? That was Christine. Well, I saw what they wanted. They all saw it﻿—nobody is a fool in all directions, and the Dryfooses are in their right senses a good deal of the time. Well, to cut a long story short, I got Mrs. Mandel to take ’em in hand﻿—the old lady as well as the girls. She was a born lady, and always lived like one till she saw Mandel; and that something academic that killed her for a writer was just the very thing for them. She knows the world well enough to know just how much polish they can take on, and she don’t try to put on a bit more. See?”
-“Yes, I can see,” said Mrs. March.
-“Well, she took hold at once, as ready as a hospital-trained nurse; and there ain’t anything readier on *this* planet. She runs the whole concern, socially and economically, takes all the care of housekeeping off the old lady’s hands, and goes round with the girls. By the by, I’m going to take my meals at your widow’s, March, and Conrad’s going to have his lunch there. I’m sick of browsing about.”
-“Mr. March’s *widow*?” said his wife, looking at him with provisional severity.
-“I *have* no widow, Isabel,” he said, “and never expect to have, till I leave you in the enjoyment of my life-insurance. I suppose Fulkerson means the lady with the daughter who wanted to take us to board.”
-“Oh yes. How are they getting on, I do wonder?” Mrs. March asked of Fulkerson.
-“Well, they’ve got one family to board; but it’s a small one. I guess they’ll pull through. They didn’t want to take any day boarders at first, the widow said; I guess they have had to come to it.”
-“Poor things!” sighed Mrs. March.
-
-===Chinese===
-
-我便这么告诉她，她明白，还哭了一小场；可她尽力改好了那篇东西，我收下，发进了辛迪加。她在我心里挂了号。头一回去看德赖富斯一家时——他们那时暂住在一家家庭旅馆里找房子——”富尔克森忽然刹住，说：“我也说不好，德赖富斯家给您的印象到底怎样，马奇太太？”
-“您猜不到吗？”她含笑亲切地答。
-“猜得到；可我去年夏天头一回见他们时他们会给您什么印象，我保准您猜不着。哎呀！我的天！那才叫*本色*的乡土。米莉如今是匹够野的小马驹，可你没见她没上笼头那阵儿。还有克里斯汀？见过中央公园里养的那头黑豹吗？那就是克里斯汀。总之，我看出了他们缺什么。他们自己也看得出——没有人是四面八方的傻子，德赖富斯家大部分时间是神志清明的。长话短说，我请曼德尔太太把他们接手管教——老太太同姑娘们一并管。她是天生的淑女，见到曼德尔之前一直活得像淑女；她身上那股断送她写作生涯的学院气，对他们恰恰是对症的药。她深知世事，深知他们上得了多少亮光，就绝不多上一分。明白？”
-“明白，我明白，”马奇太太说。
-“她一上手就抓住了要害，像受过医院训练的护士一样现成；*这*颗星球上再没有比这更现成的了。她把整个家事一肩挑起，社交、经济一手抓，把家务从老太太手里全卸下来，还陪着姑娘们出门。对了，马奇，我打算在你那位寡妇家搭伙，康拉德也去那儿吃午饭。我到处打游击打腻了。”
-“马奇先生的*寡妇*？”他太太盯着他，暂且摆出严厉。
-“我*没有*寡妇，伊莎贝尔（Isabel），”他说，“在我把人寿保险留给你享用之前，也不打算有。我猜富尔克森指的是那位想招我们搭伙的、带着女儿的太太。”
-“哦，对了。她们如今怎么样了？我真想知道。”马奇太太问富尔克森。
-“嗯，收了一家搭伙的；人少。我看她们撑得过去。起先寡妇说不想收按天搭伙的；我看后来不得不收了。”
-“可怜的人！”马奇太太叹道。
-
-===Original===
-
-“I hope they’ll go back to the country.”
-“Well, I don’t know. When you’ve once tasted New York﻿—You wouldn’t go back to Boston, would you?”
-“Instantly.”
-Fulkerson laughed out a tolerant incredulity.
-
-===Chinese===
-
-“但愿她们回乡下去。”
-“嗯，难说。纽约的滋味一旦尝过——你总不肯回波士顿了吧？”
-“马上就回。”
-富尔克森哈哈大笑，笑出一副宽容的不信。
 
 ### V / 五
 ===Original===
@@ -1313,6 +2842,131 @@ A ring at the door cut short whatever answer he was about to deliver.
 “是富尔克森先生，我猜，”康拉德说。“他说他兴许来。”一听到这位轻快人物的名头，德赖富斯太太心满意足地沉回椅中；一股如释重负的松快仿佛传遍满座。康拉德亲自去开门（那男仆几分钟后才试探着露面），富尔克森欢快的嗓门先于他欢快的人进了屋。
 “啊，你好啊，康拉德？把咱们的朋友比顿先生也带来了，”屋里的人听他说；随后一阵脱大衣的窸窣，只见他叉开双脚、两手叉腰，塞满了门框。
 
+### IX / 九
+===Original===
+
+“Ah! hello! hello!” Fulkerson said, in recognition of the Marches. “Regular gathering of the clans. How are you, Mrs. Dryfoos? How do you do, Mrs. Mandel, Miss Christine, Mela, Aunt Hitty, and all the folks? How you wuz?” He shook hands gayly all round, and took a chair next the old lady, whose hand he kept in his own, and left Conrad to introduce Beaton. But he would not let the shadow of Beaton’s solemnity fall upon the company. He began to joke with Mrs. Dryfoos, and to match rheumatisms with her, and he included all the ladies in the range of appropriate pleasantries. “I’ve brought Mr. Beaton along tonight, and I want you to make him feel at home, like you do me, Mrs. Dryfoos. He hasn’t got any rheumatism to speak of; but his parents live in Syracuse, and he’s a kind of an orphan, and we’ve just adopted him down at the office. When you going to bring the young ladies down there, Mrs. Mandel, for a champagne lunch? I will have some hydro-Mela, and Christine it, heigh? How’s that for a little starter? We dropped in at your place a moment, Mrs. March, and gave the young folks a few pointers about their studies. My goodness! it does me good to see a boy like that of yours; business, from the word go; and your girl just scoops *my* youthful affections. She’s a beauty, and I guess she’s good, too. Well, well, what a world it is! Miss Christine, won’t you show Mr. Beaton that seal ring of yours? He knows about such things, and I brought him here to see it as much as anything. It’s an intaglio I brought from the other side,” he explained to Mrs. March, “and I guess you’ll like to look at it. Tried to *give* it to the Dryfoos family, and when I couldn’t, I sold it to ’em. Bound to see it on Miss Christine’s hand somehow! Hold on! Let him see it where it belongs, first!”
+He arrested the girl in the motion she made to take off the ring, and let her have the pleasure of showing her hand to the company with the ring on it. Then he left her to hear the painter’s words about it, which he continued to deliver dissyllabically as he stood with her under a gas-jet, twisting his elastic figure and bending his head over the ring.
+“Well, Mely, child,” Fulkerson went on, with an open travesty of her mother’s habitual address, “and how are *you* getting along? Mrs. Mandel hold you up to the proprieties pretty strictly? Well, that’s right.
+
+===Chinese===
+
+“啊！哈罗！哈罗！”富尔克森认出了马奇一家，招呼道。“正儿八经的全族大聚会啊。您好吗，德赖富斯（Dryfoos）太太？您好，曼德尔（Mandel）太太、克里斯汀（Christine）小姐、米拉（Mela）、希蒂（Hitty）姑妈，各位老少都好？你们都咋样啊？”他兴致勃勃地挨个握手，在那位老太太身旁落了座，一只手始终攥着她的手，把介绍比顿的事留给了康拉德（Conrad）。可他不肯让比顿那副庄严的影子罩住满座宾客。他开始同德赖富斯太太打趣，同她对攀风湿病痛，又把在座的太太小姐全都纳入得体玩笑的射程。“今晚我把比顿先生捎来了，德赖富斯太太，您要让他像待我一样自在。他的风湿病不值一提；可他爹娘住在雪城，他算得上半个孤儿，我们办公室刚把他认养了。曼德尔太太，您几时带两位小姐下楼来，吃一顿香槟午餐？我再点上些汽水米拉，叫香槟克里斯汀——晶萤起来，嘿，怎么样？这一道开胃小菜如何？马奇太太，我们方才上您那儿打了个转，给两个小的功课指点了几手。我的天！瞧见您家那样一个男孩子，我打心眼儿里舒坦；开口第一个词就是生意；您家姑娘更是把我*年轻人*的心一勺舀走了。她是个美人，我猜心眼儿也好。哎呀呀，这世道！克里斯汀小姐，不把您那枚图章戒指给比顿先生瞧瞧？他懂这些玩意儿，我领他来，一半就是为看它。那是一颗凹雕宝石，我从大洋彼岸带回来的，”他向马奇太太解释，“我想您也会乐意看看。我本想*白送*给德赖富斯家，送不出去，就卖给了他们。横竖要看着它戴上克里斯汀小姐的手！慢着！先让它戴在本来的地方给他看！”
+他拦住姑娘摘戒指的动作，让她先享受戴着戒指把一只手展示给满座的乐趣。然后才由她去听画家对它的评点——画家同她站在一盏煤气灯下，扭动着弹性的身躯，俯头端详戒指，评语照旧两个字两个字地往外蹦。
+“那么，米莉，孩子，”富尔克森接着来，公然滑稽地学她母亲的惯常口吻，“*你*过得怎么样？曼德尔太太还逼着你守规矩吧？很好，这就对了。
+
+===Original===
+
+You know you’d be roaming all over the pasture if she didn’t.”
+The girl gurgled out her pleasure in his funning, and everybody took him on his own ground of privileged character. He brought them all together in their friendliness for himself, and before the evening was over he had inspired Mrs. Mandel to have them served with coffee, and had made both the girls feel that they had figured brilliantly in society, and that two young men had been devoted to them.
+“Oh, I think he’s just as lovely as he can live!” said Mela, as she stood a moment with her sister on the scene of her triumph, where the others had left them after the departure of their guests.
+“Who?” asked Christine, deeply. As she glanced down at her ring, her eyes burned with a softened fire. She had allowed Beaton to change it himself from the finger where she had worn it to the finger on which he said she ought to wear it. She did not know whether it was right to let him, but she was glad she had done it.
+“Who? Mr. Fulkerson, goosie-poosie! Not that old stuck-up Mr. Beaton of yours!”
+“He *is* proud,” assented Christine, with a throb of exultation.
+Beaton and Fulkerson went to the Elevated station with the Marches; but the painter said he was going to walk home, and Fulkerson let him go alone.
+“One way is enough for me,” he explained. “When I walk up, I don’t walk down. Bye-bye, my son!” He began talking about Beaton to the Marches as they climbed the station stairs together. “That fellow puzzles me. I don’t know anybody that I have such a desire to kick, and at the same time that I want to flatter up so much. Affect you that way?” he asked of March.
+“Well, as far as the kicking goes, yes.”
+“And how is it with you, Mrs. March?”
+“Oh, I want to flatter him up.”
+“No; really? Why?﻿—Hold on! I’ve got the change.”
+Fulkerson pushed March away from the ticket-office window; and made them his guests, with the inexorable American hospitality, for the ride downtown. “Three!” he said to the ticket-seller; and, when he had walked them before him out on the platform and dropped his tickets into the urn, he persisted in his inquiry, “Why?”
+“Why, because you always want to flatter conceited people, don’t you?” Mrs. March answered, with a laugh.
+“Do you? Yes, I guess you do. You think Beaton is conceited?”
+“Well, *slightly*, Mr. Fulkerson.”
+
+===Chinese===
+
+明摆着，不得她管着，你早满牧场乱跑了。”
+姑娘被他逗得咕咕直乐，人人都按他给自己定下的特权身份接纳他。他把大家在他身上的好感拧成了一股；晚会还没完，他已经撺掇曼德尔太太给他们端上咖啡，还叫两个姑娘都觉得自己在社交场上大放异彩，觉得有两位年轻先生为她们倾倒。
+“哦，我看他真是好得没法再好了！”客人散后，别人都走了，米拉同姐姐在那块得胜的场地上站了一会儿，说。
+“谁？”克里斯汀深沉地问。她垂眼看了看戒指，目光里烧着一团软化的火。她已由着比顿亲手把戒指从原先戴的手指，换到他说的那只该戴的手指上。她不知道让他换对不对，可她庆幸自己这么做了。
+“谁？富尔克森先生呗，傻宝儿！可不是你那位眼高于顶的比顿老爷！”
+“他*是*傲气，”克里斯汀应道，心头得意得一颤。
+比顿和富尔克森陪马奇一家去高架车站；画家却说要步行回家，富尔克森便放他独自走了。
+“一条道对我来说就够了，”他解释。“走上去了，就不走下来。再见，我的孩子！”上车站楼梯时，他同马奇夫妇讲起比顿来。“这家伙叫我犯疑。要说想踹的人，我没见过第二个；可要说想捧的人，又没见过更想捧的。他也这么硌应你？”他问马奇。
+“嗯，要论踹，是的。”
+“那您呢，马奇太太？”
+“哦，我想捧他。”
+“不；真的？为什么？——慢着！我有零钱。”
+富尔克森把马奇从售票窗口挤开，以美国人那股不容分说的好客，请了他们进城的车票。“三张！”他对售票员说；领着他们走到站台，把车票投进票桶之后，仍不依不饶地追问：“为什么？”
+“这还用问，自负的人你老想捧着，不是吗？”马奇太太笑着答。
+“是吗？对，我看是。你们觉得比顿自负？”
+“嗯，*有一点*，富尔克森先生。”
+
+===Original===
+
+“I guess you’re partly right,” said Fulkerson, with a sigh, so unaccountable in its connection that they all laughed.
+“An ideal ‘busted’?” March suggested.
+“No, not that, exactly,” said Fulkerson. “But I had a notion maybe Beaton wasn’t conceited all the time.”
+“Oh!” Mrs. March exulted, “nobody could be so conceited all the time as Mr. Beaton is most of the time. He must have moments of the direst modesty, when he’d be quite flattery-proof.”
+“Yes, that’s what I mean. I guess that’s what makes me want to kick him. He’s left compliments on my hands that no decent man would.”
+“Oh! that’s tragical,” said March.
+“Mr. Fulkerson,” Mrs. March began, with change of subject in her voice, “who *is* Mrs. Mandel?”
+“Who? What do you think of her?” he rejoined. “I’ll tell you about her when we get in the cars. *Look* at that thing! Ain’t it beautiful?”
+They leaned over the track and looked up at the next station, where the train, just starting, throbbed out the flame-shot steam into the white moonlight.
+“The most beautiful thing in New York﻿—the one always and certainly beautiful thing here,” said March; and his wife sighed, “Yes, yes.” She clung to him, and remained rapt by the sight till the train drew near, and then pulled him back in a panic.
+“Well, there ain’t really much to tell about her,” Fulkerson resumed when they were seated in the car. “She’s an invention of mine.”
+“Of yours?” cried Mrs. March.
+“Of course!” exclaimed her husband.
+“Yes﻿—at least in her present capacity. She sent me a story for the syndicate, back in July some time, along about the time I first met old Dryfoos here. It was a little too long for my purpose, and I thought I could explain better how I wanted it cut in a call than I could in a letter. She gave a Brooklyn address, and I went to see her. I found her,” said Fulkerson, with a vague defiance, “a perfect lady. She was living with an aunt over there; and she had seen better days, when she was a girl, and worse ones afterward. I don’t mean to say her husband was a bad fellow; I guess he was pretty good; he was her music-teacher; she met him in Germany, and they got married there, and got through her property before they came over here. Well, she didn’t strike me like a person that could make much headway in literature. Her story was well enough, but it hadn’t much sand in it; kind of﻿—well, academic, you know.
+
+===Chinese===
+
+“我猜你们也对了一半，”富尔克森叹口气说，这声叹气接得没头没脑，大家都笑了。
+“一个理想‘泡汤’了？”马奇提醒道。
+“不，倒也不全是，”富尔克森说。“只是我原有个念头，兴许比顿不是时时刻刻都自负。”
+“哦！”马奇太太得意了，“谁能像比顿先生大部分时间那样，还自负得全天候呢。他一定也有最要命的谦逊时刻，那时他便是刀枪不入的马屁了。”
+“对，我说的就是这个。我猜这就是我想踹他的缘故。他老把恭维话剩在我手里，换个体面人可干不出这个。”
+“哦！这可悲惨了，”马奇说。
+“富尔克森先生，”马奇太太换了话题的口气，“曼德尔太太*到底*是谁？”
+“谁？您看她怎么样？”他反问。“上了车我再讲给您听。*瞧*那个！美不美？”
+他们凭栏俯望线路，眺望下一站：一列火车正启动，把喷着火星的蒸汽悸动着吐进皎白的月光里。
+“这是纽约最美的事物——此地唯一恒定而必然美的事物，”马奇说；他太太叹道：“是啊，是啊。”她偎着他，望得出神，直到火车临近，才慌忙把他拽回来。
+“嗯，她的事其实没什么可讲的，”上了车坐定后，富尔克森接着说。“她是我的一个发明。”
+“您的？”马奇太太叫起来。
+“当然！”她丈夫喊道。
+“是的——至少就她现在的身份而言。七月里的什么时候，大约我刚在这儿认识老德赖富斯那阵子，她给我寄过一篇小说给辛迪加。对我来说稍长了点，我想当面讲怎么删，比写信讲得清。她留的是布鲁克林的地址，我便去见了她。我发现她，”富尔克森带着含糊的挑衅说，“是位十足的淑女。她同一位姑母住在那边；做姑娘时见过好日子，后来又见过坏日子。我不是说她丈夫是坏人；我猜人还不错；他是她的音乐教师；她在德国认识他，两人在那儿结了婚，还没过来就把她的财产折腾光了。反正，她不像能在文学上闯出多大名堂的人。小说写得还过得去，就是没什么沙性；有点儿——嗯，学院派，你懂。
+
+===Original===
+
+I told her so, and she understood, and cried a little; but she did the best she could with the thing, and I took it and syndicated it. She kind of stuck in my mind, and the first time I went to see the Dryfooses﻿—they were stopping at a sort of family hotel then till they could find a house﻿—” Fulkerson broke off altogether, and said, “I don’t know as I know just how the Dryfooses struck you, Mrs. March?”
+“Can’t you imagine?” she answered, with a kindly smile.
+“Yes; but I don’t believe I could guess how they would have struck you last summer when I first saw them. My! oh my! *there* was the native earth for you. Mely is a pretty wild colt now, but you ought to have seen her before she was broken to harness. And Christine? Ever see that black leopard they got up there in the Central Park? That was Christine. Well, I saw what they wanted. They all saw it﻿—nobody is a fool in all directions, and the Dryfooses are in their right senses a good deal of the time. Well, to cut a long story short, I got Mrs. Mandel to take ’em in hand﻿—the old lady as well as the girls. She was a born lady, and always lived like one till she saw Mandel; and that something academic that killed her for a writer was just the very thing for them. She knows the world well enough to know just how much polish they can take on, and she don’t try to put on a bit more. See?”
+“Yes, I can see,” said Mrs. March.
+“Well, she took hold at once, as ready as a hospital-trained nurse; and there ain’t anything readier on *this* planet. She runs the whole concern, socially and economically, takes all the care of housekeeping off the old lady’s hands, and goes round with the girls. By the by, I’m going to take my meals at your widow’s, March, and Conrad’s going to have his lunch there. I’m sick of browsing about.”
+“Mr. March’s *widow*?” said his wife, looking at him with provisional severity.
+“I *have* no widow, Isabel,” he said, “and never expect to have, till I leave you in the enjoyment of my life-insurance. I suppose Fulkerson means the lady with the daughter who wanted to take us to board.”
+“Oh yes. How are they getting on, I do wonder?” Mrs. March asked of Fulkerson.
+“Well, they’ve got one family to board; but it’s a small one. I guess they’ll pull through. They didn’t want to take any day boarders at first, the widow said; I guess they have had to come to it.”
+“Poor things!” sighed Mrs. March.
+
+===Chinese===
+
+我便这么告诉她，她明白，还哭了一小场；可她尽力改好了那篇东西，我收下，发进了辛迪加。她在我心里挂了号。头一回去看德赖富斯一家时——他们那时暂住在一家家庭旅馆里找房子——”富尔克森忽然刹住，说：“我也说不好，德赖富斯家给您的印象到底怎样，马奇太太？”
+“您猜不到吗？”她含笑亲切地答。
+“猜得到；可我去年夏天头一回见他们时他们会给您什么印象，我保准您猜不着。哎呀！我的天！那才叫*本色*的乡土。米莉如今是匹够野的小马驹，可你没见她没上笼头那阵儿。还有克里斯汀？见过中央公园里养的那头黑豹吗？那就是克里斯汀。总之，我看出了他们缺什么。他们自己也看得出——没有人是四面八方的傻子，德赖富斯家大部分时间是神志清明的。长话短说，我请曼德尔太太把他们接手管教——老太太同姑娘们一并管。她是天生的淑女，见到曼德尔之前一直活得像淑女；她身上那股断送她写作生涯的学院气，对他们恰恰是对症的药。她深知世事，深知他们上得了多少亮光，就绝不多上一分。明白？”
+“明白，我明白，”马奇太太说。
+“她一上手就抓住了要害，像受过医院训练的护士一样现成；*这*颗星球上再没有比这更现成的了。她把整个家事一肩挑起，社交、经济一手抓，把家务从老太太手里全卸下来，还陪着姑娘们出门。对了，马奇，我打算在你那位寡妇家搭伙，康拉德也去那儿吃午饭。我到处打游击打腻了。”
+“马奇先生的*寡妇*？”他太太盯着他，暂且摆出严厉。
+“我*没有*寡妇，伊莎贝尔（Isabel），”他说，“在我把人寿保险留给你享用之前，也不打算有。我猜富尔克森指的是那位想招我们搭伙的、带着女儿的太太。”
+“哦，对了。她们如今怎么样了？我真想知道。”马奇太太问富尔克森。
+“嗯，收了一家搭伙的；人少。我看她们撑得过去。起先寡妇说不想收按天搭伙的；我看后来不得不收了。”
+“可怜的人！”马奇太太叹道。
+
+===Original===
+
+“I hope they’ll go back to the country.”
+“Well, I don’t know. When you’ve once tasted New York﻿—You wouldn’t go back to Boston, would you?”
+“Instantly.”
+Fulkerson laughed out a tolerant incredulity.
+
+===Chinese===
+
+“但愿她们回乡下去。”
+“嗯，难说。纽约的滋味一旦尝过——你总不肯回波士顿了吧？”
+“马上就回。”
+富尔克森哈哈大笑，笑出一副宽容的不信。
+
 ### X / 十
 ===Original===
 
@@ -1820,389 +3474,388 @@ Lindau smiled grimly. “You think zo? I wouldn’t moch like to drost ’em. I�
 ### XIII / 十三
 ===Original===
 
-The course of public events carried Beaton’s private affairs beyond the reach of his simple first intention to renounce his connection with *Every Other Week*. In fact, this was not perhaps so simple as it seemed, and long before it could be put in effect it appeared still simpler to do nothing about the matter﻿—to remain passive and leave the initiative to Dryfoos, to maintain the dignity of unconsciousness and let recognition of any change in the situation come from those who had caused the change. After all, it was rather absurd to propose making a purely personal question the pivot on which his relations with *Every Other Week* turned. He took a hint from March’s position and decided that he did not know Dryfoos in these relations; he knew only Fulkerson, who had certainly had nothing to do with Mrs. Mandel’s asking his intentions. As he reflected upon this he became less eager to look Fulkerson up and make the magazine a partner of his own sufferings. This was the soberer mood to which Beaton trusted that night even before he slept, and he awoke fully confirmed in it. As he examined the offence done him in the cold light of day, he perceived that it had not come either from Mrs. Mandel, who was visibly the faltering and unwilling instrument of it, or from Christine, who was altogether ignorant of it, but from Dryfoos, whom he could not hurt by giving up his place. He could only punish Fulkerson by that, and Fulkerson was innocent. Justice and interest alike dictated the passive course to which Beaton inclined; and he reflected that he might safely leave the punishment of Dryfoos to Christine, who would find out what had happened, and would be able to take care of herself in any encounter of tempers with her father.
-Beaton did not go to the office during the week that followed upon this conclusion; but they were used there to these sudden absences of his, and, as his work for the time was in train, nothing was made of his staying away, except the sarcastic comment which the thought of him was apt to excite in the literary department. He no longer came so much to the Leightons, and Fulkerson was in no state of mind to miss anyone there except Miss Woodburn, whom he never missed.
+March went away thinking of what Lindau had said, but not for the impersonal significance of his words so much as for the light they cast upon Lindau himself. He thought the words violent enough, but in connection with what he remembered of the cheery, poetic, hopeful idealist, they were even more curious than lamentable. In his own life of comfortable reverie he had never heard anyone talk so before, but he had read something of the kind now and then in blatant labor newspapers which he had accidentally fallen in with, and once at a strikers’ meeting he had heard rich people denounced with the same frenzy. He had made his own reflections upon the tastelessness of the rhetoric, and the obvious buncombe of the motive, and he had not taken the matter seriously.
+He could not doubt Lindau’s sincerity, and he wondered how he came to that way of thinking. From his experience of himself he accounted for a prevailing literary quality in it; he decided it to be from Lindau’s reading and feeling rather than his reflection. That was the notion he formed of some things he had met with in Ruskin to much the same effect; he regarded them with amusement as the chimeras of a rhetorician run away with by his phrases.
+But as to Lindau, the chief thing in his mind was a conception of the droll irony of a situation in which so fervid a hater of millionaires should be working, indirectly at least, for the prosperity of a man like Dryfoos, who, as March understood, had got his money together out of every gambler’s chance in speculation, and all a schemer’s thrift from the error and need of others. The situation was not more incongruous, however, than all the rest of the *Every Other Week* affair. It seemed to him that there were no crazy fortuities that had not tended to its existence, and as time went on, and the day drew near for the issue of the first number, the sense of this intensified till the whole lost at moments the quality of a waking fact, and came to be rather a fantastic fiction of sleep.
+Yet the heterogeneous forces did cooperate to a reality which March could not deny, at least in their presence, and the first number was representative of all their nebulous intentions in a tangible form.
 
 ===Chinese===
 
-公共事件的进程，把比顿的私事卷到了他那个简单初愿够不着的地方——那初愿是同《隔周》一刀两断。其实这初愿也未必像看上去那么简单；远在它付诸实行之前，就显出更简单的办法是对此事不闻不问——保持被动，把主动权留给德赖富斯，端起浑然不觉的架子，等承认局势变化的话从造成变化的人嘴里说出来。毕竟，拿一个纯然私人的问题，做自己同《隔周》关系的枢轴，也实在荒唐。他学马奇的步数，认定在这些关系里他并不认识德赖富斯；他只认得富尔克森，而曼德尔太太那次问他的意向，富尔克森显然没份。这么一想，他寻富尔克森对质、把杂志拉来做自己委屈合伙人的那股热劲便退了。当晚临睡之前，比顿信托的已是这剂较清醒的心境；一觉醒来，更笃定了。白昼的冷光下再检验那桩对他施下的冒犯，他看出它既不出自曼德尔太太——她分明只是个迟疑不情愿的工具——也不出自克里斯汀——她全然不知情——而是出自德赖富斯，而辞掉职位伤不着德赖富斯分毫。那样只能罚到富尔克森，富尔克森却是无辜的。公道和利害一致替比顿指了被动这条路；他又想，惩罚德赖富斯的事尽管放心留给克里斯汀，她自会打听出原委，同她父亲斗起气来，也自保有余。
-这一结论过后的一星期，比顿没去办公室；可那边惯了他这种说走就走，好在他的活计一时都在轨道上，谁也没拿他缺席做文章，只有文字部里想起他来惯要冒出的那几句挖苦。他去莱顿家也少了；富尔克森那副心绪，在那儿除了伍德伯恩小姐——她是他从来不会错过的人——谁的缺席都不觉得。
+马奇一路走着，想的却是林道方才的话——不是那话本身有什么客观分量，而是它照出的林道这个人。他觉得那些话够激烈了；可是联想到他记忆里那个快活、诗意、满怀希望的理想主义者，它们便比可悲更古怪。在他自己那安逸遐想的一生里，他从没听谁这样讲过话；可他偶然撞见的那些喧嚣的劳工报纸上，时不时读到过这一路；还有一回，在一个罢工者的集会上，他听人用同样狂热的腔调痛骂过富人。他当时自己评点过那修辞的无味和动机的招摇，并没有认真看待。
+他不能怀疑林道的真诚；他纳闷他是怎么走到这一路思想上来的。凭他对自己的了解，他把这归到林道身上那股流行的文学气质上；他断定这来自林道的读与感，不是来自他的思。他对罗斯金那里遇到的某些同一路文字，也是这样看的；他把它们当笑谈，当作修辞家被自己的句子带跑了的奇想。
+至于林道，他心里主要的，是对一个局面滑稽反讽的领会：这样一位对百万富翁恨得滚烫的人，竟在——至少间接地——给德赖富斯这种人的兴旺出力；据马奇的了解，此人的钱是投机场上赌徒的每一分运气，加敛财者从旁人的过失与匮乏里刮来的每一分精明，凑起来的。其实，这局面也不比《隔周刊》其余的一切更拧。他觉得，世上一切疯癲的偶然，仿佛都在合力促成它的存在；随着创刊号问世的日子临近，这份感觉愈演愈烈，以致那整个事业时时失掉醒着的事实这层性质，倒像一场睡梦里的荒诞 fiction。
+但这些七拼八凑的力量，确实合作出一件马奇无从否认的现实——至少当着它们的面无从否认；创刊号把他们一片混沌的意图，有形有体地代表了。
 
 ===Original===
 
-Beaton was left, then, unmolestedly awaiting the course of destiny, when he read in the morning paper, over his coffee at Maroni’s, the deeply scare-headed story of Conrad’s death and the clubbing of Lindau. He probably cared as little for either of them as any man that ever saw them; but he felt a shock, if not a pang, at Conrad’s fate, so out of keeping with his life and character. He did not know what to do; and he did nothing. He was not asked to the funeral, but he had not expected that, and, when Fulkerson brought him notice that Lindau was also to be buried from Dryfoos’s house, it was without his usual sullen vindictiveness that he kept away. In his sort, and as much as a man could who was necessarily so much taken up with himself, he was sorry for Conrad’s father; Beaton had a peculiar tenderness for his own father, and he imagined how his father would feel if it were he who had been killed in Conrad’s place, as it might very well have been; he sympathized with himself in view of the possibility; and for once they were mistaken who thought him indifferent and merely brutal in his failure to appear at Lindau’s obsequies.
-He would really have gone if he had known how to reconcile his presence in that house with the terms of his effective banishment from it; and he was rather forgivingly finding himself wronged in the situation, when Dryfoos knocked at the studio door the morning after Lindau’s funeral. Beaton roared out, “Come in!” as he always did to a knock if he had not a model; if he had a model he set the door slightly ajar, and with his palette on his thumb frowned at his visitor and told him he could not come in. Dryfoos fumbled about for the knob in the dim passageway outside, and Beaton, who had experience of people’s difficulties with it, suddenly jerked the door open. The two men stood confronted, and at first sight of each other their quiescent dislike revived. Each would have been willing to turn away from the other, but that was not possible. Beaton snorted some sort of inarticulate salutation, which Dryfoos did not try to return; he asked if he could see him alone for a minute or two, and Beaton bade him come in, and swept some paint-blotched rags from the chair which he told him to take.
+As a result, it was so respectable that March began to respect these intentions, began to respect himself for combining and embodying them in the volume which appealed to him with a novel fascination, when the first advance copy was laid upon his desk. Every detail of it was tiresomely familiar already, but the whole had a fresh interest now. He now saw how extremely fit and effective Miss Leighton’s decorative design for the cover was, printed in black and brick-red on the delicate gray tone of the paper. It was at once attractive and refined, and he credited Beaton with quite all he merited in working it over to the actual shape. The touch and the taste of the art editor were present throughout the number. As Fulkerson said, Beaton had caught on with the delicacy of a hummingbird and the tenacity of a bulldog to the virtues of their illustrative process, and had worked it for all it was worth. There were seven papers in the number, and a poem on the last page of the cover, and he had found some graphic comment for each. It was a larger proportion than would afterward be allowed, but for once in a way it was allowed. Fulkerson said they could not expect to get their money back on that first number, anyway. Seven of the illustrations were Beaton’s; two or three he got from practised hands; the rest were the work of unknown people which he had suggested, and then related and adapted with unfailing ingenuity to the different papers. He handled the illustrations with such sympathy as not to destroy their individual quality, and that indefinable charm which comes from good amateur work in whatever art. He rescued them from their weaknesses and errors, while he left in them the evidence of the pleasure with which a clever young man, or a sensitive girl, or a refined woman had done them. Inevitably from his manipulation, however, the art of the number acquired homogeneity, and there was nothing casual in its appearance. The result, March eagerly owned, was better than the literary result, and he foresaw that the number would be sold and praised chiefly for its pictures. Yet he was not ashamed of the literature, and he indulged his admiration of it the more freely because he had not only not written it, but in a way had not edited it.
 
 ===Chinese===
 
-就这样，比顿安安静静等候命运的行程，一天早晨，在马罗尼喝咖啡时，他从晨报上读到康拉德之死和林道挨警棍的报道，通栏大标题，惊心动魄。世人里头，他对这两个的关切，恐怕抵不上任何一个见过他们的人；可康拉德的下场同他的生活和品性那样不相称，他感到一阵震荡，若说不上剧痛。他不知道该做什么；他什么也没做。葬礼没有请他，他也本没指望；待富尔克森捎话来，说林道也要从德赖富斯家出殡，他避而不去，倒也不带他惯常那种阴沉的记恨。就他那一类人、就一个势必满心是自己的人来说，他算替康拉克的父亲难过的；比顿对自己的父亲有一份特别的柔情，他把康拉德的位置换上自己，想象父亲会怎样——这本很可能落到他头上的；他为自己的这一可能唏嘘了一回。只这一回，那些以为他冷漠、以为他不到林道丧礼上露面纯属狠心的人，是看错了他。
-其实他真会去的，只要他知道怎样把在那座宅子里露面，同他被实际驱逐出门的条款调和起来；他正宽宏地觉得自己才是这场面里受屈的一方，林道下葬后的第二天早晨，德赖富斯敲响了画室的门。比顿吼一声「进来！」——没有模特的时候，有人敲门他向来这样吼；有模特时，他把门虚掩一道缝，拇指上托着调色板，皱眉冲来客说他不能进。德赖富斯在外头昏暗的过道里摸门把，比顿深知人们在这个门把上的难处，猛地拉开门。两个男人对面而立，一照眼，彼此蛰伏的厌恶都醒了。谁都愿意转身避开，可办不到。比顿哼了哼，算是含混的招呼，德赖富斯没有回礼的意思；他问能不能单独谈一两分钟，比顿让他进来，把他让给他的椅子上那几块沾颜料的破布一拂。
+结果，它体面得叫马奇开始敬重起这些意图，开始敬重起自己——是他把它们调和、缩成了这一卷；第一本样书摆上他书桌时，它以一股新鲜的魔力打动他。它的每一细节早已熟得发腻，可整体此刻有了新的兴味。他这才看出莱顿小姐的封面装饰设计何等妥帖、何等有力：黑和砖红两色，印在纸张细腻的灰调上。它既惹眼又雅致；比顿把它修到如今的实际形状，功劳马奇一分不短地记了。美术编辑的手感与趣味贯穿全册。正如富尔克森所说，比顿以蜂鸟的精微和猛犬的执拗，一下咬住了他们这套插图工艺的长处，把它榨了个够。全册七篇文章加封面末页一首诗，他给每一篇都寻到了图像的注脚。比例之高，日后不会再容许；可破例一回收了。富尔克森说，创刊号反正别指望收回本钱。七幅插图出自比顿之手；两三幅来自熟练的名手；余下是些无名者的作品——他出的主意，再以从不失手的巧思把它们同各篇文章缀配、调合。他处理这些插图，带着那样一种体贴，不曾毁掉它们各自的品性，也没有毁掉那说不出的魅力——好的业余作品在任何一门艺术里都带的那股魅力。他把它们从孱弱和差错里救出来，又留住了其中的凭证：一个聪明的小伙子，或一个敏感的姑娘，或一位娴雅的太太，做它们时怀着的那份欢喜。然而经他这一番摆布，全册的美术获得了浑然一体的性质，外观上再没有一处是随意的。这个结果，马奇热切地认账，比文字的结果还好；他预见到这一期主要将因画卖出去、受称赞。可他也并不为文字害臊；他放任自己对它的赞赏，格外自由——因为他不但没有写它，某种意义上也没有编它。
 
 ===Original===
 
-He noticed, as the old man sank tremulously into it, that his movement was like that of his own father, and also that he looked very much like Christine. Dryfoos folded his hands tremulously on the top of his horn-handled stick, and he was rather finely haggard, with the dark hollows round his black eyes and the fall of the muscles on either side of his chin. He had forgotten to take his soft, wide-brimmed hat off; and Beaton felt a desire to sketch him just as he sat.
-Dryfoos suddenly pulled himself together from the dreary absence into which he fell at first. “Young man,” he began, “maybe I’ve come here on a fool’s errand,” and Beaton rather fancied that beginning.
-But it embarrassed him a little, and he said, with a shy glance aside, “I don’t know what you mean.”
-“I reckon,” Dryfoos answered, quietly, “you got your notion, though. I set that woman on to speak to you the way she done. But if there was anything wrong in the way she spoke, or if you didn’t feel like she had any right to question you up as if we suspected you of anything mean, I want you to say so.”
-Beaton said nothing, and the old man went on.
-“I ain’t very well up in the ways of the world, and I don’t pretend to be. All I want is to be fair and square with everybody. I’ve made mistakes, though, in my time﻿—” He stopped, and Beaton was not proof against the misery of his face, which was twisted as with some strong physical ache. “I don’t know as I want to make any more, if I can help it. I don’t know but what you had a right to keep on comin’, and if you had I want you to say so. Don’t you be afraid but what I’ll take it in the right way. I don’t want to take advantage of anybody, and I don’t ask you to say any more than that.”
-Beaton did not find the humiliation of the man who had humiliated him so sweet as he could have fancied it might be. He knew how it had come about, and that it was an effect of love for his child; it did not matter by what ungracious means she had brought him to know that he loved her better than his own will, that his wish for her happiness was stronger than his pride; it was enough that he was now somehow brought to give proof of it. Beaton could not be aware of all that dark coil of circumstance through which Dryfoos’s present action evolved itself; the worst of this was buried in the secret of the old man’s heart, a worm of perpetual torment.
+To be sure, he had chosen all the material, but he had not voluntarily put it all together for that number; it had largely put itself together, as every number of every magazine does, and as it seems more and more to do, in the experience of every editor. There had to be, of course, a story, and then a sketch of travel. There was a literary essay and a social essay; there was a dramatic trifle, very gay, very light; there was a dashing criticism on the new pictures, the new plays, the new books, the new fashions; and then there was the translation of a bit of vivid Russian realism, which the editor owed to Lindau’s exploration of the foreign periodicals left with him; Lindau was himself a romanticist of the Victor Hugo sort, but he said this fragment of Dostoyevsky was good of its kind. The poem was a bit of society verse, with a backward look into simpler and wholesomer experiences.
+Fulkerson was extremely proud of the number; but he said it was too good﻿—too good from every point of view. The cover was too good, and the paper was too good, and that device of rough edges, which got over the objection to uncut leaves while it secured their aesthetic effect, was a thing that he trembled for, though he rejoiced in it as a stroke of the highest genius. It had come from Beaton at the last moment, as a compromise, when the problem of the vulgar croppiness of cut leaves and the unpopularity of uncut leaves seemed to have no solution but suicide. Fulkerson was still morally crawling round on his hands and knees, as he said, in abject gratitude at Beaton’s feet, though he had his qualms, his questions; and he declared that Beaton was the most inspired ass since Balaam’s. “We’re all asses, of course,” he admitted, in semi-apology to March; “but we’re no such asses as Beaton.” He said that if the tasteful decorativeness of the thing did not kill it with the public outright, its literary excellence would give it the finishing stroke. Perhaps that might be overlooked in the impression of novelty which a first number would give, but it must never happen again. He implored March to promise that it should never happen again; he said their only hope was in the immediate cheapening of the whole affair. It was bad enough to give the public too much quantity for their money, but to throw in such quality as that was simply ruinous; it must be stopped.
 
 ===Chinese===
 
-老人颤巍巍坐下去，他注意到那动作同自己父亲的一个样；还注意到他长得很像克里斯汀。德赖富斯把双手颤巍巍拢在角质手杖头上，形容枯槁得颇为威严，黑眼睛四围着黑眼圈，下巴两侧的肌肉都塌了。软边的宽檐帽忘了摘；比顿起了一股冲动，想照他此刻这副坐相画下来。
-德赖富斯忽然从起初陷落的那阵凄惶里挣起来。「年轻人，」他开口，「我这一趟没准儿是办傻事来了。」这个开头比顿相当中意。
-可它也使他有点窘，他斜睨一眼，说：「我不明白您的意思。」
-「我看你明白，」德赖富斯平静地答。「是我支使那女人那么跟你说话的。可要是她说话的方式有什么不对，或者你觉得她没权利盘问你，倒像是我们疑心你什么下作事，我要你讲出来。」
-比顿不响，老人接着说。
-「我不大通世故，也不装通。我只要跟大家两不相亏。可我这辈子也犯过错——」他停住，那张脸像被什么剧烈的身体疼痛拧着，比顿抵抗不住它的悲苦。「能免的话，我不想再错了。我不敢说你接着上门就一定没道理；要是有道理，我要你说出来。别怕，我保准往好处接。我不想占谁的便宜，也不求你多说一个字。」
-比顿发现，这个羞辱过他的人如今自取其辱，并不像他想象过的那样甜。他知道这局面的来路：那是疼爱孩子的效力；她用了怎样不客气的手段叫他明白——他爱她胜过自己的意志，他要她幸福的心强过他的骄傲——手段不打紧；要紧的是他如今到底被带到给这爱作证的地步。德赖富斯今日这一步由何而生的那一团黑暗纠葛，比顿无从尽知；其中最黑的那一截，埋在老人心里的秘密里，一条永世咬啮的虫。
+不错，材料全是他挑的；可他并没有存心把它们凑成这一期；大半是它自己凑成的——每家杂志的每一期都这样，而且每个编辑的经验里似乎越来越这样。当然得有一篇小说，再来一篇游记。有一篇文学随笔、一篇社会随笔；一出轻松热闹的小戏文；一篇横扫新画、新戏、新书、新时装的爽利评论；还有一段生猛的俄国写实主义的译文——那是编辑沾林道的光：林道替他翻检留在他那里的外文期刊淘出来的；林道本人是维克多·雨果那一派的浪漫主义者，可他说陀思妥耶夫斯基这个片段在其同类里是好的。那首诗是一首社交诗，回望了一下更简朴、更健全的日子。
+富尔克森对这一期得意极了；可他又说它太好了——从哪个角度看都太好。封面太好，纸张太好；还有毛边那一招——既绕开了不切边的非议，又保住了它的美感——他为之发抖，又为之欢庆，当它是天才的绝笔。那是比顿最后关头拿出来的折中方案，其时，切边的俗气和不切边的受冷落，这难题仿佛除了一死再无出路。富尔克森说，他至今还在比顿脚下跪着爬，感激涕零，虽然他也犯嘀咕、也有疑问；他宣称比顿是自巴兰的驴以来最受神启的蠢驴。“咱们当然全是蠢驴，”他半道歉半对马奇说，“可谁也蠢不到比顿这个份上。”他说，这东西的雅致装饰要是不当场要了它的命，它的文学品质也会补上最后一刀。头一期给人的新鲜印象里，这一层兴许被放过；可绝不能再犯。他央告马奇保证绝不再犯；说他们唯一的指望，就是立刻把整个格调降下来。给读者的东西数量太多已经够糟，再白饶这样的质量，简直就是倾家荡产；必须刹住。
 
 ===Original===
 
-What was apparent to another was that he was broken by the sorrow that had fallen upon him, and it was this that Beaton respected and pitied in his impulse to be frank and kind in his answer.
-“No, I had no right to keep coming to your house in the way I did, unless﻿—unless I meant more than I ever said.” Beaton added: “I don’t say that what you did was usual﻿—in this country, at any rate; but I can’t say you were wrong. Since you speak to me about the matter, it’s only fair to myself to say that a good deal goes on in life without much thinking of consequences. That’s the way I excuse myself.”
-“And you say Mrs. Mandel done right?” asked Dryfoos, as if he wished simply to be assured of a point of etiquette.
-“Yes, she did right. I’ve nothing to complain of.”
-“That’s all I wanted to know,” said Dryfoos; but apparently he had not finished, and he did not go, though the silence that Beaton now kept gave him a chance to do so. He began a series of questions which had no relation to the matter in hand, though they were strictly personal to Beaton. “What countryman are you?” he asked, after a moment.
-“What countryman?” Beaton frowned back at him.
-“Yes, are you an American by birth?”
-“Yes; I was born in Syracuse.”
-“Protestant?”
-“My father is a Scotch Seceder.”
-“What business is your father in?”
-Beaton faltered and blushed; then he answered: “He’s in the monument business, as he calls it. He’s a tombstone cutter.” Now that he was launched, Beaton saw no reason for not declaring, “My father’s always been a poor man, and worked with his own hands for his living.” He had too slight esteem socially for Dryfoos to conceal a fact from him that he might have wished to blink with others.
-“Well, that’s right,” said Dryfoos. “I used to farm it myself. I’ve got a good pile of money together, now. At first it didn’t come easy; but now it’s got started it pours in and *pours* in; it seems like there was no end to it. I’ve got well on to three million; but it couldn’t keep me from losin’ my son. It can’t buy me back a minute of his life; not all the money in the world can do it!”
-He grieved this out as if to himself rather than to Beaton, who scarcely ventured to say, “I know﻿—I am very sorry﻿—”
-“How did you come,” Dryfoos interrupted, “to take up paintin’?”
-“Well, I don’t know,” said Beaton, a little scornfully. “You don’t take a thing of that kind up, I fancy.
+These were the expressions of his intimate moods; every front that he presented to the public wore a glow of lofty, of devout exultation. His pride in the number gushed out in fresh bursts of rhetoric to every one whom he could get to talk with him about it. He worked the personal kindliness of the press to the utmost. He did not mind making himself ridiculous or becoming a joke in the good cause, as he called it. He joined in the applause when a humorist at the club feigned to drop dead from his chair at Fulkerson’s introduction of the topic, and he went on talking that first number into the surviving spectators. He stood treat upon all occasions, and he lunched attachés of the press at all hours. He especially befriended the correspondents of the newspapers of other cities, for, as he explained to March, those fellows could give him any amount of advertising simply as literary gossip. Many of the fellows were ladies who could not be so summarily asked out to lunch, but Fulkerson’s ingenuity was equal to every exigency, and he contrived somehow to make each of these feel that she had been possessed of exclusive information. There was a moment when March conjectured a willingness in Fulkerson to work Mrs. March into the advertising department, by means of a tea to these ladies and their friends which she should administer in his apartment, but he did not encourage Fulkerson to be explicit, and the moment passed. Afterward, when he told his wife about it, he was astonished to find that she would not have minded doing it for Fulkerson, and he experienced another proof of the bluntness of the feminine instincts in some directions, and of the personal favor which Fulkerson seemed to enjoy with the whole sex. This alone was enough to account for the willingness of these correspondents to write about the first number, but March accused him of sending it to their addresses with boxes of Jacqueminot roses and Huyler candy.
+Fulkerson let him enjoy his joke. He said that he would do that or anything else for the good cause, short of marrying the whole circle of female correspondents.
+March was inclined to hope that if the first number had been made too good for the country at large, the more enlightened taste of metropolitan journalism would invite a compensating favor for it in New York. But first Fulkerson and then the event proved him wrong.
 
 ===Chinese===
 
-旁人看得见的只是：丧痛把他压垮了；比顿此刻想说坦诚厚道话的冲动里，敬的、怜的正是这一点。
-「不，像我当时那样不断上门，我没有权利——除非——除非我的用意比我说出口的多。」比顿又添道：「我不说您办的事合常例——至少在这个国家；可我不能说您错了。您既然提起这件事，为我自己公平起见，也得说一句：人生里有许多事，做的时候并不大想后果。我就是拿这个开脱我自己的。」
-「那么你说，曼德尔太太做得对？」德赖富斯问，像只想确认一条礼数。
-「对，她做得对。我没什么可抱怨的。」
-「我打听的就是这个，」德赖富斯说；可他显然没说完，也没走——比顿此刻的沉默正给他台阶。他开始一连串发问，同手头这事不相干，对比顿却句句私人。「你是哪国人的后代？」他隔了片刻问。
-「哪国人的后代？」比顿皱眉回瞪。
-「是啊，你是生来的美国人吗？」「是；生在雪城。」
-「新教徒？」「我父亲是苏格兰誓约派。」
-「你父亲做什么营生？」
-比顿结巴了一下，红了脸；随后答道：「他做『纪念碑行当』，按他的叫法。他是刻墓碑的。」话头既然开了，比顿索性亮到底：「我父亲一直是个穷人，亲手干活挣饭吃。」他社会上看德赖富斯太轻，一个对旁人也许想含糊的事实，对他不必遮掩。
-「嗯，这很好，」德赖富斯说。「我自己从前也种地。如今攒下好大一笔钱。起先来得不容易；可如今它一起了头，就往里灌、*往里灌*；好像没个头。我快有三百万了；可它留不住我的儿子。它买不回他一分钟的生命；天底下的钱捆到一块儿也办不到！」
-他这样悲叹着，像说给自己听多于说给比顿；比顿勉强敢说：「我知道——我很难过——」
-「你怎么，」德赖富斯打断他，「想起学画来的？」
-「嗯，说不上，」比顿说，带点轻蔑。「这一类的东西，我看不是『想起学』就学起来的。
+这些是他私下的心绪；他对公众摆出的每一副面孔，都放着一层高远的、虔诚的欢腾的光。他对这一期的得意，见人就喷，逢着肯同他谈的，一套一套的新词滔滔而出。他把报界那点人情使到了极限。他不惜为了那桩好事——他这么叫它——把自己弄成笑柄。俱乐部里一位幽默作家一听他起这个话头，装作当场从椅子上倒毙，众人鼓掌，他也跟着鼓；接着又向劫余的看客继续推销他的创刊号。他逮着机会就请客，一天到晚请报馆里的人吃饭。他特别结交外埠报纸的访员；他向马奇解释：那帮家伙单凭文坛闲话，就能白送他多少广告。访员里有许多是女士，不好这么直截了当地请出去吃饭；可富尔克森的巧思应付得了任何急难，他总有法子叫其中每一位都觉得，自己独享了内幕。有一阵，马奇猜富尔克森有意把马奇太太也拉进广告部——在她公寓里给那些女士及其朋友们办一场茶会，由她主持；他没接这个茲，那一阵就过去了。后来他把这事告诉妻子，吃惊地发现她为了富尔克森倒不忌讳；他又一次领教了女性本能某些方向的迟钝，也领教了富尔克森在全体女性那里似乎都受的那份宠。光凭这一条，就尽够解释那些访员为什么肯写创刊号了；可马奇还指控他往人家地址寄创刊号时，捎带着成盒的雅克米诺玫瑰和惠勒糖果。
+富尔克森由他享受这个玩笑。他说，为了那桩好事，他什么都肯干，只除把全体女访员挨个娶过来。
+马奇原想指望：即便创刊号对全国来说太好，纽约都会报界更开明的趣味，也会替它在这里讨回一分补偿的好评。可先是由富尔克森、随后是由事实，证明他想错了。
 
 ===Original===
 
-I always wanted to paint.”
-“Father try to stop you?”
-“No. It wouldn’t have been of any use. Why﻿—”
-“My son, he wanted to be a preacher, and I did stop *him*﻿—or I thought I did. But I reckon he was a preacher, all the same, every minute of his life. As you say, it ain’t any use to try to stop a thing like that. I reckon if a child has got any particular bent, it was given to it; and it’s goin’ against the grain, it’s goin’ against the law, to try to bend it some other way. There’s lots of good businessmen, Mr. Beaton, twenty of ’em to every good preacher?”
-“I imagine more than twenty,” said Beaton, amused and touched through his curiosity as to what the old man was driving at by the quaint simplicity of his speculations.
-“Father ever come to the city?”
-“No; he never has the time; and my mother’s an invalid.”
-“Oh! Brothers and sisters?”
-“Yes; we’re a large family.”
-“I lost two little fellers﻿—twins,” said Dryfoos, sadly. “But we hain’t ever had but just the five. Ever take portraits?”
-“Yes,” said Beaton, meeting this zigzag in the queries as seriously as the rest. “I don’t think I am good at it.”
-Dryfoos got to his feet. “I wish you’d paint a likeness of my son. You’ve seen him plenty of times. We won’t fight about the price, don’t you be afraid of that.”
-Beaton was astonished, and in a mistaken way he was disgusted. He saw that Dryfoos was trying to undo Mrs. Mandel’s work practically, and get him to come again to his house; that he now conceived of the offence given him as condoned, and wished to restore the former situation. He knew that he was attempting this for Christine’s sake, but he was not the man to imagine that Dryfoos was trying not only to tolerate him, but to like him; and, in fact, Dryfoos was not wholly conscious himself of this end. What they both understood was that Dryfoos was endeavoring to get at Beaton through Conrad’s memory; but with one this was its dedication to a purpose of self-sacrifice, and with the other a vulgar and shameless use of it.
-“I couldn’t do it,” said Beaton. “I couldn’t think of attempting it.”
-“Why not?” Dryfoos persisted. “We got some photographs of him; he didn’t like to sit very well; but his mother got him to; and you know how he looked.”
-“I couldn’t do it﻿—I couldn’t. I can’t even consider it. I’m very sorry. I would, if it were possible. But it isn’t possible.”
+In spite of the quality of the magazine, and in spite of the kindness which so many newspaper men felt for Fulkerson, the notices in the New York papers seemed grudging and provisional to the ardor of the editor. A merit in the work was acknowledged, and certain defects in it for which March had trembled were ignored; but the critics astonished him by selecting for censure points which he was either proud of or had never noticed; which being now brought to his notice he still could not feel were faults. He owned to Fulkerson that if they had said so-and-so against it, he could have agreed with them, but that to say thus and so was preposterous; and that if the advertising had not been adjusted with such generous recognition of the claims of the different papers, he should have known the counting-room was at the bottom of it. As it was, he could only attribute it to perversity or stupidity. It was certainly stupid to condemn a magazine novelty like *Every Other Week* for being novel; and to augur that if it failed, it would fail through its departure from the lines on which all the other prosperous magazines had been built, was in the last degree perverse, and it looked malicious. The fact that it was neither exactly a book nor a magazine ought to be for it and not against it, since it would invade no other field; it would prosper on no ground but its own.
 
 ===Chinese===
 
-我一向就想画。」
-「父亲拦过你没有？」
-「没有。拦也没用。为什么——」
-「我儿子，他想当传道人，我倒真拦住*他*了——或者说，我以为拦住了。可我看他照样一辈子每一分钟都是个传道人。就像你说的，拦那种事没有用。我看一个孩子若有哪样特别的性向，那是天生带来的；逆着纹拧，逆着法掰，都叫反天。正经生意人有的是，比顿先生，二十个换一个好传道人？」
-「我看不止二十个，」比顿说，被老人这路古雅的简单琢磨逗乐了，又有些感动，同时又好奇他到底想引到哪儿。
-「父亲进城来过吗？」
-「没有；他从来抽不出空；我母亲又是久病。」
-「哦！兄弟姐妹呢？」
-「有；我们是个人口多的家。」
-「我折过两个小的——双胞胎，」德赖富斯凄然说。「可我们统共也就生过五个。你画人像吗？」
-「画，」比顿说，像接住其余的问题一样郑重地接住这个急转弯。「我看我不擅长。」
-德赖富斯站起来。「我想请你给我儿子画一幅像。你见他的回数多得很。价钱上咱们不会吵，你放心。」
-比顿吃了一惊，而且错着方向地生厌。他看出德赖富斯是想从实处抹掉曼德尔太太那一手，请他重新登门；看出他如今把给他的冒犯当作两清了，想恢复旧局面。他知道这是为克里斯汀；可他不是那种人，想得到德赖富斯不但在试着容忍他，还在试着喜欢他；其实德赖富斯自己也未必全然意识到这一层。两人都明白的是：德赖富斯正想法借康拉德的记忆接近比顿；只是在一方，这是把记忆献上作自我牺牲的祭；在另一方看来，却是对它的一场庸俗无耻的利用。
-「我办不到，」比顿说。「我连想都不能想。」
-「为什么？」德赖富斯追问。「我们有他几张照片；他不大爱坐下来让人照；可他母亲哄他照了；他的模样你是知道的。」
-「我办不到——办不到。我连考虑都不能考虑。很难抱歉。若是可能，我愿意。可它不可能。」
-
-===Original===
-
-“I reckon if you see the photographs once﻿—”
-“It isn’t that, Mr. Dryfoos. But I’m not in the way of that kind of thing anymore.”
-“I’d give any price you’ve a mind to name﻿—”
-“Oh, it isn’t the money!” cried Beaton, beginning to lose control of himself.
-The old man did not notice him. He sat with his head fallen forward, and his chin resting on his folded hands. Thinking of the portrait, he saw Conrad’s face before him, reproachful, astonished, but all gentle as it looked when Conrad caught his hand that day after he struck him; he heard him say, “Father!” and the sweat gathered on his forehead. “Oh, my God!” he groaned. “No; there ain’t anything I can do now.”
-Beaton did not know whether Dryfoos was speaking to him or not. He started toward him. “Are you ill?”
-“No, there ain’t anything the matter,” said the old man. “But I guess I’ll lay down on your settee a minute.” He tottered with Beaton’s help to the aesthetic couch covered with a tiger-skin, on which Beaton had once thought of painting a Cleopatra; but he could never get the right model. As the old man stretched himself out on it, pale and suffering, he did not look much like a Cleopatra, but Beaton was struck with his effectiveness, and the likeness between him and his daughter; she would make a very good Cleopatra in some ways. All the time, while these thoughts passed through his mind, he was afraid Dryfoos would die. The old man fetched his breath in gasps, which presently smoothed and lengthened into his normal breathing. Beaton got him a glass of wine, and after tasting it he sat up.
-“You’ve got to excuse me,” he said, getting back to his characteristic grimness with surprising suddenness, when once he began to recover himself. “I’ve been through a good deal lately; and sometimes it ketches me round the heart like a pain.”
-In his life of selfish immunity from grief, Beaton could not understand this experience that poignant sorrow brings; he said to himself that Dryfoos was going the way of angina pectoris; as he began shuffling off the tiger-skin he said: “Had you better get up? Wouldn’t you like me to call a doctor?”
-“I’m all right, young man.” Dryfoos took his hat and stick from him, but he made for the door so uncertainly that Beaton put his hand under his elbow and helped him out, and down the stairs, to his coupé.
-“Hadn’t you better let me drive home with you?” he asked.
-“What?”
-
-===Chinese===
-
-「我看你只要看一眼照片——」
-「不是那回事，德赖富斯先生。是我如今不走那一路数了。」
-「你开个数，多少我都给——」
-「哦，不是钱的事！」比顿喊起来，开始失态。
-老人没理会他。他垂着头坐着，下巴抵在交叠的手上。想着画像，康拉德的脸浮到他眼前：责备的，惊愕的，却一如那天他动手之后康拉德抓住他的手时的温顺；他听见他喊「爸爸！」，汗珠聚上他的额头。「哦，我的上帝！」他呻吟。「不；如今我什么也做不成了。」
-比顿不知德赖富斯是不是在对他说。他朝他走过去。「您不舒服？」
-「不，没什么，」老人说。「不过我想在你那张躺椅上靠一会儿。」他由比顿搀着，踉跄挪到那张盖着虎皮的美学卧榻上——比顿一度想在上面画一幅《埃及艳后》，只是从来寻不着对路的模特。老人直挺挺躺上去，苍白，苦楚，实在不大像埃及艳后；可比顿倒震了一下他的效果，还有他同女儿的相像：某些方面，她倒会是个绝好的埃及艳后。这些念头一路穿心的同时，他一路怕德赖富斯死过去。老人一口一口喘，渐渐匀了，长了，回到平常的呼吸。比顿给他弄来一杯葡萄酒，他呷了一口，坐起来。
-「你得担待，」他说，刚一缓过来，就惊人地突然恢复了那副本色的冷硬。「我近来经的事多了；有时它像疼一样，一下攥住我心口。」
-比顿一辈子自私地免于丧痛，不懂惨痛带来的这种经验；他心里说，德赖富斯这是往心绞痛那条道上走；他一面替他掀虎皮，一面说：「您起来好不好？要不要我去请医生？」
-「没事了，年轻人。」德赖富斯从他手里接过帽子和手杖，朝门口走得那样没准头，比顿只得托住他的肘弯，扶他出去，下楼梯，上了他的双座马车。
-「要不要我送您回家？」他问。
-「什么？」
-
-===Original===
-
-said Dryfoos, suspiciously.
-Beaton repeated his question.
-“I guess I’m able to go home alone,” said Dryfoos, in a surly tone, and he put his head out of the window and called up “Home!” to the driver, who immediately started off and left Beaton standing beside the curbstone.
-
-===Chinese===
-
-德赖富斯疑心地问。
-比顿把问题重说了一遍。
-「我看我一个人回得了家，」德赖富斯粗暴地说，把头探出车窗朝车夫喊了声「回家！」车立刻开动，把比顿掠在街沿石边站着。
+尽管杂志质地如此，尽管这么多报人对富尔克森怀着善意，纽约各报的评介，在这位编辑的热望看来，还是吝啬而留有余地。作品的长处算是认了；马奇为之后怕过的一些毛病，人家没有提；可批评家们挑出来训斥的地方叫他吃惊——那些地方要么是他的得意之笔，要么他压根没留意过；如今挑明了，他仍不觉得是毛病。他向富尔克森承认：他们若是指摘如此这般，他服；可他们竟指摘这样那样，荒唐；倘若广告不是照应了各家报纸的权利、安排得那么大方，他就要疑心是账房在背后作祟了。如今，他只能把它归为乖僻或愚蠢。指责《隔周刊》这样一份杂志的新尝试居然求新，当然是愚蠢；而预言它若失败、必败在偏离了一切兴旺杂志的老例上，则是乖僻到了极点，而且透着恶意。它不伦不类——既不算书又不算杂志——这个事实理应帮它而不是害它，因为它不侵占任何别人的地盘；它不靠自己的地盘发不了财。
 
 ### XIV / 十四
 ===Original===
 
-Beaton wasted the rest of the day in the emotions and speculations which Dryfoos’s call inspired. It was not that they continuously occupied him, but they broke up the train of other thoughts, and spoiled him for work; a very little spoiled Beaton for work; he required just the right mood for work. He comprehended perfectly well that Dryfoos had made him that extraordinary embassy because he wished him to renew his visits, and he easily imagined the means that had brought him to this pass. From what he knew of that girl he did not envy her father his meeting with her when he must tell her his mission had failed. But had it failed? When Beaton came to ask himself this question, he could only perceive that he and Dryfoos had failed to find any ground of sympathy, and had parted in the same dislike with which they had met. But as to any other failure, it was certainly tacit, and it still rested with him to give it effect. He could go back to Dryfoos’s house, as freely as before, and it was clear that he was very much desired to come back. But if he went back it was also clear that he must go back with intentions more explicit than before, and now he had to ask himself just how much or how little he had meant by going there. His liking for Christine had certainly not increased, but the charm, on the other hand, of holding a leopardess in leash had not yet palled upon him. In his life of inconstancies, it was a pleasure to rest upon something fixed, and the man who had no control over himself liked logically enough to feel his control of someone else. The fact cannot otherwise be put in terms, and the attraction which Christine Dryfoos had for him, apart from this, escapes from all terms, as anything purely and merely passional must. He had seen from the first that she was a cat, and so far as youth forecasts such things, he felt that she would be a shrew. But he had a perverse sense of her beauty, and he knew a sort of life in which her power to molest him with her temper could be reduced to the smallest proportions, and even broken to pieces. Then the consciousness of her money entered. It was evident that the old man had mentioned his millions in the way of a hint to him of what he might reasonably expect if he would turn and be his son-in-law. Beaton did not put it to himself in those words; and in fact his cogitations were not in words at all.
+The more March thought of the injustice of the New York press (which had not, however, attacked the literary quality of the number) the more bitterly he resented it; and his wife’s indignation superheated his own. *Every Other Week* had become a very personal affair with the whole family; the children shared their parents’ disgust; Bella was outspoken in her denunciations of a venal press. Mrs. March saw nothing but ruin ahead, and began tacitly to plan a retreat to Boston, and an establishment retrenched to the basis of two thousand a year. She shed some secret tears in anticipation of the privations which this must involve; but when Fulkerson came to see March rather late the night of the publication day, she nobly told him that if the worst came to the worst she could only have the kindliest feeling toward him, and should not regard him as in the slightest degree responsible.
+“Oh, hold on, hold on!” he protested. “You don’t think we’ve made a failure, do you?”
+“Why, of course,” she faltered, while March remained gloomily silent.
+“Well, I guess we’ll wait for the official count, first. Even New York hasn’t gone against us, and I guess there’s a majority coming down to Harlem River that could sweep everything before it, anyway.”
+“What do you mean, Fulkerson?” March demanded, sternly.
+“Oh, nothing! Only, the News Company has *ordered* ten thousand now; and you know we had to give them the first twenty on commission.”
+“What *do* you mean?” March repeated; his wife held her breath.
+“I mean that the first number is a booming success already, and that it’s going to a hundred thousand before it stops. That unanimity and variety of censure in the morning papers, combined with the attractiveness of the thing itself, has cleared every stand in the city, and now if the favor of the country press doesn’t turn the tide against us, our fortune’s made.” The Marches remained dumb. “Why, look here! Didn’t I tell you those criticisms would be the making of us, when they first began to turn you blue this morning, March?”
+“He came home to lunch perfectly sick,” said Mrs. March; “and I wouldn’t let him go back again.”
+“Didn’t I *tell* you so?” Fulkerson persisted.
+March could not remember that he had, or that he had been anything but incoherently and hysterically jocose over the papers, but he said, “Yes, yes﻿—I think so.”
+“I knew it from the start,” said Fulkerson.
 
 ===Chinese===
 
-德赖富斯的来访激起的那一摊情绪和揣度，耗掉了比顿这一天的其余时光。倒不是它们一刻不停地占着他，而是它们把别的思路搅断，败了他的工；一丁点小事就能败了比顿的工；干活他非要那副正好的心境不可。他完全明白，德赖富斯向他派出这趟非凡的使节，为的是盼他恢复登门；引到这一步的那些法子，他也轻易想得出。就他对那位姑娘的了解，父亲不得不告诉她使命告吹时同她的那一会，他不羡慕。可当真告吹了吗？比顿问到自己这一层，只看得出一件事：他同德赖富斯没有寻到半点共通的地面，照旧带着见面时那份彼此厌恶分了手。至于别的什么吹不吹，那分明还是默认的，成不成仍在他手里。他可以像从前一样自由地回德赖富斯家去，而且明摆着，人家巴望他回去得很。可他若回去，也同样明摆着：他得揣着比从前更明白的用意回去；于是他不得不问自己，当初往那儿跑，究竟是多有意，还是多无意。他对克里斯汀的好感确乎没有加增；可另一方面，手里拴着一头母豹的那份魅力，他还没受用够。在他那无常的一生里，靠一样固定的东西歇歇脚是一桩享受；一个管不住自己的人，喜欢觉出自己管着另一个人，逻辑上也顺。事实再没有别的说法好讲；克里斯汀·德赖富斯此外对他还有的引力，则逃出一切说法之外——纯粹只凭血性的东西都这样。他打头一眼就看出她是只猫；而且就年轻人对这类事的预感所及，他觉得她会是个泼妇。可他对她的美存着一股拗劲的赏识；他也知道一种日子，在那里面，她拿脾气磨折他的本事可以缩到最小，甚至砸个粉碎。随后，她的钱的意识进来了。老头子显然是拿他那几百万当暗示提的：只要他肯回心转意做他女婿，合理可期的就是这些。比顿没有拿这话对自己说；事实上他的盘算根本不成话。
+马奇越想纽约报界的不公——虽说它并没有攻击这一期的文学质地——越憤憤；妻子的义憤又给他的加了温。《隔周刊》成了全家一件顶切身的事业；孩子们同父母一样作呕；贝拉对“贿赂的报界”骂不绝口。马奇太太眼前只见一片倾覆，暗暗盘算起撤回波士顿、把家计缩到一年两千的根基上。她为这难免的清苦预先洒了几滴眼泪；可发行日当晚，富尔克森较晚来看马奇时，她大度地对他说：真到了山穷水尽，她对他也只有顶好的情分，绝不认为他担一分干系。
+“哦，打住，打住！”他抗议。“你们不至于当咱们败了吧？”
+“呃，可不是，”她讪讪地说，马奇阴沉地不作声。
+“呃，我看得先等官方计票。连纽约也没有投咱们的反对票；我料从上城滚滚下来的多数，一路到哈莱姆河，横扫一切。”
+“你什么意思，富尔克森？”马奇厉声问。
+“哦，没什么！不过是新闻公司如今*订*了一万份；你们知道，头二十份我们是照例给他们代销的。”
+“你到底什么意思？”马奇追问；他妻子屏住了气。
+“我是说，创刊号已经轰响地成功了，不冲到十万份停不下来。晨报那众口一词、花样百出的训斥，加上这东西本身的招人，把全城的书摊清了个空；如今只要乡间报纸的偏爱不把潮头扭过去，咱们的家底就成了。”马奇夫妇哑然。“喍，你们瞧！今早那些批评刚把你们吓得发蓝，我就说过，它们正是咱们的造化，马奇，我说过没有？”
+“他回家午饭，恶心得吃不下，”马奇太太说；“我干脆没叫他再回办公室去。”
+“我*说过*这话没有？”富尔克森追问。
+马奇记不起他说过；只记得他对着报纸一派语无伦次的、歇斯底里的打趣；可他说：“是，是——我记得说过。”
+“我从头一天就知道，”富尔克森说。
 
 ===Original===
 
-It was the play of cognitions, of sensations, formlessly tending to the effect which can only be very clumsily interpreted in language. But when he got to this point in them, Beaton rose to magnanimity and in a flash of dramatic reverie disposed of a part of Dryfoos’s riches in placing his father and mother, and his brothers and sisters, beyond all pecuniary anxiety forever. He had no shame, no scruple in this, for he had been a pensioner upon others ever since a Syracusan amateur of the arts had detected his talent and given him the money to go and study abroad. Beaton had always considered the money a loan, to be repaid out of his future success; but he now never dreamt of repaying it; as the man was rich, he had even a contempt for the notion of repaying him; but this did not prevent him from feeling very keenly the hardships he put his father to in borrowing money from him, though he never repaid his father, either. In this reverie he saw himself sacrificed in marriage with Christine Dryfoos, in a kind of admiring self-pity, and he was melted by the spectacle of the dignity with which he suffered all the lifelong trials ensuing from his unselfishness. The fancy that Alma Leighton came bitterly to regret him, contributed to soothe and flatter him, and he was not sure that Margaret. Vance did not suffer a like loss in him.
-There had been times when, as he believed, that beautiful girl’s high thoughts had tended toward him; there had been looks, gestures, even words, that had this effect to him, or that seemed to have had it; and Beaton saw that he might easily construe Mrs. Horn’s confidential appeal to him to get Margaret interested in art again as something by no means necessarily offensive, even though it had been made to him as to a master of illusion. If Mrs. Horn had to choose between him and the life of good works to which her niece was visibly abandoning herself, Beaton could not doubt which she would choose; the only question was how real the danger of a life of good works was.
-As he thought of these two girls, one so charming and the other so divine, it became indefinitely difficult to renounce them for Christine Dryfoos, with her sultry temper and her earthbound ideals.
+“The only other person who took those criticisms in the right spirit was Mother Dryfoos﻿—I’ve just been bolstering up the Dryfoos family. She had them read to her by Mrs. Mandel, and she understood them to be all the most flattering prophecies of success. Well, I didn’t read between the lines to that extent, quite; but I saw that they were going to help us, if there was anything in us, more than anything that could have been done. And there was something in us! I tell you, March, that seven-shooting self-cocking donkey of a Beaton has given us the greatest start! He’s caught on like a mouse. He’s made the thing awfully chic; it’s jimmy; there’s lots of dog about it. He’s managed that process so that the illustrations look as expensive as first-class woodcuts, and they’re cheaper than chromos. He’s put style into the whole thing.”
+“Oh yes,” said March, with eager meekness, “it’s Beaton that’s done it.”
+Fulkerson read jealousy of Beaton in Mrs. March’s face. “Beaton has given us the start because his work appeals to the eye. There’s no denying that the pictures have sold this first number; but I expect the literature of this first number to sell the pictures of the second. I’ve been reading it all over, nearly, since I found how the cat was jumping; I was anxious about it, and I tell you, old man, it’s *good*. Yes, sir! I was afraid maybe you had got it *too* good, with that Boston refinement of yours; but I reckon you haven’t. I’ll risk it. I don’t see how you got so much variety into so few things, and all of them palpitant, all of ’em on the keen jump with actuality.”
+The mixture of American slang with the jargon of European criticism in Fulkerson’s talk made March smile, but his wife did not seem to notice it in her exultation. “That is just what I say,” she broke in. “It’s perfectly wonderful. I never was anxious about it a moment, except, as you say, Mr. Fulkerson, I was afraid it might be too good.”
+They went on in an antiphony of praise till March said: “Really, I don’t see what’s left me but to strike for higher wages. I perceive that I’m indispensable.”
+“Why, old man, you’re coming in on the divvy, you know,” said Fulkerson.
+They both laughed, and when Fulkerson was gone, Mrs. March asked her husband what a divvy was.
+“It’s a chicken before it’s hatched.”
+“No! Truly?”
+He explained, and she began to spend the divvy.
+At Mrs.
 
 ===Chinese===
 
-那是些认识与感觉的戏，无形无状地朝一个效果淌去——那效果只能用语言极笨拙地转译。可盘算到这一步，比顿昂然起了恢宏之念，一阵戏剧性的白日梦里，他把德赖富斯的一部分家财拨出来，把他父母、他兄弟姐妹，永远安顿在金钱的忧惧之外。他于此毫无羞愧、毫无顾忌：自从雪城一位艺术的业余爱好者发现了他的天分、出钱送他出国深造以来，他一直吃旁人的资助。比顿向来把那笔钱当借款，预备日后从成功里偿还；可如今他连梦也梦不到还；那人既有钱，他甚至鄙薄还钱的念头；但这并不妨碍他敏锐地体会他向父亲借钱给父亲添的难处——尽管父亲的钱他也从不还。这场白日梦里，他看见自己以身相殉，同克里斯汀·德赖富斯结了婚，带着一种自我怜赏；他一生一世因无私而生的种种试炼，他都那样尊严地受着，这光景把他自己都感动了。阿尔玛·莱顿幡然悔恨、痛失良人的幻想，又添了一份安抚和得意；玛格丽特·万斯是否也在为他受着同样的损失，他说不准。
-从前有过那样的时辰，他相信那位美丽姑娘的高情曾向他倾过；有过那样的眼色、手势，甚至言语，对他起过这个效果，或者像是起过；比顿明白，霍恩太太私下恳求他引玛格丽特重新爱上艺术一事，他尽可以解说成绝非冒犯，哪怕那恳求是对着一位幻术大师发出的。倘若霍恩太太必须在他同她侄女显然正献身的善功生涯之间挑一个，比顿毫不怀疑她挑哪个；唯一的问题是，善功生涯的危险究竟有多真。
-想着这两个姑娘，一个这样迷人，一个这样圣洁，为克里斯汀·德赖富斯——连同她的火性子和她的接地气的理想——舍弃她们，就变得无限地难了。
+“把那些批评往好处想的，拢共还有一位，就是德赖富斯老太太——我刚从德赖富斯家给他们打完气。她叫曼德尔夫人念给她听，全听成了最美妙的成功的预言。呃，我倒没有逐字逐句读出那么深一层；可我看出来，只要咱们肚里有货，它们比什么法子都帮得上咱们。咱们肚里也真有货！我告诉你，马奇，比顿那头七响连发、自动击发的蠢驴，给咱们开了个大彩头！他像只耗子似的咬住不放。他把这东西弄得帅极了；时兴；派头十足。他把那套工艺调弄得，插图瞧着有头等木刻的贵气，成本却比彩色石印画还贱。他把格调灌进了整个一摊。”
+“哦是，”马奇热切而谦卑地说，“全是比顿的功劳。”
+富尔克森从马奇太太脸上读出了对这顿的酸意。“比顿给咱们开了彩头，因为他的活计对的是眼睛。没法否认，卖掉这一期的是画；可我指望这一期的文字去卖下一期的画。打看出风向后，我差不多从头到尾读了一遍；先前我还攝着汗；我告诉你，老伙计，它*好*。是，先生！我还怕你那点波士顿的精致把它弄得太好；如今看没有。我敢保。你哪来的本事，这么几篇东西装进这么多花样，篇篇跳着脉，篇篇踩着现实的鼓点。”
+富尔克森嘴里美式俚语拌着欧式批评的行话，叫马奇直笑；他妻子在得意里浑然不觉。“我正就是这么说的，”她插进来。“妙极了。我一刻也不担心，只一条——富尔克森先生，同您说的一样——我怕它太好。”
+两人一唱一和夸下去，夸得马奇说：“这么说，留给我的只剩要求加薪了。我看明白自己不可缺少了。”
+“喍，老伙计，你是要入伙分红的，你知道，”富尔克森说。
+两人都笑了；富尔克森走后，马奇太太问她丈夫，分红是什么。
+“是没孵出来的小鸡。”
+“不会吧！真的？”
+他解释了；她当即把这只小鸡花掉了。
+在莱顿
 
 ===Original===
 
-Life had been so flattering to Beaton hitherto that he could not believe them both finally indifferent; and if they were not indifferent, perhaps he did not wish either of them to be very definite. What he really longed for was their sympathy; for a man who is able to walk round quite ruthlessly on the feelings of others often has very tender feelings of his own, easily lacerated, and eagerly responsive to the caresses of compassion. In this frame Beaton determined to go that afternoon, though it was not Mrs. Horn’s day, and call upon her in the hope of possibly seeing Miss Vance alone. As he continued in it, he took this for a sign and actually went. It did not fall out at once as he wished, but he got Mrs. Horn to talking again about her niece, and Mrs. Horn again regretted that nothing could be done by the fine arts to reclaim Margaret from good works.
-“Is she at home? Will you let me see her?” asked Beaton, with something of the scientific interest of a physician inquiring for a patient whose symptoms have been rehearsed to him. He had not asked for her before.
-“Yes, certainly,” said Mrs. Horn, and she went herself to call Margaret, and she did not return with her. The girl entered with the gentle grace peculiar to her; and Beaton, bent as he was on his own consolation, could not help being struck with the spiritual exaltation of her look. At sight of her, the vague hope he had never quite relinquished, that they might be something more than aesthetic friends, died in his heart. She wore black, as she often did; but in spite of its fashion her dress received a nun-like effect from the pensive absence of her face. “Decidedly,” thought Beaton, “she is far gone in good works.”
-But he rose, all the same, to meet her on the old level, and he began at once to talk to her of the subject he had been discussing with her aunt. He said frankly that they both felt she had unjustifiably turned her back upon possibilities which she ought not to neglect.
-“You know very well,” she answered, “that I couldn’t do anything in that way worth the time I should waste on it. Don’t talk of it, please. I suppose my aunt has been asking you to say this, but it’s no use. I’m sorry it’s no use, she wishes it so much; but I’m not sorry otherwise. You can find the pleasure at least of doing good work in it; but I couldn’t find anything in it but a barren amusement. Mr.
+Leighton’s Fulkerson gave Alma all the honor of the success; he told her mother that the girl’s design for the cover had sold every number, and Mrs. Leighton believed him.
+“Well, Ah think *Ah* maght have *some* of the glory,” Miss Woodburn pouted. “Where am *Ah* comin’ in?”
+“You’re coming in on the cover of the next number,” said Fulkerson. “We’re going to have your face there; Miss Leighton’s going to sketch it in.” He said this reckless of the fact that he had already shown them the design of the second number, which was Beaton’s weird bit of gas-country landscape.
+“Ah don’t see why *you* don’t wrahte the fiction for your magazine, Mr. Fulkerson,” said the girl.
+This served to remind Fulkerson of something. He turned to her father. “I’ll tell you what, Colonel Woodburn, I want Mr. March to see some chapters of that book of yours. I’ve been talking to him about it.”
+“I do not think it would add to the popularity of your periodical, sir,” said the Colonel, with a stately pleasure in being asked. “My views of a civilization based upon responsible slavery would hardly be acceptable to your commercialized society.”
+“Well, not as a practical thing, of course,” Fulkerson admitted. “But as something retrospective, speculative, I believe it would make a hit. There’s so much going on now about social questions; I guess people would like to read it.”
+“I do not know that my work is intended to amuse people,” said the Colonel, with some state.
+“Mah goodness! Ah only wish it *was*, then,” said his daughter; and she added: “Yes, Mr. Fulkerson, the Colonel will be very glad to submit po’tions of his woak to yo’ edito’. We want to have some of the honaw. Perhaps we can say we helped to stop yo’ magazine, if we didn’t help to stawt it.”
+They all laughed at her boldness, and Fulkerson said: “It’ll take a good deal more than that to stop *Every Other Week*. The Colonel’s whole book couldn’t do it.” Then he looked unhappy, for Colonel Woodburn did not seem to enjoy his reassuring words; but Miss Woodburn came to his rescue. “You maght illustrate it with the po’trait of the awthor’s daughtaw, if it’s too late for the covah.”
+“Going to have *that* in every number, Miss Woodburn!” he cried.
+“Oh, mah goodness!” she said, with mock humility.
+Alma sat looking at her piquant head, black, unconsciously outlined against the lamp, as she sat working by the table.
 
 ===Chinese===
 
-生活一向待比顿这样谄媚，他不能相信她们两个竟都最终无动于衷；而她们若未无动于衷，也许他也不愿她们哪个太明确。他真正渴的是她们的同情；一个能把旁人的感情毫不留情踩在脚下走来走去的人，自己往往有很娇嫩的感情，一碰就破，一见怜惜的抚慰就急忙相应。怀着这副心肠，比顿决计当天下午就去——虽不是霍恩太太的会客日——登门拜她，指望能碰上单独见万斯小姐。这念头一存续，他拿它当了征兆，当真去了。事情没有立刻如他的愿，可他引得霍恩太太又谈起侄女，霍恩太太又叹息：美术拿什么也救不回玛格丽特了，她一头扎进善功里。
-“她在家吗？能让我见见她？”比顿问，带着几分医生问诊的科学兴味——病人的症状已向他预演过了。他从前没求见过她。
-“当然，”霍恩太太说，亲自去唤玛格丽特，也没有一同回来。姑娘带着她特有的温婉进来；比顿虽一心在自己的慰藉上，也不由不被她眉宇间那超凡的升腾震住。一看见她，他心里那份从没全然撒手的渺茫希望——他们或许不止是美学上的朋友——死了。她穿黑衣，她常穿；可任凭那衣裳的时新，配上她那张出神忘我的脸，透出一股修女的效果。“决然，”比顿想，“她善功入骨了。”
-可他还是站起来，照旧日的地平线迎她，立刻同她谈起了方才同她姑母谈的题目。他坦白说，他们两个都觉得，她把不该忽视的可能性背过身去，是说不通的。
-“你很清楚，”她答，“走那条路我成不了任何值得我赔上工夫的东西。请别提它了。我猜是姑母求你来说这话的；没有用。没有用我很抱歉，她盼得那样切；可我不为别的抱歉。你们至少能在里面找到做好工作的快乐；可我除了贫瘠的消遣，什么也找不着。韦特莫尔先
+太太家，富尔克森把成功的功劳全给了阿尔玛；他告诉她母亲，姑娘的封面设计卖掉了每一份；莱顿太太信了。
+“呃，我想*我*总该沾点光，”伍德伯恩小姐擬起嘴。“我的份儿在哪儿呢？”
+“下一期的封面上就有你，”富尔克森说。“我们要把你的脸印在那儿；莱顿小姐给你画。”他说这话全不顾他已经给她们看过第二期的设计——比顿那幅煤气乡风景的怪诞小品。
+“我不明白，富尔克森先生，您干吗不亲自给您那份杂志写小说，”姑娘说。
+这倒提醒了富尔克森一件事。他转向她父亲。“我跟您说，伍德伯恩上校，我想叫马奇先生看看您那本书的几章。我同他提过。”
+“我不认为那会为您刊物的销路添彩，先生，”上校说，被邀请的得意里带着庄严。“我那套以责任制奴隶制为基础的文明观，贵社会的商业化风气怕是很难领受。”
+“呃，作为实用的东西当然不行，”富尔克森认了。“可作为怀旧的、思辨的东西，我信它能打响。如今社会问题闹得这么凶；人们乐意读的。”
+“我不敢说我的著作是为娱人而作的，”上校摆出几分气派。
+“我的天！我倒巴不得它是呢，”他女儿说；又添道：“是，富尔克森先生，上校一定乐意把他的大作选几部分送给贵编辑。我们也想沾一份光。杂志要是我们没帮着办起来，兴许还能说是我们帮着办倒的呢。”
+众人都笑她的胆大；富尔克森说：“要办倒《隔周刊》，这点分量可差得远。上校整本书都办不倒。”说完他神情一黯——伍德伯恩上校似乎并不领受他这宽慰；亏得伍德伯恩小姐来解围：“要是封面来不及，可以用作者的女儿的肖像做插图嘛。”
+“每期都登*这个*吗，伍德伯恩小姐！”他叫道。
+“哦，我的天哪！”她说，带着夸张的谦逊。
+阿尔玛坐在桌边做活，那颗黑黑的头无意间衬在灯前；她望着她那副俏皮的头像侧影。
 
 ===Original===
 
-Wetmore is right; for me, it’s like enjoying an opera, or a ball.”
-“That’s one of Wetmore’s phrases. He’d sacrifice anything to them.”
-She put aside the whole subject with a look. “You were not at Mr. Dryfoos’s the other day. Have you seen them, any of them, lately?”
-“I haven’t been there for some time, no,” said Beaton, evasively. But he thought if he was to get on to anything, he had better be candid. “Mr. Dryfoos was at my studio this morning. He’s got a queer notion. He wants me to paint his son’s portrait.”
-She started. “And will you﻿—”
-“No, I couldn’t do such a thing. It isn’t in my way. I told him so. His son had a beautiful face﻿—an antique profile; a sort of early Christian type; but I’m too much of a pagan for that sort of thing.”
-“Yes.”
-“Yes,” Beaton continued, not quite liking her assent after he had invited it. He had his pride in being a pagan, a Greek, but it failed him in her presence, now; and he wished that she had protested he was none. “He was a singular creature; a kind of survival; an exile in our time and place. I don’t know: we don’t quite expect a saint to be rustic; but with all his goodness Conrad Dryfoos was a country person. If he were not dying for a cause you could imagine him milking.” Beaton intended a contempt that came from the bitterness of having himself once milked the family cow.
-His contempt did not reach Miss Vance. “He died for a cause,” she said. “The holiest.”
-“Of labor?”
-“Of peace. He was there to persuade the strikers to be quiet and go home.”
-“I haven’t been quite sure,” said Beaton. “But in any case he had no business there. The police were on hand to do the persuading.”
-“I can’t let you talk so!” cried the girl. “It’s shocking! Oh, I know it’s the way people talk, and the worst is that in the sight of the world it’s the right way. But the blessing on the peacemakers is not for the policemen with their clubs.”
-Beaton saw that she was nervous; he made his reflection that she was altogether too far gone in good works for the fine arts to reach her; he began to think how he could turn her primitive Christianity to the account of his modern heathenism. He had no deeper design than to get flattered back into his own favor far enough to find courage for some sort of decisive step. In his heart he was trying to will whether he should or should not go back to Dryfoos’s house.
+“Just keep still a moment!”
+She got her sketch-block and pencils, and began to draw; Fulkerson tilted himself forward and looked over her shoulder; he smiled outwardly; inwardly he was divided between admiration of Miss Woodburn’s arch beauty and appreciation of the skill which reproduced it; at the same time he was trying to remember whether March had authorized him to go so far as to ask for a sight of Colonel Woodburn’s manuscript. He felt that he had trenched upon March’s province, and he framed one apology to the editor for bringing him the manuscript, and another to the author for bringing it back.
+“Most Ah hold raght still like it was a photograph?” asked Miss Woodburn. “Can Ah toak?”
+“Talk all you want,” said Alma, squinting her eyes. “And you needn’t be either adamantine, nor yet﻿—wooden.”
+“Oh, ho’ very good of you! Well, if Ah can toak﻿—go on, Mr. Fulkerson!”
+“Me talk? I can’t breathe till this thing is done!” sighed Fulkerson; at that point of his mental drama the Colonel was behaving rustily about the return of his manuscript, and he felt that he was looking his last on Miss Woodburn’s profile.
+“Is she getting it raght?” asked the girl.
+“I don’t know which is which,” said Fulkerson.
+“Oh, Ah hope *Ah* shall! Ah don’t want to go round feelin’ like a sheet of papah half the time.”
+“You could rattle on, just the same,” suggested Alma.
+“Oh, now! Jost listen to that, Mr. Fulkerson. Do you call that any way to toak to people?”
+“You might know which you were by the color,” Fulkerson began, and then he broke off from the personal consideration with a business inspiration, and smacked himself on the knee, “We could *print* it in color!”
+Mrs. Leighton gathered up her sewing and held it with both hands in her lap, while she came round, and looked critically at the sketch and the model over her glasses. “It’s very good, Alma,” she said.
+Colonel Woodburn remained restively on his side of the table. “Of course, Mr. Fulkerson, you were jesting, sir, when you spoke of printing a sketch of my daughter.”
+“Why, I don’t know﻿—If you object﻿—”
+“I do, sir﻿—decidedly,” said the Colonel.
+“Then that settles it, of course﻿—I only meant﻿—”
+“Indeed it doesn’t!” cried the girl. “Who’s to know who it’s from? Ah’m jost set on havin’ it printed! Ah’m going to appear as the head of Slavery﻿—in opposition to the head of Liberty.”
 
 ===Chinese===
 
-生说得对；于我，那就像赏一出歌剧、一场舞会。”
-“那是韦特莫尔的话头之一。为了话头他什么都肯牺牲。”
-她一个眼色把整个题目拨开。“前几天你不在德赖富斯先生家。他们家里人，你近来见过谁吗？”
-“有些日子没去了，没，”比顿含糊道。可他想，要谈出个名堂，还是坦白些好。“今早德赖富斯先生到过我画室。他有个怪主意。他要我给他儿子画像。”
-她一怔。“那你会——”
-“不，这样的事我做不来。不在我路数上。我这么告诉他了。他儿子有一张很美的脸——一副古典的侧影；一种早期基督徒的类型；可干那一套，我异教得太深。”
-“是啊。”
-“是啊，”比顿接着说，她这一应，他请都请来了，却又不痛快。他对自己是个异教徒、一个希腊人，自有得意；可当着她的面，这份得意此刻失了灵；他倒盼着她抗议说他不是。“他是个奇异的人；一种孑遗；一个放逐在我们时代和地方之外的人。我说不好：我们不大想到圣徒会带土气；可康拉德·德赖富斯纵然一身的好，到底是个乡下人。若不是为着一桩事业死，你准能想象他在挤奶。”比顿存心轻蔑——那轻蔑出自刻毒：他自己就挤过家里的奶牛。
-他的轻蔑够不到万斯小姐。“他是为一桩事业死的，”她说。“最神圣的事业。”
-“劳工？”
-“和平。他在那儿是要劝罢工的人安静，回家去。”
-“我一直拿不准，”比顿说。“可无论如何，他没有权利在那儿。警察在场，正是管劝的。”
-“我不能容你这样讲！”姑娘喊道。“太可怕了！哦，我知道人们都这么讲；最糟的是，在世人眼里这么讲还是对的。可是给缔造和平者的祝福，不属于拿着警棍的警察。”
-比顿看她动了情；他暗自断言，她善功入骨，美术够不着她了；他开始琢磨，怎样把她这路原始基督教，记到他那现代异教的账上。他没有更深的设计，只想受一场奉承，回到对自己的好感里，好鼓起胆子走某一步决断。他心里正试着定夺：回不回德赖富斯家去。
+“稍停一停，别动！”
+她取来画夹和铅笔，动笔；富尔克森俯身探看，外带微笑，内里两下分神：一半叹赏伍德伯恩小姐那份娇俏的美，一半赏识复现它的那手功夫；同时还在使劲回想，马奇到底授权他问到哪一步——问到求见伍德伯恩上校的手稿没有。他觉得自己僭了马奇的职分，预先打好两份道歉的腹稿：一份给编辑，为送去手稿道歉；一份给作者，为送还手稿道歉。
+“我得像照相那样纹丝不动吗？”伍德伯恩小姐问。“能说话不？”
+“想说说多少，”阿尔玛眯着眼说。“你也用不着铁板一块，也用不着——木头一块。”
+“哦，好刻薄！行，只要能说——您接着讲，富尔克森先生！”
+“我讲？这画没完我气都不敢出！”富尔克森叹道；在他心里那出戏的这个当口，上校正为退还手稿的事闹别扭，他觉得自己在看伍德伯恩小姐侧影的最后一眼。
+“她画得对不对？”姑娘问。
+“我分不清哪是哪，”富尔克森说。
+“哦，我巴不得*我*分得清！我可不想半个钟头老顶着一张纸片满街走。”
+“你照样可以唧唧喳喳，”阿尔玛提了一句。
+“哦，听听！富尔克森先生，这算对人的话吗？”
+“凭颜色就认得出哪个是哪个嘛，”富尔克森刚起了个头，忽然撇下这层人事，商业的灵感一来，一拍膝盖：“咱们可以*套色印*！”
+莱顿太太收起针线，两手捧着搁在膝上，绕过来看；她隔着眼镜把画和模特挑剔地打量一番。“画得很好，阿尔玛，”她说。
+伍德伯恩上校在桌子那头不安地守着。“方才说印我女儿的画像，富尔克森先生，您自然是说笑，先生。”
+“呃，我说不好——您要是反对——”
+“我反对，先生——断然反对，”上校说。
+“那就此作罢，自然——我不过是——”
+“作罢才不呢！”姑娘叫起来。“谁知道画的是谁？我就是要印！我要以‘奴隶制的头像’露面——跟‘自由的头像’打对台。”
 
 ===Original===
 
-It could not be from the caprice that had formerly taken him; it must be from a definite purpose; again he realized this. “Of course; you are right,” he said. “I wish I could have answered that old man differently. I fancy he was bound up in his son, though he quarrelled with him, and crossed him. But I couldn’t do it; it wasn’t possible.” He said to himself that if she said “No,” now, he would be ruled by her agreement with him; and if she disagreed with him, he would be ruled still by the chance, and would go no more to the Dryfooses’. He found himself embarrassed to the point of blushing when she said nothing, and left him, as it were, on his own hands. “I should like to have given him that comfort; I fancy he hasn’t much comfort in life; but there seems no comfort in me.” He dropped his head in a fit attitude for compassion; but she poured no pity upon it.
-“There is no comfort for us in ourselves,” she said. “It’s hard to get outside; but there’s only despair within. When we think we have done something for others, by some great effort, we find it’s all for our own vanity.”
-“Yes,” said Beaton. “If I could paint pictures for righteousness’ sake, I should have been glad to do Conrad Dryfoos for his father. I felt sorry for him. Did the rest seem very much broken up? You saw them all?”
-“Not all. Miss Dryfoos was ill, her sister said. It’s hard to tell how much people suffer. His mother seemed bewildered. The younger sister is a simple creature; she looks like him; I think she must have something of his spirit.”
-“Not much spirit of any kind, I imagine,” said Beaton. “But she’s amiably material. Did they say Miss Dryfoos was seriously ill?”
-“No. I supposed she might be prostrated by her brother’s death.”
-“Does she seem that kind of person to you, Miss Vance?” asked Beaton.
-“I don’t know. I haven’t tried to see so much of them as I might, the past winter. I was not sure about her when I met her; I’ve never seen much of people, except in my own set, and the﻿—very poor. I have been afraid I didn’t understand her. She may have a kind of pride that would not let her do herself justice.”
-Beaton felt the unconscious dislike in the endeavor of praise. “Then she seems to you like a person whose life﻿—its trials, its chances﻿—would make more of than she is now?”
-“I didn’t say that.
+“There’ll be a revolution inside of forty-eight hours, and we’ll have the Colonel’s system going wherever a copy of *Every Other Week* circulates,” said Fulkerson.
+“This sketch belongs to me,” Alma interposed. “I’m not going to let it be printed.”
+“Oh, mah goodness!” said Miss Woodburn, laughing good-humoredly. “That’s becose you were brought up to hate slavery.”
+“I should like Mr. Beaton to see it,” said Mrs. Leighton, in a sort of absent tone. She added, to Fulkerson: “I rather expected he might be in tonight.”
+“Well, if he comes we’ll leave it to Beaton,” Fulkerson said, with relief in the solution, and an anxious glance at the Colonel, across the table, to see how he took that form of the joke. Miss Woodburn intercepted his glance and laughed, and Fulkerson laughed, too, but rather forlornly.
+Alma set her lips primly and turned her head first on one side and then on the other to look at the sketch. “I don’t think we’ll leave it to Mr. Beaton, even if he comes.”
+“We left the other design for the cover to Beaton,” Fulkerson insinuated. “I guess you needn’t be afraid of him.”
+“Is it a question of my being afraid?” Alma asked; she seemed coolly intent on her drawing.
+“Miss Leighton thinks he ought to be afraid of her,” Miss Woodburn explained.
+“It’s a question of *his* courage, then?” said Alma.
+“Well, I don’t think there are many young ladies that Beaton’s afraid of,” said Fulkerson, giving himself the respite of this purely random remark, while he interrogated the faces of Mrs. Leighton and Colonel Woodburn for some light upon the tendency of their daughters’ words.
+He was not helped by Mrs. Leighton’s saying, with a certain anxiety, “I don’t know what you mean, Mr. Fulkerson.”
+“Well, you’re as much in the dark as I am myself, then,” said Fulkerson. “I suppose I meant that Beaton is rather﻿—a﻿—favorite, you know. The women like him.”
+Mrs. Leighton sighed, and Colonel Woodburn rose and left the room.
 
 ===Chinese===
 
-不能再凭从前带走他的那种任性回去了；必须凭一个明确的目的；这一层他又意识到了。“当然；你说得对，”他说。“但愿我能换个回答给那老人。我料想他是把心拴在儿子身上的，尽管同儿子吵，作儿子的对。可我办不到；不可能。”他对自己说，她此刻若说“不”，他就听她的，同她一致；她若同他不一致，他也还是听这份机遇的，从此不再登德赖富斯家的门。她什么也不说，等于把他掠在他自己手里，他窘得几乎红脸。“我本想给他那一点安慰；我料想他生活里没有多少安慰；可我身上像是没有安慰。”他垂下头，一副正好领受怜悯的姿势；她却一滴怜悯也没有浇下来。
-“我们自己身上没有安慰，”她说。“走到自身外头很难；可里头只有绝望。我们自以为花了大力气替旁人做了什么，回头发现全是为了自己的虚荣。”
-“是，”比顿说。“我若能为义而画，我是乐意替他父亲画康拉德·德赖富斯的。我怜他。其余的人像是很垮了？你全见到了？”
-“没有全见。德赖富斯小姐病了，她妹妹说。人受多少苦，难说。他母亲像是懵了。妹妹是个简单的人；长得像他；我想她身上必有几分他的精神。”
-“什么精神我也看不多，”比顿说。“不过她随和地实际。她们说德赖富斯小姐病重？”
-“没说。我猜她是叫弟弟的死压垮了。”
-“她像是那一种人吗，万斯小姐？”比顿问。
-“说不上。这一冬我没像本可以的那样多接近他们。初见她时我拿不准她；除了自己圈子里的人和——很穷的人，我见的人世不多。我一直怕我不了解她。她也许有一种骄傲，不肯为自己辩白。”
-比顿觉出这份夸奖的努力里不自觉的厌意。“那么在你看来，她像一个人，她的生活——它的磨难、它的机遇——会把她造就得比她如今的样儿更多？”
-“我没有那样说。”
-
-===Original===
-
-I can’t judge of her at all; but where we don’t know, don’t you think we ought to imagine the best?”
-“Oh yes,” said Beaton. “I didn’t know but what I once said of them might have prejudiced you against them. I have accused myself of it.” He always took a tone of conscientiousness, of self-censure, in talking with Miss Vance; he could not help it.
-“Oh no. And I never allowed myself to form any judgment of her. She is very pretty, don’t you think, in a kind of way?”
-“Very.”
-“She has a beautiful brunette coloring: that floury white and the delicate pink in it. Her eyes are beautiful.”
-“She’s graceful, too,” said Beaton. “I’ve tried her in color; but I didn’t make it out.”
-“I’ve wondered sometimes,” said Miss Vance, “whether that elusive quality you find in some people you try to paint doesn’t characterize them all through. Miss Dryfoos might be ever so much finer and better than we would find out in the society way that seems the only way.”
-“Perhaps,” said Beaton, gloomily; and he went away profoundly discouraged by this last analysis of Christine’s character. The angelic imperviousness of Miss Vance to properties of which his own wickedness was so keenly aware in Christine might have made him laugh, if it had not been such a serious affair with him. As it was, he smiled to think how very differently Alma Leighton would have judged her from Miss Vance’s premises. He liked that clear vision of Alma’s even when it pierced his own disguises. Yes, that was the light he had let die out, and it might have shone upon his path through life. Beaton never felt so poignantly the disadvantage of having on any given occasion been wanting to his own interests through his self-love as in this. He had no one to blame but himself for what had happened, but he blamed Alma for what might happen in the future because she shut out the way of retrieval and return. When he thought of the attitude she had taken toward him, it seemed incredible, and he was always longing to give her a final chance to reverse her final judgment. It appeared to him that the time had come for this now, if ever.
-
-===Chinese===
-
-“我全然评不了她；可是在我们不知道的地方，你不觉得我们该往最好处想吗？”
-“哦，是，”比顿说。“我不知道我从前说他们的什么话，会不会叫你对他们存了偏见。我为此自责过。”同万斯小姐说话，他总拿一副良知、自责的调子；不由自主。
-“哦，不会。我也从不容自己对她们下什么断语。她很美，你不觉得吗，就她那一路？”
-“很美。”
-“她有那种深色皮肤里最美的成色：那种粉白，里头透着娇嫩的粉。她的眼睛美。”
-“她还有风致，”比顿说。“我试过用色彩画她；没画成。”
-“我有时纳闷，”万斯小姐说，“你在有些人身上捉不住的那个品质，会不会贯通他们整个人。德赖富斯小姐也许比我们用社交这条路数——那仿佛是唯一的路数——所能探明的，精美得多、良善得多。”
-“也许吧，”比顿阴郁地说；对克里斯汀性情的这最后一番剖析，叫他深深泄气地走了。万斯小姐对那些品质的天使般的无感——他自己那点邪气在克里斯汀身上感得那样锐——本可以叫他发笑，若不是这于他是一桩严肃的事。此刻他倒是笑了，笑阿尔玛·莱顿若从万斯小姐的前出发，会得出多么不同的评判。他喜欢阿尔玛那副清明，哪怕它刺穿他自己的伪装。是的，那就是他任其熄灭的光，它本可以照他一生的路。比顿从没有这样痛切地感到过这层亏欠：任哪个场合，一任自尊误了自己的利益。事到如今，怪不着旁人，只能怪他自己；可他把将来可能出的岔子怪在阿尔玛头上，因为是她封了挽回和回头的那条路。一想起她对他摆下的那副态度，便觉得难以置信；他总在渴望给她最后一个机会，推翻她那最后的判决。此刻，在他看来，时机到了——倘若有时机的话。
+“不出四十八钟头就是一场革命，凡是《隔周刊》卖到的地方，上校的制度就开花，”富尔克森说。
+“这张画是我的，”阿尔玛插话。“我不许它印。”
+“哦，我的天哪！”伍德伯恩小姐好脾气地笑。“那是因为你从小叫人教得恨奴隶制。”
+“我倒愿意比顿先生看看它，”莱顿太太说，心不在焉的口气。她朝富尔克森补了一句：“我还当他今晚会来呢。”
+“呃，他要来了，咱们就交给比顿裁决，”富尔克森说，为这个解法松了口气，又隔着桌子不安地瞟了上校一眼，看他怎么受这个形式的玩笑。伍德伯恩小姐截住他这一眼，笑起来；富尔克森也笑，笑得挺凄惶。
+阿尔玛抿紧嘴唇，头歪到这边又歪到那边看她的画。“我看就算他来，也不交比顿先生裁决。”
+“上一个封面设计咱们可是交给比顿了，”富尔克森话里有话。“我看你用不着怕他。”
+“这同我怕不怕有关系吗？”阿尔玛问；她冷冷地专心画着。
+“莱顿小姐的意思是，该他怕她，”伍德伯恩小姐解释。
+“那就是同*他的*胆子有关系了？”阿尔玛说。
+“呃，比顿害怕的年轻小姐，我看没有几位，”富尔克森说，拿这句纯系乱放的话给自己缓一口气，一面盘问莱顿太太和伍德伯恩上校的脸色，想从中寻出两位小姐话头的走向。
+莱顿太太一句“我不明白您的意思，富尔克森先生”带着几分焦急，并没有帮上他。
+“呃，那您同我一样摸黑喽，”富尔克森说。“我大概是说，比顿这个人挺招人疼的，你知道。女人们喜欢他。”
+莱顿太太叹了口气；伍德伯恩上校起身出了屋。
 
 ### XV / 十五
 ===Original===
 
-While we are still young we feel a kind of pride, a sort of fierce pleasure, in any important experience, such as we have read of or heard of in the lives of others, no matter how painful. It was this pride, this pleasure, which Beaton now felt in realizing that the toils of fate were about him, that between him and a future of which Christine Dryfoos must be the genius there was nothing but the will, the mood, the fancy of a girl who had not given him the hope that either could ever again be in his favor. He had nothing to trust to, in fact, but his knowledge that he had once had them all; she did not deny that; but neither did she conceal that he had flung away his power over them, and she had told him that they never could be his again. A man knows that he can love and wholly cease to love, not once merely, but several times; he recognizes the fact in regard to himself, both theoretically and practically; but in regard to women he cherishes the superstition of the romances that love is once for all, and forever. It was because Beaton would not believe that Alma Leighton, being a woman, could put him out of her heart after suffering him to steal into it, that he now hoped anything from her, and she had been so explicit when they last spoke of that affair that he did not hope much. He said to himself that he was going to cast himself on her mercy, to take whatever chance of life, love, and work there was in her having the smallest pity on him. If she would have none, then there was but one thing he could do: marry Christine and go abroad. He did not see how he could bring this alternative to bear upon Alma; even if she knew what he would do in case of a final rejection, he had grounds for fearing she would not care; but he brought it to bear upon himself, and it nerved him to a desperate courage. He could hardly wait for evening to come, before he went to see her; when it came, it seemed to have come too soon. He had wrought himself thoroughly into the conviction that he was in earnest, and that everything depended upon her answer to him, but it was not till he found himself in her presence, and alone with her, that he realized the truth of his conviction.
+In the silence that followed, Fulkerson looked from one lady to the other with dismay. “I seem to have put my foot in it, somehow,” he suggested, and Miss Woodburn gave a cry of laughter.
+“Poo’ Mr. Fulkerson! *Poo’* Mr. Fulkerson! Papa thoat you wanted him to go.”
+“Wanted him to go?” repeated Fulkerson.
+“We always mention Mr. Beaton when we want to get rid of papa.”
+“Well, it seems to me that I *have* noticed that he didn’t take much interest in Beaton, as a general topic. But I don’t know that I ever saw it drive him out of the room before!”
+“Well, he isn’t always so bad,” said Miss Woodburn. “But it was a case of hate at first sight, and it seems to be growin’ on papa.”
+“Well, I can understand that,” said Fulkerson. “The impulse to destroy Beaton is something that everybody has to struggle against at the start.”
+“I must say, Mr. Fulkerson,” said Mrs. Leighton, in the tremor through which she nerved herself to differ openly with anyone she liked, “I never had to struggle with anything of the kind, in regard to Mr. Beaton. He has always been most respectful and﻿—and﻿—considerate, with *me*, whatever he has been with others.”
+“Well, of course, Mrs. Leighton!” Fulkerson came back in a soothing tone. “But you see you’re the rule that proves the exception. I was speaking of the way *men* felt about Beaton. It’s different with ladies; I just said so.”
+“Is it always different?” Alma asked, lifting her head and her hand from her drawing, and staring at it absently.
+Fulkerson pushed both his hands through his whiskers. “Look here! Look here!” he said. “Won’t somebody start some other subject? We haven’t had the weather up yet, have we? Or the opera? What is the matter with a few remarks about politics?”
+“Why, Ah thoat you lahked to toak about the staff of yo’ magazine,” said Miss Woodburn.
+“Oh, I do!” said Fulkerson. “But not always about the same member of it. He gets monotonous, when he doesn’t get complicated. I’ve just come round from the Marches’,” he added, to Mrs. Leighton.
+“I suppose they’ve got thoroughly settled in their apartment by this time.” Mrs. Leighton said something like this whenever the Marches were mentioned. At the bottom of her heart she had not forgiven them for not taking her rooms; she had liked their looks so much; and she was always hoping that they were uncomfortable or dissatisfied; she could not help wanting them punished a little.
 
 ===Chinese===
 
-年轻的时候，任何一桩重大阅历——我们在旁人的生平里读到过、听说过的那一种，无论多痛——都叫我们起一种骄傲，一种近乎凶狠的快乐。此刻比顿感到的正是这份骄傲、这份快乐：他意识到命运的罗网正罩着自己，在他同一个以克里斯汀·德赖富斯为守护神的未来之间，只隔着一个姑娘的意志、心境和兴致——而这姑娘不曾给过他半点指望，说那三样里无论哪样还会再向着他。事实上，他能信托的只有一条知识：他曾经三样全有过；这一点她不否认；可她也不掩饰，他把对它们的权柄亲手扔了，而且她告诉过他，它们永不会再归他。男人知道，自己能够爱，也能够爱尽，不止一回，是好几回；对己他理论上实践上都认这个账；对女人，他却抱着罗曼司的迷信，认定爱是一锤子买卖，一爱永爱。正因为比顿不肯相信阿尔玛·莱顿身为女人，会在容他潜进心扉之后，又把他撵出去，他此刻才对她存着指望；而上回两人谈起那桩事，她话说得那样决绝，他其实指望得很少。他对自己说，他要把自己抛到她的慈悲上，她若还有一星半点的怜他，那里面有什么生机、爱情和工作的机会，他就拿什么。她若全然没有，那他只剩一件事可做：娶克里斯汀，出国。他看不出怎样拿这个备选去撜阿尔玛；即便她知道他遭最终拒绝后会怎么做，他也有理由怕她根本不在乎；可他拿它撜动了自己，它给他撑出一股亡命的勇气。他几乎等不得天黑就要去见她；天黑了，又像来得太快。他把自己彻底铸进了这个确信：他是认真的，一切全系于她的回答；可直到他发觉自己到了她面前、单独同她在一起，他才明白这确信是真的。
+随之而来的沉默里，富尔克森从一位太太脸上望到另一位太太脸上，一脸惊惶。“我像是踩了雷，”他试探着说；伍德伯恩小姐迸出一声大笑。
+“可怜的富尔克森先生！*可怜的*富尔克森先生！爸爸当您是要他走。”
+“要他走？”富尔克森重复。
+“我们想让爸爸走开的时候，就提比顿先生。”
+“呃，我好像也*注意*到，比顿这个总议题他不大感兴趣。可我从没见过这一招把他赶出房门！”
+“呃，他也不总是这么糟，”伍德伯恩小姐说。“可那是一桩一见就恨，看来越恨越深。”
+“呃，这我能懂，”富尔克森说。“‘想弄死比顿’这股冲动，起头人人都要挣扎着克制。”
+“我可得说，富尔克森先生，”莱顿太太说，声音发颤——她就靠这颤给自己壮胆，好公开顶撞一位她喜欢的人——“对比顿先生，我从来不用克制这一类的什么。他对我一向顶尊重、顶——顶体谅，不论他对别人怎样。”
+“那当然，莱顿太太！”富尔克森赶紧安抚。“可您瞧，您这条正是证明例外的常例。我说的是*男人*们对比顿的看法。对女士们不一样；我刚说过。”
+“总不一样吗？”阿尔玛抬起头、抬起画笔，怔怔地望着画问。
+富尔克森两只手插进络腮胡里。“别这样！别这样！”他说。“谁换个别的话头好不好？天气还没谈过呢，是不是？还有歌剧？聊几句政治如何？”
+“咦，我还当您最爱谈贵刊的同人呢，”伍德伯恩小姐说。
+“哦，爱谈！”富尔克森说。“可不能老谈同一位。他呀，不闹复杂就闹单调。我刚从马奇家过来，”他向莱顿太太添了一句。
+“想必这会儿他们在公寓里彻底安顿好了吧。”每逢提到马奇夫妇，莱顿太太总来这么一句。她心底始终没原谅他们没租她的房间；她太喜欢他们那副仪表了；她总盼着他们住得别扭、住得不如意；她忍不住想叫他们受一点小惩罚。
 
 ===Original===
 
-Then the influences of her grace, her gayety, her arch beauty, above all, her good sense, penetrated his soul like a subtle intoxication, and he said to himself that he was right; he could not live without her; these attributes of hers were what he needed to win him, to cheer him, to charm him, to guide him. He longed so to please her, to ingratiate himself with her, that he attempted to be light like her in his talk, but lapsed into abysmal absences and gloomy recesses of introspection.
-“What are you laughing at?” he asked, suddenly starting from one of these.
-“What you are thinking of.”
-“It’s nothing to laugh at. Do you know what I’m thinking of?”
-“Don’t tell, if it’s dreadful.”
-“Oh, I dare say you wouldn’t think it’s dreadful,” he said, with bitterness. “It’s simply the case of a man who has made a fool of himself and sees no help of retrieval in himself.”
-“Can anyone else help a man unmake a fool of himself?” she asked, with a smile.
-“Yes. In a case like this.”
-“Dear me! This is very interesting.”
-She did not ask him what the case was, but he was launched now, and he pressed on. “I am the man who has made a fool of himself﻿—”
+“Well, yes; as much as they ever will be,” Fulkerson answered. “The Boston style is pretty different, you know; and the Marches are old-fashioned folks, and I reckon they never went in much for bric-a-brac. They’ve put away nine or ten barrels of dragon candlesticks, but they keep finding new ones.”
+“Their landlady has just joined our class,” said Alma. “Isn’t her name Green? She happened to see my copy of *Every Other Week*, and said she knew the editor; and told me.”
+“Well, it’s a little world,” said Fulkerson. “You seem to be touching elbows with everybody. Just think of your having had our head translator for a model.”
+“Ah think that your whole publication revolves aroand the Leighton family,” said Miss Woodburn.
+“That’s pretty much so,” Fulkerson admitted. “Anyhow, the publisher seems disposed to do so.”
+“Are you the publisher? I thought it was Mr. Dryfoos,” said Alma.
+“It is.”
 “Oh!”
-“And you can help me out if you will. Alma, I wish you could see me as I really am.”
-“Do you, Mr. Beaton? Perhaps I do.”
-“No; you don’t. You formulated me in a certain way, and you won’t allow for the change that takes place in everyone. *You* have changed; why shouldn’t I?”
-“Has this to do with your having made a fool of yourself?”
-“Yes.”
-“Oh! Then I don’t see how you have changed.”
-She laughed, and he too, ruefully. “You’re cruel. Not but what I deserve your mockery. But the change was not from the capacity of making a fool of myself. I suppose I shall always do that more or less﻿—unless you help me. Alma! Why can’t you have a little compassion? You know that I must always love you.”
-“Nothing makes me doubt that like your saying it, Mr. Beaton. But now you’ve broken your word﻿—”
-“You are to blame for that. You knew I couldn’t keep it!”
-“Yes, I’m to blame. I was wrong to let you come﻿—after that. And so I forgive you for speaking to me in that way again. But it’s perfectly impossible and perfectly useless for *me* to hear you anymore on that subject; and so﻿—goodbye!”
-She rose, and he perforce with her. “And do you mean it?” he asked. “Forever?”
-“Forever. This is truly the last time I will ever see you if I can help it.
+The tone and the word gave Fulkerson a discomfort which he promptly confessed. “Missed again.”
+The girls laughed, and he regained something of his lost spirits, and smiled upon their gayety, which lasted beyond any apparent reason for it.
+Miss Woodburn asked, “And is Mr. Dryfoos senio’ anything like *ouah* Mr. Dryfoos?”
+“Not the least.”
+“But he’s jost as exemplary?”
+“Yes; in his way.”
+“Well, Ah wish Ah could see all those pinks of puffection togethah, once.”
+“Why, look here! I’ve been thinking I’d celebrate a little, when the old gentleman gets back. Have a little supper﻿—something of that kind. How would you like to let me have your parlors for it, Mrs. Leighton? You ladies could stand on the stairs, and have a peep at us, in the bunch.”
+“Oh, mah! What a privilege! And will Miss Alma be there, with the othah contributors? Ah shall jost expah of envy!”
+“She won’t be there in person,” said Fulkerson, “but she’ll be represented by the head of the art department.”
+“Mah goodness! And who’ll the head of the publishing department represent?”
+“He can represent you,” said Alma.
+“Well, Ah want to be represented, someho’.”
+“We’ll have the banquet the night before you appear on the cover of our fourth number,” said Fulkerson.
+“Ah thoat that was doubly fo’bidden,” said Miss Woodburn. “By the stern parent and the envious awtust.”
+“We’ll get Beaton to get round them, somehow. I guess we can trust him to manage that.”
+Mrs. Leighton sighed her resentment of the implication.
 
 ===Chinese===
 
-于是她的风致、她的欢快、她那顽皮的美，尤其是她的明白事理，像一剂幽微的醉意渗进他的魂灵；他对自己说，他对了：没有她他活不成；她的这些品质正是他需要的——赢得他、宽慰他、迷住他、引领他。他那样想讨她欢心、讨她的好，谈吐间也学她的轻快，却一次次跌进深不见底的心不在焉和阴郁的自省洞穴。
-“你笑什么？”他从其中一次里猛然惊起，问。
-“笑你想的事。”
-“没什么可笑的。你知道我在想什么吗？”
-“要是可怕就别说。”
-“哦，我敢说你不会觉得可怕，”他刻毒地说。“不过是一个男人把自己弄成了傻子，又在自己身上看不见半条挽回的路。”
-“旁人能帮他把傻卸下来吗？”她含笑问。
-“能。这样的一桩就能。”
-“哎呀！这可有意思了。”
-她没有问他是哪一桩，可他已经开了闸，索性冲下去。“我便是那个把自己弄成傻子的男人——”
+“呃，是；多稳也就这么稳了，”富尔克森答。“波士顿的格调大不一样，您知道；马奇夫妇是老派人，谅来从来不大弄这些脆货。龙形烛台他们收了九十来桶，可总还有新冒出来的。”
+“他们的房东太太刚加入了我们班，”阿尔玛说。“她不是姓格林吗？她碰巧看见我那份《隔周刊》，说她认识编辑；就说了。”
+“呃，世界真小，”富尔克森说。“你们仿佛同人人都胳膊碰胳膊。想想吧，你们拿我们的首席翻译当过模特。”
+“我看你们整个这份刊物，就是围着莱顿家转的，”伍德伯恩小姐说。
+“差不多正是，”富尔克森认了。“反正发行人像是打算这么转。”
+“您是发行人？我还当是德赖富斯先生呢，”阿尔玛说。
+“是他。”
 “哦！”
-“你肯的话，能把我捞出来。阿尔玛，我但愿你能看看真实的我。”
-“是吗，比顿先生？说不定我看的就是。”
-“不；你看的不是。你按某个格式给我定了型，又不肯容许人人身上都会发生的变化。*你*就变了；我凭什么不能？”
-“这同你把自己弄成傻有什么相干？”
-“相干。”
-“哦！那我看不出你怎么变了。”
-她笑了，他也苦笑。“你狠。倒不是我配不上你的讥笑。可变的不是我犯傻的本事。这一条我大约永远要去犯——除非你帮我。阿尔玛！你为什么就不能有半点慈悲？你知道我必定永远爱你。”
-“再没有比你说出这句话，更叫我不信这一条的了，比顿先生。不过你如今是失了言——”
-“那得怪你。你早知道我守不住！”
-“对，怪我。我错了，不该让你来——在那以后。所以我饶你这回再那样同我说话。可要*我*再听你谈这个题目，是万万不能、也万万无用；所以——再见！”
-她站起来，他只得随着起。“你是当真？”他问。“永远？”
-“永远。但凡我拦得住，这真是最后一回见你。
+这一声“哦”叫富尔克森好不自在，他索性认了账：“又猜岔了。”
+姑娘们笑了；他找回几分丢掉的兴致，笑吟吟看着她们的欢腾——欢腾得没了明显的缘故还在欢腾。
+伍德伯恩小姐问：“那么老德赖富斯先生，同*咱们那位*德赖富斯先生像不像？”
+“一点也不像。”
+“可也一样地堪为楷模？”
+“是；各有各的路数。”
+“呃，我真想把这些十全的宝贝凑到一块儿，看一回。”
+“喍，我说！我正盘算着，等老先生回来，小小地庆祝一番。办一顿小小的晚宴——那一类。把客厅借我用用如何，莱顿太太？你们几位女士可以站在楼梯上看我们，成堆地看。”
+“哦，天哪！多大的体面！阿尔玛小姐也去吗，同其他撰稿人一起？我要羡慕死了！”
+“她本人不去，”富尔克森说，“但美术部主任将代表她出席。”
+“我的天！那么出版部主任代表谁呢？”
+“他可以代表你呀，”阿尔玛说。
+“呃，反正总得有人代表我。”
+“宴会就定在您上我们第四期封面的前夜，”富尔克森说。
+“我还当这事双重地犯禁呢，”伍德伯恩小姐说。“严父一道禁，妒忌的艺术家一道禁。”
+“我们叫比顿去绕开他们。这一层包在他身上，我信得过。”
+莱顿太太叹出一口气，叹的是这话里含的委屈。
 
 ===Original===
 
-Oh, I feel sorry enough for you!” she said, with a glance at his face. “I do believe you are in earnest. But it’s too late now. Don’t let us talk about it anymore! But we shall, if we meet, and so﻿—”
-“And so goodbye! Well, I’ve nothing more to say, and I might as well say that. I think you’ve been very good to me. It seems to me as if you had been﻿—shall I say it?﻿—trying to give me a chance. Is that so?”
-She dropped her eyes and did not answer.
-“You found it was no use! Well, I thank you for trying. It’s curious to think that I once had your trust, your regard, and now I haven’t it. You don’t mind my remembering that I had? It’ll be some little consolation, and I believe it will be some help. I know I can’t retrieve the past now. It *is* too late. It seems too preposterous﻿—perfectly lurid﻿—that I could have been going to tell you what a tangle I’d got myself in, and to ask you to help untangle me. I must choke in the infernal coil, but I’d like to have the sweetness of your pity in it﻿—whatever it is.”
-She put out her hand. “Whatever it is, I do pity you; I said that.”
-“Thank you.” He kissed the hand she gave him and went.
-He had gone on some such terms before; was it now for the last time? She believed it was. She felt in herself a satiety, a fatigue, in which his good looks, his invented airs and poses, his real trouble, were all alike repulsive. She did not acquit herself of the wrong of having let him think she might yet have liked him as she once did; but she had been honestly willing to see whether she could. It had mystified her to find that when they first met in New York, after their summer in St. Barnaby, she cared nothing for him; she had expected to punish him for his neglect, and then fancy him as before, but she did not. More and more she saw him selfish and mean, weak-willed, narrow-minded, and hard-hearted; and aimless, with all his talent. She admired his talent in proportion as she learned more of artists, and perceived how uncommon it was; but she said to herself that if she were going to devote herself to art, she would do it at firsthand. She was perfectly serene and happy in her final rejection of Beaton; he had worn out not only her fancy, but her sympathy, too.
+“I always feel that Mr. Beaton doesn’t do himself justice,” she began.
+Fulkerson could not forego the chance of a joke. “Well, maybe he would rather temper justice with mercy in a case like his.” This made both the younger ladies laugh. “I judge this is my chance to get off with my life,” he added, and he rose as he spoke. “Mrs. Leighton, I am about the only man of my sex who doesn’t thirst for Beaton’s blood most of the time. But I know him and I don’t. He’s more kinds of a good fellow than people generally understand. He doesn’t wear his heart upon his sleeve﻿—not his ulster sleeve, anyway. You can always count me on your side when it’s a question of finding Beaton not guilty if he’ll leave the State.”
+Alma set her drawing against the wall, in rising to say goodnight to Fulkerson. He bent over on his stick to look at it. “Well, it’s beautiful,” he sighed, with unconscious sincerity.
+Alma made him a courtesy of mock modesty. “Thanks to Miss Woodburn!”
+“Oh no! All she had to do was simply to stay put.”
+“Don’t you think Ah might have improved it if Ah had looked better?” the girl asked, gravely.
+“Oh, you *couldn’t*!” said Fulkerson, and he went off triumphant in their applause and their cries of “Which? which?”
+Mrs. Leighton sank deep into an accusing gloom when at last she found herself alone with her daughter. “I don’t know what you are thinking about, Alma Leighton. If you don’t like Mr. Beaton﻿—”
+“I don’t.”
+“You don’t? You know better than that. You know that you did care for him.”
+“Oh! that’s a very different thing. That’s a thing that can be got over.”
+“Got over!” repeated Mrs. Leighton, aghast.
+“Of course, it can! Don’t be romantic, mamma. People get over dozens of such fancies. They even marry for love two or three times.”
+“Never!” cried her mother, doing her best to feel shocked; and at last looking it.
+Her looking it had no effect upon Alma. “You can easily get over caring for people; but you can’t get over liking them﻿—if you like them because they are sweet and good. That’s what lasts. I was a simple goose, and he imposed upon me because he was a sophisticated goose. Now the case is reversed.”
+“He *does* care for you, now. You can see it. Why do you encourage him to come here?”
+“I don’t,” said Alma. “I will tell him to keep away if you like. But whether he comes or goes, it will be the same.”
+“Not to him, Alma! He is in love with you!”
 
 ===Chinese===
 
-哦，我为你难过得很呢！”她瞥一眼他的脸，说。“我信你是认真的。可如今太迟了。咱们别再谈它了！可一见面就免不了谈；所以——”
-“所以再见！嗯，我也没有别的可说，不如就这么说。我觉得你一直待我很好。我像是觉得，你一直在——我可以说吗？——试给我一个机会。是那样吗？”
-她垂下眼，没有答。
-“你发现没有用！嗯，谢谢你试过。想想也怪：我从前有过你的信任、你的看重，如今没有了。你不见怪我记着曾经有过吧？那也算一点小小的安慰，我想也会有一点用处。我知道如今挽不回过去了。*确实*太迟了。我本打算告诉你我把自己缠进了怎样一团乱麻，还要求你帮我解开——现在想来荒唐透顶，阴惨透顶。我只有在那条地狱的盘索里窒息；可我愿意里头带一点你怜惜的甜——不管它是什么。”
-她伸出手。“不管它是什么，我确实怜你；这话我说过了。”
-“谢谢你。”他吻了她递来的手，走了。
-从前他也照这样的条款走过；这回可是最后一回了吗？她相信是。她心里起了一种殹足，一种倦怠：他的俊脸、他编造的身段姿势、他真实的苦恼，在其中一样地叫她生厌。她并不开脱自己那份错处——容他以为她也许还像从前那样喜欢过他；可她当时也真是诚心诚意，想看看还能不能。夏天在圣巴纳比过完，两人初在纽约重逢，她发觉自己对他毫不动心，这把她自己也弄糊涂了；她原打算先罚一罚他的冷落，再照旧恋上他，却没有。她越来越看清他自私、小气、意志薄弱、心地窄狭、心肠硬；纵有一身天分，又全无目标。她越是多识得些艺术家，越觉出他天分之难得，便越钦佩这天分；可她对自己说，她若要献身艺术，就亲手去献。她最终回绝比顿，心安而快乐；他磨尽的不仅是她的恋慕，连她的同情也磨尽了。
+“我总觉得比顿先生委屈了他自己，”她开了腔。
+富尔克森不肯放过开玩笑的机会。“呃，他那种案子，他兴许宁可贵手从宽。”这句叫两位年轻小姐都笑了。“我看这会儿是我全身而退的机会，”他添道，说着站起身。“莱顿太太，我大概是同性里唯一不常渴着喝比顿的血的人。可我懂他，又不懂他。他是个比一般人以为的更多种的好人。他不把心戴在袖子上——至少不戴在粗大衣袖上。只要案子能办成‘放逐出境、宣告无罪’，找人说情，随时算我一个。”
+阿尔玛起身送富尔克森晚安，把画靠墙放好。他拄着手杖俯身去看。“喍，美极了，”他叹道，一派不自觉的真诚。
+阿尔玛朝他行了个装模作样的屈膝礼。“多亏伍德伯恩小姐！”
+“哪里！她只消坐稳不动就成。”
+“您不觉得，我要是长得再俊些，还能画得更好些吗？”姑娘一本正经地问。
+“哦，那可*不行*！”富尔克森说；他在她们的喝彩和“哪句？哪句？”的追问里得胜而去。
+末了莱顿太太总算同女儿单独在一起，沉进一股兴师问罪的阴郁。“我不知道你怎么想的，阿尔玛·莱顿。你要是不喜欢比顿先生——”
+“我不喜欢。”
+“不喜欢？你比谁都清楚。你知道你是动过心的。”
+“哦！那是另一码事。那种事过得去。”
+“过得去！”莱顿太太倒抽一口气。
+“当然过得去！别浪漫了，妈。这种痴念头，人们一生过得去几十桩。为爱情结婚都有两三回呢。”
+“不许胡说！”她母亲喊，竭力装出惊骇；末了也真装出了几分。
+装出的惊骇对阿尔玛毫无效力。“动心容易过去；喜欢可过不去——如果你喜欢一个人是因为他甜、他好。那才留得住。我当初是只呆鹅，他骗了我，因为他是只老于世故的鹅。如今案子倒过来了。”
+“他*如今*是在乎你的。看得出来。那你干吗总由着他上这儿来？”
+“我没有由着，”阿尔玛说。“您乐意，我就叫他别来。可他来不来，结果一个样。”
+“对他可不是一个样，阿尔玛！他爱着你！”
 
 ===Original===
 
-This was what her mother would not believe when Alma reported the interview to her; she would not believe it was the last time they should meet; death itself can hardly convince us that it is the last time of anything, of everything between ourselves and the dead. “Well, Alma,” she said, “I hope you’ll never regret what you’ve done.”
-“You may be sure I shall not regret it. If ever I’m low-spirited about anything, I’ll think of giving Mr. Beaton his freedom, and that will cheer me up.”
-“And don’t you expect to get married? Do you intend to be an old maid?” demanded her mother, in the bonds of the superstition women have so long been under to the effect that every woman must wish to get married, if for no other purpose than to avoid being an old maid.
-“Well, mamma,” said Alma, “I intend being a young one for a few years yet; and then I’ll see. If I meet the right person, all well and good; if not, not. But I shall pick and choose, as a man does; I won’t merely be picked and chosen.”
-“You can’t help yourself; you may be very glad if you *are* picked and chosen.”
-“What nonsense, mamma! A girl can get any man she wants, if she goes about it the right way. And when *my* ‘fated fairy prince’ comes along, I shall just simply make furious love to him and grab him. Of course, I shall make a decent pretence of talking in my sleep. I believe it’s done that way more than half the time. The fated fairy prince wouldn’t *see* the princess in nine cases out of ten if she didn’t say something; he would go mooning along after the maids of honor.”
-Mrs. Leighton tried to look unspeakable horror; but she broke down and laughed. “Well, you are a strange girl, Alma.”
-“I don’t know about that. But one thing I do know, mamma, and that is that Prince Beaton isn’t the F.F.P. for *me*. How strange *you* are, mamma! Don’t you think it would be perfectly *disgusting* to accept a person you didn’t care for, and let him go on and love you and marry you? It’s sickening.”
-“Why, certainly, Alma. It’s only because I know you *did* care for him once﻿—”
-“And now I don’t. And he *didn’t* care for me once, and now he does. And so we’re quits.”
-“If I could believe﻿—”
-“You had better brace up and try, mamma; for as Mr. Fulkerson says, it’s as sure as guns. From the crown of his head to the sole of his foot, he’s loathsome to me; and he keeps getting loathsomer. Ugh! Goodnight!”
+“He has never said so.”
+“And you would really let him say so, when you intend to refuse him?”
+“I can’t very well refuse him till he *does* say so.”
+This was undeniable. Mrs. Leighton could only demand, in an awful tone, “May I ask *why*﻿—if you cared for him; and I know you care for him still﻿—you will refuse him?”
+Alma laughed. “Because﻿—because I’m wedded to my Art, and I’m not going to commit bigamy, whatever I do.”
+“Alma!”
+“Well, then, because I don’t *like* him﻿—that is, I don’t believe in him, and don’t trust him. He’s fascinating, but he’s false and he’s fickle. He can’t help it, I dare say.”
+“And you are perfectly hard. Is it possible that you were actually pleased to have Mr. Fulkerson tease you about Mr. Dryfoos?”
+“Oh, good night, now, mamma! This is becoming personal.”
 
 ===Chinese===
 
-阿尔玛把这场谈话回报给母亲，母亲不肯信的就是这一条；她不肯信这是最后一面；死亡本身都很难叫我们相信，那是我们同死者之间任何事、一切事的最后一次。“唉，阿尔玛，”她说，“但愿你永远不后悔今天的做法。”
-“你尽管放心，我不会后悔。往后不管为什么事情绪低落，我就想想亲手还给了比顿先生自由，立刻就宽心了。”
-“那你不想嫁人啦？你打算当老姑娘？”母亲诘问，困在女人千百年来的迷信里——每个女人都必须想嫁人，哪怕只为免当老姑娘。
-“嗯，妈妈，”阿尔玛说，“我打算再当几年年轻的；到时候再看。遇着对的人，再好不过；遇不着，拉倒。可我要挑、要选，像男人那样；不能光叫人挑我、选我。”
-“由不得你；能*叫*人挑中选中的，你就该谢天谢地了。”
-“多糊涂啊，妈妈！姑娘只要路子对，想要哪个男人就能得到哪个。等*我*那位『命中注定的神仙王子』来的时候，我就干脆对他发起狂热的爱情，一把抓住他。当然，我会像模像样地装作说梦话。我相信十有六七都是这么成的。神仙王子十有八九*看不见*公主，除非她先开口；不然他就只顾追着宫女们痴痴地跑。”
-莱顿太太努力摆出一副说不出的惊骇；终究绷不住，笑了。“唉，你真是个古怪姑娘，阿尔玛。”
-“这我说不好。可有一件事我知道，妈妈：比顿王子不是*我*的那位神仙王子。可*你*才古怪呢，妈妈！你不觉得，答应一个自己无心的人，由着他爱你、娶你，是天底下最*恶心*的事吗？腻死人。”
-“哎呀，可不是，阿尔玛。只是因为我知道你从前*确实*有意于他——”
-“如今没了。而他*从前*并不有意于我，如今有了。咱们两讫。”
-“要是能信——”
-“您还是振作精神试着信吧，妈妈；照富尔克森先生的说法，这事儿千真万确。从头顶到脚底，他一身都叫我作呕；而且越来越呕。呸！晚安！”
+“他可从没说过。”
+“你既打算回绝他，还当真容他把话说出口？”
+“他还没*说*，我总不好回绝。”
+这驳不倒。莱顿太太只好拿出威严的腔调问：“我可不可以问一句*为什么*——你既然动过心；我知道你如今还在乎他——却要回绝他？”
+阿尔玛笑了。“因为——因为我嫁给了我的艺术，我不想犯重婚罪，干什么都不想。”
+“阿尔玛！”
+“那好吧，因为我不*喜欢*他——就是说，我不信他，信不过他。他迷人，可他虚假，他善变。这多半也由不得他。”
+“你可真是硬心肠。方才富尔克森先生拿德赖富斯先生打趣，你还真受用？”
+“哦，晚安吧，妈！这都问到人身上了。”
+
+## Part Third / 第三部
+===Original===
+
+
+
+===Chinese===
+
+第三部
 
 ### I / 一
 ===Original===
@@ -2796,255 +4449,6 @@ Beaton took these mockeries serenely, and shook hands with Miss Woodburn, with t
 “这种请帖你是怎么混到手的？我猜一家伙得挺起劲儿地四处暗示，嘿？”
 比顿安然受了这些取笑，同伍德伯恩小姐握手，那姿态像是早已同阿尔玛握过了。她两手交叠在身后站着。
 
-### IX / 九
-===Original===
-
-The Dryfooses went late to Mrs. Horn’s musicale, in spite of Mrs. Mandel’s advice. Christine made the delay, both because she wished to show Miss Vance that she was not anxious, and because she had some vague notion of the distinction of arriving late at any sort of entertainment. Mrs. Mandel insisted upon the difference between this musicale and an ordinary reception; but Christine rather fancied disturbing a company that had got seated, and perhaps making people rise and stand, while she found her way to her place, as she had seen them do for a tardy comer at the theatre.
-Mela, whom she did not admit to her reasons or feelings always, followed her with the servile admiration she had for all that Christine did; and she took on trust as somehow successful the result of Christine’s obstinacy, when they were allowed to stand against the wall at the back of the room through the whole of the long piece begun just before they came in. There had been no one to receive them; a few people, in the rear rows of chairs near them, turned their heads to glance at them, and then looked away again. Mela had her misgivings; but at the end of the piece Miss Vance came up to them at once, and then Mela knew that she had her eyes on them all the time, and that Christine must have been right. Christine said nothing about their coming late, and so Mela did not make any excuse, and Miss Vance seemed to expect none. She glanced with a sort of surprise at Conrad, when Christine introduced him; Mela did not know whether she liked their bringing him, till she shook hands with him, and said: “Oh, I am very glad indeed! Mr. Dryfoos and I have met before.” Without explaining where or when, she led them to her aunt and presented them, and then said, “I’m going to put you with some friends of yours,” and quickly seated them next the Marches. Mela liked that well enough; she thought she might have some joking with Mr. March, for all his wife was so stiff; but the look which Christine wore seemed to forbid, provisionally at least, any such recreation. On her part, Christine was cool with the Marches. It went through her mind that they must have told Miss Vance they knew her; and perhaps they had boasted of her intimacy. She relaxed a little toward them when she saw Beaton leaning against the wall at the end of the row next Mrs. March.
-
-===Chinese===
-
-德赖富斯一家到底没听曼德尔太太的劝，去霍恩太太的音乐会去晚了。是克里斯汀拖的延：一来她要让万斯小姐看看自己并不上心；二来她隐隐觉得，不论什么消遣，迟到自有身份。曼德尔太太坚执这场音乐会同寻常招待会不一样；可克里斯汀倒偏爱揽扰一座已经坐定的宾客，兴许还要叫人们起身站立，等她寻到自己的座位——戏园子里迟到的人进来，她见过大家这么伺候。
-米拉——克里斯汀的缘故和心思并不回回对她说——亦步亦趋，怀着她对克里斯汀所作所为一概有的那份奴性的崇拜；克里斯汀拤出来的结果，是两人被容许靠在屋子后墙站着，听完了进场前刚开头的那支长曲子——这结果她也就照单信作某种成功。没有人出来接待她们；后排靠近她们的几个人回头瞥了瞥，又把目光挪开。米拉心里犯嘀咕；可一曲终了，万斯小姐立刻朝她们过来，米拉这才明白，人家眼睛一直在她们身上，克里斯汀必定是对的。克里斯汀对迟到一字不提，米拉也就不找借口，万斯小姐也像没等着谁道歉。克里斯汀引见康拉德时，她朝他略略一讶；米拉拿不准她喜欢不喜欢他们带上他，直到她同他握手说：“哦，我真高兴！德赖富斯先生同我先前会过。”也没说明在哪儿、什么时候，她领他们到姑母跟前引见了，随后说：“我把你们安插在你们几位朋友旁边，”很快请他们在马奇夫妇邻座坐下。这个米拉很中意；她想同马奇先生开开玩笑——哪怕他太太那样端着；可克里斯汀脸上那副神气，至少暂时禁止了这类消遣。克里斯汀这边，对马奇夫妇淡淡的。她心里闪过一个念头：准是他们告诉万斯小姐他们认识她；兴许还吹过同她的交情。待看见比顿靠在马奇太太那排座末头的墙上，她对他们的态度松了些。
-
-===Original===
-
-Then she conjectured that he might have told Miss Vance of her acquaintance with the Marches, and she bent forward and nodded to Mrs. March across Conrad, Mela, and Mr. March. She conceived of him as a sort of hand of her father’s, but she was willing to take them at their apparent social valuation for the time. She leaned back in her chair, and did not look up at Beaton after the first furtive glance, though she felt his eyes on her.
-The music began again almost at once, before Mela had time to make Conrad tell her where Miss Vance had met him before. She would not have minded interrupting the music; but everyone else seemed so attentive, even Christine, that she had not the courage.
-The concert went on to an end without realizing for her the ideal of pleasure which one ought to find in society. She was not exacting, but it seemed to her there were very few young men, and when the music was over, and their opportunity came to be sociable, they were not very sociable. They were not introduced, for one thing; but it appeared to Mela that they might have got introduced, if they had any sense; she saw them looking at her, and she was glad she had dressed so much; she was dressed more than any other lady there, and either because she was the most dressed of any person there, or because it had got around who her father was, she felt that she had made an impression on the young men. In her satisfaction with this, and from her good nature, she was contented to be served with her refreshments after the concert by Mr. March, and to remain joking with him. She was at her ease; she let her hoarse voice out in her largest laugh; she accused him, to the admiration of those near, of getting her into a perfect gale. It appeared to her, in her own pleasure, her mission to illustrate to the rather subdued people about her what a good time really was, so that they could have it if they wanted it. Her joy was crowned when March modestly professed himself unworthy to monopolize her, and explained how selfish he felt in talking to a young lady when there were so many young men dying to do so.
-“Oh, pshaw, dyun’, yes!” cried Mela, tasting the irony. “I guess I see them!”
-He asked if he might really introduce a friend of his to her, and she said, Well, yes, if he thought he could live to get to her; and March brought up a man whom he thought very young and Mela thought very old.
-
-===Chinese===
-
-随即她又猜，说不定是他把马奇家认识她这事说给万斯小姐了；便隔着康拉德、米拉和马奇先生，朝马奇太太俯身点了点头。她把马奇看作她父亲的一只手，但眼下也乐意按他们表面上的社交行价收下他们。她靠回椅背，头一眼偷瞟之后不再抬头看比顿，虽然觉出他的眼睛在自己身上。
-音乐几乎立刻又起，米拉还没来得及问康拉德，万斯小姐先前在哪儿遇见的他。打断音乐她倒不怕；可人人那样凝神，连克里斯汀都是，她没了这个胆。
-音乐会一路开到终场，没让她尝到人在社交场里该尝到的那份乐子的理想。她并不挑剔，可年轻男人好像寥寥无几；音乐一完，大伙儿交游的机会来了，他们又不大交游。一来没人给引见；可米拉看，他们但凡有点脑子，自会想法子引见；她看见他们朝自己望，庆幸自己穿得这样隆重；在场的太太小姐里她穿得最隆重；或因为她是一身之最，或因为父亲是谁已经传开了，她觉得自己给年轻男人们留下了印象。她在这份满足里，加上天生的好性子，乐意由马奇先生替她张罗会后的茶点，留在原地同他说笑。她自在极了；放开她那沙嗓子，笑出最大的声量；她指控马奇先生把她引进了一场十级大风——四座为之叹服。在她自己的欢喜里，她自觉负有一桩使命：向周围这班菸头菸脑的人示范什么叫真正的快活，好教他们想要就能有。待马奇先生谦逊地自称不配独占她，解释说这么多年轻先生挤破头想同她说话，他却霸着一位小姐，自己都觉得自私，她的欢喜登峰造极了。
-“哦，呸，想得美！”米拉喊着，尝出了反话。“他们我还看不清！”
-他问能不能真给他引见一位朋友；她说：行啊，只要他摘摸自己活得过走到她跟前的路；马奇领来一个男人——马奇觉得他很年轻，米拉觉得他很老。
-
-===Original===
-
-He was a contributor to *Every Other Week*, and so March knew him; he believed himself a student of human nature in behalf of literature, and he now set about studying Mela. He tempted her to express her opinion on all points, and he laughed so amiably at the boldness and humorous vigor of her ideas that she was delighted with him. She asked him if he was a New Yorker by birth; and she told him she pitied him, when he said he had never been West. She professed herself perfectly sick of New York, and urged him to go to Moffitt if he wanted to see a real live town. He wondered if it would do to put her into literature just as she was, with all her slang and brag, but he decided that he would have to subdue her a great deal: he did not see how he could reconcile the facts of her conversation with the facts of her appearance: her beauty, her splendor of dress, her apparent right to be where she was. These things perplexed him; he was afraid the great American novel, if true, must be incredible. Mela said he ought to hear her sister go on about New York when they first came; but she reckoned that Christine was getting so she could put up with it a little better, now. She looked significantly across the room to the place where Christine was now talking with Beaton; and the student of human nature asked, Was she here? and, Would she introduce him? Mela said she would, the first chance she got; and she added, They would be much pleased to have him call. She felt herself to be having a beautiful time, and she got directly upon such intimate terms with the student of human nature that she laughed with him about some peculiarities of his, such as his going so far about to ask things he wanted to know from her; she said she never did believe in beating about the bush much. She had noticed the same thing in Miss Vance when she came to call that day; and when the young man owned that he came rather a good deal to Mrs. Horn’s house, she asked him, Well, what sort of a girl was Miss Vance, anyway, and where did he suppose she had met her brother? The student of human nature could not say as to this, and as to Miss Vance he judged it safest to treat of the non-society side of her character, her activity in charity, her special devotion to the work among the poor on the East Side, which she personally engaged in.
-“Oh, that’s where Conrad goes, too!” Mela interrupted.
-
-===Chinese===
-
-这人是*《隔周》*的撰稿人，马奇因此识得他；他自命为替文学研究人性，当下便研究起草米拉来。他诱她对各样题目发表意见，又那样和蔼地笑她那些见解的大胆泼辣，笑得她欢喜透了他。她问他是不是纽约土生；听他说没去过西部，她说自己可怜他。她自表对纽约腻透了，撺撥他去莫菲特，要看一座活的城。他盘算把她原封不动写进文学里——连同那口俚语和大话——行不行；随即断定非大加驯化不可：他看不出怎么把她言谈的实情同她仪表的实情调和起来：她的美貌，她衣着的华艳，她身在此地显而易见的资格。这些东西叫他迷惑；他怕伟大的美国小说若真实，必难置信。米拉说，该听听她姐姐刚来纽约那阵怎么数落它；不过她料想克里斯汀如今熬得过去一点了。她意味深长地朝屋子那头看——克里斯汀正同比顿说话；这位人性的研究者问：她在那儿吗？能给引见吗？米拉说一有机会就引见；还添一句：她们会极高兴他去家里做客。她自觉正过着一段美好时光，同这位人性研究者的交情火箭般直上，直上到可以拿他的怪处同他打趣——比方他问个想知道的事偏要绕那么远的路；她说她从来不大会拐弯抹角。那天万斯小姐来拜访时她也看出这个来；待年轻人承认自己到霍恩太太家来得相当勤，她便问：那么万斯小姐到底是怎么个姑娘，他又猜她在哪儿遇见的她弟弟？人性的研究者对后一节说不上来；对万斯小姐，他断定最稳妥的是谈她性格里非社交的那一面：她在慈善里的活跃，她对东边区穷人工作特别的虔敬——那是她亲身投入的。
-“哦，康拉德去的就是那儿！”米拉插进来。
-
-===Original===
-
-“I’ll bet anything that’s where she met him. I *wisht* I could tell Christine! But I suppose she would want to kill me, if I was to speak to her *now*.”
-The student of human nature said, politely, “Oh, shall I take you to her?”
-Mela answered, “I guess you better *not*!” with a laugh so significant that he could not help his inferences concerning both Christine’s absorption in the person she was talking with and the habitual violence of her temper. He made note of how Mela helplessly spoke of all her family by their names, as if he were already intimate with them; he fancied that if he could get that in skillfully, it would be a valuable color in his study; the English lord whom she should astonish with it began to form himself out of the dramatic nebulosity in his mind, and to whirl on a definite orbit in American society. But he was puzzled to decide whether Mela’s willingness to take him into her confidence on short notice was typical or personal: the trait of a daughter of the natural-gas millionaire, or a foible of her own.
-Beaton talked with Christine the greater part of the evening that was left after the concert. He was very grave, and took the tone of a fatherly friend; he spoke guardedly of the people present, and moderated the severity of some of Christine’s judgments of their looks and costumes. He did this out of a sort of unreasoned allegiance to Margaret, whom he was in the mood of wishing to please by being very kind and good, as she always was. He had the sense also of atoning by this behavior for some reckless things he had said before that to Christine; he put on a sad, reproving air with her, and gave her the feeling of being held in check.
-She chafed at it, and said, glancing at Margaret in talk with her brother, “I don’t think Miss Vance is so very pretty, do you?”
-“I never think whether she’s pretty or not,” said Beaton, with dreamy affectation. “She is merely perfect. Does she know your brother?”
-“So *she* says. I didn’t suppose Conrad ever went anywhere, except to tenement-houses.”
-“It might have been there,” Beaton suggested. “She goes among friendless people everywhere.”
-“Maybe that’s the reason she came to see *us*!” said Christine.
-Beaton looked at her with his smouldering eyes, and felt the wish to say, “Yes, it was exactly that,” but he only allowed himself to deny the possibility of any such motive in that case.
-
-===Chinese===
-
-“我敢打赌，准是在那儿遇见的。真*巴不得*能告诉克里斯汀！不过*这会儿*去同她搭话，她非宰了我不可。”
-人性的研究者客气地说：“哦，要我把您带过去吗？”
-米拉答：“我看你顶好*别*！”那一笑意味深长，他不由得推想：克里斯汀对同她说话的那位何等专注，她的脾气又何等惯于火爆。他记下米拉怎样不由自主地直呼全家人的名字，仿佛他早已是自家人；他想，这一笔若能安放得巧，是他研究里一抹宝贵的颜色；那位该被这颜色惊到的英国勋爵，已从他脑海的戏剧性星云里渐渐成形，在美国社交界一条明确的轨道上旋转起来。可他拿不准米拉这份一见就交心的爽快，是典型还是个人：是天然气百万千金的特征，还是她自己的小癖。
-音乐会之后剩下的夜里，比顿大部分时间同克里斯汀说话。他很庄重，拿出父执朋友的调子；他字斟句酌地品评在场的人，把克里斯汀对他们相貌和衣着的某些酷评往下按。他这样做，出于对玛格丽特一种无理由的忠忱——他正处在想讨她欢心的心境里，办法就是自己也非常和善、非常好，像她一贯的那样。他也存着赎罪之感：先前对克里斯汀说过些孟浪话，借此补报；他摆出一副哀伤的、管教的神气对她，给她一种被勒着的感觉。
-她被勒得不耐，瞥一眼正同她弟弟说话的玛格丽特，说：“我看万斯小姐也未必多漂亮，你说呢？”
-“我从不想她漂亮不漂亮，”比顿说，恍惚其词。“她只是完美。她认识你弟弟？”
-“她*这么*说。我还当康拉德除了出租大院哪儿也不去呢。”
-“兴许就在那儿认识的，”比顿提示。“她到处的无友之人中间去。”
-“怪不得她来看*我们*！”克里斯汀说。
-比顿用他那双幽幽燃烧的眼睛看她，很想说不：对，正是那样；可他只容自己否认那一层动机的可能。
-
-===Original===
-
-He added: “I am so glad you know her, Miss Dryfoos. I never met Miss Vance without feeling myself better and truer, somehow; or the wish to be so.”
-“And you think *we* might be improved, too?” Christine retorted. “Well, I must say you’re not very flattering, Mr. Beaton, anyway.”
-Beaton would have liked to answer her according to her cattishness, with a good clawing sarcasm that would leave its smart in her pride; but he was being good, and he could not change all at once. Besides, the girl’s attitude under the social honor done her interested him. He was sure she had never been in such good company before, but he could see that she was not in the least affected by the experience. He had told her who this person and that was; and he saw she had understood that the names were of consequence; but she seemed to feel her equality with them all. Her serenity was not obviously akin to the savage stoicism in which Beaton hid his own consciousness of social inferiority; but having won his way in the world so far by his talent, his personal quality, he did not conceive the simple fact in her case. Christine was self-possessed because she felt that a knowledge of her father’s fortune had got around, and she had the peace which money gives to ignorance; but Beaton attributed her poise to indifference to social values. This, while he inwardly sneered at it, avenged him upon his own too keen sense of them, and, together with his temporary allegiance to Margaret’s goodness, kept him from retaliating Christine’s vulgarity. He said, “I don’t see how that could be,” and left the question of flattery to settle itself.
-The people began to go away, following each other up to take leave of Mrs. Horn. Christine watched them with unconcern, and either because she would not be governed by the general movement, or because she liked being with Beaton, gave no sign of going. Mela was still talking to the student of human nature, sending out her laugh in deep gurgles amid the unimaginable confidences she was making him about herself, her family, the staff of *Every Other Week*, Mrs. Mandel, and the kind of life they had all led before she came to them.
-
-===Chinese===
-
-他又说：“你认识她，我真高兴，德赖富斯小姐。我每见万斯小姐一回，就觉得自己不知怎么更好些、更真些；或者起了想这样的念头。”
-“那么您觉得*我们*也有可改进的？”克里斯汀反唇。“嗯，我得说，您可不大会捧人，比顿先生。”
-照她这股猫劲儿，比顿本想还她一顿抓人的讥诮，叫她的骄傲疼个够；可他正在行善，一时转不过来。何况这姑娘受了社交抬举之后的态度，他有兴趣。他断定她从没进过这样体面的圈子，可他看得出这场合对她全无影响。这一位是谁、那一位是谁，他都告诉她了；他看出她明白这些名字的分量；可她像是自觉同他们个个平等。她这份安然，同比顿藏自己社交自卑的那份野蛮的斯多葛，显见得不是一路；可比顿凭天分、凭人格一路赢到今天，到她这一例反倒认不得这个简单事实了。克里斯汀之所以镇定，是因为她觉得父亲的家财已经传开，她享着金钱给无知的那份太平；比顿却把她的稳定归之于对社交价值的不动心。这一层，他内心冷笑，却也替他自己那过敏的价值感出了口气；加上对玛格丽特之善的暂时效忠，他没去报复克里斯汀的俗。他说：“我看不见得会那样，”把奉承不奉承的问题掠给它自生了。
-人们开始散去，一个跟着一个上前向霍恩太太告辞。克里斯汀漠然看着，或因为不肯随大流，或因为喜欢同比顿在一起，毫无走意。米拉还在同人性研究者说笑，深深的咕噜声送出她的笑，夹杂着她对他倾吐的难以想象的体己话——她自己、她全家、《隔周》编辑部、曼德尔太太，还有她来之前一家人过的那种日子。
-
-===Original===
-
-He was not a blind devotee of art for art’s sake, and though he felt that if one could portray Mela just as she was she would be the richest possible material, he was rather ashamed to know some of the things she told him; and he kept looking anxiously about for a chance of escape. The company had reduced itself to the Dryfoos groups and some friends of Mrs. Horn’s who had the right to linger, when Margaret crossed the room with Conrad to Christine and Beaton.
-“I’m so glad, Miss Dryfoos, to find that I was not quite a stranger to you all when I ventured to call, the other day. Your brother and I are rather old acquaintances, though I never knew who he was before. I don’t know just how to say we met where he is valued so much. I suppose I mustn’t try to say how much,” she added, with a look of deep regard at him.
-Conrad blushed and stood folding his arms tight over his breast, while his sister received Margaret’s confession with the suspicion which was her first feeling in regard to any new thing. What she concluded was that this girl was trying to get in with them, for reasons of her own. She said: “Yes; it’s the first *I* ever heard of his knowing you. He’s so much taken up with his meetings, he didn’t want to come tonight.”
-Margaret drew in her lip before she answered, without apparent resentment of the awkwardness or ungraciousness, whichever she found it: “I don’t wonder! You become so absorbed in such work that you think nothing else is worthwhile. But I’m glad Mr. Dryfoos could come with you; I’m *so* glad you could all come; I knew you would enjoy the music. Do sit down﻿—”
-“No,” said Christine, bluntly; “we must be going. Mela!” she called out, “come!”
-The last group about Mrs. Horn looked round, but Christine advanced upon them undismayed, and took the hand Mrs. Horn promptly gave her. “Well, I must bid you good night.”
-“Oh, good night,” murmured the elder lady. “So very kind of you to come.”
-“I’ve had the best kind of a time,” said Mela, cordially. “I hain’t laughed so much, I don’t know when.”
-“Oh, I’m glad you enjoyed it,” said Mrs. Horn, in the same polite murmur she had used with Christine; but she said nothing to either sister about any future meeting.
-They were apparently not troubled. Mela said over her shoulder to the student of human nature, “The next time I see you I’ll *give* it to you for what you said about Moffitt.”
-
-===Chinese===
-
-他不是为艺术而艺术的盲目信徒；虽说他觉得，若能把米拉原样描画出来，她将是最丰富不过的材料，可她讲的有些事他知道了都臊得慌；他一面焦灼地四下张望脱身之机。宾客只剩德赖富斯家和霍恩太太几位有权流连的老友了，这时玛格丽特同康拉德穿过屋子，走到克里斯汀同比顿跟前。
-“真高兴，德赖富斯小姐，那天我冒昧拜访，原来对你们全家不算全然生疏。您弟弟同我算老相识了，虽然我先前不知道他是谁。我们在哪儿相识的——他在那儿那样受敬重——这话我不知道怎么讲。那份敬重有多重，想必更不容我说，”她添一句，深深关怀地望他一眼。
-康拉德红了脸，两臂紧抱在胸前站着；他姐姐接下玛格丽特这番自陈，用的是她对待一切新事物的第一反应——狐疑。她的结论是：这姑娘正想法巴进他们家来，自有她的算盘。她说：“是吗；他认识你，这还是我*头一回*听说。他叫他的会缠得死死的，今晚还是不想来呢。”
-玛格丽特抿了抿嘴才回答，对这份尴尬或不客气——随它是哪个——不见恼：“我不怪他！人一沉进那种工作，就觉得别的什么都不值做了。可德赖富斯先生能陪你们来，我真高兴；你们全都能来，我*太*高兴了；我就知道你们会喜欢这音乐。坐一坐——”
-“不，”克里斯汀直截了当；“我们该走了。米拉！”她喊，“来！”
-围着霍恩太太的最后一小圈人回过头来；克里斯汀毫无惧色地逼上前去，握住霍恩太太赶忙伸出的手。“嗯，我得向您道晚安了。”
-“哦，晚安，”年长的太太低语。“承蒙光临。”
-“我玩得再好没有啦，”米拉热诚地说。“都记不清多咱笑得这么痛快过了。”
-“哦，你们喜欢就好，”霍恩太太说，还是方才对克里斯汀那套客套的低语；可对两位小姐日后再会的话，她一句也没有。
-她们显然也不在意。米拉回头冲人性研究者喊：“下回见着你，非把你说莫菲特那些话*整*你一顿不可。”
-
-===Original===
-
-Margaret made some entreating paces after them, but she did not succeed in covering the retreat of the sisters against critical conjecture. She could only say to Conrad, as if recurring to the subject, “I *hope* we can get our friends to play for us some night. I know it isn’t any real help, but such things take the poor creatures out of themselves for the time being, don’t you think?”
-“Oh yes,” he answered. “They’re good in that way.” He turned back hesitatingly to Mrs. Horn, and said, with a blush, “I thank you for a happy evening.”
-“Oh, I am very glad,” she replied, in her murmur.
-One of the old friends of the house arched her eyebrows in saying good night, and offered the two young men remaining seats home in her carriage. Beaton gloomily refused, and she kept herself from asking the student of human nature, till she had got him into her carriage, “What *is* Moffitt, and what did you say about it?”
----
-“Now you see, Margaret,” said Mrs. Horn, with bated triumph, when the people were all gone.
-“Yes, I see,” the girl consented. “From one point of view, of course it’s been a failure. I don’t think we’ve given Miss Dryfoos a pleasure, but perhaps nobody could. And at least we’ve given her the opportunity of enjoying herself.”
-“Such people,” said Mrs. Horn, philosophically, “people with their money, must of course be received sooner or later. You can’t keep them out. Only, I believe I would rather let someone else begin with them. The Leightons didn’t come?”
-“I sent them cards. I *couldn’t* call again.”
-Mrs. Horn sighed a little. “I suppose Mr. Dryfoos is one of your fellow-philanthropists?”
-“He’s one of the workers,” said Margaret. “I met him several times at the Hall, but I only knew his first name. I think he’s a great friend of Father Benedict; he seems devoted to the work. Don’t you think he looks *good*?”
-“Very,” said Mrs. Horn, with a color of censure in her assent. “The younger girl seemed more amiable than her sister. But what manners!”
-“Dreadful!” said Margaret, with knit brows, and a pursed mouth of humorous suffering. “But she appeared to feel very much at home.”
-“Oh, as to that, neither of them was much abashed. Do you suppose Mr. Beaton gave the other one some hints for that quaint dress of hers? I don’t imagine that black and lace is her own invention. She seems to have some sort of strange fascination for him.”
-
-===Chinese===
-
-玛格丽特追了几步相送，终没能替这对姊妹的撤退挡住旁人的揣度。她只能对康拉德说，像重提旧话：“我*盼*着哪天能请咱们的朋友来给咱们演奏。我知道那算不得真帮助；可这样的东西能让那些可怜人一时忘了自己，你说是不是？”
-“哦，是，”他答。“那一面是好的。”他迟疑地回身向霍恩太太，红着脸说：“谢谢您，今晚很愉快。”
-“哦，我真高兴，”她低声答。
-宅子的一位老朋友道晚安时挑起了眉毛，主动让剩下的两位男士搭她的马车回家。比顿阴郁地谢绝了；她把话忍到人性研究者上了车才问：“莫菲特*到底*是什么，你说了它什么来着？”
----
-“这回你看见了，玛格丽特，”人散尽了，霍恩太太压着得意说。
-“是，我看见了，”姑娘认可。“从一个角度看，今晚当然是失败了。我们没让德赖富斯小姐得着乐趣——不过怕也没人能给。至少我们给了她一个享受自己的机会。”
-“这样的人家，”霍恩太太哲学道，“有他们那份钱的人家，早晚总得接纳。拦不住的。只是，换了我，宁愿让别人开头。莱顿家没来？”
-“我寄了帖子。再*不能*登门了。”
-霍恩太太轻轻叹气。“德赖富斯先生算是你们慈善同道中的一位？”
-“他是做工的人，”玛格丽特说。“我在会堂遇见过他好几回，只知道他的教名。我想他是本尼迪克特神父的好朋友；他像是全心扑在那工作上。你不觉得他一脸*善*相？”
-“很善，”霍恩太太应着，应许里带一点贬责的颜色。“妹妹倒比姐姐随和。可那做派！”
-“吓人！”玛格丽特说，眉头拧着，嘴痛苦地努着，含着谐谑。“不过她倒像宾至如归。”
-“哦，那说起来，姐妹俩谁也不大知道害臊。你猜比顿给她另一位那身怪衣裳出过主意？黑配花边，我算不出于她自己的发明。她像是对他有股说不出的迷劲。”
-
-===Original===
-
-“She’s very picturesque,” Margaret explained. “And artists see points in people that the rest of us don’t.”
-“Could it be her money?” Mrs. Horn insinuated. “He must be very poor.”
-“But he isn’t base,” retorted the girl, with a generous indignation that made her aunt smile.
-“Oh no; but if he fancies her so picturesque, it doesn’t follow that he would object to her being rich.”
-“It would with a man like Mr. Beaton!”
-“You are an idealist, Margaret. I suppose your Mr. March has some disinterested motive in paying court to Miss Mela﻿—Pamela, I suppose, is her name. He talked to her longer than her literature would have lasted.”
-“He seems a very kind person,” said Margaret.
-“And Mr. Dryfoos pays his salary?”
-“I don’t know anything about that. But that wouldn’t make any difference with him.”
-Mrs. Horn laughed out at this security; but she was not displeased by the nobleness which it came from. She liked Margaret to be high-minded, and was really not distressed by any good that was in her.
----
-The Marches walked home, both because it was not far, and because they must spare in carriage hire at any rate. As soon as they were out of the house, she applied a point of conscience to him.
-“I don’t see how you could talk to that girl so long, Basil, and make her laugh so.”
-“Why, there seemed no one else to do it, till I thought of Kendricks.”
-“Yes, but I kept thinking, Now he’s pleasant to her because he thinks it’s to his interest. If she had no relation to *Every Other Week*, he wouldn’t waste his time on her.”
-“Isabel,” March complained, “I wish you wouldn’t think of me in *he*, *him*, and *his*; I never personalize you in my thoughts: you remain always a vague unindividualized essence, not quite without form and void, but nounless and pronounless. I call that a much more beautiful mental attitude toward the object of one’s affections. But if you must *he* and *him* and *his* me in your thoughts, I wish you’d have more kindly thoughts of me.”
-“Do you deny that it’s true, Basil?”
-“Do you believe that it’s true, Isabel?”
-“No matter. But could you excuse it if it were?”
-“Ah, I see you’d have been capable of it in my place, and you’re ashamed.”
-“Yes,” sighed the wife, “I’m afraid that I should. But tell me that *you* wouldn’t, Basil!”
-“I can tell you that I wasn’t. But I suppose that in a real exigency, I could truckle to the proprietary Dryfooses as well as you.”
-
-===Chinese===
-
-“她很有画意，”玛格丽特解说。“艺术家能在人身上看见我们旁人看不见的点。”
-“会不会是她的钱？”霍恩太太影影绰绰地说。“他一定很穷。”
-“可他不卑鄙，”姑娘反诘，那股慷慨的义愤叫姑母笑了。
-“哦，不；可他既觉得她那样有画意，并不因此就见怪她有钱。”
-“对比顿先生那样的人，就会见怪！”
-“你是个理想主义者，玛格丽特。照此说来，你们那位马奇先生巴结米拉小姐——帕梅拉，我猜是她的大名——也自有他无私的动机？他同她说的话，比她那点文学撑得起的时长得多。”
-“他像是个顶和善的人，”玛格丽特说。
-“德赖富斯先生付他薪水吧？”
-“这我不知道。可这于他无所谓。”
-霍恩太太为这份笃定笑出声；可它出自的那份高洁并不叫她不快。她喜欢玛格丽特心高，她身上任何好的东西也真不叫她苦恼。
----
-马奇夫妇步行回家，一因路不远，二因车钱横竖要省。一出宅门，她就把一条良心加到他身上。
-“我不明白你怎么能同那姑娘说那么久的话，贝西尔，还逗得她那样笑。”
-“咦，像是没有旁人肯干这个，直到我想起肯德里克斯（Kendricks）。”
-“是；可我一直想：他这会儿对她客气，因为他觉得于他有好处。她若同*《隔周》*不相干，他才不肯在她身上费工夫。”
-“伊莎贝尔，”马奇抱怨，“但愿你别拿「*他*」「*他*」「*他的*」想我；我思想上从不给你人格化：你始终是一团模糊的、未个别化的本质，不能说无形无虚空，倒也是无名词无代词。我管这叫对所爱对象美得多的一种心理姿势。可你既非拿「*他*」和「*他的*」想我不可，那就请你多想我点好。”
-“你否认这是真的，贝西尔？”
-“你相信这是真的，伊莎贝尔？”
-“不管它。可它若是真的，你能原谅吗？”
-“啊，我明白了：换你处在我的位子你也干得出来，你这是害臊。”
-“是，”妻子叹道，“我怕我也会。可你告诉我，*你*不会，贝西尔！”
-“我只能告诉你我没有。可真到了紧急关头，我想我向业主德赖富斯家屈膝的功夫，不输你。”
-
-===Original===
-
-“Oh no; you mustn’t, dear! I’m a woman, and I’m dreadfully afraid. But you must always be a man, especially with that horrid old Mr. Dryfoos. Promise me that you’ll never yield the least point to him in a matter of right and wrong!”
-“Not if he’s right and I’m wrong?”
-“Don’t trifle, dear! You know what I mean. Will you promise?”
-“I’ll promise to submit the point to you, and let you do the yielding. As for me, I shall be adamant. Nothing I like better.”
-“They’re dreadful, even that poor, good young fellow, who’s so different from all the rest; he’s awful, too, because you feel that he’s a martyr to them.”
-“And I never did like martyrs a great deal,” March interposed.
-“I wonder how they came to be there,” Mrs. March pursued, unmindful of his joke.
-“That is exactly what seemed to be puzzling Miss Mela about us. She asked, and I explained as well as I could; and then she told me that Miss Vance had come to call on them and invited them; and first they didn’t know how they could come till they thought of making Conrad bring them. But she didn’t say why Miss Vance called on them. Mr. Dryfoos doesn’t employ *her* on *Every Other Week*. But I suppose she has her own vile little motive.”
-“It can’t be their *money*; it *can’t* be!” sighed Mrs. March.
-“Well, I don’t know. We all respect money.”
-“Yes, but Miss Vance’s position is so secure. She needn’t pay court to those stupid, vulgar people.”
-“Well, let’s console ourselves with the belief that she would, if she needed. Such people as the Dryfooses are the raw material of good society. It isn’t made up of refined or meritorious people﻿—professors and litterateurs, ministers and musicians, and their families. All the fashionable people there tonight were like the Dryfooses a generation or two ago. I dare say the material works up faster now, and in a season or two you won’t know the Dryfooses from the other plutocrats. *They* will﻿—a little better than they do now; they’ll see a difference, but nothing radical, nothing painful. People who get up in the world by service to others﻿—through letters, or art, or science﻿—may have their modest little misgivings as to their social value, but people that rise by money﻿—especially if their gains are sudden﻿—never have.
-
-===Chinese===
-
-“哦，不；你可不许，亲爱的！我是女人，我怕得要死。可你必须永远做个男人，尤其对着那个可恶的德赖富斯老先生。答应我：在是非问题上，你永远不向他让一寸！”
-“他对我错的时候也不让？”
-“别打岔，亲爱的！你懂我的意思。答应不答应？”
-“我答应把这一点提交给你，由你来让。至于我，我是花岗岩。再没比这更合我意的了。”
-“他们可怕，连那个可怜的好小伙子也是——他同那家人全不一样；他也可怕，因为你觉出他是他们的殉道者。”
-“再说我本也不大喜欢殉道者，”马奇插话。
-“他们是怎么来的呢，”马奇太太接着问，没理会他的玩笑。
-“这正是米拉小姐对我们纳闷的。她问了，我尽力解释；随后她告诉我，是万斯小姐上他们家拜访又请了他们；起初他们不知道怎么来，后来想起叫康拉德带来。可她没说万斯小姐为什么拜访他们。德赖富斯先生可没雇*她*进*《隔周》*。不过我猜她自有她那点小小的坏动机。”
-“总不会是他们的*钱*；不会*是*的！”马奇太太叹道。
-“嗯，难说。钱我们个个都敬。”
-“是，可万斯小姐的地位稳如泰山。犯不着巴结那又蠢又俗的人家。”
-“嗯，咱们就这样宽宽心吧：她若需要，是会巴结的。德赖富斯这样的人家，是上流社会的原材料。上流社会并不是由文雅人或功业人组成的——教授文人、牧师乐师，连同他们的家眷。今晚在场的时髦人，一两代以前个个同德赖富斯家一个样。我敢说如今这材料加工得快了；一两个社交季之后，德赖富斯家同其余的财阀你就认不出了。*他们*自家认得出——比现在认得清楚些；他们看得出分别，可不痛，不伤筋骨。靠服务旁人起家的人——靠文字、艺术或科学——对自己社交上的价值，难免有那点小小的自疑；靠钱起家的——尤其横财——从来不会。
-
-===Original===
-
-And that’s the kind of people that form our nobility; there’s no use pretending that we haven’t a nobility; we might as well pretend we haven’t first-class cars in the presence of a vestibuled Pullman. Those girls had no more doubt of their right to be there than if they had been duchesses: *we* thought it was very nice of Miss Vance to come and ask us, but *they* didn’t; they weren’t afraid, or the least embarrassed; they were perfectly natural﻿—like born aristocrats. And you may be sure that if the plutocracy that now owns the country ever sees fit to take on the outward signs of an aristocracy﻿—titles, and arms, and ancestors﻿—it won’t falter from any inherent question of its worth. Money prizes and honors itself, and if there is anything it hasn’t got, it believes it can buy it.”
-“Well, Basil,” said his wife, “I hope you won’t get infected with Lindau’s ideas of rich people. Some of them are very good and kind.”
-“Who denies that? Not even Lindau himself. It’s all right. And the great thing is that the evening’s enjoyment is over. I’ve got my society smile off, and I’m radiantly happy. Go on with your little pessimistic diatribes, Isabel; you can’t spoil *my* pleasure.”
----
-“I could see,” said Mela, as she and Christine drove home together, “that she was as jealous as she could be, all the time you was talkun’ to Mr. Beaton. She pretended to be talkun’ to Conrad, but she kep’ her eye on you pretty close, I can tell you. I bet she just got us there to see how him and you would act together. And I reckon she was satisfied. He’s dead gone on you, Chris.”
-Christine listened with a dreamy pleasure to the flatteries with which Mela plied her in the hope of some return in kind, and not at all because she felt spitefully toward Miss Vance, or in anywise wished her ill. “Who was that fellow with you so long?” asked Christine. “I suppose you turned yourself inside out to him, like you always do.”
-Mela was transported by the cruel ingratitude. “It’s a lie! I didn’t tell him a single thing.”
----
-Conrad walked home, choosing to do so because he did not wish to hear his sisters’ talk of the evening, and because there was a tumult in his spirit which he wished to let have its way.
-
-===Chinese===
-
-而组成我们贵族的，正是这一种人；犯不着装作我们没有贵族；等于当着一节通廊普尔曼车，硬说我们没有头等车厢。那两个姑娘对自己在场权利的笃信，同公爵夫人没有两样：*我们*觉得万斯小姐来请，是天大的人情；*她们*不觉得；她们不怕，也不见一点窘；她们浑然天成——天生的贵族。而且你尽管放心：如今占有这个国家的财阀，哪天高兴披上贵族的外饰——头衔、纹章、祖先——绝不会被什么自身价值的疑问绊住。钱给自己颁奖、给自己加冕；它缺什么，它自信买得来。”
-“嗯，贝西尔，”妻子说，“但愿你别沾上林道那一套阔人的论调。他们中间也有很好、很和善的。”
-“谁否认了？连林道自己也不否认。没这事。要紧的是今晚这场享受总算完了。我脸上的社交笑容卸了妆，我光彩地快乐着。接着发你那套小小的悲观演说吧，伊莎贝尔；你败坏不了*我*的兴致。”
----
-“我看得出来，”回家路上米拉同克里斯汀同车，说，“你同比顿先生说话那阵子，她妒得不到了。她装着同康拉德说，眼可一直吊着你，我告诉你。我敢说她请咱们去，就为瞧瞧他同你怎么处。我瞧她也满意了。他为你神魂都顺倒了，克莉丝。”
-克里斯汀听着，梦里受用着米拉灌她的这些奉承——指望还报几句，倒不是她对万斯小姐怀什么恨，或巴望她倒霉。“同你缠那么久的那家伙是谁？”克里斯汀问。“我料你又把自己里外翻了个透，照你老样。”
-米拉叫这狠心的忘恩负气炸了。“瞎说！我一个字也没告诉他。”
----
-康拉德步行回家，特意走回去：一为不听姐姐们议论今晚，二为他心里有一场纷乱，想由它闹去。
-
-===Original===
-
-In his life with its single purpose, defeated by stronger wills than his own, and now struggling partially to fulfil itself in acts of devotion to others, the thought of women had entered scarcely more than in that of a child. His ideals were of a virginal vagueness; faces, voices, gestures had filled his fancy at times, but almost passionlessly; and the sensation that he now indulged was a kind of worship, ardent, but reverent and exalted. The brutal experiences of the world make us forget that there are such natures in it, and that they seem to come up out of the lowly earth as well as down from the high heaven. In the heart of this man well on toward thirty there had never been left the stain of a base thought; not that suggestion and conjecture had not visited him, but that he had not entertained them, or in anywise made them his. In a Catholic age and country, he would have been one of those monks who are sainted after death for the angelic purity of their lives, and whose names are invoked by believers in moments of trial, like San Luigi Gonzaga. As he now walked along thinking, with a lover’s beatified smile on his face, of how Margaret Vance had spoken and looked, he dramatized scenes in which he approved himself to her by acts of goodness and unselfishness, and died to please her for the sake of others. He made her praise him for them, to his face, when he disclaimed their merit, and after his death, when he could not. All the time he was poignantly sensible of her grace, her elegance, her style; they seemed to intoxicate him; some tones of her voice thrilled through his nerves, and some looks turned his brain with a delicious, swooning sense of her beauty; her refinement bewildered him. But all this did not admit the idea of possession, even of aspiration. At the most his worship only set her beyond the love of other men as far as beyond his own.
-
-===Chinese===
-
-在他这目标单一的一生里——先被比他硬的意志挫败，如今在侍奉他人的虔诚里部分地挣扎着自我成全——女人的念头进来的少，不比孩子多。他的理想贞洁而朦胧；面容、声音、手势间或填满过他的想望，却几乎不带欲念；此刻他沉溺的这份感觉，是一种崇拜，炽烈，却恭敬而圣洁。世道的粗暴经验使我们忘了世上还有这样的天性，忘了他们仿佛既从卑下的泥土里长上来，也从高天降下来。这个年近三十的男人心里，从不曾沾过一个卑鄙念头的污；不是暗示和揣想不曾来访，而是他不曾留它们住，不曾收它们作自己的。在天主教的世纪和国度，他本会是那种修士——死后因一生的天使般纯洁封圣，信徒在危难时呼求他们的名字，如圣路易吉·贡扎加（San Luigi Gonzaga）。此刻他一路走一路想，脸上带着恋人那种有福的笑，想玛格丽特·万斯怎样说话、怎样顾盼；他在心里排演一出出戏：他以上善和无私的行动向她证明自己，为旁人的缘故死去讨她的欢心。他让她当着面夸他这些事——他自谦不受；又让她在他死后夸——他已听不见。这全程里，他痛切地感到她的风致、她的优雅、她的格调；它们像酒一样醉他；她的某些声调颤过他的神经，某些眼色叫他那阵甜美的、昏晕的她的美，把脑子都翻转了；她的精致叫他惶惑。可这一切不容纳占有的念头，连想望都不容。至多，他的崇拜只是把她放到别的男人的爱慕够不着的地方，同放到他自己的够不着的地方一样远。
-
 ### V / 五
 ===Original===
 
@@ -3505,204 +4909,263 @@ Christine made no effort to break the constraint that fell upon the table at thi
 “妇女在会中要闭口不言，”老太太庄严地说。
 “妈，您又来了！我看您这话要是说给如今哪位女牧师听，准得招祸。”米拉四下里找人都腔，咯咯地哑声笑了。
 
-### X / 十
+### IX / 九
 ===Original===
 
-In spite of the experience of the whole race from time immemorial, when death comes to anyone we know we helplessly regard it as an incident of life, which will presently go on as before. Perhaps this is an instinctive perception of the truth that it does go on somewhere; but we have a sense of death as absolutely the end even for earth only if it relates to someone remote or indifferent to us. March tried to project Lindau to the necessary distance from himself in order to realize the fact in his case, but he could not, though the man with whom his youth had been associated in a poetic friendship had not actually reentered the region of his affection to the same degree, or in any like degree. The changed conditions forbade that. He had a soreness of heart concerning him; but he could not make sure whether this soreness was grief for his death, or remorse for his own uncandor with him about Dryfoos, or a foreboding of that accounting with his conscience which he knew his wife would now exact of him down to the last minutest particular of their joint and several behavior toward Lindau ever since they had met him in New York.
-He felt something knock against his shoulder, and he looked up to have his hat struck from his head by a horse’s nose. He saw the horse put his foot on the hat, and he reflected, “Now it will always look like an accordion,” and he heard the horse’s driver address him some sarcasms before he could fully awaken to the situation. He was standing bareheaded in the middle of Fifth Avenue and blocking the tide of carriages flowing in either direction. Among the faces put out of the carriage windows he saw that of Dryfoos looking from a coupé. The old man knew him, and said, “Jump in here, Mr. March”; and March, who had mechanically picked up his hat, and was thinking, “Now I shall have to tell Isabel about this at once, and she will never trust me on the street again without her,” mechanically obeyed. Her confidence in him had been undermined by his being so near Conrad when he was shot; and it went through his mind that he would get Dryfoos to drive him to a hatter’s, where he could buy a new hat, and not be obliged to confess his narrow escape to his wife till the incident was some days old and she could bear it better.
+The Dryfooses went late to Mrs. Horn’s musicale, in spite of Mrs. Mandel’s advice. Christine made the delay, both because she wished to show Miss Vance that she was not anxious, and because she had some vague notion of the distinction of arriving late at any sort of entertainment. Mrs. Mandel insisted upon the difference between this musicale and an ordinary reception; but Christine rather fancied disturbing a company that had got seated, and perhaps making people rise and stand, while she found her way to her place, as she had seen them do for a tardy comer at the theatre.
+Mela, whom she did not admit to her reasons or feelings always, followed her with the servile admiration she had for all that Christine did; and she took on trust as somehow successful the result of Christine’s obstinacy, when they were allowed to stand against the wall at the back of the room through the whole of the long piece begun just before they came in. There had been no one to receive them; a few people, in the rear rows of chairs near them, turned their heads to glance at them, and then looked away again. Mela had her misgivings; but at the end of the piece Miss Vance came up to them at once, and then Mela knew that she had her eyes on them all the time, and that Christine must have been right. Christine said nothing about their coming late, and so Mela did not make any excuse, and Miss Vance seemed to expect none. She glanced with a sort of surprise at Conrad, when Christine introduced him; Mela did not know whether she liked their bringing him, till she shook hands with him, and said: “Oh, I am very glad indeed! Mr. Dryfoos and I have met before.” Without explaining where or when, she led them to her aunt and presented them, and then said, “I’m going to put you with some friends of yours,” and quickly seated them next the Marches. Mela liked that well enough; she thought she might have some joking with Mr. March, for all his wife was so stiff; but the look which Christine wore seemed to forbid, provisionally at least, any such recreation. On her part, Christine was cool with the Marches. It went through her mind that they must have told Miss Vance they knew her; and perhaps they had boasted of her intimacy. She relaxed a little toward them when she saw Beaton leaning against the wall at the end of the row next Mrs. March.
 
 ===Chinese===
 
-虽有全人类亘古以来的经验在，死亡一旦落到我们认识的人头上，我们还是无可奈何地把它当作生活里的一段插曲，以为生活转眼又会照旧过下去。也许这是对“它确实在什么地方继续着”这一真相的本能感知；可只有当死者与我们疏远、无关痛痒时，我们才觉得死是绝对的终结——哪怕只就人间而论。马奇试着把林道推到自己以外必要的距离之外，好把他的死当作事实来领会，可他做不到，尽管这位当年以诗意的情谊牵系着他青春的人，重逢后其实并没有真的重新走进他心里多深，连近似旧日的程度都谈不上。变化的境况不容许那样。他心里为他发酸发疼；可这疼究竟是哀他的死，还是悔自己在德赖富斯的事上对他不够坦白，还是预感到老婆如今要他向良心清账——他知道她会逼他把从在纽约重逢那天起，两口子各自和共同对林道的一言一行，清算到最细的末节。
-他觉得有什么东西撞上肩膀，一抬头，帽子已被一只马鼻子挥飞。他眼看着马蹄踩上帽子，心里还想：“这下它永远要像只手风琴了”；等他完全醒过神来，才听见车夫冲他甩过来几句挖苦。他光着头站在第五大道当中，把两股对开的车流全堵住了。从车窗里探出的那些脸中间，他看见了德赖富斯的脸，正从一辆双座马车里张望。老头子认出了他，说：“上车来吧，马奇先生。”马奇机械地拾起帽子，心里正想：“这下得马上把这事告诉伊莎贝尔，往后她上街再不肯放心让我一个人了”，随即又机械地服从了。他离挨枪子的康拉德那么近，她对她的信任早被动摇了；他转念想让德赖富斯送他去帽店，买顶新帽子，免得当场向老婆招供这番死里逃生——等这事过上几天，她能受得住了再说。
+德赖富斯一家到底没听曼德尔太太的劝，去霍恩太太的音乐会去晚了。是克里斯汀拖的延：一来她要让万斯小姐看看自己并不上心；二来她隐隐觉得，不论什么消遣，迟到自有身份。曼德尔太太坚执这场音乐会同寻常招待会不一样；可克里斯汀倒偏爱揽扰一座已经坐定的宾客，兴许还要叫人们起身站立，等她寻到自己的座位——戏园子里迟到的人进来，她见过大家这么伺候。
+米拉——克里斯汀的缘故和心思并不回回对她说——亦步亦趋，怀着她对克里斯汀所作所为一概有的那份奴性的崇拜；克里斯汀拤出来的结果，是两人被容许靠在屋子后墙站着，听完了进场前刚开头的那支长曲子——这结果她也就照单信作某种成功。没有人出来接待她们；后排靠近她们的几个人回头瞥了瞥，又把目光挪开。米拉心里犯嘀咕；可一曲终了，万斯小姐立刻朝她们过来，米拉这才明白，人家眼睛一直在她们身上，克里斯汀必定是对的。克里斯汀对迟到一字不提，米拉也就不找借口，万斯小姐也像没等着谁道歉。克里斯汀引见康拉德时，她朝他略略一讶；米拉拿不准她喜欢不喜欢他们带上他，直到她同他握手说：“哦，我真高兴！德赖富斯先生同我先前会过。”也没说明在哪儿、什么时候，她领他们到姑母跟前引见了，随后说：“我把你们安插在你们几位朋友旁边，”很快请他们在马奇夫妇邻座坐下。这个米拉很中意；她想同马奇先生开开玩笑——哪怕他太太那样端着；可克里斯汀脸上那副神气，至少暂时禁止了这类消遣。克里斯汀这边，对马奇夫妇淡淡的。她心里闪过一个念头：准是他们告诉万斯小姐他们认识她；兴许还吹过同她的交情。待看见比顿靠在马奇太太那排座末头的墙上，她对他们的态度松了些。
 
 ===Original===
 
-It quite drove Lindau’s death out of his mind for the moment; and when Dryfoos said if he was going home he would drive up to the first cross-street and turn back with him, March said he would be glad if he would take him to a hat-store. The old man put his head out again and told the driver to take them to the Fifth Avenue Hotel. “There’s a hat-store around there somewhere, seems to me,” he said; and they talked of March’s accident as well as they could in the rattle and clatter of the street till they reached the place. March got his hat, passing a joke with the hatter about the impossibility of pressing his old hat over again, and came out to thank Dryfoos and take leave of him.
-“If you ain’t in any great hurry,” the old man said, “I wish you’d get in here a minute. I’d like to have a little talk with you.”
-“Oh, certainly,” said March, and he thought: “It’s coming now about what he intends to do with *Every Other Week*. Well, I might as well have all the misery at once and have it over.”
-Dryfoos called up to his driver, who bent his head down sidewise to listen: “Go over there on Madison Avenue, onto that asphalt, and keep drivin’ up and down till I stop you. I can’t hear myself think on these pavements,” he said to March. But after they got upon the asphalt, and began smoothly rolling over it, he seemed in no haste to begin. At last he said, “I wanted to talk with you about that﻿—that Dutchman that was at my dinner﻿—Lindau,” and March’s heart gave a jump with wonder whether he could already have heard of Lindau’s death; but in an instant he perceived that this was impossible. “I been talkin’ with Fulkerson about him, and he says they had to take the balance of his arm off.”
-March nodded; it seemed to him he could not speak. He could not make out from the close face of the old man anything of his motive. It was set, but set as a piece of broken mechanism is when it has lost the power to relax itself. There was no other history in it of what the man had passed through in his son’s death.
-“I don’t know,” Dryfoos resumed, looking aside at the cloth window-strap, which he kept fingering, “as you quite understood what made me the maddest. I didn’t tell him I could talk Dutch, because I can’t keep it up with a regular German; but my father was Pennsylvany Dutch, and I could understand what he was saying to you about me.
+Then she conjectured that he might have told Miss Vance of her acquaintance with the Marches, and she bent forward and nodded to Mrs. March across Conrad, Mela, and Mr. March. She conceived of him as a sort of hand of her father’s, but she was willing to take them at their apparent social valuation for the time. She leaned back in her chair, and did not look up at Beaton after the first furtive glance, though she felt his eyes on her.
+The music began again almost at once, before Mela had time to make Conrad tell her where Miss Vance had met him before. She would not have minded interrupting the music; but everyone else seemed so attentive, even Christine, that she had not the courage.
+The concert went on to an end without realizing for her the ideal of pleasure which one ought to find in society. She was not exacting, but it seemed to her there were very few young men, and when the music was over, and their opportunity came to be sociable, they were not very sociable. They were not introduced, for one thing; but it appeared to Mela that they might have got introduced, if they had any sense; she saw them looking at her, and she was glad she had dressed so much; she was dressed more than any other lady there, and either because she was the most dressed of any person there, or because it had got around who her father was, she felt that she had made an impression on the young men. In her satisfaction with this, and from her good nature, she was contented to be served with her refreshments after the concert by Mr. March, and to remain joking with him. She was at her ease; she let her hoarse voice out in her largest laugh; she accused him, to the admiration of those near, of getting her into a perfect gale. It appeared to her, in her own pleasure, her mission to illustrate to the rather subdued people about her what a good time really was, so that they could have it if they wanted it. Her joy was crowned when March modestly professed himself unworthy to monopolize her, and explained how selfish he felt in talking to a young lady when there were so many young men dying to do so.
+“Oh, pshaw, dyun’, yes!” cried Mela, tasting the irony. “I guess I see them!”
+He asked if he might really introduce a friend of his to her, and she said, Well, yes, if he thought he could live to get to her; and March brought up a man whom he thought very young and Mela thought very old.
 
 ===Chinese===
 
-这一下倒把林道的死暂时赶出了脑子；德赖富斯说，他要是回家，就把车赶到头一条横街，掉头送他回去；马奇说，劳驾送他去帽店就感激不尽了。老头子又探出头，吩咐车夫去第五大道饭店。“那边哪儿好像有家帽店，”他说；一路上街声震耳，他们勉勉强强把马奇遭的意外谈了几句，就到了地方。马奇买了帽子，同帽店老板打趣说那顶旧帽子再也烫不平了，然后出来向德赖富斯道谢告辞。
-“你要是不赶时候，”老头子说，“劳驾再上车坐一会儿。我想同你说几句。”
-“哦，当然，”马奇说，心里想着：“来了，要谈他打算把《隔周》怎么办了。也好，苦头不如一齐吃，吃完了事。”
-德赖富斯仰头吩咐车夫；车夫侧过头来听：“上麦迪逊大道那边，上那沥青路，来回遛，等我叫停。这些石板路上，我连自己的念头都听不见，”他对马奇说。可等车上了沥青路，平稳地滑行起来，他又迟迟不开口。末了他说：“我想同你谈谈那个——那个来我家吃饭的那个荷兰人——林道。”马奇心头一跳，疑心他是不是已经听说林道死了；可转眼就明白这不可能。“我一直在同富尔克森说他，他说他们把他胳膊剩下那一截也锯了。”
-马奇点了点头；他觉得自己开不了口。老头子那张绷紧的脸上，什么心思也读不出来。脸是板着的，可板得像一台失灵的机器，再也松不开的那种。儿子死了，他熬过了什么，那张脸上再无别的记载。
-“我不知道，”德赖富斯接着说，眼睛蹲着车窗布吊带，手指一直捻着它，“你听明白了没有，顶叫我冒火的是什么。我没告诉他我会荷兰话，因为跟正经德国人我撑不下来；可我爹是宾夕法尼亚荷兰人，他跟你说我那些话，我听得懂。
+随即她又猜，说不定是他把马奇家认识她这事说给万斯小姐了；便隔着康拉德、米拉和马奇先生，朝马奇太太俯身点了点头。她把马奇看作她父亲的一只手，但眼下也乐意按他们表面上的社交行价收下他们。她靠回椅背，头一眼偷瞟之后不再抬头看比顿，虽然觉出他的眼睛在自己身上。
+音乐几乎立刻又起，米拉还没来得及问康拉德，万斯小姐先前在哪儿遇见的他。打断音乐她倒不怕；可人人那样凝神，连克里斯汀都是，她没了这个胆。
+音乐会一路开到终场，没让她尝到人在社交场里该尝到的那份乐子的理想。她并不挑剔，可年轻男人好像寥寥无几；音乐一完，大伙儿交游的机会来了，他们又不大交游。一来没人给引见；可米拉看，他们但凡有点脑子，自会想法子引见；她看见他们朝自己望，庆幸自己穿得这样隆重；在场的太太小姐里她穿得最隆重；或因为她是一身之最，或因为父亲是谁已经传开了，她觉得自己给年轻男人们留下了印象。她在这份满足里，加上天生的好性子，乐意由马奇先生替她张罗会后的茶点，留在原地同他说笑。她自在极了；放开她那沙嗓子，笑出最大的声量；她指控马奇先生把她引进了一场十级大风——四座为之叹服。在她自己的欢喜里，她自觉负有一桩使命：向周围这班菸头菸脑的人示范什么叫真正的快活，好教他们想要就能有。待马奇先生谦逊地自称不配独占她，解释说这么多年轻先生挤破头想同她说话，他却霸着一位小姐，自己都觉得自私，她的欢喜登峰造极了。
+“哦，呸，想得美！”米拉喊着，尝出了反话。“他们我还看不清！”
+他问能不能真给他引见一位朋友；她说：行啊，只要他摘摸自己活得过走到她跟前的路；马奇领来一个男人——马奇觉得他很年轻，米拉觉得他很老。
 
 ===Original===
 
-I know I had no business to understood it, after I let him think I couldn’t; but I did, and I didn’t like very well to have a man callin’ me a traitor and a tyrant at my own table. Well, I look at it differently now, and I reckon I had better have tried to put up with it; and I would, if I could have known﻿—” He stopped with a quivering lip, and then went on: “Then, again, I didn’t like his talkin’ that paternalism of his. I always heard it was the worst kind of thing for the country; I was brought up to think the best government was the one that governs the least; and I didn’t want to hear that kind of talk from a man that was livin’ on my money. I couldn’t bear it from him. Or I thought I couldn’t before﻿—before﻿—” He stopped again, and gulped. “I reckon now there ain’t anything I couldn’t bear.”
-March was moved by the blunt words and the mute stare forward with which they ended. “Mr. Dryfoos, I didn’t know that you understood Lindau’s German, or I shouldn’t have allowed him﻿—he wouldn’t have allowed himself﻿—to go on. He wouldn’t have knowingly abused his position of guest to censure you, no matter how much he condemned you.”
-“I don’t care for it now,” said Dryfoos. “It’s all past and gone, as far as I’m concerned; but I wanted you to see that I wasn’t tryin’ to punish him for his opinions, as you said.”
-“No; I see now,” March assented, though he thought his position still justified. “I wish﻿—”
-“I don’t know as I understand much about his opinions, anyway; but I ain’t ready to say I want the men dependent on me to manage my business for me. I always tried to do the square thing by my hands; and in that particular case out there I took on all the old hands just as fast as they left their Union. As for the game I came on them, it was dog eat dog, anyway.”
-March could have laughed to think how far this old man was from even conceiving of Lindau’s point of view, and how he was saying the worst of himself that Lindau could have said of him. No one could have characterized the kind of thing he had done more severely than he when he called it dog eat dog.
-“There’s a great deal to be said on both sides,” March began, hoping to lead up through this generality to the fact of Lindau’s death; but the old man went on:
-“Well, all I wanted him to know is that I wasn’t trying to punish him for what he said about things in general.
+He was a contributor to *Every Other Week*, and so March knew him; he believed himself a student of human nature in behalf of literature, and he now set about studying Mela. He tempted her to express her opinion on all points, and he laughed so amiably at the boldness and humorous vigor of her ideas that she was delighted with him. She asked him if he was a New Yorker by birth; and she told him she pitied him, when he said he had never been West. She professed herself perfectly sick of New York, and urged him to go to Moffitt if he wanted to see a real live town. He wondered if it would do to put her into literature just as she was, with all her slang and brag, but he decided that he would have to subdue her a great deal: he did not see how he could reconcile the facts of her conversation with the facts of her appearance: her beauty, her splendor of dress, her apparent right to be where she was. These things perplexed him; he was afraid the great American novel, if true, must be incredible. Mela said he ought to hear her sister go on about New York when they first came; but she reckoned that Christine was getting so she could put up with it a little better, now. She looked significantly across the room to the place where Christine was now talking with Beaton; and the student of human nature asked, Was she here? and, Would she introduce him? Mela said she would, the first chance she got; and she added, They would be much pleased to have him call. She felt herself to be having a beautiful time, and she got directly upon such intimate terms with the student of human nature that she laughed with him about some peculiarities of his, such as his going so far about to ask things he wanted to know from her; she said she never did believe in beating about the bush much. She had noticed the same thing in Miss Vance when she came to call that day; and when the young man owned that he came rather a good deal to Mrs. Horn’s house, she asked him, Well, what sort of a girl was Miss Vance, anyway, and where did he suppose she had met her brother? The student of human nature could not say as to this, and as to Miss Vance he judged it safest to treat of the non-society side of her character, her activity in charity, her special devotion to the work among the poor on the East Side, which she personally engaged in.
+“Oh, that’s where Conrad goes, too!” Mela interrupted.
 
 ===Chinese===
 
-明知自己不该懂，因为我都由着他当我不懂了；可我偏偏懂，一个在我自己饭桌上骂我叛徒、骂我暴君的人，我实在不大受用。嗐，如今我看开了，早知道就该忍着；我也会忍的，要是早知道——”他嘴唇哆嗦着停住，又接下去：“再说，我也不爱听他那一套家长主义。我从小听说那玩意儿最祸害国家；我是受着“管得最少的政府最好”的教养长大的；从一个吃我的饭的人嘴里听这种话，我不乐意。从他嘴里，我受不了。或者说，我从前以为受不了——在——在——”他又停住，咽了口气。“我看如今再没有我受不住的了。”
-这番直愣愣的话，连同说罷朝前直望的无言的目光，叫马奇动了心。“德赖富斯先生，我不知道您听得懂林道的德语；早知道，我不会容他——他自己也不会容自己——说下去。无论他多么不赞成您，他不会存心借着客人的位子数落主人。”
-“如今我不计较了，”德赖富斯说。“就我这边说，全过去了；我只是要你明白，我并没有像你说的那样，为他的主张处罚他。”
-“是；我现在明白了，”马奇应道，尽管心里仍觉得自己当初站得住理。“我倒希望——”
-“话说回来，他那套主张我也懂不了多少；可要说我愿意让靠我吃饭的工人替我当家，这话我说不出口。我对底下人一向尽量公道；外头那档子事里，老工人只要一脱离工会，我马上一个个全收回来。至于我那时使的手段，横竖是狗咬狗。”
-马奇几乎要笑出来：这老头子离设身处地体会林道的境地竟有这么远，而且他正说着林道所能加给他的最重的话。他那桩事做得有多下作，连他自家一句“狗咬狗”，比谁都骂得更狠。
-“两边都各有各的理，”马奇开口，想借这句泛泛话慢慢引到林道的死讯上；可老头子只管说下去：
-“嗐，我只想叫他知道，我并不是为他发那些一般的议论处罚他。
+这人是*《隔周》*的撰稿人，马奇因此识得他；他自命为替文学研究人性，当下便研究起草米拉来。他诱她对各样题目发表意见，又那样和蔼地笑她那些见解的大胆泼辣，笑得她欢喜透了他。她问他是不是纽约土生；听他说没去过西部，她说自己可怜他。她自表对纽约腻透了，撺撥他去莫菲特，要看一座活的城。他盘算把她原封不动写进文学里——连同那口俚语和大话——行不行；随即断定非大加驯化不可：他看不出怎么把她言谈的实情同她仪表的实情调和起来：她的美貌，她衣着的华艳，她身在此地显而易见的资格。这些东西叫他迷惑；他怕伟大的美国小说若真实，必难置信。米拉说，该听听她姐姐刚来纽约那阵怎么数落它；不过她料想克里斯汀如今熬得过去一点了。她意味深长地朝屋子那头看——克里斯汀正同比顿说话；这位人性的研究者问：她在那儿吗？能给引见吗？米拉说一有机会就引见；还添一句：她们会极高兴他去家里做客。她自觉正过着一段美好时光，同这位人性研究者的交情火箭般直上，直上到可以拿他的怪处同他打趣——比方他问个想知道的事偏要绕那么远的路；她说她从来不大会拐弯抹角。那天万斯小姐来拜访时她也看出这个来；待年轻人承认自己到霍恩太太家来得相当勤，她便问：那么万斯小姐到底是怎么个姑娘，他又猜她在哪儿遇见的她弟弟？人性的研究者对后一节说不上来；对万斯小姐，他断定最稳妥的是谈她性格里非社交的那一面：她在慈善里的活跃，她对东边区穷人工作特别的虔敬——那是她亲身投入的。
+“哦，康拉德去的就是那儿！”米拉插进来。
 
 ===Original===
 
-You naturally got that idea, I reckon; but I always went in for lettin’ people say what they please and think what they please; it’s the only way in a free country.”
-“I’m afraid, Mr. Dryfoos, that it would make little difference to Lindau now﻿—”
-“I don’t suppose he bears malice for it,” said Dryfoos, “but what I want to do is to have him told so. He could understand just why I didn’t want to be called hard names, and yet I didn’t object to his thinkin’ whatever he pleased. I’d like him to know﻿—”
-“No one can speak to him, no one can tell him,” March began again, but again Dryfoos prevented him from going on.
-“I understand it’s a delicate thing; and I’m not askin’ you to do it. What I would really like to do﻿—if you think he could be prepared for it, some way, and could stand it﻿—would be to go to him myself, and tell him just what the trouble was. I’m in hopes, if I done that, he could see how I felt about it.”
-A picture of Dryfoos going to the dead Lindau with his vain regrets presented itself to March, and he tried once more to make the old man understand. “Mr. Dryfoos,” he said, “Lindau is past all that forever,” and he felt the ghastly comedy of it when Dryfoos continued, without heeding him:
-“I got a particular reason why I want him to believe it wasn’t his ideas I objected to﻿—them ideas of his about the government carryin’ everything on and givin’ work. I don’t understand ’em exactly, but I found a writin’﻿—among﻿—my son’s﻿—things” (he seemed to force the words through his teeth), “and I reckon he﻿—thought﻿—that way. Kind of a diary﻿—where he﻿—put down﻿—his thoughts. My son and me﻿—we differed about a good﻿—many things.” His chin shook, and from time to time he stopped. “I wasn’t very good to him, I reckon; I crossed him where I guess I got no business to cross him; but I thought everything of﻿—Coonrod. He was the best boy, from a baby, that ever was; just so patient and mild, and done whatever he was told. I ought to ’a’ let him been a preacher! Oh, my son! my son!” The sobs could not be kept back any longer; they shook the old man with a violence that made March afraid for him; but he controlled himself at last with a series of hoarse sounds like barks. “Well, it’s all past and gone! But as I understand you from what you saw, when Coonrod was﻿—killed, he was tryin’ to save that old man from trouble?”
-“Yes, yes! It seemed so to me.”
+“I’ll bet anything that’s where she met him. I *wisht* I could tell Christine! But I suppose she would want to kill me, if I was to speak to her *now*.”
+The student of human nature said, politely, “Oh, shall I take you to her?”
+Mela answered, “I guess you better *not*!” with a laugh so significant that he could not help his inferences concerning both Christine’s absorption in the person she was talking with and the habitual violence of her temper. He made note of how Mela helplessly spoke of all her family by their names, as if he were already intimate with them; he fancied that if he could get that in skillfully, it would be a valuable color in his study; the English lord whom she should astonish with it began to form himself out of the dramatic nebulosity in his mind, and to whirl on a definite orbit in American society. But he was puzzled to decide whether Mela’s willingness to take him into her confidence on short notice was typical or personal: the trait of a daughter of the natural-gas millionaire, or a foible of her own.
+Beaton talked with Christine the greater part of the evening that was left after the concert. He was very grave, and took the tone of a fatherly friend; he spoke guardedly of the people present, and moderated the severity of some of Christine’s judgments of their looks and costumes. He did this out of a sort of unreasoned allegiance to Margaret, whom he was in the mood of wishing to please by being very kind and good, as she always was. He had the sense also of atoning by this behavior for some reckless things he had said before that to Christine; he put on a sad, reproving air with her, and gave her the feeling of being held in check.
+She chafed at it, and said, glancing at Margaret in talk with her brother, “I don’t think Miss Vance is so very pretty, do you?”
+“I never think whether she’s pretty or not,” said Beaton, with dreamy affectation. “She is merely perfect. Does she know your brother?”
+“So *she* says. I didn’t suppose Conrad ever went anywhere, except to tenement-houses.”
+“It might have been there,” Beaton suggested. “She goes among friendless people everywhere.”
+“Maybe that’s the reason she came to see *us*!” said Christine.
+Beaton looked at her with his smouldering eyes, and felt the wish to say, “Yes, it was exactly that,” but he only allowed himself to deny the possibility of any such motive in that case.
 
 ===Chinese===
 
-“你们自然有这个想法，我看；可我向来主张让人想说什么说什么，想什么想什么；自由国家里只有这一条路。”
-“恐怕，德赖富斯先生，这如今对林道没有什么两样了——”
-“我猜他也不记这个仇，”德赖富斯说，“可我想做的就是叫人把这话说给他听。他自会明白，我为什么不愿意挨骂，却又并不反对他爱怎么想怎么想。我想让他知道——”
-“没有人能同他说话了，没有人能告诉他了，”马奇又开口，可德赖富斯又没让他说下去。
-“我知道这事难开口；我也没求你去说。我真正想做的——要是你觉得能有什么法子让他先有个准备，受得住——是我自己上他那儿去，把这场别扭原原本本告诉他。我盼着，那样一来，他就能看出我是怎么个心肠。”
-马奇眼前浮出一幅图景：德赖富斯带着他那徒然的悔恨，走到死人林道跟前。他再试一回，要老头子明白过来。“德赖富斯先生，”他说，“林道已经永远过不了那一关了。”可德赖富斯全不理会，顾自说下去，那情形简直是一场惨酷的滑稽戏：
-“我有一个特别的缘故，非要他相信我嫌弃的不是他的主张——他那套政府包办一切、给人活儿干的主张。那些我懂不透；可我翻着了一篇文字——在——我儿子——的遗物里”（这几个字他像是从牙缝里挤出来的），“我琢磨他——就是——那么想的。有点像日记——他——记下——自己念头的地方。我跟我儿子——好些事上——合不来。”他的下巴直颤，说不几句就得停一停。“我对他不算好，我琢磨；我在不该拗他的地方拗了他；可我把康罗德——看得比什么都重。打吃奶的时候起，再没有那么好的孩子；就那么耐心，那么和顺，叫干什么干什么。我该让他去当传道人的！哦，我的儿！我的儿！”哭声再也憋不住了，把老头子摇得死去活来，马奇真怕他出事；末了他靠着一连串狗吠似的哑声，才算把自己镇住。“嗐，全过去，全完了！不过照你亲眼见的，我弄明白了，康罗德——遇害的时候，是在想法子救那老头子，不叫他遭殃？”
-“是，是！我看着是这么的。”
+“我敢打赌，准是在那儿遇见的。真*巴不得*能告诉克里斯汀！不过*这会儿*去同她搭话，她非宰了我不可。”
+人性的研究者客气地说：“哦，要我把您带过去吗？”
+米拉答：“我看你顶好*别*！”那一笑意味深长，他不由得推想：克里斯汀对同她说话的那位何等专注，她的脾气又何等惯于火爆。他记下米拉怎样不由自主地直呼全家人的名字，仿佛他早已是自家人；他想，这一笔若能安放得巧，是他研究里一抹宝贵的颜色；那位该被这颜色惊到的英国勋爵，已从他脑海的戏剧性星云里渐渐成形，在美国社交界一条明确的轨道上旋转起来。可他拿不准米拉这份一见就交心的爽快，是典型还是个人：是天然气百万千金的特征，还是她自己的小癖。
+音乐会之后剩下的夜里，比顿大部分时间同克里斯汀说话。他很庄重，拿出父执朋友的调子；他字斟句酌地品评在场的人，把克里斯汀对他们相貌和衣着的某些酷评往下按。他这样做，出于对玛格丽特一种无理由的忠忱——他正处在想讨她欢心的心境里，办法就是自己也非常和善、非常好，像她一贯的那样。他也存着赎罪之感：先前对克里斯汀说过些孟浪话，借此补报；他摆出一副哀伤的、管教的神气对她，给她一种被勒着的感觉。
+她被勒得不耐，瞥一眼正同她弟弟说话的玛格丽特，说：“我看万斯小姐也未必多漂亮，你说呢？”
+“我从不想她漂亮不漂亮，”比顿说，恍惚其词。“她只是完美。她认识你弟弟？”
+“她*这么*说。我还当康拉德除了出租大院哪儿也不去呢。”
+“兴许就在那儿认识的，”比顿提示。“她到处的无友之人中间去。”
+“怪不得她来看*我们*！”克里斯汀说。
+比顿用他那双幽幽燃烧的眼睛看她，很想说不：对，正是那样；可他只容自己否认那一层动机的可能。
 
 ===Original===
 
-“That’ll do, then! I want you to have him come back and write for the book when he gets well. I want you to find out and let me know if there’s anything I can do for him. I’ll feel as if I done it﻿—for my﻿—son. I’ll take him into my own house, and do for him there, if you say so, when he gets so he can be moved. I’ll wait on him myself. It’s what Coonrod ’d do, if he was here. I don’t feel any hardness to him because it was him that got Coonrod killed, as you might say, in one sense of the term; but I’ve tried to think it out, and I feel like I was all the more beholden to him because my son died tryin’ to save him. Whatever I do, I’ll be doin’ it for Coonrod, and that’s enough for me.” He seemed to have finished, and he turned to March as if to hear what he had to say.
-March hesitated. “I’m afraid, Mr. Dryfoos﻿—Didn’t Fulkerson tell you that Lindau was very sick?”
-“Yes, of course. But he’s all right, he said.”
-Now it had to come, though the fact had been latterly playing fast and loose with March’s consciousness. Something almost made him smile; the willingness he had once felt to give this old man pain; then he consoled himself by thinking that at least he was not obliged to meet Dryfoos’s wish to make atonement with the fact that Lindau had renounced him, and would on no terms work for such a man as he, or suffer any kindness from him. In this light Lindau seemed the harder of the two, and March had the momentary force to say: “Mr. Dryfoos﻿—it can’t be. Lindau﻿—I have just come from him﻿—is dead.”
+He added: “I am so glad you know her, Miss Dryfoos. I never met Miss Vance without feeling myself better and truer, somehow; or the wish to be so.”
+“And you think *we* might be improved, too?” Christine retorted. “Well, I must say you’re not very flattering, Mr. Beaton, anyway.”
+Beaton would have liked to answer her according to her cattishness, with a good clawing sarcasm that would leave its smart in her pride; but he was being good, and he could not change all at once. Besides, the girl’s attitude under the social honor done her interested him. He was sure she had never been in such good company before, but he could see that she was not in the least affected by the experience. He had told her who this person and that was; and he saw she had understood that the names were of consequence; but she seemed to feel her equality with them all. Her serenity was not obviously akin to the savage stoicism in which Beaton hid his own consciousness of social inferiority; but having won his way in the world so far by his talent, his personal quality, he did not conceive the simple fact in her case. Christine was self-possessed because she felt that a knowledge of her father’s fortune had got around, and she had the peace which money gives to ignorance; but Beaton attributed her poise to indifference to social values. This, while he inwardly sneered at it, avenged him upon his own too keen sense of them, and, together with his temporary allegiance to Margaret’s goodness, kept him from retaliating Christine’s vulgarity. He said, “I don’t see how that could be,” and left the question of flattery to settle itself.
+The people began to go away, following each other up to take leave of Mrs. Horn. Christine watched them with unconcern, and either because she would not be governed by the general movement, or because she liked being with Beaton, gave no sign of going. Mela was still talking to the student of human nature, sending out her laugh in deep gurgles amid the unimaginable confidences she was making him about herself, her family, the staff of *Every Other Week*, Mrs. Mandel, and the kind of life they had all led before she came to them.
 
 ===Chinese===
 
-“那就成了！我要你等他好起来，叫他回来给这本杂志写稿。我要你打听打听，我有什么能为他效力的，告诉我。我这就当是——为我儿子——做了。要是你点头，等他挪得动了，我就接他进我自己家里，在家里伺候他。我亲自伺候他。康罗德要是在，也会这么办。要说那一层，是他连累得康罗德送了命——照这个词的一种意思说——可我对他没有一点硬心肠；我翻来覆去想过了，正因为搭上我儿子的命去救他，我倒觉得越发欠着他的。不管我做什么，都是替康罗德做的，这我就够了。”他似乎说完了，转向马奇，像是要听他有何话讲。
-马奇猾豫了。“恐怕，德赖富斯先生——富尔克森没告诉您林道病得很重吗？”
-“告诉了，当然。可他说他没事了。”
-这话到底躲不过去了，尽管近来这事实一直在马奇的意识里忽隐忽现。有什么东西几乎叫他笑出来——他一度存心想让这老头子疼一疼的那份心肠；随即他又宽解自己：至少他不必拿“林道已经同他决裂，无论如何不肯给这种人做事、也不受他的好处”这个事实，去回绝德赖富斯赎罪的心愿。照这么看，两个人里头倒显得林道更硬；马奇趁着这一股劲，说了出来：“德赖富斯先生——办不到了。林道——我刚从他那儿来——死了。”
-
-### XI / 十一
-===Original===
-
-“How did he take it? How could he bear it? Oh, Basil! I wonder you could have the heart to say it to him. It was cruel!”
-“Yes, cruel enough, my dear,” March owned to his wife, when they talked the matter over on his return home. He could not wait till the children were out of the way, and afterward neither he nor his wife was sorry that he had spoken of it before them. The girl cried plentifully for her old friend who was dead, and said she hated Mr. Dryfoos, and then was sorry for him, too; and the boy listened to all, and spoke with a serious sense that pleased his father. “But as to how he took it,” March went on to answer his wife’s question about Dryfoos﻿—“how do any of us take a thing that hurts? Some of us cry out, and some of us﻿—don’t. Dryfoos drew a kind of long, quivering breath, as a child does when it grieves﻿—there’s something curiously simple and primitive about him﻿—and didn’t say anything. After a while he asked me how he could see the people at the hospital about the remains; I gave him my card to the young doctor there that had charge of Lindau. I suppose he was still carrying forward his plan of reparation in his mind﻿—to the dead for the dead. But how useless! If he could have taken the living Lindau home with him, and cared for him all his days, what would it have profited the gentle creature whose life his worldly ambition vexed and thwarted here? He might as well offer a sacrifice at Conrad’s grave. Children,” said March, turning to them, “death is an exile that no remorse and no love can reach. Remember that, and be good to everyone here on earth, for your longing to retrieve any harshness or unkindness to the dead will be the very ecstasy of anguish to you. I wonder,” he mused, “if one of the reasons why we’re shut up to our ignorance of what is to be hereafter isn’t because if we were sure of another world we might be still more brutal to one another here, in the hope of making reparation somewhere else. Perhaps, if we ever come to obey the law of love on earth, the mystery of death will be taken away.”
-“Well”﻿—the ancestral Puritanism spoke in Mrs. March﻿—“these two old men have been terribly punished. They have both been violent and wilful, and they have both been punished. No one need ever tell me there is not a moral government of the universe!”
-
-===Chinese===
-
-“他怎么受的？他怎么受得住啊？唉，巴兹尔！我真奇怪你怎么忍心对他说出口。太狠了！”
-“是啊，够狠的，亲爱的，”回家后两口子谈起这事时，马奇向妻子认了。他等不及避开孩子们再说；事后夫妻俩也都不后悔当着孩子说了。女儿为她死去的老朋友哭了个够，说她恨德赖富斯先生，一会儿又心疼起他来；儿子从头听到尾，发言时那副郑重劲儿很让父亲满意。“至于他怎么受的，”马奇接着回答妻子问德赖富斯的那句——“我们谁受得住疼？有人喊出来，有人——不喊。德赖富斯抽了一口长长的、发颤的气，像小孩子伤心时那样——这人身上有种古怪的单纯和原始——什么也没说。过了一会儿，他问我怎么见医院里管遗体的人；我把我那张名片给了他，给了那边主治林道的年轻大夫。我猜他脑子里还在盘算他那个弥补的计划——拿死人补死人。可多么无用！就算他把活着的林道接回家去，供养他一辈子，对那个温柔的人又有什么益处？他的俗世雄心在这儿烦扰他、阻挠他，毁的正是这个人的一生。他还不如上康拉德的坟前去上祭呢。孩子们，”马奇转向他们说，“死亡是一场流放，追悔和爱都追不到那里。记住这个，善待尘世里的每一个人吧；因为你们想补偿死者生前所受的粗鲁与冷淡时，那份渴望将是锥心刺骨的极致。我不明白，”他沉吟道，“我们为什么被禁锢在对身后的无知里，是不是有这样一层缘故：倘若我们确知另有一个世界，我们在这世上彼此会更狠，只指望到别处去补偿。也许，等哪一天我们在地上真正遵行了爱的律法，死亡的奥秘也就被挪去了。”
-“唉，”马奇太太身上祖传的清教脾气开了口——“这两个老头子遭到了可怕的惩罚。他们俩都暴戾，都任性，就都受了罚。谁也别想说服我，宇宙间没有一套道德的治理！”
+他又说：“你认识她，我真高兴，德赖富斯小姐。我每见万斯小姐一回，就觉得自己不知怎么更好些、更真些；或者起了想这样的念头。”
+“那么您觉得*我们*也有可改进的？”克里斯汀反唇。“嗯，我得说，您可不大会捧人，比顿先生。”
+照她这股猫劲儿，比顿本想还她一顿抓人的讥诮，叫她的骄傲疼个够；可他正在行善，一时转不过来。何况这姑娘受了社交抬举之后的态度，他有兴趣。他断定她从没进过这样体面的圈子，可他看得出这场合对她全无影响。这一位是谁、那一位是谁，他都告诉她了；他看出她明白这些名字的分量；可她像是自觉同他们个个平等。她这份安然，同比顿藏自己社交自卑的那份野蛮的斯多葛，显见得不是一路；可比顿凭天分、凭人格一路赢到今天，到她这一例反倒认不得这个简单事实了。克里斯汀之所以镇定，是因为她觉得父亲的家财已经传开，她享着金钱给无知的那份太平；比顿却把她的稳定归之于对社交价值的不动心。这一层，他内心冷笑，却也替他自己那过敏的价值感出了口气；加上对玛格丽特之善的暂时效忠，他没去报复克里斯汀的俗。他说：“我看不见得会那样，”把奉承不奉承的问题掠给它自生了。
+人们开始散去，一个跟着一个上前向霍恩太太告辞。克里斯汀漠然看着，或因为不肯随大流，或因为喜欢同比顿在一起，毫无走意。米拉还在同人性研究者说笑，深深的咕噜声送出她的笑，夹杂着她对他倾吐的难以想象的体己话——她自己、她全家、《隔周》编辑部、曼德尔太太，还有她来之前一家人过的那种日子。
 
 ===Original===
 
-March always disliked to hear her talk in this way, which did both her head and heart injustice. “And Conrad,” he said, “what was *he* punished for?”
-“He?”﻿—she answered, in an exaltation﻿—“he suffered for the sins of others.”
-“Ah, well, if you put it in that way, yes. That goes on continually. That’s another mystery.”
-He fell to brooding on it, and presently he heard his son saying, “I suppose, papa, that Mr. Lindau died in a bad cause?”
-March was startled. He had always been so sorry for Lindau, and admired his courage and generosity so much, that he had never fairly considered this question. “Why, yes,” he answered; “he died in the cause of disorder; he was trying to obstruct the law. No doubt there was a wrong there, an inconsistency and an injustice that he felt keenly; but it could not be reached in his way without greater wrong.”
-“Yes; that’s what I thought,” said the boy. “And what’s the use of our ever fighting about anything in America? I always thought we could vote anything we wanted.”
-“We can, if we’re honest, and don’t buy and sell one another’s votes,” said his father. “And men like Lindau, who renounce the American means as hopeless, and let their love of justice hurry them into sympathy with violence﻿—yes, they are wrong; and poor Lindau did die in a bad cause, as you say, Tom.”
-“I think Conrad had no business there, or you, either, Basil,” said his wife.
-“Oh, I don’t defend myself,” said March. “I was there in the cause of literary curiosity and of conjugal disobedience. But Conrad﻿—yes, he had some business there: it was his business to suffer there for the sins of others. Isabel, we can’t throw aside that old doctrine of the Atonement yet. The life of Christ, it wasn’t only in healing the sick and going about to do good; it was suffering for the sins of others. That’s as great a mystery as the mystery of death. Why should there be such a principle in the world? But it’s been felt, and more or less dumbly, blindly recognized ever since Calvary. If we love mankind, pity them, we even *wish* to suffer for them. That’s what has created the religious orders in all times﻿—the brotherhoods and sisterhoods that belong to our day as much as to the medieval past. That’s what is driving a girl like Margaret Vance, who has everything that the world can offer her young beauty, on to the work of a Sister of Charity among the poor and the dying.”
+He was not a blind devotee of art for art’s sake, and though he felt that if one could portray Mela just as she was she would be the richest possible material, he was rather ashamed to know some of the things she told him; and he kept looking anxiously about for a chance of escape. The company had reduced itself to the Dryfoos groups and some friends of Mrs. Horn’s who had the right to linger, when Margaret crossed the room with Conrad to Christine and Beaton.
+“I’m so glad, Miss Dryfoos, to find that I was not quite a stranger to you all when I ventured to call, the other day. Your brother and I are rather old acquaintances, though I never knew who he was before. I don’t know just how to say we met where he is valued so much. I suppose I mustn’t try to say how much,” she added, with a look of deep regard at him.
+Conrad blushed and stood folding his arms tight over his breast, while his sister received Margaret’s confession with the suspicion which was her first feeling in regard to any new thing. What she concluded was that this girl was trying to get in with them, for reasons of her own. She said: “Yes; it’s the first *I* ever heard of his knowing you. He’s so much taken up with his meetings, he didn’t want to come tonight.”
+Margaret drew in her lip before she answered, without apparent resentment of the awkwardness or ungraciousness, whichever she found it: “I don’t wonder! You become so absorbed in such work that you think nothing else is worthwhile. But I’m glad Mr. Dryfoos could come with you; I’m *so* glad you could all come; I knew you would enjoy the music. Do sit down﻿—”
+“No,” said Christine, bluntly; “we must be going. Mela!” she called out, “come!”
+The last group about Mrs. Horn looked round, but Christine advanced upon them undismayed, and took the hand Mrs. Horn promptly gave her. “Well, I must bid you good night.”
+“Oh, good night,” murmured the elder lady. “So very kind of you to come.”
+“I’ve had the best kind of a time,” said Mela, cordially. “I hain’t laughed so much, I don’t know when.”
+“Oh, I’m glad you enjoyed it,” said Mrs. Horn, in the same polite murmur she had used with Christine; but she said nothing to either sister about any future meeting.
+They were apparently not troubled. Mela said over her shoulder to the student of human nature, “The next time I see you I’ll *give* it to you for what you said about Moffitt.”
 
 ===Chinese===
 
-马奇一向不爱听她这样讲话，这样讲既冤枉了她的头脑，也冤枉了她的心肠。“那康拉德呢，”他说，“他又是因什么受的罚？”
-“他？”——她带着一种昂扬答道——“他是替别人的罪受苦。”
-“啊，好，要是这么说，那就对了。这种事一直在发生。这是又一桩奥秘。”
-他陷入沉思；不一会儿，他听见儿子说：“爸爸，我想林道先生死在一件坏事业里了吧？”
-马奇吃了一惊。他一向那么怜惜林道，那么佩服他的勇气和慷慨，从来没有正面想过这个问题。“呃，是的，”他答道，“他死在乱局的事业里；他是想阻挠执法。毫无疑问那边有一桩冤屈，有一种他痛感着的乖谬和不公；可用他的法子去扳，不闯出更大的祸是扳不动的。”
-“是；我也这么想，”孩子说。“可在美国，我们为任何事情动武又有什么用？我总以为想要什么，投票就行了。”
-“能行，只要我们诚实，不买票卖票，”他父亲说。“至于林道那样的人，认定美国的法子全无指望，干脆弃了它，任凭对正义的爱把自己催向同情暴力——是的，他们错了；可怜的林道也确实如你所说，死在一件坏事业里，汤姆。”
-“我看康拉德就不该在那儿，你也不该，巴兹尔，”他妻子说。
-“哦，我不替自己辩护，”马奇说。“我到那儿去，为的是文学上的好奇，外加不服老婆管。可康拉德——是，他在那儿有他的事：替别人的罪在那儿受苦，正是他的事。伊莎贝尔，赎罪那条老教义我们还扔不掉。基督的一生，不光在治病救人、四处行善；还在替别人的罪受苦。那是同死亡一样大的奥秘。世上为什么要有这样一条原则？可自各各他以来，人们一直感觉着它，多少无言地、盲目地承认着它。我们若爱人类、怜悯人类，甚至*甘愿*为他们受苦。历代修道团体就是这么来的——那些兄弟会姐妹会，属于我们今天，正如属于中世纪。逼着玛格丽特·万斯这样的姑娘——年轻貌美，尘世能给她的一切她都有——走向穷人和垂死者中间去做仁爱会修女的那份工的，也是这个。”
+他不是为艺术而艺术的盲目信徒；虽说他觉得，若能把米拉原样描画出来，她将是最丰富不过的材料，可她讲的有些事他知道了都臊得慌；他一面焦灼地四下张望脱身之机。宾客只剩德赖富斯家和霍恩太太几位有权流连的老友了，这时玛格丽特同康拉德穿过屋子，走到克里斯汀同比顿跟前。
+“真高兴，德赖富斯小姐，那天我冒昧拜访，原来对你们全家不算全然生疏。您弟弟同我算老相识了，虽然我先前不知道他是谁。我们在哪儿相识的——他在那儿那样受敬重——这话我不知道怎么讲。那份敬重有多重，想必更不容我说，”她添一句，深深关怀地望他一眼。
+康拉德红了脸，两臂紧抱在胸前站着；他姐姐接下玛格丽特这番自陈，用的是她对待一切新事物的第一反应——狐疑。她的结论是：这姑娘正想法巴进他们家来，自有她的算盘。她说：“是吗；他认识你，这还是我*头一回*听说。他叫他的会缠得死死的，今晚还是不想来呢。”
+玛格丽特抿了抿嘴才回答，对这份尴尬或不客气——随它是哪个——不见恼：“我不怪他！人一沉进那种工作，就觉得别的什么都不值做了。可德赖富斯先生能陪你们来，我真高兴；你们全都能来，我*太*高兴了；我就知道你们会喜欢这音乐。坐一坐——”
+“不，”克里斯汀直截了当；“我们该走了。米拉！”她喊，“来！”
+围着霍恩太太的最后一小圈人回过头来；克里斯汀毫无惧色地逼上前去，握住霍恩太太赶忙伸出的手。“嗯，我得向您道晚安了。”
+“哦，晚安，”年长的太太低语。“承蒙光临。”
+“我玩得再好没有啦，”米拉热诚地说。“都记不清多咱笑得这么痛快过了。”
+“哦，你们喜欢就好，”霍恩太太说，还是方才对克里斯汀那套客套的低语；可对两位小姐日后再会的话，她一句也没有。
+她们显然也不在意。米拉回头冲人性研究者喊：“下回见着你，非把你说莫菲特那些话*整*你一顿不可。”
 
 ===Original===
 
-“Yes, yes!” cried Mrs. March. “How﻿—how did she look there, Basil?” She had her feminine misgivings; she was not sure but the girl was something of a *poseuse*, and enjoyed the picturesqueness, as well as the pain; and she wished to be convinced that it was not so.
-“Well,” she said, when March had told again the little there was to tell, “I suppose it must be a great trial to a woman like Mrs. Horn to have her niece going that way.”
-“The way of Christ?” asked March, with a smile.
-“Oh, Christ came into the world to teach us how to live rightly in it, too. If we were all to spend our time in hospitals, it would be rather dismal for the homes. But perhaps you don’t think the homes are worth minding?” she suggested, with a certain note in her voice that he knew.
-He got up and kissed her. “I think the gimcrackeries are.” He took the hat he had set down on the parlor table on coming in, and started to put it in the hall, and that made her notice it.
-“You’ve been getting a new hat!”
-“Yes,” he hesitated; “the old one had got﻿—was decidedly shabby.”
-“Well, that’s right. I don’t like you to wear them too long. Did you leave the old one to be pressed?”
-“Well, the hatter seemed to think it was hardly worth pressing,” said March. He decided that for the present his wife’s nerves had quite all they could bear.
+Margaret made some entreating paces after them, but she did not succeed in covering the retreat of the sisters against critical conjecture. She could only say to Conrad, as if recurring to the subject, “I *hope* we can get our friends to play for us some night. I know it isn’t any real help, but such things take the poor creatures out of themselves for the time being, don’t you think?”
+“Oh yes,” he answered. “They’re good in that way.” He turned back hesitatingly to Mrs. Horn, and said, with a blush, “I thank you for a happy evening.”
+“Oh, I am very glad,” she replied, in her murmur.
+One of the old friends of the house arched her eyebrows in saying good night, and offered the two young men remaining seats home in her carriage. Beaton gloomily refused, and she kept herself from asking the student of human nature, till she had got him into her carriage, “What *is* Moffitt, and what did you say about it?”
+---
+“Now you see, Margaret,” said Mrs. Horn, with bated triumph, when the people were all gone.
+“Yes, I see,” the girl consented. “From one point of view, of course it’s been a failure. I don’t think we’ve given Miss Dryfoos a pleasure, but perhaps nobody could. And at least we’ve given her the opportunity of enjoying herself.”
+“Such people,” said Mrs. Horn, philosophically, “people with their money, must of course be received sooner or later. You can’t keep them out. Only, I believe I would rather let someone else begin with them. The Leightons didn’t come?”
+“I sent them cards. I *couldn’t* call again.”
+Mrs. Horn sighed a little. “I suppose Mr. Dryfoos is one of your fellow-philanthropists?”
+“He’s one of the workers,” said Margaret. “I met him several times at the Hall, but I only knew his first name. I think he’s a great friend of Father Benedict; he seems devoted to the work. Don’t you think he looks *good*?”
+“Very,” said Mrs. Horn, with a color of censure in her assent. “The younger girl seemed more amiable than her sister. But what manners!”
+“Dreadful!” said Margaret, with knit brows, and a pursed mouth of humorous suffering. “But she appeared to feel very much at home.”
+“Oh, as to that, neither of them was much abashed. Do you suppose Mr. Beaton gave the other one some hints for that quaint dress of hers? I don’t imagine that black and lace is her own invention. She seems to have some sort of strange fascination for him.”
 
 ===Chinese===
 
-“是啊，是啊！”马奇太太叫道。“她在那儿——是什么样子啊，巴兹尔？”她有她女人家的疑虑；她拿不准这姑娘会不会有点*装腔*，连那份苦楚带那份画面一起享用；她但愿有人说服她并非如此。
-“唉，”等马奇把那点可讲的又讲了一遍之后，她说，“霍恩夫人这样的女人，眼看侄女走那条路，心里必定煎熬极了。”
-“基督的路？”马奇笑着问。
-“哦，基督到世上来，也是教我们怎样在世上活得端正啊。要是我们全都把光阴泡在医院里，家里可就凄惶了。不过，你或许觉得家不值当操心？”她提点道，嗓音里带着一个他熟知的调子。
-他起身吻了她。“我觉得不值当操心的，是那些花哨玩意儿。”他拿起进门时攧在客厅桌上的帽子，要拿到门厅去放，这才叫她注意到了。
-“你买了顶新帽子！”
-“嗯，”他含糊了一下，“旧的那顶已经——实在寒磣了。”
-“那敢情好。我不喜欢你一顶帽子戴太久。旧的留下烫了吗？”
-“这个，帽店老板好像觉得它不值得烫了，”马奇说。他打定主意：眼下他老婆的神经，够受的已经够受了。
-
-### XII / 十二
-===Original===
-
-It was in a manner grotesque, but to March it was all the more natural for that reason, that Dryfoos should have Lindau’s funeral from his house. He knew the old man to be darkly groping, through the payment of these vain honors to the dead, for some atonement to his son, and he imagined him finding in them such comfort as comes from doing all one can, even when all is useless.
-No one knew what Lindau’s religion was, and in default they had had the Anglican burial service read over him; it seems so often the refuge of the homeless dead. Mrs. Dryfoos came down for the ceremony. She understood that it was for Coonrod’s sake that his father wished the funeral to be there; and she confided to Mrs. March that she believed Coonrod would have been pleased. “Coonrod was a member of the ’Piscopal Church; and fawther’s doin’ the whole thing for Coonrod as much as for anybody. He thought the world of Coonrod, fawther did. Mela, she kind of thought it would look queer to have two funerals from the same house, hand-runnin’, as you might call it, and one of ’em no relation, either; but when she saw how fawther was bent on it, she give in. Seems as if she was tryin’ to make up to fawther for Coonrod as much as she could. Mela always was a good child, but nobody can ever come up to Coonrod.”
-March felt all the grotesqueness, the hopeless absurdity of Dryfoos’s endeavor at atonement in these vain obsequies to the man for whom he believed his son to have died; but the effort had its magnanimity, its pathos, and there was a poetry that appealed to him in the reconciliation through death of men, of ideas, of conditions, that could only have gone warring on in life. He thought, as the priest went on with the solemn liturgy, how all the world must come together in that peace which, struggle and strive as we may, shall claim us at last. He looked at Dryfoos, and wondered whether he would consider these rites a sufficient tribute, or whether there was enough in him to make him realize their futility, except as a mere sign of his wish to retrieve the past. He thought how we never can atone for the wrong we do; the heart we have grieved and wounded cannot kindle with pity for us when once it is stilled; and yet we can put our evil from us with penitence, and somehow, somewhere, the order of loving kindness, which our passion or our wilfulness has disturbed, will be restored.
-
-===Chinese===
-
-这事怎么看来都有点怪诞；可对马奇说来，正因为怪诞，反倒更近人情——德赖富斯竟把林道的丧事办在自己家里。他知道老头子正幽暗地摸索着，借向死者支付这些徒劳的敬意，找一条向儿子赎罪的路；他也想见，老头子在其中得着了那样一种安慰——尽了人事的人才有的安慰，哪怕人事尽得全属无用。
-谁也不知道林道信的什么教；没法子，他们请人给他念了圣公会的葬礼经文——无家可归的死者，似乎常常拿它作归宿。德赖富斯太太下楼来参加了仪式。她明白，他爹把丧事办在这儿，是为着康罗德；她私下对马奇太太说，她信康罗德泉下也会高兴的。“康罗德是圣公会的人；他爹办这整桩事，为康罗德不比为谁少。他把康罗德看得比天大，他爹。米拉呢，起先琢磨着，一家子接连办两场丧事，就像你们说的，一场接着一场，其中一场还不是亲戚，怕看着不像样；可后来见爹一根筋认死了，她也就依了。她像是想尽心替康罗德多补偿她爹几分。米拉一向是个好孩子，可谁也比不上康罗德。”
-德赖富斯认定儿子是为这个人死的，如今拿这一场虚文丧仪向他赎罪；这番营求有多荒唐、多无望，马奇全都觉到了；可这番苦心自有它的宽宏，它的哀婉；而且透过死亡，人、主张、境况——那些活着只能一味相争的东西——归于和解，其中有一股诗意打动了他。牧师庄严的经文念下去，他想，任凭我们怎样挣扎奋斗，那太平终究要把我们全都收去，世人到头来必在那太平里相聚。他望着德赖富斯，琢磨他会把这番仪典当作足够的祭献呢，还是他心里那点清明，够叫他认出这仪典的徒劳——只当它是表明自己想追回过去的一番心意。他想，我们造下的孽，永远无从抵赎；被我们伤透的心，一旦凉了，再不会为我们发一点怜悯的温热；然而我们能带着忏悔把恶从身上攧开，而那被我们的情欲或任性搅乱的慈爱秩序，总会在什么地方、以什么方式，重新圆回来。
+玛格丽特追了几步相送，终没能替这对姊妹的撤退挡住旁人的揣度。她只能对康拉德说，像重提旧话：“我*盼*着哪天能请咱们的朋友来给咱们演奏。我知道那算不得真帮助；可这样的东西能让那些可怜人一时忘了自己，你说是不是？”
+“哦，是，”他答。“那一面是好的。”他迟疑地回身向霍恩太太，红着脸说：“谢谢您，今晚很愉快。”
+“哦，我真高兴，”她低声答。
+宅子的一位老朋友道晚安时挑起了眉毛，主动让剩下的两位男士搭她的马车回家。比顿阴郁地谢绝了；她把话忍到人性研究者上了车才问：“莫菲特*到底*是什么，你说了它什么来着？”
+---
+“这回你看见了，玛格丽特，”人散尽了，霍恩太太压着得意说。
+“是，我看见了，”姑娘认可。“从一个角度看，今晚当然是失败了。我们没让德赖富斯小姐得着乐趣——不过怕也没人能给。至少我们给了她一个享受自己的机会。”
+“这样的人家，”霍恩太太哲学道，“有他们那份钱的人家，早晚总得接纳。拦不住的。只是，换了我，宁愿让别人开头。莱顿家没来？”
+“我寄了帖子。再*不能*登门了。”
+霍恩太太轻轻叹气。“德赖富斯先生算是你们慈善同道中的一位？”
+“他是做工的人，”玛格丽特说。“我在会堂遇见过他好几回，只知道他的教名。我想他是本尼迪克特神父的好朋友；他像是全心扑在那工作上。你不觉得他一脸*善*相？”
+“很善，”霍恩太太应着，应许里带一点贬责的颜色。“妹妹倒比姐姐随和。可那做派！”
+“吓人！”玛格丽特说，眉头拧着，嘴痛苦地努着，含着谐谑。“不过她倒像宾至如归。”
+“哦，那说起来，姐妹俩谁也不大知道害臊。你猜比顿给她另一位那身怪衣裳出过主意？黑配花边，我算不出于她自己的发明。她像是对他有股说不出的迷劲。”
 
 ===Original===
 
-Dryfoos, through Fulkerson, had asked all the more intimate contributors of *Every Other Week* to come. Beaton was absent, but Fulkerson had brought Miss Woodburn, with her father, and Mrs. Leighton and Alma, to fill up, as he said. Mela was much present, and was official with the arrangement of the flowers and the welcome of the guests. She imparted this impersonality to her reception of Kendricks, whom Fulkerson met in the outer hall with his party, and whom he presented in whisper to them all. Kendricks smiled under his breath, as it were, and was then mutely and seriously polite to the Leightons. Alma brought a little bunch of flowers, which were lost in those which Dryfoos had ordered to be unsparingly provided.
-It was a kind of satisfaction to Mela to have Miss Vance come, and reassuring as to how it would look to have the funeral there; Miss Vance would certainly not have come unless it had been all right; she had come, and had sent some Easter lilies.
-“Ain’t Christine coming down?” Fulkerson asked Mela.
-“No, she ain’t a bit well, and she ain’t been, ever since Coonrod died. I don’t know, what’s got over her,” said Mela. She added, “Well, I should ’a’ thought Mr. Beaton would ’a’ made out to ’a’ come!”
-“Beaton’s peculiar,” said Fulkerson. “If he thinks you want him he takes a pleasure in not letting you have him.”
-“Well, goodness knows, *I* don’t want him,” said the girl.
-Christine kept her room, and for the most part kept her bed; but there seemed nothing definitely the matter with her, and she would not let them call a doctor. Her mother said she reckoned she was beginning to feel the spring weather, that always perfectly pulled a body down in New York; and Mela said if being as cross as two sticks was any sign of spring-fever, Christine had it bad. She was faithfully kind to her, and submitted to all her humors, but she recompensed herself by the freest criticism of Christine when not in actual attendance on her. Christine would not suffer Mrs. Mandel to approach her, and she had with her father a sullen submission which was not resignation. For her, apparently, Conrad had not died, or had died in vain.
-“Pshaw!” said Mela, one morning when she came to breakfast, “I reckon if we was to send up an old card of Mr. Beaton’s she’d rattle downstairs fast enough. If she’s sick, she’s lovesick. It makes *me* sick to *see* her.”
-Mela was talking to Mrs.
+“She’s very picturesque,” Margaret explained. “And artists see points in people that the rest of us don’t.”
+“Could it be her money?” Mrs. Horn insinuated. “He must be very poor.”
+“But he isn’t base,” retorted the girl, with a generous indignation that made her aunt smile.
+“Oh no; but if he fancies her so picturesque, it doesn’t follow that he would object to her being rich.”
+“It would with a man like Mr. Beaton!”
+“You are an idealist, Margaret. I suppose your Mr. March has some disinterested motive in paying court to Miss Mela﻿—Pamela, I suppose, is her name. He talked to her longer than her literature would have lasted.”
+“He seems a very kind person,” said Margaret.
+“And Mr. Dryfoos pays his salary?”
+“I don’t know anything about that. But that wouldn’t make any difference with him.”
+Mrs. Horn laughed out at this security; but she was not displeased by the nobleness which it came from. She liked Margaret to be high-minded, and was really not distressed by any good that was in her.
+---
+The Marches walked home, both because it was not far, and because they must spare in carriage hire at any rate. As soon as they were out of the house, she applied a point of conscience to him.
+“I don’t see how you could talk to that girl so long, Basil, and make her laugh so.”
+“Why, there seemed no one else to do it, till I thought of Kendricks.”
+“Yes, but I kept thinking, Now he’s pleasant to her because he thinks it’s to his interest. If she had no relation to *Every Other Week*, he wouldn’t waste his time on her.”
+“Isabel,” March complained, “I wish you wouldn’t think of me in *he*, *him*, and *his*; I never personalize you in my thoughts: you remain always a vague unindividualized essence, not quite without form and void, but nounless and pronounless. I call that a much more beautiful mental attitude toward the object of one’s affections. But if you must *he* and *him* and *his* me in your thoughts, I wish you’d have more kindly thoughts of me.”
+“Do you deny that it’s true, Basil?”
+“Do you believe that it’s true, Isabel?”
+“No matter. But could you excuse it if it were?”
+“Ah, I see you’d have been capable of it in my place, and you’re ashamed.”
+“Yes,” sighed the wife, “I’m afraid that I should. But tell me that *you* wouldn’t, Basil!”
+“I can tell you that I wasn’t. But I suppose that in a real exigency, I could truckle to the proprietary Dryfooses as well as you.”
 
 ===Chinese===
 
-德赖富斯托富尔克森请了《隔周》所有比较亲近的撰稿人。比顿没来；富尔克森拉来了伍德伯恩小姐和她父亲，还有莱顿太太和阿尔玛，用他的话说，凑数。米拉一力张罗，在摆放鲜花和迎候来宾上都像司仪似的公事公办。肯德里克斯也是她这样不咸不淡接下的——富尔克森带着他那一行人先在外厅碰上他，又低声把他一一引见。肯德里克斯像是在喉咙里笑了一笑，随即对莱顿一家默然、郑重地客气了一番。阿尔玛带来一小束花，埋在德赖富斯吩咐不惜工本备下的花海里。
-万斯小姐来了，米拉觉得有几分光彩，家里办丧事在外人眼里像不像样，也算吃了定心丸；事情若不正当，万斯小姐断不会来；她来了，还送了几株复活节百合。
-“克里斯汀不下来吗？”富尔克森问米拉。
-“不，她一点儿也不舒服，打康罗德死了就一直这样。我说不上，她这是怎么了。”米拉说。又添一句：“嗐，我还当比顿先生怎么也该想法子来呢！”
-“比顿这人别扭，”富尔克森说。“他要是觉出你想要他，就偏不叫你得到，把这当乐趣。”
-“嗐，老天爷知道，*我*可不要他。”姑娘说。
-克里斯汀守着自己屋子不出，多半时候连床也不起；可她身上又查不出什么确定的病，又不许请大夫。她妈说，多半是开春的天气上身了，纽约的春乏一向能把人整个拖垮；米拉说，要是横挑鼻子竖挑眼也算春乏的症候，那克里斯汀病得不轻。她忠心耿耿地待她好，她闹什么脾气都由着；可一转身不在跟前伺候，就拿对克里斯汀最放肆的批评给自己找补。克里斯汀不许曼德尔太太近身；对父亲，她是一副阴沉沉的顺从——那不是甘心。看那样子，康拉德在她那里等于没死，或者死了也白死。
-“啐！”一天早晨米拉下楼来吃早饭，说，“我寻思，要是把比顿先生的一张旧名片送上去，她保管噔噔噔一阵就下来了。她要有病，也是相思病。瞧她那样子，*瞧着*就叫*我*害病。”
-米拉这话是对着曼
+“她很有画意，”玛格丽特解说。“艺术家能在人身上看见我们旁人看不见的点。”
+“会不会是她的钱？”霍恩太太影影绰绰地说。“他一定很穷。”
+“可他不卑鄙，”姑娘反诘，那股慷慨的义愤叫姑母笑了。
+“哦，不；可他既觉得她那样有画意，并不因此就见怪她有钱。”
+“对比顿先生那样的人，就会见怪！”
+“你是个理想主义者，玛格丽特。照此说来，你们那位马奇先生巴结米拉小姐——帕梅拉，我猜是她的大名——也自有他无私的动机？他同她说的话，比她那点文学撑得起的时长得多。”
+“他像是个顶和善的人，”玛格丽特说。
+“德赖富斯先生付他薪水吧？”
+“这我不知道。可这于他无所谓。”
+霍恩太太为这份笃定笑出声；可它出自的那份高洁并不叫她不快。她喜欢玛格丽特心高，她身上任何好的东西也真不叫她苦恼。
+---
+马奇夫妇步行回家，一因路不远，二因车钱横竖要省。一出宅门，她就把一条良心加到他身上。
+“我不明白你怎么能同那姑娘说那么久的话，贝西尔，还逗得她那样笑。”
+“咦，像是没有旁人肯干这个，直到我想起肯德里克斯（Kendricks）。”
+“是；可我一直想：他这会儿对她客气，因为他觉得于他有好处。她若同*《隔周》*不相干，他才不肯在她身上费工夫。”
+“伊莎贝尔，”马奇抱怨，“但愿你别拿「*他*」「*他*」「*他的*」想我；我思想上从不给你人格化：你始终是一团模糊的、未个别化的本质，不能说无形无虚空，倒也是无名词无代词。我管这叫对所爱对象美得多的一种心理姿势。可你既非拿「*他*」和「*他的*」想我不可，那就请你多想我点好。”
+“你否认这是真的，贝西尔？”
+“你相信这是真的，伊莎贝尔？”
+“不管它。可它若是真的，你能原谅吗？”
+“啊，我明白了：换你处在我的位子你也干得出来，你这是害臊。”
+“是，”妻子叹道，“我怕我也会。可你告诉我，*你*不会，贝西尔！”
+“我只能告诉你我没有。可真到了紧急关头，我想我向业主德赖富斯家屈膝的功夫，不输你。”
 
 ===Original===
 
-Mandel, but her father looked up from his plate and listened. Mela went on: “*I* don’t know what’s made the fellow quit comun’. But he *was* an aggravatun’ thing, and no more dependable than water. It’s just like Mr. Fulkerson said, if he thinks you want him he’ll take a pleasure in not lettun’ you have him. I reckon that’s what’s the matter with Christine. I believe in my heart the girl’ll die if she don’t git him.”
-Mela went on to eat her breakfast with her own good appetite. She now always came down to keep her father company, as she said, and she did her best to cheer and comfort him. At least she kept the talk going, and she had it nearly all to herself, for Mrs. Mandel was now merely staying on provisionally, and, in the absence of any regrets or excuses from Christine, was looking ruefully forward to the moment when she must leave even this ungentle home for the chances of the ruder world outside.
-The old man said nothing at table, but, when Mela went up to see if she could do anything for Christine, he asked Mrs. Mandel again about all the facts of her last interview with Beaton.
-She gave them as fully as she could remember them, and the old man made no comment on them. But he went out directly after, and at the *Every Other Week* office he climbed the stairs to Fulkerson’s room and asked for Beaton’s address. No one yet had taken charge of Conrad’s work, and Fulkerson was running the thing himself, as he said, till he could talk with Dryfoos about it. The old man would not look into the empty room where he had last seen his son alive; he turned his face away and hurried by the door.
+“Oh no; you mustn’t, dear! I’m a woman, and I’m dreadfully afraid. But you must always be a man, especially with that horrid old Mr. Dryfoos. Promise me that you’ll never yield the least point to him in a matter of right and wrong!”
+“Not if he’s right and I’m wrong?”
+“Don’t trifle, dear! You know what I mean. Will you promise?”
+“I’ll promise to submit the point to you, and let you do the yielding. As for me, I shall be adamant. Nothing I like better.”
+“They’re dreadful, even that poor, good young fellow, who’s so different from all the rest; he’s awful, too, because you feel that he’s a martyr to them.”
+“And I never did like martyrs a great deal,” March interposed.
+“I wonder how they came to be there,” Mrs. March pursued, unmindful of his joke.
+“That is exactly what seemed to be puzzling Miss Mela about us. She asked, and I explained as well as I could; and then she told me that Miss Vance had come to call on them and invited them; and first they didn’t know how they could come till they thought of making Conrad bring them. But she didn’t say why Miss Vance called on them. Mr. Dryfoos doesn’t employ *her* on *Every Other Week*. But I suppose she has her own vile little motive.”
+“It can’t be their *money*; it *can’t* be!” sighed Mrs. March.
+“Well, I don’t know. We all respect money.”
+“Yes, but Miss Vance’s position is so secure. She needn’t pay court to those stupid, vulgar people.”
+“Well, let’s console ourselves with the belief that she would, if she needed. Such people as the Dryfooses are the raw material of good society. It isn’t made up of refined or meritorious people﻿—professors and litterateurs, ministers and musicians, and their families. All the fashionable people there tonight were like the Dryfooses a generation or two ago. I dare say the material works up faster now, and in a season or two you won’t know the Dryfooses from the other plutocrats. *They* will﻿—a little better than they do now; they’ll see a difference, but nothing radical, nothing painful. People who get up in the world by service to others﻿—through letters, or art, or science﻿—may have their modest little misgivings as to their social value, but people that rise by money﻿—especially if their gains are sudden﻿—never have.
 
 ===Chinese===
 
-德尔太太说的；可她爹从盘子上抬起头听着。米拉接着说：“*我*可不明白，这家伙怎么就不来了。可他*也真*是个气人的东西，指望他不如指望水。正像富尔克森先生说的，他要是觉出你想要他，就偏不叫你到手。我琢磨克里斯汀的就是这个病。我打心眼里信，这丫头得不到他，会死的。”
-米拉照旧好胃口吃她的早饭。如今她总下楼来陪父亲，用她的话说，也真尽了力宽他的心、慰他的怀。至少话头她一直吊着，而且几乎全是她一个人说，因为曼德尔太太如今只是暂时留任；克里斯汀既无一句挽留，也无一句致歉，她只能愁眉苦脸地等着那一刻到来——到时候连这个并不温柔的家也得辞了，到外面那个更粗粝的世界里去碰运气。
-饭桌上老头子一言不发；等米拉上楼去看能不能替克里斯汀做点什么，他又把曼德尔太太问了一遍，问她同比顿最后一次见面的全部情形。
-她凭记忆把事情原原本本说了，老头子没作一句评断。可他随后就出了门，到《隔周》的编辑部，爬上富尔克森的房间，问比顿的住址。康拉德那份差事还没人接手，富尔克森正如他自己说的，先自己一个人顶着，等跟德赖富斯商量。老头子不肯往那间空屋里看——他最后一眼见到活着的儿子就是在那儿；他把脸扭开，匆匆走过那扇门。
+“哦，不；你可不许，亲爱的！我是女人，我怕得要死。可你必须永远做个男人，尤其对着那个可恶的德赖富斯老先生。答应我：在是非问题上，你永远不向他让一寸！”
+“他对我错的时候也不让？”
+“别打岔，亲爱的！你懂我的意思。答应不答应？”
+“我答应把这一点提交给你，由你来让。至于我，我是花岗岩。再没比这更合我意的了。”
+“他们可怕，连那个可怜的好小伙子也是——他同那家人全不一样；他也可怕，因为你觉出他是他们的殉道者。”
+“再说我本也不大喜欢殉道者，”马奇插话。
+“他们是怎么来的呢，”马奇太太接着问，没理会他的玩笑。
+“这正是米拉小姐对我们纳闷的。她问了，我尽力解释；随后她告诉我，是万斯小姐上他们家拜访又请了他们；起初他们不知道怎么来，后来想起叫康拉德带来。可她没说万斯小姐为什么拜访他们。德赖富斯先生可没雇*她*进*《隔周》*。不过我猜她自有她那点小小的坏动机。”
+“总不会是他们的*钱*；不会*是*的！”马奇太太叹道。
+“嗯，难说。钱我们个个都敬。”
+“是，可万斯小姐的地位稳如泰山。犯不着巴结那又蠢又俗的人家。”
+“嗯，咱们就这样宽宽心吧：她若需要，是会巴结的。德赖富斯这样的人家，是上流社会的原材料。上流社会并不是由文雅人或功业人组成的——教授文人、牧师乐师，连同他们的家眷。今晚在场的时髦人，一两代以前个个同德赖富斯家一个样。我敢说如今这材料加工得快了；一两个社交季之后，德赖富斯家同其余的财阀你就认不出了。*他们*自家认得出——比现在认得清楚些；他们看得出分别，可不痛，不伤筋骨。靠服务旁人起家的人——靠文字、艺术或科学——对自己社交上的价值，难免有那点小小的自疑；靠钱起家的——尤其横财——从来不会。
+
+===Original===
+
+And that’s the kind of people that form our nobility; there’s no use pretending that we haven’t a nobility; we might as well pretend we haven’t first-class cars in the presence of a vestibuled Pullman. Those girls had no more doubt of their right to be there than if they had been duchesses: *we* thought it was very nice of Miss Vance to come and ask us, but *they* didn’t; they weren’t afraid, or the least embarrassed; they were perfectly natural﻿—like born aristocrats. And you may be sure that if the plutocracy that now owns the country ever sees fit to take on the outward signs of an aristocracy﻿—titles, and arms, and ancestors﻿—it won’t falter from any inherent question of its worth. Money prizes and honors itself, and if there is anything it hasn’t got, it believes it can buy it.”
+“Well, Basil,” said his wife, “I hope you won’t get infected with Lindau’s ideas of rich people. Some of them are very good and kind.”
+“Who denies that? Not even Lindau himself. It’s all right. And the great thing is that the evening’s enjoyment is over. I’ve got my society smile off, and I’m radiantly happy. Go on with your little pessimistic diatribes, Isabel; you can’t spoil *my* pleasure.”
+---
+“I could see,” said Mela, as she and Christine drove home together, “that she was as jealous as she could be, all the time you was talkun’ to Mr. Beaton. She pretended to be talkun’ to Conrad, but she kep’ her eye on you pretty close, I can tell you. I bet she just got us there to see how him and you would act together. And I reckon she was satisfied. He’s dead gone on you, Chris.”
+Christine listened with a dreamy pleasure to the flatteries with which Mela plied her in the hope of some return in kind, and not at all because she felt spitefully toward Miss Vance, or in anywise wished her ill. “Who was that fellow with you so long?” asked Christine. “I suppose you turned yourself inside out to him, like you always do.”
+Mela was transported by the cruel ingratitude. “It’s a lie! I didn’t tell him a single thing.”
+---
+Conrad walked home, choosing to do so because he did not wish to hear his sisters’ talk of the evening, and because there was a tumult in his spirit which he wished to let have its way.
+
+===Chinese===
+
+而组成我们贵族的，正是这一种人；犯不着装作我们没有贵族；等于当着一节通廊普尔曼车，硬说我们没有头等车厢。那两个姑娘对自己在场权利的笃信，同公爵夫人没有两样：*我们*觉得万斯小姐来请，是天大的人情；*她们*不觉得；她们不怕，也不见一点窘；她们浑然天成——天生的贵族。而且你尽管放心：如今占有这个国家的财阀，哪天高兴披上贵族的外饰——头衔、纹章、祖先——绝不会被什么自身价值的疑问绊住。钱给自己颁奖、给自己加冕；它缺什么，它自信买得来。”
+“嗯，贝西尔，”妻子说，“但愿你别沾上林道那一套阔人的论调。他们中间也有很好、很和善的。”
+“谁否认了？连林道自己也不否认。没这事。要紧的是今晚这场享受总算完了。我脸上的社交笑容卸了妆，我光彩地快乐着。接着发你那套小小的悲观演说吧，伊莎贝尔；你败坏不了*我*的兴致。”
+---
+“我看得出来，”回家路上米拉同克里斯汀同车，说，“你同比顿先生说话那阵子，她妒得不到了。她装着同康拉德说，眼可一直吊着你，我告诉你。我敢说她请咱们去，就为瞧瞧他同你怎么处。我瞧她也满意了。他为你神魂都顺倒了，克莉丝。”
+克里斯汀听着，梦里受用着米拉灌她的这些奉承——指望还报几句，倒不是她对万斯小姐怀什么恨，或巴望她倒霉。“同你缠那么久的那家伙是谁？”克里斯汀问。“我料你又把自己里外翻了个透，照你老样。”
+米拉叫这狠心的忘恩负气炸了。“瞎说！我一个字也没告诉他。”
+---
+康拉德步行回家，特意走回去：一为不听姐姐们议论今晚，二为他心里有一场纷乱，想由它闹去。
+
+===Original===
+
+In his life with its single purpose, defeated by stronger wills than his own, and now struggling partially to fulfil itself in acts of devotion to others, the thought of women had entered scarcely more than in that of a child. His ideals were of a virginal vagueness; faces, voices, gestures had filled his fancy at times, but almost passionlessly; and the sensation that he now indulged was a kind of worship, ardent, but reverent and exalted. The brutal experiences of the world make us forget that there are such natures in it, and that they seem to come up out of the lowly earth as well as down from the high heaven. In the heart of this man well on toward thirty there had never been left the stain of a base thought; not that suggestion and conjecture had not visited him, but that he had not entertained them, or in anywise made them his. In a Catholic age and country, he would have been one of those monks who are sainted after death for the angelic purity of their lives, and whose names are invoked by believers in moments of trial, like San Luigi Gonzaga. As he now walked along thinking, with a lover’s beatified smile on his face, of how Margaret Vance had spoken and looked, he dramatized scenes in which he approved himself to her by acts of goodness and unselfishness, and died to please her for the sake of others. He made her praise him for them, to his face, when he disclaimed their merit, and after his death, when he could not. All the time he was poignantly sensible of her grace, her elegance, her style; they seemed to intoxicate him; some tones of her voice thrilled through his nerves, and some looks turned his brain with a delicious, swooning sense of her beauty; her refinement bewildered him. But all this did not admit the idea of possession, even of aspiration. At the most his worship only set her beyond the love of other men as far as beyond his own.
+
+===Chinese===
+
+在他这目标单一的一生里——先被比他硬的意志挫败，如今在侍奉他人的虔诚里部分地挣扎着自我成全——女人的念头进来的少，不比孩子多。他的理想贞洁而朦胧；面容、声音、手势间或填满过他的想望，却几乎不带欲念；此刻他沉溺的这份感觉，是一种崇拜，炽烈，却恭敬而圣洁。世道的粗暴经验使我们忘了世上还有这样的天性，忘了他们仿佛既从卑下的泥土里长上来，也从高天降下来。这个年近三十的男人心里，从不曾沾过一个卑鄙念头的污；不是暗示和揣想不曾来访，而是他不曾留它们住，不曾收它们作自己的。在天主教的世纪和国度，他本会是那种修士——死后因一生的天使般纯洁封圣，信徒在危难时呼求他们的名字，如圣路易吉·贡扎加（San Luigi Gonzaga）。此刻他一路走一路想，脸上带着恋人那种有福的笑，想玛格丽特·万斯怎样说话、怎样顾盼；他在心里排演一出出戏：他以上善和无私的行动向她证明自己，为旁人的缘故死去讨她的欢心。他让她当着面夸他这些事——他自谦不受；又让她在他死后夸——他已听不见。这全程里，他痛切地感到她的风致、她的优雅、她的格调；它们像酒一样醉他；她的某些声调颤过他的神经，某些眼色叫他那阵甜美的、昏晕的她的美，把脑子都翻转了；她的精致叫他惶惑。可这一切不容纳占有的念头，连想望都不容。至多，他的崇拜只是把她放到别的男人的爱慕够不着的地方，同放到他自己的够不着的地方一样远。
+
+## Part Fourth / 第四部
+===Original===
+
+
+
+===Chinese===
+
+第四部
 
 ### I / 一
 ===Original===
@@ -4293,388 +5756,6 @@ Their relations continued to wear this irksome character of mutual forbearance; 
 ===Chinese===
 
 两人的关系便一直挂着这层彼此将就的别扭劲儿；十月德赖富斯回城，富尔克森把庆功宴的旧话重提，这份殷勤周到走得太远，远得叫马奇为后果担起心来。
-
-### IX / 九
-===Original===
-
-Fulkerson parted with the Marches in such trouble of mind that he did not feel able to meet that night the people whom he usually kept so gay at Mrs. Leighton’s table. He went to Maroni’s for his dinner, for this reason and for others more obscure. He could not expect to do anything more with Dryfoos at once; he knew that Dryfoos must feel that he had already made an extreme concession to March, and he believed that if he was to get anything more from him it must be after Dryfoos had dined. But he was not without the hope, vague and indefinite as it might be, that he should find Lindau at Maroni’s, and perhaps should get some concession from him, some word of regret or apology which he could report to Dryfoos, and at least make the means of reopening the affair with him; perhaps Lindau, when he knew how matters stood, would back down altogether, and for March’s sake would withdraw from all connection with *Every Other Week* himself, and so leave everything serene. Fulkerson felt capable, in his desperation, of delicately suggesting such a course to Lindau, or even of plainly advising it: he did not care for Lindau a great deal, and he did care a great deal for the magazine.
-But he did not find Lindau at Maroni’s; he only found Beaton. He sat looking at the doorway as Fulkerson entered, and Fulkerson naturally came and took a place at his table. Something in Beaton’s large-eyed solemnity of aspect invited Fulkerson to confidence, and he said, as he pulled his napkin open and strung it, still a little damp (as the scanty, often-washed linen at Maroni’s was apt to be), across his knees, “I was looking for you this morning, to talk with you about the Christmas number, and I was a good deal worked up because I couldn’t find you; but I guess I might as well have spared myself my emotions.”
-“Why?” asked Beaton, briefly.
-“Well, I don’t know as there’s going to be any Christmas number.”
-“Why?” Beaton asked again.
-“Row between the financial angel and the literary editor about the chief translator and polyglot smeller.”
-“Lindau?”
-“Lindau is his name.”
-“What does the literary editor expect after Lindau’s expression of his views last night?”
-
-===Chinese===
-
-富尔克森同马奇夫妇分手时，心里乱得那一晚竟没脸去见莱顿太太饭桌上那班人——往常他总能把那桌人逗得欢欢喜喜。他上马罗尼饭店吃晚饭去，一半为这个缘故，一半为几桩更说不清的缘故。他不能指望马上再从德赖富斯那儿有所动作；他知道，德赖富斯必定觉得自己已经对马奇作了天大的让步；要想再从他那儿得点什么，也非等他吃过晚饭不可。但他并未断念——尽管那指望虚得很——马罗尼那儿兴许能碰上林道，兴许能从他那儿得一句让步，一句懊悔或道歉的话，拿去报给德赖富斯，至少好作个由头，把这事重新开张；说不定林道一旦明白利害，会整个儿服软，看在马奇的分上，自己同《隔周》一刀两断，落个皆大清净。富尔克森豁出去了，觉得这话自己提得出口，委婉地提也行，直截了当劝也行：他对林道算不上多在乎，对这本杂志可在乎得很。
-可他在马罗尼没碰上林道；只碰上了比顿。他进门时，比顿正坐着朝门口望；富尔克森顺理成章过去在他桌边落座。比顿那副大眼睛的端庄相里有种什么东西，引得富尔克森吐露心曲；他把餐巾抖开，还是潮乎乎的（马罗尼家那点洗了又洗的稀罕布料常是这样），往膝盖上一搭，说：“今天上午我正找你，要同你商量圣诞专号，找不着你，我还急得够呛；如今看，这番激动省了也罢。”
-“怎么了？”比顿简短地问。
-“这个，圣诞专号出不出得成，还两说呢。”
-“怎么了？”比顿又问。
-“财东同文字编辑吵翻了，为的是那位主译兼诸种语言鉴赏家。”
-“林道？”
-“他的大名正是林道。”
-“昨晚林道亮了那番主张之后，文字编辑还指望什么？”
-
-===Original===
-
-“I don’t know what he expected, but the ground he took with the old man was that, as Lindau’s opinions didn’t characterize his work on the magazine, he would not be made the instrument of punishing him for them: the old man wanted him turned off, as he calls it.”
-“Seems to be pretty good ground,” said Beaton, impartially, while he speculated, with a dull trouble at heart, on the effect the row would have on his own fortunes. His late visit home had made him feel that the claim of his family upon him for some repayment of help given could not be much longer delayed; with his mother sick and his father growing old, he must begin to do something for them, but up to this time he had spent his salary even faster than he had earned it. When Fulkerson came in he was wondering whether he could get him to increase it, if he threatened to give up his work, and he wished that he was enough in love with Margaret Vance, or even Christine Dryfoos, to marry her, only to end in the sorrowful conviction that he was really in love with Alma Leighton, who had no money, and who had apparently no wish to be married for love, even. “And what are you going to do about it?” he asked, listlessly.
-“Be dogged if I know *what* I’m going to do about it,” said Fulkerson. “I’ve been round all day, trying to pick up the pieces﻿—row began right after breakfast this morning﻿—and one time I thought I’d got the thing all put together again. I got the old man to say that he had spoken to March a little too authoritatively about Lindau; that, in fact, he ought to have communicated his wishes through me; and that he was willing to have me get rid of Lindau, and March needn’t have anything to do with it. I thought that was pretty white, but March says the apologies and regrets are all well enough in their way, but they leave the main question where they found it.”
-“What is the main question?” Beaton asked, pouring himself out some Chianti. As he set the flask down he made the reflection that if he would drink water instead of Chianti he could send his father three dollars a week, on his back debts, and he resolved to do it.
-“The main question, as March looks at it, is the question of punishing Lindau for his private opinions; he says that if he consents to *my* bouncing the old fellow it’s the same as if *he* bounced him.”
-“It might have that complexion in some lights,” said Beaton.
-
-===Chinese===
-
-“他指望什么我不知道；可他同老头子摆的立场是：林道的主见又没渗进他在杂志上的活计里，他不能当整治人的家什使；老头子要把他‘打发走’——用他的话说。”
-“立场倒站得挺正。”比顿公道地说，心里却揣着一块沉沉的疙瘩，盘算这场争吵对自己前程的影响。前一阵回了一趟家，他觉得家里指望他回报旧日扶持的债权，再拖不下去了；母亲病着，父亲一年老似一年，他得开始为他们做点什么了；可直到如今，他挣薪水还不如花薪水快。富尔克森进来那会儿，他正在琢磨：要是拿摃挑子吓唬一下，能不能叫他给自己加薪；他又巴望自己对玛格丽特·万斯——哪怕克里斯汀·德赖富斯也行——爱得够深，好娶了她；到头来只落得一个伤心的断语：他真心爱的是阿尔玛·莱顿，她没钱，而且看样子连为爱情嫁人的意思都没有。“那你打算怎么办？”他有气无力地问。
-“见鬼，我自己也不知道*该*怎么办，”富尔克森说。“我跑了一整天，想法把碎片捡起来——吵架是今天一早吃完早饭就开的头——有一阵我都以为把这摊子拼囫囵了。我说动老头子承认，他同马奇谈林道，口气太霸道了些；说实在的，他的意思本该由我转达；还说扫掉林道这事他交给我办，马奇一个指头不用沾。我以为这够漂亮了；可马奇说，道歉归道歉，懊悔归懊悔，都不错，可正主儿的问题还摃在原地没动。”
-“正主儿的问题是什么？”比顿问，给自己斟基安蒂酒。放下瓶子时他转过一个念头：要是喝水不喝基安蒂，一礼拜就能给父亲寄三块钱，填旧账；他下决心照办。
-“照马奇的看法，正主儿的问题是：为私人的主张治林道的罪。他说，要是他点头让*我*开掉老头子，那就等于*他*亲手开的。”
-“从某些角度看，倒也真是这个脸色。”比顿说。
-
-===Original===
-
-He drank off his Chianti, and thought he would have it twice a week, or make Maroni keep the half-bottles over for him, and send his father two dollars. “And what are you going to do now?”
-“That’s what I don’t know,” said Fulkerson, ruefully. After a moment he said, desperately, “Beaton, you’ve got a pretty good head; why don’t you suggest something?”
-“Why don’t you let March go?” Beaton suggested.
-“Ah, I couldn’t,” said Fulkerson. “I got him to break up in Boston and come here; I like him; nobody else could get the hang of the thing like he has; he’s﻿—a friend.” Fulkerson said this with the nearest approach he could make to seriousness, which was a kind of unhappiness.
-Beaton shrugged. “Oh, if you can afford to have ideals, I congratulate you. They’re too expensive for *me*. Then, suppose you get rid of Dryfoos?”
-Fulkerson laughed forlornly. “Go on, Bildad. Like to sprinkle a few ashes over my boils? Don’t mind *me*!”
-They both sat silent a little while, and then Beaton said, “I suppose you haven’t seen Dryfoos the second time?”
-“No. I came in here to gird up my loins with a little dinner before I tackled him. But something seems to be the matter with Maroni’s cook. I don’t want anything to eat.”
-“The cooking’s about as bad as usual,” said Beaton. After a moment he added, ironically, for he found Fulkerson’s misery a kind of relief from his own, and was willing to protract it as long as it was amusing, “Why not try an envoy extraordinary and minister plenipotentiary?”
-“What do you mean?”
-“Get that other old fool to go to Dryfoos for you!”
-“Which other old fool? The old fools seem to be as thick as flies.”
-“That Southern one.”
-“Colonel Woodburn?”
-“Mmmmm.”
-“He *did* seem to rather take to the colonel!” Fulkerson mused aloud.
-“Of course he did. Woodburn, with his idiotic talk about patriarchal slavery, is the man on horseback to Dryfoos’s muddy imagination. He’d listen to him abjectly, and he’d do whatever Woodburn told him to do.” Beaton smiled cynically.
-Fulkerson got up and reached for his coat and hat. “You’ve struck it, old man.” The waiter came up to help him on with his coat; Fulkerson slipped a dollar in his hand. “Never mind the coat; you can give the rest of my dinner to the poor, Paolo. Beaton, shake! You’ve saved my life, little boy, though I don’t think you meant it.”
-
-===Chinese===
-
-他把基安蒂一口干了，心想一礼拜喝两回算了，或者叫马罗尼替他把半瓶的存起来，给父亲寄两块。“那你现在打算怎么办？”
-“这就是我不知道的，”富尔克森愁眉苦脸地说。过了一会儿，他破釜沉舟地说：“比顿，你脑袋不赖；怎么不出个主意？”
-“干吗不放马奇走人？”比顿出主意。
-“啊，那不行，”富尔克森说。“是我劝他散了波士顿的家业上这儿来的；我喜欢他；这摊事，除了他没人摸得着门；他——是位朋友。”这话富尔克森说得尽量郑重，那郑重几乎带着点悲苦。
-比顿耸耸肩。“哦，你要是供养得起理想，我恭喜你。对*我*它们太贵了。那，把德赖富斯打发掉如何？”
-富尔克森凄凉地笑了。“接着说呀，比勒达。想往我的疮上撒几把灰？别管*我*！”
-两人闷坐了一会儿，比顿开口：“我想，德赖富斯那儿你还没见第二面吧？”
-“没有。我进来先束上腰，垫一顿小饭，再去攻他。可马罗尼的厨子今天像有点不对劲。我什么都不想吃。”
-“手艺同平常差不多糟。”比顿说。过了一会儿他又讥诮地添道——富尔克森的苦处于他自己竟是一种宽解，只要还有趣，他乐意让它多拖一会儿——“何不派一位特命全权公使去试试？”
-“什么意思？”
-“叫另外那个老傻瓜替你去见德赖富斯！”
-“另外哪个老傻瓜？老傻瓜眼下多得不比苍蝇少。”
-“南边那位。”
-“伍德伯恩上校？”
-“嗯。”
-“他*倒*真像跟上校对脾气！”富尔克森喃喃自语。
-“当然对脾气。伍德伯恩带着他那套族长制奴隶制的浑话，在德赖富斯那摊浑浊的想象里，正是骑在马上的那个人。他会服服帖帖地听，伍德伯恩说什么他做什么。”比顿冷笑。
-富尔克森起身够他的外衣和帽子。“老伙计，让你说着了。”侍者上来帮他穿衣；富尔克森往他手里塞了一块钱。“衣裳不用管了；我那剩下的晚饭你拿去散给穷人吧，保罗。比顿，握一个！你救了我的命，小家伙，虽然你自己怕不是有意的。”
-
-===Original===
-
-He took Beaton’s hand and solemnly pressed it, and then almost ran out of the door.
-They had just reached coffee at Mrs. Leighton’s when he arrived and sat down with them and began to put some of the life of his new hope into them. His appetite revived, and, after protesting that he would not take anything but coffee, he went back and ate some of the earlier courses. But with the pressure of his purpose driving him forward, he did not conceal from Miss Woodburn, at least, that he was eager to get her apart from the rest for some reason. When he accomplished this, it seemed as if he had contrived it all himself, but perhaps he had not wholly contrived it.
-“I’m so glad to get a chance to speak to you alone,” he said at once; and while she waited for the next word he made a pause, and then said, desperately, “I want you to help me; and if you can’t help me, there’s no help for me.”
-“Mah goodness,” she said, “is the case so bad as that? What in the woald is the trouble?”
-“Yes, it’s a bad case,” said Fulkerson. “I want your father to help me.”
-“Oh, I thoat you said *me*!”
-“Yes; I want you to help me with your father. I suppose I ought to go to him at once, but I’m a little afraid of him.”
-“And you awe not afraid of *me*? I don’t think that’s very flattering, Mr. Fulkerson. You ought to think Ah’m twahce as awful as papa.”
-“Oh, I do! You see, I’m quite paralyzed before you, and so I don’t feel anything.”
-“Well, it’s a pretty lahvely kyand of paralysis. But﻿—go on.”
-“I will﻿—I will. If I can only begin.”
-“Pohaps Ah maght begin fo’ you.”
-“No, you can’t. Lord knows, I’d like to let you. Well, it’s like this.”
-Fulkerson made a clutch at his hair, and then, after another hesitation, he abruptly laid the whole affair before her. He did not think it necessary to state the exact nature of the offence Lindau had given Dryfoos, for he doubted if she could grasp it, and he was profuse of his excuses for troubling her with the matter, and of wonder at himself for having done so. In the rapture of his concern at having perhaps made a fool of himself, he forgot why he had told her; but she seemed to like having been confided in, and she said, “Well, Ah don’t see what you can do with you’ ahdeals of friendship except stand bah Mr. Mawch.”
-“My ideals of friendship? What do you mean?”
-“Oh, don’t you suppose we know? Mr.
-
-===Chinese===
-
-他握住比顿的手郑重一握，随即几乎是跑着出了门。
-他赶到莱顿太太家时，大家刚上到咖啡；他坐下入席，开始把新希望的一点生气灌给这桌人。他的胃口回来了，先还声明白咖啡之外一概不进，回头又去把前头几道菜吃了些。只是那桩使命在背后撵着他，他没有瞒住伍德伯恩小姐——至少没瞒住她——自己有话要单独同她说。等这一步做成了，看着倒像全是他自己设计的，其实未必全出他设计。
-“能逮着机会单独同您说话，真高兴，”他开门见山；她等下文，他却顿了顿，随后横下心说：“我要您帮我；您要是帮不了，我就没人能帮了。”
-“老天爷，”她说，“事情糟到这份上了？到底出了什么乱子？”
-“是，糟得很，”富尔克森说。“我要您父亲帮我。”
-“哦，我还当您说的是*我*呢！”
-“对；我要您在您父亲跟前帮我一把。按说我该这就去找他，可我有点怕他。”
-“您倒不怕*我*？我看这恭维可不怎么样，富尔克森先生。您该把我当成比爸爸可怕一倍的人才对。”
-“哦，正是！您瞧，我在您跟前整个儿麻痹了，所以什么都觉不出了。”
-“喍，这麻痹倒活泛。不过——接着说。”
-“说——这就说。只要开得了头。”
-“要不我来替您开这个头。”
-“不，您开不了。天知道，我巴不得让您开。是这样。”
-富尔克森抓了一把头发，又踌躇一回，索性把整桩事攧给了她。林道到底怎么开罪了德赖富斯，他觉得不必细说——怕她抓不住；至于拿这种事搅扰她，他又是一迭声赔不是，又纳罕自己怎么会这样。他生怕自己闹了笑话，这份焦心一上来，竟忘了告诉她这些干什么了；她倒像是领受这份信托。“依我看，”她说，“您那套友谊的理想，除了站在马奇先生一边，也没什么别的用处。”
-“我的友谊的理想？这话怎么讲？”
-“哦，您当我们不知道？比顿先生
-
-===Original===
-
-Beaton said you we’ a pofect Bahyard in friendship, and you would sacrifice anything to it.”
-“Is that so?” said Fulkerson, thinking how easily he could sacrifice Lindau in this case. He had never supposed before that he was chivalrous in such matters, but he now began to see it in that light, and he wondered that he could ever have entertained for a moment the idea of throwing March over.
-“But Ah most *say*,” Miss Woodburn went on, “Ah don’t envy you you’ next interview with Mr. Dryfoos. Ah suppose you’ll have to see him at once aboat it.”
-The conjecture recalled Fulkerson to the object of his confidences. “Ah, there’s where your help comes in. I’ve exhausted all the influence *I* have with Dryfoos﻿—”
-“Good gracious, you don’t expect *Ah* could have any!”
-They both laughed at the comic dismay with which she conveyed the preposterous notion; and Fulkerson said, “If I judged from myself, I should expect you to bring him round instantly.”
-“Oh, *thank* you, Mr. Fulkerson,” she said, with mock meekness.
-“Not at all. But it isn’t Dryfoos I want you to help me with; it’s your father. I want your father to interview Dryfoos for me, and I﻿—I’m afraid to ask him.”
-“Poo’ Mr. Fulkerson!” she said, and she insinuated something through her burlesque compassion that lifted him to the skies. He swore in his heart that the woman never lived who was so witty, so wise, so beautiful, and so good. “Come raght with me this minute, if the cyoast’s clea’.” She went to the door of the dining-room and looked in across its gloom to the little gallery where her father sat beside a lamp reading his evening paper; Mrs. Leighton could be heard in colloquy with the cook below, and Alma had gone to her room. She beckoned Fulkerson with the hand outstretched behind her, and said, “Go and ask him.”
-“Alone!” he palpitated.
-“Oh, what a cyowahd!” she cried, and went with him. “Ah suppose you’ll want me to tell him aboat it.”
-“Well, I wish you’d begin, Miss Woodburn,” he said. “The fact is, you know, I’ve been over it so much I’m kind of sick of the thing.”
-Miss Woodburn advanced and put her hand on her father’s shoulder. “Look heah, papa! Mr. Fulkerson wants to ask you something, and he wants me to do it fo’ him.”
-The colonel looked up through his glasses with the sort of ferocity elderly men sometimes have to put on in order to keep their glasses from falling off.
-
-===Chinese===
-
-说过，您讲起友谊来，简直就是十全的巴亚尔骑士，为朋友什么都舍得。”
-“真有这话？”富尔克森说，心里盘算着这回把林道牺牲掉有多容易。他从前可没觉得自己在这类事上有骑士风度；如今他开始朝这上头看了，而且奇怪自己怎么会——哪怕就一晃眼——动过甩掉马奇的念头。
-“不过我可得*说*一句，”伍德伯恩小姐接着说，“下一场同德赖富斯先生的会面，我不眼馋您。我看这事您马上就得见他。”
-这一猜把富尔克森唤回他吐苦水的正题。“啊，正要您帮的就是这个忙。我*自己*在德赖富斯身上的门路，使尽了——”
-“天哪，您总不至于指望*我*在他那儿有门路吧！”
-她把那个荒唐念头说得一脸滑稽的惊惶，两人都笑了；富尔克森说：“照我自己这架势推断，我该指望您一出手就把他说转。”
-“哦，*多谢*您，富尔克森先生，”她假装温顺地说。
-“不客气。可我要您帮忙的还不是德赖富斯；是您父亲。我要您父亲替我去会一会德赖富斯，而我——我怕开不了这个口。”
-“可怜的富尔克森先生！”她说；那份戏谑的怜悯里透出一点什么，把他托上了九天。他在心里赌咒：这样又机敏、又明智、又美丽、又心善的女人，世上再没有第二个。“这会儿就跟我来，趁道上清净。”她走到饭厅门口，隔着里头的幽暗望向小游廊——她父亲正坐在灯边读晚报；楼下听得见莱顿太太同厨娘对答，阿尔玛回自己屋去了。她把手朝身后一伸，招呼富尔克森过来，说：“去问他吧。”
-“就我一个人去！”他心口直跳。
-“喍，好一个胆小鬼！”她叫道，随他同去。“我猜回头还得我替您把事情讲给他听。”
-“那敢情好，您就先开口吧，伍德伯恩小姐，”他说。“实话说，这摊事我颠来倒去一整天，都有点腻了。”
-伍德伯恩小姐上前，把手搭在父亲肩上。“听着，爸爸！富尔克森先生有事要问您，还要我替他问。”
-上校从眼镜后头抬起眼，带着老年人有时为了架住眼镜不得不摃出的那股凶相。
-
-===Original===
-
-His daughter continued:
-“He’s got into an awful difficulty with his edito’ and his proprieto’, and he wants you to pacify them.”
-“I do not know whethah I understand the case exactly,” said the colonel, “but Mr. Fulkerson may command me to the extent of my ability.”
-“You don’t understand it aftah what Ah’ve said?” cried the girl. “Then Ah don’t see but what you’ll have to explain it you’self, Mr. Fulkerson.”
-“Well, Miss Woodburn has been so luminous about it, colonel,” said Fulkerson, glad of the joking shape she had given the affair, “that I can only throw in a little sidelight here and there.”
-The colonel listened as Fulkerson went on, with a grave diplomatic satisfaction. He felt gratified, honored, even, he said, by Mr. Fulkerson’s appeal to him; and probably it gave him something of the high joy that an affair of honor would have brought him in the days when he had arranged for meetings between gentlemen. Next to bearing a challenge, this work of composing a difficulty must have been grateful. But he gave no outward sign of his satisfaction in making a resume of the case so as to get the points clearly in his mind.
-“I was afraid, sir,” he said, with the state due to the serious nature of the facts, “that Mr. Lindau had given Mr. Dryfoos offence by some of his questions at the dinner-table last night.”
-“Perfect red rag to a bull,” Fulkerson put in; and then he wanted to withdraw his words at the colonel’s look of displeasure.
-“I have no reflections to make upon Mr. Lindau,” Colonel Woodburn continued, and Fulkerson felt grateful to him for going on; “I do not agree with Mr. Lindau; I totally disagree with him on sociological points; but the course of the conversation had invited him to the expression of his convictions, and he had a right to express them, so far as they had no personal bearing.”
-“Of course,” said Fulkerson, while Miss Woodburn perched on the arm of her father’s chair.
-“At the same time, sir, I think that if Mr. Dryfoos felt a personal censure in Mr. Lindau’s questions concerning his suppression of the strike among his workmen, he had a right to resent it.”
-“Exactly,” Fulkerson assented.
-“But it must be evident to you, sir, that a high-spirited gentleman like Mr. March﻿—I confess that my feelings are with him very warmly in the matter﻿—could not submit to dictation of the nature you describe.”
-
-===Chinese===
-
-女儿接着说：
-“他同他的编辑、他的东家闹了个天大的别扭，要您去劝和。”
-“案情我是不是听确了，还难说，”上校说，“但凡我力所能及，富尔克森先生只管差遣。”
-“我说了这些您还不明白？”姑娘叫道。“那就看不出还有什么法子，只好您自己讲给他听了，富尔克森先生。”
-“这个，伍德伯恩小姐已经讲得一片光明，上校，”富尔克森说，乐得她把事情摆成了这么个玩笑形状，“我只能在边边角角补几道侧光。”
-富尔克森往下讲，上校怀着庄重的外交式的满足听着。他说，富尔克森先生的这番恳请，使他觉得欣慰，甚至觉得荣宠；多半还给了他一种高级的乐趣，同当年替绅士们安排决斗那阵儿一桩荣誉事件所能带来的差不多。仅次于递送挑战书，排解纷争这桩差事想必也叫他受用。可他把案情理出个提纲、把要点在心里摃清的时候，那点得意一丝也没露在脸上。
-“我方才就在担心，先生，”他说，摃出事态严重所要求的架势，“昨晚席面上，林道先生的某几句问话，怕是开罪了德赖富斯先生。”
-“简直是拿红布逗公牛，”富尔克森插嘴；一见上校脸沉下来，又想把话收回去。
-“我无意指摘林道先生，”伍德伯恩上校接着说；富尔克森感激他肯往下讲，“我不赞成林道先生；在社会学各点上我全盘不赞成他；可当时话头既然引到了他亮明信念，他就有权利说出来，只要不带个人指向。”
-“当然。”富尔克森说；伍德伯恩小姐坐在她父亲的椅子扶手上。
-“但同时，先生，我想德赖富斯先生若是在林道先生关于他弹压工人罢工的问话里，听出了指摘他个人，他也有权动气。”
-“正是。”富尔克森附和。
-“可您必定看得分明，先生，马奇先生这样一位血性君子——我承认，这件事上我的心全向着他——断不能受您所说的那种性质的强制。”
-
-===Original===
-
-“Yes, I see,” said Fulkerson; and, with that strange duplex action of the human mind, he wished that it was *his* hair, and not her father’s, that Miss Woodburn was poking apart with the corner of her fan.
-“Mr. Lindau,” the colonel concluded, “was right from his point of view, and Mr. Dryfoos was equally right. The position of Mr. March is perfectly correct﻿—”
-His daughter dropped to her feet from his chair-arm. “Mah goodness! If nobody’s in the wrong, ho’ awe you evah going to get the mattah straight?”
-“Yes, you see,” Fulkerson added, “nobody can give in.”
-“Pardon me,” said the colonel, “the case is one in which all can give in.”
-“I don’t know which’ll begin,” said Fulkerson.
-The colonel rose. “Mr. Lindau must begin, sir. *We* must begin by seeing Mr. Lindau, and securing from him the assurance that in the expression of his peculiar views he had no intention of offering any personal offence to Mr. Dryfoos. If I have formed a correct estimate of Mr. Lindau, this will be perfectly simple.”
-Fulkerson shook his head. “But it wouldn’t help. Dryfoos don’t care a rap whether Lindau meant any personal offence or not. As far as that is concerned, he’s got a hide like a hippopotamus. But what he hates is Lindau’s opinions, and what he says is that no man who holds such opinions shall have any work from him. And what March says is that no man shall be punished through him for his opinions, he don’t care what they are.”
-The colonel stood a moment in silence. “And what do you expect me to do under the circumstances?”
-“I came to you for advice﻿—I thought you might suggest﻿—”
-“Do you wish me to see Mr. Dryfoos?”
-“Well, that’s about the size of it,” Fulkerson admitted. “You see, colonel,” he hastened on, “I know that you have a great deal of influence with him; that article of yours is about the only thing he’s ever read in *Every Other Week*, and he’s proud of your acquaintance. Well, you know”﻿—and here Fulkerson brought in the figure that struck him so much in Beaton’s phrase and had been on his tongue ever since﻿—“you’re the man on horseback to him; and he’d be more apt to do what you say than if anybody else said it.”
-“You are very good, sir,” said the colonel, trying to be proof against the flattery, “but I am afraid you overrate my influence.” Fulkerson let him ponder it silently, and his daughter governed her impatience by holding her fan against her lips.
-
-===Chinese===
-
-“是，我明白，”富尔克森说；人心有时就这样一分为二地动着：伍德伯恩小姐正拿扇子角拨弄她父亲的头发，他恨不得那头发是*他的*。
-“林道先生，”上校总结道，“从他的立足点看是对的；德赖富斯先生同样是对的。马奇先生的立场无可挑剔——”
-女儿从椅扶上跳下地。“老天爷！要是谁都没错，这桩事你们几时理得直？”
-“可不是，”富尔克森添一句，“谁也没法让步。”
-“恕我直言，”上校说，“这桩案子，人人都可以让步。”
-“就不知道谁先开头。”富尔克森说。
-上校起身。“林道先生必须开头，先生。*咱们*得先去见林道先生，从他那里取得保证：他发表他那套独特见解时，绝无冒犯德赖富斯先生个人的意思。如果我对林道先生的估量不差，这一步轻而易举。”
-富尔克森摇头。“可那没用。林道有没有冒犯他个人的意思，德赖富斯半个铜板也不在乎。论那张脸皮，他有河马厚。他恨的是林道的主张；他的话是：抱这种主张的人，休想从他手里领活儿。马奇的话是：不管什么主张，谁也别想借他的手受惩罚。”
-上校默立了片刻。“那么依您看，处此情形，我该做什么？”
-“我是来向您讨主意的——想着您兴许能——”
-“您是要我去见德赖富斯先生？”
-“这个，差不多就是要害了，”富尔克森认了。“您想啊，上校，”他赶紧接下去，“我知道您在他身上很有分量；您那篇文章，差不多是他在《隔周》里读过的唯一一篇；他以同您结识为荣。所以您知道”——说到这儿，富尔克森把比顿那句让他大为折服、一直挂在舌尖上的比方端了出来——“在他眼里，您就是骑在马上的那个人；您说的话，比谁说他都更肯听。”
-“您太抬举了，先生，”上校说，竭力扛住这份奉承，“只怕您把我的分量估高了。”富尔克森由他默默掂量；他的女儿把扇子抵住嘴唇，按捺着性子。
-
-===Original===
-
-Whatever the process was in the colonel’s mind, he said at last: “I see no good reason for declining to act for you, Mr. Fulkerson, and I shall be very happy if I can be of service to you. But”﻿—he stopped Fulkerson from cutting in with precipitate thanks﻿—“I think I have a right, sir, to ask what your course will be in the event of failure?”
-“Failure?” Fulkerson repeated, in dismay.
-“Yes, sir. I will not conceal from you that this mission is one not wholly agreeable to my feelings.”
-“Oh, I understand that, colonel, and I assure you that I appreciate, I﻿—”
-“There is no use trying to blink the fact, sir, that there are certain aspects of Mr. Dryfoos’s character in which he is not a gentleman. We have alluded to this fact before, and I need not dwell upon it now. I may say, however, that my misgivings were not wholly removed last night.”
-“No,” Fulkerson assented; though in his heart he thought the old man had behaved very well.
-“What I wish to say now is that I cannot consent to act for you, in this matter, merely as an intermediary whose failure would leave the affair *in statu quo*.”
-“I see,” said Fulkerson.
-“And I should like some intimation, some assurance, as to which party your own feelings are with in the difference.”
-The colonel bent his eyes sharply on Fulkerson; Miss Woodburn let hers fall; Fulkerson felt that he was being tested, and he said, to gain time, “As between Lindau and Dryfoos?” though he knew this was not the point.
-“As between Mr. Dryfoos and Mr. March,” said the colonel.
-Fulkerson drew a long breath and took his courage in both hands. “There can’t be any choice for me in such a case. I’m for March, every time.”
-The colonel seized his hand, and Miss Woodburn said, “If there had been any choice fo’ you in such a case, I should never have let papa stir a step with you.”
-“Why, in regard to that,” said the colonel, with a literal application of the idea, “was it your intention that we should both go?”
-“Well, I don’t know; I suppose it was.”
-“I think it will be better for me to go alone,” said the colonel; and, with a color from his experience in affairs of honor, he added: “In these matters a principal cannot appear without compromising his dignity. I believe I have all the points clearly in mind, and I think I should act more freely in meeting Mr. Dryfoos alone.”
-
-===Chinese===
-
-上校心里究竟怎么运转的没人知道，末了他开口：“我想不出有什么理由谢绝为您效劳，富尔克森先生；若能为您出力，我非常乐意。只是”——他止住富尔克森劈头盖脸的道谢——“我想我有权利问一句，先生：倘若此行失败，您打算怎么办？”
-“失败？”富尔克森惊惶地重复。
-“是的，先生。我不瞒您，这趟差使于我的感情并不全然相宜。”
-“这个我明白，上校；我向您保证，我心里领受，我——”
-“先生，有一条不必讳言：德赖富斯先生的品性，从某些方面看，算不得君子。这话我们从前影影绰绰提过，今天不必多讲。不过可以说，昨晚我那点疑虑，并没有全消。”
-“是。”富尔克森应道，心里倒觉得老头子昨晚表现得很不错。
-“我现在要说明的是：这桩事上，我不能只当个中人——跑一趟不成，事情原样掠下，*一仍旧贯*——我不能这样为您效力。”
-“明白。”富尔克森说。
-“我还想得一点暗示，一点保证：这场争执里，您自己的心在哪一边。”
-上校的目光锐利地压住富尔克森；伍德伯恩小姐垂下眼；富尔克森觉出这是在考他，便拖延道：“林道和德赖富斯之间？”——虽然他知道考点不在这儿。
-“德赖富斯先生和马奇先生之间。”上校说。
-富尔克森长吸一口气，把勇气攥在两只手里。“这种事对我没有选择。我站在马奇这边，回回都是。”
-上校一把攥住他的手；伍德伯恩小姐说：“这种事您要真还有个挑拣，我死也不让爸爸陪您迈这一步。”
-“说到这个，”上校说着，把这层意思落到实处，“您原打算我们爷儿俩一起去？”
-“这个，说不清；大概是吧。”
-“我看还是我一个人去好，”上校说；又带着几分他当年办荣誉事件的见识添道：“这类事情，当事的一方便不宜出面，出面有伤尊严。要点我自信都记在心里了；单独会德赖富斯先生，我行事也放得开。”
-
-===Original===
-
-Fulkerson tried to hide the eagerness with which he met these agreeable views. He felt himself exalted in some sort to the level of the colonel’s sentiments, though it would not be easy to say whether this was through the desperation bred of having committed himself to March’s side, or through the buoyant hope he had that the colonel would succeed in his mission.
-“I’m not afraid to talk with Dryfoos about it,” he said.
-“There is no question of courage,” said the colonel. “It is a question of dignity﻿—of personal dignity.”
-“Well, don’t let that delay you, papa,” said his daughter, following him to the door, where she found him his hat, and Fulkerson helped him on with his overcoat. “Ah shall be jost wald to know ho’ it’s toned oat.”
-“Won’t you let me go up to the house with you?” Fulkerson began. “I needn’t go in﻿—”
-“I prefer to go alone,” said the colonel. “I wish to turn the points over in my mind, and I am afraid you would find me rather dull company.”
-He went out, and Fulkerson returned with Miss Woodburn to the drawing-room, where she said the Leightons were. They were not there, but she did not seem disappointed.
-“Well, Mr. Fulkerson,” she said, “you *have* got an ahdeal of friendship, sure enough.”
-“Me?” said Fulkerson. “Oh, my Lord! Don’t you see I couldn’t do anything else? And I’m scared half to death, anyway. If the colonel don’t bring the old man round, I reckon it’s all up with me. But he’ll fetch him. And I’m just prostrated with gratitude to you, Miss Woodburn.”
-She waved his thanks aside with her fan. “What do you mean by its being all up with you?”
-“Why, if the old man sticks to his position, and I stick to March, we’ve both got to go overboard together. Dryfoos owns the magazine; he can stop it, or he can stop us, which amounts to the same thing, as far as we’re concerned.”
-“And then what?” the girl pursued.
-“And then, nothing﻿—till we pick ourselves up.”
-“Do you mean that Mr. Dryfoos will put you both oat of your places?”
-“He may.”
-“And Mr. Mawch takes the risk of that jost fo’ a principle?”
-“I reckon.”
-“And you do it jost fo’ an ahdeal?”
-“It won’t do to own it. I must have my little axe to grind, somewhere.”
-“Well, men *awe* splendid,” sighed the girl. “Ah will *say* it.”
-“Oh, they’re not so much better than women,” said Fulkerson, with a nervous jocosity. “I guess March would have backed down if it hadn’t been for his wife.
-
-===Chinese===
-
-这些正中下怀的高见，富尔克森竭力不露急切。他觉得自己在某种程度上被拔高到了上校那份情操的高度——虽说难以断言，这是出于把自己押到马奇一边之后逼出来的孤勇，还是出于他心里那股上校此行必成的快活的指望。
-“同德赖富斯当面谈这事，我不怕。”他说。
-“这不关乎胆量，”上校说。“这关乎尊严——个人的尊严。”
-“那可别叫这个耽搁了您，爸爸，”女儿说着，跟他到门口，替他找出帽子；富尔克森帮他穿外衣。“事情办得怎么样了，我急等着知道呢。”
-“我陪您走到宅子门口行吗？”富尔克森开口。“我不进去——”
-“我宁可独自去，”上校说。“我要在心里把要点再过一遍；只怕您会觉得我这一路乏味。”
-他出了门；富尔克森随伍德伯恩小姐回到客厅——她说莱顿一家在那儿。人并不在，她却也不见失望。
-“喍，富尔克森先生，”她说，“您还真有一副友谊的理想，不搀假。”
-“我？”富尔克森说。“喍，老天爷！您还不明白吗？我不这样又能怎样？再说我也吓了个半死。上校要是劝不转老头子，我看我就全完了。可他劝得转。我对您真是感激得五体投地，伍德伯恩小姐。”
-她拿扇子把他的道谢扇到一边。“您说您全完了，怎么讲？”
-“喍，老头子要是咬定他的阵地，我又咬定马奇，我们俩就只好一块儿下海喂鱼。杂志是德赖富斯的；他能停了它，也能停了我们——就我们而言，反正一回事。”
-“再然后呢？”姑娘追问。
-“再然后，没了——等爬起来再说。”
-“您是说，德赖富斯先生要把你们俩的饭碗都砸了？”
-“兴许。”
-“马奇先生就为一个原则，担这个险？”
-“我估摸是。”
-“您呢，就为一个理想？”
-“承认了可不兴。我总得夹带点自己的小算盘，哪儿藏着一把小斧头要磨。”
-“喍，男人*真是*了不起，”姑娘叹道。“这话我*说*定了。”
-“哦，也比女人好不到哪儿去，”富尔克森神经质地打趣道。“我看马奇要不是有个老婆，早缩了。
-
-===Original===
-
-She was as hot as pepper about it, and you could see that she would have sacrificed all her husband’s relations sooner than let him back down an inch from the stand he had taken. It’s pretty easy for a man to stick to a principle if he has a woman to stand by him. But when you come to play it alone﻿—”
-“Mr. Fulkerson,” said the girl, solemnly, “*Ah* will stand bah you in this, if all the woald tones against you.” The tears came into her eyes, and she put out her hand to him.
-“You *will*?” he shouted, in a rapture. “In every way﻿—and always﻿—as long as you live? Do you mean it?” He had caught her hand to his breast and was grappling it tight there and drawing her to him.
-The changing emotions chased one another through her heart and over her face: dismay, shame, pride, tenderness. “You don’t *believe*,” she said, hoarsely, “that Ah meant *that*?”
-“No, but I hope you *do* mean it; for if you don’t, nothing else means anything.”
-There was no space, there was only a point of wavering. “Ah *do* mean it.”
-When they lifted their eyes from each other again it was half-past ten. “No’ you most go,” she said.
-“But the colonel﻿—our fate?”
-“The co’nel is often oat late, and Ah’m not afraid of ouah fate, no’ that we’ve taken it into ouah own hands.” She looked at him with dewy eyes of trust, of inspiration.
-“Oh, it’s going to come out all right,” he said. “It can’t come out wrong now, no matter what happens. But who’d have thought it, when I came into this house, in such a state of sin and misery, half an hour ago﻿—”
-“Three houahs and a half ago!” she said. “No’ you most jost go. Ah’m tahed to death. Good night. You can come in the mawning to see﻿—papa.” She opened the door and pushed him out with enrapturing violence, and he ran laughing down the steps into her father’s arms.
-“Why, colonel! I was just going up to meet you.” He had really thought he would walk off his exultation in that direction.
-“I am very sorry to say, Mr. Fulkerson,” the colonel began, gravely, “that Mr. Dryfoos adheres to his position.”
-“Oh, all right,” said Fulkerson, with unabated joy. “It’s what I expected. Well, my course is clear; I shall stand by March, and I guess the world won’t come to an end if he bounces us both. But I’m everlastingly obliged to *you*, Colonel Woodburn, and I don’t know what to say to you. I﻿—I won’t detain you now; it’s so late. I’ll see you in the morning.
-
-===Chinese===
-
-为这个她火得跟辣椒似的；你也看得出，宁可牺牲丈夫全家老小，她也不容他从站定的立场上退一寸。男人背后站着一个女人，坚持原则就容易得很。可要是一个人单打独斗——”
-“富尔克森先生，”姑娘庄严地说，“*我*就站在您这边，哪怕全世界都调头不理您。”泪涌进她眼里，她朝他伸出手。
-“你*愿意*？”他狂喜地喊。“方方面面——一辈子——活多久愿意多久？你说的是真的？”他已把她的手抓到胸前，紧紧扣住，把她往自己身边带。
-百般情绪在她心里、脸上你追我赶：惊惶、羞赧、骄傲、柔情。“你*不*会*当*真，”她哑着嗓子说，“以为我指的*是那个*吧？”
-“不会；可我巴不得你*当真*指的是那个；因为你要不当真，旁的就什么意思都没有了。”
-再没有转身的余地，只剩一个摇摇欲坠的点。“我*就是*当真。”
-等两人再从彼此眼睛里抬起头来，已经十点半。“现在你该走了。”她说。
-“那上校呢——咱们的命运呢？”
-“上校常在外面待到很晚；咱们的命运，我一点也不怕——如今它攧在咱们自己手里了。”她望着他，一双湿润的眼睛，满含信赖，满含灵光。
-“哦，这事会好好收场的，”他说。“如今它想坏也坏不了了，不管出什么岔子。可谁能想到呢——半个钟头前我进这座门的时候，还一身罪孽、满心凄惶——”
-“三个半钟头前！”她说。“这会儿你可真得走了。我累死了。晚安。明儿早上你可以来看看——爸爸。”她开了门，用一种令人心醉的蛮劲把他推出去；他笑着奔下台阶，一头撞进她父亲怀里。
-“哎呀，上校！我正要上去迎您呢。”他原是真打算朝那个方向走走，把一身的得意走散。
-“很遗憾，富尔克森先生，”上校沉痛地开口，“德赖富斯先生坚持他的立场。”
-“哦，好啊，”富尔克森说，欢喜丝毫未减。“我料着了。行，我的路清楚了：我站在马奇一边；他把我们俩一块儿开掉，天塌不下来。只是我永远感激*您*，伍德伯恩上校，不知道说什么好。我——这么晚了，我就不多留您了。明早见。晚安——”
-
-===Original===
-
-Good ni﻿—”
-Fulkerson did not realize that it takes two to part. The colonel laid hold of his arm and turned away with him. “I will walk toward your place with you. I can understand why you should be anxious to know the particulars of my interview with Mr. Dryfoos”; and in the statement which followed he did not spare him the smallest. It outlasted their walk and detained them long on the steps of the *Every Other Week* building. But at the end Fulkerson let himself in with his key as light of heart as if he had been listening to the gayest promises that fortune could make.
-By the time he met March at the office next morning, a little, but only a very little, misgiving saddened his golden heaven. He took March’s hand with high courage, and said, “Well, the old man sticks to his point, March.” He added, with the sense of saying it before Miss Woodburn: “And *I* stick by *you*. I’ve thought it all over, and I’d rather be right with you than wrong with him.”
-“Well, I appreciate your motive, Fulkerson,” said March. “But perhaps﻿—perhaps we can save over our heroics for another occasion. Lindau seems to have got in with his, for the present.”
-He told him of Lindau’s last visit, and they stood a moment looking at each other rather queerly. Fulkerson was the first to recover his spirits. “Well,” he said, cheerily, “that lets us out.”
-“Does it? I’m not sure it lets *me* out,” said March; but he said this in tribute to his crippled self-respect rather than as a forecast of any action in the matter.
-“Why, what are you going to do?” Fulkerson asked. “If Lindau won’t work for Dryfoos, you can’t make him.”
-March sighed. “What are you going to do with this money?” He glanced at the heap of bills he had flung on the table between them.
-Fulkerson scratched his head. “Ah, dogged if *I* know: Can’t we give it to the deserving poor, somehow, if we can find ’em?”
-“I suppose we’ve no right to use it in any way. You must give it to Dryfoos.”
-“To the deserving rich? Well, you can always find *them*. I reckon you don’t want to appear in the transaction! *I* don’t, either; but I guess I must.” Fulkerson gathered up the money and carried it to Conrad. He directed him to account for it in his books as conscience-money, and he enjoyed the joke more than Conrad seemed to do when he was told where it came from.
-
-===Chinese===
-
-富尔克森没理会到，分手也得两个人肯分。上校挽住他的胳膊，同他一起转过街去。“我陪你往你那边走一段。你想急切知道我会见德赖富斯先生的详情，这我理解”；接下来那份陈述，上校连最小的细节也没饶他。陈述长过他们的路程，把两人久久堵在《隔周》大楼的台阶上。可到末了，富尔克森掏钥匙放自己进去时，心头轻快，仿佛一路听的是命运之神所能许下的最欢畅的诺言。
-第二天早上到编辑部见着马奇时，一点——仅仅一点——疑云给他的黄金天堂蒙了灰。他高昂地握住马奇的手，说：“喂，老头子咬定不松口，马奇。”又添上一句，自觉是说给伍德伯恩小姐听的：“*我*可站定*你*这边。我全想透了——宁跟你对，不跟他错。”
-“这番心意我心领，富尔克森，”马奇说。“不过，也许——也许咱们那份慷慨激烈，留着下一回再用吧。眼下林道好像先咱们一步，用上他的了。”
-他把林道最后那次来访讲了一遍；两人面面相觑，站了片刻，神情都有点古怪。富尔克森先缓过劲来。“嗐，”他爽朗地说，“这下咱们解脱了。”
-“是吗？我可不担保也解脱了*我*。”马奇说；不过这话更多是给他那伤残的自尊上一炷香，倒不是预告他在这件事上还有什么动作。
-“那你还打算怎么办？”富尔克森问。“林道不肯替德赖富斯干活，你总不能逼他。”
-马奇叹了口气。“这笔钱你打算怎么处置？”他瞥了一眼自己掠在两人中间桌上的那摞票子。
-富尔克森挠头。“嗐，鬼知道*我*怎么处置：能不能送给那些值得给的穷人？找得着的话。”
-“我想咱们没权作任何处置。你得还给德赖富斯。”
-“送给那些值得给的富人？嗐，这号人倒是永远找得着。我看你是不想在交接里露面！*我*也不想；可看来非我不可。”富尔克森把钱拢起来，送到康拉德那儿，吩咐他在账上记作“良心钱”；钱是打哪儿来的，一说破，这笑话他品的味儿，比康拉德脸上的可浓多了。
-
-===Original===
-
-Fulkerson was able to wear off the disagreeable impression the affair left during the course of the forenoon, and he met Miss Woodburn with all a lover’s buoyancy when he went to lunch. She was as happy as he when he told her how fortunately the whole thing had ended, and he took her view that it was a reward of his courage in having dared the worst. They both felt, as the newly plighted always do, that they were in the best relations with the beneficent powers, and that their felicity had been especially looked to in the disposition of events. They were in a glow of rapturous content with themselves and radiant worship of each other; she was sure that he merited the bright future opening to them both, as much as if he owed it directly to some noble action of his own; he felt that he was indebted for the favor of Heaven entirely to the still incredible accident of her preference of him over other men.
-Colonel Woodburn, who was not yet in the secret of their love, perhaps failed for this reason to share their satisfaction with a result so unexpectedly brought about. The blessing on their hopes seemed to his ignorance to involve certain sacrifices of personal feeling at which he hinted in suggesting that Dryfoos should now be asked to make some abstract concessions and acknowledgments; his daughter hastened to deny that these were at all necessary; and Fulkerson easily explained why. The thing was over; what was the use of opening it up again?
-“Perhaps none,” the colonel admitted. But he added, “I should like the opportunity of taking Mr. Lindau’s hand in the presence of Mr. Dryfoos and assuring him that I considered him a man of principle and a man of honor﻿—a gentleman, sir, whom I was proud and happy to have known.”
-“Well, Ah’ve no doabt,” said his daughter, demurely, “that you’ll have the chance some day; and we would all lahke to join you. But at the same tahme, Ah think Mr. Fulkerson is well oat of it fo’ the present.”
-
-===Chinese===
-
-上午过去，这桩事留下的不快也叫富尔克森磨掉了；去吃午饭时，他带着一个恋人全部的轻盈去见伍德伯恩小姐。听他讲完这事收梢收得多吉利，她同他一样欢喜；她也赞成他的看法：这是他敢往最坏处闯的那股勇气的犒赏。两人都怀着新订终身的人常有的那份感觉：同掌管福善的神力关系好得不能再好，事情的安排里他们的福气受到了特别的照看。他们对自己满心欢喜得发烫，对彼此敬慕得放光；她确信他配得上向两人敞开的锦绣前程，仿佛那前程直接出自他自己某桩高尚的行为；他觉得承蒙上天眷顾，全亏她挑中自己而没挑别的男人——这个意外，至今仍难以置信。
-伍德伯恩上校还不知道他们俩的私情；多半为这个，这个出人意料的结局，他没能同他们一道满意。在他蒙在鼓里的眼里，降在他们头上的这份福，似乎牵涉几样个人感情上的牺牲；他隐隐点了几句，主张如今该请德赖富斯作出几条抽象的让步与认错；他女儿忙不迭否认有此必要；富尔克森也轻巧地讲明了为什么。事情已经了了；再翻出来干什么？
-“也许没必要。”上校承认。可他又添道：“我只愿能有个机会，当着德赖富斯先生的面，握一握林道先生的手，向他保证：依我看，他是有原则的人，有荣誉的人——一位君子，先生，结识了他，我引以为荣，引以为幸。”
-“这个，我不怀疑，”他女儿端庄地说，“您早晚有这个机会；到时候我们也愿意都陪着您。不过话虽这么说，我看眼下这个局，富尔克森先生抽身抽得好。”
 
 ### V / 五
 ===Original===
@@ -5486,6 +6567,397 @@ March tried to reason with Lindau, to show him the folly, the injustice, the abs
 “但愿没有了。我想睡了。”
 “怎么，不去看戏了？”贝拉哭腔哭调，正撞上父亲那副豁出去的表情。
 “看戏？哦，去，当然去！我是说看完回家以后。”马奇拿孩子那副困惑的脸取了会儿乐。“走吧！汤姆好了没有？”
+
+### IX / 九
+===Original===
+
+Fulkerson parted with the Marches in such trouble of mind that he did not feel able to meet that night the people whom he usually kept so gay at Mrs. Leighton’s table. He went to Maroni’s for his dinner, for this reason and for others more obscure. He could not expect to do anything more with Dryfoos at once; he knew that Dryfoos must feel that he had already made an extreme concession to March, and he believed that if he was to get anything more from him it must be after Dryfoos had dined. But he was not without the hope, vague and indefinite as it might be, that he should find Lindau at Maroni’s, and perhaps should get some concession from him, some word of regret or apology which he could report to Dryfoos, and at least make the means of reopening the affair with him; perhaps Lindau, when he knew how matters stood, would back down altogether, and for March’s sake would withdraw from all connection with *Every Other Week* himself, and so leave everything serene. Fulkerson felt capable, in his desperation, of delicately suggesting such a course to Lindau, or even of plainly advising it: he did not care for Lindau a great deal, and he did care a great deal for the magazine.
+But he did not find Lindau at Maroni’s; he only found Beaton. He sat looking at the doorway as Fulkerson entered, and Fulkerson naturally came and took a place at his table. Something in Beaton’s large-eyed solemnity of aspect invited Fulkerson to confidence, and he said, as he pulled his napkin open and strung it, still a little damp (as the scanty, often-washed linen at Maroni’s was apt to be), across his knees, “I was looking for you this morning, to talk with you about the Christmas number, and I was a good deal worked up because I couldn’t find you; but I guess I might as well have spared myself my emotions.”
+“Why?” asked Beaton, briefly.
+“Well, I don’t know as there’s going to be any Christmas number.”
+“Why?” Beaton asked again.
+“Row between the financial angel and the literary editor about the chief translator and polyglot smeller.”
+“Lindau?”
+“Lindau is his name.”
+“What does the literary editor expect after Lindau’s expression of his views last night?”
+
+===Chinese===
+
+富尔克森同马奇夫妇分手时，心里乱得那一晚竟没脸去见莱顿太太饭桌上那班人——往常他总能把那桌人逗得欢欢喜喜。他上马罗尼饭店吃晚饭去，一半为这个缘故，一半为几桩更说不清的缘故。他不能指望马上再从德赖富斯那儿有所动作；他知道，德赖富斯必定觉得自己已经对马奇作了天大的让步；要想再从他那儿得点什么，也非等他吃过晚饭不可。但他并未断念——尽管那指望虚得很——马罗尼那儿兴许能碰上林道，兴许能从他那儿得一句让步，一句懊悔或道歉的话，拿去报给德赖富斯，至少好作个由头，把这事重新开张；说不定林道一旦明白利害，会整个儿服软，看在马奇的分上，自己同《隔周》一刀两断，落个皆大清净。富尔克森豁出去了，觉得这话自己提得出口，委婉地提也行，直截了当劝也行：他对林道算不上多在乎，对这本杂志可在乎得很。
+可他在马罗尼没碰上林道；只碰上了比顿。他进门时，比顿正坐着朝门口望；富尔克森顺理成章过去在他桌边落座。比顿那副大眼睛的端庄相里有种什么东西，引得富尔克森吐露心曲；他把餐巾抖开，还是潮乎乎的（马罗尼家那点洗了又洗的稀罕布料常是这样），往膝盖上一搭，说：“今天上午我正找你，要同你商量圣诞专号，找不着你，我还急得够呛；如今看，这番激动省了也罢。”
+“怎么了？”比顿简短地问。
+“这个，圣诞专号出不出得成，还两说呢。”
+“怎么了？”比顿又问。
+“财东同文字编辑吵翻了，为的是那位主译兼诸种语言鉴赏家。”
+“林道？”
+“他的大名正是林道。”
+“昨晚林道亮了那番主张之后，文字编辑还指望什么？”
+
+===Original===
+
+“I don’t know what he expected, but the ground he took with the old man was that, as Lindau’s opinions didn’t characterize his work on the magazine, he would not be made the instrument of punishing him for them: the old man wanted him turned off, as he calls it.”
+“Seems to be pretty good ground,” said Beaton, impartially, while he speculated, with a dull trouble at heart, on the effect the row would have on his own fortunes. His late visit home had made him feel that the claim of his family upon him for some repayment of help given could not be much longer delayed; with his mother sick and his father growing old, he must begin to do something for them, but up to this time he had spent his salary even faster than he had earned it. When Fulkerson came in he was wondering whether he could get him to increase it, if he threatened to give up his work, and he wished that he was enough in love with Margaret Vance, or even Christine Dryfoos, to marry her, only to end in the sorrowful conviction that he was really in love with Alma Leighton, who had no money, and who had apparently no wish to be married for love, even. “And what are you going to do about it?” he asked, listlessly.
+“Be dogged if I know *what* I’m going to do about it,” said Fulkerson. “I’ve been round all day, trying to pick up the pieces﻿—row began right after breakfast this morning﻿—and one time I thought I’d got the thing all put together again. I got the old man to say that he had spoken to March a little too authoritatively about Lindau; that, in fact, he ought to have communicated his wishes through me; and that he was willing to have me get rid of Lindau, and March needn’t have anything to do with it. I thought that was pretty white, but March says the apologies and regrets are all well enough in their way, but they leave the main question where they found it.”
+“What is the main question?” Beaton asked, pouring himself out some Chianti. As he set the flask down he made the reflection that if he would drink water instead of Chianti he could send his father three dollars a week, on his back debts, and he resolved to do it.
+“The main question, as March looks at it, is the question of punishing Lindau for his private opinions; he says that if he consents to *my* bouncing the old fellow it’s the same as if *he* bounced him.”
+“It might have that complexion in some lights,” said Beaton.
+
+===Chinese===
+
+“他指望什么我不知道；可他同老头子摆的立场是：林道的主见又没渗进他在杂志上的活计里，他不能当整治人的家什使；老头子要把他‘打发走’——用他的话说。”
+“立场倒站得挺正。”比顿公道地说，心里却揣着一块沉沉的疙瘩，盘算这场争吵对自己前程的影响。前一阵回了一趟家，他觉得家里指望他回报旧日扶持的债权，再拖不下去了；母亲病着，父亲一年老似一年，他得开始为他们做点什么了；可直到如今，他挣薪水还不如花薪水快。富尔克森进来那会儿，他正在琢磨：要是拿摃挑子吓唬一下，能不能叫他给自己加薪；他又巴望自己对玛格丽特·万斯——哪怕克里斯汀·德赖富斯也行——爱得够深，好娶了她；到头来只落得一个伤心的断语：他真心爱的是阿尔玛·莱顿，她没钱，而且看样子连为爱情嫁人的意思都没有。“那你打算怎么办？”他有气无力地问。
+“见鬼，我自己也不知道*该*怎么办，”富尔克森说。“我跑了一整天，想法把碎片捡起来——吵架是今天一早吃完早饭就开的头——有一阵我都以为把这摊子拼囫囵了。我说动老头子承认，他同马奇谈林道，口气太霸道了些；说实在的，他的意思本该由我转达；还说扫掉林道这事他交给我办，马奇一个指头不用沾。我以为这够漂亮了；可马奇说，道歉归道歉，懊悔归懊悔，都不错，可正主儿的问题还摃在原地没动。”
+“正主儿的问题是什么？”比顿问，给自己斟基安蒂酒。放下瓶子时他转过一个念头：要是喝水不喝基安蒂，一礼拜就能给父亲寄三块钱，填旧账；他下决心照办。
+“照马奇的看法，正主儿的问题是：为私人的主张治林道的罪。他说，要是他点头让*我*开掉老头子，那就等于*他*亲手开的。”
+“从某些角度看，倒也真是这个脸色。”比顿说。
+
+===Original===
+
+He drank off his Chianti, and thought he would have it twice a week, or make Maroni keep the half-bottles over for him, and send his father two dollars. “And what are you going to do now?”
+“That’s what I don’t know,” said Fulkerson, ruefully. After a moment he said, desperately, “Beaton, you’ve got a pretty good head; why don’t you suggest something?”
+“Why don’t you let March go?” Beaton suggested.
+“Ah, I couldn’t,” said Fulkerson. “I got him to break up in Boston and come here; I like him; nobody else could get the hang of the thing like he has; he’s﻿—a friend.” Fulkerson said this with the nearest approach he could make to seriousness, which was a kind of unhappiness.
+Beaton shrugged. “Oh, if you can afford to have ideals, I congratulate you. They’re too expensive for *me*. Then, suppose you get rid of Dryfoos?”
+Fulkerson laughed forlornly. “Go on, Bildad. Like to sprinkle a few ashes over my boils? Don’t mind *me*!”
+They both sat silent a little while, and then Beaton said, “I suppose you haven’t seen Dryfoos the second time?”
+“No. I came in here to gird up my loins with a little dinner before I tackled him. But something seems to be the matter with Maroni’s cook. I don’t want anything to eat.”
+“The cooking’s about as bad as usual,” said Beaton. After a moment he added, ironically, for he found Fulkerson’s misery a kind of relief from his own, and was willing to protract it as long as it was amusing, “Why not try an envoy extraordinary and minister plenipotentiary?”
+“What do you mean?”
+“Get that other old fool to go to Dryfoos for you!”
+“Which other old fool? The old fools seem to be as thick as flies.”
+“That Southern one.”
+“Colonel Woodburn?”
+“Mmmmm.”
+“He *did* seem to rather take to the colonel!” Fulkerson mused aloud.
+“Of course he did. Woodburn, with his idiotic talk about patriarchal slavery, is the man on horseback to Dryfoos’s muddy imagination. He’d listen to him abjectly, and he’d do whatever Woodburn told him to do.” Beaton smiled cynically.
+Fulkerson got up and reached for his coat and hat. “You’ve struck it, old man.” The waiter came up to help him on with his coat; Fulkerson slipped a dollar in his hand. “Never mind the coat; you can give the rest of my dinner to the poor, Paolo. Beaton, shake! You’ve saved my life, little boy, though I don’t think you meant it.”
+
+===Chinese===
+
+他把基安蒂一口干了，心想一礼拜喝两回算了，或者叫马罗尼替他把半瓶的存起来，给父亲寄两块。“那你现在打算怎么办？”
+“这就是我不知道的，”富尔克森愁眉苦脸地说。过了一会儿，他破釜沉舟地说：“比顿，你脑袋不赖；怎么不出个主意？”
+“干吗不放马奇走人？”比顿出主意。
+“啊，那不行，”富尔克森说。“是我劝他散了波士顿的家业上这儿来的；我喜欢他；这摊事，除了他没人摸得着门；他——是位朋友。”这话富尔克森说得尽量郑重，那郑重几乎带着点悲苦。
+比顿耸耸肩。“哦，你要是供养得起理想，我恭喜你。对*我*它们太贵了。那，把德赖富斯打发掉如何？”
+富尔克森凄凉地笑了。“接着说呀，比勒达。想往我的疮上撒几把灰？别管*我*！”
+两人闷坐了一会儿，比顿开口：“我想，德赖富斯那儿你还没见第二面吧？”
+“没有。我进来先束上腰，垫一顿小饭，再去攻他。可马罗尼的厨子今天像有点不对劲。我什么都不想吃。”
+“手艺同平常差不多糟。”比顿说。过了一会儿他又讥诮地添道——富尔克森的苦处于他自己竟是一种宽解，只要还有趣，他乐意让它多拖一会儿——“何不派一位特命全权公使去试试？”
+“什么意思？”
+“叫另外那个老傻瓜替你去见德赖富斯！”
+“另外哪个老傻瓜？老傻瓜眼下多得不比苍蝇少。”
+“南边那位。”
+“伍德伯恩上校？”
+“嗯。”
+“他*倒*真像跟上校对脾气！”富尔克森喃喃自语。
+“当然对脾气。伍德伯恩带着他那套族长制奴隶制的浑话，在德赖富斯那摊浑浊的想象里，正是骑在马上的那个人。他会服服帖帖地听，伍德伯恩说什么他做什么。”比顿冷笑。
+富尔克森起身够他的外衣和帽子。“老伙计，让你说着了。”侍者上来帮他穿衣；富尔克森往他手里塞了一块钱。“衣裳不用管了；我那剩下的晚饭你拿去散给穷人吧，保罗。比顿，握一个！你救了我的命，小家伙，虽然你自己怕不是有意的。”
+
+===Original===
+
+He took Beaton’s hand and solemnly pressed it, and then almost ran out of the door.
+They had just reached coffee at Mrs. Leighton’s when he arrived and sat down with them and began to put some of the life of his new hope into them. His appetite revived, and, after protesting that he would not take anything but coffee, he went back and ate some of the earlier courses. But with the pressure of his purpose driving him forward, he did not conceal from Miss Woodburn, at least, that he was eager to get her apart from the rest for some reason. When he accomplished this, it seemed as if he had contrived it all himself, but perhaps he had not wholly contrived it.
+“I’m so glad to get a chance to speak to you alone,” he said at once; and while she waited for the next word he made a pause, and then said, desperately, “I want you to help me; and if you can’t help me, there’s no help for me.”
+“Mah goodness,” she said, “is the case so bad as that? What in the woald is the trouble?”
+“Yes, it’s a bad case,” said Fulkerson. “I want your father to help me.”
+“Oh, I thoat you said *me*!”
+“Yes; I want you to help me with your father. I suppose I ought to go to him at once, but I’m a little afraid of him.”
+“And you awe not afraid of *me*? I don’t think that’s very flattering, Mr. Fulkerson. You ought to think Ah’m twahce as awful as papa.”
+“Oh, I do! You see, I’m quite paralyzed before you, and so I don’t feel anything.”
+“Well, it’s a pretty lahvely kyand of paralysis. But﻿—go on.”
+“I will﻿—I will. If I can only begin.”
+“Pohaps Ah maght begin fo’ you.”
+“No, you can’t. Lord knows, I’d like to let you. Well, it’s like this.”
+Fulkerson made a clutch at his hair, and then, after another hesitation, he abruptly laid the whole affair before her. He did not think it necessary to state the exact nature of the offence Lindau had given Dryfoos, for he doubted if she could grasp it, and he was profuse of his excuses for troubling her with the matter, and of wonder at himself for having done so. In the rapture of his concern at having perhaps made a fool of himself, he forgot why he had told her; but she seemed to like having been confided in, and she said, “Well, Ah don’t see what you can do with you’ ahdeals of friendship except stand bah Mr. Mawch.”
+“My ideals of friendship? What do you mean?”
+“Oh, don’t you suppose we know? Mr.
+
+===Chinese===
+
+他握住比顿的手郑重一握，随即几乎是跑着出了门。
+他赶到莱顿太太家时，大家刚上到咖啡；他坐下入席，开始把新希望的一点生气灌给这桌人。他的胃口回来了，先还声明白咖啡之外一概不进，回头又去把前头几道菜吃了些。只是那桩使命在背后撵着他，他没有瞒住伍德伯恩小姐——至少没瞒住她——自己有话要单独同她说。等这一步做成了，看着倒像全是他自己设计的，其实未必全出他设计。
+“能逮着机会单独同您说话，真高兴，”他开门见山；她等下文，他却顿了顿，随后横下心说：“我要您帮我；您要是帮不了，我就没人能帮了。”
+“老天爷，”她说，“事情糟到这份上了？到底出了什么乱子？”
+“是，糟得很，”富尔克森说。“我要您父亲帮我。”
+“哦，我还当您说的是*我*呢！”
+“对；我要您在您父亲跟前帮我一把。按说我该这就去找他，可我有点怕他。”
+“您倒不怕*我*？我看这恭维可不怎么样，富尔克森先生。您该把我当成比爸爸可怕一倍的人才对。”
+“哦，正是！您瞧，我在您跟前整个儿麻痹了，所以什么都觉不出了。”
+“喍，这麻痹倒活泛。不过——接着说。”
+“说——这就说。只要开得了头。”
+“要不我来替您开这个头。”
+“不，您开不了。天知道，我巴不得让您开。是这样。”
+富尔克森抓了一把头发，又踌躇一回，索性把整桩事攧给了她。林道到底怎么开罪了德赖富斯，他觉得不必细说——怕她抓不住；至于拿这种事搅扰她，他又是一迭声赔不是，又纳罕自己怎么会这样。他生怕自己闹了笑话，这份焦心一上来，竟忘了告诉她这些干什么了；她倒像是领受这份信托。“依我看，”她说，“您那套友谊的理想，除了站在马奇先生一边，也没什么别的用处。”
+“我的友谊的理想？这话怎么讲？”
+“哦，您当我们不知道？比顿先生
+
+===Original===
+
+Beaton said you we’ a pofect Bahyard in friendship, and you would sacrifice anything to it.”
+“Is that so?” said Fulkerson, thinking how easily he could sacrifice Lindau in this case. He had never supposed before that he was chivalrous in such matters, but he now began to see it in that light, and he wondered that he could ever have entertained for a moment the idea of throwing March over.
+“But Ah most *say*,” Miss Woodburn went on, “Ah don’t envy you you’ next interview with Mr. Dryfoos. Ah suppose you’ll have to see him at once aboat it.”
+The conjecture recalled Fulkerson to the object of his confidences. “Ah, there’s where your help comes in. I’ve exhausted all the influence *I* have with Dryfoos﻿—”
+“Good gracious, you don’t expect *Ah* could have any!”
+They both laughed at the comic dismay with which she conveyed the preposterous notion; and Fulkerson said, “If I judged from myself, I should expect you to bring him round instantly.”
+“Oh, *thank* you, Mr. Fulkerson,” she said, with mock meekness.
+“Not at all. But it isn’t Dryfoos I want you to help me with; it’s your father. I want your father to interview Dryfoos for me, and I﻿—I’m afraid to ask him.”
+“Poo’ Mr. Fulkerson!” she said, and she insinuated something through her burlesque compassion that lifted him to the skies. He swore in his heart that the woman never lived who was so witty, so wise, so beautiful, and so good. “Come raght with me this minute, if the cyoast’s clea’.” She went to the door of the dining-room and looked in across its gloom to the little gallery where her father sat beside a lamp reading his evening paper; Mrs. Leighton could be heard in colloquy with the cook below, and Alma had gone to her room. She beckoned Fulkerson with the hand outstretched behind her, and said, “Go and ask him.”
+“Alone!” he palpitated.
+“Oh, what a cyowahd!” she cried, and went with him. “Ah suppose you’ll want me to tell him aboat it.”
+“Well, I wish you’d begin, Miss Woodburn,” he said. “The fact is, you know, I’ve been over it so much I’m kind of sick of the thing.”
+Miss Woodburn advanced and put her hand on her father’s shoulder. “Look heah, papa! Mr. Fulkerson wants to ask you something, and he wants me to do it fo’ him.”
+The colonel looked up through his glasses with the sort of ferocity elderly men sometimes have to put on in order to keep their glasses from falling off.
+
+===Chinese===
+
+说过，您讲起友谊来，简直就是十全的巴亚尔骑士，为朋友什么都舍得。”
+“真有这话？”富尔克森说，心里盘算着这回把林道牺牲掉有多容易。他从前可没觉得自己在这类事上有骑士风度；如今他开始朝这上头看了，而且奇怪自己怎么会——哪怕就一晃眼——动过甩掉马奇的念头。
+“不过我可得*说*一句，”伍德伯恩小姐接着说，“下一场同德赖富斯先生的会面，我不眼馋您。我看这事您马上就得见他。”
+这一猜把富尔克森唤回他吐苦水的正题。“啊，正要您帮的就是这个忙。我*自己*在德赖富斯身上的门路，使尽了——”
+“天哪，您总不至于指望*我*在他那儿有门路吧！”
+她把那个荒唐念头说得一脸滑稽的惊惶，两人都笑了；富尔克森说：“照我自己这架势推断，我该指望您一出手就把他说转。”
+“哦，*多谢*您，富尔克森先生，”她假装温顺地说。
+“不客气。可我要您帮忙的还不是德赖富斯；是您父亲。我要您父亲替我去会一会德赖富斯，而我——我怕开不了这个口。”
+“可怜的富尔克森先生！”她说；那份戏谑的怜悯里透出一点什么，把他托上了九天。他在心里赌咒：这样又机敏、又明智、又美丽、又心善的女人，世上再没有第二个。“这会儿就跟我来，趁道上清净。”她走到饭厅门口，隔着里头的幽暗望向小游廊——她父亲正坐在灯边读晚报；楼下听得见莱顿太太同厨娘对答，阿尔玛回自己屋去了。她把手朝身后一伸，招呼富尔克森过来，说：“去问他吧。”
+“就我一个人去！”他心口直跳。
+“喍，好一个胆小鬼！”她叫道，随他同去。“我猜回头还得我替您把事情讲给他听。”
+“那敢情好，您就先开口吧，伍德伯恩小姐，”他说。“实话说，这摊事我颠来倒去一整天，都有点腻了。”
+伍德伯恩小姐上前，把手搭在父亲肩上。“听着，爸爸！富尔克森先生有事要问您，还要我替他问。”
+上校从眼镜后头抬起眼，带着老年人有时为了架住眼镜不得不摃出的那股凶相。
+
+===Original===
+
+His daughter continued:
+“He’s got into an awful difficulty with his edito’ and his proprieto’, and he wants you to pacify them.”
+“I do not know whethah I understand the case exactly,” said the colonel, “but Mr. Fulkerson may command me to the extent of my ability.”
+“You don’t understand it aftah what Ah’ve said?” cried the girl. “Then Ah don’t see but what you’ll have to explain it you’self, Mr. Fulkerson.”
+“Well, Miss Woodburn has been so luminous about it, colonel,” said Fulkerson, glad of the joking shape she had given the affair, “that I can only throw in a little sidelight here and there.”
+The colonel listened as Fulkerson went on, with a grave diplomatic satisfaction. He felt gratified, honored, even, he said, by Mr. Fulkerson’s appeal to him; and probably it gave him something of the high joy that an affair of honor would have brought him in the days when he had arranged for meetings between gentlemen. Next to bearing a challenge, this work of composing a difficulty must have been grateful. But he gave no outward sign of his satisfaction in making a resume of the case so as to get the points clearly in his mind.
+“I was afraid, sir,” he said, with the state due to the serious nature of the facts, “that Mr. Lindau had given Mr. Dryfoos offence by some of his questions at the dinner-table last night.”
+“Perfect red rag to a bull,” Fulkerson put in; and then he wanted to withdraw his words at the colonel’s look of displeasure.
+“I have no reflections to make upon Mr. Lindau,” Colonel Woodburn continued, and Fulkerson felt grateful to him for going on; “I do not agree with Mr. Lindau; I totally disagree with him on sociological points; but the course of the conversation had invited him to the expression of his convictions, and he had a right to express them, so far as they had no personal bearing.”
+“Of course,” said Fulkerson, while Miss Woodburn perched on the arm of her father’s chair.
+“At the same time, sir, I think that if Mr. Dryfoos felt a personal censure in Mr. Lindau’s questions concerning his suppression of the strike among his workmen, he had a right to resent it.”
+“Exactly,” Fulkerson assented.
+“But it must be evident to you, sir, that a high-spirited gentleman like Mr. March﻿—I confess that my feelings are with him very warmly in the matter﻿—could not submit to dictation of the nature you describe.”
+
+===Chinese===
+
+女儿接着说：
+“他同他的编辑、他的东家闹了个天大的别扭，要您去劝和。”
+“案情我是不是听确了，还难说，”上校说，“但凡我力所能及，富尔克森先生只管差遣。”
+“我说了这些您还不明白？”姑娘叫道。“那就看不出还有什么法子，只好您自己讲给他听了，富尔克森先生。”
+“这个，伍德伯恩小姐已经讲得一片光明，上校，”富尔克森说，乐得她把事情摆成了这么个玩笑形状，“我只能在边边角角补几道侧光。”
+富尔克森往下讲，上校怀着庄重的外交式的满足听着。他说，富尔克森先生的这番恳请，使他觉得欣慰，甚至觉得荣宠；多半还给了他一种高级的乐趣，同当年替绅士们安排决斗那阵儿一桩荣誉事件所能带来的差不多。仅次于递送挑战书，排解纷争这桩差事想必也叫他受用。可他把案情理出个提纲、把要点在心里摃清的时候，那点得意一丝也没露在脸上。
+“我方才就在担心，先生，”他说，摃出事态严重所要求的架势，“昨晚席面上，林道先生的某几句问话，怕是开罪了德赖富斯先生。”
+“简直是拿红布逗公牛，”富尔克森插嘴；一见上校脸沉下来，又想把话收回去。
+“我无意指摘林道先生，”伍德伯恩上校接着说；富尔克森感激他肯往下讲，“我不赞成林道先生；在社会学各点上我全盘不赞成他；可当时话头既然引到了他亮明信念，他就有权利说出来，只要不带个人指向。”
+“当然。”富尔克森说；伍德伯恩小姐坐在她父亲的椅子扶手上。
+“但同时，先生，我想德赖富斯先生若是在林道先生关于他弹压工人罢工的问话里，听出了指摘他个人，他也有权动气。”
+“正是。”富尔克森附和。
+“可您必定看得分明，先生，马奇先生这样一位血性君子——我承认，这件事上我的心全向着他——断不能受您所说的那种性质的强制。”
+
+===Original===
+
+“Yes, I see,” said Fulkerson; and, with that strange duplex action of the human mind, he wished that it was *his* hair, and not her father’s, that Miss Woodburn was poking apart with the corner of her fan.
+“Mr. Lindau,” the colonel concluded, “was right from his point of view, and Mr. Dryfoos was equally right. The position of Mr. March is perfectly correct﻿—”
+His daughter dropped to her feet from his chair-arm. “Mah goodness! If nobody’s in the wrong, ho’ awe you evah going to get the mattah straight?”
+“Yes, you see,” Fulkerson added, “nobody can give in.”
+“Pardon me,” said the colonel, “the case is one in which all can give in.”
+“I don’t know which’ll begin,” said Fulkerson.
+The colonel rose. “Mr. Lindau must begin, sir. *We* must begin by seeing Mr. Lindau, and securing from him the assurance that in the expression of his peculiar views he had no intention of offering any personal offence to Mr. Dryfoos. If I have formed a correct estimate of Mr. Lindau, this will be perfectly simple.”
+Fulkerson shook his head. “But it wouldn’t help. Dryfoos don’t care a rap whether Lindau meant any personal offence or not. As far as that is concerned, he’s got a hide like a hippopotamus. But what he hates is Lindau’s opinions, and what he says is that no man who holds such opinions shall have any work from him. And what March says is that no man shall be punished through him for his opinions, he don’t care what they are.”
+The colonel stood a moment in silence. “And what do you expect me to do under the circumstances?”
+“I came to you for advice﻿—I thought you might suggest﻿—”
+“Do you wish me to see Mr. Dryfoos?”
+“Well, that’s about the size of it,” Fulkerson admitted. “You see, colonel,” he hastened on, “I know that you have a great deal of influence with him; that article of yours is about the only thing he’s ever read in *Every Other Week*, and he’s proud of your acquaintance. Well, you know”﻿—and here Fulkerson brought in the figure that struck him so much in Beaton’s phrase and had been on his tongue ever since﻿—“you’re the man on horseback to him; and he’d be more apt to do what you say than if anybody else said it.”
+“You are very good, sir,” said the colonel, trying to be proof against the flattery, “but I am afraid you overrate my influence.” Fulkerson let him ponder it silently, and his daughter governed her impatience by holding her fan against her lips.
+
+===Chinese===
+
+“是，我明白，”富尔克森说；人心有时就这样一分为二地动着：伍德伯恩小姐正拿扇子角拨弄她父亲的头发，他恨不得那头发是*他的*。
+“林道先生，”上校总结道，“从他的立足点看是对的；德赖富斯先生同样是对的。马奇先生的立场无可挑剔——”
+女儿从椅扶上跳下地。“老天爷！要是谁都没错，这桩事你们几时理得直？”
+“可不是，”富尔克森添一句，“谁也没法让步。”
+“恕我直言，”上校说，“这桩案子，人人都可以让步。”
+“就不知道谁先开头。”富尔克森说。
+上校起身。“林道先生必须开头，先生。*咱们*得先去见林道先生，从他那里取得保证：他发表他那套独特见解时，绝无冒犯德赖富斯先生个人的意思。如果我对林道先生的估量不差，这一步轻而易举。”
+富尔克森摇头。“可那没用。林道有没有冒犯他个人的意思，德赖富斯半个铜板也不在乎。论那张脸皮，他有河马厚。他恨的是林道的主张；他的话是：抱这种主张的人，休想从他手里领活儿。马奇的话是：不管什么主张，谁也别想借他的手受惩罚。”
+上校默立了片刻。“那么依您看，处此情形，我该做什么？”
+“我是来向您讨主意的——想着您兴许能——”
+“您是要我去见德赖富斯先生？”
+“这个，差不多就是要害了，”富尔克森认了。“您想啊，上校，”他赶紧接下去，“我知道您在他身上很有分量；您那篇文章，差不多是他在《隔周》里读过的唯一一篇；他以同您结识为荣。所以您知道”——说到这儿，富尔克森把比顿那句让他大为折服、一直挂在舌尖上的比方端了出来——“在他眼里，您就是骑在马上的那个人；您说的话，比谁说他都更肯听。”
+“您太抬举了，先生，”上校说，竭力扛住这份奉承，“只怕您把我的分量估高了。”富尔克森由他默默掂量；他的女儿把扇子抵住嘴唇，按捺着性子。
+
+===Original===
+
+Whatever the process was in the colonel’s mind, he said at last: “I see no good reason for declining to act for you, Mr. Fulkerson, and I shall be very happy if I can be of service to you. But”﻿—he stopped Fulkerson from cutting in with precipitate thanks﻿—“I think I have a right, sir, to ask what your course will be in the event of failure?”
+“Failure?” Fulkerson repeated, in dismay.
+“Yes, sir. I will not conceal from you that this mission is one not wholly agreeable to my feelings.”
+“Oh, I understand that, colonel, and I assure you that I appreciate, I﻿—”
+“There is no use trying to blink the fact, sir, that there are certain aspects of Mr. Dryfoos’s character in which he is not a gentleman. We have alluded to this fact before, and I need not dwell upon it now. I may say, however, that my misgivings were not wholly removed last night.”
+“No,” Fulkerson assented; though in his heart he thought the old man had behaved very well.
+“What I wish to say now is that I cannot consent to act for you, in this matter, merely as an intermediary whose failure would leave the affair *in statu quo*.”
+“I see,” said Fulkerson.
+“And I should like some intimation, some assurance, as to which party your own feelings are with in the difference.”
+The colonel bent his eyes sharply on Fulkerson; Miss Woodburn let hers fall; Fulkerson felt that he was being tested, and he said, to gain time, “As between Lindau and Dryfoos?” though he knew this was not the point.
+“As between Mr. Dryfoos and Mr. March,” said the colonel.
+Fulkerson drew a long breath and took his courage in both hands. “There can’t be any choice for me in such a case. I’m for March, every time.”
+The colonel seized his hand, and Miss Woodburn said, “If there had been any choice fo’ you in such a case, I should never have let papa stir a step with you.”
+“Why, in regard to that,” said the colonel, with a literal application of the idea, “was it your intention that we should both go?”
+“Well, I don’t know; I suppose it was.”
+“I think it will be better for me to go alone,” said the colonel; and, with a color from his experience in affairs of honor, he added: “In these matters a principal cannot appear without compromising his dignity. I believe I have all the points clearly in mind, and I think I should act more freely in meeting Mr. Dryfoos alone.”
+
+===Chinese===
+
+上校心里究竟怎么运转的没人知道，末了他开口：“我想不出有什么理由谢绝为您效劳，富尔克森先生；若能为您出力，我非常乐意。只是”——他止住富尔克森劈头盖脸的道谢——“我想我有权利问一句，先生：倘若此行失败，您打算怎么办？”
+“失败？”富尔克森惊惶地重复。
+“是的，先生。我不瞒您，这趟差使于我的感情并不全然相宜。”
+“这个我明白，上校；我向您保证，我心里领受，我——”
+“先生，有一条不必讳言：德赖富斯先生的品性，从某些方面看，算不得君子。这话我们从前影影绰绰提过，今天不必多讲。不过可以说，昨晚我那点疑虑，并没有全消。”
+“是。”富尔克森应道，心里倒觉得老头子昨晚表现得很不错。
+“我现在要说明的是：这桩事上，我不能只当个中人——跑一趟不成，事情原样掠下，*一仍旧贯*——我不能这样为您效力。”
+“明白。”富尔克森说。
+“我还想得一点暗示，一点保证：这场争执里，您自己的心在哪一边。”
+上校的目光锐利地压住富尔克森；伍德伯恩小姐垂下眼；富尔克森觉出这是在考他，便拖延道：“林道和德赖富斯之间？”——虽然他知道考点不在这儿。
+“德赖富斯先生和马奇先生之间。”上校说。
+富尔克森长吸一口气，把勇气攥在两只手里。“这种事对我没有选择。我站在马奇这边，回回都是。”
+上校一把攥住他的手；伍德伯恩小姐说：“这种事您要真还有个挑拣，我死也不让爸爸陪您迈这一步。”
+“说到这个，”上校说着，把这层意思落到实处，“您原打算我们爷儿俩一起去？”
+“这个，说不清；大概是吧。”
+“我看还是我一个人去好，”上校说；又带着几分他当年办荣誉事件的见识添道：“这类事情，当事的一方便不宜出面，出面有伤尊严。要点我自信都记在心里了；单独会德赖富斯先生，我行事也放得开。”
+
+===Original===
+
+Fulkerson tried to hide the eagerness with which he met these agreeable views. He felt himself exalted in some sort to the level of the colonel’s sentiments, though it would not be easy to say whether this was through the desperation bred of having committed himself to March’s side, or through the buoyant hope he had that the colonel would succeed in his mission.
+“I’m not afraid to talk with Dryfoos about it,” he said.
+“There is no question of courage,” said the colonel. “It is a question of dignity﻿—of personal dignity.”
+“Well, don’t let that delay you, papa,” said his daughter, following him to the door, where she found him his hat, and Fulkerson helped him on with his overcoat. “Ah shall be jost wald to know ho’ it’s toned oat.”
+“Won’t you let me go up to the house with you?” Fulkerson began. “I needn’t go in﻿—”
+“I prefer to go alone,” said the colonel. “I wish to turn the points over in my mind, and I am afraid you would find me rather dull company.”
+He went out, and Fulkerson returned with Miss Woodburn to the drawing-room, where she said the Leightons were. They were not there, but she did not seem disappointed.
+“Well, Mr. Fulkerson,” she said, “you *have* got an ahdeal of friendship, sure enough.”
+“Me?” said Fulkerson. “Oh, my Lord! Don’t you see I couldn’t do anything else? And I’m scared half to death, anyway. If the colonel don’t bring the old man round, I reckon it’s all up with me. But he’ll fetch him. And I’m just prostrated with gratitude to you, Miss Woodburn.”
+She waved his thanks aside with her fan. “What do you mean by its being all up with you?”
+“Why, if the old man sticks to his position, and I stick to March, we’ve both got to go overboard together. Dryfoos owns the magazine; he can stop it, or he can stop us, which amounts to the same thing, as far as we’re concerned.”
+“And then what?” the girl pursued.
+“And then, nothing﻿—till we pick ourselves up.”
+“Do you mean that Mr. Dryfoos will put you both oat of your places?”
+“He may.”
+“And Mr. Mawch takes the risk of that jost fo’ a principle?”
+“I reckon.”
+“And you do it jost fo’ an ahdeal?”
+“It won’t do to own it. I must have my little axe to grind, somewhere.”
+“Well, men *awe* splendid,” sighed the girl. “Ah will *say* it.”
+“Oh, they’re not so much better than women,” said Fulkerson, with a nervous jocosity. “I guess March would have backed down if it hadn’t been for his wife.
+
+===Chinese===
+
+这些正中下怀的高见，富尔克森竭力不露急切。他觉得自己在某种程度上被拔高到了上校那份情操的高度——虽说难以断言，这是出于把自己押到马奇一边之后逼出来的孤勇，还是出于他心里那股上校此行必成的快活的指望。
+“同德赖富斯当面谈这事，我不怕。”他说。
+“这不关乎胆量，”上校说。“这关乎尊严——个人的尊严。”
+“那可别叫这个耽搁了您，爸爸，”女儿说着，跟他到门口，替他找出帽子；富尔克森帮他穿外衣。“事情办得怎么样了，我急等着知道呢。”
+“我陪您走到宅子门口行吗？”富尔克森开口。“我不进去——”
+“我宁可独自去，”上校说。“我要在心里把要点再过一遍；只怕您会觉得我这一路乏味。”
+他出了门；富尔克森随伍德伯恩小姐回到客厅——她说莱顿一家在那儿。人并不在，她却也不见失望。
+“喍，富尔克森先生，”她说，“您还真有一副友谊的理想，不搀假。”
+“我？”富尔克森说。“喍，老天爷！您还不明白吗？我不这样又能怎样？再说我也吓了个半死。上校要是劝不转老头子，我看我就全完了。可他劝得转。我对您真是感激得五体投地，伍德伯恩小姐。”
+她拿扇子把他的道谢扇到一边。“您说您全完了，怎么讲？”
+“喍，老头子要是咬定他的阵地，我又咬定马奇，我们俩就只好一块儿下海喂鱼。杂志是德赖富斯的；他能停了它，也能停了我们——就我们而言，反正一回事。”
+“再然后呢？”姑娘追问。
+“再然后，没了——等爬起来再说。”
+“您是说，德赖富斯先生要把你们俩的饭碗都砸了？”
+“兴许。”
+“马奇先生就为一个原则，担这个险？”
+“我估摸是。”
+“您呢，就为一个理想？”
+“承认了可不兴。我总得夹带点自己的小算盘，哪儿藏着一把小斧头要磨。”
+“喍，男人*真是*了不起，”姑娘叹道。“这话我*说*定了。”
+“哦，也比女人好不到哪儿去，”富尔克森神经质地打趣道。“我看马奇要不是有个老婆，早缩了。
+
+===Original===
+
+She was as hot as pepper about it, and you could see that she would have sacrificed all her husband’s relations sooner than let him back down an inch from the stand he had taken. It’s pretty easy for a man to stick to a principle if he has a woman to stand by him. But when you come to play it alone﻿—”
+“Mr. Fulkerson,” said the girl, solemnly, “*Ah* will stand bah you in this, if all the woald tones against you.” The tears came into her eyes, and she put out her hand to him.
+“You *will*?” he shouted, in a rapture. “In every way﻿—and always﻿—as long as you live? Do you mean it?” He had caught her hand to his breast and was grappling it tight there and drawing her to him.
+The changing emotions chased one another through her heart and over her face: dismay, shame, pride, tenderness. “You don’t *believe*,” she said, hoarsely, “that Ah meant *that*?”
+“No, but I hope you *do* mean it; for if you don’t, nothing else means anything.”
+There was no space, there was only a point of wavering. “Ah *do* mean it.”
+When they lifted their eyes from each other again it was half-past ten. “No’ you most go,” she said.
+“But the colonel﻿—our fate?”
+“The co’nel is often oat late, and Ah’m not afraid of ouah fate, no’ that we’ve taken it into ouah own hands.” She looked at him with dewy eyes of trust, of inspiration.
+“Oh, it’s going to come out all right,” he said. “It can’t come out wrong now, no matter what happens. But who’d have thought it, when I came into this house, in such a state of sin and misery, half an hour ago﻿—”
+“Three houahs and a half ago!” she said. “No’ you most jost go. Ah’m tahed to death. Good night. You can come in the mawning to see﻿—papa.” She opened the door and pushed him out with enrapturing violence, and he ran laughing down the steps into her father’s arms.
+“Why, colonel! I was just going up to meet you.” He had really thought he would walk off his exultation in that direction.
+“I am very sorry to say, Mr. Fulkerson,” the colonel began, gravely, “that Mr. Dryfoos adheres to his position.”
+“Oh, all right,” said Fulkerson, with unabated joy. “It’s what I expected. Well, my course is clear; I shall stand by March, and I guess the world won’t come to an end if he bounces us both. But I’m everlastingly obliged to *you*, Colonel Woodburn, and I don’t know what to say to you. I﻿—I won’t detain you now; it’s so late. I’ll see you in the morning.
+
+===Chinese===
+
+为这个她火得跟辣椒似的；你也看得出，宁可牺牲丈夫全家老小，她也不容他从站定的立场上退一寸。男人背后站着一个女人，坚持原则就容易得很。可要是一个人单打独斗——”
+“富尔克森先生，”姑娘庄严地说，“*我*就站在您这边，哪怕全世界都调头不理您。”泪涌进她眼里，她朝他伸出手。
+“你*愿意*？”他狂喜地喊。“方方面面——一辈子——活多久愿意多久？你说的是真的？”他已把她的手抓到胸前，紧紧扣住，把她往自己身边带。
+百般情绪在她心里、脸上你追我赶：惊惶、羞赧、骄傲、柔情。“你*不*会*当*真，”她哑着嗓子说，“以为我指的*是那个*吧？”
+“不会；可我巴不得你*当真*指的是那个；因为你要不当真，旁的就什么意思都没有了。”
+再没有转身的余地，只剩一个摇摇欲坠的点。“我*就是*当真。”
+等两人再从彼此眼睛里抬起头来，已经十点半。“现在你该走了。”她说。
+“那上校呢——咱们的命运呢？”
+“上校常在外面待到很晚；咱们的命运，我一点也不怕——如今它攧在咱们自己手里了。”她望着他，一双湿润的眼睛，满含信赖，满含灵光。
+“哦，这事会好好收场的，”他说。“如今它想坏也坏不了了，不管出什么岔子。可谁能想到呢——半个钟头前我进这座门的时候，还一身罪孽、满心凄惶——”
+“三个半钟头前！”她说。“这会儿你可真得走了。我累死了。晚安。明儿早上你可以来看看——爸爸。”她开了门，用一种令人心醉的蛮劲把他推出去；他笑着奔下台阶，一头撞进她父亲怀里。
+“哎呀，上校！我正要上去迎您呢。”他原是真打算朝那个方向走走，把一身的得意走散。
+“很遗憾，富尔克森先生，”上校沉痛地开口，“德赖富斯先生坚持他的立场。”
+“哦，好啊，”富尔克森说，欢喜丝毫未减。“我料着了。行，我的路清楚了：我站在马奇一边；他把我们俩一块儿开掉，天塌不下来。只是我永远感激*您*，伍德伯恩上校，不知道说什么好。我——这么晚了，我就不多留您了。明早见。晚安——”
+
+===Original===
+
+Good ni﻿—”
+Fulkerson did not realize that it takes two to part. The colonel laid hold of his arm and turned away with him. “I will walk toward your place with you. I can understand why you should be anxious to know the particulars of my interview with Mr. Dryfoos”; and in the statement which followed he did not spare him the smallest. It outlasted their walk and detained them long on the steps of the *Every Other Week* building. But at the end Fulkerson let himself in with his key as light of heart as if he had been listening to the gayest promises that fortune could make.
+By the time he met March at the office next morning, a little, but only a very little, misgiving saddened his golden heaven. He took March’s hand with high courage, and said, “Well, the old man sticks to his point, March.” He added, with the sense of saying it before Miss Woodburn: “And *I* stick by *you*. I’ve thought it all over, and I’d rather be right with you than wrong with him.”
+“Well, I appreciate your motive, Fulkerson,” said March. “But perhaps﻿—perhaps we can save over our heroics for another occasion. Lindau seems to have got in with his, for the present.”
+He told him of Lindau’s last visit, and they stood a moment looking at each other rather queerly. Fulkerson was the first to recover his spirits. “Well,” he said, cheerily, “that lets us out.”
+“Does it? I’m not sure it lets *me* out,” said March; but he said this in tribute to his crippled self-respect rather than as a forecast of any action in the matter.
+“Why, what are you going to do?” Fulkerson asked. “If Lindau won’t work for Dryfoos, you can’t make him.”
+March sighed. “What are you going to do with this money?” He glanced at the heap of bills he had flung on the table between them.
+Fulkerson scratched his head. “Ah, dogged if *I* know: Can’t we give it to the deserving poor, somehow, if we can find ’em?”
+“I suppose we’ve no right to use it in any way. You must give it to Dryfoos.”
+“To the deserving rich? Well, you can always find *them*. I reckon you don’t want to appear in the transaction! *I* don’t, either; but I guess I must.” Fulkerson gathered up the money and carried it to Conrad. He directed him to account for it in his books as conscience-money, and he enjoyed the joke more than Conrad seemed to do when he was told where it came from.
+
+===Chinese===
+
+富尔克森没理会到，分手也得两个人肯分。上校挽住他的胳膊，同他一起转过街去。“我陪你往你那边走一段。你想急切知道我会见德赖富斯先生的详情，这我理解”；接下来那份陈述，上校连最小的细节也没饶他。陈述长过他们的路程，把两人久久堵在《隔周》大楼的台阶上。可到末了，富尔克森掏钥匙放自己进去时，心头轻快，仿佛一路听的是命运之神所能许下的最欢畅的诺言。
+第二天早上到编辑部见着马奇时，一点——仅仅一点——疑云给他的黄金天堂蒙了灰。他高昂地握住马奇的手，说：“喂，老头子咬定不松口，马奇。”又添上一句，自觉是说给伍德伯恩小姐听的：“*我*可站定*你*这边。我全想透了——宁跟你对，不跟他错。”
+“这番心意我心领，富尔克森，”马奇说。“不过，也许——也许咱们那份慷慨激烈，留着下一回再用吧。眼下林道好像先咱们一步，用上他的了。”
+他把林道最后那次来访讲了一遍；两人面面相觑，站了片刻，神情都有点古怪。富尔克森先缓过劲来。“嗐，”他爽朗地说，“这下咱们解脱了。”
+“是吗？我可不担保也解脱了*我*。”马奇说；不过这话更多是给他那伤残的自尊上一炷香，倒不是预告他在这件事上还有什么动作。
+“那你还打算怎么办？”富尔克森问。“林道不肯替德赖富斯干活，你总不能逼他。”
+马奇叹了口气。“这笔钱你打算怎么处置？”他瞥了一眼自己掠在两人中间桌上的那摞票子。
+富尔克森挠头。“嗐，鬼知道*我*怎么处置：能不能送给那些值得给的穷人？找得着的话。”
+“我想咱们没权作任何处置。你得还给德赖富斯。”
+“送给那些值得给的富人？嗐，这号人倒是永远找得着。我看你是不想在交接里露面！*我*也不想；可看来非我不可。”富尔克森把钱拢起来，送到康拉德那儿，吩咐他在账上记作“良心钱”；钱是打哪儿来的，一说破，这笑话他品的味儿，比康拉德脸上的可浓多了。
+
+===Original===
+
+Fulkerson was able to wear off the disagreeable impression the affair left during the course of the forenoon, and he met Miss Woodburn with all a lover’s buoyancy when he went to lunch. She was as happy as he when he told her how fortunately the whole thing had ended, and he took her view that it was a reward of his courage in having dared the worst. They both felt, as the newly plighted always do, that they were in the best relations with the beneficent powers, and that their felicity had been especially looked to in the disposition of events. They were in a glow of rapturous content with themselves and radiant worship of each other; she was sure that he merited the bright future opening to them both, as much as if he owed it directly to some noble action of his own; he felt that he was indebted for the favor of Heaven entirely to the still incredible accident of her preference of him over other men.
+Colonel Woodburn, who was not yet in the secret of their love, perhaps failed for this reason to share their satisfaction with a result so unexpectedly brought about. The blessing on their hopes seemed to his ignorance to involve certain sacrifices of personal feeling at which he hinted in suggesting that Dryfoos should now be asked to make some abstract concessions and acknowledgments; his daughter hastened to deny that these were at all necessary; and Fulkerson easily explained why. The thing was over; what was the use of opening it up again?
+“Perhaps none,” the colonel admitted. But he added, “I should like the opportunity of taking Mr. Lindau’s hand in the presence of Mr. Dryfoos and assuring him that I considered him a man of principle and a man of honor﻿—a gentleman, sir, whom I was proud and happy to have known.”
+“Well, Ah’ve no doabt,” said his daughter, demurely, “that you’ll have the chance some day; and we would all lahke to join you. But at the same tahme, Ah think Mr. Fulkerson is well oat of it fo’ the present.”
+
+===Chinese===
+
+上午过去，这桩事留下的不快也叫富尔克森磨掉了；去吃午饭时，他带着一个恋人全部的轻盈去见伍德伯恩小姐。听他讲完这事收梢收得多吉利，她同他一样欢喜；她也赞成他的看法：这是他敢往最坏处闯的那股勇气的犒赏。两人都怀着新订终身的人常有的那份感觉：同掌管福善的神力关系好得不能再好，事情的安排里他们的福气受到了特别的照看。他们对自己满心欢喜得发烫，对彼此敬慕得放光；她确信他配得上向两人敞开的锦绣前程，仿佛那前程直接出自他自己某桩高尚的行为；他觉得承蒙上天眷顾，全亏她挑中自己而没挑别的男人——这个意外，至今仍难以置信。
+伍德伯恩上校还不知道他们俩的私情；多半为这个，这个出人意料的结局，他没能同他们一道满意。在他蒙在鼓里的眼里，降在他们头上的这份福，似乎牵涉几样个人感情上的牺牲；他隐隐点了几句，主张如今该请德赖富斯作出几条抽象的让步与认错；他女儿忙不迭否认有此必要；富尔克森也轻巧地讲明了为什么。事情已经了了；再翻出来干什么？
+“也许没必要。”上校承认。可他又添道：“我只愿能有个机会，当着德赖富斯先生的面，握一握林道先生的手，向他保证：依我看，他是有原则的人，有荣誉的人——一位君子，先生，结识了他，我引以为荣，引以为幸。”
+“这个，我不怀疑，”他女儿端庄地说，“您早晚有这个机会；到时候我们也愿意都陪着您。不过话虽这么说，我看眼下这个局，富尔克森先生抽身抽得好。”
+
+## Part Fifth / 第五部
+===Original===
+
+
+
+===Chinese===
+
+第五部
 
 ### I / 一
 ===Original===
@@ -6312,77 +7784,6 @@ Conrad went to the neat-set bowl in Fulkerson’s comfortable room and washed th
 老头儿把拳头挣脱出来，奔出屋去。他这会儿想起自己的地址了，一头扎进马车时报了出来。他带着那股邪火浑身发抖，一路回家，恶狠狠地从车窗里瞪着路人；他眼里只有康拉德那双温和的、痛心的、惊愕的眼睛，和从太阳穴伤口里慢慢渗出的血。
 康拉德走到富尔克森那间舒适屋子里的盥洗盆前，把血洗净，又用冷水一直浸着伤口，直到不再出血。口子不深，他想就不上药了。过了一会儿，他锁上办公室出门，自己也几乎不知道要去哪儿。可他顺着脚走下去，走到联合广场，站在布伦塔诺书店门前的人行道上。他仿佛听见有人轻轻地唤他：“德赖富斯先生！”
 
-### IX / 九
-===Original===
-
-It was a curiosity which Fulkerson himself shared, at least concerning Dryfoos. “I don’t know what the old man’s going to do,” he said to March the day after the Marches had talked their future over. “Said anything to you yet?”
-“No, not a word.”
-“You’re anxious, I suppose, same as I am. Fact is,” said Fulkerson, blushing a little, “I can’t ask to have a day named till I know where I am in connection with the old man. I can’t tell whether I’ve got to look out for something else or somebody else. Of course, it’s full soon yet.”
-“Yes,” March said, “much sooner than it seems to us. We’re so anxious about the future that we don’t remember how very recent the past is.”
-“That’s something so. The old man’s hardly had time yet to pull himself together. Well, I’m glad you feel that way about it, March. I guess it’s more of a blow to him than we realize. He was a good deal bound up in Coonrod, though he didn’t always use him very well. Well, I reckon it’s apt to happen so oftentimes; curious how cruel love can be. Heigh? We’re an awful mixture, March!”
-“Yes, that’s the marvel and the curse, as Browning says.”
-“Why, that poor boy himself,” pursued Fulkerson, “had streaks of the mule in him that could give odds to Beaton, and he must have tried the old man by the way he would give in to his will and hold out against his judgment. I don’t believe he ever budged a hairsbreadth from his original position about wanting to be a preacher and not wanting to be a businessman. Well, of course! *I* don’t think business is all in all; but it must have made the old man mad to find that without saying anything, or doing anything to show it, and after seeming to come over to his ground, and really coming, practically, Coonrod was just exactly where he first planted himself, every time.”
-“Yes, people that have convictions are difficult. Fortunately, they’re rare.”
-“Do you think so? It seems to me that everybody’s got convictions. Beaton himself, who hasn’t a principle to throw at a dog, has got convictions the size of a barn. They ain’t always the same ones, I know, but they’re always to the same effect, as far as Beaton’s being Number One is concerned. The old man’s got convictions﻿—or did have, unless this thing lately has shaken him all up﻿—and he believes that money will do everything. Colonel Woodburn’s got convictions that he wouldn’t part with for untold millions.
-
-===Chinese===
-
-这份好奇，富尔克森自己心里也有，至少对德赖富斯是如此。“老头儿往后怎么办，我不知道，”马奇夫妇把未来的事商量过之后的第二天，他对马奇说。“他同你提起过吗？”
-“没有，一个字也没提。”
-“你心里也着急吧，跟我一样。实不相瞒，”富尔克森说着，脸有点红，“在弄清自己同老头儿是个什么局之前，我没法张口定日子。我也说不准，还得不要另找出路，另找别人。当然，眼下还早得很。”
-“是啊，”马奇说，“比咱们觉着的还要早。咱们光顾着为将来着急，倒忘了过去的事其实就在昨天。”
-“这话有几分对。老头儿还没缓过劲儿来呢。唔，听你这么想，我很高兴，马奇。我看这事对他的打击，比咱们觉着的还重。他跟库恩罗德连心得紧呢，虽说待孩子不总是好。唉，我看这种事多半就是这么回子事；爱能狠到这个地步，真是奇怪。是不？咱们这一炉杂拌儿可真够呛，马奇！”
-“可不是，正如勃朗宁所说，这既是奇迹，也是诅咒。”
-“呃，就说那可怜的孩子自己，”富尔克森接着说，“骨子里也有股子骡子脾气，比顿都比不过他；他顺着他父亲的意志，却拗着他父亲的判断，这么左右开弓地磨老头儿，准把老头儿磨苦了。他要当传教士、不要当生意人，这个立场，我看他一头发丝都没挪动过。嗐，那当然！*我*也不认为生意就是一切；可是库恩罗德什么都不说，也不做什么表示，看着像是让到老头儿的立场上来了，实际上也真让了，可每回都发现他站在原先那个坑里，纹丝没动，这准叫老头儿气得要疯。”
-“是啊，有信念的人难对付。幸好这种人少。”
-“你真这么想？我看人人都有信念。就说比顿，他连一条扔给狗吃的原则都没有，信念却大得像座谷仓。我知道那些信念不总是一个样儿，可就比顿是天下第一号这一点而论，效果回回一样。老头儿有信念——或者说有过，除非近来这事把他整个摇散了——他相信金钱万能。伍德伯恩上校的信念呢，多少万金也买不动。
-
-===Original===
-
-Why, March, you got convictions yourself!”
-“Have I?” said March. “I don’t know what they are.”
-“Well, neither do I; but I know you were ready to kick the trough over for them when the old man wanted us to bounce Lindau that time.”
-“Oh yes,” said March; he remembered the fact; but he was still uncertain just what the convictions were that he had been so stanch for.
-“I suppose we could have got along without you,” Fulkerson mused aloud. “It’s astonishing how you always *can* get along in this world without the man that is simply indispensable. Makes a fellow realize that he could take a day off now and then without deranging the solar system a great deal. Now here’s Coonrod﻿—or, rather, he isn’t. But that boy managed his part of the schooner so well that I used to tremble when I thought of his getting the better of the old man and going into a convent or something of that kind; and now here he is, snuffed out in half a second, and I don’t believe but what we shall be sailing along just as chipper as usual inside of thirty days. I reckon it will bring the old man to the point when I come to talk with him about who’s to be put in Coonrod’s place. I don’t like very well to start the subject with him; but it’s got to be done some time.”
-“Yes,” March admitted. “It’s terrible to think how unnecessary even the best and wisest of us is to the purposes of Providence. When I looked at that poor young fellow’s face sometimes﻿—so gentle and true and pure﻿—I used to think the world was appreciably richer for his being in it. But are we appreciably poorer for his being out of it now?”
-“No, I don’t reckon we are,” said Fulkerson. “And what a lot of the raw material of all kinds the Almighty must have, to *waste* us the way He seems to do. Think of throwing away a precious creature like Coonrod Dryfoos on one chance in a thousand of getting that old fool of a Lindau out of the way of being clubbed! For I suppose that was what Coonrod was up to. Say! Have you been round to see Lindau today?”
-Something in the tone or the manner of Fulkerson startled March. “No! I haven’t seen him since yesterday.”
-“Well, I don’t know,” said Fulkerson. “I guess I saw him a little while after you did, and that young doctor there seemed to feel kind of worried about him. Or not worried, exactly; they can’t afford to let such things worry them, I suppose; but﻿—”
-“He’s worse?” asked March.
-
-===Chinese===
-
-呃，还有你，马奇，你自己就有信念！”
-“我有吗？”马奇说。“我可不知道我的信念是什么。”
-“呃，我也不知道；可我知道，那回老头儿要咱们把林道开掉，你为了那点信念，连马槽都掀得。”
-“哦，是的，”马奇说；这事他记得；可他那么坚定不移地守着的，究竟是些什么信念，他到这会儿还拿不准。
-“我看没有你，我们照样能撑下来，”富尔克森自言自语道。这世上的事就是这么怪：谁都离得开，连那顶顶少不了的人也不例外。这叫人明白，自己歇上一天半天，天体的运行乱不到哪儿去。就说库恩罗德吧——如今是说不成了。那孩子把他那一摊撑得那么好，我一想到他要是拗赢了老头儿，进修道院或者干那一类事去了，我还打哆嗦呢；可如今，他噗一下就没了，我敢说不出三十天，咱们这船照样开得欢实如常。我看等我去同老头儿谈库恩罗德的位子由谁补的时候，正好把他引到正题上。这个话头我不大愿意同他起；可早晚总得提。”
-“是啊，”马奇承认。“想想真可怕：连我们中间顶好、顶明白的人，在造化的安排里也是可有可无的。有时候我望着那可怜的年轻人的脸——那么温和、真挚、纯净——我常想，世界上有他，实在是要富足一分。如今他没了，我们当真就穷了一分么？”
-“不，我不觉得穷了，”富尔克森说。“上帝的原材料——各色各样的——该多得没法数，才经得起像祂这样地*糟蹋*咱们。你想想，为了千分之一的把握，叫林道那个老傻瓜免吃一顿警棍，就把库恩罗德·德赖富斯这样一件宝贝扔了！我料想库恩罗德当时就是打这个主意去的。嗳！你今天去看过林道没有？”
-富尔克森话音里、神色里有什么东西，叫马奇吃了一惊。“没有！打昨天起我就没见过他。”
-“呃，也说不上，”富尔克森说。“我大约比你晚一阵儿见的他，那儿那位年轻大夫像是有点为他担心。倒也说不上担心；他们那一行，想必也担不起这个心；只是——”
-“他不行了？”马奇问。
-
-===Original===
-
-“Oh, he didn’t say so. But I just wondered if you’d seen him today.”
-“I think I’ll go now,” said March, with a pang at heart. He had gone every day to see Lindau, but this day he had thought he would not go, and that was why his heart smote him. He knew that if he were in Lindau’s place Lindau would never have left his side if he could have helped it. March tried to believe that the case was the same, as it stood now; it seemed to him that he was always going to or from the hospital; he said to himself that it must do Lindau harm to be visited so much. But he knew that this was not true when he was met at the door of the ward where Lindau lay by the young doctor, who had come to feel a personal interest in March’s interest in Lindau.
-He smiled without gayety, and said, “He’s just going.”
-“What! Discharged?”
-“Oh no. He has been failing very fast since you saw him yesterday, and now﻿—” They had been walking softly and talking softly down the aisle between the long rows of beds. “Would you care to see him?”
-The doctor made a slight gesture toward the white canvas screen which in such places forms the death-chamber of the poor and friendless. “Come round this way﻿—he won’t know you! I’ve got rather fond of the poor old fellow. He wouldn’t have a clergyman﻿—sort of agnostic, isn’t he? A good many of these Germans are﻿—but the young lady who’s been coming to see him﻿—”
-They both stopped. Lindau’s grand, patriarchal head, foreshortened to their view, lay white upon the pillow, and his broad, white beard flowed upon the sheet, which heaved with those long last breaths. Beside his bed Margaret Vance was kneeling; her veil was thrown back, and her face was lifted; she held clasped between her hands the hand of the dying man; she moved her lips inaudibly.
-
-===Chinese===
-
-“哦，他没这么说。我不过是想，你今天见没见过他。”
-“我现在就去，”马奇说，心里一沉。他本是天天去看林道的，唯独今天想着不去，所以他心里发痛。他知道，倘若他同林道掉个过儿，林道只要拦得住，是断不会离开他床边的。马奇竭力想叫自己相信，事情还是老样子；他只觉得自己不是在去医院，就是在从医院回来；他对自己说，探望得这么勤，于林道恐有妨碍。可他知道这不是真话——在林道躺着的病房门口，那位年轻大夫迎住了他；大夫对马奇关心林道这件事，自己也关心起来了。
-他笑了一笑，不带喜色，说：“他就要走了。”
-“什么！出院了？”
-“哦，不是。打你昨天见过他，他衰弱得很快，现在——”两人一直沿着两长列病床之间的过道轻轻走着，轻轻说着。“你要去看看他吗？”
-大夫朝那扇白帆布屏风微微一指；在这种地方，那屏风围出来的，就是穷人和无亲无友者的死室。“打这边绕——他认不出你了！我同这可怜的老家伙处出感情来了。他不要牧师——算是不可知论者吧，是不是？这些德国人里头这类不少——不过常来看他的那位小姐——”
-两人都停住了。林道那颗威严的、族长似的头颅，从他们的角度望过去正缩短成一团，白白的枕在枕上；他一部大白胡须摊在被单上，被单随着那一口口长长的临终呼吸起伏。玛格丽特·万斯跪在他床边；面纱向后撩起，脸庞仰着；她两手合握着垂死者的手，嘴唇翕动，却不出声。
-
 ### V / 五
 ===Original===
 
@@ -6735,2063 +8136,662 @@ March laughed teasingly. “Oh, I don’t say he was an impostor. Perhaps he rea
 “*巴兹尔！*”他妻子叫起来。“你不会是说那个人是个骗子吧！打那以后我一直想着：百万里头有这样一桩，哪怕仅仅有这个可能，也尽够坐实林道关于贫富的那一番话了！”
 马奇逗笑地笑了。“哦，我没说他是骗子。他也许真饿；可他要是不饿，你怎样看这样一个文明——它给这样的骗局备下了机会；叫我们为了那也许子虚乌有的匮乏，对那实实在在的匮乏也良心不安，这样疲软下去？就算那可怜的家伙本人没有事实作底子吧：可他代表着真实；他是苦难的理想化身，若写实地处理反倒效力更小。那个人于我是极大的安慰。他说不定拿我给的那两毛五疯吃疯喝了好几天；多半肥吃了一顿，或是来了一顿香槟夜宵；《隔周刊》要是想撵我走，我就打算操起这个行当。你可以带着贝拉在街角守着，汤姆按规定间隔哭哭啼啼地凑上来，问我找着什么没有。当然，我们兴许会被抓起来，送到什么地方去。可哪怕落到那步田地，我们也还有着落。哦不，我不怕丢位子！我只有一点心理学上的好奇：德赖富斯和富尔克森这样的人，将怎样解开他们面前这道题。”
 
-## Bibliographical / 书志小记
-===Original===
-
-The following story was the first fruit of my New York life when I began to live it after my quarter of a century in Cambridge and Boston, ending in 1889; and I used my own transition to the commercial metropolis in framing the experience which was wholly that of my supposititious literary adventurer. He was a character whom, with his wife, I have employed in some six or eight other stories, and whom I made as much the hero and heroine of *Their Wedding Journey* as the slight fable would bear. In venturing out of my adoptive New England, where I had found myself at home with many imaginary friends, I found it natural to ask the company of these familiar acquaintances, but their company was not to be had at once for the asking. When I began speaking of them as Basil and Isabel, in the fashion of *Their Wedding Journey*, they would not respond with the effect of early middle age which I desired in them. They remained wilfully, not to say woodenly, the young bridal pair of that romance, without the promise of novel functioning. It was not till I tried addressing them as March and Mrs. March that they stirred under my hand with fresh impulse, and set about the work assigned them as people in something more than their second youth.
-The scene into which I had invited them to figure filled the largest canvas I had yet allowed myself; and, though *A Hazard of New Fortunes* was not the first story I had written with the printer at my heels, it was the first which took its own time to prescribe its own dimensions. I had the general design well in mind when I began to write it, but as it advanced it compelled into its course incidents, interests, individualities, which I had not known lay near, and it specialized and amplified at points which I had not always meant to touch, though I should not like to intimate anything mystical in the fact. It became, to my thinking, the most vital of my fictions, through my quickened interest in the life about me, at a moment of great psychological import. We had passed through a period of strong emotioning in the direction of the humaner economics, if I may phrase it so; the rich seemed not so much to despise the poor, the poor did not so hopelessly repine.
-
-===Chinese===
-
-下面这个故事，是我结束了在剑桥和波士顿的四分之一个世纪、于1889年开始纽约生活之后结出的第一批果实；我在虚构这位假想的文学冒险家的经历时，用的正是我自己迁入这座商业都会的过渡体验。这个人物，连同他的妻子，我在另外六到八个故事里用过；在《他们的新婚之旅》里，就那单薄的小故事所能承受的限度而言，我尽量让他们当了男女主角。在我离开寄居的新英格兰——在那儿我同许多想象中的朋友处得如同在家——冒险出走之际，我觉得请这几位旧识作伴再自然不过；可他们的伴，不是一请就请得来的。当我按照《他们的新婚之旅》的老例，管他们叫巴兹尔和伊莎贝尔时，他们却不肯拿出我要的刚入中年那种神态来应我。他们执拗地——简直说得上木然地——依旧是那部罗曼司里的年轻新人，不见有一点新的作为的指望。直到我试着改称他们为马奇和马奇太太，他们才在我手下动起来，来了新的劲头，着手去干派给他们的活计，像是两个岁数早已不止第二青春的人。
-我请他们登场的那幅场景，铺在我到此为止容许自己动用的最大画布上；《新财富的危害》虽不是我赶着印刷机写成的第一部小说，却是第一部自己从容定下自己尺度的小说。动笔时总体设计早已成竹在胸，可随着它推进，它把一些我原不知道近在咫尺的事件、兴味、人物强行揽入自己的行程，在一些我本不总打算触碰的地方细化铺展开来；不过我不愿就此暗示什么玄妙。由于我对身周的生活兴趣正浓，又赶上一个入心极重的时刻，它便成了我的小说中——按我的想法——最有生命力的一部。我们刚经历过一个朝向更人道的经济学的强烈抒情期，倘许我这样措辞；富人似乎不那么鄙薄穷人了，穷人也不那么绝望地哀叹了。
-
-===Original===
-
-The solution of the riddle of the painful earth through the dreams of Henry George, through the dreams of Edward Bellamy, through the dreams of all the generous visionaries of the past, seemed not impossibly far off. That shedding of blood which is for the remission of sins had been symbolized by the bombs and scaffolds of Chicago, and the hearts of those who felt the wrongs bound up with our rights, the slavery implicated in our liberty, were thrilling with griefs and hopes hitherto strange to the average American breast. Opportunely for me there was a great streetcar strike in New York, and the story began to find its way to issues nobler and larger than those of the love-affairs common to fiction. I was in my fifty-second year when I took it up, and in the prime, such as it was, of my powers. The scene which I had chosen appealed prodigiously to me, and the action passed as nearly without my conscious agency as I ever allow myself to think such things happen.
-The opening chapters were written in a fine, old-fashioned apartment house which had once been a family house, and in an uppermost room of which I could look from my work across the trees of the little park in Stuyvesant Square to the towers of St. George’s Church. Then later in the spring of 1889 the unfinished novel was carried to a country house on the Belmont border of Cambridge. There I must have written very rapidly to have pressed it to conclusion before the summer ended. It came, indeed, so easily from the pen that I had the misgiving which I always have of things which do not cost me great trouble.
-There is nothing in the book with which I amused myself more than the house-hunting of the Marches when they were placing themselves in New York; and if the contemporary reader should turn for instruction to the pages in which their experience is detailed I assure him that he may trust their fidelity and accuracy in the article of New York housing as it was early in the last decade of the last century: I mean, the housing of people of such moderate means as the Marches. In my zeal for truth I did not distinguish between reality and actuality in this or other matters﻿—that is, one was as precious to me as the other. But the types here portrayed are as true as ever they were, though the world in which they were finding their habitat is wonderfully, almost incredibly different.
-
-===Chinese===
-
-通过亨利·乔治的梦想，通过爱德华·贝拉米的梦想，通过往昔一切慷慨的梦想家的梦想，苦难尘世之谜的解答，似乎并非遥不可及。那为赦罪而流的血，已由芝加哥的炸弹和绞架作了预表；那些感到我们的权利里捆绑着不义、我们的自由里牵连着奴役的人，他们的心正为至今美国人的寻常胸怀所陌生的悲苦与希望而震颤。凑巧得很，纽约正爆发一场大规模街车罢工，故事便开始走向比言情小说惯见的情爱纠葛更高贵、更宏大的结局。我提笔时五十一岁，正当年力——就算它当得——的盛期。我选的场景极大地打动了我，情节的展开几乎不经我的有意识摆布——我平素只肯容许自己相信事情竟会这样。
-开头的几章，写在一座精美的老式公寓楼里——那楼原是一座独户宅邸——在最高的一间屋里，我从案头抬眼，越过斯图伊弗森特广场小公园的树梢，望得见圣乔治教堂的塔楼。后来，1889年春，未完的小说稿搬到剑桥与贝尔蒙特交界处的一座乡宅。在那儿我必定写得飞快，才能赶在夏末之前把它逼出个结局。它从笔下涌出来竟如此容易，以至我生出我一向会生的疑心：凡不怎么叫我吃苦的东西，总靠不住。
-书中再没有哪部分比马奇夫妇安家纽约时找房子的那几章更叫我自娱的了；倘若当代的读者想去那几页详载他们经历的地方讨一点指点，我敢向他保证，就上世纪九十年代初纽约的居住情形而论——我是说马奇夫妇这种中等家底的人家的居住——那几页的可靠与翔实尽可放心。我出于求真的热忱，在这件事和别的事情上并不分辨现实与实况——就是说，此一桩同彼一桩在我同样珍贵。可是书中描写的那些典型，至今仍同当年一样真实，虽然他们当年赖以安身的那个世界，已经变得惊人地、几乎难以置信地不同。
-
-===Original===
-
-Yet it is not wholly different, for a young literary pair now adventuring in New York might easily parallel the experience of the Marches with their own, if not for so little money; many phases of New York housing are better, but all are dearer. Other aspects of the material city have undergone a transformation much more wonderful. I find that in my book its population is once modestly spoken of as two millions, but now in twenty years it is twice as great, and the grandeur as well as grandiosity of its forms is doubly apparent. The transitional public that then moped about in mildly tinkling horsecars is now hurried back and forth in clanging trolleys, in honking and whirring motors; the Elevated road which was the last word of speed is undermined by the Subway, shooting its swift shuttles through the subterranean woof of the city’s haste. From these feet let the witness infer our whole massive Hercules, a bulk that sprawls and stretches beyond the rivers through the tunnels piercing their beds and that towers into the skies with innumerable tops﻿—a Hercules blent of Briareus and Cerberus, but not so bad a monster as it seemed then to threaten becoming.
-Certain hopes of truer and better conditions on which my heart was fixed twenty years ago are not less dear, and they are by no means touched with despair, though they have not yet found the fulfilment which I would then have prophesied for them. Events have not wholly played them false; events have not halted, though they have marched with a slowness that might affect a younger observer as marking time. They who were then mindful of the poor have not forgotten them, and what is better the poor have not often forgotten themselves in violences such as offered me the material of tragedy and pathos in my story. In my quality of artist I could not regret these, and I gratefully realize that they offered me the opportunity of a more strenuous action, a more impressive catastrophe than I could have achieved without them. They tended to give the whole fable dignity and doubtless made for its success as a book.
-
-===Chinese===
-
-然而也不全然不同；如今到纽约闯荡的一对文学小夫妇，花不了马奇夫妇那么少的钱也罢，是不难拿自己的经历同他们的经历一一对照的；纽约居住的许多方面好了，可样样都贵了。物质的城市在别的方面的变化更为奇妙。我发现我的书里有一次谦逊地说它的人口是两百万，如今过了二十年，人口翻了一番，它形态的宏伟与浮夸也加了一倍地显眼。当年在那丁冬轻响的街车里闷坐的过渡期公众，如今被铛铛作响的电车、叭叭轰鸣、嗡嗡飞旋的汽车载来载去；当年作为速度的极限的高架铁路，如今被地铁掘到了脚下，地铁把飞快的梭子射过城市匆忙的地底织机。从这一双脚，见证人尽可推知我们整座巨大的赫拉克勒斯：一副庞大的身躯，穿过凿入河床的隧道向两河之外伸展蔓延，又带着数不清的头颅高耸入云——一位布里阿瑞俄斯与刻耳柏洛斯合体的赫拉克勒斯，却不像当年它威胁着要变成的那副怪物模样那么糟。
-二十年前任我心思系之的对更真实、更美好的境况的某些希望，如今一样亲；它们绝没有沾上绝望，虽然还不曾得到我当年会替它们预言的实现。事态没有全然辜负它们；事态没有停步，虽然行进得那样慢，慢得足以叫年轻些的观察者以为是原地踏步。当年顾念穷人的人不曾忘记他们；更好的是，穷人也绝少再像在我故事里供给了我悲剧与哀感的素材的那种暴行里忘乎所以。以我艺术家的身份，我不能惋惜这些；我感激地意识到，它们供给了我一个更紧张的动作、一个更震撼的灾变，没有它们我便无由达成。它们给了整个寓言以尊严，无疑也促成了它作为一本书的成功。
-
-===Original===
-
-As a serial it had crept a sluggish course before a public apparently so unmindful of it that no rumor of its acceptance or rejection reached the writer during the half year of its publication; but it rose in book form from that failure and stood upon its feet and went its way to greater favor than any book of his had yet enjoyed. I hope that my recognition of the fact will not seem like boasting, but that the reader will regard it as a special confidence from the author and will let it go no farther.
-Kittery Point, Maine, July, 1909.
-
-===Chinese===
-
-作为连载，它在显然全不理会的公众面前拖着迟缓的进程爬行，刊出的半年里，作者连一句它被接受或被拒斥的传闻也没听到；可是化成书，它从那场失败里站起身来，站立起来，走上了比他此前任何一本书都更得人心的路。我希望，我对这个事实的认识不至于像自夸；但愿读者把它看作作者的一次特别的知心话，别往外传。
-缅因州基特里角，1909年7月。
-
-### I / 一
-===Original===
-
-“Now, you think this thing over, March, and let me know the last of next week,” said Fulkerson. He got up from the chair which he had been sitting astride, with his face to its back, and tilting toward March on its hind-legs, and came and rapped upon his table with his thin bamboo stick. “What you want to do is to get out of the insurance business, anyway. You acknowledge that yourself. You never liked it, and now it makes you sick; in other words, it’s killing you. You ain’t an insurance man by nature. You’re a natural-born literary man, and you’ve been going against the grain. Now, I offer you a chance to go with the grain. I don’t say you’re going to make your everlasting fortune, but I’ll give you a living salary, and if the thing succeeds you’ll share in its success. We’ll all share in its success. That’s the beauty of it. I tell you, March, this is the greatest idea that has been struck since”﻿—Fulkerson stopped and searched his mind for a fit image﻿—“since the creation of man.”
-He put his leg up over the corner of March’s table and gave himself a sharp cut on the thigh, and leaned forward to get the full effect of his words upon his listener.
-March had his hands clasped together behind his head, and he took one of them down long enough to put his inkstand and mucilage-bottle out of Fulkerson’s way. After many years’ experiment of a mustache and whiskers, he now wore his grizzled beard full, but cropped close; it gave him a certain grimness, corrected by the gentleness of his eyes.
-“Some people don’t think much of the creation of man nowadays. Why stop at that? Why not say since the morning stars sang together?”
-“No, sir; no, sir! I don’t want to claim too much, and I draw the line at the creation of man. I’m satisfied with that. But if you want to ring the morning stars into the prospectus all right; I won’t go back on you.”
-“But I don’t understand why you’ve set your mind on *me*,” March said. “I haven’t had any magazine experience, you know that; and I haven’t seriously attempted to do anything in literature since I was married. I gave up smoking and the Muse together. I suppose I could still manage a cigar, but I don’t believe I could﻿—”
-“Muse worth a cent.” Fulkerson took the thought out of his mouth and put it into his own words. “I know. Well, I don’t want you to.
-
-===Chinese===
-
-“这个事你好好想想，马奇，下周末以前给我个信儿，”富尔克森说。他从椅子上站起来——他一直跨坐在那椅子上，脸对着椅背，两条后椅腿翘着朝马奇倾过来——走到马奇桌前，拿他那根细竹手杖寫寫敲了敲桌面。“反正你想做的就是摆脱保险这一行。这你自己也认了。你从来就不喜欢它，如今它叫你恶心；换句话说，它正在要你的命。你天生不是个保险人。你是个天生的文人，一直逆着纹理活。如今我给你一个顺着纹理活的机会。我不说你能发大财，可我给你一份过得去的薪水，这事情要是成了，好处有你一份。好处大家有份。妙就妙在这儿。我告诉你，马奇，这是——”富尔克森停住，在脑子里搜罗一个贴切的比方——“自开天辟地造人以来最伟大的点子。”
-他把一条腿翘到马奇桌角上，往自己大腿上狠狠抽了一记，又朝前倾着身子，好叫他这番话对听的人发挥十足的效力。
-马奇双手交叠垫在脑后，腾出一只手来，把墨水瓶和胶水瓶挪到富尔克森够不着的地方。他留入字胡和连鬓胡试了许多年，如今全蓄了花白的络腮胡，剪得短短的；这给他平添几分威严，又被他那双眼睛的温和冲淡了。
-“如今有些人对开天辟地造人可不大瞧得上。何必打那儿打住？何不说自‘晨星一同歌唱’以来？”
-“不，先生；不，先生！我不想把牛皮吹破，造人就是我的底线。我就满足于此。可你要是把晨星也拉进招股章程，请便；我不拆你的台。”
-“可我不明白，你为什么偏偏看中*我*，”马奇说。“我没有办杂志的经验，这你知道；结了婚以后，我认真说就没在文学上试过什么身手。烟和缪斯我是同时戒的。雪茄我想还对付得了，缪斯嘛——我不信我还能——”
-“值一个大子儿的缪斯。”富尔克森把他的话头接了过去，用自己嘴里的话说完。“我知道。喏，我不要你——”
-
-===Original===
-
-I don’t care if you never write a line for the thing, though you needn’t reject anything of yours, if it happens to be good, on that account. And I don’t want much experience in my editor; rather not have it. You told me, didn’t you, that you used to do some newspaper work before you settled down?”
-“Yes; I thought my lines were permanently cast in those places once. It was more an accident than anything else that I got into the insurance business. I suppose I secretly hoped that if I made my living by something utterly different, I could come more freshly to literature proper in my leisure.”
-“I see; and you found the insurance business too many for you. Well, anyway, you’ve always had a hankering for the inkpots; and the fact that you first gave me the idea of this thing shows that you’ve done more or less thinking about magazines.”
-“Yes﻿—less.”
-“Well, all right. Now don’t you be troubled. I know what I want, generally speaking, and in this particular instance I want *you*. I might get a man of more experience, but I should probably get a man of more prejudice and self-conceit along with him, and a man with a following of the literary hangers-on that are sure to get round an editor sooner or later. I want to start fair, and I’ve found out in the syndicate business all the men that are worth having. But they know me, and they don’t know you, and that’s where we shall have the pull on them. They won’t be able to work the thing. Don’t you be anxious about the experience. I’ve got experience enough of my own to run a dozen editors. What I want is an editor who has taste, and you’ve got it; and conscience, and you’ve got it; and horse sense, and you’ve got that. And I like you because you’re a Western man, and I’m another. I do cotton to a Western man when I find him off East here, holding his own with the best of ’em, and showing ’em that he’s just as much civilized as they are. We both know what it is to have our bright home in the setting sun; heigh?”
-“I think we Western men who’ve come East are apt to take ourselves a little too objectively and to feel ourselves rather more representative than we need,” March remarked.
-Fulkerson was delighted. “You’ve hit it! We do! We are!”
-“And as for holding my own, I’m not very proud of what I’ve done in that way; it’s been very little to hold.
-
-===Chinese===
-
-那东西你一行不写我也不在乎，虽说你自己碰巧写出好东西来，也别因为这个就往外推。我这位主编，经验多也不要——宁可少些。你从前跟我说过，你安顿下来之前，做过一阵报馆的事？”
-“做过；我一度以为我这一辈子就钉死在那行了。进保险这行，多半是阴差阳错。我大概私下里指望：靠一门截然不同的营生吃饭，闲暇时回到纯粹的文学，能来得更新鲜些。”
-“我明白；结果你发现保险这行应付不来。呃，反正你这心里一直惦着墨水瓶；头一回是你自己叫我起的这个念头，可见你对杂志多少也动过脑子。”
-“是啊——多少‘少’些。”
-“好，这就对了。你甭犯愁。我要什么，大体上心里有数；眼下这一桩，我要的就是*你*。经验多的人我也许找得着，可多半连人带回来一大堆成见和自满，还带回一群文人清客——这路人早晚要围上编辑的。我要从头清清白白起家；办稿件联合社这些年，值得要的人我全摸清了。可他们认得我，不认得你——咱们就这儿占他们的上风。他们没处使绊子。经验的事你甭操心。我自己的经验，够摆布一打编辑还富余。我要的是一位有鉴赏力的编辑，你有；有良心的编辑，你有；还有有常识的编辑，你也有。再说我喜欢你，因为你是西部人，我也是。在东部这儿碰上个西部人，同顶儿尖儿的人物平起平坐，叫他们瞧瞧他同他们一样文明，我打心眼里亲。咱们俩都知道，落日那边有个亮堂堂的家；是不？”
-“我看咱们这些来东部的西部人，容易把自己看得太客观了些，觉得自己比需要的还要更代表点什么，”马奇说。
-富尔克森乐坏了。“你说着了！咱们就是！咱们就是！”
-“说到平起平坐，我对自己那方面的成绩并不得意；拢共也没什么可守的。
-
-===Original===
-
-But I know what you mean, Fulkerson, and I’ve felt the same thing myself; it warmed me toward you when we first met. I can’t help suffusing a little to any man when I hear that he was born on the other side of the Alleghanies. It’s perfectly stupid. I despise the same thing when I see it in Boston people.”
-Fulkerson pulled first one of his blond whiskers and then the other, and twisted the end of each into a point, which he left to untwine itself. He fixed March with his little eyes, which had a curious innocence in their cunning, and tapped the desk immediately in front of him. “What I like about you is that you’re broad in your sympathies. The first time I saw you, that night on the Quebec boat, I said to myself: ‘There’s a man I want to know. There’s a human being.’ I was a little afraid of Mrs. March and the children, but I felt at home with you﻿—thoroughly domesticated﻿—before I passed a word with you; and when you spoke first, and opened up with a joke over that fellow’s tableful of light literature and Indian moccasins and birch-bark toy canoes and stereoscopic views, I knew that we were brothers﻿—spiritual twins. I recognized the Western style of fun, and I thought, when you said you were from Boston, that it was some of the same. But I see now that its being a cold fact, as far as the last fifteen or twenty years count, is just so much gain. You know both sections, and you can make this thing go, from ocean to ocean.”
-“We might ring that into the prospectus, too,” March suggested, with a smile. “You might call the thing *From Sea to Sea*. By the way, what are you going to call it?”
-“I haven’t decided yet; that’s one of the things I wanted to talk with you about. I *had* thought of *The Syndicate*; but it sounds kind of dry, and doesn’t seem to cover the ground exactly. I should like something that would express the cooperative character of the thing, but I don’t know as I can get it.”
-“Might call it *The Mutual*.”
-“They’d think it was an insurance paper. No, that won’t do. But *Mutual* comes pretty near the idea. If we could get something like that, it would pique curiosity; and then if we could get paragraphs afloat explaining that the contributors were to be paid according to the sales, it would be a first-rate ad.”
-He bent a wide, anxious, inquiring smile upon March, who suggested, lazily: “You might call it *The Round-Robin*.
-
-===Chinese===
-
-可你的意思我懂，富尔克森，我自己也有同感；咱们头回见面，就为这个我对你热了心。听见谁生在阿勒格尼山那边，我就不由得对他热三分。蠢透了。这种做派我瞧在波士顿人身上，就噘之以鼻。”
-富尔克森先捻捻左边那縷金黄络腮胡，又捻捻右边，把每縷梢头捻成个尖，捻完撒手任它们自己散开。他那双小眼睛——狡黠里透着一种古怪的天真——直盯着马奇，手指寫寫敲着面前的书桌。“我喜欢你，就喜欢你兴味宽。头一回见你，那晚在去魁北克的船上，我就对自己说：‘这人我想结交。这是个真人。’马奇太太和孩子们我有点怵，可同你呢，一句话没说就觉得到家了——彻底自家人了；等你先开了口，冲着那家伙一桌子通俗读物、印第安鹿皮鞋、桦皮玩具小船和立体镜画片说起笑话来，我就知道咱们是弟兄——心灵上的孪生。我认出了西部式的玩笑路数；当时你说你是波士顿人，我还当那是同一路数。可如今我算明白了：那是个冷冰冰的事实——单算过去十五到二十年——这只有赚头。两个地域你都懂，这桩事你就能办得开，从这边大洋到那边大洋。”
-“这个也可以写进招股章程，”马奇含笑提议。“杂志干脆叫《从海到海》。对了，你打算叫它什么？”
-“还没定；这正是我要同你商量的事之一。我*本来*想过《联合社》；可听着有点干巴巴，罩不住全盘。我想要个能点出这桩事业合作性质的词儿，就是不知道逮不逮得着。”
-“可以叫《互助》。”
-“人家当是保险业的报纸。不行，这个不成。不过‘互助’倒离意思不远。要是能弄着这么个词儿，能勾人的好奇心；再放些小消息出去，说明撰稿人按销量分红，那就是头等的广告。”
-他朝马奇堆起一个咧到耳根的、急切的、探询的笑，马奇懒懒地出主意：“可以叫《联名信》嘛。
-
-===Original===
-
-That would express the central idea of irresponsibility. As I understand, everybody is to share the profits and be exempt from the losses. Or, if I’m wrong, and the reverse is true, you might call it *The Army of Martyrs*. Come, that sounds attractive, Fulkerson! Or what do you think of *The Fifth Wheel*? That would forestall the criticism that there are too many literary periodicals already. Or, if you want to put forward the idea of complete independence, you could call it *The Free Lance*; or﻿—”
-“Or The *Hog on Ice*﻿—either stand up or fall down, you know,” Fulkerson broke in coarsely. “But we’ll leave the name of the magazine till we get the editor. I see the poison’s beginning to work in you, March; and if I had time I’d leave the result to time. But I haven’t. I’ve got to know inside of the next week. To come down to business with you, March, I shan’t start this thing unless I can get you to take hold of it.”
-He seemed to expect some acknowledgment, and March said, “Well, that’s very nice of you, Fulkerson.”
-“No, sir; no, sir! I’ve always liked you and wanted you ever since we met that first night. I had this thing inchoately in my mind then, when I was telling you about the newspaper syndicate business﻿—beautiful vision of a lot of literary fellows breaking loose from the bondage of publishers and playing it alone﻿—”
-“You might call it *The Lone Hand*; that would be attractive,” March interrupted. “The whole West would know what you meant.”
-Fulkerson was talking seriously, and March was listening seriously; but they both broke off and laughed. Fulkerson got down off the table and made some turns about the room. It was growing late; the October sun had left the top of the tall windows; it was still clear day, but it would soon be twilight; they had been talking a long time. Fulkerson came and stood with his little feet wide apart, and bent his little lean, square face on March. “See here! How much do you get out of this thing here, anyway?”
-“The insurance business?” March hesitated a moment and then said, with a certain effort of reserve, “At present about three thousand.” He looked up at Fulkerson with a glance, as if he had a mind to enlarge upon the fact, and then dropped his eyes without saying more.
-Whether Fulkerson had not thought it so much or not, he said: “Well, I’ll give you thirty-five hundred. Come! And your chances in the success.”
-
-===Chinese===
-
-这能把‘谁也不担责任’这个核心意思点出来。据我理解，人人共享利润、豁免亏损。要不，是我说反了，实情倒个个儿，那就叫《烈士大军》。来，这个听着叫人心动，富尔克森！或者《第五个轮子》如何？先把‘文学期刊已经太多’的批评堵在头里。要是想标榜彻底独立，可以叫《自由佣兵》；或者——”
-“或者《冰上的猪》——要么站起来，要么滑下去，你懂的，”富尔克森粗声打断。“不过杂志的名字，等编辑到手再说。我看毒汁在你身上起效了，马奇；要是我有工夫，我就把结果交给时间。可我没有。下一个礼拜之内就得有准信。跟你摊开了说，马奇，你不来掌这个舵，我这桩事就不办。”
-他像是等一句领情的话，马奇便说：“呃，你太抬举我了，富尔克森。”
-“不，先生；不，先生！打头天晚上见面起，我就一直喜欢你，一直想要你。那时这桩事在我脑子里已有个雏形，就是我跟你讲报纸稿件联合社那会儿——一大群文人挣脱出版商的枷锁、单干的美丽幻象——”
-“可以叫《孤掌》；这个招人，”马奇插嘴。“整个西部都懂你的意思。”
-富尔克森说得正经，马奇听得正经；两人却又都断了话头，笑起来。富尔克森从桌上下来，在屋里转了几圈。天渐渐晚了；十月的太阳已经离开高窗的窗顶；天色还明明亮亮，可眼看就要黄昏；他们已经谈了好久。富尔克森走过来，两只小脚叉得开开的站着，把那张瘦小的方脸朝马奇低下来。“我说！你在这儿这摊子，一年到底进多少？”
-“保险这行？”马奇迟疑了一下，带着几分矜持说：“眼下大约三千。”他抬眼瞥了富尔克森一下，像是有心把这话说详细些，随即又垂下眼皮，不再多说。
-富尔克森不论原本觉得多不多，只说：“呃，我给你三千五。来！外加你成功里头的份子。”
-
-===Original===
-
-“We won’t count the chances in the success. And I don’t believe thirty-five hundred would go any further in New York than three thousand in Boston.”
-“But you don’t live on three thousand here?”
-“No; my wife has a little property.”
-“Well, she won’t lose the income if you go to New York. I suppose you pay ten or twelve hundred a year for your house here. You can get plenty of flats in New York for the same money; and I understand you can get all sorts of provisions for less than you pay now﻿—three or four cents on the pound. Come!”
-This was by no means the first talk they had had about the matter; every three or four months during the past two years the syndicate man had dropped in upon March to air the scheme and to get his impressions of it. This had happened so often that it had come to be a sort of joke between them. But now Fulkerson clearly meant business, and March had a struggle to maintain himself in a firm poise of refusal.
-“I dare say it wouldn’t﻿—or it needn’t﻿—cost so very much more, but I don’t want to go to New York; or my wife doesn’t. It’s the same thing.”
-“A good deal samer,” Fulkerson admitted.
-March did not quite like his candor, and he went on with dignity. “It’s very natural she shouldn’t. She has always lived in Boston; she’s attached to the place. Now, if you were going to start *The Fifth Wheel* in Boston﻿—”
-Fulkerson slowly and sadly shook his head, but decidedly. “Wouldn’t do. You might as well say St. Louis or Cincinnati. There’s only one city that belongs to the whole country, and that’s New York.”
-“Yes, I know,” sighed March; “and Boston belongs to the Bostonians, but they like you to make yourself at home while you’re visiting.”
-“If you’ll agree to make phrases like that, right along, and get them into *The Round-Robin* somehow, I’ll say four thousand,” said Fulkerson. “You think it over now, March. You *talk* it over with Mrs. March; I know you will, anyway; and I might as well make a virtue of advising you to do it. Tell her I advised you to do it, and you let me know before next Saturday what you’ve decided.”
-March shut down the rolling top of his desk in the corner of the room, and walked Fulkerson out before him.
-
-===Chinese===
-
-“成功的份子我们不算数。再说三千五在纽约，我不信比三千在波士顿经花。”
-“可你们也不是靠三千过活吧？”
-“不；我太太有点产业。”
-“呃，你去了纽约，她那份进项也丢不了。我料你这儿这房子一年得一千一二。同样的钱，纽约的公寓有的是；吃的嘛，我了解，样样比你这儿便宜——一磅便宜三四分。来！”
-这远不是他们头一回谈这件事；过去两年里，每隔三四个月，这位联合社人就上马奇这儿来一趟，把方案吹一遍，听听他的观感。来的次数多了，两人中间成了个玩笑。可这回富尔克森是当真的，马奇得较着劲才守得住一副回绝的定力。
-“我谅想多花不了——也不必多花——多少钱，可我不想去纽约；或者是我太太不想去。一回事。”
-“简直更是一回事，”富尔克森承认。
-马奇不大爱听他这份直率，端着架子往下说：“她不想去，很自然。她一向住在波士顿；她恋这个地方。你要是在波士顿办《第五个轮子》——”
-富尔克森缓缓地、怏怏地、却斩钉截铁地摇头。“不中。你还不如说圣路易斯或者辛辛那提。属于全美国的城市只有一座，就是纽约。”
-“是，我知道，”马奇叹道；“波士顿是波士顿人的，可你去作客，他们倒喜欢你宾至如归。”
-“你要肯一直造这样的句子，还想方设法塞进《联名信》，我就出四千，”富尔克森说。“你现在想想，马奇。同马奇太太*商量商量*；我知道你横竖要商量的；不如落个人情，劝你去商量。就说这是我劝的，下星期六以前把你们的定夺告诉我。”
-马奇按下屋角书桌的卷盖，送富尔克森出去。
-
-===Original===
-
-It was so late that the last of the chore-women who washed down the marble halls and stairs of the great building had wrung out her floor-cloth and departed, leaving spotless stone and a clean, damp smell in the darkening corridors behind her.
-“Couldn’t offer you such swell quarters in New York, March,” Fulkerson said, as he went tack-tacking down the steps with his small boot-heels. “But I’ve got my eye on a little house round in West Eleventh Street that I’m going to fit up for my bachelor’s hall in the third story, and adapt for *The Lone Hand* in the first and second, if this thing goes through; and I guess we’ll be pretty comfortable. It’s right on the Sand Strip﻿—no malaria of *any* kind.”
-“I don’t know that I’m going to share its salubrity with you yet,” March sighed, in an obvious travail which gave Fulkerson hopes.
-“Oh yes, you are,” he coaxed. “Now, you talk it over with your wife. You give her a fair, unprejudiced chance at the thing on its merits, and I’m very much mistaken in Mrs. March if she doesn’t tell you to go in and win. We’re bound to win!”
-They stood on the outside steps of the vast edifice beetling like a granite crag above them, with the stone groups of an allegory of life-insurance foreshortened in the bas-relief overhead. March absently lifted his eyes to it. It was suddenly strange after so many years’ familiarity, and so was the well-known street in its Saturday-evening solitude. He asked himself, with prophetic homesickness, if it were an omen of what was to be. But he only said, musingly: “A fortnightly. You know that didn’t work in England. *The Fortnightly* is published once a month now.”
-“It works in France,” Fulkerson retorted. “The *Revue des Deux Mondes* is still published twice a month. I guess we can make it work in America﻿—with illustrations.”
-“Going to have illustrations?”
-“My dear boy! What are you giving me? Do I look like the sort of lunatic who would start a thing in the twilight of the nineteenth century *without* illustrations? *Come* off!”
-“Ah, that complicates it! I don’t know anything about art.” March’s look of discouragement confessed the hold the scheme had taken upon him.
-“I don’t want you to!” Fulkerson retorted. “Don’t you suppose I shall have an art man?”
-“And will they﻿—the artists﻿—work at a reduced rate, too, like the writers, with the hopes of a share in the success?”
-“Of course they will!
-
-===Chinese===
-
-天已这么晚，大楼里擦洗大理石门厅和楼梯的打杂女工，最后一个也拧干抹布走了，在渐暗的走廊里留下一色的洁净和一股清爽的湿气。
-“在纽约我可提供不了这么气派的办公室，马奇，”富尔克森说，小鞋跟寫寫地敲着台阶往下走。“不过西十一街拐角上一座小房子，我盯上了，打算三楼拾掇出我的单身汉据点，一楼二楼布置给《孤掌》，这事要是成的话；咱们会住得挺舒坦。正坐在沙带上——什么瘴气都没有。”
-“我还没说要同你共享那块宝地的卫生呢，”马奇叹道，那副显而易见的临盆之苦给了富尔克森指望。
-“哦，你会的，”他哄道。“回头你同太太好好谈谈。你把这事好处坏处原原本本、不带偏见摆给她，我对马奇太太要是没看走眼，她准叫你放手去赢。咱们赢定了！”
-两人站在大厦外宽大的台阶上；大厦像一方花岗岩峭壁在他们头顶突兀耸峙，头顶的浮雕上，一组人寿保险的寓言石像被透视得变了形。马奇恍恍惚惚抬起眼看。相识多年之后，它忽然变得陌生起来；那条熟悉的街，在星期六黄昏的寂寥里也一样陌生。他带着预兆性的乡愁问自己：这是不是将来的兆头。可他只喃喃说：“半月刊。你知道那在英国没办成。《双周评论》如今一个月才出一回。”
-“在法国办得成，”富尔克森反驳。“《两世界评论》如今还是半月一出。我料咱们在美国也办得成——带插图。”
-“打算带插图？”
-“老兄！你把我当什么人？你看我像那种疯子吗——十九世纪的暮色里办刊物不带插图？醒醒吧！”
-“啊，这就复杂了！艺术我可一窍不通。”马奇那副丧气相，招认了这套方案在他身上已经扎了多深的根。
-“我用不着你懂！”富尔克森回敬。“你当我不会请一位美术先生？”
-“那么他们——画家们——也肯降格受酬，跟作家一样，指望成功里分红？”
-“当然肯！
-
-===Original===
-
-And if I want any particular man, for a card, I’ll pay him big money besides. But I can get plenty of first-rate sketches on my own terms. You’ll see! They’ll *pour* in!”
-“Look here, Fulkerson,” said March, “you’d better call this fortnightly of yours *The Madness of the Half-Moon*; or *Bedlam Broke Loose* wouldn’t be bad! Why do you throw away all your hard earnings on such a crazy venture? Don’t do it!” The kindness which March had always felt, in spite of his wife’s first misgivings and reservations, for the merry, hopeful, slangy, energetic little creature trembled in his voice. They had both formed a friendship for Fulkerson during the week they were together in Quebec. When he was not working the newspapers there, he went about with them over the familiar ground they were showing their children, and was simply grateful for the chance, as well as very entertaining about it all. The children liked him, too; when they got the clue to his intention, and found that he was not quite serious in many of the things he said, they thought he was great fun. They were always glad when their father brought him home on the occasion of Fulkerson’s visits to Boston; and Mrs. March, though of a charier hospitality, welcomed Fulkerson with a grateful sense of his admiration for her husband. He had a way of treating March with deference, as an older and abler man, and of qualifying the freedom he used toward everyone with an implication that March tolerated it voluntarily, which she thought very sweet and even refined.
-“Ah, *now* you’re talking like a man and a brother,” said Fulkerson. “Why, March, old man, do you suppose I’d come on here and try to talk you into this thing if I wasn’t morally, if I wasn’t perfectly, *sure* of success? There isn’t any if or and about it. I know my ground, every inch; and I don’t stand alone on it,” he added, with a significance which did not escape March. “When you’ve made up your mind I can give you the proof; but I’m not at liberty now to say anything more. I tell you it’s going to be a triumphal march from the word go, with coffee and lemonade for the procession along the whole line. All you’ve got to do is to fall in.” He stretched out his hand to March. “You let me know as soon as you can.”
-March deferred taking his hand till he could ask, “Where are you going?”
-“Parker House. Take the eleven for New York tonight.”
-
-===Chinese===
-
-我要点哪位特别的人物当招牌，我还额外出大价钱。可头等的速写，凭我开的价有的是。你瞧着！管保*哗哗*地来！”
-“我说，富尔克森，”马奇道，“你这份半月刊，最好叫《半月癨》；要么《疯人院大暴动》也不赖！你何苦把辛苦攒下的家底全押在这么个发疯的买卖上？别干！”尽管妻子起先满腹狐疑、诸多保留，马奇对这快活的、满怀希望的、满嘴行话的、精力充沛的小个子人物素来怀着的好意，此刻在他声音里发颤。在魁北克同处的那一个礼拜，他们夫妇俩都同富尔克森结下了友谊。他不在那儿钻营报馆的时候，就陪着他们重游他们领孩子们看熟的旧地，光是有这个机会他就领情不尽，一路上还妙语不断。孩子们也喜欢他；摸清了他的路数、发现他许多话不当真之后，孩子们觉得他好玩极了。富尔克森每回上波士顿，父亲把他领回家来，孩子们总是欢喜；马奇太太虽然待客矜持些，可富尔克森敬重她丈夫，她也带着感激欢迎他。他对马奇总有一副敬重的样子，当他是个年长而更能干的人；他待谁都随便，可这随便里带着一层意思：是马奇自愿容他如此。她觉得这一点很可爱，简直雅致。
-“啊，*这*才像句爷们儿、弟兄的话，”富尔克森说。“嗐，马奇老兄，你当我若不是从道义上、若不是十拿九稳地*认定*能成，会大老远跑来劝你入伙？这里头没有什么如果和但是。这块地我每一寸都踩实了；而且我不是一个人站在上面，”他添了一句，那话里的分量马奇没有漏过。“等你拿定了主意，我把凭证给你；眼下我不便多说。我告诉你，从起跑那一刻起，这就是一场得胜大游行，沿路全程给游行队伍备着咖啡和柠檬水。你只管入列。”他朝马奇伸出手来。“你尽早给我个信儿。”
-马奇把手悬着没接，先问：“你上哪儿去？”
-“帕克旅馆。赶十一点的火车回纽约。”
-
-===Original===
-
-“I thought I might walk your way.” March looked at his watch. “But I shouldn’t have time. Goodbye!”
-He now let Fulkerson have his hand, and they exchanged a cordial pressure. Fulkerson started away at a quick, light pace. Half a block off he stopped, turned round, and, seeing March still standing where he had left him, he called back, joyously, “I’ve got the name!”
-“What?”
-“*Every Other Week*.”
-“It isn’t bad.”
-“Ta-ta!”
-
-===Chinese===
-
-“我本想陪你走一段。”马奇看看表。“可来不及了。再见！”
-他这才把手给富尔克森，两人热热地一握。富尔克森迈开轻快的碎步走了。走出半条街，他停住，回过头，见马奇还站在他撇下他的地方，便欢天喜地地喊回来：“名字有了！”
-“什么？”
-“*《隔周刊》*。”
-“不赖。”
-“回见！”
-
-### II / 二
-===Original===
-
-All the way up to the South End March mentally prolonged his talk with Fulkerson, and at his door in Nankeen Square he closed the parley with a plump refusal to go to New York on any terms. His daughter Bella was lying in wait for him in the hall, and she threw her arms round his neck with the exuberance of her fourteen years and with something of the histrionic intention of her sex. He pressed on, with her clinging about him, to the library, and, in the glow of his decision against Fulkerson, kissed his wife, where she sat by the study lamp reading the *Transcript* through her first pair of eyeglasses: it was agreed in the family that she looked distinguished in them, or, at any rate, cultivated. She took them off to give him a glance of question, and their son Tom looked up from his book for a moment; he was in his last year at the high school, and was preparing for Harvard.
-“I didn’t get away from the office till half-past five,” March explained to his wife’s glance, “and then I walked. I suppose dinner’s waiting. I’m sorry, but I won’t do it anymore.”
-At table he tried to be gay with Bella, who babbled at him with a voluble pertness which her brother had often advised her parents to check in her, unless they wanted her to be universally despised.
-“Papa!” she shouted at last, “you’re not listening!”
-As soon as possible his wife told the children they might be excused. Then she asked, “What *is* it, Basil?”
-“What is what?” he retorted, with a specious brightness that did not avail.
-“What is on your mind?”
-“How do you know there’s anything?”
-“Your kissing me so when you came in, for one thing.”
-“Don’t I always kiss you when I come in?”
-“Not now. I suppose it isn’t necessary anymore. *Cela va sans baiser.*”
-“Yes, I guess it’s so; we get along without the symbolism now.” He stopped, but she knew that he had not finished.
-“Is it about your business? Have they done anything more?”
-“No; I’m still in the dark. I don’t know whether they mean to supplant me, or whether they ever did. But I wasn’t thinking about that. Fulkerson has been to see me again.”
-“Fulkerson?” She brightened at the name, and March smiled, too. “Why didn’t you bring him to dinner?”
-“I wanted to talk with you. Then you do like him?”
-“What has that got to do with it, Basil?”
-“Nothing! nothing! That is, he was boring away about that scheme of his again. He’s got it into definite shape at last.”
-
-===Chinese===
-
-去南端区的一路上，马奇在心里同富尔克森接着谈；到了南京广场家门口，这场谈判以他斩钉截铁的回绝收了尾：什么条件也不去纽约。女儿贝拉在过道里埋伏着他；她拔住他的脖子，带着十四岁小姑娘的欢腾，也带着她那个性别的一点戏剧腔。他挟着缠在身上的她一路进了书房，趁着回绝富尔克森的那股决断之勇，吻了妻子——她正坐在书房灯下，戴着她的第一副眼镜读《抄报》：家里公认她戴上眼镜气度不凡，至少算得有学问。她摘下眼镜，询问地看了他一眼；儿子汤姆从书本上抬头望了望；他念中学最后一年，正备考哈佛。
-“我五点半才离开办公室，”马奇对着妻子的眼色解释道，“然后一路走回来的。我料想晚饭等急了。对不住，往后再不了。”
-饭桌上他打起精神同贝拉逗笑；贝拉冲他叽叽喳喳，伶牙俐齿得不像话，她哥哥常劝父母管管她这毛病，除非想叫她人见人嫌。
-“爸爸！”她终于嚷起来，“你根本没在听！”
-他妻子赶紧找了个由头让孩子们退席。随后她问：“什么事，巴兹尔？”
-“什么事是什么事？”他顶了一句，装出一副机灵相，却不济事。
-“你心上压着什么事？”
-“你怎么知道我压着事？”
-“单说你进门那样亲我的一个劲儿。”
-“我进门不总是亲你吗？”
-“如今不了。我谅想是不再需要了。这就叫尽在不吻之中。”
-“是，我看也是；如今咱们不用这些个象征了。”他顿住，可她知道他没说完。
-“是生意上的事？他们又有什么动作了？”
-“没有；我还蒙在鼓里。我不知道他们是不是打算撤我，也不知道他们是否真有过这打算。可我想的不是这个。富尔克森又来找我了。”
-“富尔克森？”这名字叫她眼睛一亮，马奇也笑了。“怎么不带他来吃饭？”
-“我想先同你谈谈。这么说你真喜欢他？”
-“这同那个有什么相干，巴兹尔？”
-“不相干！不相干！就是说，他又缠着我讲他那个方案。如今总算有个定形了。”
-
-===Original===
-
-“What shape?”
-March outlined it for her, and his wife seized its main features with the intuitive sense of affairs which makes women such good businessmen when they will let it.
-“It *sounds* perfectly crazy,” she said, finally. “But it mayn’t be. The only thing I didn’t like about Mr. Fulkerson was his always wanting to chance things. But what have you got to do with it?”
-“What have I got to do with it?” March toyed with the delay the question gave him; then he said, with a sort of deprecatory laugh: “It seems that Fulkerson has had his eye on me ever since we met that night on the Quebec boat. I opened up pretty freely to him, as you do to a man you never expect to see again, and when I found he was in that newspaper syndicate business I told him about my early literary ambitions﻿—”
-“You can’t say that *I* ever discouraged them, Basil,” his wife put in. “I should have been willing, any time, to give up everything for them.”
-“Well, he says that I first suggested this brilliant idea to him. Perhaps I did; I don’t remember. When he told me about his supplying literature to newspapers for simultaneous publication, he says I asked: ‘Why not apply the principle of cooperation to a magazine, and run it in the interest of the contributors?’ and that set him to thinking, and he thought out his plan of a periodical which should pay authors and artists a low price outright for their work and give them a chance of the profits in the way of a percentage. After all, it isn’t so very different from the chances an author takes when he publishes a book. And Fulkerson thinks that the novelty of the thing would pique public curiosity, if it didn’t arouse public sympathy. And the long and short of it is, Isabel, that he wants me to help edit it.”
-“To edit it?” His wife caught her breath, and she took a little time to realize the fact, while she stared hard at her husband to make sure he was not joking.
-“Yes. He says he owes it all to me; that I invented the idea﻿—the germ﻿—the microbe.”
-His wife had now realized the fact, at least in a degree that excluded trifling with it. “That is very honorable of Mr. Fulkerson; and if he owes it to you, it was the least he could do.” Having recognized her husband’s claim to the honor done him, she began to kindle with a sense of the honor itself and the value of the opportunity.
-
-===Chinese===
-
-“什么形？”
-马奇给她勾了个轮廓；他妻子凭着女人对事务的直觉——这直觉只要她们肯用，就使她们个个是生意好手——一把抓住了它的要点。
-“听着*完全*是发疯，”她末了说。“可也未必。富尔克森先生唯一叫我犯嘀咕的，就是他总想赌运气。可这同你有什么相干？”
-“同我有什么相干？”马奇就着这问题给他的缓冲磨踢了一会儿，随即带着一点赔笑说：“看这样子，打魁北克船上那晚起，富尔克森就把我盯上了。我对他掏得挺痛快——人对一个指望再也见不着的人，照例如此——等我知道他干的是报纸稿件联合社那一行，我就把我早年的文学抱负告诉了他——”
-“你可不能说*我*泼过那些抱负的冷水，巴兹尔，”他妻子插进来。“随便什么时候，我都甘愿为它们撇下一切。”
-“呃，他说这个好点子最早还是我提示的。也许吧；我不记得了。他跟我讲他给各家报纸供稿件、同时刊行的事，他说我问了一句：‘干吗不把合作的原则用到杂志上，为撰稿人的利益来办？’这一问引他上了心，他琢磨出他的方案：办一种期刊，给作家画家们的作品一次付一笔低价，再让他们凭百分比沾利润的光。说到底，这同作者出书时冒的险也差不了多少。富尔克森认为，单凭这桩事的新奇就够勾公众的好奇，闹得好还能赢得公众的同情。长话短说，伊莎贝尔，他要我帮他编辑。”
-“编辑它？”他妻子屏住一口气，盯着丈夫端详了好一会儿，拿准他不是开玩笑，才慢慢消化这个事实。
-“是。他说这全都亏了我；说这主意——这胚芽——这微生物——是我发明的。”
-他妻子此刻消化完了这个事实，至少消化到不容再拿它当玩笑的程度。“富尔克森先生这很高尚；他既然亏了你，这也是他至少该做的。”她承认了丈夫受抬举的权利，随即就为这抬举本身、为这机会的价值热乎起来。
-
-===Original===
-
-“It’s a very high compliment to *you*, Basil﻿—a *very* high compliment. And you could give up this wretched insurance business that you’ve always hated so, and that’s making you so unhappy now that you think they’re going to take it from you. Give it up and take Mr. Fulkerson’s offer! It’s a perfect interposition, coming just at this time! Why, do it! Mercy!” she suddenly arrested herself, “he wouldn’t expect *you* to get along on the possible profits?” Her face expressed the awfulness of the notion.
-March smiled reassuringly, and waited to give himself the pleasure of the sensation he meant to give her. “If I’ll make striking phrases for it and edit it, too, he’ll give me four thousand dollars.”
-He leaned back in his chair, and stuck his hands deep into his pockets, and watched his wife’s face, luminous with the emotions that flashed through her mind﻿—doubt, joy, anxiety.
-“Basil! You don’t mean it! Why, *take* it! Take it *instantly*! *Oh*, what a thing to happen! *Oh*, what luck! But you deserve it, if you first suggested it. What an escape, what a triumph over all those hateful insurance people! Oh, Basil, I’m afraid he’ll change his mind! You ought to have accepted on the spot. You might have *known* I would approve, and you could *so* easily have taken it back if I didn’t. Telegraph him now! Run right out with the despatch﻿—Or we can send Tom!”
-In these imperatives of Mrs. March’s there was always much of the conditional. She meant that he should do what she said, if it were entirely right; and she never meant to be considered as having urged him.
-“And suppose his enterprise went wrong?” her husband suggested.
-“It won’t *go* wrong. Hasn’t he made a success of his syndicate?”
-“He says so﻿—yes.”
-“Very well, then, it stands to reason that he’ll succeed in this, too. He wouldn’t undertake it if he didn’t know it would succeed; he must have capital.”
-“It will take a great deal to get such a thing going; and even if he’s got an Angel behind him﻿—”
-She caught at the word﻿—“An Angel?”
-“It’s what the theatrical people call a financial backer. He dropped a hint of something of that kind.”
-“Of course, he’s got an Angel,” said his wife, promptly adopting the word. “And even if he hadn’t, still, Basil, I should be willing to have you risk it. The risk isn’t so great, is it? We shouldn’t be ruined if it failed altogether.
-
-===Chinese===
-
-“这是对你极高的恭维，巴兹尔——*顶*高的恭维。你正好可以撇下这倒胃口的保险行——你一向那么恨它，如今又以为人家要夺你的饭碗，愁成这样。撇下它，接富尔克森先生的聘！这真是天赐的转机，来得正是时候！哎，答应下来！天哪！”她忽然刹住自己，“他总不至于指望*你*指着那没影儿的红利过活吧？”她脸上的神色把这念头的可怕都写明了。
-马奇宽慰地笑了笑，且慢说破，好叫那句要给她的话给她个痛快。“要是我肯给它造警句、又给它当编辑，他出四千块一年。”
-他朝椅背上一靠，两手深深插进裤袋，看妻子的脸随着心里一道道闪过的情绪发亮——疑惑，欢喜，忧虑。
-“巴兹尔！你说的是真的！哎呀，*接着呀*！立刻接下！*哦*，这是多大的事！*哦*，多大的运气！可你配得上，谁叫这主意是你先出的。多大的翻身，对那伙讨厌的保险人多大的胜仗！哦，巴兹尔，我怕他变卦！你当时就该一口应下。你本该*知道*我会点头的；就算我不点头，你收回去也*容易得很*。现在就拍电报去！这就拿着电文跑出去——要不打发汤姆去！”
-马奇太太这些祈使句里，从来带着许多虚拟语气。她的意思是：倘若完全妥当，他就该照办；而她也从不打算被人当成是催逼过他的人。
-“倘若他这番事业砸了呢？”她丈夫提了一句。
-“它*不会*砸。他的联合社不是办成了吗？”
-“他说成了——是。”
-“那不就得了，照理这桩他也成。他若没有必成的把握就不会揽；他一定有本钱。”
-“要把这么一桩事张罗起来，要的本钱可不少；就算他背后真有位‘天使’——”
-她一把抓住这个词——“天使？”
-“就是戏班子的人管出钱后台的叫法。他漏过这么一句。”
-“当然，他有位天使，”他妻子说，立刻收编了这个词。“就算没有，巴兹尔，我也甘愿叫你去冒这个险。险不算大，是不是？就算全砸了，咱们也破产不了。”
-
-===Original===
-
-With our stocks we have two thousand a year, anyway, and we could pinch through on that till you got into some other business afterward, especially if we’d saved something out of your salary while it lasted. Basil, I want you to try it! I know it will give you a new lease of life to have a congenial occupation.” March laughed, but his wife persisted. “I’m all for your trying it, Basil; indeed I am. If it’s an experiment, you can give it up.”
-“It can give me up, too.”
-“Oh, nonsense! I guess there’s not much fear of that. Now, I want you to telegraph Mr. Fulkerson, so that he’ll find the despatch waiting for him when he gets to New York. I’ll take the whole responsibility, Basil, and I’ll risk all the consequences.”
-
-===Chinese===
-
-咱们这些股票，一年稳稳两千块，勒紧裤带靠它撑过去，等你日后另谋营生；再说那几年薪水里要是还能攒下几个，就更宽裕。巴兹尔，我要你去试！我知道，得一宗投合性子的营生，等于给你再活一场。”马奇笑了，他妻子却还往下逼。“我是全力主张你试的，巴兹尔；真心实意。就算是试验，还可以撒手嘛。”
-“它也可以撒我的手。”
-“哦，胡说！我谅这个没什么可怕的。听我说，你这就给富尔克森先生拍电报，叫他到纽约就见着电报在等着他。全责我来担，巴兹尔，一切后果我来当。”
-
-### III / 三
-===Original===
-
-March’s face had sobered more and more as she followed one hopeful burst with another, and now it expressed a positive pain. But he forced a smile and said: “There’s a little condition attached. Where did you suppose it was to be published?”
-“Why, in Boston, of course. Where else should it be published?”
-She looked at him for the intention of his question so searchingly that he quite gave up the attempt to be gay about it. “No,” he said, gravely, “it’s to be published in New York.”
-She fell back in her chair. “In New York?” She leaned forward over the table toward him, as if to make sure that she heard aright, and said, with all the keen reproach that he could have expected: “*In New York*, Basil! Oh, how *could* you have let me go on?”
-He had a sufficiently rueful face in owning: “I oughtn’t to have done it, but I got started wrong. I couldn’t help putting the best foot, forward at first﻿—or as long as the whole thing was in the air. I didn’t know that you would take so much to the general enterprise, or else I should have mentioned the New York condition at once; but, of course, that puts an end to it.”
-“Oh, of course,” she assented, sadly. “We *couldn’t* go to New York.”
-“No, I know that,” he said; and with this a perverse desire to tempt her to the impossibility awoke in him, though he was really quite cold about the affair himself now. “Fulkerson thought we could get a nice flat in New York for about what the interest and taxes came to here, and provisions are cheaper. But I should rather not experiment at my time of life. If I could have been caught younger, I might have been inured to New York, but I don’t believe I could stand it now.”
-“How I hate to have you talk that way, Basil! You are young enough to try anything﻿—anywhere; but you know I don’t like New York. I don’t approve of it. It’s so *big*, and *so* hideous! Of course I shouldn’t mind that; but I’ve always lived in Boston, and the children were born and have all their friendships and associations here.” She added, with the helplessness that discredited her good sense and did her injustice, “I have just got them both into the Friday afternoon class at Papanti’s, and you know how difficult that is.”
-March could not fail to take advantage of an occasion like this. “Well, that alone ought to settle it. Under the circumstances, it would be flying in the face of Providence to leave Boston.
-
-===Chinese===
-
-她一阵欢喜接着一阵欢喜地说下去，马奇的脸却越说越沉，此刻已是一片实实在在的痛楚。可他强挤出一个笑来：“这里头还有个小条件。你当它打算在哪儿出版？”
-“呃，当然是波士顿。不在波士顿出版在哪儿？”
-她探询地望着他，想看透这问话的用意，看得他全然放弃了拿它开玩笑的打算。“不，”他郑重地说，“它要在纽约出版。”
-她跌回椅子里。“在纽约？”她又隔着桌子朝前探过身去，像要确认自己没有听错，然后带着他意料得到的那份尖利的责备说：“*在纽约*，巴兹尔！哦，你怎么竟容我说下去？”
-他认错的脸上写满懊丧：“我本不该容你，可我一开头就错起。起初——整桩事还悬在半空的时候——我总忍不住把好脚往前伸。我不知道你对这桩大事业会热成这样，不然我早把纽约这一条讲了；当然，这一讲就全完了。”
-“哦，当然，”她悲切切地附和。“咱们*不能*去纽约。”
-“不，我知道，”他说；话说到这儿，他心里偏偏醒过来一股欲望，想引她去试试这不可能——虽然他自己对这桩事如今已经相当冷淡。“富尔克森算计着，纽约一套好公寓，同这儿付的利息加税钱差不离，吃食还便宜些。可到了我这个年纪，我不愿再作试验了。要是趁年轻被它逮住，兴许就熬成纽约人了；如今再受，我怕是受不住。”
-“你这样说真叫我难受，巴兹尔！你年轻得很，什么都试得——在哪儿都试得；可你知道我不喜欢纽约。我看不惯它。它那么*大*，又*那么*丑！这个我倒不计较；可我一向住在波士顿，孩子们也生在这儿，交情根基全在这儿。”她又添上一句，那份无助叫她的好见识落了空，也叫她受了冤屈：“我刚刚把姐儿俩都塞进帕潘蒂家的星期五下午班，你知道那有多难。”
-马奇断不会错过这样的机会。“呃，光这一条就够定案了。这情形下离开波士顿，简直是往天意脸上啐唾沫。
-
-===Original===
-
-The mere fact of a brilliant opening like that offered me on *The Microbe*, and the halcyon future which Fulkerson promises if we’ll come to New York, is as dust in the balance against the advantages of the Friday afternoon class.”
-“Basil,” she appealed, solemnly, “have I ever interfered with your career?”
-“I never had any for you to interfere with, my dear.”
-“Basil! Haven’t I always had faith in you? And don’t you suppose that if I thought it would really be for your advancement I would go to New York or anywhere with you?”
-“No, my dear, I don’t,” he teased. “If it would be for my salvation, yes, perhaps; but not short of that; and I should have to prove by a cloud of witnesses that it would. I don’t blame you. I wasn’t born in Boston, but I understand how you feel. And really, my dear,” he added, without irony, “I never seriously thought of asking you to go to New York. I *was* dazzled by Fulkerson’s offer, I’ll own that; but his choice of me as editor sapped my confidence in him.”
-“I don’t like to hear you say that, Basil,” she entreated.
-“Well, of course there were mitigating circumstances. I could see that Fulkerson meant to keep the whip-hand himself, and that was reassuring. And, besides, if the Reciprocity Life should happen not to want my services any longer, it wouldn’t be quite like giving up a certainty; though, as a matter of business, I let Fulkerson get that impression; I felt rather sneaking to do it. But if the worst comes to the worst, I can look about for something to do in Boston; and, anyhow, people don’t starve on two thousand a year, though it’s convenient to have five. The fact is, I’m too old to change so radically. If you don’t like my saying that, then *you* are, Isabel, and so are the children. I’ve no right to take them from the home we’ve made, and to change the whole course of their lives, unless I can assure them of something, and I can’t assure them of anything. Boston is big enough for us, and it’s certainly prettier than New York. I always feel a little proud of hailing from Boston; my pleasure in the place mounts the farther I get away from it. But I do appreciate it, my dear; I’ve no more desire to leave it than you have. You may be sure that if you don’t want to take the children out of the Friday afternoon class, I don’t want to leave my library here, and all the ways I’ve got set in. We’ll keep on.
-
-===Chinese===
-
-《微生物》给我那么一个光鲜的位子，富尔克森许下的太平盛世——只要我们肯去纽约——同比起星期五下午班的种种好处，天平上轻得同尘土一般。”
-“巴兹尔，”她郑重地质问，“我几时耽误过你的前程？”
-“我压根儿没有什么前程给你耽误，亲爱的。”
-“巴兹尔！我不是一向对你有信心么？你当我不认为这真是你的高升，就肯陪你上纽约、上哪儿都行么？”
-“不，亲爱的，我不当，”他逗她。“要是救我的灵魂，兴许行；不到那一步不行；而且我还得拉来一大群证人证明这层。我不怪你。我不是生在波士顿，可你的心思我懂。说真的，亲爱的，”他加了一句，不带讥诮，“我从来没认真想过叫你去纽约。富尔克森的开价叫*我*眼花，这我认账；可他挑中我当编辑，倒叫我对他的信心泄了气。”
-“你这样说我可不爱听，巴兹尔，”她恳求道。
-“呃，当然也有从轻的情节。我看得出来，富尔克森打算把缰绳攥在自己手里，这倒叫人放心。再说，万一互惠人寿当真不再用我，这也算不得丢掉一只到手的饭碗；不过论生意经，我故意让富尔克森得了那个印象；为这个我心里还真有点儿发虚。可真到了山穷水尽，我可以在波士顿另寻个事由；再说，一年两千块也饿不死人，虽然有五千当然更宽裕。实情是，我太老了，变不动这么大的根了。你不喜欢听我说老，那*你*老了，伊莎贝尔，孩子们也老了。我没有权利把他们从咱们一手建起的家里带走，把他们一辈子的路整个改掉，除非我保得他们什么，可我什么也保不了。波士顿对咱们够大了，也实在比纽约像样。我一向以波士顿人自居，心里有点得意；离它越远，越觉得它可亲。可我真是领它的情，亲爱的；我不想离开它，同你一样不想。你放心，你舍不得把孩子们拉出星期五下午班，我也舍不得我这书房，舍不得我在这里落定的一切规矩。咱们就这么过下去。
-
-===Original===
-
-Very likely the company won’t supplant me, and if it does, and Watkins gets the place, he’ll give me a subordinate position of some sort. Cheer up, Isabel! I have put Satan and his angel, Fulkerson, behind me, and it’s all right. Let’s go in to the children.”
-He came round the table to Isabel, where she sat in a growing distraction, and lifted her by the waist from her chair.
-She sighed deeply. “Shall we tell the children about it?”
-“No. What’s the use, now?”
-“There wouldn’t be any,” she assented. When they entered the family room, where the boy and girl sat on either side of the lamp working out the lessons for Monday which they had left over from the day before, she asked, “Children, how would you like to live in New York?”
-Bella made haste to get in her word first. “And give up the Friday afternoon class?” she wailed.
-Tom growled from his book, without lifting his eyes: “I shouldn’t want to go to Columbia. They haven’t got any dormitories, and you have to board round anywhere. Are you going to New York?” He now deigned to look up at his father.
-“No, Tom. You and Bella have decided me against it. Your perspective shows the affair in its true proportions. I had an offer to go to New York, but I’ve refused it.”
-
-===Chinese===
-
-多半公司不会撤我；真撤了，沃特金斯接了位子，也会给我个什么属员的差事。高兴点儿，伊莎贝尔！我已经把撒旦和他的天使富尔克森都甩在背后，没事了。去看孩子们吧。”
-他绕过桌子走到伊莎贝尔身边——她越坐越失魂落魄——拦腰把她从椅子里摊起来。
-她长叹一声。“要告诉孩子们吗？”
-“不。事已如此，还告诉什么？”
-“也是，”她应道。进了孩子们那间屋——姐弟俩分坐灯的两边，赶做前一天留下的星期一的功课——她问：“孩子们，去纽约住，你们喜欢吗？”
-贝拉抢着先开口：“那星期五下午班呢？”她哭丧着腔。
-汤姆埋在书里咕哝，眼也不抬：“我可不想上哥伦比亚。他们连宿舍都没有，还得自己四处找地方搭伙。你们要去纽约？”他这才肯抬眼看父亲。
-“不去，汤姆。你和贝拉替我拿定主意了。你们的见识把这桩事照出了原比例。有人请我去纽约，我回绝了。”
-
-### IV / 四
-===Original===
-
-March’s irony fell harmless from the children’s preoccupation with their own affairs, but he knew that his wife felt it, and this added to the bitterness which prompted it. He blamed her for letting her provincial narrowness prevent his accepting Fulkerson’s offer quite as much as if he had otherwise entirely wished to accept it. His world, like most worlds, had been superficially a disappointment. He was no richer than at the beginning, though in marrying he had given up some tastes, some preferences, some aspirations, in the hope of indulging them later, with larger means and larger leisure. His wife had not urged him to do it; in fact, her pride, as she said, was in his fitness for the life he had renounced; but she had acquiesced, and they had been very happy together. That is to say, they made up their quarrels or ignored them.
-They often accused each other of being selfish and indifferent, but she knew that he would always sacrifice himself for her and the children; and he, on his part, with many gibes and mockeries, wholly trusted in her. They had grown practically tolerant of each other’s disagreeable traits; and the danger that really threatened them was that they should grow too well satisfied with themselves, if not with each other. They were not sentimental, they were rather matter-of-fact in their motives; but they had both a sort of humorous fondness for sentimentality. They liked to play with the romantic, from the safe vantage-ground of their real practicality, and to divine the poetry of the commonplace. Their peculiar point of view separated them from most other people, with whom their means of self-comparison were not so good since their marriage as before. Then they had travelled and seen much of the world, and they had formed tastes which they had not always been able to indulge, but of which they felt that the possession reflected distinction on them. It enabled them to look down upon those who were without such tastes; but they were not ill-natured, and so they did not look down so much with contempt as with amusement. In their unfashionable neighborhood they had the fame of being not exclusive precisely, but very much wrapped up in themselves and their children.
-Mrs. March was reputed to be very cultivated, and Mr. March even more so, among the simpler folk around them.
-
-===Chinese===
-
-马奇的讥诣落在孩子们身上，无害——他们一心忙着各自的事；可他知道妻子感觉得到，这就给那讥诣之下的怨气又添了苦味。他怪她，怪她的乡土气、小心眼妨碍了他接受富尔克森的聘请，怪得那么理直气壮，倒仿佛若非如此他就真会一口应承似的。他那个世界，同大多数世界一样，表面看是一场失望。他不比当初更有钱，虽然结婚时他放弃了几种趣味、几样偏好、几个抱负，指望日后钱更宽、闲更大时再痛快满足它们。他妻子并没有撺撳他这样做；说实在的，她的得意——她自己讲——正在于他本配得上他舍弃的那种生活；可她默认了，而他们也一直过得很幸福。这就是说，他们吵了架就言归于好，或者干脆当它没有。
-他们常互斥自私、互斥冷漠，可她知道，为了她和孩子们他随时肯牺牲自己；他这一面呢，虽然连嘲带讥，对她却是全然信任。他们已经实际上互相容忍了彼此讨嫌的脾性；真正威胁着他们的危险是：就算彼此还没太满意，自己对自己却要太满意了。他们不感伤，动机上倒相当实际；可两个人都对感伤主义有一种带笑的偏爱。他们喜欢从自己坚实的实际这块安全高地上，拿罗曼蒂克当玩意儿耍，喜欢从平凡里嗅出诗意来。这个独特的视角把他们同大多数人分开；结婚以后，拿来自我攀比的对象，也不如婚前那么趁手了。当年他们游历过，见过世面，养成了一些趣味——未必总能满足，却自觉占有着它们就足以显得高人一等。这使他们能够瞧不起没有这些趣味的人；好在他们心肠不坏，所以那瞧不起里讥诣多而轻蔑少。在他们那个不入时的街区，他们有个名声：倒不说是孤高，只是极其缠在自己和孩子们身上。
-在他们周围那些淳朴街坊眼里，马奇太太算得极有教养，马奇先生更是。
-
-===Original===
-
-Their house had some good pictures, which her aunt had brought home from Europe in more affluent days, and it abounded in books on which he spent more than he ought. They had beautified it in every way, and had unconsciously taken credit to themselves for it. They felt, with a glow almost of virtue, how perfectly it fitted their lives and their children’s, and they believed that somehow it expressed their characters﻿—that it was like them. They went out very little; she remained shut up in its refinement, working the good of her own; and he went to his business, and hurried back to forget it, and dream his dream of intellectual achievement in the flattering atmosphere of her sympathy. He could not conceal from himself that his divided life was somewhat like Charles Lamb’s, and there were times when, as he had expressed to Fulkerson, he believed that its division was favorable to the freshness of his interest in literature. It certainly kept it a high privilege, a sacred refuge. Now and then he wrote something, and got it printed after long delays, and when they met on the St. Lawrence Fulkerson had some of March’s verses in his pocketbook, which he had cut out of a stray newspaper and carried about for years, because they pleased his fancy so much; they formed an immediate bond of union between the men when their authorship was traced and owned, and this gave a pretty color of romance to their acquaintance. But, for the most part, March was satisfied to read. He was proud of reading critically, and he kept in the current of literary interests and controversies. It all seemed to him, and to his wife at secondhand, very meritorious; he could not help contrasting his life and its inner elegance with that of other men who had no such resources. He thought that he was not arrogant about it, because he did full justice to the good qualities of those other people; he congratulated himself upon the democratic instincts which enabled him to do this; and neither he nor his wife supposed that they were selfish persons. On the contrary, they were very sympathetic; there was no good cause that they did not wish well; they had a generous scorn of all kinds of narrow-heartedness; if it had ever come into their way to sacrifice themselves for others, they thought they would have done so, but they never asked why it had not come in their way.
-
-===Chinese===
-
-他们的宅子里挂着几幅好画，是她姑母当年家境殷实时从欧洲带回来的；屋里满是书，他买书花的钱总过了头。他们把它处处装点起来，又不知不觉为此记了自己一功。他们怀着一种近乎德行的暖意，感到它同他们的日子、同孩子们的日子合辙合卵；他们相信它冥冥中表达着他们的性格——相信它像他们。他们极少出门；她闭在它的高雅里，修她自己的善；他去上他的班，巴不得早些回来把它忘掉，在她那片助兴的同情里，做他学问功名的梦。他瞒不过自己：他这份一分为二的日子，有点像查尔斯·兰姆；有些时候——他也对富尔克森这么说过——他相信这一分为二，恰使他保持着对文学的新鲜兴味。它确实使文学始终是一项高贵的特惠、一座神圣的避难所。他偶尔写点什么，搁置许久才登出来；两人在圣劳伦斯河上相遇时，富尔克森皮夹子里就存着马奇的几行诗——从一张流落的报纸上剪下来的，揣了好几年，因为实在合他的意；查明作者是谁、本人也认账之后，这几行诗立时成了两人结交的纽带，给他们的相识添了一抹漂亮的罗曼司色彩。可大部分时候，马奇满足于读。他以能批评地读书自负，始终追踪着文坛的兴趣与论战。这一切在他看来——在他妻子看来是二手的——都非常可称道；他不由得拿自己的日子、拿它内里的风雅，同比不上他这般家底的人比。他自认于此并不傲慢，因为他对别人的好处也充分作价；他还庆幸自己有民主的天性，容得他如此作价；他和妻子都不认为自己是自私的人。恰恰相反，他们极富同情；凡是好事业他们无不愿它兴旺；他们对一切心地狭隘报以慷慨的鄙夷；倘若舍己为人的机会真送到他们面前，他们想自己也是肯的——只是从不问一句，为什么从来不曾送到面前。
-
-===Original===
-
-They were very gentle and kind, even when most elusive; and they taught their children to loathe all manner of social cruelty. March was of so watchful a conscience in some respects that he denied himself the pensive pleasure of lapsing into the melancholy of unfulfilled aspirations; but he did not see that, if he had abandoned them, it had been for what he held dearer; generally he felt as if he had turned from them with a high, altruistic aim. The practical expression of his life was that it was enough to provide well for his family; to have cultivated tastes, and to gratify them to the extent of his means; to be rather distinguished, even in the simplification of his desires. He believed, and his wife believed, that if the time ever came when he really wished to make a sacrifice to the fulfilment of the aspirations so long postponed, she would be ready to join with heart and hand.
-When he went to her room from his library, where she left him the whole evening with the children, he found her before the glass thoughtfully removing the first dismantling pin from her back hair.
-“I can’t help feeling,” she grieved into the mirror, “that it’s I who keep you from accepting that offer. I know it is! I could go West with you, or into a new country﻿—anywhere; but New York terrifies me. I don’t like New York, I never did; it disheartens and distracts me; I can’t find myself in it; I shouldn’t know how to shop. I know I’m foolish and narrow and provincial,” she went on, “but I could never have any inner quiet in New York; I couldn’t live in the spirit there. I suppose people do. It can’t be that all these millions﻿—”
-“Oh, not so bad as that!” March interposed, laughing. “There aren’t quite two.”
-“I thought there were four or five. Well, no matter. You see what I am, Basil. I’m terribly limited. I couldn’t make my sympathies go round two million people; I should be wretched. I suppose I’m standing in the way of your highest interest, but I can’t help it. We took each other for better or worse, and you must try to bear with me﻿—” She broke off and began to cry.
-“*Stop* it!” shouted March. “I tell you I never cared anything for Fulkerson’s scheme or entertained it seriously, and I shouldn’t if he’d proposed to carry it out in Boston.” This was not quite true, but in the retrospect it seemed sufficiently so for the purposes of argument. “Don’t say another word about it.
-
-===Chinese===
-
-他们非常温柔和善，哪怕在最不易捉摸的时候；他们教孩子们憎恶一切社会上的残忍。马奇的良心在某些方面警惕得很，连沉入未遂抱负的忧郁这种悱恻的乐趣，他都不给自己；可他没有看到：他若真抛弃了那些抱负，也是拿它们换了他更珍爱的东西；大体上，他倒觉得自己是怀着一种高尚的、利他的目的从它们跟前转过身去的。他生活的实际表达是：把家养好就尽够了；有教养的趣味，并在财力之内满足它们；连在欲望的简化里，也显得相当出众。他相信，他妻子也相信：一旦他真想为这些久搁的抱负作一次牺牲，她会全心全意同他合力的。
-他从书房到她房里去时——整个晚上她把他和孩子们留在书房——见她正对着镜子若有所思地从后发髻上拔下第一根卸妆的簪针。
-“我没法不想，”她对着镜子发愁，“是我拖住了你，没让你应下那个聘。我知道就是！跟你去西部、去生地方，我都行——哪儿都行；就是纽约叫我怕。我不喜欢纽约，从来不喜欢；它叫我丧气，叫我乱；我在里头找不着自己；我连东西都不会买。我知道我又蠢又窄又土，”她接着说，“可我在纽约永远得不着内心的安静；我在那儿没法活在灵里。我谅人们也照样活。总不见得这几百万人都——”
-“哦，没那么糟！”马奇笑着打断。“不到两百万呢。”
-“我还当有四五百万。喍，不管它。你瞧我这个人，巴兹尔。我有限得很。我的同情心照管不了两百万人；我会苦死。我谅我正挡着你顶高的利益，可我没办法。咱们好歹祸福都认了，你得多担待我——”她断了话头，哭起来。
-“*别*哭了！”马奇喝道。“我告诉你，富尔克森那套方案我从没放在心上，从没认真考虑过，就算他打算在波士顿办，我也不考虑。”这不太是真话，可回头想来，拿去争辩，也够真的了。“这事再提一个字也休。
-
-===Original===
-
-The thing’s over now, and I don’t want to think of it anymore. We couldn’t change its nature if we talked all night. But I want you to understand that it isn’t your limitations that are in the way. It’s mine. I shouldn’t have the courage to take such a place; I don’t think I’m fit for it, and that’s the long and short of it.”
-“Oh, you don’t know how it hurts me to have you say that, Basil.”
----
-The next morning, as they sat together at breakfast, without the children, whom they let lie late on Sunday, Mrs. March said to her husband, silent over his fish-balls and baked beans: “We will go to New York. I’ve decided it.”
-“Well, it takes two to decide that,” March retorted. “We are not going to New York.”
-“Yes, we are. I’ve thought it out. Now, listen.”
-“Oh, I’m willing to listen,” he consented, airily.
-“You’ve always wanted to get out of the insurance business, and now with that fear of being turned out which you have you mustn’t neglect this offer. I suppose it has its risks, but it’s a risk keeping on as we are; and perhaps you will make a great success of it. I do want you to try, Basil. If I could once feel that you had fairly seen what you could do in literature, I should die happy.”
-“Not immediately after, I hope,” he suggested, taking the second cup of coffee she had been pouring out for him. “And Boston?”
-“We needn’t make a complete break. We can keep this place for the present, anyway; we could let it for the winter, and come back in the summer next year. It would be change enough from New York.”
-“Fulkerson and I hadn’t got as far as to talk of a vacation.”
-“No matter. The children and I could come. And if you didn’t like New York, or the enterprise failed, you could get into something in Boston again; and we have enough to live on till you did. Yes, Basil, I’m going.”
-“I can see by the way your chin trembles that nothing could stop you. *You* may go to New York if you *wish*, Isabel, but I shall stay here.”
-“Be serious, Basil. I’m in earnest.”
-“Serious? If I were any more serious I should shed tears. Come, my dear, I know what you mean, and if I had my heart set on this thing﻿—Fulkerson always calls it ‘this thing’﻿—I would cheerfully accept any sacrifice you could make to it. But I’d rather not offer you up on a shrine I don’t feel any particular faith in.
-
-===Chinese===
-
-如今事情完了，我不想再想它。咱们就是谈上一整夜，也改不了它的性质。可我要你明白：挡道的不是你的限度，是我的。这样的位子我没胆子接；我看我干不了，一句话说尽。”
-“哦，你说这话，你不知道多伤我心，巴兹尔。”
----
-第二天早晨，夫妇俩没有孩子作伴——星期天他们由着孩子们赖床——坐下用早餐，马奇对着鱼肉丸和烤豆闷头不语，马奇太太对他说：“咱们去纽约。我定了。”
-“呃，这可得两个人才能定，”马奇回敬。“咱们不去纽约。”
-“去的。我想透了。你听我说。”
-“哦，我听着呢，”他轻飘飘地应承。
-“你一直想脱离保险这行；如今又添了这份怕被撵的心思，这个机会你千万不能怠慢。风险自然有，可照旧撑下去一样是风险；兴许你还大获全成呢。我实在要你去试，巴兹尔。我只要能亲眼看你公平地试一回你在文学上到底能干什么，我就死也瞑目了。”
-“可别紧跟着就死，”他接口说，接过她正给他斟的第二杯咖啡。“那波士顿呢？”
-“咱们不必断得那么绝。眼前这宅子先留着；冬天可以租出去，明年夏天回来住。同纽约比，换换空气也够了。”
-“富尔克森同我还没谈到休假这一层。”
-“不要紧。我和孩子们自管回来。倘若你不喜欢纽约，或那桩事业砸了，你在波士顿再寻个事由也不难；在寻着以前，咱们的嚼谷尽够。是的，巴兹尔，我去定了。”
-“瞧你下巴直颤，我就知道什么都拦不住你了。你*要*去纽约就去吧，伊莎贝尔，我可是留在这儿。”
-“正经点儿，巴兹尔。我说的是正经话。”
-“正经？再正经一点我就要掉泪了。得啦，亲爱的，你的意思我懂；倘若我一心扑在这桩事上——富尔克森总管它叫‘这桩事’——你肯为它作什么牺牲我都甘心领受。可我不愿意把你献在一座我自己都不大信的神坛上。
-
-===Original===
-
-I’m very comfortable where I am; that is, I know just where the pinch comes, and if it comes harder, why, I’ve got used to bearing that kind of pinch. I’m too old to change pinches.”
-“Now, that *does* decide me.”
-“It decides me, too.”
-“I will take all the responsibility, Basil,” she pleaded.
-“Oh yes; but you’ll hand it back to me as soon as you’ve carried your point with it. There’s nothing mean about you, Isabel, where responsibility is concerned. No; if I do this thing﻿—Fulkerson again! I can’t get away from ‘this thing’; it’s ominous﻿—I must do it because I want to do it, and not because you wish that you wanted me to do it. I understand your position, Isabel, and that you’re really acting from a generous impulse, but there’s nothing so precarious at our time of life as a generous impulse. When we were younger we could stand it; we could give way to it and take the consequences. But now we can’t bear it. We must act from cold reason even in the ardor of self-sacrifice.”
-“Oh, as if you did that!” his wife retorted.
-“Is that any cause why you shouldn’t?” She could not say that it was, and he went on triumphantly: “No, I won’t take you away from the only safe place on the planet and plunge you into the most perilous, and then have you say in your revulsion of feeling that you were all against it from the first, and you gave way because you saw I had my heart set on it.” He supposed he was treating the matter humorously, but in this sort of banter between husband and wife there is always much more than the joking. March had seen some pretty feminine inconsistencies and trepidations which once charmed him in his wife hardening into traits of middle-age which were very like those of less interesting older women. The sight moved him with a kind of pathos, but he felt the result hindering and vexatious.
-She now retorted that if he did not choose to take her at her word he need not, but that whatever he did she should have nothing to reproach herself with; and, at least, he could not say that she had trapped him into anything.
-“What do you mean by trapping?” he demanded.
-“I don’t know what *you* call it,” she answered; “but when you get me to commit myself to a thing by leaving out the most essential point, *I* call it trapping.”
-“I wonder you stop at trapping, if you think I got you to favor Fulkerson’s scheme and then sprung New York on you.
-
-===Chinese===
-
-我如今待得挺舒坦；就是说，我知道难处打哪儿来；难处来得再狠些，呃，这类难处我也受惯了。我这岁数，换一种难处，换不动喽。”
-“听你这话，我*算*拿定主意了。”
-“也算替我拿定了。”
-“全责我来担，巴兹尔，”她央告。
-“哦，是；等你拿它把你的理讲赢了，转头就双手奉还给我。论担责任，你可大方得很，伊莎贝尔。不；我若干这桩事——又是富尔克森的词！我甩不掉‘这桩事’了；兆头不好——也得是我自己想干才干，不能是你巴望我想干我就干。你的处境我懂，伊莎贝尔，我也知道你实在是一片慷慨的冲动；可到了咱们这年纪，天下再没有比慷慨的冲动更悬的东西了。年轻时咱们经得起；由着它来，后果认下就是。如今受不了了。哪怕在自我牺牲的热火里，咱们也得凭冷静的理性行事。”
-“哦，说得好像你倒做得到似的！”他妻子顶了一句。
-“难道这就成了你不做的理由？”她说不出这算理由，他便乘胜追击：“不，我不把你从地球上唯一稳妥的地方拖走，扔进顶凶险的地方，回头等你情意一翻，说你从头就反对，说你是看我铁了心才让的步。”他自以为在拿这桩事打趣，可夫妇间这类调侃，从来不只全是玩笑。马奇眼见妻子身上几样一度叫他着迷的、女性的出尔反尔与惊惊乍乍，正凝成中年的习性，同那些乏味的老妇人愈来愈像。这光景叫他生出几分哀怜，可也觉得这后果碍事、气人。
-她回敬说：他若不肯把她的话当话，随他；只是无论他做什么，她自己无可自责；至少他不能说，她是设了套叫他钻的。
-“你说设套是什么意思？”他质问。
-“你们管这个叫什么我不管，”她答道，“可你把顶要紧的一条瞒掉，哄我上了这条船，*我*就叫它设套。”
-“你既认到我先哄你赞成了富尔克森的方案、又冷不丁把纽约抖出来，我倒奇怪你只说个设套。
-
-===Original===
-
-I don’t suppose you do, though. But I guess we won’t talk about it anymore.”
-He went out for a long walk, and she went to her room. They lunched silently together in the presence of their children, who knew that they had been quarrelling, but were easily indifferent to the fact, as children get to be in such cases; nature defends their youth, and the unhappiness which they behold does not infect them. In the evening, after the boy and girl had gone to bed, the father and mother resumed their talk. He would have liked to take it up at the point from which it wandered into hostilities, for he felt it lamentable that a matter which so seriously concerned them should be confused in the fumes of senseless anger; and he was willing to make a tacit acknowledgment of his own error by recurring to the question, but she would not be content with this, and he had to concede explicitly to her weakness that she really meant it when she had asked him to accept Fulkerson’s offer. He said he knew that; and he began soberly to talk over their prospects in the event of their going to New York.
-“Oh, I see you are going!” she twitted.
-“I’m going to stay,” he answered, “and let them turn me out of my agency here,” and in this bitterness their talk ended.
-
-===Chinese===
-
-不过我谅你不是那个意思。算了，这事咱们不谈了。”
-他出门长走去了，她回自己房里。当着孩子们的面，两人默然共进午餐；孩子们知道他们吵了架，却照例轻易地不把它当回事——这种事上孩子们都是如此；天性护着他们的青春，他们眼见的这份不快传染不上他们。晚上，姐弟俩睡下之后，父母把话头又续上。他本想从误入敌意的那一点上接起，因为他觉得，一桩如此切身的大事竟搅在无谓的怒气烟雾里，实在可叹；他也愿意用回到这个问题上来的方式，默认自己一方之失；可她不肯就此满足，他只好把话挑明，迁就她的软弱，承认她劝他接受富尔克森的聘那时是真心的。他说他知道是真心；随后他郑重其事地同她盘算起去纽约之后的种种前景。
-“哦，我看你是去定了！”她逴他。
-“我是留定了，”他答，“留在这儿叫他们撵出我的代理位子”；话就在这点苦味里收了场。
-
 ### IX / 九
 ===Original===
 
-Their house-hunting no longer had novelty, but it still had interest; and they varied their day by taking a coupé, by renouncing advertisements, and by reverting to agents. Some of these induced them to consider the idea of furnished houses; and Mrs. March learned tolerance for Fulkerson by accepting permits to visit flats and houses which had none of the qualifications she desired in either, and were as far beyond her means as they were out of the region to which she had geographically restricted herself. They looked at three-thousand and four-thousand dollar apartments, and rejected them for one reason or another which had nothing to do with the rent; the higher the rent was, the more critical they were of the slippery inlaid floors and the arrangement of the richly decorated rooms. They never knew whether they had deceived the janitor or not; as they came in a coupé, they hoped they had.
-They drove accidentally through one street that seemed gayer in the perspective than an L road. The fire-escapes, with their light iron balconies and ladders of iron, decorated the lofty house fronts; the roadway and sidewalks and doorsteps swarmed with children; women’s heads seemed to show at every window. In the basements, over which flights of high stone steps led to the tenements, were greengrocers’ shops abounding in cabbages, and provision stores running chiefly to bacon and sausages, and cobblers’ and tinners’ shops, and the like, in proportion to the small needs of a poor neighborhood. Ash barrels lined the sidewalks, and garbage heaps filled the gutters; teams of all trades stood idly about; a peddler of cheap fruit urged his cart through the street, and mixed his cry with the joyous screams and shouts of the children and the scolding and gossiping voices of the women; the burly blue bulk of a policeman defined itself at the corner; a drunkard zigzagged down the sidewalk toward him. It was not the abode of the extremest poverty, but of a poverty as hopeless as any in the world, transmitting itself from generation to generation, and establishing conditions of permanency to which human life adjusts itself as it does to those of some incurable disease, like leprosy.
+It was a curiosity which Fulkerson himself shared, at least concerning Dryfoos. “I don’t know what the old man’s going to do,” he said to March the day after the Marches had talked their future over. “Said anything to you yet?”
+“No, not a word.”
+“You’re anxious, I suppose, same as I am. Fact is,” said Fulkerson, blushing a little, “I can’t ask to have a day named till I know where I am in connection with the old man. I can’t tell whether I’ve got to look out for something else or somebody else. Of course, it’s full soon yet.”
+“Yes,” March said, “much sooner than it seems to us. We’re so anxious about the future that we don’t remember how very recent the past is.”
+“That’s something so. The old man’s hardly had time yet to pull himself together. Well, I’m glad you feel that way about it, March. I guess it’s more of a blow to him than we realize. He was a good deal bound up in Coonrod, though he didn’t always use him very well. Well, I reckon it’s apt to happen so oftentimes; curious how cruel love can be. Heigh? We’re an awful mixture, March!”
+“Yes, that’s the marvel and the curse, as Browning says.”
+“Why, that poor boy himself,” pursued Fulkerson, “had streaks of the mule in him that could give odds to Beaton, and he must have tried the old man by the way he would give in to his will and hold out against his judgment. I don’t believe he ever budged a hairsbreadth from his original position about wanting to be a preacher and not wanting to be a businessman. Well, of course! *I* don’t think business is all in all; but it must have made the old man mad to find that without saying anything, or doing anything to show it, and after seeming to come over to his ground, and really coming, practically, Coonrod was just exactly where he first planted himself, every time.”
+“Yes, people that have convictions are difficult. Fortunately, they’re rare.”
+“Do you think so? It seems to me that everybody’s got convictions. Beaton himself, who hasn’t a principle to throw at a dog, has got convictions the size of a barn. They ain’t always the same ones, I know, but they’re always to the same effect, as far as Beaton’s being Number One is concerned. The old man’s got convictions﻿—or did have, unless this thing lately has shaken him all up﻿—and he believes that money will do everything. Colonel Woodburn’s got convictions that he wouldn’t part with for untold millions.
 
 ===Chinese===
 
-他们找房子已经找得不新鲜了，兴味却还在；日子换着花样过：有时雇一辆轿式马车，有时不看广告，有时又回头去找中介。有几家中介劝他们考虑带家具的房子这个路数；马奇太太拿着一张张准看单，去看那些公寓和宅子——论哪一样都不合她的要求，价钱远超她的财力，地段也远在她给自己划定的地理圈子之外——凭这个，她学会了容忍富尔克森。他们看了三千块、四千块一年的公寓，嫌这嫌那地回绝了，嫌弃的缘故都同房租不相干；房租越高，他们越挑剔那打滑的镶木地板和满堂富丽堂皇的房间格局。那门房到底有没有被他们唬住，他们始终不知道；既然坐轿式马车来的，他们但愿唬住了。
-有一条街，他们不经意驱车穿过，那透视图里的欢腾劲儿赛过了高架铁路。防火梯带着轻铁的阳台和铁梯，装点着高高的房屋正面；车行道、人行道、门台阶上满是孩子；妇女的头仿佛开在每一扇窗口。高高的石阶踏步凌空跨过地下室，通到住户门口；地下室里是菜铺，白菜堆得冒尖；是食杂铺，主打咸肉香肠；还有修鞋铺、白铁铺之类，配着穷街坊的小小需求。灰桶沿人行道排成一列，垃圾堆满阴沟；各行各业的货车闲散地停着；一个卖贱水果的小贩推车穿街，叫卖声同孩子们的欢呼尖叫、女人们的责骂闲话搅在一处；街角立着警察壮实的蓝大个儿；一个醉汉在人行道上歪歪斜斜朝他走去。这不是赤贫的巢穴，却是一种同世上任何贫困一样无望的贫困，一代传一代，立下永久的格局，人命把自己安进去，就像安进某种不治之症——比如麻风——的格局里一样。
+这份好奇，富尔克森自己心里也有，至少对德赖富斯是如此。“老头儿往后怎么办，我不知道，”马奇夫妇把未来的事商量过之后的第二天，他对马奇说。“他同你提起过吗？”
+“没有，一个字也没提。”
+“你心里也着急吧，跟我一样。实不相瞒，”富尔克森说着，脸有点红，“在弄清自己同老头儿是个什么局之前，我没法张口定日子。我也说不准，还得不要另找出路，另找别人。当然，眼下还早得很。”
+“是啊，”马奇说，“比咱们觉着的还要早。咱们光顾着为将来着急，倒忘了过去的事其实就在昨天。”
+“这话有几分对。老头儿还没缓过劲儿来呢。唔，听你这么想，我很高兴，马奇。我看这事对他的打击，比咱们觉着的还重。他跟库恩罗德连心得紧呢，虽说待孩子不总是好。唉，我看这种事多半就是这么回子事；爱能狠到这个地步，真是奇怪。是不？咱们这一炉杂拌儿可真够呛，马奇！”
+“可不是，正如勃朗宁所说，这既是奇迹，也是诅咒。”
+“呃，就说那可怜的孩子自己，”富尔克森接着说，“骨子里也有股子骡子脾气，比顿都比不过他；他顺着他父亲的意志，却拗着他父亲的判断，这么左右开弓地磨老头儿，准把老头儿磨苦了。他要当传教士、不要当生意人，这个立场，我看他一头发丝都没挪动过。嗐，那当然！*我*也不认为生意就是一切；可是库恩罗德什么都不说，也不做什么表示，看着像是让到老头儿的立场上来了，实际上也真让了，可每回都发现他站在原先那个坑里，纹丝没动，这准叫老头儿气得要疯。”
+“是啊，有信念的人难对付。幸好这种人少。”
+“你真这么想？我看人人都有信念。就说比顿，他连一条扔给狗吃的原则都没有，信念却大得像座谷仓。我知道那些信念不总是一个样儿，可就比顿是天下第一号这一点而论，效果回回一样。老头儿有信念——或者说有过，除非近来这事把他整个摇散了——他相信金钱万能。伍德伯恩上校的信念呢，多少万金也买不动。
 
 ===Original===
 
-The time had been when the Marches would have taken a purely aesthetic view of the facts as they glimpsed them in this street of tenement-houses; when they would have contented themselves with saying that it was as picturesque as a street in Naples or Florence, and with wondering why nobody came to paint it; they would have thought they were sufficiently serious about it in blaming the artists for their failure to appreciate it, and going abroad for the picturesque when they had it here under their noses. It was to the nose that the street made one of its strongest appeals, and Mrs. March pulled up her window of the coupé. “Why does he take us through such a disgusting street?” she demanded, with an exasperation of which her husband divined the origin.
-“This driver may be a philanthropist in disguise,” he answered, with dreamy irony, “and may want us to think about the people who are not merely carried through this street in a coupé, but have to spend their whole lives in it, winter and summer, with no hopes of driving out of it, except in a hearse. I must say they don’t seem to mind it. I haven’t seen a jollier crowd anywhere in New York. They seem to have forgotten death a little more completely than any of their fellow-citizens, Isabel. And I wonder what they think of us, making this gorgeous progress through their midst. I suppose they think we’re rich, and hate us﻿—if they hate rich people; they don’t look as if they hated anybody. Should we be as patient as they are with their discomfort? I don’t believe there’s steam heat or an elevator in the whole block. Seven rooms and a bath would be more than the largest and genteelest family would know what to do with. They wouldn’t know what to do with the bath, anyway.”
-His monologue seemed to interest his wife apart from the satirical point it had for themselves. “You ought to get Mr. Fulkerson to let you work some of these New York sights up for *Every Other Week*, Basil; you could do them very nicely.”
-“Yes; I’ve thought of that. But don’t let’s leave the personal ground. Doesn’t it make you feel rather small and otherwise unworthy when you see the kind of street these fellow-beings of yours live in, and then think how particular you are about locality and the number of bellpulls? I don’t see even ratchets and speaking-tubes at these doors.”
+Why, March, you got convictions yourself!”
+“Have I?” said March. “I don’t know what they are.”
+“Well, neither do I; but I know you were ready to kick the trough over for them when the old man wanted us to bounce Lindau that time.”
+“Oh yes,” said March; he remembered the fact; but he was still uncertain just what the convictions were that he had been so stanch for.
+“I suppose we could have got along without you,” Fulkerson mused aloud. “It’s astonishing how you always *can* get along in this world without the man that is simply indispensable. Makes a fellow realize that he could take a day off now and then without deranging the solar system a great deal. Now here’s Coonrod﻿—or, rather, he isn’t. But that boy managed his part of the schooner so well that I used to tremble when I thought of his getting the better of the old man and going into a convent or something of that kind; and now here he is, snuffed out in half a second, and I don’t believe but what we shall be sailing along just as chipper as usual inside of thirty days. I reckon it will bring the old man to the point when I come to talk with him about who’s to be put in Coonrod’s place. I don’t like very well to start the subject with him; but it’s got to be done some time.”
+“Yes,” March admitted. “It’s terrible to think how unnecessary even the best and wisest of us is to the purposes of Providence. When I looked at that poor young fellow’s face sometimes﻿—so gentle and true and pure﻿—I used to think the world was appreciably richer for his being in it. But are we appreciably poorer for his being out of it now?”
+“No, I don’t reckon we are,” said Fulkerson. “And what a lot of the raw material of all kinds the Almighty must have, to *waste* us the way He seems to do. Think of throwing away a precious creature like Coonrod Dryfoos on one chance in a thousand of getting that old fool of a Lindau out of the way of being clubbed! For I suppose that was what Coonrod was up to. Say! Have you been round to see Lindau today?”
+Something in the tone or the manner of Fulkerson startled March. “No! I haven’t seen him since yesterday.”
+“Well, I don’t know,” said Fulkerson. “I guess I saw him a little while after you did, and that young doctor there seemed to feel kind of worried about him. Or not worried, exactly; they can’t afford to let such things worry them, I suppose; but﻿—”
+“He’s worse?” asked March.
 
 ===Chinese===
 
-换作从前，马奇夫妇对这条出租房街上瞥见的景象，会取一种纯然审美的看法；会满足于说它同那不勒斯或佛罗伦萨的一条街一样入画，再纳闷怎么没人来画它；他们会怪画家们有眼无珠，舍着鼻子底下的画境漂洋过海去找，还当自己是够严肃的了。这条街向鼻子发出的呼吁也顶强烈，马奇太太拉起了轿式马车的车窗。“他干吗带咱们穿这么条恶心的街？”她质问，那股怒气，丈夫一望便知来历。
-“这位车夫兴许是位化装的慈善家，”他带着悠悠的讥诣答道，“想叫咱们惦记惦记那些不光坐轿式马车路过这条街、而是冬夏全年得在里头过一辈子的人——想坐车出去，除非躺柩车。我得说，他们倒像并不在意。全纽约再没见过比他们更快活的一群。他们把死亡忘得比他们的同胞都彻底些，伊莎贝尔。我倒纳闷他们怎么看咱们——乘着这堂皇的排场从他们中间开过去。我谅他们当咱们是有钱人，恨咱们——倘若他们恨有钱人的话；他们瞧着可不像恨谁。换了咱们，受他们那份罪，能受得像他们那样耐性吗？我不信这一整片楼里有一处暖气或一部电梯。七间房带浴室，只怕顶大、顶体面的人家也不知道怎么消受。反正浴室他们是消受不来的。”
-他这篇独白，撇开扎他们自己的那点讽刺，倒像引起了她另一番兴味。“你该去求富尔克森先生，让你把这些纽约景观给《隔周刊》写一写，巴兹尔；你能写得漂亮。”
-“是；我也想过。可先别说离题的话。看见你的同类们住的这种街，再想想你对地段多讲究、门上拉铃非几根不可——你不觉得自己渺小，而且别的方面也不体面吗？这些门上，我连拉铃机关和对讲管都没看见一根。”
+呃，还有你，马奇，你自己就有信念！”
+“我有吗？”马奇说。“我可不知道我的信念是什么。”
+“呃，我也不知道；可我知道，那回老头儿要咱们把林道开掉，你为了那点信念，连马槽都掀得。”
+“哦，是的，”马奇说；这事他记得；可他那么坚定不移地守着的，究竟是些什么信念，他到这会儿还拿不准。
+“我看没有你，我们照样能撑下来，”富尔克森自言自语道。这世上的事就是这么怪：谁都离得开，连那顶顶少不了的人也不例外。这叫人明白，自己歇上一天半天，天体的运行乱不到哪儿去。就说库恩罗德吧——如今是说不成了。那孩子把他那一摊撑得那么好，我一想到他要是拗赢了老头儿，进修道院或者干那一类事去了，我还打哆嗦呢；可如今，他噗一下就没了，我敢说不出三十天，咱们这船照样开得欢实如常。我看等我去同老头儿谈库恩罗德的位子由谁补的时候，正好把他引到正题上。这个话头我不大愿意同他起；可早晚总得提。”
+“是啊，”马奇承认。“想想真可怕：连我们中间顶好、顶明白的人，在造化的安排里也是可有可无的。有时候我望着那可怜的年轻人的脸——那么温和、真挚、纯净——我常想，世界上有他，实在是要富足一分。如今他没了，我们当真就穷了一分么？”
+“不，我不觉得穷了，”富尔克森说。“上帝的原材料——各色各样的——该多得没法数，才经得起像祂这样地*糟蹋*咱们。你想想，为了千分之一的把握，叫林道那个老傻瓜免吃一顿警棍，就把库恩罗德·德赖富斯这样一件宝贝扔了！我料想库恩罗德当时就是打这个主意去的。嗳！你今天去看过林道没有？”
+富尔克森话音里、神色里有什么东西，叫马奇吃了一惊。“没有！打昨天起我就没见过他。”
+“呃，也说不上，”富尔克森说。“我大约比你晚一阵儿见的他，那儿那位年轻大夫像是有点为他担心。倒也说不上担心；他们那一行，想必也担不起这个心；只是——”
+“他不行了？”马奇问。
 
 ===Original===
 
-He craned his neck out of the window for a better look, and the children of discomfort cheered him, out of sheer good feeling and high spirits. “I didn’t know I was so popular. Perhaps it’s a recognition of my humane sentiments.”
-“Oh, it’s very easy to have humane sentiments, and to satirize ourselves for wanting eight rooms and a bath in a good neighborhood, when we see how these wretched creatures live,” said his wife. “But if we shared all we have with them, and then settled down among them, what good would it do?”
-“Not the least in the world. It might help us for the moment, but it wouldn’t keep the wolf from their doors for a week; and then they would go on just as before, only they wouldn’t be on such good terms with the wolf. The only way for them is to keep up an unbroken intimacy with the wolf; then they can manage him somehow. I don’t know how, and I’m afraid I don’t want to. Wouldn’t you like to have this fellow drive us round among the halls of pride somewhere for a little while? Fifth Avenue or Madison, uptown?”
-“No; we’ve no time to waste. I’ve got a place near Third Avenue, on a nice cross street, and I want him to take us there.” It proved that she had several addresses near together, and it seemed best to dismiss their coupé and do the rest of their afternoon’s work on foot. It came to nothing; she was not humbled in the least by what she had seen in the tenement-house street; she yielded no point in her ideal of a flat, and the flats persistently refused to lend themselves to it. She lost all patience with them.
-“Oh, I don’t say the flats are in the right of it,” said her husband, when she denounced their stupid inadequacy to the purposes of a Christian home. “But I’m not so sure that we are, either. I’ve been thinking about that home business ever since my sensibilities were dragged﻿—in a coupé﻿—through that tenement-house street. Of course, no child born and brought up in such a place as that could have any conception of home. But that’s because those poor people can’t give character to their habitations. They have to take what they can get. But people like us﻿—that is, of our means﻿—do give character to the average flat. It’s made to meet their tastes, or their supposed tastes; and so it’s made for social show, not for family life at all. Think of a baby in a flat! It’s a contradiction in terms; the flat is the negation of motherhood.
+“Oh, he didn’t say so. But I just wondered if you’d seen him today.”
+“I think I’ll go now,” said March, with a pang at heart. He had gone every day to see Lindau, but this day he had thought he would not go, and that was why his heart smote him. He knew that if he were in Lindau’s place Lindau would never have left his side if he could have helped it. March tried to believe that the case was the same, as it stood now; it seemed to him that he was always going to or from the hospital; he said to himself that it must do Lindau harm to be visited so much. But he knew that this was not true when he was met at the door of the ward where Lindau lay by the young doctor, who had come to feel a personal interest in March’s interest in Lindau.
+He smiled without gayety, and said, “He’s just going.”
+“What! Discharged?”
+“Oh no. He has been failing very fast since you saw him yesterday, and now﻿—” They had been walking softly and talking softly down the aisle between the long rows of beds. “Would you care to see him?”
+The doctor made a slight gesture toward the white canvas screen which in such places forms the death-chamber of the poor and friendless. “Come round this way﻿—he won’t know you! I’ve got rather fond of the poor old fellow. He wouldn’t have a clergyman﻿—sort of agnostic, isn’t he? A good many of these Germans are﻿—but the young lady who’s been coming to see him﻿—”
+They both stopped. Lindau’s grand, patriarchal head, foreshortened to their view, lay white upon the pillow, and his broad, white beard flowed upon the sheet, which heaved with those long last breaths. Beside his bed Margaret Vance was kneeling; her veil was thrown back, and her face was lifted; she held clasped between her hands the hand of the dying man; she moved her lips inaudibly.
 
 ===Chinese===
 
-他伸长脖子探出窗外想看个仔细，那些苦孩子冲他欢呼，纯粹出于好意和高兴。“我不知道自己这么有人缘。也许这是表彰我的人道情怀。”
-“哦，人道情怀，说说多容易；见了这些可怜人怎么活，再讥笑自己非要八间房带浴室、还要好地段，这多容易，”他妻子说。“可就算把咱们的家当全分给他们，再搬去同他们一块儿住，又顶什么用？”
-“顶不了一点儿用。眼下兴许救救咱们自己；可挡不住狼进他们家门一个礼拜；往后他们照旧过，只是同狼的交情不像原先那么好了。他们唯一的法子，是同狼维持一种不间断的亲密；这样狼总还有法子对付。怎么对付，我不知道，我怕也不想学。想不想叫这家伙带咱们到豪门的街上去兜一兜？第五大道或者麦迪逊大道，往上城去？”
-“不；咱们没工夫白耗。第三大道近边我有个地方，在一条不错的横街上，我要他带咱们去。”原来她手里有好几处地址，凑在一块儿；看来顶好把轿式马车打发掉，下午剩下的活儿靠两条腿。结果一无所获；出租房街里那番见闻一点没有叫她放低身段；公寓的理想她一寸不让，公寓们又顽固地不肯俯就她的理想。她对它们忍无可忍了。
-“哦，我也不是说公寓占理，”她数落它们配不上一个基督徒家庭的需求时，她丈夫说。“可咱们占不占理，我也拿不准。打从我的多情善感被装在轿式马车里拖过那条出租房街，我就一直琢磨‘家’这桩买卖。当然，生在、长在那样地方的孩子，对‘家’不可能有个概念。可那是因为那些可怜人给不了他们的住处一点性格。他们只能给什么住什么。可像咱们这样的人——就是说，咱们这种家底——倒真能给寻常公寓一点性格。它是照着这路人——或想当然的这路人——的口味造的；所以它为的是社交的排场，根本不是家庭生活。想想公寓里的婴儿！这词儿本身就自相矛盾；公寓是母性的否定。
-
-===Original===
-
-The flat means society life; that is, the pretence of social life. It’s made to give artificial people a society basis on a little money﻿—too much money, of course, for what they get. So the cost of the building is put into marble halls and idiotic decoration of all kinds. I don’t object to the conveniences, but none of these flats has a living-room. They have drawing-rooms to foster social pretence, and they have dining-rooms and bedrooms; but they have no room where the family can all come together and feel the sweetness of being a family. The bedrooms are black-holes mostly, with a sinful waste of space in each. If it were not for the marble halls, and the decorations, and the foolishly expensive finish, the houses could be built round a court, and the flats could be shaped something like a Pompeiian house, with small sleeping-closets﻿—only lit from the outside﻿—and the rest of the floor thrown into two or three large cheerful halls, where all the family life could go on, and society could be transacted unpretentiously. Why, those tenements are better and humaner than those flats! There the whole family lives in the kitchen, and has its consciousness of being; but the flat abolishes the family consciousness. It’s confinement without coziness; it’s cluttered without being snug. You couldn’t keep a self-respecting cat in a flat; you couldn’t go down cellar to get cider. No! the Anglo-Saxon home, as we know it in the Anglo-Saxon house, is simply impossible in the Franco-American flat, not because it’s humble, but because it’s false.”
-“Well, then,” said Mrs. March, “let’s look at houses.”
-He had been denouncing the flat in the abstract, and he had not expected this concrete result. But he said, “We will look at houses, then.”
-
-===Chinese===
-
-公寓意味着社交生活；也就是社交生活的装样子。它是造来叫做作的人拿一点钱买个社交底子的——这钱当然太贵，买不来他们要的。所以盖楼的钱全砸在大理石门厅和各式愚蠢的装潢上。便利我不反对，可这些公寓没有一间起坐间。它们有客厅，专供社交的虚荣滋长；有饭厅、有卧室；就是没有一间屋子，能让全家聚在一处，尝一尝做一家人的甜头。卧室多半是黑洞，间间都罪过地糟蹋着地方。要不是大理石门厅、装潢，还有那些蠢贵的收尾，这些楼本可以围着一方院子盖，公寓也可以造得有点像庞贝的宅子——小小的卧室只从外头采光——余下的楼面并成两三间敞亮的大堂屋，全家的日子都在里头过，社交也过得毫不装模作样。喍，那些出租房反倒比这些公寓强、比它们合人性！在那儿一家人全住在厨房里，还知道自己存在着；公寓却把一家人的意识取消掉。它是拘禁而不温馨；是拥塞而不安适。公寓里连一只有自尊的猫都养不住；想下地窖取苹果酒也不行。不行！盎格鲁-撒克逊的家，咱们在盎格鲁-撒克逊宅子里认得的那个家，在法美式的公寓里根本不可能——不是因为它寒碜，是因为它虚假。”
-“那么，”马奇太太说，“咱们看宅子去。”
-他原是就抽象而骂公寓，没料到落下这么个具体结果。可他说：“那就看宅子去。”
-
-## Part Fifth / 第五部
-===Original===
-
-
-
-===Chinese===
-
-第五部
-
-## Part First / 第一部
-===Original===
-
-
-
-===Chinese===
-
-第一部
-
-## Part Fourth / 第四部
-===Original===
-
-
-
-===Chinese===
-
-第四部
-
-## Part Second / 第二部
-===Original===
-
-
-
-===Chinese===
-
-第二部
-
-## Part Third / 第三部
-===Original===
-
-
-
-===Chinese===
-
-第三部
-
-### V / 五
-===Original===
-
-His wife made no attempt to renew their talk before March went to his business in the morning, and they parted in dry offence. Their experience was that these things always came right of themselves at last, and they usually let them. He knew that she had really tried to consent to a thing that was repugnant to her, and in his heart he gave her more credit for the effort than he had allowed her openly. She knew that she had made it with the reservation he accused her of, and that he had a right to feel sore at what she could not help. But he left her to brood over his ingratitude, and she suffered him to go heavy and unfriended to meet the chances of the day. He said to himself that if she had assented cordially to the conditions of Fulkerson’s offer, he would have had the courage to take all the other risks himself, and would have had the satisfaction of resigning his place. As it was, he must wait till he was removed; and he figured with bitter pleasure the pain she would feel when he came home some day and told her he had been supplanted, after it was too late to close with Fulkerson.
-He found a letter on his desk from the secretary, “Dictated,” in typewriting, which briefly informed him that Mr. Hubbell, the Inspector of Agencies, would be in Boston on Wednesday, and would call at his office during the forenoon. The letter was not different in tone from many that he had formerly received; but the visit announced was out of the usual order, and March believed he read his fate in it. During the eighteen years of his connection with it﻿—first as a subordinate in the Boston office, and finally as its general agent there﻿—he had seen a good many changes in the Reciprocity; presidents, vice-presidents, actuaries, and general agents had come and gone, but there had always seemed to be a recognition of his efficiency, or at least sufficiency, and there had never been any manner of trouble, no question of accounts, no apparent dissatisfaction with his management, until latterly, when there had begun to come from headquarters some suggestions of enterprise in certain ways, which gave him his first suspicions of his clerk Watkins’s willingness to succeed him; they embodied some of Watkins’s ideas.
-
-===Chinese===
-
-第二天早上马奇去上班前，妻子没有再提他们那场话，两人干巴巴地怄着气分了手。凭他们的经验，这类事情到头来总会自己好起来，他们通常也就由它去。他知道她方才真努力过，想应承一件她厌恶的事；他心里给这份努力记的功，比当面给她的多。她知道自己应承时确实留着被他指责的那点保留，也知道自己管不住的地方，他有权利感到痛。可他由她去反刍他的忘恩负义，她也由他带着一肚子沉重、没个亲近的人，去迎接这一天里种种的变数。他对自己说：倘若她当时痛痛快快应承了富尔克森开出的条件，他就有胆子把别的风险一肩挑，还能享受辞职的痛快。如今呢，只好等人家来撤他；他苦中带甜地想象：哪天他回家告诉她自己被人顶了，而同富尔克森成交已经太迟，她该多么心疼。
-他在桌上发现一封秘书的来信，打字机打的，注明“口授”，简短通知他：代理稽查哈贝尔先生星期三到波士顿，上午将到他办公室来访。这封信的口气同他往常收到的许多没有两样；可宣布的这次来访不合常规，马奇相信他在里头读出了自己的命运。他同这家公司相连十八年——先当波士顿分处的属员，最后当上这里的总代理——这十八年里他眼见互惠人寿换了不少花样；总裁、副总裁、精算师、总代理来了又去，可上层似乎一向认可他的能干，至少认可他的胜任，从来没有闹过什么别扭：账目没有问题，对他的经营也看不出不满；直到近来，总部开始送来某些方面“进取”的建议，才叫他头一回疑心他的文书沃特金斯有接替他的意思；那些建议里有几条正是沃特金斯的主意。
-
-===Original===
-
-The things proposed seemed to March undignified, and even vulgar; he had never thought himself wanting in energy, though probably he had left the business to take its own course in the old lines more than he realized. Things had always gone so smoothly that he had sometimes fancied a peculiar regard for him in the management, which he had the weakness to attribute to an appreciation of what he occasionally did in literature, though in saner moments he felt how impossible this was. Beyond a reference from Mr. Hubbell to some piece of March’s which had happened to meet his eye, no one in the management ever gave a sign of consciousness that their service was adorned by an obscure literary man; and Mr. Hubbell himself had the effect of regarding the excursions of March’s pen as a sort of joke, and of winking at them; as he might have winked if once in a way he had found him a little the gayer for dining.
-March wore through the day gloomily, but he had it on his conscience not to show any resentment toward Watkins, whom he suspected of wishing to supplant him, and even of working to do so. Through this self-denial he reached a better mind concerning his wife. He determined not to make her suffer needlessly, if the worst came to the worst; she would suffer enough, at the best, and till the worst came he would spare her, and not say anything about the letter he had got.
-But when they met, her first glance divined that something had happened, and her first question frustrated his generous intention. He had to tell her about the letter. She would not allow that it had any significance, but she wished him to make an end of his anxieties and forestall whatever it might portend by resigning his place at once. She said she was quite ready to go to New York; she had been thinking it all over, and now she really wanted to go. He answered, soberly, that he had thought it over, too; and he did not wish to leave Boston, where he had lived so long, or try a new way of life if he could help it. He insisted that he was quite selfish in this; in their concessions their quarrel vanished; they agreed that whatever happened would be for the best; and the next day he went to his office fortified for any event.
-His destiny, if tragical, presented itself with an aspect which he might have found comic if it had been another’s destiny. Mr.
-
-===Chinese===
-
-那些提议的事在马奇看来有失体面，简直流俗；他从不觉得自己缺魄力，虽然多半他把这摊生意放任在旧轨道上滑行，比他自己意识到的还多。事情一向顺遂，以致他有时幻想上层对他有一份特别的眷顾；他有个弱点，把这份眷顾归因于上层赏识他偶尔弄弄文学，虽然神志清明的时候他也觉得这不可能。上层里除了哈贝尔先生有一回提过一句恰好入他眼的马奇的什么文章，谁也不曾露出一点知觉，知道他们的机构里点缀着一位无名的文人；而哈贝尔先生本人的态度，是把马奇的笔头出游当作一类玩笑，睷一只眼闭一只眼——好比偶尔发现他哪天喝了两盅、兴致略高，也就眨一眨眼那样。
-马奇阴沉地挨过了这一天；可他心里记着一条：不能对沃特金斯露一点怨色——他疑心这人想顶他，甚至正在钻营。熬过这份克己，他对妻子的气也顺了些。他打定主意：真到山穷水尽，也不叫她白受罪；最好的情形她受的罪也够多了；在水尽之前他要护着她，收到的信一个字也不提。
-可两人一见面，她第一眼就看出出了事，第一问就把他那番美意问垮了。他只好把信的事说了。她不认这信有什么深意，只希望他把焦虑一刀了断，先发制人，立刻辞职。她说她已经完全预备好去纽约；这事她翻来覆去想了个透，如今是真心想去了。他郑重地答：他也想了个透；他不愿离开住了这么久的波士顿，能不另起一行炉灶就不另起。他一口咬定这上头他自私得很；两人各自退了一步，那场气也散了；他们一致认为，无论怎样都是好的；第二天他去上班，任什么变故都扛得住了。
-他的命运，倘若是出悲剧，那它摆出的那副架子，落在别人身上他多半会觉得是喜剧。哈贝尔
-
-===Original===
-
-Hubbell brought March’s removal, softened in the guise of a promotion. The management at New York, it appeared, had acted upon a suggestion of Mr. Hubbell’s, and now authorized him to offer March the editorship of the monthly paper published in the interest of the company; his office would include the authorship of circulars and leaflets in behalf of life-insurance, and would give play to the literary talent which Mr. Hubbell had brought to the attention of the management; his salary would be nearly as much as at present, but the work would not take his whole time, and in a place like New York he could get a great deal of outside writing, which they would not object to his doing.
-Mr. Hubbell seemed so sure of his acceptance of a place in every way congenial to a man of literary tastes that March was afterward sorry he dismissed the proposition with obvious irony, and had needlessly hurt Hubbell’s feelings; but Mrs. March had no such regrets. She was only afraid that he had not made his rejection contemptuous enough. “And now,” she said, “telegraph Mr. Fulkerson, and we will go at once.”
-“I suppose I could still get Watkins’s former place,” March suggested.
-“Never!” she retorted. “Telegraph instantly!”
-They were only afraid now that Fulkerson might have changed his mind, and they had a wretched day in which they heard nothing from him. It ended with his answering March’s telegram in person. They were so glad of his coming, and so touched by his satisfaction with his bargain, that they laid all the facts of the case before him. He entered fully into March’s sense of the joke latent in Mr. Hubbell’s proposition, and he tried to make Mrs. March believe that he shared her resentment of the indignity offered her husband.
-March made a show of willingness to release him in view of the changed situation, saying that he held him to nothing. Fulkerson laughed, and asked him how soon he thought he could come on to New York. He refused to reopen the question of March’s fitness with him; he said they had gone into that thoroughly, but he recurred to it with Mrs. March, and confirmed her belief in his good sense on all points. She had been from the first moment defiantly confident of her husband’s ability, but till she had talked the matter over with Fulkerson she was secretly not sure of it; or, at least, she was not sure that March was not right in distrusting himself.
-
-===Chinese===
-
-先生带来的，是马奇的罢免，却包装成升迁，裹了一层软和。原来纽约总管理层采纳了哈贝尔先生的一项建议，授权他向马奇提出：请他出任公司所办宣传月刊的主编；这职位还兼管为人寿保险撰写传单、小册子，正好让哈贝尔先生引荐给上层的文学才华有个用武之地；薪水同眼下差不多，事务又不占全副工夫，在纽约那种地方，外头的写作活计他能接一大堆，公司也不会反对。
-哈贝尔先生那么有把握，认定这样一个处处投合文人趣味的位子必定被接受，事后马奇很后悔自己只用一眼讥诣就打发了这提议，无缘无故伤了哈贝尔的感情；马奇太太可没有这份悔意。她只怕他回绝得不够轻蔑。“这下，”她说，“给富尔克森先生拍电报，咱们这就走。”
-“我谅我还捞得着沃特金斯原先的位子，”马奇提议。
-“想也别想！”她顶回去。“立刻拍！”
-如今他们只怕富尔克森变了卦；音讯全无地熬了倒霉的一天，末了是他亲自登门，回了马奇的电报。他的到来叫他们那么欢喜，他对这笔买卖的那份得意又那么叫人感动，他们就把事情的原原本本都摆给了他。马奇觉得哈贝尔先生的提议里埋着笑话，富尔克森全盘会意；他又极力叫马奇太太相信，她丈夫受的这一份侮辱，他也义愤填膦。
-马奇做出一副愿意放手的姿态，说局面既已变了，他不追究他什么责任。富尔克森哈哈一笑，问他多快能来纽约。马奇够不够格的问题，他拒绝重开；说那个他们早掰扯透了；可他在马奇太太那边又绕回来，处处印证了她对丈夫见识的信心。她打第一刻起就对丈夫的才干摆出一副挑衅式的笃定；可在同富尔克森谈透之前，她私下并没有底；至少，她拿不准马奇信不过自己是不是信得有理。
-
-===Original===
-
-When she clearly understood, now, what Fulkerson intended, she had no longer a doubt. He explained how the enterprise differed from others, and how he needed for its direction a man who combined general business experience and business ideas with a love for the thing and a natural aptness for it. He did not want a young man, and yet he wanted youth﻿—its freshness, its zest﻿—such as March would feel in a thing he could put his whole heart into. He would not run in ruts, like an old fellow who had got hackneyed; he would not have any hobbies; he would not have any friends or any enemies. Besides, he would have to meet people, and March was a man that people took to; she knew that herself; he had a kind of charm. The editorial management was going to be kept in the background, as far as the public was concerned; the public was to suppose that the thing ran itself. Fulkerson did not care for a great literary reputation in his editor﻿—he implied that March had a very pretty little one. At the same time the relations between the contributors and the management were to be much more intimate than usual. Fulkerson felt his personal disqualification for working the thing socially, and he counted upon Mr. March for that; that was to say, he counted upon Mrs. March.
-She protested he must not count upon her; but it by no means disabled Fulkerson’s judgment in her view that March really seemed more than anything else a fancy of his. He had been a fancy of hers; and the sort of affectionate respect with which Fulkerson spoke of him laid forever some doubt she had of the fineness of Fulkerson’s manners and reconciled her to the graphic slanginess of his speech.
-The affair was now irretrievable, but she gave her approval to it as superbly as if it were submitted in its inception. Only, Mr. Fulkerson must not suppose she should ever like New York. She would not deceive him on that point. She never should like it. She did not conceal, either, that she did not like taking the children out of the Friday afternoon class; and she did not believe that Tom would ever be reconciled to going to Columbia. She took courage from Fulkerson’s suggestion that it was possible for Tom to come to Harvard even from New York; and she heaped him with questions concerning the domiciliation of the family in that city.
-
-===Chinese===
-
-如今她清清楚楚明白了富尔克森的打算，疑心全消。他讲清这桩事业同别桩怎么个不同法，讲清他需要怎样一个人来掌舵：既要有一般的生意历练、生意头脑，又要爱好这一行，天生对路。他不要年轻人，可又要年轻——要那份新鲜、那份兴头——马奇碰上一件能掏整颗心的事，自会有这一口。他不会像跑惯了辙的老家伙那样墨守成规；他没有什么癖好；他没什么朋友，也没什么冤家。再说，还得会应酬人，而马奇是人缘好的人；这个她自己知道；他有一种说不出的招人喜欢。编辑那边，对公众要尽量往后站；公众要以为这桩事是自己转起来的。富尔克森不稀罕他的主编有多大的文学名声——他暗示马奇那一小点儿名声怪不错——但同时，撰稿人同管理层的关系又要比寻常亲密得多。富尔克森自知这桩事的社交应酬他玩不转，他把这一层指望在马奇先生身上；也就是说，指望在马奇太太身上。
-她抗议说可别指望她；可在她看来，马奇实在是富尔克森的一件偏爱，这丝毫也不折损富尔克森的眼力。他原是她的一件偏爱；富尔克森说起他来那份又亲又敬的口气，把她心里对富尔克森风度的几分疑虑永远压平了，也叫她听得惯他满口生动的行话。
-事到如今已无回头路，可她批起这桩事来还是那般雍容，仿佛它刚起头送来给她裁夺似的。只是富尔克森先生休想她将来会喜欢纽约。这一点她不哄他。她永远不会喜欢它。她也不隐瞒：把孩子们拉出星期五下午班，她不甘心；汤姆肯不肯认哥伦比亚的命，她也不信。听富尔克森说汤姆住纽约也照样能考哈佛，她才壮起来；跟着就拿全家在那座城里如何落脚的事，把他问了个底朝天。
-
-===Original===
-
-He tried to know something about the matter, and he succeeded in seeming interested in points necessarily indifferent to him.
-
-===Chinese===
-
-这桩事他尽力装懂，在那些于他本无所谓的问题上，也果然装出了兴味。
-
-### VI / 六
-===Original===
-
-In the uprooting and transplanting of their home that followed, Mrs. March often trembled before distant problems and possible contingencies, but she was never troubled by present difficulties. She kept up with tireless energy; and in the moments of dejection and misgiving which harassed her husband she remained dauntless, and put heart into him when he had lost it altogether.
-She arranged to leave the children in the house with the servants, while she went on with March to look up a dwelling of some sort in New York. It made him sick to think of it; and, when it came to the point, he would rather have given up the whole enterprise. She had to nerve him to it, to represent more than once that now they had no choice but to make this experiment. Every detail of parting was anguish to him. He got consolation out of the notion of letting the house furnished for the winter; that implied their return to it, but it cost him pangs of the keenest misery to advertise it; and, when a tenant was actually found, it was all he could do to give him the lease. He tried his wife’s love and patience as a man must to whom the future is easy in the mass but terrible as it translates itself piecemeal into the present. He experienced remorse in the presence of inanimate things he was going to leave as if they had sensibly reproached him, and an anticipative homesickness that seemed to stop his heart. Again and again his wife had to make him reflect that his depression was not prophetic. She convinced him of what he already knew, and persuaded him against his knowledge that he could be keeping an eye out for something to take hold of in Boston if they could not stand New York. She ended by telling him that it was too bad to make her comfort him in a trial that was really so much more a trial to her. She had to support him in a last access of despair on their way to the Albany depot the morning they started to New York; but when the final details had been dealt with, the tickets bought, the trunks checked, and the handbags hung up in their car, and the future had massed itself again at a safe distance and was seven hours and two hundred miles away, his spirits began to rise and hers to sink. He would have been willing to celebrate the taste, the domestic refinement, of the ladies’ waiting-room in the depot, where they had spent a quarter of an hour before the train started.
-
-===Chinese===
-
-随后那场拔根移居的工程里，马奇太太在远虑和可能的意外面前常常发怵，眼前的难处却从不叫她为难。她撑持得不倦；丈夫被沮丧疑虑纠缠的时刻，她始终无畏，他彻底泄了气，她就给他打气。
-她安排孩子们同仆人留在宅子里，自己随马奇先去纽约寻个落脚处。一想这个他就发怵；事到临头，他宁可把整桩事业撒手。得她给他鼓劲，还得不止一回地开导：如今他们已别无选择，只剩这一试。离别的一枝一节，对他都是苦刑。把房子带家具过冬租出去，这主意叫他得着一点安慰：那意味着他们还要回来；可登出租启事，又剜心剜肺地疼；等真寻着了租客，把租约交出去，他已是尽了全力。他这样磨妻子的爱心和耐性——未来这东西，笼统看是轻松的，一星一点落到眼前就可怕。他面对要留下的那些器物竟会愧疚，仿佛它们有知觉、在无声地责备他；一阵先期的乡愁涌上来，几乎堵住他的心。妻子只得一遍遍叫他醒悟：他的颓丧不是什么先兆。她叫他信服了他本就知道的道理，又劝得他违背自己的见识，相信万一纽约立不住，他还能在波士顿留意着别的门路。末了她只得说：这场磨难对她实在是磨难得多，还要她来宽慰他，未免说不过去。动身去纽约那天早晨，去奥尔巴尼车站的路上，她还得架住他最后一阵绝望；可等一切手续办完，票买了，行李托运了，手提包挂上车厢的钩子，未来又缩回安全距离之外——隔着七个钟头、两百英里——他的兴致升起来，她的兴致沉下去。开车前他们在车站的女宾候车室里坐过一刻钟，他简直愿意为那间屋子的品味、那股居家的高雅写一篇颂文。
-
-===Original===
-
-He said he did not believe there was another station in the world where mahogany rocking-chairs were provided; that the dull-red warmth of the walls was as cozy as an evening lamp, and that he always hoped to see a fire kindled on that vast hearth and under that aesthetic mantel, but he supposed now he never should. He said it was all very different from that tunnel, the old Albany depot, where they had waited the morning they went to New York when they were starting on their wedding journey.
-“The *morning*, Basil!” cried his wife. “We went at *night*; and we were going to take the boat, but it stormed so!” She gave him a glance of such reproach that he could not answer anything, and now she asked him whether he supposed their cook and second girl would be contented with one of those dark holes where they put girls to sleep in New York flats, and what she should do if Margaret, especially, left her. He ventured to suggest that Margaret would probably like the city; but, if she left, there were plenty of other girls to be had in New York. She replied that there were none she could trust, and that she knew Margaret would not stay. He asked her why she took her, then﻿—why she did not give her up at once; and she answered that it would be inhuman to give her up just in the edge of the winter. She had promised to keep her; and Margaret was pleased with the notion of going to New York, where she had a cousin.
-“Then perhaps she’ll be pleased with the notion of staying,” he said.
-“Oh, much you know about it!” she retorted; and, in view of the hypothetical difficulty and his want of sympathy, she fell into a gloom, from which she roused herself at last by declaring that, if there was nothing else in the flat they took, there should be a light kitchen and a bright, sunny bedroom for Margaret. He expressed the belief that they could easily find such a flat as that, and she denounced his fatal optimism, which buoyed him up in the absence of an undertaking and let him drop into the depths of despair in its presence.
-He owned this defect of temperament, but he said that it compensated the opposite in her character. “I suppose that’s one of the chief uses of marriage; people supplement one another, and form a pretty fair sort of human being together. The only drawback to the theory is that unmarried people seem each as complete and whole as a married pair.”
-
-===Chinese===
-
-他说他不信世上还有第二个车站备着红木摇椅；说墙上那暗红的暖意，温馨得如同一盏夜灯；说他一直盼着哪天望见那巨大的壁炉里、那美观的壁炉架下生起火来，可如今怕是盼不到了。他说这同那个地窖似的旧奥尔巴尼车站全然两样——当年他们动身去纽约、开始新婚之旅的那个早晨，就在那儿候车。
-“*早晨*，巴兹尔！”他妻子叫起来。“咱们是*夜里*走的；本打算搭船，可雨下得那么大！”她那记责备的眼色，叫他一句话也答不上来。随后她问他：他当真以为，厨娘和二丫头会住得惯纽约公寓里那种塞女孩儿们睡觉的黑洞吗？万一玛格丽特——尤其她——撩挑子，她可怎么办？他斗胆进言说，玛格丽特多半会喜欢城里；她若真走，纽约有的是别的女孩儿可雇。她答：可靠的半个也没有；又说她料定玛格丽特待不长。他问，那为什么还带上她——为什么不趍早辞掉；她答：眼看要入冬，这时候辞人，不仁义。她答应过留她；玛格丽特倒是一心想去纽约，她有个表姐妹在那儿。
-“那她说不定也一心想留下呢，”他说。
-“哦，你懂得什么！”她顶回来；为着这个假想的难题，也为着他这份不同情，她坠入一阵阴郁；末了自己挣扎出来，宣布说：他们租的公寓里别的可以没有，玛格丽特必须有一间亮堂的厨房、一间向阳的好卧室。他表示相信这样的公寓好找；她痛斥他这致命的乐观——没影儿的事它托着他，真有了事，它倒撒手叫他跌进绝望的深渊。
-他认领这笔脾气上的亏欠，可说它正好补她性格里相反的那一笔。“我想这是婚姻的主要用途之一：人同人互补，合起来凑成一个还像样的人。这理论唯一的漏洞是，没结婚的人瞧着也个个囫囵，同一对夫妻一样齐全。”
-
-===Original===
-
-She refused to be amused; she turned her face to the window and put her handkerchief up under her veil.
-It was not till the dining-car was attached to their train that they were both able to escape for an hour into the carefree mood of their earlier travels, when they were so easily taken out of themselves. The time had been when they could have found enough in the conjectural fortunes and characters of their fellow-passengers to occupy them. This phase of their youth had lasted long, and the world was still full of novelty and interest for them; but it required all the charm of the dining-car now to lay the anxieties that beset them. It was so potent for the moment, however, that they could take an objective view at their sitting cozily down there together, as if they had only themselves in the world. They wondered what the children were doing, the children who possessed them so intensely when present, and now, by a fantastic operation of absence, seemed almost nonexistent. They tried to be homesick for them, but failed; they recognized with comfortable self-abhorrence that this was terrible, but owned a fascination in being alone; at the same time, they could not imagine how people felt who never had any children. They contrasted the luxury of dining that way, with every advantage except a band of music, and the old way of rushing out to snatch a fearful joy at the lunch-counters of the Worcester and Springfield and New Haven stations. They had not gone often to New York since their wedding journey, but they had gone often enough to have noted the change from the lunch-counter to the lunch-basket brought in the train, from which you could subsist with more ease and dignity, but seemed destined to a superabundance of pickles, whatever you ordered.
-They thought well of themselves now that they could be both critical and tolerant of flavors not very sharply distinguished from one another in their dinner, and they lingered over their coffee and watched the autumn landscape through the windows.
-“Not quite so loud a pattern of calico this year,” he said, with patronizing forbearance toward the painted woodlands whirling by. “Do you see how the foreground next the train rushes from us and the background keeps ahead of us, while the middle distance seems stationary? I don’t think I ever noticed that effect before.
-
-===Chinese===
-
-她不肯被逗笑；把脸转向车窗，把手帕掩到面纱底下。
-直到餐车挂上他们的列车，两人才得着一个钟头，逃回早年旅行里那种无忧无虑的心境——当年他们多么容易就被带出了自我。也曾有过那样的年月：光凭猜想同车旅客的身世脾性，就够他们消磨一路。他们青春里的这个阶段延续了许久，世界对他们还满处新鲜有趣；可如今，非得餐车全套的魅力，才压得住围攻他们的焦虑。好在那一刻它真灵验，两人竟能客观地打量自己这么舒舒服服对坐着，仿佛天地间只剩他们俩。他们纳闷孩子们这会儿在干什么——在场时把他们占得满满登登的孩子们，如今一别，仿佛隔着一层奇妙的虚空，几乎不存在了。他们想为孩子们害一点相思，却害不成；他们带着惬意的自我嫌恶承认这太不像话，可又认账：两个人单独在一处自有一股迷醉；同时又想象不出，没有儿女的人心里是副什么滋味。他们把这样进餐的奢华——除了一支乐队，样样俱全——同老日子比了比：从前只能冲下站台，在伍斯特、斯普林菲尔德、纽黑文各站的便餐柜前抢一口提心吊胆的快活。新婚之旅以后他们不常去纽约，可也去得够多，见得出从便餐柜到送上车的便餐篮的那番变化：靠便餐篮过活，体面从容得多，只是不论你点什么，仿佛命中注定要就一大把酸黄瓜。
-此刻他们对自己颇为满意：面对一顿滋味彼此不大分得清的饭菜，居然既挑剔得出又容得下；他们慢条斯理喝着咖啡，隔窗望秋天的景致。
-“今年的印花布花样没去年那么吵，”他说，带着长者般的宽容，看着窗外飞旋的彩绘林莽。“你看出来没有：紧贴火车的近景朝我们身后飞逃，远景一路跑在我们前头，中景却像不动？这个效果我从前竟没留意过。
-
-===Original===
-
-There ought to be something literary in it: retreating past and advancing future and deceitfully permanent present﻿—something like that?”
-His wife brushed some crumbs from her lap before rising. “Yes. You mustn’t waste any of these ideas now.”
-“Oh no; it would be money out of Fulkerson’s pocket.”
-
-===Chinese===
-
-这里头该有点文章可做：后撤的过去，挺进的未来，还有貌似恒久的现在——诸如此类？”
-他妻子起身前掸了掸裙裾上的面包屑。“是该做点什么。如今这些念头，一个也不许糟蹋。”
-“哦不；糟蹋一个，就是从富尔克森口袋里掏钱。”
-
-### VII / 七
-===Original===
-
-They went to a quiet hotel far downtown, and took a small apartment which they thought they could easily afford for the day or two they need spend in looking up a furnished flat. They were used to staying at this hotel when they came on for a little outing in New York, after some rigid winter in Boston, at the time of the spring exhibitions. They were remembered there from year to year; the colored call-boys, who never seemed to get any older, smiled upon them, and the clerk called March by name even before he registered. He asked if Mrs. March were with him, and said then he supposed they would want their usual quarters; and in a moment they were domesticated in a far interior that seemed to have been waiting for them in a clean, quiet, patient disoccupation ever since they left it two years before. The little parlor, with its gilt paper and ebonized furniture, was the lightest of the rooms, but it was not very light at noonday without the gas, which the bellboy now flared up for them. The uproar of the city came to it in a soothing murmur, and they took possession of its peace and comfort with open celebration. After all, they agreed, there *was* no place in the world so delightful as a hotel apartment like that; the boasted charms of home were nothing to it; and then the magic of its being always there, ready for anyone, everyone, just as if it were for someone alone: it was like the experience of an *Arabian Nights* hero come true for all the race.
-“Oh, *why* can’t we always stay here, just we two!” Mrs. March sighed to her husband, as he came out of his room rubbing his face red with the towel, while she studied a new arrangement of her bonnet and handbag on the mantel.
-“And ignore the past? I’m willing. I’ve no doubt that the children could get on perfectly well without us, and could find some lot in the scheme of Providence that would really be just as well for them.”
-“Yes; or could contrive somehow never to have existed. I should insist upon that. If they *are*, don’t you see that we couldn’t wish them *not to be*?”
-“Oh yes; I see your point; it’s simply incontrovertible.”
-She laughed and said: “Well, at any rate, if we can’t find a flat to suit us we can all crowd into these three rooms somehow, for the winter, and then browse about for meals. By the week we could get them much cheaper; and we could save on the eating, as they do in Europe.
-
-===Chinese===
-
-他们住进下城远处一家清静的旅馆，开了个小套间——找带家具公寓不过一两天的事，这个他们觉得满住得起。从前波士顿的严冬过后，趁春季画展的时节来纽约小游，他们惯住这家旅馆。旅馆一年一年记得他们；那些仿佛永远不老的侍应生朝他们微笑；账房先生没等马奇登记就唤出了他的名字。他问马奇太太可同来，随即说想必还是要老房间；不一刻，他们就在旅馆深处安顿下来，那地方干净、清静、闲适地空守着，仿佛自他们两年前离开后一直在等他们。金壁纸、乌木家具的小客厅是几间屋里顶亮堂的，可正午不点煤气灯也不见得多亮，侍应生这时替他们把灯点得雪亮。城市的喧嚣传到这里，成了一种安神的絮语；他们敞开胸怀庆祝着占有了它的安宁与舒适。说到底，两人都承认，世上再没有比这样一套旅馆房间更可爱的去处了；家那被夸耀的魅力在它面前不值一提；何况它那点魔法——永远守在那儿，为任何人、每个人备着，又仿佛单为某一个人备着：这简直是《一千零一夜》男主角的奇遇，落到了全人类头上。
-“哦，干吗咱们不能老住在这儿，就咱们俩！”马奇从房里出来，拿毛巾把脸搓得通红，马奇太太正对着壁炉架打量她帽子和手袋的新摆法，冲他叹道。
-“把过去一笔勾销？我乐意。孩子们离了咱们保准过得好好儿的，也能在造化的安排里寻着一桩对他们真正同样好的日子。”
-“是；要不就想个法子压根儿不曾存在过。这一点我非坚持不可。他们既然*存在*了，你懂吗，咱们就不能盼他们*不曾存在*。”
-“哦是；你这论点我懂；简直驳无可驳。”
-她笑了，说：“呃，起码这样：倘若找不着合意的公寓，咱们全家就把这三间屋挤它一冬，吃饭四处打游击。按周算房钱便宜得多；吃的上也省得起，像在欧洲那样。
-
-===Original===
-
-Or on something else.”
-“Something else, probably,” said March. “But we won’t take this apartment till the ideal furnished flat winks out altogether. We shall not have any trouble. We can easily find someone who is going South for the winter and will be glad to give up their flat ‘to the right party’ at a nominal rent. That’s my notion. That’s what the Evanses did one winter when they came on here in February. All but the nominality of the rent.”
-“Yes, and we could pay a very good rent and still save something on letting our house. You can settle yourselves in a hundred different ways in New York, that is one merit of the place. But if everything else fails, we can come back to this. I want you to take the refusal of it, Basil. And we’ll commence looking this very evening as soon as we’ve had dinner. I cut a lot of things out of the *Herald* as we came on. See here!”
-She took a long strip of paper out of her handbag with minute advertisements pinned transversely upon it, and forming the effect of some glittering nondescript vertebrate.
-“Looks something like the sea-serpent,” said March, drying his hands on the towel, while he glanced up and down the list. “But we shan’t have any trouble. I’ve no doubt there are half a dozen things there that will do. You haven’t gone uptown? Because we must be near the *Every Other Week* office.”
-“No; but I *wish* Mr. Fulkerson hadn’t called it that! It always makes one think of ‘jam yesterday and jam tomorrow, but never jam today,’ in *Through the Looking-Glass*. They’re all in this region.”
-They were still at their table, beside a low window, where some sort of never-blooming shrub symmetrically balanced itself in a large pot, with a leaf to the right and a leaf to the left and a spear up the middle, when Fulkerson came stepping square-footedly over the thick dining-room carpet. He wagged in the air a gay hand of salutation at sight of them, and of repression when they offered to rise to meet him; then, with an apparent simultaneity of action he gave a hand to each, pulled up a chair from the next table, put his hat and stick on the floor beside it, and seated himself.
-“Well, you’ve burned your ships behind you, sure enough,” he said, beaming his satisfaction upon them from eyes and teeth.
-“The ships are burned,” said March, “though I’m not sure we alone did it.
-
-===Chinese===
-
-要不从别处省。”
-“多半得从别处省，”马奇说。“可不到带家具的理想公寓彻底绝了迹，咱们不订这套。麻烦不了。找一位要去南方过冬的人家，乐意把公寓‘让给合适的主顾’，只收个象征性的租金——这样的容易找。我是这么盘算的。埃文斯家当年二月里来，就是这么办的。只是那租金没象征成。”
-“是；咱们哪怕付一笔顶体面的租金，比起自家房子租出去还是省。在纽约安家有一百样安法，这是此地的一德。可万般不成，咱们还回这儿来。这套你要去说定，巴兹尔。今晚一吃过饭咱们就动手找。来的路上我从《先驱报》上铰下一大批。瞧！”
-她从手袋里抽出一条长纸带，上面横别着一条条小小的广告，拼出一种鱻光闪闪、不伦不类的脊椎动物的效果。
-“倒像条大海蛇，”马奇说，一面拿毛巾擦手，一面上下扫那张单子。“可咱们麻烦不了。这里头总有五六样中用的。你没挑上城的？咱们可得离《隔周刊》办公室近。”
-“没；可我真巴不得富尔克森先生没起那个名字！它总叫人想起《镜中世界》里那句‘昨天有果酱，明天有果酱，就是今天没果酱’。要找的全在这一片。”
-他们还坐在桌边，旁边一扇矮窗前，一株永不开花的观叶植物在大瓦盆里左右对称地平衡着自己——右边一叶，左边一叶，中间直挺一矛；富尔克森踩着方方正正的步子，穿过厚厚的餐厅地毯过来了。望见他们，他扬起一只欢快的手致意，见他们要起身相迎，又扬手止住；随后几个动作仿佛同时并举：一手一个握过，从邻桌拖过一把椅子，帽子和手杖往旁边地板上一放，落了座。
-“好啊，后路你们是真烧断了，”他说，眼睛和牙齿一齐放光，把他的满意照在他们身上。
-“船是烧了，”马奇说，“只是拿不准是不是光咱们烧的。”
-
-===Original===
-
-But here we are, looking for shelter, and a little anxious about the disposition of the natives.”
-“Oh, they’re an awful peaceable lot,” said Fulkerson. “I’ve been round among the caciques a little, and I think I’ve got two or three places that will just suit you, Mrs. March. How did you leave the children?”
-“Oh, how kind of you! Very well, and very proud to be left in charge of the smoking wrecks.”
-Fulkerson naturally paid no attention to what she said, being but secondarily interested in the children at the best. “Here are some things right in this neighborhood, within gunshot of the office, and if you want you can go and look at them tonight; the agents gave me houses where the people would be in.”
-“We will go and look at them instantly,” said Mrs. March. “Or, as soon as you’ve had coffee with us.”
-“Never do,” Fulkerson replied. He gathered up his hat and stick. “Just rushed in to say Hello, and got to run right away again. I tell you, March, things are humming. I’m after those fellows with a sharp stick all the while to keep them from loafing on my house, and at the same time I’m just bubbling over with ideas about *The Lone Hand*﻿—wish we *could* call it that!﻿—that I want to talk up with you.”
-“Well, come to breakfast,” said Mrs. March, cordially.
-“No; the ideas will keep till you’ve secured your lodge in this vast wilderness. Goodbye.”
-“You’re as nice as you can be, Mr. Fulkerson,” she said, “to keep us in mind when you have so much to occupy you.”
-“I wouldn’t have *any*thing to occupy me if I *hadn’t* kept you in mind, Mrs. March,” said Fulkerson, going off upon as good a speech as he could apparently hope to make.
-“Why, Basil,” said Mrs. March, when he was gone, “he’s charming! But now we mustn’t lose an instant. Let’s see where the places are.” She ran over the half-dozen agents’ permits. “Capital﻿—first-rate﻿—the very thing﻿—every one. Well, I consider ourselves settled! We can go back to the children tomorrow if we like, though I rather think I should like to stay over another day and get a little rested for the final pulling up that’s got to come. But this simplifies everything enormously, and Mr. Fulkerson is as thoughtful and as sweet as he can be. I know you will get on well with him. He has such a good heart. And his attitude toward you, Basil, is beautiful always﻿—so respectful; or not that so much as appreciative.
-
-===Chinese===
-
-反正人到这儿了，正寻安身之处，心里对土人的脾性还有点打鼓。”
-“哦，土人安分得很，”富尔克森说。“我在几位酋长中间转了转，手里攥着两三处，保管正合您的意，马奇太太。孩子们都好？”
-“哦，多谢您记挂！都好，留守这片冒烟的残骸，得意得很。”
-富尔克森照例没听她说什么——孩子们的事他顶多只有第二等的兴味。“这几处就在左近，办公室一枪打得着；你们乐意今晚就去看；中介给我的都是人在家里的人家。”
-“这就去看，”马奇太太说。“要不，先陪我们喝杯咖啡。”
-“那可不成，”富尔克森答，拾起帽子和手杖。“进去道个好就得，马上还得跑。告诉你，马奇，事情嗡嗡转。我整天拿根小棍儿赶着那帮家伙，不许他们在我的房子上磨洋工；同时《孤掌》的点子在我肚子里直冒泡——真能叫这个名字就好了！——正要找你好好摆一摆。”
-“那来吃早饭，”马奇太太热切地说。
-“不；点子搁得住，等你们在这片大荒野里把营盘扎稳再说。再见。”
-“您真是好极了，富尔克森先生，”她说，“您这么多事缠身，还把我们记在心上。”
-“我要不把您记在心上，就*什么*事也没有了，马奇太太，”富尔克森说着走掉，这大约是他指望作得出的顶漂亮的一篇演说。
-“喍，巴兹尔，”他走后马奇太太说，“这人真招人爱！可这会儿一刻也误不得了。看看地方都在哪儿。”她把六七张中介准看单过了一遍。“好——真好——正是要找的——张张都是。呃，我看咱们算安顿下了！乐意的话明天就能回孩子们那儿去；不过我倒想多住一天，缓一缓，好挨那最后一场连根拔。这一来什么都简单了，富尔克森先生又想得周到、和气得没法说。我知道你同他处得来。他心眼好。他对你那份态度，巴兹尔，一向美得很——那么恭敬；倒不如说是赏识。
-
-===Original===
-
-Yes, appreciative﻿—that’s the word; I must always keep that in mind.”
-“It’s quite important to do so,” said March.
-“Yes,” she assented, seriously, “and we must not forget just what kind of flat we are going to look for. The sine qua nons are an elevator and steam heat, not above the third floor, to begin with. Then we must each have a room, and you must have your study and I must have my parlor; and the two girls must each have a room. With the kitchen and dining room, how many does that make?”
-“Ten.”
-“I thought eight. Well, no matter. You can work in the parlor, and run into your bedroom when anybody comes; and I can sit in mine, and the girls must put up with one, if it’s large and sunny, though I’ve always given them two at home. And the kitchen must be sunny, so they can sit in it. And the rooms must *all* have outside light. And the rent must not be over eight hundred for the winter. We only get a thousand for our whole house, and we *must* save something out of that, so as to cover the expenses of moving. Now, do you think you can remember all that?”
-“Not the half of it,” said March. “But *you* can; or if you forget a third of it, I can come in with my partial half and more than make it up.”
-She had brought her bonnet and sacque downstairs with her, and was transferring them from the hat rack to her person while she talked. The friendly door-boy let them into the street, and the clear October evening air brightened her so that as she tucked her hand under her husband’s arm and began to pull him along she said, “If we find something right away﻿—and we’re just as likely to get the right flat soon as late; it’s all a lottery﻿—we’ll go to the theatre somewhere.”
-She had a moment’s panic about having left the agents’ permits on the table, and after remembering that she had put them into her little shopping-bag, where she kept her money (each note crushed into a round wad), and had left it on the hat rack, where it would certainly be stolen, she found it on her wrist. She did not think that very funny; but after a first impulse to inculpate her husband, she let him laugh, while they stopped under a lamp and she held the permits half a yard away to read the numbers on them.
-“Where are your glasses, Isabel?”
-“On the mantel in our room, of course.”
-“Then you ought to have brought a pair of tongs.”
-
-===Chinese===
-
-对，赏识——就是这个字眼；我得时刻记着。”
-“记着确有必要，”马奇说。
-“是，”她郑重地附和，“咱们也不能忘了要找的是哪一号公寓。头一条硬杠杠：有电梯，有暖气，不过三楼。其次一人一间：你得有书房，我得有客厅；两个姑娘一人一间。加上厨房饭厅，一共几间？”
-“十间。”
-“我算的是八。喍，不管它。你可以就在客厅干活，来了人钻进卧室；我坐我那间；两个姑娘将就一间，只要又大又向阳——虽然在家里我一向给她们两间。厨房也得向阳，好叫她们坐得住。还有，间间都得有外面的光。租金过冬不得超过八百。咱们整座宅子才收一千；这里头非抠出点儿富余不可，好抵搬家的开销。这些你记得住吗？”
-“记不住一半，”马奇说。“可*你*记得住；你忘了三分之一，我拿我这一半凑上去，还富余。”
-她把帽子和短外衣随身带到了楼下，边说边从衣帽架上把它们移到自己身上。和气的门童放他们到了街上。十月清朗的晚风叫她精神一爽，她把手往丈夫臂弯里一插，拽着他走，说：“要是当场找着——早找着晚找着，机会一样；全凭彩票——咱们就上剧院。”
-她一时着慌，只当把准看单落在了桌上；先是想起放进了那只随身购货袋——里头还摛着她的钱，一张张揉成团；又想起落在了衣帽架上，准得被偷；末了发现就挂在自己手腕上。她不觉得这有多好笑；先是想赖到丈夫头上，忍住了，由他笑；两人停在路灯下，她把准看单举得半码远，辨认上面的门牌。
-“你的眼镜呢，伊莎贝尔？”
-“自然在咱们房里壁炉架上。”
-“那你该带把火钳来。”
-
-===Original===
-
-“I wouldn’t get off secondhand jokes, Basil,” she said; and “Why, here!” she cried, whirling round to the door before which they had halted, “this is the very number. Well, I do believe it’s a sign!”
-One of those colored men who soften the trade of janitor in many of the smaller apartment-houses in New York by the sweetness of their race let the Marches in, or, rather, welcomed them to the possession of the premises by the bow with which he acknowledged their permit. It was a large, old mansion cut up into five or six dwellings, but it had kept some traits of its former dignity, which pleased people of their sympathetic tastes. The dark-mahogany trim, of sufficiently ugly design, gave a rich gloom to the hallway, which was wide and paved with marble; the carpeted stairs curved aloft through a generous space.
-“There is no elevator?” Mrs. March asked of the janitor.
-He answered, “No, ma’am; only two flights up,” so winningly that she said,
-“Oh!” in courteous apology, and whispered to her husband, as she followed lightly up, “We’ll take it, Basil, if it’s like the rest.”
-“If it’s like him, you mean.”
-“I don’t wonder they wanted to own them,” she hurriedly philosophized. “If I had such a creature, nothing but death should part us, and I should no more think of giving him his *freedom*!”
-“No; we couldn’t afford it,” returned her husband.
-The apartment which the janitor unlocked for them, and lit up from those chandeliers and brackets of gilt brass in the form of vine bunches, leaves, and tendrils in which the early gas-fitter realized most of his conceptions of beauty, had rather more of the ugliness than the dignity of the hall. But the rooms were large, and they grouped themselves in a reminiscence of the time when they were part of a dwelling that had its charm, its pathos, its impressiveness. Where they were cut up into smaller spaces, it had been done with the frankness with which a proud old family of fallen fortunes practises its economies.
-
-===Chinese===
-
-“二手的俏皮话少说，巴兹尔，”她说；随即：“咦，就是这儿！”她朝他们停下的那扇门转过身去叫道，“正是这个门牌。呃，我相信这是兆头！”
-纽约许多小公寓楼里，那种凭着一副种族的好性子把门房这行苦差软化下来的有色人，放马奇夫妇进了门——不如说，他朝他们的准看单一躬，算是欢迎他们领有这座宅子。那是一座切成五六户住家的大旧宅邸，却还留着几分昔日的尊贵，正合他们这类人的同情口味。深色红木的装修，式样够丑的，给门厅镀上一层厚重的幽暗；门厅宽敞，铺着大理石；铺毯的楼梯在大方的一段空间里盘旋而上。
-“没有电梯？”马奇太太问门房。
-“没有，太太；才两层，”他答得那么讨喜，她“哦！”了一声，客气地致了歉，轻快地上楼时对丈夫耳语：“就它了，巴兹尔，只要别处也这样。”
-“你是说，只要都像他。”
-“难怪从前人们想把他们都买下来，”她赶忙发了一番议论。“我要有这么个造物，除了死什么也别想拆散我们；要我给他*自由*，我想都不想！”
-“不；咱们出不起，”她丈夫回敬。
-门房为他们打开的那套公寓，点亮的是早期煤气匠用来实现他大部分美感构思的那种镀金黄铜枝灯壁灯——葡萄串、叶子和卷须的样式——它承袭的门厅的丑，比承袭的尊严还多些。可房间都大，彼此的组合还令人回想它当年作为独户宅邸的时光，自有它的迷人、它的辛酸、它的威严。凡隔小的地方，都隔得坦然，像破落的旧世家行节俭之道那样坦率。
-
-===Original===
-
-The rough pine floors showed a black border of tack-heads where carpets had been lifted and put down for generations; the white paint was yellow with age; the apartment had light at the front and at the back, and two or three rooms had glimpses of the day through small windows let into their corners; another one seemed lifting an appealing eye to heaven through a glass circle in its ceiling; the rest must darkle in perpetual twilight. Yet something pleased in it all, and Mrs. March had gone far to adapt the different rooms to the members of her family, when she suddenly thought (and for her to think was to say), “Why, but there’s no steam heat!”
-“No, ma’am,” the janitor admitted; “but dere’s grates in most o’ de rooms, and dere’s furnace heat in de halls.”
-“That’s true,” she admitted, and, having placed her family in the apartments, it was hard to get them out again. “Could we manage?” she referred to her husband.
-“Why, *I* shouldn’t care for the steam heat if﻿—What is the rent?” he broke off to ask the janitor.
-“Nine hundred, sir.”
-March concluded to his wife, “If it were furnished.”
-“Why, of course! What could I have been thinking of? We’re looking for a furnished flat,” she explained to the janitor, “and this was so pleasant and homelike that I never thought whether it was furnished or not.”
-She smiled upon the janitor, and he entered into the joke and chuckled so amiably at her flattering oversight on the way downstairs that she said, as she pinched her husband’s arm, “Now, if you don’t give him a quarter I’ll never speak to you again, Basil!”
-“I would have given half a dollar willingly to get you beyond his glamour,” said March, when they were safely on the pavement outside. “If it hadn’t been for my strength of character, you’d have taken an unfurnished flat without heat and with no elevator, at nine hundred a year, when you had just sworn me to steam heat, an elevator, furniture, and eight hundred.”
-“Yes! How could I have lost my head so completely?” she said, with a lenient amusement in her aberration which she was not always able to feel in her husband’s.
-“The next time a colored janitor opens the door to us, I’ll tell him the apartment doesn’t suit at the threshold. It’s the only way to manage you, Isabel.”
-“It’s true. I *am* in love with the whole race. I never saw one of them that didn’t have perfectly angelic manners.
-
-===Chinese===
-
-粗糙的松木地板上，图钉头排出一条黑边——地毯在这儿掠起又铺下，几代人了；白漆已陈得发黄；公寓前有光，后有光；有两三间屋从嵌在墙角的小窗里窥见天日；另一间像是透过天花板上一个玻璃圆洞，朝天抬着一只恳求的眼睛；余下的只好在永恒的暮色里发暗。可这里头自有一种讨人喜欢的劲儿，马奇太太已经着手把各间屋分派给家里各个成员，忽然想起（她一想就说）：“咦，这儿没有暖气！”
-“没有，太太，”门房认了；“可多半屋里都有壁炉，门厅里有火炉热风。”
-“这倒是，”她承认；家里人既已住进了这套公寓，再请出去就难了。“咱们对付得了？”她请示丈夫。
-“呃，*我*倒不在乎暖气，只要——租金多少？”他转头问门房。
-“九百，先生。”
-马奇向他妻子宣布结论：“假如带家具的话。”
-“咦，可不是！我方才想什么去了？我们找的是带家具的公寓，”她向门房解释，“这套这么可喜、这么像家，我压根儿没想到它带不带家具。”
-她朝门房一笑；门房也入了这个玩笑，下楼一路为她这番讨喜的失察笑得那么和气，她拧着丈夫的胳膊说：“这会儿你不给他两毛五，我就再不跟你说话，巴兹尔！”
-“我心甘情愿出五毛，把你从他魔法里弄出来，”到了外面人行道上，马奇说。“不是我性格坚强，你就租下一套不带家具、没有暖气、没有电梯、一年九百的公寓了——你刚起誓非要暖气、电梯、家具外加八百不可。”
-“可不是！我怎么晕头到这个地步？”她说，对自己这番出岔带着宽厚的兴味——这份宽厚，落在丈夫出岔的时候她可不一定拿得出。
-“下回再有个有色门房开门，我就在门槛上告诉他这公寓不合适。对付你只有这一个法子，伊莎贝尔。”
-“真的。我*就是*爱这一整个种族。我见过的他们，个个礼貌都天使一样。我想到了天堂咱们全得变黑——我是说，灵魂黑。”
-“那可不是通行的那套理论，”马奇说。
-“呃，也许不是，”她应道。“这会儿上哪儿？哦对，上‘色诺芬’去！”
-
-===Original===
-
-I think we shall all be black in heaven﻿—that is, black-souled.”
-“That isn’t the usual theory,” said March.
-“Well, perhaps not,” she assented. “Where are we going now? Oh yes, to the Xenophon!”
-She pulled him gayly along again, and after they had walked a block down and half a block over they stood before the apartment-house of that name, which was cut on the gas-lamps on either side of the heavily spiked, aesthetic-hinged black door. The titter of an electric-bell brought a large, fat Buttons, with a stage effect of being dressed to look small, who said he would call the janitor, and they waited in the dimly splendid, copper-colored interior, admiring the whorls and waves into which the wall-paint was combed, till the janitor came in his gold-banded cap, like a Continental *portier*. When they said they would like to see Mrs. Grosvenor Green’s apartment, he owned his inability to cope with the affair, and said he must send for the superintendent; he was either in the Herodotus or the Thucydides, and would be there in a minute. The Buttons brought him﻿—a Yankee of browbeating presence in plain clothes﻿—almost before they had time to exchange a frightened whisper in recognition of the fact that there could be no doubt of the steam heat and elevator in this case. Half stifled in the one, they mounted in the other eight stories, while they tried to keep their self-respect under the gaze of the superintendent, which they felt was classing and assessing them with unfriendly accuracy. They could not, and they faltered abashed at the threshold of Mrs. Grosvenor Green’s apartment, while the superintendent lit the gas in the gangway that he called a private hall, and in the drawing-room and the succession of chambers stretching rearward to the kitchen. Everything had been done by the architect to save space, and everything to waste it by Mrs. Grosvenor Green. She had conformed to a law for the necessity of turning round in each room, and had folding-beds in the chambers, but there her subordination had ended, and wherever you might have turned round she had put a gimcrack so that you would knock it over if you did turn. The place was rather pretty and even imposing at first glance, and it took several joint ballots for March and his wife to make sure that with the kitchen there were only six rooms.
-
-===Chinese===
-
-她又欢欢喜喜拽着他走；往南隔一个街区，再横半个街区，他们站到了那座以此为名的公寓楼前——楼名刻在两盏煤气灯上，分立在那扇重钉密排、铰链考究的黑门两侧。电铃一响，出来一个大块头的胖门僮，一身号衣显然是为显得他小而裁的；他说去叫门房；他们在古铜色的堂皇里等着，赞叹墙面梳出的涡纹波纹，直到门房戴着金箍帽进来，像大陆式的门房头儿。他们说要看看格罗夫纳·格林太太的公寓，他自认办不了这桩事，说必须去请协理；协理不在“希罗多德”就在“修昔底德”，一喊就到。门僮把人带来了——便服的一个扬基佬，一副逼人的气概——几乎没容他们交换一句惊惶的耳语，两人已经认准：这回的暖气和电梯是没跑的了。他们在前一种里半窒息着，乘后一种升了八层楼，一路在那协理的注视下努力维持自尊——他们觉出那目光正不怀好意地、精确地给他们定着级别、估着身价。维持不住；在格罗夫纳·格林太太公寓的门槛上，他们汕汕地放低了声音；协理点起过道里的煤气——他把那过道唤作私家门厅——又点起客厅和一间间朝后一直排到厨房的卧房。建筑师为省地方所做的一切，都被格罗夫纳·格林太太为糟蹋地方所抵消。她服从了“每间屋里必须转得开身”的规程，在卧房里装了翻床；可她的服从到此为止：凡是你说不定要在那儿转个身的地方，她都搁上一件脆货，叫你真转起来非碰倒不可。这地方乍一看还挺漂亮，甚至有派头；马奇夫妇投了好几回联票，才数确实连厨房一共六间。
-
-===Original===
-
-At every door hung a portiere from large rings on a brass rod; every shelf and dressing-case and mantel was littered with gimcracks, and the corners of the tiny rooms were curtained off, and behind these portieres swarmed more gimcracks. The front of the upright piano had what March called a short-skirted portiere on it, and the top was covered with vases, with dragon candlesticks and with Jap fans, which also expanded themselves bat-wise on the walls between the etchings and the watercolors. The floors were covered with filling, and then rugs and then skins; the easy-chairs all had tidies, Armenian and Turkish and Persian; the lounges and sofas had embroidered cushions hidden under tidies.
-The radiator was concealed by a Jap screen, and over the top of this some Arab scarfs were flung. There was a superabundance of clocks. China pugs guarded the hearth; a brass sunflower smiled from the top of either andiron, and a brass peacock spread its tail before them inside a high filigree fender; on one side was a coal-hod in repoussé brass, and on the other a wrought iron wood-basket. Some red Japanese bird-kites were stuck about in the necks of spelter vases, a crimson Jap umbrella hung opened beneath the chandelier, and each globe had a shade of yellow silk.
-March, when he had recovered his self-command a little in the presence of the agglomeration, comforted himself by calling the bric-a-brac Jamescracks, as if this was their full name.
-The disrespect he was able to show the whole apartment by means of this joke strengthened him to say boldly to the superintendent that it was altogether too small; then he asked carelessly what the rent was.
-“Two hundred and fifty.”
-The Marches gave a start, and looked at each other.
-“Don’t you think we could make it do?” she asked him, and he could see that she had mentally saved five hundred dollars as the difference between the rent of their house and that of this flat. “It has some very pretty features, and we could manage to squeeze in, couldn’t we?”
-“You won’t find another furnished flat like it for no two-fifty a month in the whole city,” the superintendent put in.
-They exchanged glances again, and March said, carelessly, “It’s too small.”
-
-===Chinese===
-
-每道门上都从黄铜杆的大环上垂下一幅门帘；每个搁架、妆台、壁炉架都堆满脆货；小房间的墙角都帘幔围出小间，帘后涌动着更多的脆货。立式钢琴正面罩着马奇称之为短裙门帘的玩意儿；琴顶摆满花瓶、龙形烛台和日本折扇——那些扇子还蝙蝠似的张开在墙上，夹在蚀刻画和水彩画中间。地板上铺了底席，再铺地毯，再铺兽皮；安乐椅个个戴着椅披，亚美尼亚式、土耳其式、波斯式；躺椅沙发上，绣花靠垫藏在椅披底下。
-暖气片藏在一架日本屏风后面，屏风顶上又搭着几条阿拉伯纱巾。钟多得成了灾。瓷哈巴狗守着炉床；壁炉柴架两头各有一朵黄铜向日葵从顶上微笑；一只黄铜孔雀在它们前面、高高的镂空炉围里张着尾巴；一侧是一只用錾花黄铜做的煤斗，另一侧是熟铁的柴篮。几只日本红纸鸟风筝斜插在合金花瓶颈口；一柄绯红的日本伞在枝灯底下张开；每个灯罩都套着黄绸灯伞。
-马奇在那堆荟萃跟前稍稍回过神来之后，靠管这些脆货叫“詹姆斯货”聊以自慰——仿佛这才是它们的学名。
-靠这句玩笑，他获得了对整套公寓大不敬的气力，放大胆子对协理宣称：这套实在太小；又漫不经心地问租金几何。
-“两百五。”
-马奇夫妇一惊，面面相觑。
-“你看咱们能凑合吗？”她问他；他看得出，她心里已经把自家宅子的租金同这套公寓的租金之间的差额——五百块——存下了。“它有几处怪漂亮的；咱们挤一挤总能挤下，是不是？”
-“全城你再找不出第二套这样的带家具公寓月租只收两百五的，”协理插嘴。
-两人又交换了个眼色，马奇漫不经心地说：“太小了。”
-
-===Original===
-
-“There’s a vacant flat in the Herodotus for eighteen hundred a year, and one in the Thucydides for fifteen,” the superintendent suggested, clicking his keys together as they sank down in the elevator; “seven rooms and bath.”
-“Thank you,” said March; “we’re looking for a furnished flat.”
-They felt that the superintendent parted from them with repressed sarcasm.
-“Oh, Basil, do you think we *really* made him think it was the smallness and not the dearness?”
-“No, but we saved our self-respect in the attempt; and that’s a great deal.”
-“Of course, I *wouldn’t* have taken it, anyway, with only six rooms, and so high up. But what prices! Now, we must be very circumspect about the next place.”
-It was a janitress, large, fat, with her arms wound up in her apron, who received them there. Mrs. March gave her a succinct but perfect statement of their needs. She failed to grasp the nature of them, or feigned to do so. She shook her head, and said that her son would show them the flat. There was a radiator visible in the narrow hall, and Isabel tacitly compromised on steam heat without an elevator, as the flat was only one flight up. When the son appeared from below with a small kerosene hand-lamp, it appeared that the flat was unfurnished, but there was no stopping him till he had shown it in all its impossibility. When they got safely away from it and into the street March said: “Well, have you had enough for tonight, Isabel? Shall we go to the theatre now?”
-“Not on any account. I want to see the whole list of flats that Mr. Fulkerson thought would be the very thing for us.” She laughed, but with a certain bitterness.
-“You’ll be calling him my Mr. Fulkerson next, Isabel.”
-“Oh no!”
-The fourth address was a furnished flat without a kitchen, in a house with a general restaurant. The fifth was a furnished house. At the sixth a pathetic widow and her pretty daughter wanted to take a family to board, and would give them a private table at a rate which the Marches would have thought low in Boston.
-Mrs. March came away tingling with compassion for their evident anxiety, and this pity naturally soured into a sense of injury. “Well, I must say I have completely lost confidence in Mr. Fulkerson’s judgment. Anything more utterly different from what I told him we wanted I couldn’t imagine.
-
-===Chinese===
-
-“‘希罗多德’里有一套空的，一年一千八；‘修昔底德’里一套，一千五，”他们乘电梯往下降时，协理把钥匙拨得叮当响，建议道；“七间带浴室。”
-“谢谢，”马奇说；“我们找带家具的。”
-他们觉出协理同他们分手时咽下了一肚子讥诣。
-“哦，巴兹尔，你说咱们*当真*叫他信了是嫌小、不是嫌贵？”
-“没有；可这一来保住了自尊；这就值不少。”
-“当然，反正我也*不会*要它，统共六间，又那么高。可这价钱！下一处咱们可得把稳了。”
-这一处开门的是位女门房，大块头，胖，两条胳膊在围裙里拢着。马奇太太把他们要什么，简明而完备地说了一遍。她没听懂，或装没听懂，摇摇头，说她儿子会领他们看。窄过道里立着一组暖气片，伊莎贝尔不言不语地就暖气一项让了步——没有电梯，反正才一层楼。等儿子提着一盏小煤油灯从底下上来，才知道公寓不带家具；可拦不住他，他把那套绝无可取的公寓里里外外领他们看了个透。脱身到街上，马奇说：“怎么样，今晚看够了没有，伊莎贝尔？这上剧院去？”
-“万万不。富尔克森先生以为件件合意的单子，我要一张张看个遍。”她笑了，笑里带几分苦味。
-“再往下你该管他叫‘我的富尔克森先生’了，伊莎贝尔。”
-“哦不！”
-第四处是一套没有厨房的带家具公寓，楼里附设包伙食堂。第五处是带家具的独宅。第六处，一对怪可怜的寡母带着漂亮女儿想招一家人包住，单开一桌，开价之低，马奇夫妇在波士顿听着都要嫌贱。
-马奇太太带着对她们那份显而易见的焦灼的一腔热辣辣的怜悯走开，这份怜悯自然又酸成了委屈。“呃，我得说，我对富尔克森先生的判断力算是彻底没了信心。同我告诉他咱们要的差得这么远的东西，我想都想不出来。
-
-===Original===
-
-If he doesn’t manage any better about his business than he has done about this, it will be a perfect failure.”
-“Well, well, let’s hope he’ll be more circumspect about that,” her husband returned, with ironical propitiation. “But I don’t think it’s Fulkerson’s fault altogether. Perhaps it’s the house-agents’. They’re a very illusory generation. There seems to be something in the human habitation that corrupts the natures of those who deal in it, to buy or sell it, to hire or let it. You go to an agent and tell him what kind of a house you want. He has no such house, and he sends you to look at something altogether different, upon the well-ascertained principle that if you can’t get what you want you will take what you can get. You don’t suppose the ‘party’ that took our house in Boston was looking for any such house? He was looking for a totally different kind of house in another part of the town.”
-“I don’t believe that!” his wife broke in.
-“Well, no matter. But see what a scandalous rent you asked for it.”
-“We didn’t get much more than half; and, besides, the agent told me to ask fourteen hundred.”
-“Oh, I’m not blaming you, Isabel. I’m only analyzing the house-agent and exonerating Fulkerson.”
-“Well, I don’t believe he told them just what we wanted; and, at any rate, I’m done with agents. Tomorrow I’m going entirely by advertisements.”
-
-===Chinese===
-
-他办正事要是也这么个办法，那可要一败涂地了。”
-“呃，呃，但愿他办那个把稳些，”她丈夫带着讥诣的安抚回了她一句。“可我看这不全是富尔克森的错。兴许是房产中介的错。那是一代虚幻的人。人类居所这东西里，仿佛自有一种什么，专门腐蚀经手它的人的天性——买的、卖的、租的、赁的，一概。你去找中介，告诉他你要什么样的房子。他没有那样的房子，便打发你去看一处全然两样的，依据的是一条经过充分验证的原理：你要不到想要的，就将就得到的。你以为波士顿租咱们房子的那位‘主顾’，找的是咱们那样一座房子？他找的是城另一头另一路房子。”
-“我不信！”他妻子打断。
-“呃，好，不提。可你想想你要的那份租金多气人。”
-“我们到手的多一半都没到；再说，是中介叫我开一千四的。”
-“哦，我不是怪你，伊莎贝尔。我只是在解剖房产中介，开脱富尔克森。”
-“呃，反正我不信他把咱们要的如实告诉了人家；再说，中介我算是使够了。明天我全凭广告来。”
-
-### VIII / 八
-===Original===
-
-Mrs. March took the vertebrate with her to the Vienna Coffeehouse, where they went to breakfast next morning. She made March buy her the *Herald* and the *World*, and she added to its spiny convolutions from them. She read the new advertisements aloud with ardor and with faith to believe that the apartments described in them were every one truthfully represented, and that any one of them was richly responsive to their needs. “Elegant, light, large, single and outside flats” were offered with “all improvements﻿—bath, icebox, etc.”﻿—for twenty-five to thirty dollars a month. The cheapness was amazing. The Wagram, the Esmeralda, the Jacinth, advertised them for forty dollars and sixty dollars, “with steam heat and elevator,” rent free till November. Others, attractive from their air of conscientious scruple, announced “first-class flats; good order; reasonable rents.” The Helena asked the reader if she had seen the “cabinet finish, hardwood floors, and frescoed ceilings” of its fifty-dollar flats; the Asteroid affirmed that such apartments, with “six light rooms and bath, porcelain washtubs, electric bells, and hall-boy,” as it offered for seventy-five dollars were unapproached by competition. There was a sameness in the jargon which tended to confusion. Mrs. March got several flats on her list which promised neither steam heat nor elevators; she forgot herself so far as to include two or three as remote from the downtown region of her choice as Harlem. But after she had rejected these the nondescript vertebrate was still voluminous enough to sustain her buoyant hopes.
-The waiter, who remembered them from year to year, had put them at a window giving a pretty good section of Broadway, and before they set out on their search they had a moment of reminiscence. They recalled the Broadway of five, of ten, of twenty years ago, swelling and roaring with a tide of gayly painted omnibuses and of picturesque traffic that the horsecars have now banished from it. The grind of their wheels and the clash of their harsh bells imperfectly fill the silence that the omnibuses have left, and the eye misses the tumultuous perspective of former times.
-They went out and stood for a moment before Grace Church, and looked down the stately thoroughfare, and found it no longer impressive, no longer characteristic. It is still Broadway in name, but now it is like any other street.
-
-===Chinese===
-
-第二天早晨，马奇太太带着那条脊椎动物去了维也纳咖啡馆——他们的早餐在那儿吃。她叫马奇买了《先驱报》和《世界报》，往它多刺的盘曲上又添了几节。她热切地、怀着信仰朗读新的广告，相信广告里描绘的公寓句句属实，随便哪一套都圆满地回应他们的需要。“优雅、明亮、宽敞、单套全外景公寓”，“改良设施齐备——浴室、冰柜等”——月租二十五到三十块。便宜得惊人。华格拉姆、埃斯梅拉达、贾辛斯几家公寓登的是四十块、六十块，“带暖气电梯”，十一月前免租。另一些凭着那副一丝不苟的良心腔招揽：“头等公寓；井然有序；租金公道。”海伦娜问读者可曾见过它五十块公寓的“细木装修、硬木地板、彩绘顶棚”；小行星公寓则断言，它七十五块供应的这种“六间明房带浴室、瓷浴盆、电铃、门厅侍应”的公寓，同行无可企及。这套行话彼此雷同，看得人发懵。马奇太太的单子上列进了几套既无暖气也无电梯的；她忘乎所以，连远在哈莱姆——离她属意的下城差着十万八千里——的两三套也列了进去。可等她把这些划掉，那条不伦不类的脊椎动物仍然够长，撑得住她鼓胀的希望。
-那侍者年年记得他们，把他们安排在一扇窗边，正望得见百老汇不小的一段；出发寻房之前，两人追了一会儿旧。他们回想五年前、十年前、二十年前的百老汇：满街涨潮似的、轰鸣着的彩绘公共马车，和如今已被街车逐走的如画的市声。街车轮子的碾磨和刺耳的铃声，填不满公共马车留下的寂静；眼睛也再寻不见旧日那种沸腾的透视。
-他们出门，在恩典堂前站了一会儿，朝下望那条庄严的大道，觉得它不再动人，不再有性格。它名义上还是百老汇，如今却同随便哪条街没了两样。
-如今横穿它不必再提着性命；那位百老汇警察——用戴棉手套的手心托住怯生生的美人的胳膊肘，领着那双畏怯的小靴子过街，同时一记威严的眼风叫两侧浪涛般的公共马车停住——也去了；那地方旧日一路行进的、蛮荒的欢乐，也都去了。
-“帕尔米拉，巴勒贝克，荒漠里的蒂穆尔，”马奇说，替两人道出了对这个变迁的共同感受。
-
-===Original===
-
-You do not now take your life in your hand when you attempt to cross it; the Broadway policeman who supported the elbow of timorous beauty in the hollow of his cotton-gloved palm and guided its little fearful boots over the crossing, while he arrested the billowy omnibuses on either side with an imperious glance, is gone, and all that certain processional, barbaric gayety of the place is gone.
-“Palmyra, Baalbec, Timour of the Desert,” said March, voicing their common feeling of the change.
-They turned and went into the beautiful church, and found themselves in time for the matin service. Rapt far from New York, if not from earth, in the dim richness of the painted light, the hallowed music took them with solemn ecstasy; the aerial, aspiring Gothic forms seemed to lift them heavenward. They came out, reluctant, into the dazzle and bustle of the street, with a feeling that they were too good for it, which they confessed to each other with whimsical consciousness.
-“But no matter how consecrated we feel now,” he said, “we mustn’t forget that we went into the church for precisely the same reason that we went to the Vienna Café for breakfast﻿—to gratify an aesthetic sense, to renew the faded pleasure of travel for a moment, to get back into the Europe of our youth. It was a purely Pagan impulse, Isabel, and we’d better own it.”
-“I don’t know,” she returned. “I think we reduce ourselves to the bare bones too much. I wish we didn’t always recognize the facts as we do. Sometimes I should like to blink them. I should like to think I was devouter than I am, and younger and prettier.”
-“Better not; you couldn’t keep it up. Honesty is the best policy even in such things.”
-“No; I don’t like it, Basil. I should rather wait till the last day for some of my motives to come to the top. I know they’re always mixed, but do let me give them the benefit of a doubt sometimes.”
-“Well, well, have it your own way, my dear. But I prefer not to lay up so many disagreeable surprises for myself at that time.”
-She would not consent. “I know I am a good deal younger than I was. I feel quite in the mood of that morning when we walked down Broadway on our wedding journey. Don’t you?”
-“Oh yes. But I know I’m not younger; I’m only prettier.”
-She laughed for pleasure in his joke, and also for unconscious joy in the gay New York weather, in which there was no arrière-pensée of the east wind.
-
-===Chinese===
-
-两人转身进了那座美丽的教堂，正赶上午间礼拜。彩绘玻璃透下的微光里，那被祝圣的音乐带着庄严的狂喜把他们摄住——远离了纽约，若非远离了尘世；那轻盈升腾的哥特式身形仿佛把他们举向天上。他们依依不舍地出来，回到街上的炫目与喧腾里，自觉配不上那里面的人——这一点两人带着俏皮的自觉互相招认了。
-“可不管咱们此刻多像受过祝圣，”他说，“别忘了，咱们进这座教堂，同进维也纳咖啡馆吃早饭，缘由恰恰一样——为满足一点美感，为重温一回褪了色的旅兴，为回到咱们年轻时的欧洲一步。这是一桩纯然异教的冲动，伊莎贝尔，咱们还是认了好。”
-“我不知道，”她答。“我看咱们把自己剥得太见骨了。但愿咱们别总把事实认得这么死。有时我倒乐意对它们眨一眨眼。我乐意想我自己比实际虔诚些，年轻些，俊俏些。”
-“还是不想的好；你保不住的。连这类事情上，诚实也是上策。”
-“不；我不喜欢这样，巴兹尔。我有些动机，宁可等到最后审判那天再叫它们浮上来。我知道它们总是杂的，可容我有时候给它们一个疑罪从无。”
-“好，好，随你，亲爱的。我可不愿到那时给自己存下那么多不快的意外。”
-她不肯依。“我知道我比从前年轻多了。我这心境，倒像咱们新婚之旅那天早晨走下百老汇。你不像？”
-“哦，像。可我知道自己不是年轻了；只是更俊了。”
-她为他的玩笑笑起来，也为纽约这快活的天气暗自欢喜——这里没有东风埋伏的后患。
-
-===Original===
-
-They had crossed Broadway, and were walking over to Washington Square, in the region of which they now hoped to place themselves. The *primo tenore* statue of Garibaldi had already taken possession of the place in the name of Latin progress, and they met Italian faces, French faces, Spanish faces, as they strolled over the asphalt walks, under the thinning shadows of the autumn-stricken sycamores. They met the familiar picturesque raggedness of Southern Europe with the old kindly illusion that somehow it existed for their appreciation, and that it found adequate compensation for poverty in this. March thought he sufficiently expressed his tacit sympathy in sitting down on one of the iron benches with his wife and letting a little Neapolitan put a superfluous shine on his boots, while their desultory comment wandered with equal esteem to the old-fashioned American respectability which keeps the north side of the square in vast mansions of red brick, and the international shabbiness which has invaded the southern border, and broken it up into lodging-houses, shops, beer-gardens, and studios.
-They noticed the sign of an apartment to let on the north side, and as soon as the little bootblack could be bought off they went over to look at it. The janitor met them at the door and examined them. Then he said, as if still in doubt, “It has ten rooms, and the rent is twenty-eight hundred dollars.”
-“It wouldn’t do, then,” March replied, and left him to divide the responsibility between the paucity of the rooms and the enormity of the rent as he best might. But their self-love had received a wound, and they questioned each other what it was in their appearance made him doubt their ability to pay so much.
-“Of course, we don’t look like New Yorkers,” sighed Mrs. March, “and we’ve walked through the Square. That might be as if we had walked along the Park Street mall in the Common before we came out on Beacon. Do you suppose he could have seen you getting your boots blacked in that way?”
-“It’s useless to ask,” said March. “But I never can recover from this blow.”
-“Oh, pshaw! You know you hate such things as badly as I do. It was very impertinent of him.”
-“Let us go back and *écrasez l’infâme* by paying him a year’s rent in advance and taking immediate possession. Nothing else can soothe my wounded feelings.
-
-===Chinese===
-
-他们过了百老汇，朝华盛顿广场走去——那一带如今成了他们指望安身的地方。加里波第那尊首席男高音似的铜像，早已以拉丁进步的名义占领了那地方；他们在秋意侵凌的悬铃木稀疏的树影下，踱过沥青小径，迎面遇上意大利面孔、法国面孔、西班牙面孔。他们遇上南欧那熟识的、如画的褴褛，怀着旧日的好心幻觉：它仿佛专为供他们鉴赏而存在，它靠这个便足偿其贫穷。马奇觉得，同妻子在铁椅上坐下，任一个小那不勒斯人往自己靴子上加一层多余的油光，便足以表达他无言的同情；两人东拉西扯的品评，对二者等量齐观：一边是守着广场北侧、以成片红砖大宅维持着的旧式美国体面，一边是侵占了南侧一线、把它拆解成寄宿舍、铺子、啤酒园和画室的国际式寒酸。
-他们注意到北侧有块公寓出租的牌子，等把小擦靴童打发开，便过去看。门房在门口迎住他们，上下打量。随后带着将信将疑说：“十间房，租金两千八。”
-“那就不合适了，”马奇答，撩下他去把这份责任在房间之少与租金之巨之间随意分摊。可他们的自尊挨了一记，两人互相盘问：外貌上是什么叫他疑心他们付不起这个数？
-“当然，咱们不像纽约人，”马奇太太叹道，“何况咱们是穿广场走过来的。这就好比在波士顿先沿公园街的林荫道遛了一遭，再折上比肯山。你说，他会不会正瞧见你擦皮鞋来着？”
-“问也无益，”马奇说。“可这一下我是缓不过来了。”
-“喍，去你的！你明知道自己同我一样见不得这种事。他太放肆了。”
-“咱们这就回去，先付他一年租金、当场接管，把那个‘卑劣东西’碾碎。只有这样能抚平我受伤的感情。
-
-===Original===
-
-*You* were not having your boots blacked: why shouldn’t he have supposed you were a New Yorker, and I a country cousin?”
-“They always know. Don’t you remember Mrs. Williams’s going to a Fifth Avenue milliner in a Worth dress, and the woman’s asking her instantly what hotel she should send her hat to?”
-“Yes; these things drive one to despair. I don’t wonder the bodies of so many genteel strangers are found in the waters around New York. Shall we try the south side, my dear? or had we better go back to our rooms and rest awhile?”
-Mrs. March had out the vertebrate, and was consulting one of its glittering ribs and glancing up from it at a house before which they stood. “Yes, it’s the number; but do they call *this* being ready October first?” The little area in front of the basement was heaped with a mixture of mortar, bricks, laths, and shavings from the interior; the brownstone steps to the front door were similarly bestrewn; the doorway showed the half-open, rough pine carpenter’s sketch of an unfinished house; the sashless windows of every story showed the activity of workmen within; the clatter of hammers and the hiss of saws came out to them from every opening.
-“They may call it October first,” said March, “because it’s too late to contradict them. But they’d better not call it December first in my presence; I’ll let them say January first, at a pinch.”
-“We will go in and look at it, anyway,” said his wife; and he admired how, when she was once within, she began provisionally to settle the family in each of the several floors with the female instinct for domiciliation which never failed her. She had the help of the landlord, who was present to urge forward the workmen apparently; he lent a hopeful fancy to the solution of all her questions. To get her from under his influence March had to represent that the place was damp from undried plastering, and that if she stayed she would probably be down with that New York pneumonia which visiting Bostonians are always dying of. Once safely on the pavement outside, she realized that the apartment was not only unfinished, but unfurnished, and had neither steam heat nor elevator. “But I thought we had better look at everything,” she explained.
-“Yes, but not take everything.
-
-===Chinese===
-
-擦靴的是*你*又不是我：他凭什么不把你当纽约人，把我当乡下表亲？”
-“他们一猜一个准。你不记得威廉姆斯太太穿着沃斯礼服上第五大道的帽庄，那女人劈头就问帽子送到哪家旅馆？”
-“记得；这种事真叫人绝望。难怪纽约四下的水里老捞起体面外乡人的尸首。咱们试试南侧怎么样，亲爱的？还是先回旅馆歇一歇？”
-马奇太太掏出那条脊椎动物，对准一根鱻光闪闪的肋，再抬眼对照他们面前的那座房子。“不错，是这个门牌；可这也叫‘十月一日即可入住’？”地下室前的小空场上堆着灰浆、砖头、板条和屋里的刨花；褐石台阶到前门一路同样狼藉；门洞里张着半开的松木毛坯，是一栋未完工房子的木匠草稿；每一层的窗都没有窗框，露着里头工人的忙碌；每一处开口都朝他们送出锤子的敲打和锤子的嘶声。
-“他们尽可以管它叫十月一日，”马奇说，“因为要驳也来不及了。可最好别当着我的面叫它十二月一日；逼急了我也容他们说一月一日。”
-“不管怎样，进去看看，”他妻子说；他心里叹服：她一进门就着手把这家人临时安顿进各个楼层，那股安家的女性本能从不误事。帮她的还有房东——他在场，显然是来催工人的；他给她的每个问题都借去一线乐观的想象。要把她从他的影响下拽出来，马奇只得搬出：屋里没干的灰浆潮气重，再待下去，怕要染上纽约肺炎——波士顿游客一贯死的那种。一到外面人行道上脱了险，她才想起来，这套公寓不但没完工，还不带家具，既无暖气也无电梯。“可我想咱们还是什么都看看的好，”她解释。
-“是，可不是什么都定下来。
-
-===Original===
-
-If I hadn’t pulled you away from there by main force you’d have not only died of New York pneumonia on the spot, but you’d have had us all settled there before we knew what we were about.”
-“Well, that’s what I can’t help, Basil. It’s the only way I can realize whether it will do for us. I have to dramatize the whole thing.”
-She got a deal of pleasure as well as excitement out of this, and he had to own that the process of setting up housekeeping in so many different places was not only entertaining, but tended, through association with their first beginnings in housekeeping, to restore the image of their early married days and to make them young again.
-It went on all day, and continued far into the night, until it was too late to go to the theatre, too late to do anything but tumble into bed and simultaneously fall asleep. They groaned over their reiterated disappointments, but they could not deny that the interest was unfailing, and that they got a great deal of fun out of it all. Nothing could abate Mrs. March’s faith in her advertisements. One of them sent her to a flat of ten rooms which promised to be the solution of all their difficulties; it proved to be over a livery-stable, a liquor store, and a milliner’s shop, none of the first fashion. Another led them far into old Greenwich Village to an apartment-house, which she refused to enter behind a small girl with a loaf of bread under one arm and a quart can of milk under the other.
-In their search they were obliged, as March complained, to the acquisition of useless information in a degree unequalled in their experience. They came to excel in the sad knowledge of the line at which respectability distinguishes itself from shabbiness. Flattering advertisements took them to numbers of huge apartment-houses chiefly distinguishable from tenement-houses by the absence of fire-escapes on their façades, till Mrs. March refused to stop at any door where there were more than six bell-ratchets and speaking-tubes on either hand. Before the middle of the afternoon she decided against ratchets altogether, and confined herself to knobs, neatly set in the door-trim. Her husband was still sunk in the superstition that you can live anywhere you like in New York, and he would have paused at some places where her quicker eye caught the fatal sign of “Modes” in the ground-floor windows.
-
-===Chinese===
-
-不是我拿蛮力把你拽开，你不但当场死在纽约肺炎上，还要趍咱们不明白怎么回事，把全家都安到那儿去。”
-“呃，这个我管不住，巴兹尔。要弄清它合不合适，我只有这一个法子。我得把整件事演出来。”
-她从中得了不少乐趣，也得了不少刺激；他也不得不认：在这么多地方一一开伙安家，这过程不但有趣，还借着同他们当年起家的联想，恢复了新婚岁月的影像，叫他们重新年轻。
-这营生进行了整整一天，还延续到深夜；上剧院是来不及了，什么都来不及，只有栽到床上同时睡着。他们为一再的失望唉声叹气，却不能否认兴味始终未减，从里头得了不少乐子。什么也挫不了马奇太太对她那些广告的信仰。其中一条把她引到一套十间的公寓，眼看要解决他们全部的困难；结果它在一家车马行、一家酒铺和一家帽庄楼上——三样都不入时。另一条把他们远远引进老格林尼治村的一座公寓楼；她跟在一个小姑娘后头——胳肢窝夹一只面包，另一只拎一夸脱的牛奶罐——说什么也不肯进去了。
-这趟搜寻，照马奇的抱怨，逼他们积攒的无用知识，多到平生未见。他们渐渐精通了一门凄凉的学问：体面同寒酸的分界线划在哪里。谄媚的广告把他们领到一座座巨型公寓楼前，同出租房唯一的分别便是正面没有防火梯；到后来，凡是门两边拉铃机关和对讲管子多过六只的门，马奇太太一概拒绝停留。下午过半，她对机关铃整个判了死刑，专攻门上嵌得齐整的圆钮。她丈夫还沉在“纽约随你爱住哪儿就住哪儿”的迷信里；有些门口他还想停一停，她眼快，早捉到底层窗口“女帽时装”那道催命的招牌。
-
-===Original===
-
-She found that there was an east and west line beyond which they could not go if they wished to keep their self-respect, and that within the region to which they had restricted themselves there was a choice of streets. At first all the New York streets looked to them ill-paved, dirty, and repulsive; the general infamy imparted itself in their casual impression to streets in no wise guilty. But they began to notice that some streets were quiet and clean, and, though never so quiet and clean as Boston streets, that they wore an air of encouraging reform, and suggested a future of greater and greater domesticity. Whole blocks of these downtown cross-streets seemed to have been redeemed from decay, and even in the midst of squalor a dwelling here and there had been seized, painted a dull red as to its brickwork, and a glossy black as to its woodwork, and with a bright brass bellpull and doorknob and a large brass plate for its keyhole escutcheon, had been endowed with an effect of purity and pride which removed its shabby neighborhood far from it.
-Some of these houses were quite small, and imaginably within their means; but, as March said, some body seemed always to be living there himself, and the fact that none of them was to rent kept Mrs. March true to her ideal of a flat. Nothing prevented its realization so much as its difference from the New York ideal of a flat, which was inflexibly seven rooms and a bath. One or two rooms might be at the front, the rest crooked and cornered backward through increasing and then decreasing darkness till they reached a light bedroom or kitchen at the rear. It might be the one or the other, but it was always the seventh room with the bath; or if, as sometimes happened, it was the eighth, it was so after having counted the bath as one; in this case the janitor said you always counted the bath as one. If the flats were advertised as having “all light rooms,” he explained that any room with a window giving into the open air of a court or shaft was counted a light room.
-The Marches tried to make out why it was that these flats were so much more repulsive than the apartments which everyone lived in abroad; but they could only do so upon the supposition that in their European days they were too young, too happy, too full of the future, to notice whether rooms were inside or outside, light or dark, big or little, high or low.
-
-===Chinese===
-
-她发现有那么一条东西分界线，越过去自尊就保不住；也发现在他们自限的那个地段之内，街道还有得挑。起初，纽约的街道在他们眼里一律铺得烂、脏得慌、面目可憎；这满城的恶名，顺带染到了几条全然无辜的街上。可他们渐渐看出，有些街安静、干净——虽然怎么也安静干净不过波士顿——却带着一股向上改良的气象，预示一个家宅气愈来愈重的未来。下城这些横街，有整段整段像是从颓败里赎回来的；即便在污秽中间，也时不时有一户人家被夺过来，砖墙漆作暗红，木作漆得乌亮，配一只黄澄澄的拉铃、门钮，再配一块黄铜大钥匙孔牌，霎时赋予它一种洁净高傲的神气，把它那寒碜的四邻远远甩开。
-这些房子有几座相当小，想象起来倒在他们财力之内；可是，照马奇的说法，仿佛总有谁自己住在里头；一座也不出租这个事实，叫马奇太太牢牢守住了公寓的理想。最能拦阻它实现的，是它同纽约的公寓理想之差：纽约的理想铁打不动——七间带一浴室。前头兴许有一两间，余下的曲曲折折、拐拐角角，穿过愈来愈深又愈来愈浅的暗处，直抵后头一间见光的卧室或厨房。是这间或是那间都行，可第七间永远连着浴室；倘若偶尔是第八间，那也是把浴室数作一间之后的事；这种情形下门房就说了，浴室从来都数一间。公寓广告若称“间间明房”，他解释说：凡有窗户开向天井或井道露天空气的房间，就算明房。
-马奇夫妇想弄明白，这些公寓何以比欧洲人人住惯的那几间更叫人嫌恶；想来想去只有一条：他们的欧洲岁月里，人太年轻、太幸福、心里装满未来，顾不上计较房间是里是外、是明是暗、是大是小、是高是低。
-
-===Original===
-
-“Now we’re imprisoned in the present,” he said, “and we have to make the worst of it.”
-In their despair he had an inspiration, which she declared worthy of him: it was to take two small flats, of four or five rooms and a bath, and live in both. They tried this in a great many places, but they never could get two flats of the kind on the same floor where there was steam heat and an elevator. At one place they almost did it. They had resigned themselves to the humility of the neighborhood, to the prevalence of modistes and livery-stablemen (they seem to consort much in New York), to the garbage in the gutters and the litter of paper in the streets, to the faltering slats in the surrounding window-shutters and the crumbled brownstone steps and sills, when it turned out that one of the apartments had been taken between two visits they made. Then the only combination left open to them was of a ground-floor flat to the right and a third-floor flat to the left.
-Still they kept this inspiration in reserve for use at the first opportunity. In the meantime there were several flats which they thought they could almost make do: notably one where they could get an extra servant’s room in the basement four flights down, and another where they could get it in the roof five flights up. At the first the janitor was respectful and enthusiastic; at the second he had an effect of ironical pessimism. When they trembled on the verge of taking his apartment, he pointed out a spot in the kalsomining of the parlor ceiling, and gratuitously said, Now such a thing as that he should not agree to put in shape unless they took the apartment for a term of years. The apartment was unfurnished, and they recurred to the fact that they wanted a furnished apartment, and made their escape. This saved them in several other extremities; but short of extremity they could not keep their different requirements in mind, and were always about to decide without regard to some one of them.
-They went to several places twice without intending: once to that old-fashioned house with the pleasant colored janitor, and wandered all over the apartment again with a haunting sense of familiarity, and then recognized the janitor and laughed; and to that house with the pathetic widow and the pretty daughter who wished to take them to board.
-
-===Chinese===
-
-“如今咱们被囚在现在里，”他说，“只好把现在往坏里过。”
-绝望中他得了一道灵感——她宣称这灵感配得上他：租两套四五间带浴室的小公寓，两套都住。他们拿这个主意到许多地方试过；可带暖气带电梯的楼层上，从来凑不齐同一层的两套。有一处几乎成了。街区的不起眼、女帽匠和车马行伙计之众（这两行在纽约仿佛过从甚密）、阴沟里的垃圾、街上的纸屑、四邻窗板摇摇欲坠的板条、酥了边的褐石台阶和窗台——这一切他们都已经认了；偏偏两次拜访之间，其中一套叫人租去了。剩下的唯一组合，是右边底层一套、左边三楼一套。
-这灵感他们仍旧揣着，备着逮着机会就用。这中间倒有几套，他们觉得几乎可以将就：一套能额外在底下四层楼之下弄间佣人房，另一套能在顶上五层楼之上的屋顶弄一间。头一处的门房恭敬而热心；第二处的门房一副讥诣的悲观相。等他们在租与不租之间打颤，他指着客厅顶棚刷粉上一块斑，无偿地放话：这样的毛病，除非他们一租几年，他概不管修。那公寓不带家具；他们便重申要的是带家具的，逃了出来。这一招后来又救了他们几回急；可不到急处，他们总记不全自己开的那一串条件，动不动就撇下其中一条要拍板。
-有几处他们无意中去了两回：一回是那座旧式宅子、和气的有色门房——他们在那套公寓里又漫游了一遭，一路纳闷怎么这样眼熟，末了认出门房，笑了；还有那座寡母带漂亮女儿想招他们包住的宅子。
-
-===Original===
-
-They stayed to excuse their blunder, and easily came by the fact that the mother had taken the house that the girl might have a home while she was in New York studying art, and they hoped to pay their way by taking boarders. Her daughter was at her class now, the mother concluded; and they encouraged her to believe that it could only be a few days till the rest of her scheme was realized.
-“I dare say we could be perfectly comfortable there,” March suggested when they had got away. “Now if we were truly humane we would modify our desires to meet their needs and end this sickening search, wouldn’t we?”
-“Yes, but we’re *not* truly humane,” his wife answered, “or at least not in that sense. You know you hate boarding; and if we went there I should have them on my sympathies the whole time.”
-“I see. And then you would take it out of me.”
-“Then I should take it out of you. And if you are going to be so weak, Basil, and let every little thing work upon you in that way, you’d better not come to New York. You’ll see enough misery here.”
-“Well, don’t take that superior tone with me, as if I were a child that had its mind set on an undesirable toy, Isabel.”
-“Ah, don’t you suppose it’s because you *are* such a child in some respects that I like you, dear?” she demanded, without relenting.
-“But I don’t find so much misery in New York. I don’t suppose there’s any more suffering here to the population than there is in the country. And they’re so gay about it all. I think the outward aspect of the place and the hilarity of the sky and air must get into the people’s blood. The weather is simply unapproachable; and I don’t care if it is the ugliest place in the world, as you say. I suppose it is. It shrieks and yells with ugliness here and there but it never loses its spirits. That widow is from the country. When she’s been a year in New York she’ll be as gay﻿—as gay as an L road.” He celebrated a satisfaction they both had in the L roads. “They kill the streets and avenues, but at least they partially hide them, and that is some comfort; and they do triumph over their prostrate forms with a savage exultation that is intoxicating. Those bends in the L that you get in the corner of Washington Square, or just below the Cooper Institute﻿—they’re the gayest things in the world. Perfectly atrocious, of course, but incomparably picturesque!
-
-===Chinese===
-
-他们留下赔了不是，顺势得知：母亲赁下这座宅子，为的是女儿在纽约学画期间有个家；招几个包客，指望把日子撑下去。女儿这会儿上课去了，母亲说；他们便鼓励她相信，她的宏图余下的部分，不出几天必能实现。
-“我看咱们住那儿保管舒坦，”脱身后马奇说。“咱们要是真有人道精神，就该把欲望削一削去凑人家的需要，结束这场叫人恶心的搜寻，是不是？”
-“是，可咱们*不*是真有人道精神，”他妻子答，“至少不是那个意思上的。你知道你受不了包伙；真住过去，我的同情心就得整日吊在他们身上。”
-“我明白了。回头你就从我身上找补。”
-“回头我就从你身上找补。巴兹尔，你要是这么软，件件小事都这么牵着你，顶好别来纽约。这儿够你看的苦楚。”
-“喍，别拿那副居高临下的腔调对我，仿佛我是死缠着一件要不得的玩具的小孩，伊莎贝尔。”
-“啊，亲爱的，你以为我喜欢你，不正因为你在有些地方*就是*这样一个小孩？”她问，并不心软。
-“可我在纽约并没见着那么多苦楚。我看这里按人头算的苦，不见得比乡下多。何况他们对什么都那么快活。我想是这地方的外相、这天和空气的欢腾，都渗进了人的血里。这天气简直无可挑剔；就算它像你说的，是天下顶丑的城，我也不在乎。也许真是。它四处尖叫着丑，可从不泄气。那位寡妇是乡下刚来的。等她在纽约住满一年，她也会快活——快活得像一条高架铁路。”他庆贺了一件事：高架铁路他们俩都喜爱。“它们把街道大道都杀了，可至少遮了它们半边，也算一点安慰；而且它们踩着这些伏地的尸身得胜狂欢，那股野蛮的得意叫人醉。高架铁路打华盛顿广场拐角、库珀学院底下那几处急弯——是天底下最快活的东西。当然狰狞之至，可无与伦比地入画！
-
-===Original===
-
-And the whole city is so,” said March, “or else the L would never have got built here. New York may be splendidly gay or squalidly gay; but, prince or pauper, it’s gay always.”
-“Yes, gay is the word,” she admitted, with a sigh. “But frantic. I can’t get used to it. They forget death, Basil; they forget death in New York.”
-“Well, I don’t know that I’ve ever found much advantage in remembering it.”
-“Don’t say such a thing, dearest.”
-He could see that she had got to the end of her nervous strength for the present, and he proposed that they should take the Elevated road as far as it would carry them into the country, and shake off their nightmare of flat-hunting for an hour or two; but her conscience would not let her. She convicted him of levity equal to that of the New Yorkers in proposing such a thing; and they dragged through the day. She was too tired to care for dinner, and in the night she had a dream from which she woke herself with a cry that roused him, too. It was something about the children at first, whom they had talked of wistfully before falling asleep, and then it was of a hideous thing with two square eyes and a series of sections growing darker and then lighter, till the tail of the monstrous articulate was quite luminous again. She shuddered at the vague description she was able to give; but he asked, “Did it offer to bite you?”
-“No. That was the most frightful thing about it; it had no mouth.”
-March laughed. “Why, my dear, it was nothing but a harmless New York flat﻿—seven rooms and a bath.”
-“I really believe it was,” she consented, recognizing an architectural resemblance, and she fell asleep again, and woke renewed for the work before them.
-
-===Chinese===
-
-“整座城也如此，”马奇说，“不然高架铁路根本造不起来。纽约可以阔气地快活，也可以寒酸地快活；可是王子也罢，乞丐也罢，它永远快活。”
-“是，快活正是那个字眼，”她叹道。“可是癫狂。我习惯不了。他们忘了死，巴兹尔；纽约的人忘了死。”
-“呃，我可不知道记住死曾给过我多少好处。”
-“别说这种话，最亲爱的。”
-他看得出她的神经已经撑到了头，提议乘高架铁路到它带得到的最远处、乡下去，把找房这场噩梦抖落一两个钟头；可她的良心不依。她判他这一提议轻佻得同纽约人不相上下；两人挨过了这一天。她累得连晚饭都无心用；夜里她做了一个梦，一声喊把自己喊醒，也惊醒了他。起先梦的是孩子们——睡前两人还怅惘地念叨过；后来是一个可怕的东西，两只方眼睛，一节节的身子，一节暗似一节，又一节亮似一节，直到那条巨大的节肢动物的尾巴重新亮得发光。她凭自己能描述的那点轮廓直打寒噤；他问：“它咬你没有？”
-“没有。最可怕的正是这个；它没有嘴。”
-马奇笑了。“喍，亲爱的，那不过是纽约一套于人无害的公寓——七间带一浴室。”
-“真叫你说着了，就是它，”她认可道，认出了那份建筑上的相似；她重新睡去，醒来又有了应付眼前这摊活计的精神。
+“哦，他没这么说。我不过是想，你今天见没见过他。”
+“我现在就去，”马奇说，心里一沉。他本是天天去看林道的，唯独今天想着不去，所以他心里发痛。他知道，倘若他同林道掉个过儿，林道只要拦得住，是断不会离开他床边的。马奇竭力想叫自己相信，事情还是老样子；他只觉得自己不是在去医院，就是在从医院回来；他对自己说，探望得这么勤，于林道恐有妨碍。可他知道这不是真话——在林道躺着的病房门口，那位年轻大夫迎住了他；大夫对马奇关心林道这件事，自己也关心起来了。
+他笑了一笑，不带喜色，说：“他就要走了。”
+“什么！出院了？”
+“哦，不是。打你昨天见过他，他衰弱得很快，现在——”两人一直沿着两长列病床之间的过道轻轻走着，轻轻说着。“你要去看看他吗？”
+大夫朝那扇白帆布屏风微微一指；在这种地方，那屏风围出来的，就是穷人和无亲无友者的死室。“打这边绕——他认不出你了！我同这可怜的老家伙处出感情来了。他不要牧师——算是不可知论者吧，是不是？这些德国人里头这类不少——不过常来看他的那位小姐——”
+两人都停住了。林道那颗威严的、族长似的头颅，从他们的角度望过去正缩短成一团，白白的枕在枕上；他一部大白胡须摊在被单上，被单随着那一口口长长的临终呼吸起伏。玛格丽特·万斯跪在他床边；面纱向后撩起，脸庞仰着；她两手合握着垂死者的手，嘴唇翕动，却不出声。
 
 ### X / 十
 ===Original===
 
-Nothing mystifies a man more than a woman’s aberrations from some point at which he supposes her fixed as a star. In these unfurnished houses, without steam or elevator, March followed his wife about with patient wonder. She rather liked the worst of them best: but she made him go down into the cellars and look at the furnaces; she exacted from him a rigid inquest of the plumbing. She followed him into one of the cellars by the fitful glare of successively lighted matches, and they enjoyed a moment in which the anomaly of their presence there on that errand, so remote from all the facts of their long-established life in Boston, realized itself for them.
-“Think how easily we might have been murdered and nobody been any the wiser!” she said when they were comfortably outdoors again.
-“Yes, or made way with ourselves in an access of emotional insanity, supposed to have been induced by unavailing flat-hunting,” he suggested.
-She fell in with the notion. “I’m beginning to *feel* crazy. But I don’t want *you* to lose your head, Basil. And I don’t want you to sentimentalize any of the things you see in New York. I think you were disposed to do it in that street we drove through. I don’t believe there’s any *real* suffering﻿—not real *suffering*﻿—among those people; that is, it would be suffering from our point of view, but they’ve been used to it all their lives, and they don’t feel their discomfort so much.”
-“Of course, I understand that, and I don’t propose to sentimentalize them. I think when people get used to a bad state of things they had better stick to it; in fact, they don’t usually like a better state so well, and I shall keep that firmly in mind.”
-She laughed with him, and they walked along the L-bestridden avenue, exhilarated by their escape from murder and suicide in that cellar, toward the nearest cross town track, which they meant to take home to their hotel. “Now tonight we will go to the theatre,” she said, “and get this whole house business out of our minds, and be perfectly fresh for a new start in the morning.” Suddenly she clutched his arm. “Why, did you *see* that man?” and she signed with her head toward a decently dressed person who walked beside them, next the gutter, stooping over as if to examine it, and half halting at times.
-“No. What?”
+In spite of the experience of the whole race from time immemorial, when death comes to anyone we know we helplessly regard it as an incident of life, which will presently go on as before. Perhaps this is an instinctive perception of the truth that it does go on somewhere; but we have a sense of death as absolutely the end even for earth only if it relates to someone remote or indifferent to us. March tried to project Lindau to the necessary distance from himself in order to realize the fact in his case, but he could not, though the man with whom his youth had been associated in a poetic friendship had not actually reentered the region of his affection to the same degree, or in any like degree. The changed conditions forbade that. He had a soreness of heart concerning him; but he could not make sure whether this soreness was grief for his death, or remorse for his own uncandor with him about Dryfoos, or a foreboding of that accounting with his conscience which he knew his wife would now exact of him down to the last minutest particular of their joint and several behavior toward Lindau ever since they had met him in New York.
+He felt something knock against his shoulder, and he looked up to have his hat struck from his head by a horse’s nose. He saw the horse put his foot on the hat, and he reflected, “Now it will always look like an accordion,” and he heard the horse’s driver address him some sarcasms before he could fully awaken to the situation. He was standing bareheaded in the middle of Fifth Avenue and blocking the tide of carriages flowing in either direction. Among the faces put out of the carriage windows he saw that of Dryfoos looking from a coupé. The old man knew him, and said, “Jump in here, Mr. March”; and March, who had mechanically picked up his hat, and was thinking, “Now I shall have to tell Isabel about this at once, and she will never trust me on the street again without her,” mechanically obeyed. Her confidence in him had been undermined by his being so near Conrad when he was shot; and it went through his mind that he would get Dryfoos to drive him to a hatter’s, where he could buy a new hat, and not be obliged to confess his narrow escape to his wife till the incident was some days old and she could bear it better.
 
 ===Chinese===
 
-再没有比这更叫男人迷惑的了：他以为女人像星辰一样钉在某个点上，她偏偏从那个点旁逸斜出。在这些不带家具、没有暖气没有电梯的宅子里，马奇怀着耐心的惊奇跟在妻子身后转。那些顶糟的她反倒顶喜欢；她偏叫他下地窖看锅炉；硬要他对管道作一番严格查验。有一回她跟着他下地窖，靠一根接一根划亮的火柴那忽明忽暗的光，两人在里面享受了一刻：他们为这桩差事身在此地，同他们在波士顿多年生根的生活全然脱节，这层荒诞忽然在他们心里坐实了。
-“想想看，咱们多容易叫人谋害了，还没有一个人知情！”重又舒舒服服到了露天，她说。
-“是，或者干脆情感性的疯狂发作，自我了断——外界就说是找房无果、急火攻心，”他提议。
-她顺着这个话头。“我倒真开始*觉着*疯了。可我不许*你*晕头，巴兹尔。也不许你把纽约见到的什么多愁善感化。我看你在咱们车过的那条街上就有这个倾向。我不信那些人里头有什么*真正的*苦难——不是真*受苦*；就是说，照咱们的标准是受苦，可他们一辈子习惯了，不怎么觉得那份罪。”
-“这我懂，我也不打算替他们感伤。我看人既惯了坏日子，顶好守着它；事实上换了好日子他们多半还嫌不合适，这条我牢记在心。”
-她同他一起笑了；两人沿着那条被高架铁路跨骑的大道走，为从那间地窖的凶杀和自杀里脱身而精神抖攱，朝最近的横城轨道走去，打算乘车回旅馆。“今晚咱们上剧院，”她说，“把房子这一摊整个抛出脑子，明早清清爽爽重新开头。”忽然她抓住他的胳膊。“咦，你*看见*那个人没有？”她朝旁边努了努头——一个衣着齐整的人走在他们旁边、贴着阴沟，弓着身像在察看什么，不时半停下来。
-“没看见。怎么？”
+虽有全人类亘古以来的经验在，死亡一旦落到我们认识的人头上，我们还是无可奈何地把它当作生活里的一段插曲，以为生活转眼又会照旧过下去。也许这是对“它确实在什么地方继续着”这一真相的本能感知；可只有当死者与我们疏远、无关痛痒时，我们才觉得死是绝对的终结——哪怕只就人间而论。马奇试着把林道推到自己以外必要的距离之外，好把他的死当作事实来领会，可他做不到，尽管这位当年以诗意的情谊牵系着他青春的人，重逢后其实并没有真的重新走进他心里多深，连近似旧日的程度都谈不上。变化的境况不容许那样。他心里为他发酸发疼；可这疼究竟是哀他的死，还是悔自己在德赖富斯的事上对他不够坦白，还是预感到老婆如今要他向良心清账——他知道她会逼他把从在纽约重逢那天起，两口子各自和共同对林道的一言一行，清算到最细的末节。
+他觉得有什么东西撞上肩膀，一抬头，帽子已被一只马鼻子挥飞。他眼看着马蹄踩上帽子，心里还想：“这下它永远要像只手风琴了”；等他完全醒过神来，才听见车夫冲他甩过来几句挖苦。他光着头站在第五大道当中，把两股对开的车流全堵住了。从车窗里探出的那些脸中间，他看见了德赖富斯的脸，正从一辆双座马车里张望。老头子认出了他，说：“上车来吧，马奇先生。”马奇机械地拾起帽子，心里正想：“这下得马上把这事告诉伊莎贝尔，往后她上街再不肯放心让我一个人了”，随即又机械地服从了。他离挨枪子的康拉德那么近，她对她的信任早被动摇了；他转念想让德赖富斯送他去帽店，买顶新帽子，免得当场向老婆招供这番死里逃生——等这事过上几天，她能受得住了再说。
 
 ===Original===
 
-“Why, I saw him pick up a dirty bit of cracker from the pavement and cram it into his mouth and eat it down as if he were famished. And look! he’s actually hunting for more in those garbage heaps!”
-This was what the decent-looking man with the hard hands and broken nails of a workman was doing﻿—like a hungry dog. They kept up with him, in the fascination of the sight, to the next corner, where he turned down the side street still searching the gutter.
-They walked on a few paces. Then March said, “I must go after him,” and left his wife standing.
-“Are you in want﻿—hungry?” he asked the man.
-The man said he could not speak English, Monsieur.
-March asked his question in French.
-The man shrugged a pitiful, desperate shrug, “*Mais, Monsieur﻿—*”
-March put a coin in his hand, and then suddenly the man’s face twisted up; he caught the hand of this almsgiver in both of his and clung to it. “Monsieur! Monsieur!” he gasped, and the tears rained down his face.
-His benefactor pulled himself away, shocked and ashamed, as one is by such a chance, and got back to his wife, and the man lapsed back into the mystery of misery out of which he had emerged.
-March felt it laid upon him to console his wife for what had happened. “Of course, we might live here for years and not see another case like that; and, of course, there are twenty places where he could have gone for help if he had known where to find them.”
-“Ah, but it’s the possibility of his needing the help so badly as that,” she answered. “That’s what I can’t bear, and I shall not come to a place where such things are possible, and we may as well stop our house-hunting here at once.”
-“Yes? And what part of Christendom will you live in? Such things are possible everywhere in our conditions.”
-“Then we must change the conditions﻿—”
-“Oh no; we must go to the theatre and forget them. We can stop at Brentano’s for our tickets as we pass through Union Square.”
-“I am not going to the theatre, Basil. I am going home to Boston tonight. You can stay and find a flat.”
-He convinced her of the absurdity of her position, and even of its selfishness; but she said that her mind was quite made up irrespective of what had happened; that she had been away from the children long enough; that she ought to be at home to finish up the work of leaving it. The word brought a sigh.
+It quite drove Lindau’s death out of his mind for the moment; and when Dryfoos said if he was going home he would drive up to the first cross-street and turn back with him, March said he would be glad if he would take him to a hat-store. The old man put his head out again and told the driver to take them to the Fifth Avenue Hotel. “There’s a hat-store around there somewhere, seems to me,” he said; and they talked of March’s accident as well as they could in the rattle and clatter of the street till they reached the place. March got his hat, passing a joke with the hatter about the impossibility of pressing his old hat over again, and came out to thank Dryfoos and take leave of him.
+“If you ain’t in any great hurry,” the old man said, “I wish you’d get in here a minute. I’d like to have a little talk with you.”
+“Oh, certainly,” said March, and he thought: “It’s coming now about what he intends to do with *Every Other Week*. Well, I might as well have all the misery at once and have it over.”
+Dryfoos called up to his driver, who bent his head down sidewise to listen: “Go over there on Madison Avenue, onto that asphalt, and keep drivin’ up and down till I stop you. I can’t hear myself think on these pavements,” he said to March. But after they got upon the asphalt, and began smoothly rolling over it, he seemed in no haste to begin. At last he said, “I wanted to talk with you about that﻿—that Dutchman that was at my dinner﻿—Lindau,” and March’s heart gave a jump with wonder whether he could already have heard of Lindau’s death; but in an instant he perceived that this was impossible. “I been talkin’ with Fulkerson about him, and he says they had to take the balance of his arm off.”
+March nodded; it seemed to him he could not speak. He could not make out from the close face of the old man anything of his motive. It was set, but set as a piece of broken mechanism is when it has lost the power to relax itself. There was no other history in it of what the man had passed through in his son’s death.
+“I don’t know,” Dryfoos resumed, looking aside at the cloth window-strap, which he kept fingering, “as you quite understood what made me the maddest. I didn’t tell him I could talk Dutch, because I can’t keep it up with a regular German; but my father was Pennsylvany Dutch, and I could understand what he was saying to you about me.
 
 ===Chinese===
 
-“呃，我看见他从人行道上掠起一块脏饼干，塞进嘴里三口咽了，像饿疯了似的。瞧！他真在那些垃圾堆里翻找呢！”
-那个模样齐整的人——一双工人的硬手、豁裂的指甲——正这么干着，像条饿狗。两人被这景象摄住，一路跟他到下一个街角，他拐进横街，还在阴沟里寻。
-他们朝前走了几步。马奇说：“我得跟上去。”撩下妻子站定。
-“你是不是缺——饿了？”他问那人。
-那人说不会讲英语，先生。
-马奇用法语又问了一遍。
-那人耸了耸肩，一副可怜的、走投无路的耸肩，“*可是，先生——*”
-马奇把一枚硬币放进他手里；那人的脸霎时扭作一团，两只手抓住这位施主的手，紧紧攝住。“先生！先生！”他喘着说，泪水泼满脸。
-恩主把身子挣脱出来，又惊又臊——这种场合人都是这样——回到妻子身边；那人重新沉回他刚才浮出来的那团苦难之谜。
-马奇觉得，安慰妻子这件事落在了他头上。“当然，咱们在这儿住上几年，也未必再见着一桩这样的；当然，他若有门路，二十个地方都能讨到救济。”
-“啊，可他竟需要救济到这个地步——这个*可能*才叫人受不住，”她答。“这样的地方我住不下去；咱们干脆就在此地收兵，别找房了。”
-“是吗？那你打算住在基督教世界的哪一角？照咱们这世道，这样的事哪儿都可能。”
-“那咱们就得改世道——”
-“哦不；咱们得去剧院，把它忘了。路过联合广场，正好在布伦塔诺买票。”
-“我不上剧院，巴兹尔。我今晚就回波士顿。你留下找公寓吧。”
-他说服了她，叫她明白这立场多么荒唐，甚至自私；可她说她主意已定，同方才那桩事不相干；孩子们那边她离开得够久了；收尾离家的那些活计也该她回去料理。“离家的活计”这几个字引出一声叹息。
+这一下倒把林道的死暂时赶出了脑子；德赖富斯说，他要是回家，就把车赶到头一条横街，掉头送他回去；马奇说，劳驾送他去帽店就感激不尽了。老头子又探出头，吩咐车夫去第五大道饭店。“那边哪儿好像有家帽店，”他说；一路上街声震耳，他们勉勉强强把马奇遭的意外谈了几句，就到了地方。马奇买了帽子，同帽店老板打趣说那顶旧帽子再也烫不平了，然后出来向德赖富斯道谢告辞。
+“你要是不赶时候，”老头子说，“劳驾再上车坐一会儿。我想同你说几句。”
+“哦，当然，”马奇说，心里想着：“来了，要谈他打算把《隔周》怎么办了。也好，苦头不如一齐吃，吃完了事。”
+德赖富斯仰头吩咐车夫；车夫侧过头来听：“上麦迪逊大道那边，上那沥青路，来回遛，等我叫停。这些石板路上，我连自己的念头都听不见，”他对马奇说。可等车上了沥青路，平稳地滑行起来，他又迟迟不开口。末了他说：“我想同你谈谈那个——那个来我家吃饭的那个荷兰人——林道。”马奇心头一跳，疑心他是不是已经听说林道死了；可转眼就明白这不可能。“我一直在同富尔克森说他，他说他们把他胳膊剩下那一截也锯了。”
+马奇点了点头；他觉得自己开不了口。老头子那张绷紧的脸上，什么心思也读不出来。脸是板着的，可板得像一台失灵的机器，再也松不开的那种。儿子死了，他熬过了什么，那张脸上再无别的记载。
+“我不知道，”德赖富斯接着说，眼睛蹲着车窗布吊带，手指一直捻着它，“你听明白了没有，顶叫我冒火的是什么。我没告诉他我会荷兰话，因为跟正经德国人我撑不下来；可我爹是宾夕法尼亚荷兰人，他跟你说我那些话，我听得懂。
 
 ===Original===
 
-“Ah, I don’t know why we should see nothing but sad and ugly things now. When we were young﻿—”
-“Younger,” he put in. “We’re still young.”
-“That’s what we pretend, but we know better. But I was thinking how pretty and pleasant things used to be turning up all the time on our travels in the old days. Why, when we were in New York here on our wedding journey the place didn’t seem half so dirty as it does now, and none of these dismal things happened.”
-“It was a good deal dirtier,” he answered; “and I fancy worse in every way﻿—hungrier, raggeder, more wretchedly housed. But that wasn’t the period of life for us to notice it. Don’t you remember, when we started to Niagara the last time, how everybody seemed middle-aged and commonplace; and when we got there there were no evident brides; nothing but elderly married people?”
-“At least they weren’t starving,” she rebelled.
-“No, you don’t starve in parlor-cars and first-class hotels; but if you step out of them you run your chance of seeing those who do, if you’re getting on pretty well in the forties. If it’s the unhappy who see unhappiness, think what misery must be revealed to people who pass their lives in the really squalid tenement-house streets﻿—I don’t mean picturesque avenues like that we passed through.”
-“But we are *not* unhappy,” she protested, bringing the talk back to the personal base again, as women must to get any good out of talk. “We’re really no unhappier than we were when we were young.”
-“We’re more serious.”
-“Well, I hate it; and I wish you *wouldn’t* be so serious, if that’s what it brings us to.”
-“I will be trivial from this on,” said March. “Shall we go to the *Hole in the Ground* tonight?”
-“I am going to Boston.”
-“It’s much the same thing. How do you like that for triviality? It’s a little blasphemous, I’ll allow.”
-“It’s very silly,” she said.
-At the hotel they found a letter from the agent who had sent them the permit to see Mrs. Grosvenor Green’s apartment. He wrote that she had heard they were pleased with her apartment, and that she thought she could make the terms to suit. She had taken her passage for Europe, and was very anxious to let the flat before she sailed. She would call that evening at seven.
-“Mrs. Grosvenor Green!” said Mrs. March. “Which of the ten thousand flats is it, Basil?”
-“The gimcrackery,” he answered. “In the Xenophon, you know.”
+I know I had no business to understood it, after I let him think I couldn’t; but I did, and I didn’t like very well to have a man callin’ me a traitor and a tyrant at my own table. Well, I look at it differently now, and I reckon I had better have tried to put up with it; and I would, if I could have known﻿—” He stopped with a quivering lip, and then went on: “Then, again, I didn’t like his talkin’ that paternalism of his. I always heard it was the worst kind of thing for the country; I was brought up to think the best government was the one that governs the least; and I didn’t want to hear that kind of talk from a man that was livin’ on my money. I couldn’t bear it from him. Or I thought I couldn’t before﻿—before﻿—” He stopped again, and gulped. “I reckon now there ain’t anything I couldn’t bear.”
+March was moved by the blunt words and the mute stare forward with which they ended. “Mr. Dryfoos, I didn’t know that you understood Lindau’s German, or I shouldn’t have allowed him﻿—he wouldn’t have allowed himself﻿—to go on. He wouldn’t have knowingly abused his position of guest to censure you, no matter how much he condemned you.”
+“I don’t care for it now,” said Dryfoos. “It’s all past and gone, as far as I’m concerned; but I wanted you to see that I wasn’t tryin’ to punish him for his opinions, as you said.”
+“No; I see now,” March assented, though he thought his position still justified. “I wish﻿—”
+“I don’t know as I understand much about his opinions, anyway; but I ain’t ready to say I want the men dependent on me to manage my business for me. I always tried to do the square thing by my hands; and in that particular case out there I took on all the old hands just as fast as they left their Union. As for the game I came on them, it was dog eat dog, anyway.”
+March could have laughed to think how far this old man was from even conceiving of Lindau’s point of view, and how he was saying the worst of himself that Lindau could have said of him. No one could have characterized the kind of thing he had done more severely than he when he called it dog eat dog.
+“There’s a great deal to be said on both sides,” March began, hoping to lead up through this generality to the fact of Lindau’s death; but the old man went on:
+“Well, all I wanted him to know is that I wasn’t trying to punish him for what he said about things in general.
 
 ===Chinese===
 
-“唉，怎么如今咱们眼里就剩凄凉和丑东西了吧。咱们年轻那会儿——”
-“‘年轻些’那会儿，”他插嘴。“咱们现在也年轻。”
-“那是咱们嘴上说的，心里都有数。我是在想，从前旅行，漂亮舒心的事儿怎么老是一桩接一桩。喍，咱们新婚之旅到纽约那会儿，这地方瞧着还没现在一半脏，这些败兴的事一件也没碰上。”
-“那时候脏得多，”他答；“样样只怕更糟——更饿、更破、住得更惨。只是那时候不是咱们留意这些的年纪。你不记得，后来那回去尼亚加拉，一路上人人都是中年、平庸；到了地方，一个新娘也看不见；清一色的老夫老妻？”
-“至少他们不捱饿，”她怄道。
-“是，豪华车厢和头等旅馆里捱不着饿；可只要迈出车门，又添了四十岁上下这份眼界，就保不准撞见捱饿的。若说看见不幸的只有不幸的人，想想那些一辈子真正住在寒碜出租房街上的人，得看见多少苦难——我说的还不是咱们车过的那种入画的大道。”
-“可咱们*并不*不幸，”她抗议，又把话拖回个人的地界——女人要从谈话里得着好处，非这样不可。“咱们不见得比年轻时更不幸。”
-“咱们更严肃了。”
-“哼，我讨厌这个；要是严肃的下场是这个，我巴不得你*别*那么严肃。”
-“从今往后我就浅薄，”马奇说。“今晚咱们上《地窟》去？”
-“我要回波士顿。”
-“也差不多是一回事。这个浅薄劲儿如何？我承认有点渎神。”
-“蠢得很，”她说。
-回到旅馆，他们发现一封信，是发给他们格罗夫纳·格林太太公寓准看单的那家中介写来的。信上说，格林太太听说他们对她的公寓中意，自忖条件好商量。她已订好去欧洲的船票，巴不得开船前把公寓租出去。当晚七点她来拜访。
-“格罗夫纳·格林太太！”马奇太太说。“一万套公寓里这是哪一套，巴兹尔？”
-“满屋脆货那套，”他答。“在色诺芬楼，你知道的。”
+明知自己不该懂，因为我都由着他当我不懂了；可我偏偏懂，一个在我自己饭桌上骂我叛徒、骂我暴君的人，我实在不大受用。嗐，如今我看开了，早知道就该忍着；我也会忍的，要是早知道——”他嘴唇哆嗦着停住，又接下去：“再说，我也不爱听他那一套家长主义。我从小听说那玩意儿最祸害国家；我是受着“管得最少的政府最好”的教养长大的；从一个吃我的饭的人嘴里听这种话，我不乐意。从他嘴里，我受不了。或者说，我从前以为受不了——在——在——”他又停住，咽了口气。“我看如今再没有我受不住的了。”
+这番直愣愣的话，连同说罷朝前直望的无言的目光，叫马奇动了心。“德赖富斯先生，我不知道您听得懂林道的德语；早知道，我不会容他——他自己也不会容自己——说下去。无论他多么不赞成您，他不会存心借着客人的位子数落主人。”
+“如今我不计较了，”德赖富斯说。“就我这边说，全过去了；我只是要你明白，我并没有像你说的那样，为他的主张处罚他。”
+“是；我现在明白了，”马奇应道，尽管心里仍觉得自己当初站得住理。“我倒希望——”
+“话说回来，他那套主张我也懂不了多少；可要说我愿意让靠我吃饭的工人替我当家，这话我说不出口。我对底下人一向尽量公道；外头那档子事里，老工人只要一脱离工会，我马上一个个全收回来。至于我那时使的手段，横竖是狗咬狗。”
+马奇几乎要笑出来：这老头子离设身处地体会林道的境地竟有这么远，而且他正说着林道所能加给他的最重的话。他那桩事做得有多下作，连他自家一句“狗咬狗”，比谁都骂得更狠。
+“两边都各有各的理，”马奇开口，想借这句泛泛话慢慢引到林道的死讯上；可老头子只管说下去：
+“嗐，我只想叫他知道，我并不是为他发那些一般的议论处罚他。
 
 ===Original===
 
-“Well, she may save herself the trouble. I shall not see her. Or yes﻿—I must. I *couldn’t* go away without seeing what sort of creature could have planned that flyaway flat. She must be a perfect﻿—”
-“Parachute,” March suggested.
-“No: anybody so light as that couldn’t come down.”
-“Well, toy balloon.”
-“Toy balloon will do for the present,” Mrs. March admitted. “But I feel that naught but herself can be her parallel for volatility.”
-When Mrs. Grosvenor Green’s card came up they both descended to the hotel parlor, which March said looked like the saloon of a Moorish day-boat; not that he knew of any such craft, but the decorations were so Saracenic and the architecture so Hudson Riverish. They found there on the grand central divan a large lady whose vast smoothness, placidity, and plumpness set at defiance all their preconceptions of Mrs. Grosvenor Green, so that Mrs. March distinctly paused with her card in her hand before venturing even tentatively to address her. Then she was astonished at the low, calm voice in which Mrs. Green acknowledged herself, and slowly proceeded to apologize for calling. It was not quite true that she had taken her passage for Europe, but she hoped soon to do so, and she confessed that in the meantime she was anxious to let her flat. She was a little worn out with the care of housekeeping﻿—Mrs. March breathed, “Oh yes!” in the sigh with which ladies recognize one another’s martyrdom﻿—and Mrs. Green had business abroad, and she was going to pursue her art studies in Paris; she drew in Mr. Ilcomb’s class now, but the instruction was so much better in Paris; and as the superintendent seemed to think the price was the only objection, she had ventured to call.
-“Then we didn’t deceive him in the least,” thought Mrs. March, while she answered, sweetly: “No; we were only afraid that it would be too small for our family. We require a good many rooms.” She could not forego the opportunity of saying, “My husband is coming to New York to take charge of a literary periodical, and he will have to have a room to write in,” which made Mrs. Green bow to March, and made March look sheepish. “But we did think the apartment very charming” (It *was* architecturally charming, she protested to her conscience), “and we should have been so glad if we could have got into it.”
+You naturally got that idea, I reckon; but I always went in for lettin’ people say what they please and think what they please; it’s the only way in a free country.”
+“I’m afraid, Mr. Dryfoos, that it would make little difference to Lindau now﻿—”
+“I don’t suppose he bears malice for it,” said Dryfoos, “but what I want to do is to have him told so. He could understand just why I didn’t want to be called hard names, and yet I didn’t object to his thinkin’ whatever he pleased. I’d like him to know﻿—”
+“No one can speak to him, no one can tell him,” March began again, but again Dryfoos prevented him from going on.
+“I understand it’s a delicate thing; and I’m not askin’ you to do it. What I would really like to do﻿—if you think he could be prepared for it, some way, and could stand it﻿—would be to go to him myself, and tell him just what the trouble was. I’m in hopes, if I done that, he could see how I felt about it.”
+A picture of Dryfoos going to the dead Lindau with his vain regrets presented itself to March, and he tried once more to make the old man understand. “Mr. Dryfoos,” he said, “Lindau is past all that forever,” and he felt the ghastly comedy of it when Dryfoos continued, without heeding him:
+“I got a particular reason why I want him to believe it wasn’t his ideas I objected to﻿—them ideas of his about the government carryin’ everything on and givin’ work. I don’t understand ’em exactly, but I found a writin’﻿—among﻿—my son’s﻿—things” (he seemed to force the words through his teeth), “and I reckon he﻿—thought﻿—that way. Kind of a diary﻿—where he﻿—put down﻿—his thoughts. My son and me﻿—we differed about a good﻿—many things.” His chin shook, and from time to time he stopped. “I wasn’t very good to him, I reckon; I crossed him where I guess I got no business to cross him; but I thought everything of﻿—Coonrod. He was the best boy, from a baby, that ever was; just so patient and mild, and done whatever he was told. I ought to ’a’ let him been a preacher! Oh, my son! my son!” The sobs could not be kept back any longer; they shook the old man with a violence that made March afraid for him; but he controlled himself at last with a series of hoarse sounds like barks. “Well, it’s all past and gone! But as I understand you from what you saw, when Coonrod was﻿—killed, he was tryin’ to save that old man from trouble?”
+“Yes, yes! It seemed so to me.”
 
 ===Chinese===
 
-“呃，她省得跑一趟。我不见她。哦不——还是得见。不看看能设计出那套轻飘飘公寓的活物长什么样，我*走*都走不安生。她准是个十成的——”
-“降落伞，”马奇提议。
-“不：那么轻的东西降不下来。”
-“呃，玩具气球。”
-“眼下就叫玩具气球吧，”马奇太太认了。“可我总觉得，论飘忽，只有她自己能同自己比。”
-格罗夫纳·格林太太的名片送上来，两人一同下楼到旅馆客厅；马奇说那客厅活像一艢摩尔人日船的沙龙——倒不是他真见过那种船，实在因为装潢那么萨拉森、结构那么哈德逊河。当中那张大卧榻上端坐一位大块头的太太，那副浩瀚的光滑、安详、丰腴，把他们关于格罗夫纳·格林太太的一切预设立场都打破了，马奇太太捏着名片分明顿了一顿，才敢试探着招呼。随后她吃了一惊：格林太太应声的嗓音低而平静；她慢慢为冒昧来访道歉。说订好船票并非实情，但盼着很快订妥；她招认，眼下她急于把公寓租出去。操持家务把她磨得有点撑不住了——马奇太太应了一声“哦，是！”，女士们互相认领殉难时都这么叹息——格林太太在国外有事务，还要去巴黎进修艺术；眼下在伊尔科姆先生班里画素描，可巴黎的教益好得多；协理似乎觉得价钱是唯一的障碍，她才冒昧登门。
-“那咱们一点也没骗他，”马奇太太心里说，嘴上甜甜地答：“不；我们只是怕它对我们一家太小。我们要的房间不少。”她不肯放过这个机会：“我丈夫来纽约接手一份文学期刊，总得有间屋写作。”这话叫格林太太朝马奇一躬，也叫马奇汕汕的。“不过那套公寓我们实在觉得可爱”（建筑上它*确乎*可爱，她向自己的良心抗议），“能住进去的话我们本来不知多高兴。”
+“你们自然有这个想法，我看；可我向来主张让人想说什么说什么，想什么想什么；自由国家里只有这一条路。”
+“恐怕，德赖富斯先生，这如今对林道没有什么两样了——”
+“我猜他也不记这个仇，”德赖富斯说，“可我想做的就是叫人把这话说给他听。他自会明白，我为什么不愿意挨骂，却又并不反对他爱怎么想怎么想。我想让他知道——”
+“没有人能同他说话了，没有人能告诉他了，”马奇又开口，可德赖富斯又没让他说下去。
+“我知道这事难开口；我也没求你去说。我真正想做的——要是你觉得能有什么法子让他先有个准备，受得住——是我自己上他那儿去，把这场别扭原原本本告诉他。我盼着，那样一来，他就能看出我是怎么个心肠。”
+马奇眼前浮出一幅图景：德赖富斯带着他那徒然的悔恨，走到死人林道跟前。他再试一回，要老头子明白过来。“德赖富斯先生，”他说，“林道已经永远过不了那一关了。”可德赖富斯全不理会，顾自说下去，那情形简直是一场惨酷的滑稽戏：
+“我有一个特别的缘故，非要他相信我嫌弃的不是他的主张——他那套政府包办一切、给人活儿干的主张。那些我懂不透；可我翻着了一篇文字——在——我儿子——的遗物里”（这几个字他像是从牙缝里挤出来的），“我琢磨他——就是——那么想的。有点像日记——他——记下——自己念头的地方。我跟我儿子——好些事上——合不来。”他的下巴直颤，说不几句就得停一停。“我对他不算好，我琢磨；我在不该拗他的地方拗了他；可我把康罗德——看得比什么都重。打吃奶的时候起，再没有那么好的孩子；就那么耐心，那么和顺，叫干什么干什么。我该让他去当传道人的！哦，我的儿！我的儿！”哭声再也憋不住了，把老头子摇得死去活来，马奇真怕他出事；末了他靠着一连串狗吠似的哑声，才算把自己镇住。“嗐，全过去，全完了！不过照你亲眼见的，我弄明白了，康罗德——遇害的时候，是在想法子救那老头子，不叫他遭殃？”
+“是，是！我看着是这么的。”
 
 ===Original===
 
-She followed this with some account of their house-hunting, amid soft murmurs of sympathy from Mrs. Green, who said that she had been through all that, and that if she could have shown her apartment to them she felt sure that she could have explained it so that they would have seen its capabilities better, Mrs. March assented to this, and Mrs. Green added that if they found nothing exactly suitable she would be glad to have them look at it again; and then Mrs. March said that she was going back to Boston herself, but she was leaving Mr. March to continue the search; and she had no doubt he would be only *too* glad to see the apartment by daylight. “But if you take it, Basil,” she warned him, when they were alone, “I shall simply renounce you. I wouldn’t live in that junk-shop if you gave it to me. But who would have thought she was that kind of looking person? Though of course I might have known if I had stopped to think once. It’s because the place doesn’t express her at all that it’s so unlike her. It couldn’t be like anybody, or anything that flies in the air, or creeps upon the earth, or swims in the waters under the earth. I wonder where in the world she’s from; she’s no New Yorker; even we can see that; and she’s not quite a country person, either; she seems like a person from some large town, where she’s been an aesthetic authority. And she can’t find good enough art instruction in New York, and has to go to Paris for it! Well, it’s pathetic, after all, Basil. I can’t help feeling sorry for a person who mistakes herself to that extent.”
-“I can’t help feeling sorry for the husband of a person who mistakes herself to that extent. What is Mr. Grosvenor Green going to do in Paris while she’s working her way into the Salon?”
-“Well, you keep away from her apartment, Basil; that’s all I’ve got to say to *you*. And yet I do like some things about her.”
-“I like everything about her but her apartment,” said March.
-“I like her going to be out of the country,” said his wife. “We shouldn’t be overlooked. And the place was prettily shaped, you can’t deny it. And there was an elevator and steam heat. And the location *is* very convenient. And there was a hall-boy to bring up cards. The halls and stairs were kept very clean and nice. But it wouldn’t do. I could put you a folding bed in the room where you wrote, and we could even have one in the parlor.”
+“That’ll do, then! I want you to have him come back and write for the book when he gets well. I want you to find out and let me know if there’s anything I can do for him. I’ll feel as if I done it﻿—for my﻿—son. I’ll take him into my own house, and do for him there, if you say so, when he gets so he can be moved. I’ll wait on him myself. It’s what Coonrod ’d do, if he was here. I don’t feel any hardness to him because it was him that got Coonrod killed, as you might say, in one sense of the term; but I’ve tried to think it out, and I feel like I was all the more beholden to him because my son died tryin’ to save him. Whatever I do, I’ll be doin’ it for Coonrod, and that’s enough for me.” He seemed to have finished, and he turned to March as if to hear what he had to say.
+March hesitated. “I’m afraid, Mr. Dryfoos﻿—Didn’t Fulkerson tell you that Lindau was very sick?”
+“Yes, of course. But he’s all right, he said.”
+Now it had to come, though the fact had been latterly playing fast and loose with March’s consciousness. Something almost made him smile; the willingness he had once felt to give this old man pain; then he consoled himself by thinking that at least he was not obliged to meet Dryfoos’s wish to make atonement with the fact that Lindau had renounced him, and would on no terms work for such a man as he, or suffer any kindness from him. In this light Lindau seemed the harder of the two, and March had the momentary force to say: “Mr. Dryfoos﻿—it can’t be. Lindau﻿—I have just come from him﻿—is dead.”
 
 ===Chinese===
 
-接着她把找房的经历讲了一截，格林太太软声软气地应着同情，说自己也全经历过；又说，倘若当时她能在场亲自讲解，保管他们能把那套公寓的潜能看得更透。马奇太太附和了；格林太太又添一句，倘若他们找不着十全的，欢迎再去看看；马奇太太便说，她自己就要回波士顿，把马奇先生撜下接着找；还说她毫不怀疑，他*巴不得*在白天再看看那套公寓。“可你要是租下它，巴兹尔，”只剩两人时她警告道，“我就同你一刀两断。你把它白送我，我也不住那家旧货铺。可谁想得到她是那么一副长相呢？不过细想一层也该想到。正因为那地方一点不表达她，它才同她那么不相像。它没法像任何人，没法像任何天上飞的、地上爬的、水里游的。我纳闷她到底是哪里人；不是纽约人，咱们也看得出；也不全然是乡下人；像是从什么大城来的，在那儿当过美学权威。纽约的艺术教育居然喂不饱她，还得去巴黎！唉，说到底也怪可怜的，巴兹尔。一个人自我错位到这个地步，我没法不替她难过。”
-“我是没法不替她的丈夫难过。等她在沙龙里一步步往上爬的工夫，格罗夫纳·格林先生在巴黎干什么呢？”
-“反正你离她那套公寓远点儿，巴兹尔；这便是*我*要对你说的话。不过她这个人，有几处我倒真喜欢。”
-“除了她的公寓，她哪儿我都喜欢，”马奇说。
-“我喜欢她要出国这一点，”他妻子说。“咱们头顶上没人俯视。再说那地方格局确实漂亮，这你抹不掉。又有电梯有暖气。地段又*实在*方便。还有个门厅侍应往上递名片。楼道楼梯拾掇得又干净又好。可就是不成。我可以在你写作那间屋里给你安一张翻床，客厅里甚至也能安一张——”
-
-===Original===
-
-“Behind a portiere? I couldn’t stand any more portieres!”
-“And we could squeeze the two girls into one room, or perhaps only bring Margaret, and put out the whole of the wash. Basil!” she almost shrieked, “it isn’t to be thought of!”
-He retorted, “I’m not thinking of it, my dear.”
-Fulkerson came in just before they started for Mrs. March’s train, to find out what had become of them, he said, and to see whether they had got anything to live in yet.
-“Not a thing,” she said. “And I’m just going back to Boston, and leaving Mr. March here to do anything he pleases about it. He has carte blanche.”
-“But freedom brings responsibility, you know, Fulkerson, and it’s the same as if I’d no choice. I’m staying behind because I’m left, not because I expect to do anything.”
-“Is that so?” asked Fulkerson. “Well, we must see what can be done. I supposed you would be all settled by this time, or I should have humped myself to find you something. None of those places I gave you amounts to anything?”
-“As much as forty thousand others we’ve looked at,” said Mrs. March. “Yes, one of them *does* amount to something. It comes so near being what we want that I’ve given Mr. March particular instructions not to go near it.”
-She told him about Mrs. Grosvenor Green and her flats, and at the end he said:
-“Well, well, we must look out for that. I’ll keep an eye on him, Mrs. March, and see that he doesn’t do anything rash, and I won’t leave him till he’s found just the right thing. It exists, of course; it must in a city of eighteen hundred thousand people, and the only question is where to find it. You leave him to me, Mrs. March; I’ll watch out for him.”
-Fulkerson showed some signs of going to the station when he found they were not driving, but she bade him a peremptory goodbye at the hotel door.
-“He’s very nice, Basil, and his way with you is perfectly charming. It’s very sweet to see how really fond of you he is. But I didn’t want him stringing along with us up to Forty-second Street and spoiling our last moments together.”
-At Third Avenue they took the Elevated, for which she confessed an infatuation. She declared it the most ideal way of getting about in the world, and was not ashamed when he reminded her of how she used to say that nothing under the sun could induce her to travel on it.
-
-===Chinese===
-
-“帘子后头？再挂帘子我可爱不了！”
-“两个姑娘挤一间，或者干脆只带玛格丽特来，浆洗一概外送。巴兹尔！”她几乎尖叫，“这想都不用想！”
-他回敬：“我也没想，亲爱的。”
-他们送马奇太太上火车之前，富尔克森来了，说是看看他们怎么样了，看找到住处没有。
-“什么也没有，”她说。“我这就回波士顿，把马奇先生撜在这儿随他怎么办。他全权在握。”
-“可自由就带着责任，富尔克森；这同我没得挑是一回事。我撜下是因为被撜下了，不是指望干什么。”
-“当真？”富尔克森问。“呃，咱们得想想办法。我原当你们这会儿全安顿好了，不然我早豁出老脸给你们寻摸去了。我给的那几处，一处也不成？”
-“同咱们看过的大约四万处一样，”马奇太太说。“哦不，有一处*倒是*成。它离咱们要的那么近，我特意叮嘱马奇先生千万别走近它。”
-她把格罗夫纳·格林太太和她那套公寓讲给他听；末了他说：
-“好，好，这个得防着。我替您盯住他，马奇太太，保管他不犯浑；找不着十全的我不撒手。它当然存在；一百八十万人的城里还能没有？只看上哪儿找。您把他交给我，马奇太太；我看着他。”
-富尔克森见他们不雇车，颇有陪着去车站的意思，被她在旅馆门口斩钉截铁地辞了。
-“这人真好，巴兹尔，他对你那副样子可爱极了。看他真心疼你，真甜。可我不愿意他一路黏到四十二街，把咱们最后这点相处搅了。”
-到第三大道他们乘上高架铁路——她招认自己对它着了迷。她宣称这是全世界顶理想的走法；他提醒她，从前她说过普天之下没有任何东西能引她坐它，她也并不臊。
-
-===Original===
-
-She now said that the night transit was even more interesting than the day, and that the fleeing intimacy you formed with people in second and third floor interiors, while all the usual street life went on underneath, had a domestic intensity mixed with a perfect repose that was the last effect of good society with all its security and exclusiveness. He said it was better than the theatre, of which it reminded him, to see those people through their windows: a family party of work-folk at a late tea, some of the men in their shirtsleeves; a woman sewing by a lamp; a mother laying her child in its cradle; a man with his head fallen on his hands upon a table; a girl and her lover leaning over the windowsill together. What suggestion! what drama! what infinite interest! At the Forty-second Street station they stopped a minute on the bridge that crosses the track to the branch road for the Central Depot, and looked up and down the long stretch of the Elevated to north and south. The track that found and lost itself a thousand times in the flare and tremor of the innumerable lights; the moony sheen of the electrics mixing with the reddish points and blots of gas far and near; the architectural shapes of houses and churches and towers, rescued by the obscurity from all that was ignoble in them, and the coming and going of the trains marking the stations with vivider or fainter plumes of flame-shot steam﻿—formed an incomparable perspective. They often talked afterward of the superb spectacle, which in a city full of painters nightly works its unrecorded miracles; and they were just to the Arachne roof spun in iron over the cross street on which they ran to the depot; but for the present they were mostly inarticulate before it. They had another moment of rich silence when they paused in the gallery that leads from the Elevated station to the waiting-rooms in the Central Depot and looked down upon the great night trains lying on the tracks dim under the rain of gaslights that starred without dispersing the vast darkness of the place. What forces, what fates, slept in these bulks which would soon be hurling themselves north and south and west through the night! Now they waited there like fabled monsters of Arab story ready for the magician’s touch, tractable, reckless, will-less﻿—organized lifelessness full of a strange semblance of life.
-
-===Chinese===
-
-她这会儿说，夜行比日行更有味儿；在二层三层的室内同人们结成的、转瞬即逝的亲密——脚底下照旧过着寻常的街面生活——有一种家常的浓烈，又掺着十足的安恬，正是好社会连同它全部的安全与排外所能有的最后一层境界。他说，隔窗看这些人，比看戏还强，叫他想起了戏：一伙做工人家吃晚茶，几个男人只穿衬衫；一个女人凑着灯做针线；一位母亲把婴儿放进摇篮；一个男人两手抱着头伏在桌上；一个姑娘同她的情人并肩倚着窗台。多少暗示！多少戏剧！多少无穷的兴味！在四十二街车站，他们朝通往支线车站的跨桥上停了一分钟，顺着高架铁路南北两端的长阵望去。那轨道在数不清的灯火的光焰与摇曳里千遍万遍地隐而复现；电灯月亮似的清辉，同远远近近煤气灯红红的点与斑搅在一处；房屋、教堂、塔楼的轮廓，被夜色从一切卑俗里赎了回来；来来往往的列车，用或浓或淡的火焰织成的蒸汽羽翎标出一个个车站——合成一幅无可比拟的透视。他们后来常常谈起这幕壮丽的奇观——在这座满城画家的城里，它夜夜上演着无人记录的奇迹；对那条横街上空铁铸的蛛网穹顶——他们去车站就从它底下跑过——他们也给了公道；可眼下两人站在它面前，多半说不出话。随后在从高架车站通往中央车站候车室的那条廊桥上，他们又得了一刻丰足的沉默：俯望卧在轨道上的夜行列车，煤灯光雨朦朦胧胧地点着这浩大的黑暗，却不驱散它。怎样的大力，怎样的命数，沉睡在这一列列躯壳里——不消几时，它们就要吼着扑向北方、南方、西方，彻夜奔驰！此刻它们卧在那儿，像阿拉伯故事里的神兽，只等法师一触；驯顺，莽撞，无我——一种组织起来的无生命，满怀着对生命古怪的拟态。
-
-===Original===
-
-The Marches admired the impressive sight with a thrill of patriotic pride in the fact that the whole world perhaps could not afford just the like. Then they hurried down to the ticket-offices, and he got her a lower berth in the Boston sleeper, and went with her to the car. They made the most of the fact that her berth was in the very middle of the car; and she promised to write as soon as she reached home. She promised also that, having seen the limitations of New York in respect to flats, she would not be hard on him if he took something not quite ideal. Only he must remember that it was not to be above Twentieth Street nor below Washington Square; it must not be higher than the third floor; it must have an elevator, steam heat, hall-boys, and a pleasant janitor. These were essentials; if he could not get them, then they must do without. But he must get them.
-
-===Chinese===
-
-马奇夫妇怀着一种爱国的自豪激赏这幅景象：只怕全世界也未必养得起同样的一份。随后他们赶到售票处，他给她在波士顿卧车里订了下铺，送她上车。她的铺位正在车厢正中，他们把这点好处利用到十足；她答应一到家就写信。她还答应：既已亲眼见过纽约公寓的限度，万一他租下的不够十全，她也不苛责他。只是务必记住：不可高于二十街，也不可低于华盛顿广场；不过三楼；要有电梯、暖气、门厅侍应和一位和气的门房。这些是必不可少的；他若办不到，那就只好不要了。可他务必办到。
+“那就成了！我要你等他好起来，叫他回来给这本杂志写稿。我要你打听打听，我有什么能为他效力的，告诉我。我这就当是——为我儿子——做了。要是你点头，等他挪得动了，我就接他进我自己家里，在家里伺候他。我亲自伺候他。康罗德要是在，也会这么办。要说那一层，是他连累得康罗德送了命——照这个词的一种意思说——可我对他没有一点硬心肠；我翻来覆去想过了，正因为搭上我儿子的命去救他，我倒觉得越发欠着他的。不管我做什么，都是替康罗德做的，这我就够了。”他似乎说完了，转向马奇，像是要听他有何话讲。
+马奇猾豫了。“恐怕，德赖富斯先生——富尔克森没告诉您林道病得很重吗？”
+“告诉了，当然。可他说他没事了。”
+这话到底躲不过去了，尽管近来这事实一直在马奇的意识里忽隐忽现。有什么东西几乎叫他笑出来——他一度存心想让这老头子疼一疼的那份心肠；随即他又宽解自己：至少他不必拿“林道已经同他决裂，无论如何不肯给这种人做事、也不受他的好处”这个事实，去回绝德赖富斯赎罪的心愿。照这么看，两个人里头倒显得林道更硬；马奇趁着这一股劲，说了出来：“德赖富斯先生——办不到了。林道——我刚从他那儿来——死了。”
 
 ### XI / 十一
 ===Original===
 
-Mrs. March was one of those wives who exact a more rigid adherence to their ideals from their husbands than from themselves. Early in their married life she had taken charge of him in all matters which she considered practical. She did not include the business of bread-winning in these; that was an affair that might safely be left to his absentminded, dreamy inefficiency, and she did not interfere with him there. But in such things as rehanging the pictures, deciding on a summer boarding-place, taking a seaside cottage, repapering rooms, choosing seats at the theatre, seeing what the children ate when she was not at table, shutting the cat out at night, keeping run of calls and invitations, and seeing if the furnace was dampered, he had failed her so often that she felt she could not leave him the slightest discretion in regard to a flat. Her total distrust of his judgment in the matters cited and others like them consisted with the greatest admiration of his mind and respect for his character. She often said that if he would only bring these to bear in such exigencies he would be simply perfect; but she had long given up his ever doing so. She subjected him, therefore, to an iron code, but after proclaiming it she was apt to abandon him to the native lawlessness of his temperament. She expected him in this event to do as he pleased, and she resigned herself to it with considerable comfort in holding him accountable. He learned to expect this, and after suffering keenly from her disappointment with whatever he did he waited patiently till she forgot her grievance and began to extract what consolation lurks in the irreparable. She would almost admit at moments that what he had done was a very good thing, but she reserved the right to return in full force to her original condemnation of it; and she accumulated each act of independent volition in witness and warning against him. Their mass oppressed but never deterred him. He expected to do the wrong thing when left to his own devices, and he did it without any apparent recollection of his former misdeeds and their consequences. There was a good deal of comedy in it all, and some tragedy.
-He now experienced a certain expansion, such as husbands of his kind will imagine, on going back to his hotel alone. It was, perhaps, a revulsion from the pain of parting; and he toyed with the idea of Mrs.
+“How did he take it? How could he bear it? Oh, Basil! I wonder you could have the heart to say it to him. It was cruel!”
+“Yes, cruel enough, my dear,” March owned to his wife, when they talked the matter over on his return home. He could not wait till the children were out of the way, and afterward neither he nor his wife was sorry that he had spoken of it before them. The girl cried plentifully for her old friend who was dead, and said she hated Mr. Dryfoos, and then was sorry for him, too; and the boy listened to all, and spoke with a serious sense that pleased his father. “But as to how he took it,” March went on to answer his wife’s question about Dryfoos﻿—“how do any of us take a thing that hurts? Some of us cry out, and some of us﻿—don’t. Dryfoos drew a kind of long, quivering breath, as a child does when it grieves﻿—there’s something curiously simple and primitive about him﻿—and didn’t say anything. After a while he asked me how he could see the people at the hospital about the remains; I gave him my card to the young doctor there that had charge of Lindau. I suppose he was still carrying forward his plan of reparation in his mind﻿—to the dead for the dead. But how useless! If he could have taken the living Lindau home with him, and cared for him all his days, what would it have profited the gentle creature whose life his worldly ambition vexed and thwarted here? He might as well offer a sacrifice at Conrad’s grave. Children,” said March, turning to them, “death is an exile that no remorse and no love can reach. Remember that, and be good to everyone here on earth, for your longing to retrieve any harshness or unkindness to the dead will be the very ecstasy of anguish to you. I wonder,” he mused, “if one of the reasons why we’re shut up to our ignorance of what is to be hereafter isn’t because if we were sure of another world we might be still more brutal to one another here, in the hope of making reparation somewhere else. Perhaps, if we ever come to obey the law of love on earth, the mystery of death will be taken away.”
+“Well”﻿—the ancestral Puritanism spoke in Mrs. March﻿—“these two old men have been terribly punished. They have both been violent and wilful, and they have both been punished. No one need ever tell me there is not a moral government of the universe!”
 
 ===Chinese===
 
-马奇太太属于那一类妻子：要求丈夫恪守理想，比要求自己严格得多。婚后不久，凡她认为实际的事务，她就一手管起了他。挣钱吃饭不在其列；那一摊尽管交给他那副心不在焉、想入非非的低能去对付，她不加干涉。可另一些事——重新挂画、选定消夏的寄宿处、租海滨小屋、给房间换墙纸、在剧院挑座位、她不在饭桌时盯孩子们吃了什么、夜里把猫关在外头、记录拜会和请帖、查看锅炉风门关没关——他误了她太多回，她觉得，在公寓这件事上，一丝一毫的裁量权也不能留给他。她在上述种种以及同类事情上对他判断力的全然不信任，同对他才智的极大钦佩、对他人格的莫大敬重，并行不悖。她常说，他若肯把这两样挪用到这些急务上，他简直十全十美；可她早不指望他有那一天了。于是她给他套上一部铁的法典；可宣布完之后，往往又把他扔给天性里那份野，由他自便。她料定这种时候他爱怎么干就怎么干，也安然认了命——只是账记在他头上，这份权利她攥得舒舒服服。他也习惯了这一套：无论干什么先领受她一顿失望，痛过之后，耐心等她忘了这茲委屈，开始从无可挽回里榨取那点潜藏的安慰。她有时几乎要承认他干的其实是件好事，可她保留全力回到原先判决的权利；他每一次自作主张，她都存档在案，留作对证和警戒。这一大堆账压得他喘气，却从没拦住过他。独自做主时他料定自己会办错事，也果真办了，先前那些过错和后果，他像全然不记得。这里头喜剧不少，也有几分悲剧。
-此刻独自回旅馆，他体验到某一种舒张——他这号的丈夫都会想象的舒张。这多半是对离别之痛的反动；他拿格罗夫纳·格林太太
+“他怎么受的？他怎么受得住啊？唉，巴兹尔！我真奇怪你怎么忍心对他说出口。太狠了！”
+“是啊，够狠的，亲爱的，”回家后两口子谈起这事时，马奇向妻子认了。他等不及避开孩子们再说；事后夫妻俩也都不后悔当着孩子说了。女儿为她死去的老朋友哭了个够，说她恨德赖富斯先生，一会儿又心疼起他来；儿子从头听到尾，发言时那副郑重劲儿很让父亲满意。“至于他怎么受的，”马奇接着回答妻子问德赖富斯的那句——“我们谁受得住疼？有人喊出来，有人——不喊。德赖富斯抽了一口长长的、发颤的气，像小孩子伤心时那样——这人身上有种古怪的单纯和原始——什么也没说。过了一会儿，他问我怎么见医院里管遗体的人；我把我那张名片给了他，给了那边主治林道的年轻大夫。我猜他脑子里还在盘算他那个弥补的计划——拿死人补死人。可多么无用！就算他把活着的林道接回家去，供养他一辈子，对那个温柔的人又有什么益处？他的俗世雄心在这儿烦扰他、阻挠他，毁的正是这个人的一生。他还不如上康拉德的坟前去上祭呢。孩子们，”马奇转向他们说，“死亡是一场流放，追悔和爱都追不到那里。记住这个，善待尘世里的每一个人吧；因为你们想补偿死者生前所受的粗鲁与冷淡时，那份渴望将是锥心刺骨的极致。我不明白，”他沉吟道，“我们为什么被禁锢在对身后的无知里，是不是有这样一层缘故：倘若我们确知另有一个世界，我们在这世上彼此会更狠，只指望到别处去补偿。也许，等哪一天我们在地上真正遵行了爱的律法，死亡的奥秘也就被挪去了。”
+“唉，”马奇太太身上祖传的清教脾气开了口——“这两个老头子遭到了可怕的惩罚。他们俩都暴戾，都任性，就都受了罚。谁也别想说服我，宇宙间没有一套道德的治理！”
 
 ===Original===
 
-Grosvenor Green’s apartment, which, in its preposterous unsuitability, had a strange attraction. He felt that he could take it with less risk than anything else they had seen, but he said he would look at all the other places in town first. He really spent the greater part of the next day in hunting up the owner of an apartment that had neither steam heat nor an elevator, but was otherwise perfect, and trying to get him to take less than the agent asked. By a curious psychical operation he was able, in the transaction, to work himself into quite a passionate desire for the apartment, while he held the Grosvenor Green apartment in the background of his mind as something that he could return to as altogether more suitable. He conducted some simultaneous negotiation for a furnished house, which enhanced still more the desirability of the Grosvenor Green apartment. Toward evening he went off at a tangent far uptown, so as to be able to tell his wife how utterly preposterous the best there would be as compared even with this ridiculous Grosvenor Green gimcrackery. It is hard to report the processes of his sophistication; perhaps this, again, may best be left to the marital imagination.
-He rang at the last of these uptown apartments as it was falling dusk, and it was long before the janitor appeared. Then the man was very surly, and said if he looked at the flat now he would say it was too dark, like all the rest. His reluctance irritated March in proportion to his insincerity in proposing to look at it at all. He knew he did not mean to take it under any circumstances; that he was going to use his inspection of it in dishonest justification of his disobedience to his wife; but he put on an air of offended dignity. “If you don’t wish to show the apartment,” he said, “I don’t care to see it.”
-The man groaned, for he was heavy, and no doubt dreaded the stairs. He scratched a match on his thigh, and led the way up. March was sorry for him, and he put his fingers on a quarter in his waistcoat-pocket to give him at parting. At the same time, he had to trump up an objection to the flat. This was easy, for it was advertised as containing ten rooms, and he found the number eked out with the bathroom and two large closets. “It’s light enough,” said March, “but I don’t see how you make out ten rooms.”
-“There’s ten rooms,” said the man, deigning no proof.
+March always disliked to hear her talk in this way, which did both her head and heart injustice. “And Conrad,” he said, “what was *he* punished for?”
+“He?”﻿—she answered, in an exaltation﻿—“he suffered for the sins of others.”
+“Ah, well, if you put it in that way, yes. That goes on continually. That’s another mystery.”
+He fell to brooding on it, and presently he heard his son saying, “I suppose, papa, that Mr. Lindau died in a bad cause?”
+March was startled. He had always been so sorry for Lindau, and admired his courage and generosity so much, that he had never fairly considered this question. “Why, yes,” he answered; “he died in the cause of disorder; he was trying to obstruct the law. No doubt there was a wrong there, an inconsistency and an injustice that he felt keenly; but it could not be reached in his way without greater wrong.”
+“Yes; that’s what I thought,” said the boy. “And what’s the use of our ever fighting about anything in America? I always thought we could vote anything we wanted.”
+“We can, if we’re honest, and don’t buy and sell one another’s votes,” said his father. “And men like Lindau, who renounce the American means as hopeless, and let their love of justice hurry them into sympathy with violence﻿—yes, they are wrong; and poor Lindau did die in a bad cause, as you say, Tom.”
+“I think Conrad had no business there, or you, either, Basil,” said his wife.
+“Oh, I don’t defend myself,” said March. “I was there in the cause of literary curiosity and of conjugal disobedience. But Conrad﻿—yes, he had some business there: it was his business to suffer there for the sins of others. Isabel, we can’t throw aside that old doctrine of the Atonement yet. The life of Christ, it wasn’t only in healing the sick and going about to do good; it was suffering for the sins of others. That’s as great a mystery as the mystery of death. Why should there be such a principle in the world? But it’s been felt, and more or less dumbly, blindly recognized ever since Calvary. If we love mankind, pity them, we even *wish* to suffer for them. That’s what has created the religious orders in all times﻿—the brotherhoods and sisterhoods that belong to our day as much as to the medieval past. That’s what is driving a girl like Margaret Vance, who has everything that the world can offer her young beauty, on to the work of a Sister of Charity among the poor and the dying.”
 
 ===Chinese===
 
-那套公寓消遣起这个念头来——它荒唐得不合用，却有一股古怪的吸引力。他觉得，租下它比租他们看过的任何一套都少担风险；可他说，他要先把城里别处统统看遍。第二天他大半个日子果然花在追一套公寓的房东上——那套没有暖气没有电梯，别的倒十全十美——想叫他把中介开的价压一压。凭着一宗古怪的心理运作，他在这场交涉里竟给自己鼓捣出一股热望，热烈地要那套公寓；同时又把格罗夫纳·格林那套压在心底当退路，当作回头还去得、而且各方面更合适的东西。他还同时洽谈着一座带家具的宅子，这愈发抬高了格罗夫纳·格林那套的可取。傍晚他一头拐到很远的上城，好回头对妻子说：连那儿顶好的，比起格罗夫纳·格林那套荒唐的脆货铺来，也荒唐得没边。他这一路自欺的心路，难以尽述；这一层，或许也顶好留给婚姻中的想象力。
-暮色四合时他按响了上城最后那套公寓的门铃，门房好半天才露面。那人一脸的不耐，说这会儿看房，他准会嫌太暗，同所有别的人一样。他的推托激恼了马奇，激恼的程度正比于他自己提议看房的虚伪程度。他知道自己在任何情形下都不会租它；他此行的查验，是要拿去给他的抗命作一次不老实的辩白；可他摆出一副受辱的尊严。“你要是不乐意让人看，”他说，“我还不乐意看呢。”
-那人哼了一声——他块头大，想必怵那几层楼梯。他在裤腿上划了根火柴，领路上楼。马奇可怜他，手指已经搭上背心口袋里那枚两毛五，预备临别给他。可同时他又必须给这套公寓捏一条毛病。这不难：广告说十间，他发现这个数是拿浴室和两个大壁橱凑出来的。“光线倒够，”马奇说，“可我不明白你们怎么算出十间来。”
-“就是十间，”那人说，不屑举证。
+马奇一向不爱听她这样讲话，这样讲既冤枉了她的头脑，也冤枉了她的心肠。“那康拉德呢，”他说，“他又是因什么受的罚？”
+“他？”——她带着一种昂扬答道——“他是替别人的罪受苦。”
+“啊，好，要是这么说，那就对了。这种事一直在发生。这是又一桩奥秘。”
+他陷入沉思；不一会儿，他听见儿子说：“爸爸，我想林道先生死在一件坏事业里了吧？”
+马奇吃了一惊。他一向那么怜惜林道，那么佩服他的勇气和慷慨，从来没有正面想过这个问题。“呃，是的，”他答道，“他死在乱局的事业里；他是想阻挠执法。毫无疑问那边有一桩冤屈，有一种他痛感着的乖谬和不公；可用他的法子去扳，不闯出更大的祸是扳不动的。”
+“是；我也这么想，”孩子说。“可在美国，我们为任何事情动武又有什么用？我总以为想要什么，投票就行了。”
+“能行，只要我们诚实，不买票卖票，”他父亲说。“至于林道那样的人，认定美国的法子全无指望，干脆弃了它，任凭对正义的爱把自己催向同情暴力——是的，他们错了；可怜的林道也确实如你所说，死在一件坏事业里，汤姆。”
+“我看康拉德就不该在那儿，你也不该，巴兹尔，”他妻子说。
+“哦，我不替自己辩护，”马奇说。“我到那儿去，为的是文学上的好奇，外加不服老婆管。可康拉德——是，他在那儿有他的事：替别人的罪在那儿受苦，正是他的事。伊莎贝尔，赎罪那条老教义我们还扔不掉。基督的一生，不光在治病救人、四处行善；还在替别人的罪受苦。那是同死亡一样大的奥秘。世上为什么要有这样一条原则？可自各各他以来，人们一直感觉着它，多少无言地、盲目地承认着它。我们若爱人类、怜悯人类，甚至*甘愿*为他们受苦。历代修道团体就是这么来的——那些兄弟会姐妹会，属于我们今天，正如属于中世纪。逼着玛格丽特·万斯这样的姑娘——年轻貌美，尘世能给她的一切她都有——走向穷人和垂死者中间去做仁爱会修女的那份工的，也是这个。”
 
 ===Original===
 
-March took his fingers off the quarter, and went downstairs and out of the door without another word. It would be wrong, it would be impossible, to give the man anything after such insolence. He reflected, with shame, that it was also cheaper to punish than forgive him.
-He returned to his hotel prepared for any desperate measure, and convinced now that the Grosvenor Green apartment was not merely the only thing left for him, but was, on its own merits, the best thing in New York.
-Fulkerson was waiting for him in the reading-room, and it gave March the curious thrill with which a man closes with temptation when he said: “Look here! Why don’t you take that woman’s flat in the Xenophon? She’s been at the agents again, and they’ve been at me. She likes your look﻿—or Mrs. March’s﻿—and I guess you can have it at a pretty heavy discount from the original price. I’m authorized to say you can have it for one seventy-five a month, and I don’t believe it would be safe for you to offer one fifty.”
-March shook his head, and dropped a mask of virtuous rejection over his corrupt acquiescence. “It’s too small for us﻿—we couldn’t squeeze into it.”
-“Why, look here!” Fulkerson persisted. “How many rooms do you people want?”
-“I’ve got to have a place to work﻿—”
-“Of course! And you’ve got to have it at the *Fifth Wheel* office.”
-“I hadn’t thought of that,” March began. “I suppose I *could* do my work at the office, as there’s not much writing﻿—”
-“Why, of course you can’t do your work at home. You just come round with me now, and look at that again.”
-“No; I can’t do it.”
-“Why?”
-“I﻿—I’ve got to dine.”
-“All right,” said Fulkerson. “Dine with me. I want to take you round to a little Italian place that I know.”
-One may trace the successive steps of March’s descent in this simple matter with the same edification that would attend the study of the self-delusions and obfuscations of a man tempted to crime. The process is probably not at all different, and to the philosophical mind the kind of result is unimportant; the process is everything.
-Fulkerson led him down one block and half across another to the steps of a small dwelling-house, transformed, like many others, into a restaurant of the Latin ideal, with little or no structural change from the pattern of the lower middle-class New York home.
+“Yes, yes!” cried Mrs. March. “How﻿—how did she look there, Basil?” She had her feminine misgivings; she was not sure but the girl was something of a *poseuse*, and enjoyed the picturesqueness, as well as the pain; and she wished to be convinced that it was not so.
+“Well,” she said, when March had told again the little there was to tell, “I suppose it must be a great trial to a woman like Mrs. Horn to have her niece going that way.”
+“The way of Christ?” asked March, with a smile.
+“Oh, Christ came into the world to teach us how to live rightly in it, too. If we were all to spend our time in hospitals, it would be rather dismal for the homes. But perhaps you don’t think the homes are worth minding?” she suggested, with a certain note in her voice that he knew.
+He got up and kissed her. “I think the gimcrackeries are.” He took the hat he had set down on the parlor table on coming in, and started to put it in the hall, and that made her notice it.
+“You’ve been getting a new hat!”
+“Yes,” he hesitated; “the old one had got﻿—was decidedly shabby.”
+“Well, that’s right. I don’t like you to wear them too long. Did you leave the old one to be pressed?”
+“Well, the hatter seemed to think it was hardly worth pressing,” said March. He decided that for the present his wife’s nerves had quite all they could bear.
 
 ===Chinese===
 
-马奇把手指从两毛五上挪开，一言不发下楼出了门。遭了这等无礼，再给他钱，就是错的，也办不到。他惭愧地想道：惩罚他还比原谅他便宜。
-他回到旅馆，什么孤注一掷的准备都做下了，如今深信：格罗夫纳·格林那套公寓不但是他仅剩的路，而且论它本身，就是纽约最好的。
-富尔克森在阅览室等他，一开口就叫马奇经历了那种人向诱惑举手投降时的古怪颤栗：“我说！你怎么不把色诺芬楼那位太太的公寓租下来？她又找过中介，中介又找过我。她中意你们的相貌——或是马奇太太的——我谅你从原价大折还拿得下。我受权告诉你，月租一百七十五就可以成交；你出一百五，我看也不保险。”
-马奇摇摇头，在他那败坏的默许上罩了一副道德拒绝的面具。“对我们太小了——挤不进去。”
-“喍，我说！”富尔克森追着不放。“你们到底要几间？”
-“我总得有个干活的地方——”
-“当然！而这你有《第五个轮子》办公室。”
-“这我倒没想到，”马奇开口。“我想我*可以*在办公室干活，反正写的东西不多——”
-“呃，你当然不能在家里干活。这就跟我走一趟，再去看它一眼。”
-“不；去不得。”
-“为什么？”
-“我——我得吃晚饭。”
-“好啊，”富尔克森说。“跟我吃。我要领你去一家我知道的意大利小馆。”
-马奇在这件小事上一步步下坠的阶阶足迹，尽可以逐一寻访，其教益不亚于研究一个受引诱犯罪者的自欺与昏聩。这过程恐怕并无二致；在哲学的心眼看来，结果的种类无关紧要；过程才是一切。
-富尔克森领他沿街走了一个街区，又横过半个，登上一座小住宅的台阶——它同许多别的宅子一样，改成了拉丁理想式的餐馆，对纽约中下等人家住宅的格局，几乎未作结构上的更动。
-
-===Original===
-
-There were the corroded brownstone steps, the mean little front door, and the cramped entry with its narrow stairs by which ladies could go up to a dining-room appointed for them on the second floor; the parlors on the first were set about with tables, where men smoked cigarettes between the courses, and a single waiter ran swiftly to and fro with plates and dishes, and, exchanged unintelligible outcries with a cook beyond a slide in the back parlor. He rushed at the newcomers, brushed the soiled tablecloth before them with a towel on his arm, covered its worst stains with a napkin, and brought them, in their order, the vermicelli soup, the fried fish, the cheese-strewn spaghetti, the veal cutlets, the tepid roast fowl and salad, and the wizened pear and coffee which form the dinner at such places.
-“Ah, this is *nice*!” said Fulkerson, after the laying of the charitable napkin, and he began to recognize acquaintances, some of whom he described to March as young literary men and artists with whom they should probably have to do; others were simply frequenters of the place, and were of all nationalities and religions apparently﻿—at least, several were Hebrews and Cubans. “You get a pretty good slice of New York here,” he said, “all except the frosting on top. That you won’t find much at Maroni’s, though you will occasionally. I don’t mean the ladies ever, of course.” The ladies present seemed harmless and reputable-looking people enough, but certainly they were not of the first fashion, and, except in a few instances, not Americans. “It’s like cutting straight down through a fruitcake,” Fulkerson went on, “or a mince-pie, when you don’t know who made the pie; you get a little of everything.” He ordered a small flask of Chianti with the dinner, and it came in its pretty wicker jacket. March smiled upon it with tender reminiscence, and Fulkerson laughed. “Lights you up a little. I brought old Dryfoos here one day, and he thought it was sweet-oil; that’s the kind of bottle they used to have it in at the country drugstores.”
-“Yes, I remember now; but I’d totally forgotten it,” said March. “How far back that goes! Who’s Dryfoos?”
-“Dryfoos?” Fulkerson, still smiling, tore off a piece of the half-yard of French loaf which had been supplied them, with two pale, thin disks of butter, and fed it into himself. “Old Dryfoos? Well, of course!
-
-===Chinese===
-
-褐石台阶蚀旧了，前门窄小寒酸，进门是局促的门厅，一道窄楼梯，太太们可以上二楼专为她们设的餐室；一楼的客厅里摆开一张张桌子，男人们在两道菜之间抽烟，独一个侍者端着盘碟往来如飞，同后客厅滑动窗后头的厨子交换着谁也不懂的呼喊。他朝新来的客人冲过去，用臂上的毛巾把他们面前弄脏的桌布抹一把，拿一条餐巾盖上顶脏的几块渍，按次序给他们端上：细面汤、煎鱼、撒奶酪的意面、小牛肉排、温吞的烤鸡配生菜、干瘪的梨和咖啡——这类馆子的全席。
-“啊，这才*叫*舒服！”铺完那条积德的餐巾，富尔克森说，接着认起熟人来；有几个他指给马奇：年轻文人和画家，往后怕要打交道的；其余只是这儿的常客，国籍宗教五花八门——至少有几个是犹太人、古巴人。“纽约这一大块，你在这儿切得不坏，”他说，“就是上头的糖霜没有。糖霜你在马罗尼家不大见得着，偶尔也有。当然，太太们是永远没有的。”在座的太太们瞧着都本分体面，只是显然不入时兴，而且除少数例外都不是美国人。“像直着切开一只水果蛋糕，”富尔克森接着说，“要不一块肉馅饼——还不知是谁做的饼；什么都切着一点。”他随晚餐叫了一小瓶基安蒂酒，酒裹着它那件好看的柳条外套来了。马奇望着它温柔地忆旧，笑了；富尔克森也笑。“点亮你一点旧念想。有一天我带老德赖富斯来，他还当是擦机器的油；乡下药铺从前就拿这种瓶子装油。”
-“是，这我想起来了；先前全忘了，”马奇说。“多么久远的事！德赖富斯是谁？”
-“德赖富斯？”富尔克森仍笑着，从他们那份半码长的法式长面包上撕下一块——随面包还给了两片苍白稀薄的黄油——填进嘴里。“老德赖富斯？呃，这个嘛！
-
-===Original===
-
-I call him old, but he ain’t so very. About fifty, or along there.”
-“No,” said March, “that isn’t very old﻿—or not so old as it used to be.”
-“Well, I suppose you’ve got to know about him, anyway,” said Fulkerson, thoughtfully. “And I’ve been wondering just how I should tell you. Can’t always make out exactly how much of a Bostonian you really *are*! Ever been out in the natural-gas country?”
-“No,” said March. “I’ve had a good deal of curiosity about it, but I’ve never been able to get away except in summer, and then we always preferred to go over the old ground, out to Niagara and back through Canada, the route we took on our wedding journey. The children like it as much as we do.”
-“Yes, yes,” said Fulkerson. “Well, the natural-gas country is worth seeing. I don’t mean the Pittsburg gas-fields, but out in Northern Ohio and Indiana around Moffitt﻿—that’s the place in the heart of the gas region that they’ve been booming so. Yes, you ought to see that country. If you haven’t been West for a good many years, you haven’t got any idea how old the country looks. You remember how the fields used to be all full of stumps?”
-“I should think so.”
-“Well, you won’t see any stumps now. All that country out around Moffitt is just as smooth as a checkerboard, and looks as old as England. You know how we used to burn the stumps out; and then somebody invented a stump-extractor, and we pulled them out with a yoke of oxen. Now they just touch ’em off with a little dynamite, and they’ve got a cellar dug and filled up with kindling ready for housekeeping whenever you want it. Only they haven’t got any use for kindling in that country﻿—all gas. I rode along on the cars through those level black fields at corn-planting time, and every once in a while I’d come to a place with a piece of ragged old stovepipe stickin’ up out of the ground, and blazing away like forty, and a fellow ploughing all round it and not minding it any more than if it was spring violets. Horses didn’t notice it, either. Well, they’ve always known about the gas out there; they say there are places in the woods where it’s been burning ever since the country was settled.
-“But when you come in sight of Moffitt﻿—my, oh, my! Well, you come in smell of it about as soon.
-
-===Chinese===
-
-我管他叫老的，其实也没多老。五十上下，那一带吧。”
-“不，”马奇说，“五十不算老——或者说，不比从前那么老了。”
-“呃，反正你早晚得知道他，”富尔克森若有所思地说。“我也正琢磨怎么跟你讲。弄不清你到底算几分波士顿人！去过天然气乡没有？”
-“没有，”马奇说。“一直好奇得很，可除了夏天总脱不开身；夏天我们又总情愿走老路，去尼亚加拉，回程穿加拿大——我们新婚之旅的那条道。孩子们同我们一样喜欢。”
-“是，是，”富尔克森说。“呃，天然气乡值得看。我说的不是匹兹堡气田，是北边俄亥俄、印第安纳那一带，莫菲特周围——气田肚子里那座城，他们炒得正凶。是，那地方你该看看。你多年没去西部的话，就想不到那地方看着有多老。记得从前地里尽是树桩吧？”
-“怎么不记得。”
-“呃，如今一个树桩也看不见了。莫菲特周围那一带，平得像棋盘，看着同英格兰一样老。你知道我们从前怎么烧树桩；后来有人发明了拔桩机，我们拿一轭牛拔；如今他们拿一点炸药一崩，地窖就挖好了，还填满了引火柴，你想安家随到随住。只是那地方用不着引火柴——全是气。种玉米的时节我坐火车穿过那些平展的黑地，隔一阵就到一处，一截破炉筒子戳出地里，烧得旺得像四十堆火；一个人围着它犁地，只当它是一丛紫罗兰。马也不理它。呃，那边的气，人们早就知道；说林子里有些地方，打殖民那年起就一直在烧。
-“可等你望见莫菲特——我的老天！呃，你先闻见它。
-
-===Original===
-
-That gas out there ain’t odorless, like the Pittsburg gas, and so it’s perfectly safe; but the smell isn’t bad﻿—about as bad as the finest kind of benzine. Well, the first thing that strikes you when you come to Moffitt is the notion that there has been a good warm, growing rain, and the town’s come up overnight. That’s in the suburbs, the annexes, and additions. But it ain’t shabby﻿—no shantytown business; nice brick and frame houses, some of ’em Queen Anne style, and all of ’em looking as if they had come to stay. And when you drive up from the depot you think everybody’s moving. Everything seems to be piled into the street; old houses made over, and new ones going up everywhere. You know the kind of street Main Street always used to be in our section﻿—half plank-road and turnpike, and the rest mud-hole, and a lot of stores and doggeries strung along with false fronts a story higher than the back, and here and there a decent building with the gable end to the public; and a courthouse and jail and two taverns and three or four churches. Well, they’re all there in Moffitt yet, but architecture has struck it hard, and they’ve got a lot of new buildings that needn’t be ashamed of themselves anywhere; the new courthouse is as big as St. Peter’s, and the Grand Opera-House is in the highest style of the art. You can’t buy a lot on that street for much less than you can buy a lot in New York﻿—or you couldn’t when the boom was on; I saw the place just when the boom was in its prime. I went out there to work the newspapers in the syndicate business, and I got one of their men to write me a real bright, snappy account of the gas; and they just took me in their arms and showed me everything. Well, it *was* wonderful, and it was beautiful, too! To see a whole community stirred up like that was﻿—just like a big boy, all hope and high spirits, and no discount on the remotest future; nothing but perpetual boom to the end of time﻿—I tell you it warmed your blood. Why, there were some things about it that made you think what a nice kind of world this would be if people ever took hold together, instead of each fellow fighting it out on his own hook, and devil take the hindmost. They made up their minds at Moffitt that if they wanted their town to grow they’d got to keep their gas public property.
-
-===Chinese===
-
-那边的气不像匹兹堡的无味气，所以反倒保险；那味儿也不坏——顶多像上好的汽油。呃，到了莫菲特，头一个感觉是：夜里下了一场温乎乎、催长的雨，城一夜之间冒出来了。这是在城郊，那些‘联并区’‘开发区’。可它不寒碜——没有棚户区那一套；漂亮的砖房木房，有几座还是安妮女王式，座座一副来久住的架势。从车站驱车进城，你当全城都在搬家。家什全堆到街上；老房子翻新，新房子四起。你知道咱们那一带正街的老样子——半截木板路加收税大道，半截泥塘，一串铺子酒馆，脸面比后身虚高一层，偶尔一座像样的房子拿山墙朝着大街；外加法院、监狱、两家客栈、三四座教堂。呃，这些莫菲特如今全在，只是建筑之风狠狠刮过了它；新起的一大片楼，搁哪儿都不含糊；新法院有圣彼得教堂那么大，大歌剧院是这门艺术的最高格调。那条街上的一块地皮，便宜不了纽约多少——兴旺那阵子是这么个价；我正赶在兴旺的极盛期去看了那地方。我去是为联合社的事运动报馆，请他们一位先生给我写了一篇地道漂亮、干脆利落的气田纪事；他们干脆把我抱在怀里，什么都让我看。呃，那*真是*壮观，也真美！看一整个社会这样沸腾——就像一个大男孩，浑身是盼头、是兴头，对再远的将来也不打一分折扣；从今到时间尽头只有永远的兴旺——我告诉你，那叫人血都是热的。喍，里头有些光景真叫人想：要是人们肯齐心，而不是各干各的、落后头的一概遭殃，这个世界会多好。莫菲特人拿定了主意：要城长大，就得把气收作公共财产。
-
-===Original===
-
-So they extended their corporation line so as to take in pretty much the whole gas region round there; and then the city took possession of every well that was put down, and held it for the common good. Anybody that’s a mind to come to Moffitt and start any kind of manufacture can have all the gas he wants *free*; and for fifteen dollars a year you can have all the gas you want to heat and light your private house. The people hold on to it for themselves, and, as I say, it’s a grand sight to see a whole community hanging together and working for the good of all, instead of splitting up into as many different cutthroats as there are able-bodied citizens. See that fellow?” Fulkerson broke off, and indicated with a twirl of his head a short, dark, foreign-looking man going out of the door. “They say that fellow’s a Socialist. I think it’s a shame they’re allowed to come here. If they don’t like the way we manage our affairs let ’em stay at home,” Fulkerson continued. “They do a lot of mischief, shooting off their mouths round here. I believe in free speech and all that; but I’d like to see these fellows shut up in jail and left to jaw one another to death. *We* don’t want any of their poison.”
-March did not notice the vanishing Socialist. He was watching, with a teasing sense of familiarity, a tall, shabbily dressed, elderly man, who had just come in. He had the aquiline profile uncommon among Germans, and yet March recognized him at once as German. His long, soft beard and mustache had once been fair, and they kept some tone of their yellow in the gray to which they had turned. His eyes were full, and his lips and chin shaped the beard to the noble outline which shows in the beards the Italian masters liked to paint for their Last Suppers. His carriage was erect and soldierly, and March presently saw that he had lost his left hand. He took his place at a table where the overworked waiter found time to cut up his meat and put everything in easy reach of his right hand.
-“Well,” Fulkerson resumed, “they took me round everywhere in Moffitt, and showed me their big wells﻿—lit ’em up for a private view, and let me hear them purr with the soft accents of a mass-meeting of locomotives.
-
-===Chinese===
-
-于是他们把市界往外一扩，把周围差不多整片气田圈了进来；随后，凡是打下的井，一概归市有，为公益持有。谁乐意来莫菲特办实业，要多少气，*白给*；一年十五块，私宅取暖照明要多少气有多少。老百姓自己攝着它不放；我说呀，看一整个社会这样抱成团、为大家伙儿出力，而不是散伙成多少壮劳力就多少路劫道的——这景象才叫壮观。瞧见那位没有？”富尔克森忽然打住，头一甩，指着一个正出门的矮个子、黑皮肤、外国人模样的人。“都说那家伙是个社会主义者。这种人也让进来，真是岂有此理。他们要不喜欢我们办事的路数，就待在家里好啦，”富尔克森接着说。“他们在这儿满嘴放炮，坏透了。言论自由我是赞成的，那些全赞成；可我真乐意看见这帮家伙关进牢里，由着他们彼此嚼舌头到死。*咱们*不要他们那套毒药。”
-马奇没留意那个远去的社会主义者。他正被一种磨人的似曾相识牵着，望一个刚进来的高个子、衣衫寒素的上了年纪的人。那人是德国人中少见的鹰钩侧影，马奇却一眼认出他是德国人。他一部柔软的长须，一度是淡色的，如今灰了，灰里还存着一星黄。他眼睛饱满；唇和下巴把胡须撑出一种高贵的轮廓，正像意大利大师们爱在《最后的晚餐》里画的那种须髯。他身板笔挺，带着军人的架势；马奇随即看出，他没了左手。他在一张桌边落座，那个忙不过来的侍者竟还匀出工夫替他切肉，把样样东西安到他右手够得着的地方。
-“呃，”富尔克森接着讲，“莫菲特人领我四处看，看他们的大井——专门为我点亮了，让我听它们咕咕地吼，那嗓音像一大群机车的群众大会。
-
-===Original===
-
-Why, when they let one of these wells loose in a meadow that they’d piped it into temporarily, it drove the flame away forty feet from the mouth of the pipe and blew it over half an acre of ground. They say when they let one of their big wells burn away all winter before they had learned how to control it, that well kept up a little summer all around it; the grass stayed green, and the flowers bloomed all through the winter. *I* don’t know whether it’s so or not. But I can believe anything of natural gas. My! but it was beautiful when they turned on the full force of that well and shot a roman candle into the gas﻿—that’s the way they light it﻿—and a plume of fire about twenty feet wide and seventy-five feet high, all red and yellow and violet, jumped into the sky, and that big roar shook the ground under your feet! You felt like saying:
-“ ‘Don’t trouble yourself; I’m perfectly convinced. I believe in Moffitt.’ We‑e‑e‑ll!” drawled Fulkerson, with a long breath, “that’s where I met old Dryfoos.”
-“Oh yes!﻿—Dryfoos,” said March. He observed that the waiter had brought the old one-handed German a towering glass of beer.
-“Yes,” Fulkerson laughed. “We’ve got round to Dryfoos again. I thought I could cut a long story short, but I seem to be cutting a short story long. If you’re not in a hurry, though﻿—”
-“Not in the least. Go on as long as you like.”
-“I met him there in the office of a real-estate man﻿—speculator, of course; everybody was, in Moffitt; but a first-rate fellow, and public-spirited as all get-out; and when Dryfoos left he told me about him. Dryfoos was an old Pennsylvania Dutch farmer, about three or four miles out of Moffitt, and he’d lived there pretty much all his life; father was one of the first settlers. Everybody knew he had the right stuff in him, but he was slower than molasses in January, like those Pennsylvania Dutch. He’d got together the largest and handsomest farm anywhere around there; and he was making money on it, just like he was in some business somewhere; he was a very intelligent man; he took the papers and kept himself posted; but he was awfully old-fashioned in his ideas. He hung on to the doctrines as well as the dollars of the dads; it was a real thing with him. Well, when the boom began to come he hated it awfully, and he fought it.
-
-===Chinese===
-
-喍，他们把一口井临时用管子引进一片草地放开，火焰叫气流推出管口四十尺，扫过半英亩地面。他们说，有一口还没学会控制的大井，任它烧了一冬，井的四周竟守着一小片夏天；草一直是绿的，花开了一冬。*我*不知真假。可天然气什么事我都信。乖乖！他们把那口井开足，朝气流里打一发焰火弹——他们就这么点井——一支火翎子，约莫二十尺宽、七十五尺高，通红、金黄、泛紫，一下蹿上天，那声大吼震得你脚下发麻！你只想说：
-“‘不用费心了；我心服口服。我信仰莫菲特。’好——啦——！”富尔克森长出一口气，拖长了腔，“我就是在那儿认识老德赖富斯的。”
-“哦对！——德赖富斯，”马奇说。他看见侍者给那独臂的德国老人端来一大高脚杯啤酒。
-“是，”富尔克森笑了。“绕来绕去又绕回德赖富斯。我本想长话短说，看来是短话长说了。你不着急吧——”
-“一点也不。爱讲多长讲多长。”
-“我是在一个地产商的办公室里碰见他的——投机商，当然；莫菲特人人都是；可那是个顶好的人，热心公益没得说；德赖富斯一走他就把他的事讲给我听。德赖富斯是个宾夕法尼亚荷兰种的老农，住在莫菲特外头三四英里，差不多一辈子都在那儿；他爹是第一批拓荒的。人人都知道他肚里有真货，就是慢——慢得像一月的糖浆，那路荷兰人就这脾气。他攒下了那一带最大最气派的庄园；庄上的钱挣得同在城里做什么买卖一样红火；他是个很有头脑的人；订着报纸，见闻不落；可思想旧得厉害。祖宗的教条他抱着，祖宗的银钱他也抱着；在他那是真事。呃，兴旺气一来，他恨透了，跟它斗。
-
-===Original===
-
-He used to write communications to the weekly newspaper in Moffitt﻿—they’ve got three dailies there now﻿—and throw cold water on the boom. He couldn’t catch on no way. It made him sick to hear the clack that went on about the gas the whole while, and that stirred up the neighborhood and got into his family. Whenever he’d hear of a man that had been offered a big price for his land and was going to sell out and move into town, he’d go and labor with him and try to talk him out of it, and tell him how long his fifteen or twenty thousand would last him to live on, and shake the Standard Oil Company before him, and try to make him believe it wouldn’t be five years before the Standard owned the whole region.
-“Of course, he couldn’t do anything with them. When a man’s offered a big price for his farm, he don’t care whether it’s by a secret emissary from the Standard Oil or not; he’s going to sell and get the better of the other fellow if he can. Dryfoos couldn’t keep the boom out of his own family even. His wife was with him. She thought whatever he said and did was just as right as if it had been thundered down from Sinai. But the young folks were sceptical, especially the girls that had been away to school. The boy that had been kept at home because he couldn’t be spared from helping his father manage the farm was more like him, but they contrived to stir the boy up with the hot end of the boom, too. So when a fellow came along one day and offered old Dryfoos a cool hundred thousand for his farm, it was all up with Dryfoos. He’d ’a’ liked to ’a’ kept the offer to himself and not done anything about it, but his vanity wouldn’t let him do that; and when he let it out in his family the girls outvoted him. They just *made* him sell.
-“He wouldn’t sell all. He kept about eighty acres that was off in some piece by itself, but the three hundred that had the old brick house on it, and the big barn﻿—that went, and Dryfoos bought him a place in Moffitt and moved into town to live on the interest of his money. Just what he had scolded and ridiculed everybody else for doing. Well, they say that at first he seemed like he would go crazy. He hadn’t anything to do. He took a fancy to that land-agent, and he used to go and set in his office and ask him what he should do. ‘I hain’t got any horses, I hain’t got any cows, I hain’t got any pigs, I hain’t got any chickens.
-
-===Chinese===
-
-他常给莫菲特那张周报写读者来信——如今那儿有三张日报——给兴旺气泼冷水。他怎么也拐不过弯来。成天满耳朵的天然气长天然气短，搅得四邻不宁、闹进他家里，叫他恶心。每逢听说谁的地卖了大价钱、打算进城的，他就登门苦劝，掰着指头给人家算那万把块钱够吃几年，把美孚石油公司抬出来吓唬人，非叫人相信不出五年美孚就把整个这片买断了不可。
-“当然，他谁也劝不动。人家地卖大价钱，管你是美孚的密探不是；卖，还要占对方的便宜。德赖富斯连自己家里也没守住。太太同他一条心。他说的做的，在她看来都同西奈山雷下来的一样对。可年轻人不买账，尤其是出外上过学的两个姑娘。留在家里帮父亲管庄子的那个小子更像他，可他们到底也拿兴旺气的热烙铁头把这小子烫醒了。于是有一天，一个人找上门，给老德赖富斯的地出整整十万块——德赖富斯这下完了。他原想把这个出价揣在自己怀里、不动声色；可那份虚荣不依；一在家里漏了风，姑娘们投了他反对票。硬是*逼*着他卖了。
-“他没全卖。留下了八十来英亩孤零零的地；那三百英亩连着老砖房、连着大谷仓的——出手了；德赖富斯在莫菲特城里置了处宅子，搬进城里吃利息去了。净干他先前又骂又笑别人的那一套。呃，据说起先他像要疯。他没营生干。他喜欢上了那个地产商，常去他办公室坐着，问他该怎么办。‘我没马了，没牛了，没猪了，没鸡了。日头出到日头落，我没一样事干。’那家伙说，老头的眼泪顺着腮帮子淌；他自己要不是忙得脚不沾地，也要跟着哭。可多半人当老德赖富斯茨头砣脑，是嫌地卖贱了——等他想赎回来，人家咬定十五万不放。人们不信他就是单纯舍不得老宅、心里熬得慌。呃，兴许他*也*真悔卖贱了；这也是人性，*也是*。
-
-===Original===
-
-I hain’t got anything to do from sunup to sundown.’ The fellow said the tears used to run down the old fellow’s cheeks, and if he hadn’t been so busy himself he believed he should ’a’ cried, too. But most o’ people thought old Dryfoos was down in the mouth because he hadn’t asked more for his farm, when he wanted to buy it back and found they held it at a hundred and fifty thousand. People couldn’t believe he was just homesick and heartsick for the old place. Well, perhaps he *was* sorry he hadn’t asked more; that’s human nature, *too*.
-“After a while something happened. That land-agent used to tell Dryfoos to get out to Europe with his money and see life a little, or go and live in Washington, where he could *be* somebody; but Dryfoos wouldn’t, and he kept listening to the talk there, and all of a sudden he caught on. He came into that fellow’s one day with a plan for cutting up the eighty acres he’d kept into town lots; and he’d got it all plotted out so well, and had so many practical ideas about it, that the fellow was astonished. He went right in with him, as far as Dryfoos would let him, and glad of the chance; and they were working the thing for all it was worth when I struck Moffitt. Old Dryfoos wanted me to go out and see the Dryfoos & Hendry Addition﻿—guess he thought maybe I’d write it up; and he drove me out there himself. Well, it was funny to see a town made: streets driven through; two rows of shadetrees, hard and soft, planted; cellars dug and houses put up﻿—regular Queen Anne style, too, with stained glass﻿—all at once. Dryfoos apologized for the streets because they were handmade; said they expected their street-making machine Tuesday, and then they intended to *push* things.”
-Fulkerson enjoyed the effect of his picture on March for a moment, and then went on: “He was mighty intelligent, too, and he questioned me up about my business as sharp as *I* ever was questioned; seemed to kind of strike his fancy; I guess he wanted to find out if there was any money in it. He was making money, hand over hand, then; and he never stopped speculating and improving till he’d scraped together three or four hundred thousand dollars, they said a million, but they like round numbers at Moffitt, and I guess half a million would lay over it comfortably and leave a few thousands to spare, probably. Then he came on to New York.”
-
-===Chinese===
-
-“过些日子，事情来了。那地产商劝德赖富斯揣着钱去欧洲见见世面，要不搬华盛顿去住，好*当个人物*；德赖富斯不肯，只是天天听城里的议论，忽然有一天，他开了窍。他进了那人的办公室，拿出一份计划：把他留下的八十英亩切成宅基出售；图都画得妥妥帖帖，主意一条条全是行家的，把那人惊着了。他立马入伙——德赖富斯让他掺多少他掺多少——正求之不得；等我到莫菲特，他们正把这桩买卖往足里做。老德赖富斯要我去看‘德赖富斯—亨德里开发区’——多半想叫我写它一笔；他亲自赶车拉我去。喍，看一座城造出来才叫有趣：街道一路开通；两行遮阳树，硬木软木都栽上了；地窖挖好，房子立起——还是地道的安妮女王式，带彩绘玻璃——一眨眼全来了。德赖富斯替街道道歉，说是手工做的；说造路机星期二就到，到那时他们可要*大干*了。”
-富尔克森享受了一会儿这幅图景在马奇身上的效果，接着说：“他脑子也灵得很，盘问起我的行当，刀子似的，我平生没叫人盘问得那么利；像是看对了眼；我谅他是想探探里头有没有钱。那阵子他钱挣得手都接不过来；投机改良一步没停，据说刮了三四十万——他们说一百万；莫菲特人爱整数；我估摸五十万稳稳压过它还有富余。后来他就上纽约来了。”
-
-===Original===
-
-Fulkerson struck a match against the ribbed side of the porcelain cup that held the matches in the centre of the table, and lit a cigarette, which he began to smoke, throwing his head back with a leisurely effect, as if he had got to the end of at least as much of his story as he meant to tell without prompting.
-March asked him the desired question. “What in the world for?”
-Fulkerson took out his cigarette and said, with a smile: “To spend his money, and get his daughters into the old Knickerbocker society. Maybe he thought they were all the same kind of Dutch.”
-“And has he succeeded?”
-“Well, they’re not social leaders yet. But it’s only a question of time﻿—generation or two﻿—especially if time’s money, and if *Every Other Week* is the success it’s bound to be.”
-“You don’t mean to say, Fulkerson,” said March, with a half-doubting, half-daunted laugh, “that *he’s* your Angel?”
-“That’s what I mean to say,” returned Fulkerson. “I ran onto him in Broadway one day last summer. If you ever saw anybody in your life; you’re sure to meet him in Broadway again, sooner or later. That’s the philosophy of the bunco business; country people from the same neighborhood are sure to run up against each other the first time they come to New York. I put out my hand, and I said, ‘Isn’t this Mr. Dryfoos from Moffitt?’ He didn’t seem to have any use for my hand; he let me keep it, and he squared those old lips of his till his imperial stuck straight out. Ever see Bernhardt in *L’Etrangère*? Well, the American husband is old Dryfoos all over; no mustache; and hay-colored chin-whiskers cut slanting from the corners of his mouth. He cocked his little gray eyes at me, and says he: ‘Yes, young man; my name *is* Dryfoos, and I’m from Moffitt. But I don’t want no present of Longfellow’s Works, illustrated; and I don’t want to taste no fine teas; but I know a policeman that does; and if you’re the son of my old friend Squire Strohfeldt, you’d better get out.’ ‘Well, then,’ said I, ‘how would you like to go into the newspaper syndicate business?’ He gave another look at me, and then he burst out laughing, and he grabbed my hand, and he just froze to it. I never saw anybody so glad.
-“Well, the long and the short of it was that I asked him round here to Maroni’s to dinner; and before we broke up for the night we had settled the financial side of the plan that’s brought you to New York.
-
-===Chinese===
-
-富尔克森在桌子当中那只带棱纹的瓷火柴杯上划着火柴，点上一支烟，头往后一仰，抽起来，一副从容的懒散神气，仿佛至少这一段——他不等提示打算讲的那一段——已经到了头。
-马奇问了他盼着的那一问：“到底为的什么？”
-富尔克森取下烟，笑着说：“为花钱哪，还为把女儿们送进老纽约的荷兰人社会。兴许他当那都是一路荷兰人。”
-“他成了没有？”
-“呃，还没当上社交领袖。可那只是时间问题——一两代人——尤其要是时间就是金钱，要是《隔周刊》必定成它一场。”
-“你不会是说，富尔克森，”马奇半疑半怯地笑道，“*他*就是你的天使？”
-“我正是这个意思，”富尔克森回道。“去年夏天有一天我在百老汇撞见他。这辈子只要见过谁一面，早晚会在百老汇再撞上，这是定数。这就是马路骗子行的哲学；乡下人初来纽约，同乡的准保头一天就撞个满怀。我伸出手去，说：‘这位不是莫菲特来的德赖富斯先生吗？’他像用不上我的手；由我举着；把那张老嘴一抿，唇须直戳出去。看过伯恩哈特演《异乡女》没有？呃，那位美国丈夫就是老德赖富斯的活画像：没髭；干草色的下巴胡，从嘴角斜着剪下来。他把那双灰色小眼睛朝我一吊，说：‘是，年轻人；我是姓德赖富斯，是从莫菲特来的。可我不受人送朗费罗全集带插图；也不要尝什么高级茶叶；我倒认得个警察他要；你要是我老朋友斯特罗费尔特法官的儿子，趍早滚。’我说：‘那么，您肯不肯入股报纸稿件联合社？’他又看了我一眼，跟着放声大笑，一把攝住我的手，攝住就不撒了。我没见过谁那么高兴。
-“长话短说：我请他到马罗尼这儿来吃饭；当夜没散伙，就把把你带来纽约的这个方案的钱这一面谈妥了。
-
-===Original===
-
-I can see,” said Fulkerson, who had kept his eyes fast on March’s face, “that you don’t more than half like the idea of Dryfoos. It ought to give you more confidence in the thing than you ever had. You needn’t be afraid,” he added, with some feeling, “that I talked Dryfoos into the thing for my own advantage.”
-“Oh, my dear Fulkerson!” March protested, all the more fervently because he was really a little guilty.
-“Well, of course not! I didn’t mean you were. But I just happened to tell him what I wanted to go into when I could see my way to it, and he caught on of his own accord. The fact is,” said Fulkerson, “I guess I’d better make a clean breast of it, now I’m at it. Dryfoos wanted to get something for that boy of his to do. He’s in railroads himself, and he’s in mines and other things, and he keeps busy, and he can’t bear to have his boy hanging round the house doing nothing, like as if he was a girl. I told him that the great object of a rich man was to get his son into just that fix, but he couldn’t seem to see it, and the boy hated it himself. He’s got a good head, and he wanted to study for the ministry when they were all living together out on the farm; but his father had the old-fashioned ideas about that. You know they used to think that any sort of stuff was good enough to make a preacher out of; but they wanted the good timber for business; and so the old man wouldn’t let him. You’ll see the fellow; you’ll like him; he’s no fool, I can tell you; and he’s going to be our publisher, nominally at first and actually when I’ve taught him the ropes a little.”
-
-===Chinese===
-
-我看得出来，”富尔克森说，眼睛一直盯着马奇的脸，“你对德赖富斯这个主意，喜欢得不够。这本该叫你比任何时候更放心才是。你不必担心，”他带着几分感情添道，“是我为了自己的好处把他证进来的。”
-“哦，我亲爱的富尔克森！”马奇抗议，抗议得那么热烈，正因为他心里真有几分亏欠。
-“呃，当然不是！我不是说你。我只是碰巧告诉他，等我看得清路数了，我想干什么；他自己就接过去了。实情是，”富尔克森说，“事到如今，我索性和盘托出吧。德赖富斯想给他那小子寻个事由。他自己搞铁路，还搞矿、搞别的，忙得很；儿子成天吊在家里无所事事，跟个大姑娘似的，他看不下去。我对他说，富人的头等目标就是把儿子安到那步田地；可他开不了这个窍，小子自己也腻味。那孩子脑子好，当年一家子还住庄子上时就想读神学；可他老子有那一套老思想。你知道，从前人们当什么下脚料都配当牧师；好木料得留着做生意；老头子就不放。你会见到这孩子的；你会喜欢他；他可不是傻子，我告诉你；他要当我们的发行人——起先挂个名，等我把他带出点门道，就真管事。”
+“是啊，是啊！”马奇太太叫道。“她在那儿——是什么样子啊，巴兹尔？”她有她女人家的疑虑；她拿不准这姑娘会不会有点*装腔*，连那份苦楚带那份画面一起享用；她但愿有人说服她并非如此。
+“唉，”等马奇把那点可讲的又讲了一遍之后，她说，“霍恩夫人这样的女人，眼看侄女走那条路，心里必定煎熬极了。”
+“基督的路？”马奇笑着问。
+“哦，基督到世上来，也是教我们怎样在世上活得端正啊。要是我们全都把光阴泡在医院里，家里可就凄惶了。不过，你或许觉得家不值当操心？”她提点道，嗓音里带着一个他熟知的调子。
+他起身吻了她。“我觉得不值当操心的，是那些花哨玩意儿。”他拿起进门时攧在客厅桌上的帽子，要拿到门厅去放，这才叫她注意到了。
+“你买了顶新帽子！”
+“嗯，”他含糊了一下，“旧的那顶已经——实在寒磣了。”
+“那敢情好。我不喜欢你一顶帽子戴太久。旧的留下烫了吗？”
+“这个，帽店老板好像觉得它不值得烫了，”马奇说。他打定主意：眼下他老婆的神经，够受的已经够受了。
 
 ### XII / 十二
 ===Original===
 
-Fulkerson stopped and looked at March, whom he saw lapsing into a serious silence. Doubtless he divined his uneasiness with the facts that had been given him to digest. He pulled out his watch and glanced at it. “See here, how would you like to go up to Forty-sixth street with me, and drop in on old Dryfoos? Now’s your chance. He’s going West tomorrow, and won’t be back for a month or so. They’ll all be glad to see you, and you’ll understand things better when you’ve seen him and his family. I can’t explain.”
-March reflected a moment. Then he said, with a wisdom that surprised him, for he would have liked to yield to the impulse of his curiosity: “Perhaps we’d better wait till Mrs. March comes down, and let things take the usual course. The Dryfoos ladies will want to call on her as the last-comer, and if I treated myself *en garçon* now, and paid the first visit, it might complicate matters.”
-“Well, perhaps you’re right,” said Fulkerson. “I don’t know much about these things, and I don’t believe Ma Dryfoos does, either.” He was on his legs lighting another cigarette. “I suppose the girls are getting themselves up in etiquette, though. Well, then, let’s have a look at the *Every Other Week* building, and then, if you like your quarters there, you can go round and close for Mrs. Green’s flat.”
-March’s dormant allegiance to his wife’s wishes had been roused by his decision in favor of good social usage. “I don’t think I shall take the flat,” he said.
-“Well, don’t reject it without giving it another look, anyway. Come on!”
-He helped March on with his light overcoat, and the little stir they made for their departure caught the notice of the old German; he looked up from his beer at them. March was more than ever impressed with something familiar in his face. In compensation for his prudence in regard to the Dryfooses he now indulged an impulse. He stepped across to where the old man sat, with his bald head shining like ivory under the gas-jet, and his fine patriarchal length of bearded mask taking picturesque lights and shadows, and put out his hand to him.
-“Lindau! Isn’t this Mr. Lindau?”
-The old man lifted himself slowly to his feet with mechanical politeness, and cautiously took March’s hand. “Yes, my name is Lindau,” he said, slowly, while he scanned March’s face. Then he broke into a long cry. “Ah‑h‑h‑h‑h, my dear poy! my gong friendt!
+It was in a manner grotesque, but to March it was all the more natural for that reason, that Dryfoos should have Lindau’s funeral from his house. He knew the old man to be darkly groping, through the payment of these vain honors to the dead, for some atonement to his son, and he imagined him finding in them such comfort as comes from doing all one can, even when all is useless.
+No one knew what Lindau’s religion was, and in default they had had the Anglican burial service read over him; it seems so often the refuge of the homeless dead. Mrs. Dryfoos came down for the ceremony. She understood that it was for Coonrod’s sake that his father wished the funeral to be there; and she confided to Mrs. March that she believed Coonrod would have been pleased. “Coonrod was a member of the ’Piscopal Church; and fawther’s doin’ the whole thing for Coonrod as much as for anybody. He thought the world of Coonrod, fawther did. Mela, she kind of thought it would look queer to have two funerals from the same house, hand-runnin’, as you might call it, and one of ’em no relation, either; but when she saw how fawther was bent on it, she give in. Seems as if she was tryin’ to make up to fawther for Coonrod as much as she could. Mela always was a good child, but nobody can ever come up to Coonrod.”
+March felt all the grotesqueness, the hopeless absurdity of Dryfoos’s endeavor at atonement in these vain obsequies to the man for whom he believed his son to have died; but the effort had its magnanimity, its pathos, and there was a poetry that appealed to him in the reconciliation through death of men, of ideas, of conditions, that could only have gone warring on in life. He thought, as the priest went on with the solemn liturgy, how all the world must come together in that peace which, struggle and strive as we may, shall claim us at last. He looked at Dryfoos, and wondered whether he would consider these rites a sufficient tribute, or whether there was enough in him to make him realize their futility, except as a mere sign of his wish to retrieve the past. He thought how we never can atone for the wrong we do; the heart we have grieved and wounded cannot kindle with pity for us when once it is stilled; and yet we can put our evil from us with penitence, and somehow, somewhere, the order of loving kindness, which our passion or our wilfulness has disturbed, will be restored.
 
 ===Chinese===
 
-富尔克森停下来看着马奇，见他陷入一种正经的沉默。他多半猜到了，落给马奇消化的这些事实叫他为难。他掏出表看了一眼。“我说，跟我上四十六街去，上老德赖富斯家坐坐怎么样？机会正好。他明天去西部，个把月不回来。他们全家见了你都高兴；你见过他、见过他一家，事情就明白多了。我讲不清。”
-马奇想了想，随即说出一句叫他本人都吃惊的明智话来——他本来倒想顺着好奇心的冲动：“也许咱们顶好等马奇太太下来，一切按常规走。德赖富斯家的女眷们照例要来拜她这个新来的；我如今*光棍一条*先去登门，头一个拜访，倒把事情弄复杂了。”
-“呃，兴许你对，”富尔克森说。“这些讲究我不大懂，德赖富斯老太太谅来也不懂。”他已经站起身点第二支烟。“不过姑娘们正恶补礼节呢，我料着。那好，去看看《隔周刊》的房子；那边你要是中意，就可以去把格林太太的公寓定下来。”
-马奇那股对妻子之命的潜伏忠诚，被这番偏向社交常规的决断唤醒了。“我不想租那套公寓，”他说。
-“呃，可别看也不看就回绝。走！”
-他帮马奇穿上轻便大衣；两人起身的小小动静引起了那位德国老人的注意；他从啤酒上抬起眼来望他们。马奇对他脸上那点熟识，印象更深了。作为对德赖富斯那件事上谨慎的补偿，这会儿他纵了一个冲动。他跨到老人坐的桌前——秃头在煤气灯下亮得像象牙，族长似的长须面具罩着半张脸，受着如画的光影——朝他伸出手去。
-“林道！这位不是林道先生吗？”
-老人带着机械的礼貌慢慢站起身，小心地握了握马奇的手。“是，我叫林道，”他慢慢说着，一面端详马奇的脸。随后他迸出一声长呼。“啊——我的好孩子！我的老朋友！
+这事怎么看来都有点怪诞；可对马奇说来，正因为怪诞，反倒更近人情——德赖富斯竟把林道的丧事办在自己家里。他知道老头子正幽暗地摸索着，借向死者支付这些徒劳的敬意，找一条向儿子赎罪的路；他也想见，老头子在其中得着了那样一种安慰——尽了人事的人才有的安慰，哪怕人事尽得全属无用。
+谁也不知道林道信的什么教；没法子，他们请人给他念了圣公会的葬礼经文——无家可归的死者，似乎常常拿它作归宿。德赖富斯太太下楼来参加了仪式。她明白，他爹把丧事办在这儿，是为着康罗德；她私下对马奇太太说，她信康罗德泉下也会高兴的。“康罗德是圣公会的人；他爹办这整桩事，为康罗德不比为谁少。他把康罗德看得比天大，他爹。米拉呢，起先琢磨着，一家子接连办两场丧事，就像你们说的，一场接着一场，其中一场还不是亲戚，怕看着不像样；可后来见爹一根筋认死了，她也就依了。她像是想尽心替康罗德多补偿她爹几分。米拉一向是个好孩子，可谁也比不上康罗德。”
+德赖富斯认定儿子是为这个人死的，如今拿这一场虚文丧仪向他赎罪；这番营求有多荒唐、多无望，马奇全都觉到了；可这番苦心自有它的宽宏，它的哀婉；而且透过死亡，人、主张、境况——那些活着只能一味相争的东西——归于和解，其中有一股诗意打动了他。牧师庄严的经文念下去，他想，任凭我们怎样挣扎奋斗，那太平终究要把我们全都收去，世人到头来必在那太平里相聚。他望着德赖富斯，琢磨他会把这番仪典当作足够的祭献呢，还是他心里那点清明，够叫他认出这仪典的徒劳——只当它是表明自己想追回过去的一番心意。他想，我们造下的孽，永远无从抵赎；被我们伤透的心，一旦凉了，再不会为我们发一点怜悯的温热；然而我们能带着忏悔把恶从身上攧开，而那被我们的情欲或任性搅乱的慈爱秩序，总会在什么地方、以什么方式，重新圆回来。
 
 ===Original===
 
-my﻿—my﻿—Idt is Passil Marge, not zo? Ah, ha, ha, ha! How gladt I am to zee you! Why, I am gladt! And you rememberdt me? You remember Schiller, and Goethe, and Uhland? And Indianapolis? You still lif in Indianapolis? It sheers my hardt to zee you. But you are lidtle oldt, too? Tventy-five years makes a difference. Ah, I am gladt! Dell me, idt is Passil Marge, not zo?”
-He looked anxiously into March’s face, with a gentle smile of mixed hope and doubt, and March said: “As sure as it’s Berthold Lindau, and I guess it’s you. And you remember the old times? You were as much of a boy as I was, Lindau. Are you living in New York? Do you recollect how you tried to teach me to fence? I don’t know how to this day, Lindau. How good you were, and how patient! Do you remember how we used to sit up in the little parlor back of your printing-office, and read *Die Räuber* and *Die Theilung der Erde* and *Die Glocke*? And Mrs. Lindau? Is she with﻿—”
-“Deadt﻿—deadt long ago. Right after I got home from the war﻿—tventy years ago. But tell me, you are married? Children? Yes! Goodt! And how oldt are you now?”
-“It makes me seventeen to see you, Lindau, but I’ve got a son nearly as old.”
-“Ah, ha, ha! Goodt! And where do you lif?”
-“Well, I’m just coming to live in New York,” March said, looking over at Fulkerson, who had been watching his interview with the perfunctory smile of sympathy that people put on at the meeting of old friends. “I want to introduce you to my friend Mr. Fulkerson. He and I are going into a literary enterprise here.”
-“Ah! zo?” said the old man, with polite interest. He took Fulkerson’s proffered hand, and they all stood talking a few moments together.
-Then Fulkerson said, with another look at his watch, “Well, March, we’re keeping Mr. Lindau from his dinner.”
-“Dinner!” cried the old man. “Idt’s better than breadt and meadt to see Mr. Marge!”
-“I must be going, anyway,” said March. “But I must see you again soon, Lindau. Where do you live? I want a long talk.”
-“And I. You will find me here at dinnertime,” said the old man. “It is the best place”; and March fancied him reluctant to give another address.
-To cover his consciousness he answered, gayly: “Then, it’s auf Wiedersehen with us. Well!”
-“*Also!*” The old man took his hand, and made a mechanical movement with his mutilated arm, as if he would have taken it in a double clasp. He laughed at himself.
+Dryfoos, through Fulkerson, had asked all the more intimate contributors of *Every Other Week* to come. Beaton was absent, but Fulkerson had brought Miss Woodburn, with her father, and Mrs. Leighton and Alma, to fill up, as he said. Mela was much present, and was official with the arrangement of the flowers and the welcome of the guests. She imparted this impersonality to her reception of Kendricks, whom Fulkerson met in the outer hall with his party, and whom he presented in whisper to them all. Kendricks smiled under his breath, as it were, and was then mutely and seriously polite to the Leightons. Alma brought a little bunch of flowers, which were lost in those which Dryfoos had ordered to be unsparingly provided.
+It was a kind of satisfaction to Mela to have Miss Vance come, and reassuring as to how it would look to have the funeral there; Miss Vance would certainly not have come unless it had been all right; she had come, and had sent some Easter lilies.
+“Ain’t Christine coming down?” Fulkerson asked Mela.
+“No, she ain’t a bit well, and she ain’t been, ever since Coonrod died. I don’t know, what’s got over her,” said Mela. She added, “Well, I should ’a’ thought Mr. Beaton would ’a’ made out to ’a’ come!”
+“Beaton’s peculiar,” said Fulkerson. “If he thinks you want him he takes a pleasure in not letting you have him.”
+“Well, goodness knows, *I* don’t want him,” said the girl.
+Christine kept her room, and for the most part kept her bed; but there seemed nothing definitely the matter with her, and she would not let them call a doctor. Her mother said she reckoned she was beginning to feel the spring weather, that always perfectly pulled a body down in New York; and Mela said if being as cross as two sticks was any sign of spring-fever, Christine had it bad. She was faithfully kind to her, and submitted to all her humors, but she recompensed herself by the freest criticism of Christine when not in actual attendance on her. Christine would not suffer Mrs. Mandel to approach her, and she had with her father a sullen submission which was not resignation. For her, apparently, Conrad had not died, or had died in vain.
+“Pshaw!” said Mela, one morning when she came to breakfast, “I reckon if we was to send up an old card of Mr. Beaton’s she’d rattle downstairs fast enough. If she’s sick, she’s lovesick. It makes *me* sick to *see* her.”
+Mela was talking to Mrs.
 
 ===Chinese===
 
-我的——我的——你是巴西尔·马奇，*是不是*？啊，哈哈，哈哈！见到你我多高兴！呃，我就是高兴！你还记得我？记得席勒、歌德、乌兰德？还有印第安纳波利斯？你还住印第安纳波利斯？见到你，我这心眼里*喜*滋滋的。可你也有一点儿*老*了，呃？二十五年，到底不一样啊。啊，我高兴！说给我，你是巴西尔·马奇，*是不是*？”
-他带着一半希望一半疑虑的温柔的笑，急切地端详马奇的脸；马奇说：“只看你是贝特霍尔德·林道，就准没错——我猜就是你。旧日的事你都记得？你当年同我一样是个半大孩子呢，林道。你如今住纽约？还记得你想教我击剑来着？林道，我到今天也没学会。你那时候多好，多有耐心！还记得咱们坐在你印刷铺后头那间小客厅里读《强盗》、《大地的分配》和《钟歌》吗？林道太太呢？她同——”
-“过世了——早就过世了。打我从战场上回家就——二十年前了。可你说，你成家了？有孩子？有！好！你如今多大岁数？”
-“见了你我就十七岁，林道；可我有个儿子差不多那么大了。”
-“啊，哈哈！好！你住哪儿？”
-“呃，我这就搬来纽约住，”马奇说，望了望富尔克森——他一直带着人们在老友重逢时刻惯常敷行的同情笑意旁观。“我给你引见我的朋友富尔克森先生。他同我打算在这儿办一份文学事业。”
-“啊！是吗？”老人带着客气的兴致说。他握过富尔克森伸来的手，三人站着谈了一会儿。
-随后富尔克森又看了看表，说：“呃，马奇，咱们耽误林道先生吃饭了。”
-“吃饭！”老人叫起来。“见到马奇先生，比面包和肉还好！”
-“反正我该走了，”马奇说。“可我得很快再见你，林道。你住哪儿？咱们得长谈。”
-“我也这么想。晚饭的时候你上这儿找得着我，”老人说。“这是顶好的地方”；马奇觉得他不愿再给出别的地址。
-为遮掩这份会意，他轻快地答：“那咱们就‘后会有期’了。好！”
-“*一言为定！*”老人握住他的手，那只残臂作了一个机械的动作，仿佛要两手合握；他自嘲地笑了。
+德赖富斯托富尔克森请了《隔周》所有比较亲近的撰稿人。比顿没来；富尔克森拉来了伍德伯恩小姐和她父亲，还有莱顿太太和阿尔玛，用他的话说，凑数。米拉一力张罗，在摆放鲜花和迎候来宾上都像司仪似的公事公办。肯德里克斯也是她这样不咸不淡接下的——富尔克森带着他那一行人先在外厅碰上他，又低声把他一一引见。肯德里克斯像是在喉咙里笑了一笑，随即对莱顿一家默然、郑重地客气了一番。阿尔玛带来一小束花，埋在德赖富斯吩咐不惜工本备下的花海里。
+万斯小姐来了，米拉觉得有几分光彩，家里办丧事在外人眼里像不像样，也算吃了定心丸；事情若不正当，万斯小姐断不会来；她来了，还送了几株复活节百合。
+“克里斯汀不下来吗？”富尔克森问米拉。
+“不，她一点儿也不舒服，打康罗德死了就一直这样。我说不上，她这是怎么了。”米拉说。又添一句：“嗐，我还当比顿先生怎么也该想法子来呢！”
+“比顿这人别扭，”富尔克森说。“他要是觉出你想要他，就偏不叫你得到，把这当乐趣。”
+“嗐，老天爷知道，*我*可不要他。”姑娘说。
+克里斯汀守着自己屋子不出，多半时候连床也不起；可她身上又查不出什么确定的病，又不许请大夫。她妈说，多半是开春的天气上身了，纽约的春乏一向能把人整个拖垮；米拉说，要是横挑鼻子竖挑眼也算春乏的症候，那克里斯汀病得不轻。她忠心耿耿地待她好，她闹什么脾气都由着；可一转身不在跟前伺候，就拿对克里斯汀最放肆的批评给自己找补。克里斯汀不许曼德尔太太近身；对父亲，她是一副阴沉沉的顺从——那不是甘心。看那样子，康拉德在她那里等于没死，或者死了也白死。
+“啐！”一天早晨米拉下楼来吃早饭，说，“我寻思，要是把比顿先生的一张旧名片送上去，她保管噔噔噔一阵就下来了。她要有病，也是相思病。瞧她那样子，*瞧着*就叫*我*害病。”
+米拉这话是对着曼
 
 ===Original===
 
-“I wanted to gif you the other handt, too, but I gafe it to your gountry a goodt while ago.”
-“To *my* country?” asked March, with a sense of pain, and yet lightly, as if it were a joke of the old man’s. “Your country, too, Lindau?”
-The old man turned very grave, and said, almost coldly, “What gountry hass a poor man got, Mr. Marge?”
-“Well, *you* ought to have a share in the one you helped to save for us rich men, Lindau,” March returned, still humoring the joke.
-The old man smiled sadly, but made no answer as he sat down again.
-“Seems to be a little soured,” said Fulkerson, as they went down the steps. He was one of those Americans whose habitual conception of life is unalloyed prosperity. When any experience or observation of his went counter to it he suffered something like physical pain. He eagerly shrugged away the impression left upon his buoyancy by Lindau, and added to March’s continued silence, “What did I tell you about meeting every man in New York that you ever knew before?”
-“I never expected to meat Lindau in the world again,” said March, more to himself than to Fulkerson. “I had an impression that he had been killed in the war. I almost wish he had been.”
-“Oh, hello, now!” cried Fulkerson.
-March laughed, but went on soberly: “He was a man predestined to adversity, though. When I first knew him out in Indianapolis he was starving along with a sick wife and a sick newspaper. It was before the Germans had come over to the Republicans generally, but Lindau was fighting the anti-slavery battle just as naturally at Indianapolis in 1858 as he fought behind the barricades at Berlin in 1848. And yet he was always such a gentle soul! And so generous! He taught me German for the love of it; he wouldn’t spoil his pleasure by taking a cent from me; he seemed to get enough out of my being young and enthusiastic, and out of prophesying great things for me. I wonder what the poor old fellow is doing here, with that one hand of his?”
-“Not amassing a very ‘handsome pittance,’ I guess, as Artemus Ward would say,” said Fulkerson, getting back some of his lightness. “There are lots of two-handed fellows in New York that are not doing much better, I guess. Maybe he gets some writing on the German papers.”
-“I hope so. He’s one of the most accomplished men! He used to be a splendid musician﻿—pianist﻿—and knows eight or ten languages.”
+Mandel, but her father looked up from his plate and listened. Mela went on: “*I* don’t know what’s made the fellow quit comun’. But he *was* an aggravatun’ thing, and no more dependable than water. It’s just like Mr. Fulkerson said, if he thinks you want him he’ll take a pleasure in not lettun’ you have him. I reckon that’s what’s the matter with Christine. I believe in my heart the girl’ll die if she don’t git him.”
+Mela went on to eat her breakfast with her own good appetite. She now always came down to keep her father company, as she said, and she did her best to cheer and comfort him. At least she kept the talk going, and she had it nearly all to herself, for Mrs. Mandel was now merely staying on provisionally, and, in the absence of any regrets or excuses from Christine, was looking ruefully forward to the moment when she must leave even this ungentle home for the chances of the ruder world outside.
+The old man said nothing at table, but, when Mela went up to see if she could do anything for Christine, he asked Mrs. Mandel again about all the facts of her last interview with Beaton.
+She gave them as fully as she could remember them, and the old man made no comment on them. But he went out directly after, and at the *Every Other Week* office he climbed the stairs to Fulkerson’s room and asked for Beaton’s address. No one yet had taken charge of Conrad’s work, and Fulkerson was running the thing himself, as he said, till he could talk with Dryfoos about it. The old man would not look into the empty room where he had last seen his son alive; he turned his face away and hurried by the door.
 
 ===Chinese===
 
-“本想那只手也给你，可它早给*你们的国家*了——好些年前。”
-“给*我的*国家？”马奇问，带着一点痛感，却仍旧轻轻的，当它是老人的玩笑。“也是你的国家呀，林道？”
-老人脸色一沉，几乎冷冷地说：“穷人还有国家吗，马奇先生？”
-“呃，你替咱们这些富人保下来的那个国家，总该有*你*一份，林道，”马奇还顺着玩笑打趣。
-老人凄然一笑，重新坐下，不再作答。
-“像是有点酸劲儿，”下台阶时富尔克森说。他是那类美国人：习惯里的人生观是一味的兴旺。凡有阅历观察与此相逆，他就近乎肉体地疼。他急急耸掉林道落在他轻快劲儿上的那点印子，对着马奇的继续沉默又添一句：“我怎么说来着——纽约城里你从前认识的每个人，早晚撞上？”
-“我没想到这辈子还能再见着林道，”马奇说，多半是对自己说。“我总当他死在战场上了。我几乎情愿他真是。”
-“哦，喍，别介！”富尔克森叫起来。
-马奇笑了，却正经说下去：“他天生就是个倒煾的人。我在印第安纳波利斯认识他那会儿，他守着一个病妻子和一张病报纸捱饿。那时德国人还没普遍投共和党，可林道在1858年的印第安纳波利斯打反奴隶制的仗，同1848年在柏林街垒后头打的一样出于天性。可他又永远是那么个温柔的人！那么慷慨！他教我德文，纯为爱这门语言；收我一个子儿就糟蹋了他的乐趣；他仿佛从我的年轻和热劲里、从给我预言锦绣前程里就受用够了。我纳闷这可怜的老人如今拿那一只手在这儿干什么？”
-“谅来攒不下什么‘体体面面的一小笔’，照阿蒂默斯·沃德的说法，”富尔克森说，找回了几分轻快。“纽约有的是双手齐全的家伙，混得也不见得好多少。兴许他在德文报上寻点写写。”
-“但愿如此。他是顶顶有学问的人之一！从前是位出色的音乐家——钢琴师——懂八九种语言。”
-
-===Original===
-
-“Well, it’s astonishing,” said Fulkerson, “how much lumber those Germans can carry around in their heads all their lives, and never work it up into anything. It’s a pity they couldn’t do the acquiring, and let out the use of their learning to a few bright Americans. We could make things hum, if we could arrange ’em that way.”
-He talked on, unheeded by March, who went along half-consciously tormented by his lightness in the pensive memories the meeting with Lindau had called up. Was this all that sweet, unselfish nature could come to? What a homeless old age at that meagre Italian table d’hôte, with that tall glass of beer for a half-hour’s oblivion! That shabby dress, that pathetic mutilation! He must have a pension, twelve dollars a month, or eighteen, from a grateful country. But what else did he eke out with?
-“Well, here we are,” said Fulkerson, cheerily. He ran up the steps before March, and opened the carpenter’s temporary valve in the door frame, and led the way into a darkness smelling sweetly of unpainted woodwork and newly dried plaster; their feet slipped on shavings and grated on sand. He scratched a match, and found a candle, and then walked about up and down stairs, and lectured on the advantages of the place. He had fitted up bachelor apartments for himself in the house, and said that he was going to have a flat to let on the top floor. “I didn’t offer it to you because I supposed you’d be too proud to live over your shop; and it’s too small, anyway; only five rooms.”
-“Yes, that’s too small,” said March, shirking the other point.
-“Well, then, here’s the room I intend for your office,” said Fulkerson, showing him into a large back parlor one flight up. “You’ll have it quiet from the street noises here, and you can be at home or not, as you please. There’ll be a boy on the stairs to find out. Now, you see, this makes the Grosvenor Green flat practicable, if you want it.”
-March felt the forces of fate closing about him and pushing him to a decision. He feebly fought them off till he could have another look at the flat. Then, baked and subdued still more by the unexpected presence of Mrs. Grosvenor Green herself, who was occupying it so as to be able to show it effectively, he took it.
-
-===Chinese===
-
-“呃，真叫人惊叹，”富尔克森说，“那些德国人一辈子脑袋里装着多少木料，却从不打成什么家具。可惜不能叫他们只管进料，把学问的使用权租给几个精明的美国人。真能这么安排，咱们保管叫东西嗡嗡转。”
-他一路讲下去，马奇没听；重逢唤起的种种沉郁回忆里，他被自己这份轻飘煎熬着，半意识地走。那副甜美无私的天性，到头来就落到这步？在那张寒素的意大利包饭桌上怎样一个无家的晚年，靠一大高脚杯啤酒换半个钟头的忘却！那身寒衣，那可怜的残缺！他该有一份抚恤，一个月十二块，或十八块，感念的国家给的。可他还拿什么贴补？
-“好，到啦，”富尔克森喜洋洋地说。他抢在马奇前头蹿上台阶，拉开门框上木匠的临时挡板，领路走进一片香甜的黑暗——未上漆的木活和新干的灰浆的香；脚下打滑的刨花，磨砂的硌响。他划了根火柴找到一支蜡烛，随即楼上楼下走来走去，宣讲这地方的好处。他在这楼里给自己拾掇了一套单身房间，还说顶楼要腾出一套出租。“我没向你提，因为料你架子大，不肯住在铺子楼上；再说也太小；统共五间。”
-“是，太小了，”马奇说，避开了另一层。
-“那好，这间是我给你留的办公室，”富尔克森说着，领他上楼进一间大后厅。“这儿不临街，清静；你来不来随你便，自有楼梯上的小听应探问。你看，这一来，格罗夫纳·格林那套公寓就可行了——你要是想要。”
-马奇觉得命运之力正围拢来，把他往决断上推。他软弱地抵挡着，只求再看那套公寓一眼。随后，被格罗夫纳·格林太太本人的意外在场又烤又压——她住在这套公寓里，专为随时展示得体——他把它租下了。
-
-===Original===
-
-He was aware more than ever of its absurdities; he knew that his wife would never cease to hate it; but he had suffered one of those eclipses of the imagination to which men of his temperament are subject, and into which he could see no future for his desires. He felt a comfort in irretrievably committing himself, and exchanging the burden of indecision for the burden of responsibility.
-“I don’t know,” said Fulkerson, as they walked back to his hotel together, “but you might fix it up with that lone widow and her pretty daughter to take part of *their* house here.” He seemed to be reminded of it by the fact of passing the house, and March looked up at its dark front. He could not have told exactly why he felt a pang of remorse at the sight, and doubtless it was more regret for having taken the Grosvenor Green flat than for not having taken the widow’s rooms. Still, he could not forget her wistfulness when his wife and he were looking at them, and her disappointment when they decided against them. He had toyed, in his after-talk to Mrs. March, with a sort of hypothetical obligation they had to modify their plans so as to meet the widow’s want of just such a family as theirs; they had both said what a blessing it would be to her, and what a pity they could not do it; but they had decided very distinctly that they could not. Now it seemed to him that they might; and he asked himself whether he had not actually departed as much from their ideal as if he had taken board with the widow. Suddenly it seemed to him that his wife asked him this, too.
-“I reckon,” said Fulkerson, “that she could have arranged to give you your meals in your rooms, and it would have come to about the same thing as housekeeping.”
-“No sort of boarding can be the same as housekeeping,” said March. “I want my little girl to have the run of a kitchen, and I want the whole family to have the moral effect of housekeeping. It’s demoralizing to board, in every way; it isn’t a home, if anybody else takes the care of it off your hands.”
-“Well, I suppose so,” Fulkerson assented; but March’s words had a hollow ring to himself, and in his own mind he began to retaliate his dissatisfaction upon Fulkerson.
-He parted from him on the usual terms outwardly, but he felt obscurely abused by Fulkerson in regard to the Dryfooses, father and son.
-
-===Chinese===
-
-他比任何时候都清楚它的荒唐；他知道妻子对它的恨永远不会平息；可他刚经了一场他这气质的人常有的想象力的日蚀，在那日蚀里，他望不见自己的愿望还有什么前途。他感到一种安慰：不可挽回地把自己交出去，拿决定的担子换责任的担子。
-“我在想，”两人一路走回旅馆时富尔克森说，“你何不同那位孤零零的寡母和她那漂亮女儿商量，把他们*那座*宅子分租一半。”像是路过那座宅子才想起来的；马奇抬头望了望它幽暗的正面。他说不清为什么望见它心口便一刺悔意；无疑，那悔多一半是为租了格罗夫纳·格林的公寓，不是为没租寡母的房间。可他还忘不了他们夫妇看房时她的殷切，和他们回绝时她的失望。在后来同马奇太太的谈话里，他玩味过一种假想的义务：他们理该把计划改一改，去凑那位寡母正缺他们这样一户人家的急需；两人都说过那对她会是多大的福气，多可惜他们办不到；可他们清清楚楚地定下了：办不到。如今倒像是办得到了；他问自己：他如今这样偏离他们的理想，同住进寡母家包伙，是不是其实已不相上下。忽然间，仿佛妻子也在这样问他。
-“我谅她满可以安排把饭送到你屋里，”富尔克森说，“那同自己开伙也就差不多了。”
-“任何形式的包伙都同开伙不是一回事，”马奇说。“我要我小姑娘有厨房可跑；我要全家受开伙的道德陶冶。包伙处处败坏人心；家这个担子叫旁人从你手里接过去，那就不成其为家。”
-“呃，我也这么看，”富尔克森附和；可马奇自己的耳朵里，这话空空地响；他心里开始把这股不满往富尔克森身上发泄。
-分手时他表面上同往常一样；可他隐隐觉得，在德赖富斯父子这件事上，自己叫富尔克森占了便宜。
-
-===Original===
-
-He did not know but Fulkerson had taken an advantage of him in allowing him to commit himself to their enterprise without fully and frankly telling him who and what his backer was; he perceived that with young Dryfoos as the publisher and Fulkerson as the general director of the paper there might be very little play for his own ideas of its conduct. Perhaps it was the hurt to his vanity involved by the recognition of this fact that made him forget how little choice he really had in the matter, and how, since he had not accepted the offer to edit the insurance paper, nothing remained for him but to close with Fulkerson. In this moment of suspicion and resentment he accused Fulkerson of hastening his decision in regard to the Grosvenor Green apartment; he now refused to consider it a decision, and said to himself that if he felt disposed to do so he would send Mrs. Green a note reversing it in the morning. But he put it all off till morning with his clothes, when he went to bed, he put off even thinking what his wife would say; he cast Fulkerson and his constructive treachery out of his mind, too, and invited into it some pensive reveries of the past, when he still stood at the parting of the ways, and could take this path or that. In his middle life this was not possible; he must follow the path chosen long ago, wherever it led. He was not master of himself, as he once seemed, but the servant of those he loved; if he could do what he liked, perhaps he might renounce this whole New York enterprise, and go off somewhere out of the reach of care; but he could not do what he liked, that was very clear. In the pathos of this conviction he dwelt compassionately upon the thought of poor old Lindau; he resolved to make him accept a handsome sum of money﻿—more than he could spare, something that he would feel the loss of﻿—in payment of the lessons in German and fencing given so long ago. At the usual rate for such lessons, his debt, with interest for twenty-odd years, would run very far into the hundreds. Too far, he perceived, for his wife’s joyous approval; he determined not to add the interest; or he believed that Lindau would refuse the interest; he put a fine speech in his mouth, making him do so; and after that he got Lindau employment on *Every Other Week*, and took care of him till he died.
-
-===Chinese===
-
-他说不准，富尔克森容他认下这桩事业、却没把后台是谁什么样和盘托出，算不算拿了他一道；他看明白，小德赖富斯当发行人、富尔克森当总管，这份刊物怎么办，他自己的主张怕没有多少用武之地。兴许正是这一认里伤着的虚荣，叫他忘了自己在这件事上其实没多少选择；忘了他既没接下编辑保险刊物的那份聘，除了同富尔克森成交本已无路。在这疑心和怨气的当口，他指控富尔克森催促了他对格罗夫纳·格林公寓的决定；如今他不认那算决定了，心想只要他乐意，明早就能给格林太太一张便条把它翻过来。可上床的时候，他连同衣裳把一切推迟到早晨；连妻子会怎么说，他也推迟着想；他把富尔克森和他那建设性的背信赶出脑子，请进来一些对旧日的沉思——那时他还站在岔路口，这条路那条路随他挑。到中年这就不可能了；他必须沿着很久以前选定的路走到底，不管它通到哪里。他不再是自己以为主的主人，而是他所爱的人们的仆人；他若能随心所欲，兴许会把纽约这桩事业整个撩开，找个什么地方躲到操心的射程之外；可他不能随心所欲，这再清楚不过。在这层悲凉的确信里，他慈悲地想到了可怜的老林道；他决意叫他收下一笔可观的钱——比他匀得出的多，一笔丢了会心疼的钱——算作偿清那么多年前德文课和击剑课的学费。照这类功课的常价，加上二十多年的利息，他这笔债要滚进好几百块。太远了，他看出来，远得别想妻子欢天喜地地准；他决定不算利息了；或者说他相信林道会拒收利息；他替林道编好了一篇漂亮的推辞，叫他如此这般；随后他又给林道在《隔周刊》安排了事由，一直照应到他去世。
-
-===Original===
-
-Through all his melancholy and munificence he was aware of sordid anxieties for having taken the Grosvenor Green apartment. These began to assume visible, tangible shapes as he drowsed, and to became personal entities, from which he woke, with little starts, to a realization of their true nature, and then suddenly fell fast asleep.
-In the accomplishment of the events which his reverie played with, there was much that retroactively stamped it with prophecy, but much also that was better than he forboded. He found that with regard to the Grosvenor Green apartment he had not allowed for his wife’s willingness to get any sort of roof over her head again after the removal from their old home, or for the alleviations that grow up through mere custom. The practical workings of the apartment were not so bad; it had its good points, and after the first sensation of oppression in it they began to feel the convenience of its arrangement. They were at that time of life when people first turn to their children’s opinion with deference, and, in the loss of keenness in their own likes and dislikes, consult the young preferences which are still so sensitive. It went far to reconcile Mrs. March to the apartment that her children were pleased with its novelty; when this wore off for them, she had herself begun to find it much more easily manageable than a house. After she had put away several barrels of gimcracks, and folded up screens and rugs and skins, and carried them all off to the little dark storeroom which the flat developed, she perceived at once a roominess and coziness in it unsuspected before. Then, when people began to call, she had a pleasure, a superiority, in saying that it was a furnished apartment, and in disclaiming all responsibility for the upholstery and decoration. If March was by, she always explained that it was Mr. March’s fancy, and amiably laughed it off with her callers as a mannish eccentricity. Nobody really seemed to think it otherwise than pretty; and this again was a triumph for Mrs. March, because it showed how inferior the New York taste was to the Boston taste in such matters.
-March submitted silently to his punishment, and laughed with her before company at his own eccentricity.
-
-===Chinese===
-
-在这一切哀愁与慷慨之下，他还为租下格罗夫纳·格林的公寓怀着一份寒酸的忧惧。它们在他打盹时开始现出可见可触的形状，成了一个个活物；他一次次惊跳着醒来，认清它们的本相，随即又沉沉睡去。
-他的遐想戏弄着的那些事，后来兑现时，有不少倒给那遐想追加了预言的印记，也有不少比他卜的要好。就格罗夫纳·格林公寓而论，他没有料到：离开老宅之后，妻子巴不得随便什么屋顶先盖到头上；也没有料到习惯自然生出的宽解。这套公寓实际用起来并不那么糟；它自有好处；初进门的压迫感一过，他们开始尝到它布局的方便。他们正到了这个年纪：人开始毕恭毕敬地请教儿女的意见，自己好恶的锋头钝了，便去咨询依然敏锐的少年的偏好。孩子们喜欢公寓的新鲜，这一层大大安了马奇太太的心；孩子们的新鲜劲儿一过，她自己已开始觉得它比一座宅子好打理得多。她把几桶脆货收起来，屏风、地毯、兽皮一一折好搬走，全塞进这套公寓开出的一间小暗储物室，随即立刻觉出先前未曾疑心的一派宽绰与温馨。随后客人上门了，她又得一重得意、一分优越：说明这是带家具的公寓，装潢布置一概概不负责。马奇在旁边时，她总解释这是马奇先生的雅兴，当着客人一团和气地笑掉，算作男人的怪癖。谁也真没觉得它不漂亮；这于马奇太太又是一重胜利，因为它证明，这类事情上纽约的趣味比起波士顿来差着多远。
-马奇默默领受他的惩罚，当着客人同她一起笑自己的怪癖。
-
-===Original===
-
-She had been so preoccupied with the adjustment of the family to its new quarters and circumstances that the time passed for laying his misgivings, if they were misgivings, about Fulkerson before her, and when an occasion came for expressing them they had themselves passed in the anxieties of getting forward the first number of *Every Other Week*. He kept these from her, too, and the business that brought them to New York had apparently dropped into abeyance before the questions of domestic economy that presented and absented themselves. March knew his wife to be a woman of good mind and in perfect sympathy with him, but he understood the limitations of her perspective; and if he was not too wise, he was too experienced to intrude upon it any affairs of his till her own were reduced to the right order and proportion. It would have been folly to talk to her of Fulkerson’s conjecturable uncandor while she was in doubt whether her cook would like the kitchen, or her two servants would consent to room together; and till it was decided what school Tom should go to, and whether Bella should have lessons at home or not, the relation which March was to bear to the Dryfooses, as owner and publisher, was not to be discussed with his wife. He might drag it in, but he was aware that with her mind distracted by more immediate interests he could not get from her that judgment, that reasoned divination, which he relied upon so much. She would try, she would do her best, but the result would be a view clouded and discolored by the effort she must make.
-He put the whole matter by, and gave himself to the details of the work before him. In this he found not only escape, but reassurance, for it became more and more apparent that whatever was nominally the structure of the business, a man of his qualifications and his instincts could not have an insignificant place in it. He had also the consolation of liking his work, and of getting an instant grasp of it that grew constantly firmer and closer. The joy of knowing that he had not made a mistake was great. In giving rein to ambitions long forborne he seemed to get back to the youth when he had indulged them first; and after half a lifetime passed in pursuits alien to his nature, he was feeling the serene happiness of being mated through his work to his early love.
-
-===Chinese===
-
-她一心扑在全家适应新居新境上，把富尔克森那笔账——如果那是疑虑的话——摊到她面前的时机错过了；等到有了倾吐的由头，那疑虑自己也过去了，消失在赶办《隔周刊》创刊号的焦灼里。这一层他也瞒着她；那桩把他们带来纽约的营业，在家计问题来了又去之间，显然已掠进了悬置。马奇知道妻子是个心智优良、同他完全一心的人；可他懂得她眼界的限度；他纵然不够聪明，却够老练，不会在自己一摊事还没理顺之前，把自己的事务塞进她的眼界。她正拿不准厨娘中不中意那间厨房、两个女仆肯不肯同住一间屋的当口，同她谈论富尔克森揣想中的不坦白，是愚蠢的；汤姆上哪个学校、贝拉在家听课还是不上，没定下来之前，马奇对德赖富斯父子——身为东家和发行人——该当什么关系，也不能同妻子商量。他尽可以硬扯进来；可他明白，她的心思被更近身的利害牵住时，他得不着他所深深倚仗的那份判断、那份有理有据的洞察。她会尽力，会全力以赴；可结果必然是一幅叫她的费劲搅得昏暗失色的图景。
-他把整桩事放下，埋头手头工作的细节。在这里面他不但得着逃避，还得着安顿；事情越来越分明：不论这门营业名义上的格局如何，凭他的资质和本能，他在里头的位置不可能无足轻重。他还有一重安慰：他喜欢他的工作，而且一上手就抓住它，越抓越牢越抓越紧。知道自己没有走错这一步的那份欢喜，是大的。放松久束的抱负，他仿佛回到了初纵它们时的青春；在违逆天性的事务里过了半生之后，他正尝着经由工作同初恋结璃的那种静穆的幸福。
-
-===Original===
-
-From the outside the spectacle might have had its pathos, and it is not easy to justify such an experiment as he had made at his time of life, except upon the ground where he rested from its consideration﻿—the ground of necessity.
-His work was more in his thoughts than himself, however; and as the time for the publication of the first number of his periodical came nearer, his cares all centred upon it. Without fixing any date, Fulkerson had announced it, and pushed his announcements with the shameless vigor of a born advertiser. He worked his interest with the press to the utmost, and paragraphs of a variety that did credit to his ingenuity were afloat everywhere. Some of them were speciously unfavorable in tone; they criticised and even ridiculed the principles on which the new departure in literary journalism was based. Others defended it; others yet denied that this rumored principle was really the principle. All contributed to make talk. All proceeded from the same fertile invention.
-March observed with a degree of mortification that the talk was very little of it in the New York press; there the references to the novel enterprise were slight and cold. But Fulkerson said: “Don’t mind that, old man. It’s the whole country that makes or breaks a thing like this; New York has very little to do with it. Now if it were a play, it would be different. New York does make or break a play; but it doesn’t make or break a book; it doesn’t make or break a magazine. The great mass of the readers are outside of New York, and the rural districts are what we have got to go for. They don’t read much in New York; they write, and talk about what they’ve written. Don’t you worry.”
-The rumor of Fulkerson’s connection with the enterprise accompanied many of the paragraphs, and he was able to stay March’s thirst for employment by turning over to him from day to day heaps of the manuscripts which began to pour in from his old syndicate writers, as well as from adventurous volunteers all over the country. With these in hand March began practically to plan the first number, and to concrete a general scheme from the material and the experience they furnished. They had intended to issue the first number with the new year, and if it had been an affair of literature alone, it would have been very easy; but it was the art leg they limped on, as Fulkerson phrased it.
-
-===Chinese===
-
-从外面看，这幅光景自有它的辛酸；他这把年纪作的这样一场试验，不容易辩护，除非站在他掠置这考虑时站的地上——必要之地。
-不过他心里想的是工作多，是自己少；刊物创刊的日子越近，他的操劳越往它一处聚。富尔克森没有定日子，却已经宣布了它，又以天生广告人那股无耻的劲头把宣布铺开。他把报界的关系使到十二分；五花八门的小段文字四处漂流，花样之多，给他那点巧思增光。有几段语气装作不利；批评甚至讥笑这新闻业新尝试所依据的原则。有的替它辩护；有的干脆否认传闻中的原则就是真正的原则。齐上阵造声势。全出自同一副多产的头脑。
-马奇多少有点气煾地注意到，那声势很少落在纽约报界；那里对这桩新事业的提及又轻又冷。富尔克森却说：“别介意，老兄。成全或毁掉这类东西的是整个国家；纽约插不上多少手。要换一出戏，那就不同了。成全或毁掉一出戏的，确实是纽约；可它成全或毁不了一本书，成全或毁不了一份杂志。读者的大头在纽约城外；咱们要抓的是乡区。纽约人不怎么读书；他们写，谈他们写下的东西。你放心。”
-许多段文字附带着富尔克森同这桩事业有瓜葛的传闻；他又得以日复一日把成堆的稿子转给马奇，解他的文渴——稿件开始从他那些旧联合社作家、也从全国四面八方胆大的志愿投稿人那里倾泻而来。手头有了这些，马奇开始实打实地编排创刊号，从材料和经验里凝出一个总体方案。他们本打算随新年出创刊号；倘若单是文字的事，轻而易举；可正如富尔克森的说法，他们瘸的是美术这条腿。
-
-===Original===
-
-They had not merely to deal with the question of specific illustrations for this article or that, but to decide the whole character of their illustrations, and first of all to get a design for a cover which should both ensnare the heedless and captivate the fastidious. These things did not come properly within March’s province﻿—that had been clearly understood﻿—and for a while Fulkerson tried to run the art leg himself. The phrase was again his, but it was simpler to make the phrase than to run the leg. The difficult generation, at once stiff-backed and slippery, with which he had to do in this endeavor, reduced even so buoyant an optimist to despair, and after wasting some valuable weeks in trying to work the artists himself, he determined to get an artist to work them. But what artist? It could not be a man with fixed reputation and a following: he would be too costly, and would have too many enemies among his brethren, even if he would consent to undertake the job. Fulkerson had a man in mind, an artist, too, who would have been the very thing if he had been the thing at all. He had talent enough, and his sort of talent would reach round the whole situation, but, as Fulkerson said, he was as many kinds of an ass as he was kinds of an artist.
-
-===Chinese===
-
-他们不但要解决这篇文章那篇文章配不配插图的问题，还得定他们插图的整个路数；头一件，要弄出一个封面设计，既要勾住粗心的，又要迷住讲究的。这些本不入马奇的职分——这早讲定了；有一阵富尔克森想亲自跑美术这条腿。这话又是他的；可惜造话容易，跑腿难。他在这番努力里打交道的那一代人物——又僵又滑——连这么个轻快的乐天派也给磨没了指望；亲自运动美术家们白费了几个宝贵的礼拜之后，他决意请一位美术家来运动他们。可请哪一位？成名成家带一帮信众的不行：太贵，同道里的冤家也太多，就算肯应承。富尔克森心里有个人，也是干美术的；他要真成，本是不二之选。他才气有；他那路才气罩得住整个局面；可照富尔克森的说法，他是几种美术家，也是几种蠢驴。
+德尔太太说的；可她爹从盘子上抬起头听着。米拉接着说：“*我*可不明白，这家伙怎么就不来了。可他*也真*是个气人的东西，指望他不如指望水。正像富尔克森先生说的，他要是觉出你想要他，就偏不叫你到手。我琢磨克里斯汀的就是这个病。我打心眼里信，这丫头得不到他，会死的。”
+米拉照旧好胃口吃她的早饭。如今她总下楼来陪父亲，用她的话说，也真尽了力宽他的心、慰他的怀。至少话头她一直吊着，而且几乎全是她一个人说，因为曼德尔太太如今只是暂时留任；克里斯汀既无一句挽留，也无一句致歉，她只能愁眉苦脸地等着那一刻到来——到时候连这个并不温柔的家也得辞了，到外面那个更粗粝的世界里去碰运气。
+饭桌上老头子一言不发；等米拉上楼去看能不能替克里斯汀做点什么，他又把曼德尔太太问了一遍，问她同比顿最后一次见面的全部情形。
+她凭记忆把事情原原本本说了，老头子没作一句评断。可他随后就出了门，到《隔周》的编辑部，爬上富尔克森的房间，问比顿的住址。康拉德那份差事还没人接手，富尔克森正如他自己说的，先自己一个人顶着，等跟德赖富斯商量。老头子不肯往那间空屋里看——他最后一眼见到活着的儿子就是在那儿；他把脸扭开，匆匆走过那扇门。
 
 ### XIII / 十三
 ===Original===
 
-March went away thinking of what Lindau had said, but not for the impersonal significance of his words so much as for the light they cast upon Lindau himself. He thought the words violent enough, but in connection with what he remembered of the cheery, poetic, hopeful idealist, they were even more curious than lamentable. In his own life of comfortable reverie he had never heard anyone talk so before, but he had read something of the kind now and then in blatant labor newspapers which he had accidentally fallen in with, and once at a strikers’ meeting he had heard rich people denounced with the same frenzy. He had made his own reflections upon the tastelessness of the rhetoric, and the obvious buncombe of the motive, and he had not taken the matter seriously.
-He could not doubt Lindau’s sincerity, and he wondered how he came to that way of thinking. From his experience of himself he accounted for a prevailing literary quality in it; he decided it to be from Lindau’s reading and feeling rather than his reflection. That was the notion he formed of some things he had met with in Ruskin to much the same effect; he regarded them with amusement as the chimeras of a rhetorician run away with by his phrases.
-But as to Lindau, the chief thing in his mind was a conception of the droll irony of a situation in which so fervid a hater of millionaires should be working, indirectly at least, for the prosperity of a man like Dryfoos, who, as March understood, had got his money together out of every gambler’s chance in speculation, and all a schemer’s thrift from the error and need of others. The situation was not more incongruous, however, than all the rest of the *Every Other Week* affair. It seemed to him that there were no crazy fortuities that had not tended to its existence, and as time went on, and the day drew near for the issue of the first number, the sense of this intensified till the whole lost at moments the quality of a waking fact, and came to be rather a fantastic fiction of sleep.
-Yet the heterogeneous forces did cooperate to a reality which March could not deny, at least in their presence, and the first number was representative of all their nebulous intentions in a tangible form.
+The course of public events carried Beaton’s private affairs beyond the reach of his simple first intention to renounce his connection with *Every Other Week*. In fact, this was not perhaps so simple as it seemed, and long before it could be put in effect it appeared still simpler to do nothing about the matter﻿—to remain passive and leave the initiative to Dryfoos, to maintain the dignity of unconsciousness and let recognition of any change in the situation come from those who had caused the change. After all, it was rather absurd to propose making a purely personal question the pivot on which his relations with *Every Other Week* turned. He took a hint from March’s position and decided that he did not know Dryfoos in these relations; he knew only Fulkerson, who had certainly had nothing to do with Mrs. Mandel’s asking his intentions. As he reflected upon this he became less eager to look Fulkerson up and make the magazine a partner of his own sufferings. This was the soberer mood to which Beaton trusted that night even before he slept, and he awoke fully confirmed in it. As he examined the offence done him in the cold light of day, he perceived that it had not come either from Mrs. Mandel, who was visibly the faltering and unwilling instrument of it, or from Christine, who was altogether ignorant of it, but from Dryfoos, whom he could not hurt by giving up his place. He could only punish Fulkerson by that, and Fulkerson was innocent. Justice and interest alike dictated the passive course to which Beaton inclined; and he reflected that he might safely leave the punishment of Dryfoos to Christine, who would find out what had happened, and would be able to take care of herself in any encounter of tempers with her father.
+Beaton did not go to the office during the week that followed upon this conclusion; but they were used there to these sudden absences of his, and, as his work for the time was in train, nothing was made of his staying away, except the sarcastic comment which the thought of him was apt to excite in the literary department. He no longer came so much to the Leightons, and Fulkerson was in no state of mind to miss anyone there except Miss Woodburn, whom he never missed.
 
 ===Chinese===
 
-马奇一路走着，想的却是林道方才的话——不是那话本身有什么客观分量，而是它照出的林道这个人。他觉得那些话够激烈了；可是联想到他记忆里那个快活、诗意、满怀希望的理想主义者，它们便比可悲更古怪。在他自己那安逸遐想的一生里，他从没听谁这样讲过话；可他偶然撞见的那些喧嚣的劳工报纸上，时不时读到过这一路；还有一回，在一个罢工者的集会上，他听人用同样狂热的腔调痛骂过富人。他当时自己评点过那修辞的无味和动机的招摇，并没有认真看待。
-他不能怀疑林道的真诚；他纳闷他是怎么走到这一路思想上来的。凭他对自己的了解，他把这归到林道身上那股流行的文学气质上；他断定这来自林道的读与感，不是来自他的思。他对罗斯金那里遇到的某些同一路文字，也是这样看的；他把它们当笑谈，当作修辞家被自己的句子带跑了的奇想。
-至于林道，他心里主要的，是对一个局面滑稽反讽的领会：这样一位对百万富翁恨得滚烫的人，竟在——至少间接地——给德赖富斯这种人的兴旺出力；据马奇的了解，此人的钱是投机场上赌徒的每一分运气，加敛财者从旁人的过失与匮乏里刮来的每一分精明，凑起来的。其实，这局面也不比《隔周刊》其余的一切更拧。他觉得，世上一切疯癲的偶然，仿佛都在合力促成它的存在；随着创刊号问世的日子临近，这份感觉愈演愈烈，以致那整个事业时时失掉醒着的事实这层性质，倒像一场睡梦里的荒诞 fiction。
-但这些七拼八凑的力量，确实合作出一件马奇无从否认的现实——至少当着它们的面无从否认；创刊号把他们一片混沌的意图，有形有体地代表了。
+公共事件的进程，把比顿的私事卷到了他那个简单初愿够不着的地方——那初愿是同《隔周》一刀两断。其实这初愿也未必像看上去那么简单；远在它付诸实行之前，就显出更简单的办法是对此事不闻不问——保持被动，把主动权留给德赖富斯，端起浑然不觉的架子，等承认局势变化的话从造成变化的人嘴里说出来。毕竟，拿一个纯然私人的问题，做自己同《隔周》关系的枢轴，也实在荒唐。他学马奇的步数，认定在这些关系里他并不认识德赖富斯；他只认得富尔克森，而曼德尔太太那次问他的意向，富尔克森显然没份。这么一想，他寻富尔克森对质、把杂志拉来做自己委屈合伙人的那股热劲便退了。当晚临睡之前，比顿信托的已是这剂较清醒的心境；一觉醒来，更笃定了。白昼的冷光下再检验那桩对他施下的冒犯，他看出它既不出自曼德尔太太——她分明只是个迟疑不情愿的工具——也不出自克里斯汀——她全然不知情——而是出自德赖富斯，而辞掉职位伤不着德赖富斯分毫。那样只能罚到富尔克森，富尔克森却是无辜的。公道和利害一致替比顿指了被动这条路；他又想，惩罚德赖富斯的事尽管放心留给克里斯汀，她自会打听出原委，同她父亲斗起气来，也自保有余。
+这一结论过后的一星期，比顿没去办公室；可那边惯了他这种说走就走，好在他的活计一时都在轨道上，谁也没拿他缺席做文章，只有文字部里想起他来惯要冒出的那几句挖苦。他去莱顿家也少了；富尔克森那副心绪，在那儿除了伍德伯恩小姐——她是他从来不会错过的人——谁的缺席都不觉得。
 
 ===Original===
 
-As a result, it was so respectable that March began to respect these intentions, began to respect himself for combining and embodying them in the volume which appealed to him with a novel fascination, when the first advance copy was laid upon his desk. Every detail of it was tiresomely familiar already, but the whole had a fresh interest now. He now saw how extremely fit and effective Miss Leighton’s decorative design for the cover was, printed in black and brick-red on the delicate gray tone of the paper. It was at once attractive and refined, and he credited Beaton with quite all he merited in working it over to the actual shape. The touch and the taste of the art editor were present throughout the number. As Fulkerson said, Beaton had caught on with the delicacy of a hummingbird and the tenacity of a bulldog to the virtues of their illustrative process, and had worked it for all it was worth. There were seven papers in the number, and a poem on the last page of the cover, and he had found some graphic comment for each. It was a larger proportion than would afterward be allowed, but for once in a way it was allowed. Fulkerson said they could not expect to get their money back on that first number, anyway. Seven of the illustrations were Beaton’s; two or three he got from practised hands; the rest were the work of unknown people which he had suggested, and then related and adapted with unfailing ingenuity to the different papers. He handled the illustrations with such sympathy as not to destroy their individual quality, and that indefinable charm which comes from good amateur work in whatever art. He rescued them from their weaknesses and errors, while he left in them the evidence of the pleasure with which a clever young man, or a sensitive girl, or a refined woman had done them. Inevitably from his manipulation, however, the art of the number acquired homogeneity, and there was nothing casual in its appearance. The result, March eagerly owned, was better than the literary result, and he foresaw that the number would be sold and praised chiefly for its pictures. Yet he was not ashamed of the literature, and he indulged his admiration of it the more freely because he had not only not written it, but in a way had not edited it.
+Beaton was left, then, unmolestedly awaiting the course of destiny, when he read in the morning paper, over his coffee at Maroni’s, the deeply scare-headed story of Conrad’s death and the clubbing of Lindau. He probably cared as little for either of them as any man that ever saw them; but he felt a shock, if not a pang, at Conrad’s fate, so out of keeping with his life and character. He did not know what to do; and he did nothing. He was not asked to the funeral, but he had not expected that, and, when Fulkerson brought him notice that Lindau was also to be buried from Dryfoos’s house, it was without his usual sullen vindictiveness that he kept away. In his sort, and as much as a man could who was necessarily so much taken up with himself, he was sorry for Conrad’s father; Beaton had a peculiar tenderness for his own father, and he imagined how his father would feel if it were he who had been killed in Conrad’s place, as it might very well have been; he sympathized with himself in view of the possibility; and for once they were mistaken who thought him indifferent and merely brutal in his failure to appear at Lindau’s obsequies.
+He would really have gone if he had known how to reconcile his presence in that house with the terms of his effective banishment from it; and he was rather forgivingly finding himself wronged in the situation, when Dryfoos knocked at the studio door the morning after Lindau’s funeral. Beaton roared out, “Come in!” as he always did to a knock if he had not a model; if he had a model he set the door slightly ajar, and with his palette on his thumb frowned at his visitor and told him he could not come in. Dryfoos fumbled about for the knob in the dim passageway outside, and Beaton, who had experience of people’s difficulties with it, suddenly jerked the door open. The two men stood confronted, and at first sight of each other their quiescent dislike revived. Each would have been willing to turn away from the other, but that was not possible. Beaton snorted some sort of inarticulate salutation, which Dryfoos did not try to return; he asked if he could see him alone for a minute or two, and Beaton bade him come in, and swept some paint-blotched rags from the chair which he told him to take.
 
 ===Chinese===
 
-结果，它体面得叫马奇开始敬重起这些意图，开始敬重起自己——是他把它们调和、缩成了这一卷；第一本样书摆上他书桌时，它以一股新鲜的魔力打动他。它的每一细节早已熟得发腻，可整体此刻有了新的兴味。他这才看出莱顿小姐的封面装饰设计何等妥帖、何等有力：黑和砖红两色，印在纸张细腻的灰调上。它既惹眼又雅致；比顿把它修到如今的实际形状，功劳马奇一分不短地记了。美术编辑的手感与趣味贯穿全册。正如富尔克森所说，比顿以蜂鸟的精微和猛犬的执拗，一下咬住了他们这套插图工艺的长处，把它榨了个够。全册七篇文章加封面末页一首诗，他给每一篇都寻到了图像的注脚。比例之高，日后不会再容许；可破例一回收了。富尔克森说，创刊号反正别指望收回本钱。七幅插图出自比顿之手；两三幅来自熟练的名手；余下是些无名者的作品——他出的主意，再以从不失手的巧思把它们同各篇文章缀配、调合。他处理这些插图，带着那样一种体贴，不曾毁掉它们各自的品性，也没有毁掉那说不出的魅力——好的业余作品在任何一门艺术里都带的那股魅力。他把它们从孱弱和差错里救出来，又留住了其中的凭证：一个聪明的小伙子，或一个敏感的姑娘，或一位娴雅的太太，做它们时怀着的那份欢喜。然而经他这一番摆布，全册的美术获得了浑然一体的性质，外观上再没有一处是随意的。这个结果，马奇热切地认账，比文字的结果还好；他预见到这一期主要将因画卖出去、受称赞。可他也并不为文字害臊；他放任自己对它的赞赏，格外自由——因为他不但没有写它，某种意义上也没有编它。
+就这样，比顿安安静静等候命运的行程，一天早晨，在马罗尼喝咖啡时，他从晨报上读到康拉德之死和林道挨警棍的报道，通栏大标题，惊心动魄。世人里头，他对这两个的关切，恐怕抵不上任何一个见过他们的人；可康拉德的下场同他的生活和品性那样不相称，他感到一阵震荡，若说不上剧痛。他不知道该做什么；他什么也没做。葬礼没有请他，他也本没指望；待富尔克森捎话来，说林道也要从德赖富斯家出殡，他避而不去，倒也不带他惯常那种阴沉的记恨。就他那一类人、就一个势必满心是自己的人来说，他算替康拉克的父亲难过的；比顿对自己的父亲有一份特别的柔情，他把康拉德的位置换上自己，想象父亲会怎样——这本很可能落到他头上的；他为自己的这一可能唏嘘了一回。只这一回，那些以为他冷漠、以为他不到林道丧礼上露面纯属狠心的人，是看错了他。
+其实他真会去的，只要他知道怎样把在那座宅子里露面，同他被实际驱逐出门的条款调和起来；他正宽宏地觉得自己才是这场面里受屈的一方，林道下葬后的第二天早晨，德赖富斯敲响了画室的门。比顿吼一声「进来！」——没有模特的时候，有人敲门他向来这样吼；有模特时，他把门虚掩一道缝，拇指上托着调色板，皱眉冲来客说他不能进。德赖富斯在外头昏暗的过道里摸门把，比顿深知人们在这个门把上的难处，猛地拉开门。两个男人对面而立，一照眼，彼此蛰伏的厌恶都醒了。谁都愿意转身避开，可办不到。比顿哼了哼，算是含混的招呼，德赖富斯没有回礼的意思；他问能不能单独谈一两分钟，比顿让他进来，把他让给他的椅子上那几块沾颜料的破布一拂。
 
 ===Original===
 
-To be sure, he had chosen all the material, but he had not voluntarily put it all together for that number; it had largely put itself together, as every number of every magazine does, and as it seems more and more to do, in the experience of every editor. There had to be, of course, a story, and then a sketch of travel. There was a literary essay and a social essay; there was a dramatic trifle, very gay, very light; there was a dashing criticism on the new pictures, the new plays, the new books, the new fashions; and then there was the translation of a bit of vivid Russian realism, which the editor owed to Lindau’s exploration of the foreign periodicals left with him; Lindau was himself a romanticist of the Victor Hugo sort, but he said this fragment of Dostoyevsky was good of its kind. The poem was a bit of society verse, with a backward look into simpler and wholesomer experiences.
-Fulkerson was extremely proud of the number; but he said it was too good﻿—too good from every point of view. The cover was too good, and the paper was too good, and that device of rough edges, which got over the objection to uncut leaves while it secured their aesthetic effect, was a thing that he trembled for, though he rejoiced in it as a stroke of the highest genius. It had come from Beaton at the last moment, as a compromise, when the problem of the vulgar croppiness of cut leaves and the unpopularity of uncut leaves seemed to have no solution but suicide. Fulkerson was still morally crawling round on his hands and knees, as he said, in abject gratitude at Beaton’s feet, though he had his qualms, his questions; and he declared that Beaton was the most inspired ass since Balaam’s. “We’re all asses, of course,” he admitted, in semi-apology to March; “but we’re no such asses as Beaton.” He said that if the tasteful decorativeness of the thing did not kill it with the public outright, its literary excellence would give it the finishing stroke. Perhaps that might be overlooked in the impression of novelty which a first number would give, but it must never happen again. He implored March to promise that it should never happen again; he said their only hope was in the immediate cheapening of the whole affair. It was bad enough to give the public too much quantity for their money, but to throw in such quality as that was simply ruinous; it must be stopped.
+He noticed, as the old man sank tremulously into it, that his movement was like that of his own father, and also that he looked very much like Christine. Dryfoos folded his hands tremulously on the top of his horn-handled stick, and he was rather finely haggard, with the dark hollows round his black eyes and the fall of the muscles on either side of his chin. He had forgotten to take his soft, wide-brimmed hat off; and Beaton felt a desire to sketch him just as he sat.
+Dryfoos suddenly pulled himself together from the dreary absence into which he fell at first. “Young man,” he began, “maybe I’ve come here on a fool’s errand,” and Beaton rather fancied that beginning.
+But it embarrassed him a little, and he said, with a shy glance aside, “I don’t know what you mean.”
+“I reckon,” Dryfoos answered, quietly, “you got your notion, though. I set that woman on to speak to you the way she done. But if there was anything wrong in the way she spoke, or if you didn’t feel like she had any right to question you up as if we suspected you of anything mean, I want you to say so.”
+Beaton said nothing, and the old man went on.
+“I ain’t very well up in the ways of the world, and I don’t pretend to be. All I want is to be fair and square with everybody. I’ve made mistakes, though, in my time﻿—” He stopped, and Beaton was not proof against the misery of his face, which was twisted as with some strong physical ache. “I don’t know as I want to make any more, if I can help it. I don’t know but what you had a right to keep on comin’, and if you had I want you to say so. Don’t you be afraid but what I’ll take it in the right way. I don’t want to take advantage of anybody, and I don’t ask you to say any more than that.”
+Beaton did not find the humiliation of the man who had humiliated him so sweet as he could have fancied it might be. He knew how it had come about, and that it was an effect of love for his child; it did not matter by what ungracious means she had brought him to know that he loved her better than his own will, that his wish for her happiness was stronger than his pride; it was enough that he was now somehow brought to give proof of it. Beaton could not be aware of all that dark coil of circumstance through which Dryfoos’s present action evolved itself; the worst of this was buried in the secret of the old man’s heart, a worm of perpetual torment.
 
 ===Chinese===
 
-不错，材料全是他挑的；可他并没有存心把它们凑成这一期；大半是它自己凑成的——每家杂志的每一期都这样，而且每个编辑的经验里似乎越来越这样。当然得有一篇小说，再来一篇游记。有一篇文学随笔、一篇社会随笔；一出轻松热闹的小戏文；一篇横扫新画、新戏、新书、新时装的爽利评论；还有一段生猛的俄国写实主义的译文——那是编辑沾林道的光：林道替他翻检留在他那里的外文期刊淘出来的；林道本人是维克多·雨果那一派的浪漫主义者，可他说陀思妥耶夫斯基这个片段在其同类里是好的。那首诗是一首社交诗，回望了一下更简朴、更健全的日子。
-富尔克森对这一期得意极了；可他又说它太好了——从哪个角度看都太好。封面太好，纸张太好；还有毛边那一招——既绕开了不切边的非议，又保住了它的美感——他为之发抖，又为之欢庆，当它是天才的绝笔。那是比顿最后关头拿出来的折中方案，其时，切边的俗气和不切边的受冷落，这难题仿佛除了一死再无出路。富尔克森说，他至今还在比顿脚下跪着爬，感激涕零，虽然他也犯嘀咕、也有疑问；他宣称比顿是自巴兰的驴以来最受神启的蠢驴。“咱们当然全是蠢驴，”他半道歉半对马奇说，“可谁也蠢不到比顿这个份上。”他说，这东西的雅致装饰要是不当场要了它的命，它的文学品质也会补上最后一刀。头一期给人的新鲜印象里，这一层兴许被放过；可绝不能再犯。他央告马奇保证绝不再犯；说他们唯一的指望，就是立刻把整个格调降下来。给读者的东西数量太多已经够糟，再白饶这样的质量，简直就是倾家荡产；必须刹住。
+老人颤巍巍坐下去，他注意到那动作同自己父亲的一个样；还注意到他长得很像克里斯汀。德赖富斯把双手颤巍巍拢在角质手杖头上，形容枯槁得颇为威严，黑眼睛四围着黑眼圈，下巴两侧的肌肉都塌了。软边的宽檐帽忘了摘；比顿起了一股冲动，想照他此刻这副坐相画下来。
+德赖富斯忽然从起初陷落的那阵凄惶里挣起来。「年轻人，」他开口，「我这一趟没准儿是办傻事来了。」这个开头比顿相当中意。
+可它也使他有点窘，他斜睨一眼，说：「我不明白您的意思。」
+「我看你明白，」德赖富斯平静地答。「是我支使那女人那么跟你说话的。可要是她说话的方式有什么不对，或者你觉得她没权利盘问你，倒像是我们疑心你什么下作事，我要你讲出来。」
+比顿不响，老人接着说。
+「我不大通世故，也不装通。我只要跟大家两不相亏。可我这辈子也犯过错——」他停住，那张脸像被什么剧烈的身体疼痛拧着，比顿抵抗不住它的悲苦。「能免的话，我不想再错了。我不敢说你接着上门就一定没道理；要是有道理，我要你说出来。别怕，我保准往好处接。我不想占谁的便宜，也不求你多说一个字。」
+比顿发现，这个羞辱过他的人如今自取其辱，并不像他想象过的那样甜。他知道这局面的来路：那是疼爱孩子的效力；她用了怎样不客气的手段叫他明白——他爱她胜过自己的意志，他要她幸福的心强过他的骄傲——手段不打紧；要紧的是他如今到底被带到给这爱作证的地步。德赖富斯今日这一步由何而生的那一团黑暗纠葛，比顿无从尽知；其中最黑的那一截，埋在老人心里的秘密里，一条永世咬啮的虫。
 
 ===Original===
 
-These were the expressions of his intimate moods; every front that he presented to the public wore a glow of lofty, of devout exultation. His pride in the number gushed out in fresh bursts of rhetoric to every one whom he could get to talk with him about it. He worked the personal kindliness of the press to the utmost. He did not mind making himself ridiculous or becoming a joke in the good cause, as he called it. He joined in the applause when a humorist at the club feigned to drop dead from his chair at Fulkerson’s introduction of the topic, and he went on talking that first number into the surviving spectators. He stood treat upon all occasions, and he lunched attachés of the press at all hours. He especially befriended the correspondents of the newspapers of other cities, for, as he explained to March, those fellows could give him any amount of advertising simply as literary gossip. Many of the fellows were ladies who could not be so summarily asked out to lunch, but Fulkerson’s ingenuity was equal to every exigency, and he contrived somehow to make each of these feel that she had been possessed of exclusive information. There was a moment when March conjectured a willingness in Fulkerson to work Mrs. March into the advertising department, by means of a tea to these ladies and their friends which she should administer in his apartment, but he did not encourage Fulkerson to be explicit, and the moment passed. Afterward, when he told his wife about it, he was astonished to find that she would not have minded doing it for Fulkerson, and he experienced another proof of the bluntness of the feminine instincts in some directions, and of the personal favor which Fulkerson seemed to enjoy with the whole sex. This alone was enough to account for the willingness of these correspondents to write about the first number, but March accused him of sending it to their addresses with boxes of Jacqueminot roses and Huyler candy.
-Fulkerson let him enjoy his joke. He said that he would do that or anything else for the good cause, short of marrying the whole circle of female correspondents.
-March was inclined to hope that if the first number had been made too good for the country at large, the more enlightened taste of metropolitan journalism would invite a compensating favor for it in New York. But first Fulkerson and then the event proved him wrong.
+What was apparent to another was that he was broken by the sorrow that had fallen upon him, and it was this that Beaton respected and pitied in his impulse to be frank and kind in his answer.
+“No, I had no right to keep coming to your house in the way I did, unless﻿—unless I meant more than I ever said.” Beaton added: “I don’t say that what you did was usual﻿—in this country, at any rate; but I can’t say you were wrong. Since you speak to me about the matter, it’s only fair to myself to say that a good deal goes on in life without much thinking of consequences. That’s the way I excuse myself.”
+“And you say Mrs. Mandel done right?” asked Dryfoos, as if he wished simply to be assured of a point of etiquette.
+“Yes, she did right. I’ve nothing to complain of.”
+“That’s all I wanted to know,” said Dryfoos; but apparently he had not finished, and he did not go, though the silence that Beaton now kept gave him a chance to do so. He began a series of questions which had no relation to the matter in hand, though they were strictly personal to Beaton. “What countryman are you?” he asked, after a moment.
+“What countryman?” Beaton frowned back at him.
+“Yes, are you an American by birth?”
+“Yes; I was born in Syracuse.”
+“Protestant?”
+“My father is a Scotch Seceder.”
+“What business is your father in?”
+Beaton faltered and blushed; then he answered: “He’s in the monument business, as he calls it. He’s a tombstone cutter.” Now that he was launched, Beaton saw no reason for not declaring, “My father’s always been a poor man, and worked with his own hands for his living.” He had too slight esteem socially for Dryfoos to conceal a fact from him that he might have wished to blink with others.
+“Well, that’s right,” said Dryfoos. “I used to farm it myself. I’ve got a good pile of money together, now. At first it didn’t come easy; but now it’s got started it pours in and *pours* in; it seems like there was no end to it. I’ve got well on to three million; but it couldn’t keep me from losin’ my son. It can’t buy me back a minute of his life; not all the money in the world can do it!”
+He grieved this out as if to himself rather than to Beaton, who scarcely ventured to say, “I know﻿—I am very sorry﻿—”
+“How did you come,” Dryfoos interrupted, “to take up paintin’?”
+“Well, I don’t know,” said Beaton, a little scornfully. “You don’t take a thing of that kind up, I fancy.
 
 ===Chinese===
 
-这些是他私下的心绪；他对公众摆出的每一副面孔，都放着一层高远的、虔诚的欢腾的光。他对这一期的得意，见人就喷，逢着肯同他谈的，一套一套的新词滔滔而出。他把报界那点人情使到了极限。他不惜为了那桩好事——他这么叫它——把自己弄成笑柄。俱乐部里一位幽默作家一听他起这个话头，装作当场从椅子上倒毙，众人鼓掌，他也跟着鼓；接着又向劫余的看客继续推销他的创刊号。他逮着机会就请客，一天到晚请报馆里的人吃饭。他特别结交外埠报纸的访员；他向马奇解释：那帮家伙单凭文坛闲话，就能白送他多少广告。访员里有许多是女士，不好这么直截了当地请出去吃饭；可富尔克森的巧思应付得了任何急难，他总有法子叫其中每一位都觉得，自己独享了内幕。有一阵，马奇猜富尔克森有意把马奇太太也拉进广告部——在她公寓里给那些女士及其朋友们办一场茶会，由她主持；他没接这个茲，那一阵就过去了。后来他把这事告诉妻子，吃惊地发现她为了富尔克森倒不忌讳；他又一次领教了女性本能某些方向的迟钝，也领教了富尔克森在全体女性那里似乎都受的那份宠。光凭这一条，就尽够解释那些访员为什么肯写创刊号了；可马奇还指控他往人家地址寄创刊号时，捎带着成盒的雅克米诺玫瑰和惠勒糖果。
-富尔克森由他享受这个玩笑。他说，为了那桩好事，他什么都肯干，只除把全体女访员挨个娶过来。
-马奇原想指望：即便创刊号对全国来说太好，纽约都会报界更开明的趣味，也会替它在这里讨回一分补偿的好评。可先是由富尔克森、随后是由事实，证明他想错了。
+旁人看得见的只是：丧痛把他压垮了；比顿此刻想说坦诚厚道话的冲动里，敬的、怜的正是这一点。
+「不，像我当时那样不断上门，我没有权利——除非——除非我的用意比我说出口的多。」比顿又添道：「我不说您办的事合常例——至少在这个国家；可我不能说您错了。您既然提起这件事，为我自己公平起见，也得说一句：人生里有许多事，做的时候并不大想后果。我就是拿这个开脱我自己的。」
+「那么你说，曼德尔太太做得对？」德赖富斯问，像只想确认一条礼数。
+「对，她做得对。我没什么可抱怨的。」
+「我打听的就是这个，」德赖富斯说；可他显然没说完，也没走——比顿此刻的沉默正给他台阶。他开始一连串发问，同手头这事不相干，对比顿却句句私人。「你是哪国人的后代？」他隔了片刻问。
+「哪国人的后代？」比顿皱眉回瞪。
+「是啊，你是生来的美国人吗？」「是；生在雪城。」
+「新教徒？」「我父亲是苏格兰誓约派。」
+「你父亲做什么营生？」
+比顿结巴了一下，红了脸；随后答道：「他做『纪念碑行当』，按他的叫法。他是刻墓碑的。」话头既然开了，比顿索性亮到底：「我父亲一直是个穷人，亲手干活挣饭吃。」他社会上看德赖富斯太轻，一个对旁人也许想含糊的事实，对他不必遮掩。
+「嗯，这很好，」德赖富斯说。「我自己从前也种地。如今攒下好大一笔钱。起先来得不容易；可如今它一起了头，就往里灌、*往里灌*；好像没个头。我快有三百万了；可它留不住我的儿子。它买不回他一分钟的生命；天底下的钱捆到一块儿也办不到！」
+他这样悲叹着，像说给自己听多于说给比顿；比顿勉强敢说：「我知道——我很难过——」
+「你怎么，」德赖富斯打断他，「想起学画来的？」
+「嗯，说不上，」比顿说，带点轻蔑。「这一类的东西，我看不是『想起学』就学起来的。
 
 ===Original===
 
-In spite of the quality of the magazine, and in spite of the kindness which so many newspaper men felt for Fulkerson, the notices in the New York papers seemed grudging and provisional to the ardor of the editor. A merit in the work was acknowledged, and certain defects in it for which March had trembled were ignored; but the critics astonished him by selecting for censure points which he was either proud of or had never noticed; which being now brought to his notice he still could not feel were faults. He owned to Fulkerson that if they had said so-and-so against it, he could have agreed with them, but that to say thus and so was preposterous; and that if the advertising had not been adjusted with such generous recognition of the claims of the different papers, he should have known the counting-room was at the bottom of it. As it was, he could only attribute it to perversity or stupidity. It was certainly stupid to condemn a magazine novelty like *Every Other Week* for being novel; and to augur that if it failed, it would fail through its departure from the lines on which all the other prosperous magazines had been built, was in the last degree perverse, and it looked malicious. The fact that it was neither exactly a book nor a magazine ought to be for it and not against it, since it would invade no other field; it would prosper on no ground but its own.
+I always wanted to paint.”
+“Father try to stop you?”
+“No. It wouldn’t have been of any use. Why﻿—”
+“My son, he wanted to be a preacher, and I did stop *him*﻿—or I thought I did. But I reckon he was a preacher, all the same, every minute of his life. As you say, it ain’t any use to try to stop a thing like that. I reckon if a child has got any particular bent, it was given to it; and it’s goin’ against the grain, it’s goin’ against the law, to try to bend it some other way. There’s lots of good businessmen, Mr. Beaton, twenty of ’em to every good preacher?”
+“I imagine more than twenty,” said Beaton, amused and touched through his curiosity as to what the old man was driving at by the quaint simplicity of his speculations.
+“Father ever come to the city?”
+“No; he never has the time; and my mother’s an invalid.”
+“Oh! Brothers and sisters?”
+“Yes; we’re a large family.”
+“I lost two little fellers﻿—twins,” said Dryfoos, sadly. “But we hain’t ever had but just the five. Ever take portraits?”
+“Yes,” said Beaton, meeting this zigzag in the queries as seriously as the rest. “I don’t think I am good at it.”
+Dryfoos got to his feet. “I wish you’d paint a likeness of my son. You’ve seen him plenty of times. We won’t fight about the price, don’t you be afraid of that.”
+Beaton was astonished, and in a mistaken way he was disgusted. He saw that Dryfoos was trying to undo Mrs. Mandel’s work practically, and get him to come again to his house; that he now conceived of the offence given him as condoned, and wished to restore the former situation. He knew that he was attempting this for Christine’s sake, but he was not the man to imagine that Dryfoos was trying not only to tolerate him, but to like him; and, in fact, Dryfoos was not wholly conscious himself of this end. What they both understood was that Dryfoos was endeavoring to get at Beaton through Conrad’s memory; but with one this was its dedication to a purpose of self-sacrifice, and with the other a vulgar and shameless use of it.
+“I couldn’t do it,” said Beaton. “I couldn’t think of attempting it.”
+“Why not?” Dryfoos persisted. “We got some photographs of him; he didn’t like to sit very well; but his mother got him to; and you know how he looked.”
+“I couldn’t do it﻿—I couldn’t. I can’t even consider it. I’m very sorry. I would, if it were possible. But it isn’t possible.”
 
 ===Chinese===
 
-尽管杂志质地如此，尽管这么多报人对富尔克森怀着善意，纽约各报的评介，在这位编辑的热望看来，还是吝啬而留有余地。作品的长处算是认了；马奇为之后怕过的一些毛病，人家没有提；可批评家们挑出来训斥的地方叫他吃惊——那些地方要么是他的得意之笔，要么他压根没留意过；如今挑明了，他仍不觉得是毛病。他向富尔克森承认：他们若是指摘如此这般，他服；可他们竟指摘这样那样，荒唐；倘若广告不是照应了各家报纸的权利、安排得那么大方，他就要疑心是账房在背后作祟了。如今，他只能把它归为乖僻或愚蠢。指责《隔周刊》这样一份杂志的新尝试居然求新，当然是愚蠢；而预言它若失败、必败在偏离了一切兴旺杂志的老例上，则是乖僻到了极点，而且透着恶意。它不伦不类——既不算书又不算杂志——这个事实理应帮它而不是害它，因为它不侵占任何别人的地盘；它不靠自己的地盘发不了财。
+我一向就想画。」
+「父亲拦过你没有？」
+「没有。拦也没用。为什么——」
+「我儿子，他想当传道人，我倒真拦住*他*了——或者说，我以为拦住了。可我看他照样一辈子每一分钟都是个传道人。就像你说的，拦那种事没有用。我看一个孩子若有哪样特别的性向，那是天生带来的；逆着纹拧，逆着法掰，都叫反天。正经生意人有的是，比顿先生，二十个换一个好传道人？」
+「我看不止二十个，」比顿说，被老人这路古雅的简单琢磨逗乐了，又有些感动，同时又好奇他到底想引到哪儿。
+「父亲进城来过吗？」
+「没有；他从来抽不出空；我母亲又是久病。」
+「哦！兄弟姐妹呢？」
+「有；我们是个人口多的家。」
+「我折过两个小的——双胞胎，」德赖富斯凄然说。「可我们统共也就生过五个。你画人像吗？」
+「画，」比顿说，像接住其余的问题一样郑重地接住这个急转弯。「我看我不擅长。」
+德赖富斯站起来。「我想请你给我儿子画一幅像。你见他的回数多得很。价钱上咱们不会吵，你放心。」
+比顿吃了一惊，而且错着方向地生厌。他看出德赖富斯是想从实处抹掉曼德尔太太那一手，请他重新登门；看出他如今把给他的冒犯当作两清了，想恢复旧局面。他知道这是为克里斯汀；可他不是那种人，想得到德赖富斯不但在试着容忍他，还在试着喜欢他；其实德赖富斯自己也未必全然意识到这一层。两人都明白的是：德赖富斯正想法借康拉德的记忆接近比顿；只是在一方，这是把记忆献上作自我牺牲的祭；在另一方看来，却是对它的一场庸俗无耻的利用。
+「我办不到，」比顿说。「我连想都不能想。」
+「为什么？」德赖富斯追问。「我们有他几张照片；他不大爱坐下来让人照；可他母亲哄他照了；他的模样你是知道的。」
+「我办不到——办不到。我连考虑都不能考虑。很难抱歉。若是可能，我愿意。可它不可能。」
+
+===Original===
+
+“I reckon if you see the photographs once﻿—”
+“It isn’t that, Mr. Dryfoos. But I’m not in the way of that kind of thing anymore.”
+“I’d give any price you’ve a mind to name﻿—”
+“Oh, it isn’t the money!” cried Beaton, beginning to lose control of himself.
+The old man did not notice him. He sat with his head fallen forward, and his chin resting on his folded hands. Thinking of the portrait, he saw Conrad’s face before him, reproachful, astonished, but all gentle as it looked when Conrad caught his hand that day after he struck him; he heard him say, “Father!” and the sweat gathered on his forehead. “Oh, my God!” he groaned. “No; there ain’t anything I can do now.”
+Beaton did not know whether Dryfoos was speaking to him or not. He started toward him. “Are you ill?”
+“No, there ain’t anything the matter,” said the old man. “But I guess I’ll lay down on your settee a minute.” He tottered with Beaton’s help to the aesthetic couch covered with a tiger-skin, on which Beaton had once thought of painting a Cleopatra; but he could never get the right model. As the old man stretched himself out on it, pale and suffering, he did not look much like a Cleopatra, but Beaton was struck with his effectiveness, and the likeness between him and his daughter; she would make a very good Cleopatra in some ways. All the time, while these thoughts passed through his mind, he was afraid Dryfoos would die. The old man fetched his breath in gasps, which presently smoothed and lengthened into his normal breathing. Beaton got him a glass of wine, and after tasting it he sat up.
+“You’ve got to excuse me,” he said, getting back to his characteristic grimness with surprising suddenness, when once he began to recover himself. “I’ve been through a good deal lately; and sometimes it ketches me round the heart like a pain.”
+In his life of selfish immunity from grief, Beaton could not understand this experience that poignant sorrow brings; he said to himself that Dryfoos was going the way of angina pectoris; as he began shuffling off the tiger-skin he said: “Had you better get up? Wouldn’t you like me to call a doctor?”
+“I’m all right, young man.” Dryfoos took his hat and stick from him, but he made for the door so uncertainly that Beaton put his hand under his elbow and helped him out, and down the stairs, to his coupé.
+“Hadn’t you better let me drive home with you?” he asked.
+“What?”
+
+===Chinese===
+
+「我看你只要看一眼照片——」
+「不是那回事，德赖富斯先生。是我如今不走那一路数了。」
+「你开个数，多少我都给——」
+「哦，不是钱的事！」比顿喊起来，开始失态。
+老人没理会他。他垂着头坐着，下巴抵在交叠的手上。想着画像，康拉德的脸浮到他眼前：责备的，惊愕的，却一如那天他动手之后康拉德抓住他的手时的温顺；他听见他喊「爸爸！」，汗珠聚上他的额头。「哦，我的上帝！」他呻吟。「不；如今我什么也做不成了。」
+比顿不知德赖富斯是不是在对他说。他朝他走过去。「您不舒服？」
+「不，没什么，」老人说。「不过我想在你那张躺椅上靠一会儿。」他由比顿搀着，踉跄挪到那张盖着虎皮的美学卧榻上——比顿一度想在上面画一幅《埃及艳后》，只是从来寻不着对路的模特。老人直挺挺躺上去，苍白，苦楚，实在不大像埃及艳后；可比顿倒震了一下他的效果，还有他同女儿的相像：某些方面，她倒会是个绝好的埃及艳后。这些念头一路穿心的同时，他一路怕德赖富斯死过去。老人一口一口喘，渐渐匀了，长了，回到平常的呼吸。比顿给他弄来一杯葡萄酒，他呷了一口，坐起来。
+「你得担待，」他说，刚一缓过来，就惊人地突然恢复了那副本色的冷硬。「我近来经的事多了；有时它像疼一样，一下攥住我心口。」
+比顿一辈子自私地免于丧痛，不懂惨痛带来的这种经验；他心里说，德赖富斯这是往心绞痛那条道上走；他一面替他掀虎皮，一面说：「您起来好不好？要不要我去请医生？」
+「没事了，年轻人。」德赖富斯从他手里接过帽子和手杖，朝门口走得那样没准头，比顿只得托住他的肘弯，扶他出去，下楼梯，上了他的双座马车。
+「要不要我送您回家？」他问。
+「什么？」
+
+===Original===
+
+said Dryfoos, suspiciously.
+Beaton repeated his question.
+“I guess I’m able to go home alone,” said Dryfoos, in a surly tone, and he put his head out of the window and called up “Home!” to the driver, who immediately started off and left Beaton standing beside the curbstone.
+
+===Chinese===
+
+德赖富斯疑心地问。
+比顿把问题重说了一遍。
+「我看我一个人回得了家，」德赖富斯粗暴地说，把头探出车窗朝车夫喊了声「回家！」车立刻开动，把比顿掠在街沿石边站着。
 
 ### XIV / 十四
 ===Original===
 
-The more March thought of the injustice of the New York press (which had not, however, attacked the literary quality of the number) the more bitterly he resented it; and his wife’s indignation superheated his own. *Every Other Week* had become a very personal affair with the whole family; the children shared their parents’ disgust; Bella was outspoken in her denunciations of a venal press. Mrs. March saw nothing but ruin ahead, and began tacitly to plan a retreat to Boston, and an establishment retrenched to the basis of two thousand a year. She shed some secret tears in anticipation of the privations which this must involve; but when Fulkerson came to see March rather late the night of the publication day, she nobly told him that if the worst came to the worst she could only have the kindliest feeling toward him, and should not regard him as in the slightest degree responsible.
-“Oh, hold on, hold on!” he protested. “You don’t think we’ve made a failure, do you?”
-“Why, of course,” she faltered, while March remained gloomily silent.
-“Well, I guess we’ll wait for the official count, first. Even New York hasn’t gone against us, and I guess there’s a majority coming down to Harlem River that could sweep everything before it, anyway.”
-“What do you mean, Fulkerson?” March demanded, sternly.
-“Oh, nothing! Only, the News Company has *ordered* ten thousand now; and you know we had to give them the first twenty on commission.”
-“What *do* you mean?” March repeated; his wife held her breath.
-“I mean that the first number is a booming success already, and that it’s going to a hundred thousand before it stops. That unanimity and variety of censure in the morning papers, combined with the attractiveness of the thing itself, has cleared every stand in the city, and now if the favor of the country press doesn’t turn the tide against us, our fortune’s made.” The Marches remained dumb. “Why, look here! Didn’t I tell you those criticisms would be the making of us, when they first began to turn you blue this morning, March?”
-“He came home to lunch perfectly sick,” said Mrs. March; “and I wouldn’t let him go back again.”
-“Didn’t I *tell* you so?” Fulkerson persisted.
-March could not remember that he had, or that he had been anything but incoherently and hysterically jocose over the papers, but he said, “Yes, yes﻿—I think so.”
-“I knew it from the start,” said Fulkerson.
+Beaton wasted the rest of the day in the emotions and speculations which Dryfoos’s call inspired. It was not that they continuously occupied him, but they broke up the train of other thoughts, and spoiled him for work; a very little spoiled Beaton for work; he required just the right mood for work. He comprehended perfectly well that Dryfoos had made him that extraordinary embassy because he wished him to renew his visits, and he easily imagined the means that had brought him to this pass. From what he knew of that girl he did not envy her father his meeting with her when he must tell her his mission had failed. But had it failed? When Beaton came to ask himself this question, he could only perceive that he and Dryfoos had failed to find any ground of sympathy, and had parted in the same dislike with which they had met. But as to any other failure, it was certainly tacit, and it still rested with him to give it effect. He could go back to Dryfoos’s house, as freely as before, and it was clear that he was very much desired to come back. But if he went back it was also clear that he must go back with intentions more explicit than before, and now he had to ask himself just how much or how little he had meant by going there. His liking for Christine had certainly not increased, but the charm, on the other hand, of holding a leopardess in leash had not yet palled upon him. In his life of inconstancies, it was a pleasure to rest upon something fixed, and the man who had no control over himself liked logically enough to feel his control of someone else. The fact cannot otherwise be put in terms, and the attraction which Christine Dryfoos had for him, apart from this, escapes from all terms, as anything purely and merely passional must. He had seen from the first that she was a cat, and so far as youth forecasts such things, he felt that she would be a shrew. But he had a perverse sense of her beauty, and he knew a sort of life in which her power to molest him with her temper could be reduced to the smallest proportions, and even broken to pieces. Then the consciousness of her money entered. It was evident that the old man had mentioned his millions in the way of a hint to him of what he might reasonably expect if he would turn and be his son-in-law. Beaton did not put it to himself in those words; and in fact his cogitations were not in words at all.
 
 ===Chinese===
 
-马奇越想纽约报界的不公——虽说它并没有攻击这一期的文学质地——越憤憤；妻子的义憤又给他的加了温。《隔周刊》成了全家一件顶切身的事业；孩子们同父母一样作呕；贝拉对“贿赂的报界”骂不绝口。马奇太太眼前只见一片倾覆，暗暗盘算起撤回波士顿、把家计缩到一年两千的根基上。她为这难免的清苦预先洒了几滴眼泪；可发行日当晚，富尔克森较晚来看马奇时，她大度地对他说：真到了山穷水尽，她对他也只有顶好的情分，绝不认为他担一分干系。
-“哦，打住，打住！”他抗议。“你们不至于当咱们败了吧？”
-“呃，可不是，”她讪讪地说，马奇阴沉地不作声。
-“呃，我看得先等官方计票。连纽约也没有投咱们的反对票；我料从上城滚滚下来的多数，一路到哈莱姆河，横扫一切。”
-“你什么意思，富尔克森？”马奇厉声问。
-“哦，没什么！不过是新闻公司如今*订*了一万份；你们知道，头二十份我们是照例给他们代销的。”
-“你到底什么意思？”马奇追问；他妻子屏住了气。
-“我是说，创刊号已经轰响地成功了，不冲到十万份停不下来。晨报那众口一词、花样百出的训斥，加上这东西本身的招人，把全城的书摊清了个空；如今只要乡间报纸的偏爱不把潮头扭过去，咱们的家底就成了。”马奇夫妇哑然。“喍，你们瞧！今早那些批评刚把你们吓得发蓝，我就说过，它们正是咱们的造化，马奇，我说过没有？”
-“他回家午饭，恶心得吃不下，”马奇太太说；“我干脆没叫他再回办公室去。”
-“我*说过*这话没有？”富尔克森追问。
-马奇记不起他说过；只记得他对着报纸一派语无伦次的、歇斯底里的打趣；可他说：“是，是——我记得说过。”
-“我从头一天就知道，”富尔克森说。
+德赖富斯的来访激起的那一摊情绪和揣度，耗掉了比顿这一天的其余时光。倒不是它们一刻不停地占着他，而是它们把别的思路搅断，败了他的工；一丁点小事就能败了比顿的工；干活他非要那副正好的心境不可。他完全明白，德赖富斯向他派出这趟非凡的使节，为的是盼他恢复登门；引到这一步的那些法子，他也轻易想得出。就他对那位姑娘的了解，父亲不得不告诉她使命告吹时同她的那一会，他不羡慕。可当真告吹了吗？比顿问到自己这一层，只看得出一件事：他同德赖富斯没有寻到半点共通的地面，照旧带着见面时那份彼此厌恶分了手。至于别的什么吹不吹，那分明还是默认的，成不成仍在他手里。他可以像从前一样自由地回德赖富斯家去，而且明摆着，人家巴望他回去得很。可他若回去，也同样明摆着：他得揣着比从前更明白的用意回去；于是他不得不问自己，当初往那儿跑，究竟是多有意，还是多无意。他对克里斯汀的好感确乎没有加增；可另一方面，手里拴着一头母豹的那份魅力，他还没受用够。在他那无常的一生里，靠一样固定的东西歇歇脚是一桩享受；一个管不住自己的人，喜欢觉出自己管着另一个人，逻辑上也顺。事实再没有别的说法好讲；克里斯汀·德赖富斯此外对他还有的引力，则逃出一切说法之外——纯粹只凭血性的东西都这样。他打头一眼就看出她是只猫；而且就年轻人对这类事的预感所及，他觉得她会是个泼妇。可他对她的美存着一股拗劲的赏识；他也知道一种日子，在那里面，她拿脾气磨折他的本事可以缩到最小，甚至砸个粉碎。随后，她的钱的意识进来了。老头子显然是拿他那几百万当暗示提的：只要他肯回心转意做他女婿，合理可期的就是这些。比顿没有拿这话对自己说；事实上他的盘算根本不成话。
 
 ===Original===
 
-“The only other person who took those criticisms in the right spirit was Mother Dryfoos﻿—I’ve just been bolstering up the Dryfoos family. She had them read to her by Mrs. Mandel, and she understood them to be all the most flattering prophecies of success. Well, I didn’t read between the lines to that extent, quite; but I saw that they were going to help us, if there was anything in us, more than anything that could have been done. And there was something in us! I tell you, March, that seven-shooting self-cocking donkey of a Beaton has given us the greatest start! He’s caught on like a mouse. He’s made the thing awfully chic; it’s jimmy; there’s lots of dog about it. He’s managed that process so that the illustrations look as expensive as first-class woodcuts, and they’re cheaper than chromos. He’s put style into the whole thing.”
-“Oh yes,” said March, with eager meekness, “it’s Beaton that’s done it.”
-Fulkerson read jealousy of Beaton in Mrs. March’s face. “Beaton has given us the start because his work appeals to the eye. There’s no denying that the pictures have sold this first number; but I expect the literature of this first number to sell the pictures of the second. I’ve been reading it all over, nearly, since I found how the cat was jumping; I was anxious about it, and I tell you, old man, it’s *good*. Yes, sir! I was afraid maybe you had got it *too* good, with that Boston refinement of yours; but I reckon you haven’t. I’ll risk it. I don’t see how you got so much variety into so few things, and all of them palpitant, all of ’em on the keen jump with actuality.”
-The mixture of American slang with the jargon of European criticism in Fulkerson’s talk made March smile, but his wife did not seem to notice it in her exultation. “That is just what I say,” she broke in. “It’s perfectly wonderful. I never was anxious about it a moment, except, as you say, Mr. Fulkerson, I was afraid it might be too good.”
-They went on in an antiphony of praise till March said: “Really, I don’t see what’s left me but to strike for higher wages. I perceive that I’m indispensable.”
-“Why, old man, you’re coming in on the divvy, you know,” said Fulkerson.
-They both laughed, and when Fulkerson was gone, Mrs. March asked her husband what a divvy was.
-“It’s a chicken before it’s hatched.”
-“No! Truly?”
-He explained, and she began to spend the divvy.
-At Mrs.
+It was the play of cognitions, of sensations, formlessly tending to the effect which can only be very clumsily interpreted in language. But when he got to this point in them, Beaton rose to magnanimity and in a flash of dramatic reverie disposed of a part of Dryfoos’s riches in placing his father and mother, and his brothers and sisters, beyond all pecuniary anxiety forever. He had no shame, no scruple in this, for he had been a pensioner upon others ever since a Syracusan amateur of the arts had detected his talent and given him the money to go and study abroad. Beaton had always considered the money a loan, to be repaid out of his future success; but he now never dreamt of repaying it; as the man was rich, he had even a contempt for the notion of repaying him; but this did not prevent him from feeling very keenly the hardships he put his father to in borrowing money from him, though he never repaid his father, either. In this reverie he saw himself sacrificed in marriage with Christine Dryfoos, in a kind of admiring self-pity, and he was melted by the spectacle of the dignity with which he suffered all the lifelong trials ensuing from his unselfishness. The fancy that Alma Leighton came bitterly to regret him, contributed to soothe and flatter him, and he was not sure that Margaret. Vance did not suffer a like loss in him.
+There had been times when, as he believed, that beautiful girl’s high thoughts had tended toward him; there had been looks, gestures, even words, that had this effect to him, or that seemed to have had it; and Beaton saw that he might easily construe Mrs. Horn’s confidential appeal to him to get Margaret interested in art again as something by no means necessarily offensive, even though it had been made to him as to a master of illusion. If Mrs. Horn had to choose between him and the life of good works to which her niece was visibly abandoning herself, Beaton could not doubt which she would choose; the only question was how real the danger of a life of good works was.
+As he thought of these two girls, one so charming and the other so divine, it became indefinitely difficult to renounce them for Christine Dryfoos, with her sultry temper and her earthbound ideals.
 
 ===Chinese===
 
-“把那些批评往好处想的，拢共还有一位，就是德赖富斯老太太——我刚从德赖富斯家给他们打完气。她叫曼德尔夫人念给她听，全听成了最美妙的成功的预言。呃，我倒没有逐字逐句读出那么深一层；可我看出来，只要咱们肚里有货，它们比什么法子都帮得上咱们。咱们肚里也真有货！我告诉你，马奇，比顿那头七响连发、自动击发的蠢驴，给咱们开了个大彩头！他像只耗子似的咬住不放。他把这东西弄得帅极了；时兴；派头十足。他把那套工艺调弄得，插图瞧着有头等木刻的贵气，成本却比彩色石印画还贱。他把格调灌进了整个一摊。”
-“哦是，”马奇热切而谦卑地说，“全是比顿的功劳。”
-富尔克森从马奇太太脸上读出了对这顿的酸意。“比顿给咱们开了彩头，因为他的活计对的是眼睛。没法否认，卖掉这一期的是画；可我指望这一期的文字去卖下一期的画。打看出风向后，我差不多从头到尾读了一遍；先前我还攝着汗；我告诉你，老伙计，它*好*。是，先生！我还怕你那点波士顿的精致把它弄得太好；如今看没有。我敢保。你哪来的本事，这么几篇东西装进这么多花样，篇篇跳着脉，篇篇踩着现实的鼓点。”
-富尔克森嘴里美式俚语拌着欧式批评的行话，叫马奇直笑；他妻子在得意里浑然不觉。“我正就是这么说的，”她插进来。“妙极了。我一刻也不担心，只一条——富尔克森先生，同您说的一样——我怕它太好。”
-两人一唱一和夸下去，夸得马奇说：“这么说，留给我的只剩要求加薪了。我看明白自己不可缺少了。”
-“喍，老伙计，你是要入伙分红的，你知道，”富尔克森说。
-两人都笑了；富尔克森走后，马奇太太问她丈夫，分红是什么。
-“是没孵出来的小鸡。”
-“不会吧！真的？”
-他解释了；她当即把这只小鸡花掉了。
-在莱顿
+那是些认识与感觉的戏，无形无状地朝一个效果淌去——那效果只能用语言极笨拙地转译。可盘算到这一步，比顿昂然起了恢宏之念，一阵戏剧性的白日梦里，他把德赖富斯的一部分家财拨出来，把他父母、他兄弟姐妹，永远安顿在金钱的忧惧之外。他于此毫无羞愧、毫无顾忌：自从雪城一位艺术的业余爱好者发现了他的天分、出钱送他出国深造以来，他一直吃旁人的资助。比顿向来把那笔钱当借款，预备日后从成功里偿还；可如今他连梦也梦不到还；那人既有钱，他甚至鄙薄还钱的念头；但这并不妨碍他敏锐地体会他向父亲借钱给父亲添的难处——尽管父亲的钱他也从不还。这场白日梦里，他看见自己以身相殉，同克里斯汀·德赖富斯结了婚，带着一种自我怜赏；他一生一世因无私而生的种种试炼，他都那样尊严地受着，这光景把他自己都感动了。阿尔玛·莱顿幡然悔恨、痛失良人的幻想，又添了一份安抚和得意；玛格丽特·万斯是否也在为他受着同样的损失，他说不准。
+从前有过那样的时辰，他相信那位美丽姑娘的高情曾向他倾过；有过那样的眼色、手势，甚至言语，对他起过这个效果，或者像是起过；比顿明白，霍恩太太私下恳求他引玛格丽特重新爱上艺术一事，他尽可以解说成绝非冒犯，哪怕那恳求是对着一位幻术大师发出的。倘若霍恩太太必须在他同她侄女显然正献身的善功生涯之间挑一个，比顿毫不怀疑她挑哪个；唯一的问题是，善功生涯的危险究竟有多真。
+想着这两个姑娘，一个这样迷人，一个这样圣洁，为克里斯汀·德赖富斯——连同她的火性子和她的接地气的理想——舍弃她们，就变得无限地难了。
 
 ===Original===
 
-Leighton’s Fulkerson gave Alma all the honor of the success; he told her mother that the girl’s design for the cover had sold every number, and Mrs. Leighton believed him.
-“Well, Ah think *Ah* maght have *some* of the glory,” Miss Woodburn pouted. “Where am *Ah* comin’ in?”
-“You’re coming in on the cover of the next number,” said Fulkerson. “We’re going to have your face there; Miss Leighton’s going to sketch it in.” He said this reckless of the fact that he had already shown them the design of the second number, which was Beaton’s weird bit of gas-country landscape.
-“Ah don’t see why *you* don’t wrahte the fiction for your magazine, Mr. Fulkerson,” said the girl.
-This served to remind Fulkerson of something. He turned to her father. “I’ll tell you what, Colonel Woodburn, I want Mr. March to see some chapters of that book of yours. I’ve been talking to him about it.”
-“I do not think it would add to the popularity of your periodical, sir,” said the Colonel, with a stately pleasure in being asked. “My views of a civilization based upon responsible slavery would hardly be acceptable to your commercialized society.”
-“Well, not as a practical thing, of course,” Fulkerson admitted. “But as something retrospective, speculative, I believe it would make a hit. There’s so much going on now about social questions; I guess people would like to read it.”
-“I do not know that my work is intended to amuse people,” said the Colonel, with some state.
-“Mah goodness! Ah only wish it *was*, then,” said his daughter; and she added: “Yes, Mr. Fulkerson, the Colonel will be very glad to submit po’tions of his woak to yo’ edito’. We want to have some of the honaw. Perhaps we can say we helped to stop yo’ magazine, if we didn’t help to stawt it.”
-They all laughed at her boldness, and Fulkerson said: “It’ll take a good deal more than that to stop *Every Other Week*. The Colonel’s whole book couldn’t do it.” Then he looked unhappy, for Colonel Woodburn did not seem to enjoy his reassuring words; but Miss Woodburn came to his rescue. “You maght illustrate it with the po’trait of the awthor’s daughtaw, if it’s too late for the covah.”
-“Going to have *that* in every number, Miss Woodburn!” he cried.
-“Oh, mah goodness!” she said, with mock humility.
-Alma sat looking at her piquant head, black, unconsciously outlined against the lamp, as she sat working by the table.
+Life had been so flattering to Beaton hitherto that he could not believe them both finally indifferent; and if they were not indifferent, perhaps he did not wish either of them to be very definite. What he really longed for was their sympathy; for a man who is able to walk round quite ruthlessly on the feelings of others often has very tender feelings of his own, easily lacerated, and eagerly responsive to the caresses of compassion. In this frame Beaton determined to go that afternoon, though it was not Mrs. Horn’s day, and call upon her in the hope of possibly seeing Miss Vance alone. As he continued in it, he took this for a sign and actually went. It did not fall out at once as he wished, but he got Mrs. Horn to talking again about her niece, and Mrs. Horn again regretted that nothing could be done by the fine arts to reclaim Margaret from good works.
+“Is she at home? Will you let me see her?” asked Beaton, with something of the scientific interest of a physician inquiring for a patient whose symptoms have been rehearsed to him. He had not asked for her before.
+“Yes, certainly,” said Mrs. Horn, and she went herself to call Margaret, and she did not return with her. The girl entered with the gentle grace peculiar to her; and Beaton, bent as he was on his own consolation, could not help being struck with the spiritual exaltation of her look. At sight of her, the vague hope he had never quite relinquished, that they might be something more than aesthetic friends, died in his heart. She wore black, as she often did; but in spite of its fashion her dress received a nun-like effect from the pensive absence of her face. “Decidedly,” thought Beaton, “she is far gone in good works.”
+But he rose, all the same, to meet her on the old level, and he began at once to talk to her of the subject he had been discussing with her aunt. He said frankly that they both felt she had unjustifiably turned her back upon possibilities which she ought not to neglect.
+“You know very well,” she answered, “that I couldn’t do anything in that way worth the time I should waste on it. Don’t talk of it, please. I suppose my aunt has been asking you to say this, but it’s no use. I’m sorry it’s no use, she wishes it so much; but I’m not sorry otherwise. You can find the pleasure at least of doing good work in it; but I couldn’t find anything in it but a barren amusement. Mr.
 
 ===Chinese===
 
-太太家，富尔克森把成功的功劳全给了阿尔玛；他告诉她母亲，姑娘的封面设计卖掉了每一份；莱顿太太信了。
-“呃，我想*我*总该沾点光，”伍德伯恩小姐擬起嘴。“我的份儿在哪儿呢？”
-“下一期的封面上就有你，”富尔克森说。“我们要把你的脸印在那儿；莱顿小姐给你画。”他说这话全不顾他已经给她们看过第二期的设计——比顿那幅煤气乡风景的怪诞小品。
-“我不明白，富尔克森先生，您干吗不亲自给您那份杂志写小说，”姑娘说。
-这倒提醒了富尔克森一件事。他转向她父亲。“我跟您说，伍德伯恩上校，我想叫马奇先生看看您那本书的几章。我同他提过。”
-“我不认为那会为您刊物的销路添彩，先生，”上校说，被邀请的得意里带着庄严。“我那套以责任制奴隶制为基础的文明观，贵社会的商业化风气怕是很难领受。”
-“呃，作为实用的东西当然不行，”富尔克森认了。“可作为怀旧的、思辨的东西，我信它能打响。如今社会问题闹得这么凶；人们乐意读的。”
-“我不敢说我的著作是为娱人而作的，”上校摆出几分气派。
-“我的天！我倒巴不得它是呢，”他女儿说；又添道：“是，富尔克森先生，上校一定乐意把他的大作选几部分送给贵编辑。我们也想沾一份光。杂志要是我们没帮着办起来，兴许还能说是我们帮着办倒的呢。”
-众人都笑她的胆大；富尔克森说：“要办倒《隔周刊》，这点分量可差得远。上校整本书都办不倒。”说完他神情一黯——伍德伯恩上校似乎并不领受他这宽慰；亏得伍德伯恩小姐来解围：“要是封面来不及，可以用作者的女儿的肖像做插图嘛。”
-“每期都登*这个*吗，伍德伯恩小姐！”他叫道。
-“哦，我的天哪！”她说，带着夸张的谦逊。
-阿尔玛坐在桌边做活，那颗黑黑的头无意间衬在灯前；她望着她那副俏皮的头像侧影。
+生活一向待比顿这样谄媚，他不能相信她们两个竟都最终无动于衷；而她们若未无动于衷，也许他也不愿她们哪个太明确。他真正渴的是她们的同情；一个能把旁人的感情毫不留情踩在脚下走来走去的人，自己往往有很娇嫩的感情，一碰就破，一见怜惜的抚慰就急忙相应。怀着这副心肠，比顿决计当天下午就去——虽不是霍恩太太的会客日——登门拜她，指望能碰上单独见万斯小姐。这念头一存续，他拿它当了征兆，当真去了。事情没有立刻如他的愿，可他引得霍恩太太又谈起侄女，霍恩太太又叹息：美术拿什么也救不回玛格丽特了，她一头扎进善功里。
+“她在家吗？能让我见见她？”比顿问，带着几分医生问诊的科学兴味——病人的症状已向他预演过了。他从前没求见过她。
+“当然，”霍恩太太说，亲自去唤玛格丽特，也没有一同回来。姑娘带着她特有的温婉进来；比顿虽一心在自己的慰藉上，也不由不被她眉宇间那超凡的升腾震住。一看见她，他心里那份从没全然撒手的渺茫希望——他们或许不止是美学上的朋友——死了。她穿黑衣，她常穿；可任凭那衣裳的时新，配上她那张出神忘我的脸，透出一股修女的效果。“决然，”比顿想，“她善功入骨了。”
+可他还是站起来，照旧日的地平线迎她，立刻同她谈起了方才同她姑母谈的题目。他坦白说，他们两个都觉得，她把不该忽视的可能性背过身去，是说不通的。
+“你很清楚，”她答，“走那条路我成不了任何值得我赔上工夫的东西。请别提它了。我猜是姑母求你来说这话的；没有用。没有用我很抱歉，她盼得那样切；可我不为别的抱歉。你们至少能在里面找到做好工作的快乐；可我除了贫瘠的消遣，什么也找不着。韦特莫尔先
 
 ===Original===
 
-“Just keep still a moment!”
-She got her sketch-block and pencils, and began to draw; Fulkerson tilted himself forward and looked over her shoulder; he smiled outwardly; inwardly he was divided between admiration of Miss Woodburn’s arch beauty and appreciation of the skill which reproduced it; at the same time he was trying to remember whether March had authorized him to go so far as to ask for a sight of Colonel Woodburn’s manuscript. He felt that he had trenched upon March’s province, and he framed one apology to the editor for bringing him the manuscript, and another to the author for bringing it back.
-“Most Ah hold raght still like it was a photograph?” asked Miss Woodburn. “Can Ah toak?”
-“Talk all you want,” said Alma, squinting her eyes. “And you needn’t be either adamantine, nor yet﻿—wooden.”
-“Oh, ho’ very good of you! Well, if Ah can toak﻿—go on, Mr. Fulkerson!”
-“Me talk? I can’t breathe till this thing is done!” sighed Fulkerson; at that point of his mental drama the Colonel was behaving rustily about the return of his manuscript, and he felt that he was looking his last on Miss Woodburn’s profile.
-“Is she getting it raght?” asked the girl.
-“I don’t know which is which,” said Fulkerson.
-“Oh, Ah hope *Ah* shall! Ah don’t want to go round feelin’ like a sheet of papah half the time.”
-“You could rattle on, just the same,” suggested Alma.
-“Oh, now! Jost listen to that, Mr. Fulkerson. Do you call that any way to toak to people?”
-“You might know which you were by the color,” Fulkerson began, and then he broke off from the personal consideration with a business inspiration, and smacked himself on the knee, “We could *print* it in color!”
-Mrs. Leighton gathered up her sewing and held it with both hands in her lap, while she came round, and looked critically at the sketch and the model over her glasses. “It’s very good, Alma,” she said.
-Colonel Woodburn remained restively on his side of the table. “Of course, Mr. Fulkerson, you were jesting, sir, when you spoke of printing a sketch of my daughter.”
-“Why, I don’t know﻿—If you object﻿—”
-“I do, sir﻿—decidedly,” said the Colonel.
-“Then that settles it, of course﻿—I only meant﻿—”
-“Indeed it doesn’t!” cried the girl. “Who’s to know who it’s from? Ah’m jost set on havin’ it printed! Ah’m going to appear as the head of Slavery﻿—in opposition to the head of Liberty.”
+Wetmore is right; for me, it’s like enjoying an opera, or a ball.”
+“That’s one of Wetmore’s phrases. He’d sacrifice anything to them.”
+She put aside the whole subject with a look. “You were not at Mr. Dryfoos’s the other day. Have you seen them, any of them, lately?”
+“I haven’t been there for some time, no,” said Beaton, evasively. But he thought if he was to get on to anything, he had better be candid. “Mr. Dryfoos was at my studio this morning. He’s got a queer notion. He wants me to paint his son’s portrait.”
+She started. “And will you﻿—”
+“No, I couldn’t do such a thing. It isn’t in my way. I told him so. His son had a beautiful face﻿—an antique profile; a sort of early Christian type; but I’m too much of a pagan for that sort of thing.”
+“Yes.”
+“Yes,” Beaton continued, not quite liking her assent after he had invited it. He had his pride in being a pagan, a Greek, but it failed him in her presence, now; and he wished that she had protested he was none. “He was a singular creature; a kind of survival; an exile in our time and place. I don’t know: we don’t quite expect a saint to be rustic; but with all his goodness Conrad Dryfoos was a country person. If he were not dying for a cause you could imagine him milking.” Beaton intended a contempt that came from the bitterness of having himself once milked the family cow.
+His contempt did not reach Miss Vance. “He died for a cause,” she said. “The holiest.”
+“Of labor?”
+“Of peace. He was there to persuade the strikers to be quiet and go home.”
+“I haven’t been quite sure,” said Beaton. “But in any case he had no business there. The police were on hand to do the persuading.”
+“I can’t let you talk so!” cried the girl. “It’s shocking! Oh, I know it’s the way people talk, and the worst is that in the sight of the world it’s the right way. But the blessing on the peacemakers is not for the policemen with their clubs.”
+Beaton saw that she was nervous; he made his reflection that she was altogether too far gone in good works for the fine arts to reach her; he began to think how he could turn her primitive Christianity to the account of his modern heathenism. He had no deeper design than to get flattered back into his own favor far enough to find courage for some sort of decisive step. In his heart he was trying to will whether he should or should not go back to Dryfoos’s house.
 
 ===Chinese===
 
-“稍停一停，别动！”
-她取来画夹和铅笔，动笔；富尔克森俯身探看，外带微笑，内里两下分神：一半叹赏伍德伯恩小姐那份娇俏的美，一半赏识复现它的那手功夫；同时还在使劲回想，马奇到底授权他问到哪一步——问到求见伍德伯恩上校的手稿没有。他觉得自己僭了马奇的职分，预先打好两份道歉的腹稿：一份给编辑，为送去手稿道歉；一份给作者，为送还手稿道歉。
-“我得像照相那样纹丝不动吗？”伍德伯恩小姐问。“能说话不？”
-“想说说多少，”阿尔玛眯着眼说。“你也用不着铁板一块，也用不着——木头一块。”
-“哦，好刻薄！行，只要能说——您接着讲，富尔克森先生！”
-“我讲？这画没完我气都不敢出！”富尔克森叹道；在他心里那出戏的这个当口，上校正为退还手稿的事闹别扭，他觉得自己在看伍德伯恩小姐侧影的最后一眼。
-“她画得对不对？”姑娘问。
-“我分不清哪是哪，”富尔克森说。
-“哦，我巴不得*我*分得清！我可不想半个钟头老顶着一张纸片满街走。”
-“你照样可以唧唧喳喳，”阿尔玛提了一句。
-“哦，听听！富尔克森先生，这算对人的话吗？”
-“凭颜色就认得出哪个是哪个嘛，”富尔克森刚起了个头，忽然撇下这层人事，商业的灵感一来，一拍膝盖：“咱们可以*套色印*！”
-莱顿太太收起针线，两手捧着搁在膝上，绕过来看；她隔着眼镜把画和模特挑剔地打量一番。“画得很好，阿尔玛，”她说。
-伍德伯恩上校在桌子那头不安地守着。“方才说印我女儿的画像，富尔克森先生，您自然是说笑，先生。”
-“呃，我说不好——您要是反对——”
-“我反对，先生——断然反对，”上校说。
-“那就此作罢，自然——我不过是——”
-“作罢才不呢！”姑娘叫起来。“谁知道画的是谁？我就是要印！我要以‘奴隶制的头像’露面——跟‘自由的头像’打对台。”
+生说得对；于我，那就像赏一出歌剧、一场舞会。”
+“那是韦特莫尔的话头之一。为了话头他什么都肯牺牲。”
+她一个眼色把整个题目拨开。“前几天你不在德赖富斯先生家。他们家里人，你近来见过谁吗？”
+“有些日子没去了，没，”比顿含糊道。可他想，要谈出个名堂，还是坦白些好。“今早德赖富斯先生到过我画室。他有个怪主意。他要我给他儿子画像。”
+她一怔。“那你会——”
+“不，这样的事我做不来。不在我路数上。我这么告诉他了。他儿子有一张很美的脸——一副古典的侧影；一种早期基督徒的类型；可干那一套，我异教得太深。”
+“是啊。”
+“是啊，”比顿接着说，她这一应，他请都请来了，却又不痛快。他对自己是个异教徒、一个希腊人，自有得意；可当着她的面，这份得意此刻失了灵；他倒盼着她抗议说他不是。“他是个奇异的人；一种孑遗；一个放逐在我们时代和地方之外的人。我说不好：我们不大想到圣徒会带土气；可康拉德·德赖富斯纵然一身的好，到底是个乡下人。若不是为着一桩事业死，你准能想象他在挤奶。”比顿存心轻蔑——那轻蔑出自刻毒：他自己就挤过家里的奶牛。
+他的轻蔑够不到万斯小姐。“他是为一桩事业死的，”她说。“最神圣的事业。”
+“劳工？”
+“和平。他在那儿是要劝罢工的人安静，回家去。”
+“我一直拿不准，”比顿说。“可无论如何，他没有权利在那儿。警察在场，正是管劝的。”
+“我不能容你这样讲！”姑娘喊道。“太可怕了！哦，我知道人们都这么讲；最糟的是，在世人眼里这么讲还是对的。可是给缔造和平者的祝福，不属于拿着警棍的警察。”
+比顿看她动了情；他暗自断言，她善功入骨，美术够不着她了；他开始琢磨，怎样把她这路原始基督教，记到他那现代异教的账上。他没有更深的设计，只想受一场奉承，回到对自己的好感里，好鼓起胆子走某一步决断。他心里正试着定夺：回不回德赖富斯家去。
 
 ===Original===
 
-“There’ll be a revolution inside of forty-eight hours, and we’ll have the Colonel’s system going wherever a copy of *Every Other Week* circulates,” said Fulkerson.
-“This sketch belongs to me,” Alma interposed. “I’m not going to let it be printed.”
-“Oh, mah goodness!” said Miss Woodburn, laughing good-humoredly. “That’s becose you were brought up to hate slavery.”
-“I should like Mr. Beaton to see it,” said Mrs. Leighton, in a sort of absent tone. She added, to Fulkerson: “I rather expected he might be in tonight.”
-“Well, if he comes we’ll leave it to Beaton,” Fulkerson said, with relief in the solution, and an anxious glance at the Colonel, across the table, to see how he took that form of the joke. Miss Woodburn intercepted his glance and laughed, and Fulkerson laughed, too, but rather forlornly.
-Alma set her lips primly and turned her head first on one side and then on the other to look at the sketch. “I don’t think we’ll leave it to Mr. Beaton, even if he comes.”
-“We left the other design for the cover to Beaton,” Fulkerson insinuated. “I guess you needn’t be afraid of him.”
-“Is it a question of my being afraid?” Alma asked; she seemed coolly intent on her drawing.
-“Miss Leighton thinks he ought to be afraid of her,” Miss Woodburn explained.
-“It’s a question of *his* courage, then?” said Alma.
-“Well, I don’t think there are many young ladies that Beaton’s afraid of,” said Fulkerson, giving himself the respite of this purely random remark, while he interrogated the faces of Mrs. Leighton and Colonel Woodburn for some light upon the tendency of their daughters’ words.
-He was not helped by Mrs. Leighton’s saying, with a certain anxiety, “I don’t know what you mean, Mr. Fulkerson.”
-“Well, you’re as much in the dark as I am myself, then,” said Fulkerson. “I suppose I meant that Beaton is rather﻿—a﻿—favorite, you know. The women like him.”
-Mrs. Leighton sighed, and Colonel Woodburn rose and left the room.
+It could not be from the caprice that had formerly taken him; it must be from a definite purpose; again he realized this. “Of course; you are right,” he said. “I wish I could have answered that old man differently. I fancy he was bound up in his son, though he quarrelled with him, and crossed him. But I couldn’t do it; it wasn’t possible.” He said to himself that if she said “No,” now, he would be ruled by her agreement with him; and if she disagreed with him, he would be ruled still by the chance, and would go no more to the Dryfooses’. He found himself embarrassed to the point of blushing when she said nothing, and left him, as it were, on his own hands. “I should like to have given him that comfort; I fancy he hasn’t much comfort in life; but there seems no comfort in me.” He dropped his head in a fit attitude for compassion; but she poured no pity upon it.
+“There is no comfort for us in ourselves,” she said. “It’s hard to get outside; but there’s only despair within. When we think we have done something for others, by some great effort, we find it’s all for our own vanity.”
+“Yes,” said Beaton. “If I could paint pictures for righteousness’ sake, I should have been glad to do Conrad Dryfoos for his father. I felt sorry for him. Did the rest seem very much broken up? You saw them all?”
+“Not all. Miss Dryfoos was ill, her sister said. It’s hard to tell how much people suffer. His mother seemed bewildered. The younger sister is a simple creature; she looks like him; I think she must have something of his spirit.”
+“Not much spirit of any kind, I imagine,” said Beaton. “But she’s amiably material. Did they say Miss Dryfoos was seriously ill?”
+“No. I supposed she might be prostrated by her brother’s death.”
+“Does she seem that kind of person to you, Miss Vance?” asked Beaton.
+“I don’t know. I haven’t tried to see so much of them as I might, the past winter. I was not sure about her when I met her; I’ve never seen much of people, except in my own set, and the﻿—very poor. I have been afraid I didn’t understand her. She may have a kind of pride that would not let her do herself justice.”
+Beaton felt the unconscious dislike in the endeavor of praise. “Then she seems to you like a person whose life﻿—its trials, its chances﻿—would make more of than she is now?”
+“I didn’t say that.
 
 ===Chinese===
 
-“不出四十八钟头就是一场革命，凡是《隔周刊》卖到的地方，上校的制度就开花，”富尔克森说。
-“这张画是我的，”阿尔玛插话。“我不许它印。”
-“哦，我的天哪！”伍德伯恩小姐好脾气地笑。“那是因为你从小叫人教得恨奴隶制。”
-“我倒愿意比顿先生看看它，”莱顿太太说，心不在焉的口气。她朝富尔克森补了一句：“我还当他今晚会来呢。”
-“呃，他要来了，咱们就交给比顿裁决，”富尔克森说，为这个解法松了口气，又隔着桌子不安地瞟了上校一眼，看他怎么受这个形式的玩笑。伍德伯恩小姐截住他这一眼，笑起来；富尔克森也笑，笑得挺凄惶。
-阿尔玛抿紧嘴唇，头歪到这边又歪到那边看她的画。“我看就算他来，也不交比顿先生裁决。”
-“上一个封面设计咱们可是交给比顿了，”富尔克森话里有话。“我看你用不着怕他。”
-“这同我怕不怕有关系吗？”阿尔玛问；她冷冷地专心画着。
-“莱顿小姐的意思是，该他怕她，”伍德伯恩小姐解释。
-“那就是同*他的*胆子有关系了？”阿尔玛说。
-“呃，比顿害怕的年轻小姐，我看没有几位，”富尔克森说，拿这句纯系乱放的话给自己缓一口气，一面盘问莱顿太太和伍德伯恩上校的脸色，想从中寻出两位小姐话头的走向。
-莱顿太太一句“我不明白您的意思，富尔克森先生”带着几分焦急，并没有帮上他。
-“呃，那您同我一样摸黑喽，”富尔克森说。“我大概是说，比顿这个人挺招人疼的，你知道。女人们喜欢他。”
-莱顿太太叹了口气；伍德伯恩上校起身出了屋。
+不能再凭从前带走他的那种任性回去了；必须凭一个明确的目的；这一层他又意识到了。“当然；你说得对，”他说。“但愿我能换个回答给那老人。我料想他是把心拴在儿子身上的，尽管同儿子吵，作儿子的对。可我办不到；不可能。”他对自己说，她此刻若说“不”，他就听她的，同她一致；她若同他不一致，他也还是听这份机遇的，从此不再登德赖富斯家的门。她什么也不说，等于把他掠在他自己手里，他窘得几乎红脸。“我本想给他那一点安慰；我料想他生活里没有多少安慰；可我身上像是没有安慰。”他垂下头，一副正好领受怜悯的姿势；她却一滴怜悯也没有浇下来。
+“我们自己身上没有安慰，”她说。“走到自身外头很难；可里头只有绝望。我们自以为花了大力气替旁人做了什么，回头发现全是为了自己的虚荣。”
+“是，”比顿说。“我若能为义而画，我是乐意替他父亲画康拉德·德赖富斯的。我怜他。其余的人像是很垮了？你全见到了？”
+“没有全见。德赖富斯小姐病了，她妹妹说。人受多少苦，难说。他母亲像是懵了。妹妹是个简单的人；长得像他；我想她身上必有几分他的精神。”
+“什么精神我也看不多，”比顿说。“不过她随和地实际。她们说德赖富斯小姐病重？”
+“没说。我猜她是叫弟弟的死压垮了。”
+“她像是那一种人吗，万斯小姐？”比顿问。
+“说不上。这一冬我没像本可以的那样多接近他们。初见她时我拿不准她；除了自己圈子里的人和——很穷的人，我见的人世不多。我一直怕我不了解她。她也许有一种骄傲，不肯为自己辩白。”
+比顿觉出这份夸奖的努力里不自觉的厌意。“那么在你看来，她像一个人，她的生活——它的磨难、它的机遇——会把她造就得比她如今的样儿更多？”
+“我没有那样说。”
+
+===Original===
+
+I can’t judge of her at all; but where we don’t know, don’t you think we ought to imagine the best?”
+“Oh yes,” said Beaton. “I didn’t know but what I once said of them might have prejudiced you against them. I have accused myself of it.” He always took a tone of conscientiousness, of self-censure, in talking with Miss Vance; he could not help it.
+“Oh no. And I never allowed myself to form any judgment of her. She is very pretty, don’t you think, in a kind of way?”
+“Very.”
+“She has a beautiful brunette coloring: that floury white and the delicate pink in it. Her eyes are beautiful.”
+“She’s graceful, too,” said Beaton. “I’ve tried her in color; but I didn’t make it out.”
+“I’ve wondered sometimes,” said Miss Vance, “whether that elusive quality you find in some people you try to paint doesn’t characterize them all through. Miss Dryfoos might be ever so much finer and better than we would find out in the society way that seems the only way.”
+“Perhaps,” said Beaton, gloomily; and he went away profoundly discouraged by this last analysis of Christine’s character. The angelic imperviousness of Miss Vance to properties of which his own wickedness was so keenly aware in Christine might have made him laugh, if it had not been such a serious affair with him. As it was, he smiled to think how very differently Alma Leighton would have judged her from Miss Vance’s premises. He liked that clear vision of Alma’s even when it pierced his own disguises. Yes, that was the light he had let die out, and it might have shone upon his path through life. Beaton never felt so poignantly the disadvantage of having on any given occasion been wanting to his own interests through his self-love as in this. He had no one to blame but himself for what had happened, but he blamed Alma for what might happen in the future because she shut out the way of retrieval and return. When he thought of the attitude she had taken toward him, it seemed incredible, and he was always longing to give her a final chance to reverse her final judgment. It appeared to him that the time had come for this now, if ever.
+
+===Chinese===
+
+“我全然评不了她；可是在我们不知道的地方，你不觉得我们该往最好处想吗？”
+“哦，是，”比顿说。“我不知道我从前说他们的什么话，会不会叫你对他们存了偏见。我为此自责过。”同万斯小姐说话，他总拿一副良知、自责的调子；不由自主。
+“哦，不会。我也从不容自己对她们下什么断语。她很美，你不觉得吗，就她那一路？”
+“很美。”
+“她有那种深色皮肤里最美的成色：那种粉白，里头透着娇嫩的粉。她的眼睛美。”
+“她还有风致，”比顿说。“我试过用色彩画她；没画成。”
+“我有时纳闷，”万斯小姐说，“你在有些人身上捉不住的那个品质，会不会贯通他们整个人。德赖富斯小姐也许比我们用社交这条路数——那仿佛是唯一的路数——所能探明的，精美得多、良善得多。”
+“也许吧，”比顿阴郁地说；对克里斯汀性情的这最后一番剖析，叫他深深泄气地走了。万斯小姐对那些品质的天使般的无感——他自己那点邪气在克里斯汀身上感得那样锐——本可以叫他发笑，若不是这于他是一桩严肃的事。此刻他倒是笑了，笑阿尔玛·莱顿若从万斯小姐的前出发，会得出多么不同的评判。他喜欢阿尔玛那副清明，哪怕它刺穿他自己的伪装。是的，那就是他任其熄灭的光，它本可以照他一生的路。比顿从没有这样痛切地感到过这层亏欠：任哪个场合，一任自尊误了自己的利益。事到如今，怪不着旁人，只能怪他自己；可他把将来可能出的岔子怪在阿尔玛头上，因为是她封了挽回和回头的那条路。一想起她对他摆下的那副态度，便觉得难以置信；他总在渴望给她最后一个机会，推翻她那最后的判决。此刻，在他看来，时机到了——倘若有时机的话。
 
 ### XV / 十五
 ===Original===
 
-In the silence that followed, Fulkerson looked from one lady to the other with dismay. “I seem to have put my foot in it, somehow,” he suggested, and Miss Woodburn gave a cry of laughter.
-“Poo’ Mr. Fulkerson! *Poo’* Mr. Fulkerson! Papa thoat you wanted him to go.”
-“Wanted him to go?” repeated Fulkerson.
-“We always mention Mr. Beaton when we want to get rid of papa.”
-“Well, it seems to me that I *have* noticed that he didn’t take much interest in Beaton, as a general topic. But I don’t know that I ever saw it drive him out of the room before!”
-“Well, he isn’t always so bad,” said Miss Woodburn. “But it was a case of hate at first sight, and it seems to be growin’ on papa.”
-“Well, I can understand that,” said Fulkerson. “The impulse to destroy Beaton is something that everybody has to struggle against at the start.”
-“I must say, Mr. Fulkerson,” said Mrs. Leighton, in the tremor through which she nerved herself to differ openly with anyone she liked, “I never had to struggle with anything of the kind, in regard to Mr. Beaton. He has always been most respectful and﻿—and﻿—considerate, with *me*, whatever he has been with others.”
-“Well, of course, Mrs. Leighton!” Fulkerson came back in a soothing tone. “But you see you’re the rule that proves the exception. I was speaking of the way *men* felt about Beaton. It’s different with ladies; I just said so.”
-“Is it always different?” Alma asked, lifting her head and her hand from her drawing, and staring at it absently.
-Fulkerson pushed both his hands through his whiskers. “Look here! Look here!” he said. “Won’t somebody start some other subject? We haven’t had the weather up yet, have we? Or the opera? What is the matter with a few remarks about politics?”
-“Why, Ah thoat you lahked to toak about the staff of yo’ magazine,” said Miss Woodburn.
-“Oh, I do!” said Fulkerson. “But not always about the same member of it. He gets monotonous, when he doesn’t get complicated. I’ve just come round from the Marches’,” he added, to Mrs. Leighton.
-“I suppose they’ve got thoroughly settled in their apartment by this time.” Mrs. Leighton said something like this whenever the Marches were mentioned. At the bottom of her heart she had not forgiven them for not taking her rooms; she had liked their looks so much; and she was always hoping that they were uncomfortable or dissatisfied; she could not help wanting them punished a little.
+While we are still young we feel a kind of pride, a sort of fierce pleasure, in any important experience, such as we have read of or heard of in the lives of others, no matter how painful. It was this pride, this pleasure, which Beaton now felt in realizing that the toils of fate were about him, that between him and a future of which Christine Dryfoos must be the genius there was nothing but the will, the mood, the fancy of a girl who had not given him the hope that either could ever again be in his favor. He had nothing to trust to, in fact, but his knowledge that he had once had them all; she did not deny that; but neither did she conceal that he had flung away his power over them, and she had told him that they never could be his again. A man knows that he can love and wholly cease to love, not once merely, but several times; he recognizes the fact in regard to himself, both theoretically and practically; but in regard to women he cherishes the superstition of the romances that love is once for all, and forever. It was because Beaton would not believe that Alma Leighton, being a woman, could put him out of her heart after suffering him to steal into it, that he now hoped anything from her, and she had been so explicit when they last spoke of that affair that he did not hope much. He said to himself that he was going to cast himself on her mercy, to take whatever chance of life, love, and work there was in her having the smallest pity on him. If she would have none, then there was but one thing he could do: marry Christine and go abroad. He did not see how he could bring this alternative to bear upon Alma; even if she knew what he would do in case of a final rejection, he had grounds for fearing she would not care; but he brought it to bear upon himself, and it nerved him to a desperate courage. He could hardly wait for evening to come, before he went to see her; when it came, it seemed to have come too soon. He had wrought himself thoroughly into the conviction that he was in earnest, and that everything depended upon her answer to him, but it was not till he found himself in her presence, and alone with her, that he realized the truth of his conviction.
 
 ===Chinese===
 
-随之而来的沉默里，富尔克森从一位太太脸上望到另一位太太脸上，一脸惊惶。“我像是踩了雷，”他试探着说；伍德伯恩小姐迸出一声大笑。
-“可怜的富尔克森先生！*可怜的*富尔克森先生！爸爸当您是要他走。”
-“要他走？”富尔克森重复。
-“我们想让爸爸走开的时候，就提比顿先生。”
-“呃，我好像也*注意*到，比顿这个总议题他不大感兴趣。可我从没见过这一招把他赶出房门！”
-“呃，他也不总是这么糟，”伍德伯恩小姐说。“可那是一桩一见就恨，看来越恨越深。”
-“呃，这我能懂，”富尔克森说。“‘想弄死比顿’这股冲动，起头人人都要挣扎着克制。”
-“我可得说，富尔克森先生，”莱顿太太说，声音发颤——她就靠这颤给自己壮胆，好公开顶撞一位她喜欢的人——“对比顿先生，我从来不用克制这一类的什么。他对我一向顶尊重、顶——顶体谅，不论他对别人怎样。”
-“那当然，莱顿太太！”富尔克森赶紧安抚。“可您瞧，您这条正是证明例外的常例。我说的是*男人*们对比顿的看法。对女士们不一样；我刚说过。”
-“总不一样吗？”阿尔玛抬起头、抬起画笔，怔怔地望着画问。
-富尔克森两只手插进络腮胡里。“别这样！别这样！”他说。“谁换个别的话头好不好？天气还没谈过呢，是不是？还有歌剧？聊几句政治如何？”
-“咦，我还当您最爱谈贵刊的同人呢，”伍德伯恩小姐说。
-“哦，爱谈！”富尔克森说。“可不能老谈同一位。他呀，不闹复杂就闹单调。我刚从马奇家过来，”他向莱顿太太添了一句。
-“想必这会儿他们在公寓里彻底安顿好了吧。”每逢提到马奇夫妇，莱顿太太总来这么一句。她心底始终没原谅他们没租她的房间；她太喜欢他们那副仪表了；她总盼着他们住得别扭、住得不如意；她忍不住想叫他们受一点小惩罚。
+年轻的时候，任何一桩重大阅历——我们在旁人的生平里读到过、听说过的那一种，无论多痛——都叫我们起一种骄傲，一种近乎凶狠的快乐。此刻比顿感到的正是这份骄傲、这份快乐：他意识到命运的罗网正罩着自己，在他同一个以克里斯汀·德赖富斯为守护神的未来之间，只隔着一个姑娘的意志、心境和兴致——而这姑娘不曾给过他半点指望，说那三样里无论哪样还会再向着他。事实上，他能信托的只有一条知识：他曾经三样全有过；这一点她不否认；可她也不掩饰，他把对它们的权柄亲手扔了，而且她告诉过他，它们永不会再归他。男人知道，自己能够爱，也能够爱尽，不止一回，是好几回；对己他理论上实践上都认这个账；对女人，他却抱着罗曼司的迷信，认定爱是一锤子买卖，一爱永爱。正因为比顿不肯相信阿尔玛·莱顿身为女人，会在容他潜进心扉之后，又把他撵出去，他此刻才对她存着指望；而上回两人谈起那桩事，她话说得那样决绝，他其实指望得很少。他对自己说，他要把自己抛到她的慈悲上，她若还有一星半点的怜他，那里面有什么生机、爱情和工作的机会，他就拿什么。她若全然没有，那他只剩一件事可做：娶克里斯汀，出国。他看不出怎样拿这个备选去撜阿尔玛；即便她知道他遭最终拒绝后会怎么做，他也有理由怕她根本不在乎；可他拿它撜动了自己，它给他撑出一股亡命的勇气。他几乎等不得天黑就要去见她；天黑了，又像来得太快。他把自己彻底铸进了这个确信：他是认真的，一切全系于她的回答；可直到他发觉自己到了她面前、单独同她在一起，他才明白这确信是真的。
 
 ===Original===
 
-“Well, yes; as much as they ever will be,” Fulkerson answered. “The Boston style is pretty different, you know; and the Marches are old-fashioned folks, and I reckon they never went in much for bric-a-brac. They’ve put away nine or ten barrels of dragon candlesticks, but they keep finding new ones.”
-“Their landlady has just joined our class,” said Alma. “Isn’t her name Green? She happened to see my copy of *Every Other Week*, and said she knew the editor; and told me.”
-“Well, it’s a little world,” said Fulkerson. “You seem to be touching elbows with everybody. Just think of your having had our head translator for a model.”
-“Ah think that your whole publication revolves aroand the Leighton family,” said Miss Woodburn.
-“That’s pretty much so,” Fulkerson admitted. “Anyhow, the publisher seems disposed to do so.”
-“Are you the publisher? I thought it was Mr. Dryfoos,” said Alma.
-“It is.”
+Then the influences of her grace, her gayety, her arch beauty, above all, her good sense, penetrated his soul like a subtle intoxication, and he said to himself that he was right; he could not live without her; these attributes of hers were what he needed to win him, to cheer him, to charm him, to guide him. He longed so to please her, to ingratiate himself with her, that he attempted to be light like her in his talk, but lapsed into abysmal absences and gloomy recesses of introspection.
+“What are you laughing at?” he asked, suddenly starting from one of these.
+“What you are thinking of.”
+“It’s nothing to laugh at. Do you know what I’m thinking of?”
+“Don’t tell, if it’s dreadful.”
+“Oh, I dare say you wouldn’t think it’s dreadful,” he said, with bitterness. “It’s simply the case of a man who has made a fool of himself and sees no help of retrieval in himself.”
+“Can anyone else help a man unmake a fool of himself?” she asked, with a smile.
+“Yes. In a case like this.”
+“Dear me! This is very interesting.”
+She did not ask him what the case was, but he was launched now, and he pressed on. “I am the man who has made a fool of himself﻿—”
 “Oh!”
-The tone and the word gave Fulkerson a discomfort which he promptly confessed. “Missed again.”
-The girls laughed, and he regained something of his lost spirits, and smiled upon their gayety, which lasted beyond any apparent reason for it.
-Miss Woodburn asked, “And is Mr. Dryfoos senio’ anything like *ouah* Mr. Dryfoos?”
-“Not the least.”
-“But he’s jost as exemplary?”
-“Yes; in his way.”
-“Well, Ah wish Ah could see all those pinks of puffection togethah, once.”
-“Why, look here! I’ve been thinking I’d celebrate a little, when the old gentleman gets back. Have a little supper﻿—something of that kind. How would you like to let me have your parlors for it, Mrs. Leighton? You ladies could stand on the stairs, and have a peep at us, in the bunch.”
-“Oh, mah! What a privilege! And will Miss Alma be there, with the othah contributors? Ah shall jost expah of envy!”
-“She won’t be there in person,” said Fulkerson, “but she’ll be represented by the head of the art department.”
-“Mah goodness! And who’ll the head of the publishing department represent?”
-“He can represent you,” said Alma.
-“Well, Ah want to be represented, someho’.”
-“We’ll have the banquet the night before you appear on the cover of our fourth number,” said Fulkerson.
-“Ah thoat that was doubly fo’bidden,” said Miss Woodburn. “By the stern parent and the envious awtust.”
-“We’ll get Beaton to get round them, somehow. I guess we can trust him to manage that.”
-Mrs. Leighton sighed her resentment of the implication.
+“And you can help me out if you will. Alma, I wish you could see me as I really am.”
+“Do you, Mr. Beaton? Perhaps I do.”
+“No; you don’t. You formulated me in a certain way, and you won’t allow for the change that takes place in everyone. *You* have changed; why shouldn’t I?”
+“Has this to do with your having made a fool of yourself?”
+“Yes.”
+“Oh! Then I don’t see how you have changed.”
+She laughed, and he too, ruefully. “You’re cruel. Not but what I deserve your mockery. But the change was not from the capacity of making a fool of myself. I suppose I shall always do that more or less﻿—unless you help me. Alma! Why can’t you have a little compassion? You know that I must always love you.”
+“Nothing makes me doubt that like your saying it, Mr. Beaton. But now you’ve broken your word﻿—”
+“You are to blame for that. You knew I couldn’t keep it!”
+“Yes, I’m to blame. I was wrong to let you come﻿—after that. And so I forgive you for speaking to me in that way again. But it’s perfectly impossible and perfectly useless for *me* to hear you anymore on that subject; and so﻿—goodbye!”
+She rose, and he perforce with her. “And do you mean it?” he asked. “Forever?”
+“Forever. This is truly the last time I will ever see you if I can help it.
 
 ===Chinese===
 
-“呃，是；多稳也就这么稳了，”富尔克森答。“波士顿的格调大不一样，您知道；马奇夫妇是老派人，谅来从来不大弄这些脆货。龙形烛台他们收了九十来桶，可总还有新冒出来的。”
-“他们的房东太太刚加入了我们班，”阿尔玛说。“她不是姓格林吗？她碰巧看见我那份《隔周刊》，说她认识编辑；就说了。”
-“呃，世界真小，”富尔克森说。“你们仿佛同人人都胳膊碰胳膊。想想吧，你们拿我们的首席翻译当过模特。”
-“我看你们整个这份刊物，就是围着莱顿家转的，”伍德伯恩小姐说。
-“差不多正是，”富尔克森认了。“反正发行人像是打算这么转。”
-“您是发行人？我还当是德赖富斯先生呢，”阿尔玛说。
-“是他。”
+于是她的风致、她的欢快、她那顽皮的美，尤其是她的明白事理，像一剂幽微的醉意渗进他的魂灵；他对自己说，他对了：没有她他活不成；她的这些品质正是他需要的——赢得他、宽慰他、迷住他、引领他。他那样想讨她欢心、讨她的好，谈吐间也学她的轻快，却一次次跌进深不见底的心不在焉和阴郁的自省洞穴。
+“你笑什么？”他从其中一次里猛然惊起，问。
+“笑你想的事。”
+“没什么可笑的。你知道我在想什么吗？”
+“要是可怕就别说。”
+“哦，我敢说你不会觉得可怕，”他刻毒地说。“不过是一个男人把自己弄成了傻子，又在自己身上看不见半条挽回的路。”
+“旁人能帮他把傻卸下来吗？”她含笑问。
+“能。这样的一桩就能。”
+“哎呀！这可有意思了。”
+她没有问他是哪一桩，可他已经开了闸，索性冲下去。“我便是那个把自己弄成傻子的男人——”
 “哦！”
-这一声“哦”叫富尔克森好不自在，他索性认了账：“又猜岔了。”
-姑娘们笑了；他找回几分丢掉的兴致，笑吟吟看着她们的欢腾——欢腾得没了明显的缘故还在欢腾。
-伍德伯恩小姐问：“那么老德赖富斯先生，同*咱们那位*德赖富斯先生像不像？”
-“一点也不像。”
-“可也一样地堪为楷模？”
-“是；各有各的路数。”
-“呃，我真想把这些十全的宝贝凑到一块儿，看一回。”
-“喍，我说！我正盘算着，等老先生回来，小小地庆祝一番。办一顿小小的晚宴——那一类。把客厅借我用用如何，莱顿太太？你们几位女士可以站在楼梯上看我们，成堆地看。”
-“哦，天哪！多大的体面！阿尔玛小姐也去吗，同其他撰稿人一起？我要羡慕死了！”
-“她本人不去，”富尔克森说，“但美术部主任将代表她出席。”
-“我的天！那么出版部主任代表谁呢？”
-“他可以代表你呀，”阿尔玛说。
-“呃，反正总得有人代表我。”
-“宴会就定在您上我们第四期封面的前夜，”富尔克森说。
-“我还当这事双重地犯禁呢，”伍德伯恩小姐说。“严父一道禁，妒忌的艺术家一道禁。”
-“我们叫比顿去绕开他们。这一层包在他身上，我信得过。”
-莱顿太太叹出一口气，叹的是这话里含的委屈。
+“你肯的话，能把我捞出来。阿尔玛，我但愿你能看看真实的我。”
+“是吗，比顿先生？说不定我看的就是。”
+“不；你看的不是。你按某个格式给我定了型，又不肯容许人人身上都会发生的变化。*你*就变了；我凭什么不能？”
+“这同你把自己弄成傻有什么相干？”
+“相干。”
+“哦！那我看不出你怎么变了。”
+她笑了，他也苦笑。“你狠。倒不是我配不上你的讥笑。可变的不是我犯傻的本事。这一条我大约永远要去犯——除非你帮我。阿尔玛！你为什么就不能有半点慈悲？你知道我必定永远爱你。”
+“再没有比你说出这句话，更叫我不信这一条的了，比顿先生。不过你如今是失了言——”
+“那得怪你。你早知道我守不住！”
+“对，怪我。我错了，不该让你来——在那以后。所以我饶你这回再那样同我说话。可要*我*再听你谈这个题目，是万万不能、也万万无用；所以——再见！”
+她站起来，他只得随着起。“你是当真？”他问。“永远？”
+“永远。但凡我拦得住，这真是最后一回见你。
 
 ===Original===
 
-“I always feel that Mr. Beaton doesn’t do himself justice,” she began.
-Fulkerson could not forego the chance of a joke. “Well, maybe he would rather temper justice with mercy in a case like his.” This made both the younger ladies laugh. “I judge this is my chance to get off with my life,” he added, and he rose as he spoke. “Mrs. Leighton, I am about the only man of my sex who doesn’t thirst for Beaton’s blood most of the time. But I know him and I don’t. He’s more kinds of a good fellow than people generally understand. He doesn’t wear his heart upon his sleeve﻿—not his ulster sleeve, anyway. You can always count me on your side when it’s a question of finding Beaton not guilty if he’ll leave the State.”
-Alma set her drawing against the wall, in rising to say goodnight to Fulkerson. He bent over on his stick to look at it. “Well, it’s beautiful,” he sighed, with unconscious sincerity.
-Alma made him a courtesy of mock modesty. “Thanks to Miss Woodburn!”
-“Oh no! All she had to do was simply to stay put.”
-“Don’t you think Ah might have improved it if Ah had looked better?” the girl asked, gravely.
-“Oh, you *couldn’t*!” said Fulkerson, and he went off triumphant in their applause and their cries of “Which? which?”
-Mrs. Leighton sank deep into an accusing gloom when at last she found herself alone with her daughter. “I don’t know what you are thinking about, Alma Leighton. If you don’t like Mr. Beaton﻿—”
-“I don’t.”
-“You don’t? You know better than that. You know that you did care for him.”
-“Oh! that’s a very different thing. That’s a thing that can be got over.”
-“Got over!” repeated Mrs. Leighton, aghast.
-“Of course, it can! Don’t be romantic, mamma. People get over dozens of such fancies. They even marry for love two or three times.”
-“Never!” cried her mother, doing her best to feel shocked; and at last looking it.
-Her looking it had no effect upon Alma. “You can easily get over caring for people; but you can’t get over liking them﻿—if you like them because they are sweet and good. That’s what lasts. I was a simple goose, and he imposed upon me because he was a sophisticated goose. Now the case is reversed.”
-“He *does* care for you, now. You can see it. Why do you encourage him to come here?”
-“I don’t,” said Alma. “I will tell him to keep away if you like. But whether he comes or goes, it will be the same.”
-“Not to him, Alma! He is in love with you!”
+Oh, I feel sorry enough for you!” she said, with a glance at his face. “I do believe you are in earnest. But it’s too late now. Don’t let us talk about it anymore! But we shall, if we meet, and so﻿—”
+“And so goodbye! Well, I’ve nothing more to say, and I might as well say that. I think you’ve been very good to me. It seems to me as if you had been﻿—shall I say it?﻿—trying to give me a chance. Is that so?”
+She dropped her eyes and did not answer.
+“You found it was no use! Well, I thank you for trying. It’s curious to think that I once had your trust, your regard, and now I haven’t it. You don’t mind my remembering that I had? It’ll be some little consolation, and I believe it will be some help. I know I can’t retrieve the past now. It *is* too late. It seems too preposterous﻿—perfectly lurid﻿—that I could have been going to tell you what a tangle I’d got myself in, and to ask you to help untangle me. I must choke in the infernal coil, but I’d like to have the sweetness of your pity in it﻿—whatever it is.”
+She put out her hand. “Whatever it is, I do pity you; I said that.”
+“Thank you.” He kissed the hand she gave him and went.
+He had gone on some such terms before; was it now for the last time? She believed it was. She felt in herself a satiety, a fatigue, in which his good looks, his invented airs and poses, his real trouble, were all alike repulsive. She did not acquit herself of the wrong of having let him think she might yet have liked him as she once did; but she had been honestly willing to see whether she could. It had mystified her to find that when they first met in New York, after their summer in St. Barnaby, she cared nothing for him; she had expected to punish him for his neglect, and then fancy him as before, but she did not. More and more she saw him selfish and mean, weak-willed, narrow-minded, and hard-hearted; and aimless, with all his talent. She admired his talent in proportion as she learned more of artists, and perceived how uncommon it was; but she said to herself that if she were going to devote herself to art, she would do it at firsthand. She was perfectly serene and happy in her final rejection of Beaton; he had worn out not only her fancy, but her sympathy, too.
 
 ===Chinese===
 
-“我总觉得比顿先生委屈了他自己，”她开了腔。
-富尔克森不肯放过开玩笑的机会。“呃，他那种案子，他兴许宁可贵手从宽。”这句叫两位年轻小姐都笑了。“我看这会儿是我全身而退的机会，”他添道，说着站起身。“莱顿太太，我大概是同性里唯一不常渴着喝比顿的血的人。可我懂他，又不懂他。他是个比一般人以为的更多种的好人。他不把心戴在袖子上——至少不戴在粗大衣袖上。只要案子能办成‘放逐出境、宣告无罪’，找人说情，随时算我一个。”
-阿尔玛起身送富尔克森晚安，把画靠墙放好。他拄着手杖俯身去看。“喍，美极了，”他叹道，一派不自觉的真诚。
-阿尔玛朝他行了个装模作样的屈膝礼。“多亏伍德伯恩小姐！”
-“哪里！她只消坐稳不动就成。”
-“您不觉得，我要是长得再俊些，还能画得更好些吗？”姑娘一本正经地问。
-“哦，那可*不行*！”富尔克森说；他在她们的喝彩和“哪句？哪句？”的追问里得胜而去。
-末了莱顿太太总算同女儿单独在一起，沉进一股兴师问罪的阴郁。“我不知道你怎么想的，阿尔玛·莱顿。你要是不喜欢比顿先生——”
-“我不喜欢。”
-“不喜欢？你比谁都清楚。你知道你是动过心的。”
-“哦！那是另一码事。那种事过得去。”
-“过得去！”莱顿太太倒抽一口气。
-“当然过得去！别浪漫了，妈。这种痴念头，人们一生过得去几十桩。为爱情结婚都有两三回呢。”
-“不许胡说！”她母亲喊，竭力装出惊骇；末了也真装出了几分。
-装出的惊骇对阿尔玛毫无效力。“动心容易过去；喜欢可过不去——如果你喜欢一个人是因为他甜、他好。那才留得住。我当初是只呆鹅，他骗了我，因为他是只老于世故的鹅。如今案子倒过来了。”
-“他*如今*是在乎你的。看得出来。那你干吗总由着他上这儿来？”
-“我没有由着，”阿尔玛说。“您乐意，我就叫他别来。可他来不来，结果一个样。”
-“对他可不是一个样，阿尔玛！他爱着你！”
+哦，我为你难过得很呢！”她瞥一眼他的脸，说。“我信你是认真的。可如今太迟了。咱们别再谈它了！可一见面就免不了谈；所以——”
+“所以再见！嗯，我也没有别的可说，不如就这么说。我觉得你一直待我很好。我像是觉得，你一直在——我可以说吗？——试给我一个机会。是那样吗？”
+她垂下眼，没有答。
+“你发现没有用！嗯，谢谢你试过。想想也怪：我从前有过你的信任、你的看重，如今没有了。你不见怪我记着曾经有过吧？那也算一点小小的安慰，我想也会有一点用处。我知道如今挽不回过去了。*确实*太迟了。我本打算告诉你我把自己缠进了怎样一团乱麻，还要求你帮我解开——现在想来荒唐透顶，阴惨透顶。我只有在那条地狱的盘索里窒息；可我愿意里头带一点你怜惜的甜——不管它是什么。”
+她伸出手。“不管它是什么，我确实怜你；这话我说过了。”
+“谢谢你。”他吻了她递来的手，走了。
+从前他也照这样的条款走过；这回可是最后一回了吗？她相信是。她心里起了一种殹足，一种倦怠：他的俊脸、他编造的身段姿势、他真实的苦恼，在其中一样地叫她生厌。她并不开脱自己那份错处——容他以为她也许还像从前那样喜欢过他；可她当时也真是诚心诚意，想看看还能不能。夏天在圣巴纳比过完，两人初在纽约重逢，她发觉自己对他毫不动心，这把她自己也弄糊涂了；她原打算先罚一罚他的冷落，再照旧恋上他，却没有。她越来越看清他自私、小气、意志薄弱、心地窄狭、心肠硬；纵有一身天分，又全无目标。她越是多识得些艺术家，越觉出他天分之难得，便越钦佩这天分；可她对自己说，她若要献身艺术，就亲手去献。她最终回绝比顿，心安而快乐；他磨尽的不仅是她的恋慕，连她的同情也磨尽了。
 
 ===Original===
 
-“He has never said so.”
-“And you would really let him say so, when you intend to refuse him?”
-“I can’t very well refuse him till he *does* say so.”
-This was undeniable. Mrs. Leighton could only demand, in an awful tone, “May I ask *why*﻿—if you cared for him; and I know you care for him still﻿—you will refuse him?”
-Alma laughed. “Because﻿—because I’m wedded to my Art, and I’m not going to commit bigamy, whatever I do.”
-“Alma!”
-“Well, then, because I don’t *like* him﻿—that is, I don’t believe in him, and don’t trust him. He’s fascinating, but he’s false and he’s fickle. He can’t help it, I dare say.”
-“And you are perfectly hard. Is it possible that you were actually pleased to have Mr. Fulkerson tease you about Mr. Dryfoos?”
-“Oh, good night, now, mamma! This is becoming personal.”
+This was what her mother would not believe when Alma reported the interview to her; she would not believe it was the last time they should meet; death itself can hardly convince us that it is the last time of anything, of everything between ourselves and the dead. “Well, Alma,” she said, “I hope you’ll never regret what you’ve done.”
+“You may be sure I shall not regret it. If ever I’m low-spirited about anything, I’ll think of giving Mr. Beaton his freedom, and that will cheer me up.”
+“And don’t you expect to get married? Do you intend to be an old maid?” demanded her mother, in the bonds of the superstition women have so long been under to the effect that every woman must wish to get married, if for no other purpose than to avoid being an old maid.
+“Well, mamma,” said Alma, “I intend being a young one for a few years yet; and then I’ll see. If I meet the right person, all well and good; if not, not. But I shall pick and choose, as a man does; I won’t merely be picked and chosen.”
+“You can’t help yourself; you may be very glad if you *are* picked and chosen.”
+“What nonsense, mamma! A girl can get any man she wants, if she goes about it the right way. And when *my* ‘fated fairy prince’ comes along, I shall just simply make furious love to him and grab him. Of course, I shall make a decent pretence of talking in my sleep. I believe it’s done that way more than half the time. The fated fairy prince wouldn’t *see* the princess in nine cases out of ten if she didn’t say something; he would go mooning along after the maids of honor.”
+Mrs. Leighton tried to look unspeakable horror; but she broke down and laughed. “Well, you are a strange girl, Alma.”
+“I don’t know about that. But one thing I do know, mamma, and that is that Prince Beaton isn’t the F.F.P. for *me*. How strange *you* are, mamma! Don’t you think it would be perfectly *disgusting* to accept a person you didn’t care for, and let him go on and love you and marry you? It’s sickening.”
+“Why, certainly, Alma. It’s only because I know you *did* care for him once﻿—”
+“And now I don’t. And he *didn’t* care for me once, and now he does. And so we’re quits.”
+“If I could believe﻿—”
+“You had better brace up and try, mamma; for as Mr. Fulkerson says, it’s as sure as guns. From the crown of his head to the sole of his foot, he’s loathsome to me; and he keeps getting loathsomer. Ugh! Goodnight!”
 
 ===Chinese===
 
-“他可从没说过。”
-“你既打算回绝他，还当真容他把话说出口？”
-“他还没*说*，我总不好回绝。”
-这驳不倒。莱顿太太只好拿出威严的腔调问：“我可不可以问一句*为什么*——你既然动过心；我知道你如今还在乎他——却要回绝他？”
-阿尔玛笑了。“因为——因为我嫁给了我的艺术，我不想犯重婚罪，干什么都不想。”
-“阿尔玛！”
-“那好吧，因为我不*喜欢*他——就是说，我不信他，信不过他。他迷人，可他虚假，他善变。这多半也由不得他。”
-“你可真是硬心肠。方才富尔克森先生拿德赖富斯先生打趣，你还真受用？”
-“哦，晚安吧，妈！这都问到人身上了。”
+阿尔玛把这场谈话回报给母亲，母亲不肯信的就是这一条；她不肯信这是最后一面；死亡本身都很难叫我们相信，那是我们同死者之间任何事、一切事的最后一次。“唉，阿尔玛，”她说，“但愿你永远不后悔今天的做法。”
+“你尽管放心，我不会后悔。往后不管为什么事情绪低落，我就想想亲手还给了比顿先生自由，立刻就宽心了。”
+“那你不想嫁人啦？你打算当老姑娘？”母亲诘问，困在女人千百年来的迷信里——每个女人都必须想嫁人，哪怕只为免当老姑娘。
+“嗯，妈妈，”阿尔玛说，“我打算再当几年年轻的；到时候再看。遇着对的人，再好不过；遇不着，拉倒。可我要挑、要选，像男人那样；不能光叫人挑我、选我。”
+“由不得你；能*叫*人挑中选中的，你就该谢天谢地了。”
+“多糊涂啊，妈妈！姑娘只要路子对，想要哪个男人就能得到哪个。等*我*那位『命中注定的神仙王子』来的时候，我就干脆对他发起狂热的爱情，一把抓住他。当然，我会像模像样地装作说梦话。我相信十有六七都是这么成的。神仙王子十有八九*看不见*公主，除非她先开口；不然他就只顾追着宫女们痴痴地跑。”
+莱顿太太努力摆出一副说不出的惊骇；终究绷不住，笑了。“唉，你真是个古怪姑娘，阿尔玛。”
+“这我说不好。可有一件事我知道，妈妈：比顿王子不是*我*的那位神仙王子。可*你*才古怪呢，妈妈！你不觉得，答应一个自己无心的人，由着他爱你、娶你，是天底下最*恶心*的事吗？腻死人。”
+“哎呀，可不是，阿尔玛。只是因为我知道你从前*确实*有意于他——”
+“如今没了。而他*从前*并不有意于我，如今有了。咱们两讫。”
+“要是能信——”
+“您还是振作精神试着信吧，妈妈；照富尔克森先生的说法，这事儿千真万确。从头顶到脚底，他一身都叫我作呕；而且越来越呕。呸！晚安！”
 
 ### XVI / 十六
 ===Original===

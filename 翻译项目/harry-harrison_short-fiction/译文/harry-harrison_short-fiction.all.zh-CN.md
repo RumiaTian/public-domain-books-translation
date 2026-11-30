@@ -682,6 +682,1596 @@ Brent had a last, ragged thought as unconsciousness overcame him. He was going t
 
 布伦特在失去意识之前，闪过最后一个支离破碎的念头：他还能*活下去*……还能工作……在一颗氯气星球上，一定有某些美丽的绿色可以入画……
 
+## Navy Day / 海军节
+
+===Original===
+General Wingrove looked at the rows of faces without seeing them. His vision went beyond the Congress of the United States, past the balmy June day to another day that was coming. A day when the Army would have its destined place of authority.
+
+He drew a deep breath and delivered what was perhaps the shortest speech ever heard in the hallowed halls of Congress:
+
+“The General Staff of the U.S. Army requests Congress to abolish the archaic branch of the armed forces known as the U.S. Navy.”
+
+===Chinese===
+温格罗夫将军（General Wingrove）望着那一排排面孔，却视而不见。他的目光越过了美国国会，越过了这个和煦的六月之日，投向另一个即将到来的日子——那一天，陆军将拥有它命中注定的权位。
+
+他深吸一口气，说出了或许是美国国会这座神圣殿堂里有史以来最简短的一番话：
+
+“美国陆军总参谋部请求国会，废除武装力量中那支名为美国海军的陈旧军种。”
+
+===Original===
+The aging Senator from Georgia checked his hearing aid to see if it was in operating order, while the press box emptied itself in one concerted rush and a clatter of running feet that died off in the direction of the telephone room. A buzz of excited comment ran through the giant chamber. One by one the heads turned to face the Naval section where rows of blue figures stirred and buzzed like smoked-out bees. The knot of men around a paunchy figure heavy with gold braid broke up and Admiral Fitzjames climbed slowly to his feet.
+
+===Chinese===
+来自佐治亚州的那位年迈参议员检查了一下自己的助听器，看它是否还在正常工作；与此同时，记者席上的人一窝蜂地涌了出去，一阵杂乱的跑步声向着电话室的方向渐渐远去。巨大的议事厅里响起一片兴奋的议论声。众人的脑袋一颗接一颗地转向海军席位——那里一排排身着蓝色军装的身影骚动着、嗡嗡作响，活像被烟熏出窝的蜜蜂。围在那个满身金穗、大腹便便的身影周围的一群人散开了，菲茨詹姆斯海军上将（Admiral Fitzjames）缓缓站起身来。
+
+===Original===
+Lesser men have quailed before that piercing stare, but General Wingrove was never the lesser man. The admiral tossed his head with disgust, every line of his body denoting outraged dignity. He turned to his audience, a small pulse beating in his forehead.
+
+“I cannot comprehend the general’s attitude, nor can I understand why he has attacked the Navy in this unwarranted fashion. The Navy has existed and will always exist as the first barrier of American defense. I ask you, gentlemen, to ignore this request as you would ignore the statements of any person﻿… er, slightly demented. I should like to offer a recommendation that the general’s sanity be investigated, and an inquiry be made as to the mental health of anyone else connected with this preposterous proposal!”
+
+===Chinese===
+平庸之辈在那道锐利的目光面前早就畏缩了，可温格罗夫将军绝非平庸之辈。海军上将厌恶地甩了甩头，浑身上下每一根线条都透出尊严受辱的愤慨。他转向在座的听众，额角一根青筋突突地跳着。
+
+“我无法理解这位将军的态度，也不明白他为何要以这种毫无道理的方式攻击海军。海军过去存在、将来也永远存在，它是美国国防的第一道屏障。各位先生，我请你们像对待……呃，某个神智略有失常之人的言论那样，对这项请求不予理会。我谨建议对这位将军的精神状况展开调查，并对与这项荒谬提案有关的任何其他人员的精神健康一并质询！”
+
+===Original===
+The general smiled calmly. “I understand, Admiral, and really don’t blame you for being slightly annoyed. But, please let us not bring this issue of national importance down to a shallow personal level. The Army has facts to back up this request﻿—facts that shall be demonstrated tomorrow morning.”
+
+===Chinese===
+将军从容地微微一笑。“我理解，海军上将，也确实不怪您略感恼火。不过，请别让我们把这件关乎国家的大事降到肤浅的个人层面。陆军有事实来支持这项请求——这些事实将于明天上午予以展示。”
+
+===Original===
+Turning his back on the raging admiral, General Wingrove included all the assembled solons in one sweeping gesture.
+
+“Reserve your judgment until that time, gentlemen, make no hasty judgments until you have seen the force of argument with which we back up our request. It is the end of an era. In the morning the Navy joins its fellow fossils, the dodo and the brontosaurus.”
+
+The admiral’s blood pressure mounted to a new record and the gentle thud of his unconscious body striking the floor was the only sound to break the shocked silence of the giant hall.
+
+===Chinese===
+温格罗夫将军把后背留给那位怒火中烧的海军上将，一个挥洒自如的手势把在座全体议员都纳入其中。
+
+“各位先生，到那时再做评判吧，在亲眼见到我们用以支持请求的论据分量之前，切勿匆忙下定论。一个时代即将终结。到了明天早晨，海军就要加入渡渡鸟和雷龙那些老古董的行列了。”
+
+海军上将的血压攀升到一个新纪录，他那失去知觉的身躯轻轻砸在地板上的一声闷响，成了打破这座巨大厅堂里那阵震惊静默的唯一声响。
+
+---
+
+===Original===
+The early morning sun warmed the white marble of the Jefferson Memorial and glinted from the soldiers’ helmets and the roofs of the packed cars that crowded forward in a slow-moving stream. All the gentlemen of Congress were there, the passage of their cars cleared by the screaming sirens of motorcycle policemen. Around and under the wheels of the official cars pressed a solid wave of government workers and common citizens of the capital city. The trucks of the radio and television services pressed close, microphones and cameras extended.
+
+The stage was set for a great day. Neat rows of olive drab vehicles curved along the water’s edge. Jeeps and half-tracks shouldered close by weapons carriers and six-bys, all of them shrinking to insignificance beside the looming Patton tanks. A speakers’ platform was set up in the center of the line, near the audience.
+
+===Chinese===
+清晨的阳光晒暖了杰斐逊纪念堂的白色大理石，又从士兵们的头盔上、从那一辆辆挤作一团、缓缓向前蠕动的汽车顶篷上闪出光来。国会的诸位先生悉数到场，他们座驾的通路由摩托车警察呼啸的警笛声一路清开。政府职员和这座首都的普通市民汇成一道密实的人浪，挤在公务车的四周和轮下。广播与电视部门的转播车紧紧凑了过来，话筒和摄影机伸得老长。
+
+盛大之日的舞台已经搭好。一排排整齐的橄榄褐色车辆沿着水边蜿蜒排开。吉普车和半履带车紧挨着武器运输车与六驱卡车，而在那高耸的巴顿坦克身旁，它们全显得微不足道。队列中央、靠近观众处搭起了一座演讲台。
+
+===Original===
+At precisely 10 a.m., General Wingrove stepped forward and scowled at the crowd until they settled into an uncomfortable silence. His speech was short and consisted of nothing more than amplifications of his opening statement that actions speak louder than words. He pointed to the first truck in line, a 2½-ton filled with an infantry squad sitting stiffly at attention.
+
+===Chinese===
+上午 10 点整，温格罗夫将军走上前来，皱眉怒视着人群，直到他们陷入一种不自在的安静。他的发言很简短，无非是把开场白加以发挥重申——事实胜于雄辩。他指向队列里的第一辆卡车，那是一辆 2½ 吨卡车，上面坐满了一个步兵班，一个个僵直地立正端坐着。
+
+===Original===
+The driver caught the signal and kicked the engine into life; with a grind of gears it moved forward toward the river’s edge. There was an indrawn gasp from the crowd as the front wheels ground over the marble parapet﻿—then the truck was plunging down toward the muddy waters of the Potomac.
+
+===Chinese===
+司机接到信号，一脚把引擎发动起来；伴随着齿轮的嘎吱声，卡车向前驶向河边。前轮碾过那道大理石护栏时，人群中响起一片倒抽冷气的声音——紧接着，卡车便朝着波托马克河浑浊的河水俯冲下去。
+
+===Original===
+The wheels touched the water and the surface seemed to sink while taking on a strange glassy character. The truck roared into high gear and rode forward on the surface of the water surrounded by a saucer-shaped depression. It parked two hundred yards off shore and the soldiers, goaded by the sergeant’s bark, leapt out and lined up with a showy *present arms*.
+
+===Chinese===
+车轮触及水面，水面似乎向下凹陷了下去，同时又泛起一种奇异的玻璃般光泽。卡车轰鸣着挂上高速挡，在水面上一路前行，四周被压出一圈碟子状的凹坑。它在离岸两百码处停下，士兵们在军士的吆喝催促下跳下车，列好队，花哨地来了一次 *举枪敬礼*。
+
+===Original===
+The general returned the salute and waved to the remaining vehicles. They moved forward in a series of maneuvers that indicated a great number of rehearsal hours on some hidden pond. The tanks rumbled slowly over the water while the jeeps cut back and forth through their lines in intricate patterns. The trucks backed and turned like puffing ballerinas.
+
+===Chinese===
+将军回了个礼，又向其余车辆挥了挥手。它们向前开动，一连串的机动动作表明，他们曾在某处隐蔽的水塘上演练过无数个小时。坦克在水面上隆隆地缓缓驶过，吉普车则在它们的队列间来回穿梭，划出复杂的路线。卡车们进退转向，活像一个个气喘吁吁的芭蕾舞演员。
+
+===Original===
+The audience was rooted in a hushed silence, their eyeballs bulging. They continued to watch the amazing display as General Wingrove spoke again:
+
+“You see before you a typical example of Army ingenuity, developed in Army laboratories. These motor units are supported on the surface of the water by an intensifying of the surface tension in their immediate area. Their weight is evenly distributed over the surface, causing the shallow depressions you see around them.”
+
+===Chinese===
+观众们呆立当场，鸦雀无声，眼珠子都快瞪出来了。他们继续看着这场令人叹为观止的表演，这时温格罗夫将军又开口了：
+
+“诸位眼前所见，是陆军巧思的一个典型范例，由陆军实验室研发而成。这些车辆之所以能被支撑在水面上，靠的是将其紧邻区域内的表面张力加以增强。它们的重量被均匀地分散在水面上，于是便形成了你们所看到的、环绕在它们四周的那些浅浅的凹陷。”
+
+===Original===
+“This remarkable feat has been accomplished by the use of the *Dornifier*. A remarkable invention that is named after that brilliant scientist, Colonel Robert A. Dorn, Commander of the Brooke Point Experimental Laboratory. It was there that one of the civilian employees discovered the Dorn effect﻿—under the Colonel’s constant guidance, of course.
+
+“Utilizing this invention the Army now becomes master of the sea as well as the land. Army convoys of trucks and tanks can blanket the world. The surface of the water is our highway, our motor park, our battleground﻿—the airfield and runway for our planes.”
+
+===Chinese===
+“这一惊世之举的实现，靠的是「多恩化器」（*Dornifier*）。这项了不起的发明以那位杰出的科学家——布鲁克角实验实验室主任罗伯特·A·多恩上校（Colonel Robert A. Dorn）的名字命名。正是在那里，一位文职雇员发现了多恩效应——当然，是在上校的一贯指导之下。
+
+“借助这项发明，陆军如今既成为陆地之主，也成为海洋之主。陆军的卡车与坦克车队能够覆盖全球。水面就是我们的公路，我们的停车场，我们的战场——我们飞机的机场与跑道。”
+
+===Original===
+Mechanics were pushing a Shooting Star onto the water. They stepped clear as flame gushed from the tail pipe; with the familiar whooshing rumble it sped down the Potomac and hurled itself into the air.
+
+===Chinese===
+机械师们正把一架「流星」式战机推到水面上。当尾喷管喷出火焰时，他们赶紧退开；伴随着那熟悉的呼啸轰鸣，它沿着波托马克河疾驰而下，一跃冲天。
+
+===Original===
+“When this cheap and simple method of crossing oceans is adopted, it will of course mean the end of that fantastic medieval anachronism, the Navy. No need for billion-dollar aircraft carriers, battleships, drydocks and all the other cumbersome junk that keeps those boats and things afloat. Give the taxpayer back his hard-earned dollar!”
+
+===Chinese===
+“一旦这种跨越海洋的廉价而简便的方法得到采用，那自然就意味着那件荒诞的中世纪遗物——海军——的终结。再也用不着耗资数十亿的航空母舰、战列舰、干船坞，以及其余所有让那些船啊、玩意儿啊漂在水上的累赘破烂。把纳税人辛苦挣来的血汗钱还给他们吧！”
+
+===Original===
+Teeth grated in the Naval section as carriers and battleships were called “boats” and the rest of America’s sea might lumped under the casual heading of “things.” Lips were curled at the transparent appeal to the taxpayer’s pocketbook. But with leaden hearts they knew that all this justified wrath and contempt would avail them nothing. This was Army Day with a vengeance, and the doom of the Navy seemed inescapable.
+
+===Chinese===
+海军席位上牙齿咬得咯咯作响——航母和战列舰竟被称作“船”，而美国其余的海上力量则被随随便便地一股脑归到了“玩意儿”的名下。对纳税人钱包那番赤裸裸的讨好，在众人嘴角只换来一撇冷笑。可他们怀着铅一般沉重的心情清楚，所有这些理直气壮的愤怒与鄙夷都将于事无补。这简直是变本加厉的陆军节，而海军的厄运似乎已无可挽回。
+
+===Original===
+The Army had made elaborate plans for what they called “Operation Sinker.” Even as the general spoke the publicity mills ground into high gear. From coast to coast the citizens absorbed the news with their morning nourishment.
+
+“… Agnes, you hear what the radio said! The Army’s gonna give a trip around the world in a B-36 as first prize in this limerick contest. All you have to do is fill in the last line, and mail one copy to the Pentagon and the other to the Navy﻿…”
+
+===Chinese===
+陆军为他们所谓的“沉没行动”（Operation Sinker）制定了周密的计划。就在将军讲话的同时，宣传机器已开足马力高速运转。从东海岸到西海岸，公民们一边用着早餐，一边消化着这条新闻。
+
+“……阿格尼丝，你听见广播里说什么了吗！陆军要拿一趟 B-36 环球旅行，作为这次打油诗大赛的头奖。你只要把最后一行填上，一份寄到五角大楼，另一份寄给海军就行……”
+
+===Original===
+The Naval mail room had standing orders to burn all the limericks when they came in, but some of the newer men seemed to think the entire thing was a big joke. Commander Bullman found one in the mess hall:
+
+The Army will always be there,
+On the land, on the sea, in the air.
+So why should the Navy
+Take all of the gravy…
+
+To which a seagoing scribe had added:
+
+And not give us ensigns our share?
+
+===Chinese===
+海军收发室早有定规：所有寄来的打油诗一经收到便悉数焚毁，但一些新来的人似乎觉得整件事不过是个大笑话。布尔曼中校（Commander Bullman）在食堂里发现了一首：
+
+陆军永远打头阵，
+陆海空天全坐镇。
+那海军凭什么，
+把油水全独吞……
+
+一位海上文吏又给它续了一句：
+
+连咱们少尉的一杯羹都不肯分？
+
+===Original===
+The newspapers were filled daily with photographs of mighty B-36’s landing on Lake Erie, and grinning soldiers making mock beachhead attacks on Coney Island. Each man wore a buzzing black box at his waist and walked on the bosom of the now quiet Atlantic like a biblical prophet.
+
+===Chinese===
+每天的报纸上都登满了照片：庞大的 B-36 轰炸机降落在伊利湖上，咧嘴而笑的士兵们在科尼岛发起模拟登陆进攻。每个人腰间都别着一个嗡嗡作响的黑盒子，踏着如今已风平浪静的大西洋的水面从容行走，活像《圣经》里的先知。
+
+===Original===
+Radio and television also carried the thousands of news releases that poured in an unending flow from the Pentagon Building. Cards, letters, telegrams and packages descended on Washington in an overwhelming torrent. The Navy Department was the unhappy recipient of deprecatory letters and a vast quantity of little cardboard battleships.
+
+===Chinese===
+广播和电视也播发了数以千计的新闻通稿，它们从五角大楼如流水般源源不断地涌出。贺卡、信件、电报和包裹如势不可挡的洪流倾泻到华盛顿。海军部成了满腹委屈的收件人——收到了大量谴责信，以及堆积如山的小纸板战列舰。
+
+===Original===
+The people spoke and their representatives listened closely. This was an election year. There didn’t seem to be much doubt as to the decision, particularly when the reduction in the budget was considered.
+
+It took Congress only two months to make up its collective mind. The people were all pro-Army. The novelty of the idea had fired their imaginations.
+
+They were about to take the final vote in the lower house. If the amendment passed it would go to the states for ratification, and their votes were certain to follow that of Congress. The Navy had fought a last-ditch battle to no avail. The balloting was going to be pretty much of a sure thing﻿—the wet water Navy would soon become ancient history.
+
+===Chinese===
+人民开了口，他们的代表便洗耳恭听。今年是选举年。结果似乎没什么悬念，尤其是考虑到还能削减预算。
+
+国会只花了两个月就拿定了它那集体主意。民众一边倒地支持陆军。这个想法的新奇之处点燃了他们的想象。
+
+众议院即将进行最终表决。如果修正案获得通过，它将交由各州批准，而各州的票数必将追随国会的决定。海军已打了一场徒劳的背水一战。投票结果几乎已成定局——那支“湿水”海军很快就要成为历史了。
+
+===Original===
+For some reason the admirals didn’t look as unhappy as they should.
+
+===Chinese===
+不知为何，那些海军上将们看起来并不像他们理应的那般愁眉苦脸。
+
+---
+
+===Original===
+The Naval Department had requested one last opportunity to address the Congress. Congress had patronizingly granted permission, for even the doomed man is allowed one last speech. Admiral Fitzjames, who had recovered from his choleric attack, was the appointed speaker.
+
+===Chinese===
+海军部请求得到最后一次向国会陈词的机会。国会以居高临下的姿态予以恩准——因为即便是即将受刑之人，也该被允许说上最后一番话。已从那场暴怒发作中恢复过来的菲茨詹姆斯海军上将，被指定为发言人。
+
+===Original===
+“Gentlemen of the Congress of the United States. We in the Navy have a fighting tradition. We “damn the torpedoes” and sail straight ahead into the enemy’s fire if that is necessary. We have been stabbed in the back﻿—we have suffered a second Pearl Harbor sneak attack! The Army relinquished its rights to fair treatment with this attack. Therefore we are *counterattacking*!” Worn out by his attacking and mixed metaphors, the Admiral moped his brow.
+
+===Chinese===
+“美国国会的诸位先生。我们海军有着战斗的传统。我们‘去他的鱼雷’，必要时径直驶入敌人的炮火之中。我们被人从背后捅了刀子——我们遭受了第二次珍珠港式的偷袭！陆军以这次进攻，放弃了它获得公正对待的权利。因此，我们正在 *反击*！”被自己一连串的进攻与杂糅比喻折腾得筋疲力尽，海军上将擦了擦额头。
+
+===Original===
+“Our laboratories have been working night and day on the perfection of a device we hoped we would never be forced to use. It is now in operation, having passed the final trials a few days ago.
+
+“The significance of this device *cannot* be underestimated. We are so positive of its importance that﻿—we are *demanding* that the *Army* be abolished!”
+
+===Chinese===
+“我们的实验室日夜不停地致力于完善一种装置，我们原本希望永远不必被迫动用它。如今它已投入运转，几天前刚刚通过了最终试验。
+
+“这种装置的意义 *不容* 低估。我们对它的重要性如此确信——以至于我们 *要求* 废除 *陆军*！”
+
+===Original===
+He waved his hand toward the window and bellowed one word.
+
+“**Look!**”
+
+Everyone looked. They blinked and looked again. They rubbed their eyes and kept looking.
+
+===Chinese===
+他朝窗户那边一挥手，吼出了一个字。
+
+“**看！**”
+
+所有人都看了过去。他们眨了眨眼，又看了一遍。他们揉了揉眼睛，继续看着。
+
+===Original===
+Sailing majestically up the middle of Constitution Avenue was the battleship Missouri.
+
+===Chinese===
+正沿着宪法大道正中央威风凛凛地驶来的，是密苏里号战列舰。
+
+===Original===
+The Admiral’s voice rang through the room like a trumpet of victory.
+
+“The Mark-1 Debinder, as you see, temporarily lessens the binding energies that hold molecules of solid matter together. Solids become liquids, and a ship equipped with this device can sail anywhere in the world﻿—on sea *or* land. Take your vote, gentlemen; the world awaits your decision.”
+
+===Chinese===
+海军上将的声音如胜利的号角般响彻大厅。
+
+“诸位所见，Mark-1 型解缚器（Mark-1 Debinder）能暂时削弱维系固态物质分子之间的结合能。固体变成了液体，配备了这种装置的船只便能在世界上任何地方航行——海上 *或* 陆上皆可。投票吧，先生们；全世界都在等候你们的决定。”
+
+## The Velvet Glove / 天鹅绒手套
+
+===Original===
+Jon Venex fitted the key into the hotel room door. He had asked for a large room, the largest in the hotel, and paid the desk clerk extra for it. All he could do now was pray that he hadn’t been cheated. He didn’t dare complain or try to get his money back. He heaved a sigh of relief as the door swung open, it was bigger than he had expected—fully three feet wide by five feet long. There was more than enough room to work in. He would have his leg off in a jiffy and by morning his limp would be gone.
+
+There was the usual adjustable hook on the back wall. He slipped it through the recessed ring in the back of his neck and kicked himself up until his feet hung free of the floor. His legs relaxed with a rattle as he cut off all power from his waist down.
+
+===Chinese===
+乔恩·维内克斯（Jon Venex）把钥匙插进旅馆房间的门锁。他要的是一间大房间，这旅馆里最大的一间，还多付了柜台伙计一笔钱。眼下他只能祈祷自己没被人坑了。他不敢抱怨，也不敢去讨还那笔钱。门一开，他长长地松了口气——比他预想的还要大：足有三英尺宽、五英尺长。施展起来绰绰有余。他三下两下就能把腿卸下来，到了早上，他那瘸劲儿也就没了。
+
+后墙上照例装着一个可调节的挂钩。他把挂钩穿过自己后颈那个凹陷的吊环，一用力把自己撑了起来，直到双脚悬空离地。他从腰部以下切断全部动力，两条腿随之咔哒一声松弛下来。
+
+===Original===
+The overworked leg motor would have to cool down before he could work on it, plenty of time to skim through the newspaper. With the chronic worry of the unemployed, he snapped it open at the want-ads and ran his eye down the Help Wanted—Robot column. There was nothing for him under the Specialist heading, even the Unskilled Labor listings were bare and unpromising. New York was a bad town for robots this year.
+
+The want-ads were just as depressing as usual but he could always get a lift from the comic section. He even had a favorite strip, a fact that he scarcely dared mention to himself. “Rattly Robot,” a dull-witted mechanical clod who was continually falling over himself and getting into trouble. It was a repellent caricature, but could still be very funny. Jon was just starting to read it when the ceiling light went out.
+
+===Chinese===
+那条过劳的腿部马达得先凉下来才好动手，这倒有的是工夫翻翻报纸。怀着失业者那种挥之不去的忧愁，他把报纸一抖，翻到分类广告栏，目光顺着「招聘——机器人」那一列往下扫。专业人才栏下没有适合他的活儿，连非熟练劳工的空缺也空空荡荡、毫无指望。今年纽约对机器人来说可不是个好地方。
+
+招聘广告一如既往地叫人丧气，不过漫画版总能让他提起点精神。他甚至有个偏爱的连载，这件事他几乎连对自己都不敢承认。「嘎吱机器人」（Rattly Robot），一个蠢笨的机械木桩子，成天自己把自己绊个跟头、惹出乱子。这形象令人反感，却仍能逗人发笑。乔恩正要往下读，头顶的灯灭了。
+
+===Original===
+It was ten p.m., curfew hour for robots. Lights out and lock yourself in until six in the morning, eight hours of boredom and darkness for all except the few night workers. But there were ways of getting around the letter of a law that didn’t concern itself with a definition of visible light. Sliding aside some of the shielding around his atomic generator, Jon turned up the gain. As it began to run a little hot the heat waves streamed out—visible to him as infrared rays. He finished reading the paper in the warm, clear light of his abdomen.
+
+The thermocouple in the tip of his second finger left hand, he tested the temperature of his leg. It was soon cool enough to work on. The waterproof gasket stripped off easily, exposing the power leads, nerve wires and the weakened knee joint. The wires disconnected, Jon unscrewed the knee above the joint and carefully placed it on the shelf in front of him. With loving care he took the replacement part from his hip pouch. It was the product of toil, purchased with his savings from three months employment on the Jersey pig farm.
+
+===Chinese===
+晚上十点，机器人的宵禁时间。熄灯，把自己锁在屋里，一直锁到早上六点——对除了那少数夜班工人之外的所有人来说，就是八个钟头的百无聊赖和一片漆黑。可有的是办法钻一条并不计较「可见光」定义的法律的空子。乔恩把原子能发电机周围的一块屏蔽板拨开，调高了功率。发电机开始微微发热时，热浪便涌了出来——在他眼中就是红外线。他就在自己腹部那团温暖而清晰的光照下读完了报纸。
+
+他用左手第二指指尖里的热电偶试了试腿的温度。很快就凉得可以动手了。防水密封圈一揭就下来，露出动力导线、神经线和那处松动的膝关节。把线断开，乔恩把关节以上的膝盖拧了下来，小心地搁在面前的架子上。他满心怜惜地从腰间的工具袋里取出替换件。那可是血汗的成果，是用他在泽西养猪场干三个月活攒下的积蓄买来的。
+
+===Original===
+Jon was standing on one leg testing the new knee joint when the ceiling fluorescent flickered and came back on. Five-thirty already, he had just finished in time. A shot of oil on the new bearing completed the job; he stowed away the tools in the pouch and unlocked the door.
+
+The unused elevator shaft acted as waste chute, he slipped his newspaper through a slot in the door as he went by. Keeping close to the wall, he picked his way carefully down the grease-stained stairs. He slowed his pace at the 17th floor as two other mechs turned in ahead of him. They were obviously butchers or meat-cutters; where the right hand should have been on each of them there stuck out a wicked, foot-long knife. As they approached the foot of the stairs they stopped to slip the knives into the plastic sheaths that were bolted to their chestplates. Jon followed them down the ramp into the lobby.
+
+===Chinese===
+乔恩正单腿站着试新装的膝关节，头顶的日光灯闪了一下，又亮了起来。已经五点半了，他刚好赶完。给新轴承注上一点油，活儿就算齐活；他把工具收回袋里，开了门锁。
+
+那条废弃的电梯井兼作垃圾道，他经过时顺手把报纸从门上的投物口塞了进去。他贴着墙根，小心翼翼地挑着路走下那满是油渍的楼梯。到了十七层他放慢了脚步，前面正好拐进来两个机械人。他俩显然是屠夫或切肉的伙计；本该长着右手的地方，各自伸出一把凶险的、足有一英尺长的刀。走到楼梯脚下时，他俩停下来，把刀插进用螺栓固定在胸甲上的塑料刀鞘里。乔恩跟着他们沿坡道走进大堂。
+
+===Original===
+The room was filled to capacity with robots of all sizes, forms and colors. Jon Venex’s greater height enabled him to see over their heads to the glass doors that opened onto the street. It had rained the night before and the rising sun drove red glints from the puddles on the sidewalk. Three robots, painted snow white to show they were night workers, pushed the doors open and came in. No one went out as the curfew hadn’t ended yet. They milled around slowly talking in low voices.
+
+The only human being in the entire lobby was the night clerk dozing behind the counter. The clock over his head said five minutes to six. Shifting his glance from the clock, Jon became aware of a squat black robot waving to attract his attention. The powerful arms and compact build identified him as a member of the Diger family, one of the most numerous groups. He pushed through the crowd and clapped Jon on the back with a resounding clang.
+
+===Chinese===
+大堂里挤得满满当当，全是机器人，高矮胖瘦、形形色色。乔恩·维内克斯个头高些，能从他们头顶望见那几扇通向街面的玻璃门。头天夜里下过雨，初升的太阳从人行道的水洼里映出一道道红光。三个浑身漆成雪白——以表明自己是夜班工——的机器人推门走了进来。还没有人往外走，因为宵禁尚未结束。他们慢腾腾地四处转悠，压低了嗓门交谈。
+
+整个大堂里唯一的人类，是柜台后面打盹的值夜伙计。他头顶的钟指向差五分六点。乔恩把目光从钟上移开，这才注意到一个敦实的黑色机器人正冲他招手，想引起他的注意。那有力的双臂和紧凑的体型，表明他是迪格族（Diger family）的一员——这是数量最多的几个机器人族群之一。他挤过人群，在乔恩背上啪地一拍，发出一声响亮的铛。
+
+===Original===
+“Jon Venex! I knew it was you as soon as I saw you sticking up out of this crowd like a green tree trunk. I haven’t seen you since the old days on Venus!”
+
+Jon didn’t need to check the number stamped on the short one’s scratched chestplate. Alec Diger had been his only close friend during those thirteen boring years at Orange Sea Camp. A good chess player and a whiz at Two-handed Handball, they had spent all their off time together. They shook hands, with the extra squeeze that means friendliness.
+
+“Alec, you beat-up little grease pot, what brings you to New York?”
+
+===Chinese===
+「乔恩·维内克斯！我一眼看见你像根绿树干似的从这堆人里戳出来，就知道是你。打金星上那阵子一别，咱们就再没见过面！」
+
+乔恩用不着去核对这个矮个子那块划痕累累的胸甲上刻着的编号。在橙海营地（Orange Sea Camp）那沉闷的十三年里，亚历克·迪格（Alec Diger）是他唯一交情深厚的朋友。他是把下棋的好手，打双人手球更是把好手，两人所有的空闲时间都泡在一起。他们握了握手，带着那表示情谊的格外一捏。
+
+「亚历克，你这破破烂烂的小油壶，什么风把你吹到纽约来了？」
+
+===Original===
+“The burning desire to see something besides rain and jungle, if you must know. After you bought out, things got just too damn dull. I began working two shifts a day in that foul diamond mine, and then three a day for the last month to get enough credits to buy my contract and passage back to earth. I was underground so long that the photocell on my right eye burned out when the sunlight hit it.”
+
+He leaned forward with a hoarse confidential whisper, “If you want to know the truth, I had a sixty-carat diamond stuck behind the eye lens. I sold it here on earth for two hundred credits, gave me six months of easy living. It’s all gone now, so I’m on my way to the employment exchange.” His voice boomed loud again, “And how about *you*?”
+
+===Chinese===
+「要说实话，就是一股按捺不住的念头，想看看雨水和丛林之外的东西。打你赎了身以后，日子就闷得要命。我开始在那乌烟瘴气的钻石矿里一天干两班，最后一个月干脆一天三班，好攒够信用点买断合同、凑足回地球的船票钱。我在地底下待得太久，阳光一照，我右眼上的光电元件当场就给烧坏了。」
+
+他凑上前，沙哑着嗓子耳语道：「你想知道真相的话——我在那镜片后面藏了一颗六十克拉的钻石。在地球上卖了两百信用点，舒舒服服地过了半年。如今全花光了，所以我正要去雇佣交易所。」他的嗓门又轰地响了起来，「那你 *又* 是怎么回事？」
+
+===Original===
+Jon Venex chuckled at his friend’s frank approach to life. “It’s just been the old routine with me, a run of odd jobs until I got sideswiped by a bus—it fractured my knee bearing. The only job I could get with a bad leg was feeding slops to pigs. Earned enough to fix the knee—and here *I* am.”
+
+Alec jerked his thumb at a rust-colored, three-foot-tall robot that had come up quietly beside him. “If you think you’ve got trouble take a look at Dik here, that’s no coat of paint on him. Dik Dryer, meet Jon Venex an old buddy of mine.”
+
+Jon bent over to shake the little mech’s hand. His eye shutters dilated as he realized what he had thought was a coat of paint was a thin layer of rust that coated Dik’s metal body. Alec scratched a shiny path in the rust with his fingertip. His voice was suddenly serious.
+
+===Chinese===
+乔恩·维内克斯被朋友这种坦坦荡荡的处世态度逗笑了。「我也就是老一套，打打零工，直到被一辆公共汽车擦着撞了一下——把我的膝盖轴承撞裂了。拖着条坏腿，我唯一能找到的活儿就是喂猪泔水。挣够了修膝盖的钱——于是 *我* 就到了这儿。」
+
+亚历克朝他身旁一个悄悄凑过来的、锈红色、三英尺来高的机器人一努嘴。「你要是觉得自个儿倒霉，就瞧瞧这位迪克——他身上那可不是漆。迪克·德赖尔（Dik Dryer），认识一下，这是乔恩·维内克斯，我的老哥们儿。」
+
+乔恩弯下腰去和这个小机械人握手。他眼睑的光圈猛地一张——这才意识到，他原以为是一层漆的东西，其实是覆在迪克金属身上的一层薄锈。亚历克用指尖在锈层上划出一道亮闪闪的印子。他的声音忽然严肃起来。
+
+===Original===
+“Dik was designed for operation in the Martian desert. It’s as dry as a fossil bone there so his skinflint company cut corners on the stainless steel.
+
+“When they went bankrupt he was sold to a firm here in the city. After a while the rust started to eat in and slow him down, they gave Dik his contract and threw him out.”
+
+The small robot spoke for the first time, his voice grated and scratched. “Nobody will hire me like this, but I can’t get repaired until I get a job.” His arms squeaked and grated as he moved them. “I’m going by the Robot Free Clinic again today, they said they might be able to do something.”
+
+Alec Diger rumbled in his deep chest. “Don’t put too much faith in those people. They’re great at giving out tenth-credit oil capsules or a little free wire—but don’t depend on them for anything important.”
+
+===Chinese===
+「迪克是按火星沙漠作业设计的。那地方干得跟块化石骨头似的，所以他那抠门的公司就在不锈钢上偷工减料了。
+
+「等他们破了产，他就被卖给城里的一家公司。过了一阵，锈蚀开始往里钻，把他拖慢了，他们就塞给迪克一张卖身契，把他扫地出门了。」
+
+那小个子机器人头一回开口，声音又嘶又刮。「没谁愿意雇这样子的我，可我找不到活儿就没钱修。」他一动胳膊，便吱吱嘎嘎地响。「我今天再去一趟机器人免费诊所（Robot Free Clinic），他们说也许能想想办法。」
+
+亚历克·迪格那宽阔的胸腔里发出一阵低沉的隆隆声。「别太信那帮人。发个十分之一信用点的油胶囊啦、给一小截免费电线啦，他们最在行——可正经事上，别指望他们。」
+
+===Original===
+It was six now, the robots were pushing through the doors into the silent streets. They joined the crowd moving out, Jon slowing his stride so his shorter friends could keep pace. Dik Dryer moved with a jerking, irregular motion, his voice as uneven as the motion of his body.
+
+“Jon—Venex, I don’t recognize your family name. Something to do—with Venus—perhaps.”
+
+“Venus is right, Venus Experimental—there are only twenty-two of us in the family. We have waterproof, pressure-resistant bodies for working down on the ocean bottom. The basic idea was all right, we did our part, only there wasn’t enough money in the channel-dredging contract to keep us all working. I bought out my original contract at half price and became a free robot.”
+
+Dik vibrated his rusted diaphragm. “Being free isn’t all it should be. I some—times wish the Robot Equality Act hadn’t been passed. I would just l‑love to be owned by a nice rich company with a machine shop and a—mountain of replacement parts.”
+
+“You don’t really mean that, Dik,” Alec Diger clamped a heavy black arm across his shoulders. “Things aren’t perfect now, we know that, but it’s certainly a lot better than the old days, we were just hunks of machinery then. Used twenty-four hours a day until we were worn out and then thrown in the junk pile. No thanks, I’ll take my chances with things as they are.”
+
+===Chinese===
+这时已到六点，机器人们正从门口涌进寂静的街道。他们汇入外涌的人流，乔恩放慢步子，好让两个矮些的朋友跟得上。迪克·德赖尔的动作一抽一抽、毫无规律，他的嗓音也像他的身形一样忽高忽低。
+
+「乔恩——维内克斯，我认不出你这个族姓。跟——金星——有点关系吧，也许。」
+
+「金星没错，金星实验型（Venus Experimental）——我们这一族一共只有二十二个。我们有防水、耐压的身体，专为在海底作业而造。基本设想没问题，我们各尽其责，只是那条疏浚航道的合同油水不够，养不活我们全部人。我半价买断了原先的合同，成了一个自由机器人。」
+
+迪克那生了锈的发音膜震颤了一下。「自由也不像它本该有的那么好。我有——有时候倒希望『机器人平等法案』（Robot Equality Act）没通过呢。我倒——倒是很乐意让一家阔气的公司拥有我，有车间，有——堆成山的替换零件。」
+
+「你不是真这么想的，迪克，」亚历克·迪格把一条沉重的黑手臂搭到他肩上。「眼下的日子并不十全十美，这我们知道，可比从前那可强多了——那会儿我们就是一堆铁疙瘩。一天叫人用上二十四个钟头，用到磨穿为止，再往废铁堆里一扔。谢了，我还是愿意照现在这样碰碰运气。」
+
+---
+
+===Original===
+Jon and Alec turned into the employment exchange, saying goodbye to Dik who went on slowly down the street. They pushed up the crowded ramp and joined the line in front of the registration desk. The bulletin board next to the desk held a scattering of white slips announcing job openings. A clerk was pinning up new additions.
+
+Venex scanned them with his eyes, stopping at one circled in red.
+
+**Robots needed in these categories. Apply at once to Chainjet, Ltd., 1219 Broadway.**
+
+- Fasten
+- Flyer
+- Atommel
+- Filmer
+- Venex
+
+===Chinese===
+乔恩和亚历克拐进了雇佣交易所，与迪克道了别——迪克继续沿着街慢慢往前走。他们挤上那条熙攘的坡道，排到登记台前的队伍里。台子旁的布告板上零星贴着几张白纸条，公布着空缺的职位。一个办事员正往上面钉新的招贴。
+
+维内克斯用眼睛一溜，在一张用红圈圈出的招贴前停住了。
+
+**急需以下类别机器人。请即前往百老汇1219号钱杰特有限公司（Chainjet, Ltd.）应聘。**
+
+- 法斯腾（Fasten）
+- 弗莱尔（Flyer）
+- 阿托梅尔（Atommel）
+- 菲尔默（Filmer）
+- 维内克斯（Venex）
+
+===Original===
+Jon rapped excitedly on Alec Diger’s neck. “Look there, a job in my own specialty—I can get my old pay rate! See you back at the hotel tonight—and good luck in your job hunting.”
+
+Alec waved goodbye. “Let’s hope the job’s as good as you think, I never trust those things until I have my credits in my hand.”
+
+Jon walked quickly from the employment exchange, his long legs eating up the blocks. Good old Alec, he didn’t believe in anything he couldn’t touch. Perhaps he was right, but why try to be unhappy. The world wasn’t too bad this morning—his leg worked fine, prospects of a good job—he hadn’t felt this cheerful since the day he was activated.
+
+===Chinese===
+乔恩兴奋地敲了敲亚历克·迪格的后颈。「瞧那儿，正招我这个专业的活儿——我能拿回老工价！今晚旅馆见——祝你找活儿好运。」
+
+亚历克挥挥手道别。「但愿这活儿真像你想的那么好，不到信用点攥进手里，我什么都不信。」
+
+乔恩快步走出雇佣交易所，两条长腿把一个个街区甩在身后。老亚历克真够意思，凡是摸不着的东西他一概不信。也许他是对的，可何必自寻烦恼呢。今早这世界还算不赖——腿好使了，又有了份好差事的盼头——打他被激活那天起，他还从没这么痛快过。
+
+===Original===
+Turning the corner at a brisk pace he collided with a man coming from the opposite direction. Jon had stopped on the instant, but there wasn’t time to jump aside. The obese individual jarred against him and fell to the ground. From the height of elation to the depths of despair in an instant—he had injured a *human being*!
+
+He bent to help the man to his feet, but the other would have none of that. He evaded the friendly hand and screeched in a high-pitched voice.
+
+“Officer, officer, police… **Help!** I’ve been attacked—a mad robot… **Help!**”
+
+A crowd was gathering—staying at a respectful distance—but making an angry muttering noise. Jon stood motionless, his head reeling at the enormity of what he had done. A policeman pushed his way through the crowd.
+
+“Seize him, officer, shoot him down… he struck me… almost killed me…” The man shook with rage, his words thickening to a senseless babble.
+
+The policeman had his .75 recoilless revolver out and pressed against Jon’s side.
+
+===Chinese===
+他快步拐过街角，和一个迎面走来的人撞了个正着。乔恩当即刹住了脚，可已来不及闪身避让。那个大胖子撞在他身上，一屁股摔倒在地。从狂喜的云端一下子跌进绝望的深渊——他伤害了一个 *人*！
+
+他弯下腰去扶那人起来，对方却根本不领情。他躲开那只友好的手，尖着嗓子叫嚷起来。
+
+「警官，警官，警察…… **救命！** 我被人袭击了——一个发疯的机器人…… **救命！**」
+
+一群人围了上来——都隔着一段恭敬的距离——却发出一片愤怒的嗡嗡声。乔恩一动不动地站着，被自己所犯之事的严重性惊得头脑发晕。一个警察挤过人群。
+
+「抓住他，警官，毙了他……他打我……差点杀了我……」那人气得浑身发抖，话也含混成一通毫无意义的胡言乱语。
+
+警察掏出他的 .75 口径无后坐力左轮手枪，抵在了乔恩的腰上。
+
+===Original===
+“This *man* has charged you with a serious crime, *grease-can*. I’m taking you into the station house—to talk about it.” He looked around nervously, waving his gun to open a path through the tightly packed crowd. They moved back grudgingly, with murmurs of disapproval.
+
+Jon’s thoughts swirled in tight circles. How did a catastrophe like this happen, where was it going to end? He didn’t dare tell the truth, that would mean he was calling the man a liar. There had been six robots power-lined in the city since the first of the year. If he dared speak in his own defense there would be a jumper to the street lighting circuit and a seventh burnt out hulk in the police morgue.
+
+===Chinese===
+「这位 *先生* 控告你犯了一桩重罪，*油桶*。我要带你回警局——好好谈谈。」他紧张地四下张望，挥着枪在挤得密不透风的人群里开出一条道来。人们老大不情愿地往后退，嘴里嘟囔着不满。
+
+乔恩的念头在窄小的圈子里团团打转。这样一场灾难是怎么发生的，又将怎样收场？他不敢说出真相，那就等于指责那人在撒谎。自打年初以来，城里已经有六个机器人被处以电刑。他要是胆敢为自己申辩，接上一根通向路灯电路的跳线，警察停尸房里就会多出第七具烧焦的残骸。
+
+===Original===
+A feeling of resignation swept through him, there was no way out. If the man pressed charges it would mean a term of penal servitude, though it looked now as if he would never live to reach the court. The papers had been whipping up a lot of anti-robe feeling, you could feel it behind the angry voices, see it in the narrowed eyes and clenched fists. The crowd was slowly changing into a mob, a mindless mob as yet, but capable of turning on him at any moment.
+
+“What’s goin’ on here…?” It was a booming voice, with a quality that dragged at the attention of the crowd.
+
+A giant cross-continent freighter was parked at the curb. The driver swung down from the cab and pushed his way through the people. The policeman shifted his gun as the man strode up to him.
+
+===Chinese===
+一股听天由命的感觉涌遍全身，已经无路可逃。倘若那人坚持起诉，就意味着一段苦役的刑期，尽管照眼下这光景看，他恐怕活不到上法庭那天了。报纸近来一直在煽动一股强烈的反机器人情绪，你能在那些愤怒的嗓音背后感觉得到，能从一双双眯起的眼睛和攥紧的拳头里看得出来。人群正慢慢变成一群暴民，眼下手无寸铁、尚无主意，可随时都可能扑上来撕碎他。
+
+「这儿出了什么事……？」一个洪亮的嗓音响起，带着一种能把众人的注意力一把拽过去的劲头。
+
+一辆庞大的洲际重型货车停在路边。司机从驾驶室里跳下来，拨开人群走了过来。那人朝他大步逼近时，警察把枪移了移。
+
+===Original===
+“That’s my robot you got there, Jack, don’t put any holes in him!” He turned on the man who had been shouting accusations. “Fatty here, is the world’s biggest liar. The robot was standing here waiting for me to park the truck. Fatty must be as blind as he is stupid, I saw the whole thing. He knocks himself down walking into the robe, then starts hollering for the cops.”
+
+The other man could take no more. His face crimson with anger he rushed toward the trucker, his fists swinging in ungainly circles. They never landed, the truck driver put a meaty hand on the other’s face and seated him on the sidewalk for the second time.
+
+The onlookers roared with laughter, the power-lining and the robot were forgotten. The fight was between two men now, the original cause had slipped from their minds. Even the policeman allowed himself a small smile as he holstered his gun and stepped forward to separate the men.
+
+===Chinese===
+「你扣着的那是我的机器人，伙计，别给他身上钻眼儿！」他转向那个一直高声指控的人。「这位胖子啊，是全世界头号大骗子。那机器人一直站在这儿等我停车。胖子有多蠢就有多瞎，整个过程我都看见了。是他自己一头撞到机器人身上摔了一跤，然后就扯开嗓子喊警察。」
+
+那人再也忍不住了。他涨红了脸，朝货车司机冲过去，两只拳头笨拙地抡着圆圈。可一拳也没沾到身——货车司机一只厚实的大手按在那人脸上，让他第二次坐到了人行道上。
+
+围观者哄堂大笑，电刑也好、机器人也好，全被忘到了脑后。如今打架的是两个人，最初的那桩事已从他们脑海里溜得一干二净。就连那警察也忍不住微微一笑，把枪插回套里，上前去把两人拉开。
+
+===Original===
+The trucker turned towards Jon with a scowl.
+
+“Come on you aboard the truck—you’ve caused me enough trouble for one day. What a junkcan!”
+
+The crowd chuckled as he pushed Jon ahead of him into the truck and slammed the door behind them. Jamming the starter with his thumb he gunned the thunderous diesels into life and pulled out into the traffic.
+
+Jon moved his jaw, but there were no words to come out. Why had this total stranger helped him, what could he say to show his appreciation? He knew that all humans weren’t robe-haters, why it was even rumored that some humans treated robots as *equals* instead of machines. The driver must be one of these mythical individuals, there was no other way to explain his actions.
+
+===Chinese===
+货车司机皱着眉转向乔恩。
+
+「跟我上车上——你今天给我惹的麻烦够多了。真是个废铁罐！」
+
+他把乔恩推上卡车，在众人的笑声中砰地关上车门。他用拇指一按启动机，把那轰隆隆的柴油机发动起来，驶进了车流里。
+
+乔恩动了动下巴，却一个字也吐不出来。这个素不相识的人为什么要帮他，他能说些什么来表达感激？他知道并不是所有人都仇视机器人——甚至有传言说，有些人把机器人当作 *平等者* 而非机器来对待。这位司机想必就是那种传说中的人物，否则没法解释他的所作所为。
+
+===Original===
+Driving carefully with one hand the man reached up behind the dash and drew out a thin, plastikoid booklet. He handed it to Jon who quickly scanned the title, *Robot Slaves in a World Economy* by Philpott Asimov II.
+
+“If you’re caught reading that thing they’ll execute you on the spot. Better stick it between the insulation on your generator, you can always burn it if you’re picked up.
+
+“Read it when you’re alone, it’s got a lot of things in it that you know nothing about. Robots aren’t really inferior to humans, in fact they’re superior in most things. There is even a little history in there to show that robots aren’t the first ones to be treated as second class citizens. You may find it a little hard to believe, but human beings once treated each other just the way they treat robots now. That’s one of the reasons I’m active in this movement—sort of like the fellow who was burned helping others stay away from the fire.”
+
+He smiled a warm, friendly smile in Jon’s direction, the whiteness of his teeth standing out against the rich ebony brown of his features.
+
+“I’m heading towards US-1, can I drop you anywheres on the way?”
+
+“The Chainjet Building please—I’m applying for a job.”
+
+They rode the rest of the way in silence. Before he opened the door the driver shook hands with Jon.
+
+“Sorry about calling you *junkcan*, but the crowd expected it.” He didn’t look back as he drove away.
+
+===Chinese===
+那人一手稳稳地把着方向盘，另一手伸到仪表盘后面，摸出一本薄薄的塑封小册子。他递给乔恩，乔恩飞快地扫了一眼书名——《世界经济中的机器人奴隶》（*Robot Slaves in a World Economy*），菲尔波特·阿西莫夫二世（Philpott Asimov II）著。
+
+「你要是叫人逮着读这玩意儿，他们会当场把你处死。最好把它塞到你发电机隔热层中间，万一被扣住了，随时可以一把火烧掉。
+
+「趁没人的时候读，里面有很多你一无所知的东西。机器人其实并不比人类低劣，事实上大多数方面还更胜一筹。书里甚至还讲了一点历史，说明机器人并非头一批被当成二等公民来对待的。你也许会觉得难以置信，可人类曾经相互对待的方式，就跟他们如今对待机器人一模一样。这也是我积极参加这项运动的原因之一——有点像那个自己被火烧过、却帮别人躲开火坑的人。」
+
+他朝乔恩那边露出一个温暖友善的微笑，洁白的牙齿在他那深褐色的面庞上格外醒目。
+
+「我往 US-1 公路那头开，顺路能把你捎到哪儿吗？」
+
+「麻烦去钱杰特大厦——我是去应聘的。」
+
+剩下的一路他们都没再说话。开车门前，司机和乔恩握了握手。
+
+「刚才叫你 *废铁罐*，对不住——可那帮人就等着听这个。」他开车走了，头也没回。
+
+===Original===
+Jon had to wait a half hour for his turn, but the receptionist finally signalled him towards the door of the interviewer’s room. He stepped in quickly and turned to face the man seated at the transplastic desk, an upset little man with permanent worry wrinkles stamped in his forehead. The little man shoved the papers on the desk around angrily, occasionally making crabbed little notes on the margins. He flashed a birdlike glance up at Jon.
+
+“Yes, yes, be quick. What is it you want?”
+
+“You posted a help wanted notice, I—”
+
+The man cut him off with a wave of his hand. “All right let me see your I.D. tag… quickly, there are others waiting.”
+
+Jon thumbed the tag out of his waist slot and handed it across the desk. The interviewer read the code number, then began running his finger down a long list of similar figures. He stopped suddenly and looked sideways at Jon from under his lowered lids.
+
+“You have made a mistake, we have no opening for you.”
+
+===Chinese===
+乔恩等了半个钟头才轮到自己，接待员终于示意他去面试间的门口。他快步走进去，转身面向坐在那张透明塑料办公桌后的人——一个焦躁的小个子，额头上像是烙着永远也熨不平的愁纹。那小个子恼怒地把桌上的文件推来推去，不时在页边潦草地涂几个小字。他飞快地朝乔恩投来一道鸟儿般的眼光。
+
+「行行行，快点。你有什么事？」
+
+「你们贴了张招聘启事，我——」
+
+那人一抬手打断了他。「行了，让我看看你的身份牌……快点，后头还有人等着呢。」
+
+乔恩从腰间的槽口里把身份牌摁出来，隔着桌子递过去。面试官念了念上面的编码，然后开始用手指顺着一张写满类似号码的长单子往下划。他猛地停住，垂着眼皮从底下斜了乔恩一眼。
+
+「你搞错了，我们这儿没有适合你的空缺。」
+
+===Original===
+Jon began to explain to the man that the notice had requested his specialty, but he was waved to silence. As the interviewer handed back the tag he slipped a card out from under the desk blotter and held it in front of Jon’s eyes. He held it there for only an instant, knowing that the written message was recorded instantly by the robot’s photographic vision and eidetic memory. The card dropped into the ash tray and flared into embers at the touch of the man’s pencil-heater.
+
+Jon stuffed the I.D. tag back into the slot and read over the message on the card as he walked down the stairs to the street. There were six lines of typewritten copy with no signature.
+
+**To Venex Robot**: You are urgently needed on a top secret company project. There are suspected informers in the main office, so you are being hired in this unusual manner. Go at once to 787 Washington Street and ask for Mr. Coleman.
+
+Jon felt an immense sensation of relief. For a moment there, he was sure the job had been a false lead. He saw nothing unusual in the method of hiring. The big corporations were immensely jealous of their research discoveries and went to great lengths to keep them secret—at the same time resorting to any means to ferret out their business rivals’ secrets. There might still be a chance to get this job.
+
+===Chinese===
+乔恩刚要向他解释，那张启事招的正是他的专业，却又被一挥手制止了。面试官把身份牌递还给他时，从桌垫底下摸出一张卡片，举到乔恩眼前。他只举了一刹那——他清楚，那上面的文字瞬间就会被机器人的照相式视觉和过目不忘的记忆力记下来。卡片落进烟灰缸，那人的笔式加热器一碰，便腾起一阵余烬。
+
+乔恩把身份牌塞回槽口，一边下楼往街上去，一边在心里默念着卡片上的内容。那是六行打字机打的字，没有署名。
+
+**致维内克斯型机器人**：本公司一项绝密项目急需你参与。总办事处内疑有内线告密者，故以非常方式录用你。请即刻前往华盛顿街787号，找科尔曼先生（Mr. Coleman）。
+
+乔恩感到一阵如释重负。方才那一瞬间，他还以为这差事是个假线索。他并不觉得这种录用方式有什么反常。大公司对自己的研究发明护得极紧，千方百计地保密——同时又无所不用其极地刺探竞争对手的秘密。这差事也许还有戏。
+
+---
+
+===Original===
+The burly bulk of a lifter was moving back and forth in the gloom of the ancient warehouse stacking crates in ceiling-high rows. Jon called to him, the robot swung up his forklift and rolled over on noiseless tires. When Jon questioned him he indicated a stairwell against the rear wall.
+
+“Mr. Coleman’s office is down in back, the door is marked.” The lifter put his fingertips against Jon’s ear pickups and lowered his voice to the merest shadow of a whisper. It would have been inaudible to human ears, but Jon could hear him easily, the sounds being carried through the metal of the other’s body.
+
+“He’s the meanest man you ever met—he hates robots so be *ever* so polite. If you can use ‘sir’ five times in one sentence you’re perfectly safe.”
+
+Jon swept the shutter over one eye tube in a conspiratorial wink, the large mech did the same as he rolled away. Jon turned and went down the dusty stairwell and knocked gently on Mr. Coleman’s door.
+
+===Chinese===
+一座搬运工那敦实的身影正在这座古老仓库的昏暗中来回移动，把板条箱码成顶天立地的一排排。乔恩朝他喊了一声，那机器人扬起叉车，踩着无声的轮子滚了过来。乔恩向他问路，他朝后墙根的一口楼梯井指了指。
+
+「科尔曼先生的办公室就在后面，门上有牌子。」搬运工把指尖贴到乔恩的耳部拾音器上，把嗓门压到只剩一缕气音。这点声音人耳根本听不见，可乔恩却听得一清二楚——那声音是顺着对方身上的金属传过来的。
+
+「他是你这辈子见过的最刻薄的人——他恨机器人，所以千万要 *格外* 客气。你要是能在一句话里塞进五个『先生』，就保管没事。」
+
+乔恩把一只眼管上的眼帘一抹，心照不宣地眨了一下眼，那大个子机械人一边滚开一边也回了一个。乔恩转身走下满是灰尘的楼梯井，在科尔曼先生的门上轻轻敲了敲。
+
+===Original===
+Coleman was a plump little individual in a conservative purple-and-yellow business suit. He kept glancing from Jon to the Robot General Catalog checking the Venex specifications listed there. Seemingly satisfied he slammed the book shut.
+
+“Gimme your tag and back against that wall to get measured.”
+
+Jon laid his I.D. tag on the desk and stepped towards the wall. “Yes, sir, here it is, sir.” Two “sir” on that one, not bad for the first sentence. He wondered idly if he could put five of them in one sentence without the man knowing he was being made a fool of.
+
+He became aware of the danger an instant too late. The current surged through the powerful electromagnet behind the plaster flattening his metal body helplessly against the wall. Coleman was almost dancing with glee.
+
+“We got him, Druce, he’s mashed flatter than a stinking tin-can on a rock, can’t move a motor. Bring that junk in here and let’s get him ready.”
+
+===Chinese===
+科尔曼是个圆滚滚的小个子，穿着一身古板的紫黄两色西装。他不住地在乔恩和《机器人总目》（Robot General Catalog）之间来回打量，核对上面列出的维内克斯型各项规格。似乎满意了，他啪地一声合上书。
+
+「把身份牌给我，再贴到那面墙上去量量身材。」
+
+乔恩把身份牌搁在桌上，朝墙边走去。「是，先生，给，先生。」这一句里两个「先生」，头一句话就这么着，还不错。他心里漫不经心地盘算，能不能一句话塞进五个，又不让对方察觉自己被耍了。
+
+他意识到危险时已经晚了一瞬。电流涌过灰泥墙后那块强力电磁铁，把他这副金属身躯无助地死死摁在了墙上。科尔曼乐得几乎要跳起舞来。
+
+「抓住了，德鲁斯（Druce），他给压得比礁石上那只臭锡罐头还扁，一动也动不了。把那玩意儿拿进来，咱们好给他收拾妥当。」
+
+===Original===
+Druce had a mechanic’s coveralls on over his street suit and a tool box slung under one arm. He carried a little black metal can at arm’s length, trying to get as far from it as possible. Coleman shouted at him with annoyance.
+
+“That bomb can’t go off until it’s armed, stop acting like a child. Put it on that grease-can’s leg and *quick*!”
+
+Grumbling under his breath, Druce spot-welded the metal flanges of the bomb onto Jon’s leg a few inches above his knee. Coleman tugged at it to be certain it was secure, then twisted a knob in the side and pulled out a glistening length of pin. There was a cold little click from inside the mechanism as it armed itself.
+
+Jon could do nothing except watch, even his vocal diaphragm was locked by the magnetic field. He had more than a suspicion however that he was involved in something other than a “secret business deal.” He cursed his own stupidity for walking blindly into the situation.
+
+===Chinese===
+德鲁斯在外出的西服外面套了件技工连体工装，一条胳膊下挎着工具箱。他伸长手臂端着一个小黑金属罐，恨不得离它越远越好。科尔曼恼怒地冲他嚷嚷。
+
+「那炸弹不到解除保险的时候不会炸，别跟个孩子似的。把它搁到那油桶的腿上，*快点*！」
+
+德鲁斯嘴里嘟嘟囔囔，把炸弹的金属翻边点焊在乔恩膝盖上方几英寸的腿上。科尔曼拽了拽确认焊牢，然后拧了拧侧面的旋钮，抽出一截亮闪闪的销子。机关内部咔哒一声冷响，炸弹进入了待发状态。
+
+乔恩除了眼睁睁看着，什么也做不了——连他的发音膜也被磁场锁死了。不过他多半已经猜到，自己卷入的不是什么「秘密买卖」。他恨自己愚蠢，竟蒙着眼走进了这步田地。
+
+===Original===
+The magnetic field cut off and he instantly raced his extensor motors to leap forward. Coleman took a plastic box out of his pocket and held his thumb over a switch inset into its top.
+
+“Don’t make any quick moves, junkyard, this little transmitter is keyed to a receiver in that bomb on your leg. One touch of my thumb, up you go in a cloud of smoke and come down in a shower of nuts and bolts.” He signalled to Druce who opened a closet door. “And in case you want to be heroic, just think of him.”
+
+Coleman jerked his thumb at the sodden shape on the floor; a filthily attired man of indistinguishable age whose only interesting feature was the black bomb strapped tightly across his chest. He peered unseeingly from red-rimmed eyes and raised the almost empty whiskey bottle to his mouth. Coleman kicked the door shut.
+
+“He’s just some Bowery bum we dragged in, Venex, but that doesn’t make any difference to you, does it? He’s human—and a robot can’t kill *anybody*! That rummy has a bomb on him tuned to the same frequency as yours, if you don’t play ball with us he gets a two-foot hole blown in his chest.”
+
+===Chinese===
+磁场一断，他立刻把伸展马达轰到全速想要扑上前去。科尔曼从兜里掏出一个塑料盒子，大拇指悬在盒顶嵌着的一个开关上。
+
+「别乱动，破铜烂铁，这个小发射器对准了你腿上那颗炸弹里的接收器。我拇指一摁，你就砰地化作一团烟，噼里啪啦落下一堆螺母螺钉。」他朝德鲁斯一示意，德鲁斯打开了一扇壁橱门。「你要是想逞英雄，就想想他。」
+
+科尔曼朝地上一团醉软的身影努了努嘴——那是个浑身污秽、辨不出年纪的男人，唯一惹眼之处，是胸前紧紧绑着一颗黑色炸弹。他从一对红肿的眼里茫然地瞪着，举起一只差不多见了底的威士忌酒瓶凑到嘴边。科尔曼一脚把门踢上。
+
+「他不过是我们从鲍里街拖来的一个流浪汉，维内克斯，可这对你没什么两样，对吧？他是个人——而机器人不能杀 *任何人*！那醉鬼身上绑的炸弹调的是和你一样的频率，你要是不跟我们好好合作，他胸口就会被炸出一个两英尺的大窟窿。」
+
+===Original===
+Coleman was right, Jon didn’t dare make any false moves. All of his early mental training as well as Circuit 92 sealed inside his brain case would prevent him from harming a human being. He felt trapped, caught by these people for some unknown purpose.
+
+Coleman had pushed back a tarpaulin to disclose a ragged hole in the concrete floor, the opening extended into the earth below. He waved Jon over.
+
+“The tunnel is in good shape for about thirty feet, then you’ll find a fall. Clean all the rock and dirt out until you break through into the storm sewer, then come back. And you better be alone. If you tip the cops both you and the old stew go out together—now move.”
+
+The shaft had been dug recently and shored with packing crates from the warehouse overhead. It ended abruptly in a wall of fresh sand and stone. Jon began shoveling it into the little wheelbarrow they had given him.
+
+===Chinese===
+科尔曼说得对，乔恩不敢轻举妄动。他早年所受的全部精神训练，以及封在他脑壳里的 92 号回路（Circuit 92），都会阻止他伤害人类。他觉得自己像掉进了陷阱，被这帮人不知为了什么目的逮住了。
+
+科尔曼掀开一块防水帆布，露出混凝土地板上一个参差不齐的洞口，那开口一直延伸到下方的泥土里。他朝乔恩招了招手。
+
+「隧道前面大约三十英尺还算结实，再往后就有一处塌方。你把石头泥沙全清干净，一直挖通到暴雨下水道为止，然后回来。还有，你最好是一个人。你要是敢向警察走漏风声，你和那老酒鬼就一块儿上路——现在就动。」
+
+这竖井是不久前挖的，用头顶仓库里的板条箱撑着四壁。它在一堵新翻起的沙石壁前戛然而止。乔恩开始把沙石铲进他们给他的那辆小独轮车里。
+
+===Original===
+He had emptied four barrow loads and was filling the fifth when he uncovered the hand, a robot’s hand made of green metal. He turned his headlight power up and examined the hand closely, there could be no doubt about it. These gaskets on the joints, the rivet pattern at the base of the thumb meant only one thing, it was the dismembered hand of a Venex robot.
+
+Quickly, yet gently, he shoveled away the rubble behind the hand and unearthed the rest of the robot. The torso was crushed and the power circuits shorted, battery acid was dripping from an ugly rent in the side. With infinite care Jon snapped the few remaining wires that joined the neck to the body and laid the green head on the barrow. It stared at him like a skull, the shutters completely dilated, but no glow of life from the tubes behind them.
+
+He was scraping the mud from the number on the battered chestplate when Druce lowered himself into the tunnel and flashed the brilliant beam of a hand-spot down its length.
+
+“Stop playing with that junk and get digging—or you’ll end up the same as him. This tunnel has gotta be through by tonight.”
+
+===Chinese===
+他已倒空了四车，正铲第五车时，铲子下面露出了那只手——一只绿色的金属机器人手掌。他把前灯的功率调亮，凑近细看，这一点毋庸置疑。关节上的密封垫、拇指根部那排铆钉的排列方式，只意味着一件事：这是一只维内克斯型机器人被卸下来的手。
+
+他赶紧却又轻手轻脚地把手后面的瓦砾铲开，把那机器人的其余部分挖了出来。躯干被压扁了，动力线路短路了，电池酸液正从侧面一道丑陋的裂口里往下滴。乔恩万分小心地掐断脖子和身体之间仅剩的几根连线，把那颗绿色的头颅搁到独轮车上。它像一颗骷髅似的瞪着他，眼帘大张，可后面的眼管里却没有一丝生命的微光。
+
+他正刮去那块瘪塌的胸甲上的编号泥污，德鲁斯下了隧道，把一束手提聚光灯雪亮的光柱顺着隧道照过来。
+
+「别摆弄那堆破烂了，快挖——不然你下场和他一样。这条隧道今晚非得挖通不可。」
+
+===Original===
+Jon put the dismembered parts on the barrow with the sand and rock and pushed the whole load back up the tunnel, his thoughts running in unhappy circles. A dead robot was a terrible thing, and one of his family too. But there was something wrong about this robot, something that was quite inexplicable, the number on the plate had been “17,” yet he remembered only too well the day that a water-shorted motor had killed Venex 17 in the Orange Sea.
+
+It took Jon four hours to drive the tunnel as far as the ancient granite wall of the storm sewer. Druce gave him a short pinch bar and he levered out enough of the big blocks to make a hole large enough to let him through into the sewer.
+
+When he climbed back into the office he tried to look casual as he dropped the pinch bar to the floor by his feet and seated himself on the pile of rubble in the corner. He moved around to make a comfortable seat for himself and his fingers grabbed the severed neck of Venex 17.
+
+===Chinese===
+乔恩把那些残肢连同沙石一起放到独轮车上，把整车推回隧道那一头，脑子里盘着一圈圈不快的念头。一个死去的机器人是件可怕的事，何况还是同族。可这个机器人有哪儿不对劲，有某种叫人百思不得其解的东西——那牌子上的编号是「17」，可他记得一清二楚，维内克斯17号早就因为马达进水短路，死在橙海里了。
+
+乔恩足足花了四个钟头，才把隧道挖到暴雨下水道那道古老的花岗石墙根。德鲁斯给了他一根短撬棍，他撬下足够多的大石块，撬出一个能容他钻进下水道的洞。
+
+他爬回办公室时，尽力装出若无其事的样子，把撬棍随手丢在脚边，在角落那堆瓦砾上坐了下来。他挪了挪身子给自己垫了个舒服的座儿，手指顺势抓住了维内克斯17号那截断颈。
+
+===Original===
+Coleman swiveled around in his chair and squinted at the wall clock. He checked the time against his tiepin watch, with a grunt of satisfaction he turned back and stabbed a finger at Jon.
+
+“Listen, you green junk-pile, at 1900 hours you’re going to do a job, and there aren’t going to be any slip ups. You go down that sewer and into the Hudson River. The outlet is under water, so you won’t be seen from the docks. Climb down to the bottom and walk 200 yards north, that should put you just under a ship. Keep your eyes open, *but don’t show any lights*! About halfway down the keel of the ship you’ll find a chain hanging.
+
+“Climb the chain, pull loose the box that’s fastened to the hull at the top and bring it back here. No mistakes—or you know what happens.”
+
+Jon nodded his head. His busy fingers had been separating the wires in the amputated neck. When they had been straightened and put into a row he memorized their order with one flashing glance.
+
+He ran over the color code in his mind and compared it with the memorized leads. The twelfth wire was the main cranial power lead, number six was the return wire.
+
+===Chinese===
+科尔曼在转椅里一旋，眯眼看了看墙上的钟。他又对着领带夹上的表核对了一下时间，满意地哼了一声，回过身来，一指头戳向乔恩。
+
+「听着，你这堆绿色的破烂，十九点整你要去办一件事，不许出一点岔子。你顺着下水道下去，进哈得孙河。出口在水面以下，码头上的人看不见你。下到河底，向北走两百码，那位置应该正好在一艘船底下。把眼睛擦亮，*但绝不许亮灯*！顺着船的龙骨走大约一半的地方，你会看到垂着一条链子。
+
+「爬上链子，把固定在船舷顶部的那只箱子拽下来，带回来。不许有差错——不然你知道会有什么后果。」
+
+乔恩点了点头。他那双忙碌的手指一直在拆分断颈里的导线。等把它们捋直、排成一排，他电光石火般的一瞥便记住了它们的次序。
+
+他在脑子里过了一遍色码，与记下的引线一一比对。第十二根是颅脑主电源线，第六根是回路线。
+
+===Original===
+With his precise touch he separated these two from the pack and glanced idly around the room. Druce was dozing on a chair in the opposite corner. Coleman was talking on the phone, his voice occasionally rising in a petulant whine. This wasn’t interfering with his attention to Jon—and the radio switch still held tightly in left hand.
+
+Jon’s body blocked Coleman’s vision, as long as Druce stayed asleep he would be able to work on the head unobserved. He activated a relay in his forearm and there was a click as the waterproof cover on an exterior socket swung open. This was a power outlet from his battery that was used to operate motorized tools and lights underwater.
+
+If Venex 17’s head had been severed for less than three weeks he could reactivate it. Every robot had a small storage battery inside his skull, if the power to the brain was cut off the battery would provide the minimum standby current to keep the brain alive. The robe would be unconscious until full power was restored.
+
+===Chinese===
+他凭着精准的触觉把这两根从线束里分出来，漫不经心地四下扫了一眼。德鲁斯在对角的一把椅子上打盹。科尔曼正在打电话，嗓音时不时地拔高成一种焦躁的抱怨。这并没有分散他对乔恩的注意——而那只无线电开关仍旧紧紧攥在他左手里。
+
+乔恩的身体挡住了科尔曼的视线，只要德鲁斯不醒，他就能不被察觉地对这颗头颅动手脚。他激活前臂里的一具继电器，咔哒一声，前臂上一个插座的防水盖弹开了。这是从他的电池引出的一个电源输出口，用来在水下驱动电动工具和灯具。
+
+如果维内克斯17号的头颅被割下来还不到三个星期，他就能重新激活它。每个机器人脑壳里都有一只小蓄电池，一旦通向大脑的电源被切断，这只电池就会供出最低限度的待机电流，让大脑活着。在完全恢复供电之前，这个机器人将一直处于昏迷之中。
+
+===Original===
+Jon plugged the wires into his arm-outlet and slowly raised the current to operating level. There was a tense moment of waiting, then 17’s eye shutters suddenly closed. When they opened again the eye tubes were glowing warmly. They swept the room with one glance then focused on Jon.
+
+The right shutter clicked shut while the other began opening and closing in rapid fashion. It was International code—being sent as fast as the solenoid could be operated. Jon concentrated on the message.
+
+Telephone—call emergency operator—tell her “signal 14” help will—
+
+The shutter stopped in the middle of a code group, the light of reason dying from the eyes.
+
+For one instant Jon’s heart leaped in panic, until he realized that 17 had deliberately cut the power. Druce’s harsh voice rasped in his ear.
+
+“What you doing with that? None of your funny robot tricks. I know your kind, plotting all kinds of things in them tin domes.” His voice trailed off into a stream of incomprehensible profanity. With sudden spite he lashed his foot out and sent 17’s head crashing against the wall.
+
+===Chinese===
+乔恩把导线插进手臂的输出口，慢慢把电流升到工作电压。一阵紧张的等待之后，17号的眼帘忽然合上了。再睁开时，眼管里透出温暖的光。它们一扫而过环顾室内，然后聚焦在乔恩身上。
+
+右边的眼帘咔地一合，另一只则开始急速地一开一合。那是国际电码——以电磁线圈所能操作的最快速度拍发出来。乔恩全神贯注地读着那段讯息。
+
+打电话——叫紧急接线员——告诉她「14号信号」援兵将——
+
+眼帘停在一个码组的中间，理性的光芒从那双眼睛里熄灭了。
+
+有那么一瞬间乔恩心里一慌，直到他明白过来：是17号自己有意切断的电源。德鲁斯粗嘎的嗓音在他耳边刮响。
+
+「你拿那玩意儿干什么？少来你那套机器人的鬼把戏。我了解你们这种货色，在那些锡脑壳里成天盘算着种种名堂。」他的话尾拖成一串不知所云的咒骂。他忽然恶意地一脚踢出，把17号的头撞得砰地砸在墙上。
+
+===Original===
+The dented, green head rolled to a stop at Jon’s feet, the face staring up at him in mute agony. It was only Circuit 92 that prevented him from injuring a *human*. As his motors revved up to send him hurtling forward the control relays clicked open. He sank against the debris, paralyzed for the instant. As soon as the rush of anger was gone he would regain control of his body.
+
+They stood as if frozen in a tableau. The robot slumped backward, the man leaning forward, his face twisted with unreasoning hatred. The head lay between them like a symbol of death.
+
+Coleman’s voice cut through the air of tenseness like a knife.
+
+“*Druce*, stop playing with the grease-can and get down to the main door to let Little Willy and his junk-brokers in. You can have it all to yourself afterward.”
+
+The angry man turned reluctantly, but pushed out of the door at Coleman’s annoyed growl. Jon sat down against the wall, his mind sorting out the few facts with lightning precision. There was no room in his thoughts for Druce, the man had become just one more factor in a complex problem.
+
+===Chinese===
+那颗瘪了一块的绿色头颅滚到乔恩脚边停住，脸朝上无声地、痛苦地望着他。唯有一点阻止了他去伤害一个 *人*——那就是 92 号回路。当他的马达轰鸣着要让他猛扑上前时，控制继电器咔嗒一声断开了。他瘫倒在瓦砾堆上，暂时动弹不得。只要这股怒潮一退，他就能重新控制自己的身体。
+
+他们俩仿佛冻成了一组定格。机器人向后瘫软，那人探身向前，脸因无来由的仇恨而扭曲。那颗头颅横在他们中间，像一个死亡的象征。
+
+科尔曼的声音像刀子一样划破了紧张的空气。
+
+「*德鲁斯*，别再跟那油桶瞎纠缠了，下去把大门打开，放小威利和他那帮废铁掮客进来。完了之后它随你怎么处置。」
+
+那愤怒的男人老大不情愿地转过身，但在科尔曼恼怒的喝斥下还是推门出去了。乔恩靠着墙坐下，脑子以闪电般的精确梳理着那寥寥几条线索。他的思绪里已没有德鲁斯的位置——那人只是这道复杂难题里又一个变量罢了。
+
+===Original===
+Call the emergency operator—that meant this was no local matter, responsible authorities must be involved. Only the government could be behind a thing as major as this. Signal 14—that inferred a complex set of arrangements, forces that could swing into action at a moment’s notice. There was no indication where this might lead, but the only thing to do was to get out of here and make that phone call. And quick. Druce was bringing in more people, junk-brokers, whatever they were. Any action that he took would have to be done before they returned.
+
+Even as Jon followed this train of logic his fingers were busy. Palming a wrench, he was swiftly loosening the main retaining nut on his hip joint. It dropped free in his hand, only the pivot pin remained now to hold his leg on. He climbed slowly to his feet and moved towards Coleman’s desk.
+
+“Mr. Coleman, sir, it’s time to go down to the ship now, should I leave now, sir?”
+
+Jon spoke the words slowly as he walked forward, apparently going to the door, but angling at the same time towards the plump man’s desk.
+
+“You got thirty minutes yet, go sit—*say*…!”
+
+The words were cut off. Fast as a human reflex is, it is the barest crawl compared to the lightning action of electronic reflex. At the instant Coleman was first aware of Jon’s motion, the robot had finished his leap and lay sprawled across the desk, his leg off at the hip and clutched in his hand.
+
+===Chinese===
+打电话叫紧急接线员——这意味着这不是一桩地方上的小事，必然牵涉到负责的权威部门。能把这么大一件事罩在背后的，只有政府。14号信号——那暗示着一套周密的部署，一支能在一声令下便立刻行动的力量。这事会把人引向何方，还看不出端倪，但唯一的办法就是逃出这里，去打那个电话。而且要快。德鲁斯正把更多的人带进来，废铁掮客——管他们是什么。他采取的任何行动，都必须在他们回来之前完成。
+
+就在乔恩顺着这条思路往下想的同时，他的手指已经忙开了。他暗暗握住一把扳手，飞快地拧松了髋关节上的主固定螺母。螺母脱手落入掌心，如今只剩一根枢销还连着那条腿。他慢慢站起来，朝科尔曼的办公桌走去。
+
+「科尔曼先生，先生，现在该下到船那边去了吧，我这就出发吗，先生？」
+
+乔恩一边慢慢地说着话一边往前走，看样子像是朝门口去，同时却斜斜地拐向那胖子办公桌的方向。
+
+「你还有半个钟头呢，去坐——*哎*……！」
+
+话被打断了。人类的反应再快，和电子反射那闪电般的动作相比，也不过是慢得不能再慢的爬行。在科尔曼刚刚察觉到乔恩动作的那一刹那，机器人已经完成了那一跃，横趴在办公桌上，一条腿从髋关节处卸了下来，攥在手里。
+
+===Original===
+“**You’ll kill yourself if you touch the button!**”
+
+The words were part of the calculated plan. Jon bellowed them in the startled man’s ear as he stuffed the dismembered leg down the front of the man’s baggy slacks. It had the desired effect, Coleman’s finger stabbed at the button but stopped before it made contact. He stared down with bulging eyes at the little black box of death peeping out of his waistband.
+
+Jon hadn’t waited for the reaction. He pushed backward from the desk and stopped to grab the stolen pinch bar off the floor. A mighty one-legged leap brought him to the locked closet; he stabbed the bar into the space between the door and frame and heaved.
+
+Coleman was just starting to struggle the bomb out of his pants when the action was over. The closet open, Jon seized the heavy strap holding the second bomb on the rummy’s chest and snapped it like a thread. He threw the bomb into Coleman’s corner, giving the man one more thing to worry about. It had cost him a leg, but Jon had escaped the bomb threat without injuring a human. Now he had to get to a phone and make that call.
+
+===Chinese===
+「**你一碰那按钮，就等于自杀！**」
+
+这句话是周密计划的一环。乔恩在这受惊之人的耳边吼出这句话的同时，把那条卸下来的腿塞进了那人松垮长裤的前裆。这一招奏了效——科尔曼的手指戳向按钮，却在触到之前硬生生收住了。他瞪大眼睛，盯着从自己裤腰里探出头来的那个小小的黑色死亡之匣。
+
+乔恩没等对方的反应。他从桌上一蹬后仰，顺势抄起地上那根偷来的撬棍。一条腿一使劲，他跃到那扇上锁的壁橱前；他把撬棍插进门与门框的缝隙，猛地一压。
+
+科尔曼刚刚开始手忙脚乱地把炸弹从裤子里往外掏时，一切已经结束了。壁橱大开，乔恩一把抓住醉汉胸前固定第二颗炸弹的那条粗皮带，像扯断一根线似的扯断了它。他把炸弹扔到科尔曼那个角落，又给这人添了一桩心事。这代价是一条腿，但乔恩在没有伤害人类的前提下，摆脱了炸弹的威胁。现在他得找到一部电话，打那个电话。
+
+===Original===
+Coleman stopped tugging at the bomb and plunged his hand into the desk drawer for a gun. The returning men would block the door soon, the only other exit from the room was a frosted-glass window that opened onto the mammoth bay of the warehouse.
+
+Jon Venex plunged through the window in a welter of flying glass. The heavy thud of a recoilless .75 came from the room behind him and a foot-long section of metal window frame leaped outward. Another slug screamed by the robot’s head as he scrambled toward the rear door of the warehouse.
+
+He was a bare thirty feet away from the back entrance when the giant door hissed shut on silent rollers. All the doors would have closed at the same time, the thud of running feet indicated that they would be guarded as well. Jon hopped a section of packing cases and crouched out of sight.
+
+He looked up over his head, there stretched a webbing of steel supports, crossing and recrossing until they joined the flat expanse of the roof. To human eyes the shadows there deepened into obscurity, but the infrared from a network of steam pipes gave Jon all the illumination he needed.
+
+===Chinese===
+科尔曼不再扯那炸弹，一头把手探进抽屉去摸枪。回来的人很快就会堵住门，这房间里唯一的另一条出路，是一扇通向仓库那巨大货场的毛玻璃窗。
+
+乔恩·维内克斯在一阵纷飞的碎玻璃中冲出了窗户。身后屋里传来无后坐力 .75 口径枪一声沉闷的轰响，一截一英尺长的金属窗框向外蹦了出去。在他连滚带爬扑向仓库后门时，又一发子弹贴着他的脑袋尖叫而过。
+
+他离后门不过三十英尺，那扇巨大的门却已在无声的滚轮上嘶地合拢了。所有的门想必是同时关上的，那一阵纷乱的跑步声表明，它们也已被看守起来。乔恩跳过一排板条箱，蹲下身藏了起来。
+
+他抬头望向头顶，那里纵横交织着一片钢架支撑，一道道交叉盘错，最后汇入屋顶那片平坦的穹顶。在人眼看来，那里的阴影浓重成一片幽暗，可蒸汽管道网散发的红外线，给了乔恩所需要的一切照明。
+
+===Original===
+The men would be quartering the floor of the warehouse soon, his only chance to escape recapture or death would be over their heads. Besides this, he was hampered by the loss of his leg. In the rafters he could use his arms for faster and easier travel.
+
+Jon was just pulling himself up to one of the topmost cross beams when a hoarse shout from below was followed by a stream of bullets. They tore through the thin roof, one slug clanged off the steel beam under his body. Waiting until three of the newcomers had started up a nearby ladder, Jon began to quietly work his way towards the back of the building.
+
+Safe for the moment, he took stock of his position. The men were spread out through the building, it could only be a matter of time before they found him. The doors were all locked and—he had made a complete circuit of the building to be sure—there were no windows that he could force—the windows were bolted as well. If he could call the emergency operator the unknown friends of Venex 17 might come to his aid. This, however, was out of the question. The only phone in the building was on Coleman’s desk. He had traced the leads to make sure.
+
+===Chinese===
+那些人很快就会在仓库的地面上来回搜索，他逃脱重新落网或一死的唯一机会，就在他们头顶之上。何况他少了一条腿，受到拖累。到了屋架之间，他就能靠双臂移动得更快更省力。
+
+乔恩正把自己拉上最高处的一根横梁，下面一声粗嘎的吆喝紧接着便是一串子弹。子弹撕裂了薄薄的屋顶，一发当的一声擦过他身下的钢梁。他等那三个新来的开始爬上附近一架梯子，便悄悄地朝建筑后部挪去。
+
+暂时安全了，他盘点了一下自己的处境。那些人已散布在整座建筑里，找到他只是时间问题。所有的门都锁着，而且——他已绕着整座建筑走过一圈，确信无疑——没有一扇他撬得开的窗户，窗户也全从里面拴死了。如果他能叫通紧急接线员，维内克斯17号那些素不相识的朋友也许会来救他。然而这根本办不到。整座建筑里唯一的电话就在科尔曼的办公桌上。他已顺着线路查探过，确定无疑。
+
+===Original===
+His eyes went automatically to the cables above his head. Plastic gaskets were set in the wall of the building, through them came the power and phone lines. The phone line! That was all he needed to make a call.
+
+With smooth, fast motions he reached up and scratched a section of wire bare. He laughed to himself as he slipped the little microphone out of his left ear. Now he was half deaf as well as half lame—he was literally giving himself to this cause. He would have to remember the pun to tell Alec Diger later, if there was a later. Alec had a profound weakness for puns.
+
+Jon attached jumpers to the mike and connected them to the bare wire. A touch of the ammeter showed that no one was on the line. He waited a few moments to be sure he had a dial tone then sent the eleven carefully spaced pulses that would connect him with the local operator. He placed the mike close to his mouth.
+
+“Hello, operator. Hello, operator. I cannot hear you so do not answer. Call the emergency operator—signal 14, I repeat—signal 14.”
+
+===Chinese===
+他的目光不由自主地落向头顶的电缆。建筑的墙体上嵌着塑料密封圈，动力线和电话线都从那里穿进来。电话线！有了它他就能打电话了。
+
+他动作利索快捷，伸手把一段电线的绝缘层刮了个干净。他把左耳里那只小麦克风抠出来时，自己都笑了。这会儿他半聋又半瘸——他简直是把自己整个人都搭进这件事里了。这谐音梗他得记下来回头讲给亚历克·迪格听——如果还有个回头的话。亚历克对谐音梗有一种深沉的偏爱。
+
+乔恩给麦克风接上跳线，连到那截裸线上。用电流计一搭，线上没人占用。他等了片刻确认有了拨号音，便发出十一个精心间隔的脉冲——那会接通本地接线员。他把麦克风凑到嘴边。
+
+「喂，接线员。喂，接线员。我听不见你说话，所以请不必回答。请转接紧急接线员——14号信号，我重复一遍——14号信号。」
+
+===Original===
+Jon kept repeating the message until the searching men began to approach his position. He left the mike connected—the men wouldn’t notice it in the dark but the open line would give the unknown powers his exact location. Using his fingertips he did a careful traverse on an I-beam to an alcove in the farthest corner of the room. Escape was impossible, all he could do was stall for time.
+
+“Mr. Coleman, I’m sorry I ran away.” With the volume on full his voice rolled like thunder from the echoing walls.
+
+He could see the men below twisting their heads vainly to find the source.
+
+“If you let me come back and don’t kill me I will do your work. I was afraid of the bomb, but now I am afraid of the guns.” It sounded a little infantile, but he was pretty sure none of those present had any sound knowledge of robotic intelligence.
+
+“Please let me come back… sir!” He had almost forgotten the last word, so he added another “Please, sir!” to make up.
+
+Coleman needed that package under the boat very badly, he would promise anything to get it. Jon had no doubts as to his eventual fate, all he could hope to do was kill time in the hopes that the phone message would bring aid.
+
+“Come on down, Junky, I won’t be mad at you—if you follow directions.” Jon could hear the hidden anger in his voice, the unspoken hatred for a robe who dared lay hands on him.
+
+===Chinese===
+乔恩一遍又一遍地重复着这段话，直到搜索的人开始逼近他的位置。他让麦克风仍旧接着——那些人在黑暗中不会注意到它，可这条接通了的线路会把他的确切位置透露给那些未知的势力。他用指尖小心翼翼地沿着一根工字钢横移到房间最远角落的一个凹龛里。逃跑是不可能的了，他所能做的只是拖延时间。
+
+「科尔曼先生，对不起，我跑了。」他把音量开到最大，声音如雷鸣般从四壁滚过。
+
+他能看见下面的人徒劳地扭着脑袋寻找声音的来源。
+
+「要是你让我回去，别杀我，我就替你干活。我先前是怕那炸弹，可现在我怕的是枪。」这听着有点孩子气，但他相当肯定，在场的人对机器人的智力并无多少可靠的认识。
+
+「请让我回去吧……先生！」他差点忘了最后那个词，于是又补上一个「求您了，先生！」来凑数。
+
+科尔曼极其迫切地需要船底下那只箱子，为了得到它他什么都会答应。乔恩对自己的下场毫不怀疑，他所能指望的，只有尽量消磨时间，好让那通电话召来救兵。
+
+「下来吧，破烂，我不生你的气——只要你听话。」乔恩听得出他嗓音里压着的怒火，那是对一个竟敢对他动手的机器人无言的仇恨。
+
+===Original===
+The descent wasn’t difficult, but Jon did it slowly with much apparent discomfort. He hopped into the center of the floor—leaning on the cases as if for support. Coleman and Druce were both there as well as a group of hard-eyed newcomers. They raised their guns at his approach but Coleman stopped them with a gesture.
+
+“This is *my* robe, boys, I’ll see to it that he’s happy.”
+
+He raised his gun and shot Jon’s remaining leg off. Twisted around by the blast, Jon fell helplessly to the floor. He looked up into the smoking mouth of the .75.
+
+“Very smart for a tin-can, but not smart enough. We’ll get the junk on the boat some other way, some way that won’t mean having you around under foot.” Death looked out of his narrowed eyes.
+
+===Chinese===
+下来并不难，可乔恩慢吞吞地挪着，装出十分吃力的样子。他单脚蹦到地板中央，靠在那些板条箱上，仿佛要借力支撑。科尔曼和德鲁斯都在，还有一群目光凶狠的新来者。他一靠近，他们便端起枪，但科尔曼一抬手制止了他们。
+
+「这是我 *自己* 的机器人，弟兄们，我会让他过得舒舒服服的。」
+
+他举枪打断了乔恩剩下的那条腿。被那一枪的气浪拧得转了半圈，乔恩无助地栽倒在地。他仰头望进 .75 口径枪口那一缕青烟里。
+
+「对一个锡罐头来说算是挺聪明了，可惜还不够聪明。船底下的货我们另想法子去拿，用不着你在这儿碍手碍脚。」他那双眯起的眼睛里透出杀气。
+
+===Original===
+Less than two minutes had passed since Jon’s call. The watchers must have been keeping 24 hour stations waiting for Venex 17’s phone message.
+
+The main door went down with the sudden scream of torn steel. A whippet tank crunched over the wreck and covered the group with its multiple pom-poms. They were an instant too late, Coleman pulled the trigger.
+
+Jon saw the tensing trigger finger and pushed hard against the floor. His head rolled clear but the bullet tore through his shoulder. Coleman didn’t have a chance for a second shot, there was a fizzling hiss from the tank and the riot ports released a flood of tear gas. The stricken men never saw the gas-masked police that poured in from the street.
+
+===Chinese===
+自乔恩那通电话以来，过去了不到两分钟。那些监视者想必一直保持着二十四小时的值守，专等维内克斯17号的那通电话。
+
+大门在一阵撕裂钢铁的尖啸声中轰然倒塌。一辆惠比特式坦克碾过残骸冲了进来，一排排多管砰砰炮对准了这一伙人。他们还是晚了一瞬——科尔曼扣动了扳机。
+
+乔恩看见那根扣紧扳机的手指，拼命往地板上一蹬。他的脑袋偏开了，子弹却打穿了肩膀。科尔曼再没机会开第二枪了——坦克嘶地一声，防暴口里涌出一股催泪弹。那些被撂倒的人根本没看见从街上涌入的、戴着防毒面具的警察。
+
+---
+
+===Original===
+Jon lay on the floor of the police station while a tech made temporary repairs on his leg and shoulder. Across the room Venex 17 was moving his new body with evident pleasure.
+
+“Now this really feels like *something*! I was sure my time was up when that land slip caught me. But maybe I ought to start from the beginning.” He stamped across the room and shook Jon’s inoperable hand.
+
+“The name is Wil Counter-4951L3, not that *that* means much any more. I’ve worn so many different bodies that I forget what I originally looked like. I went right from factory-school to a police training school—and I have been on the job ever since—Force of Detectives, Sergeant Jr. grade, Investigation Department. I spend most of my time selling candy bars or newspapers, or serving drinks in crumb joints. Gather information, make reports and keep tab on guys for other departments.
+
+“This last job—and I’m sorry I had to use a Venex identity, I don’t think I brought any dishonor to your family—I was on loan to the Customs department. Seems a ring was bringing uncut junk—heroin—into the country. F.B.I. tabbed all the operators here, but no one knew how the stuff got in. When Coleman, he’s the local big-shot, called the agencies for an underwater robot, I was packed into a new body and sent running.
+
+“I alerted the squad as soon as I started the tunnel, but the damned thing caved in on me before I found out what ship was doing the carrying. From there on you know what happened.
+
+“Not knowing I was out of the game the squad sat tight and waited. The hop merchants saw a half million in snow sailing back to the old country so they had you dragged in as a replacement. You made the phone call and the cavalry rushed in at the last moment to save two robots from a rusty grave.”
+
+===Chinese===
+乔恩躺在警察局的地板上，一名技工正给他的腿和肩膀做临时修补。房间那头，维内克斯17号正乐滋滋地活动着他的新身体。
+
+「这下可真有点 *意思* 了！塌方压住我那会儿，我还以为自己的大限到了呢。不过也许我该从头说起。」他咚咚地走过房间，握了握乔恩那只还没法动弹的手。
+
+「名字是威尔·康特-4951L3（Wil Counter-4951L3），虽说如今这名字已不怎么作数了。我换过太多不同的身体，连自己原本长什么样都忘了。我从厂办学校一毕业就进了警察训练学校——打那以后就一直干这一行——侦探队，初级警长，调查科。我大半时间都在卖糖果棒啦、报纸啦，或者在乌烟瘴气的小馆子里端酒。搜集情报、写报告、替别的部门盯梢。
+
+「这最后一桩差事——抱歉不得不借用了维内克斯的身份，我想我没给你们这一族丢脸吧——我是借调给海关的。好像有个团伙正把未提纯的货——海洛因——往国内运。F.B.I. 把这儿的操盘手全盯上了，可谁也不知道货是怎么进来的。等本地的头面人物科尔曼向各机构要一个水下作业的机器人时，我就被打包进一具新身体，派了过来。
+
+「我一开始挖那条隧道就通知了小队，可那该死的隧道在我查明是哪条船在运货之前就把我埋了。往后的情况，你就都知道了。
+
+「小队不知道我已经出局，便一直按兵不动等着。那帮贩毒的眼看半百万的白粉要被运回老家，就把你抓来顶替。你打了那通电话，骑兵队在最后关头冲了进来，从一座锈蚀的坟坑里救出了两个机器人。」
+
+===Original===
+Jon, who had been trying vainly to get in a word, saw his chance as Wil Counter turned to admire the reflection of his new figure in a window.
+
+“You shouldn’t be telling me those things—about your police investigations and department operations. Isn’t this information supposed to be secret? Specially from robots!”
+
+“Of course it is!” was Wil’s airy answer. “Captain Edgecombe—he’s the head of my department—is an expert on all kinds of blackmail. I’m supposed to tell you so much confidential police business that you’ll have to either join the department or be shot as a possible informer.” His laughter wasn’t shared by the bewildered Jon.
+
+“Truthfully, Jon, we need you and can use you. Robes that can think fast and act fast aren’t easy to find. After hearing about the tricks you pulled in that warehouse, the Captain swore to decapitate me permanently if I couldn’t get you to join up. Do you need a job? Long hours, short pay—but guaranteed to never get boring.”
+
+Wil’s voice was suddenly serious. “You saved my life, Jon—those snowbirds would have left me in that sandpile until all hell froze over. I’d like you for a mate, I think we could get along well together.” The gay note came back into his voice, “And besides that, I may be able to save your life some day—I hate owing debts.”
+
+===Chinese===
+乔恩一直想插句话却插不上，这会儿趁威尔·康特转过身去对着窗户欣赏自己新身形的倒影，抓住了机会。
+
+「你不该把这些告诉我——你的警方侦查啦、部门的行动啦。这些情报不是应该保密吗？尤其不能对机器人透露！」
+
+「那当然！」威尔回答得轻飘飘的。「埃奇科姆队长（Captain Edgecombe）——他就是我那个部门的主管——是各种要挟手段的行家。我的任务就是把这么多警方的机密内情倒给你，让你不是加入我们部门，就是作为可能的告密者被一枪崩了。」他哈哈笑了起来，可一头雾水的乔恩却笑不出来。
+
+「说真的，乔恩，我们需要你，也用得上你。脑子转得快、手脚动得快的机器人可不好找。听说了你在那座仓库里耍的那几手之后，队长发誓说，我要是拉不来你入伙，就永远砍掉我的脑袋。你需要一份工作吗？工时长、工钱少——但保证绝不会无聊。」
+
+威尔的声音忽然严肃起来。「你救了我的命，乔恩——那帮贩白粉的要不是你，会把我扔在那堆沙子里，一直扔到地狱结冰。我想和你搭伙，我觉得我们能处得来。」那股轻快的调子又回到了他的嗓音里，「再说了，说不定哪天我还能救你一命呢——我最讨厌欠债。」
+
+---
+
+===Original===
+The tech was finished, he snapped his tool box shut and left. Jon’s shoulder motor was repaired now, he sat up. When they shook hands this time it was a firm clasp. The kind you know will last awhile.
+
+===Chinese===
+技工干完了活，啪地合上工具箱走了。乔恩的肩部马达已修好，他坐了起来。这回他们再握手时，是一次结结实实的紧握。是那种你知道能持续一阵子的握手。
+
+---
+
+===Original===
+Jon stayed in an empty cell that night. It was gigantic compared to the hotel and barrack rooms he was used to. He wished that he had his missing legs so he could take a little walk up and down the cell. He would have to wait until the morning. They were going to fix him up then before he started the new job.
+
+He had recorded his testimony earlier and the impossible events of the past day kept whirling around in his head. He would think about it some other time, right now all he wanted to do was let his overworked circuits cool down, if he only had something to read, to focus his attention on. Then, with a start, he remembered the booklet. Everything had moved so fast that the earlier incident with the truck driver had slipped his mind completely.
+
+He carefully worked it out from behind the generator shielding and opened the first page of *Robot Slaves in a World Economy*. A card slipped from between the pages and he read the short message on it.
+
+Please destroy this card after reading
+
+If you think there is truth in this book and would like to hear more, come to Room B, 107 George St. any Tuesday at 5 p.m.
+
+The card flared briefly and was gone. But he knew that it wasn’t only a perfect memory that would make him remember that message.
+
+===Chinese===
+那天晚上乔恩住在一间空牢房里。比起他住惯的旅馆和宿舍房间，这里简直大得惊人。他真希望自己那两条丢掉的腿还在，好在这牢房里来回遛上几圈。他只好等到明天早上。他们打算在新差事开始之前先把他修好。
+
+他先前已录完了口供，可这一天里那些匪夷所思的遭遇仍在脑子里团团打转。这些留待以后再想吧，眼下他只想让自己那些过劳的电路凉快凉快，要是手边有样东西读读、收收神就好了。忽然，他一个激灵，想起了那本小册子。一切发生得太快，早先和货车司机的那段插曲，已被他忘得一干二净。
+
+他小心翼翼地把它从发电机的隔热层后面取出来，翻开《世界经济中的机器人奴隶》的第一页。一张卡片从书页间滑落，他读了上面那段简短的文字。
+
+阅后请销毁此卡
+
+若你认为本书所言属实，并愿进一步了解，请于任意周二下午五点前往乔治街107号B室。
+
+那卡片腾起一缕火苗，转眼化为乌有。可他知道，让他记住这段话的，并不只是那过目不忘的记忆力而已。
+
+## The Repairman / 修理工
+
+===Original===
+The Old Man had that look of intense glee on his face that meant someone was in for a very rough time. Since we were alone, it took no great feat of intelligence to figure it would be me. I talked first, bold attack being the best defense and so forth.
+
+“I quit. Don’t bother telling me what dirty job you have cooked up, because I have already quit and you do not want to reveal company secrets to me.”
+
+The grin was even wider now and he actually chortled as he thumbed a button on his console. A thick legal document slid out of the delivery slot onto his desk.
+
+“This is your contract,” he said. “It tells how and when you will work. A steel-and-vanadium-bound contract that you couldn’t crack with a molecular disruptor.”
+
+===Chinese===
+老头子脸上挂着那种喜形于色的神情，意味着有人要倒大霉了。既然屋里只有我们俩，用不着多高的智商也能猜到那个人就是我。我先开了口——都说进攻是最好的防御嘛。
+
+“我辞职。别费神告诉我你又琢磨出了什么脏活儿，我已经辞职了，你总不想把公司机密透露给我吧。”
+
+这会儿他咧得更开了，一边按动控制台上的按钮，竟还咯咯地笑出了声。一份厚厚的法律文件从输送槽里滑出来，落到他桌上。
+
+“这是你的合同，”他说，“上面写明了你该怎么干、什么时候干。一份钢与钒箍死的合同，你就是拿分子分解器（molecular disruptor）也啃不动它。”
+
+===Original===
+I leaned out quickly, grabbed it and threw it into the air with a single motion. Before it could fall, I had my Solar out and, with a wide-angle shot, burned the contract to ashes.
+
+The Old Man pressed the button again and another contract slid out on his desk. If possible, the smile was still wider now.
+
+“I should have said a *duplicate* of your contract—like this one here.” He made a quick note on his secretary plate. “I have deducted 13 credits from your salary for the cost of the duplicate—as well as a 100-credit fine for firing a Solar inside a building.”
+
+I slumped, defeated, waiting for the blow to land. The Old Man fondled my contract.
+
+“According to this document, you can’t quit. Ever. Therefore I have a little job I know you’ll enjoy. Repair job. The Centauri beacon has shut down. It’s a Mark III beacon.…”
+
+“*What* kind of beacon?” I asked him. I have repaired hyperspace beacons from one arm of the Galaxy to the other and was sure I had worked on every type or model made. But I had never heard of this kind.
+
+“Mark III,” the Old Man repeated, practically chortling. “I never heard of it either until Records dug up the specs. They found them buried in the back of their oldest warehouse. This was the earliest type of beacon ever built—by Earth, no less. Considering its location on one of the Proxima Centauri planets, it might very well be the first beacon.”
+
+===Chinese===
+我探身过去，一把抓起它，顺势往空中一抛。它还没来得及落下，我的索拉枪（Solar）已经出手，一记宽角射击把合同烧成了灰。
+
+老头子又按了一下按钮，另一份合同从桌上滑了出来。要是可能的话，这会儿他笑得更开了。
+
+“我应该说一份你合同的 *副本* ——就像这份。”他在秘书板上飞快地记了一笔。“我已经从你薪水里扣除了 13 信用点作为副本的费用——外加 100 信用点的罚款，因为在建筑物内开了一枪索拉枪。”
+
+我颓然瘫坐，一败涂地，等着那记重锤落下。老头子摩挲着我的合同。
+
+“根据这份文件，你辞不了职。永远也辞不了。所以呢，我手头有件小活儿，我知道你会喜欢的。修理活儿。半人马座信标停了。是个 Mark III 信标……”
+
+“什么……*什么* 型号的信标？”我问他。从银河系这条旋臂到那条旋臂，超空间信标我修了个遍，自以为世上每一种型号、每一个款式我都上手过。可这种我闻所未闻。
+
+“Mark III，”老头子重复了一遍，几乎要乐出声来。“在档案室把规格挖出来之前，我也没听说过。他们是在最老的那间仓库的最里头翻出来的。这是有史以来建造的最早的一型信标——还是地球（Earth）造的。考虑到它坐落在半人马座比邻星（Proxima Centauri）的某颗行星上，它很可能就是第一座信标。”
+
+---
+
+===Original===
+I looked at the blueprints he handed me and felt my eyes glaze with horror. “It’s a monstrosity! It looks more like a distillery than a beacon—must be at least a few hundred meters high. I’m a repairman, not an archeologist. This pile of junk is over 2000 years old. Just forget about it and build a new one.”
+
+The Old Man leaned over his desk, breathing into my face. “It would take a year to install a new beacon—besides being too expensive—and this relic is on one of the main routes. We have ships making fifteen-light-year detours now.”
+
+===Chinese===
+我看着递过来的蓝图，惊恐得两眼发直。“这怪物！这看着更像座酿酒厂，不像信标——少说也有几百米高。我是个修理工，不是考古学家。这堆破烂足有 2000 多年的历史了。别管它了，造座新的吧。”
+
+老头子隔着办公桌探过身来，一口口气喷到我脸上。“装一座新信标得花一年——何况还太贵——而这老古董正处在一条主干航线上。我们现在的船都得多绕十五光年的弯路。”
+
+===Original===
+He leaned back, wiped his hands on his handkerchief and gave me Lecture Forty-four on Company Duty and My Troubles.
+
+“This department is officially called Maintenance and Repair, when it really should be called troubleshooting. Hyperspace beacons are made to last forever—or damn close to it. When one of them breaks down, it is *never* an accident, and repairing the thing is never a matter of just plugging in a new part.”
+
+He was telling *me*—the guy who did the job while he sat back on his fat paycheck in an air-conditioned office.
+
+He rambled on. “How I wish that were all it took! I would have a fleet of parts ships and junior mechanics to install them. But its not like that at all. I have a fleet of expensive ships that are equipped to do almost anything—manned by a bunch of irresponsibles like *you*.”
+
+===Chinese===
+他往椅背上一靠，用手帕擦了擦手，开始对我宣讲他第四十四号训词：论公司责任与我的苦处。
+
+“这个部门官方名称叫维护与修理处，其实真该叫排障处才对。超空间信标造出来就是要用一辈子的——至少也差不到哪儿去。所以哪一座出了毛病，*绝不是* 意外，而修理它这种事，也绝不是随便插个新零件就能了事的。”
+
+他竟然跟 *我* 说这个——活儿都是我干的，他倒是坐在空调办公室里揣着他那份肥厚的薪水。
+
+他絮絮叨叨地接着说：“我要是能这么省事就好了！那我就能配上一整支零件船队，再弄一帮小技师去装。可哪有那么美的事。我手里是一整支装备精良、几乎无所不能的昂贵船队——由 *你* 这种不负责任的家伙操控着。”
+
+===Original===
+I nodded moodily at his pointing finger.
+
+“How I wish I could fire you all! Combination space-jockeys, mechanics, engineers, soldiers, con-men and anything else it takes to do the repairs. I have to browbeat, bribe, blackmail and bulldoze you thugs into doing a simple job. If you think you’re fed up, just think how I feel. But the ships must go through! The beacons must operate!”
+
+I recognized this deathless line as the curtain speech and crawled to my feet. He threw the Mark III file at me and went back to scratching in his papers. Just as I reached the door, he looked up and impaled me on his finger again.
+
+“And don’t get any fancy ideas about jumping your contract. We can attach that bank account of yours on Algol II long before you could draw the money out.”
+
+I smiled, a little weakly, I’m afraid, as if I had never meant to keep that account a secret. His spies were getting more efficient every day. Walking down the hall, I tried to figure a way to transfer the money without his catching on—and knew at the same time he was figuring a way to outfigure me.
+
+It was all very depressing, so I stopped for a drink, then went on to the spaceport.
+
+===Chinese===
+我阴郁地冲他戳过来的手指点了点头。
+
+“我多想把你们通通关了！一帮子集太空飞行员、技工、工程师、大兵、骗子于一身的家伙，修个活儿需要什么就得是什么。我不得不连哄带骗、威逼利诱、软硬兼施，才把这帮恶棍撵去干件简单活儿。你要是觉得自己受够了，那就想想我的滋味吧。可船必须通航！信标必须运转！”
+
+我认出这句不朽台词便是谢幕词了，于是撑着爬起身来。他把 Mark III 的档案朝我一甩，又埋头去扒拉他的文件。我刚走到门口，他抬起头，那根手指又把我钉住了。
+
+“至于跳槽毁约之类的花心思，你趁早别想。我们轻而易举就能在大陵五二（Algol II）冻结你那个银行账户，比你去取钱快得多。”
+
+我笑了笑——恐怕笑得有点虚——好像我压根儿就没打算瞒着那个账户似的。他的眼线一天比一天能干。我沿着走廊走着，一边琢磨怎么把那笔钱转走又不让他察觉——同时也明白，他这会儿正琢磨着怎么把我的琢磨给琢磨掉。
+
+这一切都叫人十分丧气，于是我先停下来喝了一杯，才往太空港走去。
+
+---
+
+===Original===
+By the time the ship was serviced, I had a course charted. The nearest beacon to the broken-down Proxima Centauri Beacon was on one of the planets of Beta Circinis and I headed there first, a short trip of only about nine days in hyperspace.
+
+To understand the importance of the beacons, you have to understand hyperspace. Not that many people do, but it is easy enough to understand that in this *non*-space the regular rules don’t apply. Speed and measurements are a matter of relationship, not constant facts like the fixed universe.
+
+===Chinese===
+等到飞船保养完毕，我也已经把航路画好了。离那座坏了的半人马座比邻星信标最近的一座，在圆规座β星（Beta Circinis）的一颗行星上，我便先朝那儿去——超空间里只需短短九天左右的路程。
+
+要明白信标的重要性，你得先明白超空间。虽说没几个人真明白，但有一点很容易理解：在这片 *非* 空间里，常规法则不适用。速度和度量都是相对关系，不像那个固定的宇宙里那样是恒定的事实。
+
+===Original===
+The first ships to enter hyperspace had no place to go—and no way to even tell if they had moved. The beacons solved that problem and opened the entire universe. They are built on planets and generate tremendous amounts of power. This power is turned into radiation that is punched through into hyperspace. Every beacon has a code signal as part of its radiation and represents a measurable point in hyperspace. Triangulation and quadrature of the beacons works for navigation—only it follows its own rules. The rules are complex and variable, but they are still rules that a navigator can follow.
+
+For a hyperspace jump, you need at least four beacons for an accurate fix. For long jumps, navigators use as many as seven or eight. So every beacon is important and every one has to keep operating. That is where I and the other troubleshooters came in.
+
+===Chinese===
+最早进入超空间的飞船无处可去——甚至连自己动没动都无从判断。信标解决了这个难题，从而打开了整个宇宙。它们建在行星上，发出惊人的能量。这股能量被转换成辐射，打穿到超空间里去。每座信标都有自己的一套编码信号，作为它辐射的一部分，并在超空间中代表一个可测的点。利用信标做三角测量和四点测向就能导航——只不过它遵从自己的一套法则。这些法则复杂多变，却仍是领航员能够遵循的法则。
+
+要做一次超空间跃迁，你至少需要四座信标才能定准位置。长距离跃迁时，领航员会用上七八座之多。所以每座信标都举足轻重，每一座都得持续运转。我和其他排障员的用武之地，便在这里。
+
+===Original===
+We travel in well-stocked ships that carry a little bit of everything; only one man to a ship because that is all it takes to operate the overly efficient repair machinery. Due to the very nature of our job, we spend most of our time just rocketing through normal space. After all, when a beacon breaks down, how do you find it?
+
+Not through hyperspace. All you can do is approach as close as you can by using other beacons, then finish the trip in normal space. This can take months, and often does.
+
+This job didn’t turn out to be quite that bad. I zeroed on the Beta Circinus beacon and ran a complicated eight-point problem through the navigator, using every beacon I could get an accurate fix on. The computer gave me a course with an estimated point-of-arrival as well as a built-in safety factor I never could eliminate from the machine.
+
+I would much rather take a chance of breaking through near some star than spend time just barreling through normal space, but apparently Tech knows this, too. They had a safety factor built into the computer so you couldn’t end up inside a star no matter how hard you tried. I’m sure there was no humaneness in this decision. They just didn’t want to lose the ship.
+
+===Chinese===
+我们驾着备货充足的飞船出行，船上什么都有点儿；一船一人，因为操纵那些效率过人的修理机械，一个人就足够了。由于我们这活儿的本性，我们大部分时间其实都在普通空间里开着火箭赶路。毕竟信标坏了，你怎么找得到它？
+
+没法靠超空间找。你所能做的，就是借助别的信标尽可能靠近，再在普通空间里把剩下那段路走完。这有时要花上几个月，而且常常如此。
+
+这趟活儿倒没那么糟。我对准圆规座β信标，把一道复杂的八点运算题喂给领航仪，凡是能定准的信标我都用上了。计算机给了我一条航线，附有预计到达点，以及一个我怎么也消不掉的内置安全系数。
+
+我宁可赌一把，从某颗恒星附近破空而出，也不想闷头在普通空间里耗时间，可显然技术部也深知这一点。他们在计算机里预置了安全系数，叫你无论怎样拼命都没法把自己弄进一颗恒星肚子里去。我敢肯定这决定里没有半点人道关怀。他们只是不想损失飞船罢了。
+
+---
+
+===Original===
+It was a twenty-hour jump, ship’s time, and I came through in the middle of nowhere. The robot analyzer chuckled to itself and scanned all the stars, comparing them to the spectra of Proxima Centauri. It finally rang a bell and blinked a light. I peeped through the eyepiece.
+
+A fast reading with the photocell gave me the apparent magnitude and a comparison with its absolute magnitude showed its distance. Not as bad as I had thought—a six-week run, give or take a few days. After feeding a course tape into the robot pilot, I strapped into the acceleration tank and went to sleep.
+
+The time went fast. I rebuilt my camera for about the twentieth time and just about finished a correspondence course in nucleonics. Most repairmen take these courses. Besides their always coming in handy, the company grades your pay by the number of specialties you can handle. All this, with some oil painting and free-fall workouts in the gym, passed the time. I was asleep when the alarm went off that announced planetary distance.
+
+===Chinese===
+飞船时间二十小时的跃迁，我破空而出时身处一片虚无。自动分析仪自顾自地轻笑着，扫描所有的恒星，拿它们的光谱跟半人马座比邻星的光谱比对。它终于摇响铃铛、闪起灯来。我凑到目镜前看了一眼。
+
+用光电管快速一测，得出视星等，再跟绝对星等一比，便得出距离。没我想的那么糟——大概六周航程，出入不过几天。我把一条航线带喂进自动驾驶仪，便钻进加速槽里睡下了。
+
+时间过得飞快。我把我的照相机拆了重装，约莫已是第二十回了；又差不多修完了一门核子学的函授课程。大多数修理工都上这些课。一来是总用得上，二来公司是按你能拿下的专业数目来给你定薪的。再加上画点油画、在健身房做些失重训练，时间便这么打发了。宣布抵达行星距离的警报响起时，我正睡着。
+
+===Original===
+Planet two, where the beacon was situated according to the old charts, was a mushy-looking, wet kind of globe. I tried to make sense out of the ancient directions and finally located the right area. Staying outside the atmosphere, I sent a flying eye down to look things over. In this business, you learn early when and where to risk your own skin. The eye would be good enough for the preliminary survey.
+
+The old boys had enough brains to choose a traceable site for the beacon, equidistant on a line between two of the most prominent mountain peaks. I located the peaks easily enough and started the eye out from the first peak and kept it on a course directly toward the second. There was a nose and tail radar in the eye and I fed their signals into a scope as an amplitude curve. When the two peaks coincided, I spun the eye controls and dived the thing down.
+
+I cut out the radar and cut in the nose orthicon and sat back to watch the beacon appear on the screen.
+
+The image blinked, focused—and a great damn pyramid swam into view. I cursed and wheeled the eye in circles, scanning the surrounding country. It was flat, marshy bottom land without a bump. The only thing in a ten-mile circle was this pyramid—and that definitely wasn’t my beacon.
+
+Or wasn’t it?
+
+I dived the eye lower. The pyramid was a crude-looking thing of undressed stone, without carvings or decorations. There was a shimmer of light from the top and I took a closer look at it. On the peak of the pyramid was a hollow basin filled with water. When I saw that, something clicked in my mind.
+
+===Chinese===
+按旧海图，信标坐落在二号行星上，那是一颗湿漉漉、软塌塌、看着一团糟的星球。我努力从那些古老的方位说明里理出点头绪，总算找到了正确的区域。我留在大气层外，放一只飞眼下地去打探。干这行的，早早就得学会什么时候、什么地方值得拿自己的皮肉去冒险。先做初步勘察，这只眼就够用了。
+
+那些老前辈脑子还够用，给信标选了个可追踪的位置——在两座最显眼的山峰连线上，与两峰等距。我毫不费力地找到了那两座山峰，让飞眼从第一座峰出发，沿着直指第二座峰的航线前进。飞眼的头尾各装一部雷达，我把它们的信号作为振幅曲线送进示波器。当两座山峰的信号重合时，我拧转飞眼的操纵，让它俯冲下去。
+
+我关掉雷达，接通机头的正析摄像管，往后一靠，等着看信标出现在屏幕上。
+
+画面闪烁、对焦——一座该死的大金字塔游进了视野。我骂了一声，让飞眼绕着圈转，扫描四周的地貌。那是一片平坦泥泞的洼地，连个鼓包都没有。方圆十英里内唯一的物件就是这座金字塔——而它绝对不是我的信标。
+
+果真如此吗？
+
+我让飞眼降得更低。这金字塔是粗陋的毛石砌成，没有雕刻，没有装饰。顶端有一抹微光闪烁，我凑近细看。金字塔顶是一个盛着水的凹盆。一见这情形，我脑子里有什么东西咔哒一响。
+
+---
+
+===Original===
+Locking the eye in a circular course, I dug through the Mark III plans—and there it was. The beacon had a precipitating field and a basin on top of it for water; this was used to cool the reactor that powered the monstrosity. If the water was still there, the beacon was still there—inside the pyramid. The natives, who, of course, weren’t even mentioned by the idiots who constructed the thing, had built a nice heavy, thick stone pyramid around the beacon.
+
+I took another look at the screen and realized that I had locked the eye into a circular orbit about twenty feet above the pyramid. The summit of the stone pile was now covered with lizards of some type, apparently the local life-form. They had what looked like throwing sticks and arbalasts and were trying to shoot down the eye, a cloud of arrows and rocks flying in every direction.
+
+I pulled the eye straight up and away and threw in the control circuit that would return it automatically to the ship.
+
+Then I went to the galley for a long, strong drink. My beacon was not only locked inside a mountain of handmade stone, but I had managed to irritate the things who had built the pyramid. A great beginning for a job and one clearly designed to drive a stronger man than me to the bottle.
+
+===Chinese===
+我把飞眼锁定在环形航线上，埋头翻起 Mark III 的图纸——果然在这儿。信标顶上有一个凝水场和一个盛水的盆；那水是用来冷却驱动这怪物的反应堆的。只要水还在，信标就还在——在金字塔里面。当地土著，那帮造这东西的蠢货当然连提都没提过他们，竟在这座信标四周，齐齐整整地垒起了一座又厚又重的石头金字塔。
+
+我又看了一眼屏幕，才发觉我把飞眼锁在了金字塔上方约二十英尺的环形轨道上。这堆石头的顶上此刻爬满了某种蜥蜴，显然就是本地的生命形态。它们拿着些像投掷棍和弩的家伙，正想把飞眼射下来，一阵箭和石头四处乱飞。
+
+我把飞眼径直往上拉开，接通让它自动返船的控制电路。
+
+然后我到配餐室去，灌了一大口烈酒。我的信标不仅被锁在一座手工垒起的石头山里，我居然还把垒金字塔的那些家伙给惹恼了。这活儿开了个绝好的头，分明是要把比我更硬的汉子也逼去借酒浇愁。
+
+===Original===
+Normally, a repairman stays away from native cultures. They are poison. Anthropologists may not mind being dissected for their science, but a repairman wants to make no sacrifices of any kind for his job. For this reason, most beacons are built on uninhabited planets. If a beacon *has* to go on a planet with a culture, it is usually built in some inaccessible place.
+
+Why this beacon had been built within reach of the local claws, I had yet to find out. But that would come in time. The first thing to do was make contact. To make contact, you have to know the local language.
+
+And, for *that*, I had long before worked out a system that was foolproof.
+
+===Chinese===
+正常情况下，修理工是远远避开土著文明的。那都是毒药。人类学家也许不介意为了自己的科学被开膛破肚，可修理工绝不愿为活儿做出任何牺牲。正因如此，大多数信标都建在无人居住的行星上。倘若信标 *非得* 建在有文明的星球上，通常也建在某种人迹罕至之处。
+
+这座信标为何会建在本地爪子够得着的地方，我日后自会弄清。但那不急。眼下头一件事是建立接触。要建立接触，就得懂本地话。
+
+而为了 *这个*，我老早就琢磨出一套万无一失的办法。
+
+===Original===
+I had a pryeye of my own construction. It looked like a piece of rock about a foot long. Once on the ground, it would never be noticed, though it was a little disconcerting to see it float by. I located a lizard town about a thousand kilometers from the pyramid and dropped the eye. It swished down and landed at night in the bank of the local mud wallow. This was a favorite spot that drew a good crowd during the day. In the morning, when the first wallowers arrived, I flipped on the recorder.
+
+After about five of the local days, I had a sea of native conversation in the memory bank of the machine translator and had tagged a few expressions. This is fairly easy to do when you have a machine memory to work with. One of the lizards gargled at another one and the second one turned around. I tagged this expression with the phrase, “Hey, George!” and waited my chance to use it. Later the same day, I caught one of them alone and shouted “Hey, George!” at him. It gurgled out through the speaker in the local tongue and he turned around.
+
+When you get enough reference phrases like this in the memory bank, the M.T. brain takes over and starts filling in the missing pieces. As soon as the M.T. could give a running translation of any conversation it heard, I figured it was time to make a contact.
+
+===Chinese===
+我有一只自制的窥探眼（pryeye）。它看上去就像一块一英尺来长的石头。一旦落地，谁也不会留意它——尽管眼看它飘过去会叫人有点发毛。我在离金字塔约一千公里处找到一座蜥蜴城镇，把这只眼投了下去。它嗖地落下，夜里落在当地泥塘的岸边。白天这儿是个热闹去处，能引来一大群。第二天早晨，头一批来打滚的到了，我便打开了录音机。
+
+大约五个本地日之后，翻译机（M.T.）的存储库里已积下了海量的土著对话，我还给几个说法贴了标签。当你手头有一台机器记忆可用时，这事挺容易。有一只蜥蜴朝另一只咕噜了一串，第二只便转过身来。我把这个说法贴上了「喂，乔治！」的标签，等着找机会用一用。当天晚些时候，我撞见一只落单的，便冲它喊了一声「喂，乔治！」。那句话用本地腔从扬声器里咕噜出来，它果然转过身来。
+
+当你在存储库里攒够了足够多这样的参考短句，翻译机的脑瓜子就会接手，开始填补空缺。等它能对听到的任何对话进行同声翻译时，我想，是时候建立接触了。
+
+---
+
+===Original===
+I found him easily enough. He was the Centaurian version of a goat-boy—he herded a particularly loathsome form of local life in the swamps outside the town. I had one of the working eyes dig a cave in an outcropping of rock and wait for him.
+
+When he passed next day, I whispered into the mike: “Welcome, O Goat-boy Grandson! This is your grandfather’s spirit speaking from paradise.” This fitted in with what I could make out of the local religion.
+
+Goat-boy stopped as if he’d been shot. Before he could move, I pushed a switch and a handful of the local currency, wampum-type shells, rolled out of the cave and landed at his feet.
+
+“Here is some money from paradise, because you have been a good boy.” Not really from paradise—I had lifted it from the treasury the night before. “Come back tomorrow and we will talk some more,” I called after the fleeing figure. I was pleased to notice that he took the cash before taking off.
+
+===Chinese===
+我没费什么劲就找着了他。他是半人马星人版本的牧童——在城外的沼泽里放牧一种特别叫人恶心的本地生物。我让一只工作眼在一处岩层突起里挖了个洞，等着他。
+
+第二天他经过时，我对着话筒低声道：“欢迎啊，牧童孙子！这是你爷爷的灵魂从天堂在跟你说话呢。”这跟我所能揣摩出的本地宗教对得上。
+
+牧童像挨了一枪似的站住了。他还没来得及动，我按下开关，一把本地货币——贝珠串式的贝壳——从洞里滚了出来，落在他脚边。
+
+“这是天堂赏的钱，因为你是个乖孩子。”其实哪是什么天堂赏的——前一天夜里我刚从宝库里顺出来。“明天再来，咱们再多聊聊。”我冲那个逃开的背影喊道。我挺高兴地注意到，他是在揣上钱之后才溜的。
+
+===Original===
+After that, Grandpa in paradise had many heart-to-heart talks with Grandson, who found the heavenly loot more than he could resist. Grandpa had been out of touch with things since his death and Goat-boy happily filled him in.
+
+I learned all I needed to know of the history, past and recent, and it wasn’t nice.
+
+In addition to the pyramid being around the beacon, there was a nice little religious war going on around the pyramid.
+
+===Chinese===
+打那以后，天堂里的爷爷和孙子有过许多次推心置腹的交谈；孙子觉得那天堂来的横财实在难以抗拒。爷爷归天以后便与世事脱了节，牧童便乐颠颠地给他填补见闻。
+
+我把该知道的历史——远的近的——都打听齐了，可不是什么赏心悦目的事。
+
+除了金字塔把信标围在里头之外，金字塔周围还正热热闹闹地打着一场小小的宗教战争。
+
+===Original===
+It all began with the land bridge. Apparently the local lizards had been living in the swamps when the beacon was built, but the builders didn’t think much of them. They were a low type and confined to a distant continent. The idea that the race would develop and might reach *this* continent never occurred to the beacon mechanics. Which is, of course, what happened.
+
+A little geological turnover, a swampy land bridge formed in the right spot, and the lizards began to wander up beacon valley. And found religion. A shiny metal temple out of which poured a constant stream of magic water—the reactor-cooling water pumped down from the atmosphere condenser on the roof. The radioactivity in the water didn’t hurt the natives. It caused mutations that bred true.
+
+A city was built around the temple and, through the centuries, the pyramid was put up around the beacon. A special branch of the priesthood served the temple. All went well until one of the priests violated the temple and destroyed the holy waters. There had been revolt, strife, murder and destruction since then. But still the holy waters would not flow. Now armed mobs fought around the temple each day and a new band of priests guarded the sacred fount.
+
+And I had to walk into the middle of that mess and repair the thing.
+
+===Chinese===
+这一切都始于那座陆桥。显然，信标建造之时，本地的蜥蜴还住在沼泽里，可建造者们根本没把它们当回事。它们是低等种类，被局限在遥远的大陆上。这个种族会发展壮大、说不定还会跑到 *这块* 大陆上来——这种念头从没在信标技工们的脑子里出现过。而这，当然，正是后来发生的事。
+
+地质上稍一翻动，恰到好处的地方形成了一道沼泽陆桥，蜥蜴们便开始沿着信标谷北上。然后便撞上了宗教。一座闪闪发亮的金属神庙，里头源源不断地淌着魔法之水——那是从屋顶大气冷凝器抽下来的反应堆冷却水。水里的放射性对土著无害。它引发的突变却能稳定遗传。
+
+围绕神庙兴起了一座城，几个世纪过去，金字塔也在信标四周垒了起来。祭司中有一个专门的支系侍奉这座神庙。一切顺风顺水，直到有个祭司亵渎了神庙、毁掉了圣水。从那以后便是暴动、纷争、杀戮与毁坏。可圣水仍旧流不出来。如今每天都有武装暴民在神庙周围厮杀，一队新的祭司守卫着这眼圣泉。
+
+而我，偏偏要走进这一团乱麻当中去，把这玩意儿修好。
+
+===Original===
+It would have been easy enough if we were allowed a little mayhem. I could have had a lizard fry, fixed the beacon and taken off. Only “native life-forms” were quite well protected. There were spy cells on my ship, all of which I hadn’t found, that would cheerfully rat on me when I got back.
+
+Diplomacy was called for. I sighed and dragged out the plastiflesh equipment.
+
+===Chinese===
+要是允许我们稍微搞点破坏，那就轻松多了。我可以来场蜥蜴烧烤，修好信标，拍屁股走人。只可惜“本地生命形态”受着相当周全的保护。我船上有好些间谍装置，我还没能把它们全找出来，等我回去时它们会高高兴兴地把我出卖个干净。
+
+这就要靠外交手腕了。我叹了口气，拖出了塑肉（plastiflesh）装备。
+
+---
+
+===Original===
+Working from 3D snaps of Grandson, I modeled a passable reptile head over my own features. It was a little short in the jaw, me not having one of their toothy mandibles, but that was all right. I didn’t have to look *exactly* like them, just something close, to soothe the native mind. It’s logical. If I were an ignorant aborigine of Earth and I ran into a Spican, who looks like a two-foot gob of dried shellac, I would immediately leave the scene. However, if the Spican was wearing a suit of plastiflesh that looked remotely humanoid, I would at least stay and talk to him. This was what I was aiming to do with the Centaurians.
+
+When the head was done, I peeled it off and attached it to an attractive suit of green plastic, complete with tail. I was really glad they had tails. The lizards didn’t wear clothes and I wanted to take along a lot of electronic equipment. I built the tail over a metal frame that anchored around my waist. Then I filled the frame with all the equipment I would need and began to wire the suit.
+
+When it was done, I tried it on in front of a full-length mirror. It was horrible but effective. The tail dragged me down in the rear and gave me a duck-waddle, but that only helped the resemblance.
+
+===Chinese===
+我照着孙子的立体照片，在自己的五官之上塑出一个勉强过得去的爬行类脑袋。下颌稍短了点儿——我没有它们那种满是牙齿的下颚——不过没关系。我不必 *完全* 长得像它们，只要差不多，能安抚本地人的心智就行。这是合乎逻辑的。倘若我是个地球的无知土著，迎面撞上一个斯皮卡星人（Spican）——那玩意儿活像一团两英尺长的干虫胶——我会立刻溜之大吉。然而要是那斯皮卡星人穿了一身勉强像人的塑肉外皮，我至少会留下来跟他说说话。这正是我要跟半人马星人做的事。
+
+脑袋做好后，我把它揭下来，接到一套挺体面的绿色塑料衣上，连尾巴都配齐了。我真庆幸它们有尾巴。蜥蜴不穿衣服，而我要带上一大堆电子装备。我在一条金属骨架上做出这条尾巴，骨架在我腰间锚定。接着我把要用的装备全塞进骨架，开始给这身皮连线。
+
+完工后，我在穿衣镜前试了试。模样骇人，却很管用。尾巴把我身后往下坠，走起路来一摇一摆像只鸭子，不过这反倒更像了。
+
+===Original===
+That night I took the ship down into the hills nearest the pyramid, an out-of-the-way dry spot where the amphibious natives would never go. A little before dawn, the eye hooked onto my shoulders and we sailed straight up. We hovered above the temple at about 2,000 meters, until it was light, then dropped straight down.
+
+It must have been a grand sight. The eye was camouflaged to look like a flying lizard, sort of a cardboard pterodactyl, and the slowly flapping wings obviously had nothing to do with our flight. But it was impressive enough for the natives. The first one that spotted me screamed and dropped over on his back. The others came running. They milled and mobbed and piled on top of one another, and by that time I had landed in the plaza fronting the temple. The priesthood arrived.
+
+I folded my arms in a regal stance. “Greetings, O noble servants of the Great God,” I said. Of course I didn’t say it out loud, just whispered loud enough for the throat mike to catch. This was radioed back to the M.T. and the translation shot back to a speaker in my jaws.
+
+The natives chomped and rattled and the translation rolled out almost instantly. I had the volume turned up and the whole square echoed.
+
+Some of the more credulous natives prostrated themselves and others fled screaming. One doubtful type raised a spear, but no one else tried that after the pterodactyl-eye picked him up and dropped him in the swamp. The priests were a hardheaded lot and weren’t buying any lizards in a poke; they just stood and muttered. I had to take the offensive again.
+
+“Begone, O faithful steed,” I said to the eye, and pressed the control in my palm at the same time.
+
+It took off straight up a bit faster than I wanted; little pieces of wind-torn plastic rained down. While the crowd was ogling this ascent, I walked through the temple doors.
+
+“I would talk with you, O noble priests,” I said.
+
+Before they could think up a good answer, I was inside.
+
+===Chinese===
+那天夜里，我把飞船降到离金字塔最近的丘陵里——一处两栖土著绝不会去的偏僻干地。天将破晓时，飞眼勾在我肩上，我们径直升了空。我们在神庙上方约 2,000 米处悬停，直到天亮，然后笔直落下。
+
+那场面一定壮观极了。飞眼被伪装成一只飞蜥，有点像个纸板糊的翼手龙，那慢慢扇动的翅膀显然与我们的飞行毫无干系。但对土著来说已足够唬人。头一个瞧见我的尖叫一声，仰面翻倒在地。其余的纷纷跑来。它们乱挤乱撞、叠作一堆，这时我已在神庙前的广场上落了地。祭司们到了。
+
+我摆出威严的姿态，抱起双臂。“致敬吧，伟大神祇的高贵仆从。”我说。当然我并没有出声，只是低语得足以让喉头话筒收进去。这话经无线电送回翻译机，译句又嗖地送回我颌间的扬声器。
+
+土著们嘎吱嘎吱地响着，译句几乎同时滚了出来。我把音量开到最大，整个广场回声震荡。
+
+一些更轻信的土著五体投地，另一些尖叫着逃开。有个将信将疑的家伙举起长矛，可在翼手龙飞眼把他叼起来扔进沼泽之后，再没别人敢试了。祭司们是些死脑筋，才不肯隔着口袋买蜥蜴，只站着嘀嘀咕咕。我只好再度先发制人。
+
+“去吧，忠实的坐骑。”我对飞眼说，同时按下了掌心的控制器。
+
+它径直蹿了上去，比我预想的稍快了点；被风撕碎的塑料小片纷纷扬扬落下。趁人群对着这升空目瞪口呆，我迈步走过了神庙的门。
+
+“我要与你们谈谈，高贵的祭司们。”我说。
+
+还没等他们想出一句得体的答话，我已到了里面。
+
+---
+
+===Original===
+The temple was a small one built against the base of the pyramid. I hoped I wasn’t breaking too many taboos by going in. I wasn’t stopped, so it looked all right. The temple was a single room with a murky-looking pool at one end. Sloshing in the pool was an ancient reptile who clearly was one of the leaders. I waddled toward him and he gave me a cold and fishy eye, then growled something.
+
+The M.T. whispered into my ear, “Just what in the name of the thirteenth sin are you and what are you doing here?”
+
+I drew up my scaly figure in a noble gesture and pointed toward the ceiling. “I come from your ancestors to help you. I am here to restore the Holy Waters.”
+
+This raised a buzz of conversation behind me, but got no rise out of the chief. He sank slowly into the water until only his eyes were showing. I could almost hear the wheels turning behind that moss-covered forehead. Then he lunged up and pointed a dripping finger at me.
+
+“You are a liar! You are no ancestor of ours! We will—”
+
+“Stop!” I thundered before he got so far in that he couldn’t back out. “I said your ancestors sent me as emissary—I am not one of your ancestors. Do not try to harm me or the wrath of those who have Passed On will turn against you.”
+
+===Chinese===
+神庙不大，贴着金字塔的底部而建。我但愿自己闯进去没有触犯太多的禁忌。没人拦我，看来还行。神庙是个单间，一端有一池看上去浑浊不堪的水。池里哗啦着一只老朽的爬行类，显然是首领之一。我摇摇摆摆地朝他走去，他冷冷地、鱼似的瞟了我一眼，然后低吼了一句什么。
+
+翻译机在我耳边低语：“你到底是什么玩意儿，凭第十三重罪之名，你在这儿干什么？”
+
+我昂起一身鳞甲的身形，做出庄严的姿态，朝天花板一指。“我从你们的先人那里来，为的是帮助你们。我来，是要让圣水复流。”
+
+这话在我身后激起一片嗡嗡的议论，那首领却纹丝不动。他缓缓沉入水中，直到只剩两只眼睛露出水面。我几乎听得见那长满青苔的脑门后面齿轮在转动。接着他猛地蹿起，滴着水的手指指向我。
+
+“你是个骗子！你才不是我们的先人！我们要——”
+
+“住口！”在他一脚踏得太深收不回来之前，我雷鸣般喝道。“我说的是你们的先人派我来当使者——我可不是你们的先人之一。休想伤害我，否则已逝者的怒火将反噬到你们头上。”
+
+===Original===
+When I said this, I turned to jab a claw at the other priests, using the motion to cover my flicking a coin grenade toward them. It blew a nice hole in the floor with a great show of noise and smoke.
+
+The First Lizard knew I was talking sense then and immediately called a meeting of the shamans. It, of course, took place in the public bathtub and I had to join them there. We jawed and gurgled for about an hour and settled all the major points.
+
+I found out that they were new priests; the previous ones had all been boiled for letting the Holy Waters cease. They found out I was there only to help them restore the flow of the waters. They bought this, tentatively, and we all heaved out of the tub and trickled muddy paths across the floor. There was a bolted and guarded door that led into the pyramid proper. While it was being opened, the First Lizard turned to me.
+
+“Undoubtedly you know of the rule,” he said. “Because the old priests did pry and peer, it was ruled henceforth that only the blind could enter the Holy of Holies.” I’d swear he was smiling, if thirty teeth peeking out of what looked like a crack in an old suitcase can be called smiling.
+
+===Chinese===
+我说这话时，转身用爪子指向其余祭司，借这动作的掩护朝他们弹了一枚硬币大小的手雷。它在地板上炸出一个漂亮的洞，声势浩大，烟与轰鸣齐飞。
+
+头号蜥蜴（the First Lizard）这下明白我说的在理，立刻召集萨满开会。地点当然在那只公共浴缸里，我也只得挤进去一同泡着。我们哇啦哇啦、咕噜咕噜地谈了约莫一个钟头，把所有要点都敲定了。
+
+我得知他们是新任祭司；前任那批因为让圣水断流，全被煮了。他们则得知我此来只为帮他们让水复流。他们半信半疑地接受了，于是我们一个个从缸里爬出来，淌着泥水在地板上拖出一道道泥印。有一扇加了闩、有人把守的门通向金字塔的内部。门正被打开时，头号蜥蜴转向我。
+
+“想必你是知道这条规矩的，”他说，“因为从前那些祭司偷窥乱看，所以此后规定：唯有盲者方可进入至圣所。”我敢发誓他在笑——如果从一只仿佛裂了口子的旧皮箱里探出来的三十颗牙齿也能叫笑的话。
+
+===Original===
+He was also signaling to him an underpriest who carried a brazier of charcoal complete with red-hot irons. All I could do was stand and watch as he stirred up the coals, pulled out the ruddiest iron and turned toward me. He was just drawing a bead on my right eyeball when my brain got back in gear.
+
+“Of course,” I said, “blinding is only right. But in my case you will have to blind me before I *leave* the Holy of Holies, not now. I need my eyes to see and mend the Fount of Holy Waters. Once the waters flow again, I will laugh as I hurl myself on the burning iron.”
+
+===Chinese===
+他同时还在给一个下手祭司打暗号，那家伙端着一盆炭火，里头还配着烧得通红的烙铁。我只能干站着瞧他拨旺炭火、抽出那根最红的烙铁转向我。他正瞄准我的右眼珠时，我的脑子才重新转起来。
+
+“当然，”我说，“弄瞎本是理所应当。但在我这情形，你们必须等到我 *离开* 至圣所时再动手，而不是现在。我得靠这双眼睛去察看、去修补圣水之源。一旦圣水复流，我会笑着扑上那根烧红的烙铁。”
+
+---
+
+===Original===
+He took a good thirty seconds to think it over and had to agree with me. The local torturer sniffled a bit and threw a little more charcoal on the fire. The gate crashed open and I stalked through; then it banged to behind me and I was alone in the dark.
+
+But not for long—there was a shuffling nearby and I took a chance and turned on my flash. Three priests were groping toward me, their eye-sockets red pits of burned flesh. They knew what I wanted and led the way without a word.
+
+A crumbling and cracked stone stairway brought us up to a solid metal doorway labeled in archaic script **Mark III Beacon—Authorized personnel only**. The trusting builders counted on the sign to do the whole job, for there wasn’t a trace of a lock on the door. One lizard merely turned the handle and we were inside the beacon.
+
+===Chinese===
+他足足想了三十秒，只好同意我。本地的行刑官抽了抽鼻子，又往火里添了点炭。大门哐当打开，我昂首阔步走了进去；门在我身后砰然合拢，我独自处在黑暗里。
+
+但没独处多久——近处有一阵窸窸窣窣，我赌一把，拧亮了手电。三个祭司正朝我摸索过来，他们的眼窝是烧焦皮肉的红坑。他们明白我要什么，一言不发地在前面带路。
+
+一段残破开裂的石阶把我们带到一扇结实的金属门前，门上用古老文字标着 **Mark III 信标——仅限授权人员**。那些轻信的建造者把整件事都指望在这块牌子上，因为门上连锁的痕迹都没有。一只蜥蜴不过一拧把手，我们便进了信标。
+
+===Original===
+I unzipped the front of my camouflage suit and pulled out the blueprints. With the faithful priests stumbling after me, I located the control room and turned on the lights. There was a residue of charge in the emergency batteries, just enough to give a dim light. The meters and indicators looked to be in good shape; if anything, unexpectedly bright from constant polishing.
+
+I checked the readings carefully and found just what I had suspected. One of the eager lizards had managed to open a circuit box and had polished the switches inside. While doing this, he had thrown one of the switches and that had caused the trouble.
+
+===Chinese===
+我拉开伪装服的前襟，掏出蓝图。在几个忠心的祭司跌跌撞撞地跟着我的情况下，我找到了控制室，开亮了灯。应急电池里还残留着些许电量，刚好够发出一团昏光。仪表和指示灯看上去状态良好；若说有什么不同，反倒是因不停地擦拭而格外锃亮。
+
+我仔细核对读数，发现的正是我怀疑的情形。某个热心的蜥蜴设法打开了一只接线盒，把里面的开关擦得干干净净。擦的同时，它扳动了其中一只开关，麻烦便由此而起。
+
+---
+
+===Original===
+Rather, that had *started* the trouble. It wasn’t going to be ended by just reversing the water-valve switch. This valve was supposed to be used only for repairs, after the pile was damped. When the water was cut off with the pile in operation, it had started to overheat and the automatic safeties had dumped the charge down the pit.
+
+I could start the water again easily enough, but there was no fuel left in the reactor.
+
+I wasn’t going to play with the fuel problem at all. It would be far easier to install a new power plant. I had one in the ship that was about a tenth the size of the ancient bucket of bolts and produced at least four times the power. Before I sent for it, I checked over the rest of the beacon. In 2000 years, there should be *some* sign of wear.
+
+===Chinese===
+更确切地说，那只是 *引起了* 麻烦。光把水阀开关扳回去可收不了场。这只阀门本该只在修理时使用，而且要先把反应堆压下去。在水被切断而反应堆还在运转的情况下，它便开始过热，自动保险装置把堆芯的电荷倒进了坑底。
+
+让水重新流起来倒容易，可反应堆里已经没有燃料了。
+
+燃料这档子事我根本不打算碰。装一座新的动力装置要省事得多。我船上就有一座，体积大约只有这堆破铜烂铁的十分之一，功率却至少有它的四倍。在把它叫下来之前，我把信标其余部分都检查了一遍。2000 年下来，总该 *有点儿* 磨损的痕迹吧。
+
+===Original===
+The old boys had built well, I’ll give them credit for that. Ninety percent of the machinery had no moving parts and had suffered no wear whatever. Other parts they had beefed up, figuring they would wear, but slowly. The water-feed pipe from the roof, for example. The pipe walls were at least three meters thick—and the pipe opening itself no bigger than my head. There were some things I could do, though, and I made a list of parts.
+
+The parts, the new power plant and a few other odds and ends were chuted into a neat pile on the ship. I checked all the parts by screen before they were loaded in a metal crate. In the darkest hour before dawn, the heavy-duty eye dropped the crate outside the temple and darted away without being seen.
+
+I watched the priests through the pryeye while they tried to open it. When they had given up, I boomed orders at them through a speaker in the crate. They spent most of the day sweating the heavy box up through the narrow temple stairs and I enjoyed a good sleep. It was resting inside the beacon door when I woke up.
+
+===Chinese===
+老前辈们造得够结实，这点我得给他们记一功。九成的机械都没有活动部件，毫无磨损。另一些部件他们则刻意加厚，料到会磨损，只是慢些罢了。比如那根从屋顶下来的给水管。管壁至少有三米厚——而管口本身还没我的脑袋大。不过也有些事是我能做的，我列了张零件单。
+
+零件、新动力装置，还有零零碎碎几样东西，都被滑槽整整齐齐码到了船上。我用屏幕逐一核验零件，才让它们装进一只金属箱。黎明前最暗的那个时辰，重型飞眼把箱子空投到神庙外，一溜烟飞走，没人瞧见。
+
+我透过窥探眼瞧着祭司们折腾着要打开它。等他们放弃了，我便对着箱子里的扬声器轰隆隆地下命令。他们大汗淋漓地把这沉重的箱子搬上神庙那段狭窄的楼梯，花了大半天功夫，而我美美地睡了一觉。等我醒来时，它已安安稳稳地待在信标的门里头了。
+
+---
+
+===Original===
+The repairs didn’t take long, though there was plenty of groaning from the blind lizards when they heard me ripping the wall open to get at the power leads. I even hooked a gadget to the water pipe so their Holy Waters would have the usual refreshing radioactivity when they started flowing again. The moment this was all finished, I did the job they were waiting for.
+
+I threw the switch that started the water flowing again.
+
+There were a few minutes while the water began to gurgle down through the dry pipe. Then a roar came from outside the pyramid that must have shaken its stone walls. Shaking my hands once over my head, I went down for the eye-burning ceremony.
+
+===Chinese===
+修理没花多少时间，尽管那几个瞎蜥蜴听见我凿开墙壁去够电源线时，哀号连连。我甚至在水管上接了个小装置，好让他们的圣水重新流淌时，带上那种惯常的、沁人心脾的放射性。这一切刚弄完，我便干起了他们翘首以盼的那桩事。
+
+我扳下了让水重新流动的开关。
+
+水管干涸了许久，水开始咕嘟咕嘟地灌进去，足足淌了几分钟。接着金字塔外传来一阵怒吼，准是把石墙都震得直晃。我把双手在头顶挥了一下，便下去受那烫瞎眼睛的仪式。
+
+===Original===
+The blind lizards were waiting for me by the door and looked even unhappier than usual. When I tried the door, I found out why—it was bolted and barred from the other side.
+
+“It has been decided,” a lizard said, “that you shall remain here forever and tend the Holy Waters. We will stay with you and serve your every need.”
+
+A delightful prospect, eternity spent in a locked beacon with three blind lizards. In spite of their hospitality, I couldn’t accept.
+
+“What—you dare interfere with the messenger of your ancestors!” I had the speaker on full volume and the vibration almost shook my head off.
+
+===Chinese===
+那几个瞎蜥蜴在门边等着我，看上去比平日还要愁苦。我一推门便明白了缘由——门从另一侧加了闩，上了杠。
+
+“已经议定了，”一只蜥蜴说，“你将永远留在这里，照看圣水。我们会陪着你，伺候你的一切所需。”
+
+多美妙的远景啊——和三只瞎蜥蜴一道，在一座上了锁的信标里度过永恒。尽管他们如此好客，我却恕难从命。
+
+“什么——你们竟敢阻挠先人的使者！”我把扬声器开到最大，震得脑袋都快掉了。
+
+===Original===
+The lizards cringed and I set my Solar for a narrow beam and ran it around the door jamb. There was a great crunching and banging from the junk piled against it, and then the door swung free. I threw it open. Before they could protest, I had pushed the priests out through it.
+
+The rest of their clan showed up at the foot of the stairs and made a great ruckus while I finished welding the door shut. Running through the crowd, I faced up to the First Lizard in his tub. He sank slowly beneath the surface.
+
+“What lack of courtesy!” I shouted. He made little bubbles in the water. “The ancestors are annoyed and have decided to forbid entrance to the Inner Temple forever; though, out of kindness, they will let the waters flow. Now I must return—on with the ceremony!”
+
+The torture-master was too frightened to move, so I grabbed out his hot iron. A touch on the side of my face dropped a steel plate over my eyes, under the plastiskin. Then I jammed the iron hard into my phony eye-sockets and the plastic gave off an authentic odor.
+
+A cry went up from the crowd as I dropped the iron and staggered in blind circles. I must admit it went off pretty well.
+
+===Chinese===
+蜥蜴们缩成一团，我把索拉枪调成窄束，沿门框绕了一圈。门后堆着的杂物发出一阵惊天动地的嘎吱乱响，然后门便松脱开来。我把它一把拉开。没等他们抗议，我已把祭司们推了出去。
+
+他们家族其余的人涌到楼梯脚下，大吵大闹，而我趁这工夫把门焊死了。我从人群中穿过，径直面对浴缸里的头号蜥蜴。他缓缓沉到水面之下。
+
+“何等的失礼！”我喝道。他在水里吐着小气泡。“先人已动怒，决定永远禁止任何人进入内殿；不过出于仁慈，他们会让水继续流。如今我必须归去了——仪式开始吧！”
+
+行刑官吓得动弹不得，我便自己一把抽出他的烙铁。我在脸侧一按，一块钢板便从塑皮（plastiskin）底下盖住了我的眼睛。然后我把烙铁狠狠戳进我那假冒的眼窝，塑料散发出一股再地道不过的焦味。
+
+我丢下烙铁，踉踉跄跄地兜着瞎圈，人群中爆发出一阵呼喊。我得承认，这一幕演得相当漂亮。
+
+---
+
+===Original===
+Before they could get any more bright ideas, I threw the switch and my plastic pterodactyl sailed in through the door. I couldn’t see it, of course, but I knew it had arrived when the grapples in the claws latched onto the steel plates on my shoulders.
+
+I had got turned around after the eye-burning and my flying beast hooked onto me backward. I had meant to sail out bravely, blind eyes facing into the sunset; instead, I faced the crowd as I soared away, so I made the most of a bad situation and threw them a snappy military salute. Then I was out in the fresh air and away.
+
+When I lifted the plate and poked holes in the seared plastic, I could see the pyramid growing smaller behind me, water gushing out of the base and a happy crowd of reptiles sporting in its radioactive rush. I counted off on my talons to see if I had forgotten anything.
+
+===Chinese===
+趁他们还没想出更妙的主意，我扳下开关，我那只塑料翼手龙便从门口飘了进来。我当然看不见它，但当它爪里的抓钩扣上我肩头的钢板时，我便知道它到了。
+
+烫过眼睛之后我转晕了向，这飞行巨兽竟反着勾住了我。我本想英勇地飞出去，瞎眼迎着落日；结果我腾空而去时却面对着人群，于是我索性把坏事变好事，给他们来了个利落的军礼。然后我已到了新鲜空气里，远去了。
+
+等我掀起钢板、在烧焦的塑料上戳出几个洞，我便看见身后的金字塔越变越小，水从塔基奔涌而出，一群欢天喜地的爬行类在那股放射性的水流里嬉戏。我扳着爪子数了数，看有没有忘了什么。
+
+===Original===
+One: The beacon was repaired.
+
+Two: The door was sealed, so there should be no more sabotage, accidental or deliberate.
+
+Three: The priests should be satisfied. The water was running again, my eyes had been duly burned out, and they were back in business. Which added up to—
+
+Four: The fact that they would probably let another repairman in, under the same conditions, if the beacon conked out again. At least I had done nothing, like butchering a few of them, that would make them antagonistic toward future ancestral messengers.
+
+I stripped off my tattered lizard suit back in the ship, very glad that it would be some other repairman who’d get the job.
+
+===Chinese===
+一：信标修好了。
+
+二：门已封死，应该不会再有破坏——无论无意还是蓄意。
+
+三：祭司们该满意了。水又流起来了，我的眼睛也照章烫瞎了，他们重操旧业。这一切加起来便是——
+
+四：倘若信标再出毛病，他们多半会依着同样的条件，放另一个修理工进去。至少我没干下诸如宰掉他们几个之类的事，免得他们对未来的先人使者心存敌意。
+
+回到船上，我扒下那身破破烂烂的蜥蜴皮，暗自庆幸：这活儿日后要是再落到谁头上，那一定是别的修理工了。
+
 ## Arm of the Law / 法律之臂
 
 ===Original===
@@ -1471,1064 +3061,6 @@ So some people are going to be *very* surprised when they see who their new Chie
 还有件事我得告诉你。我不会一辈子待在这个破镇子上的。我现在已经寄了几封信出去，在找新工作。
 
 所以，等*我*一走，有些人看到他们的新警察局长是谁的时候，准会*大吃一惊*。
-
-## Down to Earth / 回到地球
-
-===Original===
-“Gino… Gino… help me! For God’s sake, do something!”
-
-The tiny voice scratched in Gino Lombardi’s earphone, weak against the background roar of solar interference. Gino lay flat in the lunar dust, half buried by the pumice-fine stuff, reaching far down into the cleft in the rock. Through the thick fabric of his suit he felt the edge crumbling and pulled hastily back. The dust and pieces of rock fell instantly, pulled down by the light lunar gravity and unimpeded by any trace of air. A fine mist of dust settled on Glazer’s helmet below, partially obscuring his tortured face.
-
-“Help me, Gino—get me out of here,” he said, stretching his arm up over his head.
-
-“No good—” Gino answered, putting as much of his weight onto the crumbling lip of rock as he dared, reaching far down. His hand was still a good yard short of the other’s groping glove. “I can’t reach you—and I’ve got nothing here I can let down for you to grab. I’m going back to the Bug.”
-
-===Chinese===
-“吉诺……吉诺……帮帮我！看在上帝份上，想点办法啊！”
-
-这细小的声音在吉诺·隆巴迪（Gino Lombardi）的耳机里刮擦作响，在太阳干扰那隆隆的背景噪音衬托下显得有气无力。吉诺平趴在月球的尘埃里，半个身子埋进那浮石般细腻的粉末中，把手尽可能深地探进岩石的裂缝。隔着厚厚的宇航服，他感觉到岩缘正在碎裂，赶紧缩了回来。尘土和碎石立刻坠落下去——被月球那微弱的重力一拉，又毫无空气阻滞。下面，一团细细的尘雾落在格雷泽（Glazer）的头盔上，半遮住他那张痛苦扭曲的脸。
-
-“帮帮我，吉诺——把我弄出去。”他说着，把胳膊举过头顶尽量向上伸。
-
-“不行——”吉诺答道，把尽可能多的体重压在那正在碎裂的岩缘上——只敢压那么多——又使劲往下探。他的手离对方那只乱抓的手套还差着足足一码。“我够不到你——我手头也没有什么能放下去给你抓住的东西。我回‘甲虫号’（the Bug）去。”
-
-===Original===
-“Don’t leave…” Glazer called, but his voice was cut off as Gino slid back from the crevice and scrambled to his feet. Their tiny helmet radios did not have enough power to send a signal through the rock; they were good only for line-of-sight communication.
-
-Gino ran as fast as he could, long gliding jumps one after the other back towards the Bug. It did look more like a bug here, a red beetle squatting on the lunar landscape, its four spidery support legs sunk into the dust. He cursed under his breath as he ran: what a hell of an ending for the first moon flight! A good blast off and a perfect orbit, the first two stages had dropped on time, the lunar orbit was right, the landing had been right—and ten minutes after they had walked out of the Bug Glazer had to fall into this crevice hidden under the powdery dust. To come all this way—through all the multiple hazards of space—then to fall into a hole.… There was just no justice.
-
-===Chinese===
-“别走……”格雷泽喊道，但他的声音随着吉诺从裂缝边滑开、挣扎着站起而戛然而止。他们头盔上那点小小的无线电功率不足以让信号穿透岩石，只够在视线可及的范围内通话。
-
-吉诺拼尽全力往回跑，一道接一道长长的滑翔式跳跃，朝着甲虫号奔去。在这里它确实更像一只甲虫，一只蹲伏在月球景观上的红甲虫，四条蛛丝般细长的支撑腿陷进尘埃里。他一边跑一边低声咒骂：头一次登月飞行竟落得这么个收场！漂亮的点火升空，完美的入轨，前两级按时脱落，月球轨道分毫不差，着陆也无懈可击——可他们走出甲虫号才十分钟，格雷泽就偏偏掉进了这道被粉末状尘土盖住的裂缝。千辛万苦来到这里——穿越了太空里那重重凶险——到头来却掉进一个洞里。……这世上简直没有天理。
-
----
-
-===Original===
-At the base of the ship Gino flexed his legs and bounded high up towards the top section of the Bug, grabbing onto the bottom of the still open door of the cabin. He had planned his moves while he ran—the magnetometer would be his best bet. Pulling it from the rack he yanked at its long cable until it came free in his hand, then turned back without wasting a second. It was a long leap back to the surface—in Earth gravitational terms—but he ignored the apparent danger and jumped, sinking knee deep in the dust when he landed. The row of scuffled tracks stretched out towards the slash of the lunar crevice and he ran all the way, chest heaving in spite of the pure oxygen he was breathing. Throwing himself flat he skidded and wriggled like a snake, back to the crumbling lip.
-
-“Get ready, Glazer,” he shouted, his head ringing inside the helmet with the captive sound of his own voice. “Grab the cable.…”
-
-===Chinese===
-在飞船底部，吉诺屈膝一跃，高高弹向甲虫号的上半部，一把抓住舱门仍敞开着的底沿。他一边跑一边已经盘算好了动作——磁力仪是最管用的家伙。他从架子上拽下磁力仪，扯着长长的电缆直到它整个脱手落到掌心，然后一秒钟也不耽搁地转身往回赶。回到地面是一段很远的跳跃——以地球的重力标准而论——但他顾不上那看似危险的纵身一跃就跳了下去，落地时膝盖陷进了尘埃。一串凌乱的脚印一直延伸到那道月球裂缝跟前，他一路狂奔，尽管吸着纯氧，胸口仍剧烈起伏。他整个人扑倒在地，像条蛇似的又滑又扭，挪回到那正在碎裂的岩缘。
-
-“准备好了，格雷泽。”他喊道，自己的声音在头盔里无处消散，震得脑袋嗡嗡作响。“抓住电缆……”
-
-===Original===
-The crevice was empty. More of the soft rock had crumbled away and Glazer had fallen from sight.
-
-For a long time Major Gino Lombardi lay there, flashing his light into the seemingly bottomless slash in the satellite’s surface, calling on his radio with the power turned full on. His only answer was static, and gradually he became aware of the cold from the eternally chilled rocks that was seeping through the insulation of his suit. Glazer was gone, that was all there was to it.
-
-After this Gino did everything that he was supposed to do in a methodical, disinterested way. He took rock samples, dust samples, meter readings, placed the recording instruments exactly as he had been shown and fired the test shot in the drilled hole. Then he gathered the records from the instruments and when the next orbit of the Apollo spacecraft brought it overhead he turned on the cabin transmitter and sent up a call.
-
-“Come in Dan.… Colonel Danton Coye, can you hear me…?”
-
-“Loud and clear,” the speaker crackled. “Tell me you guys, how does it feel to be walking on the moon?”
-
-“Glazer is dead. I’m alone. I have all the data and photographs required. Permission requested to cut this stay shorter than planned. No need for a whole day down here.”
-
-For long seconds there was a crackling silence, then Dan’s voice came in, the same controlled, Texas drawl.
-
-“Roger, Gino—stand by for computer signal, I think we can meet in the next orbit.”
-
-===Chinese===
-裂缝空了。更多的松软岩石碎落下去，格雷泽已不见了踪影。
-
-吉诺·隆巴迪少校（Major Gino Lombardi）就那样趴了很久，手电光探进这颗卫星表面那道仿佛无底的裂口，无线电功率开到最大不停地呼叫。唯一的回答是一片静电杂音，渐渐地，他感觉到那永远冰冷的岩石所散发的寒意正透过宇航服的隔热层渗进来。格雷泽没了，事情就这么简单。
-
-这之后，吉诺以一种有条不紊、近乎麻木的冷漠，把该做的事一件件做完。他采集了岩石样品、尘土样品，记录了仪表读数，把记录仪器分毫不差地按教过的那样安放好，又在钻好的孔里放了那一炮作测试。然后他收好仪器的记录，等到阿波罗（Apollo）飞船的下一圈轨道把它带到头顶时，他打开舱内发射机，向上发出呼叫。
-
-“丹，听到请回答。……丹顿·科耶上校（Colonel Danton Coye），你听得到我吗……？”
-
-“响亮清楚。”扬声器噼啪作响。“跟我说说，伙计们，在月球上走路是什么感觉？”
-
-“格雷泽死了。只剩我一个人。所需的数据和照片我都有了。请求许可，把这次停留时间缩短，比原计划早些结束。用不着在这儿待上一整天。”
-
-是长长的几秒钟噼啪作响的静默，然后丹的声音传来，还是那种克制的、得克萨斯拉长调的口音。
-
-“收到，吉诺——等候计算机信号，我想咱们下一圈轨道就能会合。”
-
----
-
-===Original===
-The moon takeoff went as smoothly as the rehearsals had gone in the mock-up on Earth, and Gino was too busy doing double duty to have time to think about what had happened. He was strapped in when the computer radio signal fired the engines that burned down into the lower portion of the Bug and lifted the upper half free, blasting it up towards the rendezvous in space with the orbiting mother ship. The joined sections of the Apollo came into sight and Gino realized he would pass in front of it, going too fast: he made the course corrections with a sensation of deepest depression. The computer had not allowed for the reduced mass of the lunar rocket with only one passenger aboard. After this, matching orbits was not too difficult and minutes later Gino was crawling through the entrance of the command module and sealing it behind him. Dan Coye stayed at the controls, not saying anything until the cabin pressure had stabilized and they could remove their helmets.
-
-“What happened down there, Gino?”
-
-“An accident—a crack in the lunar surface, covered lightly, sealed over by dust. Glazer just… fell into the thing. That’s all. I tried to get him out, I couldn’t reach him. I went to the Bug for some wire, but when I came back he had fallen deeper… it was.…”
-
-===Chinese===
-从月球起飞和地球上模拟舱里的演练一样顺利，吉诺忙着一个人干两个人的活，根本没工夫去想刚刚发生的事。他系好安全带，计算机无线电信号点燃了发动机，烧穿甲虫号的下半部，把上半截顶脱开来，把它轰然射向太空，去和轨道上的母船会合。阿波罗那几个对接在一起的舱段映入眼帘，吉诺意识到自己会从它前面冲过去——速度太快了：他怀着一种深重的沮丧心情修正了航向。计算机没有把这只月球火箭因只剩一名乘客而减轻的质量计算在内。这之后，匹配轨道就不算太难了，几分钟后吉诺正爬过指令舱的入口，把舱门在身后关严。丹·科耶守在操纵台前，一言不发，直到舱内气压稳定下来、他们可以摘下头盔。
-
-“下面出了什么事，吉诺？”
-
-“事故——月球表面上一道裂缝，盖得很薄，被尘土封住了。格雷泽就那么……掉了进去。就这么回事。我想把他弄出来，可我够不到他。我回甲虫号去找绳子，可等我回来他已经掉得更深了……实在是……”
-
-===Original===
-Gino had his face buried in his hands, and even he didn’t know if he was sobbing or just shaking with fatigue and strain.
-
-“I’ll tell you a secret, I’m not superstitious at all,” Dan said, reaching deep into a zippered pocket of his pressure suit. “Everybody thinks I am, which just goes to show you how wrong everybody can be. Now I got this mascot, because all pilots are supposed to have mascots, and it makes good copy for the reporters when things are dull.” He pulled the little black rubber doll from his pocket, made famous on millions of TV screens, and waved it at Gino. “Everybody knows I always tote my little good-luck mascot with me, but nobody knows just what kind of good luck it has. Now *you* will find out, Major Gino Lombardi, and be privileged to share my luck. In the first place this bitty doll is not rubber, which might have a deleterious effect on the contents, but is constructed of a neutral plastic.”
-
-In spite of himself, Gino looked up as Dan grabbed the doll’s head and screwed it back.
-
-“Notice the wrist motion as I decapitate my friend, within whose bosom rests the best luck in the world, the kind that can only be brought to you by sour mash one-hundred and fifty proof bourbon. Have a slug.” He reached across and handed the doll to Gino.
-
-“Thanks, Dan.” He raised the thing and squeezed, swallowing twice. He handed it back.
-
-“Here’s to a good pilot and a good joe, Eddie Glazer,” Dan Coye said raising the flask, suddenly serious. “He wanted to get to the moon and he did. It belongs to him now, all of it, by right of occupation.” He squeezed the doll dry and methodically screwed the head back on and replaced it in his pocket. “Now let’s see what we can do about contacting control, putting them in the picture, and start cutting an orbit back towards Earth.”
-
-===Chinese===
-吉诺把脸埋进双手，连他自己也分不清究竟是在抽泣，还是仅仅因为疲惫和紧张而发抖。
-
-“告诉你一个秘密，我这个人一点儿也不迷信。”丹说着，把手伸进宇航服一个带拉链的口袋深处。“人人都以为我迷信，这恰好说明大伙儿能错得多离谱。我随身带着这个吉祥物，因为所有飞行员都该有个吉祥物，再说事情平淡的时候，这也好给记者们留点谈资。”他从口袋里掏出那个黑色的小橡胶娃娃——它在千百万台电视屏幕上早已出了名——冲着吉诺晃了晃。“人人都知道我总把这件小小的幸运吉祥物带在身边，可谁也不知道它装的是哪一种好运。现在 *你* 要见识见识了，吉诺·隆巴迪少校，还有幸分享我的好运。首先，这个小不点儿娃娃不是橡胶做的——橡胶对里面的东西可能有不良影响——而是用一种中性塑料做的。”
-
-吉诺不由自主地抬起头，只见丹捏住娃娃的脑袋，把它拧了回去。
-
-“注意我手腕的动作，我把这位朋友‘斩首’了，它的胸膛里盛着全世界最好的运气——那种只有靠一百五十度的酸麦芽波旁威士忌才能带给你的运气。来一口。”他探过身，把娃娃递给吉诺。
-
-“谢了，丹。”他举起那玩意儿，一捏，咽了两口，又递了回去。
-
-“为一位出色的飞行员、一个好人——埃迪·格雷泽（Eddie Glazer）干杯。”丹·科耶举起酒壶，突然严肃起来。“他想到月球上来，他做到了。现在月球属于他了，全部都属于他，凭的是占据的权利。”他把娃娃里的酒挤干，有条不紊地把头拧回去，放回口袋。“现在咱们看看怎么联系地面指挥，把情况告诉他们，开始切入一条返回地球的轨道。”
-
----
-
-===Original===
-Gino turned the radio on but did not send out the call yet. While they had talked their orbit had carried them around to the other side of the moon and its bulk successfully blocked any radio communication with Earth. They hurtled their measured arc through the darkness and watched another sunrise over the sharp lunar peaks: then the great globe of the Earth swung into sight again. North America was clearly visible and there was no need to use repeater stations. Gino beamed the signal at Cape Canaveral and waited the two and a half seconds for his signal to be received and for the answer to come back the 480,000 miles from Earth. The seconds stretched on and on, and with a growing feeling of fear he watched the hand track slowly around the clock face.
-
-“They don’t answer.…
-
-“Interference, sunspots… try them again,” Dan said in a suddenly strained voice.
-
-The control at Canaveral did not answer the next message, nor was there any response when they tried the emergency frequencies. They picked up some aircraft chatter on the higher frequencies, but no one noticed them or paid any attention to their repeated calls. They looked at the blue sphere of Earth, with horror now, and only after an hour of sweating strain would they admit that, for some unimaginable reason, they were cut off from all radio contact with it.
-
-===Chinese===
-吉诺打开无线电，却还没有发出呼叫。他们说话的当口，轨道已把他们带到了月球的另一面，月球庞大的身躯把一切与地球的无线电通讯都挡得严严实实。他们在黑暗中划着那段丈量过的弧线飞驰，看着月球那尖削的山峰上又升起一轮太阳：接着，地球那巨大的球体又晃进了视野。北美大陆清晰可见，用不着借助中继站。吉诺把信号对准卡纳维拉尔角（Cape Canaveral），等着那两秒半——等他的信号被收到、再等着答复从四十八万英里外的地球传回来。秒针越走越长，他怀着越来越强烈的恐惧，看着指针在表盘上慢慢挪动。
-
-“他们不回答……”
-
-“干扰，太阳黑子……再试一次。”丹说，声音陡然紧绷起来。
-
-卡纳维拉尔角对下一条信息没有回答，他们改试紧急频率也毫无反应。他们在较高的频率上收听到一些飞机的通话，但没有人注意到他们，也没人理会他们一遍又一遍的呼叫。他们望着地球那颗蓝色的球体，此刻心里只剩恐惧，足足煎熬了一个钟头之后，他们才肯承认：出于某种难以想象的原因，他们与地球的一切无线电联系都已被切断。
-
-===Original===
-“Whatever happened, happened during our last orbit around the moon. I was in contact with them while you were matching orbits,” Dan said, tapping the dial of the ammeter on the radio. “There couldn’t be anything wrong…?”
-
-“Not at this end,” Gino said grimly. “But something has happened down there.”
-
-“Could it be… a war?”
-
-“It might be. But with *whom* and why? There’s nothing unusual on the emergency frequencies and I don’t think.…
-
-“*Look!*” Dan shouted hoarsely, “The lights—where are the lights?”
-
-In their last orbit the twinkling lights of the American cities had been seen clearly through their telescope. The entire continent was now black.
-
-“Wait, see South America—the cities are lit up there, Gino. What could possibly have happened at home while we were in that orbit?”
-
-“There’s only one way to find out. We’re going back. With or without any help from ground control.”
-
-They disconnected the lunar Bug and strapped into their acceleration couches in the command module while they fed data to the computer. Following its instructions they jockeyed the Apollo into the correct attitude for firing. Once more they orbited the airless satellite and at the correct instant the computer triggered the engines in the attached service module. They were heading home.
-
-With all the negative factors taken into consideration, it was not that bad a landing. They hit the right continent and were only a few degrees off in latitude, though they entered the atmosphere earlier than they liked. Without ground control of any kind it was an almost miraculously good landing.
-
-===Chinese===
-“不管出了什么事，都发生在咱们绕月球的上一圈轨道里。你匹配轨道那会儿，我还在跟他们联络呢。”丹说着，敲了敲无线电上安培计的表盘。“总不至于出了什么问题吧……？”
-
-“我这头没问题。”吉诺沉声道。“可下面那边出事了。”
-
-“会不会是……战争？”
-
-“有可能。可跟 *谁* 打，又为什么？紧急频率上没有什么异常，我也不认为……”
-
-“*看！*”丹声音嘶哑地喊道，“灯光——灯光哪儿去了？”
-
-上一圈轨道里，他们曾透过望远镜清清楚楚地看见美国城市那点点闪烁的灯光。如今整个大陆一片漆黑。
-
-“等等，看南美洲——那边的城市是亮着的，吉诺。咱们在那圈轨道里的时候，国内究竟可能出了什么事？”
-
-“只有一个办法能弄清楚。我们回去。不管地面指挥帮不帮忙。”
-
-他们抛掉月球上的甲虫号，在指令舱里坐进加速座椅系好安全带，一边把数据输入计算机。依照计算机的指令，他们把阿波罗调整到点火的正确姿态。他们再度绕着这颗没有空气的卫星飞行，在正确的瞬间，计算机点燃了相连服务模块里的发动机。他们踏上了回家的路。
-
-把所有不利因素都算进去，这着陆还算不坏。他们落在了正确的大陆上，纬度只偏了几度，尽管比他们所希望的更早闯入了大气层。在没有任何地面指挥的情况下，这几乎算得上一场奇迹般漂亮的着陆。
-
----
-
-===Original===
-As the capsule screamed down through the thickening air its immense velocity was slowed and the airspeed began to indicate a reasonable figure. Far below, the ground was visible through rents in the cloud cover.
-
-“Late afternoon,” Gino said. “It will be dark soon after we hit the ground.”
-
-“At least it will still be light. We could have been landing in Peking at midnight, so let’s hear no complaints. Stand by to let go the parachutes.”
-
-The capsule jumped twice as the immense chutes boomed open. They opened their faceplates, safely back in the sea of air once more.
-
-“Wonder what kind of reception we’ll get?” Dan asked, rubbing the bristle on his big jaw.
-
-With the sharp crack of split metal a row of holes appeared in the upper quadrant of the capsule: air whistled in, equalizing their lower pressure.
-
-“Look!” Gino shouted, pointing at the dark shape that hurtled by outside. It was egg-shaped and stub-winged, black against the afternoon sun. Then it twisted over in a climbing turn and for a long moment its silver skin was visible to them as it arched over and came diving down. Back it came, growing instantly larger, red flames twinkling in its wing roots.
-
-===Chinese===
-飞船在越来越稠密的空气中呼啸而下，巨大的速度被削减，空速表开始指向一个合理的数字。远远的下方，透过云层的裂隙可以看见地面。
-
-“傍晚了。”吉诺说。“我们一落地，天很快就会黑。”
-
-“至少还有亮光。我们本可能在半夜降落到北京的，所以别抱怨了。准备抛减速伞。”
-
-巨大的降落伞砰然张开，飞船颠了两下。他们打开面罩，又一次安全地回到了空气的海洋里。
-
-“不知咱们会受到什么样的迎接？”丹问，搓了搓自己大下巴上的胡茬。
-
-伴随着金属迸裂的清脆声响，飞船上半部出现了一排弹孔：空气呼啸着灌进来，平衡了舱内较低的气压。
-
-“看！”吉诺喊道，指着外面一掠而过的黑色身影。它是蛋形的，长着短粗的机翼，在午后的阳光下呈黑色。接着它翻转拉升，在空中划出一道弧线俯冲而下，有那么长长的一瞬，他们能看清它银色的蒙皮。它又折了回来，瞬间变大，翼根处闪烁着红色的火焰。
-
-===Original===
-Grey haze cut off the sunlight as they fell into a cloud. Both men looked at each other: neither wanted to speak first.
-
-“A jet,” Gino finally said. “I never saw that type before.”
-
-“Neither did I—but there was something familiar—Look, you saw the wings didn’t you? You saw…?”
-
-“If you mean did I see black crosses on the wings, yes I did, but I’m not going to admit it! Or I wouldn’t if it wasn’t for those new air-conditioning outlets that were just installed in our hull. Do you have any idea what it means?”
-
-“None. But I don’t think we’ll be too long finding out. Get ready for the landing—just two thousand feet to go.”
-
-===Chinese===
-灰蒙蒙的雾气遮断了阳光，他们坠入了一片云层。两人对视了一眼：谁也不想先开口。
-
-“一架喷气机。”吉诺终于开口。“我从没见过那种型号。”
-
-“我也没见过——可有点眼熟——喂，你看见机翼了吧？你看见……？”
-
-“你要是问我有没有看见机翼上的黑十字，我看见了，可我不想承认！要不是咱们舱壳上新装了这几个空调出风口，我才不认呢。你知道这意味着什么吗？”
-
-“一无所知。不过我想咱们很快就会弄明白的。准备着陆——还剩两千英尺。”
-
----
-
-===Original===
-The jet did not reappear. They tightened their safety harness and braced themselves for the impact. It was a bumping crash and the capsule tilted up on its side, jarring them with vibration.
-
-“Parachute jettisons,” Dan Coye ordered, “We’re being dragged.”
-
-Gino had hit the triggers even as Dan spoke. The lurching stopped and the capsule slowly righted itself.
-
-“Fresh air,” Dan said and blew the charges on the port. It sprang away and thudded to the ground. As they disconnected the multiple wires and clasps of their suits hot, dry air poured in through the opening, bringing with it the dusty odor of the desert.
-
-Dan raised his head and sniffed. “Smells like home. Let’s get out of this tin box.”
-
-===Chinese===
-那架喷气机没有再出现。他们收紧安全带，绷紧身子准备承受撞击。这是一次颠簸的坠落，飞船侧着翻了过来，震得他们浑身发颤。
-
-“抛掉降落伞。”丹·科耶下令，“我们被拖着走了。”
-
-吉诺在丹话音未落时就按下了按钮。颠簸停止了，飞船慢慢正了过来。
-
-“来点新鲜空气。”丹说着，引爆了舱门上的炸药。舱门弹开，砰地落在地上。他们解开宇航服上繁多的导线和卡扣，灼热干燥的空气从开口处涌了进来，带来沙漠那种尘土的气息。
-
-丹仰起头嗅了嗅。“闻着像家乡。咱们从这铁皮罐头里出去吧。”
-
-===Original===
-Colonel Danton Coye went first, as befitted the commander of the First American Earth-Moon Expedition. Major Gino Lombardi followed. They stood side by side silently, with the late afternoon sun glinting on their silver suits. Around them, to the limits of vision, stretched the thin tangle of greyish desert shrub, mesquite, cactus. Nothing broke the silence nor was there any motion other than that caused by the breeze that was carrying away the cloud of dust stirred up by their landing.
-
-“Smells good, smells like Texas,” Dan said, sniffing.
-
-“Smells awful, just makes me thirsty. But… Dan… what happened? First the radio contact, then that jet.…
-
-“Look, our answer is coming from over there,” the big officer said, pointing at a moving column of dust rolling in from the horizon. “No point in guessing, because we are going to find out in five minutes.”
-
-It was less than that. A large, sand-colored half-track roared up, followed by two armored cars. They braked to a halt in the immense cloud of their own dust. The half-track’s door slammed open and a goggled man climbed down, brushing dirt from his tight black uniform.
-
-“*Hande hoch!*” he ordered, waving their attention to the leveled guns on the armored cars. “Hands up and keep them that way. You are my prisoners.”
-
-They slowly raised their arms as though hypnotized, taking in every detail of his uniform. The silver lightning bolts on the lapels, the high, peaked cap—the predatory eagle clasping a swastika.
-
-“You’re—you’re a *German*!” Gino Lombardi gasped.
-
-===Chinese===
-丹顿·科耶上校率先出去——这符合他美国首次登月远征队指挥官的身份。吉诺·隆巴迪少校紧随其后。他们并肩默默站着，午后的阳光在他们银色的宇航服上闪闪发亮。在他们周围，一直到视线的尽头，铺展着稀疏杂乱的灰蒙蒙的灌木、牧豆树和仙人掌。没有任何声响打破寂静，也没有任何动静，只有那阵把他们着陆扬起的尘云渐渐吹散的微风。
-
-“闻着不错，闻着像得克萨斯。”丹嗅着说。
-
-“难闻死了，只叫我口渴。可是……丹……到底出了什么事？先是无线电联络，再是那架喷气机……”
-
-“瞧，咱们的答案从那边过来了。”这位高大的军官说着，指向一柱从地平线上滚滚而来的扬尘。“猜也没用，因为五分钟之内咱们就能弄明白。”
-
-连五分钟都不到。一辆硕大的沙黄色半履带车轰鸣着驶来，后面跟着两辆装甲车。它们在自家掀起的那片巨大的尘雾中刹住。半履带车的门砰地推开，一个戴着风镜的人爬下来，掸去紧身黑制服上的尘土。
-
-“*Hande hoch*！”他下令，引他们去看装甲车上平端过来的枪口。“把手举起来，保持不动。你们是我的俘虏。”
-
-他们像被催眠了似地慢慢举起双臂，打量着他制服上的每一个细节。衣领上银色的闪电标志，高高的船形帽——还有那只利爪紧攥着卐字的猛禽。
-
-“你——你是个 *德国人*！”吉诺·隆巴迪倒抽一口气。
-
-===Original===
-“Very observant,” the officer observed humorlessly. “I am Hauptmann Langenscheidt. You are my prisoners. You will obey my orders. Get into the *kraftwagen*.”
-
-“Now just one minute,” Dan protested. “I’m Col. Coye, U.S.A.F. and I would like to know what is going on here.…
-
-“Get in,” the officer ordered. He did not change his tone of voice, but he did pull his long-barreled Luger from its holster and leveled it at them.
-
-“Come on,” Gino said, putting his hand on Dan’s tense shoulder. “You outrank him, but he got there fustest with the mostest.”
-
-They climbed into the open back of the half-track and the captain sat down facing them. Two silent soldiers with leveled machine-pistols sat behind their backs. The tracks clanked and they surged forward: stifling dust rose up around them.
-
-===Chinese===
-“观察力倒挺强。”那军官毫无幽默感地评论道。“我是朗根沙伊特上尉（Hauptmann Langenscheidt）。你们是我的俘虏。要服从我的命令。到 *kraftwagen*（卡车）上去。”
-
-“等一下。”丹抗议道。“我是科耶上校，美国空军（U.S.A.F.）的，我想知道这儿到底出了什么事……”
-
-“上去。”那军官下令。他语气没变，却从枪套里拔出那把长枪管的鲁格手枪，平端着对准了他们。
-
-“走吧。”吉诺把手放在丹紧绷的肩膀上。“你军衔比他高，可人家枪杆子先到、人多势众。”
-
-他们爬进半履带车敞开的后厢，那上尉在他们对面坐下。两个沉默的士兵端着冲锋枪坐在他们背后。履带哐当一响，车子猛地前冲：呛人的尘土在四周腾起。
-
----
-
-===Original===
-Gino Lombardi had trouble accepting the reality of this. The moon flight, the landing, even Glazer’s death he could accept, they were things that could be understood. But this…? He looked at his watch, at the number tve in the calendar opening.
-
-“Just one question, Langenscheidt,” he shouted above the roar of the engine. “Is today the twelfth of September?”
-
-His only answer was a stiff nod.
-
-“And the year—of course it is—1971?”
-
-“Yes, of course. No more questions. You will talk to the *Oberst*, not to me.”
-
-===Chinese===
-吉诺·隆巴迪很难接受眼前这件事的真实性。月球飞行、着陆、甚至格雷泽的死他都能接受，这些都是可以理解的事。可眼前这个……？他看了看手表，看着日历窗口里那个数字十二。
-
-“就问一个问题，朗根沙伊特。”他在引擎的轰鸣之上喊道。“今天是九月十二号吗？”
-
-对方唯一的回答是生硬地点了点头。
-
-“那年份——当然是——1971 年？”
-
-“是的，当然。不许再问了。你们要对话的是 *Oberst*（上校），不是我。”
-
-===Original===
-They were silent after that, trying to keep the dust out of their eyes. A few minutes later they pulled aside and stopped while the long, heavy form of a tank transporter rumbled by them, going in the opposite direction. Evidently the Germans wanted the capsule as well as the men who had arrived in it. When the long vehicle had passed the half-track ground forward again. It was growing dark when the shapes of two large tanks loomed up ahead, cannons following them as they bounced down the rutted track. Behind these sentries was a car park of other vehicles, tents and the ruddy glow of gasoline fires burning in buckets of sand. The half-track stopped before the largest tent and at gunpoint the two astronauts were pushed through the entrance.
-
-An officer, his back turned to them, sat writing at a field desk. He finished his work while they stood there, then folded some papers and put them into a case. He turned around, a lean man with burning eyes that he kept fastened on his prisoners while the captain made a report in rapid German.
-
-“That is most interesting, Langenscheidt, but we must not keep our guests standing. Have the orderly bring some chairs. Gentlemen permit me to introduce myself. I am Colonel Schneider, commander of the 109th Panzer division that you have been kind enough to visit. Cigarette?”
-
-The colonel’s smile just touched the corners of his mouth, then instantly vanished. He handed over a flat package of Player’s cigarettes to Gino, who automatically took them. As he shook one out he saw that they were made in England—but the label was printed in German.
-
-===Chinese===
-此后他们沉默下来，尽力不让尘土迷了眼。几分钟后，车子让到一旁停下，一辆又长又重的坦克运输车轰隆隆地从他们旁边朝相反方向驶过。显然，德国人既要那两个乘员，也要他们乘来的飞船。等这辆长车驶过，半履带车又嘎吱嘎吱地向前磨去。天色渐暗时，前方耸起两辆大型坦克的轮廓，它们在坑坑洼洼的路上颠簸前行，炮管随着车身一晃一晃地跟着它们。在这些哨兵身后，是一片停着其他车辆的空地、一顶顶帐篷，以及一桶桶沙子里燃烧着的汽油所发出的红光。半履带车在最大的那顶帐篷前停下，两名宇航员在枪口的押送下被推了进去。
-
-一位背对着他们的军官正坐在行军桌前写东西。他们站在那儿等他写完，然后他把几张纸折好放进一个公文包。他转过身来，是个瘦削的人，一双灼灼的眼睛始终盯着他的俘虏，听上尉用飞快的德语作报告。
-
-“这可真有意思，朗根沙伊特，不过咱们不能让客人一直站着。叫勤务兵搬几把椅子来。两位先生，容我自我介绍。我是施奈德上校（Colonel Schneider），承蒙光临的第 109 装甲师（109th Panzer division）的指挥官。来支烟？”
-
-上校的微笑只不过在嘴角轻轻一触，随即消失了。他把一扁盒“玩家牌”香烟递给吉诺，吉诺下意识地接了过来。他抖出一支，才发现这是英国制造的——可标签却是德文印刷的。
-
-===Original===
-“And I’m sure you would like a drink of whisky,” Schneider said, flashing the artificial smile again. He placed a bottle of “Ould Highlander” on the table before them, close enough for Gino to read the label. There was a picture of the highlander himself, complete with bagpipes and kilt, but he was saying *Ich hätte gern etwas zu trinken **Whiskey**!*
-
-The orderly pushed a chair against the back of Gino’s legs and he collapsed gratefully into it. He sipped from the glass when it was handed to him—it was good scotch whisky. He drained it in a single swallow.
-
-===Chinese===
-“我肯定二位想来杯威士忌。”施奈德说着，又闪过那个做作的微笑。他把一瓶“老高地人”（Ould Highlander）放在他们面前的桌上，近得足够吉诺看清标签。标签上有那位高地人本人的画像，风笛和苏格兰裙一应俱全，可他嘴里说的是 *Ich hätte gern etwas zu trinken——**Whiskey**！*（我想来点喝的——威士忌！）
-
-勤务兵把一把椅子顶到吉诺的腿弯后，他感激地瘫坐下去。酒杯递过来时他抿了一口——是上好的苏格兰威士忌。他一口干了。
-
----
-
-===Original===
-The orderly went out and the commanding officer settled back into his camp chair, also holding a large drink. The only reminder of their captivity was the silent form of the captain near the entrance, his hand resting on his holstered gun.
-
-“A most interesting vehicle that you gentlemen arrived in. Our technical experts will of course examine it, but there is a question—”
-
-“I am Colonel Danton Coye, United States Air Force, serial number.…
-
-“Please, colonel,” Schneider interrupted. “We can dispense with the formalities.…
-
-“Major Giovanni Lombardi, United States Air Force,” Gino broke in, then added his serial number. The German colonel flickered his smile again and sipped from his drink.
-
-“Do not take me for a fool,” he said suddenly, and for the first time the cold authority in his voice matched his grim appearance. “You will talk for the Gestapo, so you might just as well talk to me. And enough of your childish games. I know there is no American Air Force, just your Army Air Corps that has provided such fine targets for our fliers. Now—what were you doing in that device?”
-
-===Chinese===
-勤务兵出去了，指挥官往行军椅里一靠，手里也端着一大杯酒。唯一提醒他们身为阶下囚的，是入口附近那上尉沉默的身影，他的一只手搭在枪套上。
-
-“二位乘坐而来的那辆车，可真是有意思。我们的技术专家当然会加以检查，不过有个问题——”
-
-“我是丹顿·科耶上校，美国空军，军衔编号……”
-
-“上校，请吧。”施奈德打断他。“客套就免了……”
-
-“乔瓦尼·隆巴迪少校（Giovanni Lombardi），美国空军。”吉诺插进来，报了自己的军衔编号。这位德国上校又闪了一下微笑，啜了一口酒。
-
-“别把我当傻子。”他突然说道，语气里头一次透出与他那冷峻外表相称的冰冷威严。“你们终究要向盖世太保交代的，所以不如就直接跟我说。也别再玩这种孩子气的把戏了。我知道根本没有什么美国空军，只有你们的陆军航空队——那可是给我们飞行员提供了不少好靶子的。说吧——你们坐在那个玩意儿里，在干什么？”
-
-===Original===
-“That is none of your business, Colonel,” Dan snapped back in the same tones. “What I would like to know is, just what are German tanks doing in Texas?”
-
-A roar of gunfire cut through his words, sounding not too far away. There were two heavy explosions and distant flames lit up the entrance to the tent. Captain Langenscheidt pulled his gun and rushed out of the tent while the others leaped to their feet. There was a muffled cry outside and a man stepped in, pointing a bulky, strange looking pistol at them. He was dressed in stained khaki and his hands and face were painted black.
-
-“*Verdamm*…” the colonel gasped and reached for his own gun: the newcomer’s pistol jumped twice and emitted two sighing sounds. The panzer officer clutched his stomach and doubled up on the floor.
-
-“Don’t just stand there gaping, boys,” the intruder said, “get moving before anyone else wanders in here.” He led the way from the tent and they followed.
-
-===Chinese===
-“这不关你的事，上校。”丹用同样的腔调顶了回去。“我倒想知道，德国人的坦克在得克萨斯干什么？”
-
-一阵炮火的轰鸣打断了他的话，听上去并不太远。又是两声沉重的爆炸，远处的火光把帐篷入口照得通亮。朗根沙伊特上尉拔出枪冲出帐篷，其他人也一跃而起。外面传来一声闷哼，一个人走了进来，用一支笨重、模样古怪的手枪指着他们。他穿着沾满污渍的卡其布，双手和脸都涂成了黑色。
-
-“*Verdamm*（该死）……”上校倒抽一口气，伸手去摸自己的枪：来人手中的枪跳了两下，发出两声轻叹似的声响。这位装甲师军官捂住肚子，在地板上蜷成一团。
-
-“别傻站着发愣了，小子们。”闯入者说，“趁还没人再闯进来，快走。”他带头走出帐篷，两人跟了上去。
-
-===Original===
-They slipped behind a row of parked trucks and crouched there while a squad of scuttle-helmeted soldiers ran by them towards the hammering guns. A cannon began firing and the flames started to die down. Their guide leaned back and whispered.
-
-“That’s just a diversion—just six guys and a lot of noise—though they did get one of the fuel trucks. These krautheads are going to find it out pretty quickly and start heading back here on the double. So let’s make tracks—*now*!”
-
-===Chinese===
-他们溜到一排停着的卡车后面蹲下，一队戴着钢盔的士兵从他们身旁跑向那阵猛烈开火的炮位。一门炮开始还击，火光渐渐小了下去。领路人侧过身低声说：
-
-“那只是个佯攻——就六个人，弄出老大动静——不过他们确实干掉了一辆油车。这帮德国佬很快就会发觉，立马加倍往回赶。所以咱们赶紧撤——*马上*！”
-
----
-
-===Original===
-He slipped from behind the trucks and the three of them ran into the darkness of the desert. After a few yards the astronauts were staggering, but they kept on until they almost fell into an arroyo where the black shape of a jeep was sitting. The motor started as they hauled themselves into it and, without lights, it ground up out of the arroyo and bumped through the brush.
-
-“You’re lucky I saw you come down,” their guide said from the front seat. “I’m Lieutenant Reeves.”
-
-“Colonel Coye—and this is Major Lombardi. We owe you a lot of thanks, lieutenant. When those Germans grabbed us, we found it almost impossible to believe. Where did they come from?”
-
-“Breakthrough, just yesterday from the lines around Corpus. I been slipping along behind this division with my patrol, keeping San Antone posted on their movements. That’s how come I saw your ship, or whatever it is, dropping right down in front of their scouts. Stars and stripes all over it. I tried to reach you first, but had to turn back before their scout cars spotted me. But it worked out. We grabbed the tank carrier as soon as it got dark and two of my walking wounded are riding it back to Cotulla where we got some armor and transport. I set the rest of the boys to pull that diversion and you know the results. You Air Corps jockeys ought to watch which way the wind is blowing or something, or you’ll have all your fancy new gadgets falling into enemy hands.”
-
-===Chinese===
-他从卡车后面闪出去，三个人跑进了沙漠的黑暗里。跑了几码远，两名宇航员就踉跄起来，但他们硬撑着，直到几乎摔进一条旱谷——谷里停着一辆吉普车的黑色身影。他们爬上去时引擎发动了，吉普车没开车灯，嘎吱嘎吱地爬出旱谷，在灌木丛里一路颠簸。
-
-“你们运气好，我看见你们落下来了。”领路人从前座说。“我是里夫斯中尉（Lieutenant Reeves）。”
-
-“科耶上校——这是隆巴迪少校。中尉，我们欠你一份大情。那些德国人抓住我们的时候，我们简直不敢相信。他们是从哪儿来的？”
-
-“突破防线，就昨天，从科珀斯（Corpus）一带的战线突过来的。我带着我的巡逻队一直跟在这支师后面溜，把他们的动向报告给圣安东尼奥（San Antone）。我就是这样看见你们的飞船——或者说不管那是什么东西——正好落在他们侦察兵面前的。上头星条旗画得满满的。我本想先赶到你们那儿，可没等他们的侦察车发现我，我就不得不折回来了。不过结果是好的。天一黑我们就截下了那辆坦克运输车，我两个能走的伤兵正把它开回科图拉（Cotulla），我们在那儿有些装甲车和运输车。我安排其余的小伙子去搞那场佯攻，结果你们也看到了。你们这些航空队的骑士们真该看看风往哪边吹，不然你们那些花哨的新玩意儿全会落到敌人手里。”
-
-===Original===
-“You said the Germans broke out of Corpus—Corpus Christi?” Dan asked. “What are they doing there—how long have they been there—or where did they come from in the first place?”
-
-“You flyboys must sure be stationed in some hideaway spot,” Reeves said, grunting as the jeep bounded over a ditch. “The landings on the Texas side of the Gulf were made over a month ago. We been holding them, but just barely. Now they’re breaking out and we’re managing to stay ahead of them.” He stopped and thought for a moment. “Maybe I better not talk to you boys too much until we know just what you were doing there in the first place. Sit tight and we’ll have you out of here inside of two hours.”
-
-===Chinese===
-“你说德国人从科珀斯突围——科珀斯克里斯蒂（Corpus Christi）？”丹问，“他们在那儿干什么——他们在那儿多久了——还是说他们一开始究竟是从哪儿来的？”
-
-“你们这些飞行员准是被驻在什么与世隔绝的角落了。”里夫斯说，吉普车蹦过一条沟渠时他闷哼了一声。“他们在海湾得州一侧的登陆是一个多月前的事了。我们一直在顶住他们，但也只是勉强。现在他们突围了，我们勉强赶在他们前头。”他顿了顿，想了一会儿。“在弄清楚你们两位一开始在那儿到底干什么之前，我也许最好别跟你们小子说太多。坐稳了，两个钟头之内就把你们弄出去。”
-
----
-
-===Original===
-The other jeep joined them soon after they hit a farm road and the lieutenant murmured into the field radio it carried. Then the two cars sped north, past a number of tank traps and gun emplacements and finally into the small town of Cotulla, straddling the highway south of San Antonio. They were led into the back of the local supermarket where a command post had been set up. There was a lot of brass and armed guards about, and a heavy-jawed one star general behind the desk. The atmosphere and the stares were reminiscent in many ways of the German colonel’s tent.
-
-“Who are you two, what are you doing here—and what is that *thing* you rode down in?” the general asked in a no-nonsense voice.
-
-Dan had a lot of questions he wanted to ask first, but he knew better than to argue with a general. He told about the moon flight, the loss of communication, and their return. Throughout the general looked at him steadily, nor did he change his expression. He did not say a word until Dan was finished. Then he spoke.
-
-“Gentlemen, I don’t know what to make of all your talk of rockets, moon-shots, Russian sputniks or the rest. Either you are both mad or I am, though I admit you have an impressive piece of hardware out on that tank carrier. I doubt if the Russians have time or resources now for rocketry, since they are slowly being pulverized and pushed back across Siberia. Every other country in Europe has fallen to the Nazis and they have brought their war to this hemisphere, have established bases in Central America, occupied Florida and made more landings along the Gulf coast. I can’t pretend to understand what is happening here so I’m sending you off to the national capitol in Denver in the morning.”
-
-===Chinese===
-他们一驶上一条农场的路，另一辆吉普就赶上来会合，中尉对着车载野战无线电咕哝了几句。随后两辆车向北疾驰，越过一道道反坦克壕和炮兵阵地，最后开进圣安东尼奥以南、横跨公路的那个小镇科图拉。他们被领进当地一家超市的后屋，那里设了一个指挥所。四周有不少高级军官和荷枪的卫兵，桌子后面坐着一位下颌宽厚的一星将军。那种气氛和注视的目光，在许多方面都让人想起那位德国上校的帐篷。
-
-“你们两个是谁，在这儿干什么——还有你们坐着落下来的那个 *玩意儿* 是什么东西？”将军用一种不容废话的口吻问。
-
-丹有一肚子问题想先问，但他很清楚跟将军顶嘴没好处。他讲了月球飞行、通讯中断和他们返回的经过。自始至终将军目不转睛地盯着他，神情也没变过。丹说完之前他一个字也没说。然后他开口了。
-
-“两位先生，我不知道该怎么理解你们满嘴的火箭、登月、俄国卫星之类的东西。要么你们俩疯了，要么我疯了，尽管我承认你们那辆运输车外面的那件玩意儿确实了不起。我怀疑俄国人现在还有没有功夫和资源搞火箭，因为他们正被慢慢碾碎，一路被赶回西伯利亚。欧洲其他国家都落到了纳粹手里，他们把战争带到了我们这个半球，在中美洲建立了基地，占领了佛罗里达，又沿着墨西哥湾海岸发起了更多登陆。我假装不明白这儿到底出了什么事，所以我明天一早就把你们送到丹佛（Denver）的国家首都去。”
-
----
-
-===Original===
-In the plane next day, somewhere over the high peaks of the Rockies, they pieced together part of the puzzle. Lieutenant Reeves rode with them, ostensibly as a guide, but his pistol was handy and the holster flap loose.
-
-“It’s the same date and the same world that we left,” Gino explained, “but some things are *different*. Too many things. It’s all the same up to a point, then changes radically. Reeves, didn’t you tell me that President Roosevelt died during his first term?”
-
-“Pneumonia, he never was too strong, died before he had finished a year in office. He had a lot of wild-sounding schemes but they didn’t help. Vice-president Garner took over, but it didn’t seem the same when John Nance said it as when Roosevelt had said it. Lots of fights, trouble in congress, depression got worse, and things didn’t start getting better until about ’36 when Landon was elected. There were still a lot of people out of work, but with the war starting in Europe they were buying lots of things from us, food, machines, even guns.”
-
-“Britain and the allies, you mean?”
-
-“I mean everybody, Germans too, though that made a lot of people here mad. But the policy was no-foreign-entanglements and do business with anyone who’s willing to pay. It wasn’t until the invasion of Britain that people began to realize that the Nazis weren’t the best customers in the world, but by then it was too late.”
-
-===Chinese===
-第二天在飞机上，在落基山脉那些高耸的峰峦上空的某处，他们把谜题的一部分拼凑了起来。里夫斯中尉和他们同行，名义上是向导，但他的手枪就在手边，枪套的扣盖也没扣。
-
-“日期没错，世界也没错，就是我们离开时的那个。”吉诺解释道，“可有些东西 *不一样*。太多了。一切都一样，直到某一点，然后发生根本性的改变。里夫斯，你不是跟我说过，罗斯福总统（President Roosevelt）在第一个任期内就去世了吗？”
-
-“肺炎，他身子骨一直不算结实，上任不到一年就死了。他有一大堆听起来挺离谱的计划，可没什么用。副总统加纳（Garner）接了任，可同样的话由约翰·南斯（John Nance）说出来，跟罗斯福说出来就不是那个味儿。争吵不断，国会里麻烦不断，萧条越来越严重，直到 36 年兰登（Landon）当选，情况才开始好转。还是有不少人失业，可随着欧洲打起仗来，他们从我们这儿买走大量东西——粮食、机器，甚至枪炮。”
-
-“你是说英国和盟国？”
-
-“我是说所有人，德国人也一样，虽然这把这儿不少人惹火了。可当时的政策是不卷入海外纷争，跟任何肯付钱的人做生意。直到英国遭到入侵，人们才开始意识到纳粹并不是世上最好的主顾，可那时候已经太迟了。”
-
-===Original===
-“It’s like a mirror image of the world—a warped mirror,” Dan said, drawing savagely on his cigarette. “While we were going around the moon something happened to change the whole world to the way it would have been if history had been altered some time in the early thirties.”
-
-“World didn’t change, boys,” Reeves said, “it’s always been just the way it is now. Though I admit the way you tell it it sounds a lot better. But it’s either the whole world or you, and I’m banking on the simpler of the two. Don’t know what kind of an experiment the Air Corps had you two involved in but it must have addled your grey matter.”
-
-“I can’t buy that,” Gino insisted. “I know I’m beginning to feel like I have lost my marbles, but whenever I do I think about the capsule we landed in. How are you going to explain that away?”
-
-“I’m not going to try. I know there are a lot of gadgets and things that got the engineers and the university profs tearing their hair out, but that doesn’t bother me. I’m going back to the shooting war where things are simpler. Until it is proved differently I think that you are both nuts, if you’ll pardon the expression, sirs.”
-
-===Chinese===
-“就像这世界的一面镜像——一面扭曲的镜子。”丹凶狠地抽着烟说。“我们在绕月球的时候，发生了某件事，把整个世界变成了如果历史在三十年代初被改写后它本该成为的样子。”
-
-“世界没变啊，小子们。”里夫斯说，“它一直都是现在这个样子。不过我承认，照你们说的那样，听起来要好得多。可要么是整个世界疯了，要么是你们疯了，我押注在比较简单的那个上。不知道航空队让你们俩卷进了什么实验，但它肯定把你们的脑浆搅糊涂了。”
-
-“这个我接受不了。”吉诺坚持道，“我知道我开始觉得自己像丢了魂似的，可每当我这么想，我就想想我们降落时坐的那个飞船。你怎么把它解释过去？”
-
-“我也不打算试。我知道有好多小玩意儿和东西把工程师和大学教授们急得直抓头发，可那不关我的事。我要回到真枪实弹的战场上去，那里的事情简单些。在有证据证明相反的情况之前，我认为你们俩都疯了——请原谅我这么说，长官。”
-
----
-
-===Original===
-The official reaction in Denver was basically the same. A staff car, complete with M.P. outriders, picked them up as soon as they had landed at Lowry Field and took them directly to Fitzsimmons Hospital. They were taken directly to the laboratories and what must have been a good half of the giant hospital’s staff took turns prodding, questioning and testing them. They were encouraged to speak—many times with lie-detector instrumentation attached to them—but none of their questions were answered. Occasional high-ranking officers looked on gloomily, but took no part in the examination. They talked for hours into tape recorders, answering questions in every possible field from history to physics, and when they tired were kept going on benzedrine. There was more than a week of this in which they saw each other only by chance in the examining rooms, until they were weak from fatigue and hazy from the drugs. None of their questions were answered, they were just reassured that everything would be taken care of as soon as the examinations were over. When the interruption came it was a welcome surprise, and apparently unexpected. Gino was being probed by a drafted history professor who wore oxidized captain’s bars and a gravy-stained battlejacket. Since his voice was hoarse from the days of prolonged questioning, Gino held the microphone close to his mouth and talked in a whisper.
-
-“Can you tell me who was the Secretary of the Treasury under Lincoln?” the captain asked.
-
-“How the devil should I know? And I doubt very much if there is anyone else in this hospital who knows—besides you. And do you know?”
-
-“Of course—”
-
-The door burst open and a full colonel with an M.P. brassard looked in. A very high-ranking messenger boy: Gino was impressed.
-
-“I’ve come for Major Lombardi.”
-
-===Chinese===
-丹佛的官方反应基本上一样。一辆参谋车，配上宪兵（M.P.）前导骑警，在他们一降落到劳里机场（Lowry Field）就把他们接走，直接送到了菲茨西蒙斯医院（Fitzsimmons Hospital）。他们被径直带进实验室，这家巨型医院恐怕有一大半的医务人员轮流来盘问、提问、测试他们。他们被鼓励开口——很多时候身上还接着测谎仪——可他们的问题一个也得不到回答。偶尔有高级军官阴郁地在一旁观看，却不参与检查。他们对着录音机一讲就是好几个钟头，回答从历史到物理各个领域的问题，一累就被注射苯丙胺撑着。这样的日子过了一周多，他们只有在检查室里偶然碰面，直到因疲惫而虚弱、因药物而恍惚。他们的问题一个也没人回答，只是被反复安抚：等检查一结束，一切自会妥善处理。所以那次打断来得很受欢迎，是个惊喜，而且显然出乎所有人意料。盘问吉诺的是一位被征召来的历史学教授，军衔领章是氧化发黑的上尉，身上一件沾着肉汁的战斗夹克。由于连日漫长盘问把嗓子熬得沙哑，吉诺把话筒凑到嘴边，压着嗓子说话。
-
-“你能告诉我，林肯任内的财政部长是谁吗？”上尉问。
-
-“我哪会知道？而且我十分怀疑这家医院里除了你还有谁知道——那你呢，你知道不？”
-
-“那当然——”
-
-门砰地推开，一个戴着宪兵袖章、领章是上校的人探进头来。一个传令兵竟有这么高的衔级：吉诺暗暗称奇。
-
-“我来带隆巴迪少校。”
-
-===Original===
-“You’ll have to wait,” the history-captain protested, twisting his already rumpled necktie. “I’ve not finished.…
-
-“That is not important. The major is to come with me at once.”
-
-They marched silently through a number of halls until they came to a dayroom where Dan was sprawled deep in a chair smoking a cigar. A loudspeaker on the wall was muttering in a monotone.
-
-“Have a cigar,” Dan called out, and pushed the package across the table.
-
-“What’s the drill now?” Gino asked, biting off the end and looking for a match.
-
-“Another conference, big brass, lots of turmoil. We’ll go in in a moment as soon as some of the shouting dies down. There is a theory now as to what happened, but not much agreement on it even though Einstein himself dreamed it up.…
-
-“Einstein! But he’s dead.…
-
-“Not now he isn’t, I’ve seen him. A grand old gent of over ninety, as fragile as a stick but still going strong. He… say, wait—isn’t that a news broadcast?”
-
-===Chinese===
-“你得等等。”那位历史学上尉抗议道，拧了拧本就皱巴巴的领带。“我还没问完……”
-
-“那不重要。少校马上跟我走。”
-
-他们默默穿过几条走廊，来到一间休息室，丹正深陷在一把椅子里抽雪茄。墙上的喇叭正以一种单调的声音嘟囔着。
-
-“来支雪茄。”丹招呼道，把烟盒推过桌面。
-
-“这回是什么名堂？”吉诺问，咬掉雪茄头，找起火柴来。
-
-“又一个会议，大人物，乱糟糟的。等那边的嚷嚷声小一点，咱们马上进去。现在有了一个关于到底出了什么事的理论，可争议还挺大，尽管这理论是爱因斯坦（Einstein）本人想出来的……”
-
-“爱因斯坦！可他早就死了……”
-
-“这会儿可没死，我见过他。一位九十多岁的老绅士，瘦得像根柴棍，可还硬朗着呢。他……嘿，等等——那不是新闻广播吗？”
-
----
-
-===Original===
-They listened to the speaker that one of the M.P.’s had turned up.
-
-“… in spite of fierce fighting the city of San Antonio is now in enemy hands. Up to an hour ago there were still reports from the surrounded Alamo where units of the 5th Cavalry have refused to surrender, and all America has been following this second battle of the Alamo. History has repeated itself, tragically, because there now appears to be no hope that any survivors.……”
-
-“Will you gentlemen please follow me,” a staff officer broke in, and the two astronauts went out after him. He knocked at a door and opened it for them. “If you please.”
-
-“I am very happy to meet you both,” Albert Einstein said, and waved them to chairs.
-
-He sat with his back to the window, his thin, white hair catching the afternoon sunlight and making an aura about his head.
-
-===Chinese===
-他们听起一名宪兵调大了音量的喇叭。
-
-“……尽管激战连连，圣安东尼奥市如今已落入敌手。一小时前，被包围的阿拉莫（the Alamo）仍有消息传出，第五骑兵团的部队拒绝投降，全美国都在关注这第二场阿拉莫之战。悲剧性地，历史重演了，因为现在似乎已无任何幸存者生还的希望。……”
-
-“两位先生请跟我来。”一名参谋插话道，两名宇航员跟着他走出去。他在一扇门前敲了敲，为他们打开门。“请进。”
-
-“很高兴见到二位。”阿尔伯特·爱因斯坦（Albert Einstein）说，挥手请他们入座。
-
-他背窗而坐，稀疏的白发映着午后的阳光，在头顶晕出一圈光轮。
-
-===Original===
-“Professor Einstein,” Dan Coye said, “can you tell us what has happened? What has changed?”
-
-“Nothing has changed, that is the important thing that you must realize. The world is the same and you are the same, but you have—for want of a better word I must say—*moved*. I am not being clear. It is easier to express in mathematics.”
-
-“Anyone who climbs into a rocket has to be a bit of a science fiction reader, and I’ve absorbed my quota,” Dan said. “Have we got into one of those parallel worlds things they used to write about, branches of time and all that?”
-
-“No, what you have done is *not* like that, though it may be a help to you to think of it that way. This is the same *objective* world that you left—but not the same *subjective* one. There is only one galaxy that we inhabit, only one universe. But our awareness of it changes many of its aspects of reality.”
-
-===Chinese===
-“爱因斯坦教授，”丹·科耶说，“您能告诉我们到底出了什么事吗？什么改变了？”
-
-“什么也没改变，这是你必须明白的至关重要的一点。世界是原来的世界，你们也是原来的你们，可你们——没有更好的词，我不得不说——*移动*了。我说得不够清楚。用数学来表达要容易些。”
-
-“凡是爬进火箭的人，多多少少都算半个科幻小说读者，我也读了够本了。”丹说。“我们是不是掉进了以前小说里写的那种平行世界，时间分叉之类的东西？”
-
-“不，你们所做的 *并非* 如此，不过你那样去想倒可能有助于理解。你们离开的那个 *客观* 世界还是这一个——但 *主观* 的世界却不是了。我们栖居的星系只有一个，宇宙只有一个。但我们对其的意识，会改变它现实中的许多方面。”
-
-===Original===
-“You’ve lost me,” Gino sighed.
-
-“Let me see if I get it,” Dan said. “It sounds like you are saying that things are just as we think we see them, and our thinking keeps them that way. Like that tree in the quad I remember from college.”
-
-“Again not correct, but an approximation you may hold if it helps you to clarify your thinking. It is a phenomenon that I have long suspected, certain observations in the speed of light that might be instrumentation errors, gravitic phenomena, chemical reactions. I have suspected something, but have not known where to look. I thank you gentlemen from the bottom of my heart for giving me this opportunity at the very end of my life, for giving me the clues that may lead to a solution to this problem.”
-
-“Solution.…” Gino’s mouth opened. “Do you mean there is a chance we can go back to the world as we knew it?”
-
-“Not only a chance—but the strongest possibility. What happened to you was an accident. You were away from the planet of your birth, away from its atmospheric envelope and, during parts of your orbit, even out of sight of it. Your sense of reality was badly strained, and your physical reality and the reality of your mental relationships changed by the death of your comrade. All these combined to allow you to return to a world with a slightly different aspect of reality from the one you have left. The historians have pinpointed the point of change. It occurred on the seventeenth of August, 1933, the day that President Roosevelt died of pneumonia.”
-
-===Chinese===
-“您把我绕晕了。”吉诺叹了口气。
-
-“让我看看自己理解得对不对。”丹说，“听起来您是在说，事物就是我们自以为看到的那样，而我们的想法让它们保持那样。就像我大学时记得的院子里那棵树。”
-
-“还是不对，但如果你觉得有助于理清思路，可以暂且这么认为。这是一种我长久以来就怀疑过的现象——光速方面的某些观测，可能是仪器误差，引力现象，化学反应。我有所怀疑，却一直不知道该往哪儿找。我从心底感谢二位，在我生命的最后阶段给了我这个机会，给了我可能导致解决这个问题的线索。”
-
-“解决……”吉诺张大了嘴。“您的意思是，我们有可能回到我们所认识的那个世界去？”
-
-“不仅是可能——而且是极大的可能。发生在你们身上的事是一次意外。你们离开了出生的星球，离开了它的大气层，在轨道的某些阶段，甚至看不到它。你们对现实的感知受到了严重的拉扯，而你们身体的现实、以及你们心理关系的现实，又因战友之死而改变。这一切凑在一起，让你们得以回到一个现实方面与你所离开的那个略有不同的世界。历史学家们已经精确定位了改变的转折点。它发生在 1933 年 8 月 17 日，罗斯福总统死于肺炎的那一天。”
-
-===Original===
-“Is that why all those medical questions about my childhood?” Dan asked. “I had pneumonia then, I was just a couple of months old, almost died, my mother told me about it often enough afterwards. It could have been at the same time. It isn’t possible that I lived and the president died…?”
-
-Einstein shook his head. “No, you must remember that you both lived in the world as you knew it. The dynamics of the relationship are far from clear, though I do not doubt that there is some relationship involved. But that is not important. What is important is that I think I have developed a way to mechanically bring about the translation from one reality aspect to another. It will take years to develop it to translate matter from one reality to a different order, but it is perfected enough now—I am sure—to return matter that has already been removed from another order.”
-
-===Chinese===
-“就是因为这个，他们才问了我那么多关于我童年的医学问题？”丹问，“那时我得过肺炎，才几个月大，差点死了，我妈后来没少跟我念叨这事。可能就在同一时间。难道可能的是我活了下来，而总统死了……？”
-
-爱因斯坦摇了摇头。“不，你得记住，你们俩都生活在你们所认识的世界里。这层关系的动力学还远未弄清，尽管我不怀疑其中有某种关联。但这并不重要。重要的是，我想我已经研究出了一种方法，能用机械手段实现从一个现实层面到另一个现实层面的转换。要把物质从一个现实转换到一个不同阶的现实，还要花很多年来完善，但现在它已经够成熟——我确信——足以把已经从另一个层面被移走的物质送回去。”
-
----
-
-===Original===
-Gino’s chair scraped back as he jumped to his feet. “Professor—am I right in saying, and I may have got you wrong, that you can take us and pop us back to where we came from?”
-
-Einstein smiled. “Putting it as simply as you have, major… the answer is *yes*. Arrangements are being made now to return both of you and your capsule as soon as possible. In return for which we ask you a favor.”
-
-“Anything, of course,” Dan said, leaning forward.
-
-“You will have the reality-translator machine with you, and microcopies of all our notes, theories and practical conclusions. In the world that you come from all of the massive forces of technology and engineering can be summoned to solve the problem of mechanically accomplishing what you both did once by accident. You might be able to do this within months, and that is all the time that there is left.”
-
-“Exactly what do you mean?”
-
-“We are losing the war. In spite of all the warning we were not prepared, we thought it would never come to us. The Nazis advance on all fronts. It is only a matter of time until they win. We can still win, but only with your atom bombs.”
-
-===Chinese===
-吉诺的椅子在地上刮了一声，他一跃而起。“教授——要是我没听错的话——我是不是可以这样说：您能把我们‘嘭’地一下送回我们来的地方？”
-
-爱因斯坦微微一笑。“就照你说的这么简单吧，少校……答案是 *行*。把你们二位和你们的飞船一起尽快送回去的安排已经在进行了。作为回报，我们要请二位帮个忙。”
-
-“什么都行，当然。”丹说着，身子前倾。
-
-“你们将带着那台现实转换器，以及我们全部笔记、理论和实践结论的缩微复本。在你们来的那个世界里，可以召集一切庞大的技术与工程力量，来解决你们曾经偶然做到、如今要用机械来实现的问题。你们也许几个月内就能办到，而剩下的时间也就只有这么多了。”
-
-“您到底是什么意思？”
-
-“我们正在输掉这场战争。尽管有种种警告，我们毫无准备，我们以为战火永远不会烧到自己头上。纳粹在各条战线上推进。他们获胜只是时间问题。我们仍能赢，但只能靠你们的原子弹。”
-
-===Original===
-“You don’t have atomic bombs now?” Gino asked.
-
-Einstein sat silent for a moment before he answered. “No, there was no opportunity. I have always been sure that they could be constructed, but have never put it to the test. The Germans felt the same, and at one time even had a heavy water project that aimed towards controlled nuclear fission. But their military successes were so great that they abandoned it along with other far-fetched and expensive schemes such as the hollow-globe theory. I myself have never wanted to see this hellish thing built, and from what you have told about it, it is worse than my most terrible dream. But I have approached the President about it, when the Nazi threat was closing in, but nothing was done. Too expensive. Now it is too late. But perhaps it isn’t. If *your* America will help us, the enemy will be defeated. And after that, what a wealth of knowledge we shall have once our worlds are in contact. Will you do it?”
-
-“Of course,” Dan Coye said. “But the brass will take a lot of convincing. I suggest some films be made of you and others explaining some of this. And enclose some documents, anything that will help convince them what has happened.”
-
-“I can do something better,” Einstein said, taking a small bottle from a drawer of the table. “Here is a recently developed drug, and the formula, that has proved effective in arresting certain of the more violent forms of cancer. This is an example of what I mean by the profit that can accrue when our two worlds can exchange information.”
-
-Dan pocketed the precious bottle as they turned to leave. With a sense of awe they gently shook hands with the frail old man who had been dead many years in the world they knew, to which they would be soon returning.
-
-===Chinese===
-“你们现在没有原子弹？”吉诺问。
-
-爱因斯坦沉默了一会儿才回答。“没有，没有那个机会。我一直确信它们是可以造出来的，可从未付诸试验。德国人也这么想，一度甚至还搞过一个旨在实现可控核裂变的重水项目。但他们的军事胜利如此巨大，便把它和其他一些不着边际又耗资巨大的计划一起放弃了，比如中空地球理论。我本人从未想过要看到这件地狱般的东西被造出来，而据你们所说，它比我最可怕的噩梦还要可怕。但当纳粹的威胁逼近时，我曾为这件事找过总统，却毫无动作。太费钱了。现在已经太迟。但也许还不算迟。如果 *你们的* 美国愿意帮助我们，敌人终将被击败。而在此之后，一旦我们的两个世界能够互通交流，我们将会拥有多么丰富的知识财富。你们愿意吗？”
-
-“当然。”丹·科耶说。“不过要说服那些大人物可得费不少功夫。我建议拍些影片，由您和其他人来解释其中一些情况。再附上一些文件，任何能帮他们相信所发生之事的东西。”
-
-“我能拿出点更好的东西。”爱因斯坦说着，从桌子的抽屉里取出一个小瓶。“这是一种新近研制出来的药物，连同它的配方，已被证明能有效遏制某些更凶险的癌症。这正是我所说的，我们两个世界一旦能够交换信息，便能从中获得的收益的一个例证。”
-
-丹把那只珍贵的小瓶揣进口袋，两人转身准备离开。他们怀着敬畏之情，与这位瘦弱的老人轻轻握了握手——在他们所认识的、即将返回的那个世界里，他已辞世多年。
-
----
-
-===Original===
-The military moved fast. A large jet bomber was quickly converted to carry one of the American solid-fuel rocket missiles. Not yet operational, it was doubtful if they ever would be at the rate of the Nazi advance. But given an aerial boost by the bomber it could reach up out of the ionosphere—carrying the payload of the moon capsule with its two pilots. Clearing the fringes of the atmosphere was essential to the operation of the instrument that was to return them to what they could only think of as their own world. It seemed preposterously tiny to be able to change worlds.
-
-“Is that *all*?” Gino asked when they settled themselves back into the capsule. A square case, containing records and reels of film, was strapped between their seats. On top of it rested a small grey metal box.
-
-“What do you expect—an atom smasher?” Dan asked, checking out the circuits. The capsule had been restored as much as was possible to the condition it was in the day it had landed. The men wore their pressure suits. “We came here originally by accident, by just thinking wrong or something like that, if my theory’s correct.”
-
-“It isn’t—but neither is mine, so we can’t let it bug us.”
-
-“Yeah, I see what you mean. The whole crazy business may not be simple, but the mechanism doesn’t have to be physically complex. All we have to do is throw the switch, right?”
-
-“Roger. The thing is self-powered. We’ll be tracked by radar, and when we hit apogee in our orbit they’ll give us a signal on our usual operating frequency. We throw the switch—and drop.”
-
-===Chinese===
-军方行动迅速。一架大型喷气轰炸机很快被改装，用以搭载一枚美国的固体燃料火箭导弹。它尚未投入实用，照纳粹推进的速度看，能不能派上用场都难说。但由轰炸机在空中助推一把，它就能冲出电离层——带着月球飞船及其两名飞行员这个有效载荷。突破大气层的边缘，对于那台要把他们送回他们只能视作自己世界的仪器来说，是必不可少的。它能改变世界，却小得荒唐。
-
-“这就是 *全部*？”吉诺重新在飞船里坐定时问。一只方形箱子，装着记录和一卷卷胶片，绑在他们两座之间。箱子顶上搁着一个小小的灰色金属盒。
-
-“你还指望什么——一台原子击碎器？”丹问，一边检查电路。飞船已尽可能被恢复到它降落那天时的状况。两人穿着增压服。“我们当初能来到这儿纯属意外，靠的不过是想错了什么之类，如果我的理论没错的话。”
-
-“它没错——可我的也没错，所以咱们别钻牛角尖了。”
-
-“是，我明白你的意思。这整桩荒唐事也许并不简单，但这个装置在物理上不必多么复杂。咱们要做的只不过是扳下开关，对吧？”
-
-“收到。这玩意儿自带电源。我们会受雷达追踪，等到我们的轨道到达远地点，他们会在我们常用的工作频率上发来一个信号。我们扳下开关——然后下坠。”
-
-===Original===
-“Drop right back to where we came from, I hope.”
-
-“Hello there cargo,” a voice crackled over the speaker. “Pilot here. We are about to take off. All set?”
-
-“In the green, all circuits,” Dan reported, and settled back.
-
-The big bomber rumbled the length of the field and slowly pulled itself into the air, heavily under the weight of the rocket slung beneath its belly. The capsule was in the nose of the rocket and all the astronauts could see was the shining skin of the mother ship. It was a rough ride. The mathematics had indicated that probability of success would be greater over Florida and the south Atlantic, the original reentry target. This meant penetrating enemy territory. The passengers could not see the battle being fought by the accompanying jet fighters, and the pilot of the converted bomber did not tell them. It was a fierce battle and at one point almost a lost one: only a suicidal crash by one of the escort fighters prevented an enemy jet from attacking the mother ship.
-
-“Stand by for drop,” the radio said, and a moment later came the familiar sensation of free fall as the rocket cropped clear of the plane. Preset controls timed the ignition and orbit. Acceleration pressed them into their couches.
-
-===Chinese===
-“但愿是笔直坠回我们来的地方。”
-
-“喂，两位货物。”扬声器里传来噼啪的声音。“我是飞行员。我们准备起飞了。准备好了吗？”
-
-“绿灯，全部电路正常。”丹报告，然后靠回椅背。
-
-庞大的轰炸机轰隆隆地驶过跑道全长，在吊于腹下的火箭的重压下，缓缓把自己拉离地面。飞船位于火箭的头部，宇航员们所能看到的只有母机闪亮的蒙皮。这是一趟颠簸的旅程。计算表明，在佛罗里达和南大西洋上空——原来的再入目标——成功的概率会更大。这意味着要突入敌方领空。乘客们看不到护航的喷气战斗机正在进行的战斗，改装轰炸机的飞行员也没有告诉他们。那是一场激烈的战斗，有一阵子几乎要输掉：只是靠一架护航战机自杀式的撞击，才阻止了一架敌军喷气机攻击母机。
-
-“准备投放。”无线电说，紧接着便传来那种熟悉的自由落体的感觉，火箭从飞机腹下脱落。预设的控制装置为点火和入轨计时。加速度把他们压进了座椅。
-
----
-
-===Original===
-A sudden return to weightlessness was accompanied by the tiny explosions as the carrying-rocket blasted free the explosive bolts that held it to the capsule. For a measureless time their inertia carried them higher in their orbit while gravity tugged back. The radio crackled with a carrier wave, then a voice broke in.
-
-“Be ready with the switch… ready to throw it… **now**!”
-
-Dan flipped the switch and nothing happened. Nothing that they could perceive in any case. They looked at each other silently, then at the altimeter as they dropped back towards the distant Earth.
-
-“Get ready to open the chute,” Dan said heavily, just as a roar of sound burst from the radio.
-
-“Hello Apollo, is that you? This is Canaveral control, can you hear me? Repeat—can you hear me? Can you answer… in heaven’s name, Dan, are you there… are you there…?”
-
-The voice was almost hysterical, bubbling over itself. Dan flipped the talk button.
-
-“Dan Coye here—is that you, Skipper?”
-
-===Chinese===
-突然回到失重状态，伴随着一连串小小的爆炸声——运载火箭炸脱了把它和飞船连在一起的爆炸螺栓。在一段无法计量的时间里，他们的惯性把他们沿轨道送得更高，而引力则往回拉着。无线电噼啪响过一通载波，然后一个声音插了进来。
-
-“准备好开关……准备扳下它……**现在**！”
-
-丹扳下开关，什么也没发生。至少他们察觉不到任何变化。他们默默对视，又看向高度表，他们正向着遥远的地球坠落回去。
-
-“准备开伞。”丹沉重地说，就在这时无线电里爆出一阵嚷声。
-
-“阿波罗，是你吗？这里是卡纳维拉尔角指挥，你听得到我吗？重复——你听得到我吗？你能回答吗……看在老天爷份上，丹，你在吗……你在吗……？”
-
-那声音近乎歇斯底里，自己抢着自己的话。丹按下通话键。
-
-“我是丹·科耶——头儿，是你吗？”
-
-===Original===
-“Yes—but how did you get there? Where have you been since.… Cancel, repeat cancel that last. We have you on the screen and you will hit in the sea and we have ships standing by.……”
-
-The two astronauts met each other’s eyes and smiled. Gino raised his thumb up in a token of victory. They had done it. Behind the controlled voice that issued them instructions they could feel the riot that must be breaking after their unexpected arrival. To the observers on Earth—*this* Earth—they must have vanished on the other side of the moon. Then reappeared suddenly some weeks later, alive and sound long days after their oxygen and supplies should have been exhausted. There would be a lot to explain.
-
-It was a perfect landing. The sun shone, the sea was smooth, there was scarcely any cross wind. They resurfaced within seconds and had a clear view through their port over the small waves. A cruiser was already headed their way, only a few miles off.
-
-“It’s over,” Dan said with an immense sigh of relief as he unbuckled himself from the chair.
-
-“Over!” Gino said in a choking voice. “Over? Look—look at the flag there!”
-
-The cruiser turned tightly, the flag on its stern standing out proudly in the air. The red and white stripes of Old Glory, the fifty white stars on the field of deepest blue.
-
-And in the middle of the stars, in the center of the blue rectangle, lay a golden crown.
-
-===Chinese===
-“是我——可你们是怎么到那儿的？自打……以后你们都去了哪儿？算了，撤销，撤销刚才那一句。我们在屏幕上看到你们了，你们将落在海上，我们有船只待命。……”
-
-两名宇航员目光相接，相视一笑。吉诺竖起大拇指，比了个胜利的手势。他们成功了。在那道向他们发出指令的、强自镇定的声音背后，他们能感觉到，他们这次意外归来之后必定正爆发出一场骚动。在地球——*这个* 地球——上的观察者看来，他们准是在月球的另一面消失了。然后几个星期后又突然重新出现，活蹦乱跳，而那时他们的氧气和补给本该早就耗尽多日了。将会有很多要解释的。
-
-这是一次完美的着陆。阳光普照，海面平静，几乎没有侧风。几秒钟内他们便浮出水面，透过舷窗越过小浪头看得清清楚楚。一艘巡洋舰已朝他们驶来，只隔着几英里。
-
-“结束了。”丹从座椅上解开安全带，长长地舒了一口气。
-
-“结束了！”吉诺哽咽着说，“结束了？你看——你看那边的旗子！”
-
-巡洋舰紧紧地转着弯，舰尾的旗帜在空中骄傲地招展。星条旗（Old Glory）那红白相间的条纹，深蓝底色上的五十颗白星。
-
-而在群星正中，在那块蓝色矩形的最中央，躺着一顶金色的王冠。
-
-## Navy Day / 海军节
-
-===Original===
-General Wingrove looked at the rows of faces without seeing them. His vision went beyond the Congress of the United States, past the balmy June day to another day that was coming. A day when the Army would have its destined place of authority.
-
-He drew a deep breath and delivered what was perhaps the shortest speech ever heard in the hallowed halls of Congress:
-
-“The General Staff of the U.S. Army requests Congress to abolish the archaic branch of the armed forces known as the U.S. Navy.”
-
-===Chinese===
-温格罗夫将军（General Wingrove）望着那一排排面孔，却视而不见。他的目光越过了美国国会，越过了这个和煦的六月之日，投向另一个即将到来的日子——那一天，陆军将拥有它命中注定的权位。
-
-他深吸一口气，说出了或许是美国国会这座神圣殿堂里有史以来最简短的一番话：
-
-“美国陆军总参谋部请求国会，废除武装力量中那支名为美国海军的陈旧军种。”
-
-===Original===
-The aging Senator from Georgia checked his hearing aid to see if it was in operating order, while the press box emptied itself in one concerted rush and a clatter of running feet that died off in the direction of the telephone room. A buzz of excited comment ran through the giant chamber. One by one the heads turned to face the Naval section where rows of blue figures stirred and buzzed like smoked-out bees. The knot of men around a paunchy figure heavy with gold braid broke up and Admiral Fitzjames climbed slowly to his feet.
-
-===Chinese===
-来自佐治亚州的那位年迈参议员检查了一下自己的助听器，看它是否还在正常工作；与此同时，记者席上的人一窝蜂地涌了出去，一阵杂乱的跑步声向着电话室的方向渐渐远去。巨大的议事厅里响起一片兴奋的议论声。众人的脑袋一颗接一颗地转向海军席位——那里一排排身着蓝色军装的身影骚动着、嗡嗡作响，活像被烟熏出窝的蜜蜂。围在那个满身金穗、大腹便便的身影周围的一群人散开了，菲茨詹姆斯海军上将（Admiral Fitzjames）缓缓站起身来。
-
-===Original===
-Lesser men have quailed before that piercing stare, but General Wingrove was never the lesser man. The admiral tossed his head with disgust, every line of his body denoting outraged dignity. He turned to his audience, a small pulse beating in his forehead.
-
-“I cannot comprehend the general’s attitude, nor can I understand why he has attacked the Navy in this unwarranted fashion. The Navy has existed and will always exist as the first barrier of American defense. I ask you, gentlemen, to ignore this request as you would ignore the statements of any person﻿… er, slightly demented. I should like to offer a recommendation that the general’s sanity be investigated, and an inquiry be made as to the mental health of anyone else connected with this preposterous proposal!”
-
-===Chinese===
-平庸之辈在那道锐利的目光面前早就畏缩了，可温格罗夫将军绝非平庸之辈。海军上将厌恶地甩了甩头，浑身上下每一根线条都透出尊严受辱的愤慨。他转向在座的听众，额角一根青筋突突地跳着。
-
-“我无法理解这位将军的态度，也不明白他为何要以这种毫无道理的方式攻击海军。海军过去存在、将来也永远存在，它是美国国防的第一道屏障。各位先生，我请你们像对待……呃，某个神智略有失常之人的言论那样，对这项请求不予理会。我谨建议对这位将军的精神状况展开调查，并对与这项荒谬提案有关的任何其他人员的精神健康一并质询！”
-
-===Original===
-The general smiled calmly. “I understand, Admiral, and really don’t blame you for being slightly annoyed. But, please let us not bring this issue of national importance down to a shallow personal level. The Army has facts to back up this request﻿—facts that shall be demonstrated tomorrow morning.”
-
-===Chinese===
-将军从容地微微一笑。“我理解，海军上将，也确实不怪您略感恼火。不过，请别让我们把这件关乎国家的大事降到肤浅的个人层面。陆军有事实来支持这项请求——这些事实将于明天上午予以展示。”
-
-===Original===
-Turning his back on the raging admiral, General Wingrove included all the assembled solons in one sweeping gesture.
-
-“Reserve your judgment until that time, gentlemen, make no hasty judgments until you have seen the force of argument with which we back up our request. It is the end of an era. In the morning the Navy joins its fellow fossils, the dodo and the brontosaurus.”
-
-The admiral’s blood pressure mounted to a new record and the gentle thud of his unconscious body striking the floor was the only sound to break the shocked silence of the giant hall.
-
-===Chinese===
-温格罗夫将军把后背留给那位怒火中烧的海军上将，一个挥洒自如的手势把在座全体议员都纳入其中。
-
-“各位先生，到那时再做评判吧，在亲眼见到我们用以支持请求的论据分量之前，切勿匆忙下定论。一个时代即将终结。到了明天早晨，海军就要加入渡渡鸟和雷龙那些老古董的行列了。”
-
-海军上将的血压攀升到一个新纪录，他那失去知觉的身躯轻轻砸在地板上的一声闷响，成了打破这座巨大厅堂里那阵震惊静默的唯一声响。
-
----
-
-===Original===
-The early morning sun warmed the white marble of the Jefferson Memorial and glinted from the soldiers’ helmets and the roofs of the packed cars that crowded forward in a slow-moving stream. All the gentlemen of Congress were there, the passage of their cars cleared by the screaming sirens of motorcycle policemen. Around and under the wheels of the official cars pressed a solid wave of government workers and common citizens of the capital city. The trucks of the radio and television services pressed close, microphones and cameras extended.
-
-The stage was set for a great day. Neat rows of olive drab vehicles curved along the water’s edge. Jeeps and half-tracks shouldered close by weapons carriers and six-bys, all of them shrinking to insignificance beside the looming Patton tanks. A speakers’ platform was set up in the center of the line, near the audience.
-
-===Chinese===
-清晨的阳光晒暖了杰斐逊纪念堂的白色大理石，又从士兵们的头盔上、从那一辆辆挤作一团、缓缓向前蠕动的汽车顶篷上闪出光来。国会的诸位先生悉数到场，他们座驾的通路由摩托车警察呼啸的警笛声一路清开。政府职员和这座首都的普通市民汇成一道密实的人浪，挤在公务车的四周和轮下。广播与电视部门的转播车紧紧凑了过来，话筒和摄影机伸得老长。
-
-盛大之日的舞台已经搭好。一排排整齐的橄榄褐色车辆沿着水边蜿蜒排开。吉普车和半履带车紧挨着武器运输车与六驱卡车，而在那高耸的巴顿坦克身旁，它们全显得微不足道。队列中央、靠近观众处搭起了一座演讲台。
-
-===Original===
-At precisely 10 a.m., General Wingrove stepped forward and scowled at the crowd until they settled into an uncomfortable silence. His speech was short and consisted of nothing more than amplifications of his opening statement that actions speak louder than words. He pointed to the first truck in line, a 2½-ton filled with an infantry squad sitting stiffly at attention.
-
-===Chinese===
-上午 10 点整，温格罗夫将军走上前来，皱眉怒视着人群，直到他们陷入一种不自在的安静。他的发言很简短，无非是把开场白加以发挥重申——事实胜于雄辩。他指向队列里的第一辆卡车，那是一辆 2½ 吨卡车，上面坐满了一个步兵班，一个个僵直地立正端坐着。
-
-===Original===
-The driver caught the signal and kicked the engine into life; with a grind of gears it moved forward toward the river’s edge. There was an indrawn gasp from the crowd as the front wheels ground over the marble parapet﻿—then the truck was plunging down toward the muddy waters of the Potomac.
-
-===Chinese===
-司机接到信号，一脚把引擎发动起来；伴随着齿轮的嘎吱声，卡车向前驶向河边。前轮碾过那道大理石护栏时，人群中响起一片倒抽冷气的声音——紧接着，卡车便朝着波托马克河浑浊的河水俯冲下去。
-
-===Original===
-The wheels touched the water and the surface seemed to sink while taking on a strange glassy character. The truck roared into high gear and rode forward on the surface of the water surrounded by a saucer-shaped depression. It parked two hundred yards off shore and the soldiers, goaded by the sergeant’s bark, leapt out and lined up with a showy *present arms*.
-
-===Chinese===
-车轮触及水面，水面似乎向下凹陷了下去，同时又泛起一种奇异的玻璃般光泽。卡车轰鸣着挂上高速挡，在水面上一路前行，四周被压出一圈碟子状的凹坑。它在离岸两百码处停下，士兵们在军士的吆喝催促下跳下车，列好队，花哨地来了一次 *举枪敬礼*。
-
-===Original===
-The general returned the salute and waved to the remaining vehicles. They moved forward in a series of maneuvers that indicated a great number of rehearsal hours on some hidden pond. The tanks rumbled slowly over the water while the jeeps cut back and forth through their lines in intricate patterns. The trucks backed and turned like puffing ballerinas.
-
-===Chinese===
-将军回了个礼，又向其余车辆挥了挥手。它们向前开动，一连串的机动动作表明，他们曾在某处隐蔽的水塘上演练过无数个小时。坦克在水面上隆隆地缓缓驶过，吉普车则在它们的队列间来回穿梭，划出复杂的路线。卡车们进退转向，活像一个个气喘吁吁的芭蕾舞演员。
-
-===Original===
-The audience was rooted in a hushed silence, their eyeballs bulging. They continued to watch the amazing display as General Wingrove spoke again:
-
-“You see before you a typical example of Army ingenuity, developed in Army laboratories. These motor units are supported on the surface of the water by an intensifying of the surface tension in their immediate area. Their weight is evenly distributed over the surface, causing the shallow depressions you see around them.”
-
-===Chinese===
-观众们呆立当场，鸦雀无声，眼珠子都快瞪出来了。他们继续看着这场令人叹为观止的表演，这时温格罗夫将军又开口了：
-
-“诸位眼前所见，是陆军巧思的一个典型范例，由陆军实验室研发而成。这些车辆之所以能被支撑在水面上，靠的是将其紧邻区域内的表面张力加以增强。它们的重量被均匀地分散在水面上，于是便形成了你们所看到的、环绕在它们四周的那些浅浅的凹陷。”
-
-===Original===
-“This remarkable feat has been accomplished by the use of the *Dornifier*. A remarkable invention that is named after that brilliant scientist, Colonel Robert A. Dorn, Commander of the Brooke Point Experimental Laboratory. It was there that one of the civilian employees discovered the Dorn effect﻿—under the Colonel’s constant guidance, of course.
-
-“Utilizing this invention the Army now becomes master of the sea as well as the land. Army convoys of trucks and tanks can blanket the world. The surface of the water is our highway, our motor park, our battleground﻿—the airfield and runway for our planes.”
-
-===Chinese===
-“这一惊世之举的实现，靠的是「多恩化器」（*Dornifier*）。这项了不起的发明以那位杰出的科学家——布鲁克角实验实验室主任罗伯特·A·多恩上校（Colonel Robert A. Dorn）的名字命名。正是在那里，一位文职雇员发现了多恩效应——当然，是在上校的一贯指导之下。
-
-“借助这项发明，陆军如今既成为陆地之主，也成为海洋之主。陆军的卡车与坦克车队能够覆盖全球。水面就是我们的公路，我们的停车场，我们的战场——我们飞机的机场与跑道。”
-
-===Original===
-Mechanics were pushing a Shooting Star onto the water. They stepped clear as flame gushed from the tail pipe; with the familiar whooshing rumble it sped down the Potomac and hurled itself into the air.
-
-===Chinese===
-机械师们正把一架「流星」式战机推到水面上。当尾喷管喷出火焰时，他们赶紧退开；伴随着那熟悉的呼啸轰鸣，它沿着波托马克河疾驰而下，一跃冲天。
-
-===Original===
-“When this cheap and simple method of crossing oceans is adopted, it will of course mean the end of that fantastic medieval anachronism, the Navy. No need for billion-dollar aircraft carriers, battleships, drydocks and all the other cumbersome junk that keeps those boats and things afloat. Give the taxpayer back his hard-earned dollar!”
-
-===Chinese===
-“一旦这种跨越海洋的廉价而简便的方法得到采用，那自然就意味着那件荒诞的中世纪遗物——海军——的终结。再也用不着耗资数十亿的航空母舰、战列舰、干船坞，以及其余所有让那些船啊、玩意儿啊漂在水上的累赘破烂。把纳税人辛苦挣来的血汗钱还给他们吧！”
-
-===Original===
-Teeth grated in the Naval section as carriers and battleships were called “boats” and the rest of America’s sea might lumped under the casual heading of “things.” Lips were curled at the transparent appeal to the taxpayer’s pocketbook. But with leaden hearts they knew that all this justified wrath and contempt would avail them nothing. This was Army Day with a vengeance, and the doom of the Navy seemed inescapable.
-
-===Chinese===
-海军席位上牙齿咬得咯咯作响——航母和战列舰竟被称作“船”，而美国其余的海上力量则被随随便便地一股脑归到了“玩意儿”的名下。对纳税人钱包那番赤裸裸的讨好，在众人嘴角只换来一撇冷笑。可他们怀着铅一般沉重的心情清楚，所有这些理直气壮的愤怒与鄙夷都将于事无补。这简直是变本加厉的陆军节，而海军的厄运似乎已无可挽回。
-
-===Original===
-The Army had made elaborate plans for what they called “Operation Sinker.” Even as the general spoke the publicity mills ground into high gear. From coast to coast the citizens absorbed the news with their morning nourishment.
-
-“… Agnes, you hear what the radio said! The Army’s gonna give a trip around the world in a B-36 as first prize in this limerick contest. All you have to do is fill in the last line, and mail one copy to the Pentagon and the other to the Navy﻿…”
-
-===Chinese===
-陆军为他们所谓的“沉没行动”（Operation Sinker）制定了周密的计划。就在将军讲话的同时，宣传机器已开足马力高速运转。从东海岸到西海岸，公民们一边用着早餐，一边消化着这条新闻。
-
-“……阿格尼丝，你听见广播里说什么了吗！陆军要拿一趟 B-36 环球旅行，作为这次打油诗大赛的头奖。你只要把最后一行填上，一份寄到五角大楼，另一份寄给海军就行……”
-
-===Original===
-The Naval mail room had standing orders to burn all the limericks when they came in, but some of the newer men seemed to think the entire thing was a big joke. Commander Bullman found one in the mess hall:
-
-The Army will always be there,
-On the land, on the sea, in the air.
-So why should the Navy
-Take all of the gravy…
-
-To which a seagoing scribe had added:
-
-And not give us ensigns our share?
-
-===Chinese===
-海军收发室早有定规：所有寄来的打油诗一经收到便悉数焚毁，但一些新来的人似乎觉得整件事不过是个大笑话。布尔曼中校（Commander Bullman）在食堂里发现了一首：
-
-陆军永远打头阵，
-陆海空天全坐镇。
-那海军凭什么，
-把油水全独吞……
-
-一位海上文吏又给它续了一句：
-
-连咱们少尉的一杯羹都不肯分？
-
-===Original===
-The newspapers were filled daily with photographs of mighty B-36’s landing on Lake Erie, and grinning soldiers making mock beachhead attacks on Coney Island. Each man wore a buzzing black box at his waist and walked on the bosom of the now quiet Atlantic like a biblical prophet.
-
-===Chinese===
-每天的报纸上都登满了照片：庞大的 B-36 轰炸机降落在伊利湖上，咧嘴而笑的士兵们在科尼岛发起模拟登陆进攻。每个人腰间都别着一个嗡嗡作响的黑盒子，踏着如今已风平浪静的大西洋的水面从容行走，活像《圣经》里的先知。
-
-===Original===
-Radio and television also carried the thousands of news releases that poured in an unending flow from the Pentagon Building. Cards, letters, telegrams and packages descended on Washington in an overwhelming torrent. The Navy Department was the unhappy recipient of deprecatory letters and a vast quantity of little cardboard battleships.
-
-===Chinese===
-广播和电视也播发了数以千计的新闻通稿，它们从五角大楼如流水般源源不断地涌出。贺卡、信件、电报和包裹如势不可挡的洪流倾泻到华盛顿。海军部成了满腹委屈的收件人——收到了大量谴责信，以及堆积如山的小纸板战列舰。
-
-===Original===
-The people spoke and their representatives listened closely. This was an election year. There didn’t seem to be much doubt as to the decision, particularly when the reduction in the budget was considered.
-
-It took Congress only two months to make up its collective mind. The people were all pro-Army. The novelty of the idea had fired their imaginations.
-
-They were about to take the final vote in the lower house. If the amendment passed it would go to the states for ratification, and their votes were certain to follow that of Congress. The Navy had fought a last-ditch battle to no avail. The balloting was going to be pretty much of a sure thing﻿—the wet water Navy would soon become ancient history.
-
-===Chinese===
-人民开了口，他们的代表便洗耳恭听。今年是选举年。结果似乎没什么悬念，尤其是考虑到还能削减预算。
-
-国会只花了两个月就拿定了它那集体主意。民众一边倒地支持陆军。这个想法的新奇之处点燃了他们的想象。
-
-众议院即将进行最终表决。如果修正案获得通过，它将交由各州批准，而各州的票数必将追随国会的决定。海军已打了一场徒劳的背水一战。投票结果几乎已成定局——那支“湿水”海军很快就要成为历史了。
-
-===Original===
-For some reason the admirals didn’t look as unhappy as they should.
-
-===Chinese===
-不知为何，那些海军上将们看起来并不像他们理应的那般愁眉苦脸。
-
----
-
-===Original===
-The Naval Department had requested one last opportunity to address the Congress. Congress had patronizingly granted permission, for even the doomed man is allowed one last speech. Admiral Fitzjames, who had recovered from his choleric attack, was the appointed speaker.
-
-===Chinese===
-海军部请求得到最后一次向国会陈词的机会。国会以居高临下的姿态予以恩准——因为即便是即将受刑之人，也该被允许说上最后一番话。已从那场暴怒发作中恢复过来的菲茨詹姆斯海军上将，被指定为发言人。
-
-===Original===
-“Gentlemen of the Congress of the United States. We in the Navy have a fighting tradition. We “damn the torpedoes” and sail straight ahead into the enemy’s fire if that is necessary. We have been stabbed in the back﻿—we have suffered a second Pearl Harbor sneak attack! The Army relinquished its rights to fair treatment with this attack. Therefore we are *counterattacking*!” Worn out by his attacking and mixed metaphors, the Admiral moped his brow.
-
-===Chinese===
-“美国国会的诸位先生。我们海军有着战斗的传统。我们‘去他的鱼雷’，必要时径直驶入敌人的炮火之中。我们被人从背后捅了刀子——我们遭受了第二次珍珠港式的偷袭！陆军以这次进攻，放弃了它获得公正对待的权利。因此，我们正在 *反击*！”被自己一连串的进攻与杂糅比喻折腾得筋疲力尽，海军上将擦了擦额头。
-
-===Original===
-“Our laboratories have been working night and day on the perfection of a device we hoped we would never be forced to use. It is now in operation, having passed the final trials a few days ago.
-
-“The significance of this device *cannot* be underestimated. We are so positive of its importance that﻿—we are *demanding* that the *Army* be abolished!”
-
-===Chinese===
-“我们的实验室日夜不停地致力于完善一种装置，我们原本希望永远不必被迫动用它。如今它已投入运转，几天前刚刚通过了最终试验。
-
-“这种装置的意义 *不容* 低估。我们对它的重要性如此确信——以至于我们 *要求* 废除 *陆军*！”
-
-===Original===
-He waved his hand toward the window and bellowed one word.
-
-“**Look!**”
-
-Everyone looked. They blinked and looked again. They rubbed their eyes and kept looking.
-
-===Chinese===
-他朝窗户那边一挥手，吼出了一个字。
-
-“**看！**”
-
-所有人都看了过去。他们眨了眨眼，又看了一遍。他们揉了揉眼睛，继续看着。
-
-===Original===
-Sailing majestically up the middle of Constitution Avenue was the battleship Missouri.
-
-===Chinese===
-正沿着宪法大道正中央威风凛凛地驶来的，是密苏里号战列舰。
-
-===Original===
-The Admiral’s voice rang through the room like a trumpet of victory.
-
-“The Mark-1 Debinder, as you see, temporarily lessens the binding energies that hold molecules of solid matter together. Solids become liquids, and a ship equipped with this device can sail anywhere in the world﻿—on sea *or* land. Take your vote, gentlemen; the world awaits your decision.”
-
-===Chinese===
-海军上将的声音如胜利的号角般响彻大厅。
-
-“诸位所见，Mark-1 型解缚器（Mark-1 Debinder）能暂时削弱维系固态物质分子之间的结合能。固体变成了液体，配备了这种装置的船只便能在世界上任何地方航行——海上 *或* 陆上皆可。投票吧，先生们；全世界都在等候你们的决定。”
 
 ## The K-Factor / K 因子
 
@@ -3584,1350 +4116,6 @@ Quickly, two at a time, he ran down the steps.
 
 他三步并作两步，两级两级地奔下了台阶。
 
-## The Repairman / 修理工
-
-===Original===
-The Old Man had that look of intense glee on his face that meant someone was in for a very rough time. Since we were alone, it took no great feat of intelligence to figure it would be me. I talked first, bold attack being the best defense and so forth.
-
-“I quit. Don’t bother telling me what dirty job you have cooked up, because I have already quit and you do not want to reveal company secrets to me.”
-
-The grin was even wider now and he actually chortled as he thumbed a button on his console. A thick legal document slid out of the delivery slot onto his desk.
-
-“This is your contract,” he said. “It tells how and when you will work. A steel-and-vanadium-bound contract that you couldn’t crack with a molecular disruptor.”
-
-===Chinese===
-老头子脸上挂着那种喜形于色的神情，意味着有人要倒大霉了。既然屋里只有我们俩，用不着多高的智商也能猜到那个人就是我。我先开了口——都说进攻是最好的防御嘛。
-
-“我辞职。别费神告诉我你又琢磨出了什么脏活儿，我已经辞职了，你总不想把公司机密透露给我吧。”
-
-这会儿他咧得更开了，一边按动控制台上的按钮，竟还咯咯地笑出了声。一份厚厚的法律文件从输送槽里滑出来，落到他桌上。
-
-“这是你的合同，”他说，“上面写明了你该怎么干、什么时候干。一份钢与钒箍死的合同，你就是拿分子分解器（molecular disruptor）也啃不动它。”
-
-===Original===
-I leaned out quickly, grabbed it and threw it into the air with a single motion. Before it could fall, I had my Solar out and, with a wide-angle shot, burned the contract to ashes.
-
-The Old Man pressed the button again and another contract slid out on his desk. If possible, the smile was still wider now.
-
-“I should have said a *duplicate* of your contract—like this one here.” He made a quick note on his secretary plate. “I have deducted 13 credits from your salary for the cost of the duplicate—as well as a 100-credit fine for firing a Solar inside a building.”
-
-I slumped, defeated, waiting for the blow to land. The Old Man fondled my contract.
-
-“According to this document, you can’t quit. Ever. Therefore I have a little job I know you’ll enjoy. Repair job. The Centauri beacon has shut down. It’s a Mark III beacon.…”
-
-“*What* kind of beacon?” I asked him. I have repaired hyperspace beacons from one arm of the Galaxy to the other and was sure I had worked on every type or model made. But I had never heard of this kind.
-
-“Mark III,” the Old Man repeated, practically chortling. “I never heard of it either until Records dug up the specs. They found them buried in the back of their oldest warehouse. This was the earliest type of beacon ever built—by Earth, no less. Considering its location on one of the Proxima Centauri planets, it might very well be the first beacon.”
-
-===Chinese===
-我探身过去，一把抓起它，顺势往空中一抛。它还没来得及落下，我的索拉枪（Solar）已经出手，一记宽角射击把合同烧成了灰。
-
-老头子又按了一下按钮，另一份合同从桌上滑了出来。要是可能的话，这会儿他笑得更开了。
-
-“我应该说一份你合同的 *副本* ——就像这份。”他在秘书板上飞快地记了一笔。“我已经从你薪水里扣除了 13 信用点作为副本的费用——外加 100 信用点的罚款，因为在建筑物内开了一枪索拉枪。”
-
-我颓然瘫坐，一败涂地，等着那记重锤落下。老头子摩挲着我的合同。
-
-“根据这份文件，你辞不了职。永远也辞不了。所以呢，我手头有件小活儿，我知道你会喜欢的。修理活儿。半人马座信标停了。是个 Mark III 信标……”
-
-“什么……*什么* 型号的信标？”我问他。从银河系这条旋臂到那条旋臂，超空间信标我修了个遍，自以为世上每一种型号、每一个款式我都上手过。可这种我闻所未闻。
-
-“Mark III，”老头子重复了一遍，几乎要乐出声来。“在档案室把规格挖出来之前，我也没听说过。他们是在最老的那间仓库的最里头翻出来的。这是有史以来建造的最早的一型信标——还是地球（Earth）造的。考虑到它坐落在半人马座比邻星（Proxima Centauri）的某颗行星上，它很可能就是第一座信标。”
-
----
-
-===Original===
-I looked at the blueprints he handed me and felt my eyes glaze with horror. “It’s a monstrosity! It looks more like a distillery than a beacon—must be at least a few hundred meters high. I’m a repairman, not an archeologist. This pile of junk is over 2000 years old. Just forget about it and build a new one.”
-
-The Old Man leaned over his desk, breathing into my face. “It would take a year to install a new beacon—besides being too expensive—and this relic is on one of the main routes. We have ships making fifteen-light-year detours now.”
-
-===Chinese===
-我看着递过来的蓝图，惊恐得两眼发直。“这怪物！这看着更像座酿酒厂，不像信标——少说也有几百米高。我是个修理工，不是考古学家。这堆破烂足有 2000 多年的历史了。别管它了，造座新的吧。”
-
-老头子隔着办公桌探过身来，一口口气喷到我脸上。“装一座新信标得花一年——何况还太贵——而这老古董正处在一条主干航线上。我们现在的船都得多绕十五光年的弯路。”
-
-===Original===
-He leaned back, wiped his hands on his handkerchief and gave me Lecture Forty-four on Company Duty and My Troubles.
-
-“This department is officially called Maintenance and Repair, when it really should be called troubleshooting. Hyperspace beacons are made to last forever—or damn close to it. When one of them breaks down, it is *never* an accident, and repairing the thing is never a matter of just plugging in a new part.”
-
-He was telling *me*—the guy who did the job while he sat back on his fat paycheck in an air-conditioned office.
-
-He rambled on. “How I wish that were all it took! I would have a fleet of parts ships and junior mechanics to install them. But its not like that at all. I have a fleet of expensive ships that are equipped to do almost anything—manned by a bunch of irresponsibles like *you*.”
-
-===Chinese===
-他往椅背上一靠，用手帕擦了擦手，开始对我宣讲他第四十四号训词：论公司责任与我的苦处。
-
-“这个部门官方名称叫维护与修理处，其实真该叫排障处才对。超空间信标造出来就是要用一辈子的——至少也差不到哪儿去。所以哪一座出了毛病，*绝不是* 意外，而修理它这种事，也绝不是随便插个新零件就能了事的。”
-
-他竟然跟 *我* 说这个——活儿都是我干的，他倒是坐在空调办公室里揣着他那份肥厚的薪水。
-
-他絮絮叨叨地接着说：“我要是能这么省事就好了！那我就能配上一整支零件船队，再弄一帮小技师去装。可哪有那么美的事。我手里是一整支装备精良、几乎无所不能的昂贵船队——由 *你* 这种不负责任的家伙操控着。”
-
-===Original===
-I nodded moodily at his pointing finger.
-
-“How I wish I could fire you all! Combination space-jockeys, mechanics, engineers, soldiers, con-men and anything else it takes to do the repairs. I have to browbeat, bribe, blackmail and bulldoze you thugs into doing a simple job. If you think you’re fed up, just think how I feel. But the ships must go through! The beacons must operate!”
-
-I recognized this deathless line as the curtain speech and crawled to my feet. He threw the Mark III file at me and went back to scratching in his papers. Just as I reached the door, he looked up and impaled me on his finger again.
-
-“And don’t get any fancy ideas about jumping your contract. We can attach that bank account of yours on Algol II long before you could draw the money out.”
-
-I smiled, a little weakly, I’m afraid, as if I had never meant to keep that account a secret. His spies were getting more efficient every day. Walking down the hall, I tried to figure a way to transfer the money without his catching on—and knew at the same time he was figuring a way to outfigure me.
-
-It was all very depressing, so I stopped for a drink, then went on to the spaceport.
-
-===Chinese===
-我阴郁地冲他戳过来的手指点了点头。
-
-“我多想把你们通通关了！一帮子集太空飞行员、技工、工程师、大兵、骗子于一身的家伙，修个活儿需要什么就得是什么。我不得不连哄带骗、威逼利诱、软硬兼施，才把这帮恶棍撵去干件简单活儿。你要是觉得自己受够了，那就想想我的滋味吧。可船必须通航！信标必须运转！”
-
-我认出这句不朽台词便是谢幕词了，于是撑着爬起身来。他把 Mark III 的档案朝我一甩，又埋头去扒拉他的文件。我刚走到门口，他抬起头，那根手指又把我钉住了。
-
-“至于跳槽毁约之类的花心思，你趁早别想。我们轻而易举就能在大陵五二（Algol II）冻结你那个银行账户，比你去取钱快得多。”
-
-我笑了笑——恐怕笑得有点虚——好像我压根儿就没打算瞒着那个账户似的。他的眼线一天比一天能干。我沿着走廊走着，一边琢磨怎么把那笔钱转走又不让他察觉——同时也明白，他这会儿正琢磨着怎么把我的琢磨给琢磨掉。
-
-这一切都叫人十分丧气，于是我先停下来喝了一杯，才往太空港走去。
-
----
-
-===Original===
-By the time the ship was serviced, I had a course charted. The nearest beacon to the broken-down Proxima Centauri Beacon was on one of the planets of Beta Circinis and I headed there first, a short trip of only about nine days in hyperspace.
-
-To understand the importance of the beacons, you have to understand hyperspace. Not that many people do, but it is easy enough to understand that in this *non*-space the regular rules don’t apply. Speed and measurements are a matter of relationship, not constant facts like the fixed universe.
-
-===Chinese===
-等到飞船保养完毕，我也已经把航路画好了。离那座坏了的半人马座比邻星信标最近的一座，在圆规座β星（Beta Circinis）的一颗行星上，我便先朝那儿去——超空间里只需短短九天左右的路程。
-
-要明白信标的重要性，你得先明白超空间。虽说没几个人真明白，但有一点很容易理解：在这片 *非* 空间里，常规法则不适用。速度和度量都是相对关系，不像那个固定的宇宙里那样是恒定的事实。
-
-===Original===
-The first ships to enter hyperspace had no place to go—and no way to even tell if they had moved. The beacons solved that problem and opened the entire universe. They are built on planets and generate tremendous amounts of power. This power is turned into radiation that is punched through into hyperspace. Every beacon has a code signal as part of its radiation and represents a measurable point in hyperspace. Triangulation and quadrature of the beacons works for navigation—only it follows its own rules. The rules are complex and variable, but they are still rules that a navigator can follow.
-
-For a hyperspace jump, you need at least four beacons for an accurate fix. For long jumps, navigators use as many as seven or eight. So every beacon is important and every one has to keep operating. That is where I and the other troubleshooters came in.
-
-===Chinese===
-最早进入超空间的飞船无处可去——甚至连自己动没动都无从判断。信标解决了这个难题，从而打开了整个宇宙。它们建在行星上，发出惊人的能量。这股能量被转换成辐射，打穿到超空间里去。每座信标都有自己的一套编码信号，作为它辐射的一部分，并在超空间中代表一个可测的点。利用信标做三角测量和四点测向就能导航——只不过它遵从自己的一套法则。这些法则复杂多变，却仍是领航员能够遵循的法则。
-
-要做一次超空间跃迁，你至少需要四座信标才能定准位置。长距离跃迁时，领航员会用上七八座之多。所以每座信标都举足轻重，每一座都得持续运转。我和其他排障员的用武之地，便在这里。
-
-===Original===
-We travel in well-stocked ships that carry a little bit of everything; only one man to a ship because that is all it takes to operate the overly efficient repair machinery. Due to the very nature of our job, we spend most of our time just rocketing through normal space. After all, when a beacon breaks down, how do you find it?
-
-Not through hyperspace. All you can do is approach as close as you can by using other beacons, then finish the trip in normal space. This can take months, and often does.
-
-This job didn’t turn out to be quite that bad. I zeroed on the Beta Circinus beacon and ran a complicated eight-point problem through the navigator, using every beacon I could get an accurate fix on. The computer gave me a course with an estimated point-of-arrival as well as a built-in safety factor I never could eliminate from the machine.
-
-I would much rather take a chance of breaking through near some star than spend time just barreling through normal space, but apparently Tech knows this, too. They had a safety factor built into the computer so you couldn’t end up inside a star no matter how hard you tried. I’m sure there was no humaneness in this decision. They just didn’t want to lose the ship.
-
-===Chinese===
-我们驾着备货充足的飞船出行，船上什么都有点儿；一船一人，因为操纵那些效率过人的修理机械，一个人就足够了。由于我们这活儿的本性，我们大部分时间其实都在普通空间里开着火箭赶路。毕竟信标坏了，你怎么找得到它？
-
-没法靠超空间找。你所能做的，就是借助别的信标尽可能靠近，再在普通空间里把剩下那段路走完。这有时要花上几个月，而且常常如此。
-
-这趟活儿倒没那么糟。我对准圆规座β信标，把一道复杂的八点运算题喂给领航仪，凡是能定准的信标我都用上了。计算机给了我一条航线，附有预计到达点，以及一个我怎么也消不掉的内置安全系数。
-
-我宁可赌一把，从某颗恒星附近破空而出，也不想闷头在普通空间里耗时间，可显然技术部也深知这一点。他们在计算机里预置了安全系数，叫你无论怎样拼命都没法把自己弄进一颗恒星肚子里去。我敢肯定这决定里没有半点人道关怀。他们只是不想损失飞船罢了。
-
----
-
-===Original===
-It was a twenty-hour jump, ship’s time, and I came through in the middle of nowhere. The robot analyzer chuckled to itself and scanned all the stars, comparing them to the spectra of Proxima Centauri. It finally rang a bell and blinked a light. I peeped through the eyepiece.
-
-A fast reading with the photocell gave me the apparent magnitude and a comparison with its absolute magnitude showed its distance. Not as bad as I had thought—a six-week run, give or take a few days. After feeding a course tape into the robot pilot, I strapped into the acceleration tank and went to sleep.
-
-The time went fast. I rebuilt my camera for about the twentieth time and just about finished a correspondence course in nucleonics. Most repairmen take these courses. Besides their always coming in handy, the company grades your pay by the number of specialties you can handle. All this, with some oil painting and free-fall workouts in the gym, passed the time. I was asleep when the alarm went off that announced planetary distance.
-
-===Chinese===
-飞船时间二十小时的跃迁，我破空而出时身处一片虚无。自动分析仪自顾自地轻笑着，扫描所有的恒星，拿它们的光谱跟半人马座比邻星的光谱比对。它终于摇响铃铛、闪起灯来。我凑到目镜前看了一眼。
-
-用光电管快速一测，得出视星等，再跟绝对星等一比，便得出距离。没我想的那么糟——大概六周航程，出入不过几天。我把一条航线带喂进自动驾驶仪，便钻进加速槽里睡下了。
-
-时间过得飞快。我把我的照相机拆了重装，约莫已是第二十回了；又差不多修完了一门核子学的函授课程。大多数修理工都上这些课。一来是总用得上，二来公司是按你能拿下的专业数目来给你定薪的。再加上画点油画、在健身房做些失重训练，时间便这么打发了。宣布抵达行星距离的警报响起时，我正睡着。
-
-===Original===
-Planet two, where the beacon was situated according to the old charts, was a mushy-looking, wet kind of globe. I tried to make sense out of the ancient directions and finally located the right area. Staying outside the atmosphere, I sent a flying eye down to look things over. In this business, you learn early when and where to risk your own skin. The eye would be good enough for the preliminary survey.
-
-The old boys had enough brains to choose a traceable site for the beacon, equidistant on a line between two of the most prominent mountain peaks. I located the peaks easily enough and started the eye out from the first peak and kept it on a course directly toward the second. There was a nose and tail radar in the eye and I fed their signals into a scope as an amplitude curve. When the two peaks coincided, I spun the eye controls and dived the thing down.
-
-I cut out the radar and cut in the nose orthicon and sat back to watch the beacon appear on the screen.
-
-The image blinked, focused—and a great damn pyramid swam into view. I cursed and wheeled the eye in circles, scanning the surrounding country. It was flat, marshy bottom land without a bump. The only thing in a ten-mile circle was this pyramid—and that definitely wasn’t my beacon.
-
-Or wasn’t it?
-
-I dived the eye lower. The pyramid was a crude-looking thing of undressed stone, without carvings or decorations. There was a shimmer of light from the top and I took a closer look at it. On the peak of the pyramid was a hollow basin filled with water. When I saw that, something clicked in my mind.
-
-===Chinese===
-按旧海图，信标坐落在二号行星上，那是一颗湿漉漉、软塌塌、看着一团糟的星球。我努力从那些古老的方位说明里理出点头绪，总算找到了正确的区域。我留在大气层外，放一只飞眼下地去打探。干这行的，早早就得学会什么时候、什么地方值得拿自己的皮肉去冒险。先做初步勘察，这只眼就够用了。
-
-那些老前辈脑子还够用，给信标选了个可追踪的位置——在两座最显眼的山峰连线上，与两峰等距。我毫不费力地找到了那两座山峰，让飞眼从第一座峰出发，沿着直指第二座峰的航线前进。飞眼的头尾各装一部雷达，我把它们的信号作为振幅曲线送进示波器。当两座山峰的信号重合时，我拧转飞眼的操纵，让它俯冲下去。
-
-我关掉雷达，接通机头的正析摄像管，往后一靠，等着看信标出现在屏幕上。
-
-画面闪烁、对焦——一座该死的大金字塔游进了视野。我骂了一声，让飞眼绕着圈转，扫描四周的地貌。那是一片平坦泥泞的洼地，连个鼓包都没有。方圆十英里内唯一的物件就是这座金字塔——而它绝对不是我的信标。
-
-果真如此吗？
-
-我让飞眼降得更低。这金字塔是粗陋的毛石砌成，没有雕刻，没有装饰。顶端有一抹微光闪烁，我凑近细看。金字塔顶是一个盛着水的凹盆。一见这情形，我脑子里有什么东西咔哒一响。
-
----
-
-===Original===
-Locking the eye in a circular course, I dug through the Mark III plans—and there it was. The beacon had a precipitating field and a basin on top of it for water; this was used to cool the reactor that powered the monstrosity. If the water was still there, the beacon was still there—inside the pyramid. The natives, who, of course, weren’t even mentioned by the idiots who constructed the thing, had built a nice heavy, thick stone pyramid around the beacon.
-
-I took another look at the screen and realized that I had locked the eye into a circular orbit about twenty feet above the pyramid. The summit of the stone pile was now covered with lizards of some type, apparently the local life-form. They had what looked like throwing sticks and arbalasts and were trying to shoot down the eye, a cloud of arrows and rocks flying in every direction.
-
-I pulled the eye straight up and away and threw in the control circuit that would return it automatically to the ship.
-
-Then I went to the galley for a long, strong drink. My beacon was not only locked inside a mountain of handmade stone, but I had managed to irritate the things who had built the pyramid. A great beginning for a job and one clearly designed to drive a stronger man than me to the bottle.
-
-===Chinese===
-我把飞眼锁定在环形航线上，埋头翻起 Mark III 的图纸——果然在这儿。信标顶上有一个凝水场和一个盛水的盆；那水是用来冷却驱动这怪物的反应堆的。只要水还在，信标就还在——在金字塔里面。当地土著，那帮造这东西的蠢货当然连提都没提过他们，竟在这座信标四周，齐齐整整地垒起了一座又厚又重的石头金字塔。
-
-我又看了一眼屏幕，才发觉我把飞眼锁在了金字塔上方约二十英尺的环形轨道上。这堆石头的顶上此刻爬满了某种蜥蜴，显然就是本地的生命形态。它们拿着些像投掷棍和弩的家伙，正想把飞眼射下来，一阵箭和石头四处乱飞。
-
-我把飞眼径直往上拉开，接通让它自动返船的控制电路。
-
-然后我到配餐室去，灌了一大口烈酒。我的信标不仅被锁在一座手工垒起的石头山里，我居然还把垒金字塔的那些家伙给惹恼了。这活儿开了个绝好的头，分明是要把比我更硬的汉子也逼去借酒浇愁。
-
-===Original===
-Normally, a repairman stays away from native cultures. They are poison. Anthropologists may not mind being dissected for their science, but a repairman wants to make no sacrifices of any kind for his job. For this reason, most beacons are built on uninhabited planets. If a beacon *has* to go on a planet with a culture, it is usually built in some inaccessible place.
-
-Why this beacon had been built within reach of the local claws, I had yet to find out. But that would come in time. The first thing to do was make contact. To make contact, you have to know the local language.
-
-And, for *that*, I had long before worked out a system that was foolproof.
-
-===Chinese===
-正常情况下，修理工是远远避开土著文明的。那都是毒药。人类学家也许不介意为了自己的科学被开膛破肚，可修理工绝不愿为活儿做出任何牺牲。正因如此，大多数信标都建在无人居住的行星上。倘若信标 *非得* 建在有文明的星球上，通常也建在某种人迹罕至之处。
-
-这座信标为何会建在本地爪子够得着的地方，我日后自会弄清。但那不急。眼下头一件事是建立接触。要建立接触，就得懂本地话。
-
-而为了 *这个*，我老早就琢磨出一套万无一失的办法。
-
-===Original===
-I had a pryeye of my own construction. It looked like a piece of rock about a foot long. Once on the ground, it would never be noticed, though it was a little disconcerting to see it float by. I located a lizard town about a thousand kilometers from the pyramid and dropped the eye. It swished down and landed at night in the bank of the local mud wallow. This was a favorite spot that drew a good crowd during the day. In the morning, when the first wallowers arrived, I flipped on the recorder.
-
-After about five of the local days, I had a sea of native conversation in the memory bank of the machine translator and had tagged a few expressions. This is fairly easy to do when you have a machine memory to work with. One of the lizards gargled at another one and the second one turned around. I tagged this expression with the phrase, “Hey, George!” and waited my chance to use it. Later the same day, I caught one of them alone and shouted “Hey, George!” at him. It gurgled out through the speaker in the local tongue and he turned around.
-
-When you get enough reference phrases like this in the memory bank, the M.T. brain takes over and starts filling in the missing pieces. As soon as the M.T. could give a running translation of any conversation it heard, I figured it was time to make a contact.
-
-===Chinese===
-我有一只自制的窥探眼（pryeye）。它看上去就像一块一英尺来长的石头。一旦落地，谁也不会留意它——尽管眼看它飘过去会叫人有点发毛。我在离金字塔约一千公里处找到一座蜥蜴城镇，把这只眼投了下去。它嗖地落下，夜里落在当地泥塘的岸边。白天这儿是个热闹去处，能引来一大群。第二天早晨，头一批来打滚的到了，我便打开了录音机。
-
-大约五个本地日之后，翻译机（M.T.）的存储库里已积下了海量的土著对话，我还给几个说法贴了标签。当你手头有一台机器记忆可用时，这事挺容易。有一只蜥蜴朝另一只咕噜了一串，第二只便转过身来。我把这个说法贴上了「喂，乔治！」的标签，等着找机会用一用。当天晚些时候，我撞见一只落单的，便冲它喊了一声「喂，乔治！」。那句话用本地腔从扬声器里咕噜出来，它果然转过身来。
-
-当你在存储库里攒够了足够多这样的参考短句，翻译机的脑瓜子就会接手，开始填补空缺。等它能对听到的任何对话进行同声翻译时，我想，是时候建立接触了。
-
----
-
-===Original===
-I found him easily enough. He was the Centaurian version of a goat-boy—he herded a particularly loathsome form of local life in the swamps outside the town. I had one of the working eyes dig a cave in an outcropping of rock and wait for him.
-
-When he passed next day, I whispered into the mike: “Welcome, O Goat-boy Grandson! This is your grandfather’s spirit speaking from paradise.” This fitted in with what I could make out of the local religion.
-
-Goat-boy stopped as if he’d been shot. Before he could move, I pushed a switch and a handful of the local currency, wampum-type shells, rolled out of the cave and landed at his feet.
-
-“Here is some money from paradise, because you have been a good boy.” Not really from paradise—I had lifted it from the treasury the night before. “Come back tomorrow and we will talk some more,” I called after the fleeing figure. I was pleased to notice that he took the cash before taking off.
-
-===Chinese===
-我没费什么劲就找着了他。他是半人马星人版本的牧童——在城外的沼泽里放牧一种特别叫人恶心的本地生物。我让一只工作眼在一处岩层突起里挖了个洞，等着他。
-
-第二天他经过时，我对着话筒低声道：“欢迎啊，牧童孙子！这是你爷爷的灵魂从天堂在跟你说话呢。”这跟我所能揣摩出的本地宗教对得上。
-
-牧童像挨了一枪似的站住了。他还没来得及动，我按下开关，一把本地货币——贝珠串式的贝壳——从洞里滚了出来，落在他脚边。
-
-“这是天堂赏的钱，因为你是个乖孩子。”其实哪是什么天堂赏的——前一天夜里我刚从宝库里顺出来。“明天再来，咱们再多聊聊。”我冲那个逃开的背影喊道。我挺高兴地注意到，他是在揣上钱之后才溜的。
-
-===Original===
-After that, Grandpa in paradise had many heart-to-heart talks with Grandson, who found the heavenly loot more than he could resist. Grandpa had been out of touch with things since his death and Goat-boy happily filled him in.
-
-I learned all I needed to know of the history, past and recent, and it wasn’t nice.
-
-In addition to the pyramid being around the beacon, there was a nice little religious war going on around the pyramid.
-
-===Chinese===
-打那以后，天堂里的爷爷和孙子有过许多次推心置腹的交谈；孙子觉得那天堂来的横财实在难以抗拒。爷爷归天以后便与世事脱了节，牧童便乐颠颠地给他填补见闻。
-
-我把该知道的历史——远的近的——都打听齐了，可不是什么赏心悦目的事。
-
-除了金字塔把信标围在里头之外，金字塔周围还正热热闹闹地打着一场小小的宗教战争。
-
-===Original===
-It all began with the land bridge. Apparently the local lizards had been living in the swamps when the beacon was built, but the builders didn’t think much of them. They were a low type and confined to a distant continent. The idea that the race would develop and might reach *this* continent never occurred to the beacon mechanics. Which is, of course, what happened.
-
-A little geological turnover, a swampy land bridge formed in the right spot, and the lizards began to wander up beacon valley. And found religion. A shiny metal temple out of which poured a constant stream of magic water—the reactor-cooling water pumped down from the atmosphere condenser on the roof. The radioactivity in the water didn’t hurt the natives. It caused mutations that bred true.
-
-A city was built around the temple and, through the centuries, the pyramid was put up around the beacon. A special branch of the priesthood served the temple. All went well until one of the priests violated the temple and destroyed the holy waters. There had been revolt, strife, murder and destruction since then. But still the holy waters would not flow. Now armed mobs fought around the temple each day and a new band of priests guarded the sacred fount.
-
-And I had to walk into the middle of that mess and repair the thing.
-
-===Chinese===
-这一切都始于那座陆桥。显然，信标建造之时，本地的蜥蜴还住在沼泽里，可建造者们根本没把它们当回事。它们是低等种类，被局限在遥远的大陆上。这个种族会发展壮大、说不定还会跑到 *这块* 大陆上来——这种念头从没在信标技工们的脑子里出现过。而这，当然，正是后来发生的事。
-
-地质上稍一翻动，恰到好处的地方形成了一道沼泽陆桥，蜥蜴们便开始沿着信标谷北上。然后便撞上了宗教。一座闪闪发亮的金属神庙，里头源源不断地淌着魔法之水——那是从屋顶大气冷凝器抽下来的反应堆冷却水。水里的放射性对土著无害。它引发的突变却能稳定遗传。
-
-围绕神庙兴起了一座城，几个世纪过去，金字塔也在信标四周垒了起来。祭司中有一个专门的支系侍奉这座神庙。一切顺风顺水，直到有个祭司亵渎了神庙、毁掉了圣水。从那以后便是暴动、纷争、杀戮与毁坏。可圣水仍旧流不出来。如今每天都有武装暴民在神庙周围厮杀，一队新的祭司守卫着这眼圣泉。
-
-而我，偏偏要走进这一团乱麻当中去，把这玩意儿修好。
-
-===Original===
-It would have been easy enough if we were allowed a little mayhem. I could have had a lizard fry, fixed the beacon and taken off. Only “native life-forms” were quite well protected. There were spy cells on my ship, all of which I hadn’t found, that would cheerfully rat on me when I got back.
-
-Diplomacy was called for. I sighed and dragged out the plastiflesh equipment.
-
-===Chinese===
-要是允许我们稍微搞点破坏，那就轻松多了。我可以来场蜥蜴烧烤，修好信标，拍屁股走人。只可惜“本地生命形态”受着相当周全的保护。我船上有好些间谍装置，我还没能把它们全找出来，等我回去时它们会高高兴兴地把我出卖个干净。
-
-这就要靠外交手腕了。我叹了口气，拖出了塑肉（plastiflesh）装备。
-
----
-
-===Original===
-Working from 3D snaps of Grandson, I modeled a passable reptile head over my own features. It was a little short in the jaw, me not having one of their toothy mandibles, but that was all right. I didn’t have to look *exactly* like them, just something close, to soothe the native mind. It’s logical. If I were an ignorant aborigine of Earth and I ran into a Spican, who looks like a two-foot gob of dried shellac, I would immediately leave the scene. However, if the Spican was wearing a suit of plastiflesh that looked remotely humanoid, I would at least stay and talk to him. This was what I was aiming to do with the Centaurians.
-
-When the head was done, I peeled it off and attached it to an attractive suit of green plastic, complete with tail. I was really glad they had tails. The lizards didn’t wear clothes and I wanted to take along a lot of electronic equipment. I built the tail over a metal frame that anchored around my waist. Then I filled the frame with all the equipment I would need and began to wire the suit.
-
-When it was done, I tried it on in front of a full-length mirror. It was horrible but effective. The tail dragged me down in the rear and gave me a duck-waddle, but that only helped the resemblance.
-
-===Chinese===
-我照着孙子的立体照片，在自己的五官之上塑出一个勉强过得去的爬行类脑袋。下颌稍短了点儿——我没有它们那种满是牙齿的下颚——不过没关系。我不必 *完全* 长得像它们，只要差不多，能安抚本地人的心智就行。这是合乎逻辑的。倘若我是个地球的无知土著，迎面撞上一个斯皮卡星人（Spican）——那玩意儿活像一团两英尺长的干虫胶——我会立刻溜之大吉。然而要是那斯皮卡星人穿了一身勉强像人的塑肉外皮，我至少会留下来跟他说说话。这正是我要跟半人马星人做的事。
-
-脑袋做好后，我把它揭下来，接到一套挺体面的绿色塑料衣上，连尾巴都配齐了。我真庆幸它们有尾巴。蜥蜴不穿衣服，而我要带上一大堆电子装备。我在一条金属骨架上做出这条尾巴，骨架在我腰间锚定。接着我把要用的装备全塞进骨架，开始给这身皮连线。
-
-完工后，我在穿衣镜前试了试。模样骇人，却很管用。尾巴把我身后往下坠，走起路来一摇一摆像只鸭子，不过这反倒更像了。
-
-===Original===
-That night I took the ship down into the hills nearest the pyramid, an out-of-the-way dry spot where the amphibious natives would never go. A little before dawn, the eye hooked onto my shoulders and we sailed straight up. We hovered above the temple at about 2,000 meters, until it was light, then dropped straight down.
-
-It must have been a grand sight. The eye was camouflaged to look like a flying lizard, sort of a cardboard pterodactyl, and the slowly flapping wings obviously had nothing to do with our flight. But it was impressive enough for the natives. The first one that spotted me screamed and dropped over on his back. The others came running. They milled and mobbed and piled on top of one another, and by that time I had landed in the plaza fronting the temple. The priesthood arrived.
-
-I folded my arms in a regal stance. “Greetings, O noble servants of the Great God,” I said. Of course I didn’t say it out loud, just whispered loud enough for the throat mike to catch. This was radioed back to the M.T. and the translation shot back to a speaker in my jaws.
-
-The natives chomped and rattled and the translation rolled out almost instantly. I had the volume turned up and the whole square echoed.
-
-Some of the more credulous natives prostrated themselves and others fled screaming. One doubtful type raised a spear, but no one else tried that after the pterodactyl-eye picked him up and dropped him in the swamp. The priests were a hardheaded lot and weren’t buying any lizards in a poke; they just stood and muttered. I had to take the offensive again.
-
-“Begone, O faithful steed,” I said to the eye, and pressed the control in my palm at the same time.
-
-It took off straight up a bit faster than I wanted; little pieces of wind-torn plastic rained down. While the crowd was ogling this ascent, I walked through the temple doors.
-
-“I would talk with you, O noble priests,” I said.
-
-Before they could think up a good answer, I was inside.
-
-===Chinese===
-那天夜里，我把飞船降到离金字塔最近的丘陵里——一处两栖土著绝不会去的偏僻干地。天将破晓时，飞眼勾在我肩上，我们径直升了空。我们在神庙上方约 2,000 米处悬停，直到天亮，然后笔直落下。
-
-那场面一定壮观极了。飞眼被伪装成一只飞蜥，有点像个纸板糊的翼手龙，那慢慢扇动的翅膀显然与我们的飞行毫无干系。但对土著来说已足够唬人。头一个瞧见我的尖叫一声，仰面翻倒在地。其余的纷纷跑来。它们乱挤乱撞、叠作一堆，这时我已在神庙前的广场上落了地。祭司们到了。
-
-我摆出威严的姿态，抱起双臂。“致敬吧，伟大神祇的高贵仆从。”我说。当然我并没有出声，只是低语得足以让喉头话筒收进去。这话经无线电送回翻译机，译句又嗖地送回我颌间的扬声器。
-
-土著们嘎吱嘎吱地响着，译句几乎同时滚了出来。我把音量开到最大，整个广场回声震荡。
-
-一些更轻信的土著五体投地，另一些尖叫着逃开。有个将信将疑的家伙举起长矛，可在翼手龙飞眼把他叼起来扔进沼泽之后，再没别人敢试了。祭司们是些死脑筋，才不肯隔着口袋买蜥蜴，只站着嘀嘀咕咕。我只好再度先发制人。
-
-“去吧，忠实的坐骑。”我对飞眼说，同时按下了掌心的控制器。
-
-它径直蹿了上去，比我预想的稍快了点；被风撕碎的塑料小片纷纷扬扬落下。趁人群对着这升空目瞪口呆，我迈步走过了神庙的门。
-
-“我要与你们谈谈，高贵的祭司们。”我说。
-
-还没等他们想出一句得体的答话，我已到了里面。
-
----
-
-===Original===
-The temple was a small one built against the base of the pyramid. I hoped I wasn’t breaking too many taboos by going in. I wasn’t stopped, so it looked all right. The temple was a single room with a murky-looking pool at one end. Sloshing in the pool was an ancient reptile who clearly was one of the leaders. I waddled toward him and he gave me a cold and fishy eye, then growled something.
-
-The M.T. whispered into my ear, “Just what in the name of the thirteenth sin are you and what are you doing here?”
-
-I drew up my scaly figure in a noble gesture and pointed toward the ceiling. “I come from your ancestors to help you. I am here to restore the Holy Waters.”
-
-This raised a buzz of conversation behind me, but got no rise out of the chief. He sank slowly into the water until only his eyes were showing. I could almost hear the wheels turning behind that moss-covered forehead. Then he lunged up and pointed a dripping finger at me.
-
-“You are a liar! You are no ancestor of ours! We will—”
-
-“Stop!” I thundered before he got so far in that he couldn’t back out. “I said your ancestors sent me as emissary—I am not one of your ancestors. Do not try to harm me or the wrath of those who have Passed On will turn against you.”
-
-===Chinese===
-神庙不大，贴着金字塔的底部而建。我但愿自己闯进去没有触犯太多的禁忌。没人拦我，看来还行。神庙是个单间，一端有一池看上去浑浊不堪的水。池里哗啦着一只老朽的爬行类，显然是首领之一。我摇摇摆摆地朝他走去，他冷冷地、鱼似的瞟了我一眼，然后低吼了一句什么。
-
-翻译机在我耳边低语：“你到底是什么玩意儿，凭第十三重罪之名，你在这儿干什么？”
-
-我昂起一身鳞甲的身形，做出庄严的姿态，朝天花板一指。“我从你们的先人那里来，为的是帮助你们。我来，是要让圣水复流。”
-
-这话在我身后激起一片嗡嗡的议论，那首领却纹丝不动。他缓缓沉入水中，直到只剩两只眼睛露出水面。我几乎听得见那长满青苔的脑门后面齿轮在转动。接着他猛地蹿起，滴着水的手指指向我。
-
-“你是个骗子！你才不是我们的先人！我们要——”
-
-“住口！”在他一脚踏得太深收不回来之前，我雷鸣般喝道。“我说的是你们的先人派我来当使者——我可不是你们的先人之一。休想伤害我，否则已逝者的怒火将反噬到你们头上。”
-
-===Original===
-When I said this, I turned to jab a claw at the other priests, using the motion to cover my flicking a coin grenade toward them. It blew a nice hole in the floor with a great show of noise and smoke.
-
-The First Lizard knew I was talking sense then and immediately called a meeting of the shamans. It, of course, took place in the public bathtub and I had to join them there. We jawed and gurgled for about an hour and settled all the major points.
-
-I found out that they were new priests; the previous ones had all been boiled for letting the Holy Waters cease. They found out I was there only to help them restore the flow of the waters. They bought this, tentatively, and we all heaved out of the tub and trickled muddy paths across the floor. There was a bolted and guarded door that led into the pyramid proper. While it was being opened, the First Lizard turned to me.
-
-“Undoubtedly you know of the rule,” he said. “Because the old priests did pry and peer, it was ruled henceforth that only the blind could enter the Holy of Holies.” I’d swear he was smiling, if thirty teeth peeking out of what looked like a crack in an old suitcase can be called smiling.
-
-===Chinese===
-我说这话时，转身用爪子指向其余祭司，借这动作的掩护朝他们弹了一枚硬币大小的手雷。它在地板上炸出一个漂亮的洞，声势浩大，烟与轰鸣齐飞。
-
-头号蜥蜴（the First Lizard）这下明白我说的在理，立刻召集萨满开会。地点当然在那只公共浴缸里，我也只得挤进去一同泡着。我们哇啦哇啦、咕噜咕噜地谈了约莫一个钟头，把所有要点都敲定了。
-
-我得知他们是新任祭司；前任那批因为让圣水断流，全被煮了。他们则得知我此来只为帮他们让水复流。他们半信半疑地接受了，于是我们一个个从缸里爬出来，淌着泥水在地板上拖出一道道泥印。有一扇加了闩、有人把守的门通向金字塔的内部。门正被打开时，头号蜥蜴转向我。
-
-“想必你是知道这条规矩的，”他说，“因为从前那些祭司偷窥乱看，所以此后规定：唯有盲者方可进入至圣所。”我敢发誓他在笑——如果从一只仿佛裂了口子的旧皮箱里探出来的三十颗牙齿也能叫笑的话。
-
-===Original===
-He was also signaling to him an underpriest who carried a brazier of charcoal complete with red-hot irons. All I could do was stand and watch as he stirred up the coals, pulled out the ruddiest iron and turned toward me. He was just drawing a bead on my right eyeball when my brain got back in gear.
-
-“Of course,” I said, “blinding is only right. But in my case you will have to blind me before I *leave* the Holy of Holies, not now. I need my eyes to see and mend the Fount of Holy Waters. Once the waters flow again, I will laugh as I hurl myself on the burning iron.”
-
-===Chinese===
-他同时还在给一个下手祭司打暗号，那家伙端着一盆炭火，里头还配着烧得通红的烙铁。我只能干站着瞧他拨旺炭火、抽出那根最红的烙铁转向我。他正瞄准我的右眼珠时，我的脑子才重新转起来。
-
-“当然，”我说，“弄瞎本是理所应当。但在我这情形，你们必须等到我 *离开* 至圣所时再动手，而不是现在。我得靠这双眼睛去察看、去修补圣水之源。一旦圣水复流，我会笑着扑上那根烧红的烙铁。”
-
----
-
-===Original===
-He took a good thirty seconds to think it over and had to agree with me. The local torturer sniffled a bit and threw a little more charcoal on the fire. The gate crashed open and I stalked through; then it banged to behind me and I was alone in the dark.
-
-But not for long—there was a shuffling nearby and I took a chance and turned on my flash. Three priests were groping toward me, their eye-sockets red pits of burned flesh. They knew what I wanted and led the way without a word.
-
-A crumbling and cracked stone stairway brought us up to a solid metal doorway labeled in archaic script **Mark III Beacon—Authorized personnel only**. The trusting builders counted on the sign to do the whole job, for there wasn’t a trace of a lock on the door. One lizard merely turned the handle and we were inside the beacon.
-
-===Chinese===
-他足足想了三十秒，只好同意我。本地的行刑官抽了抽鼻子，又往火里添了点炭。大门哐当打开，我昂首阔步走了进去；门在我身后砰然合拢，我独自处在黑暗里。
-
-但没独处多久——近处有一阵窸窸窣窣，我赌一把，拧亮了手电。三个祭司正朝我摸索过来，他们的眼窝是烧焦皮肉的红坑。他们明白我要什么，一言不发地在前面带路。
-
-一段残破开裂的石阶把我们带到一扇结实的金属门前，门上用古老文字标着 **Mark III 信标——仅限授权人员**。那些轻信的建造者把整件事都指望在这块牌子上，因为门上连锁的痕迹都没有。一只蜥蜴不过一拧把手，我们便进了信标。
-
-===Original===
-I unzipped the front of my camouflage suit and pulled out the blueprints. With the faithful priests stumbling after me, I located the control room and turned on the lights. There was a residue of charge in the emergency batteries, just enough to give a dim light. The meters and indicators looked to be in good shape; if anything, unexpectedly bright from constant polishing.
-
-I checked the readings carefully and found just what I had suspected. One of the eager lizards had managed to open a circuit box and had polished the switches inside. While doing this, he had thrown one of the switches and that had caused the trouble.
-
-===Chinese===
-我拉开伪装服的前襟，掏出蓝图。在几个忠心的祭司跌跌撞撞地跟着我的情况下，我找到了控制室，开亮了灯。应急电池里还残留着些许电量，刚好够发出一团昏光。仪表和指示灯看上去状态良好；若说有什么不同，反倒是因不停地擦拭而格外锃亮。
-
-我仔细核对读数，发现的正是我怀疑的情形。某个热心的蜥蜴设法打开了一只接线盒，把里面的开关擦得干干净净。擦的同时，它扳动了其中一只开关，麻烦便由此而起。
-
----
-
-===Original===
-Rather, that had *started* the trouble. It wasn’t going to be ended by just reversing the water-valve switch. This valve was supposed to be used only for repairs, after the pile was damped. When the water was cut off with the pile in operation, it had started to overheat and the automatic safeties had dumped the charge down the pit.
-
-I could start the water again easily enough, but there was no fuel left in the reactor.
-
-I wasn’t going to play with the fuel problem at all. It would be far easier to install a new power plant. I had one in the ship that was about a tenth the size of the ancient bucket of bolts and produced at least four times the power. Before I sent for it, I checked over the rest of the beacon. In 2000 years, there should be *some* sign of wear.
-
-===Chinese===
-更确切地说，那只是 *引起了* 麻烦。光把水阀开关扳回去可收不了场。这只阀门本该只在修理时使用，而且要先把反应堆压下去。在水被切断而反应堆还在运转的情况下，它便开始过热，自动保险装置把堆芯的电荷倒进了坑底。
-
-让水重新流起来倒容易，可反应堆里已经没有燃料了。
-
-燃料这档子事我根本不打算碰。装一座新的动力装置要省事得多。我船上就有一座，体积大约只有这堆破铜烂铁的十分之一，功率却至少有它的四倍。在把它叫下来之前，我把信标其余部分都检查了一遍。2000 年下来，总该 *有点儿* 磨损的痕迹吧。
-
-===Original===
-The old boys had built well, I’ll give them credit for that. Ninety percent of the machinery had no moving parts and had suffered no wear whatever. Other parts they had beefed up, figuring they would wear, but slowly. The water-feed pipe from the roof, for example. The pipe walls were at least three meters thick—and the pipe opening itself no bigger than my head. There were some things I could do, though, and I made a list of parts.
-
-The parts, the new power plant and a few other odds and ends were chuted into a neat pile on the ship. I checked all the parts by screen before they were loaded in a metal crate. In the darkest hour before dawn, the heavy-duty eye dropped the crate outside the temple and darted away without being seen.
-
-I watched the priests through the pryeye while they tried to open it. When they had given up, I boomed orders at them through a speaker in the crate. They spent most of the day sweating the heavy box up through the narrow temple stairs and I enjoyed a good sleep. It was resting inside the beacon door when I woke up.
-
-===Chinese===
-老前辈们造得够结实，这点我得给他们记一功。九成的机械都没有活动部件，毫无磨损。另一些部件他们则刻意加厚，料到会磨损，只是慢些罢了。比如那根从屋顶下来的给水管。管壁至少有三米厚——而管口本身还没我的脑袋大。不过也有些事是我能做的，我列了张零件单。
-
-零件、新动力装置，还有零零碎碎几样东西，都被滑槽整整齐齐码到了船上。我用屏幕逐一核验零件，才让它们装进一只金属箱。黎明前最暗的那个时辰，重型飞眼把箱子空投到神庙外，一溜烟飞走，没人瞧见。
-
-我透过窥探眼瞧着祭司们折腾着要打开它。等他们放弃了，我便对着箱子里的扬声器轰隆隆地下命令。他们大汗淋漓地把这沉重的箱子搬上神庙那段狭窄的楼梯，花了大半天功夫，而我美美地睡了一觉。等我醒来时，它已安安稳稳地待在信标的门里头了。
-
----
-
-===Original===
-The repairs didn’t take long, though there was plenty of groaning from the blind lizards when they heard me ripping the wall open to get at the power leads. I even hooked a gadget to the water pipe so their Holy Waters would have the usual refreshing radioactivity when they started flowing again. The moment this was all finished, I did the job they were waiting for.
-
-I threw the switch that started the water flowing again.
-
-There were a few minutes while the water began to gurgle down through the dry pipe. Then a roar came from outside the pyramid that must have shaken its stone walls. Shaking my hands once over my head, I went down for the eye-burning ceremony.
-
-===Chinese===
-修理没花多少时间，尽管那几个瞎蜥蜴听见我凿开墙壁去够电源线时，哀号连连。我甚至在水管上接了个小装置，好让他们的圣水重新流淌时，带上那种惯常的、沁人心脾的放射性。这一切刚弄完，我便干起了他们翘首以盼的那桩事。
-
-我扳下了让水重新流动的开关。
-
-水管干涸了许久，水开始咕嘟咕嘟地灌进去，足足淌了几分钟。接着金字塔外传来一阵怒吼，准是把石墙都震得直晃。我把双手在头顶挥了一下，便下去受那烫瞎眼睛的仪式。
-
-===Original===
-The blind lizards were waiting for me by the door and looked even unhappier than usual. When I tried the door, I found out why—it was bolted and barred from the other side.
-
-“It has been decided,” a lizard said, “that you shall remain here forever and tend the Holy Waters. We will stay with you and serve your every need.”
-
-A delightful prospect, eternity spent in a locked beacon with three blind lizards. In spite of their hospitality, I couldn’t accept.
-
-“What—you dare interfere with the messenger of your ancestors!” I had the speaker on full volume and the vibration almost shook my head off.
-
-===Chinese===
-那几个瞎蜥蜴在门边等着我，看上去比平日还要愁苦。我一推门便明白了缘由——门从另一侧加了闩，上了杠。
-
-“已经议定了，”一只蜥蜴说，“你将永远留在这里，照看圣水。我们会陪着你，伺候你的一切所需。”
-
-多美妙的远景啊——和三只瞎蜥蜴一道，在一座上了锁的信标里度过永恒。尽管他们如此好客，我却恕难从命。
-
-“什么——你们竟敢阻挠先人的使者！”我把扬声器开到最大，震得脑袋都快掉了。
-
-===Original===
-The lizards cringed and I set my Solar for a narrow beam and ran it around the door jamb. There was a great crunching and banging from the junk piled against it, and then the door swung free. I threw it open. Before they could protest, I had pushed the priests out through it.
-
-The rest of their clan showed up at the foot of the stairs and made a great ruckus while I finished welding the door shut. Running through the crowd, I faced up to the First Lizard in his tub. He sank slowly beneath the surface.
-
-“What lack of courtesy!” I shouted. He made little bubbles in the water. “The ancestors are annoyed and have decided to forbid entrance to the Inner Temple forever; though, out of kindness, they will let the waters flow. Now I must return—on with the ceremony!”
-
-The torture-master was too frightened to move, so I grabbed out his hot iron. A touch on the side of my face dropped a steel plate over my eyes, under the plastiskin. Then I jammed the iron hard into my phony eye-sockets and the plastic gave off an authentic odor.
-
-A cry went up from the crowd as I dropped the iron and staggered in blind circles. I must admit it went off pretty well.
-
-===Chinese===
-蜥蜴们缩成一团，我把索拉枪调成窄束，沿门框绕了一圈。门后堆着的杂物发出一阵惊天动地的嘎吱乱响，然后门便松脱开来。我把它一把拉开。没等他们抗议，我已把祭司们推了出去。
-
-他们家族其余的人涌到楼梯脚下，大吵大闹，而我趁这工夫把门焊死了。我从人群中穿过，径直面对浴缸里的头号蜥蜴。他缓缓沉到水面之下。
-
-“何等的失礼！”我喝道。他在水里吐着小气泡。“先人已动怒，决定永远禁止任何人进入内殿；不过出于仁慈，他们会让水继续流。如今我必须归去了——仪式开始吧！”
-
-行刑官吓得动弹不得，我便自己一把抽出他的烙铁。我在脸侧一按，一块钢板便从塑皮（plastiskin）底下盖住了我的眼睛。然后我把烙铁狠狠戳进我那假冒的眼窝，塑料散发出一股再地道不过的焦味。
-
-我丢下烙铁，踉踉跄跄地兜着瞎圈，人群中爆发出一阵呼喊。我得承认，这一幕演得相当漂亮。
-
----
-
-===Original===
-Before they could get any more bright ideas, I threw the switch and my plastic pterodactyl sailed in through the door. I couldn’t see it, of course, but I knew it had arrived when the grapples in the claws latched onto the steel plates on my shoulders.
-
-I had got turned around after the eye-burning and my flying beast hooked onto me backward. I had meant to sail out bravely, blind eyes facing into the sunset; instead, I faced the crowd as I soared away, so I made the most of a bad situation and threw them a snappy military salute. Then I was out in the fresh air and away.
-
-When I lifted the plate and poked holes in the seared plastic, I could see the pyramid growing smaller behind me, water gushing out of the base and a happy crowd of reptiles sporting in its radioactive rush. I counted off on my talons to see if I had forgotten anything.
-
-===Chinese===
-趁他们还没想出更妙的主意，我扳下开关，我那只塑料翼手龙便从门口飘了进来。我当然看不见它，但当它爪里的抓钩扣上我肩头的钢板时，我便知道它到了。
-
-烫过眼睛之后我转晕了向，这飞行巨兽竟反着勾住了我。我本想英勇地飞出去，瞎眼迎着落日；结果我腾空而去时却面对着人群，于是我索性把坏事变好事，给他们来了个利落的军礼。然后我已到了新鲜空气里，远去了。
-
-等我掀起钢板、在烧焦的塑料上戳出几个洞，我便看见身后的金字塔越变越小，水从塔基奔涌而出，一群欢天喜地的爬行类在那股放射性的水流里嬉戏。我扳着爪子数了数，看有没有忘了什么。
-
-===Original===
-One: The beacon was repaired.
-
-Two: The door was sealed, so there should be no more sabotage, accidental or deliberate.
-
-Three: The priests should be satisfied. The water was running again, my eyes had been duly burned out, and they were back in business. Which added up to—
-
-Four: The fact that they would probably let another repairman in, under the same conditions, if the beacon conked out again. At least I had done nothing, like butchering a few of them, that would make them antagonistic toward future ancestral messengers.
-
-I stripped off my tattered lizard suit back in the ship, very glad that it would be some other repairman who’d get the job.
-
-===Chinese===
-一：信标修好了。
-
-二：门已封死，应该不会再有破坏——无论无意还是蓄意。
-
-三：祭司们该满意了。水又流起来了，我的眼睛也照章烫瞎了，他们重操旧业。这一切加起来便是——
-
-四：倘若信标再出毛病，他们多半会依着同样的条件，放另一个修理工进去。至少我没干下诸如宰掉他们几个之类的事，免得他们对未来的先人使者心存敌意。
-
-回到船上，我扒下那身破破烂烂的蜥蜴皮，暗自庆幸：这活儿日后要是再落到谁头上，那一定是别的修理工了。
-
-## The Velvet Glove / 天鹅绒手套
-
-===Original===
-Jon Venex fitted the key into the hotel room door. He had asked for a large room, the largest in the hotel, and paid the desk clerk extra for it. All he could do now was pray that he hadn’t been cheated. He didn’t dare complain or try to get his money back. He heaved a sigh of relief as the door swung open, it was bigger than he had expected—fully three feet wide by five feet long. There was more than enough room to work in. He would have his leg off in a jiffy and by morning his limp would be gone.
-
-There was the usual adjustable hook on the back wall. He slipped it through the recessed ring in the back of his neck and kicked himself up until his feet hung free of the floor. His legs relaxed with a rattle as he cut off all power from his waist down.
-
-===Chinese===
-乔恩·维内克斯（Jon Venex）把钥匙插进旅馆房间的门锁。他要的是一间大房间，这旅馆里最大的一间，还多付了柜台伙计一笔钱。眼下他只能祈祷自己没被人坑了。他不敢抱怨，也不敢去讨还那笔钱。门一开，他长长地松了口气——比他预想的还要大：足有三英尺宽、五英尺长。施展起来绰绰有余。他三下两下就能把腿卸下来，到了早上，他那瘸劲儿也就没了。
-
-后墙上照例装着一个可调节的挂钩。他把挂钩穿过自己后颈那个凹陷的吊环，一用力把自己撑了起来，直到双脚悬空离地。他从腰部以下切断全部动力，两条腿随之咔哒一声松弛下来。
-
-===Original===
-The overworked leg motor would have to cool down before he could work on it, plenty of time to skim through the newspaper. With the chronic worry of the unemployed, he snapped it open at the want-ads and ran his eye down the Help Wanted—Robot column. There was nothing for him under the Specialist heading, even the Unskilled Labor listings were bare and unpromising. New York was a bad town for robots this year.
-
-The want-ads were just as depressing as usual but he could always get a lift from the comic section. He even had a favorite strip, a fact that he scarcely dared mention to himself. “Rattly Robot,” a dull-witted mechanical clod who was continually falling over himself and getting into trouble. It was a repellent caricature, but could still be very funny. Jon was just starting to read it when the ceiling light went out.
-
-===Chinese===
-那条过劳的腿部马达得先凉下来才好动手，这倒有的是工夫翻翻报纸。怀着失业者那种挥之不去的忧愁，他把报纸一抖，翻到分类广告栏，目光顺着「招聘——机器人」那一列往下扫。专业人才栏下没有适合他的活儿，连非熟练劳工的空缺也空空荡荡、毫无指望。今年纽约对机器人来说可不是个好地方。
-
-招聘广告一如既往地叫人丧气，不过漫画版总能让他提起点精神。他甚至有个偏爱的连载，这件事他几乎连对自己都不敢承认。「嘎吱机器人」（Rattly Robot），一个蠢笨的机械木桩子，成天自己把自己绊个跟头、惹出乱子。这形象令人反感，却仍能逗人发笑。乔恩正要往下读，头顶的灯灭了。
-
-===Original===
-It was ten p.m., curfew hour for robots. Lights out and lock yourself in until six in the morning, eight hours of boredom and darkness for all except the few night workers. But there were ways of getting around the letter of a law that didn’t concern itself with a definition of visible light. Sliding aside some of the shielding around his atomic generator, Jon turned up the gain. As it began to run a little hot the heat waves streamed out—visible to him as infrared rays. He finished reading the paper in the warm, clear light of his abdomen.
-
-The thermocouple in the tip of his second finger left hand, he tested the temperature of his leg. It was soon cool enough to work on. The waterproof gasket stripped off easily, exposing the power leads, nerve wires and the weakened knee joint. The wires disconnected, Jon unscrewed the knee above the joint and carefully placed it on the shelf in front of him. With loving care he took the replacement part from his hip pouch. It was the product of toil, purchased with his savings from three months employment on the Jersey pig farm.
-
-===Chinese===
-晚上十点，机器人的宵禁时间。熄灯，把自己锁在屋里，一直锁到早上六点——对除了那少数夜班工人之外的所有人来说，就是八个钟头的百无聊赖和一片漆黑。可有的是办法钻一条并不计较「可见光」定义的法律的空子。乔恩把原子能发电机周围的一块屏蔽板拨开，调高了功率。发电机开始微微发热时，热浪便涌了出来——在他眼中就是红外线。他就在自己腹部那团温暖而清晰的光照下读完了报纸。
-
-他用左手第二指指尖里的热电偶试了试腿的温度。很快就凉得可以动手了。防水密封圈一揭就下来，露出动力导线、神经线和那处松动的膝关节。把线断开，乔恩把关节以上的膝盖拧了下来，小心地搁在面前的架子上。他满心怜惜地从腰间的工具袋里取出替换件。那可是血汗的成果，是用他在泽西养猪场干三个月活攒下的积蓄买来的。
-
-===Original===
-Jon was standing on one leg testing the new knee joint when the ceiling fluorescent flickered and came back on. Five-thirty already, he had just finished in time. A shot of oil on the new bearing completed the job; he stowed away the tools in the pouch and unlocked the door.
-
-The unused elevator shaft acted as waste chute, he slipped his newspaper through a slot in the door as he went by. Keeping close to the wall, he picked his way carefully down the grease-stained stairs. He slowed his pace at the 17th floor as two other mechs turned in ahead of him. They were obviously butchers or meat-cutters; where the right hand should have been on each of them there stuck out a wicked, foot-long knife. As they approached the foot of the stairs they stopped to slip the knives into the plastic sheaths that were bolted to their chestplates. Jon followed them down the ramp into the lobby.
-
-===Chinese===
-乔恩正单腿站着试新装的膝关节，头顶的日光灯闪了一下，又亮了起来。已经五点半了，他刚好赶完。给新轴承注上一点油，活儿就算齐活；他把工具收回袋里，开了门锁。
-
-那条废弃的电梯井兼作垃圾道，他经过时顺手把报纸从门上的投物口塞了进去。他贴着墙根，小心翼翼地挑着路走下那满是油渍的楼梯。到了十七层他放慢了脚步，前面正好拐进来两个机械人。他俩显然是屠夫或切肉的伙计；本该长着右手的地方，各自伸出一把凶险的、足有一英尺长的刀。走到楼梯脚下时，他俩停下来，把刀插进用螺栓固定在胸甲上的塑料刀鞘里。乔恩跟着他们沿坡道走进大堂。
-
-===Original===
-The room was filled to capacity with robots of all sizes, forms and colors. Jon Venex’s greater height enabled him to see over their heads to the glass doors that opened onto the street. It had rained the night before and the rising sun drove red glints from the puddles on the sidewalk. Three robots, painted snow white to show they were night workers, pushed the doors open and came in. No one went out as the curfew hadn’t ended yet. They milled around slowly talking in low voices.
-
-The only human being in the entire lobby was the night clerk dozing behind the counter. The clock over his head said five minutes to six. Shifting his glance from the clock, Jon became aware of a squat black robot waving to attract his attention. The powerful arms and compact build identified him as a member of the Diger family, one of the most numerous groups. He pushed through the crowd and clapped Jon on the back with a resounding clang.
-
-===Chinese===
-大堂里挤得满满当当，全是机器人，高矮胖瘦、形形色色。乔恩·维内克斯个头高些，能从他们头顶望见那几扇通向街面的玻璃门。头天夜里下过雨，初升的太阳从人行道的水洼里映出一道道红光。三个浑身漆成雪白——以表明自己是夜班工——的机器人推门走了进来。还没有人往外走，因为宵禁尚未结束。他们慢腾腾地四处转悠，压低了嗓门交谈。
-
-整个大堂里唯一的人类，是柜台后面打盹的值夜伙计。他头顶的钟指向差五分六点。乔恩把目光从钟上移开，这才注意到一个敦实的黑色机器人正冲他招手，想引起他的注意。那有力的双臂和紧凑的体型，表明他是迪格族（Diger family）的一员——这是数量最多的几个机器人族群之一。他挤过人群，在乔恩背上啪地一拍，发出一声响亮的铛。
-
-===Original===
-“Jon Venex! I knew it was you as soon as I saw you sticking up out of this crowd like a green tree trunk. I haven’t seen you since the old days on Venus!”
-
-Jon didn’t need to check the number stamped on the short one’s scratched chestplate. Alec Diger had been his only close friend during those thirteen boring years at Orange Sea Camp. A good chess player and a whiz at Two-handed Handball, they had spent all their off time together. They shook hands, with the extra squeeze that means friendliness.
-
-“Alec, you beat-up little grease pot, what brings you to New York?”
-
-===Chinese===
-「乔恩·维内克斯！我一眼看见你像根绿树干似的从这堆人里戳出来，就知道是你。打金星上那阵子一别，咱们就再没见过面！」
-
-乔恩用不着去核对这个矮个子那块划痕累累的胸甲上刻着的编号。在橙海营地（Orange Sea Camp）那沉闷的十三年里，亚历克·迪格（Alec Diger）是他唯一交情深厚的朋友。他是把下棋的好手，打双人手球更是把好手，两人所有的空闲时间都泡在一起。他们握了握手，带着那表示情谊的格外一捏。
-
-「亚历克，你这破破烂烂的小油壶，什么风把你吹到纽约来了？」
-
-===Original===
-“The burning desire to see something besides rain and jungle, if you must know. After you bought out, things got just too damn dull. I began working two shifts a day in that foul diamond mine, and then three a day for the last month to get enough credits to buy my contract and passage back to earth. I was underground so long that the photocell on my right eye burned out when the sunlight hit it.”
-
-He leaned forward with a hoarse confidential whisper, “If you want to know the truth, I had a sixty-carat diamond stuck behind the eye lens. I sold it here on earth for two hundred credits, gave me six months of easy living. It’s all gone now, so I’m on my way to the employment exchange.” His voice boomed loud again, “And how about *you*?”
-
-===Chinese===
-「要说实话，就是一股按捺不住的念头，想看看雨水和丛林之外的东西。打你赎了身以后，日子就闷得要命。我开始在那乌烟瘴气的钻石矿里一天干两班，最后一个月干脆一天三班，好攒够信用点买断合同、凑足回地球的船票钱。我在地底下待得太久，阳光一照，我右眼上的光电元件当场就给烧坏了。」
-
-他凑上前，沙哑着嗓子耳语道：「你想知道真相的话——我在那镜片后面藏了一颗六十克拉的钻石。在地球上卖了两百信用点，舒舒服服地过了半年。如今全花光了，所以我正要去雇佣交易所。」他的嗓门又轰地响了起来，「那你 *又* 是怎么回事？」
-
-===Original===
-Jon Venex chuckled at his friend’s frank approach to life. “It’s just been the old routine with me, a run of odd jobs until I got sideswiped by a bus—it fractured my knee bearing. The only job I could get with a bad leg was feeding slops to pigs. Earned enough to fix the knee—and here *I* am.”
-
-Alec jerked his thumb at a rust-colored, three-foot-tall robot that had come up quietly beside him. “If you think you’ve got trouble take a look at Dik here, that’s no coat of paint on him. Dik Dryer, meet Jon Venex an old buddy of mine.”
-
-Jon bent over to shake the little mech’s hand. His eye shutters dilated as he realized what he had thought was a coat of paint was a thin layer of rust that coated Dik’s metal body. Alec scratched a shiny path in the rust with his fingertip. His voice was suddenly serious.
-
-===Chinese===
-乔恩·维内克斯被朋友这种坦坦荡荡的处世态度逗笑了。「我也就是老一套，打打零工，直到被一辆公共汽车擦着撞了一下——把我的膝盖轴承撞裂了。拖着条坏腿，我唯一能找到的活儿就是喂猪泔水。挣够了修膝盖的钱——于是 *我* 就到了这儿。」
-
-亚历克朝他身旁一个悄悄凑过来的、锈红色、三英尺来高的机器人一努嘴。「你要是觉得自个儿倒霉，就瞧瞧这位迪克——他身上那可不是漆。迪克·德赖尔（Dik Dryer），认识一下，这是乔恩·维内克斯，我的老哥们儿。」
-
-乔恩弯下腰去和这个小机械人握手。他眼睑的光圈猛地一张——这才意识到，他原以为是一层漆的东西，其实是覆在迪克金属身上的一层薄锈。亚历克用指尖在锈层上划出一道亮闪闪的印子。他的声音忽然严肃起来。
-
-===Original===
-“Dik was designed for operation in the Martian desert. It’s as dry as a fossil bone there so his skinflint company cut corners on the stainless steel.
-
-“When they went bankrupt he was sold to a firm here in the city. After a while the rust started to eat in and slow him down, they gave Dik his contract and threw him out.”
-
-The small robot spoke for the first time, his voice grated and scratched. “Nobody will hire me like this, but I can’t get repaired until I get a job.” His arms squeaked and grated as he moved them. “I’m going by the Robot Free Clinic again today, they said they might be able to do something.”
-
-Alec Diger rumbled in his deep chest. “Don’t put too much faith in those people. They’re great at giving out tenth-credit oil capsules or a little free wire—but don’t depend on them for anything important.”
-
-===Chinese===
-「迪克是按火星沙漠作业设计的。那地方干得跟块化石骨头似的，所以他那抠门的公司就在不锈钢上偷工减料了。
-
-「等他们破了产，他就被卖给城里的一家公司。过了一阵，锈蚀开始往里钻，把他拖慢了，他们就塞给迪克一张卖身契，把他扫地出门了。」
-
-那小个子机器人头一回开口，声音又嘶又刮。「没谁愿意雇这样子的我，可我找不到活儿就没钱修。」他一动胳膊，便吱吱嘎嘎地响。「我今天再去一趟机器人免费诊所（Robot Free Clinic），他们说也许能想想办法。」
-
-亚历克·迪格那宽阔的胸腔里发出一阵低沉的隆隆声。「别太信那帮人。发个十分之一信用点的油胶囊啦、给一小截免费电线啦，他们最在行——可正经事上，别指望他们。」
-
-===Original===
-It was six now, the robots were pushing through the doors into the silent streets. They joined the crowd moving out, Jon slowing his stride so his shorter friends could keep pace. Dik Dryer moved with a jerking, irregular motion, his voice as uneven as the motion of his body.
-
-“Jon—Venex, I don’t recognize your family name. Something to do—with Venus—perhaps.”
-
-“Venus is right, Venus Experimental—there are only twenty-two of us in the family. We have waterproof, pressure-resistant bodies for working down on the ocean bottom. The basic idea was all right, we did our part, only there wasn’t enough money in the channel-dredging contract to keep us all working. I bought out my original contract at half price and became a free robot.”
-
-Dik vibrated his rusted diaphragm. “Being free isn’t all it should be. I some—times wish the Robot Equality Act hadn’t been passed. I would just l‑love to be owned by a nice rich company with a machine shop and a—mountain of replacement parts.”
-
-“You don’t really mean that, Dik,” Alec Diger clamped a heavy black arm across his shoulders. “Things aren’t perfect now, we know that, but it’s certainly a lot better than the old days, we were just hunks of machinery then. Used twenty-four hours a day until we were worn out and then thrown in the junk pile. No thanks, I’ll take my chances with things as they are.”
-
-===Chinese===
-这时已到六点，机器人们正从门口涌进寂静的街道。他们汇入外涌的人流，乔恩放慢步子，好让两个矮些的朋友跟得上。迪克·德赖尔的动作一抽一抽、毫无规律，他的嗓音也像他的身形一样忽高忽低。
-
-「乔恩——维内克斯，我认不出你这个族姓。跟——金星——有点关系吧，也许。」
-
-「金星没错，金星实验型（Venus Experimental）——我们这一族一共只有二十二个。我们有防水、耐压的身体，专为在海底作业而造。基本设想没问题，我们各尽其责，只是那条疏浚航道的合同油水不够，养不活我们全部人。我半价买断了原先的合同，成了一个自由机器人。」
-
-迪克那生了锈的发音膜震颤了一下。「自由也不像它本该有的那么好。我有——有时候倒希望『机器人平等法案』（Robot Equality Act）没通过呢。我倒——倒是很乐意让一家阔气的公司拥有我，有车间，有——堆成山的替换零件。」
-
-「你不是真这么想的，迪克，」亚历克·迪格把一条沉重的黑手臂搭到他肩上。「眼下的日子并不十全十美，这我们知道，可比从前那可强多了——那会儿我们就是一堆铁疙瘩。一天叫人用上二十四个钟头，用到磨穿为止，再往废铁堆里一扔。谢了，我还是愿意照现在这样碰碰运气。」
-
----
-
-===Original===
-Jon and Alec turned into the employment exchange, saying goodbye to Dik who went on slowly down the street. They pushed up the crowded ramp and joined the line in front of the registration desk. The bulletin board next to the desk held a scattering of white slips announcing job openings. A clerk was pinning up new additions.
-
-Venex scanned them with his eyes, stopping at one circled in red.
-
-**Robots needed in these categories. Apply at once to Chainjet, Ltd., 1219 Broadway.**
-
-- Fasten
-- Flyer
-- Atommel
-- Filmer
-- Venex
-
-===Chinese===
-乔恩和亚历克拐进了雇佣交易所，与迪克道了别——迪克继续沿着街慢慢往前走。他们挤上那条熙攘的坡道，排到登记台前的队伍里。台子旁的布告板上零星贴着几张白纸条，公布着空缺的职位。一个办事员正往上面钉新的招贴。
-
-维内克斯用眼睛一溜，在一张用红圈圈出的招贴前停住了。
-
-**急需以下类别机器人。请即前往百老汇1219号钱杰特有限公司（Chainjet, Ltd.）应聘。**
-
-- 法斯腾（Fasten）
-- 弗莱尔（Flyer）
-- 阿托梅尔（Atommel）
-- 菲尔默（Filmer）
-- 维内克斯（Venex）
-
-===Original===
-Jon rapped excitedly on Alec Diger’s neck. “Look there, a job in my own specialty—I can get my old pay rate! See you back at the hotel tonight—and good luck in your job hunting.”
-
-Alec waved goodbye. “Let’s hope the job’s as good as you think, I never trust those things until I have my credits in my hand.”
-
-Jon walked quickly from the employment exchange, his long legs eating up the blocks. Good old Alec, he didn’t believe in anything he couldn’t touch. Perhaps he was right, but why try to be unhappy. The world wasn’t too bad this morning—his leg worked fine, prospects of a good job—he hadn’t felt this cheerful since the day he was activated.
-
-===Chinese===
-乔恩兴奋地敲了敲亚历克·迪格的后颈。「瞧那儿，正招我这个专业的活儿——我能拿回老工价！今晚旅馆见——祝你找活儿好运。」
-
-亚历克挥挥手道别。「但愿这活儿真像你想的那么好，不到信用点攥进手里，我什么都不信。」
-
-乔恩快步走出雇佣交易所，两条长腿把一个个街区甩在身后。老亚历克真够意思，凡是摸不着的东西他一概不信。也许他是对的，可何必自寻烦恼呢。今早这世界还算不赖——腿好使了，又有了份好差事的盼头——打他被激活那天起，他还从没这么痛快过。
-
-===Original===
-Turning the corner at a brisk pace he collided with a man coming from the opposite direction. Jon had stopped on the instant, but there wasn’t time to jump aside. The obese individual jarred against him and fell to the ground. From the height of elation to the depths of despair in an instant—he had injured a *human being*!
-
-He bent to help the man to his feet, but the other would have none of that. He evaded the friendly hand and screeched in a high-pitched voice.
-
-“Officer, officer, police… **Help!** I’ve been attacked—a mad robot… **Help!**”
-
-A crowd was gathering—staying at a respectful distance—but making an angry muttering noise. Jon stood motionless, his head reeling at the enormity of what he had done. A policeman pushed his way through the crowd.
-
-“Seize him, officer, shoot him down… he struck me… almost killed me…” The man shook with rage, his words thickening to a senseless babble.
-
-The policeman had his .75 recoilless revolver out and pressed against Jon’s side.
-
-===Chinese===
-他快步拐过街角，和一个迎面走来的人撞了个正着。乔恩当即刹住了脚，可已来不及闪身避让。那个大胖子撞在他身上，一屁股摔倒在地。从狂喜的云端一下子跌进绝望的深渊——他伤害了一个 *人*！
-
-他弯下腰去扶那人起来，对方却根本不领情。他躲开那只友好的手，尖着嗓子叫嚷起来。
-
-「警官，警官，警察…… **救命！** 我被人袭击了——一个发疯的机器人…… **救命！**」
-
-一群人围了上来——都隔着一段恭敬的距离——却发出一片愤怒的嗡嗡声。乔恩一动不动地站着，被自己所犯之事的严重性惊得头脑发晕。一个警察挤过人群。
-
-「抓住他，警官，毙了他……他打我……差点杀了我……」那人气得浑身发抖，话也含混成一通毫无意义的胡言乱语。
-
-警察掏出他的 .75 口径无后坐力左轮手枪，抵在了乔恩的腰上。
-
-===Original===
-“This *man* has charged you with a serious crime, *grease-can*. I’m taking you into the station house—to talk about it.” He looked around nervously, waving his gun to open a path through the tightly packed crowd. They moved back grudgingly, with murmurs of disapproval.
-
-Jon’s thoughts swirled in tight circles. How did a catastrophe like this happen, where was it going to end? He didn’t dare tell the truth, that would mean he was calling the man a liar. There had been six robots power-lined in the city since the first of the year. If he dared speak in his own defense there would be a jumper to the street lighting circuit and a seventh burnt out hulk in the police morgue.
-
-===Chinese===
-「这位 *先生* 控告你犯了一桩重罪，*油桶*。我要带你回警局——好好谈谈。」他紧张地四下张望，挥着枪在挤得密不透风的人群里开出一条道来。人们老大不情愿地往后退，嘴里嘟囔着不满。
-
-乔恩的念头在窄小的圈子里团团打转。这样一场灾难是怎么发生的，又将怎样收场？他不敢说出真相，那就等于指责那人在撒谎。自打年初以来，城里已经有六个机器人被处以电刑。他要是胆敢为自己申辩，接上一根通向路灯电路的跳线，警察停尸房里就会多出第七具烧焦的残骸。
-
-===Original===
-A feeling of resignation swept through him, there was no way out. If the man pressed charges it would mean a term of penal servitude, though it looked now as if he would never live to reach the court. The papers had been whipping up a lot of anti-robe feeling, you could feel it behind the angry voices, see it in the narrowed eyes and clenched fists. The crowd was slowly changing into a mob, a mindless mob as yet, but capable of turning on him at any moment.
-
-“What’s goin’ on here…?” It was a booming voice, with a quality that dragged at the attention of the crowd.
-
-A giant cross-continent freighter was parked at the curb. The driver swung down from the cab and pushed his way through the people. The policeman shifted his gun as the man strode up to him.
-
-===Chinese===
-一股听天由命的感觉涌遍全身，已经无路可逃。倘若那人坚持起诉，就意味着一段苦役的刑期，尽管照眼下这光景看，他恐怕活不到上法庭那天了。报纸近来一直在煽动一股强烈的反机器人情绪，你能在那些愤怒的嗓音背后感觉得到，能从一双双眯起的眼睛和攥紧的拳头里看得出来。人群正慢慢变成一群暴民，眼下手无寸铁、尚无主意，可随时都可能扑上来撕碎他。
-
-「这儿出了什么事……？」一个洪亮的嗓音响起，带着一种能把众人的注意力一把拽过去的劲头。
-
-一辆庞大的洲际重型货车停在路边。司机从驾驶室里跳下来，拨开人群走了过来。那人朝他大步逼近时，警察把枪移了移。
-
-===Original===
-“That’s my robot you got there, Jack, don’t put any holes in him!” He turned on the man who had been shouting accusations. “Fatty here, is the world’s biggest liar. The robot was standing here waiting for me to park the truck. Fatty must be as blind as he is stupid, I saw the whole thing. He knocks himself down walking into the robe, then starts hollering for the cops.”
-
-The other man could take no more. His face crimson with anger he rushed toward the trucker, his fists swinging in ungainly circles. They never landed, the truck driver put a meaty hand on the other’s face and seated him on the sidewalk for the second time.
-
-The onlookers roared with laughter, the power-lining and the robot were forgotten. The fight was between two men now, the original cause had slipped from their minds. Even the policeman allowed himself a small smile as he holstered his gun and stepped forward to separate the men.
-
-===Chinese===
-「你扣着的那是我的机器人，伙计，别给他身上钻眼儿！」他转向那个一直高声指控的人。「这位胖子啊，是全世界头号大骗子。那机器人一直站在这儿等我停车。胖子有多蠢就有多瞎，整个过程我都看见了。是他自己一头撞到机器人身上摔了一跤，然后就扯开嗓子喊警察。」
-
-那人再也忍不住了。他涨红了脸，朝货车司机冲过去，两只拳头笨拙地抡着圆圈。可一拳也没沾到身——货车司机一只厚实的大手按在那人脸上，让他第二次坐到了人行道上。
-
-围观者哄堂大笑，电刑也好、机器人也好，全被忘到了脑后。如今打架的是两个人，最初的那桩事已从他们脑海里溜得一干二净。就连那警察也忍不住微微一笑，把枪插回套里，上前去把两人拉开。
-
-===Original===
-The trucker turned towards Jon with a scowl.
-
-“Come on you aboard the truck—you’ve caused me enough trouble for one day. What a junkcan!”
-
-The crowd chuckled as he pushed Jon ahead of him into the truck and slammed the door behind them. Jamming the starter with his thumb he gunned the thunderous diesels into life and pulled out into the traffic.
-
-Jon moved his jaw, but there were no words to come out. Why had this total stranger helped him, what could he say to show his appreciation? He knew that all humans weren’t robe-haters, why it was even rumored that some humans treated robots as *equals* instead of machines. The driver must be one of these mythical individuals, there was no other way to explain his actions.
-
-===Chinese===
-货车司机皱着眉转向乔恩。
-
-「跟我上车上——你今天给我惹的麻烦够多了。真是个废铁罐！」
-
-他把乔恩推上卡车，在众人的笑声中砰地关上车门。他用拇指一按启动机，把那轰隆隆的柴油机发动起来，驶进了车流里。
-
-乔恩动了动下巴，却一个字也吐不出来。这个素不相识的人为什么要帮他，他能说些什么来表达感激？他知道并不是所有人都仇视机器人——甚至有传言说，有些人把机器人当作 *平等者* 而非机器来对待。这位司机想必就是那种传说中的人物，否则没法解释他的所作所为。
-
-===Original===
-Driving carefully with one hand the man reached up behind the dash and drew out a thin, plastikoid booklet. He handed it to Jon who quickly scanned the title, *Robot Slaves in a World Economy* by Philpott Asimov II.
-
-“If you’re caught reading that thing they’ll execute you on the spot. Better stick it between the insulation on your generator, you can always burn it if you’re picked up.
-
-“Read it when you’re alone, it’s got a lot of things in it that you know nothing about. Robots aren’t really inferior to humans, in fact they’re superior in most things. There is even a little history in there to show that robots aren’t the first ones to be treated as second class citizens. You may find it a little hard to believe, but human beings once treated each other just the way they treat robots now. That’s one of the reasons I’m active in this movement—sort of like the fellow who was burned helping others stay away from the fire.”
-
-He smiled a warm, friendly smile in Jon’s direction, the whiteness of his teeth standing out against the rich ebony brown of his features.
-
-“I’m heading towards US-1, can I drop you anywheres on the way?”
-
-“The Chainjet Building please—I’m applying for a job.”
-
-They rode the rest of the way in silence. Before he opened the door the driver shook hands with Jon.
-
-“Sorry about calling you *junkcan*, but the crowd expected it.” He didn’t look back as he drove away.
-
-===Chinese===
-那人一手稳稳地把着方向盘，另一手伸到仪表盘后面，摸出一本薄薄的塑封小册子。他递给乔恩，乔恩飞快地扫了一眼书名——《世界经济中的机器人奴隶》（*Robot Slaves in a World Economy*），菲尔波特·阿西莫夫二世（Philpott Asimov II）著。
-
-「你要是叫人逮着读这玩意儿，他们会当场把你处死。最好把它塞到你发电机隔热层中间，万一被扣住了，随时可以一把火烧掉。
-
-「趁没人的时候读，里面有很多你一无所知的东西。机器人其实并不比人类低劣，事实上大多数方面还更胜一筹。书里甚至还讲了一点历史，说明机器人并非头一批被当成二等公民来对待的。你也许会觉得难以置信，可人类曾经相互对待的方式，就跟他们如今对待机器人一模一样。这也是我积极参加这项运动的原因之一——有点像那个自己被火烧过、却帮别人躲开火坑的人。」
-
-他朝乔恩那边露出一个温暖友善的微笑，洁白的牙齿在他那深褐色的面庞上格外醒目。
-
-「我往 US-1 公路那头开，顺路能把你捎到哪儿吗？」
-
-「麻烦去钱杰特大厦——我是去应聘的。」
-
-剩下的一路他们都没再说话。开车门前，司机和乔恩握了握手。
-
-「刚才叫你 *废铁罐*，对不住——可那帮人就等着听这个。」他开车走了，头也没回。
-
-===Original===
-Jon had to wait a half hour for his turn, but the receptionist finally signalled him towards the door of the interviewer’s room. He stepped in quickly and turned to face the man seated at the transplastic desk, an upset little man with permanent worry wrinkles stamped in his forehead. The little man shoved the papers on the desk around angrily, occasionally making crabbed little notes on the margins. He flashed a birdlike glance up at Jon.
-
-“Yes, yes, be quick. What is it you want?”
-
-“You posted a help wanted notice, I—”
-
-The man cut him off with a wave of his hand. “All right let me see your I.D. tag… quickly, there are others waiting.”
-
-Jon thumbed the tag out of his waist slot and handed it across the desk. The interviewer read the code number, then began running his finger down a long list of similar figures. He stopped suddenly and looked sideways at Jon from under his lowered lids.
-
-“You have made a mistake, we have no opening for you.”
-
-===Chinese===
-乔恩等了半个钟头才轮到自己，接待员终于示意他去面试间的门口。他快步走进去，转身面向坐在那张透明塑料办公桌后的人——一个焦躁的小个子，额头上像是烙着永远也熨不平的愁纹。那小个子恼怒地把桌上的文件推来推去，不时在页边潦草地涂几个小字。他飞快地朝乔恩投来一道鸟儿般的眼光。
-
-「行行行，快点。你有什么事？」
-
-「你们贴了张招聘启事，我——」
-
-那人一抬手打断了他。「行了，让我看看你的身份牌……快点，后头还有人等着呢。」
-
-乔恩从腰间的槽口里把身份牌摁出来，隔着桌子递过去。面试官念了念上面的编码，然后开始用手指顺着一张写满类似号码的长单子往下划。他猛地停住，垂着眼皮从底下斜了乔恩一眼。
-
-「你搞错了，我们这儿没有适合你的空缺。」
-
-===Original===
-Jon began to explain to the man that the notice had requested his specialty, but he was waved to silence. As the interviewer handed back the tag he slipped a card out from under the desk blotter and held it in front of Jon’s eyes. He held it there for only an instant, knowing that the written message was recorded instantly by the robot’s photographic vision and eidetic memory. The card dropped into the ash tray and flared into embers at the touch of the man’s pencil-heater.
-
-Jon stuffed the I.D. tag back into the slot and read over the message on the card as he walked down the stairs to the street. There were six lines of typewritten copy with no signature.
-
-**To Venex Robot**: You are urgently needed on a top secret company project. There are suspected informers in the main office, so you are being hired in this unusual manner. Go at once to 787 Washington Street and ask for Mr. Coleman.
-
-Jon felt an immense sensation of relief. For a moment there, he was sure the job had been a false lead. He saw nothing unusual in the method of hiring. The big corporations were immensely jealous of their research discoveries and went to great lengths to keep them secret—at the same time resorting to any means to ferret out their business rivals’ secrets. There might still be a chance to get this job.
-
-===Chinese===
-乔恩刚要向他解释，那张启事招的正是他的专业，却又被一挥手制止了。面试官把身份牌递还给他时，从桌垫底下摸出一张卡片，举到乔恩眼前。他只举了一刹那——他清楚，那上面的文字瞬间就会被机器人的照相式视觉和过目不忘的记忆力记下来。卡片落进烟灰缸，那人的笔式加热器一碰，便腾起一阵余烬。
-
-乔恩把身份牌塞回槽口，一边下楼往街上去，一边在心里默念着卡片上的内容。那是六行打字机打的字，没有署名。
-
-**致维内克斯型机器人**：本公司一项绝密项目急需你参与。总办事处内疑有内线告密者，故以非常方式录用你。请即刻前往华盛顿街787号，找科尔曼先生（Mr. Coleman）。
-
-乔恩感到一阵如释重负。方才那一瞬间，他还以为这差事是个假线索。他并不觉得这种录用方式有什么反常。大公司对自己的研究发明护得极紧，千方百计地保密——同时又无所不用其极地刺探竞争对手的秘密。这差事也许还有戏。
-
----
-
-===Original===
-The burly bulk of a lifter was moving back and forth in the gloom of the ancient warehouse stacking crates in ceiling-high rows. Jon called to him, the robot swung up his forklift and rolled over on noiseless tires. When Jon questioned him he indicated a stairwell against the rear wall.
-
-“Mr. Coleman’s office is down in back, the door is marked.” The lifter put his fingertips against Jon’s ear pickups and lowered his voice to the merest shadow of a whisper. It would have been inaudible to human ears, but Jon could hear him easily, the sounds being carried through the metal of the other’s body.
-
-“He’s the meanest man you ever met—he hates robots so be *ever* so polite. If you can use ‘sir’ five times in one sentence you’re perfectly safe.”
-
-Jon swept the shutter over one eye tube in a conspiratorial wink, the large mech did the same as he rolled away. Jon turned and went down the dusty stairwell and knocked gently on Mr. Coleman’s door.
-
-===Chinese===
-一座搬运工那敦实的身影正在这座古老仓库的昏暗中来回移动，把板条箱码成顶天立地的一排排。乔恩朝他喊了一声，那机器人扬起叉车，踩着无声的轮子滚了过来。乔恩向他问路，他朝后墙根的一口楼梯井指了指。
-
-「科尔曼先生的办公室就在后面，门上有牌子。」搬运工把指尖贴到乔恩的耳部拾音器上，把嗓门压到只剩一缕气音。这点声音人耳根本听不见，可乔恩却听得一清二楚——那声音是顺着对方身上的金属传过来的。
-
-「他是你这辈子见过的最刻薄的人——他恨机器人，所以千万要 *格外* 客气。你要是能在一句话里塞进五个『先生』，就保管没事。」
-
-乔恩把一只眼管上的眼帘一抹，心照不宣地眨了一下眼，那大个子机械人一边滚开一边也回了一个。乔恩转身走下满是灰尘的楼梯井，在科尔曼先生的门上轻轻敲了敲。
-
-===Original===
-Coleman was a plump little individual in a conservative purple-and-yellow business suit. He kept glancing from Jon to the Robot General Catalog checking the Venex specifications listed there. Seemingly satisfied he slammed the book shut.
-
-“Gimme your tag and back against that wall to get measured.”
-
-Jon laid his I.D. tag on the desk and stepped towards the wall. “Yes, sir, here it is, sir.” Two “sir” on that one, not bad for the first sentence. He wondered idly if he could put five of them in one sentence without the man knowing he was being made a fool of.
-
-He became aware of the danger an instant too late. The current surged through the powerful electromagnet behind the plaster flattening his metal body helplessly against the wall. Coleman was almost dancing with glee.
-
-“We got him, Druce, he’s mashed flatter than a stinking tin-can on a rock, can’t move a motor. Bring that junk in here and let’s get him ready.”
-
-===Chinese===
-科尔曼是个圆滚滚的小个子，穿着一身古板的紫黄两色西装。他不住地在乔恩和《机器人总目》（Robot General Catalog）之间来回打量，核对上面列出的维内克斯型各项规格。似乎满意了，他啪地一声合上书。
-
-「把身份牌给我，再贴到那面墙上去量量身材。」
-
-乔恩把身份牌搁在桌上，朝墙边走去。「是，先生，给，先生。」这一句里两个「先生」，头一句话就这么着，还不错。他心里漫不经心地盘算，能不能一句话塞进五个，又不让对方察觉自己被耍了。
-
-他意识到危险时已经晚了一瞬。电流涌过灰泥墙后那块强力电磁铁，把他这副金属身躯无助地死死摁在了墙上。科尔曼乐得几乎要跳起舞来。
-
-「抓住了，德鲁斯（Druce），他给压得比礁石上那只臭锡罐头还扁，一动也动不了。把那玩意儿拿进来，咱们好给他收拾妥当。」
-
-===Original===
-Druce had a mechanic’s coveralls on over his street suit and a tool box slung under one arm. He carried a little black metal can at arm’s length, trying to get as far from it as possible. Coleman shouted at him with annoyance.
-
-“That bomb can’t go off until it’s armed, stop acting like a child. Put it on that grease-can’s leg and *quick*!”
-
-Grumbling under his breath, Druce spot-welded the metal flanges of the bomb onto Jon’s leg a few inches above his knee. Coleman tugged at it to be certain it was secure, then twisted a knob in the side and pulled out a glistening length of pin. There was a cold little click from inside the mechanism as it armed itself.
-
-Jon could do nothing except watch, even his vocal diaphragm was locked by the magnetic field. He had more than a suspicion however that he was involved in something other than a “secret business deal.” He cursed his own stupidity for walking blindly into the situation.
-
-===Chinese===
-德鲁斯在外出的西服外面套了件技工连体工装，一条胳膊下挎着工具箱。他伸长手臂端着一个小黑金属罐，恨不得离它越远越好。科尔曼恼怒地冲他嚷嚷。
-
-「那炸弹不到解除保险的时候不会炸，别跟个孩子似的。把它搁到那油桶的腿上，*快点*！」
-
-德鲁斯嘴里嘟嘟囔囔，把炸弹的金属翻边点焊在乔恩膝盖上方几英寸的腿上。科尔曼拽了拽确认焊牢，然后拧了拧侧面的旋钮，抽出一截亮闪闪的销子。机关内部咔哒一声冷响，炸弹进入了待发状态。
-
-乔恩除了眼睁睁看着，什么也做不了——连他的发音膜也被磁场锁死了。不过他多半已经猜到，自己卷入的不是什么「秘密买卖」。他恨自己愚蠢，竟蒙着眼走进了这步田地。
-
-===Original===
-The magnetic field cut off and he instantly raced his extensor motors to leap forward. Coleman took a plastic box out of his pocket and held his thumb over a switch inset into its top.
-
-“Don’t make any quick moves, junkyard, this little transmitter is keyed to a receiver in that bomb on your leg. One touch of my thumb, up you go in a cloud of smoke and come down in a shower of nuts and bolts.” He signalled to Druce who opened a closet door. “And in case you want to be heroic, just think of him.”
-
-Coleman jerked his thumb at the sodden shape on the floor; a filthily attired man of indistinguishable age whose only interesting feature was the black bomb strapped tightly across his chest. He peered unseeingly from red-rimmed eyes and raised the almost empty whiskey bottle to his mouth. Coleman kicked the door shut.
-
-“He’s just some Bowery bum we dragged in, Venex, but that doesn’t make any difference to you, does it? He’s human—and a robot can’t kill *anybody*! That rummy has a bomb on him tuned to the same frequency as yours, if you don’t play ball with us he gets a two-foot hole blown in his chest.”
-
-===Chinese===
-磁场一断，他立刻把伸展马达轰到全速想要扑上前去。科尔曼从兜里掏出一个塑料盒子，大拇指悬在盒顶嵌着的一个开关上。
-
-「别乱动，破铜烂铁，这个小发射器对准了你腿上那颗炸弹里的接收器。我拇指一摁，你就砰地化作一团烟，噼里啪啦落下一堆螺母螺钉。」他朝德鲁斯一示意，德鲁斯打开了一扇壁橱门。「你要是想逞英雄，就想想他。」
-
-科尔曼朝地上一团醉软的身影努了努嘴——那是个浑身污秽、辨不出年纪的男人，唯一惹眼之处，是胸前紧紧绑着一颗黑色炸弹。他从一对红肿的眼里茫然地瞪着，举起一只差不多见了底的威士忌酒瓶凑到嘴边。科尔曼一脚把门踢上。
-
-「他不过是我们从鲍里街拖来的一个流浪汉，维内克斯，可这对你没什么两样，对吧？他是个人——而机器人不能杀 *任何人*！那醉鬼身上绑的炸弹调的是和你一样的频率，你要是不跟我们好好合作，他胸口就会被炸出一个两英尺的大窟窿。」
-
-===Original===
-Coleman was right, Jon didn’t dare make any false moves. All of his early mental training as well as Circuit 92 sealed inside his brain case would prevent him from harming a human being. He felt trapped, caught by these people for some unknown purpose.
-
-Coleman had pushed back a tarpaulin to disclose a ragged hole in the concrete floor, the opening extended into the earth below. He waved Jon over.
-
-“The tunnel is in good shape for about thirty feet, then you’ll find a fall. Clean all the rock and dirt out until you break through into the storm sewer, then come back. And you better be alone. If you tip the cops both you and the old stew go out together—now move.”
-
-The shaft had been dug recently and shored with packing crates from the warehouse overhead. It ended abruptly in a wall of fresh sand and stone. Jon began shoveling it into the little wheelbarrow they had given him.
-
-===Chinese===
-科尔曼说得对，乔恩不敢轻举妄动。他早年所受的全部精神训练，以及封在他脑壳里的 92 号回路（Circuit 92），都会阻止他伤害人类。他觉得自己像掉进了陷阱，被这帮人不知为了什么目的逮住了。
-
-科尔曼掀开一块防水帆布，露出混凝土地板上一个参差不齐的洞口，那开口一直延伸到下方的泥土里。他朝乔恩招了招手。
-
-「隧道前面大约三十英尺还算结实，再往后就有一处塌方。你把石头泥沙全清干净，一直挖通到暴雨下水道为止，然后回来。还有，你最好是一个人。你要是敢向警察走漏风声，你和那老酒鬼就一块儿上路——现在就动。」
-
-这竖井是不久前挖的，用头顶仓库里的板条箱撑着四壁。它在一堵新翻起的沙石壁前戛然而止。乔恩开始把沙石铲进他们给他的那辆小独轮车里。
-
-===Original===
-He had emptied four barrow loads and was filling the fifth when he uncovered the hand, a robot’s hand made of green metal. He turned his headlight power up and examined the hand closely, there could be no doubt about it. These gaskets on the joints, the rivet pattern at the base of the thumb meant only one thing, it was the dismembered hand of a Venex robot.
-
-Quickly, yet gently, he shoveled away the rubble behind the hand and unearthed the rest of the robot. The torso was crushed and the power circuits shorted, battery acid was dripping from an ugly rent in the side. With infinite care Jon snapped the few remaining wires that joined the neck to the body and laid the green head on the barrow. It stared at him like a skull, the shutters completely dilated, but no glow of life from the tubes behind them.
-
-He was scraping the mud from the number on the battered chestplate when Druce lowered himself into the tunnel and flashed the brilliant beam of a hand-spot down its length.
-
-“Stop playing with that junk and get digging—or you’ll end up the same as him. This tunnel has gotta be through by tonight.”
-
-===Chinese===
-他已倒空了四车，正铲第五车时，铲子下面露出了那只手——一只绿色的金属机器人手掌。他把前灯的功率调亮，凑近细看，这一点毋庸置疑。关节上的密封垫、拇指根部那排铆钉的排列方式，只意味着一件事：这是一只维内克斯型机器人被卸下来的手。
-
-他赶紧却又轻手轻脚地把手后面的瓦砾铲开，把那机器人的其余部分挖了出来。躯干被压扁了，动力线路短路了，电池酸液正从侧面一道丑陋的裂口里往下滴。乔恩万分小心地掐断脖子和身体之间仅剩的几根连线，把那颗绿色的头颅搁到独轮车上。它像一颗骷髅似的瞪着他，眼帘大张，可后面的眼管里却没有一丝生命的微光。
-
-他正刮去那块瘪塌的胸甲上的编号泥污，德鲁斯下了隧道，把一束手提聚光灯雪亮的光柱顺着隧道照过来。
-
-「别摆弄那堆破烂了，快挖——不然你下场和他一样。这条隧道今晚非得挖通不可。」
-
-===Original===
-Jon put the dismembered parts on the barrow with the sand and rock and pushed the whole load back up the tunnel, his thoughts running in unhappy circles. A dead robot was a terrible thing, and one of his family too. But there was something wrong about this robot, something that was quite inexplicable, the number on the plate had been “17,” yet he remembered only too well the day that a water-shorted motor had killed Venex 17 in the Orange Sea.
-
-It took Jon four hours to drive the tunnel as far as the ancient granite wall of the storm sewer. Druce gave him a short pinch bar and he levered out enough of the big blocks to make a hole large enough to let him through into the sewer.
-
-When he climbed back into the office he tried to look casual as he dropped the pinch bar to the floor by his feet and seated himself on the pile of rubble in the corner. He moved around to make a comfortable seat for himself and his fingers grabbed the severed neck of Venex 17.
-
-===Chinese===
-乔恩把那些残肢连同沙石一起放到独轮车上，把整车推回隧道那一头，脑子里盘着一圈圈不快的念头。一个死去的机器人是件可怕的事，何况还是同族。可这个机器人有哪儿不对劲，有某种叫人百思不得其解的东西——那牌子上的编号是「17」，可他记得一清二楚，维内克斯17号早就因为马达进水短路，死在橙海里了。
-
-乔恩足足花了四个钟头，才把隧道挖到暴雨下水道那道古老的花岗石墙根。德鲁斯给了他一根短撬棍，他撬下足够多的大石块，撬出一个能容他钻进下水道的洞。
-
-他爬回办公室时，尽力装出若无其事的样子，把撬棍随手丢在脚边，在角落那堆瓦砾上坐了下来。他挪了挪身子给自己垫了个舒服的座儿，手指顺势抓住了维内克斯17号那截断颈。
-
-===Original===
-Coleman swiveled around in his chair and squinted at the wall clock. He checked the time against his tiepin watch, with a grunt of satisfaction he turned back and stabbed a finger at Jon.
-
-“Listen, you green junk-pile, at 1900 hours you’re going to do a job, and there aren’t going to be any slip ups. You go down that sewer and into the Hudson River. The outlet is under water, so you won’t be seen from the docks. Climb down to the bottom and walk 200 yards north, that should put you just under a ship. Keep your eyes open, *but don’t show any lights*! About halfway down the keel of the ship you’ll find a chain hanging.
-
-“Climb the chain, pull loose the box that’s fastened to the hull at the top and bring it back here. No mistakes—or you know what happens.”
-
-Jon nodded his head. His busy fingers had been separating the wires in the amputated neck. When they had been straightened and put into a row he memorized their order with one flashing glance.
-
-He ran over the color code in his mind and compared it with the memorized leads. The twelfth wire was the main cranial power lead, number six was the return wire.
-
-===Chinese===
-科尔曼在转椅里一旋，眯眼看了看墙上的钟。他又对着领带夹上的表核对了一下时间，满意地哼了一声，回过身来，一指头戳向乔恩。
-
-「听着，你这堆绿色的破烂，十九点整你要去办一件事，不许出一点岔子。你顺着下水道下去，进哈得孙河。出口在水面以下，码头上的人看不见你。下到河底，向北走两百码，那位置应该正好在一艘船底下。把眼睛擦亮，*但绝不许亮灯*！顺着船的龙骨走大约一半的地方，你会看到垂着一条链子。
-
-「爬上链子，把固定在船舷顶部的那只箱子拽下来，带回来。不许有差错——不然你知道会有什么后果。」
-
-乔恩点了点头。他那双忙碌的手指一直在拆分断颈里的导线。等把它们捋直、排成一排，他电光石火般的一瞥便记住了它们的次序。
-
-他在脑子里过了一遍色码，与记下的引线一一比对。第十二根是颅脑主电源线，第六根是回路线。
-
-===Original===
-With his precise touch he separated these two from the pack and glanced idly around the room. Druce was dozing on a chair in the opposite corner. Coleman was talking on the phone, his voice occasionally rising in a petulant whine. This wasn’t interfering with his attention to Jon—and the radio switch still held tightly in left hand.
-
-Jon’s body blocked Coleman’s vision, as long as Druce stayed asleep he would be able to work on the head unobserved. He activated a relay in his forearm and there was a click as the waterproof cover on an exterior socket swung open. This was a power outlet from his battery that was used to operate motorized tools and lights underwater.
-
-If Venex 17’s head had been severed for less than three weeks he could reactivate it. Every robot had a small storage battery inside his skull, if the power to the brain was cut off the battery would provide the minimum standby current to keep the brain alive. The robe would be unconscious until full power was restored.
-
-===Chinese===
-他凭着精准的触觉把这两根从线束里分出来，漫不经心地四下扫了一眼。德鲁斯在对角的一把椅子上打盹。科尔曼正在打电话，嗓音时不时地拔高成一种焦躁的抱怨。这并没有分散他对乔恩的注意——而那只无线电开关仍旧紧紧攥在他左手里。
-
-乔恩的身体挡住了科尔曼的视线，只要德鲁斯不醒，他就能不被察觉地对这颗头颅动手脚。他激活前臂里的一具继电器，咔哒一声，前臂上一个插座的防水盖弹开了。这是从他的电池引出的一个电源输出口，用来在水下驱动电动工具和灯具。
-
-如果维内克斯17号的头颅被割下来还不到三个星期，他就能重新激活它。每个机器人脑壳里都有一只小蓄电池，一旦通向大脑的电源被切断，这只电池就会供出最低限度的待机电流，让大脑活着。在完全恢复供电之前，这个机器人将一直处于昏迷之中。
-
-===Original===
-Jon plugged the wires into his arm-outlet and slowly raised the current to operating level. There was a tense moment of waiting, then 17’s eye shutters suddenly closed. When they opened again the eye tubes were glowing warmly. They swept the room with one glance then focused on Jon.
-
-The right shutter clicked shut while the other began opening and closing in rapid fashion. It was International code—being sent as fast as the solenoid could be operated. Jon concentrated on the message.
-
-Telephone—call emergency operator—tell her “signal 14” help will—
-
-The shutter stopped in the middle of a code group, the light of reason dying from the eyes.
-
-For one instant Jon’s heart leaped in panic, until he realized that 17 had deliberately cut the power. Druce’s harsh voice rasped in his ear.
-
-“What you doing with that? None of your funny robot tricks. I know your kind, plotting all kinds of things in them tin domes.” His voice trailed off into a stream of incomprehensible profanity. With sudden spite he lashed his foot out and sent 17’s head crashing against the wall.
-
-===Chinese===
-乔恩把导线插进手臂的输出口，慢慢把电流升到工作电压。一阵紧张的等待之后，17号的眼帘忽然合上了。再睁开时，眼管里透出温暖的光。它们一扫而过环顾室内，然后聚焦在乔恩身上。
-
-右边的眼帘咔地一合，另一只则开始急速地一开一合。那是国际电码——以电磁线圈所能操作的最快速度拍发出来。乔恩全神贯注地读着那段讯息。
-
-打电话——叫紧急接线员——告诉她「14号信号」援兵将——
-
-眼帘停在一个码组的中间，理性的光芒从那双眼睛里熄灭了。
-
-有那么一瞬间乔恩心里一慌，直到他明白过来：是17号自己有意切断的电源。德鲁斯粗嘎的嗓音在他耳边刮响。
-
-「你拿那玩意儿干什么？少来你那套机器人的鬼把戏。我了解你们这种货色，在那些锡脑壳里成天盘算着种种名堂。」他的话尾拖成一串不知所云的咒骂。他忽然恶意地一脚踢出，把17号的头撞得砰地砸在墙上。
-
-===Original===
-The dented, green head rolled to a stop at Jon’s feet, the face staring up at him in mute agony. It was only Circuit 92 that prevented him from injuring a *human*. As his motors revved up to send him hurtling forward the control relays clicked open. He sank against the debris, paralyzed for the instant. As soon as the rush of anger was gone he would regain control of his body.
-
-They stood as if frozen in a tableau. The robot slumped backward, the man leaning forward, his face twisted with unreasoning hatred. The head lay between them like a symbol of death.
-
-Coleman’s voice cut through the air of tenseness like a knife.
-
-“*Druce*, stop playing with the grease-can and get down to the main door to let Little Willy and his junk-brokers in. You can have it all to yourself afterward.”
-
-The angry man turned reluctantly, but pushed out of the door at Coleman’s annoyed growl. Jon sat down against the wall, his mind sorting out the few facts with lightning precision. There was no room in his thoughts for Druce, the man had become just one more factor in a complex problem.
-
-===Chinese===
-那颗瘪了一块的绿色头颅滚到乔恩脚边停住，脸朝上无声地、痛苦地望着他。唯有一点阻止了他去伤害一个 *人*——那就是 92 号回路。当他的马达轰鸣着要让他猛扑上前时，控制继电器咔嗒一声断开了。他瘫倒在瓦砾堆上，暂时动弹不得。只要这股怒潮一退，他就能重新控制自己的身体。
-
-他们俩仿佛冻成了一组定格。机器人向后瘫软，那人探身向前，脸因无来由的仇恨而扭曲。那颗头颅横在他们中间，像一个死亡的象征。
-
-科尔曼的声音像刀子一样划破了紧张的空气。
-
-「*德鲁斯*，别再跟那油桶瞎纠缠了，下去把大门打开，放小威利和他那帮废铁掮客进来。完了之后它随你怎么处置。」
-
-那愤怒的男人老大不情愿地转过身，但在科尔曼恼怒的喝斥下还是推门出去了。乔恩靠着墙坐下，脑子以闪电般的精确梳理着那寥寥几条线索。他的思绪里已没有德鲁斯的位置——那人只是这道复杂难题里又一个变量罢了。
-
-===Original===
-Call the emergency operator—that meant this was no local matter, responsible authorities must be involved. Only the government could be behind a thing as major as this. Signal 14—that inferred a complex set of arrangements, forces that could swing into action at a moment’s notice. There was no indication where this might lead, but the only thing to do was to get out of here and make that phone call. And quick. Druce was bringing in more people, junk-brokers, whatever they were. Any action that he took would have to be done before they returned.
-
-Even as Jon followed this train of logic his fingers were busy. Palming a wrench, he was swiftly loosening the main retaining nut on his hip joint. It dropped free in his hand, only the pivot pin remained now to hold his leg on. He climbed slowly to his feet and moved towards Coleman’s desk.
-
-“Mr. Coleman, sir, it’s time to go down to the ship now, should I leave now, sir?”
-
-Jon spoke the words slowly as he walked forward, apparently going to the door, but angling at the same time towards the plump man’s desk.
-
-“You got thirty minutes yet, go sit—*say*…!”
-
-The words were cut off. Fast as a human reflex is, it is the barest crawl compared to the lightning action of electronic reflex. At the instant Coleman was first aware of Jon’s motion, the robot had finished his leap and lay sprawled across the desk, his leg off at the hip and clutched in his hand.
-
-===Chinese===
-打电话叫紧急接线员——这意味着这不是一桩地方上的小事，必然牵涉到负责的权威部门。能把这么大一件事罩在背后的，只有政府。14号信号——那暗示着一套周密的部署，一支能在一声令下便立刻行动的力量。这事会把人引向何方，还看不出端倪，但唯一的办法就是逃出这里，去打那个电话。而且要快。德鲁斯正把更多的人带进来，废铁掮客——管他们是什么。他采取的任何行动，都必须在他们回来之前完成。
-
-就在乔恩顺着这条思路往下想的同时，他的手指已经忙开了。他暗暗握住一把扳手，飞快地拧松了髋关节上的主固定螺母。螺母脱手落入掌心，如今只剩一根枢销还连着那条腿。他慢慢站起来，朝科尔曼的办公桌走去。
-
-「科尔曼先生，先生，现在该下到船那边去了吧，我这就出发吗，先生？」
-
-乔恩一边慢慢地说着话一边往前走，看样子像是朝门口去，同时却斜斜地拐向那胖子办公桌的方向。
-
-「你还有半个钟头呢，去坐——*哎*……！」
-
-话被打断了。人类的反应再快，和电子反射那闪电般的动作相比，也不过是慢得不能再慢的爬行。在科尔曼刚刚察觉到乔恩动作的那一刹那，机器人已经完成了那一跃，横趴在办公桌上，一条腿从髋关节处卸了下来，攥在手里。
-
-===Original===
-“**You’ll kill yourself if you touch the button!**”
-
-The words were part of the calculated plan. Jon bellowed them in the startled man’s ear as he stuffed the dismembered leg down the front of the man’s baggy slacks. It had the desired effect, Coleman’s finger stabbed at the button but stopped before it made contact. He stared down with bulging eyes at the little black box of death peeping out of his waistband.
-
-Jon hadn’t waited for the reaction. He pushed backward from the desk and stopped to grab the stolen pinch bar off the floor. A mighty one-legged leap brought him to the locked closet; he stabbed the bar into the space between the door and frame and heaved.
-
-Coleman was just starting to struggle the bomb out of his pants when the action was over. The closet open, Jon seized the heavy strap holding the second bomb on the rummy’s chest and snapped it like a thread. He threw the bomb into Coleman’s corner, giving the man one more thing to worry about. It had cost him a leg, but Jon had escaped the bomb threat without injuring a human. Now he had to get to a phone and make that call.
-
-===Chinese===
-「**你一碰那按钮，就等于自杀！**」
-
-这句话是周密计划的一环。乔恩在这受惊之人的耳边吼出这句话的同时，把那条卸下来的腿塞进了那人松垮长裤的前裆。这一招奏了效——科尔曼的手指戳向按钮，却在触到之前硬生生收住了。他瞪大眼睛，盯着从自己裤腰里探出头来的那个小小的黑色死亡之匣。
-
-乔恩没等对方的反应。他从桌上一蹬后仰，顺势抄起地上那根偷来的撬棍。一条腿一使劲，他跃到那扇上锁的壁橱前；他把撬棍插进门与门框的缝隙，猛地一压。
-
-科尔曼刚刚开始手忙脚乱地把炸弹从裤子里往外掏时，一切已经结束了。壁橱大开，乔恩一把抓住醉汉胸前固定第二颗炸弹的那条粗皮带，像扯断一根线似的扯断了它。他把炸弹扔到科尔曼那个角落，又给这人添了一桩心事。这代价是一条腿，但乔恩在没有伤害人类的前提下，摆脱了炸弹的威胁。现在他得找到一部电话，打那个电话。
-
-===Original===
-Coleman stopped tugging at the bomb and plunged his hand into the desk drawer for a gun. The returning men would block the door soon, the only other exit from the room was a frosted-glass window that opened onto the mammoth bay of the warehouse.
-
-Jon Venex plunged through the window in a welter of flying glass. The heavy thud of a recoilless .75 came from the room behind him and a foot-long section of metal window frame leaped outward. Another slug screamed by the robot’s head as he scrambled toward the rear door of the warehouse.
-
-He was a bare thirty feet away from the back entrance when the giant door hissed shut on silent rollers. All the doors would have closed at the same time, the thud of running feet indicated that they would be guarded as well. Jon hopped a section of packing cases and crouched out of sight.
-
-He looked up over his head, there stretched a webbing of steel supports, crossing and recrossing until they joined the flat expanse of the roof. To human eyes the shadows there deepened into obscurity, but the infrared from a network of steam pipes gave Jon all the illumination he needed.
-
-===Chinese===
-科尔曼不再扯那炸弹，一头把手探进抽屉去摸枪。回来的人很快就会堵住门，这房间里唯一的另一条出路，是一扇通向仓库那巨大货场的毛玻璃窗。
-
-乔恩·维内克斯在一阵纷飞的碎玻璃中冲出了窗户。身后屋里传来无后坐力 .75 口径枪一声沉闷的轰响，一截一英尺长的金属窗框向外蹦了出去。在他连滚带爬扑向仓库后门时，又一发子弹贴着他的脑袋尖叫而过。
-
-他离后门不过三十英尺，那扇巨大的门却已在无声的滚轮上嘶地合拢了。所有的门想必是同时关上的，那一阵纷乱的跑步声表明，它们也已被看守起来。乔恩跳过一排板条箱，蹲下身藏了起来。
-
-他抬头望向头顶，那里纵横交织着一片钢架支撑，一道道交叉盘错，最后汇入屋顶那片平坦的穹顶。在人眼看来，那里的阴影浓重成一片幽暗，可蒸汽管道网散发的红外线，给了乔恩所需要的一切照明。
-
-===Original===
-The men would be quartering the floor of the warehouse soon, his only chance to escape recapture or death would be over their heads. Besides this, he was hampered by the loss of his leg. In the rafters he could use his arms for faster and easier travel.
-
-Jon was just pulling himself up to one of the topmost cross beams when a hoarse shout from below was followed by a stream of bullets. They tore through the thin roof, one slug clanged off the steel beam under his body. Waiting until three of the newcomers had started up a nearby ladder, Jon began to quietly work his way towards the back of the building.
-
-Safe for the moment, he took stock of his position. The men were spread out through the building, it could only be a matter of time before they found him. The doors were all locked and—he had made a complete circuit of the building to be sure—there were no windows that he could force—the windows were bolted as well. If he could call the emergency operator the unknown friends of Venex 17 might come to his aid. This, however, was out of the question. The only phone in the building was on Coleman’s desk. He had traced the leads to make sure.
-
-===Chinese===
-那些人很快就会在仓库的地面上来回搜索，他逃脱重新落网或一死的唯一机会，就在他们头顶之上。何况他少了一条腿，受到拖累。到了屋架之间，他就能靠双臂移动得更快更省力。
-
-乔恩正把自己拉上最高处的一根横梁，下面一声粗嘎的吆喝紧接着便是一串子弹。子弹撕裂了薄薄的屋顶，一发当的一声擦过他身下的钢梁。他等那三个新来的开始爬上附近一架梯子，便悄悄地朝建筑后部挪去。
-
-暂时安全了，他盘点了一下自己的处境。那些人已散布在整座建筑里，找到他只是时间问题。所有的门都锁着，而且——他已绕着整座建筑走过一圈，确信无疑——没有一扇他撬得开的窗户，窗户也全从里面拴死了。如果他能叫通紧急接线员，维内克斯17号那些素不相识的朋友也许会来救他。然而这根本办不到。整座建筑里唯一的电话就在科尔曼的办公桌上。他已顺着线路查探过，确定无疑。
-
-===Original===
-His eyes went automatically to the cables above his head. Plastic gaskets were set in the wall of the building, through them came the power and phone lines. The phone line! That was all he needed to make a call.
-
-With smooth, fast motions he reached up and scratched a section of wire bare. He laughed to himself as he slipped the little microphone out of his left ear. Now he was half deaf as well as half lame—he was literally giving himself to this cause. He would have to remember the pun to tell Alec Diger later, if there was a later. Alec had a profound weakness for puns.
-
-Jon attached jumpers to the mike and connected them to the bare wire. A touch of the ammeter showed that no one was on the line. He waited a few moments to be sure he had a dial tone then sent the eleven carefully spaced pulses that would connect him with the local operator. He placed the mike close to his mouth.
-
-“Hello, operator. Hello, operator. I cannot hear you so do not answer. Call the emergency operator—signal 14, I repeat—signal 14.”
-
-===Chinese===
-他的目光不由自主地落向头顶的电缆。建筑的墙体上嵌着塑料密封圈，动力线和电话线都从那里穿进来。电话线！有了它他就能打电话了。
-
-他动作利索快捷，伸手把一段电线的绝缘层刮了个干净。他把左耳里那只小麦克风抠出来时，自己都笑了。这会儿他半聋又半瘸——他简直是把自己整个人都搭进这件事里了。这谐音梗他得记下来回头讲给亚历克·迪格听——如果还有个回头的话。亚历克对谐音梗有一种深沉的偏爱。
-
-乔恩给麦克风接上跳线，连到那截裸线上。用电流计一搭，线上没人占用。他等了片刻确认有了拨号音，便发出十一个精心间隔的脉冲——那会接通本地接线员。他把麦克风凑到嘴边。
-
-「喂，接线员。喂，接线员。我听不见你说话，所以请不必回答。请转接紧急接线员——14号信号，我重复一遍——14号信号。」
-
-===Original===
-Jon kept repeating the message until the searching men began to approach his position. He left the mike connected—the men wouldn’t notice it in the dark but the open line would give the unknown powers his exact location. Using his fingertips he did a careful traverse on an I-beam to an alcove in the farthest corner of the room. Escape was impossible, all he could do was stall for time.
-
-“Mr. Coleman, I’m sorry I ran away.” With the volume on full his voice rolled like thunder from the echoing walls.
-
-He could see the men below twisting their heads vainly to find the source.
-
-“If you let me come back and don’t kill me I will do your work. I was afraid of the bomb, but now I am afraid of the guns.” It sounded a little infantile, but he was pretty sure none of those present had any sound knowledge of robotic intelligence.
-
-“Please let me come back… sir!” He had almost forgotten the last word, so he added another “Please, sir!” to make up.
-
-Coleman needed that package under the boat very badly, he would promise anything to get it. Jon had no doubts as to his eventual fate, all he could hope to do was kill time in the hopes that the phone message would bring aid.
-
-“Come on down, Junky, I won’t be mad at you—if you follow directions.” Jon could hear the hidden anger in his voice, the unspoken hatred for a robe who dared lay hands on him.
-
-===Chinese===
-乔恩一遍又一遍地重复着这段话，直到搜索的人开始逼近他的位置。他让麦克风仍旧接着——那些人在黑暗中不会注意到它，可这条接通了的线路会把他的确切位置透露给那些未知的势力。他用指尖小心翼翼地沿着一根工字钢横移到房间最远角落的一个凹龛里。逃跑是不可能的了，他所能做的只是拖延时间。
-
-「科尔曼先生，对不起，我跑了。」他把音量开到最大，声音如雷鸣般从四壁滚过。
-
-他能看见下面的人徒劳地扭着脑袋寻找声音的来源。
-
-「要是你让我回去，别杀我，我就替你干活。我先前是怕那炸弹，可现在我怕的是枪。」这听着有点孩子气，但他相当肯定，在场的人对机器人的智力并无多少可靠的认识。
-
-「请让我回去吧……先生！」他差点忘了最后那个词，于是又补上一个「求您了，先生！」来凑数。
-
-科尔曼极其迫切地需要船底下那只箱子，为了得到它他什么都会答应。乔恩对自己的下场毫不怀疑，他所能指望的，只有尽量消磨时间，好让那通电话召来救兵。
-
-「下来吧，破烂，我不生你的气——只要你听话。」乔恩听得出他嗓音里压着的怒火，那是对一个竟敢对他动手的机器人无言的仇恨。
-
-===Original===
-The descent wasn’t difficult, but Jon did it slowly with much apparent discomfort. He hopped into the center of the floor—leaning on the cases as if for support. Coleman and Druce were both there as well as a group of hard-eyed newcomers. They raised their guns at his approach but Coleman stopped them with a gesture.
-
-“This is *my* robe, boys, I’ll see to it that he’s happy.”
-
-He raised his gun and shot Jon’s remaining leg off. Twisted around by the blast, Jon fell helplessly to the floor. He looked up into the smoking mouth of the .75.
-
-“Very smart for a tin-can, but not smart enough. We’ll get the junk on the boat some other way, some way that won’t mean having you around under foot.” Death looked out of his narrowed eyes.
-
-===Chinese===
-下来并不难，可乔恩慢吞吞地挪着，装出十分吃力的样子。他单脚蹦到地板中央，靠在那些板条箱上，仿佛要借力支撑。科尔曼和德鲁斯都在，还有一群目光凶狠的新来者。他一靠近，他们便端起枪，但科尔曼一抬手制止了他们。
-
-「这是我 *自己* 的机器人，弟兄们，我会让他过得舒舒服服的。」
-
-他举枪打断了乔恩剩下的那条腿。被那一枪的气浪拧得转了半圈，乔恩无助地栽倒在地。他仰头望进 .75 口径枪口那一缕青烟里。
-
-「对一个锡罐头来说算是挺聪明了，可惜还不够聪明。船底下的货我们另想法子去拿，用不着你在这儿碍手碍脚。」他那双眯起的眼睛里透出杀气。
-
-===Original===
-Less than two minutes had passed since Jon’s call. The watchers must have been keeping 24 hour stations waiting for Venex 17’s phone message.
-
-The main door went down with the sudden scream of torn steel. A whippet tank crunched over the wreck and covered the group with its multiple pom-poms. They were an instant too late, Coleman pulled the trigger.
-
-Jon saw the tensing trigger finger and pushed hard against the floor. His head rolled clear but the bullet tore through his shoulder. Coleman didn’t have a chance for a second shot, there was a fizzling hiss from the tank and the riot ports released a flood of tear gas. The stricken men never saw the gas-masked police that poured in from the street.
-
-===Chinese===
-自乔恩那通电话以来，过去了不到两分钟。那些监视者想必一直保持着二十四小时的值守，专等维内克斯17号的那通电话。
-
-大门在一阵撕裂钢铁的尖啸声中轰然倒塌。一辆惠比特式坦克碾过残骸冲了进来，一排排多管砰砰炮对准了这一伙人。他们还是晚了一瞬——科尔曼扣动了扳机。
-
-乔恩看见那根扣紧扳机的手指，拼命往地板上一蹬。他的脑袋偏开了，子弹却打穿了肩膀。科尔曼再没机会开第二枪了——坦克嘶地一声，防暴口里涌出一股催泪弹。那些被撂倒的人根本没看见从街上涌入的、戴着防毒面具的警察。
-
----
-
-===Original===
-Jon lay on the floor of the police station while a tech made temporary repairs on his leg and shoulder. Across the room Venex 17 was moving his new body with evident pleasure.
-
-“Now this really feels like *something*! I was sure my time was up when that land slip caught me. But maybe I ought to start from the beginning.” He stamped across the room and shook Jon’s inoperable hand.
-
-“The name is Wil Counter-4951L3, not that *that* means much any more. I’ve worn so many different bodies that I forget what I originally looked like. I went right from factory-school to a police training school—and I have been on the job ever since—Force of Detectives, Sergeant Jr. grade, Investigation Department. I spend most of my time selling candy bars or newspapers, or serving drinks in crumb joints. Gather information, make reports and keep tab on guys for other departments.
-
-“This last job—and I’m sorry I had to use a Venex identity, I don’t think I brought any dishonor to your family—I was on loan to the Customs department. Seems a ring was bringing uncut junk—heroin—into the country. F.B.I. tabbed all the operators here, but no one knew how the stuff got in. When Coleman, he’s the local big-shot, called the agencies for an underwater robot, I was packed into a new body and sent running.
-
-“I alerted the squad as soon as I started the tunnel, but the damned thing caved in on me before I found out what ship was doing the carrying. From there on you know what happened.
-
-“Not knowing I was out of the game the squad sat tight and waited. The hop merchants saw a half million in snow sailing back to the old country so they had you dragged in as a replacement. You made the phone call and the cavalry rushed in at the last moment to save two robots from a rusty grave.”
-
-===Chinese===
-乔恩躺在警察局的地板上，一名技工正给他的腿和肩膀做临时修补。房间那头，维内克斯17号正乐滋滋地活动着他的新身体。
-
-「这下可真有点 *意思* 了！塌方压住我那会儿，我还以为自己的大限到了呢。不过也许我该从头说起。」他咚咚地走过房间，握了握乔恩那只还没法动弹的手。
-
-「名字是威尔·康特-4951L3（Wil Counter-4951L3），虽说如今这名字已不怎么作数了。我换过太多不同的身体，连自己原本长什么样都忘了。我从厂办学校一毕业就进了警察训练学校——打那以后就一直干这一行——侦探队，初级警长，调查科。我大半时间都在卖糖果棒啦、报纸啦，或者在乌烟瘴气的小馆子里端酒。搜集情报、写报告、替别的部门盯梢。
-
-「这最后一桩差事——抱歉不得不借用了维内克斯的身份，我想我没给你们这一族丢脸吧——我是借调给海关的。好像有个团伙正把未提纯的货——海洛因——往国内运。F.B.I. 把这儿的操盘手全盯上了，可谁也不知道货是怎么进来的。等本地的头面人物科尔曼向各机构要一个水下作业的机器人时，我就被打包进一具新身体，派了过来。
-
-「我一开始挖那条隧道就通知了小队，可那该死的隧道在我查明是哪条船在运货之前就把我埋了。往后的情况，你就都知道了。
-
-「小队不知道我已经出局，便一直按兵不动等着。那帮贩毒的眼看半百万的白粉要被运回老家，就把你抓来顶替。你打了那通电话，骑兵队在最后关头冲了进来，从一座锈蚀的坟坑里救出了两个机器人。」
-
-===Original===
-Jon, who had been trying vainly to get in a word, saw his chance as Wil Counter turned to admire the reflection of his new figure in a window.
-
-“You shouldn’t be telling me those things—about your police investigations and department operations. Isn’t this information supposed to be secret? Specially from robots!”
-
-“Of course it is!” was Wil’s airy answer. “Captain Edgecombe—he’s the head of my department—is an expert on all kinds of blackmail. I’m supposed to tell you so much confidential police business that you’ll have to either join the department or be shot as a possible informer.” His laughter wasn’t shared by the bewildered Jon.
-
-“Truthfully, Jon, we need you and can use you. Robes that can think fast and act fast aren’t easy to find. After hearing about the tricks you pulled in that warehouse, the Captain swore to decapitate me permanently if I couldn’t get you to join up. Do you need a job? Long hours, short pay—but guaranteed to never get boring.”
-
-Wil’s voice was suddenly serious. “You saved my life, Jon—those snowbirds would have left me in that sandpile until all hell froze over. I’d like you for a mate, I think we could get along well together.” The gay note came back into his voice, “And besides that, I may be able to save your life some day—I hate owing debts.”
-
-===Chinese===
-乔恩一直想插句话却插不上，这会儿趁威尔·康特转过身去对着窗户欣赏自己新身形的倒影，抓住了机会。
-
-「你不该把这些告诉我——你的警方侦查啦、部门的行动啦。这些情报不是应该保密吗？尤其不能对机器人透露！」
-
-「那当然！」威尔回答得轻飘飘的。「埃奇科姆队长（Captain Edgecombe）——他就是我那个部门的主管——是各种要挟手段的行家。我的任务就是把这么多警方的机密内情倒给你，让你不是加入我们部门，就是作为可能的告密者被一枪崩了。」他哈哈笑了起来，可一头雾水的乔恩却笑不出来。
-
-「说真的，乔恩，我们需要你，也用得上你。脑子转得快、手脚动得快的机器人可不好找。听说了你在那座仓库里耍的那几手之后，队长发誓说，我要是拉不来你入伙，就永远砍掉我的脑袋。你需要一份工作吗？工时长、工钱少——但保证绝不会无聊。」
-
-威尔的声音忽然严肃起来。「你救了我的命，乔恩——那帮贩白粉的要不是你，会把我扔在那堆沙子里，一直扔到地狱结冰。我想和你搭伙，我觉得我们能处得来。」那股轻快的调子又回到了他的嗓音里，「再说了，说不定哪天我还能救你一命呢——我最讨厌欠债。」
-
----
-
-===Original===
-The tech was finished, he snapped his tool box shut and left. Jon’s shoulder motor was repaired now, he sat up. When they shook hands this time it was a firm clasp. The kind you know will last awhile.
-
-===Chinese===
-技工干完了活，啪地合上工具箱走了。乔恩的肩部马达已修好，他坐了起来。这回他们再握手时，是一次结结实实的紧握。是那种你知道能持续一阵子的握手。
-
----
-
-===Original===
-Jon stayed in an empty cell that night. It was gigantic compared to the hotel and barrack rooms he was used to. He wished that he had his missing legs so he could take a little walk up and down the cell. He would have to wait until the morning. They were going to fix him up then before he started the new job.
-
-He had recorded his testimony earlier and the impossible events of the past day kept whirling around in his head. He would think about it some other time, right now all he wanted to do was let his overworked circuits cool down, if he only had something to read, to focus his attention on. Then, with a start, he remembered the booklet. Everything had moved so fast that the earlier incident with the truck driver had slipped his mind completely.
-
-He carefully worked it out from behind the generator shielding and opened the first page of *Robot Slaves in a World Economy*. A card slipped from between the pages and he read the short message on it.
-
-Please destroy this card after reading
-
-If you think there is truth in this book and would like to hear more, come to Room B, 107 George St. any Tuesday at 5 p.m.
-
-The card flared briefly and was gone. But he knew that it wasn’t only a perfect memory that would make him remember that message.
-
-===Chinese===
-那天晚上乔恩住在一间空牢房里。比起他住惯的旅馆和宿舍房间，这里简直大得惊人。他真希望自己那两条丢掉的腿还在，好在这牢房里来回遛上几圈。他只好等到明天早上。他们打算在新差事开始之前先把他修好。
-
-他先前已录完了口供，可这一天里那些匪夷所思的遭遇仍在脑子里团团打转。这些留待以后再想吧，眼下他只想让自己那些过劳的电路凉快凉快，要是手边有样东西读读、收收神就好了。忽然，他一个激灵，想起了那本小册子。一切发生得太快，早先和货车司机的那段插曲，已被他忘得一干二净。
-
-他小心翼翼地把它从发电机的隔热层后面取出来，翻开《世界经济中的机器人奴隶》的第一页。一张卡片从书页间滑落，他读了上面那段简短的文字。
-
-阅后请销毁此卡
-
-若你认为本书所言属实，并愿进一步了解，请于任意周二下午五点前往乔治街107号B室。
-
-那卡片腾起一缕火苗，转眼化为乌有。可他知道，让他记住这段话的，并不只是那过目不忘的记忆力而已。
-
 ## Toy Shop / 玩具店
 
 ===Original===
@@ -5133,3 +4321,815 @@ This was the only time that poker was mentioned or even remembered that night. B
 「这么一来，等到有朝一日投产的时候，他们也就把我们捧阔了。」年轻人带着几分世故地说。
 
 「我们全会发财的，孩子，」年长者说着，拍了拍他的肩膀。「信我的话，不出十年，这老世界你都要认不出来了。」
+
+## Down to Earth / 回到地球
+
+===Original===
+“Gino… Gino… help me! For God’s sake, do something!”
+
+The tiny voice scratched in Gino Lombardi’s earphone, weak against the background roar of solar interference. Gino lay flat in the lunar dust, half buried by the pumice-fine stuff, reaching far down into the cleft in the rock. Through the thick fabric of his suit he felt the edge crumbling and pulled hastily back. The dust and pieces of rock fell instantly, pulled down by the light lunar gravity and unimpeded by any trace of air. A fine mist of dust settled on Glazer’s helmet below, partially obscuring his tortured face.
+
+“Help me, Gino—get me out of here,” he said, stretching his arm up over his head.
+
+“No good—” Gino answered, putting as much of his weight onto the crumbling lip of rock as he dared, reaching far down. His hand was still a good yard short of the other’s groping glove. “I can’t reach you—and I’ve got nothing here I can let down for you to grab. I’m going back to the Bug.”
+
+===Chinese===
+“吉诺……吉诺……帮帮我！看在上帝份上，想点办法啊！”
+
+这细小的声音在吉诺·隆巴迪（Gino Lombardi）的耳机里刮擦作响，在太阳干扰那隆隆的背景噪音衬托下显得有气无力。吉诺平趴在月球的尘埃里，半个身子埋进那浮石般细腻的粉末中，把手尽可能深地探进岩石的裂缝。隔着厚厚的宇航服，他感觉到岩缘正在碎裂，赶紧缩了回来。尘土和碎石立刻坠落下去——被月球那微弱的重力一拉，又毫无空气阻滞。下面，一团细细的尘雾落在格雷泽（Glazer）的头盔上，半遮住他那张痛苦扭曲的脸。
+
+“帮帮我，吉诺——把我弄出去。”他说着，把胳膊举过头顶尽量向上伸。
+
+“不行——”吉诺答道，把尽可能多的体重压在那正在碎裂的岩缘上——只敢压那么多——又使劲往下探。他的手离对方那只乱抓的手套还差着足足一码。“我够不到你——我手头也没有什么能放下去给你抓住的东西。我回‘甲虫号’（the Bug）去。”
+
+===Original===
+“Don’t leave…” Glazer called, but his voice was cut off as Gino slid back from the crevice and scrambled to his feet. Their tiny helmet radios did not have enough power to send a signal through the rock; they were good only for line-of-sight communication.
+
+Gino ran as fast as he could, long gliding jumps one after the other back towards the Bug. It did look more like a bug here, a red beetle squatting on the lunar landscape, its four spidery support legs sunk into the dust. He cursed under his breath as he ran: what a hell of an ending for the first moon flight! A good blast off and a perfect orbit, the first two stages had dropped on time, the lunar orbit was right, the landing had been right—and ten minutes after they had walked out of the Bug Glazer had to fall into this crevice hidden under the powdery dust. To come all this way—through all the multiple hazards of space—then to fall into a hole.… There was just no justice.
+
+===Chinese===
+“别走……”格雷泽喊道，但他的声音随着吉诺从裂缝边滑开、挣扎着站起而戛然而止。他们头盔上那点小小的无线电功率不足以让信号穿透岩石，只够在视线可及的范围内通话。
+
+吉诺拼尽全力往回跑，一道接一道长长的滑翔式跳跃，朝着甲虫号奔去。在这里它确实更像一只甲虫，一只蹲伏在月球景观上的红甲虫，四条蛛丝般细长的支撑腿陷进尘埃里。他一边跑一边低声咒骂：头一次登月飞行竟落得这么个收场！漂亮的点火升空，完美的入轨，前两级按时脱落，月球轨道分毫不差，着陆也无懈可击——可他们走出甲虫号才十分钟，格雷泽就偏偏掉进了这道被粉末状尘土盖住的裂缝。千辛万苦来到这里——穿越了太空里那重重凶险——到头来却掉进一个洞里。……这世上简直没有天理。
+
+---
+
+===Original===
+At the base of the ship Gino flexed his legs and bounded high up towards the top section of the Bug, grabbing onto the bottom of the still open door of the cabin. He had planned his moves while he ran—the magnetometer would be his best bet. Pulling it from the rack he yanked at its long cable until it came free in his hand, then turned back without wasting a second. It was a long leap back to the surface—in Earth gravitational terms—but he ignored the apparent danger and jumped, sinking knee deep in the dust when he landed. The row of scuffled tracks stretched out towards the slash of the lunar crevice and he ran all the way, chest heaving in spite of the pure oxygen he was breathing. Throwing himself flat he skidded and wriggled like a snake, back to the crumbling lip.
+
+“Get ready, Glazer,” he shouted, his head ringing inside the helmet with the captive sound of his own voice. “Grab the cable.…”
+
+===Chinese===
+在飞船底部，吉诺屈膝一跃，高高弹向甲虫号的上半部，一把抓住舱门仍敞开着的底沿。他一边跑一边已经盘算好了动作——磁力仪是最管用的家伙。他从架子上拽下磁力仪，扯着长长的电缆直到它整个脱手落到掌心，然后一秒钟也不耽搁地转身往回赶。回到地面是一段很远的跳跃——以地球的重力标准而论——但他顾不上那看似危险的纵身一跃就跳了下去，落地时膝盖陷进了尘埃。一串凌乱的脚印一直延伸到那道月球裂缝跟前，他一路狂奔，尽管吸着纯氧，胸口仍剧烈起伏。他整个人扑倒在地，像条蛇似的又滑又扭，挪回到那正在碎裂的岩缘。
+
+“准备好了，格雷泽。”他喊道，自己的声音在头盔里无处消散，震得脑袋嗡嗡作响。“抓住电缆……”
+
+===Original===
+The crevice was empty. More of the soft rock had crumbled away and Glazer had fallen from sight.
+
+For a long time Major Gino Lombardi lay there, flashing his light into the seemingly bottomless slash in the satellite’s surface, calling on his radio with the power turned full on. His only answer was static, and gradually he became aware of the cold from the eternally chilled rocks that was seeping through the insulation of his suit. Glazer was gone, that was all there was to it.
+
+After this Gino did everything that he was supposed to do in a methodical, disinterested way. He took rock samples, dust samples, meter readings, placed the recording instruments exactly as he had been shown and fired the test shot in the drilled hole. Then he gathered the records from the instruments and when the next orbit of the Apollo spacecraft brought it overhead he turned on the cabin transmitter and sent up a call.
+
+“Come in Dan.… Colonel Danton Coye, can you hear me…?”
+
+“Loud and clear,” the speaker crackled. “Tell me you guys, how does it feel to be walking on the moon?”
+
+“Glazer is dead. I’m alone. I have all the data and photographs required. Permission requested to cut this stay shorter than planned. No need for a whole day down here.”
+
+For long seconds there was a crackling silence, then Dan’s voice came in, the same controlled, Texas drawl.
+
+“Roger, Gino—stand by for computer signal, I think we can meet in the next orbit.”
+
+===Chinese===
+裂缝空了。更多的松软岩石碎落下去，格雷泽已不见了踪影。
+
+吉诺·隆巴迪少校（Major Gino Lombardi）就那样趴了很久，手电光探进这颗卫星表面那道仿佛无底的裂口，无线电功率开到最大不停地呼叫。唯一的回答是一片静电杂音，渐渐地，他感觉到那永远冰冷的岩石所散发的寒意正透过宇航服的隔热层渗进来。格雷泽没了，事情就这么简单。
+
+这之后，吉诺以一种有条不紊、近乎麻木的冷漠，把该做的事一件件做完。他采集了岩石样品、尘土样品，记录了仪表读数，把记录仪器分毫不差地按教过的那样安放好，又在钻好的孔里放了那一炮作测试。然后他收好仪器的记录，等到阿波罗（Apollo）飞船的下一圈轨道把它带到头顶时，他打开舱内发射机，向上发出呼叫。
+
+“丹，听到请回答。……丹顿·科耶上校（Colonel Danton Coye），你听得到我吗……？”
+
+“响亮清楚。”扬声器噼啪作响。“跟我说说，伙计们，在月球上走路是什么感觉？”
+
+“格雷泽死了。只剩我一个人。所需的数据和照片我都有了。请求许可，把这次停留时间缩短，比原计划早些结束。用不着在这儿待上一整天。”
+
+是长长的几秒钟噼啪作响的静默，然后丹的声音传来，还是那种克制的、得克萨斯拉长调的口音。
+
+“收到，吉诺——等候计算机信号，我想咱们下一圈轨道就能会合。”
+
+---
+
+===Original===
+The moon takeoff went as smoothly as the rehearsals had gone in the mock-up on Earth, and Gino was too busy doing double duty to have time to think about what had happened. He was strapped in when the computer radio signal fired the engines that burned down into the lower portion of the Bug and lifted the upper half free, blasting it up towards the rendezvous in space with the orbiting mother ship. The joined sections of the Apollo came into sight and Gino realized he would pass in front of it, going too fast: he made the course corrections with a sensation of deepest depression. The computer had not allowed for the reduced mass of the lunar rocket with only one passenger aboard. After this, matching orbits was not too difficult and minutes later Gino was crawling through the entrance of the command module and sealing it behind him. Dan Coye stayed at the controls, not saying anything until the cabin pressure had stabilized and they could remove their helmets.
+
+“What happened down there, Gino?”
+
+“An accident—a crack in the lunar surface, covered lightly, sealed over by dust. Glazer just… fell into the thing. That’s all. I tried to get him out, I couldn’t reach him. I went to the Bug for some wire, but when I came back he had fallen deeper… it was.…”
+
+===Chinese===
+从月球起飞和地球上模拟舱里的演练一样顺利，吉诺忙着一个人干两个人的活，根本没工夫去想刚刚发生的事。他系好安全带，计算机无线电信号点燃了发动机，烧穿甲虫号的下半部，把上半截顶脱开来，把它轰然射向太空，去和轨道上的母船会合。阿波罗那几个对接在一起的舱段映入眼帘，吉诺意识到自己会从它前面冲过去——速度太快了：他怀着一种深重的沮丧心情修正了航向。计算机没有把这只月球火箭因只剩一名乘客而减轻的质量计算在内。这之后，匹配轨道就不算太难了，几分钟后吉诺正爬过指令舱的入口，把舱门在身后关严。丹·科耶守在操纵台前，一言不发，直到舱内气压稳定下来、他们可以摘下头盔。
+
+“下面出了什么事，吉诺？”
+
+“事故——月球表面上一道裂缝，盖得很薄，被尘土封住了。格雷泽就那么……掉了进去。就这么回事。我想把他弄出来，可我够不到他。我回甲虫号去找绳子，可等我回来他已经掉得更深了……实在是……”
+
+===Original===
+Gino had his face buried in his hands, and even he didn’t know if he was sobbing or just shaking with fatigue and strain.
+
+“I’ll tell you a secret, I’m not superstitious at all,” Dan said, reaching deep into a zippered pocket of his pressure suit. “Everybody thinks I am, which just goes to show you how wrong everybody can be. Now I got this mascot, because all pilots are supposed to have mascots, and it makes good copy for the reporters when things are dull.” He pulled the little black rubber doll from his pocket, made famous on millions of TV screens, and waved it at Gino. “Everybody knows I always tote my little good-luck mascot with me, but nobody knows just what kind of good luck it has. Now *you* will find out, Major Gino Lombardi, and be privileged to share my luck. In the first place this bitty doll is not rubber, which might have a deleterious effect on the contents, but is constructed of a neutral plastic.”
+
+In spite of himself, Gino looked up as Dan grabbed the doll’s head and screwed it back.
+
+“Notice the wrist motion as I decapitate my friend, within whose bosom rests the best luck in the world, the kind that can only be brought to you by sour mash one-hundred and fifty proof bourbon. Have a slug.” He reached across and handed the doll to Gino.
+
+“Thanks, Dan.” He raised the thing and squeezed, swallowing twice. He handed it back.
+
+“Here’s to a good pilot and a good joe, Eddie Glazer,” Dan Coye said raising the flask, suddenly serious. “He wanted to get to the moon and he did. It belongs to him now, all of it, by right of occupation.” He squeezed the doll dry and methodically screwed the head back on and replaced it in his pocket. “Now let’s see what we can do about contacting control, putting them in the picture, and start cutting an orbit back towards Earth.”
+
+===Chinese===
+吉诺把脸埋进双手，连他自己也分不清究竟是在抽泣，还是仅仅因为疲惫和紧张而发抖。
+
+“告诉你一个秘密，我这个人一点儿也不迷信。”丹说着，把手伸进宇航服一个带拉链的口袋深处。“人人都以为我迷信，这恰好说明大伙儿能错得多离谱。我随身带着这个吉祥物，因为所有飞行员都该有个吉祥物，再说事情平淡的时候，这也好给记者们留点谈资。”他从口袋里掏出那个黑色的小橡胶娃娃——它在千百万台电视屏幕上早已出了名——冲着吉诺晃了晃。“人人都知道我总把这件小小的幸运吉祥物带在身边，可谁也不知道它装的是哪一种好运。现在 *你* 要见识见识了，吉诺·隆巴迪少校，还有幸分享我的好运。首先，这个小不点儿娃娃不是橡胶做的——橡胶对里面的东西可能有不良影响——而是用一种中性塑料做的。”
+
+吉诺不由自主地抬起头，只见丹捏住娃娃的脑袋，把它拧了回去。
+
+“注意我手腕的动作，我把这位朋友‘斩首’了，它的胸膛里盛着全世界最好的运气——那种只有靠一百五十度的酸麦芽波旁威士忌才能带给你的运气。来一口。”他探过身，把娃娃递给吉诺。
+
+“谢了，丹。”他举起那玩意儿，一捏，咽了两口，又递了回去。
+
+“为一位出色的飞行员、一个好人——埃迪·格雷泽（Eddie Glazer）干杯。”丹·科耶举起酒壶，突然严肃起来。“他想到月球上来，他做到了。现在月球属于他了，全部都属于他，凭的是占据的权利。”他把娃娃里的酒挤干，有条不紊地把头拧回去，放回口袋。“现在咱们看看怎么联系地面指挥，把情况告诉他们，开始切入一条返回地球的轨道。”
+
+---
+
+===Original===
+Gino turned the radio on but did not send out the call yet. While they had talked their orbit had carried them around to the other side of the moon and its bulk successfully blocked any radio communication with Earth. They hurtled their measured arc through the darkness and watched another sunrise over the sharp lunar peaks: then the great globe of the Earth swung into sight again. North America was clearly visible and there was no need to use repeater stations. Gino beamed the signal at Cape Canaveral and waited the two and a half seconds for his signal to be received and for the answer to come back the 480,000 miles from Earth. The seconds stretched on and on, and with a growing feeling of fear he watched the hand track slowly around the clock face.
+
+“They don’t answer.…
+
+“Interference, sunspots… try them again,” Dan said in a suddenly strained voice.
+
+The control at Canaveral did not answer the next message, nor was there any response when they tried the emergency frequencies. They picked up some aircraft chatter on the higher frequencies, but no one noticed them or paid any attention to their repeated calls. They looked at the blue sphere of Earth, with horror now, and only after an hour of sweating strain would they admit that, for some unimaginable reason, they were cut off from all radio contact with it.
+
+===Chinese===
+吉诺打开无线电，却还没有发出呼叫。他们说话的当口，轨道已把他们带到了月球的另一面，月球庞大的身躯把一切与地球的无线电通讯都挡得严严实实。他们在黑暗中划着那段丈量过的弧线飞驰，看着月球那尖削的山峰上又升起一轮太阳：接着，地球那巨大的球体又晃进了视野。北美大陆清晰可见，用不着借助中继站。吉诺把信号对准卡纳维拉尔角（Cape Canaveral），等着那两秒半——等他的信号被收到、再等着答复从四十八万英里外的地球传回来。秒针越走越长，他怀着越来越强烈的恐惧，看着指针在表盘上慢慢挪动。
+
+“他们不回答……”
+
+“干扰，太阳黑子……再试一次。”丹说，声音陡然紧绷起来。
+
+卡纳维拉尔角对下一条信息没有回答，他们改试紧急频率也毫无反应。他们在较高的频率上收听到一些飞机的通话，但没有人注意到他们，也没人理会他们一遍又一遍的呼叫。他们望着地球那颗蓝色的球体，此刻心里只剩恐惧，足足煎熬了一个钟头之后，他们才肯承认：出于某种难以想象的原因，他们与地球的一切无线电联系都已被切断。
+
+===Original===
+“Whatever happened, happened during our last orbit around the moon. I was in contact with them while you were matching orbits,” Dan said, tapping the dial of the ammeter on the radio. “There couldn’t be anything wrong…?”
+
+“Not at this end,” Gino said grimly. “But something has happened down there.”
+
+“Could it be… a war?”
+
+“It might be. But with *whom* and why? There’s nothing unusual on the emergency frequencies and I don’t think.…
+
+“*Look!*” Dan shouted hoarsely, “The lights—where are the lights?”
+
+In their last orbit the twinkling lights of the American cities had been seen clearly through their telescope. The entire continent was now black.
+
+“Wait, see South America—the cities are lit up there, Gino. What could possibly have happened at home while we were in that orbit?”
+
+“There’s only one way to find out. We’re going back. With or without any help from ground control.”
+
+They disconnected the lunar Bug and strapped into their acceleration couches in the command module while they fed data to the computer. Following its instructions they jockeyed the Apollo into the correct attitude for firing. Once more they orbited the airless satellite and at the correct instant the computer triggered the engines in the attached service module. They were heading home.
+
+With all the negative factors taken into consideration, it was not that bad a landing. They hit the right continent and were only a few degrees off in latitude, though they entered the atmosphere earlier than they liked. Without ground control of any kind it was an almost miraculously good landing.
+
+===Chinese===
+“不管出了什么事，都发生在咱们绕月球的上一圈轨道里。你匹配轨道那会儿，我还在跟他们联络呢。”丹说着，敲了敲无线电上安培计的表盘。“总不至于出了什么问题吧……？”
+
+“我这头没问题。”吉诺沉声道。“可下面那边出事了。”
+
+“会不会是……战争？”
+
+“有可能。可跟 *谁* 打，又为什么？紧急频率上没有什么异常，我也不认为……”
+
+“*看！*”丹声音嘶哑地喊道，“灯光——灯光哪儿去了？”
+
+上一圈轨道里，他们曾透过望远镜清清楚楚地看见美国城市那点点闪烁的灯光。如今整个大陆一片漆黑。
+
+“等等，看南美洲——那边的城市是亮着的，吉诺。咱们在那圈轨道里的时候，国内究竟可能出了什么事？”
+
+“只有一个办法能弄清楚。我们回去。不管地面指挥帮不帮忙。”
+
+他们抛掉月球上的甲虫号，在指令舱里坐进加速座椅系好安全带，一边把数据输入计算机。依照计算机的指令，他们把阿波罗调整到点火的正确姿态。他们再度绕着这颗没有空气的卫星飞行，在正确的瞬间，计算机点燃了相连服务模块里的发动机。他们踏上了回家的路。
+
+把所有不利因素都算进去，这着陆还算不坏。他们落在了正确的大陆上，纬度只偏了几度，尽管比他们所希望的更早闯入了大气层。在没有任何地面指挥的情况下，这几乎算得上一场奇迹般漂亮的着陆。
+
+---
+
+===Original===
+As the capsule screamed down through the thickening air its immense velocity was slowed and the airspeed began to indicate a reasonable figure. Far below, the ground was visible through rents in the cloud cover.
+
+“Late afternoon,” Gino said. “It will be dark soon after we hit the ground.”
+
+“At least it will still be light. We could have been landing in Peking at midnight, so let’s hear no complaints. Stand by to let go the parachutes.”
+
+The capsule jumped twice as the immense chutes boomed open. They opened their faceplates, safely back in the sea of air once more.
+
+“Wonder what kind of reception we’ll get?” Dan asked, rubbing the bristle on his big jaw.
+
+With the sharp crack of split metal a row of holes appeared in the upper quadrant of the capsule: air whistled in, equalizing their lower pressure.
+
+“Look!” Gino shouted, pointing at the dark shape that hurtled by outside. It was egg-shaped and stub-winged, black against the afternoon sun. Then it twisted over in a climbing turn and for a long moment its silver skin was visible to them as it arched over and came diving down. Back it came, growing instantly larger, red flames twinkling in its wing roots.
+
+===Chinese===
+飞船在越来越稠密的空气中呼啸而下，巨大的速度被削减，空速表开始指向一个合理的数字。远远的下方，透过云层的裂隙可以看见地面。
+
+“傍晚了。”吉诺说。“我们一落地，天很快就会黑。”
+
+“至少还有亮光。我们本可能在半夜降落到北京的，所以别抱怨了。准备抛减速伞。”
+
+巨大的降落伞砰然张开，飞船颠了两下。他们打开面罩，又一次安全地回到了空气的海洋里。
+
+“不知咱们会受到什么样的迎接？”丹问，搓了搓自己大下巴上的胡茬。
+
+伴随着金属迸裂的清脆声响，飞船上半部出现了一排弹孔：空气呼啸着灌进来，平衡了舱内较低的气压。
+
+“看！”吉诺喊道，指着外面一掠而过的黑色身影。它是蛋形的，长着短粗的机翼，在午后的阳光下呈黑色。接着它翻转拉升，在空中划出一道弧线俯冲而下，有那么长长的一瞬，他们能看清它银色的蒙皮。它又折了回来，瞬间变大，翼根处闪烁着红色的火焰。
+
+===Original===
+Grey haze cut off the sunlight as they fell into a cloud. Both men looked at each other: neither wanted to speak first.
+
+“A jet,” Gino finally said. “I never saw that type before.”
+
+“Neither did I—but there was something familiar—Look, you saw the wings didn’t you? You saw…?”
+
+“If you mean did I see black crosses on the wings, yes I did, but I’m not going to admit it! Or I wouldn’t if it wasn’t for those new air-conditioning outlets that were just installed in our hull. Do you have any idea what it means?”
+
+“None. But I don’t think we’ll be too long finding out. Get ready for the landing—just two thousand feet to go.”
+
+===Chinese===
+灰蒙蒙的雾气遮断了阳光，他们坠入了一片云层。两人对视了一眼：谁也不想先开口。
+
+“一架喷气机。”吉诺终于开口。“我从没见过那种型号。”
+
+“我也没见过——可有点眼熟——喂，你看见机翼了吧？你看见……？”
+
+“你要是问我有没有看见机翼上的黑十字，我看见了，可我不想承认！要不是咱们舱壳上新装了这几个空调出风口，我才不认呢。你知道这意味着什么吗？”
+
+“一无所知。不过我想咱们很快就会弄明白的。准备着陆——还剩两千英尺。”
+
+---
+
+===Original===
+The jet did not reappear. They tightened their safety harness and braced themselves for the impact. It was a bumping crash and the capsule tilted up on its side, jarring them with vibration.
+
+“Parachute jettisons,” Dan Coye ordered, “We’re being dragged.”
+
+Gino had hit the triggers even as Dan spoke. The lurching stopped and the capsule slowly righted itself.
+
+“Fresh air,” Dan said and blew the charges on the port. It sprang away and thudded to the ground. As they disconnected the multiple wires and clasps of their suits hot, dry air poured in through the opening, bringing with it the dusty odor of the desert.
+
+Dan raised his head and sniffed. “Smells like home. Let’s get out of this tin box.”
+
+===Chinese===
+那架喷气机没有再出现。他们收紧安全带，绷紧身子准备承受撞击。这是一次颠簸的坠落，飞船侧着翻了过来，震得他们浑身发颤。
+
+“抛掉降落伞。”丹·科耶下令，“我们被拖着走了。”
+
+吉诺在丹话音未落时就按下了按钮。颠簸停止了，飞船慢慢正了过来。
+
+“来点新鲜空气。”丹说着，引爆了舱门上的炸药。舱门弹开，砰地落在地上。他们解开宇航服上繁多的导线和卡扣，灼热干燥的空气从开口处涌了进来，带来沙漠那种尘土的气息。
+
+丹仰起头嗅了嗅。“闻着像家乡。咱们从这铁皮罐头里出去吧。”
+
+===Original===
+Colonel Danton Coye went first, as befitted the commander of the First American Earth-Moon Expedition. Major Gino Lombardi followed. They stood side by side silently, with the late afternoon sun glinting on their silver suits. Around them, to the limits of vision, stretched the thin tangle of greyish desert shrub, mesquite, cactus. Nothing broke the silence nor was there any motion other than that caused by the breeze that was carrying away the cloud of dust stirred up by their landing.
+
+“Smells good, smells like Texas,” Dan said, sniffing.
+
+“Smells awful, just makes me thirsty. But… Dan… what happened? First the radio contact, then that jet.…
+
+“Look, our answer is coming from over there,” the big officer said, pointing at a moving column of dust rolling in from the horizon. “No point in guessing, because we are going to find out in five minutes.”
+
+It was less than that. A large, sand-colored half-track roared up, followed by two armored cars. They braked to a halt in the immense cloud of their own dust. The half-track’s door slammed open and a goggled man climbed down, brushing dirt from his tight black uniform.
+
+“*Hande hoch!*” he ordered, waving their attention to the leveled guns on the armored cars. “Hands up and keep them that way. You are my prisoners.”
+
+They slowly raised their arms as though hypnotized, taking in every detail of his uniform. The silver lightning bolts on the lapels, the high, peaked cap—the predatory eagle clasping a swastika.
+
+“You’re—you’re a *German*!” Gino Lombardi gasped.
+
+===Chinese===
+丹顿·科耶上校率先出去——这符合他美国首次登月远征队指挥官的身份。吉诺·隆巴迪少校紧随其后。他们并肩默默站着，午后的阳光在他们银色的宇航服上闪闪发亮。在他们周围，一直到视线的尽头，铺展着稀疏杂乱的灰蒙蒙的灌木、牧豆树和仙人掌。没有任何声响打破寂静，也没有任何动静，只有那阵把他们着陆扬起的尘云渐渐吹散的微风。
+
+“闻着不错，闻着像得克萨斯。”丹嗅着说。
+
+“难闻死了，只叫我口渴。可是……丹……到底出了什么事？先是无线电联络，再是那架喷气机……”
+
+“瞧，咱们的答案从那边过来了。”这位高大的军官说着，指向一柱从地平线上滚滚而来的扬尘。“猜也没用，因为五分钟之内咱们就能弄明白。”
+
+连五分钟都不到。一辆硕大的沙黄色半履带车轰鸣着驶来，后面跟着两辆装甲车。它们在自家掀起的那片巨大的尘雾中刹住。半履带车的门砰地推开，一个戴着风镜的人爬下来，掸去紧身黑制服上的尘土。
+
+“*Hande hoch*！”他下令，引他们去看装甲车上平端过来的枪口。“把手举起来，保持不动。你们是我的俘虏。”
+
+他们像被催眠了似地慢慢举起双臂，打量着他制服上的每一个细节。衣领上银色的闪电标志，高高的船形帽——还有那只利爪紧攥着卐字的猛禽。
+
+“你——你是个 *德国人*！”吉诺·隆巴迪倒抽一口气。
+
+===Original===
+“Very observant,” the officer observed humorlessly. “I am Hauptmann Langenscheidt. You are my prisoners. You will obey my orders. Get into the *kraftwagen*.”
+
+“Now just one minute,” Dan protested. “I’m Col. Coye, U.S.A.F. and I would like to know what is going on here.…
+
+“Get in,” the officer ordered. He did not change his tone of voice, but he did pull his long-barreled Luger from its holster and leveled it at them.
+
+“Come on,” Gino said, putting his hand on Dan’s tense shoulder. “You outrank him, but he got there fustest with the mostest.”
+
+They climbed into the open back of the half-track and the captain sat down facing them. Two silent soldiers with leveled machine-pistols sat behind their backs. The tracks clanked and they surged forward: stifling dust rose up around them.
+
+===Chinese===
+“观察力倒挺强。”那军官毫无幽默感地评论道。“我是朗根沙伊特上尉（Hauptmann Langenscheidt）。你们是我的俘虏。要服从我的命令。到 *kraftwagen*（卡车）上去。”
+
+“等一下。”丹抗议道。“我是科耶上校，美国空军（U.S.A.F.）的，我想知道这儿到底出了什么事……”
+
+“上去。”那军官下令。他语气没变，却从枪套里拔出那把长枪管的鲁格手枪，平端着对准了他们。
+
+“走吧。”吉诺把手放在丹紧绷的肩膀上。“你军衔比他高，可人家枪杆子先到、人多势众。”
+
+他们爬进半履带车敞开的后厢，那上尉在他们对面坐下。两个沉默的士兵端着冲锋枪坐在他们背后。履带哐当一响，车子猛地前冲：呛人的尘土在四周腾起。
+
+---
+
+===Original===
+Gino Lombardi had trouble accepting the reality of this. The moon flight, the landing, even Glazer’s death he could accept, they were things that could be understood. But this…? He looked at his watch, at the number tve in the calendar opening.
+
+“Just one question, Langenscheidt,” he shouted above the roar of the engine. “Is today the twelfth of September?”
+
+His only answer was a stiff nod.
+
+“And the year—of course it is—1971?”
+
+“Yes, of course. No more questions. You will talk to the *Oberst*, not to me.”
+
+===Chinese===
+吉诺·隆巴迪很难接受眼前这件事的真实性。月球飞行、着陆、甚至格雷泽的死他都能接受，这些都是可以理解的事。可眼前这个……？他看了看手表，看着日历窗口里那个数字十二。
+
+“就问一个问题，朗根沙伊特。”他在引擎的轰鸣之上喊道。“今天是九月十二号吗？”
+
+对方唯一的回答是生硬地点了点头。
+
+“那年份——当然是——1971 年？”
+
+“是的，当然。不许再问了。你们要对话的是 *Oberst*（上校），不是我。”
+
+===Original===
+They were silent after that, trying to keep the dust out of their eyes. A few minutes later they pulled aside and stopped while the long, heavy form of a tank transporter rumbled by them, going in the opposite direction. Evidently the Germans wanted the capsule as well as the men who had arrived in it. When the long vehicle had passed the half-track ground forward again. It was growing dark when the shapes of two large tanks loomed up ahead, cannons following them as they bounced down the rutted track. Behind these sentries was a car park of other vehicles, tents and the ruddy glow of gasoline fires burning in buckets of sand. The half-track stopped before the largest tent and at gunpoint the two astronauts were pushed through the entrance.
+
+An officer, his back turned to them, sat writing at a field desk. He finished his work while they stood there, then folded some papers and put them into a case. He turned around, a lean man with burning eyes that he kept fastened on his prisoners while the captain made a report in rapid German.
+
+“That is most interesting, Langenscheidt, but we must not keep our guests standing. Have the orderly bring some chairs. Gentlemen permit me to introduce myself. I am Colonel Schneider, commander of the 109th Panzer division that you have been kind enough to visit. Cigarette?”
+
+The colonel’s smile just touched the corners of his mouth, then instantly vanished. He handed over a flat package of Player’s cigarettes to Gino, who automatically took them. As he shook one out he saw that they were made in England—but the label was printed in German.
+
+===Chinese===
+此后他们沉默下来，尽力不让尘土迷了眼。几分钟后，车子让到一旁停下，一辆又长又重的坦克运输车轰隆隆地从他们旁边朝相反方向驶过。显然，德国人既要那两个乘员，也要他们乘来的飞船。等这辆长车驶过，半履带车又嘎吱嘎吱地向前磨去。天色渐暗时，前方耸起两辆大型坦克的轮廓，它们在坑坑洼洼的路上颠簸前行，炮管随着车身一晃一晃地跟着它们。在这些哨兵身后，是一片停着其他车辆的空地、一顶顶帐篷，以及一桶桶沙子里燃烧着的汽油所发出的红光。半履带车在最大的那顶帐篷前停下，两名宇航员在枪口的押送下被推了进去。
+
+一位背对着他们的军官正坐在行军桌前写东西。他们站在那儿等他写完，然后他把几张纸折好放进一个公文包。他转过身来，是个瘦削的人，一双灼灼的眼睛始终盯着他的俘虏，听上尉用飞快的德语作报告。
+
+“这可真有意思，朗根沙伊特，不过咱们不能让客人一直站着。叫勤务兵搬几把椅子来。两位先生，容我自我介绍。我是施奈德上校（Colonel Schneider），承蒙光临的第 109 装甲师（109th Panzer division）的指挥官。来支烟？”
+
+上校的微笑只不过在嘴角轻轻一触，随即消失了。他把一扁盒“玩家牌”香烟递给吉诺，吉诺下意识地接了过来。他抖出一支，才发现这是英国制造的——可标签却是德文印刷的。
+
+===Original===
+“And I’m sure you would like a drink of whisky,” Schneider said, flashing the artificial smile again. He placed a bottle of “Ould Highlander” on the table before them, close enough for Gino to read the label. There was a picture of the highlander himself, complete with bagpipes and kilt, but he was saying *Ich hätte gern etwas zu trinken **Whiskey**!*
+
+The orderly pushed a chair against the back of Gino’s legs and he collapsed gratefully into it. He sipped from the glass when it was handed to him—it was good scotch whisky. He drained it in a single swallow.
+
+===Chinese===
+“我肯定二位想来杯威士忌。”施奈德说着，又闪过那个做作的微笑。他把一瓶“老高地人”（Ould Highlander）放在他们面前的桌上，近得足够吉诺看清标签。标签上有那位高地人本人的画像，风笛和苏格兰裙一应俱全，可他嘴里说的是 *Ich hätte gern etwas zu trinken——**Whiskey**！*（我想来点喝的——威士忌！）
+
+勤务兵把一把椅子顶到吉诺的腿弯后，他感激地瘫坐下去。酒杯递过来时他抿了一口——是上好的苏格兰威士忌。他一口干了。
+
+---
+
+===Original===
+The orderly went out and the commanding officer settled back into his camp chair, also holding a large drink. The only reminder of their captivity was the silent form of the captain near the entrance, his hand resting on his holstered gun.
+
+“A most interesting vehicle that you gentlemen arrived in. Our technical experts will of course examine it, but there is a question—”
+
+“I am Colonel Danton Coye, United States Air Force, serial number.…
+
+“Please, colonel,” Schneider interrupted. “We can dispense with the formalities.…
+
+“Major Giovanni Lombardi, United States Air Force,” Gino broke in, then added his serial number. The German colonel flickered his smile again and sipped from his drink.
+
+“Do not take me for a fool,” he said suddenly, and for the first time the cold authority in his voice matched his grim appearance. “You will talk for the Gestapo, so you might just as well talk to me. And enough of your childish games. I know there is no American Air Force, just your Army Air Corps that has provided such fine targets for our fliers. Now—what were you doing in that device?”
+
+===Chinese===
+勤务兵出去了，指挥官往行军椅里一靠，手里也端着一大杯酒。唯一提醒他们身为阶下囚的，是入口附近那上尉沉默的身影，他的一只手搭在枪套上。
+
+“二位乘坐而来的那辆车，可真是有意思。我们的技术专家当然会加以检查，不过有个问题——”
+
+“我是丹顿·科耶上校，美国空军，军衔编号……”
+
+“上校，请吧。”施奈德打断他。“客套就免了……”
+
+“乔瓦尼·隆巴迪少校（Giovanni Lombardi），美国空军。”吉诺插进来，报了自己的军衔编号。这位德国上校又闪了一下微笑，啜了一口酒。
+
+“别把我当傻子。”他突然说道，语气里头一次透出与他那冷峻外表相称的冰冷威严。“你们终究要向盖世太保交代的，所以不如就直接跟我说。也别再玩这种孩子气的把戏了。我知道根本没有什么美国空军，只有你们的陆军航空队——那可是给我们飞行员提供了不少好靶子的。说吧——你们坐在那个玩意儿里，在干什么？”
+
+===Original===
+“That is none of your business, Colonel,” Dan snapped back in the same tones. “What I would like to know is, just what are German tanks doing in Texas?”
+
+A roar of gunfire cut through his words, sounding not too far away. There were two heavy explosions and distant flames lit up the entrance to the tent. Captain Langenscheidt pulled his gun and rushed out of the tent while the others leaped to their feet. There was a muffled cry outside and a man stepped in, pointing a bulky, strange looking pistol at them. He was dressed in stained khaki and his hands and face were painted black.
+
+“*Verdamm*…” the colonel gasped and reached for his own gun: the newcomer’s pistol jumped twice and emitted two sighing sounds. The panzer officer clutched his stomach and doubled up on the floor.
+
+“Don’t just stand there gaping, boys,” the intruder said, “get moving before anyone else wanders in here.” He led the way from the tent and they followed.
+
+===Chinese===
+“这不关你的事，上校。”丹用同样的腔调顶了回去。“我倒想知道，德国人的坦克在得克萨斯干什么？”
+
+一阵炮火的轰鸣打断了他的话，听上去并不太远。又是两声沉重的爆炸，远处的火光把帐篷入口照得通亮。朗根沙伊特上尉拔出枪冲出帐篷，其他人也一跃而起。外面传来一声闷哼，一个人走了进来，用一支笨重、模样古怪的手枪指着他们。他穿着沾满污渍的卡其布，双手和脸都涂成了黑色。
+
+“*Verdamm*（该死）……”上校倒抽一口气，伸手去摸自己的枪：来人手中的枪跳了两下，发出两声轻叹似的声响。这位装甲师军官捂住肚子，在地板上蜷成一团。
+
+“别傻站着发愣了，小子们。”闯入者说，“趁还没人再闯进来，快走。”他带头走出帐篷，两人跟了上去。
+
+===Original===
+They slipped behind a row of parked trucks and crouched there while a squad of scuttle-helmeted soldiers ran by them towards the hammering guns. A cannon began firing and the flames started to die down. Their guide leaned back and whispered.
+
+“That’s just a diversion—just six guys and a lot of noise—though they did get one of the fuel trucks. These krautheads are going to find it out pretty quickly and start heading back here on the double. So let’s make tracks—*now*!”
+
+===Chinese===
+他们溜到一排停着的卡车后面蹲下，一队戴着钢盔的士兵从他们身旁跑向那阵猛烈开火的炮位。一门炮开始还击，火光渐渐小了下去。领路人侧过身低声说：
+
+“那只是个佯攻——就六个人，弄出老大动静——不过他们确实干掉了一辆油车。这帮德国佬很快就会发觉，立马加倍往回赶。所以咱们赶紧撤——*马上*！”
+
+---
+
+===Original===
+He slipped from behind the trucks and the three of them ran into the darkness of the desert. After a few yards the astronauts were staggering, but they kept on until they almost fell into an arroyo where the black shape of a jeep was sitting. The motor started as they hauled themselves into it and, without lights, it ground up out of the arroyo and bumped through the brush.
+
+“You’re lucky I saw you come down,” their guide said from the front seat. “I’m Lieutenant Reeves.”
+
+“Colonel Coye—and this is Major Lombardi. We owe you a lot of thanks, lieutenant. When those Germans grabbed us, we found it almost impossible to believe. Where did they come from?”
+
+“Breakthrough, just yesterday from the lines around Corpus. I been slipping along behind this division with my patrol, keeping San Antone posted on their movements. That’s how come I saw your ship, or whatever it is, dropping right down in front of their scouts. Stars and stripes all over it. I tried to reach you first, but had to turn back before their scout cars spotted me. But it worked out. We grabbed the tank carrier as soon as it got dark and two of my walking wounded are riding it back to Cotulla where we got some armor and transport. I set the rest of the boys to pull that diversion and you know the results. You Air Corps jockeys ought to watch which way the wind is blowing or something, or you’ll have all your fancy new gadgets falling into enemy hands.”
+
+===Chinese===
+他从卡车后面闪出去，三个人跑进了沙漠的黑暗里。跑了几码远，两名宇航员就踉跄起来，但他们硬撑着，直到几乎摔进一条旱谷——谷里停着一辆吉普车的黑色身影。他们爬上去时引擎发动了，吉普车没开车灯，嘎吱嘎吱地爬出旱谷，在灌木丛里一路颠簸。
+
+“你们运气好，我看见你们落下来了。”领路人从前座说。“我是里夫斯中尉（Lieutenant Reeves）。”
+
+“科耶上校——这是隆巴迪少校。中尉，我们欠你一份大情。那些德国人抓住我们的时候，我们简直不敢相信。他们是从哪儿来的？”
+
+“突破防线，就昨天，从科珀斯（Corpus）一带的战线突过来的。我带着我的巡逻队一直跟在这支师后面溜，把他们的动向报告给圣安东尼奥（San Antone）。我就是这样看见你们的飞船——或者说不管那是什么东西——正好落在他们侦察兵面前的。上头星条旗画得满满的。我本想先赶到你们那儿，可没等他们的侦察车发现我，我就不得不折回来了。不过结果是好的。天一黑我们就截下了那辆坦克运输车，我两个能走的伤兵正把它开回科图拉（Cotulla），我们在那儿有些装甲车和运输车。我安排其余的小伙子去搞那场佯攻，结果你们也看到了。你们这些航空队的骑士们真该看看风往哪边吹，不然你们那些花哨的新玩意儿全会落到敌人手里。”
+
+===Original===
+“You said the Germans broke out of Corpus—Corpus Christi?” Dan asked. “What are they doing there—how long have they been there—or where did they come from in the first place?”
+
+“You flyboys must sure be stationed in some hideaway spot,” Reeves said, grunting as the jeep bounded over a ditch. “The landings on the Texas side of the Gulf were made over a month ago. We been holding them, but just barely. Now they’re breaking out and we’re managing to stay ahead of them.” He stopped and thought for a moment. “Maybe I better not talk to you boys too much until we know just what you were doing there in the first place. Sit tight and we’ll have you out of here inside of two hours.”
+
+===Chinese===
+“你说德国人从科珀斯突围——科珀斯克里斯蒂（Corpus Christi）？”丹问，“他们在那儿干什么——他们在那儿多久了——还是说他们一开始究竟是从哪儿来的？”
+
+“你们这些飞行员准是被驻在什么与世隔绝的角落了。”里夫斯说，吉普车蹦过一条沟渠时他闷哼了一声。“他们在海湾得州一侧的登陆是一个多月前的事了。我们一直在顶住他们，但也只是勉强。现在他们突围了，我们勉强赶在他们前头。”他顿了顿，想了一会儿。“在弄清楚你们两位一开始在那儿到底干什么之前，我也许最好别跟你们小子说太多。坐稳了，两个钟头之内就把你们弄出去。”
+
+---
+
+===Original===
+The other jeep joined them soon after they hit a farm road and the lieutenant murmured into the field radio it carried. Then the two cars sped north, past a number of tank traps and gun emplacements and finally into the small town of Cotulla, straddling the highway south of San Antonio. They were led into the back of the local supermarket where a command post had been set up. There was a lot of brass and armed guards about, and a heavy-jawed one star general behind the desk. The atmosphere and the stares were reminiscent in many ways of the German colonel’s tent.
+
+“Who are you two, what are you doing here—and what is that *thing* you rode down in?” the general asked in a no-nonsense voice.
+
+Dan had a lot of questions he wanted to ask first, but he knew better than to argue with a general. He told about the moon flight, the loss of communication, and their return. Throughout the general looked at him steadily, nor did he change his expression. He did not say a word until Dan was finished. Then he spoke.
+
+“Gentlemen, I don’t know what to make of all your talk of rockets, moon-shots, Russian sputniks or the rest. Either you are both mad or I am, though I admit you have an impressive piece of hardware out on that tank carrier. I doubt if the Russians have time or resources now for rocketry, since they are slowly being pulverized and pushed back across Siberia. Every other country in Europe has fallen to the Nazis and they have brought their war to this hemisphere, have established bases in Central America, occupied Florida and made more landings along the Gulf coast. I can’t pretend to understand what is happening here so I’m sending you off to the national capitol in Denver in the morning.”
+
+===Chinese===
+他们一驶上一条农场的路，另一辆吉普就赶上来会合，中尉对着车载野战无线电咕哝了几句。随后两辆车向北疾驰，越过一道道反坦克壕和炮兵阵地，最后开进圣安东尼奥以南、横跨公路的那个小镇科图拉。他们被领进当地一家超市的后屋，那里设了一个指挥所。四周有不少高级军官和荷枪的卫兵，桌子后面坐着一位下颌宽厚的一星将军。那种气氛和注视的目光，在许多方面都让人想起那位德国上校的帐篷。
+
+“你们两个是谁，在这儿干什么——还有你们坐着落下来的那个 *玩意儿* 是什么东西？”将军用一种不容废话的口吻问。
+
+丹有一肚子问题想先问，但他很清楚跟将军顶嘴没好处。他讲了月球飞行、通讯中断和他们返回的经过。自始至终将军目不转睛地盯着他，神情也没变过。丹说完之前他一个字也没说。然后他开口了。
+
+“两位先生，我不知道该怎么理解你们满嘴的火箭、登月、俄国卫星之类的东西。要么你们俩疯了，要么我疯了，尽管我承认你们那辆运输车外面的那件玩意儿确实了不起。我怀疑俄国人现在还有没有功夫和资源搞火箭，因为他们正被慢慢碾碎，一路被赶回西伯利亚。欧洲其他国家都落到了纳粹手里，他们把战争带到了我们这个半球，在中美洲建立了基地，占领了佛罗里达，又沿着墨西哥湾海岸发起了更多登陆。我假装不明白这儿到底出了什么事，所以我明天一早就把你们送到丹佛（Denver）的国家首都去。”
+
+---
+
+===Original===
+In the plane next day, somewhere over the high peaks of the Rockies, they pieced together part of the puzzle. Lieutenant Reeves rode with them, ostensibly as a guide, but his pistol was handy and the holster flap loose.
+
+“It’s the same date and the same world that we left,” Gino explained, “but some things are *different*. Too many things. It’s all the same up to a point, then changes radically. Reeves, didn’t you tell me that President Roosevelt died during his first term?”
+
+“Pneumonia, he never was too strong, died before he had finished a year in office. He had a lot of wild-sounding schemes but they didn’t help. Vice-president Garner took over, but it didn’t seem the same when John Nance said it as when Roosevelt had said it. Lots of fights, trouble in congress, depression got worse, and things didn’t start getting better until about ’36 when Landon was elected. There were still a lot of people out of work, but with the war starting in Europe they were buying lots of things from us, food, machines, even guns.”
+
+“Britain and the allies, you mean?”
+
+“I mean everybody, Germans too, though that made a lot of people here mad. But the policy was no-foreign-entanglements and do business with anyone who’s willing to pay. It wasn’t until the invasion of Britain that people began to realize that the Nazis weren’t the best customers in the world, but by then it was too late.”
+
+===Chinese===
+第二天在飞机上，在落基山脉那些高耸的峰峦上空的某处，他们把谜题的一部分拼凑了起来。里夫斯中尉和他们同行，名义上是向导，但他的手枪就在手边，枪套的扣盖也没扣。
+
+“日期没错，世界也没错，就是我们离开时的那个。”吉诺解释道，“可有些东西 *不一样*。太多了。一切都一样，直到某一点，然后发生根本性的改变。里夫斯，你不是跟我说过，罗斯福总统（President Roosevelt）在第一个任期内就去世了吗？”
+
+“肺炎，他身子骨一直不算结实，上任不到一年就死了。他有一大堆听起来挺离谱的计划，可没什么用。副总统加纳（Garner）接了任，可同样的话由约翰·南斯（John Nance）说出来，跟罗斯福说出来就不是那个味儿。争吵不断，国会里麻烦不断，萧条越来越严重，直到 36 年兰登（Landon）当选，情况才开始好转。还是有不少人失业，可随着欧洲打起仗来，他们从我们这儿买走大量东西——粮食、机器，甚至枪炮。”
+
+“你是说英国和盟国？”
+
+“我是说所有人，德国人也一样，虽然这把这儿不少人惹火了。可当时的政策是不卷入海外纷争，跟任何肯付钱的人做生意。直到英国遭到入侵，人们才开始意识到纳粹并不是世上最好的主顾，可那时候已经太迟了。”
+
+===Original===
+“It’s like a mirror image of the world—a warped mirror,” Dan said, drawing savagely on his cigarette. “While we were going around the moon something happened to change the whole world to the way it would have been if history had been altered some time in the early thirties.”
+
+“World didn’t change, boys,” Reeves said, “it’s always been just the way it is now. Though I admit the way you tell it it sounds a lot better. But it’s either the whole world or you, and I’m banking on the simpler of the two. Don’t know what kind of an experiment the Air Corps had you two involved in but it must have addled your grey matter.”
+
+“I can’t buy that,” Gino insisted. “I know I’m beginning to feel like I have lost my marbles, but whenever I do I think about the capsule we landed in. How are you going to explain that away?”
+
+“I’m not going to try. I know there are a lot of gadgets and things that got the engineers and the university profs tearing their hair out, but that doesn’t bother me. I’m going back to the shooting war where things are simpler. Until it is proved differently I think that you are both nuts, if you’ll pardon the expression, sirs.”
+
+===Chinese===
+“就像这世界的一面镜像——一面扭曲的镜子。”丹凶狠地抽着烟说。“我们在绕月球的时候，发生了某件事，把整个世界变成了如果历史在三十年代初被改写后它本该成为的样子。”
+
+“世界没变啊，小子们。”里夫斯说，“它一直都是现在这个样子。不过我承认，照你们说的那样，听起来要好得多。可要么是整个世界疯了，要么是你们疯了，我押注在比较简单的那个上。不知道航空队让你们俩卷进了什么实验，但它肯定把你们的脑浆搅糊涂了。”
+
+“这个我接受不了。”吉诺坚持道，“我知道我开始觉得自己像丢了魂似的，可每当我这么想，我就想想我们降落时坐的那个飞船。你怎么把它解释过去？”
+
+“我也不打算试。我知道有好多小玩意儿和东西把工程师和大学教授们急得直抓头发，可那不关我的事。我要回到真枪实弹的战场上去，那里的事情简单些。在有证据证明相反的情况之前，我认为你们俩都疯了——请原谅我这么说，长官。”
+
+---
+
+===Original===
+The official reaction in Denver was basically the same. A staff car, complete with M.P. outriders, picked them up as soon as they had landed at Lowry Field and took them directly to Fitzsimmons Hospital. They were taken directly to the laboratories and what must have been a good half of the giant hospital’s staff took turns prodding, questioning and testing them. They were encouraged to speak—many times with lie-detector instrumentation attached to them—but none of their questions were answered. Occasional high-ranking officers looked on gloomily, but took no part in the examination. They talked for hours into tape recorders, answering questions in every possible field from history to physics, and when they tired were kept going on benzedrine. There was more than a week of this in which they saw each other only by chance in the examining rooms, until they were weak from fatigue and hazy from the drugs. None of their questions were answered, they were just reassured that everything would be taken care of as soon as the examinations were over. When the interruption came it was a welcome surprise, and apparently unexpected. Gino was being probed by a drafted history professor who wore oxidized captain’s bars and a gravy-stained battlejacket. Since his voice was hoarse from the days of prolonged questioning, Gino held the microphone close to his mouth and talked in a whisper.
+
+“Can you tell me who was the Secretary of the Treasury under Lincoln?” the captain asked.
+
+“How the devil should I know? And I doubt very much if there is anyone else in this hospital who knows—besides you. And do you know?”
+
+“Of course—”
+
+The door burst open and a full colonel with an M.P. brassard looked in. A very high-ranking messenger boy: Gino was impressed.
+
+“I’ve come for Major Lombardi.”
+
+===Chinese===
+丹佛的官方反应基本上一样。一辆参谋车，配上宪兵（M.P.）前导骑警，在他们一降落到劳里机场（Lowry Field）就把他们接走，直接送到了菲茨西蒙斯医院（Fitzsimmons Hospital）。他们被径直带进实验室，这家巨型医院恐怕有一大半的医务人员轮流来盘问、提问、测试他们。他们被鼓励开口——很多时候身上还接着测谎仪——可他们的问题一个也得不到回答。偶尔有高级军官阴郁地在一旁观看，却不参与检查。他们对着录音机一讲就是好几个钟头，回答从历史到物理各个领域的问题，一累就被注射苯丙胺撑着。这样的日子过了一周多，他们只有在检查室里偶然碰面，直到因疲惫而虚弱、因药物而恍惚。他们的问题一个也没人回答，只是被反复安抚：等检查一结束，一切自会妥善处理。所以那次打断来得很受欢迎，是个惊喜，而且显然出乎所有人意料。盘问吉诺的是一位被征召来的历史学教授，军衔领章是氧化发黑的上尉，身上一件沾着肉汁的战斗夹克。由于连日漫长盘问把嗓子熬得沙哑，吉诺把话筒凑到嘴边，压着嗓子说话。
+
+“你能告诉我，林肯任内的财政部长是谁吗？”上尉问。
+
+“我哪会知道？而且我十分怀疑这家医院里除了你还有谁知道——那你呢，你知道不？”
+
+“那当然——”
+
+门砰地推开，一个戴着宪兵袖章、领章是上校的人探进头来。一个传令兵竟有这么高的衔级：吉诺暗暗称奇。
+
+“我来带隆巴迪少校。”
+
+===Original===
+“You’ll have to wait,” the history-captain protested, twisting his already rumpled necktie. “I’ve not finished.…
+
+“That is not important. The major is to come with me at once.”
+
+They marched silently through a number of halls until they came to a dayroom where Dan was sprawled deep in a chair smoking a cigar. A loudspeaker on the wall was muttering in a monotone.
+
+“Have a cigar,” Dan called out, and pushed the package across the table.
+
+“What’s the drill now?” Gino asked, biting off the end and looking for a match.
+
+“Another conference, big brass, lots of turmoil. We’ll go in in a moment as soon as some of the shouting dies down. There is a theory now as to what happened, but not much agreement on it even though Einstein himself dreamed it up.…
+
+“Einstein! But he’s dead.…
+
+“Not now he isn’t, I’ve seen him. A grand old gent of over ninety, as fragile as a stick but still going strong. He… say, wait—isn’t that a news broadcast?”
+
+===Chinese===
+“你得等等。”那位历史学上尉抗议道，拧了拧本就皱巴巴的领带。“我还没问完……”
+
+“那不重要。少校马上跟我走。”
+
+他们默默穿过几条走廊，来到一间休息室，丹正深陷在一把椅子里抽雪茄。墙上的喇叭正以一种单调的声音嘟囔着。
+
+“来支雪茄。”丹招呼道，把烟盒推过桌面。
+
+“这回是什么名堂？”吉诺问，咬掉雪茄头，找起火柴来。
+
+“又一个会议，大人物，乱糟糟的。等那边的嚷嚷声小一点，咱们马上进去。现在有了一个关于到底出了什么事的理论，可争议还挺大，尽管这理论是爱因斯坦（Einstein）本人想出来的……”
+
+“爱因斯坦！可他早就死了……”
+
+“这会儿可没死，我见过他。一位九十多岁的老绅士，瘦得像根柴棍，可还硬朗着呢。他……嘿，等等——那不是新闻广播吗？”
+
+---
+
+===Original===
+They listened to the speaker that one of the M.P.’s had turned up.
+
+“… in spite of fierce fighting the city of San Antonio is now in enemy hands. Up to an hour ago there were still reports from the surrounded Alamo where units of the 5th Cavalry have refused to surrender, and all America has been following this second battle of the Alamo. History has repeated itself, tragically, because there now appears to be no hope that any survivors.……”
+
+“Will you gentlemen please follow me,” a staff officer broke in, and the two astronauts went out after him. He knocked at a door and opened it for them. “If you please.”
+
+“I am very happy to meet you both,” Albert Einstein said, and waved them to chairs.
+
+He sat with his back to the window, his thin, white hair catching the afternoon sunlight and making an aura about his head.
+
+===Chinese===
+他们听起一名宪兵调大了音量的喇叭。
+
+“……尽管激战连连，圣安东尼奥市如今已落入敌手。一小时前，被包围的阿拉莫（the Alamo）仍有消息传出，第五骑兵团的部队拒绝投降，全美国都在关注这第二场阿拉莫之战。悲剧性地，历史重演了，因为现在似乎已无任何幸存者生还的希望。……”
+
+“两位先生请跟我来。”一名参谋插话道，两名宇航员跟着他走出去。他在一扇门前敲了敲，为他们打开门。“请进。”
+
+“很高兴见到二位。”阿尔伯特·爱因斯坦（Albert Einstein）说，挥手请他们入座。
+
+他背窗而坐，稀疏的白发映着午后的阳光，在头顶晕出一圈光轮。
+
+===Original===
+“Professor Einstein,” Dan Coye said, “can you tell us what has happened? What has changed?”
+
+“Nothing has changed, that is the important thing that you must realize. The world is the same and you are the same, but you have—for want of a better word I must say—*moved*. I am not being clear. It is easier to express in mathematics.”
+
+“Anyone who climbs into a rocket has to be a bit of a science fiction reader, and I’ve absorbed my quota,” Dan said. “Have we got into one of those parallel worlds things they used to write about, branches of time and all that?”
+
+“No, what you have done is *not* like that, though it may be a help to you to think of it that way. This is the same *objective* world that you left—but not the same *subjective* one. There is only one galaxy that we inhabit, only one universe. But our awareness of it changes many of its aspects of reality.”
+
+===Chinese===
+“爱因斯坦教授，”丹·科耶说，“您能告诉我们到底出了什么事吗？什么改变了？”
+
+“什么也没改变，这是你必须明白的至关重要的一点。世界是原来的世界，你们也是原来的你们，可你们——没有更好的词，我不得不说——*移动*了。我说得不够清楚。用数学来表达要容易些。”
+
+“凡是爬进火箭的人，多多少少都算半个科幻小说读者，我也读了够本了。”丹说。“我们是不是掉进了以前小说里写的那种平行世界，时间分叉之类的东西？”
+
+“不，你们所做的 *并非* 如此，不过你那样去想倒可能有助于理解。你们离开的那个 *客观* 世界还是这一个——但 *主观* 的世界却不是了。我们栖居的星系只有一个，宇宙只有一个。但我们对其的意识，会改变它现实中的许多方面。”
+
+===Original===
+“You’ve lost me,” Gino sighed.
+
+“Let me see if I get it,” Dan said. “It sounds like you are saying that things are just as we think we see them, and our thinking keeps them that way. Like that tree in the quad I remember from college.”
+
+“Again not correct, but an approximation you may hold if it helps you to clarify your thinking. It is a phenomenon that I have long suspected, certain observations in the speed of light that might be instrumentation errors, gravitic phenomena, chemical reactions. I have suspected something, but have not known where to look. I thank you gentlemen from the bottom of my heart for giving me this opportunity at the very end of my life, for giving me the clues that may lead to a solution to this problem.”
+
+“Solution.…” Gino’s mouth opened. “Do you mean there is a chance we can go back to the world as we knew it?”
+
+“Not only a chance—but the strongest possibility. What happened to you was an accident. You were away from the planet of your birth, away from its atmospheric envelope and, during parts of your orbit, even out of sight of it. Your sense of reality was badly strained, and your physical reality and the reality of your mental relationships changed by the death of your comrade. All these combined to allow you to return to a world with a slightly different aspect of reality from the one you have left. The historians have pinpointed the point of change. It occurred on the seventeenth of August, 1933, the day that President Roosevelt died of pneumonia.”
+
+===Chinese===
+“您把我绕晕了。”吉诺叹了口气。
+
+“让我看看自己理解得对不对。”丹说，“听起来您是在说，事物就是我们自以为看到的那样，而我们的想法让它们保持那样。就像我大学时记得的院子里那棵树。”
+
+“还是不对，但如果你觉得有助于理清思路，可以暂且这么认为。这是一种我长久以来就怀疑过的现象——光速方面的某些观测，可能是仪器误差，引力现象，化学反应。我有所怀疑，却一直不知道该往哪儿找。我从心底感谢二位，在我生命的最后阶段给了我这个机会，给了我可能导致解决这个问题的线索。”
+
+“解决……”吉诺张大了嘴。“您的意思是，我们有可能回到我们所认识的那个世界去？”
+
+“不仅是可能——而且是极大的可能。发生在你们身上的事是一次意外。你们离开了出生的星球，离开了它的大气层，在轨道的某些阶段，甚至看不到它。你们对现实的感知受到了严重的拉扯，而你们身体的现实、以及你们心理关系的现实，又因战友之死而改变。这一切凑在一起，让你们得以回到一个现实方面与你所离开的那个略有不同的世界。历史学家们已经精确定位了改变的转折点。它发生在 1933 年 8 月 17 日，罗斯福总统死于肺炎的那一天。”
+
+===Original===
+“Is that why all those medical questions about my childhood?” Dan asked. “I had pneumonia then, I was just a couple of months old, almost died, my mother told me about it often enough afterwards. It could have been at the same time. It isn’t possible that I lived and the president died…?”
+
+Einstein shook his head. “No, you must remember that you both lived in the world as you knew it. The dynamics of the relationship are far from clear, though I do not doubt that there is some relationship involved. But that is not important. What is important is that I think I have developed a way to mechanically bring about the translation from one reality aspect to another. It will take years to develop it to translate matter from one reality to a different order, but it is perfected enough now—I am sure—to return matter that has already been removed from another order.”
+
+===Chinese===
+“就是因为这个，他们才问了我那么多关于我童年的医学问题？”丹问，“那时我得过肺炎，才几个月大，差点死了，我妈后来没少跟我念叨这事。可能就在同一时间。难道可能的是我活了下来，而总统死了……？”
+
+爱因斯坦摇了摇头。“不，你得记住，你们俩都生活在你们所认识的世界里。这层关系的动力学还远未弄清，尽管我不怀疑其中有某种关联。但这并不重要。重要的是，我想我已经研究出了一种方法，能用机械手段实现从一个现实层面到另一个现实层面的转换。要把物质从一个现实转换到一个不同阶的现实，还要花很多年来完善，但现在它已经够成熟——我确信——足以把已经从另一个层面被移走的物质送回去。”
+
+---
+
+===Original===
+Gino’s chair scraped back as he jumped to his feet. “Professor—am I right in saying, and I may have got you wrong, that you can take us and pop us back to where we came from?”
+
+Einstein smiled. “Putting it as simply as you have, major… the answer is *yes*. Arrangements are being made now to return both of you and your capsule as soon as possible. In return for which we ask you a favor.”
+
+“Anything, of course,” Dan said, leaning forward.
+
+“You will have the reality-translator machine with you, and microcopies of all our notes, theories and practical conclusions. In the world that you come from all of the massive forces of technology and engineering can be summoned to solve the problem of mechanically accomplishing what you both did once by accident. You might be able to do this within months, and that is all the time that there is left.”
+
+“Exactly what do you mean?”
+
+“We are losing the war. In spite of all the warning we were not prepared, we thought it would never come to us. The Nazis advance on all fronts. It is only a matter of time until they win. We can still win, but only with your atom bombs.”
+
+===Chinese===
+吉诺的椅子在地上刮了一声，他一跃而起。“教授——要是我没听错的话——我是不是可以这样说：您能把我们‘嘭’地一下送回我们来的地方？”
+
+爱因斯坦微微一笑。“就照你说的这么简单吧，少校……答案是 *行*。把你们二位和你们的飞船一起尽快送回去的安排已经在进行了。作为回报，我们要请二位帮个忙。”
+
+“什么都行，当然。”丹说着，身子前倾。
+
+“你们将带着那台现实转换器，以及我们全部笔记、理论和实践结论的缩微复本。在你们来的那个世界里，可以召集一切庞大的技术与工程力量，来解决你们曾经偶然做到、如今要用机械来实现的问题。你们也许几个月内就能办到，而剩下的时间也就只有这么多了。”
+
+“您到底是什么意思？”
+
+“我们正在输掉这场战争。尽管有种种警告，我们毫无准备，我们以为战火永远不会烧到自己头上。纳粹在各条战线上推进。他们获胜只是时间问题。我们仍能赢，但只能靠你们的原子弹。”
+
+===Original===
+“You don’t have atomic bombs now?” Gino asked.
+
+Einstein sat silent for a moment before he answered. “No, there was no opportunity. I have always been sure that they could be constructed, but have never put it to the test. The Germans felt the same, and at one time even had a heavy water project that aimed towards controlled nuclear fission. But their military successes were so great that they abandoned it along with other far-fetched and expensive schemes such as the hollow-globe theory. I myself have never wanted to see this hellish thing built, and from what you have told about it, it is worse than my most terrible dream. But I have approached the President about it, when the Nazi threat was closing in, but nothing was done. Too expensive. Now it is too late. But perhaps it isn’t. If *your* America will help us, the enemy will be defeated. And after that, what a wealth of knowledge we shall have once our worlds are in contact. Will you do it?”
+
+“Of course,” Dan Coye said. “But the brass will take a lot of convincing. I suggest some films be made of you and others explaining some of this. And enclose some documents, anything that will help convince them what has happened.”
+
+“I can do something better,” Einstein said, taking a small bottle from a drawer of the table. “Here is a recently developed drug, and the formula, that has proved effective in arresting certain of the more violent forms of cancer. This is an example of what I mean by the profit that can accrue when our two worlds can exchange information.”
+
+Dan pocketed the precious bottle as they turned to leave. With a sense of awe they gently shook hands with the frail old man who had been dead many years in the world they knew, to which they would be soon returning.
+
+===Chinese===
+“你们现在没有原子弹？”吉诺问。
+
+爱因斯坦沉默了一会儿才回答。“没有，没有那个机会。我一直确信它们是可以造出来的，可从未付诸试验。德国人也这么想，一度甚至还搞过一个旨在实现可控核裂变的重水项目。但他们的军事胜利如此巨大，便把它和其他一些不着边际又耗资巨大的计划一起放弃了，比如中空地球理论。我本人从未想过要看到这件地狱般的东西被造出来，而据你们所说，它比我最可怕的噩梦还要可怕。但当纳粹的威胁逼近时，我曾为这件事找过总统，却毫无动作。太费钱了。现在已经太迟。但也许还不算迟。如果 *你们的* 美国愿意帮助我们，敌人终将被击败。而在此之后，一旦我们的两个世界能够互通交流，我们将会拥有多么丰富的知识财富。你们愿意吗？”
+
+“当然。”丹·科耶说。“不过要说服那些大人物可得费不少功夫。我建议拍些影片，由您和其他人来解释其中一些情况。再附上一些文件，任何能帮他们相信所发生之事的东西。”
+
+“我能拿出点更好的东西。”爱因斯坦说着，从桌子的抽屉里取出一个小瓶。“这是一种新近研制出来的药物，连同它的配方，已被证明能有效遏制某些更凶险的癌症。这正是我所说的，我们两个世界一旦能够交换信息，便能从中获得的收益的一个例证。”
+
+丹把那只珍贵的小瓶揣进口袋，两人转身准备离开。他们怀着敬畏之情，与这位瘦弱的老人轻轻握了握手——在他们所认识的、即将返回的那个世界里，他已辞世多年。
+
+---
+
+===Original===
+The military moved fast. A large jet bomber was quickly converted to carry one of the American solid-fuel rocket missiles. Not yet operational, it was doubtful if they ever would be at the rate of the Nazi advance. But given an aerial boost by the bomber it could reach up out of the ionosphere—carrying the payload of the moon capsule with its two pilots. Clearing the fringes of the atmosphere was essential to the operation of the instrument that was to return them to what they could only think of as their own world. It seemed preposterously tiny to be able to change worlds.
+
+“Is that *all*?” Gino asked when they settled themselves back into the capsule. A square case, containing records and reels of film, was strapped between their seats. On top of it rested a small grey metal box.
+
+“What do you expect—an atom smasher?” Dan asked, checking out the circuits. The capsule had been restored as much as was possible to the condition it was in the day it had landed. The men wore their pressure suits. “We came here originally by accident, by just thinking wrong or something like that, if my theory’s correct.”
+
+“It isn’t—but neither is mine, so we can’t let it bug us.”
+
+“Yeah, I see what you mean. The whole crazy business may not be simple, but the mechanism doesn’t have to be physically complex. All we have to do is throw the switch, right?”
+
+“Roger. The thing is self-powered. We’ll be tracked by radar, and when we hit apogee in our orbit they’ll give us a signal on our usual operating frequency. We throw the switch—and drop.”
+
+===Chinese===
+军方行动迅速。一架大型喷气轰炸机很快被改装，用以搭载一枚美国的固体燃料火箭导弹。它尚未投入实用，照纳粹推进的速度看，能不能派上用场都难说。但由轰炸机在空中助推一把，它就能冲出电离层——带着月球飞船及其两名飞行员这个有效载荷。突破大气层的边缘，对于那台要把他们送回他们只能视作自己世界的仪器来说，是必不可少的。它能改变世界，却小得荒唐。
+
+“这就是 *全部*？”吉诺重新在飞船里坐定时问。一只方形箱子，装着记录和一卷卷胶片，绑在他们两座之间。箱子顶上搁着一个小小的灰色金属盒。
+
+“你还指望什么——一台原子击碎器？”丹问，一边检查电路。飞船已尽可能被恢复到它降落那天时的状况。两人穿着增压服。“我们当初能来到这儿纯属意外，靠的不过是想错了什么之类，如果我的理论没错的话。”
+
+“它没错——可我的也没错，所以咱们别钻牛角尖了。”
+
+“是，我明白你的意思。这整桩荒唐事也许并不简单，但这个装置在物理上不必多么复杂。咱们要做的只不过是扳下开关，对吧？”
+
+“收到。这玩意儿自带电源。我们会受雷达追踪，等到我们的轨道到达远地点，他们会在我们常用的工作频率上发来一个信号。我们扳下开关——然后下坠。”
+
+===Original===
+“Drop right back to where we came from, I hope.”
+
+“Hello there cargo,” a voice crackled over the speaker. “Pilot here. We are about to take off. All set?”
+
+“In the green, all circuits,” Dan reported, and settled back.
+
+The big bomber rumbled the length of the field and slowly pulled itself into the air, heavily under the weight of the rocket slung beneath its belly. The capsule was in the nose of the rocket and all the astronauts could see was the shining skin of the mother ship. It was a rough ride. The mathematics had indicated that probability of success would be greater over Florida and the south Atlantic, the original reentry target. This meant penetrating enemy territory. The passengers could not see the battle being fought by the accompanying jet fighters, and the pilot of the converted bomber did not tell them. It was a fierce battle and at one point almost a lost one: only a suicidal crash by one of the escort fighters prevented an enemy jet from attacking the mother ship.
+
+“Stand by for drop,” the radio said, and a moment later came the familiar sensation of free fall as the rocket cropped clear of the plane. Preset controls timed the ignition and orbit. Acceleration pressed them into their couches.
+
+===Chinese===
+“但愿是笔直坠回我们来的地方。”
+
+“喂，两位货物。”扬声器里传来噼啪的声音。“我是飞行员。我们准备起飞了。准备好了吗？”
+
+“绿灯，全部电路正常。”丹报告，然后靠回椅背。
+
+庞大的轰炸机轰隆隆地驶过跑道全长，在吊于腹下的火箭的重压下，缓缓把自己拉离地面。飞船位于火箭的头部，宇航员们所能看到的只有母机闪亮的蒙皮。这是一趟颠簸的旅程。计算表明，在佛罗里达和南大西洋上空——原来的再入目标——成功的概率会更大。这意味着要突入敌方领空。乘客们看不到护航的喷气战斗机正在进行的战斗，改装轰炸机的飞行员也没有告诉他们。那是一场激烈的战斗，有一阵子几乎要输掉：只是靠一架护航战机自杀式的撞击，才阻止了一架敌军喷气机攻击母机。
+
+“准备投放。”无线电说，紧接着便传来那种熟悉的自由落体的感觉，火箭从飞机腹下脱落。预设的控制装置为点火和入轨计时。加速度把他们压进了座椅。
+
+---
+
+===Original===
+A sudden return to weightlessness was accompanied by the tiny explosions as the carrying-rocket blasted free the explosive bolts that held it to the capsule. For a measureless time their inertia carried them higher in their orbit while gravity tugged back. The radio crackled with a carrier wave, then a voice broke in.
+
+“Be ready with the switch… ready to throw it… **now**!”
+
+Dan flipped the switch and nothing happened. Nothing that they could perceive in any case. They looked at each other silently, then at the altimeter as they dropped back towards the distant Earth.
+
+“Get ready to open the chute,” Dan said heavily, just as a roar of sound burst from the radio.
+
+“Hello Apollo, is that you? This is Canaveral control, can you hear me? Repeat—can you hear me? Can you answer… in heaven’s name, Dan, are you there… are you there…?”
+
+The voice was almost hysterical, bubbling over itself. Dan flipped the talk button.
+
+“Dan Coye here—is that you, Skipper?”
+
+===Chinese===
+突然回到失重状态，伴随着一连串小小的爆炸声——运载火箭炸脱了把它和飞船连在一起的爆炸螺栓。在一段无法计量的时间里，他们的惯性把他们沿轨道送得更高，而引力则往回拉着。无线电噼啪响过一通载波，然后一个声音插了进来。
+
+“准备好开关……准备扳下它……**现在**！”
+
+丹扳下开关，什么也没发生。至少他们察觉不到任何变化。他们默默对视，又看向高度表，他们正向着遥远的地球坠落回去。
+
+“准备开伞。”丹沉重地说，就在这时无线电里爆出一阵嚷声。
+
+“阿波罗，是你吗？这里是卡纳维拉尔角指挥，你听得到我吗？重复——你听得到我吗？你能回答吗……看在老天爷份上，丹，你在吗……你在吗……？”
+
+那声音近乎歇斯底里，自己抢着自己的话。丹按下通话键。
+
+“我是丹·科耶——头儿，是你吗？”
+
+===Original===
+“Yes—but how did you get there? Where have you been since.… Cancel, repeat cancel that last. We have you on the screen and you will hit in the sea and we have ships standing by.……”
+
+The two astronauts met each other’s eyes and smiled. Gino raised his thumb up in a token of victory. They had done it. Behind the controlled voice that issued them instructions they could feel the riot that must be breaking after their unexpected arrival. To the observers on Earth—*this* Earth—they must have vanished on the other side of the moon. Then reappeared suddenly some weeks later, alive and sound long days after their oxygen and supplies should have been exhausted. There would be a lot to explain.
+
+It was a perfect landing. The sun shone, the sea was smooth, there was scarcely any cross wind. They resurfaced within seconds and had a clear view through their port over the small waves. A cruiser was already headed their way, only a few miles off.
+
+“It’s over,” Dan said with an immense sigh of relief as he unbuckled himself from the chair.
+
+“Over!” Gino said in a choking voice. “Over? Look—look at the flag there!”
+
+The cruiser turned tightly, the flag on its stern standing out proudly in the air. The red and white stripes of Old Glory, the fifty white stars on the field of deepest blue.
+
+And in the middle of the stars, in the center of the blue rectangle, lay a golden crown.
+
+===Chinese===
+“是我——可你们是怎么到那儿的？自打……以后你们都去了哪儿？算了，撤销，撤销刚才那一句。我们在屏幕上看到你们了，你们将落在海上，我们有船只待命。……”
+
+两名宇航员目光相接，相视一笑。吉诺竖起大拇指，比了个胜利的手势。他们成功了。在那道向他们发出指令的、强自镇定的声音背后，他们能感觉到，他们这次意外归来之后必定正爆发出一场骚动。在地球——*这个* 地球——上的观察者看来，他们准是在月球的另一面消失了。然后几个星期后又突然重新出现，活蹦乱跳，而那时他们的氧气和补给本该早就耗尽多日了。将会有很多要解释的。
+
+这是一次完美的着陆。阳光普照，海面平静，几乎没有侧风。几秒钟内他们便浮出水面，透过舷窗越过小浪头看得清清楚楚。一艘巡洋舰已朝他们驶来，只隔着几英里。
+
+“结束了。”丹从座椅上解开安全带，长长地舒了一口气。
+
+“结束了！”吉诺哽咽着说，“结束了？你看——你看那边的旗子！”
+
+巡洋舰紧紧地转着弯，舰尾的旗帜在空中骄傲地招展。星条旗（Old Glory）那红白相间的条纹，深蓝底色上的五十颗白星。
+
+而在群星正中，在那块蓝色矩形的最中央，躺着一顶金色的王冠。

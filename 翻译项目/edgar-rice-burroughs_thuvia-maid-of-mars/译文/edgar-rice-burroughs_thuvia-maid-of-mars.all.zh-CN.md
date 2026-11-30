@@ -1,403 +1,3 @@
-## IV A Green Man’s Captive / IV 绿人的俘虏
-
-===Original===
-When the light of day broke upon the little craft to whose deck the Princess of Ptarth had been snatched from her father’s garden, Thuvia saw that the night had wrought a change in her abductors.
-
-No longer did their trappings gleam with the metal of Dusar, but instead there was emblazoned there the insignia of the Prince of Helium.
-
-The girl felt renewed hope, for she could not believe that in the heart of Carthoris could lie intent to harm her.
-
-===Chinese===
-天光破晓，照上那艘小飞船——普塔斯公主便是被人从父亲的花园里掳上这艘飞船甲板的。图维亚发现，一夜之间，绑架她的人变了模样。
-
-他们装束上的金属饰件不再闪耀杜萨尔的光泽，取而代之的，是赫利乌姆王子的纹章。
-
-姑娘心中重燃希望，因为她无法相信，卡托里斯的心里会藏着加害她的念头。
-
-===Original===
-She spoke to the warrior squatting before the control board.
-
-“Last night you wore the trappings of a Dusarian,” she said. “Now your metal is that of Helium. What means it?”
-
-The man looked at her with a grin.
-
-“The Prince of Helium is no fool,” he said.
-
-Just then an officer emerged from the tiny cabin. He reprimanded the warrior for conversing with the prisoner, nor would he himself reply to any of her inquiries.
-
-No harm was offered her during the journey, and so they came at last to their destination with the girl no wiser as to her abductors or their purpose than at first.
-
-===Chinese===
-她开口同蹲在操纵板前的战士说话。
-
-「昨夜你们还穿着杜萨尔人的装束，」她说，「如今你们身上的徽记却是赫利乌姆的。这是什么意思？」
-
-那人咧嘴朝她一笑。
-
-「赫利乌姆王子可不是傻子。」他说。
-
-正在这时，一名军官从窄小的舱房里走了出来。他斥责那战士不该与俘虏交谈，而他自己，对她的任何询问也一概不答。
-
-一路上无人伤害她，就这样，他们终于抵达目的地，而姑娘对这伙绑匪的身份与目的，仍和起初一样一无所知。
-
-===Original===
-Here the flier settled slowly into the plaza of one of those mute monuments of Mars’ dead and forgotten past﻿—the deserted cities that fringe the sad ochre sea-bottoms where once rolled the mighty floods upon whose bosoms moved the maritime commerce of the peoples that are gone forever.
-
-Thuvia of Ptarth was no stranger to such places. During her wanderings in search of the River Iss, that time she had set out upon what, for countless ages, had been the last, long pilgrimage of Martians, toward the Valley Dor, where lies the Lost Sea of Korus, she had encountered several of these sad reminders of the greatness and the glory of ancient Barsoom.
-
-And again, during her flight from the temples of the Holy Therns with Tars Tarkas, Jeddak of Thark, she had seen them, with their weird and ghostly inmates, the great white apes of Barsoom.
-
-She knew, too, that many of them were used now by the nomadic tribes of green men, but that among them all was no city that the red men did not shun, for without exception they stood amidst vast, waterless tracts, unsuited for the continued sustenance of the dominant race of Martians.
-
-Why, then, should they be bringing her to such a place? There was but a single answer. Such was the nature of their work that they must needs seek the seclusion that a dead city afforded. The girl trembled at thought of her plight.
-
-===Chinese===
-飞船缓缓降入一座广场，那是火星死去而被遗忘的过往留下的无言纪念碑之一——荒废的城池。这些城池散布在凄凉的赭色海底边缘；想当年，浩渺的大水曾在这些海底奔涌，而今永远消逝的诸族，其海上商旅曾往来于那波涛的胸襟之上。
-
-普塔斯的图维亚对这类地方并不陌生。当年她漂泊寻觅伊苏斯河（River Iss）——那一遭，她踏上的是无数世代以来火星人此生最后一场漫长的朝圣，奔向多尔山谷（Valley Dor），失踪的科鲁斯海（Korus）便卧在那里——途中她见过好几处这种凄凉的遗迹，见证着古巴苏姆的伟业与荣光。
-
-后来，她随塔克的杰达克塔斯·塔卡斯（Tars Tarkas）逃出圣瑟恩人（Holy Therns）的神庙时，也曾再度见到这些城池，还见到城中怪异如鬼魅的栖居者——巴苏姆的大白猿。
-
-她还知道，这些城池如今有许多已被游牧的绿人部族占用，但没有一座是红人不避而远之的，因为它们无一例外地矗立在广袤的无水地带，不适于火星优势人种长久生存。
-
-那么，他们为何还要把她带到这样的地方来？答案只有一个：他们要干的勾当，非得寻一处死城才有的隐蔽。想到自己的处境，姑娘不由得颤抖起来。
-
-===Original===
-For two days her captors kept her within a huge palace that even in decay reflected the splendour of the age which its youth had known.
-
-Just before dawn on the third day she had been aroused by the voices of two of her abductors.
-
-“He should be here by dawn,” one was saying. “Have her in readiness upon the plaza﻿—else he will never land. The moment he finds that he is in a strange country he will turn about﻿—methinks the prince’s plan is weak in this one spot.”
-
-“There was no other way,” replied the other. “It is wondrous work to get them both here at all, and even if we do not succeed in luring him to the ground, we shall have accomplished much.”
-
-===Chinese===
-两天里，掳她的人把她安置在一座巨大的宫殿中；那宫殿虽已倾颓，却仍映照着它盛年所逢时代的辉煌。
-
-第三天拂晓之前，两个绑架者的说话声把她惊醒了。
-
-「他天亮时就该到了，」其中一个说，「把她带到广场上候着——不然他绝不会降落。他一发觉自己身在陌生的国度，立刻就会掉头——依我看，王子的计划就弱在这一处。」
-
-「没有别的法子，」另一个答道，「能把他们两个都弄到这儿来，已经是了不得的手段了。就算我们诱不成他落地，成就也不算小了。」
-
-===Original===
-Just then the speaker caught the eyes of Thuvia upon him, revealed by the quick-moving patch of light cast by *Thuria* in her mad race through the heavens.
-
-With a quick sign to the other, he ceased speaking, and advancing toward the girl, motioned her to rise. Then he led her out into the night toward the centre of the great plaza.
-
-“Stand here,” he commanded, “until we come for you. We shall be watching, and should you attempt to escape it will go ill with you﻿—much worse than death. Such are the prince’s orders.”
-
-Then he turned and retraced his steps toward the palace, leaving her alone in the midst of the unseen terrors of the haunted city, for in truth these places are haunted in the belief of many Martians who still cling to an ancient superstition which teaches that the spirits of Holy Therns who die before their allotted one thousand years, pass, on occasions, into the bodies of the great white apes.
-
-To Thuvia, however, the real danger of attack by one of these ferocious, manlike beasts was quite sufficient. She no longer believed in the weird soul transmigration that the therns had taught her before she was rescued from their clutches by John Carter; but she well knew the horrid fate that awaited her should one of the terrible beasts chance to spy her during its nocturnal prowlings.
-
-===Chinese===
-就在这时，说话那人瞥见图维亚正望着自己——图里亚（Thuria）在苍穹间疯狂飞驰，投下的光斑飞快掠过，恰好照亮了姑娘的目光。
-
-他急急朝同伴打了个手势，止住话头，随即走向姑娘，示意她起身。然后他领着她走进夜色，朝大广场中央而去。
-
-「站在这儿，」他命令道，「等我们来接你。我们会一直盯着，你若想逃，绝没有好下场——比死还惨得多。这是王子的命令。」
-
-说完，他转身循原路回宫殿去了，撇下她独自一人，置身于这座闹鬼之城看不见的恐怖之中。的确，许多火星人当真相信这些地方闹鬼——他们至今抱守着一种古老的迷信：圣瑟恩人若未活满注定的一千年便死去，其魂魄有时会附入大白猿的躯壳。
-
-不过对图维亚来说，这些凶猛的类人巨兽实实在在的攻击危险，就已足够让她心惊了。瑟恩人那套离奇的灵魂转世之说，她在被约翰·卡特从他们魔掌中救出之前曾信以为真，如今早不信了；可她深知，那可怕猛兽若在夜游时碰巧瞧见她，等着她的将是何等骇人的下场。
-
-===Original===
-What was that?
-
-Surely she could not be mistaken. Something had moved, stealthily, in the shadow of one of the great monoliths that line the avenue where it entered the plaza opposite her!
-
----
-
-===Chinese===
-那是什么？
-
-绝不会是她的错觉。在她对面，大道汇入广场的地方，沿线巨石柱中一根的阴影里，有什么东西正在悄悄移动！
-
----
-
-===Original===
-Thar Ban, jed among the hordes of Torquas, rode swiftly across the ochre vegetation of the dead sea-bottom toward the ruins of ancient Aaanthor.
-
-He had ridden far that night, and fast, for he had but come from the despoiling of the incubator of a neighbouring green horde with which the hordes of Torquas were perpetually warring.
-
-His giant thoat was far from jaded, yet it would be well, thought Thar Ban, to permit him to graze upon the ochre moss which grows to greater height within the protected courtyards of deserted cities, where the soil is richer than on the sea-bottoms, and the plants partly shaded from the sun during the cloudless Martian day.
-
-Within the tiny stems of this dry-seeming plant is sufficient moisture for the needs of the huge bodies of the mighty thoats, which can exist for months without water, and for days without even the slight moisture which the ochre moss contains.
-
-===Chinese===
-托夸斯诸部族的杰德撒·班（Thar Ban），骑着坐骑疾驰过死海底的赭色植被，直奔古阿南索（Aaanthor）的废墟而去。
-
-那一夜他跑了很远，跑得也急——他刚洗劫完邻近一个绿人部族的孵化场，托夸斯诸部族与那个部族之间的战事永无休止。
-
-他那头巨兽索阿特（thoat）离疲乏还远，不过撒·班心想，还是让它啃啃草好——荒城的院落受着遮护，土质比海底肥沃，火星无云的白昼里草木又不至于整日暴晒，那里的赭色苔藓长得更茂盛。
-
-这种植物瞧着干枯，细茎里却蓄着足够的水分，供养得了威武索阿特那庞大的躯体——这种巨兽可以数月不饮水，甚至接连几天连赭苔里那一点点微潮都不沾也能存活。
-
-===Original===
-The man was a splendid specimen of his race. Fully fifteen feet towered his great height from sole to pate. The moonlight glistened against his glossy green hide, sparkling the jewels of his heavy harness and the ornaments that weighted his four muscular arms, while the upcurving tusks that protruded from his lower jaw gleamed white and terrible.
-
-At the side of his thoat were slung his long radium rifle and his great, forty-foot, metal-shod spear, while from his own harness depended his long-sword and his short-sword, as well as his lesser weapons.
-
-His protruding eyes and antennae-like ears were turning constantly hither and thither, for Thar Ban was yet in the country of the enemy, and, too, there was always the menace of the great white apes, which, John Carter was wont to say, are the only creatures that can arouse in the breasts of these fierce denizens of the dead sea-bottoms even the remotest semblance of fear.
-
-As the rider neared the plaza, he reined suddenly in. His slender, tubular ears pointed rigidly forward. An unwonted sound had reached them. Voices! And where there were voices, outside of Torquas, there, too, were enemies. All the world of wide Barsoom contained naught but enemies for the fierce Torquasians.
-
-===Chinese===
-此人是他族类中出类拔萃的典范。从脚底到头顶，足足十五英尺的巍巍身躯。月光在他油亮的绿皮上流淌，映得沉重挽具上的珠宝和四条健硕手臂上的饰物熠熠生辉，下颌凸出的那对上弯獠牙泛着森白骇人的光。
-
-索阿特身侧，挂着他的长镭步枪和那杆四十英尺长、装有金属矛头的长矛；他自己的挽具上，则坠着长剑和短剑，还有其余较小的兵器。
-
-他那双凸眼和触角似的双耳不住地四下转动，因为撒·班此时尚在敌境；再说了，大白猿的威胁也时时存在——用约翰·卡特惯常的话说，唯有这种生灵，才能在这些死海底凶悍居民的胸中，激起哪怕一丝一毫近似于恐惧的东西。
-
-骑手临近广场时，突然勒住了坐骑。他细长的管状双耳直挺挺地指向前方。一阵异样的声响传进耳中。人声！在托夸斯疆域之外，哪里有人声，哪里就有敌人。对凶悍的托夸斯人而言，辽阔的巴苏姆世界上，除敌人之外一无所有。
-
-===Original===
-Thar Ban dismounted. Keeping in the shadows of the great monoliths that line the Avenue of Quays of sleeping Aaanthor, he approached the plaza. Directly behind him, as a hound at heel, came the slate-grey thoat, his white belly shadowed by his barrel, his vivid yellow feet merging into the yellow of the moss beneath them.
-
-In the centre of the plaza Thar Ban saw the figure of a red woman. A red warrior was conversing with her. Now the man turned and retraced his steps toward the palace at the opposite side of the plaza.
-
-Thar Ban watched until he had disappeared within the yawning portal. Here was a captive worth having! Seldom did a female of their hereditary enemies fall to the lot of a green man. Thar Ban licked his thin lips.
-
-Thuvia of Ptarth watched the shadow behind the monolith at the opening to the avenue opposite her. She hoped that it might be but the figment of an overwrought imagination.
-
-===Chinese===
-撒·班下了坐骑。他借着沉睡的阿南索码头大道两侧巨石柱的阴影，向广场逼近。紧跟在他脚跟后头，像猎犬随主似的，走来那头石板灰的索阿特，白色的肚腹被自己的圆筒身躯罩上暗影，鲜黄的脚掌融进脚下苔藓的黄里。
-
-在广场中央，撒·班看见一个红族女子的身影。一名红族战士正与她说话。这时，那人转身循原路走向广场对面的宫殿。
-
-撒·班盯着他，直到他的身影没入那黑洞洞的宫门。这可是个值得到手的俘虏！宿敌的女子落到绿人手里，可是难得的运气。撒·班舔了舔他的薄嘴唇。
-
-普塔斯的图维亚盯着对面大道口巨石柱后那团阴影。她但愿那不过是自己神经过度紧张生出的幻影。
-
-===Original===
-But no! Now, clearly and distinctly, she saw it move. It came from behind the screening shelter of the ersite shaft.
-
-The sudden light of the rising sun fell upon it. The girl trembled. The *thing* was a huge green warrior!
-
-Swiftly it sprang toward her. She screamed and tried to flee; but she had scarce turned toward the palace when a giant hand fell upon her arm, she was whirled about, and half dragged, half carried toward a huge thoat that was slowly grazing out of the avenue’s mouth onto the ochre moss of the plaza.
-
-At the same instant she turned her face upward toward the whirring sound of something above her, and there she saw a swift flier dropping toward her, the head and shoulders of a man leaning far over the side; but the man’s features were deeply shadowed, so that she did not recognize them.
-
-===Chinese===
-可绝不是！此刻，她清清楚楚地看见它动了。它从厄尔赛特石柱掩蔽的后面现出身来。
-
-骤然升起的朝阳照在它身上。姑娘浑身发抖。那东西竟是一个魁伟的绿人战士！
-
-它飞快地朝她扑来。她尖叫着想逃，可她刚转身朝向宫殿，一只巨手便落在了她臂上，她被猛地拧过身去，半拖半抱地被挟向一头巨大的索阿特——那畜生正一边啃草，一边缓缓从大道口踱到广场的赭色苔藓地上。
-
-同一瞬间，她仰起脸，朝头顶什么东西发出的嗡嗡声望去，只见一艘疾速的飞船正向她降来，一个男人的头和肩远远探出船舷；只是那人面容罩在浓重的阴影里，她认不出来。
-
-===Original===
-Now from behind her came the shouts of her red abductors. They were racing madly after him who dared to steal what they already had stolen.
-
-As Thar Ban reached the side of his mount he snatched his long radium rifle from its boot, and, wheeling, poured three shots into the oncoming red men.
-
-Such is the uncanny marksmanship of these Martian savages that three red warriors dropped in their tracks as three projectiles exploded in their vitals.
-
-The others halted, nor did they dare return the fire for fear of wounding the girl.
-
-Then Thar Ban vaulted to the back of his thoat, Thuvia of Ptarth still in his arms, and with a savage cry of triumph disappeared down the black canyon of the Avenue of Quays between the sullen palaces of forgotten Aaanthor.
-
-===Chinese===
-这时，她身后响起了红人绑匪们的呼喝。他们发疯似的追赶那个胆敢盗窃他们赃物的人——偷他们偷来的东西。
-
-撒·班抢到坐骑旁，从枪套里抽出长镭步枪，旋过身，朝扑来的红人连开三枪。
-
-这些火星蛮子的枪法就是这般神鬼莫测：三发弹丸在三人要害里炸开，三个红人战士应声栽倒。
-
-其余的人收住脚，也不敢还击，唯恐伤了那姑娘。
-
-随后撒·班跃上索阿特的背，臂弯里仍挟着普塔斯的图维亚，一声野性的得胜呼号，人马便消失在码头大道那黑色的峡谷深处，两侧是被遗忘的阿南索阴沉沉的宫殿。
-
-===Original===
-Carthoris’ flier had not touched the ground before he had sprung from its deck to race after the swift thoat, whose eight long legs were sending it down the avenue at the rate of an express train; but the men of Dusar who still remained alive had no mind to permit so valuable a capture to escape them.
-
-They had lost the girl. That would be a difficult thing to explain to Astok; but some leniency might be expected could they carry the Prince of Helium to their master instead.
-
-So the three who remained set upon Carthoris with their long-swords, crying to him to surrender; but they might as successfully have cried aloud to *Thuria* to cease her mad hurtling through the Barsoomian sky, for Carthoris of Helium was a true son of the Warlord of Mars and his incomparable Dejah Thoris.
-
-Carthoris’ long-sword had been already in his hand as he leaped from the deck of the flier, so the instant that he realized the menace of the three red warriors, he wheeled to face them, meeting their onslaught as only John Carter himself might have done.
-
-So swift his sword, so mighty and agile his half-earthly muscles, that one of his opponents was down, crimsoning the ochre moss with his lifeblood, when he had scarce made a single pass at Carthoris.
-
-===Chinese===
-卡托里斯的飞船尚未触地，他已从甲板上跃下，拔腿去追那头飞驰的索阿特——八条长腿正载着它，以特快列车般的速度沿大道奔去。可还活着的杜萨尔人，却决不肯让这般值钱的猎物从指间溜走。
-
-姑娘丢了。这事很难向阿斯托克交代；不过，若是能改把赫利乌姆王子押到他们的主人跟前，多少还能指望从轻发落。
-
-于是，剩下的三人挥着长剑扑向卡托里斯，喝令他投降；可这声喝令的用处，就跟冲着图里亚高叫、要她别再疯狂地疾驰过巴苏姆的天空差不多——因为赫利乌姆的卡托里斯，是火星大统领与他那无与伦比的德雅·索里斯真正的儿子。
-
-卡托里斯从飞船甲板跃下时，长剑已然在手，所以一察觉这三个红人战士的威胁，他便旋身相向，迎击他们的猛攻——那份气度，唯有约翰·卡特本人才有。
-
-他的剑何其迅疾，他那半承地球血统的筋骨何等强健矫捷，一个对手还没来得及朝卡托里斯递上一招，便已扑倒在地，用生命之血把赭色苔藓染得殷红。
-
-===Original===
-Now the two remaining Dusarians rushed simultaneously upon the Heliumite. Three long-swords clashed and sparkled in the moonlight, until the great white apes, roused from their slumbers, crept to the lowering windows of the dead city to view the bloody scene beneath them.
-
-Thrice was Carthoris touched, so that the red blood ran down his face, blinding him and dyeing his broad chest. With his free hand he wiped the gore from his eyes, and with the fighting smile of his father touching his lips, leaped upon his antagonists with renewed fury.
-
-A single cut of his heavy sword severed the head of one of them, and then the other, backing away clear of that point of death, turned and fled toward the palace at his back.
-
-Carthoris made no step to pursue. He had other concern than the meting of even well-deserved punishment to strange men who masqueraded in the metal of his own house, for he had seen that these men were tricked out in the insignia that marked his personal followers.
-
-===Chinese===
-这时，余下的两个杜萨尔人同时朝那赫利乌姆人猛扑上来。三柄长剑在月光下铿锵相击、火星四溅，直打得死城里的大白猿从酣睡中惊起，悄悄爬向低矮的窗口，张望脚下那血腥的场面。
-
-卡托里斯三处中剑，鲜红的血顺着脸淌下来，迷了他的眼，染红了他宽阔的胸膛。他用空着的那只手抹去眼上的血污，唇边浮起他父亲临阵时的那抹笑意，怀着更炽的怒火朝对手扑去。
-
-他那柄重剑一挥，便斩下了其中一人的头颅；另一人慌忙退出那夺命剑锋所及的范围，转身朝身后的宫殿逃去。
-
-卡托里斯没有迈步去追。这些冒用他家金属徽记的陌生人纵然罪有应得，他也顾不上惩处了——他早已看清，这些人浑身上下装点的，正是标示他贴身扈从的纹章。
-
-===Original===
-Turning quickly toward his flier, he was soon rising from the plaza in pursuit of Thar Ban.
-
-The red warrior whom he had put to flight turned in the entrance to the palace, and, seeing Carthoris’ intent, snatched a rifle from those that he and his fellows had left leaning against the wall as they had rushed out with drawn swords to prevent the theft of their prisoner.
-
-Few red men are good shots, for the sword is their chosen weapon; so now as the Dusarian drew bead upon the rising flier, and touched the button upon his rifle’s stock, it was more to chance than proficiency that he owed the partial success of his aim.
-
-The projectile grazed the flier’s side, the opaque coating breaking sufficiently to permit daylight to strike in upon the powder phial within the bullet’s nose. There was a sharp explosion. Carthoris felt his craft reel drunkenly beneath him, and the engine stopped.
-
-===Chinese===
-他迅速转身奔向自己的飞船，不一会儿便从广场升空，追撒·班去了。
-
-被他杀退的那个红人战士在宫殿入口处转过身来，看破了卡托里斯的意图，一把抓起步枪——那正是他和同伴们方才提剑冲出、要阻止俘虏被劫时靠在墙边的几杆枪。
-
-红人中善射者寥寥，因为剑才是他们钟爱的兵器；所以此刻，当那杜萨尔人瞄准正在升起的飞船、按下枪托上的按钮时，他这一发半中不中的命中，与其说归功于枪法，不如说归功于运气。
-
-弹丸擦过飞船的侧舷，弹头上的遮光涂层破开，日光恰好照进弹鼻内的火药小瓶。一声短促的爆炸。卡托里斯只觉座下的飞船像醉汉般打了个趔趄，引擎随即停了。
-
-===Original===
-The momentum the air boat had gained carried her on over the city toward the sea-bottom beyond.
-
-The red warrior in the plaza fired several more shots, none of which scored. Then a lofty minaret shut the drifting quarry from his view.
-
-In the distance before him Carthoris could see the green warrior bearing Thuvia of Ptarth away upon his mighty thoat. The direction of his flight was toward the northwest of Aaanthor, where lay a mountainous country little known to red men.
-
-The Heliumite now gave his attention to his injured craft. A close examination revealed the fact that one of the buoyancy tanks had been punctured, but the engine itself was uninjured.
-
-===Chinese===
-这艘飞舟凭着已得的惯性继续前行，越过城池，朝城外的海底漂去。
-
-广场上的红人战士又开了几枪，无一命中。随后，一座高耸的尖塔挡住了视线，把那漂移的目标从他眼前遮没。
-
-前方远处，卡托里斯望得见那绿人战士挟着普塔斯的图维亚，骑着他那匹神骏的索阿特而去。他逃奔的方向是阿南索的西北，那里躺着一片红人知之甚少的山地国度。
-
-这赫利乌姆人这才顾得上察看受伤的飞船。仔细一验，查明一只浮力舱被击穿了，好在引擎本身无损。
-
-===Original===
-A splinter from the projectile had damaged one of the control levers beyond the possibility of repair outside a machine shop; but after considerable tinkering, Carthoris was able to propel his wounded flier at low speed, a rate which could not approach the rapid gait of the thoat, whose eight long, powerful legs carried it over the ochre vegetation of the dead sea-bottom at terrific speed.
-
-The Prince of Helium chafed and fretted at the slowness of his pursuit, yet he was thankful that the damage was no worse, for now he could at least move more rapidly than on foot.
-
-But even this meagre satisfaction was soon to be denied him, for presently the flier commenced to sag toward the port and by the bow. The damage to the buoyancy tanks had evidently been more grievous than he had at first believed.
-
-All the balance of that long day Carthoris crawled erratically through the still air, the bow of the flier sinking lower and lower, and the list to port becoming more and more alarming, until at last, near dark, he was floating almost bow-down, his harness buckled to a heavy deck ring to keep him from being precipitated to the ground below.
-
-===Chinese===
-弹片打坏了一根操纵杆，不进机修厂是断然修不好的；不过摆弄了好一番之后，卡托里斯总算能让带伤的飞船低速前行了——这点速度，无论如何也追不上索阿特的迅捷步子，那八条修长有力的腿，正驮着它以惊人的速度踏过死海底的赭色植被。
-
-追击如此迟缓，赫利乌姆王子焦躁难耐，但他又庆幸伤得不更重，因为如今他好歹比徒步走得快些。
-
-可就连这一点微末的宽慰，很快也要被剥夺：不多时，飞船开始朝左舷和船首方向倾斜下坠。浮力舱的损伤，显然比他起初判断的更为严重。
-
-那漫长一天的其余时光，卡托里斯就这样歪歪斜斜地在凝滞的空气中爬行，飞船的船首越垂越低，向左舷的倾斜越来越骇人，直到临近天黑，他几乎是船首朝下地悬浮着，只得把挽具扣死在一只沉重的甲板环上，才没让自己一头栽到下面的地面上。
-
-===Original===
-His forward movement was now confined to a slow drifting with the gentle breeze that blew out of the southeast, and when this died down with the setting of the sun, he let the flier sink gently to the mossy carpet beneath.
-
-Far before him loomed the mountains toward which the green man had been fleeing when last he had seen him, and with dogged resolution the son of John Carter, endowed with the indomitable will of his mighty sire, took up the pursuit on foot.
-
-All that night he forged ahead until, with the dawning of a new day, he entered the low foothills that guard the approach to the fastness of the mountains of Torquas.
-
-Rugged, granitic walls towered before him. Nowhere could he discern an opening through the formidable barrier; yet somewhere into this inhospitable world of stone the green warrior had borne the woman of the red man’s heart’s desire.
-
-===Chinese===
-此刻他向前的移动，只限于随东南方吹来的微风缓缓漂荡。待到日落风息，他便让飞船轻轻沉落，落到下面那张苔藓地毯上。
-
-前方远处，隐隐耸现出他最后望见绿人时对方逃往的那片群山。约翰·卡特的儿子承袭了乃父不屈不挠的意志，凭着顽强的决心，徒步接续追踪。
-
-整整一夜他奋力前行，直到新的一天破晓，才走进那片守卫着托夸斯群山要塞门户的低矮丘陵。
-
-嶙峋的花岗岩壁高高耸立在他面前。他望不见这道森严屏障上有任何豁口；然而，那绿人战士就是携着红人心尖上渴慕的女人，钻进了这片不毛石头世界的某一处。
-
-===Original===
-Across the yielding moss of the sea-bottom there had been no spoor to follow, for the soft pads of the thoat but pressed down in his swift passage the resilient vegetation which sprang up again behind his fleeting feet, leaving no sign.
-
-But here in the hills, where loose rock occasionally strewed the way; where black loam and wild flowers partially replaced the sombre monotony of the waste places of the lowlands, Carthoris hoped to find some sign that would lead him in the right direction.
-
-Yet, search as he would, the baffling mystery of the trail seemed likely to remain forever unsolved.
-
-It was drawing toward the day’s close once more when the keen eyes of the Heliumite discerned the tawny yellow of a sleek hide moving among the boulders several hundred yards to his left.
-
-===Chinese===
-来路的海底苔藓地柔软而有弹性，没有留下可循的足迹——索阿特柔软的脚掌疾驰而过，只是把那富有弹性的草木压倒，蹄子过后草木随即弹起，不留半点痕迹。
-
-但在这丘陵地带，碎石时时散落在路上；黑土和野花部分取代了低地荒原那阴郁的单调，卡托里斯指望在这里找到某种迹象，为他指引正确的方向。
-
-然而任他怎么搜寻，这条踪迹的谜团似乎注定永无破解之日。
-
-又近日暮时分，赫利乌姆人锐利的眼睛忽然辨出，左面几百码外的巨砾之间，有一片油光水滑的黄褐兽皮正在移动。
-
-===Original===
-Crouching quickly behind a large rock, Carthoris watched the thing before him. It was a huge banth, one of those savage Barsoomian lions that roam the desolate hills of the dying planet.
-
-The creature’s nose was close to the ground. It was evident that he was following the spoor of meat by scent.
-
-As Carthoris watched him, a great hope leaped into the man’s heart. Here, possibly, might lie the solution to the mystery he had been endeavouring to solve. This hungry carnivore, keen always for the flesh of man, might even now be trailing the two whom Carthoris sought.
-
-Cautiously the youth crept out upon the trail of the man-eater. Along the foot of the perpendicular cliff the creature moved, sniffing at the invisible spoor, and now and then emitting the low moan of the hunting banth.
-
-Carthoris had followed the creature for but a few minutes when it disappeared as suddenly and mysteriously as though dissolved into thin air.
-
-===Chinese===
-卡托里斯急忙蹲到一块大岩石后面，注视着眼前那东西。那是一头巨大的班斯（banth），巴苏姆猛狮中的一种，出没于这颗垂死行星的荒凉群山之间。
-
-那兽的鼻子几乎贴着地面。显然，它正凭着嗅觉追踪肉食的踪迹。
-
-卡托里斯注视着它，心中猛然腾起一大股希望。他苦苦求解的那个谜，答案兴许就落在这畜生身上。这头饿极的食肉兽向来嗜食人肉，说不定此刻尾随的，正是卡托里斯寻找的那两个人。
-
-年轻人小心翼翼地蹑上这食人兽的踪迹。那兽沿着笔直陡崖的崖脚移动，嗅着无形的踪迹，不时发出捕猎中的班斯那低沉的嗥叫。
-
-卡托里斯跟了没几分钟，那兽便倏然不见，突兀又蹊跷，仿佛化作空气消散了一般。
-
-===Original===
-The man leaped to his feet. Not again was he to be cheated as the man had cheated him.
-
-He sprang forward at a reckless pace to the spot at which he last had seen the great, skulking brute.
-
-Before him loomed the sheer cliff, its face unbroken by any aperture into which the huge banth might have wormed its great carcass. Beside him was a small, flat boulder, not larger than the deck of a ten-man flier, nor standing to a greater height than twice his own stature.
-
-Perhaps the banth was in hiding behind this? The brute might have discovered the man upon his trail, and even now be lying in wait for his easy prey.
-
-===Chinese===
-他一跃而起。先前那绿人骗过了他，这一回，他再不能被骗了。
-
-他不顾一切地疾冲，奔到他最后望见那头鬼祟巨兽的地方。
-
-眼前耸立着陡直的悬崖，崖壁上没有任何孔洞，容得那巨大的班斯把它庞大的躯体挤进去。他身旁是一块扁平的小巨砾，不比一艘十人飞船的甲板大，立起的高度也不过他身量的两倍。
-
-莫非班斯就藏在这块石头后面？这畜生兴许已经发觉有人在尾随它，此刻正埋伏着，等那唾手可得的猎物自己送上门来。
-
-===Original===
-Cautiously, with drawn long-sword, Carthoris crept around the corner of the rock. There was no banth there, but something which surprised him infinitely more than would the presence of twenty banths.
-
-Before him yawned the mouth of a dark cave leading downward into the ground. Through this the banth must have disappeared. Was it his lair? Within its dark and forbidding interior might there not lurk not one but many of the fearsome creatures?
-
-Carthoris did not know, nor, with the thought that had been spurring him onward upon the trail of the creature uppermost in his mind, did he much care; for into this gloomy cavern he was sure the banth had trailed the green man and his captive, and into it he, too, would follow, content to give his life in the service of the woman he loved.
-
-Not an instant did he hesitate, nor yet did he advance rashly; but with ready sword and cautious steps, for the way was dark, he stole on. As he advanced, the obscurity became impenetrable blackness.
-
-===Chinese===
-卡托里斯抽出长剑，小心翼翼地绕过岩石的拐角。那里没有班斯，却有一样东西，比出现二十头班斯更令他惊愕万分。
-
-他面前张着一个幽暗洞穴的洞口，一路向下通入地底。班斯必是从这里消失的。这是它的巢穴吗？在那黑暗阴森的洞窟深处，潜藏着的会不会不止一头，而是许多这等可怖的猛兽？
-
-卡托里斯不知道；此刻驱策他一路追踪这猛兽的念头占满了他的心，他也顾不上在意——他确信，班斯一路追踪的就是那绿人和他的俘虏，追进了这个阴森的洞窟；那么他也要跟进去，哪怕为心爱的女人舍出性命，也心甘情愿。
-
-他没有片刻迟疑，却也不贸然直进；他提剑在手，步步留神——前路幽暗——悄悄前行。越往里走，昏暝便越化作深不可测的漆黑。
-
 ## I Carthoris and Thuvia / I 卡托里斯与图维亚
 
 ===Original===
@@ -800,1332 +400,6 @@ A moment later Carthoris had made his adieux to Thuvan Dihn and his nobles, and 
 
 片刻之后，卡托里斯向图万·丁和贵族们道了别，亮着灯火，升入火星之夜那缀满星辰的虚空。
 
-## Endnotes / 尾注
-
-===Original===
-1. On Barsoom the *ad* is the basis of linear measurement. It is the equivalent of an Earthly foot, measuring about 11.694 Earth inches. As has been my custom in the past, I have generally translated Barsoomian symbols of time, distance, etc., into their Earthly equivalent, as being more easily understood by Earth readers. For those of a more studious turn of mind it may be interesting to know the Martian table of linear measurement, and so I give it here:
-
-10 sofads
-=
-1 ad.
-
-200 ads
-=
-1 haad.
-
-100 haads
-=
-1 karad.
-
-360 karads
-=
-1 circumference of Mars at equator.
-
-A haad, or Barsoomian mile, contains about 2,339 Earth feet. A karad is one degree. A sofad about 1.17 Earth inches. ↩︎
-
-===Chinese===
-1. 在巴苏姆，*ad*（阿德）是长度计量的基本单位，相当于一地球英尺，约合 11.694 地球英寸。一如既往，我通常把巴苏姆的时间、距离等符号换算成地球的对应单位，因为地球读者更容易理解。对于更喜欢钻研的读者，了解火星的长度计量表或许有趣，故录于此：
-
-10 sofads
-=
-1 ad.
-
-200 ads
-=
-1 haad.
-
-100 haads
-=
-1 karad.
-
-360 karads
-=
-1 火星赤道周长。
-
-一 haad（哈德），即巴苏姆英里，约合 2,339 地球英尺。一 karad（卡拉德）即一度。一 sofad（索法德）约合 1.17 地球英寸。↩︎
-
-## XI Green Men and White Apes / XI 绿人与白猿
-
-===Original===
-A Torquasian sword smote a glancing blow across the forehead of Carthoris. He had a fleeting vision of soft arms about his neck, and warm lips close to his before he lost consciousness.
-
-How long he lay there senseless he could not guess; but when he opened his eyes again he was alone, except for the bodies of the dead green men and Dusarians, and the carcass of a great banth that lay half across his own.
-
-Thuvia was gone, nor was the body of Kar Komak among the dead.
-
-===Chinese===
-一把托夸斯人的剑擦过卡托里斯的前额。失去知觉前，他恍惚瞥见一双柔软的手臂搂住自己的脖颈，一对温热的嘴唇贴近了自己。
-
-他在那里不省人事地躺了多久，他自己也说不清；待他再度睁眼，四下只剩他孤身一人，还有绿人和杜萨尔人的尸首，以及一头巨大班斯的兽尸，半压在他身上。
-
-图维亚不见了，死者当中也没有卡·科马克（Kar Komak）的尸身。
-
-===Original===
----
-
-Weak from loss of blood, Carthoris made his way slowly toward Aaanthor, reaching its outskirts at dark.
-
-He wanted water more than any other thing, and so he kept on up a broad avenue toward the great central plaza, where he knew the precious fluid was to be found in a half-ruined building opposite the great palace of the ancient jeddak, who once had ruled this mighty city.
-
-Disheartened and discouraged by the strange sequence of events that seemed foreordained to thwart his every attempt to serve the Princess of Ptarth, he paid little or no attention to his surroundings, moving through the deserted city as though no great white apes lurked in the black shadows of the mystery-haunted piles that flanked the broad avenues and the great plaza.
-
-===Chinese===
----
-
-卡托里斯因失血而虚弱，缓缓向阿南索而去，天黑时到了城郊。
-
-他最渴望的莫过于水，于是沿一条宽阔大道继续朝中央大广场走去。他知道，在那座古老杰达克——昔日统治这座雄城的君主——的大宫殿对面，一栋半塌的建筑里能找到那珍贵的液体。
-
-一连串怪事仿佛命中注定要挫败他为普塔斯公主效力的每一番努力，令他心灰意冷，因而他对周围几乎不闻不顾，穿行于空城之中，仿佛宽阔大道与大广场两侧那些闹鬼般神秘的巨厦黑影里，并没有大白猿潜伏似的。
-
-===Original===
-But if Carthoris was careless of his surroundings, not so other eyes that watched his entrance into the plaza, and followed his slow footsteps toward the marble pile that housed the tiny, half-choked spring whose water one might gain only by scratching a deep hole in the red sand that covered it.
-
-And as the Heliumite entered the small building a dozen mighty, grotesque figures emerged from the doorway of the palace to speed noiselessly across the plaza toward him.
-
-For half an hour Carthoris remained in the building, digging for water and gaining the few much-needed drops which were the fruits of his labour. Then he rose and slowly left the structure. Scarce had he stepped beyond the threshold than twelve Torquasian warriors leaped upon him.
-
-No time then to draw long-sword; but swift from his harness flew his long, slim dagger, and as he went down beneath them more than a single green heart ceased beating at the bite of that keen point.
-
-Then they overpowered him and took his weapons away; but only nine of the twelve warriors who had crossed the plaza returned with their prize.
-
-===Chinese===
-可卡托里斯纵然对周围漫不经心，别的眼睛却不曾：它们注视着他走进广场，跟随着他缓慢的脚步，走向那座大理石建筑——里面藏着一眼细微的、半被淤塞的泉水，要得水，只能在盖住泉眼的红沙里刨出一个深坑。
-
-就在那赫利乌姆人走进那栋小建筑时，宫殿门口涌出十来条魁伟怪异的身影，无声无息地疾掠过广场，朝他而去。
-
-卡托里斯在建筑里待了半个钟头，挖水挖出了那么弥足珍贵的几滴，那是他辛劳的全部果实。然后他起身，缓步走出建筑。他前脚刚迈过门槛，十二个托夸斯战士便朝他扑了上来。
-
-那时哪还来得及拔长剑；但他那柄细长的匕首迅即从挽具上飞到手中。他倒在众敌之下时，不止一颗绿人的心脏在那锋利尖刃的噬咬下停止了跳动。
-
-接着他们制服了他，缴了他的兵器；可横穿广场而来的十二个战士，带着猎物回去的只有九个。
-
-===Original===
-They dragged their prisoner roughly to the palace pits, where in utter darkness they chained him with rusty links to the solid masonry of the wall.
-
-“Tomorrow Thar Ban will speak with you,” they said. “Now he sleeps. But great will be his pleasure when he learns who has wandered amongst us﻿—and great will be the pleasure of Hortan Gur when Thar Ban drags before him the mad fool who dared prick the great jeddak with his sword.”
-
-Then they left him to the silence and the darkness.
-
-For what seemed hours Carthoris squatted upon the stone floor of his prison, his back against the wall in which was sunk the heavy eye-bolt that secured the chain that held him.
-
-Then, from out of the mysterious blackness before him, there came to his ears the sound of naked feet moving stealthily upon stone﻿—approaching nearer and nearer to where he lay, unarmed and defenceless.
-
-===Chinese===
-他们把俘虏粗暴地拖到宫殿的地牢，在伸手不见五指的黑暗里，用生锈的锁链把他锁在坚实的墙垣砖石上。
-
-「明天撒·班会来会一会你，」他们说，「这会儿他睡了。等他知道闯到咱们中间来的是谁，保管乐坏了——等撒·班把那个胆敢用剑戳伤伟大杰达克的疯子拖到霍尔坦·古尔（Hortan Gur）面前，他也保管乐坏了。」
-
-说完，他们把他丢给了寂静与黑暗。
-
-仿佛过了好几个钟头，卡托里斯蹲在牢房的石地上，背靠着墙——墙上凿进一枚沉重的吊环螺栓，拴着他的锁链。
-
-然后，从前方神秘的黑暗里，传来赤足在石头上悄悄移动的声音——离他赤手空拳、无遮无掩躺着的地方越来越近，越来越近。
-
-===Original===
-Minutes passed﻿—minutes that seemed hours﻿—during which time periods of sepulchral silence would be followed by a repetition of the uncanny scraping of naked feet slinking warily upon him.
-
-At last he heard a sudden rush of unshod soles across the empty blackness, and at a little distance a scuffling sound, heavy breathing, and once what he thought the muttered imprecation of a man battling against great odds. Then the clanging of a chain, and a noise as of the snapping back against stone of a broken link.
-
-Again came silence. But for a moment only. Now he heard once more the soft feet approaching him. He thought that he discerned wicked eyes gleaming fearfully at him through the darkness. He knew that he could hear the heavy breathing of powerful lungs.
-
-Then came the rush of many feet toward him, and the *things* were upon him.
-
-Hands terminating in manlike fingers clutched at his throat and arms and legs. Hairy bodies strained and struggled against his own smooth hide as he battled in grim silence against these horrid foemen in the darkness of the pits of ancient Aaanthor.
-
-===Chinese===
-一分钟一分钟过去——那几分钟仿佛几个钟头——其间，坟茔般的死寂一阵阵被打破，又响起那赤足鬼鬼祟祟朝他潜来时诡异的摩擦声。
-
-终于，他听见赤裸的脚掌突然冲过空荡荡的黑暗，在不远处响起扭打声、粗重的喘息，还有一次像是有人以寡敌众时低声的咒骂。接着是锁链的哗啦声，和断环弹回石壁上的脆响。
-
-寂静再度降临，却只一瞬。此刻他又听见那轻软的脚步朝他逼近。他觉得黑暗中有一双双凶恶的眼睛在阴森森地盯着自己闪光。他知道自己听得见强有力的肺叶沉重的呼吸。
-
-接着，许多只脚一齐朝他冲来，那些东西扑到了他身上。
-
-一双双长着人样手指的手掐向他的咽喉、手臂和双腿。毛茸茸的躯体挤压扭动，抵着他光滑的皮肤。他在古阿南索地牢的黑暗里，闷声与这些可怕的敌人搏斗。
-
-===Original===
-Thewed like some giant god was Carthoris of Helium, yet in the clutches of these unseen creatures of the pit’s Stygian night he was helpless as a frail woman.
-
-Yet he battled on, striking futile blows against great, hispid breasts he could not see; feeling thick, squat throats beneath his fingers; the drool of saliva upon his cheek, and hot, foul breath in his nostrils.
-
-Fangs, too, mighty fangs, he knew were close, and why they did not sink into his flesh he could not guess.
-
-At last he became aware of the mighty surging of a number of his antagonists back and forth upon the great chain that held him, and presently came the same sound that he had heard at a little distance from him a short time before he had been attacked﻿—his chain had parted and the broken end snapped back against the stone wall.
-
-Now he was seized upon either side and dragged at a rapid pace through the dark corridors﻿—toward what fate he could not even guess.
-
-At first he had thought his foes might be of the tribe of Torquas, but their hairy bodies belied that belief. Now he was at last quite sure of their identity, though why they had not killed and devoured him at once he could not imagine.
-
-===Chinese===
-赫利乌姆的卡托里斯筋骨强健如天神，可落在这地牢冥夜中看不见的魔物爪里，他虚弱得像个不堪一击的女子。
-
-但他仍战斗不止，朝那些看不见的粗硬多毛的胸膛挥出徒劳的一拳拳；指下摸到又粗又短的脖颈；脸上淌着涎水，鼻端喷着火热的臭气。
-
-还有獠牙，巨大的獠牙，他知道就在近旁——它们为何不咬进他的血肉，他猜不透。
-
-终于，他察觉有好几个敌手在他那条锁链上狠狠地来回拉拽，不多时，便响起了他遭袭前片刻在不远处听到过的那种声音——他的锁链断了，断头弹回石壁上。
-
-随即他被两侧抓住，被人飞快拖过黑暗的廊道——去迎接什么命运，他连猜也猜不着。
-
-起初他以为对手或许是托夸斯部族的人，可他们毛茸茸的躯体否定了这个想法。现在他终于完全确定了他们的身份，尽管他们为什么不当场杀了他吃掉，他仍无从想象。
-
-===Original===
-After half an hour or more of rapid racing through the underground passages that are a distinguishing feature of all Barsoomian cities, modern as well as ancient, his captors suddenly emerged into the moonlight of a courtyard, far from the central plaza.
-
-Immediately Carthoris saw that he was in the power of a tribe of the great white apes of Barsoom. All that had caused him doubt before as to the identity of his attackers was the hairiness of their breasts, for the white apes are entirely hairless except for a great shock bristling from their heads.
-
-Now he saw the cause of that which had deceived him﻿—across the chest of each of them were strips of hairy hide, usually of banth, in imitation of the harness of the green warriors who so often camped at their deserted city.
-
-Carthoris had read of the existence of tribes of apes that seemed to be progressing slowly toward higher standards of intelligence. Into the hands of such, he realized, he had fallen; but﻿—what were their intentions toward him?
-
-As he glanced about the courtyard, he saw fully fifty of the hideous beasts, squatting on their haunches, and at a little distance from him another human being, closely guarded.
-
-===Chinese===
-在地下通道里疾行了半个多钟头——地下通道是巴苏姆一切城池，无论今古，的共同特色——掳他的人忽然钻进一座院子的月光里，这里离中央广场已经很远。
-
-卡托里斯立刻看出，自己落在了巴苏姆大白猿一个部族的手里。先前让他认不准袭击者身份的，只有他们胸口的毛——因为大白猿除了头顶那一蓬炸开的乱毛，浑身是光的。
-
-现在他看清了让他受骗的缘故——他们每人的胸膛上都横着几条带毛的兽皮，多半是班斯皮，模仿着绿人战士的挽具；那些绿人常来这座荒城扎营。
-
-卡托里斯读到过，有些猿人部族似乎正缓慢地向更高的智能水准进化。他明白了，自己正是落进了这样一族手里；可是——他们打算把他怎么样？
-
-他环顾院子，看见足足五十头丑陋的畜生蹲坐在那里，离他不远处还有一个人类，被严严实实地看守着。
-
-===Original===
-As his eyes met those of his fellow-captive a smile lit the other’s face, and: “*Kaor*, red man!” burst from his lips. It was Kar Komak, the bowman.
-
-“*Kaor!*” cried Carthoris, in response. “How came you here, and what befell the princess?”
-
-“Red men like yourself descended in mighty ships that sailed the air, even as the great ships of my distant day sailed the five seas,” replied Kar Komak. “They fought with the green men of Torquas. They slew Komal, god of Lothar. I thought they were your friends, and I was glad when finally those of them who survived the battle carried the red girl to one of the ships and sailed away with her into the safety of the high air.
-
-“Then the green men seized me, and carried me to a great, empty city, where they chained me to a wall in a black pit. Afterward came these and dragged me hither. And what of you, red man?”
-
-Carthoris related all that had befallen him, and as the two men talked the great apes squatted about them watching them intently.
-
-===Chinese===
-他的目光与那位难友的眼睛相遇，对方脸上绽开笑容：「考尔，红人！」脱口而出。正是弓手卡·科马克。
-
-「考尔！」卡托里斯应道，「你怎么到了这里？公主又遭遇了什么？」
-
-「和你一样的红人，乘着航行天空的巨船降临，就像我那个遥远时代的大船航行五大洋一样，」卡·科马克答道，「他们与托夸斯的绿人交战。他们杀了洛萨的神兽科马尔（Komal）。我当他们是你的朋友，所以当最后幸存下来的那些人把红族姑娘带上其中一艘船、载着她驶入高空的平安之地时，我心里很高兴。
-
-「后来绿人抓住我，把我带到一座巨大的空城，把我锁在黑牢的墙上。再后来这些东西来了，把我拖到这儿。你呢，红人？」
-
-卡托里斯把自己的遭遇讲了一遍。两人交谈时，大猿们蹲坐在四周，目不转睛地盯着他们。
-
-===Original===
-“What are we to do now?” asked the bowman.
-
-“Our case looks rather hopeless,” replied Carthoris ruefully. “These creatures are born man-eaters. Why they have not already devoured us I cannot imagine﻿—there!” he whispered. “See? The end is coming.”
-
-Kar Komak looked in the direction Carthoris indicated to see a huge ape advancing with a mighty bludgeon.
-
-“It is thus they like best to kill their prey,” said Carthoris.
-
-“Must we die without a struggle?” asked Kar Komak.
-
-“Not I,” replied Carthoris, “though I know how futile our best defence must be against these mighty brutes! Oh, for a long-sword!”
-
-“Or a good bow,” added Kar Komak, “and a utan of bowmen.”
-
-===Chinese===
-「我们现在怎么办？」弓手问。
-
-「我们的处境看来相当无望，」卡托里斯惨然答道，「这些畜生生来吃人。他们为什么还没把我们吃掉，我想不透——瞧！」他低声道，「看见没？末日到了。」
-
-卡·科马克朝卡托里斯指的方向望去，只见一头巨猿提着一根大棒逼来。
-
-「他们就喜欢这样杀猎物。」卡托里斯说。
-
-「难道我们束手待毙不成？」卡·科马克问。
-
-「我可不，」卡托里斯答道，「虽然我知道，就算拼尽全力，在这些庞然大物面前也是徒劳！唉，要有柄长剑多好！」
-
-「或者一张好弓，」卡·科马克补了一句，「再有一乌坦（utan）弓手。」
-
-===Original===
-At the words Carthoris half sprang to his feet, only to be dragged roughly down by his guard.
-
-“Kar Komak!” he cried. “Why cannot you do what Tario and Jav did? They had no bowmen other than those of their own creation. You must know the secret of their power. Call forth your own utan, Kar Komak!”
-
-The Lotharian looked at Carthoris in wide-eyed astonishment as the full purport of the suggestion bore in upon his understanding.
-
-“Why not?” he murmured.
-
-The savage ape bearing the mighty bludgeon was slinking toward Carthoris. The Heliumite’s fingers were working as he kept his eyes upon his executioner. Kar Komak bent his gaze penetratingly upon the apes. The effort of his mind was evidenced in the sweat upon his contracted brows.
-
-The creature that was to slay the red man was almost within arm’s reach of his prey when Carthoris heard a hoarse shout from the opposite side of the courtyard. In common with the squatting apes and the demon with the club he turned in the direction of the sound, to see a company of sturdy bowmen rushing from the doorway of a nearby building.
-
-===Chinese===
-这话让卡托里斯半跳起来，却被看守粗暴地拽了回去。
-
-「卡·科马克！」他喊道，「你为什么不能做塔里奥（Tario）和贾夫（Jav）做过的事？除了自己造出来的，他们没有别的弓手。你一定知道他们那力量的秘密。唤出你自己的乌坦来，卡·科马克！」
-
-这建议的全部含义灌进洛萨人的理解，卡·科马克睁大眼睛，惊愕地望着卡托里斯。
-
-「为什么不能呢？」他喃喃道。
-
-那头提着大棒的凶猿正朝卡托里斯潜行逼近。赫利乌姆人眼睛盯着刽子手，手指不停抠动。卡·科马克把目光灼灼地投在猿群身上，他紧锁的眉头上沁出的汗，正是他心力交瘁的明证。
-
-那头要杀红人的畜生眼看只差一臂就够着猎物了，卡托里斯忽然听到院子对面传来一声嘶哑的呼喝。他与蹲坐的猿群和持棒的恶魔一齐朝声音的方向转过头去，只见一队剽悍的弓手正从附近一栋建筑的门口冲出来。
-
-===Original===
-With screams of rage the apes leaped to their feet to meet the charge. A volley of arrows met them halfway, sending a dozen rolling lifeless to the ground. Then the apes closed with their adversaries. All their attention was occupied by the attackers﻿—even the guard had deserted the prisoners to join in the battle.
-
-“Come!” whispered Kar Komak. “Now may we escape while their attention is diverted from us by my bowmen.”
-
-“And leave those brave fellows leaderless?” cried Carthoris, whose loyal nature revolted at the merest suggestion of such a thing.
-
-Kar Komak laughed.
-
-“You forget,” he said, “that they are but thin air﻿—figments of my brain. They will vanish, unscathed, when we have no further need for them. Praised be your first ancestor, redman, that you thought of this chance in time! It would never have occurred to me to imagine that I might wield the same power that brought me into existence.”
-
-===Chinese===
-猿群怒啸着跳起来迎击。一阵箭雨半路迎头罩下，打翻了一打畜生，滚在地上没了声息。随后猿群与对手短兵相接。他们全部心神都被进攻者占了——连看守也撇下俘虏加入战团。
-
-「走！」卡·科马克低声道，「趁我那些弓手引开他们的注意，咱们现在可以逃了。」
-
-「丢下那些勇敢的家伙不管，让他们群龙无首？」卡托里斯喊道，他忠义的品性对这念头连一丝一毫也容忍不下。
-
-卡·科马克笑了。
-
-「你忘了，」他说，「他们不过是一缕清气——我脑中的造物。等我们不再需要他们，他们自会毫发无伤地消散。赞美你的先祖吧，红人，亏你及时想到这一招！要我自己是万万想不到的——我竟也能运用那股把我造出来的力量。」
-
-===Original===
-“You are right,” said Carthoris. “Still, I hate to leave them, though there is naught else to do,” and so the two turned from the courtyard, and making their way into one of the broad avenues, crept stealthily in the shadows of the building toward the great central plaza upon which were the buildings occupied by the green warriors when they visited the deserted city.
-
-When they had come to the plaza’s edge Carthoris halted.
-
-“Wait here,” he whispered. “I go to fetch thoats, since on foot we may never hope to escape the clutches of these green fiends.”
-
-To reach the courtyard where the thoats were kept it was necessary for Carthoris to pass through one of the buildings which surrounded the square. Which were occupied and which not he could not even guess, so he was compelled to take considerable chances to gain the enclosure in which he could hear the restless beasts squealing and quarrelling among themselves.
-
-Chance carried him through a dark doorway into a large chamber in which lay a score or more green warriors wrapped in their sleeping silks and furs. Scarce had Carthoris passed through the short hallway that connected the door of the building and the great room beyond it than he became aware of the presence of something or someone in the hallway through which he had but just passed.
-
-He heard a man yawn, and then, behind him, he saw the figure of a sentry rise from where the fellow had been dozing, and stretching himself resume his wakeful watchfulness.
-
-===Chinese===
-「你说得对，」卡托里斯说，「可我还是不忍丢下他们，尽管也别无他法。」于是两人离开院子，走进一条宽阔的大道，贴着建筑的阴影悄悄潜行，朝中央大广场而去——绿人们来这座荒城时，就住在广场边的那几栋建筑里。
-
-到了广场边上，卡托里斯停住脚。
-
-「在这儿等着，」他低声说，「我去牵索阿特，靠两条腿，咱们休想逃出这些绿魔的爪心。」
-
-要去关索阿特的院子，卡托里斯必须穿过广场周围的一栋建筑。哪栋有人哪栋没人，他连猜都没处猜，只好冒相当的风险摸进那圈围场——里面已听得见不安分的畜生们在嘶叫争斗。
-
-运气把他引过一个黑黑的门洞，进了一间大屋，里面躺着二十来个绿人战士，裹在各自的睡绸与毛皮里。卡托里斯刚穿过连接楼门与里面大屋的那截短廊，便察觉到方才走过的廊道里有什么东西、或什么人。
-
-他听见一个人打了个哈欠，接着，身后一个哨兵的身影从打盹的地方站起来，伸了个懒腰，重新恢复清醒的警戒。
-
-===Original===
-Carthoris realized that he must have passed within a foot of the warrior, doubtless rousing him from his slumber. To retreat now would be impossible. Yet to cross through that roomful of sleeping warriors seemed almost equally beyond the pale of possibility.
-
-Carthoris shrugged his broad shoulders and chose the lesser evil. Warily he entered the room. At his right, against the wall, leaned several swords and rifles and spears﻿—extra weapons which the warriors had stacked here ready to their hands should there be a night alarm calling them suddenly from slumber. Beside each sleeper lay his weapon﻿—these were never far from their owners from childhood to death.
-
-The sight of the swords made the young man’s palm itch. He stepped quickly to them, selecting two short-swords﻿—one for Kar Komak, the other for himself; also some trappings for his naked comrade.
-
-Then he started directly across the centre of the apartment among the sleeping Torquasians.
-
-Not a man of them moved until Carthoris had completed more than half of the short though dangerous journey. Then a fellow directly in his path turned restlessly upon his sleeping silks and furs.
-
-===Chinese===
-卡托里斯意识到，自己方才必定是从离那战士不到一英尺的地方走过的，八成把人家从睡梦里惊醒了。此刻要退回去已不可能，可要穿过那满屋沉睡的战士，看来也几乎同样没有可能。
-
-卡托里斯耸了耸宽阔的肩膀，两害相权取其轻。他小心翼翼地进屋。右手边靠墙立着几柄剑、几杆步枪和长矛——那是战士们堆在此处的备用兵器，一旦夜间警讯把他们从睡梦中惊起，伸手可及。每个睡着的人身边都躺着自己的兵器——从童年到死亡，这些东西从不离主人左右。
-
-看见了剑，年轻人手心发痒。他快步过去，挑了两柄短剑——一柄给卡·科马克，一柄留给自己；还给赤身的同伴拿了些装束。
-
-随后他径直穿过屋子中央，从沉睡的托夸斯人中间走过去。
-
-直到卡托里斯走完这段虽短却凶险的路程的大半，都没有一个人动。这时，正挡在他去路上的一个家伙在睡绸与毛皮里不安地翻了个身。
-
-===Original===
-The Heliumite paused above him, one of the short-swords in readiness should the warrior awaken. For what seemed an eternity to the young prince the green man continued to move uneasily upon his couch, then, as though actuated by springs, he leaped to his feet and faced the red man.
-
-Instantly Carthoris struck, but not before a savage grunt escaped the other’s lips. In an instant the room was in turmoil. Warriors leaped to their feet, grasping their weapons as they rose, and shouting to one another for an explanation of the disturbance.
-
-To Carthoris all within the room was plainly visible in the dim light reflected from without, for the further moon stood directly at zenith; but to the eyes of the newly-awakened green men objects as yet had not taken on familiar forms﻿—they but saw vaguely the figures of warriors moving about their apartment.
-
-Now one stumbled against the corpse of him whom Carthoris had slain. The fellow stooped and his hand came in contact with the cleft skull. He saw about him the giant figures of other green men, and so he jumped to the only conclusion that was open to him.
-
-“The Thurds!” he cried. “The Thurds are upon us! Rise, warriors of Torquas, and drive home your swords within the hearts of Torquas’ ancient enemies!”
-
-Instantly the green men began to fall upon one another with naked swords. Their savage lust of battle was aroused. To fight, to kill, to die with cold steel buried in their vitals! Ah, that to them was Nirvana.
-
-===Chinese===
-赫利乌姆人在他上方停住，一柄短剑待命，防那战士醒来。绿人在卧榻上辗转反侧，对年轻的王子来说漫长得像一整个永世，然后，那人像装了弹簧似的跳将起来，正对着红人。
-
-卡托里斯即刻出手，却还是慢了一步——对方唇间已漏出一声粗野的咕噜。顷刻间满屋大乱。战士们纷纷跳起，边起身边抓兵器，彼此呼喊着，追问出了什么乱子。
-
-对卡托里斯来说，屋内一切在从外面反射进来的微光里清晰可见，因为远月正当天顶；可在刚醒的绿人眼里，物件还没显出熟悉的形状——他们只依稀看见一个个战士的身影在屋里移动。
-
-这时有人绊在卡托里斯杀死的那具尸首上。那家伙俯下身，手碰到裂开的头颅。他看见四周都是绿人的魁伟身影，于是跳到了唯一能想到的结论上。
-
-「瑟尔德人（Thurds）！」他大喊，「瑟尔德人打来了！起来，托夸斯的战士们，把你们的剑捅进托夸斯宿敌的心窝里！」
-
-刹那间，绿人们便挥着出鞘的剑自相残杀起来。他们嗜战的野性被唤醒了。战斗，杀戮，带着插进要害的冰冷钢铁死去！啊，那于他们就是涅槃。
-
-===Original===
-Carthoris was quick to guess their error and take advantage of it. He knew that in the pleasure of killing they might fight on long after they had discovered their mistake, unless their attention was distracted by sight of the real cause of the altercation, and so he lost no time in continuing across the room to the doorway upon the opposite side, which opened into the inner court, where the savage thoats were squealing and fighting among themselves.
-
-Once here he had no easy task before him. To catch and mount one of these habitually rageful and intractable beasts was no child’s play under the best of conditions; but now, when silence and time were such important considerations, it might well have seemed quite hopeless to a less resourceful and optimistic man than the son of the great warlord.
-
-From his father he had learned much concerning the traits of these mighty beasts, and from Tars Tarkas, also, when he had visited that great green jeddak among his horde at Thark. So now he centred upon the work in hand all that he had ever learned about them from others and from his own experience, for he, too, had ridden and handled them many times.
-
-The temper of the thoats of Torquas appeared even shorter than their vicious cousins among the Tharks and Warhoons, and for a time it seemed unlikely that he should escape a savage charge on the part of a couple of old bulls that circled, squealing, about him; but at last he managed to get close enough to one of them to touch the beast. With the feel of his hand upon the sleek hide the creature quieted, and in answer to the telepathic command of the red man sank to its knees.
-
-In a moment Carthoris was upon its back, guiding it toward the great gate that leads from the courtyard through a large building at one end into an avenue beyond.
-
-The other bull, still squealing and enraged, followed after his fellow. There was no bridle upon either, for these strange creatures are controlled entirely by suggestion﻿—when they are controlled at all.
-
-Even in the hands of the giant green men bridle reins would be hopelessly futile against the mad savagery and mastodonic strength of the thoat, and so they are guided by that strange telepathic power with which the men of Mars have learned to communicate in a crude way with the lower orders of their planet.
-
-===Chinese===
-卡托里斯立刻猜破他们的错误，并加以利用。他知道，杀戮的快感会让他们即便发觉了误会也再打个没完，除非真凶现身岔开他们的注意。于是他抓紧时间继续穿过屋子，奔向对面那道门——门通向里面的围场，凶悍的索阿特正在那里嘶叫着互相打斗。
-
-一到这儿，摆在面前的可不是轻松差事。逮住并骑上这样一头惯常暴怒、桀骜难驯的畜生，即便在最好的条件下也绝非儿戏；何况眼下分秒必争、又须屏息敛声——换一个不像大统领之子那样足智多谋、乐观豁达的人，多半要觉得全然无望了。
-
-关于这些巨兽的习性，他从父亲那里学过许多，也从塔斯·塔卡斯那里学过——当年他去塔克，在那位伟大的绿人杰达克的部族中做客时。此刻，他把从旁人与自身经验中学到的一切都聚到眼前的活计上，因为他也曾多次骑乘、调教过它们。
-
-托夸斯的索阿特，性子似乎比它们在塔克人（Tharks）和瓦尔洪人（Warhoons）中的凶恶表亲还要暴躁。有一阵子，两头绕着他转圈嘶叫的老雄兽眼看就要发起凶猛冲撞，他似乎在劫难逃；但他终于挨近了其中一头，把手触到兽身上。手掌一贴上那油光水滑的皮，畜生便安静下来，应着红人的心灵感应指令，屈膝跪了下去。
-
-转瞬间卡托里斯已骑上它的背，引它奔向那扇大门——门从院子穿过一端的一栋大屋，通向外面的大道。
-
-另一头雄兽兀自嘶叫着、怒气冲冲，跟着同伴去了。两头都没笼头，因为这些奇特的生灵全凭暗示驾驭——它们若肯受驾驭的话。
-
-即便在绿人巨汉手里，缰绳笼头对付索阿特的疯狂凶暴和巨象般的力量也是全然无用，所以驭使他们的是那种奇异的心灵感应力——火星人凭它学会了与这颗行星上的低等生灵作粗浅的沟通。
-
-===Original===
-With difficulty Carthoris urged the two beasts to the gate, where, leaning down, he raised the latch. Then the thoat that he was riding placed his great shoulder to the skeel-wood planking, pushed through, and a moment later the man and the two beasts were swinging silently down the avenue to the edge of the plaza, where Kar Komak hid.
-
-Here Carthoris found considerable difficulty in subduing the second thoat, and as Kar Komak had never before ridden one of the beasts, it seemed a most hopeless job; but at last the bowman managed to scramble to the sleek back, and again the two beasts fled softly down the moss-grown avenues toward the open sea-bottom beyond the city.
-
-All that night and the following day and the second night they rode toward the northeast. No indication of pursuit developed, and at dawn of the second day Carthoris saw in the distance the waving ribbon of great trees that marked one of the long Barsoomian waterways.
-
-Immediately they abandoned their thoats and approached the cultivated district on foot. Carthoris also discarded the metal from his harness, or such of it as might serve to identify him as a Heliumite, or of royal blood, for he did not know to what nation belonged this waterway, and upon Mars it is always well to assume every man and nation your enemy until you have learned the contrary.
-
-It was mid-forenoon when the two at last entered one of the roads that cut through the cultivated districts at regular intervals, joining the arid wastes on either side with the great, white, central highway that follows through the centre from end to end of the far-reaching, threadlike farm lands.
-
-===Chinese===
-卡托里斯费了好大劲把两头畜生驱到门前，俯身拉开了门闩。随即，他骑的那头索阿特用巨大的肩膀顶住斯基尔木板，推门而出。片刻之后，一人两兽已悄然小跑着沿大道下行，来到广场边缘卡·科马克藏身的地方。
-
-在这里，降服第二头索阿特又让卡托里斯费了九牛二虎之力，而卡·科马克从未骑过这种畜生，这活儿看来全然无望；但弓手终于还是爬上了那油亮的兽背，两头畜生再度放轻蹄步，沿生苔的大道向城外开阔的海底奔去。
-
-他们整夜向东北而行，接着又是一整个白天，再一个整夜。没有一点遭追击的迹象。第二天拂晓，卡托里斯望见远处一带高树连成的起伏绿带，那正是一条巴苏姆长渠的标志。
-
-两人立刻舍弃索阿特，徒步走近耕作区。卡托里斯还摘掉了挽具上的金属饰件——凡可能表明他是赫利乌姆人、是王族血统的都摘了，因为他不知道这条水渠属于哪国。在火星上，把每个男人、每个国家都当作敌人，直到查明相反，永远是稳妥之法。
-
-上午过半，两人终于踏上一条道路。这样的道路每隔一段便穿过耕作区，把两侧的干旱荒原与那条伟大的中央白色大道连接起来——大道纵贯那一望无际、线一样细长的农田，从这头直通那头。
-
-===Original===
-The high wall surrounding the fields served as a protection against surprise by raiding green hordes, as well as keeping the savage banths and other carnivora from the domestic animals and the human beings upon the farms.
-
-Carthoris stopped before the first gate he came to, pounding for admission. The young man who answered his summons greeted the two hospitably, though he looked with considerable wonder upon the white skin and auburn hair of the bowman.
-
-After he had listened for a moment to a partial narration of their escape from the Torquasians, he invited them within, took them to his house and bade the servants there prepare food for them.
-
-As they waited in the low-ceiled, pleasant living room of the farmhouse until the meal should be ready, Carthoris drew his host into conversation that he might learn his nationality, and thus the nation under whose dominion lay the waterway where circumstance had placed him.
-
-“I am Hal Vas,” said the young man, “son of Vas Kor, of Dusar, a noble in the retinue of Astok, Prince of Dusar. At present I am Dwar of the Road for this district.”
-
-===Chinese===
-环田的高墙一防绿人部族来袭劫掠，二挡凶猛的班斯和其他食肉兽，护着农场上的家畜与人。
-
-卡托里斯在遇到的第一道门前停下，叩门求进。应门的年轻人殷勤地招呼了他们俩，只是打量弓手那白皮肤、赤褐色头发时，眼里满是惊奇。
-
-他听了一小段他们逃出托夸斯人之手的经过，便请他们进院，领他们到自家宅中，吩咐仆人备饭。
-
-两人在农舍天花低矮、清爽宜人的起居室里等饭好，卡托里斯引着主人攀谈，好探明他的国籍，从而查明这条水渠——命运把他抛到的地方——究竟在哪国治下。
-
-「我叫哈尔·瓦斯（Hal Vas），」年轻人说，「杜萨尔人，瓦斯·科尔之子，杜萨尔王子阿斯托克扈从中的一名贵族。眼下我是本区的道路德瓦尔（Dwar of the Road）。」
-
-===Original===
-Carthoris was very glad that he had not disclosed his identity, for though he had no idea of anything that had transpired since he had left Helium, or that Astok was at the bottom of all his misfortunes, he well knew that the Dusarian had no love for him, and that he could hope for no assistance within the dominions of Dusar.
-
-“And who are you?” asked Hal Vas. “By your appearance I take you for a fighting man, but I see no insignia upon your harness. Can it be that you are a panthan?”
-
-Now, these wandering soldiers of fortune are common upon Barsoom, where most men love to fight. They sell their services wherever war exists, and in the occasional brief intervals when there is no organized warfare between the red nations, they join one of the numerous expeditions that are constantly being dispatched against the green men in protection of the waterways that traverse the wilder portions of the globe.
-
-When their service is over they discard the metal of the nation they have been serving until they shall have found a new master. In the intervals they wear no insignia, their war-worn harness and grim weapons being sufficient to attest their calling.
-
-===Chinese===
-卡托里斯暗自庆幸没有暴露身份。虽然他全然不知离开赫利乌姆后发生的一切，也不知道阿斯托克正是他一切灾祸的根子，但他很清楚杜萨尔人对他没有好感，在杜萨尔疆域之内休想指望任何援助。
-
-「那么你是谁？」哈尔·瓦斯问，「看你这副模样，是个打仗的行伍中人，可你挽具上又没有徽记。莫非你是个潘森（panthan）？」
-
-这类四处漂泊的雇佣兵在巴苏姆很常见——那里大多数男人都好战。哪里有战争，他们就把力气卖到哪里。红人诸国之间偶尔短暂无战事的间歇里，他们便加入一场场远征——此类征讨源源不断地派往绿人那边，为的是保护那些穿越蛮荒之地的水渠。
-
-一桩差事完结，他们便摘下所效力国家的金属徽记，直到寻得新主。间歇期里他们不佩任何徽记，那身久经战阵的挽具和寒光凛凛的兵器，足以表明他们的营生。
-
-===Original===
-The suggestion was a happy one, and Carthoris embraced the chance it afforded to account satisfactorily for himself. There was, however, a single drawback. In times of war such panthans as happened to be within the domain of a belligerent nation were compelled to don the insignia of that nation and fight with her warriors.
-
-As far as Carthoris knew Dusar was not at war with any other nation, but there was never any telling when one red nation would be flying at the throat of a neighbour, even though the great and powerful alliance at the head of which was his father, John Carter, had managed to maintain a long peace upon the greater portion of Barsoom.
-
-A pleasant smile lighted Hal Vas’ face as Carthoris admitted his vocation.
-
-“It is well,” exclaimed the young man, “that you chanced to come hither, for here you will find the means of obtaining service in short order. My father, Vas Kor, is even now with me, having come hither to recruit a force for the new war against Helium.”
-
-===Chinese===
-这提议来得正好，卡托里斯抓住机会，把自己的来历圆了过去。不过有一桩小小的不利：战时，凡恰在交战国境内的潘森，都得披上该国的徽记，与其战士并肩作战。
-
-就卡托里斯所知，杜萨尔眼下没有和任何国家交战，可红人诸国几时掐住邻国咽喉，从来没个准——纵然由他父亲约翰·卡特挂帅的那个强大联盟，已设法在巴苏姆大部维持了长久的和平。
-
-卡托里斯认下自己的行当，哈尔·瓦斯脸上漾起一团喜滋滋的笑。
-
-「太好了，」年轻人高声道，「你来得正巧，在这儿，你很快就能找到投军的机会。我父亲瓦斯·科尔眼下就在我这里——他正是来此为对赫利乌姆的新战争招募一支兵马的。」
-
-## X Kar Komak, the Bowman / X 弓手卡·科马克
-
-===Original===
-As Carthoris moved through the forest toward the distant cliffs with Thuvia’s hand still tight pressed in his, he wondered a little at the girl’s continued silence, yet the contact of her cool palm against his was so pleasant that he feared to break the spell of her newfound reliance in him by speaking.
-
-Onward through the dim wood they passed until the shadows of the quick coming Martian night commenced to close down upon them. Then it was that Carthoris turned to speak to the girl at his side.
-
-They must plan together for the future. It was his idea to pass through the cliffs at once if they could locate the passage, and he was quite positive that they were now close to it; but he wanted her assent to the proposition.
-
-As his eyes rested upon her, he was struck by her strangely ethereal appearance. She seemed suddenly to have dissolved into the tenuous substance of a dream, and as he continued to gaze upon her, she faded slowly from his sight.
-
-===Chinese===
-卡托里斯穿过森林，朝远处的峭壁走去，图维亚的手仍紧紧攥在他手里。姑娘一路沉默不语，他略感纳闷，可她那微凉的手心贴着他的手掌，感觉如此美好，他生怕一开口说话，便破了这份她新生的信赖的魔咒。
-
-两人在幽暗的林中一路前行，直到疾速降临的火星之夜的暗影开始向他们合拢。这时，卡托里斯才转身，想对身边的姑娘说话。
-
-他们得一起商量往后的打算。他的主意是：若能找到那条通道，就立刻穿出峭壁。他确信他们此刻已离通道不远；但这桩提议，他要征得她的首肯。
-
-可当他的目光落在她身上时，她那缥缈得出奇的样子令他一怔。她仿佛倏然化作了梦幻的稀薄质料，他再凝神望去，她已缓缓从他的视野里淡去了。
-
-===Original===
-For an instant he was dumbfounded, and then the whole truth flashed suddenly upon him. Jav had caused him to believe that Thuvia was accompanying him through the wood while, as a matter of fact, he had detained the girl for himself!
-
-Carthoris was horrified. He cursed himself for his stupidity, and yet he knew that the fiendish power which the Lotharian had invoked to confuse him might have deceived any.
-
-Scarce had he realized the truth than he had started to retrace his steps toward Lothar, but now he moved at a trot, the Earthly thews that he had inherited from his father carrying him swiftly over the soft carpet of fallen leaves and rank grass.
-
-*Thuria*’s brilliant light flooded the plain before the walled city of Lothar as Carthoris broke from the wood opposite the great gate that had given the fugitives egress from the city earlier in the day.
-
-===Chinese===
-他一时呆若木鸡，随即整个真相电光般照亮了他。贾夫让他相信陪他穿林的是图维亚，实际上，那家伙把姑娘强留下，是为了他自己！
-
-卡托里斯惊骇万分。他咒骂自己的愚蠢，但他也知道，那洛萨人唤来迷惑他的邪恶魔力，换了谁都可能上当。
-
-一明白真相，他便掉头折返洛萨，而此刻他已放开小跑，从父亲那里承袭的地球人筋骨，载着他飞快掠过落叶与茂草织就的柔软地毯。
-
-卡托里斯冲出树林时，图里亚的清辉正泼满洛萨城垣前的平原。他现身之处，正对着那座大门——当天早些时候，逃亡者们正是从那里出了城。
-
-===Original===
-At first he saw no indication that there was another than himself anywhere about. The plain was deserted. No myriad bowmen camped now beneath the overhanging verdure of the giant trees. No gory heaps of tortured dead defaced the beauty of the scarlet sward. All was silence. All was peace.
-
-The Heliumite, scarce pausing at the forest’s verge, pushed on across the plain toward the city, when presently he descried a huddled form in the grass at his feet.
-
-It was the body of a man, lying prone. Carthoris turned the figure over upon its back. It was Jav, but torn and mangled almost beyond recognition.
-
-The prince bent low to note if any spark of life remained, and as he did so the lids raised and dull, suffering eyes looked up into his.
-
-===Chinese===
-起初，他看不出周围除自己之外还有任何人迹。平原空空荡荡。巨树低垂的浓荫下，再没有万千弓手扎营。再没有血肉模糊、横遭荼毒的尸堆玷污猩红草坪的美。万籁俱寂，一派升平。
-
-赫利乌姆人在林边几乎未作停留，便直穿平原向城而去。走着走着，他忽见脚边草丛里蜷着一团东西。
-
-那是一具男人的尸身，俯卧着。卡托里斯把那身影翻过来仰面朝天。是贾夫，只是被撕咬得血肉模糊，几乎认不出来了。
-
-王子俯下身，探看是否还有一息尚存。就在这时，那双眼睑抬了起来，一双饱含痛苦、黯淡无光的眼睛仰望着他。
-
-===Original===
-“The Princess of Ptarth!” cried Carthoris. “Where is she? Answer me, man, or I complete the work that another has so well begun.”
-
-“Komal,” muttered Jav. “He sprang upon me ﻿… and would have devoured me but for the girl. Then they went away together into the wood﻿—the girl and the great banth ﻿… her fingers twined in his tawny mane.”
-
-“Which way went they?” asked Carthoris.
-
-“There,” replied Jav faintly, “toward the passage through the cliffs.”
-
-The Prince of Helium waited to hear no more, but springing to his feet, raced back again into the forest.
-
-===Chinese===
-「普塔斯公主！」卡托里斯喊道，「她在哪儿？回答我，你这家伙，不然我就替人把你开了个好头的工作收个尾。」
-
-「科马尔，」贾夫喃喃道，「它扑到我身上……若不是那姑娘，早把我吞了。后来他们一起进了树林——姑娘和那头大班斯……她的手指还缠在它黄褐色的鬃毛里。」
-
-「他们往哪边去了？」卡托里斯问。
-
-「那边，」贾夫有气无力地答道，「往穿崖的通道去了。」
-
-赫利乌姆王子再不等多听一个字，纵身而起，又奔回森林里去了。
-
-===Original===
-It was dawn when he reached the mouth of the dark tunnel that would lead him to the other world beyond this valley of ghostly memories and strange hypnotic influences and menaces.
-
-Within the long, dark passages he met with no accident or obstacle, coming at last into the light of day beyond the mountains, and no great distance from the southern verge of the domains of the Torquasians, not more than one hundred and fifty haad at the most.
-
-From the boundary of Torquas to the city of Aaanthor is a distance of some two hundred haads, so that the Heliumite had before him a journey of more than one hundred and fifty Earth miles between him and Aaanthor.
-
-He could at best but hazard a chance guess that toward Aaanthor Thuvia would take her flight. There lay the nearest water, and there might be expected some day a rescuing party from her father’s empire; for Carthoris knew Thuvan Dihn well enough to know that he would leave no stone unturned until he had tracked down the truth as to his daughter’s abduction, and learned all that there might be to learn of her whereabouts.
-
-===Chinese===
-抵达那条黑暗隧道口时，天已破晓。隧道将引他走出这个山谷——一个鬼影幢幢的记忆、离奇的催眠暗示与威胁交织的山谷——去往另一边的世界。
-
-在长长的黑暗甬道里，他未遭任何意外与阻碍，终于走到群山之外的天光之下，离托夸斯人疆域的南缘已不远——至多不过一百五十 haad（哈德，巴苏姆英里）。
-
-从托夸斯边界到阿南索城，约有二百 haad 的路程，也就是说，这位赫利乌姆人面前摆着一段一百五十多地球英里的旅程。
-
-他至多能碰运气地猜，图维亚会朝阿南索逃。那里有最近的水源，或许有一天还能盼来她父邦的救援队伍；因为卡托里斯深知图万·丁的为人：不查清女儿被掳的真相，不把她下落查个水落石出，他绝不会罢休。
-
-===Original===
-He realized, of course, that the trick which had laid suspicion upon him would greatly delay the discovery of the truth, but little did he guess to what vast proportions had the results of the villainy of Astok of Dusar already grown.
-
-Even as he emerged from the mouth of the passage to look across the foothills in the direction of Aaanthor, a Ptarth battle fleet was winging its majestic way slowly toward the twin cities of Helium, while from far distant Kaol raced another mighty armada to join forces with its ally.
-
-He did not know that in the face of the circumstantial evidence against him even his own people had commenced to entertain suspicions that he might have stolen the Ptarthian princess.
-
-He did not know of the lengths to which the Dusarians had gone to disrupt the friendship and alliance which existed between the three great powers of the eastern hemisphere﻿—Helium, Ptarth and Kaol.
-
-===Chinese===
-他当然明白，那个栽赃于他的诡计会大大耽搁真相的揭晓；可杜萨尔的阿斯托克那桩毒计已经酿成多大的祸事，他就几乎无从想象了。
-
-就在他步出隧道口、眺望阿南索方向群丘的当口，一支普塔斯战斗舰队正庄严地振翼缓行，朝赫利乌姆双城而去；与此同时，从遥远的考尔，另一支强大的舰队正疾驰而来，与盟邦会师。
-
-他不知道，面对对他不利的种种旁证，连他自己的族人也开始起了疑心，疑心可能是他劫走了普塔斯公主。
-
-他不知道杜萨尔人为了离间东半球三大强权——赫利乌姆、普塔斯与考尔——之间的友谊与同盟，已经走到了多远的地步。
-
-===Original===
-How Dusarian emissaries had found employment in important posts in the foreign offices of the three great nations, and how, through these men, messages from one jeddak to another were altered and garbled until the patience and pride of the three rulers and former friends could no longer endure the humiliations and insults contained in these falsified papers﻿—not any of this he knew.
-
-Nor did he know how even to the last John Carter, Warlord of Mars, had refused to permit the jeddak of Helium to declare war against either Ptarth or Kaol, because of his implicit belief in his son, and that eventually all would be satisfactorily explained.
-
-And now two great fleets were moving upon Helium, while the Dusarian spies at the court of Tardos Mors saw to it that the twin cities remained in ignorance of their danger.
-
-===Chinese===
-杜萨尔的密使如何在三大国的外朝谋得要职，如何借这些人之手，把一位杰达克致另一位杰达克的国书篡改得面目全非，直到三位昔日友好的君主的耐心与自尊再也承受不住这些伪造文书中的羞辱与冒犯——这一切，他都一无所知。
-
-他也不知道，直到最后，火星大统领约翰·卡特仍不肯让赫利乌姆的杰达克对普塔斯或考尔宣战，因为他绝对信任自己的儿子，相信一切终将得到圆满的解释。
-
-如今两支大舰队正朝赫利乌姆进逼，而潜伏在塔多斯·莫尔斯（Tardos Mors）宫廷里的杜萨尔奸细，则确保双城对临头的大祸一无所知。
-
-===Original===
-War had been declared by Thuvan Dihn, but the messenger who had been dispatched with the proclamation had been a Dusarian who had seen to it that no word of warning reached the twin cities of the approach of a hostile fleet.
-
-For several days diplomatic relations had been severed between Helium and her two most powerful neighbors, and with the departure of the ministers had come a total cessation of wireless communication between the disputants, as is usual upon Barsoom.
-
-But of all this Carthoris was ignorant. All that interested him at present was the finding of Thuvia of Ptarth. Her trail beside that of the huge banth had been well marked to the tunnel, and was once more visible leading southward into the foothills.
-
-As he followed rapidly downward toward the dead sea-bottom, where he knew he must lose the spoor in the resilient ochre vegetation, he was suddenly surprised to see a naked man approaching him from the northeast.
-
-===Chinese===
-图万·丁已经宣战，可奉命递送宣战书的信使却是个杜萨尔人，此人设法没让半点风声传进双城——敌军舰队来犯的警报，一个字也没送到。
-
-几天来，赫利乌姆与其两个最强大邻邦的外交关系已经断绝；随着公使们离任，争端各方之间的无线电通讯也完全中止——巴苏姆上惯常如此。
-
-可这一切卡托里斯全都不知道。眼下他心心念念的，只有找到普塔斯的图维亚。她与那头巨班斯并行的踪迹到隧道口一直清晰，此刻又显现出来，向南延伸进丘陵地带。
-
-他循踪疾下，朝死海底而去——他知道到了那里，踪迹必将没入那富有弹性的赭色植被——忽然，他惊讶地看见一个赤身裸体的男人从东北方向朝他走来。
-
-===Original===
-As the fellow drew closer, Carthoris halted to await his coming. He knew that the man was unarmed, and that he was apparently a Lotharian, for his skin was white and his hair auburn.
-
-He approached the Heliumite without sign of fear, and when quite close called out the cheery Barsoomian “*kaor*” of greeting.
-
-“Who are you?” asked Carthoris.
-
-“I am Kar Komak, odwar of the bowmen,” replied the other. “A strange thing has happened to me. For ages Tario has been bringing me into existence as he needed the services of the army of his mind. Of all the bowmen it has been Kar Komak who has been oftenest materialized.
-
-“For a long time Tario has been concentrating his mind upon my permanent materialization. It has been an obsession with him that some day this thing could be accomplished and the future of Lothar assured. He asserted that matter was nonexistent except in the imagination of man﻿—that all was mental, and so he believed that by persisting in his suggestion he could eventually make of me a permanent suggestion in the minds of all creatures.
-
-===Chinese===
-那人走近了，卡托里斯停下脚步等他。他看得出此人手无寸铁，而且显然是个洛萨人——皮肤白皙，头发赤褐。
-
-他毫无惧色地走向赫利乌姆人，到了近前，欢快地喊出巴苏姆的问候语「考尔」。
-
-「你是谁？」卡托里斯问。
-
-「我是卡·科马克，弓手们的奥德瓦尔（odwar），」对方答道，「我遇上了一桩怪事。千百年来，塔里奥一需要他心灵军团的效力，便把我造出来存在。所有弓手中，被具形次数最多的，就是卡·科马克。
-
-「很久以来，塔里奥一直把心神贯注在我的永久具形上。他执迷地相信，终有一天能成此事，洛萨的未来便有了保障。他断言，物质本不存在，只存在于人的想象之中——万物皆心造。所以他相信，只要坚持灌输他的暗示，终能把我变成万类生灵心中一个永久的暗示。
-
-===Original===
-“Yesterday he succeeded, but at such a time! It must have come all unknown to him, as it came to me without my knowledge, as, with my horde of yelling bowmen, I pursued the fleeing Torquasians back to their ochre plains.
-
-“As darkness settled and the time came for us to fade once more into thin air, I suddenly found myself alone upon the edge of the great plain which lies yonder at the foot of the low hills.
-
-“My men were gone back to the nothingness from which they had sprung, but I remained﻿—naked and unarmed.
-
-“At first I could not understand, but at last came a realization of what had occurred. Tario’s long suggestions had at last prevailed, and Kar Komak had become a reality in the world of men; but my harness and my weapons had faded away with my fellows, leaving me naked and unarmed in a hostile country far from Lothar.”
-
-===Chinese===
-「昨天他成功了，可挑的这时机！这事成时他必然毫不知情，正如我也不知情——当时我正带着我那群呐喊的弓手，把溃逃的托夸斯人一路赶回他们的赭色平原。
-
-「夜幕四合，又到我们重新化作清风散去的时刻，我却突然发现，自己孤零零一个，站在大平原的边上——平原就在那边低丘的脚下。
-
-「我的人马都回到了他们所从来的虚无里，唯独我留了下来——赤身裸体，手无寸铁。
-
-「起初我懵懂不解，但终于明白了发生了什么。塔里奥经年累月的暗示终告奏效，卡·科马克成了世人世界里的实体；可我的挽具和兵器却随我的伙伴们一同消散了，撇下我赤身裸体、手无寸铁，流落在这远离洛萨的敌国土地上。」
-
-===Original===
-“You wish to return to Lothar?” asked Carthoris.
-
-“No!” replied Kar Komak quickly. “I have no love for Tario. Being a creature of his mind, I know him too well. He is cruel and tyrannical﻿—a master I have no desire to serve. Now that he has succeeded in accomplishing my permanent materialization, he will be unbearable, and he will go on until he has filled Lothar with his creatures. I wonder if he has succeeded as well with the maid of Lothar.”
-
-“I thought there were no women there,” said Carthoris.
-
-“In a hidden apartment in the palace of Tario,” replied Kar Komak, “the jeddak has maintained the suggestion of a beautiful girl, hoping that some day she would become permanent. I have seen her there. She is wonderful! But for her sake I hope that Tario succeeds not so well with her as he has with me.
-
-“Now, red man, I have told you of myself﻿—what of you?”
-
-===Chinese===
-「你想回洛萨去？」卡托里斯问。
-
-「不！」卡·科马克立刻答道，「我对塔里奥没有感情。我是他心灵的造物，对他知之太深。他残暴专横——这样的主子我不想侍奉。如今他既已成就了我的永久具形，必将愈发肆无忌惮，而且他不会罢手，直到把洛萨塞满他的造物。不知他对那位洛萨少女，是不是也这样成了事。」
-
-「我以为那里没有女人。」卡托里斯说。
-
-「在塔里奥宫中一间隐秘的内室里，」卡·科马克答道，「杰达克一直维系着一位美丽姑娘的幻象，指望有朝一日她能永久成形。我在那里见过她。她美极了！可为了她，我盼望塔里奥在她身上别像在我身上这样成功。
-
-「好了，红人，我的事说完了——你呢？」
-
-===Original===
-Carthoris liked the face and manner of the bowman. There had been no sign of doubt or fear in his expression as he had approached the heavily-armed Heliumite, and he had spoken directly and to the point.
-
-So the Prince of Helium told the bowman of Lothar who he was and what adventure had brought him to this far country.
-
-“Good!” exclaimed the other, when he had done. “Kar Komak will accompany you. Together we shall find the Princess of Ptarth and with you Kar Komak will return to the world of men﻿—such a world as he knew in the long-gone past when the ships of mighty Lothar ploughed angry Throxus, and the roaring surf beat against the barrier of these parched and dreary hills.”
-
-“What mean you?” asked Carthoris. “Had you really a former actual existence?”
-
-===Chinese===
-卡托里斯喜欢这弓手的相貌与气度。他走向全副武装的赫利乌姆人时，脸上没有半点疑惧之色，说话也直截了当，句句切题。
-
-于是赫利乌姆王子向这位洛萨弓手讲明了自己的身份，以及怎样的奇遇把他带到这片遥远的国度。
-
-「好！」他讲完，对方朗声道，「卡·科马克与你同行。咱们一起找到普塔斯公主，然后卡·科马克随你回到世人的世界——那个我在遥远往昔所知的世界：强大的洛萨船队犁开怒涛汹涌的思罗克苏斯洋（Throxus），咆哮的巨浪拍打着这些干涸荒丘的屏障。」
-
-「此话怎讲？」卡托里斯问，「你从前真有过实实在在的存在？」
-
-===Original===
-“Most assuredly,” replied Kar Komak. “In my day I commanded the fleets of Lothar﻿—mightiest of all the fleets that sailed the five salt seas.
-
-“Wherever men lived upon Barsoom there was the name of Kar Komak known and respected. Peaceful were the land races in those distant days﻿—only the seafarers were warriors; but now has the glory of the past faded, nor did I think until I met you that there remained upon Barsoom a single person of our own mould who lived and loved and fought as did the ancient seafarers of my time.
-
-“Ah, but it will seem good to see men once again﻿—real men! Never had I much respect for the landsmen of my day. They remained in their walled cities wasting their time in play, depending for their protection entirely upon the sea race. And the poor creatures who remain, the Tarios and Javs of Lothar, are even worse than their ancient forbears.”
-
-===Chinese===
-「千真万确，」卡·科马克答道，「在我那个时代，我统领洛萨的舰队——航行五大洋的诸舰队中最强大的一支。
-
-「巴苏姆上凡有人烟之处，卡·科马克之名无人不知、无人不敬。在那遥远的年代，陆上诸族尚且太平——唯有海上男儿是战士；可如今昔日的荣光已然褪尽，直到遇见你，我才想到巴苏姆上竟还有我们同模同样的人，像我那个时代的古代海上男儿那样生活、相爱、战斗。
-
-「啊，能再见男儿——真正的男儿，该有多好！我在世时，对陆上人就从不怎么敬重。他们龟缩在城垣里，耽于嬉戏虚掷光阴，安危全指望海上种族保护。而今剩下的这些可怜东西——洛萨的塔里奥们和贾夫们——比他们的古代祖先还不如。」
-
-===Original===
-Carthoris was a trifle skeptical as to the wisdom of permitting the stranger to attach himself to him. There was always the chance that he was but the essence of some hypnotic treachery which Tario or Jav was attempting to exert upon the Heliumite; and yet, so sincere had been the manner and the words of the bowman, so much the fighting man did he seem, but Carthoris could not find it in his heart to doubt him.
-
-The outcome of the matter was that he gave the naked odwar leave to accompany him, and together they set out upon the spoor of Thuvia and Komal.
-
-Down to the ochre sea-bottom the trail led. There it disappeared, as Carthoris had known that it would; but where it entered the plain its direction had been toward Aaanthor and so toward Aaanthor the two turned their faces.
-
-===Chinese===
-对这个陌生人要来与自己同行是否明智，卡托里斯心存几分疑虑。说不定他不过是塔里奥或贾夫正试图施于赫利乌姆人的某种催眠诡计的化身；可这弓手的言辞气度如此恳切，又这般一副战士坯子，卡托里斯实在无法打心底怀疑他。
-
-事情的结果是，他准许这位赤裸的奥德瓦尔同行，两人一起踏上图维亚与科马尔的踪迹。
-
-踪迹一路向下，通到赭色海底。到了那里它便消失了，正如卡托里斯所料；但踪迹进入平原时，方向指向阿南索，于是两人便朝阿南索进发。
-
-===Original===
-It was a long and tedious journey, fraught with many dangers. The bowman could not travel at the pace set by Carthoris, whose muscles carried him with great rapidity over the face of the small planet, the force of gravity of which exerts so much less retarding power than that of the Earth. Fifty miles a day is a fair average for a Barsoomian, but the son of John Carter might easily have covered a hundred or more miles had he cared to desert his newfound comrade.
-
-All the way they were in constant danger of discovery by roving bands of Torquasians, and especially was this true before they reached the boundary of Torquas.
-
-Good fortune was with them, however, and although they sighted two detachments of the savage green men, they were not themselves seen.
-
-And so they came, upon the morning of the third day, within sight of the glistening domes of distant Aaanthor. Throughout the journey Carthoris had ever strained his eyes ahead in search of Thuvia and the great banth; but not till now had he seen aught to give him hope.
-
-===Chinese===
-那是一段漫长而乏味的旅程，危机四伏。弓手赶不上卡托里斯的脚程——这颗小行星的引力阻滞之力远比地球小得多，他的肌肉载着他在行星表面奔行如飞。巴苏姆人一天走五十英里算是不错的平均速度，可约翰·卡特的儿子若肯丢下这位新结识的同伴，一天走上一百多英里也易如反掌。
-
-一路上，他们随时有被托夸斯游队发现的危险，在抵达托夸斯边界之前尤其如此。
-
-不过好运与他们同在：虽然他们望见过两股凶蛮绿人的队伍，自己却未曾暴露。
-
-就这样，第三天早晨，他们望见了远处阿南索熠熠生辉的穹顶。一路行来，卡托里斯始终极目前望，搜寻图维亚和那头巨班斯；可直到此刻，他才见到一点能给他希望的东西。
-
-===Original===
-This morning, far ahead, halfway between themselves and Aaanthor, the men saw two tiny figures moving toward the city. For a moment they watched them intently. Then Carthoris, convinced, leaped forward at a rapid run, Kar Komak following as swiftly as he could.
-
-The Heliumite shouted to attract the girl’s attention, and presently he was rewarded by seeing her turn and stand looking toward him. At her side the great banth stood with up-pricked ears, watching the approaching man.
-
-Not yet could Thuvia of Ptarth have recognized Carthoris, though that it was he she must have been convinced, for she waited there for him without sign of fear.
-
-Presently he saw her point toward the northwest, beyond him. Without slackening his pace, he turned his eyes in the direction she indicated.
-
-===Chinese===
-这天早晨，在远处，在他们与阿南索之间的半路上，两人看见两个小小的身影正朝城走去。他们凝神盯了片刻，卡托里斯便认定了，撒腿疾奔上前，卡·科马克竭尽全力紧随其后。
-
-赫利乌姆人高声呼喊，想引起姑娘注意，不多时便得了回报——她转过身，站在那里朝他望来。她身旁，那头巨班斯双耳直竖，盯着逼近的男人。
-
-普塔斯的图维亚此刻还认不出卡托里斯，不过来者必是他，这一点她想必已确信，因为她就等在那里，毫无惧色。
-
-忽然，他见她抬手指向他身后的西北方。他脚下不停，目光循她所指的方向转去。
-
-===Original===
-Racing silently over the thick vegetation, not half a mile behind, came a score of fierce green warriors, charging him upon their mighty thoats.
-
-To their right was Kar Komak, naked and unarmed, yet running valiantly toward Carthoris and shouting warning as though he, too, had but just discovered the silent, menacing company that moved so swiftly forward with couched spears and ready long-swords.
-
-Carthoris shouted to the Lotharian, warning him back, for he knew that he could but uselessly sacrifice his life by placing himself, all unarmed, in the path of the cruel and relentless savages.
-
-But Kar Komak never hesitated. With shouts of encouragement to his new friend, he hurried onward toward the Prince of Helium. The red man’s heart leaped in response to this exhibition of courage and self-sacrifice. He regretted now that he had not thought to give Kar Komak one of his swords; but it was too late to attempt it, for should he wait for the Lotharian to overtake him or return to meet him, the Torquasians would reach Thuvia of Ptarth before he could do so.
-
-===Chinese===
-不到半英里之后，二十个凶悍的绿人战士正踏着厚厚的植被悄然疾驰，骑着他们神骏的索阿特朝他冲来。
-
-他们右方是卡·科马克，赤身裸体，手无寸铁，却奋不顾身地朝卡托里斯奔来，一边高声示警，仿佛他也才刚发现这支无声进逼的凶险队伍——矛已挟紧，长剑在手，来得何其迅疾。
-
-卡托里斯朝洛萨人呼喊，喝他退回去，因为他知道，赤手空拳拦在那些残酷无情蛮子的必经之路上，不过是白白送命。
-
-可卡·科马克毫不动摇。他朝新朋友连声呼喊打气，径直向赫利乌姆王子奔来。这份勇气与自我牺牲，令红人胸中热血沸腾。他此刻懊悔没想到给卡·科马克一柄剑；但现在补也来不及了——他若停下来等洛萨人赶上，或回头去接他，托夸斯人就会抢在他之前扑到普塔斯的图维亚身边。
-
-===Original===
-Even as it was, it would be nip and tuck as to who came first to her side.
-
-Again he turned his face in her direction, and now, from Aaanthor way, he saw a new force hastening toward them﻿—two medium-sized war craft﻿—and even at the distance they still were from him he discerned the device of Dusar upon their bows.
-
-Now, indeed, seemed little hope for Thuvia of Ptarth. With savage warriors of the hordes of Torquas charging toward her from one direction, and no less implacable enemies, in the form of the creatures of Astok, Prince of Dusar, bearing down upon her from another, while only a banth, a red warrior, and an unarmed bowman were near to defend her, her plight was quite hopeless and her cause already lost ere ever it was contested.
-
-As Thuvia saw Carthoris approaching, she felt again that unaccountable sensation of entire relief from responsibility and fear that she had experienced upon a former occasion. Nor could she account for it while her mind still tried to convince her heart that the Prince of Helium had been instrumental in her abduction from her father’s court. She only knew that she was glad when he was by her side, and that with him there all things seemed possible﻿—even such impossible things as escape from her present predicament.
-
-===Chinese===
-就算照眼下这样，谁先赶到她身旁，也难说得很。
-
-他再度朝她的方向望去，这时，从阿南索那头，他看见一支新的兵力正朝他们疾驰而来——两艘中型战船——尽管相距还远，他仍辨出船首上杜萨尔的徽记。
-
-如今，普塔斯的图维亚真是希望渺茫了。一边，托夸斯部族的凶蛮战士朝她猛冲而来；另一边，杜萨尔王子阿斯托克的爪牙——同样不肯罢休的敌人——正向她逼近；而她身边，能护卫她的只有一头班斯、一个红人战士和一个手无寸铁的弓手。她的处境全然无望，这场仗还没开打，败局已定。
-
-图维亚望见卡托里斯奔来，再度感到那股说不清缘由的轻松——责任与恐惧一扫而空，前一回她也有过同样的体验。理智还在试图说服她的心：正是赫利乌姆王子参与了她父宫廷中的那场劫掳；可这感觉无从解释。她只知道，他在身边她便欢喜，只知道有他在，万事皆有可能——哪怕是逃出眼下的绝境这般不可能的事。
-
-===Original===
-Now had he stopped, panting, before her. A brave smile of encouragement lit his face.
-
-“Courage, my princess,” he whispered.
-
-To the girl’s memory flashed the occasion upon which he had used those same words﻿—in the throne-room of Tario of Lothar as they had commenced to slip down the sinking marble floor toward an unknown fate.
-
-Then she had not chidden him for the use of that familiar salutation, nor did she chide him now, though she was promised to another. She wondered at herself﻿—flushing at her own turpitude; for upon Barsoom it is a shameful thing for a woman to listen to those two words from another than her husband or her betrothed.
-
-===Chinese===
-此刻他已喘着粗气，停在她面前。脸上燃着勇敢的、鼓舞人的笑。
-
-「鼓起勇气，我的公主。」他轻声道。
-
-姑娘的记忆里电光一闪：他也说过同样的话——在洛萨塔里奥的觐见厅里，当地面大理石开始倾斜下滑、载着他们滑向未知命运的时候。
-
-那一次，她没有责怪他用这亲昵的称呼；这一次她也没有，尽管她已许配他人。她暗自诧异——为自己这般不知廉耻而红了脸；因为在巴苏姆，女子听丈夫或未婚夫之外的男人说出这两个字，乃是可耻之事。
-
-===Original===
-Carthoris saw her flush of mortification, and in an instant regretted his words. There was but a moment before the green warriors would be upon them.
-
-“Forgive me!” said the man in a low voice. “Let my great love be my excuse﻿—that, and the belief that I have but a moment more of life,” and with the words he turned to meet the foremost of the green warriors.
-
-The fellow was charging with couched spear, but Carthoris leaped to one side, and as the great thoat and its rider hurtled harmlessly past him he swung his long-sword in a mighty cut that clove the green carcass in twain.
-
-At the same moment Kar Komak leaped with bare hands clawing at the leg of another of the huge riders; the balance of the horde raced in to close quarters, dismounting the better to wield their favourite long-swords; the Dusarian fliers touched the soft carpet of the ochre-clad sea-bottom, disgorging fifty fighting men from their bowels; and into the swirling sea of cutting, slashing swords sprang Komal, the great banth.
-
-===Chinese===
-卡托里斯看见她羞恼的红晕，转瞬便懊悔了自己的话。离绿人战士扑到，只剩下一瞬间了。
-
-「原谅我！」男人低声说，「就让我深沉的爱作我的托辞——还有这条：我想我的性命只剩一瞬了。」话音未落，他已转身迎向最前面那个绿人战士。
-
-那家伙挟矛冲来，卡托里斯向旁一跃，趁巨兽与骑手从他身边呼啸而过、未伤分毫之际，挥起长剑奋力一斩，将那绿人的躯体齐齐劈作两半。
-
-同一瞬间，卡·科马克赤手扑上，死死揪住另一个魁伟骑手的一条腿；其余的部众抢入近战距离，纷纷跳下兽背，好抡起他们钟爱的长剑；杜萨尔的飞船落上赭色海底柔软的地毯，从船腹里吐出五十名战士；而科马尔，那头巨班斯，一跃而起，扎进那片劈砍翻卷的剑海之中。
-
-## XIV Kulan Tith’s Sacrifice / XIV 库兰·提斯的牺牲
-
-===Original===
-The morning of the second day of her incarceration in the east tower of the palace of Astok, Prince of Dusar, found Thuvia of Ptarth waiting in dull apathy the coming of the assassin.
-
-She had exhausted every possibility of escape, going over and over again the door and the windows, the floor and the walls.
-
-The solid ersite slabs she could not even scratch; the tough Barsoomian glass of the windows would have shattered to nothing less than a heavy sledge in the hands of a strong man. The door and the lock were impregnable. There was no escape. And they had stripped her of her weapons so that she could not even anticipate the hour of her doom, thus robbing them of the satisfaction of witnessing her last moments.
-
-===Chinese===
-被囚在杜萨尔王子阿斯托克宫殿东塔里的第二天早晨，普塔斯的图维亚正麻木而黯然地等待着刺客的到来。
-
-她已穷尽了逃走的一切可能，把门和窗、地板和墙壁翻来覆去查验了一遍又一遍。
-
-坚实的厄尔赛特石板她连一道划痕都刻不出；窗户上那坚韧的巴苏姆玻璃，若非壮汉抡起的重锤，什么都砸它不碎。门和锁固若金汤。无路可逃。他们还缴去了她的武器，免得她抢在死期之前自行了断，从而剥夺他们亲眼目睹她临终时刻的快意。
-
-===Original===
-When would they come? Would Astok do the deed with his own hands? She doubted that he had the courage for it. At heart he was a coward—she had known it since first she had heard him brag as, a visitor at the court of her father, he had sought to impress her with his valour.
-
-She could not help but compare him with another. And with whom would an affianced bride compare an unsuccessful suitor? With her betrothed? And did Thuvia of Ptarth now measure Astok of Dusar by the standards of Kulan Tith, Jeddak of Kaol?
-
-She was about to die; her thoughts were her own to do with as she pleased; yet furthest from them was Kulan Tith. Instead the figure of the tall and comely Heliumite filled her mind, crowding therefrom all other images.
-
-She dreamed of his noble face, the quiet dignity of his bearing, the smile that lit his eyes as he conversed with his friends, and the smile that touched his lips as he fought with his enemies—the fighting smile of his Virginian sire.
-
-And Thuvia of Ptarth, true daughter of Barsoom, found her breath quickening and heart leaping to the memory of this other smile—the smile that she would never see again. With a little half-sob the girl sank to the pile of silks and furs that were tumbled in confusion beneath the east windows, burying her face in her arms.
-
-===Chinese===
-他们什么时候会来？阿斯托克会亲自动手吗？她怀疑他没有这个胆量。他骨子里是个懦夫——打从当年他以宾客身份造访她父王的宫廷、口沫横飞地想拿勇武折服她时，她就看透了这一点。
-
-她禁不住把他同另一个人相比。一个订了婚的新娘，会把求亲不成的男子同谁相比？同她的未婚夫吗？普塔斯的图维亚此刻，是在用考尔杰达克库兰·提斯的标准来衡量杜萨尔的阿斯托克吗？
-
-她就要死了；思绪任凭自己支配；然而离得最远的，恰是库兰·提斯。充盈她心间的，反而是那个高大俊美的赫利乌姆人的身影，把其余一切形象都挤了出去。
-
-她回想他高贵的面容，他沉静威严的仪态，他与朋友交谈时点亮双眼的微笑，还有他与敌人交手时掠上唇边的微笑——那是他弗吉尼亚父亲传下的、战斗中的微笑。
-
-普塔斯的图维亚，巴苏姆真正的女儿，一想起这另一种微笑——那她再也见不到的微笑——呼吸便不由得急促起来，心也怦怦直跳。姑娘发出一声似泣非泣的轻叹，颓然倒进东窗下散乱堆着的丝绸与毛皮堆里，把脸深深埋进臂弯。
-
-===Original===
-In the corridor outside her prison-room two men had paused in heated argument.
-
-“I tell you again, Astok,” one was saying, “that I shall not do this thing unless you be present in the room.”
-
-There was little of the respect due royalty in the tone of the speaker’s voice. The other, noting it, flushed.
-
-“Do not impose too far upon my friendship for you, Vas Kor,” he snapped. “There is a limit to my patience.”
-
-“There is no question of royal prerogative here,” returned Vas Kor. “You ask me to become an assassin in your stead, and against your jeddak’s strict injunctions. You are in no position, Astok, to dictate to me; but rather should you be glad to accede to my reasonable request that you be present, thus sharing the guilt with me. Why should I bear it all?”
-
-The younger man scowled, but he advanced toward the locked door, and as it swung in upon its hinges, he entered the room beyond at the side of Vas Kor.
-
-===Chinese===
-监房外的走廊里，两个男人停下脚步，正激烈地争执。
-
-「我再跟你说一遍，阿斯托克，」其中一个道，「除非你本人在场，否则这事我不干。」
-
-说话人的语气里几乎没有对王族的应有敬意。另一个听了，涨红了脸。
-
-「别把我对你的友谊透支得太狠，瓦斯·科尔，」他厉声道，「我的忍耐是有限度的。」
-
-「这里谈不上什么王族特权，」瓦斯·科尔回敬道，「你是要我替你去当刺客，还是违抗你家杰达克的严令。阿斯托克，你根本没资格对我发号施令；倒应该庆幸我提的要求合情合理——要你在场，与你分担罪责。凭什么让我一人承担？」
-
-年轻的那位沉下脸，但仍朝紧锁的门走去。门枢一转，门开了，他随瓦斯·科尔走进房间。
-
-===Original===
-Across the chamber the girl, hearing them enter, rose to her feet and faced them. Under the soft copper of her skin she blanched just a trifle; but her eyes were brave and level, and the haughty tilt of her firm little chin was eloquent of loathing and contempt.
-
-“You still prefer death?” asked Astok.
-
-“To *you*, yes,” replied the girl coldly.
-
-The Prince of Dusar turned to Vas Kor and nodded. The noble drew his short-sword and crossed the room toward Thuvia.
-
-“Kneel!” he commanded.
-
-===Chinese===
-房间那头，姑娘听见有人进来，起身面对他们。柔软的铜色皮肤下，她微微泛白；但她的眼神勇敢而平直，紧绷的小下巴傲然扬起，写满了憎恶与轻蔑。
-
-「你还是宁死不从？」阿斯托克问。
-
-「对*你*，宁死不从。」姑娘冷冷地答。
-
-杜萨尔王子转向瓦斯·科尔点了点头。贵族抽出短剑，穿过房间走向图维亚。
-
-「跪下！」他喝令道。
-
-===Original===
-“I prefer to die standing,” she replied.
-
-“As you will,” said Vas Kor, feeling the point of his blade with his left thumb. “In the name of Nutus, Jeddak of Dusar!” he cried, and ran quickly toward her.
-
-“In the name of Carthoris, Prince of Helium!” came in low tones from the doorway.
-
-Vas Kor turned to see the panthan he had recruited at his son’s house leaping across the floor toward him. The fellow brushed past Astok with an: “After him, you—calot!”
-
-===Chinese===
-「我宁愿站着死。」她答道。
-
-「悉听尊便。」瓦斯·科尔说着，用左手拇指试了试剑锋。「以杜萨尔杰达克努图斯之名！」他大喝一声，快步朝她冲去。
-
-「以赫利乌姆王子卡托里斯之名！」门口传来低沉的喝声。
-
-瓦斯·科尔回头，看见自己在他儿子府上招募的那个潘森正飞身跃过地板朝他扑来。那人擦过阿斯托克身边时甩下一句：「追上来啊，你这——畜生！」
-
-===Original===
-Vas Kor wheeled to meet the charging man.
-
-“What means this treason?” he cried.
-
-Astok, with bared sword, leaped to Vas Kor’s assistance. The panthan’s sword clashed against that of the noble, and in the first encounter Vas Kor knew that he faced a master swordsman.
-
-Before he half realized the stranger’s purpose he found the man between himself and Thuvia of Ptarth, at bay facing the two swords of the Dusarians. But he fought not like a man at bay. Ever was he the aggressor, and though always he kept his flashing blade between the girl and her enemies, yet he managed to force them hither and thither about the room, calling to the girl to follow close behind him.
-
-Until it was too late neither Vas Kor nor Astok dreamed of that which lay in the panthan’s mind; but at last as the fellow stood with his back toward the door, both understood—they were penned in their own prison, and now the intruder could slay them at his will, for Thuvia of Ptarth was bolting the door at the man’s direction, first taking the key from the opposite side, where Astok had left it when they had entered.
-
-===Chinese===
-瓦斯·科尔旋身迎向扑来之人。
-
-「这算什么叛逆行径？」他喝道。
-
-阿斯托克拔剑在手，跃上前为瓦斯·科尔助阵。潘森的剑与贵族的剑铿然相击，第一个回合下来，瓦斯·科尔便知自己面对的是一位剑术大师。
-
-他还没弄清这陌生人的意图，就发现对方已插到他自己与普塔斯的图维亚之间，只身面对杜萨尔人的两柄剑，俨然一头被逼入绝境的困兽。可他打起来全然不像困兽。他永远是进攻的一方；尽管那柄飞闪的剑始终横在姑娘与她的敌人之间，他却仍能逼得两人在房间里东奔西走，口中还唤着姑娘紧紧跟在他身后。
-
-直到为时已晚，瓦斯·科尔和阿斯托克才恍然猜到这潘森心中所图；最后，当那人背抵房门而立时，两人终于明白——他们被反困在了自己设的牢房里，如今这闯入者可以随心所欲宰了他们，因为普塔斯的图维亚正依他的指示在闩门，还先把钥匙从另一侧拔了下来——那是他们进来时阿斯托克留在那儿的。
-
-===Original===
-Astok, as was his way, finding that the enemy did not fall immediately before their swords, was leaving the brunt of the fighting to Vas Kor, and now as his eyes appraised the panthan carefully they presently went wider and wider, for slowly he had come to recognize the features of the Prince of Helium.
-
-The Heliumite was pressing close upon Vas Kor. The noble was bleeding from a dozen wounds. Astok saw that he could not for long withstand the cunning craft of that terrible sword hand.
-
-“Courage, Vas Kor!” he whispered in the other’s ear. “I have a plan. Hold him but a moment longer and all will be well,” but the balance of the sentence, “with Astok, Prince of Dusar,” he did not voice aloud.
-
-Vas Kor, dreaming no treachery, nodded his head, and for a moment succeeded in holding Carthoris at bay. Then the Heliumite and the girl saw the Dusarian prince run swiftly to the opposite side of the chamber, touch something in the wall that sent a great panel swinging inward, and disappear into the black vault beyond.
-
-It was done so quickly that by no possibility could they have intercepted him. Carthoris, fearful lest Vas Kor might similarly elude him, or Astok return immediately with reinforcements, sprang viciously in upon his antagonist, and a moment later the headless body of the Dusarian noble rolled upon the ersite floor.
-
-===Chinese===
-阿斯托克素来如此，一见敌人没有立刻倒在他们的剑下，便把厮杀的重头全推给瓦斯·科尔。此刻他细细打量那潘森，眼睛越睁越大——他渐渐认出了赫利乌姆王子的容貌。
-
-赫利乌姆人步步紧逼瓦斯·科尔。贵族身上十来处伤口淌着血。阿斯托克看得出，那可怕的持剑之手的刁钻功夫，他撑不了多久。
-
-「撑住，瓦斯·科尔！」他在对方耳边低语，「我有个法子。再拖住他片刻，一切都会好起来」——只是这后半句「对杜萨尔王子阿斯托克而言」，他没有说出口。
-
-瓦斯·科尔毫无戒心，点了点头，一时之间果然把卡托里斯拖住了。随后，赫利乌姆人和姑娘便见那杜萨尔王子疾奔到房间另一侧，在墙上按了一下什么，一面巨大的壁板随即向内旋开，他消失在后面的黑洞里。
-
-这一切快得他们根本来不及拦截。卡托里斯生怕瓦斯·科尔也如法脱身，或者阿斯托克立刻带援兵杀回，凶狠地猛扑对手，片刻之后，杜萨尔贵族那没了头的尸身便滚落在厄尔赛特地板上。
-
-===Original===
-“Come!” cried Carthoris. “There is no time to be lost. Astok will be back in a moment with enough warriors to overpower me.”
-
-But Astok had no such plan in mind, for such a move would have meant the spreading of the fact among the palace gossips that the Ptarthian princess was a prisoner in the east tower. Quickly would the word have come to his father, and no amount of falsifying could have explained away the facts that the jeddak’s investigation would have brought to light.
-
-Instead Astok was racing madly through a long corridor to reach the door of the tower-room before Carthoris and Thuvia left the apartment. He had seen the girl remove the key and place it in her pocket-pouch, and he knew that a dagger point driven into the keyhole from the opposite side would imprison them in the secret chamber till eight dead worlds circled a cold, dead sun.
-
-As fast as he could run Astok entered the main corridor that led to the tower chamber. Would he reach the door in time? What if the Heliumite should have already emerged and he should run upon him in the passageway? Astok felt a cold chill run up his spine. He had no stomach to face that uncanny blade.
-
-He was almost at the door. Around the next turn of the corridor it stood. No, they had not left the apartment. Evidently Vas Kor was still holding the Heliumite!
-
-===Chinese===
-「快走！」卡托里斯喊道，「一刻也不能耽搁。阿斯托克马上就会带着足以制服我的战士回来。」
-
-但阿斯托克心里根本没有这样的打算，因为那样做无异于让普塔斯公主被囚东塔之事在宫里的长舌妇中间传开。话很快就会传到他父王耳中，届时无论怎样巧言遮掩，也瞒不住杰达克一查便会水落石出的种种事实。
-
-阿斯托克反倒疯了似的狂奔过长廊，要赶在卡托里斯和图维亚离开房间之前抵达塔室的门口。他看见姑娘拔下钥匙放进了随身袋，他知道，只要用匕首尖从另一侧捅进锁孔，就能把他们锁死在那间密室里，直到八个死寂的世界绕着一颗冰冷死去的太阳运转。
-
-阿斯托克撒腿狂奔，冲进通往塔室的主走廊。他能来得及赶到门口吗？万一那赫利乌姆人已经出来，自己在过道里撞上他怎么办？阿斯托克只觉一股寒气顺着脊背窜上来。他实在没胆量面对那柄邪门的剑。
-
-他快到门口了。门就在走廊下一个拐角处。不，他们还没离开房间。显然瓦斯·科尔还缠着那赫利乌姆人！
-
-===Original===
-Astok could scarce repress a grin at the clever manner in which he had outwitted the noble and disposed of him at the same time. And then he rounded the turn and came face to face with an auburn-haired, white giant.
-
-The fellow did not wait to ask the reason for his coming; instead he leaped upon him with a long-sword, so that Astok had to parry a dozen vicious cuts before he could disengage himself and flee back down the runway.
-
-A moment later Carthoris and Thuvia entered the corridor from the secret chamber.
-
-“Well, Kar Komak?” asked the Heliumite.
-
-“It is fortunate that you left me here, red man,” said the bowman. “I but just now intercepted one who seemed overanxious to reach this door—it was he whom they call Astok, Prince of Dusar.”
-
-===Chinese===
-想到自己一石二鸟，既算计了那贵族又顺势除了他，阿斯托克禁不住要咧嘴而笑。可就在他转过拐角时，迎面撞上一个赤褐色头发、白皮肤的高大巨人。
-
-那人并不多问来意，挥着长剑便扑了上来，阿斯托克接连格挡了十来记凶狠的劈砍，才脱出身来，顺着跑道狼狈逃回。
-
-片刻之后，卡托里斯和图维亚从密室走进走廊。
-
-「怎么样，卡·科马克？」赫利乌姆人问。
-
-「红人，幸亏你把我留在这儿，」弓手道，「方才我拦下了一个急着要赶到这扇门来的人——就是他们称作杜萨尔王子阿斯托克的那家伙。」
-
-===Original===
-Carthoris smiled.
-
-“Where is he now?” he asked.
-
-“He escaped my blade, and ran down this corridor,” replied Kar Komak.
-
-“We must lose no time, then!” exclaimed Carthoris. “He will have the guard upon us yet!”
-
-Together the three hastened along the winding passages through which Carthoris and Kar Komak had tracked the Dusarians by the marks of the latter’s sandals in the thin dust that overspread the floors of these seldom-used passageways.
-
-===Chinese===
-卡托里斯笑了。
-
-「他现在人呢？」他问。
-
-「他躲过了我的剑，往这条走廊下去了。」卡·科马克答道。
-
-「那我们更是一刻也不能耽搁了！」卡托里斯叫道，「他会把卫兵招来的！」
-
-三人急忙沿着蜿蜒的通道前进。此前，卡托里斯和卡·科马克正是循着杜萨尔人凉鞋在薄尘上留下的印迹，一路追踪穿过这些罕有人走的过道——薄尘覆盖着这些过道的地板。
-
-===Original===
-They had come to the chamber at the entrances to the lifts before they met with opposition. Here they found a handful of guardsmen, and an officer, who, seeing that they were strangers, questioned their presence in the palace of Astok.
-
-Once more Carthoris and Kar Komak had recourse to their blades, and before they had won their way to one of the lifts the noise of the conflict must have aroused the entire palace, for they heard men shouting, and as they passed the many levels on their quick passage to the landing stage they saw armed men running hither and thither in search of the cause of the commotion.
-
-Beside the stage lay the *Thuria*, with three warriors on guard. Again the Heliumite and the Lotharian fought shoulder to shoulder, but the battle was soon over, for the Prince of Helium alone would have been a match for any three that Dusar could produce.
-
-Scarce had the *Thuria* risen from the ways ere a hundred or more fighting men leaped to view upon the landing stage. At their head was Astok of Dusar, and as he saw the two he had thought so safely in his power slipping from his grasp, he danced with rage and chagrin, shaking his fists and hurling abuse and vile insults at them.
-
-===Chinese===
-走到升降机入口的厅室，他们才遇到拦阻。那里有一小队卫兵和一名军官，见他们面生，便质问他们为何出现在阿斯托克的宫殿里。
-
-卡托里斯和卡·科马克再度拔剑。等他们杀开一条路抢到一部升降机前时，打斗声想必已惊动了整座宫殿——他们听得人声鼎沸，而在急速升往起降台的途中经过一层层楼面时，只见武装的士兵四下奔走，搜寻这阵骚乱的源头。
-
-起降台旁停着*图里亚号*，三名战士守卫着她。赫利乌姆人与洛萨人再度并肩作战，不过战斗很快结束——单是赫利乌姆王子一人，就足以匹敌杜萨尔拿得出手的任何三人。
-
-*图里亚号*刚一升离泊架，起降台上便冒出了百余名战士。为首的正是杜萨尔的阿斯托克。眼见自己原以为稳握掌中的两个人从指缝里溜走，他气得直跳脚，又怒又恼，挥舞双拳，冲他们破口大骂，污言秽语倾泻而出。
-
-===Original===
-With her bow inclined upward at a dizzy angle, the *Thuria* shot meteor-like into the sky. From a dozen points swift patrol boats darted after her, for the scene upon the landing stage above the palace of the Prince of Dusar had not gone unnoticed.
-
-A dozen times shots grazed the *Thuria*’s side, and as Carthoris could not leave the control levers, Thuvia of Ptarth turned the muzzles of the craft’s rapid-fire guns upon the enemy as she clung to the steep and slippery surface of the deck.
-
-It was a noble race and a noble fight. One against a score now, for other Dusarian craft had joined in the pursuit; but Astok, Prince of Dusar, had built well when he built the *Thuria*. None in the navy of his sire possessed a swifter flier; no other craft so well armoured or so well armed.
-
-One by one the pursuers were distanced, and as the last of them fell out of range behind, Carthoris dropped the *Thuria*’s nose to a horizontal plane, as with lever drawn to the last notch, she tore through the thin air of dying Mars toward the east and Ptarth.
-
-===Chinese===
-*图里亚号*船首高高扬起，斜成一个令人目眩的角度，流星般射入天空。十几个方向都有敏捷的巡逻艇向她猛追而来——杜萨尔王子宫殿上空起降台上的这一幕，早被人看在了眼里。
-
-炮火十几次擦过*图里亚号*的船侧。卡托里斯离不开操纵杆，普塔斯的图维亚便一面攀着陡滑的甲板，一面把船上速射炮的炮口转向敌人。
-
-这是一场壮丽的追逐，一场壮丽的战斗。如今是以一敌二十——别的杜萨尔飞船也加入了追击。不过杜萨尔王子阿斯托克造*图里亚号*时确实是下了真功夫：他父王的舰队里没有一艘飞船比她更快，也没有哪艘船装甲如此坚固、火力如此威猛。
-
-追兵被一个接一个甩远。当最后一艘也落在射程之外时，卡托里斯把*图里亚号*的船首压平。操纵杆推到最后一档，她破开垂死火星的稀薄大气，朝东方的普塔斯疾驰而去。
-
-===Original===
-Thirteen and a half thousand haads away lay Ptarth—a stiff thirty-hour journey for the swiftest of fliers, and between Dusar and Ptarth might lie half the navy of Dusar, for in this direction was the reported seat of the great naval battle that even now might be in progress.
-
-Could Carthoris have known precisely where the great fleets of the contending nations lay, he would have hastened to them without delay, for in the return of Thuvia to her sire lay the greatest hope of peace.
-
-Half the distance they covered without sighting a single warship, and then Kar Komak called Carthoris’ attention to a distant craft that rested upon the ochre vegetation of the great dead sea-bottom, above which the *Thuria* was speeding.
-
-About the vessel many figures could be seen swarming. With the aid of powerful glasses, the Heliumite saw that they were green warriors, and that they were repeatedly charging down upon the crew of the stranded airship. The nationality of the latter he could not make out at so great a distance.
-
-===Chinese===
-普塔斯远在一万三千五百 haad（哈德，巴苏姆英里）之外——就算乘最快的飞船，也是艰苦的三十小时航程。而杜萨尔与普塔斯之间，或许正横着杜萨尔半支舰队，因为据说大规模舰队决战就在这个方向，此刻说不定已经打响。
-
-倘若卡托里斯能确切知道交战各国大舰队的位置，他会毫不迟疑地直奔而去，因为让图维亚回到父亲身边，便是和平最大的希望所在。
-
-头一半路程他们没见到一艘战舰。随后，卡·科马克提醒卡托里斯注意远处一艘飞船——它停在巨大死海底的赭色植被上，*图里亚号*正从上空飞掠而过。
-
-飞船周围只见人影攒动。借着高倍望远镜，赫利乌姆人看清那是些绿人战士，正一次又一次朝搁浅飞船的船员猛扑。至于船员是哪国人，隔这么远他分辨不出。
-
-===Original===
-It was not necessary to change the course of the *Thuria* to permit of passing directly above the scene of battle, but Carthoris dropped his craft a few hundred feet that he might have a better and closer view.
-
-If the ship was of a friendly power, he could do no less than stop and direct his guns upon her enemies, though with the precious freight he carried he scarcely felt justified in landing, for he could offer but two swords in reinforcement—scarce enough to warrant jeopardizing the safety of the Princess of Ptarth.
-
-As they came close above the stricken ship, they could see that it would be but a question of minutes before the green horde would swarm across the armoured bulwarks to glut the ferocity of their bloodlust upon the defenders.
-
-“It would be futile to descend,” said Carthoris to Thuvia. “The craft may even be of Dusar—she shows no insignia. All that we may do is fire upon the hordesmen”; and as he spoke he stepped to one of the guns and deflected its muzzle toward the green warriors at the ship’s side.
-
-===Chinese===
-*图里亚号*无须改变航线，正好从战场上空掠过。卡托里斯把船降低了数百英尺，好看得更真切些。
-
-倘若那艘船属于友邦，他就不能不停下来，把炮口对准它的敌人。不过载着这样一位珍贵的「货物」，他不便贸然降落——他只能增援两柄剑，实在不足以拿普塔斯公主的安危去冒险。
-
-等飞到那艘受创飞船的近上方，他们看得分明：用不了几分钟，绿人部族就要涌过装甲舷墙，拿守卫者的血来餍足他们的嗜血凶性。
-
-「降落也无济于事，」卡托里斯对图维亚说，「这船说不定就是杜萨尔的——她没挂徽记。我们所能做的，就是朝部族众兵开火。」说着，他走到一门炮前，把炮口转向飞船侧面的绿人战士。
-
-===Original===
-At the first shot from the *Thuria* those upon the vessel below evidently discovered her for the first time. Immediately a device fluttered from the bow of the warship on the ground. Thuvia of Ptarth caught her breath quickly, glancing at Carthoris.
-
-The device was that of Kulan Tith, Jeddak of Kaol—the man to whom the Princess of Ptarth was betrothed!
-
-How easy for the Heliumite to pass on, leaving his rival to the fate that could not for long be averted! No man could accuse him of cowardice or treachery, for Kulan Tith was in arms against Helium, and, further, upon the *Thuria* were not enough swords to delay even temporarily the outcome that already was a foregone conclusion in the minds of the watchers.
-
-What would Carthoris, Prince of Helium, do?
-
-===Chinese===
-*图里亚号*第一炮打响，下方船上的人显然才头一回发现她。顿时，地面战舰的船首扬起一面徽旗。普塔斯的图维亚猛地屏住呼吸，看了卡托里斯一眼。
-
-那是考尔杰达克库兰·提斯的徽记——普塔斯公主未婚夫的徽记！
-
-赫利乌姆人大可扬长而去，听任情敌去面对那迟早躲不过的厄运！没有人能指责他怯懦或不义——库兰·提斯毕竟已与赫利乌姆兵戎相见；更何况*图里亚号*上的这几柄剑，连暂时延缓那个结局都做不到；在旁观者心里，那结局早已注定。
-
-赫利乌姆王子卡托里斯会怎么做？
-
-===Original===
-Scarce had the device broken to the faint breeze ere the bow of the *Thuria* dropped at a sharp angle toward the ground.
-
-“Can you navigate her?” asked Carthoris of Thuvia.
-
-The girl nodded.
-
-“I am going to try to take the survivors aboard,” he continued. “It will need both Kar Komak and myself to man the guns while the Kaolians take to the boarding tackle. Keep her bow depressed against the rifle fire. She can bear it better in her forward armour, and at the same time the propellers will be protected.”
-
-===Chinese===
-徽旗在微风中刚一展开，*图里亚号*的船首便朝地面猛地俯冲下去。
-
-「你能驾驶她吗？」卡托里斯问图维亚。
-
-姑娘点了点头。
-
-「我要设法把幸存者接上船来，」他接着说，「得我和卡·科马克两个操纵火炮，考尔人去抓登船索。顶着步枪火力时要把船首压低。她前部装甲最经得起打，这样推进器也能同时受到保护。」
-
-===Original===
-He hurried to the cabin as Thuvia took the control. A moment later the boarding tackle dropped from the keel of the *Thuria*, and from a dozen points along either side stout, knotted leathern lines trailed downward. At the same time a signal broke from her bow:
-
-“Prepare to board us.”
-
-A shout arose from the deck of the Kaolian warship. Carthoris, who by this time had returned from the cabin, smiled sadly. He was about to snatch from the jaws of death the man who stood between himself and the woman he loved.
-
-“Take the port bow gun, Kar Komak,” he called to the bowman, and himself stepped to the gun upon the starboard bow.
-
-===Chinese===
-他匆匆进舱去了，图维亚接过操纵。片刻之后，登船索具从*图里亚号*的龙骨处放落，沿着两舷十几个系点，粗壮多结的皮索垂挂下来。与此同时，船首升起一面信号旗：
-
-「准备登上我船。」
-
-考尔战舰的甲板上爆出一阵欢呼。此时已从舱中返回的卡托里斯凄然一笑。他要从死神口中夺回的，正是横在他与他所爱女人之间的那个人。
-
-「卡·科马克，守左舷首炮，」他向弓手喊道，自己则走到右舷首炮的炮位上。
-
-===Original===
-They could now feel the sharp shock of the explosions of the green warriors’ projectiles against the armoured sides of the staunch *Thuria*.
-
-It was a forlorn hope at best. At any moment the repulsive ray tanks might be pierced. The men upon the Kaolian ship were battling with renewed hope. In the bow stood Kulan Tith, a brave figure fighting beside his brave warriors, beating back the ferocious green men.
-
-The *Thuria* came low above the other craft. The Kaolians were forming under their officers in readiness to board, and then a sudden fierce fusillade from the rifles of the green warriors vomited their hail of death and destruction into the side of the brave flier.
-
-Like a wounded bird she dived suddenly Marsward, careening drunkenly. Thuvia turned the bow upward in an effort to avert the imminent tragedy, but she succeeded only in lessening the shock of the flier’s impact as she struck the ground beside the Kaolian ship.
-
-===Chinese===
-此刻他们能感觉到，绿人的炮弹打在坚固的*图里亚号*装甲舷侧上炸开的一记记锐震。
-
-这说到底是一场渺茫的冒险。斥力射线槽随时可能被击穿。考尔船上的人却越战越有信心。船首站着库兰·提斯，一个骁勇的身影，与他的勇士们并肩厮杀，把凶残的绿人一次次击退。
-
-*图里亚号*低低压到那艘船上方。考尔人正在军官们麾下列队，准备攀索登船。就在这时，绿人的步枪骤然一阵密集齐射，把死亡与毁灭的弹雨泼进了这艘英勇飞船的侧腹。
-
-她像一只受伤的鸟，突然朝火星地面栽下去，醉汉似的歪斜摇摆。图维亚奋力拉起船首，想避免这迫在眉睫的惨剧，却也只勉强减轻了飞船坠地时的冲撞——她摔在了考尔飞船旁边。
-
-===Original===
-When the green men saw only two warriors and a woman upon the deck of the *Thuria*, a savage shout of triumph arose from their ranks, while an answering groan broke from the lips of the Kaolians.
-
-The former now turned their attention upon the new arrival, for they saw her defenders could soon be overcome and that from her deck they could command the deck of the better-manned ship.
-
-As they charged a shout of warning came from Kulan Tith, upon the bridge of his own ship, and with it an appreciation of the valour of the act that had put the smaller vessel in these sore straits.
-
-“Who is it,” he cried, “that offers his life in the service of Kulan Tith? Never was wrought a nobler deed of self-sacrifice upon Barsoom!”
-
-===Chinese===
-绿人看见*图里亚号*甲板上只有两名战士和一个女人，队伍里顿时爆出野蛮的狂呼；考尔人那边则报以一声哀叹。
-
-绿人随即把注意力转向这位新来者：他们看得出，船上的护卫很快就能被收拾掉，而且占住她的甲板，便能居高临下控制住那艘人手充足的船。
-
-他们一发起冲锋，库兰·提斯便从自己船的舰桥上高喊示警，话音里也带着对那番壮举的敬意——正是那一举动，让这艘小船陷入了如此险境。
-
-「是谁，」他高喊，「甘愿舍命为库兰·提斯效劳？巴苏姆之上，从未有过比这更高贵的自我牺牲之举！」
-
-===Original===
-The green horde was scrambling over the *Thuria*’s side as there broke from the bow the device of Carthoris, Prince of Helium, in reply to the query of the jeddak of Kaol. None upon the smaller flier had opportunity to note the effect of this announcement upon the Kaolians, for their attention was claimed slowly now by that which was transpiring upon their own deck.
-
-Kar Komak stood behind the gun he had been operating, staring with wide eyes at the onrushing hideous green warriors. Carthoris, seeing him thus, felt a pang of regret that, after all, this man that he had thought so valorous should prove, in the hour of need, as spineless as Jav or Tario.
-
-“Kar Komak—the man!” he shouted. “Grip yourself! Remember the days of the glory of the seafarers of Lothar. Fight! Fight, man! Fight as never man fought before. All that remains to us is to die fighting.”
-
-Kar Komak turned toward the Heliumite, a grim smile upon his lips.
-
-===Chinese===
-绿人部族正翻爬着*图里亚号*的船舷，船首忽然亮出赫利乌姆王子卡托里斯的徽记，以回应考尔杰达克的询问。小飞船上的人谁也无暇留意这一宣告在考尔人中间引起的震动，因为此刻他们自己甲板上的情形，渐渐攫住了他们的全部心神。
-
-卡·科马克站在他方才操纵的那门炮后，瞪大眼睛望着汹涌扑来的狰狞绿人。卡托里斯见他这般模样，心里一阵痛惜：这个他原以为无比骁勇的人，到头来，在危急关头竟也和贾夫或塔里奥一样没骨头。
-
-「卡·科马克——拿出男子汉的样子来！」他吼道，「稳住！想想当年洛萨远洋水手们何等荣耀。战斗！战斗啊，汉子！拿出前所未有的打法来战。我们剩下的，只有战死这一条路。」
-
-卡·科马克转向赫利乌姆人，唇边挂着一丝冷峻的笑。
-
-===Original===
-“Why should we fight,” he asked. “Against such fearful odds? There is another way—a better way. Look!” He pointed toward the companionway that led below deck.
-
-The green men, a handful of them, had already reached the *Thuria*’s deck, as Carthoris glanced in the direction the Lotharian had indicated. The sight that met his eyes set his heart to thumping in joy and relief—Thuvia of Ptarth might yet be saved? For from below there poured a stream of giant bowmen, grim and terrible. Not the bowmen of Tario or Jav, but the bowmen of an odwar of bowmen—savage fighting men, eager for the fray.
-
-The green warriors paused in momentary surprise and consternation, but only for a moment. Then with horrid war-cries they leaped forward to meet these strange, new foemen.
-
-A volley of arrows stopped them in their tracks. In a moment the only green warriors upon the deck of the *Thuria* were dead warriors, and the bowmen of Kar Komak were leaping over the vessel’s sides to charge the hordesmen upon the ground.
-
-===Chinese===
-「何必再打呢，」他问，「面对这样悬殊的敌众？另有一条路——一条更好的路。看！」他指向通往下层甲板的舱梯。
-
-卡托里斯朝洛萨人指的方向望去时，一小撮绿人已经踏上*图里亚号*的甲板。眼前所见令他心头狂喜、如释重负——普塔斯的图维亚或许还有救？只见舱下正涌出一股巨汉弓手的洪流，冷峻而可怖。那不是塔里奥或贾夫的弓手，而是一位弓手奥德瓦尔麾下的弓手——凶悍的战士，个个渴望厮杀。
-
-绿人战士一时惊愕慌乱，停了下来——但也只有片刻。随即，他们发出骇人的战吼，跃身上前迎战这群陌生的新敌。
-
-一轮齐射的箭雨把他们钉在原地。转眼之间，*图里亚号*甲板上仅剩的绿人战士便都成了死尸，卡·科马克的弓手们纷纷跃过船舷，向地上的部族众兵发起冲锋。
-
-===Original===
-Utan after utan tumbled from the bowels of the *Thuria* to launch themselves upon the unfortunate green men. Kulan Tith and his Kaolians stood wide-eyed and speechless with amazement as they saw thousands of these strange, fierce warriors emerge from the companionway of the small craft that could not comfortably have accommodated more than fifty.
-
-At last the green men could withstand the onslaught of overwhelming numbers no longer. Slowly, at first, they fell back across the ochre plain. The bowmen pursued them. Kar Komak, standing upon the deck of the *Thuria*, trembled with excitement.
-
-At the top of his lungs he voiced the savage war-cry of his forgotten day. He roared encouragement and commands at his battling utans, and then, as they charged further and further from the *Thuria*, he could no longer withstand the lure of battle.
-
-Leaping over the ship’s side to the ground, he joined the last of his bowmen as they raced off over the dead sea-bottom in pursuit of the fleeing green horde.
-
-===Chinese===
-一队接一队的乌坦（utan，绿人军队的连队）从*图里亚号*的腹中涌出，扑向那些倒霉的绿人。库兰·提斯和他的考尔人瞪大眼睛，惊得说不出话——成千上万这样陌生而剽悍的战士，竟从那艘舒舒服服顶多容纳五十人的小船的舱梯里鱼贯而出。
-
-绿人终于顶不住人海如潮的猛攻了。起初是缓缓地，他们在赭色平原上节节后退。弓手们穷追不舍。卡·科马克站在*图里亚号*的甲板上，兴奋得浑身发颤。
-
-他放开嗓门，喊出他那被岁月遗忘的年代里的野蛮战吼。他咆哮着给酣战的乌坦们鼓劲、下令；后来，眼见他们冲得离*图里亚号*越来越远，他再也抵不住战斗的诱惑。
-
-他翻身跃过船舷落到地面，加入他最后一批弓手的行列，一同越过死海底，追击溃逃的绿人部族。
-
-===Original===
-Beyond a low promontory of what once had been an island the green men were disappearing toward the west. Close upon their heels raced the fleet bowmen of a bygone day, and forging steadily ahead among them Carthoris and Thuvia could see the mighty figure of Kar Komak, brandishing aloft the Torquasian short-sword with which he was armed, as he urged his creatures after the retreating enemy.
-
-As the last of them disappeared behind the promontory, Carthoris turned toward Thuvia of Ptarth.
-
-“They have taught me a lesson, these vanishing bowmen of Lothar,” he said. “When they have served their purpose they remain not to embarrass their masters by their presence. Kulan Tith and his warriors are here to protect you. My acts have constituted the proof of my honesty of purpose. Goodbye,” and he knelt at her feet, raising a bit of her harness to his lips.
-
-The girl reached out a hand and laid it upon the thick black hair of the head bent before her. Softly she asked:
-
-===Chinese===
-绿人正消失在一座低矮海岬之后——那海岬从前曾是一座岛屿。往昔岁月的矫捷弓手们紧咬着他们的脚跟疾追，卡托里斯和图维亚望见卡·科马克那雄伟的身影稳稳冲在队伍前头，高挥着手中那柄托夸斯短剑，催动他麾下的造物追赶退敌。
-
-当最后一拨人影也消失在海岬后面时，卡托里斯转向普塔斯的图维亚。
-
-「这些洛萨的隐没弓手给我上了一课，」他说，「用完了，便不再留着碍主人的眼。库兰·提斯和他的战士就在此地保护你。我的行动已经证明了我的一片诚意。别了。」说着，他跪在她脚边，把她的一角甲带举到唇边。
-
-姑娘伸出手，抚在眼前俯下的那头浓密黑发上，轻声问道：
-
-===Original===
-“Where are you going, Carthoris?”
-
-“With Kar Komak, the bowman,” he replied. “There will be fighting and forgetfulness.”
-
-The girl put her hands before her eyes, as though to shut out some mighty temptation from her sight.
-
-“May my ancestors have mercy upon me,” she cried, “if I say the thing I have no right to say; but I cannot see you cast your life away, Carthoris, Prince of Helium! Stay, my chieftain. Stay—I love you!”
-
-===Chinese===
-「你要去哪儿，卡托里斯？」
-
-「去找弓手卡·科马克，」他答道，「那边有战斗，可以忘却一切。」
-
-姑娘双手掩住双眼，仿佛要把某种巨大的诱惑挡在视线之外。
-
-「愿我的祖先怜恕我，」她喊道，「若我说了那句无权说出口的话；可我不能眼看你舍弃性命，赫利乌姆王子卡托里斯！留下吧，我的首领。留下吧——我爱你！」
-
-===Original===
-A cough behind them brought both about, and there they saw standing, not two paces from them Kulan Tith, Jeddak of Kaol.
-
-For a long moment none spoke. Then Kulan Tith cleared his throat.
-
-“I could not help hearing all that passed,” he said. “I am no fool, to be blind to the love that lies between you. Nor am I blind to the lofty honour that has caused you, Carthoris, to risk your life and hers to save mine, though you thought that that very act would rob you of the chance of keeping her for your own.
-
-“Nor can I fail to appreciate the virtue that has kept your lips sealed against words of love for this Heliumite, Thuvia, for I know that I have but just heard the first declaration of your passion for him. I do not condemn you. Rather should I have condemned you had you entered a loveless marriage with me.
-
-“Take back your liberty, Thuvia of Ptarth,” he cried, “and bestow it where your heart already lies enchained, and when the golden collars are clasped about your necks you will see that Kulan Tith’s is the first sword to be raised in declaration of eternal friendship for the new Princess of Helium and her royal mate!”
-
-===Chinese===
-身后一声咳嗽令两人霍然转身。只见考尔杰达克库兰·提斯站在离他们不到两步的地方。
-
-好一阵子谁都没有说话。然后，库兰·提斯清了清嗓子。
-
-「方才的话，我想不听也难，」他说，「我不是傻瓜，看不出你们俩之间的情意。卡托里斯，你甘冒自己和她性命之险来救我，纵使你以为正是这一举动会断送你留下她的机会——这份高贵的荣誉感，我也不可能视而不见。
-
-「图维亚，你一直紧闭双唇，不肯对这位赫利乌姆人吐露爱语，这份美德我又岂能不感佩——因为我知道，方才那句，不过是你对他情意的第一次表白。我不责怪你。倘若你与我步入一场无爱的婚姻，那才是我该责怪你的地方。
-
-「收回你的自由吧，普塔斯的图维亚，」他高声道，「把它交给你芳心早已被缚的那个人。当金项圈扣上你们二人的脖颈，你们将看到，第一个拔剑向新任的赫利乌姆公主及其王室伴侣宣告永恒友谊的，必是库兰·提斯之剑！」
-
 ## II Slavery / II 奴役
 
 ===Original===
@@ -2505,421 +779,615 @@ There was little haggling as to price, and none at all when Vas Kor was placed u
 
 价钱方面少有讨价还价；轮到瓦斯·科尔上台时，更是半句还价都没有。他的商人主子收下了别人出的头一个价，就这样，一位杜萨尔贵族进了卡托里斯的家门。
 
-## IX The Battle in the Plain / IX 平原之战
+## III Treachery / 背叛
 
 ===Original===
-The distance from the bottom of the funnel to the floor of the chamber beneath it could not have been great, for all three of the victims of Tario’s wrath alighted unscathed.
+The day following the coming of Vas Kor to the palace of the Prince of Helium great excitement reigned throughout the twin cities, reaching its climax in the palace of Carthoris. Word had come of the abduction of Thuvia of Ptarth from her father’s court, and with it the veiled hint that the Prince of Helium might be suspected of considerable knowledge of the act and the whereabouts of the princess.
 
-Carthoris, still clasping Thuvia tightly to his breast, came to the ground catlike, upon his feet, breaking the shock for the girl. Scarce had his feet touched the rough stone flagging of this new chamber than his sword flashed out ready for instant use. But though the room was lighted, there was no sign of enemy about.
+In the council chamber of John Carter, Warlord of Mars, was Tardos Mors, Jeddak of Helium; Mors Kajak, his son, Jed of Lesser Helium; Carthoris, and a score of the great nobles of the empire.
 
-Carthoris looked toward Jav. The man was pasty white with fear.
+“There must be no war between Ptarth and Helium, my son,” said John Carter. “That you are innocent of the charge that has been placed against you by insinuation, we well know; but Thuvan Dihn must know it well, too.
 
-“What is to be our fate?” asked the Heliumite. “Tell me, man! Shake off your terror long enough to tell me, so I may be prepared to sell my life and that of the Princess of Ptarth as dearly as possible.”
+“There is but one who may convince him, and that one be you. You must hasten at once to the court of Ptarth, and by your presence there as well as by your words assure him that his suspicions are groundless. Bear with you the authority of the Warlord of Barsoom, and of the Jeddak of Helium to offer every resource of the allied powers to assist Thuvan Dihn to recover his daughter and punish her abductors, whomsoever they may be.
+
+“Go! I know that I do not need to urge upon you the necessity for haste.”
+
+Carthoris left the council chamber, and hastened to his palace.
 
 ===Chinese===
-从漏斗底到下面石室地面的距离想必不算远，因为塔里奥盛怒之下的这三个牺牲者落地时全都毫发无伤。
+瓦斯·科尔造访赫利乌姆王子王宫的第二天，双城上下人心惶惶，一片哗然，而这喧腾在卡托里斯的王宫里达到了顶点。消息传来：普塔斯的图维亚在她父王的宫廷被人劫走；随消息一同传来的，还有一层遮遮掩掩的暗示——赫利乌姆王子很可能对这桩勾当和公主的下落都知情不少。
 
-卡托里斯仍把图维亚紧紧搂在胸前，猫一般双脚着地，替姑娘卸去了坠地的冲力。双脚刚一触到这间新石室粗糙的石板地面，他的剑便已出鞘，随时可用。不过，屋里虽有照明，四周却不见敌人的踪影。
+火星大统领约翰·卡特的议事厅里，坐着赫利乌姆杰达克塔多斯·莫尔斯、其子小赫利乌姆杰德莫尔斯·卡杰克（Mors Kajak）、卡托里斯，以及帝国的一二十位大贵族。
 
-卡托里斯望向贾夫。那人吓得脸色惨白。
+「普塔斯与赫利乌姆之间绝不能开战，我的儿，」约翰·卡特说，「旁人含沙射影加在你身上的罪名，你是清白的，这我们清楚得很；可图万·丁也必须同样清楚。
 
-「我们会落个什么下场？」赫利乌姆人问，「告诉我，你这个人！暂且抖掉你的恐惧告诉我，我也好准备着，把我的命和普塔斯公主的命卖个尽可能高的价钱。」
+「能让他信服的只有一人，那人就是你。你必须即刻赶赴普塔斯宫廷，用你的亲临其境，再加上你的言辞，让他相信他的疑心毫无根据。带上巴苏姆大统领和赫利乌姆杰达克的授权，向他提出：盟邦的一切力量任凭调遣，助图万·丁寻回爱女、惩办劫持者——不管他们是谁。
+
+「去吧！我知道，事不宜迟这四个字，用不着我来叮嘱你。」
+
+卡托里斯离开议事厅，匆匆回宫。
 
 ===Original===
-“Komal!” whispered Jav. “We are to be devoured by Komal!”
+Here slaves were busy in a moment setting things to rights for the departure of their master. Several worked about the swift flier that would bear the Prince of Helium rapidly toward Ptarth.
 
-“Your deity?” asked Carthoris.
+At last all was done. But two armed slaves remained on guard. The setting sun hung low above the horizon. In a moment darkness would envelop all.
 
-The Lotharian nodded his head. Then he pointed toward a low doorway at one end of the chamber.
+One of the guardsmen, a giant of a fellow across whose right cheek there ran a thin scar from temple to mouth, approached his companion. His gaze was directed beyond and above his comrade. When he had come quite close he spoke.
 
-“From thence will he come upon us. Lay aside your puny sword, fool. It will but enrage him the more and make our sufferings the worse.”
+“What strange craft is that?” he asked.
 
-Carthoris smiled, gripping his long-sword the more firmly.
+The other turned about quickly to gaze heavenward. Scarce was his back turned toward the giant than the short-sword of the latter was plunged beneath his left shoulder blade, straight through his heart.
+
+Voiceless, the soldier sank in his tracks﻿—stone dead. Quickly the murderer dragged the corpse into the black shadows within the hangar. Then he returned to the flier.
 
 ===Chinese===
-「科马尔！」贾夫耳语般地说，「我们要被科马尔吃掉了！」
+王宫里的奴隶们顷刻间忙碌起来，为主人的启程打点一切。几个奴隶围着那艘轻捷的飞船忙活——它就要载着赫利乌姆王子飞速赶往普塔斯。
 
-「你们的神？」卡托里斯问。
+一切终于停当。只剩两名持械的奴隶留守警戒。落日低悬在天际线上，转眼间黑暗便将吞没一切。
 
-洛萨人点了点头，随即指向石室一端一道低矮的门洞。
+两名卫士中的一个——一条大汉，右颊上横着一道从太阳穴直到嘴角的细疤——朝同伴走了过去。他的目光越过同伴的头顶，望向远处天上。走到近前，他开了口。
 
-「他就会从那儿扑到我们身上。放下你那柄可怜的剑吧，傻瓜。那只会更加激怒他，让我们受更多的罪。」
+「那是个什么怪飞船？」他问。
 
-卡托里斯微微一笑，把长剑握得更紧了。
+同伴霍地转过身去，仰头望天。他的背刚一转向那大汉，后者的短剑便已刺进他的左肩胛骨下，直贯心脏。
+
+那士兵一声没吭，就地栽倒——死透了。凶手飞快把尸体拖进机库的黑影里，随后回到飞船旁。
 
 ===Original===
-Presently Jav gave a horrified moan, at the same time pointing toward the door.
+Drawing a cunningly wrought key from his pocket-pouch, he removed the cover of the right-hand dial of the controlling destination compass. For a moment he studied the construction of the mechanism beneath. Then he returned the dial to its place, set the pointer, and removed it again to note the resultant change in the position of the parts affected by the act.
 
-“He has come,” he whimpered.
+A smile crossed his lips. With a pair of cutters he snipped off the projection which extended through the dial from the external pointer﻿—now the latter might be moved to any point upon the dial without affecting the mechanism below. In other words, the eastern hemisphere dial was useless.
 
-Carthoris and Thuvia looked in the direction the Lotharian had indicated, expecting to see some strange and fearful creature in human form; but to their astonishment they saw the broad head and great-maned shoulders of a huge banth, the largest that either ever had seen.
+Now he turned his attention to the western dial. This he set upon a certain point. Afterward he removed the cover of this dial also, and with keen tool cut the steel finger from the under side of the pointer.
 
-Slowly and with dignity the mighty beast advanced into the room. Jav had fallen to the floor, and was wriggling his body in the same servile manner that he had adopted toward Tario. He spoke to the fierce beast as he would have spoken to a human being, pleading with it for mercy.
+As quickly as possible he replaced the second dial cover, and resumed his place on guard. To all intents and purposes the compass was as efficient as before; but, as a matter of fact, the moving of the pointers upon the dials resulted now in no corresponding shift of the mechanism beneath﻿—and the device was set, immovably, upon a destination of the slave’s own choosing.
+
+Presently came Carthoris, accompanied by but a handful of his gentlemen. He cast but a casual glance upon the single slave who stood guard. The fellow’s thin, cruel lips, and the sword-cut that ran from temple to mouth aroused the suggestion of an unpleasant memory within him. He wondered where Saran Tal had found the man﻿—then the matter faded from his thoughts, and in another moment the Prince of Helium was laughing and chatting with his companions, though below the surface his heart was cold with dread, for what contingencies confronted Thuvia of Ptarth he could not even guess.
+
+First to his mind, naturally, had sprung the thought that Astok of Dusar had stolen the fair Ptarthian; but almost simultaneously with the report of the abduction had come news of the great fêtes at Dusar in honour of the return of the jeddak’s son to the court of his father.
 
 ===Chinese===
-不多时，贾夫发出一声惊恐的呻吟，同时指向那道门。
+他从随身袋里掏出一把做工精巧的钥匙，卸下导航目的地罗盘右侧刻度盘的护盖。他端详了一会儿底下机关的构造。然后他把刻度盘装回原位，拨动指针，再拆下来，察看这一动作在相关部件位置上造成的变化。
 
-「他来了。」他呜咽道。
+一丝笑意掠过他的唇边。他用一把钳子，把外指针穿过刻度盘伸进去的那截凸销剪断——这下外指针随你拨到盘面上哪一点，都影响不到下面的机关了。换句话说，东半球刻度盘成了一只摆设。
 
-卡托里斯和图维亚朝洛萨人指的方向望去，满心以为会看见某种人形的古怪可怖之物；谁知令他们愕然的是，映入眼帘的却是一颗宽阔的头颅和披着浓鬃的双肩——一头巨大的班斯，两人生平所见最大的一头。
+接着他捣鼓起西面的刻度盘。他把指针拨到某一点上，随后也卸下这只刻度盘的护盖，用一件锋利的工具把指针底面的钢销齐根切断。
 
-巨兽威严而缓慢地踱进屋来。贾夫早已瘫倒在地，扭动着身子，一副他在塔里奥面前用惯了的奴态。他对着猛兽说话，就像对一个人说话似的，哀求它开恩。
+他以最快的速度装回第二只护盖，回到岗位上继续警戒。这罗盘看上去一切照旧，照旧好用；可实际上，如今任你在盘面上拨动指针，底下的机关再不会跟着移动分毫——整具装置已死死锁定在奴隶自己选定的一个目的地上。
+
+不多时卡托里斯来了，身边只跟着寥寥几位侍臣。他对单独值守的那名奴隶只随意瞥了一眼。那人两片薄薄的刻薄嘴唇，还有那道从太阳穴划到嘴角的剑疤，让他隐隐勾起一段不愉快的记忆。他纳闷萨兰·塔尔（Saran Tal）是从哪儿找来的这么个人——随即这事便从脑子里淡去了；转眼间，赫利乌姆王子已与同伴们谈笑起来，只是笑容底下，他的心被恐惧冻得冰凉——图维亚此刻会面临怎样的凶险，他连猜都无法猜。
+
+他脑中先跳出的念头，自然是杜萨尔的阿斯托克掳走了美丽的普塔斯公主；可与劫持的消息几乎同时传来的，还有杜萨尔正大摆庆典、庆祝杰达克之子回朝的消息。
 
 ===Original===
-Carthoris stepped between Thuvia and the banth, his sword ready to contest the beast’s victory over them. Thuvia turned toward Jav.
+It could not have been he, thought Carthoris, for on the very night that Thuvia was taken Astok had been in Dusar, and yet﻿—
 
-“Is this Komal, your god?” she asked.
+He entered the flier, exchanging casual remarks with his companions as he unlocked the mechanism of the compass and set the pointer upon the capital city of Ptarth.
 
-Jav nodded affirmatively. The girl smiled, and then, brushing past Carthoris, she stepped swiftly toward the growling carnivore.
+With a word of farewell he touched the button which controlled the repulsive rays, and as the flier rose lightly into the air, the engine purred in answer to the touch of his finger upon a second button, the propellers whirred as his hand drew back the speed lever, and Carthoris, Prince of Helium, was off into the gorgeous Martian night beneath the hurtling moons and the million stars.
 
-In low, firm tones she spoke to it as she had spoken to the banths of the Golden Cliffs and the scavengers before the walls of Lothar.
+Scarce had the flier found its speed ere the man, wrapping his sleeping silks and furs about him, stretched at full length upon the narrow deck to sleep.
 
-The beast ceased its growling. With lowered head and catlike purr, it came slinking to the girl’s feet. Thuvia turned toward Carthoris.
+But sleep did not come at once at his bidding.
+
+Instead, his thoughts ran riot in his brain, driving sleep away. He recalled the words of Thuvia of Ptarth, words that had half assured him that she loved him; for when he had asked her if she loved Kulan Tith, she had answered only that she was promised to him.
 
 ===Chinese===
-卡托里斯跨到图维亚与班斯之间，握剑准备阻挡巨兽得逞。图维亚转向贾夫。
+不会是他，卡托里斯想，因为图维亚被劫的那天夜里，阿斯托克远在杜萨尔。然而——
 
-「这就是科马尔，你们的神？」她问。
+他登上飞船，一面与同伴闲话，一面打开罗盘的机括，把指针拨到普塔斯的都城上。
 
-贾夫肯定地点了点头。姑娘微微一笑，随即擦过卡托里斯身侧，快步走向那头低吼的食肉兽。
+道别的话音里，他按下控制反射线的按钮，飞船轻轻腾空；他的手指再按第二个按钮，引擎便低吼着应答；他拉开提速杆，螺旋桨嗡然飞转——赫利乌姆王子卡托里斯，就此扑进飞掠的双月与满天繁星之下那片瑰丽的火星之夜。
 
-她用低沉而坚定的语调对它说话，一如当初对金崖的群班斯、对洛萨城墙外的食腐兽说话那样。
+飞船刚提上速度，他便裹起睡用的丝绸与毛皮，直挺挺躺在窄窄的甲板上，准备睡觉。
 
-吼声停了。巨兽垂下头，发出猫一般的呼噜声，溜到姑娘脚边。图维亚转向卡托里斯。
+可睡意并不听他召唤，说来就来。
+
+乱纷纷的思绪反倒在他脑子里横冲直撞，把睡意驱得一干二净。他想起普塔斯的图维亚说过的那些话——那些曾让他半信她爱着他的话；因为当他问她是否爱库兰·提斯时，她只回答，自己已许配给了他。
 
 ===Original===
-“It is but a banth,” she said. “We have nothing to fear from it.”
+Now he saw that her reply was open to more than a single construction. It might, of course, mean that she did not love Kulan Tith; and so, by inference, be taken to mean that she loved another.
 
-Carthoris smiled.
+But what assurance was there that the other was Carthoris of Helium?
 
-“I did not fear it,” he replied, “for I, too, believed it to be only a banth, and I have my long-sword.”
+The more he thought upon it the more positive he became that not only was there no assurance in her words that she loved him, but none either in any act of hers. No, the fact was, she did not love him. She loved another. She had not been abducted﻿—she had fled willingly with her lover.
 
-Jav sat up and gazed at the spectacle before him—the slender girl weaving her fingers in the tawny mane of the huge creature that he had thought divine, while Komal rubbed his hideous snout against her side.
+With such pleasant thoughts filling him alternately with despair and rage, Carthoris at last dropped into the sleep of utter mental exhaustion.
 
-“So this is your god!” laughed Thuvia.
+The breaking of the sudden dawn found him still asleep. His flier was rushing swiftly above a barren, ochre plain﻿—the world-old bottom of a long-dead Martian sea.
 
 ===Chinese===
-「它不过是一头班斯，」她说，「我们没什么可怕的。」
+如今他咂摸出，她那句回答不止一种解法。当然，它可能意味着她不爱库兰·提斯；而由此推论，也就可以理解为：她另有所爱。
 
-卡托里斯笑了。
+可凭什么担保那「另一个人」就是赫利乌姆的卡托里斯呢？
 
-「我并不怕它，」他答道，「因为我也认定它只是一头班斯，何况我还有我的长剑。」
+他越想越确信：不但她的话里寻不出爱他的凭据，她的一举一动里也同样没有。不，事实是，她不爱他。她另有所爱。她不是被劫走的——她是心甘情愿随情人私奔的。
 
-贾夫坐起身，呆望着眼前的一幕——苗条的姑娘把手指插进那头他原奉为神明的巨兽的黄褐色鬃毛里，而科马尔正拿它那张丑陋的长嘴蹭着她的腰侧。
+就让这些「美妙」的念头轮番把绝望和愤怒灌进胸中，卡托里斯终于坠入了心力交瘁的沉睡。
 
-「原来这就是你们的神！」图维亚笑道。
+火星骤亮的天光破晓时，他仍在酣睡。他的飞船正飞掠过一片贫瘠的赭色平原——那是一处亘古的死火星海底。
 
 ===Original===
-Jav looked bewildered. He scarce knew whether he dare chance offending Komal or not, for so strong is the power of superstition that even though we know that we have been reverencing a sham, yet still we hesitate to admit the validity of our newfound convictions.
+In the distance rose low hills. Toward these the craft was headed. As it approached them, a great promontory might have been seen from its deck, stretching out into what had once been a mighty ocean, and circling back once more to enclose the forgotten harbour of a forgotten city, which still stretched back from its deserted quays, an imposing pile of wondrous architecture of a long-dead past.
 
-“Yes,” he said, “this is Komal. For ages the enemies of Tario have been hurled to this pit to fill his maw, for Komal must be fed.”
+The countless dismal windows, vacant and forlorn, stared, sightless, from their marble walls; the whole sad city taking on the semblance of scattered mounds of dead men’s sun-bleached skulls﻿—the casements having the appearance of eyeless sockets, the portals, grinning jaws.
 
-“Is there any way out of this chamber to the avenues of the city?” asked Carthoris.
+Closer came the flier, but now its speed was diminishing﻿—yet this was not Ptarth.
 
-Jav shrugged.
+Above the central plaza it stopped, slowly settling Marsward. Within a hundred yards of the ground it came to rest, floating gently in the light air, and at the same instant an alarm sounded at the sleeper’s ear.
 
-“I do not know,” he replied. “Never have I been here before, nor ever have I cared to do so.”
+Carthoris sprang to his feet. Below him he looked to see the teeming metropolis of Ptarth. Beside him, already, there should have been an air patrol.
+
+He gazed about in bewildered astonishment. There indeed was a great city, but it was not Ptarth. No multitudes surged through its broad avenues. No signs of life broke the dead monotony of its deserted rooftops. No gorgeous silks, no priceless furs lent life and colour to the cold marble and the gleaming ersite.
 
 ===Chinese===
-贾夫一脸茫然。他简直不知自己敢不敢冒险冒犯科马尔——迷信的力量就是这般强大：哪怕明知我们一直膜拜的不过是个赝品，我们仍旧迟迟不肯承认新觉悟的正当。
+远处隆起几道低矮的丘陵，飞船正朝那边飞去。临近时，从甲板上可以望见一道巨大的海岬伸进昔日的大洋，又回环拢起，围出一座被遗忘之城那被遗忘的港湾；从荒废的码头往里，那座城依旧铺陈开去，一片远逝年代留下的恢弘奇构，气象森然。
 
-「是的，」他说，「这就是科马尔。千百年来，塔里奥的仇敌都被扔进这个深坑，填它的胃口，因为科马尔总得喂饱。」
+数不清的窗户凄凄惨惨，空洞、茫然而又孤寂，从大理石墙里直勾勾地瞪着外面，却视而不见；整座愁城活像一堆堆散落的、被太阳晒白的死人骷髅——窗洞成了没有眼珠的眼窝，门户成了咧开的颚骨。
 
-「这间石室有没有路通到城里的街上？」卡托里斯问。
+飞船越逼越近，速度却在减慢——可这里不是普塔斯。
 
-贾夫耸了耸肩。
+在城市中央广场的上空，它停住了，缓缓向火星地面沉降。离地不到一百码时，它稳稳悬住，在稀薄的大气里轻轻浮动；也就在这一瞬，一阵警铃在熟睡者的耳边响起。
 
-「我不知道，」他答道，「我从前从没来过这儿，也从来不想来。」
+卡托里斯一跃而起。他低头，指望看到普塔斯那熙熙攘攘的都城；身旁呢，早该有空中巡逻艇过来盘查了。
+
+他茫然四顾，惊愕不已。眼前确乎是一座大城，却不是普塔斯。宽阔的街道上不见人流涌动；荒凉的屋顶上，没有一丝生的气息打破那死寂的单调。没有华丽的丝绸，没有价值连城的毛皮，给冰冷的大理石与莹亮的厄尔赛特添上半点生气与色彩。
 
 ===Original===
-“Come,” suggested Thuvia, “let us explore. There must be a way out.”
+No patrol boat lay ready with its familiar challenge. Silent and empty lay the great city﻿—empty and silent the surrounding air.
 
-Together the three approached the doorway through which Komal had entered the apartment that was to have witnessed their deaths. Beyond was a low-roofed lair, with a small door at the far end.
+What had happened?
 
-This, to their delight, opened to the lifting of an ordinary latch, letting them into a circular arena, surrounded by tiers of seats.
+Carthoris examined the dial of his compass. The pointer was set upon Ptarth. Could the creature of his genius have thus betrayed him? He would not believe it.
 
-“Here is where Komal is fed in public,” explained Jav. “Had Tario dared it would have been here that our fates had been sealed; but he feared too much thy keen blade, red man, and so he hurled us all downward to the pit. I did not know how closely connected were the two chambers. Now we may easily reach the avenues and the city gates. Only the bowmen may dispute the right of way, and, knowing their secret, I doubt that they have power to harm us.”
+Quickly he unlocked the cover, turning it back upon its hinge. A single glance showed him the truth, or at least a part of it﻿—the steel projection that communicated the movement of the pointer upon the dial to the heart of the mechanism beneath had been severed.
+
+Who could have done the thing﻿—and why?
+
+Carthoris could not hazard even a faint guess. But the thing now was to learn in what portion of the world he was, and then take up his interrupted journey once more.
 
 ===Chinese===
-「来吧，」图维亚提议道，「咱们探一探路。总归会有出路的。」
+没有巡逻艇待命发出熟悉的那声盘查。大城静卧，空无一人——四周的天空，也空空荡荡，寂然无声。
 
-三人一同走向科马尔进来的那道门洞——那房间本是留给他们送命用的。门那边是一处低顶的兽穴，尽头有一扇小门。
+这是怎么了？
 
-令他们欣喜的是，这扇门一提普通的门闩就开了，把众人带进一座圆形竞技场，四周是一层层看台。
+卡托里斯察看罗盘的刻度盘。指针正对着普塔斯。莫非他自己天才的造物就这样背叛了他？他不肯相信。
 
-「这就是当众喂科马尔的地方，」贾夫解释道，「塔里奥若有胆子，本该在这儿了结我们的命运；可他太怕你那柄快剑了，红人，这才把我们全都扔进了深坑。我原先不知道这两间屋子竟这样相通。现在我们可以轻易走到街上、走到城门口了。或许只有弓手会出来拦路，但既然知道了他们的秘密，我怀疑他们根本伤不了我们。」
+他迅速开锁掀起护盖。只一眼，他便看清了真相——至少是真相的一部分：那根把盘面指针的拨动传进底下机关心脏的钢销，已被切断了。
+
+这事会是谁干的——又为什么？
+
+卡托里斯连一丝影子也猜不出来。但眼下要紧的是先弄清自己身处这世界的哪一角，然后再把中断的旅程续上。
 
 ===Original===
-Another door led to a flight of steps that rose from the arena level upward through the seats to an exit at the back of the hall. Beyond this was a straight, broad corridor, running directly through the palace to the gardens at the side.
+If it had been the purpose of some enemy to delay him, he had succeeded well, thought Carthoris, as he unlocked the cover of the second dial, the first having shown that its pointer had not been set at all.
 
-No one appeared to question them as they advanced, mighty Komal pacing by the girl’s side.
+Beneath the second dial he found the steel pin severed as in the other, but the controlling mechanism had first been set for a point upon the western hemisphere.
 
-“Where are the people of the palace—the jeddak’s retinue?” asked Carthoris. “Even in the city streets as we came through I scarce saw sign of a human being, yet all about are evidences of a mighty population.”
+He had just time to judge his location roughly at some place southwest of Helium, and at a considerable distance from the twin cities, when he was startled by a woman’s scream beneath him.
 
-Jav sighed.
+Leaning over the side of the flier, he saw what appeared to be a red woman being dragged across the plaza by a huge green warrior﻿—one of those fierce, cruel denizens of the dead sea-bottoms and deserted cities of dying Mars.
 
-“Poor Lothar,” he said. “It is indeed a city of ghosts. There are scarce a thousand of us left, who once were numbered in the millions. Our great city is peopled by the creatures of our own imaginings. For our own needs we do not take the trouble to materialize these peoples of our brain, yet they are apparent to us.
+Carthoris waited to see no more. Reaching for the control board, he sent his craft racing plummet-like toward the ground.
+
+The green man was hurrying his captive toward a huge thoat that browsed upon the ochre vegetation of the once scarlet-gorgeous plaza. At the same instant a dozen red warriors leaped from the entrance of a nearby ersite palace, pursuing the abductor with naked swords and shouts of rageful warning.
+
+Once the woman turned her face upward toward the falling flier, and in the single swift glance Carthoris saw that it was Thuvia of Ptarth!
 
 ===Chinese===
-另一扇门通向一道阶梯，从竞技场地面层层穿过看台，直上大厅后部的出口。出了出口是一条笔直宽阔的走廊，径直穿过宫殿，通到侧面的花园。
+卡托里斯一面打开第二只刻度盘的护盖，一面想：倘若这是哪个仇家存心拖延他，那人家可是大功告成了——第一只盘已经表明，它的指针压根没被设定过。
 
-一路无人出来盘问，威武的科马尔踱在姑娘身旁。
+第二只刻度盘下面，他发现钢销同样被人切断；不同者，是那控制机关先已被拨到了西半球上的某一点。
 
-「宫里的人呢——杰达克的随从呢？」卡托里斯问，「就连方才穿过的城内街道上，我也几乎看不到一个人影，可四周处处是一大族人口的痕迹。」
+他刚来得及大致判断出自己的方位——赫利乌姆西南某处，离双城已相当遥远——脚底下忽然传来一声女子的尖叫，吓得他心头一凛。
 
-贾夫叹了口气。
+他从船舷探身望去，只见一个红种女子正被一个高大的绿人武士拖过广场——正是那些凶蛮暴戾的居民，出没在垂死火星的死海底与废城里。
 
-「可怜的洛萨，」他说，「这实在是一座幽灵之城。我们剩下的人已不足千数，而当年我们是以百万计的。我们的偌大城市，如今住满了我们自己想象出来的造物。为着自身的需要，我们并不费神把这些脑中的人形实体化，可他们在我们眼里仍历历在目。
+卡托里斯没再看下去。他一把够到操纵板，让飞船如坠石般直冲地面。
+
+那绿人正押着俘虏，急急奔向一头大索阿特——它正在广场昔日猩红绚烂、今已枯赭的植被上啃食。同一时刻，十几名红肤武士从近旁一座厄尔赛特宫殿的门里冲出，提着出鞘的剑，怒喝着警告，追击那劫人者。
+
+那女子一度仰起脸，望向急坠的飞船；就这电光石火的一瞥，卡托里斯看清了——那是普塔斯的图维亚！
+
+## IV A Green Man’s Captive / IV 绿人的俘虏
 
 ===Original===
-“Even now I see great throngs lining the avenue, hastening to and fro in the round of their duties. I see women and children laughing on the balconies—these we are forbidden to materialize; but yet I see them—they are here. … But why not?” he mused. “No longer need I fear Tario—he has done his worst, and failed. Why not indeed?
+When the light of day broke upon the little craft to whose deck the Princess of Ptarth had been snatched from her father’s garden, Thuvia saw that the night had wrought a change in her abductors.
 
-“Stay, friends,” he continued. “Would you see Lothar in all her glory?”
+No longer did their trappings gleam with the metal of Dusar, but instead there was emblazoned there the insignia of the Prince of Helium.
 
-Carthoris and Thuvia nodded their assent, more out of courtesy than because they fully grasped the import of his mutterings.
-
-Jav gazed at them penetratingly for an instant, then, with a wave of his hand, cried: “Look!”
+The girl felt renewed hope, for she could not believe that in the heart of Carthoris could lie intent to harm her.
 
 ===Chinese===
-「就在此刻，我还看见大群大群的人排满大道，为各自的差事奔来奔去。我看见阳台上的女人和孩子在欢笑——这些我们是不得实体化的；可我仍看见他们——他们就在这里。……可为什么不呢？」他喃喃自语，「我再也不必怕塔里奥了——他最狠的招数已经使尽，且已失败。为什么不能呢？
+天光破晓，照上那艘小飞船——普塔斯公主便是被人从父亲的花园里掳上这艘飞船甲板的。图维亚发现，一夜之间，绑架她的人变了模样。
 
-「且慢，朋友们，」他接着说，「你们可愿看看洛萨全盛时的荣光？」
+他们装束上的金属饰件不再闪耀杜萨尔的光泽，取而代之的，是赫利乌姆王子的纹章。
 
-卡托里斯和图维亚点头应允，多半是出于客气，并未全然领会他呢喃的深意。
-
-贾夫目光灼灼地盯了他们一瞬，随即一挥手，喊道：「看！」
+姑娘心中重燃希望，因为她无法相信，卡托里斯的心里会藏着加害她的念头。
 
 ===Original===
-The sight that met them was awe-inspiring. Where before there had been naught but deserted pavements and scarlet swards, yawning windows and tenantless doors, now swarmed a countless multitude of happy, laughing people.
+She spoke to the warrior squatting before the control board.
 
-“It is the past,” said Jav in a low voice. “They do not see us—they but live the old dead past of ancient Lothar—the dead and crumbled Lothar of antiquity, which stood upon the shore of Throxus, mightiest of the five oceans.
+“Last night you wore the trappings of a Dusarian,” she said. “Now your metal is that of Helium. What means it?”
 
-“See those fine, upstanding men swinging along the broad avenue? See the young girls and the women smile upon them? See the men greet them with love and respect? Those be seafarers coming up from their ships which lie at the quays at the city’s edge.
+The man looked at her with a grin.
+
+“The Prince of Helium is no fool,” he said.
+
+Just then an officer emerged from the tiny cabin. He reprimanded the warrior for conversing with the prisoner, nor would he himself reply to any of her inquiries.
+
+No harm was offered her during the journey, and so they came at last to their destination with the girl no wiser as to her abductors or their purpose than at first.
 
 ===Chinese===
-眼前的景象摄人心魄。方才还是空寂的街面与猩红草坪、洞开的窗户与无人的门户，此刻竟涌动着无数欢声笑语的人群。
+她开口同蹲在操纵板前的战士说话。
 
-「这是往昔，」贾夫低声道，「他们看不见我们——他们只是活在古洛萨那早已死灭的过去里——那是上古死寂倾颓的洛萨，屹立在思罗克苏斯（Throxus）——五大洋中最雄伟的大洋——的岸边。
+「昨夜你们还穿着杜萨尔人的装束，」她说，「如今你们身上的徽记却是赫利乌姆的。这是什么意思？」
 
-「看见那些气宇轩昂、阔步走在大道上的男子了吗？看见年轻姑娘和妇人们朝他们微笑了吗？看见人们满怀爱意与敬意迎接他们了吗？那是远洋水手们，正从泊在城边码头的船上登岸而来。
+那人咧嘴朝她一笑。
+
+「赫利乌姆王子可不是傻子。」他说。
+
+正在这时，一名军官从窄小的舱房里走了出来。他斥责那战士不该与俘虏交谈，而他自己，对她的任何询问也一概不答。
+
+一路上无人伤害她，就这样，他们终于抵达目的地，而姑娘对这伙绑匪的身份与目的，仍和起初一样一无所知。
 
 ===Original===
-“Brave men, they—ah, but the glory of Lothar has faded! See their weapons. They alone bore arms, for they crossed the five seas to strange places where dangers were. With their passing passed the martial spirit of the Lotharians, leaving, as the ages rolled by, a race of spineless cowards.
+Here the flier settled slowly into the plaza of one of those mute monuments of Mars’ dead and forgotten past﻿—the deserted cities that fringe the sad ochre sea-bottoms where once rolled the mighty floods upon whose bosoms moved the maritime commerce of the peoples that are gone forever.
 
-“We hated war, and so we trained not our youth in warlike ways. Thus followed our undoing, for when the seas dried and the green hordes encroached upon us we could do naught but flee. But we remembered the seafaring bowmen of the days of our glory—it is the memory of these which we hurl upon our enemies.”
+Thuvia of Ptarth was no stranger to such places. During her wanderings in search of the River Iss, that time she had set out upon what, for countless ages, had been the last, long pilgrimage of Martians, toward the Valley Dor, where lies the Lost Sea of Korus, she had encountered several of these sad reminders of the greatness and the glory of ancient Barsoom.
+
+And again, during her flight from the temples of the Holy Therns with Tars Tarkas, Jeddak of Thark, she had seen them, with their weird and ghostly inmates, the great white apes of Barsoom.
+
+She knew, too, that many of them were used now by the nomadic tribes of green men, but that among them all was no city that the red men did not shun, for without exception they stood amidst vast, waterless tracts, unsuited for the continued sustenance of the dominant race of Martians.
+
+Why, then, should they be bringing her to such a place? There was but a single answer. Such was the nature of their work that they must needs seek the seclusion that a dead city afforded. The girl trembled at thought of her plight.
 
 ===Chinese===
-「他们是勇士——啊，可洛萨的荣光早已褪色！看他们的兵器。唯他们佩着武装，因为他们要横渡五大洋，去往险象环生的陌生之地。随着他们的消逝，洛萨人的尚武精神也消逝了，岁月流转，留下的只是一族没骨头的懦夫。
+飞船缓缓降入一座广场，那是火星死去而被遗忘的过往留下的无言纪念碑之一——荒废的城池。这些城池散布在凄凉的赭色海底边缘；想当年，浩渺的大水曾在这些海底奔涌，而今永远消逝的诸族，其海上商旅曾往来于那波涛的胸襟之上。
 
-「我们厌恶战争，因而从不以武事教练我们的青年。败亡便由此而来：海洋干涸、绿人部族步步进逼之时，我们除逃命之外一无所能。但我们记得全盛年代那些远洋弓手——我们掷向敌人的，正是对他们的记忆。」
+普塔斯的图维亚对这类地方并不陌生。当年她漂泊寻觅伊苏斯河（River Iss）——那一遭，她踏上的是无数世代以来火星人此生最后一场漫长的朝圣，奔向多尔山谷（Valley Dor），失踪的科鲁斯海（Korus）便卧在那里——途中她见过好几处这种凄凉的遗迹，见证着古巴苏姆的伟业与荣光。
+
+后来，她随塔克的杰达克塔斯·塔卡斯（Tars Tarkas）逃出圣瑟恩人（Holy Therns）的神庙时，也曾再度见到这些城池，还见到城中怪异如鬼魅的栖居者——巴苏姆的大白猿。
+
+她还知道，这些城池如今有许多已被游牧的绿人部族占用，但没有一座是红人不避而远之的，因为它们无一例外地矗立在广袤的无水地带，不适于火星优势人种长久生存。
+
+那么，他们为何还要把她带到这样的地方来？答案只有一个：他们要干的勾当，非得寻一处死城才有的隐蔽。想到自己的处境，姑娘不由得颤抖起来。
 
 ===Original===
-As Jav ceased speaking, the picture faded, and once more, the three took up their way toward the distant gates, along deserted avenues.
+For two days her captors kept her within a huge palace that even in decay reflected the splendour of the age which its youth had known.
 
-Twice they sighted Lotharians of flesh and blood. At sight of them and the huge banth which they must have recognized as Komal, the citizens turned and fled.
+Just before dawn on the third day she had been aroused by the voices of two of her abductors.
 
-“They will carry word of our flight to Tario,” cried Jav, “and soon he will send his bowmen after us. Let us hope that our theory is correct, and that their shafts are powerless against minds cognizant of their unreality. Otherwise we are doomed.
+“He should be here by dawn,” one was saying. “Have her in readiness upon the plaza﻿—else he will never land. The moment he finds that he is in a strange country he will turn about﻿—methinks the prince’s plan is weak in this one spot.”
 
-“Explain, red man, to the woman the truths that I have explained to you, that she may meet the arrows with a stronger counter-suggestion of immunity.”
+“There was no other way,” replied the other. “It is wondrous work to get them both here at all, and even if we do not succeed in luring him to the ground, we shall have accomplished much.”
 
 ===Chinese===
-贾夫话音落下，景象随之消隐。三人重新上路，沿着空寂的街道走向远处的城门。
+两天里，掳她的人把她安置在一座巨大的宫殿中；那宫殿虽已倾颓，却仍映照着它盛年所逢时代的辉煌。
 
-途中他们两次遇见血肉之躯的洛萨人。那些市民一见他们，又一见那头他们必认得出是科马尔的巨大班斯，转身便逃。
+第三天拂晓之前，两个绑架者的说话声把她惊醒了。
 
-「他们会把我们出逃的消息报给塔里奥，」贾夫叫道，「他很快就会派弓手追来。但愿我们的理论没错——他们的箭矢伤不了识破其虚幻的心智。否则我们就完了。
+「他天亮时就该到了，」其中一个说，「把她带到广场上候着——不然他绝不会降落。他一发觉自己身在陌生的国度，立刻就会掉头——依我看，王子的计划就弱在这一处。」
 
-「红人，把我对你讲过的道理讲给这位女子听，好让她带着更强的免疫暗示去面对箭矢。」
+「没有别的法子，」另一个答道，「能把他们两个都弄到这儿来，已经是了不得的手段了。就算我们诱不成他落地，成就也不算小了。」
 
 ===Original===
-Carthoris did as Jav bid him; but they came to the great gates without sign of pursuit developing. Here Jav set in motion the mechanism that rolled the huge, wheel-like gate aside, and a moment later the three, accompanied by the banth, stepped out into the plain before Lothar.
+Just then the speaker caught the eyes of Thuvia upon him, revealed by the quick-moving patch of light cast by *Thuria* in her mad race through the heavens.
 
-Scarce had they covered a hundred yards when the sound of many men shouting arose behind them. As they turned they saw a company of bowmen debouching upon the plain from the gate through which they had but just passed.
+With a quick sign to the other, he ceased speaking, and advancing toward the girl, motioned her to rise. Then he led her out into the night toward the centre of the great plaza.
 
-Upon the wall above the gate were a number of Lotharians, among whom Jav recognized Tario. The jeddak stood glaring at them, evidently concentrating all the forces of his trained mind upon them. That he was making a supreme effort to render his imaginary creatures deadly was apparent.
+“Stand here,” he commanded, “until we come for you. We shall be watching, and should you attempt to escape it will go ill with you﻿—much worse than death. Such are the prince’s orders.”
+
+Then he turned and retraced his steps toward the palace, leaving her alone in the midst of the unseen terrors of the haunted city, for in truth these places are haunted in the belief of many Martians who still cling to an ancient superstition which teaches that the spirits of Holy Therns who die before their allotted one thousand years, pass, on occasions, into the bodies of the great white apes.
+
+To Thuvia, however, the real danger of attack by one of these ferocious, manlike beasts was quite sufficient. She no longer believed in the weird soul transmigration that the therns had taught her before she was rescued from their clutches by John Carter; but she well knew the horrid fate that awaited her should one of the terrible beasts chance to spy her during its nocturnal prowlings.
 
 ===Chinese===
-卡托里斯依言照办；三人一路走到大城门，也不见追兵的影子。贾夫在这里开动了机关，那扇巨大的轮状城门向旁滚开，片刻之后，三人带着那头班斯，踏上了洛萨城前的平原。
+就在这时，说话那人瞥见图维亚正望着自己——图里亚（Thuria）在苍穹间疯狂飞驰，投下的光斑飞快掠过，恰好照亮了姑娘的目光。
 
-他们走出不过一百码，身后忽然响起众人的呐喊。回头望去，只见一队弓手正从他们方才通过的那道城门涌上平原。
+他急急朝同伴打了个手势，止住话头，随即走向姑娘，示意她起身。然后他领着她走进夜色，朝大广场中央而去。
 
-城门上方的城墙上站着一些洛萨人，贾夫认出了其中的塔里奥。杰达克死死瞪着他们，显然正把受过训练的心智之力尽数灌注在他们身上。他显然正在作殊死一搏，要使自己想象的造物变得致命。
+「站在这儿，」他命令道，「等我们来接你。我们会一直盯着，你若想逃，绝没有好下场——比死还惨得多。这是王子的命令。」
+
+说完，他转身循原路回宫殿去了，撇下她独自一人，置身于这座闹鬼之城看不见的恐怖之中。的确，许多火星人当真相信这些地方闹鬼——他们至今抱守着一种古老的迷信：圣瑟恩人若未活满注定的一千年便死去，其魂魄有时会附入大白猿的躯壳。
+
+不过对图维亚来说，这些凶猛的类人巨兽实实在在的攻击危险，就已足够让她心惊了。瑟恩人那套离奇的灵魂转世之说，她在被约翰·卡特从他们魔掌中救出之前曾信以为真，如今早不信了；可她深知，那可怕猛兽若在夜游时碰巧瞧见她，等着她的将是何等骇人的下场。
 
 ===Original===
-Jav turned white, and commenced to tremble. At the crucial moment he appeared to lose the courage of his conviction. The great banth turned back toward the advancing bowmen and growled. Carthoris placed himself between Thuvia and the enemy and, facing them, awaited the outcome of their charge.
+What was that?
 
-Suddenly an inspiration came to Carthoris.
+Surely she could not be mistaken. Something had moved, stealthily, in the shadow of one of the great monoliths that line the avenue where it entered the plaza opposite her!
 
-“Hurl your own bowmen against Tario’s!” he cried to Jav. “Let us see a materialized battle between two mentalities.”
-
-The suggestion seemed to hearten the Lotharian, and in another moment the three stood behind solid ranks of huge bowmen who hurled taunts and menaces at the advancing company emerging from the walled city.
+---
 
 ===Chinese===
-贾夫脸色发白，抖了起来。到了这紧要关头，他似乎丢掉了信念给予他的勇气。巨大的班斯回身朝着逼近的弓手低吼。卡托里斯挡在图维亚与敌人之间，面对他们，静候冲锋的结果。
+那是什么？
 
-灵光一闪，卡托里斯有了主意。
+绝不会是她的错觉。在她对面，大道汇入广场的地方，沿线巨石柱中一根的阴影里，有什么东西正在悄悄移动！
 
-「用你的弓手去迎击塔里奥的弓手！」他向贾夫喊道，「让咱们看看两股心智之间实体化的大战！」
-
-这提议似乎给洛萨人壮了胆。转瞬间，三人身后已立起一排排结实的巨汉弓手，朝着从城里涌出的那队人马叫骂威吓。
+---
 
 ===Original===
-Jav was a new man the moment his battalions stood between him and Tario. One could almost have sworn the man believed these creatures of his strange hypnotic power to be real flesh and blood.
+Thar Ban, jed among the hordes of Torquas, rode swiftly across the ochre vegetation of the dead sea-bottom toward the ruins of ancient Aaanthor.
 
-With hoarse battle cries they charged the bowmen of Tario. Barbed shafts flew thick and fast. Men fell, and the ground was red with gore.
+He had ridden far that night, and fast, for he had but come from the despoiling of the incubator of a neighbouring green horde with which the hordes of Torquas were perpetually warring.
 
-Carthoris and Thuvia had difficulty in reconciling the reality of it all with their knowledge of the truth. They saw utan after utan march from the gate in perfect step to reinforce the outnumbered company which Tario had first sent forth to arrest them.
+His giant thoat was far from jaded, yet it would be well, thought Thar Ban, to permit him to graze upon the ochre moss which grows to greater height within the protected courtyards of deserted cities, where the soil is richer than on the sea-bottoms, and the plants partly shaded from the sun during the cloudless Martian day.
 
-They saw Jav’s forces grow correspondingly until all about them rolled a sea of fighting, cursing warriors, and the dead lay in heaps about the field.
+Within the tiny stems of this dry-seeming plant is sufficient moisture for the needs of the huge bodies of the mighty thoats, which can exist for months without water, and for days without even the slight moisture which the ochre moss contains.
 
 ===Chinese===
-自己的营队一挡在他与塔里奥之间，贾夫顿时像换了个人。几乎可以起誓说，这人当真相信他这催眠异术造出的造物是血肉之躯。
+托夸斯诸部族的杰德撒·班（Thar Ban），骑着坐骑疾驰过死海底的赭色植被，直奔古阿南索（Aaanthor）的废墟而去。
 
-呐喊着嘶哑的战号，他们冲向塔里奥的弓手。带倒钩的箭矢又急又密地飞掠。人中箭倒下，地面被血染红。
+那一夜他跑了很远，跑得也急——他刚洗劫完邻近一个绿人部族的孵化场，托夸斯诸部族与那个部族之间的战事永无休止。
 
-卡托里斯和图维亚很难把眼前这一切的「真实」同他们知道的真相调和起来。他们看见一队又一队乌坦（utan，连队）步伐齐整地开出城门，去增援塔里奥最先派出来捉拿他们的那支寡不敌众的队伍。
+他那头巨兽索阿特（thoat）离疲乏还远，不过撒·班心想，还是让它啃啃草好——荒城的院落受着遮护，土质比海底肥沃，火星无云的白昼里草木又不至于整日暴晒，那里的赭色苔藓长得更茂盛。
 
-他们也看见贾夫的兵力相应膨胀，直到四周翻滚着一片厮杀叫骂的战士之海，死尸在战场上堆积成丘。
+这种植物瞧着干枯，细茎里却蓄着足够的水分，供养得了威武索阿特那庞大的躯体——这种巨兽可以数月不饮水，甚至接连几天连赭苔里那一点点微潮都不沾也能存活。
 
 ===Original===
-Jav and Tario seemed to have forgotten all else beside the struggling bowmen that surged to and fro, filling the broad field between the forest and the city.
+The man was a splendid specimen of his race. Fully fifteen feet towered his great height from sole to pate. The moonlight glistened against his glossy green hide, sparkling the jewels of his heavy harness and the ornaments that weighted his four muscular arms, while the upcurving tusks that protruded from his lower jaw gleamed white and terrible.
 
-The wood loomed close behind Thuvia and Carthoris. The latter cast a glance toward Jav.
+At the side of his thoat were slung his long radium rifle and his great, forty-foot, metal-shod spear, while from his own harness depended his long-sword and his short-sword, as well as his lesser weapons.
 
-“Come!” he whispered to the girl. “Let them fight out their empty battle—neither, evidently, has power to harm the other. They are like two controversialists hurling words at one another. While they are engaged we may as well be devoting our energies to an attempt to find the passage through the cliffs to the plain beyond.”
+His protruding eyes and antennae-like ears were turning constantly hither and thither, for Thar Ban was yet in the country of the enemy, and, too, there was always the menace of the great white apes, which, John Carter was wont to say, are the only creatures that can arouse in the breasts of these fierce denizens of the dead sea-bottoms even the remotest semblance of fear.
 
-As he spoke, Jav, turning from the battle for an instant, caught his words. He saw the girl move to accompany the Heliumite. A cunning look leaped to the Lotharian’s eyes.
+As the rider neared the plaza, he reined suddenly in. His slender, tubular ears pointed rigidly forward. An unwonted sound had reached them. Voices! And where there were voices, outside of Torquas, there, too, were enemies. All the world of wide Barsoom contained naught but enemies for the fierce Torquasians.
 
 ===Chinese===
-贾夫和塔里奥似乎忘掉了其他一切，只剩下那些来回冲杀的弓手，填满了森林与城池之间的宽阔战场。
+此人是他族类中出类拔萃的典范。从脚底到头顶，足足十五英尺的巍巍身躯。月光在他油亮的绿皮上流淌，映得沉重挽具上的珠宝和四条健硕手臂上的饰物熠熠生辉，下颌凸出的那对上弯獠牙泛着森白骇人的光。
 
-树林在图维亚和卡托里斯身后近处隐现。后者朝贾夫瞥了一眼。
+索阿特身侧，挂着他的长镭步枪和那杆四十英尺长、装有金属矛头的长矛；他自己的挽具上，则坠着长剑和短剑，还有其余较小的兵器。
 
-「走！」他低声对姑娘说，「让他们打完这场空战吧——显然，谁也伤不了谁。他们就像两个互扔言辞的论战者。趁他们缠斗，我们不如把力气花在找一条穿过峭壁、通往外面平原的通道上。」
+他那双凸眼和触角似的双耳不住地四下转动，因为撒·班此时尚在敌境；再说了，大白猿的威胁也时时存在——用约翰·卡特惯常的话说，唯有这种生灵，才能在这些死海底凶悍居民的胸中，激起哪怕一丝一毫近似于恐惧的东西。
 
-说话间，贾夫从战局上回过头来一瞬，听见了他的话。他看见姑娘举步要随赫利乌姆人同行。一丝狡诈之色跃入洛萨人的眼里。
+骑手临近广场时，突然勒住了坐骑。他细长的管状双耳直挺挺地指向前方。一阵异样的声响传进耳中。人声！在托夸斯疆域之外，哪里有人声，哪里就有敌人。对凶悍的托夸斯人而言，辽阔的巴苏姆世界上，除敌人之外一无所有。
 
 ===Original===
-The thing that lay beyond that look had been deep in his heart since first he had laid eyes upon Thuvia of Ptarth. He had not recognized it, however, until now that she seemed about to pass out of his existence.
+Thar Ban dismounted. Keeping in the shadows of the great monoliths that line the Avenue of Quays of sleeping Aaanthor, he approached the plaza. Directly behind him, as a hound at heel, came the slate-grey thoat, his white belly shadowed by his barrel, his vivid yellow feet merging into the yellow of the moss beneath them.
 
-He centred his mind upon the Heliumite and the girl for an instant.
+In the centre of the plaza Thar Ban saw the figure of a red woman. A red warrior was conversing with her. Now the man turned and retraced his steps toward the palace at the opposite side of the plaza.
 
-Carthoris saw Thuvia of Ptarth step forward with outstretched hand. He was surprised at this sudden softening toward him, and it was with a full heart that he let his fingers close upon hers, as together they turned away from forgotten Lothar, into the woods, and bent their steps toward the distant mountains.
+Thar Ban watched until he had disappeared within the yawning portal. Here was a captive worth having! Seldom did a female of their hereditary enemies fall to the lot of a green man. Thar Ban licked his thin lips.
 
-As the Lotharian had turned toward them, Thuvia had been surprised to hear Carthoris suddenly voice a new plan.
+Thuvia of Ptarth watched the shadow behind the monolith at the opening to the avenue opposite her. She hoped that it might be but the figment of an overwrought imagination.
 
 ===Chinese===
-那眼神背后的东西，自他第一眼见到普塔斯的图维亚起便深埋心底。只是直到此刻，眼看她就要从他的生命里消失，他才认出那是什么。
+撒·班下了坐骑。他借着沉睡的阿南索码头大道两侧巨石柱的阴影，向广场逼近。紧跟在他脚跟后头，像猎犬随主似的，走来那头石板灰的索阿特，白色的肚腹被自己的圆筒身躯罩上暗影，鲜黄的脚掌融进脚下苔藓的黄里。
 
-他把心智在那赫利乌姆人和姑娘身上集中了一瞬。
+在广场中央，撒·班看见一个红族女子的身影。一名红族战士正与她说话。这时，那人转身循原路走向广场对面的宫殿。
 
-卡托里斯看见普塔斯的图维亚伸着手走上前来。她对他态度的骤然软化令他惊讶；他满心欢喜地让手指握住她的手，两人一同背别了被抛在脑后的洛萨，走进树林，朝远处的群山进发。
+撒·班盯着他，直到他的身影没入那黑洞洞的宫门。这可是个值得到手的俘虏！宿敌的女子落到绿人手里，可是难得的运气。撒·班舔了舔他的薄嘴唇。
 
-而在洛萨人朝他们转过身来的那一刻，图维亚却惊愕地听见卡托里斯突然说出了一个新计划。
+普塔斯的图维亚盯着对面大道口巨石柱后那团阴影。她但愿那不过是自己神经过度紧张生出的幻影。
 
 ===Original===
-“Remain here with Jav,” she had heard him say, “while I go to search for the passage through the cliffs.”
+But no! Now, clearly and distinctly, she saw it move. It came from behind the screening shelter of the ersite shaft.
 
-She had dropped back in surprise and disappointment, for she knew that there was no reason why she should not have accompanied him. Certainly she should have been safer with him than left here alone with the Lotharian.
+The sudden light of the rising sun fell upon it. The girl trembled. The *thing* was a huge green warrior!
 
-And Jav watched the two and smiled his cunning smile.
+Swiftly it sprang toward her. She screamed and tried to flee; but she had scarce turned toward the palace when a giant hand fell upon her arm, she was whirled about, and half dragged, half carried toward a huge thoat that was slowly grazing out of the avenue’s mouth onto the ochre moss of the plaza.
 
-When Carthoris had disappeared within the wood, Thuvia seated herself apathetically upon the scarlet sward to watch the seemingly interminable struggles of the bowmen.
+At the same instant she turned her face upward toward the whirring sound of something above her, and there she saw a swift flier dropping toward her, the head and shoulders of a man leaning far over the side; but the man’s features were deeply shadowed, so that she did not recognize them.
 
 ===Chinese===
-「你留在这儿陪贾夫，」她听见他说，「我去找穿过峭壁的通道。」
+可绝不是！此刻，她清清楚楚地看见它动了。它从厄尔赛特石柱掩蔽的后面现出身来。
 
-她又惊又失望，落在了后面，因为她知道没有任何理由不让她同去。同他在一起，总比独自留在这儿陪一个洛萨人安全得多。
+骤然升起的朝阳照在它身上。姑娘浑身发抖。那东西竟是一个魁伟的绿人战士！
 
-而贾夫望着这两人，露出他狡黠的笑。
+它飞快地朝她扑来。她尖叫着想逃，可她刚转身朝向宫殿，一只巨手便落在了她臂上，她被猛地拧过身去，半拖半抱地被挟向一头巨大的索阿特——那畜生正一边啃草，一边缓缓从大道口踱到广场的赭色苔藓地上。
 
-卡托里斯消失在林中之后，图维亚心灰意懒地坐到猩红草坪上，看着弓手们那场仿佛没完没了的缠斗。
+同一瞬间，她仰起脸，朝头顶什么东西发出的嗡嗡声望去，只见一艘疾速的飞船正向她降来，一个男人的头和肩远远探出船舷；只是那人面容罩在浓重的阴影里，她认不出来。
 
 ===Original===
-The long afternoon dragged its weary way toward darkness, and still the imaginary legions charged and retreated. The sun was about to set when Tario commenced to withdraw his troops slowly toward the city.
+Now from behind her came the shouts of her red abductors. They were racing madly after him who dared to steal what they already had stolen.
 
-His plan for cessation of hostilities through the night evidently met with Jav’s entire approval, for he caused his forces to form themselves in orderly utans and march just within the edge of the wood, where they were soon busily engaged in preparing their evening meal, and spreading down their sleeping silks and furs for the night.
+As Thar Ban reached the side of his mount he snatched his long radium rifle from its boot, and, wheeling, poured three shots into the oncoming red men.
 
-Thuvia could scarce repress a smile as she noted the scrupulous care with which Jav’s imaginary men attended to each tiny detail of deportment as truly as if they had been real flesh and blood.
+Such is the uncanny marksmanship of these Martian savages that three red warriors dropped in their tracks as three projectiles exploded in their vitals.
 
-Sentries were posted between the camp and the city. Officers clanked hither and thither issuing commands and seeing to it that they were properly carried out.
+The others halted, nor did they dare return the fire for fear of wounding the girl.
+
+Then Thar Ban vaulted to the back of his thoat, Thuvia of Ptarth still in his arms, and with a savage cry of triumph disappeared down the black canyon of the Avenue of Quays between the sullen palaces of forgotten Aaanthor.
 
 ===Chinese===
-漫长的下午拖着疲惫的步子走向昏暗，想象中的军团仍在冲锋、退却。太阳将落时，塔里奥开始缓缓把部队撤向城里。
+这时，她身后响起了红人绑匪们的呼喝。他们发疯似的追赶那个胆敢盗窃他们赃物的人——偷他们偷来的东西。
 
-他这夜间休战的安排显然深得贾夫赞同，因为贾夫让自己的队伍编成整齐的乌坦，开到林缘内侧，随即忙着做晚饭、铺开过夜的丝绸与毛皮来。
+撒·班抢到坐骑旁，从枪套里抽出长镭步枪，旋过身，朝扑来的红人连开三枪。
 
-图维亚留意到，贾夫那些想象出来的兵对每一个细微的举止都一丝不苟，俨然真的血肉之躯，她几乎忍不住要笑出来。
+这些火星蛮子的枪法就是这般神鬼莫测：三发弹丸在三人要害里炸开，三个红人战士应声栽倒。
 
-营地与城池之间布下了哨兵。军官们甲具铿锵地来来去去，发号施令，还要盯着一一落实。
+其余的人收住脚，也不敢还击，唯恐伤了那姑娘。
+
+随后撒·班跃上索阿特的背，臂弯里仍挟着普塔斯的图维亚，一声野性的得胜呼号，人马便消失在码头大道那黑色的峡谷深处，两侧是被遗忘的阿南索阴沉沉的宫殿。
 
 ===Original===
-Thuvia turned toward Jav.
+Carthoris’ flier had not touched the ground before he had sprung from its deck to race after the swift thoat, whose eight long legs were sending it down the avenue at the rate of an express train; but the men of Dusar who still remained alive had no mind to permit so valuable a capture to escape them.
 
-“Why is it,” she asked, “that you observe such careful nicety in the regulation of your creatures when Tario knows quite as well as you that they are but figments of your brain? Why not permit them simply to dissolve into thin air until you again require their futile service?”
+They had lost the girl. That would be a difficult thing to explain to Astok; but some leniency might be expected could they carry the Prince of Helium to their master instead.
 
-“You do not understand them,” replied Jav. “While they exist they are real. I do but call them into being now, and in a way direct their general actions. But thereafter, until I dissolve them, they are as actual as you or I. Their officers command them, under my guidance. I am the general—that is all. And the psychological effect upon the enemy is far greater than were I to treat them merely as substanceless vagaries.
+So the three who remained set upon Carthoris with their long-swords, crying to him to surrender; but they might as successfully have cried aloud to *Thuria* to cease her mad hurtling through the Barsoomian sky, for Carthoris of Helium was a true son of the Warlord of Mars and his incomparable Dejah Thoris.
+
+Carthoris’ long-sword had been already in his hand as he leaped from the deck of the flier, so the instant that he realized the menace of the three red warriors, he wheeled to face them, meeting their onslaught as only John Carter himself might have done.
+
+So swift his sword, so mighty and agile his half-earthly muscles, that one of his opponents was down, crimsoning the ochre moss with his lifeblood, when he had scarce made a single pass at Carthoris.
 
 ===Chinese===
-图维亚转向贾夫。
+卡托里斯的飞船尚未触地，他已从甲板上跃下，拔腿去追那头飞驰的索阿特——八条长腿正载着它，以特快列车般的速度沿大道奔去。可还活着的杜萨尔人，却决不肯让这般值钱的猎物从指间溜走。
 
-「这却是为什么？」她问，「你约束你的造物时这般讲究细法，可塔里奥同你一样清楚，他们不过是你脑中的幻影。何必不干脆让他们消散于无形，等你再要用他们时——反正也是白忙——再说？」
+姑娘丢了。这事很难向阿斯托克交代；不过，若是能改把赫利乌姆王子押到他们的主人跟前，多少还能指望从轻发落。
 
-「你不了解他们，」贾夫答道，「他们既已存在，便是真实的。我不过在此刻唤他们成形，并在某种程度上统摄他们的大致行动。但此后，直到我把他们消散之前，他们同你我一样实在。他们的军官在我的指引下指挥他们。我是统帅——仅此而已。而这对敌人的心理震慑，远比我仅把他们当作无实的空想来得大。
+于是，剩下的三人挥着长剑扑向卡托里斯，喝令他投降；可这声喝令的用处，就跟冲着图里亚高叫、要她别再疯狂地疾驰过巴苏姆的天空差不多——因为赫利乌姆的卡托里斯，是火星大统领与他那无与伦比的德雅·索里斯真正的儿子。
+
+卡托里斯从飞船甲板跃下时，长剑已然在手，所以一察觉这三个红人战士的威胁，他便旋身相向，迎击他们的猛攻——那份气度，唯有约翰·卡特本人才有。
+
+他的剑何其迅疾，他那半承地球血统的筋骨何等强健矫捷，一个对手还没来得及朝卡托里斯递上一招，便已扑倒在地，用生命之血把赭色苔藓染得殷红。
 
 ===Original===
-“Then, too,” continued the Lotharian, “there is always the hope, which with us is little short of belief, that some day these materializations will merge into the real—that they will remain, some of them, after we have dissolved their fellows, and that thus we shall have discovered a means for perpetuating our dying race.
+Now the two remaining Dusarians rushed simultaneously upon the Heliumite. Three long-swords clashed and sparkled in the moonlight, until the great white apes, roused from their slumbers, crept to the lowering windows of the dead city to view the bloody scene beneath them.
 
-“Some there are who claim already to have accomplished the thing. It is generally supposed that the etherealists have quite a few among their number who are permanent materializations. It is even said that such is Tario, but that cannot be, for he existed before we had discovered the full possibilities of suggestion.
+Thrice was Carthoris touched, so that the red blood ran down his face, blinding him and dyeing his broad chest. With his free hand he wiped the gore from his eyes, and with the fighting smile of his father touching his lips, leaped upon his antagonists with renewed fury.
+
+A single cut of his heavy sword severed the head of one of them, and then the other, backing away clear of that point of death, turned and fled toward the palace at his back.
+
+Carthoris made no step to pursue. He had other concern than the meting of even well-deserved punishment to strange men who masqueraded in the metal of his own house, for he had seen that these men were tricked out in the insignia that marked his personal followers.
 
 ===Chinese===
-「再者，」洛萨人接着说，「我们心里总怀着一份希望——在我们这里，那希望几乎便是信念——有朝一日，这些实体化的造物会融为真实；待我们消散他们的同伴之后，其中一些会留存下来；如此，我们便找到了让我族免于绝灭的法子。
+这时，余下的两个杜萨尔人同时朝那赫利乌姆人猛扑上来。三柄长剑在月光下铿锵相击、火星四溅，直打得死城里的大白猿从酣睡中惊起，悄悄爬向低矮的窗口，张望脚下那血腥的场面。
 
-「有人声称已做到了这一点。人们普遍认为，唯心派中有不少成员便是永固的实体化造物。甚至有人说塔里奥即是如此，但这不可能，因为早在我们发现暗示的全部潜能之前，他就已经存在了。
+卡托里斯三处中剑，鲜红的血顺着脸淌下来，迷了他的眼，染红了他宽阔的胸膛。他用空着的那只手抹去眼上的血污，唇边浮起他父亲临阵时的那抹笑意，怀着更炽的怒火朝对手扑去。
+
+他那柄重剑一挥，便斩下了其中一人的头颅；另一人慌忙退出那夺命剑锋所及的范围，转身朝身后的宫殿逃去。
+
+卡托里斯没有迈步去追。这些冒用他家金属徽记的陌生人纵然罪有应得，他也顾不上惩处了——他早已看清，这些人浑身上下装点的，正是标示他贴身扈从的纹章。
 
 ===Original===
-“There are others among us who insist that none of us is real. That we could not have existed all these ages without material food and water had we ourselves been material. Although I am a realist, I rather incline toward this belief myself.
+Turning quickly toward his flier, he was soon rising from the plaza in pursuit of Thar Ban.
 
-“It seems well and sensibly based upon the belief that our ancient forbears developed before their extinction such wondrous mentalities that some of the stronger minds among them lived after the death of their bodies—that we are but the deathless minds of individuals long dead.
+The red warrior whom he had put to flight turned in the entrance to the palace, and, seeing Carthoris’ intent, snatched a rifle from those that he and his fellows had left leaning against the wall as they had rushed out with drawn swords to prevent the theft of their prisoner.
 
-“It would appear possible, and yet in so far as I am concerned I have all the attributes of corporeal existence. I eat, I sleep”—he paused, casting a meaning look upon the girl—“I love!”
+Few red men are good shots, for the sword is their chosen weapon; so now as the Dusarian drew bead upon the rising flier, and touched the button upon his rifle’s stock, it was more to chance than proficiency that he owed the partial success of his aim.
+
+The projectile grazed the flier’s side, the opaque coating breaking sufficiently to permit daylight to strike in upon the powder phial within the bullet’s nose. There was a sharp explosion. Carthoris felt his craft reel drunkenly beneath him, and the engine stopped.
 
 ===Chinese===
-「我们中另有一些人则坚称，我们之中没有一个是真的。他们说，我们若真是血肉之躯，离了实在的饮食，绝不可能存续这千万年。我虽是唯实派，自己倒颇倾向于这种看法。
+他迅速转身奔向自己的飞船，不一会儿便从广场升空，追撒·班去了。
 
-「这看法似乎有根有据、合情合理：我们的远祖在灭绝之前发展出了那般神妙的心智，其中一些强大的心智在肉体死后依然存活——我们不过是早已死去之人那不灭的心识罢了。
+被他杀退的那个红人战士在宫殿入口处转过身来，看破了卡托里斯的意图，一把抓起步枪——那正是他和同伴们方才提剑冲出、要阻止俘虏被劫时靠在墙边的几杆枪。
 
-「这似乎都说得通；可就我自己而论，我具备血肉存在的一切特征。我吃，我睡」——他顿了顿，意味深长地看了姑娘一眼——「我爱！」
+红人中善射者寥寥，因为剑才是他们钟爱的兵器；所以此刻，当那杜萨尔人瞄准正在升起的飞船、按下枪托上的按钮时，他这一发半中不中的命中，与其说归功于枪法，不如说归功于运气。
+
+弹丸擦过飞船的侧舷，弹头上的遮光涂层破开，日光恰好照进弹鼻内的火药小瓶。一声短促的爆炸。卡托里斯只觉座下的飞船像醉汉般打了个趔趄，引擎随即停了。
 
 ===Original===
-Thuvia could not mistake the palpable meaning of his words and expression. She turned away with a little shrug of disgust that was not lost upon the Lotharian.
+The momentum the air boat had gained carried her on over the city toward the sea-bottom beyond.
 
-He came close to her and seized her arm.
+The red warrior in the plaza fired several more shots, none of which scored. Then a lofty minaret shut the drifting quarry from his view.
 
-“Why not Jav?” he cried. “Who more honourable than the second of the world’s most ancient race? Your Heliumite? He has gone. He has deserted you to your fate to save himself. Come, be Jav’s!”
+In the distance before him Carthoris could see the green warrior bearing Thuvia of Ptarth away upon his mighty thoat. The direction of his flight was toward the northwest of Aaanthor, where lay a mountainous country little known to red men.
 
-Thuvia of Ptarth rose to her full height, her lifted shoulder turned toward the man, her haughty chin upraised, a scornful twist to her lips.
-
-“You lie!” she said quietly, “the Heliumite knows less of disloyalty than he knows of fear, and of fear he is as ignorant as the unhatched young.”
-
-“Then where is he?” taunted the Lotharian. “I tell you he has fled the valley. He has left you to your fate. But Jav will see that it is a pleasant one. Tomorrow we shall return into Lothar at the head of my victorious army, and I shall be jeddak and you shall be my consort. Come!” And he attempted to crush her to his breast.
-
-The girl struggled to free herself, striking at the man with her metal armlets. Yet still he drew her toward him, until both were suddenly startled by a hideous growl that rumbled from the dark wood close behind them.
+The Heliumite now gave his attention to his injured craft. A close examination revealed the fact that one of the buoyancy tanks had been punctured, but the engine itself was uninjured.
 
 ===Chinese===
-他的话和神情的露骨用意，图维亚不会弄错。她厌恶地微微一耸肩，转过身去——洛萨人把这一耸肩看在了眼里。
+这艘飞舟凭着已得的惯性继续前行，越过城池，朝城外的海底漂去。
 
-他逼近她，一把抓住她的手臂。
+广场上的红人战士又开了几枪，无一命中。随后，一座高耸的尖塔挡住了视线，把那漂移的目标从他眼前遮没。
 
-「为什么不能是贾夫？」他叫道，「世上最古老之族的第二人，还有谁比他更尊贵？你的赫利乌姆人呢？他走了。他为保全自己，丢下你听天由命。来吧，做贾夫的人！」
+前方远处，卡托里斯望得见那绿人战士挟着普塔斯的图维亚，骑着他那匹神骏的索阿特而去。他逃奔的方向是阿南索的西北，那里躺着一片红人知之甚少的山地国度。
 
-普塔斯的图维亚亭亭立起，一侧肩膀抬向那人，傲慢的下巴高高扬起，唇边挂着一丝讥诮。
+这赫利乌姆人这才顾得上察看受伤的飞船。仔细一验，查明一只浮力舱被击穿了，好在引擎本身无损。
 
-「你撒谎！」她静静地说，「背弃二字，那赫利乌姆人懂得比恐惧还少；而说到恐惧，他同未破壳的雏儿一样一无所知。」
+===Original===
+A splinter from the projectile had damaged one of the control levers beyond the possibility of repair outside a machine shop; but after considerable tinkering, Carthoris was able to propel his wounded flier at low speed, a rate which could not approach the rapid gait of the thoat, whose eight long, powerful legs carried it over the ochre vegetation of the dead sea-bottom at terrific speed.
 
-「那他人在哪儿？」洛萨人讥讽道，「告诉你，他已经逃出山谷了。他丢下你任凭命运摆布。不过贾夫会给你安排一个好命运。明天，我们将率领我的得胜之师重返洛萨，我将做杰达克，你做我的后妃。来吧！」说着他便要把她强搂进怀里。
+The Prince of Helium chafed and fretted at the slowness of his pursuit, yet he was thankful that the damage was no worse, for now he could at least move more rapidly than on foot.
 
-姑娘挣扎脱身，用金属臂环连连击打那人。可他仍把她往怀里拽，直到一声狰狞的低吼忽然从两人身后紧邻的黑暗树林里滚滚传来，才把两人都惊住了。
+But even this meagre satisfaction was soon to be denied him, for presently the flier commenced to sag toward the port and by the bow. The damage to the buoyancy tanks had evidently been more grievous than he had at first believed.
+
+All the balance of that long day Carthoris crawled erratically through the still air, the bow of the flier sinking lower and lower, and the list to port becoming more and more alarming, until at last, near dark, he was floating almost bow-down, his harness buckled to a heavy deck ring to keep him from being precipitated to the ground below.
+
+===Chinese===
+弹片打坏了一根操纵杆，不进机修厂是断然修不好的；不过摆弄了好一番之后，卡托里斯总算能让带伤的飞船低速前行了——这点速度，无论如何也追不上索阿特的迅捷步子，那八条修长有力的腿，正驮着它以惊人的速度踏过死海底的赭色植被。
+
+追击如此迟缓，赫利乌姆王子焦躁难耐，但他又庆幸伤得不更重，因为如今他好歹比徒步走得快些。
+
+可就连这一点微末的宽慰，很快也要被剥夺：不多时，飞船开始朝左舷和船首方向倾斜下坠。浮力舱的损伤，显然比他起初判断的更为严重。
+
+那漫长一天的其余时光，卡托里斯就这样歪歪斜斜地在凝滞的空气中爬行，飞船的船首越垂越低，向左舷的倾斜越来越骇人，直到临近天黑，他几乎是船首朝下地悬浮着，只得把挽具扣死在一只沉重的甲板环上，才没让自己一头栽到下面的地面上。
+
+===Original===
+His forward movement was now confined to a slow drifting with the gentle breeze that blew out of the southeast, and when this died down with the setting of the sun, he let the flier sink gently to the mossy carpet beneath.
+
+Far before him loomed the mountains toward which the green man had been fleeing when last he had seen him, and with dogged resolution the son of John Carter, endowed with the indomitable will of his mighty sire, took up the pursuit on foot.
+
+All that night he forged ahead until, with the dawning of a new day, he entered the low foothills that guard the approach to the fastness of the mountains of Torquas.
+
+Rugged, granitic walls towered before him. Nowhere could he discern an opening through the formidable barrier; yet somewhere into this inhospitable world of stone the green warrior had borne the woman of the red man’s heart’s desire.
+
+===Chinese===
+此刻他向前的移动，只限于随东南方吹来的微风缓缓漂荡。待到日落风息，他便让飞船轻轻沉落，落到下面那张苔藓地毯上。
+
+前方远处，隐隐耸现出他最后望见绿人时对方逃往的那片群山。约翰·卡特的儿子承袭了乃父不屈不挠的意志，凭着顽强的决心，徒步接续追踪。
+
+整整一夜他奋力前行，直到新的一天破晓，才走进那片守卫着托夸斯群山要塞门户的低矮丘陵。
+
+嶙峋的花岗岩壁高高耸立在他面前。他望不见这道森严屏障上有任何豁口；然而，那绿人战士就是携着红人心尖上渴慕的女人，钻进了这片不毛石头世界的某一处。
+
+===Original===
+Across the yielding moss of the sea-bottom there had been no spoor to follow, for the soft pads of the thoat but pressed down in his swift passage the resilient vegetation which sprang up again behind his fleeting feet, leaving no sign.
+
+But here in the hills, where loose rock occasionally strewed the way; where black loam and wild flowers partially replaced the sombre monotony of the waste places of the lowlands, Carthoris hoped to find some sign that would lead him in the right direction.
+
+Yet, search as he would, the baffling mystery of the trail seemed likely to remain forever unsolved.
+
+It was drawing toward the day’s close once more when the keen eyes of the Heliumite discerned the tawny yellow of a sleek hide moving among the boulders several hundred yards to his left.
+
+===Chinese===
+来路的海底苔藓地柔软而有弹性，没有留下可循的足迹——索阿特柔软的脚掌疾驰而过，只是把那富有弹性的草木压倒，蹄子过后草木随即弹起，不留半点痕迹。
+
+但在这丘陵地带，碎石时时散落在路上；黑土和野花部分取代了低地荒原那阴郁的单调，卡托里斯指望在这里找到某种迹象，为他指引正确的方向。
+
+然而任他怎么搜寻，这条踪迹的谜团似乎注定永无破解之日。
+
+又近日暮时分，赫利乌姆人锐利的眼睛忽然辨出，左面几百码外的巨砾之间，有一片油光水滑的黄褐兽皮正在移动。
+
+===Original===
+Crouching quickly behind a large rock, Carthoris watched the thing before him. It was a huge banth, one of those savage Barsoomian lions that roam the desolate hills of the dying planet.
+
+The creature’s nose was close to the ground. It was evident that he was following the spoor of meat by scent.
+
+As Carthoris watched him, a great hope leaped into the man’s heart. Here, possibly, might lie the solution to the mystery he had been endeavouring to solve. This hungry carnivore, keen always for the flesh of man, might even now be trailing the two whom Carthoris sought.
+
+Cautiously the youth crept out upon the trail of the man-eater. Along the foot of the perpendicular cliff the creature moved, sniffing at the invisible spoor, and now and then emitting the low moan of the hunting banth.
+
+Carthoris had followed the creature for but a few minutes when it disappeared as suddenly and mysteriously as though dissolved into thin air.
+
+===Chinese===
+卡托里斯急忙蹲到一块大岩石后面，注视着眼前那东西。那是一头巨大的班斯（banth），巴苏姆猛狮中的一种，出没于这颗垂死行星的荒凉群山之间。
+
+那兽的鼻子几乎贴着地面。显然，它正凭着嗅觉追踪肉食的踪迹。
+
+卡托里斯注视着它，心中猛然腾起一大股希望。他苦苦求解的那个谜，答案兴许就落在这畜生身上。这头饿极的食肉兽向来嗜食人肉，说不定此刻尾随的，正是卡托里斯寻找的那两个人。
+
+年轻人小心翼翼地蹑上这食人兽的踪迹。那兽沿着笔直陡崖的崖脚移动，嗅着无形的踪迹，不时发出捕猎中的班斯那低沉的嗥叫。
+
+卡托里斯跟了没几分钟，那兽便倏然不见，突兀又蹊跷，仿佛化作空气消散了一般。
+
+===Original===
+The man leaped to his feet. Not again was he to be cheated as the man had cheated him.
+
+He sprang forward at a reckless pace to the spot at which he last had seen the great, skulking brute.
+
+Before him loomed the sheer cliff, its face unbroken by any aperture into which the huge banth might have wormed its great carcass. Beside him was a small, flat boulder, not larger than the deck of a ten-man flier, nor standing to a greater height than twice his own stature.
+
+Perhaps the banth was in hiding behind this? The brute might have discovered the man upon his trail, and even now be lying in wait for his easy prey.
+
+===Chinese===
+他一跃而起。先前那绿人骗过了他，这一回，他再不能被骗了。
+
+他不顾一切地疾冲，奔到他最后望见那头鬼祟巨兽的地方。
+
+眼前耸立着陡直的悬崖，崖壁上没有任何孔洞，容得那巨大的班斯把它庞大的躯体挤进去。他身旁是一块扁平的小巨砾，不比一艘十人飞船的甲板大，立起的高度也不过他身量的两倍。
+
+莫非班斯就藏在这块石头后面？这畜生兴许已经发觉有人在尾随它，此刻正埋伏着，等那唾手可得的猎物自己送上门来。
+
+===Original===
+Cautiously, with drawn long-sword, Carthoris crept around the corner of the rock. There was no banth there, but something which surprised him infinitely more than would the presence of twenty banths.
+
+Before him yawned the mouth of a dark cave leading downward into the ground. Through this the banth must have disappeared. Was it his lair? Within its dark and forbidding interior might there not lurk not one but many of the fearsome creatures?
+
+Carthoris did not know, nor, with the thought that had been spurring him onward upon the trail of the creature uppermost in his mind, did he much care; for into this gloomy cavern he was sure the banth had trailed the green man and his captive, and into it he, too, would follow, content to give his life in the service of the woman he loved.
+
+Not an instant did he hesitate, nor yet did he advance rashly; but with ready sword and cautious steps, for the way was dark, he stole on. As he advanced, the obscurity became impenetrable blackness.
+
+===Chinese===
+卡托里斯抽出长剑，小心翼翼地绕过岩石的拐角。那里没有班斯，却有一样东西，比出现二十头班斯更令他惊愕万分。
+
+他面前张着一个幽暗洞穴的洞口，一路向下通入地底。班斯必是从这里消失的。这是它的巢穴吗？在那黑暗阴森的洞窟深处，潜藏着的会不会不止一头，而是许多这等可怖的猛兽？
+
+卡托里斯不知道；此刻驱策他一路追踪这猛兽的念头占满了他的心，他也顾不上在意——他确信，班斯一路追踪的就是那绿人和他的俘虏，追进了这个阴森的洞窟；那么他也要跟进去，哪怕为心爱的女人舍出性命，也心甘情愿。
+
+他没有片刻迟疑，却也不贸然直进；他提剑在手，步步留神——前路幽暗——悄悄前行。越往里走，昏暝便越化作深不可测的漆黑。
 
 ## V The Fair Race / V 白皙之族
 
@@ -3444,502 +1912,6 @@ Carthoris looked at Thuvia in astonishment. Then he pointed toward the field.
 卡托里斯惊愕地看向图维亚，随即指向田野。
 
 「他们在哪儿？」他低声问，「*他们的死者伤者都到哪儿去了？*」
-
-## VIII The Hall of Doom / VIII 死亡大厅
-
-===Original===
-As Thuvia of Ptarth saw Carthoris depart from the presence of Tario, leaving her alone with the man, a sudden qualm of terror seized her.
-
-There was an air of mystery pervading the stately chamber. Its furnishings and appointments bespoke wealth and culture, and carried the suggestion that the room was often the scene of royal functions which filled it to its capacity.
-
-And yet nowhere about her, in antechamber or corridor, was there sign of any other being than herself and the recumbent figure of Tario, the jeddak, who watched her through half-closed eyes from the gorgeous trappings of his regal couch.
-
-For a time after the departure of Jav and Carthoris the man eyed her intently. Then he spoke.
-
-===Chinese===
-眼看卡托里斯退出塔里奥的面前，把她独自留给这个男人，普塔斯的图维亚心头突然掠过一阵恐惧。
-
-这间华贵的厅堂里弥漫着一种神秘的气息。陈设与布置无不彰显富庶与教养，且暗示此间常被王室庆典挤得满满当当。
-
-可在她四周，无论前厅还是走廊，除了她自己与横卧的杰达克塔里奥，再无第二个生灵的迹象——那位杰达克正从华贵御榻的锦褥间，眯缝着眼注视她。
-
-贾夫和卡托里斯走后，这人凝神打量了她一阵，然后开口了。
-
-===Original===
-“Come nearer,” he said, and, as she approached: “Whose creature are you? Who has dared materialize his imaginings of woman? It is contrary to the customs and the royal edicts of Lothar. Tell me, woman, from whose brain have you sprung? Jav’s? No, do not deny it. I know that it could be no other than that envious realist. He seeks to tempt me. He would see me fall beneath the spell of your charms, and then he, your master, would direct my destiny and—my end. I see it all! I see it all!”
-
-The blood of indignation and anger had been rising to Thuvia’s face. Her chin was up, a haughty curve upon her perfect lips.
-
-“I know naught,” she cried, “of what you are prating! I am Thuvia, Princess of Ptarth. I am no man’s ‘creature.’ Never before today did I lay eyes upon him you call Jav, nor upon your ridiculous city, of which even the greatest nations of Barsoom have never dreamed.
-
-“My charms are not for you, nor such as you. They are not for sale or barter, even though the price were a real throne. And as for using them to win your worse than futile power—” She ended her sentence with a shrug of her shapely shoulders, and a little scornful laugh.
-
-===Chinese===
-「走近些。」他说。待她走近，又道：「你是谁的造物？谁胆敢把自己想象中的女人实体化？这是违背洛萨习俗和王室敕令的。告诉我，女人，你是从谁的脑子里蹦出来的？贾夫的？不，别抵赖。我知道，除了那个妒忌的唯实派，不可能是别人。他想诱惑我。他要看我拜倒在你的魅力咒下，然后他——你的主人——就能摆布我的命运，还有——我的死期。我全看穿了！我全看穿了！」
-
-愤慨与怒意早涌上图维亚的脸。她下巴高抬，完美的唇上噙着一道倨傲的弧线。
-
-「你絮叨的这些，」她叫道，「我一概不知！我是图维亚，普塔斯的公主。我不是任何人的『造物』。直到今天之前，我从未见过你唤作贾夫的那个人，也从未见过你这座可笑的城——连巴苏姆最强盛的诸国也从未梦到过它。
-
-「我的魅力不为你所有，也不为你这路人所有。它不标价、不交易，哪怕价钱是一张真实的王座。至于拿它去谋你那比无用还不如的权势嘛——」她耸了耸匀称的肩，轻嗤一声，就此收住了话头。
-
-===Original===
-When she had finished Tario was sitting upon the edge of his couch, his feet upon the floor. He was leaning forward with eyes no longer half closed, but wide with a startled expression in them.
-
-He did not seem to note the *lèse majesté* of her words and manner. There was evidently something more startling and compelling about her speech than that.
-
-Slowly he came to his feet.
-
-“By the fangs of Komal!” he muttered. “But you are *real*! A *real* woman! No dream! No vain and foolish figment of the mind!”
-
-===Chinese===
-她说完时，塔里奥已坐到榻沿，双脚落地，身子前倾，眼睛不再半眯，而是惊愕地睁得老大。
-
-她言语举止中的*大不敬*，他似乎浑不在意。显然，她这番话里有比大不敬更令他震惊、更攫住他的东西。
-
-他缓缓站起身来。
-
-「以科马尔的獠牙起誓！」他喃喃道，「你竟是*真的*！一个*真实的*女人！不是梦！不是心智虚妄愚蠢的幻影！」
-
-===Original===
-He took a step toward her, with hands outstretched.
-
-“Come!” he whispered. “Come, woman! For countless ages have I dreamed that some day you would come. And now that you are here I can scarce believe the testimony of my eyes. Even now, knowing that you are real, I still half dread that you may be a lie.”
-
-Thuvia shrank back. She thought the man mad. Her hand stole to the jewelled hilt of her dagger. The man saw the move, and stopped. A cunning expression entered his eyes. Then they became at once dreamy and penetrating as they fairly bored into the girl’s brain.
-
-Thuvia suddenly felt a change coming over her. What the cause of it she did not guess; but somehow the man before her began to assume a new relationship within her heart.
-
-===Chinese===
-他朝她迈出一步，双手伸向前来。
-
-「来！」他低语，「来吧，女人！无数个世代以来，我一直梦见你终有一天会来。如今你就在眼前，我却几乎不敢相信自己的眼睛。纵然明知你是真的，我此刻仍有一半恐惧，怕你终究是个谎言。」
-
-图维亚退缩了一下。她想这人疯了。她的手悄悄摸向匕首镶宝的柄。男人看见这个动作，停住了。一丝狡狯掠进他的眼睛。随即，那双眼又变得既如梦似幻又犀利逼人，直往姑娘的脑子深处钻。
-
-图维亚蓦地感到自己起了变化。缘由何在她猜不到；可不知怎么，眼前这个男人在她心里开始有了一种新的关系。
-
-===Original===
-No longer was he a strange and mysterious enemy, but an old and trusted friend. Her hand slipped from the dagger’s hilt. Tario came closer. He spoke gentle, friendly words, and she answered him in a voice that seemed hers and yet another’s.
-
-He was beside her now. His hand was upon her shoulder. His eyes were down-bent toward hers. She looked up into his face. His gaze seemed to bore straight through her to some hidden spring of sentiment within her.
-
-Her lips parted in sudden awe and wonder at the strange revealment of her inner self that was being laid bare before her consciousness. She had known Tario forever. He was more than friend to her. She moved a little closer to him. In one swift flood of light she knew the truth. She loved Tario, Jeddak of Lothar! She had always loved him.
-
-The man, seeing the success of his strategy, could not restrain a faint smile of satisfaction. Whether there was something in the expression of his face, or whether from Carthoris of Helium in a far chamber of the palace came a more powerful suggestion, who may say? But something there was that suddenly dispelled the strange, hypnotic influence of the man.
-
-===Chinese===
-他不再是陌生而神秘的敌人，而成了一位交情深厚、可信可靠的老友。她的手从匕首柄上滑落。塔里奥凑得更近。他说着温柔友善的话语，她用一种似乎属于她、又似乎属于别人的嗓音作答。
-
-此刻他已在她身旁。他的手搭上她的肩。他的目光朝她低垂下来。她仰起脸望他。他的凝视仿佛穿透了她，直抵她内心深处某眼隐秘的情感之泉。
-
-她的内心正被摊开在自己的意识之前，这奇异的自我昭示令她蓦然生出敬畏与惊叹，双唇微微张开。她认识塔里奥已经永远那么久了。他对她而言比朋友更亲。她又朝他挪近了些。一道迅疾的光明了灌顶而下，她知道了真相。她爱塔里奥，洛萨的杰达克！她一直都爱着他。
-
-那男人见计谋得逞，忍不住露出一丝得意的浅笑。是他脸上的神色泄露了什么，还是宫殿远处某个房间里，赫利乌姆的卡托里斯发出了更强有力的暗示？谁说得清呢？总之，有一样东西蓦然驱散了这男人奇异的催眠之力。
-
-===Original===
-As though a mask had been torn from her eyes, Thuvia suddenly saw Tario as she had formerly seen him, and, accustomed as she was to the strange manifestations of highly developed mentality which are common upon Barsoom, she quickly guessed enough of the truth to know that she was in grave danger.
-
-Quickly she took a step backward, tearing herself from his grasp. But the momentary contact had aroused within Tario all the long-buried passions of his loveless existence.
-
-With a muffled cry he sprang upon her, throwing his arms about her and attempting to drag her lips to his.
-
-“Woman!” he cried. “Lovely woman! Tario would make you queen of Lothar. Listen to me! Listen to the love of the last of the jeddaks of Barsoom.”
-
-===Chinese===
-仿佛眼前扯落了一副面具，图维亚骤然又像先前那样看清了塔里奥。她素来见惯巴苏姆上常见的那种高度发达心智的奇异显现，很快就猜到了几分真相，明白自己身处极大的危险之中。
-
-她急急退后一步，从他的掌握中挣脱出来。可这片刻的接触，已唤醒了塔里奥那无爱生涯中埋藏已久的全部激情。
-
-他闷喝一声扑向她，双臂将她箍住，要把她的唇拽向自己的。
-
-「女人！」他喊道，「可爱的女人！塔里奥要立你做洛萨的杰达拉。听我说！听听巴苏姆最后一位杰达克的爱吧。」
-
-===Original===
-Thuvia struggled to free herself from his embrace.
-
-“Stop, creature!” she cried. “Stop! I do not love you. Stop, or I shall scream for help!”
-
-Tario laughed in her face.
-
-“ ‘Scream for help,’ ” he mimicked. “And who within the halls of Lothar is there who might come in answer to your call? Who would dare enter the presence of Tario, unsummoned?”
-
-“There is one,” she replied, “who would come, and, coming, dare to cut you down upon your own throne, if he thought that you had offered affront to Thuvia of Ptarth!”
-
-===Chinese===
-图维亚挣扎着要脱离他的怀抱。
-
-「住手，你这个『造物』！」她喊道，「住手！我不爱你。再不停下，我就喊救命了！」
-
-塔里奥当面笑了起来。
-
-「『喊救命』，」他学舌道，「洛萨的殿堂里，还有谁会应声而来？谁敢不经传唤，闯到塔里奥面前？」
-
-「有一个人，」她答道，「他会来；来了，只要你侮辱了普塔斯的图维亚，就敢把你斩在你自己的王座上！」
-
-===Original===
-“Who, Jav?” asked Tario.
-
-“Not Jav, nor any other soft-skinned Lotharian,” she replied; “but a real man, a real warrior—Carthoris of Helium!”
-
-Again the man laughed at her.
-
-“You forget the bowmen,” he reminded her. “What could your red warrior accomplish against my fearless legions?”
-
-Again he caught her roughly to him, dragging her towards his couch.
-
-“If you will not be my queen,” he said, “you shall be my slave.”
-
-“Neither!” cried the girl.
-
-===Chinese===
-「谁，贾夫吗？」塔里奥问。
-
-「不是贾夫，也不是任何别的细皮嫩肉的洛萨人，」她答道，「而是一个真正的男人，一个真正的战士——赫利乌姆的卡托里斯！」
-
-那人又冲她笑了。
-
-「你忘了我的弓手，」他提醒她，「你那红人战士，在我的无畏军团面前能成什么气候？」
-
-他又把她粗暴地拽进怀里，朝自己的御榻拖去。
-
-「你不肯做我的杰达拉，」他说，「就做我的奴隶。」
-
-「都不做！」姑娘喊道。
-
-===Original===
-As she spoke the single word there was a quick move of her right hand; Tario, releasing her, staggered back, both hands pressed to his side. At the same instant the room filled with bowmen, and then the jeddak of Lothar sank senseless to the marble floor.
-
-At the instant that he lost consciousness the bowmen were about to release their arrows into Thuvia’s heart. Involuntarily she gave a single cry for help, though she knew that not even Carthoris of Helium could save her now.
-
-Then she closed her eyes and waited for the end. No slender shafts pierced her tender side. She raised her lids to see what stayed the hand of her executioners.
-
-The room was empty save for herself and the still form of the jeddak of Lothar lying at her feet, a little pool of crimson staining the white marble of the floor beside him. Tario was unconscious.
-
-===Chinese===
-就在她吐出这个词的当口，她的右手闪电般一动；塔里奥松开她，踉跄后退，双手捂住肋侧。同一瞬间，满屋都是弓手，随后，洛萨的杰达克便不省人事地倒在云石地面上。
-
-他失去知觉的那一刻，弓手们正要把箭射进图维亚的心口。她不由自主地喊了一声救命，尽管她知道，此刻连赫利乌姆的卡托里斯也救不了她。
-
-随后她闭上眼睛，静候终局。纤细的箭矢并没有刺进她娇嫩的身侧。她掀起眼帘，要看是什么拦住了刽子手的手。
-
-屋里空空荡荡，只剩她自己，和躺在她脚边一动不动的洛萨杰达克；一小摊殷红染污了他身旁的白色云石地面。塔里奥昏死过去了。
-
-===Original===
-Thuvia was amazed. Where were the bowmen? Why had they not loosed their shafts? What could it all mean?
-
-An instant before the room had been mysteriously filled with armed men, evidently called to protect their jeddak; yet now, with the evidence of her deed plain before them, they had vanished as mysteriously as they had come, leaving her alone with the body of their ruler, into whose side she had slipped her long, keen blade.
-
-The girl glanced apprehensively about, first for signs of the return of the bowmen, then for some means of escape.
-
-The wall behind the dais was pierced by two small doorways, hidden by heavy hangings. Thuvia was running quickly towards one of these when she heard the clank of a warrior’s metal at the end of the apartment behind her.
-
-===Chinese===
-图维亚惊呆了。弓手们哪儿去了？他们为何不放箭？这一切究竟是什么意思？
-
-刚才一瞬间，屋里还神秘地挤满武装的人，显然是受召来护卫他们的杰达克；可现在，她的所作所为明明摆在眼前，他们却又同来时一样神秘地消失了，只留她独自伴着他们君主的躯体——她的长剑锋刃，才送进过那躯体的肋间。
-
-姑娘惶惶四顾，先看弓手有没有回转的迹象，再找有没有脱身的路。
-
-御座后的墙上开着两扇小门，被厚重的帷幔遮住。图维亚正朝其中一扇奔去，忽听身后厅堂尽头传来武士甲具的铿锵声。
-
-===Original===
-Ah, if she had but an instant more of time she could have reached that screening arras and, perchance, have found some avenue of escape behind it; but now it was too late—she had been discovered!
-
-With a feeling that was akin to apathy she turned to meet her fate, and there, before her, running swiftly across the broad chamber to her side, was Carthoris, his naked long-sword gleaming in his hand.
-
-For days she had doubted the intentions of the Heliumite. She had thought him a party to her abduction. Since Fate had thrown them together she had scarce favoured him with more than the most perfunctory replies to his remarks, unless at such times as the weird and uncanny happenings at Lothar had surprised her out of her reserve.
-
-She knew that Carthoris of Helium would fight for her; but whether to save her for himself or another, she was in doubt.
-
-===Chinese===
-啊，只要再给她一瞬，她便能扑到那遮人的花帷后面，或许还能在后面找到一线生路；可现在太迟了——她已被发现！
-
-她怀着近乎麻木的心情转身迎向命运，却见卡托里斯正在她面前，快步跑过宽阔的厅堂来到她身边，手中出鞘的长剑寒光闪闪。
-
-多日以来，她一直疑心这赫利乌姆人的用心，曾当他是掳走她的同谋。自命运把他们抛到一处后，除非洛萨那些诡谲离奇的事变惊得她忘了矜持，她对他说话向来不超过最敷衍的应答。
-
-她知道赫利乌姆的卡托里斯会为她而战；可他是要救下她留给自己，还是留给另一个人，她心里没底。
-
-===Original===
-He knew that she was promised to Kulan Tith, Jeddak of Kaol, but if he had been instrumental in her abduction, his motives could not be prompted by loyalty to his friend, or regard for her honour.
-
-And yet, as she saw him coming across the marble floor of the audience chamber of Tario of Lothar, his fine eyes filled with apprehension for her safety, his splendid figure personifying all that is finest in the fighting men of martial Mars, she could not believe that any faintest trace of perfidy lurked beneath so glorious an exterior.
-
-Never, she thought, in all her life had the sight of any man been so welcome to her. It was with difficulty that she refrained from rushing forward to meet him.
-
-She knew that he loved her; but, in time, she recalled that she was promised to Kulan Tith. Not even might she trust herself to show too great gratitude to the Heliumite, lest he misunderstand.
-
-===Chinese===
-他明知她已许配给考尔的杰达克库兰·提斯；倘若他在她的被劫中果真出过力，那动机便不可能是出于对朋友的忠义，或对她名节的顾惜。
-
-然而，望着他穿过塔里奥觐见厅的云石地面走来，那双俊目里盛满对她安危的忧切，那轩昂的身姿集尚武火星战士之一切英粹于一身，她无法相信，这般光辉的仪表之下会潜藏一丝一毫的奸诈。
-
-她想，平生从未有哪张男人的面孔，比此刻更让她欣于相见。她好不容易才克制住自己，没有抢步迎上去。
-
-她知道他爱她；可她及时记起，自己已许配给库兰·提斯。她连自己也不敢信，不敢对这赫利乌姆人显出过多的感激，生怕他误会。
-
-===Original===
-Carthoris was by her side now. His quick glance had taken in the scene within the room—the still figure of the jeddak sprawled upon the floor—the girl hastening toward a shrouded exit.
-
-“Did he harm you, Thuvia?” he asked.
-
-She held up her crimsoned blade that he might see it.
-
-“No,” she said, “he did not harm me.”
-
-===Chinese===
-卡托里斯已到她身旁。他目光一扫，厅内景象尽收眼底——瘫在地板上一动不动的杰达克——正朝隐蔽出口奔去的姑娘。
-
-「他伤着你了吗，图维亚？」他问。
-
-她举起染血的剑给他看。
-
-「没有，」她说，「他没有伤我。」
-
-===Original===
-A grim smile lighted Carthoris’ face.
-
-“Praised be our first ancestor!” he murmured. “And now let us see if we may not make good our escape from this accursed city before the Lotharians discover that their jeddak is no more.”
-
-With the firm authority that sat so well upon him in whose veins flowed the blood of John Carter of Virginia and Dejah Thoris of Helium, he grasped her hand and, turning back across the hall, strode toward the great doorway through which Jav had brought them into the presence of the jeddak earlier in the day.
-
-They had almost reached the threshold when a figure sprang into the apartment through another entrance. It was Jav. He, too, took in the scene within at a glance.
-
-===Chinese===
-卡托里斯脸上亮起一抹冷峻的笑。
-
-「赞美我们的初代祖先！」他低声道，「现在，趁洛萨人还没发现他们的杰达克已完，咱们看看能不能逃出这座可诅咒的城。」
-
-他一把握住她的手，那份坚定的威仪在他身上恰到好处——他的血管里，流着弗吉尼亚的约翰·卡特与赫利乌姆的德雅·索里斯的血——随即转身穿过大厅，大步走向那扇大门；当天早些时候，贾夫便是从那里把他们领到杰达克面前的。
-
-他们快到门槛时，一条身影从另一处入口跃进厅来。是贾夫。他也一眼扫尽了厅内光景。
-
-===Original===
-Carthoris turned to face him, his sword ready in his hand, and his great body shielding the slender figure of the girl.
-
-“Come, Jav of Lothar!” he cried. “Let us face the issue at once, for only one of us may leave this chamber alive with Thuvia of Ptarth.” Then, seeing that the man wore no sword, he exclaimed: “Bring on your bowmen, then, or come with us as my prisoner until we have safely passed the outer portals of thy ghostly city.”
-
-“You have killed Tario!” exclaimed Jav, ignoring the other’s challenge. “You have killed Tario! I see his blood upon the floor—real blood—real death. Tario was, after all, as real as I. Yet he was an etherealist. He would not materialize his sustenance. Can it be that they are right? Well, we, too, are right. And all these ages we have been quarrelling—each saying that the other was wrong!
-
-===Chinese===
-卡托里斯转身面对他，剑已在手，魁伟的身躯护住姑娘纤细的身影。
-
-「来吧，洛萨的贾夫！」他喝道，「咱们即刻见个分晓，因为带着普塔斯的图维亚活着离开这间厅堂的，只能是我们中的一个。」随即，见那人并未佩剑，他又道：「那就唤你的弓手来，不然就做我的俘虏随我们走，直到我们平安出你这幽灵之城的大门。」
-
-「你们杀了塔里奥！」贾夫叫道，全不理会对方的挑战，「你们杀了塔里奥！我看见他的血在地板上——真血——真死。塔里奥到头来和我一样真实。可他是个唯心派。他从不肯把自己的食粮实体化。难道他们是对的？嗐，我们也对。这千万年来我们争吵不休——人人都说对方错了！
-
-===Original===
-“However, he is dead now. Of that I am glad. Now shall Jav come into his own. Now shall Jav be Jeddak of Lothar!”
-
-As he finished, Tario opened his eyes and then quickly sat up.
-
-“Traitor! Assassin!” he screamed, and then: “Kadar! Kadar!” which is the Barsoomian for guard.
-
-Jav went sickly white. He fell upon his belly, wriggling toward Tario.
-
-===Chinese===
-「不过，他如今死了。这我倒高兴。如今贾夫要得回他应得的。如今贾夫要做洛萨的杰达克了！」
-
-他话音未落，塔里奥睁开了眼睛，随即一跃坐起。
-
-「叛贼！刺客！」他尖声叫道，接着又喊：「卡达尔！卡达尔！」——巴苏姆语里，这便是「卫兵」。
-
-贾夫刷地惨白。他趴伏在地，朝塔里奥蠕动爬去。
-
-===Original===
-“Oh, my Jeddak, my Jeddak!” he whimpered. “Jav had no hand in this. Jav, your faithful Jav, but just this instant entered the apartment to find you lying prone upon the floor and these two strangers about to leave. How it happened I know not. Believe me, most glorious Jeddak!”
-
-“Cease, knave!” cried Tario. “I heard your words: ‘However, he is dead now. Of that I am glad. Now shall Jav come into his own. Now shall Jav be Jeddak of Lothar.’
-
-“At last, traitor, I have found you out. Your own words have condemned you as surely as the acts of these red creatures have sealed their fates—unless—” He paused. “Unless the woman—”
-
-===Chinese===
-「哎呀，我的杰达克，我的杰达克！」他呜咽道，「此事贾夫没有份。贾夫，您忠心的贾夫，方才那一瞬才进得厅来，只见您俯卧在地，这两位外乡人正要离去。事情怎么发生的，贾夫全然不知。相信我，至圣至明的杰达克！」
-
-「住口，奴才！」塔里奥喝道，「你的话我听见了：『不过，他如今死了。这我倒高兴。如今贾夫要得回他应得的。如今贾夫要做洛萨的杰达克了。』
-
-「叛贼，我总算揪住了你。你的话给你定了罪，正如这两个红皮造物的行止已锁死了他们的命运——除非——」他顿了顿，「除非这女人——」
-
-===Original===
-But he got no further. Carthoris guessed what he would have said, and before the words could be uttered he had sprung forward and struck the man across the mouth with his open palm.
-
-Tario frothed in rage and mortification.
-
-“And should you again affront the Princess of Ptarth,” warned the Heliumite, “I shall forget that you wear no sword—not forever may I control my itching sword hand.”
-
-Tario shrank back toward the little doorways behind the dais. He was trying to speak, but so hideously were the muscles of his face working that he could utter no word for several minutes. At last he managed to articulate intelligibly.
-
-===Chinese===
-他没能说下去。卡托里斯猜到了他要说什么，不等话出口，已抢步上前，一记耳光抽在那人嘴上。
-
-塔里奥又怒又羞，口角喷沫。
-
-「你若再冒犯普塔斯的公主，」赫利乌姆人警告道，「我就会忘了你并没佩剑——我这发痒的持剑之手，也不是永远管得住的。」
-
-塔里奥朝御座后的小门退缩。他想说话，可脸上的肌肉抽动得那样狰狞，好几分钟吐不出一个字。末了，他总算说出了句囫囵话。
-
-===Original===
-“Die!” he shrieked. “Die!” and then he turned toward the exit at his back.
-
-Jav leaped forward, screaming in terror.
-
-“Have pity, Tario! Have pity! Remember the long ages that I have served you faithfully. Remember all that I have done for Lothar. Do not condemn me now to the death hideous. Save me! Save me!”
-
-But Tario only laughed a mocking laugh and continued to back toward the hangings that hid the little doorway.
-
-===Chinese===
-「死！」他尖啸道，「死！」随即转向身后的出口。
-
-贾夫抢步上前，惊恐地尖声哀叫。
-
-「开开恩，塔里奥！开开恩！念我尽忠侍奉了你千万年。念我为洛萨做下的一切。别把我抛给那可怕的死法。救救我！救救我！」
-
-可塔里奥只报以嘲弄的大笑，继续朝遮着小门的帷幔退去。
-
-===Original===
-Jav turned toward Carthoris.
-
-“Stop him!” he screamed. “Stop him! If you love life, let him not leave this room,” and as he spoke he leaped in pursuit of his jeddak.
-
-Carthoris followed Jav’s example, but the “last of the jeddaks of Barsoom” was too quick for them. By the time they reached the arras behind which he had disappeared, they found a heavy stone door blocking their further progress.
-
-Jav sank to the floor in a spasm of terror.
-
-===Chinese===
-贾夫转向卡托里斯。
-
-「拦住他！」他尖叫道，「拦住他！你们若还惜命，就别让他离开这间屋子。」话音里，他已跃起追他的杰达克去了。
-
-卡托里斯也学着他追去，可这位「巴苏姆最后的杰达克」手脚比他们快。等他们赶到他消失的那幅花帷后面，只见一扇沉重的石门堵死了去路。
-
-贾夫一阵恐怖发作，瘫倒在地板上。
-
-===Original===
-“Come, man!” cried Carthoris. “We are not dead yet. Let us hasten to the avenues and make an attempt to leave the city. We are still alive, and while we live we may yet endeavour to direct our own destinies. Of what avail, to sink spineless to the floor? Come, be a man!”
-
-Jav but shook his head.
-
-“Did you not hear him call the guards?” he moaned. “Ah, if we could have but intercepted him! Then there might have been hope; but, alas, he was too quick for us.”
-
-===Chinese===
-「起来，汉子！」卡托里斯喝道，「我们还没死呢。快到街上去，设法出城。我们还活着，只要活着，就还能设法主宰自己的命运。瘫在地上没骨头，顶什么用？起来，做个男子汉！」
-
-贾夫只是摇头。
-
-「你没听见他唤卫兵吗？」他哀叹，「唉，若是我们能拦下他就好了！那或许还有指望；可惜呀，他比我们快。」
-
-===Original===
-“Well, well,” exclaimed Carthoris impatiently. “What if he did call the guards? There will be time enough to worry about that after they come—at present I see no indication that they have any idea of overexerting themselves to obey their jeddak’s summons.”
-
-Jav shook his head mournfully.
-
-“You do not understand,” he said. “The guards have already come—and gone. They have done their work and we are lost. Look to the various exits.”
-
-Carthoris and Thuvia turned their eyes in the direction of the several doorways which pierced the walls of the great chamber. Each was tightly closed by huge stone doors.
-
-===Chinese===
-「好了，好了，」卡托里斯不耐烦地说，「他唤了卫兵又怎样？等他们来了再发愁也来得及——眼下我看不出他们有半点要卖力气赶来应杰达克传唤的意思。」
-
-贾夫悲戚地摇头。
-
-「你们不明白，」他说，「卫兵已经来过——又走了。他们把事办完了，我们完了。看看各处出口吧。」
-
-卡托里斯和图维亚把目光投向凿在大厅四面墙上的几道门。每一道都被巨大的石门关得死死的。
-
-===Original===
-“Well?” asked Carthoris.
-
-“We are to die the death,” whispered Jav faintly.
-
-Further than that he would not say. He just sat upon the edge of the jeddak’s couch and waited.
-
-Carthoris moved to Thuvia’s side, and, standing there with naked sword, he let his brave eyes roam ceaselessly about the great chamber, that no foe might spring upon them unseen.
-
-===Chinese===
-「怎样？」卡托里斯问。
-
-「我们要受那死法了。」贾夫气若游丝地低语。
-
-再多他就不肯说了。他只坐在杰达克的榻沿上，干等着。
-
-卡托里斯挪到图维亚身边，持着出鞘的剑站在那里，让那双无畏的眼睛在大厅里不停地逡巡，不让任何敌人有隙可乘、暗袭他们。
-
-===Original===
-For what seemed hours no sound broke the silence of their living tomb. No sign gave their executioners of the time or manner of their death. The suspense was terrible. Even Carthoris of Helium began to feel the terrible strain upon his nerves. If he could but know how and whence the hand of death was to strike, he could meet it unafraid, but to suffer longer the hideous tension of this blighting ignorance of the plans of their assassins was telling upon him grievously.
-
-Thuvia of Ptarth drew quite close to him. She felt safer with the feel of his arm against hers, and with the contact of her the man took a new grip upon himself. With his old-time smile he turned toward her.
-
-“It would seem that they are trying to frighten us to death,” he said, laughing; “and, shame be upon me that I should confess it, I think they were close to accomplishing their designs upon me.”
-
-===Chinese===
-仿佛过了好几个钟头，这座活人墓里再没有一点声息打破寂静。刽子手们不露半点迹象，暗示他们死期何时、死法如何。这悬而未决的煎熬可怕极了。连赫利乌姆的卡托里斯也开始感到神经上那可怕的紧绷。他只要知道死神之击从何处来、以何种方式来，便能无所畏惧地迎上去；可对刺客们的图谋全然无知，这摧人的紧张再煎熬下去，实在叫他苦不堪言。
-
-普塔斯的图维亚紧紧偎近他。觉着他的手臂贴着自己的手臂，她便觉得安全了些；而她的依偎，也让这男人重新振作。他带着往日那熟悉的微笑转向她。
-
-「看来他们想把我们活活吓死，」他大笑着说，「说来惭愧，我得承认，方才他们差点就在我身上得手了。」
-
-===Original===
-She was about to make some reply when a fearful shriek broke from the lips of the Lotharian.
-
-“The end is coming!” he cried. “The end is coming! The floor! The floor! Oh, Komal, be merciful!”
-
-Thuvia and Carthoris did not need to look at the floor to be aware of the strange movement that was taking place.
-
-Slowly the marble flagging was sinking in all directions toward the centre. At first the movement, being gradual, was scarce noticeable; but presently the angle of the floor became such that one might stand easily only by bending one knee considerably.
-
-===Chinese===
-她正要答话，洛萨人嘴里迸出一声骇人的尖叫。
-
-「末日来了！」他喊道，「末日来了！地板！地板！哦，科马尔，发发慈悲吧！」
-
-图维亚和卡托里斯不必看地板，也已察觉那正在发生的奇异变动。
-
-云石地面正从四面向中央缓缓下沉。起初变动渐进，几乎察觉不出；可不久地面的倾角便大到了这地步：不深深屈下一膝，人便站不稳当。
-
-===Original===
-Jav was shrieking still, and clawing at the royal couch that had already commenced to slide toward the centre of the room, where both Thuvia and Carthoris suddenly noted a small orifice which grew in diameter as the floor assumed more closely a funnel-like contour.
-
-Now it became more and more difficult to cling to the dizzy inclination of the smooth and polished marble.
-
-Carthoris tried to support Thuvia, but himself commenced to slide and slip toward the ever-enlarging aperture.
-
-Better to cling to the smooth stone he kicked off his sandals of zitidar hide and with his bare feet braced himself against the sickening tilt, at the same time throwing his arms supportively about the girl.
-
-===Chinese===
-贾夫还在尖叫，死死抓着那张已开始朝屋子中央滑动的御榻；在房间中央，图维亚和卡托里斯蓦然注意到一个小孔，随着地面越来越像漏斗，那孔口也越张越大。
-
-此刻，要在光滑如镜、令人目眩的云石斜面上站住，越来越难了。
-
-卡托里斯想撑住图维亚，自己却也开始朝那个越张越大的孔口滑去。
-
-为了在光滑的石面上抓得更牢，他蹬脱了齐塔达尔（zitidar，火星重载巨兽）皮凉鞋，赤着脚顶住那令人晕呕的倾斜，同时张开手臂护住姑娘。
-
-===Original===
-In her terror her own hands clasped about the man’s neck. Her cheek was close to his. Death, unseen and of unknown form, seemed close upon them, and because unseen and unknowable infinitely more terrifying.
-
-“Courage, my princess,” he whispered.
-
-She looked up into his face to see smiling lips above hers and brave eyes, untouched by terror, drinking deeply of her own.
-
-Then the floor sagged and tilted more swiftly. There was a sudden slipping rush as they were precipitated toward the aperture.
-
-Jav’s screams rose weird and horrible in their ears, and then the three found themselves piled upon the royal couch of Tario, which had stuck within the aperture at the base of the marble funnel.
-
-For a moment they breathed more freely, but presently they discovered that the aperture was continuing to enlarge. The couch slipped downward. Jav shrieked again. There was a sickening sensation as they felt all let go beneath them, as they fell through darkness to an unknown death.
-
-===Chinese===
-惊恐中，她双手搂住了男人的脖颈。她的脸颊贴着他的。死亡，无形无状，似乎已逼在眉睫；正因它看不见、不可知，便愈发恐怖万分。
-
-「别怕，我的公主。」他低声道。
-
-她仰起脸望他，看见头顶上方含笑的双唇，和一双全无惧色的勇敢眼睛，深深饮着她的目光。
-
-接着，地面塌陷、倾斜得更快了。骤然一阵下滑的疾冲，他们被抛向孔口。
-
-贾夫的尖叫在耳边升起，诡异可怖；随即，三人发现已叠作一堆，摔在塔里奥的御榻上——御榻卡在了云石漏斗底端的孔口里。
-
-有一瞬，他们呼吸略畅；可不久便发现，孔口还在继续扩大。御榻向下滑去。贾夫又尖叫起来。只觉脚下一空，一阵晕眩，他们坠入黑暗，坠向未知的死亡。
 
 ## VI The Jeddak of Lothar / 洛萨的杰达克
 
@@ -4815,6 +2787,1712 @@ With a sweep of his arm the Prince of Helium brushed the Lotharian aside, and wi
 
 赫利乌姆王子一挥手臂，把那洛萨人拨到一边，拔剑冲进了外面的走廊。
 
+## VIII The Hall of Doom / VIII 死亡大厅
+
+===Original===
+As Thuvia of Ptarth saw Carthoris depart from the presence of Tario, leaving her alone with the man, a sudden qualm of terror seized her.
+
+There was an air of mystery pervading the stately chamber. Its furnishings and appointments bespoke wealth and culture, and carried the suggestion that the room was often the scene of royal functions which filled it to its capacity.
+
+And yet nowhere about her, in antechamber or corridor, was there sign of any other being than herself and the recumbent figure of Tario, the jeddak, who watched her through half-closed eyes from the gorgeous trappings of his regal couch.
+
+For a time after the departure of Jav and Carthoris the man eyed her intently. Then he spoke.
+
+===Chinese===
+眼看卡托里斯退出塔里奥的面前，把她独自留给这个男人，普塔斯的图维亚心头突然掠过一阵恐惧。
+
+这间华贵的厅堂里弥漫着一种神秘的气息。陈设与布置无不彰显富庶与教养，且暗示此间常被王室庆典挤得满满当当。
+
+可在她四周，无论前厅还是走廊，除了她自己与横卧的杰达克塔里奥，再无第二个生灵的迹象——那位杰达克正从华贵御榻的锦褥间，眯缝着眼注视她。
+
+贾夫和卡托里斯走后，这人凝神打量了她一阵，然后开口了。
+
+===Original===
+“Come nearer,” he said, and, as she approached: “Whose creature are you? Who has dared materialize his imaginings of woman? It is contrary to the customs and the royal edicts of Lothar. Tell me, woman, from whose brain have you sprung? Jav’s? No, do not deny it. I know that it could be no other than that envious realist. He seeks to tempt me. He would see me fall beneath the spell of your charms, and then he, your master, would direct my destiny and—my end. I see it all! I see it all!”
+
+The blood of indignation and anger had been rising to Thuvia’s face. Her chin was up, a haughty curve upon her perfect lips.
+
+“I know naught,” she cried, “of what you are prating! I am Thuvia, Princess of Ptarth. I am no man’s ‘creature.’ Never before today did I lay eyes upon him you call Jav, nor upon your ridiculous city, of which even the greatest nations of Barsoom have never dreamed.
+
+“My charms are not for you, nor such as you. They are not for sale or barter, even though the price were a real throne. And as for using them to win your worse than futile power—” She ended her sentence with a shrug of her shapely shoulders, and a little scornful laugh.
+
+===Chinese===
+「走近些。」他说。待她走近，又道：「你是谁的造物？谁胆敢把自己想象中的女人实体化？这是违背洛萨习俗和王室敕令的。告诉我，女人，你是从谁的脑子里蹦出来的？贾夫的？不，别抵赖。我知道，除了那个妒忌的唯实派，不可能是别人。他想诱惑我。他要看我拜倒在你的魅力咒下，然后他——你的主人——就能摆布我的命运，还有——我的死期。我全看穿了！我全看穿了！」
+
+愤慨与怒意早涌上图维亚的脸。她下巴高抬，完美的唇上噙着一道倨傲的弧线。
+
+「你絮叨的这些，」她叫道，「我一概不知！我是图维亚，普塔斯的公主。我不是任何人的『造物』。直到今天之前，我从未见过你唤作贾夫的那个人，也从未见过你这座可笑的城——连巴苏姆最强盛的诸国也从未梦到过它。
+
+「我的魅力不为你所有，也不为你这路人所有。它不标价、不交易，哪怕价钱是一张真实的王座。至于拿它去谋你那比无用还不如的权势嘛——」她耸了耸匀称的肩，轻嗤一声，就此收住了话头。
+
+===Original===
+When she had finished Tario was sitting upon the edge of his couch, his feet upon the floor. He was leaning forward with eyes no longer half closed, but wide with a startled expression in them.
+
+He did not seem to note the *lèse majesté* of her words and manner. There was evidently something more startling and compelling about her speech than that.
+
+Slowly he came to his feet.
+
+“By the fangs of Komal!” he muttered. “But you are *real*! A *real* woman! No dream! No vain and foolish figment of the mind!”
+
+===Chinese===
+她说完时，塔里奥已坐到榻沿，双脚落地，身子前倾，眼睛不再半眯，而是惊愕地睁得老大。
+
+她言语举止中的*大不敬*，他似乎浑不在意。显然，她这番话里有比大不敬更令他震惊、更攫住他的东西。
+
+他缓缓站起身来。
+
+「以科马尔的獠牙起誓！」他喃喃道，「你竟是*真的*！一个*真实的*女人！不是梦！不是心智虚妄愚蠢的幻影！」
+
+===Original===
+He took a step toward her, with hands outstretched.
+
+“Come!” he whispered. “Come, woman! For countless ages have I dreamed that some day you would come. And now that you are here I can scarce believe the testimony of my eyes. Even now, knowing that you are real, I still half dread that you may be a lie.”
+
+Thuvia shrank back. She thought the man mad. Her hand stole to the jewelled hilt of her dagger. The man saw the move, and stopped. A cunning expression entered his eyes. Then they became at once dreamy and penetrating as they fairly bored into the girl’s brain.
+
+Thuvia suddenly felt a change coming over her. What the cause of it she did not guess; but somehow the man before her began to assume a new relationship within her heart.
+
+===Chinese===
+他朝她迈出一步，双手伸向前来。
+
+「来！」他低语，「来吧，女人！无数个世代以来，我一直梦见你终有一天会来。如今你就在眼前，我却几乎不敢相信自己的眼睛。纵然明知你是真的，我此刻仍有一半恐惧，怕你终究是个谎言。」
+
+图维亚退缩了一下。她想这人疯了。她的手悄悄摸向匕首镶宝的柄。男人看见这个动作，停住了。一丝狡狯掠进他的眼睛。随即，那双眼又变得既如梦似幻又犀利逼人，直往姑娘的脑子深处钻。
+
+图维亚蓦地感到自己起了变化。缘由何在她猜不到；可不知怎么，眼前这个男人在她心里开始有了一种新的关系。
+
+===Original===
+No longer was he a strange and mysterious enemy, but an old and trusted friend. Her hand slipped from the dagger’s hilt. Tario came closer. He spoke gentle, friendly words, and she answered him in a voice that seemed hers and yet another’s.
+
+He was beside her now. His hand was upon her shoulder. His eyes were down-bent toward hers. She looked up into his face. His gaze seemed to bore straight through her to some hidden spring of sentiment within her.
+
+Her lips parted in sudden awe and wonder at the strange revealment of her inner self that was being laid bare before her consciousness. She had known Tario forever. He was more than friend to her. She moved a little closer to him. In one swift flood of light she knew the truth. She loved Tario, Jeddak of Lothar! She had always loved him.
+
+The man, seeing the success of his strategy, could not restrain a faint smile of satisfaction. Whether there was something in the expression of his face, or whether from Carthoris of Helium in a far chamber of the palace came a more powerful suggestion, who may say? But something there was that suddenly dispelled the strange, hypnotic influence of the man.
+
+===Chinese===
+他不再是陌生而神秘的敌人，而成了一位交情深厚、可信可靠的老友。她的手从匕首柄上滑落。塔里奥凑得更近。他说着温柔友善的话语，她用一种似乎属于她、又似乎属于别人的嗓音作答。
+
+此刻他已在她身旁。他的手搭上她的肩。他的目光朝她低垂下来。她仰起脸望他。他的凝视仿佛穿透了她，直抵她内心深处某眼隐秘的情感之泉。
+
+她的内心正被摊开在自己的意识之前，这奇异的自我昭示令她蓦然生出敬畏与惊叹，双唇微微张开。她认识塔里奥已经永远那么久了。他对她而言比朋友更亲。她又朝他挪近了些。一道迅疾的光明了灌顶而下，她知道了真相。她爱塔里奥，洛萨的杰达克！她一直都爱着他。
+
+那男人见计谋得逞，忍不住露出一丝得意的浅笑。是他脸上的神色泄露了什么，还是宫殿远处某个房间里，赫利乌姆的卡托里斯发出了更强有力的暗示？谁说得清呢？总之，有一样东西蓦然驱散了这男人奇异的催眠之力。
+
+===Original===
+As though a mask had been torn from her eyes, Thuvia suddenly saw Tario as she had formerly seen him, and, accustomed as she was to the strange manifestations of highly developed mentality which are common upon Barsoom, she quickly guessed enough of the truth to know that she was in grave danger.
+
+Quickly she took a step backward, tearing herself from his grasp. But the momentary contact had aroused within Tario all the long-buried passions of his loveless existence.
+
+With a muffled cry he sprang upon her, throwing his arms about her and attempting to drag her lips to his.
+
+“Woman!” he cried. “Lovely woman! Tario would make you queen of Lothar. Listen to me! Listen to the love of the last of the jeddaks of Barsoom.”
+
+===Chinese===
+仿佛眼前扯落了一副面具，图维亚骤然又像先前那样看清了塔里奥。她素来见惯巴苏姆上常见的那种高度发达心智的奇异显现，很快就猜到了几分真相，明白自己身处极大的危险之中。
+
+她急急退后一步，从他的掌握中挣脱出来。可这片刻的接触，已唤醒了塔里奥那无爱生涯中埋藏已久的全部激情。
+
+他闷喝一声扑向她，双臂将她箍住，要把她的唇拽向自己的。
+
+「女人！」他喊道，「可爱的女人！塔里奥要立你做洛萨的杰达拉。听我说！听听巴苏姆最后一位杰达克的爱吧。」
+
+===Original===
+Thuvia struggled to free herself from his embrace.
+
+“Stop, creature!” she cried. “Stop! I do not love you. Stop, or I shall scream for help!”
+
+Tario laughed in her face.
+
+“ ‘Scream for help,’ ” he mimicked. “And who within the halls of Lothar is there who might come in answer to your call? Who would dare enter the presence of Tario, unsummoned?”
+
+“There is one,” she replied, “who would come, and, coming, dare to cut you down upon your own throne, if he thought that you had offered affront to Thuvia of Ptarth!”
+
+===Chinese===
+图维亚挣扎着要脱离他的怀抱。
+
+「住手，你这个『造物』！」她喊道，「住手！我不爱你。再不停下，我就喊救命了！」
+
+塔里奥当面笑了起来。
+
+「『喊救命』，」他学舌道，「洛萨的殿堂里，还有谁会应声而来？谁敢不经传唤，闯到塔里奥面前？」
+
+「有一个人，」她答道，「他会来；来了，只要你侮辱了普塔斯的图维亚，就敢把你斩在你自己的王座上！」
+
+===Original===
+“Who, Jav?” asked Tario.
+
+“Not Jav, nor any other soft-skinned Lotharian,” she replied; “but a real man, a real warrior—Carthoris of Helium!”
+
+Again the man laughed at her.
+
+“You forget the bowmen,” he reminded her. “What could your red warrior accomplish against my fearless legions?”
+
+Again he caught her roughly to him, dragging her towards his couch.
+
+“If you will not be my queen,” he said, “you shall be my slave.”
+
+“Neither!” cried the girl.
+
+===Chinese===
+「谁，贾夫吗？」塔里奥问。
+
+「不是贾夫，也不是任何别的细皮嫩肉的洛萨人，」她答道，「而是一个真正的男人，一个真正的战士——赫利乌姆的卡托里斯！」
+
+那人又冲她笑了。
+
+「你忘了我的弓手，」他提醒她，「你那红人战士，在我的无畏军团面前能成什么气候？」
+
+他又把她粗暴地拽进怀里，朝自己的御榻拖去。
+
+「你不肯做我的杰达拉，」他说，「就做我的奴隶。」
+
+「都不做！」姑娘喊道。
+
+===Original===
+As she spoke the single word there was a quick move of her right hand; Tario, releasing her, staggered back, both hands pressed to his side. At the same instant the room filled with bowmen, and then the jeddak of Lothar sank senseless to the marble floor.
+
+At the instant that he lost consciousness the bowmen were about to release their arrows into Thuvia’s heart. Involuntarily she gave a single cry for help, though she knew that not even Carthoris of Helium could save her now.
+
+Then she closed her eyes and waited for the end. No slender shafts pierced her tender side. She raised her lids to see what stayed the hand of her executioners.
+
+The room was empty save for herself and the still form of the jeddak of Lothar lying at her feet, a little pool of crimson staining the white marble of the floor beside him. Tario was unconscious.
+
+===Chinese===
+就在她吐出这个词的当口，她的右手闪电般一动；塔里奥松开她，踉跄后退，双手捂住肋侧。同一瞬间，满屋都是弓手，随后，洛萨的杰达克便不省人事地倒在云石地面上。
+
+他失去知觉的那一刻，弓手们正要把箭射进图维亚的心口。她不由自主地喊了一声救命，尽管她知道，此刻连赫利乌姆的卡托里斯也救不了她。
+
+随后她闭上眼睛，静候终局。纤细的箭矢并没有刺进她娇嫩的身侧。她掀起眼帘，要看是什么拦住了刽子手的手。
+
+屋里空空荡荡，只剩她自己，和躺在她脚边一动不动的洛萨杰达克；一小摊殷红染污了他身旁的白色云石地面。塔里奥昏死过去了。
+
+===Original===
+Thuvia was amazed. Where were the bowmen? Why had they not loosed their shafts? What could it all mean?
+
+An instant before the room had been mysteriously filled with armed men, evidently called to protect their jeddak; yet now, with the evidence of her deed plain before them, they had vanished as mysteriously as they had come, leaving her alone with the body of their ruler, into whose side she had slipped her long, keen blade.
+
+The girl glanced apprehensively about, first for signs of the return of the bowmen, then for some means of escape.
+
+The wall behind the dais was pierced by two small doorways, hidden by heavy hangings. Thuvia was running quickly towards one of these when she heard the clank of a warrior’s metal at the end of the apartment behind her.
+
+===Chinese===
+图维亚惊呆了。弓手们哪儿去了？他们为何不放箭？这一切究竟是什么意思？
+
+刚才一瞬间，屋里还神秘地挤满武装的人，显然是受召来护卫他们的杰达克；可现在，她的所作所为明明摆在眼前，他们却又同来时一样神秘地消失了，只留她独自伴着他们君主的躯体——她的长剑锋刃，才送进过那躯体的肋间。
+
+姑娘惶惶四顾，先看弓手有没有回转的迹象，再找有没有脱身的路。
+
+御座后的墙上开着两扇小门，被厚重的帷幔遮住。图维亚正朝其中一扇奔去，忽听身后厅堂尽头传来武士甲具的铿锵声。
+
+===Original===
+Ah, if she had but an instant more of time she could have reached that screening arras and, perchance, have found some avenue of escape behind it; but now it was too late—she had been discovered!
+
+With a feeling that was akin to apathy she turned to meet her fate, and there, before her, running swiftly across the broad chamber to her side, was Carthoris, his naked long-sword gleaming in his hand.
+
+For days she had doubted the intentions of the Heliumite. She had thought him a party to her abduction. Since Fate had thrown them together she had scarce favoured him with more than the most perfunctory replies to his remarks, unless at such times as the weird and uncanny happenings at Lothar had surprised her out of her reserve.
+
+She knew that Carthoris of Helium would fight for her; but whether to save her for himself or another, she was in doubt.
+
+===Chinese===
+啊，只要再给她一瞬，她便能扑到那遮人的花帷后面，或许还能在后面找到一线生路；可现在太迟了——她已被发现！
+
+她怀着近乎麻木的心情转身迎向命运，却见卡托里斯正在她面前，快步跑过宽阔的厅堂来到她身边，手中出鞘的长剑寒光闪闪。
+
+多日以来，她一直疑心这赫利乌姆人的用心，曾当他是掳走她的同谋。自命运把他们抛到一处后，除非洛萨那些诡谲离奇的事变惊得她忘了矜持，她对他说话向来不超过最敷衍的应答。
+
+她知道赫利乌姆的卡托里斯会为她而战；可他是要救下她留给自己，还是留给另一个人，她心里没底。
+
+===Original===
+He knew that she was promised to Kulan Tith, Jeddak of Kaol, but if he had been instrumental in her abduction, his motives could not be prompted by loyalty to his friend, or regard for her honour.
+
+And yet, as she saw him coming across the marble floor of the audience chamber of Tario of Lothar, his fine eyes filled with apprehension for her safety, his splendid figure personifying all that is finest in the fighting men of martial Mars, she could not believe that any faintest trace of perfidy lurked beneath so glorious an exterior.
+
+Never, she thought, in all her life had the sight of any man been so welcome to her. It was with difficulty that she refrained from rushing forward to meet him.
+
+She knew that he loved her; but, in time, she recalled that she was promised to Kulan Tith. Not even might she trust herself to show too great gratitude to the Heliumite, lest he misunderstand.
+
+===Chinese===
+他明知她已许配给考尔的杰达克库兰·提斯；倘若他在她的被劫中果真出过力，那动机便不可能是出于对朋友的忠义，或对她名节的顾惜。
+
+然而，望着他穿过塔里奥觐见厅的云石地面走来，那双俊目里盛满对她安危的忧切，那轩昂的身姿集尚武火星战士之一切英粹于一身，她无法相信，这般光辉的仪表之下会潜藏一丝一毫的奸诈。
+
+她想，平生从未有哪张男人的面孔，比此刻更让她欣于相见。她好不容易才克制住自己，没有抢步迎上去。
+
+她知道他爱她；可她及时记起，自己已许配给库兰·提斯。她连自己也不敢信，不敢对这赫利乌姆人显出过多的感激，生怕他误会。
+
+===Original===
+Carthoris was by her side now. His quick glance had taken in the scene within the room—the still figure of the jeddak sprawled upon the floor—the girl hastening toward a shrouded exit.
+
+“Did he harm you, Thuvia?” he asked.
+
+She held up her crimsoned blade that he might see it.
+
+“No,” she said, “he did not harm me.”
+
+===Chinese===
+卡托里斯已到她身旁。他目光一扫，厅内景象尽收眼底——瘫在地板上一动不动的杰达克——正朝隐蔽出口奔去的姑娘。
+
+「他伤着你了吗，图维亚？」他问。
+
+她举起染血的剑给他看。
+
+「没有，」她说，「他没有伤我。」
+
+===Original===
+A grim smile lighted Carthoris’ face.
+
+“Praised be our first ancestor!” he murmured. “And now let us see if we may not make good our escape from this accursed city before the Lotharians discover that their jeddak is no more.”
+
+With the firm authority that sat so well upon him in whose veins flowed the blood of John Carter of Virginia and Dejah Thoris of Helium, he grasped her hand and, turning back across the hall, strode toward the great doorway through which Jav had brought them into the presence of the jeddak earlier in the day.
+
+They had almost reached the threshold when a figure sprang into the apartment through another entrance. It was Jav. He, too, took in the scene within at a glance.
+
+===Chinese===
+卡托里斯脸上亮起一抹冷峻的笑。
+
+「赞美我们的初代祖先！」他低声道，「现在，趁洛萨人还没发现他们的杰达克已完，咱们看看能不能逃出这座可诅咒的城。」
+
+他一把握住她的手，那份坚定的威仪在他身上恰到好处——他的血管里，流着弗吉尼亚的约翰·卡特与赫利乌姆的德雅·索里斯的血——随即转身穿过大厅，大步走向那扇大门；当天早些时候，贾夫便是从那里把他们领到杰达克面前的。
+
+他们快到门槛时，一条身影从另一处入口跃进厅来。是贾夫。他也一眼扫尽了厅内光景。
+
+===Original===
+Carthoris turned to face him, his sword ready in his hand, and his great body shielding the slender figure of the girl.
+
+“Come, Jav of Lothar!” he cried. “Let us face the issue at once, for only one of us may leave this chamber alive with Thuvia of Ptarth.” Then, seeing that the man wore no sword, he exclaimed: “Bring on your bowmen, then, or come with us as my prisoner until we have safely passed the outer portals of thy ghostly city.”
+
+“You have killed Tario!” exclaimed Jav, ignoring the other’s challenge. “You have killed Tario! I see his blood upon the floor—real blood—real death. Tario was, after all, as real as I. Yet he was an etherealist. He would not materialize his sustenance. Can it be that they are right? Well, we, too, are right. And all these ages we have been quarrelling—each saying that the other was wrong!
+
+===Chinese===
+卡托里斯转身面对他，剑已在手，魁伟的身躯护住姑娘纤细的身影。
+
+「来吧，洛萨的贾夫！」他喝道，「咱们即刻见个分晓，因为带着普塔斯的图维亚活着离开这间厅堂的，只能是我们中的一个。」随即，见那人并未佩剑，他又道：「那就唤你的弓手来，不然就做我的俘虏随我们走，直到我们平安出你这幽灵之城的大门。」
+
+「你们杀了塔里奥！」贾夫叫道，全不理会对方的挑战，「你们杀了塔里奥！我看见他的血在地板上——真血——真死。塔里奥到头来和我一样真实。可他是个唯心派。他从不肯把自己的食粮实体化。难道他们是对的？嗐，我们也对。这千万年来我们争吵不休——人人都说对方错了！
+
+===Original===
+“However, he is dead now. Of that I am glad. Now shall Jav come into his own. Now shall Jav be Jeddak of Lothar!”
+
+As he finished, Tario opened his eyes and then quickly sat up.
+
+“Traitor! Assassin!” he screamed, and then: “Kadar! Kadar!” which is the Barsoomian for guard.
+
+Jav went sickly white. He fell upon his belly, wriggling toward Tario.
+
+===Chinese===
+「不过，他如今死了。这我倒高兴。如今贾夫要得回他应得的。如今贾夫要做洛萨的杰达克了！」
+
+他话音未落，塔里奥睁开了眼睛，随即一跃坐起。
+
+「叛贼！刺客！」他尖声叫道，接着又喊：「卡达尔！卡达尔！」——巴苏姆语里，这便是「卫兵」。
+
+贾夫刷地惨白。他趴伏在地，朝塔里奥蠕动爬去。
+
+===Original===
+“Oh, my Jeddak, my Jeddak!” he whimpered. “Jav had no hand in this. Jav, your faithful Jav, but just this instant entered the apartment to find you lying prone upon the floor and these two strangers about to leave. How it happened I know not. Believe me, most glorious Jeddak!”
+
+“Cease, knave!” cried Tario. “I heard your words: ‘However, he is dead now. Of that I am glad. Now shall Jav come into his own. Now shall Jav be Jeddak of Lothar.’
+
+“At last, traitor, I have found you out. Your own words have condemned you as surely as the acts of these red creatures have sealed their fates—unless—” He paused. “Unless the woman—”
+
+===Chinese===
+「哎呀，我的杰达克，我的杰达克！」他呜咽道，「此事贾夫没有份。贾夫，您忠心的贾夫，方才那一瞬才进得厅来，只见您俯卧在地，这两位外乡人正要离去。事情怎么发生的，贾夫全然不知。相信我，至圣至明的杰达克！」
+
+「住口，奴才！」塔里奥喝道，「你的话我听见了：『不过，他如今死了。这我倒高兴。如今贾夫要得回他应得的。如今贾夫要做洛萨的杰达克了。』
+
+「叛贼，我总算揪住了你。你的话给你定了罪，正如这两个红皮造物的行止已锁死了他们的命运——除非——」他顿了顿，「除非这女人——」
+
+===Original===
+But he got no further. Carthoris guessed what he would have said, and before the words could be uttered he had sprung forward and struck the man across the mouth with his open palm.
+
+Tario frothed in rage and mortification.
+
+“And should you again affront the Princess of Ptarth,” warned the Heliumite, “I shall forget that you wear no sword—not forever may I control my itching sword hand.”
+
+Tario shrank back toward the little doorways behind the dais. He was trying to speak, but so hideously were the muscles of his face working that he could utter no word for several minutes. At last he managed to articulate intelligibly.
+
+===Chinese===
+他没能说下去。卡托里斯猜到了他要说什么，不等话出口，已抢步上前，一记耳光抽在那人嘴上。
+
+塔里奥又怒又羞，口角喷沫。
+
+「你若再冒犯普塔斯的公主，」赫利乌姆人警告道，「我就会忘了你并没佩剑——我这发痒的持剑之手，也不是永远管得住的。」
+
+塔里奥朝御座后的小门退缩。他想说话，可脸上的肌肉抽动得那样狰狞，好几分钟吐不出一个字。末了，他总算说出了句囫囵话。
+
+===Original===
+“Die!” he shrieked. “Die!” and then he turned toward the exit at his back.
+
+Jav leaped forward, screaming in terror.
+
+“Have pity, Tario! Have pity! Remember the long ages that I have served you faithfully. Remember all that I have done for Lothar. Do not condemn me now to the death hideous. Save me! Save me!”
+
+But Tario only laughed a mocking laugh and continued to back toward the hangings that hid the little doorway.
+
+===Chinese===
+「死！」他尖啸道，「死！」随即转向身后的出口。
+
+贾夫抢步上前，惊恐地尖声哀叫。
+
+「开开恩，塔里奥！开开恩！念我尽忠侍奉了你千万年。念我为洛萨做下的一切。别把我抛给那可怕的死法。救救我！救救我！」
+
+可塔里奥只报以嘲弄的大笑，继续朝遮着小门的帷幔退去。
+
+===Original===
+Jav turned toward Carthoris.
+
+“Stop him!” he screamed. “Stop him! If you love life, let him not leave this room,” and as he spoke he leaped in pursuit of his jeddak.
+
+Carthoris followed Jav’s example, but the “last of the jeddaks of Barsoom” was too quick for them. By the time they reached the arras behind which he had disappeared, they found a heavy stone door blocking their further progress.
+
+Jav sank to the floor in a spasm of terror.
+
+===Chinese===
+贾夫转向卡托里斯。
+
+「拦住他！」他尖叫道，「拦住他！你们若还惜命，就别让他离开这间屋子。」话音里，他已跃起追他的杰达克去了。
+
+卡托里斯也学着他追去，可这位「巴苏姆最后的杰达克」手脚比他们快。等他们赶到他消失的那幅花帷后面，只见一扇沉重的石门堵死了去路。
+
+贾夫一阵恐怖发作，瘫倒在地板上。
+
+===Original===
+“Come, man!” cried Carthoris. “We are not dead yet. Let us hasten to the avenues and make an attempt to leave the city. We are still alive, and while we live we may yet endeavour to direct our own destinies. Of what avail, to sink spineless to the floor? Come, be a man!”
+
+Jav but shook his head.
+
+“Did you not hear him call the guards?” he moaned. “Ah, if we could have but intercepted him! Then there might have been hope; but, alas, he was too quick for us.”
+
+===Chinese===
+「起来，汉子！」卡托里斯喝道，「我们还没死呢。快到街上去，设法出城。我们还活着，只要活着，就还能设法主宰自己的命运。瘫在地上没骨头，顶什么用？起来，做个男子汉！」
+
+贾夫只是摇头。
+
+「你没听见他唤卫兵吗？」他哀叹，「唉，若是我们能拦下他就好了！那或许还有指望；可惜呀，他比我们快。」
+
+===Original===
+“Well, well,” exclaimed Carthoris impatiently. “What if he did call the guards? There will be time enough to worry about that after they come—at present I see no indication that they have any idea of overexerting themselves to obey their jeddak’s summons.”
+
+Jav shook his head mournfully.
+
+“You do not understand,” he said. “The guards have already come—and gone. They have done their work and we are lost. Look to the various exits.”
+
+Carthoris and Thuvia turned their eyes in the direction of the several doorways which pierced the walls of the great chamber. Each was tightly closed by huge stone doors.
+
+===Chinese===
+「好了，好了，」卡托里斯不耐烦地说，「他唤了卫兵又怎样？等他们来了再发愁也来得及——眼下我看不出他们有半点要卖力气赶来应杰达克传唤的意思。」
+
+贾夫悲戚地摇头。
+
+「你们不明白，」他说，「卫兵已经来过——又走了。他们把事办完了，我们完了。看看各处出口吧。」
+
+卡托里斯和图维亚把目光投向凿在大厅四面墙上的几道门。每一道都被巨大的石门关得死死的。
+
+===Original===
+“Well?” asked Carthoris.
+
+“We are to die the death,” whispered Jav faintly.
+
+Further than that he would not say. He just sat upon the edge of the jeddak’s couch and waited.
+
+Carthoris moved to Thuvia’s side, and, standing there with naked sword, he let his brave eyes roam ceaselessly about the great chamber, that no foe might spring upon them unseen.
+
+===Chinese===
+「怎样？」卡托里斯问。
+
+「我们要受那死法了。」贾夫气若游丝地低语。
+
+再多他就不肯说了。他只坐在杰达克的榻沿上，干等着。
+
+卡托里斯挪到图维亚身边，持着出鞘的剑站在那里，让那双无畏的眼睛在大厅里不停地逡巡，不让任何敌人有隙可乘、暗袭他们。
+
+===Original===
+For what seemed hours no sound broke the silence of their living tomb. No sign gave their executioners of the time or manner of their death. The suspense was terrible. Even Carthoris of Helium began to feel the terrible strain upon his nerves. If he could but know how and whence the hand of death was to strike, he could meet it unafraid, but to suffer longer the hideous tension of this blighting ignorance of the plans of their assassins was telling upon him grievously.
+
+Thuvia of Ptarth drew quite close to him. She felt safer with the feel of his arm against hers, and with the contact of her the man took a new grip upon himself. With his old-time smile he turned toward her.
+
+“It would seem that they are trying to frighten us to death,” he said, laughing; “and, shame be upon me that I should confess it, I think they were close to accomplishing their designs upon me.”
+
+===Chinese===
+仿佛过了好几个钟头，这座活人墓里再没有一点声息打破寂静。刽子手们不露半点迹象，暗示他们死期何时、死法如何。这悬而未决的煎熬可怕极了。连赫利乌姆的卡托里斯也开始感到神经上那可怕的紧绷。他只要知道死神之击从何处来、以何种方式来，便能无所畏惧地迎上去；可对刺客们的图谋全然无知，这摧人的紧张再煎熬下去，实在叫他苦不堪言。
+
+普塔斯的图维亚紧紧偎近他。觉着他的手臂贴着自己的手臂，她便觉得安全了些；而她的依偎，也让这男人重新振作。他带着往日那熟悉的微笑转向她。
+
+「看来他们想把我们活活吓死，」他大笑着说，「说来惭愧，我得承认，方才他们差点就在我身上得手了。」
+
+===Original===
+She was about to make some reply when a fearful shriek broke from the lips of the Lotharian.
+
+“The end is coming!” he cried. “The end is coming! The floor! The floor! Oh, Komal, be merciful!”
+
+Thuvia and Carthoris did not need to look at the floor to be aware of the strange movement that was taking place.
+
+Slowly the marble flagging was sinking in all directions toward the centre. At first the movement, being gradual, was scarce noticeable; but presently the angle of the floor became such that one might stand easily only by bending one knee considerably.
+
+===Chinese===
+她正要答话，洛萨人嘴里迸出一声骇人的尖叫。
+
+「末日来了！」他喊道，「末日来了！地板！地板！哦，科马尔，发发慈悲吧！」
+
+图维亚和卡托里斯不必看地板，也已察觉那正在发生的奇异变动。
+
+云石地面正从四面向中央缓缓下沉。起初变动渐进，几乎察觉不出；可不久地面的倾角便大到了这地步：不深深屈下一膝，人便站不稳当。
+
+===Original===
+Jav was shrieking still, and clawing at the royal couch that had already commenced to slide toward the centre of the room, where both Thuvia and Carthoris suddenly noted a small orifice which grew in diameter as the floor assumed more closely a funnel-like contour.
+
+Now it became more and more difficult to cling to the dizzy inclination of the smooth and polished marble.
+
+Carthoris tried to support Thuvia, but himself commenced to slide and slip toward the ever-enlarging aperture.
+
+Better to cling to the smooth stone he kicked off his sandals of zitidar hide and with his bare feet braced himself against the sickening tilt, at the same time throwing his arms supportively about the girl.
+
+===Chinese===
+贾夫还在尖叫，死死抓着那张已开始朝屋子中央滑动的御榻；在房间中央，图维亚和卡托里斯蓦然注意到一个小孔，随着地面越来越像漏斗，那孔口也越张越大。
+
+此刻，要在光滑如镜、令人目眩的云石斜面上站住，越来越难了。
+
+卡托里斯想撑住图维亚，自己却也开始朝那个越张越大的孔口滑去。
+
+为了在光滑的石面上抓得更牢，他蹬脱了齐塔达尔（zitidar，火星重载巨兽）皮凉鞋，赤着脚顶住那令人晕呕的倾斜，同时张开手臂护住姑娘。
+
+===Original===
+In her terror her own hands clasped about the man’s neck. Her cheek was close to his. Death, unseen and of unknown form, seemed close upon them, and because unseen and unknowable infinitely more terrifying.
+
+“Courage, my princess,” he whispered.
+
+She looked up into his face to see smiling lips above hers and brave eyes, untouched by terror, drinking deeply of her own.
+
+Then the floor sagged and tilted more swiftly. There was a sudden slipping rush as they were precipitated toward the aperture.
+
+Jav’s screams rose weird and horrible in their ears, and then the three found themselves piled upon the royal couch of Tario, which had stuck within the aperture at the base of the marble funnel.
+
+For a moment they breathed more freely, but presently they discovered that the aperture was continuing to enlarge. The couch slipped downward. Jav shrieked again. There was a sickening sensation as they felt all let go beneath them, as they fell through darkness to an unknown death.
+
+===Chinese===
+惊恐中，她双手搂住了男人的脖颈。她的脸颊贴着他的。死亡，无形无状，似乎已逼在眉睫；正因它看不见、不可知，便愈发恐怖万分。
+
+「别怕，我的公主。」他低声道。
+
+她仰起脸望他，看见头顶上方含笑的双唇，和一双全无惧色的勇敢眼睛，深深饮着她的目光。
+
+接着，地面塌陷、倾斜得更快了。骤然一阵下滑的疾冲，他们被抛向孔口。
+
+贾夫的尖叫在耳边升起，诡异可怖；随即，三人发现已叠作一堆，摔在塔里奥的御榻上——御榻卡在了云石漏斗底端的孔口里。
+
+有一瞬，他们呼吸略畅；可不久便发现，孔口还在继续扩大。御榻向下滑去。贾夫又尖叫起来。只觉脚下一空，一阵晕眩，他们坠入黑暗，坠向未知的死亡。
+
+## IX The Battle in the Plain / IX 平原之战
+
+===Original===
+The distance from the bottom of the funnel to the floor of the chamber beneath it could not have been great, for all three of the victims of Tario’s wrath alighted unscathed.
+
+Carthoris, still clasping Thuvia tightly to his breast, came to the ground catlike, upon his feet, breaking the shock for the girl. Scarce had his feet touched the rough stone flagging of this new chamber than his sword flashed out ready for instant use. But though the room was lighted, there was no sign of enemy about.
+
+Carthoris looked toward Jav. The man was pasty white with fear.
+
+“What is to be our fate?” asked the Heliumite. “Tell me, man! Shake off your terror long enough to tell me, so I may be prepared to sell my life and that of the Princess of Ptarth as dearly as possible.”
+
+===Chinese===
+从漏斗底到下面石室地面的距离想必不算远，因为塔里奥盛怒之下的这三个牺牲者落地时全都毫发无伤。
+
+卡托里斯仍把图维亚紧紧搂在胸前，猫一般双脚着地，替姑娘卸去了坠地的冲力。双脚刚一触到这间新石室粗糙的石板地面，他的剑便已出鞘，随时可用。不过，屋里虽有照明，四周却不见敌人的踪影。
+
+卡托里斯望向贾夫。那人吓得脸色惨白。
+
+「我们会落个什么下场？」赫利乌姆人问，「告诉我，你这个人！暂且抖掉你的恐惧告诉我，我也好准备着，把我的命和普塔斯公主的命卖个尽可能高的价钱。」
+
+===Original===
+“Komal!” whispered Jav. “We are to be devoured by Komal!”
+
+“Your deity?” asked Carthoris.
+
+The Lotharian nodded his head. Then he pointed toward a low doorway at one end of the chamber.
+
+“From thence will he come upon us. Lay aside your puny sword, fool. It will but enrage him the more and make our sufferings the worse.”
+
+Carthoris smiled, gripping his long-sword the more firmly.
+
+===Chinese===
+「科马尔！」贾夫耳语般地说，「我们要被科马尔吃掉了！」
+
+「你们的神？」卡托里斯问。
+
+洛萨人点了点头，随即指向石室一端一道低矮的门洞。
+
+「他就会从那儿扑到我们身上。放下你那柄可怜的剑吧，傻瓜。那只会更加激怒他，让我们受更多的罪。」
+
+卡托里斯微微一笑，把长剑握得更紧了。
+
+===Original===
+Presently Jav gave a horrified moan, at the same time pointing toward the door.
+
+“He has come,” he whimpered.
+
+Carthoris and Thuvia looked in the direction the Lotharian had indicated, expecting to see some strange and fearful creature in human form; but to their astonishment they saw the broad head and great-maned shoulders of a huge banth, the largest that either ever had seen.
+
+Slowly and with dignity the mighty beast advanced into the room. Jav had fallen to the floor, and was wriggling his body in the same servile manner that he had adopted toward Tario. He spoke to the fierce beast as he would have spoken to a human being, pleading with it for mercy.
+
+===Chinese===
+不多时，贾夫发出一声惊恐的呻吟，同时指向那道门。
+
+「他来了。」他呜咽道。
+
+卡托里斯和图维亚朝洛萨人指的方向望去，满心以为会看见某种人形的古怪可怖之物；谁知令他们愕然的是，映入眼帘的却是一颗宽阔的头颅和披着浓鬃的双肩——一头巨大的班斯，两人生平所见最大的一头。
+
+巨兽威严而缓慢地踱进屋来。贾夫早已瘫倒在地，扭动着身子，一副他在塔里奥面前用惯了的奴态。他对着猛兽说话，就像对一个人说话似的，哀求它开恩。
+
+===Original===
+Carthoris stepped between Thuvia and the banth, his sword ready to contest the beast’s victory over them. Thuvia turned toward Jav.
+
+“Is this Komal, your god?” she asked.
+
+Jav nodded affirmatively. The girl smiled, and then, brushing past Carthoris, she stepped swiftly toward the growling carnivore.
+
+In low, firm tones she spoke to it as she had spoken to the banths of the Golden Cliffs and the scavengers before the walls of Lothar.
+
+The beast ceased its growling. With lowered head and catlike purr, it came slinking to the girl’s feet. Thuvia turned toward Carthoris.
+
+===Chinese===
+卡托里斯跨到图维亚与班斯之间，握剑准备阻挡巨兽得逞。图维亚转向贾夫。
+
+「这就是科马尔，你们的神？」她问。
+
+贾夫肯定地点了点头。姑娘微微一笑，随即擦过卡托里斯身侧，快步走向那头低吼的食肉兽。
+
+她用低沉而坚定的语调对它说话，一如当初对金崖的群班斯、对洛萨城墙外的食腐兽说话那样。
+
+吼声停了。巨兽垂下头，发出猫一般的呼噜声，溜到姑娘脚边。图维亚转向卡托里斯。
+
+===Original===
+“It is but a banth,” she said. “We have nothing to fear from it.”
+
+Carthoris smiled.
+
+“I did not fear it,” he replied, “for I, too, believed it to be only a banth, and I have my long-sword.”
+
+Jav sat up and gazed at the spectacle before him—the slender girl weaving her fingers in the tawny mane of the huge creature that he had thought divine, while Komal rubbed his hideous snout against her side.
+
+“So this is your god!” laughed Thuvia.
+
+===Chinese===
+「它不过是一头班斯，」她说，「我们没什么可怕的。」
+
+卡托里斯笑了。
+
+「我并不怕它，」他答道，「因为我也认定它只是一头班斯，何况我还有我的长剑。」
+
+贾夫坐起身，呆望着眼前的一幕——苗条的姑娘把手指插进那头他原奉为神明的巨兽的黄褐色鬃毛里，而科马尔正拿它那张丑陋的长嘴蹭着她的腰侧。
+
+「原来这就是你们的神！」图维亚笑道。
+
+===Original===
+Jav looked bewildered. He scarce knew whether he dare chance offending Komal or not, for so strong is the power of superstition that even though we know that we have been reverencing a sham, yet still we hesitate to admit the validity of our newfound convictions.
+
+“Yes,” he said, “this is Komal. For ages the enemies of Tario have been hurled to this pit to fill his maw, for Komal must be fed.”
+
+“Is there any way out of this chamber to the avenues of the city?” asked Carthoris.
+
+Jav shrugged.
+
+“I do not know,” he replied. “Never have I been here before, nor ever have I cared to do so.”
+
+===Chinese===
+贾夫一脸茫然。他简直不知自己敢不敢冒险冒犯科马尔——迷信的力量就是这般强大：哪怕明知我们一直膜拜的不过是个赝品，我们仍旧迟迟不肯承认新觉悟的正当。
+
+「是的，」他说，「这就是科马尔。千百年来，塔里奥的仇敌都被扔进这个深坑，填它的胃口，因为科马尔总得喂饱。」
+
+「这间石室有没有路通到城里的街上？」卡托里斯问。
+
+贾夫耸了耸肩。
+
+「我不知道，」他答道，「我从前从没来过这儿，也从来不想来。」
+
+===Original===
+“Come,” suggested Thuvia, “let us explore. There must be a way out.”
+
+Together the three approached the doorway through which Komal had entered the apartment that was to have witnessed their deaths. Beyond was a low-roofed lair, with a small door at the far end.
+
+This, to their delight, opened to the lifting of an ordinary latch, letting them into a circular arena, surrounded by tiers of seats.
+
+“Here is where Komal is fed in public,” explained Jav. “Had Tario dared it would have been here that our fates had been sealed; but he feared too much thy keen blade, red man, and so he hurled us all downward to the pit. I did not know how closely connected were the two chambers. Now we may easily reach the avenues and the city gates. Only the bowmen may dispute the right of way, and, knowing their secret, I doubt that they have power to harm us.”
+
+===Chinese===
+「来吧，」图维亚提议道，「咱们探一探路。总归会有出路的。」
+
+三人一同走向科马尔进来的那道门洞——那房间本是留给他们送命用的。门那边是一处低顶的兽穴，尽头有一扇小门。
+
+令他们欣喜的是，这扇门一提普通的门闩就开了，把众人带进一座圆形竞技场，四周是一层层看台。
+
+「这就是当众喂科马尔的地方，」贾夫解释道，「塔里奥若有胆子，本该在这儿了结我们的命运；可他太怕你那柄快剑了，红人，这才把我们全都扔进了深坑。我原先不知道这两间屋子竟这样相通。现在我们可以轻易走到街上、走到城门口了。或许只有弓手会出来拦路，但既然知道了他们的秘密，我怀疑他们根本伤不了我们。」
+
+===Original===
+Another door led to a flight of steps that rose from the arena level upward through the seats to an exit at the back of the hall. Beyond this was a straight, broad corridor, running directly through the palace to the gardens at the side.
+
+No one appeared to question them as they advanced, mighty Komal pacing by the girl’s side.
+
+“Where are the people of the palace—the jeddak’s retinue?” asked Carthoris. “Even in the city streets as we came through I scarce saw sign of a human being, yet all about are evidences of a mighty population.”
+
+Jav sighed.
+
+“Poor Lothar,” he said. “It is indeed a city of ghosts. There are scarce a thousand of us left, who once were numbered in the millions. Our great city is peopled by the creatures of our own imaginings. For our own needs we do not take the trouble to materialize these peoples of our brain, yet they are apparent to us.
+
+===Chinese===
+另一扇门通向一道阶梯，从竞技场地面层层穿过看台，直上大厅后部的出口。出了出口是一条笔直宽阔的走廊，径直穿过宫殿，通到侧面的花园。
+
+一路无人出来盘问，威武的科马尔踱在姑娘身旁。
+
+「宫里的人呢——杰达克的随从呢？」卡托里斯问，「就连方才穿过的城内街道上，我也几乎看不到一个人影，可四周处处是一大族人口的痕迹。」
+
+贾夫叹了口气。
+
+「可怜的洛萨，」他说，「这实在是一座幽灵之城。我们剩下的人已不足千数，而当年我们是以百万计的。我们的偌大城市，如今住满了我们自己想象出来的造物。为着自身的需要，我们并不费神把这些脑中的人形实体化，可他们在我们眼里仍历历在目。
+
+===Original===
+“Even now I see great throngs lining the avenue, hastening to and fro in the round of their duties. I see women and children laughing on the balconies—these we are forbidden to materialize; but yet I see them—they are here. … But why not?” he mused. “No longer need I fear Tario—he has done his worst, and failed. Why not indeed?
+
+“Stay, friends,” he continued. “Would you see Lothar in all her glory?”
+
+Carthoris and Thuvia nodded their assent, more out of courtesy than because they fully grasped the import of his mutterings.
+
+Jav gazed at them penetratingly for an instant, then, with a wave of his hand, cried: “Look!”
+
+===Chinese===
+「就在此刻，我还看见大群大群的人排满大道，为各自的差事奔来奔去。我看见阳台上的女人和孩子在欢笑——这些我们是不得实体化的；可我仍看见他们——他们就在这里。……可为什么不呢？」他喃喃自语，「我再也不必怕塔里奥了——他最狠的招数已经使尽，且已失败。为什么不能呢？
+
+「且慢，朋友们，」他接着说，「你们可愿看看洛萨全盛时的荣光？」
+
+卡托里斯和图维亚点头应允，多半是出于客气，并未全然领会他呢喃的深意。
+
+贾夫目光灼灼地盯了他们一瞬，随即一挥手，喊道：「看！」
+
+===Original===
+The sight that met them was awe-inspiring. Where before there had been naught but deserted pavements and scarlet swards, yawning windows and tenantless doors, now swarmed a countless multitude of happy, laughing people.
+
+“It is the past,” said Jav in a low voice. “They do not see us—they but live the old dead past of ancient Lothar—the dead and crumbled Lothar of antiquity, which stood upon the shore of Throxus, mightiest of the five oceans.
+
+“See those fine, upstanding men swinging along the broad avenue? See the young girls and the women smile upon them? See the men greet them with love and respect? Those be seafarers coming up from their ships which lie at the quays at the city’s edge.
+
+===Chinese===
+眼前的景象摄人心魄。方才还是空寂的街面与猩红草坪、洞开的窗户与无人的门户，此刻竟涌动着无数欢声笑语的人群。
+
+「这是往昔，」贾夫低声道，「他们看不见我们——他们只是活在古洛萨那早已死灭的过去里——那是上古死寂倾颓的洛萨，屹立在思罗克苏斯（Throxus）——五大洋中最雄伟的大洋——的岸边。
+
+「看见那些气宇轩昂、阔步走在大道上的男子了吗？看见年轻姑娘和妇人们朝他们微笑了吗？看见人们满怀爱意与敬意迎接他们了吗？那是远洋水手们，正从泊在城边码头的船上登岸而来。
+
+===Original===
+“Brave men, they—ah, but the glory of Lothar has faded! See their weapons. They alone bore arms, for they crossed the five seas to strange places where dangers were. With their passing passed the martial spirit of the Lotharians, leaving, as the ages rolled by, a race of spineless cowards.
+
+“We hated war, and so we trained not our youth in warlike ways. Thus followed our undoing, for when the seas dried and the green hordes encroached upon us we could do naught but flee. But we remembered the seafaring bowmen of the days of our glory—it is the memory of these which we hurl upon our enemies.”
+
+===Chinese===
+「他们是勇士——啊，可洛萨的荣光早已褪色！看他们的兵器。唯他们佩着武装，因为他们要横渡五大洋，去往险象环生的陌生之地。随着他们的消逝，洛萨人的尚武精神也消逝了，岁月流转，留下的只是一族没骨头的懦夫。
+
+「我们厌恶战争，因而从不以武事教练我们的青年。败亡便由此而来：海洋干涸、绿人部族步步进逼之时，我们除逃命之外一无所能。但我们记得全盛年代那些远洋弓手——我们掷向敌人的，正是对他们的记忆。」
+
+===Original===
+As Jav ceased speaking, the picture faded, and once more, the three took up their way toward the distant gates, along deserted avenues.
+
+Twice they sighted Lotharians of flesh and blood. At sight of them and the huge banth which they must have recognized as Komal, the citizens turned and fled.
+
+“They will carry word of our flight to Tario,” cried Jav, “and soon he will send his bowmen after us. Let us hope that our theory is correct, and that their shafts are powerless against minds cognizant of their unreality. Otherwise we are doomed.
+
+“Explain, red man, to the woman the truths that I have explained to you, that she may meet the arrows with a stronger counter-suggestion of immunity.”
+
+===Chinese===
+贾夫话音落下，景象随之消隐。三人重新上路，沿着空寂的街道走向远处的城门。
+
+途中他们两次遇见血肉之躯的洛萨人。那些市民一见他们，又一见那头他们必认得出是科马尔的巨大班斯，转身便逃。
+
+「他们会把我们出逃的消息报给塔里奥，」贾夫叫道，「他很快就会派弓手追来。但愿我们的理论没错——他们的箭矢伤不了识破其虚幻的心智。否则我们就完了。
+
+「红人，把我对你讲过的道理讲给这位女子听，好让她带着更强的免疫暗示去面对箭矢。」
+
+===Original===
+Carthoris did as Jav bid him; but they came to the great gates without sign of pursuit developing. Here Jav set in motion the mechanism that rolled the huge, wheel-like gate aside, and a moment later the three, accompanied by the banth, stepped out into the plain before Lothar.
+
+Scarce had they covered a hundred yards when the sound of many men shouting arose behind them. As they turned they saw a company of bowmen debouching upon the plain from the gate through which they had but just passed.
+
+Upon the wall above the gate were a number of Lotharians, among whom Jav recognized Tario. The jeddak stood glaring at them, evidently concentrating all the forces of his trained mind upon them. That he was making a supreme effort to render his imaginary creatures deadly was apparent.
+
+===Chinese===
+卡托里斯依言照办；三人一路走到大城门，也不见追兵的影子。贾夫在这里开动了机关，那扇巨大的轮状城门向旁滚开，片刻之后，三人带着那头班斯，踏上了洛萨城前的平原。
+
+他们走出不过一百码，身后忽然响起众人的呐喊。回头望去，只见一队弓手正从他们方才通过的那道城门涌上平原。
+
+城门上方的城墙上站着一些洛萨人，贾夫认出了其中的塔里奥。杰达克死死瞪着他们，显然正把受过训练的心智之力尽数灌注在他们身上。他显然正在作殊死一搏，要使自己想象的造物变得致命。
+
+===Original===
+Jav turned white, and commenced to tremble. At the crucial moment he appeared to lose the courage of his conviction. The great banth turned back toward the advancing bowmen and growled. Carthoris placed himself between Thuvia and the enemy and, facing them, awaited the outcome of their charge.
+
+Suddenly an inspiration came to Carthoris.
+
+“Hurl your own bowmen against Tario’s!” he cried to Jav. “Let us see a materialized battle between two mentalities.”
+
+The suggestion seemed to hearten the Lotharian, and in another moment the three stood behind solid ranks of huge bowmen who hurled taunts and menaces at the advancing company emerging from the walled city.
+
+===Chinese===
+贾夫脸色发白，抖了起来。到了这紧要关头，他似乎丢掉了信念给予他的勇气。巨大的班斯回身朝着逼近的弓手低吼。卡托里斯挡在图维亚与敌人之间，面对他们，静候冲锋的结果。
+
+灵光一闪，卡托里斯有了主意。
+
+「用你的弓手去迎击塔里奥的弓手！」他向贾夫喊道，「让咱们看看两股心智之间实体化的大战！」
+
+这提议似乎给洛萨人壮了胆。转瞬间，三人身后已立起一排排结实的巨汉弓手，朝着从城里涌出的那队人马叫骂威吓。
+
+===Original===
+Jav was a new man the moment his battalions stood between him and Tario. One could almost have sworn the man believed these creatures of his strange hypnotic power to be real flesh and blood.
+
+With hoarse battle cries they charged the bowmen of Tario. Barbed shafts flew thick and fast. Men fell, and the ground was red with gore.
+
+Carthoris and Thuvia had difficulty in reconciling the reality of it all with their knowledge of the truth. They saw utan after utan march from the gate in perfect step to reinforce the outnumbered company which Tario had first sent forth to arrest them.
+
+They saw Jav’s forces grow correspondingly until all about them rolled a sea of fighting, cursing warriors, and the dead lay in heaps about the field.
+
+===Chinese===
+自己的营队一挡在他与塔里奥之间，贾夫顿时像换了个人。几乎可以起誓说，这人当真相信他这催眠异术造出的造物是血肉之躯。
+
+呐喊着嘶哑的战号，他们冲向塔里奥的弓手。带倒钩的箭矢又急又密地飞掠。人中箭倒下，地面被血染红。
+
+卡托里斯和图维亚很难把眼前这一切的「真实」同他们知道的真相调和起来。他们看见一队又一队乌坦（utan，连队）步伐齐整地开出城门，去增援塔里奥最先派出来捉拿他们的那支寡不敌众的队伍。
+
+他们也看见贾夫的兵力相应膨胀，直到四周翻滚着一片厮杀叫骂的战士之海，死尸在战场上堆积成丘。
+
+===Original===
+Jav and Tario seemed to have forgotten all else beside the struggling bowmen that surged to and fro, filling the broad field between the forest and the city.
+
+The wood loomed close behind Thuvia and Carthoris. The latter cast a glance toward Jav.
+
+“Come!” he whispered to the girl. “Let them fight out their empty battle—neither, evidently, has power to harm the other. They are like two controversialists hurling words at one another. While they are engaged we may as well be devoting our energies to an attempt to find the passage through the cliffs to the plain beyond.”
+
+As he spoke, Jav, turning from the battle for an instant, caught his words. He saw the girl move to accompany the Heliumite. A cunning look leaped to the Lotharian’s eyes.
+
+===Chinese===
+贾夫和塔里奥似乎忘掉了其他一切，只剩下那些来回冲杀的弓手，填满了森林与城池之间的宽阔战场。
+
+树林在图维亚和卡托里斯身后近处隐现。后者朝贾夫瞥了一眼。
+
+「走！」他低声对姑娘说，「让他们打完这场空战吧——显然，谁也伤不了谁。他们就像两个互扔言辞的论战者。趁他们缠斗，我们不如把力气花在找一条穿过峭壁、通往外面平原的通道上。」
+
+说话间，贾夫从战局上回过头来一瞬，听见了他的话。他看见姑娘举步要随赫利乌姆人同行。一丝狡诈之色跃入洛萨人的眼里。
+
+===Original===
+The thing that lay beyond that look had been deep in his heart since first he had laid eyes upon Thuvia of Ptarth. He had not recognized it, however, until now that she seemed about to pass out of his existence.
+
+He centred his mind upon the Heliumite and the girl for an instant.
+
+Carthoris saw Thuvia of Ptarth step forward with outstretched hand. He was surprised at this sudden softening toward him, and it was with a full heart that he let his fingers close upon hers, as together they turned away from forgotten Lothar, into the woods, and bent their steps toward the distant mountains.
+
+As the Lotharian had turned toward them, Thuvia had been surprised to hear Carthoris suddenly voice a new plan.
+
+===Chinese===
+那眼神背后的东西，自他第一眼见到普塔斯的图维亚起便深埋心底。只是直到此刻，眼看她就要从他的生命里消失，他才认出那是什么。
+
+他把心智在那赫利乌姆人和姑娘身上集中了一瞬。
+
+卡托里斯看见普塔斯的图维亚伸着手走上前来。她对他态度的骤然软化令他惊讶；他满心欢喜地让手指握住她的手，两人一同背别了被抛在脑后的洛萨，走进树林，朝远处的群山进发。
+
+而在洛萨人朝他们转过身来的那一刻，图维亚却惊愕地听见卡托里斯突然说出了一个新计划。
+
+===Original===
+“Remain here with Jav,” she had heard him say, “while I go to search for the passage through the cliffs.”
+
+She had dropped back in surprise and disappointment, for she knew that there was no reason why she should not have accompanied him. Certainly she should have been safer with him than left here alone with the Lotharian.
+
+And Jav watched the two and smiled his cunning smile.
+
+When Carthoris had disappeared within the wood, Thuvia seated herself apathetically upon the scarlet sward to watch the seemingly interminable struggles of the bowmen.
+
+===Chinese===
+「你留在这儿陪贾夫，」她听见他说，「我去找穿过峭壁的通道。」
+
+她又惊又失望，落在了后面，因为她知道没有任何理由不让她同去。同他在一起，总比独自留在这儿陪一个洛萨人安全得多。
+
+而贾夫望着这两人，露出他狡黠的笑。
+
+卡托里斯消失在林中之后，图维亚心灰意懒地坐到猩红草坪上，看着弓手们那场仿佛没完没了的缠斗。
+
+===Original===
+The long afternoon dragged its weary way toward darkness, and still the imaginary legions charged and retreated. The sun was about to set when Tario commenced to withdraw his troops slowly toward the city.
+
+His plan for cessation of hostilities through the night evidently met with Jav’s entire approval, for he caused his forces to form themselves in orderly utans and march just within the edge of the wood, where they were soon busily engaged in preparing their evening meal, and spreading down their sleeping silks and furs for the night.
+
+Thuvia could scarce repress a smile as she noted the scrupulous care with which Jav’s imaginary men attended to each tiny detail of deportment as truly as if they had been real flesh and blood.
+
+Sentries were posted between the camp and the city. Officers clanked hither and thither issuing commands and seeing to it that they were properly carried out.
+
+===Chinese===
+漫长的下午拖着疲惫的步子走向昏暗，想象中的军团仍在冲锋、退却。太阳将落时，塔里奥开始缓缓把部队撤向城里。
+
+他这夜间休战的安排显然深得贾夫赞同，因为贾夫让自己的队伍编成整齐的乌坦，开到林缘内侧，随即忙着做晚饭、铺开过夜的丝绸与毛皮来。
+
+图维亚留意到，贾夫那些想象出来的兵对每一个细微的举止都一丝不苟，俨然真的血肉之躯，她几乎忍不住要笑出来。
+
+营地与城池之间布下了哨兵。军官们甲具铿锵地来来去去，发号施令，还要盯着一一落实。
+
+===Original===
+Thuvia turned toward Jav.
+
+“Why is it,” she asked, “that you observe such careful nicety in the regulation of your creatures when Tario knows quite as well as you that they are but figments of your brain? Why not permit them simply to dissolve into thin air until you again require their futile service?”
+
+“You do not understand them,” replied Jav. “While they exist they are real. I do but call them into being now, and in a way direct their general actions. But thereafter, until I dissolve them, they are as actual as you or I. Their officers command them, under my guidance. I am the general—that is all. And the psychological effect upon the enemy is far greater than were I to treat them merely as substanceless vagaries.
+
+===Chinese===
+图维亚转向贾夫。
+
+「这却是为什么？」她问，「你约束你的造物时这般讲究细法，可塔里奥同你一样清楚，他们不过是你脑中的幻影。何必不干脆让他们消散于无形，等你再要用他们时——反正也是白忙——再说？」
+
+「你不了解他们，」贾夫答道，「他们既已存在，便是真实的。我不过在此刻唤他们成形，并在某种程度上统摄他们的大致行动。但此后，直到我把他们消散之前，他们同你我一样实在。他们的军官在我的指引下指挥他们。我是统帅——仅此而已。而这对敌人的心理震慑，远比我仅把他们当作无实的空想来得大。
+
+===Original===
+“Then, too,” continued the Lotharian, “there is always the hope, which with us is little short of belief, that some day these materializations will merge into the real—that they will remain, some of them, after we have dissolved their fellows, and that thus we shall have discovered a means for perpetuating our dying race.
+
+“Some there are who claim already to have accomplished the thing. It is generally supposed that the etherealists have quite a few among their number who are permanent materializations. It is even said that such is Tario, but that cannot be, for he existed before we had discovered the full possibilities of suggestion.
+
+===Chinese===
+「再者，」洛萨人接着说，「我们心里总怀着一份希望——在我们这里，那希望几乎便是信念——有朝一日，这些实体化的造物会融为真实；待我们消散他们的同伴之后，其中一些会留存下来；如此，我们便找到了让我族免于绝灭的法子。
+
+「有人声称已做到了这一点。人们普遍认为，唯心派中有不少成员便是永固的实体化造物。甚至有人说塔里奥即是如此，但这不可能，因为早在我们发现暗示的全部潜能之前，他就已经存在了。
+
+===Original===
+“There are others among us who insist that none of us is real. That we could not have existed all these ages without material food and water had we ourselves been material. Although I am a realist, I rather incline toward this belief myself.
+
+“It seems well and sensibly based upon the belief that our ancient forbears developed before their extinction such wondrous mentalities that some of the stronger minds among them lived after the death of their bodies—that we are but the deathless minds of individuals long dead.
+
+“It would appear possible, and yet in so far as I am concerned I have all the attributes of corporeal existence. I eat, I sleep”—he paused, casting a meaning look upon the girl—“I love!”
+
+===Chinese===
+「我们中另有一些人则坚称，我们之中没有一个是真的。他们说，我们若真是血肉之躯，离了实在的饮食，绝不可能存续这千万年。我虽是唯实派，自己倒颇倾向于这种看法。
+
+「这看法似乎有根有据、合情合理：我们的远祖在灭绝之前发展出了那般神妙的心智，其中一些强大的心智在肉体死后依然存活——我们不过是早已死去之人那不灭的心识罢了。
+
+「这似乎都说得通；可就我自己而论，我具备血肉存在的一切特征。我吃，我睡」——他顿了顿，意味深长地看了姑娘一眼——「我爱！」
+
+===Original===
+Thuvia could not mistake the palpable meaning of his words and expression. She turned away with a little shrug of disgust that was not lost upon the Lotharian.
+
+He came close to her and seized her arm.
+
+“Why not Jav?” he cried. “Who more honourable than the second of the world’s most ancient race? Your Heliumite? He has gone. He has deserted you to your fate to save himself. Come, be Jav’s!”
+
+Thuvia of Ptarth rose to her full height, her lifted shoulder turned toward the man, her haughty chin upraised, a scornful twist to her lips.
+
+“You lie!” she said quietly, “the Heliumite knows less of disloyalty than he knows of fear, and of fear he is as ignorant as the unhatched young.”
+
+“Then where is he?” taunted the Lotharian. “I tell you he has fled the valley. He has left you to your fate. But Jav will see that it is a pleasant one. Tomorrow we shall return into Lothar at the head of my victorious army, and I shall be jeddak and you shall be my consort. Come!” And he attempted to crush her to his breast.
+
+The girl struggled to free herself, striking at the man with her metal armlets. Yet still he drew her toward him, until both were suddenly startled by a hideous growl that rumbled from the dark wood close behind them.
+
+===Chinese===
+他的话和神情的露骨用意，图维亚不会弄错。她厌恶地微微一耸肩，转过身去——洛萨人把这一耸肩看在了眼里。
+
+他逼近她，一把抓住她的手臂。
+
+「为什么不能是贾夫？」他叫道，「世上最古老之族的第二人，还有谁比他更尊贵？你的赫利乌姆人呢？他走了。他为保全自己，丢下你听天由命。来吧，做贾夫的人！」
+
+普塔斯的图维亚亭亭立起，一侧肩膀抬向那人，傲慢的下巴高高扬起，唇边挂着一丝讥诮。
+
+「你撒谎！」她静静地说，「背弃二字，那赫利乌姆人懂得比恐惧还少；而说到恐惧，他同未破壳的雏儿一样一无所知。」
+
+「那他人在哪儿？」洛萨人讥讽道，「告诉你，他已经逃出山谷了。他丢下你任凭命运摆布。不过贾夫会给你安排一个好命运。明天，我们将率领我的得胜之师重返洛萨，我将做杰达克，你做我的后妃。来吧！」说着他便要把她强搂进怀里。
+
+姑娘挣扎脱身，用金属臂环连连击打那人。可他仍把她往怀里拽，直到一声狰狞的低吼忽然从两人身后紧邻的黑暗树林里滚滚传来，才把两人都惊住了。
+
+## X Kar Komak, the Bowman / X 弓手卡·科马克
+
+===Original===
+As Carthoris moved through the forest toward the distant cliffs with Thuvia’s hand still tight pressed in his, he wondered a little at the girl’s continued silence, yet the contact of her cool palm against his was so pleasant that he feared to break the spell of her newfound reliance in him by speaking.
+
+Onward through the dim wood they passed until the shadows of the quick coming Martian night commenced to close down upon them. Then it was that Carthoris turned to speak to the girl at his side.
+
+They must plan together for the future. It was his idea to pass through the cliffs at once if they could locate the passage, and he was quite positive that they were now close to it; but he wanted her assent to the proposition.
+
+As his eyes rested upon her, he was struck by her strangely ethereal appearance. She seemed suddenly to have dissolved into the tenuous substance of a dream, and as he continued to gaze upon her, she faded slowly from his sight.
+
+===Chinese===
+卡托里斯穿过森林，朝远处的峭壁走去，图维亚的手仍紧紧攥在他手里。姑娘一路沉默不语，他略感纳闷，可她那微凉的手心贴着他的手掌，感觉如此美好，他生怕一开口说话，便破了这份她新生的信赖的魔咒。
+
+两人在幽暗的林中一路前行，直到疾速降临的火星之夜的暗影开始向他们合拢。这时，卡托里斯才转身，想对身边的姑娘说话。
+
+他们得一起商量往后的打算。他的主意是：若能找到那条通道，就立刻穿出峭壁。他确信他们此刻已离通道不远；但这桩提议，他要征得她的首肯。
+
+可当他的目光落在她身上时，她那缥缈得出奇的样子令他一怔。她仿佛倏然化作了梦幻的稀薄质料，他再凝神望去，她已缓缓从他的视野里淡去了。
+
+===Original===
+For an instant he was dumbfounded, and then the whole truth flashed suddenly upon him. Jav had caused him to believe that Thuvia was accompanying him through the wood while, as a matter of fact, he had detained the girl for himself!
+
+Carthoris was horrified. He cursed himself for his stupidity, and yet he knew that the fiendish power which the Lotharian had invoked to confuse him might have deceived any.
+
+Scarce had he realized the truth than he had started to retrace his steps toward Lothar, but now he moved at a trot, the Earthly thews that he had inherited from his father carrying him swiftly over the soft carpet of fallen leaves and rank grass.
+
+*Thuria*’s brilliant light flooded the plain before the walled city of Lothar as Carthoris broke from the wood opposite the great gate that had given the fugitives egress from the city earlier in the day.
+
+===Chinese===
+他一时呆若木鸡，随即整个真相电光般照亮了他。贾夫让他相信陪他穿林的是图维亚，实际上，那家伙把姑娘强留下，是为了他自己！
+
+卡托里斯惊骇万分。他咒骂自己的愚蠢，但他也知道，那洛萨人唤来迷惑他的邪恶魔力，换了谁都可能上当。
+
+一明白真相，他便掉头折返洛萨，而此刻他已放开小跑，从父亲那里承袭的地球人筋骨，载着他飞快掠过落叶与茂草织就的柔软地毯。
+
+卡托里斯冲出树林时，图里亚的清辉正泼满洛萨城垣前的平原。他现身之处，正对着那座大门——当天早些时候，逃亡者们正是从那里出了城。
+
+===Original===
+At first he saw no indication that there was another than himself anywhere about. The plain was deserted. No myriad bowmen camped now beneath the overhanging verdure of the giant trees. No gory heaps of tortured dead defaced the beauty of the scarlet sward. All was silence. All was peace.
+
+The Heliumite, scarce pausing at the forest’s verge, pushed on across the plain toward the city, when presently he descried a huddled form in the grass at his feet.
+
+It was the body of a man, lying prone. Carthoris turned the figure over upon its back. It was Jav, but torn and mangled almost beyond recognition.
+
+The prince bent low to note if any spark of life remained, and as he did so the lids raised and dull, suffering eyes looked up into his.
+
+===Chinese===
+起初，他看不出周围除自己之外还有任何人迹。平原空空荡荡。巨树低垂的浓荫下，再没有万千弓手扎营。再没有血肉模糊、横遭荼毒的尸堆玷污猩红草坪的美。万籁俱寂，一派升平。
+
+赫利乌姆人在林边几乎未作停留，便直穿平原向城而去。走着走着，他忽见脚边草丛里蜷着一团东西。
+
+那是一具男人的尸身，俯卧着。卡托里斯把那身影翻过来仰面朝天。是贾夫，只是被撕咬得血肉模糊，几乎认不出来了。
+
+王子俯下身，探看是否还有一息尚存。就在这时，那双眼睑抬了起来，一双饱含痛苦、黯淡无光的眼睛仰望着他。
+
+===Original===
+“The Princess of Ptarth!” cried Carthoris. “Where is she? Answer me, man, or I complete the work that another has so well begun.”
+
+“Komal,” muttered Jav. “He sprang upon me ﻿… and would have devoured me but for the girl. Then they went away together into the wood﻿—the girl and the great banth ﻿… her fingers twined in his tawny mane.”
+
+“Which way went they?” asked Carthoris.
+
+“There,” replied Jav faintly, “toward the passage through the cliffs.”
+
+The Prince of Helium waited to hear no more, but springing to his feet, raced back again into the forest.
+
+===Chinese===
+「普塔斯公主！」卡托里斯喊道，「她在哪儿？回答我，你这家伙，不然我就替人把你开了个好头的工作收个尾。」
+
+「科马尔，」贾夫喃喃道，「它扑到我身上……若不是那姑娘，早把我吞了。后来他们一起进了树林——姑娘和那头大班斯……她的手指还缠在它黄褐色的鬃毛里。」
+
+「他们往哪边去了？」卡托里斯问。
+
+「那边，」贾夫有气无力地答道，「往穿崖的通道去了。」
+
+赫利乌姆王子再不等多听一个字，纵身而起，又奔回森林里去了。
+
+===Original===
+It was dawn when he reached the mouth of the dark tunnel that would lead him to the other world beyond this valley of ghostly memories and strange hypnotic influences and menaces.
+
+Within the long, dark passages he met with no accident or obstacle, coming at last into the light of day beyond the mountains, and no great distance from the southern verge of the domains of the Torquasians, not more than one hundred and fifty haad at the most.
+
+From the boundary of Torquas to the city of Aaanthor is a distance of some two hundred haads, so that the Heliumite had before him a journey of more than one hundred and fifty Earth miles between him and Aaanthor.
+
+He could at best but hazard a chance guess that toward Aaanthor Thuvia would take her flight. There lay the nearest water, and there might be expected some day a rescuing party from her father’s empire; for Carthoris knew Thuvan Dihn well enough to know that he would leave no stone unturned until he had tracked down the truth as to his daughter’s abduction, and learned all that there might be to learn of her whereabouts.
+
+===Chinese===
+抵达那条黑暗隧道口时，天已破晓。隧道将引他走出这个山谷——一个鬼影幢幢的记忆、离奇的催眠暗示与威胁交织的山谷——去往另一边的世界。
+
+在长长的黑暗甬道里，他未遭任何意外与阻碍，终于走到群山之外的天光之下，离托夸斯人疆域的南缘已不远——至多不过一百五十 haad（哈德，巴苏姆英里）。
+
+从托夸斯边界到阿南索城，约有二百 haad 的路程，也就是说，这位赫利乌姆人面前摆着一段一百五十多地球英里的旅程。
+
+他至多能碰运气地猜，图维亚会朝阿南索逃。那里有最近的水源，或许有一天还能盼来她父邦的救援队伍；因为卡托里斯深知图万·丁的为人：不查清女儿被掳的真相，不把她下落查个水落石出，他绝不会罢休。
+
+===Original===
+He realized, of course, that the trick which had laid suspicion upon him would greatly delay the discovery of the truth, but little did he guess to what vast proportions had the results of the villainy of Astok of Dusar already grown.
+
+Even as he emerged from the mouth of the passage to look across the foothills in the direction of Aaanthor, a Ptarth battle fleet was winging its majestic way slowly toward the twin cities of Helium, while from far distant Kaol raced another mighty armada to join forces with its ally.
+
+He did not know that in the face of the circumstantial evidence against him even his own people had commenced to entertain suspicions that he might have stolen the Ptarthian princess.
+
+He did not know of the lengths to which the Dusarians had gone to disrupt the friendship and alliance which existed between the three great powers of the eastern hemisphere﻿—Helium, Ptarth and Kaol.
+
+===Chinese===
+他当然明白，那个栽赃于他的诡计会大大耽搁真相的揭晓；可杜萨尔的阿斯托克那桩毒计已经酿成多大的祸事，他就几乎无从想象了。
+
+就在他步出隧道口、眺望阿南索方向群丘的当口，一支普塔斯战斗舰队正庄严地振翼缓行，朝赫利乌姆双城而去；与此同时，从遥远的考尔，另一支强大的舰队正疾驰而来，与盟邦会师。
+
+他不知道，面对对他不利的种种旁证，连他自己的族人也开始起了疑心，疑心可能是他劫走了普塔斯公主。
+
+他不知道杜萨尔人为了离间东半球三大强权——赫利乌姆、普塔斯与考尔——之间的友谊与同盟，已经走到了多远的地步。
+
+===Original===
+How Dusarian emissaries had found employment in important posts in the foreign offices of the three great nations, and how, through these men, messages from one jeddak to another were altered and garbled until the patience and pride of the three rulers and former friends could no longer endure the humiliations and insults contained in these falsified papers﻿—not any of this he knew.
+
+Nor did he know how even to the last John Carter, Warlord of Mars, had refused to permit the jeddak of Helium to declare war against either Ptarth or Kaol, because of his implicit belief in his son, and that eventually all would be satisfactorily explained.
+
+And now two great fleets were moving upon Helium, while the Dusarian spies at the court of Tardos Mors saw to it that the twin cities remained in ignorance of their danger.
+
+===Chinese===
+杜萨尔的密使如何在三大国的外朝谋得要职，如何借这些人之手，把一位杰达克致另一位杰达克的国书篡改得面目全非，直到三位昔日友好的君主的耐心与自尊再也承受不住这些伪造文书中的羞辱与冒犯——这一切，他都一无所知。
+
+他也不知道，直到最后，火星大统领约翰·卡特仍不肯让赫利乌姆的杰达克对普塔斯或考尔宣战，因为他绝对信任自己的儿子，相信一切终将得到圆满的解释。
+
+如今两支大舰队正朝赫利乌姆进逼，而潜伏在塔多斯·莫尔斯（Tardos Mors）宫廷里的杜萨尔奸细，则确保双城对临头的大祸一无所知。
+
+===Original===
+War had been declared by Thuvan Dihn, but the messenger who had been dispatched with the proclamation had been a Dusarian who had seen to it that no word of warning reached the twin cities of the approach of a hostile fleet.
+
+For several days diplomatic relations had been severed between Helium and her two most powerful neighbors, and with the departure of the ministers had come a total cessation of wireless communication between the disputants, as is usual upon Barsoom.
+
+But of all this Carthoris was ignorant. All that interested him at present was the finding of Thuvia of Ptarth. Her trail beside that of the huge banth had been well marked to the tunnel, and was once more visible leading southward into the foothills.
+
+As he followed rapidly downward toward the dead sea-bottom, where he knew he must lose the spoor in the resilient ochre vegetation, he was suddenly surprised to see a naked man approaching him from the northeast.
+
+===Chinese===
+图万·丁已经宣战，可奉命递送宣战书的信使却是个杜萨尔人，此人设法没让半点风声传进双城——敌军舰队来犯的警报，一个字也没送到。
+
+几天来，赫利乌姆与其两个最强大邻邦的外交关系已经断绝；随着公使们离任，争端各方之间的无线电通讯也完全中止——巴苏姆上惯常如此。
+
+可这一切卡托里斯全都不知道。眼下他心心念念的，只有找到普塔斯的图维亚。她与那头巨班斯并行的踪迹到隧道口一直清晰，此刻又显现出来，向南延伸进丘陵地带。
+
+他循踪疾下，朝死海底而去——他知道到了那里，踪迹必将没入那富有弹性的赭色植被——忽然，他惊讶地看见一个赤身裸体的男人从东北方向朝他走来。
+
+===Original===
+As the fellow drew closer, Carthoris halted to await his coming. He knew that the man was unarmed, and that he was apparently a Lotharian, for his skin was white and his hair auburn.
+
+He approached the Heliumite without sign of fear, and when quite close called out the cheery Barsoomian “*kaor*” of greeting.
+
+“Who are you?” asked Carthoris.
+
+“I am Kar Komak, odwar of the bowmen,” replied the other. “A strange thing has happened to me. For ages Tario has been bringing me into existence as he needed the services of the army of his mind. Of all the bowmen it has been Kar Komak who has been oftenest materialized.
+
+“For a long time Tario has been concentrating his mind upon my permanent materialization. It has been an obsession with him that some day this thing could be accomplished and the future of Lothar assured. He asserted that matter was nonexistent except in the imagination of man﻿—that all was mental, and so he believed that by persisting in his suggestion he could eventually make of me a permanent suggestion in the minds of all creatures.
+
+===Chinese===
+那人走近了，卡托里斯停下脚步等他。他看得出此人手无寸铁，而且显然是个洛萨人——皮肤白皙，头发赤褐。
+
+他毫无惧色地走向赫利乌姆人，到了近前，欢快地喊出巴苏姆的问候语「考尔」。
+
+「你是谁？」卡托里斯问。
+
+「我是卡·科马克，弓手们的奥德瓦尔（odwar），」对方答道，「我遇上了一桩怪事。千百年来，塔里奥一需要他心灵军团的效力，便把我造出来存在。所有弓手中，被具形次数最多的，就是卡·科马克。
+
+「很久以来，塔里奥一直把心神贯注在我的永久具形上。他执迷地相信，终有一天能成此事，洛萨的未来便有了保障。他断言，物质本不存在，只存在于人的想象之中——万物皆心造。所以他相信，只要坚持灌输他的暗示，终能把我变成万类生灵心中一个永久的暗示。
+
+===Original===
+“Yesterday he succeeded, but at such a time! It must have come all unknown to him, as it came to me without my knowledge, as, with my horde of yelling bowmen, I pursued the fleeing Torquasians back to their ochre plains.
+
+“As darkness settled and the time came for us to fade once more into thin air, I suddenly found myself alone upon the edge of the great plain which lies yonder at the foot of the low hills.
+
+“My men were gone back to the nothingness from which they had sprung, but I remained﻿—naked and unarmed.
+
+“At first I could not understand, but at last came a realization of what had occurred. Tario’s long suggestions had at last prevailed, and Kar Komak had become a reality in the world of men; but my harness and my weapons had faded away with my fellows, leaving me naked and unarmed in a hostile country far from Lothar.”
+
+===Chinese===
+「昨天他成功了，可挑的这时机！这事成时他必然毫不知情，正如我也不知情——当时我正带着我那群呐喊的弓手，把溃逃的托夸斯人一路赶回他们的赭色平原。
+
+「夜幕四合，又到我们重新化作清风散去的时刻，我却突然发现，自己孤零零一个，站在大平原的边上——平原就在那边低丘的脚下。
+
+「我的人马都回到了他们所从来的虚无里，唯独我留了下来——赤身裸体，手无寸铁。
+
+「起初我懵懂不解，但终于明白了发生了什么。塔里奥经年累月的暗示终告奏效，卡·科马克成了世人世界里的实体；可我的挽具和兵器却随我的伙伴们一同消散了，撇下我赤身裸体、手无寸铁，流落在这远离洛萨的敌国土地上。」
+
+===Original===
+“You wish to return to Lothar?” asked Carthoris.
+
+“No!” replied Kar Komak quickly. “I have no love for Tario. Being a creature of his mind, I know him too well. He is cruel and tyrannical﻿—a master I have no desire to serve. Now that he has succeeded in accomplishing my permanent materialization, he will be unbearable, and he will go on until he has filled Lothar with his creatures. I wonder if he has succeeded as well with the maid of Lothar.”
+
+“I thought there were no women there,” said Carthoris.
+
+“In a hidden apartment in the palace of Tario,” replied Kar Komak, “the jeddak has maintained the suggestion of a beautiful girl, hoping that some day she would become permanent. I have seen her there. She is wonderful! But for her sake I hope that Tario succeeds not so well with her as he has with me.
+
+“Now, red man, I have told you of myself﻿—what of you?”
+
+===Chinese===
+「你想回洛萨去？」卡托里斯问。
+
+「不！」卡·科马克立刻答道，「我对塔里奥没有感情。我是他心灵的造物，对他知之太深。他残暴专横——这样的主子我不想侍奉。如今他既已成就了我的永久具形，必将愈发肆无忌惮，而且他不会罢手，直到把洛萨塞满他的造物。不知他对那位洛萨少女，是不是也这样成了事。」
+
+「我以为那里没有女人。」卡托里斯说。
+
+「在塔里奥宫中一间隐秘的内室里，」卡·科马克答道，「杰达克一直维系着一位美丽姑娘的幻象，指望有朝一日她能永久成形。我在那里见过她。她美极了！可为了她，我盼望塔里奥在她身上别像在我身上这样成功。
+
+「好了，红人，我的事说完了——你呢？」
+
+===Original===
+Carthoris liked the face and manner of the bowman. There had been no sign of doubt or fear in his expression as he had approached the heavily-armed Heliumite, and he had spoken directly and to the point.
+
+So the Prince of Helium told the bowman of Lothar who he was and what adventure had brought him to this far country.
+
+“Good!” exclaimed the other, when he had done. “Kar Komak will accompany you. Together we shall find the Princess of Ptarth and with you Kar Komak will return to the world of men﻿—such a world as he knew in the long-gone past when the ships of mighty Lothar ploughed angry Throxus, and the roaring surf beat against the barrier of these parched and dreary hills.”
+
+“What mean you?” asked Carthoris. “Had you really a former actual existence?”
+
+===Chinese===
+卡托里斯喜欢这弓手的相貌与气度。他走向全副武装的赫利乌姆人时，脸上没有半点疑惧之色，说话也直截了当，句句切题。
+
+于是赫利乌姆王子向这位洛萨弓手讲明了自己的身份，以及怎样的奇遇把他带到这片遥远的国度。
+
+「好！」他讲完，对方朗声道，「卡·科马克与你同行。咱们一起找到普塔斯公主，然后卡·科马克随你回到世人的世界——那个我在遥远往昔所知的世界：强大的洛萨船队犁开怒涛汹涌的思罗克苏斯洋（Throxus），咆哮的巨浪拍打着这些干涸荒丘的屏障。」
+
+「此话怎讲？」卡托里斯问，「你从前真有过实实在在的存在？」
+
+===Original===
+“Most assuredly,” replied Kar Komak. “In my day I commanded the fleets of Lothar﻿—mightiest of all the fleets that sailed the five salt seas.
+
+“Wherever men lived upon Barsoom there was the name of Kar Komak known and respected. Peaceful were the land races in those distant days﻿—only the seafarers were warriors; but now has the glory of the past faded, nor did I think until I met you that there remained upon Barsoom a single person of our own mould who lived and loved and fought as did the ancient seafarers of my time.
+
+“Ah, but it will seem good to see men once again﻿—real men! Never had I much respect for the landsmen of my day. They remained in their walled cities wasting their time in play, depending for their protection entirely upon the sea race. And the poor creatures who remain, the Tarios and Javs of Lothar, are even worse than their ancient forbears.”
+
+===Chinese===
+「千真万确，」卡·科马克答道，「在我那个时代，我统领洛萨的舰队——航行五大洋的诸舰队中最强大的一支。
+
+「巴苏姆上凡有人烟之处，卡·科马克之名无人不知、无人不敬。在那遥远的年代，陆上诸族尚且太平——唯有海上男儿是战士；可如今昔日的荣光已然褪尽，直到遇见你，我才想到巴苏姆上竟还有我们同模同样的人，像我那个时代的古代海上男儿那样生活、相爱、战斗。
+
+「啊，能再见男儿——真正的男儿，该有多好！我在世时，对陆上人就从不怎么敬重。他们龟缩在城垣里，耽于嬉戏虚掷光阴，安危全指望海上种族保护。而今剩下的这些可怜东西——洛萨的塔里奥们和贾夫们——比他们的古代祖先还不如。」
+
+===Original===
+Carthoris was a trifle skeptical as to the wisdom of permitting the stranger to attach himself to him. There was always the chance that he was but the essence of some hypnotic treachery which Tario or Jav was attempting to exert upon the Heliumite; and yet, so sincere had been the manner and the words of the bowman, so much the fighting man did he seem, but Carthoris could not find it in his heart to doubt him.
+
+The outcome of the matter was that he gave the naked odwar leave to accompany him, and together they set out upon the spoor of Thuvia and Komal.
+
+Down to the ochre sea-bottom the trail led. There it disappeared, as Carthoris had known that it would; but where it entered the plain its direction had been toward Aaanthor and so toward Aaanthor the two turned their faces.
+
+===Chinese===
+对这个陌生人要来与自己同行是否明智，卡托里斯心存几分疑虑。说不定他不过是塔里奥或贾夫正试图施于赫利乌姆人的某种催眠诡计的化身；可这弓手的言辞气度如此恳切，又这般一副战士坯子，卡托里斯实在无法打心底怀疑他。
+
+事情的结果是，他准许这位赤裸的奥德瓦尔同行，两人一起踏上图维亚与科马尔的踪迹。
+
+踪迹一路向下，通到赭色海底。到了那里它便消失了，正如卡托里斯所料；但踪迹进入平原时，方向指向阿南索，于是两人便朝阿南索进发。
+
+===Original===
+It was a long and tedious journey, fraught with many dangers. The bowman could not travel at the pace set by Carthoris, whose muscles carried him with great rapidity over the face of the small planet, the force of gravity of which exerts so much less retarding power than that of the Earth. Fifty miles a day is a fair average for a Barsoomian, but the son of John Carter might easily have covered a hundred or more miles had he cared to desert his newfound comrade.
+
+All the way they were in constant danger of discovery by roving bands of Torquasians, and especially was this true before they reached the boundary of Torquas.
+
+Good fortune was with them, however, and although they sighted two detachments of the savage green men, they were not themselves seen.
+
+And so they came, upon the morning of the third day, within sight of the glistening domes of distant Aaanthor. Throughout the journey Carthoris had ever strained his eyes ahead in search of Thuvia and the great banth; but not till now had he seen aught to give him hope.
+
+===Chinese===
+那是一段漫长而乏味的旅程，危机四伏。弓手赶不上卡托里斯的脚程——这颗小行星的引力阻滞之力远比地球小得多，他的肌肉载着他在行星表面奔行如飞。巴苏姆人一天走五十英里算是不错的平均速度，可约翰·卡特的儿子若肯丢下这位新结识的同伴，一天走上一百多英里也易如反掌。
+
+一路上，他们随时有被托夸斯游队发现的危险，在抵达托夸斯边界之前尤其如此。
+
+不过好运与他们同在：虽然他们望见过两股凶蛮绿人的队伍，自己却未曾暴露。
+
+就这样，第三天早晨，他们望见了远处阿南索熠熠生辉的穹顶。一路行来，卡托里斯始终极目前望，搜寻图维亚和那头巨班斯；可直到此刻，他才见到一点能给他希望的东西。
+
+===Original===
+This morning, far ahead, halfway between themselves and Aaanthor, the men saw two tiny figures moving toward the city. For a moment they watched them intently. Then Carthoris, convinced, leaped forward at a rapid run, Kar Komak following as swiftly as he could.
+
+The Heliumite shouted to attract the girl’s attention, and presently he was rewarded by seeing her turn and stand looking toward him. At her side the great banth stood with up-pricked ears, watching the approaching man.
+
+Not yet could Thuvia of Ptarth have recognized Carthoris, though that it was he she must have been convinced, for she waited there for him without sign of fear.
+
+Presently he saw her point toward the northwest, beyond him. Without slackening his pace, he turned his eyes in the direction she indicated.
+
+===Chinese===
+这天早晨，在远处，在他们与阿南索之间的半路上，两人看见两个小小的身影正朝城走去。他们凝神盯了片刻，卡托里斯便认定了，撒腿疾奔上前，卡·科马克竭尽全力紧随其后。
+
+赫利乌姆人高声呼喊，想引起姑娘注意，不多时便得了回报——她转过身，站在那里朝他望来。她身旁，那头巨班斯双耳直竖，盯着逼近的男人。
+
+普塔斯的图维亚此刻还认不出卡托里斯，不过来者必是他，这一点她想必已确信，因为她就等在那里，毫无惧色。
+
+忽然，他见她抬手指向他身后的西北方。他脚下不停，目光循她所指的方向转去。
+
+===Original===
+Racing silently over the thick vegetation, not half a mile behind, came a score of fierce green warriors, charging him upon their mighty thoats.
+
+To their right was Kar Komak, naked and unarmed, yet running valiantly toward Carthoris and shouting warning as though he, too, had but just discovered the silent, menacing company that moved so swiftly forward with couched spears and ready long-swords.
+
+Carthoris shouted to the Lotharian, warning him back, for he knew that he could but uselessly sacrifice his life by placing himself, all unarmed, in the path of the cruel and relentless savages.
+
+But Kar Komak never hesitated. With shouts of encouragement to his new friend, he hurried onward toward the Prince of Helium. The red man’s heart leaped in response to this exhibition of courage and self-sacrifice. He regretted now that he had not thought to give Kar Komak one of his swords; but it was too late to attempt it, for should he wait for the Lotharian to overtake him or return to meet him, the Torquasians would reach Thuvia of Ptarth before he could do so.
+
+===Chinese===
+不到半英里之后，二十个凶悍的绿人战士正踏着厚厚的植被悄然疾驰，骑着他们神骏的索阿特朝他冲来。
+
+他们右方是卡·科马克，赤身裸体，手无寸铁，却奋不顾身地朝卡托里斯奔来，一边高声示警，仿佛他也才刚发现这支无声进逼的凶险队伍——矛已挟紧，长剑在手，来得何其迅疾。
+
+卡托里斯朝洛萨人呼喊，喝他退回去，因为他知道，赤手空拳拦在那些残酷无情蛮子的必经之路上，不过是白白送命。
+
+可卡·科马克毫不动摇。他朝新朋友连声呼喊打气，径直向赫利乌姆王子奔来。这份勇气与自我牺牲，令红人胸中热血沸腾。他此刻懊悔没想到给卡·科马克一柄剑；但现在补也来不及了——他若停下来等洛萨人赶上，或回头去接他，托夸斯人就会抢在他之前扑到普塔斯的图维亚身边。
+
+===Original===
+Even as it was, it would be nip and tuck as to who came first to her side.
+
+Again he turned his face in her direction, and now, from Aaanthor way, he saw a new force hastening toward them﻿—two medium-sized war craft﻿—and even at the distance they still were from him he discerned the device of Dusar upon their bows.
+
+Now, indeed, seemed little hope for Thuvia of Ptarth. With savage warriors of the hordes of Torquas charging toward her from one direction, and no less implacable enemies, in the form of the creatures of Astok, Prince of Dusar, bearing down upon her from another, while only a banth, a red warrior, and an unarmed bowman were near to defend her, her plight was quite hopeless and her cause already lost ere ever it was contested.
+
+As Thuvia saw Carthoris approaching, she felt again that unaccountable sensation of entire relief from responsibility and fear that she had experienced upon a former occasion. Nor could she account for it while her mind still tried to convince her heart that the Prince of Helium had been instrumental in her abduction from her father’s court. She only knew that she was glad when he was by her side, and that with him there all things seemed possible﻿—even such impossible things as escape from her present predicament.
+
+===Chinese===
+就算照眼下这样，谁先赶到她身旁，也难说得很。
+
+他再度朝她的方向望去，这时，从阿南索那头，他看见一支新的兵力正朝他们疾驰而来——两艘中型战船——尽管相距还远，他仍辨出船首上杜萨尔的徽记。
+
+如今，普塔斯的图维亚真是希望渺茫了。一边，托夸斯部族的凶蛮战士朝她猛冲而来；另一边，杜萨尔王子阿斯托克的爪牙——同样不肯罢休的敌人——正向她逼近；而她身边，能护卫她的只有一头班斯、一个红人战士和一个手无寸铁的弓手。她的处境全然无望，这场仗还没开打，败局已定。
+
+图维亚望见卡托里斯奔来，再度感到那股说不清缘由的轻松——责任与恐惧一扫而空，前一回她也有过同样的体验。理智还在试图说服她的心：正是赫利乌姆王子参与了她父宫廷中的那场劫掳；可这感觉无从解释。她只知道，他在身边她便欢喜，只知道有他在，万事皆有可能——哪怕是逃出眼下的绝境这般不可能的事。
+
+===Original===
+Now had he stopped, panting, before her. A brave smile of encouragement lit his face.
+
+“Courage, my princess,” he whispered.
+
+To the girl’s memory flashed the occasion upon which he had used those same words﻿—in the throne-room of Tario of Lothar as they had commenced to slip down the sinking marble floor toward an unknown fate.
+
+Then she had not chidden him for the use of that familiar salutation, nor did she chide him now, though she was promised to another. She wondered at herself﻿—flushing at her own turpitude; for upon Barsoom it is a shameful thing for a woman to listen to those two words from another than her husband or her betrothed.
+
+===Chinese===
+此刻他已喘着粗气，停在她面前。脸上燃着勇敢的、鼓舞人的笑。
+
+「鼓起勇气，我的公主。」他轻声道。
+
+姑娘的记忆里电光一闪：他也说过同样的话——在洛萨塔里奥的觐见厅里，当地面大理石开始倾斜下滑、载着他们滑向未知命运的时候。
+
+那一次，她没有责怪他用这亲昵的称呼；这一次她也没有，尽管她已许配他人。她暗自诧异——为自己这般不知廉耻而红了脸；因为在巴苏姆，女子听丈夫或未婚夫之外的男人说出这两个字，乃是可耻之事。
+
+===Original===
+Carthoris saw her flush of mortification, and in an instant regretted his words. There was but a moment before the green warriors would be upon them.
+
+“Forgive me!” said the man in a low voice. “Let my great love be my excuse﻿—that, and the belief that I have but a moment more of life,” and with the words he turned to meet the foremost of the green warriors.
+
+The fellow was charging with couched spear, but Carthoris leaped to one side, and as the great thoat and its rider hurtled harmlessly past him he swung his long-sword in a mighty cut that clove the green carcass in twain.
+
+At the same moment Kar Komak leaped with bare hands clawing at the leg of another of the huge riders; the balance of the horde raced in to close quarters, dismounting the better to wield their favourite long-swords; the Dusarian fliers touched the soft carpet of the ochre-clad sea-bottom, disgorging fifty fighting men from their bowels; and into the swirling sea of cutting, slashing swords sprang Komal, the great banth.
+
+===Chinese===
+卡托里斯看见她羞恼的红晕，转瞬便懊悔了自己的话。离绿人战士扑到，只剩下一瞬间了。
+
+「原谅我！」男人低声说，「就让我深沉的爱作我的托辞——还有这条：我想我的性命只剩一瞬了。」话音未落，他已转身迎向最前面那个绿人战士。
+
+那家伙挟矛冲来，卡托里斯向旁一跃，趁巨兽与骑手从他身边呼啸而过、未伤分毫之际，挥起长剑奋力一斩，将那绿人的躯体齐齐劈作两半。
+
+同一瞬间，卡·科马克赤手扑上，死死揪住另一个魁伟骑手的一条腿；其余的部众抢入近战距离，纷纷跳下兽背，好抡起他们钟爱的长剑；杜萨尔的飞船落上赭色海底柔软的地毯，从船腹里吐出五十名战士；而科马尔，那头巨班斯，一跃而起，扎进那片劈砍翻卷的剑海之中。
+
+## XI Green Men and White Apes / XI 绿人与白猿
+
+===Original===
+A Torquasian sword smote a glancing blow across the forehead of Carthoris. He had a fleeting vision of soft arms about his neck, and warm lips close to his before he lost consciousness.
+
+How long he lay there senseless he could not guess; but when he opened his eyes again he was alone, except for the bodies of the dead green men and Dusarians, and the carcass of a great banth that lay half across his own.
+
+Thuvia was gone, nor was the body of Kar Komak among the dead.
+
+===Chinese===
+一把托夸斯人的剑擦过卡托里斯的前额。失去知觉前，他恍惚瞥见一双柔软的手臂搂住自己的脖颈，一对温热的嘴唇贴近了自己。
+
+他在那里不省人事地躺了多久，他自己也说不清；待他再度睁眼，四下只剩他孤身一人，还有绿人和杜萨尔人的尸首，以及一头巨大班斯的兽尸，半压在他身上。
+
+图维亚不见了，死者当中也没有卡·科马克（Kar Komak）的尸身。
+
+===Original===
+---
+
+Weak from loss of blood, Carthoris made his way slowly toward Aaanthor, reaching its outskirts at dark.
+
+He wanted water more than any other thing, and so he kept on up a broad avenue toward the great central plaza, where he knew the precious fluid was to be found in a half-ruined building opposite the great palace of the ancient jeddak, who once had ruled this mighty city.
+
+Disheartened and discouraged by the strange sequence of events that seemed foreordained to thwart his every attempt to serve the Princess of Ptarth, he paid little or no attention to his surroundings, moving through the deserted city as though no great white apes lurked in the black shadows of the mystery-haunted piles that flanked the broad avenues and the great plaza.
+
+===Chinese===
+---
+
+卡托里斯因失血而虚弱，缓缓向阿南索而去，天黑时到了城郊。
+
+他最渴望的莫过于水，于是沿一条宽阔大道继续朝中央大广场走去。他知道，在那座古老杰达克——昔日统治这座雄城的君主——的大宫殿对面，一栋半塌的建筑里能找到那珍贵的液体。
+
+一连串怪事仿佛命中注定要挫败他为普塔斯公主效力的每一番努力，令他心灰意冷，因而他对周围几乎不闻不顾，穿行于空城之中，仿佛宽阔大道与大广场两侧那些闹鬼般神秘的巨厦黑影里，并没有大白猿潜伏似的。
+
+===Original===
+But if Carthoris was careless of his surroundings, not so other eyes that watched his entrance into the plaza, and followed his slow footsteps toward the marble pile that housed the tiny, half-choked spring whose water one might gain only by scratching a deep hole in the red sand that covered it.
+
+And as the Heliumite entered the small building a dozen mighty, grotesque figures emerged from the doorway of the palace to speed noiselessly across the plaza toward him.
+
+For half an hour Carthoris remained in the building, digging for water and gaining the few much-needed drops which were the fruits of his labour. Then he rose and slowly left the structure. Scarce had he stepped beyond the threshold than twelve Torquasian warriors leaped upon him.
+
+No time then to draw long-sword; but swift from his harness flew his long, slim dagger, and as he went down beneath them more than a single green heart ceased beating at the bite of that keen point.
+
+Then they overpowered him and took his weapons away; but only nine of the twelve warriors who had crossed the plaza returned with their prize.
+
+===Chinese===
+可卡托里斯纵然对周围漫不经心，别的眼睛却不曾：它们注视着他走进广场，跟随着他缓慢的脚步，走向那座大理石建筑——里面藏着一眼细微的、半被淤塞的泉水，要得水，只能在盖住泉眼的红沙里刨出一个深坑。
+
+就在那赫利乌姆人走进那栋小建筑时，宫殿门口涌出十来条魁伟怪异的身影，无声无息地疾掠过广场，朝他而去。
+
+卡托里斯在建筑里待了半个钟头，挖水挖出了那么弥足珍贵的几滴，那是他辛劳的全部果实。然后他起身，缓步走出建筑。他前脚刚迈过门槛，十二个托夸斯战士便朝他扑了上来。
+
+那时哪还来得及拔长剑；但他那柄细长的匕首迅即从挽具上飞到手中。他倒在众敌之下时，不止一颗绿人的心脏在那锋利尖刃的噬咬下停止了跳动。
+
+接着他们制服了他，缴了他的兵器；可横穿广场而来的十二个战士，带着猎物回去的只有九个。
+
+===Original===
+They dragged their prisoner roughly to the palace pits, where in utter darkness they chained him with rusty links to the solid masonry of the wall.
+
+“Tomorrow Thar Ban will speak with you,” they said. “Now he sleeps. But great will be his pleasure when he learns who has wandered amongst us﻿—and great will be the pleasure of Hortan Gur when Thar Ban drags before him the mad fool who dared prick the great jeddak with his sword.”
+
+Then they left him to the silence and the darkness.
+
+For what seemed hours Carthoris squatted upon the stone floor of his prison, his back against the wall in which was sunk the heavy eye-bolt that secured the chain that held him.
+
+Then, from out of the mysterious blackness before him, there came to his ears the sound of naked feet moving stealthily upon stone﻿—approaching nearer and nearer to where he lay, unarmed and defenceless.
+
+===Chinese===
+他们把俘虏粗暴地拖到宫殿的地牢，在伸手不见五指的黑暗里，用生锈的锁链把他锁在坚实的墙垣砖石上。
+
+「明天撒·班会来会一会你，」他们说，「这会儿他睡了。等他知道闯到咱们中间来的是谁，保管乐坏了——等撒·班把那个胆敢用剑戳伤伟大杰达克的疯子拖到霍尔坦·古尔（Hortan Gur）面前，他也保管乐坏了。」
+
+说完，他们把他丢给了寂静与黑暗。
+
+仿佛过了好几个钟头，卡托里斯蹲在牢房的石地上，背靠着墙——墙上凿进一枚沉重的吊环螺栓，拴着他的锁链。
+
+然后，从前方神秘的黑暗里，传来赤足在石头上悄悄移动的声音——离他赤手空拳、无遮无掩躺着的地方越来越近，越来越近。
+
+===Original===
+Minutes passed﻿—minutes that seemed hours﻿—during which time periods of sepulchral silence would be followed by a repetition of the uncanny scraping of naked feet slinking warily upon him.
+
+At last he heard a sudden rush of unshod soles across the empty blackness, and at a little distance a scuffling sound, heavy breathing, and once what he thought the muttered imprecation of a man battling against great odds. Then the clanging of a chain, and a noise as of the snapping back against stone of a broken link.
+
+Again came silence. But for a moment only. Now he heard once more the soft feet approaching him. He thought that he discerned wicked eyes gleaming fearfully at him through the darkness. He knew that he could hear the heavy breathing of powerful lungs.
+
+Then came the rush of many feet toward him, and the *things* were upon him.
+
+Hands terminating in manlike fingers clutched at his throat and arms and legs. Hairy bodies strained and struggled against his own smooth hide as he battled in grim silence against these horrid foemen in the darkness of the pits of ancient Aaanthor.
+
+===Chinese===
+一分钟一分钟过去——那几分钟仿佛几个钟头——其间，坟茔般的死寂一阵阵被打破，又响起那赤足鬼鬼祟祟朝他潜来时诡异的摩擦声。
+
+终于，他听见赤裸的脚掌突然冲过空荡荡的黑暗，在不远处响起扭打声、粗重的喘息，还有一次像是有人以寡敌众时低声的咒骂。接着是锁链的哗啦声，和断环弹回石壁上的脆响。
+
+寂静再度降临，却只一瞬。此刻他又听见那轻软的脚步朝他逼近。他觉得黑暗中有一双双凶恶的眼睛在阴森森地盯着自己闪光。他知道自己听得见强有力的肺叶沉重的呼吸。
+
+接着，许多只脚一齐朝他冲来，那些东西扑到了他身上。
+
+一双双长着人样手指的手掐向他的咽喉、手臂和双腿。毛茸茸的躯体挤压扭动，抵着他光滑的皮肤。他在古阿南索地牢的黑暗里，闷声与这些可怕的敌人搏斗。
+
+===Original===
+Thewed like some giant god was Carthoris of Helium, yet in the clutches of these unseen creatures of the pit’s Stygian night he was helpless as a frail woman.
+
+Yet he battled on, striking futile blows against great, hispid breasts he could not see; feeling thick, squat throats beneath his fingers; the drool of saliva upon his cheek, and hot, foul breath in his nostrils.
+
+Fangs, too, mighty fangs, he knew were close, and why they did not sink into his flesh he could not guess.
+
+At last he became aware of the mighty surging of a number of his antagonists back and forth upon the great chain that held him, and presently came the same sound that he had heard at a little distance from him a short time before he had been attacked﻿—his chain had parted and the broken end snapped back against the stone wall.
+
+Now he was seized upon either side and dragged at a rapid pace through the dark corridors﻿—toward what fate he could not even guess.
+
+At first he had thought his foes might be of the tribe of Torquas, but their hairy bodies belied that belief. Now he was at last quite sure of their identity, though why they had not killed and devoured him at once he could not imagine.
+
+===Chinese===
+赫利乌姆的卡托里斯筋骨强健如天神，可落在这地牢冥夜中看不见的魔物爪里，他虚弱得像个不堪一击的女子。
+
+但他仍战斗不止，朝那些看不见的粗硬多毛的胸膛挥出徒劳的一拳拳；指下摸到又粗又短的脖颈；脸上淌着涎水，鼻端喷着火热的臭气。
+
+还有獠牙，巨大的獠牙，他知道就在近旁——它们为何不咬进他的血肉，他猜不透。
+
+终于，他察觉有好几个敌手在他那条锁链上狠狠地来回拉拽，不多时，便响起了他遭袭前片刻在不远处听到过的那种声音——他的锁链断了，断头弹回石壁上。
+
+随即他被两侧抓住，被人飞快拖过黑暗的廊道——去迎接什么命运，他连猜也猜不着。
+
+起初他以为对手或许是托夸斯部族的人，可他们毛茸茸的躯体否定了这个想法。现在他终于完全确定了他们的身份，尽管他们为什么不当场杀了他吃掉，他仍无从想象。
+
+===Original===
+After half an hour or more of rapid racing through the underground passages that are a distinguishing feature of all Barsoomian cities, modern as well as ancient, his captors suddenly emerged into the moonlight of a courtyard, far from the central plaza.
+
+Immediately Carthoris saw that he was in the power of a tribe of the great white apes of Barsoom. All that had caused him doubt before as to the identity of his attackers was the hairiness of their breasts, for the white apes are entirely hairless except for a great shock bristling from their heads.
+
+Now he saw the cause of that which had deceived him﻿—across the chest of each of them were strips of hairy hide, usually of banth, in imitation of the harness of the green warriors who so often camped at their deserted city.
+
+Carthoris had read of the existence of tribes of apes that seemed to be progressing slowly toward higher standards of intelligence. Into the hands of such, he realized, he had fallen; but﻿—what were their intentions toward him?
+
+As he glanced about the courtyard, he saw fully fifty of the hideous beasts, squatting on their haunches, and at a little distance from him another human being, closely guarded.
+
+===Chinese===
+在地下通道里疾行了半个多钟头——地下通道是巴苏姆一切城池，无论今古，的共同特色——掳他的人忽然钻进一座院子的月光里，这里离中央广场已经很远。
+
+卡托里斯立刻看出，自己落在了巴苏姆大白猿一个部族的手里。先前让他认不准袭击者身份的，只有他们胸口的毛——因为大白猿除了头顶那一蓬炸开的乱毛，浑身是光的。
+
+现在他看清了让他受骗的缘故——他们每人的胸膛上都横着几条带毛的兽皮，多半是班斯皮，模仿着绿人战士的挽具；那些绿人常来这座荒城扎营。
+
+卡托里斯读到过，有些猿人部族似乎正缓慢地向更高的智能水准进化。他明白了，自己正是落进了这样一族手里；可是——他们打算把他怎么样？
+
+他环顾院子，看见足足五十头丑陋的畜生蹲坐在那里，离他不远处还有一个人类，被严严实实地看守着。
+
+===Original===
+As his eyes met those of his fellow-captive a smile lit the other’s face, and: “*Kaor*, red man!” burst from his lips. It was Kar Komak, the bowman.
+
+“*Kaor!*” cried Carthoris, in response. “How came you here, and what befell the princess?”
+
+“Red men like yourself descended in mighty ships that sailed the air, even as the great ships of my distant day sailed the five seas,” replied Kar Komak. “They fought with the green men of Torquas. They slew Komal, god of Lothar. I thought they were your friends, and I was glad when finally those of them who survived the battle carried the red girl to one of the ships and sailed away with her into the safety of the high air.
+
+“Then the green men seized me, and carried me to a great, empty city, where they chained me to a wall in a black pit. Afterward came these and dragged me hither. And what of you, red man?”
+
+Carthoris related all that had befallen him, and as the two men talked the great apes squatted about them watching them intently.
+
+===Chinese===
+他的目光与那位难友的眼睛相遇，对方脸上绽开笑容：「考尔，红人！」脱口而出。正是弓手卡·科马克。
+
+「考尔！」卡托里斯应道，「你怎么到了这里？公主又遭遇了什么？」
+
+「和你一样的红人，乘着航行天空的巨船降临，就像我那个遥远时代的大船航行五大洋一样，」卡·科马克答道，「他们与托夸斯的绿人交战。他们杀了洛萨的神兽科马尔（Komal）。我当他们是你的朋友，所以当最后幸存下来的那些人把红族姑娘带上其中一艘船、载着她驶入高空的平安之地时，我心里很高兴。
+
+「后来绿人抓住我，把我带到一座巨大的空城，把我锁在黑牢的墙上。再后来这些东西来了，把我拖到这儿。你呢，红人？」
+
+卡托里斯把自己的遭遇讲了一遍。两人交谈时，大猿们蹲坐在四周，目不转睛地盯着他们。
+
+===Original===
+“What are we to do now?” asked the bowman.
+
+“Our case looks rather hopeless,” replied Carthoris ruefully. “These creatures are born man-eaters. Why they have not already devoured us I cannot imagine﻿—there!” he whispered. “See? The end is coming.”
+
+Kar Komak looked in the direction Carthoris indicated to see a huge ape advancing with a mighty bludgeon.
+
+“It is thus they like best to kill their prey,” said Carthoris.
+
+“Must we die without a struggle?” asked Kar Komak.
+
+“Not I,” replied Carthoris, “though I know how futile our best defence must be against these mighty brutes! Oh, for a long-sword!”
+
+“Or a good bow,” added Kar Komak, “and a utan of bowmen.”
+
+===Chinese===
+「我们现在怎么办？」弓手问。
+
+「我们的处境看来相当无望，」卡托里斯惨然答道，「这些畜生生来吃人。他们为什么还没把我们吃掉，我想不透——瞧！」他低声道，「看见没？末日到了。」
+
+卡·科马克朝卡托里斯指的方向望去，只见一头巨猿提着一根大棒逼来。
+
+「他们就喜欢这样杀猎物。」卡托里斯说。
+
+「难道我们束手待毙不成？」卡·科马克问。
+
+「我可不，」卡托里斯答道，「虽然我知道，就算拼尽全力，在这些庞然大物面前也是徒劳！唉，要有柄长剑多好！」
+
+「或者一张好弓，」卡·科马克补了一句，「再有一乌坦（utan）弓手。」
+
+===Original===
+At the words Carthoris half sprang to his feet, only to be dragged roughly down by his guard.
+
+“Kar Komak!” he cried. “Why cannot you do what Tario and Jav did? They had no bowmen other than those of their own creation. You must know the secret of their power. Call forth your own utan, Kar Komak!”
+
+The Lotharian looked at Carthoris in wide-eyed astonishment as the full purport of the suggestion bore in upon his understanding.
+
+“Why not?” he murmured.
+
+The savage ape bearing the mighty bludgeon was slinking toward Carthoris. The Heliumite’s fingers were working as he kept his eyes upon his executioner. Kar Komak bent his gaze penetratingly upon the apes. The effort of his mind was evidenced in the sweat upon his contracted brows.
+
+The creature that was to slay the red man was almost within arm’s reach of his prey when Carthoris heard a hoarse shout from the opposite side of the courtyard. In common with the squatting apes and the demon with the club he turned in the direction of the sound, to see a company of sturdy bowmen rushing from the doorway of a nearby building.
+
+===Chinese===
+这话让卡托里斯半跳起来，却被看守粗暴地拽了回去。
+
+「卡·科马克！」他喊道，「你为什么不能做塔里奥（Tario）和贾夫（Jav）做过的事？除了自己造出来的，他们没有别的弓手。你一定知道他们那力量的秘密。唤出你自己的乌坦来，卡·科马克！」
+
+这建议的全部含义灌进洛萨人的理解，卡·科马克睁大眼睛，惊愕地望着卡托里斯。
+
+「为什么不能呢？」他喃喃道。
+
+那头提着大棒的凶猿正朝卡托里斯潜行逼近。赫利乌姆人眼睛盯着刽子手，手指不停抠动。卡·科马克把目光灼灼地投在猿群身上，他紧锁的眉头上沁出的汗，正是他心力交瘁的明证。
+
+那头要杀红人的畜生眼看只差一臂就够着猎物了，卡托里斯忽然听到院子对面传来一声嘶哑的呼喝。他与蹲坐的猿群和持棒的恶魔一齐朝声音的方向转过头去，只见一队剽悍的弓手正从附近一栋建筑的门口冲出来。
+
+===Original===
+With screams of rage the apes leaped to their feet to meet the charge. A volley of arrows met them halfway, sending a dozen rolling lifeless to the ground. Then the apes closed with their adversaries. All their attention was occupied by the attackers﻿—even the guard had deserted the prisoners to join in the battle.
+
+“Come!” whispered Kar Komak. “Now may we escape while their attention is diverted from us by my bowmen.”
+
+“And leave those brave fellows leaderless?” cried Carthoris, whose loyal nature revolted at the merest suggestion of such a thing.
+
+Kar Komak laughed.
+
+“You forget,” he said, “that they are but thin air﻿—figments of my brain. They will vanish, unscathed, when we have no further need for them. Praised be your first ancestor, redman, that you thought of this chance in time! It would never have occurred to me to imagine that I might wield the same power that brought me into existence.”
+
+===Chinese===
+猿群怒啸着跳起来迎击。一阵箭雨半路迎头罩下，打翻了一打畜生，滚在地上没了声息。随后猿群与对手短兵相接。他们全部心神都被进攻者占了——连看守也撇下俘虏加入战团。
+
+「走！」卡·科马克低声道，「趁我那些弓手引开他们的注意，咱们现在可以逃了。」
+
+「丢下那些勇敢的家伙不管，让他们群龙无首？」卡托里斯喊道，他忠义的品性对这念头连一丝一毫也容忍不下。
+
+卡·科马克笑了。
+
+「你忘了，」他说，「他们不过是一缕清气——我脑中的造物。等我们不再需要他们，他们自会毫发无伤地消散。赞美你的先祖吧，红人，亏你及时想到这一招！要我自己是万万想不到的——我竟也能运用那股把我造出来的力量。」
+
+===Original===
+“You are right,” said Carthoris. “Still, I hate to leave them, though there is naught else to do,” and so the two turned from the courtyard, and making their way into one of the broad avenues, crept stealthily in the shadows of the building toward the great central plaza upon which were the buildings occupied by the green warriors when they visited the deserted city.
+
+When they had come to the plaza’s edge Carthoris halted.
+
+“Wait here,” he whispered. “I go to fetch thoats, since on foot we may never hope to escape the clutches of these green fiends.”
+
+To reach the courtyard where the thoats were kept it was necessary for Carthoris to pass through one of the buildings which surrounded the square. Which were occupied and which not he could not even guess, so he was compelled to take considerable chances to gain the enclosure in which he could hear the restless beasts squealing and quarrelling among themselves.
+
+Chance carried him through a dark doorway into a large chamber in which lay a score or more green warriors wrapped in their sleeping silks and furs. Scarce had Carthoris passed through the short hallway that connected the door of the building and the great room beyond it than he became aware of the presence of something or someone in the hallway through which he had but just passed.
+
+He heard a man yawn, and then, behind him, he saw the figure of a sentry rise from where the fellow had been dozing, and stretching himself resume his wakeful watchfulness.
+
+===Chinese===
+「你说得对，」卡托里斯说，「可我还是不忍丢下他们，尽管也别无他法。」于是两人离开院子，走进一条宽阔的大道，贴着建筑的阴影悄悄潜行，朝中央大广场而去——绿人们来这座荒城时，就住在广场边的那几栋建筑里。
+
+到了广场边上，卡托里斯停住脚。
+
+「在这儿等着，」他低声说，「我去牵索阿特，靠两条腿，咱们休想逃出这些绿魔的爪心。」
+
+要去关索阿特的院子，卡托里斯必须穿过广场周围的一栋建筑。哪栋有人哪栋没人，他连猜都没处猜，只好冒相当的风险摸进那圈围场——里面已听得见不安分的畜生们在嘶叫争斗。
+
+运气把他引过一个黑黑的门洞，进了一间大屋，里面躺着二十来个绿人战士，裹在各自的睡绸与毛皮里。卡托里斯刚穿过连接楼门与里面大屋的那截短廊，便察觉到方才走过的廊道里有什么东西、或什么人。
+
+他听见一个人打了个哈欠，接着，身后一个哨兵的身影从打盹的地方站起来，伸了个懒腰，重新恢复清醒的警戒。
+
+===Original===
+Carthoris realized that he must have passed within a foot of the warrior, doubtless rousing him from his slumber. To retreat now would be impossible. Yet to cross through that roomful of sleeping warriors seemed almost equally beyond the pale of possibility.
+
+Carthoris shrugged his broad shoulders and chose the lesser evil. Warily he entered the room. At his right, against the wall, leaned several swords and rifles and spears﻿—extra weapons which the warriors had stacked here ready to their hands should there be a night alarm calling them suddenly from slumber. Beside each sleeper lay his weapon﻿—these were never far from their owners from childhood to death.
+
+The sight of the swords made the young man’s palm itch. He stepped quickly to them, selecting two short-swords﻿—one for Kar Komak, the other for himself; also some trappings for his naked comrade.
+
+Then he started directly across the centre of the apartment among the sleeping Torquasians.
+
+Not a man of them moved until Carthoris had completed more than half of the short though dangerous journey. Then a fellow directly in his path turned restlessly upon his sleeping silks and furs.
+
+===Chinese===
+卡托里斯意识到，自己方才必定是从离那战士不到一英尺的地方走过的，八成把人家从睡梦里惊醒了。此刻要退回去已不可能，可要穿过那满屋沉睡的战士，看来也几乎同样没有可能。
+
+卡托里斯耸了耸宽阔的肩膀，两害相权取其轻。他小心翼翼地进屋。右手边靠墙立着几柄剑、几杆步枪和长矛——那是战士们堆在此处的备用兵器，一旦夜间警讯把他们从睡梦中惊起，伸手可及。每个睡着的人身边都躺着自己的兵器——从童年到死亡，这些东西从不离主人左右。
+
+看见了剑，年轻人手心发痒。他快步过去，挑了两柄短剑——一柄给卡·科马克，一柄留给自己；还给赤身的同伴拿了些装束。
+
+随后他径直穿过屋子中央，从沉睡的托夸斯人中间走过去。
+
+直到卡托里斯走完这段虽短却凶险的路程的大半，都没有一个人动。这时，正挡在他去路上的一个家伙在睡绸与毛皮里不安地翻了个身。
+
+===Original===
+The Heliumite paused above him, one of the short-swords in readiness should the warrior awaken. For what seemed an eternity to the young prince the green man continued to move uneasily upon his couch, then, as though actuated by springs, he leaped to his feet and faced the red man.
+
+Instantly Carthoris struck, but not before a savage grunt escaped the other’s lips. In an instant the room was in turmoil. Warriors leaped to their feet, grasping their weapons as they rose, and shouting to one another for an explanation of the disturbance.
+
+To Carthoris all within the room was plainly visible in the dim light reflected from without, for the further moon stood directly at zenith; but to the eyes of the newly-awakened green men objects as yet had not taken on familiar forms﻿—they but saw vaguely the figures of warriors moving about their apartment.
+
+Now one stumbled against the corpse of him whom Carthoris had slain. The fellow stooped and his hand came in contact with the cleft skull. He saw about him the giant figures of other green men, and so he jumped to the only conclusion that was open to him.
+
+“The Thurds!” he cried. “The Thurds are upon us! Rise, warriors of Torquas, and drive home your swords within the hearts of Torquas’ ancient enemies!”
+
+Instantly the green men began to fall upon one another with naked swords. Their savage lust of battle was aroused. To fight, to kill, to die with cold steel buried in their vitals! Ah, that to them was Nirvana.
+
+===Chinese===
+赫利乌姆人在他上方停住，一柄短剑待命，防那战士醒来。绿人在卧榻上辗转反侧，对年轻的王子来说漫长得像一整个永世，然后，那人像装了弹簧似的跳将起来，正对着红人。
+
+卡托里斯即刻出手，却还是慢了一步——对方唇间已漏出一声粗野的咕噜。顷刻间满屋大乱。战士们纷纷跳起，边起身边抓兵器，彼此呼喊着，追问出了什么乱子。
+
+对卡托里斯来说，屋内一切在从外面反射进来的微光里清晰可见，因为远月正当天顶；可在刚醒的绿人眼里，物件还没显出熟悉的形状——他们只依稀看见一个个战士的身影在屋里移动。
+
+这时有人绊在卡托里斯杀死的那具尸首上。那家伙俯下身，手碰到裂开的头颅。他看见四周都是绿人的魁伟身影，于是跳到了唯一能想到的结论上。
+
+「瑟尔德人（Thurds）！」他大喊，「瑟尔德人打来了！起来，托夸斯的战士们，把你们的剑捅进托夸斯宿敌的心窝里！」
+
+刹那间，绿人们便挥着出鞘的剑自相残杀起来。他们嗜战的野性被唤醒了。战斗，杀戮，带着插进要害的冰冷钢铁死去！啊，那于他们就是涅槃。
+
+===Original===
+Carthoris was quick to guess their error and take advantage of it. He knew that in the pleasure of killing they might fight on long after they had discovered their mistake, unless their attention was distracted by sight of the real cause of the altercation, and so he lost no time in continuing across the room to the doorway upon the opposite side, which opened into the inner court, where the savage thoats were squealing and fighting among themselves.
+
+Once here he had no easy task before him. To catch and mount one of these habitually rageful and intractable beasts was no child’s play under the best of conditions; but now, when silence and time were such important considerations, it might well have seemed quite hopeless to a less resourceful and optimistic man than the son of the great warlord.
+
+From his father he had learned much concerning the traits of these mighty beasts, and from Tars Tarkas, also, when he had visited that great green jeddak among his horde at Thark. So now he centred upon the work in hand all that he had ever learned about them from others and from his own experience, for he, too, had ridden and handled them many times.
+
+The temper of the thoats of Torquas appeared even shorter than their vicious cousins among the Tharks and Warhoons, and for a time it seemed unlikely that he should escape a savage charge on the part of a couple of old bulls that circled, squealing, about him; but at last he managed to get close enough to one of them to touch the beast. With the feel of his hand upon the sleek hide the creature quieted, and in answer to the telepathic command of the red man sank to its knees.
+
+In a moment Carthoris was upon its back, guiding it toward the great gate that leads from the courtyard through a large building at one end into an avenue beyond.
+
+The other bull, still squealing and enraged, followed after his fellow. There was no bridle upon either, for these strange creatures are controlled entirely by suggestion﻿—when they are controlled at all.
+
+Even in the hands of the giant green men bridle reins would be hopelessly futile against the mad savagery and mastodonic strength of the thoat, and so they are guided by that strange telepathic power with which the men of Mars have learned to communicate in a crude way with the lower orders of their planet.
+
+===Chinese===
+卡托里斯立刻猜破他们的错误，并加以利用。他知道，杀戮的快感会让他们即便发觉了误会也再打个没完，除非真凶现身岔开他们的注意。于是他抓紧时间继续穿过屋子，奔向对面那道门——门通向里面的围场，凶悍的索阿特正在那里嘶叫着互相打斗。
+
+一到这儿，摆在面前的可不是轻松差事。逮住并骑上这样一头惯常暴怒、桀骜难驯的畜生，即便在最好的条件下也绝非儿戏；何况眼下分秒必争、又须屏息敛声——换一个不像大统领之子那样足智多谋、乐观豁达的人，多半要觉得全然无望了。
+
+关于这些巨兽的习性，他从父亲那里学过许多，也从塔斯·塔卡斯那里学过——当年他去塔克，在那位伟大的绿人杰达克的部族中做客时。此刻，他把从旁人与自身经验中学到的一切都聚到眼前的活计上，因为他也曾多次骑乘、调教过它们。
+
+托夸斯的索阿特，性子似乎比它们在塔克人（Tharks）和瓦尔洪人（Warhoons）中的凶恶表亲还要暴躁。有一阵子，两头绕着他转圈嘶叫的老雄兽眼看就要发起凶猛冲撞，他似乎在劫难逃；但他终于挨近了其中一头，把手触到兽身上。手掌一贴上那油光水滑的皮，畜生便安静下来，应着红人的心灵感应指令，屈膝跪了下去。
+
+转瞬间卡托里斯已骑上它的背，引它奔向那扇大门——门从院子穿过一端的一栋大屋，通向外面的大道。
+
+另一头雄兽兀自嘶叫着、怒气冲冲，跟着同伴去了。两头都没笼头，因为这些奇特的生灵全凭暗示驾驭——它们若肯受驾驭的话。
+
+即便在绿人巨汉手里，缰绳笼头对付索阿特的疯狂凶暴和巨象般的力量也是全然无用，所以驭使他们的是那种奇异的心灵感应力——火星人凭它学会了与这颗行星上的低等生灵作粗浅的沟通。
+
+===Original===
+With difficulty Carthoris urged the two beasts to the gate, where, leaning down, he raised the latch. Then the thoat that he was riding placed his great shoulder to the skeel-wood planking, pushed through, and a moment later the man and the two beasts were swinging silently down the avenue to the edge of the plaza, where Kar Komak hid.
+
+Here Carthoris found considerable difficulty in subduing the second thoat, and as Kar Komak had never before ridden one of the beasts, it seemed a most hopeless job; but at last the bowman managed to scramble to the sleek back, and again the two beasts fled softly down the moss-grown avenues toward the open sea-bottom beyond the city.
+
+All that night and the following day and the second night they rode toward the northeast. No indication of pursuit developed, and at dawn of the second day Carthoris saw in the distance the waving ribbon of great trees that marked one of the long Barsoomian waterways.
+
+Immediately they abandoned their thoats and approached the cultivated district on foot. Carthoris also discarded the metal from his harness, or such of it as might serve to identify him as a Heliumite, or of royal blood, for he did not know to what nation belonged this waterway, and upon Mars it is always well to assume every man and nation your enemy until you have learned the contrary.
+
+It was mid-forenoon when the two at last entered one of the roads that cut through the cultivated districts at regular intervals, joining the arid wastes on either side with the great, white, central highway that follows through the centre from end to end of the far-reaching, threadlike farm lands.
+
+===Chinese===
+卡托里斯费了好大劲把两头畜生驱到门前，俯身拉开了门闩。随即，他骑的那头索阿特用巨大的肩膀顶住斯基尔木板，推门而出。片刻之后，一人两兽已悄然小跑着沿大道下行，来到广场边缘卡·科马克藏身的地方。
+
+在这里，降服第二头索阿特又让卡托里斯费了九牛二虎之力，而卡·科马克从未骑过这种畜生，这活儿看来全然无望；但弓手终于还是爬上了那油亮的兽背，两头畜生再度放轻蹄步，沿生苔的大道向城外开阔的海底奔去。
+
+他们整夜向东北而行，接着又是一整个白天，再一个整夜。没有一点遭追击的迹象。第二天拂晓，卡托里斯望见远处一带高树连成的起伏绿带，那正是一条巴苏姆长渠的标志。
+
+两人立刻舍弃索阿特，徒步走近耕作区。卡托里斯还摘掉了挽具上的金属饰件——凡可能表明他是赫利乌姆人、是王族血统的都摘了，因为他不知道这条水渠属于哪国。在火星上，把每个男人、每个国家都当作敌人，直到查明相反，永远是稳妥之法。
+
+上午过半，两人终于踏上一条道路。这样的道路每隔一段便穿过耕作区，把两侧的干旱荒原与那条伟大的中央白色大道连接起来——大道纵贯那一望无际、线一样细长的农田，从这头直通那头。
+
+===Original===
+The high wall surrounding the fields served as a protection against surprise by raiding green hordes, as well as keeping the savage banths and other carnivora from the domestic animals and the human beings upon the farms.
+
+Carthoris stopped before the first gate he came to, pounding for admission. The young man who answered his summons greeted the two hospitably, though he looked with considerable wonder upon the white skin and auburn hair of the bowman.
+
+After he had listened for a moment to a partial narration of their escape from the Torquasians, he invited them within, took them to his house and bade the servants there prepare food for them.
+
+As they waited in the low-ceiled, pleasant living room of the farmhouse until the meal should be ready, Carthoris drew his host into conversation that he might learn his nationality, and thus the nation under whose dominion lay the waterway where circumstance had placed him.
+
+“I am Hal Vas,” said the young man, “son of Vas Kor, of Dusar, a noble in the retinue of Astok, Prince of Dusar. At present I am Dwar of the Road for this district.”
+
+===Chinese===
+环田的高墙一防绿人部族来袭劫掠，二挡凶猛的班斯和其他食肉兽，护着农场上的家畜与人。
+
+卡托里斯在遇到的第一道门前停下，叩门求进。应门的年轻人殷勤地招呼了他们俩，只是打量弓手那白皮肤、赤褐色头发时，眼里满是惊奇。
+
+他听了一小段他们逃出托夸斯人之手的经过，便请他们进院，领他们到自家宅中，吩咐仆人备饭。
+
+两人在农舍天花低矮、清爽宜人的起居室里等饭好，卡托里斯引着主人攀谈，好探明他的国籍，从而查明这条水渠——命运把他抛到的地方——究竟在哪国治下。
+
+「我叫哈尔·瓦斯（Hal Vas），」年轻人说，「杜萨尔人，瓦斯·科尔之子，杜萨尔王子阿斯托克扈从中的一名贵族。眼下我是本区的道路德瓦尔（Dwar of the Road）。」
+
+===Original===
+Carthoris was very glad that he had not disclosed his identity, for though he had no idea of anything that had transpired since he had left Helium, or that Astok was at the bottom of all his misfortunes, he well knew that the Dusarian had no love for him, and that he could hope for no assistance within the dominions of Dusar.
+
+“And who are you?” asked Hal Vas. “By your appearance I take you for a fighting man, but I see no insignia upon your harness. Can it be that you are a panthan?”
+
+Now, these wandering soldiers of fortune are common upon Barsoom, where most men love to fight. They sell their services wherever war exists, and in the occasional brief intervals when there is no organized warfare between the red nations, they join one of the numerous expeditions that are constantly being dispatched against the green men in protection of the waterways that traverse the wilder portions of the globe.
+
+When their service is over they discard the metal of the nation they have been serving until they shall have found a new master. In the intervals they wear no insignia, their war-worn harness and grim weapons being sufficient to attest their calling.
+
+===Chinese===
+卡托里斯暗自庆幸没有暴露身份。虽然他全然不知离开赫利乌姆后发生的一切，也不知道阿斯托克正是他一切灾祸的根子，但他很清楚杜萨尔人对他没有好感，在杜萨尔疆域之内休想指望任何援助。
+
+「那么你是谁？」哈尔·瓦斯问，「看你这副模样，是个打仗的行伍中人，可你挽具上又没有徽记。莫非你是个潘森（panthan）？」
+
+这类四处漂泊的雇佣兵在巴苏姆很常见——那里大多数男人都好战。哪里有战争，他们就把力气卖到哪里。红人诸国之间偶尔短暂无战事的间歇里，他们便加入一场场远征——此类征讨源源不断地派往绿人那边，为的是保护那些穿越蛮荒之地的水渠。
+
+一桩差事完结，他们便摘下所效力国家的金属徽记，直到寻得新主。间歇期里他们不佩任何徽记，那身久经战阵的挽具和寒光凛凛的兵器，足以表明他们的营生。
+
+===Original===
+The suggestion was a happy one, and Carthoris embraced the chance it afforded to account satisfactorily for himself. There was, however, a single drawback. In times of war such panthans as happened to be within the domain of a belligerent nation were compelled to don the insignia of that nation and fight with her warriors.
+
+As far as Carthoris knew Dusar was not at war with any other nation, but there was never any telling when one red nation would be flying at the throat of a neighbour, even though the great and powerful alliance at the head of which was his father, John Carter, had managed to maintain a long peace upon the greater portion of Barsoom.
+
+A pleasant smile lighted Hal Vas’ face as Carthoris admitted his vocation.
+
+“It is well,” exclaimed the young man, “that you chanced to come hither, for here you will find the means of obtaining service in short order. My father, Vas Kor, is even now with me, having come hither to recruit a force for the new war against Helium.”
+
+===Chinese===
+这提议来得正好，卡托里斯抓住机会，把自己的来历圆了过去。不过有一桩小小的不利：战时，凡恰在交战国境内的潘森，都得披上该国的徽记，与其战士并肩作战。
+
+就卡托里斯所知，杜萨尔眼下没有和任何国家交战，可红人诸国几时掐住邻国咽喉，从来没个准——纵然由他父亲约翰·卡特挂帅的那个强大联盟，已设法在巴苏姆大部维持了长久的和平。
+
+卡托里斯认下自己的行当，哈尔·瓦斯脸上漾起一团喜滋滋的笑。
+
+「太好了，」年轻人高声道，「你来得正巧，在这儿，你很快就能找到投军的机会。我父亲瓦斯·科尔眼下就在我这里——他正是来此为对赫利乌姆的新战争招募一支兵马的。」
+
 ## XII To Save Dusar / 拯救杜萨尔
 
 ===Original===
@@ -5138,216 +4816,6 @@ Half an hour later he was interviewing an officer high in the navy of Dusar.
 「去南边了，去了那条沿托夸斯边缘走的大水道，」对方答道，「他儿子哈尔·瓦斯（Hal Vas）在那边当道路德瓦尔，瓦斯·科尔是去农场劳工里募兵的。」
 
 「好。」阿斯托克说。又过了半小时，他已乘着他那艘最快的飞船升上杜萨尔的高空。
-
-## III Treachery / 背叛
-
-===Original===
-The day following the coming of Vas Kor to the palace of the Prince of Helium great excitement reigned throughout the twin cities, reaching its climax in the palace of Carthoris. Word had come of the abduction of Thuvia of Ptarth from her father’s court, and with it the veiled hint that the Prince of Helium might be suspected of considerable knowledge of the act and the whereabouts of the princess.
-
-In the council chamber of John Carter, Warlord of Mars, was Tardos Mors, Jeddak of Helium; Mors Kajak, his son, Jed of Lesser Helium; Carthoris, and a score of the great nobles of the empire.
-
-“There must be no war between Ptarth and Helium, my son,” said John Carter. “That you are innocent of the charge that has been placed against you by insinuation, we well know; but Thuvan Dihn must know it well, too.
-
-“There is but one who may convince him, and that one be you. You must hasten at once to the court of Ptarth, and by your presence there as well as by your words assure him that his suspicions are groundless. Bear with you the authority of the Warlord of Barsoom, and of the Jeddak of Helium to offer every resource of the allied powers to assist Thuvan Dihn to recover his daughter and punish her abductors, whomsoever they may be.
-
-“Go! I know that I do not need to urge upon you the necessity for haste.”
-
-Carthoris left the council chamber, and hastened to his palace.
-
-===Chinese===
-瓦斯·科尔造访赫利乌姆王子王宫的第二天，双城上下人心惶惶，一片哗然，而这喧腾在卡托里斯的王宫里达到了顶点。消息传来：普塔斯的图维亚在她父王的宫廷被人劫走；随消息一同传来的，还有一层遮遮掩掩的暗示——赫利乌姆王子很可能对这桩勾当和公主的下落都知情不少。
-
-火星大统领约翰·卡特的议事厅里，坐着赫利乌姆杰达克塔多斯·莫尔斯、其子小赫利乌姆杰德莫尔斯·卡杰克（Mors Kajak）、卡托里斯，以及帝国的一二十位大贵族。
-
-「普塔斯与赫利乌姆之间绝不能开战，我的儿，」约翰·卡特说，「旁人含沙射影加在你身上的罪名，你是清白的，这我们清楚得很；可图万·丁也必须同样清楚。
-
-「能让他信服的只有一人，那人就是你。你必须即刻赶赴普塔斯宫廷，用你的亲临其境，再加上你的言辞，让他相信他的疑心毫无根据。带上巴苏姆大统领和赫利乌姆杰达克的授权，向他提出：盟邦的一切力量任凭调遣，助图万·丁寻回爱女、惩办劫持者——不管他们是谁。
-
-「去吧！我知道，事不宜迟这四个字，用不着我来叮嘱你。」
-
-卡托里斯离开议事厅，匆匆回宫。
-
-===Original===
-Here slaves were busy in a moment setting things to rights for the departure of their master. Several worked about the swift flier that would bear the Prince of Helium rapidly toward Ptarth.
-
-At last all was done. But two armed slaves remained on guard. The setting sun hung low above the horizon. In a moment darkness would envelop all.
-
-One of the guardsmen, a giant of a fellow across whose right cheek there ran a thin scar from temple to mouth, approached his companion. His gaze was directed beyond and above his comrade. When he had come quite close he spoke.
-
-“What strange craft is that?” he asked.
-
-The other turned about quickly to gaze heavenward. Scarce was his back turned toward the giant than the short-sword of the latter was plunged beneath his left shoulder blade, straight through his heart.
-
-Voiceless, the soldier sank in his tracks﻿—stone dead. Quickly the murderer dragged the corpse into the black shadows within the hangar. Then he returned to the flier.
-
-===Chinese===
-王宫里的奴隶们顷刻间忙碌起来，为主人的启程打点一切。几个奴隶围着那艘轻捷的飞船忙活——它就要载着赫利乌姆王子飞速赶往普塔斯。
-
-一切终于停当。只剩两名持械的奴隶留守警戒。落日低悬在天际线上，转眼间黑暗便将吞没一切。
-
-两名卫士中的一个——一条大汉，右颊上横着一道从太阳穴直到嘴角的细疤——朝同伴走了过去。他的目光越过同伴的头顶，望向远处天上。走到近前，他开了口。
-
-「那是个什么怪飞船？」他问。
-
-同伴霍地转过身去，仰头望天。他的背刚一转向那大汉，后者的短剑便已刺进他的左肩胛骨下，直贯心脏。
-
-那士兵一声没吭，就地栽倒——死透了。凶手飞快把尸体拖进机库的黑影里，随后回到飞船旁。
-
-===Original===
-Drawing a cunningly wrought key from his pocket-pouch, he removed the cover of the right-hand dial of the controlling destination compass. For a moment he studied the construction of the mechanism beneath. Then he returned the dial to its place, set the pointer, and removed it again to note the resultant change in the position of the parts affected by the act.
-
-A smile crossed his lips. With a pair of cutters he snipped off the projection which extended through the dial from the external pointer﻿—now the latter might be moved to any point upon the dial without affecting the mechanism below. In other words, the eastern hemisphere dial was useless.
-
-Now he turned his attention to the western dial. This he set upon a certain point. Afterward he removed the cover of this dial also, and with keen tool cut the steel finger from the under side of the pointer.
-
-As quickly as possible he replaced the second dial cover, and resumed his place on guard. To all intents and purposes the compass was as efficient as before; but, as a matter of fact, the moving of the pointers upon the dials resulted now in no corresponding shift of the mechanism beneath﻿—and the device was set, immovably, upon a destination of the slave’s own choosing.
-
-Presently came Carthoris, accompanied by but a handful of his gentlemen. He cast but a casual glance upon the single slave who stood guard. The fellow’s thin, cruel lips, and the sword-cut that ran from temple to mouth aroused the suggestion of an unpleasant memory within him. He wondered where Saran Tal had found the man﻿—then the matter faded from his thoughts, and in another moment the Prince of Helium was laughing and chatting with his companions, though below the surface his heart was cold with dread, for what contingencies confronted Thuvia of Ptarth he could not even guess.
-
-First to his mind, naturally, had sprung the thought that Astok of Dusar had stolen the fair Ptarthian; but almost simultaneously with the report of the abduction had come news of the great fêtes at Dusar in honour of the return of the jeddak’s son to the court of his father.
-
-===Chinese===
-他从随身袋里掏出一把做工精巧的钥匙，卸下导航目的地罗盘右侧刻度盘的护盖。他端详了一会儿底下机关的构造。然后他把刻度盘装回原位，拨动指针，再拆下来，察看这一动作在相关部件位置上造成的变化。
-
-一丝笑意掠过他的唇边。他用一把钳子，把外指针穿过刻度盘伸进去的那截凸销剪断——这下外指针随你拨到盘面上哪一点，都影响不到下面的机关了。换句话说，东半球刻度盘成了一只摆设。
-
-接着他捣鼓起西面的刻度盘。他把指针拨到某一点上，随后也卸下这只刻度盘的护盖，用一件锋利的工具把指针底面的钢销齐根切断。
-
-他以最快的速度装回第二只护盖，回到岗位上继续警戒。这罗盘看上去一切照旧，照旧好用；可实际上，如今任你在盘面上拨动指针，底下的机关再不会跟着移动分毫——整具装置已死死锁定在奴隶自己选定的一个目的地上。
-
-不多时卡托里斯来了，身边只跟着寥寥几位侍臣。他对单独值守的那名奴隶只随意瞥了一眼。那人两片薄薄的刻薄嘴唇，还有那道从太阳穴划到嘴角的剑疤，让他隐隐勾起一段不愉快的记忆。他纳闷萨兰·塔尔（Saran Tal）是从哪儿找来的这么个人——随即这事便从脑子里淡去了；转眼间，赫利乌姆王子已与同伴们谈笑起来，只是笑容底下，他的心被恐惧冻得冰凉——图维亚此刻会面临怎样的凶险，他连猜都无法猜。
-
-他脑中先跳出的念头，自然是杜萨尔的阿斯托克掳走了美丽的普塔斯公主；可与劫持的消息几乎同时传来的，还有杜萨尔正大摆庆典、庆祝杰达克之子回朝的消息。
-
-===Original===
-It could not have been he, thought Carthoris, for on the very night that Thuvia was taken Astok had been in Dusar, and yet﻿—
-
-He entered the flier, exchanging casual remarks with his companions as he unlocked the mechanism of the compass and set the pointer upon the capital city of Ptarth.
-
-With a word of farewell he touched the button which controlled the repulsive rays, and as the flier rose lightly into the air, the engine purred in answer to the touch of his finger upon a second button, the propellers whirred as his hand drew back the speed lever, and Carthoris, Prince of Helium, was off into the gorgeous Martian night beneath the hurtling moons and the million stars.
-
-Scarce had the flier found its speed ere the man, wrapping his sleeping silks and furs about him, stretched at full length upon the narrow deck to sleep.
-
-But sleep did not come at once at his bidding.
-
-Instead, his thoughts ran riot in his brain, driving sleep away. He recalled the words of Thuvia of Ptarth, words that had half assured him that she loved him; for when he had asked her if she loved Kulan Tith, she had answered only that she was promised to him.
-
-===Chinese===
-不会是他，卡托里斯想，因为图维亚被劫的那天夜里，阿斯托克远在杜萨尔。然而——
-
-他登上飞船，一面与同伴闲话，一面打开罗盘的机括，把指针拨到普塔斯的都城上。
-
-道别的话音里，他按下控制反射线的按钮，飞船轻轻腾空；他的手指再按第二个按钮，引擎便低吼着应答；他拉开提速杆，螺旋桨嗡然飞转——赫利乌姆王子卡托里斯，就此扑进飞掠的双月与满天繁星之下那片瑰丽的火星之夜。
-
-飞船刚提上速度，他便裹起睡用的丝绸与毛皮，直挺挺躺在窄窄的甲板上，准备睡觉。
-
-可睡意并不听他召唤，说来就来。
-
-乱纷纷的思绪反倒在他脑子里横冲直撞，把睡意驱得一干二净。他想起普塔斯的图维亚说过的那些话——那些曾让他半信她爱着他的话；因为当他问她是否爱库兰·提斯时，她只回答，自己已许配给了他。
-
-===Original===
-Now he saw that her reply was open to more than a single construction. It might, of course, mean that she did not love Kulan Tith; and so, by inference, be taken to mean that she loved another.
-
-But what assurance was there that the other was Carthoris of Helium?
-
-The more he thought upon it the more positive he became that not only was there no assurance in her words that she loved him, but none either in any act of hers. No, the fact was, she did not love him. She loved another. She had not been abducted﻿—she had fled willingly with her lover.
-
-With such pleasant thoughts filling him alternately with despair and rage, Carthoris at last dropped into the sleep of utter mental exhaustion.
-
-The breaking of the sudden dawn found him still asleep. His flier was rushing swiftly above a barren, ochre plain﻿—the world-old bottom of a long-dead Martian sea.
-
-===Chinese===
-如今他咂摸出，她那句回答不止一种解法。当然，它可能意味着她不爱库兰·提斯；而由此推论，也就可以理解为：她另有所爱。
-
-可凭什么担保那「另一个人」就是赫利乌姆的卡托里斯呢？
-
-他越想越确信：不但她的话里寻不出爱他的凭据，她的一举一动里也同样没有。不，事实是，她不爱他。她另有所爱。她不是被劫走的——她是心甘情愿随情人私奔的。
-
-就让这些「美妙」的念头轮番把绝望和愤怒灌进胸中，卡托里斯终于坠入了心力交瘁的沉睡。
-
-火星骤亮的天光破晓时，他仍在酣睡。他的飞船正飞掠过一片贫瘠的赭色平原——那是一处亘古的死火星海底。
-
-===Original===
-In the distance rose low hills. Toward these the craft was headed. As it approached them, a great promontory might have been seen from its deck, stretching out into what had once been a mighty ocean, and circling back once more to enclose the forgotten harbour of a forgotten city, which still stretched back from its deserted quays, an imposing pile of wondrous architecture of a long-dead past.
-
-The countless dismal windows, vacant and forlorn, stared, sightless, from their marble walls; the whole sad city taking on the semblance of scattered mounds of dead men’s sun-bleached skulls﻿—the casements having the appearance of eyeless sockets, the portals, grinning jaws.
-
-Closer came the flier, but now its speed was diminishing﻿—yet this was not Ptarth.
-
-Above the central plaza it stopped, slowly settling Marsward. Within a hundred yards of the ground it came to rest, floating gently in the light air, and at the same instant an alarm sounded at the sleeper’s ear.
-
-Carthoris sprang to his feet. Below him he looked to see the teeming metropolis of Ptarth. Beside him, already, there should have been an air patrol.
-
-He gazed about in bewildered astonishment. There indeed was a great city, but it was not Ptarth. No multitudes surged through its broad avenues. No signs of life broke the dead monotony of its deserted rooftops. No gorgeous silks, no priceless furs lent life and colour to the cold marble and the gleaming ersite.
-
-===Chinese===
-远处隆起几道低矮的丘陵，飞船正朝那边飞去。临近时，从甲板上可以望见一道巨大的海岬伸进昔日的大洋，又回环拢起，围出一座被遗忘之城那被遗忘的港湾；从荒废的码头往里，那座城依旧铺陈开去，一片远逝年代留下的恢弘奇构，气象森然。
-
-数不清的窗户凄凄惨惨，空洞、茫然而又孤寂，从大理石墙里直勾勾地瞪着外面，却视而不见；整座愁城活像一堆堆散落的、被太阳晒白的死人骷髅——窗洞成了没有眼珠的眼窝，门户成了咧开的颚骨。
-
-飞船越逼越近，速度却在减慢——可这里不是普塔斯。
-
-在城市中央广场的上空，它停住了，缓缓向火星地面沉降。离地不到一百码时，它稳稳悬住，在稀薄的大气里轻轻浮动；也就在这一瞬，一阵警铃在熟睡者的耳边响起。
-
-卡托里斯一跃而起。他低头，指望看到普塔斯那熙熙攘攘的都城；身旁呢，早该有空中巡逻艇过来盘查了。
-
-他茫然四顾，惊愕不已。眼前确乎是一座大城，却不是普塔斯。宽阔的街道上不见人流涌动；荒凉的屋顶上，没有一丝生的气息打破那死寂的单调。没有华丽的丝绸，没有价值连城的毛皮，给冰冷的大理石与莹亮的厄尔赛特添上半点生气与色彩。
-
-===Original===
-No patrol boat lay ready with its familiar challenge. Silent and empty lay the great city﻿—empty and silent the surrounding air.
-
-What had happened?
-
-Carthoris examined the dial of his compass. The pointer was set upon Ptarth. Could the creature of his genius have thus betrayed him? He would not believe it.
-
-Quickly he unlocked the cover, turning it back upon its hinge. A single glance showed him the truth, or at least a part of it﻿—the steel projection that communicated the movement of the pointer upon the dial to the heart of the mechanism beneath had been severed.
-
-Who could have done the thing﻿—and why?
-
-Carthoris could not hazard even a faint guess. But the thing now was to learn in what portion of the world he was, and then take up his interrupted journey once more.
-
-===Chinese===
-没有巡逻艇待命发出熟悉的那声盘查。大城静卧，空无一人——四周的天空，也空空荡荡，寂然无声。
-
-这是怎么了？
-
-卡托里斯察看罗盘的刻度盘。指针正对着普塔斯。莫非他自己天才的造物就这样背叛了他？他不肯相信。
-
-他迅速开锁掀起护盖。只一眼，他便看清了真相——至少是真相的一部分：那根把盘面指针的拨动传进底下机关心脏的钢销，已被切断了。
-
-这事会是谁干的——又为什么？
-
-卡托里斯连一丝影子也猜不出来。但眼下要紧的是先弄清自己身处这世界的哪一角，然后再把中断的旅程续上。
-
-===Original===
-If it had been the purpose of some enemy to delay him, he had succeeded well, thought Carthoris, as he unlocked the cover of the second dial, the first having shown that its pointer had not been set at all.
-
-Beneath the second dial he found the steel pin severed as in the other, but the controlling mechanism had first been set for a point upon the western hemisphere.
-
-He had just time to judge his location roughly at some place southwest of Helium, and at a considerable distance from the twin cities, when he was startled by a woman’s scream beneath him.
-
-Leaning over the side of the flier, he saw what appeared to be a red woman being dragged across the plaza by a huge green warrior﻿—one of those fierce, cruel denizens of the dead sea-bottoms and deserted cities of dying Mars.
-
-Carthoris waited to see no more. Reaching for the control board, he sent his craft racing plummet-like toward the ground.
-
-The green man was hurrying his captive toward a huge thoat that browsed upon the ochre vegetation of the once scarlet-gorgeous plaza. At the same instant a dozen red warriors leaped from the entrance of a nearby ersite palace, pursuing the abductor with naked swords and shouts of rageful warning.
-
-Once the woman turned her face upward toward the falling flier, and in the single swift glance Carthoris saw that it was Thuvia of Ptarth!
-
-===Chinese===
-卡托里斯一面打开第二只刻度盘的护盖，一面想：倘若这是哪个仇家存心拖延他，那人家可是大功告成了——第一只盘已经表明，它的指针压根没被设定过。
-
-第二只刻度盘下面，他发现钢销同样被人切断；不同者，是那控制机关先已被拨到了西半球上的某一点。
-
-他刚来得及大致判断出自己的方位——赫利乌姆西南某处，离双城已相当遥远——脚底下忽然传来一声女子的尖叫，吓得他心头一凛。
-
-他从船舷探身望去，只见一个红种女子正被一个高大的绿人武士拖过广场——正是那些凶蛮暴戾的居民，出没在垂死火星的死海底与废城里。
-
-卡托里斯没再看下去。他一把够到操纵板，让飞船如坠石般直冲地面。
-
-那绿人正押着俘虏，急急奔向一头大索阿特——它正在广场昔日猩红绚烂、今已枯赭的植被上啃食。同一时刻，十几名红肤武士从近旁一座厄尔赛特宫殿的门里冲出，提着出鞘的剑，怒喝着警告，追击那劫人者。
-
-那女子一度仰起脸，望向急坠的飞船；就这电光石火的一瞥，卡托里斯看清了——那是普塔斯的图维亚！
 
 ## XIII Turjun, the Panthan / 潘森图尔均
 
@@ -5822,3 +5290,535 @@ Once more he sighted the top of the cage that held Astok and Vas Kor. An instant
 卡托里斯让升降舱在王宫偏上的一层猛地停住。他打开门，抓起那奴隶纹丝不动的身子推出舱外，扔在楼层地上，随后砰地关上栅门，继续下坠。
 
 他再一次望见载着阿斯托克与瓦斯·科尔的那架舱顶。眨眼间它停住了；他也将自己的舱停稳，正看见那两人从那边走廊的一处出口消失了。
+
+## XIV Kulan Tith’s Sacrifice / XIV 库兰·提斯的牺牲
+
+===Original===
+The morning of the second day of her incarceration in the east tower of the palace of Astok, Prince of Dusar, found Thuvia of Ptarth waiting in dull apathy the coming of the assassin.
+
+She had exhausted every possibility of escape, going over and over again the door and the windows, the floor and the walls.
+
+The solid ersite slabs she could not even scratch; the tough Barsoomian glass of the windows would have shattered to nothing less than a heavy sledge in the hands of a strong man. The door and the lock were impregnable. There was no escape. And they had stripped her of her weapons so that she could not even anticipate the hour of her doom, thus robbing them of the satisfaction of witnessing her last moments.
+
+===Chinese===
+被囚在杜萨尔王子阿斯托克宫殿东塔里的第二天早晨，普塔斯的图维亚正麻木而黯然地等待着刺客的到来。
+
+她已穷尽了逃走的一切可能，把门和窗、地板和墙壁翻来覆去查验了一遍又一遍。
+
+坚实的厄尔赛特石板她连一道划痕都刻不出；窗户上那坚韧的巴苏姆玻璃，若非壮汉抡起的重锤，什么都砸它不碎。门和锁固若金汤。无路可逃。他们还缴去了她的武器，免得她抢在死期之前自行了断，从而剥夺他们亲眼目睹她临终时刻的快意。
+
+===Original===
+When would they come? Would Astok do the deed with his own hands? She doubted that he had the courage for it. At heart he was a coward—she had known it since first she had heard him brag as, a visitor at the court of her father, he had sought to impress her with his valour.
+
+She could not help but compare him with another. And with whom would an affianced bride compare an unsuccessful suitor? With her betrothed? And did Thuvia of Ptarth now measure Astok of Dusar by the standards of Kulan Tith, Jeddak of Kaol?
+
+She was about to die; her thoughts were her own to do with as she pleased; yet furthest from them was Kulan Tith. Instead the figure of the tall and comely Heliumite filled her mind, crowding therefrom all other images.
+
+She dreamed of his noble face, the quiet dignity of his bearing, the smile that lit his eyes as he conversed with his friends, and the smile that touched his lips as he fought with his enemies—the fighting smile of his Virginian sire.
+
+And Thuvia of Ptarth, true daughter of Barsoom, found her breath quickening and heart leaping to the memory of this other smile—the smile that she would never see again. With a little half-sob the girl sank to the pile of silks and furs that were tumbled in confusion beneath the east windows, burying her face in her arms.
+
+===Chinese===
+他们什么时候会来？阿斯托克会亲自动手吗？她怀疑他没有这个胆量。他骨子里是个懦夫——打从当年他以宾客身份造访她父王的宫廷、口沫横飞地想拿勇武折服她时，她就看透了这一点。
+
+她禁不住把他同另一个人相比。一个订了婚的新娘，会把求亲不成的男子同谁相比？同她的未婚夫吗？普塔斯的图维亚此刻，是在用考尔杰达克库兰·提斯的标准来衡量杜萨尔的阿斯托克吗？
+
+她就要死了；思绪任凭自己支配；然而离得最远的，恰是库兰·提斯。充盈她心间的，反而是那个高大俊美的赫利乌姆人的身影，把其余一切形象都挤了出去。
+
+她回想他高贵的面容，他沉静威严的仪态，他与朋友交谈时点亮双眼的微笑，还有他与敌人交手时掠上唇边的微笑——那是他弗吉尼亚父亲传下的、战斗中的微笑。
+
+普塔斯的图维亚，巴苏姆真正的女儿，一想起这另一种微笑——那她再也见不到的微笑——呼吸便不由得急促起来，心也怦怦直跳。姑娘发出一声似泣非泣的轻叹，颓然倒进东窗下散乱堆着的丝绸与毛皮堆里，把脸深深埋进臂弯。
+
+===Original===
+In the corridor outside her prison-room two men had paused in heated argument.
+
+“I tell you again, Astok,” one was saying, “that I shall not do this thing unless you be present in the room.”
+
+There was little of the respect due royalty in the tone of the speaker’s voice. The other, noting it, flushed.
+
+“Do not impose too far upon my friendship for you, Vas Kor,” he snapped. “There is a limit to my patience.”
+
+“There is no question of royal prerogative here,” returned Vas Kor. “You ask me to become an assassin in your stead, and against your jeddak’s strict injunctions. You are in no position, Astok, to dictate to me; but rather should you be glad to accede to my reasonable request that you be present, thus sharing the guilt with me. Why should I bear it all?”
+
+The younger man scowled, but he advanced toward the locked door, and as it swung in upon its hinges, he entered the room beyond at the side of Vas Kor.
+
+===Chinese===
+监房外的走廊里，两个男人停下脚步，正激烈地争执。
+
+「我再跟你说一遍，阿斯托克，」其中一个道，「除非你本人在场，否则这事我不干。」
+
+说话人的语气里几乎没有对王族的应有敬意。另一个听了，涨红了脸。
+
+「别把我对你的友谊透支得太狠，瓦斯·科尔，」他厉声道，「我的忍耐是有限度的。」
+
+「这里谈不上什么王族特权，」瓦斯·科尔回敬道，「你是要我替你去当刺客，还是违抗你家杰达克的严令。阿斯托克，你根本没资格对我发号施令；倒应该庆幸我提的要求合情合理——要你在场，与你分担罪责。凭什么让我一人承担？」
+
+年轻的那位沉下脸，但仍朝紧锁的门走去。门枢一转，门开了，他随瓦斯·科尔走进房间。
+
+===Original===
+Across the chamber the girl, hearing them enter, rose to her feet and faced them. Under the soft copper of her skin she blanched just a trifle; but her eyes were brave and level, and the haughty tilt of her firm little chin was eloquent of loathing and contempt.
+
+“You still prefer death?” asked Astok.
+
+“To *you*, yes,” replied the girl coldly.
+
+The Prince of Dusar turned to Vas Kor and nodded. The noble drew his short-sword and crossed the room toward Thuvia.
+
+“Kneel!” he commanded.
+
+===Chinese===
+房间那头，姑娘听见有人进来，起身面对他们。柔软的铜色皮肤下，她微微泛白；但她的眼神勇敢而平直，紧绷的小下巴傲然扬起，写满了憎恶与轻蔑。
+
+「你还是宁死不从？」阿斯托克问。
+
+「对*你*，宁死不从。」姑娘冷冷地答。
+
+杜萨尔王子转向瓦斯·科尔点了点头。贵族抽出短剑，穿过房间走向图维亚。
+
+「跪下！」他喝令道。
+
+===Original===
+“I prefer to die standing,” she replied.
+
+“As you will,” said Vas Kor, feeling the point of his blade with his left thumb. “In the name of Nutus, Jeddak of Dusar!” he cried, and ran quickly toward her.
+
+“In the name of Carthoris, Prince of Helium!” came in low tones from the doorway.
+
+Vas Kor turned to see the panthan he had recruited at his son’s house leaping across the floor toward him. The fellow brushed past Astok with an: “After him, you—calot!”
+
+===Chinese===
+「我宁愿站着死。」她答道。
+
+「悉听尊便。」瓦斯·科尔说着，用左手拇指试了试剑锋。「以杜萨尔杰达克努图斯之名！」他大喝一声，快步朝她冲去。
+
+「以赫利乌姆王子卡托里斯之名！」门口传来低沉的喝声。
+
+瓦斯·科尔回头，看见自己在他儿子府上招募的那个潘森正飞身跃过地板朝他扑来。那人擦过阿斯托克身边时甩下一句：「追上来啊，你这——畜生！」
+
+===Original===
+Vas Kor wheeled to meet the charging man.
+
+“What means this treason?” he cried.
+
+Astok, with bared sword, leaped to Vas Kor’s assistance. The panthan’s sword clashed against that of the noble, and in the first encounter Vas Kor knew that he faced a master swordsman.
+
+Before he half realized the stranger’s purpose he found the man between himself and Thuvia of Ptarth, at bay facing the two swords of the Dusarians. But he fought not like a man at bay. Ever was he the aggressor, and though always he kept his flashing blade between the girl and her enemies, yet he managed to force them hither and thither about the room, calling to the girl to follow close behind him.
+
+Until it was too late neither Vas Kor nor Astok dreamed of that which lay in the panthan’s mind; but at last as the fellow stood with his back toward the door, both understood—they were penned in their own prison, and now the intruder could slay them at his will, for Thuvia of Ptarth was bolting the door at the man’s direction, first taking the key from the opposite side, where Astok had left it when they had entered.
+
+===Chinese===
+瓦斯·科尔旋身迎向扑来之人。
+
+「这算什么叛逆行径？」他喝道。
+
+阿斯托克拔剑在手，跃上前为瓦斯·科尔助阵。潘森的剑与贵族的剑铿然相击，第一个回合下来，瓦斯·科尔便知自己面对的是一位剑术大师。
+
+他还没弄清这陌生人的意图，就发现对方已插到他自己与普塔斯的图维亚之间，只身面对杜萨尔人的两柄剑，俨然一头被逼入绝境的困兽。可他打起来全然不像困兽。他永远是进攻的一方；尽管那柄飞闪的剑始终横在姑娘与她的敌人之间，他却仍能逼得两人在房间里东奔西走，口中还唤着姑娘紧紧跟在他身后。
+
+直到为时已晚，瓦斯·科尔和阿斯托克才恍然猜到这潘森心中所图；最后，当那人背抵房门而立时，两人终于明白——他们被反困在了自己设的牢房里，如今这闯入者可以随心所欲宰了他们，因为普塔斯的图维亚正依他的指示在闩门，还先把钥匙从另一侧拔了下来——那是他们进来时阿斯托克留在那儿的。
+
+===Original===
+Astok, as was his way, finding that the enemy did not fall immediately before their swords, was leaving the brunt of the fighting to Vas Kor, and now as his eyes appraised the panthan carefully they presently went wider and wider, for slowly he had come to recognize the features of the Prince of Helium.
+
+The Heliumite was pressing close upon Vas Kor. The noble was bleeding from a dozen wounds. Astok saw that he could not for long withstand the cunning craft of that terrible sword hand.
+
+“Courage, Vas Kor!” he whispered in the other’s ear. “I have a plan. Hold him but a moment longer and all will be well,” but the balance of the sentence, “with Astok, Prince of Dusar,” he did not voice aloud.
+
+Vas Kor, dreaming no treachery, nodded his head, and for a moment succeeded in holding Carthoris at bay. Then the Heliumite and the girl saw the Dusarian prince run swiftly to the opposite side of the chamber, touch something in the wall that sent a great panel swinging inward, and disappear into the black vault beyond.
+
+It was done so quickly that by no possibility could they have intercepted him. Carthoris, fearful lest Vas Kor might similarly elude him, or Astok return immediately with reinforcements, sprang viciously in upon his antagonist, and a moment later the headless body of the Dusarian noble rolled upon the ersite floor.
+
+===Chinese===
+阿斯托克素来如此，一见敌人没有立刻倒在他们的剑下，便把厮杀的重头全推给瓦斯·科尔。此刻他细细打量那潘森，眼睛越睁越大——他渐渐认出了赫利乌姆王子的容貌。
+
+赫利乌姆人步步紧逼瓦斯·科尔。贵族身上十来处伤口淌着血。阿斯托克看得出，那可怕的持剑之手的刁钻功夫，他撑不了多久。
+
+「撑住，瓦斯·科尔！」他在对方耳边低语，「我有个法子。再拖住他片刻，一切都会好起来」——只是这后半句「对杜萨尔王子阿斯托克而言」，他没有说出口。
+
+瓦斯·科尔毫无戒心，点了点头，一时之间果然把卡托里斯拖住了。随后，赫利乌姆人和姑娘便见那杜萨尔王子疾奔到房间另一侧，在墙上按了一下什么，一面巨大的壁板随即向内旋开，他消失在后面的黑洞里。
+
+这一切快得他们根本来不及拦截。卡托里斯生怕瓦斯·科尔也如法脱身，或者阿斯托克立刻带援兵杀回，凶狠地猛扑对手，片刻之后，杜萨尔贵族那没了头的尸身便滚落在厄尔赛特地板上。
+
+===Original===
+“Come!” cried Carthoris. “There is no time to be lost. Astok will be back in a moment with enough warriors to overpower me.”
+
+But Astok had no such plan in mind, for such a move would have meant the spreading of the fact among the palace gossips that the Ptarthian princess was a prisoner in the east tower. Quickly would the word have come to his father, and no amount of falsifying could have explained away the facts that the jeddak’s investigation would have brought to light.
+
+Instead Astok was racing madly through a long corridor to reach the door of the tower-room before Carthoris and Thuvia left the apartment. He had seen the girl remove the key and place it in her pocket-pouch, and he knew that a dagger point driven into the keyhole from the opposite side would imprison them in the secret chamber till eight dead worlds circled a cold, dead sun.
+
+As fast as he could run Astok entered the main corridor that led to the tower chamber. Would he reach the door in time? What if the Heliumite should have already emerged and he should run upon him in the passageway? Astok felt a cold chill run up his spine. He had no stomach to face that uncanny blade.
+
+He was almost at the door. Around the next turn of the corridor it stood. No, they had not left the apartment. Evidently Vas Kor was still holding the Heliumite!
+
+===Chinese===
+「快走！」卡托里斯喊道，「一刻也不能耽搁。阿斯托克马上就会带着足以制服我的战士回来。」
+
+但阿斯托克心里根本没有这样的打算，因为那样做无异于让普塔斯公主被囚东塔之事在宫里的长舌妇中间传开。话很快就会传到他父王耳中，届时无论怎样巧言遮掩，也瞒不住杰达克一查便会水落石出的种种事实。
+
+阿斯托克反倒疯了似的狂奔过长廊，要赶在卡托里斯和图维亚离开房间之前抵达塔室的门口。他看见姑娘拔下钥匙放进了随身袋，他知道，只要用匕首尖从另一侧捅进锁孔，就能把他们锁死在那间密室里，直到八个死寂的世界绕着一颗冰冷死去的太阳运转。
+
+阿斯托克撒腿狂奔，冲进通往塔室的主走廊。他能来得及赶到门口吗？万一那赫利乌姆人已经出来，自己在过道里撞上他怎么办？阿斯托克只觉一股寒气顺着脊背窜上来。他实在没胆量面对那柄邪门的剑。
+
+他快到门口了。门就在走廊下一个拐角处。不，他们还没离开房间。显然瓦斯·科尔还缠着那赫利乌姆人！
+
+===Original===
+Astok could scarce repress a grin at the clever manner in which he had outwitted the noble and disposed of him at the same time. And then he rounded the turn and came face to face with an auburn-haired, white giant.
+
+The fellow did not wait to ask the reason for his coming; instead he leaped upon him with a long-sword, so that Astok had to parry a dozen vicious cuts before he could disengage himself and flee back down the runway.
+
+A moment later Carthoris and Thuvia entered the corridor from the secret chamber.
+
+“Well, Kar Komak?” asked the Heliumite.
+
+“It is fortunate that you left me here, red man,” said the bowman. “I but just now intercepted one who seemed overanxious to reach this door—it was he whom they call Astok, Prince of Dusar.”
+
+===Chinese===
+想到自己一石二鸟，既算计了那贵族又顺势除了他，阿斯托克禁不住要咧嘴而笑。可就在他转过拐角时，迎面撞上一个赤褐色头发、白皮肤的高大巨人。
+
+那人并不多问来意，挥着长剑便扑了上来，阿斯托克接连格挡了十来记凶狠的劈砍，才脱出身来，顺着跑道狼狈逃回。
+
+片刻之后，卡托里斯和图维亚从密室走进走廊。
+
+「怎么样，卡·科马克？」赫利乌姆人问。
+
+「红人，幸亏你把我留在这儿，」弓手道，「方才我拦下了一个急着要赶到这扇门来的人——就是他们称作杜萨尔王子阿斯托克的那家伙。」
+
+===Original===
+Carthoris smiled.
+
+“Where is he now?” he asked.
+
+“He escaped my blade, and ran down this corridor,” replied Kar Komak.
+
+“We must lose no time, then!” exclaimed Carthoris. “He will have the guard upon us yet!”
+
+Together the three hastened along the winding passages through which Carthoris and Kar Komak had tracked the Dusarians by the marks of the latter’s sandals in the thin dust that overspread the floors of these seldom-used passageways.
+
+===Chinese===
+卡托里斯笑了。
+
+「他现在人呢？」他问。
+
+「他躲过了我的剑，往这条走廊下去了。」卡·科马克答道。
+
+「那我们更是一刻也不能耽搁了！」卡托里斯叫道，「他会把卫兵招来的！」
+
+三人急忙沿着蜿蜒的通道前进。此前，卡托里斯和卡·科马克正是循着杜萨尔人凉鞋在薄尘上留下的印迹，一路追踪穿过这些罕有人走的过道——薄尘覆盖着这些过道的地板。
+
+===Original===
+They had come to the chamber at the entrances to the lifts before they met with opposition. Here they found a handful of guardsmen, and an officer, who, seeing that they were strangers, questioned their presence in the palace of Astok.
+
+Once more Carthoris and Kar Komak had recourse to their blades, and before they had won their way to one of the lifts the noise of the conflict must have aroused the entire palace, for they heard men shouting, and as they passed the many levels on their quick passage to the landing stage they saw armed men running hither and thither in search of the cause of the commotion.
+
+Beside the stage lay the *Thuria*, with three warriors on guard. Again the Heliumite and the Lotharian fought shoulder to shoulder, but the battle was soon over, for the Prince of Helium alone would have been a match for any three that Dusar could produce.
+
+Scarce had the *Thuria* risen from the ways ere a hundred or more fighting men leaped to view upon the landing stage. At their head was Astok of Dusar, and as he saw the two he had thought so safely in his power slipping from his grasp, he danced with rage and chagrin, shaking his fists and hurling abuse and vile insults at them.
+
+===Chinese===
+走到升降机入口的厅室，他们才遇到拦阻。那里有一小队卫兵和一名军官，见他们面生，便质问他们为何出现在阿斯托克的宫殿里。
+
+卡托里斯和卡·科马克再度拔剑。等他们杀开一条路抢到一部升降机前时，打斗声想必已惊动了整座宫殿——他们听得人声鼎沸，而在急速升往起降台的途中经过一层层楼面时，只见武装的士兵四下奔走，搜寻这阵骚乱的源头。
+
+起降台旁停着*图里亚号*，三名战士守卫着她。赫利乌姆人与洛萨人再度并肩作战，不过战斗很快结束——单是赫利乌姆王子一人，就足以匹敌杜萨尔拿得出手的任何三人。
+
+*图里亚号*刚一升离泊架，起降台上便冒出了百余名战士。为首的正是杜萨尔的阿斯托克。眼见自己原以为稳握掌中的两个人从指缝里溜走，他气得直跳脚，又怒又恼，挥舞双拳，冲他们破口大骂，污言秽语倾泻而出。
+
+===Original===
+With her bow inclined upward at a dizzy angle, the *Thuria* shot meteor-like into the sky. From a dozen points swift patrol boats darted after her, for the scene upon the landing stage above the palace of the Prince of Dusar had not gone unnoticed.
+
+A dozen times shots grazed the *Thuria*’s side, and as Carthoris could not leave the control levers, Thuvia of Ptarth turned the muzzles of the craft’s rapid-fire guns upon the enemy as she clung to the steep and slippery surface of the deck.
+
+It was a noble race and a noble fight. One against a score now, for other Dusarian craft had joined in the pursuit; but Astok, Prince of Dusar, had built well when he built the *Thuria*. None in the navy of his sire possessed a swifter flier; no other craft so well armoured or so well armed.
+
+One by one the pursuers were distanced, and as the last of them fell out of range behind, Carthoris dropped the *Thuria*’s nose to a horizontal plane, as with lever drawn to the last notch, she tore through the thin air of dying Mars toward the east and Ptarth.
+
+===Chinese===
+*图里亚号*船首高高扬起，斜成一个令人目眩的角度，流星般射入天空。十几个方向都有敏捷的巡逻艇向她猛追而来——杜萨尔王子宫殿上空起降台上的这一幕，早被人看在了眼里。
+
+炮火十几次擦过*图里亚号*的船侧。卡托里斯离不开操纵杆，普塔斯的图维亚便一面攀着陡滑的甲板，一面把船上速射炮的炮口转向敌人。
+
+这是一场壮丽的追逐，一场壮丽的战斗。如今是以一敌二十——别的杜萨尔飞船也加入了追击。不过杜萨尔王子阿斯托克造*图里亚号*时确实是下了真功夫：他父王的舰队里没有一艘飞船比她更快，也没有哪艘船装甲如此坚固、火力如此威猛。
+
+追兵被一个接一个甩远。当最后一艘也落在射程之外时，卡托里斯把*图里亚号*的船首压平。操纵杆推到最后一档，她破开垂死火星的稀薄大气，朝东方的普塔斯疾驰而去。
+
+===Original===
+Thirteen and a half thousand haads away lay Ptarth—a stiff thirty-hour journey for the swiftest of fliers, and between Dusar and Ptarth might lie half the navy of Dusar, for in this direction was the reported seat of the great naval battle that even now might be in progress.
+
+Could Carthoris have known precisely where the great fleets of the contending nations lay, he would have hastened to them without delay, for in the return of Thuvia to her sire lay the greatest hope of peace.
+
+Half the distance they covered without sighting a single warship, and then Kar Komak called Carthoris’ attention to a distant craft that rested upon the ochre vegetation of the great dead sea-bottom, above which the *Thuria* was speeding.
+
+About the vessel many figures could be seen swarming. With the aid of powerful glasses, the Heliumite saw that they were green warriors, and that they were repeatedly charging down upon the crew of the stranded airship. The nationality of the latter he could not make out at so great a distance.
+
+===Chinese===
+普塔斯远在一万三千五百 haad（哈德，巴苏姆英里）之外——就算乘最快的飞船，也是艰苦的三十小时航程。而杜萨尔与普塔斯之间，或许正横着杜萨尔半支舰队，因为据说大规模舰队决战就在这个方向，此刻说不定已经打响。
+
+倘若卡托里斯能确切知道交战各国大舰队的位置，他会毫不迟疑地直奔而去，因为让图维亚回到父亲身边，便是和平最大的希望所在。
+
+头一半路程他们没见到一艘战舰。随后，卡·科马克提醒卡托里斯注意远处一艘飞船——它停在巨大死海底的赭色植被上，*图里亚号*正从上空飞掠而过。
+
+飞船周围只见人影攒动。借着高倍望远镜，赫利乌姆人看清那是些绿人战士，正一次又一次朝搁浅飞船的船员猛扑。至于船员是哪国人，隔这么远他分辨不出。
+
+===Original===
+It was not necessary to change the course of the *Thuria* to permit of passing directly above the scene of battle, but Carthoris dropped his craft a few hundred feet that he might have a better and closer view.
+
+If the ship was of a friendly power, he could do no less than stop and direct his guns upon her enemies, though with the precious freight he carried he scarcely felt justified in landing, for he could offer but two swords in reinforcement—scarce enough to warrant jeopardizing the safety of the Princess of Ptarth.
+
+As they came close above the stricken ship, they could see that it would be but a question of minutes before the green horde would swarm across the armoured bulwarks to glut the ferocity of their bloodlust upon the defenders.
+
+“It would be futile to descend,” said Carthoris to Thuvia. “The craft may even be of Dusar—she shows no insignia. All that we may do is fire upon the hordesmen”; and as he spoke he stepped to one of the guns and deflected its muzzle toward the green warriors at the ship’s side.
+
+===Chinese===
+*图里亚号*无须改变航线，正好从战场上空掠过。卡托里斯把船降低了数百英尺，好看得更真切些。
+
+倘若那艘船属于友邦，他就不能不停下来，把炮口对准它的敌人。不过载着这样一位珍贵的「货物」，他不便贸然降落——他只能增援两柄剑，实在不足以拿普塔斯公主的安危去冒险。
+
+等飞到那艘受创飞船的近上方，他们看得分明：用不了几分钟，绿人部族就要涌过装甲舷墙，拿守卫者的血来餍足他们的嗜血凶性。
+
+「降落也无济于事，」卡托里斯对图维亚说，「这船说不定就是杜萨尔的——她没挂徽记。我们所能做的，就是朝部族众兵开火。」说着，他走到一门炮前，把炮口转向飞船侧面的绿人战士。
+
+===Original===
+At the first shot from the *Thuria* those upon the vessel below evidently discovered her for the first time. Immediately a device fluttered from the bow of the warship on the ground. Thuvia of Ptarth caught her breath quickly, glancing at Carthoris.
+
+The device was that of Kulan Tith, Jeddak of Kaol—the man to whom the Princess of Ptarth was betrothed!
+
+How easy for the Heliumite to pass on, leaving his rival to the fate that could not for long be averted! No man could accuse him of cowardice or treachery, for Kulan Tith was in arms against Helium, and, further, upon the *Thuria* were not enough swords to delay even temporarily the outcome that already was a foregone conclusion in the minds of the watchers.
+
+What would Carthoris, Prince of Helium, do?
+
+===Chinese===
+*图里亚号*第一炮打响，下方船上的人显然才头一回发现她。顿时，地面战舰的船首扬起一面徽旗。普塔斯的图维亚猛地屏住呼吸，看了卡托里斯一眼。
+
+那是考尔杰达克库兰·提斯的徽记——普塔斯公主未婚夫的徽记！
+
+赫利乌姆人大可扬长而去，听任情敌去面对那迟早躲不过的厄运！没有人能指责他怯懦或不义——库兰·提斯毕竟已与赫利乌姆兵戎相见；更何况*图里亚号*上的这几柄剑，连暂时延缓那个结局都做不到；在旁观者心里，那结局早已注定。
+
+赫利乌姆王子卡托里斯会怎么做？
+
+===Original===
+Scarce had the device broken to the faint breeze ere the bow of the *Thuria* dropped at a sharp angle toward the ground.
+
+“Can you navigate her?” asked Carthoris of Thuvia.
+
+The girl nodded.
+
+“I am going to try to take the survivors aboard,” he continued. “It will need both Kar Komak and myself to man the guns while the Kaolians take to the boarding tackle. Keep her bow depressed against the rifle fire. She can bear it better in her forward armour, and at the same time the propellers will be protected.”
+
+===Chinese===
+徽旗在微风中刚一展开，*图里亚号*的船首便朝地面猛地俯冲下去。
+
+「你能驾驶她吗？」卡托里斯问图维亚。
+
+姑娘点了点头。
+
+「我要设法把幸存者接上船来，」他接着说，「得我和卡·科马克两个操纵火炮，考尔人去抓登船索。顶着步枪火力时要把船首压低。她前部装甲最经得起打，这样推进器也能同时受到保护。」
+
+===Original===
+He hurried to the cabin as Thuvia took the control. A moment later the boarding tackle dropped from the keel of the *Thuria*, and from a dozen points along either side stout, knotted leathern lines trailed downward. At the same time a signal broke from her bow:
+
+“Prepare to board us.”
+
+A shout arose from the deck of the Kaolian warship. Carthoris, who by this time had returned from the cabin, smiled sadly. He was about to snatch from the jaws of death the man who stood between himself and the woman he loved.
+
+“Take the port bow gun, Kar Komak,” he called to the bowman, and himself stepped to the gun upon the starboard bow.
+
+===Chinese===
+他匆匆进舱去了，图维亚接过操纵。片刻之后，登船索具从*图里亚号*的龙骨处放落，沿着两舷十几个系点，粗壮多结的皮索垂挂下来。与此同时，船首升起一面信号旗：
+
+「准备登上我船。」
+
+考尔战舰的甲板上爆出一阵欢呼。此时已从舱中返回的卡托里斯凄然一笑。他要从死神口中夺回的，正是横在他与他所爱女人之间的那个人。
+
+「卡·科马克，守左舷首炮，」他向弓手喊道，自己则走到右舷首炮的炮位上。
+
+===Original===
+They could now feel the sharp shock of the explosions of the green warriors’ projectiles against the armoured sides of the staunch *Thuria*.
+
+It was a forlorn hope at best. At any moment the repulsive ray tanks might be pierced. The men upon the Kaolian ship were battling with renewed hope. In the bow stood Kulan Tith, a brave figure fighting beside his brave warriors, beating back the ferocious green men.
+
+The *Thuria* came low above the other craft. The Kaolians were forming under their officers in readiness to board, and then a sudden fierce fusillade from the rifles of the green warriors vomited their hail of death and destruction into the side of the brave flier.
+
+Like a wounded bird she dived suddenly Marsward, careening drunkenly. Thuvia turned the bow upward in an effort to avert the imminent tragedy, but she succeeded only in lessening the shock of the flier’s impact as she struck the ground beside the Kaolian ship.
+
+===Chinese===
+此刻他们能感觉到，绿人的炮弹打在坚固的*图里亚号*装甲舷侧上炸开的一记记锐震。
+
+这说到底是一场渺茫的冒险。斥力射线槽随时可能被击穿。考尔船上的人却越战越有信心。船首站着库兰·提斯，一个骁勇的身影，与他的勇士们并肩厮杀，把凶残的绿人一次次击退。
+
+*图里亚号*低低压到那艘船上方。考尔人正在军官们麾下列队，准备攀索登船。就在这时，绿人的步枪骤然一阵密集齐射，把死亡与毁灭的弹雨泼进了这艘英勇飞船的侧腹。
+
+她像一只受伤的鸟，突然朝火星地面栽下去，醉汉似的歪斜摇摆。图维亚奋力拉起船首，想避免这迫在眉睫的惨剧，却也只勉强减轻了飞船坠地时的冲撞——她摔在了考尔飞船旁边。
+
+===Original===
+When the green men saw only two warriors and a woman upon the deck of the *Thuria*, a savage shout of triumph arose from their ranks, while an answering groan broke from the lips of the Kaolians.
+
+The former now turned their attention upon the new arrival, for they saw her defenders could soon be overcome and that from her deck they could command the deck of the better-manned ship.
+
+As they charged a shout of warning came from Kulan Tith, upon the bridge of his own ship, and with it an appreciation of the valour of the act that had put the smaller vessel in these sore straits.
+
+“Who is it,” he cried, “that offers his life in the service of Kulan Tith? Never was wrought a nobler deed of self-sacrifice upon Barsoom!”
+
+===Chinese===
+绿人看见*图里亚号*甲板上只有两名战士和一个女人，队伍里顿时爆出野蛮的狂呼；考尔人那边则报以一声哀叹。
+
+绿人随即把注意力转向这位新来者：他们看得出，船上的护卫很快就能被收拾掉，而且占住她的甲板，便能居高临下控制住那艘人手充足的船。
+
+他们一发起冲锋，库兰·提斯便从自己船的舰桥上高喊示警，话音里也带着对那番壮举的敬意——正是那一举动，让这艘小船陷入了如此险境。
+
+「是谁，」他高喊，「甘愿舍命为库兰·提斯效劳？巴苏姆之上，从未有过比这更高贵的自我牺牲之举！」
+
+===Original===
+The green horde was scrambling over the *Thuria*’s side as there broke from the bow the device of Carthoris, Prince of Helium, in reply to the query of the jeddak of Kaol. None upon the smaller flier had opportunity to note the effect of this announcement upon the Kaolians, for their attention was claimed slowly now by that which was transpiring upon their own deck.
+
+Kar Komak stood behind the gun he had been operating, staring with wide eyes at the onrushing hideous green warriors. Carthoris, seeing him thus, felt a pang of regret that, after all, this man that he had thought so valorous should prove, in the hour of need, as spineless as Jav or Tario.
+
+“Kar Komak—the man!” he shouted. “Grip yourself! Remember the days of the glory of the seafarers of Lothar. Fight! Fight, man! Fight as never man fought before. All that remains to us is to die fighting.”
+
+Kar Komak turned toward the Heliumite, a grim smile upon his lips.
+
+===Chinese===
+绿人部族正翻爬着*图里亚号*的船舷，船首忽然亮出赫利乌姆王子卡托里斯的徽记，以回应考尔杰达克的询问。小飞船上的人谁也无暇留意这一宣告在考尔人中间引起的震动，因为此刻他们自己甲板上的情形，渐渐攫住了他们的全部心神。
+
+卡·科马克站在他方才操纵的那门炮后，瞪大眼睛望着汹涌扑来的狰狞绿人。卡托里斯见他这般模样，心里一阵痛惜：这个他原以为无比骁勇的人，到头来，在危急关头竟也和贾夫或塔里奥一样没骨头。
+
+「卡·科马克——拿出男子汉的样子来！」他吼道，「稳住！想想当年洛萨远洋水手们何等荣耀。战斗！战斗啊，汉子！拿出前所未有的打法来战。我们剩下的，只有战死这一条路。」
+
+卡·科马克转向赫利乌姆人，唇边挂着一丝冷峻的笑。
+
+===Original===
+“Why should we fight,” he asked. “Against such fearful odds? There is another way—a better way. Look!” He pointed toward the companionway that led below deck.
+
+The green men, a handful of them, had already reached the *Thuria*’s deck, as Carthoris glanced in the direction the Lotharian had indicated. The sight that met his eyes set his heart to thumping in joy and relief—Thuvia of Ptarth might yet be saved? For from below there poured a stream of giant bowmen, grim and terrible. Not the bowmen of Tario or Jav, but the bowmen of an odwar of bowmen—savage fighting men, eager for the fray.
+
+The green warriors paused in momentary surprise and consternation, but only for a moment. Then with horrid war-cries they leaped forward to meet these strange, new foemen.
+
+A volley of arrows stopped them in their tracks. In a moment the only green warriors upon the deck of the *Thuria* were dead warriors, and the bowmen of Kar Komak were leaping over the vessel’s sides to charge the hordesmen upon the ground.
+
+===Chinese===
+「何必再打呢，」他问，「面对这样悬殊的敌众？另有一条路——一条更好的路。看！」他指向通往下层甲板的舱梯。
+
+卡托里斯朝洛萨人指的方向望去时，一小撮绿人已经踏上*图里亚号*的甲板。眼前所见令他心头狂喜、如释重负——普塔斯的图维亚或许还有救？只见舱下正涌出一股巨汉弓手的洪流，冷峻而可怖。那不是塔里奥或贾夫的弓手，而是一位弓手奥德瓦尔麾下的弓手——凶悍的战士，个个渴望厮杀。
+
+绿人战士一时惊愕慌乱，停了下来——但也只有片刻。随即，他们发出骇人的战吼，跃身上前迎战这群陌生的新敌。
+
+一轮齐射的箭雨把他们钉在原地。转眼之间，*图里亚号*甲板上仅剩的绿人战士便都成了死尸，卡·科马克的弓手们纷纷跃过船舷，向地上的部族众兵发起冲锋。
+
+===Original===
+Utan after utan tumbled from the bowels of the *Thuria* to launch themselves upon the unfortunate green men. Kulan Tith and his Kaolians stood wide-eyed and speechless with amazement as they saw thousands of these strange, fierce warriors emerge from the companionway of the small craft that could not comfortably have accommodated more than fifty.
+
+At last the green men could withstand the onslaught of overwhelming numbers no longer. Slowly, at first, they fell back across the ochre plain. The bowmen pursued them. Kar Komak, standing upon the deck of the *Thuria*, trembled with excitement.
+
+At the top of his lungs he voiced the savage war-cry of his forgotten day. He roared encouragement and commands at his battling utans, and then, as they charged further and further from the *Thuria*, he could no longer withstand the lure of battle.
+
+Leaping over the ship’s side to the ground, he joined the last of his bowmen as they raced off over the dead sea-bottom in pursuit of the fleeing green horde.
+
+===Chinese===
+一队接一队的乌坦（utan，绿人军队的连队）从*图里亚号*的腹中涌出，扑向那些倒霉的绿人。库兰·提斯和他的考尔人瞪大眼睛，惊得说不出话——成千上万这样陌生而剽悍的战士，竟从那艘舒舒服服顶多容纳五十人的小船的舱梯里鱼贯而出。
+
+绿人终于顶不住人海如潮的猛攻了。起初是缓缓地，他们在赭色平原上节节后退。弓手们穷追不舍。卡·科马克站在*图里亚号*的甲板上，兴奋得浑身发颤。
+
+他放开嗓门，喊出他那被岁月遗忘的年代里的野蛮战吼。他咆哮着给酣战的乌坦们鼓劲、下令；后来，眼见他们冲得离*图里亚号*越来越远，他再也抵不住战斗的诱惑。
+
+他翻身跃过船舷落到地面，加入他最后一批弓手的行列，一同越过死海底，追击溃逃的绿人部族。
+
+===Original===
+Beyond a low promontory of what once had been an island the green men were disappearing toward the west. Close upon their heels raced the fleet bowmen of a bygone day, and forging steadily ahead among them Carthoris and Thuvia could see the mighty figure of Kar Komak, brandishing aloft the Torquasian short-sword with which he was armed, as he urged his creatures after the retreating enemy.
+
+As the last of them disappeared behind the promontory, Carthoris turned toward Thuvia of Ptarth.
+
+“They have taught me a lesson, these vanishing bowmen of Lothar,” he said. “When they have served their purpose they remain not to embarrass their masters by their presence. Kulan Tith and his warriors are here to protect you. My acts have constituted the proof of my honesty of purpose. Goodbye,” and he knelt at her feet, raising a bit of her harness to his lips.
+
+The girl reached out a hand and laid it upon the thick black hair of the head bent before her. Softly she asked:
+
+===Chinese===
+绿人正消失在一座低矮海岬之后——那海岬从前曾是一座岛屿。往昔岁月的矫捷弓手们紧咬着他们的脚跟疾追，卡托里斯和图维亚望见卡·科马克那雄伟的身影稳稳冲在队伍前头，高挥着手中那柄托夸斯短剑，催动他麾下的造物追赶退敌。
+
+当最后一拨人影也消失在海岬后面时，卡托里斯转向普塔斯的图维亚。
+
+「这些洛萨的隐没弓手给我上了一课，」他说，「用完了，便不再留着碍主人的眼。库兰·提斯和他的战士就在此地保护你。我的行动已经证明了我的一片诚意。别了。」说着，他跪在她脚边，把她的一角甲带举到唇边。
+
+姑娘伸出手，抚在眼前俯下的那头浓密黑发上，轻声问道：
+
+===Original===
+“Where are you going, Carthoris?”
+
+“With Kar Komak, the bowman,” he replied. “There will be fighting and forgetfulness.”
+
+The girl put her hands before her eyes, as though to shut out some mighty temptation from her sight.
+
+“May my ancestors have mercy upon me,” she cried, “if I say the thing I have no right to say; but I cannot see you cast your life away, Carthoris, Prince of Helium! Stay, my chieftain. Stay—I love you!”
+
+===Chinese===
+「你要去哪儿，卡托里斯？」
+
+「去找弓手卡·科马克，」他答道，「那边有战斗，可以忘却一切。」
+
+姑娘双手掩住双眼，仿佛要把某种巨大的诱惑挡在视线之外。
+
+「愿我的祖先怜恕我，」她喊道，「若我说了那句无权说出口的话；可我不能眼看你舍弃性命，赫利乌姆王子卡托里斯！留下吧，我的首领。留下吧——我爱你！」
+
+===Original===
+A cough behind them brought both about, and there they saw standing, not two paces from them Kulan Tith, Jeddak of Kaol.
+
+For a long moment none spoke. Then Kulan Tith cleared his throat.
+
+“I could not help hearing all that passed,” he said. “I am no fool, to be blind to the love that lies between you. Nor am I blind to the lofty honour that has caused you, Carthoris, to risk your life and hers to save mine, though you thought that that very act would rob you of the chance of keeping her for your own.
+
+“Nor can I fail to appreciate the virtue that has kept your lips sealed against words of love for this Heliumite, Thuvia, for I know that I have but just heard the first declaration of your passion for him. I do not condemn you. Rather should I have condemned you had you entered a loveless marriage with me.
+
+“Take back your liberty, Thuvia of Ptarth,” he cried, “and bestow it where your heart already lies enchained, and when the golden collars are clasped about your necks you will see that Kulan Tith’s is the first sword to be raised in declaration of eternal friendship for the new Princess of Helium and her royal mate!”
+
+===Chinese===
+身后一声咳嗽令两人霍然转身。只见考尔杰达克库兰·提斯站在离他们不到两步的地方。
+
+好一阵子谁都没有说话。然后，库兰·提斯清了清嗓子。
+
+「方才的话，我想不听也难，」他说，「我不是傻瓜，看不出你们俩之间的情意。卡托里斯，你甘冒自己和她性命之险来救我，纵使你以为正是这一举动会断送你留下她的机会——这份高贵的荣誉感，我也不可能视而不见。
+
+「图维亚，你一直紧闭双唇，不肯对这位赫利乌姆人吐露爱语，这份美德我又岂能不感佩——因为我知道，方才那句，不过是你对他情意的第一次表白。我不责怪你。倘若你与我步入一场无爱的婚姻，那才是我该责怪你的地方。
+
+「收回你的自由吧，普塔斯的图维亚，」他高声道，「把它交给你芳心早已被缚的那个人。当金项圈扣上你们二人的脖颈，你们将看到，第一个拔剑向新任的赫利乌姆公主及其王室伴侣宣告永恒友谊的，必是库兰·提斯之剑！」
+
+## Endnotes / 尾注
+
+===Original===
+1. On Barsoom the *ad* is the basis of linear measurement. It is the equivalent of an Earthly foot, measuring about 11.694 Earth inches. As has been my custom in the past, I have generally translated Barsoomian symbols of time, distance, etc., into their Earthly equivalent, as being more easily understood by Earth readers. For those of a more studious turn of mind it may be interesting to know the Martian table of linear measurement, and so I give it here:
+
+10 sofads
+=
+1 ad.
+
+200 ads
+=
+1 haad.
+
+100 haads
+=
+1 karad.
+
+360 karads
+=
+1 circumference of Mars at equator.
+
+A haad, or Barsoomian mile, contains about 2,339 Earth feet. A karad is one degree. A sofad about 1.17 Earth inches. ↩︎
+
+===Chinese===
+1. 在巴苏姆，*ad*（阿德）是长度计量的基本单位，相当于一地球英尺，约合 11.694 地球英寸。一如既往，我通常把巴苏姆的时间、距离等符号换算成地球的对应单位，因为地球读者更容易理解。对于更喜欢钻研的读者，了解火星的长度计量表或许有趣，故录于此：
+
+10 sofads
+=
+1 ad.
+
+200 ads
+=
+1 haad.
+
+100 haads
+=
+1 karad.
+
+360 karads
+=
+1 火星赤道周长。
+
+一 haad（哈德），即巴苏姆英里，约合 2,339 地球英尺。一 karad（卡拉德）即一度。一 sofad（索法德）约合 1.17 地球英寸。↩︎

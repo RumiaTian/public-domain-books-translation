@@ -1,11 +1,3 @@
-## Endnotes / 尾注
-
-===Original===
-1. “Nose”﻿—informer. Either one who betrays or who supplies information to a criminal. ↩︎
-
-===Chinese===
-1. “鼻子”（Nose）——即眼线、告密者。既可指出卖他人之人，亦可指向罪犯供给消息之人。 ↩︎
-
 ## I / 一
 
 ===Original===
@@ -1183,238 +1175,6 @@ Rex was awake when he reached home and came out to him. Strangely enough, althou
 大清早这个时辰，她到底在做什么？他心里犯着嘀咕。她说是参加了聚会，可他又一次想到：时髦的女演员绝不会穿那身衣服去赴聚会。
 
 他到家时雷克斯还醒着，迎了出来。奇怪的是，两人虽然把夜里发生的事谈论了一遍，塔布却只字未提自己遇见乌苏拉·阿德芬（Ursula Ardfern）的一幕。
-
-## IX / 九
-
-===Original===
-Rex was in his own room when Carver called.
-
-“I have had a talk with some of the High Ones,” he said, “and put it up to them that you might be of assistance to me. First of all they were horrified at the idea of a newspaper reporter being allowed even to smell inside information, but I persuaded them at last. I am on my way down to the house now, and I thought I would pick you up. I am going through those boxes that we didn’t search on Saturday.”
-
-Tab heard with mingled feelings. To assist the police actively meant that his newspaper stories would suffer. He would not be allowed to use any of the information he secured, except in the tamest, most colourless form. If he remained outside, he was fairly certain to get a line to the crime, which he might use without laying himself open to the charge of breaking faith. There was no time to discover the mind of his chief on the subject—he had to make an instant decision.
-
-“I’ll go,” he said. “This means, of course, that I shall only be able to write the punk stuff that the evening papers print, but I’ll take a chance.”
-
-===Chinese===
-卡弗来访时，雷克斯正待在自己房里。
-
-“我已经同上头那几位‘大人物’谈过了，”他说，“向他们提了这么个意思：你或许能助我一臂之力。起初他们一听就大惊失色——竟要容一个报社记者沾边，哪怕嗅一嗅内部消息都不成——可我到底还是把他们说服了。我这正要动身到宅子里去，想着顺路捎上你。星期六没搜的那几口箱子，我要逐一过一遍。”
-
-塔布听了，心里五味杂陈。积极给警方打下手，就意味着他给报纸写的报道要遭殃。到手的消息他一概无权动用，除非写成最温吞、最没滋味的稿子。可要是留在局外，他满有把握抓到这桩罪案的一条线索，用起来也不怕担背信的罪名。没工夫去揣摩顶头上司对此事的态度了——他必须当场拿定主意。
-
-“我去。”他说，“这当然意味着，我只剩晚报上那种蹩脚货可写了，不过我愿意赌这一把。”
-
-===Original===
-He was surprised, when he came out into Doughty Street, to find that a private car had been placed at Carver’s disposal. Knowing the parsimony of headquarters, he expressed his surprise.
-
-“It is Mr. Trasmere’s own. He has had it garaged for the past year, but Mr. Lander gave us permission to get it out and offered to pay the running expenses.”
-
-“Good old Babe,” said Tab, sinking back into the carriage seat. “He didn’t tell me anything about it.”
-
-Nearing the house, Carver broke the silence.
-
-===Chinese===
-走出到道蒂街上，他惊讶地发现，竟拨了一辆私家汽车归卡弗调遣。深知总部那副抠门劲儿，他忍不住把这惊讶说了出来。
-
-“这是特拉斯米尔先生自己的车。整整一年都锁在车库里，兰德先生准我们把它开出来，还说行驶的花销由他来付。”
-
-“好一个贝比老兄。”塔布说着，往车厢座位里一靠，“这事他对我只字未提。”
-
-车快到宅子时，卡弗打破了沉默。
-
-===Original===
-“I have something to show you later,” he said. “Our men have been at the Post Office all night, making enquiries as to Mr. Trasmere’s correspondence. It appears that he has had a whole lot during the past year or two. We shall probably come across it in the boxes that remain unsearched. But that wasn’t the big thing we found. Most of the telegraph staff were off duty yesterday. It was only this morning that we learnt a telegram had been received at Mayfield about ten minutes before Walters disappeared.”
-
-When they were in the sitting-room and the door was closed, Carver produced the telegram from his pocket. It was handed in at the General Post Office and ran:
-
-> “Remember 17th July, 1913. Newcastle police coming for you at three o’clock.”
-
-It was unsigned.
-
-“I have been searching the newspaper files this morning,” said Carver, “to discover the reference to that date. On the 17th July, 1913, I find that Felling was sent down to Newcastle for seven years, and the judge said that if he ever came before him again on a similar charge, he would send him down for life.”
-
-===Chinese===
-“回头我有东西给你看。”他说，“我们的人在邮政局查了一整夜，打听特拉斯米尔先生信件往来的底细。这一年两载里，他的信件看来为数可观。没准儿能在那几口还没搜的箱子里撞上。不过，那还算不得我们查出的大事。昨天电报局的人大半歇班，直到今天早上我们才知道：沃尔特斯失踪前约十分钟，梅菲尔德收到过一封电报。”
-
-等两人进了起居室、关上门，卡弗才从口袋里掏出那封电报。电报是在邮政总局交发的，全文如下：
-
-> “记住1913年7月17日。纽卡斯尔（Newcastle）警察三点来抓你。”
-
-电报没有署名。
-
-“今天早上我一直在翻报纸合订本，”卡弗说，“想找出这个日子所指何事。查到的是：1913年7月17日，费林在纽卡斯尔被判了七年，法官还放话说，他要是再因同类罪名落到自己手上，就送他进去蹲一辈子。”
-
-===Original===
-“Then the telegram was despatched by some friend of Walters?” suggested Tab.
-
-Carver nodded.
-
-“It was delivered five minutes before he disappeared, that is to say, exactly at five minutes to three. I have seen the lad who delivered the telegram, and he says that Walters himself took in the message.”
-
-“Would that account for his disappearance?”
-
-“In a sense it might, yet it does not necessarily follow that Walters is innocent of the murder. The telegram may have come to him immediately after the murder was committed and have decided him to get away. If he was responsible for the murder, there would be even more reason why he should leave in a hurry. The arrival of the police, who would find the body, would, of course, have been fatal to him.”
-
-===Chinese===
-“这么说，电报是沃尔特斯的哪个朋友拍来的？”塔布揣测道。
-
-卡弗点了点头。
-
-“电报在他失踪前五分钟送到——也就是说，恰恰在三点差五分。送电报的小伙子我见过了，他说，收下电报的正是沃尔特斯本人。”
-
-“这就能解释他的失踪了？”
-
-“从某种意义上说也许可以，但这并不必然证明沃尔特斯与这桩凶案无干。电报也许在凶案得手之后立刻送到了他手里，促使他拿定主意逃走。倘若人就是他杀的，那他更有理由快些离开。警察一到就会发现尸体——那对他来说，自然就是死路一条了。”
-
-===Original===
-“Did anybody see Wellington Brown go into the house?” asked Tab. It was a question he meant to have put before.
-
-“Nobody,” said the detective. “At what hour he arrived only Walters can tell us.”
-
-He folded the telegram and put it away, then unlocking the door from the study which led to the passage, he went down the steps and stopping only to switch on the lights, made his way into the vault. One by one the boxes were taken down, emptied of their contents and carefully examined.
-
-Money was everywhere; banknotes, treasury bills, money in the greasy notes of a Chinese Government bank, money in the shape of Greek drachmas and Italian lira. Sometimes a box would contain nothing but these valuable squares of paper, sometimes a box held thick packets of correspondence addressed to Trasmere, at queer looking towns in Northern China. All bore the same clerkly number, generally written in green ink, and none of them threw any light whatever upon the tragedy they were investigating.
-
-===Chinese===
-“有没有人看见威灵顿·布朗进过宅子？”塔布问。这个问题他先前就想问了。
-
-“没有。”侦探说，“他几点到的，只有沃尔特斯能告诉我们。”
-
-他把电报折好收起，随后打开书房里那扇通向过道的门，走下台阶，只停下来开了灯，便进了保险库。箱子一口口取下来，倒空里面东西，仔细查验。
-
-到处都是钱：钞票、国库券，有中国政府银行那种油腻腻的票子，也有希腊德拉克马、意大利里拉模样的钱。有时一口箱子里除了这些值钱的方纸片别无他物，有时一口箱子里塞满写给特拉斯米尔的厚厚几捆信件，寄出地全是中国北方一些名字看着古怪的城镇。所有信件都编着同样一手账房式的号码，通常用绿墨水书写，而对于他们正在调查的这桩惨案，没有一封透出半点亮光。
-
-===Original===
-In the last box of all, the correspondence was more recent. It was mostly typewritten copies of letters, evidently addressed by the dead man to various corporations with whom he had dealings, and these they went through letter by letter.
-
-“Where were those typed?” said Carver. “And when? He doesn’t seem to have kept a secretary.”
-
-Until that moment Tab had forgotten the discovery of the typewriter-key-cover. Now he referred to the find.
-
-“But he used to go out every night at half-past six and remain away until half-past eight,” said Tab. “Probably he went to some typewriting office—there are a few in the city which make a specialty of after-hours work.”
-
-“That is possible,” admitted Carver. “There is nothing here. I have sent anything that looked important to the translators—I don’t think it is worth while sending the trading accounts of ’89.” He put the papers carefully back into the box. “And that’s the lot,” he said.
-
-===Chinese===
-到了最后一口箱子，信件就新得多。大半是打字誊清的信件副本，显然出自死者之手，写给与他有往来的各家商号，两人便一封封过了一遍。
-
-“这些信是在哪儿打的字？”卡弗说，“又是什么时候打的？他好像压根儿没雇过秘书。”
-
-直到这时，塔布才想起打字机键罩那桩发现，当下便提起了那件东西。
-
-“可他从前每天晚上六点半出门，到八点半才回来，”塔布说，“多半是去了哪家打字行——城里有那么几家，专接正常营业时间以外的活儿。”
-
-“有这个可能。”卡弗承认道，“这儿没什么东西了。凡是瞧着要紧的，我都送去给翻译人员看了——89年的贸易账目，依我看犯不上再送。”他把文件仔细放回箱里。“就全在这儿了。”他说。
-
-===Original===
-Tab was standing with his back to the lower shelf to the right hand of the door and his fingers were idly touching the plain strip of steel, when he felt something underneath and looking down, saw that the obstruction which his fingers had found was one of two slides on which hung a drawer. This had been pushed so far back that it was impossible to see it from where they had stood.
-
-The detective stooped and picked it out.
-
-“Hullo,” he said, “what are these?”
-
-He brought out first a small box of Chinese workmanship. It was exquisitely lacquered in pale green. Lifting off the lid he saw that it was empty.
-
-“Nothing there—some curio he was hoarding,” said Carver.
-
-Next he produced a small brown jewel-case from the drawer and putting it on the broad shelf, opened it.
-
-===Chinese===
-塔布背靠着门右手边的下层架子站着，手指闲闲地抚着一根素面的钢条，忽然指下触到一样东西；低头一看，挡住手指的那物件，原来是挂抽屉的两条滑轨之一。那抽屉被推得太靠里，从他们先前站的地方根本瞧不见。
-
-侦探俯下身，把它取了出来。
-
-“嚯，”他说，“这是什么？”
-
-他先取出一只中国工艺的小盒，漆工精美，是一色淡绿。揭开盖子一看，里面是空的。
-
-“空的——不过是他藏着的一件古玩罢了。”卡弗说。
-
-接着他又从抽屉里取出一只棕色小首饰盒，放到宽宽的架板上，打开了。
-
-===Original===
-Even before he saw the heart-shaped ruby brooch that was pinned to the satin lining of the lid, Tab knew what it was.
-
-“Those are Ursula Ardfern’s jewels,” he said, and they looked at one another.
-
-“The jewels that were stolen on Saturday morning?” asked the detective incredulously.
-
-Tab nodded and the detective took out an emerald cross, turned it over, looked at its face, then put it back again.
-
-“On Saturday morning,” he said slowly, “if I remember the facts aright, and I only read them in the newspaper this morning, Miss Ursula Ardfern went into a post office to buy some stamps. Whilst she was there she put her jewel-case by her side, and looking round, discovered it was gone. Thinking she had made some mistake, she went back to her hotel and searched her room. She reported it to the police on Sunday morning.”
-
-“That is the case as I understand it,” said Tab, who was as dumbfounded as his companion.
-
-===Chinese===
-还没看见别在盒盖缎衬里上的那枚心形红宝石胸针，塔布已经知道这是什么了。
-
-“这是乌苏拉·阿德芬的首饰。”他说。两人面面相觑。
-
-“星期六早上被偷的那批首饰？”侦探难以置信地问。
-
-塔布点了点头。侦探取出一枚祖母绿十字架，翻过来又掉过去，看了看正面，才放回去。
-
-“星期六早上，”他慢慢地说，“要是我把事实记得不差——这些我也不过是今天早上才从报上读到的——乌苏拉·阿德芬小姐走进一家邮局买邮票。她在那儿把首饰盒搁在手边，回头一找，盒子不见了。她只当是自己记岔了，回到旅馆把房间搜了一遍，星期天早上报了警。”
-
-“据我了解，情形正是如此。”塔布说。他和同伴一样，惊得目瞪口呆。
-
-===Original===
-“And three or four hours after Miss Ardfern lost her jewels, Trasmere was murdered in this room. The jewels were here at that time, because obviously nobody has been in or out of this room since Trasmere was murdered, except possibly the murderer; in other words, in the space of two hours, the jewels were stolen and conveyed to Jesse Trasmere and locked in his strongroom—why?” He stared at Tab.
-
-Tab could only stare back. Carver scratched his head, massaged the back of his neck irritably, rubbed his chin, and then: “In other circumstances, one would say that Trasmere was a receiver. I have known some very unlikely people who were receivers of stolen property and grew rich on the proceeds, and I have known very unlikely folk to loan money, not only to actresses, but very substantial people, on the security of their jewels. Had we not Miss Ardfern’s report of their loss, the obvious explanation would have been that these had been pledged to Trasmere in security for a loan.”
-
-“I am perfectly sure she doesn’t know Trasmere. I happen to be—an—an acquaintance of hers,” said Tab quickly.
-
-Again the detective was giving contortional evidence of his perplexity. His long face was longer still, his down-turned face more melancholy.
-
-“Anyway, there is no question of pledge. The only thing we have to decide is, whether he was the kind of man who would receive stolen property.” He glanced round at the black boxes which filled the shelves and shook his head. “The probability is all against that theory,” he said. “Trasmere was too rich a man to run the risk. Besides we should have found other property. It is not likely that he would act as receiver for one gang of thieves, and for only one of their crimes.”
-
-He hoisted himself to the top of the table, pushed his hands in his trousers pockets and with his chin on his breast, considered.
-
-===Chinese===
-“而阿德芬小姐丢了首饰之后三四个钟头，特拉斯米尔就在这间屋子里被害了。首饰当时就在这里，因为显而易见，特拉斯米尔遇害之后，除了兴许就是凶手的那个人，没有人进过也没有人出过这间屋子。换句话说，前后不过两个钟头，首饰被偷到手、送到了杰西·特拉斯米尔那里、锁进他的保险库——为什么？”他直勾勾地瞪着塔布。
-
-塔布只能干瞪着眼回望。卡弗挠了挠头，烦躁地揉了揉后颈，又摩挲了一把下巴，这才说：“换在别的情形下，人们准会说特拉斯米尔是个收赃的。我认识过一些怎么看也不像的人，收赃货、吃赃利，靠这个发了财；也见过顶不像放债的人放贷，不光贷给女演员，还贷给很有身份的人物，收他们的首饰作押。要不是阿德芬小姐报了失，最顺理成章的解释便是：这些首饰是押给特拉斯米尔、充作一笔借款的担保的。”
-
-“我拿得稳，她根本不认识特拉斯米尔。我恰好是——是——她的一位相识。”塔布赶紧说。
-
-侦探又一次浑身拧来扭去，为他心里的困惑作证。长脸拉得更长了，嘴角下挂的脸也愈发愁苦。
-
-“不管怎样，典当一说是不成立的。我们唯一要断定的只是：他究竟是不是那种收赃的人。”他环顾满架的黑箱子，摇了摇头。“种种可能都跟那个猜想作对，”他说，“特拉斯米尔富成那样，犯不上冒这个险。再说，真要收赃，我们应该还能搜出别的赃物。给一伙窃贼当赃主，却只收他们一桩案子的赃，这不大像话。”
-
-他把身子一撑，坐上桌面，两手插进裤袋，下巴抵在胸前，细细思量。
-
-===Original===
-“Now, that beats me,” he said at last. “I admit that I am thoroughly and absolutely beaten. You are perfectly sure that these are Miss Ardfern’s jewels?”
-
-“I am absolutely certain that it is her jewel-case. Probably at headquarters they have a description of the jewels which are lost,” said Tab.
-
-“Then we’ll settle that little mystery at once.”
-
-He was telephoning for a quarter of an hour, taking notes all the time, and when he hung up the receiver, he turned to Tab.
-
-===Chinese===
-“这回，我可真被难住了。”他终于开口，“我承认，我被难得彻彻底底、干干净净。你能拿得稳，这些就是阿德芬小姐的首饰？”
-
-“这是她的首饰盒，我绝对拿得稳。失窃首饰的特征，总部那边多半存有一份记录。”塔布说。
-
-“那咱们这就把这一小桩疑团了结掉。”
-
-他打了足足一刻钟电话，一面打一面做记录，挂上听筒后，才转向塔布。
-
-===Original===
-“Without having carefully looked at the pieces in that box,” he said, “I think it is absolutely certain that those jewels are Miss Ardfern’s. She gave a fairly complete list to the police, but could not remember every item. We will go along and check our inventory.”
-
-He had not been at work long before it was clear that the jewelry was Ursula Ardfern’s property.
-
-“Go along and see her, Tab,” said Carver. “Take the empty box with you—we had better hold on to the jewelry a little longer—and ask her to identify the case.”
-
-===Chinese===
-“那只盒里的首饰，虽然还没有细细验看，”他说，“但我认定，这批准是阿德芬小姐的。她给警方开了一份相当齐全的清单，只是件件样样记不全。咱们这就来核一核咱们的清单。”
-
-他动手核对了没多久，事情就清楚了：这批首饰确是乌苏拉·阿德芬之物。
-
-“走一趟，去见见她吧，塔布。”卡弗说，“把这只空盒带上——首饰咱们最好再扣押一阵——请她认一认盒子。”
 
 ## V / 五
 
@@ -2679,6 +2439,238 @@ Tab was silent, a little puzzled at himself. What did it matter to him, anyway, 
 “我看你是觉得这好笑得很，”雷克斯咕哝道，气鼓鼓地从桌边站起了身。
 
 “我是在笑自己，居然敢跑来给人提忠告。”塔布说的是实话。
+
+## IX / 九
+
+===Original===
+Rex was in his own room when Carver called.
+
+“I have had a talk with some of the High Ones,” he said, “and put it up to them that you might be of assistance to me. First of all they were horrified at the idea of a newspaper reporter being allowed even to smell inside information, but I persuaded them at last. I am on my way down to the house now, and I thought I would pick you up. I am going through those boxes that we didn’t search on Saturday.”
+
+Tab heard with mingled feelings. To assist the police actively meant that his newspaper stories would suffer. He would not be allowed to use any of the information he secured, except in the tamest, most colourless form. If he remained outside, he was fairly certain to get a line to the crime, which he might use without laying himself open to the charge of breaking faith. There was no time to discover the mind of his chief on the subject—he had to make an instant decision.
+
+“I’ll go,” he said. “This means, of course, that I shall only be able to write the punk stuff that the evening papers print, but I’ll take a chance.”
+
+===Chinese===
+卡弗来访时，雷克斯正待在自己房里。
+
+“我已经同上头那几位‘大人物’谈过了，”他说，“向他们提了这么个意思：你或许能助我一臂之力。起初他们一听就大惊失色——竟要容一个报社记者沾边，哪怕嗅一嗅内部消息都不成——可我到底还是把他们说服了。我这正要动身到宅子里去，想着顺路捎上你。星期六没搜的那几口箱子，我要逐一过一遍。”
+
+塔布听了，心里五味杂陈。积极给警方打下手，就意味着他给报纸写的报道要遭殃。到手的消息他一概无权动用，除非写成最温吞、最没滋味的稿子。可要是留在局外，他满有把握抓到这桩罪案的一条线索，用起来也不怕担背信的罪名。没工夫去揣摩顶头上司对此事的态度了——他必须当场拿定主意。
+
+“我去。”他说，“这当然意味着，我只剩晚报上那种蹩脚货可写了，不过我愿意赌这一把。”
+
+===Original===
+He was surprised, when he came out into Doughty Street, to find that a private car had been placed at Carver’s disposal. Knowing the parsimony of headquarters, he expressed his surprise.
+
+“It is Mr. Trasmere’s own. He has had it garaged for the past year, but Mr. Lander gave us permission to get it out and offered to pay the running expenses.”
+
+“Good old Babe,” said Tab, sinking back into the carriage seat. “He didn’t tell me anything about it.”
+
+Nearing the house, Carver broke the silence.
+
+===Chinese===
+走出到道蒂街上，他惊讶地发现，竟拨了一辆私家汽车归卡弗调遣。深知总部那副抠门劲儿，他忍不住把这惊讶说了出来。
+
+“这是特拉斯米尔先生自己的车。整整一年都锁在车库里，兰德先生准我们把它开出来，还说行驶的花销由他来付。”
+
+“好一个贝比老兄。”塔布说着，往车厢座位里一靠，“这事他对我只字未提。”
+
+车快到宅子时，卡弗打破了沉默。
+
+===Original===
+“I have something to show you later,” he said. “Our men have been at the Post Office all night, making enquiries as to Mr. Trasmere’s correspondence. It appears that he has had a whole lot during the past year or two. We shall probably come across it in the boxes that remain unsearched. But that wasn’t the big thing we found. Most of the telegraph staff were off duty yesterday. It was only this morning that we learnt a telegram had been received at Mayfield about ten minutes before Walters disappeared.”
+
+When they were in the sitting-room and the door was closed, Carver produced the telegram from his pocket. It was handed in at the General Post Office and ran:
+
+> “Remember 17th July, 1913. Newcastle police coming for you at three o’clock.”
+
+It was unsigned.
+
+“I have been searching the newspaper files this morning,” said Carver, “to discover the reference to that date. On the 17th July, 1913, I find that Felling was sent down to Newcastle for seven years, and the judge said that if he ever came before him again on a similar charge, he would send him down for life.”
+
+===Chinese===
+“回头我有东西给你看。”他说，“我们的人在邮政局查了一整夜，打听特拉斯米尔先生信件往来的底细。这一年两载里，他的信件看来为数可观。没准儿能在那几口还没搜的箱子里撞上。不过，那还算不得我们查出的大事。昨天电报局的人大半歇班，直到今天早上我们才知道：沃尔特斯失踪前约十分钟，梅菲尔德收到过一封电报。”
+
+等两人进了起居室、关上门，卡弗才从口袋里掏出那封电报。电报是在邮政总局交发的，全文如下：
+
+> “记住1913年7月17日。纽卡斯尔（Newcastle）警察三点来抓你。”
+
+电报没有署名。
+
+“今天早上我一直在翻报纸合订本，”卡弗说，“想找出这个日子所指何事。查到的是：1913年7月17日，费林在纽卡斯尔被判了七年，法官还放话说，他要是再因同类罪名落到自己手上，就送他进去蹲一辈子。”
+
+===Original===
+“Then the telegram was despatched by some friend of Walters?” suggested Tab.
+
+Carver nodded.
+
+“It was delivered five minutes before he disappeared, that is to say, exactly at five minutes to three. I have seen the lad who delivered the telegram, and he says that Walters himself took in the message.”
+
+“Would that account for his disappearance?”
+
+“In a sense it might, yet it does not necessarily follow that Walters is innocent of the murder. The telegram may have come to him immediately after the murder was committed and have decided him to get away. If he was responsible for the murder, there would be even more reason why he should leave in a hurry. The arrival of the police, who would find the body, would, of course, have been fatal to him.”
+
+===Chinese===
+“这么说，电报是沃尔特斯的哪个朋友拍来的？”塔布揣测道。
+
+卡弗点了点头。
+
+“电报在他失踪前五分钟送到——也就是说，恰恰在三点差五分。送电报的小伙子我见过了，他说，收下电报的正是沃尔特斯本人。”
+
+“这就能解释他的失踪了？”
+
+“从某种意义上说也许可以，但这并不必然证明沃尔特斯与这桩凶案无干。电报也许在凶案得手之后立刻送到了他手里，促使他拿定主意逃走。倘若人就是他杀的，那他更有理由快些离开。警察一到就会发现尸体——那对他来说，自然就是死路一条了。”
+
+===Original===
+“Did anybody see Wellington Brown go into the house?” asked Tab. It was a question he meant to have put before.
+
+“Nobody,” said the detective. “At what hour he arrived only Walters can tell us.”
+
+He folded the telegram and put it away, then unlocking the door from the study which led to the passage, he went down the steps and stopping only to switch on the lights, made his way into the vault. One by one the boxes were taken down, emptied of their contents and carefully examined.
+
+Money was everywhere; banknotes, treasury bills, money in the greasy notes of a Chinese Government bank, money in the shape of Greek drachmas and Italian lira. Sometimes a box would contain nothing but these valuable squares of paper, sometimes a box held thick packets of correspondence addressed to Trasmere, at queer looking towns in Northern China. All bore the same clerkly number, generally written in green ink, and none of them threw any light whatever upon the tragedy they were investigating.
+
+===Chinese===
+“有没有人看见威灵顿·布朗进过宅子？”塔布问。这个问题他先前就想问了。
+
+“没有。”侦探说，“他几点到的，只有沃尔特斯能告诉我们。”
+
+他把电报折好收起，随后打开书房里那扇通向过道的门，走下台阶，只停下来开了灯，便进了保险库。箱子一口口取下来，倒空里面东西，仔细查验。
+
+到处都是钱：钞票、国库券，有中国政府银行那种油腻腻的票子，也有希腊德拉克马、意大利里拉模样的钱。有时一口箱子里除了这些值钱的方纸片别无他物，有时一口箱子里塞满写给特拉斯米尔的厚厚几捆信件，寄出地全是中国北方一些名字看着古怪的城镇。所有信件都编着同样一手账房式的号码，通常用绿墨水书写，而对于他们正在调查的这桩惨案，没有一封透出半点亮光。
+
+===Original===
+In the last box of all, the correspondence was more recent. It was mostly typewritten copies of letters, evidently addressed by the dead man to various corporations with whom he had dealings, and these they went through letter by letter.
+
+“Where were those typed?” said Carver. “And when? He doesn’t seem to have kept a secretary.”
+
+Until that moment Tab had forgotten the discovery of the typewriter-key-cover. Now he referred to the find.
+
+“But he used to go out every night at half-past six and remain away until half-past eight,” said Tab. “Probably he went to some typewriting office—there are a few in the city which make a specialty of after-hours work.”
+
+“That is possible,” admitted Carver. “There is nothing here. I have sent anything that looked important to the translators—I don’t think it is worth while sending the trading accounts of ’89.” He put the papers carefully back into the box. “And that’s the lot,” he said.
+
+===Chinese===
+到了最后一口箱子，信件就新得多。大半是打字誊清的信件副本，显然出自死者之手，写给与他有往来的各家商号，两人便一封封过了一遍。
+
+“这些信是在哪儿打的字？”卡弗说，“又是什么时候打的？他好像压根儿没雇过秘书。”
+
+直到这时，塔布才想起打字机键罩那桩发现，当下便提起了那件东西。
+
+“可他从前每天晚上六点半出门，到八点半才回来，”塔布说，“多半是去了哪家打字行——城里有那么几家，专接正常营业时间以外的活儿。”
+
+“有这个可能。”卡弗承认道，“这儿没什么东西了。凡是瞧着要紧的，我都送去给翻译人员看了——89年的贸易账目，依我看犯不上再送。”他把文件仔细放回箱里。“就全在这儿了。”他说。
+
+===Original===
+Tab was standing with his back to the lower shelf to the right hand of the door and his fingers were idly touching the plain strip of steel, when he felt something underneath and looking down, saw that the obstruction which his fingers had found was one of two slides on which hung a drawer. This had been pushed so far back that it was impossible to see it from where they had stood.
+
+The detective stooped and picked it out.
+
+“Hullo,” he said, “what are these?”
+
+He brought out first a small box of Chinese workmanship. It was exquisitely lacquered in pale green. Lifting off the lid he saw that it was empty.
+
+“Nothing there—some curio he was hoarding,” said Carver.
+
+Next he produced a small brown jewel-case from the drawer and putting it on the broad shelf, opened it.
+
+===Chinese===
+塔布背靠着门右手边的下层架子站着，手指闲闲地抚着一根素面的钢条，忽然指下触到一样东西；低头一看，挡住手指的那物件，原来是挂抽屉的两条滑轨之一。那抽屉被推得太靠里，从他们先前站的地方根本瞧不见。
+
+侦探俯下身，把它取了出来。
+
+“嚯，”他说，“这是什么？”
+
+他先取出一只中国工艺的小盒，漆工精美，是一色淡绿。揭开盖子一看，里面是空的。
+
+“空的——不过是他藏着的一件古玩罢了。”卡弗说。
+
+接着他又从抽屉里取出一只棕色小首饰盒，放到宽宽的架板上，打开了。
+
+===Original===
+Even before he saw the heart-shaped ruby brooch that was pinned to the satin lining of the lid, Tab knew what it was.
+
+“Those are Ursula Ardfern’s jewels,” he said, and they looked at one another.
+
+“The jewels that were stolen on Saturday morning?” asked the detective incredulously.
+
+Tab nodded and the detective took out an emerald cross, turned it over, looked at its face, then put it back again.
+
+“On Saturday morning,” he said slowly, “if I remember the facts aright, and I only read them in the newspaper this morning, Miss Ursula Ardfern went into a post office to buy some stamps. Whilst she was there she put her jewel-case by her side, and looking round, discovered it was gone. Thinking she had made some mistake, she went back to her hotel and searched her room. She reported it to the police on Sunday morning.”
+
+“That is the case as I understand it,” said Tab, who was as dumbfounded as his companion.
+
+===Chinese===
+还没看见别在盒盖缎衬里上的那枚心形红宝石胸针，塔布已经知道这是什么了。
+
+“这是乌苏拉·阿德芬的首饰。”他说。两人面面相觑。
+
+“星期六早上被偷的那批首饰？”侦探难以置信地问。
+
+塔布点了点头。侦探取出一枚祖母绿十字架，翻过来又掉过去，看了看正面，才放回去。
+
+“星期六早上，”他慢慢地说，“要是我把事实记得不差——这些我也不过是今天早上才从报上读到的——乌苏拉·阿德芬小姐走进一家邮局买邮票。她在那儿把首饰盒搁在手边，回头一找，盒子不见了。她只当是自己记岔了，回到旅馆把房间搜了一遍，星期天早上报了警。”
+
+“据我了解，情形正是如此。”塔布说。他和同伴一样，惊得目瞪口呆。
+
+===Original===
+“And three or four hours after Miss Ardfern lost her jewels, Trasmere was murdered in this room. The jewels were here at that time, because obviously nobody has been in or out of this room since Trasmere was murdered, except possibly the murderer; in other words, in the space of two hours, the jewels were stolen and conveyed to Jesse Trasmere and locked in his strongroom—why?” He stared at Tab.
+
+Tab could only stare back. Carver scratched his head, massaged the back of his neck irritably, rubbed his chin, and then: “In other circumstances, one would say that Trasmere was a receiver. I have known some very unlikely people who were receivers of stolen property and grew rich on the proceeds, and I have known very unlikely folk to loan money, not only to actresses, but very substantial people, on the security of their jewels. Had we not Miss Ardfern’s report of their loss, the obvious explanation would have been that these had been pledged to Trasmere in security for a loan.”
+
+“I am perfectly sure she doesn’t know Trasmere. I happen to be—an—an acquaintance of hers,” said Tab quickly.
+
+Again the detective was giving contortional evidence of his perplexity. His long face was longer still, his down-turned face more melancholy.
+
+“Anyway, there is no question of pledge. The only thing we have to decide is, whether he was the kind of man who would receive stolen property.” He glanced round at the black boxes which filled the shelves and shook his head. “The probability is all against that theory,” he said. “Trasmere was too rich a man to run the risk. Besides we should have found other property. It is not likely that he would act as receiver for one gang of thieves, and for only one of their crimes.”
+
+He hoisted himself to the top of the table, pushed his hands in his trousers pockets and with his chin on his breast, considered.
+
+===Chinese===
+“而阿德芬小姐丢了首饰之后三四个钟头，特拉斯米尔就在这间屋子里被害了。首饰当时就在这里，因为显而易见，特拉斯米尔遇害之后，除了兴许就是凶手的那个人，没有人进过也没有人出过这间屋子。换句话说，前后不过两个钟头，首饰被偷到手、送到了杰西·特拉斯米尔那里、锁进他的保险库——为什么？”他直勾勾地瞪着塔布。
+
+塔布只能干瞪着眼回望。卡弗挠了挠头，烦躁地揉了揉后颈，又摩挲了一把下巴，这才说：“换在别的情形下，人们准会说特拉斯米尔是个收赃的。我认识过一些怎么看也不像的人，收赃货、吃赃利，靠这个发了财；也见过顶不像放债的人放贷，不光贷给女演员，还贷给很有身份的人物，收他们的首饰作押。要不是阿德芬小姐报了失，最顺理成章的解释便是：这些首饰是押给特拉斯米尔、充作一笔借款的担保的。”
+
+“我拿得稳，她根本不认识特拉斯米尔。我恰好是——是——她的一位相识。”塔布赶紧说。
+
+侦探又一次浑身拧来扭去，为他心里的困惑作证。长脸拉得更长了，嘴角下挂的脸也愈发愁苦。
+
+“不管怎样，典当一说是不成立的。我们唯一要断定的只是：他究竟是不是那种收赃的人。”他环顾满架的黑箱子，摇了摇头。“种种可能都跟那个猜想作对，”他说，“特拉斯米尔富成那样，犯不上冒这个险。再说，真要收赃，我们应该还能搜出别的赃物。给一伙窃贼当赃主，却只收他们一桩案子的赃，这不大像话。”
+
+他把身子一撑，坐上桌面，两手插进裤袋，下巴抵在胸前，细细思量。
+
+===Original===
+“Now, that beats me,” he said at last. “I admit that I am thoroughly and absolutely beaten. You are perfectly sure that these are Miss Ardfern’s jewels?”
+
+“I am absolutely certain that it is her jewel-case. Probably at headquarters they have a description of the jewels which are lost,” said Tab.
+
+“Then we’ll settle that little mystery at once.”
+
+He was telephoning for a quarter of an hour, taking notes all the time, and when he hung up the receiver, he turned to Tab.
+
+===Chinese===
+“这回，我可真被难住了。”他终于开口，“我承认，我被难得彻彻底底、干干净净。你能拿得稳，这些就是阿德芬小姐的首饰？”
+
+“这是她的首饰盒，我绝对拿得稳。失窃首饰的特征，总部那边多半存有一份记录。”塔布说。
+
+“那咱们这就把这一小桩疑团了结掉。”
+
+他打了足足一刻钟电话，一面打一面做记录，挂上听筒后，才转向塔布。
+
+===Original===
+“Without having carefully looked at the pieces in that box,” he said, “I think it is absolutely certain that those jewels are Miss Ardfern’s. She gave a fairly complete list to the police, but could not remember every item. We will go along and check our inventory.”
+
+He had not been at work long before it was clear that the jewelry was Ursula Ardfern’s property.
+
+“Go along and see her, Tab,” said Carver. “Take the empty box with you—we had better hold on to the jewelry a little longer—and ask her to identify the case.”
+
+===Chinese===
+“那只盒里的首饰，虽然还没有细细验看，”他说，“但我认定，这批准是阿德芬小姐的。她给警方开了一份相当齐全的清单，只是件件样样记不全。咱们这就来核一核咱们的清单。”
+
+他动手核对了没多久，事情就清楚了：这批首饰确是乌苏拉·阿德芬之物。
+
+“走一趟，去见见她吧，塔布。”卡弗说，“把这只空盒带上——首饰咱们最好再扣押一阵——请她认一认盒子。”
 
 ## X / 十
 
@@ -4288,242 +4280,6 @@ A quarter of an hour later the stunted man came back with a story of failure and
 
 一刻钟后，矮个子仆人回来了，带回一番白跑的回话，叶凌并不意外。但那盯梢的既不是警察，也不是记者——这一点他笃定。
 
-## XIX / 十九
-
-===Original===
-
-Mr. Wellington Brown woke one morning feeling extraordinarily refreshed. Usually he woke with a clouded brain and a parched mouth, with no other desire than to satisfy that craving for opium which all his life had kept him poor and eventually had ruined him physically and morally. But on this occasion he opened his eyes, made a quick stock of his surroundings, and uttered a “faugh!” of disgust. He knew himself so well, and was so well acquainted with his idiosyncrasies and the character of these fits which came upon him, that he saw that the end of a bout had come. Some day he would not wake up feeling refreshed, or wake up at all.
-He sat up in bed, fingering his beard, and sucked in the breeze that came through the open window. Rising to his feet, he found his knees a little unstable, and laughed foolishly. It was Yo Len Fo himself who came in bearing a tray with a glass of water, a bottle half-full of whiskey and the inevitable pipe.
-Without a word, Wellington poured himself out a stiff dose of the spirit and gulped it down.
-“You may take that pipe to the devil,” he said. His voice was quavery but determined.
-“ ‘A pipe in the morning makes the sun shine,’ ” quoted Yo Len Fo.
-“ ‘A pipe in the morning does not go out with the stars,’ ” replied Wellington Brown, giving proverb for proverb.
-
-===Chinese===
-
-威灵顿·布朗先生一天早晨醒来，觉得神清气爽，异乎寻常。往常他醒来时总是头脑昏沉、口干舌燥，心里别无所想，只求满足那一股鸦片的馋瘾——正是这瘾，害他穷了一辈子，到头来又把他的身子骨和心性一齐毁掉。可这一回，他睁开眼睛，飞快地把四周清点了一遍，发出一声嫌恶的“呸！”。他对自己的底细摸得太透，对自己的脾性、对这一阵阵缠上身来的瘾头是什么路数也太熟悉，所以他看得出：这一轮又熬到了头。总有一天，他醒来时不会再觉得神清气爽——或者干脆就醒不过来了。
-
-他在床上坐起身，捻着胡子，把敞开的窗口吹进来的清风吸了个饱。等站到地上，他发觉两个膝盖有些发飘，便傻笑了一声。端着托盘进来的正是尤连福本人：盘上一杯清水，一瓶半满的威士忌，还有那管少不了的烟枪。
-
-威灵顿一言不发，给自己斟了足足一盅烈酒，仰脖灌了下去。
-
-“你把那杆烟枪拿去见鬼吧。”他说。嗓音发颤，主意却拿定了。
-
-“‘清晨一管烟，太阳才灿烂。’”尤连福引谚答道。
-
-“‘清晨一管烟，不随星辰熄。’”威灵顿·布朗以谚还谚。
-
-===Original===
-
-“If the Illustrious will stay I will have breakfast sent to him,” said the Chinaman urgently.
-“I have stayed too long,” said Wellington Brown. “What is the day of the month by the foreign reckoning?”
-“I do not know the foreign ways,” said Yo Len Fo, “but if your Excellency will deign to stay a few hours in this hovel﻿—”
-“My Excellency will not deign to stay in any hovel or palace,” said Wellington. “Where is Yeh Ling?”
-“I will send for him at once,” said the old man eagerly.
-“Leave him,” replied Mr. Brown with a fine gesture and began to search his pockets. To his surprise, all his money, which was not much, was intact.
-
-===Chinese===
-
-“大人若肯留下，小人这就叫人送早饭来。”中国人急切地说。
-
-“我待得够久了。”威灵顿·布朗说。“照外国的历法，今天是几月几日？”
-
-“外国人的规矩，老朽不懂。”尤连福说，“不过大人若肯屈尊，在这寒舍再盘桓几个时辰——”
-
-“我这位大人嘛，寒舍也罢，宫殿也罢，一概不肯屈尊。”威灵顿说。“叶凌在哪儿？”
-
-“小人这就打发人去请。”老头儿忙不迭地说。
-
-“不必请他。”布朗先生答道，还漂亮地一挥手，跟着便翻起自己的口袋来。叫他吃惊的是，他那一笔不算多的钱，竟原封没动。
-
-===Original===
-
-“How much do I owe you?” he asked.
-Yo Len Fo nodded, thereby meaning “nothing.”
-“Running a philanthropic hop joint?” asked the other sarcastically.
-“It has all been paid by the excellent Yeh Ling,” answered the man.
-Brown grunted.
-
-===Chinese===
-
-“我该欠你多少钱？”他问。
-
-尤连福点了点头，意思是“分文不欠”。
-
-“怎么，你这是开慈善烟窟来了？”对方讥诮地问。
-
-“全都由贤明的叶凌付清了。”那人答道。
-
-布朗哼了一声。
-
-===Original===
-
-“I suppose that old devil Trasmere is behind this,” he said in English, and seeing that the man did not comprehend him, he pushed his way past Yo Len Fo and went down the uncarpeted stairs into the street. He felt terribly weak, but his heart was light. Hesitating at the end of a narrow passage, he turned to the left, otherwise he could not have failed to have run into the arms of Inspector Carver who had made a call that morning upon the proprietor of the Golden Roof.
-Mr. Brown’s day was spent simply. He found his way to the park and, sitting down on a bench, dozed and mused the hours away, basking in the glorious June sunlight and seemingly obvious to its heat.
-Late in the afternoon he felt hungry and went to a refreshment kiosk in the park. Finishing his meal he found the nearest bench and continued his pleasant occupation of doing nothing. Mr. Wellington Brown was a born loafer; it is a knack which would prolong many lives in this strenuous age, if it could be acquired.
-
-===Chinese===
-
-“我料定这背后是特拉斯米尔那个老魔鬼。”他用英语说道；见那人听不明白，便从尤连福身边挤过去，走下没有铺地毯的楼梯，来到街上。他觉得自己虚弱得很，心里却是轻快的。在一条窄巷的巷口他犹豫了一下，朝左拐了——若不是这一拐，他少不得一头撞进卡弗探长的怀里：那天上午，卡弗探长刚去拜访过“金顶楼”的老板。
-
-布朗先生这一天过得简单。他一路走到公园，在长椅上坐下，打打盹儿、出出神，把几个钟头消磨过去，晒着六月的灿烂阳光，对那一份暑气似乎浑然不觉。
-
-傍晚时分他觉得饿了，便到公园里的小吃亭吃了顿饭。吃完，他找到最近的一张长椅，继续干那无所事事的美差。威灵顿·布朗先生天生是个闲汉；这门本事若是学得会，在这人人劳碌的年代里，不知能叫多少人延年益寿。
-
-===Original===
-
-The stars were coming out in a velvet blue sky when, with a shiver, he aroused himself and made instinctively for the lights. As he slouched along one of the big main paths that cross the park, he overtook a man who was walking slowly in his direction. The man shot a quick glance at him and then turned suddenly away.
-“Here,” said Mr. Brown truculently, “I know you. Why in hell are you running away from me? Think I’m a leper or something?”
-The man stopped, glanced uneasily left and right.
-“I don’t know you,” he said coldly.
-“That’s a damned lie,” snarled Brown. The reaction of his bout was upon him. He would have quarrelled with anything or anybody. “I know you and I’ve met you.” He groped in his hazy mind for some string that would lead him to the identity of the stranger. “In China, wasn’t it? My name’s Brown﻿—Wellington Brown.”
-“Yes, perhaps it was in China,” said the other and of a sudden became friendly, gripped Wellington Brown’s arm and leaving the path, led him across the green spaces of the park.
-
-===Chinese===
-
-天鹅绒似的蓝天上，星子一颗颗亮了起来；他打了个寒噤，醒转来，凭本能朝灯火明处走去。他沿着横贯公园的一条大路懒洋洋地踱着，赶上一个朝着他这个方向慢慢走来的人。那人飞快地瞥了他一眼，忽然一下子背过身去。
-
-“喂。”布朗先生气势汹汹地说，“我认得你。你究竟见鬼躲我干什么？当我是麻风病人还是怎么的？”
-
-那人站住脚，不安地朝左右望了望。
-
-“我不认识你。”他冷冷地说。
-
-“这是天杀的谎话。”布朗咬牙切齿地说。他那一阵瘾头发作过后的躁劲正顶在身上，跟什么东西、什么人都吵得起来。“我认得你，我见过你。”他在昏蒙蒙的脑子里摸索一根线头，好牵出这陌生人的来历。“是在中国，对不对？我叫布朗——威灵顿·布朗。”
-
-“对，也许是在中国。”对方说，忽地亲热起来，一把攥住威灵顿·布朗的胳膊，离开大路，领着他横穿过公园的草坪。
-
-===Original===
-
-A courting couple sitting under one of the trees saw them pass and heard Wellington Brown say:
-“Don’t say that I was his storekeeper, because I wasn’t, or his servant! I was his equal, by gad. A partner in the firm, the blamed old swindler﻿—”
-So they passed, the Man in Black and the besotted pensioner from China.
-
-===Chinese===
-
-一对坐在树底下谈情说爱的男女看见他们走过去，听见威灵顿·布朗说：
-
-“可别说我当过他铺子里的管事，我才不是呢；也别说我是他的仆人！老天在上，我是跟他平起平坐的人，是商号里的合伙人，那该死的老骗子——”
-
-两个身影就这样走过去了：黑衣人，和那个从中国回来的、醉生梦死的受供养者。
-
-===Original===
-
-At this hour another person deeply interested in Jesse Trasmere’s fate was making his final preparations for departure.
-He had ventured forth in broad daylight, braved the glances of the purser of the *Arak* and had signed on as steward of the second saloon on a voyage to South Africa. The end of the long nightmare had come. Walters had to join his ship overnight, an excellent arrangement from his point of view, since it reduced the danger of detection to a minimum.
-He carried with him to the big roomy docks, a respectable sum of money, the proceeds of his pilfering at Mayfield and his opportunities had been many, remembering Mr. Trasmere’s parsimony.
-He had sent his bag off to the ship in the afternoon and he had only to convey himself to the docks. He went on foot, keeping to the less frequented streets, and although this entailed a longer journey he was taking no risks. A month ago he would have trembled at every shadow, and the sight of a policeman would have paralysed his activities, but now the case had been forgotten; one never read a line about it in even the more sensational newspapers, and it was with some confidence that he traversed the wharf and mounted the gangway leading to the ill-lighted decks of the liner.
-
-===Chinese===
-
-就在这个时辰，另一个对杰西·特拉斯米尔的下场深切关切的人，正在做出发前的最后准备。
-
-他大着胆子在大白天出了门，硬着头皮顶住了“阿拉克号”（Arak）事务长打量的目光，签下合同，当上了二等舱的侍应生，随船跑一趟南非。这场漫长的噩梦总算到了头。沃尔特斯必须连夜上船，在他看来，这安排再好不过，因为被识破的危险由此降到了最低。
-
-他随身带往那片宽宽敞敞的码头的，是一笔像模像样的款项——都是他在梅菲尔德小偷小摸的进项；想想特拉斯米尔先生那份吝啬，他下手的机会原也不少。
-
-行囊他下午已经先打发上船了，剩下的只是把自己送到码头去。他步行前往，专拣行人稀少的街巷走，虽然这样要多绕些路，他却半点风险也不肯冒。换在一个月以前，他见了每一条影子都要发抖，一看见警察就会动弹不得；可如今这桩案子早叫人忘掉了，连那些最耸人听闻的报纸上，也再见不到一行相关字句。他这才怀着几分自信穿过码头，登上通往邮轮昏暗甲板的舷梯。
-
-===Original===
-
-“Report to the chief steward,” said the custodian on duty at the ship end of the plank and Walters enquired his way forward, went down the broad companion to the broader deck where the chief steward’s office is situated, and joined a dozen other men who were lined up in queues waiting to report.
-Walters would not have worried if the waiting had occupied the rest of the evening, but in a remarkably short space of time he stepped into the chief steward’s cabin, knuckled his forehead and said:
-“Reporting for duty, sir. John Williams, steward﻿—” and then he stopped.
-On the further side of the steward’s table was Inspector Carver.
-Walters turned in a flash but the doorway was blocked by a detective.
-
-===Chinese===
-
-“到侍应长那儿去报到。”在跳板靠船一端当值的看守人说。沃尔特斯一路问讯着往船头方向去，下了宽阔的扶梯，来到更宽阔的一层甲板——侍应长的办公室就设在那里——随即排进十来个列队等候报到的汉子当中。
-
-就算这一等要把当晚余下的工夫全耗掉，沃尔特斯也不在乎；不料只过了短短一阵，他就跨进了侍应长的舱房，用指节碰了碰额头，说道：
-
-“前来报到，长官。约翰·威廉姆斯（John Williams），侍应生——”说到这里，他停住了。
-
-侍应长桌子的另一边，坐着卡弗探长。
-
-沃尔特斯霍地转过身，可门口已被一名侦探堵住了。
-
-===Original===
-
-“All right,” he said despondently as they snapped the steel handcuffs on his wrists, “but I didn’t do it, Mr. Carver. I know nothing about the murder. I am as innocent as a babe unborn.”
-“What I like about you,” said Carver unpleasantly, “is your originality.”
-He followed behind the two men who held the arms of their manacled prisoner and Tab joined him. As they came off the ship, Tab asked:
-“Well, do you honestly think you have him, Carver?”
-
-===Chinese===
-
-“好吧。”他们把钢手铐咔哒一声扣上他手腕时，他垂头丧气地说，“可那事不是我干的，卡弗先生。这桩谋杀案我一概不知。我清白得像没出娘胎的娃娃。”
-
-“你这个人，”卡弗没好气地说，“我最欣赏的就是这份别出心裁。”
-
-他跟在那两个汉子身后，他们一边一个架着戴铐囚犯的胳膊；塔布也凑了上来。他们走下船时，塔布问：
-
-“怎么样，卡弗，你心里当真觉得把他拿到了吗？”
-
-===Original===
-
-“Who﻿—Walters? That’s the man all right, I know him very well indeed.”
-“I mean the murderer,” said Tab.
-“Oh, the murderer. No, I don’t think that this is the gentleman, but he will have some difficulty in proving he isn’t. You can say that he’s arrested, Tab, but I would rather you didn’t say that I charged him with the murder, because I shan’t, until I have much more information in my possession than I have at present. Perhaps if you come round to the station after you have been to the office, I will be able to tell you a little more, especially if Walters makes a statement, as I think he will.”
-In this the detective was right, for Mr. Walters lost no time in putting his defence on record.
-
-===Chinese===
-
-“谁——沃尔特斯？这人没错儿，我实在对他知根知底。”
-
-“我是说凶手。”塔布说。
-
-“哦，凶手。不，我认为这位先生并不是凶手，不过他要证明自己不是，倒也得费一番周折。你可以报道说他被捕了，塔布，但我宁可你别写是我以谋杀罪控告了他，因为在我手里掌握的材料比现在多得多之前，我不会提出控告。也许你回报馆之后，到警察局来走一趟，我能多告诉你一点儿，尤其是倘若沃尔特斯肯作出一份供述——我看他是会作的。”
-
-这一点上探长说对了，因为沃尔特斯先生一点也没耽搁，把自己的辩护词记进了笔录。
-
-===Original===
-
-> “My name is Walter John Felling, I have sometimes assumed the name of Walters, sometimes MacCarty. I have served three terms of imprisonment for theft and impersonation, and in July, 1913, I was sent to prison for five years at Newcastle. I was released from prison in 1917 and served in the army as a cook until 1919. On leaving the army I heard from a nose1 that Mr. Trasmere was in want of a valet, and knowing that he was a very rich man and very mean, I applied for the job, producing false references, which were made out by a man named Coleby, who does that kind of job. When Mr. Trasmere asked me what salary I wanted, I purposely said a sum which I knew was below the rate usually paid and he engaged me on the spot. I do not think he wrote for my references. If he had Coleby would have replied.
-> “There were two other servants at Mayfield when I went there, a Mr. and Mrs. Green. Mr. Green was an Australian but I think Mrs. Green was born in Canada. He acted as butler to Mr. Trasmere, but he did not have a very happy time. He did not like Mr. Trasmere, I think. Certainly Mr. Trasmere did not like him. My object in securing employment with Mr. Trasmere was to find an opportunity for getting away with a good haul. I knew from the first it was going to be very difficult because of the peculiar habits of the house, but I managed to get a few things together, a gold watch and two silver candlesticks, and was thinking of making a getaway when Mr. Trasmere detected Green giving food away to Mrs. Green’s brother-in-law and fired them on the spot. Then he discovered the loss of the gold watch and had their boxes searched. I felt very sorry for Green, but of course I could say nothing.
-> “After the Greens had left I had to do the work of valet and butler, too. I very soon discovered that all the valuables in the house were kept in a room in the cellar. I have never been into that room, but I know it is somewhere in the passage which leads from Mr. Trasmere’s study, because I have seen the door opened and by bending down, have been able to look along the corridor.
-> “I hoped that some day or other I should be able to make a more careful inspection of the place, but that opportunity never came, although it seemed that I was going to have a chance a week or two before Mr. Trasmere’s death. I managed to get the key from his neck whilst he was in a kind of fit and take an impression, but the fit did not last very long, and I had hardly got the key back before the old gentleman recovered. It was a lucky thing for me that I had wiped the soap from the key on my sleeve, for the first thing he felt for was the chain round his neck. However, I had quite enough to work on, and I started in to make a key that would fit the impression. That is as much as I can tell you about the vault, which I never saw.
-> “I went to bed every night at ten o’clock and Mr. Trasmere used to lock the door which shut me off from the rest of the house, so that it was impossible for me to see what was going on at night. I complained to him and he had a key put in a glass box in my room so that in case of emergency I could smash the glass, and with the aid of the key, unlock the door that separated me from the rest of the house. He didn’t even agree to this until he was taken ill one night and I was unable to go to his assistance.
-
-===Chinese===
-
-> “我叫沃尔特·约翰·费林（Walter John Felling），有时化名沃尔特斯，有时化名麦卡蒂（MacCarty）。我因盗窃和冒名顶替坐过三回牢，1913 年 7 月在纽卡斯尔被判五年监禁。1917 年出狱，在军队里当厨子，一直当到 1919 年。退伍时，我从一个眼线1那里听说，特拉斯米尔先生正要雇一名贴身男仆；我知道他是个非常有钱又非常刻薄的人，便去谋这份差事，拿出了伪造的荐书——荐书是一个名叫科尔比（Coleby）的人开的，他就专干这一行。特拉斯米尔先生问我要多少薪水时，我故意报了一个我知道低于寻常行市的数目，他当场就把我雇下了。我想他没有写信去查我的荐书。他要是写了，科尔比自会回信的。
-> “我进梅菲尔德的时候，宅子里还有另外两个仆人，是格林先生和格林太太。格林先生是澳大利亚人，不过我想格林太太生在加拿大。他给特拉斯米尔先生当管家，日子过得不很舒心。我看他不喜欢特拉斯米尔先生；特拉斯米尔先生不喜欢他，那是肯定的。我谋特拉斯米尔先生手下这份差事，为的就是寻个机会大大捞上一票。打头我就知道这事非常难办，因为这户人家的习惯实在古怪；可我还是攒起了几样东西——一块金表、两支银烛台——正盘算着怎么脱身，特拉斯米尔先生偏偏撞见格林把吃食送给格林太太的姻兄，当场把他们夫妇都辞了。跟着他发觉金表丢了，叫人搜了他们的箱子。我很替格林难受，可我自然一句话也不能说。
-> “格林夫妇走后，贴身男仆和管家的活计就都落到我一个人身上。我很快就发现，宅子里值钱的东西全存放在地窖的一个房间里。那个房间我从来没有进去过，但我知道它就在特拉斯米尔先生书房通出去的那条过道上的什么地方，因为我看见那扇门开过，还曾经弯下腰去，顺着走廊望进去。
-> “我原指望早晚能找个机会把那地方细细察看一番，可这机会始终没来——虽说特拉斯米尔先生死前的一两个星期，我似乎要有这么一回机会。趁他犯一种昏厥似的毛病，我从他脖子上摘下钥匙，压了个印子；可那阵毛病没拖多久，我刚把钥匙送回去，老先生就缓过来了。算我走运，我早用袖子把钥匙上的肥皂擦干净了，因为他醒来头一件事，就是伸手去摸脖子上的链子。不过，我手头尽够照着干活的了，便着手配一把合那个印子的钥匙。关于那间保险库，我能奉告的就这么多——我从没见过它。
-> “我每晚十点钟上床，特拉斯米尔先生总要锁上那扇把我同宅子其余部分隔开的门，叫我夜里什么动静也看不见。我向他抱怨过，他才把一把钥匙装进我房里的一只玻璃盒，这样一旦有急事，我可以砸破玻璃，用那把钥匙打开那扇把我同宅子其余部分隔开的门。就连这一点，他也是直到有天夜里病倒、我无法前去照应，才肯应承的。
-
-===Original===
-
-> “To open the door which locked me in was one thing, to open the little glass cupboard and take out the key was, however, a simpler matter. I used that key several times. The first time I used it, I heard voices in the dining-room downstairs and wondered who it was calling at that late hour. I hadn’t the courage to go down and see for fear I should be detected, for there was a light in the hall. But another night, hearing a woman’s voice, I went down, the lights being out, and saw a young lady sitting at a table with a typewriter in front of her, tapping the keys whilst Mr. Trasmere walked up and down, with his hands behind him, dictating. She was the prettiest young lady I have seen in my life, and somehow I was sure that I had seen her before. I did not recognize her until I saw her photograph in an illustrated paper and then it seemed to me to be impossible that it could be Miss Ursula Ardfern, the well-known actress. I came down again the next night and this time they were talking together and Mr. Trasmere called her ‘Ursula’ and I knew I was right. She used to come from the theatre every night, and sometimes he would keep her there as late as two o’clock.
-> “One evening, soon after she came, I crept downstairs and in my stockinged feet, listened to them. I heard him say very sharply: ‘Ursula, where is the pin?’ The young lady answered, ‘It is there, somewhere,’ and then I heard him grumbling and grunting and presently he said, ‘Yes, here it is.’
-> “There was much more to be picked up in the house than I had imagined.” (Here Walters enumerated minutely and as far as can be ascertained exactly, the number and nature of the valuables which he succeeded in acquiring.) “When Mr. Trasmere was alone he used to sit at the table with a little porcelain dish in front of him and a brush. I don’t know what he was painting, I never saw any of his pictures. I only know that he did this because I managed to peep at him on several nights, and saw him at work. He did not use a canvas, he always painted on paper, and he always used black ink. The paper must have been very thin, because once the window was slightly open and a sheet blew away.
-> “I managed to see him because there was a glass fanlight over the door which I used to keep clean, and from the head of the stairs you could look into the room and if he happened to be sitting in a certain place, it was easy to see him.
-> “On the morning I left the house, I was engaged in working at the key I was making, and I could do this without any danger, because Mr. Trasmere never came into my room, the door of which I kept locked in case of accidents. I served lunch to my master, and he talked to me about Brown, the man I had turned away from the door. He told me that I had done quite right and that Brown was wanted by the police in this country and he wondered why he had taken the risk of coming back. He told me that Brown was an opium taker and a drunkard, and that he was a worthless fellow. After lunch he cleared me out of the room and I knew that he was going down to his vault, which he usually did on Saturday afternoons.
-
-===Chinese===
-
-> “要说打开那扇把我锁在里头的门是一回事，那么打开那只小玻璃柜、取出钥匙，却是桩更容易的事。那把钥匙我使过好几回。头一回使的时候，我听见楼下饭厅里有人语声，纳闷这么晚了还有谁上门。我没胆子下去看，怕被察觉，因为门厅里亮着灯。可是另一天夜里，听见一个女人的声音，我下去了——那晚灯全灭了——看见一位年轻小姐坐在桌前，面前摆着一架打字机，手指敲着键子，特拉斯米尔先生倒背着手，在屋里踱来踱去口授。她是我这辈子见过顶标致的年轻小姐，而且不知怎么，我拿准从前见过她。直到我在一份画报上见到她的照片才认出来，当时我只觉得不可能——她竟会是那位有名的女演员乌苏拉·阿德芬小姐。第二天夜里我又下去，这一回他们俩正在说话，特拉斯米尔先生唤她‘乌苏拉’，我知道自己没认错。她每晚从剧院过来，有时他留她一直待到深夜两点钟。
-> “她来了不久的一个傍晚，我蹑手蹑脚下了楼，只穿着袜子，站在那里听他们说话。我听见他非常严厉地说：‘乌苏拉，那枚别针在哪儿？’年轻小姐答道：‘在那儿呢，不知搁在哪儿了。’随后我听见他咕咕哝哝、哼哼唧唧，过了片刻说道：‘对，在这儿呢。’
-> “宅子里可下手的东西，比我原先料想的多得多。”（此处沃尔特斯把他陆续到手的贵重物品，件数名目一一列举；就目前所能查证的而言，说得毫厘不爽）“特拉斯米尔先生独个儿的时候，总在桌前坐着，面前摆一只小瓷碟和一支笔。我不知道他画的是什么，他的画我一张也没见过。我只知道他确有这么一门功课，因为我好几个夜里都设法偷觑，见他伏案做活。他不用画布，总是画在纸上，用的总是黑墨。那纸必定非常薄，因为有一回窗户开了一道缝，一张纸竟叫风刮跑了。
-> “我所以能看见他，是因为那扇门头上有一扇玻璃亮窗，素来由我擦得干干净净；从楼梯顶上望过去，正好瞧得进屋——他若凑巧坐在某个座位上，一眼便能望见他。
-> “我离开那宅子的当天上午，我正埋头做那把配着的钥匙；这活儿干起来毫无风险，因为特拉斯米尔先生从不进我的房间，那扇门我总是锁着，以防万一。我伺候主人吃午饭，他同我谈起布朗，就是叫我从门口打发走的那个。他说我做得一点不错，还说布朗在本国正被警察通缉，他不懂他干吗要冒这个险回来。他告诉我，布朗是个抽鸦片的，又是个酒鬼，是个不成器的家伙。午饭后他把我支出屋去，我知道他要下他的保险库去了——礼拜六下午他照例都去。
-
-===Original===
-
-> “At about ten minutes to three I was in my room working at the key and had just brought a cup of coffee from the kitchen, when the front door bell rang and I answered it. There was a messenger boy with a telegram and it was addressed to me. I had never before received telegrams at the house and I was surprised. On opening it I read a message reminding me that I had been convicted at Newcastle eight years before and telling me that the police were calling at three o’clock.
-> “I was in a terrible state of mind, for I had in my room a considerable quantity of stolen property and I knew that my next conviction would mean a very long sentence. I rushed up to the room, gathered my stuff together and was out of the house a little before three. As I opened the door I saw Mr. Rex Lander standing by the gate. I had seen Mr. Lander before, because he had stayed for a little time in the house a month after I had taken up my position. He had always been very nice to me and he is a gentleman for whom I have a great deal of respect.
-> “His uncle, the late Mr. Trasmere, did not like him. He told me once that Mr. Rex was extravagant and lazy. On seeing Mr. Rex at the gate my heart went down into my boots and I thought that he must immediately detect that something was wrong. He asked me if his uncle was ill and that gave me a moment to pull myself together, and I told him that I was going on a very urgent errand and running into the street, I had the good luck to find a taxicab which drove me to the Central Station. I did not, however, leave town, but made my way to a room which I had once occupied in a house which I knew in Reed Street, where I have been in hiding ever since. I did not see Mr. Trasmere again after lunch. He did not come out to enquire who had called when the telegram arrived; there were frequent callers, tradesmen and others, and I never reported to him unless there was something important or unless letters or telegrams came for him. I have never been in the vault or in the passage leading to the vault, nor have I at any time owned a revolver.
-> “I make this statement voluntarily, without any pressure, and have answered the questions which Inspector Carver has put to me, without any suggestion on his part as to the way they should be answered.”
-
-===Chinese===
-
-> “两点五十来分钟，我正在房里做那把钥匙，刚从厨房端了一杯咖啡，前门门铃响了，我去开了门。是个送电报的信童，电报竟是写给我的。我在这宅子里从来不曾收到过电报，不由得诧异。拆开一读，那电文提醒我八年前在纽卡斯尔被定过罪，又说警察三点钟就要登门。
-> “我心里怕得要命，因为房里存着相当一批偷来的财物，我知道下一回定罪，就得起判一个极长的刑期。我奔上楼回房，把东西收拾到一处，三点差几分就出了宅子。开门时，我看见雷克斯·兰德先生站在园门边。兰德先生我以前见过，我上工一个月之后，他曾在宅里小住过些时日。他一向待我很和气，是位我十分敬重的先生。
-> “他叔叔，已故的特拉斯米尔先生，不喜欢他。他有一回对我说，雷克斯先生花钱大手大脚，人又懒。一看园门边站着雷克斯先生，我的心一下子沉到靴底里去，心想他必定立刻就瞧出事情不对头。他问我他叔叔是不是病了，这一问倒给了我定一定神的工夫，我便告诉他我正要出去办一件万分紧急的事，跑到街上，运气好，拦着一辆出租汽车，把我送到了中央车站。不过我并没有离城，而是摸到里德街一幢我熟识的房子里、我从前住过的一个房间，打那以后就一直藏在那里。午饭后我再也没有见过特拉斯米尔先生。电报到的时候，他也没有出来问是谁来了；宅里来往的人不断，送货的、各色人等都有，除非有什么要紧事，或是来了他的信件电报，我从不向他回禀。我从来没有进过那间保险库，也没有进过通往保险库的过道；手枪，我无论什么时候都不曾有过一支。
-> “本供词是我自愿所作，未受任何逼迫；对卡弗探长向我提出的问题，我已逐一作答，他从未暗示过我该怎样回答。”
-
 ## XV / 十五
 
 ===Original===
@@ -5490,6 +5246,242 @@ The third was to come in yet a more dramatic fashion.
 “开车的不是个熟手，便是心里慌得很。在小巷上到半途，他险些一个甩身栽进沟里，还撞上了一根电线杆，挡泥板准给撞得不轻。我在磕坏的木头上发现粘着几片崭新的瓷漆，由此我猜这辆车出厂也没多久。”
 黑衣人的第二次露面，就这样过去了。
 第三次露面，将以更为戏剧性的方式到来。
+
+## XIX / 十九
+
+===Original===
+
+Mr. Wellington Brown woke one morning feeling extraordinarily refreshed. Usually he woke with a clouded brain and a parched mouth, with no other desire than to satisfy that craving for opium which all his life had kept him poor and eventually had ruined him physically and morally. But on this occasion he opened his eyes, made a quick stock of his surroundings, and uttered a “faugh!” of disgust. He knew himself so well, and was so well acquainted with his idiosyncrasies and the character of these fits which came upon him, that he saw that the end of a bout had come. Some day he would not wake up feeling refreshed, or wake up at all.
+He sat up in bed, fingering his beard, and sucked in the breeze that came through the open window. Rising to his feet, he found his knees a little unstable, and laughed foolishly. It was Yo Len Fo himself who came in bearing a tray with a glass of water, a bottle half-full of whiskey and the inevitable pipe.
+Without a word, Wellington poured himself out a stiff dose of the spirit and gulped it down.
+“You may take that pipe to the devil,” he said. His voice was quavery but determined.
+“ ‘A pipe in the morning makes the sun shine,’ ” quoted Yo Len Fo.
+“ ‘A pipe in the morning does not go out with the stars,’ ” replied Wellington Brown, giving proverb for proverb.
+
+===Chinese===
+
+威灵顿·布朗先生一天早晨醒来，觉得神清气爽，异乎寻常。往常他醒来时总是头脑昏沉、口干舌燥，心里别无所想，只求满足那一股鸦片的馋瘾——正是这瘾，害他穷了一辈子，到头来又把他的身子骨和心性一齐毁掉。可这一回，他睁开眼睛，飞快地把四周清点了一遍，发出一声嫌恶的“呸！”。他对自己的底细摸得太透，对自己的脾性、对这一阵阵缠上身来的瘾头是什么路数也太熟悉，所以他看得出：这一轮又熬到了头。总有一天，他醒来时不会再觉得神清气爽——或者干脆就醒不过来了。
+
+他在床上坐起身，捻着胡子，把敞开的窗口吹进来的清风吸了个饱。等站到地上，他发觉两个膝盖有些发飘，便傻笑了一声。端着托盘进来的正是尤连福本人：盘上一杯清水，一瓶半满的威士忌，还有那管少不了的烟枪。
+
+威灵顿一言不发，给自己斟了足足一盅烈酒，仰脖灌了下去。
+
+“你把那杆烟枪拿去见鬼吧。”他说。嗓音发颤，主意却拿定了。
+
+“‘清晨一管烟，太阳才灿烂。’”尤连福引谚答道。
+
+“‘清晨一管烟，不随星辰熄。’”威灵顿·布朗以谚还谚。
+
+===Original===
+
+“If the Illustrious will stay I will have breakfast sent to him,” said the Chinaman urgently.
+“I have stayed too long,” said Wellington Brown. “What is the day of the month by the foreign reckoning?”
+“I do not know the foreign ways,” said Yo Len Fo, “but if your Excellency will deign to stay a few hours in this hovel﻿—”
+“My Excellency will not deign to stay in any hovel or palace,” said Wellington. “Where is Yeh Ling?”
+“I will send for him at once,” said the old man eagerly.
+“Leave him,” replied Mr. Brown with a fine gesture and began to search his pockets. To his surprise, all his money, which was not much, was intact.
+
+===Chinese===
+
+“大人若肯留下，小人这就叫人送早饭来。”中国人急切地说。
+
+“我待得够久了。”威灵顿·布朗说。“照外国的历法，今天是几月几日？”
+
+“外国人的规矩，老朽不懂。”尤连福说，“不过大人若肯屈尊，在这寒舍再盘桓几个时辰——”
+
+“我这位大人嘛，寒舍也罢，宫殿也罢，一概不肯屈尊。”威灵顿说。“叶凌在哪儿？”
+
+“小人这就打发人去请。”老头儿忙不迭地说。
+
+“不必请他。”布朗先生答道，还漂亮地一挥手，跟着便翻起自己的口袋来。叫他吃惊的是，他那一笔不算多的钱，竟原封没动。
+
+===Original===
+
+“How much do I owe you?” he asked.
+Yo Len Fo nodded, thereby meaning “nothing.”
+“Running a philanthropic hop joint?” asked the other sarcastically.
+“It has all been paid by the excellent Yeh Ling,” answered the man.
+Brown grunted.
+
+===Chinese===
+
+“我该欠你多少钱？”他问。
+
+尤连福点了点头，意思是“分文不欠”。
+
+“怎么，你这是开慈善烟窟来了？”对方讥诮地问。
+
+“全都由贤明的叶凌付清了。”那人答道。
+
+布朗哼了一声。
+
+===Original===
+
+“I suppose that old devil Trasmere is behind this,” he said in English, and seeing that the man did not comprehend him, he pushed his way past Yo Len Fo and went down the uncarpeted stairs into the street. He felt terribly weak, but his heart was light. Hesitating at the end of a narrow passage, he turned to the left, otherwise he could not have failed to have run into the arms of Inspector Carver who had made a call that morning upon the proprietor of the Golden Roof.
+Mr. Brown’s day was spent simply. He found his way to the park and, sitting down on a bench, dozed and mused the hours away, basking in the glorious June sunlight and seemingly obvious to its heat.
+Late in the afternoon he felt hungry and went to a refreshment kiosk in the park. Finishing his meal he found the nearest bench and continued his pleasant occupation of doing nothing. Mr. Wellington Brown was a born loafer; it is a knack which would prolong many lives in this strenuous age, if it could be acquired.
+
+===Chinese===
+
+“我料定这背后是特拉斯米尔那个老魔鬼。”他用英语说道；见那人听不明白，便从尤连福身边挤过去，走下没有铺地毯的楼梯，来到街上。他觉得自己虚弱得很，心里却是轻快的。在一条窄巷的巷口他犹豫了一下，朝左拐了——若不是这一拐，他少不得一头撞进卡弗探长的怀里：那天上午，卡弗探长刚去拜访过“金顶楼”的老板。
+
+布朗先生这一天过得简单。他一路走到公园，在长椅上坐下，打打盹儿、出出神，把几个钟头消磨过去，晒着六月的灿烂阳光，对那一份暑气似乎浑然不觉。
+
+傍晚时分他觉得饿了，便到公园里的小吃亭吃了顿饭。吃完，他找到最近的一张长椅，继续干那无所事事的美差。威灵顿·布朗先生天生是个闲汉；这门本事若是学得会，在这人人劳碌的年代里，不知能叫多少人延年益寿。
+
+===Original===
+
+The stars were coming out in a velvet blue sky when, with a shiver, he aroused himself and made instinctively for the lights. As he slouched along one of the big main paths that cross the park, he overtook a man who was walking slowly in his direction. The man shot a quick glance at him and then turned suddenly away.
+“Here,” said Mr. Brown truculently, “I know you. Why in hell are you running away from me? Think I’m a leper or something?”
+The man stopped, glanced uneasily left and right.
+“I don’t know you,” he said coldly.
+“That’s a damned lie,” snarled Brown. The reaction of his bout was upon him. He would have quarrelled with anything or anybody. “I know you and I’ve met you.” He groped in his hazy mind for some string that would lead him to the identity of the stranger. “In China, wasn’t it? My name’s Brown﻿—Wellington Brown.”
+“Yes, perhaps it was in China,” said the other and of a sudden became friendly, gripped Wellington Brown’s arm and leaving the path, led him across the green spaces of the park.
+
+===Chinese===
+
+天鹅绒似的蓝天上，星子一颗颗亮了起来；他打了个寒噤，醒转来，凭本能朝灯火明处走去。他沿着横贯公园的一条大路懒洋洋地踱着，赶上一个朝着他这个方向慢慢走来的人。那人飞快地瞥了他一眼，忽然一下子背过身去。
+
+“喂。”布朗先生气势汹汹地说，“我认得你。你究竟见鬼躲我干什么？当我是麻风病人还是怎么的？”
+
+那人站住脚，不安地朝左右望了望。
+
+“我不认识你。”他冷冷地说。
+
+“这是天杀的谎话。”布朗咬牙切齿地说。他那一阵瘾头发作过后的躁劲正顶在身上，跟什么东西、什么人都吵得起来。“我认得你，我见过你。”他在昏蒙蒙的脑子里摸索一根线头，好牵出这陌生人的来历。“是在中国，对不对？我叫布朗——威灵顿·布朗。”
+
+“对，也许是在中国。”对方说，忽地亲热起来，一把攥住威灵顿·布朗的胳膊，离开大路，领着他横穿过公园的草坪。
+
+===Original===
+
+A courting couple sitting under one of the trees saw them pass and heard Wellington Brown say:
+“Don’t say that I was his storekeeper, because I wasn’t, or his servant! I was his equal, by gad. A partner in the firm, the blamed old swindler﻿—”
+So they passed, the Man in Black and the besotted pensioner from China.
+
+===Chinese===
+
+一对坐在树底下谈情说爱的男女看见他们走过去，听见威灵顿·布朗说：
+
+“可别说我当过他铺子里的管事，我才不是呢；也别说我是他的仆人！老天在上，我是跟他平起平坐的人，是商号里的合伙人，那该死的老骗子——”
+
+两个身影就这样走过去了：黑衣人，和那个从中国回来的、醉生梦死的受供养者。
+
+===Original===
+
+At this hour another person deeply interested in Jesse Trasmere’s fate was making his final preparations for departure.
+He had ventured forth in broad daylight, braved the glances of the purser of the *Arak* and had signed on as steward of the second saloon on a voyage to South Africa. The end of the long nightmare had come. Walters had to join his ship overnight, an excellent arrangement from his point of view, since it reduced the danger of detection to a minimum.
+He carried with him to the big roomy docks, a respectable sum of money, the proceeds of his pilfering at Mayfield and his opportunities had been many, remembering Mr. Trasmere’s parsimony.
+He had sent his bag off to the ship in the afternoon and he had only to convey himself to the docks. He went on foot, keeping to the less frequented streets, and although this entailed a longer journey he was taking no risks. A month ago he would have trembled at every shadow, and the sight of a policeman would have paralysed his activities, but now the case had been forgotten; one never read a line about it in even the more sensational newspapers, and it was with some confidence that he traversed the wharf and mounted the gangway leading to the ill-lighted decks of the liner.
+
+===Chinese===
+
+就在这个时辰，另一个对杰西·特拉斯米尔的下场深切关切的人，正在做出发前的最后准备。
+
+他大着胆子在大白天出了门，硬着头皮顶住了“阿拉克号”（Arak）事务长打量的目光，签下合同，当上了二等舱的侍应生，随船跑一趟南非。这场漫长的噩梦总算到了头。沃尔特斯必须连夜上船，在他看来，这安排再好不过，因为被识破的危险由此降到了最低。
+
+他随身带往那片宽宽敞敞的码头的，是一笔像模像样的款项——都是他在梅菲尔德小偷小摸的进项；想想特拉斯米尔先生那份吝啬，他下手的机会原也不少。
+
+行囊他下午已经先打发上船了，剩下的只是把自己送到码头去。他步行前往，专拣行人稀少的街巷走，虽然这样要多绕些路，他却半点风险也不肯冒。换在一个月以前，他见了每一条影子都要发抖，一看见警察就会动弹不得；可如今这桩案子早叫人忘掉了，连那些最耸人听闻的报纸上，也再见不到一行相关字句。他这才怀着几分自信穿过码头，登上通往邮轮昏暗甲板的舷梯。
+
+===Original===
+
+“Report to the chief steward,” said the custodian on duty at the ship end of the plank and Walters enquired his way forward, went down the broad companion to the broader deck where the chief steward’s office is situated, and joined a dozen other men who were lined up in queues waiting to report.
+Walters would not have worried if the waiting had occupied the rest of the evening, but in a remarkably short space of time he stepped into the chief steward’s cabin, knuckled his forehead and said:
+“Reporting for duty, sir. John Williams, steward﻿—” and then he stopped.
+On the further side of the steward’s table was Inspector Carver.
+Walters turned in a flash but the doorway was blocked by a detective.
+
+===Chinese===
+
+“到侍应长那儿去报到。”在跳板靠船一端当值的看守人说。沃尔特斯一路问讯着往船头方向去，下了宽阔的扶梯，来到更宽阔的一层甲板——侍应长的办公室就设在那里——随即排进十来个列队等候报到的汉子当中。
+
+就算这一等要把当晚余下的工夫全耗掉，沃尔特斯也不在乎；不料只过了短短一阵，他就跨进了侍应长的舱房，用指节碰了碰额头，说道：
+
+“前来报到，长官。约翰·威廉姆斯（John Williams），侍应生——”说到这里，他停住了。
+
+侍应长桌子的另一边，坐着卡弗探长。
+
+沃尔特斯霍地转过身，可门口已被一名侦探堵住了。
+
+===Original===
+
+“All right,” he said despondently as they snapped the steel handcuffs on his wrists, “but I didn’t do it, Mr. Carver. I know nothing about the murder. I am as innocent as a babe unborn.”
+“What I like about you,” said Carver unpleasantly, “is your originality.”
+He followed behind the two men who held the arms of their manacled prisoner and Tab joined him. As they came off the ship, Tab asked:
+“Well, do you honestly think you have him, Carver?”
+
+===Chinese===
+
+“好吧。”他们把钢手铐咔哒一声扣上他手腕时，他垂头丧气地说，“可那事不是我干的，卡弗先生。这桩谋杀案我一概不知。我清白得像没出娘胎的娃娃。”
+
+“你这个人，”卡弗没好气地说，“我最欣赏的就是这份别出心裁。”
+
+他跟在那两个汉子身后，他们一边一个架着戴铐囚犯的胳膊；塔布也凑了上来。他们走下船时，塔布问：
+
+“怎么样，卡弗，你心里当真觉得把他拿到了吗？”
+
+===Original===
+
+“Who﻿—Walters? That’s the man all right, I know him very well indeed.”
+“I mean the murderer,” said Tab.
+“Oh, the murderer. No, I don’t think that this is the gentleman, but he will have some difficulty in proving he isn’t. You can say that he’s arrested, Tab, but I would rather you didn’t say that I charged him with the murder, because I shan’t, until I have much more information in my possession than I have at present. Perhaps if you come round to the station after you have been to the office, I will be able to tell you a little more, especially if Walters makes a statement, as I think he will.”
+In this the detective was right, for Mr. Walters lost no time in putting his defence on record.
+
+===Chinese===
+
+“谁——沃尔特斯？这人没错儿，我实在对他知根知底。”
+
+“我是说凶手。”塔布说。
+
+“哦，凶手。不，我认为这位先生并不是凶手，不过他要证明自己不是，倒也得费一番周折。你可以报道说他被捕了，塔布，但我宁可你别写是我以谋杀罪控告了他，因为在我手里掌握的材料比现在多得多之前，我不会提出控告。也许你回报馆之后，到警察局来走一趟，我能多告诉你一点儿，尤其是倘若沃尔特斯肯作出一份供述——我看他是会作的。”
+
+这一点上探长说对了，因为沃尔特斯先生一点也没耽搁，把自己的辩护词记进了笔录。
+
+===Original===
+
+> “My name is Walter John Felling, I have sometimes assumed the name of Walters, sometimes MacCarty. I have served three terms of imprisonment for theft and impersonation, and in July, 1913, I was sent to prison for five years at Newcastle. I was released from prison in 1917 and served in the army as a cook until 1919. On leaving the army I heard from a nose1 that Mr. Trasmere was in want of a valet, and knowing that he was a very rich man and very mean, I applied for the job, producing false references, which were made out by a man named Coleby, who does that kind of job. When Mr. Trasmere asked me what salary I wanted, I purposely said a sum which I knew was below the rate usually paid and he engaged me on the spot. I do not think he wrote for my references. If he had Coleby would have replied.
+> “There were two other servants at Mayfield when I went there, a Mr. and Mrs. Green. Mr. Green was an Australian but I think Mrs. Green was born in Canada. He acted as butler to Mr. Trasmere, but he did not have a very happy time. He did not like Mr. Trasmere, I think. Certainly Mr. Trasmere did not like him. My object in securing employment with Mr. Trasmere was to find an opportunity for getting away with a good haul. I knew from the first it was going to be very difficult because of the peculiar habits of the house, but I managed to get a few things together, a gold watch and two silver candlesticks, and was thinking of making a getaway when Mr. Trasmere detected Green giving food away to Mrs. Green’s brother-in-law and fired them on the spot. Then he discovered the loss of the gold watch and had their boxes searched. I felt very sorry for Green, but of course I could say nothing.
+> “After the Greens had left I had to do the work of valet and butler, too. I very soon discovered that all the valuables in the house were kept in a room in the cellar. I have never been into that room, but I know it is somewhere in the passage which leads from Mr. Trasmere’s study, because I have seen the door opened and by bending down, have been able to look along the corridor.
+> “I hoped that some day or other I should be able to make a more careful inspection of the place, but that opportunity never came, although it seemed that I was going to have a chance a week or two before Mr. Trasmere’s death. I managed to get the key from his neck whilst he was in a kind of fit and take an impression, but the fit did not last very long, and I had hardly got the key back before the old gentleman recovered. It was a lucky thing for me that I had wiped the soap from the key on my sleeve, for the first thing he felt for was the chain round his neck. However, I had quite enough to work on, and I started in to make a key that would fit the impression. That is as much as I can tell you about the vault, which I never saw.
+> “I went to bed every night at ten o’clock and Mr. Trasmere used to lock the door which shut me off from the rest of the house, so that it was impossible for me to see what was going on at night. I complained to him and he had a key put in a glass box in my room so that in case of emergency I could smash the glass, and with the aid of the key, unlock the door that separated me from the rest of the house. He didn’t even agree to this until he was taken ill one night and I was unable to go to his assistance.
+
+===Chinese===
+
+> “我叫沃尔特·约翰·费林（Walter John Felling），有时化名沃尔特斯，有时化名麦卡蒂（MacCarty）。我因盗窃和冒名顶替坐过三回牢，1913 年 7 月在纽卡斯尔被判五年监禁。1917 年出狱，在军队里当厨子，一直当到 1919 年。退伍时，我从一个眼线1那里听说，特拉斯米尔先生正要雇一名贴身男仆；我知道他是个非常有钱又非常刻薄的人，便去谋这份差事，拿出了伪造的荐书——荐书是一个名叫科尔比（Coleby）的人开的，他就专干这一行。特拉斯米尔先生问我要多少薪水时，我故意报了一个我知道低于寻常行市的数目，他当场就把我雇下了。我想他没有写信去查我的荐书。他要是写了，科尔比自会回信的。
+> “我进梅菲尔德的时候，宅子里还有另外两个仆人，是格林先生和格林太太。格林先生是澳大利亚人，不过我想格林太太生在加拿大。他给特拉斯米尔先生当管家，日子过得不很舒心。我看他不喜欢特拉斯米尔先生；特拉斯米尔先生不喜欢他，那是肯定的。我谋特拉斯米尔先生手下这份差事，为的就是寻个机会大大捞上一票。打头我就知道这事非常难办，因为这户人家的习惯实在古怪；可我还是攒起了几样东西——一块金表、两支银烛台——正盘算着怎么脱身，特拉斯米尔先生偏偏撞见格林把吃食送给格林太太的姻兄，当场把他们夫妇都辞了。跟着他发觉金表丢了，叫人搜了他们的箱子。我很替格林难受，可我自然一句话也不能说。
+> “格林夫妇走后，贴身男仆和管家的活计就都落到我一个人身上。我很快就发现，宅子里值钱的东西全存放在地窖的一个房间里。那个房间我从来没有进去过，但我知道它就在特拉斯米尔先生书房通出去的那条过道上的什么地方，因为我看见那扇门开过，还曾经弯下腰去，顺着走廊望进去。
+> “我原指望早晚能找个机会把那地方细细察看一番，可这机会始终没来——虽说特拉斯米尔先生死前的一两个星期，我似乎要有这么一回机会。趁他犯一种昏厥似的毛病，我从他脖子上摘下钥匙，压了个印子；可那阵毛病没拖多久，我刚把钥匙送回去，老先生就缓过来了。算我走运，我早用袖子把钥匙上的肥皂擦干净了，因为他醒来头一件事，就是伸手去摸脖子上的链子。不过，我手头尽够照着干活的了，便着手配一把合那个印子的钥匙。关于那间保险库，我能奉告的就这么多——我从没见过它。
+> “我每晚十点钟上床，特拉斯米尔先生总要锁上那扇把我同宅子其余部分隔开的门，叫我夜里什么动静也看不见。我向他抱怨过，他才把一把钥匙装进我房里的一只玻璃盒，这样一旦有急事，我可以砸破玻璃，用那把钥匙打开那扇把我同宅子其余部分隔开的门。就连这一点，他也是直到有天夜里病倒、我无法前去照应，才肯应承的。
+
+===Original===
+
+> “To open the door which locked me in was one thing, to open the little glass cupboard and take out the key was, however, a simpler matter. I used that key several times. The first time I used it, I heard voices in the dining-room downstairs and wondered who it was calling at that late hour. I hadn’t the courage to go down and see for fear I should be detected, for there was a light in the hall. But another night, hearing a woman’s voice, I went down, the lights being out, and saw a young lady sitting at a table with a typewriter in front of her, tapping the keys whilst Mr. Trasmere walked up and down, with his hands behind him, dictating. She was the prettiest young lady I have seen in my life, and somehow I was sure that I had seen her before. I did not recognize her until I saw her photograph in an illustrated paper and then it seemed to me to be impossible that it could be Miss Ursula Ardfern, the well-known actress. I came down again the next night and this time they were talking together and Mr. Trasmere called her ‘Ursula’ and I knew I was right. She used to come from the theatre every night, and sometimes he would keep her there as late as two o’clock.
+> “One evening, soon after she came, I crept downstairs and in my stockinged feet, listened to them. I heard him say very sharply: ‘Ursula, where is the pin?’ The young lady answered, ‘It is there, somewhere,’ and then I heard him grumbling and grunting and presently he said, ‘Yes, here it is.’
+> “There was much more to be picked up in the house than I had imagined.” (Here Walters enumerated minutely and as far as can be ascertained exactly, the number and nature of the valuables which he succeeded in acquiring.) “When Mr. Trasmere was alone he used to sit at the table with a little porcelain dish in front of him and a brush. I don’t know what he was painting, I never saw any of his pictures. I only know that he did this because I managed to peep at him on several nights, and saw him at work. He did not use a canvas, he always painted on paper, and he always used black ink. The paper must have been very thin, because once the window was slightly open and a sheet blew away.
+> “I managed to see him because there was a glass fanlight over the door which I used to keep clean, and from the head of the stairs you could look into the room and if he happened to be sitting in a certain place, it was easy to see him.
+> “On the morning I left the house, I was engaged in working at the key I was making, and I could do this without any danger, because Mr. Trasmere never came into my room, the door of which I kept locked in case of accidents. I served lunch to my master, and he talked to me about Brown, the man I had turned away from the door. He told me that I had done quite right and that Brown was wanted by the police in this country and he wondered why he had taken the risk of coming back. He told me that Brown was an opium taker and a drunkard, and that he was a worthless fellow. After lunch he cleared me out of the room and I knew that he was going down to his vault, which he usually did on Saturday afternoons.
+
+===Chinese===
+
+> “要说打开那扇把我锁在里头的门是一回事，那么打开那只小玻璃柜、取出钥匙，却是桩更容易的事。那把钥匙我使过好几回。头一回使的时候，我听见楼下饭厅里有人语声，纳闷这么晚了还有谁上门。我没胆子下去看，怕被察觉，因为门厅里亮着灯。可是另一天夜里，听见一个女人的声音，我下去了——那晚灯全灭了——看见一位年轻小姐坐在桌前，面前摆着一架打字机，手指敲着键子，特拉斯米尔先生倒背着手，在屋里踱来踱去口授。她是我这辈子见过顶标致的年轻小姐，而且不知怎么，我拿准从前见过她。直到我在一份画报上见到她的照片才认出来，当时我只觉得不可能——她竟会是那位有名的女演员乌苏拉·阿德芬小姐。第二天夜里我又下去，这一回他们俩正在说话，特拉斯米尔先生唤她‘乌苏拉’，我知道自己没认错。她每晚从剧院过来，有时他留她一直待到深夜两点钟。
+> “她来了不久的一个傍晚，我蹑手蹑脚下了楼，只穿着袜子，站在那里听他们说话。我听见他非常严厉地说：‘乌苏拉，那枚别针在哪儿？’年轻小姐答道：‘在那儿呢，不知搁在哪儿了。’随后我听见他咕咕哝哝、哼哼唧唧，过了片刻说道：‘对，在这儿呢。’
+> “宅子里可下手的东西，比我原先料想的多得多。”（此处沃尔特斯把他陆续到手的贵重物品，件数名目一一列举；就目前所能查证的而言，说得毫厘不爽）“特拉斯米尔先生独个儿的时候，总在桌前坐着，面前摆一只小瓷碟和一支笔。我不知道他画的是什么，他的画我一张也没见过。我只知道他确有这么一门功课，因为我好几个夜里都设法偷觑，见他伏案做活。他不用画布，总是画在纸上，用的总是黑墨。那纸必定非常薄，因为有一回窗户开了一道缝，一张纸竟叫风刮跑了。
+> “我所以能看见他，是因为那扇门头上有一扇玻璃亮窗，素来由我擦得干干净净；从楼梯顶上望过去，正好瞧得进屋——他若凑巧坐在某个座位上，一眼便能望见他。
+> “我离开那宅子的当天上午，我正埋头做那把配着的钥匙；这活儿干起来毫无风险，因为特拉斯米尔先生从不进我的房间，那扇门我总是锁着，以防万一。我伺候主人吃午饭，他同我谈起布朗，就是叫我从门口打发走的那个。他说我做得一点不错，还说布朗在本国正被警察通缉，他不懂他干吗要冒这个险回来。他告诉我，布朗是个抽鸦片的，又是个酒鬼，是个不成器的家伙。午饭后他把我支出屋去，我知道他要下他的保险库去了——礼拜六下午他照例都去。
+
+===Original===
+
+> “At about ten minutes to three I was in my room working at the key and had just brought a cup of coffee from the kitchen, when the front door bell rang and I answered it. There was a messenger boy with a telegram and it was addressed to me. I had never before received telegrams at the house and I was surprised. On opening it I read a message reminding me that I had been convicted at Newcastle eight years before and telling me that the police were calling at three o’clock.
+> “I was in a terrible state of mind, for I had in my room a considerable quantity of stolen property and I knew that my next conviction would mean a very long sentence. I rushed up to the room, gathered my stuff together and was out of the house a little before three. As I opened the door I saw Mr. Rex Lander standing by the gate. I had seen Mr. Lander before, because he had stayed for a little time in the house a month after I had taken up my position. He had always been very nice to me and he is a gentleman for whom I have a great deal of respect.
+> “His uncle, the late Mr. Trasmere, did not like him. He told me once that Mr. Rex was extravagant and lazy. On seeing Mr. Rex at the gate my heart went down into my boots and I thought that he must immediately detect that something was wrong. He asked me if his uncle was ill and that gave me a moment to pull myself together, and I told him that I was going on a very urgent errand and running into the street, I had the good luck to find a taxicab which drove me to the Central Station. I did not, however, leave town, but made my way to a room which I had once occupied in a house which I knew in Reed Street, where I have been in hiding ever since. I did not see Mr. Trasmere again after lunch. He did not come out to enquire who had called when the telegram arrived; there were frequent callers, tradesmen and others, and I never reported to him unless there was something important or unless letters or telegrams came for him. I have never been in the vault or in the passage leading to the vault, nor have I at any time owned a revolver.
+> “I make this statement voluntarily, without any pressure, and have answered the questions which Inspector Carver has put to me, without any suggestion on his part as to the way they should be answered.”
+
+===Chinese===
+
+> “两点五十来分钟，我正在房里做那把钥匙，刚从厨房端了一杯咖啡，前门门铃响了，我去开了门。是个送电报的信童，电报竟是写给我的。我在这宅子里从来不曾收到过电报，不由得诧异。拆开一读，那电文提醒我八年前在纽卡斯尔被定过罪，又说警察三点钟就要登门。
+> “我心里怕得要命，因为房里存着相当一批偷来的财物，我知道下一回定罪，就得起判一个极长的刑期。我奔上楼回房，把东西收拾到一处，三点差几分就出了宅子。开门时，我看见雷克斯·兰德先生站在园门边。兰德先生我以前见过，我上工一个月之后，他曾在宅里小住过些时日。他一向待我很和气，是位我十分敬重的先生。
+> “他叔叔，已故的特拉斯米尔先生，不喜欢他。他有一回对我说，雷克斯先生花钱大手大脚，人又懒。一看园门边站着雷克斯先生，我的心一下子沉到靴底里去，心想他必定立刻就瞧出事情不对头。他问我他叔叔是不是病了，这一问倒给了我定一定神的工夫，我便告诉他我正要出去办一件万分紧急的事，跑到街上，运气好，拦着一辆出租汽车，把我送到了中央车站。不过我并没有离城，而是摸到里德街一幢我熟识的房子里、我从前住过的一个房间，打那以后就一直藏在那里。午饭后我再也没有见过特拉斯米尔先生。电报到的时候，他也没有出来问是谁来了；宅里来往的人不断，送货的、各色人等都有，除非有什么要紧事，或是来了他的信件电报，我从不向他回禀。我从来没有进过那间保险库，也没有进过通往保险库的过道；手枪，我无论什么时候都不曾有过一支。
+> “本供词是我自愿所作，未受任何逼迫；对卡弗探长向我提出的问题，我已逐一作答，他从未暗示过我该怎样回答。”
 
 ## XX / 二十
 
@@ -6643,176 +6635,6 @@ It was like Yeh Ling that he did not come to the door when she went out. She hop
 
 她出门时他没有送到门口来——这正是叶凌的做派。她原盼着他会送一送的，可叶凌那时绝不可能还在房里，因为他早已在外面候着；等她拐过街角，他已离她极近——只是这一点，她万万猜不到。
 
-## XXIX / 二十九
-
-===Original===
-
-“Good Lord, Yeh Ling, you gave me a fright! What a creeping old devil you are.”
-“I came to see whether the dinner was successful,” said Yeh Ling softly. His hands were covered in his wide sleeves, a little black skull cap was pushed on the back of his head, his shabby silk suit and white soled slippers seemed remarkably out of place in that very modern setting.
-“It was a great success, Yeh Ling,” said Tab, “wasn’t it?”
-He turned to the girl and she nodded and her eyes met Yeh Ling’s and for the fraction of a second, held them.
-“I think I’ll go,” said Rex awkwardly and gripped the girl’s hand again. “Goodnight, old man, you are a lucky old thief.” He wrung Tab’s hand and was gone.
-
-===Chinese===
-
-“天哪，叶凌，你可吓了我一跳！你这老家伙，鬼鬼祟祟的活像个魔鬼。”
-“我是来看看晚宴办得成不成功。”叶凌轻声说。他两手拢在宽大的袖子里，后脑上扣着一顶小小的黑色瓜皮帽，那身寒酸的绸衣和白底便鞋，在那十足摩登的陈设中间，显得格格不入。
-“办得非常成功，叶凌，”塔布说，“可不是么？”
-他转向姑娘，她点了点头，目光迎上叶凌的目光，有那么一瞬，凝然相对。
-“我想我该走了。”雷克斯讪讪地说，又握了握姑娘的手。“晚安，老兄，你这个走运的老贼。”他紧摇着塔布的手，人便去了。
-
-===Original===
-
-“Was the wine to your liking?” said Yeh Ling’s soft voice.
-“Everything was beautiful,” said Ursula. There was a touch of colour in her cheeks that had not been there before. “Thank you, Yeh Ling, you gave us a wonderful feast. We shall be late for the theatre, Tab,” she said, getting up hurriedly.
-
-===Chinese===
-
-“酒还合您的口味么？”是叶凌轻柔的嗓音在问。
-“样样都好。”乌苏拉说。她的脸颊上浮起一抹先前没有的红晕。“谢谢你，叶凌，你请我们享用了一顿美妙的盛宴。咱们看戏要迟到了，塔布。”她说着，匆匆起身。
-
-===Original===
-
-She was very silent in the car that drove them to the Athenaeum and Tab felt a little of the gloom which had suddenly come into their festivity.
-“Yeh Ling is a creepy sort of fellow, isn’t he?” he said.
-“Yes, I suppose he is,” was her reply and that was all she said.
-
-===Chinese===
-
-在载他们去雅典娜剧院的汽车里，她一路十分沉默，塔布也觉出那股不意而至的阴郁，悄悄罩上了他们的欢宴。
-“叶凌这家伙有点阴森森的，你说是不是？”他开口道。
-“是啊，大概吧。”她答了这一句，便再没说什么。
-
-===Original===
-
-Ten minutes later she was sitting in a box, intent upon a stage which she had once adorned and seemingly oblivious to everything except the play. Tab decided that she was a little temperamental and loved her for it.
-Going out to smoke between the first two acts (she insisted upon his going) he saw Carver standing by a tape machine in the vestibule of the theatre. His attention was concentrated on a very prose account of a yacht race which was coming through, but he saw Tab out of the corner of his eye and signalled him.
-
-===Chinese===
-
-十分钟后，她已坐进包厢，全神贯注地望着一方她曾经为之增色的舞台，除了戏文，对一切似乎都浑然不觉。塔布断定，她这是有几分艺术家的脾气，他反倒因此更爱她了。
-前两幕之间出去抽烟时（她非让他去不可），他看见卡弗站在剧院前厅的一台纸带收报机旁。他的注意力全贯注在纸带上正吐出来的一段帆船赛报道上——文辞枯燥已极——但他从眼角里瞥见了塔布，向他示意。
-
-===Original===
-
-“I am going home with you tonight,” he said surprisingly. “What time will you leave Miss Ardfern?”
-“I am seeing her to her hotel immediately after the show.”
-“You are not going to supper anywhere?” asked the other carelessly.
-“No,” said Tab, “why do you ask?”
-
-===Chinese===
-
-“今晚我要跟你一道回家。”他这话说得出人意料。“你几时送阿德芬小姐？”
-“散了戏我立刻送她回饭店。”
-“你们不打算去哪儿吃顿宵夜么？”另一位漫不经心地问。
-“不去，”塔布说，“你问这个做什么？”
-
-===Original===
-
-“Then I will be waiting at the Central Hotel for you. I wish to see you about a nephew of mine who wants to become a newspaper reporter. Perhaps you can give me a few hints.”
-Tab glanced at him suspiciously.
-“I have suspected you of many weaknesses, but never of nepotism!” he said. “You told me a few weeks back that you hadn’t a relation in the world.”
-“I have acquired a nephew since then,” said Carver calmly, his eyes still upon the tape, “it is a poor kind of detective who can’t discover a nephew or two. I may fall down on a murderer, but when it comes to unearthing distant relations, I am at the top of my class. You will find me somewhere in the shadows of the Central,” he added.
-
-===Chinese===
-
-“那我在中央饭店等你。我想同你谈谈我的一个侄子，他想当新闻记者。兴许你能指点我几句。”
-塔布狐疑地瞟了他一眼。
-“各式各样的毛病我都疑心过你有，唯独没疑心到你搞裙带关系！”他说，“几个星期前你还对我说过，你在这世上一个亲眷也没有。”
-“打那以后，我又新得了一个侄子。”卡弗平平静静地说，眼睛仍盯着纸带，“连一两个侄子都发掘不出来的，也算不得什么像样的侦探。抓凶手我兴许要栽跟头，可论起挖掘远房亲眷来，我稳坐全班第一。到时候，在中央饭店的哪一处暗影里找我就是。”他补了一句。
-
-===Original===
-
-Tab did not see the detective again until he had left the girl in the vestibule of her hotel. Coming out into the street, Carver, true to his word, appeared from the night and took his arm.
-“We will walk home. You don’t take enough exercise,” he said. “Lack of exercise is bad for the old, but it is fatal for the young.”
-“You are very chatty this evening,” said Tab. “Tell me something about your little nephew.”
-“I haven’t a nephew,” said the detective shamelessly, “but I am feeling kind of lonely tonight. I have had a very disappointing day, Tab, and I want to pour my woes into a sympathetic ear.”
-
-===Chinese===
-
-直到把姑娘送进她下榻饭店的门厅，塔布才重又见到这位侦探。他出到街上，卡弗果然言而有信，从夜色里现身出来，挽住他的手臂。
-“咱们走着回去。你的运动量不够。”他说，“缺乏运动，于老年人有害，于年轻人却是致命的。”
-“今晚你的话可真多。”塔布说，“给我讲讲你那位小侄子吧。”
-“我压根儿就没有什么侄子。”侦探厚着脸皮说，“只是今夜我觉得有几分孤单。我过的是个很叫人失望的日子，塔布，我想寻一只肯同情的耳朵，倒一倒我的苦水。”
-
-===Original===
-
-“Faugh!” said Tab.
-Carver showed no inclination to find a sympathetic listener, even when they were back at the flat, and he had a modest whiskey and soda before him.
-“The truth is,” he said at last, in answer to a direct question, “I have reason to believe that I am being most carefully watched.”
-
-===Chinese===
-
-“呸！”塔布说。
-卡弗并无半点要寻访同情听众的意思，即便回到公寓、他面前已经摆上一杯淡淡的威士忌兑苏打，仍旧如此。
-“实情是，”他终于在一声直问之下开了口，“我有理由相信，我正被人十分仔细地监视着。”
-
-===Original===
-
-“By whom?” asked the startled Tab.
-“By the murderer of Trasmere,” said the detective quietly. “It is a humiliating confession for a man of my experience and proved courage to make, but I am afraid to go home tonight, for I have a large premonition that our unknown friend is preparing something particularly startling in the way of trouble for me.”
-“Then you really want to stay the night here?” said Tab as the fact dawned upon him.
-Carver nodded.
-
-===Chinese===
-
-“被谁？”塔布吃了一惊，问道。
-“被杀特拉斯米尔的凶手。”侦探不动声色地说，“对我这样一个阅历深厚、勇气又久经考验的人来说，这话承认起来实在难堪。可我今晚不敢回家，因为我有个大大的预感：咱们那位不知名的朋友，正在给我筹备一桩格外惊人的麻烦。”
-“这么说，你是当真想在这儿过夜？”塔布说，这时才恍然明白了这一层。
-卡弗点了点头。
-
-===Original===
-
-“Your instinct is marvellously developed,” said he. “That is just what I want to do, if it is not inconvenient. The fact is, I had not the moral courage to ask you before. It isn’t very pleasant to admit﻿—”
-“Oh shush!” said Tab scornfully. “You are no more scared of the murderer than I am.”
-“I am more accessible to him in my own lodgings,” said the detective and that sounded fairly true. “If I stayed in a hotel I should be even more accessible, so I am going to make use of you, Tab. How do you feel about it?”
-
-===Chinese===
-
-“你的直觉发育得真是了不起。”他说，“这正是我想做的事，如果不嫌添麻烦的话。实情是，先前我一直鼓不起那份开口的道德勇气。这种事，承认起来总不太受用——”
-“噢，住口吧！”塔布鄙夷地说，“你才不怕那凶手呢，不见得比我多怕一分。”
-“在我自己的住处，我更容易被他摸着。”侦探说——这话听着倒也颇为属实——“若住进饭店，我更是唾手可得。所以我打算拿你派派用场，塔布。你觉得如何？”
-
-===Original===
-
-“You can bring your belongings and stay here until the case is over,” invited Tab. “I don’t think that Rex’s old bed is made up.”
-“I prefer the sofa, anyway. Luxury enfeebles and vitiates a man as it enfeebles and vitiates a nation﻿—”
-“If you are going to be oracular, I am retiring to bed,” said Tab.
-He went into his room, brought out a rug and a pillow and threw them on to the broad settee.
-
-===Chinese===
-
-“把你的行李搬来，住到本案了结为止吧。”塔布出言相邀，“我想雷克斯那张旧床没铺吧。”
-“反正我更中意沙发。奢侈使一个男人萎靡堕落，恰如它使一个国家萎靡堕落——”
-“你要是打算发神谕，我就告退就寝了。”塔布说。
-他走进自己的房间，拿出一条毯子和一只枕头，扔到宽大的长沙发上。
-
-===Original===
-
-“I’d like to say,” said Carver, as Tab was leaving him for the last time, “how surprisingly good you look in evening kit. The difficulties of making a reporter look like a gentleman must be almost insuperable, but you have succeeded beyond my most sanguine expectations.”
-Tab chuckled.
-“You’re indecently humorous tonight,” he said.
-He hadn’t been in bed five minutes before the light went out of the sitting-room. Mr. Carver was apparently settling himself to sleep.
-
-===Chinese===
-
-“有句话我想说，”塔布末一回离开他时，卡弗说道，“你穿上晚礼服，模样好得出人意料。要叫一个记者看上去像个绅士，其中的难处几乎无从克服，可你成功了，远远超出我最乐观的期许。”
-塔布嘿嘿一笑。
-“你今晚幽默得不像话。”他说。
-他上床还不到五分钟，起居室的灯便熄了。卡弗先生显然正在安顿入睡。
-
-===Original===
-
-Tab’s dreams were happy, but they were strangely mixed. Within five minutes of his head touching the pillow, he was carrying Ursula through her scented garden and his heart was full of gratitude to providence that this great and wonderful prize had come to him. And then in his dream he began to feel uncomfortable. Glancing over his shoulder he saw the sinister figure of Yeh Ling watching him and he was in the garden no longer, but on the slope of a hill flanked by two huge pillars, and Yeh Ling stood at the entrance of his queer house arrayed in dull gold brocade.
-“*Bang.﻿ ﻿… Bang!*”
-Two shots in rapid succession.
-
-===Chinese===
-
-塔布的梦是快乐的，却又怪诞地混杂。头一沾枕不过五分钟，他正抱着乌苏拉走过她那座芬芳的园子，满心感激上苍，感激这份巨大而美妙的厚赐竟落到了自己头上。随后在梦里，他开始觉得不自在了。他回头一望，看见叶凌那阴森的身影正注视着他；他已不在园中，而是置身一道山坡上，两侧夹着两根巨大的柱子；叶凌立在他那座古怪宅子的入口，身上一领暗金色的锦缎。
-“*砰。……砰！*”
-接连两声枪响。
-
 ## XXV / 二十五
 
 ===Original===
@@ -7887,6 +7709,176 @@ From where Tab and the girl sat they could see nothing. Rex saw reflected the ha
 “‘当年轻人的情思——’”他刚起了个头，就瞥见了镜子里的映影。
 从塔布和姑娘所坐的位置望去，什么也看不见。雷克斯却在镜中望见那扇半开的门，望见一个在门外一动不动伫立的人影。他惊呼一声，猛地转过身去。
 
+## XXIX / 二十九
+
+===Original===
+
+“Good Lord, Yeh Ling, you gave me a fright! What a creeping old devil you are.”
+“I came to see whether the dinner was successful,” said Yeh Ling softly. His hands were covered in his wide sleeves, a little black skull cap was pushed on the back of his head, his shabby silk suit and white soled slippers seemed remarkably out of place in that very modern setting.
+“It was a great success, Yeh Ling,” said Tab, “wasn’t it?”
+He turned to the girl and she nodded and her eyes met Yeh Ling’s and for the fraction of a second, held them.
+“I think I’ll go,” said Rex awkwardly and gripped the girl’s hand again. “Goodnight, old man, you are a lucky old thief.” He wrung Tab’s hand and was gone.
+
+===Chinese===
+
+“天哪，叶凌，你可吓了我一跳！你这老家伙，鬼鬼祟祟的活像个魔鬼。”
+“我是来看看晚宴办得成不成功。”叶凌轻声说。他两手拢在宽大的袖子里，后脑上扣着一顶小小的黑色瓜皮帽，那身寒酸的绸衣和白底便鞋，在那十足摩登的陈设中间，显得格格不入。
+“办得非常成功，叶凌，”塔布说，“可不是么？”
+他转向姑娘，她点了点头，目光迎上叶凌的目光，有那么一瞬，凝然相对。
+“我想我该走了。”雷克斯讪讪地说，又握了握姑娘的手。“晚安，老兄，你这个走运的老贼。”他紧摇着塔布的手，人便去了。
+
+===Original===
+
+“Was the wine to your liking?” said Yeh Ling’s soft voice.
+“Everything was beautiful,” said Ursula. There was a touch of colour in her cheeks that had not been there before. “Thank you, Yeh Ling, you gave us a wonderful feast. We shall be late for the theatre, Tab,” she said, getting up hurriedly.
+
+===Chinese===
+
+“酒还合您的口味么？”是叶凌轻柔的嗓音在问。
+“样样都好。”乌苏拉说。她的脸颊上浮起一抹先前没有的红晕。“谢谢你，叶凌，你请我们享用了一顿美妙的盛宴。咱们看戏要迟到了，塔布。”她说着，匆匆起身。
+
+===Original===
+
+She was very silent in the car that drove them to the Athenaeum and Tab felt a little of the gloom which had suddenly come into their festivity.
+“Yeh Ling is a creepy sort of fellow, isn’t he?” he said.
+“Yes, I suppose he is,” was her reply and that was all she said.
+
+===Chinese===
+
+在载他们去雅典娜剧院的汽车里，她一路十分沉默，塔布也觉出那股不意而至的阴郁，悄悄罩上了他们的欢宴。
+“叶凌这家伙有点阴森森的，你说是不是？”他开口道。
+“是啊，大概吧。”她答了这一句，便再没说什么。
+
+===Original===
+
+Ten minutes later she was sitting in a box, intent upon a stage which she had once adorned and seemingly oblivious to everything except the play. Tab decided that she was a little temperamental and loved her for it.
+Going out to smoke between the first two acts (she insisted upon his going) he saw Carver standing by a tape machine in the vestibule of the theatre. His attention was concentrated on a very prose account of a yacht race which was coming through, but he saw Tab out of the corner of his eye and signalled him.
+
+===Chinese===
+
+十分钟后，她已坐进包厢，全神贯注地望着一方她曾经为之增色的舞台，除了戏文，对一切似乎都浑然不觉。塔布断定，她这是有几分艺术家的脾气，他反倒因此更爱她了。
+前两幕之间出去抽烟时（她非让他去不可），他看见卡弗站在剧院前厅的一台纸带收报机旁。他的注意力全贯注在纸带上正吐出来的一段帆船赛报道上——文辞枯燥已极——但他从眼角里瞥见了塔布，向他示意。
+
+===Original===
+
+“I am going home with you tonight,” he said surprisingly. “What time will you leave Miss Ardfern?”
+“I am seeing her to her hotel immediately after the show.”
+“You are not going to supper anywhere?” asked the other carelessly.
+“No,” said Tab, “why do you ask?”
+
+===Chinese===
+
+“今晚我要跟你一道回家。”他这话说得出人意料。“你几时送阿德芬小姐？”
+“散了戏我立刻送她回饭店。”
+“你们不打算去哪儿吃顿宵夜么？”另一位漫不经心地问。
+“不去，”塔布说，“你问这个做什么？”
+
+===Original===
+
+“Then I will be waiting at the Central Hotel for you. I wish to see you about a nephew of mine who wants to become a newspaper reporter. Perhaps you can give me a few hints.”
+Tab glanced at him suspiciously.
+“I have suspected you of many weaknesses, but never of nepotism!” he said. “You told me a few weeks back that you hadn’t a relation in the world.”
+“I have acquired a nephew since then,” said Carver calmly, his eyes still upon the tape, “it is a poor kind of detective who can’t discover a nephew or two. I may fall down on a murderer, but when it comes to unearthing distant relations, I am at the top of my class. You will find me somewhere in the shadows of the Central,” he added.
+
+===Chinese===
+
+“那我在中央饭店等你。我想同你谈谈我的一个侄子，他想当新闻记者。兴许你能指点我几句。”
+塔布狐疑地瞟了他一眼。
+“各式各样的毛病我都疑心过你有，唯独没疑心到你搞裙带关系！”他说，“几个星期前你还对我说过，你在这世上一个亲眷也没有。”
+“打那以后，我又新得了一个侄子。”卡弗平平静静地说，眼睛仍盯着纸带，“连一两个侄子都发掘不出来的，也算不得什么像样的侦探。抓凶手我兴许要栽跟头，可论起挖掘远房亲眷来，我稳坐全班第一。到时候，在中央饭店的哪一处暗影里找我就是。”他补了一句。
+
+===Original===
+
+Tab did not see the detective again until he had left the girl in the vestibule of her hotel. Coming out into the street, Carver, true to his word, appeared from the night and took his arm.
+“We will walk home. You don’t take enough exercise,” he said. “Lack of exercise is bad for the old, but it is fatal for the young.”
+“You are very chatty this evening,” said Tab. “Tell me something about your little nephew.”
+“I haven’t a nephew,” said the detective shamelessly, “but I am feeling kind of lonely tonight. I have had a very disappointing day, Tab, and I want to pour my woes into a sympathetic ear.”
+
+===Chinese===
+
+直到把姑娘送进她下榻饭店的门厅，塔布才重又见到这位侦探。他出到街上，卡弗果然言而有信，从夜色里现身出来，挽住他的手臂。
+“咱们走着回去。你的运动量不够。”他说，“缺乏运动，于老年人有害，于年轻人却是致命的。”
+“今晚你的话可真多。”塔布说，“给我讲讲你那位小侄子吧。”
+“我压根儿就没有什么侄子。”侦探厚着脸皮说，“只是今夜我觉得有几分孤单。我过的是个很叫人失望的日子，塔布，我想寻一只肯同情的耳朵，倒一倒我的苦水。”
+
+===Original===
+
+“Faugh!” said Tab.
+Carver showed no inclination to find a sympathetic listener, even when they were back at the flat, and he had a modest whiskey and soda before him.
+“The truth is,” he said at last, in answer to a direct question, “I have reason to believe that I am being most carefully watched.”
+
+===Chinese===
+
+“呸！”塔布说。
+卡弗并无半点要寻访同情听众的意思，即便回到公寓、他面前已经摆上一杯淡淡的威士忌兑苏打，仍旧如此。
+“实情是，”他终于在一声直问之下开了口，“我有理由相信，我正被人十分仔细地监视着。”
+
+===Original===
+
+“By whom?” asked the startled Tab.
+“By the murderer of Trasmere,” said the detective quietly. “It is a humiliating confession for a man of my experience and proved courage to make, but I am afraid to go home tonight, for I have a large premonition that our unknown friend is preparing something particularly startling in the way of trouble for me.”
+“Then you really want to stay the night here?” said Tab as the fact dawned upon him.
+Carver nodded.
+
+===Chinese===
+
+“被谁？”塔布吃了一惊，问道。
+“被杀特拉斯米尔的凶手。”侦探不动声色地说，“对我这样一个阅历深厚、勇气又久经考验的人来说，这话承认起来实在难堪。可我今晚不敢回家，因为我有个大大的预感：咱们那位不知名的朋友，正在给我筹备一桩格外惊人的麻烦。”
+“这么说，你是当真想在这儿过夜？”塔布说，这时才恍然明白了这一层。
+卡弗点了点头。
+
+===Original===
+
+“Your instinct is marvellously developed,” said he. “That is just what I want to do, if it is not inconvenient. The fact is, I had not the moral courage to ask you before. It isn’t very pleasant to admit﻿—”
+“Oh shush!” said Tab scornfully. “You are no more scared of the murderer than I am.”
+“I am more accessible to him in my own lodgings,” said the detective and that sounded fairly true. “If I stayed in a hotel I should be even more accessible, so I am going to make use of you, Tab. How do you feel about it?”
+
+===Chinese===
+
+“你的直觉发育得真是了不起。”他说，“这正是我想做的事，如果不嫌添麻烦的话。实情是，先前我一直鼓不起那份开口的道德勇气。这种事，承认起来总不太受用——”
+“噢，住口吧！”塔布鄙夷地说，“你才不怕那凶手呢，不见得比我多怕一分。”
+“在我自己的住处，我更容易被他摸着。”侦探说——这话听着倒也颇为属实——“若住进饭店，我更是唾手可得。所以我打算拿你派派用场，塔布。你觉得如何？”
+
+===Original===
+
+“You can bring your belongings and stay here until the case is over,” invited Tab. “I don’t think that Rex’s old bed is made up.”
+“I prefer the sofa, anyway. Luxury enfeebles and vitiates a man as it enfeebles and vitiates a nation﻿—”
+“If you are going to be oracular, I am retiring to bed,” said Tab.
+He went into his room, brought out a rug and a pillow and threw them on to the broad settee.
+
+===Chinese===
+
+“把你的行李搬来，住到本案了结为止吧。”塔布出言相邀，“我想雷克斯那张旧床没铺吧。”
+“反正我更中意沙发。奢侈使一个男人萎靡堕落，恰如它使一个国家萎靡堕落——”
+“你要是打算发神谕，我就告退就寝了。”塔布说。
+他走进自己的房间，拿出一条毯子和一只枕头，扔到宽大的长沙发上。
+
+===Original===
+
+“I’d like to say,” said Carver, as Tab was leaving him for the last time, “how surprisingly good you look in evening kit. The difficulties of making a reporter look like a gentleman must be almost insuperable, but you have succeeded beyond my most sanguine expectations.”
+Tab chuckled.
+“You’re indecently humorous tonight,” he said.
+He hadn’t been in bed five minutes before the light went out of the sitting-room. Mr. Carver was apparently settling himself to sleep.
+
+===Chinese===
+
+“有句话我想说，”塔布末一回离开他时，卡弗说道，“你穿上晚礼服，模样好得出人意料。要叫一个记者看上去像个绅士，其中的难处几乎无从克服，可你成功了，远远超出我最乐观的期许。”
+塔布嘿嘿一笑。
+“你今晚幽默得不像话。”他说。
+他上床还不到五分钟，起居室的灯便熄了。卡弗先生显然正在安顿入睡。
+
+===Original===
+
+Tab’s dreams were happy, but they were strangely mixed. Within five minutes of his head touching the pillow, he was carrying Ursula through her scented garden and his heart was full of gratitude to providence that this great and wonderful prize had come to him. And then in his dream he began to feel uncomfortable. Glancing over his shoulder he saw the sinister figure of Yeh Ling watching him and he was in the garden no longer, but on the slope of a hill flanked by two huge pillars, and Yeh Ling stood at the entrance of his queer house arrayed in dull gold brocade.
+“*Bang.﻿ ﻿… Bang!*”
+Two shots in rapid succession.
+
+===Chinese===
+
+塔布的梦是快乐的，却又怪诞地混杂。头一沾枕不过五分钟，他正抱着乌苏拉走过她那座芬芳的园子，满心感激上苍，感激这份巨大而美妙的厚赐竟落到了自己头上。随后在梦里，他开始觉得不自在了。他回头一望，看见叶凌那阴森的身影正注视着他；他已不在园中，而是置身一道山坡上，两侧夹着两根巨大的柱子；叶凌立在他那座古怪宅子的入口，身上一领暗金色的锦缎。
+“*砰。……砰！*”
+接连两声枪响。
+
 ## XXX / 三十
 
 ===Original===
@@ -8879,192 +8871,6 @@ Mr. Stott was very drunk!
 卡弗惊骇地望着这个人。
 斯托特先生早已烂醉如泥！
 
-## XXXIX / 三十九
-
-===Original===
-
-Yeh Ling wrote:
-
-> “Dear Miss Ardfern: I am giving what you call a housewarming on Monday next. Will you not come? And please if you can, will you persuade Mr. Carver and Mr. Holland also to be my guests for this festivity?”
-
-===Chinese===
-
-叶凌写道：
-
-> “亲爱的阿德芬小姐：下周一，我将举办一场你们所说的‘乔迁庆宴’。您肯赏光吗？另外，如果办得到，可否请您也说服卡弗先生和荷兰先生，一同来做这场喜庆的宾客？”
-
-===Original===
-
-The girl wrote instantly accepting the invitation both on her own and Tab’s behalf.
-
-“It is a great idea,” said the news editor, “there is a story in that house, Tab. Now, boy, see if for once in your young life you can turn in a really informative column! There is something gone wrong with your stuff lately, the night editors are complaining bitterly about the slush that finds its way into your literary efforts. You are not supposed to refer to the Secretary of State as ‘darling,’ and it is not usual to speak of a judge as ‘beloved.’ ”
-
-===Chinese===
-
-姑娘立即回信，既代表她自己、也代表塔布接受了邀请。
-
-“这主意妙极了，”新闻主编说，“那座宅子里就藏着一篇新闻呢，塔布。行了小伙子，看看你这辈子能不能破天荒交出一篇真正有料的专栏！你近来写的玩意儿有点不对劲，夜班编辑们正叫苦连天，抱怨那些混进你生花妙笔里的无病呻吟的滥调。你总不该管国务大臣叫‘达令’，也不兴管一位法官叫‘敬爱的’吧。”
-
-===Original===
-
-Tab went very red.
-
-“Do I do that, Jacques?” he asked conscience-stricken.
-
-“You do worse than that,” said Jacques. “Now﻿—a good story about those pillars of Yeh Ling’s. Get a touch of the flaming east into your mundane exercises, will you?”
-
-Tab promised faithfully that he would.
-
-===Chinese===
-
-塔布的脸腾地红了。
-
-“我真这么写了，雅克？”他良心不安地问。
-
-“你干得比这还要糟，”雅克说，“这样吧——去写一篇关于叶凌那些柱子的好报道。给你那些平淡无奇的功课里添一点炽烈的东方色彩，办得到吗？”
-
-塔布信誓旦旦地答应了下来。
-
-===Original===
-
-He had the unexpected pleasure of meeting Mr. Stott at the housewarming, and introducing that gentleman to Ursula. Mr. Stott had a particular interest in Yeh Ling’s fabric, for, as he explained some dozen times, he had put in the foundations.
-
-“I owe you a very great deal, Mr. Stott,” said Ursula warmly. “Tab﻿—Mr. Holland has told me how splendidly brave you were on the night of the fire.”
-
-Mr. Stott coughed.
-
-“There is some talk in town of presenting me with a piece of plate,” he said deprecatingly, “I have done my best to stop it. I hate a fuss about a trifle of that description. The curious thing is, all my family have disliked that kind of fuss. Our family has always hated publicity. My father, who was perhaps the best minister in the Baptist movement, might have gone into the church and become a bishop﻿—in fact, they practically offered him a bishopric﻿—he was just the same. I remember﻿—”
-
-===Chinese===
-
-在这场乔迁庆宴上，他意外地喜逢斯托特先生，并把这位先生介绍给了乌苏拉。斯托特先生对叶凌宅邸的建筑格外关切，因为——正如他翻来覆去解释了十几遍的——这宅子的地基是他亲手打的。
-
-“我真是欠了您天大的人情，斯托特先生，”乌苏拉热忱地说，“塔布——荷兰先生已经跟我说过，起火那天夜里您是多么英勇无畏。”
-
-斯托特先生咳了一声。
-
-“城里正有人张罗着要赠我一件纪念银器，”他谦抑地说，“我已尽力把这事拦下。我最讨厌为这么点小事大肆张罗。说来也怪，我们全家历来都不喜欢这一套热闹。我们这一族一向厌恶抛头露面。我父亲——他或许是浸礼会运动中最出色的一位牧师——当年满可以进国教会当上主教，事实上，人家差不多就要奉上一顶主教冠了——他就是这么个脾气。我记得——”
-
-===Original===
-
-Yeh Ling led them through the house, showing them his art treasures accumulated with some labour, and now seeing the light of day for the first time.
-
-Ursula felt very happy, was childishly appreciative and enthusiastic over every beautiful little statuette, over every example of the naive painters’ art which Yeh Ling showed her.
-
-===Chinese===
-
-叶凌领着他们把宅子走了个遍，向他们展示自己颇费了一番心血搜罗来的艺术珍藏——这些宝贝如今才头一回重见天日。
-
-乌苏拉心里非常快活，带着孩子气的欣赏与热忱，叶凌展示给她的每一尊精美小雕像、每一件质朴派画家的作品，都令她赞叹不已。
-
-===Original===
-
-“Yeh Ling,” she said, when they were alone for a second, “have you heard any news of Mr. Lander?”
-
-He shook his head.
-
-“Do you think he has got away to another country?” she asked.
-
-“I think not,” said Yeh Ling.
-
-“Do you know, Yeh Ling?” she said meaningly.
-
-“I can only assure you, Miss Ardfern,” said Yeh Ling, waving the cool air into his face with a beautifully painted fan, “that I have never looked upon Mr. Lander’s face since the night I saw him at the Golden Roof.”
-
-===Chinese===
-
-“叶凌，”趁旁人不在跟前的一瞬，她开了口，“你有兰德先生的消息吗？”
-
-他摇了摇头。
-
-“你想，他是不是逃到外国去了？”她问。
-
-“我想没有。”叶凌说。
-
-“你知不知道呢，叶凌？”她意味深长地问。
-
-“我只能向您保证，阿德芬小姐，”叶凌说着，用一柄画得极美的扇子把凉风扇向自己的脸，“自那晚在金顶楼见过兰德先生一面之后，我再也没有见过他。”
-
-===Original===
-
-She was content with this, but﻿—
-
-“Who was Wellington Brown?” she asked in a strained voice.
-
-“Lady,” said Yeh Ling gently, “he is dead: it was better that he died so than in the way you feared.”
-
-She passed her hand before her eyes and nodded.
-
-“We Chinese forgive our fathers much,” said Yeh Ling, and left her to her grief.
-
-===Chinese===
-
-这个答复让她放了心，只是——
-
-“威灵顿·布朗是谁？”她声音发紧地问。
-
-“小姐，”叶凌温和地说，“他死了：他这样死去，总好过您先前害怕的那种死法。”
-
-她抬手在眼前拂了一下，点了点头。
-
-“我们中国人，对父辈总是多有宽恕的。”叶凌说罢，把她独自留在她的哀伤里。
-
-===Original===
-
-From the house he took his guests to the terrace gardens, and then down the broad yellow avenue to the two massive grey pillars that stood guard at the entrance of his domain.
-
-“You had a lot of trouble with these, I am sure,” said Stott, casting a professional eye upward.
-
-“With only one,” said Yeh Ling, and his fan moved to and fro languidly. “With the Pillar of Grateful Memories there was a hitch. Somebody came into the ground one night whilst it was raining and let cement into the mould, cut off the hauling rope and did other trivial damage. My builder thought that the pillar would not set, but it has.”
-
-===Chinese===
-
-出了宅子，他领客人们走进台地花园，随后沿一条宽阔的黄色大道走下去，来到把守在他领地入口的那两根灰色巨柱跟前。
-
-“这两根柱子，您一定费了不少周折吧。”斯托特说着，以内行的眼光朝上端详。
-
-“只有一根费了点事，”叶凌说，手里的扇子懒懒地来回摇着。“感戴记忆之柱出过一桩小岔子。有一天夜里正下着雨，有人潜进场地，往模子里灌了水泥，割断了吊装的缆绳，还干了些别的无关痛痒的破坏。我的营造商原以为这柱子凝不成形，结果还是凝成了。”
-
-===Original===
-
-He looked up at the smooth face of the concrete and his eyes rested some dozen feet above the ground.
-
-“I have dedicated this to all who have helped me, to the old man Shi Soh, to you, Miss Ardfern﻿—to all gods western and eastern, to all who love and are loved.”
-
-===Chinese===
-
-他抬眼望着混凝土光洁的柱面，目光停在离地十几英尺的高处。
-
-“我把它献给了所有帮助过我的人，献给了老人石索，献给了您，阿德芬小姐——献给西方与东方的一切神明，献给一切相爱着与被深爱着的人。”
-
-===Original===
-
-When his guests had gone, Yeh Ling, in his blue and gold satin dress of ceremony, came back to the pillar, and there was a little book in his hand. His finger was inserted midway.
-
-The servant who accompained him he dismissed.
-
-“I believe,” said Yeh Ling, “I shall be happier﻿—” He stood facing the pillar, bowed, then opening the book, he began to read in his deep rich voice. He was reading the service for the burial of the dead.
-
-===Chinese===
-
-客人散尽之后，叶凌身穿那身蓝底金花的缎面礼服，回到了柱子跟前；他手里托着一本小书，手指夹在书页半中央。
-
-随他同来的那个仆人，被他打发走了。
-
-“我相信，”叶凌说，“我往后会更安心些——”他面朝柱子站定，躬身行了一礼，随后翻开那本书，用深沉圆润的嗓音诵读起来。他诵的，是安葬亡者的祷文。
-
-===Original===
-
-When he had finished he lit three joss sticks which stood in the blue vase the servant had carried, and placed them before the pillar, kowtowing deeply. Then from his capacious sleeve he produced some strips of gold paper suitably inscribed, and these he burnt.
-
-“I think those are all the gods I know,” said Yeh Ling, dusting his fingers daintily.
-
-===Chinese===
-
-诵毕，他点燃三炷香——香就插在仆人先前捧来的那只蓝花瓶里——将它们供到柱前，又深深地叩下头去。随后，他从宽大的衣袖中取出几条写好了字的金纸，把它们付之一炬。
-
-“我想，我认得的神明，都在这儿了。”叶凌说着，斯斯文文地掸了掸手指。
-
 ## XXXV / 三十五
 
 ===Original===
@@ -9847,3 +9653,197 @@ The only man who could have supplied him with exact information was at that mome
 “他现在人在哪儿？”卡弗烦躁地问。
 
 唯一能向他提供确切消息的那个人，此刻正在一张又硬又窄的床上睡得香甜安稳。
+
+## XXXIX / 三十九
+
+===Original===
+
+Yeh Ling wrote:
+
+> “Dear Miss Ardfern: I am giving what you call a housewarming on Monday next. Will you not come? And please if you can, will you persuade Mr. Carver and Mr. Holland also to be my guests for this festivity?”
+
+===Chinese===
+
+叶凌写道：
+
+> “亲爱的阿德芬小姐：下周一，我将举办一场你们所说的‘乔迁庆宴’。您肯赏光吗？另外，如果办得到，可否请您也说服卡弗先生和荷兰先生，一同来做这场喜庆的宾客？”
+
+===Original===
+
+The girl wrote instantly accepting the invitation both on her own and Tab’s behalf.
+
+“It is a great idea,” said the news editor, “there is a story in that house, Tab. Now, boy, see if for once in your young life you can turn in a really informative column! There is something gone wrong with your stuff lately, the night editors are complaining bitterly about the slush that finds its way into your literary efforts. You are not supposed to refer to the Secretary of State as ‘darling,’ and it is not usual to speak of a judge as ‘beloved.’ ”
+
+===Chinese===
+
+姑娘立即回信，既代表她自己、也代表塔布接受了邀请。
+
+“这主意妙极了，”新闻主编说，“那座宅子里就藏着一篇新闻呢，塔布。行了小伙子，看看你这辈子能不能破天荒交出一篇真正有料的专栏！你近来写的玩意儿有点不对劲，夜班编辑们正叫苦连天，抱怨那些混进你生花妙笔里的无病呻吟的滥调。你总不该管国务大臣叫‘达令’，也不兴管一位法官叫‘敬爱的’吧。”
+
+===Original===
+
+Tab went very red.
+
+“Do I do that, Jacques?” he asked conscience-stricken.
+
+“You do worse than that,” said Jacques. “Now﻿—a good story about those pillars of Yeh Ling’s. Get a touch of the flaming east into your mundane exercises, will you?”
+
+Tab promised faithfully that he would.
+
+===Chinese===
+
+塔布的脸腾地红了。
+
+“我真这么写了，雅克？”他良心不安地问。
+
+“你干得比这还要糟，”雅克说，“这样吧——去写一篇关于叶凌那些柱子的好报道。给你那些平淡无奇的功课里添一点炽烈的东方色彩，办得到吗？”
+
+塔布信誓旦旦地答应了下来。
+
+===Original===
+
+He had the unexpected pleasure of meeting Mr. Stott at the housewarming, and introducing that gentleman to Ursula. Mr. Stott had a particular interest in Yeh Ling’s fabric, for, as he explained some dozen times, he had put in the foundations.
+
+“I owe you a very great deal, Mr. Stott,” said Ursula warmly. “Tab﻿—Mr. Holland has told me how splendidly brave you were on the night of the fire.”
+
+Mr. Stott coughed.
+
+“There is some talk in town of presenting me with a piece of plate,” he said deprecatingly, “I have done my best to stop it. I hate a fuss about a trifle of that description. The curious thing is, all my family have disliked that kind of fuss. Our family has always hated publicity. My father, who was perhaps the best minister in the Baptist movement, might have gone into the church and become a bishop﻿—in fact, they practically offered him a bishopric﻿—he was just the same. I remember﻿—”
+
+===Chinese===
+
+在这场乔迁庆宴上，他意外地喜逢斯托特先生，并把这位先生介绍给了乌苏拉。斯托特先生对叶凌宅邸的建筑格外关切，因为——正如他翻来覆去解释了十几遍的——这宅子的地基是他亲手打的。
+
+“我真是欠了您天大的人情，斯托特先生，”乌苏拉热忱地说，“塔布——荷兰先生已经跟我说过，起火那天夜里您是多么英勇无畏。”
+
+斯托特先生咳了一声。
+
+“城里正有人张罗着要赠我一件纪念银器，”他谦抑地说，“我已尽力把这事拦下。我最讨厌为这么点小事大肆张罗。说来也怪，我们全家历来都不喜欢这一套热闹。我们这一族一向厌恶抛头露面。我父亲——他或许是浸礼会运动中最出色的一位牧师——当年满可以进国教会当上主教，事实上，人家差不多就要奉上一顶主教冠了——他就是这么个脾气。我记得——”
+
+===Original===
+
+Yeh Ling led them through the house, showing them his art treasures accumulated with some labour, and now seeing the light of day for the first time.
+
+Ursula felt very happy, was childishly appreciative and enthusiastic over every beautiful little statuette, over every example of the naive painters’ art which Yeh Ling showed her.
+
+===Chinese===
+
+叶凌领着他们把宅子走了个遍，向他们展示自己颇费了一番心血搜罗来的艺术珍藏——这些宝贝如今才头一回重见天日。
+
+乌苏拉心里非常快活，带着孩子气的欣赏与热忱，叶凌展示给她的每一尊精美小雕像、每一件质朴派画家的作品，都令她赞叹不已。
+
+===Original===
+
+“Yeh Ling,” she said, when they were alone for a second, “have you heard any news of Mr. Lander?”
+
+He shook his head.
+
+“Do you think he has got away to another country?” she asked.
+
+“I think not,” said Yeh Ling.
+
+“Do you know, Yeh Ling?” she said meaningly.
+
+“I can only assure you, Miss Ardfern,” said Yeh Ling, waving the cool air into his face with a beautifully painted fan, “that I have never looked upon Mr. Lander’s face since the night I saw him at the Golden Roof.”
+
+===Chinese===
+
+“叶凌，”趁旁人不在跟前的一瞬，她开了口，“你有兰德先生的消息吗？”
+
+他摇了摇头。
+
+“你想，他是不是逃到外国去了？”她问。
+
+“我想没有。”叶凌说。
+
+“你知不知道呢，叶凌？”她意味深长地问。
+
+“我只能向您保证，阿德芬小姐，”叶凌说着，用一柄画得极美的扇子把凉风扇向自己的脸，“自那晚在金顶楼见过兰德先生一面之后，我再也没有见过他。”
+
+===Original===
+
+She was content with this, but﻿—
+
+“Who was Wellington Brown?” she asked in a strained voice.
+
+“Lady,” said Yeh Ling gently, “he is dead: it was better that he died so than in the way you feared.”
+
+She passed her hand before her eyes and nodded.
+
+“We Chinese forgive our fathers much,” said Yeh Ling, and left her to her grief.
+
+===Chinese===
+
+这个答复让她放了心，只是——
+
+“威灵顿·布朗是谁？”她声音发紧地问。
+
+“小姐，”叶凌温和地说，“他死了：他这样死去，总好过您先前害怕的那种死法。”
+
+她抬手在眼前拂了一下，点了点头。
+
+“我们中国人，对父辈总是多有宽恕的。”叶凌说罢，把她独自留在她的哀伤里。
+
+===Original===
+
+From the house he took his guests to the terrace gardens, and then down the broad yellow avenue to the two massive grey pillars that stood guard at the entrance of his domain.
+
+“You had a lot of trouble with these, I am sure,” said Stott, casting a professional eye upward.
+
+“With only one,” said Yeh Ling, and his fan moved to and fro languidly. “With the Pillar of Grateful Memories there was a hitch. Somebody came into the ground one night whilst it was raining and let cement into the mould, cut off the hauling rope and did other trivial damage. My builder thought that the pillar would not set, but it has.”
+
+===Chinese===
+
+出了宅子，他领客人们走进台地花园，随后沿一条宽阔的黄色大道走下去，来到把守在他领地入口的那两根灰色巨柱跟前。
+
+“这两根柱子，您一定费了不少周折吧。”斯托特说着，以内行的眼光朝上端详。
+
+“只有一根费了点事，”叶凌说，手里的扇子懒懒地来回摇着。“感戴记忆之柱出过一桩小岔子。有一天夜里正下着雨，有人潜进场地，往模子里灌了水泥，割断了吊装的缆绳，还干了些别的无关痛痒的破坏。我的营造商原以为这柱子凝不成形，结果还是凝成了。”
+
+===Original===
+
+He looked up at the smooth face of the concrete and his eyes rested some dozen feet above the ground.
+
+“I have dedicated this to all who have helped me, to the old man Shi Soh, to you, Miss Ardfern﻿—to all gods western and eastern, to all who love and are loved.”
+
+===Chinese===
+
+他抬眼望着混凝土光洁的柱面，目光停在离地十几英尺的高处。
+
+“我把它献给了所有帮助过我的人，献给了老人石索，献给了您，阿德芬小姐——献给西方与东方的一切神明，献给一切相爱着与被深爱着的人。”
+
+===Original===
+
+When his guests had gone, Yeh Ling, in his blue and gold satin dress of ceremony, came back to the pillar, and there was a little book in his hand. His finger was inserted midway.
+
+The servant who accompained him he dismissed.
+
+“I believe,” said Yeh Ling, “I shall be happier﻿—” He stood facing the pillar, bowed, then opening the book, he began to read in his deep rich voice. He was reading the service for the burial of the dead.
+
+===Chinese===
+
+客人散尽之后，叶凌身穿那身蓝底金花的缎面礼服，回到了柱子跟前；他手里托着一本小书，手指夹在书页半中央。
+
+随他同来的那个仆人，被他打发走了。
+
+“我相信，”叶凌说，“我往后会更安心些——”他面朝柱子站定，躬身行了一礼，随后翻开那本书，用深沉圆润的嗓音诵读起来。他诵的，是安葬亡者的祷文。
+
+===Original===
+
+When he had finished he lit three joss sticks which stood in the blue vase the servant had carried, and placed them before the pillar, kowtowing deeply. Then from his capacious sleeve he produced some strips of gold paper suitably inscribed, and these he burnt.
+
+“I think those are all the gods I know,” said Yeh Ling, dusting his fingers daintily.
+
+===Chinese===
+
+诵毕，他点燃三炷香——香就插在仆人先前捧来的那只蓝花瓶里——将它们供到柱前，又深深地叩下头去。随后，他从宽大的衣袖中取出几条写好了字的金纸，把它们付之一炬。
+
+“我想，我认得的神明，都在这儿了。”叶凌说着，斯斯文文地掸了掸手指。
+
+## Endnotes / 尾注
+
+===Original===
+1. “Nose”﻿—informer. Either one who betrays or who supplies information to a criminal. ↩︎
+
+===Chinese===
+1. “鼻子”（Nose）——即眼线、告密者。既可指出卖他人之人，亦可指向罪犯供给消息之人。 ↩︎

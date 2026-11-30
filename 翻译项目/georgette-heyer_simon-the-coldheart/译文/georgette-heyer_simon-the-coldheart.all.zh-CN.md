@@ -1,3 +1,25 @@
+===Original===
+To
+
+			the memory of
+
+			**my father﻿—
+
+			this,
+
+			his favorite**.
+
+===Chinese===
+献给
+
+			**亡父——
+
+			谨以此书，
+
+			这是
+
+			他生前最钟爱的作品**。
+
 ## Part
 				I
 
@@ -18431,28 +18453,6 @@ Jeanne looked at Geoffrey, and a smile passed between them, of boundless conceit
 “我这番金玉良言，竟不值一哂么？”他问。
 
 “正是，”西蒙坦然答道，低头凝望玛格丽特的脸，久久不移。他深深吸进一口气，又瞥了艾伦一眼。“不值一哂，”‘冷心’西蒙如是说。
-
-===Original===
-To
-
-			the memory of
-
-			**my father﻿—
-
-			this,
-
-			his favorite**.
-
-===Chinese===
-献给
-
-			**亡父——
-
-			谨以此书，
-
-			这是
-
-			他生前最钟爱的作品**。
 
 ## Endnotes / 尾注
 

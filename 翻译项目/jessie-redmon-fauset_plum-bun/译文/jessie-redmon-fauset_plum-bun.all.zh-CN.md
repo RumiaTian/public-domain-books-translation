@@ -1,3 +1,39 @@
+===Original===
+
+“To Market, to Market
+
+To buy a Plum Bun;
+
+Home again, Home again,
+
+Market is done.”
+
+===Chinese===
+
+「去赶集，去赶集，
+
+去买个李子小圆面包；
+
+回家喽，回家喽，
+
+集市散了。」
+
+===Original===
+
+To
+
+**my father and mother**
+
+**Redmon and Anna Fauset**
+
+===Chinese===
+
+献给
+
+**我的父亲和母亲**
+
+**雷德蒙·福塞与安娜·福塞**
+
 ## Part I / 第一部
 
 ### I / 一
@@ -6683,39 +6719,3 @@ His eyes on her astonished countenance, he began searching about in his pockets,
 可话终于听进去了。她抓起晨衣和拖鞋，半跳半跌地冲下小楼梯，一头扎进那五尺见方的小客厅。安东尼正坐在那张大得全不成比例的黄褐与菜紫的沙发上，站起来迎她。
 
 他望着她那张惊愕的脸，开始在口袋里摸，拍背心，掏出钥匙和手帕。“我身上什么地方本该挂个标签的，”他抱歉地说，“不过反正，弗吉尼娅和马修派我来，问你好。”
-
-===Original===
-
-To
-
-**my father and mother**
-
-**Redmon and Anna Fauset**
-
-===Chinese===
-
-献给
-
-**我的父亲和母亲**
-
-**雷德蒙·福塞与安娜·福塞**
-
-===Original===
-
-“To Market, to Market
-
-To buy a Plum Bun;
-
-Home again, Home again,
-
-Market is done.”
-
-===Chinese===
-
-「去赶集，去赶集，
-
-去买个李子小圆面包；
-
-回家喽，回家喽，
-
-集市散了。」

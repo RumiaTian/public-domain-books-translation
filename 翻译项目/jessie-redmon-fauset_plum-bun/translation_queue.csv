@@ -1,4 +1,6 @@
 file,size_kb,status
+epigraph.md,0.1,done
+dedication.md,0.1,done
 part-1.md,0.0,done
 chapter-1-1.md,13.8,done
 chapter-1-2.md,10.7,done
@@ -31,5 +33,3 @@ part-5.md,0.0,done
 chapter-5-1.md,41.3,done
 chapter-5-2.md,23.8,done
 chapter-5-3.md,8.1,done
-dedication.md,0.1,done
-epigraph.md,0.1,done

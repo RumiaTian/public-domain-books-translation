@@ -1,3 +1,12 @@
+## Part I / 第一部
+===Original===
+
+
+
+===Chinese===
+
+第一部
+
 ### I / 一
 ===Original===
 
@@ -668,175 +677,6 @@ He came out with the others at last﻿—the candles and the folded hands over t
 塞隆在许多别的床前面对过死亡；没有一场临终像这样撼动过他。必定是那姑娘的拉丁诵唱——那些伟大的名字一次又一次铿然复沓：*beatum Michaelem Archangelum, beatum Joannem Baptistam, sanctos Apostolos Petrum et Paulum*——在这间鄙陋的小窝棚里被念得那样骄傲而确信，才这样奇异地打动了他。
 末了他随众人出来——蜡烛和交叠在十字架上的双手留在身后——走路像在梦里。及至走到外面的门口，站在亮光里眨眼、重新给肺里灌满正当的空气，他已经觉得难以置信：这一切是他亲眼看见、亲身随行过的。
 
-### IX / 九
-===Original===
-
-Jeremiah Madden was supposed to be probably the richest man in Octavius. There was no doubt at all about his being its least pretentious citizen.
-The huge and ornate modern mansion which he had built, putting to shame every other house in the place, gave an effect of ostentation to the Maddens as a family; it seemed only to accentuate the air of humility which enveloped Jeremiah as with a garment. Everybody knew some version of the many tales afloat which, in a kindly spirit, illustrated the incongruity between him and his splendid habitation. Some had it that he slept in the shed. Others told whimsical stories of his sitting alone in the kitchen evenings, smoking his old clay pipe, and sorrowing because the second Mrs. Madden would not suffer the pigs and chickens to come in and bear him company. But no matter how comic the exaggeration, these legends were invariably amiable. It lay in no man’s mouth to speak harshly of Jeremiah Madden.
-He had been born a Connemara peasant, and he would die one. When he was ten years old he had seen some of his own family, and most of his neighbors, starve to death. He could remember looking at the stiffened figure of a woman stretched on the stones by the roadside, with the green stain of nettles on her white lips. A girl five years or so older than himself, also a Madden and distantly related, had started in despair off across the mountains to the town where it was said the poor-law officers were dealing out food. He could recall her coming back next day, wild-eyed with hunger and the fever; the officers had refused her relief because her bare legs were not wholly shrunken to the bone. “While there’s a calf on the shank, there’s no starvation,” they had explained to her. The girl died without profiting by this official apothegm. The boy found it burned ineffaceably upon his brain. Now, after a lapse of more than forty years, it seemed the thing that he remembered best about Ireland.
-He had drifted westward as an unconsidered, unresisting item in that vast flight of the famine years. Others whom he rubbed against in that melancholy exodus, and deemed of much greater promise than himself, had done badly. Somehow he did well. He learned the wheelwright’s trade, and really that seemed all there was to tell.
-
-===Chinese===
-
-杰里迈亚·马登（Jeremiah Madden）被公认大概是奥克塔维乌斯最有钱的人；至于他是全城最不摆架子的人，则毫无疑义。
-他盖起的那座宽大华丽的现代宅邸，叫本地一切别的房子都黯然失色，使马登一家在观感上俨然炫耀；可在杰里迈亚身上，它似乎只越发衬出那一身衣裳似的谦卑。流转的许多故事，人人都听过其中一两个版本，它们都好意地渲染着他同他那座华宅之间的不般配。有人说他睡在棚子里。有人讲些古怪的轶闻，说他晚间独自坐在厨房里抽他的老泥烟斗，发愁的是第二任马登太太不许猪和鸡进来给他作伴。可无论夸张得多滑稽，这些传闻无一不带着善意。说杰里迈亚·马登一句重话，谁也张不开这个口。
-他生来是康尼马拉（Connemara）的农民，到死也是。他十岁上，亲眼见自己家里的人饿死了几个，邻居大半饿死。他记得望见一个女人僵直地躺在路边石头上，白嘴唇上染着荨麻的绿渍。一个比他大五岁光景的姑娘，也姓马登，沾点远亲，绝望里翻山越岭往镇上去——听说济贫法的官员在那儿放赈。他记得她第二天回来，饿疯了眼，还烧着热：官员们拒绝给她救济，因为她两条光腿还没有瘦得只剩骨头。「小腿肚上还挂着肉，就算不上饿死。」——他们是这样向她解释的。姑娘没有从这个官样的格言里得着好处，死了。这句话却深深烙在了这男孩的脑子里。如今四十多年过去，这仿佛成了他关于爱尔兰记得最牢的一件事。
-在饥荒年月那场大流亡里，他作为一个不起眼的、随波逐流的分子，向西漂了过来。在那忧郁的大出走里同他摩肩接踵、他以为远比自己有出息的一些人，后来都不济。不知怎么，他倒发了。他学了造轮车的手艺——说来，事情仿佛也就这么多。
-
-===Original===
-
-The rest had been calm and sequent progression﻿—steady employment as a journeyman first; then marriage and a house and lot; the modest start as a master; the move to Octavius and cheap lumber; the growth of his business, always marked of late years stupendous﻿—all following naturally, easily, one thing out of another. Jeremiah encountered the idea among his fellows, now and again, that he was entitled to feel proud of all this. He smiled to himself at the thought, and then sent a sigh after the smile. What was it all but empty and transient vanity? The score of other Connemara boys he had known﻿—none very fortunate, several broken tragically in prison or the gutter, nearly all now gone the way of flesh﻿—were as good as he. He could not have it in his heart to take credit for his success; it would have been like sneering over their poor graves.
-Jeremiah Madden was now fifty-three﻿—a little man of a reddened, weatherworn skin and a meditative, almost saddened, aspect. He had blue eyes, but his scanty iron-gray hair showed raven black in its shadows. The width and prominence of his cheekbones dominated all one’s recollections of his face. The long vertical upper-lip and irregular teeth made, in repose, an unshapely mouth; its smile, though, sweetened the whole countenance. He wore a fringe of stiff, steel-colored beard, passing from ear to ear under his chin. His weekday clothes were as simple as his workaday manners, fitting his short black pipe and his steadfast devotion to his business. On Sundays he dressed with a certain rigor of respectability, all in black, and laid aside tobacco, at least to the public view. He never missed going to the early Low Mass, quite alone. His family always came later, at the ten o’clock High Mass.
-There had been, at one time or another, a good many members of this family. Two wives had borne Jeremiah Madden a total of over a dozen children. Of these there survived now only two of the first Mrs. Madden’s offspring﻿—Michael and Celia﻿—and a son of the present wife, who had been baptized Terence, but called himself Theodore. This minority of the family inhabited the great new house on Main Street. Jeremiah went every Sunday afternoon by himself to kneel in the presence of the majority, there where they lay in Saint Agnes’ consecrated ground.
-
-===Chinese===
-
-余下的，只是平静而依次的进展——先做雇工，活计稳定；接着娶妻，置下房子和地基；做师傅的小小起点；迁到奥克塔维乌斯，赶上便宜的木材；生意壮大，近几年更是壮大得惊人——一切都自然而然、轻巧顺遂，一件生出一件。同伴间时不时有人向他暗示：这一切他有资格引以为傲。他想到这里独自一笑，笑罢又叹一声。这一切算得了什么，不过空洞而倏忽的虚荣？他认得的那些康尼马拉的伙伴——运气都不算好，几个惨毁在监狱和沟渠里，如今几乎都已入了土——哪一个不同他一样好？他心里拿不出为自己成功居功的意思；那样想，就像对着他们可怜的坟墓冷笑。
-杰里迈亚·马登如今五十三岁——一个小个子，皮肤泛红、饱经风霜，神情沉思，近乎悲戚。眼睛是蓝的，稀疏的铁灰头发在暗处却透出鸦黑。颧骨的宽和高，占据了对那张脸的全部记忆。上唇长而垂直，牙齿不齐，静下来时合成一张不好看的嘴；可它一笑，整张脸都甜了。下巴底下，两耳之间，他围了一圈硬直的钢色短须。平日的衣裳同他平日的举止一样朴素，正配他那支黑色短烟斗和他对营生的专注。星期天他穿得颇有几分体面的严谨，通身黑，烟草至少当众搁下不碰。清早的低弥撒他从不缺席，总是独自一人。家里的人总晚一步，来赴十点钟的大弥撒。
-这个家，前前后后人口曾经不少。两位太太一共给杰里迈亚·马登生了十几个孩子。如今在世的，只有前马登太太所出的两个——迈克尔（Michael）同塞莉娅（Celia）——和现任太太的一个儿子：受洗名特伦斯（Terence），自己却管自己叫西奥多（Theodore）。家里的少数派住着正街的大新宅。每逢星期日下午，杰里迈亚独自步行，到多数派安卧的圣阿格尼斯（Saint Agnes）祝圣墓地，跪在他们面前。
-
-===Original===
-
-If the weather was good, he generally extended his walk through the fields to an old deserted Catholic burial-field, which had been used only in the first years after the famine invasion, and now was clean forgotten. The old wagon-maker liked to look over the primitive, neglected stones which marked the graves of these earlier exiles. Fully half of the inscriptions mentioned his County Galway﻿—there were two naming the very parish adjoining his. The latest date on any stone was of the remoter ’fifties. They had all been stricken down, here in this strange land with its bitter winters, while the memory of their own soft, humid, gentle west-coast air was fresh within them. Musing upon the clumsy sculpture, with its “R.I.P.,” or “Pray for the Soul of,” half to be guessed under the stain and moss of a generation, there would seem to him but a step from this present to that heartrending, awful past. What had happened between was a meaningless vision﻿—as impersonal as the passing of the planets overhead. He rarely had an impulse to tears in the new cemetery, where his ten children were. He never left this weed-grown, forsaken old God’s-acre dry-eyed.
-One must not construct from all this the image of a melancholy man, as his fellows met and knew him. Mr. Madden kept his griefs, racial and individual, for his own use. To the men about him in the offices and the shops he presented day after day, year after year, an imperturbable cheeriness of demeanor. He had been always fortunate in the selection of lieutenants and chief helpers. Two of these had grown now into partners, and were almost as much a part of the big enterprise as Jeremiah himself. They spoke often of their inability to remember any unjust or petulant word of his﻿—much less any unworthy deed. Once they had seen him in a great rage, all the more impressive because he said next to nothing. A thoughtless fellow told a dirty story in the presence of some apprentices; and Madden, listening to this, drove the offender implacably from his employ. It was years now since anyone who knew him had ventured upon lewd pleasantries in his hearing. Jokes of the sort which women might hear he was very fond of though he had not much humor of his own. Of books he knew nothing whatever, and he made only the most perfunctory pretence now and again of reading the newspapers.
-
-===Chinese===
-
-天气好时，他通常还穿过田野，再走远些，到一片荒废的老天主教坟场去——那片坟地只在饥荒来袭后的头几年用过，如今已被忘得干干净净。老造车匠爱去看那些没人照管的粗陋墓石，底下埋着那些更早的流亡者。碑文里足足一半提到他的戈尔韦郡（County Galway）——有两块，写的正是紧邻他家乡的那个堂区。石上最晚的日期，也在遥远的五十年代。他们都是在这苦寒的异乡倒下的，那时他们自己西海岸湿润温柔的空气，记忆犹新。默想着那些笨拙的刻工——「R.I.P.」，或「为某某之灵祈祷」——在一辈子的苔痕污渍下只能猜个大概，他会觉得，从眼前这光景到那令人心碎的可怕的往昔，中间只隔着一步。两者之间发生的一切，反倒是一场没有意义的幻景——同头顶行星的运行一样非关个人。在新墓园里，他那十个孩子长眠之处，他难得有落泪的冲动；离开这片荒草没径、被人遗弃的老基督墓地，他却从不曾干着眼睛。
-可千万别据此构想出一个愁眉苦脸的人来——那是他同伴们会面、相识的那个他。马登先生把他的悲苦，种族的也罢、个人的也罢，都留给自己受用。对办公室和工场里的人们，他日复一日、年复一年呈现着一种不动声色的爽朗。他挑选副手和主要帮手，向来运气好。其中两位如今已升为合伙人，同杰里迈亚本人一样，几乎成了这项大事业不可分的一部分。他们常说，怎么也想不起他有一句不公道或使气的话——更不必说一件不端的事了。他们只见过他大怒一回，正因为那回他几乎一言不发，愈发摂人。一个没轻没重的家伙当着几个学徒讲了个下流故事；马登听着，把那肇事者毫不容情地逐出了工号。知情的人当面再不敢讲秽语玩笑，这已是多年前的事了。女人也听得的那类笑话他很喜欢，虽然他自己谈不上有多少幽默。书他一概不知，报纸也只是隔三差五装一装样子翻一翻。
-
-===Original===
-
-The elder son Michael was very like his father﻿—diligent, unassuming, kindly, and simple﻿—a plain, tall, thin red man of nearly thirty, who toiled in paper cap and rolled-up shirtsleeves as the superintendent in the sawmill, and put on no airs whatever as the son of the master. If there was surprise felt at his not being taken into the firm as a partner, he gave no hint of sharing it. He attended to his religious duties with great zeal, and was President of the Sodality as a matter of course. This was regarded as his blind side; and young employees who cultivated it, and made broad their phylacteries under his notice, certainly had an added chance of getting on well in the works. To some few whom he knew specially well, Michael would confess that if he had had the brains for it, he should have wished to be a priest. He displayed no inclination to marry.
-The other son, Terence, was some eight years younger, and seemed the product of a wholly different race. The contrast between Michael’s sandy skin and long gaunt visage and this dark boy’s handsome, rounded face, with its prettily curling black hair, large, heavily fringed brown eyes, and delicately modelled features, was not more obvious than their temperamental separation. This second lad had been away for years at school﻿—indeed, at a good many schools, for no one seemed to manage to keep him long. He had been with the Jesuits at Georgetown, with the Christian Brothers at Manhattan; the sectarian Mt. St. Mary’s and the severely secular Annapolis had both been tried, and proved misfits. The young man was home again now, and save that his name had become Theodore, he appeared in no wise changed from the beautiful, wilful, bold, and showy boy who had gone away in his teens. He was still rather small for his years, but so gracefully moulded in form, and so perfectly tailored, that the fact seemed rather an advantage than otherwise. He never dreamed of going near the wagon-works, but he did go a good deal﻿—in fact, most of the time﻿—to the Nedahma Club. His mother spoke often to her friends about her fears for his health. He never spoke to his friends about his mother at all.
-The second Mrs. Madden did not, indeed, appeal strongly to the family pride. She had been a Miss Foley, a dressmaker, and an old maid.
-
-===Chinese===
-
-长子迈克尔极像他父亲——勤勉，谦和，厚道，简单——一个快三十的瘦高红皮肤汉子，戴纸帽、挽着袖子在锯木厂当监工，做东家的儿子却半点不摆谱。倘若有人纳罕他没被吸收入伙做合伙人，他自己没有露过一丝同感。他尽宗教本分极为热心，理所当然地做着圣体会的会长。这被看作他的软肋；年轻雇工们有意经营它，在他的注意下把经匣做得大大的，在厂里得到的好处确实多一分。对个别交情深的，迈克尔会承认：倘若自己有那个脑子，他本想做一名神父。他没有显出一点成家的意思。
-另一个儿子特伦斯小八岁上下，仿佛是另一个人种的产品。迈克尔沙色的皮肤、瘦长清癯的脸，同这个黑发少年的俊秀圆脸——漂亮的黑色鬈发，大而浓睫的棕色眼睛，精致的五官——之间的对照，还比不上两人脾性的悬殊。这第二个孩子离家上学上了多年——说实在的，上了好些所学校，因为没有一家似乎留得住他长久。他在乔治敦随耶稣会读过，在曼哈顿随基督徒兄弟会读过；教门色彩浓的圣玛丽山和一丝不苟世俗的安纳波利斯都试过，都证明不合身。如今这年轻人又回了家；除了名字变成了西奥多，他同当年十几岁离家时那个漂亮、任性、大胆、爱出风头的男孩相比，仿佛没有半点改变。就年纪说他仍嫌矮小，可身量塑得那样秀挺，衣裳裁得那样熨帖，这短处倒似乎成了长处。他做梦也不走近造车工场；倒确确实常去——其实是常驻——内达马俱乐部。他母亲常对朋友们念叨他的健康。他对朋友们从来不提他母亲。
-第二位马登太太，实在说，撑不起这个家的门第。她原是弗利小姐（Miss Foley），做女装的，一个老姑娘。
-
-===Original===
-
-Jeremiah had married her after a brief widowerhood, principally because she was the sister of his parish priest, and had a considerable reputation for piety. It was at a time when the expansion of his business was promising certain wealth, and suggesting the removal to Octavius. He was conscious of a notion that his obligations to social respectability were increasing; it was certain that the embarrassments of a motherless family were. Miss Foley had shown a good deal of attention to his little children. She was not ill-looking; she bore herself with modesty; she was the priest’s sister﻿—the niece once removed of a vicar-general. And so it came about.
-Although those most concerned did not say so, everybody could see from the outset the pity of its ever having come about at all. The pious and stiffly respectable priest’s sister had been harmless enough as a spinster. It made the heart ache to contemplate her as a wife. Incredibly narrow-minded, ignorant, suspicious, vain, and sour-tempered, she must have driven a less equable and well-rooted man than Jeremiah Madden to drink or flight. He may have had his temptations, but they made no mark on the even record of his life. He only worked the harder, concentrating upon his business those extra hours which another sort of home-life would have claimed instead. The end of twenty years found him a rich man, but still toiling pertinaciously day by day, as if he had his wage to earn. In the great house which had been built to please, or rather placate, his wife, he kept to himself as much as possible. The popular story of his smoking alone in the kitchen was more or less true; only Michael as a rule sat with him, too weak-lunged for tobacco himself, but reading stray scraps from the papers to the lonely old man, and talking with him about the works, the while Jeremiah meditatively sucked his clay pipe. One or two evenings in the week the twain spent up in Celia’s part of the house, listening with the awe of simple, honest mechanics to the music she played for them.
-Celia was to them something indefinably less, indescribably more, than a daughter and sister. They could not think there had ever been anything like her before in the world; the notion of criticising any deed or word of hers would have appeared to them monstrous and unnatural.
-
-===Chinese===
-
-杰里迈亚鳏居不久便娶了她，主要因为她是本堂神父的妹妹，又素有虔敬之名。那正是他生意扩张、眼看要发大财、酛酿迁居奥克塔维乌斯的时候。他自觉对社会体面的义务在加重；缺娘的孩子们的家累在加重，则是一定的。弗利小姐对他的小孩们表现过许多关切。她不难看；举止端谨；她是神父的妹妹——还是一位副主教的隔房侄女。于是事情就成了。
-虽然当事的人们没有说破，人人从头就看得出：这事根本不该成，可惜了。这位虔敬而古板的神父之妹做姑娘时倒也无害；把她想成一个妻子，就叫人心酸。心地狭隘得出奇，无知，多疑，虚荣，脾气又酸，换了任何一个不如杰里迈亚·马登沉稳有根的人，早叫她逼得酗酒或出走了。他未必没有受过试探，但他一生平顺的记录上不留一点痕迹。他只是愈加勤勉，把另一种家庭生活本会占去的额外钟点，统统灌注到生意上。二十年下来，他成了富人，却仍旧一天一天坚韧地劳作，仿佛工钱还待挣。在那座为讨太太欢心——不如说为安抚太太——盖起的大宅里，他尽量守着自己。他独自在厨房抽烟那个流行的传说，大体属实；只是照例还有迈克尔坐着陪他——自己肺弱抽不得烟，就读报上的零星片段给寂寞的老人听，同他谈厂里的事，杰里迈亚则沉思地咂着他的泥烟斗。每星期总有一两个晚上，爷儿俩在塞莉娅那半边屋里度过，以老实手艺人那种敬畏，听她为他们弹奏的音乐。
-塞莉娅于他们，比女儿和妹妹说不清地少了些什么，又道不明地多了些什么。他们想不出世上曾有过她这样的人；批评她一言一行的念头，在他们看来简直是怪诞和逆天。
-
-===Original===
-
-She seemed to have come up to this radiant and wise and marvellously talented womanhood of hers, to their minds, quite spontaneously. There had been a little Celia﻿—a redheaded, sulky, mutinous slip of a girl, always at war with her stepmother, and affording no special comfort or hope to the rest of the family. Then there was a long gap, during which the father, four times a year, handed Michael a letter he had received from the superioress of a distant convent, referring with cold formality to the studies and discipline by which Miss Madden might profit more if she had been better brought up, and enclosing a large bill. Then all at once they beheld a big Celia, whom they spoke of as being home again, but who really seemed never to have been there before﻿—a tall, handsome, confident young woman, swift of tongue and apprehension, appearing to know everything there was to be known by the most learned, able to paint pictures, carve wood, speak in diverse languages, and make music for the gods, yet with it all a very proud lady, one might say a queen.
-The miracle of such a Celia as this impressed itself even upon the stepmother. Mrs. Madden had looked forward with a certain grim tightening of her combative jaws to the homecoming of the “redhead.” She felt herself much more the fine lady now than she had been when the girl went away. She had her carriage now, and the magnificent new house was nearly finished, and she had a greater number of ailments, and spent far more money on doctor’s bills, than any other lady in the whole section. The flush of pride in her greatest achievement up to date﻿—having the most celebrated of New York physicians brought up to Octavius by special train﻿—still prickled in her blood. It was in all the papers, and the admiration of the flatterers and “soft-sawdherers”﻿—wives of Irish merchants and smaller professional men who formed her social circle﻿—was raising visions in her poor head of going next year with Theodore to Saratoga, and fastening the attention of the whole fashionable republic upon the variety and resources of her invalidism. Mrs. Madden’s fancy did not run to the length of seeing her stepdaughter also at Saratoga; it pictured her still as the sullen and hated “redhead,” moping defiantly in corners, or courting by her insolence the punishments which leaped against their leash in the stepmother’s mind to get at her.
-
-===Chinese===
-
-在他们心里，她仿佛是全然自发地升到这一步——这样光彩、这样智慧、这样天赋异禀的女性。从前有过一个小塞莉娅——红头发、乖戾、倔强的一条小丫头，永远在同继母交战，也给家里别人带不来多少安慰或指望。随后是一长段空白：其间做父亲的每季度一次，把一封远处修院院长来信交给迈克尔——信冷冷地按格式提到马登小姐的课业与管教，说她倘使教养更好些本可获益更多，随信附一张大账单。随后，忽然间，他们看见了一个大塞莉娅——他们说她「回家了」，其实她仿佛从来没有在家过——一个高挑、俊美、自信的少妇，口齿和悟性一样敏捷，最渊博的人该懂的她仿佛都懂，会画画，会木雕，会说好几种语言，能为神明奏乐；而与此同时，又是一位十分骄傲的贵女，不妨说，一位女王。
-这样一个塞莉娅的奇迹，连继母也被镇住了。马登太太原本咬紧了她那好斗的牙关，专等「红毛」回家。如今她自觉比姑娘离家那时阔气多了：有了自家的马车；富丽的新宅快落成了；论毛病之多、医生账单之巨，全地段没有一位太太比得上她。她至今最得意的一桩功业——专列火车把纽约最有名的名医接来奥克塔维乌斯——那一阵得意还刺刺地留在血里。各报都登了；奉承者和「软奉承」们——爱尔兰商人家的太太和较小的自由职业者眷属，她们构成她的社交圈——的艳羡，正在她可怜的脑袋里升起明年的幻景：携西奥多去萨拉托加，让整个时髦的共和国都来瞩目她病况的花样与家底。马登太太的幻想还伸展不到把继女也放进萨拉托加；她脑海里那还是那个愠怒可恨的「红毛」，赌气闷坐角落里，或者用她的无礼去招惹惩罚——那些惩罚在继母心里挣着链子，随时要扑到她身上去。
-
-===Original===
-
-The real Celia, when she came, fairly took Mrs. Madden’s breath away. The peevish little plans for annoyance and tyranny, the resolutions born of ignorant and jealous egotism, found themselves swept out of sight by the very first swirl of Celia’s dress-train, when she came down from her room robed in peacock blue. The stepmother could only stare.
-Now, after two years of it, Mrs. Madden still viewed her stepdaughter with round-eyed uncertainty, not unmixed with wrathful fear. She still drove about behind two magnificent horses; the new house had become almost tiresome by familiarity; her preeminence in the interested minds of the Dearborn County Medical Society was as towering as ever, but somehow it was all different. There was a note of unreality nowadays in Mrs. Donnelly’s professions of wonder at her bearing up under her multiplied maladies; there was almost a leer of mockery in the sympathetic smirk with which the Misses Mangan listened to her symptoms. Even the doctors, though they kept their faces turned toward her, obviously did not pay much attention; the people in the street seemed no longer to look at her and her equipage at all. Worst of all, something of the meaning of this managed to penetrate her own mind. She caught now and again a dim glimpse of herself as others must have been seeing her for years﻿—as a stupid, ugly, boastful, and bad-tempered old nuisance. And it was always as if she saw this in a mirror held up by Celia.
-Of open discord there had been next to none. Celia would not permit it, and showed this so clearly from the start that there was scarcely need for her saying it. It seemed hardly necessary for her to put into words any of her desires, for that matter. All existing arrangements in the Madden household seemed to shrink automatically and make room for her, whichever way she walked. A whole quarter of the unfinished house set itself apart for her. Partitions altered themselves; doorways moved across to opposite sides; a recess opened itself, tall and deep, for it knew not what statue﻿—simply because, it seemed, the Lady Celia willed it so.
-When the family moved into this mansion, it was with a consciousness that the only one who really belonged there was Celia. She alone could behave like one perfectly at home.
-
-===Chinese===
-
-真的塞莉娅一回来，登时叫马登太太倒抽一口冷气。那些找岔与逞威的小盘算、那些出于无知而妒忌的自我的决意，在塞莉娅一身孔雀蓝从楼上下来、裙裾旋起的第一卷里，就被扫得无影无踪。继母只会瞪着眼看。
-如今，两年过去，马登太太望着继女，仍是一双圆眼睛的不定，还掺着怒冲冲的惧怕。她依旧坐着两匹骏马的车；新房子住惯了，几乎住腻了；她在迪尔伯恩县医学会诸位有心人心目中的独尊，仍同从前一样巍峨——可不知怎么，全变了样。如今唐纳利太太惊佩她百病缠身还撑得住的那些表白里，有一丝虚浮；曼根家小姐们听着她数症状时那副同情的假笑里，几乎带着嘲弄的斜睨。连医生们，脸虽还朝着她，显然也不大上心；街上的人仿佛根本不再看她同她的车马了。最糟的是，这局面的某种含义，居然也渗进了她自己的头脑。她时不时朦朦胧胱地瞥见一眼自己——正如旁人这些年来必已看见的那样：一个愚蠢、丑陋、好吹、坏脾气的老厌物。而她看见这一眼，永远像是照在塞莉娅举起的一面镜子里。
-公开的反目，几乎没有过。塞莉娅不容许；她从头就把这一点表得太清楚，连说破都几乎用不着。其实，她的任何愿望都几乎无须出口。马登家一切既有的安排，仿佛都会自动收缩，给她让路，无论她往哪边走。未完工的大宅整整四分之一自行划归了她。隔墙自行改位；门洞自行挪到对面；一处壁龛自行敞开，又高又深，专为安放天知道什么雕像——只因，仿佛，塞莉娅娘娘这样定了。
-全家搬进这座巨宅时，人人心里都明白：真正配住在这里的只有塞莉娅。只有她能举止如鱼得水，仿佛在自己家里。
-
-===Original===
-
-It seemed entirely natural to the others that she should do just what she liked, shut them off from her portion of the house, take her meals there if she felt disposed, and keep such hours as pleased her instant whim. If she awakened them at midnight by her piano, or deferred her breakfast to the late afternoon, they felt that it must be all right, since Celia did it. She had one room furnished with only divans and huge, soft cushions, its walls covered with large copies of statuary not too strictly clothed, which she would suffer no one, not even the servants, to enter. Michael fancied sometimes, when he passed the draped entrance to this sacred chamber, that the portiere smelt of tobacco, but he would not have spoken of it, even had he been sure. Old Jeremiah, whose established habit it was to audit minutely the expenses of his household, covered over round sums to Celia’s separate banking account, upon the mere playful hint of her holding her checkbook up, without a dream of questioning her.
-That the stepmother had joy, or indeed anything but gall and wormwood, out of all this is not to be pretended. There lingered along in the recollection of the family some vague memories of her having tried to assert an authority over Celia’s comings and goings at the outset, but they grouped themselves as only parts of the general disorder of moving and settling, which a fortnight or so quite righted. Mrs. Madden still permitted herself a certain license of hostile comment when her stepdaughter was not present, and listened with gratification to what the women of her acquaintance ventured upon saying in the same spirit; but actual interference or remonstrance she never offered nowadays. The two rarely met, for that matter, and exchanged only the baldest and curtest forms of speech.
-Celia Madden interested all Octavius deeply. This she must have done in any case, if only because she was the only daughter of its richest citizen. But the bold, luxuriant quality of her beauty, the original and piquant freedom of her manners, the stories told in gossip about her lawlessness at home, her intellectual attainments, and artistic vagaries﻿—these were even more exciting. The unlikelihood of her marrying anyone﻿—at least any Octavian﻿—was felt to add a certain romantic zest to the image she made on the local perceptions.
-
-===Chinese===
-
-她爱做什么就做什么——把旁人关在她那半边屋子外，兴致来了就在那儿独自用饭，起居随一时的兴致——这在旁人看来全然自然。她若半夜里用钢琴把他们惊醒，或把早饭推到下半晌，他们都觉得这必是对的，因为是塞莉娅做的。她有一间屋子，只陈卧榻和大软垫，四壁挂着放大复制的雕像，衣饰未必严实，任何人她都不许进，仆人也不例外。迈克尔有时从这间圣室垂着门帘的门口经过，恍惚觉得门帘上有烟味，可他纵然拿准了，也不会说。老杰里迈亚向来有逐项稽核家用开支的老规矩，可只要塞莉娅把支票簿扬一扬，作个玩笑的暗示，他就整笔整笔地拨进她独立的银行户头，做梦也不问一句。
-要说继母从这一切里得了欢趣——或者除了苦胆和茵陈还有什么——那可装不得。家里人模糊记得，起初她似乎试过对塞莉娅的出入行使一点权威；可这些记忆如今都归并进搬家安顿的一般性忙乱里去了，个把星期便一切就绪。如今马登太太仍许给自己一点自由：继女不在跟前时说几句敌意的评语，也乐于听相熟的女眷们壮着胆子说同一口风的话；可实际的干涉或规劝，她如今再也不给。说实话，这样两个人难得碰面，见了面也只交换最干瘪最简慢的套语。
-塞莉娅·马登叫整个奥克塔维乌斯深感兴趣。这原是免不了的：单凭她是全城首富唯一的女儿这一条也就够了。可她那大胆、繁茂的美，她那新颖而辛辣的举止的自由，闲话里流传的她在家的任性，她的学问和艺术的奇行——这些更叫人兴奋。她不会嫁给任何人——至少不会嫁任何奥克塔维乌斯人——这一层不可能，又给她在当地知觉里的形象添了某种浪漫的刺激。
-
-===Original===
-
-There was no visible young Irishman at all approaching the social and financial standard of the Maddens; it was taken for granted that a mixed marriage was quite out of the question in this case. She seemed to have more business about the church than even the priest. She was always playing the organ, or drilling the choir, or decorating the altars with flowers, or looking over the robes of the acolytes for rents and stains, or going in or out of the pastorate. Clearly this was not the sort of girl to take a Protestant husband.
-The gossip of the town concerning her was, however, exclusively Protestant. The Irish spoke of her, even among themselves, but seldom. There was no occasion for them to pretend to like her: they did not know her, except in the most distant and formal fashion. Even the members of the choir, of both sexes, had the sense of being held away from her at haughty arm’s length. No single parishioner dreamed of calling her friend. But when they referred to her, it was always with a cautious and respectful reticence. For one thing, she was the daughter of their chief man, the man they most esteemed and loved. For another, reservations they may have had in their souls about her touched close upon a delicately sore spot. It could not escape their notice that their Protestant neighbors were watching her with vigilant curiosity, and with a certain tendency to wink when her name came into conversation along with that of Father Forbes. It had never yet got beyond a tendency﻿—the barest fluttering suggestion of a tempted eyelid﻿—but the whole Irish population of the place felt themselves to be waiting, with clenched fists but sinking hearts, for the wink itself.
-The Rev. Theron Ware had not caught even the faintest hint of these overtures to suspicion.
-When he had entered the huge, dark, cool vault of the church, he could see nothing at first but a faint light up over the gallery, far at the other end. Then, little by little, his surroundings shaped themselves out of the gloom. To his right was a rail and some broad steps rising toward a softly confused mass of little gray vertical bars and the pale twinkle of tiny spots of gilded reflection, which he made out in the dusk to be the candles and trappings of the altar. Overhead the great arches faded away from foundations of dimly discernible capitals into utter blackness.
-
-===Chinese===
-
-像马登家这样社会与钱财的标准，全城没有一个配得上的年轻爱尔兰人；人们理所当然地认定，这回异教通婚绝无可能。她在教堂里的事务，仿佛比神父还多。她不是在弹管风琴，就是在操练唱诗班，或用鲜花装饰祭坛，或检查辅祭的祭衣有无破绽污渍，或在牧馆进进出出。这显然不是会娶新教徒丈夫的那种姑娘。
-可是城里关于她的闲话，纯属新教一面。爱尔兰人谈起她，连在自己人中间，也不多。他们无须装作喜欢她：他们不认识她，至多保持着最疏远最客套的关系。连唱诗班里的男女成员，都觉出被她傲然隔在一臂之外。没有一个堂区居民敢想同她做朋友。可他们提到她，总是带着谨慎而恭敬的缄默。一来，她是他们头号人物的女儿——他们最敬最爱的人物。二来，他们灵魂里对她可能存有的保留，正触着一个微妙而疼痛的旧疮。他们的新教邻居正睁着警惕的好奇看她，而每当她的名字同福布斯神父的名字一起进到谈话里，便有某种眨眼的倾向——这逃不过他们的眼睛。这至今还只是倾向——眼皮被撩拨得最轻微的一颤——可全城的爱尔兰人都觉得自己在攢紧拳头、沉下心，等着那一眨真的落下。
-塞隆·韦尔牧师呢，连这些可疑的先声最淡的一丝也不曾听到。
-他走进教堂那巨大、幽暗、清凉的穹窟时，起初什么也看不见，只在远远另一头的楼廊上方有一点微光。随后，四周的轮廓才一点点从昏暗中显形。右手是一道栏杆和几级宽台阶，往上一团柔和而纷乱的东西——灰色的小竖条和镀金反光的小小闪烁，他在暮色里认出那是祭坛的蜡烛和饰物。头顶上，巨大的拱从依稀可辨的柱头一线，隐进彻底的黑。
-
-===Original===
-
-There was a strange medicinal odor﻿—as of cubeb cigarettes﻿—in the air.
-After a little pause, he tiptoed noiselessly up the side aisle toward the end of the church﻿—toward the light above the gallery. This radiance from a single gas-jet expanded as he advanced, and spread itself upward over a burnished row of monster metal pipes, which went towering into the darkness like giants. They were roaring at him now﻿—a sonorous, deafening, angry bellow, which made everything about him vibrate. The gallery balustrade hid the keyboard and the organist from view. There were only these jostling brazen tubes, as big round as trees and as tall, trembling with their own furious thunder. It was for all the world as if he had wandered into some vast tragical, enchanted cave, and was being drawn against his will﻿—like fascinated bird and python﻿—toward fate at the savage hands of these swollen and enraged genii.
-He stumbled in the obscure light over a kneeling-bench, making a considerable racket. On the instant the noise from the organ ceased, and he saw the black figure of a woman rise above the gallery-rail and look down.
-“Who is it?” the indubitable voice of Miss Madden demanded sharply.
-Theron had a sudden sheepish notion of turning and running. With the best grace he could summon, he called out an explanation instead.
-“Wait a minute. I’m through now. I’m coming down,” she returned. He thought there was a note of amusement in her tone.
-She came to him a moment later, accompanied by a thin, tall man, whom Theron could barely see in the dark, now that the organ-light too was gone. This man lighted a match or two to enable them to make their way out.
-When they were on the sidewalk, Celia spoke: “Walk on ahead, Michael!” she said. “I have some matters to speak of with Mr. Ware.”
-
-===Chinese===
-
-空气里有一种古怪的药味——像荜澄茄香烟。
-略停了停，他踮着脚、悄没声儿地沿侧廊往教堂那头去——往楼廊上方的那点光去。这一支煤气灯的光焰随他前进而扩大，向上铺展开去，照出一排锃亮的巨大金属音管，像巨人般耸入黑暗。它们此刻正朝他吼——洪亮、震耳、怒气冲天的咆哮，震得他周身一切都颤。楼廊的栏杆挡住了琴键和琴师。只有这一排挤挤挨挨的黄铜大管，树一样粗、树一样高，在自家狂怒的雷鸣里发抖。这光景活脱是他误入了某个巨大、悲惨、着魔的洞窟，身不由己地——像被催眠的鸟和蟒——被这些鼓胀、暴怒的巨灵一只只野蛮的手，拖向命运。
-他在昏暗里绊上一张跪凳，弄出好大一声响。管风琴的声响当即停了；他看见一个女人的黑影从楼廊栏杆上直起来，朝下望。
-「是谁？」这不容置疑的马登小姐的嗓音厉声问。
-塞隆猛生出一个怯场的念头：转身就跑。可他竭力拿出体面来，喊出了解释。
-「等一下。我这儿完了。这就下来。」她回话。他觉得她的声口里有一点被逗乐的意味。
-片刻后她来到他跟前，还带着一个瘦高个男人；管风琴的灯也熄了，塞隆在黑暗里几乎看不清他。这人划了一两根火柴，照着他们出去。
-到了人行道上，塞莉娅开口：「迈克尔，你头里走！」她说。「我有些事要同韦尔先生谈谈。」
-
-## Part I / 第一部
-===Original===
-
-
-
-===Chinese===
-
-第一部
-
-## Part II / 第二部
-===Original===
-
-
-
-===Chinese===
-
-第二部
-
-## Part III / 第三部
-===Original===
-
-
-
-===Chinese===
-
-第三部
-
-## Part IV / 第四部
-===Original===
-
-
-
-===Chinese===
-
-第四部
-
 ### V / 五
 ===Original===
 
@@ -1448,6 +1288,139 @@ He had never been inside a Catholic church before.
 塞隆踌躇着转身走开，这音乐给他的这意想不到的印象叫他半是惊惶。可蓦地，他一回身，大步跨进门廊，推开里门，听它在身后荡回时擦着皮框的窸窣声。
 他还从来没有进过天主教的教堂。
 
+### IX / 九
+===Original===
+
+Jeremiah Madden was supposed to be probably the richest man in Octavius. There was no doubt at all about his being its least pretentious citizen.
+The huge and ornate modern mansion which he had built, putting to shame every other house in the place, gave an effect of ostentation to the Maddens as a family; it seemed only to accentuate the air of humility which enveloped Jeremiah as with a garment. Everybody knew some version of the many tales afloat which, in a kindly spirit, illustrated the incongruity between him and his splendid habitation. Some had it that he slept in the shed. Others told whimsical stories of his sitting alone in the kitchen evenings, smoking his old clay pipe, and sorrowing because the second Mrs. Madden would not suffer the pigs and chickens to come in and bear him company. But no matter how comic the exaggeration, these legends were invariably amiable. It lay in no man’s mouth to speak harshly of Jeremiah Madden.
+He had been born a Connemara peasant, and he would die one. When he was ten years old he had seen some of his own family, and most of his neighbors, starve to death. He could remember looking at the stiffened figure of a woman stretched on the stones by the roadside, with the green stain of nettles on her white lips. A girl five years or so older than himself, also a Madden and distantly related, had started in despair off across the mountains to the town where it was said the poor-law officers were dealing out food. He could recall her coming back next day, wild-eyed with hunger and the fever; the officers had refused her relief because her bare legs were not wholly shrunken to the bone. “While there’s a calf on the shank, there’s no starvation,” they had explained to her. The girl died without profiting by this official apothegm. The boy found it burned ineffaceably upon his brain. Now, after a lapse of more than forty years, it seemed the thing that he remembered best about Ireland.
+He had drifted westward as an unconsidered, unresisting item in that vast flight of the famine years. Others whom he rubbed against in that melancholy exodus, and deemed of much greater promise than himself, had done badly. Somehow he did well. He learned the wheelwright’s trade, and really that seemed all there was to tell.
+
+===Chinese===
+
+杰里迈亚·马登（Jeremiah Madden）被公认大概是奥克塔维乌斯最有钱的人；至于他是全城最不摆架子的人，则毫无疑义。
+他盖起的那座宽大华丽的现代宅邸，叫本地一切别的房子都黯然失色，使马登一家在观感上俨然炫耀；可在杰里迈亚身上，它似乎只越发衬出那一身衣裳似的谦卑。流转的许多故事，人人都听过其中一两个版本，它们都好意地渲染着他同他那座华宅之间的不般配。有人说他睡在棚子里。有人讲些古怪的轶闻，说他晚间独自坐在厨房里抽他的老泥烟斗，发愁的是第二任马登太太不许猪和鸡进来给他作伴。可无论夸张得多滑稽，这些传闻无一不带着善意。说杰里迈亚·马登一句重话，谁也张不开这个口。
+他生来是康尼马拉（Connemara）的农民，到死也是。他十岁上，亲眼见自己家里的人饿死了几个，邻居大半饿死。他记得望见一个女人僵直地躺在路边石头上，白嘴唇上染着荨麻的绿渍。一个比他大五岁光景的姑娘，也姓马登，沾点远亲，绝望里翻山越岭往镇上去——听说济贫法的官员在那儿放赈。他记得她第二天回来，饿疯了眼，还烧着热：官员们拒绝给她救济，因为她两条光腿还没有瘦得只剩骨头。「小腿肚上还挂着肉，就算不上饿死。」——他们是这样向她解释的。姑娘没有从这个官样的格言里得着好处，死了。这句话却深深烙在了这男孩的脑子里。如今四十多年过去，这仿佛成了他关于爱尔兰记得最牢的一件事。
+在饥荒年月那场大流亡里，他作为一个不起眼的、随波逐流的分子，向西漂了过来。在那忧郁的大出走里同他摩肩接踵、他以为远比自己有出息的一些人，后来都不济。不知怎么，他倒发了。他学了造轮车的手艺——说来，事情仿佛也就这么多。
+
+===Original===
+
+The rest had been calm and sequent progression﻿—steady employment as a journeyman first; then marriage and a house and lot; the modest start as a master; the move to Octavius and cheap lumber; the growth of his business, always marked of late years stupendous﻿—all following naturally, easily, one thing out of another. Jeremiah encountered the idea among his fellows, now and again, that he was entitled to feel proud of all this. He smiled to himself at the thought, and then sent a sigh after the smile. What was it all but empty and transient vanity? The score of other Connemara boys he had known﻿—none very fortunate, several broken tragically in prison or the gutter, nearly all now gone the way of flesh﻿—were as good as he. He could not have it in his heart to take credit for his success; it would have been like sneering over their poor graves.
+Jeremiah Madden was now fifty-three﻿—a little man of a reddened, weatherworn skin and a meditative, almost saddened, aspect. He had blue eyes, but his scanty iron-gray hair showed raven black in its shadows. The width and prominence of his cheekbones dominated all one’s recollections of his face. The long vertical upper-lip and irregular teeth made, in repose, an unshapely mouth; its smile, though, sweetened the whole countenance. He wore a fringe of stiff, steel-colored beard, passing from ear to ear under his chin. His weekday clothes were as simple as his workaday manners, fitting his short black pipe and his steadfast devotion to his business. On Sundays he dressed with a certain rigor of respectability, all in black, and laid aside tobacco, at least to the public view. He never missed going to the early Low Mass, quite alone. His family always came later, at the ten o’clock High Mass.
+There had been, at one time or another, a good many members of this family. Two wives had borne Jeremiah Madden a total of over a dozen children. Of these there survived now only two of the first Mrs. Madden’s offspring﻿—Michael and Celia﻿—and a son of the present wife, who had been baptized Terence, but called himself Theodore. This minority of the family inhabited the great new house on Main Street. Jeremiah went every Sunday afternoon by himself to kneel in the presence of the majority, there where they lay in Saint Agnes’ consecrated ground.
+
+===Chinese===
+
+余下的，只是平静而依次的进展——先做雇工，活计稳定；接着娶妻，置下房子和地基；做师傅的小小起点；迁到奥克塔维乌斯，赶上便宜的木材；生意壮大，近几年更是壮大得惊人——一切都自然而然、轻巧顺遂，一件生出一件。同伴间时不时有人向他暗示：这一切他有资格引以为傲。他想到这里独自一笑，笑罢又叹一声。这一切算得了什么，不过空洞而倏忽的虚荣？他认得的那些康尼马拉的伙伴——运气都不算好，几个惨毁在监狱和沟渠里，如今几乎都已入了土——哪一个不同他一样好？他心里拿不出为自己成功居功的意思；那样想，就像对着他们可怜的坟墓冷笑。
+杰里迈亚·马登如今五十三岁——一个小个子，皮肤泛红、饱经风霜，神情沉思，近乎悲戚。眼睛是蓝的，稀疏的铁灰头发在暗处却透出鸦黑。颧骨的宽和高，占据了对那张脸的全部记忆。上唇长而垂直，牙齿不齐，静下来时合成一张不好看的嘴；可它一笑，整张脸都甜了。下巴底下，两耳之间，他围了一圈硬直的钢色短须。平日的衣裳同他平日的举止一样朴素，正配他那支黑色短烟斗和他对营生的专注。星期天他穿得颇有几分体面的严谨，通身黑，烟草至少当众搁下不碰。清早的低弥撒他从不缺席，总是独自一人。家里的人总晚一步，来赴十点钟的大弥撒。
+这个家，前前后后人口曾经不少。两位太太一共给杰里迈亚·马登生了十几个孩子。如今在世的，只有前马登太太所出的两个——迈克尔（Michael）同塞莉娅（Celia）——和现任太太的一个儿子：受洗名特伦斯（Terence），自己却管自己叫西奥多（Theodore）。家里的少数派住着正街的大新宅。每逢星期日下午，杰里迈亚独自步行，到多数派安卧的圣阿格尼斯（Saint Agnes）祝圣墓地，跪在他们面前。
+
+===Original===
+
+If the weather was good, he generally extended his walk through the fields to an old deserted Catholic burial-field, which had been used only in the first years after the famine invasion, and now was clean forgotten. The old wagon-maker liked to look over the primitive, neglected stones which marked the graves of these earlier exiles. Fully half of the inscriptions mentioned his County Galway﻿—there were two naming the very parish adjoining his. The latest date on any stone was of the remoter ’fifties. They had all been stricken down, here in this strange land with its bitter winters, while the memory of their own soft, humid, gentle west-coast air was fresh within them. Musing upon the clumsy sculpture, with its “R.I.P.,” or “Pray for the Soul of,” half to be guessed under the stain and moss of a generation, there would seem to him but a step from this present to that heartrending, awful past. What had happened between was a meaningless vision﻿—as impersonal as the passing of the planets overhead. He rarely had an impulse to tears in the new cemetery, where his ten children were. He never left this weed-grown, forsaken old God’s-acre dry-eyed.
+One must not construct from all this the image of a melancholy man, as his fellows met and knew him. Mr. Madden kept his griefs, racial and individual, for his own use. To the men about him in the offices and the shops he presented day after day, year after year, an imperturbable cheeriness of demeanor. He had been always fortunate in the selection of lieutenants and chief helpers. Two of these had grown now into partners, and were almost as much a part of the big enterprise as Jeremiah himself. They spoke often of their inability to remember any unjust or petulant word of his﻿—much less any unworthy deed. Once they had seen him in a great rage, all the more impressive because he said next to nothing. A thoughtless fellow told a dirty story in the presence of some apprentices; and Madden, listening to this, drove the offender implacably from his employ. It was years now since anyone who knew him had ventured upon lewd pleasantries in his hearing. Jokes of the sort which women might hear he was very fond of though he had not much humor of his own. Of books he knew nothing whatever, and he made only the most perfunctory pretence now and again of reading the newspapers.
+
+===Chinese===
+
+天气好时，他通常还穿过田野，再走远些，到一片荒废的老天主教坟场去——那片坟地只在饥荒来袭后的头几年用过，如今已被忘得干干净净。老造车匠爱去看那些没人照管的粗陋墓石，底下埋着那些更早的流亡者。碑文里足足一半提到他的戈尔韦郡（County Galway）——有两块，写的正是紧邻他家乡的那个堂区。石上最晚的日期，也在遥远的五十年代。他们都是在这苦寒的异乡倒下的，那时他们自己西海岸湿润温柔的空气，记忆犹新。默想着那些笨拙的刻工——「R.I.P.」，或「为某某之灵祈祷」——在一辈子的苔痕污渍下只能猜个大概，他会觉得，从眼前这光景到那令人心碎的可怕的往昔，中间只隔着一步。两者之间发生的一切，反倒是一场没有意义的幻景——同头顶行星的运行一样非关个人。在新墓园里，他那十个孩子长眠之处，他难得有落泪的冲动；离开这片荒草没径、被人遗弃的老基督墓地，他却从不曾干着眼睛。
+可千万别据此构想出一个愁眉苦脸的人来——那是他同伴们会面、相识的那个他。马登先生把他的悲苦，种族的也罢、个人的也罢，都留给自己受用。对办公室和工场里的人们，他日复一日、年复一年呈现着一种不动声色的爽朗。他挑选副手和主要帮手，向来运气好。其中两位如今已升为合伙人，同杰里迈亚本人一样，几乎成了这项大事业不可分的一部分。他们常说，怎么也想不起他有一句不公道或使气的话——更不必说一件不端的事了。他们只见过他大怒一回，正因为那回他几乎一言不发，愈发摂人。一个没轻没重的家伙当着几个学徒讲了个下流故事；马登听着，把那肇事者毫不容情地逐出了工号。知情的人当面再不敢讲秽语玩笑，这已是多年前的事了。女人也听得的那类笑话他很喜欢，虽然他自己谈不上有多少幽默。书他一概不知，报纸也只是隔三差五装一装样子翻一翻。
+
+===Original===
+
+The elder son Michael was very like his father﻿—diligent, unassuming, kindly, and simple﻿—a plain, tall, thin red man of nearly thirty, who toiled in paper cap and rolled-up shirtsleeves as the superintendent in the sawmill, and put on no airs whatever as the son of the master. If there was surprise felt at his not being taken into the firm as a partner, he gave no hint of sharing it. He attended to his religious duties with great zeal, and was President of the Sodality as a matter of course. This was regarded as his blind side; and young employees who cultivated it, and made broad their phylacteries under his notice, certainly had an added chance of getting on well in the works. To some few whom he knew specially well, Michael would confess that if he had had the brains for it, he should have wished to be a priest. He displayed no inclination to marry.
+The other son, Terence, was some eight years younger, and seemed the product of a wholly different race. The contrast between Michael’s sandy skin and long gaunt visage and this dark boy’s handsome, rounded face, with its prettily curling black hair, large, heavily fringed brown eyes, and delicately modelled features, was not more obvious than their temperamental separation. This second lad had been away for years at school﻿—indeed, at a good many schools, for no one seemed to manage to keep him long. He had been with the Jesuits at Georgetown, with the Christian Brothers at Manhattan; the sectarian Mt. St. Mary’s and the severely secular Annapolis had both been tried, and proved misfits. The young man was home again now, and save that his name had become Theodore, he appeared in no wise changed from the beautiful, wilful, bold, and showy boy who had gone away in his teens. He was still rather small for his years, but so gracefully moulded in form, and so perfectly tailored, that the fact seemed rather an advantage than otherwise. He never dreamed of going near the wagon-works, but he did go a good deal﻿—in fact, most of the time﻿—to the Nedahma Club. His mother spoke often to her friends about her fears for his health. He never spoke to his friends about his mother at all.
+The second Mrs. Madden did not, indeed, appeal strongly to the family pride. She had been a Miss Foley, a dressmaker, and an old maid.
+
+===Chinese===
+
+长子迈克尔极像他父亲——勤勉，谦和，厚道，简单——一个快三十的瘦高红皮肤汉子，戴纸帽、挽着袖子在锯木厂当监工，做东家的儿子却半点不摆谱。倘若有人纳罕他没被吸收入伙做合伙人，他自己没有露过一丝同感。他尽宗教本分极为热心，理所当然地做着圣体会的会长。这被看作他的软肋；年轻雇工们有意经营它，在他的注意下把经匣做得大大的，在厂里得到的好处确实多一分。对个别交情深的，迈克尔会承认：倘若自己有那个脑子，他本想做一名神父。他没有显出一点成家的意思。
+另一个儿子特伦斯小八岁上下，仿佛是另一个人种的产品。迈克尔沙色的皮肤、瘦长清癯的脸，同这个黑发少年的俊秀圆脸——漂亮的黑色鬈发，大而浓睫的棕色眼睛，精致的五官——之间的对照，还比不上两人脾性的悬殊。这第二个孩子离家上学上了多年——说实在的，上了好些所学校，因为没有一家似乎留得住他长久。他在乔治敦随耶稣会读过，在曼哈顿随基督徒兄弟会读过；教门色彩浓的圣玛丽山和一丝不苟世俗的安纳波利斯都试过，都证明不合身。如今这年轻人又回了家；除了名字变成了西奥多，他同当年十几岁离家时那个漂亮、任性、大胆、爱出风头的男孩相比，仿佛没有半点改变。就年纪说他仍嫌矮小，可身量塑得那样秀挺，衣裳裁得那样熨帖，这短处倒似乎成了长处。他做梦也不走近造车工场；倒确确实常去——其实是常驻——内达马俱乐部。他母亲常对朋友们念叨他的健康。他对朋友们从来不提他母亲。
+第二位马登太太，实在说，撑不起这个家的门第。她原是弗利小姐（Miss Foley），做女装的，一个老姑娘。
+
+===Original===
+
+Jeremiah had married her after a brief widowerhood, principally because she was the sister of his parish priest, and had a considerable reputation for piety. It was at a time when the expansion of his business was promising certain wealth, and suggesting the removal to Octavius. He was conscious of a notion that his obligations to social respectability were increasing; it was certain that the embarrassments of a motherless family were. Miss Foley had shown a good deal of attention to his little children. She was not ill-looking; she bore herself with modesty; she was the priest’s sister﻿—the niece once removed of a vicar-general. And so it came about.
+Although those most concerned did not say so, everybody could see from the outset the pity of its ever having come about at all. The pious and stiffly respectable priest’s sister had been harmless enough as a spinster. It made the heart ache to contemplate her as a wife. Incredibly narrow-minded, ignorant, suspicious, vain, and sour-tempered, she must have driven a less equable and well-rooted man than Jeremiah Madden to drink or flight. He may have had his temptations, but they made no mark on the even record of his life. He only worked the harder, concentrating upon his business those extra hours which another sort of home-life would have claimed instead. The end of twenty years found him a rich man, but still toiling pertinaciously day by day, as if he had his wage to earn. In the great house which had been built to please, or rather placate, his wife, he kept to himself as much as possible. The popular story of his smoking alone in the kitchen was more or less true; only Michael as a rule sat with him, too weak-lunged for tobacco himself, but reading stray scraps from the papers to the lonely old man, and talking with him about the works, the while Jeremiah meditatively sucked his clay pipe. One or two evenings in the week the twain spent up in Celia’s part of the house, listening with the awe of simple, honest mechanics to the music she played for them.
+Celia was to them something indefinably less, indescribably more, than a daughter and sister. They could not think there had ever been anything like her before in the world; the notion of criticising any deed or word of hers would have appeared to them monstrous and unnatural.
+
+===Chinese===
+
+杰里迈亚鳏居不久便娶了她，主要因为她是本堂神父的妹妹，又素有虔敬之名。那正是他生意扩张、眼看要发大财、酛酿迁居奥克塔维乌斯的时候。他自觉对社会体面的义务在加重；缺娘的孩子们的家累在加重，则是一定的。弗利小姐对他的小孩们表现过许多关切。她不难看；举止端谨；她是神父的妹妹——还是一位副主教的隔房侄女。于是事情就成了。
+虽然当事的人们没有说破，人人从头就看得出：这事根本不该成，可惜了。这位虔敬而古板的神父之妹做姑娘时倒也无害；把她想成一个妻子，就叫人心酸。心地狭隘得出奇，无知，多疑，虚荣，脾气又酸，换了任何一个不如杰里迈亚·马登沉稳有根的人，早叫她逼得酗酒或出走了。他未必没有受过试探，但他一生平顺的记录上不留一点痕迹。他只是愈加勤勉，把另一种家庭生活本会占去的额外钟点，统统灌注到生意上。二十年下来，他成了富人，却仍旧一天一天坚韧地劳作，仿佛工钱还待挣。在那座为讨太太欢心——不如说为安抚太太——盖起的大宅里，他尽量守着自己。他独自在厨房抽烟那个流行的传说，大体属实；只是照例还有迈克尔坐着陪他——自己肺弱抽不得烟，就读报上的零星片段给寂寞的老人听，同他谈厂里的事，杰里迈亚则沉思地咂着他的泥烟斗。每星期总有一两个晚上，爷儿俩在塞莉娅那半边屋里度过，以老实手艺人那种敬畏，听她为他们弹奏的音乐。
+塞莉娅于他们，比女儿和妹妹说不清地少了些什么，又道不明地多了些什么。他们想不出世上曾有过她这样的人；批评她一言一行的念头，在他们看来简直是怪诞和逆天。
+
+===Original===
+
+She seemed to have come up to this radiant and wise and marvellously talented womanhood of hers, to their minds, quite spontaneously. There had been a little Celia﻿—a redheaded, sulky, mutinous slip of a girl, always at war with her stepmother, and affording no special comfort or hope to the rest of the family. Then there was a long gap, during which the father, four times a year, handed Michael a letter he had received from the superioress of a distant convent, referring with cold formality to the studies and discipline by which Miss Madden might profit more if she had been better brought up, and enclosing a large bill. Then all at once they beheld a big Celia, whom they spoke of as being home again, but who really seemed never to have been there before﻿—a tall, handsome, confident young woman, swift of tongue and apprehension, appearing to know everything there was to be known by the most learned, able to paint pictures, carve wood, speak in diverse languages, and make music for the gods, yet with it all a very proud lady, one might say a queen.
+The miracle of such a Celia as this impressed itself even upon the stepmother. Mrs. Madden had looked forward with a certain grim tightening of her combative jaws to the homecoming of the “redhead.” She felt herself much more the fine lady now than she had been when the girl went away. She had her carriage now, and the magnificent new house was nearly finished, and she had a greater number of ailments, and spent far more money on doctor’s bills, than any other lady in the whole section. The flush of pride in her greatest achievement up to date﻿—having the most celebrated of New York physicians brought up to Octavius by special train﻿—still prickled in her blood. It was in all the papers, and the admiration of the flatterers and “soft-sawdherers”﻿—wives of Irish merchants and smaller professional men who formed her social circle﻿—was raising visions in her poor head of going next year with Theodore to Saratoga, and fastening the attention of the whole fashionable republic upon the variety and resources of her invalidism. Mrs. Madden’s fancy did not run to the length of seeing her stepdaughter also at Saratoga; it pictured her still as the sullen and hated “redhead,” moping defiantly in corners, or courting by her insolence the punishments which leaped against their leash in the stepmother’s mind to get at her.
+
+===Chinese===
+
+在他们心里，她仿佛是全然自发地升到这一步——这样光彩、这样智慧、这样天赋异禀的女性。从前有过一个小塞莉娅——红头发、乖戾、倔强的一条小丫头，永远在同继母交战，也给家里别人带不来多少安慰或指望。随后是一长段空白：其间做父亲的每季度一次，把一封远处修院院长来信交给迈克尔——信冷冷地按格式提到马登小姐的课业与管教，说她倘使教养更好些本可获益更多，随信附一张大账单。随后，忽然间，他们看见了一个大塞莉娅——他们说她「回家了」，其实她仿佛从来没有在家过——一个高挑、俊美、自信的少妇，口齿和悟性一样敏捷，最渊博的人该懂的她仿佛都懂，会画画，会木雕，会说好几种语言，能为神明奏乐；而与此同时，又是一位十分骄傲的贵女，不妨说，一位女王。
+这样一个塞莉娅的奇迹，连继母也被镇住了。马登太太原本咬紧了她那好斗的牙关，专等「红毛」回家。如今她自觉比姑娘离家那时阔气多了：有了自家的马车；富丽的新宅快落成了；论毛病之多、医生账单之巨，全地段没有一位太太比得上她。她至今最得意的一桩功业——专列火车把纽约最有名的名医接来奥克塔维乌斯——那一阵得意还刺刺地留在血里。各报都登了；奉承者和「软奉承」们——爱尔兰商人家的太太和较小的自由职业者眷属，她们构成她的社交圈——的艳羡，正在她可怜的脑袋里升起明年的幻景：携西奥多去萨拉托加，让整个时髦的共和国都来瞩目她病况的花样与家底。马登太太的幻想还伸展不到把继女也放进萨拉托加；她脑海里那还是那个愠怒可恨的「红毛」，赌气闷坐角落里，或者用她的无礼去招惹惩罚——那些惩罚在继母心里挣着链子，随时要扑到她身上去。
+
+===Original===
+
+The real Celia, when she came, fairly took Mrs. Madden’s breath away. The peevish little plans for annoyance and tyranny, the resolutions born of ignorant and jealous egotism, found themselves swept out of sight by the very first swirl of Celia’s dress-train, when she came down from her room robed in peacock blue. The stepmother could only stare.
+Now, after two years of it, Mrs. Madden still viewed her stepdaughter with round-eyed uncertainty, not unmixed with wrathful fear. She still drove about behind two magnificent horses; the new house had become almost tiresome by familiarity; her preeminence in the interested minds of the Dearborn County Medical Society was as towering as ever, but somehow it was all different. There was a note of unreality nowadays in Mrs. Donnelly’s professions of wonder at her bearing up under her multiplied maladies; there was almost a leer of mockery in the sympathetic smirk with which the Misses Mangan listened to her symptoms. Even the doctors, though they kept their faces turned toward her, obviously did not pay much attention; the people in the street seemed no longer to look at her and her equipage at all. Worst of all, something of the meaning of this managed to penetrate her own mind. She caught now and again a dim glimpse of herself as others must have been seeing her for years﻿—as a stupid, ugly, boastful, and bad-tempered old nuisance. And it was always as if she saw this in a mirror held up by Celia.
+Of open discord there had been next to none. Celia would not permit it, and showed this so clearly from the start that there was scarcely need for her saying it. It seemed hardly necessary for her to put into words any of her desires, for that matter. All existing arrangements in the Madden household seemed to shrink automatically and make room for her, whichever way she walked. A whole quarter of the unfinished house set itself apart for her. Partitions altered themselves; doorways moved across to opposite sides; a recess opened itself, tall and deep, for it knew not what statue﻿—simply because, it seemed, the Lady Celia willed it so.
+When the family moved into this mansion, it was with a consciousness that the only one who really belonged there was Celia. She alone could behave like one perfectly at home.
+
+===Chinese===
+
+真的塞莉娅一回来，登时叫马登太太倒抽一口冷气。那些找岔与逞威的小盘算、那些出于无知而妒忌的自我的决意，在塞莉娅一身孔雀蓝从楼上下来、裙裾旋起的第一卷里，就被扫得无影无踪。继母只会瞪着眼看。
+如今，两年过去，马登太太望着继女，仍是一双圆眼睛的不定，还掺着怒冲冲的惧怕。她依旧坐着两匹骏马的车；新房子住惯了，几乎住腻了；她在迪尔伯恩县医学会诸位有心人心目中的独尊，仍同从前一样巍峨——可不知怎么，全变了样。如今唐纳利太太惊佩她百病缠身还撑得住的那些表白里，有一丝虚浮；曼根家小姐们听着她数症状时那副同情的假笑里，几乎带着嘲弄的斜睨。连医生们，脸虽还朝着她，显然也不大上心；街上的人仿佛根本不再看她同她的车马了。最糟的是，这局面的某种含义，居然也渗进了她自己的头脑。她时不时朦朦胧胱地瞥见一眼自己——正如旁人这些年来必已看见的那样：一个愚蠢、丑陋、好吹、坏脾气的老厌物。而她看见这一眼，永远像是照在塞莉娅举起的一面镜子里。
+公开的反目，几乎没有过。塞莉娅不容许；她从头就把这一点表得太清楚，连说破都几乎用不着。其实，她的任何愿望都几乎无须出口。马登家一切既有的安排，仿佛都会自动收缩，给她让路，无论她往哪边走。未完工的大宅整整四分之一自行划归了她。隔墙自行改位；门洞自行挪到对面；一处壁龛自行敞开，又高又深，专为安放天知道什么雕像——只因，仿佛，塞莉娅娘娘这样定了。
+全家搬进这座巨宅时，人人心里都明白：真正配住在这里的只有塞莉娅。只有她能举止如鱼得水，仿佛在自己家里。
+
+===Original===
+
+It seemed entirely natural to the others that she should do just what she liked, shut them off from her portion of the house, take her meals there if she felt disposed, and keep such hours as pleased her instant whim. If she awakened them at midnight by her piano, or deferred her breakfast to the late afternoon, they felt that it must be all right, since Celia did it. She had one room furnished with only divans and huge, soft cushions, its walls covered with large copies of statuary not too strictly clothed, which she would suffer no one, not even the servants, to enter. Michael fancied sometimes, when he passed the draped entrance to this sacred chamber, that the portiere smelt of tobacco, but he would not have spoken of it, even had he been sure. Old Jeremiah, whose established habit it was to audit minutely the expenses of his household, covered over round sums to Celia’s separate banking account, upon the mere playful hint of her holding her checkbook up, without a dream of questioning her.
+That the stepmother had joy, or indeed anything but gall and wormwood, out of all this is not to be pretended. There lingered along in the recollection of the family some vague memories of her having tried to assert an authority over Celia’s comings and goings at the outset, but they grouped themselves as only parts of the general disorder of moving and settling, which a fortnight or so quite righted. Mrs. Madden still permitted herself a certain license of hostile comment when her stepdaughter was not present, and listened with gratification to what the women of her acquaintance ventured upon saying in the same spirit; but actual interference or remonstrance she never offered nowadays. The two rarely met, for that matter, and exchanged only the baldest and curtest forms of speech.
+Celia Madden interested all Octavius deeply. This she must have done in any case, if only because she was the only daughter of its richest citizen. But the bold, luxuriant quality of her beauty, the original and piquant freedom of her manners, the stories told in gossip about her lawlessness at home, her intellectual attainments, and artistic vagaries﻿—these were even more exciting. The unlikelihood of her marrying anyone﻿—at least any Octavian﻿—was felt to add a certain romantic zest to the image she made on the local perceptions.
+
+===Chinese===
+
+她爱做什么就做什么——把旁人关在她那半边屋子外，兴致来了就在那儿独自用饭，起居随一时的兴致——这在旁人看来全然自然。她若半夜里用钢琴把他们惊醒，或把早饭推到下半晌，他们都觉得这必是对的，因为是塞莉娅做的。她有一间屋子，只陈卧榻和大软垫，四壁挂着放大复制的雕像，衣饰未必严实，任何人她都不许进，仆人也不例外。迈克尔有时从这间圣室垂着门帘的门口经过，恍惚觉得门帘上有烟味，可他纵然拿准了，也不会说。老杰里迈亚向来有逐项稽核家用开支的老规矩，可只要塞莉娅把支票簿扬一扬，作个玩笑的暗示，他就整笔整笔地拨进她独立的银行户头，做梦也不问一句。
+要说继母从这一切里得了欢趣——或者除了苦胆和茵陈还有什么——那可装不得。家里人模糊记得，起初她似乎试过对塞莉娅的出入行使一点权威；可这些记忆如今都归并进搬家安顿的一般性忙乱里去了，个把星期便一切就绪。如今马登太太仍许给自己一点自由：继女不在跟前时说几句敌意的评语，也乐于听相熟的女眷们壮着胆子说同一口风的话；可实际的干涉或规劝，她如今再也不给。说实话，这样两个人难得碰面，见了面也只交换最干瘪最简慢的套语。
+塞莉娅·马登叫整个奥克塔维乌斯深感兴趣。这原是免不了的：单凭她是全城首富唯一的女儿这一条也就够了。可她那大胆、繁茂的美，她那新颖而辛辣的举止的自由，闲话里流传的她在家的任性，她的学问和艺术的奇行——这些更叫人兴奋。她不会嫁给任何人——至少不会嫁任何奥克塔维乌斯人——这一层不可能，又给她在当地知觉里的形象添了某种浪漫的刺激。
+
+===Original===
+
+There was no visible young Irishman at all approaching the social and financial standard of the Maddens; it was taken for granted that a mixed marriage was quite out of the question in this case. She seemed to have more business about the church than even the priest. She was always playing the organ, or drilling the choir, or decorating the altars with flowers, or looking over the robes of the acolytes for rents and stains, or going in or out of the pastorate. Clearly this was not the sort of girl to take a Protestant husband.
+The gossip of the town concerning her was, however, exclusively Protestant. The Irish spoke of her, even among themselves, but seldom. There was no occasion for them to pretend to like her: they did not know her, except in the most distant and formal fashion. Even the members of the choir, of both sexes, had the sense of being held away from her at haughty arm’s length. No single parishioner dreamed of calling her friend. But when they referred to her, it was always with a cautious and respectful reticence. For one thing, she was the daughter of their chief man, the man they most esteemed and loved. For another, reservations they may have had in their souls about her touched close upon a delicately sore spot. It could not escape their notice that their Protestant neighbors were watching her with vigilant curiosity, and with a certain tendency to wink when her name came into conversation along with that of Father Forbes. It had never yet got beyond a tendency﻿—the barest fluttering suggestion of a tempted eyelid﻿—but the whole Irish population of the place felt themselves to be waiting, with clenched fists but sinking hearts, for the wink itself.
+The Rev. Theron Ware had not caught even the faintest hint of these overtures to suspicion.
+When he had entered the huge, dark, cool vault of the church, he could see nothing at first but a faint light up over the gallery, far at the other end. Then, little by little, his surroundings shaped themselves out of the gloom. To his right was a rail and some broad steps rising toward a softly confused mass of little gray vertical bars and the pale twinkle of tiny spots of gilded reflection, which he made out in the dusk to be the candles and trappings of the altar. Overhead the great arches faded away from foundations of dimly discernible capitals into utter blackness.
+
+===Chinese===
+
+像马登家这样社会与钱财的标准，全城没有一个配得上的年轻爱尔兰人；人们理所当然地认定，这回异教通婚绝无可能。她在教堂里的事务，仿佛比神父还多。她不是在弹管风琴，就是在操练唱诗班，或用鲜花装饰祭坛，或检查辅祭的祭衣有无破绽污渍，或在牧馆进进出出。这显然不是会娶新教徒丈夫的那种姑娘。
+可是城里关于她的闲话，纯属新教一面。爱尔兰人谈起她，连在自己人中间，也不多。他们无须装作喜欢她：他们不认识她，至多保持着最疏远最客套的关系。连唱诗班里的男女成员，都觉出被她傲然隔在一臂之外。没有一个堂区居民敢想同她做朋友。可他们提到她，总是带着谨慎而恭敬的缄默。一来，她是他们头号人物的女儿——他们最敬最爱的人物。二来，他们灵魂里对她可能存有的保留，正触着一个微妙而疼痛的旧疮。他们的新教邻居正睁着警惕的好奇看她，而每当她的名字同福布斯神父的名字一起进到谈话里，便有某种眨眼的倾向——这逃不过他们的眼睛。这至今还只是倾向——眼皮被撩拨得最轻微的一颤——可全城的爱尔兰人都觉得自己在攢紧拳头、沉下心，等着那一眨真的落下。
+塞隆·韦尔牧师呢，连这些可疑的先声最淡的一丝也不曾听到。
+他走进教堂那巨大、幽暗、清凉的穹窟时，起初什么也看不见，只在远远另一头的楼廊上方有一点微光。随后，四周的轮廓才一点点从昏暗中显形。右手是一道栏杆和几级宽台阶，往上一团柔和而纷乱的东西——灰色的小竖条和镀金反光的小小闪烁，他在暮色里认出那是祭坛的蜡烛和饰物。头顶上，巨大的拱从依稀可辨的柱头一线，隐进彻底的黑。
+
+===Original===
+
+There was a strange medicinal odor﻿—as of cubeb cigarettes﻿—in the air.
+After a little pause, he tiptoed noiselessly up the side aisle toward the end of the church﻿—toward the light above the gallery. This radiance from a single gas-jet expanded as he advanced, and spread itself upward over a burnished row of monster metal pipes, which went towering into the darkness like giants. They were roaring at him now﻿—a sonorous, deafening, angry bellow, which made everything about him vibrate. The gallery balustrade hid the keyboard and the organist from view. There were only these jostling brazen tubes, as big round as trees and as tall, trembling with their own furious thunder. It was for all the world as if he had wandered into some vast tragical, enchanted cave, and was being drawn against his will﻿—like fascinated bird and python﻿—toward fate at the savage hands of these swollen and enraged genii.
+He stumbled in the obscure light over a kneeling-bench, making a considerable racket. On the instant the noise from the organ ceased, and he saw the black figure of a woman rise above the gallery-rail and look down.
+“Who is it?” the indubitable voice of Miss Madden demanded sharply.
+Theron had a sudden sheepish notion of turning and running. With the best grace he could summon, he called out an explanation instead.
+“Wait a minute. I’m through now. I’m coming down,” she returned. He thought there was a note of amusement in her tone.
+She came to him a moment later, accompanied by a thin, tall man, whom Theron could barely see in the dark, now that the organ-light too was gone. This man lighted a match or two to enable them to make their way out.
+When they were on the sidewalk, Celia spoke: “Walk on ahead, Michael!” she said. “I have some matters to speak of with Mr. Ware.”
+
+===Chinese===
+
+空气里有一种古怪的药味——像荜澄茄香烟。
+略停了停，他踮着脚、悄没声儿地沿侧廊往教堂那头去——往楼廊上方的那点光去。这一支煤气灯的光焰随他前进而扩大，向上铺展开去，照出一排锃亮的巨大金属音管，像巨人般耸入黑暗。它们此刻正朝他吼——洪亮、震耳、怒气冲天的咆哮，震得他周身一切都颤。楼廊的栏杆挡住了琴键和琴师。只有这一排挤挤挨挨的黄铜大管，树一样粗、树一样高，在自家狂怒的雷鸣里发抖。这光景活脱是他误入了某个巨大、悲惨、着魔的洞窟，身不由己地——像被催眠的鸟和蟒——被这些鼓胀、暴怒的巨灵一只只野蛮的手，拖向命运。
+他在昏暗里绊上一张跪凳，弄出好大一声响。管风琴的声响当即停了；他看见一个女人的黑影从楼廊栏杆上直起来，朝下望。
+「是谁？」这不容置疑的马登小姐的嗓音厉声问。
+塞隆猛生出一个怯场的念头：转身就跑。可他竭力拿出体面来，喊出了解释。
+「等一下。我这儿完了。这就下来。」她回话。他觉得她的声口里有一点被逗乐的意味。
+片刻后她来到他跟前，还带着一个瘦高个男人；管风琴的灯也熄了，塞隆在黑暗里几乎看不清他。这人划了一两根火柴，照着他们出去。
+到了人行道上，塞莉娅开口：「迈克尔，你头里走！」她说。「我有些事要同韦尔先生谈谈。」
+
 ### X / 十
 ===Original===
 
@@ -1648,6 +1621,15 @@ The music went on for a long time﻿—rising now to strident heights, now sinki
 「兴许是某个受苦的灵魂，」塞隆温和地说，「在向不眠的诅咒讨一点解脱呢。」
 妻子笑了，几乎是轻蔑。「受苦的灵魂，见鬼去吧！」这是她仅有的一句评语。
 琴声继续了很久——时而拔到刺耳的高处，时而沉成极轻的叮咚絮语，又时时被全然的静默截断。它一点也没妨碍艾丽斯当场酣然入睡；塞隆却醒着——他觉着自己醒了几个钟头——安静地听，任凭心思随意游过睡眠前厅里那些可爱的房间；那里的幻影，比梦境本身所有的还要不真实。
+
+## Part II / 第二部
+===Original===
+
+
+
+===Chinese===
+
+第二部
 
 ### XI / 十一
 ===Original===
@@ -2309,237 +2291,6 @@ It was Sister Soulsby’s sharp and penetrating tones which came to him. Theron 
 「菠菜下锅之前，你务必把每一滴水漓干净，记着，不然——」
 传到他耳朵里的是索尔斯比姐妹尖锐钻人的腔调。塞隆重新关上门，又把自己交给思绪的旋涡。
 
-### XIX / 十九
-===Original===
-
-Theron Ware looked about him with frankly undisguised astonishment.
-The room in which he found himself was so dark at first that it yielded little to the eye, and that little seemed altogether beyond his comprehension. His gaze helplessly followed Celia and her candle about as she busied herself in the work of illumination. When she had finished, and pinched out the taper, there were seven lights in the apartment﻿—lights beaming softly through half-opaque alternating rectangles of blue and yellow glass. They must be set in some sort of lanterns around against the wall, he thought, but the shape of these he could hardly make out.
-Gradually his sight adapted itself to this subdued light, and he began to see other things. These queer lamps were placed, apparently, so as to shed a special radiance upon some statues which stood in the corners of the chamber, and upon some pictures which were embedded in the walls. Theron noted that the statues, the marble of which lost its aggressive whiteness under the tinted lights, were mostly of naked men and women; the pictures, four or five in number, were all variations of a single theme﻿—the Virgin Mary and the Child.
-A less untutored vision than his would have caught more swiftly the scheme of color and line in which these works of art bore their share. The walls of the room were in part of flat upright wooden columns, terminating high above in simple capitals, and they were all painted in pale amber and straw and primrose hues, irregularly wavering here and there toward suggestions of white. Between these pilasters were broader panels of stamped leather, in gently varying shades of peacock blue. These contrasted colors vaguely interwove and mingled in what he could see of the shadowed ceiling far above. They were repeated in the draperies and huge cushions and pillows of the low, wide divan which ran about three sides of the room. Even the floor, where it revealed itself among the scattered rugs, was laid in a mosaic pattern of matched woods, which, like the rugs, gave back these same shifting blues and uncertain yellows.
-The fourth side of the apartment was broken in outline at one end by the door through which they had entered, and at the other by a broad, square opening, hung with looped-back curtains of a thin silken stuff.
-
-===Chinese===
-
-塞隆·韦尔环顾四周，惊愕得全不加掩饰。
-他置身其间的这间屋子，起初那样暗，眼睛几乎得不着什么；得着的那一点，又全然出于他的理解力之外。他的目光无可奈何地跟着塞莉娅和她的蜡烛走，看她忙着点灯的活计。点完了，掐灭了纸媒，屋里共有七盏灯——灯光透过蓝黄相间的半透明长方格，柔和地照映。它们想必装在某种壁灯笼里，靠墙一圈，他想；可灯笼的形状他辨不大清。
-渐渐他的眼睛适应了这幽光，开始看见别的东西。这些古怪的灯，摆的位置显然是要把一片特异的光辉，洒在立在屋角的几座雕像上，洒在嵌在墙里的几幅画上。塞隆注意到，那些雕像——大理石在染色灯光下失掉了咄咄逼人的白——多半是裸体的男人和女人；那几幅画，四五幅，全是同一个题目的变奏——圣母马利亚和圣婴。
-比他更有教养的眼睛，本可以更快地捉住这些艺术品共同分担的那套色彩与线条的布局。屋子的墙，一部分是扁平的立柱，高处在简单的柱头上收束，一律漆成淡琥珀、麦秆和樱草的色调，这里那里不规则地波动着，渐近于白。柱与柱之间是更宽的压花皮革壁板，孔雀蓝的调子轻柔变幻。这两种对比的颜色，在高处阴影里他望得见的那部分天花板上，隐约交织融会。它们又再现于矮而宽的长榻的帷幔和巨大的坐垫靠枕里——那长榻沿屋子三面环设。连地板，在散铺的小毯之间露出的地方，也嵌木拼花，同小毯一样，回报着同样变幻的蓝和游移的黄。
-房间的第四面，一头被他们进来的那道门截断轮廓，另一头是一个宽方的开口，挂着挽起的薄绸帷幕。
-
-===Original===
-
-Between the two apertures rose against the wall what Theron took at first glance to be an altar. There were pyramidal rows of tall candles here on either side, each masked with a little silken hood; below, in the centre, a shelf-like projection supported what seemed a massive, carved casket, and in the beautiful intricacies of this, and the receding canopy of delicate ornamentation which depended above it, the dominant color was white, deepening away in its shadows, by tenderly minute gradations, to the tints which ruled the rest of the room.
-Celia lighted some of the high, thick tapers in these candelabra, and opened the top of the casket. Theron saw with surprise that she had uncovered the keyboard of a piano. He viewed with much greater amazement her next proceeding﻿—which was to put a cigarette between her lips, and, bending over one of the candles with it for an instant, turn to him with a filmy, opalescent veil of smoke above her head.
-“Make yourself comfortable anywhere,” she said, with a gesture which comprehended all the divans and pillows in the place. “Will you smoke?”
-“I have never tried since I was a little boy,” said Theron, “but I think I could. If you don’t mind, I should like to see.”
-Lounging at his ease on the oriental couch, Theron experimented cautiously upon the unaccustomed tobacco, and looked at Celia with what he felt to be the confident quiet of a man of the world. She had thrown aside her hat, and in doing so had half released some of the heavy strands of hair coiled at the back of her head. His glance instinctively rested upon this wonderful hair of hers. There was no mistaking the sudden fascination its disorder had for his eye.
-She stood before him with the cigarette poised daintily between thumb and finger of a shapely hand, and smiled comprehendingly down on her guest.
-“I suffered the horrors of the damned with this hair of mine when I was a child,” she said. “I daresay all children have a taste for persecuting redheads; but it’s a specialty with Irish children. They get hold somehow of an ancient national superstition, or legend, that red hair was brought into Ireland by the Danes. It’s been a term of reproach with us since Brian Boru’s time to call a child a Dane.
-
-===Chinese===
-
-两个开口之间，靠墙立着一件东西，塞隆一眼看去，当是一座祭坛。两侧各立着金字塔形的高烛，每支都罩着一个小小的绸帽；下方正中，一个架状凸出部承着一件貌似沉重的雕花箱子；在它精美的繁复里，在悬垂其上的精致装饰的退入式华盖上，主宰的色调是白，在阴影里经由温柔的毫厘渐变，深深隐入统辖全屋其余部分的色调。
-塞莉娅点亮这些烛台上几支高高的粗蜡烛，掀开箱盖。塞隆惊讶地看见，她揭开的是一架钢琴的键盘。她随后的举动，更叫他大为惊异——她把一支香烟衔上唇间，就着一支蜡烛俯身点了一瞬，随即向他转过身来，头顶上罩着一层薄纱似的、乳光虹彩的烟。
-“随便哪儿坐，怎么舒服怎么来。”她说，一个手势把满屋的长榻靠枕统统圈了进去。“抽烟么？”
-“小时候试过，后来再没有，”塞隆说，“不过我想我行。你不介意的话，我倒想见识见识。”
-塞隆在东方式长榻上惬意地半躺着，小心翼翼地试着这不惯的烟，用他自认的、老于世故者的从容静定望着塞莉娅。她已甩掉帽子，顺势半放开了脑后盘着的那几绺厚重的头发。他的目光不由自主地落在她这头奇发上。它那凌乱之态骤然施于他眼中的魅力，无可误会。
-她立在他面前，一支烟纤巧地拈在一只秀气的手的拇指与食指之间，含着会心的笑，俯看她的客人。
-“小时候，这头发叫我吃了被诅咒者才受的那份罪，”她说，“想必天下的孩子都爱迫害红头发；可这在爱尔兰孩子是一门专科。他们不知怎么抓着了一则古老的国家迷信，或者传说，说红头发是丹麦人带进爱尔兰的。从布赖恩·博鲁那时候起，骂一个孩子‘丹麦佬’，在我们那里就是一句现成的辱骂。
-
-===Original===
-
-I used to be pursued and baited with it every day of my life, until the one dream of my ambition was to get old enough to be a Sister of Charity, so that I might hide my hair under one of their big beastly white linen caps. I’ve got rather away from that ideal since, I’m afraid,” she added, with a droll downward curl of her lip.
-“Your hair is very beautiful,” said Theron, in the calm tone of a connoisseur.
-“I like it myself,” Celia admitted, and blew a little smoke-ring toward him. “I’ve made this whole room to match it. The colors, I mean,” she explained, in deference to his uplifted brows. “Between us, we make up what Whistler would call a symphony. That reminds me﻿—I was going to play for you. Let me finish the cigarette first.”
-Theron felt grateful for her reticence about the fact that he had laid his own aside. “I have never seen a room at all like this,” he remarked. “You are right; it does fit you perfectly.”
-She nodded her sense of his appreciation. “It is what I like,” she said. “It expresses *me*. I will not have anything about me﻿—or anybody either﻿—that I don’t like. I suppose if an old Greek could see it, it would make him sick, but it represents what *I* mean by being a Greek. It is as near as an Irishman can get to it.”
-“I remember your puzzling me by saying that you were a Greek.”
-Celia laughed, and tossed the cigarette-end away. “I’d puzzle you more, I’m afraid, if I tried to explain to you what I really meant by it. I divide people up into two classes, you know﻿—Greeks and Jews. Once you get hold of that principle, all other divisions and classifications, such as by race or language or nationality, seem pure foolishness. It is the only true division there is. It is just as true among negroes or wild Indians who never heard of Greece or Jerusalem, as it is among white folks. That is the beauty of it. It works everywhere, always.”
-“Try it on me,” urged Theron, with a twinkling eye. “Which am I?”
-“Both,” said the girl, with a merry nod of the head. “But now I’ll play. I told you you were to hear Chopin. I prescribe him for you. He is the Greekiest of the Greeks. *There* was a nation where all the people were artists, where everybody was an intellectual aristocrat, where the Philistine was as unknown, as extinct, as the dodo. Chopin might have written his music for them.”
-
-===Chinese===
-
-“我从前天天被人追着咬着拿这个取笑，一生里唯一的雄心梦，就是快快长到能当慈善会修女，好把这头发藏进他们那顶又大又可憎的白布帽底下。后来我算是离那个理想相当远了，恐怕。”她添一句，嘴唇朝下滑稽地一弯。
-“你的头发美极了。”塞隆说，用鉴赏家的平静口吻。
-“我自己也喜欢，”塞莉娅承认，朝他吹了个小烟圈。“这整间屋子就是照着它布置的。颜色，我是说，”她见他扬眉，补了一句。“咱俩合起来，正好凑成惠斯勒所说的那种交响曲。这倒提醒我——我答应弹琴给你听的。先让我把这支烟抽完。”
-塞隆把自己那支搏在了一边，她竟不提；他对这份含蓄心怀感激。“我从没见过这样一间屋子，”他说，“你说得对；它跟你再配不过。”
-她点头领受他的赏识。“这正是我喜欢的，”她说，“它表现*我*。我身边——身边任何人也是一样——凡我不喜欢的，一概不要。倘若一个古希腊人看见，怕要恶心；可它代表的，是*我*所说的做一个希腊人。一个爱尔兰人所能凑近的，也就到这一步了。”
-“我记得你说过你是希腊人，把我弄得一头雾水。”
-塞莉娅笑了，把烟头抛掉。“我要是当真解释起来，怕更要叫你糊涂。你知道，我把人分成两类——希腊人和犹太人。这条原则一旦抓住，其余一切分法，什么按种族、按语言、按国籍，都显得纯粹是愚蠢。这是唯一真确的分法。在从未听说过希腊或耶路撒冷的黑人和野印第安人中间，它同在白人中间一样真确。妙就妙在这里。它到处灵，永远灵。”
-“拿我试试，”塞隆怂恿，眼里一闪。“我是哪一类？”
-“两样都是。”姑娘说着，快活地点一点头。“不过现在我要弹琴了。我说过你要听肖邦。我拿他当方子开给你。他是希腊人里最希腊的。*那才*是一个国度，人人是艺术家，个个是智识的贵族，市侩在那里同渡渡鸟一样无人知晓、一样绝迹。肖邦的音乐，简直可以就是为他们写的。”
-
-===Original===
-
-“I am interested in Shopang,” put in Theron, suddenly recalling Sister Soulsby’s confidences as to the source of her tunes. “He lived with﻿—what’s his name﻿—George something. We were speaking about him only this afternoon.”
-Celia looked down into her visitor’s face at first inquiringly, then with a latent grin about her lips. “Yes﻿—George something,” she said, in a tone which mystified him.
-The Rev. Mr. Ware was sitting up, a minute afterward, in a ferment of awakened consciousness that he had never heard the piano played before. After a little, he noiselessly rearranged the cushions, and settled himself again in a recumbent posture. It was beyond his strength to follow that first impulse, and keep his mind abreast with what his ears took in. He sighed and lay back, and surrendered his senses to the mere unthinking charm of it all.
-It was the Fourth Prelude that was singing in the air about him﻿—a simple, plaintive strain wandering at will over a surface of steady rhythmic movement underneath, always creeping upward through mysteries of sweetness, always sinking again in cadences of semitones. With only a moment’s pause, there came the Seventh Waltz﻿—a rich, bold confusion which yet was not confused. Theron’s ears dwelt with eager delight upon the chasing medley of swift, tinkling sounds, but it left his thoughts free.
-From where he reclined, he turned his head to scrutinize, one by one, the statues in the corners. No doubt they were beautiful﻿—for this was a department in which he was all humility﻿—and one of them, the figure of a broad-browed, stately, though thick-waisted woman, bending slightly forward and with both arms broken off, was decently robed from the hips downward. The others were not robed at all. Theron stared at them with the erratic, rippling jangle of the waltz in his ears, and felt that he possessed a new and disturbing conception of what female emancipation meant in these later days. Roving along the wall, his glance rested again upon the largest of the Virgin pictures﻿—a full-length figure in sweeping draperies, its radiant, aureoled head upturned in rapt adoration, its feet resting on a crescent moon which shone forth in bluish silver through festooned clouds of cherubs. The incongruity between the unashamed statues and this serene incarnation of holy womanhood jarred upon him for the instant. Then his mind went to the piano.
-
-===Chinese===
-
-“我对‘肖庞’倒有兴趣，”塞隆插话，蓦地想起索尔斯比姊妹说过的她那些曲调的来源。“他同——那谁——乔治什么的一块儿住。就在今天下午，咱们还说起他来着。”
-塞莉娅朝她客人的脸上先望了一眼，问讯似的；随后唇边含着一丝潜在的笑。“是——乔治什么。”她说，那腔调叫他摸不着头脑。
-一分钟后，韦尔牧师直起身来，意识沸腾：他这是平生头一回听人弹钢琴。过了一阵，他又不出声地重摆了摆靠垫，重新躺下。要跟着第一股冲动走，让头脑同耳朵齐头并进，非他力所能及。他叹口气，向后一仰，把感官交给了这一切全不假思索的魅力。
-在他四周的空气里歌唱着的，是第四前奏曲——一支简单、哀婉的曲调，随意游移在底下平稳的节奏面上，总是在甜美的奥秘里向上潜行，又总在半音的终止里重新沉落。只停了一瞬，来了第七圆舞曲——一片丰腴、大胆的纷乱，然而并不乱。塞隆的耳朵怀着热切的欢喜，流连在那追逐着的、叮咚作响的疾音的大杂烩上；可他的思绪倒是自由的。
-他从躺处侧过头，把屋角的雕像一座一座细细端详。无疑它们是美的——在这一门上他满心谦卑——其中一座，一个阔额、端庄然而腰身粗厚的女子，微微前俯，双臂俱断，从胯以下倒是体面地遮着。其余的什么也没有遮。塞隆耳中响着圆舞曲那错落荡漾的铮鏦，瞪着它们，自觉获得了一种新的、扰人的概念：女性的解放在这些晚近的日子里究竟意味着什么。目光沿墙游去，又停在那幅最大的圣母像上——一个全身像，衣袂飘举，那颗罩着光轮的头仰起着，出神地敬拜，脚踩一弯新月，新月透过成串的小天使之云，泛着蓝银色的光。不知羞耻的雕像同这圣洁女性之宁静化身之间的不谐，一时擦痛了他。随后他的心思回到钢琴上。
-
-===Original===
-
-Without a break the waltz had slowed and expanded into a passage of what might be church music, an exquisitely modulated and gently solemn chant, through which a soft, lingering song roved capriciously, forcing the listener to wonder where it was coming out, even while it caressed and soothed to repose.
-He looked from the Madonna to Celia. Beyond the carelessly drooping braids and coils of hair which blazed between the candles, he could see the outline of her brow and cheek, the noble contour of her lifted chin and full, modelled throat, all pink as the most delicate rose leaf is pink, against the cool lights of the altar-like wall. The sight convicted him in the court of his own soul as a prurient and mean-minded rustic. In the presence of such a face, of such music, there ceased to be any such thing as nudity, and statues no more needed clothes than did those slow, deep, magnificent chords which came now, gravely accumulating their spell upon him.
-“It is all singing!” the player called out to him over her shoulder, in a minute of rest. “That is what Chopin does﻿—he sings!”
-She began, with an effect of thinking of something else, the Sixth Nocturne, and Theron at first thought she was not playing anything in particular, so deliberately, haltingly, did the chain of charm unwind itself into sequence. Then it came closer to him than the others had done. The dreamy, wistful, meditative beauty of it all at once oppressed and inspired him. He saw Celia’s shoulders sway under the impulse of the rubato license﻿—the privilege to invest each measure with the stress of the whole, to loiter, to weep, to run and laugh at will﻿—and the music she made spoke to him as with a human voice. There was the wooing sense of roses and moonlight, of perfumes, white skins, alluring languorous eyes, and then﻿—
-“You know this part, of course,” he heard her say.
-On the instant they had stepped from the dark, scented, starlit garden, where the nightingale sang, into a great cathedral. A sombre and lofty anthem arose, and filled the place with the splendor of such dignified pomp of harmony and such suggestions of measureless choral power and authority that Theron sat abruptly up, then was drawn resistlessly to his feet. He stood motionless in the strange room, feeling most of all that one should kneel to hear such music.
-
-===Chinese===
-
-圆舞曲不曾间断，缓缓膨胀成一段堪称为教堂音乐的乐章——一支调制精微、温柔庄严的圣咏，其间一支柔缓流连的歌任性游走，逼得听的人一边受它抚慰入静，一边悬想它究竟要从哪里出来。
-他从圣母像望向塞莉娅。越过烛台之间燃烧的几盘随意的发辫与发髻，他望得见她额头和面颊的轮廓，望得见她仰起的下颌和丰盈塑就的颈项的高贵线条——全都透着粉，像最娇嫩的玫瑰瓣那样的粉，衬着祭坛般的墙面那清冷的光。这景象在他自己灵魂的法庭上给他定了罪：一个淫猥而心地龌龊的乡巴佬。在这样的脸、这样的音乐面前，赤身露体这回事便不复存在；雕像之无需衣裳，正如那些此刻庄重地积攒着符咒、落在能身上的迟缓、深沉、壮丽的和弦之无需衣裳。
-“全都是歌唱！”弹琴的人越过肩头向他喊道，在歇息的一分钟里。“肖邦的本事就在这里——他歌唱！”
-她像想着别的事似的，起了第六夜曲；塞隆起初还当她不是在弹什么特别的曲子，那串魅力的链是这样从容、这样迟疑地舒展成序。随后它比先前几支更贴近他了。那梦境似的、怅惘的、沉思的美，一时压迫他、一时鼓舞他。他看见塞莉娅的双肩随自由节拍的放任而摇曳——那特权：把全曲的分量注进每一小节，可以流连，可以哭泣，可以奔跑，可以随时大笑——她造出的音乐对他说话，像用一副人的嗓音。其中有玫瑰和月光的引诱之感，有香气，有白皙的肌肤，有诱人而倦慵的眼睛，随后——
-“这一段你当然知道。”他听见她说。
-转瞬之间，他们已从那夜莺歌唱的幽暗、芬芳、星光的花圃，跨进了一座大教堂。一支阴郁而高峻的颂歌升起，以那样尊严的华彩、那样浩大无边的合唱之力与威的暗示，充满了这地方，塞隆霍地坐起，随即又被不可抗地引到脚边。他一动不动立在这间古怪的屋子里，最强烈地感到的是：听这样的音乐，应当下跪。
-
-===Original===
-
-“This you’ll know too﻿—the funeral march from the Second Sonata,” she was saying, before he realized that the end of the other had come. He sank upon the divan again, bending forward and clasping his hands tight around his knees. His heart beat furiously as he listened to the weird, medieval processional, with its wild, clashing chords held down in the bondage of an orderly sadness. There was a propelling motion in the thing﻿—a sense of being borne bodily along﻿—which affected him like dizziness. He breathed hard through the robust portions of stern, vigorous noise, and rocked himself to and fro when, as rosy morn breaks upon a storm-swept night, the drums are silenced for the sweet, comforting strain of solitary melody. The clanging minor harmonies into which the march relapses came to their abrupt end. Theron rose once more, and moved with a hesitating step to the piano.
-“I want to rest a little,” he said, with his hand on her shoulder.
-“Whew! so do I,” exclaimed Celia, letting her hands fall with an exaggerated gesture of weariness. “The sonatas take it out of one! They are hideously difficult, you know. They are rarely played.”
-“I didn’t know,” remarked Theron. She seemed not to mind his hand upon her shoulder, and he kept it there. “I didn’t know anything about music at all. What I do know now is that﻿—that this evening is an event in my life.”
-She looked up at him and smiled. He read unsuspected tendernesses and tolerances of friendship in the depths of her eyes, which emboldened him to stir the fingers of that audacious hand in a lingering, caressing trill upon her shoulder. The movement was of the faintest, but having ventured it, he drew his hand abruptly away.
-“You are getting on,” she said to him. There was an enigmatic twinkle in the smile with which she continued to regard him. “We are Hellenizing you at a great rate.”
-A sudden thought seemed to strike her. She shifted her eyes toward vacancy with a swift, abstracted glance, reflected for a moment, then let a sparkling half-wink and the dimpling beginnings of an almost roguish smile mark her assent to the conceit, whatever it might be.
-“I will be with you in a moment,” he heard her say; and while the words were still in his ears she had risen and passed out of sight through the broad, open doorway to the right. The looped curtains fell together behind her.
-
-===Chinese===
-
-“这个你也会认得——第二奏鸣曲里的葬礼进行曲。”不等他察觉前一支已尽，她已经在说了。他重新落回长榻，前俯着，双手紧紧扣住膝头。他听着那中古的、野性的行列曲，听着那狂乱冲撞的和弦被拘在一种有秩序的悲悼底下，心跳得凶猛。这东西里有一股推进的动力——一种被整个载着走的感觉——像晕眩一样攫住了他。在那刚劲猛烈的轰响的段落里，他粗重地喘息；当鼓声沉寂、独奏的旋律浮出甜美慰藉的曲调，如玫瑰色的晨破开暴风雨扫荡过的夜，他又前后摇晃。进行曲重新跌回的那些铿锵的小调和声，蓦然收束。塞隆再度起身，迈着迟疑的脚步向钢琴走去。
-“我想歇一小会儿。”他说，一只手搭上她的肩。
-“呼！我也想，”塞莉娅喊道，夸张地做一个倦极的手势，任双手垂落。“奏鸣曲最耗人！难得吓人，你知道。很少人弹。”
-“我不知道。”塞隆说。她似乎不介意他的手搭在肩上，他便留在那里。“我对音乐本来就一无所知。如今我知道的是——今天晚上，是我生平的一件大事。”
-她抬眼望他，笑了。他读出她眼睛深处不曾料到的友情的温厚与宽容，胆子壮了，那只放肆的手的手指，在她肩上流连地、爱抚地颤了一颤。动作轻极了；可一旦做了，他又猛地把手抽回。
-“你有长进了。”她对他说。她继续端详他的微笑里，带着一个谜样的闪动。“我们正在飞快地把你希腊化。”
-一个念头似乎蓦地击中她。她把眼睛疾速而恍惚地一扫，投向虚空，沉吟片刻，随即让一只闪亮的半眨眼、一阵几乎称得上淘气的笑靥初晕，标示她对——无论那是什么——念头的应允。
-“我一会儿就回来。”他听见她说；话音犹在耳际，她已起身，从右边那扇宽洞口出去，没了影。挽着的帷幕在她身后合拢。
-
-===Original===
-
-Presently a mellow light spread over their delicately translucent surface﻿—a creamy, undulating radiance which gave the effect of moving about among the myriad folds of the silk.
-Theron gazed at these curtains for a little, then straightened his shoulders with a gesture of decision, and, turning on his heel, went over and examined the statues in the further corners minutely.
-“If you would like some more, I will play you the Berceuse now.”
-Her voice came to him with a delicious shock. He wheeled round and beheld her standing at the piano, with one hand resting, palm upward, on the keys. She was facing him. Her tall form was robed now in some shapeless, clinging drapery, lustrous and creamy and exquisitely soft, like the curtains. The wonderful hair hung free and luxuriant about her neck and shoulders, and glowed with an intensity of fiery color which made all the other hues of the room pale and vague. A fillet of faint, sky-like blue drew a gracious span through the flame of red above her temples, and from this there rose the gleam of jewels. Her head inclined gently, gravely, toward him﻿—with the posture of that armless woman in marble he had been studying﻿—and her brown eyes, regarding him from the shadows, emitted light.
-“It is a lullaby﻿—the only one he wrote,” she said, as Theron, pale-faced and with tightened lips, approached her. “No﻿—you mustn’t stand there,” she added, sinking into the seat before the instrument; “go back and sit where you were.”
-The most perfect of lullabies, with its swaying abandonment to cooing rhythm, ever and again rising in ripples to the point of insisting on something, one knows not what, and then rocking, melting away once more, passed, so to speak, over Theron’s head. He leaned back upon the cushions, and watched the white, rounded forearm which the falling folds of this strange, statue-like drapery made bare.
-There was more that appealed to his mood in the Third Ballade. It seemed to him that there were words going along with it﻿—incoherent and impulsive yet very earnest words, appealing to him in strenuous argument and persuasion. Each time he almost knew what they said, and strained after their meaning with a passionate desire, and then there would come a kind of cuckoo call, and everything would swing dancing off again into a mockery of inconsequence.
-
-===Chinese===
-
-片刻后，一层醇光在那半透的绸面上漫开——乳白的、荡漾的光辉，像在绸的万千皱褶间移动的效果。
-塞隆对着帷幕望了一阵，随即果断地一挺肩膀，转身走过去，把远处角落里的雕像一一细细察看。
-“要是你还想听，我现在给你弹《摇篮曲》。”
-她的声音带着一阵甜美的震骇传到他这里。他霍地回身，看见她立在琴边，一只手掌心朝上，搭在琴键上。她面向着他。她高挑的身量此刻裹在一袭无形无状、贴身的衣裾里，光润、乳白、柔软之极，同帷幕一样。那头奇发自由而丰盛地垂在颈项和肩头，燃着那样炽烈的火色，把屋里其余一切的色调都照得黯淡而朦胧。一道淡得近乎天色的蓝发带，在她鬓边的火焰里牵过一道雅致的跨度，带上闪着珠宝的光。她的头朝他微微地、庄重地一俯——同他方才端详的那尊断臂石女的姿势一样——她那双棕色的眼睛从阴影里望着他，放出光来。
-“这是一支摇篮曲——他写的唯一一支。”她说；塞隆脸色发白、抿紧了唇，向她走近。“不——你别站在那儿，”她添一句，在琴前的座位里坐了下去；“回去，坐你原来的地方。”
-一支至美至善的摇篮曲，那样摇荡地沉酣于咕哝似的节奏，时时又漾起涟漪，升到执意要求着什么——不知是什么——的顶点，随后又摇摆着、消融而去，可以说，从塞隆头顶上流过。他向后靠着软垫，望着那截白皙浑圆的小臂——这袭古怪的、雕像似的衣裾的下垂的褶，把它裸露出来。
-第三叙事曲里有更多东西应和他的心境。他仿佛觉得其中有话语在同行——不成句、冲动、却极其恳切的话语，以热烈的争辩和劝说向他吁求。每回他几乎要听懂它们说什么了，怀着热烈的渴愿去够它们的意思，随后一声杜鹃似的啼响，一切又舞着荡开，化作对无关紧要的嘲弄。
-
-===Original===
-
-Upon the silence there fell the pure, liquid, mellifluous melody of a soft-throated woman singing to her lover.
-“It is like Heine﻿—simply a love-poem,” said the girl, over her shoulder.
-Theron followed now with all his senses, as she carried the Ninth Nocturne onward. The stormy passage, which she banged finely forth, was in truth a lover’s quarrel; and then the mild, placid flow of sweet harmonies into which the furore sank, dying languorously away upon a silence all alive with tender memories of sound﻿—was that not also a part of love?
-They sat motionless through a minute﻿—the man on the divan, the girl at the piano﻿—and Theron listened for what he felt must be the audible thumping of his heart.
-Then, throwing back her head, with upturned face, Celia began what she had withheld for the last﻿—the Sixteenth Mazurka. This strange foreign thing she played with her eyes closed, her head tilted obliquely so that Theron could see the rose-tinted, beautiful countenance, framed as if asleep in the billowing luxuriance of unloosed auburn hair. He fancied her beholding visions as she wrought the music﻿—visions full of barbaric color and romantic forms. As his mind swam along with the gliding, tricksy phantom of a tune, it seemed as if he too could see these visions﻿—as if he gazed at them through her eyes.
-It could not be helped. He lifted himself noiselessly to his feet, and stole with caution toward her. He would hear the rest of this weird, voluptuous fantasy standing thus, so close behind her that he could look down upon her full, uplifted lace﻿—so close that, if she moved, that glowing nimbus of hair would touch him.
-There had been some curious and awkward pauses in this last piece, which Theron, by some side cerebration, had put down to her not watching what her fingers did. There came another of these pauses now﻿—an odd, unaccountable halt in what seemed the middle of everything. He stared intently down upon her statuesque, dreaming face during the hush, and caught his breath as he waited. There fell at last a few faltering ascending notes, making a half-finished strain, and then again there was silence.
-Celia opened her eyes, and poured a direct, deep gaze into the face above hers. Its pale lips were parted in suspense, and the color had faded from its cheeks.
-
-===Chinese===
-
-寂静之上，落下一段纯净、流丽、蜜也似的旋律——一个柔嗓的女人唱给她的情人。
-“它像海涅——就是一首情诗。”姑娘越过肩头说。
-她把第九夜曲往下带，塞隆此刻全副感官地追随。那阵她漂亮地砸出的狂暴的乐段，实在是一场情人的口角；随后怒气沉落进去的那道温和平顺的甜美和声的流，倦慵地死在一片被声音的温柔记忆激活了的寂静上——那难道不也是爱情的一部分？
-两人一动不动坐了一分钟——男人在长榻上，姑娘在琴前——塞隆听着，听他断定必是自己心脏怦怦的可闻之声。
-随后，塞莉娅仰起脸，把留到最后的那支——第十六玛祖卡——起了头。这一支异域的怪东西，她闭着眼弹，头斜侧着，好叫塞隆望见那张红润的、美丽的脸，像睡在一框汹涌丰盛的散开红发里。他想象她织造音乐时看见了幻象——满是蛮野色彩和浪漫形状的幻象。当他的心随那一滑一谑的曲调的幽灵浮游，他仿佛也看得见这些幻象——仿佛借她的眼睛在凝望。
-没有办法。他无声地抬身而起，小心翼翼地向她潜近。这怪异、旖旎的狂想曲的余下部分，他要这样站着听——立得那样贴近她的背后，俯视得见她那张丰满仰起的脸——贴近得她一动，那圈发光的发晕便会触到他。
-这最后一支曲子里有过几处古怪而尴尬的停顿，塞隆凭脑子一旁的分神，归因于她没有看手指的动向。此刻又来了这样一次停顿——在仿佛一切的半中间，一次古怪、无从解释的顿住。静默中他专注地俯望她那张雕像般入梦的脸，屏着息等待。末了落下几声踉跄上行的音，成半截子曲调，随后又是寂静。
-塞莉娅睁开眼睛，把一道直接而深沉的注视，泼进她上方的那张脸。那张脸的灰白嘴唇悬着微张，颊上的血色褪尽了。
-
-===Original===
-
-“That is the end,” she said, and, with a turn of her lithe body, stood swiftly up, even while the echoes of the broken melody seemed panting in the air about her for completion.
-Theron put his hands to his face, and pressed them tightly against eyes and brow for an instant. Then, throwing them aside with an expansive downward sweep of the arms, and holding them clenched, he returned Celia’s glance. It was as if he had never looked into a woman’s eyes before.
-“It *can’t* be the end!” he heard himself saying, in a low voice charged with deep significance. He held her gaze in the grasp of his with implacable tenacity. There was a trouble about breathing, and the mosaic floor seemed to stir under his feet. He clung defiantly to the one idea of not releasing her eyes.
-“How *could* it be the end?” he demanded, lifting an uncertain hand to his breast as he spoke, and spreading it there as if to control the tumultuous fluttering of his heart. “Things don’t end that way!”
-A sharp, blinding spasm of giddiness closed upon and shook him, while the brave words were on his lips. He blinked and tottered under it, as it passed, and then backed humbly to his divan and sat down, gasping a little, and patting his hand on his heart. There was fright written all over his whitened face.
-“We﻿—we forgot that I am a sick man,” he said feebly, answering Celia’s look of surprised inquiry with a forced, wan smile. “I was afraid my heart had gone wrong.”
-She scrutinized him for a further moment, with growing reassurance in her air. Then, piling up the pillows and cushions behind him for support, for all the world like a big sister again, she stepped into the inner room, and returned with a flagon of quaint shape and a tiny glass. She poured this latter full to the brim of a thick yellowish, aromatic liquid, and gave it him to drink.
-“This Benedictine is all I happen to have,” she said. “Swallow it down. It will do you good.”
-Theron obeyed her. It brought tears to his eyes; but, upon reflection, it was grateful and warming. He did feel better almost immediately. A great wave of comfort seemed to enfold him as he settled himself back on the divan. For that one flashing instant he had thought that he was dying. He drew a long grateful breath of relief, and smiled his content.
-Celia had seated herself beside him, a little away.
-
-===Chinese===
-
-“完了。”她说，身子一拧，利落地站起身——断掉的旋律的回声，仿佛还在她四周的空气里喘息着讨要下文。
-塞隆双手掩面，把眼睛和额头紧紧按了一瞬。随后他把双手向下一挥，甩开，握紧着，回敬塞莉娅的凝望。这仿佛是他生平头一回望进一个女人的眼睛。
-“*不可能*完！”他听见自己说，低低的嗓音里载着深意。他以不依不饶的执着，把她目光攥在他的目光里。呼吸乱了，脚下那拼花地板仿佛也在动。他倔强地死抱住一个念头：不放她的眼睛。
-“*怎么会*完呢？”他质问，说话时把一只没把握的手举到胸前，摊开按在那里，仿佛要按住心脏狂乱的扑腾。“事情不会这样完法！”
-一句尖利的、叫人眼花的晕眩，趁着豪言还在唇边，攫住他、摇撼他。他眨着眼、打着晃，挨过那一阵，随即低声下气地退回长榻坐下，微微喘着，用手拍着心口。煞白的脸上写满了惊惶。
-“咱们——咱们忘了我是个病人。”他虚弱地说，用一个勉强的、惨淡的笑回答塞莉娅惊讶探问的一望。“我还当我的心脏出毛病了。”
-她又审视了他一刻，神色里放心渐多。随后她把靠垫软枕在他背后堆起来撑住他——十足又成了一个大姐姐——跨进里间，捧出一只古雅的酒壶和一只小杯。她把小杯斟得齐边满，一种浓稠微黄、芳香的酒液，递给他喝。
-“手边只有这种本笃甜酒，”她说，“咽下去。于你有好处。”
-塞隆依了。酒呛出他两眼泪水；可回味起来，受用而暖和。差不多立时他真觉得好些了。他在长榻上重新安顿下来时，仿佛有一大浪的舒适裹住了他。方才那闪电般的一瞬，他还当自己要死了。他长长地、感激地舒出一口气，微笑出他的满足。
-塞莉娅在他身旁坐下，隔开一点。
-
-===Original===
-
-She sat with her head against the wall, and one foot curled under her, and almost faced him.
-“I dare say we forced the pace a little,” she remarked, after a pause, looking down at the floor, with the puckers of a ruminating amusement playing in the corners of her mouth. “It doesn’t do for a man to get to be a Greek all of a sudden. He must work along up to it gradually.”
-He remembered the music. “Oh, if I only knew how to tell you,” he murmured ecstatically, “what a revelation your playing has been to me! I had never imagined anything like it. I shall think of it to my dying day.”
-He began to remember as well the spirit that was in the air when the music ended. The details of what he had felt and said rose vaguely in his mind. Pondering them, his eye roved past Celia’s white-robed figure to the broad, open doorway beyond. The curtains behind which she had disappeared were again parted and fastened back. A dim light was burning within, out of sight, and its faint illumination disclosed a room filled with white marbles, white silks, white draperies of varying sorts, which shaped themselves, as he looked, into the canopy and trappings of an extravagantly oversized and sumptuous bed. He looked away again.
-“I wish you would tell me what you really mean by that Greek idea of yours,” he said with the abruptness of confusion.
-Celia did not display much enthusiasm in the tone of her answer. “Oh,” she said almost indifferently, “lots of things. Absolute freedom from moral bugbears, for one thing. The recognition that beauty is the only thing in life that is worth while. The courage to kick out of one’s life everything that isn’t worth while; and so on.”
-“But,” said Theron, watching the mingled delicacy and power of the bared arm and the shapely grace of the hand which she had lifted to her face, “I am going to get you to teach it *all* to me.” The memories began crowding in upon him now, and the baffling note upon which the mazurka had stopped short chimed like a tuning-fork in his ears. “I want to be a Greek myself, if you’re one. I want to get as close to you﻿—to your ideal, that is, as I can. You open up to me a whole world that I had not even dreamed existed. We swore our friendship long ago, you know: and now, after tonight﻿—you and the music have decided me. I am going to put the things out of *my* life that are not worthwhile.
-
-===Chinese===
-
-她头靠着墙坐，一只脚蜷在身下，几乎同他面对面。
-“想来咱们把步子逼得急了点，”停了停她说，眼睛望着地板，嘴角漾着反刍般逗趣的纹。“一个人一下子变成希腊人，可不行。得慢慢往上熬。”
-他想起了那音乐。“哦，但愿我知道怎样告诉你，”他心醉神迷地低语，“你的琴于我是怎样一场启示！这样的事我连想象都没有想象过。到死那天我还会想着它。”
-他也开始记起音乐收束时空气里的那股气氛。他方才的所感所言，细节纷纷依稀浮上心头。他一面想，一面把目光从塞莉娅白裳的身影旁掠过，投向更远处那扇宽大的洞口。她消失过的那道帷幕，如今又分开挽住了。里头看不见的地方亮着一盏暗灯，那微光透出来，照出一屋子的白色大理石、白绸、形形色色的白色帷幔；他望着望着，它们自己拼合起来，成为一张大得出奇、极尽奢华的床的华盖和铺陈。他把眼又挪开了。
-“我但愿你告诉我，你那个希腊人的说法，到底是什么意思。”他带着慌乱的突兀说。
-塞莉娅的答话没显出多少热忱。“哦，”她近乎淡漠地说，“意思多着呢。头一条，是绝对摆脱道德上的妖怪。是承认美是人生里唯一值得的东西。是有胆量把人生里一切不值得的东西统统踢出去；等等。”
-“可是，”塞隆说，望着她抬到脸旁的那条裸臂的柔中带劲、那只手的秀雅，“我要请你把这一套*统统*教给我。”回忆此刻纷纷涌上他；玛祖卡戛然而止的那声叫人悬心的音，像音叉一样在他耳边嗡鸣。“你自己要是希腊人，我自己也要做希腊人。我要尽我所能地贴近你——贴近你的理想，我是说。你向我打开了一个我做梦也没想过它存在的整个世界。咱们的友谊早就立过誓了，你知道：如今，过了今晚——你和这音乐替我拿定了主意。我也要把不值得的东西，从*我的*人生里清出去。
-
-===Original===
-
-Only you must help me; you must tell me how to begin.”
-He looked up as he spoke, to enforce the almost tender entreaty of his words. The spectacle of a yawn, only fractionally concealed behind those talented fingers, chilled his soft speech, and sent a flush over his face. He rose on the instant.
-Celia was nothing abashed at his discovery. She laughed gayly in confession of her fault, and held her hand out to let him help her disentangle her foot from her draperies, and get off the divan. It seemed to be her meaning that he should continue holding her hand after she was also standing.
-“You forgive me, don’t you?” she urged smilingly. “Chopin always first excites me, then sends me to sleep. You see how *you* sleep tonight!”
-The brown, velvety eyes rested upon him, from under their heavy lids, with a languorous kindliness. Her warm, large palm clasped his in frank liking.
-“I don’t want to sleep at all,” Mr. Ware was impelled to say. “I want to lie awake and think about﻿—about everything all over again.”
-She smiled drowsily. “And you’re sure you feel strong enough to walk home?”
-“Yes,” he replied, with a lingering dilatory note, which deepened upon reflection into a sigh. “Oh, yes.”
-He followed her and her candle down the magnificent stairway again. She blew the light out in the hall, and, opening the front door, stood with him for a silent moment on the threshold. Then they shook hands once more, and with a whispered good night, parted.
-Celia, returning to the blue and yellow room, lighted a cigarette and helped herself to some Benedictine in the glass which Theron had used. She looked meditatively at this little glass for a moment, turning it about in her fingers with a smile. The smile warmed itself suddenly into a joyous laugh. She tossed the glass aside, and, holding out her flowing skirts with both hands, executed a swinging pirouette in front of the gravely beautiful statue of the armless woman.
-
-===Chinese===
-
-“只是你必须帮我；你必须告诉我从哪儿起步。”
-他说话时抬起眼，好加重这话里近乎温存的恳求。一幅景象——一个哈欠，在那双多才的指头后面只遮住一半——冷了他这一篇软语，叫他满脸通红。他立刻起身。
-塞莉娅被他识破，毫不见窘。她快活地笑着，认下这过失，伸出手来，让他帮她把蜷着的脚从衣裾里解出来，扶下长榻。她的意思似乎是，她站起之后，他可以继续握着那只手。
-“你原谅我，是不是？”她含笑催问。“肖邦总是先叫我兴奋，然后叫我瞌睡。瞧你今晚*怎么*睡吧！”
-那双棕色、天鹅绒似的眼睛，从沉重的眼睑底下望着他，带着一种倦慵的好意。她温热宽大的手掌，坦然的喜欢，握着他的手。
-“我根本不想睡。”韦尔先生不由得说。“我要醒着躺着想——把一切从头到尾再想一遍。”
-她困倦地笑了。“你拿得准，你有力气走回家？”
-“拿得准。”他答，话音里带着一记迁延的拖腔，回味之下又深成一叹。“哦，拿得准。”
-他跟着她和她的蜡烛，再下一次那道堂皇的楼梯。她在门厅里吹灭烛火，开了前门，同他在门槛上静立了片刻。随后他们又握了一回手，低声道过晚安，分了手。
-塞莉娅回到那间蓝黄的屋子，点上一支烟，用塞隆用过那只杯子，给自己斟了些本笃甜酒。她若有所思地对着这只小杯望了一会儿，手指间转着它，含着笑。那笑蓦地自己暖成了欢乐的一笑。她把杯子抛在一边，双手提起飘垂的裙子，在那尊断臂女子的庄穆秀美的雕像前，甩开一场荡漾的旋舞。
-
 ### XV / 十五
 ===Original===
 
@@ -3047,6 +2798,15 @@ Sister Soulsby danced her eyes at him with a saucy little shake of the head. “
 索尔斯比姊妹朝他舞了舞眼波，俏皮地一甩头。“我怕你永远做不成真正*好*的欺诈者，”她说，“你骨子里没有这个。你的意图都对，可惜你的手法笨得没救。你病着那阵子，我两回上你卧室去，只想道一声‘你好’，你闭着眼装睡，可从头到尾，连一匹瞎马都看得出你清醒得很。”
 “我必定是当成了我妻子。”塞隆说。
 
+## Part III / 第三部
+===Original===
+
+
+
+===Chinese===
+
+第三部
+
 ### XVIII / 十八
 ===Original===
 
@@ -3201,6 +2961,237 @@ She unlocked still another door as she spoke﻿—a door which was also conceale
 「这是我的作坊，」她解释。「我留着它做我做得坏的事——瞎玩的事。想画画，想捏泥，想订书，想写字，想描图，想旋活，想做木工，都在这儿。一切要弄脏、要收拾的乱摊子——都圈在这一头——因为仆人只许走到这里为止。」
 说话间她又开了另一道门——也是藏在一幅帷幔后头的门。
 「喏，」她说，举起蜡烛，红黄的火光把她下巴和颈项的乳白丰润照出一团暖色，又在她头发上烧成一蓬橙色的光——「喏，我给您看看完全属于我自己的东西。」
+
+### XIX / 十九
+===Original===
+
+Theron Ware looked about him with frankly undisguised astonishment.
+The room in which he found himself was so dark at first that it yielded little to the eye, and that little seemed altogether beyond his comprehension. His gaze helplessly followed Celia and her candle about as she busied herself in the work of illumination. When she had finished, and pinched out the taper, there were seven lights in the apartment﻿—lights beaming softly through half-opaque alternating rectangles of blue and yellow glass. They must be set in some sort of lanterns around against the wall, he thought, but the shape of these he could hardly make out.
+Gradually his sight adapted itself to this subdued light, and he began to see other things. These queer lamps were placed, apparently, so as to shed a special radiance upon some statues which stood in the corners of the chamber, and upon some pictures which were embedded in the walls. Theron noted that the statues, the marble of which lost its aggressive whiteness under the tinted lights, were mostly of naked men and women; the pictures, four or five in number, were all variations of a single theme﻿—the Virgin Mary and the Child.
+A less untutored vision than his would have caught more swiftly the scheme of color and line in which these works of art bore their share. The walls of the room were in part of flat upright wooden columns, terminating high above in simple capitals, and they were all painted in pale amber and straw and primrose hues, irregularly wavering here and there toward suggestions of white. Between these pilasters were broader panels of stamped leather, in gently varying shades of peacock blue. These contrasted colors vaguely interwove and mingled in what he could see of the shadowed ceiling far above. They were repeated in the draperies and huge cushions and pillows of the low, wide divan which ran about three sides of the room. Even the floor, where it revealed itself among the scattered rugs, was laid in a mosaic pattern of matched woods, which, like the rugs, gave back these same shifting blues and uncertain yellows.
+The fourth side of the apartment was broken in outline at one end by the door through which they had entered, and at the other by a broad, square opening, hung with looped-back curtains of a thin silken stuff.
+
+===Chinese===
+
+塞隆·韦尔环顾四周，惊愕得全不加掩饰。
+他置身其间的这间屋子，起初那样暗，眼睛几乎得不着什么；得着的那一点，又全然出于他的理解力之外。他的目光无可奈何地跟着塞莉娅和她的蜡烛走，看她忙着点灯的活计。点完了，掐灭了纸媒，屋里共有七盏灯——灯光透过蓝黄相间的半透明长方格，柔和地照映。它们想必装在某种壁灯笼里，靠墙一圈，他想；可灯笼的形状他辨不大清。
+渐渐他的眼睛适应了这幽光，开始看见别的东西。这些古怪的灯，摆的位置显然是要把一片特异的光辉，洒在立在屋角的几座雕像上，洒在嵌在墙里的几幅画上。塞隆注意到，那些雕像——大理石在染色灯光下失掉了咄咄逼人的白——多半是裸体的男人和女人；那几幅画，四五幅，全是同一个题目的变奏——圣母马利亚和圣婴。
+比他更有教养的眼睛，本可以更快地捉住这些艺术品共同分担的那套色彩与线条的布局。屋子的墙，一部分是扁平的立柱，高处在简单的柱头上收束，一律漆成淡琥珀、麦秆和樱草的色调，这里那里不规则地波动着，渐近于白。柱与柱之间是更宽的压花皮革壁板，孔雀蓝的调子轻柔变幻。这两种对比的颜色，在高处阴影里他望得见的那部分天花板上，隐约交织融会。它们又再现于矮而宽的长榻的帷幔和巨大的坐垫靠枕里——那长榻沿屋子三面环设。连地板，在散铺的小毯之间露出的地方，也嵌木拼花，同小毯一样，回报着同样变幻的蓝和游移的黄。
+房间的第四面，一头被他们进来的那道门截断轮廓，另一头是一个宽方的开口，挂着挽起的薄绸帷幕。
+
+===Original===
+
+Between the two apertures rose against the wall what Theron took at first glance to be an altar. There were pyramidal rows of tall candles here on either side, each masked with a little silken hood; below, in the centre, a shelf-like projection supported what seemed a massive, carved casket, and in the beautiful intricacies of this, and the receding canopy of delicate ornamentation which depended above it, the dominant color was white, deepening away in its shadows, by tenderly minute gradations, to the tints which ruled the rest of the room.
+Celia lighted some of the high, thick tapers in these candelabra, and opened the top of the casket. Theron saw with surprise that she had uncovered the keyboard of a piano. He viewed with much greater amazement her next proceeding﻿—which was to put a cigarette between her lips, and, bending over one of the candles with it for an instant, turn to him with a filmy, opalescent veil of smoke above her head.
+“Make yourself comfortable anywhere,” she said, with a gesture which comprehended all the divans and pillows in the place. “Will you smoke?”
+“I have never tried since I was a little boy,” said Theron, “but I think I could. If you don’t mind, I should like to see.”
+Lounging at his ease on the oriental couch, Theron experimented cautiously upon the unaccustomed tobacco, and looked at Celia with what he felt to be the confident quiet of a man of the world. She had thrown aside her hat, and in doing so had half released some of the heavy strands of hair coiled at the back of her head. His glance instinctively rested upon this wonderful hair of hers. There was no mistaking the sudden fascination its disorder had for his eye.
+She stood before him with the cigarette poised daintily between thumb and finger of a shapely hand, and smiled comprehendingly down on her guest.
+“I suffered the horrors of the damned with this hair of mine when I was a child,” she said. “I daresay all children have a taste for persecuting redheads; but it’s a specialty with Irish children. They get hold somehow of an ancient national superstition, or legend, that red hair was brought into Ireland by the Danes. It’s been a term of reproach with us since Brian Boru’s time to call a child a Dane.
+
+===Chinese===
+
+两个开口之间，靠墙立着一件东西，塞隆一眼看去，当是一座祭坛。两侧各立着金字塔形的高烛，每支都罩着一个小小的绸帽；下方正中，一个架状凸出部承着一件貌似沉重的雕花箱子；在它精美的繁复里，在悬垂其上的精致装饰的退入式华盖上，主宰的色调是白，在阴影里经由温柔的毫厘渐变，深深隐入统辖全屋其余部分的色调。
+塞莉娅点亮这些烛台上几支高高的粗蜡烛，掀开箱盖。塞隆惊讶地看见，她揭开的是一架钢琴的键盘。她随后的举动，更叫他大为惊异——她把一支香烟衔上唇间，就着一支蜡烛俯身点了一瞬，随即向他转过身来，头顶上罩着一层薄纱似的、乳光虹彩的烟。
+“随便哪儿坐，怎么舒服怎么来。”她说，一个手势把满屋的长榻靠枕统统圈了进去。“抽烟么？”
+“小时候试过，后来再没有，”塞隆说，“不过我想我行。你不介意的话，我倒想见识见识。”
+塞隆在东方式长榻上惬意地半躺着，小心翼翼地试着这不惯的烟，用他自认的、老于世故者的从容静定望着塞莉娅。她已甩掉帽子，顺势半放开了脑后盘着的那几绺厚重的头发。他的目光不由自主地落在她这头奇发上。它那凌乱之态骤然施于他眼中的魅力，无可误会。
+她立在他面前，一支烟纤巧地拈在一只秀气的手的拇指与食指之间，含着会心的笑，俯看她的客人。
+“小时候，这头发叫我吃了被诅咒者才受的那份罪，”她说，“想必天下的孩子都爱迫害红头发；可这在爱尔兰孩子是一门专科。他们不知怎么抓着了一则古老的国家迷信，或者传说，说红头发是丹麦人带进爱尔兰的。从布赖恩·博鲁那时候起，骂一个孩子‘丹麦佬’，在我们那里就是一句现成的辱骂。
+
+===Original===
+
+I used to be pursued and baited with it every day of my life, until the one dream of my ambition was to get old enough to be a Sister of Charity, so that I might hide my hair under one of their big beastly white linen caps. I’ve got rather away from that ideal since, I’m afraid,” she added, with a droll downward curl of her lip.
+“Your hair is very beautiful,” said Theron, in the calm tone of a connoisseur.
+“I like it myself,” Celia admitted, and blew a little smoke-ring toward him. “I’ve made this whole room to match it. The colors, I mean,” she explained, in deference to his uplifted brows. “Between us, we make up what Whistler would call a symphony. That reminds me﻿—I was going to play for you. Let me finish the cigarette first.”
+Theron felt grateful for her reticence about the fact that he had laid his own aside. “I have never seen a room at all like this,” he remarked. “You are right; it does fit you perfectly.”
+She nodded her sense of his appreciation. “It is what I like,” she said. “It expresses *me*. I will not have anything about me﻿—or anybody either﻿—that I don’t like. I suppose if an old Greek could see it, it would make him sick, but it represents what *I* mean by being a Greek. It is as near as an Irishman can get to it.”
+“I remember your puzzling me by saying that you were a Greek.”
+Celia laughed, and tossed the cigarette-end away. “I’d puzzle you more, I’m afraid, if I tried to explain to you what I really meant by it. I divide people up into two classes, you know﻿—Greeks and Jews. Once you get hold of that principle, all other divisions and classifications, such as by race or language or nationality, seem pure foolishness. It is the only true division there is. It is just as true among negroes or wild Indians who never heard of Greece or Jerusalem, as it is among white folks. That is the beauty of it. It works everywhere, always.”
+“Try it on me,” urged Theron, with a twinkling eye. “Which am I?”
+“Both,” said the girl, with a merry nod of the head. “But now I’ll play. I told you you were to hear Chopin. I prescribe him for you. He is the Greekiest of the Greeks. *There* was a nation where all the people were artists, where everybody was an intellectual aristocrat, where the Philistine was as unknown, as extinct, as the dodo. Chopin might have written his music for them.”
+
+===Chinese===
+
+“我从前天天被人追着咬着拿这个取笑，一生里唯一的雄心梦，就是快快长到能当慈善会修女，好把这头发藏进他们那顶又大又可憎的白布帽底下。后来我算是离那个理想相当远了，恐怕。”她添一句，嘴唇朝下滑稽地一弯。
+“你的头发美极了。”塞隆说，用鉴赏家的平静口吻。
+“我自己也喜欢，”塞莉娅承认，朝他吹了个小烟圈。“这整间屋子就是照着它布置的。颜色，我是说，”她见他扬眉，补了一句。“咱俩合起来，正好凑成惠斯勒所说的那种交响曲。这倒提醒我——我答应弹琴给你听的。先让我把这支烟抽完。”
+塞隆把自己那支搏在了一边，她竟不提；他对这份含蓄心怀感激。“我从没见过这样一间屋子，”他说，“你说得对；它跟你再配不过。”
+她点头领受他的赏识。“这正是我喜欢的，”她说，“它表现*我*。我身边——身边任何人也是一样——凡我不喜欢的，一概不要。倘若一个古希腊人看见，怕要恶心；可它代表的，是*我*所说的做一个希腊人。一个爱尔兰人所能凑近的，也就到这一步了。”
+“我记得你说过你是希腊人，把我弄得一头雾水。”
+塞莉娅笑了，把烟头抛掉。“我要是当真解释起来，怕更要叫你糊涂。你知道，我把人分成两类——希腊人和犹太人。这条原则一旦抓住，其余一切分法，什么按种族、按语言、按国籍，都显得纯粹是愚蠢。这是唯一真确的分法。在从未听说过希腊或耶路撒冷的黑人和野印第安人中间，它同在白人中间一样真确。妙就妙在这里。它到处灵，永远灵。”
+“拿我试试，”塞隆怂恿，眼里一闪。“我是哪一类？”
+“两样都是。”姑娘说着，快活地点一点头。“不过现在我要弹琴了。我说过你要听肖邦。我拿他当方子开给你。他是希腊人里最希腊的。*那才*是一个国度，人人是艺术家，个个是智识的贵族，市侩在那里同渡渡鸟一样无人知晓、一样绝迹。肖邦的音乐，简直可以就是为他们写的。”
+
+===Original===
+
+“I am interested in Shopang,” put in Theron, suddenly recalling Sister Soulsby’s confidences as to the source of her tunes. “He lived with﻿—what’s his name﻿—George something. We were speaking about him only this afternoon.”
+Celia looked down into her visitor’s face at first inquiringly, then with a latent grin about her lips. “Yes﻿—George something,” she said, in a tone which mystified him.
+The Rev. Mr. Ware was sitting up, a minute afterward, in a ferment of awakened consciousness that he had never heard the piano played before. After a little, he noiselessly rearranged the cushions, and settled himself again in a recumbent posture. It was beyond his strength to follow that first impulse, and keep his mind abreast with what his ears took in. He sighed and lay back, and surrendered his senses to the mere unthinking charm of it all.
+It was the Fourth Prelude that was singing in the air about him﻿—a simple, plaintive strain wandering at will over a surface of steady rhythmic movement underneath, always creeping upward through mysteries of sweetness, always sinking again in cadences of semitones. With only a moment’s pause, there came the Seventh Waltz﻿—a rich, bold confusion which yet was not confused. Theron’s ears dwelt with eager delight upon the chasing medley of swift, tinkling sounds, but it left his thoughts free.
+From where he reclined, he turned his head to scrutinize, one by one, the statues in the corners. No doubt they were beautiful﻿—for this was a department in which he was all humility﻿—and one of them, the figure of a broad-browed, stately, though thick-waisted woman, bending slightly forward and with both arms broken off, was decently robed from the hips downward. The others were not robed at all. Theron stared at them with the erratic, rippling jangle of the waltz in his ears, and felt that he possessed a new and disturbing conception of what female emancipation meant in these later days. Roving along the wall, his glance rested again upon the largest of the Virgin pictures﻿—a full-length figure in sweeping draperies, its radiant, aureoled head upturned in rapt adoration, its feet resting on a crescent moon which shone forth in bluish silver through festooned clouds of cherubs. The incongruity between the unashamed statues and this serene incarnation of holy womanhood jarred upon him for the instant. Then his mind went to the piano.
+
+===Chinese===
+
+“我对‘肖庞’倒有兴趣，”塞隆插话，蓦地想起索尔斯比姊妹说过的她那些曲调的来源。“他同——那谁——乔治什么的一块儿住。就在今天下午，咱们还说起他来着。”
+塞莉娅朝她客人的脸上先望了一眼，问讯似的；随后唇边含着一丝潜在的笑。“是——乔治什么。”她说，那腔调叫他摸不着头脑。
+一分钟后，韦尔牧师直起身来，意识沸腾：他这是平生头一回听人弹钢琴。过了一阵，他又不出声地重摆了摆靠垫，重新躺下。要跟着第一股冲动走，让头脑同耳朵齐头并进，非他力所能及。他叹口气，向后一仰，把感官交给了这一切全不假思索的魅力。
+在他四周的空气里歌唱着的，是第四前奏曲——一支简单、哀婉的曲调，随意游移在底下平稳的节奏面上，总是在甜美的奥秘里向上潜行，又总在半音的终止里重新沉落。只停了一瞬，来了第七圆舞曲——一片丰腴、大胆的纷乱，然而并不乱。塞隆的耳朵怀着热切的欢喜，流连在那追逐着的、叮咚作响的疾音的大杂烩上；可他的思绪倒是自由的。
+他从躺处侧过头，把屋角的雕像一座一座细细端详。无疑它们是美的——在这一门上他满心谦卑——其中一座，一个阔额、端庄然而腰身粗厚的女子，微微前俯，双臂俱断，从胯以下倒是体面地遮着。其余的什么也没有遮。塞隆耳中响着圆舞曲那错落荡漾的铮鏦，瞪着它们，自觉获得了一种新的、扰人的概念：女性的解放在这些晚近的日子里究竟意味着什么。目光沿墙游去，又停在那幅最大的圣母像上——一个全身像，衣袂飘举，那颗罩着光轮的头仰起着，出神地敬拜，脚踩一弯新月，新月透过成串的小天使之云，泛着蓝银色的光。不知羞耻的雕像同这圣洁女性之宁静化身之间的不谐，一时擦痛了他。随后他的心思回到钢琴上。
+
+===Original===
+
+Without a break the waltz had slowed and expanded into a passage of what might be church music, an exquisitely modulated and gently solemn chant, through which a soft, lingering song roved capriciously, forcing the listener to wonder where it was coming out, even while it caressed and soothed to repose.
+He looked from the Madonna to Celia. Beyond the carelessly drooping braids and coils of hair which blazed between the candles, he could see the outline of her brow and cheek, the noble contour of her lifted chin and full, modelled throat, all pink as the most delicate rose leaf is pink, against the cool lights of the altar-like wall. The sight convicted him in the court of his own soul as a prurient and mean-minded rustic. In the presence of such a face, of such music, there ceased to be any such thing as nudity, and statues no more needed clothes than did those slow, deep, magnificent chords which came now, gravely accumulating their spell upon him.
+“It is all singing!” the player called out to him over her shoulder, in a minute of rest. “That is what Chopin does﻿—he sings!”
+She began, with an effect of thinking of something else, the Sixth Nocturne, and Theron at first thought she was not playing anything in particular, so deliberately, haltingly, did the chain of charm unwind itself into sequence. Then it came closer to him than the others had done. The dreamy, wistful, meditative beauty of it all at once oppressed and inspired him. He saw Celia’s shoulders sway under the impulse of the rubato license﻿—the privilege to invest each measure with the stress of the whole, to loiter, to weep, to run and laugh at will﻿—and the music she made spoke to him as with a human voice. There was the wooing sense of roses and moonlight, of perfumes, white skins, alluring languorous eyes, and then﻿—
+“You know this part, of course,” he heard her say.
+On the instant they had stepped from the dark, scented, starlit garden, where the nightingale sang, into a great cathedral. A sombre and lofty anthem arose, and filled the place with the splendor of such dignified pomp of harmony and such suggestions of measureless choral power and authority that Theron sat abruptly up, then was drawn resistlessly to his feet. He stood motionless in the strange room, feeling most of all that one should kneel to hear such music.
+
+===Chinese===
+
+圆舞曲不曾间断，缓缓膨胀成一段堪称为教堂音乐的乐章——一支调制精微、温柔庄严的圣咏，其间一支柔缓流连的歌任性游走，逼得听的人一边受它抚慰入静，一边悬想它究竟要从哪里出来。
+他从圣母像望向塞莉娅。越过烛台之间燃烧的几盘随意的发辫与发髻，他望得见她额头和面颊的轮廓，望得见她仰起的下颌和丰盈塑就的颈项的高贵线条——全都透着粉，像最娇嫩的玫瑰瓣那样的粉，衬着祭坛般的墙面那清冷的光。这景象在他自己灵魂的法庭上给他定了罪：一个淫猥而心地龌龊的乡巴佬。在这样的脸、这样的音乐面前，赤身露体这回事便不复存在；雕像之无需衣裳，正如那些此刻庄重地积攒着符咒、落在能身上的迟缓、深沉、壮丽的和弦之无需衣裳。
+“全都是歌唱！”弹琴的人越过肩头向他喊道，在歇息的一分钟里。“肖邦的本事就在这里——他歌唱！”
+她像想着别的事似的，起了第六夜曲；塞隆起初还当她不是在弹什么特别的曲子，那串魅力的链是这样从容、这样迟疑地舒展成序。随后它比先前几支更贴近他了。那梦境似的、怅惘的、沉思的美，一时压迫他、一时鼓舞他。他看见塞莉娅的双肩随自由节拍的放任而摇曳——那特权：把全曲的分量注进每一小节，可以流连，可以哭泣，可以奔跑，可以随时大笑——她造出的音乐对他说话，像用一副人的嗓音。其中有玫瑰和月光的引诱之感，有香气，有白皙的肌肤，有诱人而倦慵的眼睛，随后——
+“这一段你当然知道。”他听见她说。
+转瞬之间，他们已从那夜莺歌唱的幽暗、芬芳、星光的花圃，跨进了一座大教堂。一支阴郁而高峻的颂歌升起，以那样尊严的华彩、那样浩大无边的合唱之力与威的暗示，充满了这地方，塞隆霍地坐起，随即又被不可抗地引到脚边。他一动不动立在这间古怪的屋子里，最强烈地感到的是：听这样的音乐，应当下跪。
+
+===Original===
+
+“This you’ll know too﻿—the funeral march from the Second Sonata,” she was saying, before he realized that the end of the other had come. He sank upon the divan again, bending forward and clasping his hands tight around his knees. His heart beat furiously as he listened to the weird, medieval processional, with its wild, clashing chords held down in the bondage of an orderly sadness. There was a propelling motion in the thing﻿—a sense of being borne bodily along﻿—which affected him like dizziness. He breathed hard through the robust portions of stern, vigorous noise, and rocked himself to and fro when, as rosy morn breaks upon a storm-swept night, the drums are silenced for the sweet, comforting strain of solitary melody. The clanging minor harmonies into which the march relapses came to their abrupt end. Theron rose once more, and moved with a hesitating step to the piano.
+“I want to rest a little,” he said, with his hand on her shoulder.
+“Whew! so do I,” exclaimed Celia, letting her hands fall with an exaggerated gesture of weariness. “The sonatas take it out of one! They are hideously difficult, you know. They are rarely played.”
+“I didn’t know,” remarked Theron. She seemed not to mind his hand upon her shoulder, and he kept it there. “I didn’t know anything about music at all. What I do know now is that﻿—that this evening is an event in my life.”
+She looked up at him and smiled. He read unsuspected tendernesses and tolerances of friendship in the depths of her eyes, which emboldened him to stir the fingers of that audacious hand in a lingering, caressing trill upon her shoulder. The movement was of the faintest, but having ventured it, he drew his hand abruptly away.
+“You are getting on,” she said to him. There was an enigmatic twinkle in the smile with which she continued to regard him. “We are Hellenizing you at a great rate.”
+A sudden thought seemed to strike her. She shifted her eyes toward vacancy with a swift, abstracted glance, reflected for a moment, then let a sparkling half-wink and the dimpling beginnings of an almost roguish smile mark her assent to the conceit, whatever it might be.
+“I will be with you in a moment,” he heard her say; and while the words were still in his ears she had risen and passed out of sight through the broad, open doorway to the right. The looped curtains fell together behind her.
+
+===Chinese===
+
+“这个你也会认得——第二奏鸣曲里的葬礼进行曲。”不等他察觉前一支已尽，她已经在说了。他重新落回长榻，前俯着，双手紧紧扣住膝头。他听着那中古的、野性的行列曲，听着那狂乱冲撞的和弦被拘在一种有秩序的悲悼底下，心跳得凶猛。这东西里有一股推进的动力——一种被整个载着走的感觉——像晕眩一样攫住了他。在那刚劲猛烈的轰响的段落里，他粗重地喘息；当鼓声沉寂、独奏的旋律浮出甜美慰藉的曲调，如玫瑰色的晨破开暴风雨扫荡过的夜，他又前后摇晃。进行曲重新跌回的那些铿锵的小调和声，蓦然收束。塞隆再度起身，迈着迟疑的脚步向钢琴走去。
+“我想歇一小会儿。”他说，一只手搭上她的肩。
+“呼！我也想，”塞莉娅喊道，夸张地做一个倦极的手势，任双手垂落。“奏鸣曲最耗人！难得吓人，你知道。很少人弹。”
+“我不知道。”塞隆说。她似乎不介意他的手搭在肩上，他便留在那里。“我对音乐本来就一无所知。如今我知道的是——今天晚上，是我生平的一件大事。”
+她抬眼望他，笑了。他读出她眼睛深处不曾料到的友情的温厚与宽容，胆子壮了，那只放肆的手的手指，在她肩上流连地、爱抚地颤了一颤。动作轻极了；可一旦做了，他又猛地把手抽回。
+“你有长进了。”她对他说。她继续端详他的微笑里，带着一个谜样的闪动。“我们正在飞快地把你希腊化。”
+一个念头似乎蓦地击中她。她把眼睛疾速而恍惚地一扫，投向虚空，沉吟片刻，随即让一只闪亮的半眨眼、一阵几乎称得上淘气的笑靥初晕，标示她对——无论那是什么——念头的应允。
+“我一会儿就回来。”他听见她说；话音犹在耳际，她已起身，从右边那扇宽洞口出去，没了影。挽着的帷幕在她身后合拢。
+
+===Original===
+
+Presently a mellow light spread over their delicately translucent surface﻿—a creamy, undulating radiance which gave the effect of moving about among the myriad folds of the silk.
+Theron gazed at these curtains for a little, then straightened his shoulders with a gesture of decision, and, turning on his heel, went over and examined the statues in the further corners minutely.
+“If you would like some more, I will play you the Berceuse now.”
+Her voice came to him with a delicious shock. He wheeled round and beheld her standing at the piano, with one hand resting, palm upward, on the keys. She was facing him. Her tall form was robed now in some shapeless, clinging drapery, lustrous and creamy and exquisitely soft, like the curtains. The wonderful hair hung free and luxuriant about her neck and shoulders, and glowed with an intensity of fiery color which made all the other hues of the room pale and vague. A fillet of faint, sky-like blue drew a gracious span through the flame of red above her temples, and from this there rose the gleam of jewels. Her head inclined gently, gravely, toward him﻿—with the posture of that armless woman in marble he had been studying﻿—and her brown eyes, regarding him from the shadows, emitted light.
+“It is a lullaby﻿—the only one he wrote,” she said, as Theron, pale-faced and with tightened lips, approached her. “No﻿—you mustn’t stand there,” she added, sinking into the seat before the instrument; “go back and sit where you were.”
+The most perfect of lullabies, with its swaying abandonment to cooing rhythm, ever and again rising in ripples to the point of insisting on something, one knows not what, and then rocking, melting away once more, passed, so to speak, over Theron’s head. He leaned back upon the cushions, and watched the white, rounded forearm which the falling folds of this strange, statue-like drapery made bare.
+There was more that appealed to his mood in the Third Ballade. It seemed to him that there were words going along with it﻿—incoherent and impulsive yet very earnest words, appealing to him in strenuous argument and persuasion. Each time he almost knew what they said, and strained after their meaning with a passionate desire, and then there would come a kind of cuckoo call, and everything would swing dancing off again into a mockery of inconsequence.
+
+===Chinese===
+
+片刻后，一层醇光在那半透的绸面上漫开——乳白的、荡漾的光辉，像在绸的万千皱褶间移动的效果。
+塞隆对着帷幕望了一阵，随即果断地一挺肩膀，转身走过去，把远处角落里的雕像一一细细察看。
+“要是你还想听，我现在给你弹《摇篮曲》。”
+她的声音带着一阵甜美的震骇传到他这里。他霍地回身，看见她立在琴边，一只手掌心朝上，搭在琴键上。她面向着他。她高挑的身量此刻裹在一袭无形无状、贴身的衣裾里，光润、乳白、柔软之极，同帷幕一样。那头奇发自由而丰盛地垂在颈项和肩头，燃着那样炽烈的火色，把屋里其余一切的色调都照得黯淡而朦胧。一道淡得近乎天色的蓝发带，在她鬓边的火焰里牵过一道雅致的跨度，带上闪着珠宝的光。她的头朝他微微地、庄重地一俯——同他方才端详的那尊断臂石女的姿势一样——她那双棕色的眼睛从阴影里望着他，放出光来。
+“这是一支摇篮曲——他写的唯一一支。”她说；塞隆脸色发白、抿紧了唇，向她走近。“不——你别站在那儿，”她添一句，在琴前的座位里坐了下去；“回去，坐你原来的地方。”
+一支至美至善的摇篮曲，那样摇荡地沉酣于咕哝似的节奏，时时又漾起涟漪，升到执意要求着什么——不知是什么——的顶点，随后又摇摆着、消融而去，可以说，从塞隆头顶上流过。他向后靠着软垫，望着那截白皙浑圆的小臂——这袭古怪的、雕像似的衣裾的下垂的褶，把它裸露出来。
+第三叙事曲里有更多东西应和他的心境。他仿佛觉得其中有话语在同行——不成句、冲动、却极其恳切的话语，以热烈的争辩和劝说向他吁求。每回他几乎要听懂它们说什么了，怀着热烈的渴愿去够它们的意思，随后一声杜鹃似的啼响，一切又舞着荡开，化作对无关紧要的嘲弄。
+
+===Original===
+
+Upon the silence there fell the pure, liquid, mellifluous melody of a soft-throated woman singing to her lover.
+“It is like Heine﻿—simply a love-poem,” said the girl, over her shoulder.
+Theron followed now with all his senses, as she carried the Ninth Nocturne onward. The stormy passage, which she banged finely forth, was in truth a lover’s quarrel; and then the mild, placid flow of sweet harmonies into which the furore sank, dying languorously away upon a silence all alive with tender memories of sound﻿—was that not also a part of love?
+They sat motionless through a minute﻿—the man on the divan, the girl at the piano﻿—and Theron listened for what he felt must be the audible thumping of his heart.
+Then, throwing back her head, with upturned face, Celia began what she had withheld for the last﻿—the Sixteenth Mazurka. This strange foreign thing she played with her eyes closed, her head tilted obliquely so that Theron could see the rose-tinted, beautiful countenance, framed as if asleep in the billowing luxuriance of unloosed auburn hair. He fancied her beholding visions as she wrought the music﻿—visions full of barbaric color and romantic forms. As his mind swam along with the gliding, tricksy phantom of a tune, it seemed as if he too could see these visions﻿—as if he gazed at them through her eyes.
+It could not be helped. He lifted himself noiselessly to his feet, and stole with caution toward her. He would hear the rest of this weird, voluptuous fantasy standing thus, so close behind her that he could look down upon her full, uplifted lace﻿—so close that, if she moved, that glowing nimbus of hair would touch him.
+There had been some curious and awkward pauses in this last piece, which Theron, by some side cerebration, had put down to her not watching what her fingers did. There came another of these pauses now﻿—an odd, unaccountable halt in what seemed the middle of everything. He stared intently down upon her statuesque, dreaming face during the hush, and caught his breath as he waited. There fell at last a few faltering ascending notes, making a half-finished strain, and then again there was silence.
+Celia opened her eyes, and poured a direct, deep gaze into the face above hers. Its pale lips were parted in suspense, and the color had faded from its cheeks.
+
+===Chinese===
+
+寂静之上，落下一段纯净、流丽、蜜也似的旋律——一个柔嗓的女人唱给她的情人。
+“它像海涅——就是一首情诗。”姑娘越过肩头说。
+她把第九夜曲往下带，塞隆此刻全副感官地追随。那阵她漂亮地砸出的狂暴的乐段，实在是一场情人的口角；随后怒气沉落进去的那道温和平顺的甜美和声的流，倦慵地死在一片被声音的温柔记忆激活了的寂静上——那难道不也是爱情的一部分？
+两人一动不动坐了一分钟——男人在长榻上，姑娘在琴前——塞隆听着，听他断定必是自己心脏怦怦的可闻之声。
+随后，塞莉娅仰起脸，把留到最后的那支——第十六玛祖卡——起了头。这一支异域的怪东西，她闭着眼弹，头斜侧着，好叫塞隆望见那张红润的、美丽的脸，像睡在一框汹涌丰盛的散开红发里。他想象她织造音乐时看见了幻象——满是蛮野色彩和浪漫形状的幻象。当他的心随那一滑一谑的曲调的幽灵浮游，他仿佛也看得见这些幻象——仿佛借她的眼睛在凝望。
+没有办法。他无声地抬身而起，小心翼翼地向她潜近。这怪异、旖旎的狂想曲的余下部分，他要这样站着听——立得那样贴近她的背后，俯视得见她那张丰满仰起的脸——贴近得她一动，那圈发光的发晕便会触到他。
+这最后一支曲子里有过几处古怪而尴尬的停顿，塞隆凭脑子一旁的分神，归因于她没有看手指的动向。此刻又来了这样一次停顿——在仿佛一切的半中间，一次古怪、无从解释的顿住。静默中他专注地俯望她那张雕像般入梦的脸，屏着息等待。末了落下几声踉跄上行的音，成半截子曲调，随后又是寂静。
+塞莉娅睁开眼睛，把一道直接而深沉的注视，泼进她上方的那张脸。那张脸的灰白嘴唇悬着微张，颊上的血色褪尽了。
+
+===Original===
+
+“That is the end,” she said, and, with a turn of her lithe body, stood swiftly up, even while the echoes of the broken melody seemed panting in the air about her for completion.
+Theron put his hands to his face, and pressed them tightly against eyes and brow for an instant. Then, throwing them aside with an expansive downward sweep of the arms, and holding them clenched, he returned Celia’s glance. It was as if he had never looked into a woman’s eyes before.
+“It *can’t* be the end!” he heard himself saying, in a low voice charged with deep significance. He held her gaze in the grasp of his with implacable tenacity. There was a trouble about breathing, and the mosaic floor seemed to stir under his feet. He clung defiantly to the one idea of not releasing her eyes.
+“How *could* it be the end?” he demanded, lifting an uncertain hand to his breast as he spoke, and spreading it there as if to control the tumultuous fluttering of his heart. “Things don’t end that way!”
+A sharp, blinding spasm of giddiness closed upon and shook him, while the brave words were on his lips. He blinked and tottered under it, as it passed, and then backed humbly to his divan and sat down, gasping a little, and patting his hand on his heart. There was fright written all over his whitened face.
+“We﻿—we forgot that I am a sick man,” he said feebly, answering Celia’s look of surprised inquiry with a forced, wan smile. “I was afraid my heart had gone wrong.”
+She scrutinized him for a further moment, with growing reassurance in her air. Then, piling up the pillows and cushions behind him for support, for all the world like a big sister again, she stepped into the inner room, and returned with a flagon of quaint shape and a tiny glass. She poured this latter full to the brim of a thick yellowish, aromatic liquid, and gave it him to drink.
+“This Benedictine is all I happen to have,” she said. “Swallow it down. It will do you good.”
+Theron obeyed her. It brought tears to his eyes; but, upon reflection, it was grateful and warming. He did feel better almost immediately. A great wave of comfort seemed to enfold him as he settled himself back on the divan. For that one flashing instant he had thought that he was dying. He drew a long grateful breath of relief, and smiled his content.
+Celia had seated herself beside him, a little away.
+
+===Chinese===
+
+“完了。”她说，身子一拧，利落地站起身——断掉的旋律的回声，仿佛还在她四周的空气里喘息着讨要下文。
+塞隆双手掩面，把眼睛和额头紧紧按了一瞬。随后他把双手向下一挥，甩开，握紧着，回敬塞莉娅的凝望。这仿佛是他生平头一回望进一个女人的眼睛。
+“*不可能*完！”他听见自己说，低低的嗓音里载着深意。他以不依不饶的执着，把她目光攥在他的目光里。呼吸乱了，脚下那拼花地板仿佛也在动。他倔强地死抱住一个念头：不放她的眼睛。
+“*怎么会*完呢？”他质问，说话时把一只没把握的手举到胸前，摊开按在那里，仿佛要按住心脏狂乱的扑腾。“事情不会这样完法！”
+一句尖利的、叫人眼花的晕眩，趁着豪言还在唇边，攫住他、摇撼他。他眨着眼、打着晃，挨过那一阵，随即低声下气地退回长榻坐下，微微喘着，用手拍着心口。煞白的脸上写满了惊惶。
+“咱们——咱们忘了我是个病人。”他虚弱地说，用一个勉强的、惨淡的笑回答塞莉娅惊讶探问的一望。“我还当我的心脏出毛病了。”
+她又审视了他一刻，神色里放心渐多。随后她把靠垫软枕在他背后堆起来撑住他——十足又成了一个大姐姐——跨进里间，捧出一只古雅的酒壶和一只小杯。她把小杯斟得齐边满，一种浓稠微黄、芳香的酒液，递给他喝。
+“手边只有这种本笃甜酒，”她说，“咽下去。于你有好处。”
+塞隆依了。酒呛出他两眼泪水；可回味起来，受用而暖和。差不多立时他真觉得好些了。他在长榻上重新安顿下来时，仿佛有一大浪的舒适裹住了他。方才那闪电般的一瞬，他还当自己要死了。他长长地、感激地舒出一口气，微笑出他的满足。
+塞莉娅在他身旁坐下，隔开一点。
+
+===Original===
+
+She sat with her head against the wall, and one foot curled under her, and almost faced him.
+“I dare say we forced the pace a little,” she remarked, after a pause, looking down at the floor, with the puckers of a ruminating amusement playing in the corners of her mouth. “It doesn’t do for a man to get to be a Greek all of a sudden. He must work along up to it gradually.”
+He remembered the music. “Oh, if I only knew how to tell you,” he murmured ecstatically, “what a revelation your playing has been to me! I had never imagined anything like it. I shall think of it to my dying day.”
+He began to remember as well the spirit that was in the air when the music ended. The details of what he had felt and said rose vaguely in his mind. Pondering them, his eye roved past Celia’s white-robed figure to the broad, open doorway beyond. The curtains behind which she had disappeared were again parted and fastened back. A dim light was burning within, out of sight, and its faint illumination disclosed a room filled with white marbles, white silks, white draperies of varying sorts, which shaped themselves, as he looked, into the canopy and trappings of an extravagantly oversized and sumptuous bed. He looked away again.
+“I wish you would tell me what you really mean by that Greek idea of yours,” he said with the abruptness of confusion.
+Celia did not display much enthusiasm in the tone of her answer. “Oh,” she said almost indifferently, “lots of things. Absolute freedom from moral bugbears, for one thing. The recognition that beauty is the only thing in life that is worth while. The courage to kick out of one’s life everything that isn’t worth while; and so on.”
+“But,” said Theron, watching the mingled delicacy and power of the bared arm and the shapely grace of the hand which she had lifted to her face, “I am going to get you to teach it *all* to me.” The memories began crowding in upon him now, and the baffling note upon which the mazurka had stopped short chimed like a tuning-fork in his ears. “I want to be a Greek myself, if you’re one. I want to get as close to you﻿—to your ideal, that is, as I can. You open up to me a whole world that I had not even dreamed existed. We swore our friendship long ago, you know: and now, after tonight﻿—you and the music have decided me. I am going to put the things out of *my* life that are not worthwhile.
+
+===Chinese===
+
+她头靠着墙坐，一只脚蜷在身下，几乎同他面对面。
+“想来咱们把步子逼得急了点，”停了停她说，眼睛望着地板，嘴角漾着反刍般逗趣的纹。“一个人一下子变成希腊人，可不行。得慢慢往上熬。”
+他想起了那音乐。“哦，但愿我知道怎样告诉你，”他心醉神迷地低语，“你的琴于我是怎样一场启示！这样的事我连想象都没有想象过。到死那天我还会想着它。”
+他也开始记起音乐收束时空气里的那股气氛。他方才的所感所言，细节纷纷依稀浮上心头。他一面想，一面把目光从塞莉娅白裳的身影旁掠过，投向更远处那扇宽大的洞口。她消失过的那道帷幕，如今又分开挽住了。里头看不见的地方亮着一盏暗灯，那微光透出来，照出一屋子的白色大理石、白绸、形形色色的白色帷幔；他望着望着，它们自己拼合起来，成为一张大得出奇、极尽奢华的床的华盖和铺陈。他把眼又挪开了。
+“我但愿你告诉我，你那个希腊人的说法，到底是什么意思。”他带着慌乱的突兀说。
+塞莉娅的答话没显出多少热忱。“哦，”她近乎淡漠地说，“意思多着呢。头一条，是绝对摆脱道德上的妖怪。是承认美是人生里唯一值得的东西。是有胆量把人生里一切不值得的东西统统踢出去；等等。”
+“可是，”塞隆说，望着她抬到脸旁的那条裸臂的柔中带劲、那只手的秀雅，“我要请你把这一套*统统*教给我。”回忆此刻纷纷涌上他；玛祖卡戛然而止的那声叫人悬心的音，像音叉一样在他耳边嗡鸣。“你自己要是希腊人，我自己也要做希腊人。我要尽我所能地贴近你——贴近你的理想，我是说。你向我打开了一个我做梦也没想过它存在的整个世界。咱们的友谊早就立过誓了，你知道：如今，过了今晚——你和这音乐替我拿定了主意。我也要把不值得的东西，从*我的*人生里清出去。
+
+===Original===
+
+Only you must help me; you must tell me how to begin.”
+He looked up as he spoke, to enforce the almost tender entreaty of his words. The spectacle of a yawn, only fractionally concealed behind those talented fingers, chilled his soft speech, and sent a flush over his face. He rose on the instant.
+Celia was nothing abashed at his discovery. She laughed gayly in confession of her fault, and held her hand out to let him help her disentangle her foot from her draperies, and get off the divan. It seemed to be her meaning that he should continue holding her hand after she was also standing.
+“You forgive me, don’t you?” she urged smilingly. “Chopin always first excites me, then sends me to sleep. You see how *you* sleep tonight!”
+The brown, velvety eyes rested upon him, from under their heavy lids, with a languorous kindliness. Her warm, large palm clasped his in frank liking.
+“I don’t want to sleep at all,” Mr. Ware was impelled to say. “I want to lie awake and think about﻿—about everything all over again.”
+She smiled drowsily. “And you’re sure you feel strong enough to walk home?”
+“Yes,” he replied, with a lingering dilatory note, which deepened upon reflection into a sigh. “Oh, yes.”
+He followed her and her candle down the magnificent stairway again. She blew the light out in the hall, and, opening the front door, stood with him for a silent moment on the threshold. Then they shook hands once more, and with a whispered good night, parted.
+Celia, returning to the blue and yellow room, lighted a cigarette and helped herself to some Benedictine in the glass which Theron had used. She looked meditatively at this little glass for a moment, turning it about in her fingers with a smile. The smile warmed itself suddenly into a joyous laugh. She tossed the glass aside, and, holding out her flowing skirts with both hands, executed a swinging pirouette in front of the gravely beautiful statue of the armless woman.
+
+===Chinese===
+
+“只是你必须帮我；你必须告诉我从哪儿起步。”
+他说话时抬起眼，好加重这话里近乎温存的恳求。一幅景象——一个哈欠，在那双多才的指头后面只遮住一半——冷了他这一篇软语，叫他满脸通红。他立刻起身。
+塞莉娅被他识破，毫不见窘。她快活地笑着，认下这过失，伸出手来，让他帮她把蜷着的脚从衣裾里解出来，扶下长榻。她的意思似乎是，她站起之后，他可以继续握着那只手。
+“你原谅我，是不是？”她含笑催问。“肖邦总是先叫我兴奋，然后叫我瞌睡。瞧你今晚*怎么*睡吧！”
+那双棕色、天鹅绒似的眼睛，从沉重的眼睑底下望着他，带着一种倦慵的好意。她温热宽大的手掌，坦然的喜欢，握着他的手。
+“我根本不想睡。”韦尔先生不由得说。“我要醒着躺着想——把一切从头到尾再想一遍。”
+她困倦地笑了。“你拿得准，你有力气走回家？”
+“拿得准。”他答，话音里带着一记迁延的拖腔，回味之下又深成一叹。“哦，拿得准。”
+他跟着她和她的蜡烛，再下一次那道堂皇的楼梯。她在门厅里吹灭烛火，开了前门，同他在门槛上静立了片刻。随后他们又握了一回手，低声道过晚安，分了手。
+塞莉娅回到那间蓝黄的屋子，点上一支烟，用塞隆用过那只杯子，给自己斟了些本笃甜酒。她若有所思地对着这只小杯望了一会儿，手指间转着它，含着笑。那笑蓦地自己暖成了欢乐的一笑。她把杯子抛在一边，双手提起飘垂的裙子，在那尊断臂女子的庄穆秀美的雕像前，甩开一场荡漾的旋舞。
 
 ### XX / 二十
 ===Original===
@@ -4135,174 +4126,14 @@ Theron went his way at a hurried pace, the sobered tones of her “goodbye” be
 两人的唇轻轻一触，一记急促得近乎敷衍的爱抚。
 塞隆脚步勿勿地去了；她那一声“再见”的沉着音调，随着那嗡嗡的圆舞曲音乐的每一小节，敲在他的心上。
 
-### XXIX / 二十九
+## Part IV / 第四部
 ===Original===
 
-The train was at a standstill somewhere, and the dull, ashen beginnings of daylight had made a first feeble start toward effacing the lamps in the car-roof, when the new day opened for Theron. A man who had just come in stopped at the seat upon which he had been stretched through the night, and, tapping him brusquely on the knee, said, “I’m afraid I must trouble you, sir.” After a moment of sleep-burdened confusion, he sat up, and the man took the other half of the seat and opened a newspaper, still damp from the press. It was morning, then.
-Theron rubbed a clear space upon the clouded window with his thumb, and looked out. There was nothing to be seen but a broad stretch of tracks, and beyond this the shadowed outlines of wagons and machinery in a yard, with a background of factory buildings.
-The atmosphere in the car was vile beyond belief. He thought of opening the window, but feared that the peremptory-looking man with the paper, who had wakened him and made him sit up, might object. They were the only people in the car who were sitting up. Backwards and forwards, on either side of the narrow aisle, the dim light disclosed recumbent forms, curled uncomfortably into corners, or sprawling at difficult angles which involved the least interference with one another. Here and there an upturned face gave a livid patch of surface for the mingled play of the gray dawn and the yellow lamplight. A ceaseless noise of snoring was in the air.
-He got up and walked to the tank of ice-water at the end of the aisle, and took a drink from the most inaccessible portion of the common tin-cup’s rim. The happy idea of going out on the platform struck him, and he acted upon it. The morning air was deliciously cool and fresh by contrast, and he filled his lungs with it again and again. Standing here, he could discern beyond the buildings to the right the faint purplish outlines of great rounded hills. Some workmen, one of them bearing a torch, were crouching along under the side of the train, pounding upon the resonant wheels with small hammers. He recalled having heard the same sound in the watches of the night, during a prolonged halt. Someone had said it was Albany. He smiled in spite of himself at the thought that Bishop Sanderson would never know about the visit he had missed.
-Swinging himself to the ground, he bent sidewise and looked forward down the long train.
+
 
 ===Chinese===
 
-火车在什么地方停着不动；白昼那迟钝的、灰白的开端，刚刚无力地起头去抹掉车顶的灯——塞隆的新的一天就这样开始了。一个刚上车的男人在他摊睡了整夜的那个座位前站住，生硬地敲敲他的膝盖：「对不起，恕我打扰，先生。」一阵睡意沉重的迷糊之后，他坐起身来；那人占了座位另一半，展开一份印机上拿下还潮着的报纸。这么说，是早晨了。
-塞隆用拇指在蒙雾的窗上擦出一块清亮，朝外望。什么也望不见，只有宽宽一片铁轨；铁轨外是一个场院里货车和机器的暗影，背景是几座厂房。
-车厢里的空气浊得难以置信。他想开窗，又怕那个叫醒他、逼他坐起、一脸专横、看着报纸的人反对。整节车厢坐着的人，只有他们两个。前后左右，窄过道两边，昏光里照出一具具横陈的身形，蜷在角落里蜷得难受，或以互相最少妨碍的角度摊成种种费劲的姿势。这里那里，一张仰着的脸给灰蒙蒙的曙色和黄灯光的混合戏法提供一块青白的画面。空气里是一片不绝的鼾声。
-他起身走到过道尽头的冰水桶边，就着公用白铁杯那最不容易沾唇的一圈杯沿，喝了一口。到月台上去站站的好主意忽然光临，他照办了。对比之下，晨间的空气凉得可口，他一再把肺灌满。站在这里，他辨出右边那排房子背后，几座浑圆大丘淡淡的紫色轮廓。几个工人，有一个挬着火把，正猫着腰在列车侧面下沿一路敲打，小锤敲得车轮铮铮作响。他记起夜里长时间停车时也听到过这声音。有人说过，那是奥尔巴尼。想到桑德森主教将永远不会知道他错过的这次拜访，他不由得笑了。
-他跳下车落到地上，侧身弯腰朝长长的列车前端张望。
-
-===Original===
-
-There were five, six, perhaps more, sleeping-cars on in front. Which one of them, he wondered﻿—and then there came the sharp “All aboard!” from the other side, and he bundled up the steps again, and entered the car as the train slowly resumed its progress.
-He was wide-awake now, and quite at his ease. He took his seat, and diverted himself by winking gravely at a little child facing him on the next seat but one. There were four other children in the family party, encamped about the tired and still sleeping mother whose back was turned to Theron. He recalled now having noticed this poor woman last night, in the first stage of his journey﻿—how she fed her brood from one of the numerous baskets piled under their feet, and brought water in a tin dish of her own from the tank to use in washing their faces with a rag, and loosened their clothes to dispose them for the night’s sleep. The face of the woman, her manner and slatternly aspect, and the general effect of her belongings, bespoke squalid ignorance and poverty. Watching her, Theron had felt curiously interested in the performance. In one sense, it was scarcely more human than the spectacle of a cat licking her kittens, or a cow giving suck to her calf. Yet, in another, was there anything more human?
-The child who had wakened before the rest regarded him with placidity, declining to be amused by his winkings, but exhibiting no other emotion. She had been playing by herself with a couple of buttons tied on a string, and after giving a civil amount of attention to Theron’s grimaces, she turned again to the superior attractions of this toy. Her self-possession, her capacity for self-entertainment, the care she took not to arouse the others, all impressed him very much. He felt in his pocket for a small coin, and, reaching forward, offered it to her. She took it calmly, bestowed a tranquil gaze upon him for a moment, and went back to the buttons. Her indifference produced an unpleasant sensation upon him somehow, and he rubbed the steaming window clear again, and stared out of it.
-The wide river lay before him, flanked by a precipitous wall of cliffs which he knew instantly must be the Palisades. There was an advertisement painted on them which he tried in vain to read. He was surprised to find they interested him so slightly. He had heard all his life of the Hudson, and especially of it just at this point.
-
-===Chinese===
-
-前头挂着五节、六节，兴许更多的卧车。哪一节里——他正想着，另一边响起一声干脆的「都上车！」，他慌忙蹿上踏级，火车缓缓开动时进了车厢。
-他现在全醒了，而且自在。他坐下，朝隔一个座位、正对着他的一个小孩子郑重其事地眨眼，自娱自乐。这一家人共五个孩子，围着疲惫而仍在酣睡的母亲扎营，母亲的背朝着塞隆。他记起来了：昨晚、旅程的第一段，他就注意到这个可怜的女人——她怎样从堆在脚边的一堆篮子里取出一只，给她的雏儿们喂食；怎样用自带的白铁盘从水桶里端水，拿一块破布给他们洗脸；又怎样解开他们的衣裳，安排他们过夜。那女人的脸、她的做派和邋遢相、她那一堆家当的总效果，道尽了下等的无知和贫穷。看着她，塞隆当时生出一种奇怪的兴趣。往一层说，这光景并不比母猫舔小猫、母牛哺牛犊更像「人」。可往另一层说，还有什么比这更「人」的呢？
-比其余孩子先醒的那个小姑娘安静地望着他，不受他眨眼的逗，也并无别的情绪。她原是自己拿着一根绳上拴的两粒纽扣玩；对塞隆的鬼脸酬答了够礼貌的一阵注视后，又转回这件玩具的更高魅力。她的自持，她自得其乐的本事，她当心不吵醒别人的细心，都给他极深的印象。他在口袋里摸出一枚小钱，探身递给她。她平静地接了，安安静静望他一瞬，又回去对付纽扣。这份淡漠不知怎么叫他有点不快；他重新擦清冒汽的窗，望了出去。
-宽阔的大河横在眼前，一侧夹着一道峭壁——他立刻认出，这必是帕利塞兹。崖壁上刷着一幅广告，他想认，认不出。他惊讶于自己竟对它们这样无动于衷。哈德逊河，尤其是这一段的哈德逊河，他听了一辈子。
-
-===Original===
-
-The reality seemed to him almost commonplace. His failure to be thrilled depressed him for the moment.
-“I suppose those *are* the Palisades?” he asked his neighbor.
-The man glanced up from his paper, nodded, and made as if to resume his reading. But his eye had caught something in the prospect through the window which arrested his attention. “By George!” he exclaimed, and lifted himself to get a clearer view.
-“What is it?” asked Theron, peering forth as well.
-“Nothing; only Barclay Wendover’s yacht is still there. There’s been a hitch of some sort. They were to have left yesterday.”
-“Is that it﻿—that long black thing?” queried Theron. “That can’t be a yacht, can it?”
-“What do you think it is?” answered the other. They were looking at a slim, narrow hull, lying at anchor, silent and motionless on the drab expanse of water. “If that ain’t a yacht, they haven’t begun building any yet. They’re taking her over to the Mediterranean for a cruise, you know﻿—around India and Japan for the winter, and home by the South Sea islands. Friend o’ mine’s in the party. Wouldn’t mind the trip myself.”
-“But do you mean to say,” asked Theron, “that that little shell of a thing can sail across the ocean? Why, how many people would she hold?”
-The man laughed. “Well,” he said, “there’s room for two sets of quadrilles in the chief saloon, if the rest keep their legs well up on the sofas. But there’s only ten or a dozen in the party this time. More than that rather get in one another’s way, especially with so many ladies on board.”
-Theron asked no more questions, but bent his head to see the last of this wonderful craft. The sight of it, and what he had heard about it, suddenly gave point and focus to his thoughts. He knew at last what it was that had lurked, formless and undesignated, these many days in the background of his dreams. The picture rose in his mind now of Celia as the mistress of a yacht. He could see her reclining in a low easy-chair upon the polished deck, with the big white sails billowing behind her, and the sun shining upon the deep blue waves, and glistening through the splash of spray in the air, and weaving a halo of glowing gold about her fair head. Ah, how the tender visions crowded now upon him!
-
-===Chinese===
-
-眼前实物在他看来几乎平淡。这一激不起激动，一时叫他沮丧。
-「我想那就是*帕利塞兹*吧？」他问邻座。
-那人从报纸上抬眼，点点头，像要接着读。可他的眼睛给窗外景致里的什么钩住了。「哎呀！」他喊出声，直起身子看得更清。
-「什么？」塞隆也凑上去张望。
-「没什么；只是巴克利·文德弗的游艇还在那儿。出了什么岔子。他们本该昨天动身的。」
-「是那个吗——那条长长的黑东西？」塞隆问。「那不会是游艇吧？」
-「您当它是什么？」对方答。他们望着的是一条细窄的船身，抛着锚，在灰蒙蒙一片水面上无声无息。「那要是游艇，世上就还没有开始造游艇。他们要开它去地中海巡游，您知道——绕印度、日本过冬，再经南洋诸岛回家。我有个朋友在船上。这趟我自己也想去。」
-「可您是说，」塞隆问，「那么一小片壳子能横渡大洋？嗐，能装多少人？」
-那人笑了。「唔，」他说，「主厅里跳两场四方舞都宽裕，只要旁人都把腿好好收在沙发上。不过这一船统共十来个人。再多就彼此碍事了，船上太太们又多。」
-塞隆不再问了，只低头目送这条奇舟的尾影。这光景，加上这一番话，突然给他的思绪安上了锋刃和焦点。他终于知道这些天来蛰伏在他梦的背景里、无形无名的东西是什么了。此刻，塞莉娅作为一条游艇的女主人的画，在他心里升了起来。他看见她斜倚在铮亮的甲板上一把低低的安乐椅里，身后大白帆鼓胀，太阳照在深蓝的波上，透过空中飞溅的浪沫闪亮，在她美好的头颅四周织出一圈灼金的光轮。啊，此刻多少温存的幻象朝他涌来！
-
-===Original===
-
-Eternal summer basked round this enchanted yacht of his fancy﻿—summer sought now in Scottish firths or Norwegian fjords, now in quaint old Southern harbors, ablaze with the hues of strange costumes and half-tropical flowers and fruits, now in faraway Oriental bays and lagoons, or among the coral reefs and palm-trees of the luxurious Pacific. He dwelt upon these new imaginings with the fervent longing of an inland-born boy. Every vague yearning he had ever felt toward saltwater stirred again in his blood at the thought of the sea﻿—with Celia.
-Why not? She had never visited any foreign land. “Sometime,” she had said, “sometime, no doubt I will.” He could hear again the wistful, musing tone of her voice. The thought had fascinations for her, it was clear. How irresistibly would it not appeal to her, presented with the added charm of a roving, vagrant independence on the high seas, free to speed in her snow-winged chariot wherever she willed over the deep, loitering in this place, or up-helm-and-away to another, with no more care or weight of responsibility than the gulls tossing through the air in her wake!
-Theron felt, rather than phrased to himself, that there would not be “ten or a dozen in the party” on that yacht. Without defining anything in his mind, he breathed in fancy the same bold ocean breeze which filled the sails, and toyed with Celia’s hair; he looked with her as she sat by the rail, and saw the same waves racing past, the same vast dome of cloud and ether that were mirrored in her brown eyes, and there was no one else anywhere near them. Even the men in sailors’ clothes, who would be pulling at ropes, or climbing up tarred ladders, kept themselves considerately outside the picture. Only Celia sat there, and at her feet, gazing up again into her face as in the forest, the man whose whole being had been consecrated to her service, her worship, by the kiss.
-“You’ve passed it now. I was trying to point out the Jumel house to you﻿—where Aaron Burr lived, you know.”
-Theron roused himself from his daydream, and nodded with a confused smile at his neighbor. “Thanks,” he faltered; “I didn’t hear you. The train makes such a noise, and I must have been dozing.”
-He looked about him. The night aspect, as of a tramps’ lodging-house, had quite disappeared from the car.
-
-===Chinese===
-
-永恒的夏天烘着他幻想里这条魔舟——夏天一时寻到苏格兰的峡湾或挪威的湾汊，一时寻到古雅的南方旧港，异装、半热带的花果烧出一片斑斓，一时又寻到遥远的东方的海湾与潟湖，或太平洋奢靡的珊瑚礁和棕榈之间。他怀着一个内陆生身的孩子那滚烫的渴望，沉入这些新想象。他生平对咸水的一切模糊的渴慕，一想到海——同塞莉娅在一起的海——又在他血里翻腾。
-为什么不？她从没有去过任何异邦。「有朝一日，」她说过，「有朝一日，毫无疑问我会去的。」她那怅惘的、出神的话音，他又听见了。这个念头于她自有魔力，这是明白的。倘若再添上一层妩媚——公海上漂泊自在的独立，乘着她那雪翼的战车，在深渊上随意飞驰，此处流连，或一转舵便扬长而去，无忧无虑、无责无任，像尾随她的一路海鸥——那时它将怎样不可抗拒地打动她！
-塞隆感到——毋宁说没有形诸语言地觉到——那条游艇上不会有「十来个人」。他心里虽然没有定义出什么，想象里却已吸进同一股鼓帆的、撩着塞莉娅头发的剽悍的海洋的风；他同她一道凭栏而坐，看同样竞逐的浪、同样云与苍穹的巨穹——都映在她棕色的眼睛里；四近再没有一个人。连那些穿水手服、要拉缆绳、要爬柏油梯子的人，也都体贴地留在了画框外。只有塞莉娅坐在那里；在她脚边，像林中那样重新仰望着她的脸的，是那个因那一吻而全身心献给她、供奉她的男人。
-「已经开过去了。我本想指给您看朱梅尔宅——阿伦·伯尔住过的地方，您知道的。」
-塞隆从白日梦里惊起，含着一个慌乱的笑朝邻座点头。「谢谢，」他嗫嚅；「我没听见。车太吵，我准是打盹了。」
-他四下看看。车厢那副流民收容所似的夜相，已荡然无存。
-
-===Original===
-
-Everybody was sitting up; and the more impatient were beginning to collect their bundles and handbags from the racks and floor. An expressman came through, jangling a huge bunch of brass checks on leathern thongs over his arm, and held parley with passengers along the aisle. Outside, citified streets, with stores and factories, were alternating in the moving panorama with open fields; and, even as he looked, these vacant spaces ceased altogether, and successive regular lines of pavement, between two tall rows of houses all alike, began to stretch out, wheel to the right, and swing off out of view, for all the world like the avenues of hop-poles he remembered as a boy. Then was a long tunnel, its darkness broken at stated intervals by brief bursts of daylight from overhead, and out of this all at once the train drew up its full length in some vast, vaguely lighted enclosure, and stopped.
-“Yes, this is New York,” said the man, folding up his paper, and springing to his feet. The narrow aisle was filled with many others who had been prompter still; and Theron stood, bag in hand, waiting till this energetic throng should have pushed itself bodily past him forth from the car. Then he himself made his way out, drifting with a sense of helplessness in their resolute wake. There rose in his mind the sudden conviction that he would be too late. All the passengers in the forward sleepers would be gone before he could get there. Yet even this terror gave him no new power to get ahead of anybody else in the tightly packed throng.
-Once on the broad platform, the others started off briskly; they all seemed to know just where they wanted to go, and to feel that no instant of time was to be lost in getting there. Theron himself caught some of this urgent spirit, and hurled himself along in the throng with reckless haste, knocking his bag against peoples’ legs, but never pausing for apology or comment until he found himself abreast of the locomotive at the head of the train. He drew aside from the main current here, and began searching the platform, far and near, for those he had travelled so far to find.
-The platform emptied itself. Theron lingered on in puzzled hesitation, and looked about him.
-
-===Chinese===
-
-人人都坐起来了；性急的已开始从行李架和地板上归拢包袱提袋。一个快递员穿堂而过，臂上搭着皮条，皮条上一大把黄铜号牌哗啷作响，沿过道同乘客们交涉。窗外，城市化的街衢，店铺和厂房，在活动的全景里同开阔的田野交替闪过；就在他望着的当儿，空地全然绝迹了，两排一模一样的高房子中间，一线一线整齐的人行道接连铺开，向右一转，摆出视野，活脱是他儿时记得的一排排支啤酒花的杆子。随后是一条长隧道，黑暗按时被头顶漏下的一阵阵短促日光打断；出了隧道，火车忽然在某座硕大无朋、灯光幽微的围场里拉直全身，停住了。
-「是，这就是纽约，」那人折起报纸，一跃而起。窄过道里挤满了动作更快的人；塞隆提着提包站着，等这股劲头十足的人潮把他从车厢里挤过去。随后他也出了车，随在他们的洪流后头，带着一种无助之感漂着。他心里陡然起了个确信：他要迟了。等他赶到，前头卧车里的乘客早走光了。可这恐怖也没有给他新的力气，叫他在挤得严严实实的人潮里超过任何一个人。
-一上宽大的月台，别人都撒腿疾走；他们个个像是知道自己要去哪儿，也知道一刻也耽误不得。塞隆自己也沾上了几分这急迫的气性，不管不顾地随着人潮猛冲，提包磕在人家腿上，也不停下道歉或解释，直到发现自己已同列车头的机车并齐。他从主流里闪出来，开始远远近近在月台上搜寻他跑了这么远要找的人。
-月台空了。塞隆怔怔地踌躇着，流连不去，四下张望。
-
-===Original===
-
-In the whole immense station, with its acres of tracks and footways, and its incessantly shifting processions of people, there was visible nobody else who seemed also in doubt, or who appeared capable of sympathizing with indecision in any form. Another train came in, some way over to the right, and before it had fairly stopped, swarms of eager men began boiling out of each end of each car, literally precipitating themselves over one another, it seemed to Theron, in their excited dash down the steps. As they caught their footing below, they started racing pell-mell down the platform to its end; there he saw them, looking more than ever like clustered bees in the distance, struggling vehemently in a dense mass up a staircase in the remote corner of the building.
-“What are those folks running for? Is there a fire?” he asked an amiable-faced young mulatto, in the uniform of the sleeping-car service, who passed him with some light handbags.
-“No; they’s Harlem people, I guess﻿—jes’ catchin’ the Elevated﻿—that’s all, sir,” he answered obligingly.
-At the moment some passengers emerged slowly from one of the sleeping-cars, and came loitering toward him.
-“Why, are there people still in these cars?” he asked eagerly. “Haven’t they all gone?”
-“Some has; some ain’t,” the porter replied. “They most generally take their time about it. They ain’t no hurry, so long’s they get out ’fore we’re drawn round to the drill-yard.”
-There was still hope, then. Theron took up his bag and walked forward, intent upon finding some place from which he could watch unobserved the belated stragglers issuing from the sleeping-cars. He started back all at once, confronted by a semicircle of violent men with whips and badges, who stunned his hearing by a sudden vociferous outburst of shouts and yells. They made furious gestures at him with their whips and fists, to enforce the incoherent babel of their voices; and in these gestures, as in their faces and cries, there seemed a great deal of menace and very little invitation. There was a big policeman sauntering near by, and Theron got the idea that it was his presence alone which protected him from open violence at the hands of these savage hackmen. He tightened his clutch on his valise, and, turning his back on them and their uproar, tried to brave it out and stand where he was.
-
-===Chinese===
-
-整个巨大的车站，连同它几英亩的轨道和走道、川流不息变换着的人队，再看不见一个像是也在踌躇的人，也看不见一个能对任何形式的犹豫寄予同情的人。又一列火车开进来，在右边不远；还没停稳，一窝窝急切的男人已从每节车厢的两头滚出来，照塞隆看，简直是争先恐后、彼此践着地扑下踏级。脚一沾地，他们便没命地沿着月台朝尽头跑去；在那里，他望见他们——远看愈发像团团蜂群——在建筑物远处一角，密密匝匝地挣扎着挤上一道楼梯。
-「那些人跑什么？失火了吗？」他问一个和气的年轻混血儿——穿卧车号衣、提着几件轻便行李从他身边过。
-「不；是哈莱姆那边的人，我猜——赶高架车——就这个，先生，」那人殷勤地答。
-正这时，几名乘客从一节卧车里慢吞吞出来，朝他这边踱来。
-「怎么，这些车里还有人？」他急切地问。「不是全下了么？」
-「下了些；没下些，」搬运工答。「他们多半磨磨蹭蹭。不急——只要赶在车厢拖去调车场之前下来就成。」
-这么说，还有指望。塞隆提起提包往前走，一心寻一处地方，好悄悄观望卧车里迟下来的掉队者。他猛地缩回来：面前是一个半圆形的一群凶悍的人，执鞭的执鞭，戴徽章的戴徽章，一声爆发的呼喊嚎叫震聋了他的耳朵。他们朝他挥鞭舞拳，施行嗓音的杂沓轰炸；那些手势里，也像那些脸和喊声里，威胁极多，邀请极少。附近一个块头很大的警察在闲逛；塞隆认定，全亏这警察在，那群野蛮的马车夫才没对他动粗。他把提包攬得更紧，背过身去背对那片喧哗，硬撑着站在原地。
-
-===Original===
-
-But the policeman came lounging slowly toward him, with such authority in his swaying gait, and such urban omniscience written all over his broad, sandy face, that he lost heart, and beat an abrupt retreat off to the right, where there were a number of doorways, near which other people had ventured to put down baggage on the floor.
-Here, somewhat screened from observation, he stood for a long time, watching at odd moments the ceaselessly varying phases of the strange scene about him, but always keeping an eye on the train he had himself arrived in. It was slow and dispiriting work. A dozen times his heart failed him, and he said to himself mournfully that he had had his journey for nothing. Then some new figure would appear, alighting from the steps of a sleeper, and hope revived in his breast.
-At last, when over half an hour of expectancy had been marked off by the big clock overhead, his suspense came to an end. He saw Father Forbes’ erect and substantial form, standing on the car platform nearest of all, balancing himself with his white hands on the rails, waiting for something. Then after a little he came down, followed by a black porter, whose arms were burdened by numerous bags and parcels. The two stood a minute or so more in hesitation at the side of the steps. Then Celia descended, and the three advanced.
-The importance of not being discovered was uppermost in Theron’s mind, now that he saw them actually coming toward him. He had avoided this the previous evening, in the Octavius depot, with some skill, he flattered himself. It gave him a pleasurable sense of being a man of affairs, almost a detective, to be confronted by the necessity now of baffling observation once again. He was still rather without plans for keeping them in view, once they left the station. He had supposed that he would be able to hear what hotel they directed their driver to take them to, and, failing that, he had fostered a notion, based upon a story he had read when a boy, of throwing himself into another carriage, and bidding his driver to pursue them in hot haste, and on his life not fail to track them down. These devices seemed somewhat empty, now that the urgent moment was at hand; and as he drew back behind some other loiterers, out of view, he sharply racked his wits for some way of coping with this most pressing problem.
-
-===Chinese===
-
-可那警察朝他这边懒洋洋踱来——摇摆的步子里那样有威，宽阔的沙色脸上写满了都市的全知——他泄了气，仓皇向右退却；那边有几道门洞，门洞近旁已有别人斗胆把行李放在地上。
-在这里，稍稍避人耳目，他站了很久，不时望一眼四周奇景那变幻不休的局面，眼睛却始终不离他自己乘来的那列车。这是缓慢而丧气的差事。有一打次他心里告饶，哀哀地对自己说：这趟算白跑了。随后一个新身影从某节卧车踏级上下来，希望又在胸口复活。
-末了，头顶大钟把半个多钟头的期待刻完，他的悬念到头了。他看见福布斯神父那挺拔敦实的身影，立在最近的一节车厢平台上，两只白手扶着栏杆，在等什么。过了一会他下来，后面跟着个黑人搬运工，两臂挂满大大小小的提包包裹。两人在踏级旁又迟疑了一分钟左右。随后塞莉娅下了车，三人朝前走来。
-既见他们真的朝自己走来，塞隆心里最要紧的，是别被发现。昨晚在奥克塔维乌斯车站，他自诩颇有手腕地避开了这一层。此刻又一次面临瞒过耳目的必要，他生出一种愉快的自我感觉：自己是个办大事的人，几乎是名侦探。只是，一旦他们出了车站，他还没有像样的办法盯住他们。他原以为自己能听见他们吩咐车夫去哪家旅馆；再不济，他还培育着一个念头，典出儿时读过的一个故事：把自己摔进另一辆车，喝令自己的车夫穷追，拼了命也不许跟丢。此刻紧急关头在即，这些招数都显得空空如也；他缩到另外几个闲人背后，避开视线，苦苦绞着脑汁，想找出应付这桩最紧迫难题的法子。
-
-===Original===
-
-It turned out, however, that there was no difficulty at all. Father Forbes and Celia seemed to have no use for the hackmen, but moved straight forward toward the street, through the doorway next to that in which Theron cowered. He stole round, and followed them at a safe distance, making Celia’s hat, and the portmanteau perched on the shoulder of the porter behind her, his guides. To his surprise, they still kept on their course when they had reached the sidewalk, and went over the pavement across an open square which spread itself directly in front of the station. Hanging as far behind as he dared, he saw them pass to the other sidewalk diagonally opposite, proceed for a block or so along this, and then separate at a corner. Celia and the negro lad went down a side street, and entered the door of a vast, tall redbrick building which occupied the whole block. The priest, turning on his heel, came back again and went boldly up the broad steps of the front entrance to this same structure, which Theron now discovered to be the Murray Hill Hotel.
-Fortune had indeed favored him. He not only knew where they were, but he had been himself a witness to the furtive way in which they entered the house by different doors. Nothing in his own limited experience of hotels helped him to comprehend the notion of a separate entrance for ladies and their luggage. He did not feel quite sure about the significance of what he had observed, in his own mind. But it was apparent to him that there was something underhanded about it.
-After lingering awhile on the steps of the hotel, and satisfying himself by peeps through the glass doors that the coast was clear, he ventured inside. The great corridor contained many people, coming, going, or standing about, but none of them paid any attention to him. At last he made up his mind, and beckoned a colored boy to him from a group gathered in the shadows of the big central staircase. Explaining that he did not at that moment wish a room, but desired to leave his bag, the boy took him to a cloakroom, and got him a check for the thing. With this in his pocket he felt himself more at his ease, and turned to walk away.
-
-===Chinese===
-
-结果是，根本没有一点难处。福布斯神父同塞莉娅像是用不着马车夫，径直朝街上去，穿的正是塞隆缩身的那道门洞隔壁一道门。他绕将过去，隔一段稳妥的距离跟着，拿塞莉娅的帽子、和她身后黑搬运工肩上蹲着的旅行袋当路标。叫他意外的是，上了人行道他们仍不改道，径直穿过车站正前方铺开的一片广场。他把胆子放到的最远处吊着，看他们走到对角的人行道，沿街走了一个街区光景，在一个街角分手。塞莉娅同那黑小伙走进一条小街，进了占地整整一个街区的一座高大的红砖大厦的门。神父则脚跟一转，踱了回来，大摇大摆登上同一座建筑正门的宽台阶——塞隆此刻才发现，这是默里山旅馆。
-运气实在帮了他。他不但知道了他们在哪里，还亲眼作证了他们分从两道门、鬼鬼祟祟进这宅子的方式。他自己有限的旅馆阅历，帮不上他理解「太太们同行李另有一处入口」这层章程。他心里对自己所见的意义，还拿不太准。可他看得分明：这里头有点偷偷摸摸。
-他在旅馆台阶上巡巡了一阵，隔着玻璃门张了几眼、确认风平浪静之后，大着胆子进了里面。大走廊里人来人往，或立或行，谁也没有注意他。末了他打定主意，从大楼梯底下阴影里聚着的一群人中间唤出一个有色男孩来。他说明此刻还不要房间、只想寄存提包，男孩领他到衣帽间，替他领了块号牌。号牌入口袋，他自觉更安定了，转身要走。
-
-===Original===
-
-Then suddenly he wheeled, and, bending his body over the counter of the cloakroom, astonished the attendant inside by the eagerness with which he scrutinized the piled rows of portmanteaus, trunks, overcoats, and bundles in the little enclosure.
-“What is it you want? Here’s your bag, if you’re looking for that,” this man said to him.
-“No, thanks; it’s nothing,” replied Theron, straightening himself again. He had had a narrow escape. Father Forbes and Celia, walking side by side, had come down the small passage in which he stood, and had passed him so closely that he had felt her dress brush against him. Fortunately he had seen them in time, and by throwing himself half into the cloakroom, had rendered recognition impossible.
-He walked now in the direction they had taken, till he came to the polite colored man at an open door on the left, who was bowing people into the breakfast room. Standing in the doorway, he looked about him till his eye lighted upon his two friends, seated at a small table by a distant window, with a black waiter, card in hand, bending over in consultation with them.
-Returning to the corridor, he made bold now to march up to the desk and examine the register. The priest’s name was not there. He found only the brief entry, “Miss Madden, Octavius,” written, not by her, but by Father Forbes. On the line were two numbers in pencil, with an “and” between them. An indirect question to one of the clerks helped him to an explanation of this. When there were two numbers, it meant that the guest in question had a parlor as well as a bedroom.
-Here he drew a long, satisfied breath, and turned away. The first half of his quest stood completed﻿—and that much more fully and easily than he had dared to hope. He could not but feel a certain new respect for himself as a man of resource and energy. He had demonstrated that people could not fool with him with impunity.
-It remained to decide what he would do with his discovery, now that it had been so satisfactorily made. As yet, he had given this hardly a thought. Even now, it did not thrust itself forward as a thing demanding instant attention. It was much more important, first of all, to get a good breakfast. He had learned that there was another and less formal eating-place, downstairs in the basement by the bar, with an entrance from the street.
-
-===Chinese===
-
-忽然他又急转身，伏在衣帽间的柜台上，把里头管事的吓了一跳——他检视那小间里一排排堆着的旅行袋、衣箱、大衣和包袱，那份急切叫人吃惊。
-「您要什么？找提包吗？在这儿呢。」里头那人对他说。
-「不，谢谢；没什么，」塞隆答，重新直起身。他险些暴露。福布斯神父同塞莉娅并肩走进了他站着的这条小过道，同他擦得那样近，他觉出她的衣裳扫过了他。幸而他看见得早，半个身子抢进衣帽间，叫人无从辨认。
-他朝他们去的方向走去，到左手一道敞开的门前——门边一位客气的有色人正躬身把人往早餐室里让。他立在门口张望，直到眼睛落在他那两位朋友身上：坐在远窗边一张小桌旁，一名黑侍者手持菜单，俯身同他们商量。
-他回到走廊，此刻胆子壮了，径直走到账台前翻看旅客登记簿。神父的名字不在。他只寻到短短一行：「马登小姐，奥克塔维乌斯」——不是她写的，是福布斯神父的笔迹。这一行上有两个铅笔写的房号，中间一个「及」。向一名职员拐着弯一问，他得到了解释：两个号，意思是这位客人除卧室外还带一间客厅。
-他到这里长长地、满意地吸了一口气，转身走开。追寻的前一半宣告完成——比他敢想的还圆满、还轻易。他不能不对自己生出几分新的敬意：一个有办法、有魄力的人。他已证明：同他闹着玩，是没有好下场的。
-剩下的是决定：这发现既已如此可喜地到手，拿它怎么办。这一点他几乎还没有想过。就是此刻，它也没有作为一件亟待料理的事挤上前。更要紧的，首先是吃一顿好早饭。他打听到楼下、酒台旁边的地下室里另有一家不那么拘礼的吃食店，还有一道临街的门。
-
-===Original===
-
-He walked down by the inner stairway instead, feeling himself already at home in the big hotel. He ordered an ample breakfast, and came out while it was being served to wash and have his boots blacked, and he gave the man a quarter of a dollar. His pockets were filled with silver quarters, half-dollars, and dollars almost to a burdensome point, and in his valise was a bag full of smaller change, including many rolls of copper cents which Alice always counted and packed up on Mondays. In the hurry of leaving he had brought with him the church collections for the past two weeks. It occurred to him that he must keep a strict account of his expenditure. Meanwhile he gave ten cents to another man in a silk-sleeved cardigan jacket, who had merely stood by and looked at him while his boots were being polished. There was a sense of metropolitan affluence in the very atmosphere.
-The little table in the adjoining room, on which Theron found his meal in waiting for him, seemed a vision of delicate napery and refined appointments in his eyes. He was wolfishly hungry, and the dishes he looked upon gave him back assurances by sight and smell that he was very happy as well. The servant in attendance had an extremely white apron and a kindly black face. He bowed when Theron looked at him, with the air of a lifelong admirer and humble friend.
-“I suppose you’ll have claret with your breakfast, sir?” he remarked, as if it were a matter of course.
-“Why, certainly,” answered Theron, stretching his legs contentedly under the table, and tucking the corner of his napkin in his neckband.﻿—“Certainly, my good man.”
-
-===Chinese===
-
-他改从里面的楼梯下去，觉得自己在这家大旅馆里已经是熟客了。他点了丰盛的早饭，趁上菜的工夫出去洗脸、擦皮鞋，给了那人两毛五。他口袋里的两毛五、五毛、一块的银币，多到几乎成了负担；提包里还有一小袋零钱，包括好几十卷铜子——艾丽斯每逢星期一都要数好包起的那种。临走匆忙，他把过去两个星期的教会捐项都带在了身上。他想到必须把开销记一笔严账。这中间他又给另一个穿丝袖开衫的男人一角钱——那人在他擦鞋时只是站在旁边看着他。空气里都洋溢着大都会的富足。
-隔壁小间里那张小桌——塞隆的早饭正在那里候着他——在他眼里俨然一幕精致布巾和雅洁陈设的幻象。他饿得像狼；望着那些菜肴，凭看和闻，它们又向他保证：他很幸福。伺候的侍者系一条极白的围裙，一张和善的黑脸。塞隆看他时，他一躬身，一副毕生崇拜者和谦卑朋友的气派。
-「我想，先生，早餐您要用一点克莱雷特酒吧？」他说，仿佛这是当然的事。
-「哦，当然，」塞隆答，惬意地在桌下伸开腿，把餐巾一角掖进领口——「当然，我的好伙计。」
+第四部
 
 ### XXV / 二十五
 ===Original===
@@ -5019,6 +4850,175 @@ An hour later, with hat and overcoat on, and his valise in his hand, he stood on
 「永远别再记得它，塞隆，只要——只要——」
 她说话时他站起身，绕过桌子到她坐的地方，俰下身去，用一个吻堵住了那句嗫嚅的话。他上一回吻她，是什么时候来着？仿佛隔了几年、几个世代。
 一个钟头后，他戴好帽子、穿好大衣，提着旅行包，站在牧师住宅的门阶上，转身没入黑暗之前，又吻了她一回。出了院门、双脚笃笃踏上木板人行道时，他直想吹口哨。生平仿佛从不曾这样神清气爽过。
+
+### XXIX / 二十九
+===Original===
+
+The train was at a standstill somewhere, and the dull, ashen beginnings of daylight had made a first feeble start toward effacing the lamps in the car-roof, when the new day opened for Theron. A man who had just come in stopped at the seat upon which he had been stretched through the night, and, tapping him brusquely on the knee, said, “I’m afraid I must trouble you, sir.” After a moment of sleep-burdened confusion, he sat up, and the man took the other half of the seat and opened a newspaper, still damp from the press. It was morning, then.
+Theron rubbed a clear space upon the clouded window with his thumb, and looked out. There was nothing to be seen but a broad stretch of tracks, and beyond this the shadowed outlines of wagons and machinery in a yard, with a background of factory buildings.
+The atmosphere in the car was vile beyond belief. He thought of opening the window, but feared that the peremptory-looking man with the paper, who had wakened him and made him sit up, might object. They were the only people in the car who were sitting up. Backwards and forwards, on either side of the narrow aisle, the dim light disclosed recumbent forms, curled uncomfortably into corners, or sprawling at difficult angles which involved the least interference with one another. Here and there an upturned face gave a livid patch of surface for the mingled play of the gray dawn and the yellow lamplight. A ceaseless noise of snoring was in the air.
+He got up and walked to the tank of ice-water at the end of the aisle, and took a drink from the most inaccessible portion of the common tin-cup’s rim. The happy idea of going out on the platform struck him, and he acted upon it. The morning air was deliciously cool and fresh by contrast, and he filled his lungs with it again and again. Standing here, he could discern beyond the buildings to the right the faint purplish outlines of great rounded hills. Some workmen, one of them bearing a torch, were crouching along under the side of the train, pounding upon the resonant wheels with small hammers. He recalled having heard the same sound in the watches of the night, during a prolonged halt. Someone had said it was Albany. He smiled in spite of himself at the thought that Bishop Sanderson would never know about the visit he had missed.
+Swinging himself to the ground, he bent sidewise and looked forward down the long train.
+
+===Chinese===
+
+火车在什么地方停着不动；白昼那迟钝的、灰白的开端，刚刚无力地起头去抹掉车顶的灯——塞隆的新的一天就这样开始了。一个刚上车的男人在他摊睡了整夜的那个座位前站住，生硬地敲敲他的膝盖：「对不起，恕我打扰，先生。」一阵睡意沉重的迷糊之后，他坐起身来；那人占了座位另一半，展开一份印机上拿下还潮着的报纸。这么说，是早晨了。
+塞隆用拇指在蒙雾的窗上擦出一块清亮，朝外望。什么也望不见，只有宽宽一片铁轨；铁轨外是一个场院里货车和机器的暗影，背景是几座厂房。
+车厢里的空气浊得难以置信。他想开窗，又怕那个叫醒他、逼他坐起、一脸专横、看着报纸的人反对。整节车厢坐着的人，只有他们两个。前后左右，窄过道两边，昏光里照出一具具横陈的身形，蜷在角落里蜷得难受，或以互相最少妨碍的角度摊成种种费劲的姿势。这里那里，一张仰着的脸给灰蒙蒙的曙色和黄灯光的混合戏法提供一块青白的画面。空气里是一片不绝的鼾声。
+他起身走到过道尽头的冰水桶边，就着公用白铁杯那最不容易沾唇的一圈杯沿，喝了一口。到月台上去站站的好主意忽然光临，他照办了。对比之下，晨间的空气凉得可口，他一再把肺灌满。站在这里，他辨出右边那排房子背后，几座浑圆大丘淡淡的紫色轮廓。几个工人，有一个挬着火把，正猫着腰在列车侧面下沿一路敲打，小锤敲得车轮铮铮作响。他记起夜里长时间停车时也听到过这声音。有人说过，那是奥尔巴尼。想到桑德森主教将永远不会知道他错过的这次拜访，他不由得笑了。
+他跳下车落到地上，侧身弯腰朝长长的列车前端张望。
+
+===Original===
+
+There were five, six, perhaps more, sleeping-cars on in front. Which one of them, he wondered﻿—and then there came the sharp “All aboard!” from the other side, and he bundled up the steps again, and entered the car as the train slowly resumed its progress.
+He was wide-awake now, and quite at his ease. He took his seat, and diverted himself by winking gravely at a little child facing him on the next seat but one. There were four other children in the family party, encamped about the tired and still sleeping mother whose back was turned to Theron. He recalled now having noticed this poor woman last night, in the first stage of his journey﻿—how she fed her brood from one of the numerous baskets piled under their feet, and brought water in a tin dish of her own from the tank to use in washing their faces with a rag, and loosened their clothes to dispose them for the night’s sleep. The face of the woman, her manner and slatternly aspect, and the general effect of her belongings, bespoke squalid ignorance and poverty. Watching her, Theron had felt curiously interested in the performance. In one sense, it was scarcely more human than the spectacle of a cat licking her kittens, or a cow giving suck to her calf. Yet, in another, was there anything more human?
+The child who had wakened before the rest regarded him with placidity, declining to be amused by his winkings, but exhibiting no other emotion. She had been playing by herself with a couple of buttons tied on a string, and after giving a civil amount of attention to Theron’s grimaces, she turned again to the superior attractions of this toy. Her self-possession, her capacity for self-entertainment, the care she took not to arouse the others, all impressed him very much. He felt in his pocket for a small coin, and, reaching forward, offered it to her. She took it calmly, bestowed a tranquil gaze upon him for a moment, and went back to the buttons. Her indifference produced an unpleasant sensation upon him somehow, and he rubbed the steaming window clear again, and stared out of it.
+The wide river lay before him, flanked by a precipitous wall of cliffs which he knew instantly must be the Palisades. There was an advertisement painted on them which he tried in vain to read. He was surprised to find they interested him so slightly. He had heard all his life of the Hudson, and especially of it just at this point.
+
+===Chinese===
+
+前头挂着五节、六节，兴许更多的卧车。哪一节里——他正想着，另一边响起一声干脆的「都上车！」，他慌忙蹿上踏级，火车缓缓开动时进了车厢。
+他现在全醒了，而且自在。他坐下，朝隔一个座位、正对着他的一个小孩子郑重其事地眨眼，自娱自乐。这一家人共五个孩子，围着疲惫而仍在酣睡的母亲扎营，母亲的背朝着塞隆。他记起来了：昨晚、旅程的第一段，他就注意到这个可怜的女人——她怎样从堆在脚边的一堆篮子里取出一只，给她的雏儿们喂食；怎样用自带的白铁盘从水桶里端水，拿一块破布给他们洗脸；又怎样解开他们的衣裳，安排他们过夜。那女人的脸、她的做派和邋遢相、她那一堆家当的总效果，道尽了下等的无知和贫穷。看着她，塞隆当时生出一种奇怪的兴趣。往一层说，这光景并不比母猫舔小猫、母牛哺牛犊更像「人」。可往另一层说，还有什么比这更「人」的呢？
+比其余孩子先醒的那个小姑娘安静地望着他，不受他眨眼的逗，也并无别的情绪。她原是自己拿着一根绳上拴的两粒纽扣玩；对塞隆的鬼脸酬答了够礼貌的一阵注视后，又转回这件玩具的更高魅力。她的自持，她自得其乐的本事，她当心不吵醒别人的细心，都给他极深的印象。他在口袋里摸出一枚小钱，探身递给她。她平静地接了，安安静静望他一瞬，又回去对付纽扣。这份淡漠不知怎么叫他有点不快；他重新擦清冒汽的窗，望了出去。
+宽阔的大河横在眼前，一侧夹着一道峭壁——他立刻认出，这必是帕利塞兹。崖壁上刷着一幅广告，他想认，认不出。他惊讶于自己竟对它们这样无动于衷。哈德逊河，尤其是这一段的哈德逊河，他听了一辈子。
+
+===Original===
+
+The reality seemed to him almost commonplace. His failure to be thrilled depressed him for the moment.
+“I suppose those *are* the Palisades?” he asked his neighbor.
+The man glanced up from his paper, nodded, and made as if to resume his reading. But his eye had caught something in the prospect through the window which arrested his attention. “By George!” he exclaimed, and lifted himself to get a clearer view.
+“What is it?” asked Theron, peering forth as well.
+“Nothing; only Barclay Wendover’s yacht is still there. There’s been a hitch of some sort. They were to have left yesterday.”
+“Is that it﻿—that long black thing?” queried Theron. “That can’t be a yacht, can it?”
+“What do you think it is?” answered the other. They were looking at a slim, narrow hull, lying at anchor, silent and motionless on the drab expanse of water. “If that ain’t a yacht, they haven’t begun building any yet. They’re taking her over to the Mediterranean for a cruise, you know﻿—around India and Japan for the winter, and home by the South Sea islands. Friend o’ mine’s in the party. Wouldn’t mind the trip myself.”
+“But do you mean to say,” asked Theron, “that that little shell of a thing can sail across the ocean? Why, how many people would she hold?”
+The man laughed. “Well,” he said, “there’s room for two sets of quadrilles in the chief saloon, if the rest keep their legs well up on the sofas. But there’s only ten or a dozen in the party this time. More than that rather get in one another’s way, especially with so many ladies on board.”
+Theron asked no more questions, but bent his head to see the last of this wonderful craft. The sight of it, and what he had heard about it, suddenly gave point and focus to his thoughts. He knew at last what it was that had lurked, formless and undesignated, these many days in the background of his dreams. The picture rose in his mind now of Celia as the mistress of a yacht. He could see her reclining in a low easy-chair upon the polished deck, with the big white sails billowing behind her, and the sun shining upon the deep blue waves, and glistening through the splash of spray in the air, and weaving a halo of glowing gold about her fair head. Ah, how the tender visions crowded now upon him!
+
+===Chinese===
+
+眼前实物在他看来几乎平淡。这一激不起激动，一时叫他沮丧。
+「我想那就是*帕利塞兹*吧？」他问邻座。
+那人从报纸上抬眼，点点头，像要接着读。可他的眼睛给窗外景致里的什么钩住了。「哎呀！」他喊出声，直起身子看得更清。
+「什么？」塞隆也凑上去张望。
+「没什么；只是巴克利·文德弗的游艇还在那儿。出了什么岔子。他们本该昨天动身的。」
+「是那个吗——那条长长的黑东西？」塞隆问。「那不会是游艇吧？」
+「您当它是什么？」对方答。他们望着的是一条细窄的船身，抛着锚，在灰蒙蒙一片水面上无声无息。「那要是游艇，世上就还没有开始造游艇。他们要开它去地中海巡游，您知道——绕印度、日本过冬，再经南洋诸岛回家。我有个朋友在船上。这趟我自己也想去。」
+「可您是说，」塞隆问，「那么一小片壳子能横渡大洋？嗐，能装多少人？」
+那人笑了。「唔，」他说，「主厅里跳两场四方舞都宽裕，只要旁人都把腿好好收在沙发上。不过这一船统共十来个人。再多就彼此碍事了，船上太太们又多。」
+塞隆不再问了，只低头目送这条奇舟的尾影。这光景，加上这一番话，突然给他的思绪安上了锋刃和焦点。他终于知道这些天来蛰伏在他梦的背景里、无形无名的东西是什么了。此刻，塞莉娅作为一条游艇的女主人的画，在他心里升了起来。他看见她斜倚在铮亮的甲板上一把低低的安乐椅里，身后大白帆鼓胀，太阳照在深蓝的波上，透过空中飞溅的浪沫闪亮，在她美好的头颅四周织出一圈灼金的光轮。啊，此刻多少温存的幻象朝他涌来！
+
+===Original===
+
+Eternal summer basked round this enchanted yacht of his fancy﻿—summer sought now in Scottish firths or Norwegian fjords, now in quaint old Southern harbors, ablaze with the hues of strange costumes and half-tropical flowers and fruits, now in faraway Oriental bays and lagoons, or among the coral reefs and palm-trees of the luxurious Pacific. He dwelt upon these new imaginings with the fervent longing of an inland-born boy. Every vague yearning he had ever felt toward saltwater stirred again in his blood at the thought of the sea﻿—with Celia.
+Why not? She had never visited any foreign land. “Sometime,” she had said, “sometime, no doubt I will.” He could hear again the wistful, musing tone of her voice. The thought had fascinations for her, it was clear. How irresistibly would it not appeal to her, presented with the added charm of a roving, vagrant independence on the high seas, free to speed in her snow-winged chariot wherever she willed over the deep, loitering in this place, or up-helm-and-away to another, with no more care or weight of responsibility than the gulls tossing through the air in her wake!
+Theron felt, rather than phrased to himself, that there would not be “ten or a dozen in the party” on that yacht. Without defining anything in his mind, he breathed in fancy the same bold ocean breeze which filled the sails, and toyed with Celia’s hair; he looked with her as she sat by the rail, and saw the same waves racing past, the same vast dome of cloud and ether that were mirrored in her brown eyes, and there was no one else anywhere near them. Even the men in sailors’ clothes, who would be pulling at ropes, or climbing up tarred ladders, kept themselves considerately outside the picture. Only Celia sat there, and at her feet, gazing up again into her face as in the forest, the man whose whole being had been consecrated to her service, her worship, by the kiss.
+“You’ve passed it now. I was trying to point out the Jumel house to you﻿—where Aaron Burr lived, you know.”
+Theron roused himself from his daydream, and nodded with a confused smile at his neighbor. “Thanks,” he faltered; “I didn’t hear you. The train makes such a noise, and I must have been dozing.”
+He looked about him. The night aspect, as of a tramps’ lodging-house, had quite disappeared from the car.
+
+===Chinese===
+
+永恒的夏天烘着他幻想里这条魔舟——夏天一时寻到苏格兰的峡湾或挪威的湾汊，一时寻到古雅的南方旧港，异装、半热带的花果烧出一片斑斓，一时又寻到遥远的东方的海湾与潟湖，或太平洋奢靡的珊瑚礁和棕榈之间。他怀着一个内陆生身的孩子那滚烫的渴望，沉入这些新想象。他生平对咸水的一切模糊的渴慕，一想到海——同塞莉娅在一起的海——又在他血里翻腾。
+为什么不？她从没有去过任何异邦。「有朝一日，」她说过，「有朝一日，毫无疑问我会去的。」她那怅惘的、出神的话音，他又听见了。这个念头于她自有魔力，这是明白的。倘若再添上一层妩媚——公海上漂泊自在的独立，乘着她那雪翼的战车，在深渊上随意飞驰，此处流连，或一转舵便扬长而去，无忧无虑、无责无任，像尾随她的一路海鸥——那时它将怎样不可抗拒地打动她！
+塞隆感到——毋宁说没有形诸语言地觉到——那条游艇上不会有「十来个人」。他心里虽然没有定义出什么，想象里却已吸进同一股鼓帆的、撩着塞莉娅头发的剽悍的海洋的风；他同她一道凭栏而坐，看同样竞逐的浪、同样云与苍穹的巨穹——都映在她棕色的眼睛里；四近再没有一个人。连那些穿水手服、要拉缆绳、要爬柏油梯子的人，也都体贴地留在了画框外。只有塞莉娅坐在那里；在她脚边，像林中那样重新仰望着她的脸的，是那个因那一吻而全身心献给她、供奉她的男人。
+「已经开过去了。我本想指给您看朱梅尔宅——阿伦·伯尔住过的地方，您知道的。」
+塞隆从白日梦里惊起，含着一个慌乱的笑朝邻座点头。「谢谢，」他嗫嚅；「我没听见。车太吵，我准是打盹了。」
+他四下看看。车厢那副流民收容所似的夜相，已荡然无存。
+
+===Original===
+
+Everybody was sitting up; and the more impatient were beginning to collect their bundles and handbags from the racks and floor. An expressman came through, jangling a huge bunch of brass checks on leathern thongs over his arm, and held parley with passengers along the aisle. Outside, citified streets, with stores and factories, were alternating in the moving panorama with open fields; and, even as he looked, these vacant spaces ceased altogether, and successive regular lines of pavement, between two tall rows of houses all alike, began to stretch out, wheel to the right, and swing off out of view, for all the world like the avenues of hop-poles he remembered as a boy. Then was a long tunnel, its darkness broken at stated intervals by brief bursts of daylight from overhead, and out of this all at once the train drew up its full length in some vast, vaguely lighted enclosure, and stopped.
+“Yes, this is New York,” said the man, folding up his paper, and springing to his feet. The narrow aisle was filled with many others who had been prompter still; and Theron stood, bag in hand, waiting till this energetic throng should have pushed itself bodily past him forth from the car. Then he himself made his way out, drifting with a sense of helplessness in their resolute wake. There rose in his mind the sudden conviction that he would be too late. All the passengers in the forward sleepers would be gone before he could get there. Yet even this terror gave him no new power to get ahead of anybody else in the tightly packed throng.
+Once on the broad platform, the others started off briskly; they all seemed to know just where they wanted to go, and to feel that no instant of time was to be lost in getting there. Theron himself caught some of this urgent spirit, and hurled himself along in the throng with reckless haste, knocking his bag against peoples’ legs, but never pausing for apology or comment until he found himself abreast of the locomotive at the head of the train. He drew aside from the main current here, and began searching the platform, far and near, for those he had travelled so far to find.
+The platform emptied itself. Theron lingered on in puzzled hesitation, and looked about him.
+
+===Chinese===
+
+人人都坐起来了；性急的已开始从行李架和地板上归拢包袱提袋。一个快递员穿堂而过，臂上搭着皮条，皮条上一大把黄铜号牌哗啷作响，沿过道同乘客们交涉。窗外，城市化的街衢，店铺和厂房，在活动的全景里同开阔的田野交替闪过；就在他望着的当儿，空地全然绝迹了，两排一模一样的高房子中间，一线一线整齐的人行道接连铺开，向右一转，摆出视野，活脱是他儿时记得的一排排支啤酒花的杆子。随后是一条长隧道，黑暗按时被头顶漏下的一阵阵短促日光打断；出了隧道，火车忽然在某座硕大无朋、灯光幽微的围场里拉直全身，停住了。
+「是，这就是纽约，」那人折起报纸，一跃而起。窄过道里挤满了动作更快的人；塞隆提着提包站着，等这股劲头十足的人潮把他从车厢里挤过去。随后他也出了车，随在他们的洪流后头，带着一种无助之感漂着。他心里陡然起了个确信：他要迟了。等他赶到，前头卧车里的乘客早走光了。可这恐怖也没有给他新的力气，叫他在挤得严严实实的人潮里超过任何一个人。
+一上宽大的月台，别人都撒腿疾走；他们个个像是知道自己要去哪儿，也知道一刻也耽误不得。塞隆自己也沾上了几分这急迫的气性，不管不顾地随着人潮猛冲，提包磕在人家腿上，也不停下道歉或解释，直到发现自己已同列车头的机车并齐。他从主流里闪出来，开始远远近近在月台上搜寻他跑了这么远要找的人。
+月台空了。塞隆怔怔地踌躇着，流连不去，四下张望。
+
+===Original===
+
+In the whole immense station, with its acres of tracks and footways, and its incessantly shifting processions of people, there was visible nobody else who seemed also in doubt, or who appeared capable of sympathizing with indecision in any form. Another train came in, some way over to the right, and before it had fairly stopped, swarms of eager men began boiling out of each end of each car, literally precipitating themselves over one another, it seemed to Theron, in their excited dash down the steps. As they caught their footing below, they started racing pell-mell down the platform to its end; there he saw them, looking more than ever like clustered bees in the distance, struggling vehemently in a dense mass up a staircase in the remote corner of the building.
+“What are those folks running for? Is there a fire?” he asked an amiable-faced young mulatto, in the uniform of the sleeping-car service, who passed him with some light handbags.
+“No; they’s Harlem people, I guess﻿—jes’ catchin’ the Elevated﻿—that’s all, sir,” he answered obligingly.
+At the moment some passengers emerged slowly from one of the sleeping-cars, and came loitering toward him.
+“Why, are there people still in these cars?” he asked eagerly. “Haven’t they all gone?”
+“Some has; some ain’t,” the porter replied. “They most generally take their time about it. They ain’t no hurry, so long’s they get out ’fore we’re drawn round to the drill-yard.”
+There was still hope, then. Theron took up his bag and walked forward, intent upon finding some place from which he could watch unobserved the belated stragglers issuing from the sleeping-cars. He started back all at once, confronted by a semicircle of violent men with whips and badges, who stunned his hearing by a sudden vociferous outburst of shouts and yells. They made furious gestures at him with their whips and fists, to enforce the incoherent babel of their voices; and in these gestures, as in their faces and cries, there seemed a great deal of menace and very little invitation. There was a big policeman sauntering near by, and Theron got the idea that it was his presence alone which protected him from open violence at the hands of these savage hackmen. He tightened his clutch on his valise, and, turning his back on them and their uproar, tried to brave it out and stand where he was.
+
+===Chinese===
+
+整个巨大的车站，连同它几英亩的轨道和走道、川流不息变换着的人队，再看不见一个像是也在踌躇的人，也看不见一个能对任何形式的犹豫寄予同情的人。又一列火车开进来，在右边不远；还没停稳，一窝窝急切的男人已从每节车厢的两头滚出来，照塞隆看，简直是争先恐后、彼此践着地扑下踏级。脚一沾地，他们便没命地沿着月台朝尽头跑去；在那里，他望见他们——远看愈发像团团蜂群——在建筑物远处一角，密密匝匝地挣扎着挤上一道楼梯。
+「那些人跑什么？失火了吗？」他问一个和气的年轻混血儿——穿卧车号衣、提着几件轻便行李从他身边过。
+「不；是哈莱姆那边的人，我猜——赶高架车——就这个，先生，」那人殷勤地答。
+正这时，几名乘客从一节卧车里慢吞吞出来，朝他这边踱来。
+「怎么，这些车里还有人？」他急切地问。「不是全下了么？」
+「下了些；没下些，」搬运工答。「他们多半磨磨蹭蹭。不急——只要赶在车厢拖去调车场之前下来就成。」
+这么说，还有指望。塞隆提起提包往前走，一心寻一处地方，好悄悄观望卧车里迟下来的掉队者。他猛地缩回来：面前是一个半圆形的一群凶悍的人，执鞭的执鞭，戴徽章的戴徽章，一声爆发的呼喊嚎叫震聋了他的耳朵。他们朝他挥鞭舞拳，施行嗓音的杂沓轰炸；那些手势里，也像那些脸和喊声里，威胁极多，邀请极少。附近一个块头很大的警察在闲逛；塞隆认定，全亏这警察在，那群野蛮的马车夫才没对他动粗。他把提包攬得更紧，背过身去背对那片喧哗，硬撑着站在原地。
+
+===Original===
+
+But the policeman came lounging slowly toward him, with such authority in his swaying gait, and such urban omniscience written all over his broad, sandy face, that he lost heart, and beat an abrupt retreat off to the right, where there were a number of doorways, near which other people had ventured to put down baggage on the floor.
+Here, somewhat screened from observation, he stood for a long time, watching at odd moments the ceaselessly varying phases of the strange scene about him, but always keeping an eye on the train he had himself arrived in. It was slow and dispiriting work. A dozen times his heart failed him, and he said to himself mournfully that he had had his journey for nothing. Then some new figure would appear, alighting from the steps of a sleeper, and hope revived in his breast.
+At last, when over half an hour of expectancy had been marked off by the big clock overhead, his suspense came to an end. He saw Father Forbes’ erect and substantial form, standing on the car platform nearest of all, balancing himself with his white hands on the rails, waiting for something. Then after a little he came down, followed by a black porter, whose arms were burdened by numerous bags and parcels. The two stood a minute or so more in hesitation at the side of the steps. Then Celia descended, and the three advanced.
+The importance of not being discovered was uppermost in Theron’s mind, now that he saw them actually coming toward him. He had avoided this the previous evening, in the Octavius depot, with some skill, he flattered himself. It gave him a pleasurable sense of being a man of affairs, almost a detective, to be confronted by the necessity now of baffling observation once again. He was still rather without plans for keeping them in view, once they left the station. He had supposed that he would be able to hear what hotel they directed their driver to take them to, and, failing that, he had fostered a notion, based upon a story he had read when a boy, of throwing himself into another carriage, and bidding his driver to pursue them in hot haste, and on his life not fail to track them down. These devices seemed somewhat empty, now that the urgent moment was at hand; and as he drew back behind some other loiterers, out of view, he sharply racked his wits for some way of coping with this most pressing problem.
+
+===Chinese===
+
+可那警察朝他这边懒洋洋踱来——摇摆的步子里那样有威，宽阔的沙色脸上写满了都市的全知——他泄了气，仓皇向右退却；那边有几道门洞，门洞近旁已有别人斗胆把行李放在地上。
+在这里，稍稍避人耳目，他站了很久，不时望一眼四周奇景那变幻不休的局面，眼睛却始终不离他自己乘来的那列车。这是缓慢而丧气的差事。有一打次他心里告饶，哀哀地对自己说：这趟算白跑了。随后一个新身影从某节卧车踏级上下来，希望又在胸口复活。
+末了，头顶大钟把半个多钟头的期待刻完，他的悬念到头了。他看见福布斯神父那挺拔敦实的身影，立在最近的一节车厢平台上，两只白手扶着栏杆，在等什么。过了一会他下来，后面跟着个黑人搬运工，两臂挂满大大小小的提包包裹。两人在踏级旁又迟疑了一分钟左右。随后塞莉娅下了车，三人朝前走来。
+既见他们真的朝自己走来，塞隆心里最要紧的，是别被发现。昨晚在奥克塔维乌斯车站，他自诩颇有手腕地避开了这一层。此刻又一次面临瞒过耳目的必要，他生出一种愉快的自我感觉：自己是个办大事的人，几乎是名侦探。只是，一旦他们出了车站，他还没有像样的办法盯住他们。他原以为自己能听见他们吩咐车夫去哪家旅馆；再不济，他还培育着一个念头，典出儿时读过的一个故事：把自己摔进另一辆车，喝令自己的车夫穷追，拼了命也不许跟丢。此刻紧急关头在即，这些招数都显得空空如也；他缩到另外几个闲人背后，避开视线，苦苦绞着脑汁，想找出应付这桩最紧迫难题的法子。
+
+===Original===
+
+It turned out, however, that there was no difficulty at all. Father Forbes and Celia seemed to have no use for the hackmen, but moved straight forward toward the street, through the doorway next to that in which Theron cowered. He stole round, and followed them at a safe distance, making Celia’s hat, and the portmanteau perched on the shoulder of the porter behind her, his guides. To his surprise, they still kept on their course when they had reached the sidewalk, and went over the pavement across an open square which spread itself directly in front of the station. Hanging as far behind as he dared, he saw them pass to the other sidewalk diagonally opposite, proceed for a block or so along this, and then separate at a corner. Celia and the negro lad went down a side street, and entered the door of a vast, tall redbrick building which occupied the whole block. The priest, turning on his heel, came back again and went boldly up the broad steps of the front entrance to this same structure, which Theron now discovered to be the Murray Hill Hotel.
+Fortune had indeed favored him. He not only knew where they were, but he had been himself a witness to the furtive way in which they entered the house by different doors. Nothing in his own limited experience of hotels helped him to comprehend the notion of a separate entrance for ladies and their luggage. He did not feel quite sure about the significance of what he had observed, in his own mind. But it was apparent to him that there was something underhanded about it.
+After lingering awhile on the steps of the hotel, and satisfying himself by peeps through the glass doors that the coast was clear, he ventured inside. The great corridor contained many people, coming, going, or standing about, but none of them paid any attention to him. At last he made up his mind, and beckoned a colored boy to him from a group gathered in the shadows of the big central staircase. Explaining that he did not at that moment wish a room, but desired to leave his bag, the boy took him to a cloakroom, and got him a check for the thing. With this in his pocket he felt himself more at his ease, and turned to walk away.
+
+===Chinese===
+
+结果是，根本没有一点难处。福布斯神父同塞莉娅像是用不着马车夫，径直朝街上去，穿的正是塞隆缩身的那道门洞隔壁一道门。他绕将过去，隔一段稳妥的距离跟着，拿塞莉娅的帽子、和她身后黑搬运工肩上蹲着的旅行袋当路标。叫他意外的是，上了人行道他们仍不改道，径直穿过车站正前方铺开的一片广场。他把胆子放到的最远处吊着，看他们走到对角的人行道，沿街走了一个街区光景，在一个街角分手。塞莉娅同那黑小伙走进一条小街，进了占地整整一个街区的一座高大的红砖大厦的门。神父则脚跟一转，踱了回来，大摇大摆登上同一座建筑正门的宽台阶——塞隆此刻才发现，这是默里山旅馆。
+运气实在帮了他。他不但知道了他们在哪里，还亲眼作证了他们分从两道门、鬼鬼祟祟进这宅子的方式。他自己有限的旅馆阅历，帮不上他理解「太太们同行李另有一处入口」这层章程。他心里对自己所见的意义，还拿不太准。可他看得分明：这里头有点偷偷摸摸。
+他在旅馆台阶上巡巡了一阵，隔着玻璃门张了几眼、确认风平浪静之后，大着胆子进了里面。大走廊里人来人往，或立或行，谁也没有注意他。末了他打定主意，从大楼梯底下阴影里聚着的一群人中间唤出一个有色男孩来。他说明此刻还不要房间、只想寄存提包，男孩领他到衣帽间，替他领了块号牌。号牌入口袋，他自觉更安定了，转身要走。
+
+===Original===
+
+Then suddenly he wheeled, and, bending his body over the counter of the cloakroom, astonished the attendant inside by the eagerness with which he scrutinized the piled rows of portmanteaus, trunks, overcoats, and bundles in the little enclosure.
+“What is it you want? Here’s your bag, if you’re looking for that,” this man said to him.
+“No, thanks; it’s nothing,” replied Theron, straightening himself again. He had had a narrow escape. Father Forbes and Celia, walking side by side, had come down the small passage in which he stood, and had passed him so closely that he had felt her dress brush against him. Fortunately he had seen them in time, and by throwing himself half into the cloakroom, had rendered recognition impossible.
+He walked now in the direction they had taken, till he came to the polite colored man at an open door on the left, who was bowing people into the breakfast room. Standing in the doorway, he looked about him till his eye lighted upon his two friends, seated at a small table by a distant window, with a black waiter, card in hand, bending over in consultation with them.
+Returning to the corridor, he made bold now to march up to the desk and examine the register. The priest’s name was not there. He found only the brief entry, “Miss Madden, Octavius,” written, not by her, but by Father Forbes. On the line were two numbers in pencil, with an “and” between them. An indirect question to one of the clerks helped him to an explanation of this. When there were two numbers, it meant that the guest in question had a parlor as well as a bedroom.
+Here he drew a long, satisfied breath, and turned away. The first half of his quest stood completed﻿—and that much more fully and easily than he had dared to hope. He could not but feel a certain new respect for himself as a man of resource and energy. He had demonstrated that people could not fool with him with impunity.
+It remained to decide what he would do with his discovery, now that it had been so satisfactorily made. As yet, he had given this hardly a thought. Even now, it did not thrust itself forward as a thing demanding instant attention. It was much more important, first of all, to get a good breakfast. He had learned that there was another and less formal eating-place, downstairs in the basement by the bar, with an entrance from the street.
+
+===Chinese===
+
+忽然他又急转身，伏在衣帽间的柜台上，把里头管事的吓了一跳——他检视那小间里一排排堆着的旅行袋、衣箱、大衣和包袱，那份急切叫人吃惊。
+「您要什么？找提包吗？在这儿呢。」里头那人对他说。
+「不，谢谢；没什么，」塞隆答，重新直起身。他险些暴露。福布斯神父同塞莉娅并肩走进了他站着的这条小过道，同他擦得那样近，他觉出她的衣裳扫过了他。幸而他看见得早，半个身子抢进衣帽间，叫人无从辨认。
+他朝他们去的方向走去，到左手一道敞开的门前——门边一位客气的有色人正躬身把人往早餐室里让。他立在门口张望，直到眼睛落在他那两位朋友身上：坐在远窗边一张小桌旁，一名黑侍者手持菜单，俯身同他们商量。
+他回到走廊，此刻胆子壮了，径直走到账台前翻看旅客登记簿。神父的名字不在。他只寻到短短一行：「马登小姐，奥克塔维乌斯」——不是她写的，是福布斯神父的笔迹。这一行上有两个铅笔写的房号，中间一个「及」。向一名职员拐着弯一问，他得到了解释：两个号，意思是这位客人除卧室外还带一间客厅。
+他到这里长长地、满意地吸了一口气，转身走开。追寻的前一半宣告完成——比他敢想的还圆满、还轻易。他不能不对自己生出几分新的敬意：一个有办法、有魄力的人。他已证明：同他闹着玩，是没有好下场的。
+剩下的是决定：这发现既已如此可喜地到手，拿它怎么办。这一点他几乎还没有想过。就是此刻，它也没有作为一件亟待料理的事挤上前。更要紧的，首先是吃一顿好早饭。他打听到楼下、酒台旁边的地下室里另有一家不那么拘礼的吃食店，还有一道临街的门。
+
+===Original===
+
+He walked down by the inner stairway instead, feeling himself already at home in the big hotel. He ordered an ample breakfast, and came out while it was being served to wash and have his boots blacked, and he gave the man a quarter of a dollar. His pockets were filled with silver quarters, half-dollars, and dollars almost to a burdensome point, and in his valise was a bag full of smaller change, including many rolls of copper cents which Alice always counted and packed up on Mondays. In the hurry of leaving he had brought with him the church collections for the past two weeks. It occurred to him that he must keep a strict account of his expenditure. Meanwhile he gave ten cents to another man in a silk-sleeved cardigan jacket, who had merely stood by and looked at him while his boots were being polished. There was a sense of metropolitan affluence in the very atmosphere.
+The little table in the adjoining room, on which Theron found his meal in waiting for him, seemed a vision of delicate napery and refined appointments in his eyes. He was wolfishly hungry, and the dishes he looked upon gave him back assurances by sight and smell that he was very happy as well. The servant in attendance had an extremely white apron and a kindly black face. He bowed when Theron looked at him, with the air of a lifelong admirer and humble friend.
+“I suppose you’ll have claret with your breakfast, sir?” he remarked, as if it were a matter of course.
+“Why, certainly,” answered Theron, stretching his legs contentedly under the table, and tucking the corner of his napkin in his neckband.﻿—“Certainly, my good man.”
+
+===Chinese===
+
+他改从里面的楼梯下去，觉得自己在这家大旅馆里已经是熟客了。他点了丰盛的早饭，趁上菜的工夫出去洗脸、擦皮鞋，给了那人两毛五。他口袋里的两毛五、五毛、一块的银币，多到几乎成了负担；提包里还有一小袋零钱，包括好几十卷铜子——艾丽斯每逢星期一都要数好包起的那种。临走匆忙，他把过去两个星期的教会捐项都带在了身上。他想到必须把开销记一笔严账。这中间他又给另一个穿丝袖开衫的男人一角钱——那人在他擦鞋时只是站在旁边看着他。空气里都洋溢着大都会的富足。
+隔壁小间里那张小桌——塞隆的早饭正在那里候着他——在他眼里俨然一幕精致布巾和雅洁陈设的幻象。他饿得像狼；望着那些菜肴，凭看和闻，它们又向他保证：他很幸福。伺候的侍者系一条极白的围裙，一张和善的黑脸。塞隆看他时，他一躬身，一副毕生崇拜者和谦卑朋友的气派。
+「我想，先生，早餐您要用一点克莱雷特酒吧？」他说，仿佛这是当然的事。
+「哦，当然，」塞隆答，惬意地在桌下伸开腿，把餐巾一角掖进领口——「当然，我的好伙计。」
 
 ### XXX / 三十
 ===Original===

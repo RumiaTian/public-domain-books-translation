@@ -1,3 +1,2967 @@
+## The Great God Pan / 伟大的潘神
+===Original===
+
+
+
+===Chinese===
+
+伟大的潘神
+
+## I / I
+
+## I /
+
+## I /
+
+## I / 
+===Original===
+
+The Experiment
+
+“I am glad you came, Clarke; very glad indeed. I was not sure you could spare the time.”
+
+“I was able to make arrangements for a few days; things are not very lively just now. But have you no misgivings, Raymond? Is it absolutely safe?”
+
+The two men were slowly pacing the terrace in front of Dr. Raymond’s house. The sun still hung above the western mountain-line, but it shone with a dull red glow that cast no shadows, and all the air was quiet; a sweet breath came from the great wood on the hillside above, and with it, at intervals, the soft murmuring call of the wild doves. Below, in the long lovely valley, the river wound in and out between the lonely hills, and, as the sun hovered and vanished into the west, a faint mist, pure white, began to rise from the banks. Dr. Raymond turned sharply to his friend.
+
+“Safe? Of course it is. In itself the operation is a perfectly simple one; any surgeon could do it.”
+
+“And there is no danger at any other stage?”
+
+“None; absolutely no physical danger whatever, I give you my word. You are always timid, Clarke, always; but you know my history. I have devoted myself to transcendental medicine for the last twenty years. I have heard myself called quack and charlatan and impostor, but all the while I knew I was on the right path. Five years ago I reached the goal, and since then every day has been a preparation for what we shall do tonight.”
+
+“I should like to believe it is all true.” Clarke knit his brows, and looked doubtfully at Dr. Raymond. “Are you perfectly sure, Raymond, that your theory is not a phantasmagoria﻿—a splendid vision, certainly, but a mere vision after all?”
+
+Dr. Raymond stopped in his walk and turned sharply. He was a middle-aged man, gaunt and thin, of a pale yellow complexion, but as he answered Clarke and faced him, there was a flush on his cheek.
+
+===Chinese===
+
+实验
+
+“你来了我很高兴，克拉克；实在是高兴。我还拿不准你能不能抽出这个工夫。”
+
+“我设法安排开了几天；眼下手头不忙。可你没有顾虑吗，雷蒙德？这绝对安全吗？”
+
+两人正在雷蒙德医生宅前的露台上缓缓踱步。太阳还悬在西边山脊上方，却已只剩一团暗红的光，不生影子；四下一片宁静。山坡上那大片树林送来一股甜美的气息，间或夹着野鸽柔和的咕鸣。脚下，那条绵长可爱的山谷里，河在孤丘之间绕来绕去；太阳徘徊着、沉进西天时，一缕纯白的薄雾开始从两岸升起。雷蒙德医生猛地转向他的朋友。
+
+“安全？当然安全。手术本身极简单；随便哪个外科医生都做得来。”
+
+“其余各环节都没有危险？”
+
+“没有；绝对没有任何身体上的危险，我向你担保。你就是胆子小，克拉克，一向如此；可你是知道我的经历的。二十年来我献身于超验医学。我听人叫我江湖郎中、叫我骗子、叫我冒牌货，可我始终知道自己走的路是对的。五年前我到达了目的地；从那以后，每一天都是为今晚我们要做的事做的准备。”
+
+“我但愿这一切都是真的。”克拉克皱起眉头，疑惑地望着雷蒙德医生。“你真能完全肯定，雷蒙德，你的理论不是一场幻灯戏——固然是壮丽的幻象，可终究只是幻象？”
+
+雷蒙德医生收住脚步，猛地转身。他是个中年人，干瘦，面皮蜡黄；可当他回答克拉克、面对着他时，颊上泛起了一片红晕。
+
+===Original===
+
+“Look about you, Clarke. You see the mountain, and hill following after hill, as wave on wave, you see the woods and orchards, the fields of ripe corn, and the meadows reaching to the reed-beds by the river. You see me standing here beside you, and hear my voice; but I tell you that all these things﻿—yes, from that star that has just shone out in the sky to the solid ground beneath our feet﻿—I say that all these are but dreams and shadows: the shadows that hide the real world from our eyes. There *is* a real world, but it is beyond this glamour and this vision, beyond these ‘chases in Arras, dreams in a career,’ beyond them all as beyond a veil. I do not know whether any human being has ever lifted that veil; but I do know, Clarke, that you and I shall see it lifted this very night from before another’s eyes. You may think all this strange nonsense; it may be strange, but it is true, and the ancients knew what lifting the veil means. They called it seeing the god Pan.”
+
+Clarke shivered; the white mist gathering over the river was chilly.
+
+“It is wonderful indeed,” he said. “We are standing on the brink of a strange world, Raymond, if what you say is true. I suppose the knife is absolutely necessary?”
+
+===Chinese===
+
+“瞧瞧你的四围，克拉克。你看见山，看见山后面跟着山，像浪头接着浪头；你看见树林和果园，成熟的谷田，一直伸到河边芦苇丛的草场。你看见我站在你身边，听见我的声音；可我告诉你，这一切——是的，从天上刚闪出的那颗星，到我们脚下的坚实地面——我说，这一切都不过是梦和影：是把真实世界从我们眼前遮开的影。真实的世界是有的，可它在这一切光彩和幻象之外，在这一切‘阿拉斯的追逐、生涯的迷梦’之外，在它们全体之外，像隔着一层帷幕。我不知道可曾有人掠起过那层帷幕；可我知道，克拉克，今夜你我要亲眼看着它从另一个人的眼前掠起。你可以把这一切当作奇怪的胡话；它也许奇怪，可它是真的；古人知道掠帷幕意味着什么。他们管它叫：瞥见潘神。”
+
+克拉克打了个寒噤；河上聚拢的白雾带着凉意。
+
+“确实神妙，”他说，“倘若你说的不假，雷蒙德，我们是站在一个奇异世界的边上了。我想，那把刀是绝对少不得的？”
+
+===Original===
+
+“Yes; a slight lesion in the grey matter, that is all; a trifling rearrangement of certain cells, a microscopical alteration that would escape the attention of ninety-nine brain specialists out of a hundred. I don’t want to bother you with ‘shop,’ Clarke; I might give you a mass of technical detail which would sound very imposing, and would leave you as enlightened as you are now. But I suppose you have read, casually, in out-of-the-way corners of your paper, that immense strides have been made recently in the physiology of the brain. I saw a paragraph the other day about Digby’s theory, and Browne Faber’s discoveries. Theories and discoveries! Where they are standing now, I stood fifteen years ago, and I need not tell you that I have not been standing still for the last fifteen years. It will be enough if I say that five years ago I made the discovery to which I alluded when I said that then I reached the goal. After years of labour, after years of toiling and groping in the dark, after days and nights of disappointment and sometimes of despair, in which I used now and then to tremble and grow cold with the thought that perhaps there were others seeking for what I sought, at last, after so long, a pang of sudden joy thrilled my soul, and I knew the long journey was at an end. By what seemed then and still seems a chance, the suggestion of a moment’s idle thought followed up upon familiar lines and paths that I had tracked a hundred times already, the great truth burst upon me, and I saw, mapped out in lines of light, a whole world, a sphere unknown; continents and islands, and great oceans in which no ship has sailed (to my belief) since a Man first lifted up his eyes and beheld the sun, and the stars of heaven, and the quiet earth beneath. You will think all this high-flown language, Clarke, but it is hard to be literal. And yet; I do not know whether what I am hinting at cannot be set forth in plain and homely terms. For instance, this world of ours is pretty well girded now with the telegraph wires and cables; thought, with something less than the speed of thought, flashes from sunrise to sunset, from north to south, across the floods and the desert places.
+
+===Chinese===
+
+“是；灰质上一个小小的损伤，仅此而已；某些细胞的一点微不足道的重排，一处显微镜下的改动，一百个脑科专家里有九十九个都不会留意。我不想拿行话烦你，克拉克；我可以给你一大堆技术细节，听着冠冕堂皇，可你听完还是同现在一样明白。不过我想，你在报纸的偏僻角落里也零零星星读到过：近来脑生理学有了巨大的进展。前几天我还看见一段关于迪格比的理论和布朗·法伯的发现的文字。理论和发现！他们如今站的地方，我十五年前就站过了；我用不着告诉你，这十五年我可没有站着不动。我只消这样说：五年前，我做出了那个发现——就是我方才说‘到达目的地’时暗指的那个。经过多年的劳作，经过多年在黑暗中的摸索爬行，经过无数日夜的失望、有时是绝望——绝望得我时不时不寒而栗，想着也许还有别人也在寻我之所寻——终于，在这么久之后，一阵突然的欢喜刺痛了我的灵魂，我知道，漫长的旅程到头了。凭一个当时看来、如今看来都像是凑巧的机缘，凭一个一瞬间的闲念在一条熟路、一条我已踏过百遍的小径上的追索，那个伟大的真理在我面前炸开，我看见，用光的线条勾画出来，一整个世界，一个未知的球体；大陆和岛屿，还有汪洋大泽——自从人第一次抬起眼、望见太阳和天上的星辰和脚下安静的大地以来，还没有一条船在那里航行过（我相信是这样）。你会觉得这些全是高调，克拉克；可这里头很难字句照实。不过，我也不知我暗示的东西是不是就讲不成家常话。打个比方：我们这个世界，如今电报线缆差不多已经围了一圈；思想，以不逊于思想的速度，从日出处闪到日落处，从北到南，跨过洪水泥沼。
+
+===Original===
+
+Suppose that an electrician of today were suddenly to perceive that he and his friends have merely been playing with pebbles and mistaking them for the foundations of the world; suppose that such a man saw uttermost space lie open before the current, and words of men flash forth to the sun and beyond the sun into the systems beyond, and the voices of articulate-speaking men echo in the waste void that bounds our thought. As analogies go, that is a pretty good analogy of what I have done; you can understand now a little of what I felt as I stood here one evening; it was a summer evening, and the valley looked much as it does now; I stood here, and saw before me the unutterable, the unthinkable gulf that yawns profound between two worlds, the world of matter and the world of spirit; I saw the great empty deep stretch dim before me, and in that instant a bridge of light leapt from the earth to the unknown shore, and the abyss was spanned. You may look in Browne Faber’s book, if you like, and you will find that to the present day men of science are unable to account for the presence, or to specify the functions of a certain group of nerve-cells in the brain. That group is, as it were, land to let, a mere waste place for fanciful theories. I am not in the position of Browne Faber and the specialists, I am perfectly instructed as to the possible functions of those nerve-centers in the scheme of things. With a touch I can bring them into play, with a touch, I say, I can set free the current, with a touch I can complete the communication between this world of sense and﻿—we shall be able to finish the sentence later on. Yes, the knife is necessary; but think what that knife will effect. It will level utterly the solid wall of sense, and probably, for the first time since man was made, a spirit will gaze on a spirit-world. Clarke, Mary will see the god Pan!”
+
+“But you remember what you wrote to me? I thought it would be requisite that she﻿—”
+
+He whispered the rest into the doctor’s ear.
+
+“Not at all, not at all. That is nonsense, I assure you. Indeed, it is better as it is; I am quite certain of that.”
+
+“Consider the matter well, Raymond. It’s a great responsibility. Something might go wrong; you would be a miserable man for the rest of your days.”
+
+===Chinese===
+
+“假定今天的一位电机师忽然发觉，他和他那一行不过是捻了几颗石子、错当作了世界的根基；假定这样一个人看见最远的空间在电流面前敞开，人的言语闪向太阳、闪过太阳、进到太阳外的星系，条理分明的人声在我们思想边界的空茫虚境里回荡——就比方而论，这对我干成的事是个不坏的比方；现在你能稍微明白我那晚站在这里的感觉了：一个夏天的傍晚，山谷的模样同眼下差不多；我站在这儿，看见面前横着那道说不出、想不通的深渊，在两个世界之间森然张开——物质的世界和灵的世界；我看见那巨大的空洞在我面前朦朦胧胧地铺展；就在那一瞬，一座光桥从地面跃向未知的彼岸，深渊上架起了桥。你高兴的话可以去翻布朗·法伯的书，你会发现直到今天，科学界还说不出脑子里某一群神经细胞何以存在，也指不出它们有什么功能。那一群细胞，可以说是待租的地皮，一片专供异想天开的空地。我可不在布朗·法伯和专家们的地位上；对那些神经中枢在万物格局中可能的职能，我是受过完整指教的。我一触便能发动它们；一触，我说，便能放开电流；一触便能接通这个感官世界同——咱们下半句留到以后说。是的，刀是少不得的；可想想那把刀将成全什么。它将把感官那道实心的高墙整个夷平；而多半，自有人以来头一遭，一个灵将凝望一个灵的世界。克拉克，玛丽要看见潘神了！”
+
+“可你还记得你写给我的话吗？我想那需要她——”
+
+余下的话他贴着医生的耳朵说了。
+
+“完全不必，完全不必。那是胡说，我向你保证。其实，照现在这样反倒更好；这一点我十分确定。”
+
+“这事你掠量周全了，雷蒙德。责任重大啊。万一出了岔子；你后半辈子都是个苦人了。”
+
+===Original===
+
+“No, I think not, even if the worst happened. As you know, I rescued Mary from the gutter, and from almost certain starvation, when she was a child; I think her life is mine, to use as I see fit. Come, it is getting late; we had better go in.”
+
+Dr. Raymond led the way into the house, through the hall, and down a long dark passage. He took a key from his pocket and opened a heavy door, and motioned Clarke into his laboratory. It had once been a billiard-room, and was lighted by a glass dome in the centre of the ceiling, whence there still shone a sad grey light on the figure of the doctor as he lit a lamp with a heavy shade and placed it on a table in the middle of the room.
+
+Clarke looked about him. Scarcely a foot of wall remained bare; there were shelves all around laden with bottles and phials of all shapes and colours, and at one end stood a little Chippendale bookcase. Raymond pointed to this.
+
+“You see that parchment Oswald Crollius? He was one of the first to show me the way, though I don’t think he ever found it himself. That is a strange saying of his: ‘In every grain of wheat there lies hidden the soul of a star.’ ”
+
+There was not much of furniture in the laboratory. The table in the centre, a stone slab with a drain in one corner, the two armchairs on which Raymond and Clarke were sitting; that was all, except an odd-looking chair at the furthest end of the room. Clarke looked at it, and raised his eyebrows.
+
+“Yes, that is the chair,” said Raymond. “We may as well place it in position.” He got up and wheeled the chair to the light, and began raising and lowering it, letting down the seat, setting the back at various angles, and adjusting the footrest. It looked comfortable enough, and Clarke passed his hand over the soft green velvet, as the doctor manipulated the levers.
+
+“Now, Clarke, make yourself quite comfortable. I have a couple of hours’ work before me; I was obliged to leave certain matters to the last.”
+
+===Chinese===
+
+“不，我看不至于，哪怕落到最坏。你知道，玛丽小时候是我从阴沟里、从几乎必定的饥饿里救出来的；我想，她这条命是我的，尽我看着办。来，不早了；咱们进去吧。”
+
+雷蒙德医生领路进屋，穿过门厅，走下一条黑黑的长过道。他从口袋里掏出钥匙，开了一扇厚重的门，示意克拉克进他的实验室。这屋子原是弹子房，天花板正中一扇玻璃穹顶采光，从那里落到医生身上的，仍是一路惨灰的光；他点亮一盏罩着厚灯罩的灯，摆在屋子中央的桌上。
+
+克拉克四下打量。墙壁几乎没剩一尺空白；四围全是架子，摆满各式各样、各色各样的瓶瓶罐罐；一头立着一只小小的奇彭代尔书柜。雷蒙德指了指它。
+
+“你见着那幅奥斯瓦尔德·克罗利乌斯的手稿了吗？他是最早给我指路的人之一，虽然我想他自己从没找到过路。他那句话说得怪：‘每一粒麦子里，都藏着一颗星的魂。’”
+
+实验室里家具不多。中央那张桌子，一角带下水口的一方石板，雷蒙德和克拉克坐的两把扶手椅；此外便只有屋子最远端一把样子古怪的椅子。克拉克望了望，扬起了眉毛。
+
+“对，就是那把椅子，”雷蒙德说，“咱们不如先把它摆好位置。”他起身把椅子推到灯下，升升降降，放下座面，把椅背调出各种角度，又对好踏脚。看去相当舒适；医生拨弄着摇杆，克拉克的手掠过柔软的绿丝绒。
+
+“好了，克拉克，你只管舒舒服服坐着。我还有两小时的活儿；有几件事我不得不留到最后。”
+
+===Original===
+
+Raymond went to the stone slab, and Clarke watched him drearily as he bent over a row of phials and lit the flame under the crucible. The doctor had a small hand-lamp, shaded as the larger one, on a ledge above his apparatus, and Clarke, who sat in the shadows, looked down the great dreary room, wondering at the bizarre effects of brilliant light and undefined darkness contrasting with one another. Soon he became conscious of an odd odour, at first the merest suggestion of odour, in the room; and as it grew more decided he felt surprised that he was not reminded of the chemist’s shop or the surgery. Clarke found himself idly endeavouring to analyse the sensation, and, half conscious, he began to think of a day, fifteen years ago, that he had spent in roaming through the woods and meadows near his old home. It was a burning day at the beginning of August, the heat had dimmed the outlines of all things and all distances with a faint mist, and people who observed the thermometer spoke of an abnormal register, of a temperature that was almost tropical. Strangely that wonderful hot day of the ’fifties rose up in Clarke’s imagination; the sense of dazzling all-pervading sunlight seemed to blot out the shadows and the lights of the laboratory, and he felt again the heated air beating in gusts about his face, saw the shimmer rising from the turf, and heard the myriad murmur of the summer.
+
+“I hope the smell doesn’t annoy you, Clarke; there’s nothing unwholesome about it. It may make you a bit sleepy, that’s all.”
+
+===Chinese===
+
+雷蒙德走向石板，克拉克凄凄地望着他俯身在一排细颈瓶上、点亮坍埚下的火。医生在仪器上方的搁板上还有一盏小的手提灯，同样带着罩；坐在暗处的克拉克顺着这间空旷凄凉的大屋子望去，惊异于炫目的亮光和莫名的黑暗彼此对照生出的诡异效果。不久他察觉屋里有一股古怪的气味，起初只是若有若无的一丝；待它渐渐确定，他奇怪自己怎么没有想起药房或诊室。克拉克闲闲地想去分析这感觉，半梦半醒间，开始想起十五年前的一天，他在老家附近的树林草场里游荡了一整日。那是八月头上一个灼热的日子，暑气用一层薄雾模糊了一切物的轮廓和远近；看过温度计的人都说指数反常，说这几乎是热带的天气。说来奇怪，那个五十年代的奇热的日子浮上了克拉克的想象；那种炫目的、无处不在的日光感，仿佛把实验室里的光影全抹去了；他又觉出热风一阵阵扑在脸上，看见草皮上蒸腾的闪光，听见夏天万千的低语。
+
+“但愿这气味不难为你，克拉克；里头没有一点不卫生的东西。兴许叫你有点困，仅此而已。”
+
+===Original===
+
+Clarke heard the words quite distinctly, and knew that Raymond was speaking to him, but for the life of him he could not rouse himself from his lethargy. He could only think of the lonely walk he had taken fifteen years ago; it was his last look at the fields and woods he had known since he was a child, and now it all stood out in brilliant light, as a picture, before him. Above all there came to his nostrils the scent of summer, the smell of flowers mingled, and the odour of the woods, of cool shaded places, deep in the green depths, drawn forth by the sun’s heat; and the scent of the good earth, lying as it were with arms stretched forth, and smiling lips, overpowered all. His fancies made him wander, as he had wandered long ago, from the fields into the wood, tracking a little path between the shining undergrowth of beech-trees; and the trickle of water dropping from the limestone rock sounded as a clear melody in the dream. Thoughts began to go astray and to mingle with other recollections; the beech alley was transformed to a path beneath ilex-trees, and here and there a vine climbed from bough to bough, and sent up waving tendrils and drooped with purple grapes, and the sparse grey-green leaves of a wild olive-tree stood out against the dark shadows of the ilex. Clarke, in the deep folds of dream, was conscious that the path from his father’s house had led him into an undiscovered country, and he was wondering at the strangeness of it all, when suddenly, in place of the hum and murmur of the summer, an infinite silence seemed to fall on all things, and the wood was hushed, and for a moment of time he stood face to face there with a presence, that was neither man nor beast, neither the living nor the dead, but all things mingled, the form of all things but devoid of all form. And in that moment, the sacrament of body and soul was dissolved, and a voice seemed to cry “Let us go hence,” and then the darkness of darkness beyond the stars, the darkness of everlasting.
+
+When Clarke woke up with a start he saw Raymond pouring a few drops of some oily fluid into a green phial, which he stoppered tightly.
+
+“You have been dozing,” he said; “the journey must have tired you out. It is done now. I am going to fetch Mary; I shall be back in ten minutes.”
+
+===Chinese===
+
+克拉克听得清清楚楚，知道雷蒙德是在对他说话，可怎么也打不起精神来。他只想得起十五年前那次独自的散步；那是他童年便熟识的田野树林的最后一眼；如今这一切又光灿灿地立在他面前，像一幅画。尤其冲进他鼻孔的，是夏天的芬芳：百花的香混在一起，还有树林的气味、绿荫深处的清凉，被太阳的热气蒸出来；而大地的香气——那大地仿佛张着双臂、含笑的唇——压倒了一切。他的遐想引着他游荡，像很久以前那样，从田野走进树林，沿一条小径穿行在山毛榉发亮的下层林丛间；石灰岩上滴落的水声，在梦里响成一段清亮的旋律。念头开始走岔，同别的记忆搅在一起；山毛榉的夹道变成了一条冬青槲下的路，这儿那儿一株葡萄从枝爬到枝，扬起摇曳的卷须，垂着紫色的葡萄；一株野橄榄的灰绿疏叶，衬着冬青槲的浓黑影子。克拉克在梦的深褶里意识到，从父亲宅子出来的那条路把他引进了一片未知的国土；他正诧异这一切的奇异，忽然，夏天的嗡鸣低语换成了落在万物之上的一片无边的寂静，树林静默了；有一瞬，他面对面立在那儿，同一个临在——非人非兽，非生非死，而是万物混融，是万物的形相却又没有形相。就在那一瞬，身与灵的圣事消散了；一个声音似乎喊道：“我们走吧”；随后是星星外面的黑暗之外的黑暗，永远的黑暗。
+
+克拉克惊跳起来时，看见雷蒙德正把几滴油质的液体倒进一只绿色细颈瓶，紧紧塞上。
+
+“你打了个盹，”他说；“路上想是把你累坏了。现在完事了。我去带玛丽来；十分钟就回。”
+
+===Original===
+
+Clarke lay back in his chair and wondered. It seemed as if he had but passed from one dream into another. He half expected to see the walls of the laboratory melt and disappear, and to awake in London, shuddering at his own sleeping fancies. But at last the door opened, and the doctor returned, and behind him came a girl of about seventeen, dressed all in white. She was so beautiful that Clarke did not wonder at what the doctor had written to him. She was blushing now over face and neck and arms, but Raymond seemed unmoved.
+
+“Mary,” he said, “the time has come. You are quite free. Are you willing to trust yourself to me entirely?”
+
+“Yes, dear.”
+
+“You hear that, Clarke? You are my witness. Here is the chair, Mary. It is quite easy. Just sit in it and lean back. Are you ready?”
+
+“Yes, dear, quite ready. Give me a kiss before you begin.”
+
+The doctor stooped and kissed her mouth, kindly enough. “Now shut your eyes,” he said. The girl closed her eyelids, as if she were tired, and longed for sleep, and Raymond held the green phial to her nostrils. Her face grew white, whiter than her dress; she struggled faintly, and then with the feeling of submission strong within her, crossed her arms upon her breast as a little child about to say her prayers. The bright light of the lamp beat full upon her, and Clarke watched changes fleeting over that face as the changes of the hills when the summer clouds float across the sun. And then she lay all white and still, and the doctor turned up one of her eyelids. She was quite unconscious. Raymond pressed hard on one of the levers and the chair instantly sank back. Clarke saw him cutting away a circle, like a tonsure, from her hair, and the lamp was moved nearer. Raymond took a small glittering instrument from a little case, and Clarke turned away shuddering. When he looked again the doctor was binding up the wound he had made.
+
+“She will awake in five minutes.” Raymond was still perfectly cool. “There is nothing more to be done; we can only wait.”
+
+The minutes passed slowly; they could hear a slow, heavy ticking. There was an old clock in the passage. Clarke felt sick and faint; his knees shook beneath him, he could hardly stand.
+
+===Chinese===
+
+克拉克仰在椅子里出神。他像是刚从一场梦走进另一场梦。他几乎等着看实验室的四壁消融消失，自己在伦敦醒来，为自己的睡梦惊颤。可门终于开了，医生回来了，身后跟着个十七岁上下的姑娘，一身素白。她那样美，克拉克不再奇怪医生写给他的那些话了。她脸上、颈间、臂上都泛着红晕，雷蒙德却无动于衷。
+
+“玛丽，”他说，“时辰到了。你完全自由。你可愿意把自己整个托付给我？”
+
+“愿意，亲爱的。”
+
+“你听见了，克拉克？你是我的证人。椅子在这儿，玛丽。一点也不难受。只管坐下，往后靠。准备好了吗？”
+
+“好了，亲爱的，全好了。开始前吻我一吻。”
+
+医生俯身吻了她的嘴，十分和蔼。“现在闭上眼睛，”他说。姑娘合上眼帘，像累了、渴睡的样子；雷蒙德把绿色细颈瓶凑到她鼻下。她的脸白了，白过她的衣裳；她微微挣扎了一下，随后，怀着满心顺从的感觉，双臂交叠在胸前，像要祷告的小孩子。灯的亮光正照在她脸上，克拉克望着那张脸上的变化流转，像夏日云影掠过太阳时山峦的变化。随后她整个人白白的、静静躺着，医生翻开她一边的眼皮。她全然失了知觉。雷蒙德用力压下一根摇杆，椅子随即向后放倒。克拉克看见他从她头发里剃去一圈，像剃了个出家头，灯也移近了。雷蒙德从一只小匣里取出一件闪亮的小器械，克拉克战栗着转过头去。再看时，医生已在包扎他做下的伤口。
+
+“她五分钟后就会醒。”雷蒙德依旧十分冷静。“再没什么可做的了；咱们只有等。”
+
+分钟慢慢地过；听得见一下沉重缓慢的滴答。过道里有一只老钟。克拉克觉得又恶心又发晕；膝盖在身子底下打颤，几乎站不住。
+
+===Original===
+
+Suddenly, as they watched, they heard a long-drawn sigh, and suddenly did the colour that had vanished return to the girl’s cheeks, and suddenly her eyes opened. Clarke quailed before them. They shone with an awful light, looking far away, and a great wonder fell upon her face, and her hands stretched out as if to touch what was invisible; but in an instant the wonder faded, and gave place to the most awful terror. The muscles of her face were hideously convulsed, she shook from head to foot; the soul seemed struggling and shuddering within the house of flesh. It was a horrible sight, and Clarke rushed forward, as she fell shrieking to the floor.
+
+Three days later Raymond took Clarke to Mary’s bedside. She was lying wide-awake, rolling her head from side to side, and grinning vacantly.
+
+“Yes,” said the doctor, still quite cool, “it is a great pity; she is a hopeless idiot. However, it could not be helped; and, after all, she has seen the Great God Pan.”
+
+===Chinese===
+
+忽然，两人正望着，听见一声悠长的叹息；消褪的颜色倏地回到姑娘颊上，她的眼睛忽然睁开了。克拉克在那样一双眼睛前畏缩了。它们闪着可怕的光，望向极远处；一片大惊奇落到她脸上，她的手伸出去，像要触摸那看不见的什么；可一转眼，惊奇褪尽，让位给最可怕的恐怖。她脸上的肌肉狰狞地抽搐，她从头到脚地抖；灵魂像是在血肉之屋里挣扎、颤抖。那景象怕人；她尖叫着栽倒在地时，克拉克抢步上前。
+
+三天后，雷蒙德带克拉克到玛丽的床边。她大睁着眼躺着，头从这边滚到那边，空空地咧着嘴笑。
+
+“是啊，”医生说，依旧十分冷静，“太可惜了；她是个没救的白痴。不过，这也是没法子的事；说到底，她见过伟大的潘神了。”
+
+## II / 
+===Original===
+
+Mr. Clarke’s Memoirs
+
+Mr. Clarke, the gentleman chosen by Dr. Raymond to witness the strange experiment of the god Pan, was a person in whose character caution and curiosity were oddly mingled; in his sober moments he thought of the unusual and the eccentric with undisguised aversion, and yet, deep in his heart, there was a wide-eyed inquisitiveness with respect to all the more recondite and esoteric elements in the nature of men. The latter tendency had prevailed when he accepted Raymond’s invitation, for though his considered judgment had always repudiated the doctor’s theories as the wildest nonsense, yet he secretly hugged a belief in fantasy, and would have rejoiced to see that belief confirmed. The horrors that he witnessed in the dreary laboratory were to a certain extent salutary; he was conscious of being involved in an affair not altogether reputable, and for many years afterwards he clung bravely to the commonplace, and rejected all occasions of occult investigation. Indeed, on some homœopathic principle, he for some time attended the séances of distinguished mediums, hoping that the clumsy tricks of these gentlemen would make him altogether disgusted with mysticism of every kind, but the remedy, though caustic, was not efficacious. Clarke knew that he still pined for the unseen, and little by little, the old passion began to reassert itself, as the face of Mary, shuddering and convulsed with an unknowable terror, faded slowly from his memory. Occupied all day in pursuits both serious and lucrative, the temptation to relax in the evening was too great, especially in the winter months, when the fire cast a warm glow over his snug bachelor apartment, and a bottle of some choice claret stood ready by his elbow. His dinner digested, he would make a brief pretence of reading the evening paper, but the mere catalogue of news soon palled upon him, and Clarke would find himself casting glances of warm desire in the direction of an old Japanese bureau, which stood at a pleasant distance from the hearth. Like a boy before a jam-closet, for a few minutes he would hover indecisive, but lust always prevailed, and Clarke ended by drawing up his chair, lighting a candle, and sitting down before the bureau.
+
+===Chinese===
+
+克拉克先生的回忆录
+
+雷蒙德医生选来见证潘神那场怪异实验的克拉克先生，是这样一个人：谨慎与好奇在他性子里古怪地掺和着；头脑清醒时，他想到反常和怪僻便掩不住厌恶，可心底深处，对人性中一切更幽深、更秘传的成分，却睁着一双大大的、好奇的眼。后一种脾性在他接受雷蒙德的邀请时占了上风：虽然他深思熟虑的判断一向斥医生的理论为最狂的胡说，可他暗暗掳着一份对奇幻的信，巴不得这信得着证实。他在那间凄凉实验室里目击的恐怖，多少起了良药的作用；他自觉卷进了一桩不怎么体面的事，此后许多年，他勇敢地抱住凡俗不放，一切神秘学的调查机会一概回绝。说真的，本着某种顺势疗法的原理，他有一阵子专去出席名灵媒们的降神会，指望这班先生们的笨拙把戏叫他对一切神秘主义彻底倒胃口；可这药虽哳，却不见效。克拉克知道自己仍旧渴慕未见之事；随着玛丽那张脸——那张因不可知的恐怖而颤抖抽搐的脸——从记忆里慢慢淡去，旧情渐渐又抬头了。他白天整日忙着又正经又赚钱的事，晚间的诱惑便来得太大，尤其在冬月里：炉火在他单身汉舒适的小寓所里投下暖光，一瓶上好的红酒在手边待命。晚饭消化着，他虚应故事地翻翻晚报，可那点新闻流水账很快便叫他倒了胃口；克拉克发觉自己朝一只日本旧写字台投去热切的眼光——那台子离壁炉不远不近，正是个宜人的距离。像果酱柜前的小男孩，他犹豫不决地转磨了几分钟，可馋终究得胜；克拉克末了把椅子拖过去，点起一支蜡烛，在写字台前坐下。
+
+===Original===
+
+Its pigeonholes and drawers teemed with documents on the most morbid subjects, and in the well reposed a large manuscript volume, in which he had painfully entered the gems of his collection. Clarke had a fine contempt for published literature; the most ghostly story ceased to interest him if it happened to be printed; his sole pleasure was in the reading, compiling, and rearranging what he called his *Memoirs to Prove the Existence of the Devil*, and engaged in this pursuit the evening seemed to fly and the night appeared too short.
+
+On one particular evening, an ugly December night, black with fog, and raw with frost, Clarke hurried over his dinner, and scarcely deigned to observe his customary ritual of taking up the paper and laying it down again. He paced two or three times up and down the room, and opened the bureau, stood still a moment, and sat down. He leant back, absorbed in one of those dreams to which he was subject, and at length drew out his book, and opened it at the last entry. There were three or four pages densely covered with Clarke’s round, set penmanship, and at the beginning he had written in a somewhat larger hand:
+
+Singular Narrative told me by my Friend, Dr. Phillips. He assures me that all the facts related therein are strictly and wholly True, but refuses to give either the Surnames of the Persons concerned, or the Place where these Extraordinary Events occurred.
+
+Mr. Clarke began to read over the account for the tenth time, glancing now and then at the pencil notes he had made when it was told him by his friend. It was one of his humours to pride himself on a certain literary ability; he thought well of his style, and took pains in arranging the circumstances in dramatic order. He read the following story:﻿—
+
+The persons concerned in this statement are Helen V., who, if she is still alive, must now be a woman of twenty-three, Rachel W., since deceased, who was a year younger than the above, and Trevor M., an imbecile, aged eighteen. These persons were at the period of the story inhabitants of a village on the borders of Wales, a place of some importance in the time of the Roman occupation, but now a scattered hamlet, of not more than five hundred souls. It is situated on rising ground, about six miles from the sea, and is sheltered by a large and picturesque forest.
+
+===Chinese===
+
+它的格子格和抽屉里塞满了最阴森题目的文件；写字台的井槽里安卧着一大册手稿，他费尽辛苦，把收藏中的珍品录在里面。克拉克对出版物抱着上好的蔑视：再鬼气的故事，一旦印成了铅字，便再引不起他的兴致；他唯一的乐趣，是阅读、编纂、重排他所谓的《证明魔鬼存在的回忆录》；一干上这个，黄昏飞也似地过，黑夜也显得太短。
+
+一个特别的晚上——十二月里一个丑夜，雾黑霜寒——克拉克匆匆忙完晚饭，连照例拿起报纸又放下的一套仪式都懒得做全。他在屋里来回藏了两三遭，开了写字台，静立片刻，坐下了。他仰身靠好，沉入他常犯的那种梦境里；末了他抽出那本书，翻到最末一条。有三四页密密写满克拉克一手圆整的馆阁字；起首处他用稍大的字写道：
+
+吾友菲利普斯医生所述之奇闻。彼坚言其中所叙诸事尽皆翔实不虚，惟拒不告以当事人之姓氏，及此等异事发生之地点。
+
+克拉克先生第十遍重读这篇记事，不时瞥一眼当年朋友讲述时他记下的铅笔批注。他以某种文笔自许，是他的许多怪脾气之一；他对自己的文体颇为自得，安排情节时务求有戏剧的次序。他读到了下面的故事：——
+
+本记事所涉之人，为海伦·V.——倘若她仍在人世，如今该是二十三岁的妇人了；雷切尔·W.，已故，比前者小一岁；特雷弗·M.，一个白痴，十八岁。故事发生之时，这几人住在威尔士边地上一座村子里；罗马人占领的时代，那地方还颇有几分要紧，如今只是个散落的村落，人口不过五百。村子坐落在一面坡上，离海约六英里，一片大而入画的森林替它挡着风。
+
+===Original===
+
+Some eleven years ago, Helen V. came to the village under rather peculiar circumstances. It is understood that she, being an orphan, was adopted in her infancy by a distant relative, who brought her up in his own house till she was twelve years old. Thinking, however, that it would be better for the child to have playmates of her own age, he advertised in several local papers for a good home in a comfortable farmhouse for a girl of twelve, and this advertisement was answered by Mr. R., a well-to-do farmer in the above-mentioned village. His references proving satisfactory, the gentleman sent his adopted daughter to Mr. R., with a letter, in which he stipulated that the girl should have a room to herself, and stated that her guardians need be at no trouble in the matter of education, as she was already sufficiently educated for the position in life which she would occupy. In fact, Mr. R. was given to understand that the girl was to be allowed to find her own occupations, and to spend her time almost as she liked. Mr. R. duly met her at the nearest station, a town some seven miles away from his house, and seems to have remarked nothing extraordinary about the child, except that she was reticent as to her former life and her adopted father. She was, however, of a very different type from the inhabitants of the village; her skin was a pale, clear olive, and her features were strongly marked, and of a somewhat foreign character. She appears to have settled down easily enough into farmhouse life, and became a favourite with the children, who sometimes went with her on her rambles in the forest, for this was her amusement. Mr. R. states that he has known her go out by herself directly after their early breakfast, and not return till after dusk, and that, feeling uneasy at a young girl being out alone for so many hours, he communicated with her adopted father, who replied in a brief note that Helen must do as she chose. In the winter, when the forest paths are impassable, she spent most of her time in her bedroom, where she slept alone, according to the instructions of her relative. It was on one of these expeditions to the forest that the first of the singular incidents with which this girl is connected occurred, the date being about a year after her arrival at the village.
+
+===Chinese===
+
+约十一年前，海伦·V.来到村里，境况相当特别。据说她是个孤儿，襁褓中由一位远房亲戚收养，在自己家里养到十二岁。后来他想，孩子有同岁的玩伴总归好些，便在几家地方报纸上登了广告，替一个十二岁的女孩寻一个舒服的农家安置；应征的是上述村子里的R先生，一个殷实的庄稼人。保荐人核实无误，那位先生便把养女送到了R先生处，附着一封信，信中言明：女孩须独自占一间屋；教育一节，监护人不必操心，因为就她将来的身分而言，她受的教育已经尽够。总之，R先生得到的知会是：这女孩须由她自寻消遣，时间几乎任凭她喜欢怎么花就怎么花。R先生按时到最近的车站接她——那是个离他家七英里上下的镇子——而且似乎没在这孩子身上觉出任何异样，只除了：对于从前的生活和养父，她讳莫如深。不过，她的模样同村里人全然是两个路数：皮肤是苍白清朗的橄榄色，眉目浓重，带几分异域的神气。她似乎毫不费力便在农家日子里安顿下来，还成了孩子们跟前的小红人；孩子们有时跟她去林子里游荡，因为这是她的消遣。R先生说，他知道她赶过早饭便独自出门，天黑透了才回来；一个年轻姑娘独自在外面耽这么多个钟头，他心里不踏实，便知会了她的养父；对方回了一封短信：海伦的事，由她自便。冬天，林中小路没法走了，她大部分时间便待在卧房里——遵她亲戚的嘱咐，她独自睡一间。正是在一次这样的林中远足里，同这姑娘牵连的第一桩怪事发生了，日子约在她到村中一年之后。
+
+===Original===
+
+The preceding winter had been remarkably severe, the snow drifting to a great depth, and the frost continuing for an unexampled period, and the summer following was as noteworthy for its extreme heat. On one of the very hottest days in this summer, Helen V. left the farmhouse for one of her long rambles in the forest, taking with her, as usual, some bread and meat for lunch. She was seen by some men in the fields making for the old Roman Road, a green causeway which traverses the highest part of the wood, and they were astonished to observe that the girl had taken off her hat, though the heat of the sun was already almost tropical. As it happened, a labourer, Joseph W. by name, was working in the forest near the Roman Road, and at twelve o’clock his little son, Trevor, brought the man his dinner of bread and cheese. After the meal, the boy, who was about seven years old at the time, left his father at work, and, as he said, went to look for flowers in the wood, and the man, who could hear him shouting with delight over his discoveries, felt no uneasiness. Suddenly, however, he was horrified at hearing the most dreadful screams, evidently the result of great terror, proceeding from the direction in which his son had gone, and he hastily threw down his tools and ran to see what had happened. Tracing his path by the sound, he met the little boy, who was running headlong, and was evidently terribly frightened, and on questioning him the man at last elicited that after picking a posy of flowers he felt tired, and lay down on the grass and fell asleep. He was suddenly awakened, as he stated, by a peculiar noise, a sort of singing he called it, and on peeping through the branches he saw Helen V. playing on the grass with a “strange naked man,” whom he seemed unable to describe more fully. He said he felt dreadfully frightened, and ran away crying for his father. Joseph W. proceeded in the direction indicated by his son, and found Helen V. sitting on the grass in the middle of a glade or open space left by charcoal burners. He angrily charged her with frightening his little boy, but she entirely denied the accusation and laughed at the child’s story of a “strange man,” to which he himself did not attach much credence. Joseph W.
+
+===Chinese===
+
+头年冬天冷得出奇，积雪深得没了路，霜冻的时日空前地长；随后的那个夏天又以奇热出了名。就在那年夏天最热的几天里，海伦·V.离开农舍，照例去做她林中的长游荡，随身带着当午饭的一点面包和肉。田间几个男人看见她朝老罗马路走去——一条穿过林子最高处的绿色堤道——他们惊讶地注意到，太阳已经晒得几乎像热带了，姑娘却摘了帽子。事有凑巧，一个姓约瑟夫·W.的雇工正在罗马路近旁的林子里干活；十二点，他的小儿子特雷弗给他送来了面包和奶酪的午饭。饭后，那孩子——当时七岁上下——丢下干活的父亲，照他自己的说法，到林子里找花去了；男人听得见孩子为发现的东西欢呼喊叫，便不放在心上。忽然，他骇然听见最可怕的尖叫，分明是吓破了胆的喊叫，正是从儿子去的方向传来；他慌忙掠下家什，跑去看出了什么事。循声一路找去，他迎面撞上没命奔来的小男孩，吓得魂不附体；盘问之下，男人终于问出：孩子采了一束花之后，觉得乏了，躺在草上睡着了。照孩子的说法，他忽然被一种怪声惊醒——他说是一种像是唱歌的声音；从枝叶缝里张望，他看见海伦·V.正在草地上同一个“奇怪的赤身男人”玩耍；那男人什么模样，他似乎再描述不出。他说他怕得要命，哭着跑来找父亲。约瑟夫·W.朝儿子指的方向走去，发现海伦·V.坐在一片林中空地——烧炭人留下的一块空场——正中的草地上。他怒冲冲责备她吓坏了他家小的；她矢口否认，还笑那孩子“怪男人”的故事，他自己原本也不大信。约瑟夫·W.
+
+===Original===
+
+came to the conclusion that the boy had woke up with a sudden fright, as children sometimes do, but Trevor persisted in his story, and continued in such evident distress that at last his father took him home, hoping that his mother would be able to soothe him. For many weeks, however, the boy gave his parents much anxiety; he became nervous and strange in his manner, refusing to leave the cottage by himself, and constantly alarming the household by waking in the night with cries of “The man in the wood! father! father!”
+
+In course of time, however, the impression seemed to have worn off, and about three months later he accompanied his father to the house of a gentleman in the neighbourhood, for whom Joseph W. occasionally did work. The man was shown into the study, and the little boy was left sitting in the hall, and a few minutes later, while the gentleman was giving W. his instructions, they were both horrified by a piercing shriek and the sound of a fall, and rushing out they found the child lying senseless on the floor, his face contorted with terror. The doctor was immediately summoned, and after some examination he pronounced the child to be suffering from a kind of fit, apparently produced by a sudden shock. The boy was taken to one of the bedrooms, and after some time recovered consciousness, but only to pass into a condition described by the medical man as one of violent hysteria. The doctor exhibited a strong sedative, and in the course of two hours pronounced him fit to walk home, but in passing through the hall the paroxysms of fright returned and with additional violence. The father perceived that the child was pointing at some object, and heard the old cry, “The man in the wood,” and looking in the direction indicated saw a stone head of grotesque appearance, which had been built into the wall above one of the doors. It seems that the owner of the house had recently made alterations in his premises, and on digging the foundation for some offices, the men had found a curious head, evidently of the Roman period, which had been placed in the hall in the manner described. The head is pronounced by the most experienced archaeologists of the district to be that of a faun or satyr.1
+
+===Chinese===
+
+末了认定，孩子不过是猛地惊醒了，小孩子常这样；可特雷弗咬定他的故事不放，那份惶惶不安那样明显，父亲终于带他回家，指望母亲能安抚他。然而许多个星期，这孩子叫父母操够了心：他变得神经过敏、举止古怪，不肯独自离开村舍，夜里常常惊醒，喊着“林子里的人！爸爸！爸爸！”，闹得全家不宁。
+
+日子久了，这印象似乎磨掉了；约莫三个月后，他随父亲到左近一位先生家去——约瑟夫·W.时常给那位打零工。男人被让进书房，小男孩被留在门厅里坐着；几分钟后，那位先生正向W.交代活计时，两人同时被一声凄厉的尖叫和跌倒的声音吓坏了；冲出去，只见孩子躺在地上人事不省，脸因恐怖而扭成一团。医生立刻请到；略一检查，断定孩子发的是一种惊风，显是骤惊所致。孩子被抱进一间卧房，过了一些时候恢复了知觉，却随即陷入医生称之为剧烈癔症的境况。医生用了强镇静剂；两小时后说可以走回家了，可一过门厅，惊恐的发作又回来了，来势更凶。父亲发觉孩子指着什么东西，又听见那声老喊法：“林子里的人”；朝指的方向一看，是一颗石头雕的头，面目狰狞古怪，砌在一道门上方的墙里。原来宅子的主人新近翻修房舍，挖厢房地基时，工人们挖出了这一颗古怪的头，显然是罗马时期的，便照所说的那样安放在门厅里。当地最有经验的考古学家们断定，那是一颗农牧神或山精的头。1
+
+===Original===
+
+From whatever cause arising, this second shock seemed too severe for the boy Trevor, and at the present date he suffers from a weakness of intellect, which gives but little promise of amending. The matter caused a good deal of sensation at the time, and the girl Helen was closely questioned by Mr. R., but to no purpose, she steadfastly denying that she had frightened or in any way molested Trevor.
+
+The second event with which this girl’s name is connected took place about six years ago, and is of a still more extraordinary character.
+
+===Chinese===
+
+不知起于何因，这第二惊对特雷弗孩子似乎太重了；时至今日，他仍苦于智力上的缺损，好转的希望微乎其微。这事当时轰动了一阵；海伦姑娘被R先生紧紧盘问过，但毫无结果，她一口咬定，自己不曾吓唬、也不曾以任何方式招惹特雷弗。
+
+同这姑娘的名字相连的第二桩事，发生在约六年前，性质更加离奇。
+
+===Original===
+
+At the beginning of the summer of 1882 Helen contracted a friendship of a peculiarly intimate character with Rachel M., the daughter of a prosperous farmer in the neighbourhood. This girl, who was a year younger than Helen, was considered by most people to be the prettier of the two, though Helen’s features had to a great extent softened as she became older. The two girls, who were together on every available opportunity, presented a singular contrast, the one with her clear, olive skin and almost Italian appearance, and the other of the proverbial red and white of our rural districts. It must be stated that the payments made to Mr. R. for the maintenance of Helen were known in the village for their excessive liberality, and the impression was general that she would one day inherit a large sum of money from her relative. The parents of Rachel were therefore not averse from their daughter’s friendship with the girl, and even encouraged the intimacy, though they now bitterly regret having done so. Helen still retained her extraordinary fondness for the forest, and on several occasions Rachel accompanied her, the two friends setting out early in the morning, and remaining in the wood till dusk. Once or twice after these excursions Mrs. M. thought her daughter’s manner rather peculiar; she seemed languid and dreamy, and as it has been expressed, “different from herself,” but these peculiarities seem to have been thought too trifling for remark. One evening, however, after Rachel had come home, her mother heard a noise which sounded like suppressed weeping in the girl’s room, and on going in found her lying, half undressed, upon the bed, evidently in the greatest distress. As soon as she saw her mother, she exclaimed, “Ah, mother, mother, why did you let me go to the forest with Helen?” Mrs. M. was astonished at so strange a question, and proceeded to make inquiries. Rachel told her a wild story. She said﻿—
+
+===Chinese===
+
+一八八二年夏初，海伦同雷切尔·M.结下了一份格外亲昵的情谊；那是左近一个殷实农人的女儿。这姑娘比海伦小一岁，多数人认为两人中她更标致些，虽然海伦的眉目随着年龄大了，已和软了许多。这一对姑娘，逮着机会便在一处，相映成一幅奇异的对照：一个皮肤是清朗的橄榄色，几乎是意大利人的模样；另一个是我们乡间俗称的红白相映。必须说明：付给R先生作海伦赡养的钱，村里都知道数目阔绰得出格；大家普遍的印象是，她早晚要从她亲戚那里继承一大笔钱。因此雷切尔的父母不但不反对女儿同这姑娘要好，还着实撺掇；如今他们痛悔不已。海伦对林子的那份痴心一如既往；有好几回雷切尔陪她同去，两个朋友一早出门，到天黑才出林子。有一两回，这样的远足之后，M太太觉得女儿的举止有点异样：她显得倦怠、恍恍惚惚，用句现成话说，“不像她自己了”；可这些小异样，当时似乎没人当回事。然而一天傍晚，雷切尔回家后，她母亲听见女孩房里有压抑的啜泣声；进去一看，见她半脱着衣裳躺在床上，伤心到了极处。一望见母亲，她就喊：“啊，妈妈，妈妈，你怎么能让我跟海伦去林子？”M太太被这一句怪问惊呆了，便细问缘由。雷切尔讲了一个狂乱的故事。她说——
+
+===Original===
+
+Clarke closed the book with a snap, and turned his chair towards the fire. When his friend sat one evening in that very chair, and told his story, Clarke had interrupted him at a point a little subsequent to this, had cut short his words in a paroxysm of horror. “My God!” he had exclaimed, “think, think what you are saying. It is too incredible, too monstrous; such things can never be in this quiet world, where men and women live and die, and struggle, and conquer, or maybe fail, and fall down under sorrow, and grieve and suffer strange fortunes for many a year; but not this, Phillips, not such things as this. There must be some explanation, some way out of the terror. Why, man, if such a case were possible, our earth would be a nightmare.”
+
+But Phillips had told his story to the end, concluding:
+
+“Her flight remains a mystery to this day; she vanished in broad sunlight; they saw her walking in a meadow, and a few moments later she was not there.”
+
+Clarke tried to conceive the thing again, as he sat by the fire, and again his mind shuddered and shrank back, appalled before the sight of such awful, unspeakable elements enthroned as it were, and triumphant in human flesh. Before him stretched the long dim vista of the green causeway in the forest, as his friend had described it; he saw the swaying leaves and the quivering shadows on the grass, he saw the sunlight and the flowers, and far away, far in the long distance, the two figures moved toward him. One was Rachel, but the other?
+
+Clarke had tried his best to disbelieve it all, but at the end of the account, as he had written it in his book, he had placed the inscription:
+
+**Et diabolus incarnatus est. Et homo factus est.**
+
+===Chinese===
+
+啢的一声，克拉克合上书，把椅子转向炉火。那晚他的朋友坐在同一把椅子里讲故事时，讲到比这稍后一点的地方，克拉克曾在一阵恐怖里打断他，把他的话拦腰截断。“我的天！”他当时喊道，“想想，想想你在说什么。这太不可信，太荒唐；这样的事绝不会在这个安静的世界里——人在这里生老病死，挣扎，得胜，或者也许失败，在忧患底下倒下，在无常里悲苦多年——但不是这个，菲利普斯，不是这样的东西。总该有个解释，有一条逃出恐怖的路。嗐，老兄，倘若真有这样的事，我们的地球就是一场噩梦。”
+
+可菲利普斯还是把故事讲到了底，收尾道：
+
+“她的失踪至今是谜；她是在大天白日里消失的；人们看见她走在一片草场上，几分钟之后，她就不在那儿了。”
+
+克拉克坐在炉边，还想把那件事再想一想；他的心又一次战栗着缩回去，在那样的光景前吓退了——那样可怕、说不出名字的元素，竟然登了基，在人的皮肉里奏着凯歌。他面前伸展开森林里那条绿色堤道长长的暗景，正如朋友所描述的；他看见摇曳的树叶和草上颤动的影子，看见日光和花朵，而在远处，长路的最深处，两个人影向他走来。一个是雷切尔；另一个呢？
+
+克拉克曾竭力不信这一切；可在这篇记事的末尾，他在书里写下了这样一句题词：
+
+魔鬼成了肉身。人成了人。
+
+## III / III
+
+## III /
+
+## III /
+
+## III / 
+===Original===
+
+The City of Resurrections
+
+“Herbert! Good God! Is it possible?”
+
+“Yes, my name’s Herbert. I think I know your face too, but I don’t remember your name. My memory is very queer.”
+
+“Don’t you recollect Villiers of Wadham?”
+
+“So it is, so it is. I beg your pardon, Villiers, I didn’t think I was begging of an old college friend. Good night.”
+
+“My dear fellow, this haste is unnecessary. My rooms are close by, but we won’t go there just yet. Suppose we walk up Shaftesbury Avenue a little way? But how in heaven’s name have you come to this pass, Herbert?”
+
+“It’s a long story, Villiers, and a strange one too, but you can hear it if you like.”
+
+“Come on, then. Take my arm, you don’t seem very strong.”
+
+===Chinese===
+
+复活之城
+
+“赫伯特！我的天！可能吗？”
+
+“是，我叫赫伯特。你这张脸我也像认得，可想不起你的名字了。我的记性坏得很。”
+
+“你不记得沃德姆的维利尔斯了？”
+
+“正是，正是。恕我失礼，维利尔斯；我没想到我在向老同学讨钱。晚安。”
+
+“亲爱的伙计，不必急着走。我的寓所就在近边，不过咱们先不上那儿。沿沙夫茨伯里大道走一段如何？可你到底是怎么落到这步田地的，赫伯特？”
+
+“说来话长，维利尔斯，也是一段怪话；你想听就听吧。”
+
+“那就边走边说。挽着我的胳膊；你瞧着不大硬朗。”
+
+===Original===
+
+The ill-assorted pair moved slowly up Rupert Street; the one in dirty, evil-looking rags, and the other attired in the regulation uniform of a man about town, trim, glossy, and eminently well-to-do. Villiers had emerged from his restaurant after an excellent dinner of many courses, assisted by an ingratiating little flask of Chianti, and, in that frame of mind which was with him almost chronic, had delayed a moment by the door, peering round in the dimly-lighted street in search of those mysterious incidents and persons with which the streets of London teem in every quarter and at every hour. Villiers prided himself as a practised explorer of such obscure mazes and byways of London life, and in this unprofitable pursuit he displayed an assiduity which was worthy of more serious employment. Thus he stood beside the lamppost surveying the passersby with undisguised curiosity, and with that gravity only known to the systematic diner, had just enunciated in his mind the formula: “London has been called the city of encounters; it is more than that, it is the city of Resurrections,” when these reflections were suddenly interrupted by a piteous whine at his elbow, and a deplorable appeal for alms. He looked around in some irritation, and with a sudden shock found himself confronted with the embodied proof of his somewhat stilted fancies. There, close beside him, his face altered and disfigured by poverty and disgrace, his body barely covered by greasy ill-fitting rags, stood his old friend Charles Herbert, who had matriculated on the same day as himself, with whom he had been merry and wise for twelve revolving terms. Different occupations and varying interests had interrupted the friendship, and it was six years since Villiers had seen Herbert; and now he looked upon this wreck of a man with grief and dismay, mingled with a certain inquisitiveness as to what dreary chain of circumstance had dragged him down to such a doleful pass. Villiers felt together with compassion all the relish of the amateur in mysteries, and congratulated himself on his leisurely speculations outside the restaurant.
+
+===Chinese===
+
+这一对不般配的人慢慢走上鲁珀特街；一个穿着肮脏的、面目不善的破衣，另一个穿的是浪荡子规规矩矩的行头，齐整、光鲜、一望而知的小康。维利尔斯在餐馆里用完一道道菜的上好晚餐，又得一小瓶讨人欢喜的基安蒂之助，带着那份在他几乎成了慢性的心境，在门口流连了片刻，在灯光昏暗的街上张望，寻摸那些神秘的变故与人物——伦敦的街巷，每一区、每一时辰都充斥着它们。维利尔斯自许为伦敦生活幽暗迷宫与曲径的老练探子；在这桩无利可图的营生里，他表现出的勤勉，配得上更正经的差事。就这样，他立在灯柱边，毫不掩饰地打量过往行人；正怀着只有讲究饮食的体系化用餐者才有的那份庄重，在心里念出那句格言：“伦敦一向被称作相遇之城；它不止于此，它是复活之城”——这番玄想忽然被肘边一声哀告打断：一声凄惨的乞讨。他略带惱怒地四顾，猛然一惊，发现自己正面对面撞上他那有点浮夸的玄想的话证。就在他身边，脸叫贫穷和耻辱改得不成样子，身子勉强裹着油腻不合身的破烂，站着他的老友查尔斯·赫伯特——同他同日注册入学、同他一起欢欢喜喜、聪明伶俐地度过了十二个学期的那人。各行其是、兴趣各异，中断了这份友情；维利尔斯已有六年不见赫伯特；如今他望着这个人形的残骸，又是悲伤又是骇异，还損着一份好奇：是怎样一条凄凉的锁链，把他拖到了这般愁惨的田地。维利尔斯一面怀着怜悯，一面怀着业余爱好者遇着谜案的全部兴味，庆幸自己在餐馆外头不慌不忙的玄想。
+
+===Original===
+
+They walked on in silence for some time, and more than one passerby stared in astonishment at the unaccustomed spectacle of a well-dressed man with an unmistakable beggar hanging on to his arm, and, observing this, Villiers led the way to an obscure street in Soho. Here he repeated his question.
+
+“How on earth has it happened, Herbert? I always understood you would succeed to an excellent position in Dorsetshire. Did your father disinherit you? Surely not?”
+
+“No, Villiers; I came into all the property at my poor father’s death; he died a year after I left Oxford. He was a very good father to me, and I mourned his death sincerely enough. But you know what young men are; a few months later I came up to town and went a good deal into society. Of course I had excellent introductions, and I managed to enjoy myself very much in a harmless sort of way. I played a little, certainly, but never for heavy stakes, and the few bets I made on races brought me in money﻿—only a few pounds, you know, but enough to pay for cigars and such petty pleasures. It was in my second season that the tide turned. Of course you have heard of my marriage?”
+
+“No, I never heard anything about it.”
+
+===Chinese===
+
+两人默默走了一程；不止一个路人惊异地瞪着这不惯见的景象：一个衣冠楚楚的男人，臂上挂着个不折不扣的乞丐。维利尔斯见了，便领路拐进苏荷区一条偏僻小街。到了那儿，他重又发问。
+
+“这到底是怎么弄的，赫伯特？我一向听说你要承继多塞特郡一份顶好的家业。你父亲把你除了名？总不至于吧？”
+
+“不，维利尔斯；我可怜的父亲一死，产业我全承继了；他在我离开牛津一年之后去世。他待我是个顶好的父亲，他的死我也真真切切哀悼过。可你知道年轻人是什么样：过了几个月我进了城，交际场上走了不少。当然我有顶好的引荐，自己也着实玩了个痛快，无非是无伤大雅的玩法。赌，也小小玩过一点，从不下大注；赛马打的几场赌还给我赚了钱——不过几镑，你知道，可够付雪茄和这一类小乐子。到我第二个社交季，风向转了。我的婚事你当然听说了？”
+
+“没有，我一个字也没听说。”
+
+===Original===
+
+“Yes, I married, Villiers. I met a girl, a girl of the most wonderful and most strange beauty, at the house of some people whom I knew. I cannot tell you her age; I never knew it, but, so far as I can guess, I should think she must have been about nineteen when I made her acquaintance. My friends had come to know her at Florence; she told them she was an orphan, the child of an English father and an Italian mother, and she charmed them as she charmed me. The first time I saw her was at an evening party. I was standing by the door talking to a friend, when suddenly above the hum and babble of conversation I heard a voice which seemed to thrill to my heart. She was singing an Italian song. I was introduced to her that evening, and in three months I married Helen. Villiers, that woman, if I can call her woman, corrupted my soul. The night of the wedding I found myself sitting in her bedroom in the hotel, listening to her talk. She was sitting up in bed, and I listened to her as she spoke in her beautiful voice, spoke of things which even now I would not dare whisper in blackest night, though I stood in the midst of a wilderness. You, Villiers, you may think you know life, and London, and what goes on day and night in this dreadful city; for all I can say you may have heard the talk of the vilest, but I tell you you can have no conception of what I know, not in your most fantastic, hideous dreams can you have imaged forth the faintest shadow of what I have heard﻿—and seen. Yes, seen. I have seen the incredible, such horrors that even I myself sometimes stop in the middle of the street, and ask whether it is possible for a man to behold such things and live. In a year, Villiers, I was a ruined man, in body and soul﻿—in body and soul.”
+
+“But your property, Herbert? You had land in Dorset.”
+
+“I sold it all; the fields and woods, the dear old house﻿—everything.”
+
+“And the money?”
+
+“She took it all from me.”
+
+“And then left you?”
+
+===Chinese===
+
+“是，我结了婚，维利尔斯。我在几个相识的人家里遇见一个姑娘，一个美得最奇妙、最古怪的姑娘。她的年纪我说不上；我从来不知道；照我猜，我认识她时她该在十九岁上下。我的朋友们是在佛罗伦萨结识她的；她告诉他们，她是个孤儿，英国父亲，意大利母亲；她迷住了他们，也迷住了我。头一回见她是在一个晚会上。我正站在门边同朋友说话，忽然，在人声的嗡嗡嘈嘈之上，我听见一个嗓音，像一直震进我心里。她在唱一支意大利歌。那晚人家把我们引见了；三个月后我娶了海伦。维利尔斯，那个女人——如果她还称得上一句女人的话——把我的灵魂腐蚀了。新婚之夜，我发觉自己坐在旅馆她的卧房里，听她说话。她在床上半坐着，我听她用那副美丽的嗓音说事，说的事，直到今天，哪怕我站在旷野当中，也不敢在漆黑的长夜里低声重复。你，维利尔斯，你也许自以为懂得生活，懂得伦敦，懂得这座可怕的城日夜发生的一切；随你怎么说，你也许听过最下流的人的谈吐；可我告诉你，我所知道的，你无从想象；在你最荒唐、最狰狞的梦里，你也想象不出我听见过的——和看见过的——最淡最淡的影子。是，看见过。我见过不可信的事，那样的恐怖，连我自己有时也会在街当中站住，问：一个人见了这样的东西，还能活吗？一年，维利尔斯，我就毁了一个彻头彻尾的人，身和灵——身和灵。”
+
+“可你的产业呢，赫伯特？你在多塞特有地。”
+
+“全卖了；田地树林，亲爱的老宅——一切。”
+
+“钱呢？”
+
+“她全拿走了。”
+
+“然后就把你甩了？”
+
+===Original===
+
+“Yes; she disappeared one night. I don’t know where she went, but I am sure if I saw her again it would kill me. The rest of my story is of no interest; sordid misery, that is all. You may think, Villiers, that I have exaggerated and talked for effect; but I have not told you half. I could tell you certain things which would convince you, but you would never know a happy day again. You would pass the rest of your life, as I pass mine, a haunted man, a man who has seen hell.”
+
+Villiers took the unfortunate man to his rooms, and gave him a meal. Herbert could eat little, and scarcely touched the glass of wine set before him. He sat moody and silent by the fire, and seemed relieved when Villiers sent him away with a small present of money.
+
+“By the way, Herbert,” said Villiers, as they parted at the door, “what was your wife’s name? You said Helen, I think? Helen what?”
+
+“The name she passed under when I met her was Helen Vaughan, but what her real name was I can’t say. I don’t think she had a name. No, no, not in that sense. Only human beings have names, Villiers; I can’t say any more. Goodbye; yes, I will not fail to call if I see any way in which you can help me. Good night.”
+
+The man went out into the bitter night, and Villiers returned to his fireside. There was something about Herbert which shocked him inexpressibly; not his poor rags nor the marks which poverty had set upon his face, but rather an indefinite terror which hung about him like a mist. He had acknowledged that he himself was not devoid of blame; the woman, he had avowed, had corrupted him body and soul, and Villiers felt that this man, once his friend, had been an actor in scenes evil beyond the power of words. His story needed no confirmation: he himself was the embodied proof of it. Villiers mused curiously over the story he had heard, and wondered whether he had heard both the first and the last of it. “No,” he thought, “certainly not the last, probably only the beginning. A case like this is like a nest of Chinese boxes; you open one after another and find a quainter workmanship in every box. Most likely poor Herbert is merely one of the outside boxes; there are stranger ones to follow.”
+
+===Chinese===
+
+“是；一夜之间她就不见了。我不知道她去了哪儿；可我敢说，再见到她一眼就能要了我的命。我剩下的故事没什么可听的；腌臜的受罪，仅此而已。你也许想，维利尔斯，我言过其实、危言耸听；可我连一半也没对你说。有些事我说出来就能叫你信；可你从此再不会有快活的日子。你会像我一样，后半辈子做一个被鬼缠着的人，一个见过地狱的人。”
+
+维利尔斯把这位不幸的人带回寓所，给了他一顿饭。赫伯特吃不下什么，摆在面前的酒也几乎没沾。他闷闷地坐在炉边，一言不发；维利尔斯打发他走、塞给他一小笔钱时，他倒像是松了口气。
+
+“对了，赫伯特，”临别在门口，维利尔斯说，“你太太叫什么？你说叫海伦，是吧？海伦什么？”
+
+“我认识她时，她用的名字是海伦·沃恩；可她真姓什么叫什么，我说不上。我看她没有名字。不，不，不是那个意思的名字。只有人才有名字，维利尔斯；我不能多说了。再见；好，若是我看出有什么地方你帮得上忙，我一定登门。晚安。”
+
+那人走进苦寒的夜色里去了；维利尔斯回到炉边。赫伯特身上有一样什么，说不出的叫他震惊：不是他那身破烂，也不是贫穷刻在他脸上的印记，而是缠在他周身的一种无以名状的恐怖，像一层雾。他自己承认并非全然无过；他招供说，那女人把他的身和灵都腐蚀了；维利尔斯觉得，这个人，他昔日的朋友，曾在言语无力的恶场面里当过一个角色。他的故事无须旁证：他自己就是活生生的话证。维利尔斯好奇地回味着听来的故事，寻思这是不是既是开头又是结尾。“不，”他想，“当然不是结尾，多半才只是开头。这样的案子像一匣中国套盒；你打开一层又一层，每层的手艺更精一格。多半可怜的赫伯特只是外头的几层盒子；后头还有更怪的。”
+
+===Original===
+
+Villiers could not take his mind away from Herbert and his story, which seemed to grow wilder as the night wore on. The fire began to burn low, and the chilly air of the morning crept into the room; Villiers got up with a glance over his shoulder, and shivering slightly, went to bed.
+
+A few days later he saw at his club a gentleman of his acquaintance, named Austin, who was famous for his intimate knowledge of London life, both in its tenebrous and luminous phases. Villiers, still full of his encounter in Soho and its consequences, thought Austin might possibly be able to shed some light on Herbert’s history, and so after some casual talk he suddenly put the question:
+
+“Do you happen to know anything of a man named Herbert﻿—Charles Herbert?”
+
+Austin turned round sharply and stared at Villiers with some astonishment.
+
+“Charles Herbert? Weren’t you in town three years ago? No; then you have not heard of the Paul Street case? It caused a good deal of sensation at the time.”
+
+“What was the case?”
+
+===Chinese===
+
+维利尔斯的心思离不开赫伯特和他的故事；夜越深，那故事仿佛越野。炉火渐渐低了，清晨的寒气爬进屋来；维利尔斯回头望了一眼，微微打着颤，上床去了。
+
+几天后，他在俱乐部里望见一位相识的先生，姓奥斯汀，以对伦敦生活的深谙著称——无论其幽暗的一面还是其光明的一面。维利尔斯满脑子还是苏荷区的那场相逢及其后文，想奥斯汀或许能在赫伯特的历史上给他一点光；闲谈几句之后，他突然发问：
+
+“你可知道一个叫赫伯特的人——查尔斯·赫伯特？”
+
+奥斯汀猛地转过身，相当吃惊地瞪着维利尔斯。
+
+“查尔斯·赫伯特？三年前你不是在城里吗？不；那你没听说过保罗街的案子？当时轰动了一阵呢。”
+
+“什么案子？”
+
+===Original===
+
+“Well, a gentleman, a man of very good position, was found dead, stark dead, in the area of a certain house in Paul Street, off Tottenham Court Road. Of course the police did not make the discovery; if you happen to be sitting up all night and have a light in your window, the constable will ring the bell, but if you happen to be lying dead in somebody’s area, you will be left alone. In this instance as in many others the alarm was raised by some kind of vagabond; I don’t mean a common tramp, or a public-house loafer, but a gentleman, whose business or pleasure, or both, made him a spectator of the London streets at five o’clock in the morning. This individual was, as he said, ‘going home,’ it did not appear whence or whither, and had occasion to pass through Paul Street between four and five a.m. Something or other caught his eye at Number 20; he said, absurdly enough, that the house had the most unpleasant physiognomy he had ever observed, but, at any rate, he glanced down the area, and was a good deal astonished to see a man lying on the stones, his limbs all huddled together, and his face turned up. Our gentleman thought his face looked peculiarly ghastly, and so set off at a run in search of the nearest policeman. The constable was at first inclined to treat the matter lightly, suspecting common drunkenness; however, he came, and after looking at the man’s face, changed his tone, quickly enough. The early bird, who had picked up this fine worm, was sent off for a doctor, and the policeman rang and knocked at the door till a slatternly servant girl came down looking more than half asleep. The constable pointed out the contents of the area to the maid, who screamed loudly enough to wake up the street, but she knew nothing of the man; had never seen him at the house, and so forth. Meanwhile the original discoverer had come back with a medical man, and the next thing was to get into the area. The gate was open, so the whole quartet stumped down the steps. The doctor hardly needed a moment’s examination; he said the poor fellow had been dead for several hours, and it was then the case began to get interesting. The dead man had not been robbed, and in one of his pockets were papers identifying him as﻿—well, as a man of good family and means, a favourite in society, and nobody’s enemy, so far as could be known.
+
+===Chinese===
+
+“是这样：一位绅士，身分很好的一位，死在保罗街一座房子的地下室前坑里，死得透透的——那街就在托特纳姆法院路拐出去的地方。当然，发现尸体的不是警察；你若是碰巧通宵坐着、窗里有灯，巡警会来打铃；可你若是碰巧死在谁家地下室坑里，那就没人管你。这一桩同别的许多桩一样，警报是某个流浪汉式的人发的；我不是说寻常的流浪汉或酒馆里的闲汉，而是那样一位先生：他的营生也好、乐趣也好，或两者兼有，使他成了清晨五点钟伦敦街头的看客。这一位，照他自己的说法，正在‘回家’——从哪儿来、往哪儿去，无人知晓——四五点钟之间不得不穿过保罗街。二十号门牌有什么东西入了他的眼；他说——说得荒唐透了——那所房子是他所见过的面相最难看的一所；总之他朝地下室坑里一望，大为惊愕地看见一个人躺在石板上，四肢缩作一堆，脸朝上。我们这位先生觉得那张脸惨白得邪乎，便撒腿跑去找最近的警察。巡警起先不当事，疑是寻常的醉倒；不过他还是来了，一看那人的脸，口气立刻变了。这只早起捡着好虫子的鸟被打发去请医生；巡警又是打铃又是敲门，直敲得一个邋遢的女仆睡眼惺忪地下来。巡警把坑里的货色指给女仆看，她那一嗓子尖叫足以吵醒整条街；可她对那人一无所知：从没见他在宅里出现过，等等。这时，原发现人领着一位医师回来了；下一步是下到坑里去。栅门开着，于是四人一齐咚咚踏下台阶。医师几乎用不着看：他说这可怜人已经死了好几个钟头；案情就是从这时起变得有趣起来的。死者不曾遭劫；一只口袋里的文件验明他的身分——嗯，世家子弟，家境殷实，交际场上的红人，据查从不与人为敌。
+
+===Original===
+
+I don’t give his name, Villiers, because it has nothing to do with the story, and because it’s no good raking up these affairs about the dead when there are no relations living. The next curious point was that the medical men couldn’t agree as to how he met his death. There were some slight bruises on his shoulders, but they were so slight that it looked as if he had been pushed roughly out of the kitchen door, and not thrown over the railings from the street or even dragged down the steps. But there were positively no other marks of violence about him, certainly none that would account for his death; and when they came to the autopsy there wasn’t a trace of poison of any kind. Of course the police wanted to know all about the people at Number 20, and here again, so I have heard from private sources, one or two other very curious points came out. It appears that the occupants of the house were a Mr. and Mrs. Charles Herbert; he was said to be a landed proprietor, though it struck most people that Paul Street was not exactly the place to look for county gentry. As for Mrs. Herbert, nobody seemed to know who or what she was, and, between ourselves, I fancy the divers after her history found themselves in rather strange waters. Of course they both denied knowing anything about the deceased, and in default of any evidence against them they were discharged. But some very odd things came out about them. Though it was between five and six in the morning when the dead man was removed, a large crowd had collected, and several of the neighbours ran to see what was going on. They were pretty free with their comments, by all accounts, and from these it appeared that Number 20 was in very bad odour in Paul Street. The detectives tried to trace down these rumours to some solid foundation of fact, but could not get hold of anything. People shook their heads and raised their eyebrows and thought the Herberts rather ‘queer,’ ‘would rather not be seen going into their house,’ and so on, but there was nothing tangible. The authorities were morally certain that the man met his death in some way or another in the house and was thrown out by the kitchen door, but they couldn’t prove it, and the absence of any indications of violence or poisoning left them helpless. An odd case, wasn’t it? But curiously enough, there’s something more that I haven’t told you.
+
+===Chinese===
+
+“他的名字我就不说了，维利尔斯；一来与故事无干，二来死者已无亲眷在世，翻这些旧账没意思。第二个古怪之点是：医师们对他死因的意见统一不起来。肩上有几处轻微的瘀伤，却轻得很，倒像是被人从厨房门里粗手粗脚推出来的，而不是从街上隔栏杆扔下去、也不是拖下台阶的。可他身上实在再没有别的暴力痕迹，绝没有能解释死亡的那种；解剖下来，任何毒也寻不出一丝。当然，警察要查清二十号里那几口人的底；在这儿——据我私下听来的——又冒出了一两个顶古怪的点子。宅里的住户据称是查尔斯·赫伯特先生暨太太；据说男方是位有产业的乡绅，虽然多数人都觉得，要找郡里的体面人家，保罗街这地方实在不像。至于赫伯特太太，似乎没人知道她是谁、是干什么的；咱们私下说，我把那些往她历史里扎猛子的人想成是在相当古怪的水域里扑腾。当然，两口子都矢口否认与死者相识；拿不出对他们不利的证据，便都开释了。可是关于他们，冒出了几桩顶怪的事。死人是清晨五六点钟抬走的，那时竟已围了一大群人，好几个邻居跑来看出了什么事。据众人说，他们的嘴是不留情的；从那些话里听得出，二十号在保罗街名声很臭。侦探们想把这些风声追到什么实在的事实根子上，可什么也抓不着。人们摇摇头、抬抬眉毛，说赫伯特家的人‘邪性’，‘宁可不叫人瞧见自己进他们家的门’，如此等等，可没有一件抓得住的。当局心里认定：那人是在宅子里以某种方式送了命、从厨房门抛出来的；可他们证明不了；暴力和中毒的迹象一概没有，叫他们束手无策。案子古怪，是不是？可说来也怪，还有一层我没对你说。
+
+===Original===
+
+I happened to know one of the doctors who was consulted as to the cause of death, and some time after the inquest I met him, and asked him about it. ‘Do you really mean to tell me,’ I said, ‘that you were baffled by the case, that you actually don’t know what the man died of?’ ‘Pardon me,’ he replied, ‘I know perfectly well what caused death. Blank died of fright, of sheer, awful terror; I never saw features so hideously contorted in the entire course of my practice, and I have seen the faces of a whole host of dead.’ The doctor was usually a cool customer enough, and a certain vehemence in his manner struck me, but I couldn’t get anything more out of him. I suppose the Treasury didn’t see their way to prosecuting the Herberts for frightening a man to death; at any rate, nothing was done, and the case dropped out of men’s minds. Do you happen to know anything of Herbert?”
+
+“Well,” replied Villiers, “he was an old college friend of mine.”
+
+“You don’t say so? Have you ever seen his wife?”
+
+“No, I haven’t. I have lost sight of Herbert for many years.”
+
+“It’s queer, isn’t it, parting with a man at the college gate or at Paddington, seeing nothing of him for years, and then finding him pop up his head in such an odd place. But I should like to have seen Mrs. Herbert; people said extraordinary things about her.”
+
+“What sort of things?”
+
+“Well, I hardly know how to tell you. Everyone who saw her at the police court said she was at once the most beautiful woman and the most repulsive they had ever set eyes on. I have spoken to a man who saw her, and I assure you he positively shuddered as he tried to describe the woman, but he couldn’t tell why. She seems to have been a sort of enigma; and I expect if that one dead man could have told tales, he would have told some uncommonly queer ones. And there you are again in another puzzle; what could a respectable country gentleman like Mr. Blank (we’ll call him that if you don’t mind) want in such a very queer house as Number 20? It’s altogether a very odd case, isn’t it?”
+
+“It is indeed, Austin; an extraordinary case. I didn’t think, when I asked you about my old friend, I should strike on such strange metal. Well, I must be off; good day.”
+
+Villiers went away, thinking of his own conceit of the Chinese boxes; here was quaint workmanship indeed.
+
+===Chinese===
+
+“我恰好认识受聘鉴定死因的医生之一；验尸之后过了一阵，我遇见他，问起这案子。‘你总不是要对我说，’我说，‘这案子把你们难住了，你们竟然不知道那人是死于什么？’‘对不起，’他答道，‘死因我清楚得很。某甲是吓死的，死于纯粹的、可怕的恐怖；我行医以来，从没见过那样猰狞扭曲的面容，而死人的脸我可见过一大堆。’这位医生平日是个顶沉得住气的人，所以他话里那股激愤很叫我注意；可我再没能从他嘴里掏出什么。我猜财政部没瞧出有什么办法，能起诉赫伯特夫妇吓死一个人；总之，没人再追究，案子也就从人们心里淡出了。你碰巧知道赫伯特的事吗？”
+
+“知道些，”维利尔斯答道，“他是我大学的老同学。”
+
+“不会吧？你见过他太太吗？”
+
+“没有，没见过。赫伯特我失了多少年的踪迹了。”
+
+“怪得很，是不是：在学院门口或帕丁顿车站同一个人分手，多年不见踪影，忽然看他从这么个古怪地方探出头来。可我倒想见见赫伯特太太；关于她，人们说过些非同寻常的话。”
+
+“什么样的话？”
+
+“呃，我都不知道怎么对你讲。在违警法庭见过她的人都说，她既是他们平生所见最美的女人，也是最叫他们憎厌的。我同一个见过她的人谈过话；我向你担保，他试着描述那女人的时候，整个人直打哆嗦，可他说不出为什么。她似乎一直是个谜；我想，倘若那个死人能开口，他讲出来的故事准古怪得吓人。于是你又掉进另一重谜：像某甲先生这样体面的乡绅（你不介意的话，咱们就这么叫他），到二十号那样一所邪门的宅子里去做什么？总之是桩顶古怪的案子，是不是？”
+
+“可不是嘛，奥斯汀；一桩离奇的案子。我问我那位老朋友的时候，没想到会敲出这样一块怪金属。好，我得走了；再见。”
+
+维利尔斯走开去，想着他那中国套盒的妙喻；这手艺可真够精的。
+
+## IV / IV
+
+## IV /
+
+## IV / 
+===Original===
+
+The Discovery in Paul Street
+
+A few months after Villiers’s meeting with Herbert, Mr. Clarke was sitting, as usual, by his after-dinner hearth, resolutely guarding his fancies from wandering in the direction of the bureau. For more than a week he had succeeded in keeping away from the *Memoirs*, and he cherished hopes of a complete self-reformation; but, in spite of his endeavours, he could not hush the wonder and the strange curiosity that that last case he had written down had excited within him. He had put the case, or rather the outline of it, conjecturally to a scientific friend, who shook his head, and thought Clarke getting queer, and on this particular evening Clarke was making an effort to rationalize the story, when a sudden knock at his door roused him from his meditations.
+
+“Mr. Villiers to see you, sir.”
+
+“Dear me, Villiers, it is very kind of you to look me up; I have not seen you for many months; I should think nearly a year. Come in, come in. And how are you, Villiers? Want any advice about investments?”
+
+“No, thanks, I fancy everything I have in that way is pretty safe. No, Clarke, I have really come to consult you about a rather curious matter that has been brought under my notice of late. I am afraid you will think it all rather absurd when I tell my tale. I sometimes think so myself, and that’s just why I made up my mind to come to you, as I know you’re a practical man.”
+
+Mr. Villiers was ignorant of the *Memoirs to Prove the Existence of the Devil*.
+
+“Well, Villiers, I shall be happy to give you my advice, to the best of my ability. What is the nature of the case?”
+
+===Chinese===
+
+保罗街的发现
+
+维利尔斯同赫伯特相遇几个月之后，克拉克先生照例坐在晚饭后的炉边，坚决把心思看住，不许往写字台那边跑。一个多星期，他成功地躲开了那部《回忆录》，还抱着彻底自新的希望；可是任凭他怎样努力，也压不住他录下的最后一桩案子在心里搅起的那份惊奇与古怪的好奇。他曾把那案子——不如说它的轮廓——揣测着讲给一位搞科学的朋友听；朋友直摇头，觉得克拉克变得邪行了。就在这个特别的晚上，克拉克正努力把这故事理性化，门上忽然一敲，把他从沉思里惊起。
+
+“维利尔斯先生求见，先生。”
+
+“哎呀，维利尔斯，难得你来看我；好几个月不见了；怕有将近一年了吧。进来，进来。你好啊，维利尔斯？要请教投资的事？”
+
+“不，谢谢；我那点投资想是都稳当的。不，克拉克，我来是为一件顶古怪的事求教，这事近来落到了我眼里。只怕我讲出来，你要觉得全然荒唐。我自己有时也这么想；正因这个，我才拿定主意来找你——我知道你是个务实的人。”
+
+维利尔斯先生对那部《证明魔鬼存在的回忆录》一无所知。
+
+“好，维利尔斯，我很乐意尽我所能给你出主意。是什么性质的案子？”
+
+===Original===
+
+“It’s an extraordinary thing altogether. You know my ways; I always keep my eyes open in the streets, and in my time I have chanced upon some queer customers, and queer cases too, but this, I think, beats all. I was coming out of a restaurant one nasty winter night about three months ago; I had had a capital dinner and a good bottle of Chianti, and I stood for a moment on the pavement, thinking what a mystery there is about London streets and the companies that pass along them. A bottle of red wine encourages these fancies, Clarke, and I dare say I should have thought a page of small type, but I was cut short by a beggar who had come behind me, and was making the usual appeals. Of course I looked round, and this beggar turned out to be what was left of an old friend of mine, a man named Herbert. I asked him how he had come to such a wretched pass, and he told me. We walked up and down one of those long dark Soho streets, and there I listened to his story. He said he had married a beautiful girl, some years younger than himself, and, as he put it, she had corrupted him body and soul. He wouldn’t go into details; he said he dare not, that what he had seen and heard haunted him by night and day, and when I looked in his face I knew he was speaking the truth. There was something about the man that made me shiver. I don’t know why, but it was there. I gave him a little money and sent him away, and I assure you that when he was gone I gasped for breath. His presence seemed to chill one’s blood.”
+
+“Isn’t all this just a little fanciful, Villiers? I suppose the poor fellow had made an imprudent marriage, and, in plain English, gone to the bad.”
+
+“Well, listen to this.” Villiers told Clarke the story he had heard from Austin.
+
+===Chinese===
+
+“整桩事都非同寻常。你知道我的脾性；我在街上眼睛总是睁着的；这些年我撞见过的怪人怪案也不少，可这一件，我看盖了帽了。约莫三个月前，一个难受的冬夜，我从一家餐馆出来；晚饭吃得极好，还有一瓶好基安蒂；我在人行道上站了片刻，想着伦敦的街巷和街巷上来往的人群，藏着怎样的神秘。一瓶红酒是助长这类玄想的，克拉克；我正想入非非，冷不防被一个乞丐打断了——他到了我背后，照例哀告起来。我当然回头一看；这乞丐原来是我一位老朋友剩下的那点人形，一个叫赫伯特的。我问他怎么落到这般凄惨的田地，他讲给我听。我们在苏荷区一条又长又黑的街上走来走去，我听了他讲的故事。他说他娶了一个年轻漂亮、比他小好几岁的姑娘，照他的说法，她把他的身和灵都腐蚀了。细节他不肯讲；他说他不敢；他所见所闻的，日夜缠着他；我一看他的脸，就知道他句句是实话。那人身上有一样什么，叫我发冷。为什么，我说不上；可它在那儿。我给了他一点钱，打发他走了；我向你担保，他一走，我长长倒抽了一口气。他好像能把人的血冻住。”
+
+“这一切是不是有点想入非非了，维利尔斯？我看那可怜人是结了一门冒失的亲，用一句大白话说，堕落了。”
+
+“呃，那听听这个。”维利尔斯把从奥斯汀那里听来的故事讲给克拉克。
+
+===Original===
+
+“You see,” he concluded, “there can be but little doubt that this Mr. Blank, whoever he was, died of sheer terror; he saw something so awful, so terrible, that it cut short his life. And what he saw, he most certainly saw in that house, which, somehow or other, had got a bad name in the neighbourhood. I had the curiosity to go and look at the place for myself. It’s a saddening kind of street; the houses are old enough to be mean and dreary, but not old enough to be quaint. As far as I could see most of them are let in lodgings, furnished and unfurnished, and almost every door has three bells to it. Here and there the ground floors have been made into shops of the commonest kind; it’s a dismal street in every way. I found Number 20 was to let, and I went to the agent’s and got the key. Of course I should have heard nothing of the Herberts in that quarter, but I asked the man, fair and square, how long they had left the house, and whether there had been other tenants in the meanwhile. He looked at me queerly for a minute, and told me the Herberts had left immediately after the unpleasantness, as he called it, and since then the house had been empty.”
+
+Mr. Villiers paused for a moment.
+
+===Chinese===
+
+“你瞧，”他收尾道，“几乎无可怀疑：这位某甲先生，不管他是谁，死于纯粹的恐怖；他看见了什么可怕至极的东西，把性命一下子截断了。而他所看见的，十有八九是在那所宅子里看见的——那宅子不知怎么在左近落了个坏名声。我一时好奇，亲自跑去看了那地方。那是条叫人丧气的街；房子老得寒碜凄凉，又还没老出古趣。看去大半都分间出租，带家具不带家具的都有，几乎每扇门上三个门铃。这里那里，底层改成了顶平常的小铺子；从哪头看都是条阴惨的街。我见二十号挂着招租，就到经纪人那里取了钥匙。那方面自然听不到赫伯特家的消息；可我直截了当问那人：他们搬走多久了，中间有没有别的租客。他古怪地看了我一分钟，说赫伯特家在那桩‘不愉快’——他的说法——之后立刻搬了，此后房子一直空着。”
+
+维利尔斯先生顿了顿。
+
+===Original===
+
+“I have always been rather fond of going over empty houses; there’s a sort of fascination about the desolate empty rooms, with the nails sticking in the walls, and the dust thick upon the windowsills. But I didn’t enjoy going over Number 20, Paul Street. I had hardly put my foot inside the passage before I noticed a queer, heavy feeling about the air of the house. Of course all empty houses are stuffy, and so forth, but this was something quite different; I can’t describe it to you, but it seemed to stop the breath. I went into the front room and the back room, and the kitchens downstairs; they were all dirty and dusty enough, as you would expect, but there was something strange about them all. I couldn’t define it to you, I only know I felt queer. It was one of the rooms on the first floor, though, that was the worst. It was a largish room, and once on a time the paper must have been cheerful enough, but when I saw it, paint, paper, and everything were most doleful. But the room was full of horror; I felt my teeth grinding as I put my hand on the door, and when I went in, I thought I should have fallen fainting to the floor. However, I pulled myself together, and stood against the end wall, wondering what on earth there could be about the room to make my limbs tremble, and my heart beat as if I were at the hour of death. In one corner there was a pile of newspapers littered about on the floor, and I began looking at them; they were papers of three or four years ago, some of them half torn, and some crumpled as if they had been used for packing. I turned the whole pile over, and amongst them I found a curious drawing; I will show it you presently. But I couldn’t stay in the room; I felt it was overpowering me. I was thankful to come out, safe and sound, into the open air. People stared at me as I walked along the street, and one man said I was drunk. I was staggering about from one side of the pavement to the other, and it was as much as I could do to take the key back to the agent and get home. I was in bed for a week, suffering from what my doctor called nervous shock and exhaustion. One of those days I was reading the evening paper, and happened to notice a paragraph headed: ‘Starved to Death.’ It was the usual style of thing; a model lodging-house in Marylebone, a door locked for several days, and a dead man in his chair when they broke in.
+
+===Chinese===
+
+“我一向挺爱看空房子；荒凉的空屋子自有一种迷人的地方：钉子留在墙上，窗台上积着厚灰。可保罗街二十号，我逛得毫无乐趣。脚还没踏进门厅，我就觉出这宅子的空气里有种古怪的沉重。空房子当然都闷，等等；可这个全然是另一路；我没法对你描述，它像是截住人的呼吸。我看了前屋后屋，楼下的厨房；都够脏够灰的，意料中事；可它们个个有一样说不出的怪。我给你下不了定义；我只知道我觉得不对劲。最糟的是二楼的一间屋子。那是间挺大的屋子，墙纸从前想必也鲜亮过；可我见到时，漆、纸、样样都灰败透了。可那屋子盛满了恐怖；我的手刚搭上门，牙齿就咬得咯咯响；一进去，我险些当场晕倒在地板上。好在我撑住了，靠住尽头的墙站着，纳闷这屋子到底有什么，叫我四肢发抖、心跳得像到了大限的时辰。一个角落里，地上散着一堆报纸；我翻看起来：是三四年前的报纸，有的撕掉一半，有的揉成一团，像包过东西。我把整堆翻了个底朝天，在里头发现一幅古怪的画；回头我拿给你看。可我待不住；我觉得它压得我受不了。能全身而退、走回露天地里，我谢天谢地。沿街走的时候人都盯着我看，还有一个说我是醉鬼。我在人行道上从这边晃到那边，把钥匙还回经纪人那儿、再回到家，已经用尽了我的力气。我在床上躺了一个星期，医生管那叫神经休克加衰竭。那些天里的一天，我在读晚报，碰巧注意到一段标题：《饿死》。老一套的路数：马里波恩一家模范公寓，房门锁了好几天，破门而入时，人已经死在椅子里。
+
+===Original===
+
+‘The deceased,’ said the paragraph, ‘was known as Charles Herbert, and is believed to have been once a prosperous country gentleman. His name was familiar to the public three years ago in connection with the mysterious death in Paul Street, Tottenham Court Road, the deceased being the tenant of the house Number 20, in the area of which a gentleman of good position was found dead under circumstances not devoid of suspicion.’ A tragic ending, wasn’t it? But after all, if what he told me were true, which I am sure it was, the man’s life was all a tragedy, and a tragedy of a stranger sort than they put on the boards.”
+
+“And that is the story, is it?” said Clarke musingly.
+
+“Yes, that is the story.”
+
+“Well, really, Villiers, I scarcely know what to say about it. There are, no doubt, circumstances in the case which seem peculiar, the finding of the dead man in the area of Herbert’s house, for instance, and the extraordinary opinion of the physician as to the cause of death; but, after all, it is conceivable that the facts may be explained in a straightforward manner. As to your own sensations, when you went to see the house, I would suggest that they were due to a vivid imagination; you must have been brooding, in a semiconscious way, over what you had heard. I don’t exactly see what more can be said or done in the matter; you evidently think there is a mystery of some kind, but Herbert is dead; where then do you propose to look?”
+
+“I propose to look for the woman; the woman whom he married. *She* is the mystery.”
+
+The two men sat silent by the fireside; Clarke secretly congratulating himself on having successfully kept up the character of advocate of the commonplace, and Villiers wrapt in his gloomy fancies.
+
+“I think I will have a cigarette,” he said at last, and put his hand in his pocket to feel for the cigarette-case.
+
+“Ah!” he said, starting slightly, “I forgot I had something to show you. You remember my saying that I had found a rather curious sketch amongst the pile of old newspapers at the house in Paul Street? Here it is.”
+
+===Chinese===
+
+“‘死者’，那段文字说，‘名查尔斯·赫伯特，据说曾是殷实的乡绅。三年前，他的名字因托特纳姆法院路保罗街那桩神秘的死亡案而为公众所熟悉：死者即二十号的租客，一位身分很好的绅士被发现死在该宅地下室前坑内，情形殊属可疑。’一个悲惨的收场，是不是？可说到底，倘若他对我讲的是真的——我确信是真的——这个人的一生本就是一出悲剧，而且比戏台上演的那一种奇怪得多。”
+
+“这就是那个故事，是吗？”克拉克若有所思地说。
+
+“是，就是那个故事。”
+
+“唉，说真的，维利尔斯，我简直不知道说什么好。案子里的情形，无疑有几处显得特别：死在赫伯特家地下室坑里的那人；医师对死因的那份离奇意见。可归根结底，这些事实未必不能有一番直截了当的解释。至于你去看房子时的那些感觉，我的看法是：那是生动的想象所致；你一定是半意识地把你听来的事在心里翻来覆去。我看不出这件事还有什么可说、可做的；你显然觉得这里面有一重什么谜，可赫伯特已经死了；那你打算上哪儿找去？”
+
+“我打算找那女人；他娶的那个女人。她才是谜。”
+
+两人靠着炉火默默坐着；克拉克暗自庆幸，庆幸自己把凡俗辩护人的角色扮演到底；维利尔斯沉在他阴郁的玄想里。
+
+“我想抽支烟，”他终于说，把手伸进口袋摸烟盒。
+
+“啊！”他微微一惊，“忘了，我有个东西要给你看。还记得我说过，在保罗街那堆旧报纸里找到一幅相当古怪的速写吗？喏。”
+
+===Original===
+
+Villiers drew out a small thin parcel from his pocket. It was covered with brown paper, and secured with string, and the knots were troublesome. In spite of himself Clarke felt inquisitive; he bent forward on his chair as Villiers painfully undid the string, and unfolded the outer covering. Inside was a second wrapping of tissue, and Villiers took it off and handed the small piece of paper to Clarke without a word.
+
+There was dead silence in the room for five minutes or more; the two men sat so still that they could hear the ticking of the tall old-fashioned clock that stood outside in the hall, and in the mind of one of them the slow monotony of sound woke up a far, far memory. He was looking intently at the small pen-and-ink sketch of the woman’s head; it had evidently been drawn with great care, and by a true artist, for the woman’s soul looked out of the eyes, and the lips were parted with a strange smile. Clarke gazed still at the face; it brought to his memory one summer evening long ago; he saw again the long lovely valley, the river winding between the hills, the meadows and the cornfields, the dull red sun, and the cold white mist rising from the water. He heard a voice speaking to him across the waves of many years, and saying, “Clarke, Mary will see the God Pan!” and then he was standing in the grim room beside the doctor, listening to the heavy ticking of the clock, waiting and watching, watching the figure lying on the green chair beneath the lamplight. Mary rose up, and he looked into her eyes, and his heart grew cold within him.
+
+“Who is this woman?” he said at last. His voice was dry and hoarse.
+
+“That is the woman whom Herbert married.”
+
+Clarke looked again at the sketch; it was not Mary after all. There certainly was Mary’s face, but there was something else, something he had not seen on Mary’s features when the white-clad girl entered the laboratory with the doctor, nor at her terrible awakening, nor when she lay grinning on the bed. Whatever it was, the glance that came from those eyes, the smile on the full lips, or the expression of the whole face, Clarke shuddered before it in his inmost soul, and thought, unconsciously, of Dr. Phillips’s words, “the most vivid presentment of evil I have ever seen.” He turned the paper over mechanically in his hand and glanced at the back.
+
+===Chinese===
+
+维利尔斯从口袋里掏出一个小小的薄纸包。牛皮纸包着，绳子捆着，绳结难解。克拉克不由自主地好奇起来；维利尔斯费力地解绳、揭外包纸时，他在椅子上探身向前。里头还有一层薄棉纸；维利尔斯揭掉，一言不发把那一小张纸递给克拉克。
+
+屋里死寂了五分钟上下；两人坐得那样静，听得见门厅里那座高高的老式挂钟的滴答；其中一人心里，这单调迟缓的声响唤醒了一段遥远又遥远的记忆。他专注地望着那幅小小的钢笔速写，一个女人的头；显然画得极用心，出自行家之手，因为那女人的灵魂从眼睛里望出来，嘴唇微张，含一个古怪的笑。克拉克仍盯着那张脸；它把他带回多年前一个夏天的傍晚；他又看见那条绵长可爱的山谷，山间蜿蜒的河，草场和麦田，暗红的太阳，水上升起的冷白雾气。他听见一个声音隔着许多年的波涛对他说话：“克拉克，玛丽要看见潘神了！”随后他又站在那间阴森的屋子里，在医生身旁，听着挂钟沉重的滴答，等着、望着，望着躺在灯下绿椅上的身影。玛丽坐起来了，他望进她的眼睛，他的心在腔子里凉了下去。
+
+“这女人是谁？”他终于说。嗓音干哑。
+
+“就是赫伯特娶的那个女人。”
+
+克拉克又看那速写；到底不是玛丽。那确是玛丽的脸，可还有别的什么，一样他没在玛丽脸上见过的东西——无论白裙姑娘随医生走进实验室时，无论她那场可怕的苏醒，还是她叨着嘴躺在床上的时候。不管它是什么——那双眼睛里投来的那一瞥，饱满嘴唇上的那个笑，或是整张脸上的神情——克拉克在灵魂最深处对它打了个寒噤，不自觉地想起菲利普斯医生的话：“我平生所见对邪恶最生动的呈现。”他机械地把手里的纸翻过来，朝背面看了一眼。
+
+===Original===
+
+“Good God! Clarke, what is the matter? You are as white as death.”
+
+Villiers had started wildly from his chair, as Clarke fell back with a groan, and let the paper drop from his hands.
+
+“I don’t feel very well, Villiers, I am subject to these attacks. Pour me out a little wine; thanks, that will do. I shall feel better in a few minutes.”
+
+Villiers picked up the fallen sketch and turned it over as Clarke had done.
+
+“You saw that?” he said. “That’s how I identified it as being a portrait of Herbert’s wife, or I should say his widow. How do you feel now?”
+
+“Better, thanks, it was only a passing faintness. I don’t think I quite catch your meaning. What did you say enabled you to identify the picture?”
+
+“This word﻿—‘Helen’﻿—written on the back. Didn’t I tell you her name was Helen? Yes; Helen Vaughan.”
+
+Clarke groaned; there could be no shadow of doubt.
+
+“Now, don’t you agree with me,” said Villiers, “that in the story I have told you tonight, and in the part this woman plays in it, there are some very strange points?”
+
+“Yes, Villiers,” Clarke muttered, “it is a strange story indeed; a strange story indeed. You must give me time to think it over; I may be able to help you or I may not. Must you be going now? Well, good night, Villiers, good night. Come and see me in the course of a week.”
+
+===Chinese===
+
+“天哪！克拉克，怎么了？你白得像死人。”
+
+克拉克一声呻吟仰倒下去，纸从手里落下，维利尔斯猛地从椅子上跳起来。
+
+“我不大舒服，维利尔斯；我这毛病常犯。给我倒一点酒；谢谢，这就行了。过几分钟就好。”
+
+维利尔斯拾起落下的速写，照克拉克那样翻过来。
+
+“你看见啦？”他说，“我就是凭这个认出它是赫伯特太太——或者该说他的遗孀——的画像的。这会儿好些了吗？”
+
+“好些了，谢谢；只是一阵子发晕。我怕没听懂你的意思。你说，是什么叫你认出了这张画？”
+
+“这个字——‘海伦’——写在背面。我不是告诉过你她叫海伦吗？对；海伦·沃恩。”
+
+克拉克哼了一声；再没有一丝怀疑的余地了。
+
+“那么你不赞成我吗，”维利尔斯说，“今晚我讲给你的这个故事里，在这女人扮演的角色里，有几处顶古怪的地方？”
+
+“是，维利尔斯，”克拉克喃喃道，“确实是个古怪的故事；确实古怪。你得容我点时间想一想；我兴许帮得上你，也兴许帮不上。这就要走吗？好吧，晚安，维利尔斯，晚安。过一星期来看我。”
+
+## V / V
+
+## V /
+
+## V / 
+===Original===
+
+The Letter of Advice
+
+“Do you know, Austin,” said Villiers, as the two friends were pacing sedately along Piccadilly one pleasant morning in May, “do you know I am convinced that what you told me about Paul Street and the Herberts is a mere episode in an extraordinary history? I may as well confess to you that when I asked you about Herbert a few months ago I had just seen him.”
+
+“You had seen him? Where?”
+
+“He begged of me in the street one night. He was in the most pitiable plight, but I recognized the man, and I got him to tell me his history, or at least the outline of it. In brief, it amounted to this﻿—he had been ruined by his wife.”
+
+“In what manner?”
+
+“He would not tell me; he would only say that she had destroyed him, body and soul. The man is dead now.”
+
+“And what has become of his wife?”
+
+“Ah, that’s what I should like to know, and I mean to find her sooner or later. I know a man named Clarke, a dry fellow, in fact a man of business, but shrewd enough. You understand my meaning; not shrewd in the mere business sense of the word, but a man who really knows something about men and life. Well, I laid the case before him, and he was evidently impressed. He said it needed consideration, and asked me to come again in the course of a week. A few days later I received this extraordinary letter.”
+
+Austin took the envelope, drew out the letter, and read it curiously. It ran as follows:﻿—
+
+“My dear Villiers﻿—I have thought over the matter on which you consulted me the other night, and my advice to you is this. Throw the portrait into the fire, blot out the story from your mind. Never give it another thought, Villiers, or you will be sorry. You will think, no doubt, that I am in possession of some secret information, and to a certain extent that is the case. But I only know a little; I am like a traveller who has peered over an abyss, and has drawn back in terror. What I know is strange enough and horrible enough, but beyond my knowledge there are depths and horrors more frightful still, more incredible than any tale told of winter nights about the fire. I have resolved, and nothing shall shake that resolve, to explore no whit farther, and if you value your happiness you will make the same determination.
+
+“Come and see me by all means; but we will talk on more cheerful topics than this.”
+
+Austin folded the letter methodically, and returned it to Villiers.
+
+===Chinese===
+
+勸诫书
+
+“你知道吗，奥斯汀，”五月里一个晴朗的上午，两位朋友沿着皮卡迪利从容踱步，维利尔斯说，“你知道吗，我如今确信，你对我讲的保罗街和赫伯特家的事，不过是一部离奇历史里的一小段。不妨对你招认：几个月前我问起赫伯特的时候，我刚见过他。”
+
+“你见过他？在哪儿？”
+
+“一天夜里他在街上向我乞讨。他落到顶可怜的境地，可我认出了这个人，也让他说出了他的来历——至少一个轮廓。简单说，事情就是这样：他是叫他太太毁了的。”
+
+“怎么个毁法？”
+
+“他不肯对我说；他只说，她毁了他的身和灵。这人如今死了。”
+
+“他太太后来怎样了？”
+
+“啊，这正是我想知道的，我也打定主意早晚要找到她。我认得一个叫克拉克的人，一个干巴巴的人，说白了是个生意人，可精明得很。你懂我的意思；不是生意经上那种精明，而是个真正懂得人、懂得生活的人。我把案子摆在他面前，他分明被打动了。他说这事需要考虑，叫我过一星期再去。几天后我收到了这封离奇的信。”
+
+奥斯汀接过信封，抽出信，好奇地读起来。信是这样写的：——
+
+“亲爱的维利尔斯——前晚你请教我的事，我已想过了；我的忠告是：把那张画像扔进火里，把这故事从心里抹掉。再不要去想它，维利尔斯，不然你要后悔的。你无疑会以为我握有什么秘密消息；在某种程度上，确是这样。可我只知道一点点；我像一个旅人，往深渊里张了一眼，便吓退了回来。我所知道的事，已经够奇怪、够可怕；而在我所知之外，还有更吓人、更不可信的深与恐怖，比冬夜里围炉讲的任何故事都甚。我已立定主意——什么也动摇不了这主意——绝不再多探一寸；你若还看重你的幸福，也下同样的决心吧。
+
+“千万来看我；不过咱们谈些比这愉快的话题。”
+
+奥斯汀有条不紊地把信折好，还给维利尔斯。
+
+===Original===
+
+“It is certainly an extraordinary letter,” he said; “what does he mean by the portrait?”
+
+“Ah! I forgot to tell you I have been to Paul Street and have made a discovery.”
+
+Villiers told his story as he had told it to Clarke, and Austin listened in silence. He seemed puzzled.
+
+“How very curious that you should experience such an unpleasant sensation in that room!” he said at length. “I hardly gather that it was a mere matter of the imagination; a feeling of repulsion, in short.”
+
+“No, it was more physical than mental. It was as if I were inhaling at every breath some deadly fume, which seemed to penetrate to every nerve and bone and sinew of my body. I felt racked from head to foot, my eyes began to grow dim; it was like the entrance of death.”
+
+“Yes, yes, very strange, certainly. You see, your friend confesses that there is some very black story connected with this woman. Did you notice any particular emotion in him when you were telling your tale?”
+
+“Yes, I did. He became very faint, but he assured me that it was a mere passing attack to which he was subject.”
+
+“Did you believe him?”
+
+“I did at the time, but I don’t now. He heard what I had to say with a good deal of indifference, till I showed him the portrait. It was then he was seized with the attack of which I spoke. He looked ghastly, I assure you.”
+
+“Then he must have seen the woman before. But there might be another explanation; it might have been the name, and not the face, which was familiar to him. What do you think?”
+
+“I couldn’t say. To the best of my belief it was after turning the portrait in his hands that he nearly dropped from his chair. The name, you know, was written on the back.”
+
+“Quite so. After all, it is impossible to come to any resolution in a case like this. I hate melodrama, and nothing strikes me as more commonplace and tedious than the ordinary ghost story of commerce; but really, Villiers, it looks as if there were something very queer at the bottom of all this.”
+
+===Chinese===
+
+“这确实是封离奇的信，”他说；“他说画像是什么意思？”
+
+“啊！忘了告诉你，我去过保罗街，还有过一个发现。”
+
+维利尔斯把对克拉克讲过的故事又讲了一遍，奥斯汀默默听着。他像是给难住了。
+
+“你会在那间屋子里生出那样不快的感觉，真是古怪极了！”他终于说。“我听下来，那不是单纯的想象；一句话，是一种憎厌之感。”
+
+“不，那更偏于身体，不偏于心。就像我每吸一口气都吸进某种致命的烟气，它仿佛渗进我全身每一条神经、每一根骨头、每一根筋。我觉得从头到脚都被拆散了；眼睛开始发黑；那像死亡进场。”
+
+“是，是，实在奇怪。你瞧，你的朋友招认了，这女人牵着一桩顶黑的故事。你讲故事的时候，留意他有什么特别的情绪吗？”
+
+“留意了。他变得非常虚弱；可他向我担保，那不过是他的老毛病，一阵就过去。”
+
+“你信了他？”
+
+“当时信了；现在不了。我讲这件事的时候，他一直相当冷淡地听着，直到我把画像拿给他看。就是那时他犯了我说的那阵毛病。他面目惨白，我向你担保。”
+
+“那么他一定从前见过那女人。不过也可能另有一解：叫他眼熟的不是脸，兴许是名字。你怎么看？”
+
+“说不好。我记得清楚，他是在手里翻过那画像之后，才差点从椅子上跌下来的。你知道，名字写在背面。”
+
+“正是。说到底，这样的案子没法下任何决断。我讨厌情节剧；在我看来，买卖行里的寻常鬼故事最平庸乏味不过；可是说真的，维利尔斯，这一切底下，看着真像埋着什么顶邪的东西。”
+
+===Original===
+
+The two men had, without noticing it, turned up Ashley Street, leading northward from Piccadilly. It was a long street, and rather a gloomy one, but here and there a brighter taste had illuminated the dark houses with flowers, and gay curtains, and a cheerful paint on the doors. Villiers glanced up as Austin stopped speaking, and looked at one of these houses; geraniums, red and white, drooped from every sill, and daffodil-coloured curtains were draped back from each window.
+
+“It looks cheerful, doesn’t it?” he said.
+
+“Yes, and the inside is still more cheery. One of the pleasantest houses of the season, so I have heard. I haven’t been there myself, but I’ve met several men who have, and they tell me it’s uncommonly jovial.”
+
+“Whose house is it?”
+
+“A Mrs. Beaumont’s.”
+
+“And who is she?”
+
+“I couldn’t tell you. I have heard she comes from South America, but, after all, who she is is of little consequence. She is a very wealthy woman, there’s no doubt of that, and some of the best people have taken her up. I hear she has some wonderful claret, really marvellous wine, which must have cost a fabulous sum. Lord Argentine was telling me about it; he was there last Sunday evening. He assures me he has never tasted such a wine, and Argentine, as you know, is an expert. By the way, that reminds me, she must be an oddish sort of woman, this Mrs. Beaumont. Argentine asked her how old the wine was, and what do you think she said? ‘About a thousand years, I believe.’ Lord Argentine thought she was chaffing him, you know, but when he laughed she said she was speaking quite seriously, and offered to show him the jar. Of course, he couldn’t say anything more after that; but it seems rather antiquated for a beverage, doesn’t it? Why, here we are at my rooms. Come in, won’t you?”
+
+“Thanks, I think I will. I haven’t seen the curiosity-shop for some time.”
+
+It was a room furnished richly, yet oddly, where every chair and bookcase and table, and every rug and jar and ornament seemed to be a thing apart, preserving each its own individuality.
+
+“Anything fresh lately?” said Villiers after a while.
+
+“No; I think not; you saw those queer jugs, didn’t you? I thought so. I don’t think I have come across anything for the last few weeks.”
+
+===Chinese===
+
+两人不知不觉拐上了阿什利街——从皮卡迪利往北去的一条长街。街颇阴沉，可这里那里，一点较明快的趣味用花、鲜明的窗帘、门上爽利的油漆，把暗房子照亮了。奥斯汀住口时，维利尔斯抬头望了其中一所：天竺葵，红的白的，从每道窗台垂下，葵花黄色的窗帘从每扇窗口挽起。
+
+“看着真亮堂，是不是？”他说。
+
+“是，里头更欢。这一季顶热闹的人家之一，我听说。我自己没去过；可我遇见好几个去过的人，都说那儿快活得不得了。”
+
+“谁家的宅子？”
+
+“一位博蒙特太太的。”
+
+“她是什么人？”
+
+“说不上。听说她从南美来；不过说到底，她是谁无关紧要。她是个非常有钱的女人，这无可怀疑；有些顶上等的人也捧她。听说她有些奇妙的红酒，真正神妙的酒，价钱必定骇人。阿真廷勋爵还同我讲起过；上星期天晚上他在那儿。他向我担保，那样的酒他从未尝过；而阿真廷，你知道，是个行家。对了，这倒提醒我：这位博蒙特太太准是个有点古怪的女人。阿真廷问她那酒有多少年头，你猜她说什么？‘我想，约莫一千年吧。’阿真廷勋爵当她打趣，你懂的；可他一笑，她说她说的是正经话，还要领他去看那坛子。这话之后他自然没的可说了；不过当一样饮品，这也太陈了些，是不是？瞧，到我寓所了。进来坐坐？”
+
+“谢谢，正好。有些日子没见你这古玩铺了。”
+
+那是一间陈设富丽而又古怪的屋子；每一把椅子、每一个书柜、每一张桌子，每一方地毯、每一只罐子、每一件摆设，都像是各自为政的一件东西，各守各的性子。
+
+“近来有什么新鲜货？”过了一会儿维利尔斯说。
+
+“没有；我想没有。那几只怪壶你见过吧？我就知道。这几个星期我看是没碰上什么。”
+
+===Original===
+
+Austin glanced round the room from cupboard to cupboard, from shelf to shelf, in search of some new oddity. His eyes fell at last on an old chest, pleasantly and quaintly carved, which stood in a dark corner of the room.
+
+“Ah,” he said, “I was forgetting, I have got something to show you.” Austin unlocked the chest, drew out a thick quarto volume, laid it on the table, and resumed the cigar he had put down.
+
+“Did you know Arthur Meyrick the painter, Villiers?”
+
+“A little; I met him two or three times at the house of a friend of mine. What has become of him? I haven’t heard his name mentioned for some time.”
+
+“He’s dead.”
+
+“You don’t say so! Quite young, wasn’t he?”
+
+“Yes; only thirty when he died.”
+
+“What did he die of?”
+
+“I don’t know. He was an intimate friend of mine, and a thoroughly good fellow. He used to come here and talk to me for hours, and he was one of the best talkers I have met. He could even talk about painting, and that’s more than can be said of most painters. About eighteen months ago he was feeling rather overworked, and partly at my suggestion he went off on a sort of roving expedition, with no very definite end or aim about it. I believe New York was to be his first port, but I never heard from him. Three months ago I got this book, with a very civil letter from an English doctor practising at Buenos Aires, stating that he had attended the late Mr. Meyrick during his illness, and that the deceased had expressed an earnest wish that the enclosed packet should be sent to me after his death. That was all.”
+
+“And haven’t you written for further particulars?”
+
+“I have been thinking of doing so. You would advise me to write to the doctor?”
+
+“Certainly. And what about the book?”
+
+“It was sealed up when I got it. I don’t think the doctor had seen it.”
+
+“It is something very rare? Meyrick was a collector, perhaps?”
+
+“No, I think not, hardly a collector. Now, what do you think of those Ainu jugs?”
+
+“They are peculiar, but I like them. But aren’t you going to show me poor Meyrick’s legacy?”
+
+“Yes, yes, to be sure. The fact is, it’s rather a peculiar sort of thing, and I haven’t shown it to anyone. I wouldn’t say anything about it if I were you. There it is.”
+
+Villiers took the book, and opened it at haphazard.
+
+“It isn’t a printed volume then?” he said.
+
+“No. It is a collection of drawings in black and white by my poor friend Meyrick.”
+
+===Chinese===
+
+奥斯汀在屋里从柜到柜、从架到架扫视，寻摸什么新的稀罕。他的目光末了落在一口旧箱上，雕工古雅可爱，立在屋子一个暗角里。
+
+“啊，”他说，“我倒忘了，我有个东西给你看。”奥斯汀开了锁，从箱里抱出一册厚厚的四开本，放在桌上，重新拿起掠下的雪茄。
+
+“你认识画家阿瑟·梅里克吗，维利尔斯？”
+
+“略识；在我一个朋友家里碰见过他两三回。他怎么了？有些时候没听人提起他的名字了。”
+
+“他死了。”
+
+“不会吧！还年轻，不是吗？”
+
+“是；死时才三十。”
+
+“死于什么？”
+
+“不知道。他是我的至交，一个彻头彻尾的好人。他常到这儿来，同我一谈几个钟头；他是我见过的一等一的谈客。他连绘画都谈得来——这可是多数画家办不到的。约十八个月前，他自觉操劳过度，一半也是我的主意，出门做了一趟漫游，没有什么明确的目的地。我记得纽约该是他的第一站；可他再没有音信。三个月前我收到这部书，附着一封客客气气的信，写信的是一位在布宜诺斯艾利斯行医的英国医生，说他曾诊治已故的梅里克先生，死者郑重表示，望身后将附件寄给我。就这些。”
+
+“你没去信细问吗？”
+
+“一直想去。你看我该给那位医生写吗？”
+
+“当然。这书呢？”
+
+“寄来时是封着的。我想那医生没看过。”
+
+“是顶稀罕的东西？梅里克是个收藏家？”
+
+“不，我看不是，算不得收藏家。嗳，你看那对阿伊努人的壶怎么样？”
+
+“有特色，我喜欢。可你不给我看可怜的梅里克的遗物了？”
+
+“看，看，当然。实情是，这东西有点特别，我没给任何人看过。是我的话，你什么都别说。喏。”
+
+维利尔斯接过书，信手翻开。
+
+“不是印的书？”他说。
+
+“不是。是我可怜的朋友梅里克的一册黑白素描。”
+
+===Original===
+
+Villiers turned to the first page, it was blank; the second bore a brief inscription, which he read:
+
+*Silet per diem universus, nec sine horrore secretus est; lucet nocturnis ignibus, chorus Aegipanum undique personatur: audiuntur et cantus tibiarum, et tinnitus cymbalorum per oram maritimam.*
+
+On the third page was a design which made Villiers start and look up at Austin; he was gazing abstractedly out of the window. Villiers turned page after page, absorbed, in spite of himself, in the frightful Walpurgis Night of evil, strange monstrous evil, that the dead artist had set forth in hard black and white. The figures of Fauns and Satyrs and Ægipans danced before his eyes, the darkness of the thicket, the dance on the mountaintop, the scenes by lonely shores, in green vineyards, by rocks and desert places, passed before him: a world before which the human soul seemed to shrink back and shudder. Villiers whirled over the remaining pages; he had seen enough, but the picture on the last leaf caught his eye, as he almost closed the book.
+
+“Austin!”
+
+“Well, what is it?”
+
+“Do you know who that is?”
+
+It was a woman’s face, alone on the white page.
+
+“Know who it is? No, of course not.”
+
+“I do.”
+
+“Who is it?”
+
+“It is Mrs. Herbert.”
+
+“Are you sure?”
+
+“I am perfectly certain of it. Poor Meyrick! He is one more chapter in her history.”
+
+“But what do you think of the designs?”
+
+“They are frightful. Lock the book up again, Austin. If I were you I would burn it; it must be a terrible companion even though it be in a chest.”
+
+“Yes, they are singular drawings. But I wonder what connection there could be between Meyrick and Mrs. Herbert, or what link between her and these designs?”
+
+“Ah, who can say? It is possible that the matter may end here, and we shall never know, but in my own opinion this Helen Vaughan, or Mrs. Herbert, is only the beginning. She will come back to London, Austin; depend upon it, she will come back, and we shall hear more about her then. I don’t think it will be very pleasant news.”
+
+===Chinese===
+
+维利尔斯翻到第一页，空白；第二页有一行简短的题辞，他读道：
+
+Silet per diem universus, nec sine horrore secretus est; lucet nocturnis ignibus, chorus Aegipanum undique personatur: audiuntur et cantus tibiarum, et tinnitus cymbalorum per oram maritimam.
+
+第三页上是一幅画，看得维利尔斯一惊，抬头望奥斯汀；对方正出神望着窗外。维利尔斯一页页翻下去，不由自主地沉进那死去的艺术家用刚劲的黑白铺陈出的一场恐怖的瓦尔普吉斯之夜——邪恶的、奇形怪状的邪恶。农牧神、山精、羊面神们的身影在他眼前起舞；丛林的幽暗、山顶的舞蹈、荒凉海岸边的场景、绿色的葡萄园里、岩畔和荒野，一一从他面前过去：一个使人的灵魂望而缩身战栗的世界。维利尔斯飞快翻完余下的页子；他看够了；可就在他几乎合上书时，末一页上的一幅画攫住了他的眼。
+
+“奥斯汀！”
+
+“嗯，怎么了？”
+
+“你知道那是谁吗？”
+
+那是一张女人的脸，独个儿印在白页上。
+
+“知道是谁？不，当然不知道。”
+
+“我知道。”
+
+“是谁？”
+
+“是赫伯特太太。”
+
+“你敢肯定？”
+
+“十拿十稳。可怜的梅里克！他又是她历史上的又一章。”
+
+“可你觉得这些画怎么样？”
+
+“骇人。把书锁回去吧，奥斯汀。我要是你，就烧了它；哪怕搁在箱底，它也是个可怕的伴当。”
+
+“是，这些素描确乎非凡。可我不明白，梅里克同赫伯特太太之间能有什么牵连；她同这些画又有什么相干？”
+
+“啊，谁说得准？事情也许到此为止，我们永远不会知道；可依我的看法，这个海伦·沃恩，或者说赫伯特太太，只是个开头。她会回伦敦来的，奥斯汀；你放心，她会回来，那时我们还要听到她的新消息。我看那不会是什么愉快的消息。”
+
+## VI / VI
+
+## VI /
+
+## VI / 
+===Original===
+
+The Suicides
+
+Lord Argentine was a great favourite in London Society. At twenty he had been a poor man, decked with the surname of an illustrious family, but forced to earn a livelihood as best he could, and the most speculative of moneylenders would not have entrusted him with fifty pounds on the chance of his ever changing his name for a title, and his poverty for a great fortune. His father had been near enough to the fountain of good things to secure one of the family livings, but the son, even if he had taken orders, would scarcely have obtained so much as this, and moreover felt no vocation for the ecclesiastical estate. Thus he fronted the world with no better armour than the bachelor’s gown and the wits of a younger son’s grandson, with which equipment he contrived in some way to make a very tolerable fight of it. At twenty-five Mr. Charles Aubernoun saw himself still a man of struggles and of warfare with the world, but out of the seven who stood between him and the high places of his family three only remained. These three, however, were “good lives,” but yet not proof against the Zulu assegais and typhoid fever, and so one morning Aubernoun woke up and found himself Lord Argentine, a man of thirty who had faced the difficulties of existence, and had conquered. The situation amused him immensely, and he resolved that riches should be as pleasant to him as poverty had always been. Argentine, after some little consideration, came to the conclusion that dining, regarded as a fine art, was perhaps the most amusing pursuit open to fallen humanity, and thus his dinners became famous in London, and an invitation to his table a thing covetously desired. After ten years of lordship and dinners Argentine still declined to be jaded, still persisted in enjoying life, and by a kind of infection had become recognized as the cause of joy in others, in short, as the best of company. His sudden and tragical death therefore caused a wide and deep sensation. People could scarce believe it, even though the newspaper was before their eyes, and the cry of “Mysterious Death of a Nobleman” came ringing up from the street. But there stood the brief paragraph: “Lord Argentine was found dead this morning by his valet under distressing circumstances. It is stated that there can be no doubt that his lordship committed suicide, though no motive can be assigned for the act.
+
+===Chinese===
+
+自杀者们
+
+阿真廷勋爵是伦敦社交场上的大红人。二十岁时他还是个穷人，顶着一个显赫门第的姓，只好凭本事挣饭吃；再投机的放债人也不会押五十镑在他身上，赌他有朝一日把姓换成爵位、把穷换成巨富。他的父亲离那口名利泉还够近，替家里谋得了一份圣职；可这儿子，纵然领了圣品，恐怕连这个也捞不着，何况他对教士这一行毫无天命。就这样，他赤手空拳闯世界，全部的盔甲不过是学士袍和一个幼子之孙的机灵；凭这套行头，他居然打得有模有样。到二十五岁，查尔斯·奥伯农先生发现自己仍是个同世界苦斗的人；可挡在他和他家门高位之间的七个人，只剩三个了。这三个也都是“命硬”的，却终究挡不住祖鲁人的标枪和肠热病；于是一天早晨，奥伯农醒来，发现自己成了阿真廷勋爵——一个三十岁的人，闯过了生存的难关，而且闯赢了。这处境叫他乐不可支；他打定主意：钱要像穷的时候一样叫他受用。略一思量，阿真廷得出结论：把吃饭当作一门高雅艺术，多半是堕落的人类所能从事的最有趣的营生。于是他的晚宴在伦敦出了名，他餐桌上的请帖成了人人艳羡之物。做了十年勋爵、吃了十年晚宴，阿真廷仍不肯腻烦，仍坚持享受人生，而且像会传染似的，被公认为替别人制造快乐的原因，一句话，顶好的同伴。因此他的暴死引起了一场广泛而深重的轰动。人们几乎不能相信，虽然报纸就摆在眼前，“贵绅神秘死亡”的叫卖声从街上响上来。可短短一段文字明摆着：“阿真廷勋爵今晨被其贴身男仆发现死亡，情形令人痛心。据称毋庸置疑，勋爵系自尽，惟动机无从查考。
+
+===Original===
+
+The deceased nobleman was widely known in society, and much liked for his genial manner and sumptuous hospitality. He is succeeded by,” etc., etc.
+
+By slow degrees the details came to light, but the case still remained a mystery. The chief witness at the inquest was the dead nobleman’s valet, who said that the night before his death Lord Argentine had dined with a lady of good position, whose name was suppressed in the newspaper reports. At about eleven o’clock Lord Argentine had returned, and informed his man that he should not require his services till the next morning. A little later the valet had occasion to cross the hall and was somewhat astonished to see his master quietly letting himself out at the front door. He had taken off his evening clothes, and was dressed in a Norfolk coat and knickerbockers, and wore a low brown hat. The valet had no reason to suppose that Lord Argentine had seen him, and though his master rarely kept late hours, thought little of the occurrence till the next morning, when he knocked at the bedroom door at a quarter to nine as usual. He received no answer, and, after knocking two or three times, entered the room, and saw Lord Argentine’s body leaning forward at an angle from the bottom of the bed. He found that his master had tied a cord securely to one of the short bedposts, and, after making a running noose and slipping it round his neck, the unfortunate man must have resolutely fallen forward, to die by slow strangulation. He was dressed in the light suit in which the valet had seen him go out, and the doctor who was summoned pronounced that life had been extinct for more than four hours. All papers, letters, and so forth seemed in perfect order, and nothing was discovered which pointed in the most remote way to any scandal either great or small. Here the evidence ended; nothing more could be discovered. Several persons had been present at the dinner-party at which Lord Argentine had assisted, and to all these he seemed in his usual genial spirits. The valet, indeed, said he thought his master appeared a little excited when he came home, but he confessed that the alteration in his manner was very slight, hardly noticeable, indeed. It seemed hopeless to seek for any clue, and the suggestion that Lord Argentine had been suddenly attacked by acute suicidal mania was generally accepted.
+
+===Chinese===
+
+“故勋爵生前交游广阔，以其温厚的风度与豪奢的款客广受爱戴。其爵位由某某承袭”，等等，等等。
+
+细节慢慢地见了出来，案子却仍是谜。验尸的头号证人是死者的贴身男仆。他说，死前那晚，阿真廷勋爵同一位身分很好的太太共进晚餐，报纸上隐去了那位太太的名字。十一点钟上下，阿真廷勋爵回来了，吩咐仆人明早之前不必伺候。稍后，男仆有事穿过门厅，颇为惊讶地望见主人悄悄地从正门出去了。他脱了晚礼服，换上诺福克外套和短裤，戴一顶低低的棕色帽子。男仆没有理由以为勋爵看见了他；主人素来少有深夜外出的，所以他也没当回事，直到第二天早晨九点差一刻照例去敲卧房的门。没有应声；敲了两三回，他进了屋，看见阿真廷勋爵的身子从床脚俯坠下来。主人把一条绳子牢牢系在一根短短的床柱上，打好活结，套上脖颈，然后一定是不顾一切地朝前扑倒，在缓慢的勒扼里断的气。他身上还是男仆望见他出门时那身薄衣裳；请来的医生断定，死亡已超过四小时。一切文书信件井然有序，寻不出一丝一毫指向或大或小丑闻的迹象。证据到此为止；再查不出什么了。那晚席上好几位客人，人人见他兴致如常。男仆倒说，主人回家时像是有点兴奋；可他也承认，那变化极细微，几乎看不出来。寻线索看来无望；“阿真廷勋爵突发急性自杀狂”的说法便被普遍接受了。
+
+===Original===
+
+It was otherwise, however, when within three weeks, three more gentlemen, one of them a nobleman, and the two others men of good position and ample means, perished miserably in almost precisely the same manner. Lord Swanleigh was found one morning in his dressing-room, hanging from a peg affixed to the wall, and Mr. Collier-Stuart and Mr. Herries had chosen to die as Lord Argentine. There was no explanation in either case; a few bald facts; a living man in the evening, and a dead body with a black swollen face in the morning. The police had been forced to confess themselves powerless to arrest or to explain the sordid murders of Whitechapel; but before the horrible suicides of Piccadilly and Mayfair they were dumb-foundered, for not even the mere ferocity which did duty as an explanation of the crimes of the East End, could be of service in the West. Each of these men who had resolved to die a tortured shameful death was rich, prosperous, and to all appearances in love with the world, and not the acutest research could ferret out any shadow of a lurking motive in either case. There was a horror in the air, and men looked at one another’s faces when they met, each wondering whether the other was to be the victim of the fifth nameless tragedy. Journalists sought in vain in their scrapbooks for materials whereof to concoct reminiscent articles; and the morning paper was unfolded in many a house with a feeling of awe; no man knew when or where the blow would next light.
+
+A short while after the last of these terrible events, Austin came to see Mr. Villiers. He was curious to know whether Villiers had succeeded in discovering any fresh traces of Mrs. Herbert, either through Clarke or by other sources, and he asked the question soon after he had sat down.
+
+“No,” said Villiers, “I wrote to Clarke, but he remains obdurate, and I have tried other channels, but without any result. I can’t find out what became of Helen Vaughan after she left Paul Street, but I think she must have gone abroad. But to tell the truth, Austin, I haven’t paid very much attention to the matter for the last few weeks; I knew poor Herries intimately, and his terrible death has been a great shock to me, a great shock.”
+
+“I can well believe it,” answered Austin gravely; “you know Argentine was a friend of mine. If I remember rightly, we were speaking of him that day you came to my rooms.”
+
+===Chinese===
+
+可是不出三个星期，又有三位先生——一位勋爵，两位身分好、家道殷实的——几乎一模一样地惨死，事情就不是那样了。斯旺利勋爵一天早晨被发现吊死在更衣室墙上的挂钩上；科利尔-斯图尔特先生和赫里斯先生也选了阿真廷的死法。哪一案都没有解释；只有几条光秃秃的事实：晚上还是个活人，早晨就是一具黑肿了脸的死尸。白教堂那些腌臜的凶案，警察只好承认无力缉拿、无从解释；而在皮卡迪利和梅费尔这些可怕的自杀面前，他们更是目瞪口呆——因为连那种权当东区罪案解释的赤裸裸凶残，在西区也派不上用场。这几个下决心去受折磨、受羞辱而死的人，个个有钱、得意、看去热爱世界；再精明的侦查，也剜不出半点潜藏动机的影子。空气里弥漫着恐怖；人们见面时你看我的脸，我看你的脸，各自揣测对方会不会是第五桩无名惨剧的遭难者。新闻记者在剪报簿里白翻一阵，找不出可做怀旧文章的由头；多少人家怀着敬畏展开晨报；谁也不知道下一击何时落在何处。
+
+最后那桩惨事之后不久，奥斯汀来看维利尔斯先生。他急于知道维利尔斯有没有寻到赫伯特太太的新踪迹——无论是通过克拉克还是别的路子；一落座他便问了。
+
+“没有，”维利尔斯说，“我给克拉克去过信，他咬定不松口；别的路子我也试了，毫无结果。海伦·沃恩离开保罗街之后的下落，我查不出；我想她准是出国了。不过说老实话，奥斯汀，近几个星期我没在这件事上多用心思；可怜的赫里斯是我的至交，他惨死对我是个大打击，大打击。”
+
+“我完全相信，”奥斯汀郑重答道，“你知道，阿真廷是我的朋友。我没记错的话，那天你去我寓所，咱们正说起他来着。”
+
+===Original===
+
+“Yes; it was in connection with that house in Ashley Street, Mrs. Beaumont’s house. You said something about Argentine’s dining there.”
+
+“Quite so. Of course you know it was there Argentine dined the night before﻿—before his death.”
+
+“No, I haven’t heard that.”
+
+“Oh, yes; the name was kept out of the papers to spare Mrs. Beaumont. Argentine was a great favourite of hers, and it is said she was in a terrible state for some time after.”
+
+A curious look came over Villiers’s face; he seemed undecided whether to speak or not. Austin began again.
+
+“I never experienced such a feeling of horror as when I read the account of Argentine’s death. I didn’t understand it at the time, and I don’t now. I knew him well, and it completely passes my understanding for what possible cause he﻿—or any of the others for the matter of that﻿—could have resolved in cold blood to die in such an awful manner. You know how men babble away each other’s characters in London, you may be sure any buried scandal or hidden skeleton would have been brought to light in such a case as this; but nothing of the sort has taken place. As for the theory of mania, that is very well, of course, for the coroner’s jury, but everybody knows that it’s all nonsense. Suicidal mania is not smallpox.”
+
+Austin relapsed into gloomy silence. Villiers sat silent also, watching his friend. The expression of indecision still fleeted across his face; he seemed as if weighing his thoughts in the balance, and the considerations he was revolving left him still silent. Austin tried to shake off the remembrance of tragedies as hopeless and perplexed as the labyrinth of Dædalus, and began to talk in an indifferent voice of the more pleasant incidents and adventures of the season.
+
+“That Mrs. Beaumont,” he said, “of whom we were speaking, is a great success; she has taken London almost by storm. I met her the other night at Fulham’s; she is really a remarkable woman.”
+
+“You have met Mrs. Beaumont?”
+
+“Yes; she had quite a court around her. She would be called very handsome, I suppose, and yet there is something about her face which I didn’t like. The features are exquisite, but the expression is strange. And all the time I was looking at her, and afterwards, when I was going home, I had a curious feeling that that very expression was in some way or other familiar to me.”
+
+“You must have seen her in the Row.”
+
+===Chinese===
+
+“是；为着阿什利街那所宅子，博蒙特太太的宅子。你说到阿真廷在那儿吃过饭。”
+
+“正是。你当然知道，阿真廷死前那晚——就是在那儿用的餐。”
+
+“这我倒没听说。”
+
+“哦，是；报上隐去了名字，为的是顾全博蒙特太太。阿真廷是她的红人，据说此后有好一阵她伤得不轻。”
+
+维利尔斯脸上掠过一丝古怪的神色；他像是拿不定主意说不说。奥斯汀又开了口。
+
+“读到阿真廷的死讯时我起的那份恐怖，我从来没有经历过。当时不懂，如今也不懂。我同他相熟；他——或者说他们哪一个——究竟为了什么，能冷下心肠那样可怕地去死，全然出于我的理解。你知道伦敦的人怎样彼此嚼舌头；像这样一桩案子，任何埋着的丑闻、藏着的骷髅都保准会被翻出来；可这类事一桩也没有。至于狂症一说，验尸陪审团用用固然使得，人人却都知道全是胡说。自杀狂不是天花。”
+
+奥斯汀沉入阴郁的沉默。维利尔斯也默默坐着，望着朋友。那迟疑不决的神色仍在他脸上掠动；他像是把心思放在天平上掠量，掠量的结果仍叫他沉默。奥斯汀想抖脱那些如代达罗斯迷宫般无望而叫人迷惑的惨事的记忆，用淡漠的口吻谈起这一季比较愉快的种种遇合。
+
+“咱们说起的那位博蒙特太太，”他说，“大获成功；她差不多把伦敦一举拿下了。前些天晚上我在福尔汉姆家遇见她；她真是个不寻常的女人。”
+
+“你见过博蒙特太太？”
+
+“是；她跟前围着好一圈子人。该算很美吧，我想；可她脸上有一样我不喜欢的东西。眉目精美，神情古怪。我望着她的当儿，还有过后回家的路上，我一直有一种古怪的感觉：那副神情，不知怎么，我有些面熟。”
+
+“你准是在骑马道上见过她。”
+
+===Original===
+
+“No, I am sure I never set eyes on the woman before; it is that which makes it puzzling. And to the best of my belief I have never seen anybody like her; what I felt was a kind of dim far-off memory, vague but persistent. The only sensation I can compare it to, is that odd feeling one sometimes has in a dream, when fantastic cities and wondrous lands and phantom personages appear familiar and accustomed.”
+
+Villiers nodded and glanced aimlessly round the room, possibly in search of something on which to turn the conversation. His eyes fell on an old chest somewhat like that in which the artist’s strange legacy lay hid beneath a Gothic scutcheon.
+
+“Have you written to the doctor about poor Meyrick?” he asked.
+
+“Yes; I wrote asking for full particulars as to his illness and death. I don’t expect to have an answer for another three weeks or a month. I thought I might as well inquire whether Meyrick knew an Englishwoman named Herbert, and if so, whether the doctor could give me any information about her. But it’s very possible that Meyrick fell in with her at New York, or Mexico, or San Francisco; I have no idea as to the extent or direction of his travels.”
+
+“Yes, and it’s very possible that the woman may have more than one name.”
+
+“Exactly. I wish I had thought of asking you to lend me the portrait of her which you possess. I might have enclosed it in my letter to Dr. Matthews.”
+
+“So you might; that never occurred to me. We might send it now. Hark! What are those boys calling?”
+
+While the two men had been talking together a confused noise of shouting had been gradually growing louder. The noise rose from the eastward and swelled down Piccadilly, drawing nearer and nearer, a very torrent of sound; surging up streets usually quiet, and making every window a frame for a face, curious or excited. The cries and voices came echoing up the silent street where Villiers lived, growing more distinct as they advanced, and, as Villiers spoke, an answer rang up from the pavement:
+
+“The West End Horrors; Another Awful Suicide; Full Details!”
+
+Austin rushed down the stairs and bought a paper and read out the paragraph to Villiers as the uproar in the street rose and fell. The window was open and the air seemed full of noise and terror.
+
+===Chinese===
+
+“不，我敢保从前从没见过这女人；这正是叫人纳闷的地方。而且我相信，我从没见过像她的人；我那感觉像是一段模糊而执拗的、遥远的旧忆。能比的，只有人梦里有时有的那股怪劲：奇幻的城池、奇妙的国土、影子似的人物，都显得熟门熟路。”
+
+维利尔斯点点头，漫无目的地朝屋里四望，也许在找什么话头。他的目光落在一只旧箱上，同藏着那画家古怪遗物的箱子有几分相像，只是箱盖上多着一方哥特纹章。
+
+“可怜的梅里克的事，你给医生去信了吗？”他问。
+
+“去了；信上问了他病和死的详情。怕要三个星期到一个月才有回信。我想顺便问问梅里克认不认得一位姓赫伯特的英国女人；认得的话，医生能不能给我一点她的消息。可梅里克也很可能是在纽约、墨西哥或旧金山碰上她的；他漫游的路线和远近，我全然不知。”
+
+“是；这女人也完全可能有不止一个名字。”
+
+“正是。可惜我没想到叫你把那张画像借我。我本可以随信封给马修斯医生的。”
+
+“可不是；我竟没想到。现在也可以寄去。听！那些报童喊的什么？”
+
+两人说话这会儿，一片嚷嚷的声浪渐渐涨大。声音从东边起来，顺着皮卡迪利滚过来，越滚越近，简直是一股声的洪流；涌上素来安静的街道，叫每扇窗都框上一张脸，好奇的或激动的。喊声和嗓音涌上维利尔斯住的这条静街，越听越真；维利尔斯话音未落，人行道上响起一声回答：
+
+“西区恐怖案；又一桩可怕的自杀；详详细细！”
+
+奥斯汀奔下楼买了份报，街上喧声起落间，把那段文字念给维利尔斯听。窗开着，空气里像是盛满了喧哗与恐怖。
+
+===Original===
+
+“Another gentleman has fallen a victim to the terrible epidemic of suicide which for the last month has prevailed in the West End. Mr. Sidney Crashaw, of Stoke House, Fulham, and King’s Pomeroy, Devon, was found, after a prolonged search, hanging from the branch of a tree in his garden at one o’clock today. The deceased gentleman dined last night at the Carlton Club and seemed in his usual health and spirits. He left the Club at about ten o’clock, and was seen walking leisurely up St. James’s Street a little later. Subsequent to this his movements cannot be traced. On the discovery of the body medical aid was at once summoned, but life had evidently been long extinct. So far as is known, Mr. Crashaw had no trouble or anxiety of any kind. This painful suicide, it will be remembered, is the fifth of the kind in the last month. The authorities at Scotland Yard are unable to suggest any explanation of these terrible occurrences.”
+
+Austin put down the paper in mute horror.
+
+“I shall leave London tomorrow,” he said, “it is a city of nightmares. How awful this is, Villiers!”
+
+Mr. Villiers was sitting by the window quietly looking out into the street. He had listened to the newspaper report attentively, and the hint of indecision was no longer on his face.
+
+“Wait a moment, Austin,” he replied, “I have made up my mind to mention a little matter that occurred last night. It is stated, I think, that Crashaw was last seen alive in St. James’s Street shortly after ten?”
+
+“Yes, I think so. I will look again. Yes, you are quite right.”
+
+“Quite so. Well, I am in a position to contradict that statement at all events. Crashaw was seen after that; considerably later indeed.”
+
+“How do you know?”
+
+“Because I happened to see Crashaw myself at about two o’clock this morning.”
+
+“You saw Crashaw? You, Villiers?”
+
+“Yes, I saw him quite distinctly; indeed, there were but a few feet between us.”
+
+“Where, in Heaven’s name, did you see him?”
+
+“Not far from here. I saw him in Ashley Street. He was just leaving a house.”
+
+“Did you notice what house it was?”
+
+“Yes. It was Mrs. Beaumont’s.”
+
+“Villiers! Think what you are saying; there must be some mistake. How could Crashaw be in Mrs. Beaumont’s house at two o’clock in the morning? Surely, surely, you must have been dreaming, Villiers, you were always rather fanciful.”
+
+===Chinese===
+
+“又一位先生成了这可怕的自杀时疫的牺牲者——一个月来，这疫病一直在西区流行。富尔汉姆斯托克府及德文郡金斯波默罗的悉尼·克拉肖先生，经多方寻找，于今日一时被发现吊死在自家花园的一根树枝上。故先生昨夜在卡尔顿俱乐部用晚餐，健康与兴致如常。十时许离俱乐部，稍后有人见其在圣詹姆斯街上从容步行。此后行踪不明。尸体发现后即召医生，惟生命显然已逝多时。据查，克拉肖先生并无任何烦恼忧惧。这桩痛心的自杀，想来大家记得，是一月内的第五起。苏格兰场当局对此等可怕事件提不出任何解释。”
+
+奥斯汀默默放下报纸，惊怖无言。
+
+“我明天就离开伦敦，”他说，“这是一座噩梦之城。这太可怕了，维利尔斯！”
+
+维利尔斯先生坐在窗边，静静望着街。他仔细听了报上的消息；脸上的迟疑不见了。
+
+“等一下，奥斯汀，”他答道，“我打定主意说一桩昨夜的小事。报上说，我想是，克拉肖最后被人见到是在十点稍后的圣詹姆斯街？”
+
+“是，好像是。我再看看。——对，你说得对。”
+
+“正是。那么这个说法我至少能驳倒。克拉肖在那之后还被人见过；还晚得多呢。”
+
+“你怎么知道？”
+
+“因为今天凌晨两点钟上下，我自己看见了克拉肖。”
+
+“你看见了克拉肖？你，维利尔斯？”
+
+“是，我看得分明；其实中间只隔几英尺。”
+
+“天哪，你在哪儿看见他的？”
+
+“离这儿不远。在阿什利街。他正从一所宅子里出来。”
+
+“你留意那是什么宅子了吗？”
+
+“留意了。是博蒙特太太的。”
+
+“维利尔斯！想想你在说什么；一定是弄错了。克拉肖怎么会在凌晨两点在博蒙特太太家里？千真万确，你准是在做梦，维利尔斯；你素来好幻想。”
+
+===Original===
+
+“No; I was wide awake enough. Even if I had been dreaming as you say, what I saw would have roused me effectually.”
+
+“What you saw? What did you see? Was there anything strange about Crashaw? But I can’t believe it; it is impossible.”
+
+“Well, if you like I will tell you what I saw, or if you please, what I think I saw, and you can judge for yourself.”
+
+“Very good, Villiers.”
+
+The noise and clamour of the street had died away, though now and then the sound of shouting still came from the distance, and the dull, leaden silence seemed like the quiet after an earthquake or a storm. Villiers turned from the window and began speaking.
+
+“I was at a house near Regent’s Park last night, and when I came away the fancy took me to walk home instead of taking a hansom. It was a clear pleasant night enough, and after a few minutes I had the streets pretty much to myself. It’s a curious thing, Austin, to be alone in London at night, the gas-lamps stretching away in perspective, and the dead silence, and then perhaps the rush and clatter of a hansom on the stones, and the fire starting up under the horse’s hoofs. I walked along pretty briskly, for I was feeling a little tired of being out in the night, and as the clocks were striking two I turned down Ashley Street, which, you know, is on my way. It was quieter than ever there, and the lamps were fewer; altogether, it looked as dark and gloomy as a forest in winter. I had done about half the length of the street when I heard a door closed very softly, and naturally I looked up to see who was abroad like myself at such an hour. As it happens, there is a street lamp close to the house in question, and I saw a man standing on the step. He had just shut the door and his face was towards me, and I recognized Crashaw directly. I never knew him to speak to, but I had often seen him, and I am positive that I was not mistaken in my man. I looked into his face for a moment, and then﻿—I will confess the truth﻿—I set off at a good run, and kept it up till I was within my own door.”
+
+“Why?”
+
+===Chinese===
+
+“不；我醒得透透的。就算照你说是做梦，我看见的那一幕也把我彻底惊醒了。”
+
+“你看见的？你看见了什么？克拉肖有什么异样吗？可我没法信；不可能。”
+
+“好吧，你愿意的话，我就把我看见的——或者，随你怎么说，我自以为看见的——讲给你听，你自己判断。”
+
+“很好，维利尔斯。”
+
+街上的喧嚷落了下去，只是远处偶尔还传来喊声；那沉闷铅灰的寂静，像地震或风暴过后的平静。维利尔斯从窗前转过身，开口了。
+
+“昨夜我在摄政公园附近一户人家；走的时候，一时兴起，想步行回家，没叫马车。夜清朗得很；几分钟后，街上差不多就我一人。夜里独个儿在伦敦走路，是桩怪事，奥斯汀：煤气灯一路透视过去，死一样的静，偶尔一阵马车驰过石路的轰响，马蹄底下火星迸起。我走得相当快，因为夜里在外头有点腻了；钟敲两点时，我拐进阿什利街——你知道，顺路。那儿比哪里都静，灯也更稀；一句话，看上去同冬天的森林一样黑沉沉。走到半条街，我听见一扇门轻轻关上；我自然抬头，看是谁同我一样这个时辰还在外面。正巧，那所宅子近旁有一盏路灯，我看见一个男人立在台阶上。他刚关上门，脸朝着我，我立刻认出是克拉肖。我同他不熟，没讲过话，可常见到他，我敢保人认得没错。我朝他脸上望了一瞬——随后——我对你说实话——我撒腿就跑，一口气跑进自家大门才停。”
+
+“为什么？”
+
+===Original===
+
+“Why? Because it made my blood run cold to see that man’s face. I could never have supposed that such an infernal medley of passions could have glared out of any human eyes; I almost fainted as I looked. I knew I had looked into the eyes of a lost soul, Austin, the man’s outward form remained, but all hell was within it. Furious lust, and hate that was like fire, and the loss of all hope and horror that seemed to shriek aloud to the night, though his teeth were shut; and the utter blackness of despair. I am sure he did not see me; he saw nothing that you or I can see, but he saw what I hope we never shall. I do not know when he died; I suppose in an hour, or perhaps two, but when I passed down Ashley Street and heard the closing door, that man no longer belonged to this world; it was a devil’s face I looked upon.”
+
+There was an interval of silence in the room when Villiers ceased speaking. The light was failing, and all the tumult of an hour ago was quite hushed. Austin had bent his head at the close of the story, and his hand covered his eyes.
+
+“What can it mean?” he said at length.
+
+“Who knows, Austin, who knows? It’s a black business, but I think we had better keep it to ourselves, for the present at any rate. I will see if I cannot learn anything about that house through private channels of information, and if I do light upon anything I will let you know.”
+
+===Chinese===
+
+“为什么？因为看见那张脸，我的血都凉了。我从没想到，人的一双眼睛里能瞪出这样一堆地狱般的情欲；我看着看着几乎晕倒。我知道我望进的是一双沦亡之魂的眼睛，奥斯汀；那人外头的形骸还在，里头装的全是地狱。狂暴的肉欲，火一样的恨，还有那仿佛咬紧了牙关还在向长夜尖声喊叫的、丧失了一切指望的恐怖；和绝望那纯粹的黑。我敢说他没有看见我；你我所看得见的东西，他一样也没看见；他看见的，但愿我们永远看不见。他死于几时，我不知道；想是一个钟头，也许两个钟头之后；可当我走过阿什利街、听见那扇门关上时，那人已不再属于这个世界；我望见的是一张魔鬼的脸。”
+
+维利尔斯说完，屋里静了好一阵。光在暗下去；一个钟头前那场骚动全然平息了。故事收尾时奥斯汀低下了头，手掩着眼睛。
+
+“这能意味着什么呢？”他终于说。
+
+“谁知道呢，奥斯汀，谁知道？这是件黑事；可我想咱们眼下还是捾在自己心里为好。我瞧瞧能不能从私门路打听出那所宅子的一点什么；真有了什么，我告诉你。”
+
+## VII / VII
+
+## VII / 
+===Original===
+
+The Encounter in Soho
+
+Three weeks later Austin received a note from Villiers, asking him to call either that afternoon or the next. He chose the nearer date, and found Villiers sitting as usual by the window, apparently lost in meditation on the drowsy traffic of the street. There was a bamboo table by his side, a fantastic thing, enriched with gilding and queer painted scenes, and on it lay a little pile of papers arranged and docketed as neatly as anything in Mr. Clarke’s office.
+
+“Well, Villiers, have you made any discoveries in the last three weeks?”
+
+“I think so; I have here one or two memoranda which struck me as singular, and there is a statement to which I shall call your attention.”
+
+“And these documents relate to Mrs. Beaumont? It was really Crashaw whom you saw that night standing on the doorstep of the house in Ashley Street?”
+
+“As to that matter my belief remains unchanged, but neither my inquiries nor their results have any special relation to Crashaw. But my investigations have had a strange issue. I have found out who Mrs. Beaumont is!”
+
+“Who she is? In what way do you mean?”
+
+“I mean that you and I know her better under another name.”
+
+“What name is that?”
+
+“Herbert.”
+
+“Herbert!” Austin repeated the word, dazed with astonishment.
+
+“Yes, Mrs. Herbert of Paul Street, Helen Vaughan of earlier adventures unknown to me. You had reason to recognize the expression of her face; when you go home look at the face in Meyrick’s book of horrors, and you will know the sources of your recollection.”
+
+“And you have proof of this?”
+
+“Yes, the best of proof; I have seen Mrs. Beaumont, or shall we say Mrs. Herbert?”
+
+“Where did you see her?”
+
+“Hardly in a place where you would expect to see a lady who lives in Ashley Street, Piccadilly. I saw her entering a house in one of the meanest and most disreputable streets in Soho. In fact, I had made an appointment, though not with her, and she was precise both to time and place.”
+
+“All this seems very wonderful, but I cannot call it incredible. You must remember, Villiers, that I have seen this woman, in the ordinary adventure of London society, talking and laughing, and sipping her coffee in a commonplace drawing-room with commonplace people. But you know what you are saying.”
+
+===Chinese===
+
+苏荷区的相遇
+
+三个星期后，奥斯汀收到维利尔斯一张短简，请他当天下午或次日过来一趟。他拣了早的日子，见维利尔斯照例坐在窗边，像沉在对街上懒洋洋车马的冥想里。他手边有一张竹桌，一件花哨东西，描金绘彩；桌上放着小小一叠纸，理得整整齐齐，编了签，同克拉克先生办公桌上的任何东西一样利落。
+
+“怎么样，维利尔斯，这三个星期有发现吗？”
+
+“有；我这里有一两份看着特别的备忘，还有一篇陈述，要请你留意。”
+
+“这些文书同博蒙特太太有关？那晚你在阿什利街台阶上看见的真是克拉肖？”
+
+“那件事我的看法没变；不过我的查问及其结果同克拉肖都没有特别关系。可我的调查有一个奇怪的结局：我查出了博蒙特太太是谁！”
+
+“她是谁？你什么意思？”
+
+“我是说：她另有个名字，你我听着更熟。”
+
+“什么名字？”
+
+“赫伯特。”
+
+“赫伯特！”奥斯汀把这个词重复了一遍，惊得发懵。
+
+“是；保罗街的赫伯特太太，更早那些我所不知的历险里的海伦·沃恩。你没白认出她脸上的神情；你回家去，看看梅里克那册恐怖之书里的那张脸，就知道你的记忆是从哪儿来的了。”
+
+“这个你有证据？”
+
+“有，最好的证据；我见过博蒙特太太——或者咱们该说，赫伯特太太？”
+
+“你在哪儿见到她的？”
+
+“很难说是你会指望见到住在皮卡迪利阿什利街的太太的地方。我看见她走进苏荷区顶腌臜、名声顶坏的一条街上的一所房子。实情是，我在那里有个约会——倒不是同她；而她，时间地点，分毫不爽。”
+
+“这一切听着神妙，我却不能说它不可信。你得记得，维利尔斯，我见过这女人——在伦敦交际的寻常场合——谈笑自若，在一间平平常常的客厅里，同一群平平常常的人啜着咖啡。可你知道你在说什么。”
+
+===Original===
+
+“I do; I have not allowed myself to be led by surmises or fancies. It was with no thought of finding Helen Vaughan that I searched for Mrs. Beaumont in the dark waters of the life of London, but such has been the issue.”
+
+“You must have been in strange places, Villiers.”
+
+===Chinese===
+
+“我知道；我不容自己被臆测和空想牵着走。我到伦敦生活的暗水里去搜博蒙特太太的时候，心里绝没有想到会找出海伦·沃恩；结局却是这样。”
+
+“那你一定到过些古怪地方了，维利尔斯。”
+
+===Original===
+
+“Yes, I have been in very strange places. It would have been useless, you know, to go to Ashley Street, and ask Mrs. Beaumont to give me a short sketch of her previous history. No; assuming, as I had to assume, that her record was not of the cleanest, it would be pretty certain that at some previous time she must have moved in circles not quite so refined as her present ones. If you see mud on the top of a stream, you may be sure that it was once at the bottom. I went to the bottom. I have always been fond of diving into Queer Street for my amusement, and I found my knowledge of that locality and its inhabitants very useful. It is, perhaps, needless to say that my friends had never heard the name of Beaumont, and as I had never seen the lady, and was quite unable to describe her, I had to set to work in an indirect way. The people there know me; I have been able to do some of them a service now and again, so they made no difficulty about giving their information; they were aware I had no communication direct or indirect with Scotland Yard. I had to cast out a good many lines, though, before I got what I wanted, and when I landed the fish I did not for a moment suppose it was my fish. But I listened to what I was told out of a constitutional liking for useless information, and I found myself in possession of a very curious story, though, as I imagined, not the story I was looking for. It was to this effect. Some five or six years ago, a woman named Raymond suddenly made her appearance in the neighbourhood to which I am referring. She was described to me as being quite young, probably not more than seventeen or eighteen, very handsome, and looking as if she came from the country. I should be wrong in saying that she found her level in going to this particular quarter, or associating with these people, for from what I was told, I should think the worst den in London far too good for her. The person from whom I got my information, as you may suppose, no great Puritan, shuddered and grew sick in telling me of the nameless infamies which were laid to her charge. After living there for a year, or perhaps a little more, she disappeared as suddenly as she came, and they saw nothing of her till about the time of the Paul Street case.
+
+===Chinese===
+
+“是，我到过顶古怪的地方。你知道，跑到阿什利街去，请博蒙特太太把她从前的历史简单讲一讲，是没有用的。不；我只得这样假定：她的底细不会太干净；那么几乎可以断定，从前某个时候，她混过的圈子一定不如如今的上流。你看见水面浮着泥，就可以断定它一度在水底。我去了水底。我一向爱往‘穷街’里潜水取乐；我那一带地方和居民的知识，这回大有用处。不必说，我的那些朋友从没听说过博蒙特这个名字；我又没见过那位太太，形容不来，只好兜着圈子来。那里的人认得我；我时不时能给他们哪个帮个忙，所以他们供消息毫无为难；他们也知道我同苏格兰场没有任何直接间接的往来。不过我撒了好些线才捞着我要的东西；等鱼上了岸，我一时还没想到它就是我的鱼。只是出于对无用消息的癖好，人家讲的我都听了；于是我手里多了一个顶古怪的故事——只是照我想，不是我找的那个故事。梗概是这样：五六年前，一个姓雷蒙德的女人，突然在我说的那一带露了面。据对我描述，她很年轻，至多十七八岁，很标致，看着像乡下来的。说她到了那个地段、同那路人厮混是各得其所——这话我可说不得；因为听下来的情形，我看伦敦顶黑的窟窿也配不上她。给我消息的那位，你可以想见，绝非什么清教徒，讲到记在她账上那些没名目的丑事，也直打恶心、讲不下去。她在那儿住了将近一年，或者再多一点，又像来时一样突然不见了；直到保罗街案发前后，他们才又见着她的影子。
+
+===Original===
+
+At first she came to her old haunts only occasionally, then more frequently, and finally took up her abode there as before, and remained for six or eight months. It’s of no use my going into details as to the life that woman led; if you want particulars you can look at Meyrick’s legacy. Those designs were not drawn from his imagination. She again disappeared, and the people of the place saw nothing of her till a few months ago. My informant told me that she had taken some rooms in a house which he pointed out, and these rooms she was in the habit of visiting two or three times a week and always at ten in the morning. I was led to expect that one of these visits would be paid on a certain day about a week ago, and I accordingly managed to be on the lookout in company with my cicerone at a quarter to ten, and the hour and the lady came with equal punctuality. My friend and I were standing under an archway, a little way back from the street, but she saw us, and gave me a glance that I shall be long in forgetting. That look was quite enough for me; I knew Miss Raymond to be Mrs. Herbert; as for Mrs. Beaumont she had quite gone out of my head. She went into the house, and I watched it till four o’clock, when she came out, and then I followed her. It was a long chase, and I had to be very careful to keep a long way in the background, and yet not lose sight of the woman. She took me down to the Strand, and then to Westminster, and then up St. James’s Street, and along Piccadilly. I felt queerish when I saw her turn up Ashley Street; the thought that Mrs. Herbert was Mrs. Beaumont came into my mind, but it seemed too improbable to be true. I waited at the corner, keeping my eye on her all the time, and I took particular care to note the house at which she stopped. It was the house with the gay curtains, the house of flowers, the house out of which Crashaw came the night he hanged himself in his garden. I was just going away with my discovery, when I saw an empty carriage come round and draw up in front of the house, and I came to the conclusion that Mrs. Herbert was going out for a drive, and I was right. I took a hansom and followed the carriage into the Park. There, as it happened, I met a man I know, and we stood talking together a little distance from the carriageway, to which I had my back.
+
+===Chinese===
+
+起初她只是偶尔回旧巢，后来越来越勤，末了照旧在那儿落了脚，一住六到八个月。那女人过的生活，细讲没有用处；你要想听细节，去看梅里克的遗物就是。那些画不是凭空想出来的。后来她又不见了；那地方的人直到几个月前才再见到她。我的线人告诉我，她在他指点的一所房子里租了房间；她照例一星期去两三回，总在十点。我得到风声，约一星期前的某一天她要去；我便同我的向导九点三刻埋伏好；钟点和那位太太一样准时。我和我的朋友立在离开街面一点的一座拱门底下；她看见了我们，瞟了我一眼——那一眼，我多年忘不掉。那一眼于我尽够了；我知道雷蒙德小姐就是赫伯特太太；至于博蒙特太太，我早忘到脑后了。她进了那所房子；我守着它守到四点钟她出来，随后我跟上她。那是一场长追逐；我得分外小心，既要远远缀在后面，又不能丢了那女人的踪。她带我到河滨大道，再到威斯敏斯特，再上圣詹姆斯街，沿皮卡迪利走。我望见她拐进阿什利街，心里一阵发毛；赫伯特太太就是博蒙特太太的念头闪上来，可又觉得太不可能。我在街角守着，眼睛始终盯住她，格外记下了她停下的那所宅子。正是那所挂鲜亮窗帘的宅子，那所花的宅子，克拉肖上吊那晚走出来的那所。我正带着发现要走，一辆空马车转过来，停在那宅子门前；我断定赫伯特太太要出门兜风；我没断错。我叫了辆双轮马车，跟那马车一直跟进海德公园。在那儿，碰巧遇见一个熟人；我们站在离车道稍远处说话，我背朝着车道。
+
+===Original===
+
+We had not been there for ten minutes when my friend took off his hat, and I glanced round and saw the lady I had been following all day. ‘Who is that?’ I said, and his answer was, ‘Mrs. Beaumont; lives in Ashley Street.’ Of course there could be no doubt after that. I don’t know whether she saw me, but I don’t think she did. I went home at once, and, on consideration, I thought that I had a sufficiently good case with which to go to Clarke.”
+
+“Why to Clarke?”
+
+“Because I am sure that Clarke is in possession of facts about this woman, facts of which I know nothing.”
+
+“Well, what then?”
+
+Mr. Villiers leaned back in his chair and looked reflectively at Austin for a moment before he answered:
+
+“My idea was that Clarke and I should call on Mrs. Beaumont.”
+
+“You would never go into such a house as that? No, no, Villiers, you cannot do it. Besides, consider; what result﻿ ﻿…”
+
+“I will tell you soon. But I was going to say that my information does not end here; it has been completed in an extraordinary manner.
+
+“Look at this neat little packet of manuscript; it is paginated, you see, and I have indulged in the civil coquetry of a ribbon of red tape. It has almost a legal air, hasn’t it? Run your eye over it, Austin. It is an account of the entertainment Mrs. Beaumont provided for her choicer guests. The man who wrote this escaped with his life, but I do not think he will live many years. The doctors tell him he must have sustained some severe shock to the nerves.”
+
+Austin took the manuscript, but never read it. Opening the neat pages at haphazard his eye was caught by a word and a phrase that followed it; and, sick at heart, with white lips and a cold sweat pouring like water from his temples, he flung the paper down.
+
+“Take it away, Villiers, never speak of this again. Are you made of stone, man? Why, the dread and horror of death itself, the thoughts of the man who stands in the keen morning air on the black platform, bound, the bell tolling in his ears, and waits for the harsh rattle of the bolt, are as nothing compared to this. I will not read it; I should never sleep again.”
+
+===Chinese===
+
+我们到了不十分钟，我那位朋友脱帽了；我回头一望，正是我缀了一整天的那位太太。‘那是谁？’我问。他的回答是：‘博蒙特太太；住阿什利街。’这之后自然再没有疑问。她见没见着我，我不知道；我看没有。我立刻回家，考虑下来，觉得自己手里的案子够分量，可以去找克拉克了。”
+
+“为什么找克拉克？”
+
+“因为我敢肯定，克拉克握着关于这女人的事实，我却一无所知的事实。”
+
+“那然后呢？”
+
+维利尔斯先生仰在椅背上，若有所思地望了奥斯汀片刻，才回答：
+
+===Original===
+
+“Very good. I can fancy what you saw. Yes; it is horrible enough; but after all, it is an old story, an old mystery played in our day, and in dim London streets instead of amidst the vineyards and the olive gardens. We know what happened to those who chanced to meet the Great God Pan, and those who are wise know that all symbols are symbols of something, not of nothing. It was, indeed, an exquisite symbol beneath which men long ago veiled their knowledge of the most awful, most secret forces which lie at the heart of all things; forces before which the souls of men must wither and die and blacken, as their bodies blacken under the electric current. Such forces cannot be named, cannot be spoken, cannot be imagined except under a veil and a symbol, a symbol to the most of us appearing a quaint, poetic fancy, to some a foolish tale. But you and I, at all events, have known something of the terror that may dwell in the secret place of life, manifested under human flesh; that which is without form taking to itself a form. Oh, Austin, how can it be? How is it that the very sunlight does not turn to blackness before this thing, the hard earth melt and boil beneath such a burden?”
+
+Villiers was pacing up and down the room, and the beads of sweat stood out on his forehead. Austin sat silent for a while, but Villiers saw him make a sign upon his breast.
+
+“I say again, Villiers, you will surely never enter such a house as that? You would never pass out alive.”
+
+“Yes, Austin, I shall go out alive﻿—I, and Clarke with me.”
+
+“What do you mean? You cannot, you would not dare﻿ ﻿…”
+
+===Chinese===
+
+“我的想法是：我和克拉克一起去拜会博蒙特太太。”
+
+“那样的人家你也要进？不，不，维利尔斯，使不得。再说，想想看；会有什么结果……”
+
+“我不久就告诉你。可我还要说：我的情报不止于此；它以一种离奇的方式齐了全。
+
+“瞧这小小一包手稿，整整齐齐；你看，编了页码，还雅致地系了一根红带子，卖弄了一番风致。颇有几分公事气派，是不是？浏览一遍吧，奥斯汀。这是博蒙特太太为她那些精选的客人提供的款待的一份记述。写这个的人逃出了性命；可我看他也活不了几年。医生们对他说，他一定受过强烈的神经震撼。”
+
+奥斯汀接过手稿，却始终没有读。信手翻开那整齐的页子，一个词、跟着的一句短语攫住了他的眼；他心头发呕，嘴唇发白，冷汗像水一样从鬂角淌下来，把手稿摔在了桌上。
+
+“拿开，维利尔斯，再休提起。你是石头做的吗，老兄？嗐，连死亡本身的恐怖——那站在清晨凛冽空气里、立在黑色刑台上的人的心思：被绑着，钟声在耳边敲，等着门闩那声嘶响——比起这个来也算不得什么。我不读；我会永远睡不着的。”
+
+===Original===
+
+“Wait a moment. The air was very pleasant and fresh this morning; there was a breeze blowing, even through this dull street, and I thought I would take a walk. Piccadilly stretched before me a clear, bright vista, and the sun flashed on the carriages and on the quivering leaves in the park. It was a joyous morning, and men and women looked at the sky and smiled as they went about their work or their pleasure, and the wind blew as blithely as upon the meadows and the scented gorse. But somehow or other I got out of the bustle and the gaiety, and found myself walking slowly along a quiet, dull street, where there seemed to be no sunshine and no air, and where the few foot-passengers loitered as they walked, and hung indecisively about corners and archways. I walked along, hardly knowing where I was going or what I did there, but feeling impelled, as one sometimes is, to explore still further, with a vague idea of reaching some unknown goal. Thus I forged up the street, noting the small traffic of the milk-shop, and wondering at the incongruous medley of penny pipes, black tobacco, sweets, newspapers, and comic songs which here and there jostled one another in the short compass of a single window. I think it was a cold shudder that suddenly passed through me that first told me that I had found what I wanted. I looked up from the pavement and stopped before a dusty shop, above which the lettering had faded, where the red bricks of two hundred years ago had grimed to black; where the windows had gathered to themselves the fog and the dirt of winters innumerable. I saw what I required; but I think it was five minutes before I had steadied myself and could walk in and ask for it in a cool voice and with a calm face. I think there must even then have been a tremor in my words, for the old man who came out from his back parlour, and fumbled slowly amongst his goods, looked oddly at me as he tied the parcel. I paid what he asked, and stood leaning by the counter, with a strange reluctance to take up my goods and go. I asked about the business, and learnt that trade was bad and the profits cut down sadly; but then the street was not what it was before traffic had been diverted, but that was done forty years ago, ‘just before my father died,’ he said.
+
+===Chinese===
+
+“很好。我猜得到你看见了什么。是；够可怕了；可说到底，这是个老故事，一出老秘仪，在我们这个时代、在昏暗伦敦街巷里重演，替代了葡萄园和橄榄园。凡是机缘凑巧撞见伟大的潘神的人遭了什么，我们知道；明白人也知道：一切象征都是有所指的象征，不是无所指的。那确是一个精妙的象征，古人拿它罩住他们对那最可怕、最隐秘的力量的知识——那力量卧在万物的心脏里；人的灵魂在它面前必得枯萎、死去、发黑，正如人的身体在电流底下发黑。这样的力量不能命名，不能言说，不能想象，除非隔着一层帷幕和一个象征——这象征，在我们多数人眼里是一则古雅的诗意奇想，在有些人眼里是一则蠢话。可是你我，至少，已经略略领教过那可以栖居在生命秘境中的恐怖，披着人的皮肉显形；那无形无相的，给自己取了一个形。哦，奥斯汀，这怎么可能？在这东西面前，明明的阳光怎么不变成漆黑，坚硬的大地怎么不在这重负下熔开、沸腾？”
+
+维利尔斯在屋里来回踱着，额上汗珠累累。奥斯汀静坐半晌；维利尔斯看见他在胸前画了个记号。
+
+“我再说一遍，维利尔斯，你千万不能进那样一所宅子？你进得去，出不来。”
+
+“出得来，奥斯汀——我，还有同我一起的克拉克。”
+
+“你什么意思？你不能，你不敢……”
+
+===Original===
+
+I got away at last, and walked along sharply; it was a dismal street indeed, and I was glad to return to the bustle and the noise. Would you like to see my purchase?”
+
+Austin said nothing, but nodded his head slightly; he still looked white and sick. Villiers pulled out a drawer in the bamboo table, and showed Austin a long coil of cord, hard and new; and at one end was a running noose.
+
+“It is the best hempen cord,” said Villiers, “just as it used to be made for the old trade, the man told me. Not an inch of jute from end to end.”
+
+Austin set his teeth hard, and stared at Villiers, growing whiter as he looked.
+
+“You would not do it,” he murmured at last. “You would not have blood on your hands. My God!” he exclaimed, with sudden vehemence, “you cannot mean this, Villiers, that you will make yourself a hangman?”
+
+“No. I shall offer a choice, and leave Helen Vaughan alone with this cord in a locked room for fifteen minutes. If when we go in it is not done, I shall call the nearest policeman. That is all.”
+
+“I must go now. I cannot stay here any longer; I cannot bear this. Good night.”
+
+“Good night, Austin.”
+
+The door shut, but in a moment it was opened again, and Austin stood, white and ghastly, in the entrance.
+
+“I was forgetting,” he said, “that I too have something to tell. I have received a letter from Dr. Harding of Buenos Aires. He says that he attended Meyrick for three weeks before his death.”
+
+“And does he say what carried him off in the prime of life? It was not fever?”
+
+“No, it was not fever. According to the doctor, it was an utter collapse of the whole system, probably caused by some severe shock. But he states that the patient would tell him nothing, and that he was consequently at some disadvantage in treating the case.”
+
+“Is there anything more?”
+
+“Yes. Dr. Harding ends his letter by saying: ‘I think this is all the information I can give you about your poor friend. He had not been long in Buenos Aires, and knew scarcely anyone, with the exception of a person who did not bear the best of characters, and has since left﻿—a Mrs. Vaughan.’ ”
+
+===Chinese===
+
+“等一下。今天早晨天气很好，很爽快；连这条沉闷的街上也过着一阵风，我想出去走走。皮卡迪利在面前展开一道明亮的远景；太阳在马车上闪光，在公园里颤动的叶上闪光。一个欢快的早晨；男女行人望望天，笑着各自奔自己的工或乐；风吹得同在草场和香雀头上一样轻快。可是不知怎么，我走出了那份热闹和欢快，发觉自己在一条安静沉闷的街上慢慢走：那儿像没有太阳也没有风，稀稀的行人走路都拖着步，在街角和拱门底下没主意地荡。我走着，几乎不知走向哪里、去干什么，只觉得像人有时那样，被什么驱使着，还要再往前探，怀着一个到某个未知目标的模糊念头。就这样我沿街而上，留意着奶铺的小生意，纳闷一分钱的烟斗、黑烟丝、糖果、报纸、滑稽歌片，怎么会在一扇橱窗的短短尺寸里挤作一堆。我想，先叫我明白我找着了要找的东西的，是猛然穿过我的一阵寒噤。我从人行道上抬起眼，停在一爿蒙灰的铺子前：字号的漆字已经褪尽，两百年前的红砖污成了黑；橱窗把无数个冬天的雾和脏都攒在了自己身上。我要的东西，我看见了；可我想，足足过了五分钟我才稳住自己，才走得进去，用平静的嗓音、镇定的脸色把它要出来。只怕我的话音里到底还有点颤；从里间出来的那位老人，在货里慢慢摸索，捆包裹的时候古怪地看了我一眼。他要多少我给了多少，倚着柜台站着，怪不情愿拿起我的货走。我问了问生意，得知买卖清淡，利润砍得厉害；不过这条街也不比从前了，车马改了道——那已是四十年前的事，‘就在我父亲去世之前’，他说。
+
+“末了我总算走脱了，脚下加紧；那确是一条凄凉的街，回到热闹和声响里，我很乐意。想看看我买的东西吗？”
+
+奥斯汀没说话，只微微点了点头；他仍面色惨白。维利尔斯拉开竹桌的抽屉，给奥斯汀看一长卷绳子，又硬又新；一头是一个活结。
+
+“顶好的麻绳，”维利尔斯说，“那人告诉我，照老行当的老做法握的。从头到尾没有一寸黄麻。”
+
+奥斯汀咬紧了牙，瞪着维利尔斯，越看脸越白。
+
+“你不会干的，”他终于喃喃道，“你不会叫血沾在手上。我的天！”他突然激烈地喊道，“你不会是这个意思，维利尔斯——你要自己当刽子手？”
+
+“不。我给她一个选择；把海伦·沃恩同这根绳子单独锁在一间屋里，十五分钟。进去时若还没了结，我就叫最近的警察。就这么些。”
+
+“我得走了。这儿我再也待不住；我受不了。晚安。”
+
+“晚安，奥斯汀。”
+
+门关上了；可跟着又开开，奥斯汀站在门口，惨白骇人。
+
+“忘了，”他说，“我也有件事要说。我收到布宜诺斯艾利斯哈丁医生的信了。他说，梅里克死前他诊治了三个星期。”
+
+“他说没说，是什么把他在盛年带走的？不是热病？”
+
+“不，不是热病。照医生的说法，是整个系统的全然崩溃，多半是某种强烈震撼所致。可他信上说，病人什么也不肯告诉他，他治起来也就颇为掣肘。”
+
+“还有吗？”
+
+“有。哈丁医生的信收尾说：‘关于你可怜的朋友，我能奉告的就是这些了。他到布宜诺斯艾利斯不久，几乎谁也不认得——只有一个人例外；那人名声不大好，如今也走了——一位沃恩太太。’”
+
+## VIII / VIII
+
+## VIII / 
+===Original===
+
+The Fragments
+
+Amongst the papers of the well-known physician, Dr. Robert Matheson, of Ashley Street, Piccadilly, who died suddenly, of apoplectic seizure, at the beginning of 1892, a leaf of manuscript paper was found, covered with pencil jottings. These notes were in Latin, much abbreviated, and had evidently been made in great haste. The MS. was only deciphered with great difficulty, and some words have up to the present time evaded all the efforts of the expert employed. The date, “XXV Jul. 1888,” is written on the right-hand corner of the MS. The following is a translation of Dr. Matheson’s manuscript.
+
+“Whether science would benefit by these brief notes if they could be published, I do not know, but rather doubt. But certainly I shall never take the responsibility of publishing or divulging one word of what is here written, not only on account of my oath freely given to those two persons who were present, but also because the details are too abominable. It is probably that, upon mature consideration, and after weighing the good and evil, I shall one day destroy this paper, or at least leave it under seal to my friend D., trusting in his discretion, to use it or to burn it, as he may think fit.
+
+“As was befitting, I did all that my knowledge suggested to make sure that I was suffering under no delusion. At first astounded, I could hardly think, but in a minute’s time I was sure that my pulse was steady and regular, and that I was in my real and true senses. I then fixed my eyes quietly on what was before me.
+
+“Though horror and revolting nausea rose up within me, and an odour of corruption choked my breath, I remained firm. I was then privileged or accursed, I dare not say which, to see that which was on the bed, lying there black like ink, transformed before my eyes. The skin, and the flesh, and the muscles, and the bones, and the firm structure of the human body that I had thought to be unchangeable, and permanent as adamant, began to melt and dissolve.
+
+“I knew that the body may be separated into its elements by external agencies, but I should have refused to believe what I saw. For here there was some internal force, of which I knew nothing, that caused dissolution and change.
+
+===Chinese===
+
+断简
+
+一八九二年初，皮卡迪利阿什利街的名医罗伯特·马西森医生猝死于中风；在他遗留的文件里，发现了一页手写稿，满纸铅笔速记。这些笔记用拉丁文写成，缩写极多，显是仓促记下的。手稿费了很大力气才通读出来；有几个字，至今连聘请的专家也无能为力。手稿右上角写着日期：“一八八八年七月廿五”。以下是马西森医生手稿的译文。
+
+“这几行笔记若能发表，于科学是否有益，我不知道；多半是疑。但我当然绝不会担起发表或泄露其中一字的责任——不仅因我对在场的两位郑重起过誓，也因那些细节实在过于污秽。经过成熟考虑、权衡利害之后，我多半有一天会烧掉这页纸，或至少封存交给我的朋友D.，信他的斟酌，由他用或烧，随他所愿。
+
+“我照理做了知识提示的一切，确认自己不在错觉之下。起初惊愕得几乎不能思考；可不到一分钟，我已确知自己脉搏平稳，神智清明，处于真实而正常的感官之中。于是我静静把目光定在面前的东西上。
+
+“虽然恐怖和翻搅的恶心从我里面涌上来，腐败的气味堵住我的呼吸，我仍撑住了。于是我蒙了特权，或者遭了诅咒——我不敢说是哪样——亲眼看见床上那东西，墨一样黑地躺在那儿，在我眼前变化。皮肤、血肉、肌肉、骨头，和我素来以为不可改变、坚如磐石的人体的整个构造，开始熔化、消解。
+
+“我知道身体可以被外力分解为元素；可我看见的，我本会拒绝相信。因为这是某种内在的力量，我对之一无所知，造成了这消解与变化。
+
+===Original===
+
+“Here too was all the work by which man had been made repeated before my eyes. I saw the form waver from sex to sex, dividing itself from itself, and then again reunited. Then I saw the body descend to the beasts whence it ascended, and that which was on the heights go down to the depths, even to the abyss of all being. The principle of life, which makes organism, always remained, while the outward form changed.
+
+“The light within the room had turned to blackness, not the darkness of night, in which objects are seen dimly, for I could see clearly and without difficulty. But it was the negation of light; objects were presented to my eyes, if I may say so, without any medium, in such a manner that if there had been a prism in the room I should have seen no colours represented in it.
+
+“I watched, and at last I saw nothing but a substance as jelly. Then the ladder was ascended again﻿ ﻿… [*here the MS. is illegible*]﻿ ﻿… for one instant I saw a Form, shaped in dimness before me, which I will not farther describe. But the symbol of this form may be seen in ancient sculptures, and in paintings which survived beneath the lava, too foul to be spoken of﻿ ﻿… as a horrible and unspeakable shape, neither man nor beast, was changed into human form, there came finally death.
+
+“I who saw all this, not without great horror and loathing of soul, here write my name, declaring all that I have set on this paper to be true.
+
+“Robert Matheson, Med. Dr.”
+
+---
+
+===Chinese===
+
+“在这里，人被造的全部工序又在我眼前过了一遍。我看见那形体在两性之间摇移，从自身分裂出自身，又重新合一。随后我看见身体降到它所从升起的兽类；居于高处的，降到深处，直降到万有的深渊。造成有机体的生命原理始终都在，变的只是外在的形。
+
+“屋里的光变成了黑，不是夜的暗——夜暗里物影朦胧可见，因为我看得分明，毫无困难。那是光的否定；物件，可以这样说，不经任何介质直呈于我的眼前；倘若屋里有一具三棱镜，我想我必看不见镜中有任何颜色。
+
+“我看着；到末了，我看见的只剩一团胶冻似的东西。随后那架梯子又往上爬了……（此处手稿无法辨认）……有一瞬，我看见一个形，在昏昧里成形于我面前；我不愿再多加描述。但这形的象征，可见于古代雕刻，见于熔岩底下幸存的绘画，污秽得不可言说……当一个既非人又非兽的可怖而无以名状的形体，变作了人形，死亡便最后来到。
+
+“我目睹了这一切，怀着灵魂的极大恐怖与憎厌，在此签下我的名字，声明我在此纸上所记的一切属实。
+
+“罗伯特·马西森，医学博士”
+
+---
+
+===Original===
+
+… Such, Raymond, is the story of what I know and what I have seen. The burden of it was too heavy for me to bear alone, and yet I could tell it to none but you. Villiers, who was with me at the last, knows nothing of that awful secret of the wood, of how what we both saw die, lay upon the smooth, sweet turf amidst the summer flowers, half in sun and half in shadow, and holding the girl Rachel’s hand, called and summoned those companions, and shaped in solid form, upon the earth we tread on, the horror which we can but hint at, which we can only name under a figure. I would not tell Villiers of this, nor of that resemblance, which struck me as with a blow upon my heart, when I saw the portrait, which filled the cup of terror at the end. What this can mean I dare not guess. I know that what I saw perish was not Mary, and yet in the last agony Mary’s eyes looked into mine. Whether there be anyone who can show the last link in this chain of awful mystery, I do not know, but if there be anyone who can do this, you, Raymond, are the man. And if you know the secret, it rests with you to tell it or not, as you please.
+
+===Chinese===
+
+……雷蒙德，这就是我知道并目击的一切的故事。这副担子太重，我一个人挑不动，却又只有你能听我讲。到最后一直陪着我的维利尔斯，对林中那可怕的秘密一无所知：不知道我们俩看着死去的那个东西，怎样卧在夏日花丛间平滑甜美的草皮上，半在日中半在影里，握着姑娘雷切尔的手，呼唤、召来了那些同伴，又在我们脚下践踏的大地上，凝成坚实的形体，凝成我们只能暗示、只能打着比方命名的恐怖。我不愿把这些告诉维利尔斯，也不愿告诉他那副画像里的相像——末了盛满恐怖之杯的那副——看见它时像一记打击落在我心上。这意味着什么，我不敢猜。我知道我看着死去的那不是玛丽；可弥留的苦痛里，玛丽的眼睛望进了我的眼睛。这可怕谜链的最后一环，有没有人能拿出来，我不知道；倘若有人能，雷蒙德，那人就是你。你若知道这秘密，说不说，就随你了。
+
+===Original===
+
+I am writing this letter to you immediately on my getting back to town. I have been in the country for the last few days; perhaps you may be able to guess in what part. While the horror and wonder of London was at its height﻿—for “Mrs. Beaumont,” as I have told you, was well known in society﻿—I wrote to my friend Dr. Phillips, giving some brief outline, or rather hint, of what had happened, and asking him to tell me the name of the village where the events he had related to me occurred. He gave me the name, as he said with the less hesitation, because Rachel’s father and mother were dead, and the rest of the family had gone to a relative in the State of Washington six months before. The parents, he said, had undoubtedly died of grief and horror caused by the terrible death of their daughter, and by what had gone before that death. On the evening of the day on which I received Phillips’s letter I was at Caermaen, and standing beneath the mouldering Roman walls, white with the winters of seventeen hundred years, I looked over the meadow where once had stood the older temple of the “God of the Deeps,” and saw a house gleaming in the sunlight. It was the house where Helen had lived. I stayed at Caermaen for several days. The people of the place, I found, knew little and had guessed less. Those whom I spoke to on the matter seemed surprised that an antiquarian (as I professed myself to be) should trouble about a village tragedy, of which they gave a very commonplace version, and, as you may imagine, I told nothing of what I knew. Most of my time was spent in the great wood that rises just above the village and climbs the hillside, and goes down to the river in the valley; such another long lovely valley, Raymond, as that on which we looked one summer night, walking to and fro before your house. For many an hour I strayed through the maze of the forest, turning now to right and now to left, pacing slowly down long alleys of undergrowth, shadowy and chill, even under the midday sun, and halting beneath great oaks; lying on the short turf of a clearing where the faint sweet scent of wild roses came to me on the wind and mixed with the heavy perfume of the elder, whose mingled odour is like the odour of the room of the dead, a vapour of incense and corruption.
+
+===Chinese===
+
+一回到城里我就给你写这封信。前几天我在乡下；或许你猜得到是在哪一带。当伦敦的恐怖与惊愕正闹到顶点的时候——因为“博蒙特太太”，我对你说过，在交际场上很有名——我给朋友菲利普斯医生去了信，把发生过的事简单勾勒了个轮廓，不如说给了个暗示，请他告诉我那村子——他对我讲过的那些事就发生在那里——的名字。他说出了名字，还说这回少了些顾忌，因为雷切尔的父母都已去世，家里其余的人半年前也去了华盛顿州投亲。他说，做父母的，无疑是死于女儿惨死和惨死之前的种种带给他们的悲恸与惊骇。收到菲利普斯的信的当天傍晚，我已到了凯尔曼，立在风蚀的罗马残墙下——被一千七百个冬天刷白的墙——我望着那片草场，“深渊之神”的古神殿曾立在那儿，望见一所房子在阳光里发亮。那是海伦住过的房子。我在凯尔曼盘桓了好几天。我发现当地人知之甚少，猜得更少。同我谈起这事的人似乎很奇怪，一个古物学家（我自命的行当）怎么会在意一桩村中的惨剧；他们讲出的版本平淡极了；你可想见，我知道的一个字也没露。我的时间大半泡在那片大树林里——它就立在村子上方，爬上山坡，又下到谷底的河边；又一条绵长可爱的山谷，雷蒙德，同那年夏天夜里、我们在你宅前来回踱步时望着的那条一样。多少个钟头，我在林的迷宫里游荡，忽而向右忽而向左，顺着一条条下层林丛的长巷缓步而行——即使正午的太阳底下，那里也幽暗森凉——在大橡树底下停步；躺在一片林中空地的短草上，野玫瑰淡淡的甜香乘风而来，同接骨木沉重的芬芳混在一处——那混合的气味像死人的房间，一炉熏香掺着腐坏。
+
+===Original===
+
+I stood at the edges of the wood, gazing at all the pomp and procession of the foxgloves towering amidst the bracken and shining red in the broad sunshine, and beyond them into deep thickets of close undergrowth where springs boil up from the rock and nourish the water-weeds, dank and evil. But in all my wanderings I avoided one part of the wood; it was not till yesterday that I climbed to the summit of the hill, and stood upon the ancient Roman road that threads the highest ridge of the wood. Here they had walked, Helen and Rachel, along this quiet causeway, upon the pavement of green turf, shut in on either side by high banks of red earth, and tall hedges of shining beech, and here I followed in their steps, looking out, now and again, through partings in the boughs, and seeing on one side the sweep of the wood stretching far to right and left, and sinking into the broad level, and beyond, the yellow sea, and the land over the sea. On the other side was the valley and the river and hill following hill as wave on wave, and wood and meadow, and cornfield, and white houses gleaming, and a great wall of mountain, and far blue peaks in the north. And so at last I came to the place. The track went up a gentle slope, and widened out into an open space with a wall of thick undergrowth around it, and then, narrowing again, passed on into the distance and the faint blue mist of summer heat. And into this pleasant summer glade Rachel passed a girl, and left it, who shall say what? I did not stay long there.
+
+In a small town near Caermaen there is a museum, containing for the most part Roman remains which have been found in the neighbourhood at various times. On the day after my arrival at Caermaen I walked over to the town in question, and took the opportunity of inspecting this museum. After I had seen most of the sculptured stones, the coffins, rings, coins, and fragments of tessellated pavement which the place contains, I was shown a small square pillar of white stone, which had been recently discovered in the wood of which I have been speaking, and, as I found on inquiry, in that open space where the Roman road broadens out. On one side of the pillar was an inscription, of which I took a note. Some of the letters have been defaced, but I do not think there can be any doubt as to those which I supply. The inscription is as follows:
+
+DEVOMNODENT*i*
+
+===Chinese===
+
+我立在林的边上，望毛地黄全部的排场与行列，高耸在蕨丛之上，在阔大的阳光里闪着红光；再望过去，是密灌丛的深处，泉水从岩石里沸涌，滋养着阴湿邪恶的水草。可我游荡时始终避着林中一处；直到昨天，我才登上山顶，踏上那条穿过林间最高山脊的古罗马路。她们走过的地方——海伦和雷切尔——就在这条安静的堤道上：绿草皮的路面，两侧高高的红土坎和发亮的山毛榉高篱围拢；我在她们的足迹里跟着走，时时从枝叶的缺口望出去：一侧，林海铺展，左右伸得很远，沉入宽阔的平地，平地之外，黄色的海，和海外的陆地。另一侧，山谷、河流，山跟着山如浪推浪，树林草场，麦田，发白的房舍，一面山的大墙，北方远远的蓝色峰顶。就这样我终于到了那个地方。小径上一道缓坡，展开成一片空场，四围是浓密的灌丛墙；再收窄，又伸向远处夏天暑气的淡蓝薄雾。走进这片明媚的夏日林间空地时，雷切尔还是个姑娘；走出这片空地时——她成了什么，谁说得？我在那里没有久留。
+
+凯尔曼附近的小镇上有一座博物馆，藏品大半是历年左近出土的罗马遗物。到凯尔曼的次日，我走到那镇上，趁机参观了这座博物馆。看罢馆里大部分石刻、棺椁、指环、钱币和镶嵌地面的残片，人家指给我看一方小小的白石柱，新近在那片我讲过的树林里出土的；一问，正是在罗马路拓宽成空场的那块地方。柱子一面刻着铭文，我抄录了下来。有几个字母已经漫漶；但我补的字，我想无可怀疑。铭文如下：
+
+DEVOMNODENT*i*
+
+===Original===
+
+FLA*v*IVSSENILISPOSSV*it*
+
+PROPTERNVP*tias*
+
+*qua*SVIDITSVBVMB*ra*
+
+“To the great god Nodens (the god of the Great Deep or Abyss) Flavius Senilis has erected this pillar on account of the marriage which he saw beneath the shade.”
+
+The custodian of the museum informed me that local antiquaries were much puzzled, not by the inscription, or by any difficulty in translating it, but as to the circumstance or rite to which allusion is made.
+
+---
+
+… And now, my dear Clarke, as to what you tell me about Helen Vaughan, whom you say you saw die under circumstances of the utmost and almost incredible horror. I was interested in your account, but a good deal, nay all, of what you told me I knew already. I can understand the strange likeness you remarked both in the portrait and in the actual face; you have seen Helen’s mother. You remember that still summer night so many years ago, when I talked to you of the world beyond the shadows, and of the god Pan. You remember Mary. She was the mother of Helen Vaughan, who was born nine months after that night.
+
+===Chinese===
+
+FLA*v*IVSSENILISPOSSV*it*
+
+PROPTERNVP*tias*
+
+*qua*SVIDITSVBV*mbra*
+
+“致伟大的神诺登斯（大渊或深渊之神）：弗拉维乌斯·塞尼利斯因他在树荫下目睹的婚配，立此石柱。”
+
+博物馆的管理人对我说，当地的古物学家大惑不解：不在铭文，也不在任何翻译上的疑难，而在它所暗指的那个事件或仪轨。
+
+---
+
+……好了，亲爱的克拉克，再说说你对我讲的海伦·沃恩——你说你亲眼看着她死在那几乎不可思议的极度恐怖之中。你讲的我很留心听；可其中很大一部分——不，全部——我早已知道。你在画像上、又在那张实际的脸上注意到的相像，我能解释：你见过海伦的母亲。你还记得那么多年以前那个安静的夏夜，我对你讲阴影之外的世界，讲潘神。你还记得玛丽。她就是海伦·沃恩的母亲；海伦，就生在那个夜晚之后的第九个月。
+
+===Original===
+
+Mary never recovered her reason. She lay, as you saw her, all the while upon her bed, and a few days after the child was born she died. I fancy that just at the last she knew me; I was standing by the bed, and the old look came into her eyes for a second, and then she shuddered and groaned and died. It was an ill work I did that night when you were present; I broke open the door of the house of life, without knowing or caring what might pass forth or enter in. I recollect your telling me at the time, sharply enough, and rightly enough too, in one sense, that I had ruined the reason of a human being by a foolish experiment, based on an absurd theory. You did well to blame me, but my theory was not all absurdity. What I said Mary would see, she saw, but I forgot that no human eyes could look on such a vision with impunity. And I forgot, as I have just said, that when the house of life is thus thrown open, there may enter in that for which we have no name, and human flesh may become the veil of a horror one dare not express. I played with energies which I did not understand, and you have seen the ending of it. Helen Vaughan did well to bind the cord about her neck and die, though the death was horrible. The blackened face, the hideous form upon the bed, changing and melting before your eyes from woman to man, from man to beast, and from beast to worse than beast, all the strange horror that you witnessed, surprises me but little. What you say the doctor whom you sent for saw and shuddered at I noticed long ago; I knew what I had done the moment the child was born, and when it was scarcely five years old I surprised it, not once or twice but several times with a playmate, you may guess of what kind. It was for me a constant, an incarnate horror, and after a few years I felt I could bear it no longer, and I sent Helen Vaughan away. You know now what frightened the boy in the wood. The rest of the strange story, and all else that you tell me, as discovered by your friend, I have contrived to learn from time to time, almost to the last chapter. And now Helen is with her companions.﻿ ﻿…
+
+===Chinese===
+
+玛丽再没有恢复神智。她一直照你见过的那样躺在床上；孩子生下没几天，她就死了。我想，临了那一刻她认出了我；我立在床边，旧日的那副眼色在她眼里回来了一瞬；随后她一颤，呻吟一声，死了。那晚你在场时我干下的，是一桩恶业；我劈开了生命之屋的门，全不知道、也不管有什么会从里面出来，或从外面进去。我记得你当时就相当尖刻地对我说过——在一种意义上，也说得很对——说我凭一个荒唐的理论、做一场愚蠢的实验，毁掉了一个人的理性。你责备我责备得对；可我的理论并不全是荒唐。我说玛丽会看见什么，她看见了；只是我忘了，人的眼睛看那样的景象，不能不受惩罚。我也忘了，方才说了：生命之屋这样敞开之后，进来的可能是我们叫不出名字的东西；人的皮肉，可能成了一重人不敢明言的恐怖的帷幕。我玩了我不懂的能量；你看到了它的下场。海伦·沃恩把绳子套上脖颈去死，做得对，虽然那死法可怕。发黑的脸，床上那可怕的一具，在你眼前变化、消融，从女人到男人，从男人到兽，从兽到比兽更坏；你目击的一切离奇的恐怖，都不怎么叫我惊奇。你说你请来的医生所见而战栗的，我早就注意到了；孩子一落地，我就知道我干下了什么；她还不满五岁，我就撞见过她同她的玩伴——玩伴是什么路数，你可以猜——不止一两回，而是好几回。她于我是一个恒久的、肉身化的恐怖；过了几年，我觉得再也受不住了，便把海伦·沃恩送走了。如今你知道吓坏林中那孩子的是什么了。这奇怪故事的其余部分，连同你朋友查出的一切，我陆陆续续也设法打听齐了，几乎到末一章。如今，海伦同她的同伴们在一起了。……
+
+## The Inmost Light / 至内之光
+===Original===
+
+
+
+===Chinese===
+
+至内之光
+
+### I / I
+
+### I / 
+===Original===
+
+One evening in autumn, when the deformities of London were veiled in faint blue mist, and its vistas and far-reaching streets seemed splendid, Mr. Charles Salisbury was slowly pacing down Rupert Street, drawing nearer to his favourite restaurant by slow degrees. His eyes were downcast in study of the pavement, and thus it was that as he passed in at the narrow door a man who had come up from the lower end of the street jostled against him.
+
+“I beg your pardon﻿—wasn’t looking where I was going. Why, it’s Dyson!”
+
+“Yes, quite so. How are you, Salisbury?”
+
+“Quite well. But where have you been, Dyson? I don’t think I can have seen you for the last five years?”
+
+“No; I dare say not. You remember I was getting rather hard up when you came to my place at Charlotte Street?”
+
+“Perfectly. I think I remember your telling me that you owed five weeks’ rent, and that you had parted with your watch for a comparatively small sum.”
+
+“My dear Salisbury, your memory is admirable. Yes, I was hard up. But the curious thing is that soon after you saw me I became harder up. My financial state was described by a friend as ‘stone broke.’ I don’t approve of slang, mind you, but such was my condition. But suppose we go in; there might be other people who would like to dine﻿—it’s a human weakness, Salisbury.”
+
+“Certainly; come along. I was wondering as I walked down whether the corner table were taken. It has a velvet back, you know.”
+
+“I know the spot; it’s vacant. Yes, as I was saying, I became even harder up.”
+
+“What did you do then?” asked Salisbury, disposing of his hat, and settling down in the corner of the seat, with a glance of fond anticipation at the menu.
+
+“What did I do? Why, I sat down and reflected. I had a good classical education, and a positive distaste for business of any kind: that was the capital with which I faced the world. Do you know, I have heard people describe olives as nasty! What lamentable Philistinism! I have often thought, Salisbury, that I could write genuine poetry under the influence of olives and red wine. Let us have Chianti; it may not be very good, but the flasks are simply charming.”
+
+“It is pretty good here. We may as well have a big flask.”
+
+“Very good. I reflected, then, on my want of prospects, and I determined to embark in literature.”
+
+“Really; that was strange. You seem in pretty comfortable circumstances, though.”
+
+===Chinese===
+
+一个秋天的傍晚，伦敦的残缺破败笼罩在一层淡蓝的薄雾里，它的远景和长街望上去竟显得壮丽；查尔斯·索尔兹伯里先生正沿鲁珀特街缓步而下，一点一点挨近他心爱的餐馆。他眼睛朝下，研究着人行道，于是当他从那扇窄门进去时，一个从街那头走上来的男人同他撞了个满怀。
+
+“对不住——没看道儿。咦，是戴森！”
+
+“是，正是。你好啊，索尔兹伯里？”
+
+“挺好。可你这些年上哪儿去了，戴森？怕有五年没见着你了吧？”
+
+“是；多半是。记得吧，你上夏洛特街我那儿的时候，我已经相当拮据了？”
+
+“记得清楚。我记得你说过，欠了五个星期房租，手表也当了，只当回一点小钱。”
+
+“亲爱的索尔兹伯里，你的记性可敬。是，我拮据。可怪的是，你见我之后不久，我更拮据了。我的财政状况，一位朋友形容作‘彻底的破产’。你听着，我不赞成俚语；可我当时的处境就是如此。不过咱们进去吧；想用晚饭的怕不只咱们——这是人的弱点，索尔兹伯里。”
+
+“当然；走吧。我一路上正纳闷，角上那张桌子占着没有。那桌子有丝绒靠背，你知道。”
+
+“我知道那位置；空着。是，我方才说，我更拮据了。”
+
+“那你怎么办？”索尔兹伯里问，一面安置帽子，一面在座位的角落里坐定，满怀期待地瞟了一眼菜单。
+
+“我怎么办？喏，我坐下来想。我受过良好的古典教育，对一切营生又抱着实实在在的厌恶：这就是我闯世界的本钱。你知道吗，我听人把橄榄说成难吃的东西！何等可悲的非利士气！我常想，索尔兹伯里，在橄榄和红酒的作用下，我能写出真正的诗。来基安蒂吧；酒也许不怎么样，酒瓶可是实在迷人。”
+
+“这儿的不坏。来一大瓶吧。”
+
+“很好。于是我盘算我前景的匮乏，打定主意投身文学。”
+
+“真的？那可怪了。你如今处境倒相当舒坦。”
+
+===Original===
+
+“Though! What a satire upon a noble profession. I am afraid, Salisbury, you haven’t a proper idea of the dignity of an artist. You see me sitting at my desk﻿—or at least you can see me if you care to call﻿—with pen and ink, and simple nothingness before me, and if you come again in a few hours you will (in all probability) find a creation!”
+
+“Yes, quite so. I had an idea that literature was not remunerative.”
+
+“You are mistaken; its rewards are great. I may mention, by the way, that shortly after you saw me I succeeded to a small income. An uncle died, and proved unexpectedly generous.”
+
+“Ah, I see. That must have been convenient.”
+
+“It was pleasant﻿—undeniably pleasant. I have always considered it in the light of an endowment of my researches. I told you I was a man of letters; it would, perhaps, be more correct to describe myself as a man of science.”
+
+“Dear me, Dyson, you have really changed very much in the last few years. I had a notion, don’t you know, that you were a sort of idler about town, the kind of man one might meet on the north side of Piccadilly every day from May to July.”
+
+“Exactly. I was even then forming myself, though all unconsciously. You know my poor father could not afford to send me to the University. I used to grumble in my ignorance at not having completed my education. That was the folly of youth, Salisbury; my University was Piccadilly. There I began to study the great science which still occupies me.”
+
+“What science do you mean?”
+
+“The science of the great city; the physiology of London; literally and metaphysically the greatest subject that the mind of man can conceive. What an admirable *salmi* this is; undoubtedly the final end of the pheasant. Yet I feel sometimes positively overwhelmed with the thought of the vastness and complexity of London. Paris a man may get to understand thoroughly with a reasonable amount of study; but London is always a mystery. In Paris you may say: ‘Here live the actresses, here the Bohemians, and the *Ratés*’; but it is different in London. You may point out a street, correctly enough, as the abode of washerwomen; but, in that second floor, a man may be studying Chaldee roots, and in the garret over the way a forgotten artist is dying by inches.”
+
+===Chinese===
+
+“倒！对一门高贵行业多大的讽刺。我看，索尔兹伯里，你对艺术家的尊严没有正确的观念。你瞧我坐在书桌前——你肯来串门就瞧得见——纸墨俱备，面前一片纯粹的虚无；过几个钟头你再来，你（十之八九）会见到一件创作！”
+
+“是，正是。我原以为文学不挣钱。”
+
+“你错了；它的报偿丰厚。顺便说一句，你见我不久之后，我承继了一小笔进项。一位叔父死了，死得出手阔绰，出人意料。”
+
+“啊，明白了。那可真是来得方便。”
+
+“是愉快——无可否认地愉快。我一向把它看作对我研究的一份资助。我说过我是文人；也许更准确地说，我是个科学中人。”
+
+“哎呀，戴森，这几年你可真是大变了。我原先的印象，你知道，你是城里一个闲人，从五月到七月，天天能在皮卡迪利北边撞见的那种人。”
+
+“正是。那时我就在塑造自己了，尽管全然不自觉。你知道，我可怜的父亲供不起我上大学。我从前无知，还抱怨学业没完成。那是年轻的愚蠢，索尔兹伯里；我的大学就是皮卡迪利。在那里，我开始研习至今占据着我的那门大科学。”
+
+“什么科学？”
+
+“大城的科学；伦敦的生理学；无论就字面还是就玄义，都是人的心智所能构想的最伟大的题目。这炖野味真是妙极；无疑是雉鸡的终极归宿。不过有时，一想到伦敦的浩大与繁复，我简直被压倒。巴黎，人下一番相当的功夫还能彻底弄懂；伦敦却永远是个谜。在巴黎你可以说：‘这里住女演员，这里住波希米亚人，还有落魄文人’；伦敦就不一样。你可以指认一条街，说它是洗衣妇的聚居地，分毫不差；可那二楼上，也许有个男人正在钻研迦勒底语的词根；对面阁楼里，一个被遗忘的画家正在一寸一寸地死去。”
+
+===Original===
+
+“I see you are Dyson, unchanged and unchangeable,” said Salisbury, slowly sipping his Chianti. “I think you are misled by a too fervid imagination; the mystery of London exists only in your fancy. It seems to me a dull place enough. We seldom hear of a really artistic crime in London, whereas I believe Paris abounds in that sort of thing.”
+
+“Give me some more wine. Thanks. You are mistaken, my dear fellow, you are really mistaken. London has nothing to be ashamed of in the way of crime. Where we fail is for want of Homers, not Agamemnons. *Carent quia vate sacro*, you know.”
+
+“I recall the quotation. But I don’t think I quite follow you.”
+
+“Well, in plain language, we have no good writers in London who make a speciality of that kind of thing. Our common reporter is a dull dog; every story that he has to tell is spoilt in the telling. His idea of horror and of what excites horror is so lamentably deficient. Nothing will content the fellow but blood, vulgar red blood, and when he can get it he lays it on thick, and considers that he has produced a telling article. It’s a poor notion. And, by some curious fatality, it is the most commonplace and brutal murders which always attract the most attention and get written up the most. For instance, I dare say that you never heard of the Harlesden case?”
+
+“No; no, I don’t remember anything about it.”
+
+“Of course not. And yet the story is a curious one. I will tell it you over our coffee. Harlesden, you know, or I expect you don’t know, is quite on the out-quarters of London; something curiously different from your fine old crusted suburb like Norwood or Hampstead, different as each of these is from the other. Hampstead, I mean, is where you look for the head of your great China house with his three acres of land and pine-houses, though of late there is the artistic substratum; while Norwood is the home of the prosperous middle-class family who took the house ‘because it was near the Palace,’ and sickened of the Palace six months afterwards; but Harlesden is a place of no character. It’s too new to have any character as yet. There are the rows of red houses and the rows of white houses and the bright green Venetians, and the blistering doorways, and the little backyards they call gardens, and a few feeble shops, and then, just as you think you’re going to grasp the physiognomy of the settlement, it all melts away.”
+
+===Chinese===
+
+“我看你还是那个戴森，江山易改，”索尔兹伯里说，慢慢啜着基安蒂。“我看你是叫过热的想象带偏了；伦敦的神秘只存在于你的幻想里。依我看，这地方乏味得很。伦敦难得听说一起真正有艺术味的罪案；巴黎倒是遍地都是那一类。”
+
+“再给我倒点酒。谢谢。你错了，亲爱的伙计，你实在错了。论罪案，伦敦没什么可羞愧的。我们缺的是荷马，不是阿伽门农。Carent quia vate sacro（缺的是神圣的诗人），你知道。”
+
+“这句引文我记得。只是我不大跟得上你。”
+
+“嗯，说白了：在伦敦，没有专攻那一类的作家。我们寻常的记者是条乏味的狗；他讲的每个故事都讲糟蹋了。他对恐怖、对什么激起恐怖的概念，贫乏得可怜。这家伙什么瞧不上，单恋血红——俗气的、红的血；弄到手就往厚里涂，自以为写出了有力量的文章。可怜的念头。而且出于某种古怪的命运，最平淡最野蛮的凶案偏偏最招眼，被写得最热闹。比如说，哈勒斯登那桩案子，你八成没听说过？”
+
+“没有；不记得。”
+
+“当然不。可那故事怪得很。喝咖啡的时候讲给你听。哈勒斯登，你知道——多半你不知道——在伦敦顶边远的地方；同诺伍德、汉普斯特德那种体面的老牌郊区全然两样——虽说这两处彼此也不一样。汉普斯特德，我是说，是你去寻你们大华洋行的老板的地方，三英亩地，暖房成排；虽说近来添了些艺术家底色；诺伍德则是兴旺中产人家的家——当初‘因为离水晶宫近’赁了宅子，半年后就腻了水晶宫；哈勒斯登却是个没有性格的地方。它太新，新得还没有性格。一排排红房子、一排排白房子，鲜绿的软百叶窗，起泡的门框，他们管叫花园的小后院，几家软塌塌的铺子；你正以为抓住了这聚落的相貌，它忽然整个化了。”
+
+===Original===
+
+“How the dickens is that? the houses don’t tumble down before one’s eyes, I suppose!”
+
+===Chinese===
+
+“这是怎么闹的？总不是房子当着人的眼塌了吧！”
+
+===Original===
+
+“Well, no, not exactly that. But Harlesden as an entity disappears. Your street turns into a quiet lane, and your staring houses into elm trees, and the back-gardens into green meadows. You pass instantly from town to country; there is no transition as in a small country town, no soft gradations of wider lawns and orchards, with houses gradually becoming less dense, but a dead stop. I believe the people who live there mostly go into the City. I have seen once or twice a laden bus bound thitherwards. But however that may be, I can’t conceive a greater loneliness in a desert at midnight than there is there at midday. It is like a city of the dead; the streets are glaring and desolate, and as you pass it suddenly strikes you that this too is part of London. Well, a year or two ago there was a doctor living there; he had set up his brass plate and his red lamp at the very end of one of those shining streets, and from the back of the house, the fields stretched away to the north. I don’t know what his reason was in settling down in such an out-of-the-way place, perhaps Dr. Black, as we will call him, was a farseeing man and looked ahead. His relations, so it appeared afterwards, had lost sight of him for many years and didn’t even know he was a doctor, much less where he lived. However, there he was settled in Harlesden, with some fragments of a practice, and an uncommonly pretty wife. People used to see them walking out together in the summer evenings soon after they came to Harlesden, and, so far as could be observed, they seemed a very affectionate couple. These walks went on through the autumn, and then ceased; but, of course, as the days grew dark and the weather cold, the lanes near Harlesden might be expected to lose many of their attractions. All through the winter nobody saw anything of Mrs. Black; the doctor used to reply to his patients’ inquiries that she was a ‘little out of sorts, would be better, no doubt, in the spring.’ But the spring came, and the summer, and no Mrs. Black appeared, and at last people began to rumour and talk amongst themselves, and all sorts of queer things were said at ‘high teas,’ which you may possibly have heard are the only form of entertainment known in such suburbs. Dr. Black began to surprise some very odd looks cast in his direction, and the practice, such as it was, fell off before his eyes.
+
+===Chinese===
+
+“呃，不是，倒不全是。是哈勒斯登作为一个实体消失了。你的街变成一条安静的巷子，你那些瞪眼的房子变成榆树，后花园变成绿草场。你一下子从城里到了乡下；没有小镇那种过渡，没有草坪渐宽、果园渐多、房舍渐稀的柔和层次，而是一刀齐的死断。我看住在那儿的人多半进城上工。满载的公共汽车往那边去的，我见过一两回。可不管怎样，正午时分那里的孤独感，我想象不出午夜的荒漠还能更甚。它像一座死城；街道白晃晃、荒凄凄；你走过时猛然想到：这也是伦敦的一部分。嗯，一两年前，那儿住着一位医生；他把铜牌和红灯挂在那类亮堂街道的顶头上，宅子背后，田野一直铺到北边。他为什么蹲到这么个偏远地方，我不知道；也许——咱们就叫他布莱克医生吧——是个有远见的人，往前看着呢。他的亲人们，后来才知道，多年断了音讯，连他行医都不知道，更别说住处了。反正，他在哈勒斯登落了脚，有零零星星一点诊务，还有一位出奇漂亮的太太。他们刚到哈勒斯登那阵，人们夏天傍晚常见他们一同散步；就观察所及，像是很恩爱的一对。散步延续到深秋，然后停了；当然，天短了，天冷了，哈勒斯登左近的巷子照例要失掉许多迷人处。整个冬天没人见过布莱克太太；医生对病人的探问照例答：她‘有点不适，到春天想必会好’。可春天来了，夏天也来了，布莱克太太没有露面；末了人们开始私下传话，‘高档茶会’上什么怪话都有——你或许听说过，那是这类郊区唯一知名的待客形式。布莱克医生开始吃进一些朝他甩过来的很怪的眼色；那点诊务，本来就有限，当着他的眼衰了下去。
+
+===Original===
+
+In short, when the neighbours whispered about the matter, they whispered that Mrs. Black was dead, and that the doctor had made away with her. But this wasn’t the case; Mrs. Black was seen alive in June. It was a Sunday afternoon, one of those few exquisite days that an English climate offers, and half London had strayed out into the fields, north, south, east, and west to smell the scent of the white May, and to see if the wild roses were yet in blossom in the hedges. I had gone out myself early in the morning, and had had a long ramble, and somehow or other as I was steering homeward I found myself in this very Harlesden we have been talking about. To be exact, I had a glass of beer in the General Gordon, the most flourishing house in the neighbourhood, and as I was wandering rather aimlessly about, I saw an uncommonly tempting gap in a hedgerow, and resolved to explore the meadow beyond. Soft grass is very grateful to the feet after the infernal grit strewn on suburban sidewalks, and after walking about for some time I thought I should like to sit down on a bank and have a smoke. While I was getting out my pouch, I looked up in the direction of the houses, and as I looked I felt my breath caught back, and my teeth began to chatter, and the stick I had in one hand snapped in two with the grip I gave it. It was as if I had had an electric current down my spine, and yet for some moment of time which seemed long, but which must have been very short, I caught myself wondering what on earth was the matter. Then I knew what had made my very heart shudder and my bones grind together in an agony. As I glanced up I had looked straight towards the last house in the row before me, and in an upper window of that house I had seen for some short fraction of a second a face. It was the face of a woman, and yet it was not human. You and I, Salisbury, have heard in our time, as we sat in our seats in church in sober English fashion, of a lust that cannot be satiated and of a fire that is unquenchable, but few of us have any notion what these words mean. I hope you never may, for as I saw that face at the window, with the blue sky above me and the warm air playing in gusts about me, I knew I had looked into another world﻿—looked through the window of a commonplace, brand-new house, and seen hell open before me.
+
+===Chinese===
+
+一句话，邻居们咬耳朵的时候，咬的是：布莱克太太死了，是医生把她料理掉的。可事实并非如此；六月里，布莱克太太被人见着活着。那是一个星期天下午，英国气候一年里难得赏赐的几个好日子之一；半个伦敦都散到四乡去了，闻白山植的花香，看篱边的野玫瑰开了没有。我一早也出了门，游荡了长长一天；回家路上不知怎么七拐八拐，正拐到我们说的这个哈勒斯登。说精确点，我在戈登将军酒馆——左近最兴旺的一家——喝了一杯啤酒，正漫无目的地转悠，望见树篱上一个怪诱人的缺口，便打算去那边的草场探一探。踩过郊区人行道上那种可恶的沙砾之后，软草于脚实在是恩物；走了一阵我想在土坡上坐下抽斗烟。掏烟袋的当儿，我朝房子的方向抬头一望；一望之下，气息猛地抽回，牙齿磕磕作响，手里的手杖叫我一攥，喀嚓断成两截。像一道电流顺着我脊梁滚下去；有一段工夫——觉得长，其实必是极短——我竟自纳闷到底出了什么事。随后我知道了那叫我心底发抖、骨头痛苦地磨响的缘故。我抬眼时，视线正对着我面前那排房子的最后一所；那所房子的楼上窗口，我看见了——极短的一瞬——一张脸。那是一个女人的脸，却又不是人的脸。你我，索尔兹伯里，坐在教堂座位上、以英国人的端正样子，都听过讲什么填不满的淫欲、浇不灭的火；可我们中间极少有人知道这些字是什么意思。但愿你永远不必知道；因为当我望见窗口那张脸——头顶蓝天，暖气一阵阵拂着我——我知道我望进了另一个世界：隔着一所平平常常、崭新崭新的房子的窗，看见了在我面前张开的的地狱。
+
+===Original===
+
+When the first shock was over, I thought once or twice that I should have fainted; my face streamed with a cold sweat, and my breath came and went in sobs, as if I had been half drowned. I managed to get up at last, and walked round to the street, and there I saw the name ‘Dr. Black’ on the post by the front gate. As fate or my luck would have it, the door opened and a man came down the steps as I passed by. I had no doubt it was the doctor himself. He was of a type rather common in London; long and thin, with a pasty face and a dull black moustache. He gave me a look as we passed each other on the pavement, and though it was merely the casual glance which one foot-passenger bestows on another, I felt convinced in my mind that here was an ugly customer to deal with. As you may imagine, I went my way a good deal puzzled and horrified too by what I had seen; for I had paid another visit to the General Gordon, and had got together a good deal of the common gossip of the place about the Blacks. I didn’t mention the fact that I had seen a woman’s face in the window; but I heard that Mrs. Black had been much admired for her beautiful golden hair, and round what had struck me with such a nameless terror, there was a mist of flowing yellow hair, as it were an aureole of glory round the visage of a satyr. The whole thing bothered me in an indescribable manner; and when I got home I tried my best to think of the impression I had received as an illusion, but it was no use. I knew very well I had seen what I have tried to describe to you, and I was morally certain that I had seen Mrs. Black. And then there was the gossip of the place, the suspicion of foul play, which I knew to be false, and my own conviction that there was some deadly mischief or other going on in that bright red house at the corner of Devon Road: how to construct a theory of a reasonable kind out of these two elements. In short, I found myself in a world of mystery; I puzzled my head over it and filled up my leisure moments by gathering together odd threads of speculation, but I never moved a step towards any real solution, and as the summer days went on the matter seemed to grow misty and indistinct, shadowing some vague terror, like a nightmare of last month.
+
+===Chinese===
+
+第一阵震骇过去后，我一两回想自己要晕倒；满脸淌着冷汗，呼吸一抽一抽，像呛了半死的水。末了我挣扎起来，绕到街上；前门柱上看见“布莱克医生”的名牌。也是命或运气，我走过时门开了，一个人走下台阶。我毫不怀疑那就是医生本人。他是伦敦常见的一型：又长又瘦，面团似的脸，一部死黑的胡子。我们在人行道上交错时他瞟了我一眼；虽说只是行人对行人的随意一瞥，我心里却信定了：这是个不好对付的主。你可以想见，我一路走去，又迷惑又惊骇；因为我又去了一趟戈登将军，把左近关于布莱克家的闲话搜罗了一堆。我没提我在窗口看见一张女人的脸；可我听说，布莱克太太那头金发素来为人称道；而围着我无以名状的恐怖那桩东西的，正是一蓬流泻的黄发，像山精脸上一圈荣耀的光轮。整件事说不清地缠磨我；回到家，我竭力把那印象想成错觉，没用。我知道我看见了我设法向你描述的东西；我千真万确知道那是布莱克太太。再加上那地方的闲话，那桩我知道是假的谋杀嫌疑，加上我自己的确信——德文路角上那栋鲜红房子里正进行着某种致命的祸祟：拿这两样东西，怎样搭出一套讲道理的理论？一句话，我发觉自己落在一片迷雾世界里；我为之绞脑汁，闲时就搜罗零碎的线索，可向真正的解决没挪动一步；夏日一天天过去，事情反而越来越模糊，投出一重模糊的恐怖，像上个月的噩梦。
+
+===Original===
+
+I suppose it would before long have faded into the background of my brain﻿—I should not have forgotten it, for such a thing could never be forgotten﻿—but one morning as I was looking over the paper my eye was caught by a heading over some two dozen lines of small type. The words I had seen were simply, ‘The Harlesden Case,’ and I knew what I was going to read. Mrs. Black was dead. Black had called in another medical man to certify as to cause of death, and something or other had aroused the strange doctor’s suspicions and there had been an inquest and postmortem. And the result? That, I will confess, did astonish me considerably; it was the triumph of the unexpected. The two doctors who made the autopsy were obliged to confess that they could not discover the faintest trace of any kind of foul play; their most exquisite tests and reagents failed to detect the presence of poison in the most infinitesimal quantity. Death, they found, had been caused by a somewhat obscure and scientifically interesting form of brain disease. The tissue of the brain and the molecules of the grey matter had undergone a most extraordinary series of changes; and the younger of the two doctors, who has some reputation, I believe, as a specialist in brain trouble, made some remarks in giving his evidence which struck me deeply at the time, though I did not then grasp their full significance. He said: ‘At the commencement of the examination I was astonished to find appearances of a character entirely new to me, notwithstanding my somewhat large experience. I need not specify these appearances at present, it will be sufficient for me to state that as I proceeded in my task I could scarcely believe that the brain before me was that of a human being at all.’ There was some surprise at this statement, as you may imagine, and the coroner asked the doctor if he meant to say that the brain resembled that of an animal. ‘No,’ he replied, ‘I should not put it in that way. Some of the appearances I noticed seemed to point in that direction, but others, and these were the more surprising, indicated a nervous organization of a wholly different character from that either of man or the lower animals.’ It was a curious thing to say, but of course the jury brought in a verdict of death from natural causes, and, so far as the public was concerned, the case came to an end.
+
+===Chinese===
+
+我想它不久就会退进我脑子的背景里——我不会忘掉它，这种事永远忘不掉——可一天早晨翻报，我的眼被一行标题抓住，底下两来行小字。标题就三个词：“哈勒斯登案”；我知道我要读到什么了。布莱克太太死了。布莱克请了另一位医生签署死亡证明；不知什么引起了那位陌生医生的疑心，开了验尸庭，做了解剖。结果呢？那，我承认，当真叫我吃了一惊；是意外的胜利。主持解剖的两位医生只得承认：任何谋害的痕迹，最淡的一丝也寻不见；他们最精微的试验和试剂，连最微量的毒也测不出。死亡，他们发现，由一种相当冷僻、在科学上颇有趣的脑病所致。脑组织和灰质的分子经历了一连串非同寻常的变化；两人中年轻的那位——我相信在脑病上小有专家之名——作证时说的几句话，当时深深击中我，虽然我那时还没懂得它们的全部分量。他说：‘检查之初我惊讶地发现一些我从未见过的表现，尽管我的经验不算小。这些表现眼下我不必细说；只消说：随着检查的推进，我几乎不能相信，面前这个脑子当真是一个人的。’这话自然引起一阵惊动；验尸官问他，是不是说这脑子像野兽的脑子。‘不，’他答，‘我不这样说。我注意到的一些表现似乎指向那个方向；可另一些——而且是更惊人的那些——指向一种神经组织，其性质与人的、也与低等动物的，全然不同。’这话古怪；可陪审团照例裁了自然死亡；就公众而论，案子到此为了。
+
+===Original===
+
+But after I had read what the doctor said I made up my mind that I should like to know a good deal more, and I set to work on what seemed likely to prove an interesting investigation. I had really a good deal of trouble, but I was successful in a measure. Though why﻿—my dear fellow, I had no notion at the time. Are you aware that we have been here nearly four hours? The waiters are staring at us. Let’s have the bill and be gone.”
+
+The two men went out in silence, and stood a moment in the cool air, watching the hurrying traffic of Coventry Street pass before them to the accompaniment of the ringing bells of hansoms and the cries of the newsboys; the deep far murmur of London surging up ever and again from beneath these louder noises.
+
+“It is a strange case, isn’t it?” said Dyson at length. “What do you think of it?”
+
+“My dear fellow, I haven’t heard the end, so I will reserve my opinion. When will you give me the sequel?”
+
+“Come to my rooms some evening; say next Thursday. Here’s the address. Good night; I want to get down to the Strand.” Dyson hailed a passing hansom, and Salisbury turned northward to walk home to his lodgings.
+
+===Chinese===
+
+“可读完医生的话，我打定主意要多知道一点，便动手做一番看来会有趣的调查。着实费了些力气，倒也有几分成功。至于为什么——亲爱的伙计，我当时毫不知情。你可知道，咱们在这儿坐了快四个钟头了？侍者都瞪咱们了。结账走吧。”
+
+两人默默出门，在凉气里站了片刻，看考文垂街匆促的车流从面前过去，夹着双轮马车的铃声和报童的叫卖；伦敦深沉辽远的低响，一阵阵从这些更响的噪声底下涌上来。
+
+“案子怪，是不是？”戴森终于说。“你怎么看？”
+
+“亲爱的伙计，我还没听到结尾呢，意见留着。什么时候给我下文？”
+
+“哪天晚上来我寓所；就下星期四吧。这是地址。晚安；我要下河滨去。”戴森招呼了一辆过路的双轮马车；索尔兹伯里转身往北，走回他的寓所。
+
+### II / II
+
+### II / 
+===Original===
+
+Mr. Salisbury, as may have been gathered from the few remarks which he had found it possible to introduce in the course of the evening, was a young gentleman of a peculiarly solid form of intellect, coy and retiring before the mysterious and the uncommon, with a constitutional dislike of paradox. During the restaurant dinner he had been forced to listen in almost absolute silence to a strange tissue of improbabilities strung together with the ingenuity of a born meddler in plots and mysteries, and it was with a feeling of weariness that he crossed Shaftesbury Avenue, and dived into the recesses of Soho, for his lodgings were in a modest neighbourhood to the north of Oxford Street. As he walked he speculated on the probable fate of Dyson, relying on literature, unbefriended by a thoughtful relative, and could not help concluding that so much subtlety united to a too vivid imagination would in all likelihood have been rewarded with a pair of sandwich-boards or a super’s banner. Absorbed in this train of thought, and admiring the perverse dexterity which could transmute the face of a sickly woman and a case of brain disease into the crude elements of romance, Salisbury strayed on through the dimly-lighted streets, not noticing the gusty wind which drove sharply round corners and whirled the stray rubbish of the pavement into the air in eddies, while black clouds gathered over the sickly yellow moon. Even a stray drop or two of rain blown into his face did not rouse him from his meditations, and it was only when with a sudden rush the storm tore down upon the street that he began to consider the expediency of finding some shelter. The rain, driven by the wind, pelted down with the violence of a thunderstorm, dashing up from the stones and hissing through the air, and soon a perfect torrent of water coursed along the kennels and accumulated in pools over the choked-up drains. The few stray passengers who had been loafing rather than walking about the street had scuttered away, like frightened rabbits, to some invisible places of refuge, and though Salisbury whistled loud and long for a hansom, no hansom appeared.
+
+===Chinese===
+
+索尔兹伯里先生，从他那晚插得进去的寥寥几句看，是个头脑特别敦实的年轻人：在神秘与非常之物跟前腼腆退缩，对悖论怀着天生的厌恶。餐馆的这顿饭，他被迫几乎一言不发地听了一大串未必可信的奇谈，由一个天生的情节与秘密的搅事鬼用巧劲串在一起；他带着倦意穿过沙夫茨伯里大道，钻进苏荷区的深处——他的寓所在牛津街北边一个朴素地段。他一路走，一路琢磨戴森的命运：靠文学吃饭，又没有体贴的亲戚搭救；他不由得断定，这么多的精明再加上一副太活的想象，多半只配得一副前后广告牌，或戏子里的一面大旗。他沉在这串念头里，一面叹服那股能把一张病妇的脸和一桩脑病点化成传奇原料的乖张手艺，一面在昏暗的街上信步走去，没留意一阵阵刮过街角、把人行道上的碎屑卷上半空的狂风，而病黄色的月亮上头，乌云正聚。一两滴雨吹到脸上也没把他从沉思里惊醒；直到那场风雨轰然扑下街来，他才开始考虑找个躲避处的便宜。风赶着雨，以雷雨的暴烈砸下来，从石板上溅起，在空气里嘶嘶作响；不多时，沟槽里已是急流，堵塞的下水口上积起一个个水潭。街上原本就不是走而是荡着的几个散人，早像受惊的兔子窜进了不见影子的避处；索尔兹伯里打了一声又长又响的呼哨叫车，一辆车也没有。
+
+===Original===
+
+He looked about him, as if to discover how far he might be from the haven of Oxford Street, but strolling carelessly along, he had turned out of his way, and found himself in an unknown region, and one to all appearance devoid even of a public-house where shelter could be bought for the modest sum of twopence. The street lamps were few and at long intervals, and burned behind grimy glasses with the sickly light of oil, and by this wavering glimmer Salisbury could make out the shadowy and vast old houses of which the street was composed. As he passed along, hurrying, and shrinking from the full sweep of the rain, he noticed the innumerable bell-handles, with names that seemed about to vanish of old age graven on brass plates beneath them, and here and there a richly carved penthouse overhung the door, blackening with the grime of fifty years. The storm seemed to grow more and more furious; he was wet through, and a new hat had become a ruin, and still Oxford Street seemed as far off as ever; it was with deep relief that the dripping man caught sight of a dark archway which seemed to promise shelter from the rain if not from the wind. Salisbury took up his position in the driest corner and looked about him; he was standing in a kind of passage contrived under part of a house, and behind him stretched a narrow footway leading between blank walls to regions unknown. He had stood there for some time, vainly endeavouring to rid himself of some of his superfluous moisture, and listening for the passing wheel of a hansom, when his attention was aroused by a loud noise coming from the direction of the passage behind, and growing louder as it drew nearer. In a couple of minutes he could make out the shrill, raucous voice of a woman, threatening and renouncing, and making the very stones echo with her accents, while now and then a man grumbled and expostulated. Though to all appearance devoid of romance, Salisbury had some relish for street rows, and was, indeed, somewhat of an amateur in the more amusing phases of drunkenness; he therefore composed himself to listen and observe with something of the air of a subscriber to grand opera. To his annoyance, however, the tempest seemed suddenly to be composed, and he could hear nothing but the impatient steps of the woman and the slow lurch of the man as they came towards him.
+
+===Chinese===
+
+他四下张望，想看看离牛津街这个避风港还有多远；可他一路闲荡，早拐出了正道，发觉自己到了一个陌生地段，而且看样子连一家可以花两便士买躲避的小酒馆都没有。街灯稀疏，隔老远一盏，隔着油腻的玻璃，燃着油灯病恹恹的光；借着这点摇曳的微明，索尔兹伯里辨出这条街两侧那些影影绰绰的高大老屋。他匆匆走过，缩着身子躲雨的迎头扫射，注意到数不清的门铃拉手，底下铜牌上刻着仿佛因年老而快消散的名字；这里那里，一楣雕饰富丽的雨罩探出在门上，蒙着五十年的垢腻。风雨越发狂暴；他浑身湿透，新帽子已成废墟，牛津街却像还同先前一样远；这位滴着水的人望见一道黑黑的拱廊，似乎许诺躲得开雨——风就管不了了——不由得深深松了口气。索尔兹伯里拣了最干的角落站定，四下打量：他立在一所房子底下掏出的一段过道里；身后一条窄窄的步道，夹在两堵光秃秃的墙之间，通向不知什么去处。他在那儿站了好一阵，徒劳地想把多余的水抖掉些，侧耳等着双轮马车的轮声；忽然，身后过道那头传来一阵大的响动，越近越响。两分钟后他听出一个女人又尖又哑的嗓门，威吓着、数落着，吐字震得石头嗡嗡回响；间或一个男人咕哝着辩解。索尔兹伯里虽看上去毫无浪漫可言，对街头的吵架倒有几分兴致；说实话，醉酒的几个较有趣的样相，他算得上半个行家；于是他摆好架势，带着订了包厢的歌剧迷的气派，准备听看。不料那场风暴像忽然平息了；他只听得那女人不耐的脚步和那男人迟缓的踉跄，一路朝他走来。
+
+===Original===
+
+Keeping back in the shadow of the wall, he could see the two drawing nearer; the man was evidently drunk, and had much ado to avoid frequent collision with the wall as he tacked across from one side to the other, like some bark beating up against a wind. The woman was looking straight in front of her, with tears streaming from her eyes, but suddenly as they went by the flame blazed up again, and she burst forth into a torrent of abuse, facing round upon her companion.
+
+“You low rascal, you mean, contemptible cur,” she went on, after an incoherent storm of curses, “you think I’m to work and slave for you always, I suppose, while you’re after that Green Street girl and drinking every penny you’ve got? But you’re mistaken, Sam﻿—indeed, I’ll bear it no longer. Damn you, you dirty thief, I’ve done with you and your master too, so you can go your own errands, and I only hope they’ll get you into trouble.”
+
+The woman tore at the bosom of her dress, and taking something out that looked like paper, crumpled it up and flung it away. It fell at Salisbury’s feet. She ran out and disappeared in the darkness, while the man lurched slowly into the street, grumbling indistinctly to himself in a perplexed tone of voice. Salisbury looked out after him and saw him maundering along the pavement, halting now and then and swaying indecisively, and then starting off at some fresh tangent. The sky had cleared, and white fleecy clouds were fleeting across the moon, high in the heaven. The light came and went by turns, as the clouds passed by, and, turning round as the clear, white rays shone into the passage, Salisbury saw the little ball of crumpled paper which the woman had cast down. Oddly curious to know what it might contain, he picked it up and put it in his pocket, and set out afresh on his journey.
+
+===Chinese===
+
+他退进墙影里，看得见两人越走越近；男人分明醉了，从这边抢到那边，像顶风抢风的小船，好容易才不撞上墙。女人直望着前方，泪水从眼里淌下来；可两人经过时，火忽然又腾起来，她回身冲着同伴，破口大骂。
+
+“你这个下流坯，你这个卑鄙的懦货，”一阵语无伦次的咒骂之后她接着骂，“你以为我就该一直替你做牛做马，你去找绿街那骚丫头，把钱喝个精光？你打错了算盘，萨姆——真的，我再也受不了了。该死的你这脏贼，我跟你一刀两断，跟你那位老爷也一刀两断；你自己跑你的腿吧，但愿那些事把你坑进去。”
+
+女人撕开衣襟，掏出一样像纸的东西，揉成一团摔了出去。它落在索尔兹伯里脚边。她跑了出去，没进黑暗里；男人慢慢踉跄到街上，困惑地自言自语，含混地咕哝。索尔兹伯里望着他的背影，见他沿人行道踉跄而去，走走停停，摇摇晃晃拿不定主意，忽而又朝一个新的方向蹿去。天放晴了，一团团白絮似的云掠过高天的月亮。光随云明灭；等到清白的光照进过道，索尔兹伯里转过身，看见了女人摔下的那个小纸团。想知道里头是什么的古怪好奇心占了上风；他拾起来揣进衣袋，重新上路。
+
+### III / III
+
+### III / 
+===Original===
+
+Salisbury was a man of habit. When he got home, drenched to the skin, his clothes hanging lank about him, and a ghastly dew besmearing his hat, his only thought was of his health, of which he took studious care. So, after changing his clothes and encasing himself in a warm dressing-gown, he proceeded to prepare a sudorific in the shape of a hot gin and water, warming the latter over one of those spirit-lamps which mitigate the austerities of the modern hermit’s life. By the time this preparation had been exhibited, and Salisbury’s disturbed feelings had been soothed by a pipe of tobacco, he was able to get into bed in a happy state of vacancy, without a thought of his adventure in the dark archway, or of the weird fancies with which Dyson had seasoned his dinner. It was the same at breakfast the next morning, for Salisbury made a point of not thinking of anything until that meal was over; but when the cup and saucer were cleared away, and the morning pipe was lit, he remembered the little ball of paper, and began fumbling in the pockets of his wet coat. He did not remember into which pocket he had put it, and as he dived now into one and now into another, he experienced a strange feeling of apprehension lest it should not be there at all, though he could not for the life of him have explained the importance he attached to what was in all probability mere rubbish. But he sighed with relief when his fingers touched the crumpled surface in an inside pocket, and he drew it out gently and laid it on the little desk by his easy-chair with as much care as if it had been some rare jewel. Salisbury sat smoking and staring at his find for a few minutes, an odd temptation to throw the thing in the fire and have done with it struggling with as odd a speculation as to its possible contents, and as to the reason why the infuriated woman should have flung a bit of paper from her with such vehemence. As might be expected, it was the latter feeling that conquered in the end, and yet it was with something like repugnance that he at last took the paper and unrolled it, and laid it out before him. It was a piece of common dirty paper, to all appearance torn out of a cheap exercise-book, and in the middle were a few lines written in a queer cramped hand.
+
+===Chinese===
+
+索尔兹伯里是个讲究习惯的人。回到家，浑身透湿，衣裳软塌塌挂在身上，帽子糊着一层可怕的露水；他唯一的念头是他的健康——那是他精心照管的。于是换过衣裳，裹上一件厚晨衣，他便着手调制一味发汗剂，形为热的杜松子酒加水，就着一只酒精灯温那 latter——那灯是缓和现代隐士生涯之清苦的诸般器物之一。药剂服下，一斗烟抚平了受扰的心绪，索尔兹伯里便得上床，进入一片幸福的空白，既不想黑拱廊里的遭遇，也不想戴森给晚饭下的那些怪佐料。第二天早饭也是照旧，因为索尔兹伯里有一条原则：饭没吃完，什么都不想。可杯盘一撤，晨烟一点，他想起了那个小纸团，便往湿上衣的口袋里摸。他记不得搁进了哪只口袋；一时摸这只，一时摸那只，心里起了一阵奇怪的忧惧，生怕它根本不在了——虽说那多半只是一团废物，他重视它什么，他自己死也说不上来。可指尖触到内袋里那皱巴巴的一团时，他松口气叹了出来；轻轻掏出，摊在躺椅边的小书桌上，那份小心，像捧一件稀世的珠宝。索尔兹伯里坐着抽烟，盯着他的发现望了几分钟；一股想把它扔进火里一了百了的怪诱惑，同一股同样怪的揣想——猜它的内容，猜那暴怒的女人凭什么把一片纸那样狠命摔掉——彼此相争。不出所料，末了是后者得胜；可他到底拿起那纸展开铺平在自己面前时，还带着几分憎嫌。那是一张寻常的脏纸，看样子是从一本便宜的练习簿上撕的；当中几行字，写在一手古怪局促的笔迹里。
+
+===Original===
+
+Salisbury bent his head and stared eagerly at it for a moment, drawing a long breath, and then fell back in his chair gazing blankly before him, till at last with a sudden revulsion he burst into a peal of laughter, so long and loud and uproarious that the landlady’s baby on the floor below awoke from sleep and echoed his mirth with hideous yells. But he laughed again and again, and took the paper up to read a second time what seemed such meaningless nonsense.
+
+“Q. has had to go and see his friends in Paris,” it began. “Traverse Handel S. ‘Once around the grass, and twice around the lass, and thrice around the maple tree.’ ”
+
+===Chinese===
+
+索尔兹伯里低下头，热切地盯了它一瞬，深深吸一口气；随后仰回椅中，茫然望着前方；末了猛然一变，迸出一长串大笑，那样长、那样响、那样放肆，把楼下房东太太的娃娃从睡里惊醒，用可怕的嚎哭应和他的欢畅。他一面又一面地笑，拿起纸来再读一遍那看似全无意义的胡话。
+
+“Q. 不得不去巴黎看他的朋友们，”它开头说。“Traverse Handel S.‘绕着草地转一圈，绕着姑娘转两圈，绕着枫树转三圈。’”
+
+===Original===
+
+Salisbury took up the paper and crumpled it as the angry woman had done, and aimed it at the fire. He did not throw it there, however, but tossed it carelessly into the well of the desk, and laughed again. The sheer folly of the thing offended him, and he was ashamed of his own eager speculation, as one who pores over the high-sounding announcements in the agony column of the daily paper, and finds nothing but advertisement and triviality. He walked to the window, and stared out at the languid morning life of his quarter; the maids in slatternly print dresses washing doorsteps, the fishmonger and the butcher on their rounds, and the tradesmen standing at the doors of their small shops, drooping for lack of trade and excitement. In the distance a blue haze gave some grandeur to the prospect, but the view as a whole was depressing, and would only have interested a student of the life of London, who finds something rare and choice in its very aspect. Salisbury turned away in disgust, and settled himself in the easy-chair, upholstered in a bright shade of green, and decked with yellow gimp, which was the pride and attraction of the apartments. Here he composed himself to his morning’s occupation﻿—the perusal of a novel that dealt with sport and love in a manner that suggested the collaboration of a stud-groom and a ladies’ college. In an ordinary way, however, Salisbury would have been carried on by the interest of the story up to lunchtime, but this morning he fidgeted in and out of his chair, took the book up and laid it down again, and swore at last to himself and at himself in mere irritation. In point of fact the jingle of the paper found in the archway had “got into his head,” and do what he would he could not help muttering over and over, “Once around the grass, and twice around the lass, and thrice around the maple tree.” It became a positive pain, like the foolish burden of a music-hall song, everlastingly quoted, and sung at all hours of the day and night, and treasured by the street-boys as an unfailing resource for six months together. He went out into the streets, and tried to forget his enemy in the jostling of the crowds and the roar and clatter of the traffic, but presently he would find himself stealing quietly aside, and pacing some deserted byway, vainly puzzling his brains, and trying to fix some meaning to phrases that were meaningless.
+
+===Chinese===
+
+索尔兹伯里拿起纸，照那怒气冲冲的女人那样把它揉皱，瞄准了火炉。可他没有扔，随手丢进书桌的井槽，又笑了。这东西的纯粹愚蠢冒犯了他；他为自己的热切揣测感到羞臊，像一个人把日报寻人启事栏里那些响亮的告白细读半天，只读到广告和琐碎。他走到窗前，望着他那个地段早晨有气无力的生活：衣衫拖沓的使女们在洗门阶，鱼贩肉贩在转他们的圈，店主们站在小店门口，为生意和热闹的缺乏而打蔫。远处一抹蓝雾给这幅景添了点气派；可整体是叫人丧气的，也只有一个伦敦生活的研究者会感兴趣——他在它的相貌里自能寻出稀罕和精采。索尔兹伯里厌恶地转过身，在躺椅里安顿下来——椅子蒙着亮绿色的面子，缀着黄绦，是他那套公寓的骄傲与招牌。他这就着手他早晨的功课：读一部小说，写的是运动与爱情，那笔路像是马夫同女子书院合作的产物。寻常日子，故事的趣味准能把索尔兹伯里一路送到午饭；可这天早晨他坐立不安，把书拿起又放下，末了光火地对自己、对自己咒骂。实情是，拱廊里那张纸的顺口溜“进了他的脑子”；随他怎样，嘴里总禁不住一遍遍念：“绕着草地转一圈，绕着姑娘转两圈，绕着枫树转三圈。”这成了一种实实在在的痛，像杂耍场一支蠢歌的副歌，被没完没了地引用，白天黑夜随时有人唱，还被街上的男孩们当半年的看家宝。他上街去，想借人潮的推搡和车马的轰响忘掉他的敌人；可不多时他就发觉自己又悄悄溜到一边，在什么无人的小路上踱来踱去，白费脑汁，想给那毫无意义的句子安一个意义。
+
+===Original===
+
+It was a positive relief when Thursday came, and he remembered that he had made an appointment to go and see Dyson; the flimsy reveries of the self-styled man of letters appeared entertaining when compared with this ceaseless iteration, this maze of thought from which there seemed no possibility of escape. Dyson’s abode was in one of the quietest of the quiet streets that led down from the Strand to the river, and when Salisbury passed from the narrow stairway into his friend’s room, he saw that the uncle had been beneficent indeed. The floor glowed and flamed with all the colours of the East; it was, as Dyson pompously remarked, “a sunset in a dream,” and the lamplight, the twilight of London streets, was shut out with strangely worked curtains, glittering here and there with threads of gold. In the shelves of an oak armoire stood jars and plates of old French china, and the black and white of etchings not to be found in the Haymarket or in Bond Street, stood out against the splendour of a Japanese paper. Salisbury sat down on the settle by the hearth, and sniffed the mingled fumes of incense and tobacco, wondering and dumb before all this splendour after the green rep and the oleographs, the gilt-framed mirror, and the lustres of his own apartment.
+
+“I am glad you have come,” said Dyson. “Comfortable little room, isn’t it? But you don’t look very well, Salisbury. Nothing disagreed with you, has it?”
+
+“No; but I have been a good deal bothered for the last few days. The fact is I had an odd kind of﻿—of﻿—adventure, I suppose I may call it, that night I saw you, and it has worried me a good deal. And the provoking part of it is that it’s the merest nonsense﻿—but, however, I will tell you all about it, by and by. You were going to let me have the rest of that odd story you began at the restaurant.”
+
+“Yes. But I am afraid, Salisbury, you are incorrigible. You are a slave to what you call matter of fact. You know perfectly well that in your heart you think the oddness in that case is of my making, and that it is all really as plain as the police reports. However, as I have begun, I will go on. But first we will have something to drink, and you may as well light your pipe.”
+
+Dyson went up to the oak cupboard, and drew from its depths a rotund bottle and two little glasses, quaintly gilded.
+
+“It’s Benedictine,” he said. “You’ll have some, won’t you?”
+
+===Chinese===
+
+星期四到来，实在是桩解脱；他记起已同戴森约好登门；同这没完没了的重复、这仿佛无路可逃的思路迷宫一比，那位自命的文人的一套浮想倒显得有趣了。戴森的住处，在从河滨通到河边那些顶安静的街里最安静的一条；索尔兹伯里从窄楼梯进了朋友的房间，一看便知那位叔父实在仁厚。地板燃着东方的一切色彩，闪着焰；用戴森的说法，那是“梦里的落日”；伦敦街市的灯光被古怪织花的窗帘挡在外面，帘上金线处处闪光。一口橡木柜的架上立着旧法瓷的罐和盘；几张在干草市和邦德街都寻不到的蚀刻黑白画，衬在日本纸的华丽上。索尔兹伯里在炉边的长椅上坐下，嗅着熏香和烟草的混合气味；想起自家公寓的绿棱纹布和珂罗版画、涂金框的镜子和玻璃坠子，在这满屋辉煌跟前又惊又哑。
+
+“你来了我很高兴，”戴森说。“舒服的小屋，是不是？可你气色不大好，索尔兹伯里。没吃什么不消化吧？”
+
+“没有；只是这几天叫一件事搅得够呛。实情是，见你那晚，我碰上了一桩——一桩——奇遇，就这么叫吧；搅得我不轻。气人的是，那纯属胡扯——不过，回头我都告诉你。你正要给我讲餐馆里那桩怪事的后文呢。”
+
+“是。可我看，索尔兹伯里，你无可救药。你是你所谓事实的奴隶。你心里明明认为那案子里的古怪全是我编的，其实它同警察报告一样明白。也罢，既然开了头，我就讲下去。不过先来点喝的，你正好点烟。”
+
+戴森走到橡木柜前，从深处摸出一只滚圆的瓶子和两只古怪地描着金的小杯。
+
+“本笃甜酒，”他说。“来一点，怎么样？”
+
+===Original===
+
+Salisbury assented, and the two men sat sipping and smoking reflectively for some minutes before Dyson began.
+
+“Let me see,” he said at last, “we were at the inquest, weren’t we? No, we had done with that. Ah, I remember. I was telling you that on the whole I had been successful in my inquiries, investigation, or whatever you like to call it, into the matter. Wasn’t that where I left off?”
+
+“Yes, that was it. To be precise, I think ‘though’ was the last word you said on the matter.”
+
+“Exactly. I have been thinking it all over since the other night, and I have come to the conclusion that that ‘though’ is a very big ‘though’ indeed. Not to put too fine a point on it, I have had to confess that what I found out, or thought I found out, amounts in reality to nothing. I am as far away from the heart of the case as ever. However, I may as well tell you what I do know. You may remember my saying that I was impressed a good deal by some remarks of one of the doctors who gave evidence at the inquest. Well, I determined that my first step must be to try if I could get something more definite and intelligible out of that doctor. Somehow or other I managed to get an introduction to the man, and he gave me an appointment to come and see him. He turned out to be a pleasant, genial fellow; rather young and not in the least like the typical medical man, and he began the conference by offering me whisky and cigars. I didn’t think it worth while to beat about the bush, so I began by saying that part of his evidence at the Harlesden Inquest struck me as very peculiar, and I gave him the printed report, with the sentences in question underlined. He just glanced at the slip, and gave me a queer look. ‘It struck you as peculiar, did it?’ said he. ‘Well, you must remember that the Harlesden case was very peculiar. In fact, I think I may safely say that in some features it was unique﻿—quite unique.’ ‘Quite so,’ I replied, ‘and that’s exactly why it interests me, and why I want to know more about it. And I thought that if anybody could give me any information it would be you. What is your opinion of the matter?’
+
+“It was a pretty downright sort of question, and my doctor looked rather taken aback.
+
+===Chinese===
+
+索尔兹伯里应了；两人坐着，啜着，抽着，想了一阵，戴森才开口。
+
+“我想想，”他终于说，“咱们讲到验尸庭了，是吧？不，那已经完了。啊，记得了。我在告诉你：总的说来，我对这案子的查问、调查、随你怎么叫——算有了几分成功。我是在这儿停下的吧？”
+
+“是，正是。说精确点，我想‘不过’是你在这件事上的最后一个词。”
+
+“正是。那晚以后我把一切又想了一遍，得出的结论是：那个‘不过’实在是个天大的‘不过’。直说了吧，我只得承认，我查出的、或自以为查出的，实际上等于零。我离案子的心还同先前一样远。不过，我不妨把我确实知道的讲给你。你记得我说过，验尸庭上一位医生作证的几句话给我印象很深。我打定主意，第一步要设法从那位医生嘴里掏出点更确定、更可解的东西。我总算弄到一封介绍，他约我去见他。这人倒是个和气热络的角色；相当年轻，一点也不像典型的医界中人；会谈开头先敬我威士忌和雪茄。我看犯不着绕弯子，开门见山说：他在哈勒斯登验尸庭上的一部分证词我觉得非常特别，并把印好的报道递给他，有问题的句子画了线。他扫了一眼纸条，古怪地看了我一眼。‘您觉得特别，是吗？’他说。‘嗯，您得记得，哈勒斯登案本身就非常特别。说实在的，我可以稳稳当当地说：某些特征是独一无二的——独一无二。’‘正是，’我答，‘这正是它叫我感兴趣的地方，也是我想多知道一点的缘故。我想，若有人能给我消息，那就是您。您对此案的看法如何？’
+
+“这问题够直截了当，我的医生显得有点窘。”
+
+===Original===
+
+“ ‘Well,’ he said, ‘as I fancy your motive in inquiring into the question must be mere curiosity, I think I may tell you my opinion with tolerable freedom. So, Mr., Mr. Dyson? if you want to know my theory, it is this: I believe that Dr. Black killed his wife.’
+
+“ ‘But the verdict,’ I answered, ‘the verdict was given from your own evidence.’
+
+“ ‘Quite so; the verdict was given in accordance with the evidence of my colleague and myself, and, under the circumstances, I think the jury acted very sensibly. In fact, I don’t see what else they could have done. But I stick to my opinion, mind you, and I say this also. I don’t wonder at Black’s doing what I firmly believe he did. I think he was justified.’
+
+“ ‘Justified! How could that be?’ I asked. I was astonished, as you may imagine, at the answer I had got. The doctor wheeled round his chair and looked steadily at me for a moment before he answered.
+
+“ ‘I suppose you are not a man of science yourself? No; then it would be of no use my going into detail. I have always been firmly opposed myself to any partnership between physiology and psychology. I believe that both are bound to suffer. No one recognizes more decidedly than I do the impassable gulf, the fathomless abyss that separates the world of consciousness from the sphere of matter. We know that every change of consciousness is accompanied by a rearrangement of the molecules in the grey matter; and that is all. What the link between them is, or why they occur together, we do not know, and most authorities believe that we never can know. Yet, I will tell you that as I did my work, the knife in my hand, I felt convinced, in spite of all theories, that what lay before me was not the brain of a dead woman﻿—not the brain of a human being at all. Of course I saw the face; but it was quite placid, devoid of all expression. It must have been a beautiful face, no doubt, but I can honestly say that I would not have looked in that face when there was life behind it for a thousand guineas, no, nor for twice that sum.’
+
+“ ‘My dear sir,’ I said, ‘you surprise me extremely. You say that it was not the brain of a human being. What was it then?’
+
+===Chinese===
+
+“‘嗯，’他说，‘我料想您查问这件事的动机不过是好奇，那我不妨把我的看法相当放胆告诉您。这么说吧，戴——戴森先生是吧？您要听我的理论，就是这样：我相信布莱克医生杀了他的太太。’
+
+“‘可裁决呢，’我答，‘裁决正是根据您自己的证词作出的。’
+
+“‘正是；裁决依照我和我同僚的证据作出，而且照当时的情形，我认为陪审团办得很有道理。说真的，我看不出他们还能怎么办。可我的看法不改，您听着；我还要说一句：倘若布莱克真干了我坚信他干下的事，我一点不奇怪。我认为他做得对。’
+
+“‘做得对！怎么会呢？’我问。你可以想见，这样的回答叫我惊愕。医生把椅子转过来，定定看了我一瞬，才回答。
+
+“‘您自己不是搞科学的吧？不是；那我细讲也无用。我一向坚决反对生理学与心理学合伙。我相信两边都注定受害。没有人比我更明确地承认那道不可越的鸿沟、那无底的深渊——它隔开意识的世界与物质的世界。我们知道，意识的每一变化都伴有灰质分子的重排；知道的仅此而已。它们之间的链环是什么、为何相伴出现，我们不知道；多数权威认为我们永远不能知道。可是我要告诉您：当我做我的活计、刀在手里的时候，我不顾一切理论，确信躺在我面前的不是死去女人的脑子——根本不是人的脑子。我当然看见了那张脸；可它十分平静，毫无表情。想必曾是张漂亮的脸，无疑；可我可以凭良心说：哪怕给我一千几尼、两倍我也不干——在有生命在它后头的时候去看那张脸。’
+
+“‘亲爱的先生，’我说，‘您叫我吃惊到极点。您说那不是人的脑子。那是什么？’”
+
+===Original===
+
+“ ‘The brain of a devil.’ He spoke quite coolly, and never moved a muscle. ‘The brain of a devil,’ he repeated, ‘and I have no doubt that Black found some way of putting an end to it. I don’t blame him if he did. Whatever Mrs. Black was, she was not fit to stay in this world. Will you have anything more? No? Good night, good night.’
+
+===Chinese===
+
+“‘一个魔鬼的脑子。’他说得十分冷静，一块肌肉也不动。‘一个魔鬼的脑子，’他重复道，‘而且我毫不怀疑，布莱克找出了个法子把它了结了。他若真做了，我不责备他。不管布莱克太太是什么，她不配留在这个世界。您还要点什么吗？不要？晚安，晚安。’”
+
+===Original===
+
+“It was a queer sort of opinion to get from a man of science, wasn’t it? When he was saying that he would not have looked on that face when alive for a thousand guineas, or two thousand guineas, I was thinking of the face I had seen, but I said nothing. I went again to Harlesden, and passed from one shop to another, making small purchases, and trying to find out whether there was anything about the Blacks which was not already common property, but there was very little to hear. One of the tradesmen to whom I spoke said he had known the dead woman well; she used to buy of him such quantities of grocery as were required for their small household, for they never kept a servant, but had a charwoman in occasionally, and she had not seen Mrs. Black for months before she died. According to this man Mrs. Black was ‘a nice lady,’ always kind and considerate, and so fond of her husband and he of her, as everyone thought. And yet, to put the doctor’s opinion on one side, I knew what I had seen. And then after thinking it all over, and putting one thing with another, it seemed to me that the only person likely to give me much assistance would be Black himself, and I made up my mind to find him. Of course he wasn’t to be found in Harlesden; he had left, I was told, directly after the funeral. Everything in the house had been sold, and one fine day Black got into the train with a small portmanteau, and went, nobody knew where. It was a chance if he were ever heard of again, and it was by a mere chance that I came across him at last. I was walking one day along Gray’s Inn Road, not bound for anywhere in particular, but looking about me, as usual, and holding on to my hat, for it was a gusty day in early March, and the wind was making the treetops in the Inn rock and quiver. I had come up from the Holborn end, and I had almost got to Theobald’s Road when I noticed a man walking in front of me, leaning on a stick, and to all appearance very feeble. There was something about his look that made me curious, I don’t know why, and I began to walk briskly with the idea of overtaking him, when of a sudden his hat blew off and came bounding along the pavement to my feet. Of course I rescued the hat, and gave it a glance as I went towards its owner.
+
+===Chinese===
+
+“从一位科学中人嘴里得来这样的意见，够怪的，是不是？他说他死也不肯在那张脸活着的时侯看它、一千几尼两千几尼也不看的时候，我想着的是我见过的那张脸；可我一个字没说。我又去了哈勒斯登，一家铺子一家铺子地买些小东西，想打听出一点关于布莱克家、还不属于公共财产的事；可听到的很少。一个同我搭话的店主说，他同那位死了的女人熟；她常在他那儿买他们那个小家用得着的杂货——他们从不雇仆人，只偶尔叫个打杂的女工——她死前好几个月他就没见过她。照这人的说法，布莱克太太是‘一位顶和气的太太’，一向周到体恤，同丈夫那样恩爱，丈夫同她也一样，人人都这么看。可是，把医生的意见放到一边，我知道我看见过什么。我把一切想过来想过去，一件对一件，看来唯一可能帮上我大忙的，只有布莱克本人；我打定主意去找他。当然，哈勒斯登找不到他；人家告诉我，葬礼一完他就走了。家里的一切都卖了；一个晴天，布莱克提着一只小提箱上了火车，去了谁也不知道的地方。再听到他的消息只能凭运气；而我末了撞见他，也全凭一桩纯粹的偶然。那天我正沿格雷律师学院路走，不为去哪儿，照例四处张望，一只手按着帽子——那是三月初一个刮风天，风把律师学院里的树顶摇得直颤。我从霍尔本那头过来，快到西奥博尔德路时，注意到前面走着一个人，拄着手杖，看样子虚弱得很。他那副模样里有一样什么叫我好奇，说不上为什么；我正加快脚步想赶上他，他的帽子忽然吹掉，一路蹦到人行道上，落到我脚边。我自然把帽子拾起，走向失主时朝它瞥了一眼。”
+
+===Original===
+
+It was a biography in itself; a Piccadilly maker’s name in the inside, but I don’t think a beggar would have picked it out of the gutter. Then I looked up and saw Dr. Black of Harlesden waiting for me. A queer thing, wasn’t it? But, Salisbury, what a change! When I saw Dr. Black come down the steps of his house at Harlesden he was an upright man, walking firmly with well-built limbs; a man, I should say, in the prime of his life. And now before me there crouched this wretched creature, bent and feeble, with shrunken cheeks, and hair that was whitening fast, and limbs that trembled and shook together, and misery in his eyes. He thanked me for bringing him his hat, saying, ‘I don’t think I should ever have got it, I can’t run much now. A gusty day, sir, isn’t it?’ and with this he was turning away, but by little and little I contrived to draw him into the current of conversation, and we walked together eastward. I think the man would have been glad to get rid of me; but I didn’t intend to let him go, and he stopped at last in front of a miserable house in a miserable street. It was, I verily believe, one of the most wretched quarters I have ever seen: houses that must have been sordid and hideous enough when new, that had gathered foulness with every year, and now seemed to lean and totter to their fall. ‘I live up there,’ said Black, pointing to the tiles, ‘not in the front﻿—in the back. I am very quiet there. I won’t ask you to come in now, but perhaps some other day﻿—’ I caught him up at that, and told him I should be only too glad to come and see him. He gave me an odd sort of glance, as if he were wondering what on earth I or anybody else could care about him, and I left him fumbling with his latchkey. I think you will say I did pretty well when I tell you that within a few weeks I had made myself an intimate friend of Black’s. I shall never forget the first time I went to his room; I hope I shall never see such abject, squalid misery again. The foul paper, from which all pattern or trace of a pattern had long vanished, subdued and penetrated with the grime of the evil street, was hanging in mouldering pennons from the wall. Only at the end of the room was it possible to stand upright, and the sight of the wretched bed and the odour of corruption that pervaded the place made me turn faint and sick.
+
+===Chinese===
+
+那帽子本身就是一部传记：里子上一家皮卡迪利帽商的字号；可我想，叫花子也不会从阴沟里捡它。随后我抬头，看见哈勒斯登的布莱克医生在等我。怪事，是不是？可是，索尔兹伯里，多大的变化！我在哈勒斯登见布莱克医生走下他家台阶时，他是个挺直的人，脚步坚实，四肢匀称；一个，我会说，正当盛年的男人。可现在，我面前蹲着这个可怜的生灵：佝偻，衰弱，两颊凹陷，头发飞快地白，四肢抖抖索索凑在一处，眼里盛着凄苦。他谢我给他捡帽子，说：‘我看我自己是捡不着的了；如今跑不动了。风真大，先生，是不是？’说完就要走；我一点一点设法把他引进话流，我们便一路往东走。我看这人巴不得甩掉我；可我不打算放他走；末了他在一条凄惨街上的一所凄惨房子前停住。那，我真相信，是我见过的最悲惨的地段之一：房子新时想必就够腌臜丑陋了，还一年年积着污秽，如今像是倾着、晃着，就要倒坍。‘我住上头，’布莱克指着屋瓦说，‘不在前头——在后头。我在那儿很清静。今天就不请您进去了，改天——’我抓住这句，告诉他我巴不得去看他。他古怪地瞥了我一眼，像是纳闷我或任何旁人到底能把他放在心上；我丢下他摸索钥匙。我想，等我告诉你不出几个星期我就成了布莱克的至交，你会说我干得不坏。我永远忘不了头一回进他房间；但愿再不见到那样的卑贱腌臜的凄惨。污秽的墙纸，花样或花样的痕迹早已褪尽，浸透了那条恶街的垢腻，成片地挂在墙上，垂着朽烂的幡。只有屋子尽头可以立直身子；那张凄惨的床和满屋的腐坏气味，看得我发晕作呕。
+
+===Original===
+
+Here I found him munching a piece of bread; he seemed surprised to find that I had kept my promise, but he gave me his chair and sat on the bed while we talked. I used to go to see him often, and we had long conversations together, but he never mentioned Harlesden or his wife. I fancy that he supposed me ignorant of the matter, or thought that if I had heard of it, I should never connect the respectable Dr. Black of Harlesden with a poor garreteer in the backwoods of London. He was a strange man, and as we sat together smoking, I often wondered whether he were mad or sane, for I think the wildest dreams of Paracelsus and the Rosicrucians would appear plain and sober fact compared with the theories I have heard him earnestly advance in that grimy den of his. I once ventured to hint something of the sort to him. I suggested that something he had said was in flat contradiction to all science and all experience. ‘No,’ he answered, ‘not all experience, for mine counts for something. I am no dealer in unproved theories; what I say I have proved for myself, and at a terrible cost. There is a region of knowledge which you will never know, which wise men seeing from afar off shun like the plague, as well they may, but into that region I have gone. If you knew, if you could even dream of what may be done, of what one or two men have done in this quiet world of ours, your very soul would shudder and faint within you. What you have heard from me has been but the merest husk and outer covering of true science﻿—that science which means death, and that which is more awful than death, to those who gain it. No, when men say that there are strange things in the world, they little know the awe and the terror that dwell always with them and about them.’ There was a sort of fascination about the man that drew me to him, and I was quite sorry to have to leave London for a month or two; I missed his odd talk. A few days after I came back to town I thought I would look him up, but when I gave the two rings at the bell that used to summon him, there was no answer. I rang and rang again, and was just turning to go away, when the door opened and a dirty woman asked me what I wanted. From her look I fancy she took me for a plainclothes officer after one of her lodgers, but when I inquired if Mr. Black were in, she gave me a stare of another kind. ‘There’s no Mr.
+
+===Chinese===
+
+我在这儿撞见他正啃一块面包；见我竟守约而来，他像是吃了一惊；可他把椅子让给我，自己坐在床沿上同我说话。我常去看他，我们有过许多长谈；可他从不提哈勒斯登，也不提他的妻子。我猜他当我对那事一无所知，或者以为，我即便听说过，也决计不会把哈勒斯登那位体面的布莱克医生同一个伦敦穷巷阁楼上的可怜人连到一处。他是个奇怪的人；我们坐着抽烟时，我常常拿不准他是疯是清醒；因为我以为，同我在他那间垢腻的窟里听他恳切陈说的那些理论相比，帕拉塞尔苏斯和玫瑰十字会最狂的梦也要算平淡而清醒的事实了。有一回我斗胆向他透了点这个意思。我说，他的某些话同一切科学、一切经验公然相悖。‘不，’他答，‘不是一切经验；我的经验也要算数。我不贩未经验证的理论；我说的，都是我自己证明过的，付出了可怕的成本。有一个知识的区域，您永远不会知道；智者远远望见便像躲瘟疫一样躲开，也难怪；可我进过那个区域。您若是知道，哪怕只是梦到，在我们这个安静的世界里可以做出什么、有一两个人已经做出过什么，您的灵魂都会在您里面战栗发晕。您从我这里听到的，不过是真正科学最外层的壳和罩——那门科学，得着它的人得到的是死，和比死更可怕的东西。不；人们说世上有些怪事的时候，他们全然不知道那始终与他们同在、绕着他们的敬畏与恐怖。’这人身上有一种吸引我的魔力；后来不得不离开伦敦一两个月，我还真舍不得他那套怪谈。回城后几天，我想去看看他；可我照旧拉了两下从前唤他的铃，没有回应。我拉了又拉，正要转身走，门开了，一个肮脏的女人问我要什么。看她的神色，我猜她把我当成了盯她哪个房客的便衣；可我一问布莱克先生在不在，她换了一副眼色瞪我。‘这儿没有布莱克
+
+===Original===
+
+Black lives here,’ she said. ‘He’s gone. He’s dead this six weeks. I always thought he was a bit queer in his head, or else had been and got into some trouble or other. He used to go out every morning from ten till one, and one Monday morning we heard him come in, and go into his room and shut the door, and a few minutes after, just as we was a-sitting down to our dinner, there was such a scream that I thought I should have gone right off. And then we heard a stamping, and down he came, raging and cursing most dreadful, swearing he had been robbed of something that was worth millions. And then he just dropped down in the passage, and we thought he was dead. We got him up to his room, and put him on his bed, and I just sat there and waited, while my ’usband he went for the doctor. And there was the winder wide open, and a little tin box he had lying on the floor open and empty, but of course nobody could possible have got in at the winder, and as for him having anything that was worth anything, it’s nonsense, for he was often weeks and weeks behind with his rent, and my ’usband he threatened often and often to turn him into the street, for, as he said, we’ve got a living to myke like other people﻿—and, of course, that’s true; but, somehow, I didn’t like to do it, though he was an odd kind of a man, and I fancy had been better off. And then the doctor came and looked at him, and said as he couldn’t do nothing, and that night he died as I was a-sitting by his bed; and I can tell you that, with one thing and another, we lost money by him, for the few bits of clothes as he had were worth next to nothing when they came to be sold.’ I gave the woman half a sovereign for her trouble, and went home thinking of Dr. Black and the epitaph she had made him, and wondering at his strange fancy that he had been robbed. I take it that he had very little to fear on that score, poor fellow; but I suppose that he was really mad, and died in a sudden access of his mania.
+
+===Chinese===
+
+先生住，’她说。‘他走了。死了六个星期了。我一向当他脑子有点邪，再不就是招过什么祸。他每天早晨十点到一点出去；有个星期一早晨，我们听见他进来，进了屋，关上门；没过几分钟，我们正坐下吃午饭，那么一声尖叫，我想我都要背过气去了。跟着听见跺脚；他冲下楼来，又骂又咒，怕死人，赌咒说有人偷了他一样值几百万的东西。随后他就往过道里一倒，我们当他死了。我们把他弄上楼，搁到床上；我就坐在那儿守着，我家那口子去请医生。窗子敞得大开，他有个小铁盒躺在地上，开着，空着；可当然啦，谁也不可能打窗子进去；至于说他有什么值钱东西，那是胡说——他的房租常常一拖几个星期，我家那口子三番五次吓唬要把他撵到街上去；他说得对，咱们跟别人一样也要挣饭吃——这话当然不假；可不知怎么，我不忍心那么办，虽说他是那么个怪人，我看从前境况还好些。后来医生来了，看了看，说没救了；当天夜里，我正坐在他床边，他就死了。我告诉您吧，七算八算，我们在他身上还赔了钱：他那几件破衣裳，卖起来简直不值什么。’我给了那女人半镑，谢她费心；一路想着布莱克医生和她给他做的这篇墓志，想着他被人偷了的那份怪念头。依我看，这一层他没什么可怕的，可怜人；多半是真疯了，死在疯病的一次骤发里。
+
+===Original===
+
+His landlady said that once or twice when she had had occasion to go into his room (to dun the poor wretch for his rent, most likely), he would keep her at the door for about a minute, and that when she came in she would find him putting away his tin box in the corner by the window; I suppose he had become possessed with the idea of some great treasure, and fancied himself a wealthy man in the midst of all his misery. *Explicit*, my tale is ended, and you see that though I knew Black, I know nothing of his wife or of the history of her death.﻿—That’s the Harlesden case, Salisbury, and I think it interests me all the more deeply because there does not seem the shadow of a possibility that I or anyone else will ever know more about it. What do you think of it?”
+
+“Well, Dyson, I must say that I think you have contrived to surround the whole thing with a mystery of your own making. I go for the doctor’s solution: Black murdered his wife, being himself in all probability an undeveloped lunatic.”
+
+“What? Do you believe, then, that this woman was something too awful, too terrible to be allowed to remain on the earth? You will remember that the doctor said it was the brain of a devil?”
+
+“Yes, yes, but he was speaking, of course, metaphorically. It’s really quite a simple matter if you only look at it like that.”
+
+“Ah, well, you may be right; but yet I am sure you are not. Well, well, it’s no good discussing it any more. A little more Benedictine? That’s right; try some of this tobacco. Didn’t you say that you had been bothered by something﻿—something which happened that night we dined together?”
+
+“Yes, I have been worried, Dyson, worried a great deal. I﻿—But it’s such a trivial matter﻿—indeed, such an absurdity﻿—that I feel ashamed to trouble you with it.”
+
+“Never mind, let’s have it, absurd or not.”
+
+With many hesitations, and with much inward resentment of the folly of the thing, Salisbury told his tale, and repeated reluctantly the absurd intelligence and the absurder doggerel of the scrap of paper, expecting to hear Dyson burst out into a roar of laughter.
+
+“Isn’t it too bad that I should let myself be bothered by such stuff as that?” he asked, when he had stuttered out the jingle of once, and twice, and thrice.
+
+Dyson listened to it all gravely, even to the end, and meditated for a few minutes in silence.
+
+===Chinese===
+
+他的房东太太说，有一两回她有事进他房间（多半是催那可怜人的房租），他总把她堵在门口约莫一分钟；等她进去，总撞见他把铁盒往窗口的角落里收。我猜他迷上了什么大宝藏的念头，在满坑满谷的凄惨当中把自己当成了阔人。Explicit——我的故事完了；你瞧，我虽认得了布莱克，对他妻子、对她死的历史却一无所知。——这就是哈勒斯登案，索尔兹伯里；我看它叫我兴味更深，正因为看不出一丝一毫的可能——我或任何旁人——会再多知道它一分。你怎么看？”
+
+“呃，戴森，我得说，你这是设法用你自己造的神秘把整件事围了起来。我赞成那位医生的解决：布莱克杀了他的妻子，他自己多半是个没发作透的疯子。”
+
+“什么？这么说，你相信这女人是某种太可怕、太骇人、不该容她留在地上的东西？你记得医生的话吧：那是一个魔鬼的脑子？”
+
+“是，是；他当然是打比方。照这么看，事情实在简单得很。”
+
+“啊，好吧，也许你对；可我确信你不对。算了算了，再争没用。再来点本笃甜酒？这就对了；尝尝这种烟。你不是说过，咱们一起吃晚饭那晚，你被一件事搅得不行？”
+
+“是，我是烦得够呛，戴森。我——可这事这样琐碎——实在是这样荒唐——我都害臊拿它麻烦你。”
+
+“不妨事，说来听听，荒唐不荒唐的。”
+
+索尔兹伯里结结巴巴，心里直怨这事的愚蠢，到底把他的故事讲了，又勉勉强强把那纸片上荒唐的消息和更荒唐的歪诗背了一遍，等着听戴森哄然大笑。
+
+“我竟叫这样的玩意儿缠住，是不是太没出息了？”他把一遍、两遍、三遍的顺口溜磕磕绊绊说完之后问。
+
+戴森郑重地听完了全部，听到末尾也郑重，又默默想了几分钟。
+
+===Original===
+
+“Yes,” he said at length, “it was a curious chance, your taking shelter in that archway just as those two went by. But I don’t know that I should call what was written on the paper nonsense; it is bizarre certainly, but I expect it has a meaning for somebody. Just repeat it again, will you, and I will write it down. Perhaps we might find a cipher of some sort, though I hardly think we shall.”
+
+Again had the reluctant lips of Salisbury slowly to stammer out the rubbish that he abhorred, while Dyson jotted it down on a slip of paper.
+
+“Look over it, will you?” he said, when it was done; “it may be important that I should have every word in its place. Is that all right?”
+
+“Yes; that is an accurate copy. But I don’t think you will get much out of it. Depend upon it, it is mere nonsense, a wanton scribble. I must be going now, Dyson. No, no more; that stuff of yours is pretty strong. Good night.”
+
+“I suppose you would like to hear from me, if I did find out anything?”
+
+“No, not I; I don’t want to hear about the thing again. You may regard the discovery, if it is one, as your own.”
+
+“Very well. Good night.”
+
+===Chinese===
+
+“是，”他终于说，“你躲进那道拱廊、正赶上那两人走过，是个古怪的巧合。可我不见得就把纸上写的叫胡话；它怪诞，不假；可我想，它对某个人有个意思。再背一遍，好吗？我记下来。说不定能找出某种密码；虽然我看不大像。”
+
+索尔兹伯里那不情愿的嘴唇，只得又慢慢把那段他深恶的废话磕出来；戴森把它记在一张纸条上。
+
+“核对一遍，好吗？”记完他说；“每个字各就各位也许要紧。都对？”
+
+“对；一字不差。可我看你从中榨不出什么。你放心，那就是胡话，任性的涂鸦。我得走了，戴森。不添了；你那家伙劲儿不小。晚安。”
+
+“要是我真查出点什么，你想听信儿吗？”
+
+“不，不想；我不想再听这东西。那发现——若是发现——就算你自己的吧。”
+
+“很好。晚安。”
+
+### IV / IV
+
+### IV / IV
+===Original===
+
+A good many hours after Salisbury had returned to the company of the green rep chairs, Dyson still sat at his desk, itself a Japanese romance, smoking many pipes, and meditating over his friend’s story. The bizarre quality of the inscription which had annoyed Salisbury was to him an attraction, and now and again he took it up and scanned thoughtfully what he had written, especially the quaint jingle at the end. It was a token, a symbol, he decided, and not a cipher, and the woman who had flung it away was in all probability entirely ignorant of its meaning; she was but the agent of the “Sam” she had abused and discarded, and he too was again the agent of someone unknown, possibly of the individual styled Q, who had been forced to visit his French friends. But what to make of “Traverse Handel S.” Here was the root and source of the enigma, and not all the tobacco of Virginia seemed likely to suggest any clue here. It seemed almost hopeless, but Dyson regarded himself as the Wellington of mysteries, and went to bed feeling assured that sooner or later he would hit upon the right track. For the next few days he was deeply engaged in his literary labours, labours which were a profound mystery even to the most intimate of his friends, who searched the railway bookstalls in vain for the result of so many hours spent at the Japanese bureau in company with strong tobacco and black tea. On this occasion Dyson confined himself to his room for four days, and it was with genuine relief that he laid down his pen and went out into the streets in quest of relaxation and fresh air. The gas-lamps were being lighted, and the fifth edition of the evening papers was being howled through the streets, and Dyson, feeling that he wanted quiet, turned away from the clamorous Strand, and began to trend away to the northwest. Soon he found himself in streets that echoed to his footsteps, and crossing a broad new thoroughfare, and verging still to the west, Dyson discovered that he had penetrated to the depths of Soho. Here again was life; rare vintages of France and Italy, at prices which seemed contemptibly small, allured the passerby; here were cheeses, vast and rich, here olive oil, and here a grove of Rabelaisian sausages; while in a neighbouring shop the whole Press of Paris appeared to be on sale.
+
+===Chinese===
+
+索尔兹伯里回到他那绿棱纹布椅子的怀抱许多个钟头之后，戴森还坐在他的书桌前——那桌子本身就是一部日本传奇——抽着许多斗烟，琢磨朋友的故事。那张搅扰了索尔兹伯里的字条的怪诞品质，在他却是吸引；他不时拿起来，若有所思地细看自己记下的东西，尤其末尾那段古怪的顺口溜。那是一个记号，一个象征，他断定，不是密码；摔掉它的女人多半对它的意义全然无知；她不过是她骂过又甩掉的那个“萨姆”的工具；而萨姆，又是另一个不认识的人的工具——多半就是那位不得不去访他法国朋友、人称 Q 的那位。可“Traverse Handel S.”当作何解？谜的根和源就在这里；弗吉尼亚的全部烟草怕也提示不出半条线索。看来几乎无望；可戴森自视为谜案界的威灵顿，上床时深信迟早会摸上正道。随后几天他深深埋头于文学的劳作——那劳作连他最亲密的朋友也全然莫测；他们白费劲地在铁路书摊上搜寻那许多时辰的成果——在日本写字台边、伴着烈烟与浓茶度过的时辰。这一回戴森闭门四天；撂下笔、出门寻松弛和新鲜空气时，他由衷地松快。煤气灯正在点亮；晚报的第五版正在街上一路嚎着卖；戴森觉得需要清静，从喧嚷的河滨转开，朝西北斜行。不多时他走进了只回声应着他脚步的街；穿过一条宽阔的新马路，仍偏西行，戴森发觉自己已钻进苏荷区的腹地。这儿又是一片生活：法国意大利的罕见佳酿，价钱低得近乎可鄙，向行人招手；这边是奶酪，大块而丰腴；这边是橄榄油；这边是一片拉伯雷式香肠的林子；隔壁铺子里，巴黎的全部报界仿佛都在出售。
+
+===Original===
+
+In the middle of the roadway a strange miscellany of nations sauntered to and fro, for there cab and hansom rarely ventured; and from window over window the inhabitants looked forth in pleased contemplation of the scene. Dyson made his way slowly along, mingling with the crowd on the cobblestones, listening to the queer babel of French and German, and Italian and English, glancing now and again at the shopwindows with their levelled batteries of bottles, and had almost gained the end of the street, when his attention was arrested by a small shop at the corner, a vivid contrast to its neighbours. It was the typical shop of the poor quarter; a shop entirely English. Here were vended tobacco and sweets, cheap pipes of clay and cherrywood; penny exercise-books and penholders jostled for precedence with comic songs, and story papers with appalling cuts showed that romance claimed its place beside the actualities of the evening paper, the bills of which fluttered at the doorway. Dyson glanced up at the name above the door, and stood by the kennel trembling, for a sharp pang, the pang of one who has made a discovery, had for a moment left him incapable of motion. The name over the shop was Travers. Dyson looked up again, this time at the corner of the wall above the lamppost, and read in white letters on a blue ground the words “Handel Street, W. C.,” and the legend was repeated in fainter letters just below. He gave a little sigh of satisfaction, and without more ado walked boldly into the shop, and stared full in the face the fat man who was sitting behind the counter. The fellow rose to his feet, and returned the stare a little curiously, and then began in stereotyped phrase﻿—
+
+“What can I do for you, sir?”
+
+Dyson enjoyed the situation and a dawning perplexity on the man’s face. He propped his stick carefully against the counter and leaning over it, said slowly and impressively﻿—
+
+“Once around the grass, and twice around the lass, and thrice around the maple-tree.”
+
+Dyson had calculated on his words producing an effect, and he was not disappointed. The vendor of miscellanies gasped, open-mouthed like a fish, and steadied himself against the counter. When he spoke, after a short interval, it was in a hoarse mutter, tremulous and unsteady.
+
+“Would you mind saying that again, sir? I didn’t quite catch it.”
+
+===Chinese===
+
+马路当中，各色国民的杂拌来来往往信步走着；那儿马车和双轮车很少敢闯；一窗又一窗，住户们愉快地观赏着楼下的景象，探出身来。戴森慢慢往前蹭，混在鹅卵石上的人群里，听着法语德语、意大利语英语的怪样巴别，不时瞟一眼铺面的橱窗——一排排瞄准了行人的瓶子阵——几乎走到了街尾，一家拐角上的小铺攫住了他的注意；同左右邻居一比，它是个鲜明的对照。这是穷区的典型铺子：一家彻头彻尾的英国铺子。这儿卖烟草和糖果，黏土和樱木的贱烟斗；一便士的练习簿和笔杆同滑稽歌片挤作一堆；登着吓人插图的故事报表明，传奇在晚报的实事旁边也占有一席——晚报的招贴正在门口飘。戴森抬眼望门楣上的字号，站在水沟边发起抖来：发现者那一阵尖锐的痛，一时叫他动弹不得。铺子上方的名字是：特拉弗斯。戴森又抬头，这回望向灯柱上方的墙角，蓝底白字读出“亨德尔街，W.C.”；稍下一行，同样几个字淡一点，又写了一遍。他满意地轻轻叹了口气，二话不说大步走进铺子，直直瞪住坐在柜台后面的那个胖子。那家伙站起身，有点好奇地回瞪；然后套着老套的腔调开口——
+
+“先生，要点什么？”
+
+戴森享受着这局面，享受那人脸上渐渐起来的困惑。他把手杖仔细靠上柜台，探身过去，慢而重地说——
+
+“绕着草地转一圈，绕着姑娘转两圈，绕着枫树转三圈。”
+
+戴森算准了他的话会发生效果，他没有失望。那杂货贩子倒抽一口气，嘴张得像条鱼，扶住柜台才稳住。隔了一小会儿他才开口，声音嘶哑地咕哝，发着颤：
+
+“先生，劳驾再说一遍行吗？我没听真。”
+
+===Original===
+
+“My good man, I shall most certainly do nothing of the kind. You heard what I said perfectly well. You have got a clock in your shop, I see; an admirable timekeeper, I have no doubt. Well, I give you a minute by your own clock.”
+
+The man looked about him in a perplexed indecision, and Dyson felt that it was time to be bold.
+
+“Look here, Travers, the time is nearly up. You have heard of Q, I think. Remember, I hold your life in my hands. Now!”
+
+Dyson was shocked at the result of his own audacity. The man shrank and shrivelled in terror, the sweat poured down a face of ashy white, and he held up his hands before him.
+
+“Mr. Davies, Mr. Davies, don’t say that﻿—don’t for Heaven’s sake. I didn’t know you at first, I didn’t indeed. Good God! Mr. Davies, you wouldn’t ruin me? I’ll get it in a moment.”
+
+“You had better not lose any more time.”
+
+The man slunk piteously out of his own shop, and went into a back parlour. Dyson heard his trembling fingers fumbling with a bunch of keys, and the creak of an opening box. He came back presently with a small package neatly tied up in brown paper in his hands, and, still full of terror, handed it to Dyson.
+
+“I’m glad to be rid of it,” he said. “I’ll take no more jobs of this sort.”
+
+===Chinese===
+
+“我的好人，那种事我当然不会再做一遍。我的话你听得清清楚楚。你铺里有只钟，我看见了；一顶好的计时器，我毫不怀疑。好，按你自己的钟，给你一分钟。”
+
+那人困惑无措地四下张望；戴森觉得，该来横的了。
+
+“听着，特拉弗斯，时间快到了。你听说过 Q 吧，我想。记住：你的命攥在我手里。说！”
+
+戴森被自己的大胆的战果吓了一跳。那人又缩又瘪，吓出一身；汗淌下一张死灰的脸；他双手举在胸前。
+
+“戴维斯先生，戴维斯先生，别这么说——看老天的份上，别。我起先没认出您，真没认出。我的天！戴维斯先生，您不会毁了我吧？我这就去取。”
+
+“你最好别再耽搁。”
+
+那人可怜巴巴地溜出自己的铺子，进了后客厅。戴森听见他发抖的手指在一串钥匙里摸索，又听见开箱的吱呀。不多时他回来了，双手捧着一个小包，牛皮纸整整齐齐捆着；仍是满心恐惧，递给戴森。
+
+“能脱手我真高兴，”他说。“这种差事我再也不接了。”
+
+===Original===
+
+Dyson took the parcel and his stick, and walked out of the shop with a nod, turning round as he passed the door. Travers had sunk into his seat, his face still white with terror, with one hand over his eyes, and Dyson speculated a good deal as he walked rapidly away as to what queer chords those could be on which he had played so roughly. He hailed the first hansom he could see and drove home, and when he had lit his hanging lamp, and laid his parcel on the table, he paused for a moment, wondering on what strange thing the lamplight would soon shine. He locked his door, and cut the strings, and unfolded the paper layer after layer, and came at last to a small wooden box, simply but solidly made. There was no lock, and Dyson had simply to raise the lid, and as he did so he drew a long breath and started back. The lamp seemed to glimmer feebly like a single candle, but the whole room blazed with light﻿—and not with light alone, but with a thousand colours, with all the glories of some painted window; and upon the walls of his room and on the familiar furniture, the glow flamed back and seemed to flow again to its source, the little wooden box. For there upon a bed of soft wool lay the most splendid jewel, a jewel such as Dyson had never dreamed of, and within it shone the blue of far skies, and the green of the sea by the shore, and the red of the ruby, and deep violet rays, and in the middle of all it seemed aflame as if a fountain of fire rose up, and fell, and rose again with sparks like stars for drops. Dyson gave a long deep sigh, and dropped into his chair, and put his hands over his eyes to think. The jewel was like an opal, but from a long experience of the shopwindows he knew there was no such thing as an opal one-quarter or one-eighth of its size. He looked at the stone again, with a feeling that was almost awe, and placed it gently on the table under the lamp, and watched the wonderful flame that shone and sparkled in its centre, and then turned to the box, curious to know whether it might contain other marvels. He lifted the bed of wool on which the opal had reclined, and saw beneath, no more jewels, but a little old pocketbook, worn and shabby with use. Dyson opened it at the first leaf, and dropped the book again appalled. He had read the name of the owner, neatly written in blue ink:
+
+**Steven Black**, M.D.,
+
+Oranmore,
+
+Devon Road,
+
+Harlesden.
+
+===Chinese===
+
+戴森拿了包裹和手杖，点点头走出铺子，过门时又回头望了一眼。特拉弗斯瘫坐回座位，脸还是吓得雪白，一只手掩着眼。戴森快步走开，一路着实琢磨：他这通乱弹，弹的是哪几根古怪的弦。他招呼了望见的第一辆双轮马车回家；点亮吊灯，把包裹放上桌，他停了一刻，猜灯光很快要照见的会是什么怪东西。他锁上门，割断绳子，一层一层揭开纸，末了露出一支小木匣，做工简单而结实。没有锁；戴森只消掀开盖子；一掀之下，他深深吸气，倒退一步。灯像是弱成了一支残烛；可满屋爆出光来——不止是光，是千百种颜色，是一扇彩绘窗的全部辉煌；他房间的墙上、熟悉的家具上，那辉光熊熊地映回来，仿佛又流回它的源头——那支小木匣。因为软软一层羊毛上，卧着一件最华美的宝石，戴森做梦也未见过的宝石；它里面亮着远天的蓝、岸边海水的绿、红宝石的红、深深的紫罗兰的光；而正中央像烧着，仿佛一注火的泉升起来，落下去，又升起来，火花如星，滴落如珠。戴森长长深深叹了口气，跌坐进椅子，双手掩眼，想。这宝石像一颗蛋白石；可凭他多年看橱窗的经验，他知道世上没有四分之一、八分之一这个尺寸的蛋白石。他又看那石头，怀着近乎敬畏的感觉，轻轻把它摆在灯下的桌上，望着它中央那奇妙的、闪闪烁烁的火；然后转向木匣，好奇它还装不装着别的奇迹。他掀起蛋白石卧过的那层羊毛，看见底下再没有宝石，只有一本旧的小记事本，用得又破又寒碜。戴森翻开第一页，骇然把本子又跌落。他读到了物主的名字，蓝墨水端端正正写着：
+
+**史蒂文·布莱克**，医学博士，
+
+奥兰莫尔，
+
+德文路，
+
+哈勒斯登。
+
+===Original===
+
+It was several minutes before Dyson could bring himself to open the book a second time; he remembered the wretched exile in his garret; and his strange talk, and the memory too of the face he had seen at the window, and of what the specialist had said, surged up in his mind, and as he held his finger on the cover, he shivered, dreading what might be written within. When at last he held it in his hand, and turned the pages, he found that the first two leaves were blank, but the third was covered with clear, minute writing, and Dyson began to read with the light of the opal flaming in his eyes.
+
+===Chinese===
+
+过了好几分钟，戴森才提得起劲把本子第二次打开；他想起阁楼上那个凄惨的流亡者，想起他的怪谈，也想起他在窗口见过的那张脸，和那位专家说过的话；这一齐涌上心头；手指搭着封皮，他打了个寒噤，怕里面写着的东西。末了他把它拿在手里翻页：头两页空白；第三页密密写满清秀的小字；蛋白石的光焰在他眼里烧着，戴森开始读。
+
+### V / V
+
+### V / 
+===Original===
+
+“Ever since I was a young man”﻿—the record began﻿—“I devoted all my leisure and a good deal of time that ought to have been given to other studies to the investigation of curious and obscure branches of knowledge. What are commonly called the pleasures of life had never any attractions for me, and I lived alone in London, avoiding my fellow-students, and in my turn avoided by them as a man self-absorbed and unsympathetic. So long as I could gratify my desire of knowledge of a peculiar kind, knowledge of which the very existence is a profound secret to most men, I was intensely happy, and I have often spent whole nights sitting in the darkness of my room, and thinking of the strange world on the brink of which I trod. My professional studies, however, and the necessity of obtaining a degree, for some time forced my more obscure employment into the background, and soon after I had qualified I met Agnes, who became my wife. We took a new house in this remote suburb, and I began the regular routine of a sober practice, and for some months lived happily enough, sharing in the life about me, and only thinking at odd intervals of that occult science which had once fascinated my whole being. I had learnt enough of the paths I had begun to tread to know that they were beyond all expression difficult and dangerous, that to persevere meant in all probability the wreck of a life, and that they led to regions so terrible, that the mind of man shrinks appalled at the very thought. Moreover, the quiet and the peace I had enjoyed since my marriage had wiled me away to a great extent from places where I knew no peace could dwell. But suddenly﻿—I think indeed it was the work of a single night, as I lay awake on my bed gazing into the darkness﻿—suddenly, I say, the old desire, the former longing, returned, and returned with a force that had been intensified ten times by its absence; and when the day dawned and I looked out of the window, and saw with haggard eyes the sunrise in the east, I knew that my doom had been pronounced; that as I had gone far, so now I must go farther with unfaltering steps. I turned to the bed where my wife was sleeping peacefully, and lay down again, weeping bitter tears, for the sun had set on our happy life and had risen with a dawn of terror to us both.
+
+===Chinese===
+
+“我还年轻的时候起”——自述这样开头——“就把全部闲暇、还有许多本该给别门功课的时间，献给冷僻幽暗的知识的探究。寻常所谓人生的行乐，于我素来无味；我独自住在伦敦，避开同学们，也被他们避开，当作一个只顾自己不通人情的家伙。只要能满足我对一种特殊知识的渴望——其存在本身对多数人便是深藏的秘密——我便极度快活；我常常整夜坐在屋里的黑暗中，想着我脚边那个奇异世界的边缘。然而我的专业功课和考取学位的必要，一度把我那门幽暗的营生挤到背后；取得资格后不久，我遇见了阿格尼丝，她成了我的妻子。我们在这遥远的郊区赁了新居，我开始清醒诊务的寻常日课；有几个月过得相当快乐，参与着四周的生活，只是偶尔想起那门曾迷住我整个存在的隐秘科学。我起步走的那几条路，我已经学得够多，知道它们难以形容地艰险；坚持下去多半意味着一生的沉毁；它们通向的地界那样可怕，人的念头一碰就吓得缩回。何况婚后享有的安静与平安，已在很大程度上把我从那些我知道绝无平安的处所诱开。可是忽然——我确实想，那是一夜之间的事，我睁着眼躺在床上，望着黑暗——忽然，我说，旧的欲望、从前的渴望回来了，而且因了这番缺席，回来时猛了十倍；天亮时我望向窗外，用枯槁的眼看东方的日出，我知道我的判决下了；我既已走得远，如今就必须以不踌躇的步子走得更远。我转向妻子安睡的床，重新躺下，流着苦泪；太阳已落在我们的幸福生活上，又带着一个恐怖的黎明，为我们两个升起来。
+
+===Original===
+
+I will not set down here in minute detail what followed; outwardly I went about the day’s labour as before, saying nothing to my wife. But she soon saw that I had changed; I spent my spare time in a room which I had fitted up as a laboratory, and often I crept upstairs in the grey dawn of the morning, when the light of many lamps still glowed over London; and each night I had stolen a step nearer to that great abyss which I was to bridge over, the gulf between the world of consciousness and the world of matter. My experiments were many and complicated in their nature, and it was some months before I realized whither they all pointed, and when this was borne in upon me in a moment’s time, I felt my face whiten and my heart still within me. But the power to draw back, the power to stand before the doors that now opened wide before me and not to enter in, had long ago been absent; the way was closed, and I could only pass onward. My position was as utterly hopeless as that of the prisoner in an utter dungeon, whose only light is that of the dungeon above him; the doors were shut and escape was impossible. Experiment after experiment gave the same result, and I knew, and shrank even as the thought passed through my mind, that in the work I had to do there must be elements which no laboratory could furnish, which no scales could ever measure. In that work, from which even I doubted to escape with life, life itself must enter; from some human being there must be drawn that essence which men call the soul, and in its place (for in the scheme of the world there is no vacant chamber)﻿—in its place would enter in what the lips can hardly utter, what the mind cannot conceive without a horror more awful than the horror of death itself. And when I knew this, I knew also on whom this fate would fall; I looked into my wife’s eyes. Even at that hour, if I had gone out and taken a rope and hanged myself, I might have escaped, and she also, but in no other way. At last I told her all. She shuddered, and wept, and called on her dead mother for help, and asked me if I had no mercy, and I could only sigh. I concealed nothing from her; I told her what she would become, and what would enter in where her life had been; I told her of all the shame and of all the horror.
+
+===Chinese===
+
+此后的事，我不在此细录；表面上我照旧操持白日的营生，对妻子一字不提。可她不久就看出我变了；我把余暇都耗在一间布置成实验室的屋子里；常常，在灰蒙蒙的清晨，当万家灯火还亮在伦敦上空，我蹑手蹑脚上楼；每夜我向那道我必须跨过的深渊——意识的世界与物质的世界之间的鸿沟——又偷近一步。我的实验繁多而复杂；过了几个月我才明白它们全都指向哪里；当这一点在一瞬间灌进我心，我觉得脸白了，心停了。可退回的力量，站在那扇此刻向我敞开的门前而不进去的力量，早已不存在；路已封死，我只能向前。我的处境同一个黑牢囚徒一样绝望无门——他唯一的光是头顶上一层牢房的光；门都关了，逃脱无望。一次又一次的实验给出同一个结果；我知道了——念头掠过心里时我自己也缩了一下——在我必须做的这件活计里，必得有实验室供不起、天平称不出的元素。在这件连我都怀疑能否活着脱身的活计里，必须进入生命本身；必须从某个活人身上抽出人们称作灵魂的那种精粹；而它的位置上（因为世界的格局里没有空着的房间）——它的位置上会进来嘴唇几乎说不出、头脑一想便觉比死本身更可怕的恐怖。知道了这一点，我也就知道了这命运会落在谁身上；我望进我妻子的眼睛。哪怕在那一刻，我若出门寻一根绳子上吊，我还能逃脱，她也一样；再没有别的路。末了我对她全说了。她战栗，流泪，唤她死去的母亲来救，问我有没有一点慈悲；我只能叹气。我什么都没有瞒她；我告诉她她将变成什么，她的生命离开之后会进来什么；我把一切耻辱、一切恐怖都告诉了她。”
+
+===Original===
+
+You who will read this when I am dead﻿—if indeed I allow this record to survive﻿—you who have opened the box and have seen what lies there, if you could understand what lies hidden in that opal! For one night my wife consented to what I asked of her, consented with the tears running down her beautiful face, and hot shame flushing red over her neck and breast, consented to undergo this for me. I threw open the window, and we looked together at the sky and the dark earth for the last time; it was a fine starlight night, and there was a pleasant breeze blowing, and I kissed her on her lips, and her tears ran down upon my face. That night she came down to my laboratory, and there, with shutters bolted and barred down, with curtains drawn thick and close, so that the very stars might be shut out from the sight of that room, while the crucible hissed and boiled over the lamp, I did what had to be done, and led out what was no longer a woman. But on the table the opal flamed and sparkled with such light as no eyes of man have ever gazed on, and the rays of the flame that was within it flashed and glittered, and shone even to my heart. My wife had only asked one thing of me; that when there came at last what I had told her, I would kill her. I have kept that promise.”
+
+---
+
+There was nothing more. Dyson let the little pocketbook fall, and turned and looked again at the opal with its flaming inmost light, and then with unutterable irresistible horror surging up in his heart, grasped the jewel, and flung it on the ground, and trampled it beneath his heel. His face was white with terror as he turned away, and for a moment stood sick and trembling, and then with a start he leapt across the room and steadied himself against the door. There was an angry hiss, as of steam escaping under great pressure, and as he gazed, motionless, a volume of heavy yellow smoke was slowly issuing from the very centre of the jewel, and wreathing itself in snakelike coils above it. And then a thin white flame burst forth from the smoke, and shot up into the air and vanished; and on the ground there lay a thing like a cinder, black and crumbling to the touch.
+
+===Chinese===
+
+“你——在我死后读到这些的人（倘若我竟容这册子留存）——你——打开木匣、看见了里面躺着什么的人：但愿你能懂得那颗蛋白石里藏着什么！因为有一夜，我的妻子应允了我求她的事；应允时泪水流下她美丽的脸，滚烫的羞红烧过她的颈和胸；她应允为我受这一遭。我推开窗，我们最后望了一眼天空和黑黑的大地；那是个晴好的星夜，一阵宜人的微风；我吻她的唇，她的泪落在我的脸上。那夜她下到我的实验室；在那儿，百叶闩死窗闩牢，厚帘拉得严丝合缝，连星光也不许进那屋子的眼——坩埚在灯上嘶嘶滚沸——我做下了必须做的事，领出来的，已不再是一个女人。而桌上，蛋白石燃着、闪着人眼从未见过的光；它里面那团火的芒闪烁着、放着亮，一直照进我的心。我妻子只求过我一件事：当那件事终于来到时——我对她说过的那件——我要杀了她。这个诺言，我守住了。”
+
+---
+
+再没有别的了。戴森任那本小记事本落下，转身又看那颗蛋白石，看它至内燃烧的光；随后，一股不可抗拒的无从言说的恐怖涌上心头，他一把攥住宝石，摔在地上，用脚跟碾。转过身时他的脸白得怕人；有一刻，他恶心地发着抖立着；随即一惊，纵身跃过房间，扶住门稳住。只听一声怒嘶，像高压下逃逸的蒸汽；他一动不动地望着：一股浓重的黄烟正从宝石的正中央缓缓冒出，在它上方盘成蛇一样的圈。随后一道细白的火从烟里迸出，射上空中，没了；地上躺着一样东西，像一块焦炭，黑的，一碰即碎。
+
+## The White People / 白色人们
+===Original===
+
+
+
+===Chinese===
+
+白色人们
+
+### Prologue / 序章
+
+### Prologue /
+
+### Prologue /
+
+### Prologue / 
+===Original===
+
+“Sorcery and sanctity,” said Ambrose, “these are the only realities. Each is an ecstasy, a withdrawal from the common life.”
+
+Cotgrave listened, interested. He had been brought by a friend to this mouldering house in a northern suburb, through an old garden to the room where Ambrose the recluse dozed and dreamed over his books.
+
+“Yes,” he went on, “magic is justified of her children. There are many, I think, who eat dry crusts and drink water, with a joy infinitely sharper than anything within the experience of the ‘practical’ epicure.”
+
+“You are speaking of the saints?”
+
+“Yes, and of the sinners, too. I think you are falling into the very general error of confining the spiritual world to the supremely good; but the supremely wicked, necessarily, have their portion in it. The merely carnal, sensual man can no more be a great sinner than he can be a great saint. Most of us are just indifferent, mixed-up creatures; we muddle through the world without realizing the meaning and the inner sense of things, and, consequently, our wickedness and our goodness are alike second-rate, unimportant.”
+
+“And you think the great sinner, then, will be an ascetic, as well as the great saint?”
+
+“Great people of all kinds forsake the imperfect copies and go to the perfect originals. I have no doubt but that many of the very highest among the saints have never done a ‘good action’ (using the words in their ordinary sense). And, on the other hand, there have been those who have sounded the very depths of sin, who all their lives have never done an ‘ill deed.’ ”
+
+He went out of the room for a moment, and Cotgrave, in high delight, turned to his friend and thanked him for the introduction.
+
+“He’s grand,” he said. “I never saw that kind of lunatic before.”
+
+Ambrose returned with more whisky and helped the two men in a liberal manner. He abused the teetotal sect with ferocity, as he handed the seltzer, and pouring out a glass of water for himself, was about to resume his monologue, when Cotgrave broke in﻿—
+
+“I can’t stand it, you know,” he said, “your paradoxes are too monstrous. A man may be a great sinner and yet never do anything sinful! Come!”
+
+===Chinese===
+
+“巫术与圣洁（sanctity），”安布罗斯（Ambrose）说，“唯有这两样才是实在。各自都是一种出神，是从寻常生活里的一次退出。”
+
+科特格雷夫（Cotgrave）听得津津有味。是一位朋友把他带到北郊这座霉斑斑的老屋里来的，穿过一座旧园子，进了那位隐士安布罗斯对着书打盹做梦的房间。
+
+“是的，”他接着说，“法术凭它的儿女称义。我想，有许多人啃干面包皮、喝白水，那欢乐却比‘讲实际的’美食家体验过的任何东西都锋利无限倍。”
+
+“你说的是圣徒们？”
+
+“是的，也说的是罪人。我想你正落进一个极普遍的错误：把灵性世界局限于至善的人；可至恶的人，必然也有一份。纯粹的肉欲之人，成不了大圣徒，也同样成不了大罪人。我们大多数人不过是些不冷不热、混杂不清的造物；我们在这世上胡乱混过去，不识事物的意义与内蕴，于是我们的恶与我们的善一样，都是二流的，无关紧要。”
+
+“那么你认为，大罪人也像大圣徒一样，是个苦行者？”
+
+“一切伟大的人物都撇下不完善的摹本，去就完善的原本。我毫不怀疑，圣徒中最高处的那些人，有许多从未做过一件‘好事’（按这词的平常意义）。另一方面，也有人探测过罪孽的最深处，却终生没有做过一件‘恶行’。”
+
+他出去了一会儿，科特格雷夫喜不自胜，转向朋友，谢他引见。
+
+“他妙极了，”他说。“这种类型的疯子我从前还没见过。”
+
+安布罗斯端了更多威士忌回来，慷慨地款待两位。他递苏打水时，恶狠狠地把戒酒会那伙人臭骂了一通，又给自己斟了一杯白水，正要接着发他的长篇议论，科特格雷夫插嘴了——
+
+“你晓得，我受不住了，”他说，“你的悖论太骇人。一个人竟可以是大罪人，却从不做任何有罪的事！得了吧！”
+
+===Original===
+
+“You’re quite wrong,” said Ambrose. “I never make paradoxes; I wish I could. I merely said that a man may have an exquisite taste in Romanée Conti, and yet never have even smelt four ale. That’s all, and it’s more like a truism than a paradox, isn’t it? Your surprise at my remark is due to the fact that you haven’t realized what sin is. Oh, yes, there is a sort of connection between Sin with the capital letter, and actions which are commonly called sinful: with murder, theft, adultery, and so forth. Much the same connection that there is between the A, B, C and fine literature. But I believe that the misconception﻿—it is all but universal﻿—arises in great measure from our looking at the matter through social spectacles. We think that a man who does evil to *us* and to his neighbours must be very evil. So he is, from a social standpoint; but can’t you realize that Evil in its essence is a lonely thing, a passion of the solitary, individual soul? Really, the average murderer, *quâ* murderer, is not by any means a sinner in the true sense of the word. He is simply a wild beast that we have to get rid of to save our own necks from his knife. I should class him rather with tigers than with sinners.”
+
+“It seems a little strange.”
+
+“I think not. The murderer murders not from positive qualities, but from negative ones; he lacks something which non-murderers possess. Evil, of course, is wholly positive﻿—only it is on the wrong side. You may believe me that sin in its proper sense is very rare; it is probable that there have been far fewer sinners than saints. Yes, your standpoint is all very well for practical, social purposes; we are naturally inclined to think that a person who is very disagreeable to us must be a very great sinner! It is very disagreeable to have one’s pocket picked, and we pronounce the thief to be a very great sinner. In truth, he is merely an undeveloped man. He cannot be a saint, of course; but he may be, and often is, an infinitely better creature than thousands who have never broken a single commandment. He is a great nuisance to *us*, I admit, and we very properly lock him up if we catch him; but between his troublesome and unsocial action and evil﻿—Oh, the connection is of the weakest.”
+
+===Chinese===
+
+“你全错了，”安布罗斯说。“我从不做悖论；但愿我能。我只是说，一个人可以对罗曼尼·康帝（Romanée Conti）有极精微的品味，却从没闻过四便士麦酒的味道。仅此而已；这与其说像悖论，不如说像老生常谈，是不是？你听了我的话吃惊，是因为你还没有懂得罪是什么。哦，是的，大写的罪同那些通常称作有罪的行为——凶杀、偷盗、奸淫等等——之间，有一种联系。这联系同字母表同精美文学之间的联系差不多。可我相信，这个误解——几乎人人都有——很大程度上来自我们戴着社会的眼镜看这件事。我们以为，一个对我们、对他的邻人作恶的人，必定非常邪恶。从社会的立场看，他确实如此；可你难道不能明白，恶在其本质上是一件孤绝的东西，是孤独的、个体的灵魂的一种激情？说真的，寻常的杀人犯，就其为杀人犯而论，决不是这个词本来意义上的罪人。他不过是一头野兽，我们得除掉他，好保住自己的脖子不挨他的刀。我宁可把他归入虎一类，不归入罪人一类。”
+
+“这似乎有点怪。”
+
+“我看不怪。杀人犯杀人，不是凭积极的品性，而是凭消极的品性；他缺少一样不杀人的人具有的东西。恶当然完全是积极的——只是站错了边。你可以相信我：本来意义上的罪非常罕见；罪人多半比圣徒少得多，这很可能。是的，你的立场在实际的社会用途上完全成立；我们自然而然地倾向于认为，一个叫我们非常不痛快的人，必定是个非常大的罪人！口袋被扒叫人非常不痛快，于是我们宣判那扒手是个非常大的罪人。其实，他不过是一个没长成的人。他当然当不了圣徒；但他可能——而且往往——比成千上万一条诫命也不曾犯过的人好出无数倍。他对我们是大麻烦，我承认；抓到他，我们把他关起来也完全正当；可是在他那恼人的、反社会的行为同恶之间——哦，那联系是最薄弱不过的。”
+
+===Original===
+
+It was getting very late. The man who had brought Cotgrave had probably heard all this before, since he assisted with a bland and judicious smile, but Cotgrave began to think that his “lunatic” was turning into a sage.
+
+“Do you know,” he said, “you interest me immensely? You think, then, that we do not understand the real nature of evil?”
+
+“No, I don’t think we do. We overestimate it and we underestimate it. We take the very numerous infractions of our social ‘bylaws’﻿—the very necessary and very proper regulations which keep the human company together﻿—and we get frightened at the prevalence of ‘sin’ and ‘evil.’ But this is really nonsense. Take theft, for example. Have you any *horror* at the thought of Robin Hood, of the Highland caterans of the seventeenth century, of the moss-troopers, of the company promoters of our day?
+
+“Then, on the other hand, we underrate evil. We attach such an enormous importance to the ‘sin’ of meddling with our pockets (and our wives) that we have quite forgotten the awfulness of real sin.”
+
+“And what is sin?” said Cotgrave.
+
+“I think I must reply to your question by another. What would your feelings be, seriously, if your cat or your dog began to talk to you, and to dispute with you in human accents? You would be overwhelmed with horror. I am sure of it. And if the roses in your garden sang a weird song, you would go mad. And suppose the stones in the road began to swell and grow before your eyes, and if the pebble that you noticed at night had shot out stony blossoms in the morning?
+
+“Well, these examples may give you some notion of what sin really is.”
+
+“Look here,” said the third man, hitherto placid, “you two seem pretty well wound up. But I’m going home. I’ve missed my tram, and I shall have to walk.”
+
+Ambrose and Cotgrave seemed to settle down more profoundly when the other had gone out into the early misty morning and the pale light of the lamps.
+
+“You astonish me,” said Cotgrave. “I had never thought of that. If that is really so, one must turn everything upside down. Then the essence of sin really is﻿—”
+
+===Chinese===
+
+夜已经很深了。带科特格雷夫来的那位多半从前都听过，因为他只在一旁挂着温和得体的微笑；科特格雷夫却开始觉得，他那位“疯子”正在变成一位智者。
+
+“你可知道，”他说，“你让我兴味无穷？那么你认为，我们不懂恶的真正本性？”
+
+“不，我认为我们不懂。我们把它估高，又把它估低。我们把社会‘附则’——那些维系人类群体不散的十分必要、十分正当的规章——遭到的大量违犯，当作‘罪’与‘恶’的泛滥，吓坏了。其实这全是胡说。拿偷盗来说。想到罗宾汉、十七世纪苏格兰高地的牲口贼、沼泽骑匪、还有我们这个时代的股份公司发起人，你有什么恐怖感吗？
+
+“另一方面呢，我们又把恶估低了。我们把‘动我们的口袋（和我们的妻子）’这桩‘罪’看得无比重大，以致把真罪的可怕忘得一干二净。”
+
+“那么，罪是什么？”科特格雷夫说。
+
+“我想我只好用另一个问题来回答你。说正经的，如果你的猫或你的狗开口同你说话，用人的嗓音同你争辩，你会是什么感受？你会被恐怖淹没。这一点我敢断定。如果你园子里的玫瑰唱起一支怪歌，你会发疯。再设想路上的石头当着你的眼睛开始肿胀、生长，你夜里留意过的一颗石子，早晨竟开出了石头的花？
+
+“唔，这些例子或许可以让你约略知道，罪到底是什么。”
+
+“我说，”第三个人说——他一直安安静静——“你们俩像是聊得够足了。我可要回家了。电车误掉了，只好走路。”
+
+那人走进清晨的薄雾和路灯昏白的光里去之后，安布罗斯和科特格雷夫反倒像是坐得更沉了。
+
+“你叫我惊骇，”科特格雷夫说。“我从来没想过这个。倘若真是如此，一切都得翻个底朝天。那么，罪的本质其实是——”
+
+===Original===
+
+“In the taking of heaven by storm, it seems to me,” said Ambrose. “It appears to me that it is simply an attempt to penetrate into another and higher sphere in a forbidden manner. You can understand why it is so rare. There are few, indeed, who wish to penetrate into other spheres, higher or lower, in ways allowed or forbidden. Men, in the mass, are amply content with life as they find it. Therefore there are few saints, and sinners (in the proper sense) are fewer still, and men of genius, who partake sometimes of each character, are rare also. Yes; on the whole, it is, perhaps, harder to be a great sinner than a great saint.”
+
+“There is something profoundly unnatural about sin? Is that what you mean?”
+
+“Exactly. Holiness requires as great, or almost as great, an effort; but holiness works on lines that *were* natural once; it is an effort to recover the ecstasy that was before the Fall. But sin is an effort to gain the ecstasy and the knowledge that pertain alone to angels, and in making this effort man becomes a demon. I told you that the mere murderer is not *therefore* a sinner; that is true, but the sinner is sometimes a murderer. Gilles de Raiz is an instance. So you see that while the good and the evil are unnatural to man as he now is﻿—to man the social, civilized being﻿—evil is unnatural in a much deeper sense than good. The saint endeavours to recover a gift which he has lost; the sinner tries to obtain something which was never his. In brief, he repeats the Fall.”
+
+“But are you a Catholic?” said Cotgrave.
+
+“Yes; I am a member of the persecuted Anglican Church.”
+
+“Then, how about those texts which seem to reckon as sin that which you would set down as a mere trivial dereliction?”
+
+“Yes; but in one place the word ‘sorcerers’ comes in the same sentence, doesn’t it? That seems to me to give the keynote. Consider: can you imagine for a moment that a false statement which saves an innocent man’s life is a sin? No; very good, then, it is not the mere liar who is excluded by those words; it is, above all, the ‘sorcerers’ who use the material life, who use the failings incidental to material life as instruments to obtain their infinitely wicked ends. And let me tell you this: our higher senses are so blunted, we are so drenched with materialism, that we should probably fail to recognize real wickedness if we encountered it.”
+
+===Chinese===
+
+“在我看来，是用强攻夺取天国，”安布罗斯说。“依我看，罪不过是以被禁止的方式，闯入另一个更高的领域的图谋。你就能明白它为什么这样稀少。的确，想闯入别的领域——或高或低，或以被允许或被禁止的方式——的人，本来就少。芸芸众生，对眼下的生活已够满足。所以圣徒少，罪人（本来意义上的）更少，而天才——有时兼有这两种品格——也同样稀少。是的；大体说来，做一个大罪人，恐怕比做一个大圣徒更难。”
+
+“罪里有种深度的反自然？你是这个意思？”
+
+“正是。圣洁需要同样大、或几乎同样大的努力；但圣洁循着的路线是从前自然过的路线；它是一种努力，要收回堕落（the Fall）之前的那份出神。而罪是一种努力，要攫取唯有天使才配有的出神与知识；人作这努力时，就成了魔。我告诉过你，单是杀人犯并不因此就是罪人；这是真的；可罪人有时是杀人犯。吉尔·德·雷便是一例。于是你明白：善与恶，对如今的人——社会的、文明的人——都是反自然的；而恶的反自然，比善深刻得多。圣徒力求收回一件他失落的恩赐；罪人却想夺得一件从来不曾属于他的东西。简言之，他把堕落重演了一遍。”
+
+“可你是天主教徒吗？”科特格雷夫说。
+
+“是；我是受迫害的英国国教会的一员。”
+
+“那么，那些似乎把你所谓区区小过失也算作罪的经文，又怎么说？”
+
+“是的；可有一处，‘行巫术的’这个词同在一句话里，不是吗？依我看，这正是主音。想想：一句救了无辜者性命的假话，你能有一刻想象它是罪吗？不能；很好，那么被那些话排除在外的，就不是单说谎的人；首先被排除的，是那些‘行巫术的’，他们利用物质的生活，利用物质生活附带的一切弱点作工具，去达到他们无限邪恶的目的。再告诉你一句：我们更高的感官已经钝了，我们浸透了物质主义，倘若真撞上实在的邪恶，我们多半认不出它。”
+
+===Original===
+
+“But shouldn’t we experience a certain horror﻿—a terror such as you hinted we would experience if a rose tree sang﻿—in the mere presence of an evil man?”
+
+“We should if we were natural: children and women feel this horror you speak of, even animals experience it. But with most of us convention and civilization and education have blinded and deafened and obscured the natural reason. No, sometimes we may recognize evil by its hatred of the good﻿—one doesn’t need much penetration to guess at the influence which dictated, quite unconsciously, the ‘Blackwood’ review of Keats﻿—but this is purely incidental; and, as a rule, I suspect that the Hierarchs of Tophet pass quite unnoticed, or, perhaps, in certain cases, as good but mistaken men.”
+
+“But you used the word ‘unconscious’ just now, of Keats’ reviewers. Is wickedness ever unconscious?”
+
+“Always. It must be so. It is like holiness and genius in this as in other points; it is a certain rapture or ecstasy of the soul; a transcendent effort to surpass the ordinary bounds. So, surpassing these, it surpasses also the understanding, the faculty that takes note of that which comes before it. No, a man may be infinitely and horribly wicked and never suspect it. But I tell you, evil in this, its certain and true sense, is rare, and I think it is growing rarer.”
+
+“I am trying to get hold of it all,” said Cotgrave. “From what you say, I gather that the true evil differs generically from that which we call evil?”
+
+===Chinese===
+
+“可我们面对一个恶人时，难道不该感到某种恐怖——就像你暗示的、玫瑰树唱歌时我们会感到的那种？”
+
+“倘若我们是自然的，就该感到：孩子和女人感觉得到你说的这种恐怖，连动物也体验得到。可我们大多数人，被习俗、文明和教育弄得又瞎又聋，遮蔽了天然的理性。不，有时我们可以凭它对善的憎恨认出恶来——不必多大的眼力，就能猜到是哪种影响力、全然不觉地口授了《布莱克伍德》杂志对济慈的那篇评论——可这纯属偶然；而且照例，我怀疑托斐特的诸魔王（Hierarchs of Tophet）来来去去全无人察觉，或者，在某些情形里，被当作好人，只是走错了路的好人。”
+
+“可你刚才用了‘不觉地’这个词，说济慈的评论者们。恶竟会是不自觉的吗？”
+
+“永远是。必然如此。在这一点上，同在其他各点上一样，它像圣洁，也像天才；它是灵魂的一种销魂或出神；是一种超越性的努力，要越过寻常的界线。于是，越过了这些界线，它也越过了理解力——那个记录眼前之事的官能。不，一个人可以恶到无穷、恶到可怕，而从不疑心自己恶。可我告诉你，这种确定而真正意义上的恶，是稀少的，而且我想，正越来越稀少。”
+
+“我在尽力把它整个抓住，”科特格雷夫说。“照你的话听来，真正的恶同我们叫作恶的东西，是属类上的不同？”
+
+===Original===
+
+“Quite so. There is, no doubt, an analogy between the two; a resemblance such as enables us to use, quite legitimately, such terms as the ‘foot of the mountain’ and the ‘leg of the table.’ And, sometimes, of course, the two speak, as it were, in the same language. The rough miner, or ‘puddler,’ the untrained, undeveloped ‘tiger-man,’ heated by a quart or two above his usual measure, comes home and kicks his irritating and injudicious wife to death. He is a murderer. And Gilles de Raiz was a murderer. But you see the gulf that separates the two? The ‘word,’ if I may so speak, is accidentally the same in each case, but the ‘meaning’ is utterly different. It is flagrant ‘Hobson Jobson’ to confuse the two, or rather, it is as if one supposed that Juggernaut and the Argonauts had something to do etymologically with one another. And no doubt the same weak likeness, or analogy, runs between all the ‘social’ sins and the real spiritual sins, and in some cases, perhaps, the lesser may be ‘schoolmasters’ to lead one on to the greater﻿—from the shadow to the reality. If you are anything of a Theologian, you will see the importance of all this.”
+
+“I am sorry to say,” remarked Cotgrave, “that I have devoted very little of my time to theology. Indeed, I have often wondered on what grounds theologians have claimed the title of Science of Sciences for their favourite study; since the ‘theological’ books I have looked into have always seemed to me to be concerned with feeble and obvious pieties, or with the kings of Israel and Judah. I do not care to hear about those kings.”
+
+Ambrose grinned.
+
+“We must try to avoid theological discussion,” he said. “I perceive that you would be a bitter disputant. But perhaps the ‘dates of the kings’ have as much to do with theology as the hobnails of the murderous puddler with evil.”
+
+“Then, to return to our main subject, you think that sin is an esoteric, occult thing?”
+
+===Chinese===
+
+“正是。两者之间无疑有一种类比；一种相像，使我们能完全合法地使用‘山脚’‘桌腿’这类说法。当然，有时两者仿佛说着同一种语言。粗野的矿工，或者搅炼工，那没受训练、没长开的‘虎人’，多灌了一两夸脱、过了平常的量，回到家，把那惹他心烦、又不知轻重的老婆踢死了。他是杀人犯。吉尔·德·雷也是杀人犯。可你看见隔开两者的深渊了吗？‘词’，容我这样说，在两案中偶然相同，‘意义’却全然不同。把两者混为一谈，就是明晃晃的‘霍布森-乔布森’（Hobson Jobson）；或者说，就仿佛有人设想阇罗车（Juggernaut）和阿尔戈英雄（Argonauts）在词源上有什么相干。无疑，同样的浅薄相像、或曰类比，也贯穿在一切‘社会性’的罪过同真正的属灵的罪之间；在某些情形里，较小的或许还是‘启蒙师傅’，引人走向较大的——从影子到实体。你若算得上半个神学家，就会看出这一切的紧要。”
+
+“很遗憾，”科特格雷夫说，“我在神学上花的时间极少。说真的，我常纳闷神学家们凭什么给他们心爱的学问争来‘诸学之学’的名号；因为我翻过的那些‘神学’书，在我看来关心的总是些苍白浅露的虔敬话，不然就是以色列和犹大的列王。那些王的事我不爱听。”
+
+安布罗斯咧嘴一笑。
+
+“我们得设法避免神学讨论，”他说。“我看得出你会是个厉害的论敌。不过，‘列王的年代’同神学的关系，或许也就同那杀人的搅炼工鞋上的平头钉同恶的关系一样。”
+
+“那么，回到正题：你认为罪是一件秘传的、隐秘的事？”
+
+===Original===
+
+“Yes. It is the infernal miracle as holiness is the supernal. Now and then it is raised to such a pitch that we entirely fail to suspect its existence; it is like the note of the great pedal pipes of the organ, which is so deep that we cannot hear it. In other cases it may lead to the lunatic asylum, or to still stranger issues. But you must never confuse it with mere social misdoing. Remember how the Apostle, speaking of the ‘other side,’ distinguishes between ‘charitable’ actions and charity. And as one may give all one’s goods to the poor, and yet lack charity; so, remember, one may avoid every crime and yet be a sinner.”
+
+“Your psychology is very strange to me,” said Cotgrave, “but I confess I like it, and I suppose that one might fairly deduce from your premises the conclusion that the real sinner might very possibly strike the observer as a harmless personage enough?”
+
+“Certainly; because the true evil has nothing to do with social life or social laws, or if it has, only incidentally and accidentally. It is a lonely passion of the soul﻿—or a passion of the lonely soul﻿—whichever you like. If, by chance, we understand it, and grasp its full significance, then, indeed, it will fill us with horror and with awe. But this emotion is widely distinguished from the fear and the disgust with which we regard the ordinary criminal, since this latter is largely or entirely founded on the regard which we have for our own skins or purses. We hate a murderer, because we know that we should hate to be murdered, or to have anyone that we like murdered. So, on the ‘other side,’ we venerate the saints, but we don’t ‘like’ them as we like our friends. Can you persuade yourself that you would have ‘enjoyed’ St. Paul’s company? Do you think that you and I would have ‘got on’ with Sir Galahad?
+
+“So with the sinners, as with the saints. If you met a very evil man, and recognized his evil; he would, no doubt, fill you with horror and awe; but there is no reason why you should ‘dislike’ him. On the contrary, it is quite possible that if you could succeed in putting the sin out of your mind you might find the sinner capital company, and in a little while you might have to reason yourself back into horror. Still, how awful it is. If the roses and the lilies suddenly sang on this coming morning; if the furniture began to move in procession, as in De Maupassant’s tale!”
+
+===Chinese===
+
+“是。它是地狱的奇迹，正如圣洁是天堂的奇迹。有时它被推到那样一个高度，以致我们全然疑心不到它的存在；就像管风琴大踏板音管的声音，低到我们听不见。在别的情形里，它或许通向疯人院，或通向更奇怪的结局。但你千万不可把它同单纯的社会过失混为一谈。记得使徒讲到‘那一边’时，怎样区分‘慈善的’行为同爱心本身。人可以把一切财物施给穷人，却仍没有爱心；同样，记住，人可以避开每一桩罪行，却仍是个罪人。”
+
+“你的心理学在我看来很奇特，”科特格雷夫说，“但我承认我喜欢；而我想，从你的前提大可以推出一个结论：真正的罪人，在旁观者眼里，很可能显得是个全然无害的人物？”
+
+“当然；因为真正的恶同社会生活、社会法律毫不相干，即便有，也只是偶然又偶然。它是灵魂的一种孤独的激情——或者说，孤独的灵魂的一种激情——随你挑。倘若我们碰巧懂得了它，把握了它的全部意义，那么，它确实会叫我们充满恐怖与敬畏。可这种情感，同我们看待寻常罪犯时的恐惧与憎恶，大不相同；后者多半或全部建立在我们对自己皮肉和钱袋的顾惜上。我们恨杀人犯，因为我们知道自己不愿意被杀，也不愿意喜欢的任何人被杀。同样，在‘那一边’，我们敬重圣徒，可我们不像喜欢朋友那样‘喜欢’他们。你能说服自己，说你同圣保罗相处会‘愉快’吗？你以为你我同加拉哈德爵士能‘处得来’吗？
+
+“罪人也是如此，同圣徒一样。倘若你遇见一个非常恶的人，又认出了他的恶；无疑，他会叫你充满恐怖与敬畏；可你并没有理由‘讨厌’他。相反，倘若你能把那罪从心里排除出去，你很可能发现这罪人是极好的伴侣，过不了多久，你恐怕还得对自己讲一番道理，才把恐怖找回来。可它到底是何等可怕啊。倘若明天早晨，玫瑰和百合突然唱起歌来；倘若家具开始列队行进，像莫泊桑那篇小说里写的那样！”
+
+===Original===
+
+“I am glad you have come back to that comparison,” said Cotgrave, “because I wanted to ask you what it is that corresponds in humanity to these imaginary feats of inanimate things. In a word﻿—what is sin? You have given me, I know, an abstract definition, but I should like a concrete example.”
+
+“I told you it was very rare,” said Ambrose, who appeared willing to avoid the giving of a direct answer. “The materialism of the age, which has done a good deal to suppress sanctity, has done perhaps more to suppress evil. We find the earth so very comfortable that we have no inclination either for ascents or descents. It would seem as if the scholar who decided to ‘specialize’ in Tophet, would be reduced to purely antiquarian researches. No palæontologist could show you a *live* pterodactyl.”
+
+“And yet you, I think, have ‘specialized,’ and I believe that your researches have descended to our modern times.”
+
+“You are really interested, I see. Well, I confess, that I have dabbled a little, and if you like I can show you something that bears on the very curious subject we have been discussing.”
+
+Ambrose took a candle and went away to a far, dim corner of the room. Cotgrave saw him open a venerable bureau that stood there, and from some secret recess he drew out a parcel, and came back to the window where they had been sitting.
+
+Ambrose undid a wrapping of paper, and produced a green pocketbook.
+
+“You will take care of it?” he said. “Don’t leave it lying about. It is one of the choicer pieces in my collection, and I should be very sorry if it were lost.”
+
+He fondled the faded binding.
+
+“I knew the girl who wrote this,” he said. “When you read it, you will see how it illustrates the talk we have had tonight. There is a sequel, too, but I won’t talk of that.”
+
+===Chinese===
+
+“很高兴你又回到那个比方，”科特格雷夫说，“因为我正想问你：人心人事里，同这些无生命之物的假想行径相对应的，究竟是什么？一句话——罪是什么？我知道你已给了我一个抽象的定义，可我想要一个具体的例子。”
+
+“我告诉过你，它非常稀少，”安布罗斯说，他显然想回避正面的回答。“这个时代的物质主义，压制圣洁出了大力，压制恶出的力恐怕更大。我们觉得这地上太舒服了，上升下降的兴致都没有了。看来，哪位学者若决定‘专攻’托斐特，只好去做纯古董式的研究。没有哪位古生物学家能给你看一只活的翼指龙。”
+
+“可你，我想，已经‘专了攻’，而且我相信，你的研究一直下探到了我们这个时代。”
+
+“我看你是真有兴趣。好吧，我承认，我稍稍涉猎过一点；你若愿意，我可以给你看一样东西，同我们今晚讨论的这个非常古怪的题目正有关涉。”
+
+安布罗斯端起一支蜡烛，走到房间远处一个幽暗的角落。科特格雷夫看见他打开立在那里的一张古旧的写字台，从某个暗屉里摸出一个包裹，回到他们方才坐着的窗前。
+
+安布罗斯解开纸包，取出一本绿色的袖珍簿。
+
+“你会好好保管吧？”他说。“别随手乱放。这是我的藏品里顶精的一件，要是丢了，我会非常心疼。”
+
+他抚着那褪了色的封皮。
+
+“写这本子的那个姑娘，我认识，”他说。“你读了就会明白，它怎样印证了我们今晚的谈话。这后面还有一段下文，可我不愿谈它。”
+
+===Original===
+
+“There was an odd article in one of the reviews some months ago,” he began again, with the air of a man who changes the subject. “It was written by a doctor﻿—Dr. Coryn, I think, was the name. He says that a lady, watching her little girl playing at the drawing-room window, suddenly saw the heavy sash give way and fall on the child’s fingers. The lady fainted, I think, but at any rate the doctor was summoned, and when he had dressed the child’s wounded and maimed fingers he was summoned to the mother. She was groaning with pain, and it was found that three fingers of her hand, corresponding with those that had been injured on the child’s hand, were swollen and inflamed, and later, in the doctor’s language, purulent sloughing set in.”
+
+Ambrose still handled delicately the green volume.
+
+“Well, here it is,” he said at last, parting with difficulty, it seemed, from his treasure.
+
+“You will bring it back as soon as you have read it,” he said, as they went out into the hall, into the old garden, faint with the odour of white lilies.
+
+There was a broad red band in the east as Cotgrave turned to go, and from the high ground where he stood he saw that awful spectacle of London in a dream.
+
+===Chinese===
+
+“几个月前，有本评论刊物上登过一篇奇怪的文章，”他又开口了，一副换话题的神气。“作者是位医生——我想名字是科林医生。他说，有位太太看着她的小女儿在客厅窗前玩，忽然看见沉重的窗框脱了轨，砸在孩子手指上。那位太太晕了过去——我想是这样；反正医生请来了，等他给孩子受伤残缺的手指包扎好，又被请去看母亲。她正痛得呻吟，人们发现，她手上同孩子受伤手指相对应的三根手指，肿了，发炎了，随后——用医生的话说——出现了化脓性溃烂。”
+
+安布罗斯仍旧温柔地摩挲着那本绿簿子。
+
+“好吧，就是这个了，”他终于说，同他的珍藏分手，像是分得很艰难。
+
+“读完立刻送回来，”他说；这时他们走进门厅，走进那飘着淡淡白百合香气的旧园子。
+
+科特格雷夫转身要走时，东方横着一道宽阔的红光；从他站的高地上，他望见了伦敦——那如在梦中的骇人景象。
+
+### The Green Book / 绿皮书
+
+### The Green Book /
+
+### The Green Book /
+
+### The Green Book / 
+===Original===
+
+The morocco binding of the book was faded, and the colour had grown faint, but there were no stains nor bruises nor marks of usage. The book looked as if it had been bought “on a visit to London” some seventy or eighty years ago, and had somehow been forgotten and suffered to lie away out of sight. There was an old, delicate, lingering odour about it, such an odour as sometimes haunts an ancient piece of furniture for a century or more. The end-papers, inside the binding, were oddly decorated with coloured patterns and faded gold. It looked small, but the paper was fine, and there were many leaves, closely covered with minute, painfully formed characters.
+
+===Chinese===
+
+这本子的摩洛哥皮封面褪了色，颜色淡了下去，却没有污渍，没有磕碰，没有翻用的痕迹。它像是七八十年前“来伦敦游玩”时买的，不知怎么就被忘掉，搁在了一处看不见的地方。它带着一股陈年的、幽微的、缠绵不去的气味，像有时一件古老公寓家具上一百年也不散的那种气味。封面里面的环衬，古怪地饰着彩色的花纹和褪色的金。它看着小，纸却细，页数很多，密密麻麻写满了极小的、一笔一画都吃力的字。
+
+===Original===
+
+I found this book (the manuscript began) in a drawer in the old bureau that stands on the landing. It was a very rainy day and I could not go out, so in the afternoon I got a candle and rummaged in the bureau. Nearly all the drawers were full of old dresses, but one of the small ones looked empty, and I found this book hidden right at the back. I wanted a book like this, so I took it to write in. It is full of secrets. I have a great many other books of secrets I have written, hidden in a safe place, and I am going to write here many of the old secrets and some new ones; but there are some I shall not put down at all. I must not write down the real names of the days and months which I found out a year ago, nor the way to make the Aklo letters, or the Chian language, or the great beautiful Circles, nor the Mao Games, nor the chief songs. I may write something about all these things but not the way to do them, for peculiar reasons. And I must not say who the Nymphs are, or the Dôls, or Jeelo, or what *voolas* mean. All these are most secret secrets, and I am glad when I remember what they are, and how many wonderful languages I know, but there are some things that I call the secrets of the secrets of the secrets that I dare not think of unless I am quite alone, and then I shut my eyes, and put my hands over them and whisper the word, and the Alala comes. I only do this at night in my room or in certain woods that I know, but I must not describe them, as they are secret woods. Then there are the Ceremonies, which are all of them important, but some are more delightful than others﻿—there are the White Ceremonies, and the Green Ceremonies, and the Scarlet Ceremonies. The Scarlet Ceremonies are the best, but there is only one place where they can be performed properly, though there is a very nice imitation which I have done in other places. Besides these, I have the dances, and the Comedy, and I have done the Comedy sometimes when the others were looking, and they didn’t understand anything about it. I was very little when I first knew about these things.
+
+===Chinese===
+
+我找到这本簿子（手稿是这样开头的）是在楼梯口那张旧写字台的一个抽屉里。那天下大雨，我出不去，下午便点了支蜡烛去翻写字台。差不多所有的抽屉都塞满旧衣裳，只有一个小抽屉看着是空的，我发现这本簿子就藏在最里头。我正想要一本这样的簿子，就拿来写了。它里面全是秘密。我还写过许多别的秘密簿，藏在安全的地方；我要在这里写下许多旧秘密，也写一些新的；可有些秘密我根本不会写下来。一年前我发现了日子和月份的真名字，还有阿克洛字母（Aklo letters）的做法、奇安语（Chian）、又大又美的圆环、毛游戏（Mao Games）、还有主要的歌——这些我都不能写。这些事我都可以写一点，但不能写做法，因为有特别的缘故。还有宁芙们是谁、多尔斯（Dôls）是谁、吉洛（Jeelo）是什么、沃拉斯（voolas）是什么意思，我也都不能说。全都是最秘密的秘密；我一想起它们是什么、想起我懂多少种奇妙的语言，就很欢喜。可有些东西，我叫它们秘密中秘密中的秘密，不是独自一人的时候，我连想都不敢想；那时我就闭上眼睛，用手捂住它们，低声说出那个词，阿啦啦（Alala）就来了。这种事我只在夜里自己房间里做，或在几处我认识的林子里做；可那些林子我不能描写，因为是秘密的林子。还有各种仪典，全都重要，有些却比别的更叫人欢喜——有白色仪典，有绿色仪典，有猩红仪典。猩红仪典最好，可只有一个地方能做得地道，不过在别处我做过一种很好的模仿。此外我还有各种舞，还有那出喜剧；有时别人看着，我也演过喜剧，他们一点儿也不懂。我头一回知道这些事的时候，还很小很小。
+
+===Original===
+
+When I was very small, and mother was alive, I can remember remembering things before that, only it has all got confused. But I remember when I was five or six I heard them talking about me when they thought I was not noticing. They were saying how queer I was a year or two before, and how nurse had called my mother to come and listen to me talking all to myself, and I was saying words that nobody could understand. I was speaking the Xu language, but I only remember a very few of the words, as it was about the little white faces that used to look at me when I was lying in my cradle. They used to talk to me, and I learnt their language and talked to them in it about some great white place where they lived, where the trees and the grass were all white, and there were white hills as high up as the moon, and a cold wind. I have often dreamed of it afterwards, but the faces went away when I was very little. But a wonderful thing happened when I was about five. My nurse was carrying me on her shoulder; there was a field of yellow corn, and we went through it, it was very hot. Then we came to a path through a wood, and a tall man came after us, and went with us till we came to a place where there was a deep pool, and it was very dark and shady. Nurse put me down on the soft moss under a tree, and she said: “She can’t get to the pond now.” So they left me there, and I sat quite still and watched, and out of the water and out of the wood came two wonderful white people, and they began to play and dance and sing. They were a kind of creamy white like the old ivory figure in the drawing-room; one was a beautiful lady with kind dark eyes, and a grave face, and long black hair, and she smiled such a strange sad smile at the other, who laughed and came to her. They played together, and danced round and round the pool, and they sang a song till I fell asleep. Nurse woke me up when she came back, and she was looking something like the lady had looked, so I told her all about it, and asked her why she looked like that. At first she cried, and then she looked very frightened, and turned quite pale. She put me down on the grass and stared at me, and I could see she was shaking all over. Then she said I had been dreaming, but I knew I hadn’t. Then she made me promise not to say a word about it to anybody, and if I did I should be thrown into the black pit.
+
+===Chinese===
+
+我很小的时候，妈妈还在世，我能记得在那之前记得的事，只是全都搅混了。可我记得五六岁时，有一回他们当我没在意，说起我来。他们说一两年前我多么古怪，保姆怎样叫妈妈来听我一个人自言自语，说的字谁也听不懂。我说的是徐语（Xu），可那些字我只记得很少几个了，因为它讲的是那些小白脸儿——我躺在摇篮里时，它们常来望我。它们从前同我说话，我学会了它们的语言，用那语言同它们谈它们住的那个大白的地方：那里的树和草全是白的，有白山，高到月亮上，还有冷风。后来我常梦见它，可那些脸儿在我很小的时候就走了。可是在我五岁上下，发生了一件奇妙的事。保姆把我扛在肩上；有一片黄麦子地，我们从中间穿过去，天很热。随后我们走进林中一条小路，一个高个子的男人跟上来，同我们一路走，走到一个有深水潭的地方，那里又暗又荫凉。保姆把我放在树下的软苔藓上，说：“这下她爬不到潭边了。”他们把我撂在那儿，我一动不动地坐着看；从水里、从林子里，出来两个奇妙的白色人，他们开始玩耍、跳舞、唱歌。他们是一种奶油似的白，像客厅里那座老象牙雕像；一位是美丽的太太，有和气的黑眼睛，端庄的脸，长长的黑头发；她朝另一位微笑，那笑那么奇怪、那么忧伤，那一位笑着朝她走去。他们一起玩，围着水潭转圈跳舞，唱了一支歌，唱到我睡着。保姆回来把我弄醒，她那神情有几分像那位太太，我便把这事全告诉了她，问她为什么那副样子。起先她哭了，随后她显得很害怕，脸都白了。她把我放到草地上，直勾勾盯着我，我看得见她浑身发抖。随后她说我是在做梦，可我知道不是。随后她叫我起誓，这事一个字也不对任何人讲；要是讲了，就要被扔进黑坑里去。
+
+===Original===
+
+I was not frightened at all, though nurse was, and I never forgot about it, because when I shut my eyes and it was quite quiet, and I was all alone, I could see them again, very faint and far away, but very splendid; and little bits of the song they sang came into my head, but I couldn’t sing it.
+
+===Chinese===
+
+我一点也不怕，虽然保姆怕；这事我从来没有忘掉，因为每当我闭上眼睛、四下很静、独自一人的时候，我就能再看见他们，很淡、很远，却非常华美；他们唱的那支歌的小小片段会进到我脑袋里来，可我唱不出来。
+
+===Original===
+
+I was thirteen, nearly fourteen, when I had a very singular adventure, so strange that the day on which it happened is always called the White Day. My mother had been dead for more than a year, and in the morning I had lessons, but they let me go out for walks in the afternoon. And this afternoon I walked a new way, and a little brook led me into a new country, but I tore my frock getting through some of the difficult places, as the way was through many bushes, and beneath the low branches of trees, and up thorny thickets on the hills, and by dark woods full of creeping thorns. And it was a long, long way. It seemed as if I was going on for ever and ever, and I had to creep by a place like a tunnel where a brook must have been, but all the water had dried up, and the floor was rocky, and the bushes had grown overhead till they met, so that it was quite dark. And I went on and on through that dark place; it was a long, long way. And I came to a hill that I never saw before. I was in a dismal thicket full of black twisted boughs that tore me as I went through them, and I cried out because I was smarting all over, and then I found that I was climbing, and I went up and up a long way, till at last the thicket stopped and I came out crying just under the top of a big bare place, where there were ugly grey stones lying all about on the grass, and here and there a little twisted, stunted tree came out from under a stone, like a snake. And I went up, right to the top, a long way. I never saw such big ugly stones before; they came out of the earth some of them, and some looked as if they had been rolled to where they were, and they went on and on as far as I could see, a long, long way. I looked out from them and saw the country, but it was strange. It was winter time, and there were black terrible woods hanging from the hills all round; it was like seeing a large room hung with black curtains, and the shape of the trees seemed quite different from any I had ever seen before. I was afraid. Then beyond the woods there were other hills round in a great ring, but I had never seen any of them; it all looked black, and everything had a voor over it. It was all so still and silent, and the sky was heavy and grey and sad, like a wicked voorish dome in Deep Dendo. I went on into the dreadful rocks. There were hundreds and hundreds of them.
+
+===Chinese===
+
+我十三岁、快十四岁的时候，遭了一场非常离奇的奇遇，离奇得那么厉害，出事的那一天后来一直被叫作白日。我妈妈已经死了一年多，上午我有功课，下午他们许我出去散步。那天下午我走了一条新路，一条小溪把我引进一片新的地方；可穿过几处难走的地方时我把裙子撕破了，因为一路尽是树丛，要从低垂的树枝底下过，要爬山上多刺的灌木丛，还要沿着一座座黑树林走，林里满是爬蔓的荆棘。那是好长好长的路。仿佛我一直走啊走，永远走不到头；我还得爬过一段像隧道的地方，那里从前准是一条溪，水全干了，底下是石头，上头的灌木长到合了拢，里头黑透了。我在那黑地方走啊走；好长好长的路。我到了一座从前从没见过的小山。我在一片凄惨的灌木丛里，满是一根根拧黑了的枝子，穿过去时把我刮得生疼，我哭喊起来，因为浑身火辣辣的；随后我发觉自己在往上爬，爬了好长一段，末了灌木丛到头了，我哭着钻出来，正好在一大片光秃秃的高地的顶底下，那里丑陋的灰石头东一块西一块躺在草上，偶尔有一棵拧巴的、长不大的小树从石头底下钻出来，像一条蛇。我往上走，一直走到顶，好长的路。我从前从没见过那样又大又丑的石头；有的从地里长出来，有的像是被滚到了它待的地方，一直铺下去，望到多远是多远，好长好长的路。我从石头中间望出去，看见了四下的乡野，可它怪得很。那时是冬天，一圈山崖上垂挂着黑黢黢的可怕树林；就像看一间挂满黑帘子的大屋子，树的形状同我从前见过的全都不同。我害怕了。树林再往外，还有别的山，围成大大的一圈，可那些山我一座也没见过；一切看着都是黑的，样样东西都罩着一层沃尔（voor）。四下那么静、那么无声，天又重又灰又愁，像深登多（Deep Dendo）里一顶邪恶的、沃尔似的穹顶。我往那些可怕的石头里走去。它们有成百上千块。
+
+===Original===
+
+Some were like horrid-grinning men; I could see their faces as if they would jump at me out of the stone, and catch hold of me, and drag me with them back into the rock, so that I should always be there. And there were other rocks that were like animals, creeping, horrible animals, putting out their tongues, and others were like words that I could not say, and others like dead people lying on the grass. I went on among them, though they frightened me, and my heart was full of wicked songs that they put into it; and I wanted to make faces and twist myself about in the way they did, and I went on and on a long way till at last I liked the rocks, and they didn’t frighten me any more. I sang the songs I thought of; songs full of words that must not be spoken or written down. Then I made faces like the faces on the rocks, and I twisted myself about like the twisted ones, and I lay down flat on the ground like the dead ones, and I went up to one that was grinning, and put my arms round him and hugged him. And so I went on and on through the rocks till I came to a round mound in the middle of them. It was higher than a mound, it was nearly as high as our house, and it was like a great basin turned upside down, all smooth and round and green, with one stone, like a post, sticking up at the top. I climbed up the sides, but they were so steep I had to stop or I should have rolled all the way down again, and I should have knocked against the stones at the bottom, and perhaps been killed. But I wanted to get up to the very top of the big round mound, so I lay down flat on my face, and took hold of the grass with my hands and drew myself up, bit by bit, till I was at the top. Then I sat down on the stone in the middle, and looked all round about. I felt I had come such a long, long way, just as if I were a hundred miles from home, or in some other country, or in one of the strange places I had read about in the *Tales of the Genie* and the *Arabian Nights* or as if I had gone across the sea, far away, for years and I had found another world that nobody had ever seen or heard of before, or as if I had somehow flown through the sky and fallen on one of the stars I had read about where everything is dead and cold and grey, and there is no air, and the wind doesn’t blow. I sat on the stone and looked all round and down and round about me.
+
+===Chinese===
+
+有的像狞笑的吓人的男人；我看得见他们的脸，仿佛就要从石头里朝我跳出来，抓住我，把我同他们一起拖回石头里去，叫我在那里待一辈子。还有的石头像野兽，爬行的、可怕的野兽，吐着舌头；有的像我说不出口的字；有的像躺在草上的死人。我在它们中间往前走，虽然它们吓我，我的心被它们塞满了邪恶的歌；我想做鬼脸，想学它们的样子把身子拧过来拧过去；我走啊走，走了好长，末了我竟然喜欢上那些石头，它们不再吓我了。我唱起想起来的那些歌；歌里满是决不许说出口、也决不许写下来的字。随后我学石头上那些脸做鬼脸，学拧巴的那些把自己拧来拧去，学死掉的那些直挺挺躺在地上；我走到一块正狞笑着的跟前，张开胳膊抱住它，搂了搂它。就这样我在石头中间走啊走，走到它们正当中的一座圆土丘跟前。它比土丘高，差不多有我们家房子那么高，像一只倒扣的大盆，通体又滑又圆又绿，顶上竖着一块石头，像根柱子。我往上爬，坡太陡了，只好停下，不然会一路滚下去，撞在底下的石头上，说不定摔死。可我想到那座大圆丘的顶上去，就趴下来，脸贴着地，两手抓住草，一点一点把自己拽上去，到了顶上。随后我坐在当中那块石头上，朝四下望。我觉得自己走了好长好长的路，仿佛离家一百英里，仿佛到了别的国土，到了我在《精灵的故事》和《天方夜谭》里读到过的那种怪地方；又仿佛漂洋过海、走了好多年，找到了一个谁也没见过、谁也没听说过的世界；又仿佛不知怎么飞过了天，落在我读到过的一颗星星上，那里样样东西都死了、冷了、灰了，没有空气，风也不吹。我坐在石头上，朝四面望，朝下望，朝我周围望。
+
+===Original===
+
+It was just as if I was sitting on a tower in the middle of a great empty town, because I could see nothing all around but the grey rocks on the ground. I couldn’t make out their shapes any more, but I could see them on and on for a long way, and I looked at them, and they seemed as if they had been arranged into patterns, and shapes, and figures. I knew they couldn’t be, because I had seen a lot of them coming right out of the earth, joined to the deep rocks below, so I looked again, but still I saw nothing but circles, and small circles inside big ones, and pyramids, and domes, and spires, and they seemed all to go round and round the place where I was sitting, and the more I looked, the more I saw great big rings of rocks, getting bigger and bigger, and I stared so long that it felt as if they were all moving and turning, like a great wheel, and I was turning, too, in the middle. I got quite dizzy and queer in the head, and everything began to be hazy and not clear, and I saw little sparks of blue light, and the stones looked as if they were springing and dancing and twisting as they went round and round and round. I was frightened again, and I cried out loud, and jumped up from the stone I was sitting on, and fell down. When I got up I was so glad they all looked still, and I sat down on the top and slid down the mound, and went on again. I danced as I went in the peculiar way the rocks had danced when I got giddy, and I was so glad I could do it quite well, and I danced and danced along, and sang extraordinary songs that came into my head. At last I came to the edge of that great flat hill, and there were no more rocks, and the way went again through a dark thicket in a hollow. It was just as bad as the other one I went through climbing up, but I didn’t mind this one, because I was so glad I had seen those singular dances and could imitate them. I went down, creeping through the bushes, and a tall nettle stung me on my leg, and made me burn, but I didn’t mind it, and I tingled with the boughs and the thorns, but I only laughed and sang. Then I got out of the thicket into a close valley, a little secret place like a dark passage that nobody ever knows of, because it was so narrow and deep and the woods were so thick round it.
+
+===Chinese===
+
+那正像我坐在一座大空城中央的一座塔上，因为四下里除了地上的灰石头，我什么也看不见。它们的形状我认不出来了，可我看得见它们一直铺出去好远；我望着它们，它们像是被排成了图案、形状、形象。我知道不可能，因为我看见许多石头是直接从地里长出来的，同底下深处的大石连着；于是我再仔细看，可看见的仍旧只有圆圈，大圈套小圈，还有角锥、圆顶、尖塔，它们仿佛都围着我坐的地方转啊转；我越看，看见的石头大环越多，一圈比一圈大；我盯得太久，觉得它们全都在动、在转，像一只大轮子，而我就在当中跟着转。我头晕起来，脑袋里怪怪的，样样东西开始发虚、不清爽，我看见一点点蓝色的火星，石头们仿佛在蹦、在跳、在拧，一圈又一圈地转。我又害怕了，大声喊出来，从坐着的石头上跳起来，摔倒了。等我爬起来，看见它们全都安安静静，我高兴极了；我在丘顶坐下，从丘上滑下去，接着往前走。我一路跳着舞，用的就是刚才我头晕时石头们跳的那种怪舞步；我能跳得很像，高兴极了，一路跳啊跳，唱着钻进脑袋里的种种怪歌。末了我走到那片大平山的边上，石头没有了，路又钻进洼地里一片黑灌木丛。它同我爬上来时穿过的那片一样难走，可我全不在乎，因为我太欢喜了——我看见了那些奇异的舞蹈，还能学它们。我往下走，在树丛里爬行，一棵高荨麻螫了我的腿，火烧火燎，我也不管；枝子和刺扎得我又麻又痛，我只管笑，只管唱。随后我钻出灌木丛，进了一条窄谷，一个小小的秘密地方，像一条黑黑的过道，谁也不会知道，因为它那么窄、那么深，四周的林子又那么密。
+
+===Original===
+
+There is a steep bank with trees hanging over it, and there the ferns keep green all through the winter, when they are dead and brown upon the hill, and the ferns there have a sweet, rich smell like what oozes out of fir trees. There was a little stream of water running down this valley, so small that I could easily step across it. I drank the water with my hand, and it tasted like bright, yellow wine, and it sparkled and bubbled as it ran down over beautiful red and yellow and green stones, so that it seemed alive and all colours at once. I drank it, and I drank more with my hand, but I couldn’t drink enough, so I lay down and bent my head and sucked the water up with my lips. It tasted much better, drinking it that way, and a ripple would come up to my mouth and give me a kiss, and I laughed, and drank again, and pretended there was a nymph, like the one in the old picture at home, who lived in the water and was kissing me. So I bent low down to the water, and put my lips softly to it, and whispered to the nymph that I would come again. I felt sure it could not be common water, I was so glad when I got up and went on; and I danced again and went up and up the valley, under hanging hills. And when I came to the top, the ground rose up in front of me, tall and steep as a wall, and there was nothing but the green wall and the sky. I thought of “forever and forever, world without end, Amen”; and I thought I must have really found the end of the world, because it was like the end of everything, as if there could be nothing at all beyond, except the kingdom of Voor, where the light goes when it is put out, and the water goes when the sun takes it away. I began to think of all the long, long way I had journeyed, how I had found a brook and followed it, and followed it on, and gone through bushes and thorny thickets, and dark woods full of creeping thorns. Then I had crept up a tunnel under trees, and climbed a thicket, and seen all the grey rocks, and sat in the middle of them when they turned round, and then I had gone on through the grey rocks and come down the hill through the stinging thicket and up the dark valley, all a long, long way. I wondered how I should get home again, if I could ever find the way, and if my home was there any more, or if it were turned and everybody in it into grey rocks, as in the *Arabian Nights*.
+
+===Chinese===
+
+谷边有一道陡坡，树上垂下枝子来；那里的蕨草一冬都绿着——山上的蕨草早就枯黄了——谷里的蕨草有一种甜润浓艳的香气，像枞树里渗出来的东西。谷底流着一线小溪，小得我一抬脚就能跨过去。我用手捧水喝，那水尝着像明亮的黄酒，从红的、黄的、绿的美丽石头上淌下来，一路起泡闪光，像是活的，什么颜色一时都有。我喝了，又用手捧着喝，怎么也喝不够，就趴下去，低下头，用嘴唇把水吸上来。那样喝着，味道好得多；一圈涟漪会荡到我嘴边，亲我一亲；我笑了，再喝，假装水里住着一位宁芙，像家里那幅古画上的，正亲我。于是我朝水面低低俯下去，把嘴唇轻轻贴上去，对宁芙低声说，我还要再来。我笃定这不是平常的水；站起来接着走时，心里那么欢喜；我又跳起舞，沿着窄谷往上、往上走，头顶是悬垂的山。走到头，地面在我面前高高竖起，像一堵墙又高又陡，除了绿墙和天，什么也没有。我想起“永永远远，世世无穷，阿门”；我想我一定是真的找到了世界的尽头，因为它像是一切的尽头，仿佛墙那边根本不可能再有什么，只除了沃尔国——灯灭了，光就去那里；太阳把水收走了，水就去那里。我开始回想我走了的好长好长的路：怎样遇见一条小溪就跟着它，一直跟；怎样钻过树丛和多刺的荆棘，走过满是爬蔓荆棘的黑树林；怎样从树底下爬过一条隧道，攀上灌木坡，看见了满山的灰石头，还在它们转圈时坐在它们当中；随后又怎样穿过灰石头，从螫人的灌木丛下山，走上这条黑谷——全是好长好长的路。我不知道自己还能不能找到路回家，家里还在不在；还是家已经变成了灰石头，家里的人也全都变成了灰石头，像《天方夜谭》里那样。
+
+===Original===
+
+So I sat down on the grass and thought what I should do next. I was tired, and my feet were hot with walking, and as I looked about I saw there was a wonderful well just under the high, steep wall of grass. All the ground round it was covered with bright, green, dripping moss; there was every kind of moss there, moss like beautiful little ferns, and like palms and fir trees, and it was all green as jewellery, and drops of water hung on it like diamonds. And in the middle was the great well, deep and shining and beautiful, so clear that it looked as if I could touch the red sand at the bottom, but it was far below. I stood by it and looked in, as if I were looking in a glass. At the bottom of the well, in the middle of it, the red grains of sand were moving and stirring all the time, and I saw how the water bubbled up, but at the top it was quite smooth, and full and brimming. It was a great well, large like a bath, and with the shining, glittering green moss about it, it looked like a great white jewel, with green jewels all round. My feet were so hot and tired that I took off my boots and stockings, and let my feet down into the water, and the water was soft and cold, and when I got up I wasn’t tired any more, and I felt I must go on, farther and farther, and see what was on the other side of the wall. I climbed up it very slowly, going sideways all the time, and when I got to the top and looked over, I was in the queerest country I had seen, stranger even than the hill of the grey rocks. It looked as if earth-children had been playing there with their spades, as it was all hills and hollows, and castles and walls made of earth and covered with grass. There were two mounds like big beehives, round and great and solemn, and then hollow basins, and then a steep mounting wall like the ones I saw once by the seaside where the big guns and the soldiers were. I nearly fell into one of the round hollows, it went away from under my feet so suddenly, and I ran fast down the side and stood at the bottom and looked up. It was strange and solemn to look up.
+
+===Chinese===
+
+于是我坐在草上，想下一步做什么。我累了，两只脚走得发烫；四下一望，看见就在那道又高又陡的草墙底下，有一口奇妙的井。井四周的地面全盖着亮亮的、绿莹莹的、滴水的苔藓；什么样的苔藓都有，像美丽小蕨的，像棕榈和枞树的，全都绿得像宝石，水珠挂在上头，像一颗颗钻石。正当中就是那口大井，又深、又亮、又美，清得仿佛一伸手就能碰到井底的红沙，其实还深得很。我站在井边朝里看，像照一面镜子。井底正中，红的沙粒一直在动、在翻，我看得见水是怎样从底下涌上来的，可井面上平平的，满得齐着井口。那是口大井，有洗澡盆那么大；周围镶着闪闪烁烁的绿苔藓，它就像一大颗白宝石，四周围着一圈绿宝石。我的脚又烫又累，就脱了鞋和袜子，把脚放进水里；水又软又凉，等我站起来，一点也不累了；我觉得我必须接着走，越走越远，去看看墙那一边有什么。我爬得很慢，一直横着挪；爬到顶上探头一看，我到了一个顶顶古怪的地方，比灰石头的山还怪。那地方像土孩子们在那儿玩过铲子，全是土丘和土坑，土堆的城堡和墙，盖着草皮。有两座土丘像大蜂巢，圆圆的、大大的、庄严肃穆的；再过去是一层层圆坑；再过去一面陡陡升起的墙，像我有一回在海边见过的那种架着大炮、站着兵的墙。有一只圆坑，脚底下忽然一空，我差点栽进去；我顺着坡快跑下去，站到坑底，朝上望。朝上望，又怪，又庄严。
+
+===Original===
+
+There was nothing but the grey, heavy sky and the sides of the hollow; everything else had gone away, and the hollow was the whole world, and I thought that at night it must be full of ghosts and moving shadows and pale things when the moon shone down to the bottom at the dead of the night, and the wind wailed up above. It was so strange and solemn and lonely, like a hollow temple of dead heathen gods. It reminded me of a tale my nurse had told me when I was quite little; it was the same nurse that took me into the wood where I saw the beautiful white people. And I remembered how nurse had told me the story one winter night, when the wind was beating the trees against the wall, and crying and moaning in the nursery chimney. She said there was, somewhere or other, a hollow pit, just like the one I was standing in, everybody was afraid to go into it or near it, it was such a bad place. But once upon a time there was a poor girl who said she would go into the hollow pit, and everybody tried to stop her, but she would go. And she went down into the pit and came back laughing, and said there was nothing there at all, except green grass and red stones, and white stones and yellow flowers. And soon after people saw she had most beautiful emerald earrings, and they asked how she got them, as she and her mother were quite poor. But she laughed, and said her earrings were not made of emeralds at all, but only of green grass. Then, one day, she wore on her breast the reddest ruby that anyone had ever seen, and it was as big as a hen’s egg, and glowed and sparkled like a hot burning coal of fire. And they asked how she got it, as she and her mother were quite poor. But she laughed, and said it was not a ruby at all, but only a red stone. Then one day she wore round her neck the loveliest necklace that anyone had ever seen, much finer than the queen’s finest, and it was made of great bright diamonds, hundreds of them, and they shone like all the stars on a night in June. So they asked her how she got it, as she and her mother were quite poor. But she laughed, and said they were not diamonds at all, but only white stones.
+
+===Chinese===
+
+天地间只剩灰沉沉的天，和坑的四面；别的一切都走了，这坑就是整个的世界。我想，夜里夜半，月亮照到坑底、风在上头哀号的时候，这里一定满都是鬼魂、移动的影子和惨白的东西。这里那么怪、那么庄严、那么孤零零，像一座异教死神的空庙。它叫我想起保姆在我很小的时候讲过的一个故事；就是领我进林子、让我看见美丽白色人的那个保姆。我记得那是一个冬夜，风把树刮得打在墙上，在育婴室的烟囱里哭、呜咽。她说，不知在什么地方，有一个空坑，同我正站着的这个一模一样，谁也不敢进去，也不敢走近，那是个顶坏的地方。可是从前有个穷姑娘，说她要进那空坑里去；人人都拦她，她偏要去。她下到坑里，笑着回来了，说里面什么也没有，只有青草和红石头、白石头和黄花。不久人们就看见她戴上了一对顶美的翡翠耳环，问她哪儿来的，因为她和母亲穷得很。她笑着说她那耳环根本不是翡翠的，只是青草。后来有一天，她胸口戴了一颗红得人人没见过的红宝石，有鸡蛋那么大，像一块烧红的炭火，又亮又闪。人们问哪儿来的，因为她和母亲穷得很。她笑着，说那根本不是红宝石，只是一块红石头。又有一天，她脖子上挂了一串人人没见过的顶可爱的项链，比王后最好的那条还精美得多，是用几百颗亮晶晶的大钻石串成的，亮得像六月一夜的满天星。人们问哪儿来的，因为她和母亲穷得很。她笑着，说那根本不是钻石，只是白石头。
+
+===Original===
+
+And one day she went to the Court, and she wore on her head a crown of pure angel-gold, so nurse said, and it shone like the sun, and it was much more splendid than the crown the king was wearing himself, and in her ears she wore the emeralds, and the big ruby was the brooch on her breast, and the great diamond necklace was sparkling on her neck. And the king and queen thought she was some great princess from a long way off, and got down from their thrones and went to meet her, but somebody told the king and queen who she was, and that she was quite poor. So the king asked why she wore a gold crown, and how she got it, as she and her mother were so poor. And she laughed, and said it wasn’t a gold crown at all, but only some yellow flowers she had put in her hair. And the king thought it was very strange, and said she should stay at the Court, and they would see what would happen next. And she was so lovely that everybody said that her eyes were greener than the emeralds, that her lips were redder than the ruby, that her skin was whiter than the diamonds, and that her hair was brighter than the golden crown. So the king’s son said he would marry her, and the king said he might. And the bishop married them, and there was a great supper, and afterwards the king’s son went to his wife’s room. But just when he had his hand on the door, he saw a tall, black man, with a dreadful face, standing in front of the door, and a voice said﻿—
+
+Venture not upon your life,
+
+This is mine own wedded wife.
+
+===Chinese===
+
+有一天她进了王宫，头上戴着一顶纯天使金的冠——保姆是这样说的——亮得像太阳，比国王自己戴的那顶还华丽得多；耳朵上是那对翡翠，胸前别针上是那颗大红宝石，脖子上那串大钻石项链闪闪发光。国王和王后只当她是远道来的一位大公主，都从宝座上下来迎她；可是有人告诉国王和王后她是谁，说她穷得很。国王就问她为什么戴金冠，哪儿来的，因为她和母亲那么穷。她笑着，说那根本不是金冠，不过是几朵黄花，是她插在头发上的。国王觉得这事很怪，说她就留在宫里吧，看看接下来会怎样。她长得那么美，人人都说她的眼睛比翡翠还绿，嘴唇比红宝石还红，皮肤比钻石还白，头发比金冠还亮。王子便说要娶她，国王也应允了。主教给他们行了婚礼，摆了盛大的婚宴；随后王子到妻子的房间里去。可他的手刚碰到门，就看见一个高大的黑男人，脸可怕极了，站在门前，一个声音说——
+
+莫拿性命去冒险，
+她是我明媒正娶的眷。
+
+===Original===
+
+Then the king’s son fell down on the ground in a fit. And they came and tried to get into the room, but they couldn’t, and they hacked at the door with hatchets, but the wood had turned hard as iron, and at last everybody ran away, they were so frightened at the screaming and laughing and shrieking and crying that came out of the room. But next day they went in, and found there was nothing in the room but thick black smoke, because the black man had come and taken her away. And on the bed there were two knots of faded grass and a red stone, and some white stones, and some faded yellow flowers. I remembered this tale of nurse’s while I was standing at the bottom of the deep hollow; it was so strange and solitary there, and I felt afraid. I could not see any stones or flowers, but I was afraid of bringing them away without knowing, and I thought I would do a charm that came into my head to keep the black man away. So I stood right in the very middle of the hollow, and I made sure that I had none of those things on me, and then I walked round the place, and touched my eyes, and my lips, and my hair in a peculiar manner, and whispered some queer words that nurse taught me to keep bad things away. Then I felt safe and climbed up out of the hollow, and went on through all those mounds and hollows and walls, till I came to the end, which was high above all the rest, and I could see that all the different shapes of the earth were arranged in patterns, something like the grey rocks, only the pattern was different. It was getting late, and the air was indistinct, but it looked from where I was standing something like two great figures of people lying on the grass. And I went on, and at last I found a certain wood, which is too secret to be described, and nobody knows of the passage into it, which I found out in a very curious manner, by seeing some little animal run into the wood through it. So I went after the animal by a very narrow dark way, under thorns and bushes, and it was almost dark when I came to a kind of open place in the middle. And there I saw the most wonderful sight I have ever seen, but it was only for a minute, as I ran away directly, and crept out of the wood by the passage I had come by, and ran and ran as fast as ever I could, because I was afraid, what I had seen was so wonderful and so strange and beautiful.
+
+===Chinese===
+
+王子当场倒在地上，抽了过去。众人赶来想进屋，进不去；他们用斧子劈门，木头却变得同铁一样硬；末了大家都跑了，屋里传出来的尖叫、狂笑、哀号和哭喊，把他们吓破了胆。可第二天他们进了屋，发现屋里什么也没有，只有浓密的黑烟，因为那黑男人来把她带走了。床上搁着两绺枯草、一块红石头、几块白石头、几朵蔫掉的黄花。我站在深坑底时，想起了保姆的这个故事；那里又怪又孤，我心里害怕起来。我看不见什么石头花朵，可我怕自己不知不觉把它们带走，就想做一道灵符，是那时候正好想起来的，好把黑男人挡在外面。于是我站到坑的正当中，先查看清楚自己身上一样那样的东西都没有，然后绕着这地方走了一圈，用一种特别的姿势碰碰眼睛、嘴唇和头发，低声念了几个古怪的字，是保姆教我避邪的。随后我就觉得安全了，爬出坑去，穿过那些土丘、圆坑和土墙，一直走到尽头，那里比哪儿都高，我看见地上各样形状排成了图案，有点像灰石头，只是图案不一样。天晚了，空气朦胧，可从我站的地方看去，那有点像两个巨大的人形躺在草上。我接着走，末了找到一片林子，它太秘密了，不能描写；没有人知道进去的通道，我是非常偶然地发现的——看见一只小兽从那里钻进了林子。我就跟着那小兽走，一条又窄又黑的路，在荆棘和灌木底下；等我走到当中一小块空地时，天差不多黑了。在那里，我看见了我这辈子见过的最奇妙的景象，可只看了一分钟，因为我立刻就跑了，从来路爬出林子，能跑多快跑多快，因为我害怕——我看见的东西，太奇妙、太古怪、太美了。
+
+===Original===
+
+But I wanted to get home and think of it, and I did not know what might not happen if I stayed by the wood. I was hot all over and trembling, and my heart was beating, and strange cries that I could not help came from me as I ran from the wood. I was glad that a great white moon came up from over a round hill and showed me the way, so I went back through the mounds and hollows and down the close valley, and up through the thicket over the place of the grey rocks, and so at last I got home again. My father was busy in his study, and the servants had not told about my not coming home, though they were frightened, and wondered what they ought to do, so I told them I had lost my way, but I did not let them find out the real way I had been. I went to bed and lay awake all through the night, thinking of what I had seen. When I came out of the narrow way, and it looked all shining, though the air was dark, it seemed so certain, and all the way home I was quite sure that I had seen it, and I wanted to be alone in my room, and be glad over it all to myself, and shut my eyes and pretend it was there, and do all the things I would have done if I had not been so afraid. But when I shut my eyes the sight would not come, and I began to think about my adventures all over again, and I remembered how dusky and queer it was at the end, and I was afraid it must be all a mistake, because it seemed impossible it could happen. It seemed like one of nurse’s tales, which I didn’t really believe in, though I was frightened at the bottom of the hollow; and the stories she told me when I was little came back into my head, and I wondered whether it was really there what I thought I had seen, or whether any of her tales could have happened a long time ago. It was so queer; I lay awake there in my room at the back of the house, and the moon was shining on the other side towards the river, so the bright light did not fall upon the wall. And the house was quite still. I had heard my father come upstairs, and just after the clock struck twelve, and after the house was still and empty, as if there was nobody alive in it.
+
+===Chinese===
+
+可我想回家去想它，也不知道再待在林子边上会出什么事。我浑身滚烫，直打哆嗦，心咚咚跳；我从林子边跑开时，喉咙里发出我自己也忍不住的怪叫。幸好一轮又大又白的月亮从一座圆山后头升上来，给我照了路；我便往回走，穿过土丘和圆坑，下了窄谷，从灰石头那地方顶上的灌木丛爬上去，末了终于到了家。父亲在书房里忙，仆人们虽然吓坏了、正商量怎么办，却没有把我没回家的事告诉他；我说我迷了路，可没让他们打听出我真正走的是哪条路。我上了床，一夜没合眼，想着我看见的东西。钻出那条窄路时，天明明黑了，它却看着亮堂堂的；那是那么确凿；一路回家我全拿得稳：我是真的看见了。我想独自待在自己房里，一个人为它欢喜，闭上眼睛假装它还在，把那些要不是害怕就做了的事都做一遍。可我一闭上眼，那景象就不肯来；我又把我的奇遇从头想了一遍，想起末了那里又暗又怪，我怕这全是弄错了，因为这种事像是不可能发生的。它像保姆讲的一个故事，我其实并不真信，虽然在坑底时我害怕了；她小时候讲给我的那些故事又都回到我脑袋里，我纳闷：我自以为看见的东西是不是真在那里，还是她的哪个故事很久以前真发生过。太怪了；我躺在屋子后部的房间里睡不着，月亮照着朝河的那一面，亮光没有落在这面墙上。屋子里静极了。我听见父亲上楼来过；钟刚敲过十二下，随后屋子就又静又空，仿佛里面没有一个活人。
+
+===Original===
+
+And though it was all dark and indistinct in my room, a pale glimmering kind of light shone in through the white blind, and once I got up and looked out, and there was a great black shadow of the house covering the garden, looking like a prison where men are hanged; and then beyond it was all white; and the wood shone white with black gulfs between the trees. It was still and clear, and there were no clouds on the sky. I wanted to think of what I had seen but I couldn’t, and I began to think of all the tales that nurse had told me so long ago that I thought I had forgotten, but they all came back, and mixed up with the thickets and the grey rocks and the hollows in the earth and the secret wood, till I hardly knew what was new and what was old, or whether it was not all dreaming. And then I remembered that hot summer afternoon, so long ago, when nurse left me by myself in the shade, and the white people came out of the water and out of the wood, and played, and danced, and sang, and I began to fancy that nurse told me about something like it before I saw them, only I couldn’t recollect exactly what she told me. Then I wondered whether she had been the white lady, as I remembered she was just as white and beautiful, and had the same dark eyes and black hair; and sometimes she smiled and looked like the lady had looked, when she was telling me some of her stories, beginning with “Once on a time,” or “In the time of the fairies.” But I thought she couldn’t be the lady, as she seemed to have gone a different way into the wood, and I didn’t think the man who came after us could be the other, or I couldn’t have seen that wonderful secret in the secret wood. I thought of the moon: but it was afterwards when I was in the middle of the wild land, where the earth was made into the shape of great figures, and it was all walls, and mysterious hollows, and smooth round mounds, that I saw the great white moon come up over a round hill. I was wondering about all these things, till at last I got quite frightened, because I was afraid something had happened to me, and I remembered nurse’s tale of the poor girl who went into the hollow pit, and was carried away at last by the black man. I knew I had gone into a hollow pit too, and perhaps it was the same, and I had done something dreadful.
+
+===Chinese===
+
+虽然我房里黑黢黢、影影绰绰，一片淡淡的光却透过白窗帘照进来；有一回我起来朝外看，房子一大团黑影罩住了园子，像一座绞死人的监狱；影子外头一片白；林子白亮白亮的，树与树之间是一道道黑渊。天又静又清，天上没有一朵云。我想想我看见的东西，可想不起来，就开始想保姆很久以前讲过的那些故事——我以为早忘了，可它们全回来了，同灌木丛、灰石头、地上的圆坑、秘密的林子搅在一处，我几乎分不清哪些是新的、哪些是旧的，分不清这一切是不是做梦。随后我想起很久以前那个炎热的夏天下午，保姆把我一个人撂在荫凉里，白色人从水里、从林子里出来，玩耍、跳舞、唱歌；我开始觉得，早在看见他们之前，保姆就同我讲过有点像这个的事，只是她到底讲了什么，我记不真切了。随后我疑心，她就是那位白太太——我记得她也是那么白、那么美，也是那样的黑眼睛黑头发；有时她讲着故事微笑起来，就像那位太太笑过的样子——那些故事开头总是“从前呀”，或者“在仙人的年月里”。可我又想，她不会是那位太太，因为她像是走了另一条路进林子的；我也不信后来跟上来的那个男人是另一位，不然，我是不可能在那座秘密林子里看见那个奇妙的秘密的。我想起月亮：可那是在后来，我站在荒野当中、大地被做成人形的地方——到处是墙、神秘的圆坑、光溜溜的圆丘——我看见又大又白的月亮从圆山后头升上来。我这样那样地想着，末了自己害怕起来，怕自己出了什么事；我想起保姆讲的那个进了空坑、末了被黑男人带走的穷姑娘。我知道我也进过一个空坑，说不定是同一个，我也做了什么可怕的事。
+
+===Original===
+
+So I did the charm over again, and touched my eyes and my lips and my hair in a peculiar manner, and said the old words from the fairy language, so that I might be sure I had not been carried away. I tried again to see the secret wood, and to creep up the passage and see what I had seen there, but somehow I couldn’t, and I kept on thinking of nurse’s stories. There was one I remembered about a young man who once upon a time went hunting, and all the day he and his hounds hunted everywhere, and they crossed the rivers and went into all the woods, and went round the marshes, but they couldn’t find anything at all, and they hunted all day till the sun sank down and began to set behind the mountain. And the young man was angry because he couldn’t find anything, and he was going to turn back, when just as the sun touched the mountain, he saw come out of a brake in front of him a beautiful white stag. And he cheered to his hounds, but they whined and would not follow, and he cheered to his horse, but it shivered and stood stock still, and the young man jumped off the horse and left the hounds and began to follow the white stag all alone. And soon it was quite dark, and the sky was black, without a single star shining in it, and the stag went away into the darkness. And though the man had brought his gun with him he never shot at the stag, because he wanted to catch it, and he was afraid he would lose it in the night. But he never lost it once, though the sky was so black and the air was so dark, and the stag went on and on till the young man didn’t know a bit where he was. And they went through enormous woods where the air was full of whispers and a pale, dead light came out from the rotten trunks that were lying on the ground, and just as the man thought he had lost the stag, he would see it all white and shining in front of him, and he would run fast to catch it, but the stag always ran faster, so he did not catch it. And they went through the enormous woods, and they swam across rivers, and they waded through black marshes where the ground bubbled, and the air was full of will-o’-the-wisps, and the stag fled away down into rocky narrow valleys, where the air was like the smell of a vault, and the man went after it. And they went over the great mountains and the man heard the wind come down from the sky, and the stag went on and the man went after.
+
+===Chinese===
+
+于是我又把那道灵符做了一遍，用特别的姿势碰了眼睛、嘴唇和头发，念了仙语里的老字，好确证自己没有被带走。我又试着去看那秘密的林子，试着顺通道爬回去，看我在那里看见的东西，可不知怎么，看不成了；保姆的故事一个劲儿往心里来。有一个我记得，是讲从前有个年轻人去打猎，他带着猎犬找了一整天，趟过河，钻遍林子，绕过沼泽，什么也没找到；从早猎到太阳落山、挨着山头。年轻人什么也没猎着，正在气头上，打算回转，就在太阳碰着山的那一刻，他看见面前一丛灌木里出来一头美丽的白鹿。他吆喝猎犬，猎犬呜呜叫着不肯跟；他吆喝马，马打颤，钉在原地一动不动；年轻人跳下马，撇下猎犬，独自一个去追那头白鹿。不久天全黑了，天黑得一颗星也没有，鹿没进了黑暗里。那人带着枪，却始终没朝鹿开枪，因为他想活捉它，怕夜里失了它。可他一次也没失过它，虽然天那么黑、空气那么暗；鹿走啊走，走到年轻人完全不知道自己在哪儿。他们穿过一座座大得不得了的林子，林子里的空气满是低语，地上烂掉的树干里透出惨白的死光；每当那人以为失了鹿，就又看见它一身雪白、亮亮地在前头，他飞跑着去追，鹿总是跑得更快，所以总追不上。他们穿出大林子，游过一条条河，蹚过一片片黑沼泽，沼泽的地咕嘟咕嘟冒泡，空气里满是鬼火；鹿又逃下一条条多石的窄谷，谷里的空气像墓窖的气味，那人跟了下去。他们翻过一座座大山，那人听见风从天上下来；鹿在前头走，那人在后头追。
+
+===Original===
+
+At last the sun rose and the young man found he was in a country that he had never seen before; it was a beautiful valley with a bright stream running through it, and a great, big round hill in the middle. And the stag went down the valley, towards the hill, and it seemed to be getting tired and went slower and slower, and though the man was tired, too, he began to run faster, and he was sure he would catch the stag at last. But just as they got to the bottom of the hill, and the man stretched out his hand to catch the stag, it vanished into the earth, and the man began to cry; he was so sorry that he had lost it after all his long hunting. But as he was crying he saw there was a door in the hill, just in front of him, and he went in, and it was quite dark, but he went on, as he thought he would find the white stag. And all of a sudden it got light, and there was the sky, and the sun shining, and birds singing in the trees, and there was a beautiful fountain. And by the fountain a lovely lady was sitting, who was the queen of the fairies, and she told the man that she had changed herself into a stag to bring him there because she loved him so much. Then she brought out a great gold cup, covered with jewels, from her fairy palace, and she offered him wine in the cup to drink. And he drank, and the more he drank the more he longed to drink, because the wine was enchanted. So he kissed the lovely lady, and she became his wife, and he stayed all that day and all that night in the hill where she lived, and when he woke he found he was lying on the ground, close to where he had seen the stag first, and his horse was there and his hounds were there waiting, and he looked up, and the sun sank behind the mountain. And he went home and lived a long time, but he would never kiss any other lady because he had kissed the queen of the fairies, and he would never drink common wine any more, because he had drunk enchanted wine.
+
+===Chinese===
+
+末了太阳升起来，年轻人发现自己到了一片从没见过的乡野；那是一条美丽的山谷，一道亮亮的溪水从中间流过，当中一座又大又圆的山。鹿下了坡，朝山走去，像是累了，越走越慢；那人虽然也累了，却越跑越快，拿定主意终于要逮住它。可就在他们到了山脚、那人伸手去抓的时候，鹿没进了地里，那人哭起来；追了那么久还是失了它，他伤心极了。正哭着，他看见山体上有一扇门，就在他面前；他走了进去，里面黑透了，他还是往前走，心想能找到那头白鹿。忽然一下子亮了，头顶是天，太阳照着，鸟在树上唱歌，还有一座美丽的喷泉。喷泉边坐着一位可爱的太太，是仙后；她对那人说，她是自己变成一头鹿、把他引到那里来的，因为她太爱他了。随后她从她的仙宫里取出一柄镶满珠宝的大金杯，用杯盛酒请他喝。他喝了，越喝越想喝，因为那酒是施过法的。于是他吻了那位可爱的太太，她做了他的妻子；他在她住的山里待了一天一夜，一觉醒来，发现自己躺在地上，正在头一回看见鹿的地方跟前，他的马在，他的猎犬也在等着；他抬头一看，太阳正落到山背后。他回了家，活了很久；可他再也不肯吻别的女人，因为他吻过仙后；他再也不肯喝寻常的酒，因为他喝过施过法的酒。
+
+===Original===
+
+And sometimes nurse told me tales that she had heard from her great-grandmother, who was very old, and lived in a cottage on the mountain all alone, and most of these tales were about a hill where people used to meet at night long ago, and they used to play all sorts of strange games and do queer things that nurse told me of, but I couldn’t understand, and now, she said, everybody but her great-grandmother had forgotten all about it, and nobody knew where the hill was, not even her great-grandmother. But she told me one very strange story about the hill, and I trembled when I remembered it. She said that people always went there in summer, when it was very hot, and they had to dance a good deal. It would be all dark at first, and there were trees there, which made it much darker, and people would come, one by one, from all directions, by a secret path which nobody else knew, and two persons would keep the gate, and everyone as they came up had to give a very curious sign, which nurse showed me as well as she could, but she said she couldn’t show me properly. And all kinds of people would come; there would be gentle folks and village folks, and some old people and boys and girls, and quite small children, who sat and watched. And it would all be dark as they came in, except in one corner where someone was burning something that smelt strong and sweet, and made them laugh, and there one would see a glaring of coals, and the smoke mounting up red. So they would all come in, and when the last had come there was no door any more, so that no one else could get in, even if they knew there was anything beyond. And once a gentleman who was a stranger and had ridden a long way, lost his path at night, and his horse took him into the very middle of the wild country, where everything was upside down, and there were dreadful marshes and great stones everywhere, and holes underfoot, and the trees looked like gibbet-posts, because they had great black arms that stretched out across the way. And this strange gentleman was very frightened, and his horse began to shiver all over, and at last it stopped and wouldn’t go any farther, and the gentleman got down and tried to lead the horse, but it wouldn’t move, and it was all covered with a sweat, like death.
+
+===Chinese===
+
+保姆有时给我讲她从曾祖母那里听来的故事；曾祖母年纪很大了，一个人住在山上一座小屋里。这些故事多半是讲一座山，很久以前人们夜里常在那山上聚会，玩种种怪游戏，做种种古怪事——保姆讲给我听，可我听不懂；她说，如今除了她曾祖母，人人都忘光了，谁也不知道那山在哪儿，连她曾祖母也不知道。可她给我讲过一个关于那山的非常奇怪的故事，我一想起来就发抖。她说，人们总是在夏天、天最热的时候去，到了那儿要跳很多很多的舞。起先四下全黑，那里又有树，就黑上加黑；人们一个接一个从四面八方来，走一条别人都不知道的秘密小路；两个人守着门口，每个人上来了都得做一个很古怪的手势——保姆尽力比给我看过，可她说没法比划得真切。来的人形形色色；有上等人和村里人，有老人、男孩女孩，还有顶小的孩子，坐在一边看。他们进来时四下都黑，只有一个角落亮，那里有人烧着一种气味又浓又甜的东西，闻了叫人发笑；那个角落能看见炭火通红，烟红腾腾地往上冒。人们就这样一个个进来；最后一个进来之后，门就没有了，谁也别想再进来，哪怕他知道里面另有天地。有一回，一位外乡的绅士骑马走了很远的路，夜里迷了道，他的马把他驮进了荒野的正中心，那里一切都颠倒着，到处是可怕的沼泽和大石头，脚底下尽是窟窿，树一棵棵像绞刑架的柱子，因为它们伸出一条条大黑胳膊，横在路当中。这位陌生的绅士吓坏了，他的马发起抖来，浑身直颤，末了站住，再也不肯往前走；绅士下了马想牵着它走，它也不动，浑身出透了汗，像死了一样。
+
+===Original===
+
+So the gentleman went on all alone, going farther and farther into the wild country, till at last he came to a dark place, where he heard shouting and singing and crying, like nothing he had ever heard before. It all sounded quite close to him, but he couldn’t get in, and so he began to call, and while he was calling, something came behind him, and in a minute his mouth and arms and legs were all bound up, and he fell into a swoon. And when he came to himself, he was lying by the roadside, just where he had first lost his way, under a blasted oak with a black trunk, and his horse was tied beside him. So he rode on to the town and told the people there what had happened, and some of them were amazed; but others knew. So when once everybody had come, there was no door at all for anybody else to pass in by. And when they were all inside, round in a ring, touching each other, someone began to sing in the darkness, and someone else would make a noise like thunder with a thing they had on purpose, and on still nights people would hear the thundering noise far, far away beyond the wild land, and some of them, who thought they knew what it was, used to make a sign on their breasts when they woke up in their beds at dead of night and heard that terrible deep noise, like thunder on the mountains. And the noise and the singing would go on and on for a long time, and the people who were in a ring swayed a little to and fro; and the song was in an old, old language that nobody knows now, and the tune was queer. Nurse said her great-grandmother had known someone who remembered a little of it, when she was quite a little girl, and nurse tried to sing some of it to me, and it was so strange a tune that I turned all cold and my flesh crept as if I had put my hand on something dead. Sometimes it was a man that sang and sometimes it was a woman, and sometimes the one who sang it did it so well that two or three of the people who were there fell to the ground shrieking and tearing with their hands. The singing went on, and the people in the ring kept swaying to and fro for a long time, and at last the moon would rise over a place they called the Tole Deol, and came up and showed them swinging and swaying from side to side, with the sweet thick smoke curling up from the burning coals, and floating in circles all around them. Then they had their supper.
+
+===Chinese===
+
+于是绅士独自往前走，越走越深，走进荒野，末了到了一个黑地方，听见里头有喊、有唱、有哭，同他这辈子听过的什么都不像。声音听着就在跟前，可他进不去，就喊起来；正喊着，有什么东西到了他背后，一转眼，他的嘴、胳膊、腿全被捆住了，他晕了过去。等他醒过来，自己躺在路边，正在他起初迷路的地方，在一棵焦黑的枯橡树底下，他的马拴在旁边。他骑马进了城，把遇到的事告诉城里人；有的惊呆了；有的心里明白。所以说，等人都到齐了，就再没有门给任何人进来了。等他们全进了里头，围成一圈，彼此挨着，黑暗里有人开始唱歌，另一个人用一件特备的家什弄出打雷似的响声；无风的夜里，荒野那头很远很远的地方都听得见那雷声；有些人自以为知道那是什么，夜半在床上惊醒、听见那可怕的低沉响声——像山上的雷——就在自己胸口画一个记号。响声和歌声要持续很久很久，围成圈的人轻轻前后摇晃；歌是一种极老极老的语言唱的，如今谁也不懂了，调子怪得很。保姆说，她曾祖母认得一个人，那人小时候还记得一点；保姆试着给我唱过几句，那调子怪得我浑身发冷，肉皮直往上爬，像把手放到了什么死东西上。有时是男人唱，有时是女人唱；有时唱的人唱得太好，在场的人有两三个会栽倒在地，尖叫着用手乱抓。唱着唱着，圈里的人一直摇啊晃啊，摇了很久；末了，月亮升上他们叫作托勒迪奥尔（Tole Deol）的地方，升上来，照见他们左摇右摆，甜浓的烟从烧红的炭上打着旋儿升起来，一圈一圈绕着他们飘。随后他们就吃晚饭。
+
+===Original===
+
+A boy and a girl brought it to them; the boy carried a great cup of wine, and the girl carried a cake of bread, and they passed the bread and the wine round and round, but they tasted quite different from common bread and common wine, and changed everybody that tasted them. Then they all rose up and danced, and secret things were brought out of some hiding place, and they played extraordinary games, and danced round and round and round in the moonlight, and sometimes people would suddenly disappear and never be heard of afterwards, and nobody knew what had happened to them. And they drank more of that curious wine, and they made images and worshipped them, and nurse showed me how the images were made one day when we were out for a walk, and we passed by a place where there was a lot of wet clay. So nurse asked me if I would like to know what those things were like that they made on the hill, and I said yes. Then she asked me if I would promise never to tell a living soul a word about it, and if I did I was to be thrown into the black pit with the dead people, and I said I wouldn’t tell anybody, and she said the same thing again and again, and I promised. So she took my wooden spade and dug a big lump of clay and put it in my tin bucket, and told me to say if anyone met us that I was going to make pies when I went home. Then we went on a little way till we came to a little brake growing right down into the road, and nurse stopped, and looked up the road and down it, and then peeped through the hedge into the field on the other side, and then she said, “Quick!” and we ran into the brake, and crept in and out among the bushes till we had gone a good way from the road. Then we sat down under a bush, and I wanted so much to know what nurse was going to make with the clay, but before she would begin she made me promise again not to say a word about it, and she went again and peeped through the bushes on every side, though the lane was so small and deep that hardly anybody ever went there. So we sat down, and nurse took the clay out of the bucket, and began to knead it with her hands, and do queer things with it, and turn it about.
+
+===Chinese===
+
+一个男孩和一个女孩给他们送饭来；男孩捧一大杯酒，女孩捧一大块饼；他们把饼和酒一圈圈传下去，可那味道同寻常的饼、寻常的酒全然不同，尝过的人个个都变了。随后大家起身跳舞，秘密的东西从什么藏处搬了出来，他们玩起种种怪游戏，在月光里一圈一圈转着跳；有时会有人忽然不见了，从此再没有音讯，谁也不知道出了什么事。他们又喝那种怪酒，又捏神像来拜。有一天我们出去散步，路过一块有好些湿泥的地方，保姆就把神像的捏法指给我看。她问我，想不想知道他们在山上做的那些东西是什么样子，我说想。她就问我肯不肯起誓，永远不向一个活人透露半个字；要是说了，就要同死人一起被扔进黑坑。我说我谁也不告诉；她把这话又说了一遍又一遍，我起了誓。她就拿起我的小木铲，挖了一大块泥，放进我的小铁桶，教我路上遇着人，就说我回家要捏泥饼。随后我们走了一小段，来到一处灌木丛一直长到路边的地方；保姆停下，朝路两头望了望，又隔着树篱朝那边的田里瞄了瞄，说了声“快！”我们就跑进灌木丛，在树丛里钻进钻出，直到离路很远了才坐下，坐在一丛灌木底下。我特别特别想知道保姆要用泥捏什么，可她动手之前又叫我起了一回誓，又到四面八方的灌木缝里张望了一遍——虽然那条小路又窄又深，几乎从没有人走。于是我们坐下来，保姆把泥从桶里拿出来，用双手揉它，对它做种种怪事，把它翻过来掉过去。
+
+===Original===
+
+And she hid it under a big dock-leaf for a minute or two and then she brought it out again, and then she stood up and sat down, and walked round the clay in a peculiar manner, and all the time she was softly singing a sort of rhyme, and her face got very red. Then she sat down again, and took the clay in her hands and began to shape it into a doll, but not like the dolls I have at home, and she made the queerest doll I had ever seen, all out of the wet clay, and hid it under a bush to get dry and hard, and all the time she was making it she was singing these rhymes to herself, and her face got redder and redder. So we left the doll there, hidden away in the bushes where nobody would ever find it. And a few days later we went the same walk, and when we came to that narrow, dark part of the lane where the brake runs down to the bank, nurse made me promise all over again, and she looked about, just as she had done before, and we crept into the bushes till we got to the green place where the little clay man was hidden. I remember it all so well, though I was only eight, and it is eight years ago now as I am writing it down, but the sky was a deep violet blue, and in the middle of the brake where we were sitting there was a great elder tree covered with blossoms, and on the other side there was a clump of meadowsweet, and when I think of that day the smell of the meadowsweet and elder blossom seems to fill the room, and if I shut my eyes I can see the glaring blue sky, with little clouds very white floating across it, and nurse who went away long ago sitting opposite me and looking like the beautiful white lady in the wood. So we sat down and nurse took out the clay doll from the secret place where she had hidden it, and she said we must “pay our respects,” and she would show me what to do, and I must watch her all the time. So she did all sorts of queer things with the little clay man, and I noticed she was all streaming with perspiration, though we had walked so slowly, and then she told me to “pay my respects,” and I did everything she did because I liked her, and it was such an odd game. And she said that if one loved very much, the clay man was very good, if one did certain things with it, and if one hated very much, it was just as good, only one had to do different things, and we played with it a long time, and pretended all sorts of things.
+
+===Chinese===
+
+她把泥在一片大酸模叶子底下藏了一两分钟，又拿出来；随后她站起来又坐下，用一种特别的步子绕着那块泥走；一路上她低低唱着一种歌谣，脸涨得通红。随后她又坐下，把泥拿在手里，开始捏成一个娃娃，可同我家里的那些娃娃都不像；她捏出了我见过的最古怪的娃娃，全用湿泥捏的，然后把它藏到一丛灌木底下晾干晾硬。捏的时候她一直给自己哼着那些歌谣，脸越涨越红。我们就把那娃娃留在那里了，藏在灌木丛里谁也找不到的地方。几天之后我们又走了那条路，走到小路又窄又黑、灌木丛一直长到沟沿的那一段，保姆又叫我从头起了一回誓，又同上回一样四下张望，我们钻进灌木丛，一直爬到藏小泥人的那块绿地方。这一切我记得清清楚楚，虽然那时我只有八岁，如今写下这些，已经是八年前的事了；那天的天是深深的紫蓝色，我们坐的那片灌木丛正中有一大棵接骨木，开满了花；另一边是一丛旋果蚊子草。一想起那天，旋果蚊子草和接骨木花的香气仿佛就灌满屋子；一闭上眼，我就看得见那亮得扎眼的蓝天，一小朵一小朵雪白的云飘过去；还看得见早就走了的保姆，坐在我对面，像林子里那位美丽的白太太。于是我们坐下，保姆从藏的地方取出那个泥娃娃，说我们必须“行礼”，她做给我看怎么做，我得时刻盯着她。于是她对那小泥人做了种种怪事；我注意到她浑身淌汗，虽然我们走得那么慢。随后她叫我“行礼”；她做什么我就做什么，因为我喜欢她，再说那游戏实在好玩。她说，人要是爱得非常深，只要对泥人做某些事，泥人就非常灵；要是恨得非常深，它也一样灵，只是要做的事不同。我们玩了它很久很久，假装了种种事情。
+
+===Original===
+
+Nurse said her great-grandmother had told her all about these images, but what we did was no harm at all, only a game. But she told me a story about these images that frightened me very much, and that was what I remembered that night when I was lying awake in my room in the pale, empty darkness, thinking of what I had seen and the secret wood. Nurse said there was once a young lady of the high gentry, who lived in a great castle. And she was so beautiful that all the gentlemen wanted to marry her, because she was the loveliest lady that anybody had ever seen, and she was kind to everybody, and everybody thought she was very good. But though she was polite to all the gentlemen who wished to marry her, she put them off, and said she couldn’t make up her mind, and she wasn’t sure she wanted to marry anybody at all. And her father, who was a very great lord, was angry, though he was so fond of her, and he asked her why she wouldn’t choose a bachelor out of all the handsome young men who came to the castle. But she only said she didn’t love any of them very much, and she must wait, and if they pestered her, she said she would go and be a nun in a nunnery. So all the gentlemen said they would go away and wait for a year and a day, and when a year and a day were gone, they would come back again and ask her to say which one she would marry. So the day was appointed and they all went away; and the lady had promised that in a year and a day it would be her wedding day with one of them. But the truth was, that she was the queen of the people who danced on the hill on summer nights, and on the proper nights she would lock the door of her room, and she and her maid would steal out of the castle by a secret passage that only they knew of, and go away up to the hill in the wild land. And she knew more of the secret things than anyone else, and more than anyone knew before or after, because she would not tell anybody the most secret secrets. She knew how to do all the awful things, how to destroy young men, and how to put a curse on people, and other things that I could not understand. And her real name was the Lady Avelin, but the dancing people called her Cassap, which meant somebody very wise, in the old language.
+
+===Chinese===
+
+保姆说，这些神像的事，她曾祖母全告诉过她；不过我们做的一点害处也没有，只是个游戏。可她给我讲了一个关于神像的故事，把我吓坏了；那天夜里我醒着躺在自己房里、躺在惨白空洞的黑暗里想着我看见的东西和那秘密林子时，想起的就是它。保姆说，从前有一位高贵门第的年轻小姐，住在一座大城堡里。她美极了，绅士们个个都想娶她，因为她是人人见过的最可爱的小姐；她对谁都和气，人人也都当她是个顶好的人。可对那些想娶她的绅士们，她虽然客客气气，却总把他们往后拖，说拿不定主意，说不见得想嫁人。她父亲是个很大的爵爷，虽然疼她，也生了气，问她为什么不来堡里来的那些漂亮年轻人里挑一个。她只说她不大爱他们当中的任何一个，她得等等；他们要是逼她，她就进修道院做修女去。于是绅士们都说，他们走开，等一年零一天；一年零一天过去，他们再回来，请她说出嫁哪一个。日子就这样约定了，他们都走了；小姐也应承了：一年零一天之后，就是她同他们中一个的婚期。可实情是：她就是夏夜里在山上跳舞的那些人的王后。到了该去的夜里，她就锁上自己房门，同她的贴身丫头一起，从一条只有她们知道的秘道溜出城堡，往荒野的山上去。秘密的事，她比谁都懂得多，比她前后任何人懂得的都多，因为顶秘密的秘密她谁也不告诉。那些可怕的事她全会：怎样毁掉年轻人，怎样下诅咒，还有别的我听不懂的事。她真名叫阿弗琳小姐（Lady Avelin），可跳舞的人们叫她卡萨普（Cassap），在老语言里，那意思是顶有智慧的人。
+
+===Original===
+
+And she was whiter than any of them and taller, and her eyes shone in the dark like burning rubies; and she could sing songs that none of the others could sing, and when she sang they all fell down on their faces and worshipped her. And she could do what they called shib-show, which was a very wonderful enchantment. She would tell the great lord, her father, that she wanted to go into the woods to gather flowers, so he let her go, and she and her maid went into the woods where nobody came, and the maid would keep watch. Then the lady would lie down under the trees and begin to sing a particular song, and she stretched out her arms, and from every part of the wood great serpents would come, hissing and gliding in and out among the trees, and shooting out their forked tongues as they crawled up to the lady. And they all came to her, and twisted round her, round her body, and her arms, and her neck, till she was covered with writhing serpents, and there was only her head to be seen. And she whispered to them, and she sang to them, and they writhed round and round, faster and faster, till she told them to go. And they all went away directly, back to their holes, and on the lady’s breast there would be a most curious, beautiful stone, shaped something like an egg, and coloured dark blue and yellow, and red, and green, marked like a serpent’s scales. It was called a glame stone, and with it one could do all sorts of wonderful things, and nurse said her great-grandmother had seen a glame stone with her own eyes, and it was for all the world shiny and scaly like a snake. And the lady could do a lot of other things as well, but she was quite fixed that she would not be married. And there were a great many gentlemen who wanted to marry her, but there were five of them who were chief, and their names were Sir Simon, Sir John, Sir Oliver, Sir Richard, and Sir Rowland. All the others believed she spoke the truth, and that she would choose one of them to be her man when a year and a day was done; it was only Sir Simon, who was very crafty, who thought she was deceiving them all, and he vowed he would watch and try if he could find out anything.
+
+===Chinese===
+
+她比他们全都白、比他们全都高，眼睛在黑暗里像烧着的红宝石一样发亮；她会唱别人谁也不会唱的歌，她一唱，众人就都伏下脸去拜她。她还会做他们叫作希布肖（shib-show）的东西，那是一种非常奇妙的法术。她会禀告父亲大人说想进林子采花，他就放她去；她同丫头进了没人来的林子，丫头望风。小姐就在树下躺下来，开始唱一支特别的歌，张开两条胳膊；林子的每个角落就会游出一条条大蛇，嘶嘶叫着在树间穿进穿出，吐着叉子舌，朝小姐爬过去。它们全都来到她跟前，缠上她，缠她的身子、她的胳膊、她的脖子，直到她浑身缠满了扭动的大蛇，只露出一颗头。她对它们低语，对它们唱歌，它们一圈一圈越缠越快、越缠越快，直到她叫它们走。它们立刻全散了，各回各的洞；小姐的胸口就多了一块顶古怪、顶美的石头，形状有点像蛋，颜色是深蓝、黄、红、绿，花纹像蛇鳞。那叫格拉姆石（glame stone），有了它，什么奇妙的事都能做。保姆说，她曾祖母亲眼见过一块格拉姆石，说它活脱脱就是蛇那样，又亮又鳞。小姐还会做许多别的事，可她打定了主意不嫁人。想娶她的绅士很多，为首的有五位：西蒙爵士、约翰爵士、奥利弗爵士、理查爵士和罗兰爵士。别人全都信她的话，信一年零一天到期时她会从他们中间挑一个做丈夫；只有西蒙爵士，他顶顶精明，疑心她把大家全骗了，起誓要暗中察看，看能不能查出点什么。
+
+===Original===
+
+And though he was very wise he was very young, and he had a smooth, soft face like a girl’s, and he pretended, as the rest did, that he would not come to the castle for a year and a day, and he said he was going away beyond the sea to foreign parts. But he really only went a very little way, and came back dressed like a servant girl, and so he got a place in the castle to wash the dishes. And he waited and watched, and he listened and said nothing, and he hid in dark places, and woke up at night and looked out, and he heard things and he saw things that he thought were very strange. And he was so sly that he told the girl that waited on the lady that he was really a young man, and that he had dressed up as a girl because he loved her so very much and wanted to be in the same house with her, and the girl was so pleased that she told him many things, and he was more than ever certain that the Lady Avelin was deceiving him and the others. And he was so clever, and told the servant so many lies, that one night he managed to hide in the Lady Avelin’s room behind the curtains. And he stayed quite still and never moved, and at last the lady came. And she bent down under the bed, and raised up a stone, and there was a hollow place underneath, and out of it she took a waxen image, just like the clay one that I and nurse had made in the brake. And all the time her eyes were burning like rubies. And she took the little wax doll up in her arms and held it to her breast, and she whispered and she murmured, and she took it up and she laid it down again, and she held it high, and she held it low, and she laid it down again. And she said, “Happy is he that begat the bishop, that ordered the clerk, that married the man, that had the wife, that fashioned the hive, that harboured the bee, that gathered the wax that my own true love was made of.” And she brought out of an aumbry a great golden bowl, and she brought out of a closet a great jar of wine, and she poured some of the wine into the bowl, and she laid her mannikin very gently in the wine, and washed it in the wine all over. Then she went to a cupboard and took a small round cake and laid it on the image’s mouth, and then she bore it softly and covered it up.
+
+===Chinese===
+
+他虽然极聪明，人却很年轻，一张脸又光又软，像女孩儿。他也照旁人的样子，假意说一年零一天之内不进城堡，还说他要漂洋过海去外国。其实他只走了不多远就回来了，装扮成一个使女，进城堡找了个洗碟子的差事。他等着，看着，听着，什么也不说；他藏在暗处，半夜醒来张望；他听见了些事，也看见了些事，觉得都非常古怪。他花招极多，竟对伺候小姐的那个丫头说，自己其实是个年轻男人，扮成姑娘是因为太爱她，想同她住在一座房子里；丫头欢喜得不得了，告诉了他许多事；他于是比先前更拿得准：阿弗琳小姐骗了他和众人。他机灵得很，又对那丫头撒了许多谎，一天夜里，居然藏进了阿弗琳小姐的房间里，躲在帐幔后面。他一动也不动；末了小姐回来了。她朝床底下弯下腰，掀起一块石头，底下是一个洞，从里面取出一个蜡像，同我和保姆在灌木丛里捏的那个泥人一模一样。她那双眼睛一直像红宝石一样烧着。她把小蜡人抱在怀里，贴在胸口，低语着，呢喃着；她把它举起来，又放下；举得高高的，又低低的，又放下。她念道：“生主教的有福了——主教吩咐下教士，教士成全了婚事，婚事成全了妻子，妻子筑了蜂巢，蜂巢收留了蜜蜂，蜜蜂采回了蜡——我那心上人，就是这蜡做成的。”随后她从圣柜里捧出一只大金碗，从橱里抱出一大罐酒，往碗里倒了些酒，把她的蜡人儿轻轻放进酒里，用酒把它周身洗了一遍。随后她走到碗柜前，取出一块小圆饼，放在蜡像嘴上，然后把它轻轻捧起，盖上收好。
+
+===Original===
+
+And Sir Simon, who was watching all the time, though he was terribly frightened, saw the lady bend down and stretch out her arms and whisper and sing, and then Sir Simon saw beside her a handsome young man, who kissed her on the lips. And they drank wine out of the golden bowl together, and they ate the cake together. But when the sun rose there was only the little wax doll, and the lady hid it again under the bed in the hollow place. So Sir Simon knew quite well what the lady was, and he waited and he watched, till the time she had said was nearly over, and in a week the year and a day would be done. And one night, when he was watching behind the curtains in her room, he saw her making more wax dolls. And she made five, and hid them away. And the next night she took one out, and held it up, and filled the golden bowl with water, and took the doll by the neck and held it under the water. Then she said﻿—
+
+Sir Dickon, Sir Dickon, your day is done,
+
+You shall be drowned in the water wan.
+
+And the next day news came to the castle that Sir Richard had been drowned at the ford. And at night she took another doll and tied a violet cord round its neck and hung it up on a nail. Then she said﻿—
+
+Sir Rowland, your life has ended its span,
+
+High on a tree I see you hang.
+
+And the next day news came to the castle that Sir Rowland had been hanged by robbers in the wood. And at night she took another doll, and drove her bodkin right into its heart. Then she said﻿—
+
+Sir Noll, Sir Noll, so cease your life,
+
+Your heart piercèd with the knife.
+
+And the next day news came to the castle that Sir Oliver had fought in a tavern, and a stranger had stabbed him to the heart. And at night she took another doll, and held it to a fire of charcoal till it was melted. Then she said﻿—
+
+Sir John, return, and turn to clay,
+
+In fire of fever you waste away.
+
+===Chinese===
+
+西蒙爵士一直在偷看，吓得魂都没有了；他看见小姐俯下身，张开双臂，低语，歌唱；随后西蒙爵士看见她身边站着一个英俊的年轻人，吻她的嘴唇。他们同用金碗喝了酒，同分吃了那块饼。可太阳升起来时，那里只剩那个小蜡人，小姐又把它藏回床下的洞里。西蒙爵士这下全明白了小姐是什么；他等着，看着，直到她约定的日子快完，再过一星期，一年零一天就到期了。一天夜里，他在她房里帐幔后看着，见她在捏更多蜡人。她捏了五个，藏了起来。第二天夜里，她取出一个，举起来，往金碗里倒满了水，捏住蜡人的脖子，把它按进水里。随后念道——
+
+狄肯爵士，狄肯爵士，你的日子完了，
+你将淹死在惨白的水里。
+
+第二天，消息传到城堡：理查爵士在渡口淹死了。夜里她又取出一个蜡人，用一根紫罗兰色的绳拴住脖子，挂在钉子上。随后念道——
+
+罗兰爵士，你的命数已尽，
+高高的树上，我见你悬身。
+
+第二天，消息传到城堡：罗兰爵士在林中被强盗吊死了。夜里她又取出一个，把长针直直扎进它的心口。随后念道——
+
+诺尔爵士，诺尔爵士，你的命到此为止，
+你的心口被刀刺穿。
+
+第二天，消息传到城堡：奥利弗爵士在酒馆里同人斗殴，被一个生人一刀刺穿了心口。夜里她又取出一个蜡人，举在炭火上烤，直到烤化了。随后念道——
+
+约翰爵士，归来吧，归于泥土，
+热病之火把你烧枯。
+
+===Original===
+
+And the next day news came to the castle that Sir John had died in a burning fever. So then Sir Simon went out of the castle and mounted his horse and rode away to the bishop and told him everything. And the bishop sent his men, and they took the Lady Avelin, and everything she had done was found out. So on the day after the year and a day, when she was to have been married, they carried her through the town in her smock, and they tied her to a great stake in the marketplace, and burned her alive before the bishop with her wax image hung round her neck. And people said the wax man screamed in the burning of the flames. And I thought of this story again and again as I was lying awake in my bed, and I seemed to see the Lady Avelin in the marketplace, with the yellow flames eating up her beautiful white body. And I thought of it so much that I seemed to get into the story myself, and I fancied I was the lady, and that they were coming to take me to be burnt with fire, with all the people in the town looking at me. And I wondered whether she cared, after all the strange things she had done, and whether it hurt very much to be burned at the stake. I tried again and again to forget nurse’s stories, and to remember the secret I had seen that afternoon, and what was in the secret wood, but I could only see the dark and a glimmering in the dark, and then it went away, and I only saw myself running, and then a great moon came up white over a dark round hill. Then all the old stories came back again, and the queer rhymes that nurse used to sing to me; and there was one beginning “Halsy cumsy Helen musty,” that she used to sing very softly when she wanted me to go to sleep. And I began to sing it to myself inside of my head, and I went to sleep.
+
+===Chinese===
+
+第二天，消息传到城堡：约翰爵士发着高烧死了。于是西蒙爵士出了城堡，上了马，跑去见主教，把一切都告诉了他。主教派了人，把阿弗琳小姐捉了来，她做过的事全查了出来。于是一年零一天的第二天——本该是她成婚的日子——他们让她只穿一身衬衣，押着游过全城，把她绑在集市广场的大桩子上，当着主教的面活活烧死，脖子上还挂着她的蜡像。人们说，烈火里那个蜡人发出了尖叫。我醒着躺在床上，把这个故事想了一遍又一遍；我仿佛看见阿弗琳小姐站在集市上，黄色的火苗正吞吃她美丽的白身体。我想得那样多，仿佛自己也走进了故事里；我把自己当成了那位小姐，他们正来捉我去受火刑，全城的人都看着我。我纳闷，做了那么多怪事之后，她到底在乎不在乎；绑在桩子上烧，到底疼不疼，疼得厉害不厉害。我一遍又一遍想忘掉保姆的故事，去想那天下午看见的秘密、秘密林子里的东西；可我只看得见黑暗，和黑暗里一点微光；随后它也去了，只剩我自己在奔跑，随后一轮又大又白的月亮从黑黑的圆山后头升起来。随后，那些老故事又全回来了，还有保姆唱给我听的那些怪歌谣；有一支开头是“哈尔西·卡姆西·海伦·马斯蒂”的，她哄我睡觉时总是轻轻唱。我便在心里给自己唱起来，唱着唱着就睡着了。
+
+===Original===
+
+The next morning I was very tired and sleepy, and could hardly do my lessons, and I was very glad when they were over and I had had my dinner, as I wanted to go out and be alone. It was a warm day, and I went to a nice turfy hill by the river, and sat down on my mother’s old shawl that I had brought with me on purpose. The sky was grey, like the day before, but there was a kind of white gleam behind it, and from where I was sitting I could look down on the town, and it was all still and quiet and white, like a picture. I remembered that it was on that hill that nurse taught me to play an old game called “Troy Town,” in which one had to dance, and wind in and out on a pattern in the grass, and then when one had danced and turned long enough the other person asks you questions, and you can’t help answering whether you want to or not, and whatever you are told to do you feel you have to do it. Nurse said there used to be a lot of games like that that some people knew of, and there was one by which people could be turned into anything you liked, and an old man her great-grandmother had seen had known a girl who had been turned into a large snake. And there was another very ancient game of dancing and winding and turning, by which you could take a person out of himself and hide him away as long as you liked, and his body went walking about quite empty, without any sense in it. But I came to that hill because I wanted to think of what had happened the day before, and of the secret of the wood. From the place where I was sitting I could see beyond the town, into the opening I had found, where a little brook had led me into an unknown country. And I pretended I was following the brook over again, and I went all the way in my mind, and at last I found the wood, and crept into it under the bushes, and then in the dusk I saw something that made me feel as if I were filled with fire, as if I wanted to dance and sing and fly up into the air, because I was changed and wonderful. But what I saw was not changed at all, and had not grown old, and I wondered again and again how such things could happen, and whether nurse’s stories were really true, because in the daytime in the open air everything seemed quite different from what it was at night, when I was frightened, and thought I was to be burned alive.
+
+===Chinese===
+
+第二天早晨我又累又困，功课几乎做不动；好容易功课完了、饭也吃了，我欢喜得很，因为我要出去独自待着。那天很暖和，我走到河边一座长满草皮的可爱小山上，坐在特意带来的妈妈那条旧披巾上。天是灰的，同前一天一样，可灰后头有一种白光；从我坐的地方可以俯望那座城，它安安静静、白白净净，像一幅画。我记得，保姆就是在那座山上教我玩一种叫“特洛伊城”的老游戏的：人要跳着舞，沿着草地上的花纹穿进穿出；跳得转得够久了，另一个人就问你话，你不管愿不愿意，都忍不住要答，叫你做什么，你就觉得非做不可。保姆说，从前有许多这样的游戏，有些人懂；有一种能把人变成随你喜欢的任何东西，她曾祖母见过的一个老头儿，认得一个变成过大蛇的姑娘。还有一种顶老顶老的跳舞转圈的游戏，能把一个人从他身体里引出来，随你藏多久，他的身子就空空地走来走去，里面一点知觉也没有。可我到那山上去，是因为要想想前一天发生的事，想想林子的秘密。从我坐的地方望过去，越过城，能望见我发现的那个入口，那条小溪就是从那里把我引进未知乡野的。我假装又在顺着小溪走，在心里把全程走了一遍；末了找到了那片林子，从灌木底下爬进去；随后在暮色里看见了那个东西，它叫我浑身像灌满了火，想跳舞，想唱歌，想飞上天去，因为我变了，变得奇妙了。可我看见的那样东西一点也没变，也没有变老；我一遍又一遍地纳闷，这样的事怎么可能发生，保姆的故事到底是不是真的——因为白天、在露天底下，样样东西都同夜里大不一样；夜里我害怕，想着自己要被活活烧死了。
+
+===Original===
+
+I once told my father one of her little tales, which was about a ghost, and asked him if it was true, and he told me it was not true at all, and that only common, ignorant people believed in such rubbish. He was very angry with nurse for telling me the story, and scolded her, and after that I promised her I would never whisper a word of what she told me, and if I did I should be bitten by the great black snake that lived in the pool in the wood. And all alone on the hill I wondered what was true. I had seen something very amazing and very lovely, and I knew a story, and if I had really seen it, and not made it up out of the dark, and the black bough, and the bright shining that was mounting up to the sky from over the great round hill, but had really seen it in truth, then there were all kinds of wonderful and lovely and terrible things to think of, so I longed and trembled, and I burned and got cold. And I looked down on the town, so quiet and still, like a little white picture, and I thought over and over if it could be true. I was a long time before I could make up my mind to anything; there was such a strange fluttering at my heart that seemed to whisper to me all the time that I had not made it up out of my head, and yet it seemed quite impossible, and I knew my father and everybody would say it was dreadful rubbish. I never dreamed of telling him or anybody else a word about it, because I knew it would be of no use, and I should only get laughed at or scolded, so for a long time I was very quiet, and went about thinking and wondering; and at night I used to dream of amazing things, and sometimes I woke up in the early morning and held out my arms with a cry. And I was frightened, too, because there were dangers, and some awful thing would happen to me, unless I took great care, if the story were true. These old tales were always in my head, night and morning, and I went over them and told them to myself over and over again, and went for walks in the places where nurse had told them to me; and when I sat in the nursery by the fire in the evenings I used to fancy nurse was sitting in the other chair, and telling me some wonderful story in a low voice, for fear anybody should be listening.
+
+===Chinese===
+
+有一回我把她的一个小故事——讲鬼的——讲给父亲听，问他是不是真的；他说根本不是真的，只有下等的、无知的人才会信这种垃圾。他为保姆讲这故事大大生了一场气，骂了她。打那以后，我向她起誓，她告诉我的事，我一个字也绝不漏出去；要是漏了，就叫林子水潭里住着的那条大黑蛇咬我。我独自坐在山上，纳闷到底什么是真的。我看见过一样顶惊人、顶可爱的东西，我还知道一个故事；倘若我不是从黑暗里、从黑树枝里、从大圆山后头升上天的亮光里把它编出来的，而是真真切切看见了它，那就有一切奇妙、可爱又可怕的事情好想了；于是我又是渴望，又是发抖，一阵阵发热，一阵阵发冷。我俯望那座城，那么安静，那么纹丝不动，像一幅小小的白画；我翻来覆去地想：这会不会是真的。我好久好久拿不定主意；我心里有一种奇怪的扑腾，一直低声对我说，这不是我从脑袋里编出来的；可这事看着又全然不可能，我知道父亲和所有人都会说这是可怕的垃圾。我做梦也没想过告诉他或任何人一个字，因为我知道没有用，只会招来嘲笑或训斥；于是好长时间我都很安静，走来走去地想、纳闷；夜里我净做些惊人的梦，有时清早醒来，喊一声，张开两条胳膊。我也害怕，因为有危险；倘若那故事是真的，我一不小心，就会有可怕的事落到我头上。这些老故事早晚都在我脑子里，我一遍遍温习，一遍遍讲给自己听，还到保姆当年讲它们的地方去散步；傍晚我坐在育婴室炉火边，常常恍惚觉得保姆就坐在对面那把椅子里，正压低了嗓子给我讲什么好听的故事，生怕有人偷听。
+
+===Original===
+
+But she used to like best to tell me about things when we were right out in the country, far from the house, because she said she was telling me such secrets, and walls have ears. And if it was something more than ever secret, we had to hide in brakes or woods; and I used to think it was such fun creeping along a hedge, and going very softly, and then we would get behind the bushes or run into the wood all of a sudden, when we were sure that none was watching us; so we knew that we had our secrets quite all to ourselves, and nobody else at all knew anything about them. Now and then, when we had hidden ourselves as I have described, she used to show me all sorts of odd things. One day, I remember, we were in a hazel brake, overlooking the brook, and we were so snug and warm, as though it was April; the sun was quite hot, and the leaves were just coming out. Nurse said she would show me something funny that would make me laugh, and then she showed me, as she said, how one could turn a whole house upside down, without anybody being able to find out, and the pots and pans would jump about, and the china would be broken, and the chairs would tumble over of themselves. I tried it one day in the kitchen, and I found I could do it quite well, and a whole row of plates on the dresser fell off it, and cook’s little worktable tilted up and turned right over “before her eyes,” as she said, but she was so frightened and turned so white that I didn’t do it again, as I liked her. And afterwards, in the hazel copse, when she had shown me how to make things tumble about, she showed me how to make rapping noises, and I learnt how to do that, too. Then she taught me rhymes to say on certain occasions, and peculiar marks to make on other occasions, and other things that her great-grandmother had taught her when she was a little girl herself. And these were all the things I was thinking about in those days after the strange walk when I thought I had seen a great secret, and I wished nurse were there for me to ask her about it, but she had gone away more than two years before, and nobody seemed to know what had become of her, or where she had gone.
+
+===Chinese===
+
+可她最喜欢在乡下、离屋子远远的地方给我讲这些，因为她说，她讲的是这样的秘密，而墙有耳朵。若是顶顶秘密的事，我们就得躲进灌木丛或林子里；我总觉得，贴着树篱蹑手蹑脚地走可太好玩了；等确信没有人看我们，就一下子钻到灌木后头，或跑进林子里去。于是我们知道，这些秘密全归我们自己，别的人一丝一毫也不知道。偶尔，等我们照我说的那样藏好了，她就给我看种种怪东西。记得有一天，我们在一处榛子丛里，俯瞰着小溪，又暖和又惬意，像四月里的天气；太阳挺晒，叶子刚冒出来。保姆说要给我看个逗笑的东西，随后她教我——按她的说法——怎样把一座整屋子闹个底朝天，还叫谁也查不出来：锅碗瓢盆乱蹦，瓷器摔碎，椅子自己翻倒。有一天我在厨房里试了试，发现我干得挺不错：碗柜上整整一排盘子掉了下去，厨娘那张小工作台翘起来，当着“她自己的眼睛”整个翻了过去——她自己是这样说的；可她吓得脸都白了，我后来没有再做，因为我喜欢她。后来在榛子丛里，她教完我怎样让东西乱蹦乱跳，又教我怎样弄出敲击声，这个我也学会了。随后她教我在某些场合念的歌谣、在另一些场合画的特别记号，还有别的许多东西，都是她小时候她曾祖母教她的。这些就是那些天我心里想着的一切——自从那场怪异的散步、自从我想我看见了一个大秘密之后；我真希望保姆还在，好去问她；可她两年多前就走了，好像谁也不知道她后来怎样了，去了哪里。
+
+===Original===
+
+But I shall always remember those days if I live to be quite old, because all the time I felt so strange, wondering and doubting, and feeling quite sure at one time, and making up my mind, and then I would feel quite sure that such things couldn’t happen really, and it began all over again. But I took great care not to do certain things that might be very dangerous. So I waited and wondered for a long time, and though I was not sure at all, I never dared to try to find out. But one day I became sure that all that nurse said was quite true, and I was all alone when I found it out. I trembled all over with joy and terror, and as fast as I could I ran into one of the old brakes where we used to go﻿—it was the one by the lane, where nurse made the little clay man﻿—and I ran into it, and I crept into it; and when I came to the place where the elder was, I covered up my face with my hands and lay down flat on the grass, and I stayed there for two hours without moving, whispering to myself delicious, terrible things, and saying some words over and over again. It was all true and wonderful and splendid, and when I remembered the story I knew and thought of what I had really seen, I got hot and I got cold, and the air seemed full of scent, and flowers, and singing. And first I wanted to make a little clay man, like the one nurse had made so long ago, and I had to invent plans and stratagems, and to look about, and to think of things beforehand, because nobody must dream of anything that I was doing or going to do, and I was too old to carry clay about in a tin bucket. At last I thought of a plan, and I brought the wet clay to the brake, and did everything that nurse had done, only I made a much finer image than the one she had made; and when it was finished I did everything that I could imagine and much more than she did, because it was the likeness of something far better. And a few days later, when I had done my lessons early, I went for the second time by the way of the little brook that had led me into a strange country. And I followed the brook, and went through the bushes, and beneath the low branches of trees, and up thorny thickets on the hill, and by dark woods full of creeping thorns, a long, long way.
+
+===Chinese===
+
+可只要我活到很老，我会永远记得那些日子，因为那段时间我心里一直那么异样：又疑惑，又猜疑；一会儿觉得万分确凿，拿定了主意；一会儿又觉得这种事决计不可能真的发生，从头再来一遍。可我特别当心，有些事可能非常危险，我一概不做。我等着，纳闷着，过了很久；虽然心里一点也不稳，却始终不敢去设法弄个明白。可是有一天，我忽然确准了：保姆说的一切全是真的。我发现这一点时，正独自一人。我又喜又怕，浑身发抖，撒腿就跑，跑进我们从前常去的一片老灌木丛——就是小路旁边、保姆捏小泥人的那一处；我跑进去，爬进去；到了长接骨木的地方，我用手捂住脸，直挺挺趴在草地上，一趴两个钟头没有动，对自己低声说着种种又甜美又可怕的事，把一些字翻来覆去地念。全都是真的，又奇妙，又辉煌；一想起我知道的那个故事、想起我真正看见的东西，我就一阵发热、一阵发冷，空气里仿佛满是香气、花朵和歌唱。起先我想捏一个小泥人，同保姆很久以前捏的一样；我得编些计划、耍些花招，四下察看，预先把事情想周全，因为不管我在做什么、要做什么，谁也不许起半点疑心；再说我也大了，不好意思再用铁桶拎泥了。末了我想出一条计，把湿泥带进了灌木丛，保姆做过的一切我都做了，只是我捏的像比她那个精美得多；捏完之后，我能想象到的一切我都做了，还做了许多她没有做过的，因为它照的那一位，比什么都更美。几天之后，我早早做完了功课，第二次沿着那条把我引进奇异乡野的小溪去了。我顺着小溪，钻过树丛，从低垂的树枝底下过，爬上山上多刺的荆棘坡，沿着满是爬蔓荆棘的黑树林走，好长好长的路。
+
+===Original===
+
+Then I crept through the dark tunnel where the brook had been and the ground was stony, till at last I came to the thicket that climbed up the hill, and though the leaves were coming out upon the trees, everything looked almost as black as it was on the first day that I went there. And the thicket was just the same, and I went up slowly till I came out on the big bare hill, and began to walk among the wonderful rocks. I saw the terrible voor again on everything, for though the sky was brighter, the ring of wild hills all around was still dark, and the hanging woods looked dark and dreadful, and the strange rocks were as grey as ever; and when I looked down on them from the great mound, sitting on the stone, I saw all their amazing circles and rounds within rounds, and I had to sit quite still and watch them as they began to turn about me, and each stone danced in its place, and they seemed to go round and round in a great whirl, as if one were in the middle of all the stars and heard them rushing through the air. So I went down among the rocks to dance with them and to sing extraordinary songs; and I went down through the other thicket, and drank from the bright stream in the close and secret valley, putting my lips down to the bubbling water; and then I went on till I came to the deep, brimming well among the glittering moss, and I sat down. I looked before me into the secret darkness of the valley, and behind me was the great high wall of grass, and all around me there were the hanging woods that made the valley such a secret place. I knew there was nobody here at all besides myself, and that no one could see me. So I took off my boots and stockings, and let my feet down into the water, saying the words that I knew. And it was not cold at all, as I expected, but warm and very pleasant, and when my feet were in it I felt as if they were in silk, or as if the nymph were kissing them. So when I had done, I said the other words and made the signs, and then I dried my feet with a towel I had brought on purpose, and put on my stockings and boots. Then I climbed up the steep wall, and went into the place where there are the hollows, and the two beautiful mounds, and the round ridges of land, and all the strange shapes.
+
+===Chinese===
+
+随后我爬过那条黑隧道，溪从前就从那里流过，底下全是石头；末了到了往山上爬的那片灌木丛。虽然树上正冒叶子，一切看着几乎同我头一回去时一样黑。灌木丛还是老样子，我慢慢往上走，走到了那大片光秃秃的山上，开始走进那些奇妙的石头中间。我又看见了那可怕的沃尔罩在样样东西上：虽然天亮了些，四周那一圈荒山还是黑的，垂挂的林子又黑又怕人，怪石头还是那样灰；我坐在大圆丘顶的石头上朝下望，又看见了它们那些惊人的圆圈、圈套圈；我只好一动不动坐着，看它们开始围着我转，每块石头在原位上跳舞，仿佛在一个大旋涡里一圈圈转，像人站在满天星辰的正当中，听见它们从空气里呼啸而过。于是我走到石头中间，同它们一起跳，唱种种怪歌；随后我从另一面的灌木丛下来，在窄谷的秘密地方，把嘴唇凑到起泡的溪水上喝了水；再往前走，走到闪光苔藓当中那口满满的深井边，坐下来。我朝前面望，是山谷秘密的黑暗；身后是高高的草墙；四面是垂挂的林子，把这山谷造成这样一个秘密的地方。我知道这里除我之外没有一个人，谁也看不见我。于是我脱了鞋袜，把脚放进水里，念了我会的那些字。水一点也不凉，同我想的相反，是温的，非常舒服；脚泡进去，像浸在丝绸里，又像宁芙在吻它们。做完了，我念了另一些字，做了那些记号，用特意带来的毛巾擦干脚，穿上鞋袜。随后我爬上陡墙，进了那个有圆坑、有两座美丽土丘、有一道道圆圆的土脊、有种种怪形状的地方。
+
+===Original===
+
+I did not go down into the hollow this time, but I turned at the end, and made out the figures quite plainly, as it was lighter, and I had remembered the story I had quite forgotten before, and in the story the two figures are called Adam and Eve, and only those who know the story understand what they mean. So I went on and on till I came to the secret wood which must not be described, and I crept into it by the way I had found. And when I had gone about halfway I stopped, and turned round, and got ready, and I bound the handkerchief tightly round my eyes, and made quite sure that I could not see at all, not a twig, nor the end of a leaf, nor the light of the sky, as it was an old red silk handkerchief with large yellow spots, that went round twice and covered my eyes, so that I could see nothing. Then I began to go on, step by step, very slowly. My heart beat faster and faster, and something rose in my throat that choked me and made me want to cry out, but I shut my lips, and went on. Boughs caught in my hair as I went, and great thorns tore me; but I went on to the end of the path. Then I stopped, and held out my arms and bowed, and I went round the first time, feeling with my hands, and there was nothing. I went round the second time, feeling with my hands, and there was nothing. Then I went round the third time, feeling with my hands, and the story was all true, and I wished that the years were gone by, and that I had not so long a time to wait before I was happy for ever and ever.
+
+===Chinese===
+
+这一回我没有下到坑里去，只在尽头转了个弯。天亮些了，我把那两个人形看得清清楚楚；我又想起了先前忘掉的那个故事，故事里那两个人形叫亚当和夏娃，只有知道故事的人才懂他们的意思。于是我走啊走，走到那片不能描写的秘密林子，从我发现的路爬了进去。走到一半，我停下，转过身，做好准备，把那条手帕紧紧绑在眼睛上，仔仔细细确准了自己什么也看不见——看不见一根树枝，看不见一片叶尖，也看不见天光；那是一条带大黄点的旧红绸手帕，绕了两道，严严实实蒙住眼睛。随后我开始往前走，一步，一步，非常慢。我的心越跳越快，有什么东西涌上喉咙，噎着我，叫我直想喊出来；可我抿紧嘴唇，接着走。树枝一路钩我的头发，大刺一路撕扯我；我一直走到小路的尽头。随后我停下，张开双臂，躬身行礼；我伸手探着转了第一圈，什么也没有。伸手探着转了第二圈，什么也没有。随后我伸手探着转了第三圈——故事全都是真的；我巴望那些年月都快点过去，巴望不用等那么久，就能永远永远幸福。
+
+===Original===
+
+Nurse must have been a prophet like those we read of in the Bible. Everything that she said began to come true, and since then other things that she told me of have happened. That was how I came to know that her stories were true and that I had not made up the secret myself out of my own head. But there was another thing that happened that day. I went a second time to the secret place. It was at the deep brimming well, and when I was standing on the moss I bent over and looked in, and then I knew who the white lady was that I had seen come out of the water in the wood long ago when I was quite little. And I trembled all over, because that told me other things. Then I remembered how sometime after I had seen the white people in the wood, nurse asked me more about them, and I told her all over again, and she listened, and said nothing for a long, long time, and at last she said, “You will see her again.” So I understood what had happened and what was to happen. And I understood about the nymphs; how I might meet them in all kinds of places, and they would always help me, and I must always look for them, and find them in all sorts of strange shapes and appearances. And without the nymphs I could never have found the secret, and without them none of the other things could happen. Nurse had told me all about them long ago, but she called them by another name, and I did not know what she meant, or what her tales of them were about, only that they were very queer. And there were two kinds, the bright and the dark, and both were very lovely and very wonderful, and some people saw only one kind, and some only the other, but some saw them both. But usually the dark appeared first, and the bright ones came afterwards, and there were extraordinary tales about them. It was a day or two after I had come home from the secret place that I first really knew the nymphs. Nurse had shown me how to call them, and I had tried, but I did not know what she meant, and so I thought it was all nonsense. But I made up my mind I would try again, so I went to the wood where the pool was, where I saw the white people, and I tried again. The dark nymph, Alanna, came, and she turned the pool of water into a pool of fire.﻿ ﻿…
+
+===Chinese===
+
+保姆一定是我们圣经里读到的那种先知。她说的一切都开始应验；后来，她讲过的别的一些事也发生了。我就是这样明白的：她的故事是真的，那个秘密不是我凭空从自己脑袋里编出来的。可那天还发生了另一件事。我第二次去了那个秘密的地方，就是那口满满的深井那里。我站在苔藓上，俯身朝井里看——于是我知道了，很久以前我小时候从林中水边看见出来的那位白太太是谁。我浑身发抖，因为那告诉了我别的一些事。随后我想起来，见过林中白色人之后不久，保姆又问过我一些，我又从头讲了一遍；她听着，很久很久没有作声，末了说：“你还会见到她的。”于是我懂了已经发生的事和将要发生的事。我也懂了宁芙们的事：我在种种地方都可能遇见她们，她们永远会帮我，我必须永远寻找她们，在种种奇怪的形状和形貌里找到她们。没有宁芙们，我永远找不到那个秘密；没有她们，别的任何事也不会发生。保姆很久以前就把她们的事全告诉过我，只是她用的是另一个名字；我不懂她的意思，也不懂她讲的她们的故事，只知道那些事非常古怪。她们有两族，亮的一族，暗的一族；两族都非常可爱、非常奇妙；有的人只见过一族，有的人只见另一族，也有的人两族都见过。通常暗的先出现，亮的随后到；关于她们，有些非同寻常的传说。从秘密地方回家之后一两天，我头一回真正认识了宁芙。保姆教过我怎样召唤她们，我试过，可我不懂她的意思，只当全是胡说。这一回我打定主意再试一次，就到有水潭的那片林子里去——就是看见白色人的地方——又试了一次。暗族的宁芙，阿拉娜（Alanna）来了，她把那潭水变成了一潭火。……
+
+### Epilogue / 尾声
+===Original===
+
+“That’s a very queer story,” said Cotgrave, handing back the green book to the recluse, Ambrose. “I see the drift of a good deal, but there are many things that I do not grasp at all. On the last page, for example, what does she mean by ‘nymphs’?”
+
+“Well, I think there are references throughout the manuscript to certain ‘processes’ which have been handed down by tradition from age to age. Some of these processes are just beginning to come within the purview of science, which has arrived at them﻿—or rather at the steps which lead to them﻿—by quite different paths. I have interpreted the reference to ‘nymphs’ as a reference to one of these processes.”
+
+“And you believe that there are such things?”
+
+“Oh, I think so. Yes, I believe I could give you convincing evidence on that point. I am afraid you have neglected the study of alchemy? It is a pity, for the symbolism, at all events, is very beautiful, and moreover if you were acquainted with certain books on the subject, I could recall to your mind phrases which might explain a good deal in the manuscript that you have been reading.”
+
+“Yes; but I want to know whether you seriously think that there is any foundation of fact beneath these fancies. Is it not all a department of poetry; a curious dream with which man has indulged himself?”
+
+“I can only say that it is no doubt better for the great mass of people to dismiss it all as a dream. But if you ask my veritable belief﻿—that goes quite the other way. No; I should not say belief, but rather knowledge. I may tell you that I have known cases in which men have stumbled quite by accident on certain of these ‘processes,’ and have been astonished by wholly unexpected results. In the cases I am thinking of there could have been no possibility of ‘suggestion’ or subconscious action of any kind. One might as well suppose a schoolboy ‘suggesting’ the existence of Aeschylus to himself, while he plods mechanically through the declensions.
+
+===Chinese===
+
+“这个故事很古怪，”科特格雷夫说，把绿簿子还给隐士安布罗斯。“好些地方的意思我看出了大概，可有许多东西我全然抓不住。比如最后一页，她说‘宁芙’是什么意思？”
+
+“嗯，我想整部手稿里处处都暗指某些‘法程’，它们由传统一代一代传下来。其中一些法程，如今才刚刚开始进入科学的视野——科学走的完全是另一条路，到达的是它们，或者说到达了通往它们的台阶。我把‘宁芙’那一处，解作对其中一种法程的暗指。”
+
+“你相信真有这样的事？”
+
+“哦，我想有。是的，我相信在这一点上我能给你令人信服的证据。恐怕你荒废了炼金术的研究吧？可惜；那套象征体系至少是非常美的；再说，你若读过这个题目的某些书，我就能提醒你想起一些语句，它们或许能解释你读的这部手稿里好些费解之处。”
+
+“是；可我想知道，你是否当真以为这些玄想底下有任何事实的根基。难道这不全是诗的一个门类；人类纵情做的一场奇梦？”
+
+“我只能说：让大多数人把这些统统当作一场梦打发了，无疑更好。可你若问我不作假的信念——那恰是另一个方向。不；我不该说信念，该说知识。可以告诉你，我经见过几桩案子：有人全然出于偶然，撞上了这些‘法程’中的某一种，被全然出乎意料的结果惊呆了。在我想到的这几案里，决不可能有‘暗示’或任何种类的潜意识作用。那倒不如去设想：一个学生一边机械地啃变格表，一边向自己‘暗示’出了埃斯库罗斯的存在。”
+
+===Original===
+
+“But you have noticed the obscurity,” Ambrose went on, “and in this particular case it must have been dictated by instinct, since the writer never thought that her manuscripts would fall into other hands. But the practice is universal, and for most excellent reasons. Powerful and sovereign medicines, which are, of necessity, virulent poisons also, are kept in a locked cabinet. The child may find the key by chance, and drink herself dead; but in most cases the search is educational, and the phials contain precious elixirs for him who has patiently fashioned the key for himself.”
+
+“You do not care to go into details?”
+
+“No, frankly, I do not. No, you must remain unconvinced. But you saw how the manuscript illustrates the talk we had last week?”
+
+“Is this girl still alive?”
+
+“No. I was one of those who found her. I knew the father well; he was a lawyer, and had always left her very much to herself. He thought of nothing but deeds and leases, and the news came to him as an awful surprise. She was missing one morning; I suppose it was about a year after she had written what you have read. The servants were called, and they told things, and put the only natural interpretation on them﻿—a perfectly erroneous one.
+
+“They discovered that green book somewhere in her room, and I found her in the place that she described with so much dread, lying on the ground before the image.”
+
+“It was an image?”
+
+“Yes, it was hidden by the thorns and the thick undergrowth that had surrounded it. It was a wild, lonely country; but you know what it was like by her description, though of course you will understand that the colours have been heightened. A child’s imagination always makes the heights higher and the depths deeper than they really are; and she had, unfortunately for herself, something more than imagination. One might say, perhaps, that the picture in her mind which she succeeded in a measure in putting into words, was the scene as it would have appeared to an imaginative artist. But it is a strange, desolate land.”
+
+“And she was dead?”
+
+“Yes. She had poisoned herself﻿—in time. No; there was not a word to be said against her in the ordinary sense. You may recollect a story I told you the other night about a lady who saw her child’s fingers crushed by a window?”
+
+“And what was this statue?”
+
+===Chinese===
+
+“可你注意到了那层晦涩，”安布罗斯接着说，“就这一部而论，它必是本能口授的，因为写它的人从没想过她的手稿会落到别人手里。但这种做法是普遍的，理由也极充分。有力而霸道的药物，必然也是烈性的毒药，所以锁在柜子里。孩子也许碰巧找到钥匙，把自己喝死；可在多数情形里，寻找本身就是教育；对于耐心为自己配出钥匙的人，那些小瓶里盛着宝贵的灵丹。”
+
+“你不愿细谈？”
+
+“不，老实说，不愿。不，你只好将信将疑了。可你看到了吧，这部手稿怎样印证了我们上星期的谈话？”
+
+“这姑娘还活着吗？”
+
+“不在了。找到她的人里，就有我一个。我同她父亲很熟；他是位律师，一向随她一个人去。他满脑子只有契约和租约，这消息对他是可怕的晴天霹雳。一天早晨，她不见了；我算着，大约是在她写下你读的这些一年之后。仆人们被叫来问话，他们说了些事情，并且给这些事下了唯一说得通的解释——一个全然错误的解释。
+
+“他们在她房里什么地方发现了这本绿簿子；而我找到了她——在她怀着那样大的恐惧描写的地方，躺在那座神像跟前的地上。”
+
+“是一座神像？”
+
+“是的，它藏在包围着它的荆棘和厚厚的下层灌木里。那是一片荒凉孤绝的乡野；从她的描写你已知道它的样子，当然你也明白，色彩是加浓了的。孩子的想象，总把高的加高，把深的加深；而她不幸，所有的又不止是想象。或许可以说，她心里那幅图——她算是勉强用文字描出了一部分——就是那片景色在一个富于想象的艺术家眼里的样子。可那真是一片奇异、荒凉的土地。”
+
+“她是死了？”
+
+“是的。她服了毒——及时地。不；按寻常的意义，说她一句坏话也没有。你可记得前几天夜里我给你讲过一位太太的故事，就是看见孩子手指被窗砸烂的那位？”
+
+“那座石像到底是什么？”
+
+===Original===
+
+“Well, it was of Roman workmanship, of a stone that with the centuries had not blackened, but had become white and luminous. The thicket had grown up about it and concealed it, and in the Middle Ages the followers of a very old tradition had known how to use it for their own purposes. In fact it had been incorporated into the monstrous mythology of the Sabbath. You will have noted that those to whom a sight of that shining whiteness had been vouchsafed by chance, or rather, perhaps, by apparent chance, were required to blindfold themselves on their second approach. That is very significant.”
+
+“And is it there still?”
+
+“I sent for tools, and we hammered it into dust and fragments.”
+
+“The persistence of tradition never surprises me,” Ambrose went on after a pause. “I could name many an English parish where such traditions as that girl had listened to in her childhood are still existent in occult but unabated vigour. No, for me, it is the ‘story’ not the ‘sequel,’ which is strange and awful, for I have always believed that wonder is of the soul.”
+
+===Chinese===
+
+“嗯，那是罗马工匠的手笔，那石头历经多少世纪没有发黑，反而变得莹白发亮。灌木丛在它四周长起来，把它遮住了；中世纪时，一种极古老的传统的信奉者们懂得怎样用它来行他们自己的用途。事实上，它已被并进了安息日那套骇人的神话。你一定注意到了：凡因偶然——或者不如说，因表面的偶然——得睹那皎皎白光的人，第二次走近时都必须蒙住自己的眼睛。这是意味深长的。”
+
+“它还在那里吗？”
+
+“我派人取来工具，我们把它锤成了粉末和碎块。”
+
+“传统的顽强从不让我吃惊，”安布罗斯停了停，又说。“我能数出好些英格兰教区，那姑娘小时候听来的那种传统，在那里依旧以隐秘而不衰的元气存活着。不；在我，奇怪而可怕的，是那个‘故事’，不是那‘下文’；因为我一向相信：惊奇属于灵魂。”
+
 ## A Fragment of Life / 生活之片段
 ===Original===
 
@@ -2310,6 +5274,300 @@ In fact, there were ten thousand dead German soldiers left before that salient o
 
 事实上，英军那个突出部前躺着上万名阵亡的德国士兵，于是，色当没有发生。在按科学原则治理的德国，参谋总部断定：那些可鄙的英国人必定使用了装有某种未知毒气的炮弹，因为阵亡德军士兵的尸体上看不出伤痕。可是，那个尝过坚果冒充牛排滋味的人也知道：圣乔治把他的阿金库尔弓箭手带来了，来帮助英格兰人。
 
+## The Soldiers’ Rest / 士兵的安息
+===Original===
+
+The soldier with the ugly wound in the head opened his eyes at last, and looked about him with an air of pleasant satisfaction.
+
+He still felt drowsy and dazed with some fierce experience through which he had passed, but so far he could not recollect much about it. But﻿—an agreeable glow began to steal about his heart﻿—such a glow as comes to people who have been in a tight place and have come through it better than they had expected. In its mildest form this set of emotions may be observed in passengers who have crossed the Channel on a windy day without being sick. They triumph a little internally, and are suffused with vague, kindly feelings.
+
+The wounded soldier was somewhat of this disposition as he opened his eyes, pulled himself together, and looked about him. He felt a sense of delicious ease and repose in bones that had been racked and weary, and deep in the heart that had so lately been tormented there was an assurance of comfort﻿—of the battle won. The thundering, roaring waves were passed; he had entered into the haven of calm waters. After fatigues and terrors that as yet he could not recollect he seemed now to be resting in the easiest of all easy chairs in a dim, low room.
+
+In the hearth there was a glint of fire and a blue, sweet-scented puff of wood smoke; a great black oak beam roughly hewn crossed the ceiling. Through the leaded panes of the windows he saw a rich glow of sunlight, green lawns, and against the deepest and most radiant of all blue skies the wonderful far-lifted towers of a vast, Gothic cathedral﻿—mystic, rich with imagery.
+
+“Good Lord!” he murmured to himself. “I didn’t know they had such places in France. It’s just like Wells. And it might be the other day when I was going past the Swan, just as it might be past that window, and asked the ostler what time it was, and he says, ‘What time? Why, summertime’; and there outside it looks like summer that would last forever. If this was an inn they ought to call it the Soldiers’ Rest.”
+
+He dozed off again, and when he opened his eyes once more a kindly looking man in some sort of black robe was standing by him.
+
+“It’s all right now, isn’t it?” he said, speaking in good English.
+
+“Yes, thank you, sir, as right as can be. I hope to be back again soon.”
+
+“Well well; but how did you come here? Where did you get that?” He pointed to the wound on the soldier’s forehead.
+
+===Chinese===
+
+头上带着那处狰狞伤口的士兵，终于睁开了眼睛，带着一种殹意的满足四下张望。
+
+他仍觉困倦、发懵，像刚从一场凶险的经历里出来；至于那经历，眼下他还想不起多少。可是——一团愉快的暖意开始悄悄爬上心头——那种暖意，落到险境里、又比预想脱身脱得漂亮的人是熟悉的。这路情绪最温和的形态，可以在大风天渡了海峡而没晕船的旅客身上观察到：他们心里暗暗得意，浑身泛着模糊的善意。
+
+伤兵睁眼、定神、四下打量时，大抵便是这份心境。他觉出一种甜透了的松快与安息，落在曾受折磨的骨头上；在那颗方才还受煎熬的心底，是一种安慰的确据——仗打赢了。轰鸣咆哮的恶浪过去了；他已进了静水的港湾。在回想不起的疲劳与恐怖之后，他此刻像是歇在一间低暗屋子里最安逸的一把安乐椅上。
+
+炉膛里闪着火光，一缕蓝色甜香的柴烟；一根粗凿的黑橡木大梁横过天花板。透过窗上的铅条玻璃，他望见一片丰沛的日光，绿色的草坪；而衬在那种最深最亮的蓝天上，是一座宏大哥特式教堂那奇妙的、高高拔起的塔楼——神秘，满是图像的富丽。
+
+“老天爷！”他喃喃自语。“没想到法国有这样的地方。跟韦尔斯一模一样。简直像前几天我打天鹅旅馆门口过——就跟打那扇窗前过一样——问马夫几点钟了，他说：‘几点？嗐，夏天呗’；外头那样子，也正像永不完的夏天。这要是一家客栈，就该叫‘士兵安息所’。”
+
+他又打了个盹；再睁眼时，一个样子里和气的、穿黑袍的人立在他身旁。
+
+“现在没事了，是吧？”他说，一口地道的英语。
+
+“是，谢谢您，先生，好得不能再好了。盼着早点回去呢。”
+
+“好好；可你怎么到这儿来的？这个是怎么弄的？”他指了指士兵领头的伤。
+
+===Original===
+
+The soldier put his hand: up to his brow and looked dazed and puzzled.
+
+“Well, sir,” he said at last, “it was like this, to begin at the beginning. You know how we came over in August, and there we were in the thick of it, as you might say, in a day or two. An awful time it was, and I don’t know how I got through it alive. My best friend was killed dead beside me as we lay in the trenches. By Cambrai, I think it was.
+
+“Then things got a little quieter for a bit, and I was quartered in a village for the best part of a week. She was a very nice lady where I was, and she treated me proper with the best of everything. Her husband he was fighting; but she had the nicest little boy I ever knew, a little fellow of five, or six it might be, and we got on splendid. The amount of their lingo that kid taught me﻿—‘We, we’ and ‘Bong swot’ and ‘Commong voo potty we’ and all﻿—and I taught him English. You should have heard that nipper say ‘ ’Arf a mo’, old ’un!’ It was a treat.
+
+“Then one day we got surprised. There was about a dozen of us in the village, and two or three hundred Germans came down on us early one morning. They got us; no help for it. Before we could shoot.
+
+“Well there we were. They tied our hands behind our backs, and smacked our faces and kicked us a bit, and we were lined up opposite the house where I’d been staying.
+
+“And then that poor little chap broke away from his mother, and he run out and saw one of the Boshes, as we call them, fetch me one over the jaw with his clenched fist. Oh dear! oh dear! he might have done it a dozen times if only that little child hadn’t seen him.
+
+“He had a poor bit of a toy I’d bought him at the village shop; a toy gun it was. And out he came running, as I say, Crying out something in French like ‘Bad man! bad man! don’t hurt my Anglish or I shoot you’; and he pointed that gun at the German soldier. The German, he took his bayonet, and he drove it right through the poor little chap’s throat.”
+
+The soldier’s face worked and twitched and twisted itself into a sort of grin, and he sat grinding his teeth and staring at the man in the black robe. He was silent for a little. And then he found his voice, and the oaths rolled terrible, thundering from him, as he cursed that murderous wretch, and bade him go down and burn forever in hell. And the tears were raining down his face, and they choked him at last.
+
+===Chinese===
+
+士兵抬手摸了摸额头，茫然不解。
+
+“呃，先生，”他终于说，“是这样，从头说起吧。您知道我们八月里开过来，可以说一两天就进了火坑。那是一段可怕的时日；我怎么活下来的，自己也不知道。我最好的朋友，就死在我身边，我们趴在战壕里的时候。在康布雷，我想是。
+
+“后来消停了一阵，我在一个村子里驻了将近一个星期。我借住的那位是位顶好的太太，待我没得说，样样给最好的。她丈夫在打仗；可她有个我见过顶乖的小男孩，五六岁的样子，我们处得好极了。那小家伙教我的法国话——‘We, we’呀，‘Bong swot’呀，‘Commong voo potty we’呀，全套——我教他英语。您真该听听那小家伙说‘等一下儿，老家伙！’（’Arf a mo’, old ’un!）那叫一个享受。
+
+“后来有一天，我们叫人打了个措手不及。村里我们有十来个人；一天清早，两三百德国人压了下来。他们得了手；没法子。我们还没来得及开枪。
+
+“喏，就这样。他们把我们双手反绑，掴我们耳光，踢我们几脚，叫我们在住的那所房子对面站成一排。
+
+“就在这时，那可怜的小家伙挣脱了他母亲，跑了出来，正看见一个德国佬——我们管他们叫包什——抡起拳头砸了我下颔一记。天哪！天哪！他要打十回也随他去，只求别叫那孩子看见。
+
+“他攥着一件小玩意儿，是我在村中小铺给他买的：一支玩具枪。他跑出来，正像我说的，用法语喊着什么，像‘坏蛋！坏蛋！不许碰我的英国人，不然我开枪’；他把那支枪瞄准了德国兵。那德国人端起刺刀，一下捅穿了那可怜小家伙的喉咙。”
+
+士兵的脸抽搐着、扭着，扭成一种近似狞笑的东西；他坐在那里磨着牙，瞪着那个黑袍的人。他静了一小会儿。随后他找回嗓子，咒骂滚滚而出，可怕，如雷：他咒那杀人的恶棍，叫他下去，在地狱里烧到永远。眼泪雨一样淌下他的脸，末了噎住了他。
+
+===Original===
+
+“I beg your pardon, sir, I’m sure,” he said, “especially you being a minister of some kind, I suppose; but I can’t help it, he was such a dear little man.”
+
+The man in black murmured something to himself: “*Pretiosa in conspectu Domini mors innocentium ejus*”﻿—Dear in the sight of the Lord is the death of His innocents. Then he put a hand very gently on the soldier’s shoulder.
+
+“Never mind,” said he; “I’ve seen some service in my time, myself. But what about that wound?”
+
+“Oh, that; that’s nothing. But I’ll tell you how I got it. It was just like this. The Germans had us fair, as I tell you, and they shut us up in a barn in the village; just flung us on the ground and left us to starve seemingly. They barred up the big door of the barn, and put a sentry there, and thought we were all right.
+
+“There were sort of slits like very narrow windows in one of the walls, and on the second day it was, I was looking out of these slits down the street, and I could see those German devils were up to mischief. They were planting their machine-guns everywhere handy where an ordinary man coming up the street would never see them, but I see them, and I see the infantry lining up behind the garden walls. Then I had a sort of a notion of what was coming; and presently, sure enough, I could hear some of our chaps singing ‘Hullo, hullo, hullo!’ in the distance; and I says to myself, ‘Not this time.’
+
+“So I looked about me, and I found a hole under the wall; a kind of a drain I should think it was, and I found I could just squeeze through. And I got out and crept, round, and away I goes running down the street, yelling for all I was worth, just as our chaps were getting round the corner at the bottom. ‘Bang, bang!’ went the guns, behind me and in front of me, and on each side of me, and then﻿—bash! something hit me on the head and over I went; and I don’t remember anything more till I woke up here just now.”
+
+The soldier lay back in his chair and closed his eyes for a moment. When he opened them he saw that there were other people in the room besides the minister in the black robes. One was a man in a big black cloak. He had a grim old face and a great beaky nose. He shook the soldier by the hand.
+
+“By God! sir,” he said, “you’re a credit to the British Army; you’re a damned fine soldier and a good man, and, by God! I’m proud to shake hands with you.”
+
+===Chinese===
+
+“请您包涵，先生，真的，”他说，“尤其您想必是位牧师什么的；可我忍不住，他真是个亲爱的小家伙。”
+
+黑衣人低声自语了一句：“Pretiosa in conspectu Domini mors innocentium ejus”——在主的眼中，祂无辜者的死是宝贵的。随后他把手极轻地搭在士兵肩上。
+
+“不要紧，”他说；“我自己当年也见过些阵仗。那伤是怎么回事？”
+
+“哦，那个；不算什么。不过我告诉您怎么来的。是这样：正像我说的，德国人把咱们拿捏死了，把我们关进村里一座谷仓；把我们往地上一扔，看样子是想饿死咱们。他们用木杠顶死谷仓大门，派了岗，以为万无一失。
+
+“一面墙上有着几道像极窄的窗的缝；第二天，我正从缝里往街上望，看得见那些德国魔鬼在使坏。他们把机枪架在满街顺手的地方，寻常人打街上过来一枪也看不出，可我看出来了；我还看见步兵在花园墙后排开。跟着我有点儿明白要出什么事了；果然，不多时，我听得见咱们几个在远处唱着‘哈罗，哈罗，哈罗！’；我对自己说：‘这回可不行。’
+
+“于是我四下里找，发现墙根有个洞；我看是条排水沟一类的，我发觉能勉强挤过去。我钻出去，爬着绕了绕，撒腿顺着街跑，扯开嗓子喊，正赶上咱们的人从街底转角拐过来。‘砰，砰！’枪响了，身后、身前、两边全是；随后——啪！什么东西砸在我头上，我就栽倒了；再往后我什么都不记得，直到方才在这儿醒过来。”
+
+士兵仰回椅子里，闭了一会儿眼。再睁眼时，他看见屋里除了黑袍牧师还有别人。一个是披黑斗篷的男人，一张严酷的老脸，一只大鹰钩鼻。他握住士兵的手。
+
+“老天在上！先生，”他说，“你是英国军队的光荣；你是个顶呱呱的士兵、好人，老天在上！同你握手，我骄傲得很。”
+
+===Original===
+
+And then someone came out of the shadow, someone in queer clothes such as the soldier had seen worn by the heralds when he had been on duty at the opening of Parliament by the King.
+
+“Now, by *Corpus Domini*,” this man said, “of all knights ye be noblest and gentlest, and ye be of fairest report, and now ye be a brother of the noblest brotherhood that ever was since this world’s beginning, since ye have yielded dear life for your friends’ sake.”
+
+The soldier did not understand what the man was saying to him. There were others, too, in strange dresses, who came and spoke to him. Some spoke in what sounded like French. He could not make it out; but he knew that they all spoke kindly and praised him.
+
+“What does it all mean?” he said to the minister. “What are they talking about? They don’t think I’d let down my pals?”
+
+“Drink this,” said the minister, and he handed the soldier a great silver cup, brimming with wine.
+
+The soldier took a deep draught, and in that moment all his sorrows passed from him.
+
+“What is it?” he asked?
+
+“*Vin nouveau du Royaume*,” said the minister. “New Wine of the Kingdom, you call it.” And then he bent down and murmured in the soldier’s ear.
+
+“What,” said the wounded man, “the place they used to tell us about in Sunday school? With such drink and such joy﻿—”
+
+His voice was hushed. For as he looked at the minister the fashion of his vesture was changed. The black robe seemed to melt away from him. He was all in armour, if armour be made of starlight, of the rose of dawn, and of sunset fires; and he lifted up a great sword of flame.
+
+Full in the midst, his Cross of Red
+
+Triumphant Michael brandishèd,
+
+And trampled the Apostate’s pride.
+
+===Chinese===
+
+随后又有一个人从阴影里走出来，穿着古怪的衣裳——士兵在国王主持国会开幕时当值，见过典礼官穿的那种。
+
+“现在，凭主的圣体（Corpus Domini），”这人说，“在一切骑士中，你最高贵、最温文，名声最清白；如今你成了开天辟地以来最高贵的兄弟会的一员，因为你为朋友的缘故舍了性命。”
+
+士兵听不懂这人对他说的话。还有别的人，穿着陌生的衣裳，也来同他说话。有的说的听着像法语。他听不懂；可他知道，他们说的都是善意，都是夸他。
+
+“这都是什么意思？”他对牧师说。“他们说的是什么？他们不会以为我会撂下我的伙伴们吧？”
+
+“喝了它，”牧师说，递给士兵一大杯银杯，满得盛着酒。
+
+士兵深深饮了一口；那一刻，他一切的忧伤都离他而去。
+
+“这是什么？”他问。
+
+“Vin nouveau du Royaume，”牧师说。“你们叫它：王国的新酒。”随后他俯下身，在士兵耳边低语。
+
+“什么，”伤兵说，“主日学校里他们讲给我们听的那个地方？有这样的酒、这样的欢喜——”
+
+他的声音低了下去。因为他望着牧师时，牧师衣裳的样式变了。黑袍仿佛从他身上融化消散。他通身是甲，倘若甲能用星光、黎明的玫瑰和落日的火焰制成；他举起一柄巨大的火之剑。
+
+在正当中，他红十字，
+
+得胜的米迦勒高高挥舞，
+
+把叛徒的骄傲踩在脚下。
+
+## The Monstrance / 圣体光
+===Original===
+
+Then it fell out in the sacring of the Mass that right as the priest heaved up the Host there came a beam redder than any rose and smote upon it, and then it was changed bodily into the shape and fashion of a Child having his arms stretched forth, as he had been nailed upon the Tree.
+
+> Old Romance
+
+So far things were going very well indeed. The night was thick and black and cloudy, and the German force had come three-quarters of their way or more without an alarm. There was no challenge from the English lines; and indeed the English were being kept busy by a high shellfire on their front. This had been the German plan; and it was coming off admirably. Nobody thought that there was any danger on the left; and so the Prussians, writhing on their stomachs over the ploughed field, were drawing nearer and nearer to the wood. Once there they could establish themselves comfortably and securely during what remained of the night; and at dawn the English left would be hopelessly enfiladed﻿—and there would be another of those movements which people who really understand military matters call “readjustments of our line.”
+
+The noise made by the men creeping and crawling over the fields was drowned by the cannonade, from the English side as well as the German. On the English centre and right things were indeed very brisk; the big guns were thundering and shrieking and roaring, the machine-guns were keeping up the very devil’s racket; the flares and illuminating shells were as good as the Crystal Palace in the old days, as the soldiers said to one another. All this had been thought of and thought out on the other side. The German force was beautifully organised. The men who crept nearer and nearer to the wood carried quite a number of machine guns in bits on their backs; others of them had small bags full of sand; yet others big bags that were empty. When the wood was reached the sand from the small bags was to be emptied into the big bags; the machine-gun parts were to be put together, the guns mounted behind the sandbag redoubt, and then, as Major Von und Zu pleasantly observed, “the English pigs shall to gehenna-fire quickly come.”
+
+===Chinese===
+
+于是，在弥撒的祝圣时刻，正当神父举起圣体，一道红过任何玫瑰的光射来，落在它上；它随即整个变化，成了一个孩童的形貌，双臂张开，像被钉在十字架上一般。
+
+> 古老罗曼司
+
+到这时，事情进行得实在顺当。夜又浓又黑又多云；德国部队没触发一次警报，已走完了四分之三的路还多。英军防线没有喝问；英军确实正被正面一阵高射率的炮火缠得手忙脚乱。这正是德方的计划；执行得漂亮极了。没人以为左翼有什么危险；于是普鲁士人贴着犁过的田地匍匐扭动，离那片树林越来越近。一到那里，他们便可在残夜里安安稳稳扎住脚；拂晓时分，英军左翼便要被纵射得没有指望——于是又要来一回那种被真正懂军事的人称作“我军战线之调整”的动作。
+
+人在田里爬行的声音，被双方的炮声淹没了。英军中路和右翼的确打得火热；大炮轰鸣尖啸，机枪吵得赛过群魔；照明弹和照明炮弹亮得同旧日的水晶宫一样，士兵们彼此这么说。这一切，对面都想到、算到了。德军组织得漂漂亮亮。朝树林越爬越近的人背上背着拆散的机枪部件，数量可观；有的背着满袋的沙；有的背着空的大袋。一到树林，小袋的沙倒进大袋；机枪零件装配起来，架在沙袋碉楼后面；随后，正如冯·翁德·楚少校愉快地说：“英国猪就要快快下地狱火了。”
+
+===Original===
+
+The major was so well pleased with the way things had gone that he permitted himself a very low and guttural chuckle; in another ten minutes success would be assured. He half turned his head round to whisper a caution about some detail of the sandbag business to the big sergeant-major, Karl Heinz, who was crawling just behind him. At that instant Karl Heinz leapt into the air with a scream that rent through the night and through all the roaring of the artillery. He cried in a terrible voice, “The Glory of the Lord!” and plunged and pitched forward, stone dead. They said that his face as he stood up there and cried aloud was as if it had been seen through a sheet of flame.
+
+“They” were one or two out of the few who got back to the German lines. Most of the Prussians stayed in the ploughed field. Karl Heinz’s scream had frozen the blood of the English soldiers, but it had also ruined the major’s plans. He and his men, caught all unready, clumsy with the burdens that they carried, were shot to pieces; hardly a score of them returned. The rest of the force were attended to by an English burying party. According to custom the dead men were searched before they were buried, and some singular relies of the campaign were found upon them, but nothing so singular as Karl Heinz’s diary.
+
+He had been keeping it for some time. It began with entries about bread and sausage and the ordinary incidents of the trenches; here and there Karl wrote about an old grandfather, and a big china pipe, and pinewoods and roast goose. Then the diarist seemed to get fidgety about his health. Thus:
+
+April 17.﻿—Annoyed for some days by murmuring sounds in my head. I trust I shall not become deaf, like my departed uncle Christopher.
+
+April 20.﻿—The noise in my head grows worse; it is a humming sound. It distracts me; twice I have failed to hear the captain and have been reprimanded.
+
+April 22.﻿—So bad is my head that I go to see the doctor. He speaks of tinnitus, and gives me an inhaling apparatus that shall reach, he says, the middle ear.
+
+April 25.﻿—The apparatus is of no use. The sound is now become like the booming of a great church bell. It reminds me of the bell at St. Lambart on that terrible day of last August.
+
+April 26.﻿—I could swear that it is the bell of St. Lambart that I hear all the time. They rang it as the procession came out of the church.
+
+===Chinese===
+
+少校对局势的进展满意极了，容自己发出一声低低的、喉音的轻笑；再过十分钟，成功便万无一失。他半转过头发，想对紧跟在身后爬行的军士长卡尔·海因茨叮嘱几句沙袋的细节。就在这一瞬，卡尔·海因茨一声尖叫跳起半空，撕裂了黑夜，也穿透了全部炮吼。他用可怕的声音喊：“主的荣耀！”随即一个跟头栽倒，死透了。据说他立在那里高喊时的那张脸，像隔着一层火焰看见的。
+
+“据说”——是退回德军防线的寥寥几人里的一两个。多数普鲁士人留在了犁过的田里。卡尔·海因茨的尖叫冻结了英国兵的血，也毁了少校的计划。他和他的人，措手不及，又被背上的辎重拖累，被打得七零八落；退回去的不到二十个。其余的由英军掩埋队照管。照惯例，掩埋前搜了死人，从他们身上找到些这场战役顶古怪的遗物；可再没有比卡尔·海因茨的日记更古怪的。
+
+他记了些时候了。开头是面包、香肠和战壕日常的流水；这里那里，卡尔写到一个老祖父，一只大瓷烟斗，松林和烤鹅。随后日记的主人像是对自己的身子不安起来。比如：
+
+四月十七日。——连日为头中的嗡响所扰。但愿不要像我亡故的叔父克里斯托弗一样变聋。
+
+四月二十日。——头里的响声更坏；是一种嗡嗡声。闹得我心神不宁；两回没听见上尉的话，挨了申斥。
+
+四月二十二日。——头实在坏，去看军医。他说的是耳鸣，给我一副吸入器，说能到中耳。
+
+四月二十五日。——吸入器无用。如今那声音已像一座大教堂钟的轰鸣。它叫我想起去年八月那个可怕的日子，圣兰巴的钟。
+
+四月二十六日。——我可以赌咒：我时刻听见的正是圣兰巴的钟。队伍出教堂的时候，他们敲响了它。
+
+===Original===
+
+The man’s writing, at first firm enough, begins to straggle unevenly over the page at this point. The entries show that he became convinced that he heard the bell of St. Lambart’s Church ringing, though (as he knew better than most men) there had been no bell and no church at St. Lambart’s since the summer of 1914. There was no village either﻿—the whole place was a rubbish-heap.
+
+Then the unfortunate Karl Heinz was beset with other troubles.
+
+May 2.﻿—I fear I am becoming ill. Today Joseph Kleist, who is next to me in the trench, asked me why I jerked my head to the right so constantly. I told him to hold his tongue; but this shows that I am noticed. I keep fancying that there is something white just beyond the range of my sight on the right hand.
+
+May 3.﻿—This whiteness is now quite clear, and in front of me. All this day it has slowly passed before me. I asked Joseph Kleist if he saw a piece of newspaper just beyond the trench. He stared at me solemnly﻿—he is a stupid fool﻿—and said, “There is no paper.”
+
+May 4.﻿—It looks like a white robe. There was a strong smell of incense today in the trench. No one seemed to notice it. There is decidedly a white robe, and I think I can see feet, passing very slowly before me at this moment while I write.
+
+There is no space here for continuous extracts from Karl Heinz’s diary. But to condense with severity, it would seem that he slowly gathered about himself a complete set of sensory hallucinations. First the auditory hallucination of the sound of a bell, which the doctor called tinnitus. Then a patch of white growing into a white robe, then the smell of incense. At last he lived in two worlds. He saw his trench, and the level before it, and the English lines; he talked with his comrades and obeyed orders, though with a certain difficulty; but he also heard the deep boom of St. Lambart’s bell, and saw continually advancing towards him a white procession of little children, led by a boy who was swinging a censer. There is one extraordinary entry: “But in August those children carried no lilies; now they have lilies in their hands. Why should they have lilies?”
+
+===Chinese===
+
+此处的字迹，起初还端正，开始在纸上歪歪斜斜。条目表明：他渐渐确信自己听见圣兰巴教堂的钟在响——尽管（这他比谁都清楚）圣兰巴自一九一四年夏起，就既没有钟，也没有教堂。村子也没有——整个地方是一堆瓦砾。
+
+随后，不幸的卡尔·海因茨又添了别的烦恼。
+
+五月二日。——我怕是病了。今天战壕里挨着我的约瑟夫·克莱斯特问我，为什么老把头往右边猛甩。我叫他闭嘴；可这表明人家注意我了。我总幻觉右边、我视野之外有一片白。
+
+五月三日。——这片白如今很清楚了，而且在我面前。一整天，它慢慢从我面前经过。我问约瑟夫·克莱斯特，壕外是不是有一片报纸。他严肃地瞪着我——他是个蠢货——说：“没有报纸。”
+
+五月四日。——它像一件白袍。今天战壕里有浓烈的熏香气。谁像都没在意。确凿是一件白袍；我想我还看得见脚——此刻我写字的当儿，正极慢地从我面前经过。
+
+这里没有篇幅连篇摘引卡尔·海因茨的日记。但狠狠压缩一下：他仿佛慢慢给自己聚齐了一整套感官幻觉。先是听觉的钟声幻觉，医生管那叫耳鸣。随后一片白，长成一件白袍；随后是熏香的气味。末了，他活在两个世界里。他看得见他的战壕、壕前的平地、英军的防线；他同战友交谈，服从命令，虽然相当吃力；可他也听得见圣兰巴钟深沉的轰鸣，也不断望见一列白衣的小孩向他走来，领头的男孩摇着一只香炉。有一条异乎寻常的记载：“可八月里那些孩子手里没有百合；如今他们手里有百合了。为什么要有百合呢？”
+
+===Original===
+
+It is interesting to note the transition over the border line. After May 2 there is no reference in the diary to bodily illness, with two notable exceptions. Up to and including that date the sergeant knows that he is suffering from illusions; after that he accepts his hallucinations as actualities. The man who cannot see what he sees and hear what he hears is a fool. So he writes: “I ask who is singing ‘Ave Maria Stella.’ That blockhead Friedrich Schumacher raises his crest and answers insolently that no one sings, since singing is strictly forbidden for the present.”
+
+A few days before the disastrous night expedition the last figure in the procession appeared to those sick eyes.
+
+The old priest now comes in his golden robe, the two boys holding each side of it. He is looking just as he did when he died, save that when he walked in St. Lambart there was no shining round his head. But this is illusion and contrary to reason, since no one has a shining about his head. I must take some medicine.
+
+Note here that Karl Heinz absolutely accepts the appearance of the martyred priest of St. Lambart as actual, while he thinks that the halo must be an illusion; and so he reverts again to his physical condition.
+
+The priest held up both his hands, the diary states, “as if there were something between them. But there is a sort of cloud or dimness over this object, whatever it may be. My poor Aunt Kathie suffered much from her eyes in her old age.”
+
+---
+
+One can guess what the priest of St. Lambart carried in his hands when he and the little children went out into the hot sunlight to implore mercy, while the great resounding bell of St. Lambart boomed over the plain. Karl Heinz knew what happened then; they said that it was he who killed the old priest and helped to crucify the little child against the church door. The baby was only three years old. He died calling piteously for “mummy” and “daddy.”
+
+---
+
+And those who will may guess what Karl Heinz saw when the mist cleared from before the monstrance in the priest’s hands. Then he shrieked and died.
+
+===Chinese===
+
+越过边界线的那个转变，颇值得注意。五月二日之后，日记里再没有提身上的病，只有两处显眼的例外。到那一天为止，军士长知道自己受着错觉之苦；那以后，他把幻觉当作实事接受。看不见他所看见、听不见他所听见的人，是傻子。于是他写道：“我问是谁在唱《万福，海星圣母》。那块木头弗里德里希·舒马赫竖起冠毛，无礼地回答说没有人唱，因为眼下严禁唱歌。”
+
+惨败的夜袭之前几天，行列里的最后一个人物向那双病眼显现了。
+
+老神父如今穿着他的金袍来了，两个男孩各执袍边。他的模样同他死时一模一样，只是当年他在圣兰巴行走时，头上没有光环。可这是错觉，悖乎理性，因为没有人头上有光环。我必须吃点药。
+
+请注意：卡尔·海因茨绝对接受圣兰巴殉道神父的显现为实，却认定光环必是错觉；于是他又回到自己的身体状况上去了。
+
+日记写道：神父举起双手，“像捧着什么的样子。可那东西上罩着一层云或昏翳，不管它是什么。我可怜的凯蒂姨妈晚年眼睛受过许多苦。”
+
+---
+
+人们猜得出：当圣兰巴的神父同小孩们走进炽热的日光去乞求慈悲、圣兰巴的大钟在平原上轰鸣的当儿，他双手捧的是什么。卡尔·海因茨知道那时发生了什么；据说，杀老神父的正是他；把那幼儿钉上教堂大门，他也有份。那孩子才三岁。他死的时候可怜地喊着“妈妈”和“爸爸”。
+
+---
+
+愿意的人尽可以猜：圣体光前方的雾散去时，卡尔·海因茨看见了什么。随后他尖叫一声，死了。
+
 ## The Dazzling Light / 炫目的光
 ===Original===
 
@@ -2398,1667 +5656,6 @@ He was home on short leave last week, and said:
 “十天前我奉命去——。清早到了那儿，得等一阵才见得着将军。我四下张望：我们左手边是一座被炮火轰成瓦砾堆的农舍，立着一根圆烟囱，样子正像彭布罗克那些‘佛兰德式’烟囱。随后披甲的人开过去了，同我见过的一模一样——是法军的团。那些战锤似的东西是掷弹器，人们腰间围的金属球就是炸弹。他们告诉我，弩是用来射炸弹的。
 
 “我看见的那次行军是一次大调动的一部分；不久你们就会听到更多的消息。”
-
-## The Great God Pan / 伟大的潘神
-===Original===
-
-
-
-===Chinese===
-
-伟大的潘神
-
-## I / I
-
-## I /
-
-## I /
-
-## I / 
-===Original===
-
-The Experiment
-
-“I am glad you came, Clarke; very glad indeed. I was not sure you could spare the time.”
-
-“I was able to make arrangements for a few days; things are not very lively just now. But have you no misgivings, Raymond? Is it absolutely safe?”
-
-The two men were slowly pacing the terrace in front of Dr. Raymond’s house. The sun still hung above the western mountain-line, but it shone with a dull red glow that cast no shadows, and all the air was quiet; a sweet breath came from the great wood on the hillside above, and with it, at intervals, the soft murmuring call of the wild doves. Below, in the long lovely valley, the river wound in and out between the lonely hills, and, as the sun hovered and vanished into the west, a faint mist, pure white, began to rise from the banks. Dr. Raymond turned sharply to his friend.
-
-“Safe? Of course it is. In itself the operation is a perfectly simple one; any surgeon could do it.”
-
-“And there is no danger at any other stage?”
-
-“None; absolutely no physical danger whatever, I give you my word. You are always timid, Clarke, always; but you know my history. I have devoted myself to transcendental medicine for the last twenty years. I have heard myself called quack and charlatan and impostor, but all the while I knew I was on the right path. Five years ago I reached the goal, and since then every day has been a preparation for what we shall do tonight.”
-
-“I should like to believe it is all true.” Clarke knit his brows, and looked doubtfully at Dr. Raymond. “Are you perfectly sure, Raymond, that your theory is not a phantasmagoria﻿—a splendid vision, certainly, but a mere vision after all?”
-
-Dr. Raymond stopped in his walk and turned sharply. He was a middle-aged man, gaunt and thin, of a pale yellow complexion, but as he answered Clarke and faced him, there was a flush on his cheek.
-
-===Chinese===
-
-实验
-
-“你来了我很高兴，克拉克；实在是高兴。我还拿不准你能不能抽出这个工夫。”
-
-“我设法安排开了几天；眼下手头不忙。可你没有顾虑吗，雷蒙德？这绝对安全吗？”
-
-两人正在雷蒙德医生宅前的露台上缓缓踱步。太阳还悬在西边山脊上方，却已只剩一团暗红的光，不生影子；四下一片宁静。山坡上那大片树林送来一股甜美的气息，间或夹着野鸽柔和的咕鸣。脚下，那条绵长可爱的山谷里，河在孤丘之间绕来绕去；太阳徘徊着、沉进西天时，一缕纯白的薄雾开始从两岸升起。雷蒙德医生猛地转向他的朋友。
-
-“安全？当然安全。手术本身极简单；随便哪个外科医生都做得来。”
-
-“其余各环节都没有危险？”
-
-“没有；绝对没有任何身体上的危险，我向你担保。你就是胆子小，克拉克，一向如此；可你是知道我的经历的。二十年来我献身于超验医学。我听人叫我江湖郎中、叫我骗子、叫我冒牌货，可我始终知道自己走的路是对的。五年前我到达了目的地；从那以后，每一天都是为今晚我们要做的事做的准备。”
-
-“我但愿这一切都是真的。”克拉克皱起眉头，疑惑地望着雷蒙德医生。“你真能完全肯定，雷蒙德，你的理论不是一场幻灯戏——固然是壮丽的幻象，可终究只是幻象？”
-
-雷蒙德医生收住脚步，猛地转身。他是个中年人，干瘦，面皮蜡黄；可当他回答克拉克、面对着他时，颊上泛起了一片红晕。
-
-===Original===
-
-“Look about you, Clarke. You see the mountain, and hill following after hill, as wave on wave, you see the woods and orchards, the fields of ripe corn, and the meadows reaching to the reed-beds by the river. You see me standing here beside you, and hear my voice; but I tell you that all these things﻿—yes, from that star that has just shone out in the sky to the solid ground beneath our feet﻿—I say that all these are but dreams and shadows: the shadows that hide the real world from our eyes. There *is* a real world, but it is beyond this glamour and this vision, beyond these ‘chases in Arras, dreams in a career,’ beyond them all as beyond a veil. I do not know whether any human being has ever lifted that veil; but I do know, Clarke, that you and I shall see it lifted this very night from before another’s eyes. You may think all this strange nonsense; it may be strange, but it is true, and the ancients knew what lifting the veil means. They called it seeing the god Pan.”
-
-Clarke shivered; the white mist gathering over the river was chilly.
-
-“It is wonderful indeed,” he said. “We are standing on the brink of a strange world, Raymond, if what you say is true. I suppose the knife is absolutely necessary?”
-
-===Chinese===
-
-“瞧瞧你的四围，克拉克。你看见山，看见山后面跟着山，像浪头接着浪头；你看见树林和果园，成熟的谷田，一直伸到河边芦苇丛的草场。你看见我站在你身边，听见我的声音；可我告诉你，这一切——是的，从天上刚闪出的那颗星，到我们脚下的坚实地面——我说，这一切都不过是梦和影：是把真实世界从我们眼前遮开的影。真实的世界是有的，可它在这一切光彩和幻象之外，在这一切‘阿拉斯的追逐、生涯的迷梦’之外，在它们全体之外，像隔着一层帷幕。我不知道可曾有人掠起过那层帷幕；可我知道，克拉克，今夜你我要亲眼看着它从另一个人的眼前掠起。你可以把这一切当作奇怪的胡话；它也许奇怪，可它是真的；古人知道掠帷幕意味着什么。他们管它叫：瞥见潘神。”
-
-克拉克打了个寒噤；河上聚拢的白雾带着凉意。
-
-“确实神妙，”他说，“倘若你说的不假，雷蒙德，我们是站在一个奇异世界的边上了。我想，那把刀是绝对少不得的？”
-
-===Original===
-
-“Yes; a slight lesion in the grey matter, that is all; a trifling rearrangement of certain cells, a microscopical alteration that would escape the attention of ninety-nine brain specialists out of a hundred. I don’t want to bother you with ‘shop,’ Clarke; I might give you a mass of technical detail which would sound very imposing, and would leave you as enlightened as you are now. But I suppose you have read, casually, in out-of-the-way corners of your paper, that immense strides have been made recently in the physiology of the brain. I saw a paragraph the other day about Digby’s theory, and Browne Faber’s discoveries. Theories and discoveries! Where they are standing now, I stood fifteen years ago, and I need not tell you that I have not been standing still for the last fifteen years. It will be enough if I say that five years ago I made the discovery to which I alluded when I said that then I reached the goal. After years of labour, after years of toiling and groping in the dark, after days and nights of disappointment and sometimes of despair, in which I used now and then to tremble and grow cold with the thought that perhaps there were others seeking for what I sought, at last, after so long, a pang of sudden joy thrilled my soul, and I knew the long journey was at an end. By what seemed then and still seems a chance, the suggestion of a moment’s idle thought followed up upon familiar lines and paths that I had tracked a hundred times already, the great truth burst upon me, and I saw, mapped out in lines of light, a whole world, a sphere unknown; continents and islands, and great oceans in which no ship has sailed (to my belief) since a Man first lifted up his eyes and beheld the sun, and the stars of heaven, and the quiet earth beneath. You will think all this high-flown language, Clarke, but it is hard to be literal. And yet; I do not know whether what I am hinting at cannot be set forth in plain and homely terms. For instance, this world of ours is pretty well girded now with the telegraph wires and cables; thought, with something less than the speed of thought, flashes from sunrise to sunset, from north to south, across the floods and the desert places.
-
-===Chinese===
-
-“是；灰质上一个小小的损伤，仅此而已；某些细胞的一点微不足道的重排，一处显微镜下的改动，一百个脑科专家里有九十九个都不会留意。我不想拿行话烦你，克拉克；我可以给你一大堆技术细节，听着冠冕堂皇，可你听完还是同现在一样明白。不过我想，你在报纸的偏僻角落里也零零星星读到过：近来脑生理学有了巨大的进展。前几天我还看见一段关于迪格比的理论和布朗·法伯的发现的文字。理论和发现！他们如今站的地方，我十五年前就站过了；我用不着告诉你，这十五年我可没有站着不动。我只消这样说：五年前，我做出了那个发现——就是我方才说‘到达目的地’时暗指的那个。经过多年的劳作，经过多年在黑暗中的摸索爬行，经过无数日夜的失望、有时是绝望——绝望得我时不时不寒而栗，想着也许还有别人也在寻我之所寻——终于，在这么久之后，一阵突然的欢喜刺痛了我的灵魂，我知道，漫长的旅程到头了。凭一个当时看来、如今看来都像是凑巧的机缘，凭一个一瞬间的闲念在一条熟路、一条我已踏过百遍的小径上的追索，那个伟大的真理在我面前炸开，我看见，用光的线条勾画出来，一整个世界，一个未知的球体；大陆和岛屿，还有汪洋大泽——自从人第一次抬起眼、望见太阳和天上的星辰和脚下安静的大地以来，还没有一条船在那里航行过（我相信是这样）。你会觉得这些全是高调，克拉克；可这里头很难字句照实。不过，我也不知我暗示的东西是不是就讲不成家常话。打个比方：我们这个世界，如今电报线缆差不多已经围了一圈；思想，以不逊于思想的速度，从日出处闪到日落处，从北到南，跨过洪水泥沼。
-
-===Original===
-
-Suppose that an electrician of today were suddenly to perceive that he and his friends have merely been playing with pebbles and mistaking them for the foundations of the world; suppose that such a man saw uttermost space lie open before the current, and words of men flash forth to the sun and beyond the sun into the systems beyond, and the voices of articulate-speaking men echo in the waste void that bounds our thought. As analogies go, that is a pretty good analogy of what I have done; you can understand now a little of what I felt as I stood here one evening; it was a summer evening, and the valley looked much as it does now; I stood here, and saw before me the unutterable, the unthinkable gulf that yawns profound between two worlds, the world of matter and the world of spirit; I saw the great empty deep stretch dim before me, and in that instant a bridge of light leapt from the earth to the unknown shore, and the abyss was spanned. You may look in Browne Faber’s book, if you like, and you will find that to the present day men of science are unable to account for the presence, or to specify the functions of a certain group of nerve-cells in the brain. That group is, as it were, land to let, a mere waste place for fanciful theories. I am not in the position of Browne Faber and the specialists, I am perfectly instructed as to the possible functions of those nerve-centers in the scheme of things. With a touch I can bring them into play, with a touch, I say, I can set free the current, with a touch I can complete the communication between this world of sense and﻿—we shall be able to finish the sentence later on. Yes, the knife is necessary; but think what that knife will effect. It will level utterly the solid wall of sense, and probably, for the first time since man was made, a spirit will gaze on a spirit-world. Clarke, Mary will see the god Pan!”
-
-“But you remember what you wrote to me? I thought it would be requisite that she﻿—”
-
-He whispered the rest into the doctor’s ear.
-
-“Not at all, not at all. That is nonsense, I assure you. Indeed, it is better as it is; I am quite certain of that.”
-
-“Consider the matter well, Raymond. It’s a great responsibility. Something might go wrong; you would be a miserable man for the rest of your days.”
-
-===Chinese===
-
-“假定今天的一位电机师忽然发觉，他和他那一行不过是捻了几颗石子、错当作了世界的根基；假定这样一个人看见最远的空间在电流面前敞开，人的言语闪向太阳、闪过太阳、进到太阳外的星系，条理分明的人声在我们思想边界的空茫虚境里回荡——就比方而论，这对我干成的事是个不坏的比方；现在你能稍微明白我那晚站在这里的感觉了：一个夏天的傍晚，山谷的模样同眼下差不多；我站在这儿，看见面前横着那道说不出、想不通的深渊，在两个世界之间森然张开——物质的世界和灵的世界；我看见那巨大的空洞在我面前朦朦胧胧地铺展；就在那一瞬，一座光桥从地面跃向未知的彼岸，深渊上架起了桥。你高兴的话可以去翻布朗·法伯的书，你会发现直到今天，科学界还说不出脑子里某一群神经细胞何以存在，也指不出它们有什么功能。那一群细胞，可以说是待租的地皮，一片专供异想天开的空地。我可不在布朗·法伯和专家们的地位上；对那些神经中枢在万物格局中可能的职能，我是受过完整指教的。我一触便能发动它们；一触，我说，便能放开电流；一触便能接通这个感官世界同——咱们下半句留到以后说。是的，刀是少不得的；可想想那把刀将成全什么。它将把感官那道实心的高墙整个夷平；而多半，自有人以来头一遭，一个灵将凝望一个灵的世界。克拉克，玛丽要看见潘神了！”
-
-“可你还记得你写给我的话吗？我想那需要她——”
-
-余下的话他贴着医生的耳朵说了。
-
-“完全不必，完全不必。那是胡说，我向你保证。其实，照现在这样反倒更好；这一点我十分确定。”
-
-“这事你掠量周全了，雷蒙德。责任重大啊。万一出了岔子；你后半辈子都是个苦人了。”
-
-===Original===
-
-“No, I think not, even if the worst happened. As you know, I rescued Mary from the gutter, and from almost certain starvation, when she was a child; I think her life is mine, to use as I see fit. Come, it is getting late; we had better go in.”
-
-Dr. Raymond led the way into the house, through the hall, and down a long dark passage. He took a key from his pocket and opened a heavy door, and motioned Clarke into his laboratory. It had once been a billiard-room, and was lighted by a glass dome in the centre of the ceiling, whence there still shone a sad grey light on the figure of the doctor as he lit a lamp with a heavy shade and placed it on a table in the middle of the room.
-
-Clarke looked about him. Scarcely a foot of wall remained bare; there were shelves all around laden with bottles and phials of all shapes and colours, and at one end stood a little Chippendale bookcase. Raymond pointed to this.
-
-“You see that parchment Oswald Crollius? He was one of the first to show me the way, though I don’t think he ever found it himself. That is a strange saying of his: ‘In every grain of wheat there lies hidden the soul of a star.’ ”
-
-There was not much of furniture in the laboratory. The table in the centre, a stone slab with a drain in one corner, the two armchairs on which Raymond and Clarke were sitting; that was all, except an odd-looking chair at the furthest end of the room. Clarke looked at it, and raised his eyebrows.
-
-“Yes, that is the chair,” said Raymond. “We may as well place it in position.” He got up and wheeled the chair to the light, and began raising and lowering it, letting down the seat, setting the back at various angles, and adjusting the footrest. It looked comfortable enough, and Clarke passed his hand over the soft green velvet, as the doctor manipulated the levers.
-
-“Now, Clarke, make yourself quite comfortable. I have a couple of hours’ work before me; I was obliged to leave certain matters to the last.”
-
-===Chinese===
-
-“不，我看不至于，哪怕落到最坏。你知道，玛丽小时候是我从阴沟里、从几乎必定的饥饿里救出来的；我想，她这条命是我的，尽我看着办。来，不早了；咱们进去吧。”
-
-雷蒙德医生领路进屋，穿过门厅，走下一条黑黑的长过道。他从口袋里掏出钥匙，开了一扇厚重的门，示意克拉克进他的实验室。这屋子原是弹子房，天花板正中一扇玻璃穹顶采光，从那里落到医生身上的，仍是一路惨灰的光；他点亮一盏罩着厚灯罩的灯，摆在屋子中央的桌上。
-
-克拉克四下打量。墙壁几乎没剩一尺空白；四围全是架子，摆满各式各样、各色各样的瓶瓶罐罐；一头立着一只小小的奇彭代尔书柜。雷蒙德指了指它。
-
-“你见着那幅奥斯瓦尔德·克罗利乌斯的手稿了吗？他是最早给我指路的人之一，虽然我想他自己从没找到过路。他那句话说得怪：‘每一粒麦子里，都藏着一颗星的魂。’”
-
-实验室里家具不多。中央那张桌子，一角带下水口的一方石板，雷蒙德和克拉克坐的两把扶手椅；此外便只有屋子最远端一把样子古怪的椅子。克拉克望了望，扬起了眉毛。
-
-“对，就是那把椅子，”雷蒙德说，“咱们不如先把它摆好位置。”他起身把椅子推到灯下，升升降降，放下座面，把椅背调出各种角度，又对好踏脚。看去相当舒适；医生拨弄着摇杆，克拉克的手掠过柔软的绿丝绒。
-
-“好了，克拉克，你只管舒舒服服坐着。我还有两小时的活儿；有几件事我不得不留到最后。”
-
-===Original===
-
-Raymond went to the stone slab, and Clarke watched him drearily as he bent over a row of phials and lit the flame under the crucible. The doctor had a small hand-lamp, shaded as the larger one, on a ledge above his apparatus, and Clarke, who sat in the shadows, looked down the great dreary room, wondering at the bizarre effects of brilliant light and undefined darkness contrasting with one another. Soon he became conscious of an odd odour, at first the merest suggestion of odour, in the room; and as it grew more decided he felt surprised that he was not reminded of the chemist’s shop or the surgery. Clarke found himself idly endeavouring to analyse the sensation, and, half conscious, he began to think of a day, fifteen years ago, that he had spent in roaming through the woods and meadows near his old home. It was a burning day at the beginning of August, the heat had dimmed the outlines of all things and all distances with a faint mist, and people who observed the thermometer spoke of an abnormal register, of a temperature that was almost tropical. Strangely that wonderful hot day of the ’fifties rose up in Clarke’s imagination; the sense of dazzling all-pervading sunlight seemed to blot out the shadows and the lights of the laboratory, and he felt again the heated air beating in gusts about his face, saw the shimmer rising from the turf, and heard the myriad murmur of the summer.
-
-“I hope the smell doesn’t annoy you, Clarke; there’s nothing unwholesome about it. It may make you a bit sleepy, that’s all.”
-
-===Chinese===
-
-雷蒙德走向石板，克拉克凄凄地望着他俯身在一排细颈瓶上、点亮坍埚下的火。医生在仪器上方的搁板上还有一盏小的手提灯，同样带着罩；坐在暗处的克拉克顺着这间空旷凄凉的大屋子望去，惊异于炫目的亮光和莫名的黑暗彼此对照生出的诡异效果。不久他察觉屋里有一股古怪的气味，起初只是若有若无的一丝；待它渐渐确定，他奇怪自己怎么没有想起药房或诊室。克拉克闲闲地想去分析这感觉，半梦半醒间，开始想起十五年前的一天，他在老家附近的树林草场里游荡了一整日。那是八月头上一个灼热的日子，暑气用一层薄雾模糊了一切物的轮廓和远近；看过温度计的人都说指数反常，说这几乎是热带的天气。说来奇怪，那个五十年代的奇热的日子浮上了克拉克的想象；那种炫目的、无处不在的日光感，仿佛把实验室里的光影全抹去了；他又觉出热风一阵阵扑在脸上，看见草皮上蒸腾的闪光，听见夏天万千的低语。
-
-“但愿这气味不难为你，克拉克；里头没有一点不卫生的东西。兴许叫你有点困，仅此而已。”
-
-===Original===
-
-Clarke heard the words quite distinctly, and knew that Raymond was speaking to him, but for the life of him he could not rouse himself from his lethargy. He could only think of the lonely walk he had taken fifteen years ago; it was his last look at the fields and woods he had known since he was a child, and now it all stood out in brilliant light, as a picture, before him. Above all there came to his nostrils the scent of summer, the smell of flowers mingled, and the odour of the woods, of cool shaded places, deep in the green depths, drawn forth by the sun’s heat; and the scent of the good earth, lying as it were with arms stretched forth, and smiling lips, overpowered all. His fancies made him wander, as he had wandered long ago, from the fields into the wood, tracking a little path between the shining undergrowth of beech-trees; and the trickle of water dropping from the limestone rock sounded as a clear melody in the dream. Thoughts began to go astray and to mingle with other recollections; the beech alley was transformed to a path beneath ilex-trees, and here and there a vine climbed from bough to bough, and sent up waving tendrils and drooped with purple grapes, and the sparse grey-green leaves of a wild olive-tree stood out against the dark shadows of the ilex. Clarke, in the deep folds of dream, was conscious that the path from his father’s house had led him into an undiscovered country, and he was wondering at the strangeness of it all, when suddenly, in place of the hum and murmur of the summer, an infinite silence seemed to fall on all things, and the wood was hushed, and for a moment of time he stood face to face there with a presence, that was neither man nor beast, neither the living nor the dead, but all things mingled, the form of all things but devoid of all form. And in that moment, the sacrament of body and soul was dissolved, and a voice seemed to cry “Let us go hence,” and then the darkness of darkness beyond the stars, the darkness of everlasting.
-
-When Clarke woke up with a start he saw Raymond pouring a few drops of some oily fluid into a green phial, which he stoppered tightly.
-
-“You have been dozing,” he said; “the journey must have tired you out. It is done now. I am going to fetch Mary; I shall be back in ten minutes.”
-
-===Chinese===
-
-克拉克听得清清楚楚，知道雷蒙德是在对他说话，可怎么也打不起精神来。他只想得起十五年前那次独自的散步；那是他童年便熟识的田野树林的最后一眼；如今这一切又光灿灿地立在他面前，像一幅画。尤其冲进他鼻孔的，是夏天的芬芳：百花的香混在一起，还有树林的气味、绿荫深处的清凉，被太阳的热气蒸出来；而大地的香气——那大地仿佛张着双臂、含笑的唇——压倒了一切。他的遐想引着他游荡，像很久以前那样，从田野走进树林，沿一条小径穿行在山毛榉发亮的下层林丛间；石灰岩上滴落的水声，在梦里响成一段清亮的旋律。念头开始走岔，同别的记忆搅在一起；山毛榉的夹道变成了一条冬青槲下的路，这儿那儿一株葡萄从枝爬到枝，扬起摇曳的卷须，垂着紫色的葡萄；一株野橄榄的灰绿疏叶，衬着冬青槲的浓黑影子。克拉克在梦的深褶里意识到，从父亲宅子出来的那条路把他引进了一片未知的国土；他正诧异这一切的奇异，忽然，夏天的嗡鸣低语换成了落在万物之上的一片无边的寂静，树林静默了；有一瞬，他面对面立在那儿，同一个临在——非人非兽，非生非死，而是万物混融，是万物的形相却又没有形相。就在那一瞬，身与灵的圣事消散了；一个声音似乎喊道：“我们走吧”；随后是星星外面的黑暗之外的黑暗，永远的黑暗。
-
-克拉克惊跳起来时，看见雷蒙德正把几滴油质的液体倒进一只绿色细颈瓶，紧紧塞上。
-
-“你打了个盹，”他说；“路上想是把你累坏了。现在完事了。我去带玛丽来；十分钟就回。”
-
-===Original===
-
-Clarke lay back in his chair and wondered. It seemed as if he had but passed from one dream into another. He half expected to see the walls of the laboratory melt and disappear, and to awake in London, shuddering at his own sleeping fancies. But at last the door opened, and the doctor returned, and behind him came a girl of about seventeen, dressed all in white. She was so beautiful that Clarke did not wonder at what the doctor had written to him. She was blushing now over face and neck and arms, but Raymond seemed unmoved.
-
-“Mary,” he said, “the time has come. You are quite free. Are you willing to trust yourself to me entirely?”
-
-“Yes, dear.”
-
-“You hear that, Clarke? You are my witness. Here is the chair, Mary. It is quite easy. Just sit in it and lean back. Are you ready?”
-
-“Yes, dear, quite ready. Give me a kiss before you begin.”
-
-The doctor stooped and kissed her mouth, kindly enough. “Now shut your eyes,” he said. The girl closed her eyelids, as if she were tired, and longed for sleep, and Raymond held the green phial to her nostrils. Her face grew white, whiter than her dress; she struggled faintly, and then with the feeling of submission strong within her, crossed her arms upon her breast as a little child about to say her prayers. The bright light of the lamp beat full upon her, and Clarke watched changes fleeting over that face as the changes of the hills when the summer clouds float across the sun. And then she lay all white and still, and the doctor turned up one of her eyelids. She was quite unconscious. Raymond pressed hard on one of the levers and the chair instantly sank back. Clarke saw him cutting away a circle, like a tonsure, from her hair, and the lamp was moved nearer. Raymond took a small glittering instrument from a little case, and Clarke turned away shuddering. When he looked again the doctor was binding up the wound he had made.
-
-“She will awake in five minutes.” Raymond was still perfectly cool. “There is nothing more to be done; we can only wait.”
-
-The minutes passed slowly; they could hear a slow, heavy ticking. There was an old clock in the passage. Clarke felt sick and faint; his knees shook beneath him, he could hardly stand.
-
-===Chinese===
-
-克拉克仰在椅子里出神。他像是刚从一场梦走进另一场梦。他几乎等着看实验室的四壁消融消失，自己在伦敦醒来，为自己的睡梦惊颤。可门终于开了，医生回来了，身后跟着个十七岁上下的姑娘，一身素白。她那样美，克拉克不再奇怪医生写给他的那些话了。她脸上、颈间、臂上都泛着红晕，雷蒙德却无动于衷。
-
-“玛丽，”他说，“时辰到了。你完全自由。你可愿意把自己整个托付给我？”
-
-“愿意，亲爱的。”
-
-“你听见了，克拉克？你是我的证人。椅子在这儿，玛丽。一点也不难受。只管坐下，往后靠。准备好了吗？”
-
-“好了，亲爱的，全好了。开始前吻我一吻。”
-
-医生俯身吻了她的嘴，十分和蔼。“现在闭上眼睛，”他说。姑娘合上眼帘，像累了、渴睡的样子；雷蒙德把绿色细颈瓶凑到她鼻下。她的脸白了，白过她的衣裳；她微微挣扎了一下，随后，怀着满心顺从的感觉，双臂交叠在胸前，像要祷告的小孩子。灯的亮光正照在她脸上，克拉克望着那张脸上的变化流转，像夏日云影掠过太阳时山峦的变化。随后她整个人白白的、静静躺着，医生翻开她一边的眼皮。她全然失了知觉。雷蒙德用力压下一根摇杆，椅子随即向后放倒。克拉克看见他从她头发里剃去一圈，像剃了个出家头，灯也移近了。雷蒙德从一只小匣里取出一件闪亮的小器械，克拉克战栗着转过头去。再看时，医生已在包扎他做下的伤口。
-
-“她五分钟后就会醒。”雷蒙德依旧十分冷静。“再没什么可做的了；咱们只有等。”
-
-分钟慢慢地过；听得见一下沉重缓慢的滴答。过道里有一只老钟。克拉克觉得又恶心又发晕；膝盖在身子底下打颤，几乎站不住。
-
-===Original===
-
-Suddenly, as they watched, they heard a long-drawn sigh, and suddenly did the colour that had vanished return to the girl’s cheeks, and suddenly her eyes opened. Clarke quailed before them. They shone with an awful light, looking far away, and a great wonder fell upon her face, and her hands stretched out as if to touch what was invisible; but in an instant the wonder faded, and gave place to the most awful terror. The muscles of her face were hideously convulsed, she shook from head to foot; the soul seemed struggling and shuddering within the house of flesh. It was a horrible sight, and Clarke rushed forward, as she fell shrieking to the floor.
-
-Three days later Raymond took Clarke to Mary’s bedside. She was lying wide-awake, rolling her head from side to side, and grinning vacantly.
-
-“Yes,” said the doctor, still quite cool, “it is a great pity; she is a hopeless idiot. However, it could not be helped; and, after all, she has seen the Great God Pan.”
-
-===Chinese===
-
-忽然，两人正望着，听见一声悠长的叹息；消褪的颜色倏地回到姑娘颊上，她的眼睛忽然睁开了。克拉克在那样一双眼睛前畏缩了。它们闪着可怕的光，望向极远处；一片大惊奇落到她脸上，她的手伸出去，像要触摸那看不见的什么；可一转眼，惊奇褪尽，让位给最可怕的恐怖。她脸上的肌肉狰狞地抽搐，她从头到脚地抖；灵魂像是在血肉之屋里挣扎、颤抖。那景象怕人；她尖叫着栽倒在地时，克拉克抢步上前。
-
-三天后，雷蒙德带克拉克到玛丽的床边。她大睁着眼躺着，头从这边滚到那边，空空地咧着嘴笑。
-
-“是啊，”医生说，依旧十分冷静，“太可惜了；她是个没救的白痴。不过，这也是没法子的事；说到底，她见过伟大的潘神了。”
-
-## II / 
-===Original===
-
-Mr. Clarke’s Memoirs
-
-Mr. Clarke, the gentleman chosen by Dr. Raymond to witness the strange experiment of the god Pan, was a person in whose character caution and curiosity were oddly mingled; in his sober moments he thought of the unusual and the eccentric with undisguised aversion, and yet, deep in his heart, there was a wide-eyed inquisitiveness with respect to all the more recondite and esoteric elements in the nature of men. The latter tendency had prevailed when he accepted Raymond’s invitation, for though his considered judgment had always repudiated the doctor’s theories as the wildest nonsense, yet he secretly hugged a belief in fantasy, and would have rejoiced to see that belief confirmed. The horrors that he witnessed in the dreary laboratory were to a certain extent salutary; he was conscious of being involved in an affair not altogether reputable, and for many years afterwards he clung bravely to the commonplace, and rejected all occasions of occult investigation. Indeed, on some homœopathic principle, he for some time attended the séances of distinguished mediums, hoping that the clumsy tricks of these gentlemen would make him altogether disgusted with mysticism of every kind, but the remedy, though caustic, was not efficacious. Clarke knew that he still pined for the unseen, and little by little, the old passion began to reassert itself, as the face of Mary, shuddering and convulsed with an unknowable terror, faded slowly from his memory. Occupied all day in pursuits both serious and lucrative, the temptation to relax in the evening was too great, especially in the winter months, when the fire cast a warm glow over his snug bachelor apartment, and a bottle of some choice claret stood ready by his elbow. His dinner digested, he would make a brief pretence of reading the evening paper, but the mere catalogue of news soon palled upon him, and Clarke would find himself casting glances of warm desire in the direction of an old Japanese bureau, which stood at a pleasant distance from the hearth. Like a boy before a jam-closet, for a few minutes he would hover indecisive, but lust always prevailed, and Clarke ended by drawing up his chair, lighting a candle, and sitting down before the bureau.
-
-===Chinese===
-
-克拉克先生的回忆录
-
-雷蒙德医生选来见证潘神那场怪异实验的克拉克先生，是这样一个人：谨慎与好奇在他性子里古怪地掺和着；头脑清醒时，他想到反常和怪僻便掩不住厌恶，可心底深处，对人性中一切更幽深、更秘传的成分，却睁着一双大大的、好奇的眼。后一种脾性在他接受雷蒙德的邀请时占了上风：虽然他深思熟虑的判断一向斥医生的理论为最狂的胡说，可他暗暗掳着一份对奇幻的信，巴不得这信得着证实。他在那间凄凉实验室里目击的恐怖，多少起了良药的作用；他自觉卷进了一桩不怎么体面的事，此后许多年，他勇敢地抱住凡俗不放，一切神秘学的调查机会一概回绝。说真的，本着某种顺势疗法的原理，他有一阵子专去出席名灵媒们的降神会，指望这班先生们的笨拙把戏叫他对一切神秘主义彻底倒胃口；可这药虽哳，却不见效。克拉克知道自己仍旧渴慕未见之事；随着玛丽那张脸——那张因不可知的恐怖而颤抖抽搐的脸——从记忆里慢慢淡去，旧情渐渐又抬头了。他白天整日忙着又正经又赚钱的事，晚间的诱惑便来得太大，尤其在冬月里：炉火在他单身汉舒适的小寓所里投下暖光，一瓶上好的红酒在手边待命。晚饭消化着，他虚应故事地翻翻晚报，可那点新闻流水账很快便叫他倒了胃口；克拉克发觉自己朝一只日本旧写字台投去热切的眼光——那台子离壁炉不远不近，正是个宜人的距离。像果酱柜前的小男孩，他犹豫不决地转磨了几分钟，可馋终究得胜；克拉克末了把椅子拖过去，点起一支蜡烛，在写字台前坐下。
-
-===Original===
-
-Its pigeonholes and drawers teemed with documents on the most morbid subjects, and in the well reposed a large manuscript volume, in which he had painfully entered the gems of his collection. Clarke had a fine contempt for published literature; the most ghostly story ceased to interest him if it happened to be printed; his sole pleasure was in the reading, compiling, and rearranging what he called his *Memoirs to Prove the Existence of the Devil*, and engaged in this pursuit the evening seemed to fly and the night appeared too short.
-
-On one particular evening, an ugly December night, black with fog, and raw with frost, Clarke hurried over his dinner, and scarcely deigned to observe his customary ritual of taking up the paper and laying it down again. He paced two or three times up and down the room, and opened the bureau, stood still a moment, and sat down. He leant back, absorbed in one of those dreams to which he was subject, and at length drew out his book, and opened it at the last entry. There were three or four pages densely covered with Clarke’s round, set penmanship, and at the beginning he had written in a somewhat larger hand:
-
-Singular Narrative told me by my Friend, Dr. Phillips. He assures me that all the facts related therein are strictly and wholly True, but refuses to give either the Surnames of the Persons concerned, or the Place where these Extraordinary Events occurred.
-
-Mr. Clarke began to read over the account for the tenth time, glancing now and then at the pencil notes he had made when it was told him by his friend. It was one of his humours to pride himself on a certain literary ability; he thought well of his style, and took pains in arranging the circumstances in dramatic order. He read the following story:﻿—
-
-The persons concerned in this statement are Helen V., who, if she is still alive, must now be a woman of twenty-three, Rachel W., since deceased, who was a year younger than the above, and Trevor M., an imbecile, aged eighteen. These persons were at the period of the story inhabitants of a village on the borders of Wales, a place of some importance in the time of the Roman occupation, but now a scattered hamlet, of not more than five hundred souls. It is situated on rising ground, about six miles from the sea, and is sheltered by a large and picturesque forest.
-
-===Chinese===
-
-它的格子格和抽屉里塞满了最阴森题目的文件；写字台的井槽里安卧着一大册手稿，他费尽辛苦，把收藏中的珍品录在里面。克拉克对出版物抱着上好的蔑视：再鬼气的故事，一旦印成了铅字，便再引不起他的兴致；他唯一的乐趣，是阅读、编纂、重排他所谓的《证明魔鬼存在的回忆录》；一干上这个，黄昏飞也似地过，黑夜也显得太短。
-
-一个特别的晚上——十二月里一个丑夜，雾黑霜寒——克拉克匆匆忙完晚饭，连照例拿起报纸又放下的一套仪式都懒得做全。他在屋里来回藏了两三遭，开了写字台，静立片刻，坐下了。他仰身靠好，沉入他常犯的那种梦境里；末了他抽出那本书，翻到最末一条。有三四页密密写满克拉克一手圆整的馆阁字；起首处他用稍大的字写道：
-
-吾友菲利普斯医生所述之奇闻。彼坚言其中所叙诸事尽皆翔实不虚，惟拒不告以当事人之姓氏，及此等异事发生之地点。
-
-克拉克先生第十遍重读这篇记事，不时瞥一眼当年朋友讲述时他记下的铅笔批注。他以某种文笔自许，是他的许多怪脾气之一；他对自己的文体颇为自得，安排情节时务求有戏剧的次序。他读到了下面的故事：——
-
-本记事所涉之人，为海伦·V.——倘若她仍在人世，如今该是二十三岁的妇人了；雷切尔·W.，已故，比前者小一岁；特雷弗·M.，一个白痴，十八岁。故事发生之时，这几人住在威尔士边地上一座村子里；罗马人占领的时代，那地方还颇有几分要紧，如今只是个散落的村落，人口不过五百。村子坐落在一面坡上，离海约六英里，一片大而入画的森林替它挡着风。
-
-===Original===
-
-Some eleven years ago, Helen V. came to the village under rather peculiar circumstances. It is understood that she, being an orphan, was adopted in her infancy by a distant relative, who brought her up in his own house till she was twelve years old. Thinking, however, that it would be better for the child to have playmates of her own age, he advertised in several local papers for a good home in a comfortable farmhouse for a girl of twelve, and this advertisement was answered by Mr. R., a well-to-do farmer in the above-mentioned village. His references proving satisfactory, the gentleman sent his adopted daughter to Mr. R., with a letter, in which he stipulated that the girl should have a room to herself, and stated that her guardians need be at no trouble in the matter of education, as she was already sufficiently educated for the position in life which she would occupy. In fact, Mr. R. was given to understand that the girl was to be allowed to find her own occupations, and to spend her time almost as she liked. Mr. R. duly met her at the nearest station, a town some seven miles away from his house, and seems to have remarked nothing extraordinary about the child, except that she was reticent as to her former life and her adopted father. She was, however, of a very different type from the inhabitants of the village; her skin was a pale, clear olive, and her features were strongly marked, and of a somewhat foreign character. She appears to have settled down easily enough into farmhouse life, and became a favourite with the children, who sometimes went with her on her rambles in the forest, for this was her amusement. Mr. R. states that he has known her go out by herself directly after their early breakfast, and not return till after dusk, and that, feeling uneasy at a young girl being out alone for so many hours, he communicated with her adopted father, who replied in a brief note that Helen must do as she chose. In the winter, when the forest paths are impassable, she spent most of her time in her bedroom, where she slept alone, according to the instructions of her relative. It was on one of these expeditions to the forest that the first of the singular incidents with which this girl is connected occurred, the date being about a year after her arrival at the village.
-
-===Chinese===
-
-约十一年前，海伦·V.来到村里，境况相当特别。据说她是个孤儿，襁褓中由一位远房亲戚收养，在自己家里养到十二岁。后来他想，孩子有同岁的玩伴总归好些，便在几家地方报纸上登了广告，替一个十二岁的女孩寻一个舒服的农家安置；应征的是上述村子里的R先生，一个殷实的庄稼人。保荐人核实无误，那位先生便把养女送到了R先生处，附着一封信，信中言明：女孩须独自占一间屋；教育一节，监护人不必操心，因为就她将来的身分而言，她受的教育已经尽够。总之，R先生得到的知会是：这女孩须由她自寻消遣，时间几乎任凭她喜欢怎么花就怎么花。R先生按时到最近的车站接她——那是个离他家七英里上下的镇子——而且似乎没在这孩子身上觉出任何异样，只除了：对于从前的生活和养父，她讳莫如深。不过，她的模样同村里人全然是两个路数：皮肤是苍白清朗的橄榄色，眉目浓重，带几分异域的神气。她似乎毫不费力便在农家日子里安顿下来，还成了孩子们跟前的小红人；孩子们有时跟她去林子里游荡，因为这是她的消遣。R先生说，他知道她赶过早饭便独自出门，天黑透了才回来；一个年轻姑娘独自在外面耽这么多个钟头，他心里不踏实，便知会了她的养父；对方回了一封短信：海伦的事，由她自便。冬天，林中小路没法走了，她大部分时间便待在卧房里——遵她亲戚的嘱咐，她独自睡一间。正是在一次这样的林中远足里，同这姑娘牵连的第一桩怪事发生了，日子约在她到村中一年之后。
-
-===Original===
-
-The preceding winter had been remarkably severe, the snow drifting to a great depth, and the frost continuing for an unexampled period, and the summer following was as noteworthy for its extreme heat. On one of the very hottest days in this summer, Helen V. left the farmhouse for one of her long rambles in the forest, taking with her, as usual, some bread and meat for lunch. She was seen by some men in the fields making for the old Roman Road, a green causeway which traverses the highest part of the wood, and they were astonished to observe that the girl had taken off her hat, though the heat of the sun was already almost tropical. As it happened, a labourer, Joseph W. by name, was working in the forest near the Roman Road, and at twelve o’clock his little son, Trevor, brought the man his dinner of bread and cheese. After the meal, the boy, who was about seven years old at the time, left his father at work, and, as he said, went to look for flowers in the wood, and the man, who could hear him shouting with delight over his discoveries, felt no uneasiness. Suddenly, however, he was horrified at hearing the most dreadful screams, evidently the result of great terror, proceeding from the direction in which his son had gone, and he hastily threw down his tools and ran to see what had happened. Tracing his path by the sound, he met the little boy, who was running headlong, and was evidently terribly frightened, and on questioning him the man at last elicited that after picking a posy of flowers he felt tired, and lay down on the grass and fell asleep. He was suddenly awakened, as he stated, by a peculiar noise, a sort of singing he called it, and on peeping through the branches he saw Helen V. playing on the grass with a “strange naked man,” whom he seemed unable to describe more fully. He said he felt dreadfully frightened, and ran away crying for his father. Joseph W. proceeded in the direction indicated by his son, and found Helen V. sitting on the grass in the middle of a glade or open space left by charcoal burners. He angrily charged her with frightening his little boy, but she entirely denied the accusation and laughed at the child’s story of a “strange man,” to which he himself did not attach much credence. Joseph W.
-
-===Chinese===
-
-头年冬天冷得出奇，积雪深得没了路，霜冻的时日空前地长；随后的那个夏天又以奇热出了名。就在那年夏天最热的几天里，海伦·V.离开农舍，照例去做她林中的长游荡，随身带着当午饭的一点面包和肉。田间几个男人看见她朝老罗马路走去——一条穿过林子最高处的绿色堤道——他们惊讶地注意到，太阳已经晒得几乎像热带了，姑娘却摘了帽子。事有凑巧，一个姓约瑟夫·W.的雇工正在罗马路近旁的林子里干活；十二点，他的小儿子特雷弗给他送来了面包和奶酪的午饭。饭后，那孩子——当时七岁上下——丢下干活的父亲，照他自己的说法，到林子里找花去了；男人听得见孩子为发现的东西欢呼喊叫，便不放在心上。忽然，他骇然听见最可怕的尖叫，分明是吓破了胆的喊叫，正是从儿子去的方向传来；他慌忙掠下家什，跑去看出了什么事。循声一路找去，他迎面撞上没命奔来的小男孩，吓得魂不附体；盘问之下，男人终于问出：孩子采了一束花之后，觉得乏了，躺在草上睡着了。照孩子的说法，他忽然被一种怪声惊醒——他说是一种像是唱歌的声音；从枝叶缝里张望，他看见海伦·V.正在草地上同一个“奇怪的赤身男人”玩耍；那男人什么模样，他似乎再描述不出。他说他怕得要命，哭着跑来找父亲。约瑟夫·W.朝儿子指的方向走去，发现海伦·V.坐在一片林中空地——烧炭人留下的一块空场——正中的草地上。他怒冲冲责备她吓坏了他家小的；她矢口否认，还笑那孩子“怪男人”的故事，他自己原本也不大信。约瑟夫·W.
-
-===Original===
-
-came to the conclusion that the boy had woke up with a sudden fright, as children sometimes do, but Trevor persisted in his story, and continued in such evident distress that at last his father took him home, hoping that his mother would be able to soothe him. For many weeks, however, the boy gave his parents much anxiety; he became nervous and strange in his manner, refusing to leave the cottage by himself, and constantly alarming the household by waking in the night with cries of “The man in the wood! father! father!”
-
-In course of time, however, the impression seemed to have worn off, and about three months later he accompanied his father to the house of a gentleman in the neighbourhood, for whom Joseph W. occasionally did work. The man was shown into the study, and the little boy was left sitting in the hall, and a few minutes later, while the gentleman was giving W. his instructions, they were both horrified by a piercing shriek and the sound of a fall, and rushing out they found the child lying senseless on the floor, his face contorted with terror. The doctor was immediately summoned, and after some examination he pronounced the child to be suffering from a kind of fit, apparently produced by a sudden shock. The boy was taken to one of the bedrooms, and after some time recovered consciousness, but only to pass into a condition described by the medical man as one of violent hysteria. The doctor exhibited a strong sedative, and in the course of two hours pronounced him fit to walk home, but in passing through the hall the paroxysms of fright returned and with additional violence. The father perceived that the child was pointing at some object, and heard the old cry, “The man in the wood,” and looking in the direction indicated saw a stone head of grotesque appearance, which had been built into the wall above one of the doors. It seems that the owner of the house had recently made alterations in his premises, and on digging the foundation for some offices, the men had found a curious head, evidently of the Roman period, which had been placed in the hall in the manner described. The head is pronounced by the most experienced archaeologists of the district to be that of a faun or satyr.1
-
-===Chinese===
-
-末了认定，孩子不过是猛地惊醒了，小孩子常这样；可特雷弗咬定他的故事不放，那份惶惶不安那样明显，父亲终于带他回家，指望母亲能安抚他。然而许多个星期，这孩子叫父母操够了心：他变得神经过敏、举止古怪，不肯独自离开村舍，夜里常常惊醒，喊着“林子里的人！爸爸！爸爸！”，闹得全家不宁。
-
-日子久了，这印象似乎磨掉了；约莫三个月后，他随父亲到左近一位先生家去——约瑟夫·W.时常给那位打零工。男人被让进书房，小男孩被留在门厅里坐着；几分钟后，那位先生正向W.交代活计时，两人同时被一声凄厉的尖叫和跌倒的声音吓坏了；冲出去，只见孩子躺在地上人事不省，脸因恐怖而扭成一团。医生立刻请到；略一检查，断定孩子发的是一种惊风，显是骤惊所致。孩子被抱进一间卧房，过了一些时候恢复了知觉，却随即陷入医生称之为剧烈癔症的境况。医生用了强镇静剂；两小时后说可以走回家了，可一过门厅，惊恐的发作又回来了，来势更凶。父亲发觉孩子指着什么东西，又听见那声老喊法：“林子里的人”；朝指的方向一看，是一颗石头雕的头，面目狰狞古怪，砌在一道门上方的墙里。原来宅子的主人新近翻修房舍，挖厢房地基时，工人们挖出了这一颗古怪的头，显然是罗马时期的，便照所说的那样安放在门厅里。当地最有经验的考古学家们断定，那是一颗农牧神或山精的头。1
-
-===Original===
-
-From whatever cause arising, this second shock seemed too severe for the boy Trevor, and at the present date he suffers from a weakness of intellect, which gives but little promise of amending. The matter caused a good deal of sensation at the time, and the girl Helen was closely questioned by Mr. R., but to no purpose, she steadfastly denying that she had frightened or in any way molested Trevor.
-
-The second event with which this girl’s name is connected took place about six years ago, and is of a still more extraordinary character.
-
-===Chinese===
-
-不知起于何因，这第二惊对特雷弗孩子似乎太重了；时至今日，他仍苦于智力上的缺损，好转的希望微乎其微。这事当时轰动了一阵；海伦姑娘被R先生紧紧盘问过，但毫无结果，她一口咬定，自己不曾吓唬、也不曾以任何方式招惹特雷弗。
-
-同这姑娘的名字相连的第二桩事，发生在约六年前，性质更加离奇。
-
-===Original===
-
-At the beginning of the summer of 1882 Helen contracted a friendship of a peculiarly intimate character with Rachel M., the daughter of a prosperous farmer in the neighbourhood. This girl, who was a year younger than Helen, was considered by most people to be the prettier of the two, though Helen’s features had to a great extent softened as she became older. The two girls, who were together on every available opportunity, presented a singular contrast, the one with her clear, olive skin and almost Italian appearance, and the other of the proverbial red and white of our rural districts. It must be stated that the payments made to Mr. R. for the maintenance of Helen were known in the village for their excessive liberality, and the impression was general that she would one day inherit a large sum of money from her relative. The parents of Rachel were therefore not averse from their daughter’s friendship with the girl, and even encouraged the intimacy, though they now bitterly regret having done so. Helen still retained her extraordinary fondness for the forest, and on several occasions Rachel accompanied her, the two friends setting out early in the morning, and remaining in the wood till dusk. Once or twice after these excursions Mrs. M. thought her daughter’s manner rather peculiar; she seemed languid and dreamy, and as it has been expressed, “different from herself,” but these peculiarities seem to have been thought too trifling for remark. One evening, however, after Rachel had come home, her mother heard a noise which sounded like suppressed weeping in the girl’s room, and on going in found her lying, half undressed, upon the bed, evidently in the greatest distress. As soon as she saw her mother, she exclaimed, “Ah, mother, mother, why did you let me go to the forest with Helen?” Mrs. M. was astonished at so strange a question, and proceeded to make inquiries. Rachel told her a wild story. She said﻿—
-
-===Chinese===
-
-一八八二年夏初，海伦同雷切尔·M.结下了一份格外亲昵的情谊；那是左近一个殷实农人的女儿。这姑娘比海伦小一岁，多数人认为两人中她更标致些，虽然海伦的眉目随着年龄大了，已和软了许多。这一对姑娘，逮着机会便在一处，相映成一幅奇异的对照：一个皮肤是清朗的橄榄色，几乎是意大利人的模样；另一个是我们乡间俗称的红白相映。必须说明：付给R先生作海伦赡养的钱，村里都知道数目阔绰得出格；大家普遍的印象是，她早晚要从她亲戚那里继承一大笔钱。因此雷切尔的父母不但不反对女儿同这姑娘要好，还着实撺掇；如今他们痛悔不已。海伦对林子的那份痴心一如既往；有好几回雷切尔陪她同去，两个朋友一早出门，到天黑才出林子。有一两回，这样的远足之后，M太太觉得女儿的举止有点异样：她显得倦怠、恍恍惚惚，用句现成话说，“不像她自己了”；可这些小异样，当时似乎没人当回事。然而一天傍晚，雷切尔回家后，她母亲听见女孩房里有压抑的啜泣声；进去一看，见她半脱着衣裳躺在床上，伤心到了极处。一望见母亲，她就喊：“啊，妈妈，妈妈，你怎么能让我跟海伦去林子？”M太太被这一句怪问惊呆了，便细问缘由。雷切尔讲了一个狂乱的故事。她说——
-
-===Original===
-
-Clarke closed the book with a snap, and turned his chair towards the fire. When his friend sat one evening in that very chair, and told his story, Clarke had interrupted him at a point a little subsequent to this, had cut short his words in a paroxysm of horror. “My God!” he had exclaimed, “think, think what you are saying. It is too incredible, too monstrous; such things can never be in this quiet world, where men and women live and die, and struggle, and conquer, or maybe fail, and fall down under sorrow, and grieve and suffer strange fortunes for many a year; but not this, Phillips, not such things as this. There must be some explanation, some way out of the terror. Why, man, if such a case were possible, our earth would be a nightmare.”
-
-But Phillips had told his story to the end, concluding:
-
-“Her flight remains a mystery to this day; she vanished in broad sunlight; they saw her walking in a meadow, and a few moments later she was not there.”
-
-Clarke tried to conceive the thing again, as he sat by the fire, and again his mind shuddered and shrank back, appalled before the sight of such awful, unspeakable elements enthroned as it were, and triumphant in human flesh. Before him stretched the long dim vista of the green causeway in the forest, as his friend had described it; he saw the swaying leaves and the quivering shadows on the grass, he saw the sunlight and the flowers, and far away, far in the long distance, the two figures moved toward him. One was Rachel, but the other?
-
-Clarke had tried his best to disbelieve it all, but at the end of the account, as he had written it in his book, he had placed the inscription:
-
-**Et diabolus incarnatus est. Et homo factus est.**
-
-===Chinese===
-
-啢的一声，克拉克合上书，把椅子转向炉火。那晚他的朋友坐在同一把椅子里讲故事时，讲到比这稍后一点的地方，克拉克曾在一阵恐怖里打断他，把他的话拦腰截断。“我的天！”他当时喊道，“想想，想想你在说什么。这太不可信，太荒唐；这样的事绝不会在这个安静的世界里——人在这里生老病死，挣扎，得胜，或者也许失败，在忧患底下倒下，在无常里悲苦多年——但不是这个，菲利普斯，不是这样的东西。总该有个解释，有一条逃出恐怖的路。嗐，老兄，倘若真有这样的事，我们的地球就是一场噩梦。”
-
-可菲利普斯还是把故事讲到了底，收尾道：
-
-“她的失踪至今是谜；她是在大天白日里消失的；人们看见她走在一片草场上，几分钟之后，她就不在那儿了。”
-
-克拉克坐在炉边，还想把那件事再想一想；他的心又一次战栗着缩回去，在那样的光景前吓退了——那样可怕、说不出名字的元素，竟然登了基，在人的皮肉里奏着凯歌。他面前伸展开森林里那条绿色堤道长长的暗景，正如朋友所描述的；他看见摇曳的树叶和草上颤动的影子，看见日光和花朵，而在远处，长路的最深处，两个人影向他走来。一个是雷切尔；另一个呢？
-
-克拉克曾竭力不信这一切；可在这篇记事的末尾，他在书里写下了这样一句题词：
-
-魔鬼成了肉身。人成了人。
-
-## III / III
-
-## III /
-
-## III /
-
-## III / 
-===Original===
-
-The City of Resurrections
-
-“Herbert! Good God! Is it possible?”
-
-“Yes, my name’s Herbert. I think I know your face too, but I don’t remember your name. My memory is very queer.”
-
-“Don’t you recollect Villiers of Wadham?”
-
-“So it is, so it is. I beg your pardon, Villiers, I didn’t think I was begging of an old college friend. Good night.”
-
-“My dear fellow, this haste is unnecessary. My rooms are close by, but we won’t go there just yet. Suppose we walk up Shaftesbury Avenue a little way? But how in heaven’s name have you come to this pass, Herbert?”
-
-“It’s a long story, Villiers, and a strange one too, but you can hear it if you like.”
-
-“Come on, then. Take my arm, you don’t seem very strong.”
-
-===Chinese===
-
-复活之城
-
-“赫伯特！我的天！可能吗？”
-
-“是，我叫赫伯特。你这张脸我也像认得，可想不起你的名字了。我的记性坏得很。”
-
-“你不记得沃德姆的维利尔斯了？”
-
-“正是，正是。恕我失礼，维利尔斯；我没想到我在向老同学讨钱。晚安。”
-
-“亲爱的伙计，不必急着走。我的寓所就在近边，不过咱们先不上那儿。沿沙夫茨伯里大道走一段如何？可你到底是怎么落到这步田地的，赫伯特？”
-
-“说来话长，维利尔斯，也是一段怪话；你想听就听吧。”
-
-“那就边走边说。挽着我的胳膊；你瞧着不大硬朗。”
-
-===Original===
-
-The ill-assorted pair moved slowly up Rupert Street; the one in dirty, evil-looking rags, and the other attired in the regulation uniform of a man about town, trim, glossy, and eminently well-to-do. Villiers had emerged from his restaurant after an excellent dinner of many courses, assisted by an ingratiating little flask of Chianti, and, in that frame of mind which was with him almost chronic, had delayed a moment by the door, peering round in the dimly-lighted street in search of those mysterious incidents and persons with which the streets of London teem in every quarter and at every hour. Villiers prided himself as a practised explorer of such obscure mazes and byways of London life, and in this unprofitable pursuit he displayed an assiduity which was worthy of more serious employment. Thus he stood beside the lamppost surveying the passersby with undisguised curiosity, and with that gravity only known to the systematic diner, had just enunciated in his mind the formula: “London has been called the city of encounters; it is more than that, it is the city of Resurrections,” when these reflections were suddenly interrupted by a piteous whine at his elbow, and a deplorable appeal for alms. He looked around in some irritation, and with a sudden shock found himself confronted with the embodied proof of his somewhat stilted fancies. There, close beside him, his face altered and disfigured by poverty and disgrace, his body barely covered by greasy ill-fitting rags, stood his old friend Charles Herbert, who had matriculated on the same day as himself, with whom he had been merry and wise for twelve revolving terms. Different occupations and varying interests had interrupted the friendship, and it was six years since Villiers had seen Herbert; and now he looked upon this wreck of a man with grief and dismay, mingled with a certain inquisitiveness as to what dreary chain of circumstance had dragged him down to such a doleful pass. Villiers felt together with compassion all the relish of the amateur in mysteries, and congratulated himself on his leisurely speculations outside the restaurant.
-
-===Chinese===
-
-这一对不般配的人慢慢走上鲁珀特街；一个穿着肮脏的、面目不善的破衣，另一个穿的是浪荡子规规矩矩的行头，齐整、光鲜、一望而知的小康。维利尔斯在餐馆里用完一道道菜的上好晚餐，又得一小瓶讨人欢喜的基安蒂之助，带着那份在他几乎成了慢性的心境，在门口流连了片刻，在灯光昏暗的街上张望，寻摸那些神秘的变故与人物——伦敦的街巷，每一区、每一时辰都充斥着它们。维利尔斯自许为伦敦生活幽暗迷宫与曲径的老练探子；在这桩无利可图的营生里，他表现出的勤勉，配得上更正经的差事。就这样，他立在灯柱边，毫不掩饰地打量过往行人；正怀着只有讲究饮食的体系化用餐者才有的那份庄重，在心里念出那句格言：“伦敦一向被称作相遇之城；它不止于此，它是复活之城”——这番玄想忽然被肘边一声哀告打断：一声凄惨的乞讨。他略带惱怒地四顾，猛然一惊，发现自己正面对面撞上他那有点浮夸的玄想的话证。就在他身边，脸叫贫穷和耻辱改得不成样子，身子勉强裹着油腻不合身的破烂，站着他的老友查尔斯·赫伯特——同他同日注册入学、同他一起欢欢喜喜、聪明伶俐地度过了十二个学期的那人。各行其是、兴趣各异，中断了这份友情；维利尔斯已有六年不见赫伯特；如今他望着这个人形的残骸，又是悲伤又是骇异，还損着一份好奇：是怎样一条凄凉的锁链，把他拖到了这般愁惨的田地。维利尔斯一面怀着怜悯，一面怀着业余爱好者遇着谜案的全部兴味，庆幸自己在餐馆外头不慌不忙的玄想。
-
-===Original===
-
-They walked on in silence for some time, and more than one passerby stared in astonishment at the unaccustomed spectacle of a well-dressed man with an unmistakable beggar hanging on to his arm, and, observing this, Villiers led the way to an obscure street in Soho. Here he repeated his question.
-
-“How on earth has it happened, Herbert? I always understood you would succeed to an excellent position in Dorsetshire. Did your father disinherit you? Surely not?”
-
-“No, Villiers; I came into all the property at my poor father’s death; he died a year after I left Oxford. He was a very good father to me, and I mourned his death sincerely enough. But you know what young men are; a few months later I came up to town and went a good deal into society. Of course I had excellent introductions, and I managed to enjoy myself very much in a harmless sort of way. I played a little, certainly, but never for heavy stakes, and the few bets I made on races brought me in money﻿—only a few pounds, you know, but enough to pay for cigars and such petty pleasures. It was in my second season that the tide turned. Of course you have heard of my marriage?”
-
-“No, I never heard anything about it.”
-
-===Chinese===
-
-两人默默走了一程；不止一个路人惊异地瞪着这不惯见的景象：一个衣冠楚楚的男人，臂上挂着个不折不扣的乞丐。维利尔斯见了，便领路拐进苏荷区一条偏僻小街。到了那儿，他重又发问。
-
-“这到底是怎么弄的，赫伯特？我一向听说你要承继多塞特郡一份顶好的家业。你父亲把你除了名？总不至于吧？”
-
-“不，维利尔斯；我可怜的父亲一死，产业我全承继了；他在我离开牛津一年之后去世。他待我是个顶好的父亲，他的死我也真真切切哀悼过。可你知道年轻人是什么样：过了几个月我进了城，交际场上走了不少。当然我有顶好的引荐，自己也着实玩了个痛快，无非是无伤大雅的玩法。赌，也小小玩过一点，从不下大注；赛马打的几场赌还给我赚了钱——不过几镑，你知道，可够付雪茄和这一类小乐子。到我第二个社交季，风向转了。我的婚事你当然听说了？”
-
-“没有，我一个字也没听说。”
-
-===Original===
-
-“Yes, I married, Villiers. I met a girl, a girl of the most wonderful and most strange beauty, at the house of some people whom I knew. I cannot tell you her age; I never knew it, but, so far as I can guess, I should think she must have been about nineteen when I made her acquaintance. My friends had come to know her at Florence; she told them she was an orphan, the child of an English father and an Italian mother, and she charmed them as she charmed me. The first time I saw her was at an evening party. I was standing by the door talking to a friend, when suddenly above the hum and babble of conversation I heard a voice which seemed to thrill to my heart. She was singing an Italian song. I was introduced to her that evening, and in three months I married Helen. Villiers, that woman, if I can call her woman, corrupted my soul. The night of the wedding I found myself sitting in her bedroom in the hotel, listening to her talk. She was sitting up in bed, and I listened to her as she spoke in her beautiful voice, spoke of things which even now I would not dare whisper in blackest night, though I stood in the midst of a wilderness. You, Villiers, you may think you know life, and London, and what goes on day and night in this dreadful city; for all I can say you may have heard the talk of the vilest, but I tell you you can have no conception of what I know, not in your most fantastic, hideous dreams can you have imaged forth the faintest shadow of what I have heard﻿—and seen. Yes, seen. I have seen the incredible, such horrors that even I myself sometimes stop in the middle of the street, and ask whether it is possible for a man to behold such things and live. In a year, Villiers, I was a ruined man, in body and soul﻿—in body and soul.”
-
-“But your property, Herbert? You had land in Dorset.”
-
-“I sold it all; the fields and woods, the dear old house﻿—everything.”
-
-“And the money?”
-
-“She took it all from me.”
-
-“And then left you?”
-
-===Chinese===
-
-“是，我结了婚，维利尔斯。我在几个相识的人家里遇见一个姑娘，一个美得最奇妙、最古怪的姑娘。她的年纪我说不上；我从来不知道；照我猜，我认识她时她该在十九岁上下。我的朋友们是在佛罗伦萨结识她的；她告诉他们，她是个孤儿，英国父亲，意大利母亲；她迷住了他们，也迷住了我。头一回见她是在一个晚会上。我正站在门边同朋友说话，忽然，在人声的嗡嗡嘈嘈之上，我听见一个嗓音，像一直震进我心里。她在唱一支意大利歌。那晚人家把我们引见了；三个月后我娶了海伦。维利尔斯，那个女人——如果她还称得上一句女人的话——把我的灵魂腐蚀了。新婚之夜，我发觉自己坐在旅馆她的卧房里，听她说话。她在床上半坐着，我听她用那副美丽的嗓音说事，说的事，直到今天，哪怕我站在旷野当中，也不敢在漆黑的长夜里低声重复。你，维利尔斯，你也许自以为懂得生活，懂得伦敦，懂得这座可怕的城日夜发生的一切；随你怎么说，你也许听过最下流的人的谈吐；可我告诉你，我所知道的，你无从想象；在你最荒唐、最狰狞的梦里，你也想象不出我听见过的——和看见过的——最淡最淡的影子。是，看见过。我见过不可信的事，那样的恐怖，连我自己有时也会在街当中站住，问：一个人见了这样的东西，还能活吗？一年，维利尔斯，我就毁了一个彻头彻尾的人，身和灵——身和灵。”
-
-“可你的产业呢，赫伯特？你在多塞特有地。”
-
-“全卖了；田地树林，亲爱的老宅——一切。”
-
-“钱呢？”
-
-“她全拿走了。”
-
-“然后就把你甩了？”
-
-===Original===
-
-“Yes; she disappeared one night. I don’t know where she went, but I am sure if I saw her again it would kill me. The rest of my story is of no interest; sordid misery, that is all. You may think, Villiers, that I have exaggerated and talked for effect; but I have not told you half. I could tell you certain things which would convince you, but you would never know a happy day again. You would pass the rest of your life, as I pass mine, a haunted man, a man who has seen hell.”
-
-Villiers took the unfortunate man to his rooms, and gave him a meal. Herbert could eat little, and scarcely touched the glass of wine set before him. He sat moody and silent by the fire, and seemed relieved when Villiers sent him away with a small present of money.
-
-“By the way, Herbert,” said Villiers, as they parted at the door, “what was your wife’s name? You said Helen, I think? Helen what?”
-
-“The name she passed under when I met her was Helen Vaughan, but what her real name was I can’t say. I don’t think she had a name. No, no, not in that sense. Only human beings have names, Villiers; I can’t say any more. Goodbye; yes, I will not fail to call if I see any way in which you can help me. Good night.”
-
-The man went out into the bitter night, and Villiers returned to his fireside. There was something about Herbert which shocked him inexpressibly; not his poor rags nor the marks which poverty had set upon his face, but rather an indefinite terror which hung about him like a mist. He had acknowledged that he himself was not devoid of blame; the woman, he had avowed, had corrupted him body and soul, and Villiers felt that this man, once his friend, had been an actor in scenes evil beyond the power of words. His story needed no confirmation: he himself was the embodied proof of it. Villiers mused curiously over the story he had heard, and wondered whether he had heard both the first and the last of it. “No,” he thought, “certainly not the last, probably only the beginning. A case like this is like a nest of Chinese boxes; you open one after another and find a quainter workmanship in every box. Most likely poor Herbert is merely one of the outside boxes; there are stranger ones to follow.”
-
-===Chinese===
-
-“是；一夜之间她就不见了。我不知道她去了哪儿；可我敢说，再见到她一眼就能要了我的命。我剩下的故事没什么可听的；腌臜的受罪，仅此而已。你也许想，维利尔斯，我言过其实、危言耸听；可我连一半也没对你说。有些事我说出来就能叫你信；可你从此再不会有快活的日子。你会像我一样，后半辈子做一个被鬼缠着的人，一个见过地狱的人。”
-
-维利尔斯把这位不幸的人带回寓所，给了他一顿饭。赫伯特吃不下什么，摆在面前的酒也几乎没沾。他闷闷地坐在炉边，一言不发；维利尔斯打发他走、塞给他一小笔钱时，他倒像是松了口气。
-
-“对了，赫伯特，”临别在门口，维利尔斯说，“你太太叫什么？你说叫海伦，是吧？海伦什么？”
-
-“我认识她时，她用的名字是海伦·沃恩；可她真姓什么叫什么，我说不上。我看她没有名字。不，不，不是那个意思的名字。只有人才有名字，维利尔斯；我不能多说了。再见；好，若是我看出有什么地方你帮得上忙，我一定登门。晚安。”
-
-那人走进苦寒的夜色里去了；维利尔斯回到炉边。赫伯特身上有一样什么，说不出的叫他震惊：不是他那身破烂，也不是贫穷刻在他脸上的印记，而是缠在他周身的一种无以名状的恐怖，像一层雾。他自己承认并非全然无过；他招供说，那女人把他的身和灵都腐蚀了；维利尔斯觉得，这个人，他昔日的朋友，曾在言语无力的恶场面里当过一个角色。他的故事无须旁证：他自己就是活生生的话证。维利尔斯好奇地回味着听来的故事，寻思这是不是既是开头又是结尾。“不，”他想，“当然不是结尾，多半才只是开头。这样的案子像一匣中国套盒；你打开一层又一层，每层的手艺更精一格。多半可怜的赫伯特只是外头的几层盒子；后头还有更怪的。”
-
-===Original===
-
-Villiers could not take his mind away from Herbert and his story, which seemed to grow wilder as the night wore on. The fire began to burn low, and the chilly air of the morning crept into the room; Villiers got up with a glance over his shoulder, and shivering slightly, went to bed.
-
-A few days later he saw at his club a gentleman of his acquaintance, named Austin, who was famous for his intimate knowledge of London life, both in its tenebrous and luminous phases. Villiers, still full of his encounter in Soho and its consequences, thought Austin might possibly be able to shed some light on Herbert’s history, and so after some casual talk he suddenly put the question:
-
-“Do you happen to know anything of a man named Herbert﻿—Charles Herbert?”
-
-Austin turned round sharply and stared at Villiers with some astonishment.
-
-“Charles Herbert? Weren’t you in town three years ago? No; then you have not heard of the Paul Street case? It caused a good deal of sensation at the time.”
-
-“What was the case?”
-
-===Chinese===
-
-维利尔斯的心思离不开赫伯特和他的故事；夜越深，那故事仿佛越野。炉火渐渐低了，清晨的寒气爬进屋来；维利尔斯回头望了一眼，微微打着颤，上床去了。
-
-几天后，他在俱乐部里望见一位相识的先生，姓奥斯汀，以对伦敦生活的深谙著称——无论其幽暗的一面还是其光明的一面。维利尔斯满脑子还是苏荷区的那场相逢及其后文，想奥斯汀或许能在赫伯特的历史上给他一点光；闲谈几句之后，他突然发问：
-
-“你可知道一个叫赫伯特的人——查尔斯·赫伯特？”
-
-奥斯汀猛地转过身，相当吃惊地瞪着维利尔斯。
-
-“查尔斯·赫伯特？三年前你不是在城里吗？不；那你没听说过保罗街的案子？当时轰动了一阵呢。”
-
-“什么案子？”
-
-===Original===
-
-“Well, a gentleman, a man of very good position, was found dead, stark dead, in the area of a certain house in Paul Street, off Tottenham Court Road. Of course the police did not make the discovery; if you happen to be sitting up all night and have a light in your window, the constable will ring the bell, but if you happen to be lying dead in somebody’s area, you will be left alone. In this instance as in many others the alarm was raised by some kind of vagabond; I don’t mean a common tramp, or a public-house loafer, but a gentleman, whose business or pleasure, or both, made him a spectator of the London streets at five o’clock in the morning. This individual was, as he said, ‘going home,’ it did not appear whence or whither, and had occasion to pass through Paul Street between four and five a.m. Something or other caught his eye at Number 20; he said, absurdly enough, that the house had the most unpleasant physiognomy he had ever observed, but, at any rate, he glanced down the area, and was a good deal astonished to see a man lying on the stones, his limbs all huddled together, and his face turned up. Our gentleman thought his face looked peculiarly ghastly, and so set off at a run in search of the nearest policeman. The constable was at first inclined to treat the matter lightly, suspecting common drunkenness; however, he came, and after looking at the man’s face, changed his tone, quickly enough. The early bird, who had picked up this fine worm, was sent off for a doctor, and the policeman rang and knocked at the door till a slatternly servant girl came down looking more than half asleep. The constable pointed out the contents of the area to the maid, who screamed loudly enough to wake up the street, but she knew nothing of the man; had never seen him at the house, and so forth. Meanwhile the original discoverer had come back with a medical man, and the next thing was to get into the area. The gate was open, so the whole quartet stumped down the steps. The doctor hardly needed a moment’s examination; he said the poor fellow had been dead for several hours, and it was then the case began to get interesting. The dead man had not been robbed, and in one of his pockets were papers identifying him as﻿—well, as a man of good family and means, a favourite in society, and nobody’s enemy, so far as could be known.
-
-===Chinese===
-
-“是这样：一位绅士，身分很好的一位，死在保罗街一座房子的地下室前坑里，死得透透的——那街就在托特纳姆法院路拐出去的地方。当然，发现尸体的不是警察；你若是碰巧通宵坐着、窗里有灯，巡警会来打铃；可你若是碰巧死在谁家地下室坑里，那就没人管你。这一桩同别的许多桩一样，警报是某个流浪汉式的人发的；我不是说寻常的流浪汉或酒馆里的闲汉，而是那样一位先生：他的营生也好、乐趣也好，或两者兼有，使他成了清晨五点钟伦敦街头的看客。这一位，照他自己的说法，正在‘回家’——从哪儿来、往哪儿去，无人知晓——四五点钟之间不得不穿过保罗街。二十号门牌有什么东西入了他的眼；他说——说得荒唐透了——那所房子是他所见过的面相最难看的一所；总之他朝地下室坑里一望，大为惊愕地看见一个人躺在石板上，四肢缩作一堆，脸朝上。我们这位先生觉得那张脸惨白得邪乎，便撒腿跑去找最近的警察。巡警起先不当事，疑是寻常的醉倒；不过他还是来了，一看那人的脸，口气立刻变了。这只早起捡着好虫子的鸟被打发去请医生；巡警又是打铃又是敲门，直敲得一个邋遢的女仆睡眼惺忪地下来。巡警把坑里的货色指给女仆看，她那一嗓子尖叫足以吵醒整条街；可她对那人一无所知：从没见他在宅里出现过，等等。这时，原发现人领着一位医师回来了；下一步是下到坑里去。栅门开着，于是四人一齐咚咚踏下台阶。医师几乎用不着看：他说这可怜人已经死了好几个钟头；案情就是从这时起变得有趣起来的。死者不曾遭劫；一只口袋里的文件验明他的身分——嗯，世家子弟，家境殷实，交际场上的红人，据查从不与人为敌。
-
-===Original===
-
-I don’t give his name, Villiers, because it has nothing to do with the story, and because it’s no good raking up these affairs about the dead when there are no relations living. The next curious point was that the medical men couldn’t agree as to how he met his death. There were some slight bruises on his shoulders, but they were so slight that it looked as if he had been pushed roughly out of the kitchen door, and not thrown over the railings from the street or even dragged down the steps. But there were positively no other marks of violence about him, certainly none that would account for his death; and when they came to the autopsy there wasn’t a trace of poison of any kind. Of course the police wanted to know all about the people at Number 20, and here again, so I have heard from private sources, one or two other very curious points came out. It appears that the occupants of the house were a Mr. and Mrs. Charles Herbert; he was said to be a landed proprietor, though it struck most people that Paul Street was not exactly the place to look for county gentry. As for Mrs. Herbert, nobody seemed to know who or what she was, and, between ourselves, I fancy the divers after her history found themselves in rather strange waters. Of course they both denied knowing anything about the deceased, and in default of any evidence against them they were discharged. But some very odd things came out about them. Though it was between five and six in the morning when the dead man was removed, a large crowd had collected, and several of the neighbours ran to see what was going on. They were pretty free with their comments, by all accounts, and from these it appeared that Number 20 was in very bad odour in Paul Street. The detectives tried to trace down these rumours to some solid foundation of fact, but could not get hold of anything. People shook their heads and raised their eyebrows and thought the Herberts rather ‘queer,’ ‘would rather not be seen going into their house,’ and so on, but there was nothing tangible. The authorities were morally certain that the man met his death in some way or another in the house and was thrown out by the kitchen door, but they couldn’t prove it, and the absence of any indications of violence or poisoning left them helpless. An odd case, wasn’t it? But curiously enough, there’s something more that I haven’t told you.
-
-===Chinese===
-
-“他的名字我就不说了，维利尔斯；一来与故事无干，二来死者已无亲眷在世，翻这些旧账没意思。第二个古怪之点是：医师们对他死因的意见统一不起来。肩上有几处轻微的瘀伤，却轻得很，倒像是被人从厨房门里粗手粗脚推出来的，而不是从街上隔栏杆扔下去、也不是拖下台阶的。可他身上实在再没有别的暴力痕迹，绝没有能解释死亡的那种；解剖下来，任何毒也寻不出一丝。当然，警察要查清二十号里那几口人的底；在这儿——据我私下听来的——又冒出了一两个顶古怪的点子。宅里的住户据称是查尔斯·赫伯特先生暨太太；据说男方是位有产业的乡绅，虽然多数人都觉得，要找郡里的体面人家，保罗街这地方实在不像。至于赫伯特太太，似乎没人知道她是谁、是干什么的；咱们私下说，我把那些往她历史里扎猛子的人想成是在相当古怪的水域里扑腾。当然，两口子都矢口否认与死者相识；拿不出对他们不利的证据，便都开释了。可是关于他们，冒出了几桩顶怪的事。死人是清晨五六点钟抬走的，那时竟已围了一大群人，好几个邻居跑来看出了什么事。据众人说，他们的嘴是不留情的；从那些话里听得出，二十号在保罗街名声很臭。侦探们想把这些风声追到什么实在的事实根子上，可什么也抓不着。人们摇摇头、抬抬眉毛，说赫伯特家的人‘邪性’，‘宁可不叫人瞧见自己进他们家的门’，如此等等，可没有一件抓得住的。当局心里认定：那人是在宅子里以某种方式送了命、从厨房门抛出来的；可他们证明不了；暴力和中毒的迹象一概没有，叫他们束手无策。案子古怪，是不是？可说来也怪，还有一层我没对你说。
-
-===Original===
-
-I happened to know one of the doctors who was consulted as to the cause of death, and some time after the inquest I met him, and asked him about it. ‘Do you really mean to tell me,’ I said, ‘that you were baffled by the case, that you actually don’t know what the man died of?’ ‘Pardon me,’ he replied, ‘I know perfectly well what caused death. Blank died of fright, of sheer, awful terror; I never saw features so hideously contorted in the entire course of my practice, and I have seen the faces of a whole host of dead.’ The doctor was usually a cool customer enough, and a certain vehemence in his manner struck me, but I couldn’t get anything more out of him. I suppose the Treasury didn’t see their way to prosecuting the Herberts for frightening a man to death; at any rate, nothing was done, and the case dropped out of men’s minds. Do you happen to know anything of Herbert?”
-
-“Well,” replied Villiers, “he was an old college friend of mine.”
-
-“You don’t say so? Have you ever seen his wife?”
-
-“No, I haven’t. I have lost sight of Herbert for many years.”
-
-“It’s queer, isn’t it, parting with a man at the college gate or at Paddington, seeing nothing of him for years, and then finding him pop up his head in such an odd place. But I should like to have seen Mrs. Herbert; people said extraordinary things about her.”
-
-“What sort of things?”
-
-“Well, I hardly know how to tell you. Everyone who saw her at the police court said she was at once the most beautiful woman and the most repulsive they had ever set eyes on. I have spoken to a man who saw her, and I assure you he positively shuddered as he tried to describe the woman, but he couldn’t tell why. She seems to have been a sort of enigma; and I expect if that one dead man could have told tales, he would have told some uncommonly queer ones. And there you are again in another puzzle; what could a respectable country gentleman like Mr. Blank (we’ll call him that if you don’t mind) want in such a very queer house as Number 20? It’s altogether a very odd case, isn’t it?”
-
-“It is indeed, Austin; an extraordinary case. I didn’t think, when I asked you about my old friend, I should strike on such strange metal. Well, I must be off; good day.”
-
-Villiers went away, thinking of his own conceit of the Chinese boxes; here was quaint workmanship indeed.
-
-===Chinese===
-
-“我恰好认识受聘鉴定死因的医生之一；验尸之后过了一阵，我遇见他，问起这案子。‘你总不是要对我说，’我说，‘这案子把你们难住了，你们竟然不知道那人是死于什么？’‘对不起，’他答道，‘死因我清楚得很。某甲是吓死的，死于纯粹的、可怕的恐怖；我行医以来，从没见过那样猰狞扭曲的面容，而死人的脸我可见过一大堆。’这位医生平日是个顶沉得住气的人，所以他话里那股激愤很叫我注意；可我再没能从他嘴里掏出什么。我猜财政部没瞧出有什么办法，能起诉赫伯特夫妇吓死一个人；总之，没人再追究，案子也就从人们心里淡出了。你碰巧知道赫伯特的事吗？”
-
-“知道些，”维利尔斯答道，“他是我大学的老同学。”
-
-“不会吧？你见过他太太吗？”
-
-“没有，没见过。赫伯特我失了多少年的踪迹了。”
-
-“怪得很，是不是：在学院门口或帕丁顿车站同一个人分手，多年不见踪影，忽然看他从这么个古怪地方探出头来。可我倒想见见赫伯特太太；关于她，人们说过些非同寻常的话。”
-
-“什么样的话？”
-
-“呃，我都不知道怎么对你讲。在违警法庭见过她的人都说，她既是他们平生所见最美的女人，也是最叫他们憎厌的。我同一个见过她的人谈过话；我向你担保，他试着描述那女人的时候，整个人直打哆嗦，可他说不出为什么。她似乎一直是个谜；我想，倘若那个死人能开口，他讲出来的故事准古怪得吓人。于是你又掉进另一重谜：像某甲先生这样体面的乡绅（你不介意的话，咱们就这么叫他），到二十号那样一所邪门的宅子里去做什么？总之是桩顶古怪的案子，是不是？”
-
-“可不是嘛，奥斯汀；一桩离奇的案子。我问我那位老朋友的时候，没想到会敲出这样一块怪金属。好，我得走了；再见。”
-
-维利尔斯走开去，想着他那中国套盒的妙喻；这手艺可真够精的。
-
-## IV / IV
-
-## IV /
-
-## IV / 
-===Original===
-
-The Discovery in Paul Street
-
-A few months after Villiers’s meeting with Herbert, Mr. Clarke was sitting, as usual, by his after-dinner hearth, resolutely guarding his fancies from wandering in the direction of the bureau. For more than a week he had succeeded in keeping away from the *Memoirs*, and he cherished hopes of a complete self-reformation; but, in spite of his endeavours, he could not hush the wonder and the strange curiosity that that last case he had written down had excited within him. He had put the case, or rather the outline of it, conjecturally to a scientific friend, who shook his head, and thought Clarke getting queer, and on this particular evening Clarke was making an effort to rationalize the story, when a sudden knock at his door roused him from his meditations.
-
-“Mr. Villiers to see you, sir.”
-
-“Dear me, Villiers, it is very kind of you to look me up; I have not seen you for many months; I should think nearly a year. Come in, come in. And how are you, Villiers? Want any advice about investments?”
-
-“No, thanks, I fancy everything I have in that way is pretty safe. No, Clarke, I have really come to consult you about a rather curious matter that has been brought under my notice of late. I am afraid you will think it all rather absurd when I tell my tale. I sometimes think so myself, and that’s just why I made up my mind to come to you, as I know you’re a practical man.”
-
-Mr. Villiers was ignorant of the *Memoirs to Prove the Existence of the Devil*.
-
-“Well, Villiers, I shall be happy to give you my advice, to the best of my ability. What is the nature of the case?”
-
-===Chinese===
-
-保罗街的发现
-
-维利尔斯同赫伯特相遇几个月之后，克拉克先生照例坐在晚饭后的炉边，坚决把心思看住，不许往写字台那边跑。一个多星期，他成功地躲开了那部《回忆录》，还抱着彻底自新的希望；可是任凭他怎样努力，也压不住他录下的最后一桩案子在心里搅起的那份惊奇与古怪的好奇。他曾把那案子——不如说它的轮廓——揣测着讲给一位搞科学的朋友听；朋友直摇头，觉得克拉克变得邪行了。就在这个特别的晚上，克拉克正努力把这故事理性化，门上忽然一敲，把他从沉思里惊起。
-
-“维利尔斯先生求见，先生。”
-
-“哎呀，维利尔斯，难得你来看我；好几个月不见了；怕有将近一年了吧。进来，进来。你好啊，维利尔斯？要请教投资的事？”
-
-“不，谢谢；我那点投资想是都稳当的。不，克拉克，我来是为一件顶古怪的事求教，这事近来落到了我眼里。只怕我讲出来，你要觉得全然荒唐。我自己有时也这么想；正因这个，我才拿定主意来找你——我知道你是个务实的人。”
-
-维利尔斯先生对那部《证明魔鬼存在的回忆录》一无所知。
-
-“好，维利尔斯，我很乐意尽我所能给你出主意。是什么性质的案子？”
-
-===Original===
-
-“It’s an extraordinary thing altogether. You know my ways; I always keep my eyes open in the streets, and in my time I have chanced upon some queer customers, and queer cases too, but this, I think, beats all. I was coming out of a restaurant one nasty winter night about three months ago; I had had a capital dinner and a good bottle of Chianti, and I stood for a moment on the pavement, thinking what a mystery there is about London streets and the companies that pass along them. A bottle of red wine encourages these fancies, Clarke, and I dare say I should have thought a page of small type, but I was cut short by a beggar who had come behind me, and was making the usual appeals. Of course I looked round, and this beggar turned out to be what was left of an old friend of mine, a man named Herbert. I asked him how he had come to such a wretched pass, and he told me. We walked up and down one of those long dark Soho streets, and there I listened to his story. He said he had married a beautiful girl, some years younger than himself, and, as he put it, she had corrupted him body and soul. He wouldn’t go into details; he said he dare not, that what he had seen and heard haunted him by night and day, and when I looked in his face I knew he was speaking the truth. There was something about the man that made me shiver. I don’t know why, but it was there. I gave him a little money and sent him away, and I assure you that when he was gone I gasped for breath. His presence seemed to chill one’s blood.”
-
-“Isn’t all this just a little fanciful, Villiers? I suppose the poor fellow had made an imprudent marriage, and, in plain English, gone to the bad.”
-
-“Well, listen to this.” Villiers told Clarke the story he had heard from Austin.
-
-===Chinese===
-
-“整桩事都非同寻常。你知道我的脾性；我在街上眼睛总是睁着的；这些年我撞见过的怪人怪案也不少，可这一件，我看盖了帽了。约莫三个月前，一个难受的冬夜，我从一家餐馆出来；晚饭吃得极好，还有一瓶好基安蒂；我在人行道上站了片刻，想着伦敦的街巷和街巷上来往的人群，藏着怎样的神秘。一瓶红酒是助长这类玄想的，克拉克；我正想入非非，冷不防被一个乞丐打断了——他到了我背后，照例哀告起来。我当然回头一看；这乞丐原来是我一位老朋友剩下的那点人形，一个叫赫伯特的。我问他怎么落到这般凄惨的田地，他讲给我听。我们在苏荷区一条又长又黑的街上走来走去，我听了他讲的故事。他说他娶了一个年轻漂亮、比他小好几岁的姑娘，照他的说法，她把他的身和灵都腐蚀了。细节他不肯讲；他说他不敢；他所见所闻的，日夜缠着他；我一看他的脸，就知道他句句是实话。那人身上有一样什么，叫我发冷。为什么，我说不上；可它在那儿。我给了他一点钱，打发他走了；我向你担保，他一走，我长长倒抽了一口气。他好像能把人的血冻住。”
-
-“这一切是不是有点想入非非了，维利尔斯？我看那可怜人是结了一门冒失的亲，用一句大白话说，堕落了。”
-
-“呃，那听听这个。”维利尔斯把从奥斯汀那里听来的故事讲给克拉克。
-
-===Original===
-
-“You see,” he concluded, “there can be but little doubt that this Mr. Blank, whoever he was, died of sheer terror; he saw something so awful, so terrible, that it cut short his life. And what he saw, he most certainly saw in that house, which, somehow or other, had got a bad name in the neighbourhood. I had the curiosity to go and look at the place for myself. It’s a saddening kind of street; the houses are old enough to be mean and dreary, but not old enough to be quaint. As far as I could see most of them are let in lodgings, furnished and unfurnished, and almost every door has three bells to it. Here and there the ground floors have been made into shops of the commonest kind; it’s a dismal street in every way. I found Number 20 was to let, and I went to the agent’s and got the key. Of course I should have heard nothing of the Herberts in that quarter, but I asked the man, fair and square, how long they had left the house, and whether there had been other tenants in the meanwhile. He looked at me queerly for a minute, and told me the Herberts had left immediately after the unpleasantness, as he called it, and since then the house had been empty.”
-
-Mr. Villiers paused for a moment.
-
-===Chinese===
-
-“你瞧，”他收尾道，“几乎无可怀疑：这位某甲先生，不管他是谁，死于纯粹的恐怖；他看见了什么可怕至极的东西，把性命一下子截断了。而他所看见的，十有八九是在那所宅子里看见的——那宅子不知怎么在左近落了个坏名声。我一时好奇，亲自跑去看了那地方。那是条叫人丧气的街；房子老得寒碜凄凉，又还没老出古趣。看去大半都分间出租，带家具不带家具的都有，几乎每扇门上三个门铃。这里那里，底层改成了顶平常的小铺子；从哪头看都是条阴惨的街。我见二十号挂着招租，就到经纪人那里取了钥匙。那方面自然听不到赫伯特家的消息；可我直截了当问那人：他们搬走多久了，中间有没有别的租客。他古怪地看了我一分钟，说赫伯特家在那桩‘不愉快’——他的说法——之后立刻搬了，此后房子一直空着。”
-
-维利尔斯先生顿了顿。
-
-===Original===
-
-“I have always been rather fond of going over empty houses; there’s a sort of fascination about the desolate empty rooms, with the nails sticking in the walls, and the dust thick upon the windowsills. But I didn’t enjoy going over Number 20, Paul Street. I had hardly put my foot inside the passage before I noticed a queer, heavy feeling about the air of the house. Of course all empty houses are stuffy, and so forth, but this was something quite different; I can’t describe it to you, but it seemed to stop the breath. I went into the front room and the back room, and the kitchens downstairs; they were all dirty and dusty enough, as you would expect, but there was something strange about them all. I couldn’t define it to you, I only know I felt queer. It was one of the rooms on the first floor, though, that was the worst. It was a largish room, and once on a time the paper must have been cheerful enough, but when I saw it, paint, paper, and everything were most doleful. But the room was full of horror; I felt my teeth grinding as I put my hand on the door, and when I went in, I thought I should have fallen fainting to the floor. However, I pulled myself together, and stood against the end wall, wondering what on earth there could be about the room to make my limbs tremble, and my heart beat as if I were at the hour of death. In one corner there was a pile of newspapers littered about on the floor, and I began looking at them; they were papers of three or four years ago, some of them half torn, and some crumpled as if they had been used for packing. I turned the whole pile over, and amongst them I found a curious drawing; I will show it you presently. But I couldn’t stay in the room; I felt it was overpowering me. I was thankful to come out, safe and sound, into the open air. People stared at me as I walked along the street, and one man said I was drunk. I was staggering about from one side of the pavement to the other, and it was as much as I could do to take the key back to the agent and get home. I was in bed for a week, suffering from what my doctor called nervous shock and exhaustion. One of those days I was reading the evening paper, and happened to notice a paragraph headed: ‘Starved to Death.’ It was the usual style of thing; a model lodging-house in Marylebone, a door locked for several days, and a dead man in his chair when they broke in.
-
-===Chinese===
-
-“我一向挺爱看空房子；荒凉的空屋子自有一种迷人的地方：钉子留在墙上，窗台上积着厚灰。可保罗街二十号，我逛得毫无乐趣。脚还没踏进门厅，我就觉出这宅子的空气里有种古怪的沉重。空房子当然都闷，等等；可这个全然是另一路；我没法对你描述，它像是截住人的呼吸。我看了前屋后屋，楼下的厨房；都够脏够灰的，意料中事；可它们个个有一样说不出的怪。我给你下不了定义；我只知道我觉得不对劲。最糟的是二楼的一间屋子。那是间挺大的屋子，墙纸从前想必也鲜亮过；可我见到时，漆、纸、样样都灰败透了。可那屋子盛满了恐怖；我的手刚搭上门，牙齿就咬得咯咯响；一进去，我险些当场晕倒在地板上。好在我撑住了，靠住尽头的墙站着，纳闷这屋子到底有什么，叫我四肢发抖、心跳得像到了大限的时辰。一个角落里，地上散着一堆报纸；我翻看起来：是三四年前的报纸，有的撕掉一半，有的揉成一团，像包过东西。我把整堆翻了个底朝天，在里头发现一幅古怪的画；回头我拿给你看。可我待不住；我觉得它压得我受不了。能全身而退、走回露天地里，我谢天谢地。沿街走的时候人都盯着我看，还有一个说我是醉鬼。我在人行道上从这边晃到那边，把钥匙还回经纪人那儿、再回到家，已经用尽了我的力气。我在床上躺了一个星期，医生管那叫神经休克加衰竭。那些天里的一天，我在读晚报，碰巧注意到一段标题：《饿死》。老一套的路数：马里波恩一家模范公寓，房门锁了好几天，破门而入时，人已经死在椅子里。
-
-===Original===
-
-‘The deceased,’ said the paragraph, ‘was known as Charles Herbert, and is believed to have been once a prosperous country gentleman. His name was familiar to the public three years ago in connection with the mysterious death in Paul Street, Tottenham Court Road, the deceased being the tenant of the house Number 20, in the area of which a gentleman of good position was found dead under circumstances not devoid of suspicion.’ A tragic ending, wasn’t it? But after all, if what he told me were true, which I am sure it was, the man’s life was all a tragedy, and a tragedy of a stranger sort than they put on the boards.”
-
-“And that is the story, is it?” said Clarke musingly.
-
-“Yes, that is the story.”
-
-“Well, really, Villiers, I scarcely know what to say about it. There are, no doubt, circumstances in the case which seem peculiar, the finding of the dead man in the area of Herbert’s house, for instance, and the extraordinary opinion of the physician as to the cause of death; but, after all, it is conceivable that the facts may be explained in a straightforward manner. As to your own sensations, when you went to see the house, I would suggest that they were due to a vivid imagination; you must have been brooding, in a semiconscious way, over what you had heard. I don’t exactly see what more can be said or done in the matter; you evidently think there is a mystery of some kind, but Herbert is dead; where then do you propose to look?”
-
-“I propose to look for the woman; the woman whom he married. *She* is the mystery.”
-
-The two men sat silent by the fireside; Clarke secretly congratulating himself on having successfully kept up the character of advocate of the commonplace, and Villiers wrapt in his gloomy fancies.
-
-“I think I will have a cigarette,” he said at last, and put his hand in his pocket to feel for the cigarette-case.
-
-“Ah!” he said, starting slightly, “I forgot I had something to show you. You remember my saying that I had found a rather curious sketch amongst the pile of old newspapers at the house in Paul Street? Here it is.”
-
-===Chinese===
-
-“‘死者’，那段文字说，‘名查尔斯·赫伯特，据说曾是殷实的乡绅。三年前，他的名字因托特纳姆法院路保罗街那桩神秘的死亡案而为公众所熟悉：死者即二十号的租客，一位身分很好的绅士被发现死在该宅地下室前坑内，情形殊属可疑。’一个悲惨的收场，是不是？可说到底，倘若他对我讲的是真的——我确信是真的——这个人的一生本就是一出悲剧，而且比戏台上演的那一种奇怪得多。”
-
-“这就是那个故事，是吗？”克拉克若有所思地说。
-
-“是，就是那个故事。”
-
-“唉，说真的，维利尔斯，我简直不知道说什么好。案子里的情形，无疑有几处显得特别：死在赫伯特家地下室坑里的那人；医师对死因的那份离奇意见。可归根结底，这些事实未必不能有一番直截了当的解释。至于你去看房子时的那些感觉，我的看法是：那是生动的想象所致；你一定是半意识地把你听来的事在心里翻来覆去。我看不出这件事还有什么可说、可做的；你显然觉得这里面有一重什么谜，可赫伯特已经死了；那你打算上哪儿找去？”
-
-“我打算找那女人；他娶的那个女人。她才是谜。”
-
-两人靠着炉火默默坐着；克拉克暗自庆幸，庆幸自己把凡俗辩护人的角色扮演到底；维利尔斯沉在他阴郁的玄想里。
-
-“我想抽支烟，”他终于说，把手伸进口袋摸烟盒。
-
-“啊！”他微微一惊，“忘了，我有个东西要给你看。还记得我说过，在保罗街那堆旧报纸里找到一幅相当古怪的速写吗？喏。”
-
-===Original===
-
-Villiers drew out a small thin parcel from his pocket. It was covered with brown paper, and secured with string, and the knots were troublesome. In spite of himself Clarke felt inquisitive; he bent forward on his chair as Villiers painfully undid the string, and unfolded the outer covering. Inside was a second wrapping of tissue, and Villiers took it off and handed the small piece of paper to Clarke without a word.
-
-There was dead silence in the room for five minutes or more; the two men sat so still that they could hear the ticking of the tall old-fashioned clock that stood outside in the hall, and in the mind of one of them the slow monotony of sound woke up a far, far memory. He was looking intently at the small pen-and-ink sketch of the woman’s head; it had evidently been drawn with great care, and by a true artist, for the woman’s soul looked out of the eyes, and the lips were parted with a strange smile. Clarke gazed still at the face; it brought to his memory one summer evening long ago; he saw again the long lovely valley, the river winding between the hills, the meadows and the cornfields, the dull red sun, and the cold white mist rising from the water. He heard a voice speaking to him across the waves of many years, and saying, “Clarke, Mary will see the God Pan!” and then he was standing in the grim room beside the doctor, listening to the heavy ticking of the clock, waiting and watching, watching the figure lying on the green chair beneath the lamplight. Mary rose up, and he looked into her eyes, and his heart grew cold within him.
-
-“Who is this woman?” he said at last. His voice was dry and hoarse.
-
-“That is the woman whom Herbert married.”
-
-Clarke looked again at the sketch; it was not Mary after all. There certainly was Mary’s face, but there was something else, something he had not seen on Mary’s features when the white-clad girl entered the laboratory with the doctor, nor at her terrible awakening, nor when she lay grinning on the bed. Whatever it was, the glance that came from those eyes, the smile on the full lips, or the expression of the whole face, Clarke shuddered before it in his inmost soul, and thought, unconsciously, of Dr. Phillips’s words, “the most vivid presentment of evil I have ever seen.” He turned the paper over mechanically in his hand and glanced at the back.
-
-===Chinese===
-
-维利尔斯从口袋里掏出一个小小的薄纸包。牛皮纸包着，绳子捆着，绳结难解。克拉克不由自主地好奇起来；维利尔斯费力地解绳、揭外包纸时，他在椅子上探身向前。里头还有一层薄棉纸；维利尔斯揭掉，一言不发把那一小张纸递给克拉克。
-
-屋里死寂了五分钟上下；两人坐得那样静，听得见门厅里那座高高的老式挂钟的滴答；其中一人心里，这单调迟缓的声响唤醒了一段遥远又遥远的记忆。他专注地望着那幅小小的钢笔速写，一个女人的头；显然画得极用心，出自行家之手，因为那女人的灵魂从眼睛里望出来，嘴唇微张，含一个古怪的笑。克拉克仍盯着那张脸；它把他带回多年前一个夏天的傍晚；他又看见那条绵长可爱的山谷，山间蜿蜒的河，草场和麦田，暗红的太阳，水上升起的冷白雾气。他听见一个声音隔着许多年的波涛对他说话：“克拉克，玛丽要看见潘神了！”随后他又站在那间阴森的屋子里，在医生身旁，听着挂钟沉重的滴答，等着、望着，望着躺在灯下绿椅上的身影。玛丽坐起来了，他望进她的眼睛，他的心在腔子里凉了下去。
-
-“这女人是谁？”他终于说。嗓音干哑。
-
-“就是赫伯特娶的那个女人。”
-
-克拉克又看那速写；到底不是玛丽。那确是玛丽的脸，可还有别的什么，一样他没在玛丽脸上见过的东西——无论白裙姑娘随医生走进实验室时，无论她那场可怕的苏醒，还是她叨着嘴躺在床上的时候。不管它是什么——那双眼睛里投来的那一瞥，饱满嘴唇上的那个笑，或是整张脸上的神情——克拉克在灵魂最深处对它打了个寒噤，不自觉地想起菲利普斯医生的话：“我平生所见对邪恶最生动的呈现。”他机械地把手里的纸翻过来，朝背面看了一眼。
-
-===Original===
-
-“Good God! Clarke, what is the matter? You are as white as death.”
-
-Villiers had started wildly from his chair, as Clarke fell back with a groan, and let the paper drop from his hands.
-
-“I don’t feel very well, Villiers, I am subject to these attacks. Pour me out a little wine; thanks, that will do. I shall feel better in a few minutes.”
-
-Villiers picked up the fallen sketch and turned it over as Clarke had done.
-
-“You saw that?” he said. “That’s how I identified it as being a portrait of Herbert’s wife, or I should say his widow. How do you feel now?”
-
-“Better, thanks, it was only a passing faintness. I don’t think I quite catch your meaning. What did you say enabled you to identify the picture?”
-
-“This word﻿—‘Helen’﻿—written on the back. Didn’t I tell you her name was Helen? Yes; Helen Vaughan.”
-
-Clarke groaned; there could be no shadow of doubt.
-
-“Now, don’t you agree with me,” said Villiers, “that in the story I have told you tonight, and in the part this woman plays in it, there are some very strange points?”
-
-“Yes, Villiers,” Clarke muttered, “it is a strange story indeed; a strange story indeed. You must give me time to think it over; I may be able to help you or I may not. Must you be going now? Well, good night, Villiers, good night. Come and see me in the course of a week.”
-
-===Chinese===
-
-“天哪！克拉克，怎么了？你白得像死人。”
-
-克拉克一声呻吟仰倒下去，纸从手里落下，维利尔斯猛地从椅子上跳起来。
-
-“我不大舒服，维利尔斯；我这毛病常犯。给我倒一点酒；谢谢，这就行了。过几分钟就好。”
-
-维利尔斯拾起落下的速写，照克拉克那样翻过来。
-
-“你看见啦？”他说，“我就是凭这个认出它是赫伯特太太——或者该说他的遗孀——的画像的。这会儿好些了吗？”
-
-“好些了，谢谢；只是一阵子发晕。我怕没听懂你的意思。你说，是什么叫你认出了这张画？”
-
-“这个字——‘海伦’——写在背面。我不是告诉过你她叫海伦吗？对；海伦·沃恩。”
-
-克拉克哼了一声；再没有一丝怀疑的余地了。
-
-“那么你不赞成我吗，”维利尔斯说，“今晚我讲给你的这个故事里，在这女人扮演的角色里，有几处顶古怪的地方？”
-
-“是，维利尔斯，”克拉克喃喃道，“确实是个古怪的故事；确实古怪。你得容我点时间想一想；我兴许帮得上你，也兴许帮不上。这就要走吗？好吧，晚安，维利尔斯，晚安。过一星期来看我。”
-
-## V / V
-
-## V /
-
-## V / 
-===Original===
-
-The Letter of Advice
-
-“Do you know, Austin,” said Villiers, as the two friends were pacing sedately along Piccadilly one pleasant morning in May, “do you know I am convinced that what you told me about Paul Street and the Herberts is a mere episode in an extraordinary history? I may as well confess to you that when I asked you about Herbert a few months ago I had just seen him.”
-
-“You had seen him? Where?”
-
-“He begged of me in the street one night. He was in the most pitiable plight, but I recognized the man, and I got him to tell me his history, or at least the outline of it. In brief, it amounted to this﻿—he had been ruined by his wife.”
-
-“In what manner?”
-
-“He would not tell me; he would only say that she had destroyed him, body and soul. The man is dead now.”
-
-“And what has become of his wife?”
-
-“Ah, that’s what I should like to know, and I mean to find her sooner or later. I know a man named Clarke, a dry fellow, in fact a man of business, but shrewd enough. You understand my meaning; not shrewd in the mere business sense of the word, but a man who really knows something about men and life. Well, I laid the case before him, and he was evidently impressed. He said it needed consideration, and asked me to come again in the course of a week. A few days later I received this extraordinary letter.”
-
-Austin took the envelope, drew out the letter, and read it curiously. It ran as follows:﻿—
-
-“My dear Villiers﻿—I have thought over the matter on which you consulted me the other night, and my advice to you is this. Throw the portrait into the fire, blot out the story from your mind. Never give it another thought, Villiers, or you will be sorry. You will think, no doubt, that I am in possession of some secret information, and to a certain extent that is the case. But I only know a little; I am like a traveller who has peered over an abyss, and has drawn back in terror. What I know is strange enough and horrible enough, but beyond my knowledge there are depths and horrors more frightful still, more incredible than any tale told of winter nights about the fire. I have resolved, and nothing shall shake that resolve, to explore no whit farther, and if you value your happiness you will make the same determination.
-
-“Come and see me by all means; but we will talk on more cheerful topics than this.”
-
-Austin folded the letter methodically, and returned it to Villiers.
-
-===Chinese===
-
-勸诫书
-
-“你知道吗，奥斯汀，”五月里一个晴朗的上午，两位朋友沿着皮卡迪利从容踱步，维利尔斯说，“你知道吗，我如今确信，你对我讲的保罗街和赫伯特家的事，不过是一部离奇历史里的一小段。不妨对你招认：几个月前我问起赫伯特的时候，我刚见过他。”
-
-“你见过他？在哪儿？”
-
-“一天夜里他在街上向我乞讨。他落到顶可怜的境地，可我认出了这个人，也让他说出了他的来历——至少一个轮廓。简单说，事情就是这样：他是叫他太太毁了的。”
-
-“怎么个毁法？”
-
-“他不肯对我说；他只说，她毁了他的身和灵。这人如今死了。”
-
-“他太太后来怎样了？”
-
-“啊，这正是我想知道的，我也打定主意早晚要找到她。我认得一个叫克拉克的人，一个干巴巴的人，说白了是个生意人，可精明得很。你懂我的意思；不是生意经上那种精明，而是个真正懂得人、懂得生活的人。我把案子摆在他面前，他分明被打动了。他说这事需要考虑，叫我过一星期再去。几天后我收到了这封离奇的信。”
-
-奥斯汀接过信封，抽出信，好奇地读起来。信是这样写的：——
-
-“亲爱的维利尔斯——前晚你请教我的事，我已想过了；我的忠告是：把那张画像扔进火里，把这故事从心里抹掉。再不要去想它，维利尔斯，不然你要后悔的。你无疑会以为我握有什么秘密消息；在某种程度上，确是这样。可我只知道一点点；我像一个旅人，往深渊里张了一眼，便吓退了回来。我所知道的事，已经够奇怪、够可怕；而在我所知之外，还有更吓人、更不可信的深与恐怖，比冬夜里围炉讲的任何故事都甚。我已立定主意——什么也动摇不了这主意——绝不再多探一寸；你若还看重你的幸福，也下同样的决心吧。
-
-“千万来看我；不过咱们谈些比这愉快的话题。”
-
-奥斯汀有条不紊地把信折好，还给维利尔斯。
-
-===Original===
-
-“It is certainly an extraordinary letter,” he said; “what does he mean by the portrait?”
-
-“Ah! I forgot to tell you I have been to Paul Street and have made a discovery.”
-
-Villiers told his story as he had told it to Clarke, and Austin listened in silence. He seemed puzzled.
-
-“How very curious that you should experience such an unpleasant sensation in that room!” he said at length. “I hardly gather that it was a mere matter of the imagination; a feeling of repulsion, in short.”
-
-“No, it was more physical than mental. It was as if I were inhaling at every breath some deadly fume, which seemed to penetrate to every nerve and bone and sinew of my body. I felt racked from head to foot, my eyes began to grow dim; it was like the entrance of death.”
-
-“Yes, yes, very strange, certainly. You see, your friend confesses that there is some very black story connected with this woman. Did you notice any particular emotion in him when you were telling your tale?”
-
-“Yes, I did. He became very faint, but he assured me that it was a mere passing attack to which he was subject.”
-
-“Did you believe him?”
-
-“I did at the time, but I don’t now. He heard what I had to say with a good deal of indifference, till I showed him the portrait. It was then he was seized with the attack of which I spoke. He looked ghastly, I assure you.”
-
-“Then he must have seen the woman before. But there might be another explanation; it might have been the name, and not the face, which was familiar to him. What do you think?”
-
-“I couldn’t say. To the best of my belief it was after turning the portrait in his hands that he nearly dropped from his chair. The name, you know, was written on the back.”
-
-“Quite so. After all, it is impossible to come to any resolution in a case like this. I hate melodrama, and nothing strikes me as more commonplace and tedious than the ordinary ghost story of commerce; but really, Villiers, it looks as if there were something very queer at the bottom of all this.”
-
-===Chinese===
-
-“这确实是封离奇的信，”他说；“他说画像是什么意思？”
-
-“啊！忘了告诉你，我去过保罗街，还有过一个发现。”
-
-维利尔斯把对克拉克讲过的故事又讲了一遍，奥斯汀默默听着。他像是给难住了。
-
-“你会在那间屋子里生出那样不快的感觉，真是古怪极了！”他终于说。“我听下来，那不是单纯的想象；一句话，是一种憎厌之感。”
-
-“不，那更偏于身体，不偏于心。就像我每吸一口气都吸进某种致命的烟气，它仿佛渗进我全身每一条神经、每一根骨头、每一根筋。我觉得从头到脚都被拆散了；眼睛开始发黑；那像死亡进场。”
-
-“是，是，实在奇怪。你瞧，你的朋友招认了，这女人牵着一桩顶黑的故事。你讲故事的时候，留意他有什么特别的情绪吗？”
-
-“留意了。他变得非常虚弱；可他向我担保，那不过是他的老毛病，一阵就过去。”
-
-“你信了他？”
-
-“当时信了；现在不了。我讲这件事的时候，他一直相当冷淡地听着，直到我把画像拿给他看。就是那时他犯了我说的那阵毛病。他面目惨白，我向你担保。”
-
-“那么他一定从前见过那女人。不过也可能另有一解：叫他眼熟的不是脸，兴许是名字。你怎么看？”
-
-“说不好。我记得清楚，他是在手里翻过那画像之后，才差点从椅子上跌下来的。你知道，名字写在背面。”
-
-“正是。说到底，这样的案子没法下任何决断。我讨厌情节剧；在我看来，买卖行里的寻常鬼故事最平庸乏味不过；可是说真的，维利尔斯，这一切底下，看着真像埋着什么顶邪的东西。”
-
-===Original===
-
-The two men had, without noticing it, turned up Ashley Street, leading northward from Piccadilly. It was a long street, and rather a gloomy one, but here and there a brighter taste had illuminated the dark houses with flowers, and gay curtains, and a cheerful paint on the doors. Villiers glanced up as Austin stopped speaking, and looked at one of these houses; geraniums, red and white, drooped from every sill, and daffodil-coloured curtains were draped back from each window.
-
-“It looks cheerful, doesn’t it?” he said.
-
-“Yes, and the inside is still more cheery. One of the pleasantest houses of the season, so I have heard. I haven’t been there myself, but I’ve met several men who have, and they tell me it’s uncommonly jovial.”
-
-“Whose house is it?”
-
-“A Mrs. Beaumont’s.”
-
-“And who is she?”
-
-“I couldn’t tell you. I have heard she comes from South America, but, after all, who she is is of little consequence. She is a very wealthy woman, there’s no doubt of that, and some of the best people have taken her up. I hear she has some wonderful claret, really marvellous wine, which must have cost a fabulous sum. Lord Argentine was telling me about it; he was there last Sunday evening. He assures me he has never tasted such a wine, and Argentine, as you know, is an expert. By the way, that reminds me, she must be an oddish sort of woman, this Mrs. Beaumont. Argentine asked her how old the wine was, and what do you think she said? ‘About a thousand years, I believe.’ Lord Argentine thought she was chaffing him, you know, but when he laughed she said she was speaking quite seriously, and offered to show him the jar. Of course, he couldn’t say anything more after that; but it seems rather antiquated for a beverage, doesn’t it? Why, here we are at my rooms. Come in, won’t you?”
-
-“Thanks, I think I will. I haven’t seen the curiosity-shop for some time.”
-
-It was a room furnished richly, yet oddly, where every chair and bookcase and table, and every rug and jar and ornament seemed to be a thing apart, preserving each its own individuality.
-
-“Anything fresh lately?” said Villiers after a while.
-
-“No; I think not; you saw those queer jugs, didn’t you? I thought so. I don’t think I have come across anything for the last few weeks.”
-
-===Chinese===
-
-两人不知不觉拐上了阿什利街——从皮卡迪利往北去的一条长街。街颇阴沉，可这里那里，一点较明快的趣味用花、鲜明的窗帘、门上爽利的油漆，把暗房子照亮了。奥斯汀住口时，维利尔斯抬头望了其中一所：天竺葵，红的白的，从每道窗台垂下，葵花黄色的窗帘从每扇窗口挽起。
-
-“看着真亮堂，是不是？”他说。
-
-“是，里头更欢。这一季顶热闹的人家之一，我听说。我自己没去过；可我遇见好几个去过的人，都说那儿快活得不得了。”
-
-“谁家的宅子？”
-
-“一位博蒙特太太的。”
-
-“她是什么人？”
-
-“说不上。听说她从南美来；不过说到底，她是谁无关紧要。她是个非常有钱的女人，这无可怀疑；有些顶上等的人也捧她。听说她有些奇妙的红酒，真正神妙的酒，价钱必定骇人。阿真廷勋爵还同我讲起过；上星期天晚上他在那儿。他向我担保，那样的酒他从未尝过；而阿真廷，你知道，是个行家。对了，这倒提醒我：这位博蒙特太太准是个有点古怪的女人。阿真廷问她那酒有多少年头，你猜她说什么？‘我想，约莫一千年吧。’阿真廷勋爵当她打趣，你懂的；可他一笑，她说她说的是正经话，还要领他去看那坛子。这话之后他自然没的可说了；不过当一样饮品，这也太陈了些，是不是？瞧，到我寓所了。进来坐坐？”
-
-“谢谢，正好。有些日子没见你这古玩铺了。”
-
-那是一间陈设富丽而又古怪的屋子；每一把椅子、每一个书柜、每一张桌子，每一方地毯、每一只罐子、每一件摆设，都像是各自为政的一件东西，各守各的性子。
-
-“近来有什么新鲜货？”过了一会儿维利尔斯说。
-
-“没有；我想没有。那几只怪壶你见过吧？我就知道。这几个星期我看是没碰上什么。”
-
-===Original===
-
-Austin glanced round the room from cupboard to cupboard, from shelf to shelf, in search of some new oddity. His eyes fell at last on an old chest, pleasantly and quaintly carved, which stood in a dark corner of the room.
-
-“Ah,” he said, “I was forgetting, I have got something to show you.” Austin unlocked the chest, drew out a thick quarto volume, laid it on the table, and resumed the cigar he had put down.
-
-“Did you know Arthur Meyrick the painter, Villiers?”
-
-“A little; I met him two or three times at the house of a friend of mine. What has become of him? I haven’t heard his name mentioned for some time.”
-
-“He’s dead.”
-
-“You don’t say so! Quite young, wasn’t he?”
-
-“Yes; only thirty when he died.”
-
-“What did he die of?”
-
-“I don’t know. He was an intimate friend of mine, and a thoroughly good fellow. He used to come here and talk to me for hours, and he was one of the best talkers I have met. He could even talk about painting, and that’s more than can be said of most painters. About eighteen months ago he was feeling rather overworked, and partly at my suggestion he went off on a sort of roving expedition, with no very definite end or aim about it. I believe New York was to be his first port, but I never heard from him. Three months ago I got this book, with a very civil letter from an English doctor practising at Buenos Aires, stating that he had attended the late Mr. Meyrick during his illness, and that the deceased had expressed an earnest wish that the enclosed packet should be sent to me after his death. That was all.”
-
-“And haven’t you written for further particulars?”
-
-“I have been thinking of doing so. You would advise me to write to the doctor?”
-
-“Certainly. And what about the book?”
-
-“It was sealed up when I got it. I don’t think the doctor had seen it.”
-
-“It is something very rare? Meyrick was a collector, perhaps?”
-
-“No, I think not, hardly a collector. Now, what do you think of those Ainu jugs?”
-
-“They are peculiar, but I like them. But aren’t you going to show me poor Meyrick’s legacy?”
-
-“Yes, yes, to be sure. The fact is, it’s rather a peculiar sort of thing, and I haven’t shown it to anyone. I wouldn’t say anything about it if I were you. There it is.”
-
-Villiers took the book, and opened it at haphazard.
-
-“It isn’t a printed volume then?” he said.
-
-“No. It is a collection of drawings in black and white by my poor friend Meyrick.”
-
-===Chinese===
-
-奥斯汀在屋里从柜到柜、从架到架扫视，寻摸什么新的稀罕。他的目光末了落在一口旧箱上，雕工古雅可爱，立在屋子一个暗角里。
-
-“啊，”他说，“我倒忘了，我有个东西给你看。”奥斯汀开了锁，从箱里抱出一册厚厚的四开本，放在桌上，重新拿起掠下的雪茄。
-
-“你认识画家阿瑟·梅里克吗，维利尔斯？”
-
-“略识；在我一个朋友家里碰见过他两三回。他怎么了？有些时候没听人提起他的名字了。”
-
-“他死了。”
-
-“不会吧！还年轻，不是吗？”
-
-“是；死时才三十。”
-
-“死于什么？”
-
-“不知道。他是我的至交，一个彻头彻尾的好人。他常到这儿来，同我一谈几个钟头；他是我见过的一等一的谈客。他连绘画都谈得来——这可是多数画家办不到的。约十八个月前，他自觉操劳过度，一半也是我的主意，出门做了一趟漫游，没有什么明确的目的地。我记得纽约该是他的第一站；可他再没有音信。三个月前我收到这部书，附着一封客客气气的信，写信的是一位在布宜诺斯艾利斯行医的英国医生，说他曾诊治已故的梅里克先生，死者郑重表示，望身后将附件寄给我。就这些。”
-
-“你没去信细问吗？”
-
-“一直想去。你看我该给那位医生写吗？”
-
-“当然。这书呢？”
-
-“寄来时是封着的。我想那医生没看过。”
-
-“是顶稀罕的东西？梅里克是个收藏家？”
-
-“不，我看不是，算不得收藏家。嗳，你看那对阿伊努人的壶怎么样？”
-
-“有特色，我喜欢。可你不给我看可怜的梅里克的遗物了？”
-
-“看，看，当然。实情是，这东西有点特别，我没给任何人看过。是我的话，你什么都别说。喏。”
-
-维利尔斯接过书，信手翻开。
-
-“不是印的书？”他说。
-
-“不是。是我可怜的朋友梅里克的一册黑白素描。”
-
-===Original===
-
-Villiers turned to the first page, it was blank; the second bore a brief inscription, which he read:
-
-*Silet per diem universus, nec sine horrore secretus est; lucet nocturnis ignibus, chorus Aegipanum undique personatur: audiuntur et cantus tibiarum, et tinnitus cymbalorum per oram maritimam.*
-
-On the third page was a design which made Villiers start and look up at Austin; he was gazing abstractedly out of the window. Villiers turned page after page, absorbed, in spite of himself, in the frightful Walpurgis Night of evil, strange monstrous evil, that the dead artist had set forth in hard black and white. The figures of Fauns and Satyrs and Ægipans danced before his eyes, the darkness of the thicket, the dance on the mountaintop, the scenes by lonely shores, in green vineyards, by rocks and desert places, passed before him: a world before which the human soul seemed to shrink back and shudder. Villiers whirled over the remaining pages; he had seen enough, but the picture on the last leaf caught his eye, as he almost closed the book.
-
-“Austin!”
-
-“Well, what is it?”
-
-“Do you know who that is?”
-
-It was a woman’s face, alone on the white page.
-
-“Know who it is? No, of course not.”
-
-“I do.”
-
-“Who is it?”
-
-“It is Mrs. Herbert.”
-
-“Are you sure?”
-
-“I am perfectly certain of it. Poor Meyrick! He is one more chapter in her history.”
-
-“But what do you think of the designs?”
-
-“They are frightful. Lock the book up again, Austin. If I were you I would burn it; it must be a terrible companion even though it be in a chest.”
-
-“Yes, they are singular drawings. But I wonder what connection there could be between Meyrick and Mrs. Herbert, or what link between her and these designs?”
-
-“Ah, who can say? It is possible that the matter may end here, and we shall never know, but in my own opinion this Helen Vaughan, or Mrs. Herbert, is only the beginning. She will come back to London, Austin; depend upon it, she will come back, and we shall hear more about her then. I don’t think it will be very pleasant news.”
-
-===Chinese===
-
-维利尔斯翻到第一页，空白；第二页有一行简短的题辞，他读道：
-
-Silet per diem universus, nec sine horrore secretus est; lucet nocturnis ignibus, chorus Aegipanum undique personatur: audiuntur et cantus tibiarum, et tinnitus cymbalorum per oram maritimam.
-
-第三页上是一幅画，看得维利尔斯一惊，抬头望奥斯汀；对方正出神望着窗外。维利尔斯一页页翻下去，不由自主地沉进那死去的艺术家用刚劲的黑白铺陈出的一场恐怖的瓦尔普吉斯之夜——邪恶的、奇形怪状的邪恶。农牧神、山精、羊面神们的身影在他眼前起舞；丛林的幽暗、山顶的舞蹈、荒凉海岸边的场景、绿色的葡萄园里、岩畔和荒野，一一从他面前过去：一个使人的灵魂望而缩身战栗的世界。维利尔斯飞快翻完余下的页子；他看够了；可就在他几乎合上书时，末一页上的一幅画攫住了他的眼。
-
-“奥斯汀！”
-
-“嗯，怎么了？”
-
-“你知道那是谁吗？”
-
-那是一张女人的脸，独个儿印在白页上。
-
-“知道是谁？不，当然不知道。”
-
-“我知道。”
-
-“是谁？”
-
-“是赫伯特太太。”
-
-“你敢肯定？”
-
-“十拿十稳。可怜的梅里克！他又是她历史上的又一章。”
-
-“可你觉得这些画怎么样？”
-
-“骇人。把书锁回去吧，奥斯汀。我要是你，就烧了它；哪怕搁在箱底，它也是个可怕的伴当。”
-
-“是，这些素描确乎非凡。可我不明白，梅里克同赫伯特太太之间能有什么牵连；她同这些画又有什么相干？”
-
-“啊，谁说得准？事情也许到此为止，我们永远不会知道；可依我的看法，这个海伦·沃恩，或者说赫伯特太太，只是个开头。她会回伦敦来的，奥斯汀；你放心，她会回来，那时我们还要听到她的新消息。我看那不会是什么愉快的消息。”
-
-## VI / VI
-
-## VI /
-
-## VI / 
-===Original===
-
-The Suicides
-
-Lord Argentine was a great favourite in London Society. At twenty he had been a poor man, decked with the surname of an illustrious family, but forced to earn a livelihood as best he could, and the most speculative of moneylenders would not have entrusted him with fifty pounds on the chance of his ever changing his name for a title, and his poverty for a great fortune. His father had been near enough to the fountain of good things to secure one of the family livings, but the son, even if he had taken orders, would scarcely have obtained so much as this, and moreover felt no vocation for the ecclesiastical estate. Thus he fronted the world with no better armour than the bachelor’s gown and the wits of a younger son’s grandson, with which equipment he contrived in some way to make a very tolerable fight of it. At twenty-five Mr. Charles Aubernoun saw himself still a man of struggles and of warfare with the world, but out of the seven who stood between him and the high places of his family three only remained. These three, however, were “good lives,” but yet not proof against the Zulu assegais and typhoid fever, and so one morning Aubernoun woke up and found himself Lord Argentine, a man of thirty who had faced the difficulties of existence, and had conquered. The situation amused him immensely, and he resolved that riches should be as pleasant to him as poverty had always been. Argentine, after some little consideration, came to the conclusion that dining, regarded as a fine art, was perhaps the most amusing pursuit open to fallen humanity, and thus his dinners became famous in London, and an invitation to his table a thing covetously desired. After ten years of lordship and dinners Argentine still declined to be jaded, still persisted in enjoying life, and by a kind of infection had become recognized as the cause of joy in others, in short, as the best of company. His sudden and tragical death therefore caused a wide and deep sensation. People could scarce believe it, even though the newspaper was before their eyes, and the cry of “Mysterious Death of a Nobleman” came ringing up from the street. But there stood the brief paragraph: “Lord Argentine was found dead this morning by his valet under distressing circumstances. It is stated that there can be no doubt that his lordship committed suicide, though no motive can be assigned for the act.
-
-===Chinese===
-
-自杀者们
-
-阿真廷勋爵是伦敦社交场上的大红人。二十岁时他还是个穷人，顶着一个显赫门第的姓，只好凭本事挣饭吃；再投机的放债人也不会押五十镑在他身上，赌他有朝一日把姓换成爵位、把穷换成巨富。他的父亲离那口名利泉还够近，替家里谋得了一份圣职；可这儿子，纵然领了圣品，恐怕连这个也捞不着，何况他对教士这一行毫无天命。就这样，他赤手空拳闯世界，全部的盔甲不过是学士袍和一个幼子之孙的机灵；凭这套行头，他居然打得有模有样。到二十五岁，查尔斯·奥伯农先生发现自己仍是个同世界苦斗的人；可挡在他和他家门高位之间的七个人，只剩三个了。这三个也都是“命硬”的，却终究挡不住祖鲁人的标枪和肠热病；于是一天早晨，奥伯农醒来，发现自己成了阿真廷勋爵——一个三十岁的人，闯过了生存的难关，而且闯赢了。这处境叫他乐不可支；他打定主意：钱要像穷的时候一样叫他受用。略一思量，阿真廷得出结论：把吃饭当作一门高雅艺术，多半是堕落的人类所能从事的最有趣的营生。于是他的晚宴在伦敦出了名，他餐桌上的请帖成了人人艳羡之物。做了十年勋爵、吃了十年晚宴，阿真廷仍不肯腻烦，仍坚持享受人生，而且像会传染似的，被公认为替别人制造快乐的原因，一句话，顶好的同伴。因此他的暴死引起了一场广泛而深重的轰动。人们几乎不能相信，虽然报纸就摆在眼前，“贵绅神秘死亡”的叫卖声从街上响上来。可短短一段文字明摆着：“阿真廷勋爵今晨被其贴身男仆发现死亡，情形令人痛心。据称毋庸置疑，勋爵系自尽，惟动机无从查考。
-
-===Original===
-
-The deceased nobleman was widely known in society, and much liked for his genial manner and sumptuous hospitality. He is succeeded by,” etc., etc.
-
-By slow degrees the details came to light, but the case still remained a mystery. The chief witness at the inquest was the dead nobleman’s valet, who said that the night before his death Lord Argentine had dined with a lady of good position, whose name was suppressed in the newspaper reports. At about eleven o’clock Lord Argentine had returned, and informed his man that he should not require his services till the next morning. A little later the valet had occasion to cross the hall and was somewhat astonished to see his master quietly letting himself out at the front door. He had taken off his evening clothes, and was dressed in a Norfolk coat and knickerbockers, and wore a low brown hat. The valet had no reason to suppose that Lord Argentine had seen him, and though his master rarely kept late hours, thought little of the occurrence till the next morning, when he knocked at the bedroom door at a quarter to nine as usual. He received no answer, and, after knocking two or three times, entered the room, and saw Lord Argentine’s body leaning forward at an angle from the bottom of the bed. He found that his master had tied a cord securely to one of the short bedposts, and, after making a running noose and slipping it round his neck, the unfortunate man must have resolutely fallen forward, to die by slow strangulation. He was dressed in the light suit in which the valet had seen him go out, and the doctor who was summoned pronounced that life had been extinct for more than four hours. All papers, letters, and so forth seemed in perfect order, and nothing was discovered which pointed in the most remote way to any scandal either great or small. Here the evidence ended; nothing more could be discovered. Several persons had been present at the dinner-party at which Lord Argentine had assisted, and to all these he seemed in his usual genial spirits. The valet, indeed, said he thought his master appeared a little excited when he came home, but he confessed that the alteration in his manner was very slight, hardly noticeable, indeed. It seemed hopeless to seek for any clue, and the suggestion that Lord Argentine had been suddenly attacked by acute suicidal mania was generally accepted.
-
-===Chinese===
-
-“故勋爵生前交游广阔，以其温厚的风度与豪奢的款客广受爱戴。其爵位由某某承袭”，等等，等等。
-
-细节慢慢地见了出来，案子却仍是谜。验尸的头号证人是死者的贴身男仆。他说，死前那晚，阿真廷勋爵同一位身分很好的太太共进晚餐，报纸上隐去了那位太太的名字。十一点钟上下，阿真廷勋爵回来了，吩咐仆人明早之前不必伺候。稍后，男仆有事穿过门厅，颇为惊讶地望见主人悄悄地从正门出去了。他脱了晚礼服，换上诺福克外套和短裤，戴一顶低低的棕色帽子。男仆没有理由以为勋爵看见了他；主人素来少有深夜外出的，所以他也没当回事，直到第二天早晨九点差一刻照例去敲卧房的门。没有应声；敲了两三回，他进了屋，看见阿真廷勋爵的身子从床脚俯坠下来。主人把一条绳子牢牢系在一根短短的床柱上，打好活结，套上脖颈，然后一定是不顾一切地朝前扑倒，在缓慢的勒扼里断的气。他身上还是男仆望见他出门时那身薄衣裳；请来的医生断定，死亡已超过四小时。一切文书信件井然有序，寻不出一丝一毫指向或大或小丑闻的迹象。证据到此为止；再查不出什么了。那晚席上好几位客人，人人见他兴致如常。男仆倒说，主人回家时像是有点兴奋；可他也承认，那变化极细微，几乎看不出来。寻线索看来无望；“阿真廷勋爵突发急性自杀狂”的说法便被普遍接受了。
-
-===Original===
-
-It was otherwise, however, when within three weeks, three more gentlemen, one of them a nobleman, and the two others men of good position and ample means, perished miserably in almost precisely the same manner. Lord Swanleigh was found one morning in his dressing-room, hanging from a peg affixed to the wall, and Mr. Collier-Stuart and Mr. Herries had chosen to die as Lord Argentine. There was no explanation in either case; a few bald facts; a living man in the evening, and a dead body with a black swollen face in the morning. The police had been forced to confess themselves powerless to arrest or to explain the sordid murders of Whitechapel; but before the horrible suicides of Piccadilly and Mayfair they were dumb-foundered, for not even the mere ferocity which did duty as an explanation of the crimes of the East End, could be of service in the West. Each of these men who had resolved to die a tortured shameful death was rich, prosperous, and to all appearances in love with the world, and not the acutest research could ferret out any shadow of a lurking motive in either case. There was a horror in the air, and men looked at one another’s faces when they met, each wondering whether the other was to be the victim of the fifth nameless tragedy. Journalists sought in vain in their scrapbooks for materials whereof to concoct reminiscent articles; and the morning paper was unfolded in many a house with a feeling of awe; no man knew when or where the blow would next light.
-
-A short while after the last of these terrible events, Austin came to see Mr. Villiers. He was curious to know whether Villiers had succeeded in discovering any fresh traces of Mrs. Herbert, either through Clarke or by other sources, and he asked the question soon after he had sat down.
-
-“No,” said Villiers, “I wrote to Clarke, but he remains obdurate, and I have tried other channels, but without any result. I can’t find out what became of Helen Vaughan after she left Paul Street, but I think she must have gone abroad. But to tell the truth, Austin, I haven’t paid very much attention to the matter for the last few weeks; I knew poor Herries intimately, and his terrible death has been a great shock to me, a great shock.”
-
-“I can well believe it,” answered Austin gravely; “you know Argentine was a friend of mine. If I remember rightly, we were speaking of him that day you came to my rooms.”
-
-===Chinese===
-
-可是不出三个星期，又有三位先生——一位勋爵，两位身分好、家道殷实的——几乎一模一样地惨死，事情就不是那样了。斯旺利勋爵一天早晨被发现吊死在更衣室墙上的挂钩上；科利尔-斯图尔特先生和赫里斯先生也选了阿真廷的死法。哪一案都没有解释；只有几条光秃秃的事实：晚上还是个活人，早晨就是一具黑肿了脸的死尸。白教堂那些腌臜的凶案，警察只好承认无力缉拿、无从解释；而在皮卡迪利和梅费尔这些可怕的自杀面前，他们更是目瞪口呆——因为连那种权当东区罪案解释的赤裸裸凶残，在西区也派不上用场。这几个下决心去受折磨、受羞辱而死的人，个个有钱、得意、看去热爱世界；再精明的侦查，也剜不出半点潜藏动机的影子。空气里弥漫着恐怖；人们见面时你看我的脸，我看你的脸，各自揣测对方会不会是第五桩无名惨剧的遭难者。新闻记者在剪报簿里白翻一阵，找不出可做怀旧文章的由头；多少人家怀着敬畏展开晨报；谁也不知道下一击何时落在何处。
-
-最后那桩惨事之后不久，奥斯汀来看维利尔斯先生。他急于知道维利尔斯有没有寻到赫伯特太太的新踪迹——无论是通过克拉克还是别的路子；一落座他便问了。
-
-“没有，”维利尔斯说，“我给克拉克去过信，他咬定不松口；别的路子我也试了，毫无结果。海伦·沃恩离开保罗街之后的下落，我查不出；我想她准是出国了。不过说老实话，奥斯汀，近几个星期我没在这件事上多用心思；可怜的赫里斯是我的至交，他惨死对我是个大打击，大打击。”
-
-“我完全相信，”奥斯汀郑重答道，“你知道，阿真廷是我的朋友。我没记错的话，那天你去我寓所，咱们正说起他来着。”
-
-===Original===
-
-“Yes; it was in connection with that house in Ashley Street, Mrs. Beaumont’s house. You said something about Argentine’s dining there.”
-
-“Quite so. Of course you know it was there Argentine dined the night before﻿—before his death.”
-
-“No, I haven’t heard that.”
-
-“Oh, yes; the name was kept out of the papers to spare Mrs. Beaumont. Argentine was a great favourite of hers, and it is said she was in a terrible state for some time after.”
-
-A curious look came over Villiers’s face; he seemed undecided whether to speak or not. Austin began again.
-
-“I never experienced such a feeling of horror as when I read the account of Argentine’s death. I didn’t understand it at the time, and I don’t now. I knew him well, and it completely passes my understanding for what possible cause he﻿—or any of the others for the matter of that﻿—could have resolved in cold blood to die in such an awful manner. You know how men babble away each other’s characters in London, you may be sure any buried scandal or hidden skeleton would have been brought to light in such a case as this; but nothing of the sort has taken place. As for the theory of mania, that is very well, of course, for the coroner’s jury, but everybody knows that it’s all nonsense. Suicidal mania is not smallpox.”
-
-Austin relapsed into gloomy silence. Villiers sat silent also, watching his friend. The expression of indecision still fleeted across his face; he seemed as if weighing his thoughts in the balance, and the considerations he was revolving left him still silent. Austin tried to shake off the remembrance of tragedies as hopeless and perplexed as the labyrinth of Dædalus, and began to talk in an indifferent voice of the more pleasant incidents and adventures of the season.
-
-“That Mrs. Beaumont,” he said, “of whom we were speaking, is a great success; she has taken London almost by storm. I met her the other night at Fulham’s; she is really a remarkable woman.”
-
-“You have met Mrs. Beaumont?”
-
-“Yes; she had quite a court around her. She would be called very handsome, I suppose, and yet there is something about her face which I didn’t like. The features are exquisite, but the expression is strange. And all the time I was looking at her, and afterwards, when I was going home, I had a curious feeling that that very expression was in some way or other familiar to me.”
-
-“You must have seen her in the Row.”
-
-===Chinese===
-
-“是；为着阿什利街那所宅子，博蒙特太太的宅子。你说到阿真廷在那儿吃过饭。”
-
-“正是。你当然知道，阿真廷死前那晚——就是在那儿用的餐。”
-
-“这我倒没听说。”
-
-“哦，是；报上隐去了名字，为的是顾全博蒙特太太。阿真廷是她的红人，据说此后有好一阵她伤得不轻。”
-
-维利尔斯脸上掠过一丝古怪的神色；他像是拿不定主意说不说。奥斯汀又开了口。
-
-“读到阿真廷的死讯时我起的那份恐怖，我从来没有经历过。当时不懂，如今也不懂。我同他相熟；他——或者说他们哪一个——究竟为了什么，能冷下心肠那样可怕地去死，全然出于我的理解。你知道伦敦的人怎样彼此嚼舌头；像这样一桩案子，任何埋着的丑闻、藏着的骷髅都保准会被翻出来；可这类事一桩也没有。至于狂症一说，验尸陪审团用用固然使得，人人却都知道全是胡说。自杀狂不是天花。”
-
-奥斯汀沉入阴郁的沉默。维利尔斯也默默坐着，望着朋友。那迟疑不决的神色仍在他脸上掠动；他像是把心思放在天平上掠量，掠量的结果仍叫他沉默。奥斯汀想抖脱那些如代达罗斯迷宫般无望而叫人迷惑的惨事的记忆，用淡漠的口吻谈起这一季比较愉快的种种遇合。
-
-“咱们说起的那位博蒙特太太，”他说，“大获成功；她差不多把伦敦一举拿下了。前些天晚上我在福尔汉姆家遇见她；她真是个不寻常的女人。”
-
-“你见过博蒙特太太？”
-
-“是；她跟前围着好一圈子人。该算很美吧，我想；可她脸上有一样我不喜欢的东西。眉目精美，神情古怪。我望着她的当儿，还有过后回家的路上，我一直有一种古怪的感觉：那副神情，不知怎么，我有些面熟。”
-
-“你准是在骑马道上见过她。”
-
-===Original===
-
-“No, I am sure I never set eyes on the woman before; it is that which makes it puzzling. And to the best of my belief I have never seen anybody like her; what I felt was a kind of dim far-off memory, vague but persistent. The only sensation I can compare it to, is that odd feeling one sometimes has in a dream, when fantastic cities and wondrous lands and phantom personages appear familiar and accustomed.”
-
-Villiers nodded and glanced aimlessly round the room, possibly in search of something on which to turn the conversation. His eyes fell on an old chest somewhat like that in which the artist’s strange legacy lay hid beneath a Gothic scutcheon.
-
-“Have you written to the doctor about poor Meyrick?” he asked.
-
-“Yes; I wrote asking for full particulars as to his illness and death. I don’t expect to have an answer for another three weeks or a month. I thought I might as well inquire whether Meyrick knew an Englishwoman named Herbert, and if so, whether the doctor could give me any information about her. But it’s very possible that Meyrick fell in with her at New York, or Mexico, or San Francisco; I have no idea as to the extent or direction of his travels.”
-
-“Yes, and it’s very possible that the woman may have more than one name.”
-
-“Exactly. I wish I had thought of asking you to lend me the portrait of her which you possess. I might have enclosed it in my letter to Dr. Matthews.”
-
-“So you might; that never occurred to me. We might send it now. Hark! What are those boys calling?”
-
-While the two men had been talking together a confused noise of shouting had been gradually growing louder. The noise rose from the eastward and swelled down Piccadilly, drawing nearer and nearer, a very torrent of sound; surging up streets usually quiet, and making every window a frame for a face, curious or excited. The cries and voices came echoing up the silent street where Villiers lived, growing more distinct as they advanced, and, as Villiers spoke, an answer rang up from the pavement:
-
-“The West End Horrors; Another Awful Suicide; Full Details!”
-
-Austin rushed down the stairs and bought a paper and read out the paragraph to Villiers as the uproar in the street rose and fell. The window was open and the air seemed full of noise and terror.
-
-===Chinese===
-
-“不，我敢保从前从没见过这女人；这正是叫人纳闷的地方。而且我相信，我从没见过像她的人；我那感觉像是一段模糊而执拗的、遥远的旧忆。能比的，只有人梦里有时有的那股怪劲：奇幻的城池、奇妙的国土、影子似的人物，都显得熟门熟路。”
-
-维利尔斯点点头，漫无目的地朝屋里四望，也许在找什么话头。他的目光落在一只旧箱上，同藏着那画家古怪遗物的箱子有几分相像，只是箱盖上多着一方哥特纹章。
-
-“可怜的梅里克的事，你给医生去信了吗？”他问。
-
-“去了；信上问了他病和死的详情。怕要三个星期到一个月才有回信。我想顺便问问梅里克认不认得一位姓赫伯特的英国女人；认得的话，医生能不能给我一点她的消息。可梅里克也很可能是在纽约、墨西哥或旧金山碰上她的；他漫游的路线和远近，我全然不知。”
-
-“是；这女人也完全可能有不止一个名字。”
-
-“正是。可惜我没想到叫你把那张画像借我。我本可以随信封给马修斯医生的。”
-
-“可不是；我竟没想到。现在也可以寄去。听！那些报童喊的什么？”
-
-两人说话这会儿，一片嚷嚷的声浪渐渐涨大。声音从东边起来，顺着皮卡迪利滚过来，越滚越近，简直是一股声的洪流；涌上素来安静的街道，叫每扇窗都框上一张脸，好奇的或激动的。喊声和嗓音涌上维利尔斯住的这条静街，越听越真；维利尔斯话音未落，人行道上响起一声回答：
-
-“西区恐怖案；又一桩可怕的自杀；详详细细！”
-
-奥斯汀奔下楼买了份报，街上喧声起落间，把那段文字念给维利尔斯听。窗开着，空气里像是盛满了喧哗与恐怖。
-
-===Original===
-
-“Another gentleman has fallen a victim to the terrible epidemic of suicide which for the last month has prevailed in the West End. Mr. Sidney Crashaw, of Stoke House, Fulham, and King’s Pomeroy, Devon, was found, after a prolonged search, hanging from the branch of a tree in his garden at one o’clock today. The deceased gentleman dined last night at the Carlton Club and seemed in his usual health and spirits. He left the Club at about ten o’clock, and was seen walking leisurely up St. James’s Street a little later. Subsequent to this his movements cannot be traced. On the discovery of the body medical aid was at once summoned, but life had evidently been long extinct. So far as is known, Mr. Crashaw had no trouble or anxiety of any kind. This painful suicide, it will be remembered, is the fifth of the kind in the last month. The authorities at Scotland Yard are unable to suggest any explanation of these terrible occurrences.”
-
-Austin put down the paper in mute horror.
-
-“I shall leave London tomorrow,” he said, “it is a city of nightmares. How awful this is, Villiers!”
-
-Mr. Villiers was sitting by the window quietly looking out into the street. He had listened to the newspaper report attentively, and the hint of indecision was no longer on his face.
-
-“Wait a moment, Austin,” he replied, “I have made up my mind to mention a little matter that occurred last night. It is stated, I think, that Crashaw was last seen alive in St. James’s Street shortly after ten?”
-
-“Yes, I think so. I will look again. Yes, you are quite right.”
-
-“Quite so. Well, I am in a position to contradict that statement at all events. Crashaw was seen after that; considerably later indeed.”
-
-“How do you know?”
-
-“Because I happened to see Crashaw myself at about two o’clock this morning.”
-
-“You saw Crashaw? You, Villiers?”
-
-“Yes, I saw him quite distinctly; indeed, there were but a few feet between us.”
-
-“Where, in Heaven’s name, did you see him?”
-
-“Not far from here. I saw him in Ashley Street. He was just leaving a house.”
-
-“Did you notice what house it was?”
-
-“Yes. It was Mrs. Beaumont’s.”
-
-“Villiers! Think what you are saying; there must be some mistake. How could Crashaw be in Mrs. Beaumont’s house at two o’clock in the morning? Surely, surely, you must have been dreaming, Villiers, you were always rather fanciful.”
-
-===Chinese===
-
-“又一位先生成了这可怕的自杀时疫的牺牲者——一个月来，这疫病一直在西区流行。富尔汉姆斯托克府及德文郡金斯波默罗的悉尼·克拉肖先生，经多方寻找，于今日一时被发现吊死在自家花园的一根树枝上。故先生昨夜在卡尔顿俱乐部用晚餐，健康与兴致如常。十时许离俱乐部，稍后有人见其在圣詹姆斯街上从容步行。此后行踪不明。尸体发现后即召医生，惟生命显然已逝多时。据查，克拉肖先生并无任何烦恼忧惧。这桩痛心的自杀，想来大家记得，是一月内的第五起。苏格兰场当局对此等可怕事件提不出任何解释。”
-
-奥斯汀默默放下报纸，惊怖无言。
-
-“我明天就离开伦敦，”他说，“这是一座噩梦之城。这太可怕了，维利尔斯！”
-
-维利尔斯先生坐在窗边，静静望着街。他仔细听了报上的消息；脸上的迟疑不见了。
-
-“等一下，奥斯汀，”他答道，“我打定主意说一桩昨夜的小事。报上说，我想是，克拉肖最后被人见到是在十点稍后的圣詹姆斯街？”
-
-“是，好像是。我再看看。——对，你说得对。”
-
-“正是。那么这个说法我至少能驳倒。克拉肖在那之后还被人见过；还晚得多呢。”
-
-“你怎么知道？”
-
-“因为今天凌晨两点钟上下，我自己看见了克拉肖。”
-
-“你看见了克拉肖？你，维利尔斯？”
-
-“是，我看得分明；其实中间只隔几英尺。”
-
-“天哪，你在哪儿看见他的？”
-
-“离这儿不远。在阿什利街。他正从一所宅子里出来。”
-
-“你留意那是什么宅子了吗？”
-
-“留意了。是博蒙特太太的。”
-
-“维利尔斯！想想你在说什么；一定是弄错了。克拉肖怎么会在凌晨两点在博蒙特太太家里？千真万确，你准是在做梦，维利尔斯；你素来好幻想。”
-
-===Original===
-
-“No; I was wide awake enough. Even if I had been dreaming as you say, what I saw would have roused me effectually.”
-
-“What you saw? What did you see? Was there anything strange about Crashaw? But I can’t believe it; it is impossible.”
-
-“Well, if you like I will tell you what I saw, or if you please, what I think I saw, and you can judge for yourself.”
-
-“Very good, Villiers.”
-
-The noise and clamour of the street had died away, though now and then the sound of shouting still came from the distance, and the dull, leaden silence seemed like the quiet after an earthquake or a storm. Villiers turned from the window and began speaking.
-
-“I was at a house near Regent’s Park last night, and when I came away the fancy took me to walk home instead of taking a hansom. It was a clear pleasant night enough, and after a few minutes I had the streets pretty much to myself. It’s a curious thing, Austin, to be alone in London at night, the gas-lamps stretching away in perspective, and the dead silence, and then perhaps the rush and clatter of a hansom on the stones, and the fire starting up under the horse’s hoofs. I walked along pretty briskly, for I was feeling a little tired of being out in the night, and as the clocks were striking two I turned down Ashley Street, which, you know, is on my way. It was quieter than ever there, and the lamps were fewer; altogether, it looked as dark and gloomy as a forest in winter. I had done about half the length of the street when I heard a door closed very softly, and naturally I looked up to see who was abroad like myself at such an hour. As it happens, there is a street lamp close to the house in question, and I saw a man standing on the step. He had just shut the door and his face was towards me, and I recognized Crashaw directly. I never knew him to speak to, but I had often seen him, and I am positive that I was not mistaken in my man. I looked into his face for a moment, and then﻿—I will confess the truth﻿—I set off at a good run, and kept it up till I was within my own door.”
-
-“Why?”
-
-===Chinese===
-
-“不；我醒得透透的。就算照你说是做梦，我看见的那一幕也把我彻底惊醒了。”
-
-“你看见的？你看见了什么？克拉肖有什么异样吗？可我没法信；不可能。”
-
-“好吧，你愿意的话，我就把我看见的——或者，随你怎么说，我自以为看见的——讲给你听，你自己判断。”
-
-“很好，维利尔斯。”
-
-街上的喧嚷落了下去，只是远处偶尔还传来喊声；那沉闷铅灰的寂静，像地震或风暴过后的平静。维利尔斯从窗前转过身，开口了。
-
-“昨夜我在摄政公园附近一户人家；走的时候，一时兴起，想步行回家，没叫马车。夜清朗得很；几分钟后，街上差不多就我一人。夜里独个儿在伦敦走路，是桩怪事，奥斯汀：煤气灯一路透视过去，死一样的静，偶尔一阵马车驰过石路的轰响，马蹄底下火星迸起。我走得相当快，因为夜里在外头有点腻了；钟敲两点时，我拐进阿什利街——你知道，顺路。那儿比哪里都静，灯也更稀；一句话，看上去同冬天的森林一样黑沉沉。走到半条街，我听见一扇门轻轻关上；我自然抬头，看是谁同我一样这个时辰还在外面。正巧，那所宅子近旁有一盏路灯，我看见一个男人立在台阶上。他刚关上门，脸朝着我，我立刻认出是克拉肖。我同他不熟，没讲过话，可常见到他，我敢保人认得没错。我朝他脸上望了一瞬——随后——我对你说实话——我撒腿就跑，一口气跑进自家大门才停。”
-
-“为什么？”
-
-===Original===
-
-“Why? Because it made my blood run cold to see that man’s face. I could never have supposed that such an infernal medley of passions could have glared out of any human eyes; I almost fainted as I looked. I knew I had looked into the eyes of a lost soul, Austin, the man’s outward form remained, but all hell was within it. Furious lust, and hate that was like fire, and the loss of all hope and horror that seemed to shriek aloud to the night, though his teeth were shut; and the utter blackness of despair. I am sure he did not see me; he saw nothing that you or I can see, but he saw what I hope we never shall. I do not know when he died; I suppose in an hour, or perhaps two, but when I passed down Ashley Street and heard the closing door, that man no longer belonged to this world; it was a devil’s face I looked upon.”
-
-There was an interval of silence in the room when Villiers ceased speaking. The light was failing, and all the tumult of an hour ago was quite hushed. Austin had bent his head at the close of the story, and his hand covered his eyes.
-
-“What can it mean?” he said at length.
-
-“Who knows, Austin, who knows? It’s a black business, but I think we had better keep it to ourselves, for the present at any rate. I will see if I cannot learn anything about that house through private channels of information, and if I do light upon anything I will let you know.”
-
-===Chinese===
-
-“为什么？因为看见那张脸，我的血都凉了。我从没想到，人的一双眼睛里能瞪出这样一堆地狱般的情欲；我看着看着几乎晕倒。我知道我望进的是一双沦亡之魂的眼睛，奥斯汀；那人外头的形骸还在，里头装的全是地狱。狂暴的肉欲，火一样的恨，还有那仿佛咬紧了牙关还在向长夜尖声喊叫的、丧失了一切指望的恐怖；和绝望那纯粹的黑。我敢说他没有看见我；你我所看得见的东西，他一样也没看见；他看见的，但愿我们永远看不见。他死于几时，我不知道；想是一个钟头，也许两个钟头之后；可当我走过阿什利街、听见那扇门关上时，那人已不再属于这个世界；我望见的是一张魔鬼的脸。”
-
-维利尔斯说完，屋里静了好一阵。光在暗下去；一个钟头前那场骚动全然平息了。故事收尾时奥斯汀低下了头，手掩着眼睛。
-
-“这能意味着什么呢？”他终于说。
-
-“谁知道呢，奥斯汀，谁知道？这是件黑事；可我想咱们眼下还是捾在自己心里为好。我瞧瞧能不能从私门路打听出那所宅子的一点什么；真有了什么，我告诉你。”
-
-## VII / VII
-
-## VII / 
-===Original===
-
-The Encounter in Soho
-
-Three weeks later Austin received a note from Villiers, asking him to call either that afternoon or the next. He chose the nearer date, and found Villiers sitting as usual by the window, apparently lost in meditation on the drowsy traffic of the street. There was a bamboo table by his side, a fantastic thing, enriched with gilding and queer painted scenes, and on it lay a little pile of papers arranged and docketed as neatly as anything in Mr. Clarke’s office.
-
-“Well, Villiers, have you made any discoveries in the last three weeks?”
-
-“I think so; I have here one or two memoranda which struck me as singular, and there is a statement to which I shall call your attention.”
-
-“And these documents relate to Mrs. Beaumont? It was really Crashaw whom you saw that night standing on the doorstep of the house in Ashley Street?”
-
-“As to that matter my belief remains unchanged, but neither my inquiries nor their results have any special relation to Crashaw. But my investigations have had a strange issue. I have found out who Mrs. Beaumont is!”
-
-“Who she is? In what way do you mean?”
-
-“I mean that you and I know her better under another name.”
-
-“What name is that?”
-
-“Herbert.”
-
-“Herbert!” Austin repeated the word, dazed with astonishment.
-
-“Yes, Mrs. Herbert of Paul Street, Helen Vaughan of earlier adventures unknown to me. You had reason to recognize the expression of her face; when you go home look at the face in Meyrick’s book of horrors, and you will know the sources of your recollection.”
-
-“And you have proof of this?”
-
-“Yes, the best of proof; I have seen Mrs. Beaumont, or shall we say Mrs. Herbert?”
-
-“Where did you see her?”
-
-“Hardly in a place where you would expect to see a lady who lives in Ashley Street, Piccadilly. I saw her entering a house in one of the meanest and most disreputable streets in Soho. In fact, I had made an appointment, though not with her, and she was precise both to time and place.”
-
-“All this seems very wonderful, but I cannot call it incredible. You must remember, Villiers, that I have seen this woman, in the ordinary adventure of London society, talking and laughing, and sipping her coffee in a commonplace drawing-room with commonplace people. But you know what you are saying.”
-
-===Chinese===
-
-苏荷区的相遇
-
-三个星期后，奥斯汀收到维利尔斯一张短简，请他当天下午或次日过来一趟。他拣了早的日子，见维利尔斯照例坐在窗边，像沉在对街上懒洋洋车马的冥想里。他手边有一张竹桌，一件花哨东西，描金绘彩；桌上放着小小一叠纸，理得整整齐齐，编了签，同克拉克先生办公桌上的任何东西一样利落。
-
-“怎么样，维利尔斯，这三个星期有发现吗？”
-
-“有；我这里有一两份看着特别的备忘，还有一篇陈述，要请你留意。”
-
-“这些文书同博蒙特太太有关？那晚你在阿什利街台阶上看见的真是克拉肖？”
-
-“那件事我的看法没变；不过我的查问及其结果同克拉肖都没有特别关系。可我的调查有一个奇怪的结局：我查出了博蒙特太太是谁！”
-
-“她是谁？你什么意思？”
-
-“我是说：她另有个名字，你我听着更熟。”
-
-“什么名字？”
-
-“赫伯特。”
-
-“赫伯特！”奥斯汀把这个词重复了一遍，惊得发懵。
-
-“是；保罗街的赫伯特太太，更早那些我所不知的历险里的海伦·沃恩。你没白认出她脸上的神情；你回家去，看看梅里克那册恐怖之书里的那张脸，就知道你的记忆是从哪儿来的了。”
-
-“这个你有证据？”
-
-“有，最好的证据；我见过博蒙特太太——或者咱们该说，赫伯特太太？”
-
-“你在哪儿见到她的？”
-
-“很难说是你会指望见到住在皮卡迪利阿什利街的太太的地方。我看见她走进苏荷区顶腌臜、名声顶坏的一条街上的一所房子。实情是，我在那里有个约会——倒不是同她；而她，时间地点，分毫不爽。”
-
-“这一切听着神妙，我却不能说它不可信。你得记得，维利尔斯，我见过这女人——在伦敦交际的寻常场合——谈笑自若，在一间平平常常的客厅里，同一群平平常常的人啜着咖啡。可你知道你在说什么。”
-
-===Original===
-
-“I do; I have not allowed myself to be led by surmises or fancies. It was with no thought of finding Helen Vaughan that I searched for Mrs. Beaumont in the dark waters of the life of London, but such has been the issue.”
-
-“You must have been in strange places, Villiers.”
-
-===Chinese===
-
-“我知道；我不容自己被臆测和空想牵着走。我到伦敦生活的暗水里去搜博蒙特太太的时候，心里绝没有想到会找出海伦·沃恩；结局却是这样。”
-
-“那你一定到过些古怪地方了，维利尔斯。”
-
-===Original===
-
-“Yes, I have been in very strange places. It would have been useless, you know, to go to Ashley Street, and ask Mrs. Beaumont to give me a short sketch of her previous history. No; assuming, as I had to assume, that her record was not of the cleanest, it would be pretty certain that at some previous time she must have moved in circles not quite so refined as her present ones. If you see mud on the top of a stream, you may be sure that it was once at the bottom. I went to the bottom. I have always been fond of diving into Queer Street for my amusement, and I found my knowledge of that locality and its inhabitants very useful. It is, perhaps, needless to say that my friends had never heard the name of Beaumont, and as I had never seen the lady, and was quite unable to describe her, I had to set to work in an indirect way. The people there know me; I have been able to do some of them a service now and again, so they made no difficulty about giving their information; they were aware I had no communication direct or indirect with Scotland Yard. I had to cast out a good many lines, though, before I got what I wanted, and when I landed the fish I did not for a moment suppose it was my fish. But I listened to what I was told out of a constitutional liking for useless information, and I found myself in possession of a very curious story, though, as I imagined, not the story I was looking for. It was to this effect. Some five or six years ago, a woman named Raymond suddenly made her appearance in the neighbourhood to which I am referring. She was described to me as being quite young, probably not more than seventeen or eighteen, very handsome, and looking as if she came from the country. I should be wrong in saying that she found her level in going to this particular quarter, or associating with these people, for from what I was told, I should think the worst den in London far too good for her. The person from whom I got my information, as you may suppose, no great Puritan, shuddered and grew sick in telling me of the nameless infamies which were laid to her charge. After living there for a year, or perhaps a little more, she disappeared as suddenly as she came, and they saw nothing of her till about the time of the Paul Street case.
-
-===Chinese===
-
-“是，我到过顶古怪的地方。你知道，跑到阿什利街去，请博蒙特太太把她从前的历史简单讲一讲，是没有用的。不；我只得这样假定：她的底细不会太干净；那么几乎可以断定，从前某个时候，她混过的圈子一定不如如今的上流。你看见水面浮着泥，就可以断定它一度在水底。我去了水底。我一向爱往‘穷街’里潜水取乐；我那一带地方和居民的知识，这回大有用处。不必说，我的那些朋友从没听说过博蒙特这个名字；我又没见过那位太太，形容不来，只好兜着圈子来。那里的人认得我；我时不时能给他们哪个帮个忙，所以他们供消息毫无为难；他们也知道我同苏格兰场没有任何直接间接的往来。不过我撒了好些线才捞着我要的东西；等鱼上了岸，我一时还没想到它就是我的鱼。只是出于对无用消息的癖好，人家讲的我都听了；于是我手里多了一个顶古怪的故事——只是照我想，不是我找的那个故事。梗概是这样：五六年前，一个姓雷蒙德的女人，突然在我说的那一带露了面。据对我描述，她很年轻，至多十七八岁，很标致，看着像乡下来的。说她到了那个地段、同那路人厮混是各得其所——这话我可说不得；因为听下来的情形，我看伦敦顶黑的窟窿也配不上她。给我消息的那位，你可以想见，绝非什么清教徒，讲到记在她账上那些没名目的丑事，也直打恶心、讲不下去。她在那儿住了将近一年，或者再多一点，又像来时一样突然不见了；直到保罗街案发前后，他们才又见着她的影子。
-
-===Original===
-
-At first she came to her old haunts only occasionally, then more frequently, and finally took up her abode there as before, and remained for six or eight months. It’s of no use my going into details as to the life that woman led; if you want particulars you can look at Meyrick’s legacy. Those designs were not drawn from his imagination. She again disappeared, and the people of the place saw nothing of her till a few months ago. My informant told me that she had taken some rooms in a house which he pointed out, and these rooms she was in the habit of visiting two or three times a week and always at ten in the morning. I was led to expect that one of these visits would be paid on a certain day about a week ago, and I accordingly managed to be on the lookout in company with my cicerone at a quarter to ten, and the hour and the lady came with equal punctuality. My friend and I were standing under an archway, a little way back from the street, but she saw us, and gave me a glance that I shall be long in forgetting. That look was quite enough for me; I knew Miss Raymond to be Mrs. Herbert; as for Mrs. Beaumont she had quite gone out of my head. She went into the house, and I watched it till four o’clock, when she came out, and then I followed her. It was a long chase, and I had to be very careful to keep a long way in the background, and yet not lose sight of the woman. She took me down to the Strand, and then to Westminster, and then up St. James’s Street, and along Piccadilly. I felt queerish when I saw her turn up Ashley Street; the thought that Mrs. Herbert was Mrs. Beaumont came into my mind, but it seemed too improbable to be true. I waited at the corner, keeping my eye on her all the time, and I took particular care to note the house at which she stopped. It was the house with the gay curtains, the house of flowers, the house out of which Crashaw came the night he hanged himself in his garden. I was just going away with my discovery, when I saw an empty carriage come round and draw up in front of the house, and I came to the conclusion that Mrs. Herbert was going out for a drive, and I was right. I took a hansom and followed the carriage into the Park. There, as it happened, I met a man I know, and we stood talking together a little distance from the carriageway, to which I had my back.
-
-===Chinese===
-
-起初她只是偶尔回旧巢，后来越来越勤，末了照旧在那儿落了脚，一住六到八个月。那女人过的生活，细讲没有用处；你要想听细节，去看梅里克的遗物就是。那些画不是凭空想出来的。后来她又不见了；那地方的人直到几个月前才再见到她。我的线人告诉我，她在他指点的一所房子里租了房间；她照例一星期去两三回，总在十点。我得到风声，约一星期前的某一天她要去；我便同我的向导九点三刻埋伏好；钟点和那位太太一样准时。我和我的朋友立在离开街面一点的一座拱门底下；她看见了我们，瞟了我一眼——那一眼，我多年忘不掉。那一眼于我尽够了；我知道雷蒙德小姐就是赫伯特太太；至于博蒙特太太，我早忘到脑后了。她进了那所房子；我守着它守到四点钟她出来，随后我跟上她。那是一场长追逐；我得分外小心，既要远远缀在后面，又不能丢了那女人的踪。她带我到河滨大道，再到威斯敏斯特，再上圣詹姆斯街，沿皮卡迪利走。我望见她拐进阿什利街，心里一阵发毛；赫伯特太太就是博蒙特太太的念头闪上来，可又觉得太不可能。我在街角守着，眼睛始终盯住她，格外记下了她停下的那所宅子。正是那所挂鲜亮窗帘的宅子，那所花的宅子，克拉肖上吊那晚走出来的那所。我正带着发现要走，一辆空马车转过来，停在那宅子门前；我断定赫伯特太太要出门兜风；我没断错。我叫了辆双轮马车，跟那马车一直跟进海德公园。在那儿，碰巧遇见一个熟人；我们站在离车道稍远处说话，我背朝着车道。
-
-===Original===
-
-We had not been there for ten minutes when my friend took off his hat, and I glanced round and saw the lady I had been following all day. ‘Who is that?’ I said, and his answer was, ‘Mrs. Beaumont; lives in Ashley Street.’ Of course there could be no doubt after that. I don’t know whether she saw me, but I don’t think she did. I went home at once, and, on consideration, I thought that I had a sufficiently good case with which to go to Clarke.”
-
-“Why to Clarke?”
-
-“Because I am sure that Clarke is in possession of facts about this woman, facts of which I know nothing.”
-
-“Well, what then?”
-
-Mr. Villiers leaned back in his chair and looked reflectively at Austin for a moment before he answered:
-
-“My idea was that Clarke and I should call on Mrs. Beaumont.”
-
-“You would never go into such a house as that? No, no, Villiers, you cannot do it. Besides, consider; what result﻿ ﻿…”
-
-“I will tell you soon. But I was going to say that my information does not end here; it has been completed in an extraordinary manner.
-
-“Look at this neat little packet of manuscript; it is paginated, you see, and I have indulged in the civil coquetry of a ribbon of red tape. It has almost a legal air, hasn’t it? Run your eye over it, Austin. It is an account of the entertainment Mrs. Beaumont provided for her choicer guests. The man who wrote this escaped with his life, but I do not think he will live many years. The doctors tell him he must have sustained some severe shock to the nerves.”
-
-Austin took the manuscript, but never read it. Opening the neat pages at haphazard his eye was caught by a word and a phrase that followed it; and, sick at heart, with white lips and a cold sweat pouring like water from his temples, he flung the paper down.
-
-“Take it away, Villiers, never speak of this again. Are you made of stone, man? Why, the dread and horror of death itself, the thoughts of the man who stands in the keen morning air on the black platform, bound, the bell tolling in his ears, and waits for the harsh rattle of the bolt, are as nothing compared to this. I will not read it; I should never sleep again.”
-
-===Chinese===
-
-我们到了不十分钟，我那位朋友脱帽了；我回头一望，正是我缀了一整天的那位太太。‘那是谁？’我问。他的回答是：‘博蒙特太太；住阿什利街。’这之后自然再没有疑问。她见没见着我，我不知道；我看没有。我立刻回家，考虑下来，觉得自己手里的案子够分量，可以去找克拉克了。”
-
-“为什么找克拉克？”
-
-“因为我敢肯定，克拉克握着关于这女人的事实，我却一无所知的事实。”
-
-“那然后呢？”
-
-维利尔斯先生仰在椅背上，若有所思地望了奥斯汀片刻，才回答：
-
-===Original===
-
-“Very good. I can fancy what you saw. Yes; it is horrible enough; but after all, it is an old story, an old mystery played in our day, and in dim London streets instead of amidst the vineyards and the olive gardens. We know what happened to those who chanced to meet the Great God Pan, and those who are wise know that all symbols are symbols of something, not of nothing. It was, indeed, an exquisite symbol beneath which men long ago veiled their knowledge of the most awful, most secret forces which lie at the heart of all things; forces before which the souls of men must wither and die and blacken, as their bodies blacken under the electric current. Such forces cannot be named, cannot be spoken, cannot be imagined except under a veil and a symbol, a symbol to the most of us appearing a quaint, poetic fancy, to some a foolish tale. But you and I, at all events, have known something of the terror that may dwell in the secret place of life, manifested under human flesh; that which is without form taking to itself a form. Oh, Austin, how can it be? How is it that the very sunlight does not turn to blackness before this thing, the hard earth melt and boil beneath such a burden?”
-
-Villiers was pacing up and down the room, and the beads of sweat stood out on his forehead. Austin sat silent for a while, but Villiers saw him make a sign upon his breast.
-
-“I say again, Villiers, you will surely never enter such a house as that? You would never pass out alive.”
-
-“Yes, Austin, I shall go out alive﻿—I, and Clarke with me.”
-
-“What do you mean? You cannot, you would not dare﻿ ﻿…”
-
-===Chinese===
-
-“我的想法是：我和克拉克一起去拜会博蒙特太太。”
-
-“那样的人家你也要进？不，不，维利尔斯，使不得。再说，想想看；会有什么结果……”
-
-“我不久就告诉你。可我还要说：我的情报不止于此；它以一种离奇的方式齐了全。
-
-“瞧这小小一包手稿，整整齐齐；你看，编了页码，还雅致地系了一根红带子，卖弄了一番风致。颇有几分公事气派，是不是？浏览一遍吧，奥斯汀。这是博蒙特太太为她那些精选的客人提供的款待的一份记述。写这个的人逃出了性命；可我看他也活不了几年。医生们对他说，他一定受过强烈的神经震撼。”
-
-奥斯汀接过手稿，却始终没有读。信手翻开那整齐的页子，一个词、跟着的一句短语攫住了他的眼；他心头发呕，嘴唇发白，冷汗像水一样从鬂角淌下来，把手稿摔在了桌上。
-
-“拿开，维利尔斯，再休提起。你是石头做的吗，老兄？嗐，连死亡本身的恐怖——那站在清晨凛冽空气里、立在黑色刑台上的人的心思：被绑着，钟声在耳边敲，等着门闩那声嘶响——比起这个来也算不得什么。我不读；我会永远睡不着的。”
-
-===Original===
-
-“Wait a moment. The air was very pleasant and fresh this morning; there was a breeze blowing, even through this dull street, and I thought I would take a walk. Piccadilly stretched before me a clear, bright vista, and the sun flashed on the carriages and on the quivering leaves in the park. It was a joyous morning, and men and women looked at the sky and smiled as they went about their work or their pleasure, and the wind blew as blithely as upon the meadows and the scented gorse. But somehow or other I got out of the bustle and the gaiety, and found myself walking slowly along a quiet, dull street, where there seemed to be no sunshine and no air, and where the few foot-passengers loitered as they walked, and hung indecisively about corners and archways. I walked along, hardly knowing where I was going or what I did there, but feeling impelled, as one sometimes is, to explore still further, with a vague idea of reaching some unknown goal. Thus I forged up the street, noting the small traffic of the milk-shop, and wondering at the incongruous medley of penny pipes, black tobacco, sweets, newspapers, and comic songs which here and there jostled one another in the short compass of a single window. I think it was a cold shudder that suddenly passed through me that first told me that I had found what I wanted. I looked up from the pavement and stopped before a dusty shop, above which the lettering had faded, where the red bricks of two hundred years ago had grimed to black; where the windows had gathered to themselves the fog and the dirt of winters innumerable. I saw what I required; but I think it was five minutes before I had steadied myself and could walk in and ask for it in a cool voice and with a calm face. I think there must even then have been a tremor in my words, for the old man who came out from his back parlour, and fumbled slowly amongst his goods, looked oddly at me as he tied the parcel. I paid what he asked, and stood leaning by the counter, with a strange reluctance to take up my goods and go. I asked about the business, and learnt that trade was bad and the profits cut down sadly; but then the street was not what it was before traffic had been diverted, but that was done forty years ago, ‘just before my father died,’ he said.
-
-===Chinese===
-
-“很好。我猜得到你看见了什么。是；够可怕了；可说到底，这是个老故事，一出老秘仪，在我们这个时代、在昏暗伦敦街巷里重演，替代了葡萄园和橄榄园。凡是机缘凑巧撞见伟大的潘神的人遭了什么，我们知道；明白人也知道：一切象征都是有所指的象征，不是无所指的。那确是一个精妙的象征，古人拿它罩住他们对那最可怕、最隐秘的力量的知识——那力量卧在万物的心脏里；人的灵魂在它面前必得枯萎、死去、发黑，正如人的身体在电流底下发黑。这样的力量不能命名，不能言说，不能想象，除非隔着一层帷幕和一个象征——这象征，在我们多数人眼里是一则古雅的诗意奇想，在有些人眼里是一则蠢话。可是你我，至少，已经略略领教过那可以栖居在生命秘境中的恐怖，披着人的皮肉显形；那无形无相的，给自己取了一个形。哦，奥斯汀，这怎么可能？在这东西面前，明明的阳光怎么不变成漆黑，坚硬的大地怎么不在这重负下熔开、沸腾？”
-
-维利尔斯在屋里来回踱着，额上汗珠累累。奥斯汀静坐半晌；维利尔斯看见他在胸前画了个记号。
-
-“我再说一遍，维利尔斯，你千万不能进那样一所宅子？你进得去，出不来。”
-
-“出得来，奥斯汀——我，还有同我一起的克拉克。”
-
-“你什么意思？你不能，你不敢……”
-
-===Original===
-
-I got away at last, and walked along sharply; it was a dismal street indeed, and I was glad to return to the bustle and the noise. Would you like to see my purchase?”
-
-Austin said nothing, but nodded his head slightly; he still looked white and sick. Villiers pulled out a drawer in the bamboo table, and showed Austin a long coil of cord, hard and new; and at one end was a running noose.
-
-“It is the best hempen cord,” said Villiers, “just as it used to be made for the old trade, the man told me. Not an inch of jute from end to end.”
-
-Austin set his teeth hard, and stared at Villiers, growing whiter as he looked.
-
-“You would not do it,” he murmured at last. “You would not have blood on your hands. My God!” he exclaimed, with sudden vehemence, “you cannot mean this, Villiers, that you will make yourself a hangman?”
-
-“No. I shall offer a choice, and leave Helen Vaughan alone with this cord in a locked room for fifteen minutes. If when we go in it is not done, I shall call the nearest policeman. That is all.”
-
-“I must go now. I cannot stay here any longer; I cannot bear this. Good night.”
-
-“Good night, Austin.”
-
-The door shut, but in a moment it was opened again, and Austin stood, white and ghastly, in the entrance.
-
-“I was forgetting,” he said, “that I too have something to tell. I have received a letter from Dr. Harding of Buenos Aires. He says that he attended Meyrick for three weeks before his death.”
-
-“And does he say what carried him off in the prime of life? It was not fever?”
-
-“No, it was not fever. According to the doctor, it was an utter collapse of the whole system, probably caused by some severe shock. But he states that the patient would tell him nothing, and that he was consequently at some disadvantage in treating the case.”
-
-“Is there anything more?”
-
-“Yes. Dr. Harding ends his letter by saying: ‘I think this is all the information I can give you about your poor friend. He had not been long in Buenos Aires, and knew scarcely anyone, with the exception of a person who did not bear the best of characters, and has since left﻿—a Mrs. Vaughan.’ ”
-
-===Chinese===
-
-“等一下。今天早晨天气很好，很爽快；连这条沉闷的街上也过着一阵风，我想出去走走。皮卡迪利在面前展开一道明亮的远景；太阳在马车上闪光，在公园里颤动的叶上闪光。一个欢快的早晨；男女行人望望天，笑着各自奔自己的工或乐；风吹得同在草场和香雀头上一样轻快。可是不知怎么，我走出了那份热闹和欢快，发觉自己在一条安静沉闷的街上慢慢走：那儿像没有太阳也没有风，稀稀的行人走路都拖着步，在街角和拱门底下没主意地荡。我走着，几乎不知走向哪里、去干什么，只觉得像人有时那样，被什么驱使着，还要再往前探，怀着一个到某个未知目标的模糊念头。就这样我沿街而上，留意着奶铺的小生意，纳闷一分钱的烟斗、黑烟丝、糖果、报纸、滑稽歌片，怎么会在一扇橱窗的短短尺寸里挤作一堆。我想，先叫我明白我找着了要找的东西的，是猛然穿过我的一阵寒噤。我从人行道上抬起眼，停在一爿蒙灰的铺子前：字号的漆字已经褪尽，两百年前的红砖污成了黑；橱窗把无数个冬天的雾和脏都攒在了自己身上。我要的东西，我看见了；可我想，足足过了五分钟我才稳住自己，才走得进去，用平静的嗓音、镇定的脸色把它要出来。只怕我的话音里到底还有点颤；从里间出来的那位老人，在货里慢慢摸索，捆包裹的时候古怪地看了我一眼。他要多少我给了多少，倚着柜台站着，怪不情愿拿起我的货走。我问了问生意，得知买卖清淡，利润砍得厉害；不过这条街也不比从前了，车马改了道——那已是四十年前的事，‘就在我父亲去世之前’，他说。
-
-“末了我总算走脱了，脚下加紧；那确是一条凄凉的街，回到热闹和声响里，我很乐意。想看看我买的东西吗？”
-
-奥斯汀没说话，只微微点了点头；他仍面色惨白。维利尔斯拉开竹桌的抽屉，给奥斯汀看一长卷绳子，又硬又新；一头是一个活结。
-
-“顶好的麻绳，”维利尔斯说，“那人告诉我，照老行当的老做法握的。从头到尾没有一寸黄麻。”
-
-奥斯汀咬紧了牙，瞪着维利尔斯，越看脸越白。
-
-“你不会干的，”他终于喃喃道，“你不会叫血沾在手上。我的天！”他突然激烈地喊道，“你不会是这个意思，维利尔斯——你要自己当刽子手？”
-
-“不。我给她一个选择；把海伦·沃恩同这根绳子单独锁在一间屋里，十五分钟。进去时若还没了结，我就叫最近的警察。就这么些。”
-
-“我得走了。这儿我再也待不住；我受不了。晚安。”
-
-“晚安，奥斯汀。”
-
-门关上了；可跟着又开开，奥斯汀站在门口，惨白骇人。
-
-“忘了，”他说，“我也有件事要说。我收到布宜诺斯艾利斯哈丁医生的信了。他说，梅里克死前他诊治了三个星期。”
-
-“他说没说，是什么把他在盛年带走的？不是热病？”
-
-“不，不是热病。照医生的说法，是整个系统的全然崩溃，多半是某种强烈震撼所致。可他信上说，病人什么也不肯告诉他，他治起来也就颇为掣肘。”
-
-“还有吗？”
-
-“有。哈丁医生的信收尾说：‘关于你可怜的朋友，我能奉告的就是这些了。他到布宜诺斯艾利斯不久，几乎谁也不认得——只有一个人例外；那人名声不大好，如今也走了——一位沃恩太太。’”
-
-## VIII / VIII
-
-## VIII / 
-===Original===
-
-The Fragments
-
-Amongst the papers of the well-known physician, Dr. Robert Matheson, of Ashley Street, Piccadilly, who died suddenly, of apoplectic seizure, at the beginning of 1892, a leaf of manuscript paper was found, covered with pencil jottings. These notes were in Latin, much abbreviated, and had evidently been made in great haste. The MS. was only deciphered with great difficulty, and some words have up to the present time evaded all the efforts of the expert employed. The date, “XXV Jul. 1888,” is written on the right-hand corner of the MS. The following is a translation of Dr. Matheson’s manuscript.
-
-“Whether science would benefit by these brief notes if they could be published, I do not know, but rather doubt. But certainly I shall never take the responsibility of publishing or divulging one word of what is here written, not only on account of my oath freely given to those two persons who were present, but also because the details are too abominable. It is probably that, upon mature consideration, and after weighing the good and evil, I shall one day destroy this paper, or at least leave it under seal to my friend D., trusting in his discretion, to use it or to burn it, as he may think fit.
-
-“As was befitting, I did all that my knowledge suggested to make sure that I was suffering under no delusion. At first astounded, I could hardly think, but in a minute’s time I was sure that my pulse was steady and regular, and that I was in my real and true senses. I then fixed my eyes quietly on what was before me.
-
-“Though horror and revolting nausea rose up within me, and an odour of corruption choked my breath, I remained firm. I was then privileged or accursed, I dare not say which, to see that which was on the bed, lying there black like ink, transformed before my eyes. The skin, and the flesh, and the muscles, and the bones, and the firm structure of the human body that I had thought to be unchangeable, and permanent as adamant, began to melt and dissolve.
-
-“I knew that the body may be separated into its elements by external agencies, but I should have refused to believe what I saw. For here there was some internal force, of which I knew nothing, that caused dissolution and change.
-
-===Chinese===
-
-断简
-
-一八九二年初，皮卡迪利阿什利街的名医罗伯特·马西森医生猝死于中风；在他遗留的文件里，发现了一页手写稿，满纸铅笔速记。这些笔记用拉丁文写成，缩写极多，显是仓促记下的。手稿费了很大力气才通读出来；有几个字，至今连聘请的专家也无能为力。手稿右上角写着日期：“一八八八年七月廿五”。以下是马西森医生手稿的译文。
-
-“这几行笔记若能发表，于科学是否有益，我不知道；多半是疑。但我当然绝不会担起发表或泄露其中一字的责任——不仅因我对在场的两位郑重起过誓，也因那些细节实在过于污秽。经过成熟考虑、权衡利害之后，我多半有一天会烧掉这页纸，或至少封存交给我的朋友D.，信他的斟酌，由他用或烧，随他所愿。
-
-“我照理做了知识提示的一切，确认自己不在错觉之下。起初惊愕得几乎不能思考；可不到一分钟，我已确知自己脉搏平稳，神智清明，处于真实而正常的感官之中。于是我静静把目光定在面前的东西上。
-
-“虽然恐怖和翻搅的恶心从我里面涌上来，腐败的气味堵住我的呼吸，我仍撑住了。于是我蒙了特权，或者遭了诅咒——我不敢说是哪样——亲眼看见床上那东西，墨一样黑地躺在那儿，在我眼前变化。皮肤、血肉、肌肉、骨头，和我素来以为不可改变、坚如磐石的人体的整个构造，开始熔化、消解。
-
-“我知道身体可以被外力分解为元素；可我看见的，我本会拒绝相信。因为这是某种内在的力量，我对之一无所知，造成了这消解与变化。
-
-===Original===
-
-“Here too was all the work by which man had been made repeated before my eyes. I saw the form waver from sex to sex, dividing itself from itself, and then again reunited. Then I saw the body descend to the beasts whence it ascended, and that which was on the heights go down to the depths, even to the abyss of all being. The principle of life, which makes organism, always remained, while the outward form changed.
-
-“The light within the room had turned to blackness, not the darkness of night, in which objects are seen dimly, for I could see clearly and without difficulty. But it was the negation of light; objects were presented to my eyes, if I may say so, without any medium, in such a manner that if there had been a prism in the room I should have seen no colours represented in it.
-
-“I watched, and at last I saw nothing but a substance as jelly. Then the ladder was ascended again﻿ ﻿… [*here the MS. is illegible*]﻿ ﻿… for one instant I saw a Form, shaped in dimness before me, which I will not farther describe. But the symbol of this form may be seen in ancient sculptures, and in paintings which survived beneath the lava, too foul to be spoken of﻿ ﻿… as a horrible and unspeakable shape, neither man nor beast, was changed into human form, there came finally death.
-
-“I who saw all this, not without great horror and loathing of soul, here write my name, declaring all that I have set on this paper to be true.
-
-“Robert Matheson, Med. Dr.”
-
----
-
-===Chinese===
-
-“在这里，人被造的全部工序又在我眼前过了一遍。我看见那形体在两性之间摇移，从自身分裂出自身，又重新合一。随后我看见身体降到它所从升起的兽类；居于高处的，降到深处，直降到万有的深渊。造成有机体的生命原理始终都在，变的只是外在的形。
-
-“屋里的光变成了黑，不是夜的暗——夜暗里物影朦胧可见，因为我看得分明，毫无困难。那是光的否定；物件，可以这样说，不经任何介质直呈于我的眼前；倘若屋里有一具三棱镜，我想我必看不见镜中有任何颜色。
-
-“我看着；到末了，我看见的只剩一团胶冻似的东西。随后那架梯子又往上爬了……（此处手稿无法辨认）……有一瞬，我看见一个形，在昏昧里成形于我面前；我不愿再多加描述。但这形的象征，可见于古代雕刻，见于熔岩底下幸存的绘画，污秽得不可言说……当一个既非人又非兽的可怖而无以名状的形体，变作了人形，死亡便最后来到。
-
-“我目睹了这一切，怀着灵魂的极大恐怖与憎厌，在此签下我的名字，声明我在此纸上所记的一切属实。
-
-“罗伯特·马西森，医学博士”
-
----
-
-===Original===
-
-… Such, Raymond, is the story of what I know and what I have seen. The burden of it was too heavy for me to bear alone, and yet I could tell it to none but you. Villiers, who was with me at the last, knows nothing of that awful secret of the wood, of how what we both saw die, lay upon the smooth, sweet turf amidst the summer flowers, half in sun and half in shadow, and holding the girl Rachel’s hand, called and summoned those companions, and shaped in solid form, upon the earth we tread on, the horror which we can but hint at, which we can only name under a figure. I would not tell Villiers of this, nor of that resemblance, which struck me as with a blow upon my heart, when I saw the portrait, which filled the cup of terror at the end. What this can mean I dare not guess. I know that what I saw perish was not Mary, and yet in the last agony Mary’s eyes looked into mine. Whether there be anyone who can show the last link in this chain of awful mystery, I do not know, but if there be anyone who can do this, you, Raymond, are the man. And if you know the secret, it rests with you to tell it or not, as you please.
-
-===Chinese===
-
-……雷蒙德，这就是我知道并目击的一切的故事。这副担子太重，我一个人挑不动，却又只有你能听我讲。到最后一直陪着我的维利尔斯，对林中那可怕的秘密一无所知：不知道我们俩看着死去的那个东西，怎样卧在夏日花丛间平滑甜美的草皮上，半在日中半在影里，握着姑娘雷切尔的手，呼唤、召来了那些同伴，又在我们脚下践踏的大地上，凝成坚实的形体，凝成我们只能暗示、只能打着比方命名的恐怖。我不愿把这些告诉维利尔斯，也不愿告诉他那副画像里的相像——末了盛满恐怖之杯的那副——看见它时像一记打击落在我心上。这意味着什么，我不敢猜。我知道我看着死去的那不是玛丽；可弥留的苦痛里，玛丽的眼睛望进了我的眼睛。这可怕谜链的最后一环，有没有人能拿出来，我不知道；倘若有人能，雷蒙德，那人就是你。你若知道这秘密，说不说，就随你了。
-
-===Original===
-
-I am writing this letter to you immediately on my getting back to town. I have been in the country for the last few days; perhaps you may be able to guess in what part. While the horror and wonder of London was at its height﻿—for “Mrs. Beaumont,” as I have told you, was well known in society﻿—I wrote to my friend Dr. Phillips, giving some brief outline, or rather hint, of what had happened, and asking him to tell me the name of the village where the events he had related to me occurred. He gave me the name, as he said with the less hesitation, because Rachel’s father and mother were dead, and the rest of the family had gone to a relative in the State of Washington six months before. The parents, he said, had undoubtedly died of grief and horror caused by the terrible death of their daughter, and by what had gone before that death. On the evening of the day on which I received Phillips’s letter I was at Caermaen, and standing beneath the mouldering Roman walls, white with the winters of seventeen hundred years, I looked over the meadow where once had stood the older temple of the “God of the Deeps,” and saw a house gleaming in the sunlight. It was the house where Helen had lived. I stayed at Caermaen for several days. The people of the place, I found, knew little and had guessed less. Those whom I spoke to on the matter seemed surprised that an antiquarian (as I professed myself to be) should trouble about a village tragedy, of which they gave a very commonplace version, and, as you may imagine, I told nothing of what I knew. Most of my time was spent in the great wood that rises just above the village and climbs the hillside, and goes down to the river in the valley; such another long lovely valley, Raymond, as that on which we looked one summer night, walking to and fro before your house. For many an hour I strayed through the maze of the forest, turning now to right and now to left, pacing slowly down long alleys of undergrowth, shadowy and chill, even under the midday sun, and halting beneath great oaks; lying on the short turf of a clearing where the faint sweet scent of wild roses came to me on the wind and mixed with the heavy perfume of the elder, whose mingled odour is like the odour of the room of the dead, a vapour of incense and corruption.
-
-===Chinese===
-
-一回到城里我就给你写这封信。前几天我在乡下；或许你猜得到是在哪一带。当伦敦的恐怖与惊愕正闹到顶点的时候——因为“博蒙特太太”，我对你说过，在交际场上很有名——我给朋友菲利普斯医生去了信，把发生过的事简单勾勒了个轮廓，不如说给了个暗示，请他告诉我那村子——他对我讲过的那些事就发生在那里——的名字。他说出了名字，还说这回少了些顾忌，因为雷切尔的父母都已去世，家里其余的人半年前也去了华盛顿州投亲。他说，做父母的，无疑是死于女儿惨死和惨死之前的种种带给他们的悲恸与惊骇。收到菲利普斯的信的当天傍晚，我已到了凯尔曼，立在风蚀的罗马残墙下——被一千七百个冬天刷白的墙——我望着那片草场，“深渊之神”的古神殿曾立在那儿，望见一所房子在阳光里发亮。那是海伦住过的房子。我在凯尔曼盘桓了好几天。我发现当地人知之甚少，猜得更少。同我谈起这事的人似乎很奇怪，一个古物学家（我自命的行当）怎么会在意一桩村中的惨剧；他们讲出的版本平淡极了；你可想见，我知道的一个字也没露。我的时间大半泡在那片大树林里——它就立在村子上方，爬上山坡，又下到谷底的河边；又一条绵长可爱的山谷，雷蒙德，同那年夏天夜里、我们在你宅前来回踱步时望着的那条一样。多少个钟头，我在林的迷宫里游荡，忽而向右忽而向左，顺着一条条下层林丛的长巷缓步而行——即使正午的太阳底下，那里也幽暗森凉——在大橡树底下停步；躺在一片林中空地的短草上，野玫瑰淡淡的甜香乘风而来，同接骨木沉重的芬芳混在一处——那混合的气味像死人的房间，一炉熏香掺着腐坏。
-
-===Original===
-
-I stood at the edges of the wood, gazing at all the pomp and procession of the foxgloves towering amidst the bracken and shining red in the broad sunshine, and beyond them into deep thickets of close undergrowth where springs boil up from the rock and nourish the water-weeds, dank and evil. But in all my wanderings I avoided one part of the wood; it was not till yesterday that I climbed to the summit of the hill, and stood upon the ancient Roman road that threads the highest ridge of the wood. Here they had walked, Helen and Rachel, along this quiet causeway, upon the pavement of green turf, shut in on either side by high banks of red earth, and tall hedges of shining beech, and here I followed in their steps, looking out, now and again, through partings in the boughs, and seeing on one side the sweep of the wood stretching far to right and left, and sinking into the broad level, and beyond, the yellow sea, and the land over the sea. On the other side was the valley and the river and hill following hill as wave on wave, and wood and meadow, and cornfield, and white houses gleaming, and a great wall of mountain, and far blue peaks in the north. And so at last I came to the place. The track went up a gentle slope, and widened out into an open space with a wall of thick undergrowth around it, and then, narrowing again, passed on into the distance and the faint blue mist of summer heat. And into this pleasant summer glade Rachel passed a girl, and left it, who shall say what? I did not stay long there.
-
-In a small town near Caermaen there is a museum, containing for the most part Roman remains which have been found in the neighbourhood at various times. On the day after my arrival at Caermaen I walked over to the town in question, and took the opportunity of inspecting this museum. After I had seen most of the sculptured stones, the coffins, rings, coins, and fragments of tessellated pavement which the place contains, I was shown a small square pillar of white stone, which had been recently discovered in the wood of which I have been speaking, and, as I found on inquiry, in that open space where the Roman road broadens out. On one side of the pillar was an inscription, of which I took a note. Some of the letters have been defaced, but I do not think there can be any doubt as to those which I supply. The inscription is as follows:
-
-DEVOMNODENT*i*
-
-===Chinese===
-
-我立在林的边上，望毛地黄全部的排场与行列，高耸在蕨丛之上，在阔大的阳光里闪着红光；再望过去，是密灌丛的深处，泉水从岩石里沸涌，滋养着阴湿邪恶的水草。可我游荡时始终避着林中一处；直到昨天，我才登上山顶，踏上那条穿过林间最高山脊的古罗马路。她们走过的地方——海伦和雷切尔——就在这条安静的堤道上：绿草皮的路面，两侧高高的红土坎和发亮的山毛榉高篱围拢；我在她们的足迹里跟着走，时时从枝叶的缺口望出去：一侧，林海铺展，左右伸得很远，沉入宽阔的平地，平地之外，黄色的海，和海外的陆地。另一侧，山谷、河流，山跟着山如浪推浪，树林草场，麦田，发白的房舍，一面山的大墙，北方远远的蓝色峰顶。就这样我终于到了那个地方。小径上一道缓坡，展开成一片空场，四围是浓密的灌丛墙；再收窄，又伸向远处夏天暑气的淡蓝薄雾。走进这片明媚的夏日林间空地时，雷切尔还是个姑娘；走出这片空地时——她成了什么，谁说得？我在那里没有久留。
-
-凯尔曼附近的小镇上有一座博物馆，藏品大半是历年左近出土的罗马遗物。到凯尔曼的次日，我走到那镇上，趁机参观了这座博物馆。看罢馆里大部分石刻、棺椁、指环、钱币和镶嵌地面的残片，人家指给我看一方小小的白石柱，新近在那片我讲过的树林里出土的；一问，正是在罗马路拓宽成空场的那块地方。柱子一面刻着铭文，我抄录了下来。有几个字母已经漫漶；但我补的字，我想无可怀疑。铭文如下：
-
-DEVOMNODENT*i*
-
-===Original===
-
-FLA*v*IVSSENILISPOSSV*it*
-
-PROPTERNVP*tias*
-
-*qua*SVIDITSVBVMB*ra*
-
-“To the great god Nodens (the god of the Great Deep or Abyss) Flavius Senilis has erected this pillar on account of the marriage which he saw beneath the shade.”
-
-The custodian of the museum informed me that local antiquaries were much puzzled, not by the inscription, or by any difficulty in translating it, but as to the circumstance or rite to which allusion is made.
-
----
-
-… And now, my dear Clarke, as to what you tell me about Helen Vaughan, whom you say you saw die under circumstances of the utmost and almost incredible horror. I was interested in your account, but a good deal, nay all, of what you told me I knew already. I can understand the strange likeness you remarked both in the portrait and in the actual face; you have seen Helen’s mother. You remember that still summer night so many years ago, when I talked to you of the world beyond the shadows, and of the god Pan. You remember Mary. She was the mother of Helen Vaughan, who was born nine months after that night.
-
-===Chinese===
-
-FLA*v*IVSSENILISPOSSV*it*
-
-PROPTERNVP*tias*
-
-*qua*SVIDITSVBV*mbra*
-
-“致伟大的神诺登斯（大渊或深渊之神）：弗拉维乌斯·塞尼利斯因他在树荫下目睹的婚配，立此石柱。”
-
-博物馆的管理人对我说，当地的古物学家大惑不解：不在铭文，也不在任何翻译上的疑难，而在它所暗指的那个事件或仪轨。
-
----
-
-……好了，亲爱的克拉克，再说说你对我讲的海伦·沃恩——你说你亲眼看着她死在那几乎不可思议的极度恐怖之中。你讲的我很留心听；可其中很大一部分——不，全部——我早已知道。你在画像上、又在那张实际的脸上注意到的相像，我能解释：你见过海伦的母亲。你还记得那么多年以前那个安静的夏夜，我对你讲阴影之外的世界，讲潘神。你还记得玛丽。她就是海伦·沃恩的母亲；海伦，就生在那个夜晚之后的第九个月。
-
-===Original===
-
-Mary never recovered her reason. She lay, as you saw her, all the while upon her bed, and a few days after the child was born she died. I fancy that just at the last she knew me; I was standing by the bed, and the old look came into her eyes for a second, and then she shuddered and groaned and died. It was an ill work I did that night when you were present; I broke open the door of the house of life, without knowing or caring what might pass forth or enter in. I recollect your telling me at the time, sharply enough, and rightly enough too, in one sense, that I had ruined the reason of a human being by a foolish experiment, based on an absurd theory. You did well to blame me, but my theory was not all absurdity. What I said Mary would see, she saw, but I forgot that no human eyes could look on such a vision with impunity. And I forgot, as I have just said, that when the house of life is thus thrown open, there may enter in that for which we have no name, and human flesh may become the veil of a horror one dare not express. I played with energies which I did not understand, and you have seen the ending of it. Helen Vaughan did well to bind the cord about her neck and die, though the death was horrible. The blackened face, the hideous form upon the bed, changing and melting before your eyes from woman to man, from man to beast, and from beast to worse than beast, all the strange horror that you witnessed, surprises me but little. What you say the doctor whom you sent for saw and shuddered at I noticed long ago; I knew what I had done the moment the child was born, and when it was scarcely five years old I surprised it, not once or twice but several times with a playmate, you may guess of what kind. It was for me a constant, an incarnate horror, and after a few years I felt I could bear it no longer, and I sent Helen Vaughan away. You know now what frightened the boy in the wood. The rest of the strange story, and all else that you tell me, as discovered by your friend, I have contrived to learn from time to time, almost to the last chapter. And now Helen is with her companions.﻿ ﻿…
-
-===Chinese===
-
-玛丽再没有恢复神智。她一直照你见过的那样躺在床上；孩子生下没几天，她就死了。我想，临了那一刻她认出了我；我立在床边，旧日的那副眼色在她眼里回来了一瞬；随后她一颤，呻吟一声，死了。那晚你在场时我干下的，是一桩恶业；我劈开了生命之屋的门，全不知道、也不管有什么会从里面出来，或从外面进去。我记得你当时就相当尖刻地对我说过——在一种意义上，也说得很对——说我凭一个荒唐的理论、做一场愚蠢的实验，毁掉了一个人的理性。你责备我责备得对；可我的理论并不全是荒唐。我说玛丽会看见什么，她看见了；只是我忘了，人的眼睛看那样的景象，不能不受惩罚。我也忘了，方才说了：生命之屋这样敞开之后，进来的可能是我们叫不出名字的东西；人的皮肉，可能成了一重人不敢明言的恐怖的帷幕。我玩了我不懂的能量；你看到了它的下场。海伦·沃恩把绳子套上脖颈去死，做得对，虽然那死法可怕。发黑的脸，床上那可怕的一具，在你眼前变化、消融，从女人到男人，从男人到兽，从兽到比兽更坏；你目击的一切离奇的恐怖，都不怎么叫我惊奇。你说你请来的医生所见而战栗的，我早就注意到了；孩子一落地，我就知道我干下了什么；她还不满五岁，我就撞见过她同她的玩伴——玩伴是什么路数，你可以猜——不止一两回，而是好几回。她于我是一个恒久的、肉身化的恐怖；过了几年，我觉得再也受不住了，便把海伦·沃恩送走了。如今你知道吓坏林中那孩子的是什么了。这奇怪故事的其余部分，连同你朋友查出的一切，我陆陆续续也设法打听齐了，几乎到末一章。如今，海伦同她的同伴们在一起了。……
 
 ## The Great Return / 伟大的归来
 ===Original===
@@ -4944,908 +6541,6 @@ But at the last, what do we know?
 随后还有别的问题：幻觉与异象之别，二者各自寻常的持续时长，集体幻觉的可能性。倘若许多人全都看见（或自以为看见）同样的显现，这能仅仅是幻觉吗？我相信此中有一桩名案，涉及好些人在爱尔兰一座教堂墙上看见同一显现；可自然也有这一重难处：一个人可以先入幻，再把印象传给旁人，凭心灵感应。
 
 可到末了，我们知道什么？
-
-## The Inmost Light / 至内之光
-===Original===
-
-
-
-===Chinese===
-
-至内之光
-
-### I / I
-
-### I / 
-===Original===
-
-One evening in autumn, when the deformities of London were veiled in faint blue mist, and its vistas and far-reaching streets seemed splendid, Mr. Charles Salisbury was slowly pacing down Rupert Street, drawing nearer to his favourite restaurant by slow degrees. His eyes were downcast in study of the pavement, and thus it was that as he passed in at the narrow door a man who had come up from the lower end of the street jostled against him.
-
-“I beg your pardon﻿—wasn’t looking where I was going. Why, it’s Dyson!”
-
-“Yes, quite so. How are you, Salisbury?”
-
-“Quite well. But where have you been, Dyson? I don’t think I can have seen you for the last five years?”
-
-“No; I dare say not. You remember I was getting rather hard up when you came to my place at Charlotte Street?”
-
-“Perfectly. I think I remember your telling me that you owed five weeks’ rent, and that you had parted with your watch for a comparatively small sum.”
-
-“My dear Salisbury, your memory is admirable. Yes, I was hard up. But the curious thing is that soon after you saw me I became harder up. My financial state was described by a friend as ‘stone broke.’ I don’t approve of slang, mind you, but such was my condition. But suppose we go in; there might be other people who would like to dine﻿—it’s a human weakness, Salisbury.”
-
-“Certainly; come along. I was wondering as I walked down whether the corner table were taken. It has a velvet back, you know.”
-
-“I know the spot; it’s vacant. Yes, as I was saying, I became even harder up.”
-
-“What did you do then?” asked Salisbury, disposing of his hat, and settling down in the corner of the seat, with a glance of fond anticipation at the menu.
-
-“What did I do? Why, I sat down and reflected. I had a good classical education, and a positive distaste for business of any kind: that was the capital with which I faced the world. Do you know, I have heard people describe olives as nasty! What lamentable Philistinism! I have often thought, Salisbury, that I could write genuine poetry under the influence of olives and red wine. Let us have Chianti; it may not be very good, but the flasks are simply charming.”
-
-“It is pretty good here. We may as well have a big flask.”
-
-“Very good. I reflected, then, on my want of prospects, and I determined to embark in literature.”
-
-“Really; that was strange. You seem in pretty comfortable circumstances, though.”
-
-===Chinese===
-
-一个秋天的傍晚，伦敦的残缺破败笼罩在一层淡蓝的薄雾里，它的远景和长街望上去竟显得壮丽；查尔斯·索尔兹伯里先生正沿鲁珀特街缓步而下，一点一点挨近他心爱的餐馆。他眼睛朝下，研究着人行道，于是当他从那扇窄门进去时，一个从街那头走上来的男人同他撞了个满怀。
-
-“对不住——没看道儿。咦，是戴森！”
-
-“是，正是。你好啊，索尔兹伯里？”
-
-“挺好。可你这些年上哪儿去了，戴森？怕有五年没见着你了吧？”
-
-“是；多半是。记得吧，你上夏洛特街我那儿的时候，我已经相当拮据了？”
-
-“记得清楚。我记得你说过，欠了五个星期房租，手表也当了，只当回一点小钱。”
-
-“亲爱的索尔兹伯里，你的记性可敬。是，我拮据。可怪的是，你见我之后不久，我更拮据了。我的财政状况，一位朋友形容作‘彻底的破产’。你听着，我不赞成俚语；可我当时的处境就是如此。不过咱们进去吧；想用晚饭的怕不只咱们——这是人的弱点，索尔兹伯里。”
-
-“当然；走吧。我一路上正纳闷，角上那张桌子占着没有。那桌子有丝绒靠背，你知道。”
-
-“我知道那位置；空着。是，我方才说，我更拮据了。”
-
-“那你怎么办？”索尔兹伯里问，一面安置帽子，一面在座位的角落里坐定，满怀期待地瞟了一眼菜单。
-
-“我怎么办？喏，我坐下来想。我受过良好的古典教育，对一切营生又抱着实实在在的厌恶：这就是我闯世界的本钱。你知道吗，我听人把橄榄说成难吃的东西！何等可悲的非利士气！我常想，索尔兹伯里，在橄榄和红酒的作用下，我能写出真正的诗。来基安蒂吧；酒也许不怎么样，酒瓶可是实在迷人。”
-
-“这儿的不坏。来一大瓶吧。”
-
-“很好。于是我盘算我前景的匮乏，打定主意投身文学。”
-
-“真的？那可怪了。你如今处境倒相当舒坦。”
-
-===Original===
-
-“Though! What a satire upon a noble profession. I am afraid, Salisbury, you haven’t a proper idea of the dignity of an artist. You see me sitting at my desk﻿—or at least you can see me if you care to call﻿—with pen and ink, and simple nothingness before me, and if you come again in a few hours you will (in all probability) find a creation!”
-
-“Yes, quite so. I had an idea that literature was not remunerative.”
-
-“You are mistaken; its rewards are great. I may mention, by the way, that shortly after you saw me I succeeded to a small income. An uncle died, and proved unexpectedly generous.”
-
-“Ah, I see. That must have been convenient.”
-
-“It was pleasant﻿—undeniably pleasant. I have always considered it in the light of an endowment of my researches. I told you I was a man of letters; it would, perhaps, be more correct to describe myself as a man of science.”
-
-“Dear me, Dyson, you have really changed very much in the last few years. I had a notion, don’t you know, that you were a sort of idler about town, the kind of man one might meet on the north side of Piccadilly every day from May to July.”
-
-“Exactly. I was even then forming myself, though all unconsciously. You know my poor father could not afford to send me to the University. I used to grumble in my ignorance at not having completed my education. That was the folly of youth, Salisbury; my University was Piccadilly. There I began to study the great science which still occupies me.”
-
-“What science do you mean?”
-
-“The science of the great city; the physiology of London; literally and metaphysically the greatest subject that the mind of man can conceive. What an admirable *salmi* this is; undoubtedly the final end of the pheasant. Yet I feel sometimes positively overwhelmed with the thought of the vastness and complexity of London. Paris a man may get to understand thoroughly with a reasonable amount of study; but London is always a mystery. In Paris you may say: ‘Here live the actresses, here the Bohemians, and the *Ratés*’; but it is different in London. You may point out a street, correctly enough, as the abode of washerwomen; but, in that second floor, a man may be studying Chaldee roots, and in the garret over the way a forgotten artist is dying by inches.”
-
-===Chinese===
-
-“倒！对一门高贵行业多大的讽刺。我看，索尔兹伯里，你对艺术家的尊严没有正确的观念。你瞧我坐在书桌前——你肯来串门就瞧得见——纸墨俱备，面前一片纯粹的虚无；过几个钟头你再来，你（十之八九）会见到一件创作！”
-
-“是，正是。我原以为文学不挣钱。”
-
-“你错了；它的报偿丰厚。顺便说一句，你见我不久之后，我承继了一小笔进项。一位叔父死了，死得出手阔绰，出人意料。”
-
-“啊，明白了。那可真是来得方便。”
-
-“是愉快——无可否认地愉快。我一向把它看作对我研究的一份资助。我说过我是文人；也许更准确地说，我是个科学中人。”
-
-“哎呀，戴森，这几年你可真是大变了。我原先的印象，你知道，你是城里一个闲人，从五月到七月，天天能在皮卡迪利北边撞见的那种人。”
-
-“正是。那时我就在塑造自己了，尽管全然不自觉。你知道，我可怜的父亲供不起我上大学。我从前无知，还抱怨学业没完成。那是年轻的愚蠢，索尔兹伯里；我的大学就是皮卡迪利。在那里，我开始研习至今占据着我的那门大科学。”
-
-“什么科学？”
-
-“大城的科学；伦敦的生理学；无论就字面还是就玄义，都是人的心智所能构想的最伟大的题目。这炖野味真是妙极；无疑是雉鸡的终极归宿。不过有时，一想到伦敦的浩大与繁复，我简直被压倒。巴黎，人下一番相当的功夫还能彻底弄懂；伦敦却永远是个谜。在巴黎你可以说：‘这里住女演员，这里住波希米亚人，还有落魄文人’；伦敦就不一样。你可以指认一条街，说它是洗衣妇的聚居地，分毫不差；可那二楼上，也许有个男人正在钻研迦勒底语的词根；对面阁楼里，一个被遗忘的画家正在一寸一寸地死去。”
-
-===Original===
-
-“I see you are Dyson, unchanged and unchangeable,” said Salisbury, slowly sipping his Chianti. “I think you are misled by a too fervid imagination; the mystery of London exists only in your fancy. It seems to me a dull place enough. We seldom hear of a really artistic crime in London, whereas I believe Paris abounds in that sort of thing.”
-
-“Give me some more wine. Thanks. You are mistaken, my dear fellow, you are really mistaken. London has nothing to be ashamed of in the way of crime. Where we fail is for want of Homers, not Agamemnons. *Carent quia vate sacro*, you know.”
-
-“I recall the quotation. But I don’t think I quite follow you.”
-
-“Well, in plain language, we have no good writers in London who make a speciality of that kind of thing. Our common reporter is a dull dog; every story that he has to tell is spoilt in the telling. His idea of horror and of what excites horror is so lamentably deficient. Nothing will content the fellow but blood, vulgar red blood, and when he can get it he lays it on thick, and considers that he has produced a telling article. It’s a poor notion. And, by some curious fatality, it is the most commonplace and brutal murders which always attract the most attention and get written up the most. For instance, I dare say that you never heard of the Harlesden case?”
-
-“No; no, I don’t remember anything about it.”
-
-“Of course not. And yet the story is a curious one. I will tell it you over our coffee. Harlesden, you know, or I expect you don’t know, is quite on the out-quarters of London; something curiously different from your fine old crusted suburb like Norwood or Hampstead, different as each of these is from the other. Hampstead, I mean, is where you look for the head of your great China house with his three acres of land and pine-houses, though of late there is the artistic substratum; while Norwood is the home of the prosperous middle-class family who took the house ‘because it was near the Palace,’ and sickened of the Palace six months afterwards; but Harlesden is a place of no character. It’s too new to have any character as yet. There are the rows of red houses and the rows of white houses and the bright green Venetians, and the blistering doorways, and the little backyards they call gardens, and a few feeble shops, and then, just as you think you’re going to grasp the physiognomy of the settlement, it all melts away.”
-
-===Chinese===
-
-“我看你还是那个戴森，江山易改，”索尔兹伯里说，慢慢啜着基安蒂。“我看你是叫过热的想象带偏了；伦敦的神秘只存在于你的幻想里。依我看，这地方乏味得很。伦敦难得听说一起真正有艺术味的罪案；巴黎倒是遍地都是那一类。”
-
-“再给我倒点酒。谢谢。你错了，亲爱的伙计，你实在错了。论罪案，伦敦没什么可羞愧的。我们缺的是荷马，不是阿伽门农。Carent quia vate sacro（缺的是神圣的诗人），你知道。”
-
-“这句引文我记得。只是我不大跟得上你。”
-
-“嗯，说白了：在伦敦，没有专攻那一类的作家。我们寻常的记者是条乏味的狗；他讲的每个故事都讲糟蹋了。他对恐怖、对什么激起恐怖的概念，贫乏得可怜。这家伙什么瞧不上，单恋血红——俗气的、红的血；弄到手就往厚里涂，自以为写出了有力量的文章。可怜的念头。而且出于某种古怪的命运，最平淡最野蛮的凶案偏偏最招眼，被写得最热闹。比如说，哈勒斯登那桩案子，你八成没听说过？”
-
-“没有；不记得。”
-
-“当然不。可那故事怪得很。喝咖啡的时候讲给你听。哈勒斯登，你知道——多半你不知道——在伦敦顶边远的地方；同诺伍德、汉普斯特德那种体面的老牌郊区全然两样——虽说这两处彼此也不一样。汉普斯特德，我是说，是你去寻你们大华洋行的老板的地方，三英亩地，暖房成排；虽说近来添了些艺术家底色；诺伍德则是兴旺中产人家的家——当初‘因为离水晶宫近’赁了宅子，半年后就腻了水晶宫；哈勒斯登却是个没有性格的地方。它太新，新得还没有性格。一排排红房子、一排排白房子，鲜绿的软百叶窗，起泡的门框，他们管叫花园的小后院，几家软塌塌的铺子；你正以为抓住了这聚落的相貌，它忽然整个化了。”
-
-===Original===
-
-“How the dickens is that? the houses don’t tumble down before one’s eyes, I suppose!”
-
-===Chinese===
-
-“这是怎么闹的？总不是房子当着人的眼塌了吧！”
-
-===Original===
-
-“Well, no, not exactly that. But Harlesden as an entity disappears. Your street turns into a quiet lane, and your staring houses into elm trees, and the back-gardens into green meadows. You pass instantly from town to country; there is no transition as in a small country town, no soft gradations of wider lawns and orchards, with houses gradually becoming less dense, but a dead stop. I believe the people who live there mostly go into the City. I have seen once or twice a laden bus bound thitherwards. But however that may be, I can’t conceive a greater loneliness in a desert at midnight than there is there at midday. It is like a city of the dead; the streets are glaring and desolate, and as you pass it suddenly strikes you that this too is part of London. Well, a year or two ago there was a doctor living there; he had set up his brass plate and his red lamp at the very end of one of those shining streets, and from the back of the house, the fields stretched away to the north. I don’t know what his reason was in settling down in such an out-of-the-way place, perhaps Dr. Black, as we will call him, was a farseeing man and looked ahead. His relations, so it appeared afterwards, had lost sight of him for many years and didn’t even know he was a doctor, much less where he lived. However, there he was settled in Harlesden, with some fragments of a practice, and an uncommonly pretty wife. People used to see them walking out together in the summer evenings soon after they came to Harlesden, and, so far as could be observed, they seemed a very affectionate couple. These walks went on through the autumn, and then ceased; but, of course, as the days grew dark and the weather cold, the lanes near Harlesden might be expected to lose many of their attractions. All through the winter nobody saw anything of Mrs. Black; the doctor used to reply to his patients’ inquiries that she was a ‘little out of sorts, would be better, no doubt, in the spring.’ But the spring came, and the summer, and no Mrs. Black appeared, and at last people began to rumour and talk amongst themselves, and all sorts of queer things were said at ‘high teas,’ which you may possibly have heard are the only form of entertainment known in such suburbs. Dr. Black began to surprise some very odd looks cast in his direction, and the practice, such as it was, fell off before his eyes.
-
-===Chinese===
-
-“呃，不是，倒不全是。是哈勒斯登作为一个实体消失了。你的街变成一条安静的巷子，你那些瞪眼的房子变成榆树，后花园变成绿草场。你一下子从城里到了乡下；没有小镇那种过渡，没有草坪渐宽、果园渐多、房舍渐稀的柔和层次，而是一刀齐的死断。我看住在那儿的人多半进城上工。满载的公共汽车往那边去的，我见过一两回。可不管怎样，正午时分那里的孤独感，我想象不出午夜的荒漠还能更甚。它像一座死城；街道白晃晃、荒凄凄；你走过时猛然想到：这也是伦敦的一部分。嗯，一两年前，那儿住着一位医生；他把铜牌和红灯挂在那类亮堂街道的顶头上，宅子背后，田野一直铺到北边。他为什么蹲到这么个偏远地方，我不知道；也许——咱们就叫他布莱克医生吧——是个有远见的人，往前看着呢。他的亲人们，后来才知道，多年断了音讯，连他行医都不知道，更别说住处了。反正，他在哈勒斯登落了脚，有零零星星一点诊务，还有一位出奇漂亮的太太。他们刚到哈勒斯登那阵，人们夏天傍晚常见他们一同散步；就观察所及，像是很恩爱的一对。散步延续到深秋，然后停了；当然，天短了，天冷了，哈勒斯登左近的巷子照例要失掉许多迷人处。整个冬天没人见过布莱克太太；医生对病人的探问照例答：她‘有点不适，到春天想必会好’。可春天来了，夏天也来了，布莱克太太没有露面；末了人们开始私下传话，‘高档茶会’上什么怪话都有——你或许听说过，那是这类郊区唯一知名的待客形式。布莱克医生开始吃进一些朝他甩过来的很怪的眼色；那点诊务，本来就有限，当着他的眼衰了下去。
-
-===Original===
-
-In short, when the neighbours whispered about the matter, they whispered that Mrs. Black was dead, and that the doctor had made away with her. But this wasn’t the case; Mrs. Black was seen alive in June. It was a Sunday afternoon, one of those few exquisite days that an English climate offers, and half London had strayed out into the fields, north, south, east, and west to smell the scent of the white May, and to see if the wild roses were yet in blossom in the hedges. I had gone out myself early in the morning, and had had a long ramble, and somehow or other as I was steering homeward I found myself in this very Harlesden we have been talking about. To be exact, I had a glass of beer in the General Gordon, the most flourishing house in the neighbourhood, and as I was wandering rather aimlessly about, I saw an uncommonly tempting gap in a hedgerow, and resolved to explore the meadow beyond. Soft grass is very grateful to the feet after the infernal grit strewn on suburban sidewalks, and after walking about for some time I thought I should like to sit down on a bank and have a smoke. While I was getting out my pouch, I looked up in the direction of the houses, and as I looked I felt my breath caught back, and my teeth began to chatter, and the stick I had in one hand snapped in two with the grip I gave it. It was as if I had had an electric current down my spine, and yet for some moment of time which seemed long, but which must have been very short, I caught myself wondering what on earth was the matter. Then I knew what had made my very heart shudder and my bones grind together in an agony. As I glanced up I had looked straight towards the last house in the row before me, and in an upper window of that house I had seen for some short fraction of a second a face. It was the face of a woman, and yet it was not human. You and I, Salisbury, have heard in our time, as we sat in our seats in church in sober English fashion, of a lust that cannot be satiated and of a fire that is unquenchable, but few of us have any notion what these words mean. I hope you never may, for as I saw that face at the window, with the blue sky above me and the warm air playing in gusts about me, I knew I had looked into another world﻿—looked through the window of a commonplace, brand-new house, and seen hell open before me.
-
-===Chinese===
-
-一句话，邻居们咬耳朵的时候，咬的是：布莱克太太死了，是医生把她料理掉的。可事实并非如此；六月里，布莱克太太被人见着活着。那是一个星期天下午，英国气候一年里难得赏赐的几个好日子之一；半个伦敦都散到四乡去了，闻白山植的花香，看篱边的野玫瑰开了没有。我一早也出了门，游荡了长长一天；回家路上不知怎么七拐八拐，正拐到我们说的这个哈勒斯登。说精确点，我在戈登将军酒馆——左近最兴旺的一家——喝了一杯啤酒，正漫无目的地转悠，望见树篱上一个怪诱人的缺口，便打算去那边的草场探一探。踩过郊区人行道上那种可恶的沙砾之后，软草于脚实在是恩物；走了一阵我想在土坡上坐下抽斗烟。掏烟袋的当儿，我朝房子的方向抬头一望；一望之下，气息猛地抽回，牙齿磕磕作响，手里的手杖叫我一攥，喀嚓断成两截。像一道电流顺着我脊梁滚下去；有一段工夫——觉得长，其实必是极短——我竟自纳闷到底出了什么事。随后我知道了那叫我心底发抖、骨头痛苦地磨响的缘故。我抬眼时，视线正对着我面前那排房子的最后一所；那所房子的楼上窗口，我看见了——极短的一瞬——一张脸。那是一个女人的脸，却又不是人的脸。你我，索尔兹伯里，坐在教堂座位上、以英国人的端正样子，都听过讲什么填不满的淫欲、浇不灭的火；可我们中间极少有人知道这些字是什么意思。但愿你永远不必知道；因为当我望见窗口那张脸——头顶蓝天，暖气一阵阵拂着我——我知道我望进了另一个世界：隔着一所平平常常、崭新崭新的房子的窗，看见了在我面前张开的的地狱。
-
-===Original===
-
-When the first shock was over, I thought once or twice that I should have fainted; my face streamed with a cold sweat, and my breath came and went in sobs, as if I had been half drowned. I managed to get up at last, and walked round to the street, and there I saw the name ‘Dr. Black’ on the post by the front gate. As fate or my luck would have it, the door opened and a man came down the steps as I passed by. I had no doubt it was the doctor himself. He was of a type rather common in London; long and thin, with a pasty face and a dull black moustache. He gave me a look as we passed each other on the pavement, and though it was merely the casual glance which one foot-passenger bestows on another, I felt convinced in my mind that here was an ugly customer to deal with. As you may imagine, I went my way a good deal puzzled and horrified too by what I had seen; for I had paid another visit to the General Gordon, and had got together a good deal of the common gossip of the place about the Blacks. I didn’t mention the fact that I had seen a woman’s face in the window; but I heard that Mrs. Black had been much admired for her beautiful golden hair, and round what had struck me with such a nameless terror, there was a mist of flowing yellow hair, as it were an aureole of glory round the visage of a satyr. The whole thing bothered me in an indescribable manner; and when I got home I tried my best to think of the impression I had received as an illusion, but it was no use. I knew very well I had seen what I have tried to describe to you, and I was morally certain that I had seen Mrs. Black. And then there was the gossip of the place, the suspicion of foul play, which I knew to be false, and my own conviction that there was some deadly mischief or other going on in that bright red house at the corner of Devon Road: how to construct a theory of a reasonable kind out of these two elements. In short, I found myself in a world of mystery; I puzzled my head over it and filled up my leisure moments by gathering together odd threads of speculation, but I never moved a step towards any real solution, and as the summer days went on the matter seemed to grow misty and indistinct, shadowing some vague terror, like a nightmare of last month.
-
-===Chinese===
-
-第一阵震骇过去后，我一两回想自己要晕倒；满脸淌着冷汗，呼吸一抽一抽，像呛了半死的水。末了我挣扎起来，绕到街上；前门柱上看见“布莱克医生”的名牌。也是命或运气，我走过时门开了，一个人走下台阶。我毫不怀疑那就是医生本人。他是伦敦常见的一型：又长又瘦，面团似的脸，一部死黑的胡子。我们在人行道上交错时他瞟了我一眼；虽说只是行人对行人的随意一瞥，我心里却信定了：这是个不好对付的主。你可以想见，我一路走去，又迷惑又惊骇；因为我又去了一趟戈登将军，把左近关于布莱克家的闲话搜罗了一堆。我没提我在窗口看见一张女人的脸；可我听说，布莱克太太那头金发素来为人称道；而围着我无以名状的恐怖那桩东西的，正是一蓬流泻的黄发，像山精脸上一圈荣耀的光轮。整件事说不清地缠磨我；回到家，我竭力把那印象想成错觉，没用。我知道我看见了我设法向你描述的东西；我千真万确知道那是布莱克太太。再加上那地方的闲话，那桩我知道是假的谋杀嫌疑，加上我自己的确信——德文路角上那栋鲜红房子里正进行着某种致命的祸祟：拿这两样东西，怎样搭出一套讲道理的理论？一句话，我发觉自己落在一片迷雾世界里；我为之绞脑汁，闲时就搜罗零碎的线索，可向真正的解决没挪动一步；夏日一天天过去，事情反而越来越模糊，投出一重模糊的恐怖，像上个月的噩梦。
-
-===Original===
-
-I suppose it would before long have faded into the background of my brain﻿—I should not have forgotten it, for such a thing could never be forgotten﻿—but one morning as I was looking over the paper my eye was caught by a heading over some two dozen lines of small type. The words I had seen were simply, ‘The Harlesden Case,’ and I knew what I was going to read. Mrs. Black was dead. Black had called in another medical man to certify as to cause of death, and something or other had aroused the strange doctor’s suspicions and there had been an inquest and postmortem. And the result? That, I will confess, did astonish me considerably; it was the triumph of the unexpected. The two doctors who made the autopsy were obliged to confess that they could not discover the faintest trace of any kind of foul play; their most exquisite tests and reagents failed to detect the presence of poison in the most infinitesimal quantity. Death, they found, had been caused by a somewhat obscure and scientifically interesting form of brain disease. The tissue of the brain and the molecules of the grey matter had undergone a most extraordinary series of changes; and the younger of the two doctors, who has some reputation, I believe, as a specialist in brain trouble, made some remarks in giving his evidence which struck me deeply at the time, though I did not then grasp their full significance. He said: ‘At the commencement of the examination I was astonished to find appearances of a character entirely new to me, notwithstanding my somewhat large experience. I need not specify these appearances at present, it will be sufficient for me to state that as I proceeded in my task I could scarcely believe that the brain before me was that of a human being at all.’ There was some surprise at this statement, as you may imagine, and the coroner asked the doctor if he meant to say that the brain resembled that of an animal. ‘No,’ he replied, ‘I should not put it in that way. Some of the appearances I noticed seemed to point in that direction, but others, and these were the more surprising, indicated a nervous organization of a wholly different character from that either of man or the lower animals.’ It was a curious thing to say, but of course the jury brought in a verdict of death from natural causes, and, so far as the public was concerned, the case came to an end.
-
-===Chinese===
-
-我想它不久就会退进我脑子的背景里——我不会忘掉它，这种事永远忘不掉——可一天早晨翻报，我的眼被一行标题抓住，底下两来行小字。标题就三个词：“哈勒斯登案”；我知道我要读到什么了。布莱克太太死了。布莱克请了另一位医生签署死亡证明；不知什么引起了那位陌生医生的疑心，开了验尸庭，做了解剖。结果呢？那，我承认，当真叫我吃了一惊；是意外的胜利。主持解剖的两位医生只得承认：任何谋害的痕迹，最淡的一丝也寻不见；他们最精微的试验和试剂，连最微量的毒也测不出。死亡，他们发现，由一种相当冷僻、在科学上颇有趣的脑病所致。脑组织和灰质的分子经历了一连串非同寻常的变化；两人中年轻的那位——我相信在脑病上小有专家之名——作证时说的几句话，当时深深击中我，虽然我那时还没懂得它们的全部分量。他说：‘检查之初我惊讶地发现一些我从未见过的表现，尽管我的经验不算小。这些表现眼下我不必细说；只消说：随着检查的推进，我几乎不能相信，面前这个脑子当真是一个人的。’这话自然引起一阵惊动；验尸官问他，是不是说这脑子像野兽的脑子。‘不，’他答，‘我不这样说。我注意到的一些表现似乎指向那个方向；可另一些——而且是更惊人的那些——指向一种神经组织，其性质与人的、也与低等动物的，全然不同。’这话古怪；可陪审团照例裁了自然死亡；就公众而论，案子到此为了。
-
-===Original===
-
-But after I had read what the doctor said I made up my mind that I should like to know a good deal more, and I set to work on what seemed likely to prove an interesting investigation. I had really a good deal of trouble, but I was successful in a measure. Though why﻿—my dear fellow, I had no notion at the time. Are you aware that we have been here nearly four hours? The waiters are staring at us. Let’s have the bill and be gone.”
-
-The two men went out in silence, and stood a moment in the cool air, watching the hurrying traffic of Coventry Street pass before them to the accompaniment of the ringing bells of hansoms and the cries of the newsboys; the deep far murmur of London surging up ever and again from beneath these louder noises.
-
-“It is a strange case, isn’t it?” said Dyson at length. “What do you think of it?”
-
-“My dear fellow, I haven’t heard the end, so I will reserve my opinion. When will you give me the sequel?”
-
-“Come to my rooms some evening; say next Thursday. Here’s the address. Good night; I want to get down to the Strand.” Dyson hailed a passing hansom, and Salisbury turned northward to walk home to his lodgings.
-
-===Chinese===
-
-“可读完医生的话，我打定主意要多知道一点，便动手做一番看来会有趣的调查。着实费了些力气，倒也有几分成功。至于为什么——亲爱的伙计，我当时毫不知情。你可知道，咱们在这儿坐了快四个钟头了？侍者都瞪咱们了。结账走吧。”
-
-两人默默出门，在凉气里站了片刻，看考文垂街匆促的车流从面前过去，夹着双轮马车的铃声和报童的叫卖；伦敦深沉辽远的低响，一阵阵从这些更响的噪声底下涌上来。
-
-“案子怪，是不是？”戴森终于说。“你怎么看？”
-
-“亲爱的伙计，我还没听到结尾呢，意见留着。什么时候给我下文？”
-
-“哪天晚上来我寓所；就下星期四吧。这是地址。晚安；我要下河滨去。”戴森招呼了一辆过路的双轮马车；索尔兹伯里转身往北，走回他的寓所。
-
-### II / II
-
-### II / 
-===Original===
-
-Mr. Salisbury, as may have been gathered from the few remarks which he had found it possible to introduce in the course of the evening, was a young gentleman of a peculiarly solid form of intellect, coy and retiring before the mysterious and the uncommon, with a constitutional dislike of paradox. During the restaurant dinner he had been forced to listen in almost absolute silence to a strange tissue of improbabilities strung together with the ingenuity of a born meddler in plots and mysteries, and it was with a feeling of weariness that he crossed Shaftesbury Avenue, and dived into the recesses of Soho, for his lodgings were in a modest neighbourhood to the north of Oxford Street. As he walked he speculated on the probable fate of Dyson, relying on literature, unbefriended by a thoughtful relative, and could not help concluding that so much subtlety united to a too vivid imagination would in all likelihood have been rewarded with a pair of sandwich-boards or a super’s banner. Absorbed in this train of thought, and admiring the perverse dexterity which could transmute the face of a sickly woman and a case of brain disease into the crude elements of romance, Salisbury strayed on through the dimly-lighted streets, not noticing the gusty wind which drove sharply round corners and whirled the stray rubbish of the pavement into the air in eddies, while black clouds gathered over the sickly yellow moon. Even a stray drop or two of rain blown into his face did not rouse him from his meditations, and it was only when with a sudden rush the storm tore down upon the street that he began to consider the expediency of finding some shelter. The rain, driven by the wind, pelted down with the violence of a thunderstorm, dashing up from the stones and hissing through the air, and soon a perfect torrent of water coursed along the kennels and accumulated in pools over the choked-up drains. The few stray passengers who had been loafing rather than walking about the street had scuttered away, like frightened rabbits, to some invisible places of refuge, and though Salisbury whistled loud and long for a hansom, no hansom appeared.
-
-===Chinese===
-
-索尔兹伯里先生，从他那晚插得进去的寥寥几句看，是个头脑特别敦实的年轻人：在神秘与非常之物跟前腼腆退缩，对悖论怀着天生的厌恶。餐馆的这顿饭，他被迫几乎一言不发地听了一大串未必可信的奇谈，由一个天生的情节与秘密的搅事鬼用巧劲串在一起；他带着倦意穿过沙夫茨伯里大道，钻进苏荷区的深处——他的寓所在牛津街北边一个朴素地段。他一路走，一路琢磨戴森的命运：靠文学吃饭，又没有体贴的亲戚搭救；他不由得断定，这么多的精明再加上一副太活的想象，多半只配得一副前后广告牌，或戏子里的一面大旗。他沉在这串念头里，一面叹服那股能把一张病妇的脸和一桩脑病点化成传奇原料的乖张手艺，一面在昏暗的街上信步走去，没留意一阵阵刮过街角、把人行道上的碎屑卷上半空的狂风，而病黄色的月亮上头，乌云正聚。一两滴雨吹到脸上也没把他从沉思里惊醒；直到那场风雨轰然扑下街来，他才开始考虑找个躲避处的便宜。风赶着雨，以雷雨的暴烈砸下来，从石板上溅起，在空气里嘶嘶作响；不多时，沟槽里已是急流，堵塞的下水口上积起一个个水潭。街上原本就不是走而是荡着的几个散人，早像受惊的兔子窜进了不见影子的避处；索尔兹伯里打了一声又长又响的呼哨叫车，一辆车也没有。
-
-===Original===
-
-He looked about him, as if to discover how far he might be from the haven of Oxford Street, but strolling carelessly along, he had turned out of his way, and found himself in an unknown region, and one to all appearance devoid even of a public-house where shelter could be bought for the modest sum of twopence. The street lamps were few and at long intervals, and burned behind grimy glasses with the sickly light of oil, and by this wavering glimmer Salisbury could make out the shadowy and vast old houses of which the street was composed. As he passed along, hurrying, and shrinking from the full sweep of the rain, he noticed the innumerable bell-handles, with names that seemed about to vanish of old age graven on brass plates beneath them, and here and there a richly carved penthouse overhung the door, blackening with the grime of fifty years. The storm seemed to grow more and more furious; he was wet through, and a new hat had become a ruin, and still Oxford Street seemed as far off as ever; it was with deep relief that the dripping man caught sight of a dark archway which seemed to promise shelter from the rain if not from the wind. Salisbury took up his position in the driest corner and looked about him; he was standing in a kind of passage contrived under part of a house, and behind him stretched a narrow footway leading between blank walls to regions unknown. He had stood there for some time, vainly endeavouring to rid himself of some of his superfluous moisture, and listening for the passing wheel of a hansom, when his attention was aroused by a loud noise coming from the direction of the passage behind, and growing louder as it drew nearer. In a couple of minutes he could make out the shrill, raucous voice of a woman, threatening and renouncing, and making the very stones echo with her accents, while now and then a man grumbled and expostulated. Though to all appearance devoid of romance, Salisbury had some relish for street rows, and was, indeed, somewhat of an amateur in the more amusing phases of drunkenness; he therefore composed himself to listen and observe with something of the air of a subscriber to grand opera. To his annoyance, however, the tempest seemed suddenly to be composed, and he could hear nothing but the impatient steps of the woman and the slow lurch of the man as they came towards him.
-
-===Chinese===
-
-他四下张望，想看看离牛津街这个避风港还有多远；可他一路闲荡，早拐出了正道，发觉自己到了一个陌生地段，而且看样子连一家可以花两便士买躲避的小酒馆都没有。街灯稀疏，隔老远一盏，隔着油腻的玻璃，燃着油灯病恹恹的光；借着这点摇曳的微明，索尔兹伯里辨出这条街两侧那些影影绰绰的高大老屋。他匆匆走过，缩着身子躲雨的迎头扫射，注意到数不清的门铃拉手，底下铜牌上刻着仿佛因年老而快消散的名字；这里那里，一楣雕饰富丽的雨罩探出在门上，蒙着五十年的垢腻。风雨越发狂暴；他浑身湿透，新帽子已成废墟，牛津街却像还同先前一样远；这位滴着水的人望见一道黑黑的拱廊，似乎许诺躲得开雨——风就管不了了——不由得深深松了口气。索尔兹伯里拣了最干的角落站定，四下打量：他立在一所房子底下掏出的一段过道里；身后一条窄窄的步道，夹在两堵光秃秃的墙之间，通向不知什么去处。他在那儿站了好一阵，徒劳地想把多余的水抖掉些，侧耳等着双轮马车的轮声；忽然，身后过道那头传来一阵大的响动，越近越响。两分钟后他听出一个女人又尖又哑的嗓门，威吓着、数落着，吐字震得石头嗡嗡回响；间或一个男人咕哝着辩解。索尔兹伯里虽看上去毫无浪漫可言，对街头的吵架倒有几分兴致；说实话，醉酒的几个较有趣的样相，他算得上半个行家；于是他摆好架势，带着订了包厢的歌剧迷的气派，准备听看。不料那场风暴像忽然平息了；他只听得那女人不耐的脚步和那男人迟缓的踉跄，一路朝他走来。
-
-===Original===
-
-Keeping back in the shadow of the wall, he could see the two drawing nearer; the man was evidently drunk, and had much ado to avoid frequent collision with the wall as he tacked across from one side to the other, like some bark beating up against a wind. The woman was looking straight in front of her, with tears streaming from her eyes, but suddenly as they went by the flame blazed up again, and she burst forth into a torrent of abuse, facing round upon her companion.
-
-“You low rascal, you mean, contemptible cur,” she went on, after an incoherent storm of curses, “you think I’m to work and slave for you always, I suppose, while you’re after that Green Street girl and drinking every penny you’ve got? But you’re mistaken, Sam﻿—indeed, I’ll bear it no longer. Damn you, you dirty thief, I’ve done with you and your master too, so you can go your own errands, and I only hope they’ll get you into trouble.”
-
-The woman tore at the bosom of her dress, and taking something out that looked like paper, crumpled it up and flung it away. It fell at Salisbury’s feet. She ran out and disappeared in the darkness, while the man lurched slowly into the street, grumbling indistinctly to himself in a perplexed tone of voice. Salisbury looked out after him and saw him maundering along the pavement, halting now and then and swaying indecisively, and then starting off at some fresh tangent. The sky had cleared, and white fleecy clouds were fleeting across the moon, high in the heaven. The light came and went by turns, as the clouds passed by, and, turning round as the clear, white rays shone into the passage, Salisbury saw the little ball of crumpled paper which the woman had cast down. Oddly curious to know what it might contain, he picked it up and put it in his pocket, and set out afresh on his journey.
-
-===Chinese===
-
-他退进墙影里，看得见两人越走越近；男人分明醉了，从这边抢到那边，像顶风抢风的小船，好容易才不撞上墙。女人直望着前方，泪水从眼里淌下来；可两人经过时，火忽然又腾起来，她回身冲着同伴，破口大骂。
-
-“你这个下流坯，你这个卑鄙的懦货，”一阵语无伦次的咒骂之后她接着骂，“你以为我就该一直替你做牛做马，你去找绿街那骚丫头，把钱喝个精光？你打错了算盘，萨姆——真的，我再也受不了了。该死的你这脏贼，我跟你一刀两断，跟你那位老爷也一刀两断；你自己跑你的腿吧，但愿那些事把你坑进去。”
-
-女人撕开衣襟，掏出一样像纸的东西，揉成一团摔了出去。它落在索尔兹伯里脚边。她跑了出去，没进黑暗里；男人慢慢踉跄到街上，困惑地自言自语，含混地咕哝。索尔兹伯里望着他的背影，见他沿人行道踉跄而去，走走停停，摇摇晃晃拿不定主意，忽而又朝一个新的方向蹿去。天放晴了，一团团白絮似的云掠过高天的月亮。光随云明灭；等到清白的光照进过道，索尔兹伯里转过身，看见了女人摔下的那个小纸团。想知道里头是什么的古怪好奇心占了上风；他拾起来揣进衣袋，重新上路。
-
-### III / III
-
-### III / 
-===Original===
-
-Salisbury was a man of habit. When he got home, drenched to the skin, his clothes hanging lank about him, and a ghastly dew besmearing his hat, his only thought was of his health, of which he took studious care. So, after changing his clothes and encasing himself in a warm dressing-gown, he proceeded to prepare a sudorific in the shape of a hot gin and water, warming the latter over one of those spirit-lamps which mitigate the austerities of the modern hermit’s life. By the time this preparation had been exhibited, and Salisbury’s disturbed feelings had been soothed by a pipe of tobacco, he was able to get into bed in a happy state of vacancy, without a thought of his adventure in the dark archway, or of the weird fancies with which Dyson had seasoned his dinner. It was the same at breakfast the next morning, for Salisbury made a point of not thinking of anything until that meal was over; but when the cup and saucer were cleared away, and the morning pipe was lit, he remembered the little ball of paper, and began fumbling in the pockets of his wet coat. He did not remember into which pocket he had put it, and as he dived now into one and now into another, he experienced a strange feeling of apprehension lest it should not be there at all, though he could not for the life of him have explained the importance he attached to what was in all probability mere rubbish. But he sighed with relief when his fingers touched the crumpled surface in an inside pocket, and he drew it out gently and laid it on the little desk by his easy-chair with as much care as if it had been some rare jewel. Salisbury sat smoking and staring at his find for a few minutes, an odd temptation to throw the thing in the fire and have done with it struggling with as odd a speculation as to its possible contents, and as to the reason why the infuriated woman should have flung a bit of paper from her with such vehemence. As might be expected, it was the latter feeling that conquered in the end, and yet it was with something like repugnance that he at last took the paper and unrolled it, and laid it out before him. It was a piece of common dirty paper, to all appearance torn out of a cheap exercise-book, and in the middle were a few lines written in a queer cramped hand.
-
-===Chinese===
-
-索尔兹伯里是个讲究习惯的人。回到家，浑身透湿，衣裳软塌塌挂在身上，帽子糊着一层可怕的露水；他唯一的念头是他的健康——那是他精心照管的。于是换过衣裳，裹上一件厚晨衣，他便着手调制一味发汗剂，形为热的杜松子酒加水，就着一只酒精灯温那 latter——那灯是缓和现代隐士生涯之清苦的诸般器物之一。药剂服下，一斗烟抚平了受扰的心绪，索尔兹伯里便得上床，进入一片幸福的空白，既不想黑拱廊里的遭遇，也不想戴森给晚饭下的那些怪佐料。第二天早饭也是照旧，因为索尔兹伯里有一条原则：饭没吃完，什么都不想。可杯盘一撤，晨烟一点，他想起了那个小纸团，便往湿上衣的口袋里摸。他记不得搁进了哪只口袋；一时摸这只，一时摸那只，心里起了一阵奇怪的忧惧，生怕它根本不在了——虽说那多半只是一团废物，他重视它什么，他自己死也说不上来。可指尖触到内袋里那皱巴巴的一团时，他松口气叹了出来；轻轻掏出，摊在躺椅边的小书桌上，那份小心，像捧一件稀世的珠宝。索尔兹伯里坐着抽烟，盯着他的发现望了几分钟；一股想把它扔进火里一了百了的怪诱惑，同一股同样怪的揣想——猜它的内容，猜那暴怒的女人凭什么把一片纸那样狠命摔掉——彼此相争。不出所料，末了是后者得胜；可他到底拿起那纸展开铺平在自己面前时，还带着几分憎嫌。那是一张寻常的脏纸，看样子是从一本便宜的练习簿上撕的；当中几行字，写在一手古怪局促的笔迹里。
-
-===Original===
-
-Salisbury bent his head and stared eagerly at it for a moment, drawing a long breath, and then fell back in his chair gazing blankly before him, till at last with a sudden revulsion he burst into a peal of laughter, so long and loud and uproarious that the landlady’s baby on the floor below awoke from sleep and echoed his mirth with hideous yells. But he laughed again and again, and took the paper up to read a second time what seemed such meaningless nonsense.
-
-“Q. has had to go and see his friends in Paris,” it began. “Traverse Handel S. ‘Once around the grass, and twice around the lass, and thrice around the maple tree.’ ”
-
-===Chinese===
-
-索尔兹伯里低下头，热切地盯了它一瞬，深深吸一口气；随后仰回椅中，茫然望着前方；末了猛然一变，迸出一长串大笑，那样长、那样响、那样放肆，把楼下房东太太的娃娃从睡里惊醒，用可怕的嚎哭应和他的欢畅。他一面又一面地笑，拿起纸来再读一遍那看似全无意义的胡话。
-
-“Q. 不得不去巴黎看他的朋友们，”它开头说。“Traverse Handel S.‘绕着草地转一圈，绕着姑娘转两圈，绕着枫树转三圈。’”
-
-===Original===
-
-Salisbury took up the paper and crumpled it as the angry woman had done, and aimed it at the fire. He did not throw it there, however, but tossed it carelessly into the well of the desk, and laughed again. The sheer folly of the thing offended him, and he was ashamed of his own eager speculation, as one who pores over the high-sounding announcements in the agony column of the daily paper, and finds nothing but advertisement and triviality. He walked to the window, and stared out at the languid morning life of his quarter; the maids in slatternly print dresses washing doorsteps, the fishmonger and the butcher on their rounds, and the tradesmen standing at the doors of their small shops, drooping for lack of trade and excitement. In the distance a blue haze gave some grandeur to the prospect, but the view as a whole was depressing, and would only have interested a student of the life of London, who finds something rare and choice in its very aspect. Salisbury turned away in disgust, and settled himself in the easy-chair, upholstered in a bright shade of green, and decked with yellow gimp, which was the pride and attraction of the apartments. Here he composed himself to his morning’s occupation﻿—the perusal of a novel that dealt with sport and love in a manner that suggested the collaboration of a stud-groom and a ladies’ college. In an ordinary way, however, Salisbury would have been carried on by the interest of the story up to lunchtime, but this morning he fidgeted in and out of his chair, took the book up and laid it down again, and swore at last to himself and at himself in mere irritation. In point of fact the jingle of the paper found in the archway had “got into his head,” and do what he would he could not help muttering over and over, “Once around the grass, and twice around the lass, and thrice around the maple tree.” It became a positive pain, like the foolish burden of a music-hall song, everlastingly quoted, and sung at all hours of the day and night, and treasured by the street-boys as an unfailing resource for six months together. He went out into the streets, and tried to forget his enemy in the jostling of the crowds and the roar and clatter of the traffic, but presently he would find himself stealing quietly aside, and pacing some deserted byway, vainly puzzling his brains, and trying to fix some meaning to phrases that were meaningless.
-
-===Chinese===
-
-索尔兹伯里拿起纸，照那怒气冲冲的女人那样把它揉皱，瞄准了火炉。可他没有扔，随手丢进书桌的井槽，又笑了。这东西的纯粹愚蠢冒犯了他；他为自己的热切揣测感到羞臊，像一个人把日报寻人启事栏里那些响亮的告白细读半天，只读到广告和琐碎。他走到窗前，望着他那个地段早晨有气无力的生活：衣衫拖沓的使女们在洗门阶，鱼贩肉贩在转他们的圈，店主们站在小店门口，为生意和热闹的缺乏而打蔫。远处一抹蓝雾给这幅景添了点气派；可整体是叫人丧气的，也只有一个伦敦生活的研究者会感兴趣——他在它的相貌里自能寻出稀罕和精采。索尔兹伯里厌恶地转过身，在躺椅里安顿下来——椅子蒙着亮绿色的面子，缀着黄绦，是他那套公寓的骄傲与招牌。他这就着手他早晨的功课：读一部小说，写的是运动与爱情，那笔路像是马夫同女子书院合作的产物。寻常日子，故事的趣味准能把索尔兹伯里一路送到午饭；可这天早晨他坐立不安，把书拿起又放下，末了光火地对自己、对自己咒骂。实情是，拱廊里那张纸的顺口溜“进了他的脑子”；随他怎样，嘴里总禁不住一遍遍念：“绕着草地转一圈，绕着姑娘转两圈，绕着枫树转三圈。”这成了一种实实在在的痛，像杂耍场一支蠢歌的副歌，被没完没了地引用，白天黑夜随时有人唱，还被街上的男孩们当半年的看家宝。他上街去，想借人潮的推搡和车马的轰响忘掉他的敌人；可不多时他就发觉自己又悄悄溜到一边，在什么无人的小路上踱来踱去，白费脑汁，想给那毫无意义的句子安一个意义。
-
-===Original===
-
-It was a positive relief when Thursday came, and he remembered that he had made an appointment to go and see Dyson; the flimsy reveries of the self-styled man of letters appeared entertaining when compared with this ceaseless iteration, this maze of thought from which there seemed no possibility of escape. Dyson’s abode was in one of the quietest of the quiet streets that led down from the Strand to the river, and when Salisbury passed from the narrow stairway into his friend’s room, he saw that the uncle had been beneficent indeed. The floor glowed and flamed with all the colours of the East; it was, as Dyson pompously remarked, “a sunset in a dream,” and the lamplight, the twilight of London streets, was shut out with strangely worked curtains, glittering here and there with threads of gold. In the shelves of an oak armoire stood jars and plates of old French china, and the black and white of etchings not to be found in the Haymarket or in Bond Street, stood out against the splendour of a Japanese paper. Salisbury sat down on the settle by the hearth, and sniffed the mingled fumes of incense and tobacco, wondering and dumb before all this splendour after the green rep and the oleographs, the gilt-framed mirror, and the lustres of his own apartment.
-
-“I am glad you have come,” said Dyson. “Comfortable little room, isn’t it? But you don’t look very well, Salisbury. Nothing disagreed with you, has it?”
-
-“No; but I have been a good deal bothered for the last few days. The fact is I had an odd kind of﻿—of﻿—adventure, I suppose I may call it, that night I saw you, and it has worried me a good deal. And the provoking part of it is that it’s the merest nonsense﻿—but, however, I will tell you all about it, by and by. You were going to let me have the rest of that odd story you began at the restaurant.”
-
-“Yes. But I am afraid, Salisbury, you are incorrigible. You are a slave to what you call matter of fact. You know perfectly well that in your heart you think the oddness in that case is of my making, and that it is all really as plain as the police reports. However, as I have begun, I will go on. But first we will have something to drink, and you may as well light your pipe.”
-
-Dyson went up to the oak cupboard, and drew from its depths a rotund bottle and two little glasses, quaintly gilded.
-
-“It’s Benedictine,” he said. “You’ll have some, won’t you?”
-
-===Chinese===
-
-星期四到来，实在是桩解脱；他记起已同戴森约好登门；同这没完没了的重复、这仿佛无路可逃的思路迷宫一比，那位自命的文人的一套浮想倒显得有趣了。戴森的住处，在从河滨通到河边那些顶安静的街里最安静的一条；索尔兹伯里从窄楼梯进了朋友的房间，一看便知那位叔父实在仁厚。地板燃着东方的一切色彩，闪着焰；用戴森的说法，那是“梦里的落日”；伦敦街市的灯光被古怪织花的窗帘挡在外面，帘上金线处处闪光。一口橡木柜的架上立着旧法瓷的罐和盘；几张在干草市和邦德街都寻不到的蚀刻黑白画，衬在日本纸的华丽上。索尔兹伯里在炉边的长椅上坐下，嗅着熏香和烟草的混合气味；想起自家公寓的绿棱纹布和珂罗版画、涂金框的镜子和玻璃坠子，在这满屋辉煌跟前又惊又哑。
-
-“你来了我很高兴，”戴森说。“舒服的小屋，是不是？可你气色不大好，索尔兹伯里。没吃什么不消化吧？”
-
-“没有；只是这几天叫一件事搅得够呛。实情是，见你那晚，我碰上了一桩——一桩——奇遇，就这么叫吧；搅得我不轻。气人的是，那纯属胡扯——不过，回头我都告诉你。你正要给我讲餐馆里那桩怪事的后文呢。”
-
-“是。可我看，索尔兹伯里，你无可救药。你是你所谓事实的奴隶。你心里明明认为那案子里的古怪全是我编的，其实它同警察报告一样明白。也罢，既然开了头，我就讲下去。不过先来点喝的，你正好点烟。”
-
-戴森走到橡木柜前，从深处摸出一只滚圆的瓶子和两只古怪地描着金的小杯。
-
-“本笃甜酒，”他说。“来一点，怎么样？”
-
-===Original===
-
-Salisbury assented, and the two men sat sipping and smoking reflectively for some minutes before Dyson began.
-
-“Let me see,” he said at last, “we were at the inquest, weren’t we? No, we had done with that. Ah, I remember. I was telling you that on the whole I had been successful in my inquiries, investigation, or whatever you like to call it, into the matter. Wasn’t that where I left off?”
-
-“Yes, that was it. To be precise, I think ‘though’ was the last word you said on the matter.”
-
-“Exactly. I have been thinking it all over since the other night, and I have come to the conclusion that that ‘though’ is a very big ‘though’ indeed. Not to put too fine a point on it, I have had to confess that what I found out, or thought I found out, amounts in reality to nothing. I am as far away from the heart of the case as ever. However, I may as well tell you what I do know. You may remember my saying that I was impressed a good deal by some remarks of one of the doctors who gave evidence at the inquest. Well, I determined that my first step must be to try if I could get something more definite and intelligible out of that doctor. Somehow or other I managed to get an introduction to the man, and he gave me an appointment to come and see him. He turned out to be a pleasant, genial fellow; rather young and not in the least like the typical medical man, and he began the conference by offering me whisky and cigars. I didn’t think it worth while to beat about the bush, so I began by saying that part of his evidence at the Harlesden Inquest struck me as very peculiar, and I gave him the printed report, with the sentences in question underlined. He just glanced at the slip, and gave me a queer look. ‘It struck you as peculiar, did it?’ said he. ‘Well, you must remember that the Harlesden case was very peculiar. In fact, I think I may safely say that in some features it was unique﻿—quite unique.’ ‘Quite so,’ I replied, ‘and that’s exactly why it interests me, and why I want to know more about it. And I thought that if anybody could give me any information it would be you. What is your opinion of the matter?’
-
-“It was a pretty downright sort of question, and my doctor looked rather taken aback.
-
-===Chinese===
-
-索尔兹伯里应了；两人坐着，啜着，抽着，想了一阵，戴森才开口。
-
-“我想想，”他终于说，“咱们讲到验尸庭了，是吧？不，那已经完了。啊，记得了。我在告诉你：总的说来，我对这案子的查问、调查、随你怎么叫——算有了几分成功。我是在这儿停下的吧？”
-
-“是，正是。说精确点，我想‘不过’是你在这件事上的最后一个词。”
-
-“正是。那晚以后我把一切又想了一遍，得出的结论是：那个‘不过’实在是个天大的‘不过’。直说了吧，我只得承认，我查出的、或自以为查出的，实际上等于零。我离案子的心还同先前一样远。不过，我不妨把我确实知道的讲给你。你记得我说过，验尸庭上一位医生作证的几句话给我印象很深。我打定主意，第一步要设法从那位医生嘴里掏出点更确定、更可解的东西。我总算弄到一封介绍，他约我去见他。这人倒是个和气热络的角色；相当年轻，一点也不像典型的医界中人；会谈开头先敬我威士忌和雪茄。我看犯不着绕弯子，开门见山说：他在哈勒斯登验尸庭上的一部分证词我觉得非常特别，并把印好的报道递给他，有问题的句子画了线。他扫了一眼纸条，古怪地看了我一眼。‘您觉得特别，是吗？’他说。‘嗯，您得记得，哈勒斯登案本身就非常特别。说实在的，我可以稳稳当当地说：某些特征是独一无二的——独一无二。’‘正是，’我答，‘这正是它叫我感兴趣的地方，也是我想多知道一点的缘故。我想，若有人能给我消息，那就是您。您对此案的看法如何？’
-
-“这问题够直截了当，我的医生显得有点窘。”
-
-===Original===
-
-“ ‘Well,’ he said, ‘as I fancy your motive in inquiring into the question must be mere curiosity, I think I may tell you my opinion with tolerable freedom. So, Mr., Mr. Dyson? if you want to know my theory, it is this: I believe that Dr. Black killed his wife.’
-
-“ ‘But the verdict,’ I answered, ‘the verdict was given from your own evidence.’
-
-“ ‘Quite so; the verdict was given in accordance with the evidence of my colleague and myself, and, under the circumstances, I think the jury acted very sensibly. In fact, I don’t see what else they could have done. But I stick to my opinion, mind you, and I say this also. I don’t wonder at Black’s doing what I firmly believe he did. I think he was justified.’
-
-“ ‘Justified! How could that be?’ I asked. I was astonished, as you may imagine, at the answer I had got. The doctor wheeled round his chair and looked steadily at me for a moment before he answered.
-
-“ ‘I suppose you are not a man of science yourself? No; then it would be of no use my going into detail. I have always been firmly opposed myself to any partnership between physiology and psychology. I believe that both are bound to suffer. No one recognizes more decidedly than I do the impassable gulf, the fathomless abyss that separates the world of consciousness from the sphere of matter. We know that every change of consciousness is accompanied by a rearrangement of the molecules in the grey matter; and that is all. What the link between them is, or why they occur together, we do not know, and most authorities believe that we never can know. Yet, I will tell you that as I did my work, the knife in my hand, I felt convinced, in spite of all theories, that what lay before me was not the brain of a dead woman﻿—not the brain of a human being at all. Of course I saw the face; but it was quite placid, devoid of all expression. It must have been a beautiful face, no doubt, but I can honestly say that I would not have looked in that face when there was life behind it for a thousand guineas, no, nor for twice that sum.’
-
-“ ‘My dear sir,’ I said, ‘you surprise me extremely. You say that it was not the brain of a human being. What was it then?’
-
-===Chinese===
-
-“‘嗯，’他说，‘我料想您查问这件事的动机不过是好奇，那我不妨把我的看法相当放胆告诉您。这么说吧，戴——戴森先生是吧？您要听我的理论，就是这样：我相信布莱克医生杀了他的太太。’
-
-“‘可裁决呢，’我答，‘裁决正是根据您自己的证词作出的。’
-
-“‘正是；裁决依照我和我同僚的证据作出，而且照当时的情形，我认为陪审团办得很有道理。说真的，我看不出他们还能怎么办。可我的看法不改，您听着；我还要说一句：倘若布莱克真干了我坚信他干下的事，我一点不奇怪。我认为他做得对。’
-
-“‘做得对！怎么会呢？’我问。你可以想见，这样的回答叫我惊愕。医生把椅子转过来，定定看了我一瞬，才回答。
-
-“‘您自己不是搞科学的吧？不是；那我细讲也无用。我一向坚决反对生理学与心理学合伙。我相信两边都注定受害。没有人比我更明确地承认那道不可越的鸿沟、那无底的深渊——它隔开意识的世界与物质的世界。我们知道，意识的每一变化都伴有灰质分子的重排；知道的仅此而已。它们之间的链环是什么、为何相伴出现，我们不知道；多数权威认为我们永远不能知道。可是我要告诉您：当我做我的活计、刀在手里的时候，我不顾一切理论，确信躺在我面前的不是死去女人的脑子——根本不是人的脑子。我当然看见了那张脸；可它十分平静，毫无表情。想必曾是张漂亮的脸，无疑；可我可以凭良心说：哪怕给我一千几尼、两倍我也不干——在有生命在它后头的时候去看那张脸。’
-
-“‘亲爱的先生，’我说，‘您叫我吃惊到极点。您说那不是人的脑子。那是什么？’”
-
-===Original===
-
-“ ‘The brain of a devil.’ He spoke quite coolly, and never moved a muscle. ‘The brain of a devil,’ he repeated, ‘and I have no doubt that Black found some way of putting an end to it. I don’t blame him if he did. Whatever Mrs. Black was, she was not fit to stay in this world. Will you have anything more? No? Good night, good night.’
-
-===Chinese===
-
-“‘一个魔鬼的脑子。’他说得十分冷静，一块肌肉也不动。‘一个魔鬼的脑子，’他重复道，‘而且我毫不怀疑，布莱克找出了个法子把它了结了。他若真做了，我不责备他。不管布莱克太太是什么，她不配留在这个世界。您还要点什么吗？不要？晚安，晚安。’”
-
-===Original===
-
-“It was a queer sort of opinion to get from a man of science, wasn’t it? When he was saying that he would not have looked on that face when alive for a thousand guineas, or two thousand guineas, I was thinking of the face I had seen, but I said nothing. I went again to Harlesden, and passed from one shop to another, making small purchases, and trying to find out whether there was anything about the Blacks which was not already common property, but there was very little to hear. One of the tradesmen to whom I spoke said he had known the dead woman well; she used to buy of him such quantities of grocery as were required for their small household, for they never kept a servant, but had a charwoman in occasionally, and she had not seen Mrs. Black for months before she died. According to this man Mrs. Black was ‘a nice lady,’ always kind and considerate, and so fond of her husband and he of her, as everyone thought. And yet, to put the doctor’s opinion on one side, I knew what I had seen. And then after thinking it all over, and putting one thing with another, it seemed to me that the only person likely to give me much assistance would be Black himself, and I made up my mind to find him. Of course he wasn’t to be found in Harlesden; he had left, I was told, directly after the funeral. Everything in the house had been sold, and one fine day Black got into the train with a small portmanteau, and went, nobody knew where. It was a chance if he were ever heard of again, and it was by a mere chance that I came across him at last. I was walking one day along Gray’s Inn Road, not bound for anywhere in particular, but looking about me, as usual, and holding on to my hat, for it was a gusty day in early March, and the wind was making the treetops in the Inn rock and quiver. I had come up from the Holborn end, and I had almost got to Theobald’s Road when I noticed a man walking in front of me, leaning on a stick, and to all appearance very feeble. There was something about his look that made me curious, I don’t know why, and I began to walk briskly with the idea of overtaking him, when of a sudden his hat blew off and came bounding along the pavement to my feet. Of course I rescued the hat, and gave it a glance as I went towards its owner.
-
-===Chinese===
-
-“从一位科学中人嘴里得来这样的意见，够怪的，是不是？他说他死也不肯在那张脸活着的时侯看它、一千几尼两千几尼也不看的时候，我想着的是我见过的那张脸；可我一个字没说。我又去了哈勒斯登，一家铺子一家铺子地买些小东西，想打听出一点关于布莱克家、还不属于公共财产的事；可听到的很少。一个同我搭话的店主说，他同那位死了的女人熟；她常在他那儿买他们那个小家用得着的杂货——他们从不雇仆人，只偶尔叫个打杂的女工——她死前好几个月他就没见过她。照这人的说法，布莱克太太是‘一位顶和气的太太’，一向周到体恤，同丈夫那样恩爱，丈夫同她也一样，人人都这么看。可是，把医生的意见放到一边，我知道我看见过什么。我把一切想过来想过去，一件对一件，看来唯一可能帮上我大忙的，只有布莱克本人；我打定主意去找他。当然，哈勒斯登找不到他；人家告诉我，葬礼一完他就走了。家里的一切都卖了；一个晴天，布莱克提着一只小提箱上了火车，去了谁也不知道的地方。再听到他的消息只能凭运气；而我末了撞见他，也全凭一桩纯粹的偶然。那天我正沿格雷律师学院路走，不为去哪儿，照例四处张望，一只手按着帽子——那是三月初一个刮风天，风把律师学院里的树顶摇得直颤。我从霍尔本那头过来，快到西奥博尔德路时，注意到前面走着一个人，拄着手杖，看样子虚弱得很。他那副模样里有一样什么叫我好奇，说不上为什么；我正加快脚步想赶上他，他的帽子忽然吹掉，一路蹦到人行道上，落到我脚边。我自然把帽子拾起，走向失主时朝它瞥了一眼。”
-
-===Original===
-
-It was a biography in itself; a Piccadilly maker’s name in the inside, but I don’t think a beggar would have picked it out of the gutter. Then I looked up and saw Dr. Black of Harlesden waiting for me. A queer thing, wasn’t it? But, Salisbury, what a change! When I saw Dr. Black come down the steps of his house at Harlesden he was an upright man, walking firmly with well-built limbs; a man, I should say, in the prime of his life. And now before me there crouched this wretched creature, bent and feeble, with shrunken cheeks, and hair that was whitening fast, and limbs that trembled and shook together, and misery in his eyes. He thanked me for bringing him his hat, saying, ‘I don’t think I should ever have got it, I can’t run much now. A gusty day, sir, isn’t it?’ and with this he was turning away, but by little and little I contrived to draw him into the current of conversation, and we walked together eastward. I think the man would have been glad to get rid of me; but I didn’t intend to let him go, and he stopped at last in front of a miserable house in a miserable street. It was, I verily believe, one of the most wretched quarters I have ever seen: houses that must have been sordid and hideous enough when new, that had gathered foulness with every year, and now seemed to lean and totter to their fall. ‘I live up there,’ said Black, pointing to the tiles, ‘not in the front﻿—in the back. I am very quiet there. I won’t ask you to come in now, but perhaps some other day﻿—’ I caught him up at that, and told him I should be only too glad to come and see him. He gave me an odd sort of glance, as if he were wondering what on earth I or anybody else could care about him, and I left him fumbling with his latchkey. I think you will say I did pretty well when I tell you that within a few weeks I had made myself an intimate friend of Black’s. I shall never forget the first time I went to his room; I hope I shall never see such abject, squalid misery again. The foul paper, from which all pattern or trace of a pattern had long vanished, subdued and penetrated with the grime of the evil street, was hanging in mouldering pennons from the wall. Only at the end of the room was it possible to stand upright, and the sight of the wretched bed and the odour of corruption that pervaded the place made me turn faint and sick.
-
-===Chinese===
-
-那帽子本身就是一部传记：里子上一家皮卡迪利帽商的字号；可我想，叫花子也不会从阴沟里捡它。随后我抬头，看见哈勒斯登的布莱克医生在等我。怪事，是不是？可是，索尔兹伯里，多大的变化！我在哈勒斯登见布莱克医生走下他家台阶时，他是个挺直的人，脚步坚实，四肢匀称；一个，我会说，正当盛年的男人。可现在，我面前蹲着这个可怜的生灵：佝偻，衰弱，两颊凹陷，头发飞快地白，四肢抖抖索索凑在一处，眼里盛着凄苦。他谢我给他捡帽子，说：‘我看我自己是捡不着的了；如今跑不动了。风真大，先生，是不是？’说完就要走；我一点一点设法把他引进话流，我们便一路往东走。我看这人巴不得甩掉我；可我不打算放他走；末了他在一条凄惨街上的一所凄惨房子前停住。那，我真相信，是我见过的最悲惨的地段之一：房子新时想必就够腌臜丑陋了，还一年年积着污秽，如今像是倾着、晃着，就要倒坍。‘我住上头，’布莱克指着屋瓦说，‘不在前头——在后头。我在那儿很清静。今天就不请您进去了，改天——’我抓住这句，告诉他我巴不得去看他。他古怪地瞥了我一眼，像是纳闷我或任何旁人到底能把他放在心上；我丢下他摸索钥匙。我想，等我告诉你不出几个星期我就成了布莱克的至交，你会说我干得不坏。我永远忘不了头一回进他房间；但愿再不见到那样的卑贱腌臜的凄惨。污秽的墙纸，花样或花样的痕迹早已褪尽，浸透了那条恶街的垢腻，成片地挂在墙上，垂着朽烂的幡。只有屋子尽头可以立直身子；那张凄惨的床和满屋的腐坏气味，看得我发晕作呕。
-
-===Original===
-
-Here I found him munching a piece of bread; he seemed surprised to find that I had kept my promise, but he gave me his chair and sat on the bed while we talked. I used to go to see him often, and we had long conversations together, but he never mentioned Harlesden or his wife. I fancy that he supposed me ignorant of the matter, or thought that if I had heard of it, I should never connect the respectable Dr. Black of Harlesden with a poor garreteer in the backwoods of London. He was a strange man, and as we sat together smoking, I often wondered whether he were mad or sane, for I think the wildest dreams of Paracelsus and the Rosicrucians would appear plain and sober fact compared with the theories I have heard him earnestly advance in that grimy den of his. I once ventured to hint something of the sort to him. I suggested that something he had said was in flat contradiction to all science and all experience. ‘No,’ he answered, ‘not all experience, for mine counts for something. I am no dealer in unproved theories; what I say I have proved for myself, and at a terrible cost. There is a region of knowledge which you will never know, which wise men seeing from afar off shun like the plague, as well they may, but into that region I have gone. If you knew, if you could even dream of what may be done, of what one or two men have done in this quiet world of ours, your very soul would shudder and faint within you. What you have heard from me has been but the merest husk and outer covering of true science﻿—that science which means death, and that which is more awful than death, to those who gain it. No, when men say that there are strange things in the world, they little know the awe and the terror that dwell always with them and about them.’ There was a sort of fascination about the man that drew me to him, and I was quite sorry to have to leave London for a month or two; I missed his odd talk. A few days after I came back to town I thought I would look him up, but when I gave the two rings at the bell that used to summon him, there was no answer. I rang and rang again, and was just turning to go away, when the door opened and a dirty woman asked me what I wanted. From her look I fancy she took me for a plainclothes officer after one of her lodgers, but when I inquired if Mr. Black were in, she gave me a stare of another kind. ‘There’s no Mr.
-
-===Chinese===
-
-我在这儿撞见他正啃一块面包；见我竟守约而来，他像是吃了一惊；可他把椅子让给我，自己坐在床沿上同我说话。我常去看他，我们有过许多长谈；可他从不提哈勒斯登，也不提他的妻子。我猜他当我对那事一无所知，或者以为，我即便听说过，也决计不会把哈勒斯登那位体面的布莱克医生同一个伦敦穷巷阁楼上的可怜人连到一处。他是个奇怪的人；我们坐着抽烟时，我常常拿不准他是疯是清醒；因为我以为，同我在他那间垢腻的窟里听他恳切陈说的那些理论相比，帕拉塞尔苏斯和玫瑰十字会最狂的梦也要算平淡而清醒的事实了。有一回我斗胆向他透了点这个意思。我说，他的某些话同一切科学、一切经验公然相悖。‘不，’他答，‘不是一切经验；我的经验也要算数。我不贩未经验证的理论；我说的，都是我自己证明过的，付出了可怕的成本。有一个知识的区域，您永远不会知道；智者远远望见便像躲瘟疫一样躲开，也难怪；可我进过那个区域。您若是知道，哪怕只是梦到，在我们这个安静的世界里可以做出什么、有一两个人已经做出过什么，您的灵魂都会在您里面战栗发晕。您从我这里听到的，不过是真正科学最外层的壳和罩——那门科学，得着它的人得到的是死，和比死更可怕的东西。不；人们说世上有些怪事的时候，他们全然不知道那始终与他们同在、绕着他们的敬畏与恐怖。’这人身上有一种吸引我的魔力；后来不得不离开伦敦一两个月，我还真舍不得他那套怪谈。回城后几天，我想去看看他；可我照旧拉了两下从前唤他的铃，没有回应。我拉了又拉，正要转身走，门开了，一个肮脏的女人问我要什么。看她的神色，我猜她把我当成了盯她哪个房客的便衣；可我一问布莱克先生在不在，她换了一副眼色瞪我。‘这儿没有布莱克
-
-===Original===
-
-Black lives here,’ she said. ‘He’s gone. He’s dead this six weeks. I always thought he was a bit queer in his head, or else had been and got into some trouble or other. He used to go out every morning from ten till one, and one Monday morning we heard him come in, and go into his room and shut the door, and a few minutes after, just as we was a-sitting down to our dinner, there was such a scream that I thought I should have gone right off. And then we heard a stamping, and down he came, raging and cursing most dreadful, swearing he had been robbed of something that was worth millions. And then he just dropped down in the passage, and we thought he was dead. We got him up to his room, and put him on his bed, and I just sat there and waited, while my ’usband he went for the doctor. And there was the winder wide open, and a little tin box he had lying on the floor open and empty, but of course nobody could possible have got in at the winder, and as for him having anything that was worth anything, it’s nonsense, for he was often weeks and weeks behind with his rent, and my ’usband he threatened often and often to turn him into the street, for, as he said, we’ve got a living to myke like other people﻿—and, of course, that’s true; but, somehow, I didn’t like to do it, though he was an odd kind of a man, and I fancy had been better off. And then the doctor came and looked at him, and said as he couldn’t do nothing, and that night he died as I was a-sitting by his bed; and I can tell you that, with one thing and another, we lost money by him, for the few bits of clothes as he had were worth next to nothing when they came to be sold.’ I gave the woman half a sovereign for her trouble, and went home thinking of Dr. Black and the epitaph she had made him, and wondering at his strange fancy that he had been robbed. I take it that he had very little to fear on that score, poor fellow; but I suppose that he was really mad, and died in a sudden access of his mania.
-
-===Chinese===
-
-先生住，’她说。‘他走了。死了六个星期了。我一向当他脑子有点邪，再不就是招过什么祸。他每天早晨十点到一点出去；有个星期一早晨，我们听见他进来，进了屋，关上门；没过几分钟，我们正坐下吃午饭，那么一声尖叫，我想我都要背过气去了。跟着听见跺脚；他冲下楼来，又骂又咒，怕死人，赌咒说有人偷了他一样值几百万的东西。随后他就往过道里一倒，我们当他死了。我们把他弄上楼，搁到床上；我就坐在那儿守着，我家那口子去请医生。窗子敞得大开，他有个小铁盒躺在地上，开着，空着；可当然啦，谁也不可能打窗子进去；至于说他有什么值钱东西，那是胡说——他的房租常常一拖几个星期，我家那口子三番五次吓唬要把他撵到街上去；他说得对，咱们跟别人一样也要挣饭吃——这话当然不假；可不知怎么，我不忍心那么办，虽说他是那么个怪人，我看从前境况还好些。后来医生来了，看了看，说没救了；当天夜里，我正坐在他床边，他就死了。我告诉您吧，七算八算，我们在他身上还赔了钱：他那几件破衣裳，卖起来简直不值什么。’我给了那女人半镑，谢她费心；一路想着布莱克医生和她给他做的这篇墓志，想着他被人偷了的那份怪念头。依我看，这一层他没什么可怕的，可怜人；多半是真疯了，死在疯病的一次骤发里。
-
-===Original===
-
-His landlady said that once or twice when she had had occasion to go into his room (to dun the poor wretch for his rent, most likely), he would keep her at the door for about a minute, and that when she came in she would find him putting away his tin box in the corner by the window; I suppose he had become possessed with the idea of some great treasure, and fancied himself a wealthy man in the midst of all his misery. *Explicit*, my tale is ended, and you see that though I knew Black, I know nothing of his wife or of the history of her death.﻿—That’s the Harlesden case, Salisbury, and I think it interests me all the more deeply because there does not seem the shadow of a possibility that I or anyone else will ever know more about it. What do you think of it?”
-
-“Well, Dyson, I must say that I think you have contrived to surround the whole thing with a mystery of your own making. I go for the doctor’s solution: Black murdered his wife, being himself in all probability an undeveloped lunatic.”
-
-“What? Do you believe, then, that this woman was something too awful, too terrible to be allowed to remain on the earth? You will remember that the doctor said it was the brain of a devil?”
-
-“Yes, yes, but he was speaking, of course, metaphorically. It’s really quite a simple matter if you only look at it like that.”
-
-“Ah, well, you may be right; but yet I am sure you are not. Well, well, it’s no good discussing it any more. A little more Benedictine? That’s right; try some of this tobacco. Didn’t you say that you had been bothered by something﻿—something which happened that night we dined together?”
-
-“Yes, I have been worried, Dyson, worried a great deal. I﻿—But it’s such a trivial matter﻿—indeed, such an absurdity﻿—that I feel ashamed to trouble you with it.”
-
-“Never mind, let’s have it, absurd or not.”
-
-With many hesitations, and with much inward resentment of the folly of the thing, Salisbury told his tale, and repeated reluctantly the absurd intelligence and the absurder doggerel of the scrap of paper, expecting to hear Dyson burst out into a roar of laughter.
-
-“Isn’t it too bad that I should let myself be bothered by such stuff as that?” he asked, when he had stuttered out the jingle of once, and twice, and thrice.
-
-Dyson listened to it all gravely, even to the end, and meditated for a few minutes in silence.
-
-===Chinese===
-
-他的房东太太说，有一两回她有事进他房间（多半是催那可怜人的房租），他总把她堵在门口约莫一分钟；等她进去，总撞见他把铁盒往窗口的角落里收。我猜他迷上了什么大宝藏的念头，在满坑满谷的凄惨当中把自己当成了阔人。Explicit——我的故事完了；你瞧，我虽认得了布莱克，对他妻子、对她死的历史却一无所知。——这就是哈勒斯登案，索尔兹伯里；我看它叫我兴味更深，正因为看不出一丝一毫的可能——我或任何旁人——会再多知道它一分。你怎么看？”
-
-“呃，戴森，我得说，你这是设法用你自己造的神秘把整件事围了起来。我赞成那位医生的解决：布莱克杀了他的妻子，他自己多半是个没发作透的疯子。”
-
-“什么？这么说，你相信这女人是某种太可怕、太骇人、不该容她留在地上的东西？你记得医生的话吧：那是一个魔鬼的脑子？”
-
-“是，是；他当然是打比方。照这么看，事情实在简单得很。”
-
-“啊，好吧，也许你对；可我确信你不对。算了算了，再争没用。再来点本笃甜酒？这就对了；尝尝这种烟。你不是说过，咱们一起吃晚饭那晚，你被一件事搅得不行？”
-
-“是，我是烦得够呛，戴森。我——可这事这样琐碎——实在是这样荒唐——我都害臊拿它麻烦你。”
-
-“不妨事，说来听听，荒唐不荒唐的。”
-
-索尔兹伯里结结巴巴，心里直怨这事的愚蠢，到底把他的故事讲了，又勉勉强强把那纸片上荒唐的消息和更荒唐的歪诗背了一遍，等着听戴森哄然大笑。
-
-“我竟叫这样的玩意儿缠住，是不是太没出息了？”他把一遍、两遍、三遍的顺口溜磕磕绊绊说完之后问。
-
-戴森郑重地听完了全部，听到末尾也郑重，又默默想了几分钟。
-
-===Original===
-
-“Yes,” he said at length, “it was a curious chance, your taking shelter in that archway just as those two went by. But I don’t know that I should call what was written on the paper nonsense; it is bizarre certainly, but I expect it has a meaning for somebody. Just repeat it again, will you, and I will write it down. Perhaps we might find a cipher of some sort, though I hardly think we shall.”
-
-Again had the reluctant lips of Salisbury slowly to stammer out the rubbish that he abhorred, while Dyson jotted it down on a slip of paper.
-
-“Look over it, will you?” he said, when it was done; “it may be important that I should have every word in its place. Is that all right?”
-
-“Yes; that is an accurate copy. But I don’t think you will get much out of it. Depend upon it, it is mere nonsense, a wanton scribble. I must be going now, Dyson. No, no more; that stuff of yours is pretty strong. Good night.”
-
-“I suppose you would like to hear from me, if I did find out anything?”
-
-“No, not I; I don’t want to hear about the thing again. You may regard the discovery, if it is one, as your own.”
-
-“Very well. Good night.”
-
-===Chinese===
-
-“是，”他终于说，“你躲进那道拱廊、正赶上那两人走过，是个古怪的巧合。可我不见得就把纸上写的叫胡话；它怪诞，不假；可我想，它对某个人有个意思。再背一遍，好吗？我记下来。说不定能找出某种密码；虽然我看不大像。”
-
-索尔兹伯里那不情愿的嘴唇，只得又慢慢把那段他深恶的废话磕出来；戴森把它记在一张纸条上。
-
-“核对一遍，好吗？”记完他说；“每个字各就各位也许要紧。都对？”
-
-“对；一字不差。可我看你从中榨不出什么。你放心，那就是胡话，任性的涂鸦。我得走了，戴森。不添了；你那家伙劲儿不小。晚安。”
-
-“要是我真查出点什么，你想听信儿吗？”
-
-“不，不想；我不想再听这东西。那发现——若是发现——就算你自己的吧。”
-
-“很好。晚安。”
-
-### IV / IV
-
-### IV / IV
-===Original===
-
-A good many hours after Salisbury had returned to the company of the green rep chairs, Dyson still sat at his desk, itself a Japanese romance, smoking many pipes, and meditating over his friend’s story. The bizarre quality of the inscription which had annoyed Salisbury was to him an attraction, and now and again he took it up and scanned thoughtfully what he had written, especially the quaint jingle at the end. It was a token, a symbol, he decided, and not a cipher, and the woman who had flung it away was in all probability entirely ignorant of its meaning; she was but the agent of the “Sam” she had abused and discarded, and he too was again the agent of someone unknown, possibly of the individual styled Q, who had been forced to visit his French friends. But what to make of “Traverse Handel S.” Here was the root and source of the enigma, and not all the tobacco of Virginia seemed likely to suggest any clue here. It seemed almost hopeless, but Dyson regarded himself as the Wellington of mysteries, and went to bed feeling assured that sooner or later he would hit upon the right track. For the next few days he was deeply engaged in his literary labours, labours which were a profound mystery even to the most intimate of his friends, who searched the railway bookstalls in vain for the result of so many hours spent at the Japanese bureau in company with strong tobacco and black tea. On this occasion Dyson confined himself to his room for four days, and it was with genuine relief that he laid down his pen and went out into the streets in quest of relaxation and fresh air. The gas-lamps were being lighted, and the fifth edition of the evening papers was being howled through the streets, and Dyson, feeling that he wanted quiet, turned away from the clamorous Strand, and began to trend away to the northwest. Soon he found himself in streets that echoed to his footsteps, and crossing a broad new thoroughfare, and verging still to the west, Dyson discovered that he had penetrated to the depths of Soho. Here again was life; rare vintages of France and Italy, at prices which seemed contemptibly small, allured the passerby; here were cheeses, vast and rich, here olive oil, and here a grove of Rabelaisian sausages; while in a neighbouring shop the whole Press of Paris appeared to be on sale.
-
-===Chinese===
-
-索尔兹伯里回到他那绿棱纹布椅子的怀抱许多个钟头之后，戴森还坐在他的书桌前——那桌子本身就是一部日本传奇——抽着许多斗烟，琢磨朋友的故事。那张搅扰了索尔兹伯里的字条的怪诞品质，在他却是吸引；他不时拿起来，若有所思地细看自己记下的东西，尤其末尾那段古怪的顺口溜。那是一个记号，一个象征，他断定，不是密码；摔掉它的女人多半对它的意义全然无知；她不过是她骂过又甩掉的那个“萨姆”的工具；而萨姆，又是另一个不认识的人的工具——多半就是那位不得不去访他法国朋友、人称 Q 的那位。可“Traverse Handel S.”当作何解？谜的根和源就在这里；弗吉尼亚的全部烟草怕也提示不出半条线索。看来几乎无望；可戴森自视为谜案界的威灵顿，上床时深信迟早会摸上正道。随后几天他深深埋头于文学的劳作——那劳作连他最亲密的朋友也全然莫测；他们白费劲地在铁路书摊上搜寻那许多时辰的成果——在日本写字台边、伴着烈烟与浓茶度过的时辰。这一回戴森闭门四天；撂下笔、出门寻松弛和新鲜空气时，他由衷地松快。煤气灯正在点亮；晚报的第五版正在街上一路嚎着卖；戴森觉得需要清静，从喧嚷的河滨转开，朝西北斜行。不多时他走进了只回声应着他脚步的街；穿过一条宽阔的新马路，仍偏西行，戴森发觉自己已钻进苏荷区的腹地。这儿又是一片生活：法国意大利的罕见佳酿，价钱低得近乎可鄙，向行人招手；这边是奶酪，大块而丰腴；这边是橄榄油；这边是一片拉伯雷式香肠的林子；隔壁铺子里，巴黎的全部报界仿佛都在出售。
-
-===Original===
-
-In the middle of the roadway a strange miscellany of nations sauntered to and fro, for there cab and hansom rarely ventured; and from window over window the inhabitants looked forth in pleased contemplation of the scene. Dyson made his way slowly along, mingling with the crowd on the cobblestones, listening to the queer babel of French and German, and Italian and English, glancing now and again at the shopwindows with their levelled batteries of bottles, and had almost gained the end of the street, when his attention was arrested by a small shop at the corner, a vivid contrast to its neighbours. It was the typical shop of the poor quarter; a shop entirely English. Here were vended tobacco and sweets, cheap pipes of clay and cherrywood; penny exercise-books and penholders jostled for precedence with comic songs, and story papers with appalling cuts showed that romance claimed its place beside the actualities of the evening paper, the bills of which fluttered at the doorway. Dyson glanced up at the name above the door, and stood by the kennel trembling, for a sharp pang, the pang of one who has made a discovery, had for a moment left him incapable of motion. The name over the shop was Travers. Dyson looked up again, this time at the corner of the wall above the lamppost, and read in white letters on a blue ground the words “Handel Street, W. C.,” and the legend was repeated in fainter letters just below. He gave a little sigh of satisfaction, and without more ado walked boldly into the shop, and stared full in the face the fat man who was sitting behind the counter. The fellow rose to his feet, and returned the stare a little curiously, and then began in stereotyped phrase﻿—
-
-“What can I do for you, sir?”
-
-Dyson enjoyed the situation and a dawning perplexity on the man’s face. He propped his stick carefully against the counter and leaning over it, said slowly and impressively﻿—
-
-“Once around the grass, and twice around the lass, and thrice around the maple-tree.”
-
-Dyson had calculated on his words producing an effect, and he was not disappointed. The vendor of miscellanies gasped, open-mouthed like a fish, and steadied himself against the counter. When he spoke, after a short interval, it was in a hoarse mutter, tremulous and unsteady.
-
-“Would you mind saying that again, sir? I didn’t quite catch it.”
-
-===Chinese===
-
-马路当中，各色国民的杂拌来来往往信步走着；那儿马车和双轮车很少敢闯；一窗又一窗，住户们愉快地观赏着楼下的景象，探出身来。戴森慢慢往前蹭，混在鹅卵石上的人群里，听着法语德语、意大利语英语的怪样巴别，不时瞟一眼铺面的橱窗——一排排瞄准了行人的瓶子阵——几乎走到了街尾，一家拐角上的小铺攫住了他的注意；同左右邻居一比，它是个鲜明的对照。这是穷区的典型铺子：一家彻头彻尾的英国铺子。这儿卖烟草和糖果，黏土和樱木的贱烟斗；一便士的练习簿和笔杆同滑稽歌片挤作一堆；登着吓人插图的故事报表明，传奇在晚报的实事旁边也占有一席——晚报的招贴正在门口飘。戴森抬眼望门楣上的字号，站在水沟边发起抖来：发现者那一阵尖锐的痛，一时叫他动弹不得。铺子上方的名字是：特拉弗斯。戴森又抬头，这回望向灯柱上方的墙角，蓝底白字读出“亨德尔街，W.C.”；稍下一行，同样几个字淡一点，又写了一遍。他满意地轻轻叹了口气，二话不说大步走进铺子，直直瞪住坐在柜台后面的那个胖子。那家伙站起身，有点好奇地回瞪；然后套着老套的腔调开口——
-
-“先生，要点什么？”
-
-戴森享受着这局面，享受那人脸上渐渐起来的困惑。他把手杖仔细靠上柜台，探身过去，慢而重地说——
-
-“绕着草地转一圈，绕着姑娘转两圈，绕着枫树转三圈。”
-
-戴森算准了他的话会发生效果，他没有失望。那杂货贩子倒抽一口气，嘴张得像条鱼，扶住柜台才稳住。隔了一小会儿他才开口，声音嘶哑地咕哝，发着颤：
-
-“先生，劳驾再说一遍行吗？我没听真。”
-
-===Original===
-
-“My good man, I shall most certainly do nothing of the kind. You heard what I said perfectly well. You have got a clock in your shop, I see; an admirable timekeeper, I have no doubt. Well, I give you a minute by your own clock.”
-
-The man looked about him in a perplexed indecision, and Dyson felt that it was time to be bold.
-
-“Look here, Travers, the time is nearly up. You have heard of Q, I think. Remember, I hold your life in my hands. Now!”
-
-Dyson was shocked at the result of his own audacity. The man shrank and shrivelled in terror, the sweat poured down a face of ashy white, and he held up his hands before him.
-
-“Mr. Davies, Mr. Davies, don’t say that﻿—don’t for Heaven’s sake. I didn’t know you at first, I didn’t indeed. Good God! Mr. Davies, you wouldn’t ruin me? I’ll get it in a moment.”
-
-“You had better not lose any more time.”
-
-The man slunk piteously out of his own shop, and went into a back parlour. Dyson heard his trembling fingers fumbling with a bunch of keys, and the creak of an opening box. He came back presently with a small package neatly tied up in brown paper in his hands, and, still full of terror, handed it to Dyson.
-
-“I’m glad to be rid of it,” he said. “I’ll take no more jobs of this sort.”
-
-===Chinese===
-
-“我的好人，那种事我当然不会再做一遍。我的话你听得清清楚楚。你铺里有只钟，我看见了；一顶好的计时器，我毫不怀疑。好，按你自己的钟，给你一分钟。”
-
-那人困惑无措地四下张望；戴森觉得，该来横的了。
-
-“听着，特拉弗斯，时间快到了。你听说过 Q 吧，我想。记住：你的命攥在我手里。说！”
-
-戴森被自己的大胆的战果吓了一跳。那人又缩又瘪，吓出一身；汗淌下一张死灰的脸；他双手举在胸前。
-
-“戴维斯先生，戴维斯先生，别这么说——看老天的份上，别。我起先没认出您，真没认出。我的天！戴维斯先生，您不会毁了我吧？我这就去取。”
-
-“你最好别再耽搁。”
-
-那人可怜巴巴地溜出自己的铺子，进了后客厅。戴森听见他发抖的手指在一串钥匙里摸索，又听见开箱的吱呀。不多时他回来了，双手捧着一个小包，牛皮纸整整齐齐捆着；仍是满心恐惧，递给戴森。
-
-“能脱手我真高兴，”他说。“这种差事我再也不接了。”
-
-===Original===
-
-Dyson took the parcel and his stick, and walked out of the shop with a nod, turning round as he passed the door. Travers had sunk into his seat, his face still white with terror, with one hand over his eyes, and Dyson speculated a good deal as he walked rapidly away as to what queer chords those could be on which he had played so roughly. He hailed the first hansom he could see and drove home, and when he had lit his hanging lamp, and laid his parcel on the table, he paused for a moment, wondering on what strange thing the lamplight would soon shine. He locked his door, and cut the strings, and unfolded the paper layer after layer, and came at last to a small wooden box, simply but solidly made. There was no lock, and Dyson had simply to raise the lid, and as he did so he drew a long breath and started back. The lamp seemed to glimmer feebly like a single candle, but the whole room blazed with light﻿—and not with light alone, but with a thousand colours, with all the glories of some painted window; and upon the walls of his room and on the familiar furniture, the glow flamed back and seemed to flow again to its source, the little wooden box. For there upon a bed of soft wool lay the most splendid jewel, a jewel such as Dyson had never dreamed of, and within it shone the blue of far skies, and the green of the sea by the shore, and the red of the ruby, and deep violet rays, and in the middle of all it seemed aflame as if a fountain of fire rose up, and fell, and rose again with sparks like stars for drops. Dyson gave a long deep sigh, and dropped into his chair, and put his hands over his eyes to think. The jewel was like an opal, but from a long experience of the shopwindows he knew there was no such thing as an opal one-quarter or one-eighth of its size. He looked at the stone again, with a feeling that was almost awe, and placed it gently on the table under the lamp, and watched the wonderful flame that shone and sparkled in its centre, and then turned to the box, curious to know whether it might contain other marvels. He lifted the bed of wool on which the opal had reclined, and saw beneath, no more jewels, but a little old pocketbook, worn and shabby with use. Dyson opened it at the first leaf, and dropped the book again appalled. He had read the name of the owner, neatly written in blue ink:
-
-**Steven Black**, M.D.,
-
-Oranmore,
-
-Devon Road,
-
-Harlesden.
-
-===Chinese===
-
-戴森拿了包裹和手杖，点点头走出铺子，过门时又回头望了一眼。特拉弗斯瘫坐回座位，脸还是吓得雪白，一只手掩着眼。戴森快步走开，一路着实琢磨：他这通乱弹，弹的是哪几根古怪的弦。他招呼了望见的第一辆双轮马车回家；点亮吊灯，把包裹放上桌，他停了一刻，猜灯光很快要照见的会是什么怪东西。他锁上门，割断绳子，一层一层揭开纸，末了露出一支小木匣，做工简单而结实。没有锁；戴森只消掀开盖子；一掀之下，他深深吸气，倒退一步。灯像是弱成了一支残烛；可满屋爆出光来——不止是光，是千百种颜色，是一扇彩绘窗的全部辉煌；他房间的墙上、熟悉的家具上，那辉光熊熊地映回来，仿佛又流回它的源头——那支小木匣。因为软软一层羊毛上，卧着一件最华美的宝石，戴森做梦也未见过的宝石；它里面亮着远天的蓝、岸边海水的绿、红宝石的红、深深的紫罗兰的光；而正中央像烧着，仿佛一注火的泉升起来，落下去，又升起来，火花如星，滴落如珠。戴森长长深深叹了口气，跌坐进椅子，双手掩眼，想。这宝石像一颗蛋白石；可凭他多年看橱窗的经验，他知道世上没有四分之一、八分之一这个尺寸的蛋白石。他又看那石头，怀着近乎敬畏的感觉，轻轻把它摆在灯下的桌上，望着它中央那奇妙的、闪闪烁烁的火；然后转向木匣，好奇它还装不装着别的奇迹。他掀起蛋白石卧过的那层羊毛，看见底下再没有宝石，只有一本旧的小记事本，用得又破又寒碜。戴森翻开第一页，骇然把本子又跌落。他读到了物主的名字，蓝墨水端端正正写着：
-
-**史蒂文·布莱克**，医学博士，
-
-奥兰莫尔，
-
-德文路，
-
-哈勒斯登。
-
-===Original===
-
-It was several minutes before Dyson could bring himself to open the book a second time; he remembered the wretched exile in his garret; and his strange talk, and the memory too of the face he had seen at the window, and of what the specialist had said, surged up in his mind, and as he held his finger on the cover, he shivered, dreading what might be written within. When at last he held it in his hand, and turned the pages, he found that the first two leaves were blank, but the third was covered with clear, minute writing, and Dyson began to read with the light of the opal flaming in his eyes.
-
-===Chinese===
-
-过了好几分钟，戴森才提得起劲把本子第二次打开；他想起阁楼上那个凄惨的流亡者，想起他的怪谈，也想起他在窗口见过的那张脸，和那位专家说过的话；这一齐涌上心头；手指搭着封皮，他打了个寒噤，怕里面写着的东西。末了他把它拿在手里翻页：头两页空白；第三页密密写满清秀的小字；蛋白石的光焰在他眼里烧着，戴森开始读。
-
-### V / V
-
-### V / 
-===Original===
-
-“Ever since I was a young man”﻿—the record began﻿—“I devoted all my leisure and a good deal of time that ought to have been given to other studies to the investigation of curious and obscure branches of knowledge. What are commonly called the pleasures of life had never any attractions for me, and I lived alone in London, avoiding my fellow-students, and in my turn avoided by them as a man self-absorbed and unsympathetic. So long as I could gratify my desire of knowledge of a peculiar kind, knowledge of which the very existence is a profound secret to most men, I was intensely happy, and I have often spent whole nights sitting in the darkness of my room, and thinking of the strange world on the brink of which I trod. My professional studies, however, and the necessity of obtaining a degree, for some time forced my more obscure employment into the background, and soon after I had qualified I met Agnes, who became my wife. We took a new house in this remote suburb, and I began the regular routine of a sober practice, and for some months lived happily enough, sharing in the life about me, and only thinking at odd intervals of that occult science which had once fascinated my whole being. I had learnt enough of the paths I had begun to tread to know that they were beyond all expression difficult and dangerous, that to persevere meant in all probability the wreck of a life, and that they led to regions so terrible, that the mind of man shrinks appalled at the very thought. Moreover, the quiet and the peace I had enjoyed since my marriage had wiled me away to a great extent from places where I knew no peace could dwell. But suddenly﻿—I think indeed it was the work of a single night, as I lay awake on my bed gazing into the darkness﻿—suddenly, I say, the old desire, the former longing, returned, and returned with a force that had been intensified ten times by its absence; and when the day dawned and I looked out of the window, and saw with haggard eyes the sunrise in the east, I knew that my doom had been pronounced; that as I had gone far, so now I must go farther with unfaltering steps. I turned to the bed where my wife was sleeping peacefully, and lay down again, weeping bitter tears, for the sun had set on our happy life and had risen with a dawn of terror to us both.
-
-===Chinese===
-
-“我还年轻的时候起”——自述这样开头——“就把全部闲暇、还有许多本该给别门功课的时间，献给冷僻幽暗的知识的探究。寻常所谓人生的行乐，于我素来无味；我独自住在伦敦，避开同学们，也被他们避开，当作一个只顾自己不通人情的家伙。只要能满足我对一种特殊知识的渴望——其存在本身对多数人便是深藏的秘密——我便极度快活；我常常整夜坐在屋里的黑暗中，想着我脚边那个奇异世界的边缘。然而我的专业功课和考取学位的必要，一度把我那门幽暗的营生挤到背后；取得资格后不久，我遇见了阿格尼丝，她成了我的妻子。我们在这遥远的郊区赁了新居，我开始清醒诊务的寻常日课；有几个月过得相当快乐，参与着四周的生活，只是偶尔想起那门曾迷住我整个存在的隐秘科学。我起步走的那几条路，我已经学得够多，知道它们难以形容地艰险；坚持下去多半意味着一生的沉毁；它们通向的地界那样可怕，人的念头一碰就吓得缩回。何况婚后享有的安静与平安，已在很大程度上把我从那些我知道绝无平安的处所诱开。可是忽然——我确实想，那是一夜之间的事，我睁着眼躺在床上，望着黑暗——忽然，我说，旧的欲望、从前的渴望回来了，而且因了这番缺席，回来时猛了十倍；天亮时我望向窗外，用枯槁的眼看东方的日出，我知道我的判决下了；我既已走得远，如今就必须以不踌躇的步子走得更远。我转向妻子安睡的床，重新躺下，流着苦泪；太阳已落在我们的幸福生活上，又带着一个恐怖的黎明，为我们两个升起来。
-
-===Original===
-
-I will not set down here in minute detail what followed; outwardly I went about the day’s labour as before, saying nothing to my wife. But she soon saw that I had changed; I spent my spare time in a room which I had fitted up as a laboratory, and often I crept upstairs in the grey dawn of the morning, when the light of many lamps still glowed over London; and each night I had stolen a step nearer to that great abyss which I was to bridge over, the gulf between the world of consciousness and the world of matter. My experiments were many and complicated in their nature, and it was some months before I realized whither they all pointed, and when this was borne in upon me in a moment’s time, I felt my face whiten and my heart still within me. But the power to draw back, the power to stand before the doors that now opened wide before me and not to enter in, had long ago been absent; the way was closed, and I could only pass onward. My position was as utterly hopeless as that of the prisoner in an utter dungeon, whose only light is that of the dungeon above him; the doors were shut and escape was impossible. Experiment after experiment gave the same result, and I knew, and shrank even as the thought passed through my mind, that in the work I had to do there must be elements which no laboratory could furnish, which no scales could ever measure. In that work, from which even I doubted to escape with life, life itself must enter; from some human being there must be drawn that essence which men call the soul, and in its place (for in the scheme of the world there is no vacant chamber)﻿—in its place would enter in what the lips can hardly utter, what the mind cannot conceive without a horror more awful than the horror of death itself. And when I knew this, I knew also on whom this fate would fall; I looked into my wife’s eyes. Even at that hour, if I had gone out and taken a rope and hanged myself, I might have escaped, and she also, but in no other way. At last I told her all. She shuddered, and wept, and called on her dead mother for help, and asked me if I had no mercy, and I could only sigh. I concealed nothing from her; I told her what she would become, and what would enter in where her life had been; I told her of all the shame and of all the horror.
-
-===Chinese===
-
-此后的事，我不在此细录；表面上我照旧操持白日的营生，对妻子一字不提。可她不久就看出我变了；我把余暇都耗在一间布置成实验室的屋子里；常常，在灰蒙蒙的清晨，当万家灯火还亮在伦敦上空，我蹑手蹑脚上楼；每夜我向那道我必须跨过的深渊——意识的世界与物质的世界之间的鸿沟——又偷近一步。我的实验繁多而复杂；过了几个月我才明白它们全都指向哪里；当这一点在一瞬间灌进我心，我觉得脸白了，心停了。可退回的力量，站在那扇此刻向我敞开的门前而不进去的力量，早已不存在；路已封死，我只能向前。我的处境同一个黑牢囚徒一样绝望无门——他唯一的光是头顶上一层牢房的光；门都关了，逃脱无望。一次又一次的实验给出同一个结果；我知道了——念头掠过心里时我自己也缩了一下——在我必须做的这件活计里，必得有实验室供不起、天平称不出的元素。在这件连我都怀疑能否活着脱身的活计里，必须进入生命本身；必须从某个活人身上抽出人们称作灵魂的那种精粹；而它的位置上（因为世界的格局里没有空着的房间）——它的位置上会进来嘴唇几乎说不出、头脑一想便觉比死本身更可怕的恐怖。知道了这一点，我也就知道了这命运会落在谁身上；我望进我妻子的眼睛。哪怕在那一刻，我若出门寻一根绳子上吊，我还能逃脱，她也一样；再没有别的路。末了我对她全说了。她战栗，流泪，唤她死去的母亲来救，问我有没有一点慈悲；我只能叹气。我什么都没有瞒她；我告诉她她将变成什么，她的生命离开之后会进来什么；我把一切耻辱、一切恐怖都告诉了她。”
-
-===Original===
-
-You who will read this when I am dead﻿—if indeed I allow this record to survive﻿—you who have opened the box and have seen what lies there, if you could understand what lies hidden in that opal! For one night my wife consented to what I asked of her, consented with the tears running down her beautiful face, and hot shame flushing red over her neck and breast, consented to undergo this for me. I threw open the window, and we looked together at the sky and the dark earth for the last time; it was a fine starlight night, and there was a pleasant breeze blowing, and I kissed her on her lips, and her tears ran down upon my face. That night she came down to my laboratory, and there, with shutters bolted and barred down, with curtains drawn thick and close, so that the very stars might be shut out from the sight of that room, while the crucible hissed and boiled over the lamp, I did what had to be done, and led out what was no longer a woman. But on the table the opal flamed and sparkled with such light as no eyes of man have ever gazed on, and the rays of the flame that was within it flashed and glittered, and shone even to my heart. My wife had only asked one thing of me; that when there came at last what I had told her, I would kill her. I have kept that promise.”
-
----
-
-There was nothing more. Dyson let the little pocketbook fall, and turned and looked again at the opal with its flaming inmost light, and then with unutterable irresistible horror surging up in his heart, grasped the jewel, and flung it on the ground, and trampled it beneath his heel. His face was white with terror as he turned away, and for a moment stood sick and trembling, and then with a start he leapt across the room and steadied himself against the door. There was an angry hiss, as of steam escaping under great pressure, and as he gazed, motionless, a volume of heavy yellow smoke was slowly issuing from the very centre of the jewel, and wreathing itself in snakelike coils above it. And then a thin white flame burst forth from the smoke, and shot up into the air and vanished; and on the ground there lay a thing like a cinder, black and crumbling to the touch.
-
-===Chinese===
-
-“你——在我死后读到这些的人（倘若我竟容这册子留存）——你——打开木匣、看见了里面躺着什么的人：但愿你能懂得那颗蛋白石里藏着什么！因为有一夜，我的妻子应允了我求她的事；应允时泪水流下她美丽的脸，滚烫的羞红烧过她的颈和胸；她应允为我受这一遭。我推开窗，我们最后望了一眼天空和黑黑的大地；那是个晴好的星夜，一阵宜人的微风；我吻她的唇，她的泪落在我的脸上。那夜她下到我的实验室；在那儿，百叶闩死窗闩牢，厚帘拉得严丝合缝，连星光也不许进那屋子的眼——坩埚在灯上嘶嘶滚沸——我做下了必须做的事，领出来的，已不再是一个女人。而桌上，蛋白石燃着、闪着人眼从未见过的光；它里面那团火的芒闪烁着、放着亮，一直照进我的心。我妻子只求过我一件事：当那件事终于来到时——我对她说过的那件——我要杀了她。这个诺言，我守住了。”
-
----
-
-再没有别的了。戴森任那本小记事本落下，转身又看那颗蛋白石，看它至内燃烧的光；随后，一股不可抗拒的无从言说的恐怖涌上心头，他一把攥住宝石，摔在地上，用脚跟碾。转过身时他的脸白得怕人；有一刻，他恶心地发着抖立着；随即一惊，纵身跃过房间，扶住门稳住。只听一声怒嘶，像高压下逃逸的蒸汽；他一动不动地望着：一股浓重的黄烟正从宝石的正中央缓缓冒出，在它上方盘成蛇一样的圈。随后一道细白的火从烟里迸出，射上空中，没了；地上躺着一样东西，像一块焦炭，黑的，一碰即碎。
-
-## The Monstrance / 圣体光
-===Original===
-
-Then it fell out in the sacring of the Mass that right as the priest heaved up the Host there came a beam redder than any rose and smote upon it, and then it was changed bodily into the shape and fashion of a Child having his arms stretched forth, as he had been nailed upon the Tree.
-
-> Old Romance
-
-So far things were going very well indeed. The night was thick and black and cloudy, and the German force had come three-quarters of their way or more without an alarm. There was no challenge from the English lines; and indeed the English were being kept busy by a high shellfire on their front. This had been the German plan; and it was coming off admirably. Nobody thought that there was any danger on the left; and so the Prussians, writhing on their stomachs over the ploughed field, were drawing nearer and nearer to the wood. Once there they could establish themselves comfortably and securely during what remained of the night; and at dawn the English left would be hopelessly enfiladed﻿—and there would be another of those movements which people who really understand military matters call “readjustments of our line.”
-
-The noise made by the men creeping and crawling over the fields was drowned by the cannonade, from the English side as well as the German. On the English centre and right things were indeed very brisk; the big guns were thundering and shrieking and roaring, the machine-guns were keeping up the very devil’s racket; the flares and illuminating shells were as good as the Crystal Palace in the old days, as the soldiers said to one another. All this had been thought of and thought out on the other side. The German force was beautifully organised. The men who crept nearer and nearer to the wood carried quite a number of machine guns in bits on their backs; others of them had small bags full of sand; yet others big bags that were empty. When the wood was reached the sand from the small bags was to be emptied into the big bags; the machine-gun parts were to be put together, the guns mounted behind the sandbag redoubt, and then, as Major Von und Zu pleasantly observed, “the English pigs shall to gehenna-fire quickly come.”
-
-===Chinese===
-
-于是，在弥撒的祝圣时刻，正当神父举起圣体，一道红过任何玫瑰的光射来，落在它上；它随即整个变化，成了一个孩童的形貌，双臂张开，像被钉在十字架上一般。
-
-> 古老罗曼司
-
-到这时，事情进行得实在顺当。夜又浓又黑又多云；德国部队没触发一次警报，已走完了四分之三的路还多。英军防线没有喝问；英军确实正被正面一阵高射率的炮火缠得手忙脚乱。这正是德方的计划；执行得漂亮极了。没人以为左翼有什么危险；于是普鲁士人贴着犁过的田地匍匐扭动，离那片树林越来越近。一到那里，他们便可在残夜里安安稳稳扎住脚；拂晓时分，英军左翼便要被纵射得没有指望——于是又要来一回那种被真正懂军事的人称作“我军战线之调整”的动作。
-
-人在田里爬行的声音，被双方的炮声淹没了。英军中路和右翼的确打得火热；大炮轰鸣尖啸，机枪吵得赛过群魔；照明弹和照明炮弹亮得同旧日的水晶宫一样，士兵们彼此这么说。这一切，对面都想到、算到了。德军组织得漂漂亮亮。朝树林越爬越近的人背上背着拆散的机枪部件，数量可观；有的背着满袋的沙；有的背着空的大袋。一到树林，小袋的沙倒进大袋；机枪零件装配起来，架在沙袋碉楼后面；随后，正如冯·翁德·楚少校愉快地说：“英国猪就要快快下地狱火了。”
-
-===Original===
-
-The major was so well pleased with the way things had gone that he permitted himself a very low and guttural chuckle; in another ten minutes success would be assured. He half turned his head round to whisper a caution about some detail of the sandbag business to the big sergeant-major, Karl Heinz, who was crawling just behind him. At that instant Karl Heinz leapt into the air with a scream that rent through the night and through all the roaring of the artillery. He cried in a terrible voice, “The Glory of the Lord!” and plunged and pitched forward, stone dead. They said that his face as he stood up there and cried aloud was as if it had been seen through a sheet of flame.
-
-“They” were one or two out of the few who got back to the German lines. Most of the Prussians stayed in the ploughed field. Karl Heinz’s scream had frozen the blood of the English soldiers, but it had also ruined the major’s plans. He and his men, caught all unready, clumsy with the burdens that they carried, were shot to pieces; hardly a score of them returned. The rest of the force were attended to by an English burying party. According to custom the dead men were searched before they were buried, and some singular relies of the campaign were found upon them, but nothing so singular as Karl Heinz’s diary.
-
-He had been keeping it for some time. It began with entries about bread and sausage and the ordinary incidents of the trenches; here and there Karl wrote about an old grandfather, and a big china pipe, and pinewoods and roast goose. Then the diarist seemed to get fidgety about his health. Thus:
-
-April 17.﻿—Annoyed for some days by murmuring sounds in my head. I trust I shall not become deaf, like my departed uncle Christopher.
-
-April 20.﻿—The noise in my head grows worse; it is a humming sound. It distracts me; twice I have failed to hear the captain and have been reprimanded.
-
-April 22.﻿—So bad is my head that I go to see the doctor. He speaks of tinnitus, and gives me an inhaling apparatus that shall reach, he says, the middle ear.
-
-April 25.﻿—The apparatus is of no use. The sound is now become like the booming of a great church bell. It reminds me of the bell at St. Lambart on that terrible day of last August.
-
-April 26.﻿—I could swear that it is the bell of St. Lambart that I hear all the time. They rang it as the procession came out of the church.
-
-===Chinese===
-
-少校对局势的进展满意极了，容自己发出一声低低的、喉音的轻笑；再过十分钟，成功便万无一失。他半转过头发，想对紧跟在身后爬行的军士长卡尔·海因茨叮嘱几句沙袋的细节。就在这一瞬，卡尔·海因茨一声尖叫跳起半空，撕裂了黑夜，也穿透了全部炮吼。他用可怕的声音喊：“主的荣耀！”随即一个跟头栽倒，死透了。据说他立在那里高喊时的那张脸，像隔着一层火焰看见的。
-
-“据说”——是退回德军防线的寥寥几人里的一两个。多数普鲁士人留在了犁过的田里。卡尔·海因茨的尖叫冻结了英国兵的血，也毁了少校的计划。他和他的人，措手不及，又被背上的辎重拖累，被打得七零八落；退回去的不到二十个。其余的由英军掩埋队照管。照惯例，掩埋前搜了死人，从他们身上找到些这场战役顶古怪的遗物；可再没有比卡尔·海因茨的日记更古怪的。
-
-他记了些时候了。开头是面包、香肠和战壕日常的流水；这里那里，卡尔写到一个老祖父，一只大瓷烟斗，松林和烤鹅。随后日记的主人像是对自己的身子不安起来。比如：
-
-四月十七日。——连日为头中的嗡响所扰。但愿不要像我亡故的叔父克里斯托弗一样变聋。
-
-四月二十日。——头里的响声更坏；是一种嗡嗡声。闹得我心神不宁；两回没听见上尉的话，挨了申斥。
-
-四月二十二日。——头实在坏，去看军医。他说的是耳鸣，给我一副吸入器，说能到中耳。
-
-四月二十五日。——吸入器无用。如今那声音已像一座大教堂钟的轰鸣。它叫我想起去年八月那个可怕的日子，圣兰巴的钟。
-
-四月二十六日。——我可以赌咒：我时刻听见的正是圣兰巴的钟。队伍出教堂的时候，他们敲响了它。
-
-===Original===
-
-The man’s writing, at first firm enough, begins to straggle unevenly over the page at this point. The entries show that he became convinced that he heard the bell of St. Lambart’s Church ringing, though (as he knew better than most men) there had been no bell and no church at St. Lambart’s since the summer of 1914. There was no village either﻿—the whole place was a rubbish-heap.
-
-Then the unfortunate Karl Heinz was beset with other troubles.
-
-May 2.﻿—I fear I am becoming ill. Today Joseph Kleist, who is next to me in the trench, asked me why I jerked my head to the right so constantly. I told him to hold his tongue; but this shows that I am noticed. I keep fancying that there is something white just beyond the range of my sight on the right hand.
-
-May 3.﻿—This whiteness is now quite clear, and in front of me. All this day it has slowly passed before me. I asked Joseph Kleist if he saw a piece of newspaper just beyond the trench. He stared at me solemnly﻿—he is a stupid fool﻿—and said, “There is no paper.”
-
-May 4.﻿—It looks like a white robe. There was a strong smell of incense today in the trench. No one seemed to notice it. There is decidedly a white robe, and I think I can see feet, passing very slowly before me at this moment while I write.
-
-There is no space here for continuous extracts from Karl Heinz’s diary. But to condense with severity, it would seem that he slowly gathered about himself a complete set of sensory hallucinations. First the auditory hallucination of the sound of a bell, which the doctor called tinnitus. Then a patch of white growing into a white robe, then the smell of incense. At last he lived in two worlds. He saw his trench, and the level before it, and the English lines; he talked with his comrades and obeyed orders, though with a certain difficulty; but he also heard the deep boom of St. Lambart’s bell, and saw continually advancing towards him a white procession of little children, led by a boy who was swinging a censer. There is one extraordinary entry: “But in August those children carried no lilies; now they have lilies in their hands. Why should they have lilies?”
-
-===Chinese===
-
-此处的字迹，起初还端正，开始在纸上歪歪斜斜。条目表明：他渐渐确信自己听见圣兰巴教堂的钟在响——尽管（这他比谁都清楚）圣兰巴自一九一四年夏起，就既没有钟，也没有教堂。村子也没有——整个地方是一堆瓦砾。
-
-随后，不幸的卡尔·海因茨又添了别的烦恼。
-
-五月二日。——我怕是病了。今天战壕里挨着我的约瑟夫·克莱斯特问我，为什么老把头往右边猛甩。我叫他闭嘴；可这表明人家注意我了。我总幻觉右边、我视野之外有一片白。
-
-五月三日。——这片白如今很清楚了，而且在我面前。一整天，它慢慢从我面前经过。我问约瑟夫·克莱斯特，壕外是不是有一片报纸。他严肃地瞪着我——他是个蠢货——说：“没有报纸。”
-
-五月四日。——它像一件白袍。今天战壕里有浓烈的熏香气。谁像都没在意。确凿是一件白袍；我想我还看得见脚——此刻我写字的当儿，正极慢地从我面前经过。
-
-这里没有篇幅连篇摘引卡尔·海因茨的日记。但狠狠压缩一下：他仿佛慢慢给自己聚齐了一整套感官幻觉。先是听觉的钟声幻觉，医生管那叫耳鸣。随后一片白，长成一件白袍；随后是熏香的气味。末了，他活在两个世界里。他看得见他的战壕、壕前的平地、英军的防线；他同战友交谈，服从命令，虽然相当吃力；可他也听得见圣兰巴钟深沉的轰鸣，也不断望见一列白衣的小孩向他走来，领头的男孩摇着一只香炉。有一条异乎寻常的记载：“可八月里那些孩子手里没有百合；如今他们手里有百合了。为什么要有百合呢？”
-
-===Original===
-
-It is interesting to note the transition over the border line. After May 2 there is no reference in the diary to bodily illness, with two notable exceptions. Up to and including that date the sergeant knows that he is suffering from illusions; after that he accepts his hallucinations as actualities. The man who cannot see what he sees and hear what he hears is a fool. So he writes: “I ask who is singing ‘Ave Maria Stella.’ That blockhead Friedrich Schumacher raises his crest and answers insolently that no one sings, since singing is strictly forbidden for the present.”
-
-A few days before the disastrous night expedition the last figure in the procession appeared to those sick eyes.
-
-The old priest now comes in his golden robe, the two boys holding each side of it. He is looking just as he did when he died, save that when he walked in St. Lambart there was no shining round his head. But this is illusion and contrary to reason, since no one has a shining about his head. I must take some medicine.
-
-Note here that Karl Heinz absolutely accepts the appearance of the martyred priest of St. Lambart as actual, while he thinks that the halo must be an illusion; and so he reverts again to his physical condition.
-
-The priest held up both his hands, the diary states, “as if there were something between them. But there is a sort of cloud or dimness over this object, whatever it may be. My poor Aunt Kathie suffered much from her eyes in her old age.”
-
----
-
-One can guess what the priest of St. Lambart carried in his hands when he and the little children went out into the hot sunlight to implore mercy, while the great resounding bell of St. Lambart boomed over the plain. Karl Heinz knew what happened then; they said that it was he who killed the old priest and helped to crucify the little child against the church door. The baby was only three years old. He died calling piteously for “mummy” and “daddy.”
-
----
-
-And those who will may guess what Karl Heinz saw when the mist cleared from before the monstrance in the priest’s hands. Then he shrieked and died.
-
-===Chinese===
-
-越过边界线的那个转变，颇值得注意。五月二日之后，日记里再没有提身上的病，只有两处显眼的例外。到那一天为止，军士长知道自己受着错觉之苦；那以后，他把幻觉当作实事接受。看不见他所看见、听不见他所听见的人，是傻子。于是他写道：“我问是谁在唱《万福，海星圣母》。那块木头弗里德里希·舒马赫竖起冠毛，无礼地回答说没有人唱，因为眼下严禁唱歌。”
-
-惨败的夜袭之前几天，行列里的最后一个人物向那双病眼显现了。
-
-老神父如今穿着他的金袍来了，两个男孩各执袍边。他的模样同他死时一模一样，只是当年他在圣兰巴行走时，头上没有光环。可这是错觉，悖乎理性，因为没有人头上有光环。我必须吃点药。
-
-请注意：卡尔·海因茨绝对接受圣兰巴殉道神父的显现为实，却认定光环必是错觉；于是他又回到自己的身体状况上去了。
-
-日记写道：神父举起双手，“像捧着什么的样子。可那东西上罩着一层云或昏翳，不管它是什么。我可怜的凯蒂姨妈晚年眼睛受过许多苦。”
-
----
-
-人们猜得出：当圣兰巴的神父同小孩们走进炽热的日光去乞求慈悲、圣兰巴的大钟在平原上轰鸣的当儿，他双手捧的是什么。卡尔·海因茨知道那时发生了什么；据说，杀老神父的正是他；把那幼儿钉上教堂大门，他也有份。那孩子才三岁。他死的时候可怜地喊着“妈妈”和“爸爸”。
-
----
-
-愿意的人尽可以猜：圣体光前方的雾散去时，卡尔·海因茨看见了什么。随后他尖叫一声，死了。
-
-## The Soldiers’ Rest / 士兵的安息
-===Original===
-
-The soldier with the ugly wound in the head opened his eyes at last, and looked about him with an air of pleasant satisfaction.
-
-He still felt drowsy and dazed with some fierce experience through which he had passed, but so far he could not recollect much about it. But﻿—an agreeable glow began to steal about his heart﻿—such a glow as comes to people who have been in a tight place and have come through it better than they had expected. In its mildest form this set of emotions may be observed in passengers who have crossed the Channel on a windy day without being sick. They triumph a little internally, and are suffused with vague, kindly feelings.
-
-The wounded soldier was somewhat of this disposition as he opened his eyes, pulled himself together, and looked about him. He felt a sense of delicious ease and repose in bones that had been racked and weary, and deep in the heart that had so lately been tormented there was an assurance of comfort﻿—of the battle won. The thundering, roaring waves were passed; he had entered into the haven of calm waters. After fatigues and terrors that as yet he could not recollect he seemed now to be resting in the easiest of all easy chairs in a dim, low room.
-
-In the hearth there was a glint of fire and a blue, sweet-scented puff of wood smoke; a great black oak beam roughly hewn crossed the ceiling. Through the leaded panes of the windows he saw a rich glow of sunlight, green lawns, and against the deepest and most radiant of all blue skies the wonderful far-lifted towers of a vast, Gothic cathedral﻿—mystic, rich with imagery.
-
-“Good Lord!” he murmured to himself. “I didn’t know they had such places in France. It’s just like Wells. And it might be the other day when I was going past the Swan, just as it might be past that window, and asked the ostler what time it was, and he says, ‘What time? Why, summertime’; and there outside it looks like summer that would last forever. If this was an inn they ought to call it the Soldiers’ Rest.”
-
-He dozed off again, and when he opened his eyes once more a kindly looking man in some sort of black robe was standing by him.
-
-“It’s all right now, isn’t it?” he said, speaking in good English.
-
-“Yes, thank you, sir, as right as can be. I hope to be back again soon.”
-
-“Well well; but how did you come here? Where did you get that?” He pointed to the wound on the soldier’s forehead.
-
-===Chinese===
-
-头上带着那处狰狞伤口的士兵，终于睁开了眼睛，带着一种殹意的满足四下张望。
-
-他仍觉困倦、发懵，像刚从一场凶险的经历里出来；至于那经历，眼下他还想不起多少。可是——一团愉快的暖意开始悄悄爬上心头——那种暖意，落到险境里、又比预想脱身脱得漂亮的人是熟悉的。这路情绪最温和的形态，可以在大风天渡了海峡而没晕船的旅客身上观察到：他们心里暗暗得意，浑身泛着模糊的善意。
-
-伤兵睁眼、定神、四下打量时，大抵便是这份心境。他觉出一种甜透了的松快与安息，落在曾受折磨的骨头上；在那颗方才还受煎熬的心底，是一种安慰的确据——仗打赢了。轰鸣咆哮的恶浪过去了；他已进了静水的港湾。在回想不起的疲劳与恐怖之后，他此刻像是歇在一间低暗屋子里最安逸的一把安乐椅上。
-
-炉膛里闪着火光，一缕蓝色甜香的柴烟；一根粗凿的黑橡木大梁横过天花板。透过窗上的铅条玻璃，他望见一片丰沛的日光，绿色的草坪；而衬在那种最深最亮的蓝天上，是一座宏大哥特式教堂那奇妙的、高高拔起的塔楼——神秘，满是图像的富丽。
-
-“老天爷！”他喃喃自语。“没想到法国有这样的地方。跟韦尔斯一模一样。简直像前几天我打天鹅旅馆门口过——就跟打那扇窗前过一样——问马夫几点钟了，他说：‘几点？嗐，夏天呗’；外头那样子，也正像永不完的夏天。这要是一家客栈，就该叫‘士兵安息所’。”
-
-他又打了个盹；再睁眼时，一个样子里和气的、穿黑袍的人立在他身旁。
-
-“现在没事了，是吧？”他说，一口地道的英语。
-
-“是，谢谢您，先生，好得不能再好了。盼着早点回去呢。”
-
-“好好；可你怎么到这儿来的？这个是怎么弄的？”他指了指士兵领头的伤。
-
-===Original===
-
-The soldier put his hand: up to his brow and looked dazed and puzzled.
-
-“Well, sir,” he said at last, “it was like this, to begin at the beginning. You know how we came over in August, and there we were in the thick of it, as you might say, in a day or two. An awful time it was, and I don’t know how I got through it alive. My best friend was killed dead beside me as we lay in the trenches. By Cambrai, I think it was.
-
-“Then things got a little quieter for a bit, and I was quartered in a village for the best part of a week. She was a very nice lady where I was, and she treated me proper with the best of everything. Her husband he was fighting; but she had the nicest little boy I ever knew, a little fellow of five, or six it might be, and we got on splendid. The amount of their lingo that kid taught me﻿—‘We, we’ and ‘Bong swot’ and ‘Commong voo potty we’ and all﻿—and I taught him English. You should have heard that nipper say ‘ ’Arf a mo’, old ’un!’ It was a treat.
-
-“Then one day we got surprised. There was about a dozen of us in the village, and two or three hundred Germans came down on us early one morning. They got us; no help for it. Before we could shoot.
-
-“Well there we were. They tied our hands behind our backs, and smacked our faces and kicked us a bit, and we were lined up opposite the house where I’d been staying.
-
-“And then that poor little chap broke away from his mother, and he run out and saw one of the Boshes, as we call them, fetch me one over the jaw with his clenched fist. Oh dear! oh dear! he might have done it a dozen times if only that little child hadn’t seen him.
-
-“He had a poor bit of a toy I’d bought him at the village shop; a toy gun it was. And out he came running, as I say, Crying out something in French like ‘Bad man! bad man! don’t hurt my Anglish or I shoot you’; and he pointed that gun at the German soldier. The German, he took his bayonet, and he drove it right through the poor little chap’s throat.”
-
-The soldier’s face worked and twitched and twisted itself into a sort of grin, and he sat grinding his teeth and staring at the man in the black robe. He was silent for a little. And then he found his voice, and the oaths rolled terrible, thundering from him, as he cursed that murderous wretch, and bade him go down and burn forever in hell. And the tears were raining down his face, and they choked him at last.
-
-===Chinese===
-
-士兵抬手摸了摸额头，茫然不解。
-
-“呃，先生，”他终于说，“是这样，从头说起吧。您知道我们八月里开过来，可以说一两天就进了火坑。那是一段可怕的时日；我怎么活下来的，自己也不知道。我最好的朋友，就死在我身边，我们趴在战壕里的时候。在康布雷，我想是。
-
-“后来消停了一阵，我在一个村子里驻了将近一个星期。我借住的那位是位顶好的太太，待我没得说，样样给最好的。她丈夫在打仗；可她有个我见过顶乖的小男孩，五六岁的样子，我们处得好极了。那小家伙教我的法国话——‘We, we’呀，‘Bong swot’呀，‘Commong voo potty we’呀，全套——我教他英语。您真该听听那小家伙说‘等一下儿，老家伙！’（’Arf a mo’, old ’un!）那叫一个享受。
-
-“后来有一天，我们叫人打了个措手不及。村里我们有十来个人；一天清早，两三百德国人压了下来。他们得了手；没法子。我们还没来得及开枪。
-
-“喏，就这样。他们把我们双手反绑，掴我们耳光，踢我们几脚，叫我们在住的那所房子对面站成一排。
-
-“就在这时，那可怜的小家伙挣脱了他母亲，跑了出来，正看见一个德国佬——我们管他们叫包什——抡起拳头砸了我下颔一记。天哪！天哪！他要打十回也随他去，只求别叫那孩子看见。
-
-“他攥着一件小玩意儿，是我在村中小铺给他买的：一支玩具枪。他跑出来，正像我说的，用法语喊着什么，像‘坏蛋！坏蛋！不许碰我的英国人，不然我开枪’；他把那支枪瞄准了德国兵。那德国人端起刺刀，一下捅穿了那可怜小家伙的喉咙。”
-
-士兵的脸抽搐着、扭着，扭成一种近似狞笑的东西；他坐在那里磨着牙，瞪着那个黑袍的人。他静了一小会儿。随后他找回嗓子，咒骂滚滚而出，可怕，如雷：他咒那杀人的恶棍，叫他下去，在地狱里烧到永远。眼泪雨一样淌下他的脸，末了噎住了他。
-
-===Original===
-
-“I beg your pardon, sir, I’m sure,” he said, “especially you being a minister of some kind, I suppose; but I can’t help it, he was such a dear little man.”
-
-The man in black murmured something to himself: “*Pretiosa in conspectu Domini mors innocentium ejus*”﻿—Dear in the sight of the Lord is the death of His innocents. Then he put a hand very gently on the soldier’s shoulder.
-
-“Never mind,” said he; “I’ve seen some service in my time, myself. But what about that wound?”
-
-“Oh, that; that’s nothing. But I’ll tell you how I got it. It was just like this. The Germans had us fair, as I tell you, and they shut us up in a barn in the village; just flung us on the ground and left us to starve seemingly. They barred up the big door of the barn, and put a sentry there, and thought we were all right.
-
-“There were sort of slits like very narrow windows in one of the walls, and on the second day it was, I was looking out of these slits down the street, and I could see those German devils were up to mischief. They were planting their machine-guns everywhere handy where an ordinary man coming up the street would never see them, but I see them, and I see the infantry lining up behind the garden walls. Then I had a sort of a notion of what was coming; and presently, sure enough, I could hear some of our chaps singing ‘Hullo, hullo, hullo!’ in the distance; and I says to myself, ‘Not this time.’
-
-“So I looked about me, and I found a hole under the wall; a kind of a drain I should think it was, and I found I could just squeeze through. And I got out and crept, round, and away I goes running down the street, yelling for all I was worth, just as our chaps were getting round the corner at the bottom. ‘Bang, bang!’ went the guns, behind me and in front of me, and on each side of me, and then﻿—bash! something hit me on the head and over I went; and I don’t remember anything more till I woke up here just now.”
-
-The soldier lay back in his chair and closed his eyes for a moment. When he opened them he saw that there were other people in the room besides the minister in the black robes. One was a man in a big black cloak. He had a grim old face and a great beaky nose. He shook the soldier by the hand.
-
-“By God! sir,” he said, “you’re a credit to the British Army; you’re a damned fine soldier and a good man, and, by God! I’m proud to shake hands with you.”
-
-===Chinese===
-
-“请您包涵，先生，真的，”他说，“尤其您想必是位牧师什么的；可我忍不住，他真是个亲爱的小家伙。”
-
-黑衣人低声自语了一句：“Pretiosa in conspectu Domini mors innocentium ejus”——在主的眼中，祂无辜者的死是宝贵的。随后他把手极轻地搭在士兵肩上。
-
-“不要紧，”他说；“我自己当年也见过些阵仗。那伤是怎么回事？”
-
-“哦，那个；不算什么。不过我告诉您怎么来的。是这样：正像我说的，德国人把咱们拿捏死了，把我们关进村里一座谷仓；把我们往地上一扔，看样子是想饿死咱们。他们用木杠顶死谷仓大门，派了岗，以为万无一失。
-
-“一面墙上有着几道像极窄的窗的缝；第二天，我正从缝里往街上望，看得见那些德国魔鬼在使坏。他们把机枪架在满街顺手的地方，寻常人打街上过来一枪也看不出，可我看出来了；我还看见步兵在花园墙后排开。跟着我有点儿明白要出什么事了；果然，不多时，我听得见咱们几个在远处唱着‘哈罗，哈罗，哈罗！’；我对自己说：‘这回可不行。’
-
-“于是我四下里找，发现墙根有个洞；我看是条排水沟一类的，我发觉能勉强挤过去。我钻出去，爬着绕了绕，撒腿顺着街跑，扯开嗓子喊，正赶上咱们的人从街底转角拐过来。‘砰，砰！’枪响了，身后、身前、两边全是；随后——啪！什么东西砸在我头上，我就栽倒了；再往后我什么都不记得，直到方才在这儿醒过来。”
-
-士兵仰回椅子里，闭了一会儿眼。再睁眼时，他看见屋里除了黑袍牧师还有别人。一个是披黑斗篷的男人，一张严酷的老脸，一只大鹰钩鼻。他握住士兵的手。
-
-“老天在上！先生，”他说，“你是英国军队的光荣；你是个顶呱呱的士兵、好人，老天在上！同你握手，我骄傲得很。”
-
-===Original===
-
-And then someone came out of the shadow, someone in queer clothes such as the soldier had seen worn by the heralds when he had been on duty at the opening of Parliament by the King.
-
-“Now, by *Corpus Domini*,” this man said, “of all knights ye be noblest and gentlest, and ye be of fairest report, and now ye be a brother of the noblest brotherhood that ever was since this world’s beginning, since ye have yielded dear life for your friends’ sake.”
-
-The soldier did not understand what the man was saying to him. There were others, too, in strange dresses, who came and spoke to him. Some spoke in what sounded like French. He could not make it out; but he knew that they all spoke kindly and praised him.
-
-“What does it all mean?” he said to the minister. “What are they talking about? They don’t think I’d let down my pals?”
-
-“Drink this,” said the minister, and he handed the soldier a great silver cup, brimming with wine.
-
-The soldier took a deep draught, and in that moment all his sorrows passed from him.
-
-“What is it?” he asked?
-
-“*Vin nouveau du Royaume*,” said the minister. “New Wine of the Kingdom, you call it.” And then he bent down and murmured in the soldier’s ear.
-
-“What,” said the wounded man, “the place they used to tell us about in Sunday school? With such drink and such joy﻿—”
-
-His voice was hushed. For as he looked at the minister the fashion of his vesture was changed. The black robe seemed to melt away from him. He was all in armour, if armour be made of starlight, of the rose of dawn, and of sunset fires; and he lifted up a great sword of flame.
-
-Full in the midst, his Cross of Red
-
-Triumphant Michael brandishèd,
-
-And trampled the Apostate’s pride.
-
-===Chinese===
-
-随后又有一个人从阴影里走出来，穿着古怪的衣裳——士兵在国王主持国会开幕时当值，见过典礼官穿的那种。
-
-“现在，凭主的圣体（Corpus Domini），”这人说，“在一切骑士中，你最高贵、最温文，名声最清白；如今你成了开天辟地以来最高贵的兄弟会的一员，因为你为朋友的缘故舍了性命。”
-
-士兵听不懂这人对他说的话。还有别的人，穿着陌生的衣裳，也来同他说话。有的说的听着像法语。他听不懂；可他知道，他们说的都是善意，都是夸他。
-
-“这都是什么意思？”他对牧师说。“他们说的是什么？他们不会以为我会撂下我的伙伴们吧？”
-
-“喝了它，”牧师说，递给士兵一大杯银杯，满得盛着酒。
-
-士兵深深饮了一口；那一刻，他一切的忧伤都离他而去。
-
-“这是什么？”他问。
-
-“Vin nouveau du Royaume，”牧师说。“你们叫它：王国的新酒。”随后他俯下身，在士兵耳边低语。
-
-“什么，”伤兵说，“主日学校里他们讲给我们听的那个地方？有这样的酒、这样的欢喜——”
-
-他的声音低了下去。因为他望着牧师时，牧师衣裳的样式变了。黑袍仿佛从他身上融化消散。他通身是甲，倘若甲能用星光、黎明的玫瑰和落日的火焰制成；他举起一柄巨大的火之剑。
-
-在正当中，他红十字，
-
-得胜的米迦勒高高挥舞，
-
-把叛徒的骄傲踩在脚下。
 
 ## The Terror / 恐惧
 ===Original===
@@ -8419,698 +9114,3 @@ Hence, I think, the Terror. They have risen once﻿—they may rise again.
 可兽里面也有一样东西，同人心里的属灵之质相对应——我们乐于管它叫本能。它们觉出那宝座空了——于是连友谊也不可能在它们和这位自废的君王之间成立。他既不是王，便是个赝品，一个僭冒者，一件该毁掉的东西。
 
 所以，我想，才有那恐惧。它们起来过一次——它们还可能再起来。
-
-## The White People / 白色人们
-===Original===
-
-
-
-===Chinese===
-
-白色人们
-
-### Prologue / 序章
-
-### Prologue /
-
-### Prologue /
-
-### Prologue / 
-===Original===
-
-“Sorcery and sanctity,” said Ambrose, “these are the only realities. Each is an ecstasy, a withdrawal from the common life.”
-
-Cotgrave listened, interested. He had been brought by a friend to this mouldering house in a northern suburb, through an old garden to the room where Ambrose the recluse dozed and dreamed over his books.
-
-“Yes,” he went on, “magic is justified of her children. There are many, I think, who eat dry crusts and drink water, with a joy infinitely sharper than anything within the experience of the ‘practical’ epicure.”
-
-“You are speaking of the saints?”
-
-“Yes, and of the sinners, too. I think you are falling into the very general error of confining the spiritual world to the supremely good; but the supremely wicked, necessarily, have their portion in it. The merely carnal, sensual man can no more be a great sinner than he can be a great saint. Most of us are just indifferent, mixed-up creatures; we muddle through the world without realizing the meaning and the inner sense of things, and, consequently, our wickedness and our goodness are alike second-rate, unimportant.”
-
-“And you think the great sinner, then, will be an ascetic, as well as the great saint?”
-
-“Great people of all kinds forsake the imperfect copies and go to the perfect originals. I have no doubt but that many of the very highest among the saints have never done a ‘good action’ (using the words in their ordinary sense). And, on the other hand, there have been those who have sounded the very depths of sin, who all their lives have never done an ‘ill deed.’ ”
-
-He went out of the room for a moment, and Cotgrave, in high delight, turned to his friend and thanked him for the introduction.
-
-“He’s grand,” he said. “I never saw that kind of lunatic before.”
-
-Ambrose returned with more whisky and helped the two men in a liberal manner. He abused the teetotal sect with ferocity, as he handed the seltzer, and pouring out a glass of water for himself, was about to resume his monologue, when Cotgrave broke in﻿—
-
-“I can’t stand it, you know,” he said, “your paradoxes are too monstrous. A man may be a great sinner and yet never do anything sinful! Come!”
-
-===Chinese===
-
-“巫术与圣洁（sanctity），”安布罗斯（Ambrose）说，“唯有这两样才是实在。各自都是一种出神，是从寻常生活里的一次退出。”
-
-科特格雷夫（Cotgrave）听得津津有味。是一位朋友把他带到北郊这座霉斑斑的老屋里来的，穿过一座旧园子，进了那位隐士安布罗斯对着书打盹做梦的房间。
-
-“是的，”他接着说，“法术凭它的儿女称义。我想，有许多人啃干面包皮、喝白水，那欢乐却比‘讲实际的’美食家体验过的任何东西都锋利无限倍。”
-
-“你说的是圣徒们？”
-
-“是的，也说的是罪人。我想你正落进一个极普遍的错误：把灵性世界局限于至善的人；可至恶的人，必然也有一份。纯粹的肉欲之人，成不了大圣徒，也同样成不了大罪人。我们大多数人不过是些不冷不热、混杂不清的造物；我们在这世上胡乱混过去，不识事物的意义与内蕴，于是我们的恶与我们的善一样，都是二流的，无关紧要。”
-
-“那么你认为，大罪人也像大圣徒一样，是个苦行者？”
-
-“一切伟大的人物都撇下不完善的摹本，去就完善的原本。我毫不怀疑，圣徒中最高处的那些人，有许多从未做过一件‘好事’（按这词的平常意义）。另一方面，也有人探测过罪孽的最深处，却终生没有做过一件‘恶行’。”
-
-他出去了一会儿，科特格雷夫喜不自胜，转向朋友，谢他引见。
-
-“他妙极了，”他说。“这种类型的疯子我从前还没见过。”
-
-安布罗斯端了更多威士忌回来，慷慨地款待两位。他递苏打水时，恶狠狠地把戒酒会那伙人臭骂了一通，又给自己斟了一杯白水，正要接着发他的长篇议论，科特格雷夫插嘴了——
-
-“你晓得，我受不住了，”他说，“你的悖论太骇人。一个人竟可以是大罪人，却从不做任何有罪的事！得了吧！”
-
-===Original===
-
-“You’re quite wrong,” said Ambrose. “I never make paradoxes; I wish I could. I merely said that a man may have an exquisite taste in Romanée Conti, and yet never have even smelt four ale. That’s all, and it’s more like a truism than a paradox, isn’t it? Your surprise at my remark is due to the fact that you haven’t realized what sin is. Oh, yes, there is a sort of connection between Sin with the capital letter, and actions which are commonly called sinful: with murder, theft, adultery, and so forth. Much the same connection that there is between the A, B, C and fine literature. But I believe that the misconception﻿—it is all but universal﻿—arises in great measure from our looking at the matter through social spectacles. We think that a man who does evil to *us* and to his neighbours must be very evil. So he is, from a social standpoint; but can’t you realize that Evil in its essence is a lonely thing, a passion of the solitary, individual soul? Really, the average murderer, *quâ* murderer, is not by any means a sinner in the true sense of the word. He is simply a wild beast that we have to get rid of to save our own necks from his knife. I should class him rather with tigers than with sinners.”
-
-“It seems a little strange.”
-
-“I think not. The murderer murders not from positive qualities, but from negative ones; he lacks something which non-murderers possess. Evil, of course, is wholly positive﻿—only it is on the wrong side. You may believe me that sin in its proper sense is very rare; it is probable that there have been far fewer sinners than saints. Yes, your standpoint is all very well for practical, social purposes; we are naturally inclined to think that a person who is very disagreeable to us must be a very great sinner! It is very disagreeable to have one’s pocket picked, and we pronounce the thief to be a very great sinner. In truth, he is merely an undeveloped man. He cannot be a saint, of course; but he may be, and often is, an infinitely better creature than thousands who have never broken a single commandment. He is a great nuisance to *us*, I admit, and we very properly lock him up if we catch him; but between his troublesome and unsocial action and evil﻿—Oh, the connection is of the weakest.”
-
-===Chinese===
-
-“你全错了，”安布罗斯说。“我从不做悖论；但愿我能。我只是说，一个人可以对罗曼尼·康帝（Romanée Conti）有极精微的品味，却从没闻过四便士麦酒的味道。仅此而已；这与其说像悖论，不如说像老生常谈，是不是？你听了我的话吃惊，是因为你还没有懂得罪是什么。哦，是的，大写的罪同那些通常称作有罪的行为——凶杀、偷盗、奸淫等等——之间，有一种联系。这联系同字母表同精美文学之间的联系差不多。可我相信，这个误解——几乎人人都有——很大程度上来自我们戴着社会的眼镜看这件事。我们以为，一个对我们、对他的邻人作恶的人，必定非常邪恶。从社会的立场看，他确实如此；可你难道不能明白，恶在其本质上是一件孤绝的东西，是孤独的、个体的灵魂的一种激情？说真的，寻常的杀人犯，就其为杀人犯而论，决不是这个词本来意义上的罪人。他不过是一头野兽，我们得除掉他，好保住自己的脖子不挨他的刀。我宁可把他归入虎一类，不归入罪人一类。”
-
-“这似乎有点怪。”
-
-“我看不怪。杀人犯杀人，不是凭积极的品性，而是凭消极的品性；他缺少一样不杀人的人具有的东西。恶当然完全是积极的——只是站错了边。你可以相信我：本来意义上的罪非常罕见；罪人多半比圣徒少得多，这很可能。是的，你的立场在实际的社会用途上完全成立；我们自然而然地倾向于认为，一个叫我们非常不痛快的人，必定是个非常大的罪人！口袋被扒叫人非常不痛快，于是我们宣判那扒手是个非常大的罪人。其实，他不过是一个没长成的人。他当然当不了圣徒；但他可能——而且往往——比成千上万一条诫命也不曾犯过的人好出无数倍。他对我们是大麻烦，我承认；抓到他，我们把他关起来也完全正当；可是在他那恼人的、反社会的行为同恶之间——哦，那联系是最薄弱不过的。”
-
-===Original===
-
-It was getting very late. The man who had brought Cotgrave had probably heard all this before, since he assisted with a bland and judicious smile, but Cotgrave began to think that his “lunatic” was turning into a sage.
-
-“Do you know,” he said, “you interest me immensely? You think, then, that we do not understand the real nature of evil?”
-
-“No, I don’t think we do. We overestimate it and we underestimate it. We take the very numerous infractions of our social ‘bylaws’﻿—the very necessary and very proper regulations which keep the human company together﻿—and we get frightened at the prevalence of ‘sin’ and ‘evil.’ But this is really nonsense. Take theft, for example. Have you any *horror* at the thought of Robin Hood, of the Highland caterans of the seventeenth century, of the moss-troopers, of the company promoters of our day?
-
-“Then, on the other hand, we underrate evil. We attach such an enormous importance to the ‘sin’ of meddling with our pockets (and our wives) that we have quite forgotten the awfulness of real sin.”
-
-“And what is sin?” said Cotgrave.
-
-“I think I must reply to your question by another. What would your feelings be, seriously, if your cat or your dog began to talk to you, and to dispute with you in human accents? You would be overwhelmed with horror. I am sure of it. And if the roses in your garden sang a weird song, you would go mad. And suppose the stones in the road began to swell and grow before your eyes, and if the pebble that you noticed at night had shot out stony blossoms in the morning?
-
-“Well, these examples may give you some notion of what sin really is.”
-
-“Look here,” said the third man, hitherto placid, “you two seem pretty well wound up. But I’m going home. I’ve missed my tram, and I shall have to walk.”
-
-Ambrose and Cotgrave seemed to settle down more profoundly when the other had gone out into the early misty morning and the pale light of the lamps.
-
-“You astonish me,” said Cotgrave. “I had never thought of that. If that is really so, one must turn everything upside down. Then the essence of sin really is﻿—”
-
-===Chinese===
-
-夜已经很深了。带科特格雷夫来的那位多半从前都听过，因为他只在一旁挂着温和得体的微笑；科特格雷夫却开始觉得，他那位“疯子”正在变成一位智者。
-
-“你可知道，”他说，“你让我兴味无穷？那么你认为，我们不懂恶的真正本性？”
-
-“不，我认为我们不懂。我们把它估高，又把它估低。我们把社会‘附则’——那些维系人类群体不散的十分必要、十分正当的规章——遭到的大量违犯，当作‘罪’与‘恶’的泛滥，吓坏了。其实这全是胡说。拿偷盗来说。想到罗宾汉、十七世纪苏格兰高地的牲口贼、沼泽骑匪、还有我们这个时代的股份公司发起人，你有什么恐怖感吗？
-
-“另一方面呢，我们又把恶估低了。我们把‘动我们的口袋（和我们的妻子）’这桩‘罪’看得无比重大，以致把真罪的可怕忘得一干二净。”
-
-“那么，罪是什么？”科特格雷夫说。
-
-“我想我只好用另一个问题来回答你。说正经的，如果你的猫或你的狗开口同你说话，用人的嗓音同你争辩，你会是什么感受？你会被恐怖淹没。这一点我敢断定。如果你园子里的玫瑰唱起一支怪歌，你会发疯。再设想路上的石头当着你的眼睛开始肿胀、生长，你夜里留意过的一颗石子，早晨竟开出了石头的花？
-
-“唔，这些例子或许可以让你约略知道，罪到底是什么。”
-
-“我说，”第三个人说——他一直安安静静——“你们俩像是聊得够足了。我可要回家了。电车误掉了，只好走路。”
-
-那人走进清晨的薄雾和路灯昏白的光里去之后，安布罗斯和科特格雷夫反倒像是坐得更沉了。
-
-“你叫我惊骇，”科特格雷夫说。“我从来没想过这个。倘若真是如此，一切都得翻个底朝天。那么，罪的本质其实是——”
-
-===Original===
-
-“In the taking of heaven by storm, it seems to me,” said Ambrose. “It appears to me that it is simply an attempt to penetrate into another and higher sphere in a forbidden manner. You can understand why it is so rare. There are few, indeed, who wish to penetrate into other spheres, higher or lower, in ways allowed or forbidden. Men, in the mass, are amply content with life as they find it. Therefore there are few saints, and sinners (in the proper sense) are fewer still, and men of genius, who partake sometimes of each character, are rare also. Yes; on the whole, it is, perhaps, harder to be a great sinner than a great saint.”
-
-“There is something profoundly unnatural about sin? Is that what you mean?”
-
-“Exactly. Holiness requires as great, or almost as great, an effort; but holiness works on lines that *were* natural once; it is an effort to recover the ecstasy that was before the Fall. But sin is an effort to gain the ecstasy and the knowledge that pertain alone to angels, and in making this effort man becomes a demon. I told you that the mere murderer is not *therefore* a sinner; that is true, but the sinner is sometimes a murderer. Gilles de Raiz is an instance. So you see that while the good and the evil are unnatural to man as he now is﻿—to man the social, civilized being﻿—evil is unnatural in a much deeper sense than good. The saint endeavours to recover a gift which he has lost; the sinner tries to obtain something which was never his. In brief, he repeats the Fall.”
-
-“But are you a Catholic?” said Cotgrave.
-
-“Yes; I am a member of the persecuted Anglican Church.”
-
-“Then, how about those texts which seem to reckon as sin that which you would set down as a mere trivial dereliction?”
-
-“Yes; but in one place the word ‘sorcerers’ comes in the same sentence, doesn’t it? That seems to me to give the keynote. Consider: can you imagine for a moment that a false statement which saves an innocent man’s life is a sin? No; very good, then, it is not the mere liar who is excluded by those words; it is, above all, the ‘sorcerers’ who use the material life, who use the failings incidental to material life as instruments to obtain their infinitely wicked ends. And let me tell you this: our higher senses are so blunted, we are so drenched with materialism, that we should probably fail to recognize real wickedness if we encountered it.”
-
-===Chinese===
-
-“在我看来，是用强攻夺取天国，”安布罗斯说。“依我看，罪不过是以被禁止的方式，闯入另一个更高的领域的图谋。你就能明白它为什么这样稀少。的确，想闯入别的领域——或高或低，或以被允许或被禁止的方式——的人，本来就少。芸芸众生，对眼下的生活已够满足。所以圣徒少，罪人（本来意义上的）更少，而天才——有时兼有这两种品格——也同样稀少。是的；大体说来，做一个大罪人，恐怕比做一个大圣徒更难。”
-
-“罪里有种深度的反自然？你是这个意思？”
-
-“正是。圣洁需要同样大、或几乎同样大的努力；但圣洁循着的路线是从前自然过的路线；它是一种努力，要收回堕落（the Fall）之前的那份出神。而罪是一种努力，要攫取唯有天使才配有的出神与知识；人作这努力时，就成了魔。我告诉过你，单是杀人犯并不因此就是罪人；这是真的；可罪人有时是杀人犯。吉尔·德·雷便是一例。于是你明白：善与恶，对如今的人——社会的、文明的人——都是反自然的；而恶的反自然，比善深刻得多。圣徒力求收回一件他失落的恩赐；罪人却想夺得一件从来不曾属于他的东西。简言之，他把堕落重演了一遍。”
-
-“可你是天主教徒吗？”科特格雷夫说。
-
-“是；我是受迫害的英国国教会的一员。”
-
-“那么，那些似乎把你所谓区区小过失也算作罪的经文，又怎么说？”
-
-“是的；可有一处，‘行巫术的’这个词同在一句话里，不是吗？依我看，这正是主音。想想：一句救了无辜者性命的假话，你能有一刻想象它是罪吗？不能；很好，那么被那些话排除在外的，就不是单说谎的人；首先被排除的，是那些‘行巫术的’，他们利用物质的生活，利用物质生活附带的一切弱点作工具，去达到他们无限邪恶的目的。再告诉你一句：我们更高的感官已经钝了，我们浸透了物质主义，倘若真撞上实在的邪恶，我们多半认不出它。”
-
-===Original===
-
-“But shouldn’t we experience a certain horror﻿—a terror such as you hinted we would experience if a rose tree sang﻿—in the mere presence of an evil man?”
-
-“We should if we were natural: children and women feel this horror you speak of, even animals experience it. But with most of us convention and civilization and education have blinded and deafened and obscured the natural reason. No, sometimes we may recognize evil by its hatred of the good﻿—one doesn’t need much penetration to guess at the influence which dictated, quite unconsciously, the ‘Blackwood’ review of Keats﻿—but this is purely incidental; and, as a rule, I suspect that the Hierarchs of Tophet pass quite unnoticed, or, perhaps, in certain cases, as good but mistaken men.”
-
-“But you used the word ‘unconscious’ just now, of Keats’ reviewers. Is wickedness ever unconscious?”
-
-“Always. It must be so. It is like holiness and genius in this as in other points; it is a certain rapture or ecstasy of the soul; a transcendent effort to surpass the ordinary bounds. So, surpassing these, it surpasses also the understanding, the faculty that takes note of that which comes before it. No, a man may be infinitely and horribly wicked and never suspect it. But I tell you, evil in this, its certain and true sense, is rare, and I think it is growing rarer.”
-
-“I am trying to get hold of it all,” said Cotgrave. “From what you say, I gather that the true evil differs generically from that which we call evil?”
-
-===Chinese===
-
-“可我们面对一个恶人时，难道不该感到某种恐怖——就像你暗示的、玫瑰树唱歌时我们会感到的那种？”
-
-“倘若我们是自然的，就该感到：孩子和女人感觉得到你说的这种恐怖，连动物也体验得到。可我们大多数人，被习俗、文明和教育弄得又瞎又聋，遮蔽了天然的理性。不，有时我们可以凭它对善的憎恨认出恶来——不必多大的眼力，就能猜到是哪种影响力、全然不觉地口授了《布莱克伍德》杂志对济慈的那篇评论——可这纯属偶然；而且照例，我怀疑托斐特的诸魔王（Hierarchs of Tophet）来来去去全无人察觉，或者，在某些情形里，被当作好人，只是走错了路的好人。”
-
-“可你刚才用了‘不觉地’这个词，说济慈的评论者们。恶竟会是不自觉的吗？”
-
-“永远是。必然如此。在这一点上，同在其他各点上一样，它像圣洁，也像天才；它是灵魂的一种销魂或出神；是一种超越性的努力，要越过寻常的界线。于是，越过了这些界线，它也越过了理解力——那个记录眼前之事的官能。不，一个人可以恶到无穷、恶到可怕，而从不疑心自己恶。可我告诉你，这种确定而真正意义上的恶，是稀少的，而且我想，正越来越稀少。”
-
-“我在尽力把它整个抓住，”科特格雷夫说。“照你的话听来，真正的恶同我们叫作恶的东西，是属类上的不同？”
-
-===Original===
-
-“Quite so. There is, no doubt, an analogy between the two; a resemblance such as enables us to use, quite legitimately, such terms as the ‘foot of the mountain’ and the ‘leg of the table.’ And, sometimes, of course, the two speak, as it were, in the same language. The rough miner, or ‘puddler,’ the untrained, undeveloped ‘tiger-man,’ heated by a quart or two above his usual measure, comes home and kicks his irritating and injudicious wife to death. He is a murderer. And Gilles de Raiz was a murderer. But you see the gulf that separates the two? The ‘word,’ if I may so speak, is accidentally the same in each case, but the ‘meaning’ is utterly different. It is flagrant ‘Hobson Jobson’ to confuse the two, or rather, it is as if one supposed that Juggernaut and the Argonauts had something to do etymologically with one another. And no doubt the same weak likeness, or analogy, runs between all the ‘social’ sins and the real spiritual sins, and in some cases, perhaps, the lesser may be ‘schoolmasters’ to lead one on to the greater﻿—from the shadow to the reality. If you are anything of a Theologian, you will see the importance of all this.”
-
-“I am sorry to say,” remarked Cotgrave, “that I have devoted very little of my time to theology. Indeed, I have often wondered on what grounds theologians have claimed the title of Science of Sciences for their favourite study; since the ‘theological’ books I have looked into have always seemed to me to be concerned with feeble and obvious pieties, or with the kings of Israel and Judah. I do not care to hear about those kings.”
-
-Ambrose grinned.
-
-“We must try to avoid theological discussion,” he said. “I perceive that you would be a bitter disputant. But perhaps the ‘dates of the kings’ have as much to do with theology as the hobnails of the murderous puddler with evil.”
-
-“Then, to return to our main subject, you think that sin is an esoteric, occult thing?”
-
-===Chinese===
-
-“正是。两者之间无疑有一种类比；一种相像，使我们能完全合法地使用‘山脚’‘桌腿’这类说法。当然，有时两者仿佛说着同一种语言。粗野的矿工，或者搅炼工，那没受训练、没长开的‘虎人’，多灌了一两夸脱、过了平常的量，回到家，把那惹他心烦、又不知轻重的老婆踢死了。他是杀人犯。吉尔·德·雷也是杀人犯。可你看见隔开两者的深渊了吗？‘词’，容我这样说，在两案中偶然相同，‘意义’却全然不同。把两者混为一谈，就是明晃晃的‘霍布森-乔布森’（Hobson Jobson）；或者说，就仿佛有人设想阇罗车（Juggernaut）和阿尔戈英雄（Argonauts）在词源上有什么相干。无疑，同样的浅薄相像、或曰类比，也贯穿在一切‘社会性’的罪过同真正的属灵的罪之间；在某些情形里，较小的或许还是‘启蒙师傅’，引人走向较大的——从影子到实体。你若算得上半个神学家，就会看出这一切的紧要。”
-
-“很遗憾，”科特格雷夫说，“我在神学上花的时间极少。说真的，我常纳闷神学家们凭什么给他们心爱的学问争来‘诸学之学’的名号；因为我翻过的那些‘神学’书，在我看来关心的总是些苍白浅露的虔敬话，不然就是以色列和犹大的列王。那些王的事我不爱听。”
-
-安布罗斯咧嘴一笑。
-
-“我们得设法避免神学讨论，”他说。“我看得出你会是个厉害的论敌。不过，‘列王的年代’同神学的关系，或许也就同那杀人的搅炼工鞋上的平头钉同恶的关系一样。”
-
-“那么，回到正题：你认为罪是一件秘传的、隐秘的事？”
-
-===Original===
-
-“Yes. It is the infernal miracle as holiness is the supernal. Now and then it is raised to such a pitch that we entirely fail to suspect its existence; it is like the note of the great pedal pipes of the organ, which is so deep that we cannot hear it. In other cases it may lead to the lunatic asylum, or to still stranger issues. But you must never confuse it with mere social misdoing. Remember how the Apostle, speaking of the ‘other side,’ distinguishes between ‘charitable’ actions and charity. And as one may give all one’s goods to the poor, and yet lack charity; so, remember, one may avoid every crime and yet be a sinner.”
-
-“Your psychology is very strange to me,” said Cotgrave, “but I confess I like it, and I suppose that one might fairly deduce from your premises the conclusion that the real sinner might very possibly strike the observer as a harmless personage enough?”
-
-“Certainly; because the true evil has nothing to do with social life or social laws, or if it has, only incidentally and accidentally. It is a lonely passion of the soul﻿—or a passion of the lonely soul﻿—whichever you like. If, by chance, we understand it, and grasp its full significance, then, indeed, it will fill us with horror and with awe. But this emotion is widely distinguished from the fear and the disgust with which we regard the ordinary criminal, since this latter is largely or entirely founded on the regard which we have for our own skins or purses. We hate a murderer, because we know that we should hate to be murdered, or to have anyone that we like murdered. So, on the ‘other side,’ we venerate the saints, but we don’t ‘like’ them as we like our friends. Can you persuade yourself that you would have ‘enjoyed’ St. Paul’s company? Do you think that you and I would have ‘got on’ with Sir Galahad?
-
-“So with the sinners, as with the saints. If you met a very evil man, and recognized his evil; he would, no doubt, fill you with horror and awe; but there is no reason why you should ‘dislike’ him. On the contrary, it is quite possible that if you could succeed in putting the sin out of your mind you might find the sinner capital company, and in a little while you might have to reason yourself back into horror. Still, how awful it is. If the roses and the lilies suddenly sang on this coming morning; if the furniture began to move in procession, as in De Maupassant’s tale!”
-
-===Chinese===
-
-“是。它是地狱的奇迹，正如圣洁是天堂的奇迹。有时它被推到那样一个高度，以致我们全然疑心不到它的存在；就像管风琴大踏板音管的声音，低到我们听不见。在别的情形里，它或许通向疯人院，或通向更奇怪的结局。但你千万不可把它同单纯的社会过失混为一谈。记得使徒讲到‘那一边’时，怎样区分‘慈善的’行为同爱心本身。人可以把一切财物施给穷人，却仍没有爱心；同样，记住，人可以避开每一桩罪行，却仍是个罪人。”
-
-“你的心理学在我看来很奇特，”科特格雷夫说，“但我承认我喜欢；而我想，从你的前提大可以推出一个结论：真正的罪人，在旁观者眼里，很可能显得是个全然无害的人物？”
-
-“当然；因为真正的恶同社会生活、社会法律毫不相干，即便有，也只是偶然又偶然。它是灵魂的一种孤独的激情——或者说，孤独的灵魂的一种激情——随你挑。倘若我们碰巧懂得了它，把握了它的全部意义，那么，它确实会叫我们充满恐怖与敬畏。可这种情感，同我们看待寻常罪犯时的恐惧与憎恶，大不相同；后者多半或全部建立在我们对自己皮肉和钱袋的顾惜上。我们恨杀人犯，因为我们知道自己不愿意被杀，也不愿意喜欢的任何人被杀。同样，在‘那一边’，我们敬重圣徒，可我们不像喜欢朋友那样‘喜欢’他们。你能说服自己，说你同圣保罗相处会‘愉快’吗？你以为你我同加拉哈德爵士能‘处得来’吗？
-
-“罪人也是如此，同圣徒一样。倘若你遇见一个非常恶的人，又认出了他的恶；无疑，他会叫你充满恐怖与敬畏；可你并没有理由‘讨厌’他。相反，倘若你能把那罪从心里排除出去，你很可能发现这罪人是极好的伴侣，过不了多久，你恐怕还得对自己讲一番道理，才把恐怖找回来。可它到底是何等可怕啊。倘若明天早晨，玫瑰和百合突然唱起歌来；倘若家具开始列队行进，像莫泊桑那篇小说里写的那样！”
-
-===Original===
-
-“I am glad you have come back to that comparison,” said Cotgrave, “because I wanted to ask you what it is that corresponds in humanity to these imaginary feats of inanimate things. In a word﻿—what is sin? You have given me, I know, an abstract definition, but I should like a concrete example.”
-
-“I told you it was very rare,” said Ambrose, who appeared willing to avoid the giving of a direct answer. “The materialism of the age, which has done a good deal to suppress sanctity, has done perhaps more to suppress evil. We find the earth so very comfortable that we have no inclination either for ascents or descents. It would seem as if the scholar who decided to ‘specialize’ in Tophet, would be reduced to purely antiquarian researches. No palæontologist could show you a *live* pterodactyl.”
-
-“And yet you, I think, have ‘specialized,’ and I believe that your researches have descended to our modern times.”
-
-“You are really interested, I see. Well, I confess, that I have dabbled a little, and if you like I can show you something that bears on the very curious subject we have been discussing.”
-
-Ambrose took a candle and went away to a far, dim corner of the room. Cotgrave saw him open a venerable bureau that stood there, and from some secret recess he drew out a parcel, and came back to the window where they had been sitting.
-
-Ambrose undid a wrapping of paper, and produced a green pocketbook.
-
-“You will take care of it?” he said. “Don’t leave it lying about. It is one of the choicer pieces in my collection, and I should be very sorry if it were lost.”
-
-He fondled the faded binding.
-
-“I knew the girl who wrote this,” he said. “When you read it, you will see how it illustrates the talk we have had tonight. There is a sequel, too, but I won’t talk of that.”
-
-===Chinese===
-
-“很高兴你又回到那个比方，”科特格雷夫说，“因为我正想问你：人心人事里，同这些无生命之物的假想行径相对应的，究竟是什么？一句话——罪是什么？我知道你已给了我一个抽象的定义，可我想要一个具体的例子。”
-
-“我告诉过你，它非常稀少，”安布罗斯说，他显然想回避正面的回答。“这个时代的物质主义，压制圣洁出了大力，压制恶出的力恐怕更大。我们觉得这地上太舒服了，上升下降的兴致都没有了。看来，哪位学者若决定‘专攻’托斐特，只好去做纯古董式的研究。没有哪位古生物学家能给你看一只活的翼指龙。”
-
-“可你，我想，已经‘专了攻’，而且我相信，你的研究一直下探到了我们这个时代。”
-
-“我看你是真有兴趣。好吧，我承认，我稍稍涉猎过一点；你若愿意，我可以给你看一样东西，同我们今晚讨论的这个非常古怪的题目正有关涉。”
-
-安布罗斯端起一支蜡烛，走到房间远处一个幽暗的角落。科特格雷夫看见他打开立在那里的一张古旧的写字台，从某个暗屉里摸出一个包裹，回到他们方才坐着的窗前。
-
-安布罗斯解开纸包，取出一本绿色的袖珍簿。
-
-“你会好好保管吧？”他说。“别随手乱放。这是我的藏品里顶精的一件，要是丢了，我会非常心疼。”
-
-他抚着那褪了色的封皮。
-
-“写这本子的那个姑娘，我认识，”他说。“你读了就会明白，它怎样印证了我们今晚的谈话。这后面还有一段下文，可我不愿谈它。”
-
-===Original===
-
-“There was an odd article in one of the reviews some months ago,” he began again, with the air of a man who changes the subject. “It was written by a doctor﻿—Dr. Coryn, I think, was the name. He says that a lady, watching her little girl playing at the drawing-room window, suddenly saw the heavy sash give way and fall on the child’s fingers. The lady fainted, I think, but at any rate the doctor was summoned, and when he had dressed the child’s wounded and maimed fingers he was summoned to the mother. She was groaning with pain, and it was found that three fingers of her hand, corresponding with those that had been injured on the child’s hand, were swollen and inflamed, and later, in the doctor’s language, purulent sloughing set in.”
-
-Ambrose still handled delicately the green volume.
-
-“Well, here it is,” he said at last, parting with difficulty, it seemed, from his treasure.
-
-“You will bring it back as soon as you have read it,” he said, as they went out into the hall, into the old garden, faint with the odour of white lilies.
-
-There was a broad red band in the east as Cotgrave turned to go, and from the high ground where he stood he saw that awful spectacle of London in a dream.
-
-===Chinese===
-
-“几个月前，有本评论刊物上登过一篇奇怪的文章，”他又开口了，一副换话题的神气。“作者是位医生——我想名字是科林医生。他说，有位太太看着她的小女儿在客厅窗前玩，忽然看见沉重的窗框脱了轨，砸在孩子手指上。那位太太晕了过去——我想是这样；反正医生请来了，等他给孩子受伤残缺的手指包扎好，又被请去看母亲。她正痛得呻吟，人们发现，她手上同孩子受伤手指相对应的三根手指，肿了，发炎了，随后——用医生的话说——出现了化脓性溃烂。”
-
-安布罗斯仍旧温柔地摩挲着那本绿簿子。
-
-“好吧，就是这个了，”他终于说，同他的珍藏分手，像是分得很艰难。
-
-“读完立刻送回来，”他说；这时他们走进门厅，走进那飘着淡淡白百合香气的旧园子。
-
-科特格雷夫转身要走时，东方横着一道宽阔的红光；从他站的高地上，他望见了伦敦——那如在梦中的骇人景象。
-
-### The Green Book / 绿皮书
-
-### The Green Book /
-
-### The Green Book /
-
-### The Green Book / 
-===Original===
-
-The morocco binding of the book was faded, and the colour had grown faint, but there were no stains nor bruises nor marks of usage. The book looked as if it had been bought “on a visit to London” some seventy or eighty years ago, and had somehow been forgotten and suffered to lie away out of sight. There was an old, delicate, lingering odour about it, such an odour as sometimes haunts an ancient piece of furniture for a century or more. The end-papers, inside the binding, were oddly decorated with coloured patterns and faded gold. It looked small, but the paper was fine, and there were many leaves, closely covered with minute, painfully formed characters.
-
-===Chinese===
-
-这本子的摩洛哥皮封面褪了色，颜色淡了下去，却没有污渍，没有磕碰，没有翻用的痕迹。它像是七八十年前“来伦敦游玩”时买的，不知怎么就被忘掉，搁在了一处看不见的地方。它带着一股陈年的、幽微的、缠绵不去的气味，像有时一件古老公寓家具上一百年也不散的那种气味。封面里面的环衬，古怪地饰着彩色的花纹和褪色的金。它看着小，纸却细，页数很多，密密麻麻写满了极小的、一笔一画都吃力的字。
-
-===Original===
-
-I found this book (the manuscript began) in a drawer in the old bureau that stands on the landing. It was a very rainy day and I could not go out, so in the afternoon I got a candle and rummaged in the bureau. Nearly all the drawers were full of old dresses, but one of the small ones looked empty, and I found this book hidden right at the back. I wanted a book like this, so I took it to write in. It is full of secrets. I have a great many other books of secrets I have written, hidden in a safe place, and I am going to write here many of the old secrets and some new ones; but there are some I shall not put down at all. I must not write down the real names of the days and months which I found out a year ago, nor the way to make the Aklo letters, or the Chian language, or the great beautiful Circles, nor the Mao Games, nor the chief songs. I may write something about all these things but not the way to do them, for peculiar reasons. And I must not say who the Nymphs are, or the Dôls, or Jeelo, or what *voolas* mean. All these are most secret secrets, and I am glad when I remember what they are, and how many wonderful languages I know, but there are some things that I call the secrets of the secrets of the secrets that I dare not think of unless I am quite alone, and then I shut my eyes, and put my hands over them and whisper the word, and the Alala comes. I only do this at night in my room or in certain woods that I know, but I must not describe them, as they are secret woods. Then there are the Ceremonies, which are all of them important, but some are more delightful than others﻿—there are the White Ceremonies, and the Green Ceremonies, and the Scarlet Ceremonies. The Scarlet Ceremonies are the best, but there is only one place where they can be performed properly, though there is a very nice imitation which I have done in other places. Besides these, I have the dances, and the Comedy, and I have done the Comedy sometimes when the others were looking, and they didn’t understand anything about it. I was very little when I first knew about these things.
-
-===Chinese===
-
-我找到这本簿子（手稿是这样开头的）是在楼梯口那张旧写字台的一个抽屉里。那天下大雨，我出不去，下午便点了支蜡烛去翻写字台。差不多所有的抽屉都塞满旧衣裳，只有一个小抽屉看着是空的，我发现这本簿子就藏在最里头。我正想要一本这样的簿子，就拿来写了。它里面全是秘密。我还写过许多别的秘密簿，藏在安全的地方；我要在这里写下许多旧秘密，也写一些新的；可有些秘密我根本不会写下来。一年前我发现了日子和月份的真名字，还有阿克洛字母（Aklo letters）的做法、奇安语（Chian）、又大又美的圆环、毛游戏（Mao Games）、还有主要的歌——这些我都不能写。这些事我都可以写一点，但不能写做法，因为有特别的缘故。还有宁芙们是谁、多尔斯（Dôls）是谁、吉洛（Jeelo）是什么、沃拉斯（voolas）是什么意思，我也都不能说。全都是最秘密的秘密；我一想起它们是什么、想起我懂多少种奇妙的语言，就很欢喜。可有些东西，我叫它们秘密中秘密中的秘密，不是独自一人的时候，我连想都不敢想；那时我就闭上眼睛，用手捂住它们，低声说出那个词，阿啦啦（Alala）就来了。这种事我只在夜里自己房间里做，或在几处我认识的林子里做；可那些林子我不能描写，因为是秘密的林子。还有各种仪典，全都重要，有些却比别的更叫人欢喜——有白色仪典，有绿色仪典，有猩红仪典。猩红仪典最好，可只有一个地方能做得地道，不过在别处我做过一种很好的模仿。此外我还有各种舞，还有那出喜剧；有时别人看着，我也演过喜剧，他们一点儿也不懂。我头一回知道这些事的时候，还很小很小。
-
-===Original===
-
-When I was very small, and mother was alive, I can remember remembering things before that, only it has all got confused. But I remember when I was five or six I heard them talking about me when they thought I was not noticing. They were saying how queer I was a year or two before, and how nurse had called my mother to come and listen to me talking all to myself, and I was saying words that nobody could understand. I was speaking the Xu language, but I only remember a very few of the words, as it was about the little white faces that used to look at me when I was lying in my cradle. They used to talk to me, and I learnt their language and talked to them in it about some great white place where they lived, where the trees and the grass were all white, and there were white hills as high up as the moon, and a cold wind. I have often dreamed of it afterwards, but the faces went away when I was very little. But a wonderful thing happened when I was about five. My nurse was carrying me on her shoulder; there was a field of yellow corn, and we went through it, it was very hot. Then we came to a path through a wood, and a tall man came after us, and went with us till we came to a place where there was a deep pool, and it was very dark and shady. Nurse put me down on the soft moss under a tree, and she said: “She can’t get to the pond now.” So they left me there, and I sat quite still and watched, and out of the water and out of the wood came two wonderful white people, and they began to play and dance and sing. They were a kind of creamy white like the old ivory figure in the drawing-room; one was a beautiful lady with kind dark eyes, and a grave face, and long black hair, and she smiled such a strange sad smile at the other, who laughed and came to her. They played together, and danced round and round the pool, and they sang a song till I fell asleep. Nurse woke me up when she came back, and she was looking something like the lady had looked, so I told her all about it, and asked her why she looked like that. At first she cried, and then she looked very frightened, and turned quite pale. She put me down on the grass and stared at me, and I could see she was shaking all over. Then she said I had been dreaming, but I knew I hadn’t. Then she made me promise not to say a word about it to anybody, and if I did I should be thrown into the black pit.
-
-===Chinese===
-
-我很小的时候，妈妈还在世，我能记得在那之前记得的事，只是全都搅混了。可我记得五六岁时，有一回他们当我没在意，说起我来。他们说一两年前我多么古怪，保姆怎样叫妈妈来听我一个人自言自语，说的字谁也听不懂。我说的是徐语（Xu），可那些字我只记得很少几个了，因为它讲的是那些小白脸儿——我躺在摇篮里时，它们常来望我。它们从前同我说话，我学会了它们的语言，用那语言同它们谈它们住的那个大白的地方：那里的树和草全是白的，有白山，高到月亮上，还有冷风。后来我常梦见它，可那些脸儿在我很小的时候就走了。可是在我五岁上下，发生了一件奇妙的事。保姆把我扛在肩上；有一片黄麦子地，我们从中间穿过去，天很热。随后我们走进林中一条小路，一个高个子的男人跟上来，同我们一路走，走到一个有深水潭的地方，那里又暗又荫凉。保姆把我放在树下的软苔藓上，说：“这下她爬不到潭边了。”他们把我撂在那儿，我一动不动地坐着看；从水里、从林子里，出来两个奇妙的白色人，他们开始玩耍、跳舞、唱歌。他们是一种奶油似的白，像客厅里那座老象牙雕像；一位是美丽的太太，有和气的黑眼睛，端庄的脸，长长的黑头发；她朝另一位微笑，那笑那么奇怪、那么忧伤，那一位笑着朝她走去。他们一起玩，围着水潭转圈跳舞，唱了一支歌，唱到我睡着。保姆回来把我弄醒，她那神情有几分像那位太太，我便把这事全告诉了她，问她为什么那副样子。起先她哭了，随后她显得很害怕，脸都白了。她把我放到草地上，直勾勾盯着我，我看得见她浑身发抖。随后她说我是在做梦，可我知道不是。随后她叫我起誓，这事一个字也不对任何人讲；要是讲了，就要被扔进黑坑里去。
-
-===Original===
-
-I was not frightened at all, though nurse was, and I never forgot about it, because when I shut my eyes and it was quite quiet, and I was all alone, I could see them again, very faint and far away, but very splendid; and little bits of the song they sang came into my head, but I couldn’t sing it.
-
-===Chinese===
-
-我一点也不怕，虽然保姆怕；这事我从来没有忘掉，因为每当我闭上眼睛、四下很静、独自一人的时候，我就能再看见他们，很淡、很远，却非常华美；他们唱的那支歌的小小片段会进到我脑袋里来，可我唱不出来。
-
-===Original===
-
-I was thirteen, nearly fourteen, when I had a very singular adventure, so strange that the day on which it happened is always called the White Day. My mother had been dead for more than a year, and in the morning I had lessons, but they let me go out for walks in the afternoon. And this afternoon I walked a new way, and a little brook led me into a new country, but I tore my frock getting through some of the difficult places, as the way was through many bushes, and beneath the low branches of trees, and up thorny thickets on the hills, and by dark woods full of creeping thorns. And it was a long, long way. It seemed as if I was going on for ever and ever, and I had to creep by a place like a tunnel where a brook must have been, but all the water had dried up, and the floor was rocky, and the bushes had grown overhead till they met, so that it was quite dark. And I went on and on through that dark place; it was a long, long way. And I came to a hill that I never saw before. I was in a dismal thicket full of black twisted boughs that tore me as I went through them, and I cried out because I was smarting all over, and then I found that I was climbing, and I went up and up a long way, till at last the thicket stopped and I came out crying just under the top of a big bare place, where there were ugly grey stones lying all about on the grass, and here and there a little twisted, stunted tree came out from under a stone, like a snake. And I went up, right to the top, a long way. I never saw such big ugly stones before; they came out of the earth some of them, and some looked as if they had been rolled to where they were, and they went on and on as far as I could see, a long, long way. I looked out from them and saw the country, but it was strange. It was winter time, and there were black terrible woods hanging from the hills all round; it was like seeing a large room hung with black curtains, and the shape of the trees seemed quite different from any I had ever seen before. I was afraid. Then beyond the woods there were other hills round in a great ring, but I had never seen any of them; it all looked black, and everything had a voor over it. It was all so still and silent, and the sky was heavy and grey and sad, like a wicked voorish dome in Deep Dendo. I went on into the dreadful rocks. There were hundreds and hundreds of them.
-
-===Chinese===
-
-我十三岁、快十四岁的时候，遭了一场非常离奇的奇遇，离奇得那么厉害，出事的那一天后来一直被叫作白日。我妈妈已经死了一年多，上午我有功课，下午他们许我出去散步。那天下午我走了一条新路，一条小溪把我引进一片新的地方；可穿过几处难走的地方时我把裙子撕破了，因为一路尽是树丛，要从低垂的树枝底下过，要爬山上多刺的灌木丛，还要沿着一座座黑树林走，林里满是爬蔓的荆棘。那是好长好长的路。仿佛我一直走啊走，永远走不到头；我还得爬过一段像隧道的地方，那里从前准是一条溪，水全干了，底下是石头，上头的灌木长到合了拢，里头黑透了。我在那黑地方走啊走；好长好长的路。我到了一座从前从没见过的小山。我在一片凄惨的灌木丛里，满是一根根拧黑了的枝子，穿过去时把我刮得生疼，我哭喊起来，因为浑身火辣辣的；随后我发觉自己在往上爬，爬了好长一段，末了灌木丛到头了，我哭着钻出来，正好在一大片光秃秃的高地的顶底下，那里丑陋的灰石头东一块西一块躺在草上，偶尔有一棵拧巴的、长不大的小树从石头底下钻出来，像一条蛇。我往上走，一直走到顶，好长的路。我从前从没见过那样又大又丑的石头；有的从地里长出来，有的像是被滚到了它待的地方，一直铺下去，望到多远是多远，好长好长的路。我从石头中间望出去，看见了四下的乡野，可它怪得很。那时是冬天，一圈山崖上垂挂着黑黢黢的可怕树林；就像看一间挂满黑帘子的大屋子，树的形状同我从前见过的全都不同。我害怕了。树林再往外，还有别的山，围成大大的一圈，可那些山我一座也没见过；一切看着都是黑的，样样东西都罩着一层沃尔（voor）。四下那么静、那么无声，天又重又灰又愁，像深登多（Deep Dendo）里一顶邪恶的、沃尔似的穹顶。我往那些可怕的石头里走去。它们有成百上千块。
-
-===Original===
-
-Some were like horrid-grinning men; I could see their faces as if they would jump at me out of the stone, and catch hold of me, and drag me with them back into the rock, so that I should always be there. And there were other rocks that were like animals, creeping, horrible animals, putting out their tongues, and others were like words that I could not say, and others like dead people lying on the grass. I went on among them, though they frightened me, and my heart was full of wicked songs that they put into it; and I wanted to make faces and twist myself about in the way they did, and I went on and on a long way till at last I liked the rocks, and they didn’t frighten me any more. I sang the songs I thought of; songs full of words that must not be spoken or written down. Then I made faces like the faces on the rocks, and I twisted myself about like the twisted ones, and I lay down flat on the ground like the dead ones, and I went up to one that was grinning, and put my arms round him and hugged him. And so I went on and on through the rocks till I came to a round mound in the middle of them. It was higher than a mound, it was nearly as high as our house, and it was like a great basin turned upside down, all smooth and round and green, with one stone, like a post, sticking up at the top. I climbed up the sides, but they were so steep I had to stop or I should have rolled all the way down again, and I should have knocked against the stones at the bottom, and perhaps been killed. But I wanted to get up to the very top of the big round mound, so I lay down flat on my face, and took hold of the grass with my hands and drew myself up, bit by bit, till I was at the top. Then I sat down on the stone in the middle, and looked all round about. I felt I had come such a long, long way, just as if I were a hundred miles from home, or in some other country, or in one of the strange places I had read about in the *Tales of the Genie* and the *Arabian Nights* or as if I had gone across the sea, far away, for years and I had found another world that nobody had ever seen or heard of before, or as if I had somehow flown through the sky and fallen on one of the stars I had read about where everything is dead and cold and grey, and there is no air, and the wind doesn’t blow. I sat on the stone and looked all round and down and round about me.
-
-===Chinese===
-
-有的像狞笑的吓人的男人；我看得见他们的脸，仿佛就要从石头里朝我跳出来，抓住我，把我同他们一起拖回石头里去，叫我在那里待一辈子。还有的石头像野兽，爬行的、可怕的野兽，吐着舌头；有的像我说不出口的字；有的像躺在草上的死人。我在它们中间往前走，虽然它们吓我，我的心被它们塞满了邪恶的歌；我想做鬼脸，想学它们的样子把身子拧过来拧过去；我走啊走，走了好长，末了我竟然喜欢上那些石头，它们不再吓我了。我唱起想起来的那些歌；歌里满是决不许说出口、也决不许写下来的字。随后我学石头上那些脸做鬼脸，学拧巴的那些把自己拧来拧去，学死掉的那些直挺挺躺在地上；我走到一块正狞笑着的跟前，张开胳膊抱住它，搂了搂它。就这样我在石头中间走啊走，走到它们正当中的一座圆土丘跟前。它比土丘高，差不多有我们家房子那么高，像一只倒扣的大盆，通体又滑又圆又绿，顶上竖着一块石头，像根柱子。我往上爬，坡太陡了，只好停下，不然会一路滚下去，撞在底下的石头上，说不定摔死。可我想到那座大圆丘的顶上去，就趴下来，脸贴着地，两手抓住草，一点一点把自己拽上去，到了顶上。随后我坐在当中那块石头上，朝四下望。我觉得自己走了好长好长的路，仿佛离家一百英里，仿佛到了别的国土，到了我在《精灵的故事》和《天方夜谭》里读到过的那种怪地方；又仿佛漂洋过海、走了好多年，找到了一个谁也没见过、谁也没听说过的世界；又仿佛不知怎么飞过了天，落在我读到过的一颗星星上，那里样样东西都死了、冷了、灰了，没有空气，风也不吹。我坐在石头上，朝四面望，朝下望，朝我周围望。
-
-===Original===
-
-It was just as if I was sitting on a tower in the middle of a great empty town, because I could see nothing all around but the grey rocks on the ground. I couldn’t make out their shapes any more, but I could see them on and on for a long way, and I looked at them, and they seemed as if they had been arranged into patterns, and shapes, and figures. I knew they couldn’t be, because I had seen a lot of them coming right out of the earth, joined to the deep rocks below, so I looked again, but still I saw nothing but circles, and small circles inside big ones, and pyramids, and domes, and spires, and they seemed all to go round and round the place where I was sitting, and the more I looked, the more I saw great big rings of rocks, getting bigger and bigger, and I stared so long that it felt as if they were all moving and turning, like a great wheel, and I was turning, too, in the middle. I got quite dizzy and queer in the head, and everything began to be hazy and not clear, and I saw little sparks of blue light, and the stones looked as if they were springing and dancing and twisting as they went round and round and round. I was frightened again, and I cried out loud, and jumped up from the stone I was sitting on, and fell down. When I got up I was so glad they all looked still, and I sat down on the top and slid down the mound, and went on again. I danced as I went in the peculiar way the rocks had danced when I got giddy, and I was so glad I could do it quite well, and I danced and danced along, and sang extraordinary songs that came into my head. At last I came to the edge of that great flat hill, and there were no more rocks, and the way went again through a dark thicket in a hollow. It was just as bad as the other one I went through climbing up, but I didn’t mind this one, because I was so glad I had seen those singular dances and could imitate them. I went down, creeping through the bushes, and a tall nettle stung me on my leg, and made me burn, but I didn’t mind it, and I tingled with the boughs and the thorns, but I only laughed and sang. Then I got out of the thicket into a close valley, a little secret place like a dark passage that nobody ever knows of, because it was so narrow and deep and the woods were so thick round it.
-
-===Chinese===
-
-那正像我坐在一座大空城中央的一座塔上，因为四下里除了地上的灰石头，我什么也看不见。它们的形状我认不出来了，可我看得见它们一直铺出去好远；我望着它们，它们像是被排成了图案、形状、形象。我知道不可能，因为我看见许多石头是直接从地里长出来的，同底下深处的大石连着；于是我再仔细看，可看见的仍旧只有圆圈，大圈套小圈，还有角锥、圆顶、尖塔，它们仿佛都围着我坐的地方转啊转；我越看，看见的石头大环越多，一圈比一圈大；我盯得太久，觉得它们全都在动、在转，像一只大轮子，而我就在当中跟着转。我头晕起来，脑袋里怪怪的，样样东西开始发虚、不清爽，我看见一点点蓝色的火星，石头们仿佛在蹦、在跳、在拧，一圈又一圈地转。我又害怕了，大声喊出来，从坐着的石头上跳起来，摔倒了。等我爬起来，看见它们全都安安静静，我高兴极了；我在丘顶坐下，从丘上滑下去，接着往前走。我一路跳着舞，用的就是刚才我头晕时石头们跳的那种怪舞步；我能跳得很像，高兴极了，一路跳啊跳，唱着钻进脑袋里的种种怪歌。末了我走到那片大平山的边上，石头没有了，路又钻进洼地里一片黑灌木丛。它同我爬上来时穿过的那片一样难走，可我全不在乎，因为我太欢喜了——我看见了那些奇异的舞蹈，还能学它们。我往下走，在树丛里爬行，一棵高荨麻螫了我的腿，火烧火燎，我也不管；枝子和刺扎得我又麻又痛，我只管笑，只管唱。随后我钻出灌木丛，进了一条窄谷，一个小小的秘密地方，像一条黑黑的过道，谁也不会知道，因为它那么窄、那么深，四周的林子又那么密。
-
-===Original===
-
-There is a steep bank with trees hanging over it, and there the ferns keep green all through the winter, when they are dead and brown upon the hill, and the ferns there have a sweet, rich smell like what oozes out of fir trees. There was a little stream of water running down this valley, so small that I could easily step across it. I drank the water with my hand, and it tasted like bright, yellow wine, and it sparkled and bubbled as it ran down over beautiful red and yellow and green stones, so that it seemed alive and all colours at once. I drank it, and I drank more with my hand, but I couldn’t drink enough, so I lay down and bent my head and sucked the water up with my lips. It tasted much better, drinking it that way, and a ripple would come up to my mouth and give me a kiss, and I laughed, and drank again, and pretended there was a nymph, like the one in the old picture at home, who lived in the water and was kissing me. So I bent low down to the water, and put my lips softly to it, and whispered to the nymph that I would come again. I felt sure it could not be common water, I was so glad when I got up and went on; and I danced again and went up and up the valley, under hanging hills. And when I came to the top, the ground rose up in front of me, tall and steep as a wall, and there was nothing but the green wall and the sky. I thought of “forever and forever, world without end, Amen”; and I thought I must have really found the end of the world, because it was like the end of everything, as if there could be nothing at all beyond, except the kingdom of Voor, where the light goes when it is put out, and the water goes when the sun takes it away. I began to think of all the long, long way I had journeyed, how I had found a brook and followed it, and followed it on, and gone through bushes and thorny thickets, and dark woods full of creeping thorns. Then I had crept up a tunnel under trees, and climbed a thicket, and seen all the grey rocks, and sat in the middle of them when they turned round, and then I had gone on through the grey rocks and come down the hill through the stinging thicket and up the dark valley, all a long, long way. I wondered how I should get home again, if I could ever find the way, and if my home was there any more, or if it were turned and everybody in it into grey rocks, as in the *Arabian Nights*.
-
-===Chinese===
-
-谷边有一道陡坡，树上垂下枝子来；那里的蕨草一冬都绿着——山上的蕨草早就枯黄了——谷里的蕨草有一种甜润浓艳的香气，像枞树里渗出来的东西。谷底流着一线小溪，小得我一抬脚就能跨过去。我用手捧水喝，那水尝着像明亮的黄酒，从红的、黄的、绿的美丽石头上淌下来，一路起泡闪光，像是活的，什么颜色一时都有。我喝了，又用手捧着喝，怎么也喝不够，就趴下去，低下头，用嘴唇把水吸上来。那样喝着，味道好得多；一圈涟漪会荡到我嘴边，亲我一亲；我笑了，再喝，假装水里住着一位宁芙，像家里那幅古画上的，正亲我。于是我朝水面低低俯下去，把嘴唇轻轻贴上去，对宁芙低声说，我还要再来。我笃定这不是平常的水；站起来接着走时，心里那么欢喜；我又跳起舞，沿着窄谷往上、往上走，头顶是悬垂的山。走到头，地面在我面前高高竖起，像一堵墙又高又陡，除了绿墙和天，什么也没有。我想起“永永远远，世世无穷，阿门”；我想我一定是真的找到了世界的尽头，因为它像是一切的尽头，仿佛墙那边根本不可能再有什么，只除了沃尔国——灯灭了，光就去那里；太阳把水收走了，水就去那里。我开始回想我走了的好长好长的路：怎样遇见一条小溪就跟着它，一直跟；怎样钻过树丛和多刺的荆棘，走过满是爬蔓荆棘的黑树林；怎样从树底下爬过一条隧道，攀上灌木坡，看见了满山的灰石头，还在它们转圈时坐在它们当中；随后又怎样穿过灰石头，从螫人的灌木丛下山，走上这条黑谷——全是好长好长的路。我不知道自己还能不能找到路回家，家里还在不在；还是家已经变成了灰石头，家里的人也全都变成了灰石头，像《天方夜谭》里那样。
-
-===Original===
-
-So I sat down on the grass and thought what I should do next. I was tired, and my feet were hot with walking, and as I looked about I saw there was a wonderful well just under the high, steep wall of grass. All the ground round it was covered with bright, green, dripping moss; there was every kind of moss there, moss like beautiful little ferns, and like palms and fir trees, and it was all green as jewellery, and drops of water hung on it like diamonds. And in the middle was the great well, deep and shining and beautiful, so clear that it looked as if I could touch the red sand at the bottom, but it was far below. I stood by it and looked in, as if I were looking in a glass. At the bottom of the well, in the middle of it, the red grains of sand were moving and stirring all the time, and I saw how the water bubbled up, but at the top it was quite smooth, and full and brimming. It was a great well, large like a bath, and with the shining, glittering green moss about it, it looked like a great white jewel, with green jewels all round. My feet were so hot and tired that I took off my boots and stockings, and let my feet down into the water, and the water was soft and cold, and when I got up I wasn’t tired any more, and I felt I must go on, farther and farther, and see what was on the other side of the wall. I climbed up it very slowly, going sideways all the time, and when I got to the top and looked over, I was in the queerest country I had seen, stranger even than the hill of the grey rocks. It looked as if earth-children had been playing there with their spades, as it was all hills and hollows, and castles and walls made of earth and covered with grass. There were two mounds like big beehives, round and great and solemn, and then hollow basins, and then a steep mounting wall like the ones I saw once by the seaside where the big guns and the soldiers were. I nearly fell into one of the round hollows, it went away from under my feet so suddenly, and I ran fast down the side and stood at the bottom and looked up. It was strange and solemn to look up.
-
-===Chinese===
-
-于是我坐在草上，想下一步做什么。我累了，两只脚走得发烫；四下一望，看见就在那道又高又陡的草墙底下，有一口奇妙的井。井四周的地面全盖着亮亮的、绿莹莹的、滴水的苔藓；什么样的苔藓都有，像美丽小蕨的，像棕榈和枞树的，全都绿得像宝石，水珠挂在上头，像一颗颗钻石。正当中就是那口大井，又深、又亮、又美，清得仿佛一伸手就能碰到井底的红沙，其实还深得很。我站在井边朝里看，像照一面镜子。井底正中，红的沙粒一直在动、在翻，我看得见水是怎样从底下涌上来的，可井面上平平的，满得齐着井口。那是口大井，有洗澡盆那么大；周围镶着闪闪烁烁的绿苔藓，它就像一大颗白宝石，四周围着一圈绿宝石。我的脚又烫又累，就脱了鞋和袜子，把脚放进水里；水又软又凉，等我站起来，一点也不累了；我觉得我必须接着走，越走越远，去看看墙那一边有什么。我爬得很慢，一直横着挪；爬到顶上探头一看，我到了一个顶顶古怪的地方，比灰石头的山还怪。那地方像土孩子们在那儿玩过铲子，全是土丘和土坑，土堆的城堡和墙，盖着草皮。有两座土丘像大蜂巢，圆圆的、大大的、庄严肃穆的；再过去是一层层圆坑；再过去一面陡陡升起的墙，像我有一回在海边见过的那种架着大炮、站着兵的墙。有一只圆坑，脚底下忽然一空，我差点栽进去；我顺着坡快跑下去，站到坑底，朝上望。朝上望，又怪，又庄严。
-
-===Original===
-
-There was nothing but the grey, heavy sky and the sides of the hollow; everything else had gone away, and the hollow was the whole world, and I thought that at night it must be full of ghosts and moving shadows and pale things when the moon shone down to the bottom at the dead of the night, and the wind wailed up above. It was so strange and solemn and lonely, like a hollow temple of dead heathen gods. It reminded me of a tale my nurse had told me when I was quite little; it was the same nurse that took me into the wood where I saw the beautiful white people. And I remembered how nurse had told me the story one winter night, when the wind was beating the trees against the wall, and crying and moaning in the nursery chimney. She said there was, somewhere or other, a hollow pit, just like the one I was standing in, everybody was afraid to go into it or near it, it was such a bad place. But once upon a time there was a poor girl who said she would go into the hollow pit, and everybody tried to stop her, but she would go. And she went down into the pit and came back laughing, and said there was nothing there at all, except green grass and red stones, and white stones and yellow flowers. And soon after people saw she had most beautiful emerald earrings, and they asked how she got them, as she and her mother were quite poor. But she laughed, and said her earrings were not made of emeralds at all, but only of green grass. Then, one day, she wore on her breast the reddest ruby that anyone had ever seen, and it was as big as a hen’s egg, and glowed and sparkled like a hot burning coal of fire. And they asked how she got it, as she and her mother were quite poor. But she laughed, and said it was not a ruby at all, but only a red stone. Then one day she wore round her neck the loveliest necklace that anyone had ever seen, much finer than the queen’s finest, and it was made of great bright diamonds, hundreds of them, and they shone like all the stars on a night in June. So they asked her how she got it, as she and her mother were quite poor. But she laughed, and said they were not diamonds at all, but only white stones.
-
-===Chinese===
-
-天地间只剩灰沉沉的天，和坑的四面；别的一切都走了，这坑就是整个的世界。我想，夜里夜半，月亮照到坑底、风在上头哀号的时候，这里一定满都是鬼魂、移动的影子和惨白的东西。这里那么怪、那么庄严、那么孤零零，像一座异教死神的空庙。它叫我想起保姆在我很小的时候讲过的一个故事；就是领我进林子、让我看见美丽白色人的那个保姆。我记得那是一个冬夜，风把树刮得打在墙上，在育婴室的烟囱里哭、呜咽。她说，不知在什么地方，有一个空坑，同我正站着的这个一模一样，谁也不敢进去，也不敢走近，那是个顶坏的地方。可是从前有个穷姑娘，说她要进那空坑里去；人人都拦她，她偏要去。她下到坑里，笑着回来了，说里面什么也没有，只有青草和红石头、白石头和黄花。不久人们就看见她戴上了一对顶美的翡翠耳环，问她哪儿来的，因为她和母亲穷得很。她笑着说她那耳环根本不是翡翠的，只是青草。后来有一天，她胸口戴了一颗红得人人没见过的红宝石，有鸡蛋那么大，像一块烧红的炭火，又亮又闪。人们问哪儿来的，因为她和母亲穷得很。她笑着，说那根本不是红宝石，只是一块红石头。又有一天，她脖子上挂了一串人人没见过的顶可爱的项链，比王后最好的那条还精美得多，是用几百颗亮晶晶的大钻石串成的，亮得像六月一夜的满天星。人们问哪儿来的，因为她和母亲穷得很。她笑着，说那根本不是钻石，只是白石头。
-
-===Original===
-
-And one day she went to the Court, and she wore on her head a crown of pure angel-gold, so nurse said, and it shone like the sun, and it was much more splendid than the crown the king was wearing himself, and in her ears she wore the emeralds, and the big ruby was the brooch on her breast, and the great diamond necklace was sparkling on her neck. And the king and queen thought she was some great princess from a long way off, and got down from their thrones and went to meet her, but somebody told the king and queen who she was, and that she was quite poor. So the king asked why she wore a gold crown, and how she got it, as she and her mother were so poor. And she laughed, and said it wasn’t a gold crown at all, but only some yellow flowers she had put in her hair. And the king thought it was very strange, and said she should stay at the Court, and they would see what would happen next. And she was so lovely that everybody said that her eyes were greener than the emeralds, that her lips were redder than the ruby, that her skin was whiter than the diamonds, and that her hair was brighter than the golden crown. So the king’s son said he would marry her, and the king said he might. And the bishop married them, and there was a great supper, and afterwards the king’s son went to his wife’s room. But just when he had his hand on the door, he saw a tall, black man, with a dreadful face, standing in front of the door, and a voice said﻿—
-
-Venture not upon your life,
-
-This is mine own wedded wife.
-
-===Chinese===
-
-有一天她进了王宫，头上戴着一顶纯天使金的冠——保姆是这样说的——亮得像太阳，比国王自己戴的那顶还华丽得多；耳朵上是那对翡翠，胸前别针上是那颗大红宝石，脖子上那串大钻石项链闪闪发光。国王和王后只当她是远道来的一位大公主，都从宝座上下来迎她；可是有人告诉国王和王后她是谁，说她穷得很。国王就问她为什么戴金冠，哪儿来的，因为她和母亲那么穷。她笑着，说那根本不是金冠，不过是几朵黄花，是她插在头发上的。国王觉得这事很怪，说她就留在宫里吧，看看接下来会怎样。她长得那么美，人人都说她的眼睛比翡翠还绿，嘴唇比红宝石还红，皮肤比钻石还白，头发比金冠还亮。王子便说要娶她，国王也应允了。主教给他们行了婚礼，摆了盛大的婚宴；随后王子到妻子的房间里去。可他的手刚碰到门，就看见一个高大的黑男人，脸可怕极了，站在门前，一个声音说——
-
-莫拿性命去冒险，
-她是我明媒正娶的眷。
-
-===Original===
-
-Then the king’s son fell down on the ground in a fit. And they came and tried to get into the room, but they couldn’t, and they hacked at the door with hatchets, but the wood had turned hard as iron, and at last everybody ran away, they were so frightened at the screaming and laughing and shrieking and crying that came out of the room. But next day they went in, and found there was nothing in the room but thick black smoke, because the black man had come and taken her away. And on the bed there were two knots of faded grass and a red stone, and some white stones, and some faded yellow flowers. I remembered this tale of nurse’s while I was standing at the bottom of the deep hollow; it was so strange and solitary there, and I felt afraid. I could not see any stones or flowers, but I was afraid of bringing them away without knowing, and I thought I would do a charm that came into my head to keep the black man away. So I stood right in the very middle of the hollow, and I made sure that I had none of those things on me, and then I walked round the place, and touched my eyes, and my lips, and my hair in a peculiar manner, and whispered some queer words that nurse taught me to keep bad things away. Then I felt safe and climbed up out of the hollow, and went on through all those mounds and hollows and walls, till I came to the end, which was high above all the rest, and I could see that all the different shapes of the earth were arranged in patterns, something like the grey rocks, only the pattern was different. It was getting late, and the air was indistinct, but it looked from where I was standing something like two great figures of people lying on the grass. And I went on, and at last I found a certain wood, which is too secret to be described, and nobody knows of the passage into it, which I found out in a very curious manner, by seeing some little animal run into the wood through it. So I went after the animal by a very narrow dark way, under thorns and bushes, and it was almost dark when I came to a kind of open place in the middle. And there I saw the most wonderful sight I have ever seen, but it was only for a minute, as I ran away directly, and crept out of the wood by the passage I had come by, and ran and ran as fast as ever I could, because I was afraid, what I had seen was so wonderful and so strange and beautiful.
-
-===Chinese===
-
-王子当场倒在地上，抽了过去。众人赶来想进屋，进不去；他们用斧子劈门，木头却变得同铁一样硬；末了大家都跑了，屋里传出来的尖叫、狂笑、哀号和哭喊，把他们吓破了胆。可第二天他们进了屋，发现屋里什么也没有，只有浓密的黑烟，因为那黑男人来把她带走了。床上搁着两绺枯草、一块红石头、几块白石头、几朵蔫掉的黄花。我站在深坑底时，想起了保姆的这个故事；那里又怪又孤，我心里害怕起来。我看不见什么石头花朵，可我怕自己不知不觉把它们带走，就想做一道灵符，是那时候正好想起来的，好把黑男人挡在外面。于是我站到坑的正当中，先查看清楚自己身上一样那样的东西都没有，然后绕着这地方走了一圈，用一种特别的姿势碰碰眼睛、嘴唇和头发，低声念了几个古怪的字，是保姆教我避邪的。随后我就觉得安全了，爬出坑去，穿过那些土丘、圆坑和土墙，一直走到尽头，那里比哪儿都高，我看见地上各样形状排成了图案，有点像灰石头，只是图案不一样。天晚了，空气朦胧，可从我站的地方看去，那有点像两个巨大的人形躺在草上。我接着走，末了找到一片林子，它太秘密了，不能描写；没有人知道进去的通道，我是非常偶然地发现的——看见一只小兽从那里钻进了林子。我就跟着那小兽走，一条又窄又黑的路，在荆棘和灌木底下；等我走到当中一小块空地时，天差不多黑了。在那里，我看见了我这辈子见过的最奇妙的景象，可只看了一分钟，因为我立刻就跑了，从来路爬出林子，能跑多快跑多快，因为我害怕——我看见的东西，太奇妙、太古怪、太美了。
-
-===Original===
-
-But I wanted to get home and think of it, and I did not know what might not happen if I stayed by the wood. I was hot all over and trembling, and my heart was beating, and strange cries that I could not help came from me as I ran from the wood. I was glad that a great white moon came up from over a round hill and showed me the way, so I went back through the mounds and hollows and down the close valley, and up through the thicket over the place of the grey rocks, and so at last I got home again. My father was busy in his study, and the servants had not told about my not coming home, though they were frightened, and wondered what they ought to do, so I told them I had lost my way, but I did not let them find out the real way I had been. I went to bed and lay awake all through the night, thinking of what I had seen. When I came out of the narrow way, and it looked all shining, though the air was dark, it seemed so certain, and all the way home I was quite sure that I had seen it, and I wanted to be alone in my room, and be glad over it all to myself, and shut my eyes and pretend it was there, and do all the things I would have done if I had not been so afraid. But when I shut my eyes the sight would not come, and I began to think about my adventures all over again, and I remembered how dusky and queer it was at the end, and I was afraid it must be all a mistake, because it seemed impossible it could happen. It seemed like one of nurse’s tales, which I didn’t really believe in, though I was frightened at the bottom of the hollow; and the stories she told me when I was little came back into my head, and I wondered whether it was really there what I thought I had seen, or whether any of her tales could have happened a long time ago. It was so queer; I lay awake there in my room at the back of the house, and the moon was shining on the other side towards the river, so the bright light did not fall upon the wall. And the house was quite still. I had heard my father come upstairs, and just after the clock struck twelve, and after the house was still and empty, as if there was nobody alive in it.
-
-===Chinese===
-
-可我想回家去想它，也不知道再待在林子边上会出什么事。我浑身滚烫，直打哆嗦，心咚咚跳；我从林子边跑开时，喉咙里发出我自己也忍不住的怪叫。幸好一轮又大又白的月亮从一座圆山后头升上来，给我照了路；我便往回走，穿过土丘和圆坑，下了窄谷，从灰石头那地方顶上的灌木丛爬上去，末了终于到了家。父亲在书房里忙，仆人们虽然吓坏了、正商量怎么办，却没有把我没回家的事告诉他；我说我迷了路，可没让他们打听出我真正走的是哪条路。我上了床，一夜没合眼，想着我看见的东西。钻出那条窄路时，天明明黑了，它却看着亮堂堂的；那是那么确凿；一路回家我全拿得稳：我是真的看见了。我想独自待在自己房里，一个人为它欢喜，闭上眼睛假装它还在，把那些要不是害怕就做了的事都做一遍。可我一闭上眼，那景象就不肯来；我又把我的奇遇从头想了一遍，想起末了那里又暗又怪，我怕这全是弄错了，因为这种事像是不可能发生的。它像保姆讲的一个故事，我其实并不真信，虽然在坑底时我害怕了；她小时候讲给我的那些故事又都回到我脑袋里，我纳闷：我自以为看见的东西是不是真在那里，还是她的哪个故事很久以前真发生过。太怪了；我躺在屋子后部的房间里睡不着，月亮照着朝河的那一面，亮光没有落在这面墙上。屋子里静极了。我听见父亲上楼来过；钟刚敲过十二下，随后屋子就又静又空，仿佛里面没有一个活人。
-
-===Original===
-
-And though it was all dark and indistinct in my room, a pale glimmering kind of light shone in through the white blind, and once I got up and looked out, and there was a great black shadow of the house covering the garden, looking like a prison where men are hanged; and then beyond it was all white; and the wood shone white with black gulfs between the trees. It was still and clear, and there were no clouds on the sky. I wanted to think of what I had seen but I couldn’t, and I began to think of all the tales that nurse had told me so long ago that I thought I had forgotten, but they all came back, and mixed up with the thickets and the grey rocks and the hollows in the earth and the secret wood, till I hardly knew what was new and what was old, or whether it was not all dreaming. And then I remembered that hot summer afternoon, so long ago, when nurse left me by myself in the shade, and the white people came out of the water and out of the wood, and played, and danced, and sang, and I began to fancy that nurse told me about something like it before I saw them, only I couldn’t recollect exactly what she told me. Then I wondered whether she had been the white lady, as I remembered she was just as white and beautiful, and had the same dark eyes and black hair; and sometimes she smiled and looked like the lady had looked, when she was telling me some of her stories, beginning with “Once on a time,” or “In the time of the fairies.” But I thought she couldn’t be the lady, as she seemed to have gone a different way into the wood, and I didn’t think the man who came after us could be the other, or I couldn’t have seen that wonderful secret in the secret wood. I thought of the moon: but it was afterwards when I was in the middle of the wild land, where the earth was made into the shape of great figures, and it was all walls, and mysterious hollows, and smooth round mounds, that I saw the great white moon come up over a round hill. I was wondering about all these things, till at last I got quite frightened, because I was afraid something had happened to me, and I remembered nurse’s tale of the poor girl who went into the hollow pit, and was carried away at last by the black man. I knew I had gone into a hollow pit too, and perhaps it was the same, and I had done something dreadful.
-
-===Chinese===
-
-虽然我房里黑黢黢、影影绰绰，一片淡淡的光却透过白窗帘照进来；有一回我起来朝外看，房子一大团黑影罩住了园子，像一座绞死人的监狱；影子外头一片白；林子白亮白亮的，树与树之间是一道道黑渊。天又静又清，天上没有一朵云。我想想我看见的东西，可想不起来，就开始想保姆很久以前讲过的那些故事——我以为早忘了，可它们全回来了，同灌木丛、灰石头、地上的圆坑、秘密的林子搅在一处，我几乎分不清哪些是新的、哪些是旧的，分不清这一切是不是做梦。随后我想起很久以前那个炎热的夏天下午，保姆把我一个人撂在荫凉里，白色人从水里、从林子里出来，玩耍、跳舞、唱歌；我开始觉得，早在看见他们之前，保姆就同我讲过有点像这个的事，只是她到底讲了什么，我记不真切了。随后我疑心，她就是那位白太太——我记得她也是那么白、那么美，也是那样的黑眼睛黑头发；有时她讲着故事微笑起来，就像那位太太笑过的样子——那些故事开头总是“从前呀”，或者“在仙人的年月里”。可我又想，她不会是那位太太，因为她像是走了另一条路进林子的；我也不信后来跟上来的那个男人是另一位，不然，我是不可能在那座秘密林子里看见那个奇妙的秘密的。我想起月亮：可那是在后来，我站在荒野当中、大地被做成人形的地方——到处是墙、神秘的圆坑、光溜溜的圆丘——我看见又大又白的月亮从圆山后头升上来。我这样那样地想着，末了自己害怕起来，怕自己出了什么事；我想起保姆讲的那个进了空坑、末了被黑男人带走的穷姑娘。我知道我也进过一个空坑，说不定是同一个，我也做了什么可怕的事。
-
-===Original===
-
-So I did the charm over again, and touched my eyes and my lips and my hair in a peculiar manner, and said the old words from the fairy language, so that I might be sure I had not been carried away. I tried again to see the secret wood, and to creep up the passage and see what I had seen there, but somehow I couldn’t, and I kept on thinking of nurse’s stories. There was one I remembered about a young man who once upon a time went hunting, and all the day he and his hounds hunted everywhere, and they crossed the rivers and went into all the woods, and went round the marshes, but they couldn’t find anything at all, and they hunted all day till the sun sank down and began to set behind the mountain. And the young man was angry because he couldn’t find anything, and he was going to turn back, when just as the sun touched the mountain, he saw come out of a brake in front of him a beautiful white stag. And he cheered to his hounds, but they whined and would not follow, and he cheered to his horse, but it shivered and stood stock still, and the young man jumped off the horse and left the hounds and began to follow the white stag all alone. And soon it was quite dark, and the sky was black, without a single star shining in it, and the stag went away into the darkness. And though the man had brought his gun with him he never shot at the stag, because he wanted to catch it, and he was afraid he would lose it in the night. But he never lost it once, though the sky was so black and the air was so dark, and the stag went on and on till the young man didn’t know a bit where he was. And they went through enormous woods where the air was full of whispers and a pale, dead light came out from the rotten trunks that were lying on the ground, and just as the man thought he had lost the stag, he would see it all white and shining in front of him, and he would run fast to catch it, but the stag always ran faster, so he did not catch it. And they went through the enormous woods, and they swam across rivers, and they waded through black marshes where the ground bubbled, and the air was full of will-o’-the-wisps, and the stag fled away down into rocky narrow valleys, where the air was like the smell of a vault, and the man went after it. And they went over the great mountains and the man heard the wind come down from the sky, and the stag went on and the man went after.
-
-===Chinese===
-
-于是我又把那道灵符做了一遍，用特别的姿势碰了眼睛、嘴唇和头发，念了仙语里的老字，好确证自己没有被带走。我又试着去看那秘密的林子，试着顺通道爬回去，看我在那里看见的东西，可不知怎么，看不成了；保姆的故事一个劲儿往心里来。有一个我记得，是讲从前有个年轻人去打猎，他带着猎犬找了一整天，趟过河，钻遍林子，绕过沼泽，什么也没找到；从早猎到太阳落山、挨着山头。年轻人什么也没猎着，正在气头上，打算回转，就在太阳碰着山的那一刻，他看见面前一丛灌木里出来一头美丽的白鹿。他吆喝猎犬，猎犬呜呜叫着不肯跟；他吆喝马，马打颤，钉在原地一动不动；年轻人跳下马，撇下猎犬，独自一个去追那头白鹿。不久天全黑了，天黑得一颗星也没有，鹿没进了黑暗里。那人带着枪，却始终没朝鹿开枪，因为他想活捉它，怕夜里失了它。可他一次也没失过它，虽然天那么黑、空气那么暗；鹿走啊走，走到年轻人完全不知道自己在哪儿。他们穿过一座座大得不得了的林子，林子里的空气满是低语，地上烂掉的树干里透出惨白的死光；每当那人以为失了鹿，就又看见它一身雪白、亮亮地在前头，他飞跑着去追，鹿总是跑得更快，所以总追不上。他们穿出大林子，游过一条条河，蹚过一片片黑沼泽，沼泽的地咕嘟咕嘟冒泡，空气里满是鬼火；鹿又逃下一条条多石的窄谷，谷里的空气像墓窖的气味，那人跟了下去。他们翻过一座座大山，那人听见风从天上下来；鹿在前头走，那人在后头追。
-
-===Original===
-
-At last the sun rose and the young man found he was in a country that he had never seen before; it was a beautiful valley with a bright stream running through it, and a great, big round hill in the middle. And the stag went down the valley, towards the hill, and it seemed to be getting tired and went slower and slower, and though the man was tired, too, he began to run faster, and he was sure he would catch the stag at last. But just as they got to the bottom of the hill, and the man stretched out his hand to catch the stag, it vanished into the earth, and the man began to cry; he was so sorry that he had lost it after all his long hunting. But as he was crying he saw there was a door in the hill, just in front of him, and he went in, and it was quite dark, but he went on, as he thought he would find the white stag. And all of a sudden it got light, and there was the sky, and the sun shining, and birds singing in the trees, and there was a beautiful fountain. And by the fountain a lovely lady was sitting, who was the queen of the fairies, and she told the man that she had changed herself into a stag to bring him there because she loved him so much. Then she brought out a great gold cup, covered with jewels, from her fairy palace, and she offered him wine in the cup to drink. And he drank, and the more he drank the more he longed to drink, because the wine was enchanted. So he kissed the lovely lady, and she became his wife, and he stayed all that day and all that night in the hill where she lived, and when he woke he found he was lying on the ground, close to where he had seen the stag first, and his horse was there and his hounds were there waiting, and he looked up, and the sun sank behind the mountain. And he went home and lived a long time, but he would never kiss any other lady because he had kissed the queen of the fairies, and he would never drink common wine any more, because he had drunk enchanted wine.
-
-===Chinese===
-
-末了太阳升起来，年轻人发现自己到了一片从没见过的乡野；那是一条美丽的山谷，一道亮亮的溪水从中间流过，当中一座又大又圆的山。鹿下了坡，朝山走去，像是累了，越走越慢；那人虽然也累了，却越跑越快，拿定主意终于要逮住它。可就在他们到了山脚、那人伸手去抓的时候，鹿没进了地里，那人哭起来；追了那么久还是失了它，他伤心极了。正哭着，他看见山体上有一扇门，就在他面前；他走了进去，里面黑透了，他还是往前走，心想能找到那头白鹿。忽然一下子亮了，头顶是天，太阳照着，鸟在树上唱歌，还有一座美丽的喷泉。喷泉边坐着一位可爱的太太，是仙后；她对那人说，她是自己变成一头鹿、把他引到那里来的，因为她太爱他了。随后她从她的仙宫里取出一柄镶满珠宝的大金杯，用杯盛酒请他喝。他喝了，越喝越想喝，因为那酒是施过法的。于是他吻了那位可爱的太太，她做了他的妻子；他在她住的山里待了一天一夜，一觉醒来，发现自己躺在地上，正在头一回看见鹿的地方跟前，他的马在，他的猎犬也在等着；他抬头一看，太阳正落到山背后。他回了家，活了很久；可他再也不肯吻别的女人，因为他吻过仙后；他再也不肯喝寻常的酒，因为他喝过施过法的酒。
-
-===Original===
-
-And sometimes nurse told me tales that she had heard from her great-grandmother, who was very old, and lived in a cottage on the mountain all alone, and most of these tales were about a hill where people used to meet at night long ago, and they used to play all sorts of strange games and do queer things that nurse told me of, but I couldn’t understand, and now, she said, everybody but her great-grandmother had forgotten all about it, and nobody knew where the hill was, not even her great-grandmother. But she told me one very strange story about the hill, and I trembled when I remembered it. She said that people always went there in summer, when it was very hot, and they had to dance a good deal. It would be all dark at first, and there were trees there, which made it much darker, and people would come, one by one, from all directions, by a secret path which nobody else knew, and two persons would keep the gate, and everyone as they came up had to give a very curious sign, which nurse showed me as well as she could, but she said she couldn’t show me properly. And all kinds of people would come; there would be gentle folks and village folks, and some old people and boys and girls, and quite small children, who sat and watched. And it would all be dark as they came in, except in one corner where someone was burning something that smelt strong and sweet, and made them laugh, and there one would see a glaring of coals, and the smoke mounting up red. So they would all come in, and when the last had come there was no door any more, so that no one else could get in, even if they knew there was anything beyond. And once a gentleman who was a stranger and had ridden a long way, lost his path at night, and his horse took him into the very middle of the wild country, where everything was upside down, and there were dreadful marshes and great stones everywhere, and holes underfoot, and the trees looked like gibbet-posts, because they had great black arms that stretched out across the way. And this strange gentleman was very frightened, and his horse began to shiver all over, and at last it stopped and wouldn’t go any farther, and the gentleman got down and tried to lead the horse, but it wouldn’t move, and it was all covered with a sweat, like death.
-
-===Chinese===
-
-保姆有时给我讲她从曾祖母那里听来的故事；曾祖母年纪很大了，一个人住在山上一座小屋里。这些故事多半是讲一座山，很久以前人们夜里常在那山上聚会，玩种种怪游戏，做种种古怪事——保姆讲给我听，可我听不懂；她说，如今除了她曾祖母，人人都忘光了，谁也不知道那山在哪儿，连她曾祖母也不知道。可她给我讲过一个关于那山的非常奇怪的故事，我一想起来就发抖。她说，人们总是在夏天、天最热的时候去，到了那儿要跳很多很多的舞。起先四下全黑，那里又有树，就黑上加黑；人们一个接一个从四面八方来，走一条别人都不知道的秘密小路；两个人守着门口，每个人上来了都得做一个很古怪的手势——保姆尽力比给我看过，可她说没法比划得真切。来的人形形色色；有上等人和村里人，有老人、男孩女孩，还有顶小的孩子，坐在一边看。他们进来时四下都黑，只有一个角落亮，那里有人烧着一种气味又浓又甜的东西，闻了叫人发笑；那个角落能看见炭火通红，烟红腾腾地往上冒。人们就这样一个个进来；最后一个进来之后，门就没有了，谁也别想再进来，哪怕他知道里面另有天地。有一回，一位外乡的绅士骑马走了很远的路，夜里迷了道，他的马把他驮进了荒野的正中心，那里一切都颠倒着，到处是可怕的沼泽和大石头，脚底下尽是窟窿，树一棵棵像绞刑架的柱子，因为它们伸出一条条大黑胳膊，横在路当中。这位陌生的绅士吓坏了，他的马发起抖来，浑身直颤，末了站住，再也不肯往前走；绅士下了马想牵着它走，它也不动，浑身出透了汗，像死了一样。
-
-===Original===
-
-So the gentleman went on all alone, going farther and farther into the wild country, till at last he came to a dark place, where he heard shouting and singing and crying, like nothing he had ever heard before. It all sounded quite close to him, but he couldn’t get in, and so he began to call, and while he was calling, something came behind him, and in a minute his mouth and arms and legs were all bound up, and he fell into a swoon. And when he came to himself, he was lying by the roadside, just where he had first lost his way, under a blasted oak with a black trunk, and his horse was tied beside him. So he rode on to the town and told the people there what had happened, and some of them were amazed; but others knew. So when once everybody had come, there was no door at all for anybody else to pass in by. And when they were all inside, round in a ring, touching each other, someone began to sing in the darkness, and someone else would make a noise like thunder with a thing they had on purpose, and on still nights people would hear the thundering noise far, far away beyond the wild land, and some of them, who thought they knew what it was, used to make a sign on their breasts when they woke up in their beds at dead of night and heard that terrible deep noise, like thunder on the mountains. And the noise and the singing would go on and on for a long time, and the people who were in a ring swayed a little to and fro; and the song was in an old, old language that nobody knows now, and the tune was queer. Nurse said her great-grandmother had known someone who remembered a little of it, when she was quite a little girl, and nurse tried to sing some of it to me, and it was so strange a tune that I turned all cold and my flesh crept as if I had put my hand on something dead. Sometimes it was a man that sang and sometimes it was a woman, and sometimes the one who sang it did it so well that two or three of the people who were there fell to the ground shrieking and tearing with their hands. The singing went on, and the people in the ring kept swaying to and fro for a long time, and at last the moon would rise over a place they called the Tole Deol, and came up and showed them swinging and swaying from side to side, with the sweet thick smoke curling up from the burning coals, and floating in circles all around them. Then they had their supper.
-
-===Chinese===
-
-于是绅士独自往前走，越走越深，走进荒野，末了到了一个黑地方，听见里头有喊、有唱、有哭，同他这辈子听过的什么都不像。声音听着就在跟前，可他进不去，就喊起来；正喊着，有什么东西到了他背后，一转眼，他的嘴、胳膊、腿全被捆住了，他晕了过去。等他醒过来，自己躺在路边，正在他起初迷路的地方，在一棵焦黑的枯橡树底下，他的马拴在旁边。他骑马进了城，把遇到的事告诉城里人；有的惊呆了；有的心里明白。所以说，等人都到齐了，就再没有门给任何人进来了。等他们全进了里头，围成一圈，彼此挨着，黑暗里有人开始唱歌，另一个人用一件特备的家什弄出打雷似的响声；无风的夜里，荒野那头很远很远的地方都听得见那雷声；有些人自以为知道那是什么，夜半在床上惊醒、听见那可怕的低沉响声——像山上的雷——就在自己胸口画一个记号。响声和歌声要持续很久很久，围成圈的人轻轻前后摇晃；歌是一种极老极老的语言唱的，如今谁也不懂了，调子怪得很。保姆说，她曾祖母认得一个人，那人小时候还记得一点；保姆试着给我唱过几句，那调子怪得我浑身发冷，肉皮直往上爬，像把手放到了什么死东西上。有时是男人唱，有时是女人唱；有时唱的人唱得太好，在场的人有两三个会栽倒在地，尖叫着用手乱抓。唱着唱着，圈里的人一直摇啊晃啊，摇了很久；末了，月亮升上他们叫作托勒迪奥尔（Tole Deol）的地方，升上来，照见他们左摇右摆，甜浓的烟从烧红的炭上打着旋儿升起来，一圈一圈绕着他们飘。随后他们就吃晚饭。
-
-===Original===
-
-A boy and a girl brought it to them; the boy carried a great cup of wine, and the girl carried a cake of bread, and they passed the bread and the wine round and round, but they tasted quite different from common bread and common wine, and changed everybody that tasted them. Then they all rose up and danced, and secret things were brought out of some hiding place, and they played extraordinary games, and danced round and round and round in the moonlight, and sometimes people would suddenly disappear and never be heard of afterwards, and nobody knew what had happened to them. And they drank more of that curious wine, and they made images and worshipped them, and nurse showed me how the images were made one day when we were out for a walk, and we passed by a place where there was a lot of wet clay. So nurse asked me if I would like to know what those things were like that they made on the hill, and I said yes. Then she asked me if I would promise never to tell a living soul a word about it, and if I did I was to be thrown into the black pit with the dead people, and I said I wouldn’t tell anybody, and she said the same thing again and again, and I promised. So she took my wooden spade and dug a big lump of clay and put it in my tin bucket, and told me to say if anyone met us that I was going to make pies when I went home. Then we went on a little way till we came to a little brake growing right down into the road, and nurse stopped, and looked up the road and down it, and then peeped through the hedge into the field on the other side, and then she said, “Quick!” and we ran into the brake, and crept in and out among the bushes till we had gone a good way from the road. Then we sat down under a bush, and I wanted so much to know what nurse was going to make with the clay, but before she would begin she made me promise again not to say a word about it, and she went again and peeped through the bushes on every side, though the lane was so small and deep that hardly anybody ever went there. So we sat down, and nurse took the clay out of the bucket, and began to knead it with her hands, and do queer things with it, and turn it about.
-
-===Chinese===
-
-一个男孩和一个女孩给他们送饭来；男孩捧一大杯酒，女孩捧一大块饼；他们把饼和酒一圈圈传下去，可那味道同寻常的饼、寻常的酒全然不同，尝过的人个个都变了。随后大家起身跳舞，秘密的东西从什么藏处搬了出来，他们玩起种种怪游戏，在月光里一圈一圈转着跳；有时会有人忽然不见了，从此再没有音讯，谁也不知道出了什么事。他们又喝那种怪酒，又捏神像来拜。有一天我们出去散步，路过一块有好些湿泥的地方，保姆就把神像的捏法指给我看。她问我，想不想知道他们在山上做的那些东西是什么样子，我说想。她就问我肯不肯起誓，永远不向一个活人透露半个字；要是说了，就要同死人一起被扔进黑坑。我说我谁也不告诉；她把这话又说了一遍又一遍，我起了誓。她就拿起我的小木铲，挖了一大块泥，放进我的小铁桶，教我路上遇着人，就说我回家要捏泥饼。随后我们走了一小段，来到一处灌木丛一直长到路边的地方；保姆停下，朝路两头望了望，又隔着树篱朝那边的田里瞄了瞄，说了声“快！”我们就跑进灌木丛，在树丛里钻进钻出，直到离路很远了才坐下，坐在一丛灌木底下。我特别特别想知道保姆要用泥捏什么，可她动手之前又叫我起了一回誓，又到四面八方的灌木缝里张望了一遍——虽然那条小路又窄又深，几乎从没有人走。于是我们坐下来，保姆把泥从桶里拿出来，用双手揉它，对它做种种怪事，把它翻过来掉过去。
-
-===Original===
-
-And she hid it under a big dock-leaf for a minute or two and then she brought it out again, and then she stood up and sat down, and walked round the clay in a peculiar manner, and all the time she was softly singing a sort of rhyme, and her face got very red. Then she sat down again, and took the clay in her hands and began to shape it into a doll, but not like the dolls I have at home, and she made the queerest doll I had ever seen, all out of the wet clay, and hid it under a bush to get dry and hard, and all the time she was making it she was singing these rhymes to herself, and her face got redder and redder. So we left the doll there, hidden away in the bushes where nobody would ever find it. And a few days later we went the same walk, and when we came to that narrow, dark part of the lane where the brake runs down to the bank, nurse made me promise all over again, and she looked about, just as she had done before, and we crept into the bushes till we got to the green place where the little clay man was hidden. I remember it all so well, though I was only eight, and it is eight years ago now as I am writing it down, but the sky was a deep violet blue, and in the middle of the brake where we were sitting there was a great elder tree covered with blossoms, and on the other side there was a clump of meadowsweet, and when I think of that day the smell of the meadowsweet and elder blossom seems to fill the room, and if I shut my eyes I can see the glaring blue sky, with little clouds very white floating across it, and nurse who went away long ago sitting opposite me and looking like the beautiful white lady in the wood. So we sat down and nurse took out the clay doll from the secret place where she had hidden it, and she said we must “pay our respects,” and she would show me what to do, and I must watch her all the time. So she did all sorts of queer things with the little clay man, and I noticed she was all streaming with perspiration, though we had walked so slowly, and then she told me to “pay my respects,” and I did everything she did because I liked her, and it was such an odd game. And she said that if one loved very much, the clay man was very good, if one did certain things with it, and if one hated very much, it was just as good, only one had to do different things, and we played with it a long time, and pretended all sorts of things.
-
-===Chinese===
-
-她把泥在一片大酸模叶子底下藏了一两分钟，又拿出来；随后她站起来又坐下，用一种特别的步子绕着那块泥走；一路上她低低唱着一种歌谣，脸涨得通红。随后她又坐下，把泥拿在手里，开始捏成一个娃娃，可同我家里的那些娃娃都不像；她捏出了我见过的最古怪的娃娃，全用湿泥捏的，然后把它藏到一丛灌木底下晾干晾硬。捏的时候她一直给自己哼着那些歌谣，脸越涨越红。我们就把那娃娃留在那里了，藏在灌木丛里谁也找不到的地方。几天之后我们又走了那条路，走到小路又窄又黑、灌木丛一直长到沟沿的那一段，保姆又叫我从头起了一回誓，又同上回一样四下张望，我们钻进灌木丛，一直爬到藏小泥人的那块绿地方。这一切我记得清清楚楚，虽然那时我只有八岁，如今写下这些，已经是八年前的事了；那天的天是深深的紫蓝色，我们坐的那片灌木丛正中有一大棵接骨木，开满了花；另一边是一丛旋果蚊子草。一想起那天，旋果蚊子草和接骨木花的香气仿佛就灌满屋子；一闭上眼，我就看得见那亮得扎眼的蓝天，一小朵一小朵雪白的云飘过去；还看得见早就走了的保姆，坐在我对面，像林子里那位美丽的白太太。于是我们坐下，保姆从藏的地方取出那个泥娃娃，说我们必须“行礼”，她做给我看怎么做，我得时刻盯着她。于是她对那小泥人做了种种怪事；我注意到她浑身淌汗，虽然我们走得那么慢。随后她叫我“行礼”；她做什么我就做什么，因为我喜欢她，再说那游戏实在好玩。她说，人要是爱得非常深，只要对泥人做某些事，泥人就非常灵；要是恨得非常深，它也一样灵，只是要做的事不同。我们玩了它很久很久，假装了种种事情。
-
-===Original===
-
-Nurse said her great-grandmother had told her all about these images, but what we did was no harm at all, only a game. But she told me a story about these images that frightened me very much, and that was what I remembered that night when I was lying awake in my room in the pale, empty darkness, thinking of what I had seen and the secret wood. Nurse said there was once a young lady of the high gentry, who lived in a great castle. And she was so beautiful that all the gentlemen wanted to marry her, because she was the loveliest lady that anybody had ever seen, and she was kind to everybody, and everybody thought she was very good. But though she was polite to all the gentlemen who wished to marry her, she put them off, and said she couldn’t make up her mind, and she wasn’t sure she wanted to marry anybody at all. And her father, who was a very great lord, was angry, though he was so fond of her, and he asked her why she wouldn’t choose a bachelor out of all the handsome young men who came to the castle. But she only said she didn’t love any of them very much, and she must wait, and if they pestered her, she said she would go and be a nun in a nunnery. So all the gentlemen said they would go away and wait for a year and a day, and when a year and a day were gone, they would come back again and ask her to say which one she would marry. So the day was appointed and they all went away; and the lady had promised that in a year and a day it would be her wedding day with one of them. But the truth was, that she was the queen of the people who danced on the hill on summer nights, and on the proper nights she would lock the door of her room, and she and her maid would steal out of the castle by a secret passage that only they knew of, and go away up to the hill in the wild land. And she knew more of the secret things than anyone else, and more than anyone knew before or after, because she would not tell anybody the most secret secrets. She knew how to do all the awful things, how to destroy young men, and how to put a curse on people, and other things that I could not understand. And her real name was the Lady Avelin, but the dancing people called her Cassap, which meant somebody very wise, in the old language.
-
-===Chinese===
-
-保姆说，这些神像的事，她曾祖母全告诉过她；不过我们做的一点害处也没有，只是个游戏。可她给我讲了一个关于神像的故事，把我吓坏了；那天夜里我醒着躺在自己房里、躺在惨白空洞的黑暗里想着我看见的东西和那秘密林子时，想起的就是它。保姆说，从前有一位高贵门第的年轻小姐，住在一座大城堡里。她美极了，绅士们个个都想娶她，因为她是人人见过的最可爱的小姐；她对谁都和气，人人也都当她是个顶好的人。可对那些想娶她的绅士们，她虽然客客气气，却总把他们往后拖，说拿不定主意，说不见得想嫁人。她父亲是个很大的爵爷，虽然疼她，也生了气，问她为什么不来堡里来的那些漂亮年轻人里挑一个。她只说她不大爱他们当中的任何一个，她得等等；他们要是逼她，她就进修道院做修女去。于是绅士们都说，他们走开，等一年零一天；一年零一天过去，他们再回来，请她说出嫁哪一个。日子就这样约定了，他们都走了；小姐也应承了：一年零一天之后，就是她同他们中一个的婚期。可实情是：她就是夏夜里在山上跳舞的那些人的王后。到了该去的夜里，她就锁上自己房门，同她的贴身丫头一起，从一条只有她们知道的秘道溜出城堡，往荒野的山上去。秘密的事，她比谁都懂得多，比她前后任何人懂得的都多，因为顶秘密的秘密她谁也不告诉。那些可怕的事她全会：怎样毁掉年轻人，怎样下诅咒，还有别的我听不懂的事。她真名叫阿弗琳小姐（Lady Avelin），可跳舞的人们叫她卡萨普（Cassap），在老语言里，那意思是顶有智慧的人。
-
-===Original===
-
-And she was whiter than any of them and taller, and her eyes shone in the dark like burning rubies; and she could sing songs that none of the others could sing, and when she sang they all fell down on their faces and worshipped her. And she could do what they called shib-show, which was a very wonderful enchantment. She would tell the great lord, her father, that she wanted to go into the woods to gather flowers, so he let her go, and she and her maid went into the woods where nobody came, and the maid would keep watch. Then the lady would lie down under the trees and begin to sing a particular song, and she stretched out her arms, and from every part of the wood great serpents would come, hissing and gliding in and out among the trees, and shooting out their forked tongues as they crawled up to the lady. And they all came to her, and twisted round her, round her body, and her arms, and her neck, till she was covered with writhing serpents, and there was only her head to be seen. And she whispered to them, and she sang to them, and they writhed round and round, faster and faster, till she told them to go. And they all went away directly, back to their holes, and on the lady’s breast there would be a most curious, beautiful stone, shaped something like an egg, and coloured dark blue and yellow, and red, and green, marked like a serpent’s scales. It was called a glame stone, and with it one could do all sorts of wonderful things, and nurse said her great-grandmother had seen a glame stone with her own eyes, and it was for all the world shiny and scaly like a snake. And the lady could do a lot of other things as well, but she was quite fixed that she would not be married. And there were a great many gentlemen who wanted to marry her, but there were five of them who were chief, and their names were Sir Simon, Sir John, Sir Oliver, Sir Richard, and Sir Rowland. All the others believed she spoke the truth, and that she would choose one of them to be her man when a year and a day was done; it was only Sir Simon, who was very crafty, who thought she was deceiving them all, and he vowed he would watch and try if he could find out anything.
-
-===Chinese===
-
-她比他们全都白、比他们全都高，眼睛在黑暗里像烧着的红宝石一样发亮；她会唱别人谁也不会唱的歌，她一唱，众人就都伏下脸去拜她。她还会做他们叫作希布肖（shib-show）的东西，那是一种非常奇妙的法术。她会禀告父亲大人说想进林子采花，他就放她去；她同丫头进了没人来的林子，丫头望风。小姐就在树下躺下来，开始唱一支特别的歌，张开两条胳膊；林子的每个角落就会游出一条条大蛇，嘶嘶叫着在树间穿进穿出，吐着叉子舌，朝小姐爬过去。它们全都来到她跟前，缠上她，缠她的身子、她的胳膊、她的脖子，直到她浑身缠满了扭动的大蛇，只露出一颗头。她对它们低语，对它们唱歌，它们一圈一圈越缠越快、越缠越快，直到她叫它们走。它们立刻全散了，各回各的洞；小姐的胸口就多了一块顶古怪、顶美的石头，形状有点像蛋，颜色是深蓝、黄、红、绿，花纹像蛇鳞。那叫格拉姆石（glame stone），有了它，什么奇妙的事都能做。保姆说，她曾祖母亲眼见过一块格拉姆石，说它活脱脱就是蛇那样，又亮又鳞。小姐还会做许多别的事，可她打定了主意不嫁人。想娶她的绅士很多，为首的有五位：西蒙爵士、约翰爵士、奥利弗爵士、理查爵士和罗兰爵士。别人全都信她的话，信一年零一天到期时她会从他们中间挑一个做丈夫；只有西蒙爵士，他顶顶精明，疑心她把大家全骗了，起誓要暗中察看，看能不能查出点什么。
-
-===Original===
-
-And though he was very wise he was very young, and he had a smooth, soft face like a girl’s, and he pretended, as the rest did, that he would not come to the castle for a year and a day, and he said he was going away beyond the sea to foreign parts. But he really only went a very little way, and came back dressed like a servant girl, and so he got a place in the castle to wash the dishes. And he waited and watched, and he listened and said nothing, and he hid in dark places, and woke up at night and looked out, and he heard things and he saw things that he thought were very strange. And he was so sly that he told the girl that waited on the lady that he was really a young man, and that he had dressed up as a girl because he loved her so very much and wanted to be in the same house with her, and the girl was so pleased that she told him many things, and he was more than ever certain that the Lady Avelin was deceiving him and the others. And he was so clever, and told the servant so many lies, that one night he managed to hide in the Lady Avelin’s room behind the curtains. And he stayed quite still and never moved, and at last the lady came. And she bent down under the bed, and raised up a stone, and there was a hollow place underneath, and out of it she took a waxen image, just like the clay one that I and nurse had made in the brake. And all the time her eyes were burning like rubies. And she took the little wax doll up in her arms and held it to her breast, and she whispered and she murmured, and she took it up and she laid it down again, and she held it high, and she held it low, and she laid it down again. And she said, “Happy is he that begat the bishop, that ordered the clerk, that married the man, that had the wife, that fashioned the hive, that harboured the bee, that gathered the wax that my own true love was made of.” And she brought out of an aumbry a great golden bowl, and she brought out of a closet a great jar of wine, and she poured some of the wine into the bowl, and she laid her mannikin very gently in the wine, and washed it in the wine all over. Then she went to a cupboard and took a small round cake and laid it on the image’s mouth, and then she bore it softly and covered it up.
-
-===Chinese===
-
-他虽然极聪明，人却很年轻，一张脸又光又软，像女孩儿。他也照旁人的样子，假意说一年零一天之内不进城堡，还说他要漂洋过海去外国。其实他只走了不多远就回来了，装扮成一个使女，进城堡找了个洗碟子的差事。他等着，看着，听着，什么也不说；他藏在暗处，半夜醒来张望；他听见了些事，也看见了些事，觉得都非常古怪。他花招极多，竟对伺候小姐的那个丫头说，自己其实是个年轻男人，扮成姑娘是因为太爱她，想同她住在一座房子里；丫头欢喜得不得了，告诉了他许多事；他于是比先前更拿得准：阿弗琳小姐骗了他和众人。他机灵得很，又对那丫头撒了许多谎，一天夜里，居然藏进了阿弗琳小姐的房间里，躲在帐幔后面。他一动也不动；末了小姐回来了。她朝床底下弯下腰，掀起一块石头，底下是一个洞，从里面取出一个蜡像，同我和保姆在灌木丛里捏的那个泥人一模一样。她那双眼睛一直像红宝石一样烧着。她把小蜡人抱在怀里，贴在胸口，低语着，呢喃着；她把它举起来，又放下；举得高高的，又低低的，又放下。她念道：“生主教的有福了——主教吩咐下教士，教士成全了婚事，婚事成全了妻子，妻子筑了蜂巢，蜂巢收留了蜜蜂，蜜蜂采回了蜡——我那心上人，就是这蜡做成的。”随后她从圣柜里捧出一只大金碗，从橱里抱出一大罐酒，往碗里倒了些酒，把她的蜡人儿轻轻放进酒里，用酒把它周身洗了一遍。随后她走到碗柜前，取出一块小圆饼，放在蜡像嘴上，然后把它轻轻捧起，盖上收好。
-
-===Original===
-
-And Sir Simon, who was watching all the time, though he was terribly frightened, saw the lady bend down and stretch out her arms and whisper and sing, and then Sir Simon saw beside her a handsome young man, who kissed her on the lips. And they drank wine out of the golden bowl together, and they ate the cake together. But when the sun rose there was only the little wax doll, and the lady hid it again under the bed in the hollow place. So Sir Simon knew quite well what the lady was, and he waited and he watched, till the time she had said was nearly over, and in a week the year and a day would be done. And one night, when he was watching behind the curtains in her room, he saw her making more wax dolls. And she made five, and hid them away. And the next night she took one out, and held it up, and filled the golden bowl with water, and took the doll by the neck and held it under the water. Then she said﻿—
-
-Sir Dickon, Sir Dickon, your day is done,
-
-You shall be drowned in the water wan.
-
-And the next day news came to the castle that Sir Richard had been drowned at the ford. And at night she took another doll and tied a violet cord round its neck and hung it up on a nail. Then she said﻿—
-
-Sir Rowland, your life has ended its span,
-
-High on a tree I see you hang.
-
-And the next day news came to the castle that Sir Rowland had been hanged by robbers in the wood. And at night she took another doll, and drove her bodkin right into its heart. Then she said﻿—
-
-Sir Noll, Sir Noll, so cease your life,
-
-Your heart piercèd with the knife.
-
-And the next day news came to the castle that Sir Oliver had fought in a tavern, and a stranger had stabbed him to the heart. And at night she took another doll, and held it to a fire of charcoal till it was melted. Then she said﻿—
-
-Sir John, return, and turn to clay,
-
-In fire of fever you waste away.
-
-===Chinese===
-
-西蒙爵士一直在偷看，吓得魂都没有了；他看见小姐俯下身，张开双臂，低语，歌唱；随后西蒙爵士看见她身边站着一个英俊的年轻人，吻她的嘴唇。他们同用金碗喝了酒，同分吃了那块饼。可太阳升起来时，那里只剩那个小蜡人，小姐又把它藏回床下的洞里。西蒙爵士这下全明白了小姐是什么；他等着，看着，直到她约定的日子快完，再过一星期，一年零一天就到期了。一天夜里，他在她房里帐幔后看着，见她在捏更多蜡人。她捏了五个，藏了起来。第二天夜里，她取出一个，举起来，往金碗里倒满了水，捏住蜡人的脖子，把它按进水里。随后念道——
-
-狄肯爵士，狄肯爵士，你的日子完了，
-你将淹死在惨白的水里。
-
-第二天，消息传到城堡：理查爵士在渡口淹死了。夜里她又取出一个蜡人，用一根紫罗兰色的绳拴住脖子，挂在钉子上。随后念道——
-
-罗兰爵士，你的命数已尽，
-高高的树上，我见你悬身。
-
-第二天，消息传到城堡：罗兰爵士在林中被强盗吊死了。夜里她又取出一个，把长针直直扎进它的心口。随后念道——
-
-诺尔爵士，诺尔爵士，你的命到此为止，
-你的心口被刀刺穿。
-
-第二天，消息传到城堡：奥利弗爵士在酒馆里同人斗殴，被一个生人一刀刺穿了心口。夜里她又取出一个蜡人，举在炭火上烤，直到烤化了。随后念道——
-
-约翰爵士，归来吧，归于泥土，
-热病之火把你烧枯。
-
-===Original===
-
-And the next day news came to the castle that Sir John had died in a burning fever. So then Sir Simon went out of the castle and mounted his horse and rode away to the bishop and told him everything. And the bishop sent his men, and they took the Lady Avelin, and everything she had done was found out. So on the day after the year and a day, when she was to have been married, they carried her through the town in her smock, and they tied her to a great stake in the marketplace, and burned her alive before the bishop with her wax image hung round her neck. And people said the wax man screamed in the burning of the flames. And I thought of this story again and again as I was lying awake in my bed, and I seemed to see the Lady Avelin in the marketplace, with the yellow flames eating up her beautiful white body. And I thought of it so much that I seemed to get into the story myself, and I fancied I was the lady, and that they were coming to take me to be burnt with fire, with all the people in the town looking at me. And I wondered whether she cared, after all the strange things she had done, and whether it hurt very much to be burned at the stake. I tried again and again to forget nurse’s stories, and to remember the secret I had seen that afternoon, and what was in the secret wood, but I could only see the dark and a glimmering in the dark, and then it went away, and I only saw myself running, and then a great moon came up white over a dark round hill. Then all the old stories came back again, and the queer rhymes that nurse used to sing to me; and there was one beginning “Halsy cumsy Helen musty,” that she used to sing very softly when she wanted me to go to sleep. And I began to sing it to myself inside of my head, and I went to sleep.
-
-===Chinese===
-
-第二天，消息传到城堡：约翰爵士发着高烧死了。于是西蒙爵士出了城堡，上了马，跑去见主教，把一切都告诉了他。主教派了人，把阿弗琳小姐捉了来，她做过的事全查了出来。于是一年零一天的第二天——本该是她成婚的日子——他们让她只穿一身衬衣，押着游过全城，把她绑在集市广场的大桩子上，当着主教的面活活烧死，脖子上还挂着她的蜡像。人们说，烈火里那个蜡人发出了尖叫。我醒着躺在床上，把这个故事想了一遍又一遍；我仿佛看见阿弗琳小姐站在集市上，黄色的火苗正吞吃她美丽的白身体。我想得那样多，仿佛自己也走进了故事里；我把自己当成了那位小姐，他们正来捉我去受火刑，全城的人都看着我。我纳闷，做了那么多怪事之后，她到底在乎不在乎；绑在桩子上烧，到底疼不疼，疼得厉害不厉害。我一遍又一遍想忘掉保姆的故事，去想那天下午看见的秘密、秘密林子里的东西；可我只看得见黑暗，和黑暗里一点微光；随后它也去了，只剩我自己在奔跑，随后一轮又大又白的月亮从黑黑的圆山后头升起来。随后，那些老故事又全回来了，还有保姆唱给我听的那些怪歌谣；有一支开头是“哈尔西·卡姆西·海伦·马斯蒂”的，她哄我睡觉时总是轻轻唱。我便在心里给自己唱起来，唱着唱着就睡着了。
-
-===Original===
-
-The next morning I was very tired and sleepy, and could hardly do my lessons, and I was very glad when they were over and I had had my dinner, as I wanted to go out and be alone. It was a warm day, and I went to a nice turfy hill by the river, and sat down on my mother’s old shawl that I had brought with me on purpose. The sky was grey, like the day before, but there was a kind of white gleam behind it, and from where I was sitting I could look down on the town, and it was all still and quiet and white, like a picture. I remembered that it was on that hill that nurse taught me to play an old game called “Troy Town,” in which one had to dance, and wind in and out on a pattern in the grass, and then when one had danced and turned long enough the other person asks you questions, and you can’t help answering whether you want to or not, and whatever you are told to do you feel you have to do it. Nurse said there used to be a lot of games like that that some people knew of, and there was one by which people could be turned into anything you liked, and an old man her great-grandmother had seen had known a girl who had been turned into a large snake. And there was another very ancient game of dancing and winding and turning, by which you could take a person out of himself and hide him away as long as you liked, and his body went walking about quite empty, without any sense in it. But I came to that hill because I wanted to think of what had happened the day before, and of the secret of the wood. From the place where I was sitting I could see beyond the town, into the opening I had found, where a little brook had led me into an unknown country. And I pretended I was following the brook over again, and I went all the way in my mind, and at last I found the wood, and crept into it under the bushes, and then in the dusk I saw something that made me feel as if I were filled with fire, as if I wanted to dance and sing and fly up into the air, because I was changed and wonderful. But what I saw was not changed at all, and had not grown old, and I wondered again and again how such things could happen, and whether nurse’s stories were really true, because in the daytime in the open air everything seemed quite different from what it was at night, when I was frightened, and thought I was to be burned alive.
-
-===Chinese===
-
-第二天早晨我又累又困，功课几乎做不动；好容易功课完了、饭也吃了，我欢喜得很，因为我要出去独自待着。那天很暖和，我走到河边一座长满草皮的可爱小山上，坐在特意带来的妈妈那条旧披巾上。天是灰的，同前一天一样，可灰后头有一种白光；从我坐的地方可以俯望那座城，它安安静静、白白净净，像一幅画。我记得，保姆就是在那座山上教我玩一种叫“特洛伊城”的老游戏的：人要跳着舞，沿着草地上的花纹穿进穿出；跳得转得够久了，另一个人就问你话，你不管愿不愿意，都忍不住要答，叫你做什么，你就觉得非做不可。保姆说，从前有许多这样的游戏，有些人懂；有一种能把人变成随你喜欢的任何东西，她曾祖母见过的一个老头儿，认得一个变成过大蛇的姑娘。还有一种顶老顶老的跳舞转圈的游戏，能把一个人从他身体里引出来，随你藏多久，他的身子就空空地走来走去，里面一点知觉也没有。可我到那山上去，是因为要想想前一天发生的事，想想林子的秘密。从我坐的地方望过去，越过城，能望见我发现的那个入口，那条小溪就是从那里把我引进未知乡野的。我假装又在顺着小溪走，在心里把全程走了一遍；末了找到了那片林子，从灌木底下爬进去；随后在暮色里看见了那个东西，它叫我浑身像灌满了火，想跳舞，想唱歌，想飞上天去，因为我变了，变得奇妙了。可我看见的那样东西一点也没变，也没有变老；我一遍又一遍地纳闷，这样的事怎么可能发生，保姆的故事到底是不是真的——因为白天、在露天底下，样样东西都同夜里大不一样；夜里我害怕，想着自己要被活活烧死了。
-
-===Original===
-
-I once told my father one of her little tales, which was about a ghost, and asked him if it was true, and he told me it was not true at all, and that only common, ignorant people believed in such rubbish. He was very angry with nurse for telling me the story, and scolded her, and after that I promised her I would never whisper a word of what she told me, and if I did I should be bitten by the great black snake that lived in the pool in the wood. And all alone on the hill I wondered what was true. I had seen something very amazing and very lovely, and I knew a story, and if I had really seen it, and not made it up out of the dark, and the black bough, and the bright shining that was mounting up to the sky from over the great round hill, but had really seen it in truth, then there were all kinds of wonderful and lovely and terrible things to think of, so I longed and trembled, and I burned and got cold. And I looked down on the town, so quiet and still, like a little white picture, and I thought over and over if it could be true. I was a long time before I could make up my mind to anything; there was such a strange fluttering at my heart that seemed to whisper to me all the time that I had not made it up out of my head, and yet it seemed quite impossible, and I knew my father and everybody would say it was dreadful rubbish. I never dreamed of telling him or anybody else a word about it, because I knew it would be of no use, and I should only get laughed at or scolded, so for a long time I was very quiet, and went about thinking and wondering; and at night I used to dream of amazing things, and sometimes I woke up in the early morning and held out my arms with a cry. And I was frightened, too, because there were dangers, and some awful thing would happen to me, unless I took great care, if the story were true. These old tales were always in my head, night and morning, and I went over them and told them to myself over and over again, and went for walks in the places where nurse had told them to me; and when I sat in the nursery by the fire in the evenings I used to fancy nurse was sitting in the other chair, and telling me some wonderful story in a low voice, for fear anybody should be listening.
-
-===Chinese===
-
-有一回我把她的一个小故事——讲鬼的——讲给父亲听，问他是不是真的；他说根本不是真的，只有下等的、无知的人才会信这种垃圾。他为保姆讲这故事大大生了一场气，骂了她。打那以后，我向她起誓，她告诉我的事，我一个字也绝不漏出去；要是漏了，就叫林子水潭里住着的那条大黑蛇咬我。我独自坐在山上，纳闷到底什么是真的。我看见过一样顶惊人、顶可爱的东西，我还知道一个故事；倘若我不是从黑暗里、从黑树枝里、从大圆山后头升上天的亮光里把它编出来的，而是真真切切看见了它，那就有一切奇妙、可爱又可怕的事情好想了；于是我又是渴望，又是发抖，一阵阵发热，一阵阵发冷。我俯望那座城，那么安静，那么纹丝不动，像一幅小小的白画；我翻来覆去地想：这会不会是真的。我好久好久拿不定主意；我心里有一种奇怪的扑腾，一直低声对我说，这不是我从脑袋里编出来的；可这事看着又全然不可能，我知道父亲和所有人都会说这是可怕的垃圾。我做梦也没想过告诉他或任何人一个字，因为我知道没有用，只会招来嘲笑或训斥；于是好长时间我都很安静，走来走去地想、纳闷；夜里我净做些惊人的梦，有时清早醒来，喊一声，张开两条胳膊。我也害怕，因为有危险；倘若那故事是真的，我一不小心，就会有可怕的事落到我头上。这些老故事早晚都在我脑子里，我一遍遍温习，一遍遍讲给自己听，还到保姆当年讲它们的地方去散步；傍晚我坐在育婴室炉火边，常常恍惚觉得保姆就坐在对面那把椅子里，正压低了嗓子给我讲什么好听的故事，生怕有人偷听。
-
-===Original===
-
-But she used to like best to tell me about things when we were right out in the country, far from the house, because she said she was telling me such secrets, and walls have ears. And if it was something more than ever secret, we had to hide in brakes or woods; and I used to think it was such fun creeping along a hedge, and going very softly, and then we would get behind the bushes or run into the wood all of a sudden, when we were sure that none was watching us; so we knew that we had our secrets quite all to ourselves, and nobody else at all knew anything about them. Now and then, when we had hidden ourselves as I have described, she used to show me all sorts of odd things. One day, I remember, we were in a hazel brake, overlooking the brook, and we were so snug and warm, as though it was April; the sun was quite hot, and the leaves were just coming out. Nurse said she would show me something funny that would make me laugh, and then she showed me, as she said, how one could turn a whole house upside down, without anybody being able to find out, and the pots and pans would jump about, and the china would be broken, and the chairs would tumble over of themselves. I tried it one day in the kitchen, and I found I could do it quite well, and a whole row of plates on the dresser fell off it, and cook’s little worktable tilted up and turned right over “before her eyes,” as she said, but she was so frightened and turned so white that I didn’t do it again, as I liked her. And afterwards, in the hazel copse, when she had shown me how to make things tumble about, she showed me how to make rapping noises, and I learnt how to do that, too. Then she taught me rhymes to say on certain occasions, and peculiar marks to make on other occasions, and other things that her great-grandmother had taught her when she was a little girl herself. And these were all the things I was thinking about in those days after the strange walk when I thought I had seen a great secret, and I wished nurse were there for me to ask her about it, but she had gone away more than two years before, and nobody seemed to know what had become of her, or where she had gone.
-
-===Chinese===
-
-可她最喜欢在乡下、离屋子远远的地方给我讲这些，因为她说，她讲的是这样的秘密，而墙有耳朵。若是顶顶秘密的事，我们就得躲进灌木丛或林子里；我总觉得，贴着树篱蹑手蹑脚地走可太好玩了；等确信没有人看我们，就一下子钻到灌木后头，或跑进林子里去。于是我们知道，这些秘密全归我们自己，别的人一丝一毫也不知道。偶尔，等我们照我说的那样藏好了，她就给我看种种怪东西。记得有一天，我们在一处榛子丛里，俯瞰着小溪，又暖和又惬意，像四月里的天气；太阳挺晒，叶子刚冒出来。保姆说要给我看个逗笑的东西，随后她教我——按她的说法——怎样把一座整屋子闹个底朝天，还叫谁也查不出来：锅碗瓢盆乱蹦，瓷器摔碎，椅子自己翻倒。有一天我在厨房里试了试，发现我干得挺不错：碗柜上整整一排盘子掉了下去，厨娘那张小工作台翘起来，当着“她自己的眼睛”整个翻了过去——她自己是这样说的；可她吓得脸都白了，我后来没有再做，因为我喜欢她。后来在榛子丛里，她教完我怎样让东西乱蹦乱跳，又教我怎样弄出敲击声，这个我也学会了。随后她教我在某些场合念的歌谣、在另一些场合画的特别记号，还有别的许多东西，都是她小时候她曾祖母教她的。这些就是那些天我心里想着的一切——自从那场怪异的散步、自从我想我看见了一个大秘密之后；我真希望保姆还在，好去问她；可她两年多前就走了，好像谁也不知道她后来怎样了，去了哪里。
-
-===Original===
-
-But I shall always remember those days if I live to be quite old, because all the time I felt so strange, wondering and doubting, and feeling quite sure at one time, and making up my mind, and then I would feel quite sure that such things couldn’t happen really, and it began all over again. But I took great care not to do certain things that might be very dangerous. So I waited and wondered for a long time, and though I was not sure at all, I never dared to try to find out. But one day I became sure that all that nurse said was quite true, and I was all alone when I found it out. I trembled all over with joy and terror, and as fast as I could I ran into one of the old brakes where we used to go﻿—it was the one by the lane, where nurse made the little clay man﻿—and I ran into it, and I crept into it; and when I came to the place where the elder was, I covered up my face with my hands and lay down flat on the grass, and I stayed there for two hours without moving, whispering to myself delicious, terrible things, and saying some words over and over again. It was all true and wonderful and splendid, and when I remembered the story I knew and thought of what I had really seen, I got hot and I got cold, and the air seemed full of scent, and flowers, and singing. And first I wanted to make a little clay man, like the one nurse had made so long ago, and I had to invent plans and stratagems, and to look about, and to think of things beforehand, because nobody must dream of anything that I was doing or going to do, and I was too old to carry clay about in a tin bucket. At last I thought of a plan, and I brought the wet clay to the brake, and did everything that nurse had done, only I made a much finer image than the one she had made; and when it was finished I did everything that I could imagine and much more than she did, because it was the likeness of something far better. And a few days later, when I had done my lessons early, I went for the second time by the way of the little brook that had led me into a strange country. And I followed the brook, and went through the bushes, and beneath the low branches of trees, and up thorny thickets on the hill, and by dark woods full of creeping thorns, a long, long way.
-
-===Chinese===
-
-可只要我活到很老，我会永远记得那些日子，因为那段时间我心里一直那么异样：又疑惑，又猜疑；一会儿觉得万分确凿，拿定了主意；一会儿又觉得这种事决计不可能真的发生，从头再来一遍。可我特别当心，有些事可能非常危险，我一概不做。我等着，纳闷着，过了很久；虽然心里一点也不稳，却始终不敢去设法弄个明白。可是有一天，我忽然确准了：保姆说的一切全是真的。我发现这一点时，正独自一人。我又喜又怕，浑身发抖，撒腿就跑，跑进我们从前常去的一片老灌木丛——就是小路旁边、保姆捏小泥人的那一处；我跑进去，爬进去；到了长接骨木的地方，我用手捂住脸，直挺挺趴在草地上，一趴两个钟头没有动，对自己低声说着种种又甜美又可怕的事，把一些字翻来覆去地念。全都是真的，又奇妙，又辉煌；一想起我知道的那个故事、想起我真正看见的东西，我就一阵发热、一阵发冷，空气里仿佛满是香气、花朵和歌唱。起先我想捏一个小泥人，同保姆很久以前捏的一样；我得编些计划、耍些花招，四下察看，预先把事情想周全，因为不管我在做什么、要做什么，谁也不许起半点疑心；再说我也大了，不好意思再用铁桶拎泥了。末了我想出一条计，把湿泥带进了灌木丛，保姆做过的一切我都做了，只是我捏的像比她那个精美得多；捏完之后，我能想象到的一切我都做了，还做了许多她没有做过的，因为它照的那一位，比什么都更美。几天之后，我早早做完了功课，第二次沿着那条把我引进奇异乡野的小溪去了。我顺着小溪，钻过树丛，从低垂的树枝底下过，爬上山上多刺的荆棘坡，沿着满是爬蔓荆棘的黑树林走，好长好长的路。
-
-===Original===
-
-Then I crept through the dark tunnel where the brook had been and the ground was stony, till at last I came to the thicket that climbed up the hill, and though the leaves were coming out upon the trees, everything looked almost as black as it was on the first day that I went there. And the thicket was just the same, and I went up slowly till I came out on the big bare hill, and began to walk among the wonderful rocks. I saw the terrible voor again on everything, for though the sky was brighter, the ring of wild hills all around was still dark, and the hanging woods looked dark and dreadful, and the strange rocks were as grey as ever; and when I looked down on them from the great mound, sitting on the stone, I saw all their amazing circles and rounds within rounds, and I had to sit quite still and watch them as they began to turn about me, and each stone danced in its place, and they seemed to go round and round in a great whirl, as if one were in the middle of all the stars and heard them rushing through the air. So I went down among the rocks to dance with them and to sing extraordinary songs; and I went down through the other thicket, and drank from the bright stream in the close and secret valley, putting my lips down to the bubbling water; and then I went on till I came to the deep, brimming well among the glittering moss, and I sat down. I looked before me into the secret darkness of the valley, and behind me was the great high wall of grass, and all around me there were the hanging woods that made the valley such a secret place. I knew there was nobody here at all besides myself, and that no one could see me. So I took off my boots and stockings, and let my feet down into the water, saying the words that I knew. And it was not cold at all, as I expected, but warm and very pleasant, and when my feet were in it I felt as if they were in silk, or as if the nymph were kissing them. So when I had done, I said the other words and made the signs, and then I dried my feet with a towel I had brought on purpose, and put on my stockings and boots. Then I climbed up the steep wall, and went into the place where there are the hollows, and the two beautiful mounds, and the round ridges of land, and all the strange shapes.
-
-===Chinese===
-
-随后我爬过那条黑隧道，溪从前就从那里流过，底下全是石头；末了到了往山上爬的那片灌木丛。虽然树上正冒叶子，一切看着几乎同我头一回去时一样黑。灌木丛还是老样子，我慢慢往上走，走到了那大片光秃秃的山上，开始走进那些奇妙的石头中间。我又看见了那可怕的沃尔罩在样样东西上：虽然天亮了些，四周那一圈荒山还是黑的，垂挂的林子又黑又怕人，怪石头还是那样灰；我坐在大圆丘顶的石头上朝下望，又看见了它们那些惊人的圆圈、圈套圈；我只好一动不动坐着，看它们开始围着我转，每块石头在原位上跳舞，仿佛在一个大旋涡里一圈圈转，像人站在满天星辰的正当中，听见它们从空气里呼啸而过。于是我走到石头中间，同它们一起跳，唱种种怪歌；随后我从另一面的灌木丛下来，在窄谷的秘密地方，把嘴唇凑到起泡的溪水上喝了水；再往前走，走到闪光苔藓当中那口满满的深井边，坐下来。我朝前面望，是山谷秘密的黑暗；身后是高高的草墙；四面是垂挂的林子，把这山谷造成这样一个秘密的地方。我知道这里除我之外没有一个人，谁也看不见我。于是我脱了鞋袜，把脚放进水里，念了我会的那些字。水一点也不凉，同我想的相反，是温的，非常舒服；脚泡进去，像浸在丝绸里，又像宁芙在吻它们。做完了，我念了另一些字，做了那些记号，用特意带来的毛巾擦干脚，穿上鞋袜。随后我爬上陡墙，进了那个有圆坑、有两座美丽土丘、有一道道圆圆的土脊、有种种怪形状的地方。
-
-===Original===
-
-I did not go down into the hollow this time, but I turned at the end, and made out the figures quite plainly, as it was lighter, and I had remembered the story I had quite forgotten before, and in the story the two figures are called Adam and Eve, and only those who know the story understand what they mean. So I went on and on till I came to the secret wood which must not be described, and I crept into it by the way I had found. And when I had gone about halfway I stopped, and turned round, and got ready, and I bound the handkerchief tightly round my eyes, and made quite sure that I could not see at all, not a twig, nor the end of a leaf, nor the light of the sky, as it was an old red silk handkerchief with large yellow spots, that went round twice and covered my eyes, so that I could see nothing. Then I began to go on, step by step, very slowly. My heart beat faster and faster, and something rose in my throat that choked me and made me want to cry out, but I shut my lips, and went on. Boughs caught in my hair as I went, and great thorns tore me; but I went on to the end of the path. Then I stopped, and held out my arms and bowed, and I went round the first time, feeling with my hands, and there was nothing. I went round the second time, feeling with my hands, and there was nothing. Then I went round the third time, feeling with my hands, and the story was all true, and I wished that the years were gone by, and that I had not so long a time to wait before I was happy for ever and ever.
-
-===Chinese===
-
-这一回我没有下到坑里去，只在尽头转了个弯。天亮些了，我把那两个人形看得清清楚楚；我又想起了先前忘掉的那个故事，故事里那两个人形叫亚当和夏娃，只有知道故事的人才懂他们的意思。于是我走啊走，走到那片不能描写的秘密林子，从我发现的路爬了进去。走到一半，我停下，转过身，做好准备，把那条手帕紧紧绑在眼睛上，仔仔细细确准了自己什么也看不见——看不见一根树枝，看不见一片叶尖，也看不见天光；那是一条带大黄点的旧红绸手帕，绕了两道，严严实实蒙住眼睛。随后我开始往前走，一步，一步，非常慢。我的心越跳越快，有什么东西涌上喉咙，噎着我，叫我直想喊出来；可我抿紧嘴唇，接着走。树枝一路钩我的头发，大刺一路撕扯我；我一直走到小路的尽头。随后我停下，张开双臂，躬身行礼；我伸手探着转了第一圈，什么也没有。伸手探着转了第二圈，什么也没有。随后我伸手探着转了第三圈——故事全都是真的；我巴望那些年月都快点过去，巴望不用等那么久，就能永远永远幸福。
-
-===Original===
-
-Nurse must have been a prophet like those we read of in the Bible. Everything that she said began to come true, and since then other things that she told me of have happened. That was how I came to know that her stories were true and that I had not made up the secret myself out of my own head. But there was another thing that happened that day. I went a second time to the secret place. It was at the deep brimming well, and when I was standing on the moss I bent over and looked in, and then I knew who the white lady was that I had seen come out of the water in the wood long ago when I was quite little. And I trembled all over, because that told me other things. Then I remembered how sometime after I had seen the white people in the wood, nurse asked me more about them, and I told her all over again, and she listened, and said nothing for a long, long time, and at last she said, “You will see her again.” So I understood what had happened and what was to happen. And I understood about the nymphs; how I might meet them in all kinds of places, and they would always help me, and I must always look for them, and find them in all sorts of strange shapes and appearances. And without the nymphs I could never have found the secret, and without them none of the other things could happen. Nurse had told me all about them long ago, but she called them by another name, and I did not know what she meant, or what her tales of them were about, only that they were very queer. And there were two kinds, the bright and the dark, and both were very lovely and very wonderful, and some people saw only one kind, and some only the other, but some saw them both. But usually the dark appeared first, and the bright ones came afterwards, and there were extraordinary tales about them. It was a day or two after I had come home from the secret place that I first really knew the nymphs. Nurse had shown me how to call them, and I had tried, but I did not know what she meant, and so I thought it was all nonsense. But I made up my mind I would try again, so I went to the wood where the pool was, where I saw the white people, and I tried again. The dark nymph, Alanna, came, and she turned the pool of water into a pool of fire.﻿ ﻿…
-
-===Chinese===
-
-保姆一定是我们圣经里读到的那种先知。她说的一切都开始应验；后来，她讲过的别的一些事也发生了。我就是这样明白的：她的故事是真的，那个秘密不是我凭空从自己脑袋里编出来的。可那天还发生了另一件事。我第二次去了那个秘密的地方，就是那口满满的深井那里。我站在苔藓上，俯身朝井里看——于是我知道了，很久以前我小时候从林中水边看见出来的那位白太太是谁。我浑身发抖，因为那告诉了我别的一些事。随后我想起来，见过林中白色人之后不久，保姆又问过我一些，我又从头讲了一遍；她听着，很久很久没有作声，末了说：“你还会见到她的。”于是我懂了已经发生的事和将要发生的事。我也懂了宁芙们的事：我在种种地方都可能遇见她们，她们永远会帮我，我必须永远寻找她们，在种种奇怪的形状和形貌里找到她们。没有宁芙们，我永远找不到那个秘密；没有她们，别的任何事也不会发生。保姆很久以前就把她们的事全告诉过我，只是她用的是另一个名字；我不懂她的意思，也不懂她讲的她们的故事，只知道那些事非常古怪。她们有两族，亮的一族，暗的一族；两族都非常可爱、非常奇妙；有的人只见过一族，有的人只见另一族，也有的人两族都见过。通常暗的先出现，亮的随后到；关于她们，有些非同寻常的传说。从秘密地方回家之后一两天，我头一回真正认识了宁芙。保姆教过我怎样召唤她们，我试过，可我不懂她的意思，只当全是胡说。这一回我打定主意再试一次，就到有水潭的那片林子里去——就是看见白色人的地方——又试了一次。暗族的宁芙，阿拉娜（Alanna）来了，她把那潭水变成了一潭火。……
-
-### Epilogue / 尾声
-===Original===
-
-“That’s a very queer story,” said Cotgrave, handing back the green book to the recluse, Ambrose. “I see the drift of a good deal, but there are many things that I do not grasp at all. On the last page, for example, what does she mean by ‘nymphs’?”
-
-“Well, I think there are references throughout the manuscript to certain ‘processes’ which have been handed down by tradition from age to age. Some of these processes are just beginning to come within the purview of science, which has arrived at them﻿—or rather at the steps which lead to them﻿—by quite different paths. I have interpreted the reference to ‘nymphs’ as a reference to one of these processes.”
-
-“And you believe that there are such things?”
-
-“Oh, I think so. Yes, I believe I could give you convincing evidence on that point. I am afraid you have neglected the study of alchemy? It is a pity, for the symbolism, at all events, is very beautiful, and moreover if you were acquainted with certain books on the subject, I could recall to your mind phrases which might explain a good deal in the manuscript that you have been reading.”
-
-“Yes; but I want to know whether you seriously think that there is any foundation of fact beneath these fancies. Is it not all a department of poetry; a curious dream with which man has indulged himself?”
-
-“I can only say that it is no doubt better for the great mass of people to dismiss it all as a dream. But if you ask my veritable belief﻿—that goes quite the other way. No; I should not say belief, but rather knowledge. I may tell you that I have known cases in which men have stumbled quite by accident on certain of these ‘processes,’ and have been astonished by wholly unexpected results. In the cases I am thinking of there could have been no possibility of ‘suggestion’ or subconscious action of any kind. One might as well suppose a schoolboy ‘suggesting’ the existence of Aeschylus to himself, while he plods mechanically through the declensions.
-
-===Chinese===
-
-“这个故事很古怪，”科特格雷夫说，把绿簿子还给隐士安布罗斯。“好些地方的意思我看出了大概，可有许多东西我全然抓不住。比如最后一页，她说‘宁芙’是什么意思？”
-
-“嗯，我想整部手稿里处处都暗指某些‘法程’，它们由传统一代一代传下来。其中一些法程，如今才刚刚开始进入科学的视野——科学走的完全是另一条路，到达的是它们，或者说到达了通往它们的台阶。我把‘宁芙’那一处，解作对其中一种法程的暗指。”
-
-“你相信真有这样的事？”
-
-“哦，我想有。是的，我相信在这一点上我能给你令人信服的证据。恐怕你荒废了炼金术的研究吧？可惜；那套象征体系至少是非常美的；再说，你若读过这个题目的某些书，我就能提醒你想起一些语句，它们或许能解释你读的这部手稿里好些费解之处。”
-
-“是；可我想知道，你是否当真以为这些玄想底下有任何事实的根基。难道这不全是诗的一个门类；人类纵情做的一场奇梦？”
-
-“我只能说：让大多数人把这些统统当作一场梦打发了，无疑更好。可你若问我不作假的信念——那恰是另一个方向。不；我不该说信念，该说知识。可以告诉你，我经见过几桩案子：有人全然出于偶然，撞上了这些‘法程’中的某一种，被全然出乎意料的结果惊呆了。在我想到的这几案里，决不可能有‘暗示’或任何种类的潜意识作用。那倒不如去设想：一个学生一边机械地啃变格表，一边向自己‘暗示’出了埃斯库罗斯的存在。”
-
-===Original===
-
-“But you have noticed the obscurity,” Ambrose went on, “and in this particular case it must have been dictated by instinct, since the writer never thought that her manuscripts would fall into other hands. But the practice is universal, and for most excellent reasons. Powerful and sovereign medicines, which are, of necessity, virulent poisons also, are kept in a locked cabinet. The child may find the key by chance, and drink herself dead; but in most cases the search is educational, and the phials contain precious elixirs for him who has patiently fashioned the key for himself.”
-
-“You do not care to go into details?”
-
-“No, frankly, I do not. No, you must remain unconvinced. But you saw how the manuscript illustrates the talk we had last week?”
-
-“Is this girl still alive?”
-
-“No. I was one of those who found her. I knew the father well; he was a lawyer, and had always left her very much to herself. He thought of nothing but deeds and leases, and the news came to him as an awful surprise. She was missing one morning; I suppose it was about a year after she had written what you have read. The servants were called, and they told things, and put the only natural interpretation on them﻿—a perfectly erroneous one.
-
-“They discovered that green book somewhere in her room, and I found her in the place that she described with so much dread, lying on the ground before the image.”
-
-“It was an image?”
-
-“Yes, it was hidden by the thorns and the thick undergrowth that had surrounded it. It was a wild, lonely country; but you know what it was like by her description, though of course you will understand that the colours have been heightened. A child’s imagination always makes the heights higher and the depths deeper than they really are; and she had, unfortunately for herself, something more than imagination. One might say, perhaps, that the picture in her mind which she succeeded in a measure in putting into words, was the scene as it would have appeared to an imaginative artist. But it is a strange, desolate land.”
-
-“And she was dead?”
-
-“Yes. She had poisoned herself﻿—in time. No; there was not a word to be said against her in the ordinary sense. You may recollect a story I told you the other night about a lady who saw her child’s fingers crushed by a window?”
-
-“And what was this statue?”
-
-===Chinese===
-
-“可你注意到了那层晦涩，”安布罗斯接着说，“就这一部而论，它必是本能口授的，因为写它的人从没想过她的手稿会落到别人手里。但这种做法是普遍的，理由也极充分。有力而霸道的药物，必然也是烈性的毒药，所以锁在柜子里。孩子也许碰巧找到钥匙，把自己喝死；可在多数情形里，寻找本身就是教育；对于耐心为自己配出钥匙的人，那些小瓶里盛着宝贵的灵丹。”
-
-“你不愿细谈？”
-
-“不，老实说，不愿。不，你只好将信将疑了。可你看到了吧，这部手稿怎样印证了我们上星期的谈话？”
-
-“这姑娘还活着吗？”
-
-“不在了。找到她的人里，就有我一个。我同她父亲很熟；他是位律师，一向随她一个人去。他满脑子只有契约和租约，这消息对他是可怕的晴天霹雳。一天早晨，她不见了；我算着，大约是在她写下你读的这些一年之后。仆人们被叫来问话，他们说了些事情，并且给这些事下了唯一说得通的解释——一个全然错误的解释。
-
-“他们在她房里什么地方发现了这本绿簿子；而我找到了她——在她怀着那样大的恐惧描写的地方，躺在那座神像跟前的地上。”
-
-“是一座神像？”
-
-“是的，它藏在包围着它的荆棘和厚厚的下层灌木里。那是一片荒凉孤绝的乡野；从她的描写你已知道它的样子，当然你也明白，色彩是加浓了的。孩子的想象，总把高的加高，把深的加深；而她不幸，所有的又不止是想象。或许可以说，她心里那幅图——她算是勉强用文字描出了一部分——就是那片景色在一个富于想象的艺术家眼里的样子。可那真是一片奇异、荒凉的土地。”
-
-“她是死了？”
-
-“是的。她服了毒——及时地。不；按寻常的意义，说她一句坏话也没有。你可记得前几天夜里我给你讲过一位太太的故事，就是看见孩子手指被窗砸烂的那位？”
-
-“那座石像到底是什么？”
-
-===Original===
-
-“Well, it was of Roman workmanship, of a stone that with the centuries had not blackened, but had become white and luminous. The thicket had grown up about it and concealed it, and in the Middle Ages the followers of a very old tradition had known how to use it for their own purposes. In fact it had been incorporated into the monstrous mythology of the Sabbath. You will have noted that those to whom a sight of that shining whiteness had been vouchsafed by chance, or rather, perhaps, by apparent chance, were required to blindfold themselves on their second approach. That is very significant.”
-
-“And is it there still?”
-
-“I sent for tools, and we hammered it into dust and fragments.”
-
-“The persistence of tradition never surprises me,” Ambrose went on after a pause. “I could name many an English parish where such traditions as that girl had listened to in her childhood are still existent in occult but unabated vigour. No, for me, it is the ‘story’ not the ‘sequel,’ which is strange and awful, for I have always believed that wonder is of the soul.”
-
-===Chinese===
-
-“嗯，那是罗马工匠的手笔，那石头历经多少世纪没有发黑，反而变得莹白发亮。灌木丛在它四周长起来，把它遮住了；中世纪时，一种极古老的传统的信奉者们懂得怎样用它来行他们自己的用途。事实上，它已被并进了安息日那套骇人的神话。你一定注意到了：凡因偶然——或者不如说，因表面的偶然——得睹那皎皎白光的人，第二次走近时都必须蒙住自己的眼睛。这是意味深长的。”
-
-“它还在那里吗？”
-
-“我派人取来工具，我们把它锤成了粉末和碎块。”
-
-“传统的顽强从不让我吃惊，”安布罗斯停了停，又说。“我能数出好些英格兰教区，那姑娘小时候听来的那种传统，在那里依旧以隐秘而不衰的元气存活着。不；在我，奇怪而可怕的，是那个‘故事’，不是那‘下文’；因为我一向相信：惊奇属于灵魂。”

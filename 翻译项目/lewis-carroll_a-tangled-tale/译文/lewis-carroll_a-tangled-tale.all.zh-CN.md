@@ -1,3 +1,1307 @@
+===Original===
+> Hoc meum tale quale est accipe.
+
+===Chinese===
+> 且照它本来的样子，收下我这故事吧。（拉丁文：Hoc meum tale quale est accipe.）
+
+## To My Pupil / 致我的学生
+
+===Original===
+> Beloved pupil! Tamed by thee,
+ 
+
+ Addish-, Subtrac-, Multiplica-tion,
+ 
+
+ Division, Fractions, Rule of Three,
+ 
+
+ Attest thy deft manipulation!
+> Then onward! Let the voice of Fame
+ 
+
+ From Age to Age repeat thy story,
+ 
+
+ Till thou hast won thyself a name
+ 
+
+ Exceeding even Euclid’s glory!
+
+===Chinese===
+> 亲爱的学生！加法、减法、
+ 
+
+ 乘法、除法、分数、三率法，
+ 
+
+ 都已被你驯得服服帖帖，
+ 
+
+ 见证你一双巧手妙笔生花！
+> 往前去吧！让美名之声
+ 
+
+ 一代又一代传诵你的故事，
+ 
+
+ 直到你为自己赢得的名字
+ 
+
+ 连欧几里得的荣光也不如它！
+
+## Preface / 序
+
+===Original===
+This Tale originally appeared as a serial in *The Monthly Packet*, beginning in April, 1880. The writer’s intention was to embody in each Knot (like the medicine so dexterously, but ineffectually, concealed in the jam of our early childhood) one or more mathematical questions﻿—in Arithmetic, Algebra, or Geometry, as the case might be﻿—for the amusement, and possible edification, of the fair readers of that Magazine.
+
+L. C.
+
+October, 1885.
+
+===Chinese===
+这个故事最初以连载形式刊登于《每月一包》（*The Monthly Packet*），始于 1880 年 4 月。作者的意图，是在每个乱结里（就像我们幼年时那被巧妙地——但徒劳地——藏在果酱里的药）藏进一道或多道数学题——视情况出自算术、代数或几何——以娱该刊那些美丽的读者，或许还能让她们受了教益。
+
+L. C.
+
+1885 年 10 月。
+
+## Knot I Excelsior / 乱结一 Excelsior（更高更远）
+
+===Original===
+> “Goblin, lead them up and down.”
+
+===Chinese===
+> 「小妖精，领着他们上上下下兜圈子。」
+
+===Original===
+The ruddy glow of sunset was already fading into the sombre shadows of night, when two travellers might have been observed swiftly﻿—at a pace of six miles in the hour﻿—descending the rugged side of a mountain; the younger bounding from crag to crag with the agility of a fawn, while his companion, whose aged limbs seemed ill at ease in the heavy chain armour habitually worn by tourists in that district, toiled on painfully at his side.
+
+===Chinese===
+落日的红光正渐渐隐入夜的暗影，这时但见两名旅人正疾速——以一小时六英里的脚程——沿一座山的嶙峋山坡而下；年轻的一个如小鹿般轻捷，从一块岩石蹦到另一块岩石，而他的同伴，那副老骨头裹在当地游客惯常披挂的沉重锁子甲里，似乎浑身不自在，只得在他身旁苦苦支撑着前行。
+
+===Original===
+As is always the case under such circumstances, the younger knight was the first to break the silence.
+
+“A goodly pace, I trow!” he exclaimed. “We sped not thus in the ascent!”
+
+“Goodly, indeed!” the other echoed with a groan. “We clomb it but at three miles in the hour.”
+
+“And on the dead level our pace is﻿—?” the younger suggested; for he was weak in statistics, and left all such details to his aged companion.
+
+“Four miles in the hour,” the other wearily replied. “Not an ounce more,” he added, with that love of metaphor so common in old age, “and not a farthing less!”
+
+===Chinese===
+在这种情形下向来如此：年轻的骑士第一个打破了沉默。
+
+「好快的脚程，我思量！」他喊道。「上来的时候我们可没这么快！」
+
+「快，可不是嘛！」另一位呻吟着应道。「上山时我们一小时才登三英里。」
+
+「那么在十足的平地上，我们的脚程是——？」年轻人提了一句；因为他不擅算数，这类细目一概仰仗他的老同伴。
+
+「一小时四英里。」另一位疲惫地答道。「多不了一盎斯，」他又以老年人常见的对比喻的爱好补了一句，「也少不了一法新！」
+
+===Original===
+“’Twas three hours past high noon when we left our hostelry,” the young man said, musingly. “We shall scarce be back by suppertime. Perchance mine host will roundly deny us all food!”
+
+“He will chide our tardy return,” was the grave reply, “and such a rebuke will be meet.”
+
+“A brave conceit!” cried the other, with a merry laugh. “And should we bid him bring us yet another course, I trow his answer will be tart!”
+
+“We shall but get our deserts,” sighed the elder knight, who had never seen a joke in his life, and was somewhat displeased at his companion’s untimely levity. “’Twill be nine of the clock,” he added in an undertone, “by the time we regain our hostelry. Full many a mile shall we have plodded this day!”
+
+===Chinese===
+「我们离开客栈时，正午才过去三个钟头。」年轻人若有所思地说。「只怕赶不上晚饭了。说不定店家会干脆不给我们饭吃！」
+
+「他会责备我们回来得迟，」对方郑重地答道，「而这般训斥也是应该的。」
+
+「好大胆的设想！」另一位欢笑喊道，「要是我们再叫他添一道菜，我思量他的答话保管是酸溜溜的！」
+
+「我们不过是自食其『果』罢了。」年长的骑士叹道——他生平从未见识过一个笑话，对同伴这不合时宜的轻浮颇有几分不悦。「等我们回到客栈，」他压低嗓音补了一句，「该是九点整了。今日我们跋涉的里程，可着实不少！」
+
+===Original===
+“How many? How many?” cried the eager youth, ever athirst for knowledge.
+
+The old man was silent.
+
+“Tell me,” he answered, after a moment’s thought, “what time it was when we stood together on yonder peak. Not exact to the minute!” he added hastily, reading a protest in the young man’s face. “An’ thy guess be within one poor half-hour of the mark, ’tis all I ask of thy mother’s son! Then will I tell thee, true to the last inch, how far we shall have trudged betwixt three and nine of the clock.”
+
+A groan was the young man’s only reply; while his convulsed features and the deep wrinkles that chased each other across his manly brow, revealed the abyss of arithmetical agony into which one chance question had plunged him.
+
+===Chinese===
+「多少英里？多少英里？」急切的青年喊道，他对知识永远如饥似渴。
+
+老人默然。
+
+「告诉我，」他想了片刻，方才答道，「我们一同站在那边峰顶时，是几点钟。不必精确到分！」他见年轻人脸上有抗议之意，急忙补充。「只要你这做儿子的猜得离谱不超过短短半个钟头，我对令堂的公子就别无所求了！那时我便告诉你，一寸不差，从三点到九点之间我们要走过的路程究竟有多远。」
+
+一声呻吟是年轻人唯一的回答；他抽搐的面孔和在那刚毅额头上互相追逐的深深皱纹，显示出一句随口的问题，已把他掷进了算术苦海的深渊。
+
+## Knot II Eligible Apartments / 乱结二 合意公寓
+
+===Original===
+> “Straight down the crooked lane,
+ 
+
+ And all round the square.”
+
+===Chinese===
+> 「径直走过弯弯巷，
+ 
+
+ 再绕广场转一圈。」
+
+===Original===
+“Let’s ask Balbus about it,” said Hugh.
+
+“All right,” said Lambert.
+
+“*He* can guess it,” said Hugh.
+
+“Rather,” said Lambert.
+
+No more words were needed: the two brothers understood each other perfectly.
+
+===Chinese===
+「咱们去问问巴尔布斯吧。」休说。
+
+「好啊。」兰伯特说。
+
+「*他*准猜得着。」休说。
+
+「那还用说。」兰伯特说。
+
+无须更多言语：兄弟俩彼此心领神会。
+
+===Original===
+Balbus was waiting for them at the hotel: the journey down had tired him, he said: so his two pupils had been the round of the place, in search of lodgings, without the old tutor who had been their inseparable companion from their childhood. They had named him after the hero of their Latin exercise-book, which overflowed with anecdotes of that versatile genius﻿—anecdotes whose vagueness in detail was more than compensated by their sensational brilliance. “Balbus has overcome all his enemies” had been marked by their tutor, in the margin of the book, “Successful Bravery.” In this way he had tried to extract a moral from every anecdote about Balbus﻿—sometimes one of warning, as in “Balbus had borrowed a healthy dragon,” against which he had written “Rashness in Speculation”﻿—sometimes of encouragement, as in the words “Influence of Sympathy in United Action,” which stood opposite to the anecdote “Balbus was assisting his mother-in-law to convince the dragon”﻿—and sometimes it dwindled down to a single word, such as “Prudence,” which was all he could extract from the touching record that “Balbus, having scorched the tail of the dragon, went away.” His pupils liked the short morals best, as it left them more room for marginal illustrations, and in this instance they required all the space they could get to exhibit the rapidity of the hero’s departure.
+
+===Chinese===
+巴尔布斯正在旅馆里等他们：他说，旅途把他累坏了：于是两个学生便撇下这位从童年起就与他们形影不离的老教师，自己跑遍了全城找住处。他的名字是他们照拉丁文练习册里的主人公取的，那本练习册里满是这个多才多艺的天才的轶事——这些轶事细节上固然含糊，其耸人听闻的光彩却绰绰有余地补了回来。「巴尔布斯战胜了他的一切敌人」一条，被他们的教师在书页边上批了「勇敢有成」。他就这样力图从每则巴尔布斯轶事里提炼出一则箴言——有时是警诫，如「巴尔布斯借来了一头健壮的龙」，他在旁边写了「投机之轻率」——有时是勉励，如「同心协力中同情的影响」一句，正对着「巴尔布斯正协助他的岳母说服那头龙」——有时则缩成一个词，如「谨慎」，那是他能从这条感人的记载里提炼出的全部：「巴尔布斯烤焦了龙的尾巴之后，走开了。」学生们最喜欢短箴言，因为留给他们画页边插图的地方更多，而这一则里，他们需要能腾出的一切空白，来展示主人公离去时的神速。
+
+===Original===
+Their report of the state of things was discouraging. That most fashionable of watering-places, Little Mendip, was “chockfull” (as the boys expressed it) from end to end. But in one Square they had seen no less than four cards, in different houses, all announcing in flaming capitals “**Eligible Apartments.**” “So there’s plenty of choice, after all, you see,” said spokesman Hugh in conclusion.
+
+“That doesn’t follow from the data,” said Balbus, as he rose from the easy chair, where he had been dozing over *The Little Mendip Gazette*. “They may be all single rooms. However, we may as well see them. I shall be glad to stretch my legs a bit.”
+
+===Chinese===
+他们对形势的报告令人泄气。最时髦的消暑胜地小门迪普（用男孩们的话说）从头到尾「塞得满满当当」。不过，在一个广场上，他们看到了不下四张卡片，分挂在不同的房子上，全用火红的大写字母宣告「**合意公寓**」。「所以您瞧，到底还是大有选择的余地。」发言人休如此总结。
+
+「从数据可推不出这一步。」巴尔布斯说着，从安乐椅里站起来——他方才捧着《小门迪普公报》打着盹。「它们可能全是单间。不过，去看看也无妨。我也乐意伸伸腿。」
+
+===Original===
+An unprejudiced bystander might have objected that the operation was needless, and that this long, lank creature would have been all the better with even shorter legs: but no such thought occurred to his loving pupils. One on each side, they did their best to keep up with his gigantic strides, while Hugh repeated the sentence in their father’s letter, just received from abroad, over which he and Lambert had been puzzling. “He says a friend of his, the Governor of﻿—*what* was that name again, Lambert?” (“Kgovjni,” said Lambert.) “Well, yes. The Governor of﻿—what-you-may-call-it﻿—wants to give a *very* small dinner-party, and he means to ask his father’s brother-in-law, his brother’s father-in-law, his father-in-law’s brother, and his brother-in-law’s father: and we’re to guess how many guests there will be.”
+
+There was an anxious pause. “*How* large did he say the pudding was to be?” Balbus said at last. “Take its cubical contents, divide by the cubical contents of what each man can eat, and the quotient﻿—”
+
+“He didn’t say anything about pudding,” said Hugh, “﻿—and here’s the Square,” as they turned a corner and came into sight of the “eligible apartments.”
+
+===Chinese===
+一位不带偏见的旁观者或许会提出异议：这番伸腿大可不必，这位细高挑的长腿先生，腿要是再短些反倒更好：可是他敬爱的学生们谁也没起这个念头。两人一边一个，尽力跟上他那大步流星，休一边复述着他们父亲刚从国外寄来的信里的话——他和兰伯特正为这事犯嘀咕。「他说他有位朋友，是——那地方叫什么来着，兰伯特？」（「克格夫尼。」兰伯特说。）「唔，对。那位什么玩艺儿之地的总督——想办一场*非常*小的晚宴，打算请他父亲的姻兄弟、他兄弟的岳父、他岳父的兄弟、他内兄（弟）的父亲：要我们猜猜客人将有几位。」
+
+一阵焦灼的沉默。「他说没说布丁要做多大？」巴尔布斯终于开口。「取其容积，除以每人能吃下的容积，商数——」
+
+「他压根没提布丁。」休说，「——广场到了。」他们转过街角，「合意公寓」已映入眼帘。
+
+===Original===
+“It *is* a Square!” was Balbus’ first cry of delight, as he gazed around him. “Beautiful! Beau-ti-ful! Equilateral! *And* rectangular!”
+
+The boys looked round with less enthusiasm. “Number nine is the first with a card,” said prosaic Lambert; but Balbus would not so soon awake from his dream of beauty.
+
+“See, boys!” he cried. “Twenty doors on a side! What symmetry! Each side divided into twenty-one equal parts! It’s delicious!”
+
+“Shall I knock, or ring?” said Hugh, looking in some perplexity at a square brass plate which bore the simple inscription “**Ring Also**.”
+
+“Both,” said Balbus. “That’s an Ellipsis, my boy. Did you never see an Ellipsis before?”
+
+“I couldn’t hardly read it,” said Hugh, evasively. “It’s no good having an Ellipsis, if they don’t keep it clean.”
+
+===Chinese===
+「这真是*一个正方形*！」巴尔布斯环顾四周，第一声欢呼脱口而出。「美啊！美——不胜收！等边！*而且*直角！」
+
+男孩们环顾四周，热情可就差远了。「9 号是头一家挂卡片的。」乏味的兰伯特说；可巴尔布斯不肯这么早就从美的梦境中醒来。
+
+「瞧啊，孩子们！」他喊道。「每边二十扇门！何等的对称！每边分成二十一个等份！妙不可言！」
+
+「我是敲门，还是按铃？」休望着一块方形铜牌有些为难地问，牌上只有简单的铭文「**也请按铃**」（Ring Also）。
+
+「两样一起来。」巴尔布斯说。「那是一个省略（Ellipsis），我的孩子。你从前没见过省略吗？」
+
+「我勉强才认出来。」休闪烁其词。「省略要是老不擦干净，有也没用。」
+
+===Original===
+“Which there is *one* room, gentlemen,” said the smiling landlady. “And a sweet room too! As snug a little backroom﻿—”
+
+“We will see it,” said Balbus gloomily, as they followed her in. “I knew how it would be! One room in each house! No view, I suppose?”
+
+“Which indeed there *is*, gentlemen!” the landlady indignantly protested, as she drew up the blind, and indicated the back garden.
+
+“Cabbages, I perceive,” said Balbus. “Well, they’re green, at any rate.”
+
+“Which the greens at the shops,” their hostess explained, “are by no means dependable upon. Here you has them on the premises, *and* of the best.”
+
+===Chinese===
+「诸位先生，咱这里有的是*一间*房。」笑容满面的房东太太说。「还是间可人儿的房！多 snug 的一间小背阴屋——」
+
+「我们看看吧。」巴尔布斯阴郁地说，一面随她进去。「我早料到会是这样！每家一间房！想来是看不到风景的？」
+
+「看得到，千真万确看得到，诸位先生！」房东太太愤愤地抗议，一面卷起百叶窗，指了指后园。
+
+「卷心菜，我看得出来。」巴尔布斯说。「唔，好歹是绿的。」
+
+「要说铺子里的青菜嘛，」女主人解释道，「可万万靠不住。在咱这儿，出门就是菜地，*还是*上等货。」
+
+===Original===
+“Does the window open?” was always Balbus’ first question in testing a lodging: and “Does the chimney smoke?” his second. Satisfied on all points, he secured the refusal of the room, and they moved on to Number Twenty-five.
+
+This landlady was grave and stern. “I’ve nobbut one room left,” she told them: “and it gives on the back-gyardin.”
+
+“But there are cabbages?” Balbus suggested.
+
+The landlady visibly relented. “There is, sir,” she said: “and good ones, though I say it as shouldn’t. We can’t rely on the shops for greens. So we grows them ourselves.”
+
+“A singular advantage,” said Balbus: and, after the usual questions, they went on to Fifty-two.
+
+===Chinese===
+「窗子能开吗？」这是巴尔布斯验房时永远的第一问；第二问则是「烟囱冒不冒烟？」各项满意之后，他取得了这间房的优先承租权，一行人便移步 25 号。
+
+这位房东太太严肃而冷峻。「俺就剩一间屋了。」她告诉他们：「还朝着后园儿。」
+
+「不过总归有卷心菜吧？」巴尔布斯提了一句。
+
+房东太太的脸色明显缓和了。「有，先生。」她说：「还是好菜，虽说不该俺自个儿夸。铺子里的青菜靠不住。俺们就自个儿种。」
+
+「独一份的好处。」巴尔布斯说；照例问过那几句话，他们又前往 52 号。
+
+===Original===
+“And I’d gladly accommodate you all, if I could,” was the greeting that met them. “We are but mortal,” (“Irrelevant!” muttered Balbus) “and I’ve let all my rooms but one.”
+
+“Which one is a backroom, I perceive,” said Balbus: “and looking out on﻿—on cabbages, I presume?”
+
+“Yes, indeed, sir!” said their hostess. “Whatever *other* folks may do, *we* grows our own. For the shops﻿—”
+
+“An excellent arrangement!” Balbus interrupted. “Then one can really depend on their being good. Does the window open?”
+
+===Chinese===
+「要是办得到，我真乐意把你们全安顿下。」这是迎接他们的开场白。「我们不过是凡人，」（「文不对题！」巴尔布斯咕哝）「我的房间全租出去了，只剩一间。」
+
+「我料想，那间是背阴屋。」巴尔布斯说：「望出去是——是卷心菜，我猜？」
+
+「正是，先生！」女主人说。「管他*别*人家怎么样，*我们*家的菜自己种。要说铺子里——」
+
+「安排得极好！」巴尔布斯打断她。「那就真可以放心菜是好菜了。窗子能开吗？」
+
+===Original===
+The usual questions were answered satisfactorily: but this time Hugh added one of his own invention﻿—“Does the cat scratch?”
+
+The landlady looked round suspiciously, as if to make sure the cat was not listening, “I will not deceive you, gentlemen,” she said. “It *do* scratch, but not without you pulls its whiskers! It’ll never do it,” she repeated slowly, with a visible effort to recall the exact words of some written agreement between herself and the cat, “without you pulls its whiskers!”
+
+“Much may be excused in a cat so treated,” said Balbus, as they left the house and crossed to Number Seventy-three, leaving the landlady curtseying on the doorstep, and still murmuring to herself her parting words, as if they were a form of blessing, “﻿—not without you pulls its whiskers!”
+
+===Chinese===
+例行的几问都得了满意的答复：只是这一回休自己添了一问——「猫挠人吗？」
+
+房东太太狐疑地四下看了看，像是确认猫没在偷听。「俺不哄你们，先生们。」她说。「它*是*挠人，可不揪它的胡子，它不挠！它绝不挠，」她慢慢重复道，看得出在努力回忆她与猫之间某纸书面协定的原文，「不揪它的胡子，它绝不挠！」
+
+「一只受到如此待遇的猫，多有过失都可以原谅。」巴尔布斯说。一行人出了门，横过马路走向 73 号，留下房东太太在门阶上屈膝行礼，嘴里还在念叨她那句送客的话，仿佛那是一种祝祷——「——不揪胡子，它绝不挠！」
+
+===Original===
+At Number Seventy-three they found only a small shy girl to show the house, who said “yes’m” in answer to all questions.
+
+“The usual room,” said Balbus, as they marched in: “the usual back-garden, the usual cabbages. I suppose you can’t get them good at the shops?”
+
+“Yes’m,” said the girl.
+
+“Well, you may tell your mistress we will take the room, and that her plan of growing her own cabbages is simply *admirable*!”
+
+“Yes’m,” said the girl, as she showed them out.
+
+===Chinese===
+在 73 号，出来带看房的只有一个小小的腼腆姑娘，无论问什么，她一律答「是的，太太」。
+
+「还是老样子的一间屋。」巴尔布斯一面往里走一面说：「老样子的后园，老样子的卷心菜。我猜，铺子里是买不到好菜的吧？」
+
+「是的，太太。」姑娘说。
+
+「好，你可以告诉你的女主人，我们租下这间房，还有，她自种卷心菜的计划简直*可敬*！」
+
+「是的，太太。」姑娘一面送他们出去一面说。
+
+===Original===
+“One day-room and three bedrooms,” said Balbus, as they returned to the hotel. “We will take as our day-room the one that gives us the least walking to do to get to it.”
+
+“Must we walk from door to door, and count the steps?” said Lambert.
+
+“No, no! Figure it out, my boys, figure it out!” Balbus gaily exclaimed, as he put pens, ink, and paper before his hapless pupils, and left the room.
+
+“I say! It’ll be a job!” said Hugh.
+
+“Rather!” said Lambert.
+
+===Chinese===
+「一间日用房，三间卧室。」回旅馆的路上巴尔布斯说。「我们要选作日用房的，是去那儿走路最少的那间。」
+
+「难道要从一家门口走到另一家门口，数着步子？」兰伯特说。
+
+「不，不！算出来，孩子们，算出来！」巴尔布斯愉快地喊道，一面把笔墨纸张放到他那两个倒霉的学生面前，随即出了房间。
+
+「我说！这可是个大工程！」休说。
+
+「可不是！」兰伯特说。
+
+## Knot III Mad Mathesis / 乱结三 疯癫数学
+
+===Original===
+> “I waited for the train.”
+
+===Chinese===
+> 「我等候着那班火车。」
+
+===Original===
+“Well, they call me so because I *am* a little mad, I suppose,” she said, good-humouredly, in answer to Clara’s cautiously-worded question as to how she came by so strange a nickname. “You see, I never do what sane people are expected to do nowadays. I never wear long trains, (talking of trains, that’s the Charing Cross Metropolitan Station﻿—I’ve something to tell you about *that*), and I never play lawn-tennis. I can’t cook an omelette. I can’t even set a broken limb! *There’s* an ignoramus for you!”
+
+Clara was her niece, and full twenty years her junior; in fact, she was still attending a High School﻿—an institution of which Mad Mathesis spoke with undisguised aversion. “Let a woman be meek and lowly!” she would say. “None of your High Schools for me!” But it was vacation-time just now, and Clara was her guest, and Mad Mathesis was showing her the sights of that Eighth Wonder of the world﻿—London.
+
+===Chinese===
+「这个嘛，他们这样叫我，大概是因为我*确实*有点疯。」她和颜悦色地说，回答克拉拉字斟句酌的提问——问她怎么得了这么个古怪的绰号。「你想，如今头脑健全的人该做的事，我一概不做。我从不穿拖地长裙（train）（说到 train，那边就是查令十字的都市车站——关于*它*，我有话要告诉你），我也从不打草地网球。我不会煎蛋卷。我连断肢都不会接！*瞧*，这就是个无知的人！」
+
+克拉拉是她的外甥女，比她整整小二十岁；其实她还在上高级中学——对这所学校，疯癫数学毫不掩饰地嫌恶。「女人就该温顺谦卑！」她总说。「我可不进你们那种高级中学！」不过眼下正是假期，克拉拉来做客，疯癫数学正领她游览世界第八大奇迹——伦敦。
+
+===Original===
+“The Charing Cross Metropolitan Station!” she resumed, waving her hand towards the entrance as if she were introducing her niece to a friend. “The Bayswater and Birmingham Extension is just completed, and the trains now run round and round continuously﻿—skirting the border of Wales, just touching at York, and so round by the east coast back to London. The way the trains run is *most* peculiar. The westerly ones go round in two hours; the easterly ones take three; but they always manage to start two trains from here, opposite ways, punctually every quarter-of-an-hour.”
+
+“They part to meet again,” said Clara, her eyes filling with tears at the romantic thought.
+
+“No need to cry about it!” her aunt grimly remarked. “They don’t meet on the same line of rails, you know. Talking of meeting, an idea strikes me!” she added, changing the subject with her usual abruptness. “Let’s go opposite ways round, and see which can meet most trains. No need for a chaperon﻿—ladies’ saloon, you know. You shall go whichever way you like, and we’ll have a bet about it!”
+
+===Chinese===
+「查令十字的都市车站！」她重新开了口，朝入口挥一挥手，仿佛在把外甥女介绍给一位朋友。「贝斯沃特至伯明翰延长线刚刚竣工，火车如今循环不息地转圈——绕过威尔士边界，在约克稍停，再沿东海岸转回伦敦。这车的跑法*最*独特。西行的两小时跑一圈；东行的要三小时；但这里每隔一刻钟，总能准点发出两班方向相反的火车。」
+
+「它们分手，是为了再相逢。」克拉拉说，这个浪漫的念头使她眼里噙满泪水。
+
+「犯不着为这个哭！」姨母冷冷地说。「要知道，它们并不是在同一条铁轨上相逢。说起相逢，我有了个主意！」她以惯常的突兀转换了话题。「咱们反着方向各绕一圈，看谁遇到的火车多。用不着陪护人——有女士专用车厢呢。你想坐哪个方向就坐哪个方向，咱们来赌一把！」
+
+===Original===
+“I never make bets,” Clara said very gravely. “Our excellent preceptress has often warned us﻿—”
+
+“You’d be none the worse if you did!” Mad Mathesis interrupted. “In fact, you’d be the better, I’m certain!”
+
+“Neither does our excellent preceptress approve of puns,” said Clara. “But we’ll have a match, if you like. Let me choose my train,” she added after a brief mental calculation, “and I’ll engage to meet exactly half as many again as you do.”
+
+“Not if you count fair,” Mad Mathesis bluntly interrupted. “Remember, we only count the trains we meet *on the way*. You mustn’t count the one that starts as you start, nor the one that arrives as you arrive.”
+
+“That will only make the difference of *one* train,” said Clara, as they turned and entered the station. “But I never travelled alone before. There’ll be no one to help me to alight. However, I don’t mind. Let’s have a match.”
+
+===Chinese===
+「我从不打赌。」克拉拉十分郑重地说。「我们优秀的女学监常常告诫我们——」
+
+「打了你也不会怎么样！」疯癫数学打断道。「说真的，只会更好，我敢担保！」
+
+「我们优秀的女学监也不赞成双关语。」克拉拉说。「不过比一比倒可以，要是您愿意。让我自己挑火车，」她心里飞快地算了一下，补充道，「我保证遇到的火车比你多整整一半。」
+
+「除非你数得公道。」疯癫数学直截了当地打断。「记住，我们只数*路上*遇到的火车。你出发时同时出发的那班不能数，你到达时同时到达的那班也不能数。」
+
+「那也只差*一*班车而已。」克拉拉说，这时她们转身进了车站。「可我从前没独自旅行过。下车时没人扶我。不过不要紧。比吧。」
+
+===Original===
+A ragged little boy overheard her remark, and came running after her. “Buy a box of cigar-lights, Miss!” he pleaded, pulling her shawl to attract her attention. Clara stopped to explain.
+
+“I never smoke cigars,” she said in a meekly apologetic tone. “Our excellent preceptress﻿—,” but Mad Mathesis impatiently hurried her on, and the little boy was left gazing after her with round eyes of amazement.
+
+The two ladies bought their tickets and moved slowly down the central platform, Mad Mathesis prattling on as usual﻿—Clara silent, anxiously reconsidering the calculation on which she rested her hopes of winning the match.
+
+“Mind where you go, dear!” cried her aunt, checking her just in time. “One step more, and you’d have been in that pail of cold water!”
+
+“I know, I know,” Clara said, dreamily. “The pale, the cold, and the moony﻿—”
+
+“Take your places on the springboards!” shouted a porter.
+
+===Chinese===
+一个衣衫褴褛的小男孩听见了她的话，追了上来。「买一盒雪茄引火棒吧，小姐！」他恳求道，扯扯她的披肩引起她注意。克拉拉停下来解释。
+
+「我从不抽雪茄。」她温顺而歉意地说。「我们优秀的女学监——」可是疯癫数学不耐烦地催她快走，小男孩被撇在原地，瞪圆了眼睛，惊愕地望着她的背影。
+
+两位女士买了票，沿中央站台缓缓而行，疯癫数学照例絮絮说个不停——克拉拉默不作声，正焦急地重新盘算着那笔寄托了她取胜希望的账。
+
+「看着脚下，宝贝！」姨母喊道，及时拉住了她。「再多一步，你就进那桶冷水里了！」
+
+「我知道，我知道。」克拉拉梦呓般地说。「苍白（pale）与水桶（pail）、寒冷，还有月亮朦朦——」
+
+「各位请上跳板就位！」一名搬运工喊道。
+
+===Original===
+“What are *they* for!” Clara asked in a terrified whisper.
+
+“Merely to help us into the trains.” The elder lady spoke with the nonchalance of one quite used to the process. “Very few people can get into a carriage without help in less than three seconds, and the trains only stop for one second.” At this moment the whistle was heard, and two trains rushed into the station. A moment’s pause, and they were gone again; but in that brief interval several hundred passengers had been shot into them, each flying straight to his place with the accuracy of a Minie bullet﻿—while an equal number were showered out upon the side-platforms.
+
+Three hours had passed away, and the two friends met again on the Charing Cross platform, and eagerly compared notes. Then Clara turned away with a sigh. To young impulsive hearts, like hers, disappointment is always a bitter pill. Mad Mathesis followed her, full of kindly sympathy.
+
+===Chinese===
+「它们是*干什么*用的呀！」克拉拉吓坏了，悄声问。
+
+「不过是送我们上车用的。」年长的女士说，口气里满是熟门熟路者的满不在乎。「三秒钟之内不靠帮助就钻进车厢的人寥寥无几，而火车只停一秒钟。」话音未落，哨声响起，两列火车冲进车站。略停一瞬，又呼啸而去；但就在那一瞬之间，好几百名乘客被射进车中，人人像米尼弹一样笔直而精准地飞向自己的座位——同时有同样多的人被倾泻到两侧站台上。
+
+三个钟头过去，两位朋友在查令十字的站台上重新会合，急切地核对结果。克拉拉随即叹着气转过身去。对像她这样年轻而冲动的心，失望永远是一粒苦药丸。疯癫数学满怀慈爱的同情，跟了过去。
+
+===Original===
+“Try again, my love!” she said, cheerily. “Let us vary the experiment. We will start as we did before, but not to begin counting till our trains meet. When we see each other, we will say ‘One!’ and so count on till we come here again.”
+
+Clara brightened up. “I shall win *that*,” she exclaimed eagerly, “if I may choose my train!”
+
+Another shriek of engine whistles, another upheaving of springboards, another living avalanche plunging into two trains as they flashed by: and the travellers were off again.
+
+Each gazed eagerly from her carriage window, holding up her handkerchief as a signal to her friend. A rush and a roar. Two trains shot past each other in a tunnel, and two travellers leaned back in their corners with a sigh﻿—or rather with *two* sighs﻿—of relief. “One!” Clara murmured to herself. “Won! It’s a word of good omen. *This* time, at any rate, the victory will be mine!”
+
+But *was* it?
+
+===Chinese===
+「再试一次，宝贝！」她兴冲冲地说。「咱们变一变实验。照旧出发，但直到两车相遇才开始计数。咱们互相看见时，就喊『一！』然后一路数下去，直到回到这里。」
+
+克拉拉眼睛一亮。「*这个*我准赢。」她急切地喊道，「只要让我自己挑火车！」
+
+又是一阵机车尖啸，又是一番跳板翻腾，又是一股活的人流雪崩，趁两列火车掠过之际灌进车厢：旅行者们又出发了。
+
+两人各自急切地望着车窗外，举起手帕向朋友发信号。一阵疾驰，一声轰鸣。两列火车在隧道里对掠而过，两位旅行者各自靠回座位一角，舒了一口气——不如说舒了*两*口气。「一！」克拉拉暗自念道。「赢了！这是个吉利的字眼。*这*一回，胜利无论如何是我的了！」
+
+可是，*果真如此吗*？
+
+## Knot IV The Dead Reckoning / 乱结四 航位推算
+
+===Original===
+> “I did dream of moneybags tonight.”
+
+===Chinese===
+> 「我今夜果真梦见了钱袋。」
+
+===Original===
+Noonday on the open sea within a few degrees of the Equator is apt to be oppressively warm; and our two travellers were now airily clad in suits of dazzling white linen, having laid aside the chain-armour which they had found not only endurable in the cold mountain air they had lately been breathing, but a necessary precaution against the daggers of the banditti who infested the heights. Their holiday-trip was over, and they were now on the way home, in the monthly packet which plied between the two great ports of the island they had been exploring.
+
+Along with their armour, the tourists had laid aside the antiquated speech it had pleased them to affect while in knightly disguise, and had returned to the ordinary style of two country gentlemen of the Twentieth Century.
+
+===Chinese===
+赤道附近几度之内的洋面上，正午总是热得逼人；我们的两位旅行者如今一身轻爽的雪白亚麻装，早已卸下那身锁子甲——在方才呼吸惯了的寒冷山间空气里，那玩意儿不仅穿得住，还是防备出没于高地的盗匪匕首的必要措施。他们的假日之旅已经结束，此刻正乘着每月一班的邮船返家，那船往来于他们所探访的这座岛的两大港口之间。
+
+连同铠甲一道，两位游客也卸下了他们乔装骑士时乐于仿效的古腔古调，恢复了两位置身于二十世纪的乡绅惯常的谈吐。
+
+===Original===
+Stretched on a pile of cushions, under the shade of a huge umbrella, they were lazily watching some native fishermen, who had come on board at the last landing-place, each carrying over his shoulder a small but heavy sack. A large weighing-machine, that had been used for cargo at the last port, stood on the deck; and round this the fishermen had gathered, and, with much unintelligible jabber, seemed to be weighing their sacks.
+
+“More like sparrows in a tree than human talk, isn’t it?” the elder tourist remarked to his son, who smiled feebly, but would not exert himself so far as to speak. The old man tried another listener.
+
+===Chinese===
+两人瘫在一堆软垫上，躲在一把大伞的荫凉里，懒洋洋地望着几个本地渔民——他们是上一个泊地上船的，每人肩上扛着一只又小又沉的口袋。甲板上立着一台称货物用过的大磅秤；渔民们围在秤旁，叽里咕噜说着谁也听不懂的话，像是在称他们的口袋。
+
+「这与其说是人话，不如说是树上的麻雀叫，对吧？」年长的游客对儿子评点道。儿子淡淡一笑，却不肯费神开口。老人另找听众。
+
+===Original===
+“What have they got in those sacks, Captain?” he inquired, as that great being passed them in his never ending parade to and fro on the deck.
+
+The Captain paused in his march, and towered over the travellers﻿—tall, grave, and serenely self-satisfied.
+
+“Fishermen,” he explained, “are often passengers in My ship. These five are from Mhruxi﻿—the place we last touched at﻿—and that’s the way they carry their money. The money of this island is heavy, gentlemen, but it costs little, as you may guess. We buy it from them by weight﻿—about five shillings a pound. I fancy a ten pound-note would buy all those sacks.”
+
+By this time the old man had closed his eyes﻿—in order, no doubt, to concentrate his thoughts on these interesting facts; but the Captain failed to realise his motive, and with a grunt resumed his monotonous march.
+
+===Chinese===
+「船长，他们那些口袋里装的是什么？」他趁那位大人物照例在甲板上没完没了地来回巡行、路过他们身边时，打听了一句。
+
+船长停下脚步，居高临下地罩住两位旅行者——高大、庄严、怡然自得。
+
+「渔民，」他解释道，「常搭*我的*船。这五位来自姆鲁克西（Mhruxi）——我们上一站靠岸的地方——他们就是这么个带钱的法子。这座岛的钱沉得很，先生们，不过料想你们也猜得到，价钱便宜。我们论重量从他们手里买——大概一磅五先令。我估摸着一张十镑钞票就能把那几袋全买下来。」
+
+这时老人已闭上了眼睛——多半是为了把心思集中在这些有趣的实情上；船长却没领会他的用意，哼了一声，又接着他那单调的巡行去了。
+
+===Original===
+Meanwhile the fishermen were getting so noisy over the weighing-machine that one of the sailors took the precaution of carrying off all the weights, leaving them to amuse themselves with such substitutes in the form of winch-handles, belaying-pins, etc., as they could find. This brought their excitement to a speedy end: they carefully hid their sacks in the folds of the jib that lay on the deck near the tourists, and strolled away.
+
+When next the Captain’s heavy footfall passed, the younger man roused himself to speak.
+
+“*What* did you call the place those fellows came from, Captain?” he asked.
+
+“Mhruxi, sir.”
+
+“And the one we are bound for?”
+
+The Captain took a long breath, plunged into the word, and came out of it nobly. “They call it Kgovjni, sir.”
+
+“K﻿—I give it up!” the young man faintly said.
+
+===Chinese===
+与此同时，渔民们在磅秤边越闹越凶，一名水手索性未雨绸缪，把砝码统统搬走，任他们拿绞盘手柄、系索栓之类找得到的家什充当替代品，自寻其乐。这一下他们的兴奋便迅速收场：他们把口袋仔细藏进游客近旁甲板上那只前帆的褶皱里，信步走开了。
+
+等船长的沉重脚步再次经过，年轻的一个打起精神开了口。
+
+「船长，那几个家伙来的地方，您管它叫*什么*来着？」他问。
+
+「姆鲁克西，先生。」
+
+「那我们要去的地方呢？」
+
+船长深深吸了一口气，一头扎进这个词里，又体面地钻了出来。「他们管它叫克格夫尼（Kgovjni），先生。」
+
+「克——我认输了！」年轻人有气无力地说。
+
+===Original===
+He stretched out his hand for a glass of iced water which the compassionate steward had brought him a minute ago, and had set down, unluckily, just outside the shadow of the umbrella. It was scalding hot, and he decided not to drink it. The effort of making this resolution, coming close on the fatiguing conversation he had just gone through, was too much for him: he sank back among the cushions in silence.
+
+His father courteously tried to make amends for his *nonchalance*.
+
+“Whereabouts are we now, Captain?” said he, “Have you any idea?”
+
+The Captain cast a pitying look on the ignorant landsman. “I could tell you *that*, sir,” he said, in a tone of lofty condescension, “to an inch!”
+
+“You don’t say so!” the old man remarked, in a tone of languid surprise.
+
+===Chinese===
+他伸手去够一杯冰水——那是一分钟前好心的服务员端给他的，不巧搁在了伞荫之外。水已烫得滚热，他决定不喝了。下这个决心所费的力气，紧跟着方才那场累人的谈话，叫他实在吃不消：他一言不发地瘫回软垫堆里。
+
+他父亲客客气气地想弥补他的*冷漠*。
+
+「船长，我们现在大概在什么位置？」他说，「您心里有数吗？」
+
+船长朝这无知的陆地人投去怜悯的一瞥。「*这个*嘛，先生，」他以居高临下的口吻说，「我能说到一英寸不差！」
+
+「不至于吧！」老人懒懒地表示了一下惊讶。
+
+===Original===
+“And mean so,” persisted the Captain. “Why, what do you suppose would become of My ship, if I were to lose My Longitude and My Latitude? Could *you* make anything of My Dead Reckoning?”
+
+“Nobody could, I’m sure!” the other heartily rejoined.
+
+But he had overdone it.
+
+“It’s *perfectly* intelligible,” the Captain said, in an offended tone, “to anyone that understands such things.” With these words he moved away, and began giving orders to the men, who were preparing to hoist the jib.
+
+Our tourists watched the operation with such interest that neither of them remembered the five moneybags, which in another moment, as the wind filled out the jib, were whirled overboard and fell heavily into the sea.
+
+But the poor fishermen had not so easily forgotten their property. In a moment they had rushed to the spot, and stood uttering cries of fury, and pointing, now to the sea, and now to the sailors who had caused the disaster.
+
+===Chinese===
+「而且做得到。」船长执拗地说。「哼，要是*我的*经度和*我的*纬度丢了，您以为*我的*船会落得什么下场？*您*能从*我的*航位推算里看出个所以然来吗？」
+
+「谁也看不出来，我敢肯定！」对方由衷地应道。
+
+可他这话说过头了。
+
+「它*完全*讲得通。」船长受了冒犯似的说，「对懂得这一行的人来说。」说罢他走开了，向正准备扬起前帆的水手们发号施令。
+
+我们的游客兴致勃勃地观看着操作，谁也没记起那五只钱袋——转眼间风鼓满了帆，钱袋被卷出舷外，沉沉地落进了海里。
+
+可可怜的渔民们没有这么健忘。转眼间他们已冲到出事地点，发出狂怒的喊叫，手指一会儿指向大海，一会儿指向闯了祸的水手。
+
+===Original===
+The old man explained it to the Captain.
+
+“Let us make it up among us,” he added in conclusion. “Ten pounds will do it, I think you said?”
+
+But the Captain put aside the suggestion with a wave of the hand.
+
+“No, sir!” he said, in his grandest manner. “You will excuse Me, I am sure; but these are My passengers. The accident has happened on board My ship, and under My orders. It is for Me to make compensation.” He turned to the angry fishermen. “Come here, my men!” he said, in the Mhruxian dialect. “Tell me the weight of each sack. I saw you weighing them just now.”
+
+Then ensued a perfect Babel of noise, as the five natives explained, all screaming together, how the sailors had carried off the weights, and they had done what they could with whatever came handy.
+
+Two iron belaying-pins, three blocks, six holystones, four winch-handles, and a large hammer, were now carefully weighed, the Captain superintending and noting the results. But the matter did not seem to be settled, even then: an angry discussion followed, in which the sailors and the five natives all joined: and at last the Captain approached our tourists with a disconcerted look, which he tried to conceal under a laugh.
+
+===Chinese===
+老人把事情向船长解释了。
+
+「咱们凑钱赔了吧。」他末了补充道。「十镑就够了吧，我记得您是这么说的？」
+
+可船长一挥手，把这项提议推开了。
+
+「不，先生！」他以最盛大的派头说。「您会体谅*我*的，我确信；这几位是*我的*乘客。事故出在*我的*船上，且发生在*我的*号令之下。理当由*我*来赔偿。」他转向愤怒的渔民们。「过来，伙计们！」他用姆鲁克西语说。「告诉我每只口袋的重量。我方才看见你们称来着。」
+
+接着便响起一片巴别塔式的喧嚣：五个本地人齐声尖叫着解释，水手们如何搬走了砝码，他们又是如何用手边随便什么家什凑合的。
+
+两根铁系索栓、三个滑轮、六块磨甲板石、四根绞盘手柄，还有一把大铁锤，如今都被仔细过了秤，船长亲自监督并记下结果。可事情到这地步似乎还没了结：一场气冲冲的争论接踵而来，水手和五个本地人全都卷了进去：最后，船长走到我们的游客跟前，一脸窘态，又强笑着遮掩。
+
+===Original===
+“It’s an absurd difficulty,” he said. “Perhaps one of you gentlemen can suggest something. It seems they weighed the sacks two at a time!”
+
+“If they didn’t have five separate weighings, of course you can’t value them separately,” the youth hastily decided.
+
+“Let’s hear all about it,” was the old man’s more cautious remark.
+
+“They *did* have five separate weighings,” the Captain said, “but﻿—Well, it beats *me* entirely!” he added, in a sudden burst of candour. “Here’s the result. First and second sack weighed twelve pounds; second and third, thirteen and a half; third and fourth, eleven and a half; fourth and fifth, eight: and then they say they had only the large hammer left, and it took *three* sacks to weigh it down﻿—that’s the first, third and fifth﻿—and *they* weighed sixteen pounds. There, gentlemen! Did you ever hear anything like *that*?”
+
+The old man muttered under his breath “If only my sister were here!” and looked helplessly at his son. His son looked at the five natives. The five natives looked at the Captain. The Captain looked at nobody: his eyes were cast down, and he seemed to be saying softly to himself “Contemplate one another, gentlemen, if such be your good pleasure. *I* contemplate *Myself*!”
+
+===Chinese===
+「这是个荒唐的难题。」他说。「二位先生也许谁能出个主意。他们称口袋，看来是两个两个称的！」
+
+「既然他们没分五次单称，当然没法一样一样估。」年轻人急忙下了断语。
+
+「先听人家说完。」老人的话要审慎得多。
+
+「他们*确实*分五次称了，」船长说，「可是——唉，这可真把*我*难倒了！」他忽然坦白起来。「结果是这样。头两只口袋共重 12 磅；第二、第三只，13 磅半；第三、第四只，11 磅半；第四、第五只，8 磅：然后他们说只剩那把大铁锤了，得*三*只口袋才压得住它——是第一、第三、第五只——*它们*共重 16 磅。瞧，先生们！你们可曾听过这样的奇事？」
+
+老人低声咕哝了一句「我妹妹在这儿就好了！」，然后无可奈何地望着儿子。儿子望着那五个本地人。五个本地人望着船长。船长谁也不望：他两眼低垂，仿佛在对自己轻声说：「先生们尽可以彼此相顾，倘若这样能让诸位快意。*我*只凝视*我自己*！」
+
+## Knot V Oughts and Crosses / 乱结五 圈圈与叉叉
+
+===Original===
+> “Look here, upon this picture, and on this.”
+
+===Chinese===
+> 「瞧这儿，这一幅画，再瞧这一幅。」
+
+===Original===
+“And what made you choose the first train, Goosey?” said Mad Mathesis, as they got into the cab. “Couldn’t you count better than *that*?”
+
+“I took an extreme case,” was the tearful reply. “Our excellent preceptress always says ‘When in doubt, my dears, take an extreme case.’ And I *was* in doubt.”
+
+“Does it always succeed?” her aunt enquired.
+
+Clara sighed. “Not *always*,” she reluctantly admitted. “And I can’t make out why. One day she was telling the little girls﻿—they make such a noise at tea, you know﻿—‘The more noise you make, the less jam you will have, and vice versa.’ And I thought they wouldn’t know what ‘vice versa’ meant: so I explained it to them. I said ‘If you make an infinite noise, you’ll get no jam: and if you make no noise, you’ll get an infinite lot of jam.’ But our excellent preceptress said that wasn’t a good instance. *Why* wasn’t it?” she added plaintively.
+
+===Chinese===
+「那你干吗挑头一班火车呢，小鹅儿？」上马车时疯癫数学说。「你数数总不至于*那么*差吧？」
+
+「我取了一个极端情形。」对方含泪答道。「我们优秀的女学监总说：『有疑而难决时，孩子们，就取极端情形。』我当时*确实*有疑。」
+
+「那法子回灵吗？」姨母问。
+
+克拉拉叹了口气。「也*不是*回回都灵。」她勉勉强强地承认。「我也想不明白为什么。有一天她在训那些小女孩——她们喝茶时吵得要命，你知道——『闹得越响，果酱越少，反过来（vice versa）也一样。』我想她们准不懂『反过来』是什么意思：就给她们解释了。我说：『要是你们闹出无限的声响，就一点果酱也得不到：要是一点声响也不闹，就能得到无限多的果酱。』可我们优秀的女学监说这个例子不好。*为什么*不好呢？」她哀怨地加了一句。
+
+===Original===
+Her aunt evaded the question. “One sees certain objections to it,” she said. “But how did you work it with the Metropolitan trains? None of them go infinitely fast, I believe.”
+
+“I called them hares and tortoises,” Clara said﻿—a little timidly, for she dreaded being laughed at. “And I thought there couldn’t be so many hares as tortoises on the Line: so I took an extreme case﻿—one hare and an infinite number of tortoises.”
+
+“An extreme case, indeed,” her aunt remarked with admirable gravity: “and a most dangerous state of things!”
+
+“And I thought, if I went with a tortoise, there would be only *one* hare to meet: but if I went with the hare﻿—you know there were *crowds* of tortoises!”
+
+“It wasn’t a bad idea,” said the elder lady, as they left the cab, at the entrance of Burlington House. “You shall have another chance today. We’ll have a match in marking pictures.”
+
+===Chinese===
+姨母把这个话题岔了过去。「总有几处可挑剔的。」她说。「不过，都市铁路的火车你是怎么对付的？我相信它们没有一列跑得无限快。」
+
+「我把它们叫做兔子和乌龟。」克拉拉说——有点胆怯，因为她怕被人笑话。「我想这条线上兔子总不至于和乌龟一样多：所以就取了个极端情形——一只兔子，外加无限多只乌龟。」
+
+「好一个极端情形。」姨母以令人叹服的严肃说道：「而且是一番万分凶险的局事！」
+
+「于是我想，要是我跟着一只乌龟走，要遇到的兔子就只有*一只*：可要是我跟着兔子走——你知道，乌龟可是*成群结队*的！」
+
+「这主意不赖。」年长的女士说，这时她们已在伯灵顿府门口下了马车。「今天再给你一次机会。咱们来比赛给画打分。」
+
+===Original===
+Clara brightened up. “I should like to try again, very much,” she said. “I’ll take more care this time. How are we to play?”
+
+To this question Mad Mathesis made no reply: she was busy drawing lines down the margins of the catalogue. “See,” she said after a minute, “I’ve drawn three columns against the names of the pictures in the long room, and I want you to fill them with oughts and crosses﻿—crosses for good marks and oughts for bad. The first column is for choice of subject, the second for arrangement, the third for colouring. And these are the conditions of the match. You must give three crosses to two or three pictures. You must give two crosses to four or five﻿—”
+
+“Do you mean *only* two crosses?” said Clara. “Or may I count the three-cross pictures among the two-cross pictures?”
+
+“Of course you may,” said her aunt. “Anyone, that has *three* eyes, may be said to have *two* eyes, I suppose?”
+
+Clara followed her aunt’s dreamy gaze across the crowded gallery, half-dreading to find that there was a three-eyed person in sight.
+
+===Chinese===
+克拉拉眼睛一亮。「我很想再试一次。」她说。「这回我会更当心。怎么个比法？」
+
+对这个问题，疯癫数学未作回答：她正忙着沿图录的页边画线。「瞧，」过了一分钟她说，「我给长厅里那些画的名字旁边画了三栏，要你用圈圈和叉叉填满——叉叉是好分，圈圈是坏分。第一栏评选题，第二栏评布局，第三栏评着色。比赛的条件是：你必须给两幅或三幅画打三个叉。必须给四幅或五幅打两个叉——」
+
+「您是说*只*打两个叉吗？」克拉拉问。「还是说，打了三个叉的画也可以算进打两个叉的画里？」
+
+「当然可以。」姨母说。「随便哪个人，既然有*三*只眼睛，总也可以说是有*两*只眼睛的吧？」
+
+克拉拉顺着姨母悠悠然的目光扫过拥挤的展厅，提心吊胆，生怕视野里真有一个三只眼的人。
+
+===Original===
+“And you must give one cross to nine or ten.”
+
+“And which wins the match?” Clara asked, as she carefully entered these conditions on a blank leaf in her catalogue.
+
+“Whichever marks fewest pictures.”
+
+“But suppose we marked the same number?”
+
+“Then whichever uses most marks.”
+
+Clara considered. “I don’t think it’s much of a match,” she said. “I shall mark nine pictures, and give three crosses to three of them, two crosses to two more, and one cross each to all the rest.”
+
+“Will you, indeed?” said her aunt. “Wait till you’ve heard all the conditions, my impetuous child. You must give three oughts to one or two pictures, two oughts to three or four, and one ought to eight or nine. I don’t want you to be *too* hard on the R.A.’s.”
+
+===Chinese===
+「你还必须给九幅或十幅画各打一个叉。」
+
+「那谁算赢呢？」克拉拉问，一面把这些条件仔细记在图录的空白页上。
+
+「谁打的画最少。」
+
+「可要是我们打的数目一样呢？」
+
+「那就谁用的标记最多。」
+
+克拉拉想了想。「我看这比赛没多大意思。」她说。「我打九幅画：其中三幅各打三个叉，再两幅各打两个叉，其余的各打一个叉。」
+
+「是吗，真的吗？」姨母说。「且慢，我性急的孩子，还有条件没听完呢。你必须给一幅或两幅画打三个圈，给三幅或四幅打两个圈，给八幅或九幅各打一个圈。我不想让你对皇家美术学院院士们（R.A.）*太*刻薄。」
+
+===Original===
+Clara quite gasped as she wrote down all these fresh conditions. “It’s a great deal worse than Circulating Decimals!” she said. “But I’m determined to win, all the same!”
+
+Her aunt smiled grimly. “We can begin *here*,” she said, as they paused before a gigantic picture, which the catalogue informed them was the *Portrait of Lieutenant Brown, Mounted on His Favorite Elephant*.
+
+“He looks awfully conceited!” said Clara. “I don’t think he was the elephant’s favorite Lieutenant. What a hideous picture it is! And it takes up room enough for twenty!”
+
+“Mind what you say, my dear!” her aunt interposed. “It’s by an R.A.!”
+
+But Clara was quite reckless. “I don’t care who it’s by!” she cried. “And I shall give it three bad marks!”
+
+===Chinese===
+克拉拉一面记下这些新条件，一面直喘气。「这可比循环小数难缠多了！」她说。「不过我横下心要赢！」
+
+姨母冷冷一笑。「咱们可以*从这儿*开始。」她说。这时她们在一张巨画前停了下来——图录告诉她们，这是《布朗中尉骑其爱象肖像》。
+
+「他瞧着神气得不得了！」克拉拉说。「我看他可不是那头象所偏爱的中尉。多难看的一幅画！而且它一个就占了够挂二十幅的地方！」
+
+「说话当心，宝贝！」姨母插嘴道。「这可是皇家院士画的！」
+
+可克拉拉全豁出去了。「我才不管是画的！」她喊道。「我偏要给它打三个坏分！」
+
+===Original===
+Aunt and niece soon drifted away from each other in the crowd, and for the next half-hour Clara was hard at work, putting in marks and rubbing them out again, and hunting up and down for suitable pictures. This she found the hardest part of all. “I *can’t* find the one I want!” she exclaimed at last, almost crying with vexation.
+
+“What is it you want to find, my dear?” The voice was strange to Clara, but so sweet and gentle that she felt attracted to the owner of it, even before she had seen her; and when she turned, and met the smiling looks of two little old ladies, whose round dimpled faces, exactly alike, seemed never to have known a care, it was as much as she could do﻿—as she confessed to Aunt Mattie afterwards﻿—to keep herself from hugging them both.
+
+“I was looking for a picture,” she said, “that has a good subject﻿—and that’s well arranged﻿—but badly coloured.”
+
+===Chinese===
+姨母和外甥女很快便在人流中各自漂散，接下来半个钟头，克拉拉埋头苦干：打上标记，又擦掉重打，上上下下搜寻合适的画。她发现这是最难的一环。「我要的那幅*找*不着呀！」她终于喊了起来，急得几乎要哭。
+
+「你想找什么呀，亲爱的？」这声音克拉拉从没听见过，却那样甜美温柔，还没见着人，她就对声音的主人有了好感；待她转过身，迎上两位矮小老太太的盈盈笑脸——两张圆圆的、带酒涡的脸一模一样，仿佛从不知愁苦为何物——她后来向马蒂姨（Aunt Mattie）承认，她好不容易才克制住没把两位都搂进怀里。
+
+「我在找一幅画，」她说，「选题好——布局也好——就是着色糟。」
+
+===Original===
+The little old ladies glanced at each other in some alarm. “Calm yourself, my dear,” said the one who had spoken first, “and try to remember which it was. What *was* the subject?”
+
+“Was it an elephant, for instance?” the other sister suggested. They were still in sight of *Lieutenant Brown*.
+
+“I don’t know, indeed!” Clara impetuously replied. “You know it doesn’t matter a bit what the subject *is*, so long as it’s a good one!”
+
+Once more the sisters exchanged looks of alarm, and one of them whispered something to the other, of which Clara caught only the one word “mad.”
+
+===Chinese===
+两位矮小的老太太颇为惊慌地对视了一眼。「先静一静，亲爱的，」先开口的那位说，「好好想想到底是哪一幅。画的*是什么*来着？」
+
+「会不会是一头大象，比如说？」另一位姐妹提示道。她们此刻还望得见《布朗中尉》。
+
+「我真不知道！」克拉拉冲口而出。「要知道，画的是什么*根本*不要紧，只要画得好就行！」
+
+姐妹俩又一次惊慌地交换眼色，其中一个对另一个耳语了几句，克拉拉只听清了「疯」一个字。
+
+===Original===
+“They mean Aunt Mattie, of course,” she said to herself﻿—fancying, in her innocence, that London was like her native town, where everybody knew everybody else. “If you mean my aunt,” she added aloud, “she’s *there*﻿—just three pictures beyond *Lieutenant Brown*.”
+
+“Ah, well! Then you’d better go to her, my dear!” her new friend said, soothingly. “*She’ll* find you the picture you want. Goodbye, dear!”
+
+“Goodbye, dear!” echoed the other sister, “Mind you don’t lose sight of your aunt!” And the pair trotted off into another room, leaving Clara rather perplexed at their manner.
+
+“They’re real darlings!” she soliloquised. “I wonder why they pity me so!” And she wandered on, murmuring to herself “It must have two good marks, and﻿—”
+
+===Chinese===
+「她们说的当然是马蒂姨。」她自忖道——天真地以为伦敦同她家乡的小镇一样，人人相识。「要是你们说的是我姨母，」她扬声补了一句，「她*在那儿*——过了《布朗中尉》再数三幅就是。」
+
+「啊，原来如此！那你还是快到她那儿去吧，亲爱的！」新朋友抚慰地说。「*她*会帮你找到你要的那幅画的。再见，亲爱的！」
+
+「再见，亲爱的！」另一位姐妹应道，「千万别让姨母走丢了！」这一对碎步跑进另一个展厅，撇下克拉拉，对她们的态度颇为纳闷。
+
+「真是两位小可爱！」她自言自语。「真不明白她们干吗那么可怜我！」她又信步走去，口中喃喃：「它该有两个好分，还有——」
+
+## Knot VI Her Radiancy / 乱结六 光辉殿下
+
+===Original===
+> “One piecee thing that my have got,
+ 
+
+ Maskee1 that thing my no can do.
+ 
+
+ You talkee you no sabey what?
+ 
+
+ Bamboo.”
+
+===Chinese===
+> 「一——个东西俺的有，
+ 
+
+ 那件事俺做不来，管他（Maskee）[1]。
+ 
+
+ 你讲，你懂不懂啥？
+ 
+
+ 竹子。」
+
+===Original===
+They landed, and were at once conducted to the Palace. About halfway they were met by the Governor, who welcomed them in English﻿—a great relief to our travellers, whose guide could speak nothing but Kgovjnian.
+
+“I don’t half like the way they grin at us as we go by!” the old man whispered to his son. “And why do they say ‘Bamboo!’ so often?”
+
+“It alludes to a local custom,” replied the Governor, who had overheard the question. “Such persons as happen in any way to displease Her Radiancy are usually beaten with rods.”
+
+The old man shuddered. “A most objectional local custom!” he remarked with strong emphasis. “I wish we had never landed! Did you notice that black fellow, Norman, opening his great mouth at us? I verily believe he would like to eat us!”
+
+===Chinese===
+他们登了岸，随即被引往王宫。半路上，总督前来相迎，用英语向他们致意——这可让我们的旅行者大大松了口气，因为他们的向导只会说克格夫尼语。
+
+「他们走过时冲我们咧嘴笑，那样子我可一点也不喜欢！」老人对儿子耳语道。「还有，他们干吗动不动就喊『竹子』？」
+
+「那指的是本地的一种风俗。」无意间听到这话的总督答道。「凡是碰巧让光辉殿下有所不快的人，照例要用竹杖责打。」
+
+老人打了个寒噤。「最要不得的本地风俗！」他加重语气评点道。「真后悔上了岸！诺曼，你注意到那个黑人朝我们张大嘴巴了吗？我真心认为他想吃掉我们！」
+
+===Original===
+Norman appealed to the Governor, who was walking at his other side. “Do they often eat distinguished strangers here?” he said, in as indifferent a tone as he could assume.
+
+“Not often﻿—not ever!” was the welcome reply. “They are not good for it. Pigs we eat, for they are fat. This old man is thin.”
+
+“And thankful to be so!” muttered the elder traveller. “Beaten we shall be without a doubt. It’s a comfort to know it won’t be Beaten without the *B*! My dear boy, just look at the peacocks!”
+
+They were now walking between two unbroken lines of those gorgeous birds, each held in check, by means of a golden collar and chain, by a black slave, who stood well behind, so as not to interrupt the view of the glittering tail, with its network of rustling feathers and its hundred eyes.
+
+===Chinese===
+诺曼向他另一侧的总督求助。「这里的人常吃显赫的外乡人吗？」他尽量用一种满不在乎的语气说。
+
+「不常——从不！」这一回答深得人心。「不好吃。猪我们吃，因为肥。这老头瘦。」
+
+「瘦才谢天谢地呢！」年长的旅行者咕哝道。「挨打是免不了的了。不过好歹不会是 Beaten 去掉 *B*（变成 eaten——被吃掉）！亲爱的孩子，快看那些孔雀！」
+
+此刻他们正走在两列望不到头的华美孔雀之间，每只孔雀都由金项圈金链拴着，链子握在一名黑人奴隶手里，那人远远站在后面，免得挡住那闪闪发光的尾巴——羽网沙沙作响，缀着上百只眼睛。
+
+===Original===
+The Governor smiled proudly. “In your honour,” he said, “Her Radiancy has ordered up ten thousand additional peacocks. She will, no doubt, decorate you, before you go, with the usual Star and Feathers.”
+
+“It’ll be Star without the *S*!” faltered one of his hearers.
+
+“Come, come! Don’t lose heart!” said the other. “All this is full of charm for me.”
+
+“You are young, Norman,” sighed his father; “young and lighthearted. For me, it is Charm without the *C*.”
+
+“The old one is sad,” the Governor remarked with some anxiety. “He has, without doubt, effected some fearful crime?”
+
+===Chinese===
+总督自豪地笑了。「为向二位致敬，」他说，「光辉殿下已加拨了一万只孔雀。临行之前，她多半还要按惯例赐你们星章与翎饰。」
+
+「只怕那是 Star 去掉 *S*——焦油（tar）！」听者中有一位结结巴巴地说。
+
+「好了，好了！别泄气！」另一位说。「这一切在我眼里处处是魅力。」
+
+「你还年轻，诺曼。」他父亲叹道，「年轻，无忧无虑。对我来说，它是 Charm 去掉 *C*——伤害（harm）。」
+
+「老的这位心里难过。」总督不无焦虑地评点道。「他想必是犯下了什么可怕的罪行吧？」
+
+===Original===
+“But I haven’t!” the poor old gentleman hastily exclaimed. “Tell him I haven’t, Norman!”
+
+“He has not, as yet,” Norman gently explained. And the Governor repeated, in a satisfied tone, “Not as yet.”
+
+“Yours is a wondrous country!” the Governor resumed, after a pause. “Now here is a letter from a friend of mine, a merchant, in London. He and his brother went there a year ago, with a thousand pounds apiece; and on New-Year’s-day they had sixty thousand pounds between them!”
+
+“How did they do it?” Norman eagerly exclaimed. Even the elder traveller looked excited.
+
+The Governor handed him the open letter. “Anybody can do it, when once they know how,” so ran this oracular document. “We borrowed nought: we stole nought. We began the year with only a thousand pounds apiece: and last New-Year’s-day we had sixty thousand pounds between us﻿—sixty thousand golden sovereigns!”
+
+===Chinese===
+「可我没犯过呀！」可怜的老绅士急忙喊道。「告诉他我没犯过，诺曼！」
+
+「他至今不曾犯过。」诺曼委婉地解释。总督满意地重复道：「至今不曾。」
+
+「贵国真是个奇妙的国度！」总督停了片刻，又接着说。「我这儿有一封来信，出自我在伦敦的一位商人朋友。他和他兄弟一年前去了那里，每人带了一千镑；到元旦那天，两人名下竟有六万镑！」
+
+「他们是怎么做到的？」诺曼急切地喊道。连年长的旅行者也露出兴奋之色。
+
+总督把那封拆开的信递给他。「只要知道了窍门，谁都办得到。」这篇神谕般的文书如此写道。「我们分文未借：分文未偷。年初我们每人只有一千镑：到上一个元旦，我们两人名下已有六万镑——六万枚金光闪闪的沙弗林！」
+
+===Original===
+Norman looked grave and thoughtful as he handed back the letter. His father hazarded one guess. “Was it by gambling?”
+
+“A Kgovjnian never gambles,” said the Governor gravely, as he ushered them through the palace gates. They followed him in silence down a long passage, and soon found themselves in a lofty hall, lined entirely with peacocks’ feathers. In the centre was a pile of crimson cushions, which almost concealed the figure of Her Radiancy﻿—a plump little damsel, in a robe of green satin dotted with silver stars, whose pale round face lit up for a moment with a half-smile as the travellers bowed before her, and then relapsed into the exact expression of a wax doll, while she languidly murmured a word or two in the Kgovjnian dialect.
+
+The Governor interpreted. “Her Radiancy welcomes you. She notes the Impenetrable Placidity of the old one, and the Imperceptible Acuteness of the youth.”
+
+===Chinese===
+诺曼面色凝重、若有所思地把信交还。他父亲壮着胆子猜了一回。「是靠赌博？」
+
+「克格夫尼人从不赌博。」总督正色说道，一面引他们穿过宫门。他们默默随他走过一条长廊，很快便置身于一座高大的殿堂，四壁全以孔雀翎装饰。殿堂中央是一堆深红色的软垫，几乎把光辉殿下的身形整个埋住——那是一位丰满的小小少女，身披缀满银星的绿缎长袍；旅行者向她躬身时，她那张苍白的圆脸片刻间因一抹浅笑而亮了一下，随即又恢复成蜡娃娃般的精确表情，一面慵懒地用克格夫尼方言咕哝了一两个词。
+
+总督翻译道：「光辉殿下欢迎二位。她注意到老者的不可测度的恬静，与少年的不可察觉的敏锐。」
+
+===Original===
+Here the little potentate clapped her hands, and a troop of slaves instantly appeared, carrying trays of coffee and sweetmeats, which they offered to the guests, who had, at a signal from the Governor, seated themselves on the carpet.
+
+“Sugarplums!” muttered the old man. “One might as well be at a confectioner’s! Ask for a penny bun, Norman!”
+
+“Not so loud!” his son whispered. “Say something complimentary!” For the Governor was evidently expecting a speech.
+
+“We thank Her Exalted Potency,” the old man timidly began. “We bask in the light of her smile, which﻿—”
+
+“The words of old men are weak!” the Governor interrupted angrily. “Let the youth speak!”
+
+===Chinese===
+说到这里，小小的君王拍了拍手，一队奴隶立刻现身，捧着一盘盘咖啡和甜食，敬到宾客面前——宾客们已照总督的示意在地毯上落座。
+
+「糖李子！」老人咕哝道。「这跟坐在糖果店里有什么两样！问问有没有一便士的甜包，诺曼！」
+
+「小点声！」他儿子低语。「说点恭维话！」因为总督显然在等着听致辞。
+
+「我等感谢至尊神力陛下。」老人怯生生地开了头。「我等沐浴于她微笑的光辉之中，这光辉——」
+
+「老年人的言辞孱弱！」总督怒冲冲地打断。「让年轻的说话！」
+
+===Original===
+“Tell her,” cried Norman, in a wild burst of eloquence, “that, like two grasshoppers in a volcano, we are shrivelled up in the presence of Her Spangled Vehemence!”
+
+“It is well,” said the Governor, and translated this into Kgovjnian. “I am now to tell you,” he proceeded, “what Her Radiancy requires of you before you go. The yearly competition for the post of Imperial Scarf-maker is just ended; you are the judges. You will take account of the rate of work, the lightness of the scarves, and their warmth. Usually the competitors differ in one point only. Thus, last year, Fifi and Gogo made the same number of scarves in the trial-week, and they were equally light; but Fifi’s were twice as warm as Gogo’s and she was pronounced twice as good. But this year, woe is me, who can judge it? Three competitors are here, and they differ in all points! While you settle their claims, you shall be lodged, Her Radiancy bids me say, free of expense﻿—in the best dungeon, and abundantly fed on the best bread and water.”
+
+The old man groaned. “All is lost!” he wildly exclaimed. But Norman heeded him not: he had taken out his notebook, and was calmly jotting down the particulars.
+
+===Chinese===
+「告诉她，」诺曼在一阵狂放的雄辩中喊道，「如同火山口里的两只蚱蜢，我等在锦绣威焰陛下面前枯萎成尘！」
+
+「甚好。」总督说着，把这句译成了克格夫尼语。「现在我要告知二位，」他接着说，「临行之前光辉殿下对你们有何要求。一年一度的御用围巾师竞选刚刚结束；二位便是评审。你们要考虑做工的速度、围巾的轻便与保暖。通常参赛者们只在一点上有所不同。譬如去年，菲菲和戈戈在试赛周里织了同样数目的围巾，分量也相等；但菲菲的比戈戈的暖一倍，于是她被评为好一倍。可今年，天哪，谁来评呢？参赛者有三位，而且处处不同！在二位评断她们的高下期间，光辉殿下命我转告：食宿全免——住最好的地牢，上好的面包与清水管够。」
+
+老人呻吟起来。「全完了！」他狂乱地喊道。可诺曼没理会他：他已掏出笔记本，正从容地记下各项细节。
+
+===Original===
+“Three they be,” the Governor proceeded, “Lolo, Mimi, and Zuzu. Lolo makes 5 scarves while Mimi makes 2; but Zuzu makes 4 while Lolo makes 3! Again, so fairylike is Zuzu’s handiwork, 5 of her scarves weigh no more than one of Lolo’s; yet Mimi’s is lighter still﻿—5 of hers will but balance 3 of Zuzu’s! And for warmth one of Mimi’s is equal to 4 of Zuzu’s; yet one of Lolo’s is as warm as 3 of Mimi’s!”
+
+Here the little lady once more clapped her hands.
+
+“It is our signal of dismissal!” the Governor hastily said. “Pay Her Radiancy your farewell compliments﻿—and walk out backwards.”
+
+The walking part was all the elder tourist could manage. Norman simply said “Tell Her Radiancy we are transfixed by the spectacle of Her Serene Brilliance, and bid an agonized farewell to her Condensed Milkiness!”
+
+“Her Radiancy is pleased,” the Governor reported, after duly translating this. “She casts on you a glance from Her Imperial Eyes, and is confident that you will catch it!”
+
+===Chinese===
+「三位参赛者是，」总督继续道，「洛洛、米米和祖祖。洛洛织 5 条围巾的工夫，米米织 2 条；可祖祖织 4 条的工夫，洛洛只织 3 条！再者，祖祖的手艺轻灵如仙，她的 5 条还不抵洛洛 1 条的分量；而米米的更轻——她的 5 条才跟祖祖的 3 条相抵！论保暖，米米的 1 条顶祖祖的 4 条；而洛洛的 1 条又抵米米的 3 条！」
+
+说到这里，小女君又拍起手来。
+
+「这是我们告退的信号！」总督急忙说。「向光辉殿下致告别辞——然后倒退着走出去。」
+
+倒退这一半，年长的旅行者还勉强对付得了。诺曼则干脆说了一句：「告诉光辉殿下，我等为澄澈辉煌陛下的景象所震慑，谨向炼乳娘娘道一声肝肠寸断的告别！」
+
+「光辉殿下甚为满意。」总督如实翻译之后禀报道。「她以帝国之眼向二位投来一瞥，并深信你们必将接住！」
+
+===Original===
+“That I warrant we shall!” the elder traveller moaned to himself distractedly.
+
+Once more they bowed low, and then followed the Governor down a winding staircase to the Imperial Dungeon, which they found to be lined with coloured marble, lighted from the roof, and splendidly though not luxuriously furnished with a bench of polished malachite. “I trust you will not delay the calculation,” the Governor said, ushering them in with much ceremony. “I have known great inconvenience﻿—great and serious inconvenience﻿—result to those unhappy ones who have delayed to execute the commands of Her Radiancy! And on this occasion she is resolute: she says the thing must and shall be done: and she has ordered up ten thousand additional bamboos!” With these words he left them, and they heard him lock and bar the door on the outside.
+
+“I told you how it would end!” moaned the elder traveller, wringing his hands, and quite forgetting in his anguish that he had himself proposed the expedition, and had never predicted anything of the sort. “Oh that we were well out of this miserable business!”
+
+“Courage!” cried the younger cheerily. “*Haec olim meminisse juvabit!* The end of all this will be glory!”
+
+“Glory without the *L*!” was all the poor old man could say, as he rocked himself to and fro on the malachite bench. “Glory without the *L*!”
+
+===Chinese===
+「这个嘛，我担保接得住！」年长的旅行者心烦意乱地自怨自艾。
+
+他们再次深深鞠躬，随后随总督走下一道螺旋楼梯，来到帝国地牢。只见牢内四壁镶着彩色大理石，屋顶透光，陈设华贵而不奢靡：一条磨光的孔雀石长凳。「还望二位不要耽搁计算。」总督一面以繁文缛节引他们入内，一面说。「我见过的，凡迟迟不执行光辉殿下旨意的不幸之人，无不蒙受极大的不便——极大而且严重的不便！这一次她已下定决心：她说此事必须办到、也必将办到：她已加拨了一万根竹子！」说罢他便离去，两人听见他在外面锁门、上了门闩。
+
+「我说过会怎么收场吧！」年长的旅行者搓着手哀叹，悲痛之中全然忘了这一趟远征本是他自己提议的，而且他从未预言过任何诸如此类的结局。「唉，要是能从这件倒霉差事里脱身就好！」
+
+「勇气！」年轻的一个欢快地喊道。「*Haec olim meminisse juvabit!*（有朝一日，连回忆这个也会是甜蜜的！）这一切的结局将是荣耀！」
+
+「Glory 去掉 *L*（血淋淋，gory）！」可怜的老人坐在孔雀石长凳上前后摇晃，只会说这一句。「Glory 去掉 *L*！」
+
+## Knot VII Petty Cash / 乱结七 零用账
+
+===Original===
+> “Base is the slave that pays.”
+
+===Chinese===
+> 「付账的奴隶最卑贱。」
+
+===Original===
+“Aunt Mattie!”
+
+“My child?”
+
+“*Would* you mind writing it down at once? I shall be quite *certain* to forget it if you don’t!”
+
+“My dear, we really must wait till the cab stops. How can I possibly write anything in the midst of all this jolting?”
+
+“But *really* I shall be forgetting it!”
+
+Clara’s voice took the plaintive tone that her aunt never knew how to resist, and with a sigh the old lady drew forth her ivory tablets and prepared to record the amount that Clara had just spent at the confectioner’s shop. Her expenditure was always made out of her aunt’s purse, but the poor girl knew, by bitter experience, that sooner or later “Mad Mathesis” would expect an exact account of every penny that had gone, and she waited, with ill-concealed impatience, while the old lady turned the tablets over and over, till she had found the one headed “**Petty cash.**”
+
+===Chinese===
+「马蒂姨！」
+
+「我的孩子？」
+
+「您*能不能*这就把它记下来？您要不记，我*肯定*会忘掉的！」
+
+「亲爱的，总得等马车停稳呀。颠成这样，我怎么写字？」
+
+「可我*真的*要忘了呀！」
+
+克拉拉的嗓音带上了那种哀婉的调子，她姨母从来拿它没办法。老太太叹了口气，掏出象牙记事板，准备把克拉拉刚才在糕点店花掉的数目记下来。她的开销一向从姨母的钱袋里出，可这可怜的姑娘凭惨痛的经验知道，迟早「疯癫数学」会要她对花掉的每一便士报个分毫不差的账。老太太把记事板翻过来倒过去，她便怀着掩不住的焦灼等着，直到找出题着「**零用账**」的那一块。
+
+===Original===
+“Here’s the place,” she said at last, “and here we have yesterday’s luncheon duly entered. *One glass lemonade* (Why can’t you drink water, like me?) *three sandwiches* (They never put in half mustard enough. I told the young woman so, to her face; and she tossed her head﻿—like her impudence!) *and seven biscuits*. *Total one-and-twopence.* Well, now for today’s?”
+
+“One glass of lemonade﻿—” Clara was beginning to say, when suddenly the cab drew up, and a courteous railway-porter was handing out the bewildered girl before she had had time to finish her sentence.
+
+Her aunt pocketed the tablets instantly. “Business first,” she said: “petty cash﻿—which is a form of pleasure, whatever *you* may think﻿—afterwards.” And she proceeded to pay the driver, and to give voluminous orders about the luggage, quite deaf to the entreaties of her unhappy niece that she would enter the rest of the luncheon account. “My dear, you really must cultivate a more capacious mind!” was all the consolation she vouchsafed to the poor girl. “Are not the tablets of your memory wide enough to contain the record of one single luncheon?”
+
+“Not wide enough! Not half wide enough!” was the passionate reply.
+
+===Chinese===
+「在这儿呢。」她终于说道，「昨天的午餐也规规矩矩记着呢。*一杯柠檬水*（你干吗不能像我一样喝水？）*三块三明治*（芥末从来放不到一半的量。这话我当面对那年轻女店员说了；她还一扬头——好大的架子！）*七块饼干*。*合计一先令二便士。*好了，今天的呢？」
+
+「一杯柠檬水——」克拉拉刚要说，马车忽然停了，一位彬彬有礼的车站搬运工已趁她话没说完，把这位晕头转向的姑娘搀下了车。
+
+姨母立刻把记事板揣了起来。「正事要紧。」她说：「零用账——不管*你*怎么想，它也算一种乐事——回头再记。」接着她便付车钱、就行李絮絮叨叨地吩咐个没完，全然听不见那不幸的外甥女恳求她把午餐账的其余部分记下来的呼声。「亲爱的，你真得养成一个更宽广的头脑！」这是她施舍给可怜姑娘的全部安慰。「你那记忆的记事板，难道还容不下一顿午餐的账目？」
+
+「容不下！差得远呢！」这一句答话满含激情。
+
+===Original===
+The words came in aptly enough, but the voice was not that of Clara, and both ladies turned in some surprise to see who it was that had so suddenly struck into their conversation. A fat little old lady was standing at the door of a cab, helping the driver to extricate what seemed an exact duplicate of herself: it would have been no easy task to decide which was the fatter, or which looked the more good-humoured of the two sisters.
+
+“I tell you the cab-door isn’t half wide enough!” she repeated, as her sister finally emerged, somewhat after the fashion of a pellet from a popgun, and she turned to appeal to Clara. “Is it, dear?” she said, trying hard to bring a frown into a face that dimpled all over with smiles.
+
+“Some folks is too wide for ’em,” growled the cabdriver.
+
+“Don’t provoke me, man!” cried the little old lady, in what she meant for a tempest of fury. “Say another word and I’ll put you into the County Court, and sue you for a Habeas Corpus!” The cabman touched his hat, and marched off, grinning.
+
+===Chinese===
+这话接得倒是恰逢其时，可嗓音却不是克拉拉的。两位女士颇为诧异地转过身，看是谁这样突然插进了她们的谈话。一位胖乎乎的矮小老太太正站在一辆马车的门口，帮着车夫往外弄一个看上去跟她本人一模一样的人：这两姐妹谁更胖些、谁看上去脾气更好些，还真不好裁断。
+
+「我说，这车门就是差得远，不够宽！」她又重复了一遍——她妹妹终于钻了出来，那架势颇像气枪里射出的一粒弹丸——她转向克拉拉求援。「是不是呀，亲爱的？」她说，拼命想在一张笑涡四起的脸上挤出一点怒容。
+
+「有些人呐，就是太宽了。」车夫嘟囔道。
+
+「别惹我，你这家伙！」矮小的老太太喊道，那架势她本意是一场狂怒风暴。「再说一个字，我就把你告到郡法院，用人身保护令（Habeas Corpus）起诉你！」车夫碰了碰帽子，咧着嘴走开了。
+
+===Original===
+“Nothing like a little Law to cow the ruffians, my dear!” she remarked confidentially to Clara. “You saw how he quailed when I mentioned the Habeas Corpus? Not that I’ve any idea what it means, but it sounds very grand, doesn’t it?”
+
+“It’s very provoking,” Clara replied, a little vaguely.
+
+“Very!” the little old lady eagerly repeated. “And we’re very much provoked indeed. Aren’t we, sister?”
+
+“I never was so provoked in all my life!” the fatter sister assented, radiantly.
+
+By this time Clara had recognised her picture-gallery acquaintances, and, drawing her aunt aside, she hastily whispered her reminiscences. “I met them first in the Royal Academy﻿—and they were very kind to me﻿—and they were lunching at the next table to us, just now, you know﻿—and they tried to help me to find the picture I wanted﻿—and I’m sure they’re dear old things!”
+
+“Friends of yours, are they?” said Mad Mathesis. “Well, I like their looks. You can be civil to them, while I get the tickets. But do try and arrange your ideas a little more chronologically!”
+
+===Chinese===
+「治治这些粗坯，没有什么比一点法律更管用的了，亲爱的！」她推心置腹地对克拉拉说。「你看见我一提人身保护令，他就怂了吧？倒不是说我懂那是什么意思，可听着真气派，是不是？」
+
+「真让人生气。」克拉拉有点含糊地答道。
+
+「可不！」矮小的老太太热切地重复。「我们也确实气得很。是不是呀，妹妹？」
+
+「我活了这辈子，就没这么气过！」更胖的那位姐妹容光焕发地表了态。
+
+这时克拉拉已认出这两位画展上结识的熟人，便把姨母拉到一边，急急地耳语起旧事来。「我先是在皇家美术学院遇到她们——她们待我很好——方才她们就在我们隔壁桌吃午饭，您知道的——她们还想帮我找我要的那幅画——我敢说她们真是两位可亲的老宝贝！」
+
+「你的朋友，是吗？」疯癫数学说。「嗯，我瞧着也顺眼。你去跟她们寒暄，我去买车票。不过，拜托你把自己的想法按时间顺序理一理！」
+
+===Original===
+And so it came to pass that the four ladies found themselves seated side by side on the same bench waiting for the train, and chatting as if they had known one another for years.
+
+“Now this I call quite a remarkable coincidence!” exclaimed the smaller and more talkative of the two sisters﻿—the one whose legal knowledge had annihilated the cabdriver. “Not only that we should be waiting for the same train, and at the same station﻿—*that* would be curious enough﻿—but actually on the same day, and the same hour of the day! That’s what strikes *me* so forcibly!” She glanced at the fatter and more silent sister, whose chief function in life seemed to be to support the family opinion, and who meekly responded﻿—
+
+“And me too, sister!”
+
+“Those are not *independent* coincidences﻿—” Mad Mathesis was just beginning, when Clara ventured to interpose.
+
+“There’s no jolting here,” she pleaded meekly. “*Would* you mind writing it down now?”
+
+Out came the ivory tablets once more. “What was it, then?” said her aunt.
+
+===Chinese===
+于是事情就这样成了：四位女士并肩坐在同一条长椅上候车，聊得仿佛是多年的故交。
+
+「这个嘛，我可要称之为一个非同寻常的巧合！」两姐妹中个子较小、话较多的那位——就是那位凭法律知识把车夫打得落花流水的——喊道。「何止我们等的是同一班火车、在同一个车站——*这*已经够古怪的了——而且还是同一天、一天里的同一时刻！*我*就是对这一点感触尤深！」她瞟了一眼较胖、较沉默的那位姐妹——此人一生的主要职能似乎是拥护家庭舆论——后者温顺地应道——
+
+「还有我，姐姐！」
+
+「这些可不是*相互独立*的巧合——」疯癫数学正要开口，克拉拉壮着胆子插了进来。
+
+「这儿不颠。」她怯生生地恳求。「您*现在*能记下来吗？」
+
+象牙记事板又掏了出来。「那么，是什么来着？」姨母问。
+
+===Original===
+“One glass of lemonade, one sandwich, one biscuit﻿—Oh dear me!” cried poor Clara, the historical tone suddenly changing to a wail of agony.
+
+“Toothache?” said her aunt calmly, as she wrote down the items. The two sisters instantly opened their reticules and produced two different remedies for neuralgia, each marked “unequalled.”
+
+“It isn’t that!” said poor Clara. “Thank you very much. It’s only that I *can’t* remember how much I paid!”
+
+“Well, try and make it out, then,” said her aunt. “You’ve got yesterday’s luncheon to help you, you know. And here’s the luncheon we had the day before﻿—the first day we went to that shop﻿—*one glass lemonade*, *four sandwiches*, *ten biscuits*. *Total, one-and-fivepence.*” She handed the tablets to Clara, who gazed at them with eyes so dim with tears that she did not at first notice that she was holding them upside down.
+
+===Chinese===
+「一杯柠檬水，一块三明治，一块饼干——哎呀我的天！」可怜的克拉拉喊道，那背诵史书般的庄重口吻陡然变成一声痛苦的哀号。
+
+「牙疼？」姨母一面平静地记下各项，一面说。两位姐妹立刻打开手袋，掏出两种不同的神经痛药，一个上面都标着「无与伦比」。
+
+「不是那个！」可怜的克拉拉说。「多谢二位。只是我*想不起来*付了多少钱！」
+
+「那就想办法算出来嘛。」姨母说。「你有昨天的午餐可以参照，知道吗。这儿还有我们前天——头一回去那家店那天——的午餐：*一杯柠檬水*，*四块三明治*，*十块饼干*。*合计一先令五便士。*」她把记事板递给克拉拉，克拉拉含泪凝望，两眼朦胧得一开始都没发觉自己把板子拿倒了。
+
+===Original===
+The two sisters had been listening to all this with the deepest interest, and at this juncture the smaller one softly laid her hand on Clara’s arm.
+
+“Do you know, my dear,” she said coaxingly, “my sister and I are in the very same predicament! Quite identically the very same predicament! Aren’t we, sister?”
+
+“Quite identically and absolutely the very﻿—” began the fatter sister, but she was constructing her sentence on too large a scale, and the little one would not wait for her to finish it.
+
+“Yes, my dear,” she resumed; “we were lunching at the very same shop as you were﻿—and we had two glasses of lemonade and three sandwiches and five biscuits﻿—and neither of us has the least idea what we paid. Have we, sister?”
+
+“Quite identically and absolutely﻿—” murmured the other, who evidently considered that she was now a whole sentence in arrears, and that she ought to discharge one obligation before contracting any fresh liabilities; but the little lady broke in again, and she retired from the conversation a bankrupt.
+
+===Chinese===
+两姐妹一直怀着最浓厚的兴趣听着这一切，这时，小的那位轻轻把手搭在克拉拉臂上。
+
+「你可知道，亲爱的，」她哄劝道，「我妹妹和我正处在和你一模一样的困境里！不折不扣、一模一样的困境！是不是呀，妹妹？」
+
+「不折不扣、千真万确、极其——」胖的那位姐妹开了个头，可她造句的规模太大，小的那位等不及她说完。
+
+「是这样，亲爱的。」她接着说；「我们就在你们那家店吃的午饭——我们要了两杯柠檬水、三块三明治、五块饼干——我们俩谁也想不起来付了多少钱。是不是呀，妹妹？」
+
+「不折不扣、千真万确——」另一位喃喃地说。她显然认为自己此刻已经欠下整整一句的债，理应先清偿这笔旧债、再举新的；可小个子的女士又插了进来，她只得作为一个破产者退出了谈话。
+
+===Original===
+“*Would* you make it out for us, my dear?” pleaded the little old lady.
+
+“You can do Arithmetic, I trust?” her aunt said, a little anxiously, as Clara turned from one tablet to another, vainly trying to collect her thoughts. Her mind was a blank, and all human expression was rapidly fading out of her face.
+
+A gloomy silence ensued.
+
+===Chinese===
+「*能不能*替我们算出来呀，亲爱的？」矮小的老太太恳求道。
+
+「你会算术，我信得过吧？」姨母略带焦虑地说。克拉拉从一块记事板看到另一块，徒劳地想把思绪聚拢起来。她脑子里一片空白，人的一切表情正迅速从她脸上褪去。
+
+接着是一阵阴郁的沉默。
+
+## Knot VIII De Omnibus Rebus / 乱结八 论万物
+
+===Original===
+> “This little pig went to market:
+ 
+
+ This little pig stayed at home.”
+
+===Chinese===
+> 「这只小猪上集市，
+ 
+
+ 这只小猪待家里。」
+
+===Original===
+“By Her Radiancy’s express command,” said the Governor, as he conducted the travellers, for the last time, from the Imperial presence, “I shall now have the ecstasy of escorting you as far as the outer gate of the Military Quarter, where the agony of parting﻿—if indeed Nature can survive the shock﻿—must be endured! From that gate grurmstipths start every quarter of an hour, both ways﻿—”
+
+“Would you mind repeating that word?” said Norman. “Grurm﻿—?”
+
+“Grurmstipths,” the Governor repeated. “You call them omnibuses in England. They run both ways, and you can travel by one of them all the way down to the harbour.”
+
+The old man breathed a sigh of relief; four hours of courtly ceremony had wearied him, and he had been in constant terror lest something should call into use the ten thousand additional bamboos.
+
+===Chinese===
+「奉光辉殿下的明令，」总督一面最后一次引领两位旅行者离开皇宫，一面说，「我此刻将有幸护送诸位直到营区外门，在那门口，离别之痛——倘若天性还熬得过这打击的话——就必须忍受了！每隔一刻钟，便有格鲁姆斯特普斯从那道门向两个方向发车——」
+
+「劳驾，那个词再说一遍？」诺曼说。「格鲁姆——？」
+
+「格鲁姆斯特普斯（grurmstipths）。」总督重复道。「在英格兰，你们管它叫公共马车。它们两头对开，坐上其中一辆，可以一直坐到海港。」
+
+老人舒了一口气；四个钟头的宫廷仪节已使他疲惫不堪，而且他一直提心吊胆，唯恐有什么事会动用到那加拨的一万根竹子。
+
+===Original===
+In another minute they were crossing a large quadrangle, paved with marble, and tastefully decorated with a pigsty in each corner. Soldiers, carrying pigs, were marching in all directions: and in the middle stood a gigantic officer giving orders in a voice of thunder, which made itself heard above all the uproar of the pigs.
+
+“It is the Commander-in-Chief!” the Governor hurriedly whispered to his companions, who at once followed his example in prostrating themselves before the great man. The Commander gravely bowed in return. He was covered with gold lace from head to foot: his face wore an expression of deep misery: and he had a little black pig under each arm. Still the gallant fellow did his best, in the midst of the orders he was every moment issuing to his men, to bid a courteous farewell to the departing guests.
+
+“Farewell, oh old one﻿—carry these three to the South corner﻿—and farewell to thee, thou young one﻿—put this fat one on the top of the others in the Western sty﻿—may your shadows never be less﻿—woe is me, it is wrongly done! Empty out all the sties, and begin again!” And the soldier leant upon his sword, and wiped away a tear.
+
+===Chinese===
+不消一分钟，他们已走进一座铺着大理石的大四方院，四角各以一座猪圈点缀，雅致得很。士兵们抱着猪，正朝四面八方行进：院子中央立着一位魁伟的军官，用雷鸣般的嗓音发号施令，压过了群猪的一切喧嚷。
+
+「是总司令！」总督急忙对同伴耳语，同伴们立刻有样学样，在这位大人物面前拜伏下去。总司令庄严地鞠躬还礼。他从头到脚缀满金绦：脸上带着深重的凄苦：两臂各夹一头黑色小猪。即便如此，这位英武的汉子仍在一刻不停地对部下发令的间隙里，尽力向将行的贵宾殷勤道别。
+
+「别了，哦老先生——把这三头搬到南角——也与你相别，年轻人——把这只肥的搁到西圈的另外几只上面——愿诸位的影子永不缩短——天哪，我这又弄岔了！把圈里的猪统统倒腾出来，从头再来！」这位军人拄着剑，拭去一滴眼泪。
+
+===Original===
+“He is in distress,” the Governor explained as they left the court. “Her Radiancy has commanded him to place twenty-four pigs in those four sties, so that, as she goes round the court, she may always find the number in each sty nearer to ten than the number in the last.”
+
+“Does she call ten nearer to ten than nine is?” said Norman.
+
+“Surely,” said the Governor. “Her Radiancy would admit that ten is nearer to ten than nine is﻿—and also nearer than eleven is.”
+
+“Then I think it can be done,” said Norman.
+
+The Governor shook his head. “The Commander has been transferring them in vain for four months,” he said. “What hope remains? And Her Radiancy has ordered up ten thousand additional﻿—”
+
+“The pigs don’t seem to enjoy being transferred,” the old man hastily interrupted. He did not like the subject of bamboos.
+
+===Chinese===
+「他正陷于苦恼之中。」离开院子时总督解释道。「光辉殿下命他把二十四头猪放进那四个猪圈，使她绕院巡视时，总能发现每个圈里的猪数比上一个圈里的更接近十。」
+
+「那么，十比九更接近十，她也认吗？」诺曼说。
+
+「当然认。」总督说。「光辉殿下会承认，十比九更接近十——也比十一更接近十。」
+
+「那我看这事能办成。」诺曼说。
+
+总督摇头。「总司令白搬了四个月。」他说。「还有什么指望？光辉殿下已经下令加拨一万头猪——」
+
+「这些猪好像并不喜欢被搬来搬去。」老人急忙插话。他不喜欢竹子这个话题。
+
+===Original===
+“They are only *provisionally* transferred, you know,” said the Governor. “In most cases they are immediately carried back again: so they need not mind it. And all is done with the greatest care, under the personal superintendence of the Commander-in-Chief.”
+
+“Of course she would only go *once* round?” said Norman.
+
+“Alas, no!” sighed their conductor. “Round and round. Round and round. These are Her Radiancy’s own words. But oh, agony! Here is the outer gate, and we must part!” He sobbed as he shook hands with them, and the next moment was briskly walking away.
+
+“He *might* have waited to see us off!” said the old man, piteously.
+
+“And he needn’t have begun whistling the very *moment* he left us!” said the young one, severely. “But look sharp﻿—here are two what’s-his-names in the act of starting!”
+
+===Chinese===
+「要知道，它们只是被*暂时*搬动。」总督说。「大多数情况下，它们随即就被搬回原处：所以不必介意。而且一切都在总司令亲自监督之下，办得极其周到。」
+
+「她当然只绕*一*圈吧？」诺曼说。
+
+「唉，不是！」向导叹道。「一圈又一圈。一圈又一圈。这可是光辉殿下的原话。可是，天哪，痛煞人也！外门到了，我们必须分别了！」他一边同他们握手，一边呜咽，转眼间已轻快地走远了。
+
+「他*本来*可以等一等，送送我们的！」老人哀怨地说。
+
+「他也不至于一离开我们*就*吹起口哨来！」年轻人严厉地说。「不过快看——那边有两辆什么玩艺儿正要发车！」
+
+===Original===
+Unluckily, the sea-bound omnibus was full. “Never mind!” said Norman, cheerily. “We’ll walk on till the next one overtakes us.”
+
+They trudged on in silence, both thinking over the military problem, till they met an omnibus coming from the sea. The elder traveller took out his watch. “Just twelve minutes and a half since we started,” he remarked in an absent manner. Suddenly the vacant face brightened; the old man had an idea. “My boy!” he shouted, bringing his hand down upon Norman’s shoulder so suddenly as for a moment to transfer his centre of gravity beyond the base of support.
+
+Thus taken off his guard, the young man wildly staggered forwards, and seemed about to plunge into space: but in another moment he had gracefully recovered himself. “Problem in Precession and Nutation,” he remarked﻿—in tones where filial respect only just managed to conceal a shade of annoyance. “What is it?” he hastily added, fearing his father might have been taken ill. “Will you have some brandy?”
+
+“When will the next omnibus overtake us? When? When?” the old man cried, growing more excited every moment.
+
+Norman looked gloomy. “Give me time,” he said. “I must think it over.” And once more the travellers passed on in silence﻿—a silence only broken by the distant squeals of the unfortunate little pigs, who were still being provisionally transferred from sty to sty, under the personal superintendence of the Commander-in-Chief.
+
+===Chinese===
+不巧，开往海边的车满了。「不要紧！」诺曼兴致勃勃地说。「咱们接着走，等下一辆来追上我们。」
+
+两人默默前行，各自琢磨着那道军事难题，直到他们遇到一辆从海边驶来的车。年长的旅行者掏出怀表。「出发以来恰好十二分半钟。」他心不在焉地说。忽然，那张茫然的脸亮了起来；老人有了主意。「孩子！」他大喝一声，手掌猛地落在诺曼肩上，一时间竟把他的重心拍出了支承面之外。
+
+年轻人猝不及防，踉跄着朝前一冲，眼看要一头栽进虚空：但转眼间他又优雅地稳住了自己。「岁差与章动（Precession and Nutation）问题。」他说——语气里的孝敬勉强盖住了一丝懊恼。「怎么了？」他慌忙补上一句，生怕父亲病了。「要不要来点白兰地？」
+
+「下一辆车什么时候追上我们？什么时候？什么时候？」老人喊道，一刻比一刻激动。
+
+诺曼脸色阴沉。「给我点时间。」他说。「我得好好想想。」于是两位旅行者再度默默前行——这沉默只被远处那些不幸小猪的尖叫声打破，它们此刻仍在总司令亲自监督之下，被暂时地从一个猪圈搬往另一个猪圈。
+
 ## Knot IX A Serpent with Corners / 乱结九 带拐角的蛇
 
 ===Original===
@@ -151,6 +1455,212 @@ A bright idea struck him. “I’ll write a little essay on it,” he said.
 
 ===Chinese===
 「这里面*总有哪个地方*藏着谬误。」他睡意朦胧地咕哝着，把两条长腿往沙发上一伸。「我得再从头想一遍。」他闭上眼睛，好让注意力集中得更完美，此后个把钟头，他那缓慢而均匀的鼻息，一直见证着他正以何等审慎周密的思考，研究着这个问题的这一全新而令人困惑的侧面。
+
+## Knot X Chelsea Buns / 乱结十 切尔西甜包
+
+===Original===
+> “Yea, buns, and buns, and buns!”
+> — Old song
+
+===Chinese===
+> 「是啊，甜包，甜包，又是甜包！」
+> ——老歌
+
+===Original===
+“How very, very sad!” exclaimed Clara; and the eyes of the gentle girl filled with tears as she spoke.
+
+“Sad﻿—but very curious when you come to look at it arithmetically,” was her aunt’s less romantic reply. “Some of them have lost an arm in their country’s service, some a leg, some an ear, some an eye﻿—”
+
+“And some, perhaps, *all*!” Clara murmured dreamily, as they passed the long rows of weather-beaten heroes basking in the sun. “Did you notice that very old one, with a red face, who was drawing a map in the dust with his wooden leg, and all the others watching? I *think* it was a plan of a battle﻿—”
+
+===Chinese===
+「多么、多么悲惨啊！」克拉拉喊道；这位温柔姑娘的眼里一边说话一边涌上了泪水。
+
+「悲惨——可你要是用算术的眼光去看，它又非常有趣。」她姨母的回答可没那么伤感。「他们有的为国服役丢了胳膊，有的丢了腿，有的丢了耳朵，有的丢了眼睛——」
+
+「说不定还有的，四样*全*丢了！」克拉拉梦呓般地低声说，这时她们正走过一长排晒着太阳、饱经风霜的英雄。「你注意到那位红脸膛的老先生了吗？他正用木腿在尘土里画一张地图，旁人都在看。我*猜*那是一幅战役图——」
+
+===Original===
+“The battle of Trafalgar, no doubt,” her aunt interrupted, briskly.
+
+“Hardly that, I think,” Clara ventured to say. “You see, in that case, he couldn’t well be alive﻿—”
+
+“Couldn’t well be alive!” the old lady contemptuously repeated. “He’s as lively as you and me put together! Why, if drawing a map in the dust﻿—with one’s wooden leg﻿—doesn’t prove one to be alive, perhaps you’ll kindly mention what *does* prove it!”
+
+Clara did not see her way out of it. Logic had never been her forte.
+
+===Chinese===
+「毫无疑问，是特拉法尔加战役。」她姨母利落地打断道。
+
+「恐怕不是吧。」克拉拉大着胆子说。「您想啊，那样的话，他怎么还能活着——」
+
+「怎么还能活着！」老太太轻蔑地重复道。「他活得比你我都精神！哼，要是用木腿在尘土里画张地图还不算活着，那就请你行行好，说说看*什么*才算活着！」
+
+克拉拉找不出脱身之计。逻辑从来不是她的强项。
+
+===Original===
+“To return to the arithmetic,” Mad Mathesis resumed﻿—the eccentric old lady never let slip an opportunity of driving her niece into a calculation﻿—“what percentage do you suppose must have lost all four﻿—a leg, an arm, an eye, and an ear?”
+
+“How *can* I tell?” gasped the terrified girl. She knew well what was coming.
+
+“You can’t, of course, without data,” her aunt replied: “but I’m just going to give you﻿—”
+
+“Give her a Chelsea bun, Miss! That’s what most young ladies likes best!” The voice was rich and musical, and the speaker dexterously whipped back the snowy cloth that covered his basket, and disclosed a tempting array of the familiar square buns, joined together in rows, richly egged and browned, and glistening in the sun.
+
+===Chinese===
+「回到算术上来。」疯癫数学（Mad Mathesis）重新开了口——这位古怪的老太太从不肯放过任何把外甥女逼进一场计算的机会——「你猜，有多大比例的人必定四样俱全损——腿、胳膊、眼睛、耳朵？」
+
+「我*怎么*知道呀？」吓坏了的姑娘倒抽一口气。她太清楚接下来是什么了。
+
+「当然没法知道，没有数据嘛。」姨母答道：「不过我这就给你——」
+
+「给她一个切尔西甜包吧，小姐！年轻小姐们最稀罕这个了！」那嗓音圆润悦耳，说话的人麻利地掀开篮子上雪白的盖布，露出一排排诱人的、人们熟悉的方块甜包：连成长条，蛋浆丰润，烤得焦黄，在阳光里闪闪发亮。
+
+===Original===
+“No, sir! I shall give her nothing so indigestible! Be off!” The old lady waved her parasol threateningly: but nothing seemed to disturb the good-humour of the jolly old man, who marched on, chanting his melodious refrain:﻿—
+
+“Far too indigestible, my love!” said the old lady. “Percentages will agree with you ever so much better!”
+
+Clara sighed, and there was a hungry look in her eyes as she watched the basket lessening in the distance: but she meekly listened to the relentless old lady, who at once proceeded to count off the data on her fingers.
+
+“Say that 70 percent have lost an eye﻿—75 percent an ear﻿—80 percent an arm﻿—85 percent a leg﻿—that’ll do it beautifully. Now, my dear, what percentage, *at least*, must have lost all four?”
+
+===Chinese===
+「不要，先生！这么难消化的东西我可不能给她！走吧！」老太太扬起阳伞作势要打：但什么也搅不乱那位乐呵呵的老头的好兴致，他一路往前走，嘴里唱着他那旋律优美的叫卖调：——
+
+「太难消化了，我的宝贝！」老太太说。「百分比可就合你的胃口多了！」
+
+克拉拉叹了口气，望着篮子在远处越缩越小，眼里透着一副馋相：但她还是乖乖听着那位毫不留情的老太太的话——后者已经扳着手指头，把数据一一数了出来。
+
+「就说有 70％ 的人瞎了一只眼——75％ 聋了一只耳——80％ 断了一条胳膊——85％ 少了一条腿——这就齐了。好了，亲爱的，*至少*有多大比例的人必定四样俱全损？」
+
+===Original===
+No more conversation occurred﻿—unless a smothered exclamation of “Piping hot!” which escaped from Clara’s lips as the basket vanished round a corner could be counted as such﻿—until they reached the old Chelsea mansion, where Clara’s father was then staying, with his three sons and their old tutor.
+
+Balbus, Lambert, and Hugh had entered the house only a few minutes before them. They had been out walking, and Hugh had been propounding a difficulty which had reduced Lambert to the depths of gloom, and had even puzzled Balbus.
+
+“It changes from Wednesday to Thursday at midnight, doesn’t it?” Hugh had begun.
+
+“Sometimes,” said Balbus, cautiously.
+
+===Chinese===
+此后再无交谈——除非篮子消失在拐角时克拉拉嘴里漏出的那句压得低低的「滚烫的！」也算数——直到她们抵达切尔西老宅。克拉拉的父亲当时正带着三个儿子和他们的老家庭教师住在那里。
+
+巴尔布斯、兰伯特和休比她们早几分钟进门。他们出去散步了，路上休提出了一个难题，把兰伯特打进了忧郁的深渊，连巴尔布斯也被难住了。
+
+「星期三变星期四，是在半夜十二点变的，对吧？」休是这样开头的。
+
+「有时候是。」巴尔布斯谨慎地说。
+
+===Original===
+“Always,” said Lambert, decisively.
+
+“*Sometimes*,” Balbus gently insisted. “Six midnights out of seven, it changes to some other name.”
+
+“I meant, of course,” Hugh corrected himself, “when it *does* change from Wednesday to Thursday, it does it at midnight﻿—and *only* at midnight.”
+
+“Surely,” said Balbus. Lambert was silent.
+
+“Well, now, suppose it’s midnight here in Chelsea. Then it’s Wednesday *west* of Chelsea (say in Ireland or America) where midnight hasn’t arrived yet: and it’s Thursday *east* of Chelsea (say in Germany or Russia) where midnight has just passed by?”
+
+===Chinese===
+「永远是。」兰伯特斩钉截铁地说。
+
+「*有时候*。」巴尔布斯温和地坚持。「七个半夜里有六个，它变到的是别的名字。」
+
+「我当然是说，」休纠正自己，「在它*确实*从星期三变到星期四的时候，它是在半夜变的——而且*只在*半夜变。」
+
+「那是自然。」巴尔布斯说。兰伯特沉默了。
+
+「那么，现在假设此刻切尔西正是半夜。那么切尔西*以西*（比如爱尔兰或美洲）还是星期三，半夜还没到：切尔西*以东*（比如德国或俄国）已经是星期四，半夜刚刚过去，对吧？」
+
+===Original===
+“Surely,” Balbus said again. Even Lambert nodded this time.
+
+“But it isn’t midnight, anywhere else; so it can’t be changing from one day to another anywhere else. And yet, if Ireland and America and so on call it Wednesday, and Germany and Russia and so on call it Thursday, there *must* be some place﻿—not Chelsea﻿—that has different days on the two sides of it. And the worst of it is, the people *there* get their days in the wrong order: they’ve got Wednesday *east* of them, and Thursday *west*﻿—just as if their day had changed from Thursday to Wednesday!”
+
+“I’ve heard that puzzle before!” cried Lambert. “And I’ll tell you the explanation. When a ship goes round the world from east to west, we know that it loses a day in its reckoning: so that when it gets home, and calls its day Wednesday, it finds people here calling it Thursday, because we’ve had one more midnight than the ship has had. And when you go the other way round you gain a day.”
+
+===Chinese===
+「那是自然。」巴尔布斯又说了一遍。这次连兰伯特也点了头。
+
+「可别的地方都不是半夜；所以别的地方不可能正在从一天变到另一天。然而，倘若爱尔兰、美洲等地管这叫星期三，德国、俄国等地管这叫星期四，那就*必定*有某个地方——不是切尔西——它的两边是不同的日子。最糟的是，*那里*的人们的日子次序是颠倒的：他们的*东边*是星期三，*西边*是星期四——倒好像他们的日子是从星期四变到星期三似的！」
+
+「这个难题我以前听说过！」兰伯特喊道。「我来告诉你解释。一艘船自东向西环游世界时，我们知道它的日期计算会少一天：所以等它回到家，管那天叫星期三，却发现这里的人管它叫星期四，因为我们比船多经历了一个半夜。要是反着绕，你就多出一天。」
+
+===Original===
+“I know all that,” said Hugh, in reply to this not very lucid explanation: “but it doesn’t help me, because the ship hasn’t proper days. One way round, you get more than twenty-four hours to the day, and the other way you get less: so of course the names get wrong: but people that live on in one place always get twenty-four hours to the day.”
+
+“I suppose there *is* such a place,” Balbus said, meditatively, “though I never heard of it. And the people must find it very queer, as Hugh says, to have the old day *east* of them, and the new one *west*: because, when midnight comes round to them, with the new day in front of it and the old one behind it, one doesn’t see exactly what happens. I must think it over.”
+
+So they had entered the house in the state I have described﻿—Balbus puzzled, and Lambert buried in gloomy thought.
+
+===Chinese===
+「这些我都知道。」休回答这段不甚了了的解释说：「可它帮不了我，因为船上的日子本来就不正规。朝一个方向绕，一天超过二十四个小时；朝另一方向绕，又不足：名字当然会弄错：但一直住在同一个地方的人，每天总是满满二十四个小时。」
+
+「我想这样的地方*是*有的。」巴尔布斯若有所思地说，「尽管我从未听说过。而且正像休说的，那里的人一定觉得怪透了：旧日子在*东*，新日子在*西*：因为半夜转到他们那里时，新日子在前、旧日子在后，谁也说不清究竟发生了什么。我得好好想想。」
+
+于是他们进屋时便是我描述的那副光景——巴尔布斯满腹疑团，兰伯特沉浸在忧郁的思索里。
+
+===Original===
+“Yes, m’m, Master *is* at home, m’m,” said the stately old butler. (N.B.﻿—It is only a butler of experience who can manage a series of three M’s together, without any interjacent vowels.) “And the *ole* party is awaiting for you in the libery.”
+
+“I don’t like his calling your father an *old* party,” Mad Mathesis whispered to her niece, as they crossed the hall. And Clara had only just time to whisper in reply “he meant the *whole* party,” before they were ushered into the library, and the sight of the five solemn faces there assembled chilled her into silence.
+
+Her father sat at the head of the table, and mutely signed to the ladies to take the two vacant chairs, one on each side of him. His three sons and Balbus completed the party. Writing materials had been arranged round the table, after the fashion of a ghostly banquet: the butler had evidently bestowed much thought on the grim device. Sheets of quarto paper, each flanked by a pen on one side and a pencil on the other, represented the plates﻿—penwipers did duty for rolls of bread﻿—while ink-bottles stood in the places usually occupied by wineglasses. The pièce de resistance was a large green baize bag, which gave forth, as the old man restlessly lifted it from side to side, a charming jingle, as of innumerable golden guineas.
+
+===Chinese===
+「是的，太太（m'm），少爷*确实*在家，太太。」威严的老管家说。（注意——唯有经验老到的管家，才能把三个「m」一气连发，中间不夹一个元音。）「*老*家伙们正在书*房*里候着您呢。」
+
+「我不喜欢他把你们父亲称做*老*家伙（old party）。」穿过大厅时，疯癫数学对外甥女耳语道。克拉拉只来得及低声回一句「他说的是*一大家子*（whole party）」，便被引进了书房，只见五张庄严的面孔齐集一堂，顿时把她冻得出不了声。
+
+她父亲坐在上首，默然示意两位女士落座左右两把空椅。他的三个儿子加上巴尔布斯，凑齐了这一席。书写用具沿桌摆开，俨然一场幽灵的盛宴：管家显然在这阴森的布局上费了不少心思。一张张四开纸权充盘子，每张左右各侍立一支钢笔、一枝铅笔——擦笔布充作面包卷——墨水瓶则坐在通常留给酒杯的席位上。主菜是一只绿色粗呢大袋子，老人焦躁地把它从这边搬到那边，袋里发出一片悦耳的叮当声，仿佛装着数不清的金几尼。
+
+===Original===
+“Sister, daughter, sons﻿—and Balbus﻿—,” the old man began, so nervously, that Balbus put in a gentle “Hear, hear!” while Hugh drummed on the table with his fists. This disconcerted the unpractised orator. “Sister﻿—” he began again, then paused a moment, moved the bag to the other side, and went on with a rush, “I mean﻿—this being﻿—a critical occasion﻿—more or less﻿—being the year when one of my sons comes of age﻿—” he paused again in some confusion, having evidently got into the middle of his speech sooner than he intended: but it was too late to go back. “Hear, hear!” cried Balbus. “Quite so,” said the old gentleman, recovering his self-possession a little: “when first I began this annual custom﻿—my friend Balbus will correct me if I am wrong﻿—” (Hugh whispered “with a strap!” but nobody heard him except Lambert, who only frowned and shook his head at him) “﻿—this annual custom of giving each of my sons as many guineas as would represent his age﻿—it was a critical time﻿—so Balbus informed me﻿—as the ages of two of you were together equal to that of the third﻿—so on that occasion I made a speech﻿—” He paused so long that Balbus thought it well to come to the rescue with the words “It was a most﻿—” but the old man checked him with a warning look: “yes, made a speech,” he repeated. “A few years after that, Balbus pointed out﻿—I say pointed out﻿—” (“Hear, hear”! cried Balbus. “Quite so,” said the grateful old man.) “﻿—that it was *another* critical occasion. The ages of two of you were together *double* that of the third. So I made another speech﻿—another speech. And now again it’s a critical occasion﻿—so Balbus says﻿—and I am making﻿—” (Here Mad Mathesis pointedly referred to her watch) “all the haste I can!” the old man cried, with wonderful presence of mind. “Indeed, sister, I’m coming to the point now! The number of years that have passed since that first occasion is just two-thirds of the number of guineas I then gave you. Now, my boys, calculate your ages from the data, and you shall have the money!”
+
+===Chinese===
+「妹妹，女儿，儿子们——还有巴尔布斯——」老人开口了，紧张得很，巴尔布斯便温声捧了一句「说得好，说得好」，休则用双拳在桌上敲起了鼓点。这下子把这位缺乏演练的演说家敲慌了神。「妹妹——」他重新起头，顿了一顿，把袋子挪到另一边，又一口气冲下去，「我是说——眼下这个——紧要关头——或多或少——正赶上我哪个儿子成年的一年——」他又窘迫地停住，显然比原计划提前闯进了演说的中段：可是回头已经来不及了。「说得好，说得好！」巴尔布斯喊道。「正是如此。」老绅士稍稍恢复了一点镇定：「当年我初次立下这个一年一度的惯例——倘若我说错了，我的朋友巴尔布斯会纠正我——」（休低声接了半句「用皮带抽！」幸好除了兰伯特谁也没听见，而兰伯特只朝他皱眉摇头）「——这个一年一度的惯例：给我每个儿子若干几尼，数目恰等于他的岁数——那年正是紧要关头——巴尔布斯这么告诉我的——因为你们中有两个的年龄加起来恰等于第三个的——所以在那个场合我发表了一篇演说——」他停顿得太久，巴尔布斯觉得该救个场，刚说了个「那真是一篇最——」，老人一个警告的眼色止住了他：「对，发表了一篇演说。」他重复道。「又过了几年，巴尔布斯指了出来——我说，指了出来——」（「说得好，说得好！」巴尔布斯喊道。「正是如此。」感激的老先生说。）「——说那*又*是一个紧要关头。你们中有两个的年龄加起来恰是第三个的*两倍*。于是我又发表了一篇演说——又一篇演说。而如今又到了紧要关头——巴尔布斯这么说——而我正在——」（这时疯癫数学意味深长地看了看表）「竭尽全力地快说！」老人喊道，镇定得惊人。「真的，妹妹，我这就说到正题了！自那头一个场合以来逝去的年数，恰好是我当年给你的几尼数的三分之二。好了，孩子们，根据这些数据算出你们的年龄，钱就是你们的了！」
+
+===Original===
+“But we *know* our ages!” cried Hugh.
+
+“Silence, sir!” thundered the old man, rising to his full height (he was exactly five-foot five) in his indignation. “I say you must use the data only! You mustn’t even assume *which* it is that comes of age!” He clutched the bag as he spoke, and with tottering steps (it was about as much as he could do to carry it) he left the room.
+
+“And *you* shall have a similar *cadeau*,” the old lady whispered to her niece, “when you’ve calculated that percentage!” And she followed her brother.
+
+Nothing could exceed the solemnity with which the old couple had risen from the table, and yet was it﻿—was it a *grin* with which the father turned away from his unhappy sons? Could it be﻿—could it be a *wink* with which the aunt abandoned her despairing niece? And were those﻿—were those sounds of suppressed *chuckling* which floated into the room, just before Balbus (who had followed them out) closed the door? Surely not: and yet the butler told the cook﻿—but no, that was merely idle gossip, and I will not repeat it.
+
+===Chinese===
+「可我们*本来就知道*自己的年龄呀！」休喊道。
+
+「住口，先生！」老人雷霆大怒，把身高挺到了极限（他整整五英尺五英寸）。「我说了，你们只许用数据！甚至连成年的是*哪一个*都不许假定！」他一面说，一面攥起袋子，迈着踉跄的脚步（扛着它几乎已经竭尽全力）出了房间。
+
+「等算出了那个百分比，*你*也会有一份类似的*礼物*（cadeau）。」老太太对外甥女耳语道，随即跟上了她兄弟。
+
+老两口离席时的庄重无以复加，然而那是不是——那是不是父亲背过不幸的儿子们时嘴角的一丝*坏笑*？那会不会——那会不会是姨母抛下绝望的外甥女时眨的一下*眼色*？还有那几声——那几声刚刚飘进房里、在巴尔布斯（他跟了出去）关上门之前响起的、强压着的*窃笑*，又是怎么回事？当然不是：可是管家对厨娘说过——罢了，那不过是闲话，我不重复了。
+
+===Original===
+The shades of evening granted their unuttered petition, and “closed not o’er” them (for the butler brought in the lamp): the same obliging shades left them a “lonely bark” (the wail of a dog, in the backyard, baying the moon) for “awhile”: but neither “morn, alas,” (nor any other epoch) seemed likely to “restore” them﻿—to that peace of mind which had once been theirs ere ever these problems had swooped upon them, and crushed them with a load of unfathomable mystery!
+
+“It’s hardly fair,” muttered Hugh, “to give us such a jumble as this to work out!”
+
+“Fair?” Clara echoed, bitterly. “Well!”
+
+And to all my readers I can but repeat the last words of gentle Clara﻿—
+
+Farewell!
+
+===Chinese===
+暮色的暗影应允了他们无言的祈求，却并未「把他们笼罩」（因为管家端进了灯来）：同样殷勤的暗影还留给他们一叶「孤舟」的哀音（后院里一只狗对着月亮的悲号）「片刻」：然而无论是「清晨，唉」（还是别的任何时辰），看来都不大可能「归还」他们——归还那一度属于他们的心境安宁，在这些难题扑到他们头上、用一堆深不可测的谜团把他们压垮之前！
+
+「这也太不公平了。」休咕哝道，「给我们出这么一锅乱麻来解！」
+
+「公平？」克拉拉辛酸地应了一声。「哼！」
+
+而对全体读者，我只能说一句温柔克拉拉的最后遗言——
+
+别了！
 
 ## Appendix / 附录
 
@@ -1307,540 +2817,6 @@ I take this opportunity of thanking those who have sent, along with their answer
 ===Chinese===
 借此机会，谨向那些随乱结十的答案一并寄来惋惜之情的读者致谢——惋惜乱结不再有续篇，或请我收回完结的决定。他们的好意令我感念至深；但我想，把这场至多不过是跛脚的尝试就此收束，仍是最明智的。「一首古歌绷紧的诗行」超出了我的音域；而我的那些木偶，既不曾分明地*活在*我的生活里（像我现在面对的诸君这样），也不曾（像爱丽丝和素甲鱼那样）分明地*置身*其外。可是，亲爱的读者，至少让我在搁笔之际这样遐想：我将带着你那张看不见的脸上的一抹道别微笑、你那只我从未握过的手上的一次温存道别，一同走进我此后沉寂的生活！那么，晚安！离别是这样甜蜜的忧伤，我要一遍遍说「晚安！」直到天亮。
 
-## Knot X Chelsea Buns / 乱结十 切尔西甜包
-
-===Original===
-> “Yea, buns, and buns, and buns!”
-> — Old song
-
-===Chinese===
-> 「是啊，甜包，甜包，又是甜包！」
-> ——老歌
-
-===Original===
-“How very, very sad!” exclaimed Clara; and the eyes of the gentle girl filled with tears as she spoke.
-
-“Sad﻿—but very curious when you come to look at it arithmetically,” was her aunt’s less romantic reply. “Some of them have lost an arm in their country’s service, some a leg, some an ear, some an eye﻿—”
-
-“And some, perhaps, *all*!” Clara murmured dreamily, as they passed the long rows of weather-beaten heroes basking in the sun. “Did you notice that very old one, with a red face, who was drawing a map in the dust with his wooden leg, and all the others watching? I *think* it was a plan of a battle﻿—”
-
-===Chinese===
-「多么、多么悲惨啊！」克拉拉喊道；这位温柔姑娘的眼里一边说话一边涌上了泪水。
-
-「悲惨——可你要是用算术的眼光去看，它又非常有趣。」她姨母的回答可没那么伤感。「他们有的为国服役丢了胳膊，有的丢了腿，有的丢了耳朵，有的丢了眼睛——」
-
-「说不定还有的，四样*全*丢了！」克拉拉梦呓般地低声说，这时她们正走过一长排晒着太阳、饱经风霜的英雄。「你注意到那位红脸膛的老先生了吗？他正用木腿在尘土里画一张地图，旁人都在看。我*猜*那是一幅战役图——」
-
-===Original===
-“The battle of Trafalgar, no doubt,” her aunt interrupted, briskly.
-
-“Hardly that, I think,” Clara ventured to say. “You see, in that case, he couldn’t well be alive﻿—”
-
-“Couldn’t well be alive!” the old lady contemptuously repeated. “He’s as lively as you and me put together! Why, if drawing a map in the dust﻿—with one’s wooden leg﻿—doesn’t prove one to be alive, perhaps you’ll kindly mention what *does* prove it!”
-
-Clara did not see her way out of it. Logic had never been her forte.
-
-===Chinese===
-「毫无疑问，是特拉法尔加战役。」她姨母利落地打断道。
-
-「恐怕不是吧。」克拉拉大着胆子说。「您想啊，那样的话，他怎么还能活着——」
-
-「怎么还能活着！」老太太轻蔑地重复道。「他活得比你我都精神！哼，要是用木腿在尘土里画张地图还不算活着，那就请你行行好，说说看*什么*才算活着！」
-
-克拉拉找不出脱身之计。逻辑从来不是她的强项。
-
-===Original===
-“To return to the arithmetic,” Mad Mathesis resumed﻿—the eccentric old lady never let slip an opportunity of driving her niece into a calculation﻿—“what percentage do you suppose must have lost all four﻿—a leg, an arm, an eye, and an ear?”
-
-“How *can* I tell?” gasped the terrified girl. She knew well what was coming.
-
-“You can’t, of course, without data,” her aunt replied: “but I’m just going to give you﻿—”
-
-“Give her a Chelsea bun, Miss! That’s what most young ladies likes best!” The voice was rich and musical, and the speaker dexterously whipped back the snowy cloth that covered his basket, and disclosed a tempting array of the familiar square buns, joined together in rows, richly egged and browned, and glistening in the sun.
-
-===Chinese===
-「回到算术上来。」疯癫数学（Mad Mathesis）重新开了口——这位古怪的老太太从不肯放过任何把外甥女逼进一场计算的机会——「你猜，有多大比例的人必定四样俱全损——腿、胳膊、眼睛、耳朵？」
-
-「我*怎么*知道呀？」吓坏了的姑娘倒抽一口气。她太清楚接下来是什么了。
-
-「当然没法知道，没有数据嘛。」姨母答道：「不过我这就给你——」
-
-「给她一个切尔西甜包吧，小姐！年轻小姐们最稀罕这个了！」那嗓音圆润悦耳，说话的人麻利地掀开篮子上雪白的盖布，露出一排排诱人的、人们熟悉的方块甜包：连成长条，蛋浆丰润，烤得焦黄，在阳光里闪闪发亮。
-
-===Original===
-“No, sir! I shall give her nothing so indigestible! Be off!” The old lady waved her parasol threateningly: but nothing seemed to disturb the good-humour of the jolly old man, who marched on, chanting his melodious refrain:﻿—
-
-“Far too indigestible, my love!” said the old lady. “Percentages will agree with you ever so much better!”
-
-Clara sighed, and there was a hungry look in her eyes as she watched the basket lessening in the distance: but she meekly listened to the relentless old lady, who at once proceeded to count off the data on her fingers.
-
-“Say that 70 percent have lost an eye﻿—75 percent an ear﻿—80 percent an arm﻿—85 percent a leg﻿—that’ll do it beautifully. Now, my dear, what percentage, *at least*, must have lost all four?”
-
-===Chinese===
-「不要，先生！这么难消化的东西我可不能给她！走吧！」老太太扬起阳伞作势要打：但什么也搅不乱那位乐呵呵的老头的好兴致，他一路往前走，嘴里唱着他那旋律优美的叫卖调：——
-
-「太难消化了，我的宝贝！」老太太说。「百分比可就合你的胃口多了！」
-
-克拉拉叹了口气，望着篮子在远处越缩越小，眼里透着一副馋相：但她还是乖乖听着那位毫不留情的老太太的话——后者已经扳着手指头，把数据一一数了出来。
-
-「就说有 70％ 的人瞎了一只眼——75％ 聋了一只耳——80％ 断了一条胳膊——85％ 少了一条腿——这就齐了。好了，亲爱的，*至少*有多大比例的人必定四样俱全损？」
-
-===Original===
-No more conversation occurred﻿—unless a smothered exclamation of “Piping hot!” which escaped from Clara’s lips as the basket vanished round a corner could be counted as such﻿—until they reached the old Chelsea mansion, where Clara’s father was then staying, with his three sons and their old tutor.
-
-Balbus, Lambert, and Hugh had entered the house only a few minutes before them. They had been out walking, and Hugh had been propounding a difficulty which had reduced Lambert to the depths of gloom, and had even puzzled Balbus.
-
-“It changes from Wednesday to Thursday at midnight, doesn’t it?” Hugh had begun.
-
-“Sometimes,” said Balbus, cautiously.
-
-===Chinese===
-此后再无交谈——除非篮子消失在拐角时克拉拉嘴里漏出的那句压得低低的「滚烫的！」也算数——直到她们抵达切尔西老宅。克拉拉的父亲当时正带着三个儿子和他们的老家庭教师住在那里。
-
-巴尔布斯、兰伯特和休比她们早几分钟进门。他们出去散步了，路上休提出了一个难题，把兰伯特打进了忧郁的深渊，连巴尔布斯也被难住了。
-
-「星期三变星期四，是在半夜十二点变的，对吧？」休是这样开头的。
-
-「有时候是。」巴尔布斯谨慎地说。
-
-===Original===
-“Always,” said Lambert, decisively.
-
-“*Sometimes*,” Balbus gently insisted. “Six midnights out of seven, it changes to some other name.”
-
-“I meant, of course,” Hugh corrected himself, “when it *does* change from Wednesday to Thursday, it does it at midnight﻿—and *only* at midnight.”
-
-“Surely,” said Balbus. Lambert was silent.
-
-“Well, now, suppose it’s midnight here in Chelsea. Then it’s Wednesday *west* of Chelsea (say in Ireland or America) where midnight hasn’t arrived yet: and it’s Thursday *east* of Chelsea (say in Germany or Russia) where midnight has just passed by?”
-
-===Chinese===
-「永远是。」兰伯特斩钉截铁地说。
-
-「*有时候*。」巴尔布斯温和地坚持。「七个半夜里有六个，它变到的是别的名字。」
-
-「我当然是说，」休纠正自己，「在它*确实*从星期三变到星期四的时候，它是在半夜变的——而且*只在*半夜变。」
-
-「那是自然。」巴尔布斯说。兰伯特沉默了。
-
-「那么，现在假设此刻切尔西正是半夜。那么切尔西*以西*（比如爱尔兰或美洲）还是星期三，半夜还没到：切尔西*以东*（比如德国或俄国）已经是星期四，半夜刚刚过去，对吧？」
-
-===Original===
-“Surely,” Balbus said again. Even Lambert nodded this time.
-
-“But it isn’t midnight, anywhere else; so it can’t be changing from one day to another anywhere else. And yet, if Ireland and America and so on call it Wednesday, and Germany and Russia and so on call it Thursday, there *must* be some place﻿—not Chelsea﻿—that has different days on the two sides of it. And the worst of it is, the people *there* get their days in the wrong order: they’ve got Wednesday *east* of them, and Thursday *west*﻿—just as if their day had changed from Thursday to Wednesday!”
-
-“I’ve heard that puzzle before!” cried Lambert. “And I’ll tell you the explanation. When a ship goes round the world from east to west, we know that it loses a day in its reckoning: so that when it gets home, and calls its day Wednesday, it finds people here calling it Thursday, because we’ve had one more midnight than the ship has had. And when you go the other way round you gain a day.”
-
-===Chinese===
-「那是自然。」巴尔布斯又说了一遍。这次连兰伯特也点了头。
-
-「可别的地方都不是半夜；所以别的地方不可能正在从一天变到另一天。然而，倘若爱尔兰、美洲等地管这叫星期三，德国、俄国等地管这叫星期四，那就*必定*有某个地方——不是切尔西——它的两边是不同的日子。最糟的是，*那里*的人们的日子次序是颠倒的：他们的*东边*是星期三，*西边*是星期四——倒好像他们的日子是从星期四变到星期三似的！」
-
-「这个难题我以前听说过！」兰伯特喊道。「我来告诉你解释。一艘船自东向西环游世界时，我们知道它的日期计算会少一天：所以等它回到家，管那天叫星期三，却发现这里的人管它叫星期四，因为我们比船多经历了一个半夜。要是反着绕，你就多出一天。」
-
-===Original===
-“I know all that,” said Hugh, in reply to this not very lucid explanation: “but it doesn’t help me, because the ship hasn’t proper days. One way round, you get more than twenty-four hours to the day, and the other way you get less: so of course the names get wrong: but people that live on in one place always get twenty-four hours to the day.”
-
-“I suppose there *is* such a place,” Balbus said, meditatively, “though I never heard of it. And the people must find it very queer, as Hugh says, to have the old day *east* of them, and the new one *west*: because, when midnight comes round to them, with the new day in front of it and the old one behind it, one doesn’t see exactly what happens. I must think it over.”
-
-So they had entered the house in the state I have described﻿—Balbus puzzled, and Lambert buried in gloomy thought.
-
-===Chinese===
-「这些我都知道。」休回答这段不甚了了的解释说：「可它帮不了我，因为船上的日子本来就不正规。朝一个方向绕，一天超过二十四个小时；朝另一方向绕，又不足：名字当然会弄错：但一直住在同一个地方的人，每天总是满满二十四个小时。」
-
-「我想这样的地方*是*有的。」巴尔布斯若有所思地说，「尽管我从未听说过。而且正像休说的，那里的人一定觉得怪透了：旧日子在*东*，新日子在*西*：因为半夜转到他们那里时，新日子在前、旧日子在后，谁也说不清究竟发生了什么。我得好好想想。」
-
-于是他们进屋时便是我描述的那副光景——巴尔布斯满腹疑团，兰伯特沉浸在忧郁的思索里。
-
-===Original===
-“Yes, m’m, Master *is* at home, m’m,” said the stately old butler. (N.B.﻿—It is only a butler of experience who can manage a series of three M’s together, without any interjacent vowels.) “And the *ole* party is awaiting for you in the libery.”
-
-“I don’t like his calling your father an *old* party,” Mad Mathesis whispered to her niece, as they crossed the hall. And Clara had only just time to whisper in reply “he meant the *whole* party,” before they were ushered into the library, and the sight of the five solemn faces there assembled chilled her into silence.
-
-Her father sat at the head of the table, and mutely signed to the ladies to take the two vacant chairs, one on each side of him. His three sons and Balbus completed the party. Writing materials had been arranged round the table, after the fashion of a ghostly banquet: the butler had evidently bestowed much thought on the grim device. Sheets of quarto paper, each flanked by a pen on one side and a pencil on the other, represented the plates﻿—penwipers did duty for rolls of bread﻿—while ink-bottles stood in the places usually occupied by wineglasses. The pièce de resistance was a large green baize bag, which gave forth, as the old man restlessly lifted it from side to side, a charming jingle, as of innumerable golden guineas.
-
-===Chinese===
-「是的，太太（m'm），少爷*确实*在家，太太。」威严的老管家说。（注意——唯有经验老到的管家，才能把三个「m」一气连发，中间不夹一个元音。）「*老*家伙们正在书*房*里候着您呢。」
-
-「我不喜欢他把你们父亲称做*老*家伙（old party）。」穿过大厅时，疯癫数学对外甥女耳语道。克拉拉只来得及低声回一句「他说的是*一大家子*（whole party）」，便被引进了书房，只见五张庄严的面孔齐集一堂，顿时把她冻得出不了声。
-
-她父亲坐在上首，默然示意两位女士落座左右两把空椅。他的三个儿子加上巴尔布斯，凑齐了这一席。书写用具沿桌摆开，俨然一场幽灵的盛宴：管家显然在这阴森的布局上费了不少心思。一张张四开纸权充盘子，每张左右各侍立一支钢笔、一枝铅笔——擦笔布充作面包卷——墨水瓶则坐在通常留给酒杯的席位上。主菜是一只绿色粗呢大袋子，老人焦躁地把它从这边搬到那边，袋里发出一片悦耳的叮当声，仿佛装着数不清的金几尼。
-
-===Original===
-“Sister, daughter, sons﻿—and Balbus﻿—,” the old man began, so nervously, that Balbus put in a gentle “Hear, hear!” while Hugh drummed on the table with his fists. This disconcerted the unpractised orator. “Sister﻿—” he began again, then paused a moment, moved the bag to the other side, and went on with a rush, “I mean﻿—this being﻿—a critical occasion﻿—more or less﻿—being the year when one of my sons comes of age﻿—” he paused again in some confusion, having evidently got into the middle of his speech sooner than he intended: but it was too late to go back. “Hear, hear!” cried Balbus. “Quite so,” said the old gentleman, recovering his self-possession a little: “when first I began this annual custom﻿—my friend Balbus will correct me if I am wrong﻿—” (Hugh whispered “with a strap!” but nobody heard him except Lambert, who only frowned and shook his head at him) “﻿—this annual custom of giving each of my sons as many guineas as would represent his age﻿—it was a critical time﻿—so Balbus informed me﻿—as the ages of two of you were together equal to that of the third﻿—so on that occasion I made a speech﻿—” He paused so long that Balbus thought it well to come to the rescue with the words “It was a most﻿—” but the old man checked him with a warning look: “yes, made a speech,” he repeated. “A few years after that, Balbus pointed out﻿—I say pointed out﻿—” (“Hear, hear”! cried Balbus. “Quite so,” said the grateful old man.) “﻿—that it was *another* critical occasion. The ages of two of you were together *double* that of the third. So I made another speech﻿—another speech. And now again it’s a critical occasion﻿—so Balbus says﻿—and I am making﻿—” (Here Mad Mathesis pointedly referred to her watch) “all the haste I can!” the old man cried, with wonderful presence of mind. “Indeed, sister, I’m coming to the point now! The number of years that have passed since that first occasion is just two-thirds of the number of guineas I then gave you. Now, my boys, calculate your ages from the data, and you shall have the money!”
-
-===Chinese===
-「妹妹，女儿，儿子们——还有巴尔布斯——」老人开口了，紧张得很，巴尔布斯便温声捧了一句「说得好，说得好」，休则用双拳在桌上敲起了鼓点。这下子把这位缺乏演练的演说家敲慌了神。「妹妹——」他重新起头，顿了一顿，把袋子挪到另一边，又一口气冲下去，「我是说——眼下这个——紧要关头——或多或少——正赶上我哪个儿子成年的一年——」他又窘迫地停住，显然比原计划提前闯进了演说的中段：可是回头已经来不及了。「说得好，说得好！」巴尔布斯喊道。「正是如此。」老绅士稍稍恢复了一点镇定：「当年我初次立下这个一年一度的惯例——倘若我说错了，我的朋友巴尔布斯会纠正我——」（休低声接了半句「用皮带抽！」幸好除了兰伯特谁也没听见，而兰伯特只朝他皱眉摇头）「——这个一年一度的惯例：给我每个儿子若干几尼，数目恰等于他的岁数——那年正是紧要关头——巴尔布斯这么告诉我的——因为你们中有两个的年龄加起来恰等于第三个的——所以在那个场合我发表了一篇演说——」他停顿得太久，巴尔布斯觉得该救个场，刚说了个「那真是一篇最——」，老人一个警告的眼色止住了他：「对，发表了一篇演说。」他重复道。「又过了几年，巴尔布斯指了出来——我说，指了出来——」（「说得好，说得好！」巴尔布斯喊道。「正是如此。」感激的老先生说。）「——说那*又*是一个紧要关头。你们中有两个的年龄加起来恰是第三个的*两倍*。于是我又发表了一篇演说——又一篇演说。而如今又到了紧要关头——巴尔布斯这么说——而我正在——」（这时疯癫数学意味深长地看了看表）「竭尽全力地快说！」老人喊道，镇定得惊人。「真的，妹妹，我这就说到正题了！自那头一个场合以来逝去的年数，恰好是我当年给你的几尼数的三分之二。好了，孩子们，根据这些数据算出你们的年龄，钱就是你们的了！」
-
-===Original===
-“But we *know* our ages!” cried Hugh.
-
-“Silence, sir!” thundered the old man, rising to his full height (he was exactly five-foot five) in his indignation. “I say you must use the data only! You mustn’t even assume *which* it is that comes of age!” He clutched the bag as he spoke, and with tottering steps (it was about as much as he could do to carry it) he left the room.
-
-“And *you* shall have a similar *cadeau*,” the old lady whispered to her niece, “when you’ve calculated that percentage!” And she followed her brother.
-
-Nothing could exceed the solemnity with which the old couple had risen from the table, and yet was it﻿—was it a *grin* with which the father turned away from his unhappy sons? Could it be﻿—could it be a *wink* with which the aunt abandoned her despairing niece? And were those﻿—were those sounds of suppressed *chuckling* which floated into the room, just before Balbus (who had followed them out) closed the door? Surely not: and yet the butler told the cook﻿—but no, that was merely idle gossip, and I will not repeat it.
-
-===Chinese===
-「可我们*本来就知道*自己的年龄呀！」休喊道。
-
-「住口，先生！」老人雷霆大怒，把身高挺到了极限（他整整五英尺五英寸）。「我说了，你们只许用数据！甚至连成年的是*哪一个*都不许假定！」他一面说，一面攥起袋子，迈着踉跄的脚步（扛着它几乎已经竭尽全力）出了房间。
-
-「等算出了那个百分比，*你*也会有一份类似的*礼物*（cadeau）。」老太太对外甥女耳语道，随即跟上了她兄弟。
-
-老两口离席时的庄重无以复加，然而那是不是——那是不是父亲背过不幸的儿子们时嘴角的一丝*坏笑*？那会不会——那会不会是姨母抛下绝望的外甥女时眨的一下*眼色*？还有那几声——那几声刚刚飘进房里、在巴尔布斯（他跟了出去）关上门之前响起的、强压着的*窃笑*，又是怎么回事？当然不是：可是管家对厨娘说过——罢了，那不过是闲话，我不重复了。
-
-===Original===
-The shades of evening granted their unuttered petition, and “closed not o’er” them (for the butler brought in the lamp): the same obliging shades left them a “lonely bark” (the wail of a dog, in the backyard, baying the moon) for “awhile”: but neither “morn, alas,” (nor any other epoch) seemed likely to “restore” them﻿—to that peace of mind which had once been theirs ere ever these problems had swooped upon them, and crushed them with a load of unfathomable mystery!
-
-“It’s hardly fair,” muttered Hugh, “to give us such a jumble as this to work out!”
-
-“Fair?” Clara echoed, bitterly. “Well!”
-
-And to all my readers I can but repeat the last words of gentle Clara﻿—
-
-Farewell!
-
-===Chinese===
-暮色的暗影应允了他们无言的祈求，却并未「把他们笼罩」（因为管家端进了灯来）：同样殷勤的暗影还留给他们一叶「孤舟」的哀音（后院里一只狗对着月亮的悲号）「片刻」：然而无论是「清晨，唉」（还是别的任何时辰），看来都不大可能「归还」他们——归还那一度属于他们的心境安宁，在这些难题扑到他们头上、用一堆深不可测的谜团把他们压垮之前！
-
-「这也太不公平了。」休咕哝道，「给我们出这么一锅乱麻来解！」
-
-「公平？」克拉拉辛酸地应了一声。「哼！」
-
-而对全体读者，我只能说一句温柔克拉拉的最后遗言——
-
-别了！
-
-## Knot VIII De Omnibus Rebus / 乱结八 论万物
-
-===Original===
-> “This little pig went to market:
- 
-
- This little pig stayed at home.”
-
-===Chinese===
-> 「这只小猪上集市，
- 
-
- 这只小猪待家里。」
-
-===Original===
-“By Her Radiancy’s express command,” said the Governor, as he conducted the travellers, for the last time, from the Imperial presence, “I shall now have the ecstasy of escorting you as far as the outer gate of the Military Quarter, where the agony of parting﻿—if indeed Nature can survive the shock﻿—must be endured! From that gate grurmstipths start every quarter of an hour, both ways﻿—”
-
-“Would you mind repeating that word?” said Norman. “Grurm﻿—?”
-
-“Grurmstipths,” the Governor repeated. “You call them omnibuses in England. They run both ways, and you can travel by one of them all the way down to the harbour.”
-
-The old man breathed a sigh of relief; four hours of courtly ceremony had wearied him, and he had been in constant terror lest something should call into use the ten thousand additional bamboos.
-
-===Chinese===
-「奉光辉殿下的明令，」总督一面最后一次引领两位旅行者离开皇宫，一面说，「我此刻将有幸护送诸位直到营区外门，在那门口，离别之痛——倘若天性还熬得过这打击的话——就必须忍受了！每隔一刻钟，便有格鲁姆斯特普斯从那道门向两个方向发车——」
-
-「劳驾，那个词再说一遍？」诺曼说。「格鲁姆——？」
-
-「格鲁姆斯特普斯（grurmstipths）。」总督重复道。「在英格兰，你们管它叫公共马车。它们两头对开，坐上其中一辆，可以一直坐到海港。」
-
-老人舒了一口气；四个钟头的宫廷仪节已使他疲惫不堪，而且他一直提心吊胆，唯恐有什么事会动用到那加拨的一万根竹子。
-
-===Original===
-In another minute they were crossing a large quadrangle, paved with marble, and tastefully decorated with a pigsty in each corner. Soldiers, carrying pigs, were marching in all directions: and in the middle stood a gigantic officer giving orders in a voice of thunder, which made itself heard above all the uproar of the pigs.
-
-“It is the Commander-in-Chief!” the Governor hurriedly whispered to his companions, who at once followed his example in prostrating themselves before the great man. The Commander gravely bowed in return. He was covered with gold lace from head to foot: his face wore an expression of deep misery: and he had a little black pig under each arm. Still the gallant fellow did his best, in the midst of the orders he was every moment issuing to his men, to bid a courteous farewell to the departing guests.
-
-“Farewell, oh old one﻿—carry these three to the South corner﻿—and farewell to thee, thou young one﻿—put this fat one on the top of the others in the Western sty﻿—may your shadows never be less﻿—woe is me, it is wrongly done! Empty out all the sties, and begin again!” And the soldier leant upon his sword, and wiped away a tear.
-
-===Chinese===
-不消一分钟，他们已走进一座铺着大理石的大四方院，四角各以一座猪圈点缀，雅致得很。士兵们抱着猪，正朝四面八方行进：院子中央立着一位魁伟的军官，用雷鸣般的嗓音发号施令，压过了群猪的一切喧嚷。
-
-「是总司令！」总督急忙对同伴耳语，同伴们立刻有样学样，在这位大人物面前拜伏下去。总司令庄严地鞠躬还礼。他从头到脚缀满金绦：脸上带着深重的凄苦：两臂各夹一头黑色小猪。即便如此，这位英武的汉子仍在一刻不停地对部下发令的间隙里，尽力向将行的贵宾殷勤道别。
-
-「别了，哦老先生——把这三头搬到南角——也与你相别，年轻人——把这只肥的搁到西圈的另外几只上面——愿诸位的影子永不缩短——天哪，我这又弄岔了！把圈里的猪统统倒腾出来，从头再来！」这位军人拄着剑，拭去一滴眼泪。
-
-===Original===
-“He is in distress,” the Governor explained as they left the court. “Her Radiancy has commanded him to place twenty-four pigs in those four sties, so that, as she goes round the court, she may always find the number in each sty nearer to ten than the number in the last.”
-
-“Does she call ten nearer to ten than nine is?” said Norman.
-
-“Surely,” said the Governor. “Her Radiancy would admit that ten is nearer to ten than nine is﻿—and also nearer than eleven is.”
-
-“Then I think it can be done,” said Norman.
-
-The Governor shook his head. “The Commander has been transferring them in vain for four months,” he said. “What hope remains? And Her Radiancy has ordered up ten thousand additional﻿—”
-
-“The pigs don’t seem to enjoy being transferred,” the old man hastily interrupted. He did not like the subject of bamboos.
-
-===Chinese===
-「他正陷于苦恼之中。」离开院子时总督解释道。「光辉殿下命他把二十四头猪放进那四个猪圈，使她绕院巡视时，总能发现每个圈里的猪数比上一个圈里的更接近十。」
-
-「那么，十比九更接近十，她也认吗？」诺曼说。
-
-「当然认。」总督说。「光辉殿下会承认，十比九更接近十——也比十一更接近十。」
-
-「那我看这事能办成。」诺曼说。
-
-总督摇头。「总司令白搬了四个月。」他说。「还有什么指望？光辉殿下已经下令加拨一万头猪——」
-
-「这些猪好像并不喜欢被搬来搬去。」老人急忙插话。他不喜欢竹子这个话题。
-
-===Original===
-“They are only *provisionally* transferred, you know,” said the Governor. “In most cases they are immediately carried back again: so they need not mind it. And all is done with the greatest care, under the personal superintendence of the Commander-in-Chief.”
-
-“Of course she would only go *once* round?” said Norman.
-
-“Alas, no!” sighed their conductor. “Round and round. Round and round. These are Her Radiancy’s own words. But oh, agony! Here is the outer gate, and we must part!” He sobbed as he shook hands with them, and the next moment was briskly walking away.
-
-“He *might* have waited to see us off!” said the old man, piteously.
-
-“And he needn’t have begun whistling the very *moment* he left us!” said the young one, severely. “But look sharp﻿—here are two what’s-his-names in the act of starting!”
-
-===Chinese===
-「要知道，它们只是被*暂时*搬动。」总督说。「大多数情况下，它们随即就被搬回原处：所以不必介意。而且一切都在总司令亲自监督之下，办得极其周到。」
-
-「她当然只绕*一*圈吧？」诺曼说。
-
-「唉，不是！」向导叹道。「一圈又一圈。一圈又一圈。这可是光辉殿下的原话。可是，天哪，痛煞人也！外门到了，我们必须分别了！」他一边同他们握手，一边呜咽，转眼间已轻快地走远了。
-
-「他*本来*可以等一等，送送我们的！」老人哀怨地说。
-
-「他也不至于一离开我们*就*吹起口哨来！」年轻人严厉地说。「不过快看——那边有两辆什么玩艺儿正要发车！」
-
-===Original===
-Unluckily, the sea-bound omnibus was full. “Never mind!” said Norman, cheerily. “We’ll walk on till the next one overtakes us.”
-
-They trudged on in silence, both thinking over the military problem, till they met an omnibus coming from the sea. The elder traveller took out his watch. “Just twelve minutes and a half since we started,” he remarked in an absent manner. Suddenly the vacant face brightened; the old man had an idea. “My boy!” he shouted, bringing his hand down upon Norman’s shoulder so suddenly as for a moment to transfer his centre of gravity beyond the base of support.
-
-Thus taken off his guard, the young man wildly staggered forwards, and seemed about to plunge into space: but in another moment he had gracefully recovered himself. “Problem in Precession and Nutation,” he remarked﻿—in tones where filial respect only just managed to conceal a shade of annoyance. “What is it?” he hastily added, fearing his father might have been taken ill. “Will you have some brandy?”
-
-“When will the next omnibus overtake us? When? When?” the old man cried, growing more excited every moment.
-
-Norman looked gloomy. “Give me time,” he said. “I must think it over.” And once more the travellers passed on in silence﻿—a silence only broken by the distant squeals of the unfortunate little pigs, who were still being provisionally transferred from sty to sty, under the personal superintendence of the Commander-in-Chief.
-
-===Chinese===
-不巧，开往海边的车满了。「不要紧！」诺曼兴致勃勃地说。「咱们接着走，等下一辆来追上我们。」
-
-两人默默前行，各自琢磨着那道军事难题，直到他们遇到一辆从海边驶来的车。年长的旅行者掏出怀表。「出发以来恰好十二分半钟。」他心不在焉地说。忽然，那张茫然的脸亮了起来；老人有了主意。「孩子！」他大喝一声，手掌猛地落在诺曼肩上，一时间竟把他的重心拍出了支承面之外。
-
-年轻人猝不及防，踉跄着朝前一冲，眼看要一头栽进虚空：但转眼间他又优雅地稳住了自己。「岁差与章动（Precession and Nutation）问题。」他说——语气里的孝敬勉强盖住了一丝懊恼。「怎么了？」他慌忙补上一句，生怕父亲病了。「要不要来点白兰地？」
-
-「下一辆车什么时候追上我们？什么时候？什么时候？」老人喊道，一刻比一刻激动。
-
-诺曼脸色阴沉。「给我点时间。」他说。「我得好好想想。」于是两位旅行者再度默默前行——这沉默只被远处那些不幸小猪的尖叫声打破，它们此刻仍在总司令亲自监督之下，被暂时地从一个猪圈搬往另一个猪圈。
-
-## Knot II Eligible Apartments / 乱结二 合意公寓
-
-===Original===
-> “Straight down the crooked lane,
- 
-
- And all round the square.”
-
-===Chinese===
-> 「径直走过弯弯巷，
- 
-
- 再绕广场转一圈。」
-
-===Original===
-“Let’s ask Balbus about it,” said Hugh.
-
-“All right,” said Lambert.
-
-“*He* can guess it,” said Hugh.
-
-“Rather,” said Lambert.
-
-No more words were needed: the two brothers understood each other perfectly.
-
-===Chinese===
-「咱们去问问巴尔布斯吧。」休说。
-
-「好啊。」兰伯特说。
-
-「*他*准猜得着。」休说。
-
-「那还用说。」兰伯特说。
-
-无须更多言语：兄弟俩彼此心领神会。
-
-===Original===
-Balbus was waiting for them at the hotel: the journey down had tired him, he said: so his two pupils had been the round of the place, in search of lodgings, without the old tutor who had been their inseparable companion from their childhood. They had named him after the hero of their Latin exercise-book, which overflowed with anecdotes of that versatile genius﻿—anecdotes whose vagueness in detail was more than compensated by their sensational brilliance. “Balbus has overcome all his enemies” had been marked by their tutor, in the margin of the book, “Successful Bravery.” In this way he had tried to extract a moral from every anecdote about Balbus﻿—sometimes one of warning, as in “Balbus had borrowed a healthy dragon,” against which he had written “Rashness in Speculation”﻿—sometimes of encouragement, as in the words “Influence of Sympathy in United Action,” which stood opposite to the anecdote “Balbus was assisting his mother-in-law to convince the dragon”﻿—and sometimes it dwindled down to a single word, such as “Prudence,” which was all he could extract from the touching record that “Balbus, having scorched the tail of the dragon, went away.” His pupils liked the short morals best, as it left them more room for marginal illustrations, and in this instance they required all the space they could get to exhibit the rapidity of the hero’s departure.
-
-===Chinese===
-巴尔布斯正在旅馆里等他们：他说，旅途把他累坏了：于是两个学生便撇下这位从童年起就与他们形影不离的老教师，自己跑遍了全城找住处。他的名字是他们照拉丁文练习册里的主人公取的，那本练习册里满是这个多才多艺的天才的轶事——这些轶事细节上固然含糊，其耸人听闻的光彩却绰绰有余地补了回来。「巴尔布斯战胜了他的一切敌人」一条，被他们的教师在书页边上批了「勇敢有成」。他就这样力图从每则巴尔布斯轶事里提炼出一则箴言——有时是警诫，如「巴尔布斯借来了一头健壮的龙」，他在旁边写了「投机之轻率」——有时是勉励，如「同心协力中同情的影响」一句，正对着「巴尔布斯正协助他的岳母说服那头龙」——有时则缩成一个词，如「谨慎」，那是他能从这条感人的记载里提炼出的全部：「巴尔布斯烤焦了龙的尾巴之后，走开了。」学生们最喜欢短箴言，因为留给他们画页边插图的地方更多，而这一则里，他们需要能腾出的一切空白，来展示主人公离去时的神速。
-
-===Original===
-Their report of the state of things was discouraging. That most fashionable of watering-places, Little Mendip, was “chockfull” (as the boys expressed it) from end to end. But in one Square they had seen no less than four cards, in different houses, all announcing in flaming capitals “**Eligible Apartments.**” “So there’s plenty of choice, after all, you see,” said spokesman Hugh in conclusion.
-
-“That doesn’t follow from the data,” said Balbus, as he rose from the easy chair, where he had been dozing over *The Little Mendip Gazette*. “They may be all single rooms. However, we may as well see them. I shall be glad to stretch my legs a bit.”
-
-===Chinese===
-他们对形势的报告令人泄气。最时髦的消暑胜地小门迪普（用男孩们的话说）从头到尾「塞得满满当当」。不过，在一个广场上，他们看到了不下四张卡片，分挂在不同的房子上，全用火红的大写字母宣告「**合意公寓**」。「所以您瞧，到底还是大有选择的余地。」发言人休如此总结。
-
-「从数据可推不出这一步。」巴尔布斯说着，从安乐椅里站起来——他方才捧着《小门迪普公报》打着盹。「它们可能全是单间。不过，去看看也无妨。我也乐意伸伸腿。」
-
-===Original===
-An unprejudiced bystander might have objected that the operation was needless, and that this long, lank creature would have been all the better with even shorter legs: but no such thought occurred to his loving pupils. One on each side, they did their best to keep up with his gigantic strides, while Hugh repeated the sentence in their father’s letter, just received from abroad, over which he and Lambert had been puzzling. “He says a friend of his, the Governor of﻿—*what* was that name again, Lambert?” (“Kgovjni,” said Lambert.) “Well, yes. The Governor of﻿—what-you-may-call-it﻿—wants to give a *very* small dinner-party, and he means to ask his father’s brother-in-law, his brother’s father-in-law, his father-in-law’s brother, and his brother-in-law’s father: and we’re to guess how many guests there will be.”
-
-There was an anxious pause. “*How* large did he say the pudding was to be?” Balbus said at last. “Take its cubical contents, divide by the cubical contents of what each man can eat, and the quotient﻿—”
-
-“He didn’t say anything about pudding,” said Hugh, “﻿—and here’s the Square,” as they turned a corner and came into sight of the “eligible apartments.”
-
-===Chinese===
-一位不带偏见的旁观者或许会提出异议：这番伸腿大可不必，这位细高挑的长腿先生，腿要是再短些反倒更好：可是他敬爱的学生们谁也没起这个念头。两人一边一个，尽力跟上他那大步流星，休一边复述着他们父亲刚从国外寄来的信里的话——他和兰伯特正为这事犯嘀咕。「他说他有位朋友，是——那地方叫什么来着，兰伯特？」（「克格夫尼。」兰伯特说。）「唔，对。那位什么玩艺儿之地的总督——想办一场*非常*小的晚宴，打算请他父亲的姻兄弟、他兄弟的岳父、他岳父的兄弟、他内兄（弟）的父亲：要我们猜猜客人将有几位。」
-
-一阵焦灼的沉默。「他说没说布丁要做多大？」巴尔布斯终于开口。「取其容积，除以每人能吃下的容积，商数——」
-
-「他压根没提布丁。」休说，「——广场到了。」他们转过街角，「合意公寓」已映入眼帘。
-
-===Original===
-“It *is* a Square!” was Balbus’ first cry of delight, as he gazed around him. “Beautiful! Beau-ti-ful! Equilateral! *And* rectangular!”
-
-The boys looked round with less enthusiasm. “Number nine is the first with a card,” said prosaic Lambert; but Balbus would not so soon awake from his dream of beauty.
-
-“See, boys!” he cried. “Twenty doors on a side! What symmetry! Each side divided into twenty-one equal parts! It’s delicious!”
-
-“Shall I knock, or ring?” said Hugh, looking in some perplexity at a square brass plate which bore the simple inscription “**Ring Also**.”
-
-“Both,” said Balbus. “That’s an Ellipsis, my boy. Did you never see an Ellipsis before?”
-
-“I couldn’t hardly read it,” said Hugh, evasively. “It’s no good having an Ellipsis, if they don’t keep it clean.”
-
-===Chinese===
-「这真是*一个正方形*！」巴尔布斯环顾四周，第一声欢呼脱口而出。「美啊！美——不胜收！等边！*而且*直角！」
-
-男孩们环顾四周，热情可就差远了。「9 号是头一家挂卡片的。」乏味的兰伯特说；可巴尔布斯不肯这么早就从美的梦境中醒来。
-
-「瞧啊，孩子们！」他喊道。「每边二十扇门！何等的对称！每边分成二十一个等份！妙不可言！」
-
-「我是敲门，还是按铃？」休望着一块方形铜牌有些为难地问，牌上只有简单的铭文「**也请按铃**」（Ring Also）。
-
-「两样一起来。」巴尔布斯说。「那是一个省略（Ellipsis），我的孩子。你从前没见过省略吗？」
-
-「我勉强才认出来。」休闪烁其词。「省略要是老不擦干净，有也没用。」
-
-===Original===
-“Which there is *one* room, gentlemen,” said the smiling landlady. “And a sweet room too! As snug a little backroom﻿—”
-
-“We will see it,” said Balbus gloomily, as they followed her in. “I knew how it would be! One room in each house! No view, I suppose?”
-
-“Which indeed there *is*, gentlemen!” the landlady indignantly protested, as she drew up the blind, and indicated the back garden.
-
-“Cabbages, I perceive,” said Balbus. “Well, they’re green, at any rate.”
-
-“Which the greens at the shops,” their hostess explained, “are by no means dependable upon. Here you has them on the premises, *and* of the best.”
-
-===Chinese===
-「诸位先生，咱这里有的是*一间*房。」笑容满面的房东太太说。「还是间可人儿的房！多 snug 的一间小背阴屋——」
-
-「我们看看吧。」巴尔布斯阴郁地说，一面随她进去。「我早料到会是这样！每家一间房！想来是看不到风景的？」
-
-「看得到，千真万确看得到，诸位先生！」房东太太愤愤地抗议，一面卷起百叶窗，指了指后园。
-
-「卷心菜，我看得出来。」巴尔布斯说。「唔，好歹是绿的。」
-
-「要说铺子里的青菜嘛，」女主人解释道，「可万万靠不住。在咱这儿，出门就是菜地，*还是*上等货。」
-
-===Original===
-“Does the window open?” was always Balbus’ first question in testing a lodging: and “Does the chimney smoke?” his second. Satisfied on all points, he secured the refusal of the room, and they moved on to Number Twenty-five.
-
-This landlady was grave and stern. “I’ve nobbut one room left,” she told them: “and it gives on the back-gyardin.”
-
-“But there are cabbages?” Balbus suggested.
-
-The landlady visibly relented. “There is, sir,” she said: “and good ones, though I say it as shouldn’t. We can’t rely on the shops for greens. So we grows them ourselves.”
-
-“A singular advantage,” said Balbus: and, after the usual questions, they went on to Fifty-two.
-
-===Chinese===
-「窗子能开吗？」这是巴尔布斯验房时永远的第一问；第二问则是「烟囱冒不冒烟？」各项满意之后，他取得了这间房的优先承租权，一行人便移步 25 号。
-
-这位房东太太严肃而冷峻。「俺就剩一间屋了。」她告诉他们：「还朝着后园儿。」
-
-「不过总归有卷心菜吧？」巴尔布斯提了一句。
-
-房东太太的脸色明显缓和了。「有，先生。」她说：「还是好菜，虽说不该俺自个儿夸。铺子里的青菜靠不住。俺们就自个儿种。」
-
-「独一份的好处。」巴尔布斯说；照例问过那几句话，他们又前往 52 号。
-
-===Original===
-“And I’d gladly accommodate you all, if I could,” was the greeting that met them. “We are but mortal,” (“Irrelevant!” muttered Balbus) “and I’ve let all my rooms but one.”
-
-“Which one is a backroom, I perceive,” said Balbus: “and looking out on﻿—on cabbages, I presume?”
-
-“Yes, indeed, sir!” said their hostess. “Whatever *other* folks may do, *we* grows our own. For the shops﻿—”
-
-“An excellent arrangement!” Balbus interrupted. “Then one can really depend on their being good. Does the window open?”
-
-===Chinese===
-「要是办得到，我真乐意把你们全安顿下。」这是迎接他们的开场白。「我们不过是凡人，」（「文不对题！」巴尔布斯咕哝）「我的房间全租出去了，只剩一间。」
-
-「我料想，那间是背阴屋。」巴尔布斯说：「望出去是——是卷心菜，我猜？」
-
-「正是，先生！」女主人说。「管他*别*人家怎么样，*我们*家的菜自己种。要说铺子里——」
-
-「安排得极好！」巴尔布斯打断她。「那就真可以放心菜是好菜了。窗子能开吗？」
-
-===Original===
-The usual questions were answered satisfactorily: but this time Hugh added one of his own invention﻿—“Does the cat scratch?”
-
-The landlady looked round suspiciously, as if to make sure the cat was not listening, “I will not deceive you, gentlemen,” she said. “It *do* scratch, but not without you pulls its whiskers! It’ll never do it,” she repeated slowly, with a visible effort to recall the exact words of some written agreement between herself and the cat, “without you pulls its whiskers!”
-
-“Much may be excused in a cat so treated,” said Balbus, as they left the house and crossed to Number Seventy-three, leaving the landlady curtseying on the doorstep, and still murmuring to herself her parting words, as if they were a form of blessing, “﻿—not without you pulls its whiskers!”
-
-===Chinese===
-例行的几问都得了满意的答复：只是这一回休自己添了一问——「猫挠人吗？」
-
-房东太太狐疑地四下看了看，像是确认猫没在偷听。「俺不哄你们，先生们。」她说。「它*是*挠人，可不揪它的胡子，它不挠！它绝不挠，」她慢慢重复道，看得出在努力回忆她与猫之间某纸书面协定的原文，「不揪它的胡子，它绝不挠！」
-
-「一只受到如此待遇的猫，多有过失都可以原谅。」巴尔布斯说。一行人出了门，横过马路走向 73 号，留下房东太太在门阶上屈膝行礼，嘴里还在念叨她那句送客的话，仿佛那是一种祝祷——「——不揪胡子，它绝不挠！」
-
-===Original===
-At Number Seventy-three they found only a small shy girl to show the house, who said “yes’m” in answer to all questions.
-
-“The usual room,” said Balbus, as they marched in: “the usual back-garden, the usual cabbages. I suppose you can’t get them good at the shops?”
-
-“Yes’m,” said the girl.
-
-“Well, you may tell your mistress we will take the room, and that her plan of growing her own cabbages is simply *admirable*!”
-
-“Yes’m,” said the girl, as she showed them out.
-
-===Chinese===
-在 73 号，出来带看房的只有一个小小的腼腆姑娘，无论问什么，她一律答「是的，太太」。
-
-「还是老样子的一间屋。」巴尔布斯一面往里走一面说：「老样子的后园，老样子的卷心菜。我猜，铺子里是买不到好菜的吧？」
-
-「是的，太太。」姑娘说。
-
-「好，你可以告诉你的女主人，我们租下这间房，还有，她自种卷心菜的计划简直*可敬*！」
-
-「是的，太太。」姑娘一面送他们出去一面说。
-
-===Original===
-“One day-room and three bedrooms,” said Balbus, as they returned to the hotel. “We will take as our day-room the one that gives us the least walking to do to get to it.”
-
-“Must we walk from door to door, and count the steps?” said Lambert.
-
-“No, no! Figure it out, my boys, figure it out!” Balbus gaily exclaimed, as he put pens, ink, and paper before his hapless pupils, and left the room.
-
-“I say! It’ll be a job!” said Hugh.
-
-“Rather!” said Lambert.
-
-===Chinese===
-「一间日用房，三间卧室。」回旅馆的路上巴尔布斯说。「我们要选作日用房的，是去那儿走路最少的那间。」
-
-「难道要从一家门口走到另一家门口，数着步子？」兰伯特说。
-
-「不，不！算出来，孩子们，算出来！」巴尔布斯愉快地喊道，一面把笔墨纸张放到他那两个倒霉的学生面前，随即出了房间。
-
-「我说！这可是个大工程！」休说。
-
-「可不是！」兰伯特说。
-
 ## Endnotes / 尾注
 
 ===Original===
@@ -1850,284 +2826,6 @@ At Number Seventy-three they found only a small shy girl to show the house, who 
 ===Chinese===
 1. 「*Maskee*」在洋泾浜英语（Pigeon-English）里的意思是「*没有*」。↩︎
 2. *作者注。*——上文那篇论文，得自一位现已故去的挚友。↩︎
-
-===Original===
-> Hoc meum tale quale est accipe.
-
-===Chinese===
-> 且照它本来的样子，收下我这故事吧。（拉丁文：Hoc meum tale quale est accipe.）
-
-## Knot I Excelsior / 乱结一 Excelsior（更高更远）
-
-===Original===
-> “Goblin, lead them up and down.”
-
-===Chinese===
-> 「小妖精，领着他们上上下下兜圈子。」
-
-===Original===
-The ruddy glow of sunset was already fading into the sombre shadows of night, when two travellers might have been observed swiftly﻿—at a pace of six miles in the hour﻿—descending the rugged side of a mountain; the younger bounding from crag to crag with the agility of a fawn, while his companion, whose aged limbs seemed ill at ease in the heavy chain armour habitually worn by tourists in that district, toiled on painfully at his side.
-
-===Chinese===
-落日的红光正渐渐隐入夜的暗影，这时但见两名旅人正疾速——以一小时六英里的脚程——沿一座山的嶙峋山坡而下；年轻的一个如小鹿般轻捷，从一块岩石蹦到另一块岩石，而他的同伴，那副老骨头裹在当地游客惯常披挂的沉重锁子甲里，似乎浑身不自在，只得在他身旁苦苦支撑着前行。
-
-===Original===
-As is always the case under such circumstances, the younger knight was the first to break the silence.
-
-“A goodly pace, I trow!” he exclaimed. “We sped not thus in the ascent!”
-
-“Goodly, indeed!” the other echoed with a groan. “We clomb it but at three miles in the hour.”
-
-“And on the dead level our pace is﻿—?” the younger suggested; for he was weak in statistics, and left all such details to his aged companion.
-
-“Four miles in the hour,” the other wearily replied. “Not an ounce more,” he added, with that love of metaphor so common in old age, “and not a farthing less!”
-
-===Chinese===
-在这种情形下向来如此：年轻的骑士第一个打破了沉默。
-
-「好快的脚程，我思量！」他喊道。「上来的时候我们可没这么快！」
-
-「快，可不是嘛！」另一位呻吟着应道。「上山时我们一小时才登三英里。」
-
-「那么在十足的平地上，我们的脚程是——？」年轻人提了一句；因为他不擅算数，这类细目一概仰仗他的老同伴。
-
-「一小时四英里。」另一位疲惫地答道。「多不了一盎斯，」他又以老年人常见的对比喻的爱好补了一句，「也少不了一法新！」
-
-===Original===
-“’Twas three hours past high noon when we left our hostelry,” the young man said, musingly. “We shall scarce be back by suppertime. Perchance mine host will roundly deny us all food!”
-
-“He will chide our tardy return,” was the grave reply, “and such a rebuke will be meet.”
-
-“A brave conceit!” cried the other, with a merry laugh. “And should we bid him bring us yet another course, I trow his answer will be tart!”
-
-“We shall but get our deserts,” sighed the elder knight, who had never seen a joke in his life, and was somewhat displeased at his companion’s untimely levity. “’Twill be nine of the clock,” he added in an undertone, “by the time we regain our hostelry. Full many a mile shall we have plodded this day!”
-
-===Chinese===
-「我们离开客栈时，正午才过去三个钟头。」年轻人若有所思地说。「只怕赶不上晚饭了。说不定店家会干脆不给我们饭吃！」
-
-「他会责备我们回来得迟，」对方郑重地答道，「而这般训斥也是应该的。」
-
-「好大胆的设想！」另一位欢笑喊道，「要是我们再叫他添一道菜，我思量他的答话保管是酸溜溜的！」
-
-「我们不过是自食其『果』罢了。」年长的骑士叹道——他生平从未见识过一个笑话，对同伴这不合时宜的轻浮颇有几分不悦。「等我们回到客栈，」他压低嗓音补了一句，「该是九点整了。今日我们跋涉的里程，可着实不少！」
-
-===Original===
-“How many? How many?” cried the eager youth, ever athirst for knowledge.
-
-The old man was silent.
-
-“Tell me,” he answered, after a moment’s thought, “what time it was when we stood together on yonder peak. Not exact to the minute!” he added hastily, reading a protest in the young man’s face. “An’ thy guess be within one poor half-hour of the mark, ’tis all I ask of thy mother’s son! Then will I tell thee, true to the last inch, how far we shall have trudged betwixt three and nine of the clock.”
-
-A groan was the young man’s only reply; while his convulsed features and the deep wrinkles that chased each other across his manly brow, revealed the abyss of arithmetical agony into which one chance question had plunged him.
-
-===Chinese===
-「多少英里？多少英里？」急切的青年喊道，他对知识永远如饥似渴。
-
-老人默然。
-
-「告诉我，」他想了片刻，方才答道，「我们一同站在那边峰顶时，是几点钟。不必精确到分！」他见年轻人脸上有抗议之意，急忙补充。「只要你这做儿子的猜得离谱不超过短短半个钟头，我对令堂的公子就别无所求了！那时我便告诉你，一寸不差，从三点到九点之间我们要走过的路程究竟有多远。」
-
-一声呻吟是年轻人唯一的回答；他抽搐的面孔和在那刚毅额头上互相追逐的深深皱纹，显示出一句随口的问题，已把他掷进了算术苦海的深渊。
-
-## Knot VI Her Radiancy / 乱结六 光辉殿下
-
-===Original===
-> “One piecee thing that my have got,
- 
-
- Maskee1 that thing my no can do.
- 
-
- You talkee you no sabey what?
- 
-
- Bamboo.”
-
-===Chinese===
-> 「一——个东西俺的有，
- 
-
- 那件事俺做不来，管他（Maskee）[1]。
- 
-
- 你讲，你懂不懂啥？
- 
-
- 竹子。」
-
-===Original===
-They landed, and were at once conducted to the Palace. About halfway they were met by the Governor, who welcomed them in English﻿—a great relief to our travellers, whose guide could speak nothing but Kgovjnian.
-
-“I don’t half like the way they grin at us as we go by!” the old man whispered to his son. “And why do they say ‘Bamboo!’ so often?”
-
-“It alludes to a local custom,” replied the Governor, who had overheard the question. “Such persons as happen in any way to displease Her Radiancy are usually beaten with rods.”
-
-The old man shuddered. “A most objectional local custom!” he remarked with strong emphasis. “I wish we had never landed! Did you notice that black fellow, Norman, opening his great mouth at us? I verily believe he would like to eat us!”
-
-===Chinese===
-他们登了岸，随即被引往王宫。半路上，总督前来相迎，用英语向他们致意——这可让我们的旅行者大大松了口气，因为他们的向导只会说克格夫尼语。
-
-「他们走过时冲我们咧嘴笑，那样子我可一点也不喜欢！」老人对儿子耳语道。「还有，他们干吗动不动就喊『竹子』？」
-
-「那指的是本地的一种风俗。」无意间听到这话的总督答道。「凡是碰巧让光辉殿下有所不快的人，照例要用竹杖责打。」
-
-老人打了个寒噤。「最要不得的本地风俗！」他加重语气评点道。「真后悔上了岸！诺曼，你注意到那个黑人朝我们张大嘴巴了吗？我真心认为他想吃掉我们！」
-
-===Original===
-Norman appealed to the Governor, who was walking at his other side. “Do they often eat distinguished strangers here?” he said, in as indifferent a tone as he could assume.
-
-“Not often﻿—not ever!” was the welcome reply. “They are not good for it. Pigs we eat, for they are fat. This old man is thin.”
-
-“And thankful to be so!” muttered the elder traveller. “Beaten we shall be without a doubt. It’s a comfort to know it won’t be Beaten without the *B*! My dear boy, just look at the peacocks!”
-
-They were now walking between two unbroken lines of those gorgeous birds, each held in check, by means of a golden collar and chain, by a black slave, who stood well behind, so as not to interrupt the view of the glittering tail, with its network of rustling feathers and its hundred eyes.
-
-===Chinese===
-诺曼向他另一侧的总督求助。「这里的人常吃显赫的外乡人吗？」他尽量用一种满不在乎的语气说。
-
-「不常——从不！」这一回答深得人心。「不好吃。猪我们吃，因为肥。这老头瘦。」
-
-「瘦才谢天谢地呢！」年长的旅行者咕哝道。「挨打是免不了的了。不过好歹不会是 Beaten 去掉 *B*（变成 eaten——被吃掉）！亲爱的孩子，快看那些孔雀！」
-
-此刻他们正走在两列望不到头的华美孔雀之间，每只孔雀都由金项圈金链拴着，链子握在一名黑人奴隶手里，那人远远站在后面，免得挡住那闪闪发光的尾巴——羽网沙沙作响，缀着上百只眼睛。
-
-===Original===
-The Governor smiled proudly. “In your honour,” he said, “Her Radiancy has ordered up ten thousand additional peacocks. She will, no doubt, decorate you, before you go, with the usual Star and Feathers.”
-
-“It’ll be Star without the *S*!” faltered one of his hearers.
-
-“Come, come! Don’t lose heart!” said the other. “All this is full of charm for me.”
-
-“You are young, Norman,” sighed his father; “young and lighthearted. For me, it is Charm without the *C*.”
-
-“The old one is sad,” the Governor remarked with some anxiety. “He has, without doubt, effected some fearful crime?”
-
-===Chinese===
-总督自豪地笑了。「为向二位致敬，」他说，「光辉殿下已加拨了一万只孔雀。临行之前，她多半还要按惯例赐你们星章与翎饰。」
-
-「只怕那是 Star 去掉 *S*——焦油（tar）！」听者中有一位结结巴巴地说。
-
-「好了，好了！别泄气！」另一位说。「这一切在我眼里处处是魅力。」
-
-「你还年轻，诺曼。」他父亲叹道，「年轻，无忧无虑。对我来说，它是 Charm 去掉 *C*——伤害（harm）。」
-
-「老的这位心里难过。」总督不无焦虑地评点道。「他想必是犯下了什么可怕的罪行吧？」
-
-===Original===
-“But I haven’t!” the poor old gentleman hastily exclaimed. “Tell him I haven’t, Norman!”
-
-“He has not, as yet,” Norman gently explained. And the Governor repeated, in a satisfied tone, “Not as yet.”
-
-“Yours is a wondrous country!” the Governor resumed, after a pause. “Now here is a letter from a friend of mine, a merchant, in London. He and his brother went there a year ago, with a thousand pounds apiece; and on New-Year’s-day they had sixty thousand pounds between them!”
-
-“How did they do it?” Norman eagerly exclaimed. Even the elder traveller looked excited.
-
-The Governor handed him the open letter. “Anybody can do it, when once they know how,” so ran this oracular document. “We borrowed nought: we stole nought. We began the year with only a thousand pounds apiece: and last New-Year’s-day we had sixty thousand pounds between us﻿—sixty thousand golden sovereigns!”
-
-===Chinese===
-「可我没犯过呀！」可怜的老绅士急忙喊道。「告诉他我没犯过，诺曼！」
-
-「他至今不曾犯过。」诺曼委婉地解释。总督满意地重复道：「至今不曾。」
-
-「贵国真是个奇妙的国度！」总督停了片刻，又接着说。「我这儿有一封来信，出自我在伦敦的一位商人朋友。他和他兄弟一年前去了那里，每人带了一千镑；到元旦那天，两人名下竟有六万镑！」
-
-「他们是怎么做到的？」诺曼急切地喊道。连年长的旅行者也露出兴奋之色。
-
-总督把那封拆开的信递给他。「只要知道了窍门，谁都办得到。」这篇神谕般的文书如此写道。「我们分文未借：分文未偷。年初我们每人只有一千镑：到上一个元旦，我们两人名下已有六万镑——六万枚金光闪闪的沙弗林！」
-
-===Original===
-Norman looked grave and thoughtful as he handed back the letter. His father hazarded one guess. “Was it by gambling?”
-
-“A Kgovjnian never gambles,” said the Governor gravely, as he ushered them through the palace gates. They followed him in silence down a long passage, and soon found themselves in a lofty hall, lined entirely with peacocks’ feathers. In the centre was a pile of crimson cushions, which almost concealed the figure of Her Radiancy﻿—a plump little damsel, in a robe of green satin dotted with silver stars, whose pale round face lit up for a moment with a half-smile as the travellers bowed before her, and then relapsed into the exact expression of a wax doll, while she languidly murmured a word or two in the Kgovjnian dialect.
-
-The Governor interpreted. “Her Radiancy welcomes you. She notes the Impenetrable Placidity of the old one, and the Imperceptible Acuteness of the youth.”
-
-===Chinese===
-诺曼面色凝重、若有所思地把信交还。他父亲壮着胆子猜了一回。「是靠赌博？」
-
-「克格夫尼人从不赌博。」总督正色说道，一面引他们穿过宫门。他们默默随他走过一条长廊，很快便置身于一座高大的殿堂，四壁全以孔雀翎装饰。殿堂中央是一堆深红色的软垫，几乎把光辉殿下的身形整个埋住——那是一位丰满的小小少女，身披缀满银星的绿缎长袍；旅行者向她躬身时，她那张苍白的圆脸片刻间因一抹浅笑而亮了一下，随即又恢复成蜡娃娃般的精确表情，一面慵懒地用克格夫尼方言咕哝了一两个词。
-
-总督翻译道：「光辉殿下欢迎二位。她注意到老者的不可测度的恬静，与少年的不可察觉的敏锐。」
-
-===Original===
-Here the little potentate clapped her hands, and a troop of slaves instantly appeared, carrying trays of coffee and sweetmeats, which they offered to the guests, who had, at a signal from the Governor, seated themselves on the carpet.
-
-“Sugarplums!” muttered the old man. “One might as well be at a confectioner’s! Ask for a penny bun, Norman!”
-
-“Not so loud!” his son whispered. “Say something complimentary!” For the Governor was evidently expecting a speech.
-
-“We thank Her Exalted Potency,” the old man timidly began. “We bask in the light of her smile, which﻿—”
-
-“The words of old men are weak!” the Governor interrupted angrily. “Let the youth speak!”
-
-===Chinese===
-说到这里，小小的君王拍了拍手，一队奴隶立刻现身，捧着一盘盘咖啡和甜食，敬到宾客面前——宾客们已照总督的示意在地毯上落座。
-
-「糖李子！」老人咕哝道。「这跟坐在糖果店里有什么两样！问问有没有一便士的甜包，诺曼！」
-
-「小点声！」他儿子低语。「说点恭维话！」因为总督显然在等着听致辞。
-
-「我等感谢至尊神力陛下。」老人怯生生地开了头。「我等沐浴于她微笑的光辉之中，这光辉——」
-
-「老年人的言辞孱弱！」总督怒冲冲地打断。「让年轻的说话！」
-
-===Original===
-“Tell her,” cried Norman, in a wild burst of eloquence, “that, like two grasshoppers in a volcano, we are shrivelled up in the presence of Her Spangled Vehemence!”
-
-“It is well,” said the Governor, and translated this into Kgovjnian. “I am now to tell you,” he proceeded, “what Her Radiancy requires of you before you go. The yearly competition for the post of Imperial Scarf-maker is just ended; you are the judges. You will take account of the rate of work, the lightness of the scarves, and their warmth. Usually the competitors differ in one point only. Thus, last year, Fifi and Gogo made the same number of scarves in the trial-week, and they were equally light; but Fifi’s were twice as warm as Gogo’s and she was pronounced twice as good. But this year, woe is me, who can judge it? Three competitors are here, and they differ in all points! While you settle their claims, you shall be lodged, Her Radiancy bids me say, free of expense﻿—in the best dungeon, and abundantly fed on the best bread and water.”
-
-The old man groaned. “All is lost!” he wildly exclaimed. But Norman heeded him not: he had taken out his notebook, and was calmly jotting down the particulars.
-
-===Chinese===
-「告诉她，」诺曼在一阵狂放的雄辩中喊道，「如同火山口里的两只蚱蜢，我等在锦绣威焰陛下面前枯萎成尘！」
-
-「甚好。」总督说着，把这句译成了克格夫尼语。「现在我要告知二位，」他接着说，「临行之前光辉殿下对你们有何要求。一年一度的御用围巾师竞选刚刚结束；二位便是评审。你们要考虑做工的速度、围巾的轻便与保暖。通常参赛者们只在一点上有所不同。譬如去年，菲菲和戈戈在试赛周里织了同样数目的围巾，分量也相等；但菲菲的比戈戈的暖一倍，于是她被评为好一倍。可今年，天哪，谁来评呢？参赛者有三位，而且处处不同！在二位评断她们的高下期间，光辉殿下命我转告：食宿全免——住最好的地牢，上好的面包与清水管够。」
-
-老人呻吟起来。「全完了！」他狂乱地喊道。可诺曼没理会他：他已掏出笔记本，正从容地记下各项细节。
-
-===Original===
-“Three they be,” the Governor proceeded, “Lolo, Mimi, and Zuzu. Lolo makes 5 scarves while Mimi makes 2; but Zuzu makes 4 while Lolo makes 3! Again, so fairylike is Zuzu’s handiwork, 5 of her scarves weigh no more than one of Lolo’s; yet Mimi’s is lighter still﻿—5 of hers will but balance 3 of Zuzu’s! And for warmth one of Mimi’s is equal to 4 of Zuzu’s; yet one of Lolo’s is as warm as 3 of Mimi’s!”
-
-Here the little lady once more clapped her hands.
-
-“It is our signal of dismissal!” the Governor hastily said. “Pay Her Radiancy your farewell compliments﻿—and walk out backwards.”
-
-The walking part was all the elder tourist could manage. Norman simply said “Tell Her Radiancy we are transfixed by the spectacle of Her Serene Brilliance, and bid an agonized farewell to her Condensed Milkiness!”
-
-“Her Radiancy is pleased,” the Governor reported, after duly translating this. “She casts on you a glance from Her Imperial Eyes, and is confident that you will catch it!”
-
-===Chinese===
-「三位参赛者是，」总督继续道，「洛洛、米米和祖祖。洛洛织 5 条围巾的工夫，米米织 2 条；可祖祖织 4 条的工夫，洛洛只织 3 条！再者，祖祖的手艺轻灵如仙，她的 5 条还不抵洛洛 1 条的分量；而米米的更轻——她的 5 条才跟祖祖的 3 条相抵！论保暖，米米的 1 条顶祖祖的 4 条；而洛洛的 1 条又抵米米的 3 条！」
-
-说到这里，小女君又拍起手来。
-
-「这是我们告退的信号！」总督急忙说。「向光辉殿下致告别辞——然后倒退着走出去。」
-
-倒退这一半，年长的旅行者还勉强对付得了。诺曼则干脆说了一句：「告诉光辉殿下，我等为澄澈辉煌陛下的景象所震慑，谨向炼乳娘娘道一声肝肠寸断的告别！」
-
-「光辉殿下甚为满意。」总督如实翻译之后禀报道。「她以帝国之眼向二位投来一瞥，并深信你们必将接住！」
-
-===Original===
-“That I warrant we shall!” the elder traveller moaned to himself distractedly.
-
-Once more they bowed low, and then followed the Governor down a winding staircase to the Imperial Dungeon, which they found to be lined with coloured marble, lighted from the roof, and splendidly though not luxuriously furnished with a bench of polished malachite. “I trust you will not delay the calculation,” the Governor said, ushering them in with much ceremony. “I have known great inconvenience﻿—great and serious inconvenience﻿—result to those unhappy ones who have delayed to execute the commands of Her Radiancy! And on this occasion she is resolute: she says the thing must and shall be done: and she has ordered up ten thousand additional bamboos!” With these words he left them, and they heard him lock and bar the door on the outside.
-
-“I told you how it would end!” moaned the elder traveller, wringing his hands, and quite forgetting in his anguish that he had himself proposed the expedition, and had never predicted anything of the sort. “Oh that we were well out of this miserable business!”
-
-“Courage!” cried the younger cheerily. “*Haec olim meminisse juvabit!* The end of all this will be glory!”
-
-“Glory without the *L*!” was all the poor old man could say, as he rocked himself to and fro on the malachite bench. “Glory without the *L*!”
-
-===Chinese===
-「这个嘛，我担保接得住！」年长的旅行者心烦意乱地自怨自艾。
-
-他们再次深深鞠躬，随后随总督走下一道螺旋楼梯，来到帝国地牢。只见牢内四壁镶着彩色大理石，屋顶透光，陈设华贵而不奢靡：一条磨光的孔雀石长凳。「还望二位不要耽搁计算。」总督一面以繁文缛节引他们入内，一面说。「我见过的，凡迟迟不执行光辉殿下旨意的不幸之人，无不蒙受极大的不便——极大而且严重的不便！这一次她已下定决心：她说此事必须办到、也必将办到：她已加拨了一万根竹子！」说罢他便离去，两人听见他在外面锁门、上了门闩。
-
-「我说过会怎么收场吧！」年长的旅行者搓着手哀叹，悲痛之中全然忘了这一趟远征本是他自己提议的，而且他从未预言过任何诸如此类的结局。「唉，要是能从这件倒霉差事里脱身就好！」
-
-「勇气！」年轻的一个欢快地喊道。「*Haec olim meminisse juvabit!*（有朝一日，连回忆这个也会是甜蜜的！）这一切的结局将是荣耀！」
-
-「Glory 去掉 *L*（血淋淋，gory）！」可怜的老人坐在孔雀石长凳上前后摇晃，只会说这一句。「Glory 去掉 *L*！」
 
 ## List of Illustrations / 插图目录
 
@@ -2140,701 +2838,3 @@ Once more they bowed low, and then followed the Governor down a winding staircas
 1. 「切尔西甜包」的记分。
 2. 晚宴家谱示意图。
 3. 正方形及其门户示意图。
-
-## Knot III Mad Mathesis / 乱结三 疯癫数学
-
-===Original===
-> “I waited for the train.”
-
-===Chinese===
-> 「我等候着那班火车。」
-
-===Original===
-“Well, they call me so because I *am* a little mad, I suppose,” she said, good-humouredly, in answer to Clara’s cautiously-worded question as to how she came by so strange a nickname. “You see, I never do what sane people are expected to do nowadays. I never wear long trains, (talking of trains, that’s the Charing Cross Metropolitan Station﻿—I’ve something to tell you about *that*), and I never play lawn-tennis. I can’t cook an omelette. I can’t even set a broken limb! *There’s* an ignoramus for you!”
-
-Clara was her niece, and full twenty years her junior; in fact, she was still attending a High School﻿—an institution of which Mad Mathesis spoke with undisguised aversion. “Let a woman be meek and lowly!” she would say. “None of your High Schools for me!” But it was vacation-time just now, and Clara was her guest, and Mad Mathesis was showing her the sights of that Eighth Wonder of the world﻿—London.
-
-===Chinese===
-「这个嘛，他们这样叫我，大概是因为我*确实*有点疯。」她和颜悦色地说，回答克拉拉字斟句酌的提问——问她怎么得了这么个古怪的绰号。「你想，如今头脑健全的人该做的事，我一概不做。我从不穿拖地长裙（train）（说到 train，那边就是查令十字的都市车站——关于*它*，我有话要告诉你），我也从不打草地网球。我不会煎蛋卷。我连断肢都不会接！*瞧*，这就是个无知的人！」
-
-克拉拉是她的外甥女，比她整整小二十岁；其实她还在上高级中学——对这所学校，疯癫数学毫不掩饰地嫌恶。「女人就该温顺谦卑！」她总说。「我可不进你们那种高级中学！」不过眼下正是假期，克拉拉来做客，疯癫数学正领她游览世界第八大奇迹——伦敦。
-
-===Original===
-“The Charing Cross Metropolitan Station!” she resumed, waving her hand towards the entrance as if she were introducing her niece to a friend. “The Bayswater and Birmingham Extension is just completed, and the trains now run round and round continuously﻿—skirting the border of Wales, just touching at York, and so round by the east coast back to London. The way the trains run is *most* peculiar. The westerly ones go round in two hours; the easterly ones take three; but they always manage to start two trains from here, opposite ways, punctually every quarter-of-an-hour.”
-
-“They part to meet again,” said Clara, her eyes filling with tears at the romantic thought.
-
-“No need to cry about it!” her aunt grimly remarked. “They don’t meet on the same line of rails, you know. Talking of meeting, an idea strikes me!” she added, changing the subject with her usual abruptness. “Let’s go opposite ways round, and see which can meet most trains. No need for a chaperon﻿—ladies’ saloon, you know. You shall go whichever way you like, and we’ll have a bet about it!”
-
-===Chinese===
-「查令十字的都市车站！」她重新开了口，朝入口挥一挥手，仿佛在把外甥女介绍给一位朋友。「贝斯沃特至伯明翰延长线刚刚竣工，火车如今循环不息地转圈——绕过威尔士边界，在约克稍停，再沿东海岸转回伦敦。这车的跑法*最*独特。西行的两小时跑一圈；东行的要三小时；但这里每隔一刻钟，总能准点发出两班方向相反的火车。」
-
-「它们分手，是为了再相逢。」克拉拉说，这个浪漫的念头使她眼里噙满泪水。
-
-「犯不着为这个哭！」姨母冷冷地说。「要知道，它们并不是在同一条铁轨上相逢。说起相逢，我有了个主意！」她以惯常的突兀转换了话题。「咱们反着方向各绕一圈，看谁遇到的火车多。用不着陪护人——有女士专用车厢呢。你想坐哪个方向就坐哪个方向，咱们来赌一把！」
-
-===Original===
-“I never make bets,” Clara said very gravely. “Our excellent preceptress has often warned us﻿—”
-
-“You’d be none the worse if you did!” Mad Mathesis interrupted. “In fact, you’d be the better, I’m certain!”
-
-“Neither does our excellent preceptress approve of puns,” said Clara. “But we’ll have a match, if you like. Let me choose my train,” she added after a brief mental calculation, “and I’ll engage to meet exactly half as many again as you do.”
-
-“Not if you count fair,” Mad Mathesis bluntly interrupted. “Remember, we only count the trains we meet *on the way*. You mustn’t count the one that starts as you start, nor the one that arrives as you arrive.”
-
-“That will only make the difference of *one* train,” said Clara, as they turned and entered the station. “But I never travelled alone before. There’ll be no one to help me to alight. However, I don’t mind. Let’s have a match.”
-
-===Chinese===
-「我从不打赌。」克拉拉十分郑重地说。「我们优秀的女学监常常告诫我们——」
-
-「打了你也不会怎么样！」疯癫数学打断道。「说真的，只会更好，我敢担保！」
-
-「我们优秀的女学监也不赞成双关语。」克拉拉说。「不过比一比倒可以，要是您愿意。让我自己挑火车，」她心里飞快地算了一下，补充道，「我保证遇到的火车比你多整整一半。」
-
-「除非你数得公道。」疯癫数学直截了当地打断。「记住，我们只数*路上*遇到的火车。你出发时同时出发的那班不能数，你到达时同时到达的那班也不能数。」
-
-「那也只差*一*班车而已。」克拉拉说，这时她们转身进了车站。「可我从前没独自旅行过。下车时没人扶我。不过不要紧。比吧。」
-
-===Original===
-A ragged little boy overheard her remark, and came running after her. “Buy a box of cigar-lights, Miss!” he pleaded, pulling her shawl to attract her attention. Clara stopped to explain.
-
-“I never smoke cigars,” she said in a meekly apologetic tone. “Our excellent preceptress﻿—,” but Mad Mathesis impatiently hurried her on, and the little boy was left gazing after her with round eyes of amazement.
-
-The two ladies bought their tickets and moved slowly down the central platform, Mad Mathesis prattling on as usual﻿—Clara silent, anxiously reconsidering the calculation on which she rested her hopes of winning the match.
-
-“Mind where you go, dear!” cried her aunt, checking her just in time. “One step more, and you’d have been in that pail of cold water!”
-
-“I know, I know,” Clara said, dreamily. “The pale, the cold, and the moony﻿—”
-
-“Take your places on the springboards!” shouted a porter.
-
-===Chinese===
-一个衣衫褴褛的小男孩听见了她的话，追了上来。「买一盒雪茄引火棒吧，小姐！」他恳求道，扯扯她的披肩引起她注意。克拉拉停下来解释。
-
-「我从不抽雪茄。」她温顺而歉意地说。「我们优秀的女学监——」可是疯癫数学不耐烦地催她快走，小男孩被撇在原地，瞪圆了眼睛，惊愕地望着她的背影。
-
-两位女士买了票，沿中央站台缓缓而行，疯癫数学照例絮絮说个不停——克拉拉默不作声，正焦急地重新盘算着那笔寄托了她取胜希望的账。
-
-「看着脚下，宝贝！」姨母喊道，及时拉住了她。「再多一步，你就进那桶冷水里了！」
-
-「我知道，我知道。」克拉拉梦呓般地说。「苍白（pale）与水桶（pail）、寒冷，还有月亮朦朦——」
-
-「各位请上跳板就位！」一名搬运工喊道。
-
-===Original===
-“What are *they* for!” Clara asked in a terrified whisper.
-
-“Merely to help us into the trains.” The elder lady spoke with the nonchalance of one quite used to the process. “Very few people can get into a carriage without help in less than three seconds, and the trains only stop for one second.” At this moment the whistle was heard, and two trains rushed into the station. A moment’s pause, and they were gone again; but in that brief interval several hundred passengers had been shot into them, each flying straight to his place with the accuracy of a Minie bullet﻿—while an equal number were showered out upon the side-platforms.
-
-Three hours had passed away, and the two friends met again on the Charing Cross platform, and eagerly compared notes. Then Clara turned away with a sigh. To young impulsive hearts, like hers, disappointment is always a bitter pill. Mad Mathesis followed her, full of kindly sympathy.
-
-===Chinese===
-「它们是*干什么*用的呀！」克拉拉吓坏了，悄声问。
-
-「不过是送我们上车用的。」年长的女士说，口气里满是熟门熟路者的满不在乎。「三秒钟之内不靠帮助就钻进车厢的人寥寥无几，而火车只停一秒钟。」话音未落，哨声响起，两列火车冲进车站。略停一瞬，又呼啸而去；但就在那一瞬之间，好几百名乘客被射进车中，人人像米尼弹一样笔直而精准地飞向自己的座位——同时有同样多的人被倾泻到两侧站台上。
-
-三个钟头过去，两位朋友在查令十字的站台上重新会合，急切地核对结果。克拉拉随即叹着气转过身去。对像她这样年轻而冲动的心，失望永远是一粒苦药丸。疯癫数学满怀慈爱的同情，跟了过去。
-
-===Original===
-“Try again, my love!” she said, cheerily. “Let us vary the experiment. We will start as we did before, but not to begin counting till our trains meet. When we see each other, we will say ‘One!’ and so count on till we come here again.”
-
-Clara brightened up. “I shall win *that*,” she exclaimed eagerly, “if I may choose my train!”
-
-Another shriek of engine whistles, another upheaving of springboards, another living avalanche plunging into two trains as they flashed by: and the travellers were off again.
-
-Each gazed eagerly from her carriage window, holding up her handkerchief as a signal to her friend. A rush and a roar. Two trains shot past each other in a tunnel, and two travellers leaned back in their corners with a sigh﻿—or rather with *two* sighs﻿—of relief. “One!” Clara murmured to herself. “Won! It’s a word of good omen. *This* time, at any rate, the victory will be mine!”
-
-But *was* it?
-
-===Chinese===
-「再试一次，宝贝！」她兴冲冲地说。「咱们变一变实验。照旧出发，但直到两车相遇才开始计数。咱们互相看见时，就喊『一！』然后一路数下去，直到回到这里。」
-
-克拉拉眼睛一亮。「*这个*我准赢。」她急切地喊道，「只要让我自己挑火车！」
-
-又是一阵机车尖啸，又是一番跳板翻腾，又是一股活的人流雪崩，趁两列火车掠过之际灌进车厢：旅行者们又出发了。
-
-两人各自急切地望着车窗外，举起手帕向朋友发信号。一阵疾驰，一声轰鸣。两列火车在隧道里对掠而过，两位旅行者各自靠回座位一角，舒了一口气——不如说舒了*两*口气。「一！」克拉拉暗自念道。「赢了！这是个吉利的字眼。*这*一回，胜利无论如何是我的了！」
-
-可是，*果真如此吗*？
-
-## Knot V Oughts and Crosses / 乱结五 圈圈与叉叉
-
-===Original===
-> “Look here, upon this picture, and on this.”
-
-===Chinese===
-> 「瞧这儿，这一幅画，再瞧这一幅。」
-
-===Original===
-“And what made you choose the first train, Goosey?” said Mad Mathesis, as they got into the cab. “Couldn’t you count better than *that*?”
-
-“I took an extreme case,” was the tearful reply. “Our excellent preceptress always says ‘When in doubt, my dears, take an extreme case.’ And I *was* in doubt.”
-
-“Does it always succeed?” her aunt enquired.
-
-Clara sighed. “Not *always*,” she reluctantly admitted. “And I can’t make out why. One day she was telling the little girls﻿—they make such a noise at tea, you know﻿—‘The more noise you make, the less jam you will have, and vice versa.’ And I thought they wouldn’t know what ‘vice versa’ meant: so I explained it to them. I said ‘If you make an infinite noise, you’ll get no jam: and if you make no noise, you’ll get an infinite lot of jam.’ But our excellent preceptress said that wasn’t a good instance. *Why* wasn’t it?” she added plaintively.
-
-===Chinese===
-「那你干吗挑头一班火车呢，小鹅儿？」上马车时疯癫数学说。「你数数总不至于*那么*差吧？」
-
-「我取了一个极端情形。」对方含泪答道。「我们优秀的女学监总说：『有疑而难决时，孩子们，就取极端情形。』我当时*确实*有疑。」
-
-「那法子回灵吗？」姨母问。
-
-克拉拉叹了口气。「也*不是*回回都灵。」她勉勉强强地承认。「我也想不明白为什么。有一天她在训那些小女孩——她们喝茶时吵得要命，你知道——『闹得越响，果酱越少，反过来（vice versa）也一样。』我想她们准不懂『反过来』是什么意思：就给她们解释了。我说：『要是你们闹出无限的声响，就一点果酱也得不到：要是一点声响也不闹，就能得到无限多的果酱。』可我们优秀的女学监说这个例子不好。*为什么*不好呢？」她哀怨地加了一句。
-
-===Original===
-Her aunt evaded the question. “One sees certain objections to it,” she said. “But how did you work it with the Metropolitan trains? None of them go infinitely fast, I believe.”
-
-“I called them hares and tortoises,” Clara said﻿—a little timidly, for she dreaded being laughed at. “And I thought there couldn’t be so many hares as tortoises on the Line: so I took an extreme case﻿—one hare and an infinite number of tortoises.”
-
-“An extreme case, indeed,” her aunt remarked with admirable gravity: “and a most dangerous state of things!”
-
-“And I thought, if I went with a tortoise, there would be only *one* hare to meet: but if I went with the hare﻿—you know there were *crowds* of tortoises!”
-
-“It wasn’t a bad idea,” said the elder lady, as they left the cab, at the entrance of Burlington House. “You shall have another chance today. We’ll have a match in marking pictures.”
-
-===Chinese===
-姨母把这个话题岔了过去。「总有几处可挑剔的。」她说。「不过，都市铁路的火车你是怎么对付的？我相信它们没有一列跑得无限快。」
-
-「我把它们叫做兔子和乌龟。」克拉拉说——有点胆怯，因为她怕被人笑话。「我想这条线上兔子总不至于和乌龟一样多：所以就取了个极端情形——一只兔子，外加无限多只乌龟。」
-
-「好一个极端情形。」姨母以令人叹服的严肃说道：「而且是一番万分凶险的局事！」
-
-「于是我想，要是我跟着一只乌龟走，要遇到的兔子就只有*一只*：可要是我跟着兔子走——你知道，乌龟可是*成群结队*的！」
-
-「这主意不赖。」年长的女士说，这时她们已在伯灵顿府门口下了马车。「今天再给你一次机会。咱们来比赛给画打分。」
-
-===Original===
-Clara brightened up. “I should like to try again, very much,” she said. “I’ll take more care this time. How are we to play?”
-
-To this question Mad Mathesis made no reply: she was busy drawing lines down the margins of the catalogue. “See,” she said after a minute, “I’ve drawn three columns against the names of the pictures in the long room, and I want you to fill them with oughts and crosses﻿—crosses for good marks and oughts for bad. The first column is for choice of subject, the second for arrangement, the third for colouring. And these are the conditions of the match. You must give three crosses to two or three pictures. You must give two crosses to four or five﻿—”
-
-“Do you mean *only* two crosses?” said Clara. “Or may I count the three-cross pictures among the two-cross pictures?”
-
-“Of course you may,” said her aunt. “Anyone, that has *three* eyes, may be said to have *two* eyes, I suppose?”
-
-Clara followed her aunt’s dreamy gaze across the crowded gallery, half-dreading to find that there was a three-eyed person in sight.
-
-===Chinese===
-克拉拉眼睛一亮。「我很想再试一次。」她说。「这回我会更当心。怎么个比法？」
-
-对这个问题，疯癫数学未作回答：她正忙着沿图录的页边画线。「瞧，」过了一分钟她说，「我给长厅里那些画的名字旁边画了三栏，要你用圈圈和叉叉填满——叉叉是好分，圈圈是坏分。第一栏评选题，第二栏评布局，第三栏评着色。比赛的条件是：你必须给两幅或三幅画打三个叉。必须给四幅或五幅打两个叉——」
-
-「您是说*只*打两个叉吗？」克拉拉问。「还是说，打了三个叉的画也可以算进打两个叉的画里？」
-
-「当然可以。」姨母说。「随便哪个人，既然有*三*只眼睛，总也可以说是有*两*只眼睛的吧？」
-
-克拉拉顺着姨母悠悠然的目光扫过拥挤的展厅，提心吊胆，生怕视野里真有一个三只眼的人。
-
-===Original===
-“And you must give one cross to nine or ten.”
-
-“And which wins the match?” Clara asked, as she carefully entered these conditions on a blank leaf in her catalogue.
-
-“Whichever marks fewest pictures.”
-
-“But suppose we marked the same number?”
-
-“Then whichever uses most marks.”
-
-Clara considered. “I don’t think it’s much of a match,” she said. “I shall mark nine pictures, and give three crosses to three of them, two crosses to two more, and one cross each to all the rest.”
-
-“Will you, indeed?” said her aunt. “Wait till you’ve heard all the conditions, my impetuous child. You must give three oughts to one or two pictures, two oughts to three or four, and one ought to eight or nine. I don’t want you to be *too* hard on the R.A.’s.”
-
-===Chinese===
-「你还必须给九幅或十幅画各打一个叉。」
-
-「那谁算赢呢？」克拉拉问，一面把这些条件仔细记在图录的空白页上。
-
-「谁打的画最少。」
-
-「可要是我们打的数目一样呢？」
-
-「那就谁用的标记最多。」
-
-克拉拉想了想。「我看这比赛没多大意思。」她说。「我打九幅画：其中三幅各打三个叉，再两幅各打两个叉，其余的各打一个叉。」
-
-「是吗，真的吗？」姨母说。「且慢，我性急的孩子，还有条件没听完呢。你必须给一幅或两幅画打三个圈，给三幅或四幅打两个圈，给八幅或九幅各打一个圈。我不想让你对皇家美术学院院士们（R.A.）*太*刻薄。」
-
-===Original===
-Clara quite gasped as she wrote down all these fresh conditions. “It’s a great deal worse than Circulating Decimals!” she said. “But I’m determined to win, all the same!”
-
-Her aunt smiled grimly. “We can begin *here*,” she said, as they paused before a gigantic picture, which the catalogue informed them was the *Portrait of Lieutenant Brown, Mounted on His Favorite Elephant*.
-
-“He looks awfully conceited!” said Clara. “I don’t think he was the elephant’s favorite Lieutenant. What a hideous picture it is! And it takes up room enough for twenty!”
-
-“Mind what you say, my dear!” her aunt interposed. “It’s by an R.A.!”
-
-But Clara was quite reckless. “I don’t care who it’s by!” she cried. “And I shall give it three bad marks!”
-
-===Chinese===
-克拉拉一面记下这些新条件，一面直喘气。「这可比循环小数难缠多了！」她说。「不过我横下心要赢！」
-
-姨母冷冷一笑。「咱们可以*从这儿*开始。」她说。这时她们在一张巨画前停了下来——图录告诉她们，这是《布朗中尉骑其爱象肖像》。
-
-「他瞧着神气得不得了！」克拉拉说。「我看他可不是那头象所偏爱的中尉。多难看的一幅画！而且它一个就占了够挂二十幅的地方！」
-
-「说话当心，宝贝！」姨母插嘴道。「这可是皇家院士画的！」
-
-可克拉拉全豁出去了。「我才不管是画的！」她喊道。「我偏要给它打三个坏分！」
-
-===Original===
-Aunt and niece soon drifted away from each other in the crowd, and for the next half-hour Clara was hard at work, putting in marks and rubbing them out again, and hunting up and down for suitable pictures. This she found the hardest part of all. “I *can’t* find the one I want!” she exclaimed at last, almost crying with vexation.
-
-“What is it you want to find, my dear?” The voice was strange to Clara, but so sweet and gentle that she felt attracted to the owner of it, even before she had seen her; and when she turned, and met the smiling looks of two little old ladies, whose round dimpled faces, exactly alike, seemed never to have known a care, it was as much as she could do﻿—as she confessed to Aunt Mattie afterwards﻿—to keep herself from hugging them both.
-
-“I was looking for a picture,” she said, “that has a good subject﻿—and that’s well arranged﻿—but badly coloured.”
-
-===Chinese===
-姨母和外甥女很快便在人流中各自漂散，接下来半个钟头，克拉拉埋头苦干：打上标记，又擦掉重打，上上下下搜寻合适的画。她发现这是最难的一环。「我要的那幅*找*不着呀！」她终于喊了起来，急得几乎要哭。
-
-「你想找什么呀，亲爱的？」这声音克拉拉从没听见过，却那样甜美温柔，还没见着人，她就对声音的主人有了好感；待她转过身，迎上两位矮小老太太的盈盈笑脸——两张圆圆的、带酒涡的脸一模一样，仿佛从不知愁苦为何物——她后来向马蒂姨（Aunt Mattie）承认，她好不容易才克制住没把两位都搂进怀里。
-
-「我在找一幅画，」她说，「选题好——布局也好——就是着色糟。」
-
-===Original===
-The little old ladies glanced at each other in some alarm. “Calm yourself, my dear,” said the one who had spoken first, “and try to remember which it was. What *was* the subject?”
-
-“Was it an elephant, for instance?” the other sister suggested. They were still in sight of *Lieutenant Brown*.
-
-“I don’t know, indeed!” Clara impetuously replied. “You know it doesn’t matter a bit what the subject *is*, so long as it’s a good one!”
-
-Once more the sisters exchanged looks of alarm, and one of them whispered something to the other, of which Clara caught only the one word “mad.”
-
-===Chinese===
-两位矮小的老太太颇为惊慌地对视了一眼。「先静一静，亲爱的，」先开口的那位说，「好好想想到底是哪一幅。画的*是什么*来着？」
-
-「会不会是一头大象，比如说？」另一位姐妹提示道。她们此刻还望得见《布朗中尉》。
-
-「我真不知道！」克拉拉冲口而出。「要知道，画的是什么*根本*不要紧，只要画得好就行！」
-
-姐妹俩又一次惊慌地交换眼色，其中一个对另一个耳语了几句，克拉拉只听清了「疯」一个字。
-
-===Original===
-“They mean Aunt Mattie, of course,” she said to herself﻿—fancying, in her innocence, that London was like her native town, where everybody knew everybody else. “If you mean my aunt,” she added aloud, “she’s *there*﻿—just three pictures beyond *Lieutenant Brown*.”
-
-“Ah, well! Then you’d better go to her, my dear!” her new friend said, soothingly. “*She’ll* find you the picture you want. Goodbye, dear!”
-
-“Goodbye, dear!” echoed the other sister, “Mind you don’t lose sight of your aunt!” And the pair trotted off into another room, leaving Clara rather perplexed at their manner.
-
-“They’re real darlings!” she soliloquised. “I wonder why they pity me so!” And she wandered on, murmuring to herself “It must have two good marks, and﻿—”
-
-===Chinese===
-「她们说的当然是马蒂姨。」她自忖道——天真地以为伦敦同她家乡的小镇一样，人人相识。「要是你们说的是我姨母，」她扬声补了一句，「她*在那儿*——过了《布朗中尉》再数三幅就是。」
-
-「啊，原来如此！那你还是快到她那儿去吧，亲爱的！」新朋友抚慰地说。「*她*会帮你找到你要的那幅画的。再见，亲爱的！」
-
-「再见，亲爱的！」另一位姐妹应道，「千万别让姨母走丢了！」这一对碎步跑进另一个展厅，撇下克拉拉，对她们的态度颇为纳闷。
-
-「真是两位小可爱！」她自言自语。「真不明白她们干吗那么可怜我！」她又信步走去，口中喃喃：「它该有两个好分，还有——」
-
-## Knot VII Petty Cash / 乱结七 零用账
-
-===Original===
-> “Base is the slave that pays.”
-
-===Chinese===
-> 「付账的奴隶最卑贱。」
-
-===Original===
-“Aunt Mattie!”
-
-“My child?”
-
-“*Would* you mind writing it down at once? I shall be quite *certain* to forget it if you don’t!”
-
-“My dear, we really must wait till the cab stops. How can I possibly write anything in the midst of all this jolting?”
-
-“But *really* I shall be forgetting it!”
-
-Clara’s voice took the plaintive tone that her aunt never knew how to resist, and with a sigh the old lady drew forth her ivory tablets and prepared to record the amount that Clara had just spent at the confectioner’s shop. Her expenditure was always made out of her aunt’s purse, but the poor girl knew, by bitter experience, that sooner or later “Mad Mathesis” would expect an exact account of every penny that had gone, and she waited, with ill-concealed impatience, while the old lady turned the tablets over and over, till she had found the one headed “**Petty cash.**”
-
-===Chinese===
-「马蒂姨！」
-
-「我的孩子？」
-
-「您*能不能*这就把它记下来？您要不记，我*肯定*会忘掉的！」
-
-「亲爱的，总得等马车停稳呀。颠成这样，我怎么写字？」
-
-「可我*真的*要忘了呀！」
-
-克拉拉的嗓音带上了那种哀婉的调子，她姨母从来拿它没办法。老太太叹了口气，掏出象牙记事板，准备把克拉拉刚才在糕点店花掉的数目记下来。她的开销一向从姨母的钱袋里出，可这可怜的姑娘凭惨痛的经验知道，迟早「疯癫数学」会要她对花掉的每一便士报个分毫不差的账。老太太把记事板翻过来倒过去，她便怀着掩不住的焦灼等着，直到找出题着「**零用账**」的那一块。
-
-===Original===
-“Here’s the place,” she said at last, “and here we have yesterday’s luncheon duly entered. *One glass lemonade* (Why can’t you drink water, like me?) *three sandwiches* (They never put in half mustard enough. I told the young woman so, to her face; and she tossed her head﻿—like her impudence!) *and seven biscuits*. *Total one-and-twopence.* Well, now for today’s?”
-
-“One glass of lemonade﻿—” Clara was beginning to say, when suddenly the cab drew up, and a courteous railway-porter was handing out the bewildered girl before she had had time to finish her sentence.
-
-Her aunt pocketed the tablets instantly. “Business first,” she said: “petty cash﻿—which is a form of pleasure, whatever *you* may think﻿—afterwards.” And she proceeded to pay the driver, and to give voluminous orders about the luggage, quite deaf to the entreaties of her unhappy niece that she would enter the rest of the luncheon account. “My dear, you really must cultivate a more capacious mind!” was all the consolation she vouchsafed to the poor girl. “Are not the tablets of your memory wide enough to contain the record of one single luncheon?”
-
-“Not wide enough! Not half wide enough!” was the passionate reply.
-
-===Chinese===
-「在这儿呢。」她终于说道，「昨天的午餐也规规矩矩记着呢。*一杯柠檬水*（你干吗不能像我一样喝水？）*三块三明治*（芥末从来放不到一半的量。这话我当面对那年轻女店员说了；她还一扬头——好大的架子！）*七块饼干*。*合计一先令二便士。*好了，今天的呢？」
-
-「一杯柠檬水——」克拉拉刚要说，马车忽然停了，一位彬彬有礼的车站搬运工已趁她话没说完，把这位晕头转向的姑娘搀下了车。
-
-姨母立刻把记事板揣了起来。「正事要紧。」她说：「零用账——不管*你*怎么想，它也算一种乐事——回头再记。」接着她便付车钱、就行李絮絮叨叨地吩咐个没完，全然听不见那不幸的外甥女恳求她把午餐账的其余部分记下来的呼声。「亲爱的，你真得养成一个更宽广的头脑！」这是她施舍给可怜姑娘的全部安慰。「你那记忆的记事板，难道还容不下一顿午餐的账目？」
-
-「容不下！差得远呢！」这一句答话满含激情。
-
-===Original===
-The words came in aptly enough, but the voice was not that of Clara, and both ladies turned in some surprise to see who it was that had so suddenly struck into their conversation. A fat little old lady was standing at the door of a cab, helping the driver to extricate what seemed an exact duplicate of herself: it would have been no easy task to decide which was the fatter, or which looked the more good-humoured of the two sisters.
-
-“I tell you the cab-door isn’t half wide enough!” she repeated, as her sister finally emerged, somewhat after the fashion of a pellet from a popgun, and she turned to appeal to Clara. “Is it, dear?” she said, trying hard to bring a frown into a face that dimpled all over with smiles.
-
-“Some folks is too wide for ’em,” growled the cabdriver.
-
-“Don’t provoke me, man!” cried the little old lady, in what she meant for a tempest of fury. “Say another word and I’ll put you into the County Court, and sue you for a Habeas Corpus!” The cabman touched his hat, and marched off, grinning.
-
-===Chinese===
-这话接得倒是恰逢其时，可嗓音却不是克拉拉的。两位女士颇为诧异地转过身，看是谁这样突然插进了她们的谈话。一位胖乎乎的矮小老太太正站在一辆马车的门口，帮着车夫往外弄一个看上去跟她本人一模一样的人：这两姐妹谁更胖些、谁看上去脾气更好些，还真不好裁断。
-
-「我说，这车门就是差得远，不够宽！」她又重复了一遍——她妹妹终于钻了出来，那架势颇像气枪里射出的一粒弹丸——她转向克拉拉求援。「是不是呀，亲爱的？」她说，拼命想在一张笑涡四起的脸上挤出一点怒容。
-
-「有些人呐，就是太宽了。」车夫嘟囔道。
-
-「别惹我，你这家伙！」矮小的老太太喊道，那架势她本意是一场狂怒风暴。「再说一个字，我就把你告到郡法院，用人身保护令（Habeas Corpus）起诉你！」车夫碰了碰帽子，咧着嘴走开了。
-
-===Original===
-“Nothing like a little Law to cow the ruffians, my dear!” she remarked confidentially to Clara. “You saw how he quailed when I mentioned the Habeas Corpus? Not that I’ve any idea what it means, but it sounds very grand, doesn’t it?”
-
-“It’s very provoking,” Clara replied, a little vaguely.
-
-“Very!” the little old lady eagerly repeated. “And we’re very much provoked indeed. Aren’t we, sister?”
-
-“I never was so provoked in all my life!” the fatter sister assented, radiantly.
-
-By this time Clara had recognised her picture-gallery acquaintances, and, drawing her aunt aside, she hastily whispered her reminiscences. “I met them first in the Royal Academy﻿—and they were very kind to me﻿—and they were lunching at the next table to us, just now, you know﻿—and they tried to help me to find the picture I wanted﻿—and I’m sure they’re dear old things!”
-
-“Friends of yours, are they?” said Mad Mathesis. “Well, I like their looks. You can be civil to them, while I get the tickets. But do try and arrange your ideas a little more chronologically!”
-
-===Chinese===
-「治治这些粗坯，没有什么比一点法律更管用的了，亲爱的！」她推心置腹地对克拉拉说。「你看见我一提人身保护令，他就怂了吧？倒不是说我懂那是什么意思，可听着真气派，是不是？」
-
-「真让人生气。」克拉拉有点含糊地答道。
-
-「可不！」矮小的老太太热切地重复。「我们也确实气得很。是不是呀，妹妹？」
-
-「我活了这辈子，就没这么气过！」更胖的那位姐妹容光焕发地表了态。
-
-这时克拉拉已认出这两位画展上结识的熟人，便把姨母拉到一边，急急地耳语起旧事来。「我先是在皇家美术学院遇到她们——她们待我很好——方才她们就在我们隔壁桌吃午饭，您知道的——她们还想帮我找我要的那幅画——我敢说她们真是两位可亲的老宝贝！」
-
-「你的朋友，是吗？」疯癫数学说。「嗯，我瞧着也顺眼。你去跟她们寒暄，我去买车票。不过，拜托你把自己的想法按时间顺序理一理！」
-
-===Original===
-And so it came to pass that the four ladies found themselves seated side by side on the same bench waiting for the train, and chatting as if they had known one another for years.
-
-“Now this I call quite a remarkable coincidence!” exclaimed the smaller and more talkative of the two sisters﻿—the one whose legal knowledge had annihilated the cabdriver. “Not only that we should be waiting for the same train, and at the same station﻿—*that* would be curious enough﻿—but actually on the same day, and the same hour of the day! That’s what strikes *me* so forcibly!” She glanced at the fatter and more silent sister, whose chief function in life seemed to be to support the family opinion, and who meekly responded﻿—
-
-“And me too, sister!”
-
-“Those are not *independent* coincidences﻿—” Mad Mathesis was just beginning, when Clara ventured to interpose.
-
-“There’s no jolting here,” she pleaded meekly. “*Would* you mind writing it down now?”
-
-Out came the ivory tablets once more. “What was it, then?” said her aunt.
-
-===Chinese===
-于是事情就这样成了：四位女士并肩坐在同一条长椅上候车，聊得仿佛是多年的故交。
-
-「这个嘛，我可要称之为一个非同寻常的巧合！」两姐妹中个子较小、话较多的那位——就是那位凭法律知识把车夫打得落花流水的——喊道。「何止我们等的是同一班火车、在同一个车站——*这*已经够古怪的了——而且还是同一天、一天里的同一时刻！*我*就是对这一点感触尤深！」她瞟了一眼较胖、较沉默的那位姐妹——此人一生的主要职能似乎是拥护家庭舆论——后者温顺地应道——
-
-「还有我，姐姐！」
-
-「这些可不是*相互独立*的巧合——」疯癫数学正要开口，克拉拉壮着胆子插了进来。
-
-「这儿不颠。」她怯生生地恳求。「您*现在*能记下来吗？」
-
-象牙记事板又掏了出来。「那么，是什么来着？」姨母问。
-
-===Original===
-“One glass of lemonade, one sandwich, one biscuit﻿—Oh dear me!” cried poor Clara, the historical tone suddenly changing to a wail of agony.
-
-“Toothache?” said her aunt calmly, as she wrote down the items. The two sisters instantly opened their reticules and produced two different remedies for neuralgia, each marked “unequalled.”
-
-“It isn’t that!” said poor Clara. “Thank you very much. It’s only that I *can’t* remember how much I paid!”
-
-“Well, try and make it out, then,” said her aunt. “You’ve got yesterday’s luncheon to help you, you know. And here’s the luncheon we had the day before﻿—the first day we went to that shop﻿—*one glass lemonade*, *four sandwiches*, *ten biscuits*. *Total, one-and-fivepence.*” She handed the tablets to Clara, who gazed at them with eyes so dim with tears that she did not at first notice that she was holding them upside down.
-
-===Chinese===
-「一杯柠檬水，一块三明治，一块饼干——哎呀我的天！」可怜的克拉拉喊道，那背诵史书般的庄重口吻陡然变成一声痛苦的哀号。
-
-「牙疼？」姨母一面平静地记下各项，一面说。两位姐妹立刻打开手袋，掏出两种不同的神经痛药，一个上面都标着「无与伦比」。
-
-「不是那个！」可怜的克拉拉说。「多谢二位。只是我*想不起来*付了多少钱！」
-
-「那就想办法算出来嘛。」姨母说。「你有昨天的午餐可以参照，知道吗。这儿还有我们前天——头一回去那家店那天——的午餐：*一杯柠檬水*，*四块三明治*，*十块饼干*。*合计一先令五便士。*」她把记事板递给克拉拉，克拉拉含泪凝望，两眼朦胧得一开始都没发觉自己把板子拿倒了。
-
-===Original===
-The two sisters had been listening to all this with the deepest interest, and at this juncture the smaller one softly laid her hand on Clara’s arm.
-
-“Do you know, my dear,” she said coaxingly, “my sister and I are in the very same predicament! Quite identically the very same predicament! Aren’t we, sister?”
-
-“Quite identically and absolutely the very﻿—” began the fatter sister, but she was constructing her sentence on too large a scale, and the little one would not wait for her to finish it.
-
-“Yes, my dear,” she resumed; “we were lunching at the very same shop as you were﻿—and we had two glasses of lemonade and three sandwiches and five biscuits﻿—and neither of us has the least idea what we paid. Have we, sister?”
-
-“Quite identically and absolutely﻿—” murmured the other, who evidently considered that she was now a whole sentence in arrears, and that she ought to discharge one obligation before contracting any fresh liabilities; but the little lady broke in again, and she retired from the conversation a bankrupt.
-
-===Chinese===
-两姐妹一直怀着最浓厚的兴趣听着这一切，这时，小的那位轻轻把手搭在克拉拉臂上。
-
-「你可知道，亲爱的，」她哄劝道，「我妹妹和我正处在和你一模一样的困境里！不折不扣、一模一样的困境！是不是呀，妹妹？」
-
-「不折不扣、千真万确、极其——」胖的那位姐妹开了个头，可她造句的规模太大，小的那位等不及她说完。
-
-「是这样，亲爱的。」她接着说；「我们就在你们那家店吃的午饭——我们要了两杯柠檬水、三块三明治、五块饼干——我们俩谁也想不起来付了多少钱。是不是呀，妹妹？」
-
-「不折不扣、千真万确——」另一位喃喃地说。她显然认为自己此刻已经欠下整整一句的债，理应先清偿这笔旧债、再举新的；可小个子的女士又插了进来，她只得作为一个破产者退出了谈话。
-
-===Original===
-“*Would* you make it out for us, my dear?” pleaded the little old lady.
-
-“You can do Arithmetic, I trust?” her aunt said, a little anxiously, as Clara turned from one tablet to another, vainly trying to collect her thoughts. Her mind was a blank, and all human expression was rapidly fading out of her face.
-
-A gloomy silence ensued.
-
-===Chinese===
-「*能不能*替我们算出来呀，亲爱的？」矮小的老太太恳求道。
-
-「你会算术，我信得过吧？」姨母略带焦虑地说。克拉拉从一块记事板看到另一块，徒劳地想把思绪聚拢起来。她脑子里一片空白，人的一切表情正迅速从她脸上褪去。
-
-接着是一阵阴郁的沉默。
-
-## Preface / 序
-
-===Original===
-This Tale originally appeared as a serial in *The Monthly Packet*, beginning in April, 1880. The writer’s intention was to embody in each Knot (like the medicine so dexterously, but ineffectually, concealed in the jam of our early childhood) one or more mathematical questions﻿—in Arithmetic, Algebra, or Geometry, as the case might be﻿—for the amusement, and possible edification, of the fair readers of that Magazine.
-
-L. C.
-
-October, 1885.
-
-===Chinese===
-这个故事最初以连载形式刊登于《每月一包》（*The Monthly Packet*），始于 1880 年 4 月。作者的意图，是在每个乱结里（就像我们幼年时那被巧妙地——但徒劳地——藏在果酱里的药）藏进一道或多道数学题——视情况出自算术、代数或几何——以娱该刊那些美丽的读者，或许还能让她们受了教益。
-
-L. C.
-
-1885 年 10 月。
-
-## Knot IV The Dead Reckoning / 乱结四 航位推算
-
-===Original===
-> “I did dream of moneybags tonight.”
-
-===Chinese===
-> 「我今夜果真梦见了钱袋。」
-
-===Original===
-Noonday on the open sea within a few degrees of the Equator is apt to be oppressively warm; and our two travellers were now airily clad in suits of dazzling white linen, having laid aside the chain-armour which they had found not only endurable in the cold mountain air they had lately been breathing, but a necessary precaution against the daggers of the banditti who infested the heights. Their holiday-trip was over, and they were now on the way home, in the monthly packet which plied between the two great ports of the island they had been exploring.
-
-Along with their armour, the tourists had laid aside the antiquated speech it had pleased them to affect while in knightly disguise, and had returned to the ordinary style of two country gentlemen of the Twentieth Century.
-
-===Chinese===
-赤道附近几度之内的洋面上，正午总是热得逼人；我们的两位旅行者如今一身轻爽的雪白亚麻装，早已卸下那身锁子甲——在方才呼吸惯了的寒冷山间空气里，那玩意儿不仅穿得住，还是防备出没于高地的盗匪匕首的必要措施。他们的假日之旅已经结束，此刻正乘着每月一班的邮船返家，那船往来于他们所探访的这座岛的两大港口之间。
-
-连同铠甲一道，两位游客也卸下了他们乔装骑士时乐于仿效的古腔古调，恢复了两位置身于二十世纪的乡绅惯常的谈吐。
-
-===Original===
-Stretched on a pile of cushions, under the shade of a huge umbrella, they were lazily watching some native fishermen, who had come on board at the last landing-place, each carrying over his shoulder a small but heavy sack. A large weighing-machine, that had been used for cargo at the last port, stood on the deck; and round this the fishermen had gathered, and, with much unintelligible jabber, seemed to be weighing their sacks.
-
-“More like sparrows in a tree than human talk, isn’t it?” the elder tourist remarked to his son, who smiled feebly, but would not exert himself so far as to speak. The old man tried another listener.
-
-===Chinese===
-两人瘫在一堆软垫上，躲在一把大伞的荫凉里，懒洋洋地望着几个本地渔民——他们是上一个泊地上船的，每人肩上扛着一只又小又沉的口袋。甲板上立着一台称货物用过的大磅秤；渔民们围在秤旁，叽里咕噜说着谁也听不懂的话，像是在称他们的口袋。
-
-「这与其说是人话，不如说是树上的麻雀叫，对吧？」年长的游客对儿子评点道。儿子淡淡一笑，却不肯费神开口。老人另找听众。
-
-===Original===
-“What have they got in those sacks, Captain?” he inquired, as that great being passed them in his never ending parade to and fro on the deck.
-
-The Captain paused in his march, and towered over the travellers﻿—tall, grave, and serenely self-satisfied.
-
-“Fishermen,” he explained, “are often passengers in My ship. These five are from Mhruxi﻿—the place we last touched at﻿—and that’s the way they carry their money. The money of this island is heavy, gentlemen, but it costs little, as you may guess. We buy it from them by weight﻿—about five shillings a pound. I fancy a ten pound-note would buy all those sacks.”
-
-By this time the old man had closed his eyes﻿—in order, no doubt, to concentrate his thoughts on these interesting facts; but the Captain failed to realise his motive, and with a grunt resumed his monotonous march.
-
-===Chinese===
-「船长，他们那些口袋里装的是什么？」他趁那位大人物照例在甲板上没完没了地来回巡行、路过他们身边时，打听了一句。
-
-船长停下脚步，居高临下地罩住两位旅行者——高大、庄严、怡然自得。
-
-「渔民，」他解释道，「常搭*我的*船。这五位来自姆鲁克西（Mhruxi）——我们上一站靠岸的地方——他们就是这么个带钱的法子。这座岛的钱沉得很，先生们，不过料想你们也猜得到，价钱便宜。我们论重量从他们手里买——大概一磅五先令。我估摸着一张十镑钞票就能把那几袋全买下来。」
-
-这时老人已闭上了眼睛——多半是为了把心思集中在这些有趣的实情上；船长却没领会他的用意，哼了一声，又接着他那单调的巡行去了。
-
-===Original===
-Meanwhile the fishermen were getting so noisy over the weighing-machine that one of the sailors took the precaution of carrying off all the weights, leaving them to amuse themselves with such substitutes in the form of winch-handles, belaying-pins, etc., as they could find. This brought their excitement to a speedy end: they carefully hid their sacks in the folds of the jib that lay on the deck near the tourists, and strolled away.
-
-When next the Captain’s heavy footfall passed, the younger man roused himself to speak.
-
-“*What* did you call the place those fellows came from, Captain?” he asked.
-
-“Mhruxi, sir.”
-
-“And the one we are bound for?”
-
-The Captain took a long breath, plunged into the word, and came out of it nobly. “They call it Kgovjni, sir.”
-
-“K﻿—I give it up!” the young man faintly said.
-
-===Chinese===
-与此同时，渔民们在磅秤边越闹越凶，一名水手索性未雨绸缪，把砝码统统搬走，任他们拿绞盘手柄、系索栓之类找得到的家什充当替代品，自寻其乐。这一下他们的兴奋便迅速收场：他们把口袋仔细藏进游客近旁甲板上那只前帆的褶皱里，信步走开了。
-
-等船长的沉重脚步再次经过，年轻的一个打起精神开了口。
-
-「船长，那几个家伙来的地方，您管它叫*什么*来着？」他问。
-
-「姆鲁克西，先生。」
-
-「那我们要去的地方呢？」
-
-船长深深吸了一口气，一头扎进这个词里，又体面地钻了出来。「他们管它叫克格夫尼（Kgovjni），先生。」
-
-「克——我认输了！」年轻人有气无力地说。
-
-===Original===
-He stretched out his hand for a glass of iced water which the compassionate steward had brought him a minute ago, and had set down, unluckily, just outside the shadow of the umbrella. It was scalding hot, and he decided not to drink it. The effort of making this resolution, coming close on the fatiguing conversation he had just gone through, was too much for him: he sank back among the cushions in silence.
-
-His father courteously tried to make amends for his *nonchalance*.
-
-“Whereabouts are we now, Captain?” said he, “Have you any idea?”
-
-The Captain cast a pitying look on the ignorant landsman. “I could tell you *that*, sir,” he said, in a tone of lofty condescension, “to an inch!”
-
-“You don’t say so!” the old man remarked, in a tone of languid surprise.
-
-===Chinese===
-他伸手去够一杯冰水——那是一分钟前好心的服务员端给他的，不巧搁在了伞荫之外。水已烫得滚热，他决定不喝了。下这个决心所费的力气，紧跟着方才那场累人的谈话，叫他实在吃不消：他一言不发地瘫回软垫堆里。
-
-他父亲客客气气地想弥补他的*冷漠*。
-
-「船长，我们现在大概在什么位置？」他说，「您心里有数吗？」
-
-船长朝这无知的陆地人投去怜悯的一瞥。「*这个*嘛，先生，」他以居高临下的口吻说，「我能说到一英寸不差！」
-
-「不至于吧！」老人懒懒地表示了一下惊讶。
-
-===Original===
-“And mean so,” persisted the Captain. “Why, what do you suppose would become of My ship, if I were to lose My Longitude and My Latitude? Could *you* make anything of My Dead Reckoning?”
-
-“Nobody could, I’m sure!” the other heartily rejoined.
-
-But he had overdone it.
-
-“It’s *perfectly* intelligible,” the Captain said, in an offended tone, “to anyone that understands such things.” With these words he moved away, and began giving orders to the men, who were preparing to hoist the jib.
-
-Our tourists watched the operation with such interest that neither of them remembered the five moneybags, which in another moment, as the wind filled out the jib, were whirled overboard and fell heavily into the sea.
-
-But the poor fishermen had not so easily forgotten their property. In a moment they had rushed to the spot, and stood uttering cries of fury, and pointing, now to the sea, and now to the sailors who had caused the disaster.
-
-===Chinese===
-「而且做得到。」船长执拗地说。「哼，要是*我的*经度和*我的*纬度丢了，您以为*我的*船会落得什么下场？*您*能从*我的*航位推算里看出个所以然来吗？」
-
-「谁也看不出来，我敢肯定！」对方由衷地应道。
-
-可他这话说过头了。
-
-「它*完全*讲得通。」船长受了冒犯似的说，「对懂得这一行的人来说。」说罢他走开了，向正准备扬起前帆的水手们发号施令。
-
-我们的游客兴致勃勃地观看着操作，谁也没记起那五只钱袋——转眼间风鼓满了帆，钱袋被卷出舷外，沉沉地落进了海里。
-
-可可怜的渔民们没有这么健忘。转眼间他们已冲到出事地点，发出狂怒的喊叫，手指一会儿指向大海，一会儿指向闯了祸的水手。
-
-===Original===
-The old man explained it to the Captain.
-
-“Let us make it up among us,” he added in conclusion. “Ten pounds will do it, I think you said?”
-
-But the Captain put aside the suggestion with a wave of the hand.
-
-“No, sir!” he said, in his grandest manner. “You will excuse Me, I am sure; but these are My passengers. The accident has happened on board My ship, and under My orders. It is for Me to make compensation.” He turned to the angry fishermen. “Come here, my men!” he said, in the Mhruxian dialect. “Tell me the weight of each sack. I saw you weighing them just now.”
-
-Then ensued a perfect Babel of noise, as the five natives explained, all screaming together, how the sailors had carried off the weights, and they had done what they could with whatever came handy.
-
-Two iron belaying-pins, three blocks, six holystones, four winch-handles, and a large hammer, were now carefully weighed, the Captain superintending and noting the results. But the matter did not seem to be settled, even then: an angry discussion followed, in which the sailors and the five natives all joined: and at last the Captain approached our tourists with a disconcerted look, which he tried to conceal under a laugh.
-
-===Chinese===
-老人把事情向船长解释了。
-
-「咱们凑钱赔了吧。」他末了补充道。「十镑就够了吧，我记得您是这么说的？」
-
-可船长一挥手，把这项提议推开了。
-
-「不，先生！」他以最盛大的派头说。「您会体谅*我*的，我确信；这几位是*我的*乘客。事故出在*我的*船上，且发生在*我的*号令之下。理当由*我*来赔偿。」他转向愤怒的渔民们。「过来，伙计们！」他用姆鲁克西语说。「告诉我每只口袋的重量。我方才看见你们称来着。」
-
-接着便响起一片巴别塔式的喧嚣：五个本地人齐声尖叫着解释，水手们如何搬走了砝码，他们又是如何用手边随便什么家什凑合的。
-
-两根铁系索栓、三个滑轮、六块磨甲板石、四根绞盘手柄，还有一把大铁锤，如今都被仔细过了秤，船长亲自监督并记下结果。可事情到这地步似乎还没了结：一场气冲冲的争论接踵而来，水手和五个本地人全都卷了进去：最后，船长走到我们的游客跟前，一脸窘态，又强笑着遮掩。
-
-===Original===
-“It’s an absurd difficulty,” he said. “Perhaps one of you gentlemen can suggest something. It seems they weighed the sacks two at a time!”
-
-“If they didn’t have five separate weighings, of course you can’t value them separately,” the youth hastily decided.
-
-“Let’s hear all about it,” was the old man’s more cautious remark.
-
-“They *did* have five separate weighings,” the Captain said, “but﻿—Well, it beats *me* entirely!” he added, in a sudden burst of candour. “Here’s the result. First and second sack weighed twelve pounds; second and third, thirteen and a half; third and fourth, eleven and a half; fourth and fifth, eight: and then they say they had only the large hammer left, and it took *three* sacks to weigh it down﻿—that’s the first, third and fifth﻿—and *they* weighed sixteen pounds. There, gentlemen! Did you ever hear anything like *that*?”
-
-The old man muttered under his breath “If only my sister were here!” and looked helplessly at his son. His son looked at the five natives. The five natives looked at the Captain. The Captain looked at nobody: his eyes were cast down, and he seemed to be saying softly to himself “Contemplate one another, gentlemen, if such be your good pleasure. *I* contemplate *Myself*!”
-
-===Chinese===
-「这是个荒唐的难题。」他说。「二位先生也许谁能出个主意。他们称口袋，看来是两个两个称的！」
-
-「既然他们没分五次单称，当然没法一样一样估。」年轻人急忙下了断语。
-
-「先听人家说完。」老人的话要审慎得多。
-
-「他们*确实*分五次称了，」船长说，「可是——唉，这可真把*我*难倒了！」他忽然坦白起来。「结果是这样。头两只口袋共重 12 磅；第二、第三只，13 磅半；第三、第四只，11 磅半；第四、第五只，8 磅：然后他们说只剩那把大铁锤了，得*三*只口袋才压得住它——是第一、第三、第五只——*它们*共重 16 磅。瞧，先生们！你们可曾听过这样的奇事？」
-
-老人低声咕哝了一句「我妹妹在这儿就好了！」，然后无可奈何地望着儿子。儿子望着那五个本地人。五个本地人望着船长。船长谁也不望：他两眼低垂，仿佛在对自己轻声说：「先生们尽可以彼此相顾，倘若这样能让诸位快意。*我*只凝视*我自己*！」
-
-## To My Pupil / 致我的学生
-
-===Original===
-> Beloved pupil! Tamed by thee,
- 
-
- Addish-, Subtrac-, Multiplica-tion,
- 
-
- Division, Fractions, Rule of Three,
- 
-
- Attest thy deft manipulation!
-> Then onward! Let the voice of Fame
- 
-
- From Age to Age repeat thy story,
- 
-
- Till thou hast won thyself a name
- 
-
- Exceeding even Euclid’s glory!
-
-===Chinese===
-> 亲爱的学生！加法、减法、
- 
-
- 乘法、除法、分数、三率法，
- 
-
- 都已被你驯得服服帖帖，
- 
-
- 见证你一双巧手妙笔生花！
-> 往前去吧！让美名之声
- 
-
- 一代又一代传诵你的故事，
- 
-
- 直到你为自己赢得的名字
- 
-
- 连欧几里得的荣光也不如它！

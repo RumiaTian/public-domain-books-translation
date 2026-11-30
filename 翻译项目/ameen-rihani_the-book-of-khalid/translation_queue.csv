@@ -1,4 +1,5 @@
 file,size_kb,status
+prologue.md,5.8,done
 book-1.md,0.0,done
 epigraph-1.md,1.1,done
 1-1-probing-the-trivial.md,12.5,done
@@ -34,4 +35,3 @@ epigraph-3.md,1.2,done
 3-9-the-stoning-and-flight.md,11.5,done
 3-10-the-desert.md,10.9,done
 epilogue.md,12.0,done
-prologue.md,5.8,done

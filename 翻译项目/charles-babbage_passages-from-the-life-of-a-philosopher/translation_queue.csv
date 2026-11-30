@@ -1,4 +1,7 @@
 file,size_kb,status
+epigraph.md,0.8,done
+dedication.md,0.8,done
+preface.md,2.0,done
 chapter-1.md,8.4,done
 chapter-2.md,15.5,done
 chapter-3.md,12.5,done
@@ -36,8 +39,5 @@ chapter-34.md,53.5,done
 chapter-35.md,14.1,done
 chapter-36.md,6.5,done
 appendix.md,11.2,done
-dedication.md,0.8,done
-endnotes.md,11.1,done
-epigraph.md,0.8,done
 list-of-mr-babbages-printed-papers.md,13.9,done
-preface.md,2.0,done
+endnotes.md,11.1,done

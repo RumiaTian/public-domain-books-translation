@@ -1,23 +1,49 @@
-## Epilogue / 尾声
+## Introduction / 引言
 ===Original===
 
-I might, in conclusion, tell how John’s further life in Homeville was of comparatively short duration; how David died of injuries received in a runaway accident; how John found himself the sole executor of his late partner’s estate, and, save for a life provision for Mrs. Bixbee, the only legatee, and rich enough (if indeed with his own and his wife’s money he had not been so before) to live wherever he pleased. But as heretofore I have confined myself strictly to facts, I am, to be consistent, constrained to abide by them now. Indeed, I am too conscientious to do otherwise, notwithstanding the temptation to make what might be a more artistic ending to my story. David is not only living, but appears almost no older than when we first knew him, and is still just as likely to “git goin’ ” on occasion. Even “old Jinny” is still with us, though her master does most of his “joggin’ ’round” behind a younger horse. Whatever Mr. Harum’s testamentary intentions may be, or even whether he has made a will or not, nobody knows but himself and his attorney. Aunt Polly﻿—well, there is a little more of her than when we first made her acquaintance, say twenty pounds.
-John and his wife live in a house which they built on the shore of the lake. It is a settled thing that David and his sister dine with them every Sunday. Mrs. Bixbee at first looked a little askance at the wine on the table, but she does not object to it now. Being a “son o’ temp’rence,” she has never been induced to taste any champagne, but on one occasion she was persuaded to take the smallest sip of claret. “Wa’al,” she remarked with a wry face, “I guess the’ can’t be much sin or danger ’n drinkin’ anythin’ ’t tastes the way *that* does.”
-She and Mrs. Lenox took to each other from the first, and the latter has quite supplanted (and more) Miss Claricy (Mrs. Elton) with David. In fact, he said to our friend one day during the first year of the marriage, “Say, John, I ain’t sure but what we’ll have to hitch that wife o’ your’n on the off side.”
-I had nearly forgotten one person whose conversation has yet to be recorded in print, but which is considered very interesting by at least four people. His name is David Lenox.
-I think that’s all.
+> The’s as much human nature in some folks as th’ is in others, if not more.
+> — David Harum
 
 ===Chinese===
 
-收尾处，我本可以讲讲：约翰在霍姆维尔往后的日子其实不长；大卫如何死于一场惊车事故留下的伤；约翰如何发现自己成了亡故合伙人遗产的唯一执行人，并且——撇开给比克斯比太太的一份终身用度不算——唯一的受遗赠人，钱多得（如果说凭他自己的和妻子的财产他先前还不算富的话）想住哪儿就住哪儿。可我此前一直严格照实写来，为保持前后一致，如今也只好仍旧守着事实。说实在的，我良心上也不容我另来一套，尽管那诱惑不小——给我的故事编一个也许更艺术些的结尾。大卫不但活着，而且看上去几乎同我们初识他那会儿一样不见老，遇上年节场合，照样可能「跑起兴来」。连「老金妮」也还在我们中间，虽然她的主人如今遛弯，多半改套一匹年轻些的马了。至于哈勒姆先生的遗嘱里打的什么主意，甚至立没立遗嘱，除了他本人和他的律师，谁也不知道。波莉姨妈（Aunt Polly）——嗯，她比我们初识那会儿多了一点分量，约莫二十磅吧。
+> 有的人身上的人性，同旁人一样多——兴许还多些。
+> ——大卫·哈勒姆
 
-约翰和妻子住在湖边一栋他们自己盖的房子里。大卫和他妹妹每个礼拜天来吃饭，这是定例。起初，比克斯比太太对桌上的酒斜过几回眼，如今倒不反对了。身为「戒酒会的一分子」，香槟她是从没被劝动尝过一口，只除了一回，被说动着抿了一小口红葡萄酒。「这个嘛，」她撇着嘴说，「我想，喝这种*这么个味儿*的东西，罪过多不到哪儿去，祸也闯不出多大。」
+===Original===
 
-她同伦诺克斯太太一见面就对上了脾气；至于后者，在大卫那里已经完全（而且不止）顶替了克拉丽丝小姐（如今是埃尔顿太太）的位置。真的，婚后头一年，有一天他跟我们这位朋友说：「我说，约翰，弄不好咱们得把你那位媳妇套到边档去。」
+One of the most conspicuous characteristics of our contemporary native fiction is an increasing tendency to subordinate plot or story to the bold and realistic portrayal of some of the types of American life and manners. And the reason for this is not far to seek. The extraordinary mixing of races which has been going on here for more than a century has produced an enormously diversified human result; and the products of this “hybridization” have been still further differentiated by an environment that ranges from the Everglades of Florida to the glaciers of Alaska. The existence of these conditions, and the great literary opportunities which they contain, American writers long ago perceived; and, with a generally true appreciation of artistic values, they have created from them a gallery of brilliant genre pictures which today stand for the highest we have yet attained in the art of fiction.
+Thus it is that we have (to mention but a few) studies of Louisiana and her people by Mr. Cable; of Virginia and Georgia by Thomas Nelson Page and Joel Chandler Harris; of New England by Miss Jewett and Miss Wilkins; of the Middle West by Miss French (Octave Thanet); of the great Northwest by Hamlin Garland; of Canada and the land of the habitans by Gilbert Parker; and finally, though really first in point of time, the Forty-niners and their successors by Bret Harte. This list might be indefinitely extended, for it is growing daily, but it is long enough as it stands to show that every section of our country has, or soon will have, its own painter and historian, whose works will live and become a permanent part of our literature in just the degree that they are artistically true. Some of these writers have already produced many books, while others have gained general recognition and even fame by the vividness and power of a single study, like Mr. Howe with *The Story of a Country Town*. But each one, it will be noticed, has chosen for his field of work that part of our country wherein he passed the early and formative years of his life; a natural selection that is, perhaps, an unconscious affirmation of David Harum’s aphorism: “Ev’ry hoss c’n do a thing better ’n’ spryer if he’s ben broke to it as a colt.”
+In the case of the present volume the conditions are identical with those just mentioned.
 
-我险些忘了一个人，他的谈吐还没见诸铅字，却至少被四个人认为极有意思。他的名字叫大卫·伦诺克斯。
+===Chinese===
 
-我想，就写到这里吧。
+我们当代本土小说最显眼的特征之一，是日益把情节或故事降到次要，转而大胆、写实地描画美国生活与风俗中的某些典型人物。个中缘由并不难寻。一个多世纪以来，在这片土地上持续进行着的种族大交融，造就了千差万别的人间成品；而这场「杂交」的产品，又因环境进一步分化——环境从佛罗里达的大沼泽一直排到阿拉斯加的冰川。这些条件的存在，以及其中蕴藏的巨大的文学机遇，美国作家们早就看到了；凭着对艺术价值总体上不差的鉴别，他们从中造出了一整廊光彩夺目的风俗画，这些画如今代表着我们在小说艺术上迄今达到的最高处。
+于是我们有了（略举数端）：凯布尔先生的路易斯安那和路易斯安那人；托马斯·纳尔逊·佩奇和乔尔·钱德勒·哈里斯的弗吉尼亚与佐治亚；朱厄特小姐和威尔金斯小姐的新英格兰；弗伦奇小姐（奥克塔夫·塔内）的中西部；哈姆林·加兰的大西北；吉尔伯特·帕克的加拿大和法裔庄稼人的土地；最后——其实论年头倒是头一个——布雷特·哈特的「四九人」及其后继者。这张单子可以无限延长，因为它天天在长；可就现有的一张，已足够表明：我们国家的每一角落，都已经或即将有自己的画师和史家；他们的作品将长存，并恰恰按其艺术上真实的程度，成为我们文学永久的一部分。这些作家中，有的已经著作等身；有的则凭单独一部研究的力量与鲜活，赢得了普遍的承认甚至声名——如豪先生的《一个乡村小镇的故事》。但值得注意的是：每一位都把自己工作的园地，选在了他度过人生最早、可塑性最强那几年的地方；这一天然的挑选，或许正不自觉地印证了大卫·哈勒姆的格言：「马驹子调教出来的路数，长大了走得又快又好。」
+就眼下这册书而言，条件同方才说的并无二致。
+
+===Original===
+
+Most of the scenes are laid in central New York, where the author, Edward Noyes Westcott, was born, September 24, 1847, and where he died of consumption, March 31, 1898. Nearly all his life was passed in his native city of Syracuse, and although banking and not authorship was the occupation of his active years, yet his sensitive and impressionable temperament had become so saturated with the local atmosphere, and his retentive memory so charged with facts, that when at length he took up the pen he was able to create in David Harum a character so original, so true, and so strong, yet withal so delightfully quaint and humorous, that we are at once compelled to admit that here is a new and permanent addition to the long list of American literary portraits.
+The book is a novel, and throughout it runs a love story which is characterized by sympathetic treatment and a constantly increasing interest; but the title role is taken by the old country banker, David Harum: dry, quaint, somewhat illiterate, no doubt, but possessing an amazing amount of knowledge not found in printed books, and holding fast to the cheerful belief that there is nothing wholly bad or useless in this world. Or, in his own words: “A reasonable amount of fleas is good for a dog﻿—they keep him f’m broodin’ on bein’ a dog.” This horse-trading country banker and reputed Shylock, but real philanthropist, is an accurate portrayal of a type that exists in the rural districts of central New York today. Variations of him may be seen daily, driving about in their road wagons or seated in their “bank parlors,” shrewd, sharp-tongued, honest as the sunlight from most points of view, but in a horse trade much inclined to follow the rule laid down by Mr. Harum himself for such transactions: “Do unto the other feller the way he’d like to do unto you﻿—an’ do it fust.”
+The genial humor and sunny atmosphere which pervade these pages are in dramatic contrast with the circumstances under which they were written. The book was finished while the author lay upon his deathbed, but, happily for the reader, no trace of his sufferings appears here. It was not granted that he should live to see his work in its present completed form, a consummation he most earnestly desired; but it seems not unreasonable to hope that the result of his labors will be appreciated, and that David Harum will endure.
+
+===Chinese===
+
+故事的大半场景放在纽约州中部；作者爱德华·诺伊斯·韦斯特科特（Edward Noyes Westcott）一八四七年九月二十四日生在那里，一八九八年三月三十一日因痨病死在那里。他一生几乎都在故乡雪城度过；他盛年的营生是银行，不是写作；可他敏感易感的性情早被当地的空气浸透，善记的脑子里早塞满了实情实况——待他终于提笔，便在大卫·哈勒姆身上造出了这样一个人物：如此独创，如此真实，如此结实，却又如此可爱地古怪、幽默，我们只得立刻承认：美国文学人物的长长画廊里，添了一件新的、永久性的藏品。
+这是一部小说，贯穿全书的是一个爱情故事，笔致温厚，兴味层层递进；但挑大梁的，是那位乡下老银行家大卫·哈勒姆：干巴巴，土里土气，多半也没读过多少书，却握着惊人的、印在书里找不到的学问，并且牢牢抱定一个快活的信念：这世界上没有全然坏、全然无用的东西。用他自己的话说：「跳蚤来个适量的，对狗是好事——省得它整天琢磨自己是条狗。」这位做马生意的乡下银行家，名声里的夏洛克，骨子里的慈善家，是对今日纽约州中部乡间存在的一类人物的准确写照。这一类的变体天天可见：赶着轻便马车转悠，或坐在他们的「银行客厅」里；精明，嘴快，从大多数角度看同阳光一样诚实——可一到马生意上，就多半要奉行哈勒姆先生亲自为这类交易立下的规矩：「对方想怎么对付你，你就先怎么对付他——而且抢先一步。」
+充盈这些书页的温厚幽默和阳光气象，同写作它们时所处的境况，形成戏剧性的对照。这本书是作者躺在临终的病床上完成的；幸而读者看到，他的痛苦在这里没有留下一丝痕迹。他终于没能活着见到作品如今这个完整的样子——这是他最恳切盼望的一件圆满；但我们有理由希望：他劳作的成果会得到赏识，而大卫·哈勒姆将长存。
+
+===Original===
+
+Forbes Heermans
+Syracuse, NY
+August 20, 1898
+
+===Chinese===
+
+福布斯·希尔曼斯（Forbes Heermans）
+于纽约州雪城
+一八九八年八月二十日
 
 ## I / 一
 ===Original===
@@ -591,53 +617,6 @@ But how does it happen that I have heard nothing of you all these years, or you 
 
 「『一点笑声，金不换。』」他引了一句。
 
-## Introduction / 引言
-===Original===
-
-> The’s as much human nature in some folks as th’ is in others, if not more.
-> — David Harum
-
-===Chinese===
-
-> 有的人身上的人性，同旁人一样多——兴许还多些。
-> ——大卫·哈勒姆
-
-===Original===
-
-One of the most conspicuous characteristics of our contemporary native fiction is an increasing tendency to subordinate plot or story to the bold and realistic portrayal of some of the types of American life and manners. And the reason for this is not far to seek. The extraordinary mixing of races which has been going on here for more than a century has produced an enormously diversified human result; and the products of this “hybridization” have been still further differentiated by an environment that ranges from the Everglades of Florida to the glaciers of Alaska. The existence of these conditions, and the great literary opportunities which they contain, American writers long ago perceived; and, with a generally true appreciation of artistic values, they have created from them a gallery of brilliant genre pictures which today stand for the highest we have yet attained in the art of fiction.
-Thus it is that we have (to mention but a few) studies of Louisiana and her people by Mr. Cable; of Virginia and Georgia by Thomas Nelson Page and Joel Chandler Harris; of New England by Miss Jewett and Miss Wilkins; of the Middle West by Miss French (Octave Thanet); of the great Northwest by Hamlin Garland; of Canada and the land of the habitans by Gilbert Parker; and finally, though really first in point of time, the Forty-niners and their successors by Bret Harte. This list might be indefinitely extended, for it is growing daily, but it is long enough as it stands to show that every section of our country has, or soon will have, its own painter and historian, whose works will live and become a permanent part of our literature in just the degree that they are artistically true. Some of these writers have already produced many books, while others have gained general recognition and even fame by the vividness and power of a single study, like Mr. Howe with *The Story of a Country Town*. But each one, it will be noticed, has chosen for his field of work that part of our country wherein he passed the early and formative years of his life; a natural selection that is, perhaps, an unconscious affirmation of David Harum’s aphorism: “Ev’ry hoss c’n do a thing better ’n’ spryer if he’s ben broke to it as a colt.”
-In the case of the present volume the conditions are identical with those just mentioned.
-
-===Chinese===
-
-我们当代本土小说最显眼的特征之一，是日益把情节或故事降到次要，转而大胆、写实地描画美国生活与风俗中的某些典型人物。个中缘由并不难寻。一个多世纪以来，在这片土地上持续进行着的种族大交融，造就了千差万别的人间成品；而这场「杂交」的产品，又因环境进一步分化——环境从佛罗里达的大沼泽一直排到阿拉斯加的冰川。这些条件的存在，以及其中蕴藏的巨大的文学机遇，美国作家们早就看到了；凭着对艺术价值总体上不差的鉴别，他们从中造出了一整廊光彩夺目的风俗画，这些画如今代表着我们在小说艺术上迄今达到的最高处。
-于是我们有了（略举数端）：凯布尔先生的路易斯安那和路易斯安那人；托马斯·纳尔逊·佩奇和乔尔·钱德勒·哈里斯的弗吉尼亚与佐治亚；朱厄特小姐和威尔金斯小姐的新英格兰；弗伦奇小姐（奥克塔夫·塔内）的中西部；哈姆林·加兰的大西北；吉尔伯特·帕克的加拿大和法裔庄稼人的土地；最后——其实论年头倒是头一个——布雷特·哈特的「四九人」及其后继者。这张单子可以无限延长，因为它天天在长；可就现有的一张，已足够表明：我们国家的每一角落，都已经或即将有自己的画师和史家；他们的作品将长存，并恰恰按其艺术上真实的程度，成为我们文学永久的一部分。这些作家中，有的已经著作等身；有的则凭单独一部研究的力量与鲜活，赢得了普遍的承认甚至声名——如豪先生的《一个乡村小镇的故事》。但值得注意的是：每一位都把自己工作的园地，选在了他度过人生最早、可塑性最强那几年的地方；这一天然的挑选，或许正不自觉地印证了大卫·哈勒姆的格言：「马驹子调教出来的路数，长大了走得又快又好。」
-就眼下这册书而言，条件同方才说的并无二致。
-
-===Original===
-
-Most of the scenes are laid in central New York, where the author, Edward Noyes Westcott, was born, September 24, 1847, and where he died of consumption, March 31, 1898. Nearly all his life was passed in his native city of Syracuse, and although banking and not authorship was the occupation of his active years, yet his sensitive and impressionable temperament had become so saturated with the local atmosphere, and his retentive memory so charged with facts, that when at length he took up the pen he was able to create in David Harum a character so original, so true, and so strong, yet withal so delightfully quaint and humorous, that we are at once compelled to admit that here is a new and permanent addition to the long list of American literary portraits.
-The book is a novel, and throughout it runs a love story which is characterized by sympathetic treatment and a constantly increasing interest; but the title role is taken by the old country banker, David Harum: dry, quaint, somewhat illiterate, no doubt, but possessing an amazing amount of knowledge not found in printed books, and holding fast to the cheerful belief that there is nothing wholly bad or useless in this world. Or, in his own words: “A reasonable amount of fleas is good for a dog﻿—they keep him f’m broodin’ on bein’ a dog.” This horse-trading country banker and reputed Shylock, but real philanthropist, is an accurate portrayal of a type that exists in the rural districts of central New York today. Variations of him may be seen daily, driving about in their road wagons or seated in their “bank parlors,” shrewd, sharp-tongued, honest as the sunlight from most points of view, but in a horse trade much inclined to follow the rule laid down by Mr. Harum himself for such transactions: “Do unto the other feller the way he’d like to do unto you﻿—an’ do it fust.”
-The genial humor and sunny atmosphere which pervade these pages are in dramatic contrast with the circumstances under which they were written. The book was finished while the author lay upon his deathbed, but, happily for the reader, no trace of his sufferings appears here. It was not granted that he should live to see his work in its present completed form, a consummation he most earnestly desired; but it seems not unreasonable to hope that the result of his labors will be appreciated, and that David Harum will endure.
-
-===Chinese===
-
-故事的大半场景放在纽约州中部；作者爱德华·诺伊斯·韦斯特科特（Edward Noyes Westcott）一八四七年九月二十四日生在那里，一八九八年三月三十一日因痨病死在那里。他一生几乎都在故乡雪城度过；他盛年的营生是银行，不是写作；可他敏感易感的性情早被当地的空气浸透，善记的脑子里早塞满了实情实况——待他终于提笔，便在大卫·哈勒姆身上造出了这样一个人物：如此独创，如此真实，如此结实，却又如此可爱地古怪、幽默，我们只得立刻承认：美国文学人物的长长画廊里，添了一件新的、永久性的藏品。
-这是一部小说，贯穿全书的是一个爱情故事，笔致温厚，兴味层层递进；但挑大梁的，是那位乡下老银行家大卫·哈勒姆：干巴巴，土里土气，多半也没读过多少书，却握着惊人的、印在书里找不到的学问，并且牢牢抱定一个快活的信念：这世界上没有全然坏、全然无用的东西。用他自己的话说：「跳蚤来个适量的，对狗是好事——省得它整天琢磨自己是条狗。」这位做马生意的乡下银行家，名声里的夏洛克，骨子里的慈善家，是对今日纽约州中部乡间存在的一类人物的准确写照。这一类的变体天天可见：赶着轻便马车转悠，或坐在他们的「银行客厅」里；精明，嘴快，从大多数角度看同阳光一样诚实——可一到马生意上，就多半要奉行哈勒姆先生亲自为这类交易立下的规矩：「对方想怎么对付你，你就先怎么对付他——而且抢先一步。」
-充盈这些书页的温厚幽默和阳光气象，同写作它们时所处的境况，形成戏剧性的对照。这本书是作者躺在临终的病床上完成的；幸而读者看到，他的痛苦在这里没有留下一丝痕迹。他终于没能活着见到作品如今这个完整的样子——这是他最恳切盼望的一件圆满；但我们有理由希望：他劳作的成果会得到赏识，而大卫·哈勒姆将长存。
-
-===Original===
-
-Forbes Heermans
-Syracuse, NY
-August 20, 1898
-
-===Chinese===
-
-福布斯·希尔曼斯（Forbes Heermans）
-于纽约州雪城
-一八九八年八月二十日
-
 ## IV / 四
 ===Original===
 
@@ -820,310 +799,6 @@ I thought that he looked at you very admiringly once or twice tonight,” she ad
 「这个嘛，」玛丽烦躁地把头一甩，「除去我同他谈过约莫一个钟头的话，除去我还是孩子的时候就认识他——至少我是孩子的时候——他对我完全是个陌生人；我真希望，」她带着恼意添一句，「你把你那个癖好戒了吧——逢着个男人就要当人家要——要——纠缠人。」
 「他瞧着挺和气，」卡林太太说，温温地把妹妹的责备岔过去。
 「哦，是，」她淡淡地答，「和气是够和气的。咱们上甲板蹓跶蹓跶吧。朱利叶斯回来时，我要你睡得死死的。」
-
-## IX / 九
-===Original===
-
-It is not the purpose of this narrative to dwell minutely upon the events of the next few months. Truth to say, they were devoid of incidents of sufficient moment in themselves to warrant chronicle. What they led up to was memorable enough.
-As time went on John found himself on terms of growing intimacy with the Carling household, and eventually it came about that if there passed a day when their door did not open to him it was *dies non*.
-Mr. Carling was ostensibly more responsible than the ladies for the frequency of our friend’s visits, and grew to look forward to them. In fact, he seemed to regard them as paid primarily to himself, and ignored an occasional suggestion on his wife’s part that it might not be wholly the pleasure of a chat and a game at cards with him that brought the young man so often to the house. And when once she ventured to concern him with some stirrings of her mind on the subject, he rather testily (for him) pooh-poohed her misgivings, remarking that Mary was her own mistress, and, so far as he had ever seen, remarkably well qualified to regulate her own affairs. Had she ever seen anything to lead her to suppose that there was any particular sentiment existing between Lenox and her sister?
-“No,” said Mrs. Carling, “perhaps not exactly, but you know how those things go, and he always stays after we come up when she is at home.” To which her husband vouchsafed no reply, but began a protracted wavering as to the advisability of leaving the steam on or turning it off for the night, which was a cold one﻿—a dilemma which, involving his personal welfare or comfort at the moment, permitted no consideration of other matters to share his mind.
----
-Mrs. Carling had not spoken to her sister upon the subject. She thought that that young woman, if she were not, as Mr. Carling said, “remarkably well qualified to regulate her own affairs,” at least held the opinion that she was, very strongly.
-The two were devotedly fond of each other, but Mrs. Carling was the elder by twenty years, and in her love was an element of maternal solicitude to which her sister, while giving love for love in fullest measure, did not fully respond.
-
-===Chinese===
-
-本书无意细写往后几个月的种种。说实话，那些日子本身并没有什么够分量的大事值得记。可它们引向的那个结局，就够人记一辈子了。
-
-日子一天天过去，约翰同卡林一家的交情越来越深，到后来竟成了这样：哪一天那扇门没为他开，那一天便算「废日」。
-
-表面上看，我们这位朋友来得这样勤，责任更多在卡林先生身上，他也渐渐盼起这些来访。说实在的，他像是把这些来访全然当作冲着他本人来的，妻子偶尔点一句——年轻人跑得这么勤，未必全是为着同他聊天打牌的乐趣——他只当没听见。有一回她斗胆把自己心里这点动静说给他，他还挺不耐烦（就他而言）地一声「呸」打发了她的多虑，说玛丽是自己做主的人，据他所见，料理自己的事绰绰有余。她可曾见过什么，让她以为伦诺克斯和她妹妹之间有什么特别的情分？
-
-「没有，」卡林太太说，「确切说或许没有，可你知道这种事是怎么个走向；她在家的晚上，我们上楼之后他总还留着。」
-
-对这一句，丈夫不予置答，只开始了一场旷日持久的摇摆：夜里暖气是开着还是关掉——那晚挺冷——这道两难题，既然牵涉到他当下的安康，便容不得别的事来分他的心。
-
----
-
-这件事，卡林太太还没同妹妹谈过。她想，那位年轻小姐，纵然不像卡林先生说的那样「料理自己的事绰绰有余」，至少把这句判词抱得死紧。
-
-姐妹俩情深意笃，可卡林太太年长二十岁，她的爱里掺着一层母性的操心；妹妹呢，情还情、爱还爱，一分不欠，独独这层操心，她接不全。
-
-===Original===
-
-The elder would have liked to share every thought, but she was neither so strong nor so clever as the girl to whom she had been almost as a mother, and who, though perfectly truthful and frank when she was minded to express herself, gave, as a rule, little satisfaction to attempts to explore her mind, and on some subjects was capable of meeting such attempts with impatience, not to say resentment﻿—a fact of which her sister was quite aware. But as time went on, and the frequency of John’s visits and attentions grew into a settled habit, Mrs. Carling’s uneasiness, with which perhaps was mingled a bit of curiosity, got the better of her reserve, and she determined to get what satisfaction could be obtained for it.
-They were sitting in Mrs. Carling’s room, which was over the drawing-room in the front of the house. A fire of cannel blazed in the grate.
-A furious storm was whirling outside. Mrs. Carling was occupied with some sort of needlework, and her sister, with a writing pad on her lap, was composing a letter to a friend with whom she carried on a desultory and rather one-sided correspondence. Presently she yawned slightly, and, putting down her pad, went over to the window and looked out.
-“What a day!” she exclaimed. “It seems to get worse and worse. Positively you can’t see across the street. It’s like a western blizzard.”
-“It is, really,” said Mrs. Carling; and then, moved by the current of thought which had been passing in her mind of late, “I fancy we shall spend the evening by ourselves tonight.”
-“That would not be so unusual as to be extraordinary, would it?” said Mary.
-“Wouldn’t it?” suggested Mrs. Carling in a tone that was meant to be slightly quizzical.
-“We are by ourselves most evenings, are we not?” responded her sister, without turning around. “Why do you particularize tonight?”
-“I was thinking,” answered Mrs. Carling, bending a little closer over her work, “that even Mr. Lenox would hardly venture out in such a storm unless it were absolutely necessary.”
-“Oh, yes, to be sure, Mr. Lenox; very likely not,” was Miss Blake’s comment, in a tone of indifferent recollection.
-“He comes here very often, almost every night, in fact,” remarked Mrs. Carling, looking up sideways at her sister’s back.
-“Now that you mention it,” said Mary dryly, “I have noticed something of the sort myself.”
-“Do you think he ought to?”
-
-===Chinese===
-
-做姐姐的巴不得每一念都同她共享，可她既不如那个她近乎当女儿养大的姑娘强，也不如她聪明；而那位姑娘，虽说要表达自己时句句真实坦率，可谁想探她的心，多半探不出什么，碰上某些题目，还不耐烦乃至动气地挡回去——这一层，姐姐心里明白。可日子一久，约翰的来访与殷勤积成了定例，卡林太太那点不安——里头兴许还掕着一星好奇——终于压过了她的矜持，她决意能问出几分满足就问几分。
-
-两人坐在卡林太太房里，那屋子在客厅上头、宅子的前脸。炉栅里烛煤烧得正旺。
-
-外头风暴正狂。卡林太太做着一件针线，妹妹腿上摊着信笺，正给一位朋友写信——那人同她的通信有一搭没一搭，还多半是单向的。不多时她轻轻打了个哈欠，掽下信笺，踱到窗前望出去。
-
-「什么天！」她嚷。「越变越邪乎。隔着条街愣是看不见对过。跟西部刮白毛风似的。」
-
-「可不是嘛。」卡林太太说；随后，被近来在心头流来流去的那股念头推着，又添一句：「今晚怕是要咱们俩自己过夜了。」
-
-「这可算不上稀罕到出奇，对吧？」玛丽说。
-
-「算不上吗？」卡林太太说，腔调里存心带一点调侃。
-
-「咱们大多数晚上不都是自己过吗？」妹妹答，头也不回。「今晚有什么单提的？」
-
-「我在想，」卡林太太答，往针线上俯得更低了些，「这样的风暴，只怕连伦诺克斯先生也未必敢出门，除非天大的要事。」
-
-「哦，对，可不是嘛，伦诺克斯先生；多半不敢。」布莱克小姐评了一句，那口气淡淡的，像顺带想起。
-
-「他来得可勤，其实差不多每晚都来。」卡林太太说，侧眼瞟着妹妹的背影。
-
-「既然你提起来，」玛丽干巴巴地说，「这事我自己也瞧出一点了。」
-
-「你觉得他该这么勤吗？」
-
-===Original===
-
-asked her sister, after a moment of silence.
-“Why not?” said the girl, turning to her questioner for the first time. “And why should I think he should or should not? Doesn’t he come to see Julius, and on Julius’s invitation? I have never asked him﻿—but once,” she said, flushing a little as she recalled the occasion and the wording of the invitation.
-“Do you think,” returned Mrs. Carling, “that his visits are wholly on Julius’s account, and that he would come so often if there were no other inducement? You know,” she continued, pressing her point timidly but persistently, “he always stays after we go upstairs if you are at home, and I have noticed that when you are out he always goes before our time for retiring.”
-“I should say,” was the rejoinder, “that that was very much the proper thing. Whether or not he comes here too often is not for me to say﻿—I have no opinion on the subject. But, to do him justice, he is about the last man to wait for a tacit dismissal, or to cause you and Julius to depart from what he knows to be your regular habit out of politeness to him. He is a person of too much delicacy and good breeding to stay when﻿—if﻿—that is to say﻿—” She turned again to the window without completing her sentence, and, though Mrs. Carling thought she could complete it for her, she wisely forbore. After a moment of silence, Mary said in a voice devoid of any traces of confusion:
-“You asked me if I thought Mr. Lenox would come so often if there were no object in his coming except to see Julius. I can only say that if Julius were out of the question I think he would come here but seldom; but,” she added, as she left the window and resumed her seat, “I do not quite see the object of this discussion, and, indeed, I am not quite sure of what we are discussing. Do you object,” she asked, looking curiously at her sister and smiling slightly, “to Mr. Lenox’s coming here as he does, and if so, why?” This was apparently more direct than Mrs. Carling was quite prepared for. “And if you do,” Mary proceeded, “what is to be done about it? Am I to make him understand that it is not considered the proper thing? or will you? or shall we leave it to Julius?”
-Mrs. Carling looked up into her sister’s face, in which was a smile of amused penetration, and looked down again in visible embarrassment.
-The young woman laughed as she shook her finger at her.
-
-===Chinese===
-
-沉了一息，姐姐问。
-
-「有什么不该？」姑娘说，头一回转过脸来看发问的人。「再说我凭什么想他该还是不该？他来不是看朱利叶斯的吗？不是朱利叶斯请的吗？我可是从没请过他——请过一回。」她说，想起那次、想起那句邀请的原话，脸微微一红。
-
-「你以为，」卡林太太回，「他的来访全是为着朱利叶斯？要是没有别的引子，他还来得这么勤？你知道，」她接着说，怯生生的，可一步不让，「你在家的晚上，我们上楼后他总留着；我还留意到，你不在家时，他总赶在我们歇息前就走。」
-
-「要我说，」回答是，「那才叫得体。他来得勤不勤，轮不到我说——这题目我没有看法。不过，说句公道话，天下男人里，他差不多是最不会赖着等人下逐客令的那种，也最不会为了让你们和朱利叶斯为他破例、改了你们定规的日子。他那份分寸、那份教养，都不会坐到——要是——也就是说——」她没把话说完，又转向了窗户；卡林太太自觉替她补得出下半句，却知趣地没有。静了片刻，玛丽开口，声气里没有一丝慌乱：
-
-「你问我，伦诺克斯先生来若只为看朱利叶斯，还会不会来得这么勤。我只能说：要是把朱利叶斯撇开，我想他难得来一趟；不过，」她离开窗前坐回原位，又道，「我不大明白这场讨论为的是什么；说实在的，连我们讨论的是什么都拿不准。你是不是，」她问，好奇地看着姐姐，微微带笑，「不乐意伦诺克斯先生照这样常来？是的话，又为什么不乐意？」这一问，显然比卡林太太备下的直接得多。「你要真不乐意，」玛丽接着说，「打算怎么办？由我去叫他明白这样不合适？还是你去？还是交给朱利叶斯？」
-
-卡林太太抬眼望进妹妹的脸——那脸上一副看穿了又觉有趣的笑——又垂下眼去，窘得明明白白。
-
-姑娘笑着，朝她摇了摇手指。
-
-===Original===
-
-“Oh, you transparent goose!” she cried. “What did he say?”
-“What did who say?” was the evasive response.
-“Julius,” said Mary, putting her finger under her sister’s chin and raising her face. “Tell me now. You’ve been talking with him, and I insist upon knowing the truth, the whole truth, and nothing but the truth. So there!”
-“Well,” she admitted hesitatingly, “I said to him something like what I have to you, that it seemed to me that Mr. Lenox came very often, and that I did not believe it was all on his account, and that he” (won’t somebody please invent another pronoun?) “always stayed when you were at home﻿—”
-“﻿—and,” broke in her sister, “that you were afraid my young affections were being engaged, and that, after all, we didn’t know much if anything about the young man, or, perhaps, that he was forming a hopeless attachment, and so on.”
-“No,” said Mrs. Carling, “I didn’t say that exactly. I﻿—”
-“Didn’t you, really?” said Mary teasingly. “One ought to be explicit in such cases, don’t you think? Well, what did Julius say? Was he very much concerned?” Mrs. Carling’s face colored faintly under her sister’s raillery, and she gave a little embarrassed laugh.
-“Come, now,” said the girl relentlessly, “what did he say?”
-“Well,” answered Mrs. Carling, “I must admit that he said ‘Pooh!’ for one thing, and that you were your own mistress, and, so far as he had seen, you were very well qualified to manage your own affairs.”
-Her sister clapped her hands. “Such discrimination have I not seen,” she exclaimed, “no, not in Israel! What else did he say?” she demanded, with a dramatic gesture. “Let us know the worst.”
-Mrs. Carling laughed a little. “I don’t remember,” she admitted, “that he said anything more on the subject. He got into some perplexity about whether the steam should be off or on, and after that question was settled we went to bed.” Mary laughed outright.
-“So Julius doesn’t think I need watching,” she said.
-“Mary,” protested her sister in a hurt tone, “you don’t think I ever did or could watch you? I don’t want to pry into your secrets, dear,” and she looked up with tears in her eyes. The girl dropped on her knees beside her sister and put her arms about her neck.
-“You precious old lamb!” she cried, “I know you don’t. You couldn’t pry into anybody’s secrets if you tried. You couldn’t even try.
-
-===Chinese===
-
-「哦，你这个藏不住事的傻鹅！」她喊。「他说什么来着？」
-
-「谁说什么？」回答打着马虎眼。
-
-「朱利叶斯。」玛丽说，一根手指挑起姐姐的下巴，把那张脸托起来。「招了吧。你同他谈过了，我非知道真相不可——全部真相，除了真相别无其他。就这样！」
-
-「呃，」她吞吞吐吐地认了，「我跟他说的话，同跟你说的差不多：我说伦诺克斯先生来得太勤，我不信全是冲着他；还说，那个他」（谁来发明个新代词吧？）「在你在家时总留下来——」
-
-「——还，」妹妹截进来，「说你担心我这颗年轻的心叫人勾了去；说到底，那年轻人的底细咱们知之甚少；要不，就是说他单相思一场空，如此等等。」
-
-「不，」卡林太太说，「我没说那么细。我——」
-
-「真没有？」玛丽逗她。「这种事可得说明白，你说是不是？好了，朱利叶斯说什么了？他很操心吗？」姐姐被妹妹这一番打趣臊得脸微微泛红，训训一笑。
-
-「快说，」姑娘不依不饶，「他说什么了？」
-
-「呃，」卡林太太答，「我得认，他头一个字就是『呸』，还说你是自己做主的人，据他所见，你料理自己的事绰绰有余。」
-
-妹妹鼓起掌来。「这样有眼力的，我还从未见过，」她喊，「没有，以色列全地也没有！他还说什么了？」她做了个戏剧性的手势。「把最坏的都招出来吧。」
-
-卡林太太笑了笑。「这题目上他还说过什么，我不记得了。」她认道。「他为一件事犯了难：暖气该关还是该开。那问题一解决，我们就睡了。」玛丽放声笑出来。
-
-「这么说，朱利叶斯觉得我不消人看着。」她说。
-
-「玛丽，」姐姐委屈地抗议，「你不会以为我从前看着你、或看得住你吧？我不想窥你的秘密，亲爱的。」她抬起头，眼里含着泪。姑娘跪到姐姐身边，捾住她的脖子。
-
-「你这只珍贵的老绵羊！」她喊，「我知道你不想。你就是想窥，也窥不成谁的秘密。你连想都学不会。
-
-===Original===
-
-But I haven’t any, dear, and I’ll tell you every one of them, and, rather than see a tear in your dear eyes, I would tell John Lenox that I never wanted to see him again; and I don’t know what you have been thinking, but I haven’t thought so at all” (which last assertion made even Mrs. Carling laugh), “and I know that I have been teasing and horrid, and if you won’t put me in the closet I will be good and answer every question like a nice little girl.” Whereupon she gave her sister a kiss and resumed her seat with an air of abject penitence which lasted for a minute. Then she laughed again, though there was a watery gleam in her own eyes. Mrs. Carling gave her a look of great love and admiration.
-“I ought not to have brought up the subject,” she said, “knowing as I do how you feel about such discussions, but I love you so much that sometimes I can’t help﻿—”
-“Alice,” exclaimed the girl, “please have the kindness to call me a selfish *P*-*I*-*G*. It will relieve my feelings.”
-“But I do not think you are,” said Mrs. Carling literally.
-“But I am at times,” declared Mary, “and you deserve not only to have, but to be shown, all the love and confidence that I can give you. It’s only this, that sometimes your solicitude makes you imagine things that do not exist, and you think I am withholding my confidence; and then, again, I am enough like other people that I don’t always know exactly what I do think. Now, about this matter﻿—”
-“Don’t say a word about it, dear,” her sister interrupted, “unless you would rather than not.”
-“I wish to,” said Mary. “Of course I am not oblivious of the fact that Mr. Lenox comes here very often, nor that he seems to like to stay and talk with me, because, don’t you know, if he didn’t he could go when you do, and I don’t mind admitting that, as a general thing, I like to have him stay; but, as I said to you, if it weren’t for Julius he would not come here very often.”
-“Don’t you think,” said Mrs. Carling, now on an assured footing, “that if it were not for you he would not come so often?”
-Perhaps Mary overestimated the attraction which her brother-in-law had for Mr. Lenox, and she smiled slightly as she thought that it was quite possible.
-
-===Chinese===
-
-「可我本来就没有秘密呀，亲爱的，有的话我一桩桩全告诉你；为了不叫你亲爱的眼里挂泪，我肯对约翰·伦诺克斯说我从此再不想见他；还有，我不知道你方才在想什么，反正我完全没那么想」（最后这句连卡林太太都逗笑了），「我也知道我方才又贫又可恶，你只要不罚我关小黑屋，我就乖乖的，像个小乖姑娘，有问必答。」说着她亲了姐姐一下，坐回位子，一副窝窝囊囊的悔罪相——维持了一分钟。随后她又笑了，虽然自己眼里也汪着一层水光。卡林太太望着她，满眼的爱与叹赏。
-
-「我不该起这个话头的，」她说，「明知道你对这类谈论什么脾气；可我太爱你，有时候就忍不住——」
-
-「艾丽斯，」姑娘喊，「劳驾，叫我一声自私的*猪*——一个字母一个字母拼出来。这样我心里痛快。」
-
-「可我并不觉得你自私。」卡林太太就字面答。
-
-「可我有时候就是。」玛丽断言，「而我所能给的爱和信，你不但该得着，还该看得明明白白。只是这样：有时你的操心叫你臆出些不存在的事，你以为我藏着心事；再说了，我同旁人一样像，自己到底想什么，也不总说得清。现在，说这件事——」
-
-「一个字也不必说，亲爱的，」姐姐拦住，「除非你情愿说。」
-
-「我情愿说。」玛丽道。「伦诺克斯先生来得勤，这一点我当然不瞎；他乐意留下来同我说话，我也不瞎——你要知道，他不乐意的话，尽可以同你一道走。我不介意承认，大体上说，我乐意他留；可是，同你说过的：若不是为着朱利叶斯，他不会来得这么勤。」
-
-「那你觉得，」卡林太太说，这会儿底气足了，「若不是为着你，他不会来得这么勤吗？」
-
-玛丽对自己姐夫在伦诺克斯先生那儿的吸引力，只怕估高了；想到这层大有可能，她微微一笑。
-
-===Original===
-
-“I suppose,” she went on, with a little shrug of the shoulders, “that the proceeding is not strictly conventional, and that the absolutely correct thing would be for him to say good night when you and Julius do, and that there are those who would regard my permitting a young man in no way related to me to see me very often in the evening without the protection of a duenna as a very unbecoming thing.”
-“I never have had such a thought about it,” declared Mrs. Carling.
-“I never for a moment supposed you had, dear,” said Mary, “nor have I. We are rather unconventional people, making very few claims upon society, and upon whom ‘society’ makes very few.”
-“I am rather sorry for that on your account,” said her sister.
-“You needn’t be,” was the rejoinder. “I have no yearnings in that direction which are not satisfied with what I have.” She sat for a minute or two with her hands clasped upon her knee, gazing reflectively into the fire, which, in the growing darkness of the winter afternoon, afforded almost the only light in the room. Presently she became conscious that her sister was regarding her with an air of expectation, and resumed: “Leaving the question of the conventions out of the discussion as settled,” she said, “there is nothing, Alice, that you need have any concern about, either on Mr. Lenox’s account or mine.”
-“You like him, don’t you?” asked Mrs. Carling.
-“Yes,” said Mary frankly, “I like him very much. We have enough in common to be rather sympathetic, and we differ enough not to be dull, and so we get on very well. I never had a brother,” she continued, after a momentary pause, “but I feel toward him as I fancy I should feel toward a brother of about my own age, though he is five or six years older than I am.”
-“You don’t think, then,” said Mrs. Carling timidly, “that you are getting to care for him at all?”
-“In the sense that you use the word,” was the reply, “not the least in the world. If there were to come a time when I really believed I should never see him again, I should be sorry; but if at any time it were a question of six months or a year, I do not think my equanimity would be particularly disturbed.”
-“And how about him?” suggested Mrs. Carling. There was no reply.
-“Don’t you think he may care for you, or be getting to?”
-Mary frowned slightly, half closing her eyes and stirring a little uneasily in her chair.
-
-===Chinese===
-
-「我估摸，」她接着说，微微一耸肩，「这套做法按严规不算合辙；顶顶正确的，是他同你和朱利叶斯一道道晚安走人；也准有人会说：由着一个同我毫无瓜葛的年轻男子夜里频频来看我，又没有个陪妈妈护着，太不成体统。」
-
-「我从来没有过这种念头。」卡林太太声明。
-
-「我一刻也没以为你有，亲爱的，」玛丽说，「我自己也没有。我们本就是不太合俗套的人家，对『社交界』索求寥寥，『社交界』对我们也索求寥寥。」
-
-「为了你，我倒有点惋惜。」姐姐说。
-
-「不必惋惜。」回答是。「朝那个方向，我的向往没有一样是眼下所有填不满的。」她手扣着膝盖坐了一两分钟，出神地望着炉火——冬日午后的暗色一层层沉下来，那炉火几乎是屋里唯一的光。随后她察觉姐姐正一脸期待地望着自己，便接着说：「俗套的问题，就当议定、搁开不谈。艾丽斯，无论为他还是为我，都没有一桩事要你挂心。」
-
-「你喜欢他，对不对？」卡林太太问。
-
-「喜欢，」玛丽坦率地说，「非常喜欢。我们相同之处够多，处得来；相异之处也够多，不闷；所以我们处得很好。我从来没有过兄弟，」她顿了顿，接着说，「可我对他的感情，同我想象中对待一个同龄兄弟的感情差不多——虽然他比我大五六岁。」
-
-「那么你不觉得，」卡林太太怯怯地问，「自己有点爱上他了？」
-
-「按你用这个词的意思，」回答是，「丝毫没有。倘若真有那么一天，我笃信从此再见不着他，我会难过；可若只是半年一年之别，我想我心里的平静坏不到哪儿去。」
-
-「那他呢？」卡林太太提了一句。没有回答。
-
-「你不觉得他也许在乎你，或者正开始在乎？」
-
-玛丽微微蹙眉，眼睛半阖，在椅子里不安地动了动。
-
-===Original===
-
-“He hasn’t said anything to me on the subject,” she replied evasively.
-“Would that be necessary?” asked her sister.
-“Perhaps not,” was the reply, “if the fact were very obvious.”
-“Isn’t it?” persisted Mrs. Carling, with unusual tenacity.
-“Well,” said the girl, “to be quite frank with you, I have thought once or twice that he entertained some such idea﻿—that is﻿—no, I don’t mean to put it just that way. I mean that once or twice something has occurred to give me that idea. That isn’t very coherent, is it? But even if it be so,” she went on after a moment, with a wave of her hands, “what of it? What does it signify? And if it does signify, what can I do about it?”
-“You have thought about it, then?” said her sister.
-“As much as I have told you,” she answered. “I am not a very sentimental person, I think, and not very much on the lookout for such things, but I know there is such a thing as a man’s taking a fancy to a young woman under circumstances which bring them often together, and I have been led to believe that it isn’t necessarily fatal to the man even if nothing comes of it. But be that as it may,” she said with a shrug of her shoulders, “what can I do about it? I can’t say to Mr. Lenox, ‘I think you ought not to come here so much,’ unless I give a reason for it, and I think we have come to the conclusion that there is no reason except the danger﻿—to put it in so many words﻿—of his falling in love with me. I couldn’t quite say that to him, could I?”
-“No, I suppose not,” acquiesced Mrs. Carling faintly.
-“No, I should say not,” remarked the girl. “If he were to say anything to me in the way of﻿—declaration is the word, isn’t it?﻿—it would be another matter. But there is no danger of that.”
-“Why not, if he is fond of you?” asked her sister.
-“Because,” said Mary, with an emphatic nod, “I won’t let him,” which assertion was rather weakened by her adding, “and he wouldn’t, if I would.”
-“I don’t understand,” said her sister.
-“Well,” said Mary, “I don’t pretend to know all that goes on in his mind; but allowing, or rather conjecturing, that he does care for me in the way you mean, I haven’t the least fear of his telling me so, and one of the reasons is this, that he is wholly dependent upon his father, with no other prospect for years to come.”
-“I had the idea somehow,” said Mrs. Carling, “that his father was very well-to-do.
-
-===Chinese===
-
-「这题目上，他对我一个字也没说过。」她避着锋头答。
-
-「那有必要说吗？」姐姐问。
-
-「兴许不必，」回答是，「倘若事实明摆着。」
-
-「不明摆着吗？」卡林太太追着问，一股少有的韧劲。
-
-「呢，」姑娘说，「同你完全交底吧：有一两回，我想到过他心里存着这样的念头——就是说——不，我不是要那么讲。我是说，有一两回，出过什么事，让我起了这个念头。这话讲得不怎么连贯，是吧？可就算是吧，」她停了一停，双手一摊，接着说，「那又如何？算得上什么？就算算得上什么，我能怎么办？」
-
-「那你想过这事了？」姐姐说。
-
-「告诉你的这些，就是想过的那些。」她答。「我不算多愁善感的人，我想，也不怎么张望着这类事；可我知道有这么一回事：男女时常相处的境况里，男人对年轻女子动了心；我也听人说过，就算没有下文，那男人也未必就活不成。可不管怎样，」她耸耸肩，「我能怎么办？我没法对伦诺克斯先生说『我看你不该来得这么勤』——除非我给个理由；而咱们方才已经议定：除了一个危险——明说了吧，他爱上我的危险——没有别的理由。这句话我没法对他说，是不是？」
-
-「是，我想不能。」卡林太太轻轻附和。
-
-「不能，我说不能。」姑娘说。「倘若他要对我说什么——用什么词来着，表白？——那就是另一回事了。可这个危险没有。」
-
-「为什么没有，他若喜欢你？」姐姐问。
-
-「因为，」玛丽着重一点头，「我不容他。」——这一断的力道，被她自己添的半句削弱了不少——「再说，我容他，他也不会。」
-
-「我不明白。」姐姐说。
-
-「呢，」玛丽说，「他心里转的什么，我不装作全知道；可就算——不如说推测——他真按你那个意思在乎我，他把它说出口，我一丝也不怕；理由之一是：他全然仰仗他父亲，往后好些年没有别的前景。」
-
-「我不知怎么有个印象，」卡林太太说，「说他父亲很宽裕。
-
-===Original===
-
-The young man gives one the impression of a person who has always had everything that he wanted.”
-“I think that is so,” said Mary, “but he told me one day, coming over on the steamer, that he knew nothing whatever of his own prospects or his father’s affairs. I don’t remember﻿—at least, it doesn’t matter﻿—how he came to say as much, but he did, and afterward gave me a whimsical catalogue of his acquirements and accomplishments, remarking, I remember, that ‘there was not a dollar in the whole list’; and lately, though you must not fancy that he discusses his own affairs with me, he has now and then said something to make me guess that he was somewhat troubled about them.”
-“Is he doing anything?” asked Mrs. Carling.
-“He told me the first evening he called here,” said Mary, “that he was studying law, at his father’s suggestion; but I don’t remember the name of the firm in whose office he is.”
-“Why doesn’t he ask his father about his prospects?” said Mrs. Carling.
-Mary laughed. “You seem to be so much more interested in the matter than I am,” she said, “why don’t you ask him yourself?” To which unjustifiable rejoinder her sister made no reply.
-“I don’t see why he shouldn’t,” she remarked.
-“I think I understand,” said Mary. “I fancy from what he has told me that his father is a singularly reticent man, but one in whom his son has always had the most implicit confidence. I imagine, too, that until recently, at any rate, he has taken it for granted that his father was wealthy. He has not confided any misgivings to me, but if he has any he is just the sort of person not to ask, and certainly not to press a question with his father.”
-“It would seem like carrying delicacy almost too far,” remarked Mrs. Carling.
-“Perhaps it would,” said her sister, “but I think I can understand and sympathize with it.”
-Mrs. Carling broke the silence which followed for a moment or two as if she were thinking aloud. “You have plenty of money,” she said, and colored at her inadvertence. Her sister looked at her for an instant with a humorous smile, and then, as she rose and touched the bell button, said, “That’s another reason.”
-
-===Chinese===
-
-「这年轻人给人的印象，是个要什么有什么的人。」
-
-「我想是这样，」玛丽说，「可有一天，在船上，他告诉我：自己的前程、父亲的事务，他一概不知。怎么说起的我不记得了——至少不要紧——反正他说了；后来还给我开过一张他的本事和能耐的清单，开得妙趣横生，我记得他评了一句：『整张单子上没有一个值钱的字』。近来呢——你可别当他同我商量他自己的事——他时不时报出一句什么，让我猜他对这些事有点犯愁。」
-
-「他在做事吗？」卡林太太问。
-
-「他头一晚来访时就告诉我，」玛丽说，「他在读法律，是他父亲的主意；可事务所叫什么，我不记得了。」
-
-「他怎么不问他父亲自己的前程？」卡林太太说。
-
-玛丽笑了。「这事你好像比我上心多了，」她说，「你怎么不亲自问他？」对这句不讲理的回敬，姐姐没接茅。
-
-「我看他没有什么不该问的。」她说。
-
-「我想我懂。」玛丽说。「照他对我说过的，我料他父亲是个出奇缄默的人，可儿子对他向来抱着毫不保留的信任。我还想，至少直到不久前，他都拿定父亲是有钱的。他没有向我吐露过任何不安；可他若真有，恰恰是那种不会问的人，更断不会去逼他父亲一句。」
-
-「这分寸，怕是几乎拿握过了头。」卡林太太说。
-
-「也许是，」妹妹说，「可我想我懂得，也体谅。」
-
-随后静了一两分钟，卡林太太打破沉默，像自言自语：「你钱多的是。」说完为这失言红了脸。妹妹看了她一瞬，眼里一副有趣的笑，随后站起身，按了铃，说：「这是又一条理由。」
 
 ## V / 五
 ===Original===
@@ -1684,6 +1359,310 @@ Her face flushed as she recalled the momentary pressure of his hand upon hers on
 就她生活的环境与处境而论，可人意男人的结识与殷勤她领过不少，可没有一个同她走到纯然友好之外一步。从来没有哪一位，来时让她特别巴望过，走时让她惋惜过。婚姻她想过，当作一件也许会走到的事；可她对自己许过愿：非得满足某些条件不可——而那些条件，她清楚，多半凑不齐。她不会因为一个男人聪明出众就爱上他；可她又觉得他必须聪明出众，还得外加那些品性与人身上的、能吸引她的质地。聪明、多少也算出众的男人她认得不少，可没有一个在人身这层吸引过她。约翰·伦诺克斯给她的印象谈不上特别聪明，更谈不上出众——她想，往后出挑的可能也不大；可同他做伴的那份愉快，她从没在任何别的男人那儿尝过；而在他那几分少年习性底下，她辨出一股气力、一份坚贞，需要时靠得住。她也对自己承认：回来这十天，姐姐嘀咕他怎么还不来，她没少抢白；可这个题目她自己心里也翻来覆去盘算了不老少，还带着一股对自己、对他都来气的劲头——气自己居然会挂心——
 
 想起船上最后一夜、甲板上他的手在她手上那一瞬的力道，她的脸热了。她摇铃唤仆人，上楼回房去了。
+
+## IX / 九
+===Original===
+
+It is not the purpose of this narrative to dwell minutely upon the events of the next few months. Truth to say, they were devoid of incidents of sufficient moment in themselves to warrant chronicle. What they led up to was memorable enough.
+As time went on John found himself on terms of growing intimacy with the Carling household, and eventually it came about that if there passed a day when their door did not open to him it was *dies non*.
+Mr. Carling was ostensibly more responsible than the ladies for the frequency of our friend’s visits, and grew to look forward to them. In fact, he seemed to regard them as paid primarily to himself, and ignored an occasional suggestion on his wife’s part that it might not be wholly the pleasure of a chat and a game at cards with him that brought the young man so often to the house. And when once she ventured to concern him with some stirrings of her mind on the subject, he rather testily (for him) pooh-poohed her misgivings, remarking that Mary was her own mistress, and, so far as he had ever seen, remarkably well qualified to regulate her own affairs. Had she ever seen anything to lead her to suppose that there was any particular sentiment existing between Lenox and her sister?
+“No,” said Mrs. Carling, “perhaps not exactly, but you know how those things go, and he always stays after we come up when she is at home.” To which her husband vouchsafed no reply, but began a protracted wavering as to the advisability of leaving the steam on or turning it off for the night, which was a cold one﻿—a dilemma which, involving his personal welfare or comfort at the moment, permitted no consideration of other matters to share his mind.
+---
+Mrs. Carling had not spoken to her sister upon the subject. She thought that that young woman, if she were not, as Mr. Carling said, “remarkably well qualified to regulate her own affairs,” at least held the opinion that she was, very strongly.
+The two were devotedly fond of each other, but Mrs. Carling was the elder by twenty years, and in her love was an element of maternal solicitude to which her sister, while giving love for love in fullest measure, did not fully respond.
+
+===Chinese===
+
+本书无意细写往后几个月的种种。说实话，那些日子本身并没有什么够分量的大事值得记。可它们引向的那个结局，就够人记一辈子了。
+
+日子一天天过去，约翰同卡林一家的交情越来越深，到后来竟成了这样：哪一天那扇门没为他开，那一天便算「废日」。
+
+表面上看，我们这位朋友来得这样勤，责任更多在卡林先生身上，他也渐渐盼起这些来访。说实在的，他像是把这些来访全然当作冲着他本人来的，妻子偶尔点一句——年轻人跑得这么勤，未必全是为着同他聊天打牌的乐趣——他只当没听见。有一回她斗胆把自己心里这点动静说给他，他还挺不耐烦（就他而言）地一声「呸」打发了她的多虑，说玛丽是自己做主的人，据他所见，料理自己的事绰绰有余。她可曾见过什么，让她以为伦诺克斯和她妹妹之间有什么特别的情分？
+
+「没有，」卡林太太说，「确切说或许没有，可你知道这种事是怎么个走向；她在家的晚上，我们上楼之后他总还留着。」
+
+对这一句，丈夫不予置答，只开始了一场旷日持久的摇摆：夜里暖气是开着还是关掉——那晚挺冷——这道两难题，既然牵涉到他当下的安康，便容不得别的事来分他的心。
+
+---
+
+这件事，卡林太太还没同妹妹谈过。她想，那位年轻小姐，纵然不像卡林先生说的那样「料理自己的事绰绰有余」，至少把这句判词抱得死紧。
+
+姐妹俩情深意笃，可卡林太太年长二十岁，她的爱里掺着一层母性的操心；妹妹呢，情还情、爱还爱，一分不欠，独独这层操心，她接不全。
+
+===Original===
+
+The elder would have liked to share every thought, but she was neither so strong nor so clever as the girl to whom she had been almost as a mother, and who, though perfectly truthful and frank when she was minded to express herself, gave, as a rule, little satisfaction to attempts to explore her mind, and on some subjects was capable of meeting such attempts with impatience, not to say resentment﻿—a fact of which her sister was quite aware. But as time went on, and the frequency of John’s visits and attentions grew into a settled habit, Mrs. Carling’s uneasiness, with which perhaps was mingled a bit of curiosity, got the better of her reserve, and she determined to get what satisfaction could be obtained for it.
+They were sitting in Mrs. Carling’s room, which was over the drawing-room in the front of the house. A fire of cannel blazed in the grate.
+A furious storm was whirling outside. Mrs. Carling was occupied with some sort of needlework, and her sister, with a writing pad on her lap, was composing a letter to a friend with whom she carried on a desultory and rather one-sided correspondence. Presently she yawned slightly, and, putting down her pad, went over to the window and looked out.
+“What a day!” she exclaimed. “It seems to get worse and worse. Positively you can’t see across the street. It’s like a western blizzard.”
+“It is, really,” said Mrs. Carling; and then, moved by the current of thought which had been passing in her mind of late, “I fancy we shall spend the evening by ourselves tonight.”
+“That would not be so unusual as to be extraordinary, would it?” said Mary.
+“Wouldn’t it?” suggested Mrs. Carling in a tone that was meant to be slightly quizzical.
+“We are by ourselves most evenings, are we not?” responded her sister, without turning around. “Why do you particularize tonight?”
+“I was thinking,” answered Mrs. Carling, bending a little closer over her work, “that even Mr. Lenox would hardly venture out in such a storm unless it were absolutely necessary.”
+“Oh, yes, to be sure, Mr. Lenox; very likely not,” was Miss Blake’s comment, in a tone of indifferent recollection.
+“He comes here very often, almost every night, in fact,” remarked Mrs. Carling, looking up sideways at her sister’s back.
+“Now that you mention it,” said Mary dryly, “I have noticed something of the sort myself.”
+“Do you think he ought to?”
+
+===Chinese===
+
+做姐姐的巴不得每一念都同她共享，可她既不如那个她近乎当女儿养大的姑娘强，也不如她聪明；而那位姑娘，虽说要表达自己时句句真实坦率，可谁想探她的心，多半探不出什么，碰上某些题目，还不耐烦乃至动气地挡回去——这一层，姐姐心里明白。可日子一久，约翰的来访与殷勤积成了定例，卡林太太那点不安——里头兴许还掕着一星好奇——终于压过了她的矜持，她决意能问出几分满足就问几分。
+
+两人坐在卡林太太房里，那屋子在客厅上头、宅子的前脸。炉栅里烛煤烧得正旺。
+
+外头风暴正狂。卡林太太做着一件针线，妹妹腿上摊着信笺，正给一位朋友写信——那人同她的通信有一搭没一搭，还多半是单向的。不多时她轻轻打了个哈欠，掽下信笺，踱到窗前望出去。
+
+「什么天！」她嚷。「越变越邪乎。隔着条街愣是看不见对过。跟西部刮白毛风似的。」
+
+「可不是嘛。」卡林太太说；随后，被近来在心头流来流去的那股念头推着，又添一句：「今晚怕是要咱们俩自己过夜了。」
+
+「这可算不上稀罕到出奇，对吧？」玛丽说。
+
+「算不上吗？」卡林太太说，腔调里存心带一点调侃。
+
+「咱们大多数晚上不都是自己过吗？」妹妹答，头也不回。「今晚有什么单提的？」
+
+「我在想，」卡林太太答，往针线上俯得更低了些，「这样的风暴，只怕连伦诺克斯先生也未必敢出门，除非天大的要事。」
+
+「哦，对，可不是嘛，伦诺克斯先生；多半不敢。」布莱克小姐评了一句，那口气淡淡的，像顺带想起。
+
+「他来得可勤，其实差不多每晚都来。」卡林太太说，侧眼瞟着妹妹的背影。
+
+「既然你提起来，」玛丽干巴巴地说，「这事我自己也瞧出一点了。」
+
+「你觉得他该这么勤吗？」
+
+===Original===
+
+asked her sister, after a moment of silence.
+“Why not?” said the girl, turning to her questioner for the first time. “And why should I think he should or should not? Doesn’t he come to see Julius, and on Julius’s invitation? I have never asked him﻿—but once,” she said, flushing a little as she recalled the occasion and the wording of the invitation.
+“Do you think,” returned Mrs. Carling, “that his visits are wholly on Julius’s account, and that he would come so often if there were no other inducement? You know,” she continued, pressing her point timidly but persistently, “he always stays after we go upstairs if you are at home, and I have noticed that when you are out he always goes before our time for retiring.”
+“I should say,” was the rejoinder, “that that was very much the proper thing. Whether or not he comes here too often is not for me to say﻿—I have no opinion on the subject. But, to do him justice, he is about the last man to wait for a tacit dismissal, or to cause you and Julius to depart from what he knows to be your regular habit out of politeness to him. He is a person of too much delicacy and good breeding to stay when﻿—if﻿—that is to say﻿—” She turned again to the window without completing her sentence, and, though Mrs. Carling thought she could complete it for her, she wisely forbore. After a moment of silence, Mary said in a voice devoid of any traces of confusion:
+“You asked me if I thought Mr. Lenox would come so often if there were no object in his coming except to see Julius. I can only say that if Julius were out of the question I think he would come here but seldom; but,” she added, as she left the window and resumed her seat, “I do not quite see the object of this discussion, and, indeed, I am not quite sure of what we are discussing. Do you object,” she asked, looking curiously at her sister and smiling slightly, “to Mr. Lenox’s coming here as he does, and if so, why?” This was apparently more direct than Mrs. Carling was quite prepared for. “And if you do,” Mary proceeded, “what is to be done about it? Am I to make him understand that it is not considered the proper thing? or will you? or shall we leave it to Julius?”
+Mrs. Carling looked up into her sister’s face, in which was a smile of amused penetration, and looked down again in visible embarrassment.
+The young woman laughed as she shook her finger at her.
+
+===Chinese===
+
+沉了一息，姐姐问。
+
+「有什么不该？」姑娘说，头一回转过脸来看发问的人。「再说我凭什么想他该还是不该？他来不是看朱利叶斯的吗？不是朱利叶斯请的吗？我可是从没请过他——请过一回。」她说，想起那次、想起那句邀请的原话，脸微微一红。
+
+「你以为，」卡林太太回，「他的来访全是为着朱利叶斯？要是没有别的引子，他还来得这么勤？你知道，」她接着说，怯生生的，可一步不让，「你在家的晚上，我们上楼后他总留着；我还留意到，你不在家时，他总赶在我们歇息前就走。」
+
+「要我说，」回答是，「那才叫得体。他来得勤不勤，轮不到我说——这题目我没有看法。不过，说句公道话，天下男人里，他差不多是最不会赖着等人下逐客令的那种，也最不会为了让你们和朱利叶斯为他破例、改了你们定规的日子。他那份分寸、那份教养，都不会坐到——要是——也就是说——」她没把话说完，又转向了窗户；卡林太太自觉替她补得出下半句，却知趣地没有。静了片刻，玛丽开口，声气里没有一丝慌乱：
+
+「你问我，伦诺克斯先生来若只为看朱利叶斯，还会不会来得这么勤。我只能说：要是把朱利叶斯撇开，我想他难得来一趟；不过，」她离开窗前坐回原位，又道，「我不大明白这场讨论为的是什么；说实在的，连我们讨论的是什么都拿不准。你是不是，」她问，好奇地看着姐姐，微微带笑，「不乐意伦诺克斯先生照这样常来？是的话，又为什么不乐意？」这一问，显然比卡林太太备下的直接得多。「你要真不乐意，」玛丽接着说，「打算怎么办？由我去叫他明白这样不合适？还是你去？还是交给朱利叶斯？」
+
+卡林太太抬眼望进妹妹的脸——那脸上一副看穿了又觉有趣的笑——又垂下眼去，窘得明明白白。
+
+姑娘笑着，朝她摇了摇手指。
+
+===Original===
+
+“Oh, you transparent goose!” she cried. “What did he say?”
+“What did who say?” was the evasive response.
+“Julius,” said Mary, putting her finger under her sister’s chin and raising her face. “Tell me now. You’ve been talking with him, and I insist upon knowing the truth, the whole truth, and nothing but the truth. So there!”
+“Well,” she admitted hesitatingly, “I said to him something like what I have to you, that it seemed to me that Mr. Lenox came very often, and that I did not believe it was all on his account, and that he” (won’t somebody please invent another pronoun?) “always stayed when you were at home﻿—”
+“﻿—and,” broke in her sister, “that you were afraid my young affections were being engaged, and that, after all, we didn’t know much if anything about the young man, or, perhaps, that he was forming a hopeless attachment, and so on.”
+“No,” said Mrs. Carling, “I didn’t say that exactly. I﻿—”
+“Didn’t you, really?” said Mary teasingly. “One ought to be explicit in such cases, don’t you think? Well, what did Julius say? Was he very much concerned?” Mrs. Carling’s face colored faintly under her sister’s raillery, and she gave a little embarrassed laugh.
+“Come, now,” said the girl relentlessly, “what did he say?”
+“Well,” answered Mrs. Carling, “I must admit that he said ‘Pooh!’ for one thing, and that you were your own mistress, and, so far as he had seen, you were very well qualified to manage your own affairs.”
+Her sister clapped her hands. “Such discrimination have I not seen,” she exclaimed, “no, not in Israel! What else did he say?” she demanded, with a dramatic gesture. “Let us know the worst.”
+Mrs. Carling laughed a little. “I don’t remember,” she admitted, “that he said anything more on the subject. He got into some perplexity about whether the steam should be off or on, and after that question was settled we went to bed.” Mary laughed outright.
+“So Julius doesn’t think I need watching,” she said.
+“Mary,” protested her sister in a hurt tone, “you don’t think I ever did or could watch you? I don’t want to pry into your secrets, dear,” and she looked up with tears in her eyes. The girl dropped on her knees beside her sister and put her arms about her neck.
+“You precious old lamb!” she cried, “I know you don’t. You couldn’t pry into anybody’s secrets if you tried. You couldn’t even try.
+
+===Chinese===
+
+「哦，你这个藏不住事的傻鹅！」她喊。「他说什么来着？」
+
+「谁说什么？」回答打着马虎眼。
+
+「朱利叶斯。」玛丽说，一根手指挑起姐姐的下巴，把那张脸托起来。「招了吧。你同他谈过了，我非知道真相不可——全部真相，除了真相别无其他。就这样！」
+
+「呃，」她吞吞吐吐地认了，「我跟他说的话，同跟你说的差不多：我说伦诺克斯先生来得太勤，我不信全是冲着他；还说，那个他」（谁来发明个新代词吧？）「在你在家时总留下来——」
+
+「——还，」妹妹截进来，「说你担心我这颗年轻的心叫人勾了去；说到底，那年轻人的底细咱们知之甚少；要不，就是说他单相思一场空，如此等等。」
+
+「不，」卡林太太说，「我没说那么细。我——」
+
+「真没有？」玛丽逗她。「这种事可得说明白，你说是不是？好了，朱利叶斯说什么了？他很操心吗？」姐姐被妹妹这一番打趣臊得脸微微泛红，训训一笑。
+
+「快说，」姑娘不依不饶，「他说什么了？」
+
+「呃，」卡林太太答，「我得认，他头一个字就是『呸』，还说你是自己做主的人，据他所见，你料理自己的事绰绰有余。」
+
+妹妹鼓起掌来。「这样有眼力的，我还从未见过，」她喊，「没有，以色列全地也没有！他还说什么了？」她做了个戏剧性的手势。「把最坏的都招出来吧。」
+
+卡林太太笑了笑。「这题目上他还说过什么，我不记得了。」她认道。「他为一件事犯了难：暖气该关还是该开。那问题一解决，我们就睡了。」玛丽放声笑出来。
+
+「这么说，朱利叶斯觉得我不消人看着。」她说。
+
+「玛丽，」姐姐委屈地抗议，「你不会以为我从前看着你、或看得住你吧？我不想窥你的秘密，亲爱的。」她抬起头，眼里含着泪。姑娘跪到姐姐身边，捾住她的脖子。
+
+「你这只珍贵的老绵羊！」她喊，「我知道你不想。你就是想窥，也窥不成谁的秘密。你连想都学不会。
+
+===Original===
+
+But I haven’t any, dear, and I’ll tell you every one of them, and, rather than see a tear in your dear eyes, I would tell John Lenox that I never wanted to see him again; and I don’t know what you have been thinking, but I haven’t thought so at all” (which last assertion made even Mrs. Carling laugh), “and I know that I have been teasing and horrid, and if you won’t put me in the closet I will be good and answer every question like a nice little girl.” Whereupon she gave her sister a kiss and resumed her seat with an air of abject penitence which lasted for a minute. Then she laughed again, though there was a watery gleam in her own eyes. Mrs. Carling gave her a look of great love and admiration.
+“I ought not to have brought up the subject,” she said, “knowing as I do how you feel about such discussions, but I love you so much that sometimes I can’t help﻿—”
+“Alice,” exclaimed the girl, “please have the kindness to call me a selfish *P*-*I*-*G*. It will relieve my feelings.”
+“But I do not think you are,” said Mrs. Carling literally.
+“But I am at times,” declared Mary, “and you deserve not only to have, but to be shown, all the love and confidence that I can give you. It’s only this, that sometimes your solicitude makes you imagine things that do not exist, and you think I am withholding my confidence; and then, again, I am enough like other people that I don’t always know exactly what I do think. Now, about this matter﻿—”
+“Don’t say a word about it, dear,” her sister interrupted, “unless you would rather than not.”
+“I wish to,” said Mary. “Of course I am not oblivious of the fact that Mr. Lenox comes here very often, nor that he seems to like to stay and talk with me, because, don’t you know, if he didn’t he could go when you do, and I don’t mind admitting that, as a general thing, I like to have him stay; but, as I said to you, if it weren’t for Julius he would not come here very often.”
+“Don’t you think,” said Mrs. Carling, now on an assured footing, “that if it were not for you he would not come so often?”
+Perhaps Mary overestimated the attraction which her brother-in-law had for Mr. Lenox, and she smiled slightly as she thought that it was quite possible.
+
+===Chinese===
+
+「可我本来就没有秘密呀，亲爱的，有的话我一桩桩全告诉你；为了不叫你亲爱的眼里挂泪，我肯对约翰·伦诺克斯说我从此再不想见他；还有，我不知道你方才在想什么，反正我完全没那么想」（最后这句连卡林太太都逗笑了），「我也知道我方才又贫又可恶，你只要不罚我关小黑屋，我就乖乖的，像个小乖姑娘，有问必答。」说着她亲了姐姐一下，坐回位子，一副窝窝囊囊的悔罪相——维持了一分钟。随后她又笑了，虽然自己眼里也汪着一层水光。卡林太太望着她，满眼的爱与叹赏。
+
+「我不该起这个话头的，」她说，「明知道你对这类谈论什么脾气；可我太爱你，有时候就忍不住——」
+
+「艾丽斯，」姑娘喊，「劳驾，叫我一声自私的*猪*——一个字母一个字母拼出来。这样我心里痛快。」
+
+「可我并不觉得你自私。」卡林太太就字面答。
+
+「可我有时候就是。」玛丽断言，「而我所能给的爱和信，你不但该得着，还该看得明明白白。只是这样：有时你的操心叫你臆出些不存在的事，你以为我藏着心事；再说了，我同旁人一样像，自己到底想什么，也不总说得清。现在，说这件事——」
+
+「一个字也不必说，亲爱的，」姐姐拦住，「除非你情愿说。」
+
+「我情愿说。」玛丽道。「伦诺克斯先生来得勤，这一点我当然不瞎；他乐意留下来同我说话，我也不瞎——你要知道，他不乐意的话，尽可以同你一道走。我不介意承认，大体上说，我乐意他留；可是，同你说过的：若不是为着朱利叶斯，他不会来得这么勤。」
+
+「那你觉得，」卡林太太说，这会儿底气足了，「若不是为着你，他不会来得这么勤吗？」
+
+玛丽对自己姐夫在伦诺克斯先生那儿的吸引力，只怕估高了；想到这层大有可能，她微微一笑。
+
+===Original===
+
+“I suppose,” she went on, with a little shrug of the shoulders, “that the proceeding is not strictly conventional, and that the absolutely correct thing would be for him to say good night when you and Julius do, and that there are those who would regard my permitting a young man in no way related to me to see me very often in the evening without the protection of a duenna as a very unbecoming thing.”
+“I never have had such a thought about it,” declared Mrs. Carling.
+“I never for a moment supposed you had, dear,” said Mary, “nor have I. We are rather unconventional people, making very few claims upon society, and upon whom ‘society’ makes very few.”
+“I am rather sorry for that on your account,” said her sister.
+“You needn’t be,” was the rejoinder. “I have no yearnings in that direction which are not satisfied with what I have.” She sat for a minute or two with her hands clasped upon her knee, gazing reflectively into the fire, which, in the growing darkness of the winter afternoon, afforded almost the only light in the room. Presently she became conscious that her sister was regarding her with an air of expectation, and resumed: “Leaving the question of the conventions out of the discussion as settled,” she said, “there is nothing, Alice, that you need have any concern about, either on Mr. Lenox’s account or mine.”
+“You like him, don’t you?” asked Mrs. Carling.
+“Yes,” said Mary frankly, “I like him very much. We have enough in common to be rather sympathetic, and we differ enough not to be dull, and so we get on very well. I never had a brother,” she continued, after a momentary pause, “but I feel toward him as I fancy I should feel toward a brother of about my own age, though he is five or six years older than I am.”
+“You don’t think, then,” said Mrs. Carling timidly, “that you are getting to care for him at all?”
+“In the sense that you use the word,” was the reply, “not the least in the world. If there were to come a time when I really believed I should never see him again, I should be sorry; but if at any time it were a question of six months or a year, I do not think my equanimity would be particularly disturbed.”
+“And how about him?” suggested Mrs. Carling. There was no reply.
+“Don’t you think he may care for you, or be getting to?”
+Mary frowned slightly, half closing her eyes and stirring a little uneasily in her chair.
+
+===Chinese===
+
+「我估摸，」她接着说，微微一耸肩，「这套做法按严规不算合辙；顶顶正确的，是他同你和朱利叶斯一道道晚安走人；也准有人会说：由着一个同我毫无瓜葛的年轻男子夜里频频来看我，又没有个陪妈妈护着，太不成体统。」
+
+「我从来没有过这种念头。」卡林太太声明。
+
+「我一刻也没以为你有，亲爱的，」玛丽说，「我自己也没有。我们本就是不太合俗套的人家，对『社交界』索求寥寥，『社交界』对我们也索求寥寥。」
+
+「为了你，我倒有点惋惜。」姐姐说。
+
+「不必惋惜。」回答是。「朝那个方向，我的向往没有一样是眼下所有填不满的。」她手扣着膝盖坐了一两分钟，出神地望着炉火——冬日午后的暗色一层层沉下来，那炉火几乎是屋里唯一的光。随后她察觉姐姐正一脸期待地望着自己，便接着说：「俗套的问题，就当议定、搁开不谈。艾丽斯，无论为他还是为我，都没有一桩事要你挂心。」
+
+「你喜欢他，对不对？」卡林太太问。
+
+「喜欢，」玛丽坦率地说，「非常喜欢。我们相同之处够多，处得来；相异之处也够多，不闷；所以我们处得很好。我从来没有过兄弟，」她顿了顿，接着说，「可我对他的感情，同我想象中对待一个同龄兄弟的感情差不多——虽然他比我大五六岁。」
+
+「那么你不觉得，」卡林太太怯怯地问，「自己有点爱上他了？」
+
+「按你用这个词的意思，」回答是，「丝毫没有。倘若真有那么一天，我笃信从此再见不着他，我会难过；可若只是半年一年之别，我想我心里的平静坏不到哪儿去。」
+
+「那他呢？」卡林太太提了一句。没有回答。
+
+「你不觉得他也许在乎你，或者正开始在乎？」
+
+玛丽微微蹙眉，眼睛半阖，在椅子里不安地动了动。
+
+===Original===
+
+“He hasn’t said anything to me on the subject,” she replied evasively.
+“Would that be necessary?” asked her sister.
+“Perhaps not,” was the reply, “if the fact were very obvious.”
+“Isn’t it?” persisted Mrs. Carling, with unusual tenacity.
+“Well,” said the girl, “to be quite frank with you, I have thought once or twice that he entertained some such idea﻿—that is﻿—no, I don’t mean to put it just that way. I mean that once or twice something has occurred to give me that idea. That isn’t very coherent, is it? But even if it be so,” she went on after a moment, with a wave of her hands, “what of it? What does it signify? And if it does signify, what can I do about it?”
+“You have thought about it, then?” said her sister.
+“As much as I have told you,” she answered. “I am not a very sentimental person, I think, and not very much on the lookout for such things, but I know there is such a thing as a man’s taking a fancy to a young woman under circumstances which bring them often together, and I have been led to believe that it isn’t necessarily fatal to the man even if nothing comes of it. But be that as it may,” she said with a shrug of her shoulders, “what can I do about it? I can’t say to Mr. Lenox, ‘I think you ought not to come here so much,’ unless I give a reason for it, and I think we have come to the conclusion that there is no reason except the danger﻿—to put it in so many words﻿—of his falling in love with me. I couldn’t quite say that to him, could I?”
+“No, I suppose not,” acquiesced Mrs. Carling faintly.
+“No, I should say not,” remarked the girl. “If he were to say anything to me in the way of﻿—declaration is the word, isn’t it?﻿—it would be another matter. But there is no danger of that.”
+“Why not, if he is fond of you?” asked her sister.
+“Because,” said Mary, with an emphatic nod, “I won’t let him,” which assertion was rather weakened by her adding, “and he wouldn’t, if I would.”
+“I don’t understand,” said her sister.
+“Well,” said Mary, “I don’t pretend to know all that goes on in his mind; but allowing, or rather conjecturing, that he does care for me in the way you mean, I haven’t the least fear of his telling me so, and one of the reasons is this, that he is wholly dependent upon his father, with no other prospect for years to come.”
+“I had the idea somehow,” said Mrs. Carling, “that his father was very well-to-do.
+
+===Chinese===
+
+「这题目上，他对我一个字也没说过。」她避着锋头答。
+
+「那有必要说吗？」姐姐问。
+
+「兴许不必，」回答是，「倘若事实明摆着。」
+
+「不明摆着吗？」卡林太太追着问，一股少有的韧劲。
+
+「呢，」姑娘说，「同你完全交底吧：有一两回，我想到过他心里存着这样的念头——就是说——不，我不是要那么讲。我是说，有一两回，出过什么事，让我起了这个念头。这话讲得不怎么连贯，是吧？可就算是吧，」她停了一停，双手一摊，接着说，「那又如何？算得上什么？就算算得上什么，我能怎么办？」
+
+「那你想过这事了？」姐姐说。
+
+「告诉你的这些，就是想过的那些。」她答。「我不算多愁善感的人，我想，也不怎么张望着这类事；可我知道有这么一回事：男女时常相处的境况里，男人对年轻女子动了心；我也听人说过，就算没有下文，那男人也未必就活不成。可不管怎样，」她耸耸肩，「我能怎么办？我没法对伦诺克斯先生说『我看你不该来得这么勤』——除非我给个理由；而咱们方才已经议定：除了一个危险——明说了吧，他爱上我的危险——没有别的理由。这句话我没法对他说，是不是？」
+
+「是，我想不能。」卡林太太轻轻附和。
+
+「不能，我说不能。」姑娘说。「倘若他要对我说什么——用什么词来着，表白？——那就是另一回事了。可这个危险没有。」
+
+「为什么没有，他若喜欢你？」姐姐问。
+
+「因为，」玛丽着重一点头，「我不容他。」——这一断的力道，被她自己添的半句削弱了不少——「再说，我容他，他也不会。」
+
+「我不明白。」姐姐说。
+
+「呢，」玛丽说，「他心里转的什么，我不装作全知道；可就算——不如说推测——他真按你那个意思在乎我，他把它说出口，我一丝也不怕；理由之一是：他全然仰仗他父亲，往后好些年没有别的前景。」
+
+「我不知怎么有个印象，」卡林太太说，「说他父亲很宽裕。
+
+===Original===
+
+The young man gives one the impression of a person who has always had everything that he wanted.”
+“I think that is so,” said Mary, “but he told me one day, coming over on the steamer, that he knew nothing whatever of his own prospects or his father’s affairs. I don’t remember﻿—at least, it doesn’t matter﻿—how he came to say as much, but he did, and afterward gave me a whimsical catalogue of his acquirements and accomplishments, remarking, I remember, that ‘there was not a dollar in the whole list’; and lately, though you must not fancy that he discusses his own affairs with me, he has now and then said something to make me guess that he was somewhat troubled about them.”
+“Is he doing anything?” asked Mrs. Carling.
+“He told me the first evening he called here,” said Mary, “that he was studying law, at his father’s suggestion; but I don’t remember the name of the firm in whose office he is.”
+“Why doesn’t he ask his father about his prospects?” said Mrs. Carling.
+Mary laughed. “You seem to be so much more interested in the matter than I am,” she said, “why don’t you ask him yourself?” To which unjustifiable rejoinder her sister made no reply.
+“I don’t see why he shouldn’t,” she remarked.
+“I think I understand,” said Mary. “I fancy from what he has told me that his father is a singularly reticent man, but one in whom his son has always had the most implicit confidence. I imagine, too, that until recently, at any rate, he has taken it for granted that his father was wealthy. He has not confided any misgivings to me, but if he has any he is just the sort of person not to ask, and certainly not to press a question with his father.”
+“It would seem like carrying delicacy almost too far,” remarked Mrs. Carling.
+“Perhaps it would,” said her sister, “but I think I can understand and sympathize with it.”
+Mrs. Carling broke the silence which followed for a moment or two as if she were thinking aloud. “You have plenty of money,” she said, and colored at her inadvertence. Her sister looked at her for an instant with a humorous smile, and then, as she rose and touched the bell button, said, “That’s another reason.”
+
+===Chinese===
+
+「这年轻人给人的印象，是个要什么有什么的人。」
+
+「我想是这样，」玛丽说，「可有一天，在船上，他告诉我：自己的前程、父亲的事务，他一概不知。怎么说起的我不记得了——至少不要紧——反正他说了；后来还给我开过一张他的本事和能耐的清单，开得妙趣横生，我记得他评了一句：『整张单子上没有一个值钱的字』。近来呢——你可别当他同我商量他自己的事——他时不时报出一句什么，让我猜他对这些事有点犯愁。」
+
+「他在做事吗？」卡林太太问。
+
+「他头一晚来访时就告诉我，」玛丽说，「他在读法律，是他父亲的主意；可事务所叫什么，我不记得了。」
+
+「他怎么不问他父亲自己的前程？」卡林太太说。
+
+玛丽笑了。「这事你好像比我上心多了，」她说，「你怎么不亲自问他？」对这句不讲理的回敬，姐姐没接茅。
+
+「我看他没有什么不该问的。」她说。
+
+「我想我懂。」玛丽说。「照他对我说过的，我料他父亲是个出奇缄默的人，可儿子对他向来抱着毫不保留的信任。我还想，至少直到不久前，他都拿定父亲是有钱的。他没有向我吐露过任何不安；可他若真有，恰恰是那种不会问的人，更断不会去逼他父亲一句。」
+
+「这分寸，怕是几乎拿握过了头。」卡林太太说。
+
+「也许是，」妹妹说，「可我想我懂得，也体谅。」
+
+随后静了一两分钟，卡林太太打破沉默，像自言自语：「你钱多的是。」说完为这失言红了脸。妹妹看了她一瞬，眼里一副有趣的笑，随后站起身，按了铃，说：「这是又一条理由。」
 
 ## X / 十
 ===Original===
@@ -2613,6 +2592,544 @@ he exclaimed, slapping his thigh and shaking with laughter, “the hull thing he
 
 他一拍大腿，笑得直颤，喊道：「整场戏，最近俺看的哪一出都望尘莫及。」随后两人聊了一阵「沙毛小马」和别的。
 
+## XV / 十五
+===Original===
+
+When John went back to the office after the noonday intermission it was manifest that something had happened to Mr. Timson, and that the something was of a nature extremely gratifying to that worthy gentleman. He was beaming with satisfaction and rustling with importance. Several times during the afternoon he appeared to be on the point of confiding his news, but in the face of the interruptions which occurred, or which he feared might check the flow of his communication, he managed to restrain himself till after the closing of the office. But scarcely were the shutters up (at the willing hands of Peleg Hopkins) when he turned to John and, looking at him sharply, said, “Has Dave said anythin’ ’bout my leavin’?”
+“He told me he expected you would stay as long as might be necessary to get me well started,” said John noncommittally, mindful of Mr. Harum’s injunction.
+“Jest like him,” declared Chet. “Jest like him for all the world; but the fact o’ the matter is ’t I’m goin’ to-morro’. I s’pose he thought,” reflected Mr. Timson, “thet he’d ruther you’d find it out yourself than to have to break it to ye, ’cause then, don’t ye see, after I was gone he c’d lay the hull thing at my door.”
+“Really,” said John, “I should have said that he ought to have told me.”
+“Wa’al,” said Chet encouragingly, “mebbe you’ll git along somehow, though I’m ’fraid you’ll have more or less trouble; but I told Dave that as fur ’s I c’d see, mebbe you’d do ’s well ’s most anybody he c’d git that didn’t know any o’ the customers, an’ hadn’t never done any o’ this kind o’ work before.”
+“Thank you very much,” said John. “And so you are off tomorrow, are you?”
+“Got to be,” declared Mr. Timson. “I’d ’a’ liked to stay with you a spell longer, but the’s a big concern f’m out of town that as soon as they heard I was at libe’ty wrote for me to come right along up, an’ I s’pose I hadn’t ought to keep ’em waitin’.”
+“No, I should think not,” said John, “and I congratulate you upon having located yourself so quickly.”
+“Oh!” said Mr. Timson, with ineffable complacency, “I hain’t give myself no worry; I hain’t lost no sleep. I’ve allowed all along that Dave Harum’d find out that he wa’n’t the unly man that needed my kind o’ work, an’ I ain’t meanin’ any disrispect to you when I say ’t﻿—”
+“Just so,” said John. “I quite understand. Nobody could expect to take just the place with him that you have filled.
+
+===Chinese===
+
+午间休息过后约翰回到事务所，一看便知蒂姆森先生身上出了事，而且那件事对这位可敬的先生极为受用。他满面红光，浑身都是分量的窸窣。一下午他有几回眼看要吐露他的新闻；可或是有人打搅，或是他怕话头被人截断，硬是捱到了打烊。百叶窗刚上（皮尔·霍普金斯手脚麻利），他就转向约翰，眼睛一利：「戴夫提过我走的事没有？」
+「他同我说，料想您会待到把我带顺手为止，」约翰不置可否地说，记着哈勒姆先生的嘱咐。
+「他就是这个样子，」切特宣布。「活脱脱就是这个样子；可实情是：我明天就走。我猜他想着，」蒂姆森先生寻思，「让你自己发觉，总比他亲口告诉你强；因为那样，你明白吧，等我走了，这一整个的事就可以推到我头上。」
+「说实在的，」约翰说，「我看他本该告诉我。」
+「嗯，」切特鼓励他说，「兴许你们凑合得过去，虽说麻烦多少会有；我同戴夫讲过：就我看，一个不认得主顾、又没干过这一行的人，你算顶使得的了。」
+「多谢夸奖，」约翰说。「这么说您明天动身？」
+「非走不可，」蒂姆森先生宣布。「本来想多陪你几日；可是城外有一家大商号，一听说我闲下了，立时来信请我即刻上工；人家等着，不好叫人家多等。」
+「是不好，」约翰说。「您这样快就有了归宿，恭喜。」
+「哦！」蒂姆森先生带着说不出的自满说，「我自己一点儿没犯愁；一宿好觉没缺过。我向来估摸着：戴夫·哈勒姆早晚会发现，需要我这一路本事的不止他一家——我这么说，对您可没有半点不敬——」
+「正是，」约翰说。「我全明白。他身边您那个位子，谁也别想坐得同您一样。
+
+===Original===
+
+And, by the way,” he added, “as you are going in the morning, and I may not see you again, would you kindly give me the last balance sheets of the two ledgers and the bill-book. I suppose, of course, that they are brought down to the first of the month, and I shall want to have them.”
+“Oh, yes, cert’nly, of course﻿—wa’al I guess Dave’s got ’em,” replied Chet, looking considerably disconcerted, “but I’ll look ’em up in the mornin’. My train don’t go till ten o’clock, an’ I’ll see you ’bout any little last thing in the mornin’﻿—but I guess I’ve got to go now on account of a lot of things. You c’n shut up, can’t ye?”
+Whereupon Mr. Timson made his exit, and not long afterward David came in. By that time everything had been put away, the safe and vault closed, and Peleg had departed with the mail and his freedom for the rest of the day.
+“Wa’al,” said Mr. Harum, lifting himself to a seat on the counter, “how’ve you made out? All OK?”
+“Yes,” replied John, “I think so.”
+“Where’s Chet?”
+“He went away some few minutes ago. He said he had a good many things to attend to as he was leaving in the morning.”
+“E-um’m!” said David incredulously. “I guess ’t won’t take him long to close up his matters. Did he leave ev’rything in good shape? Cash all right, an’ so on?”
+“I think so,” said John. “The cash is right I am sure.”
+“How ’bout the books?”
+“I asked him to let me have the balance sheets, and he said that you must have them, but that he would come in in the morning and﻿—well, what he said was that he would see me in the morning, and, as he put it, look after any little last thing.”
+“E-um’m!” David grunted. “He won’t do no such a thing. We’ve seen the last of him, you bet, an’ a good riddance. He’ll take the nine o’clock tonight, that’s what he’ll do. Drawed his pay, I guess, didn’t he?”
+“He said he was to be paid for this month,” answered John, “and took sixty dollars. Was that right?”
+“Yes,” said David, nodding his head absently. “What was it he said about them statements?” he inquired after a moment.
+“He said he guessed you must have them.”
+“E-um’m!” was David’s comment. “What’d he say about leavin’?”
+John laughed and related the conversation as exactly as he could.
+“What’d I tell ye,” said Mr. Harum, with a short laugh. “Mebbe he won’t go till to-morro’, after all,” he remarked.
+
+===Chinese===
+
+「对了，」他添一句，「您明早就走，往后未必再见：麻烦把两本账簿和票据簿的末次余额表给我。我想总轧到月初了；我要留着。」
+「哦，是，当然——这个嘛，我想在戴夫手里，」切特答，相当狼狈，「明早我找一找。我的火车十点才开；有什么零星末了的事，明早我同你交代——可我这会儿得走了，一摊子事呢。门你会锁的吧？」
+说罢蒂姆森先生扬长而去；不多时大卫进来。那时一切都已归置停当，保险柜和金库都锁了；皮尔带着邮件和下半天的自由走了。
+「嗯，」哈勒姆先生把自己抬上柜台坐着，「混得怎样？都还顺手？」
+「是，」约翰答，「我看顺手。」
+「切特呢？」
+「几分钟前走了。说明早动身，有一摊子事要料理。」
+「嗯——嗯！」大卫不信地哼了一声。「我看他料理不了多久。咱们见他的最后一面了，没错——走了干净。他准搭今晚九点那班，他就干这个。工钱支走了吧？」
+「他说本月照付，」约翰答，「支了六十块。对不对？」
+「对，」大卫点头，心不在焉。「报表那事他怎么说？」过了一刻他问。
+「他说想是在您手里。」
+「嗯——嗯！」大卫评了一句。「走的事他怎么说？」
+约翰笑了，把那场谈话尽原样学了。
+「我说什么来着，」哈勒姆先生短短一笑。「这么着，说不定他倒捱到明天才走，」他说。
+
+===Original===
+
+“He’ll want to put in a leetle more time tellin’ how he was sent for in a hurry by that big concern f’m out of town ’t he’s goin’ to.”
+“Upon my word, I can’t understand it,” said John, “knowing that you can contradict him.”
+“Wa’al,” said David, “he’ll allow that if he gits in the fust word, he’ll take the pole. It don’t matter anyway, long ’s he’s gone. I guess you an’ me c’n pull the load, can’t we?” and he dropped down off the counter and started to go out. “By the way,” he said, halting a moment, “can’t you come in to tea at six o’clock? I want to make ye acquainted with Polly, an’ she’s itchin’ to see ye.”
+“I shall be delighted,” said John.
+---
+“Polly,” said David, “I’ve ast the young feller to come to tea, but don’t you say the word ‘Eagle,’ to him. You c’n show your ign’rance ’bout all the other kinds of birds an’ animals you ain’t familiar with,” said the unfeeling brother, “but leave eagles alone.”
+“What you up to now?” she asked, but she got no answer but a laugh.
+From a social point of view the entertainment could not be described as a very brilliant success. Our friend was tired and hungry. Mr. Harum was unusually taciturn, and Mrs. Bixbee, being under her brother’s interdict as regarded the subject which, had it been allowed discussion, might have opened the way, was at a loss for generalities. But John afterward got upon terms of the friendliest nature with that kindly soul.
+
+===Chinese===
+
+「他还想多匀出一点工夫，讲讲城外那家大商号怎样火急请他去呢。」
+「说真的，我不明白，」约翰说，「他知道您能戳穿他呀。」
+「这个嘛，」大卫说，「他的算盘是：头一个开口，就占了杆位。横竖他走了就好。咱们两个拉得动这辆车，对不对？」说着跳下柜台，往外走。「对了，」他站住说，「六点钟来家吃茶行不行？我要把你引给波莉，她早想见你了。」
+「不胜荣幸，」约翰说。
+---
+「波莉，」大卫说，「我请小伙子来吃茶；可你同他别提『鹰』字。别的你不认得的飞禽走兽，只管显你的无知，」这位没心没肺的哥哥说，「鹰一概免谈。」
+「你又捣什么鬼？」她问；得到的回答只有一声笑。
+从社交的角度看，这一席款待算不得如何辉煌的成功。我们这位朋友又累又饿；哈勒姆先生异乎寻常地少言；比克斯比太太呢——她哥哥禁了她那个也许能开路的话题——一时想不出正经闲话来。可约翰后来同这位好心肠的人处得再友好不过。
+
+## XVI / 十六
+===Original===
+
+Some weeks after John’s assumption of his duties in the office of David Harum, Banker, that gentleman sat reading his New York paper in the “wing settin’-room,” after tea, and Aunt Polly was occupied with the hemming of a towel. The able editorial which David was perusing was strengthening his conviction that all the intelligence and virtue of the country were monopolized by the Republican party, when his meditations were broken in upon by Mrs. Bixbee, who knew nothing and cared less about the Force Bill or the doctrine of protection to American industries.
+“You hain’t said nothin’ fer quite a while about the bank,” she remarked. “Is Mr. Lenox gittin’ along all right?”
+“Guess he’s gittin’ into condition as fast as c’d be expected,” said David, between two lines of his editorial.
+“It must be awful lonesome fer him,” she observed, to which there was no reply.
+“Ain’t it?” she asked, after an interval.
+“Ain’t what?” said David, looking up at her.
+“Awful lonesome,” she reiterated.
+“Guess nobody ain’t ever very lonesome when you’re ’round an’ got your breath,” was the reply. “What you talkin’ about?”
+“I ain’t talkin’ about you, ’t any rate,” said Mrs. Bixbee. “I was sayin’ it must be awful lonesome fer Mr. Lenox up here where he don’t know a soul hardly, an’ livin’ at that hole of a tavern.”
+“I don’t see ’t you’ve any cause to complain long’s he don’t,” said David, hoping that it would not come to his sister’s ears that he had, for reasons of his own, discouraged any attempt on John’s part to better his quarters, “an’ he hain’t ben very lonesome daytimes, I guess, so fur, ’thout he’s ben makin’ work fer himself to kill time.”
+“What do you mean?”
+“Wa’al,” said David, “we found that Chet hadn’t done more ’n to give matters a lick an’ a promise in most a year. He done just enough to keep up the day’s work an’ no more an’ the upshot on’t is that John’s had to put in consid’able time to git things straightened out.”
+“What a shame!” exclaimed Aunt Polly.
+“Keeps him f’m bein’ lonesome,” remarked her brother with a grin.
+“An’ he hain’t had no time to himself!” she protested. “I don’t believe you’ve made up your mind yet whether you’re goin’ to like him, an’ I don’t believe he’ll *stay* anyway.”
+“I’ve told more ’n forty-leven times,” said Mr.
+
+===Chinese===
+
+约翰到「大卫·哈勒姆，银行业」上工几个星期后的一天，用过晚茶，那位先生坐在厢房起居室里读他的纽约报，波莉姨妈正给一条毛巾缭边。大卫细读的那篇能干社论，正把他那个信念越夺越实：全国的聪明和德行，尽归共和党一家垄断；恰在此时，比克斯比太太打断了他的玄思——力法案也好，保护美国工业的学说也好，她一概不知，更不关心。
+
+「你有好一阵子没提银行的事了。」她说。「伦诺克斯先生还顺当吧？」
+
+「瞅他进入状态的速度，快得不能再指望了。」大卫说，眼睛没离开社论的行间。
+
+「他准冷清得厉害。」她评论；无人应声。
+
+「是不是？」过了一阵她问。
+
+「什么是不是？」大卫说，抬眼看她。
+
+「冷清得厉害。」她重申。
+
+「只要有你在场、气还匀着，谁也冷清不到哪儿去。」回答是。「你说的什么？」
+
+「反正说的不是你。」比克斯比太太说。「我是说伦诺克斯先生，在这上头，一个人也不认得几个，又住着那么个狗窝客栈，准冷清得厉害。」
+
+「他不抱怨，我看你也没什么可抱怨的。」大卫说——巴望着别让妹妹听去：他自己另有盘算，曾拦着约翰别去改善住处。「再说白天他大约不怎么冷清，至少眼下——除非他自己没事找事杀时间。」
+
+「这话怎么讲？」
+
+「这个嘛，」大卫说，「俺们发现，切特这大半年，凡事都只来了个『先应付、回头再说』。他干的刚够把当天的活对付过去，多一点也不干；结果就是：约翰为把一切理顺，搭进去不少工夫。」
+
+「真不像话！」波莉姨妈叹道。
+
+「省得他冷清。」她弟弟咧嘴评了一句。
+
+「可他连点自己的工夫都没有！」她抗议。「我看你连喜不喜欢他都没拿定主意；再说我看他反正*待不住*。」
+
+「俺说过何止四十七回了，」哈勒姆先生说：
+
+===Original===
+
+Harum, looking up over his paper, “that I thought we was goin’ to make a hitch of it, an’ he cert’nly hain’t said nuthin’ ’bout leavin’, an’ I guess he won’t fer a while, tavern or no tavern. He’s got a putty stiff upper lip of his own, I reckon,” David further remarked, with a short laugh, causing Mrs. Bixbee to look up at him inquiringly, which look the speaker answered with a nod, saying, “Me an’ him had a little go-round today.”
+“You hain’t had no *words*, hev ye?” she asked anxiously.
+“Wa’al, we didn’t have what ye might call *words*. I was jest tryin’ a little experiment with him.”
+“Humph,” she remarked, “you’re alwus tryin’ exper’ments on somebody, an’ you’ll be liable to git ketched at it some day.”
+“Exceptin’ on you,” said David. “You don’t think I’d try any experiments on you, do ye?”
+“Me!” she cried. “You’re at me the hull endurin’ time, an’ you know it.”
+“Wa’al, but Polly,” said David insinuatingly, “you don’t know how int’restin’ you *be*.”
+“Glad you think so,” she declared, with a sniff and a toss of the head. “What you ben up to with Mr. Lenox?”
+“Oh, nuthin’ much,” replied Mr. Harum, making a feint of resuming his reading.
+“Be ye goin’ to tell me, or﻿—air ye too *’shamed* on’t?” she added with a little laugh, which somewhat turned the tables on her teasing brother.
+“Wa’al, I laid out to try an’ read this paper,” he said, spreading it out on his lap, “but,” resignedly, “I guess ’tain’t no use. Do you know what a count’fit bill is?” he asked.
+“I dunno ’s I ever see one,” she said, “but I s’pose I do. They’re agin the law, ain’t they?”
+“The’s a number o’ things that’s agin the law,” remarked David dryly.
+“Wa’al?” ejaculated Mrs. Bixbee after a moment of waiting.
+“Wa’al,” said David, “the’ ain’t much to tell, but it’s plain I don’t git no peace till you git it out of me. It was like this: The young feller’s took holt everywhere else right off, but handlin’ the money bothered him consid’able at fust. It was slow work, an’ I c’d see it myself; but he’s gettin’ the hang on’t now. Another thing I expected he’d run up agin was count’fits. The’ ain’t so very many on ’em round nowadays, but the’ is now an’ then one. He allowed to me that he was liable to get stuck at fust, an’ I reckoned he would.
+
+===Chinese===
+
+他抬眼越过报纸，「俺瞅俺们能合上套；他呢，走不走的事半个字没提，俺估摸一阵子也不会——住不住客栈的再说。他那片嘴唇，倒是自带一股硬气。」大卫又补一句，短笑一声，惹得比克斯比太太抬眼探究地看他；对这一看，说话的人点头作答，说：「俺同他今儿小小过了一回合。」
+
+「你们没*拌嘴*吧？」她急问。
+
+「这个嘛，还没到你们说的那种*拌嘴*。俺就是拿他试了个小实验。」
+
+「哼，」她说，「你就爱在人身上做实验，早晚有一天叫人当场拿住。」
+
+「就是不在于你。」大卫说。「你不会以为我会在你身上做实验吧？」
+
+「我！」她喊。「你成天价拿我开涮，你自己知道。」
+
+「这个嘛，波莉，」大卫循循善诱，「你不知道你这个人*多*有意思。」
+
+「你这么想就好。」她哼一声、头一扬，宣布。「你同伦诺克斯先生搞什么名堂来着？」
+
+「哦，没啥大不了的。」哈勒姆先生答，装出接着看报的样子。
+
+「你是打算讲给我听呢，还是——*臊得*讲不出口？」她笑着补一句，这一下倒把拿她打趣的弟弟将了个半军。
+
+「这个嘛，俺本来打算把这报纸读完，」他说，把报纸摊在腿上，「不过，」一副认命的口气，「瞅着是不成了。你知道假票子是什么不？」他问。
+
+「见没见过不好说，」她说，「想来是知道的。那玩意儿犯法，不是吗？」
+
+「犯法的东西可多了。」大卫干巴巴地说。
+
+「然后呢？」比克斯比太太等了片刻，催了一声。
+
+「这个嘛，」大卫说，「没啥可讲的好戏；可明摆着，不掏给你，俺落不着安生。是这么回事：那年轻人别的处处一上手就来，唯独经手钱票，头里很让他犯了一阵难。慢工，俺自己瞧得见；如今门道摸出来了。还有一样俺料到他要撞的，就是假票。如今市面上不算多，可隔三差五有那么一张。他同俺说过，头里保不齐栽跟头；俺也算准了。
+
+===Original===
+
+But I never said nuthin’ about it, nor ast no questions until today; an’ this afternoon I come in to look ’round, an’ I says to him, ‘What luck have you had with your money? Git any bad?’ I says. ‘Wa’al,’ he says, colorin’ up a little, ‘I don’t know how many I may have took in an’ paid out agin without knowin’ it,’ he says, ‘but the’ was a couple sent back from New York out o’ that package that went down last Friday.’ ”
+“ ‘What was they?’ I says.
+“ ‘A five an’ a ten,’ he says.
+“ ‘Where be they?’ I says.
+“ ‘They’re in the draw there﻿—they’re ruther int’restin’ objects of study,’ he says, kind o’ laughin’ on the wrong side of his mouth.
+“ ‘Countin’ ’em in the cash?’ I says, an’ with that he kind o’ reddened up agin. ‘No, sir,’ he says, ‘I charged ’em up to my own account, an’ I’ve kept ’em to compare with.’
+“ ‘You hadn’t ought to done that,’ I says.
+“ ‘You think I ought to ’a’ put ’em in the fire at once?’ says he.
+“ ‘No,’ I says, ‘that wa’n’t what I meant. Why didn’t you mix ’em up with the other money, an’ let ’em go when you was payin’ out? Anyways,’ I says, ‘you charge ’em up to profit an’ loss if you’re goin’ to charge ’em to anythin’, an’ let me have ’em,’ I says.
+“ ‘What’ll you do with ’em?’ he says to me, kind o’ shuttin’ his jaws together.
+“ ‘I’ll take care on ’em,’ I says. ‘They mayn’t be good enough to send down to New York,’ I says, ‘but they’ll go around here all right﻿—jest as good as any other,’ I says, ‘long ’s you keep ’em movin’.’ ”
+“David Harum!” cried Polly, who, though not quite comprehending some of the technicalities of detail, was fully alive to the turpitude of the suggestion. “I hope to gracious he didn’t think you was in earnest. Why, s’pose they was passed around, wouldn’t somebody git stuck with ’em in the long run? You know they would.” Mrs. Bixbee occasionally surprised her brother with unexpected penetration, but she seldom got much recognition of it.
+“I see by the paper,” he remarked, “that the’ was a man died in Pheladelphy one day last week,” which piece of barefaced irrelevancy elicited no notice from Mrs. Bixbee.
+“What more did he say?” she demanded.
+“Wa’al,” responded Mr.
+
+===Chinese===
+
+「可这事俺一个字没提、一个问题没问，直到今儿。今儿下晌俺进来转转，同他说：『钱上头手气如何？收着坏票子没有？』俺说。『这个嘛，』他说，脸微微一红，『不知不觉里收进又付出去过多少，我说不好，』他说，『不过上礼拜五下去的那一包，纽约退回来两张。』」
+
+「『哪两张？』俺说。
+
+「『一张五块，一张十块。』他说。
+
+「『撜哪儿了？』俺说。
+
+「『就在那抽屉里——倒是挺有看头的两件研究物。』他说，那笑扯在嘴的错误一侧。
+
+「『记进现金里了？』俺说；这一下他又红了红。『没有，先生，』他说，『记在我自己账上了，留着两张做比对的样。』
+
+「『这个你不该。』俺说。
+
+「『您觉得我该当时就塞炉子里？』他说。
+
+「『不是，』俺说，『俺不是那个意思。你怎么不把它们掺进旁的钱里，付款的时候一并放出去？再说，』俺说，『真要记账，也记到盈亏账上去，完了交给俺。』俺说。
+
+「『您拿它们做什么？』他问俺，牙关有点咬紧。
+
+「『俺来照管。』俺说。『送去纽约，它们兴许不够格，』俺说，『可在这地界上照样使得——同旁的票子一样好使，』俺说，『只要别叫它们停着。』」
+
+「大卫·哈勒姆！」波莉喊道——细节上有些门道她虽没全参透，这提议的缺德她可是全听明白了。「老天保佑，他可别当你是在正经说话。你想，票子真撒出去，到头来总有人捏在手里吃亏，是不是？你知道会的。」比克斯比太太时不时会拿出一份出人意料的眼力，惊她弟弟一惊；只是这份眼力，难得换来多少承认。
+
+「报纸上说，」他说，「上礼拜哪天，费城死了个人。」这一手脸不红心不跳的顾左右而言他，比克斯比太太只当没听见。
+
+「他还说什么了？」她追问。
+
+「这个嘛，」哈勒姆先生答：
+
+===Original===
+
+Harum with a laugh, “he said that he didn’t see why I should be a loser by his mistakes, an’ that as fur as the bills was concerned they belonged to him, an’ with that,” said the narrator, “Mister Man gits ’em out of the draw an’ jest marches into the back room an’ puts the dum things int’ the fire.”
+“He done jest right,” declared Aunt Polly, “an’ you know it, don’t ye now?”
+“Wa’al,” said David, “f’m his standpoint﻿—f’m his standpoint, I guess he did, an’,” rubbing his chin with two fingers of his left hand, “it’s a putty dum good standpoint too. I’ve ben lookin’,” he added reflectively, “fer an honest man fer quite a number o’ years, an’ I guess I’ve found him; yes’m, I guess I’ve found him.”
+“An’ be you goin’ to let him lose that fifteen dollars?” asked the practical Polly, fixing her brother with her eyes.
+“Wa’al,” said David, with a short laugh, “what c’n I do with such an obst’nit critter ’s he is? He jest backed into the britchin’, an’ I couldn’t do nothin’ with him.” Aunt Polly sat over her sewing for a minute or two without taking a stitch.
+“I’m sorry you done it,” she said at last.
+“I dunno but I did make ruther a mess of it,” admitted Mr. Harum.
+
+===Chinese===
+
+他笑了一声，「他说，他不明白凭什么他的过失要俺吃亏；再说那两张票子，是谁的就是谁的——话音未落，」讲述人说，「这位爷从抽屉里取出票子，抬脚就进了里间，把那两张该死的东西塞进了炉子。」
+
+「他干得对极了。」波莉姨妈宣布，「你自己心里也清楚，是不是？」
+
+「这个嘛，」大卫说，「站在他的立场上——站在他的立场上，俺瞅他干得对；还有，」左手两根手指搓着下巴，「那也是个顶顶好的立场。俺这些年，」他若有所思地添一句，「一直在寻一个诚实的人；俺瞅，寻着了；是啦，俺瞅寻着了。」
+
+「那这十五块钱，你就打算让他白丢？」讲求实际的波莉问，两眼钉住弟弟。
+
+「这个嘛，」大卫说，短笑一声，「他那么头一头的倔牲口，俺能咋办？他一屁股倒进尻带里，俺拿他没辙。」波莉姨妈对着针线坐了一两分钟，一针没下。
+
+「你干这事，俺遗憾。」她终于说。
+
+「俺瞅，兴许还真办了个稀碎。」哈勒姆先生认了。
+
+## XVII / 十七
+===Original===
+
+It was the 23rd of December, and shortly after the closing hour. Peleg had departed and our friend had just locked the vault when David came into the office and around behind the counter.
+“Be you in any hurry?” he asked.
+John said he was not, whereupon Mr. Harum hitched himself up onto a high office stool, with his heels on the spindle, and leaned sideways upon the desk, while John stood facing him with his left arm upon the desk.
+“John,” said David, “do ye know the Widdo’ Cullom?”
+“No” said John, “but I know who she is﻿—a tall, thin woman, who walks with a slight stoop and limp. I noticed her and asked her name because there was something about her looks that attracted my attention﻿—as though at some time she might have seen better days.”
+“That’s the party,” said David. “She has seen better days, but she’s eat an’ drunk sorro’ mostly fer goin’ on thirty year, an’ darned little else good share o’ the time, I reckon.”
+“She has that appearance certainly,” said John.
+“Yes sir,” said David, “she’s had a putty tough time, the widdo’ has, an’ yet,” he proceeded after a momentary pause, “the’ was a time when the Culloms was some o’ the kingpins o’ this hull region. They used to own quarter o’ the county, an’ they lived in the big house up on the hill where Doc Hays lives now. That was considered to be the finest place anywheres ’round here in them days. I used to think the Capitol to Washington must be somethin’ like the Cullom house, an’ that Billy P. (folks used to call him Billy P. ’cause his father’s name was William an’ his was William Parker), an’ that Billy P. ’d jest ’s like ’s not be president. I’ve changed my mind some on the subject of presidents since I was a boy.”
+Here Mr. Harum turned on his stool, put his right hand into his sack-coat pocket, extracted therefrom part of a paper of “Maple Dew,” and replenished his left cheek with an ample wad of “fine-cut.” John took advantage of the break to head off what he had reason to fear might turn into a lengthy digression from the matter in hand by saying, “I beg pardon, but how does it happen that Mrs. Cullom is in such circumstances? Has the family all died out?”
+“Wa’al,” said David, “they’re most on ’em dead, all on ’em, in fact, except the widdo’s son Charley, but as fur ’s the family ’s concerned, it more ’n *died* out﻿—it *gin* out! ’D ye ever hear of Jim Wheton’s calf?
+
+===Chinese===
+
+十二月二十三日，打烊后不久。皮尔走了，我们这位朋友刚锁上金库，大卫走进办公室，绕到柜台后头。
+「赶时间不？」他问。
+约翰说不赶；哈勒姆先生于是把自己跨上一张高脚账凳，鞋跟钩在凳杆上，侧身倚着写字台；约翰左臂搭在台面上，面对他站着。
+「约翰，」大卫说，「卡洛姆寡妇你认得不？」
+「不认得，」约翰说，「不过知道是谁——瘦高个儿，走路微微佝背带点瘸。我留意过她，打听过名字，因为她模样上有一样东西惹我注意——仿佛从前也有过好日子。」
+「就是这位，」大卫说。「她是过过好日子；可是整整快三十年，她吃的喝的主要是愁，我估摸，一多半的日子连别的都没得吃。」
+「她那副样子确实像，」约翰说。
+「是，先生，」大卫说，「她过的日子够呛，寡妇过的；可是，」他顿了一顿，「当年，卡洛姆一家是这一带数得着的顶梁柱。全县他们家曾有四分之一，住在山上那所大宅里——如今海斯医生住的那所。那些年，四下里算它顶体面的一处。我那时候想，华盛顿的国会大厦，想必也就同卡洛姆家差不多；还想比利·P.（大伙儿叫他比利·P.，因为他父亲叫威廉，他自己叫威廉·帕克）早晚八成当总统。打小时候起，我对总统这个题目的看法改了些。」
+说到这里，哈勒姆先生在凳子上拧过身，右手伸进便装口袋，摸出半包「枫露」，往左腮帮子里添了一大团细切嚼烟。约翰趁着这个空当，把他担心会岔成长途闲谈的话头拦回来：「对不起——卡洛姆太太怎么会落到这个地步？家里人都没了？」
+「这个嘛，」大卫说，「多半死了——全死了，除了寡妇的儿子查利；不过就这一家子说，岂止是*死*绝了——是*芭*绝了！吉姆·惠顿家那头小牛，你听说过没有？」
+
+===Original===
+
+Wa’al, Jim brought three or four veals into town one spring to sell. Dick Larrabee used to peddle meat them days. Dick looked ’em over an’ says, ‘Look here, Jim,’ he says, ‘I guess you got a “deakin” in that lot,’ he says. ‘I dunno what you mean,’ says Jim. ‘Yes, ye do, goll darn ye!’ says Dick, ‘yes, ye do. You didn’t never kill that calf, an’ you know it. That calf died, that’s what that calf done. Come, now, own up,’ he says. ‘Wa’al,’ says Jim, ‘I didn’t *kill* it, an’ it didn’t *die* nuther﻿—it jest kind o’ *gin out*.’ ”
+John joined in the laugh with which the narrator rewarded his own effort, and David went on: “Yes, sir, they jes’ petered out. Old Billy, Billy P.’s father, inheritid all the prop’ty﻿—never done a stroke of work in his life. He had a collidge education, went to Europe, an’ all that’, an’ before he was fifty year old he hardly ever come near the old place after he was growed up. The land was all farmed out on shares, an’ his farmers mostly bamboozled him the hull time. He got consid’able income, of course, but as things went along and they found out how slack he was they kept bitin’ off bigger chunks all the time, an’ sometimes he didn’t git even the core. But all the time when he wanted money﻿—an’ he wanted it putty often I tell ye﻿—the easiest way was to stick on a morgidge; an’ after a spell it got so ’t he’d have to give a morgidge to pay the int’rist on the other morgidges.”
+“But,” said John, “was there nothing to the estate but land?”
+“Oh, yes,” said David, “old Billy’s father left him some consid’able pers’nal, but after that was gone he went into the morgidge bus’nis as I tell ye. He lived mostly up to Syrchester and around, an’ when he got married he bought a place in Syrchester and lived there till Billy P. was about twelve or thirteen year old, an’ he was about fifty. By that time he’d got ’bout to the end of his rope, an’ the’ wa’n’t nothin’ for it but to come back here to Homeville an’ make the most o’ what the’ was left﻿—an’ that’s what he done, let alone that he didn’t make the most on’t to any pertic’ler extent. Mis’ Cullom, his wife, wa’n’t no help to him. She was a city woman an’ didn’t take to the country no way, but when she died it broke old Billy up wus ’n ever. She peaked an’ pined, an’ died when Billy P. was about fifteen or so. Wa’al, Billy P.
+
+===Chinese===
+
+「这个嘛，吉姆有一年春天，运了三四头小牛进镇卖。那年头迪克·拉腊比常走街串巷卖肉。迪克相了相，说：『听着，吉姆，』他说，『我瞧你这批里头有一位「执事」，』他说。『不懂你什么意思，』吉姆说。『懂，你懂，见你的鬼！』迪克说，『你懂。那头小牛不是你宰的，你自己清楚。那头小牛是死的，它就是那么回事。来，招了吧，』他说。『嗯，』吉姆说，『我没*宰*它，它也*没死*——它就是有点儿*芭掉了*。』」
+叙述人自己先笑了，约翰跟着笑；大卫接着讲：「是，先生，他们就是那么芭掉的。老比利——比利·P.的父亲——把产业整个继承下来，这辈子没干过一天活。他受过大学教育，去过欧洲，等等；不到五十岁上，长大成人之后就几乎不着老宅的边。地全按分成放出去，佃户们从头到尾糊弄他。进项当然还有可观的一份；可是日子一长，人家摸透了他的松，一口一口越咬越大，有时连核都没给他剩下。可他一要钱——我告诉你，他要钱勤得很——顶便当的法子就是往上贴一笔抵押；过一阵，竟要借新抵押去付旧抵押的利。」
+「可是，」约翰说，「那分家产里就没有别的，光有地？」
+「哦，有，」大卫说，「老比利的父亲给他留下相当一批动产；那批糟完，他就干起了抵押的营生，如我所说。他多半住在雪切斯特一带；成了家，就在雪切斯特买了处宅子住着，直到比利·P.十二三岁，他本人五十来岁。到那时他的绳子也快到头了，没奈何，只好回霍姆维尔来，把剩下的这点儿尽力经营——他也确实这么办了，只是「尽力」经营得实在有限。卡洛姆太太，他那位太太，帮不上他。她是城里女人，怎么也过不惯乡下；可她一死，老比利垮得更狠。她恹恹地瘦下去，比利·P.十五岁上下就没了。嗯，比利·P.
+
+===Original===
+
+an’ the old man wrastled along somehow, an’ the boy went to collidge fer a year or so. How they ever got along ’s they did I dunno. The’ was a story that some far-off relation left old Billy some money, an’ I guess that an’ what they got off’m what farms was left carried ’em along till Billy P. was twenty-five or so, an’ then he up an’ got married. That was the crownin’ stroke,” remarked David. “She was one o’ the village girls﻿—respectable folks, more ’n ordinary good lookin’ an’ high steppin’, an’ had had some schoolin’. But the old man was prouder ’n a cock-turkey, an’ thought nobody wa’n’t quite good enough fer Billy P., an’ all along kind o’ reckoned that he’d marry some money an’ git a new start. But when he got married﻿—on the quiet, you know, cause he knowed the old man would kick﻿—wa’al, that killed the trick, an’ the old man into the bargain. It took the gumption all out of him, an’ he didn’t live a year. Wa’al, sir, it was curious, but, ’s I was told, putty much the hull village sided with the old man. The Culloms was kind o’ kings in them days, an’ folks wa’n’t so one-man’s-good’s-anotherish as they be now. They thought Billy P. done wrong, though they didn’t have nothin’ to say ’gainst the girl neither﻿—an’ she’s very much respected, Mis’ Cullom is, an’ as fur’s I’m concerned, I’ve alwus guessed she kept Billy P. goin’ full as long ’s anyone could. But ’t wa’n’t no use﻿—that is to say, the sure thing come to pass. He had a nom’nal title to a good deal o’ prop’ty, but the equity in most on’t if it had ben to be put up wa’n’t enough to pay fer the papers. You see, the’ ain’t never ben no real cash value in farm prop’ty in these parts. The’ ain’t ben hardly a dozen changes in farm titles, ’cept by inher’tance or foreclosure, in thirty years. So Billy P. didn’t make no effort. Int’rist’s one o’ them things that keeps right on nights an’ Sundays. He jest had the deeds made out and handed ’em over when the time came to settle. The’ was some village lots though that was clear, that fetched him in some money from time to time until they was all gone but one, an’ that’s the one Mis’ Cullom lives on now. It was consid’able more’n a lot﻿—in fact, a putty sizable place. She thought the sun rose an’ set where Billy P. was, but she took a crotchit in her head, and wouldn’t ever sign no papers fer that, an’ lucky fer him too.
+
+===Chinese===
+
+同老头子两个勉强往前挣扎，孩子上过一年上下大学。他们怎么撑下来的，我说不清。有传说，说哪门子远房亲戚给老比利留过一笔钱；我猜，是那笔钱加上剩下几处田庄的出息，把他们撑到比利·P.二十五岁上下；随后他成家了。那是压垮的一击，」大卫说。「她是村里姑娘——正经人家，相貌出挑，心气也高，念过些书。可老头子骄傲得像只开屏的公火鸡，认为谁也配不上比利·P.，一直暗暗盘算他这门亲事要娶进一份财产，重振家业。可他成了家——是偷偷成的，你知道，因为他知道老头子要炸——这一下，把那点算盘连同老头子本人一齐送了终。老头子的心气全散了，没活过一年。说来也怪，据人说，全村差不多都站在老头子一边。卡洛姆家那些年是有点王者气派；人们也不像如今这样见谁都一样看待。他们认为比利·P.错了——可对姑娘本人也说不出个不字——卡洛姆太太如今很受敬重；就我看，我一直疑心，撑着比利·P.撑那么久的，正是她。可没用——就是说，命里注定的来了。他名下还挂着一大宗产业的空名，可真要拍卖，里头的净值付不清文书钱。你知道，这一带田产的现钱价值，从来就没有过。三十年里，田产换手，除了继承和没收抵债，捾共没几回。所以比利·P.也没挣扎。利钱是那样一种东西，夜里和礼拜天照走不停。到时候，他叫人把契纸立好，交出去完事。只有几块镇上的地皮是净的，隔三差五卖一块，给他进几个钱，直到卖得只剩一块——寡妇如今住的那一块。那原不止是一块宅基地——实实在在是块像样的产业。她当年把比利·P.当太阳敬；可她脑瓜里有一股拗劲，那块地死也不肯画押——也算他走运。
+
+===Original===
+
+The’ was a house on to it, an’ he had a roof over his head anyway when he died six or seven years after he married, an’ left her with a boy to raise. How she got along all them years till Charley got big enough to help, I swan! I don’t know. She took in sewin’ an’ washin’, an’ went out to cook an’ nurse, an’ all that, but I reckon the’ was now an’ then times when they didn’t overload their stomechs much, nor have to open the winders to cool off. But she held onto that prop’ty of her’n like a pup to a root. It was putty well out when Billy P. died, but the village has growed up to it. The’s some good lots could be cut out on’t, an’ it backs up to the river where the current’s enough to make a mighty good power fer a ’lectric light. I know some fellers that are talkin’ of startin’ a plant here, an’ it ain’t out o’ sight that they’d pay a good price fer the river front, an’ enough land to build on. Fact on’t is, it’s got to be a putty valu’ble piece o’ prop’ty, more ’n she cal’lates on, I reckon.”
+Here Mr. Harum paused, pinching his chin with thumb and index finger, and mumbling his tobacco. John, who had listened with more attention than interest﻿—wondering the while as to what the narrative was leading up to﻿—thought something might properly be expected of him to show that he had followed it, and said, “So Mrs. Cullom has kept this last piece clear, has she?”
+“No,” said David, bringing down his right hand upon the desk with emphasis, “that’s jest what she hain’t done, an’ that’s how I come to tell ye somethin’ of the story, an’ more on’t ’n you’ve cared about hearin’, mebbe.”
+“Not at all,” John protested. “I have been very much interested.”
+“You have, have you?” said Mr. Harum. “Wa’al, I got somethin’ I want ye to do. Day after to-morro’ ’s Chris’mus, an’ I want ye to drop Mis’ Cullom a line, somethin’ like this, ‘That Mr. Harum told ye to say that that morgidge he holds, havin’ ben past due fer some time, an’ no int’rist havin’ ben paid fer, let me see, more’n a year, he wants to close the matter up, an’ he’ll see her Chris’mus mornin’ at the bank at nine o’clock, he havin’ more time on that day; but that, as fur as he can see, the bus’nis won’t take very long’﻿—somethin’ like that, you understand?”
+
+===Chinese===
+
+「地上有座房子，成婚六七年后他死的时候，总算有个屋顶；撇下她，带一个要拉扯的男孩。那些年，直到查利长大搭得上手，她怎么过的，天晓得！我不知道。她接针线、接浆洗，出门给人烧饭、看护，什么都来；我估摸，也不时有些日子，娘俩的胃没多少可添的负担，倒也不用开窗散热。可她那块地攢得死紧，像小狗咬住树根。比利·P.死时，那块地还荒在村边上；如今村子长上来，把它包进去了。上头能划出几块好宅基，背靠大河，水势够推动一套顶好的电灯厂。我知道有几位正合计在这儿办厂；河沿那一线，外加够盖房的地，他们肯出好价，不是没影的事。实情是，那块产业如今值钱了——比她自己估的值钱，我料想。」
+哈勒姆先生说到这里打住，拇指食指捻着下巴，嚼着烟。约翰一路听得专注多过兴趣——心里纳闷这段叙述要引到哪里去——觉得总该应个声，表示听懂了，便说：「这么说，卡洛姆太太这最后一块地，一直保得干干净净？」
+「不，」大卫说，右手往台面上一按，「恰恰是她没有——这正是我要给你讲这段来历的缘故；兴许讲得比你爱听的还长。」
+「哪里，」约翰拦道，「我一直听得很有兴致。」
+「是吗，是吗？」哈勒姆先生说。「这个嘛，我有一件事要你办。后天是圣诞节；我要你给卡洛姆太太捐一句话，大意如此：『奉哈勒姆先生之命转告：他手上那笔抵押，逾期已有相当时日，利息——我想想——也已一年多分文未付；他要把这件事了结。圣诞节上午九点，他在银行等她，那天他工夫宽裕；至于这件事本身，依他看，费不了多大工夫』——大意如此，明白？」
+
+===Original===
+
+“Very well, sir,” said John, hoping that his employer would not see in his face the disgust and repugnance he felt as he surmised what a scheme was on foot, and recalled what he had heard of Harum’s hard and unscrupulous ways, though he had to admit that this, excepting perhaps the episode of the counterfeit money, was the first revelation to him personally. But this seemed very bad to him.
+“All right,” said David cheerfully, “I s’pose it won’t take you long to find out what’s in your stockin’, an’ if you hain’t nothin’ else to do Chris’mus mornin’ I’d like to have you open the office and stay ’round a spell till I git through with Mis’ Cullom. Mebbe the’ ’ll be some papers to fill out or witniss or somethin’; an’ have that skeezicks of a boy make up the fires so’st the place’ll be warm.”
+“Very good, sir,” said John, hoping that the interview was at an end.
+But the elder man sat for some minutes apparently in a brown study, and occasionally a smile of sardonic cunning wrinkled his face. At last he said: “I’ve told ye so much that I may as well tell ye how I come by that morgidge. ’Twont take but a minute, an’ then you can run an’ play,” he added with a chuckle.
+“I trust I have not betrayed any impatience,” said John, and instantly conscious of his infelicitous expression, added hastily, “I have really been very much interested.”
+“Oh, no,” was the reply, “you hain’t *betrayed* none, but I know old fellers like me gen’rally tell a thing twice over while they’re at it. Wa’al,” he went on, “it was like this. After Charley Cullom got to be some grown he helped to keep the pot a-bilin’, ’n they got on some better. ’Bout seven year ago, though, he up an’ got married, an’ then the fat ketched fire. Finally he allowed that if he had some money he’d go West ’n take up some land, ’n git along like pussly ’n a flower gard’n. He ambitioned that if his mother ’d raise a thousan’ dollars on her place he’d be sure to take care of the int’rist, an’ prob’ly pay off the princ’ple in almost no time. Wa’al, she done it, an’ off he went. She didn’t come to me fer the money, because﻿—I dunno﻿—at any rate she didn’t, but got it of ’Zeke Swinney.
+“Wa’al, it turned out jest ’s any fool might ’ve predilictid, fer after the first year, when I reckon he paid it out of the thousan’, Charley never paid no int’rist.
+
+===Chinese===
+
+「遵命，先生，」约翰说，一面盼着雇主别从他脸上看出他此刻的厌恶与反感——他猜到了这是一个什么圈套，也想起他听人说过的哈勒姆那些狠辣不择手段的名声；虽然他得认账，除去那桩假钞的插曲，这是头一回当着他的面露出来。可这一手在他看来实在下作。
+「好，」大卫高高兴兴地说，「我猜用不了多久你就知道你袜子里装的什么了；圣诞早上你要没别的安排，我想请你把办公室开了，在附近待一阵，等我同卡洛姆太太办完。兴许有文书要填、要见证什么的；再叫那个小猴崽子把炉子生好，屋里暖着。」
+「好的，先生，」约翰说，只盼这场谈话到此为止。
+可老人又坐了好几分钟，像在出神，脸上不时皱起一丝讥诣的狡黠。末了他开口：「我都讲了这么多了，索性把那笔抵押的来历也讲给你。费不了一分钟，讲完你自去玩耍，」他笑着添一句。
+「但愿我没有露出不耐烦，」约翰说；随即自觉这话不妥，急忙补上：「我实在一直很有兴致。」
+「哦，没有，」回答是，「你没有*露出来*；不过我知道，我这样的老家伙讲起一件事来，多半要顺带讲两遍。这个嘛，」他接着说，「是这样。查利·卡洛姆长大些以后，帮着维持锅开，日子好过一些。可是约莫七年前，他也成了家；这下肥肉上了火。末了他盘算：有笔钱的话，他就西部去领一块地，像花圃里的薄荷一样发家。他雄心勃勃：母亲若肯拿她的宅子抵一千块，利息他保管，本金多半转眼就清。这个嘛，她办了，他走了。钱没找我借——为什么，说不清——反正没找；找的齐克·斯温尼。
+「后来的结局，任何傻瓜都料得到：头一年，我估摸他从那一千里付了利；往后，查利一文利也没付过。
+
+===Original===
+
+The second year he was jest gettin’ goin’, an’ the next year he lost a hoss jest as he was cal’latin’ to pay, an’ the next year the grasshoppers smote him, ’n so on; an’ the outcome was that at the end of five years, when the morgidge had one year to run, Charley’d paid one year, an’ she’d paid one, an’ she stood to owe three years’ int’rist. How old Swinney come to hold off so was that she used to pay the cuss ten dollars or so ev’ry six months ’n git no credit fer it, an’ no receipt an’ no witniss, ’n he knowed the prop’ty was improving all the time. He may have had another reason, but at any rate he let her run, and got the shave reg’lar. But at the time I’m tellin’ you about he’d begun to cut up, an’ allowed that if she didn’t settle up the int’rist he’d foreclose, an’ I got wind on’t an’ I run across her one day an’ got to talkin’ with her, an’ she gin me the hull narration. ‘How much do you owe the old critter?’ I says. ‘A hunderd an’ eighty dollars,’ she says, ‘an’ where I’m goin’ to git it,’ she says, ‘the Lord only knows.’ ‘An’ He won’t tell ye, I reckon,’ I says. Wa’al, of course I’d known that Swinney had a morgidge because it was a matter of record, an’ I knowed him well enough to give a guess what his game was goin’ to be, an’ more’n that I’d had my eye on that piece an’ parcel an’ I figured that he wa’n’t any likelier a citizen ’n I was.” (“Yes,” said John to himself, “where the carcase is the vultures are gathered together.”)
+“ ‘Wa’al,’ I says to her, after we’d had a little more talk, ‘s’posen you come ’round to my place to-morro’ ’bout ’leven o’clock, an’ mebbe we c’n cipher this thing out. I don’t say positive that we kin,’ I says, ‘but mebbe, mebbe.’ So that afternoon I sent over to the county seat an’ got a description an’ had a second morgidge drawed up fer two hundred dollars, an’ Mis’ Cullom signed it mighty quick. I had the morgidge made one day after date, ’cause, as I said to her, it was in the nature of a temp’rary loan, but she was so tickled she’d have signed most anythin’ at that pertic’ler time. ‘Now,’ I says to her, ‘you go an’ settle with old Step-an’-fetch-it, but don’t you say a word where you got the money,’ I says. ‘Don’t ye let on nothin’﻿—stretch that conscience o’ your’n if nes’sary,’ I says, ‘an’ be pertic’ler if he asks you if Dave Harum give ye the money you jest say, “No, he didn’t.”
+
+===Chinese===
+
+第二年他「正要起步」；第三年眼看要付了，死了一匹马；再一年蝗虫又灭他；如此等等。到头来，五年期满、抵押只剩一年到期时，查利付过一年，她付过一年，她还欠着三年的利。老斯温尼所以一直按着不动，是她每半年塞给那老东西十块上下——白塞，没账、没收条、没见证——而他也知道那块地一直在看涨。兴许另有缘故；总之他由她拖，刮皮照刮不误。可到我说的这个当口，他开始发作了，放话说利息再不结清就收地。我得了风声，有一天路上撞见她，攀谈起来，她把全部始末给了我一听。『你欠那老货多少？』我说。『一百八，』她说，『打哪儿弄去，』她说，『只有老天爷知道。』『他也不会告诉你，我猜，』我说。这个嘛，斯温尼有抵押我当然早知道——那是有案可查的事；他的算盘往哪边打，我也摸得出几分；还不止：那块地我早就眼热；论做本县的良民，他不比我强哪儿去。」（「是，」约翰心里说，「尸首在哪里，秃鹫就聚在哪里。」）
+「『这个嘛，』多谈几句后我对她说，『明儿十一点来我那儿一趟，兴许咱们能把这笔账解开。不敢打包票，』我说，『兴许，兴许。』于是当天下午我派人去县里，抄了地契简况，叫人立了一纸二百块的第二抵押，卡洛姆太太三下五除二就签了。我把抵押立成出票后一日，因为——我对她说——这在性质上是一笔暂借；可她欢喜得那样，那个节骨眼上签什么都肯。『好了，』我对她说，『你去同那老「随叫随到」把账结了；可钱打哪儿来，一个字也别提，』我说。『什么也别露——必要的话，把你的良心抻一抻，』我说，『记住：他要是问你，是不是戴夫·哈勒姆给的，你就答：「不是他给的。」』
+
+===Original===
+
+That wont be no lie,’ I says, ‘because I aint *givin’* it to ye,’ I says. Wa’al, she done as I told her. Of course Swinney suspicioned fust off that I was mixed up in it, but she stood him off so fair an’ square that he didn’t know jest what *to* think, but his claws was cut fer a spell, anyway.
+“Wa’al, things went on fer a while, till I made up my mind that I ought to relieve Swinney of some of his anxieties about worldly bus’nis, an’ I dropped in on him one mornin’ an’ passed the time o’ day, an’ after we’d eased up our minds on the subjects of each other’s health an’ suchlike I says, ‘You hold a morgidge on the Widder Cullom’s place, don’t ye?’ Of course he couldn’t say nothin’ but ‘yes.’ ‘Does she keep up the int’rist all right?’ I says. ‘I don’t want to be pokin’ my nose into your bus’nis,’ I says, ‘an’ don’t tell me nothin’ you don’t want to.’ Wa’al, he knowed Dave Harum was Dave Harum, an’ that he might ’s well spit it out, an’ he says, ‘Wa’al, she didn’t pay nothin’ fer a good while, but last time she forked over the hull amount. ‘But I hain’t no notion,’ he says, ‘that she’ll come to time agin.’ ‘An’ s’posin’ she don’t,’ I says, ‘you’ll take the prop’ty, won’t ye?’ ‘Don’t see no other way,’ he says, an’ lookin’ up quick, ‘unless you overbid me,’ he says. ‘No,’ I says, ‘I ain’t buyin’ no real estate jest now, but the thing I come in fer,’ I says, ‘leavin’ out the pleasure of havin’ a talk with you, was to say that I’d take that morgidge off’m your hands.’
+“Wa’al, sir, he, he, he, he! Scat my —﻿—﻿—! At that he looked at me fer a minute with his jaw on his neck, an’ then he hunched himself, ’n drawed in his neck like a mud turtle. ‘No,’ he says, ‘I ain’t sufferin’ fer the money, an’ I guess I’ll keep the morgidge. It’s putty near due now, but mebbe I’ll let it run a spell. I guess the secur’ty’s good fer it.’ ‘Yes,’ I says, ‘I reckon you’ll let it run long enough fer the widder to pay the taxes on’t once more anyhow; I guess the secur’ty’s good enough to take that resk; but how ’bout *my* secur’ty?’ I says. ‘What d’you mean?’ he says. ‘I mean,’ says I, ‘that I’ve got a second morgidge on that prop’ty, an’ I begin to tremble fer my secur’ty.
+
+===Chinese===
+
+这不算撒谎，』我说，『因为我并没有*给*你，』我说。这个嘛，她照办了。斯温尼当然一开头就疑心有我掺和；可她顶得那样四平八稳，他反倒不知*该*怎么想了；不过他的爪子好歹叫剪了一阵。
+「事情这样走了一程，直到我拿定主意：该替斯温尼分担几分尘世营生的焦虑了。一天早晨我踱过去，寒暄已毕，互相把健康之类的题目放宽了心，我说：『你手里有一笔卡洛姆寡妇那块地的抵押，对不对？』他除了「有」没的可说。『利钱她照付？』我说。『我不是要伸鼻子进你的生意，』我说，『不愿说的一个字别说。』这个嘛，他知道戴夫·哈勒姆是戴夫·哈勒姆，不如干脆倒出来；他说：『嗯，她好一阵子一个子儿没付；可上一回，她把全数都捧来了。』「不过，」他说，「再照付，我看她是不能了。」「那要是不能，」我说，「你就收地，是不是？」「没第二条路，」他说；又猛一抬眼：「除非你出价压我，」他说。「不，」我说，「我眼下不置地产；我进来，」我说，「拋开同你说话的乐趣不谈——是要说：那笔抵押，我接过来。」
+「这个嘛，先生，嘿，嘿，嘿，嘿！见了个鬼——！他下巴搭到脖子上，直蹬了我一分钟；随后他把身子一缩，脖子一收，活只泥龟。『不，』他说，『我不缺钱使；抵押我留着。眼看快到期，兴许再由它拖一阵。保得住，我想。』『是，』我说，『我料你由它拖，拖到寡妇再替它纳一茬税；这点风险，保金大约担得起；可是*我*的保金呢？』我说。『什么意思？』他说。『意思是这样，』我说，『我手里有那块地的第二抵押，我开始为我的保金发抖了。
+
+===Original===
+
+You’ve jest told me,’ I says, ‘that you’re goin’ to foreclose an’ I cal’late to protect myself, an’ I *don’t* cal’late,’ I says, ‘to have to go an’ bid on that prop’ty, an’ put in a lot more money to save my investment, unless I’m ’bleeged to﻿—not *much*! an’ you can jest sign that morgidge over to me, an’ the sooner the quicker,’ I says.”
+David brought his hand down on his thigh with a vigorous slap, the fellow of the one which, John could imagine, had emphasized his demand upon Swinney. The story, to which he had at first listened with polite patience merely, he had found more interesting as it went on, and, excusing himself, he brought up a stool, and mounting it, said, “And what did Swinney say to that?” Mr. Harum emitted a gurgling chuckle, yawned his quid out of his mouth, tossing it over his shoulder in the general direction of the waste basket, and bit off the end of a cigar which he found by slapping his waistcoat pockets. John got down and fetched him a match, which he scratched in the vicinity of his hip pocket, lighted his cigar (John declining to join him on some plausible pretext, having on a previous occasion accepted one of the brand), and after rolling it around with his lips and tongue to the effect that the lighted end described sundry eccentric curves, located it firmly with an upward angle in the left-hand corner of his mouth, gave it a couple of vigorous puffs, and replied to John’s question.
+“Wa’al, ’Zeke Swinney was a perfesser of religion some years ago, an’ mebbe he is now, but what he said to me on this pertic’ler occasion was that he’d see me in hell fust, an’ *then* he wouldn’t.
+“ ‘Wa’al,’ I says, ‘mebbe you won’t, mebbe you will, it’s alwus a pleasure to meet ye,’ I says, ‘but in that case this morgidge bus’nis’ll be a question fer our executors,’ I says, ‘fer *you* don’t never foreclose that morgidge, an’ don’t you fergit it,’ I says.
+“ ‘Oh, you’d like to git holt o’ that prop’ty yourself. I see what you’re up to,’ he says.
+“ ‘Look a-here, ’Zeke Swinney,’ I says, ‘I’ve got an int’rist in that prop’ty, an’ I propose to p’tect it. You’re goin’ to sign that morgidge over to me, or I’ll foreclose and surrygate ye,’ I says, ‘unless you allow to bid in the prop’ty, in which case we’ll see whose weasel-skin’s the longest. But I guess it won’t come to that,’ I says. ‘You kin take your choice,’ I says.
+
+===Chinese===
+
+你方才亲口说要收地；我要保我自己，而我*不*打算，』我说，『跑去那块地上出价，再填进一注钱救我的本——除非万不得已——想得美！你干脆把那笔抵押签转给我，越快越好，』我说。」
+大卫一巴掌拍在自己大腿上——这一掌的孪生兄弟，约翰想得出，当时怎样敲在斯温尼的桌上。这段故事，他起初只是出于礼貌耐着性子听，越听越有味；此刻他告了个便，搬来一张凳子跨上去，问：「斯温尼怎么说？」哈勒姆先生发出一声咕噜般的轻笑，把嘴里的烟团吐出来，朝身后废纸篓的大致方向一甩，拍着马甲口袋摸出一支雪茄，咬掉头。约翰下来替他划了根火柴——他就在后裤袋附近一擦——点上雪茄（约翰借口婉谢了同抽，这个牌子他领教过一回），拿嘴唇和舌头把它盘弄了一阵，点着的那头画出好几道古怪的弧线，末了把它牢牢安顿在左嘴角，冲上一个角度，猛喷两口，这才回答约翰的问话。
+「这个嘛，齐克·斯温尼多年前是位信教的教授——兴许如今还是；可他那天对我说的原话是：先让他下地狱见我，*到时候*还不肯见。
+「『嗯，』我说，『见得着见不着，天知道；同你见面永远是件乐事，』我说，『不过那样的话，这桩抵押的事就归咱们的遗嘱执行人去办了，』我说，『因为你那笔抵押，*永远*收不成，这话你记住，』我说。
+「『哦，你想自己吞那块地。你的算盘我看穿了，』他说。
+「『听着，齐克·斯温尼，』我说，『我在那块地上有权益，我打算护住它。你把那笔抵押签转给我；不然我就收地，叫你靠边，』我说，『除非你打算自己出价吃进——那样咱们就比比谁的黄鼠狼皮长。可我看不至于，』我说，『两条路随你挑，』我说。
+
+===Original===
+
+‘Whether I want to git holt o’ that prop’ty myself ain’t neither here nor there. Mebbe I do, an’ mebbe I don’t, but anyways,’ I says, ‘*you* don’t git it, nor wouldn’t ever, for if I can’t make you sign over, I’ll either do what I said or I’ll back the widder in a defence fer usury. Put that in your pipe an’ smoke it,’ I says.
+“ ‘What do you mean?’ he says, gittin’ half out his chair.
+“ ‘I mean this,’ I says, ‘that the fust six months the widder couldn’t pay she gin you ten dollars to hold off, an’ the next time she gin you fifteen, an’ that you’ve bled her fer shaves to the tune of sixty odd dollars in three years, an’ then got your int’rist in full.’
+“That riz him clean out of his chair,” said David. “ ‘She can’t prove it,’ he says, shakin’ his fist in the air.
+“ ‘Oh, ho! ho!’ I says, tippin’ my chair back agin the wall. ‘If Mis’ Cullom was to swear how an’ where she paid you the money, givin’ chapter an’ verse, and showin’ her own mem’randums even, an’ I was to swear that when I twitted you with gittin’ it you didn’t deny it, but only said that she couldn’t *prove* it, how long do you think it ’ould take a Freeland County jury to find agin ye? I allow, ’Zeke Swinney,’ I says, ‘that you wa’n’t born yestyd’y, but you ain’t so old as you look, not by a dum sight!’ an’ then how I did laugh!
+“Wa’al,” said David, as he got down off the stool and stretched himself, yawning, “I guess I’ve yarned it enough fer one day. Don’t fergit to send Mis’ Cullom that notice, an’ make it up an’ up. I’m goin’ to git the thing off my mind this trip.”
+“Very well, sir,” said John, “but let me ask, did Swinney assign the mortgage without any trouble?”
+“O Lord! yes,” was the reply. “The’ wa’n’t nothin’ else fer him to do. I had another twist on him that I hain’t mentioned. But he put up a great show of doin’ it to obleege me. Wa’al, I thanked him an’ so on, an’ when we’d got through I ast him if he wouldn’t step over to the Eagil an’ take somethin’, an’ he looked kind o’ shocked an’ said he never drinked nothin’. It was ’gin his princ’ples, he said. Ho, ho, ho, ho! Scat my —﻿—﻿—! Princ’ples!” and John heard him chuckling to himself all the way out of the office.
+
+===Chinese===
+
+『我自己想不想要那块地，不相干。兴许想，兴许不想；可横竖，』我说，『*你*拿不到，永远拿不到：你不肯签转，我就照方才说的办；再不然，我帮寡妇打一场高利贷的官司。这个你装烟点上慢慢咂吧去吧，』我说。
+「『什么意思？』他说，半截从椅子里蹿起来。
+「『意思是这样，』我说，『寡妇头一个半年付不出，塞了你十块求缓；再一回塞了你十五；三年里你刮她的头寸、零割的肉，前后六十好几块——利钱又照数全收。』
+这一下把他整个儿从椅子里掀了起来，」大卫说。「『她拿不出凭据，』他朝空中挥着拳说。
+「『哦——嚯！嚯！』我说，把椅子往后一仰，靠上墙。『卡洛姆太太若是一五一十宣誓，说她何时何地把钱付给你，日子地点件件有着落，连她自己的流水账都摆出来；我再宣誓说，我拿这话点你，你没否认，只说她拿不出*凭据*——你说，弗里兰县的陪审团要裁你输，得用几分钟？我承认，齐克·斯温尼，』我说，『你不是昨天才生的；可你也没有看起来那么老——差得远！』说完我那个笑哟！」
+「这个嘛，」大卫一面跨下凳子、伸着懒腰打呵欠，一面说，「今天的闲篇儿够本了。别忘给卡洛姆太太送那句话；字斟句酌地写。这一回我要把这件事从心里卸下来。」
+「好的，先生，」约翰说，「请问：斯温尼转让抵押，没费事吧？」
+「老天，没费事，」回答是。「他没第二条路。我手里还捏着他一把柄，没提呢。可他偏偏摆出一副「专诚帮忙」的大架势。我谢了谢他，等等；办完我请他移步鹰旅店喝一口，他还装出一副受惊的样子，说他从不沾酒，说那违他的原则。嚯，嚯，嚯，嚯！见了个鬼——！原则！」约翰听着他一路嘿嘿地笑出办公室去。
+
+## XVIII / 十八
+===Original===
+
+Considering John’s relations with David Harum, it was natural that he should wish to think as well of him as possible, and he had not (or thought he had not) allowed his mind to be influenced by the disparaging remarks and insinuations which had been made to him, or in his presence, concerning his employer. He had made up his mind to form his opinion upon his own experience with the man, and so far it had not only been pleasant but favorable, and far from justifying the half-jeering, half-malicious talk that had come to his ears. It had been made manifest to him, it was true, that David was capable of a sharp bargain in certain lines, but it seemed to him that it was more for the pleasure of matching his wits against another’s than for any gain involved. Mr. Harum was an experienced and expert horseman, who delighted above all things in dealing in and trading horses, and John soon discovered that, in that community at least, to get the best of a “hoss-trade” by almost any means was considered a venial sin, if a sin at all, and the standards of ordinary business probity were not expected to govern those transactions.
+David had said to him once when he suspected that John’s ideas might have sustained something of a shock, “A hoss-trade ain’t like anythin’ else. A feller may be straighter ’n a string in ev’rythin’ else, an’ never tell the truth﻿—that is, the hull truth﻿—about a hoss. I trade hosses with hoss-traders. They all think they know as much as I do, an’ I dunno but what they do. They hain’t learnt no diff’rent anyway, an’ they’ve had chances enough. If a feller come to me that didn’t think he knowed anythin’ about a hoss, an’ wanted to buy on the square, he’d git, fur’s I knew, square treatment. At any rate I’d tell him all ’t I knew. But when one o’ them smart Alecks comes along and cal’lates to do up old Dave, why he’s got to take his chances, that’s all. An’ mind ye,” asserted David, shaking his forefinger impressively, “it ain’t only them fellers. I’ve ben wuss stuck two three time by church members in good standin’ than anybody I ever dealed with. Take old Deakin Perkins. He’s a terrible feller fer church bus’nis; c’n pray an’ psalm-sing to beat the Jews, an’ in spiritual matters c’n read his title clear the hull time, but when it comes to hoss-tradin’ you got to git up very early in the mornin’ or he’ll skin the eyeteeth out of ye. Yes, sir!
+
+===Chinese===
+
+就约翰同大卫·哈勒姆的关系而论，他自然愿意把这个人往最好里想；那些当着他、或当他的面说过的、关于东家的贬语和影射，他没有（或者自认没有）让它们左右自己。他拿定主意：对这个人的评判，只凭自己的亲身经手；至今为止，那经历不仅愉快，而且偏于好评，同他听到的那些半讥半毒的闲话全然对不上。诚然，他已见识过大卫在几路买卖上砍得下狠价；可在他看来，那多半是为了斗智的乐趣，不为那点实利。哈勒姆先生是位老练的马客，最大的乐子就在贩马换马；约翰很快发现，至少在那一方乡里，「马生意」上不择手段占上风，算轻罪——如果算罪的话——而寻常买卖里的诚信规矩，是不被指望来管这类交易的。
+
+有一回，大卫疑心约翰的观念受了点震动，对他说：「马生意同啥都不一样。一个人旁的样样笔直得像根线，可提起马，就是不说实话——就是说，不全说实话。俺同马贩子做马生意。他们个个当自己懂得不比俺少；俺看兴许真不比俺少。反正他们没学出别的来，机会也给足过他们了。要有谁上俺这儿来，自认对马一窍不通，想照实买，那据俺所知，他得到的就是照实的待遇。至少，俺知道的都告诉他。可那些自作聪明的宝贝蛋子，算计着要收拾老戴夫，那就各安天命，就这么回事。还有你记着，」大卫郑重其事地晃着食指，「不光是那路人。俺吃过的大亏，有两三回是教那些口碑载道的教友给的，比谁给的都狠。就说老珀金斯执事。教会的事务他顶热心；祷告、唱诗，犹太人都赛不过他；灵性的事上，产权状他念得从头到尾清清白白；可一到了马生意——你得起得比鸡早，不然他能把你连犬齿带皮剥了去。真的，先生！
+
+===Original===
+
+Scat my —﻿—﻿—! I believe the old critter *makes* hosses! But the deakin,” added David, “he, he, he, he! the deakin hain’t hardly spoke to me fer some consid’able time, the deakin hain’t. He, he, he!
+“Another thing,” he went on, “the’ ain’t no gamble like a hoss. You may think you know him through an’ through, an’ fust thing you know he’ll be cuttin’ up a lot o’ didos right out o’ nothin’. It stands to reason that sometimes you let a hoss go all on the square﻿—as you know him﻿—an’ the feller that gits him don’t know how to hitch him or treat him, an’ he acts like a diff’rent hoss, an’ the feller allows you swindled him. You see, hosses gits used to places an’ ways to a certain extent, an’ when they’re changed, why they’re apt to act diff’rent. Hosses don’t know but dreadful little, really. Talk about hoss sense﻿—wa’al, the’ ain’t no such thing.”
+Thus spoke David on the subject of his favorite pursuit and pastime, and John thought then that he could understand and condone some things he had seen and heard, at which at first he was inclined to look askance. But this matter of the Widow Cullom’s was a different thing, and as he realized that he was expected to play a part, though a small one, in it, his heart sank within him that he had so far cast his fortunes upon the good will of a man who could plan and carry out so heartless and cruel an undertaking as that which had been revealed to him that afternoon. He spent the evening in his room trying to read, but the widow’s affairs persistently thrust themselves upon his thoughts. All the unpleasant stories he had heard of David came to his mind, and he remembered with misgiving some things which at the time had seemed regular and right enough, but which took on a different color in the light in which he found himself recalling them. He debated with himself whether he should not decline to send Mrs. Cullom the notice as he had been instructed, and left it an open question when he went to bed.
+He wakened somewhat earlier than usual to find that the thermometer had gone up, and the barometer down. The air was full of a steady downpour, half snow, half rain, about the most disheartening combination which the worst climate in the world﻿—that of central New York﻿—can furnish.
+
+===Chinese===
+
+「去他的———！俺都疑心那老东西会*下*马驹子！不过执事嘛，」大卫又添一句，「嘿、嘿、嘿、嘿！执事有相当一阵子不大同俺说话了，执事是不大说了。嘿、嘿、嘿！
+
+「还有一样，」他接着说，「天底下没有哪样赌局赛得过马。你当你把它里外摸透，一转眼，它平白无故就给你耍一串花活。按理说，有时候你照实——照你对它的了解——放一匹马出去，得马那家伙不懂怎么套它、怎么待它，它就换了一副马样，那人就咬定你坑了他。你瞧，马对地方、对规矩，有一定的习惯；一换，行为就容易变。要说马懂什么——说实在的，马懂的那点东西少得可怜。什么『马的灵性』——这个嘛，压根没那回事。」
+
+关于他最钟爱的事业和消遣，大卫如是说；约翰当时觉得，自己见过的、听过的一些起初让他斜眼相看的事，如今可以理解、可以宽宥了。可卡勒姆寡妇这件事是另一码事；待他明白自己竟要在这事里充当一个角色——哪怕小小的角色——他的心沉了下去：自己竟把身家托付给了这样一个人的善意，一个能谋划、能施行那天下午向他摊开的这般狠毒营生的人。一晚上他待在屋里想读点书，寡妇的事却缠着念头不肯走。他听过的关于大卫的一切不愉快的故事全涌了上来；又有几件当时看着规规矩矩、并无不妥的事，如今在他重忆它们的光线里，变了颜色，让他不安。他同自己辩论：是不是该抗命，不把那纸通知发给卡勒姆太太；上床时，这问题还悬着。
+
+他醒得比平常略早，发现温度计升了，气压计降了。天空下着一场不紧不慢的雨雪各半，这大约是全世界最坏的气候——纽约州中部——所能端出的最败人兴致的一种搭配。
+
+===Original===
+
+He passed rather a busy day in the office in an atmosphere redolent of the unsavory odors raised by the proximity of wet boots and garments to the big cylinder stove outside the counter, a compound of stale smells from kitchen and stable.
+After the bank closed he dispatched Peleg Hopkins, the office boy, with the note for Mrs. Cullom. He had abandoned his half-formed intention to revolt, but had made the note not only as little peremptory as was compatible with a clear intimation of its purport as he understood it, but had yielded to a natural impulse in beginning it with an expression of personal regret﻿—a blunder which cost him no little chagrin in the outcome.
+Peleg Hopkins grumbled audibly when he was requested to build the fires on Christmas day, and expressed his opinion that “if there warn’t Bible agin workin’ on Chris’mus, the’ ’d ort ter be”; but when John opened the door of the bank that morning he found the temperature in comfortable contrast to the outside air. The weather had changed again, and a blinding snowstorm, accompanied by a buffeting gale from the northwest, made it almost impossible to see a path and to keep it. In the central part of the town some tentative efforts had been made to open walks, but these were apparent only as slight and tortuous depressions in the depths of snow. In the outskirts, the unfortunate pedestrian had to wade to the knees.
+As John went behind the counter his eye was at once caught by a small parcel lying on his desk, of white note paper, tied with a cotton string, which he found to be addressed, “Mr. John Lenox, Esq., Present,” and as he took it up it seemed heavy for its size.
+Opening it, he found a tiny stocking, knit of white wool, to which was pinned a piece of paper with the legend, “A Merry Christmas from Aunt Polly.” Out of the stocking fell a packet fastened with a rubber strap. Inside were five ten-dollar gold pieces and a slip of paper on which was written, “A Merry Christmas from Your Friend David Harum.” For a moment John’s face burned, and there was a curious smarting of the eyelids as he held the little stocking and its contents in his hand. Surely the hand that had written “Your Friend” on that scrap of paper could not be the hand of an oppressor of widows and orphans.
+
+===Chinese===
+
+这一天他在行里过得相当忙，空气里氤氲着一股湿靴湿衣凑在柜台外那台大圆筒炉边烘出来的浊味——厨房味同马厩味的陈年化合物。
+
+银行关门后，他差遣听差的男孩佩莱格·霍普金斯（Peleg Hopkins），把那张字条送给卡勒姆太太。那个半途而废的造反念头他放弃了；可他写那张字条，不但把它写得同「明白交代来意」这个底线所能兼容的程度一样委婉，还顺着一股天性的冲动，开头先写了一句自己心里的歉意——这个岔子，后来叫他懊恼不已。
+
+让他圣诞节生炉子，佩莱格·霍普金斯咕哝出声，还发表了意见：「要是圣经里没有一条反对圣诞做工的，就该添一条」；可圣诞早晨约翰推开关行的大门，发觉屋里气温同外头一比，舒坦得很。天又变了，一场雪暴卷着西北风劈头盖脸，想看清道、想踩住道，都几乎不能。镇中心有几段试开的步道，可它们只在深雪里显出一道浅浅的、七拐八弯的凹痕。到了镇子外缘，倒霉的行人只好趙雪，深及膝盖。
+
+约翰绕进柜台，一眼就被桌上一个小包裹勾住：白信纸包的，棉线捆着，封皮写着「约翰·伦诺克斯先生台启」；一上手，就那点大小来说，沉得出奇。
+
+拆开，是只小小的袜子，白毛线织的，别着一张纸条，题着：「波莉姨妈贺圣诞」。袜子里掉出一个皮筋箍着的小包。里头是五枚十元金币，还有一张纸条，写着：「你的朋友大卫·哈勒姆，贺圣诞」。有一瞬，约翰的脸发烧，捏着那只小袜子和它的内容，眼皮奇异地刺痛。在那张纸片上写下「你的朋友」的手，断不会同时是欺压寡妇孤儿的手。
+
+===Original===
+
+“This,” said John to himself, “is what he meant when ‘he supposed it wouldn’t take me long to find out what was in my stocking.’ ”
+---
+The door opened and a blast and whirl of wind and snow rushed in, ushering the tall, bent form of the Widow Cullom. The drive of the wind was so strong that John vaulted over the low cash counter to push the door shut again. The poor woman was white with snow from the front of her old worsted hood to the bottom of her ragged skirt.
+“You are Mrs. Cullom?” said John. “Wait a moment till I brush off the snow, and then come to the fire in the back room. Mr. Harum will be in directly, I expect.”
+“Be I much late?” she asked. “I made ’s much haste ’s I could. It don’t appear to me ’s if I ever see a blusteriner day, ’n I ain’t as strong as I used to be. Seemed as if I never would git here.”
+“Oh, no,” said John, as he established her before the glowing grate of the Franklin stove in the bank parlor, “not at all. Mr. Harum has not come in himself yet. Shall you mind if I excuse myself a moment while you make yourself as comfortable as possible?” She did not apparently hear him. She was trembling from head to foot with cold and fatigue and nervous excitement. Her dress was soaked to the knees, and as she sat down and put up her feet to the fire John saw a bit of a thin cotton stocking and her deplorable shoes, almost in a state of pulp. A snow-obliterated path led from the back door of the office to David’s house, and John snatched his hat and started for it on a run. As he stamped off some of the snow on the veranda the door was opened for him by Mrs. Bixbee. “Lord sakes!” she exclaimed. “What on earth be you cavortin’ ’round for such a mornin’ ’s this without no overcoat, an’ on a dead run? What’s the matter?”
+“Nothing serious,” he answered, “but I’m in a great hurry. Old Mrs. Cullom has walked up from her house to the office, and she is wet through and almost perished. I thought you’d send her some dry shoes and stockings, and an old shawl or blanket to keep her wet skirt off her knees, and a drop of whisky or something. She’s all of a tremble, and I’m afraid she will have a chill.”
+“Certain! certain!” said the kind creature, and she bustled out of the room, returning in a minute or two with an armful of comforts. “There’s a pair of bedroom slips lined with lamb’s wool, an’ a pair of woolen stockin’s, an’ a blanket shawl.
+
+===Chinese===
+
+「这个，」约翰自语，「就是他那句『想必用不了多久你就会知道袜子里装了什么』的意思。」
+
+---
+
+门开了，一股风雪灌进来，送进卡勒姆寡妇那高高偊偊的身影。风势太猛，约翰翻过低低的出纳柜，把门重新顶上。那可怜的女人，从旧绒线兜帽的前脸到破裙子的底边，一身雪白。
+
+「您是卡勒姆太太吧？」约翰说。「等等，我先给您掸掸雪，再请到里间炉边坐。哈勒姆先生想必就来。」
+
+「俺迟得狠不？」她问。「能赶的俺都赶了。俺瞅着，这么撒野的天，俺活这么大没见过；俺也不比从前硬朗了。一路上只当走不到头。」
+
+「不迟，一点也不。」约翰说着，把她安置在银行客厅那座烧得通红的富兰克林炉前。「哈勒姆先生自己还没到。您先怎么舒坦怎么待着，容我告退片刻，您介意吗？」她显然没听见。她从头到脚地抖——冻的，乏的，还有神经的激动。裙裾湿到膝盖，她坐下把脚伸向炉火时，约翰看见一小截薄棉袜，和那双惨不忍睹的鞋——几乎泡成了烂泥。行里后门通往大卫家的小径已被雪抹平，约翰抓起帽子一路跑了过去。他在廊下跺掉些雪，门开了，是比克斯比太太。「老天爷！」她嚷。「这么个早晨，你连大衣都不穿，还一路狂奔，疯什么？出什么事了？」
+
+「没大事，」他答，「就是十万火急。卡勒姆老太太从她家一路走到行里，浑身湿透，人快冻僵了。我想请您给她捎双干鞋干袜，再拿条旧披肩或毯子，把她湿裙子同膝盖隔开，再滴点威士忌什么的。她整个人抖成一片，我怕她要发寒。」
+
+「这就办！这就办！」这善良人说，风风火火出了屋，一两分钟抱回来一怀的暖和物。「这是一双羔羊毛衬里的拖鞋，一双毛线袜，一条毯披肩。
+
+===Original===
+
+This here petticut, ’tain’t what ye’d call bran’ new, but it’s warm and comf’table, an’ I don’t believe she’s got much of anythin’ on ’ceptin’ her dress, an’ I’ll git ye the whisky, but”﻿—here she looked deprecatingly at John﻿—“it ain’t gen’ally known ’t we keep the stuff in the house. I don’t know as it’s right, but though David don’t hardly ever touch it he will have it in the house.”
+“Oh,” said John, laughing, “you may trust my discretion, and we’ll swear Mrs. Cullom to secrecy.”
+“Wa’al, all right,” said Mrs. Bixbee, joining in the laugh as she brought the bottle; “jest a minute till I make a passel of the things to keep the snow out. There, now, I guess you’re fixed, an’ you kin hurry back ’fore she ketches a chill.”
+“Thanks very much,” said John as he started away. “I have something to say to you besides ‘Merry Christmas,’ but I must wait till another time.”
+When John got back to the office David had just preceded him.
+“Wa’al, wa’al,” he was saying, “but you be in a putty consid’able state. Hullo, John! what you got there? Wa’al, you air the stuff! Slips, blanket-shawl, petticut, stockin’s﻿—wa’al, you an’ Polly ben puttin’ your heads together, I guess. What’s that? Whisky! Wa’al, scat my —﻿—﻿—! I didn’t s’pose wild hosses would have drawed it out o’ Polly to let on the’ was any in the house, much less to fetch it out. Jest the thing! Oh, yes ye are, Mis’ Cullom﻿—jest a mouthful with water,” taking the glass from John, “jest a spoonful to git your blood a-goin’, an’ then Mr. Lenox an’ me’ll go into the front room while you make yourself comf’table.”
+“Consarn it all!” exclaimed Mr. Harum as they stood leaning against the teller’s counter, facing the street, “I didn’t cal’late to have Mis’ Cullom hoof it up here the way she done. When I see what kind of a day it was I went out to the barn to have the cutter hitched an’ send for her, an’ I found ev’rythin’ topsy-turvy. That dum’d uneasy sorril colt had got cast in the stall, an’ I ben fussin’ with him ever since. I clean forgot all ’bout Mis’ Cullom till jest now.”
+“Is the colt much injured?” John asked.
+“Wa’al, he won’t trot a twenty gait in some time, I reckon,” replied David. “He’s wrenched his shoulder some, an’ mebbe strained his inside. Don’t seem to take no int’rist in his feed, an’ that’s a bad sign. Consarn a hoss, anyhow! If they’re wuth anythin’ they’re more bother ’n a teethin’ baby.
+
+===Chinese===
+
+「这条衬裙，说新算不上新，可它暖和、舒坦；俺看她除了那身裙子，里头八成没多少货色了。威士忌俺这就去拿，不过」——说到这儿她朝约翰投来劝阻的一眼——「家里存着这物件，一般没人知道。对不对俺说不上；大卫自己虽然几乎不沾，可他非要家里备着。」
+
+「哦，」约翰笑道，「我的嘴您放得了心，回头再叫卡勒姆太太也起个誓。」
+
+「这个嘛，成。」比克斯比太太说，取酒瓶来时也跟着笑；「稍等，俺把这一摊打个包，别灌雪。好了，齐了；你赶紧回去，趁她还没发寒。」
+
+「多谢。」约翰临走说。「除了『圣诞快乐』，我还有话要对您说——只好留到下回了。」
+
+约翰回到行里时，大卫刚比他早一步到。
+
+「这个嘛，这个嘛，」他正说着，「你这可真成了个了不起的人物了。哟，约翰！你抱的什么？嚯，好家伙！拖鞋、毯披肩、衬裙、袜子——这个嘛，你同波莉碰过头了吧，俺猜。那是什么？威士忌！嚯，去他的———！俺原当野马也拖不出波莉的口风、认家里有这玩意儿，更别说抱出来了。正合适！哦，喝得喝得，卡勒姆太太——兑水，一小口，」他从约翰手里接过杯子，「一小勺，让血走起来；完了伦诺克斯先生同俺去前屋，您自管舒坦。」
+
+「真是糟心！」两人倚着出纳柜、面朝大街站着，哈勒姆先生叹道，「俺没算到卡勒姆太太会靠两条腿走上这一趟。一看今天这天气，俺就去马房叫套雪橇去接她，结果里头翻了天。那匹该死的闹腾沙毛驹在栏里打了个滚卡住了，俺伺候它伺候到这会儿。卡勒姆太太的事，俺忘了个干净，刚才才想起来。」
+
+「驹子伤得重不重？」约翰问。
+
+「这个嘛，一时半会儿，二十节的步子它是迈不出来了，俺瞅。」大卫答。「肩膀拧了些，里头兴许也伤了。草料它瞧着不香——这不是好兆头。唉，这马！但凡值点钱的，比出牙的娃娃还磨人。
+
+===Original===
+
+Alwus some dum thing ailin’ ’em, an’ I took consid’able stock in that colt too,” he added regretfully, “an’ I could ’a’ got putty near what I was askin’ fer him last week, an’ putty near what he was wuth, an’ I’ve noticed that most gen’ally alwus when I let a good offer go like that, some cussed thing happens to the hoss. It ain’t a bad idee, in the hoss bus’nis anyway, to be willin’ to let the other feller make a dollar once ’n a while.”
+After that aphorism they waited in silence for a few minutes, and then David called out over his shoulder, “How be you gettin’ along, Mis’ Cullom?”
+“I guess I’m fixed,” she answered, and David walked slowly back into the parlor, leaving John in the front office. He was annoyed to realize that in the bustle over Mrs. Cullom and what followed, he had forgotten to acknowledge the Christmas gift; but, hoping that Mr. Harum had been equally oblivious, promised himself to repair the omission later on. He would have preferred to go out and leave the two to settle their affair without witness or hearer, but his employer, who, as he had found, usually had a reason for his actions, had explicitly requested him to remain, and he had no choice. He perched himself upon one of the office stools and composed himself to await the conclusion of the affair.
+
+===Chinese===
+
+「身上总有哪件该死的毛病。那匹驹子俺原本也上了心，」他惋惜地添一句，「上礼拜，俺差点就按俺要的价出了手——差不多就是它值的价；可俺留意到一条，十有八九，这样的好价一放走，马身上就要出点遭瘟的事。所以说，做马生意，肯时不时让对面那主儿挣一块，不算坏主意。」
+
+这条格言之后，两人默等了几分钟；随后大卫回头喊：「弄得咋样了，卡勒姆太太？」
+
+「齐了，俺瞅。」她答；大卫慢慢踱回客厅，把约翰留在前头营业室。他懊恼地发觉，忙乱卡勒姆太太这一场、连同其后种种，他竟忘了谢那份圣诞礼；不过他巴望哈勒姆先生同样没留神，暗自许愿回头补上。他本想出去，让两位无人旁观无人旁听地了结他们的事；可东家——他已领教过，此人行事向来有名堂——明明白白要他留下，他别无选择。他在一张柜台圆凳上坐定，安下心等这桩事的结局。
+
 ## XIX / 十九
 ===Original===
 
@@ -2769,6 +3286,2596 @@ David nodded in reminiscent sympathy, and rubbed his bald poll with the back of 
 ===Chinese===
 
 「这个嘛，」他略停一停，接着讲，「起先我臊得恨不能钻地缝；过一阵好些了；我们两个把整场戏看全了，我*告诉*你。我们绕着兽笼蹓，我们喂大象——就是说他买吃食、我来喂。我记得——嘿，嘿，嘿！——他说：『留神，认准那一头，』他说；随后我们寻了两个座，好戏开场。」
+
+## XX / 二十
+===Original===
+
+The widow was looking at David with shining eyes and devouring his words. All the years of trouble and sorrow and privation were wiped out, and she was back in the days of her girlhood. Ah, yes! how well she remembered him as he looked that very day﻿—so handsome, so splendidly dressed, so debonair; and how proud she had been to sit by his side that night, observed and envied of all the village girls.
+“I ain’t goin’ to go over the hull show,” proceeded David, “well ’s I remember it. The’ didn’t nothin’ git away from me that afternoon, an’ once I come near to stickin’ a piece o’ gingerbread into my ear ’stid o’ my mouth. I had my ten-cent piece that Billy P. give me, but he wouldn’t let me buy nothin’; an’ when the gingerbread man come along he says, ‘Air ye hungry, Dave? (I’d told him my name), air ye hungry?’ Wa’al, I was a growin’ boy, an’ I was hungry putty much all the time. He bought two big squares an’ gin me one, an’ when I’d swallered it, he says, ‘Guess you better tackle this one too,’ he says, ‘I’ve dined.’ I didn’t exac’ly know what ‘dined’ meant, but﻿—he, he, he, he!﻿—I tackled it,” and David smacked his lips in memory.
+“Wa’al,” he went on, “we done the hull programmy﻿—gingerbread, lemonade﻿—*pink* lemonade, an’ he took some o’ that﻿—popcorn, peanuts, pep’mint candy, cin’mun candy﻿—scat my —﻿—﻿—! an’ he payin’ fer ev’rythin’﻿—I thought he was jest made o’ money! An’ I remember how we talked about all the doin’s; the ridin’, an’ jumpin’, an’ summersettin’, an’ all﻿—fer he’d got all the shyniss out of me for the time﻿—an’ once I looked up at him, an’ he looked down at me with that curious look in his eyes an’ put his hand on my shoulder. Wa’al, now, I tell ye, I had a queer, crinkly feelin’ go up an’ down my back, an’ I like to up an’ cried.”
+“Dave,” said the widow, “I kin see you two as if you was settin’ there front of me. He was alwus like that. Oh, my! Oh, my! David,” she added solemnly, while two tears rolled slowly down her wrinkled face, “we lived together, husban’ an’ wife, fer seven year, an’ he never give me a cross word.”
+“I don’t doubt it a mossel,” said David simply, leaning over and poking the fire, which operation kept his face out of her sight and was prolonged rather unduly.
+
+===Chinese===
+
+寡妇眼睛发亮地望着大卫，一个字一个字地吞。多年的愁苦与匮乏一扫而空，她回到了做姑娘的日子。啊，是！那一天他的模样她记得多清楚——那样俊，那样一身好衣裳，那样倜傥；那天夜里坐在他身边，受全村姑娘的注视与眼红，她多骄傲。
+「整场戏我不从头讲了，」大卫接着说，「虽说我都记得。那天下午什么也没从我眼皮底下溜掉；有一回我险些把一块姜饼塞进耳朵里，没塞进嘴。比利·P.给我的那枚一毛的银毫子我揣着；他什么都不让我买；卖姜饼的过来，他说：『饿不饿，戴夫？』（我的名字我告诉过他）『饿不饿？』这个嘛，我是半大孩子，差不多永远饿着。他买了两大方，给我一方；我咽下去，他说：『这块你也对付了吧，』他说，『我用过饭了。』『用过饭』是什么意思我不很懂，可是——嘿，嘿，嘿，嘿！——我对付了。」大卫咂着嘴回味。
+「这个嘛，」他接着说，「全套节目我们走了一遍——姜饼，柠檬水——*粉红*的柠檬水，这个他也喝了几口——爆米花，花生，薄荷糖，桂皮糖——见了个鬼——！样样他付钱——我当他整个人是钱做的！我还记得我们聊那一切的名堂：骑马呀，钻圈呀，翻筋斗呀——他一时把我身上的怕生全收走了——有一回我抬头看他，他低头看我，眼睛里那副说不出的神气，一只手搭上我的肩。这个嘛，我告诉你，一股说不清的麻酥酥顺着我的脊梁骨爬上爬下，我险些哭出来。」
+「戴夫，」寡妇说，「你们两个，就像坐在我眼前一样。他一贯是这个样子。哦，天哪！哦，天哪！大卫，」她庄严地添一句，两行泪慢慢滚下她打皱的脸，「我们做夫妻做了七年，他没同我说过一句重话。」
+「我一星半点也不疑心，」大卫简单地说，俯身捅了捅炉火；这一操作把他的脸挪出了她的视线，且拖得略嫌过长。
+
+===Original===
+
+Finally he straightened up and, blowing his nose as it were a trumpet, said:
+“Wa’al, the cirkis fin’ly come to an end, an’ the crowd hustled to git out ’s if they was afraid the tent ’d come down on ’em. I got kind o’ mixed up in ’em, an’ somebody tried to git my tin pail, or I thought he did, an’ the upshot was that I lost sight o’ Billy P., an’ couldn’t make out to ketch a glimpse of him nowhere. An’ *then* I kind o’ come down to earth, kerchug! It was five o’clock, an’ I had better ’n four mile to walk﻿—mostly up hill﻿—an’ if I knowed anything ’bout the old man, an’ I thought I *did*, I had the all-firedist lickin’ ahead of me ’t I’d ever got, an’ that was sayin’ a good deal. But, boy ’s I was, I had grit enough to allow ’twas wuth it, an’ off I put.”
+“Did he lick ye much?” inqured Mrs. Cullom anxiously.
+“Wa’al,” replied David, “he done his best. He was layin’ fer me when I struck the front gate﻿—I knowed it wa’n’t no use to try the back door, an’ he took me by the ear﻿—most pulled it off﻿—an’ marched me off to the barn shed without a word. I never see him so mad. Seemed like he couldn’t speak fer a while, but fin’ly he says, ‘Where you ben all day?’
+“ ‘Down t’ the village,’ I says.
+“ ‘What you ben up to down there?’ he says.
+“ ‘Went to the cirkis,’ I says, thinkin’ I might ’s well make a clean breast on’t.
+“ ‘Where ’d you git the money?’ he says.
+“ ‘Mr. Cullom took me,’ I says.
+“ ‘You lie,’ he says. ‘You stole the money somewheres, an’ I’ll trounce it out of ye, if I kill ye,’ he says.
+“Wa’al,” said David, twisting his shoulders in recollection, “I won’t harrer up your feelin’s. ’S I told you, he done his best. I was willin’ to quit long ’fore he was. Fact was, he overdone it a little, an’ he had to throw water in my face ’fore he got through; an’ he done that as thorough as the other thing. I was somethin’ like a chickin jest out o’ the cistern. I crawled off to bed the best I could, but I didn’t lay on my back fer a good spell, I c’n tell ye.”
+“You poor little critter,” exclaimed Mrs. Cullom sympathetically. “You poor little critter!”
+“ ’Twas more’n wuth it, Mis’ Cullom,” said David emphatically. “I’d had the most enjoy’ble day, I might say the only enjoy’ble day, ’t I’d ever had in my hull life, an’ I hain’t never fergot it. I got over the lickin’ in course of time, but I’ve ben enjoyin’ that cirkis fer forty year.
+
+===Chinese===
+
+末了他直起身，像吹号似的擤了鼻子，说：
+「这个嘛，马戏到底散了场，人群挤着往外涌，仿佛怕大棚塌下来砸着。我夹在人堆里，有人想抢我的白铁桶——反正我当他是——结果是我把比利·P.挤丢了，哪儿也瞅不见他一眼。*这一下*我才落回地上，扑通！五点了，还有四英里上下要走——多半是上坡——照我对老头子的了解——我当自己*了解*——前头等着我的是这辈子顶厉害的一顿打，而这话的分量不轻。可是，孩子归孩子，我那点胆气够我认定：值。撒腿就走。」
+「他狠狠打了你？」卡洛姆太太焦急地问。
+「这个嘛，」大卫答，「他尽力了。我一进前门他就候着——后门我知趣没试——他揪住我耳朵——差点揪下来——一言不发，把我押到牲口棚棚子里。我从没见他火成那样。像有一阵子说不出话；末了他说：『一天在哪儿来？』
+「『下村里去了，』我说。
+「『下去干什么了？』他说。
+「『看马戏了，』我说，想着索性和盘托出。
+「『钱哪儿来的？』他说。
+「『卡洛姆先生带我去的，』我说。
+「『你撒谎，』他说。『钱是你哪儿偷的；今天不打出来，我把你打死，』他说。」
+「这个嘛，」大卫回想得肩膀直拧，「我就不搅你的心了。说了，他尽力了；他还没尽兴我先服了。实情是，他打得过了点，末了还得往我脸上泼水才收场；泼也泼得同打一样彻底。我活像刚从水缸里捞出来的一只鸡。我连滚带爬上了床；好一阵子没法仰着躺，我告诉你。」
+「你这可怜的小家伙，」卡洛姆太太满心怜惜地喊。「你这可怜的小家伙！」
+「值，大大地值，卡洛姆太太，」大卫加重语气说。「我过了顶快活的一天——可以说，一辈子就快活了那一天——我永远没忘。那顿打，慢慢也就好了；那场马戏，我享用了四十年。
+
+===Original===
+
+The’ wa’n’t but one thing to hender, an’ that’s this, that I hain’t never ben able to remember﻿—an’ to this day I lay awake nights tryin’ to﻿—that I said ‘Thank ye’ to Billy P., an’ I never seen him after that day.”
+“How’s that?” asked Mrs. Cullom.
+“Wa’al,” was the reply, “that day was the turnin’ point with me. The next night I lit out with what duds I c’d git together, an’ as much grub ’s I could pack in that tin pail; an’ the next time I see the old house on Buxton Hill the’ hadn’t ben no Harums in it fer years.”
+Here David rose from his chair, yawned and stretched himself, and stood with his back to the fire. The widow looked up anxiously into his face. “Is that all?” she asked after a while.
+“Wa’al, it is an’ it ain’t. I’ve got through yarnin’ about Dave Harum at any rate, an’ mebbe we’d better have a little confab on your matters, seein’ ’t I’ve got you ’way up here such a mornin’ ’s this. I gen’ally do bus’nis fust an’ talkin’ afterward,” he added, “but I kind o’ got to goin’ an’ kept on this time.”
+He put his hand into the breast pocket of his coat and took out three papers, which he shuffled in review as if to verify their identity, and then held them in one hand, tapping them softly upon the palm of the other, as if at a loss how to begin. The widow sat with her eyes fastened upon the papers, trembling with nervous apprehension. Presently he broke the silence.
+“About this here morgidge o’ your’n,” he said, “I sent ye word that I wanted to close the matter up, an’ seein’ ’t you’re here an’ come fer that purpose, I guess we’d better make a job on’t. The’ ain’t no time like the present, as the sayin’ is.”
+“I s’pose it’ll hev to be as you say,” said the widow in a shaking voice.
+“Mis’ Cullom,” said David solemnly, “*you* know, an’ I know, that I’ve got the repitation of bein’ a hard, graspin’, schemin’ man. Mebbe I be. Mebbe I’ve ben hard done by all my hull life, an’ have had to be; an’ mebbe, now ’t I’ve got ahead some, it’s got to be second nature, an’ I can’t seem to help it. ‘Bus’nis is bus’nis’ ain’t part of the golden rule, I allow, but the way it gen’ally runs, fur ’s I’ve found out, is, ‘Do unto the other feller the way he’d like to do unto you, an’ do it fust.’
+
+===Chinese===
+
+只有一样碍事：我始终想不起来——到今天我还夜里睁着眼想——那天我对比利·P.说过『谢谢』没有；还有，打那天起，我再没见过他。」
+「怎么会？」卡洛姆太太问。
+「这个嘛，」回答是，「那一天是我一生的转折点。第二夜我就收拾起凑得拢的破烂，连同白铁桶里塞得下的干粮，跑了；等我再见巴克斯顿山上那所老屋，里头的哈勒姆一家已经走空多年了。」
+说到这里，大卫从椅子里起身，打个呵欠，伸个懒腰，背朝炉火站着。寡妇焦灼地仰起脸。「就这些？」过了一阵她问。
+「这个嘛，是，也不是。戴夫·哈勒姆的闲篇儿，横竖讲完了；这样的大清早，我把您请到这么老高的地方来，咱们还是谈谈您那桩事的好。我平日的规矩，先办正事，后说话，」他添一句，「这一回不知怎么讲上了头，就没收住。」
+他把手伸进上衣胸袋，掏出三张纸，一张张翻检，像验明正身，随后拢在一只手里，拿另一只手掌轻轻拍着，像不知从何开口。寡妇坐着，两眼钉在那几张纸上，紧张得直抖。过了片刻他打破沉默。
+「您这笔抵押，」他说，「我捎话说要了结；您既然来了，又是为这个来的，咱们干脆办了吧。常言道，趁热打铁。」
+「我想，只有照您说的办了，」寡妇声音发颤地说。
+「卡洛姆太太，」大卫郑重地说，「*您*知道，我也知道：我的名声，是个又狠、又贪、又奸的人。兴许我是。兴许我这辈子一直叫人狠着待，不得不狠；兴许如今我稍稍起来了，狠成了第二天性，改也改不掉。『生意是生意』不算金律里的一条，我认账；可照我查明的，这世道的通行跑法是：『对方想怎么对付你，你就先怎么对付他——而且抢先一步。』
+
+===Original===
+
+But, if you want to keep this thing a-runnin’ as it’s goin’ on now fer a spell longer, say one year, or two, or even three, you may, only I’ve got somethin’ to say to ye ’fore ye elect.”
+“Wa’al,” said the poor woman, “I expect it ’d only be pilin’ up wrath agin’ the day o’ wrath. I can’t pay the int’rist now without starvin’, an’ I hain’t got no one to bid in the prop’ty fer me if it was to be sold.”
+“Mis’ Cullom,” said David, “I said I’d got somethin’ more to tell ye, an’ if, when I git through, you don’t think I’ve treated you right, includin’ this mornin’s confab, I hope you’ll fergive me. It’s this, an’ I’m the only person livin’ that ’s knowin’ to it, an’ in fact I may say that I’m the only person that ever was really knowin’ to it. It was before you was married, an’ I’m sure he never told ye, fer I don’t doubt he fergot all about it, but your husband, Billy P. Cullom, that was, made a small investment once on a time, yes, ma’am, he did, an’ in his kind of careless way it jes’ slipped his mind. The amount of cap’tal he put in wa’n’t large, but the rate of int’rist was uncommon high. Now, he never drawed no dividends on’t, an’ they’ve ben ’cumulatin’ fer forty year, more or less, at compound int’rist.”
+The widow started forward, as if to rise from her seat. David put his hand out gently and said, “Jest a minute, Mis’ Cullom, jest a minute, till I git through. Part o’ that cap’tal,” he resumed, “consistin’ of a quarter an’ some odd cents, was invested in the cirkis bus’nis, an’ the rest on’t﻿—the cap’tal, an’ all the cash cap’tal that I started in bus’nis with﻿—was the ten cents your husband give me that day, an’ here,” said David, striking the papers in his left hand with the back of his right, “*here* is the *dividends*! This here second morgidge, not bein’ on record, may jest as well go onto the fire﻿—it’s gettin’ low﻿—an’ here’s a satisfaction piece which I’m goin’ to execute now, that’ll clear the thousan’ dollar one. Come in here, John,” he called out.
+The widow stared at David for a moment speechless, but as the significance of his words dawned upon her, the blood flushed darkly in her face. She sprang to her feet and, throwing up her arms, cried out: “My Lord! My Lord! Dave! Dave Harum! Is it true?﻿—tell me it’s true! You ain’t foolin’ me, air ye, Dave?
+
+===Chinese===
+
+不过，这东西您要愿意照现在这样再让它跑一阵——一年，两年，甚至三年——也可以；只是您选定之前，我还有话对您说。」
+「嗯，」可怜的女人说，「我料着不过是把忿怒越积越多，积到忿怒的日子。如今这利息，不饿死我付不出；真要拍卖，也没有人替我出价。」
+「卡洛姆太太，」大卫说，「我说我还有话，等我讲完，您要觉得我待您不地道——连今儿早晨这场闲谈一并算上——望您包涵。是这样：这件事的底细，如今活着的只有我一个人知道；说实在的，从来真知底细的，也只有我一个。那是您出阁以前的事，我拿得准他从没对您讲过——我不疑心他忘了个精光——您丈夫，已故的比利·P·卡洛姆，早年做过一笔小小的投资。是，太太，真做过；他那人粗心大意，转身就忘了。投的本钱不大；利息却高得离奇。他一文红利也没支取；利滚利，四十年上下，一直滚到今天。」
+寡妇猛地朝前一挺，像要离座。大卫轻轻伸手：「稍待，卡洛姆太太，稍待，容我讲完。那笔本钱，」他接下去，「一部分——两毛五分带几个零头——投在马戏那行上；其余的——连同我起家做生意时的全部现钱本钱——就是您丈夫那天给我的那一毛。喏，」大卫右手背敲着左手的纸，「喏，这就是*红利*！这张第二抵押，没上过登记，进火正好——火也矮了；这里是清偿文书，我这就签，签了那一千块的也就清了。进来吧，约翰，」他朝外喊。
+寡妇瞪着大卫，一时说不出话；可他那番话的意思一透进她心里，血就浓浓地涌上她的脸。她一跃而起，双臂高举，喊：「我的主！我的主！戴夫！戴夫·哈勒姆！是真的吗？——告诉我真的是！你不是哄我吧，戴夫？
+
+===Original===
+
+You wouldn’t fool a poor old woman that never done ye no harm, nor said a mean word agin ye, would ye? Is it true? an’ is my place clear? an’ I don’t owe nobody anythin’﻿—I mean, no money? Tell it agin. Oh, tell it agin! Oh, Dave! it’s too good to be true! Oh! Oh! Oh, *my*! an’ here I be cryin’ like a great baby, an’, an’ ”﻿—fumbling in her pocket﻿—“I do believe I hain’t got no hank’chif﻿—Oh, thank ye,” to John; “I’ll do it up an’ send it back to-morrer. Oh, what made ye do it, Dave?”
+“Set right down an’ take it easy, Mis’ Cullom,” said David soothingly, putting his hands on her shoulders and gently pushing her back into her chair. “Set right down an’ take it easy.﻿—Yes,” to John, “I acknowledge that I signed that.”
+He turned to the widow, who sat wiping her eyes with John’s handkerchief.
+“Yes, ma’am,” he said. “It’s as true as anythin’ kin be. I wouldn’t no more fool ye, ye know I wouldn’t, don’t ye? than I’d﻿—jerk a hoss,” he asseverated. “Your place is clear now, an’ by this time to-morro’ the’ won’t be the scratch of a pen agin it. I’ll send the satisfaction over fer record fust thing in the mornin’.”
+“But, Dave,” protested the widow, “I s’pose ye know what you’re doin’﻿—?”
+“Yes,” he interposed, “I cal’late I do, putty near. You ast me why I done it, an’ I’ll tell ye if ye want to know. I’m payin’ off an old score, an’ gettin’ off cheap, too. That’s what I’m doin’! I thought I’d hinted up to it putty plain, seein’ ’t I’ve talked till my jaws ache; but I’ll sum it up to ye if you like.”
+He stood with his feet aggressively wide apart, one hand in his trousers pocket, and holding in the other the “morgidge,” which he waved from time to time in emphasis.
+“You c’n estimate, I reckon,” he began, “what kind of a bringin’-up I had, an’ what a poor, mis’able, God-fersaken, scairt-to-death little forlorn critter I was; put upon, an’ snubbed, an’ jawed at till I’d come to believe myself﻿—what was rubbed into me the hull time﻿—that I was the most all-’round no-account animul that was ever made out o’ dust, an’ wa’n’t ever likely to be no diff’rent. Lookin’ back, it seems to me that﻿—exceptin’ of Polly﻿—I never had a kind word said to me, nor a day’s fun. Your husband, Billy P. Cullom, was the fust man that ever treated me human up to that time. He give me the only enjoy’ble time ’t I’d ever had, an’ I don’t know ’t anythin’ ’s ever equaled it since.
+
+===Chinese===
+
+你总不肯哄一个从没害过你、也没说过你一句坏话的穷老婆子吧，肯不肯？是真的吗？我的地净了？我谁也不欠了——我是说，不欠钱了？再说一遍。哦，再说一遍！哦，戴夫！这好得不像真的！哦！哦！哦，*天*哪！瞧我哭得像个大娃娃，还，还，」——她往口袋里摸——「我准是一块手帕也没带——哦，谢谢，」对约翰说；「我洗好了明天送还。哦，戴夫，你这是图什么呀？」
+「坐下，稳稳坐下，卡洛姆太太，」大卫安抚她说，两手按住她的肩，轻轻把她送回椅子里。「坐下，稳稳坐下。——是，」对约翰说，「这张是我签的，我认。」
+他转向还在拿约翰的手帕抹眼睛的寡妇。
+「是，太太，」他说，「千真万确，真得不能再真。我绝不哄您——您知道我不会，对不对？——哄您，好比，好比坑一匹马。」他声明。「您的地如今净了；到明天这时候，上头连一笔画的道道都没有了。清偿文书明早头一件事，我送去登记。」
+「可是戴夫，」寡妇拦道，「你自己知道你在干什么吧——？」
+「知道，」他插进来，「我算知道，差不离。您问我图什么；想知道我就告诉您。我在还一笔旧账，还占了大便宜。我干的就是这个！我当自己已经讲得够明白了——讲到腮帮子发酸；不过您乐意，我再给您归拢归拢。」
+他两脚气势汹汹地分开站着，一只手插在裤袋里，另一只手举着那张「抵押」，不时挥一挥加重语气。
+「我受的什么教养，我当年是个怎样可怜、可卑、老天不收、吓得半死的小瘪三，您想也想得出：又欺又骂又数落，数落到我自己都信了——他们一天到晚往我身上揉的就是这个——信自己是上帝造出来顶没出息的一头畜生，永远变不出第二种样子。如今回头看，除了波莉，没人对我说过一句好话，也没让我快活过一天。您丈夫，比利·P·卡洛姆，是头一个把我当人待的人。他把惟一快活的一天给了我自己——后来有什么比得上它的，我也不知道。
+
+===Original===
+
+He spent money on me, an’ he give me money to spend﻿—that had never had a cent to call my own﻿—*an’*, Mis’ Cullom, he took me by the hand, an’ he talked to me, an’ he gin me the fust notion ’t I’d ever had that mebbe I wa’n’t only the scum o’ the earth, as I’d ben teached to believe. I told ye that that day was the turnin’ point of my life. Wa’al, it wa’n’t the lickin’ I got, though that had somethin’ to do with it, but I’d never have had the spunk to run away’s I did if it hadn’t ben for the heartenin’ Billy P. gin me, an’ never knowed it, an’ never knowed it,” he repeated mournfully. “I alwus allowed to pay some o’ that debt back to him, but seein’ ’s I can’t do that, Mis’ Cullom, I’m glad an’ thankful to pay it to his widdo’.”
+“Mebbe he knows, Dave,” said Mrs. Cullom softly.
+“Mebbe he does,” assented David in a low voice.
+Neither spoke for a time, and then the widow said: “David, I can’t thank ye ’s I ought ter﻿—I don’t know how﻿—but I’ll pray for ye night an’ mornin’ ’s long ’s I got breath. An’, Dave,” she added humbly, “I want to take back what I said about the Lord’s providin’.”
+She sat a moment, lost in her thoughts, and then exclaimed, “Oh, it don’t seem ’s if I c’d wait to write to Charley!”
+“I’ve wrote to Charley,” said David, “an’ told him to sell out there an’ come home, an’ to draw on me fer any balance he needed to move him. I’ve got somethin’ in my eye that’ll be easier an’ better payin’ than fightin’ grasshoppers an’ drought in Kansas.”
+“Dave Harum!” cried the widow, rising to her feet, “you ought to ’a’ ben a king!”
+“Wa’al,” said David with a grin, “I don’t know much about the kingin’ bus’nis, but I guess a cloth cap ’n’ a hoss whip ’s more ’n my line than a crown an’ scepter. An’ now,” he added, “ ’s we’ve got through ’th our bus’nis, s’pose you step over to the house an’ see Polly. She’s expectin’ on ye to dinner. Oh, yes,” replying to the look of deprecation in her face as she viewed her shabby frock, “you an’ Polly c’n prink up some if you want to, but we can’t take ‘No’ fer an answer Chris’mus day, clo’es or no clo’es.”
+“I’d really like ter,” said Mrs. Cullom.
+“All right then,” said David cheerfully. “The path is swep’ by this time, I guess, an’ I’ll see ye later. Oh, by the way,” he exclaimed, “the’s somethin’ I fergot.
+
+===Chinese===
+
+他在我身上花钱，还给我钱让我花——我一个子儿也没自己拥有过——*还有*，卡洛姆太太，他攢住我的手，同我说话，头一回叫我起了个念头：兴许我不光是人家教我信的那层地皮上的浮土。我同您说，那一天是我一生的转折。这个嘛，转折不在挨的那顿打——打也有一份功劳——可若不是比利·P.那一次不知不受给我的胆，我横不下心逃出来；他到死也不知道，到死也不知道，」他凄凄地重复。「那笔账，我一直打算还他几分；既然还不到他本人手里，卡洛姆太太，能还给他遗下的寡妇，我高兴，我感激。」
+「兴许他知道呢，戴夫，」卡洛姆太太柔声说。
+「兴许知道，」大卫低声应道。
+两人静了一阵；随后寡妇说：「大卫，谢也谢不到份上——我不会谢——可我要为你祷告，早一遭晚一遭，只要我还有一口气。还有，戴夫，」她谦卑地添一句，「我先前说『上主有预备』那些话，我收回。」
+她坐着出了一会儿神，随后喊：「哦，给查利写信，我一刻也等不了！」
+「我给查利写了，」大卫说，「叫他那边出手，回家来；搬家短的钱，尽管出我的票子。我眼里正有一桩事，又轻省、又来钱，强过在堪萨斯同蝗虫和旱灾打仗。」
+「戴夫·哈勒姆！」寡妇起身喊，「你本该当国王！」
+「这个嘛，」大卫咧嘴一笑，「国王这门营生我不大懂；不过王冠同权杖怕不合我的路数，布帽子加马鞭更对我的劲。好了，」他添一句，「正事办完，请挪步到我家，看看波莉。她等你吃圣诞饭呢。哦，行，」他应着她低头看旧衣裳时的推辞神色，「你同波莉要乐意，拾掇拾掇也使得；可圣诞节这天，说什么也不能『不』，穿什么算什么。」
+「我真想去，」卡洛姆太太说。
+「那就定了，」大卫欢欢喜喜地说。「小路这会儿该扫出来了；回头见。哦，对了，」他喊起来，「还有一桩忘了。
+
+===Original===
+
+I want to make you a proposition, ruther an onusual one, but seein’ ev’rythin’ is as ’tis, perhaps you’ll consider it.”
+“Dave,” declared the widow, “if I could, an’ you ast for it, I’d give ye anythin’ on the face o’ this mortal globe!”
+“Wa’al,” said David, nodding and smiling, “I thought that mebbe, long ’s you got the int’rist of that investment we ben talkin’ about, you’d let me keep what’s left of the princ’pal. Would ye like to see it?”
+Mrs. Cullom looked at him with a puzzled expression without replying.
+David took from his pocket a large wallet, secured by a strap, and, opening it, extracted something enveloped in much faded brown paper. Unfolding this, he displayed upon his broad fat palm an old silver dime black with age.
+“There’s the cap’tal,” he said.
+
+===Chinese===
+
+我向你提个议——相当不寻常的议；不过事已如此，兴许你肯斟酌。」
+「戴夫，」寡妇宣布，「只要办得到，只要你开口，这凡世地面上任何东西我都给！」
+「这个嘛，」大卫点头微笑说，「我是这么想：那笔投资，方才咱们谈的，利息既然归了你，本钱剩下的，就归我留着。想不想看看它？」
+卡洛姆太太一脸疑惑地望着他，没有作答。
+大卫从口袋里摸出一只带袢的大皮夹，打开，取出一样用褪了色的牛皮纸层层裹着的东西。一层层解开，摊在他宽厚的手掌上：一枚旧银毫，一角的，年头把它浸得乌黑。
+「这就是本钱，」他说。
+
+## XXI / 二十一
+===Original===
+
+John walked to the front door with Mrs. Cullom, but she declined with such evident sincerity his offer to carry her bundle to the house that he let her out of the office and returned to the back room. David was sitting before the fire, leaning back in his chair with his hands thrust deep in his trousers pockets. He looked up as John entered and said, “Draw up a chair.”
+John brought a chair and stood by the side of it while he said, “I want to thank you for the Christmas remembrance, which pleased and touched me very deeply; and,” he added diffidently, “I want to say how mortified I am﻿—in fact, I want to apologize for﻿—”
+“Regrettin’?” interrupted David with a motion of his hand toward the chair and a smile of great amusement. “Sho, sho! Se’ down, se’ down. I’m glad you found somethin’ in your stockin’ if it pleased ye, an’ as fur’s that regret o’ your’n was concerned﻿—wa’al﻿—wa’al, I liked ye all the better for’t, I did fer a fact. He, he, he! Appearances was ruther agin me, wasn’t they, the way I told it.”
+“Nevertheless,” said John, seating himself, “I ought not to have﻿—that is to say, I ought to have known﻿—”
+“How could ye,” David broke in, “When I as good as told ye I was cal’latin’ to rob the old lady? He, he, he, he! Scat my —﻿—﻿—! Your face was a picture when I told ye to write that note, though I reckon you didn’t know I noticed it.”
+John laughed and said, “You have been very generous all through, Mr. Harum.”
+“Nothin’ to brag on,” he replied, “nothin’ to brag on. Fur ’s Mis’ Cullom’s matter was concerned, ’twas as I said, jes’ payin’ off an old score; an’ as fur ’s your stockin’, it’s really putty much the same. I’ll allow you’ve earned it, if it’ll set any easier on your stomach.”
+“I can’t say that I have been overworked,” said John with a slight laugh.
+“Mebbe not,” rejoined David, “but you hain’t ben overpaid neither, an’ I want ye to be satisfied. Fact is,” he continued, “my gettin’ you up here was putty consid’able of an experiment, but I ben watchin’ ye putty close, an’ I’m more’n satisfied. Mebbe Timson c’d beat ye at figurin’ an’ countin’ money when you fust come, an’ knowed more about the pertic’ler points of the office, but outside of that he was the biggist dumb-head I ever see, an’ you know how he left things. He hadn’t no tack, fer one thing.
+
+===Chinese===
+
+约翰送卡勒姆太太走到前门；他要替她把小包送到家，她推辞得那样实心实意，他只好送她出门，自己回了里间。大卫坐在炉火前，仰在椅子里，双手深深插在裤袋里。约翰进来，他抬眼说：「拖把椅子。」
+
+约翰搬来椅子，站在椅边说：「我要谢谢您的圣诞心意，它让我欢喜，也让我深深感动；还有，」他训训地补上，「我要说，我实在惭愧——其实，我想为——道歉。」
+
+「后悔了？」大卫打断他，手朝椅子一摆，一脸大大的有趣。「嗐，嗐！坐，坐。袜子里的东西你中意，俺就高兴；至于你那点后悔嘛——这个嘛——这个嘛，俺反倒因此更看中你，真的。嘿，嘿，嘿！照俺那个讲法，局面可着实对俺不利，是不是？」
+
+「话虽如此，」约翰落座，「我不该——或者说，我本该知道——」
+
+「你咋能知道，」大卫截进来，「俺都差明差白告诉你俺要打劫老太太了？嘿、嘿、嘿、嘿！去他的———！俺叫你写那张字条时，你那张脸真是一幅画——俺瞅你自己不知道俺瞧见了。」
+
+约翰笑了：「从头到尾，您都大方得很，哈勒姆先生。」
+
+「没啥可夸的。」他答，「没啥可夸的。卡勒姆太太那桩，正如俺说的，不过是清一笔旧账；你那袜子嘛，其实也差不多是一回事。你要心里摮得平些，俺就认你挣下了它。」
+
+「可说不上操劳过度。」约翰轻笑一声说。
+
+「兴许没操劳过度，」大卫接话，「可你也没多拿一分钱，俺要你心满意足。实情是，」他接着说，「把你弄上来，是桩相当不小的实验；可俺一直盯你盯得紧，俺满意得不能再满意。你刚来时，算数点钱兴许蒂姆森比你强，行里各处的细目他懂的也多；可除此之外，他是俺平生见过最大的木头脑袋——他掠下的那摊子你也见了。头一样：他没一点分寸。
+
+===Original===
+
+Outside of summin’ up figures an’ countin’ money he had a faculty fer gettin’ things t’other-end to that beat all. I’d tell him a thing, an’ explain it to him two three times over, an’ he’d say ‘Yes, yes,’ an’, scat my —﻿—﻿—! when it came to carryin’ on’t out, he hadn’t sensed it a mite﻿—jes’ got it which-end-t’other. An talk! Wa’al, I think it must ’a’ ben a kind of disease with him. He really didn’t mean no harm, mebbe, but he couldn’t no more help lettin’ out anythin’ he knowed, or thought he knowed, than a settin’ hen c’n help settin’. He kep’ me on tenterhooks the hull endurin’ time.”
+“I should say he was honest enough, was he not?” said John.
+“Oh, yes,” replied David with a touch of scorn, “he was honest enough fur ’s money matters was concerned; but he hadn’t no tack, nor no sense, an’ many a time he done more mischief with his gibble-gabble than if he’d took fifty dollars out an’ out. Fact is,” said David, “the kind of honesty that won’t actually steal ’s a kind of fool honesty that’s common enough; but the kind that keeps a feller’s mouth shut when he hadn’t ought to talk ’s about the scurcest thing goin’. I’ll jes’ tell ye, fer example, the last mess he made. You know Purse, that keeps the gen’ral store? Wa’al, he come to me some months ago, on the quiet, an’ said that he wanted to borro’ five hunderd. He didn’t want to git no endorser, but he’d show me his books an’ give me a statement an’ a chattel morgidge fer six months. He didn’t want nobody to know ’t he was anyway pushed fer money because he wanted to git some extensions, an’ so on. I made up my mind it was all right, an’ I done it. Wa’al, about a month or so after he come to me with tears in his eyes, as ye might say, an’ says, ‘I got somethin’ I want to show ye,’ an’ handed out a letter from the house in New York he had some of his biggist dealin’s with, tellin’ him that they regretted”﻿—here David gave John a nudge﻿—“that they couldn’t give him the extensions he ast for, an’ that his paper must be paid as it fell due﻿—some twelve hunderd dollars. ‘Somebody ’s leaked,’ he says, ‘an’ they’ve heard of that morgidge, an’ I’m in a putty scrape,’ he says.
+“ ‘H’m’m,’ I says, ‘what makes ye think so?’
+
+===Chinese===
+
+「除了合计数目、点数钱票，他还天生一门本事：把事情拿反，反得天下无双。俺交代他一件事，掰开揉碎讲他两三遍，他『是了、是了』；等真做出来——去他的———！他一点没往心里去——正反拿了个满拧。还有那张嘴！这个嘛，俺看在他是一种病。他兴许真没坏心，可他憋不住心里那点货——或自以为的货——就像抱窝的母鸡憋不住抱窝。他成天把俺吊在锥子尖上。」
+
+「要我说，他还算诚实，对吧？」约翰说。
+
+「哦，是，」大卫答，带一丝不屑，「钱上的事他诚实够用；可他没分寸、没脑子，他那嘴碎碎出来的祸，多少回比明抢五十块还大。实情是，」大卫说，「那种不至于偷的诚实，是傻诚实，满地都是；可那种在该闭嘴时闭得住的嘴——是天底下顶稀罕的货。俺就给你举个例子，他捅的最后一个娄子。你认得珀斯，开杂货铺的那位？这个嘛，几个月前他悄悄来找俺，说要借五百。他不想找保人，可愿意给俺看账本、开清单，再押一张六个月的动产抵押。他不想叫任何人知道他手头紧——他还想求几家宽限些日子，如此等等。俺搋量着没问题，办了。这个嘛，个把月后，他几乎是含着泪来找俺，说：『俺有个东西给你看。』掏出一封信，纽约一家他有大宗来往的商号来的，说是很遗憾」——大卫在这儿捅了约翰一下——「他申请的宽限给不了，票据到期必须照付——一千二百块上下。『有人走漏了风声，』他说，『他们听着那笔抵押了，俺这一下麻烦大了。』他说。
+
+「『嗯哼，』俺说，『你咋这么想？』
+
+===Original===
+
+“ ‘Can’t be nothin’ else,’ he says; ‘I’ve dealt with them people fer years an’ never ast fer nothin’ but what I got it, an’ now to have ’em round up on me like this, it can’t be nothin’ but what they’ve got wind o’ that chattel morgidge,’ he says.
+“ ‘H’m’m,’ I says. ‘Any o’ their people ben up here lately?’ I says.
+“ ‘That’s jest it,’ he says. ‘One o’ their travellin’ men was up here last week, an’ he come in in the afternoon as chipper as you please, wantin’ to sell me a bill o’ goods, an’ I put him off, sayin’ that I had a putty big stock, an’ so on, an’ he said he’d see me agin in the mornin’﻿—you know that sort of talk,’ he says.
+“ ‘Wa’al,’ I says, ‘did he come in?’
+“ ‘No,’ says Purse, ‘he didn’t. I never set eyes on him agin, an’ more’n that,’ he says, ‘he took the first train in the mornin’, an’ now,’ he says, ‘I expect I’ll have ev’ry last man I owe anythin’ to buzzin’ ’round my ears.’
+“ ‘Wa’al,’ I says, ‘I guess I see about how the land lays, an’ I reckon you ain’t fur out about the morgidge bein’ at the bottom on’t, an’ the’ ain’t no way it c’d ’a’ leaked out ’ceptin’ through that dum’d chuckle-head of a Timson. But this is the way it looks to me﻿—you hain’t heard nothin’ in the village, have ye?’ I says.
+“ ‘No,’ he says. ‘Not *yit*,’ he says.
+“ ‘Wa’al, ye won’t, I don’t believe,’ I says, ‘an’ as fur as that drummer is concerned, you c’n bet,’ I says, ‘that he didn’t nor won’t let on to nobody but his own folks﻿—not till *his* bus’nis is squared up, an’ more ’n that,’ I says, ‘seein’ that your trouble ’s ben made ye by one o’ my help, I don’t see but what I’ll have to see ye through,’ I says. ‘You jes’ give me the address of the New York parties, an’ tell me what you want done, an’ I reckon I c’n fix the thing so ’t they won’t bother ye. I don’t believe,’ I says, ‘that anybody else knows anythin’ yet, an’ I’ll shut up Timson’s yawp so ’s it’ll stay shut.’ ”
+“How did the matter come out?” asked John, “and what did Purse say?”
+“Oh,” replied David, “Purse went off head up an’ tail up. He said he was everlastin’ly obliged to me, an’﻿—he, he, he!﻿—he said ’twas more ’n he expected.
+
+===Chinese===
+
+「『不可能是别的，』他说；『同这家人做了多少年，俺开口要什么从没落空过；如今他们说翻脸就翻脸，只能是听着那笔动产抵押了。』他说。
+
+「『嗯哼，』俺说。『他们的人最近有上来过的没有？』俺说。
+
+「『正说着这个，』他说。『他们一个跑外销的上礼拜来过，下晌进俺店里，那个精神抖撇，要塞给俺一单货；俺推了，说存货不小、等等，他就说明儿早上再来——你知道那路话。』他说。
+
+「『这个嘛，』俺说，『后来来了没有？』
+
+「『没来，』珀斯说，『压根没来。不光没来，』他说，『他赶了第二天一早的头班车走了；这下好了，』他说，『俺欠着钱的，怕要挨个儿围上俺嗡嗡了。』
+
+「『这个嘛，』俺说，『地形俺瞅明白了；你估摸根子在抵押上，俺瞅估得不离谱，而这风声，除了打蒂姆森那个该死的呆鹅嘴里，没第二处漏得出去。可俺是这么看的——村里的闲话，你一句没听着吧？』俺说。
+
+「『没。』他说。『*还没*。』他说。
+
+「『这个嘛，俺看也听不着了；至于那个跑外销的，你只管放心，』俺说，『他没露过、也不会露给自家人以外的一个字——至少*他自己*的账清了之前不会。还不止，』俺说，『你的祸既然是俺手下人给你惹的，俺瞅这事儿俺不管到底说不过去。』俺说。『纽约那家的地址给俺，你想怎么办也告诉俺，俺估摸能把这事抹平，叫他们不再缠你。别人，』俺说，『俺信眼下还一个不知道的；至于蒂姆森那张破锣，俺去把它焊死。』」
+
+「这事后来怎么了结的？」约翰问，「珀斯说什么了？」
+
+「哦，」大卫答，「珀斯走的时候扬眉吐气。他说他对俺感激不尽，还有——嘿、嘿、嘿！——他说这超出他的指望了。
+
+===Original===
+
+You see I charged him what I thought was right on the ’rig’nal deal, an’ he squimmidged some, an’ I reckon he allowed to be putty well bled if I took holt agin; but I done as I agreed on the extension bus’nis, an’ I’m on his paper for twelve hunderd fer nothin’, jest because that nikum-noddy of a Timson let that drummer bamboozle him into talkin’. I found out the hull thing, an’ the very day I wrote to the New York fellers fer Purse, I wrote to Gen’ral Wolsey to find me somebody to take Timson’s place. I allowed I’d ruther have somebody that didn’t know nobody, than such a clackin’ ole he-hen as Chet.”
+“I should have said that it was rather a hazardous thing to do,” said John, “to put a total stranger like me into what is rather a confidential position, as well as a responsible one.”
+“Wa’al,” said David, “in the fust place I knew that the Gen’ral wouldn’t recommend no deadbeat nor no skin, an’ I allowed that if the raw material was OK, I could break it in; an’ if it wa’n’t I should find it out putty quick. Like a young hoss,” he remarked, “if he’s sound an’ kind, an’ got gumption, I’d sooner break him in myself ’n not﻿—fur’s my use goes﻿—an’ if I can’t, nobody can, an’ I get rid on him. You understand?”
+“Yes,” said John with a smile.
+“Wa’al,” continued David, “I liked your letter, an’ when you come I liked your looks. Of course I couldn’t tell jest how you’d take holt, nor if you an’ me ’d hitch. An’ then agin, I didn’t know whether you could stan’ it here after livin’ in a city all your life. I watched ye putty close﻿—closter ’n you knowed of, I guess. I seen right off that you was goin’ to fill your collar, fur’s the work was concerned, an’ though you didn’t know nobody much, an’ couldn’t have no amusement to speak on, you didn’t mope nor sulk, an’ what’s more﻿—though I know I advised ye to stay there fer a spell longer when you spoke about boardin’ somewhere else﻿—I know what the Eagle tavern is in winter; summer, too, fer that matter, though it’s a little better then, an’ I allowed that air test ’d be final. He, he, he! Putty rough, ain’t it?”
+“It is, rather,” said John, laughing. “I’m afraid my endurance is pretty well at an end. Elright’s wife is ill, and the fact is, that since day before yesterday I have been living on what I could buy at the grocery﻿—crackers, cheese, salt fish, canned goods, et cetera.”
+“Scat my —﻿—﻿—!” cried David. “Wa’al! Wa’al!
+
+===Chinese===
+
+「你是知道的，头一笔买卖俺收的费是俺认为公道的数，他还扭捏了一阵；俺估摸他打好了谱：俺再插手，非被他放血放到贫血不可。可宽限那一桩，俺怎么应的怎么办的；他那十二百的票据上，俺白白担着名——就因为蒂姆森那个憨货叫那个跑外销的哄开了牙。整桩事俺查了个底朝天；给珀斯往纽约写信的当天，俺就给沃尔西将军写了信，请他寻个人来顶蒂姆森。俺情愿要一个谁也不认得的，也不要切特这么一只呱嗒的老母鸡——公的。」
+
+「要我说，这可是桩相当冒险的事。」约翰说，「把我这么个全然的外人，放进一个既机要、又担干系的位置。」
+
+「这个嘛，」大卫说，「头一条，俺知道将军荐来的，绝不会是混子也不会是滑头；俺认定：坯子只要正，调教的事俺来；不正，俺也很快就试得出来。就像一匹年轻马，」他说，「只要皮实、性子好、有灵性，合不合用先不论，俺情愿自己亲手调——俺调不出来的，谁也调不出来，那俺就打发了它。明白？」
+
+「明白。」约翰含笑说。
+
+「这个嘛，」大卫接着说，「你的信俺中意；你人一来，模样俺也中意。当然，你会上手到什么份上、你同俺对不对榫，俺说不准。再说，你在城里长到这么大，这地方你熬不熬得住，俺也不知道。俺把你盯得紧——比你晓得的还紧，俺瞅。俺一眼看出：论干活，你这副肩膀撑得起来；你虽然谁也不熟、也没什么消遣可言，可你不蔫也不怨；还有——俺自知你提换地方住的时候，俺劝你再在客栈待一阵——雄鹰客栈的冬天什么样，俺知道；夏天也一样，不过好上一点——俺认定那阵风就是终考。嘿、嘿、嘿！够哈吧？」
+
+「何止够哈。」约翰笑道。「我怕是熬到头了。埃尔赖特的太太病了；实情是，打前天起，我就靠杂货铺买的过活——饼干、干酪、咸鱼、罐头，等等。」
+
+「去他的———！」大卫喊。「嚯！嚯！
+
+===Original===
+
+That’s too dum’d bad! Why on earth﻿—why, you must be *hungry*! Wa’al, you won’t have to eat no salt herrin’ today, because Polly ’n I are expectin’ ye to dinner.”
+Two or three times during the conversation David had gone to the window overlooking his lawn and looked out with a general air of observing the weather, and at this point he did so again, coming back to his seat with a look of satisfaction, for which there was, to John, no obvious reason. He sat for a moment without speaking, and then, looking at his watch, said: “Wa’al, dinner ’s at one o’clock, an’ Polly’s a great one fer bein’ on time. Guess I’ll go out an’ have another look at that pesky colt. You better go over to the house ’bout quarter to one, an’ you c’n make your t’ilet over there. I’m ’fraid if you go over to the Eagle it’ll spoil your appetite. She’d think it might, anyway.”
+So David departed to see the colt, and John got out some of the books and busied himself with them until the time to present himself at David’s house.
+
+===Chinese===
+
+「这就太不像话了！怎么搞的——你这不是*饿着*么！这个嘛，今儿的咸鲱鱼你免了——波莉同俺正等你吃正餐呢。」
+
+这番谈话里，大卫已有两三回踱到俯瞰草坪的窗前，摆出一副观天象的架势张望；此刻他又去了一趟，回到座位时一脸满足——满足的缘由，约翰看不出来。他默坐了片刻，看看表，说：「这个嘛，正餐一点开，波莉最讲究准时。俺出去再瞅瞅那匹闹腾的驹子。你差一刻一点上家那边去，梳洗也在那边。俺怕你再回雄鹰跑一趟，胃口就毁了——反正她会这么想。」
+
+于是大卫看驹子去了；约翰取出几本账，埋头对付，直到该去大卫家报到的时辰。
+
+## XXII / 二十二
+===Original===
+
+“Why, Mis’ Cullom, I’m real glad to see ye. Come right in,” said Mrs. Bixbee as she drew the widow into the “wing settin’ room,” and proceeded to relieve her of her wraps and her bundle. “Set right here by the fire while I take these things of your’n into the kitchen to dry ’em out. I’ll be right back”; and she bustled out of the room. When she came back Mrs. Cullom was sitting with her hands in her lap, and there was in her eyes an expression of smiling peace that was good to see.
+Mrs. Bixbee drew up a chair, and seating herself, said: “Wa’al, I don’t know when I’ve seen ye to git a chance to speak to ye, an’ I was real pleased when David said you was goin’ to be here to dinner. An’ my! how well, you’re lookin’﻿—more like Cynthy Sweetland than I’ve seen ye fer I don’t know when; an’ yet,” she added, looking curiously at her guest, “you ’pear somehow as if you’d ben cryin’.”
+“You’re real kind, I’m sure,” responded Mrs. Cullom, replying to the other’s welcome and remarks seriatim; “I guess, though, I don’t look much like Cynthy Sweetland, if I do feel twenty years younger ’n I did a while ago; an’ I have ben cryin’, I allow, but not fer sorro’, Polly Harum,” she exclaimed, giving the other her maiden name. “Your brother Dave comes putty nigh to bein’ an angel!”
+“Wa’al,” replied Mrs. Bixbee with a twinkle, “I reckon Dave might hev to be fixed up some afore he come out in that pertic’ler shape, but,” she added impressively, “es fur as bein’ a *man* goes, he’s ’bout ’s good ’s they make ’em. I know folks thinks he’s a hard bargainer, an’ closefisted, an’ some on ’em that ain’t fit to lick up his tracks says more’n that. He’s got his own ways, I’ll allow, but down at bottom, an’ all through, I know the’ ain’t no better man livin’. No, ma’am, the’ ain’t, an’ what he’s ben to me, Cynthy Cullom, nobody knows but me﻿—an’﻿—an’﻿—mebbe the Lord﻿—though I hev seen the time,” she said tentatively, “when it seemed to me ’t I knowed more about my affairs ’n He did,” and she looked doubtfully at her companion, who had been following her with affirmative and sympathetic nods, and now drew her chair a little closer, and said softly: “Yes, yes, I know. I ben putty doubtful an’ rebellious myself a good many times, but seems now as if He had had me in His mercy all the time.” Here Aunt Polly’s sense of humor asserted itself. “What’s Dave ben up to now?” she asked.
+
+===Chinese===
+
+「哎呀，卡勒姆太太，见到你俺真高兴。快里边请。」比克斯比太太一边说，一边把寡妇往「厢房客厅」里让，动手替她解下披肩、接过包袱。「你就坐这儿，挨着炉火，俺把这些东西拿厨房去烘烘干，马上回来。」说着便风风火火出了屋。待她回来，卡勒姆太太已经坐定，两手叠在膝头，眼里含着一汪笑意融融的安详，瞧着就叫人心里舒坦。
+比克斯比太太拖过一把椅子坐下，开腔道：「这个嘛，都记不清上回逮着机会跟你说话是哪年月了，大卫说你要来这儿吃饭，俺心里真高兴。哎呀，你气色多好——活脱脱又是当年的辛西·斯威特兰，多少年没见你这模样了；不过嘛，」她打量着客人，好奇地添了一句，「你瞧着倒像是哭过。」
+「多谢你的好话，」卡勒姆太太把对方的欢迎和夸赞一条条挨个儿应承下来，「不过我看，我比不得辛西·斯威特兰了——虽说自觉比前些日子年轻了二十岁；哭是哭过，我认，可不是为伤心事，波莉·哈勒姆，」她唤出对方的闺名。「你弟弟戴夫呀，差一丁点儿就够得上一个天使了！」
+「这个嘛，」比克斯比太太眼里一闪，「俺寻思戴夫要真摆出那副模样，怕是得先拾掇拾掇才成；不过，」她郑重其事地补上一句，「单论当个*男人*，他算是这世上顶好的了。俺知道外头有人说他买卖上死抠、手头紧，有些人连舔他脚印子的资格都没有，嘴还更损。他是有他自个儿的一套，俺认账，可打骨子里、从头到尾，俺就知道活着的人里头，再没有比他更好的了。没有，太太，真没有。他待俺的好处，辛西·卡勒姆，天底下只有俺一个人知道——兴许——兴许还有主知道——不过俺也有过那么些时候，」她试探着说，「觉着俺自个儿的家事，俺比他知道得还清楚。」她拿不准地望了望同伴；对方一路点头附和，满脸同情，这时把椅子挪近了些，轻声说：「是，是，我明白。我自己也不知疑惑过、顶撞过多少回，可如今回头看，主的慈怜原来一直罩着我。」说到这儿，波莉姑妈的幽默劲儿又冒了上来。「戴夫这回又干什么好事啦？」她问。
+
+===Original===
+
+And then the widow told her story, with tears and smiles, and the keen enjoyment which we all have in talking about ourselves to a sympathetic listener like Aunt Polly, whose interjections pointed and illuminated the narrative. When it was finished she leaned forward and kissed Mrs. Cullom on the cheek.
+“I can’t tell ye how glad I be for ye,” she said; “but if I’d known that David held that morgidge, I could hev told ye ye needn’t hev worried yourself a mite. He wouldn’t never have taken your prop’ty, more’n he’d rob a hen-roost. But he done the thing his own way﻿—kind o’ fetched it round fer a Merry Chris’mus, didn’t he? Curious,” she said reflectively, after a momentary pause, “how he lays up things about his childhood,” and then, with a searching look at the Widow Cullom, “you didn’t let on, an’ I didn’t ask ye, but of course you’ve heard the things that some folks says of him, an’ natchally they got some holt on your mind. There’s that story about ’Lish, over to Whitcom﻿—you heard somethin’ about that, didn’t ye?”
+“Yes,” admitted the widow, “I heard somethin’ of it, I s’pose.”
+“Wa’al,” said Mrs. Bixbee, “you never heard the hull story, ner anybody else really, but I’m goin’ to tell it to ye﻿—”
+“Yes,” said Mrs. Cullom assentingly.
+Mrs. Bixbee sat up straight in her chair with her hands on her knees and an air of one who would see justice done.
+“ ’Lish Harum,” she began, “wa’n’t only half-brother to Dave. He was hull-brother to me, though, but notwithstandin’ that, I will say that a meaner boy, a meaner growin’ man, an’ a meaner man never walked the earth. He wa’n’t satisfied to git the best piece an’ the biggist piece﻿—he hated to hev anyone else git anythin’ at all. I don’t believe he ever laughed in his life, except over some kind o’ suff’rin’﻿—man or beast﻿—an’ what’d tickle him the most was to be the means on’t. He took pertic’ler delight in abusin’ an’ tormentin’ Dave, an’ the poor little critter was jest as ’fraid as death of him, an’ good reason. Father was awful hard, but he didn’t go out of his way; but ’Lish never let no chance slip. Wa’al, I ain’t goin’ to give you the hull fam’ly hist’ry, an’ I’ve got to go into the kitchen fer a while ’fore dinner, but what I started out fer ’s this: ’Lish fin’ly settled over to Whitcom.”
+“Did he ever git married?” interrupted Mrs. Cullom.
+“Oh, yes,” replied Mrs.
+
+===Chinese===
+
+于是寡妇讲起了自己的事，一时落泪，一时带笑，带着咱们人人皆有的那股痛快劲儿——对着波莉姑妈这样肯掏心窝子的听客讲自个儿的事；何况她一声声插话，句句点在节骨眼上，把故事照得透亮。讲完了，她探身过去，在卡勒姆太太脸颊上亲了一下。
+「俺说不出俺有多替你高兴，」她说，「可俺要是早知道那张抵押捏在戴维手里，早就告诉你了：你犯不着愁一丝一毫。他断不会夺你的房产，就像他不会去掏鸡窝。只不过他办事有他自个儿的路数——绕了个弯儿，办成一份圣诞礼，是不是？」她顿了顿，若有所思地说：「也怪，小时候的事，他攒得那么牢。」接着她拿锐利的眼光盯住卡勒姆寡妇：「你没露口风，俺也没问，可外头那些闲话你自然是听过的，难怪在你心里扎了些根。惠特科姆那边关于伊莱什的那桩事——你也听说过一点的，是吧？」
+「是，」寡妇承认，「多少听说过一些，我想。」
+「这个嘛，」比克斯比太太说，「从头到尾的整个儿，你没听过，旁人其实也没真听过，俺今儿个就讲给你听——」
+「好。」卡勒姆太太连声应着。
+比克斯比太太在椅子上坐得笔直，两手按着膝盖，一副非把公道讨回来不可的架势。
+「伊莱什·哈勒姆，」她开了腔，「只是戴夫的半拉子兄弟；跟俺倒是同爹同娘的亲兄弟。可话虽这么说，俺还是要讲：天底下再没走过比他更坏的小子、更坏的半大小子、更坏的成年汉子。他自己占着最好的那份、最大的那份还不满足——他见不得旁人得着一星半点儿。俺看他这辈子就没痛痛快快笑过，除非是笑话什么遭罪的东西——人也罢，牲口也罢——顶顶叫他受用的，还是这罪由他亲手造出来。他拿作践戴夫、折磨戴夫当特别的乐子，可怜的小东西怕他怕得要命，也不是没有缘由。爹是狠，可他不专门寻岔儿；伊莱什却回回不肯放过。这个嘛，俺不打算把全家的老底都翻给你听，饭前俺还得去厨房张罗一阵，俺要说的正事儿是这个：伊莱什后来上惠特科姆落了户。」
+「他成过家吗？」卡勒姆太太插了一句。
+「哦，成过，」比克斯比
+
+===Original===
+
+Bixbee, “he got married when he was past forty. It’s curious,” she remarked, in passing, “but it don’t seem as if the’ was ever yit a man so mean but he c’d find some woman was fool enough to marry him, an’ she was a putty decent sort of a woman too, f’m all accounts, an’ good lookin’. Wa’al, she stood him six or seven year, an’ then she run off.”
+“With another man?” queried the widow in an awed voice. Aunt Polly nodded assent with compressed lips.
+“Yes’m,” she went on, “she left him an’ went out West somewhere, an’ that was the last of *her*; an’ when her two boys got old enough to look after themselves a little, they quit him too, an’ they wa’n’t no way growed up neither. Wa’al, the long an’ the short on’t was that ’Lish got goin’ down hill ev’ry way, health an’ all, till he hadn’t nothin’ left but his disposition, an’ fairly got onter the town. The’ wa’n’t nothin’ for it but to send him to the county house, onless somebody ’d s’port him. Wa’al, the committee knew Dave was his brother, an’ one on ’em come to see him to see if he’d come forwud an’ help out, an’ he seen Dave right here in this room, an’ Dave made me stay an’ hear the hull thing. Man’s name was Smith, I remember, a peaked little man with long chin whiskers that he kep’ clawin’ at with his fingers. Dave let him tell his story, an’ he didn’t say nothin’ fer a minute or two, an’ then he says, ‘What made ye come to me?’ he says. ‘Did he send ye?’
+“ ‘Wa’al,’ says Smith, ‘when it was clear that he couldn’t do nuthin’, we ast him if the’ wa’n’t nobody could put up fer him, an’ he said you was his brother, an’ well off, an’ hadn’t ought to let him go t’ the poorhouse.’
+“ ‘He said that, did he?’ says Dave.
+“ ‘Amountin’ to that,’ says Smith.
+“ ‘Wa’al,’ says Dave, ‘it’s a good many years sence I see ’Lish, an’ mebbe you know him better ’n I do. You known him some time, eh?’
+“ ‘Quite a number o’ years,’ says Smith.
+“ ‘What sort of a feller was he,’ says Dave, ‘when he was somebody? Putty good feller? good citizen? good neighber? lib’ral? kind to his fam’ly? ev’rybody like him? gen’ally pop’lar, an’ all that?’
+“ ‘Wa’al,’ says Smith, wigglin’ in his chair an’ pullin’ out his whiskers three four hairs to a time, ‘I guess he come some short of all that.’
+“ ‘E’umph!’ says Dave, ‘I guess he did!
+
+===Chinese===
+
+太太答道，「他过四十才成的家。说来也怪，」她顺口议论一句，「天底下好像还没见过一个男人坏到找不着一个傻女人肯嫁他；他娶的那个，听旁人说，还怪本分的，人也有模有样。这个嘛，她熬了六七年，末了跟人跑了。」
+「跟别的男人跑了？」寡妇的声音里带着几分敬畏，轻声问。波莉姑妈抿紧嘴唇，点了点头。
+「是呐，」她接着讲，「她扔下他，上西部什么地方去了，打那以后就没了*她*的音讯；后来两个儿子稍稍能自个儿照应自个儿了，也都撇了他走人——那会儿他们离长大成人还远着呢。这个嘛，长话短说，伊莱什是里里外外一路败下去，连身子骨一起败，败到末了就剩下一副坏脾气，实打实成了镇上的包袱。没了法子，只能送他进县济贫院，除非有人肯出钱养他。这个嘛，委员会的人知道戴夫是他兄弟，便有一位上门来，探探他肯不肯出面帮衬一把。他见戴夫，就在俺们今儿个待的这间屋里，戴夫还叫俺留下来，从头听到尾。那人姓史密斯，俺记得，一个干瘦的小个子，下巴蓄着长胡子，手指头没完没了地去挠。戴夫由着他把来意讲完，自个儿有一两分钟没吭声，然后才说：『你怎么单找到俺头上来了？』他说，『是他打发你来的？』
+「『这个嘛，』史密斯说，『等明白他实在什么都挣不动了，俺们就问他，还有没有人能照应他，他说你是他兄弟，日子宽裕，不该眼看着让他进贫民院。』
+「『他这么说的，是吗？』戴夫说。
+「『大意如此。』史密斯说。
+「『这个嘛，』戴夫说，『俺有年头没见伊莱什了，兴许你比俺更摸他的底。你认识他有些日子了吧，嗯？』
+「『好些年了。』史密斯说。
+「『他还像个人样儿的时候，』戴夫说，『是个什么样的货色？还算不错的人？好公民？好街坊？手头大方？疼家里人？人人待见？人缘儿顶好，这一类全占？』
+「『这个嘛，』史密斯说，在椅子里不自在地扭着，一下一下地薅胡子，一回三四根，「『俺看哪条他都够不上。』
+「『嗯哼！』戴夫说，『俺看也是！
+
+===Original===
+
+Now, honest,’ he says, ‘*is* the’ man, woman, or child in Whitcom that knows ’Lish Harum that’s got a good word fer him? or ever knowed of his doin’ or sayin’ anythin’ that hadn’t got a mean side to it some way? Didn’t he drive his wife off, out an’ out? an’ didn’t his two boys hev to quit him soon ’s they could travel? *An’*,’ says Dave, ‘if anyone was to ask you to figure out a pattern of the meanist human skunk you was capable of thinkin’ of, wouldn’t it﻿—honest, now!’ Dave says, ‘honest, now﻿—wouldn’t it be ’s near like ’Lish Harum as one buckshot ’s like another?’ ”
+“My!” exclaimed Mrs. Cullom. “What did Mr. Smith say to that?”
+“Wa’al,” replied Mrs. Bixbee, “he didn’t say nuthin’ at fust, not in so many words. He sot fer a minute clawin’ away at his whiskers﻿—an’ he’d got both hands into ’em by that time﻿—an’ then he made a move as if he gin the hull thing up an’ was goin’. Dave set lookin’ at him, an’ then he says, ‘You ain’t goin’, air ye?’
+“ ‘Wa’al,’ says Smith, ‘feelin’ ’s you do, I guess my arrant here ain’t goin’ t’ amount to nothin’, an’ I may ’s well.’
+“ ‘No, you set still a minute,’ says Dave. ‘If you’ll answer my question honest an’ square, I’ve got sunthin’ more to say to ye. Come, now,’ he says.
+“ ‘Wa’al,’ says Smith, with a kind of give-it-up sort of a grin, ‘I guess you sized him up about right. I didn’t come to see you on ’Lish Harum’s account. I come fer the town of Whitcom.’ An’ then he spunked up some an’ says, ‘I don’t give a darn,’ he says, ‘what comes of ’Lish, an’ I don’t know nobody as does, fur’s he’s person’ly concerned; but he’s got to be a town charge less ’n you take ’m off our hands.’
+“Dave turned to me an’ says, jest as if he meant it, ‘How ’d you like to have him here, Polly?’
+“ ‘Dave Harum!’ I says, ‘what be you thinkin’ of, seein’ what he is, an’ alwus was, an’ how he alwus treated you? Lord sakes!’ I says, ‘you ain’t thinkin’ of it!’
+“ ‘Not much,’ he says, with an ugly kind of a smile, such as I never see in his face before, ‘not much! Not under this roof, or any roof of mine, if it wa’n’t more’n my cow stable﻿—an’,’ he says, turnin’ to Smith, ‘this is what I want to say to you: You’ve done all right. I hain’t no fault to find with you.
+
+===Chinese===
+
+『说句实在的，』他说，『惠特科姆认得伊莱什·哈勒姆的男人、女人、娃娃里头——*到底*有没有一个，肯替他说句好话？他做过的、说过的，有哪一件、哪一句不带着一股子刻薄的邪气？他老婆是不是彻头彻尾被他逼走的？他两个儿子不是一能走远道儿就赶紧撇了他？*再说了*，』戴夫说，『要是有人请你凭你所能想出来的，描一副顶顶下作的无赖坯子，你描出来的——凭良心说！』戴夫说，『凭良心——是不是跟伊莱什·哈勒姆一个模子，就像两颗霰弹丸，谁也不比谁差半分？』」
+「天哪！」卡勒姆太太叫出声来，「史密斯先生听了这个怎么说？」
+「这个嘛，」比克斯比太太答道，「他起先一声不吭，一句囫囵话也没憋出来。他坐了那么一分钟，光顾着薅胡子——到这会儿两只手都埋进胡子里去了——然后他动了动身子，像是把这趟差事整个撂下，要走。戴夫坐着瞅他，随后说：『你不是要走吧，嗯？』
+「『这个嘛，』史密斯说，『你既然是这么个心思，俺这趟来怕是白搭，俺不如——』
+「『不忙，你先坐一会儿。』戴夫说，『你要是肯老老实实、直直白白回俺的话，俺还有事跟你说。来吧，』他说。
+「『这个嘛，』史密斯说，脸上挂出一副认栽的笑，『你算是把他看透了。俺来见你，原不是替伊莱什·哈勒姆本人奔走，俺是替惠特科姆全镇来的。』接着他抖起几分精神，说：『伊莱什落得什么下场，』他说，『俺才不管呢；就他那个人说，俺也不知道谁肯管；可他如今成了镇上养的人，你若不把他从俺们手里接过去，总得有个安置。』
+「戴夫转过脸来对俺说，那口气认真得很：『波莉，让他上这儿来，你乐意不？』
+「『戴夫·哈勒姆！』俺说，『你琢磨的什么呀！也不看看他是什么东西、一向是什么东西，他待你又是什么样！老天爷！』俺说，『你不会真这么想吧！』
+「『不乐意。』他说，脸上挂着一种恶狠狠的笑，俺从没在他脸上见过那样的笑，『不乐意！这个屋顶底下不成，俺名下随便哪个屋顶底下都不成——哪怕俺拢共只有一间牛棚——还有，』他转向史密斯说，『俺要跟你说的是这么个事儿：你这趟办得没毛病，俺挑不出你的错儿。
+
+===Original===
+
+But I want you to go back an’ say to ’Lish Harum that you’ve seen me, an’ that I told you that not one cent of my money nor one mossel o’ my food would ever go to keep him alive one minute of time; that if I had an empty hogpen I wouldn’t let him sleep in’t overnight, much less to bunk in with a decent hog. You tell him that I said the poorhouse was his proper dwellin’, barrin’ the jail, an’ that it ’d have to be a dum’d sight poorer house ’n I ever heard of not to be a thousan’ times too good fer him.’ ”
+“My!” exclaimed Mrs. Cullom again. “I can’t really ’magine it of Dave.”
+“Wa’al,” replied Mrs. Bixbee, “I told ye how set he is on his young days, an’ nobody knows how cruel mean ’Lish used to be to him; but I never see it come out of him so ugly before, though I didn’t blame him a mite. But I hain’t told ye the upshot: ‘Now,’ he says to Smith, who set with his mouth gappin’ open, ‘you understand how I feel about the feller, an’ I’ve got good reason for it. I want you to promise me that you’ll say to him, word fer word, jes’ what I’ve said to you about him, an’ I’ll do this: You folks send him to the poorhouse, an’ let him git jes’ what the rest on ’em gits﻿—no more an’ no less﻿—as long ’s he lives. When he dies you git him the tightest coffin you kin buy, to keep him f’m spilin’ the earth as long as may be, an’ then you send me the hull bill. But this has got to be between you an’ me only. You c’n tell the rest of the committee what you like, *but* if you ever tell a livin’ soul about this here understandin’, an’ I find it out, I’ll never pay one cent, an’ you’ll be to blame. I’m willin’, on them terms, to stan’ between the town of Whitcom an’ harm; but fer ’Lish Harum, not one sumarkee! Is it a barg’in?’ Dave says.
+“ ‘Yes, sir,’ says Smith, puttin’ out his hand. ‘An’ I guess,’ he says, ‘f’m all ’t I c’n gather, thet you’re doin’ all ’t we could expect, an’ more too,’ an’ off he put.”
+“How ’d it come out?” asked Mrs. Cullom.
+“ ’Lish lived about two year,” replied Aunt Polly, “an’ Dave done as he agreed, but even then when he come to settle up, he told Smith he didn’t want no more said about it ’n could be helped.”
+“Wa’al,” said Mrs. Cullom, “it seems to me as if David did take care on him after all, fur ’s spendin’ money was concerned.”
+“That’s the way it looks to me,” said Mrs. Bixbee, “but David likes to think t’other.
+
+===Chinese===
+
+可俺要你回去告诉伊莱什·哈勒姆，说你见着俺了，说俺亲口讲了：俺的钱一分一厘、俺的粮食一口一粒，都甭想拿去多续他一分钟的命；俺就算有一口空猪圈，也不留他过一夜，更别提叫他去跟一头体面的猪同圈。你告诉他，俺说了，贫民院才是他正经的归宿——除了大牢不算；就是那贫民院，也得比俺听说过的再寒酸一千倍，才不嫌便宜了他。』」
+「天哪！」卡勒姆太太又叫起来，「戴夫能说出这种话，我真没法儿想象。」
+「这个嘛，」比克斯比太太答道，「俺不是说了嘛，他把他小时候的事看得多重，伊莱什当年又把他整治得多狠，也没人知道；可这股火气从他心里冒出来，冒得这么凶，俺从前还没见过——虽说俺一点儿也不怪他。不过结局俺还没告诉你呢：『听好，』他对史密斯说——史密斯坐在那儿，嘴巴张得老大——『这个人是什么东西，你如今明白俺是副什么心思了，俺自有充分的缘由。你要应下俺一件事：把俺这番话一字不差、原原本本说给他听，俺呢，就做这么几件事：你们把他送进贫民院，他活一天，就让他跟里头旁人得一样的一份——不多一分，不少一毫。他死了，你们给他买一口市面上顶严实的棺材，好叫他尽可能久点儿别糟践地皮，然后把账单整个儿寄给俺。可这事儿只许你我两个人知道。委员会那边，你爱怎么说怎么说，*可是*这层约定你只要漏给一个活人，叫俺知道了，俺一个子儿也不认，到时可怨不得俺。照这些条件，俺愿意替惠特科姆镇挡一挡祸害；可要论伊莱什·哈勒姆——一个铜板也没有！这买卖成不成？』戴夫说。
+「『成，先生。』史密斯说着伸出手来。『俺瞧着，』他说，『就俺打听得来的这些，您做的已经超出俺们指望的了。』说完他就动身走了。」
+「后来怎么收场的呢？」卡勒姆太太问。
+「伊莱什又活了两年上下，」波莉姑妈答道，「戴夫也照约定的办了；可到末了结账的时候，他还嘱咐史密斯，这事儿越少提起越好。」
+「这个嘛，」卡勒姆太太说，「照我看，到头来在花钱上头，戴维到底是照管了他。」
+「俺瞧着也是这么回事，」比克斯比太太说，「可戴夫自个儿偏乐意那么想。
+
+===Original===
+
+He meant to be awful mean, an’ he was﻿—as mean as he could﻿—but the fact is, he didn’t reelly know how. My sakes! Cynthy (looking at the clock), I’ll hev to excuse myself fer a spell. Ef you want to do any fixin’ up ’fore dinner, jest step into my bedroom. I’ve laid some things out on the bed, if you should happen to want any of ’em,” and she hurried out of the room.
+
+===Chinese===
+
+他存心要当个顶刻薄的人，也真当上了——要多刻薄有多刻薄——可实情是，他压根儿不知道怎么个坏法。哎呀俺的天！（望了望钟）辛西，俺得告个便，失陪一会儿。你要是想赶在饭前梳拾梳拾，就进俺卧房去，床上摆了几样东西，兴许你用得上。」说着她急匆匆出了屋。
+
+## XXIII / 二十三
+===Original===
+
+David’s house stood about a hundred feet back from the street, facing the east. The main body of the house was of two stories (through which ran a deep bay in front), with mansard roof. On the south of the main body of the house were two stories of the “wing,” in which were the “settin’ room,” Aunt Polly’s room, and, above, David’s quarters. Ten minutes or so before one o’clock John rang the bell at the front door.
+“Sairy’s busy,” said Mrs. Bixbee apologetically as she let him in, “an’ so I come to the door myself.”
+“Thank you very much,” said John. “Mr. Harum told me to come over a little before one, but perhaps I ought to have waited a few minutes longer.”
+“No, it’s all right,” she replied, “for mebbe you’d like to wash an’ fix up ’fore dinner, so I’ll jes’ show ye where to,” and she led the way upstairs and into the “front parlor bedroom.”
+“There,” she said, “make yourself comf’table, an’ dinner’ll be ready in about ten minutes.”
+For a moment John mentally rubbed his eyes. Then he turned and caught both of Mrs. Bixbee’s hands and looked at her, speechless. When he found words he said: “I don’t know what to say, nor how to thank you properly. I don’t believe you know how kind this is.”
+“Don’t say nothin’ about it,” she protested, but with a look of great satisfaction. “I done it jest t’ relieve my mind, because ever sence you fust come, I ben worryin’ over your bein’ at that nasty tavern,” and she made a motion to go.
+“You and your brother,” said John earnestly, still holding her hands, “have made me a gladder and happier man this Christmas day than I have been for a very long time.”
+“I’m glad on’t,” she said heartily, “an’ I hope you’ll be comf’table an’ contented here. I must go now an’ help Sairy dish up. Come down to the settin’ room when you’re ready,” and she gave his hands a little squeeze.
+“Aunt Po﻿—, I beg pardon, Mrs. Bixbee,” said John, moved by a sudden impulse, “do you think you could find it in your heart to complete my happiness by giving me a kiss? It’s Christmas, you know,” he added smilingly.
+Aunt Polly colored to the roots of her hair. “Wa’al,” she said, with a little laugh, “seein’ ’t I’m old enough to be your mother, I guess ’t won’t hurt me none,” and as she went down the stairs she softly rubbed her lips with the side of her forefinger.
+John understood now why David had looked out of the bank window so often that morning.
+
+===Chinese===
+
+大卫的房子离街面往里退了百来英尺，正面朝东。主楼两层，正面开着一溜深深的凸窗，顶上是孟莎式屋顶。主楼南边接着两层的「厢房」，里头是「起居室」和波莉姑妈的屋子，楼上则是大卫的住处。差十分一点，约翰在前门拉响了门铃。
+「赛丽正忙，」比克斯比太太开门让他进来，带三分歉意说，「俺就自个儿来应门了。」
+「多谢您，」约翰说，「哈勒姆先生叫我差一点之前过来，也许我该再多等几分钟的。」
+「不用，正好，」她答道，「兴许你想饭前洗洗、拾掇拾掇，俺领你去地方。」说着她在头里带路，上楼进了「前客厅卧房」。
+「喏，」她说，「你自个儿随意，饭十来分钟就得。」
+约翰一时在心里直揉眼睛。随后他转过身，一把攥住比克斯比太太的两只手，望着她说不出话来。等找着话，他说：「我不知道说什么好，也不知道怎么正经谢您。我想您自个儿都未必知道，这一手有多厚道。」
+「快别提这个，」她嘴上推辞，脸上却是大大的满足，「俺这么做，图个心里松快——打你头一回来，俺就惦记你住在那么个糟心客栈里。」说着她作势要走。
+「您和您弟弟，」约翰还握着她的手，诚恳地说，「叫我这个圣诞节，成了多少年以来最快活、最幸福的人。」
+「俺高兴着呢，」她由衷地说，「盼你在这儿住得舒坦、住得安生。俺得去帮赛丽上菜了。拾掇好了就下起居室来。」她轻轻捏了捏他的手。
+「波莉姑——请您原谅，比克斯比太太，」约翰一时冲动，说，「您看您心里能不能再成全我一桩，赏我一个亲？今儿可是圣诞节，」他笑着添了一句。
+波莉姑妈红到了头发根。「这个嘛，」她带笑说，「俺当你的娘都绰绰有余了，俺琢磨着这亏不了什么。」她下楼去了，下楼时拿食指侧面轻轻蹭了蹭嘴唇。
+约翰这才明白，那天早上大卫为什么一趟一趟朝银行窗外张望。
+
+===Original===
+
+All his belongings were in Aunt Polly’s best bedroom, having been moved over from the Eagle while he and David had been in the office. A delightful room it was, in immeasurable contrast to his squalid surroundings at that hostelry. The spacious bed, with its snowy counterpane and silk patchwork “comf’table” folded on the foot, the bright fire in the open stove, the big bureau and glass, the soft carpet, the table for writing and reading standing in the bay, his books on the broad mantel, and his dressing things laid out ready to his hand, not to mention an ample supply of *dry* towels on the rack.
+The poor fellow’s life during the weeks which he had lived in Homeville had been utterly in contrast with any previous experience. Nevertheless he had tried to make the best of it, and to endure the monotony, the dullness, the entire lack of companionship and entertainment with what philosophy he could muster. The hours spent in the office were the best part of the day. He could manage to find occupation for all of them, though a village bank is not usually a scene of active bustle. Many of the people who did business there diverted him somewhat, and most of them seemed never too much in a hurry to stand around and talk the sort of thing that interested them. After John had got acquainted with his duties and the people he came in contact with, David gave less personal attention to the affairs of the bank; but he was in and out frequently during the day, and rarely failed to interest his cashier with his observations and remarks.
+But the long winter evenings had been very bad. After supper, a meal which revolted every sense, there had been as many hours to be got through with as he found wakeful, an empty stomach often adding to the number of them, and the only resource for passing the time had been reading, which had often been well-nigh impossible for sheer physical discomfort. As has been remarked, the winter climate of the middle portion of New York State is as bad as can be imagined. His light was a kerosene lamp of half-candle power, and his appliance for warmth consisted of a small wood stove, which (as David would have expressed it) “took two men an’ a boy” to keep in action, and was either red hot or exhausted.
+
+===Chinese===
+
+他全部的家当都已经搬进了波莉姑妈顶好的卧室——趁他和大卫在办事处的工夫，从雄鹰旅店运了过来。好一间叫人欢喜的屋子，跟那客栈里的腌臜住处，一天一地。宽敞的床，雪白的床罩，床脚叠着一床绸子拼花的厚被；敞式炉里火光熊熊；大衣柜带穿衣镜；地毯软和；凸窗里摆着读写用的桌子；他的书搁在宽宽的壁炉台上；梳妆用具顺手放着——更别提架子上足足一摞*干*毛巾了。
+这个可怜的小伙子住在霍姆维尔的几个星期，跟他从前的一切经历全都反着来。尽管如此，他还是尽力往好里过，拿出他攒得出的那点豁达，去捱那单调、那沉闷、那没伴儿也没消遣的日子。在办事处过的那几个钟头，是一天里最好的时光。他总能给这些时间找着事由，虽说一家乡村银行通常谈不上什么热火朝天。来办业务的人里头，好些都能给他解解闷，而且多数人似乎从没有忙到不肯站着聊几句的地步——聊的自然是他们各自惦记的那一类事。待约翰摸熟了业务、认熟了打交道的人，大卫对银行的事就不那么事事亲躬了；可他一天里总要进出好几趟，而他那一套见闻议论，很少有不逗乐他这位出纳的。
+只是那一个一个漫长的冬夜实在难熬。晚饭过后——那顿饭样样倒人胃口——还有多少个钟头要睁着眼捱过去；肚子常常是空的，又给钟头添了数目；消磨时辰的法子只有一样：读书，可往往因为浑身不自在，连书都几乎读不下去。前头说过，纽约州中部地方的冬天，气候坏得只有更坏的才想象得出。他的灯，是一盏火力顶半支蜡烛的煤油灯；取暖的家什，是一只小柴炉——用大卫的话说，「得两个大人搭上个小孩」才伺候得转，而且不是烧得通红，就是烧得干干净净。
+
+===Original===
+
+As from the depths of a spacious lounging chair he surveyed his new surroundings, and contrasted them with those from which he had been rescued out of pure kindness, his heart was full, and it can hardly be imputed to him as a weakness that for a moment his eyes filled with tears of gratitude and happiness﻿—no less.
+Indeed, there were four happy people at David’s table that Christmas day. Aunt Polly had “smartened up” Mrs. Cullom with collar and cuffs, and in various ways which the mind of man comprehendeth not in detail; and there had been some arranging of her hair as well, which altogether had so transformed and transfigured her that John thought that he should hardly have known her for the forlorn creature whom he had encountered in the morning. And as he looked at the still fine eyes, large and brown, and shining for the first time in many a year with a soft light of happiness, he felt that he could understand how it was that Billy P. had married the village girl.
+Mrs. Bixbee was grand in black silk and lace collar fastened with a shell-cameo pin not quite as large as a saucer, and John caught the sparkle of a diamond on her plump left hand﻿—David’s Christmas gift﻿—with regard to which she had spoken apologetically to Mrs. Cullom:
+“I told David that I was ever so much obliged to him, but I didn’t want a dimun’ more’n a cat wanted a flag, an’ I thought it was jest throwin’ away money. But he would have it﻿—said I c’d sell it an’ keep out the poorhouse some day, mebbe.”
+David had not made much change in his usual raiment, but he was shaved to the blood, and his round red face shone with soap and satisfaction. As he tucked his napkin into his shirt collar, Sairy brought in the tureen of oyster soup, and he remarked, as he took his first spoonful of the stew, that he was “hungry ’nough t’ eat a graven imidge,” a condition that John was able to sympathize with after his two days of fasting on crackers and such provisions as he could buy at Purse’s. It was, on the whole, he reflected, the most enjoyable dinner that he ever ate. Never was such a turkey; and to see it give way under David’s skillful knife﻿—wings, drumsticks, second joints, side bones, breast﻿—was an elevating and memorable experience. And such potatoes, mashed in cream; such boiled onions, turnips, Hubbard squash, succotash, stewed tomatoes, celery, cranberries, “currant jell!” Oh!
+
+===Chinese===
+
+他从一把宽敞的安乐椅深处打量这新的四下，拿它跟方才那番纯粹的善心把他从里头捞出来的旧居一比，心里满满当当；他眼里一时涌上感激与幸福的泪水——这总不能算他软弱吧。一点儿也不能。
+说真的，那个圣诞节，大卫的饭桌边坐着四个幸福的人。波莉姑妈拿领子、袖口，再加上一番男人心里没法细究的手艺，把卡勒姆太太「拾掇鲜亮」了；头发也重新篦过一回，这些合在一起，把她改造得脱胎换骨、容光焕发，约翰想，他简直认不出她就是早上遇见的那个凄惶人了。他望着那双依然好看的眼睛——大大的，棕色的，多年来头一回闪着一汪柔和的幸福的光——他觉得自己能明白，当年比利·P怎么会娶了这位村里的姑娘。
+比克斯比太太穿一身黑绸，气派堂堂，花边领子上别着一枚贝雕别针，个头比茶碟只差一点儿；约翰又瞧见她那胖乎乎的左手上钻光一闪——大卫的圣诞礼物。关于这枚戒指，她对卡勒姆太太还赔过一番话：
+「俺告诉戴维，俺承他的情，承得不得了，可俺要钻戒做什么？猫要旗子做什么？俺说这是白白糟蹋钱。可他非叫俺收下——说俺兴许哪天能把它卖了，省得进贫民院。」
+大卫的行头倒没怎么换，只是胡子刮得干干净净，差点见了血，红扑扑的圆脸泛着肥皂和心满意足的光。他把餐巾掖进衬衫领口，赛丽端进牡蛎汤盅，他舀起第一勺，说自己是「饿得能吃下一尊石像」——约翰就着饼干、还有珀斯铺子里能买到的那些吃食，斋戒了两天，这个滋味他深有同感。他心想，总的来说，这是他平生吃过的最痛快的一顿饭。天底下没有那样的火鸡；看它在大卫熟练的刀下节节退让——翅膀、腿、二茬关节、边骨、胸脯——是一桩提气而难忘的经历。还有那样的土豆，奶油里捣的；那样的煮洋葱、芜菁、哈伯德南瓜、豆煮玉米、炖番茄、芹菜、蔓越莓、「醋栗冻」！噢！
+
+===Original===
+
+and to “top off” with, a mince pie to die for and a pudding (new to John, but just you try it some time) of steamed Indian meal and fruit, with a sauce of cream sweetened with shaved maple sugar.
+“What’ll you have?” said David to Mrs. Cullom, “dark meat? white meat?”
+“Anything,” she replied meekly, “I’m not partic’ler. Most any part of a turkey’ll taste good, I guess.”
+“All right,” said David. “Don’t care means a little o’ both. I alwus know what to give Polly﻿—piece o’ the second jint an’ the last-thing-over-the-fence. Nice ’n rich fer scraggly folks,” he remarked. “How fer you, John?﻿—little o’ both, eh?” and he heaped the plate till our friend begged him to keep something for himself.
+“Little too much is jest right,” he asserted.
+When David had filled the plates and handed them along﻿—Sairy was for bringing in and taking out; they did their own helping to vegetables and “passin’ ”﻿—he hesitated a moment, and then got out of his chair and started in the direction of the kitchen door.
+“What’s the matter?” asked Mrs. Bixbee in surprise. “Where you goin’?”
+“Woodshed,” said David.
+“Woodshed!” she exclaimed, making as if to rise and follow.
+“You set still,” said David. “Somethin’ I fergot.”
+“What on earth!” she exclaimed, with an air of annoyance and bewilderment. “What do you want in the woodshed? Can’t you set down an’ let Sairy git it for ye?”
+“No,” he asserted with a grin. “Sairy might sqush it. It must be putty meller by this time.” And out he went.
+“Manners!” ejaculated Mrs. Bixbee. “You’ll think (to John) we’re reg’ler heathin.”
+“I guess not,” said John, smiling and much amused.
+Presently Sairy appeared with four tumblers which she distributed, and was followed by David bearing a bottle. He seated himself and began a struggle to unwire the same with an icepick. Aunt Polly leaned forward with a look of perplexed curiosity.
+“What you got there?” she asked.
+“Vewve Clikot’s universal an’ suv’rin remedy,” said David, reading the label and bringing the corners of his eye and mouth almost together in a wink to John, “fer toothache, earache, burns, scalds, warts, dispepsy, fallin’ o’ the hair, windgall, ringbone, spavin, disapp’inted affections, an’ pips in hens,” and out came the cork with a *wop*, at which both the ladies, even Mrs. Cullom, jumped and cried out.
+“David Harum,” declared his sister with conviction, “I believe thet that’s a bottle of champagne.”
+
+===Chinese===
+
+还有「压轴」的：一张叫人死也值得的肉馅派，一道布丁（约翰头一回见，可你哪天务必一试）——玉米面蒸的，里头和着果干，浇奶油沙司，甜味是枫糖刨花熬的。
+「你用哪样？」大卫问卡勒姆太太，「深色的肉？浅色的肉？」
+「什么都行，」她温顺地说，「我不挑。火鸡哪块都好吃，我想。」
+「好嘞，」大卫说，「说不挑，就是两样都来点儿。波莉爱吃什么俺从来门儿清——二茬关节加『篱笆最后一样』，油水厚，瘦人吃了贴膘。」他说。「约翰你呢？——两样都来点儿，嗯？」他往盘子里堆，堆得咱这位朋友直求他给自个儿留点儿。
+「多点儿才正好。」他一口咬定。
+待大卫把盘子盛满递过去——赛丽管端进端出，蔬菜和「传递」都他们自个儿动手——他迟疑了一下，从椅子上起身，朝厨房门走去。
+「怎么了？」比克斯比太太吃了一惊，「你上哪儿去？」
+「柴棚。」大卫说。
+「柴棚！」她叫起来，作势要起身跟上。
+「你坐着别动，」大卫说，「落了样东西。」
+「老天爷！」她又急又懵，「柴棚里有什么要拿的？你不能坐下，叫赛丽给你取去？」
+「不行，」他咧嘴一笑，「赛丽会把它压坏的。这会儿准捂醇了。」说着他出去了。
+「真是的！」比克斯比太太脱口道，「你会以为（对约翰说）俺们跟野人差不多了。」
+「我看不像。」约翰笑着，给逗得不行。
+不多会儿，赛丽端来四只平底大酒杯，挨个儿摆下；大卫跟着进来，手里一瓶酒。他坐下，动手拿冰锥跟瓶口的铁丝箍较劲。波莉姑妈探过身来，一脸又疑惑又好奇。
+「你拿的什么？」她问。
+「凯歌寡妇牌万应灵丹，」大卫念着标签，眼角嘴角一齐朝约翰那边挤了挤，「主治牙疼、耳朵疼、烧伤、烫伤、瘊子、消化不良、脱发、软肿、环骨瘤、飞节内肿、失恋，兼治母鸡生嗉病」——嘭的一声，软木塞蹦了出来，两位太太——连卡勒姆太太也在内——都吓了一跳，叫出声来。
+「大卫·哈勒姆，」他姐姐斩钉截铁地说，「俺敢说，那是一瓶香槟。
+
+===Original===
+
+“If it ain’t,” said David, pouring into his tumbler, “I ben swindled out o’ four shillin’,” and he passed the bottle to John, who held it up tentatively, looking at Mrs. Bixbee.
+“No, thank ye,” she said with a little toss of the head, “I’m a son o’ temp’rence. I don’t believe,” she remarked to Mrs. Cullom, “thet that bottle ever cost *less* ’n a dollar.” At which remarks David apparently “swallered somethin’ the wrong way,” and for a moment or two was unable to proceed with his dinner. Aunt Polly looked at him suspiciously. It was her experience that, in her intercourse with her brother, he often laughed utterly without reason﻿—so far as she could see.
+“I’ve always heard it was dreadful expensive,” remarked Mrs. Cullom.
+“Let me give you some,” said John, reaching toward her with the bottle. Mrs. Cullom looked first at Mrs. Bixbee and then at David.
+“I don’t know,” she said. “I never tasted any.”
+“Take a little,” said David, nodding approvingly.
+“Just a swallow,” said the widow, whose curiosity had got the better of scruples. She took a swallow of the wine.
+“How do ye like it?” asked David.
+“Well,” she said as she wiped her eyes, into which the gas had driven the tears, “I guess I could get along if I couldn’t have it regular.”
+“Don’t taste good?” suggested David with a grin.
+“Well,” she replied, “I never did care any great for cider, and this tastes to me about as if I was drinkin’ cider an’ snuffin’ horseradish at one and the same time.”
+“How’s that, John?” said David, laughing.
+“I suppose it’s an acquired taste,” said John, returning the laugh and taking a mouthful of the wine with infinite relish. “I don’t think I ever enjoyed a glass of wine so much, or,” turning to Aunt Polly, “ever enjoyed a dinner so much,” which statement completely mollified her feelings, which had been the least bit in the world “set edgeways.”
+“Mebbe your app’tite’s got somethin’ to do with it,” said David, shoveling a knife-load of good things into his mouth. “Polly, this young man’s ben livin’ on crackers an’ salt herrin’ fer a week.”
+“My land!” cried Mrs. Bixbee with an expression of horror. “Is that reelly so? ’Tain’t now, reelly?”
+“Not quite so bad as that,” John answered, smiling; “but Mrs. Elright has been ill for a couple of days and﻿—well, I have been foraging around Purse’s store a little.”
+“Wa’al, of all the mean shames!” exclaimed Aunt Polly indignantly.
+
+===Chinese===
+
+「要不是，」大卫说着往自己杯里倒，「俺就是叫人坑了四个先令。」他把瓶递给约翰；约翰试探地举着，望向比克斯比太太。
+「不，谢谢你，」她小脑袋一扬，「俺是戒酒会的。俺就不信，」她对卡勒姆太太说，「那瓶东西能不值*一块*钱。」这话一出，大卫显然「让什么东西呛着了」，有一两分钟没法接着吃饭。波莉姑妈疑疑惑惑地瞧他。凭她的经验，跟兄弟打交道的日子里，他常常笑得毫无来由——至少她瞧不出来。
+「老听说这东西贵得吓人。」卡勒姆太太说。
+「我给您倒一点儿吧。」约翰说着，拿瓶朝她递过去。卡勒姆太太先看看比克斯比太太，再看看大卫。
+「我不知道，」她说，「我从没尝过。」
+「来一点儿吧。」大卫点头赞许。
+「就一小口。」寡妇说——好奇心到底压过了顾忌。她抿了一口。
+「觉得怎么样？」大卫问。
+「呃，」她一边擦眼睛——气泡的气直冲得她流泪——一边说，「要是常年喝不上，俺想俺也捱得过去。」
+「味道不好？」大卫咧着嘴启发。
+「呃，」她答道，「俺从来就不怎么稀罕苹果酒，这玩意儿喝着，俺觉着就像一边灌苹果酒、一边嗅辣根末儿似的。」
+「怎么样，约翰？」大卫笑问。
+「我看这是要慢慢培养的口味，」约翰回笑，美滋滋地呷了一大口，「我可从没这么受用过一杯酒，也——」他转向波莉姑妈，「从没这么受用过一顿饭。」这话把她方才隐隐「竖起来」的火气熨得平平整整。
+「兴许也有你肚饿的功劳，」大卫说，一刀铲起满满一口好东西送进嘴里，「波莉，这小伙子啃饼干、就咸鲱鱼，啃了一个礼拜了。」
+「俺的天！」比克斯比太太一脸惊骇地叫起来，「当真？不会是真的吧？」
+「没那么惨，」约翰笑着答，「不过埃尔赖特太太病了两天，呃——我是在珀斯铺子里打了两天游击。」
+「这个嘛，天下顶顶刻薄的糟践事儿！」波莉姑妈愤愤地叫道。
+
+===Original===
+
+“David Harum, you’d ought to be ridic’lous t’ allow such a thing.”
+“Wa’al, I never!” said David, holding his knife and fork straight up in either fist as they rested on the table, and staring at his sister. “I believe if the meetin’-house roof was to blow off you’d lay it onto me somehow. I hain’t ben runnin’ the Eagle tavern fer quite a consid’able while. You got the wrong pig by the ear as usual. Jest you pitch into him,” pointing with his fork to John. “It’s his funeral, if anybody’s.”
+“Wa’al,” said Aunt Polly, addressing John in a tone of injury, “I do think you might have let somebody know; I think you’d ortter ’ve known﻿—”
+“Yes, Mrs. Bixbee,” he interrupted, “I did know how kind you are and would have been, and if matters had gone on so much longer I should have appealed to you, I should have indeed; but really,” he added, smiling at her, “a dinner like this is worth fasting a week for.”
+“Wa’al,” she said, mollified again, “you won’t git no more herrin’ ’nless you ask fer ’em.”
+“That is just what your brother said this morning,” replied John, looking at David with a laugh.
+
+===Chinese===
+
+「大卫·哈勒姆，容得下这种事，你可真行。」
+「这个嘛，反了！」大卫说，两把刀叉直挺挺攥在左右拳里，立在桌上，瞪着他姐姐。「俺看呀，礼拜堂的屋顶要是叫风掀了，你也能算到俺头上。雄鹰客栈俺可有些日子没开了。你照例又揪错了猪耳朵。要训，你训他去，」叉子朝约翰一指，「要说谁自作自受，是他。」
+「这个嘛，」波莉姑妈转向约翰，一副受了委屈的腔调，「俺可想你总该捎个信儿给人；俺想你总该如何如何——」
+「是，比克斯比太太，」他打断道，「我确实知道您心善，知道您早乐意照应我；事情要再这么拖下去，我真要来求您了，真的；不过说实在的，」他笑着对她说，「这样一顿饭，饿一个礼拜也值。」
+「这个嘛，」她又软了下来，「可你再要吃鲱鱼，不吭声可就没你的份儿了。」
+「今儿早上您弟弟正是这么说的。」约翰答道，笑着望向大卫。
+
+## XXIV / 二十四
+===Original===
+
+The meal proceeded in silence for a few minutes. Mrs. Cullom had said but little, but John noticed that her diction was more conventional than in her talk with David and himself in the morning, and that her manner at the table was distinctly refined, although she ate with apparent appetite, not to say hunger. Presently she said, with an air of making conversation, “I suppose you’ve always lived in the city, Mr. Lenox?”
+“It has always been my home,” he replied, “but I have been away a good deal.”
+“I suppose folks in the city go to theaters a good deal,” she remarked.
+“They have a great many opportunities,” said John, wondering what she was leading up to. But he was not to discover, for David broke in with a chuckle.
+“Ask Polly, Mis’ Cullom,” he said. “She c’n tell ye all about the theater, Polly kin.” Mrs. Cullom looked from David to Mrs. Bixbee, whose face was suffused.
+“Tell her,” said David, with a grin.
+“I wish you’d shet up,” she exclaimed. “I shan’t do nothin’ of the sort.”
+“Ne’ mind,” said David cheerfully, “*I’ll* tell ye, Mis’ Cullom.”
+“Dave Harum!” expostulated Mrs. Bixbee, but he proceeded without heed of her protest.
+“Polly an’ I,” he said, “went down to New York one spring some years ago. Her nerves was some wore out ’long of diff’rences with Sairy about clearin’ up the woodshed, an’ bread risin’s, an’ not bein’ able to suit herself up to Purse’s in the qual’ty of silk velvit she wanted fer a Sunday-go-to-meetin’ gown, an’ I thought a spell off ’d do her good. Wa’al, the day after we got there I says to her while we was havin’ breakfust﻿—it was picked-up el’phant on toast, near ’s I c’n remember, wa’n’t it, Polly?”
+“That’s as near the truth as most o’ the rest on’t so fur,” said Polly with a sniff.
+“Wa’al, I says to her,” he proceeded, untouched by her scorn, “ ‘How’d you like to go t’ the theater? You hain’t never ben,’ I says, ‘an’ now you’re down here you may jest as well see somethin’ while you got a chanst,’ I says. Up to that *time*” he remarked, as it were in passing, “she’d ben somewhat pre*juced* ’ginst theaters, an’﻿—”
+“Wa’al,” Mrs. Bixbee broke in, “I guess what we see that night was cal’lated﻿—”
+“You hold on,” he interposed. “I’m tellin’ this story. You had a chanst to an’ wouldn’t. Anyway,” he resumed, “she allowed she’d try it once, an’ we agreed we’d go somewheres that night.
+
+===Chinese===
+
+席间静了几分钟。卡勒姆太太话不多，可约翰注意到，她的谈吐比早上跟大卫和他自己说话时更见规矩，餐桌上的举止也分明是文雅人家出身，虽说她吃得胃口大开，简直称得上饿了。过了一会儿，她摆出找话的架势说：「您想必一直在城里住吧，莱诺克斯先生？」
+「那儿一直是我的家，」他答道，「不过我出门的时候多。」
+「城里人想必常上戏园子吧。」她说。
+「他们的机会是多。」约翰说，心里琢磿她要引到哪儿去。可他没琢磿出来，因为大卫一声笑插了进来。
+「问波莉呀，卡勒姆太太，」他说，「戏园子的事她全门儿清，波莉门儿清。」卡勒姆太太的目光从大卫挪到比克斯比太太脸上，后者满脸涨得通红。
+「讲给她听。」大卫咧嘴说。
+「你给我闭嘴！」她嚷道，「俺才不干那种事呢。」
+「不要紧，」大卫乐呵呵地说，「*俺*来讲，卡勒姆太太。」
+「戴维·哈勒姆！」比克斯比太太想拦，可他不理会她的抗议，径自讲下去。
+「几年前有个春天，波莉跟俺一块儿下纽约去了。她的神经有些熬坏了——起因是跟赛丽为收拾柴棚拌嘴，为发面拌嘴，还有上珀斯铺子，愣是买不着合意的绸丝绒，要做一件礼拜天见客的袍子——俺寻思让她出去散散心准有好处。这个嘛，到那儿的第二天，吃早饭的时候，俺跟她说——照俺记得，吃的是现成象肉吐司，是不是，波莉？」
+「到眼下为止，这话跟你后头的一样，也就离实情差得不多。」波莉嗤了一声。
+「这个嘛，俺跟她说，」他不受她讥诮的影响，接着讲，「『想不想上戏园子瞧瞧？你从来没去过，』俺说，『如今人都下来了，有机会还不瞧点什么，』俺说。顺带说一句，」他像随口一提，「到那*会儿*为止，她对戏园子多少存着些偏*见*，还有——」
+「这个嘛，」比克斯比太太插进来，「俺瞧那天晚上俺们看的玩意儿，分明是算准了——」
+「你等等，」他拦住她，「这故事是俺来讲。你有机会讲，你不讲。反正，」他接下去，「她答应了试一回，俺们就说定当晚去个什么地方。
+
+===Original===
+
+But somethin’ happened to put it out o’ my mind, an’ I didn’t think on’t agin till I got back to the hotel fer supper. So I went to the feller at the newsstand an’ says, ‘Got any show-tickits fer tonight?’
+“ ‘Theater?’ he says.
+“ ‘I reckon so,’ I says.
+“ ‘Wa’al,’ he says, ‘I hain’t got nothin’ now but two seats fer ‘Clyanthy.’
+“ ‘Is it a good show?’ I says﻿—‘moral, an’ so on? I’m goin’ to take my sister, an’ she’s a little pertic’ler about some things,’ I says. He kind o’ grinned, the feller did. ‘I’ve took my wife twice, an’ she’s putty pertic’ler herself,’ he says, laughin.’ ”
+“She must ’a’ ben,” remarked Mrs. Bixbee with a sniff that spoke volumes of her opinion of “the feller’s wife.” David emitted a chuckle.
+“Wa’al,” he continued, “I took the tickits on the feller’s recommend, an’ the fact of his wife’s bein’ so pertic’ler, an’ after supper we went. It was a mighty handsome place inside, gilded an’ carved all over like the outside of a cirkis wagin, an’ when we went in the orchestry was playin’ an’ the people was comin’ in, an’ after we’d set a few minutes I says to Polly, ‘What do you think on’t?’ I says.
+“ ‘I don’t see anythin’ very unbecomin’ so fur, an’ the people looks respectable enough,’ she says.
+“ ‘No jail birds in sight fur ’s ye c’n see so fur, be they?’ I says. He, he, he, he!”
+“You needn’t make me out more of a gump ’n I was,” protested Mrs. Bixbee. “An’ you was jest as﻿—” David held up his finger at her.
+“Don’t you sp’ile the story by discountin’ the sequil. Wa’al, putty soon the band struck up some kind of a dancin’ tune, an’ the curt’in went up, an’ a girl come prancin’ down to the footlights an’ begun singin’ an’ dancin’, an’, scat my —﻿—﻿—! to all human appearances you c’d ’a’ covered ev’ry dum thing she had on with a postage stamp.” John stole a glance at Mrs. Cullom. She was staring at the speaker with wide-open eyes of horror and amazement.
+“I guess I wouldn’t go very *fur* into pertic’lers,” said Mrs. Bixbee in a warning tone.
+David bent his head down over his plate and shook from head to foot, and it was nearly a minute before he was able to go on. “Wa’al,” he said, “I heard Polly give a kind of a gasp an’ a snort, ’s if someone ’d throwed water ’n her face. But she didn’t say nothin’, an’, I swan!
+
+===Chinese===
+
+可后来出了点事，俺把这事忘了，直到回旅馆吃晚饭才想起来。俺就走到卖报的柜台那儿，问那伙计：『今儿晚上有戏票没有？』
+「『戏园子？』他说。
+「『俺想是。』俺说。
+「『这个嘛，』他说，『俺眼下就剩两张《克莱安西》的了。』
+「『戏好不好？』俺说——『正派不正派？俺要带俺姐姐去，她有些事上讲究。』俺说。那伙计咧了咧嘴。『俺带俺媳妇去过两回，俺媳妇自个儿也顶讲究。』他笑着说。」
+「她准是够讲究的。」比克斯比太太嗤了一声，对「那伙计的媳妇」的品评尽在不言中。大卫噗嗤一乐。
+「这个嘛，」他接着讲，「俺听那伙计的保荐，又看他媳妇那么讲究，就把票买了，晚饭后俺们去了。场子里头真是气派，贴金雕花，满处都是，活像马戏车的外皮；俺们进去的时候，乐队正奏着，看客陆陆续续进来。坐了几分钟，俺跟波莉说：『你瞧着怎么样？』俺说。
+「『到眼下还没瞧出什么不体面的，人瞅着也都够体面。』她说。
+「『照眼面前看，牢里的鸟儿一只也瞧不见，是不是？』俺说。嘿嘿嘿！」
+「你犯不着把俺编排得比俺那会儿还傻。」比克斯比太太抗议，「再说你自个儿也照样——」大卫朝她竖起一根手指。
+「别拆台，后头还有下文呢。这个嘛，不大会儿，乐队奏起一支什么舞曲，幕升上去了，一个姑娘蹦蹦跳跳来到脚灯前，又唱又跳，哎呀俺的——！明摆着，她身上那一丁点儿行头，一张邮票就贴得过来。」约翰偷眼瞧卡勒姆太太。她正瞪着讲话的人，眼睛睁得溜圆，又惊又骇。
+「俺看你还是别往细里说。」比克斯比太太警告的口气。
+大卫低头对着盘子，从头到脚抖个不停，差不多过了一分钟才缓过来接着讲。「这个嘛，」他说，「俺听见波莉倒抽一口气，哼了一声，像叫人兜头泼了脸水。可她什么也没说，而且——俺发个誓！
+
+===Original===
+
+I didn’t dast to look at her fer a spell; an’ putty soon in come a hull crowd more girls that had left their clo’es in their trunks or somewhere, singin’, an’ dancin’, an’ weavin’ ’round on the stage, an’ after a few minutes I turned an’ looked at Polly. He, he, he, he!”
+“David Harum!” cried Mrs. Bixbee, “ef you’re goin’ to discribe any more o’ them scand’lous goin’s on I sh’ll take my victuals into the kitchin. *I* didn’t see no more of ’em,” she added to Mrs. Cullom and John, “after that fust trollop appeared.”
+“I don’t believe she did,” said David, “fer when I turned she set there with her eys shut tighter ’n a drum, an’ her mouth shut too so’s her nose an’ chin most come together, an’ her face was red enough so ’t a streak o’ red paint ’d ’a’ made a white mark on it. ‘Polly,’ I says, ‘I’m afraid you ain’t gettin’ the wuth o’ your money.’
+“ ‘David Harum,’ she says, with her mouth shut all but a little place in the corner toward me, ‘if you don’t take me out o’ this place, I’ll go without ye,’ she says.
+“ ‘Don’t you think you c’d stan’ it a little longer?’ I says. ‘Mebbe they’ve sent home fer their clo’es,’ I says. He, he, he, he! But with that she jest give a hump to start, an’ I see she meant bus’nis. When Polly Bixbee,” said David impressively, “puts that foot o’ her’n *down* somethin’s got to sqush, an’ don’t you fergit it.” Mrs. Bixbee made no acknowledgment of this tribute to her strength of character. John looked at David.
+“Yes,” he said, with a solemn bend of the head, as if in answer to a question, “I squshed. I says to her, ‘All right. Don’t make no disturbance more’n you c’n help, an’ jes’ put your hank’chif up to your nose ’s if you had the nosebleed,’ an’ we squeezed out of the seats, an’ sneaked up the aisle, an’ by the time we got out into the entry I guess my face was as red as Polly’s. It couldn’t ’a’ ben no redder,” he added.
+“You got a putty fair color as a gen’ral thing,” remarked Mrs. Bixbee dryly.
+“Yes, ma’am; yes, ma’am, I expect that’s so,” he assented, “but I got an extry coat o’ tan follerin’ you out o’ that theater. When we got out into the entry one o’ them fellers that stands ’round steps up to me an’ says, ‘Ain’t your ma feelin’ well?’ he says. ‘Her feelin’s has ben a trifle rumpled up,’ I says, ‘an’ that gen’ally brings on the nosebleed,’ an’ then,” said David, looking over Mrs.
+
+===Chinese===
+
+有一阵俺都不敢看她；不大会儿又进来一大群姑娘，衣裳都撂在箱子里还是哪儿了，唱着，跳着，在台上穿梭绕圈，过了几分钟，俺转过脸去瞧波莉。嘿嘿嘿！」
+「大卫·哈勒姆！」比克斯比太太喊起来，「你要再描摹那些伤风败俗的行止，俺就端着饭上厨房吃去。打头一个浪蹄子出来，」她添了句，对着卡勒姆太太和约翰，「*俺*就再没瞧过一眼。」
+「俺信。」大卫说，「因为俺转过脸的时候，她坐在那儿，眼睛闭得比鼓还紧，嘴也闭得紧紧的，鼻子尖快跟下巴颏碰上了，脸红得——再拿红漆刷一道，倒能刷出白印儿来。『波莉，』俺说，『只怕你这钱花得不值。』
+「『大卫·哈勒姆，』她说，嘴巴只有冲着俺那边的小半扇开一条缝，『你不把俺带出这个地方，俺就自个儿走。』她说。
+「『不能再捱一会儿？』俺说。『兴许他们打发人回家取衣裳去了。』俺说。嘿嘿嘿！可话音没落，她身子一拱就要起，俺瞧出来她是动真格的。波莉·比克斯比，」大卫郑重其事地说，「把她那只脚往下一*跺*，就得有什么东西粉身碎骨，你记住了。」对这番对她性格刚毅的致敬，比克斯比太太不置一词。约翰望着大卫。
+「是，」他郑重地点一下头，像回答一个问句，「俺碎的就是那东西。俺跟她说：『好嘞。能不闹就不闹，掏出你的手绢按在鼻子上，只当是流鼻血。』俺们从座位里挤出去，蹑手蹑脚溜上过道，走到门厅里的时候，俺猜俺的脸跟波莉的一样红。反正红不过它了。」他添一句。
+「你平日的脸色倒也怪红润的。」比克斯比太太干巴巴地说。
+「是，太太；是，太太，俺想也是，」他表示同意，「可跟你出那戏园子的时候，俺又多上了一层釉。走到门厅里，一个专在边上站着的伙计踱过来问俺：『令堂身子不舒坦？』他说。『她老人家的情怀叫人揉搓了一下，』俺说，『那一般就要犯鼻血。』然后，」大卫越过比克斯比
+
+===Original===
+
+Bixbee’s head, “the feller went an’ leaned up agin the wall.”
+“David Harum!” exclaimed Mrs. Bixbee, “that’s a downright *lie*. You never spoke to a soul, an’﻿—an’﻿—ev’rybody knows ’t I ain’t more ’n four years older ’n you be.”
+“Wa’al, you see, Polly,” her brother replied in a smooth tone of measureless aggravation, “the feller wa’n’t acquainted with us, an’ he only went by appearances.”
+Aunt Polly appealed to John: “Ain’t he enough to﻿—to﻿—I d’ know what?”
+“I really don’t see how you live with him,” said John, laughing.
+Mrs. Cullom’s face wore a faint smile, as if she were conscious that something amusing was going on, but was not quite sure what. The widow took things seriously for the most part, poor soul.
+“I reckon you haven’t followed theater-goin’ much after that,” she said to her hostess.
+“No, ma’am,” Mrs. Bixbee replied with emphasis, “you better believe I hain’t. I hain’t never thought of it sence without tinglin’ all over. I believe,” she asserted, “that David ’d ’a’ stayed the thing out if it hadn’t ben fer me; but as true ’s you live, Cynthy Cullom, I was so ’shamed at the little ’t I did see that when I come to go to bed I took my clo’es off in the dark.”
+David threw back his head and roared with laughter. Mrs. Bixbee looked at him with unmixed scorn. “If I couldn’t help makin’ a﻿—” she began, “I’d﻿—”
+“Oh, Lord! Polly,” David broke in, “be sure ’n wrap up when you go out. If you sh’d ketch cold an’ your sense o’ the ridic’lous sh’d strike in you’d be a dead-’n’-goner sure.” This was treated with the silent contempt which it deserved, and David fell upon his dinner with the remark that “he guessed he’d better make up fer lost time,” though as a matter of fact while he had done most of the talking he had by no means suspended another function of his mouth while so engaged.
+For a time nothing more was said which did not relate to the replenishment of plates, glasses, and cups. Finally David cleaned up his plate with his knife blade and a piece of bread, and pushed it away with a sigh of fullness, mentally echoed by John.
+“I feel ’s if a child could play with me,” he remarked. “What’s comin’ now, Polly?”
+“The’s a mince pie, an’ Injun puddin’ with maple sugar an’ cream, an’ ice cream,” she replied.
+“Mercy on us!” he exclaimed. “I guess I’ll have to go an’ jump up an’ down on the verandy. How do you feel, John?
+
+===Chinese===
+
+太太的头顶望过去，「那伙计就走开，往墙根上一靠。」
+「大卫·哈勒姆！」比克斯比太太嚷起来，「这是一句彻头彻尾的*瞎话*。你根本没跟谁说过话，还有——还有——谁都知道俺比你大不过四岁。」
+「这个嘛，你瞧，波莉，」她兄弟用一种把人气个半死的圆滑腔调答道，「那伙计跟俺们不熟，他不过照表面下断语。」
+波莉姑妈向约翰求援：「他够不够——够——俺都说不上来什么！」
+「我真不明白你怎么跟他过活。」约翰笑着说。
+卡勒姆太太脸上浮着一层浅笑，像是知道眼前有什么可乐的事，又拿不准可乐在哪儿。这位寡妇可怜见儿的，多半把什么都当正经。
+「我想打那以后您就不大上戏园子了吧。」她对女主人说。
+「可不，太太，」比克斯比太太重重地说，「你只管信。俺打那回起，想起来就浑身发麻。俺相信，」她一口咬定，「要不是为了俺，戴维是能把那场戏看完的；可是千真万确，辛西·卡勒姆，俺瞧的那一小眼就把俺臊的——到了该上床的时候，俺是摸黑脱的衣裳。」
+大卫仰头大笑。比克斯比太太拿全然的鄙夷望着他。「俺要是忍不住说出一——」她起了个头，「俺就——」
+「哎呀主啊！波莉，」大卫打断她，「出门千万包严实了。你要着了凉，那点怕人笑话的心思再一内攻，你可就真真儿地交代了。」这话得到了它应得的待遇——无人理睬；大卫重新扑向他的饭，说要「补上耽误的工夫」——虽说事实上，讲话讲得最多的一直是他，而且讲的同时，嘴上那另一桩营生也一刻没停。
+有一阵子，席上的话不出添盘添杯添碗的范围。末了，大卫拿刀背和一块面包把盘子刮得干干净净，把它往前一推，叹出一声心满意足的饱嗝——约翰心里也正有同感。
+「俺觉着，小孩都能拿俺耍着玩了。」他说，「底下还有什么，波莉？」
+「有肉馅派，有枫糖奶油印第安布丁，还有冰激凌。」她答道。
+「老天爷！」他叫起来，「俺看俺得去廊子上蹦跶蹦跶了。你觉着怎么样，约翰？
+
+===Original===
+
+I s’pose you got so used to them things at the Eagle ’t you won’t have no stomach fer ’em, eh? Wa’al, fetch ’em along. May ’s well die fer the ole sheep ’s the lamb, but, Polly Bixbee, if you’ve got designs on my life, I may ’s well tell ye right now ’t I’ve left all my prop’ty to the Institution fer Disappinted Hoss Swappers.”
+“That’s putty near next o’ kin, ain’t it?” was the unexpected rejoinder of the injured Polly.
+“Wa’al, scat my —﻿—﻿—!” exclaimed David, hugely amused, “if Polly Bixbee hain’t made a joke! You’ll git yourself into the almanic, Polly, fust thing you know.” Sairy brought in the pie and then the pudding.
+“John,” said David, “if you’ve got a pencil an’ a piece o’ paper handy I’d like to have ye take down a few of my last words ’fore we proceed to the pie an’ puddin’ bus’nis. Any more ‘hoss-redish’ in that bottle?” holding out his glass. “Hi! hi! that’s enough. You take the rest on’t,” which John did, nothing loath.
+David ate his pie in silence, but before he made up his mind to attack the pudding, which was his favorite confection, he gave an audible chuckle, which elicited Mrs. Bixbee’s notice.
+“What you gigglin’ ’bout now?” she asked.
+David laughed. “I was thinkin’ of somethin’ I heard up to Purse’s last night,” he said as he covered his pudding with the thick cream sauce. “Amri Shapless has ben gittin’ married.”
+“Wa’al, I declare!” she exclaimed. “That ole shack! Who in creation could he git to take him?”
+“Lize Annis is the lucky woman,” replied David with a grin.
+“Wa’al, if that don’t beat all!” said Mrs. Bixbee, throwing up her hands, and even from Mrs. Cullom was drawn a “Well, I never!”
+“Fact,” said David, “they was married yestidy forenoon. Squire Parker done the job. Dominie White wouldn’t have nothin’ to do with it!”
+“Squire Parker ’d ortter be ’shamed of himself,” said Mrs. Bixbee indignantly.
+“Don’t you think that trew love had ought to be allowed to take its course?” asked David with an air of sentiment.
+“I think the squire’d ortter be ’shamed of himself,” she reiterated. “S’pose them two old skinamulinks was to go an’ have children?”
+“Polly, you make me blush,” protested her brother. “Hain’t you got no respect fer the holy institution of matrimuny?﻿—and﻿—at cet’ry?” he added, wiping his whole face with his napkin.
+“Much as you hev, I reckon,” she retorted.
+
+===Chinese===
+
+俺想你在这雄鹰客栈把这些玩意儿吃惯了，怕是见了就饱，嗯？这个嘛，端上来吧。反正为老绵羊死不比为羊羔死强。不过波莉·比克斯比，你要是存心谋害俺的性命，俺这会儿就不妨告诉你：俺的全部家当都遗赠给『落空马贩子收容所』了。」
+「那可真算得上顶近的近亲了，是不是？」受了委屈的波莉冷不丁回敬一句。
+「哎呀俺的——！」大卫大叫，乐不可支，「波莉·比克斯比居然说了句笑话！波莉，当心点儿，回头一不留神就上历书了。」赛丽端进派，又端进布丁。
+「约翰，」大卫说，「你要手边有铅笔有纸，趁俺们动手办派和布丁的正事之前，俺想请你记下几句俺的临终遗言。那瓶『马辣根』还有没有？」他把杯子递出去。「喎！喎！够了。剩下的你都包了。」约翰照办，正中下怀。
+大卫闷头吃他的派，可还没等他下决心向布丁进攻——那是他的心头好——就先嘿嘿笑出了声，引得比克斯比太太注意。
+「你这会儿又乐什么？」她问。
+大卫笑了。「俺想起昨晚在珀斯铺子听来的一桩事，」他一边往布丁上浇稠奶油沙司一边说，「阿姆里·沙普利斯娶媳妇了。」
+「哎呀，真是！」她叫起来，「那么个老骨头！天底下谁能看得上他呀？」
+「莱兹·安妮丝就是那位有福气的女人。」大卫咧着嘴答。
+「这个嘛，这可真是天下奇了！」比克斯比太太两手一拍，连卡勒姆太太都漏出一句「哎，从没听说！」
+「真事儿，」大卫说，「昨儿前半晌成的亲。帕克法官办的。怀特牧师说什么也不沾手！」
+「帕克法官就该自个儿臊得慌。」比克斯比太太愤愤然。
+「难道您不觉得，真心相爱就该任它自奔前程么？」大卫一脸多情地问。
+「俺觉得那法官就该臊得慌。」她重申。「要是那两个老不正经的再去养出一窝孩子来呢？」
+「波莉，你说得俺都脸红了，」她兄弟抗议，「你对婚姻这个神圣制度就一点儿也不敬重么？——还有——还有诸如此类？」他补一句，拿餐巾把整张脸抹了一遍。
+「跟你差不多吧，俺想。」她回敬。
+
+===Original===
+
+“Of all the amazin’ things in this world, the amazinist to me is the kind of people that gits married to each other in gen’ral; but this here performence beats ev’rything holler.”
+“Amri give a very good reason for’t,” said David with an air of conviction, and then he broke into a laugh.
+“Ef you got anythin’ to tell, tell it,” said Mrs. Bixbee impatiently.
+“Wa’al,” said David, taking the last of his pudding into his mouth, “if you insist on’t, painful as ’tis. I heard Dick Larrabee tellin’ ’bout it. Amri told Dick day before yestiday that he was thinkin’ of gettin’ married, an’ ast him to go along with him to Parson White’s an’ be a witniss, an’ I reckon a kind of moral support. When it comes to moral supportin’,” remarked David in passing, “Dick’s as good ’s a professional, an’ he’d go an’ see his gran’mother hung sooner ’n miss anythin’, an’ never let his cigar go out durin’ the performence. Dick said he congratilated Am on his choice, an’ said he reckoned they’d be putty ekally yoked together, if nothin’ else.”
+Here David leaned over toward Aunt Polly and said, protestingly, “Don’t gi’ me but jest a teasp’nful o’ that ice cream. I’m so full now ’t I can’t hardly reach the table.” He took a taste of the cream and resumed: “I can’t give it jest as Dick did,” he went on, “but this is about the gist on’t. Him, an’ Lize, an’ Am went to Parson White’s about half after seven o’clock an’ was showed into the parler, an’ in a minute he come in, an’ after sayin’ ‘Good evenin’ ’ all ’round, he says, ‘Well, what c’n I do for ye?’ lookin’ at Am an’ Lize, an’ then at Dick.
+“ ‘Wa’al,’ says Am, ‘me an’ Mis’ Annis here has ben thinkin’ fer some time as how we’d ought to git married.’
+“ ‘*Ought* to git married?’ says Parson White, scowlin’ fust at one an’ then at t’other.
+“ ‘Wa’al,’ says Am, givin’ a kind o’ shuffle with his feet, ‘I didn’t mean *ortter* exac’ly, but jest as *well*﻿—kinder comp’ny,’ he says. ‘We hain’t neither on us got nobody, an’ we thought we might ’s well.’
+“ ‘What have you got to git married on?’ says the dominie after a minute. ‘Anythin’?’ he says.
+“ ‘Wa’al,’ says Am, droppin’ his head sideways an’ borin’ into his ear ’ith his middle finger, ‘I got the promise mebbe of a job o’ work fer a couple o’ days next week.’ ‘H’m’m’m,’ says the dominie, lookin’ at him. ‘Have *you* got anythin’ to git married on?’ the dominie says, turnin’ to Lize.
+
+===Chinese===
+
+「天底下叫人称奇的事里头，顶顶叫俺称奇的，就是一般说来什么样的人跟什么样的人配对儿；可这一出，赛过古往今来一切。」
+「阿姆里说得倒有个顶好的理由。」大卫一脸深信不疑，随即自己笑开了。
+「有什么话你就说。」比克斯比太太不耐烦了。
+「这个嘛，」大卫说着，把最后一口布丁送进嘴，「你们非要听，痛是痛了点儿，俺也说。俺是听迪克·拉腊比讲的。前天，阿姆里跟迪克说他想成家，请迪克一块儿上怀特牧师那儿当个见证——俺想也算个道义后盾。论道义后盾，」大卫顺口评了一句，「迪克抵得上个行家；他自个儿祖母上绞刑他也要赶去瞧，绝不叫这场热闹错过，而且全程雪茄都不带灭的。迪克说，他恭喜阿姆挑得好，还说俺估摸着你们俩套在一副轭上正般配——旁的不敢说。」
+说到这儿，大卫朝波莉姑妈欠过身去，抗议似的说：「冰激凌就给俺一小茶匙。俺这会儿撑得都快够不着桌子了。」他尝了一口冰激凌，接着讲：「俺学不来迪克的原话，」他说，「大意是这么个事儿：他，莱兹，阿姆，七点半上怀特牧师家，给让进客厅，没一分钟牧师进来了，跟大伙儿挨个道了晚上好，说：『好，俺能为您效什么劳？』眼睛瞧瞧阿姆和莱兹，又瞧瞧迪克。
+「『这个嘛，』阿姆说，『俺和这位安妮丝太太寻思有些日子了，俺们该怎么成个家。』
+「『*该*成家？』怀特牧师说，眉头先皱向这个，又皱向那个。
+「『这个嘛，』阿姆说，两只脚磨蹭了一下，『俺不是说的「该」，是说「不妨」——做个伴儿，』他说。『俺们俩都是没个人的人，俺们寻思着不妨就那么办。』
+「『你们拿什么成家？』牧师过了一分钟说。『有点儿什么没有？』他说。
+「『这个嘛，』阿姆说，脑袋歪到一边，中指抠着耳朵眼儿，『俺兴许扒拉着个活儿，下礼拜干两天。』『嗯——』牧师瞧着他说。『*你*拿什么成家？』牧师转过脸问莱兹。
+
+===Original===
+
+‘I’ve got ninety cents comin’ to me fer some work I done last week,’ she says, wiltin’ down onto the sofy an’ beginnin’ to snivvle. Dick says that at that the dominie turned round an’ walked to the other end of the room, an’ he c’d see he was dyin’ to laugh, but he come back with a straight face.
+“ ‘How old air you, Shapless?’ he says to Am. ‘I’ll be fifty-eight or mebbe fifty-nine come next spring,’ says Am.
+“ ‘How old air *you*?’ the dominie says, turnin’ to Lize. She wriggled a minute an’ says, ‘Wa’al, I reckon I’m all o’ thirty,’ she says.”
+“All o’ thirty!” exclaimed Aunt Polly. “The woman ’s most ’s old ’s I be.”
+David laughed and went on with, “Wa’al, Dick said at that the dominie give a kind of a choke, an’ Dick he bust right out, an’ Lize looked at him as if she c’d eat him. Dick said the dominie didn’t say anythin’ fer a minute or two, an’ then he says to Am, ‘I suppose you c’n find somebody that’ll marry you, but I cert’inly won’t, an’ what possesses you to commit such a piece o’ folly,’ he says, ‘passes my understandin’. What earthly reason have you fer wantin’ to marry? On your own showin’,’ he says, ‘neither one on you ’s got a cent o’ money or any settled way o’ gettin’ any.’
+“ ‘That’s jest the very reason,’ says Am, ‘that’s jest the *very reason*. I hain’t got nothin’, an’ Mis’ Annis hain’t got nothin’, an’ we figured that we’d jes’ better git married an’ settle down, an’ make a good home fer us both,’ an’ if that ain’t good reasonin’,” David concluded, “I don’t know what is.”
+“An’ be they actially married?” asked Mrs. Bixbee, still incredulous of anything so preposterous.
+“So Dick says,” was the reply. “He says Am an’ Lize come away f’m the dominie’s putty down in the mouth, but ’fore long Amri braced up an’ allowed that if he had half a dollar he’d try the squire in the mornin’, an’ Dick let him have it. I says to Dick, ‘You’re out fifty cents on that deal,’ an’ he says, slappin’ his leg, ‘I don’t give a dum,’ he says; ‘I wouldn’t ’a’ missed it fer double the money.’ ”
+Here David folded his napkin and put it in the ring, and John finished the cup of clear coffee which Aunt Polly, rather under protest, had given him. Coffee without cream and sugar was incomprehensible to Mrs. Bixbee.
+
+===Chinese===
+
+『俺上礼拜干的活儿，还有九毛钱没结呢。』她说，人蔫到沙发上，抽抽搭搭起来。迪克说，牧师听了这话，转身走到屋子那一头去，瞧得出他憋笑憋得要命，可他绷着脸走回来了。
+「『你多大岁数了，沙普利斯？』他问阿姆。『到来年开春，俺就五十八，兴许五十九了。』阿姆说。
+「『*你*多大？』牧师又转向莱兹。她扭捏了一会儿，说：『这个嘛，俺想俺足足三十了。』她说。」
+「足足三十！」波莉姑妈叫起来，「这女人比俺也小不了几岁嘛。」
+大卫笑着往下讲：「这个嘛，迪克说，牧师听到这儿哽了那么一下，迪克自个儿可绷不住笑出了声，莱兹瞧他的那眼色，活像要生吞了他。迪克说，牧师有一两分钟没言语，然后他对阿姆说：『俺想你总能寻着个肯给你们证婚的，可俺是断断不肯的。什么迷了心窍，叫你们干这么一桩傻事，』他说，『俺实在想不通。你们要成家，究竟图个什么正当理由？照你们自己招的，』他说，『你们俩谁手里都没有一个大子儿，也没个稳当的进项。』
+「『那正是缘由所在，』阿姆说，『正是*那个缘由*。俺什么都没有，安妮丝太太什么都没有，俺们一合计，干脆成了家安顿下来，给俺俩好好立个门户。』——这要不算好理由，」大卫总结道，「俺不知道什么才算。」
+「他们真真儿成亲了？」比克斯比太太问，对这么桩荒唐事还是不能信。
+「迪克这么说。」对方答。「他说阿姆和莱兹从牧师家出来的时候耷拉着脑袋，可不大会儿阿姆里又支棱起来，说手头要有半个银元，明儿一早就去找法官试试，迪克就借给了他。俺跟迪克说：『你这笔买卖折了五毛。』他一拍大腿说：『俺管它呢，』他说；『多给一倍俺也不换这场热闹。』」
+说到这儿，大卫叠好餐巾，套进环里；约翰也喝完了那杯清咖啡——波莉姑妈给他倒的时候可是老大不情愿。不放奶油不放糖的咖啡，比克斯比太太实在没法理解。
+
+## XXV / 二十五
+===Original===
+
+Two or three days after Christmas John was sitting in his room in the evening when there came a knock at the door, and to his “Come in” there entered Mr. Harum, who was warmly welcomed and entreated to take the big chair, which, after a cursory survey of the apartment and its furnishings, he did, saying, “Wa’al, I thought I’d come in an’ see how Polly’d got you fixed; whether the baskit [casket?] was worthy of the jew’l, as I heard a feller say in a theater once.”
+“I was never more comfortable in my life,” said John. “Mrs. Bixbee has been kindness itself, and even permits me to smoke in the room. Let me give you a cigar.”
+“Heh! You got putty well ’round Polly, I reckon,” said David, looking around the room as he lighted the cigar, “an’ I’m glad you’re comf’table﻿—I reckon ’tis a shade better ’n the Eagle,” he remarked, with his characteristic chuckle.
+“I should say so,” said John emphatically, “and I am more obliged than I can tell you.”
+“All Polly’s doin’s,” asserted David, holding the end of his cigar critically under his nose. “That’s a trifle better article ’n I’m in the habit of smokin’,” he remarked.
+“I think it’s my one extravagance,” said John semi-apologetically, “but I don’t smoke them exclusively. I am very fond of good tobacco, and﻿—”
+“I understand,” said David, “an’ if I had my life to live over agin, knowin’ what I do now, I’d do diff’rent in a number o’ ways. I often think,” he proceeded, as he took a pull at the cigar and emitted the smoke with a chewing movement of his mouth, “of what Andy Brown used to say. Andy was a curious kind of a customer ’t I used to know up to Syrchester. He liked good things, Andy did, an’ didn’t scrimp himself when they was to be had﻿—that is, when he had the go-an’-fetch-it to git ’em with. He used to say, ‘Boys, whenever you git holt of a ten-dollar note you want to git it *into* ye or *onto* ye jest ’s quick ’s you kin. We’re here today an’ gone to-morrer,’ he’d say, ‘an’ the’ ain’t no pocket in a shroud,’ an’ I’m dum’d if I don’t think sometimes,” declared Mr. Harum, “that he wa’n’t very fur off neither. ’T any rate,” he added with a philosophy unexpected by his hearer, “ ’s I look back, it ain’t the money ’t I’ve spent fer the good times ’t I’ve had ’t I regret; it’s the good times ’t I might ’s well ’ve had an’ didn’t.
+
+===Chinese===
+
+圣诞节过后两三天，一天晚上约翰正坐在自己房里，门上响起叩门声；他应了声「请进」，进来的是哈勒姆先生。约翰热络地迎他，请他坐那把大椅子。大卫把这屋子连同陈设草草扫了一眼，也就坐下了，说：「这个嘛，俺想进来瞧瞧，波莉把你安顿得怎么样；那匣子配不配得上那颗珠子——有回在戏园子里听一个伙计这么说的。」
+「我这辈子从没这么舒坦过，」约翰说，「比克斯比太太就是好心的化身，还准我在屋里抽烟呢。来支雪茄。」
+「嘿！你把波莉哄得够圆全的，俺看。」大卫说着，一边点雪茄一边四下打量。「你住得舒坦俺就高兴——俺寻思比雄鹰客栈强那么一星半点儿。」他带着他那标志性的嘿嘿一笑评了一句。
+「岂止一星半点儿，」约翰重重的语气，「我感激到什么份上，嘴上说不出。」
+「全是波莉的手笔。」大卫一口咬定，把雪茄头端端正正搁到鼻子底下品了品。「这货色比俺平日抽的略高一档。」他说。
+「我想这是我唯一铺张的地方，」约翰半带歉意地说，「不过我也不是光抽这种。我就是喜好好烟丝，还有——」
+「俺明白，」大卫说，「俺这辈子要是能从头再过一遍，又带着俺如今这点明白，好多事俺会换个别样办法。俺常常想起，」他吸了一口雪茄，嘴里嚼着似的把烟吐出来，「安迪·布朗常说的话。安迪是个顶古怪的角儿，俺从前在瑟切斯特认得的。他喜好好东西，安迪就喜好，赶上买得起也决不亏待自个儿——就是说，兜里趁那个「去把它拿来」的时候。他常说：『小子们，什么时候攥住一张十块的票子，就赶紧叫它*进*了肚，或者*上*了身。今儿在世上，明儿就没了，』他说，『寿衣上可没缝口袋。』俺敢说，有时候俺真觉得他这话不算离谱。」哈勒姆先生宣称。「反正，」他添了一句，透出一股听者始料未及的哲理，「回头一看，俺为那些痛快日子花掉的钱，俺不心疼；俺心疼的是那些不花钱也照样能痛快、却白白放过去的日子。
+
+===Original===
+
+I’m inclined to think,” he remarked with an air of having given the matter consideration, “that after Adam an’ Eve got bounced out of the gard’n they kicked themselves as much as anythin’ fer not havin’ cleaned up the hull tree while they was about it.”
+John laughed and said that that was very likely among their regrets.
+“Trouble with me was,” said David, “that till I was consid’able older ’n you be I had to scratch grav’l like all possessed, an’ it’s hard work now sometimes to git the idee out of my head but what the money’s wuth more ’n the things. I guess,” he remarked, looking at the ivory-backed brushes and the various toilet knickknacks of cut-glass and silver which adorned John’s bureau, and indicating them with a motion of his hand, “that up to about now you ben in the habit of figurin’ the other way mostly.”
+“Too much so, perhaps,” said John; “but yet, after all, I don’t think I am sorry. I wouldn’t spend the money for those things now, but I am glad I bought them when I did.”
+“Jess so, jess so,” said David appreciatively. He reached over to the table and laid his cigar on the edge of a book, and, reaching for his hip pocket, produced a silver tobacco box, at which he looked contemplatively for a moment, opening and shutting the lid with a snap.
+“There,” he said, holding it out on his palm, “I was twenty years makin’ up my mind to buy that box, an’ to this day I can’t bring myself to carry it all the time. Yes, sir, I wanted that box fer twenty years. I don’t mean to say that I didn’t spend the wuth of it foolishly times over an’ agin, but I couldn’t never make up my mind to put that amount o’ money into that pertic’ler thing. I was alwus figurin’ that some day I’d have a silver tobacco box, an’ I sometimes think the reason it seemed so extrav’gant, an’ I put it off so long, was because I wanted it so much. Now I s’pose you couldn’t understand that, could ye?”
+“Yes,” said John, nodding his head thoughtfully, “I think I can understand it perfectly,” and indeed it spoke pages of David’s biography.
+“Yes, sir,” said David, “I never spent a small amount o’ money but one other time an’ got so much value, only I alwus ben kickin’ myself to think I didn’t do it sooner.”
+“Perhaps,” suggested John, “you enjoyed it all the more for waiting so long.”
+“No,” said David, “it wa’n’t that﻿—I dunno﻿—‘t was the feelin’ ’t I’d got there at last, I guess.
+
+===Chinese===
+
+俺还琢磨，」他一副把这事掂量过的神气，「亚当和夏娃叫人轰出园子以后，最捶胸顿足的一条，八成是悔恨当初没趁手续把那棵树整个儿摘利索。」
+约翰笑了，说在他们俩的悔恨单子上，这一条多半有名。
+「俺的难处是，」大卫说，「长到你这么大——还大不小的一阵子，俺都跟拚了命似的扒挠石子儿，如今有时候还扭转不过来一个念头：总觉得钱比钱买的东西金贵。俺猜，」他望着约翰衣柜上那些象牙背的刷子，还有切玻璃和银子的梳妆小零碎，抬手一一点，「到眼下为止，你算账多半是倒过来算的。」
+「只怕算得太倒过来了，」约翰说，「不过话说回来，我不觉得后悔。那些东西搁现在我不会再买了，可我高兴当初买了。」
+「正是，正是。」大卫深以为然。他探身到桌上，把雪茄搁在一本书的边儿上，伸手摸后裤兜，掏出一只银烟盒来，若有所思地端详了一会儿，啪嗒啪嗒地开合盒盖。
+「喏，」他摊开手掌托着它，「俺足足二十年才拿定主意买这只盒子，到今儿个也没狠下心天天带在身上。是这么回事，先生，俺惦记这盒子惦记了二十年。不是说这些年里俺没把它的钱十倍百倍地胡花掉过，可就是下不了决心，把那么一大笔搁在这一件东西上。俺老盘算着，早晚有一天俺要有一只银烟盒；俺有时候寻思，它之所以显得那么奢靡、俺一拖再拖，就因为俺太稀罕它了。这个你不会明白的，会吗？」
+「会，」约翰若有所思地点头，「我看我完全明白。」——这话也确实把大卫的传记写出了厚厚一册。
+「是，先生，」大卫说，「俺这辈子就一回，花一小笔钱换回这么大的值；只是俺老骂自个儿，怎么不早点儿下手。」
+「也许，」约翰试着说，「正等了那么久，才格外受用。」
+「不，」大卫说，「倒不是那个——俺说不清——俺想，是那种「总算熬到头了」的感觉。
+
+===Original===
+
+Fur’s waitin’ fer things is concerned, the’ is such a thing as waitin’ too long. Your appetite’ll change mebbe. I used to think when I was a youngster that if ever I got where I c’d have all the custard pie I c’d eat that’d be all ’t I’d ask fer. I used to imagine bein’ baked into one an’ eatin’ my way out. Nowdays the’s a good many things I’d sooner have than custard pie, though,” he said with a wink, “I gen’ally do eat two pieces jest to please Polly.”
+John laughed. “What was the other thing?” he asked.
+“Other thing I once bought?” queried David. “Oh, yes, it was the fust hoss I ever owned. I give fifteen dollars fer him, an’ if he wa’n’t a dandy you needn’t pay me a cent. Crowbait wa’n’t no name fer him. He was stun blind on the off side, an’ couldn’t see anythin’ in pertic’ler on the nigh side﻿—couldn’t get nigh ’nough, I reckon﻿—an’ had most ev’rythin’ wrong with him that c’d ail a hoss; but I thought he was a thoroughbred. I was ’bout seventeen year old then, an’ was helpin’ lock-tender on the Erie Canal, an’ when the’ wa’n’t no boat goin’ through I put in most o’ my time cleanin’ that hoss. If he got through ’th less ’n six times a day he got off cheap, an’ once I got up an’ give him a little attention at night. Yes, sir, if I got big money’s wuth out o’ that box it was mostly a matter of feelin’; but as fur ’s that old plugamore of a hoss was concerned, I got it both ways, for I got my fust real start out of his old carkiss.”
+“Yes?” said John encouragingly.
+“Yes, sir,” affirmed David, “I cleaned him up, an’ fed him up, an’ almost got ’im so’st he c’d see enough out of his left eye to shy at a load of hay close by; an’ fin’ly traded him off fer another record-breaker an’ fifteen dollars to boot.”
+“Were you as enthusiastic over the next one as the first?” asked John, laughing.
+“Wa’al,” replied David, relighting his temporarily abandoned cigar against a protest and proffer of a fresh one﻿—“wa’al, he didn’t lay holt on my affections to quite the same extent. I done my duty by him, but I didn’t set up with him nights. You see,” he added with a grin, “I’d got some used to bein’ a hoss owner, an’ the edge had wore off some.” He smoked for a minute or two in silence, with as much apparent relish as if the cigar had not been stale.
+“Aren’t you going on?” asked John at last.
+
+===Chinese===
+
+要说等东西，世上就有「等过了头」这一说。人的口味会变，兴许。俺小时候总想，哪天俺能蛋奶派管够，那就别无所求了。俺常想入非非，把自个儿烤进一只派里，一路吃出条道来。如今，比蛋奶派要紧的东西多了去了——不过，」他挤挤眼，「为了叫波莉高兴，俺一般还是吃两块。」
+约翰笑了。「另一回是什么？」他问。
+「另一回买的东西？」大卫问。「哦，是了，是俺头一匹自个儿的马。俺花十五块买的；他若不是一匹百里挑一的骏马，你一个子儿也不用给俺。说他垮得只剩个架子，那还是客气话。他外侧那只眼全瞎，里侧那只也瞧不大清什么——大抵是凑不近去瞧——浑身上下，凡是马能犯的毛病他一样不落；可俺当他是一匹纯血马。俺那年十七岁上下，在伊利运河上帮人看守船闸，没船过闸的工夫，俺全搭在刷洗那匹马上。一天不到六遍他就别想蒙混，有一回俺夜里还爬起来伺候了他一气。是这么回事，先生，那盒子要是值回票价，多半值在心上；可论那匹老蹩脚马，俺是两头都赚了——俺真正的头一脚，就是从他那把老骨头里挣出来的。」
+「哦？」约翰鼓励地问下去。
+「是，先生，」大卫证实，「俺把他刷洗、把他喂起来，末了差不多把他调教到，左眼能瞅见跟前的一车干草好打个惊闪；后来把他倒腾出去，换来另一匹破纪录的神驹，外加十五块钱。」
+「第二匹你还像头一匹那么痴吗？」约翰笑着问。
+「这个嘛，」大卫答道，顾不上约翰的抗议和递来的新雪茄，把撂下的雪茄重新点上——「这个嘛，他对俺心口的抓拢，就没那么深了。俺对他尽了本分，可没再整宿守着他。你瞧，」他咧嘴一乐，「俺多少习惯了当马主，那股新劲儿磨掉了几分。」他闷头抽了一两分钟，滋滋有味，全不像那雪茄已经走了味。
+「不往下讲了？」约翰终于问。
+
+===Original===
+
+“Wa’al,” he replied, pleased with his audience, “I c’d go on, I s’pose, fast enough an’ fur enough, but I don’t want to tire ye out. I reckon you never had much to do with canals?”
+“No,” said John, smiling, “I can’t say that I have, but I know something about the subject in a general way, and there is no fear of your tiring me out.”
+“All right,” proceeded David. “As I was sayin’, I got another equine wonder an’ fifteen dollars to boot fer my old plug, an’ it wa’n’t a great while before I was in the hoss bus’nis to stay. After between two an’ three years I had fifty or sixty hosses an’ mules, an’ took all sorts of towin’ jobs. Then a big towin’ concern quit bus’nis, an’ I bought their hull stock an’ got my money back three four times over, an’ by the time I was about twenty-one I had got ahead enough to quit the canal an’ all its works fer good, an’ go into other things. But there was where I got my livin’ after I run away f’m Buxton Hill. Before I got the job of lock-tendin’ I had made the trip to Albany an’ back twice﻿—‘walkin’ my passage,’ as they used to call it, an’ I made one trip helpin’ steer, so ’t my canal experience was putty thorough, take it all ’round.”
+“It must have been a pretty hard life,” remarked John.
+David took out his penknife and proceeded to impale his cigar upon the blade thereof. “No,” he said, to John’s proffer of the box, “this’ll last quite a spell yet. Wa’al,” he resumed after a moment, in reply to John’s remark, “viewin’ it all by itself, it *was* a hard life. A thing is hard though, I reckon, because it’s harder ’n somethin’ else, or you think so. Most things go by comparin’. I s’pose if the gen’ral run of trotters never got better ’n three ’n a half that a hoss that c’d do it in three ’d be fast, but we don’t call ’em so nowdays. I s’pose if at that same age you’d had to tackle the life you’d ’a’ found it hard, an’ the’ was hard things about it﻿—trampin’ all night in the rain, fer instance; sleepin’ in barns at times, an’ all that; an’ once the cap’n o’ the boat got mad at somethin’ an’ pitched me head over heels into the canal. It was about the close of navigation an’ the’ was a scum of ice. I scrambled out somehow, but he wouldn’t ’a’ cared if I’d ben drownded. He was an exception, though.
+
+===Chinese===
+
+「这个嘛，」他答道，对有这么个听客很是受用，「要讲，俺还讲得快、讲得长，可俺不想把你听腻了。俺猜你跟运河没打过多少交道？」
+「没有，」约翰笑着说，「不敢说有；不过大概齐还知道一点，你尽管讲。我听着不腻。」
+「好嘞，」大卫接着讲，「俺方才说了，那匹老蹩脚换回另一匹马中奇迹，还搭十五块；没多大工夫，俺就在马这个行当里站住了。两三年下来，俺手里有五六十匹马骡，什么拖带的活儿都接。后来一家大的拖运行当关张，俺把他们的存货整个儿盘了过来，本钱翻回来三四倍；到俺二十一岁上下，攒下的家底够俺永远撇下运河和它的一切营生，改做别的去了。可那就是俺从巴克斯顿山跑出来以后的饭碗。得上看闸的差事以前，俺往返奥尔巴尼两趟——一路「用脚挣船票」，那时人这么讲——还有一趟帮着掌舵，所以论运河的阅历，摊开总算，俺是十成的全乎。」
+「那想必是苦日子。」约翰说。
+大卫掏出小折刀，把雪茄戳在刀尖上。「不，」他对约翰递来的雪茄盒摆摆手，「这支还能烧一气。这个嘛，」他顿了顿，回应约翰那句话，「单拿出来看，那*是*苦日子。可东西之所以苦，俺想，是因为它比别的更苦，或是你以为它更苦。万事全靠比。俺寻思，要是寻常的快马都跑不过三分半，那匹三分里跑完的就算飞毛腿；如今俺们就不这么叫了。俺想，那个岁数换你去捱那种日子，你也会叫苦；那日子里也真有苦处——比如整宿蹚雨；有时睡草料棚，这一路的事；还有一回，船老大为什么事动了火，把俺一个倒栽葱扔进运河。那阵子航期快收了，水面上结着层冰碴。俺好歹扑腾上来；俺要是淹死了，他也不会放在心上。不过他是个例外。
+
+===Original===
+
+The canalers was a rough set in gen’ral, but they averaged fer disposition ’bout like the ord’nary run o’ folks; the’ was mean ones an’ clever ones; them that would put upon ye, an’ them that would treat ye decent. The work was hard an’ the grub wasn’t alwus much better ’n what you﻿—he, he, he!﻿—what you ben gettin’ at the Eagle” (John was now by the way of rather relishing jokes on that subject); “but I hadn’t ben raised in the lap o’ luxury﻿—not to any consid’able extent﻿—not enough to stick my nose up much. The men I worked fer was rough, an’ I got my share of cusses an’ cuffs, an’ once in a while a kick to keep up my spirit of perseverance; but, on the hull, I think I got more kindness ’n I did at home (leavin’ Polly out), an’ as fer gen’ral treatment, none on ’em c’d come up to my father, an’ wuss yet, my oldest brother ’Lish. The cap’n that throwed me overboard was the wust, but alongside o’ ’Lish he was a forty hosspower angil with a hull music store o’ harps; an’ even my father c’d ’a’ given him cards an’ spades; an’ as fer the victuals” (here David dropped his cigar end and pulled from his pocket the silver tobacco box)﻿—“as fer the victuals,” he repeated, “they mostly averaged up putty high after what I’d ben used to. Why, I don’t believe I ever tasted a piece of beefsteak or roast beef in my life till after I left home. When we had meat at all it was pork﻿—boiled pork, fried pork, pigs’ liver, an’ all that, enough to make you ’shamed to look a pig in the face﻿—an’ fer the rest, potatoes, an’ duff, an’ johnnycake, an’ meal mush, an’ milk emptins bread that you c’d smell a mile after it got cold. With ’leven folks on a small farm nuthin’ c’d afford to be eat that c’d be sold, an’ ev’rythin’ that couldn’t be sold had to be eat. Once in a while the’ ’d be pie of some kind, or gingerbread; but with ’leven to eat ’em I didn’t ever git more ’n enough to set me hankerin’.”
+“I must say that I think I should have liked the canal better,” remarked John as David paused. “You were, at any rate, more or less free﻿—that is, comparatively, I should say.”
+“Yes, sir, I did,” said David, “an’ I never see the time, no matter how rough things was, that I wished I was back on Buxton Hill.
+
+===Chinese===
+
+跑运河的一般是些粗人，可论心性，跟寻常百姓也就打个平均；有刁的也有厚的；有存心踩你的，也有拿你当人的。活计累，伙食也不总比你——嘿嘿嘿——比你在雄鹰客栈吃的强多少（如今约翰对拿这个打趣已经挺受用了）；可俺又不是蜜罐里泡大的——谈不上，差得远——不够俺翘鼻子的。俺伺候的东家粗鲁，俺挨的骂、吃的耳刮子一样不缺，偶尔还饶一脚，好维持俺坚韧不拔的志气；可总的说，俺寻思俺在外头得的善待比在家多（把波莉除开）；论待人，哪个也比不上俺爹——更糟的是俺的大哥伊莱什。那个把俺扔下水的船老大顶坏，可跟伊莱什一比，他是尊四十马力的天使，还白饶一整店的天琴；连俺爹也能让他两招；至于吃的」（说到这儿大卫的雪茄头掉了，他从兜里又掏出那只银烟盒）——「至于吃的，」他重申，「照俺过惯的日子比，他们那儿的伙食平均下来高得没边儿。嗐，俺敢说，离了家以前，俺这辈子没尝过一口牛排或烤牛肉。家里开荤就是猪——煮猪肉、煎猪肉、猪肝，这一路，多到叫你没脸正眼瞧一头猪；再就是土豆、蒸面布丁、玉米饼，还有放凉了一里地外就闻得见的酸奶头老面面包。十一个人的嘴对着一个小农场，能卖钱的就一样不能吃，卖不出去的就都得吃。偶尔有回派，或者姜饼；可十一个人分，俺从来没分到过够解馋的，刚把馋虫勾起来就没了。」
+「我得说，运河那条路我应当更喜欢些。」大卫停下来时约翰说。「至少你们多少是自由的——比较而言，我该说。」
+「是，先生，俺喜欢，」大卫说，「不管日子多糙，俺从来没一回想过要回巴克斯顿山去。
+
+===Original===
+
+I used to want to see Polly putty bad once in a while, an’ used to figure that if I ever growed up to be a man, an’ had money enough, I’d buy her a new pair o’ shoes an’ the stuff fer a dress, an’ sometimes my cal’lations went as fur ’s a gold breastpin; but I never wanted to see none o’ the rest on ’em, an’ fer that matter, I never did. Yes, sir, the old ditch was better to me than the place I was borned in, an’, as you say, I wa’n’t nobody’s slave, an’ I wa’n’t scairt to death the hull time. Some o’ the men was rough, but they wa’n’t cruel, as a rule, an’ as I growed up a little I was putty well able to look out fer myself﻿—wa’al, wa’al (looking at his watch), I guess you must ’a’ had enough o’ my meemores fer one sittin’.”
+“No, really,” John protested, “don’t go yet. I have a little proposal to make to you,” and he got up and brought a bottle from the bottom of the washstand.
+“Wa’al,” said David, “fire it out.”
+“That you take another cigar and a little of this,” holding up the bottle.
+“Got any glasses?” asked David with practical mind.
+“One and a tooth mug,” replied John, laughing. “Glass for you, tooth mug for me. Tastes just as good out of a tooth mug.”
+“Wa’al,” said David, with a comical air of yielding as he took the glass and held it out to John, “under protest, stric’ly under protest﻿—sooner than have my clo’es torn. I shall tell Polly﻿—if I should happen to mention it﻿—that you threatened me with vi’lence. Wa’al, here’s lookin’ at ye,” which toast was drunk with the solemnity which befitted it.
+
+===Chinese===
+
+俺只是隔三差五想波莉想得不行，老盘算着，俺要是长成了个男人，又趁了钱，就给她买双新鞋，扯块衣料，有时候盘算得远了，还想添一枚金胸针；可其余那些人，俺一个也不想再见——说到头来，也真一个没再见。是这么回事，先生，那条老水沟待俺，比俺生养的那个地方强；也像你说的，俺不是谁的奴隶，也不用成天价吓个半死。有些人粗，可照例不狠；俺稍稍长大点儿，也就很能照看自个儿了——这个嘛，这个嘛（看了看表），俺这一屁股陈年账，你一听管够了吧。」
+「不，真的，」约翰拦他，「先别走。我有个小小的提议。」说着起身，从盥洗架底下摸出一瓶酒来。
+「这个嘛，」大卫说，「放马过来。」
+「请您再来一支雪茄，再来一点儿这个。」他举了举酒瓶。
+「有杯子吗？」大卫问，很务实。
+「一只玻璃杯，还有一只漱口杯。」约翰笑着答。「玻璃杯给您，漱口杯归我。漱口杯喝起来滋味一样好。」
+「这个嘛，」大卫接过玻璃杯递向约翰，一脸滑稽的从命相，「俺可是抗议着依从的——总比叫你撕破俺的衣裳强。回头俺要是碰巧跟波莉提起，就说你拿凶器逼俺来着。这个嘛，敬你。」这一杯敬得郑重其事，配得上它该有的分量。
+
+## XXVI / 二十六
+===Original===
+
+The two men sat for a while smoking in silence, John taking an occasional sip of his grog. Mr. Harum had swallowed his own liquor “raw,” as was the custom in Homeville and vicinity, following the potation with a mouthful of water. Presently he settled a little farther down in his chair and his face took on a look of amused recollection.
+He looked up and gave a short laugh. “Speakin’ of canals,” he said, as if the subject had only been casually mentioned, “I was thinkin’ of somethin’.”
+“Yes?” said John.
+“E-up,” said David. “That old ditch f’m Albany to Buffalo was an almighty big enterprise in them days, an’ a great thing fer the prosperity of the State, an’ a good many better men ’n I be walked the ole towpath when they was young. Yes, sir, that’s a fact. Wa’al, some years ago I had somethin’ of a deal on with a New York man by the name of Price. He had a place in Newport where his fam’ly spent the summer, an’ where he went as much as he could git away. I was down to New York to see him, an’ we hadn’t got things quite straightened out, an’ he says to me, ‘I’m goin’ over to Newport, where my wife an’ fam’ly is, fer Sunday, an’ why can’t you come with me,’ he says, ‘an’ stay over till Monday? an’ we c’n have the day to ourselves over this matter?’ ‘Wa’al,’ I says, ‘I’m only down here on this bus’nis, an’ as I left a hen on, up home, I’m willin’ to save the time ’stid of waitin’ here fer you to git back, if you don’t think,’ I says, ‘that it’ll put Mis’ Price out any to bring home a stranger without no notice.’
+“ ‘Wa’al,’ he says, laughin’, ‘I guess she c’n manage fer once,’ an’ so I went along. When we got there the’ was a carriage to meet us, an’ two men in uniform, one to drive an’ one to open the door, an’ we got in an’ rode up to the house﻿—cottige, he called it, but it was built of stone, an’ wa’n’t only about two sizes smaller ’n the Fifth Avenue Hotel. Some kind o’ doin’s was goin’ on, fer the house was blazin’ with light, an’ music was playin’.
+“ ‘What’s on?’ says Price to the feller that let us in.
+“ ‘Sir and Lady somebody ’s dinin’ here tonight, sir,’ says the man.
+“ ‘Damn!’ says Price, ‘I fergot all about the cussed thing. Have Mr. Harum showed to a room,’ he says, ‘an’ serve dinner in my office in a quarter of an hour, an’ have somebody show Mr. Harum there when it’s ready.’
+“Wa’al,” pursued David, “I was showed up to a room.
+
+===Chinese===
+
+两人默默抽了一阵子烟，约翰时不时抿一口他的格罗格酒。哈勒姆先生的酒是「净」着咽下去的——霍姆维尔一带都这个规矩——咽完跟着灌一口水。过了一会儿，他往椅子里又沉了沉，脸上浮起一段回忆出来的笑意。
+他抬起头，短促地笑了一声。「说起运河，」他说，仿佛这题目不过是顺口带出来的，「我想起一桩事。」
+「哦？」约翰说。
+「呃——对，」大卫说。「从奥尔巴尼到水牛城那条老沟，搁当年是天大的事业，是本州兴旺的一件大功，好些比我强的人，年轻时都在那条老纤道上走过。真的，先生，这是实情。这个嘛，多年前我同一个纽约人有过一桩交易，他姓普赖斯。他在纽波特有一处宅子，家里人夏天去住，他自个儿一得空也往那儿跑。我下纽约去见他，事情还没完全谈妥，他就对我说：『这个礼拜天我要去纽波特，内人孩子都在那边，你何不跟我一道去，』他说，『住到礼拜一？这一天工夫咱们正好关起门来办这件事？』『呃，』我说，『我这趟下来就为这件事，家里灶上又坐着一只老母鸡，与其在这儿干等你回去，我倒乐意省下这点工夫——只要你不觉得，』我说，『招呼都不打就把个生人带回家，会不会叫普赖斯太太不自在。』
+『呃，』他笑着说，『我看她这一回总还对付得了，』我就跟着去了。到了那儿，有马车来接，还有两个穿号衣的人，一个赶车，一个开车门，我们上了车，一直驶到宅子跟前——他管它叫「村舍」，可它是石头砌的，也就比第五大道旅馆小着两号。宅子里正有什么事儿，满楼灯火通明，音乐演奏着。
+『今儿是什么事儿？』普赖斯问开门的那家伙。
+『某位爵士和爵士夫人今晚在这儿用膳，先生，』那人说。
+『该死！』普赖斯说，『把这遭瘟的事儿忘得精光。领哈勒姆先生到一间房里去，』他说，『一刻钟后在我书房开饭，饭好了叫人领哈勒姆先生过去。』
+「呃，」大卫接着说，「我就被领到楼上一间房里。
+
+===Original===
+
+The’ was lace coverin’s on the bed pillers, an’ a silk an’ lace spread, an’ more dum trinkits an’ bottles an’ lookin’-glasses ’n you c’d shake a stick at, an’ a bathroom, an’ Lord knows what; an’ I washed up, an’ putty soon one o’ them fellers come an’ showed me down to where Price was waitin’. Wa’al, we had all manner o’ things fer supper, an’ champagne, an’ so on, an’ after we got done, Price says, ‘I’ve got to ask you to excuse me, Harum,’ he says. ‘I’ve got to go an’ dress an’ show up in the drawin’-room,’ he says. ‘You smoke your cigar in here, an’ when you want to go to your room jes’ ring the bell.’
+“ ‘All right,’ I says. ‘I’m ’bout ready to turn in anyway.’ ”
+The narrator paused for a moment. John was rather wondering what it all had to do with the Erie Canal, but he said nothing.
+“Wa’al, next mornin’,” David resumed, “I got up an’ shaved an’ dressed, an’ set ’round waitin’ fer the breakfust bell to ring till nigh on to half-past nine o’clock. Bom-by the’ came a knock at the door, an’ I says, ‘Come in,’ an’ in come one o’ them fellers. ‘Beg pah’din, sir,’ he says. ‘Did you ring, sir?’
+“ ‘No,’ I says, ‘I didn’t ring. I was waitin’ to hear the bell.’
+“ ‘Thank you, sir,’ he says. ‘An’ will you have your breakfust now, sir?’
+“ ‘Where?’ I says.
+“ ‘Oh,’ he says, kind o’ grinnin’, ‘I’ll bring it up here, sir, d’rec’ly,’ he says, an’ went off. Putty soon come another knock, an’ in come the feller with a silver tray covered with a big napkin, an’ on it was a couple of rolls wrapped up in a napkin, a b’iled egg done up in another napkin, a cup an’ saucer, a little chiney coffeepot, a little pitcher of cream, some loaf sugar in a silver dish, a little pancake of butter, a silver knife, two little spoons like what the childern play with, a silver pepper duster an’ salt dish, an’ an orange. Oh, yes, the’ was another contraption﻿—a sort of a chiney wineglass. The feller set down the tray an’ says, ‘Anythin’ else you’d like to have, sir?’
+“ ‘No,’ I says, lookin’ it over, ‘I guess there’s enough to last me a day or two,’ an’ with that he kind o’ turned his face away fer a second or two. ‘Thank you, sir,’ he says. ‘The second breakfust is at half-past twelve, sir,’ an’ out he put.
+
+===Chinese===
+
+床枕头上罩着花边套，床上铺着绸子加花边的床罩，小摆设、瓶子、镜子，多得你数不过来，还有浴室，天知道还有些什么；我洗了一把，不多时一个穿号衣的下来领我到普赖斯等着的地方。呃，晚饭端上来各色各样的东西，香槟等等；吃完了，普赖斯说：『失陪了，哈勒姆，』他说。『我得去换礼服，到客厅里应个景，』他说。『你就在这儿抽雪茄，想回房了就摇铃。』
+『好，』我说。『反正我也差不多该睡了。』」
+说书人顿了一顿。约翰正纳闷这一切同伊利运河有什么相干，却没作声。
+「呃，第二天早上，」大卫接着讲，「我起来刮了脸穿了衣裳，坐着等开早饭的铃响，一直等到九点半都快敲过。过一阵子有人敲门，我说：『进来，』进来的又是那号衣家伙中的一个。『请原谅，先生，』他说。『是您摇铃了么，先生？』
+『没有，』我说，『我没摇铃。我是在等铃响。』
+『谢谢您，先生，』他说。『那么您现在就用早饭么，先生？』
+『在哪儿用？』我说。
+『哦，』他有点儿嘻皮地说，『我这就给您送到这屋里来，先生，』他说着走了。不多时又是一敲，那家伙端着银托盘进来，盘上盖着一块大餐巾；托盘上是两个餐巾裹着的圆面包，一个也用餐巾包着的白煮蛋，一副杯碟，一把瓷的小咖啡壶，一小罐奶油，一银碟方糖，一小饼黄油，一把银刀，两把小孩子过家家似的小匙，一只银胡椒筒和盐碟，还有一只橙子。哦对，还有一样家什——一种瓷质的小酒杯。家伙放下托盘说：『您还要点儿别的什么么，先生？』
+『不用了，』我打量着那托盘说，『我看够我吃一两天的了。』他听了把脸扭开了一两秒钟。『谢谢您，先生，』他说。『第二道早饭十二点半开，先生，』说完就出去了。
+
+===Original===
+
+Wa’al,” David continued, “the bread an’ butter was all right enough, exceptin’ they’d fergot the salt in the butter, an’ the coffee was all right; but when it come to the egg, dum’d if I wa’n’t putty nigh out of the race; but I made up my mind it must be hard-b’iled, an’ tackled it on that idee. Seems t’ amuse ye,” he said with a grin, getting up and helping himself. After swallowing the refreshment, and the palliating mouthful of water, he resumed his seat and his narrative.
+“Wa’al, sir,” he said, “that dum’d egg was about ’s near raw as it was when i’ was laid, an’ the’ was a crack in the shell, an’ fust thing I knowed it kind o’ c’lapsed, an’ I give it a grab, an’ it squirtid all over my pants, an’ the floor, an’ on my coat an’ vest, an’ up my sleeve, an’ all over the tray. Scat my —﻿—﻿—! I looked gen’ally like an ab’lition orator before the war. You never see such a mess,” he added, with an expression of rueful recollection. “I believe that dum’d egg held more ’n a pint.”
+John fairly succumbed to a paroxysm of laughter.
+“Funny, wa’n’t it?” said David dryly.
+“Forgive me,” pleaded John, when he got his breath.
+“Oh, that’s all right,” said David, “but it wa’n’t the kind of emotion it kicked up in my breast at the time. I cleaned myself up with a towel well ’s I could, an’ thought I’d step out an’ take the air before the feller ’d come back to git that tray, an’ mebbe rub my nose in’t.”
+“Oh, Lord!” cried John.
+“Yes, sir,” said David, unheeding, “I allowed ’t I’d walk ’round with my mouth open a spell, an’ git a little air on my stomech to last me till that second breakfust; an’ as I was pokin’ ’round the grounds I come to a sort of arbor, an’ there was Price, smokin’ a cigar.
+“ ‘Mornin’, Harum; how you feelin’?’ he says, gettin’ up an’ shakin’ hands; an’ as we passed the time o’ day, I noticed him noticin’ my coat. You see as they dried out, the egg spots got to showin’ agin.
+“ ‘Got somethin’ on your coat there,’ he says.
+“ ‘Yes,’ I says, tryin’ to scratch it out with my finger nail.
+“ ‘Have a cigar?’ he says, handin’ one out.
+“ ‘Never smoke on an empty stomach,’ I says.
+“ ‘What?’ he says.
+“ ‘Bad fer the ap’tite,’ I says, ‘an’ I’m savin’ mine fer that second breakfust o’ your’n.’
+“ ‘What!’ he says, ‘haven’t you had anythin’ to eat?’ An’ then I told him what I ben tellin’ you.
+
+===Chinese===
+
+「呃，」大卫接着说，「面包黄油倒没什么，只是黄油里忘了搁盐；咖啡也还过得去；可轮到那只蛋，见他的鬼，我差点儿就败下阵来；可我拿定主意它总该是煮老了的，就按这个路数下了手。瞧着好笑是吧，」他咧嘴一笑，站起身又给自己斟了一盅。把那口提神的咽下去，再灌一口压阵的水，他重新落座，重新开讲。
+「呃，先生，」他说，「那只见鬼的蛋，生得跟下下来的时候差不多，壳上又有一道纹；说时迟那时快，它整个儿塌了下去，我一把去抓，它噗地喷射出来，溅了我一裤子，溅了地板，溅了外套和背心，灌进袖筒，糊满托盘。哎呀我的——！我那模样，活像战前的一个废奴演说家。你没见过那么狼狈的场面，」他补一句，一脸懊恼的追忆。「我信那只见鬼的蛋装着不止一品脱。」
+约翰当真败给了一阵狂笑。
+「好笑，是不是？」大卫干巴巴地说。
+「饶了我，」约翰缓过气来，告饶道。
+「哦，没什么，」大卫说，「可它当年在我胸口踢起来的，不是这号感情。我用毛巾把自己好歹收拾了一把，寻思趁那家伙回来收托盘之前——免得他再拿它抹我一鼻子——出去走走透透气。」
+「哦，老天！」约翰喊。
+「是这么回事，先生，」大卫不理会，接着说，「我打算张着嘴溜达一阵，叫肚皮上也过过风，撑到那第二道早饭；我在园子里东逛西逛，走到一座凉棚跟前，普赖斯正在那儿抽雪茄。
+『早上好，哈勒姆；觉得怎么样？』他起身握手说；寒暄的当口，我瞧出他在瞧我的外套。你明白，蛋渍一干，又显出来了。
+『你外套上沾了点什么，』他说。
+『是，』我说，拿指甲去抠。
+『抽支雪茄？』他递过一支来。
+『空着肚子从不抽烟，』我说。
+『什么？』他说。
+『伤胃口，』我说，『我这胃口留着吃你那第二道早饭呢。』
+『什么！』他说，『你还没吃过东西？』于是我就把他当了你，把方才这番话对他说了一遍。
+
+===Original===
+
+Wa’al, sir, fust he looked kind o’ mad an’ disgusted, an’ then he laughed till I thought he’d bust, an’ when he quit he says, ‘Excuse me, Harum, it’s too damned bad; but I couldn’t help laughin’ to save my soul. An’ it’s all my fault too,’ he says. ‘I intended to have you take your breakfust with me, but somethin’ happened last night to upset me, an’ I woke with it on my mind, an’ I fergot. Now you jes’ come right into the house, an’ I’ll have somethin’ got fer you that’ll stay your stomach better ’n air,’ he says.
+“ ‘No,’ I says, ‘I’ve made trouble enough fer one day, I guess,’ an’ I wouldn’t go, though he urged me agin an’ agin. ‘You don’t fall in with the customs of this region?’ I says to him.
+“ ‘Not in that pertic’ler, at any rate,’ he says. ‘It’s one o’ the fool notions that my wife an’ the girls brought home f’m Eurup. I have a good solid meal in the mornin’, same as I alwus did,’ he says.”
+Mr. Harum stopped talking to relight his cigar, and after a puff or two, “When I started out,” he said, “I hadn’t no notion of goin’ into all the highways an’ byways, but when I git begun one thing’s apt to lead to another, an’ you never c’n tell jest where I *will* fetch up. Now I started off to tell somethin’ in about two words, an’ I’m putty near as fur off as when I begun.”
+“Well,” said John, “it’s Saturday night, and the longer your story is the better I shall like it. I hope the second breakfast was more of a success than the first one,” he added with a laugh.
+“I managed to average up on the two meals, I guess,” David remarked. “Wa’al,” he resumed, “Price an’ I set ’round talkin’ bus’nis an’ things till about twelve or a little after, mebbe, an’ then he turned to me an’ kind o’ looked me over an’ says, ‘You an’ me is about of a build, an’ if you say so I’ll send one of my coats an’ vests up to your room an’ have the man take yours an’ clean ’em.’
+“ ‘I guess the’ is ruther more egg showin’ than the law allows,’ I says, ‘an’ mebbe that ’d be a good idee; but the pants caught it the wust,’ I says.
+“ ‘Mine’ll fit ye,’ he says.
+“ ‘What’ll your wife say to seein’ me airifyin’ ’round in your git-up?’ I says. He gin me a funny kind of look. ‘My wife?’ he says. ‘Lord, she don’t know more about my clo’es ’n you do.’ That struck me as bein’ ruther curious,” remarked David. “Wouldn’t it you?”
+“Very,” replied John gravely.
+“Yes, sir,” said David.
+
+===Chinese===
+
+「呃，先生，他起先一副又气又嫌的相，跟着就笑，笑得我以为他要炸开；笑完了他说：『恕罪，哈勒姆，这太糟了；可我忍不住，忍住就没了命。这也全怪我，』他说。『我本打算叫你同我一起吃早饭的，可昨晚出了点事叫我心烦，一觉醒来心里还搁着它，就忘了。你这会儿就跟我进屋，我叫人给你弄点东西，比风顶饿顶得多，』他说。
+『不，』我说，『我这一天惹的麻烦够多了，』任他一劝再劝，我也不肯去。「你们这儿的地方风俗，你倒不入伙？』我问他。
+『至少那一项不入，』他说。『那是内人和姑娘们从欧洲带回来的糊涂讲究。我早上照旧吃一顿结结实实的，』他说。」
+哈勒姆先生停下来点雪茄，抽了两口，说：「我起头的时候，根本没打算一头扎进这些大街小巷；可我一开了头，一件事就爱牵出另一件事，你永远说不准我*到底*会扯到哪儿去。瞧，我本来打算两句话讲完一件事，这会儿离讲完还同才开头时差不多远。」
+「呃，」约翰说，「今儿是礼拜六晚上，你的故事越长我越爱听。但愿那第二道早饭比头一道像样些，」他笑着补一句。
+「两顿饭匀下来，我总还算扯平了，」大卫说。「呃，」他接着讲，「我跟普赖斯坐着谈生意谈闲天，谈到十二点上下，兴许还过一点儿，他朝我转过身来，把我上下打量了一番说：『你我这身量差不多，你要是愿意，我叫人把我一件外套一件背心送你房里去，叫那仆人把你的拿去清理清理。』
+『我看是蛋渍露得比法律许的多了点儿，』我说，『这主意兴许不坏；不过裤子遭得最惨，』我说。
+『我的准合你的身，』他说。
+『你太太瞧见我穿着你这行头四处晃悠，会说什么？』我说。他给了我一个怪有趣的眼色。『我的太太？』他说。『老天，她对我的衣裳，知道得不比你多。』我觉得这有点儿古怪，」大卫说。「你不觉得么？」
+「很觉得，」约翰一本正经地答。
+「就是，先生，」大卫说。
+
+===Original===
+
+“Wa’al, when we went into the eatin’ room the table was full, mostly young folks, chatterin’ an’ laughin’. Price int’duced me to his wife, an’ I set down by him at the other end of the table. The’ wa’n’t nothin’ wuth mentionin’; nobody paid any attention to me ’cept now an’ then a word from Price, an’ I wa’n’t fer talkin’ anyway﻿—I c’d have eat a raw dog. After breakfust, as they called it, Price an’ I went out onto the verandy an’ had some coffee, an’ smoked an’ talked fer an hour or so, an’ then he got up an’ excused himself to write a letter. ‘You may like to look at the papers awhile,’ he says. ‘I’ve ordered the hosses at five, an’ if you like I’ll show you ’round a little.’
+“ ‘Won’t your wife be wantin’ ’em?’ I says.
+“ ‘No, I guess she’ll git along,’ he says, kind o’ smilin’.
+“ ‘All right,’ I says, ‘don’t mind me.’ An’ so at five up come the hosses an’ the two fellers in uniform an’ all. I was lookin’ the hosses over when Price come out. ‘Wa’al, what do you think of ’em?’ he says.
+“ ‘Likely pair,’ I says, goin’ over an’ examinin’ the nigh one’s feet an’ legs. ‘Sore forr’ed?’ I says, lookin’ up at the driver.
+“ ‘A trifle, sir,’ he says, touchin’ his hat.
+“ ‘What’s that?’ says Price, comin’ up an’ examinin’ the critter’s face an’ head. ‘I don’t see anythin’ the matter with his forehead,’ he says. I looked up an’ give the driver a wink,” said David with a chuckle, “an’ he give kind of a chokin’ gasp, but in a second was lookin’ as solemn as ever.
+“I can’t tell ye jes’ where we went,” the narrator proceeded, “but anyway it was where all the nabobs turned out, an’ I seen more style an’ git-up in them two hours ’n I ever see in my life, I reckon. The’ didn’t appear to be no one we run across that, accordin’ to Price’s tell, was wuth under five million, though we may ’a’ passed one without his noticin’; an’ the’ was a good many that run to fifteen an’ twenty an’ over, an’ most on ’em, it appeared, was f’m New York. Wa’al, fin’ly we got back to the house a little ’fore seven. On the way back Price says, ‘The’ are goin’ to be three four people to dinner tonight in a quiet way, an’ the’ ain’t no reason why you shouldn’t stay dressed jest as you are, but if you would feel like puttin’ on evenin’ clo’es (that’s what he called ’em), why I’ve got an extry suit that’ll fit ye to a “tee,” ’ he says.
+“ ‘No,’ I says, ‘I guess I better not.
+
+===Chinese===
+
+「呃，我们进了饭厅，一桌人坐得满满的，多半是年轻人，叽叽喳喳又说又笑。普赖斯把我引见给他太太，我在他身边、桌子那一头坐下了。没什么值得一提的；没人理会我，只有普赖斯时不时搭一句话，再说我也无心说话——我都能生吞一条狗。那顿所谓的早饭之后，我和普赖斯出到游廊上喝了咖啡，抽烟闲谈了个把钟头，随后他起身告便，说要写封信。『你可以看看报，消遣一会儿，』他说。『马我定在五点，你要乐意，我带你稍稍转转。』
+『你太太不会要用马么？』我说。
+『不会，我看她过得去，』他有点儿笑着说。
+『好，』我说，『别管我。』
+于是五点钟，马来了，两个穿号衣的家伙等等全套也来了。我正围着马看，普赖斯出来了。『呃，你看它们怎么样？』他说。
+『像样的一对，』我说着走过去查看近侧那匹的蹄子和腿。『前额发炎了？』我抬头问车夫。
+『有一点儿，先生，』他碰了碰帽檐说。
+『什么？』普赖斯说着凑过来，端详那牲口的脸和头。『我看它脑门儿没什么毛病呀，』他说。我抬头朝车夫挤了挤眼，」大卫呵呵笑着说，「他咾了一口气似的，可一转眼又板得同方才一样庄重。
+我们到底去了哪些地方，我说不真了，」讲的人接着说，「反正净是大财主们出没的地界，那两个钟头里见的排场和行头，我这辈子怕也没见过那么多。照普赖斯的说法，一路碰见的，就没有身家不满五百万的——兴许也漏过去一个，是他没留意；好些位是一千五百万、两千万往上的，而且看样子多半是纽约来的。呃，末了不到七点，我们回到宅子。回来的路上普赖斯说：『今晚有三四位客人便饭，你原样穿这一身也没什么不行的，可你要是想穿上晚装（他是这么叫的），我有一套富余的，管保合身到「毫巅」，』他说。
+『不，』我说，『我看我还是不必吧。
+
+===Original===
+
+I reckon I’d better git my grip an’ go to the hotel. I sh’d be ruther bashful to wear your swallertail, an’ all them folks’ll be strangers,’ I says. But he insisted on’t that I sh’d come to dinner anyway, an’ fin’ly I gin in, an’ thinkin’ I might ’s well go the hull hog, I allowed I’d wear his clo’es; ‘but if I do anythin’ or say anythin’ ’t you don’t like,’ says I, ‘don’t say I didn’t warn ye.’ What would you ’a’ done?” Mr. Harum asked.
+“Worn the clothes without the slightest hesitation,” replied John. “Nobody gave your costume a thought.”
+“They didn’t appear to, fer a fact,” said David, “an’ I didn’t either, after I’d slipped up once or twice on the matter of pockets. The same feller brought ’em up to me that fetched the stuff in the mornin’; an’ the rig was complete﻿—coat, vest, pants, shirt, white necktie, an’, by gum! shoes an’ silk socks, an’, sir, scat my —﻿—﻿—! the hull outfit fitted me as if it was made fer me. ‘Shell I wait on you, sir?’ says the man. ‘No,’ I says, ‘I guess I c’n git into the things; but mebbe you might come up in ’bout quarter of an hour an’ put on the finishin’ touches, an’ here,’ I says, ‘I guess that brand of eggs you give me this mornin’ ’s wuth about two dollars apiece.’
+“ ‘Thank you, sir,’ he says, grinnin’, ‘I’d like to furnish ’em right along at that rate, sir, an’ I’ll be up as you say, sir.’ ”
+“You found the way to *his* heart,” said John, smiling.
+“My experience is,” said David dryly, “that most men’s hearts is located ruther closter to their britchis pockets than they are to their breast pockets.”
+“I’m afraid that’s so,” said John.
+“But this feller,” Mr. Harum continued, “was a putty decent kind of a chap. He come up after I’d got into my togs an’ pulled me here, an’ pulled me there, an’ fixed my necktie, an’ hitched me in gen’ral so’st I wa’n’t neither too tight nor too free, an’ when he got through, ‘You’ll do now, sir,’ he says.
+“ ‘Think I will?’ says I.
+“ ‘Couldn’t nobody look more fit, sir,’ he says, an’ I’m dum’d,” said David, with an assertive nod, “when I looked at myself in the lookin’-glass. I scurcely knowed myself, an’ (with a confidential lowering of the voice) when I got back to New York the very fust hard work I done was to go an’ buy the hull rig-out﻿—an’,” he added with a grin, “strange as it may appear, it ain’t wore out *yit*.”
+
+===Chinese===
+
+我看我还是拎起提包住旅馆去。你那燕尾服我穿着要害臊的，再说满座都是生人，』我说。可他一口咬定要我留下赴宴，末了我让了步；转念一想，索性一竿子到底，我就说要穿他的衣裳；『不过我要是做了什么、说了什么你不中意的，』我说，『可别怪我没打过招呼。』换了你，你怎么着？」哈勒姆先生问。
+「毫不含糊地穿上那身衣裳，」约翰答。「谁也没把你那身行头放在心上。」
+「确实像是没人理会，真真的，」大卫说，「我自己也没理会——只是在口袋的位置上失过一两回手。送衣裳上来的，还是早上端托盘的那个家伙；那身行头是全套的——外套、背心、裤子、衬衫、白领结，还有，好家伙！皮鞋和丝袜，而且，先生，哎呀我的——！整套上身，就像照着我做的。
+『要我伺候您更衣么，先生？』那人问。『不用，』我说，『这几件我还钻得进去；不过过一刻钟你兴许可以上来，替我收收尾；还有，』我说，『今儿早上你那种牌子的鸡蛋，我看一只值两块钱。』
+『谢谢您，先生，』他咧嘴笑着说，『这价钱我乐意一直供下去，先生；我照您说的点儿上来，先生。』」
+「你摸着了通*他*心的那条道，」约翰微笑道。
+「依我的经验，」大卫干巴巴地说，「大多数人的心，长的位置离马裤口袋近些，离胸口口袋远些。」
+「恐怕是这样，」约翰说。
+「不过这一个家伙，」哈勒姆先生接着说，「倒是个不赖的汉子。我钻进行头之后他上来了，把我这儿拽拽，那儿扯扯，替我整了领结，前后一收拾，叫我既不绷得慌也不垮得慌；收拾停当，他说：『您这就算成了，先生。』
+『你看着成？』我说。
+『谁也挑不出更齐整的了，先生，』他说；我对着镜子一照，」大卫斩钉截铁地点点头说，「嘿，见他的鬼。我差点儿不认得自己了；还有（他压低嗓门，透个机密），我一回到纽约，头一件苦差事就是跑去置办了同样的一整套；还有，」他咧嘴一乐，「说来你不信，它*到今天*也没穿破。」
+
+## XXVII / 二十七
+===Original===
+
+“People don’t dress for dinner in Homeville, as a rule, then,” John said, smiling.
+“No,” said Mr. Harum, “when they dress fer breakfust that does ’em fer all three meals. I’ve wore them things two three times when I’ve ben down to the city, but I never had ’em on but once up here.”
+“No?” said John.
+“No,” said David, “I put ’em on *once* to show to Polly how city folks dressed﻿—he, he, he, he!﻿—an’ when I come into the room she set forwud on her chair an’ stared at me over her specs. ‘What on airth!’ she says.
+“ ‘I bought these clo’es,’ I says, ‘to wear when bein’ ent’tained by the fust fam’lies. How do I look?’ I says.
+“ ‘Turn ’round,’ she says. ‘You look f’m behind,’ she says, ‘like a redheaded snappin’ bug, an’ in front,’ she says, as I turned agin, ‘like a reg’lar slinkum. I’ll bet,’ she says, ‘that you hain’t throwed away less ’n twenty dollars on that foolishniss.’ Polly’s a very conserv’tive person,” remarked her brother, “and don’t never imagine a vain thing, as the Bible says, not when she *knows* it, an’ I thought it wa’n’t wuth while to argue the point with her.”
+John laughed and said, “Do you recall that memorable interview between the governors of the two Carolinas?”
+“Nothin’ in the historical lit’riture of our great an’ glorious country,” replied Mr. Harum reverently, “sticks closter to my mind﻿—like a burr to a cow’s tail,” he added, by way of illustration. “Thank you, jest a mouthful.”
+“How about the dinner?” John asked after a little interlude. “Was it pleasant?”
+“Fust rate,” declared David. “The young folks was out somewhere else, all but one o’ Price’s girls. The’ was twelve at the table all told. I was int’duced to all of ’em in the parlor, an’ putty soon in come one of the fellers an’ said somethin’ to Mis’ Price that meant dinner was ready, an’ the girl come up to me an’ took holt of my arm. ‘You’re goin’ to take me out,’ she says, an’ we formed a procession an’ marched out to the dinin’ room. ‘You’re to sit by mammer,’ she says, showin’ me, an’ there was my name on a card, sure enough. Wa’al, sir, that table was a show! I couldn’t begin to describe it to ye.
+
+===Chinese===
+
+「这么说，霍姆维尔这儿的人照例不为正餐换礼服。」约翰笑着说。
+「不，」哈勒姆先生说，「他们要是为早饭穿上了，那一日三餐就全齐了。那种行头俺下城的时候穿过两三回，可在这上头，统共就上身过一回。」
+「哦？」约翰说。
+「不，」大卫说，「俺就穿*一回*，给波莉开开眼，瞧瞧城里人穿得什么样——嘿嘿嘿！——俺一进屋，她就在椅子上往前一欠身，从眼镜上头瞪俺。『这是个什么玩意儿！』她说。
+「『俺买的这身衣裳，』俺说，『是头等人家款待的时候穿的。俺这模样怎么样？』俺说。
+「『转过去。』她说。『你从后头看，』她说，『像只红头磕头虫；打前头看，』俺再转回来时她又说，『一副十足的窝囊相。俺敢打赌，』她说，『你这件蠢玩意儿，少说也扔了二十块钱。』」波莉这个人顶顶持重，」她弟弟评道，「从不妄想虚妄的事——圣经理说的——她*明知*的事上绝不，俺寻思犯不上跟她抬这个杠。」
+约翰笑了，说：「两位卡罗来纳州长那次难忘的会谈，您还记得吗？」
+「俺们这个伟大光荣国家的历史文献里，」哈勒姆先生一脸虔敬地答道，「再没有比那段贴俺心贴得紧的了——跟牛尾巴上的芒刺似的。」他打个比方。「谢谢，就沾一嘴。」
+「那顿晚饭呢？」经过这一小段过场，约翰问。「吃得痛快吗？」
+「头一等，」大卫宣称。「年轻人全上别处去了，就剩普莱斯家姑娘里的一个。满桌一共十二位。先在客厅里把俺一个个引见全了，不大会儿进来一个伙计，跟普莱斯太太咕哝了一句，意思是晚饭齐了，那姑娘就走过来挽住俺的胳膊。『您带俺出去，』她说，于是大伙儿排成一串，开进饭厅。『您坐妈妈旁边，』她说，给俺指了指；果然，那儿一张卡片上写着俺的名儿。这个嘛，先生，那张桌子真叫一个气派！俺跟你都说不利落。
+
+===Original===
+
+The’ was a hull flower garden in the middle, an’ a worked tablecloth; four five glasses of all colors an’ sizes at ev’ry plate, an’ a nosegay, an’ five six diff’rent forks an’ a lot o’ knives, though fer that matter,” remarked the speaker, “the’ wa’n’t but one knife in the lot that amounted to anythin’, the rest on ’em wouldn’t hold nothin’; an’ the’ was three four sort of chiney slates with what they call﻿—the﻿—you ’n me﻿—”
+“Menu,” suggested John.
+“I guess that’s it,” said David, “but that wa’n’t the way it was spelt. Wa’al, I set down an’ tucked my napkin into my neck, an’ though I noticed none o’ the rest on ’em seemed to care, I allowed that ’t wa’n’t *my* shirt, an’ mebbe Price might want to wear it agin ’fore ’twas washed.”
+John put his handkerchief over his face and coughed violently. David looked at him sharply. “Subject to them spells?” he asked.
+“Sometimes,” said John when he recovered his voice, and then, with as clear an expression of innocence as he could command, but somewhat irrelevantly, asked, “How did you get on with Mrs. Price?”
+“Oh,” said David, “nicer ’n a cotton hat. She appeared to be a quiet sort of woman that might ’a’ lived anywhere, but she was dressed to kill﻿—an’ so was the rest on ’em, fer that matter,” he remarked with a laugh. “I tried to tell Polly about ’em afterwuds, an’﻿—he, he, he!﻿—she shut me up mighty quick, an’ I thought myself at the time, thinks I, it’s a good thing it’s warm weather, I says to myself. Oh, yes, Mis’ Price made me feel quite to home, but I didn’t talk much the fust part of dinner, an’ I s’pose she was more or less took up with havin’ so many folks at table; but fin’ly she says to me, ‘Mr. Price was so annoyed about your breakfust, Mr. Harum.’
+“ ‘Was he?’ I says. ‘I was afraid you’d be the one that ’d be vexed at me.’
+“ ‘Vexed with you? I don’t understand,’ she says.
+“ ‘ ’Bout the napkin I sp’iled,’ I says. ‘Mebbe not actially sp’iled,’ I says, ‘but it’ll have to go into the wash ’fore it c’n be used agin.’ She kind o’ smiled, an’ says, ‘Really, Mr. Harum, I don’t know what you are talkin’ about.’
+“ ‘Hain’t nobody told ye?’ I says. ‘Well, if they hain’t they will, an’ I may ’s well make a clean breast on’t. I’m awful sorry,’ I says, ‘but this mornin’ when I come to the egg I didn’t see no way to eat it ’cept to peel it, an’ fust I knew it kind of exploded and daubed ev’rythin’ all over creation.
+
+===Chinese===
+
+桌子正当间儿是一整座花园，桌布上满绣着花；每位跟前四五种杯盏，五颜六色、大大小小，还各有一束小花，五六把不同的叉子、一大把刀子——不过说起来，」讲话的人评了一句，「那一堆刀里就一把顶用，其余的什么都切不住；另外还有三四块瓷板，上头印着他们叫作——那个——你我——」
+「菜单。」约翰提了个词儿。
+「俺想就是，」大卫说，「不过拼法不是那么个拼法。这个嘛，俺坐下，把餐巾往脖领里一掖；虽说俺瞧着旁人好像都不在意，可俺琢磨那衬衣又不是*俺的*，普莱斯兴许还没洗就想再穿一回呢。」
+约翰拿手绢捂住脸，咳了个天翻地覆。大卫锐利地睃他一眼。「常犯这毛病？」他问。
+「有时候。」约翰找回嗓音后说，随即拿出他所能摆出的最清白的表情——只是多少有点文不对题——问道：「您跟普莱斯太太处得怎么样？」
+「哦，」大卫说，「比棉帽还熨帖。她瞧着像一位随处住得下的安静女人，可她那身衣裳穿得能杀人——说起来满桌个个都那样，」他笑着评了一句。「俺后来想学给波莉听——嘿嘿嘿！——她三下两下就把俺堵回去了；俺当时自个儿也寻思，这大热天算件好事，俺跟自个儿说。哦，是了，普莱斯太太叫俺宾至如归，可晚饭前半截俺话不多，俺猜她也多少让满桌的人占去了；可末了她对俺说：『哈勒姆先生，普莱斯先生为您那顿早饭，心里可懊恼了。』
+「『是吗？』俺说。『俺还当要恼，也该您恼俺。』
+「『恼您？俺不明白。』她说。
+「『为俺糟蹋的那块餐巾，』俺说。『兴许还不算真糟蹋，』俺说，『可它不进一趟洗衣房，是没法再上桌了。』她微微一笑，说：『真格的，哈勒姆先生，俺不知道您在说什么。』
+「『没人跟您说过？』俺说。『好吧，没人说过早晚也有人会说，俺索性和盘托出。真是对不住，』俺说，『今儿早上吃到那颗蛋，俺瞧着除了剥壳没法下嘴，谁知一剥，它轰的一家伙，把满世界都炸花了。
+
+===Original===
+
+Yes’m,’ I says, ‘it went *off*, ’s ye might say, like old Elder Maybee’s powder,’ I guess,” said David, “that I must ’a’ ben talkin’ ruther louder ’n I thought, fer I looked up an’ noticed that putty much ev’ry one on ’em was lookin’ our way, an’ kind o’ laughin’, an’ Price in pertic’ler was grinnin’ straight at me.
+“ ‘What’s that,’ he says, ‘about Elder Maybee’s powder?’
+“ ‘Oh, nuthin’ much,’ I says, ‘jest a little supprise party the elder had up to his house.’
+“ ‘Tell us about it,’ says Price. ‘Oh, yes, do tell us about it,’ says Mis’ Price.
+“ ‘Wa’al,’ I says, ‘the’ ain’t much to it in the way of a story, but seein’ dinner must be most through,’ I says, ‘I’ll tell ye all the’ was of it. The elder had a small farm ’bout two miles out of the village,’ I says, ‘an’ he was great on raisin’ chickins an’ turkeys. He was a slow, putterin’ kind of an ole foozle, but on the hull a putty decent citizen. Wa’al,’ I says, ‘one year when the poultry was comin’ along, a family o’ skunks moved onto the premises an’ done so well that putty soon, as the elder said, it seemed to him that it was comin’ to be a ch’ice between the chickin bus’nis an’ the skunk bus’nis, an’ though he said he’d heard the’ was money in it, if it was done on a big enough scale, he hadn’t ben edicated to it, he said, and didn’t take to it *any* ways. So,’ I says, ‘he scratched ’round an’ got a lot o’ traps an’ set ’em, an’ the very next mornin’ he went out an’ found he’d ketched an ole he-one﻿—president of the comp’ny. So he went to git his gun to shoot the critter, an’ found he hadn’t got no powder. The boys had used it all up on woodchucks, an’ the’ wa’n’t nothin’ fer it but to git some more down to the village, an’, as he had some more things to git, he hitched up ’long in the forenoon an’ drove down.’ At this,” said David, “one of the ladies, wife to the judge, name o’ Pomfort, spoke up an’ says, ‘Did he leave that poor creature to suffer all that time? Couldn’t it have been put out of it’s misery some other way?’
+“ ‘Wa’al marm,’ I says, ‘I never happened to know but one feller that set out to kill one o’ them things with a club, an’ *he* put in most o’ *his* time fer a week or two up in the woods *hatin’* himself,’ I says. ‘He didn’t mingle in gen’ral soci’ty, an’ in fact,’ I says, ‘he had the hull road to himself, as ye might say, fer a putty consid’able spell.’
+
+===Chinese===
+
+是了，太太，』俺说，『它是*炸*了，可以说，跟梅比长老那罐火药一个样。』」大卫说，「俺想俺那会儿嗓门儿准比自觉的高，因为一抬头，满桌人差不多个个都在朝这边瞧，还都在笑，普莱斯尤其咧着大嘴冲俺乐。
+「『梅比长老的火药，是怎么回事？』他说。
+「『哦，没什么，』俺说，『长老家里的一场小小的突然惊喜会。』
+「『讲讲，』普莱斯说。『哦，一定讲讲。』普莱斯太太说。
+「『这个嘛，』俺说，『当故事讲没啥可讲的，可眼看饭也快吃完了，』俺说，『俺就把有的都倒出来。长老在村外两里地有个小农场，』俺说，『他养鸡养火鸡是一把好手。他是那种慢慢腾腾、磨磨蹭蹭的老糊涂，可总的说是个顶本分的公民。这个嘛，』俺说，『有一年，家禽眼看着要起来了，一窝臭鼬搬进了院子，日子过得那叫一个红火；用长老的话说，眼看就得在鸡行和臭鼬行之间挑一样了。他说他听说臭鼬行里也有钱可赚，只要规模够大，可他没受过那一行的教育，他说，怎么也喜欢不上来。于是，』俺说，『他四处扒挠，弄来一堆夹子下上，第二天一早跑出去一瞧，逮住一只老公的——公司董事长。他就回去取枪，要送那东西上路，一摸，没火药了。小子们打土拨鼠把火药用了个精光，没辙，只好下村里再买；他还有些旁的零碎要办，前半晌就套上车赶下去了。』」大卫说，「讲到这儿，一位太太——法官的太太，姓庞福特的——开了腔：『他把那可怜的小东西撂在那儿受了那么久的罪？就不能想个别的方式叫它解脱么？』
+「『这个嘛，太太，』俺说，『俺就认得一个伙计，起心拿棍子去结果那么个东西，*他*足足一两个礼拜，把大好光阴全搭在树林里*恨*自个儿上了，』俺说。『他不与人来往，实打实的，』俺说，『可以说有那么好一阵子，整条道都归他一个人走。』
+
+===Original===
+
+”
+John threw back his head and laughed. “Did she say any more?” he asked.
+“No,” said David with a chuckle. “All the men set up a great laugh, an’ she colored up in a kind of huff at fust, an’ then she begun to laugh too, an’ then one o’ the waiter fellers put somethin’ down in front of me an’ I went eatin’ agin. But putty soon Price, he says, ‘Come,’ he says, ‘Harum, ain’t you goin’ on? How about that powder?’
+“ ‘Wa’al,’ I says, ‘mebbe we had ought to put that critter out of his misery. The elder went down an’ bought a pound o’ powder an’ had it done up in a brown paper bundle, an’ put it with his other stuff in the bottom of his dem’crat wagin; but it come on to rain some while he was ridin’ back, an’ the stuff got more or less wet, an’ so when he got home he spread it out in a dishpan an’ put it under the kitchen stove to dry, an’ thinkin’ that it wa’n’t dryin’ fast enough, I s’pose, made out to assist Nature, as the sayin’ is, by stirrin’ on’t up with the kitchin poker. Wa’al,’ I says, ‘I don’t jes’ know how it happened, an’ the elder cert’inly didn’t, fer after they’d got him untangled f’m under what was left of the woodshed an’ the kitchin stove, an’ tied him up in cotton battin’, an’ set his leg, an’ put out the house, an’ a few things like that, bom-by he come round a little, an’ the fust thing he says was, “Wa’al, wa’al, wa’al!” “What is it, pa?” says Mis’ Maybee, bendin’ down over him. “That peowder,” he says, in almost no voice, “that peowder! I was jest stirrin’ on’t a little, an’ it went *o‑f‑f*, it went *o‑f‑f*,” he says, “*seemin’ly﻿—in﻿—a﻿—minute*!” an’ that,’ I says to Mis’ Price, ‘was what that egg done.’
+“ ‘We’ll have to forgive you that egg,’ she says, laughin’ like ev’rything, ‘for Elder Maybee’s sake’; an’ in fact,” said David, “they all laughed except one feller. He was an Englishman﻿—I fergit his name. When I got through he looked kind o’ puzzled an’ says” (Mr. Harum imitated his style as well as he could), “ ‘But ra’ally, Mr. Harum, you kneow that’s the way powdah always geoes off, don’t you kneow,’ an’ then,” said David, “they laughed harder ’n ever, an’ the Englishman got redder ’n a beet.”
+“What did you say?” asked John.
+“Nuthin’,” said David. “They was all laughin’ so’t I couldn’t git in a word, an’ then the waiter brought me another plateful of somethin’. Scat my —﻿—﻿—!”
+
+===Chinese===
+
+约翰仰头大笑。「她还有下文吗？」他问。
+「没了，」大卫嘿嘿一笑。「男人们哄堂大笑，她先是气得红了脸，跟着自己也笑了；这时一个伺候席的伙计往俺跟前搁下点什么，俺接着吃。可不大会儿，普莱斯说：『来嘛，』他说，『哈勒姆，不往下讲了？那火药到底怎么着了？』
+「『这个嘛，』俺说，『兴许俺们是得叫那小东西解脱解脱。长老下村买了一磅火药，拿棕纸包成一包，搁在他那辆轻便马车底下，跟别的零碎放一块儿；可回来路上赶上了雨，那玩意儿多少受了潮；到家他就把火药摊进一只洗衣盆，塞到厨房炉子底下烘。俺估摸他嫌干得慢，好比俗话说的，帮自然一把——拿火钩子搅和起来。这个嘛，』俺说，『俺说不清是怎么发生的，长老自然更说不清；因为等他们把他从柴棚和厨房炉子的残骸底下扒拉出来，拿棉絮把他裹上，给他正了腿，把房火扑灭，办完这一路事，好半晌他才缓过点儿气来，头一句话是：「这个嘛，这个嘛，这个嘛！」「怎么了，他爸？」梅比太太俯下身问。「那火、火药，」他声儿细得快没有了，「那火药！俺就搅了它一小下，它就*爆——了*，它就*爆——了*，」他说，「*眨——巴——眼——的功夫*！」』所以，』俺对普莱斯太太说，『那颗蛋就是那么回事。』
+「『看在梅比长老的份上，』她说，笑得前仰后合，『那颗蛋俺们只好饶了您』；」大卫说，「说真的，满桌全笑了，就除了一位。那是个英国人——名字俺忘了。俺讲完，他一脸纳闷地开口」（哈勒姆先生尽力学他的腔调）：「『不过说真的，哈勒姆先生，您知道火药总是这么爆的，对吧，您知道。』」大卫说，「这一下大伙儿笑得更凶了，那英国人脸红得赛甜菜。」
+「你怎么回的？」约翰问。
+「没回，」大卫说。「他们笑成那样，俺插不进嘴，跟着伺候的又给俺上了满满一盘什么。哎呀俺的——！」
+
+===Original===
+
+he exclaimed, “I thought that dinner ’d go on till kingdom come. An’ wine! Wa’al! I begun to feel somethin’ like the old feller did that swallered a full tumbler of white whisky, thinkin’ it was water. The old feller was temp’rence, an’ the boys put up a job on him one hot day at gen’ral trainin’. Somebody ast him afterwuds how it made him feel, an’ he said he felt as if he was sittin’ straddle the meetin’ house, an’ ev’ry shingle was a Jew’s-harp. So I kep’ mum fer a while. But jes’ before we fin’ly got through, an’ I hadn’t said nothin’ fer a spell, Mis’ Price turned to me an’ says, ‘Did you have a pleasant drive this afternoon?’
+“ ‘Yes’m,’ I says, ‘I seen the hull show, putty much. I guess poor folks must be ’t a premium ’round here. I reckon,’ I says, ‘that if they’d club together, the folks your husband p’inted out to me today could *almost* satisfy the requirements of the ’Merican Soci’ty fer For’n Missions.’ Mis’ Price laughed, an’ looked over at her husband. ‘Yes,’ says Price, ‘I told Mr. Harum about some of the people we saw this afternoon, an’ I must say he didn’t appear to be as much impressed as I thought he would. How’s that, Harum?’ he says to me.
+“ ‘Wa’al,’ says I, ‘I was thinkin’ ’t I’d like to bet you two dollars to a last year’s bird’s nest,’ I says, ‘that if all them fellers we seen this afternoon, that air over fifty, c’d be got together, an’ someone was suddinly to holler “**low bridge**!” that nineteen out o’ twenty ’d *duck their heads*.’ ”
+“And then?” queried John.
+“Wa’al,” said David, “all on ’em laughed some, but Price﻿—he jes’ lay back an’ roared, and I found out afterwuds,” added David, “that ev’ry man at the table, except the Englis’man, know’d what ‘low bridge’ meant from actial experience. Wa’al, scat my —﻿—﻿—!” he exclaimed, as he looked at his watch, “it ain’t hardly wuth while undressin’,” and started for the door. As he was halfway through it, he turned and said, “Say, I s’pose *you’d* ’a’ known what to do with that egg,” but he did not wait for a reply.
+
+===Chinese===
+
+他叫道，「俺当时寻思，这顿饭怕是要吃到世界末日。还有那个酒！这个嘛！俺渐渐觉出点儿滋味，像那个老伙计把一满杯白威士忌当水灌下去之后似的。那老伙计是戒酒会的；一年一度的全团操练，大热天，小子们设局灌了他。事后有人问他什么滋味，他说他觉着自个儿骑跨在礼拜堂顶上，每片瓦都是一张口弦琴。所以俺有一阵子装聋作哑。可临到散席之前，俺正好有一会儿没言语，普莱斯太太转过脸问俺：『今儿下午坐车兜得畅快吗？』
+「『畅快，太太，』俺说，『差不多看了个全场。俺猜这一带穷人怕是金贵得很。俺寻思，』俺说，『您丈夫今儿指给俺看的那些人家，只要凑一凑，*差不多*够上美国海外布道会的标准了。』普莱斯太太笑了，朝她丈夫那边望过去。『是，』普莱斯说，『俺把今儿下午见的人家给哈勒姆先生讲了讲；俺得说，他瞧着没俺指望的那么动容。怎么说，哈勒姆？』他对俺说。
+「『这个嘛，』俺说，『俺正想着，拿两块钱赌一只去年的鸟窝，』俺说，『今儿下午见着的那些伙计，凡是过了五十的，全凑到一块儿，要有人猛不丁喊一声「**低头过桥**！」二十个里头准有十九个*把脑袋一猫*。』」
+「后来呢？」约翰问。
+「这个嘛，」大卫说，「人人皆笑，普莱斯——他仰在椅子上笑得直不起腰。俺后来才知道，」大卫添了一句，「席上除了那英国人，个个都亲身领教过『低头过桥』是什么意思。哎呀俺的——！」他看了看表，叫道，「脱衣裳都不值当了。」说着起身朝门口去。走到一半，他回过头说：「哎，俺琢磨*你*准知道那颗蛋该怎么办。」可他没等回话就走了。
+
+## XXVIII / 二十八
+===Original===
+
+It must not be understood that the Harums, Larrabees, Robinsons, Elrights, and sundry who have thus far been mentioned, represented the only types in the prosperous and enterprising village of Homeville, and David perhaps somewhat magnified the onetime importance of the Cullom family, although he was speaking of a period some forty years earlier. Be that as it may, there were now a good many families, most of them descendants of early settlers, who lived in good and even fine houses, and were people of refinement and considerable wealth. These constituted a coterie of their own, though they were on terms of acquaintance and comity with the “village people,” as they designated the rank and file of the Homeville population. To these houses came in the summer sons and daughters, nieces, nephews, and grandchildren, and at the period of which I am writing there had been built on the shore of the lake, or in its vicinity, a number of handsome and stately residences by people who had been attracted by the beauty of the situation and the salubrity of the summer climate. And so, for some months in the pleasant season, the village was enlivened by a concourse of visitors who brought with them urban customs, costumes, and equipages, and gave a good deal of life and color to the village streets. Then did Homeville put its best foot forward and money in its pouch.
+“I ain’t what ye might call an old residenter,” said David, “though I was part raised on Buxton Hill, an’ I ain’t so well ’quainted with the nabobs; but Polly’s lived in the village ever sence she got married, an’ knows their fam’ly hist’ry, dam, an’ sire, an’ pedigree gen’ally. Of course,” he remarked, “I know all the men folks, an’ they know me, but I never ben into none o’ their houses except now an’ then on a matter of bus’nis, an’ I guess,” he said with a laugh, “that Polly ’d allow ’t she don’t spend all her time in that circle. Still,” he added, “they all know her, an’ ev’ry little while some o’ the women folks’ll come in an’ see her. She’s putty popular, Polly is,” he concluded.
+“I should think so, indeed,” remarked John.
+
+===Chinese===
+
+可别以为，方才提到的哈勒姆家、拉勒比家、罗宾逊家、埃尔赖特家以及诸家诸姓，就代表了兴旺进取的霍姆维尔全村的人品；大卫说起卡勒姆家当年的体面，兴许也多少夸大了些——虽说那是四十年前的光景了。且不管这个，如今村里也有不少人家，多半是早期拓荒者的后人，住着好宅子乃至华宅，是有教养、有可观家产的人。他们自成一个小圈子，虽然同「村里人」——他们对霍姆维尔升斗小民的统称——也讲客气、有来往。每到夏天，儿子女儿、侄子侄女、孙儿孙女们回到这些宅子里来；在我执笔的那个时候，湖滨或湖畔四近，已教看中这儿风景之美、夏日气候之爽的外来人盖起了好些漂亮气派的宅邸。于是，好时节里有那么几个月，一群群的游客给村子添了生气，他们带来了城里的规矩、城里的衣装、城里的车马，叫村中的街道平添许多活气与色彩。每到这时节，霍姆维尔便迈出它最体面的那只脚，钱也进了腰包。
+「我不算你所谓的老住户，」大卫说，「虽说我在巴克斯顿山上长大过一阵，同那些阔人也谈不上熟；可波莉打嫁人起就住在村里，他们那些家的家史——母系、父系、血统根底——她一概门儿清。当然，」他说，「那些男人我全认得，他们也认得我，只是除了偶尔为点买卖，我从不进他们哪一家的门；我猜呀，」他笑着说，「波莉也得承认，她的工夫并不是全泡在那个圈子里。话虽如此，」他补一句，「他们全认得她，隔三差五总有哪家的女眷进来看看她。她人缘不坏，我们波莉，」他总结道。
+「我看也是，可不是么，」约翰说。
+
+===Original===
+
+“Yes, sir,” said David, “the’s worse folks ’n Polly Bixbee, if she don’t put on no style; an’ the fact is, that some of the folks that lives here the year ’round, an’ always have, an’ call the rest on us ‘village people,’ ’r’ jest as countryfied in their way ’s me an’ Polly is in our’n﻿—only they don’t know it. ’Bout the only diff’rence is the way they talk an’ live.” John looked at Mr. Harum in some doubt as to the seriousness of the last remark.
+“Go to the ’Piscopal church, an’ have what they call dinner at six o’clock,” said David. “Now, there’s the The’dore Verjooses,” he continued; “the ’rig’nal Verjoos come an’ settled here some time in the thirties, I reckon. He was some kind of a Dutchman, I guess” [“Dutchman” was Mr. Harum’s generic name for all people native to the Continent of Europe]; “but he had some money, an’ bought land an’ morgidges, an’ so on, an’ havin’ money﻿—money was awful scurce in them early days﻿—made more; never spent anythin’ to speak of, an’ died pinchin’ the ’rig’nal cent he started in with.”
+“He was the father of Mr. Verjoos the other banker here, I suppose?” said John.
+“Yes,” said David, “the’ was two boys an’ a sister. The oldest son, Alferd, went into the law an’ done bus’nis in Albany, an’ afterw’ds moved to New York; but he’s always kept up the old place here. The old man left what was a good deal o’ propity fer them days, an’ Alf he kept his share an’ made more. He was in the Assembly two three terms, an’ afterw’ds member of Congress, an’ they do say,” remarked Mr. Harum with a wink, “that he never lost no money by his politics. On the other hand, The’dore made more or less of a muddle on’t, an’ ’mongst ’em they set him up in the bankin’ bus’nis. I say ‘them’ because the Verjooses, an’ the Rogerses, an’ the Swaynes, an’ a lot of ’em, is all more or less related to each other, but Alf’s reely the one at the bottom on’t, an’ after The ’d lost most of his money it was the easiest way to kind o’ keep him on his legs.”
+“He seems a good-natured, easygoing sort of person,” said John by way of comment, and, truth to say, not very much interested.
+“Oh, yes,” said David rather contemptuously, “you could drive him with a tow string. He don’t *know* enough to run away.
+
+===Chinese===
+
+「是呀，先生，」大卫说，「比起波莉·比克斯比来，天下有的是更差劲的人，哪怕她不摆架子；实情是，有些一年到头住在这儿、祖祖辈辈住在这儿、管我们其余人叫『村里人』的角色，论土气，同他们那一路比，我和波莉在我们这一路也不追多让——只是他们自己不知道罢了。差不多唯一的分别，就是他们说话和过日子的路数。」
+约翰望着哈勒姆先生，拿不准末了这句话有几分正经。
+「上圣公会，六点钟吃他们所谓的正餐，」大卫说。「就说西奥多·弗茹他们那一房吧，」他接着说；「老弗茹是三十年代什么时候来这儿落的老籍，我估摸。他算是个荷兰佬——」［「荷兰佬」是哈勒姆先生对一切欧洲大陆土生人士的统称］「——不过他手头有几个钱，置地呀、收抵押呀等等，那个年头钱金贵得吓人，有钱就能生钱；一辈子没花过什么像样的钱，死的时候，起家的那一文老本还攝在手心里。」
+「他就是这儿另一位银行家弗茹先生的父亲吧？」约翰说。
+「是，」大卫说，「哥儿俩，还有一个姐妹。老大阿尔弗雷德入了法律一行，在奥尔巴尼开业，后来搬去了纽约；可这儿的祖宅一直是他撑着的。老头子留下了一份产业，搁那年头算得上一注大家当，阿尔夫保住了自己那份，又挣了更多。他进州议会当了两三届议员，后来又进了国会，人家都说，」哈勒姆先生眨眨眼，「他从没在政治上亏过一个子儿。反过来说，西奥多把家当搞得七零八落，他们一伙人就合力把他扶进银行这一行。我说『一伙人』，是因为弗茹家、罗杰斯家、斯温家等等一大串彼此都沾亲带故，可真正在底下操盘的是阿尔夫；等西奥多把大部分家当赔光了，这是叫他站住脚的最省事的路数。」
+「他看着是个脾气好、好说话的人，」约翰敷衍了一句；说实话，兴味不大。
+「哦，可不是，」大卫不无轻蔑地说，「拿根纤绳就能赶着他走。他还没*聪明*到会跑掉。」
+
+===Original===
+
+But what I was gettin’ at was this: He an’ his wife﻿—he married one of the Tenakers﻿—has lived right here fer the Lord knows how long; born an’ brought up here both on ’em, an’ somehow we’re ‘village people’ an’ they ain’t, that’s all.”
+“Rather a fine distinction,” remarked his hearer, smiling.
+“Yes, sir,” said David. “Now, there’s old maid Allis, relative of the Rogerses, lives all alone down on Clark Street in an old house that hain’t had a coat o’ paint or a new shingle sence the three Thayers was hung, an’ she talks about the folks next door, both sides, that she’s knowed alwus, as ‘village people,’ and I don’t believe,” asserted the speaker, “she was ever away f’m Homeville two weeks in the hull course of her life. She’s a putty decent sort of a woman too,” Mr. Harum admitted. “If the’ was a death in the house she’d go in an’ help, but she wouldn’t never think of askin’ one on ’em to tea.”
+“I suppose you have heard it said,” remarked John, laughing, “that it takes all sorts of people to make a world.”
+“I think I hev heard a rumor to that effect,” said David, “an’ I guess the’ ’s about as much human nature in some folks as the’ is in others, if not more.”
+“And I don’t fancy that it makes very much difference to you,” said John, “whether the Verjooses or Miss Allis call you ‘village people’ or not.”
+“Don’t cut no figger at all,” declared Mr. Harum. “Polly ’n I are too old to set up fer shapes even if we wanted to. A good fair road-gait ’s good enough fer me; three square meals, a small portion of the ‘filthy weed,’ as it’s called in po’try, a hoss ’r two, a ten-dollar note where you c’n lay your hand on’t, an’ once in a while, when your consciunce pricks ye, a little somethin’ to permote the cause o’ temp’rence, an’ make the inwurd moniter quit jerkin’ the reins﻿—wa’al, I guess I c’n git along, heh?”
+“Yes,” said John, by way of making some rejoinder, “if one has all one needs it is enough.”
+“Wa’al, yes,” observed the philosopher, “that’s so, as you might say, up to a certain *point*, an’ in some *ways*. I s’pose a feller could git along, but at the same time I’ve noticed that, gen’ally speakin’, a leetle too big ’s about the right size.”
+“I am told,” said John, after a pause in which the conversation seemed to be dying out for lack of fuel, and apropos of nothing in particular, “that Homeville is quite a summer resort.”
+
+===Chinese===
+
+「可我本来要说是这么一桩事：他同他太太——他娶的是特纳克家的一位——天知道在这村里住了多久；两口子都是这儿土生土长，可不知怎么，我们算『村里人』，他们不算，就是这么回事。」
+「这分别可真精细，」听的人笑道。
+「是呀，先生，」大卫说。「就说老姑娘艾利斯吧，罗杰斯家的亲戚，一个人住在克拉克街上一所老宅里——那宅子打三个塞耶家的人被绞死那年起，就没上过一道漆、换过一片瓦——她提起两边的近邻，从小认识到老的，也叫『村里人』；而且我看，」说话的断言，「她这辈子统共就没离开过霍姆维尔两个礼拜。她也还是个不坏的女人，」哈勒姆先生承认。「谁家死了人，她会进去帮忙；可她绝不会想到请他们哪一位喝杯茶。」
+「你总听过那句俗话吧，」约翰笑着说，「这世界，得各色人等凑齐了才成。」
+「这话的风声我好像是听见过，」大卫说，「而且我看，有些人身上的人味儿，同旁人身上的一般多——没准儿还多些。」
+「我料想，弗茹家也好，艾利斯小姐也好，叫不叫你『村里人』，你都不大在乎，」约翰说。
+「一点儿不碍事，」哈勒姆先生宣称。「我和波莉都老了，就是想摆谱也摆不动了。我呀，一路不紧不慢的常速就挺好；一天三顿踏实饭，一小撮诗里所谓『龌龊的烟草』，一两匹马，一张随手摸得着的十块头钞票，再加上良心发作的时候，偶尔捐那么一点儿，赞助赞助戒酒大业，叫心里那位监国别再拽缰绳——呃，我看我就过得下去，嗯？」
+「是，」约翰应酬道，「人要什么有什么，也就够了。」
+「呃，是呀，」这位哲人评论道，「这话对，可以说，到某个*程度*为止，而且在某些*方面*。我想人是过得下去的；不过同时我也留意到，总的说来，稍微太大一丁点儿，才差不多正好。」
+「听说，」约翰在一段沉默之后说——话头眼看要因为没了柴火而熄下去——说的也并没什么因头，「霍姆维尔是个挺热闹的避暑地。」
+
+===Original===
+
+“Quite a consid’able,” responded Mr. Harum. “It has ben to some extent fer a good many years, an’ it’s gettin’ more an’ more so all the time, only diff’rent. I mean,” he said, “that the folks that come now make more show an’ most on ’em who ain’t visitin’ their relations either has places of their own or hires ’em fer the summer. One time some folks used to come an’ stay at the hotel. The’ was quite a fair one then,” he explained; “but it burned up, an’ wa’n’t never built up agin because it had got not to be thought the fash’nable thing to put up there. Mis’ Robinson (Dug’s wife), an’ Mis’ Truman, ’round on Laylock Street, has some fam’lies that come an’ board with them ev’ry year, but that’s about all the boardin’ the’ is nowdays.” Mr. Harum stopped and looked at his companion thoughtfully for a moment, as if something had just occurred to him.
+“The’ ’ll be more o’ your kind o’ folk ’round, come summer,” he said; and then, on a second thought, “you’re ’Piscopal, ain’t ye?”
+“I have always attended that service,” replied John, smiling, “and I have gone to St. James’s here nearly every Sunday.”
+“Hain’t they taken any notice of ye?” asked David.
+“Mr. Euston, the rector, called upon me,” said John, “but I have made no further acquaintances.”
+“E-um’m!” said David, and, after a moment, in a sort of confidential tone, “Do you like goin’ to church?” he asked.
+“Well,” said John, “that depends﻿—yes, I think I do. I think it is the proper thing,” he concluded weakly.
+“Depends some on how a feller’s ben brought up, don’t ye think so?” said David.
+“I should think it very likely,” John assented, struggling manfully with a yawn.
+“I guess that’s about my case,” remarked Mr. Harum, “an’ I sh’d have to admit that I ain’t much of a hand fer church-goin’. Polly has the princ’pal charge of that branch of the bus’nis, an’ the one I stay away from, when I *don’t* go,” he said with a grin, “ ’s the Prespyteriun.” John laughed.
+“No, sir,” said David, “I ain’t much of a hand for’t. Polly used to worry at me about it till I fin’ly says to her, ‘Polly,’ I says, ‘I’ll tell ye what I’ll do. I’ll compermise with ye,’ I says. ‘I won’t undertake to foller right along in your track﻿—I hain’t got the req’sit speed,’ I says, ‘but f’m now on I’ll go to church reg’lar on Thanksgivin’.’
+
+===Chinese===
+
+「相当热闹，不假，」哈勒姆先生应道。「多少年来就有些热闹，而且一年热似一年，只是热闹得不一样了。我是说，」他说，「如今来的这些个人，排场摆得更大，而且多数不是走亲戚的，要么自己置了宅子，要么夏天租一座。早年间有些人来了住旅馆。那时候旅馆还算像样，」他解释道；「后来烧了，再没重建，因为住那儿渐渐算不上体面事了。罗宾逊太太（杜格的内人），还有莱拉克街那边的杜鲁门太太，年年有几户人家来她们家搭伙，可如今搭伙的营生，差不多也就这点儿了。」
+哈勒姆先生停下来，若有所思地望了同伴一会儿，像忽然想起了什么。
+「等夏天一到，你这一路人会多起来，」他说；随即又转了个念头，「你是圣公会的吧？」
+「我一直是做那个礼拜的，」约翰笑着答，「到这儿以后，差不多每个礼拜天都上圣詹姆斯堂。」
+「他们没招呼过你么？」大卫问。
+「主任牧师尤斯顿先生来看过我，」约翰说，「别的就没什么往来了。」
+「嗯——哼！」大卫应了一声，过了一会儿，带着一种交心的口吻问：「你喜欢上教堂么？」
+「这个嘛，」约翰说，「看情形——嗯，我想是喜欢的。我想这是本分，」他收尾收得没什么力气。
+「也得看一个人是怎么长大的，你说是不是？」大卫说。
+「多半是，」约翰附和着，硬压住一个哈欠。
+「我想我大约就是这种情形，」哈勒姆先生说，「而且我不得不承认，上教堂我不算把好手。那一门生意主要归波莉掌管；我躲开的那一家——在我*不*去的时候，」他咧嘴一笑，「是长老会。」约翰笑了。
+「不，先生，」大卫说，「干这个我真不算把好手。波莉从前为这事磨我，磨到后来我就对她说：『波莉，』我说，『我告诉你我怎么办。我同你妥协，』我说。『我不答应一步不落跟着你的脚印走——我缺那个脚程，』我说，『可是从今往后，每逢感恩节我准上教堂。』」
+
+===Original===
+
+It was putty near Thanksgivin’ time,” he remarked, “an’ I dunno but she thought if she c’d git me started I’d finish the heat, an’ so we fixed it at that.”
+“Of course,” said John with a laugh, “you kept your promise?”
+“Wa’al, sir,” declared David with the utmost gravity, “fer the next five years I never missed attendin’ church on Thanksgivin’ day but *four* times; but after that,” he added, “I had to beg off. It was too much of a strain,” he declared with a chuckle, “an’ it took more time ’n Polly c’d really afford to git me ready.” And so he rambled on upon such topics as suggested themselves to his mind, or in reply to his auditor’s comments and questions, which were, indeed, more perfunctory than otherwise. For the Verjooses, the Rogerses, the Swaynes, and the rest, were people whom John not only did not know, but whom he neither expected nor cared to know; and so his present interest in them was extremely small.
+Outside of his regular occupations, and despite the improvement in his domestic environment, life was so dull for him that he could not imagine its ever being otherwise in Homeville. It was a year since the world﻿—his world﻿—had come to an end, and though his sensations of loss and defeat had passed the acute stage, his mind was far from healthy. He had evaded David’s question, or only half answered it, when he merely replied that the rector had called upon him. The truth was that some tentative advances had been made to him, and Mr. Euston had presented him to a few of the people in his flock; but beyond the point of mere politeness he had made no response, mainly from indifference, but to a degree because of a suspicion that his connection with Mr. Harum would not, to say the least, enhance his position in the minds of certain of the people of Homeville. As has been intimated, it seemed at the outset of his career in the village as if there had been a combination of circumstance and effort to put him on his guard, and, indeed, rather to prejudice him against his employer; and Mr. Harum, as it now appeared to our friend, had on one or two occasions laid himself open to misjudgment, if no more. No allusion had ever been made to the episode of the counterfeit money by either his employer or himself, and it was not till months afterward that the subject was brought up by Mr. Richard Larrabee, who sauntered into the bank one morning.
+
+===Chinese===
+
+「那时候离感恩节也不远了，」他说，「没准儿她盘算着，只要把我发动起来，这一程我能跑完，我们就这样讲定了。」
+「那当然，」约翰笑道，「你说话算话了？」
+「呃，先生，」大卫以最庄重的态度宣称，「往后那五年，感恩节上教堂，我只失谳过*四*回；可再往后，」他补一句，「我只得告免了。太熬人了，」他呵呵笑道，「把我拾擻出门的工夫，也花得叫波莉实在吃不消。」
+他就这么东拉西扯地讲下去，想到什么讲什么，或是应答听的人的评点和发问——那些评点发问，说实在的，多半是敷衍。弗茹家、罗杰斯家、斯温家等等，这些人约翰不但不认识，也没指望认识，更无意认识；所以他眼下的兴味小得很。
+攋开日常的营生，也不顾居家环境已见改善，日子于他实在乏味，乏味到他想不出在霍姆维尔还能有第二种过法。世界——他的世界——完蛋已有一年；失意与挫败之感虽说熬过了最剧烈的阶段，他的心绪离健全还远。方才大卫问起，他只答一句牧师来看过他，其实是回避，顶多算半个回答。实情是，人家对他有过几次试探的亲近，尤斯顿先生也把他引见给羊群里的几位；可是超出客套那一步，他一概没有回应——多半出于淡漠，也有几分是出于一层疑虑：他同哈勒姆先生的这层关系，说得轻些，也未必能抬高他在霍姆维尔某些人心目中的位置。前文已经点过，他刚到村里那阵子，仿佛天时人和凑成一气，要叫他存着戒心，甚至要叫他先入为主地看轻他的东家；而在我们这位朋友如今看来，哈勒姆先生也确实有一两回叫人容易看走了眼，如果不止于此的话。假钞那一段过节，东家从未提起，他自己也从未提起；直到几个月后，才有理查德·拉勒比先生在一个早晨踱进银行，把这话题打开了。
+
+===Original===
+
+Finding no one there but John, he leaned over the counter on his elbows, and, twisting one leg about the other in a restful attitude, proceeded to open up a conversation upon various topics of interest to his mind. Dick was Mr. Harum’s confidential henchman and factotum, although not regularly so employed. His chief object in life was apparently to get as much amusement as possible out of that experience, and he was quite unhampered by overnice notions of delicacy or bashfulness. But, withal, Mr. Larrabee was a very honest and loyal person, strong in his likes and dislikes, devoted to David, for whom he had the greatest admiration, and he had taken a fancy to our friend, stoutly maintaining that he “wa’n’t no more stuck-up ’n you be,” only, as he remarked to Bill Perkins, “he hain’t had the advantigis of your bringin’ up.”
+After some preliminary talk﻿—“Say,” he said to John, “got stuck with any more countyfit money lately?”
+John’s face reddened a little and Dick laughed.
+“The old man told me about it,” he said. “Say, you’d ought to done as he told ye to. You’d ’a’ saved fifteen dollars,” Dick declared, looking at our friend with an expression of the utmost amusement.
+“I don’t quite understand,” said John rather stiffly.
+“Didn’t he tell ye to charge ’em up to the bank, an’ let him take ’em?” asked Dick.
+“Well?” said John shortly.
+“Oh, yes, I know,” said Mr. Larrabee. “He said sumpthin’ to make you think he was goin’ to pass ’em out, an’ you didn’t give him no show to explain, but jest marched into the back room an’ stuck ’em onto the fire. Ho, ho, ho, ho! He told me all about it,” cried Dick. “Say,” he declared, “I dunno ’s I ever see the old man more kind o’ womble-cropped over anythin’. Why, he wouldn’t no more ’a’ passed them bills ’n he’d ’a’ cut his hand off. He, he, he, he! He was jest ticklin’ your heels a little,” said Mr. Larrabee, “to see if you’d kick, an’,” chuckled the speaker, “you *surely* did.”
+“Perhaps I acted rather hastily,” said John, laughing a little from contagion.
+“Wa’al,” said Dick, “Dave’s got ways of his own. I’ve summered an’ wintered with him now for a good many years, an’ *I* ain’t got to the bottom of him yet, an’,” he added, “I don’t know nobody that has.”
+
+===Chinese===
+
+见里头只有约翰一个，他便胳膊肘支在柜台上，一条腿悠闲地绕着另一条腿，就他心头种种有意思的题目攀谈起来。
+迪克是哈勒姆先生的心腹跟班兼万事帮办，虽说并不拿这份工钱。他人生的主要目标，看样子就是从这番阅历里榨出尽量多的乐子，而且全不受那套过分讲究的斯文或害臊的拘束。可是话得说回来，拉勒比先生是个极实诚、极忠心的人，爱憎分明，一心向着大卫，对大卫佩服得五体投地；他还挺喜欢我们这位朋友，一口咬定他「不比你更摆架子」，只是——他同比尔·珀金斯说——「他没摊上你那样的家教」。
+寒暄了一阵之后——「我说，」他对约翰说，「近来又收着假钞没有？」
+约翰的脸微微一红，迪克笑了。
+「老头子跟我说了，」他说。「我说，你当时该照他说的办。那你就省下十五块了，」迪克宣称，一脸的兴致看着我们这位朋友。
+「我不大明白，」约翰相当生硬地说。
+「他不是叫你把那钱记到银行账上，由他收走么？」迪克问。
+「怎么？」约翰简短地说。
+「哦，是，我知道，」拉勒比先生说。「他说了几句什么，叫你以为他要把那些票子花出去；你呢，没给他半点解释的工夫，径直开进后屋，把它们担到火上烧了。喍，喍，喍，喍！他原原本本都告诉我了，」迪克嚷道。「我说，」他宣称，「我还从没见老头子为什么事那么懊头懊脑过。喍，他要把那几张票子花出去，还不如把自个儿的手剁了呢。嘿，嘿，嘿，嘿！他不过是挠了挠你的脚后跟，」拉勒比先生说，「看看你会不会尥蹶子；结果呢，」说话的咯咯笑道，「你*真*尥了。」
+「兴许我是急躁了点儿，」约翰说着，也被逗得笑了。
+「呃，」迪克说，「戴夫自有他戴夫的路数。我跟他过了这么多年的冬夏，连*我*都还没摸到他的底；再说，」他补一句，「我也不认得谁摸到过。」
+
+## XXIX / 二十九
+===Original===
+
+Although, as time went on and John had come to a better insight of the character of the eccentric person whom Dick had failed to fathom, his half-formed prejudices had fallen away, it must be admitted that he ofttimes found him a good deal of a puzzle. The domains of the serious and the facetious in David’s mind seemed to have no very well defined boundaries.
+The talk had drifted back to the people and gossip of Homeville, but, sooth to say, it had not on this occasion got far away from those topics.
+“Yes,” said Mr. Harum, “Alf Verjoos is on the hull the best off of any of the lot. As I told ye, he made money on top of what the old man left him, an’ he married money. The fam’ly﻿—some on ’em﻿—comes here in the summer, an’ he’s here part o’ the time gen’ally, but the women folks won’t stay here winters, an’ the house is left in care of Alf’s sister who never got married. He don’t care a hill o’ white beans fer anything in Homeville but the old place, and he don’t cal’late to have nobody on his grass, not if he knows it. Him an’ me are on putty friendly terms, but the fact is,” said David, in a semi-confidential tone, “he’s about an even combine of pykery an’ viniger, an’ about as pop’lar in gen’ral ’round here as a skunk in a henhouse; but Mis’ Verjoos is putty well liked; an’ one o’ the girls, Claricy is her name, is a good deal of a fav’rit. Juliet, the other one, don’t mix with the village folks much, an’ sometimes don’t come with the fam’ly at all. She favors her father,” remarked the historian.
+“Inherits his popularity, I conclude,” remarked John, smiling.
+“She does favor him to some extent in that respect,” was the reply; “an’ she’s dark complected like him, but she’s a mighty han’some girl, notwithstandin’. Both on ’em is han’some girls,” observed Mr. Harum, “an’ great fer hosses, an’ that’s the way I got ’quainted with ’em. They’re all fer ridin’ hossback when they’re up here. Did you ever ride a hoss?” he asked.
+“Oh, yes,” said John, “I have ridden a good deal one time and another.”
+“Never c’d see the sense on’t,” declared David. “I c’n imagine gettin’ on to a hoss’s back when ’twas either that or walkin’, but to do it fer the fun o’ the thing ’s more ’n I c’n understand.
+
+===Chinese===
+
+虽说随着时日推移，约翰对这位连迪克也参不透的怪人的品性看得更透了，那些半成形的成见也早已消散，但得承认，他还是常常觉得这人颇是个谜。在大卫的脑子里，正经的疆土同诙谐的疆土，仿佛没有划得清清楚楚的界线。
+话题又漂回了霍姆维尔的人和闲话上；不过说真的，这一回它压根就没离开过这些题目多远。
+「是呀，」哈勒姆先生说，「阿尔夫·弗茹这一伙人里头，总算下来日子最宽裕。我跟你说过的，老头子留给他的之外他又挣了钱，娶媳妇还娶来了钱。他们一家人——一部分——夏天上这儿来，他自个儿多半也来住上一阵，可女眷们冬天不肯待在这儿，宅子就交给阿尔夫那个没出嫁的妹妹照管。霍姆维尔地面上，除了那处老宅子，他什么也不放在心上——一坡白豆子都不值；他也不打算叫谁踩他的草皮，只要他知道得着。他跟我交情还算过得去，可实话说，」大卫半机密地说，「这人差不多是尖刻兑上醋各一半，在这一带的人缘呢，好比黄鼠狼进了鸡棚；不过弗茹太太人缘不坏；两个姑娘里头有一个，叫克拉丽丝的，顶招人喜欢。另一个朱丽叶，不大同村里人来往，有时候压根儿不跟家里人来。她像她爹，」这位掌故家评道。
+「我想，她那好人缘也是承继来的吧，」约翰笑着插话。
+「在那上头她倒真有几分随他，」对方答道；「肤色也跟他一样深，可不管怎么说，是个顶标致的姑娘。两个都是标致姑娘，」哈勒姆先生说，「又都爱马爱得凶，我就是这么同她们认识的。她们上这儿来，就爱骑马。你骑过马没有？」他问。
+「哦，骑过，」约翰说，「前前后后也骑过不少回。」
+「我算从来瞧不出这里头的道理，」大卫宣称。「要是不是骑马就是走路，骑上去我倒还能想得通；可为了好玩儿干这个，就超出我能想明白的范围了。
+
+===Original===
+
+There you be,” he continued, “stuck up four five feet up in the air like a clo’espin, havin’ your backbone chucked up into your skull, an’ takin’ the skin off in spots an’ places, expectin’ ev’ry next minute the critter’ll git out f’m under ye﻿—no, sir,” he protested, “if it come to be that it was either to ride a hossback fer the fun o’ the thing or have somebody kick me, an’ kick me hard, I’d say, ‘Kick away.’ It comes to the same thing fur ’s enjoyment goes, and it’s a dum sight safer.”
+John laughed outright, while David leaned forward with his hands on his knees, looking at him with a broad though somewhat doubtful smile.
+“That being your feeling,” remarked John, “I should think saddle horses would be rather out of your line. Was it a saddle horse that the Misses Verjoos were interested in?”
+“Wa’al, I didn’t buy him fer that,” replied David, “an’ in fact when the feller that sold him to me told me he’d ben rode, I allowed that ought to knock twenty dollars off ’n the price, but I did have such a hoss, an’, outside o’ that, he was a nice piece of hoss flesh. I was up to the barn one mornin’, mebbe four years ago,” he continued, “when in drove the Verjoos carriage with one of the girls, the oldest one, inside, an’ the yeller-haired one on a hossback. ‘Good mornin’. You’re Mr. Harum, ain’t you?’ she says. ‘Good mornin’,’ I says, ‘Harum’s the name ’t I use when I appear in public. You’re Miss Verjoos, I reckon,’ I says.
+“She laughed a little, an’ says, motionin’ with her head to’ds the carriage, ‘My sister is Miss Verjoos. I’m Miss Claricy.’ I took off my cap, an’ the other girl jest bowed her head a little.
+“ ‘I heard you had a hoss ’t I could ride,’ says the one on hossback.
+“ ‘Wa’al,’ I says, lookin’ at her hoss, an’ he was a good one,” remarked David, “ ‘fer a saddle hoss, I shouldn’t think you was entirely out o’ hosses long’s you got that one.’ ‘Oh,’ she says, this is my sister’s hoss. Mine has hurt his leg so badly that I am ’fraid I shan’t be able to ride him this summer.’ ‘Wa’al,’ I says, ‘I’ve got a hoss that’s ben rode, so I was told, but I don’t know of my own knowin’.’
+“ ‘Don’t you ride?’ she says. ‘Hossback?’ I says. ‘Why, of course,’ she says. ‘*No*, ma’am,’ I says, ‘not when I c’n raise the money to pay my *fine*’ She looked kind o’ puzzled at that,” remarked David, “but I see the other girl look at her an’ give a kind of quiet laugh.”
+
+===Chinese===
+
+「你瞧你那样儿，」他接着说，「四脚朝天吊在半空里四五尺高，活像根晒衣夹，脊梁骨一根根顶进脑壳，这儿一块那儿一块地磨掉皮，时时刻刻提防着那畜生从你屁股底下溜走——不，先生，」他抗辩道，「真要是二者必居其一，不为赶路单为好玩儿去骑马呢，还是叫人踹我一顿、往死里踹呢，我就说：『踹吧。』论受用两边一个样，还保险得多。」
+约翰放声大笑；大卫两手按着膝盖，身子前倾，咧开嘴朝他笑着，笑容里却带着几分狐疑。
+「你既抱着这样的感想，」约翰说，「我想鞍马这种东西，你大概是不沾边的了。弗茹家两位小姐相中的，是匹鞍马么？」
+「这个嘛，我买它可不是为的当鞍马，」大卫答道，「老实讲，卖马给我的那家伙说他这马被人骑过，我还说这总该从价钱里扣掉二十块呢。可我手里确实有过这么一匹，再说攋开这层，它也是块好马料。大约四年前的个大清早，我在马房那儿，」他接着说，「弗茹家的马车赶了进来，车里坐着一位姑娘，是大的那位，黄头发那位骑在马上。『早上好。您是哈勒姆先生吧？』她说。『早上好，』我说，『哈勒姆是我出门见人时用的名字。您是弗茹小姐，我猜。』我说。
+「她轻轻笑了一声，朝马车那边点点头说：『我姐姐才是弗茹小姐。我是克拉丽丝小姐。』我摘了帽，车里那位姑娘只微微点了点头。
+「『听说您有一匹我能骑的马，』骑马的那位说。
+「『呃，』我说，一边打量她的马——那是匹好马，」大卫插话道，「『要说鞍马，有你胯下这一匹，我看你也不算断顿。』『哦，』她说，这是我姐姐的马。我那匹把腿伤得不轻，我怕今年一夏都骑不成它了。』『这个嘛，』我说，『我倒是有一匹听说骑过的马，不过是不是真骑过，我没有第一手的底。』
+「『您不骑马么？』她说。『骑马背？』我说。『咦，当然骑的呀，』她说。『*不*骑，小姐，』我说，『只要我凑得出钱来付*罚款*就不骑。』她听了有点儿纳闷，」大卫说，「可我瞧见车里那位朝她望了一眼，悄悄笑了一笑。」
+
+===Original===
+
+“ ‘Can I see him?’ says Miss Claricy. ‘Cert’nly,’ I says, an’ went an’ brought him out. ‘Oh!’ she says to her sister, ‘ain’t he a beauty? C’n I try him?’ she says to me. ‘Wa’al,’ I says, ‘I guess I c’n resk it if you can, but I didn’t buy him fer a saddle hoss, an’ if I’m to own him fer any len’th of time I’d ruther he’d fergit the saddle bus’nis, an’ in any case,’ I says, ‘I wouldn’t like him to git a sore back, an’ then agin,’ I says, ‘I hain’t got no saddle.’
+“ ‘Wa’al,’ she says, givin’ her head a toss, ‘if I couldn’t sit straight I’d never ride agin. I never made a hoss’s back sore in my life,’ she says. ‘We c’n change the saddle,’ she says, an’ off she jumps, an’, scat my —﻿—﻿—!” exclaimed David, “the way she knowed about gettin’ that saddle fixed, pads, straps, girt’s, an’ the hull bus’nis, an’ put up her foot fer me to give her a lift, an’ wheeled that hoss an’ went out o’ the yard a-kitin’, was as slick a piece o’ hoss bus’nis as ever I see. It took fust money, that did,” said Mr. Harum with a confirmatory shake of the head. “Wa’al,” he resumed, “in about a few minutes back she come, lickity-cut, an’ pulled up in front of me. ‘C’n you send my sister’s hoss home?’ she says, ‘an’ then I shan’t have to change agin. I’ll stay on *my* hoss,’ she says, laughin’, an’ then agin laughin’ fit to kill, fer I stood there with my mouth open clear to my back teeth, not bein’ used to doin’ bus’nis ’ith quite so much neatniss an’ dispatch, as the sayin’ is.
+“ ‘Oh, it’s all right,’ she says. ‘Poppa came home last night an’ I’ll have him see you this afternoon or to-morro’.’ ‘But mebbe he ’n I won’t agree about the price,’ I says. ‘Yes, you will,’ she says, ‘an’ if you don’t I won’t make his back sore’﻿—an’ off they went, an’ left me standin’ there like a stick in the mud. I’ve bought an’ sold hosses to some extent fer a consid’able number o’ years,” said Mr. Harum reflectively, “but that partic’ler transaction’s got a peg all to itself.”
+John laughed and asked, “How did it come out? I mean, what sort of an interview did you have with the young woman’s father, the popular Mr. Verjoos?”
+“Oh,” said David, “he druv up to the office the next mornin’, ’bout ten o’clock, an’ come into the back room here, an’ after we’d passed the time o’ day, he says, clearin’ his throat in a way he’s got, ‘He-uh, he-uh!’
+
+===Chinese===
+
+「『我能看看它吗？』克拉丽丝小姐说。『当然，』我说，就去把它牵了出来。『哎呀！』她朝她姐姐说，『它多漂亮啊！我能试试吗？』她问我。『呃，』我说，『你敢试我就敢担着，只是我买它不是当鞍马使的，往后要还归我养些日子，我倒情愿它把鞍子这档子事忘了。再说，』我说，『我不愿意叫它磨破了背；还有一层，』我说，『我压根儿就没有鞍子。』
+「『呃，』她把头一甩，说，『我要是坐不正，往后就再不骑马了。我这辈子没磨破过一匹马的背，』她说。『鞍子可以换嘛，』她说着蹦下来，哎呀我的——！」大卫喊道，「她摆弄那副鞍子的那一手——鞍垫、笼头、肚带，全套家什——又把脚一伸叫我托她上马，然后一拨那马，飞也似的冲出院子，真是我一辈子见过的顶利落的一件马活儿。那可是头一份的本事，没错，」哈勒姆先生说着，肯定地点了点头。「呃，」他接着说，「没过几分钟她又回来了，风驰电掣，在我跟前勒住。『能叫人把我姐姐的马送回去吗？』她说，『那我就不用再换鞍子了。我就待在*我*的马上了，』她说，笑起来；跟着又笑得要死要活——因为我站在那儿，嘴巴一直咧到后槽牙，实在不习惯办事办得这么干净利落、雷厉风行，俗话说的话。」
+「『哦，没关系的，』她说。『爸爸昨儿晚上回家了，今天下午或是明天我就叫他来找您。』『只怕他跟我讲不拢价钱呢，』我说。『讲得拢的，』她说，『讲不拢我也不叫它背破皮』——说完她们就走了，把我搜在那儿，活像根戳在泥里的榄子。这些年我也买卖过一些马，数量不算少，」哈勒姆先生若有所思地说，「可那一笔特别的交易，得单给它钉个榄子。」
+约翰笑了，问：「结果怎么样？我是说，你同那位年轻小姐的父亲、那位人缘好的弗茹先生，是怎样一番会面？」
+「哦，」大卫说，「第二天早上十点来钟，他赶车到了办事处，进了这间后屋，寒暄过了，他就用他那个派头清了清嗓子：『咳呃，咳呃！』
+
+===Original===
+
+he says, ‘my daughter tells me that she run off with a hoss of yours yestidy in rather a summery manner, an﻿—he-uh-uh﻿—I have come to see you about payin’ fer him. What is the price?’ he says.
+“ ‘Wa’al,’ I says, more ’n anythin’ to see what he’d say, ‘what would you say he was wuth?’ An’ with that he kind o’ stiffened a little stiffer ’n he was before, if it could be.
+“ ‘Really,’ he says, ‘he-uh-uh, I haven’t any idea. I haven’t seen the animal, an’ I should not consider myself qual’fied to give an opinion upon his value if I had, but,’ he says, ‘I don’t know that that makes any material diff’rence, however, because I am quite﻿—he-uh, he-uh﻿—in your hands﻿—he-uh!﻿—within limits﻿—he-uh-uh!﻿—within limits,’ he says. That kind o’ riled me,” remarked David. “I see in a minute what was passin’ in his mind. ‘Wa’al,’ I says, ‘Mr. Verjoos, I guess the fact o’ the matter is ’t I’m about as much in the mud as you be in the mire﻿—your daughter’s got my hoss,’ I says. ‘Now you ain’t dealin’ with a hoss jockey,’ I says, ‘though I don’t deny that I buy an’ sell hosses, an’ once in a while make money at it. You’re dealin’ with David Harum, Banker, an’ I consider ’t I’m dealin’ with a lady, or the father of one on her account,’ I says.
+“ ‘He-uh, he-uh! I meant no offense, sir,’ he says.
+“ ‘None bein’ meant, none will be took,’ I says. ‘Now,’ I says,’ I was offered one-seventy-five fer that hoss day before yestidy, an’ wouldn’t take it. I can’t sell him fer that,’ I says.
+“ ‘He-uh, uh! cert’nly not,’ he says.
+“ ‘Wait a minit,’ I says. ‘I can’t sell him fer that because I *said* I wouldn’t; but if you feel like drawin’ your check fer one-seventy-*six*,’ I says, ‘we’ll call it a deal,’ ” The speaker paused with a chuckle.
+“Well?” said John.
+“Wa’al,” said David, “he, he, he, he! That clean took the wind out of him, an’ he got redder ’n a beet. ‘He-uh-uh-uh-huh! really,’ he says, ‘I couldn’t think of offerin’ you less than two hunderd.’
+“ ‘All right,’ I says, ‘I’ll send up fer the hoss. One-seventy-six is my price, no more an’ no less,’ an’ I got up out o’ my chair.”
+“And what did he say then?” asked John.
+“Wa’al,” replied Mr. Harum, “he settled his neck down into his collar an’ necktie an’ cleared his throat a few times, an’ says, ‘You put me in ruther an embarrassin’ position, Mr. Harum. My daughter has set her heart on the hoss, an’﻿—he-uh-uh-uh!’
+
+===Chinese===
+
+「他说：『小女告诉我，她昨天用一种颇嫌轻率的方式，擅自取走了先生一匹马，咳——咳呃——我此来就是为商议马的价钱。价钱几何呢？』他说。
+「『呃，』我说，多半是想看他怎么答，『依您看它值多少？』他一听，本来就已经够僵的身子，又僵了一层——如果还能更僵的话。
+「『说实在的，』他说，『咳——咳呃，我心里毫无成算。我没有见过那牲口，就算见过，我也不认为自己有资格对它的价值发表意见。不过，』他说，『我想这也不至于造成什么实质的差别，因为我完全——咳呃，咳呃——悉听尊便——咳呃！——有个限度——咳呃呃！——有个限度，』他说。这就有点儿惹恼我了，」大卫说。「我一眼就看穿了他心里打的算盘。『呃，』我说，『弗茹先生，我看实情是我掉在泥里、您陷在淖里，彼此彼此——您女儿牵走了我的马，』我说。『您眼下打的交道，可不是马贩子，』我说，『虽然我不否认我买马卖马，时不时还从中挣几个。您打交道的，是银行家大卫·哈勒姆；而我呢，我当自己是同一位淑女打交道——要不就算替她父亲记在这笔账上，』我说。
+「『咳呃，咳呃！我无意冒犯，先生，』他说。
+「『没存那个心，就不领那个情，』我说。『听着，』我说，『前天有人出我一百七十五块买那匹马，我没肯。这个价我卖不得，』我说。
+「『咳呃，呃！那是自然，』他说。
+「『且慢，』我说。『我卖不得，是因为我*说过*不卖；不过您要是乐意开支票，一百七*十六*块，』我说，『咱们就算成交。』」说的人呵呵一笑，顿住了。
+「后来呢？」约翰说。
+「这个嘛，」大卫说，「嘿、嘿、嘿、嘿！这一下把他的风头全拆了，脸红得赛甜菜。『咳——呃——呃——呃啊！说真的，』他说，『少于两百块，我实在开不了口。』
+「『好，』我说，『我派人把马送上去。一百七十六，就这个价，不多不少，』说着我就从椅子里站了起来。」
+「那他怎么说？」约翰问。
+「呃，」哈勒姆先生答道，「他把脖子往领子和领结里缩了缩，清了几回嗓子，说：『您叫我为难了，哈勒姆先生。小女一心在这匹马上，可是——咳——呃——呃——呃！』
+
+===Original===
+
+﻿—with a kind of a smile like a wrinkle in a boot, ‘I can’t very well tell her that I wouldn’t buy him because you wouldn’t accept a higher offer than your own price. I﻿—I think I must accede to your proposition, an’﻿—he-uh-uh﻿—accept the favor,’ he says, draggin’ the words out by the roots.
+“ ‘No favor at all,’ I says, ‘not a bit on’t, not a bit on’t. It was the cleanest an’ slickist deal I ever had,’ I says, ‘an’ I’ve had a good many. That girl o’ your’n,’ I says, ‘if you don’t mind my sayin’ it, comes as near bein’ a full team an’ a cross dog under the wagin as you c’n git; an’ you c’n tell her if you think fit,’ I says, ‘that if she ever wants anythin’ more out o’ *my* barn I’ll throw off twenty-four dollars ev’ry time, if she’ll only do her own buyin’.’
+“Wa’al,” said Mr. Harum, “I didn’t know but what he’d gag a little at that, but he didn’t seem to, an’ when he went off after givin’ me his check, he put out his hand an’ shook hands, a thing he never done before.”
+“That was really very amusing,” was John’s comment.
+“ ’T wa’n’t a bad day’s work either,” observed Mr. Harum. “I’ve sold the crowd a good many hosses since then, an’ I’ve laughed a thousan’ times over that pertic’ler trade. Me ’n Miss Claricy,” he added, “has alwus ben good friends sence that time﻿—an’ she ’n Polly are reg’lar neetups. She never sees me in the street but what it’s ‘How dee do, Mr. H-a-rum?’ An’ I’ll say, ‘Ain’t that ole hoss wore out yet?’ or, ‘When you comin’ ’round to run off with another hoss?’ I’ll say.”
+At this point David got out of his chair, yawned, and walked over to the window.
+“Did you ever in all your born days,” he said, “see such dum’d weather? Jest look out there﻿—no sleighin’, no wheelin’, an’ a barn full wantin’ exercise. Wa’al, I guess I’ll be moseyin’ along.” And out he went.
+
+===Chinese===
+
+「——脸上挂着一种笑，像靴子上的褶子，『我总不好对她说，我不肯买它，是因为你不肯接受高出你自己开的价钱。我——我想我只好依从先生的提议，咳——呃呃——领受这份情了，』他说，一个字一个字从根上往外拽。
+「『什么情不情的，』我说，『一点儿不是，一点儿不是。这是我这辈子顶干净、顶漂亮的买卖，』我说，『我经手过的可多了。您那闺女，』我说，『您别见怪，简直是全套的好牲口外加车底下一条咬人的狗——要什么有什么；您觉得合适就跟她说，』我说，『往后她还想要*我*马房里的什么东西，回回给她减二十四块，只要她亲自来买。』
+「呃，」哈勒姆先生说，「我还当他听了这话要唯一下，他倒像是没有；开完支票临走，还伸出手来同我握了握——这是他从来没有过的。」
+「这可真有意思，」约翰评道。
+「那天的活计也着实不赖，」哈勒姆先生说。「打那以后我卖给他们一家人好些马，那一笔特别的买卖我笑过一千回。我跟克拉丽丝小姐，」他补一句，「打那时起一直是好朋友——她同波莉也常来常往。她在街上一瞧见我，准是：『你好哇，哈——勒——姆先生？』我就说：『那匹老马还没骑垮呀？』要不就说：『你几时再来牵跑一匹呀？』我说。」
+说到这儿，大卫从椅子里起来，打了个哈欠，踱到窗前。
+「你活了这些年，」他说，「见过这种见鬼的天没有？你瞧瞧外头——雪橇走不了，车轮也走不了，满满一马棚的马等着遛。呃，我看我该溜达着去了。」说着他就出去了。
+
+## XXX / 三十
+===Original===
+
+If John Lenox had kept a diary for the first year of his life in Homeville most of its pages would have been blank.
+The daily routine of the office (he had no assistant but the callow Hopkins) was more exacting than laborious, but it kept him confined seven hours in the twenty-four. Still, there was time in the lengthened days as the year advanced for walking, rowing, and riding or driving about the picturesque country which surrounds Homeville. He and Mr. Harum often drove together after the bank closed, or after “tea,” and it was a pleasure in itself to observe David’s dexterous handling of his horses, and his content and satisfaction in the enjoyment of his favorite pastime. In pursuit of business he “jogged ’round,” as he said, behind the faithful Jinny, but when on pleasure bent, a pair of satin-coated trotters drew him in the latest and “slickest” model of top-buggies.
+“Of course,” he said, “I’d ruther ride all alone than not to ride at all, but the’s twice as much fun in’t when you’ve got somebody along. I ain’t much of a talker, unless I happen to git started” (at which assertion John repressed a smile), “but once in a while I like to have somebody to say somethin’ to. You like to come along, don’t ye?”
+“Very much indeed.”
+“I used to git Polly to come once in a while,” said David, “but it wa’n’t no pleasure to her. She hadn’t never ben used to hosses an’ alwus set on the edge of the seat ready to jump, an’ if one o’ the critters capered a little she’d want to git right out then an’ there. I reckon she never went out but what she thanked mercy when she struck the hoss block to git back with hull bones.”
+“I shouldn’t have thought that she would have been nervous with the reins in your hands,” said John.
+“Wa’al,” replied David, “the last time she come along somethin’ give the team a little scare an’ she reached over an’ made a grab at the lines. That,” he remarked with a grin, “was quite a good while ago. I says to her when we got home, ‘I guess after this you’d better take your airin’s on a stun-boat. You won’t be so liable to git run away with an’ throwed out,’ I says.”
+John laughed a little, but made no comment.
+“After all,” said David, “I dunno ’s I blamed her fer bein’ skittish, but I couldn’t have her grabbin’ the lines.
+
+===Chinese===
+
+约翰·莱诺克斯要是把他在霍姆维尔头一年的日子记成日记，那一本差不多页页都是白的。
+办事处（他底下没有帮手，只有个乳臭未干的霍普金斯）的日常事务，与其说累人，不如说琐碎缠人，可它一天二十四小时里锁他七个钟头。不过，随着年景向前，白日拉长，倒也有工夫去散步、划船，骑马或驾车兜一兜霍姆维尔四下那片风景如画的乡野。银行落账以后，或是「晚茶」以后，他常跟哈勒姆先生一起驾车出去；单看大卫摆弄他那几匹马的利落手法，看他沉在自己这桩心爱的消遣里那份自足惬意，本身就是一桩乐趣。为生意奔忙的时候，照他的话说，他「颠儿颠儿」地赶着忠心的金尼；可要是出去取乐，拉车的就是一对缎子毛皮的光亮快马，车是顶时新、「顶溜光」的活顶小马车。
+「当然，」他说，「赶不上搭伴儿，俺宁可一个人驾；可有人同行，乐子就翻一倍。俺算不上多健谈的，除非恰好打开了话匣子」（对这个断语，约翰憋住了一个笑），「可俺隔三差五也想有个人说说话。你乐意一块儿来，是不是？」
+「非常乐意。」
+「俺从前偶尔拉上波莉，」大卫说，「可对她算不得乐子。她从来没惯过马，永远坐在座位边儿上，随时预备跳车；哪匹小牲口稍稍撒个欢儿，她当场就要求下去。俺估摸她回回出去，两只脚踩回上马石、骨头还囫囵着的时候，都得谢天谢地。」
+「缰绳在您手里，她还会紧张，这我可没想到。」约翰说。
+「这个嘛，」大卫答道，「末了那回她同去，不知什么惊了牲口一下，她探过身来就抓缰绳。那，」他咧嘴一乐，「可是老早以前的事了。到家俺跟她说：『俺想往后你最好坐石船去兜风，不容易叫马惊了把你甩出去。』俺说。」
+约翰笑了笑，没搭腔。
+「说到底，」大卫说，「她胆小俺也不能怪她，可俺不能由着她抓缰绳。
+
+===Original===
+
+It’s curi’s,” he reflected, “I didn’t used to mind what I rode behind, nor who done the drivin’, but I’d have to admit that as I git older I prefer to do it myself, I ride ev’ry once in a while with fellers that c’n drive as well, an’ mebbe better, ’n I can, an’ I know it, but if anythin’ turns up, or looks like it, I can’t help wishin’ ’t I had holt o’ the lines myself.”
+The two passed a good many hours together thus beguiling the time. Whatever David’s other merits as a companion, he was not exacting of response when engaged in conversation, and rarely made any demands upon his auditor.
+---
+During that first year John made few additions to his social acquaintance, and if in the summer the sight of a gay party of young people caused some stirrings in his breast, they were not strong enough to induce him to make any attempts toward the acquaintance which he might have formed. He was often conscious of glances of curiosity directed toward himself, and Mr. Euston was asked a good many questions about the latest addition to his congregation.
+Yes, he had called upon Mr. Lenox and his call had been returned. In fact, they had had several visits together﻿—had met out walking once and had gone on in company. Was Mr. Lenox “nice”? Yes, he had made a pleasant impression upon Mr. Euston, and seemed to be a person of intelligence and good breeding﻿—very gentlemanlike. Why did not people know him? Well, Mr. Euston had made some proffers to that end, but Mr. Lenox had merely expressed his thanks. No, Mr. Euston did not know how he happened to be in Homeville and employed by that queer old Mr. Harum, and living with him and his funny old sister; Mr. Lenox had not confided in him at all, and though very civil and pleasant, did not appear to wish to be communicative.
+So our friend did not make his entrance that season into the drawing or dining rooms of any of what David called the “nabobs’ ” houses. By the middle or latter part of October Homeville was deserted of its visitors and as many of that class of its regular population as had the means to go with and a place to go to.
+It was under somewhat different auspices that John entered upon the second winter of his sojourn. It has been made plain that his relations with his employer and the kind and lovable Polly were on a satisfactory and permanent footing.
+
+===Chinese===
+
+也怪，」他若有所思，「早年间俺不在乎身后驾的是什么，也不在乎赶车的是谁；可俺得认账，人上了年纪，就宁可自个儿赶。俺隔三差五也搭那些赶得跟俺一样好、兴许更好的伙计的车，俺心里有数；可一有什么动静，或者像要有什么动静，俺就管不住地想，缰绳要攥在俺自个儿手里才好。」
+两人就这样消磨掉许多个钟头。不论大卫当同伴还有多少别的长处，他聊起天来从不苛求应答，也难得向他那位听客索取什么。
+---
+头一年里，约翰在社交相识上几乎没有什么添进项。夏天，望见一伙兴冲冲的年轻人，他胸口也不无荡漾，可那点荡漾还不足以叫他主动去攀那份本来攀得上的交情。他常常觉出人家朝他投来的好奇目光；关于教会里这位新来的会友，尤斯顿先生让人问了一回又一回。
+是，他拜访过莱诺克斯先生，回拜也回过了。其实他们互相走动过几回——有一回散步撞见，还结伴走了一程。莱诺克斯先生「好吗」？好，他给尤斯顿先生的印象很愉快，瞧着是位有见识、有教养的人——很有些绅士风度。那怎么大家都不认识他呢？这个嘛，尤斯顿先生往这上头使过几回劲，可莱诺克斯先生只是道谢。不，尤斯顿先生不知道他怎么落到霍姆维尔来，受雇于那么个古怪的老哈勒姆先生，还同他和他那位滑稽的老姐姐住在一处；莱诺克斯先生压根儿没跟他交过心，人虽然客气可亲，瞧着却不想多说。
+于是咱这位朋友那一季没能在任何一户大卫口中的「大财主」家的客厅或饭厅里登场。到十月过半、将近月底，霍姆维尔就送空了它的游客，连同那一等走得起也有处可去的常住人家。
+约翰迎来旅居的第二个冬天，光景已大不相同。他的东家、还有好心又可爱的波莉待他如何，前文已交代得明白：那是一种妥帖而长久的情分。
+
+===Original===
+
+“I’m dum’d,” said David to Dick Larrabee, “if it hain’t got putty near to the p’int when if I want to git anythin’ out o’ the common run out o’ Polly, I’ll have to ask John to fix it fer me. She’s like a cow with a calf,” he declared.
+“David sets all the store in the world by him,” stated Mrs. Bixbee to a friend, “though he don’t jes’ let on to﻿—not in so many words. He’s got a kind of a notion that his little boy, if he’d lived, would ’a’ ben like him some ways. I never seen the child,” she added, with an expression which made her visitor smile, “but as near ’s I c’n make out f’m Dave’s tell, he must ’a’ ben redheaded. Didn’t you know ’t he’d ever ben married? Wa’al, he was fer a few years, though it’s the one thing﻿—wa’al, I don’t mean exac’ly that﻿—it’s *one* o’ the things he don’t have much to say about. But once in a while he’ll talk about the boy, what he’d be now if he’d lived, an’ so on; an’ he’s the greatest hand fer childern﻿—everlastin’ly pickin’ on ’em up when he’s ridin’ and such as that﻿—an’ I seen him once when we was travelin’ on the cars go an’ take a squawlin’ baby away f’m it’s mother, who looked ready to drop, an’ lay it across that big chest of his, an’ the little thing never gave a whimper after he got it into his arms﻿—jest went right off to sleep. No,” said Mrs. Bixbee, “I never had no childern, an’ I don’t know but what I was glad of it at the time; Jim Bixbee was about as much baby as I thought I could manage, but now﻿—”
+There was some reason for not concluding the sentence, and so we do not know what was in her mind.
+
+===Chinese===
+
+「俺敢说，」大卫对迪克·拉腊比讲，「眼瞅着快到这个地步了：俺想从波莉那儿得点什么寻常不容易到手的好处，都得求约翰替俺去说。她如今像头带犊儿的母牛。」他宣称。
+「大卫把他疼到骨头缝里了，」比克斯比太太对一位朋友说，「虽说他不肯那么露——话不点破。他心里有个念想，他那小男孩要是活着，有几处准得像他。那孩子俺没见过，」她添了一句，那副神情逗得来客直笑，「可照戴夫的说法俺估摸，那孩子准是个红头发。你知道他成过家么？这个嘛，他成过几年家，虽说那是他……这个嘛，俺也不单指那一件——那是他*不大*提的几件事里的一件。可他偶尔也念叨那孩子，说他要是活着，如今该是什么样，这一路的话；他是顶喜欢小孩儿的人——坐车出门见着就往车上抱，这一路的事——有一回俺们坐火车，俺亲眼见他从一个眼看要散架的娘怀里接过一个哭嚎的奶娃娃，往他那个宽胸脯上一横，小东西一进他胳膊就一声不吭了——直挺挺睡了过去。不，」比克斯比太太说，「俺没养过孩子；当年俺是不是庆幸，俺说不好；吉姆·比克斯比那么一个大婴孩，俺就觉着够俺操持的了。可如今——」
+这句话没说完自有它的缘故，所以她心里想的什么，我们也就无从知道了。
+
+## XXXI / 三十一
+===Original===
+
+The year that had passed had seemed a very long one to John, but as the months came and went he had in a measure adjusted himself to the change in his fortunes and environment; and so as time went on the poignancy of his sorrow and regret diminished, as it does with all of us. Yet the sight of a gray-haired man still brought a pang to his heart, and there were times of yearning longing to recall every line of the face, every detail of the dress, the voice, the words, of the girl who had been so dear to him, and who had gone out of his life as irrevocably, it seemed to him, as if by death itself. It may be strange, but it is true that for a very long time it never occurred to him that he might communicate with her by mailing a letter to her New York address to be forwarded, and when the thought came to him the impulse to act upon it was very strong, but he did not do so. Perhaps he would have written had he been less in love with her, but also there was mingled with that sentiment something of bitterness which, though he could not quite explain or justify it, did exist. Then, too, he said to himself, “Of what avail would it be? Only to keep alive a longing for the impossible.” No, he would forget it all. Men had died and worms had eaten them, but not for love. Many men lived all their lives without it and got on very well too, he was aware. Perhaps some day, when he had become thoroughly affiliated and localized, he would wed a village maiden, and rear a Freeland County brood. Our friend, as may be seen, had a pretty healthy mind, and we need not sympathize with him to the disturbance of our own peace.
+Books accumulated in the best bedroom. John’s expenses were small, and there was very little temptation, or indeed opportunity, for spending. At the time of his taking possession of his quarters in David’s house he had raised the question of his contribution to the household expenses, but Mr. Harum had declined to discuss the matter at all and referred him to Mrs. Bixbee, with whom he compromised on a weekly sum which appeared to him absurdly small, but which she protested she was ashamed to accept. After a while a small upright piano made its appearance, with Aunt Polly’s approval.
+“Why, of course,” she said. “You needn’t to hev ast me. I’d like to hev you anyway.
+
+===Chinese===
+
+过去这一年，在约翰觉着实在漫长；可月份来来去去，他对自身际遇和环境的变迁总算安顿了几分；于是随着时光流转，那份悲伤悔恨的尖锐，也像咱们所有人一样，慢慢钝了。然而望见头发花白的男人，他心口还是要疼一下；有些时候，他渴念得厉害，想唤回那张脸的每一根线条、衣着的每一处细节，还有那姑娘的声音、话语——她曾是他心头那么亲的人，而她走出了他的生命；照他看来，走得像死了一样，再唤不回。说来奇怪，却是实情：有很长一段日子，他压根儿没想到可以往她纽约的住址寄一封信请人转交；等这念头冒出来，照着办的冲动又十分强烈，可他没有写。兴许他对她的爱要是少一点儿，倒写得出手；只是那份感情里还掺着一点苦味，他虽然说不清、也摆不平这苦味的道理，可它确确实实在。再说，他跟自己讲：「写了又有什么用？不过叫一份无望的想望多活几天罢了。」不，他要把它统统忘掉。古来的男人们为爱死过、叫虫子啃过——可不是为爱死的。多少人一辈子没有它，照样过得好好的，这个他知道。兴许有朝一日，等他彻头彻尾落了地、生了根，他就娶一位村里的姑娘，养一窝弗里兰县的儿女。咱这位朋友，看得出，心智康健得很；我们不必为他分忧分到搅了自家的安宁。
+顶好的那间卧室里，书越积越多。约翰开销很小，花钱的诱惑本就不多，机会更是几乎没有。搬进大卫家的住处时，他提过一回应摊多少家用，可哈勒姆先生根本不肯商量，把他推给比克斯比太太；太太跟他在一个每周的数目上讲妥——那数目小得叫他觉得荒唐，她却还嫌收了脸上挂不住。过些日子，一架小竖式钢琴进了门，那是波莉姑妈点了头的。
+「哎呀，那还用问，」她说，「你原本不必来问俺。不管怎么着俺都乐意。
+
+===Original===
+
+I like music ever so much, an’ so does David, though I guess it would floor him to try an’ raise a tune. I used to sing quite a little when I was younger, an’ I gen’ally help at church an’ prayer meetin’ now. Why, cert’nly. Why not? When would you play if it wa’n’t in the evenin’? David sleeps over the wing. Do you hear him snore?”
+“Hardly ever,” replied John, smiling. “That is to say, not very much﻿—just enough sometimes to know that he is asleep.”
+“Wa’al,” she said decidedly, “if he’s fur enough off so ’t you can’t hear *him*, I guess he won’t hear *you* much, an’ he sure won’t hear you after he gits to sleep.”
+So the piano came, and was a great comfort and resource. Indeed, before long it became the regular order of things for David and his sister to spend an hour or so on Sunday evenings listening to his music and their own as well﻿—that is, the music of their choice﻿—which latter was mostly to be found in “Carmina Sacra” and “Moody and Sankey”; and Aunt Polly’s heart was glad indeed when she and John together made concord of sweet sounds in some familiar hymn tune, to the great edification of Mr. Harum, whose admiration was unbounded.
+---
+“Did I tell you,” said David to Dick Larrabee, “what happened the last time me an’ John went ridin’ together?”
+“Not’s I remember on,” replied Dick.
+“Wa’al, we’ve rode together quite a consid’able,” said Mr. Harum, “but I hadn’t never said anythin’ to him about takin’ a turn at the lines. This day we’d got a piece out into the country an’ I had the brown colts. I says to him, ‘Ever do any drivin’?”
+“ ‘More or less,’ he says.
+“ ‘Like to take the lines fer a spell?’ I says.
+“ ‘Yes,’ he says, lookin’ kind o’ pleased, ‘if you ain’t afraid to trust me with ’em,’ he says.
+“ ‘Wa’al, I’ll be here,’ I says, an’ handed ’em over. Wa’al, sir, I see jest by the way he took holt on ’em it wa’n’t the fust time, an’ we went along to where the road turns in through a piece of woods, an’ the track is narrer, an’ we run slap onto one o’ them dum’d road-engines that had got wee-wawed putty near square across the track. Now I tell ye,” said Mr. Harum, “them hosses didn’t like it fer a cent, an’ tell the truth I didn’t like it no better. We couldn’t go ahead fer we couldn’t git by the cussed thing, an’ the hosses was ’par’ntly tryin’ to git back under the buggy, an’, scat my —﻿—﻿—!
+
+===Chinese===
+
+俺顶喜欢音乐，戴维也一样——虽说俺估摸叫他起个调儿，能把他难趴下。俺年轻那会儿歌唱得不少，如今教堂和祷告会上，俺一般也帮着唱。哎呀，自然可以。为什么不可以？不在晚上弹，你还挑什么时候弹？戴维睡在厢房上头。你听得见他打呼不？」
+「几乎听不见，」约翰笑着答，「就是说，不常听得见——有时候刚好够知道他睡着了。」
+「这个嘛，」她斩钉截铁，「他要远到你看*不见*他，那他也就听不大见*你*；等他睡实了，更是一准儿听不见。」
+于是钢琴来了，成了莫大的安慰和倚傍。真的，没过多久，周日晚间听一两个钟头的音乐，就成了大卫姐弟的定例——听他的音乐，也听他们自己的，即他们点的那一路——多半出在《圣歌集》和《穆迪与桑基》两本里；每回跟约翰一起，在某支熟稔的圣歌调子里弄出一片和谐的妙音，波莉姑妈的心是真欢喜，哈勒姆先生也大受教益，他那分叹服漫无边际。
+---
+「俺跟你讲过没有，」大卫对迪克·拉腊比说，「上回俺跟约翰一块儿出去驾车，出了什么事？」
+「记不得你讲过。」迪克答。
+「这个嘛，俺们一道驾过不老少回，」哈勒姆先生说，「可俺从没跟他说过叫他上手缰绳的话。那天俺们出到乡下一截，驾的是那对栗色驹子。俺问他：『驾过车没有？』
+「『多少驾过。』他说。
+「『愿不愿意掌一阵缰绳？』俺说。
+「『愿意，』他说，瞧着有几分欢喜，『只要你不怕交给我。』他说。
+「『这个嘛，俺就在这儿坐着。』俺说着，把缰绳递了过去。这个嘛，先生，光看他接缰绳那一下，俺就知道他不是头一回；俺们一路走到大路拐进一片树林子的地方，道窄了，迎面正撞上那么一台倒霉的路上蒸汽机，歪歪扭扭，横在道上快成个正十字了。俺告诉你，」哈勒姆先生说，「那两匹马一点儿也不喜欢它，说实话俺也一样不喜欢。往前走不成——那挨千刀的玩意儿堵着过不去；两匹马明摆着在想倒退到车厢底下去，哎呀俺的——！」
+
+===Original===
+
+if he didn’t straighten ’em out an’ back ’em ’round in that narrer road, an’ hardly scraped a wheel. Yes, sir,” declared Mr. Harum, “I couldn’t ’a’ done it slicker myself, an’ I don’t know nobody that could.”
+“Guess you must ’a’ felt a little ticklish yourself,” said Dick sympathetically, laughing as usual.
+“Wa’al, you better believe,” declared the other. “The’ was ’bout half a minute when I’d have sold out mighty cheap, an’ took a promise fer the money. He’s welcome to drive any team in *my* barn,” said David, feeling﻿—in which view Mr. Larrabee shared﻿—that encomium was pretty well exhausted in that assertion.
+“I don’t believe,” said Mr. Harum after a moment, in which he and his companion reflected upon the gravity of his last declaration, “that the’s any dum thing that feller can’t do. The last thing ’s a piany. He’s got a little one that stands up on it’s hind legs in his room, an’ he c’n play it with both hands ’thout lookin’ on. Yes, sir, we have reg’lar concerts at my house ev’ry Sunday night, admission free, an’ childern half price, an’,” said David, “you’d ought to hear him an’ Polly sing, an’﻿—he, he, he! you’d ought to *see* her singin’﻿—tickleder ’n a little dog with a nosegay tied to his tail.”
+
+===Chinese===
+
+他不慌不忙把两匹马捋顺，就着那条窄道倒车掉了个头，轮子几乎没蹭着一星。是这么回事，先生，」哈勒姆先生宣称，「俺自个儿也办不了那么利索，俺也不认得谁办得了。」
+「你自己当时八成也捏一把汗吧。」迪克照例笑着说，很是体贴。
+「这个嘛，那还用说，」对方宣称。「有那么半分钟，俺贱卖贱卖，赊账都肯。俺马棚里随便哪一乘车，都随他驾。」大卫说。他觉得——拉腊比先生也作如是观——这句考语已是把话夸到了头。
+「俺不信，」哈勒姆先生过了一会儿说；这一会儿里，他和同伴都掂了掂他上一句宣言的分量。「俺不信有那小伙子办不来的倒霉事。顶新一样是钢琴。他屋里有一架小的，用两条后腿站着的，他能两只手一齐弹，眼睛都不用看。是这么回事，先生，俺家如今每礼拜天晚上开正式音乐会，免票入场，小孩儿半价。还有，」大卫说，「你真该听听他跟波莉唱，还有——嘿嘿嘿！你更该*看看*她唱的模样——美得像条尾巴上拴了花束的小狗儿。」
+
+## XXXII / 三十二
+===Original===
+
+Our friend’s acquaintance with the rector of St. James’s church had grown into something like friendship, and the two men were quite often together in the evening. John went sometimes to Mr. Euston’s house, and not unfrequently the latter would spend an hour in John’s room over a cigar and a chat. On one of the latter occasions, late in the autumn, Mr. Euston went to the piano after sitting a few minutes and looked over some of the music, among which were two or three hymnals. “You are musical,” he said.
+“In a modest way,” was the reply.
+“I am very fond of it,” said the clergyman, “but have little knowledge of it. I wish I had more,” he added in a tone of so much regret as to cause his hearer to look curiously at him. “Yes,” he said, “I wish I knew more﻿—or less. It’s the bane of my existence,” declared the rector with a half laugh. John looked inquiringly at him, but did not respond.
+“I mean the music﻿—so called﻿—at St. James’s,” said Mr. Euston. “I don’t wonder you smile,” he remarked; “but it’s not a matter for smiling with me.”
+“I beg pardon,” said John.
+“No, you need not,” returned the other, “but really﻿—Well, there are a good many unpleasant and disheartening experiences in a clergyman’s life, and I can, I hope, face and endure most of them with patience, but the musical part of my service is a never-ending source of anxiety, perplexity, and annoyance. I think,” said Mr. Euston, “that I expend more nerve tissue upon that branch of my responsibilities than upon all the rest of my work. You see we can not afford to pay any of the singers, and indeed my people﻿—some of them, at least﻿—think fifty dollars is a great sum for poor little Miss Knapp, the organist. The rest are volunteers, or rather, I should say, have been pressed into the service. We are supposed to have two sopranos and two altos; but in effect it happens sometimes that neither of a pair will appear, each expecting the other to be on duty. The tenor, Mr. Hubber, who is an elderly man without any voice to speak of, but a very devout and faithful churchman, is to be depended upon to the extent of his abilities; but Mr. Little, the bass﻿—well,” observed Mr. Euston, “the less said about him the better.”
+“How about the organist?” said John. “I think she does very well, doesn’t she?”
+“Miss Knapp is the one redeeming feature,” replied the rector, “but she has not much courage to interfere.
+
+===Chinese===
+
+我们这位朋友同圣詹姆斯堂主任牧师的交情，已经近乎友谊了，两人晚上时常聚在一处。约翰有时去尤斯顿先生府上，后者也往往到约翰房里消磨一个钟头，抽抽烟聊聊天。深秋的一个这样的晚上，尤斯顿先生坐了几分钟便走到钢琴前，翻了翻琴上的乐谱，其中有两三本赞美诗集。「你懂音乐，」他说。
+「略通一点，」对方答。
+「我很喜爱它，」牧师说，「可是懂得太少。但愿懂得多些，」他补上一句，语气里的憾恨之重，叫听的人不禁诧异地看他。「是啊，」他说，「但愿我懂得多些——要不就少些。它是我此生的祸根，」主任牧师半笑着宣称。约翰询问般地望着他，没有接话。
+「我是说圣詹姆斯堂的那音乐——所谓的音乐，」尤斯顿先生说。「你笑我不足为怪，」他说；「可这在我不是个可笑的题目。」
+「恕我失礼，」约翰说。
+「不，不必，」对方答道，「可是说真的——唉，牧师的一生里有的是不痛快、叫人灰心的遭遇，其中大半，我希望，我都能以忍耐面对、承受；唯独礼拜里的音乐那一门，是我焦虑、惶惑、烦恼的无尽之源。我想，」尤斯顿先生说，「我花在这份职责上的脑髓，比花在其余全部工作上的加起来还多。你瞧，歌者我们是付不起工钱的；说实在的，我的教民——至少有些人——觉得给那位可怜的小个子风琴师纳普小姐五十块就是天大的数目了。其余的都是志愿的，或者不如说，是被拉来服役的。照编制我们有两名女高音、两名女低音；可实际上有时一对儿谁也不露面，一个指望另一个当值。男高音哈伯先生上了年纪，嗓子谈不上了，人却是极虔诚、极尽本分的教友，他那点能力是靠得住的；至于男低音利特尔先生——呃，」尤斯顿先生说，「他这个人，还是少说为妙。」
+「风琴师呢？」约翰说。「我看她弹得挺不错，是不是？」
+「纳普小姐是唯一可取的一点，」牧师答道，「可她不大敢去管。
+
+===Original===
+
+Hubber is nominally the leader, but he knows little of music.” Mr. Euston gave a sorry little laugh. “It’s trying enough,” he said, “one Sunday with another, but on Christmas and Easter, when my people make an unusual effort, and attempt the impossible, it is something deplorable.”
+John could not forbear a little laugh. “I should think it must be pretty trying,” he said.
+“It is simply corroding,” declared Mr. Euston.
+They sat for a while smoking in silence, the contemplation of his woes having apparently driven other topics from the mind of the harassed clergyman. At last he said, turning to our friend:
+“I have heard your voice in church.”
+“Yes?”
+“And I noticed that you sang not only the hymns but the chants, and in a way to suggest the idea that you have had experience and training. I did not come here for the purpose,” said Mr. Euston, after waiting a moment for John to speak, “though I confess the idea has occurred to me before, but it was suggested again by the sight of your piano and music. I know that it is asking a great deal,” he continued, “but do you think you could undertake, for a while at least, to help such a lame dog as I am over the stile? You have no idea,” said the rector earnestly, “what a service you would be doing not only to me, but to my people and the church.”
+John pulled thoughtfully at his mustache for a moment, while Mr. Euston watched his face. “I don’t know,” he said at last in a doubtful tone. “I am afraid you are taking too much for granted﻿—I don’t mean as to my good will, but as to my ability to be of service, for I suppose you mean that I should help in drilling your choir.”
+“Yes,” replied Mr. Euston. “I suppose it would be too much to ask you to sing as well.”
+“I have had no experience in the way of leading or directing,” replied John, ignoring the suggestion, “though I have sung in church more or less, and am familiar with the service, but even admitting my ability to be of use, shouldn’t you be afraid that my interposing might make more trouble than it would help? Wouldn’t your choir resent it? Such people are sometimes jealous, you know.”
+“Oh, dear, yes,” sighed the rector. “But,” he added, “I think I can guarantee that there will be no unpleasant feeling either toward you or about you.
+
+===Chinese===
+
+哈伯名义上是领唱，可他差不多不懂音乐。」尤斯顿先生发出一声苦笑。「平常一个礼拜挨一个礼拜，也就够受的了，」他说，「可一到圣诞节、复活节，我的教民们格外使劲，去够那够不着的东西，那就真正是惨不忍闻了。」
+约翰忍不住笑了。「我想那一定相当难熬，」他说。
+「简直是销魂蚀骨，」尤斯顿先生宣称。
+两人默默抽了一阵子烟；这位受折磨的牧师心里显然装满了他的苦难，别的题目都被挤了出去。末了他转向我们这位朋友说：
+「我在教堂里听见过你的嗓音。」
+「哦？」
+「我留意到你不但唱赞美诗，连应答的启应曲也唱，那个唱法，听着就像受过训练、有过阅历。我今天不是为这个来的，」尤斯顿先生说，他等了约翰一刻，见他没有开口，「虽然我承认这念头早动过，见了你的钢琴和乐谱，它又冒上来了。我知道这要求提得太重，」他接着说，「可你想，你能不能担起来——哪怕只担一阵子——扶我这样一条瘸腿狗越过篱阶？你想象不出，」牧师恳切地说，「这对我不但是多大的恩德，对我的教民和教堂都是。」
+约翰若有所思地拈了一会儿上髭，尤斯顿先生望着他的脸。「我不知道，」他终于带着迟疑的口气说。「我怕你想得太当然——不是指我的好意，是指我出力的本事；我想你的意思是要我帮你操练唱诗班吧。」
+「正是，」尤斯顿先生答。「要是连唱也请你唱，那我想就要求过头了。」
+「领唱也好，指挥也好，我都没有经验，」约翰不接那个茬，答道，「虽说教堂里我也多少唱过，礼拜的规矩也熟；可就算承认我帮得上忙，你不怕我插一手，添的乱比帮的忙还多么？你的唱诗班不会记恨么？这种人有时候是好妒的，你知道。」
+「哎，是啊，」牧师叹道。「不过，」他补一句，「我想我可以担保，对你也好、因你也好，都不会有不痛快的心思。
+
+===Original===
+
+Your being from New York will give you a certain prestige, and their curiosity and the element of novelty will make the beginning easy.”
+There came a knock at the door and Mr. Harum appeared, but, seeing a visitor, was for withdrawing.
+“Don’t go,” said John. “Come in. Of course you know Mr. Euston.”
+“Glad to see ye,” said David, advancing and shaking hands. “You folks talkin’ bus’nis?” he asked before sitting down.
+“I am trying to persuade Mr. Lenox to do me a great favor,” said Mr. Euston.
+“Well, I guess he won’t want such an awful sight o’ persuadin’,” said David, taking a chair, “if he’s able to do it. What does he want of ye?” he asked, turning to John. Mr. Euston explained, and our friend gave his reasons for hesitating﻿—all but the chief one, which was that he was reluctant to commit himself to an undertaking which he apprehended would be not only laborious but disagreeable.
+“Wa’al,” said David, “as fur ’s the bus’nis itself ’s concerned, the hull thing’s all nix-cum-rouse to me; but as fur ’s gettin’ folks to come an’ sing, you c’n git a barn full, an’ take your pick; an’ a feller that c’n git a pair of hosses an’ a buggy out of a tight fix the way you done a while ago ought to be able to break in a little team of half a dozen women or so.”
+“Well,” said John, laughing, “*you* could have done what I was lucky enough to do with the horses, but﻿—”
+“Yes, yes,” David broke in, scratching his cheek, “I guess you got me that time.”
+Mr. Euston perceived that for some reason he had an ally and advocate in Mr. Harum. He rose and said good night, and John escorted him downstairs to the door. “Pray think of it as favorably as you can,” he said, as they shook hands at parting.
+“Putty nice kind of a man,” remarked David when John came back; “putty nice kind of a man. ’Bout the only ’quaintance you’ve made of his kind, ain’t he? Wa’al, he’s all right fur ’s he goes. Comes of good stock, I’m told, an’ looks it. Runs a good deal to emptins in his preachin’ though, they say. How do you find him?”
+“I think I enjoy his conversation more than his sermons,” admitted John with a smile.
+“Less of it at times, ain’t the’?” suggested David.
+
+===Chinese===
+
+你从纽约来，这本身就给你一层身份；他们的好奇心加上新鲜劲儿，会让开头容易。」
+这时有人敲门，哈勒姆先生进来，一见有客，就要退出去。
+「别走，」约翰说。「进来。你当然认识尤斯顿先生。」
+「见到你真高兴，」大卫说着上前握手。落座之前他先问：「你们两位谈买卖呢？」
+「我正想说服伦诺克斯先生帮我一个大忙，」尤斯顿先生说。
+「呃，他要是办得到，我看也不用劝个死去活来，」大卫说着坐下。「他要你干什么？」他转向约翰问。尤斯顿先生解释了；我们这位朋友也摆了他迟疑的理由——只瞒下最主要的那条：他不愿把自己押给一件他料想不但费力而且无趣的事上。
+「这个嘛，」大卫说，「事体本身，整个儿我全是不懂装懂；可要说找人来唱，你能找来满满一马棚，随你挑；再说，一个能把两匹马加一辆单马车从死结里解出来的家伙——你前些日子就露过这一手——调教一挂六七个女人组的小队，总该对付得了。」
+「呃，」约翰笑道，「马那一手，*你*本来也办得到，只是运气叫我碰上了，再说——」
+「是，是，」大卫捫着腮帮子打断他，「那一回算你拿住了我。」
+尤斯顿先生看出，不知为什么，哈勒姆先生是他的同盟兼后援。他起身道了晚安，约翰送他下楼到门口。「请你千万往好里想，」分手握手时他说。
+「不赖的一个人，」约翰回来后大卫评道；「不赖的一个人。他这一路人里，差不多是你交上的独一个，是不是？呃，就他走的这一程来说，人没毛病。出身好人家，听说，瞧着也像。只是据说他讲道，爱多兑泔水。你觉得他怎么样？」
+「我想，听他聊天比听他讲道有意思，」约翰含笑承认。
+「有时候少来它一点儿，不就好了？」大卫提点道。
+
+===Original===
+
+“I may have told ye,” he continued, “that I wa’n’t a very reg’lar churchgoer, but I’ve ben more or less in my time, an’ when I did listen to the sermon all through, it gen’ally seemed to me that if the preacher ’d put all the’ really was in it together he wouldn’t need to have took only ’bout quarter the time; but what with scorin’ fer a start, an’ laggin’ on the back stretch, an’ ev’ry now an’ then breakin’ to a stan’still, I gen’ally wanted to come down out o’ the stand before the race was over. The’s a good many fast quarter hosses,” remarked Mr. Harum, “but them that c’n keep it up fer a full mile is scurce. What you goin’ to do about the music bus’nis, or hain’t ye made up your mind yet?” he asked, changing the subject.
+“I like Mr. Euston,” said John, “and he seems very much in earnest about this matter; but I am not sure,” he added thoughtfully, “that I can do what he wants, and I must say that I am very reluctant to undertake it; still, I don’t know but that I ought to make the trial,” and he looked up at David.
+“I guess I would if I was you,” said the latter. “It can’t do ye no harm, an’ it may do ye some good. The fact is,” he continued, “that you ain’t out o’ danger of runnin’ in a rut. It would do you good mebbe to git more acquainted, an’ mebbe this’ll be the start on’t.”
+“With a little team of half a dozen women, as you called them,” said John. “Mr. Euston has offered to introduce me to anyone I cared to know.”
+“I didn’t mean the singin’ folks,” responded Mr. Harum, “I meant the church folks in gen’ral, an’ it’ll come ’round in a natur’l sort of way﻿—not like bein’ took ’round by Mr. Euston as if you’d *ast* him to. You can’t git along﻿—you may, an’ have fer a spell, but not alwus﻿—with nobody to visit with but me an’ Polly an’ Dick, an’ so on, an’ once in a while with the parson; you ben used to somethin’ diff’rent, an’ while I ain’t sayin’ that Homeville soci’ty, pertic’lerly in the winter, ’s the finest in the land, or that me an’ Polly ain’t all right in our way, you want a change o’ feed once in a while, or you *may* git the colic. Now,” proceeded the speaker, “if this singin’ bus’nis don’t do more’n to give ye somethin’ new to think about, an’ take up an evenin’ now an’ then, even if it bothers ye some, I think mebbe it’ll be a good thing fer ye.
+
+===Chinese===
+
+「我兴许同你说过，」他接着说，「我上教堂不怎么按时候，可我这辈子多少也去过；凡是一篇讲道从头听到尾的，我总觉得，传道人要是把里头真有的货色归拢到一块儿，用四分之一的工夫也就尽够了；无奈他又是起步抢跑，又是后程泄劲，还时不时干脆停蹄站定，我往往等不到赛完就想自己从看台上下来。四分之一英里的快马有的是，」哈勒姆先生评道，「能撔满一英里的可稀罕。音乐这桩事你打算怎么着，拿定主意没有？」他换了个题目问。
+「我喜欢尤斯顿先生，」约翰说，「这件事上他看着也是诚心实意；只是我没有把握，」他若有所思地补道，「我能办成他要的；而且我得说，我很不愿意应承；可话说回来，也许我该试一试。」说着他抬头望大卫。
+「换了我，我看我就应了，」后者说。「坏不了你的事，兴许还对你有些好处。实情是，」他接着说，「你还没脱离往车辙里跑的危险。多结识些人，对你兴许有好处，这一桩兴许就是个起头。」
+「从你所谓的一挂六七个女人组的小队起头，」约翰说。「尤斯顿先生本来也提出，我乐意认识谁，他就引见谁。」
+「我说的不是唱歌的那些，」哈勒姆先生答道，「我说的是教堂里的众人，而且这层交情会顺其自然地转出来——不像叫尤斯顿先生领着挨家串门，倒像你*求*过他似的。光同我呀、波莉呀、迪克呀这一伙子走动，偶尔添个牧师，你是撑不下去的——兴许撑得住一阵子，撑不了一世；你过惯的是另一路日子；我倒不是说霍姆维尔的交际场——尤其是冬天——是全国头一等，也不是说我和波莉我们这一路不行；可草料也得偶尔换一换口味，不然你*会*得氙气的。再说了，」说话的接着讲，「这件唱歌的事，哪怕顶不济，也叫你有点新东西可想，隔三差五占去一个晚上，就算它烦你一些，我看多半是桩好事。
+
+===Original===
+
+They say a reasonable amount o’ fleas is good fer a dog﻿—keeps him from broodin’ over *bein’* a dog, mebbe,” suggested David.
+“Perhaps you are right,” said John. “Indeed, I don’t doubt that you are right, and I will take your advice.”
+“Thank you,” said David a minute or two later on, holding out the glass while John poured, “jest a wisdom toothful. I don’t set up to be no Sol’mon, an’ if you ever find out how I’m bettin’ on a race jest ‘copper’ me an’ you c’n wear di’monds, but I know when a hoss has stood too long in the barn as soon as the next man.”
+It is possible that even Mr. Euston did not fully appreciate the difficulties of the task which he persuaded our friend John to undertake; and it is certain that had the latter known all that they were to be he would have hardened his heart against both the pleadings of the rector and the advice of David. His efforts were welcomed and seconded by Mr. Hubber the tenor, and Miss Knapp the organist, and there was some earnestness displayed at first by the ladies of the choir; but Mr. Little, the bass, proved a hopeless case, and John, wholly against his intentions, and his inclinations as well, had eventually to take over the basso’s duty altogether, as being the easiest way﻿—in fact, the only way﻿—to save his efforts from downright failure.
+Without going in detail into the trials and tribulations incident to the bringing of the musical part of the service at Mr. Euston’s church up to a respectable if not a high standard, it may be said that with unremitting pains this end was accomplished, to the boundless relief and gratitude of that worthy gentleman, and to a good degree of the members of his congregation.
+
+===Chinese===
+
+「人家说，跳蚤适量，于狗有益——兴许免得它为自己*是*条狗想不开，」大卫提点道。
+「也许你说得对，」约翰说。「其实我不怀疑你是对的，我听你的。」
+「谢谢，」过了一两分钟大卫说，约翰斟酒时他递过杯子，「就添一智齿那么满。我不冒充所罗门；往后你要是打听到我赛马押了哪一头，只管反着押，包你戴得上钻石；可是马在棚里站得太久该出去了，这一点，我同旁人一样，一眼就知道。」
+恐怕连尤斯顿先生自己也未必掂量准他劝我们这位朋友约翰担下的差事有多难；而约翰倘若当时知道那难处的全部底细，他一定会硬起心肠，牧师的恳求也好，大卫的忠告也好，一概不听。他的努力受到男高音哈伯先生和风琴师纳普小姐的欢迎与配合，唱诗班的女士们起初也拿出几分认真；无奈男低音利特尔先生朽木难雕，约翰百般违背自己的本意、也违背自己的性情，末了只得把男低音的差事整个接了过来——这是免得心血付诸东流的最省事的路，其实也是唯一的路。
+尤斯顿先生教堂礼拜中的音乐这一门，后来总算提到了一个说得过去的——虽说谈不上高超的——水准；其间经历的种种试炼与磨难，此处不必细表。只消说，靠着一番不懈的辛苦，这个目标达成了；那位可敬的先生松了一口气，感激无涯，他的教民们也大半如此。
+
+## XXXIII / 三十三
+===Original===
+
+On a fine Sunday in summer after the close of the service the exit of the congregation of St. James’s church presents an animated and inspiring spectacle. A good many well-dressed ladies of various ages, and not quite so many well-dressed men, mostly (as David would have put it) “runnin’ a little younger,” come from out the sacred edifice with an expression of relief easily changeable to something gayer. A few drive away in handsome equipages, but most prefer to walk, and there is usually a good deal of smiling talk in groups before parting, in which Mr. Euston likes to join. He leaves matters in the vestry to the care of old Barlow, the sexton, and makes, if one may be permitted the expression, “a quick change.”
+Things had come about very much as David had desired and anticipated, and our friend had met quite a number of the “summer people,” having been waylaid at times by the rector﻿—in whose good graces he stood so high that he might have sung anything short of a comic song during the offertory﻿—and presented willy-nilly. On this particular Sunday he had lingered a while in the gallery after service over some matter connected with the music, and when he came out of the church most of the people had made their way down the front steps and up the street; but standing near the gate was a group of three﻿—the rector and two young women whom John had seen the previous summer, and now recognized as the Misses Verjoos. He raised his hat as he was passing the group, when Mr. Euston detained him: “I want to present you to the Misses Verjoos.” A tall girl, dressed in some black material which gave John the impression of lace, recognized his salutation with a slight bow and a rather indifferent survey from a pair of very somber dark eyes, while her sister, in light colors, gave him a smiling glance from a pair of very blue ones, and, rather to his surprise, put out her hand with the usual declaration of pleasure, happiness, or whatnot.
+“We were just speaking of the singing,” said the rector, “and I was saying that it was all your doing.”
+“You really have done wonders,” condescended she of the somber eyes. “We have only been here a day or two and this is the first time we have been at church.”
+The party moved out of the gate and up the street, the rector leading with Miss Verjoos, followed by our friend and the younger sister.
+
+===Chinese===
+
+夏季一个晴朗的礼拜天，礼拜一散，圣詹姆斯教堂会众涌出的那番光景，热闹又提气。许许多多衣冠楚楚的女眷，老少都有，外加差不多同样多、多半（照大卫的讲法）「嫩那么一小截」的体面男士，从那座神圣的殿堂里出来，一脸如释重负，随时能换上更轻快的神色。少数几位登上有气派的马车驰去，多数宁可步行；分手前照例有成群结伙、笑意盈盈的寒暄，尤斯顿先生最爱掺和进去。他把圣器室里的事务丢给老巴洛——教堂司事——自己则来一个恕我直言的「快换装」。
+事情的发展，同大卫的期望和预料大体合辙；咱这位朋友结识了好一批「避暑客」，有几回叫牧师半路截住——他在牧师跟前红得什么似的，奉献仪式上他哪怕不唱滑稽歌，唱什么都行——不由分说给引见了。就是这特别的一个礼拜天，散堂后他为了音乐上的一桩事在楼座里耽搁了一会儿，出得教堂，大半人已经下了门前台阶、上了街；可门边立着三位——牧师和两位姑娘，约翰去年夏天见过，如今认出是弗茹家两位小姐。他经过那一伙时举了举帽，尤斯顿先生把他叫住：「我给你引见弗茹家两位小姐。」一位高挑的姑娘，一身黑衣，那料子给约翰的观感是花边，对他的致意略一颔首，一双幽深乌黑的眼睛把他淡漠地扫了一遍；她的妹妹一身浅色，一双极蓝的眼睛朝他盈盈一笑，还——倒叫他吃了一惊——伸出手来，说上几句惯常的荣幸、快乐之类的话。
+「我们正说唱歌的事呢，」牧师说，「我正说，那全是你的功劳。」
+「您真是创造了奇迹。」黑眼睛的那位屈尊说。「我们才来一两天，这还是头一回报教堂。」
+一行人出了大门往街上去，牧师同弗茹大小姐在前，咱这位朋友和妹妹殿后。
+
+===Original===
+
+“Indeed you have,” said the latter, seconding her sister’s remark. “I don’t believe even yourself can quite realize what the difference is. My! it is very nice for the rest of us, but it must be a perfect killing bore for you.”
+“I have found it rather trying at times,” said John; “but now﻿—you are so kind﻿—it is beginning to appear to me as the most delightful of pursuits.”
+“Very pretty,” remarked Miss Clara. “Do you say a good deal of that sort of thing?”
+“I am rather out of practice,” replied John. “I haven’t had much opportunity for some time.”
+“I don’t think you need feel discouraged,” she returned. “A good method is everything, and I have no doubt you might soon be in form again.”
+“Thanks for your encouragement,” said John, smiling. “I was beginning to feel quite low in my mind about it.” She laughed a little.
+“I heard quite a good deal about you last year from a very good friend of yours,” said Miss Clara after a pause.
+John looked at her inquiringly.
+“Mrs. Bixbee,” she said. “Isn’t she an old dear?”
+“I have reason to think so, with all my heart,” said John stoutly.
+“She talked a lot about you to me,” said Miss Clara.
+“Yes?”
+“Yes, and if your ears did not burn you have no sense of gratitude. Isn’t Mr. Harum funny?”
+“I have sometimes suspected it,” said John, laughing. “He once told me rather an amusing thing about a young woman’s running off with one of his horses.”
+“Did he tell you that? Really? I wonder what you must have thought of me?”
+“Something of what Mr. Harum did, I fancy,” said John.
+“What was that?”
+“Pardon me,” was the reply, “but I have been snubbed once this morning.” She gave a little laugh.
+“Mr. Harum and I are great ‘neetups,’ as he says. Is ‘neetups’ a nice word?” she asked, looking at her companion.
+“I should think so if I were in Mr. Harum’s place,” said John. “It means ‘cronies,’ I believe, in his dictionary.”
+They had come to where Freeland Street terminates in the Lake Road, which follows the border of the lake to the north and winds around the foot of it to the south and west.
+“Why!” exclaimed Miss Clara, “there comes David. I haven’t seen him this summer.”
+They halted and David drew up, winding the reins about the whipstock and pulling off his buckskin glove.
+“How do you do, Mr. Harum?” said the girl, putting her hand in his.
+“How air ye, Miss Claricy? Glad to see ye agin,” he said.
+
+===Chinese===
+
+「可不是嘛，」妹妹附和姐姐的话说，「连您自己怕也想不到差别有多大。哎呀！俺们旁人听着自然美，可对您自个儿，准闷得要命。」
+「有时候也确实难捱，」约翰说，「可如今——你们这么客气——它在我眼里渐渐显出顶可爱的营生的模样了。」
+「说得怪好听，」克拉拉小姐评道。「这种话您说得多么？」
+「多少有些生疏了，」约翰答，「有些日子没机会练习了。」
+「我看您不必灰心，」她回敬，「方法对头就是一切；我不怀疑您很快就能恢复状态。」
+「多谢鼓励，」约翰微笑道，「我正为这个心气儿低落呢。」她轻轻一笑。
+「去年我从您一位顶好的朋友那儿，听到不少您的事。」克拉拉小姐顿了顿说。
+约翰询问地望着她。
+「比克斯比太太，」她说，「她是不是一位可爱的老太太？」
+「我有十足的理由打心眼里这么认。」约翰斩钉截铁。
+「她跟我说了你好些话。」克拉拉小姐说。
+「哦？」
+「是；您要是耳朵没发烧，那可真没良心。哈勒姆先生滑稽不滑稽？」
+「我有时候疑心他滑稽，」约翰笑着说，「他跟我讲过一件挺好笑的事，说一位年轻姑娘牵了他一匹马就跑。」
+「他跟您讲了？真的？真不知道您当时把我看成什么人了？」
+「大概就是哈勒姆先生看您的那个看法吧，我猜。」约翰说。
+「什么看法？」
+「恕不奉告，」对方答道，「今儿上午我已经碰过一回钉子了。」她轻轻笑了一声。
+「哈勒姆先生跟俺们是顶大的『瓷友』，他这么说的。『瓷友』算句好话吗？」她问，望着她的同伴。
+「我要是站在哈勒姆先生的地位上，我看是好话，」约翰说，「在他的词典里，我想就是『死党』的意思。」
+他们走到弗里兰街的尽头，接上湖滨路：这条路沿湖岸向北，又绕着湖脚折向南和西。
+「哎呀！」克拉拉小姐叫起来，「大卫来了。今年夏天我还没见过他呢。」
+他们站住，大卫把车停稳，拿缰绳在鞭杆上绕了几圈，褪下鹿皮手套。
+「你好哇，哈勒姆先生？」姑娘说着，把手伸给他。
+「你好啊，克拉丽西小姐？再见到你真高兴。」他说。
+
+===Original===
+
+“I’m settin’ up a little ev’ry day now, an’ you don’t look as if you was off your feed much, eh?”
+“No,” she replied, laughing, “I’m in what you call pretty fair condition, I think.”
+“Wa’al, I reckon,” he said, looking at her smiling face with the frankest admiration. “Guess you come out a little finer ev’ry season, don’t ye? Hard work to keep ye out o’ the ‘free-fer-all’ class, I guess. How’s all the folks?”
+“Nicely, thanks,” she replied.
+“That’s right,” said David.
+“How is Mrs. Bixbee?” she inquired.
+“Wa’al,” said David with a grin, “I ben a little down in the mouth lately ’bout Polly﻿—seems to be fallin’ away some﻿—don’t weigh much more ’n I do, I guess;” but Miss Clara only laughed at this gloomy report.
+“How is my horse Kirby?” she asked.
+“Wa’al, the ole bag-o’-bones is breathin’ yet,” said David, chuckling, “but he’s putty well wore out﻿—has to lean up agin the shed to whicker. Guess I’ll have to sell ye another putty soon now. Still, what the’ is left of him ’s ’s good ’s ever ’t will be, an’ I’ll send him up in the mornin’.” He looked from Miss Clara to John, whose salutation he had acknowledged with the briefest of nods.
+“How’d you ketch *him*?” he asked, indicating our friend with a motion of his head. “Had to go after him with a four-quart measure, didn’t ye? or did he let ye corner him?”
+“Mr. Euston caught him for me,” she said, laughing, but coloring perceptibly, while John’s face grew very red. “I think I will run on and join my sister, and Mr. Lenox can drive home with you. Goodbye, Mr. Harum. I shall be glad to have Kirby whenever it is convenient. We shall be glad to see you at Lakelawn,” she said to John cordially, “whenever you can come;” and taking her prayer book and hymnal from him, she sped away.
+“Look at her git over the ground,” said David, turning to watch her while John got into the buggy. “Ain’t that a gait?”
+“She is a charming girl,” said John as old Jinny started off.
+“She’s the one I told you about that run off with my hoss,” remarked David, “an’ I alwus look after him fer her in the winter.”
+“Yes, I know,” said John. “She was laughing about it today, and saying that you and she were great friends.”
+“She was, was she?” said David, highly pleased. “Yes, sir, that’s the girl, an’, scat my —﻿—﻿—! if I was thirty years younger she c’d run off with me jest as easy﻿—an’ I dunno but what she could anyway,” he added.
+
+===Chinese===
+
+「俺如今天天都起来遛一小圈儿，你瞧着胃口也不像差多少，嗯？」
+「不差，」她笑着答，「照你的说法，俺想俺正处在『相当不赖』的状态。」
+「这个嘛，俺信，」他说，以最坦白的叹服望着她那张笑脸。「俺瞅着你一年赛过一年出落，是不是？要想不叫你归进『自由夺标』那一档，怕是要费老劲了。家里人都好？」
+「都好，谢谢。」她答。
+「那就好。」大卫说。
+「比克斯比太太呢？」她问。
+「这个嘛，」大卫咧嘴一笑，「俺近来为波莉有点提不起精神——瞧着一天天掉膘——俺估摸她的分量也不比俺重哪儿去了。」对这份阴郁的病情报告，克拉拉小姐只报以一笑。
+「俺那匹柯比怎么样了？」她问。
+「这个嘛，那把老骨头还在出气，」大卫嘿嘿一笑，「可也磨得差不多了——打响鼻都得靠着棚子歇口气。俺看俺快得再卖你一匹俏货了。不过话说回来，他身上剩下的那些，跟他往后会有的同样好；明儿一早俺就把他送上去。」他从克拉拉望向约翰——对约翰的致意，他只拿最短促的一点头回了礼。
+「*他*你是怎么逮着的？」他拿脑袋朝咱这位朋友一示，「是不是得提着四夸特的大量斗追他？还是他自己肯叫你堵墙角？」
+「是尤斯顿先生替我逮的。」她说，笑着，却明显红了脸，约翰的脸也红透了。「我想我先跑去找姐姐，莱诺克斯先生就坐您的车回去吧。再见，哈勒姆先生。柯比什么时候方便，俺都欢迎。莱克劳恩也欢迎您，」她对约翰热热地说，「什么时候来都行。」说着从他手里接过祷告书和赞美诗集，一溜烟去了。
+「瞧她那脚底下，」大卫说着，扭头目送她，约翰则上了车。「那步子怎么样？」
+「她是个迷人的姑娘。」老金尼起步时约翰说。
+「就是俺跟你说的、牵了俺那匹马就跑的那位，」大卫说，「一到冬天，俺就替她照看那马。」
+「是，我知道，」约翰说，「她今天还笑谈这事，说您和她是顶好的朋友。」
+「是吗，她说这个？」大卫说，乐不可支。「是这么回事，先生，就是这姑娘。哎呀俺的——！俺要是年轻三十岁，她把俺牵走也一样容易——再说俺琢磿着，就现在她也牵得动。」他补了一句。
+
+===Original===
+
+“Charming girl,” repeated John rather thoughtfully.
+“Wa’al,” said David, “I don’t know as much about girls as I do about some things; my experience hain’t laid much in that line, but I wouldn’t like to take a contract to match *her* on any *limit*. I guess,” he added softly, “that the consideration in that deal ’d have to be ‘love an’ affection.’ Git up, old lady,” he exclaimed, and drew the whip along old Jinny’s back like a caress. The mare quickened her pace, and in a few minutes they drove into the barn.
+
+===Chinese===
+
+「迷人的姑娘。」约翰又说了一遍，若有所思。
+「这个嘛，」大卫说，「姑娘这门学问，俺懂的没旁的东西多；俺的阅历没往那条线上铺多少。可谁要跟俺立合同，不管按什么盘口，要配出*她*那么一个，俺可不接。俺猜，」他轻轻地说，「那一注买卖里的『对价』，得写『爱情与情意』才成。驾，老太太。」他喊了一声，鞭子贴着老金尼的背撒过去，像一记爱抚。母马加快了步子，不几分钟，他们赶进了牲口棚。
+
+## XXXIV / 三十四
+===Original===
+
+“Where you ben?” asked Mrs. Bixbee of her brother as the three sat at the one o’clock dinner. “I see you drivin’ off somewheres.”
+“Ben up the Lake Road to ’Lizer Howe’s,” replied David. “He’s got a hoss ’t I’ve some notion o’ buyin’.”
+“Ain’t the’ weekdays enough,” she asked, “to do your horse-tradin’ in ’ithout breakin’ the Sabbath?”
+David threw back his head and lowered a stalk of the last asparagus of the year into his mouth.
+“Some o’ the best deals I ever made,” he said, “was made on a Sunday. Hain’t you never heard the sayin’, ‘The better the day, the better the deal’?”
+“Wa’al,” declared Mrs. Bixbee, “the’ can’t be no blessin’ on money that’s made in that way, an’ you’d be better off without it.”
+“I dunno,” remarked her brother, “but Deakin Perkins might ask a blessin’ on a hoss trade, but I never heard of it’s bein’ done, an’ I don’t know jest how the deakin ’d put it; it’d be two fer the deakin an’ one fer the other feller, though, somehow, you c’n bet.”
+“Humph!” she ejaculated. “I guess nobody ever did; an’ I sh’d think you had money enough an’ horses enough an’ time enough to keep out o’ that bus’nis on Sunday, anyhow.”
+“Wa’al, wa’al,” said David, “mebbe I’ll swear off before long, an’ anyway the’ wa’n’t no blessin’ needed on this trade, fer if you’ll ask ’Lizer he’ll tell ye the’ wa’n’t none made. ’Lizer ’s o’ your way o’ thinkin’ on the subjict.”
+“That’s to his credit, anyway,” she asserted.
+“Jes’ so,” observed her brother; “I’ve gen’ally noticed that folks who was of your way o’ thinkin’ never made no mistakes, an’ ’Lizer ’s a very consistent believer;” whereupon he laughed in a way to arouse both Mrs. Bixbee’s curiosity and suspicion.
+“I don’t see anythin’ in that to laugh at,” she declared.
+“He, he, he, he!” chuckled David.
+“Wa’al, you may ’s well tell it one time ’s another. That’s the way,” she said, turning to John with a smile trembling on her lips, “ ’t he picks at me the hull time.”
+“I’ve noticed it,” said John. “It’s shameful.”
+“I do it hully fer her good,” asserted David with a grin. “If it wa’n’t fer me she’d git in time as narrer as them seven-day Babtists over to Peeble﻿—they call ’em the ‘narrer Babtists.’ You’ve heard on ’em, hain’t you, Polly?”
+“No,” she said, without looking up from her plate, “I never heard on ’em, an’ I don’t much believe you ever did neither.”
+“What!”
+
+===Chinese===
+
+「你上哪儿去了？」一点钟的正餐桌上，三个人坐着，比克斯比太太问她兄弟。「我瞧见你赶车往哪儿去了。」
+「上湖滨路伊莱泽·豪那儿去了，」大卫答。「他有一匹马，我有点想买。」
+「礼拜一到礼拜六还不够你做马生意，」她问，「非得亵渎安息日？」
+大卫头一仰，把今年最后一把芦笋的一茎送进嘴里。
+「我这辈子几桩顶好的买卖，」他说，「就是在礼拜天做的。你没听说过那句俗话么：『日子越圣，生意越盛』？」
+「哼，」比克斯比太太宣称，「那样挣来的钱，上头不会有祝福，你不要它反倒好。」
+「这我说不准，」她兄弟说，「珀金斯执事兴许会给一桩马买卖求个福；反正我没听说过谁这么干过，也不知道执事那张嘴会怎么个说法；不过有一样你可以打赌：到头来总是执事占两成，对方占一成。」
+「哼！」她咦了一声。「我看也没人这么干过；再说我想你钱也够了，马也够了，工夫也够了，礼拜天总躲得开这宗生意吧。」
+「得，得，」大卫说，「兴许不用多久我就戒了它；再说这桩买卖也用不着祝福——不信你去问伊莱泽，他会告诉你根本没做成买卖。这档子事上，伊莱泽同你是一条心。」
+「那总是他的体面，」她断言。
+「正是，」她兄弟说，「我向来留意到，同你一条心的人是从不出错的；伊莱泽还是个顶彻底的信徒。」说着他笑了，那笑法叫比克斯比太太又起了疑心又动了好奇心。
+「我看这里头没什么好笑的，」她宣称。
+「嘿，嘿，嘿，嘿！」大卫呵呵地笑。
+「呃，早晚你总得说出来。他就是这德性，」她转向约翰，唇边颤着一个笑，「一天到晚拿我逗闷子。」
+「我注意到了，」约翰说。「不像话。」
+「我全是为她好，」大卫咧嘴断言。「没有我，她早晚狭得同皮布尔那边那些七日浸礼会的一样——人家管他们叫『窄浸礼会』。你听说过吧，波莉？」
+「没有，」她说，眼睛不离开盘子，「我从没听说过，我也不大信你听说过。」
+「什么！」
+
+===Original===
+
+exclaimed David, “You lived here goin’ on seventy year an’ never heard on ’em?”
+“David Harum!” she cried, “I ain’t within ten year﻿—”
+“Hold on,” he protested, “don’t throw that teacup. I didn’t say you *was*, I only said you was *goin’ on*﻿—an’ about them people over to Peeble, they’ve got the name of the ‘narrer Babtists’ because they’re so narrer in their views that fourteen on ’em c’n sit, side an’ side, in a buggy.” This astonishing statement elicited a laugh even from Aunt Polly, but presently she said:
+“Wa’al, I’m glad you found one man that would stan’ you off on Sunday.”
+“Yes’m,” said her brother, “ ’Lizer ’s jest your kind. I knew ’t he’d hurt his foot, an’ prob’ly couldn’t go to meetin’, an’ sure enough, he was settin’ on the stoop, an’ I drove in an’ pulled up in the lane alongside. We said good mornin’ an’ all that, an’ I ast after the folks an’ how his foot was gettin’ ’long, an’ so on, an’ fin’ly I says, ‘I see your boy drivin’ a hoss the other day that looked a little﻿—f’m the middle o’ the road﻿—as if he might match one I’ve got, an’ I thought I’d drive up this mornin’ an’ see if we couldn’t git up a dicker.’ Wa’al, he give a kind of a hitch in his chair as if his foot hurt him, an’ then he says, ‘I guess I can’t deal with ye today. I don’t never do no bus’nis on Sunday,’ he says.
+“ ‘I’ve heard you was putty pertic’ler,’ I says, ‘but I’m putty busy jest about now, an’ I thought that mebbe once in a way, an’ seein’ that you couldn’t go to meetin’ anyway, an’ that I’ve come quite a ways an’ don’t know when I c’n see you agin, an’ so on, that mebbe you’d think, under all the circumstances, the’ wouldn’t be no great harm in’t﻿—long ’s I don’t pay over no money, at cetery,’ I says.
+“ ‘No,’ he says, shakin’ his head in a sort o’ mournful way, ‘I’m glad to see ye, an’ I’m sorry you’ve took all that trouble fer nuthin’, but my conscience won’t allow me,’ he says, ‘to do no bus’nis on Sunday.’
+“ ‘Wa’al,’ I says, ‘I don’t ask no man to go agin his conscience, but it wouldn’t be no very glarin’ transgression on your part, would it, if I was to go up to the barn all alone by myself an’ look at the hoss?’ I c’d see,” continued Mr. Harum, “that his face kind o’ brightened up at that, but he took his time to answer.
+
+===Chinese===
+
+大卫喊道，「你在这儿住了快七十年，没听说过？」
+「大卫·哈勒姆！」她嚷道，「我离那还差着十年呢——」
+「慢着，」他抗辩道，「别摔茶杯。我没说你*到了*，我只说你*快到了*——再说皮布尔那边的那些人，他们得着『窄浸礼会』这个名号，是因为他们见识窄到十四个人能并排坐进一辆单马车。」
+这句惊人的话连波莉婶婶也逗笑了；可过了一会儿她说：
+「呃，总算给你找着一个礼拜天肯顶住你的人，我高兴。」
+「是，夫人，」她兄弟说，「伊莱泽正是你那一路人。我知道他伤了脚，八成做不了礼拜；果然，他正坐在门廊上，我把车赶进去，在旁边的小道上勒住。我们道了早上好等等一套，我问了问家里人，又问他脚好些没有，如此这般；末了我说：『前几天我瞧见你家小子赶一匹马，从路当中望过去——有点儿像能同我那一匹配对；我想今儿早上赶过来，看看咱们能不能凑成一桩交易。』
+「呃，他在椅子里挪了一挪，倒像脚又疼了，然后说：『我看今儿不能同你打交道。礼拜天我从不做生意，』他说。
+「『听说你挺讲究这个，』我说，『只是我这阵子实在忙；我想着偶尔破一回例——再说你反正也做不了礼拜，我又跑了这么老远的道，往后什么时候再见得着还两说，等等等等——兴许你会觉得，通盘看起来，这也不算多大的罪过——只要我不当场递钱，诸如此类，』我说。
+「『不行，』他说，带着一种悲戚的样式摇着头，『见到你我高兴；你这一趟白跑，我也过意不去；只是我的良心不容许我，』他说，『在礼拜天做生意。』
+「『呃，』我说，『我不勉强谁违背良心；可要是我就这么一个人上马房去看看那匹马，你这边也不算顶刺眼的罪过，算不算？』我瞧得出，」哈勒姆先生接着说，「他听了这话脸上亮了一亮，可他不慌不忙，才开口。
+
+===Original===
+
+‘Wa’al,’ he says fin’ly, ‘I don’t want to lay down no law fer *you*, an’ if *you* don’t see no harm in’t, I guess the’ ain’t nuthin’ to prevent ye.’ So I got down an’ started fer the barn, an’﻿—he, he, he!﻿—when I’d got about a rod he hollered after me, ‘He’s in the end stall,’ he says.
+“Wa’al,” the narrator proceeded, “I looked the critter over an’ made up my mind about what he was wuth to me, an’ went back an’ got in, an’ drove into the yard, an’ turned ’round, an’ drew up agin ’longside the stoop. ’Lizer looked up at me in an askin’ kind of a way, but he didn’t say anythin’.
+“ ‘I s’pose,’ I says, ‘that you wouldn’t want me to say anythin’ more to ye, an’ I may ’s well jog along back.’
+“ ‘Wa’al,’ he says, ‘I can’t very well help hearin’ ye, kin I, if you got anythin’ to say?’
+“ ‘Wa’al,’ I says, ‘the hoss ain’t exac’ly what I expected to find, nor jes’ what I’m lookin’ fer; but I don’t say I wouldn’t ’a’ made a deal with ye if the price had ben right, an’ it hadn’t ben Sunday.’ I reckon,” said David with a wink at John, “that that there foot o’ his’n must ’a’ give him an extry twinge the way he wriggled in his chair; but I couldn’t break his lockjaw yit. So I gathered up the lines an’ took out the whip, an’ made all the motions to go, an’ then I kind o’ stopped an’ says, ‘I don’t want you to go agin your princ’ples nor the law an’ gosp’l on my account, but the’ can’t be no harm in s’posin’ a case, can the’?’ No, he allowed that s’posin’ wa’n’t jest the same as doin’. ‘Wa’al,’ says I, ‘now s’posin’ I’d come up here yestidy as I have today, an’ looked your hoss over, an’ said to you, “What price do you put on him?” what do you s’pose you’d ’a’ said?’
+“ ‘Wa’al,’ he said, ‘puttin’ it that way, I s’pose I’d ’a’ said one-seventy.’
+“ ‘Yes,’ I says, ‘an’ then agin, if I’d said that he wa’n’t wuth that money to me, not bein’ jes’ what I wanted﻿—an’ so he ain’t﻿—but that I’d give one-forty, *cash*, what do you s’pose you’d ’a’ said?’
+“ ‘Wa’al,’ he says, givin’ a hitch, ‘of course I don’t know jes’ what I would have said, but I *guess*,’ he says, ‘ ’t I’d ’a’ said if you’ll make it one-fifty you c’n have the hoss.’
+“ ‘Wa’al, now,’ I says, ’s’posin’ I was to send Dick Larrabee up here in the mornin’ with the money, what do you s’pose you’d do?’
+“ ‘I *s’pose* I’d let him go,’ says ’Lizer.
+“ ‘All right,’ I says, an’ off I put. That conscience o’ ’Lizer’s,” remarked Mr.
+
+===Chinese===
+
+「『呃，』他终于说，『我不愿意给*你*立什么法；*你*要是看不出有什么害处，我想也没什么拦你的。』我就下了车，朝马房走——嘿，嘿，嘿！——走出去一竿远，他在后头喊：『它在顶里头那格，』他说。
+「呃，」说书的接着讲，「我把那牲口里外看了一遍，心里定下它于我值多少，回去上了车，赶进院子，转过来，又在门廊旁边停住。伊莱泽抬眼望我，一副探问的样子，可什么也没说。
+「『我想，』我说，『你也不愿意我再同你多说什么了，我还是颠颠地回去吧。』
+「『呃，』他说，『你要真有什么话，我也拦不住自己不听，是不是？』
+「『这个嘛，』我说，『这马同我指望的不大一样，也不是我要找的那一路；可价钱若是对头，又赶的不是礼拜天，我倒不说不肯同你成交。』我看哪，」大卫朝约翰挤挤眼说，「他那只好脚这会儿准是格外抽了一阵疼——瞧他在椅子里扭的那样子；可他的牙关还咬着。于是我拢起缰绳，抽出马鞭，做出一整套要走的样子，然后又仿佛顺不住，说：『我不愿意叫你为我破了原则、违了律法福音；可假设一桩案子，总没有害处吧，有没有？』没有，他也承认，假设不完全等于实行。
+「『呃，』我说，『现在假设我昨天同今天一样上你这儿来，把你这马看了，对你说：「这马你开什么价？」——你猜你会怎么说？』
+「『呃，』他说，『照这么个问法，我想我会说一百七。』
+「『是，』我说，『再假设，我要说它不值这个数——它不合我要的，也就真不值——可我出一百四，*现钱*，你猜你会怎么说？』
+「『呃，』他又挪了一挪，说，『我当然说不准会说什么；可我*猜*，』他说，『我会说：你凑成一百五，马就归你。』
+「『好，再假设，』我说，『明儿早上我叫迪克·拉勒比把钱送上来，你猜你会怎么办？』
+「『我*猜*我会让他把马牵走，』伊莱泽说。
+「『就这么办，』我说，赶车走了。伊莱泽那副良心，」哈勒姆先生说——
+
+===Original===
+
+Harum in conclusion, “is wuth its weight in gold, *jest about*.”
+“David Harum,” declared Aunt Polly, “you’d ort to be ’shamed o’ yourself.”
+“Wa’al,” said David with an air of meekness, “if I’ve done anythin’ I’m sorry for, I’m willin’ to be forgi’n. Now, s’posin’﻿—”
+“I’ve heard enough ’bout s’posin’ fer one day,” said Mrs. Bixbee decisively, “unless it’s s’posin’ you finish your dinner so’s’t Sairy c’n git through her work sometime.”
+
+===Chinese===
+
+「称起斤两来，差不多真抵得上同等分量的黄金。」
+「大卫·哈勒姆，」波莉婶婶宣称，「你该臊得慌。」
+「呃，」大卫一脸温顺地说，「我要是做了什么亏心事，我情愿求人饶恕。这么说吧，假设——」
+「今天『假设』两个字我听够了，」比克斯比太太斩钉截铁地说，「除非你假设把这顿饭吃完，也好叫萨莉有个收工的时候。」
+
+## XXXV / 三十五
+===Original===
+
+After dinner John went to his room and David and his sister seated themselves on the “verandy.” Mr. Harum lighted a cigar and enjoyed his tobacco for a time in silence, while Mrs. Bixbee perused, with rather perfunctory diligence, the columns of her weekly church paper.
+“I seen a sight fer sore eyes this mornin’,” quoth David presently.
+“What was that?” asked Aunt Polly, looking up over her glasses.
+“Claricy Verjoos fer one part on’t,” said David.
+“The Verjooses hev come, hev they? Wa’al, that’s good. I hope she’ll come up an’ see me.”
+David nodded. “An’ the other part on’t was,” he said, “she an’ that young feller of our’n was walkin’ together, an’ a putty slick pair they made too.”
+“Ain’t she purty?” said Mrs. Bixbee.
+“They don’t make ’em no puttier,” affirmed David; “an’ they was a nice pair. I couldn’t help thinkin’,” he remarked, “what a nice hitch up they’d make.”
+“Guess the’ ain’t much chance o’ that,” she observed.
+“No, I guess not either,” said David.
+“He hain’t got anythin’ to speak of, I s’pose, an’ though I reckon she’ll hev prop’ty some day, all that set o’ folks seems to marry money, an’ someone’s alwus dyin’ an’ leavin’ some on ’em some more. The’ ain’t nothin’ truer in the Bible,” declared Mrs. Bixbee with conviction, “ ’n that sayin’ thet them that has gits.”
+“That’s seemin’ly about the way it runs in gen’ral,” said David.
+“It don’t seem right,” said Mrs. Bixbee, with her eyes on her brother’s face. “Now there was all that money one o’ Mis’ Elbert Swayne’s relations left her last year, an’ Lucy Scramm, that’s poorer ’n poverty’s back kitchin, an’ the same relation to him that Mis’ Swayne was, only got a thousan’ dollars, an’ the Swaynes rich already. Not but what the thousan’ was a godsend to the Scramms, but he might jest as well ’a’ left ’em comf’tibly off as not, ’stid of pilin’ more onto the Swaynes that didn’t need it.”
+“Does seem kind o’ tough,” David observed, leaning forward to drop his cigar ash clear of the veranda floor, “but that’s the way things goes, an’ I’ve often had to notice that a man’ll sometimes do the foolishist thing or the meanest thing in his hull life after he’s dead.”
+“You never told me,” said Mrs. Bixbee, after a minute or two, in which she appeared to be following up a train of reflection, “much of anythin’ about John’s matters. Hain’t he ever told you anythin’ more ’n what you’ve told me?
+
+===Chinese===
+
+饭后约翰回自己房里去了，大卫同他妹妹在「游廊」上坐下。哈勒姆先生点起一支雪茄，冈头享受了一阵烟草；比克斯比太太捧着她那份教会周报，那股勤勉多少带点敷衍。
+「今儿早上我可见着件养眼的事，」大卫过了一阵说。
+「什么事？」波莉婶婶从眼镜上头抬起眼来问。
+「一半是克拉丽丝·弗茹，」大卫说。
+「弗茹家来了，是么？呃，好哇。我盼着她上来看我。」
+大卫点头。「另一半是，」他说，「她同咱们那个小伙子正并肩走着，凑成挺精神的一对儿。」
+「她长得标致吧？」比克斯比太太说。
+「再标致也造不出来了，」大卫断言；「这一对儿也真般配。我不由得想，」他说，「他俩要是配成一双，多好。」
+「我看没什么指望，」她说。
+「是啊，我看也没有，」大卫说。
+「他大概没什么家底可言；她呢，虽说早晚会有产业——那一伙人好像专同钱结亲，又总有谁死了，再给他们哪一位撞下一笔。圣经里再没有哪句，」比克斯比太太深信不疑地宣称，「比『有的还要给他』更真的了。」
+「大面上看，世道也就是这么个走法，」大卫说。
+「这瞧着不对，」比克斯比太太眼睛望着兄弟的脸说。「就说去年埃尔伯特·斯温太太的一位亲戚留给她的那一大注钱；露西·斯克拉姆呢，穷得赛过穷的后厨房，论亲戚同那位故人是同一样的远近，只得了一千块——斯温家本来就有钱。那一千块对斯克拉姆家固然是雪中送炭，可他留着的人舒舒服服也是留，何苦再往不缺钱的斯温家上头堆呢。」
+「瞧着是有点儿狠，」大卫说着，欠身把雪茄灰弹到游廊外头去，「可世道就这样；我常不得不留意到，一个人一辈子顶糊涂、顶刻薄的事，有时候是在他死了以后干的。」
+「你从来没跟我细说过，」过了一两分钟，比克斯比太太说——这一阵她像是顺着一条思路在想——「约翰的那些事。他跟你说过的，就没有多出你告诉我的这些么？
+
+===Original===
+
+or don’t ye want me to know? Didn’t his father leave anythin’?”
+“The’ was a little money,” replied her brother, blowing out a cloud of smoke, “an’ a lot of unlikely chances, but nothin’ to live on.”
+“An’ the’ wa’n’t nothin’ for ’t but he had to come up here?” she queried.
+“He’d ’a’ had to work on a salary somewhere, I reckon,” was the reply. “The’ was one thing,” added David thoughtfully after a moment, “that’ll mebbe come to somethin’ some time, but it may be a good while fust, an’ don’t you ever let on to him nor nobody else ’t I ever said anythin’ about it.”
+“I won’t open my head to a livin’ soul,” she declared. “What was it?”
+“Wa’al, I don’t know ’s I ever told ye,” he said, “but a good many years ago I took some little hand in the oil bus’nis, but though I didn’t git in as deep as I wish now ’t I had, I’ve alwus kept up a kind of int’rist in what goes on in that line.”
+“No, I guess you never told me,” she said. “Where you goin’?” as he got out of his chair.
+“Goin’ to git my cap,” he answered. “Dum the dum things! I don’t believe the’s a fly in Freeland County that hain’t danced the wild kachuky on my head sence we set here. Be I much specked?” he asked, as he bent his bald poll for her inspection.
+“Oh, go ’long!” she cried, as she gave him a laughing push.
+“ ’Mongst other-things,” he resumed, when he had returned to his chair and relighted his cigar, “the’ was a piece of about ten or twelve hunderd acres of land down in Pennsylvany havin’ some coal on it, he told me he understood, but all the timber, ten inch an’ over, ’d ben sold off. He told me that his father’s head clerk told him that the old gentleman had tried fer a long time to dispose of it; but it called fer too much to develop it, I guess; ’t any rate he couldn’t, an’ John’s got it to pay taxes on.”
+“I shouldn’t think it was wuth anythin’ to him but jest a bill of expense,” observed Mrs. Bixbee.
+“Tain’t now,” said David, “an’ mebbe won’t be fer a good while; still, it’s wuth somethin’, an’ I advised him to hold onto it on gen’ral princ’ples. I don’t know the pertic’ler prop’ty, of course,” he continued, “but I do know somethin’ of that section of country, fer I done a little prospectin’ ’round there myself once on a time. But it wa’n’t in the oil territory them days, or wa’n’t known to be, anyway.”
+“But it’s eatin’ itself up with taxes, ain’t it?” objected Mrs. Bixbee.
+
+===Chinese===
+
+「还是你不愿叫我知道？他父亲就没留下点什么？」
+「有一点钱，」她兄弟答道，喷出一口烟，「还有一大堆指望不上的机会，可没有能赖以为生的。」
+「他就非得上这儿来，没有第二条路？」她问。
+「依我看，他反正得在什么地方挣份薪水干活，」对方答。
+「倒有一样东西，」大卫过了一刻若有所思地补道，「兴许早晚值点什么，可也许得先等上好一阵；你千万别对他、也别对任何人露半个字，说我提起过它。」
+「我同一个活人不张嘴，」她宣称。「是什么？」
+「呃，不知我同你说过没有，」他说，「多年以前，石油那行我小小沾过一手；虽说如今后悔当年陷得不够深，那一行的动静我却始终留着几分兴味。」
+「没有，我看你没说过，」她说。「你上哪儿去？」这时他从椅子里起来了。
+「去拿我的帽子，」他答。「见鬼的见鬼东西！我看弗里兰全县的苍蝇，打咱们坐下起，没有一只没在我脑袋上跳过狂野的卡丘恰。我头上点子多不多？」他弯下那颗秃脑袋请她验看。
+「去你的吧！」她喊，笑着推了他一把。
+「这里头有一样，」他回到椅子上重新点着雪茄，接着说，「宾夕法尼亚有一片地，一千一二百英亩，底下有点煤，据他说是这么个底；十英寸以上的树木全卖掉了。他父亲的掌柜头儿告诉他，老先生想脱手想了很久；可要开发它，垫的本太大，我猜；反正他脱不成，如今轮到约翰替它缴税。」
+「我看它于他一文不值，就是一张开销单，」比克斯比太太说。
+「眼下不值，」大卫说，「兴许好一阵都不值；可它总有点值，我劝他照老规矩攋住不放。那宗产业具体什么样，我自然不知道，」他接着说，「可那一带地方我知道个大概，早年我自己还在那儿探过一小回。只是那时候它不算油田，反正没人知道是。」
+「可它这不是拿税钱自己啿自己么？」比克斯比太太反驳。
+
+===Original===
+
+“Wa’al,” he replied, “it’s free an’ clear, an’ the taxes ain’t so very much﻿—though they do stick it to an outside owner down there﻿—an’ the p’int is here: I’ve alwus thought they didn’t drill deep enough in that section. The’ was some little traces of oil the time I told ye of, an’ I’ve heard lately that the’s some talk of a move to test the territory agin, an’, if anythin’ was to be found, the young feller’s prop’ty might be wuth somethin’, but,” he added, “of course the’ ain’t no tellin’.”
+
+===Chinese===
+
+「呃，」他答道，「它是无债一身轻，税也不是顶重——虽说那边对个外地业主是要敲一敲的——要紧的是这一条：我一向觉得，那一带钻井钻得不够深。我同你说过的那回，就见过点儿油苗；近来又听说，有人正张罗着再试试那片矿区。真找着了什么，小伙子那宗产业兴许就值了钱；不过，」他补一句，「当然，谁也说不准。」
+
+## XXXVI / 三十六
+===Original===
+
+“Well,” said Miss Verjoos, when her sister overtook her, Mr. Euston having stopped at his own gate, “you and your latest discovery seemed to be getting on pretty well from the occasional sounds which came to my ears. What is he like?”
+“He’s charming,” declared Miss Clara.
+“Indeed,” remarked her sister, lifting her eyebrows. “You seem to have come to a pretty broad conclusion in a very short period of time. ‘Charming’ doesn’t leave very much to be added on longer acquaintance, does it?”
+“Oh, yes it does,” said Miss Clara, laughing. “There are all degrees: Charming, very charming, most charming, and *perfectly* charming.”
+“To be sure,” replied the other. “And there is the descending scale: Perfectly charming, most charming, very charming, charming, very pleasant, quite nice, and, oh, yes, well enough. Of course you have asked him to call.”
+“Yes, I have,” said Miss Clara.
+“Don’t you think that mamma﻿—”
+“No, I don’t,” declared the girl with decision. “I know from what Mr. Euston said, and I know from the little talk I had with him this morning, from his manner and﻿—je ne sais quoi﻿—that he will be a welcome addition to a set of people in which every single one knows just what every other one will say on any given subject and on any occasion. You know how it is.”
+“Well,” said the elder sister, smiling and half shutting her eyes with a musing look, “I think myself that we all know each other a little too well to make our affairs very exciting. Let us hope the new man will be all you anticipate, and,” she added with a little laugh, and a side glance at her sister, “that there will be enough of him to go ’round.”
+It hardly needs to be said that the aristocracy of Homeville and all the summer visitors and residents devoted their time to getting as much pleasure and amusement out of their life as was to be afforded by the opportunities at hand: Boating, tennis, riding, driving; an occasional picnic, by invitation, at one or the other of two very pretty waterfalls, far enough away to make the drive there and back a feature; as much dancing in an informal way as could be managed by the younger people; and a certain amount of flirtation, of course (but of a very harmless sort), to supply zest to all the rest. But it is not intended to give a minute account of the life, nor to describe in detail all the pursuits and festivities which prevailed during the season.
+
+===Chinese===
+
+「哟，」姐姐被妹妹追上时说——尤斯顿先生已在自己家门口停下——「你和你新近发掘的这位，听着倒处得不坏，一星半点儿的声音都进了俺耳朵。他是个什么样的人？」
+「他魅力十足。」克拉拉小姐宣称。
+「是吗，」姐姐挑了挑眉，「这么短的工夫，你就得出这么宽的一个结论。『魅力十足』——再处下去，可添的词儿就不多了，是吧？」
+「哦，多得很呢。」克拉拉小姐笑着说，「档次有的是：有魅力、很有魅力、最有魅力，还有*完美地*有魅力。」
+「可不，」对方答道，「还有往下降的那一串呢：完美地有魅力、最有魅力、很有魅力、有魅力、很愉快、挺好，哦，还有，还过得去。你当然请他去府上了。」
+「请了。」克拉拉小姐说。
+「你不觉得妈妈——」
+「不觉得。」姑娘斩钉截铁。「俺从尤斯顿先生的话里知道，也从今儿早上跟他那几句交谈里知道——从他的举止，还有——那个说不清的什么——知道他到了那样一伙人里，准受欢迎；那一伙里，人人早就把别人在任何题目、任何场合要说什么背得滚瓜烂熟。你知道那个味儿。」
+「这个嘛，」姐姐笑着说，眼睛半阖，一副出神的模样，「俺自己也想，咱们彼此熟得过了头，熟得咱们的事儿都没什么看头了。但愿这位新人样样如你所料，还有，」她轻轻一笑，斜睟妹妹一眼，「但愿他一个人够大伙儿分的。」
+不必多说：霍姆维尔的贵族们，连同全部避暑的游客和住户，都把工夫花在手边的机会所能挤出的欢乐上——划船，网球，骑马，驾车；偶尔应人之邀，去两处都很秀美的瀑布中的一处野餐，路远得恰到好处，来回一趟车马自成一番景致；年轻人还有多少不算正式的舞可跳；当然，还少不了一定量级的调情（不过全然无害的那种），给其余一切添点儿作料。但这本书并不打算把那种生活记账似的一一开列，也不打算细描一季里流行的全部营生与宴游。
+
+===Original===
+
+Enough to say that our friend soon had opportunity to partake in them as much and often as was compatible with his duties. His first call at Lakelawn happened to be on an evening when the ladies were not at home, and it is quite certain that upon this, the occasion of his first essay of the sort, he experienced a strong feeling of relief to be able to leave cards instead of meeting a number of strange people, as he had thought would be likely.
+One morning, some days later, Peleg Hopkins came in with a grin and said, “The’s some folks eout in front wants you to come eout an’ see ’em.”
+“Who are they?” asked John, who for the moment was in the back room and had not seen the carriage drive up.
+“The two Verjoos gals,” said Peleg with another distortion of his freckled countenance. “One on ’em hailed me as I was comin’ in and ast me to ast you to come eout.” John laughed a little as he wondered what their feeling would be were they aware that they were denominated as the “Verjoos gals” by people of Peleg’s standing in the community.
+“We were so sorry to miss your visit the other evening,” said Miss Clara, after the usual salutations.
+John said something about the loss having been his own, and after a few remarks of no special moment the young woman proceeded to set forth her errand.
+“Do you know the Bensons from Syrchester?” she asked.
+John replied that he knew who they were but had not the pleasure of their acquaintance.
+“Well,” said Miss Clara, “they are extremely nice people, and Mrs. Benson is very musical; in fact, Mr. Benson does something in that line himself. They have with them for a few days a violinist, Fairman I think his name is, from Boston, and a pianist﻿—what was it, Juliet?”
+“Schlitz, I think,” said Miss Verjoos.
+“Oh, yes, that is it, and they are coming to the house tonight, and we are going to have some music in an informal sort of way. We shall be glad to have you come if you can.”
+“I shall be delighted,” said John sincerely. “At what time?”
+“Any time you like,” she said; “but the Bensons will probably get there about half-past eight or nine o’clock.”
+“Thank you very much, and I shall be delighted,” he repeated.
+Miss Clara looked at him for a moment with a hesitating air.
+“There is another thing,” she said.
+“Yes?”
+“Yes,” she replied, “I may as well tell you that you will surely be asked to sing.
+
+===Chinese===
+
+只消说：咱这位朋友很快就得了机会，在公务许可的范围内多多地、常常地参加进去。他头一回到莱克劳恩拜访，偏偏挑了个女主人们都不在家的晚上；而他这头一回实践此道，能留下名片、不必会那一屋子他原以为多半躲不开的生人，实在叫他有说不出的轻松。
+几天后的一个上午，佩莱格·霍普金斯龇着牙进来：「前头有几位，要你出去见见。」
+「谁呀？」约翰问；他这会儿在里屋，没看见马车赶到。
+「弗茹家那两个丫头。」佩莱格说，那张麻斑脸又是一番歪扭。「俺进来的时候，其中一个招呼俺，叫俺请你出去。」约翰不由失笑，心想这两位要是知道自己在佩莱格这般身份的人嘴里是「弗茹家那两个丫头」，不知作何感想。
+「那天晚上没遇上您，真叫我们遗憾。」客套过之后，克拉拉小姐说。
+约翰说了几句损失在他自己一头的话；几不相干的应酬之后，姑娘直奔来意。
+「您认得瑟切斯特的本森一家吗？」她问。
+约翰答说知道有这么一家，无缘结识。
+「是这样，」克拉拉小姐说，「他们是顶好的人家；本森太太极懂音乐，其实本森先生自己也在那一行里有点营生。他们家里这几日有位小提琴手，费尔曼，俺想是这名字，波士顿来的；还有一位钢琴师——叫什么来着，朱丽叶？」
+「施利茨，我想是。」弗茹小姐说。
+「哦，对，就是这个。他们今晚要来舍下，我们要不拘形式地弄点儿音乐。您要是得空，我们很盼您来。」
+「我很乐意，」约翰诚恳地说，「几点？」
+「随您什么时候都行，」她说，「不过本森一家大概八点半或九点到。」
+「多谢，我一定来。」他又说了一遍。
+克拉拉小姐迟疑地望了他片刻。
+「还有一件事。」她说。
+「嗯？」
+「是，」她答，「俺不妨直说，您准会被请唱歌。
+
+===Original===
+
+Quite a good many people who have heard you in the quartet in church are anxious to hear you sing alone, Mrs. Benson among them.”
+John’s face fell a little.
+“You do sing other than church music, do you not?” she asked.
+“Yes,” he admitted, “I know some other music.”
+“Do you think it would be a bore to you.”
+“No,” said John, who indeed saw no way out of it; “I will bring some music, with pleasure, if you wish.”
+“That’s very nice of you,” said Miss Clara, “and you will give us all a great deal of pleasure.”
+He looked at her with a smile.
+“That will depend,” he said, and after a moment, “Who will play for me?”
+“I had not thought of that,” was the reply. “I think I rather took it for granted that you could play for yourself. Can’t you?”
+“After a fashion, and simple things,” he said, “but on an occasion I would rather not attempt it.”
+The girl looked at her sister in some perplexity.
+“I should think,” suggested Miss Verjoos, speaking for the second time, “that Mr. or Herr Schlitz would play your accompaniments, particularly if Mrs. Benson were to ask him, and if he can play for the violin I should fancy he can for the voice.”
+“Very well,” said John, “we will let it go at that.” As he spoke David came round the corner of the bank and up to the carriage.
+“How d’y’ do, Miss Verjoos? How air ye, Miss Claricy?” he asked, taking off his straw hat and mopping his face and head with his handkerchief. “Guess we’re goin’ to lose our sleighin’, ain’t we?”
+“It seems to be going pretty fast,” replied Miss Clara, laughing.
+“Yes’m,” he remarked, “we sh’ll be scrapin’ bare ground putty soon now if this weather holds on. How’s the old hoss now you got him agin?” he asked. “Seem to ’ve wintered putty well? Putty chipper, is he?”
+“Better than ever,” she affirmed. “He seems to grow younger every year.”
+“Come, now,” said David, “that ain’t a-goin’ to do. I cal’lated to sell ye another hoss *this* summer anyway. Ben dependin’ on’t in fact, to pay a dividend. The bankin’ bus’nis has been so neglected since this feller come that it don’t amount to much any more,” and he laid his hand on John’s shoulder, who colored a little as he caught a look of demure amusement in the somber eyes of the elder sister.
+“After that,” he said, “I think I had better get back to my neglected duties,” and he bowed his adieus.
+
+===Chinese===
+
+教堂四重唱里听过您的好些人，都巴望听您独唱，本森太太就是其中一位。」
+约翰的脸微微一沉。
+「您总不见得只会唱圣堂音乐吧？」她问。
+「不，」他承认，「别的也懂一些。」
+「您看这会不会叫您厌烦。」
+「不会，」约翰说——他实在也瞧不出退路，「您愿意的话，我很乐意带些谱子来。」
+「您真好，」克拉拉小姐说，「您会给大家添许多乐趣。」
+他含笑望她。
+「那得看情形。」他说；顿了顿又说，「谁替我伴奏？」
+「这个我倒没想到，」她答，「我多少把您当作自己能伴奏的人了。您不能吗？」
+「凑合能，简单的行，」他说，「可这种场合，我宁愿不试。」
+姑娘有些为难地望向姐姐。
+「俺想，」弗茹小姐第二次开腔，「施利茨先生会替您伴奏的，尤其要是本森太太开口请他；他既然能给小提琴伴奏，俺想给嗓子伴奏也不在话下。」
+「好极了，」约翰说，「就这么定了。」话音未落，大卫从银行拐角绕出来，走到马车跟前。
+「你好哇，弗茹小姐？你好，克拉丽西小姐？」他摘下草帽，拿手绢抹着脸和头顶。「俺们那点雪橇道怕是保不住了，是不是？」
+「化得是快。」克拉拉小姐笑着答。
+「是呐，」他说，「这天气再这么撑着，俺们很快就得刮光地皮了。你那匹老马回到手里怎么样？」他问，「过冬过得还体面？还精神？」
+「比哪年都好，」她一口咬定，「他瞧着一年比一年年轻。」
+「喎，快别这样，」大卫说，「俺本来就盘算好*今*年夏天再卖你一匹的。实话跟你交代，俺还指着这个开股息呢。自打这小子来了，银行这摊生意没人搭理，眼看就不成个买卖了。」他一只手搭上约翰的肩膀；约翰撞见大小姐那双幽深的眼睛里一丝端庄的笑意，脸微微一红。
+「既然如此，」他说，「我看我还是回我那摊没人搭理的公务去吧。」他鞠躬道了别。
+
+===Original===
+
+“No, sir,” said Miss Clara to David, “you must get your dividend out of someone else this summer.”
+“Wa’al,” said he, “I see I made a mistake takin’ such good care on him. Guess I’ll have to turn him over to Dug Robinson to winter next year. Ben havin’ a little visit with John?” he asked. Miss Clara colored a little, with something of the same look which John had seen in her sister’s face.
+“We are going to have some music at the house tonight, and Mr. Lenox has kindly promised to sing for us,” she replied.
+“He has, has he?” said David, full of interest. “Wa’al, he’s the feller c’n do it if anybody can. We have singin’ an’ music up t’ the house ev’ry Sunday night﻿—me an’ Polly an’ him﻿—an’ it’s fine. Yes, ma’am, I don’t know much about music myself, but I c’n beat time, an’ he’s got a stack o’ music more’n a mile high, an’ one o’ the songs he sings’ll jest make the windows rattle. That’s my fav’rit,” averred Mr. Harum.
+“Do you remember the name of it?” asked Miss Clara.
+“No,” he said; “John told me, an’ I guess I’d know it if I heard it; but it’s about a feller sittin’ one day by the org’n an’ not feelin’ exac’ly right﻿—kind o’ tired an’ out o’ sorts an’ not knowin’ jes’ where he was drivin’ at﻿—jes’ joggin’ ’long with a loose rein fer quite a piece, an’ so on; an’ then, by an’ by, strikin’ right into his gait an’ goin’ on stronger ’n stronger, an’ fin’ly finishin’ up with an A﻿—men that carries him quarter way round the track ’fore he c’n pull up. That’s my fav’rit,” Mr. Harum repeated, “ ’cept when him an’ Polly sings together, an’ if that ain’t a show﻿—pertic’lerly Polly﻿—I don’t want a cent. No, ma’am, when him an’ Polly gits good an’ goin’ you can’t see ’em fer dust.”
+“I should like to hear them,” said Miss Clara, laughing, “and I should particularly like to hear your favorite, the one which ends with the Amen﻿—the very *large* A﻿—men.”
+“Seventeen hands,” declared Mr. Harum. “Must you be goin’? Wa’al, glad to have seen ye. Polly’s hopin’ you’ll come an’ see her putty soon.”
+“I will,” she promised. “Give her my love, and tell her so, please.”
+They drove away and David sauntered in, went behind the desks, and perched himself up on a stool near the teller’s counter as he often did when in the office, and John was not particularly engaged.
+“Got you roped in, have they?” he said, using his hat as a fan. “Scat my —﻿—﻿—! but ain’t this a ringtail squealer?”
+
+===Chinese===
+
+「不行，先生，」克拉拉小姐对大卫说，「今年夏天，您的股息得从别人身上开出来。」
+「这个嘛，」他说，「俺明白了，把他保养得太好是俺的失算。明年俺得把他交给杜格·罗宾逊去过冬。方才跟约翰小叙来着？」他问。克拉拉小姐微微一红，神情跟约翰在她姐姐脸上见过的那副有几分像。
+「我们今晚要在家弄点儿音乐，莱诺克斯先生好心答应唱一个。」她答。
+「是吗，他答应啦？」大卫说，兴味十足。「这个嘛，要说有人唱得了，就是这小子。俺们家如今每礼拜天晚上都唱都奏——俺、波莉、他——好得很。是，太太，俺自个儿不大懂音乐，可俺会打拍子；他的乐谱堆得比一里高的烟囱还高，他唱的歌里有一支，唱起来窗玻璃都哗哗响。那是俺的心头好。」哈勒姆先生一口担保。
+「歌名您记得吗？」克拉拉小姐问。
+「记不得，」他说，「约翰跟俺说过，俺想俺一听就能认出来；说的是一个小子，有一天坐在风琴跟前，浑身不大得劲——有点儿乏，有点儿蔫，也说不清自己到底要往哪儿去——就像松着缰绳溜溜达达遛了好一程，这么一路的；跟着，不知不觉铆上自个儿的步点，越走越有劲，末了一个『阿——门』收尾，那一嗓子驮着他沿跑道又冲出四分之一里才勒得住。那是俺的心头好，」哈勒姆先生重申，「只除了他跟波莉合唱的时候；那个要还不算一出好戏——尤其是波莉——俺一个子儿也不要。是，太太，他俩正经跑起来，你隔着尘土都瞧不见人影。」
+「俺想听听他们，」克拉拉小姐笑着说，「尤其想听听您那支心头好，那支拿阿门收尾的——顶*大*的那个阿——门。」
+「十七掌高的。」哈勒姆先生宣称。「这就得走了？这个嘛，见着你们真高兴。波莉盼你早点儿去看她呢。」
+「俺一定去，」她应承，「替俺问候她，就这么跟她说，劳驾。」
+马车走了，大卫溜溜达达进了银行，绕到桌子后头，照他没事时常有的那样，在出纳柜台边的一张高凳上蹲下来。
+「把你套进来了，是不是？」他拿帽子扇着风。「哎呀俺的——！这还不算一场顶刮刮的热闹么？」
+
+===Original===
+
+“It is very hot,” responded John.
+“Miss Claricy says you’re goin’ to sing fer ’em up to their house tonight.”
+“Yes,” said John, with a slight shrug of the shoulders, as he pinned a paper strap around a pile of bills and began to count out another.
+“Don’t feel very fierce for it, I guess, do ye?” said David, looking shrewdly at him.
+“Not very,” said John, with a short laugh.
+“Feel a little skittish ’bout it, eh?” suggested Mr. Harum. “Don’t see why ye should﻿—anybody that c’n put up a tune the way you kin.”
+“It’s rather different,” observed the younger man, “singing for you and Mrs. Bixbee and standing up before a lot of strange people.”
+“H-m, h-m,” said David with a nod; “diff’rence ’tween joggin’ along on the road an’ drivin’ a fust heat on the track; in one case the’ ain’t nothin’ up, an’ ye don’t care whether you git there a little more previously or a little less; an’ in the other the’s the crowd, an’ the judges, an’ the stake, an’ your record, an’ mebbe the pool box into the barg’in, that’s all got to be considered. Feller don’t mind it so much after he gits fairly off, but thinkin’ on’t beforehand ’s fidgity bus’nis.”
+“You have illustrated it exactly,” said John, laughing, and much amused at David’s very characteristic, as well as accurate, illustration.
+---
+“My!” exclaimed Aunt Polly, when John came into the sitting room after dinner dressed to go out. “My, don’t he look nice? I never see you in them clo’es. Come here a minute,” and she picked a thread off his sleeve and took the opportunity to turn him round for the purpose of giving him a thorough inspection.
+“That wa’n’t what you said when you see me in *my* gold-plated harniss,” remarked David, with a grin. “You didn’t say nothin’ putty to me.”
+“Humph! I guess the’s some diff’rence,” observed Mrs. Bixbee with scorn, and her brother laughed.
+“How was you cal’latin’ to git there?” he asked, looking at our friend’s evening shoes.
+“I thought at first I would walk,” was the reply, “but I rather think I will stop at Robinson’s and get him to send me over.”
+“I guess you won’t do nothin’ o’ the sort,” declared David. “Tom’s all hitched to take you over, an’ when you’re ready jes’ ring the bell.”
+“You’re awfully kind,” said John gratefully, “but I don’t know when I shall be coming home.”
+“Come back when you git a good ready,” said Mr. Harum.
+
+===Chinese===
+
+「天真热。」约翰应道。
+「克拉丽西小姐说，今晚你要上他们家唱歌。」
+「是。」约翰说着，微微一耸肩，一边拿纸带把一搭钞票扎起，一边点起另一搭。
+「心里不怎么来劲，俺猜，嗯？」大卫精明地望着他说。
+「不怎么来劲。」约翰短短一笑。
+「有点儿发怦，啊？」哈勒姆先生提点他，「俺看犯不上——能把调门立起来立得像你那样的。」
+「这不一样，」年轻人说，「唱给你和比克斯比太太听是一回事，站到一屋子生人跟前是另一回事。」
+「嗯，嗯，」大卫点头，「就好比道上信步溜达，跟在赛道上跑头一档正式比赛的分别：前一种，什么都不押着，早到一步晚到一步全不相干；后一种呢，有看台，有裁判，有彩头，有你的纪录，兴许还饶上赌注匣，哪一样都得掂量。起跑顺了，后头倒不怎么怦；就是临场前那一阵想，最是叫人坐立不安。」
+「您比得再准没有了。」约翰笑着说；大卫这比喻又本色又地道，把他逗得不轻。
+---
+「哎呀！」约翰晚饭后衣冠齐整地走进起居室，波莉姑妈叫起来，「哎呀，瞧他这模样多齐整！这身穿戴俺可头一回见。过来站一站。」她从他袖子上拈下一根线头，顺势把他转了个圈，上上下下好一番检阅。
+「俺穿俺那套『镀金马具』那回，你可不是这话，」大卫咧嘴说，「你可没说俺一句囫囵好话。」
+「哼！俺看是有点儿分别。」比克斯比太太鄙夷地说，她兄弟哈哈一笑。
+「你盘算怎么过去？」他望着咱这位朋友的晚礼鞋问。
+「我本想走着去，」是回答，「不过我想顺路在罗宾逊家停一停，请他把我送过去。」
+「俺看你还是省了这份心，」大卫宣布，「汤姆早套好了，专等你过去；你一预备停当，拉铃就是。」
+「您们太好了，」约翰感激地说，「可我说不准什么时候回来。」
+「你什么时候尽兴什么时候回。」哈勒姆先生说。
+
+===Original===
+
+“If you keep him an’ the hoss waitin’ a spell, I guess they won’t take cold this weather.”
+
+===Chinese===
+
+「你就是叫他跟马多等上一阵，这样的天气，俺想他们也不会着凉。」
+
+## XXXVII / 三十七
+===Original===
+
+The Verjoos house, of old red brick, stands about a hundred feet back from the north side of the Lake Road, on the south shore of the lake. Since its original construction a porte-cochère has been built upon the front. A very broad hall, from which rises the stairway with a double turn and landing, divides the main body of the house through the middle. On the left, as one enters, is the great drawing room; on the right a parlor opening into a library; and beyond, the dining room, which looks out over the lake. The hall opens in the rear upon a broad, covered veranda, facing the lake, with a flight of steps to a lawn which slopes down to the lake shore, a distance of some hundred and fifty yards.
+John had to pass through a little flock of young people who stood near and about the entrance to the drawing room, and having given his package of music to the maid in waiting, with a request that it be put upon the piano, he mounted the stairs to deposit his hat and coat, and then went down.
+In the south end of the drawing room were some twenty people sitting and standing about, most of them the elders of the families who constituted society in Homeville, many of whom John had met, and nearly all of whom he knew by sight and name. On the edge of the group, and halfway down the room, were Mrs. Verjoos and her younger daughter, who gave him a cordial greeting; and the elder lady was kind enough to repeat her daughter’s morning assurances of regret that they were out on the occasion of his call.
+“I trust you have been as good as your word,” said Miss Clara, “and brought some music.”
+“Yes, it is on the piano,” he replied, looking across the room to where the instrument stood.
+The girl laughed. “I wish,” she said, “you could have heard what Mr. Harum said this morning about your singing, particularly his description of ‘The Lost Chord,’ and I wish that I could repeat it just as he gave it.”
+
+===Chinese===
+
+弗茹家的宅子是老红砖砌的，坐落在湖滨路北侧——湖的南岸——约莫一百英尺深的地方。初建之后，正面前头又添了一座车廊。一道极宽的门厅把宅子正身从当中分开，楼梯就从门厅里拔起，两折一台。进门左手是大客厅；右手一间起居室，通书房；再往里是餐厅，窗外正望湖面。门厅后头通一道宽宽的有顶游廊，面湖；一段石阶下去是一片草坪，缓缓斜向湖岸，总共约一百五十码。
+约翰得从聚在大客厅门口一带的一小群年轻人中间穿过去；他把乐谱卷交给侍立的女仆，托她擞到钢琴上，先上楼安顿了帽子外衣，再下来。
+大客厅南头坐着站着约有二十位，多半是构成霍姆维尔上流社会的那几家的长辈；其中许多约翰见过，几乎全部他都识面知名。在这群人的边上、屋子中腰，是弗茹太太和她的小女儿；母女俩热诚地招呼他；老太太还客客气气地把女儿早上那番「那天您来正好不在、真是抱歉」的话重叙了一遍。
+「我相信你说到做到，」克拉拉小姐说，「把乐谱带来了。」
+「带了，在钢琴上了，」他答，目光越过屋子落在那架琴上。
+姑娘笑了。「真希望你，」她说，「亲耳听听哈勒姆先生今儿早上怎么议论你唱的歌，尤其是他那段对《失落的和音》的描摹；更希望我能一字不差地学给你听。」
+
+===Original===
+
+“It’s about a feller sittin’ one day by the org’n,” came a voice from behind John’s shoulder, so like David’s as fairly to startle him, “an’ not feelin’ exac’ly right﻿—kind o’ tired an’ out o’ sorts, an’ not knowin’ jes’ where he was drivin’ at﻿—jes’ joggin’ along with a loose rein fer quite a piece, an’ so on; an’ then, by an’ by, strikin’ right into his gait an’ goin’ on stronger an’ stronger, an’ fin’ly finishin’ up with an A﻿—men that carries him quarter way ’round the track ’fore he c’n pull up.” They all laughed except Miss Verjoos, whose gravity was unbroken, save that behind the dusky windows of her eyes, as she looked at John, there was for an instant a gleam of mischievous drollery.
+“Good evening, Mr. Lenox,” she said. “I am very glad to see you,” and hardly waiting for his response, she turned and walked away.
+“That is Juliet all over,” said her sister. “You would not think to see her ordinarily that she was given to that sort of thing, but once in a while, when she feels like it﻿—well﻿—pranks! She is the funniest creature that ever lived, I believe, and can mimic and imitate any mortal creature. She sat in the carriage this morning, and one might have fancied from her expression that she hardly heard a word, but I haven’t a doubt that she could repeat every syllable that was uttered. Oh, here come the Bensons and their musicians.”
+John stepped back a pace or two toward the end of the room, but was presently recalled and presented to the newcomers. After a little talk the Bensons settled themselves in the corner at the lower end of the room, where seats were placed for the two musicians, and our friend took a seat near where he had been standing. The violinist adjusted his folding music rest. Miss Clara stepped over to the entrance door and put up her finger at the young people in the hall. “After the music begins,” she said, with a shake of the head, “if I hear one sound of giggling or chattering, I will send every one of you young heathen home. Remember now! This isn’t your party at all.”
+“But, Clara, dear,” said Sue Tenaker (aged fifteen), “if we are very good and quiet do you think they would play for us to dance a little by and by?”
+“Impudence!” exclaimed Miss Clara, giving the girl’s cheek a playful slap and going back to her place. Miss Verjoos came in and took a chair by her sister. Mrs.
+
+===Chinese===
+
+「说的是一个人有一天坐在管风琴跟前，」约翰肩后响起一个嗓音，像大卫像得叫人吓一跳，「身子不大对劲——有点儿乏，有点儿烦，自己也不知道要往哪儿去——松着缰绳溜溜达达走了老大一程，如此这般；随后呢，渐渐上了步子，一步紧似一步，末了用一声阿——门收尾，那一声带着他绕着跑道跑过四分之一圈，才收得住。」众人都笑了，唯独弗茹小姐的庄重纹丝不动；只是她望着约翰时，那两扇幽暗的窗后头，闪过一瞬淘气的狡黠。
+「晚上好，伦诺克斯先生，」她说。「见到你很高兴。」话音未落，不等他答腔，她转身走开了。
+「朱丽叶就是这么个人，」她姐姐说。平日见她，你想不到她会来这一手；可偶尔兴头一来——嗐——全是恶作剧！我相信天底下再没有比她更滑稽的人了，什么活物她都学得惟妙惟肖。今儿早上她坐在马车里，那神情看着像是半个字也没听进；可她说得出方才每一个音节，这一点我毫不怀疑。哦，本森家的和他们请的乐师来了。」
+约翰朝屋子那头退开一两步，随即又被叫住，引见给新来的几位。寒暄了几句，本森夫妇在屋子那头的角落里落座，那里给两位乐师安了座位；我们这位朋友在方才站着的地方近旁坐下了。小提琴手支起他的折叠谱架。克拉拉小姐踱到门口，朝门厅里的年轻人竖起一根手指。「音乐一开始，」她说，摇着头，「只要叫我听见一声嗤笑、一句叽喳，我就把你们这帮小异教徒一个不落全轰回家。记住了！这晚会压根儿不是给你们开的。」
+「可是，克拉拉，亲爱的，」休·特纳克说（芳龄十五），「要是我们乖乖的、安安静静的，你说待会儿他们肯为我们奏一曲，让我们跳一会儿舞么？」
+「放肆！」克拉拉小姐喊道，玩笑地拍了一下姑娘的脸蛋，回到自己座位。弗茹小姐进来，在她姐姐身边坐下。本森太太
+
+===Original===
+
+Benson leaned forward and raised her eyebrows at Miss Clara, who took a quick survey of the room and nodded in return. Herr Schlitz seated himself on the piano chair, pushed it a little back, drew it a little forward to the original place, looked under the piano at the pedals, took out his handkerchief and wiped his face and hands, and after arpeggioing up and down the keyboard, swung into a waltz of Chopin’s (“Opus 34, Number 1”), a favorite of our friend’s, and which he would have thoroughly enjoyed﻿—for it was splendidly played﻿—if he had not been uneasily apprehensive that he might be asked to sing after it. And while on some accounts he would have been glad of the opportunity to “have it over,” he felt a cowardly sense of relief when the violinist came forward for the next number. There had been enthusiastic applause at the north end of the room, and more or less clapping of hands at the south end, but not enough to impel the pianist to supplement his performance at the time. The violin number was so well received that Mr. Fairman added a little minuet of Boccherini’s without accompaniment, and then John felt that his time had surely come. But he had to sit, drawing long breaths, through a Liszt fantasie on themes from Faust before his suspense was ended by Miss Clara, who was apparently mistress of ceremonies and who said to him, “Will you sing now, Mr. Lenox?”
+He rose and went to the end of the room where the pianist was sitting. “I have been asked to sing,” he said to that gentleman. “Can I induce you to be so kind as to play for me?”
+“I am sure he will,” said Mrs. Benson, looking at Herr Schlitz.
+“Oh, yes, I blay for you if you vant,” he said. “Vhere is your moosic?” They went over to the piano. “Oh, ho! Jensen, Lassen, Helmund, Grieg﻿—you zing dem?”
+“Some of them,” said John. The pianist opened the Jensen album.
+“You want to zing one of dese?” he asked.
+“As well as anything,” replied John, who had changed his mind a dozen times in the last ten minutes and was ready to accept any suggestion.
+“Ver’ goot,” said the other. “Ve dry dis: ‘Lehn deine wang’ an meine Wang’ ’.” His face brightened as John began to sing the German words. In a measure or two the singer and player were in perfect accord, and as the former found his voice the ends of his fingers grew warm again.
+
+===Chinese===
+
+朝前欠身，朝克拉拉小姐扬了扬眉；后者把屋子飞快扫了一圈，点头回礼。施利茨先生在琴凳上坐下，把凳子往后挪了挪，又往前拉回原处，弯腰看了看琴底下踏板，掏出手帕擦了脸和手，然后在键盘上上下下刮了一遍琶音，就势荡进了一支肖邦的圆舞曲（「作品三十四之一」）——那是我们这位朋友的至爱，他也本可以彻底陶醉一番——因为弹得实在漂亮——若不是心里七上八下，怕的是弹完之后要轮到他唱。虽说从某些方面讲，他巴不得有机会「把它了掉」，可轮到小提琴手上前奏下一曲时，他还是生出一种怡懦的如释重负。屋子北头响起热烈的掌声，南头也多少拍了几下手，只是还不足以催动钢琴家当场加演。小提琴那一曲大受欢迎，费尔曼先生又无伴奏加了一小段博凯里尼的小步舞曲；这时约翰觉得，他的时刻真真切切到了。可他还得深一口浅一口地坐着，挨完一首李斯特根据《浮士德》主题写的幻想曲；他的煎熬才由克拉拉小姐来终结——她显然是今晚的司仪——她对他说：「现在请你唱，好么，伦诺克斯先生？」
+他起身走到钢琴家坐着的那头。「有人点我唱，」他对那位先生说。「能不能劳您大驾，替我伴奏？」
+「他一定肯的，」本森太太望着施利茨先生说。
+「哦，肯，你要唱我就弹，」他说。「你的乐谱在哪里？」两人走到钢琴边。「哦嗬！延森、拉森、赫尔蒙德、格里格——这些你都唱？」
+「唱过一些，」约翰说。钢琴家翻开延森的曲集。
+「你想唱这里头的一首？」他问。
+「哪首都行，」约翰答；这十分钟里他已经改了十几回主意，什么提议都肯接受了。
+「很好，」对方说。「我们试试这首：《把你的脸颊贴上我的脸颊》。」约翰开口唱德文歌词，他的脸亮了起来。一两小节之后，唱的弹的已完全合拍；唱的人嗓子一顺，指尖的暖意也回来了。
+
+===Original===
+
+At the end of the song the applause was distributed about as after the Chopin waltz.
+“*Sehr schön!*” exclaimed Herr Schlitz, looking up and nodding; “you must zing zome more,” and he played the first bars of “Marie, am Fenster sitzest du,” humming the words under his breath, and quite oblivious of anyone but himself and the singer.
+“*Zierlich*,” he said when the song was done, reaching for the collection of Lassen. “Mit deinen blauen Augen,” he hummed, keeping time with his hands, but at this point Miss Clara came across the room, followed by her sister.
+“Mrs. Tenaker,” she said, laughing, “asked me to ask you, Mr. Lenox, if you wouldn’t please sing something they could understand.”
+“I have a song I should like to hear you sing,” said Miss Verjoos. “There is an obligato for violin and we have a violinist here. It is a beautiful song﻿—‘Tosti’s Beauty’s Eyes.’ Do you know it?”
+“Yes,” he replied.
+“Will you sing it for me?” she asked.
+“With the greatest pleasure,” he answered.
+Once, as he sang the lines of the song, he looked up. Miss Verjoos was sitting with her elbows on the arm of her chair, her cheek resting upon her clasped hands and her dusky eyes were fastened upon his face. As the song concluded she rose and walked away. Mrs. Tenaker came over to the piano and put out her hand.
+“Thank you so much for your singing, Mr. Lenox,” she said. “Would you like to do an old woman a favor?”
+“Very much so,” said John, smiling and looking first at Mrs. Tenaker and then about the room, “but there are no old women here as far as I can see.”
+“Very pretty, sir, very pretty,” she said, looking very graciously at him. “Will you sing ‘Annie Laurie’ for me?”
+“With all my heart,” he said, bowing. He looked at Herr Schlitz, who shook his head.
+“Let me play it for you,” said Mrs. Benson, coming over to the piano.
+“Where do you want it?” she asked, modulating softly from one key to another.
+“I think D flat will be about right,” he replied. “Kindly play a little bit of it.”
+The sound of the symphony brought most of even the young people into the drawing room. At the end of the first verse there was a subdued rustle of applause, a little more after the second, and at the end of the song so much of a burst of approval as could be produced by the audience. Mrs. Benson looked up into John’s face and smiled.
+
+===Chinese===
+
+一曲唱罢，掌声的分布，同肖邦圆舞曲之后差不多。
+「*美极了*（Sehr schön）！」施利茨先生抬头点着脑袋喊道；「你一定得再唱几首，」说着他弹起《玛丽，你坐在窗前》的头几小节，嗓子底下哼着词，眼里除了自己同唱歌的人，再没有别人。
+「*雅致*（Zierlich），」这首唱完他说，伸手去够拉森的曲集。《用你蓝色的眼睛》，他哼着，两只手打着拍子；可就在这时，克拉拉小姐穿过屋子走来，她姐姐跟着。
+「特纳克太太，」她笑着说，「托我问问您，伦诺克斯先生，能不能请您唱点儿他们听得懂的。」
+「有一支歌，我很想听你唱，」弗茹小姐说。「带一段小提琴助奏，咱们这儿正好有一位小提琴手。那是一支很美的歌——托斯蒂的《美人之眼》。你会么？」
+「会，」他答。
+「为我唱它，好么？」她问。
+「不胜荣幸，」他答。
+唱到中途有一刻，他抬起了眼。弗茹小姐坐着，臂肘支在扶手上，面颊倚着交握的双手，那双幽暗的眼睛定在他的脸上。歌唱完，她起身走开了。特纳克太太踱到钢琴边，伸出手来。
+「多谢你的歌，伦诺克斯先生，」她说。「愿意帮老太太一个忙么？」
+「非常愿意，」约翰笑着说，先看看特纳克太太，又望望满屋，「只是就我所见，这儿一位老太太也没有。」
+「嘴真甜，先生，真甜，」她一脸和气地望着他说。「肯为我唱一支《安妮·劳丽》么？」
+「全心全意，」他欠身说。他望向施利茨先生，那位摇了摇头。
+「我来替你弹，」本森太太说着走到钢琴边。
+「你要什么调？」她问，手指从一个调轻柔地滑向另一个调。
+「我想降 D 大约正好，」他答。「麻烦先过一小段。」
+前奏一起，连年轻人也大半涌进了客厅。第一段唱完，一阵压低了的掌声窸窣；第二段之后多了一点；到全曲终了，满座能拿出多少喝彩，就拿出多少。本森太太抬眼望着约翰的脸，笑了。
+
+===Original===
+
+“We appear to have scored the success of the evening,” she said with a touch of sarcasm. Miss Clara joined them.
+“What a dear old song that is!” she said. “Did you see Aunt Charlie (Mrs. Tenaker) wiping her eyes?﻿—and that lovely thing of Tosti’s! We are ever so much obliged to you, Mr. Lenox.”
+John bowed his acknowledgments.
+“Will you take Mrs. Benson out to supper? There is a special table for you musical people at the east end of the veranda.”
+“Is this merely a segregation or a distinction?” said John as they sat down.
+“We shall have to wait developments to decide that point, I should say,” replied Mrs. Benson. “I suppose that fifth place was put on the off chance that Mr. Benson might be of our party, but,” she said, with a short laugh, “he is probably nine fathoms deep in a flirtation with Sue Tenaker. He shares Artemas Ward’s tastes, who said, you may remember, that he liked little girls﻿—big ones too.”
+A maid appeared with a tray of eatables, and presently another with a tray on which were glasses and a bottle of Pommery Sec. “Miss Clara’s compliments,” she said.
+“What do you think now?” asked Mrs. Benson, laughing.
+“Distinctly a distinction, I should say,” he replied.
+“*Das ist nicht so schlecht*,” grunted Herr Schlitz as he put half a pâté into his mouth, “bot I vould brefer beer.”
+“The music has been a great treat to me,” remarked John. “I have heard nothing of the sort for two years.”
+“You have quite contributed your share of the entertainment,” said Mrs. Benson.
+“You and I together,” he responded, smiling.
+“You have got a be-oodifool woice,” said Herr Schlitz, speaking with a mouthful of salad, “und you zing ligh a moosician, und you bronounce your vorts very goot.”
+“Thank you,” said John.
+After supper there was more singing in the drawing room, but it was not of a very classical order. Something short and taking for violin and piano was followed by an announcement from Herr Schlitz.
+“I zing you a zong,” he said. The worthy man “breferred beer,” but had, perhaps, found the wine quicker in effect, and in a tremendous bass voice he roared out, “Im tiefen Keller sitz’ ich hier, auf einem Fass voll Reben,” which, if not wholly understood by the audience, had some of its purport conveyed by the threefold repetition of “*trinke*” at the end of each verse.
+
+===Chinese===
+
+「看来今夜的成功叫我们挣下了，」她略带讥诮地说。克拉拉小姐过来了。
+「多好的一支老歌呀！」她说。「你见着查理婶婶（特纳克太太）擦眼睛没有？——还有托斯蒂那支可爱的曲子！真是多谢你了，伦诺克斯先生。」
+约翰欠身致谢。
+「请护送本森太太去用晚餐好吗？游廊东头给你们乐师们设了一桌专席。」
+「这算是隔离呢，还是优待？」落座后约翰说。
+「这一条嘛，依我看得等事态发展再作定论，」本森太太答。「我猜那第五个位子是抱着万一的心思摆的，万一本森先生也算我们一伙；可是，」她短促一笑，「他这会儿多半正同休·特纳克调情，一猛子扎下去九英寻深。他的口味同阿蒂默斯·沃德一样——你总记得沃德说过，他喜欢小姑娘——大姑娘也喜欢。」
+一个女仆端着一托盘吃食来了，随后又一个端着杯子和一瓶波美里干香槟。「克拉拉小姐敬上的，」她说。
+「现在你怎么说？」本森太太笑着问。
+「分明是优待了，」他答。
+「*这不算差*（Das ist nicht so schlecht），」施利茨先生把半个肉酱饼塞进嘴里，咕哝道，「不过我还是更爱啤酒。」
+「今晚的音乐于我是一顿大飨，」约翰说。「这一路的东西，我有两年没听过了。」
+「余兴里你那份也出得足足的，」本森太太说。
+「你我合算的，」他微笑着应道。
+「你有一副漂——亮滴嗓音，」施利茨先生满嘴沙拉地说，「你唱起来像个音乐家，你滴字咬得也非趁。」
+「谢谢，」约翰说。
+晚饭之后，客厅里又有歌唱，格调却不怎么古典。小提琴钢琴合奏了一支短小上口的曲子之后，施利茨先生宣布了一件事。「我给你们唱一支歌，」他说。这位可敬的人「更爱啤酒」，只是兴许发觉葡萄酒上头更快；他放开一副惊天动地的男低音吼道：「我坐在这深深的酒窖里，坐在一桶葡萄美酒上」——听众纵然不全听得懂，可每段末尾那三声「*喝呀*（trinke）」，总把大意送到家了。
+
+===Original===
+
+Then a deputation waited upon John, to ask in behalf of the girls and boys if he knew and could sing “Solomon Levi.”
+“Yes,” he said, sitting down at the piano, “if you’ll all sing with me,” and it came to pass that that classic, followed by “Bring Back My Bonnie to Me,” “Paddy Duffy’s Cart,” “There’s Music in the Air,” and sundry other ditties dear to all hearts, was given by “the full strength of the company” with such enthusiasm that even Mr. Fairman was moved to join in with his violin; and when the “Soldier’s Farewell” was given, Herr Schlitz would have sung the windows out of their frames had they not been open. Altogether, the evening’s programme was brought to an end with a grand climax.
+“Thank you very much,” said John as he said good night to Mrs. Verjoos. “I don’t know when I have enjoyed an evening so much.”
+“Thank *you* very much,” she returned graciously. “You have given us all a great deal of pleasure.”
+“Yes,” said Miss Verjoos, giving her hand with a mischievous gleam in her half-shut eyes, “I was enchanted with ‘Solomon Levi.’ ”
+
+===Chinese===
+
+随后一个代表团晋见约翰，代表姑娘小伙们请问，他识不识得、会不会唱《所罗门·利维》。
+「会，」他说着在钢琴前坐下，「只要你们都跟我一块儿唱。」于是那支经典，连同《把我的邦妮带回我身边》《帕迪·达菲的马车》《空气里有音乐》，以及众所心爱的其他若干小曲，由「全班人马」以如此的热情轮番献演，连费尔曼先生也感动得操起了小提琴加入合唱；到唱《士兵的告别》时，若不是窗子本来开着，施利茨先生真能把窗框唱出去。总而言之，晚会的节目在一片壮丽的高潮中收了场。
+「多谢您，」约翰向弗茹太太道晚安时说。「我都不记得几时这么尽兴过一晚上。」
+「该*我们*多谢你，」她雍容地答道。「你带给了我们大家许多快乐。」
+「是啊，」弗茹小姐伸出手来，半阖的眼里闪着狡黠，「《所罗门·利维》把我迷住了。」
+
+## XXXVIII / 三十八
+===Original===
+
+David and John had been driving for some time in silence. The elder man was apparently musing upon something which had been suggested to his mind. The horses slackened their gait to a walk as they began the ascent of a long hill. Presently the silence was broken by a sound which caused John to turn his head with a look of surprised amusement﻿—Mr. Harum was singing. The tune, if it could be so called, was scaleless, and these were the words:
+
+> “*Mon*day *mor*nin’ I *mar*ried me a *wife*,
+
+*Think*in’ to *lead* a *more* contented *life*;
+
+*Fid*dlin’ an’ *danc*in’ *the*’ was *played*,
+
+To *see* how un*happy* poor *I* was *made*.
+> “*Tues*day *morn*in’, *‘bout* break o’ *day*,
+
+*While* my *head* on the *pil*ler did *lay*,
+
+She *tuned* up her *clack*, an’ *scold*ed *more*
+
+*Than* I *ever* heard be*fore*.”
+
+===Chinese===
+
+大卫和约翰驾车走了一程，谁也没言语。老人家心里显然转着一件勾出来的事。上长坡了，两匹马放缓成走步。忽然寂静里冒出一个声音，叫约翰又惊又乐地回过头——哈勒姆先生在唱歌。那调子——要是也能叫调子——不入任何音阶，词是这样的：
+
+> 「礼拜一清早，俺娶了个媳妇，
+
+指望往后的日子多几分安舒；
+
+提琴也拉了，舞也跳了，
+
+倒瞧瞧俺这苦命人落了个什么。
+
+> 「礼拜二清早，天刚放亮，
+
+俺的脑袋还枕在枕头上，
+
+她那副聒噪嗓子一开腔，
+
+骂出来的名堂，比俺这辈子听过的都高涨。
+
+===Original===
+
+“Never heard me sing before, did ye?” he said, looking with a grin at his companion, who laughed and said that he had never had that pleasure. “Wa’al, that’s all ’t I remember on’t,” said David, “an’ I dunno ’s I’ve thought about it in thirty year. The’ was a number o’ verses which carried ’em through the rest o’ the week, an’ ended up in a case of ’sault an’ battery, I rec’lect, but I don’t remember jest how. Somethin’ we ben sayin’ put the thing into my head, I guess.”
+“I should like to hear the rest of it,” said John, smiling.
+David made no reply to this, and seemed to be turning something over in his mind. At last he said:
+“Mebbe Polly’s told ye that I’m a wid’wer.”
+John admitted that Mrs. Bixbee had said as much as that.
+“Yes, sir,” said David, “I’m a wid’wer of long standin’.”
+No appropriate comment suggesting itself to his listener, none was made.
+“I hain’t never cared to say much about it to Polly,” he remarked, “though fer that matter Jim Bixbee, f’m all accounts, was about as poor a shack as ever was turned out, I guess, an’﻿—”
+John took advantage of the slight hesitation to interpose against what he apprehended might be a lengthy digression on the subject of the deceased Bixbee by saying:
+“You were quite a young fellow when you were married, I infer.”
+“Two or three years younger ’n you be, I guess,” said David, looking at him, “an’ a putty green colt too in some ways,” he added, handing over the reins and whip while he got out his silver tobacco box and helped himself to a liberal portion of its contents. It was plain that he was in the mood for personal reminiscences.
+“As I look back on’t now,” he began, “it kind o’ seems as if it must ’a’ ben some other feller, an’ yet I remember it all putty dum’d well too﻿—all but one thing, an’ that the biggist part on’t, an’ that is how I ever come to git married at all. She was a widdo’ at the time, an’ kep’ the boardin’ house where I was livin’. It was up to Syrchester. I was better lookin’ them days ’n I be now﻿—had more hair at any rate﻿—though,” he remarked with a grin, “I was alwus a better goer than I was a looker. I was doin’ fairly well,” he continued, “but mebbe not so well as was thought by some.
+“Wa’al, she was a good-lookin’ woman, some older ’n I was. She seemed to take some shine to me. I’d roughed it putty much alwus, an’ she was putty clever to me.
+
+===Chinese===
+
+「头一回听俺唱吧？」他咧嘴望着同伴说；对方笑答从没得过这份耳福。「这个嘛，俺记得的就这些，」大卫说，「有三十年没想起它了。后头还有好几段，把一个礼拜剩下的日子唱完，末了以一场打架斗殴收场，俺记得是，怎么收的记不清了。想来是俺们方才哪句话，把这玩意儿勾上了俺的心头。」
+「我倒想听听后头的。」约翰微笑说。
+大卫没接这话，像是心里又翻起什么。末了他说：
+「波莉兴许跟你说过，俺是个鳏夫。」
+约翰承认比克斯比太太说过这个话。
+「是，先生，」大卫说，「俺是个鳏夫，年头还不短。」
+听客想不出得体的话，便一句没说。
+「俺从来不大多跟波莉提这个，」他说，「虽说讲起来，吉姆·比克斯比照各方的说法，也是天下少有的窝囊废——还有——」
+约翰趁这一顿，赶紧拦住他担心要扯远的亡故比克斯比专题，插话道：「我猜您成亲那会儿还相当年轻。」
+「比你小两三岁吧，俺估摸，」大卫望着他说，「而且有几处也是个顶青的生马驹子。」他补一句，把缰绳和鞭子递过去，腾手掏出银烟盒，满满装了一斗。他这会儿显然正是讲身世的心情。
+「如今回头看，」他开了腔，「倒像那是别的什么小子的事；可俺又桩桩件件记得清清楚楚——就除了一样，而那偏偏是顶大的一块：俺到底怎么会成的亲。她那阵子是个寡妇，开着俺寄宿的那个公寓，在瑟切斯特。俺那些日子比如今耐看——至少头发多些——不过，」他咧嘴一乐，「俺向来是跑起来比看起来的强。俺的日子过得不算坏，」他接着说，「可兴许没有有些人想的那么好。
+「这个嘛，她是个好看的女人，比俺大几岁。她好像对俺有点意思。俺一向糙惯了，她待俺也怪厚道。
+
+===Original===
+
+She was a good talker, liked a joke an’ a laugh, an’ had some education, an’ it come about that I got to beauin’ her ’round quite a consid’able, and used to go an’ set in her room or the parlor with her sometimes evenin’s an’ all that, an’ I wouldn’t deny that I liked it putty well.”
+It was some minutes before Mr. Harum resumed his narrative. The reins were sagging over the dashboard, held loosely between the first two fingers and thumb of his left hand, while with his right he had been making abstracted cuts at the thistles and other eligible marks along the roadside.
+“Wa’al,” he said at last, “we was married, an’ our wheels tracked putty well fer quite a consid’able spell. I got to thinkin’ more of her all the time, an’ she me, seemin’ly. We took a few days off together two three times that summer, to Niag’ry, an’ Saratogy, an’ ’round, an’ had real good times. I got to thinkin’ that the state of matrimony was a putty good institution. When it come along fall, I was doin’ well enough so ’t she could give up bus’nis, an’ I hired a house an’ we set up housekeepin’. It was really more on my account than her’n, fer I got to kind o’ feelin’ that when the meat was tough or the pie wa’n’t done on the bottom that I was ’sociated with it, an’ gen’ally I wanted a place of my own. But,” he added, “I guess it was a mistake, fur ’s she was concerned.”
+“Why?” said John, feeling that some show of interest was incumbent.
+“I reckon,” said David, “ ’t she kind o’ missed the comp’ny an’ the talk at table, an’ the goin’s on gen’ally, an’ mebbe the work of runnin’ the place﻿—she was a great worker﻿—an’ it got to be some diff’rent, I s’pose, after a spell, settin’ down to three meals a day with jest only me ’stid of a tableful, to say nothin’ of the evenin’s. I was glad enough to have a place of my own, but at the same time I hadn’t ben used to settin’ ’round with nothin’ pertic’ler to do or say, with somebody else that hadn’t neither, an’ I wa’n’t then nor ain’t now, fer that matter, any great hand fer readin’. Then, too, we’d moved into a diff’rent part o’ the town where my wife wa’n’t acquainted. Wa’al, anyway, fust things begun to drag some﻿—she begun to have spells of not speakin’, an’ then she begun to git notions about me. Once in a while I’d have to go down town on some bus’nis in the evenin’.
+
+===Chinese===
+
+她会说话，爱笑话爱热闹，也有些文化；一来二去，俺就围着她献起殷勤来，献得还不少，有些晚上常去她屋里或客厅坐坐，这一路的事。俺不否认，俺受用得很。」
+有好几分钟，哈勒姆先生没有接着讲。缰绳松松搭在挡泥板上，左手两根指头和拇指虚虚拢着；右手一路朝路边的蓟草和一切够得着的靶子心不在焉地甩鞭子。
+「这个嘛，」他终于说，「俺们成了亲，两只车轮顺着同一道辙走了好一阵。俺一天比一天多想着她，她瞧着也一天比一天多想着俺。那年夏天俺们一道歇了两三回工，去尼亚加拉、萨拉托加一带转了转，过得真痛快。俺渐渐觉得，婚姻这个制度怪不赖。到了秋天，俺的日子好到她可以把买卖撂下不做了，俺赁了一处房，俺们自立了门户。说实在的，多一半是为俺自个儿：肉老了、派底下没烤透的时候，俺渐渐觉着这些跟俺有了干系，况且俺总归想有个自个儿的家。不过，」他添一句，「就她来说，俺想这是个错招。」
+「为什么？」约翰说，觉得总得表示一下兴味。
+「俺估摸，」大卫说，「她是想那一屋子饭客、饭桌上的谈笑、人来客往的热闹了，兴许还有操持那摊生意的忙活——她是个顶能干的人——过上一阵，一天三顿、对面只坐着俺一个，跟从前一桌人比，滋味总归不同，更别说一个个晚上了。有个自个儿的家，俺高兴还来不及；可话说回来，俺也没惯过跟一个没话找话的人一块干坐着——俺自个儿也无话可找；再说，念书这个营生，俺那时谈不上，如今也谈不上。还有，俺们搬到了城里另一头，俺媳妇那边人生地不熟。这个嘛，反正，起头的事儿就渐渐拖沓了——她开始一阵一阵不说话，跟着开始对俺起疑心。俺时不时晚上得进城办事。
+
+===Original===
+
+She didn’t seem to mind it at fust, but bom-by she got it into her head that the’ wa’n’t so much bus’nis goin’ on as I made out, an’ though along that time she’d set sometimes mebbe the hull evenin’ without sayin’ anythin’ more ’n yes or no, an’ putty often not that, yet if I went out there’d be a flare-up; an’ as things went on the’d be spells fer a fortni’t together when I couldn’t any time of day git a word out of her hardly, unless it was to go fer me ’bout somethin’ that mebbe I’d done an’ mebbe I hadn’t﻿—it didn’t make no diff’rence. An’ when them spells was on, what she didn’t take out o’ me she did out o’ the house﻿—diggin’ an’ scrubbin’, takin’ up carpits, layin’ down carpits, shiftin’ the furniture, eatin’ one day in the kitchin an’ another in the settin’ room, an’ sleepin’ most anywhere. She wa’n’t real well after a while, an’ the wuss she seemed to feel, the fiercer she was fer scrubbin’ an’ diggin’ an’ upsettin’ things in gen’ral, an’ bom-by she got so she couldn’t keep a hired girl in the house more ’n a day or two at a time. She either wouldn’t have ’em, or they wouldn’t stay, an’ more ’n half the time we was without one. This can’t int’rist you much, can it?” said Mr. Harum, turning to his companion.
+“On the contrary,” replied John, “it interests me very much. I was thinking,” he added, “that probably the state of your wife’s health had a good deal to do with her actions and views of things, but it must have been pretty hard on you all the same.”
+“Wa’al, yes,” said David, “I guess that’s so. Her health wa’n’t jes’ right, an’ she showed it in her looks. I noticed that she’d pined an’ pindled some, but I thought the’ was some natural criss-crossedniss mixed up into it too. But I tried to make allow’nces an’ the best o’ things, an’ git along ’s well ’s I could; but things kind o’ got wuss an’ wuss. I told ye that she begun to have notions about me, an’ ’tain’t hardly nec’sary to say what shape they took, an’ after a while, mebbe a year ’n a half, she got so ’t she wa’n’t satisfied to know where I was *nights*﻿—she wanted to know where I was *daytimes*. Kind o’ makes me laugh now,” he observed, “it seems so redic’lous; but it wa’n’t no laughin’ matter then. If I looked out o’ winder she’d hint it up to me that I was watchin’ some woman.
+
+===Chinese===
+
+起先她好像不介意，可后来她认定了，城里没那么多生意好忙；虽说那一阵她能整晚整晚坐着，除了『是』『不』多半一个字不吐——常常连这两个字也免——可俺一出门就有一场火。日子这么走下去，有一搭没一搭就是半个月，一天里无论什么时辰俺休想从她嘴里掏出一句话，除非是冲着俺来，为一件俺兴许干过、兴许没干过的事——那全不相干。那种阵头一上来，她不在俺身上出气，就在房子身上出气——又刨又刷，掀地毯，铺地毯，挪家具，今儿在厨房开饭，明儿在起居室开饭，睡觉更是随哪儿倒哪儿。过了一阵她身子就不大好了，而且她越是难受，刷的刨的、翻箱倒柜的火气越旺；到后来，雇来的丫头在她家没有一个待得住两天的。不是她不要，就是人家不肯留，一大半日子家里没个帮手。这些个你听不进多少兴味吧？」哈勒姆先生转过脸对同伴说。
+「恰恰相反，」约翰答，「我听着很有兴味。我方才在想，」他添一句，「多半是尊夫人的身子骨，跟她的行事、跟她看事情的眼光大有关连；可饶是这么着，您也实在难捱。」
+「这个嘛，是，」大卫说，「俺想是这个理。她的身子骨不大利索，脸色也看得出来。俺瞧她消瘦憔悴了些，可俺当时还当，里头也掺着几分天生的别扭。俺试着体谅，往好处想，能凑合多好凑合多好；可事情还是一糟一糟下去。俺跟你说过她起头对俺起疑心，那些疑心走的什么路数，俺不必细说；过了一年半上下，她不满足于知道俺*夜里*在哪儿了——她要知道俺*白天*在哪儿。如今想想俺都想笑，」他说，「瞧着那么荒唐；可那时候一点儿也不好笑。俺朝窗外望一眼，她就要点俺：是不是瞅上哪个女人了。
+
+===Original===
+
+She grudged me even to look at a picture paper; an’ one day when we happened to be walkin’ together she showed feelin’ about one o’ them wooden Injun women outside a cigar store.”
+“Oh, come now, Mr. Harum,” said John, laughing.
+“Wa’al,” said David with a short laugh, “mebbe I did stretch that a little; but ’s I told ye, she wanted to know where I was daytimes well ’s nights, an’ ev’ry once ’n a while she’d turn up at my bus’nis place, an’ if I wa’n’t there she’d set an’ wait fer me, an’ I’d either have to go home with her or have it out in the office. I don’t mean to say that all the sort of thing I’m tellin’ ye of kep’ up all the time. It kind o’ run in streaks; but the streaks kep’ comin’ oftener an’ oftener, an’ you couldn’t never tell when the’ was goin’ to appear. Matters ’d go along putty well fer a while, an’ then, all of a sudden, an’ fer nothin’ ’t I could see, the’ ’d come on a thunder shower ’fore you c’d git in out o’ the wet.”
+“Singular,” said John thoughtfully.
+“Yes, sir,” said David. “Wa’al, it come along to the second spring, ’bout the first of May. She’d ben more like folks fer about a week mebbe ’n she had fer a long spell, an’ I begun to chirk up some. I don’t remember jest how I got the idee, but f’m somethin’ she let drop I gathered that she was thinkin’ of havin’ a new bunnit. I will say this for her,” remarked David, “that she was an economical woman, an’ never spent no money jest fer the sake o’ spendin’ it. Wa’al, we’d got along so nice fer a while that I felt more ’n usual like pleasin’ her, an’ I allowed to myself that if she wanted a new bunnit, money shouldn’t stand in the way, an’ I set out to give her a supprise.”
+They had reached the level at the top of the long hill and the horses had broken into a trot, when Mr. Harum’s narrative was interrupted and his equanimity upset by the onslaught of an excessively shrill, active, and conscientious dog of the “yellow” variety, which barked and sprang about in front of the mares with such frantic assiduity as at last to communicate enough of its excitement to them to cause them to bolt forward on a run, passing the yellow nuisance, which, with the facility of long practice, dodged the cut which David made at it in passing. It was with some little trouble that the horses were brought back to a sober pace.
+“Dum that dum’d dog!”
+
+===Chinese===
+
+连画报俺多瞧一眼她都不乐意；有一天俺们碰巧一道走路，雪茄铺子外头那木头印第安女人，她也拿出心事来。」
+「得了吧，哈勒姆先生。」约翰笑起来。
+「这个嘛，」大卫干笑一声，「那一条兴许有几分夸大；可俺跟你说了，她白天要知道俺在哪儿，晚上也要知道，隔三差五还上俺的铺子去；俺要不在，她就坐下等，俺要么跟她回家，要么在铺子里当场了断。俺不是说俺讲的这一路事常年不断。它是一阵一阵的；可一阵比一阵来得勤，你永远说不准哪阵要来。事情能顺顺当当走一程，跟着，说变就变，也看不出个所以然，雷阵雨说来就来了，躲都躲不及。」
+「真怪。」约翰若有所思。
+「是，先生，」大卫说。「这个嘛，这就到了第二个春天，五月初。她有个把礼拜比平常像样了些，俺也提起点精神。俺记不得那念头是怎么起的，反正是从她漏的什么话里，俺咂摸出她在想一顶新帽子。俺得替她说一句，」大卫评道，「她是个节俭的女人，从不为花钱而花钱。这个嘛，那一阵俺们处得那么好，俺比平常更想讨她欢喜；俺跟自个儿盘算，她要新帽子，钱不算回事，俺就着手给她来个突然惊喜。」
+他们已经上到长坡顶上的平路，两匹马放开了小跑；哈勒姆先生的叙述忽然被打断，他的泰然也失了守——一条嗓门奇尖、劲头奇足、责任心奇重的黄狗，冲着两匹母马前前后后狂吠猛扑，那份奋不顾身到底把它的激动传给了马，马撒开蹄子直冲过去，越过了那条黄毛祸害；那狗凭着多年练出的功夫，闪过了大卫路过时朝它甩的一鞭。费了点事，马才收回到稳当的步子。
+「那倒霉狗真倒霉透了！」
+
+===Original===
+
+exclaimed David with fervor, looking back to where the object of his execrations was still discharging convulsive yelps at the retreating vehicle, “I’d give a five-dollar note to git one good lick at him. I’d make him holler ‘pen-an’-ink’ *once*! Why anybody’s willin’ to have such a dum’d, wuthless, pestiferous varmint as that ’round ’s more ’n I c’n understand. I’ll bet that the days they churn, that critter, unless they ketch him an’ tie him up the night before, ’ll be under the barn all day, an’ he’s jest blowed off steam enough to run a dog churn a hull forenoon.”
+Whether or not the episode of the dog had diverted Mr. Harum’s mind from his previous topic, he did not resume it until John ventured to remind him of it, with “You were saying something about the surprise for your wife.”
+“That’s so,” said David. “Yes, wa’al, when I went home that night I stopped into a mil’nery store, an’ after I’d stood ’round a minute, a girl come up an’ ast me if she c’d show me anythin’.
+“ ‘I want to buy a bunnit,’ I says, an’ she kind o’ laughed. ‘No,’ I says, ‘it ain’t fer me, it’s fer a lady,’ I says; an’ then we both laughed.
+“ ‘What sort of a bunnit do you want?’ she says.
+“ ‘Wa’al, I dunno,’ I says, ‘this is the fust time I ever done anythin’ in the bunnit line.’ So she went over to a glass case an’ took one out an’ held it up, turnin’ it ’round on her hand.
+“ ‘Wa’al,’ I says, ‘I guess it’s putty enough fur ’s it goes, but the’ don’t seem to be much of anythin’ *to* it. Hain’t you got somethin’ a little bit bigger an’﻿—’
+“ ‘Showier?’ she says. ‘How is this?’ she says, doin’ the same trick with another.
+“ ‘Wa’al,’ I says, ‘that looks more like it, but I had an idee that the A1, trible-extry fine article had more traps on’t, an’ most any one might have on either one o’ them you’ve showed me an’ not attrac’ no attention at all. You needn’t mind expense,’ I says.
+“ ‘Oh, very well,’ she says, ‘I guess I know what you want,’ an’ goes over to another case an’ fetches out another bunnit twice as big as either the others, an’ with more notions on’t than you c’d shake a stick at﻿—flowers, an’ gard’n stuff, an’ fruit, an’ glass beads, an’ feathers, an’ all that, till you couldn’t see what they was fixed on to. She took holt on’t with both hands, the girl did, an’ put it onto her head, an’ kind o’ smiled an’ turned ’round slow so ’t I c’d git a gen’ral view on’t.
+
+===Chinese===
+
+大卫切齿地骂，回头看那条挨他咒的东西还在朝远去的车一抽一抽地叫。「俺出五块的票子，换结结实实抽它一鞭。俺叫它喊一声『钢笔水』，喊*一*声！怎么有人肯养那么一条倒霉、没用、招灾惹祸的畜生，俺想不通。俺敢打赌，他们家搅黄油那天，那家伙——除非头天夜里把他逮住拴起来——一整天准钻在牲口棚底下不出来；他这股撒掉的气，够狗力黄油机转一整个前晌。」
+狗这一出究竟有没有把哈勒姆先生的心思从原来的题目上岔开，反正他不接着讲了，直到约翰试着一提：「您刚说到给您太太的意外惊喜。」
+「正是，」大卫说。「是，这个嘛，那天晚上俺回家，顺脚进了一家女帽店；俺在店里杵了一会儿，一个姑娘走过来问俺要看什么。
+「『俺要买顶帽子，』俺说；她哧哧笑了。『不是，』俺说，『不是俺戴，是给一位太太，』俺说；这一下俺俩都乐了。
+「『您要什么样的帽子？』她说。
+「『这个嘛，俺说不上，』俺说，『俺头一回在帽子上做买卖。』她就去一个玻璃柜里取出一顶，托在手上，转着圈给俺瞧。
+「『这个嘛，』俺说，『就它自个儿说，够俊的了，可瞧着不像有多少*货*。有没有稍大点儿的，还有——』
+「『更扎眼的？』她说，『这顶怎么样？』说着拿另一顶照样来了一遍。
+「『这个嘛，』俺说，『有点儿那个意思了。可俺原先的印象，头等三绝的好货，上头的零碎儿该更多；你给俺看的这两顶，随便哪顶谁戴上街都招不来一眼。你别管价钱，』俺说。
+「『哦，好办，』她说，『俺知道您要什么了。』她走到另一口柜子跟前，又取出一顶，比先前哪顶都大一倍，上头的名堂多得你拿棍子都数不过来——花呀，园子里的出产呀，果子呀，玻璃珠子呀，羽毛呀，这一路，到底缝在什么上头都瞧不出来了。那姑娘两手捧着它，戴到自己头上，微微一笑，慢慢转了一圈，好叫俺看个四面八方。
+
+===Original===
+
+“ ‘Style all right?’ I says.
+“ ‘The very best of its kind,’ she says.
+“ ‘How ’bout the *kind*?’ I says.
+“ ‘The very best of its style,’ she says.”
+John laughed outright. David looked at him for a moment with a doubtful grin.
+“She *was* a slick one, wa’n’t she?” he said. “What a hoss trader she would ’a’ made. I didn’t ketch on at the time, but I rec’lected afterward. Wa’al,” he resumed, after this brief digression, “ ‘how much is it?’ I says.
+“ ‘Fifteen dollars,’ she says.
+“ ‘What?’ I says. ‘Scat my —﻿—﻿—! I c’d buy head rigging enough to last me ten years fer that.’
+“ ‘We couldn’t sell it for less,’ she says.
+“ ‘S’posin’ the lady ’t I’m buyin’ it fer don’t jest like it,’ I says, ‘can you alter it or swap somethin’ else for it?’
+“ ‘Cert’nly, within a reasonable time,’ she says.
+“ ‘Wa’al, all right,’ I says, ‘do her up.’ An’ so she wrapped the thing ’round with soft paper an’ put it in a box, an’ I paid for’t an’ moseyed along up home, feelin’ that ev’ry man, woman, an’ child had their eyes on my parcel, but thinkin’ how tickled my wife would be.”
+
+===Chinese===
+
+「『样子行吗？』俺说。
+「『这一款里的头一份。』她说。
+「『那*款*呢？』俺说。
+「『这一样式里的头一份。』她说。」
+约翰放声大笑。大卫拿将信将疑的咧嘴望了他一会儿。
+「她可真是只老油子，是不是？」他说，「她要干贩马这一行，得是多大一把好手。俺当时没转过筋，过后才回过味来。这个嘛，」这一小段跑题之后他接着讲，「『多少钱？』俺说。
+「『十五块。』她说。
+「『什么？』俺说。『哎呀俺的——！这点钱够俺买十年的头上行头。』
+「『少了俺们不卖。』她说。
+「『俺买它的那位太太要是不中意呢，』俺说，『能改吗？或者换点儿别的？』
+「『自然能，限期之内。』她说。
+「『这个嘛，行了，』俺说，『给她包上。』她拿软纸把那玩意儿一层层裹好，装进盒子；俺付了钱，慢悠悠蹭回家去，只觉着满街的男人女人小孩，眼睛全钉在俺这包东西上，心里想的却是俺媳妇见了该多欢喜。」
+
+## XXXIX / 三十九
+===Original===
+
+The road they were on was a favorite drive with the two men, and at the point where they had now arrived David always halted for a look back and down upon the scene below them﻿—to the south, beyond the intervening fields, bright with maturing crops, lay the village; to the west the blue lake, winding its length like a broad river, and the river itself a silver ribbon, till it was lost beneath the southern hills.
+Neither spoke. For a few minutes John took in the scene with the pleasure it always afforded him, and then glanced at his companion, who usually had some comment to make upon anything which stirred his admiration or interest. He was gazing, not at the landscape, but apparently at the top of the dashboard. “Ho, hum,” he said, straightening the reins, with a “clk” to the horses, and they drove along for a while in silence﻿—so long, in fact, that our friend, while aware that the elder man did not usually abandon a topic until he had “had his say out,” was moved to suggest a continuance of the narrative which had been rather abruptly broken off, and in which he had become considerably interested.
+“Was your wife pleased?” he asked at last.
+“Where was I?” asked the other in return.
+“You were on your way home with your purchase,” was the reply.
+“Oh, yes,” Mr. Harum resumed. “It was a little after tea time when I got to the house, an’ I thought prob’ly I’d find her in the settin’ room waitin’ fer me; but she wa’n’t, an’ I went up to the bedroom to find her, feelin’ a little less sure o’ things. She was settin’ lookin’ out o’ winder when I come in, an’ when I spoke to her she didn’t give me no answer except to say, lookin’ up at the clock, ‘What’s kept ye like this?’
+“ ‘Little matter o’ bus’nis,’ I says, lookin’ as smilin’ ’s I knew how, an’ holdin’ the box behind me.
+“ ‘What you got there?’ she says, slewin’ her head ’round to git a sight at it.
+“ ‘Little matter o’ bus’nis,’ I says agin, bringin’ the box to the front an’ feelin’ my face straighten out ’s if you’d run a flat iron over it. She seen the name on the paper.
+“ ‘You ben spendin’ your time there, have ye?’ she says, settin’ up in her chair an’ pointin’ with her finger at the box. ‘*That’s* where you ben the last half hour, hangin’ ’round with them minxes in Mis’ Shoolbred’s. What’s in that box?’ she says, with her face a-blazin’.
+
+===Chinese===
+
+他们走的这条路，是两人心爱的一条驾车道；到了眼下这处地方，大卫总要停一停，回头俯瞰脚下的景致——南边，隔着一片庄稼渐熟的亮堂田野，卧着村庄；西边是蓝色的湖，像一条宽河蜿蜒铺展；河道本身是一根银带，直到没进南面的群山底下。
+谁也没说话。约翰把景致饱看了几分钟——它一向叫他心怡——随后瞟了一眼同伴；往常凡有打动他的叹赏或兴味的事，他总有一番议论。这一刻他凝望着的却不是山水，倒像是挡泥板的顶。「呵，哼。」他说，把缰绳抻直，朝牲口「嘬」了一声；两人闷头赶了一程——闷得实在久了，咱这位朋友明知老人家不到「把话说尽」不撒手一个话头，也不由得想请他把方才突然中断、而自己又听出了兴头的那段事接下去。
+「您太太高兴吗？」他终于问。
+「俺说到哪儿了？」对方反问。
+「您正带着买来的东西回家。」是回答。
+「哦，是了，」哈勒姆先生接下去。「俺到家的时候过茶点不一会儿，俺寻思多半能在起居室里堵着她等俺；可她不在，俺上卧室去找，心里对时局有点儿没底了。俺进去的时候，她正坐着朝窗外望；俺一开口，她也不答话，只抬眼看看钟，说：『什么事把你绊成这样？』
+「『一桩小小的买卖，』俺说，脸上尽量堆着笑，把盒子背在身后。
+「『你手里拿的什么？』她说，脑袋一拧，要瞅它一眼。
+「『一桩小小的买卖，』俺又说了一遍，把盒子转到身前，只觉着脸绷得平平整整，像叫熨斗熨过一道。她看见了纸上的字号。
+「『你把工夫都耗在那儿了，是不是？』她说，在椅子上坐直了，手指头点着那盒子。『这半个钟头你就是这么过的——泡在舒尔布雷德太太那儿那帮狐狸精中间。盒子里装的什么？』她说，脸烧得通红。
+
+===Original===
+
+“ ‘Now, Lizy,’ I says, ‘I wa’n’t there ten minutes if I was that, an’ I ben buyin’ you a bunnit.’
+“ ‘*You﻿—ben﻿—buyin’﻿—me﻿—a﻿—bunnit*?’ she says, stifnin’ up stiffer ’n a stake.
+“ ‘Yes,’ I says, ‘I heard you say somethin’ ’bout a spring bunnit, an’ I thought, seein’ how economicle you was, that I’d buy you a nicer one ’n mebbe you’d feel like yourself. I thought it would please ye,’ I says, tryin’ to rub her the right way.
+“ ‘Let me see it,’ she says, in a voice dryer ’n a lime-burner’s hat, pressin’ her lips together an’ reachin’ out fer the box. Wa’al, sir, she snapped the string with a jerk an’ sent the cover skimmin’ across the room, an’ then, as she hauled the parcel out of the box, she got up onto her feet. Then she tore the paper off on’t an’ looked at it a minute, an’ then took it ’tween her thumb an’ finger, like you hold up a dead rat by the tail, an’ held it off at the end of her reach, an’ looked it all over, with her face gettin’ even redder if it could. Fin’ly she says, in a voice ’tween a whisper ’n a choke:
+“ ‘What’d you pay fer the thing?’
+“ ‘Fifteen dollars,’ I says.
+“ ‘Fifteen *dollars*?’ she says.
+“ ‘Yes,’ I says, ‘don’t ye like it?’ Wa’al,” said David, “she never said a word. She drawed in her arm an’ took holt of the bunnit with her left hand, an’ fust she pulled off one thing an’ dropped it on the floor, fur off as she c’d reach, an’ then another, an’ then another, an’ then, by gum! she went at it with both hands jest as fast as she could work ’em, an’ in less time ’n I’m tellin’ it to ye she picked the thing cleaner ’n any chicken you ever see, an’ when she got down to the carkis she squeezed it up between her two hands, give it a wring an’ a twist like it was a wet dish towel, an’ flung it slap in my face. Then she made a half turn, throwin’ back her head an’ grabbin’ into her hair, an’ give the awfullest screechin’ laugh﻿—one screech after another that you c’d ’a’ heard a mile﻿—an’ then throwed herself face down on the bed, screamin’ an’ kickin’. Wa’al, sir, if I wa’n’t at my wits’ end, you c’n have my watch an’ chain.
+“She wouldn’t let me touch her no way, but, as luck had it, it was one o’ the times when we had a hired girl, an’ hearin’ the noise she come gallopin’ up the stairs.
+
+===Chinese===
+
+「『莉齐，』俺说，『俺在那儿统共没待十分钟，俺是给你买了顶帽子。』
+「『你——给——俺——买了——一顶——帽子？』她说，硬得比木桩子还直。
+「『是，』俺说，『俺听你念叨过开春要顶新帽子；俺寻思，瞧你过日子那么省，俺就给你买顶好点儿的，兴许比你自己舍得出手买的好些。俺想这总归讨你欢心，』俺说，想顺着毛捋。
+「『拿来俺瞧。』她说，嗓音干得赛石灰窑工的帽子，嘴唇抿紧，伸手来够盒子。这个嘛，先生，她一扯把线绳崩断，盒盖甩得满屋飞；跟着把纸包从盒子里拖出来，人也就站起来了。她把外包纸撕了，端详了一分钟，随后大拇指和食指把它拈起来——像拎着条死老鼠的尾巴——直伸到胳膊够不着的地方，前后左右打量，脸要还能更红的话就又红了一层。末了她开口，声音一半是气音一半是哽咽：
+「『这玩意儿你花了多少钱？』
+「『十五块。』俺说。
+「『十五*块*？』她说。
+「『是，』俺说，『你不欢喜？』这个嘛，」大卫说，「她一个字没说。她收回胳膊，左手攥住那帽子，先揪下一样东西，扬手撂在地上，撂得要多远有多远；又一样，又一样；跟着，好家伙！她两只手一齐上，怎么快怎么来，比俺说给你听的功夫还短，就把那顶帽子拾掇得比你所见的任何一只鸡都干净；拾掇到只剩个架子，她两手把它一攥，拧一把、绞一把，像拧一块洗碗的湿布，啪的摔在俺脸上。随后她半旋个身，头往后一甩，两手插进头发里，发出一声顶凄厉的尖笑——一声接一声，一里地外都听得见——然后一头栽倒在床上，脸朝下，又叫又踢。这个嘛，先生，俺要是没黔驴技穷，你把俺的怀表和表链拿去。
+「她怎么也不让俺碰，可赶巧，那阵子俺们正雇着个丫头，她听见动静，咚咚咚奔上楼来。
+
+===Original===
+
+She wa’n’t a young girl, an’ she had a face humbly ’nough to keep her awake nights, but she had some sense, an’﻿—‘You’d bether run fer the docther,’ she says, when she see the state my wife was in. You better believe I done the heat of my life,” said David, “an’ more luck, the doctor was home an’ jest finishin’ his tea. His house an’ office wa’n’t but two three blocks off, an’ in about a few minutes me an’ him an’ his bag was leggin’ it fer my house, though I noticed he didn’t seem to be ’n as much of a twitter ’s I was. He ast me more or less questions, an’ jest as we got to the house he says:
+“ ‘Has your wife had any thin’ to ’larm or shock her this evenin’?’
+“ ‘Nothin’ ’t I know on,’ I says, ‘ ’cept I bought her a new bunnit that didn’t seem to come quite up to her idees.’ At that,” remarked Mr. Harum, “he give me a funny look, an’ we went in an’ upstairs.
+“The hired girl,” he proceeded, “had got her quieted down some, but when we went in she looked up, an’ seein’ me, set up another screech, an’ he told me to go downstairs an’ he’d come down putty soon, an’ after a while he did.
+“ ‘Wa’al?’ I says.
+“ ‘She’s quiet fer the present,’ he says, takin’ a pad o’ paper out o’ his pocket, an’ writin’ on it.
+“ ‘Do you know Mis’ Jones, your next-door neighbor?’ he says. I allowed ’t I had a speakin’ acquaintance with her.
+“ ‘Wa’al,’ he says, ‘fust, you step in an’ tell her I’m here an’ want to see her, and ast her if she won’t come right along; an’ then you go down to my office an’ have these things sent up; an’ then,’ he says, ‘you go down town an’ send this’﻿—handin’ me a note that he’d wrote an’ put in an envelope﻿—‘up to the hospital﻿—better send it up with a hack, or, better yet, go yourself,’ he says, ‘an’ hurry. You can’t be no use here,’ he says. ‘I’ll stay, but I want a nurse here in an hour, an’ less if possible.’ I was putty well scared,” said David, “by all that, an’ I says, ‘Lord,’ I says, ‘is she as bad off as that? What is it ails her?’
+“ ‘Don’t you know?’ says the doc, givin’ me a queer look.
+“ ‘No,’ I says, ‘she hain’t ben fust rate fer a spell back, but I couldn’t git nothin’ out of her what was the matter, an’ don’t know what pertic’ler thing ails her now, unless it’s that dum’d bunnit,’ I says.
+“At that the doctor laughed a little, kind as if he couldn’t help it.
+
+===Chinese===
+
+她不是个年轻姑娘了，那张脸也丑得够她夜里睡不着觉，可她有些见识，而且——『你顶好快去请大夫，』她瞧见俺媳妇那副光景，说。你只管信，俺这辈子没跑过那么一阵，」大卫说，「更走运，大夫在家，正喝完茶。他的住宅兼诊所离俺家不过两三个街区，不几分钟，俺、他、还有他的药箱，一路小跑直奔俺家——虽说俺瞧他不像俺那样火烧眉毛。他或多或少问了俺几句，到家门口的时候他说：
+「『今儿晚上，尊夫人可曾遇上什么惊吓或是刺激？』
+「『俺所知道的没有，』俺说，『只有俺给她买了顶新帽子，好像不大合她的心意。』一听这话，」哈勒姆先生说，「他拿古怪的眼神看了俺一眼，俺们就进屋上了楼。
+「那丫头，」他接着讲，「已经哄得她安静了些；可俺们一进去，她抬头瞧见俺，又是一声尖叫；大夫叫俺下楼去，说他一会儿就下来，过了一阵他下来了。
+「『怎么样？』俺说。
+「『眼下算是安静了，』他说，从兜里掏出一沓纸，往上写着什么。
+「『您认得隔壁的琼斯太太吧？』他说。俺表示跟她有点头之交。
+「『这个嘛，』他说，『你先过去一趟，告诉她俺在这儿，要见她，问问她能不能这就过来；然后你到俺诊所去，叫人把这些东西送上来；再然后，』他说，『你下城里去，把这封』——他递给俺一张写好装了封的信——『送到医院去——顶好搭辆马车送去，或者，更好，你自个儿跑一趟，』他说，『要快。你在这儿帮不上忙，』他说，『俺留下。可俺要一个看护，一个钟头之内到，越快越好。』俺叫这一切唬得不轻，」大卫说，「俺就说：『老天爷，』俺说，『她病到那个地步了？她到底是什么毛病？』
+「『您不知道？』大夫说，拿古怪的眼神瞧俺。
+「『不知道，』俺说，『她前一阵子就一直不大利索，可俺从她嘴里掏不出个病因，如今也说不准是哪一桩事磨她，除非是那顶倒霉的帽子，』俺说。
+「一听这话，大夫笑了笑，那样子像是憋不住。
+
+===Original===
+
+“ ‘I don’t think that was hully to blame,’ he says; ‘may have hurried matters up a little﻿—somethin’ that was liable to happen any time in the next two months.’
+“ ‘You don’t mean it?’ I says.
+“ ‘Yes,’ he says. ‘Now you git out as fast as you can. Wait a minute,’ he says. ‘How old is your wife?’
+“ ‘F’m what she told me ’fore we was married,’ I says, ‘she’s thirty-one.’
+“ ‘Oh!’ he says, raisin’ his eyebrows. ‘All right; hurry up, now,’
+“I dusted around putty lively, an’ inside of an hour was back with the nurse, an ’jest after we got inside the door﻿—” David paused thoughtfully for a moment and then, lowering his tone a little, “jest as we got inside the front door, a door upstairs opened an’ I heard a little ‘Waa! waa!’ like it was the leetlist kind of a new lamb﻿—an’ I tell you,” said David, with a little quaver in his voice, and looking straight over the off horse’s ears, “nothin’ ’t I ever heard before nor since ever fetched me, right where I *lived*, as that did. The nurse, she made a dive fer the stairs, wavin’ me back with her hand, an’ I﻿—wa’al﻿—I went into the settin’ room, an﻿—wa’al﻿—ne’ mind.
+“I dunno how long I set there list’nin’ to ’em movin’ ’round overhead, an’ wonderin’ what was goin’ on; but fin’ly I heard a step on the stair an’ I went out into the entry, an’ it was Mis’ Jones. ‘How be they?’ I says.
+“ ‘We don’t quite know yet,’ she says. ‘The little boy is a nice formed little feller,’ she says, ‘an’ them childern very often grow up, but he is *very little*,’ she says.
+“ ‘An’ how ’bout my wife?’ I says.
+“ ‘Wa’al,’ she says, ‘we don’t know jes’ yet, but she is quiet now, an’ we’ll hope fer the best. If you want me,’ she says, ‘I’ll come any time, night or day, but I must go now. The doctor will stay all night, an’ the nurse will stay till you c’n git someone to take her place,’ an’ she went home, an’,” declared David, “you’ve hearn tell of the ‘salt of the earth,’ an’ if that woman wa’n’t more on’t than a hoss c’n draw down hill, the’ ain’t no such thing.”
+“Did they live?” asked John after a brief silence, conscious of the bluntness of his question, but curious as to the sequel.
+“The child did,” replied David; “not to grow up, but till he was ’twixt six an’ seven; but my wife never left her bed, though she lived three four weeks.
+
+===Chinese===
+
+「『俺想那倒不能全怪它，』他说，『兴许把它催快了些——那本来就是往后两个月里随时要来的事。』
+「『当真？』俺说。
+「『当真，』他说，『现在你有多快闪人多快。慢着，』他说，『尊夫人多大年纪？』
+「『照她婚前跟俺讲的，』俺说，『三十一。』
+「『哦！』他说，眉毛一抬，『行了；快去吧。』
+「俺手脚着实麻利，不到一个钟头，就领着看护回来了；俺们前脚跨进门——」大卫若有所思地顿了顿，然后把嗓音压低了些——「俺们前脚进门厅，楼上一扇门开了，俺听见一小声『哇！哇！』，像顶小顶小的一只新羊羔——俺告诉你，」大卫说，嗓音里带着一丝颤，眼睛直望着外侧那匹马的耳朵，「俺这辈子，之前之后，再没有什么声音像那一声，一下打到俺*心坎上*。看护一头朝楼梯冲，抬手把俺往后一拦；俺呢——这个嘛——俺进了起居室，然后——算了，不提了。
+「俺在里头坐了多久，听着他们头顶上挪来挪去，猜着外头到底怎么个光景，俺说不上；末了俺听见楼梯上有了脚步，俺出去到过道里，是琼斯太太。『他们怎么样？』俺说。
+「『还拿不准，』她说，『小男孩是个周正的小家伙，』她说，『这样的孩子往往养得大，可他*实在小得可怜*，』她说。
+「『俺媳妇呢？』俺说。
+「『这个嘛，』她说，『眼下还说不好；她这会儿安静了，咱们往好里盼。你要用得着俺，』她说，『俺白天黑夜随叫随到；可俺这会儿得走了。大夫会守一整夜，看护也会守到你寻着接替的人。』她回家了；」大卫宣称，「『世上的盐』你总听说过——那女人要不是比一匹马下坡拉得动的还多，世上就没有那个东西了。」
+「他们都没事吗？」短暂沉默后约翰问，自觉问得直白，可又实在惦记下文。
+「孩子活下来了，」大卫答，「没长大——活到六七岁之间；俺媳妇再没下过床，虽说又熬了三四个礼拜。
+
+===Original===
+
+She never seemed to take no int’rist in the little feller, nor nothin’ else much; but one day﻿—it was Sunday, long to the last﻿—she seemed a little more chipper ’n usual. I was settin’ with her, an’ I said to her how much better she seemed to be, tryin’ to chirk her up.
+“ ‘No,’ she says, ‘I ain’t goin’ to live.’
+“ ‘Don’t ye say that,’ I says.
+“ ‘No,’ she says, ‘I ain’t, an’ I don’t care.’
+“I didn’t know jest what to say, an’ she spoke agin:
+“ ‘I want to tell you, Dave,’ she says, ‘that you’ve ben good an’ kind to me.’
+“ ‘I’ve tried to,’ I says, ‘an’ Lizy,’ I says, ‘I’ll never fergive myself about that bunnit, long ’s I live.’
+“ ‘That hadn’t really nothin’ to do with it,’ she says, ‘an’ you meant all right, though,’ she says, almost in a whisper, an’ the’ came across her face, not a smile exac’ly, but somethin’ like a little riffle on a piece o’ still water, ‘that bunnit *was* enough to kill most *any*body.’ ”
+
+===Chinese===
+
+她好像对那小家伙再没起过什么兴头，对旁的事也大抵如此；可有一天——是个礼拜天，已经拖到最后了——她瞧着比平日稍微爽利些。俺守在她旁边，说与她听她气色好多了，想宽她的心。
+「『不，』她说，『俺活不成了。』
+「『快别这么说，』俺说。
+「『不，』她说，『俺活不成，俺也不在乎。』
+「俺一时不知说什么好，她又开口：
+「『俺想告诉你，戴夫，』她说，『你一直待俺好，待俺亲。』
+「『俺是尽力来着，』俺说，『还有莉齐，』俺说，『那顶帽子的事，俺一辈子不能饶俺自个儿。』
+「『那实在算不得什么，』她说，『你原是一番好意，』她说，声音低得几乎是气音；她脸上掠过的不是笑，倒像一泓静水上细细的一道涟漪——『那顶帽子，*确实*够送掉大多数*任何*人的命。』」
 
 ## XL / 四十
 ===Original===
@@ -3859,3130 +6966,23 @@ A fortnight later Mr. Harum sat at his desk in the office of Harum & Co. There
 
 「去他*猫』的！」他喊了一声，一把抓起帽子和信，从后门夺路而出，直奔住宅去了——余下的那搭信，随便哪年哪月再消化吧。
 
-## XV / 十五
+## Epilogue / 尾声
 ===Original===
 
-When John went back to the office after the noonday intermission it was manifest that something had happened to Mr. Timson, and that the something was of a nature extremely gratifying to that worthy gentleman. He was beaming with satisfaction and rustling with importance. Several times during the afternoon he appeared to be on the point of confiding his news, but in the face of the interruptions which occurred, or which he feared might check the flow of his communication, he managed to restrain himself till after the closing of the office. But scarcely were the shutters up (at the willing hands of Peleg Hopkins) when he turned to John and, looking at him sharply, said, “Has Dave said anythin’ ’bout my leavin’?”
-“He told me he expected you would stay as long as might be necessary to get me well started,” said John noncommittally, mindful of Mr. Harum’s injunction.
-“Jest like him,” declared Chet. “Jest like him for all the world; but the fact o’ the matter is ’t I’m goin’ to-morro’. I s’pose he thought,” reflected Mr. Timson, “thet he’d ruther you’d find it out yourself than to have to break it to ye, ’cause then, don’t ye see, after I was gone he c’d lay the hull thing at my door.”
-“Really,” said John, “I should have said that he ought to have told me.”
-“Wa’al,” said Chet encouragingly, “mebbe you’ll git along somehow, though I’m ’fraid you’ll have more or less trouble; but I told Dave that as fur ’s I c’d see, mebbe you’d do ’s well ’s most anybody he c’d git that didn’t know any o’ the customers, an’ hadn’t never done any o’ this kind o’ work before.”
-“Thank you very much,” said John. “And so you are off tomorrow, are you?”
-“Got to be,” declared Mr. Timson. “I’d ’a’ liked to stay with you a spell longer, but the’s a big concern f’m out of town that as soon as they heard I was at libe’ty wrote for me to come right along up, an’ I s’pose I hadn’t ought to keep ’em waitin’.”
-“No, I should think not,” said John, “and I congratulate you upon having located yourself so quickly.”
-“Oh!” said Mr. Timson, with ineffable complacency, “I hain’t give myself no worry; I hain’t lost no sleep. I’ve allowed all along that Dave Harum’d find out that he wa’n’t the unly man that needed my kind o’ work, an’ I ain’t meanin’ any disrispect to you when I say ’t﻿—”
-“Just so,” said John. “I quite understand. Nobody could expect to take just the place with him that you have filled.
+I might, in conclusion, tell how John’s further life in Homeville was of comparatively short duration; how David died of injuries received in a runaway accident; how John found himself the sole executor of his late partner’s estate, and, save for a life provision for Mrs. Bixbee, the only legatee, and rich enough (if indeed with his own and his wife’s money he had not been so before) to live wherever he pleased. But as heretofore I have confined myself strictly to facts, I am, to be consistent, constrained to abide by them now. Indeed, I am too conscientious to do otherwise, notwithstanding the temptation to make what might be a more artistic ending to my story. David is not only living, but appears almost no older than when we first knew him, and is still just as likely to “git goin’ ” on occasion. Even “old Jinny” is still with us, though her master does most of his “joggin’ ’round” behind a younger horse. Whatever Mr. Harum’s testamentary intentions may be, or even whether he has made a will or not, nobody knows but himself and his attorney. Aunt Polly﻿—well, there is a little more of her than when we first made her acquaintance, say twenty pounds.
+John and his wife live in a house which they built on the shore of the lake. It is a settled thing that David and his sister dine with them every Sunday. Mrs. Bixbee at first looked a little askance at the wine on the table, but she does not object to it now. Being a “son o’ temp’rence,” she has never been induced to taste any champagne, but on one occasion she was persuaded to take the smallest sip of claret. “Wa’al,” she remarked with a wry face, “I guess the’ can’t be much sin or danger ’n drinkin’ anythin’ ’t tastes the way *that* does.”
+She and Mrs. Lenox took to each other from the first, and the latter has quite supplanted (and more) Miss Claricy (Mrs. Elton) with David. In fact, he said to our friend one day during the first year of the marriage, “Say, John, I ain’t sure but what we’ll have to hitch that wife o’ your’n on the off side.”
+I had nearly forgotten one person whose conversation has yet to be recorded in print, but which is considered very interesting by at least four people. His name is David Lenox.
+I think that’s all.
 
 ===Chinese===
 
-午间休息过后约翰回到事务所，一看便知蒂姆森先生身上出了事，而且那件事对这位可敬的先生极为受用。他满面红光，浑身都是分量的窸窣。一下午他有几回眼看要吐露他的新闻；可或是有人打搅，或是他怕话头被人截断，硬是捱到了打烊。百叶窗刚上（皮尔·霍普金斯手脚麻利），他就转向约翰，眼睛一利：「戴夫提过我走的事没有？」
-「他同我说，料想您会待到把我带顺手为止，」约翰不置可否地说，记着哈勒姆先生的嘱咐。
-「他就是这个样子，」切特宣布。「活脱脱就是这个样子；可实情是：我明天就走。我猜他想着，」蒂姆森先生寻思，「让你自己发觉，总比他亲口告诉你强；因为那样，你明白吧，等我走了，这一整个的事就可以推到我头上。」
-「说实在的，」约翰说，「我看他本该告诉我。」
-「嗯，」切特鼓励他说，「兴许你们凑合得过去，虽说麻烦多少会有；我同戴夫讲过：就我看，一个不认得主顾、又没干过这一行的人，你算顶使得的了。」
-「多谢夸奖，」约翰说。「这么说您明天动身？」
-「非走不可，」蒂姆森先生宣布。「本来想多陪你几日；可是城外有一家大商号，一听说我闲下了，立时来信请我即刻上工；人家等着，不好叫人家多等。」
-「是不好，」约翰说。「您这样快就有了归宿，恭喜。」
-「哦！」蒂姆森先生带着说不出的自满说，「我自己一点儿没犯愁；一宿好觉没缺过。我向来估摸着：戴夫·哈勒姆早晚会发现，需要我这一路本事的不止他一家——我这么说，对您可没有半点不敬——」
-「正是，」约翰说。「我全明白。他身边您那个位子，谁也别想坐得同您一样。
+收尾处，我本可以讲讲：约翰在霍姆维尔往后的日子其实不长；大卫如何死于一场惊车事故留下的伤；约翰如何发现自己成了亡故合伙人遗产的唯一执行人，并且——撇开给比克斯比太太的一份终身用度不算——唯一的受遗赠人，钱多得（如果说凭他自己的和妻子的财产他先前还不算富的话）想住哪儿就住哪儿。可我此前一直严格照实写来，为保持前后一致，如今也只好仍旧守着事实。说实在的，我良心上也不容我另来一套，尽管那诱惑不小——给我的故事编一个也许更艺术些的结尾。大卫不但活着，而且看上去几乎同我们初识他那会儿一样不见老，遇上年节场合，照样可能「跑起兴来」。连「老金妮」也还在我们中间，虽然她的主人如今遛弯，多半改套一匹年轻些的马了。至于哈勒姆先生的遗嘱里打的什么主意，甚至立没立遗嘱，除了他本人和他的律师，谁也不知道。波莉姨妈（Aunt Polly）——嗯，她比我们初识那会儿多了一点分量，约莫二十磅吧。
 
-===Original===
-
-And, by the way,” he added, “as you are going in the morning, and I may not see you again, would you kindly give me the last balance sheets of the two ledgers and the bill-book. I suppose, of course, that they are brought down to the first of the month, and I shall want to have them.”
-“Oh, yes, cert’nly, of course﻿—wa’al I guess Dave’s got ’em,” replied Chet, looking considerably disconcerted, “but I’ll look ’em up in the mornin’. My train don’t go till ten o’clock, an’ I’ll see you ’bout any little last thing in the mornin’﻿—but I guess I’ve got to go now on account of a lot of things. You c’n shut up, can’t ye?”
-Whereupon Mr. Timson made his exit, and not long afterward David came in. By that time everything had been put away, the safe and vault closed, and Peleg had departed with the mail and his freedom for the rest of the day.
-“Wa’al,” said Mr. Harum, lifting himself to a seat on the counter, “how’ve you made out? All OK?”
-“Yes,” replied John, “I think so.”
-“Where’s Chet?”
-“He went away some few minutes ago. He said he had a good many things to attend to as he was leaving in the morning.”
-“E-um’m!” said David incredulously. “I guess ’t won’t take him long to close up his matters. Did he leave ev’rything in good shape? Cash all right, an’ so on?”
-“I think so,” said John. “The cash is right I am sure.”
-“How ’bout the books?”
-“I asked him to let me have the balance sheets, and he said that you must have them, but that he would come in in the morning and﻿—well, what he said was that he would see me in the morning, and, as he put it, look after any little last thing.”
-“E-um’m!” David grunted. “He won’t do no such a thing. We’ve seen the last of him, you bet, an’ a good riddance. He’ll take the nine o’clock tonight, that’s what he’ll do. Drawed his pay, I guess, didn’t he?”
-“He said he was to be paid for this month,” answered John, “and took sixty dollars. Was that right?”
-“Yes,” said David, nodding his head absently. “What was it he said about them statements?” he inquired after a moment.
-“He said he guessed you must have them.”
-“E-um’m!” was David’s comment. “What’d he say about leavin’?”
-John laughed and related the conversation as exactly as he could.
-“What’d I tell ye,” said Mr. Harum, with a short laugh. “Mebbe he won’t go till to-morro’, after all,” he remarked.
-
-===Chinese===
-
-「对了，」他添一句，「您明早就走，往后未必再见：麻烦把两本账簿和票据簿的末次余额表给我。我想总轧到月初了；我要留着。」
-「哦，是，当然——这个嘛，我想在戴夫手里，」切特答，相当狼狈，「明早我找一找。我的火车十点才开；有什么零星末了的事，明早我同你交代——可我这会儿得走了，一摊子事呢。门你会锁的吧？」
-说罢蒂姆森先生扬长而去；不多时大卫进来。那时一切都已归置停当，保险柜和金库都锁了；皮尔带着邮件和下半天的自由走了。
-「嗯，」哈勒姆先生把自己抬上柜台坐着，「混得怎样？都还顺手？」
-「是，」约翰答，「我看顺手。」
-「切特呢？」
-「几分钟前走了。说明早动身，有一摊子事要料理。」
-「嗯——嗯！」大卫不信地哼了一声。「我看他料理不了多久。咱们见他的最后一面了，没错——走了干净。他准搭今晚九点那班，他就干这个。工钱支走了吧？」
-「他说本月照付，」约翰答，「支了六十块。对不对？」
-「对，」大卫点头，心不在焉。「报表那事他怎么说？」过了一刻他问。
-「他说想是在您手里。」
-「嗯——嗯！」大卫评了一句。「走的事他怎么说？」
-约翰笑了，把那场谈话尽原样学了。
-「我说什么来着，」哈勒姆先生短短一笑。「这么着，说不定他倒捱到明天才走，」他说。
-
-===Original===
-
-“He’ll want to put in a leetle more time tellin’ how he was sent for in a hurry by that big concern f’m out of town ’t he’s goin’ to.”
-“Upon my word, I can’t understand it,” said John, “knowing that you can contradict him.”
-“Wa’al,” said David, “he’ll allow that if he gits in the fust word, he’ll take the pole. It don’t matter anyway, long ’s he’s gone. I guess you an’ me c’n pull the load, can’t we?” and he dropped down off the counter and started to go out. “By the way,” he said, halting a moment, “can’t you come in to tea at six o’clock? I want to make ye acquainted with Polly, an’ she’s itchin’ to see ye.”
-“I shall be delighted,” said John.
----
-“Polly,” said David, “I’ve ast the young feller to come to tea, but don’t you say the word ‘Eagle,’ to him. You c’n show your ign’rance ’bout all the other kinds of birds an’ animals you ain’t familiar with,” said the unfeeling brother, “but leave eagles alone.”
-“What you up to now?” she asked, but she got no answer but a laugh.
-From a social point of view the entertainment could not be described as a very brilliant success. Our friend was tired and hungry. Mr. Harum was unusually taciturn, and Mrs. Bixbee, being under her brother’s interdict as regarded the subject which, had it been allowed discussion, might have opened the way, was at a loss for generalities. But John afterward got upon terms of the friendliest nature with that kindly soul.
-
-===Chinese===
-
-「他还想多匀出一点工夫，讲讲城外那家大商号怎样火急请他去呢。」
-「说真的，我不明白，」约翰说，「他知道您能戳穿他呀。」
-「这个嘛，」大卫说，「他的算盘是：头一个开口，就占了杆位。横竖他走了就好。咱们两个拉得动这辆车，对不对？」说着跳下柜台，往外走。「对了，」他站住说，「六点钟来家吃茶行不行？我要把你引给波莉，她早想见你了。」
-「不胜荣幸，」约翰说。
----
-「波莉，」大卫说，「我请小伙子来吃茶；可你同他别提『鹰』字。别的你不认得的飞禽走兽，只管显你的无知，」这位没心没肺的哥哥说，「鹰一概免谈。」
-「你又捣什么鬼？」她问；得到的回答只有一声笑。
-从社交的角度看，这一席款待算不得如何辉煌的成功。我们这位朋友又累又饿；哈勒姆先生异乎寻常地少言；比克斯比太太呢——她哥哥禁了她那个也许能开路的话题——一时想不出正经闲话来。可约翰后来同这位好心肠的人处得再友好不过。
-
-## XVI / 十六
-===Original===
-
-Some weeks after John’s assumption of his duties in the office of David Harum, Banker, that gentleman sat reading his New York paper in the “wing settin’-room,” after tea, and Aunt Polly was occupied with the hemming of a towel. The able editorial which David was perusing was strengthening his conviction that all the intelligence and virtue of the country were monopolized by the Republican party, when his meditations were broken in upon by Mrs. Bixbee, who knew nothing and cared less about the Force Bill or the doctrine of protection to American industries.
-“You hain’t said nothin’ fer quite a while about the bank,” she remarked. “Is Mr. Lenox gittin’ along all right?”
-“Guess he’s gittin’ into condition as fast as c’d be expected,” said David, between two lines of his editorial.
-“It must be awful lonesome fer him,” she observed, to which there was no reply.
-“Ain’t it?” she asked, after an interval.
-“Ain’t what?” said David, looking up at her.
-“Awful lonesome,” she reiterated.
-“Guess nobody ain’t ever very lonesome when you’re ’round an’ got your breath,” was the reply. “What you talkin’ about?”
-“I ain’t talkin’ about you, ’t any rate,” said Mrs. Bixbee. “I was sayin’ it must be awful lonesome fer Mr. Lenox up here where he don’t know a soul hardly, an’ livin’ at that hole of a tavern.”
-“I don’t see ’t you’ve any cause to complain long’s he don’t,” said David, hoping that it would not come to his sister’s ears that he had, for reasons of his own, discouraged any attempt on John’s part to better his quarters, “an’ he hain’t ben very lonesome daytimes, I guess, so fur, ’thout he’s ben makin’ work fer himself to kill time.”
-“What do you mean?”
-“Wa’al,” said David, “we found that Chet hadn’t done more ’n to give matters a lick an’ a promise in most a year. He done just enough to keep up the day’s work an’ no more an’ the upshot on’t is that John’s had to put in consid’able time to git things straightened out.”
-“What a shame!” exclaimed Aunt Polly.
-“Keeps him f’m bein’ lonesome,” remarked her brother with a grin.
-“An’ he hain’t had no time to himself!” she protested. “I don’t believe you’ve made up your mind yet whether you’re goin’ to like him, an’ I don’t believe he’ll *stay* anyway.”
-“I’ve told more ’n forty-leven times,” said Mr.
-
-===Chinese===
-
-约翰到「大卫·哈勒姆，银行业」上工几个星期后的一天，用过晚茶，那位先生坐在厢房起居室里读他的纽约报，波莉姨妈正给一条毛巾缭边。大卫细读的那篇能干社论，正把他那个信念越夺越实：全国的聪明和德行，尽归共和党一家垄断；恰在此时，比克斯比太太打断了他的玄思——力法案也好，保护美国工业的学说也好，她一概不知，更不关心。
-
-「你有好一阵子没提银行的事了。」她说。「伦诺克斯先生还顺当吧？」
-
-「瞅他进入状态的速度，快得不能再指望了。」大卫说，眼睛没离开社论的行间。
-
-「他准冷清得厉害。」她评论；无人应声。
-
-「是不是？」过了一阵她问。
-
-「什么是不是？」大卫说，抬眼看她。
-
-「冷清得厉害。」她重申。
-
-「只要有你在场、气还匀着，谁也冷清不到哪儿去。」回答是。「你说的什么？」
-
-「反正说的不是你。」比克斯比太太说。「我是说伦诺克斯先生，在这上头，一个人也不认得几个，又住着那么个狗窝客栈，准冷清得厉害。」
-
-「他不抱怨，我看你也没什么可抱怨的。」大卫说——巴望着别让妹妹听去：他自己另有盘算，曾拦着约翰别去改善住处。「再说白天他大约不怎么冷清，至少眼下——除非他自己没事找事杀时间。」
-
-「这话怎么讲？」
-
-「这个嘛，」大卫说，「俺们发现，切特这大半年，凡事都只来了个『先应付、回头再说』。他干的刚够把当天的活对付过去，多一点也不干；结果就是：约翰为把一切理顺，搭进去不少工夫。」
-
-「真不像话！」波莉姨妈叹道。
-
-「省得他冷清。」她弟弟咧嘴评了一句。
-
-「可他连点自己的工夫都没有！」她抗议。「我看你连喜不喜欢他都没拿定主意；再说我看他反正*待不住*。」
-
-「俺说过何止四十七回了，」哈勒姆先生说：
-
-===Original===
-
-Harum, looking up over his paper, “that I thought we was goin’ to make a hitch of it, an’ he cert’nly hain’t said nuthin’ ’bout leavin’, an’ I guess he won’t fer a while, tavern or no tavern. He’s got a putty stiff upper lip of his own, I reckon,” David further remarked, with a short laugh, causing Mrs. Bixbee to look up at him inquiringly, which look the speaker answered with a nod, saying, “Me an’ him had a little go-round today.”
-“You hain’t had no *words*, hev ye?” she asked anxiously.
-“Wa’al, we didn’t have what ye might call *words*. I was jest tryin’ a little experiment with him.”
-“Humph,” she remarked, “you’re alwus tryin’ exper’ments on somebody, an’ you’ll be liable to git ketched at it some day.”
-“Exceptin’ on you,” said David. “You don’t think I’d try any experiments on you, do ye?”
-“Me!” she cried. “You’re at me the hull endurin’ time, an’ you know it.”
-“Wa’al, but Polly,” said David insinuatingly, “you don’t know how int’restin’ you *be*.”
-“Glad you think so,” she declared, with a sniff and a toss of the head. “What you ben up to with Mr. Lenox?”
-“Oh, nuthin’ much,” replied Mr. Harum, making a feint of resuming his reading.
-“Be ye goin’ to tell me, or﻿—air ye too *’shamed* on’t?” she added with a little laugh, which somewhat turned the tables on her teasing brother.
-“Wa’al, I laid out to try an’ read this paper,” he said, spreading it out on his lap, “but,” resignedly, “I guess ’tain’t no use. Do you know what a count’fit bill is?” he asked.
-“I dunno ’s I ever see one,” she said, “but I s’pose I do. They’re agin the law, ain’t they?”
-“The’s a number o’ things that’s agin the law,” remarked David dryly.
-“Wa’al?” ejaculated Mrs. Bixbee after a moment of waiting.
-“Wa’al,” said David, “the’ ain’t much to tell, but it’s plain I don’t git no peace till you git it out of me. It was like this: The young feller’s took holt everywhere else right off, but handlin’ the money bothered him consid’able at fust. It was slow work, an’ I c’d see it myself; but he’s gettin’ the hang on’t now. Another thing I expected he’d run up agin was count’fits. The’ ain’t so very many on ’em round nowadays, but the’ is now an’ then one. He allowed to me that he was liable to get stuck at fust, an’ I reckoned he would.
-
-===Chinese===
-
-他抬眼越过报纸，「俺瞅俺们能合上套；他呢，走不走的事半个字没提，俺估摸一阵子也不会——住不住客栈的再说。他那片嘴唇，倒是自带一股硬气。」大卫又补一句，短笑一声，惹得比克斯比太太抬眼探究地看他；对这一看，说话的人点头作答，说：「俺同他今儿小小过了一回合。」
-
-「你们没*拌嘴*吧？」她急问。
-
-「这个嘛，还没到你们说的那种*拌嘴*。俺就是拿他试了个小实验。」
-
-「哼，」她说，「你就爱在人身上做实验，早晚有一天叫人当场拿住。」
-
-「就是不在于你。」大卫说。「你不会以为我会在你身上做实验吧？」
-
-「我！」她喊。「你成天价拿我开涮，你自己知道。」
-
-「这个嘛，波莉，」大卫循循善诱，「你不知道你这个人*多*有意思。」
-
-「你这么想就好。」她哼一声、头一扬，宣布。「你同伦诺克斯先生搞什么名堂来着？」
-
-「哦，没啥大不了的。」哈勒姆先生答，装出接着看报的样子。
-
-「你是打算讲给我听呢，还是——*臊得*讲不出口？」她笑着补一句，这一下倒把拿她打趣的弟弟将了个半军。
-
-「这个嘛，俺本来打算把这报纸读完，」他说，把报纸摊在腿上，「不过，」一副认命的口气，「瞅着是不成了。你知道假票子是什么不？」他问。
-
-「见没见过不好说，」她说，「想来是知道的。那玩意儿犯法，不是吗？」
-
-「犯法的东西可多了。」大卫干巴巴地说。
-
-「然后呢？」比克斯比太太等了片刻，催了一声。
-
-「这个嘛，」大卫说，「没啥可讲的好戏；可明摆着，不掏给你，俺落不着安生。是这么回事：那年轻人别的处处一上手就来，唯独经手钱票，头里很让他犯了一阵难。慢工，俺自己瞧得见；如今门道摸出来了。还有一样俺料到他要撞的，就是假票。如今市面上不算多，可隔三差五有那么一张。他同俺说过，头里保不齐栽跟头；俺也算准了。
-
-===Original===
-
-But I never said nuthin’ about it, nor ast no questions until today; an’ this afternoon I come in to look ’round, an’ I says to him, ‘What luck have you had with your money? Git any bad?’ I says. ‘Wa’al,’ he says, colorin’ up a little, ‘I don’t know how many I may have took in an’ paid out agin without knowin’ it,’ he says, ‘but the’ was a couple sent back from New York out o’ that package that went down last Friday.’ ”
-“ ‘What was they?’ I says.
-“ ‘A five an’ a ten,’ he says.
-“ ‘Where be they?’ I says.
-“ ‘They’re in the draw there﻿—they’re ruther int’restin’ objects of study,’ he says, kind o’ laughin’ on the wrong side of his mouth.
-“ ‘Countin’ ’em in the cash?’ I says, an’ with that he kind o’ reddened up agin. ‘No, sir,’ he says, ‘I charged ’em up to my own account, an’ I’ve kept ’em to compare with.’
-“ ‘You hadn’t ought to done that,’ I says.
-“ ‘You think I ought to ’a’ put ’em in the fire at once?’ says he.
-“ ‘No,’ I says, ‘that wa’n’t what I meant. Why didn’t you mix ’em up with the other money, an’ let ’em go when you was payin’ out? Anyways,’ I says, ‘you charge ’em up to profit an’ loss if you’re goin’ to charge ’em to anythin’, an’ let me have ’em,’ I says.
-“ ‘What’ll you do with ’em?’ he says to me, kind o’ shuttin’ his jaws together.
-“ ‘I’ll take care on ’em,’ I says. ‘They mayn’t be good enough to send down to New York,’ I says, ‘but they’ll go around here all right﻿—jest as good as any other,’ I says, ‘long ’s you keep ’em movin’.’ ”
-“David Harum!” cried Polly, who, though not quite comprehending some of the technicalities of detail, was fully alive to the turpitude of the suggestion. “I hope to gracious he didn’t think you was in earnest. Why, s’pose they was passed around, wouldn’t somebody git stuck with ’em in the long run? You know they would.” Mrs. Bixbee occasionally surprised her brother with unexpected penetration, but she seldom got much recognition of it.
-“I see by the paper,” he remarked, “that the’ was a man died in Pheladelphy one day last week,” which piece of barefaced irrelevancy elicited no notice from Mrs. Bixbee.
-“What more did he say?” she demanded.
-“Wa’al,” responded Mr.
-
-===Chinese===
-
-「可这事俺一个字没提、一个问题没问，直到今儿。今儿下晌俺进来转转，同他说：『钱上头手气如何？收着坏票子没有？』俺说。『这个嘛，』他说，脸微微一红，『不知不觉里收进又付出去过多少，我说不好，』他说，『不过上礼拜五下去的那一包，纽约退回来两张。』」
-
-「『哪两张？』俺说。
-
-「『一张五块，一张十块。』他说。
-
-「『撜哪儿了？』俺说。
-
-「『就在那抽屉里——倒是挺有看头的两件研究物。』他说，那笑扯在嘴的错误一侧。
-
-「『记进现金里了？』俺说；这一下他又红了红。『没有，先生，』他说，『记在我自己账上了，留着两张做比对的样。』
-
-「『这个你不该。』俺说。
-
-「『您觉得我该当时就塞炉子里？』他说。
-
-「『不是，』俺说，『俺不是那个意思。你怎么不把它们掺进旁的钱里，付款的时候一并放出去？再说，』俺说，『真要记账，也记到盈亏账上去，完了交给俺。』俺说。
-
-「『您拿它们做什么？』他问俺，牙关有点咬紧。
-
-「『俺来照管。』俺说。『送去纽约，它们兴许不够格，』俺说，『可在这地界上照样使得——同旁的票子一样好使，』俺说，『只要别叫它们停着。』」
-
-「大卫·哈勒姆！」波莉喊道——细节上有些门道她虽没全参透，这提议的缺德她可是全听明白了。「老天保佑，他可别当你是在正经说话。你想，票子真撒出去，到头来总有人捏在手里吃亏，是不是？你知道会的。」比克斯比太太时不时会拿出一份出人意料的眼力，惊她弟弟一惊；只是这份眼力，难得换来多少承认。
-
-「报纸上说，」他说，「上礼拜哪天，费城死了个人。」这一手脸不红心不跳的顾左右而言他，比克斯比太太只当没听见。
-
-「他还说什么了？」她追问。
-
-「这个嘛，」哈勒姆先生答：
-
-===Original===
-
-Harum with a laugh, “he said that he didn’t see why I should be a loser by his mistakes, an’ that as fur as the bills was concerned they belonged to him, an’ with that,” said the narrator, “Mister Man gits ’em out of the draw an’ jest marches into the back room an’ puts the dum things int’ the fire.”
-“He done jest right,” declared Aunt Polly, “an’ you know it, don’t ye now?”
-“Wa’al,” said David, “f’m his standpoint﻿—f’m his standpoint, I guess he did, an’,” rubbing his chin with two fingers of his left hand, “it’s a putty dum good standpoint too. I’ve ben lookin’,” he added reflectively, “fer an honest man fer quite a number o’ years, an’ I guess I’ve found him; yes’m, I guess I’ve found him.”
-“An’ be you goin’ to let him lose that fifteen dollars?” asked the practical Polly, fixing her brother with her eyes.
-“Wa’al,” said David, with a short laugh, “what c’n I do with such an obst’nit critter ’s he is? He jest backed into the britchin’, an’ I couldn’t do nothin’ with him.” Aunt Polly sat over her sewing for a minute or two without taking a stitch.
-“I’m sorry you done it,” she said at last.
-“I dunno but I did make ruther a mess of it,” admitted Mr. Harum.
-
-===Chinese===
-
-他笑了一声，「他说，他不明白凭什么他的过失要俺吃亏；再说那两张票子，是谁的就是谁的——话音未落，」讲述人说，「这位爷从抽屉里取出票子，抬脚就进了里间，把那两张该死的东西塞进了炉子。」
-
-「他干得对极了。」波莉姨妈宣布，「你自己心里也清楚，是不是？」
-
-「这个嘛，」大卫说，「站在他的立场上——站在他的立场上，俺瞅他干得对；还有，」左手两根手指搓着下巴，「那也是个顶顶好的立场。俺这些年，」他若有所思地添一句，「一直在寻一个诚实的人；俺瞅，寻着了；是啦，俺瞅寻着了。」
-
-「那这十五块钱，你就打算让他白丢？」讲求实际的波莉问，两眼钉住弟弟。
-
-「这个嘛，」大卫说，短笑一声，「他那么头一头的倔牲口，俺能咋办？他一屁股倒进尻带里，俺拿他没辙。」波莉姨妈对着针线坐了一两分钟，一针没下。
-
-「你干这事，俺遗憾。」她终于说。
-
-「俺瞅，兴许还真办了个稀碎。」哈勒姆先生认了。
-
-## XVII / 十七
-===Original===
-
-It was the 23rd of December, and shortly after the closing hour. Peleg had departed and our friend had just locked the vault when David came into the office and around behind the counter.
-“Be you in any hurry?” he asked.
-John said he was not, whereupon Mr. Harum hitched himself up onto a high office stool, with his heels on the spindle, and leaned sideways upon the desk, while John stood facing him with his left arm upon the desk.
-“John,” said David, “do ye know the Widdo’ Cullom?”
-“No” said John, “but I know who she is﻿—a tall, thin woman, who walks with a slight stoop and limp. I noticed her and asked her name because there was something about her looks that attracted my attention﻿—as though at some time she might have seen better days.”
-“That’s the party,” said David. “She has seen better days, but she’s eat an’ drunk sorro’ mostly fer goin’ on thirty year, an’ darned little else good share o’ the time, I reckon.”
-“She has that appearance certainly,” said John.
-“Yes sir,” said David, “she’s had a putty tough time, the widdo’ has, an’ yet,” he proceeded after a momentary pause, “the’ was a time when the Culloms was some o’ the kingpins o’ this hull region. They used to own quarter o’ the county, an’ they lived in the big house up on the hill where Doc Hays lives now. That was considered to be the finest place anywheres ’round here in them days. I used to think the Capitol to Washington must be somethin’ like the Cullom house, an’ that Billy P. (folks used to call him Billy P. ’cause his father’s name was William an’ his was William Parker), an’ that Billy P. ’d jest ’s like ’s not be president. I’ve changed my mind some on the subject of presidents since I was a boy.”
-Here Mr. Harum turned on his stool, put his right hand into his sack-coat pocket, extracted therefrom part of a paper of “Maple Dew,” and replenished his left cheek with an ample wad of “fine-cut.” John took advantage of the break to head off what he had reason to fear might turn into a lengthy digression from the matter in hand by saying, “I beg pardon, but how does it happen that Mrs. Cullom is in such circumstances? Has the family all died out?”
-“Wa’al,” said David, “they’re most on ’em dead, all on ’em, in fact, except the widdo’s son Charley, but as fur ’s the family ’s concerned, it more ’n *died* out﻿—it *gin* out! ’D ye ever hear of Jim Wheton’s calf?
-
-===Chinese===
-
-十二月二十三日，打烊后不久。皮尔走了，我们这位朋友刚锁上金库，大卫走进办公室，绕到柜台后头。
-「赶时间不？」他问。
-约翰说不赶；哈勒姆先生于是把自己跨上一张高脚账凳，鞋跟钩在凳杆上，侧身倚着写字台；约翰左臂搭在台面上，面对他站着。
-「约翰，」大卫说，「卡洛姆寡妇你认得不？」
-「不认得，」约翰说，「不过知道是谁——瘦高个儿，走路微微佝背带点瘸。我留意过她，打听过名字，因为她模样上有一样东西惹我注意——仿佛从前也有过好日子。」
-「就是这位，」大卫说。「她是过过好日子；可是整整快三十年，她吃的喝的主要是愁，我估摸，一多半的日子连别的都没得吃。」
-「她那副样子确实像，」约翰说。
-「是，先生，」大卫说，「她过的日子够呛，寡妇过的；可是，」他顿了一顿，「当年，卡洛姆一家是这一带数得着的顶梁柱。全县他们家曾有四分之一，住在山上那所大宅里——如今海斯医生住的那所。那些年，四下里算它顶体面的一处。我那时候想，华盛顿的国会大厦，想必也就同卡洛姆家差不多；还想比利·P.（大伙儿叫他比利·P.，因为他父亲叫威廉，他自己叫威廉·帕克）早晚八成当总统。打小时候起，我对总统这个题目的看法改了些。」
-说到这里，哈勒姆先生在凳子上拧过身，右手伸进便装口袋，摸出半包「枫露」，往左腮帮子里添了一大团细切嚼烟。约翰趁着这个空当，把他担心会岔成长途闲谈的话头拦回来：「对不起——卡洛姆太太怎么会落到这个地步？家里人都没了？」
-「这个嘛，」大卫说，「多半死了——全死了，除了寡妇的儿子查利；不过就这一家子说，岂止是*死*绝了——是*芭*绝了！吉姆·惠顿家那头小牛，你听说过没有？」
-
-===Original===
-
-Wa’al, Jim brought three or four veals into town one spring to sell. Dick Larrabee used to peddle meat them days. Dick looked ’em over an’ says, ‘Look here, Jim,’ he says, ‘I guess you got a “deakin” in that lot,’ he says. ‘I dunno what you mean,’ says Jim. ‘Yes, ye do, goll darn ye!’ says Dick, ‘yes, ye do. You didn’t never kill that calf, an’ you know it. That calf died, that’s what that calf done. Come, now, own up,’ he says. ‘Wa’al,’ says Jim, ‘I didn’t *kill* it, an’ it didn’t *die* nuther﻿—it jest kind o’ *gin out*.’ ”
-John joined in the laugh with which the narrator rewarded his own effort, and David went on: “Yes, sir, they jes’ petered out. Old Billy, Billy P.’s father, inheritid all the prop’ty﻿—never done a stroke of work in his life. He had a collidge education, went to Europe, an’ all that’, an’ before he was fifty year old he hardly ever come near the old place after he was growed up. The land was all farmed out on shares, an’ his farmers mostly bamboozled him the hull time. He got consid’able income, of course, but as things went along and they found out how slack he was they kept bitin’ off bigger chunks all the time, an’ sometimes he didn’t git even the core. But all the time when he wanted money﻿—an’ he wanted it putty often I tell ye﻿—the easiest way was to stick on a morgidge; an’ after a spell it got so ’t he’d have to give a morgidge to pay the int’rist on the other morgidges.”
-“But,” said John, “was there nothing to the estate but land?”
-“Oh, yes,” said David, “old Billy’s father left him some consid’able pers’nal, but after that was gone he went into the morgidge bus’nis as I tell ye. He lived mostly up to Syrchester and around, an’ when he got married he bought a place in Syrchester and lived there till Billy P. was about twelve or thirteen year old, an’ he was about fifty. By that time he’d got ’bout to the end of his rope, an’ the’ wa’n’t nothin’ for it but to come back here to Homeville an’ make the most o’ what the’ was left﻿—an’ that’s what he done, let alone that he didn’t make the most on’t to any pertic’ler extent. Mis’ Cullom, his wife, wa’n’t no help to him. She was a city woman an’ didn’t take to the country no way, but when she died it broke old Billy up wus ’n ever. She peaked an’ pined, an’ died when Billy P. was about fifteen or so. Wa’al, Billy P.
-
-===Chinese===
-
-「这个嘛，吉姆有一年春天，运了三四头小牛进镇卖。那年头迪克·拉腊比常走街串巷卖肉。迪克相了相，说：『听着，吉姆，』他说，『我瞧你这批里头有一位「执事」，』他说。『不懂你什么意思，』吉姆说。『懂，你懂，见你的鬼！』迪克说，『你懂。那头小牛不是你宰的，你自己清楚。那头小牛是死的，它就是那么回事。来，招了吧，』他说。『嗯，』吉姆说，『我没*宰*它，它也*没死*——它就是有点儿*芭掉了*。』」
-叙述人自己先笑了，约翰跟着笑；大卫接着讲：「是，先生，他们就是那么芭掉的。老比利——比利·P.的父亲——把产业整个继承下来，这辈子没干过一天活。他受过大学教育，去过欧洲，等等；不到五十岁上，长大成人之后就几乎不着老宅的边。地全按分成放出去，佃户们从头到尾糊弄他。进项当然还有可观的一份；可是日子一长，人家摸透了他的松，一口一口越咬越大，有时连核都没给他剩下。可他一要钱——我告诉你，他要钱勤得很——顶便当的法子就是往上贴一笔抵押；过一阵，竟要借新抵押去付旧抵押的利。」
-「可是，」约翰说，「那分家产里就没有别的，光有地？」
-「哦，有，」大卫说，「老比利的父亲给他留下相当一批动产；那批糟完，他就干起了抵押的营生，如我所说。他多半住在雪切斯特一带；成了家，就在雪切斯特买了处宅子住着，直到比利·P.十二三岁，他本人五十来岁。到那时他的绳子也快到头了，没奈何，只好回霍姆维尔来，把剩下的这点儿尽力经营——他也确实这么办了，只是「尽力」经营得实在有限。卡洛姆太太，他那位太太，帮不上他。她是城里女人，怎么也过不惯乡下；可她一死，老比利垮得更狠。她恹恹地瘦下去，比利·P.十五岁上下就没了。嗯，比利·P.
-
-===Original===
-
-an’ the old man wrastled along somehow, an’ the boy went to collidge fer a year or so. How they ever got along ’s they did I dunno. The’ was a story that some far-off relation left old Billy some money, an’ I guess that an’ what they got off’m what farms was left carried ’em along till Billy P. was twenty-five or so, an’ then he up an’ got married. That was the crownin’ stroke,” remarked David. “She was one o’ the village girls﻿—respectable folks, more ’n ordinary good lookin’ an’ high steppin’, an’ had had some schoolin’. But the old man was prouder ’n a cock-turkey, an’ thought nobody wa’n’t quite good enough fer Billy P., an’ all along kind o’ reckoned that he’d marry some money an’ git a new start. But when he got married﻿—on the quiet, you know, cause he knowed the old man would kick﻿—wa’al, that killed the trick, an’ the old man into the bargain. It took the gumption all out of him, an’ he didn’t live a year. Wa’al, sir, it was curious, but, ’s I was told, putty much the hull village sided with the old man. The Culloms was kind o’ kings in them days, an’ folks wa’n’t so one-man’s-good’s-anotherish as they be now. They thought Billy P. done wrong, though they didn’t have nothin’ to say ’gainst the girl neither﻿—an’ she’s very much respected, Mis’ Cullom is, an’ as fur’s I’m concerned, I’ve alwus guessed she kept Billy P. goin’ full as long ’s anyone could. But ’t wa’n’t no use﻿—that is to say, the sure thing come to pass. He had a nom’nal title to a good deal o’ prop’ty, but the equity in most on’t if it had ben to be put up wa’n’t enough to pay fer the papers. You see, the’ ain’t never ben no real cash value in farm prop’ty in these parts. The’ ain’t ben hardly a dozen changes in farm titles, ’cept by inher’tance or foreclosure, in thirty years. So Billy P. didn’t make no effort. Int’rist’s one o’ them things that keeps right on nights an’ Sundays. He jest had the deeds made out and handed ’em over when the time came to settle. The’ was some village lots though that was clear, that fetched him in some money from time to time until they was all gone but one, an’ that’s the one Mis’ Cullom lives on now. It was consid’able more’n a lot﻿—in fact, a putty sizable place. She thought the sun rose an’ set where Billy P. was, but she took a crotchit in her head, and wouldn’t ever sign no papers fer that, an’ lucky fer him too.
-
-===Chinese===
-
-同老头子两个勉强往前挣扎，孩子上过一年上下大学。他们怎么撑下来的，我说不清。有传说，说哪门子远房亲戚给老比利留过一笔钱；我猜，是那笔钱加上剩下几处田庄的出息，把他们撑到比利·P.二十五岁上下；随后他成家了。那是压垮的一击，」大卫说。「她是村里姑娘——正经人家，相貌出挑，心气也高，念过些书。可老头子骄傲得像只开屏的公火鸡，认为谁也配不上比利·P.，一直暗暗盘算他这门亲事要娶进一份财产，重振家业。可他成了家——是偷偷成的，你知道，因为他知道老头子要炸——这一下，把那点算盘连同老头子本人一齐送了终。老头子的心气全散了，没活过一年。说来也怪，据人说，全村差不多都站在老头子一边。卡洛姆家那些年是有点王者气派；人们也不像如今这样见谁都一样看待。他们认为比利·P.错了——可对姑娘本人也说不出个不字——卡洛姆太太如今很受敬重；就我看，我一直疑心，撑着比利·P.撑那么久的，正是她。可没用——就是说，命里注定的来了。他名下还挂着一大宗产业的空名，可真要拍卖，里头的净值付不清文书钱。你知道，这一带田产的现钱价值，从来就没有过。三十年里，田产换手，除了继承和没收抵债，捾共没几回。所以比利·P.也没挣扎。利钱是那样一种东西，夜里和礼拜天照走不停。到时候，他叫人把契纸立好，交出去完事。只有几块镇上的地皮是净的，隔三差五卖一块，给他进几个钱，直到卖得只剩一块——寡妇如今住的那一块。那原不止是一块宅基地——实实在在是块像样的产业。她当年把比利·P.当太阳敬；可她脑瓜里有一股拗劲，那块地死也不肯画押——也算他走运。
-
-===Original===
-
-The’ was a house on to it, an’ he had a roof over his head anyway when he died six or seven years after he married, an’ left her with a boy to raise. How she got along all them years till Charley got big enough to help, I swan! I don’t know. She took in sewin’ an’ washin’, an’ went out to cook an’ nurse, an’ all that, but I reckon the’ was now an’ then times when they didn’t overload their stomechs much, nor have to open the winders to cool off. But she held onto that prop’ty of her’n like a pup to a root. It was putty well out when Billy P. died, but the village has growed up to it. The’s some good lots could be cut out on’t, an’ it backs up to the river where the current’s enough to make a mighty good power fer a ’lectric light. I know some fellers that are talkin’ of startin’ a plant here, an’ it ain’t out o’ sight that they’d pay a good price fer the river front, an’ enough land to build on. Fact on’t is, it’s got to be a putty valu’ble piece o’ prop’ty, more ’n she cal’lates on, I reckon.”
-Here Mr. Harum paused, pinching his chin with thumb and index finger, and mumbling his tobacco. John, who had listened with more attention than interest﻿—wondering the while as to what the narrative was leading up to﻿—thought something might properly be expected of him to show that he had followed it, and said, “So Mrs. Cullom has kept this last piece clear, has she?”
-“No,” said David, bringing down his right hand upon the desk with emphasis, “that’s jest what she hain’t done, an’ that’s how I come to tell ye somethin’ of the story, an’ more on’t ’n you’ve cared about hearin’, mebbe.”
-“Not at all,” John protested. “I have been very much interested.”
-“You have, have you?” said Mr. Harum. “Wa’al, I got somethin’ I want ye to do. Day after to-morro’ ’s Chris’mus, an’ I want ye to drop Mis’ Cullom a line, somethin’ like this, ‘That Mr. Harum told ye to say that that morgidge he holds, havin’ ben past due fer some time, an’ no int’rist havin’ ben paid fer, let me see, more’n a year, he wants to close the matter up, an’ he’ll see her Chris’mus mornin’ at the bank at nine o’clock, he havin’ more time on that day; but that, as fur as he can see, the bus’nis won’t take very long’﻿—somethin’ like that, you understand?”
-
-===Chinese===
-
-「地上有座房子，成婚六七年后他死的时候，总算有个屋顶；撇下她，带一个要拉扯的男孩。那些年，直到查利长大搭得上手，她怎么过的，天晓得！我不知道。她接针线、接浆洗，出门给人烧饭、看护，什么都来；我估摸，也不时有些日子，娘俩的胃没多少可添的负担，倒也不用开窗散热。可她那块地攢得死紧，像小狗咬住树根。比利·P.死时，那块地还荒在村边上；如今村子长上来，把它包进去了。上头能划出几块好宅基，背靠大河，水势够推动一套顶好的电灯厂。我知道有几位正合计在这儿办厂；河沿那一线，外加够盖房的地，他们肯出好价，不是没影的事。实情是，那块产业如今值钱了——比她自己估的值钱，我料想。」
-哈勒姆先生说到这里打住，拇指食指捻着下巴，嚼着烟。约翰一路听得专注多过兴趣——心里纳闷这段叙述要引到哪里去——觉得总该应个声，表示听懂了，便说：「这么说，卡洛姆太太这最后一块地，一直保得干干净净？」
-「不，」大卫说，右手往台面上一按，「恰恰是她没有——这正是我要给你讲这段来历的缘故；兴许讲得比你爱听的还长。」
-「哪里，」约翰拦道，「我一直听得很有兴致。」
-「是吗，是吗？」哈勒姆先生说。「这个嘛，我有一件事要你办。后天是圣诞节；我要你给卡洛姆太太捐一句话，大意如此：『奉哈勒姆先生之命转告：他手上那笔抵押，逾期已有相当时日，利息——我想想——也已一年多分文未付；他要把这件事了结。圣诞节上午九点，他在银行等她，那天他工夫宽裕；至于这件事本身，依他看，费不了多大工夫』——大意如此，明白？」
-
-===Original===
-
-“Very well, sir,” said John, hoping that his employer would not see in his face the disgust and repugnance he felt as he surmised what a scheme was on foot, and recalled what he had heard of Harum’s hard and unscrupulous ways, though he had to admit that this, excepting perhaps the episode of the counterfeit money, was the first revelation to him personally. But this seemed very bad to him.
-“All right,” said David cheerfully, “I s’pose it won’t take you long to find out what’s in your stockin’, an’ if you hain’t nothin’ else to do Chris’mus mornin’ I’d like to have you open the office and stay ’round a spell till I git through with Mis’ Cullom. Mebbe the’ ’ll be some papers to fill out or witniss or somethin’; an’ have that skeezicks of a boy make up the fires so’st the place’ll be warm.”
-“Very good, sir,” said John, hoping that the interview was at an end.
-But the elder man sat for some minutes apparently in a brown study, and occasionally a smile of sardonic cunning wrinkled his face. At last he said: “I’ve told ye so much that I may as well tell ye how I come by that morgidge. ’Twont take but a minute, an’ then you can run an’ play,” he added with a chuckle.
-“I trust I have not betrayed any impatience,” said John, and instantly conscious of his infelicitous expression, added hastily, “I have really been very much interested.”
-“Oh, no,” was the reply, “you hain’t *betrayed* none, but I know old fellers like me gen’rally tell a thing twice over while they’re at it. Wa’al,” he went on, “it was like this. After Charley Cullom got to be some grown he helped to keep the pot a-bilin’, ’n they got on some better. ’Bout seven year ago, though, he up an’ got married, an’ then the fat ketched fire. Finally he allowed that if he had some money he’d go West ’n take up some land, ’n git along like pussly ’n a flower gard’n. He ambitioned that if his mother ’d raise a thousan’ dollars on her place he’d be sure to take care of the int’rist, an’ prob’ly pay off the princ’ple in almost no time. Wa’al, she done it, an’ off he went. She didn’t come to me fer the money, because﻿—I dunno﻿—at any rate she didn’t, but got it of ’Zeke Swinney.
-“Wa’al, it turned out jest ’s any fool might ’ve predilictid, fer after the first year, when I reckon he paid it out of the thousan’, Charley never paid no int’rist.
-
-===Chinese===
-
-「遵命，先生，」约翰说，一面盼着雇主别从他脸上看出他此刻的厌恶与反感——他猜到了这是一个什么圈套，也想起他听人说过的哈勒姆那些狠辣不择手段的名声；虽然他得认账，除去那桩假钞的插曲，这是头一回当着他的面露出来。可这一手在他看来实在下作。
-「好，」大卫高高兴兴地说，「我猜用不了多久你就知道你袜子里装的什么了；圣诞早上你要没别的安排，我想请你把办公室开了，在附近待一阵，等我同卡洛姆太太办完。兴许有文书要填、要见证什么的；再叫那个小猴崽子把炉子生好，屋里暖着。」
-「好的，先生，」约翰说，只盼这场谈话到此为止。
-可老人又坐了好几分钟，像在出神，脸上不时皱起一丝讥诣的狡黠。末了他开口：「我都讲了这么多了，索性把那笔抵押的来历也讲给你。费不了一分钟，讲完你自去玩耍，」他笑着添一句。
-「但愿我没有露出不耐烦，」约翰说；随即自觉这话不妥，急忙补上：「我实在一直很有兴致。」
-「哦，没有，」回答是，「你没有*露出来*；不过我知道，我这样的老家伙讲起一件事来，多半要顺带讲两遍。这个嘛，」他接着说，「是这样。查利·卡洛姆长大些以后，帮着维持锅开，日子好过一些。可是约莫七年前，他也成了家；这下肥肉上了火。末了他盘算：有笔钱的话，他就西部去领一块地，像花圃里的薄荷一样发家。他雄心勃勃：母亲若肯拿她的宅子抵一千块，利息他保管，本金多半转眼就清。这个嘛，她办了，他走了。钱没找我借——为什么，说不清——反正没找；找的齐克·斯温尼。
-「后来的结局，任何傻瓜都料得到：头一年，我估摸他从那一千里付了利；往后，查利一文利也没付过。
-
-===Original===
-
-The second year he was jest gettin’ goin’, an’ the next year he lost a hoss jest as he was cal’latin’ to pay, an’ the next year the grasshoppers smote him, ’n so on; an’ the outcome was that at the end of five years, when the morgidge had one year to run, Charley’d paid one year, an’ she’d paid one, an’ she stood to owe three years’ int’rist. How old Swinney come to hold off so was that she used to pay the cuss ten dollars or so ev’ry six months ’n git no credit fer it, an’ no receipt an’ no witniss, ’n he knowed the prop’ty was improving all the time. He may have had another reason, but at any rate he let her run, and got the shave reg’lar. But at the time I’m tellin’ you about he’d begun to cut up, an’ allowed that if she didn’t settle up the int’rist he’d foreclose, an’ I got wind on’t an’ I run across her one day an’ got to talkin’ with her, an’ she gin me the hull narration. ‘How much do you owe the old critter?’ I says. ‘A hunderd an’ eighty dollars,’ she says, ‘an’ where I’m goin’ to git it,’ she says, ‘the Lord only knows.’ ‘An’ He won’t tell ye, I reckon,’ I says. Wa’al, of course I’d known that Swinney had a morgidge because it was a matter of record, an’ I knowed him well enough to give a guess what his game was goin’ to be, an’ more’n that I’d had my eye on that piece an’ parcel an’ I figured that he wa’n’t any likelier a citizen ’n I was.” (“Yes,” said John to himself, “where the carcase is the vultures are gathered together.”)
-“ ‘Wa’al,’ I says to her, after we’d had a little more talk, ‘s’posen you come ’round to my place to-morro’ ’bout ’leven o’clock, an’ mebbe we c’n cipher this thing out. I don’t say positive that we kin,’ I says, ‘but mebbe, mebbe.’ So that afternoon I sent over to the county seat an’ got a description an’ had a second morgidge drawed up fer two hundred dollars, an’ Mis’ Cullom signed it mighty quick. I had the morgidge made one day after date, ’cause, as I said to her, it was in the nature of a temp’rary loan, but she was so tickled she’d have signed most anythin’ at that pertic’ler time. ‘Now,’ I says to her, ‘you go an’ settle with old Step-an’-fetch-it, but don’t you say a word where you got the money,’ I says. ‘Don’t ye let on nothin’﻿—stretch that conscience o’ your’n if nes’sary,’ I says, ‘an’ be pertic’ler if he asks you if Dave Harum give ye the money you jest say, “No, he didn’t.”
-
-===Chinese===
-
-第二年他「正要起步」；第三年眼看要付了，死了一匹马；再一年蝗虫又灭他；如此等等。到头来，五年期满、抵押只剩一年到期时，查利付过一年，她付过一年，她还欠着三年的利。老斯温尼所以一直按着不动，是她每半年塞给那老东西十块上下——白塞，没账、没收条、没见证——而他也知道那块地一直在看涨。兴许另有缘故；总之他由她拖，刮皮照刮不误。可到我说的这个当口，他开始发作了，放话说利息再不结清就收地。我得了风声，有一天路上撞见她，攀谈起来，她把全部始末给了我一听。『你欠那老货多少？』我说。『一百八，』她说，『打哪儿弄去，』她说，『只有老天爷知道。』『他也不会告诉你，我猜，』我说。这个嘛，斯温尼有抵押我当然早知道——那是有案可查的事；他的算盘往哪边打，我也摸得出几分；还不止：那块地我早就眼热；论做本县的良民，他不比我强哪儿去。」（「是，」约翰心里说，「尸首在哪里，秃鹫就聚在哪里。」）
-「『这个嘛，』多谈几句后我对她说，『明儿十一点来我那儿一趟，兴许咱们能把这笔账解开。不敢打包票，』我说，『兴许，兴许。』于是当天下午我派人去县里，抄了地契简况，叫人立了一纸二百块的第二抵押，卡洛姆太太三下五除二就签了。我把抵押立成出票后一日，因为——我对她说——这在性质上是一笔暂借；可她欢喜得那样，那个节骨眼上签什么都肯。『好了，』我对她说，『你去同那老「随叫随到」把账结了；可钱打哪儿来，一个字也别提，』我说。『什么也别露——必要的话，把你的良心抻一抻，』我说，『记住：他要是问你，是不是戴夫·哈勒姆给的，你就答：「不是他给的。」』
-
-===Original===
-
-That wont be no lie,’ I says, ‘because I aint *givin’* it to ye,’ I says. Wa’al, she done as I told her. Of course Swinney suspicioned fust off that I was mixed up in it, but she stood him off so fair an’ square that he didn’t know jest what *to* think, but his claws was cut fer a spell, anyway.
-“Wa’al, things went on fer a while, till I made up my mind that I ought to relieve Swinney of some of his anxieties about worldly bus’nis, an’ I dropped in on him one mornin’ an’ passed the time o’ day, an’ after we’d eased up our minds on the subjects of each other’s health an’ suchlike I says, ‘You hold a morgidge on the Widder Cullom’s place, don’t ye?’ Of course he couldn’t say nothin’ but ‘yes.’ ‘Does she keep up the int’rist all right?’ I says. ‘I don’t want to be pokin’ my nose into your bus’nis,’ I says, ‘an’ don’t tell me nothin’ you don’t want to.’ Wa’al, he knowed Dave Harum was Dave Harum, an’ that he might ’s well spit it out, an’ he says, ‘Wa’al, she didn’t pay nothin’ fer a good while, but last time she forked over the hull amount. ‘But I hain’t no notion,’ he says, ‘that she’ll come to time agin.’ ‘An’ s’posin’ she don’t,’ I says, ‘you’ll take the prop’ty, won’t ye?’ ‘Don’t see no other way,’ he says, an’ lookin’ up quick, ‘unless you overbid me,’ he says. ‘No,’ I says, ‘I ain’t buyin’ no real estate jest now, but the thing I come in fer,’ I says, ‘leavin’ out the pleasure of havin’ a talk with you, was to say that I’d take that morgidge off’m your hands.’
-“Wa’al, sir, he, he, he, he! Scat my —﻿—﻿—! At that he looked at me fer a minute with his jaw on his neck, an’ then he hunched himself, ’n drawed in his neck like a mud turtle. ‘No,’ he says, ‘I ain’t sufferin’ fer the money, an’ I guess I’ll keep the morgidge. It’s putty near due now, but mebbe I’ll let it run a spell. I guess the secur’ty’s good fer it.’ ‘Yes,’ I says, ‘I reckon you’ll let it run long enough fer the widder to pay the taxes on’t once more anyhow; I guess the secur’ty’s good enough to take that resk; but how ’bout *my* secur’ty?’ I says. ‘What d’you mean?’ he says. ‘I mean,’ says I, ‘that I’ve got a second morgidge on that prop’ty, an’ I begin to tremble fer my secur’ty.
-
-===Chinese===
-
-这不算撒谎，』我说，『因为我并没有*给*你，』我说。这个嘛，她照办了。斯温尼当然一开头就疑心有我掺和；可她顶得那样四平八稳，他反倒不知*该*怎么想了；不过他的爪子好歹叫剪了一阵。
-「事情这样走了一程，直到我拿定主意：该替斯温尼分担几分尘世营生的焦虑了。一天早晨我踱过去，寒暄已毕，互相把健康之类的题目放宽了心，我说：『你手里有一笔卡洛姆寡妇那块地的抵押，对不对？』他除了「有」没的可说。『利钱她照付？』我说。『我不是要伸鼻子进你的生意，』我说，『不愿说的一个字别说。』这个嘛，他知道戴夫·哈勒姆是戴夫·哈勒姆，不如干脆倒出来；他说：『嗯，她好一阵子一个子儿没付；可上一回，她把全数都捧来了。』「不过，」他说，「再照付，我看她是不能了。」「那要是不能，」我说，「你就收地，是不是？」「没第二条路，」他说；又猛一抬眼：「除非你出价压我，」他说。「不，」我说，「我眼下不置地产；我进来，」我说，「拋开同你说话的乐趣不谈——是要说：那笔抵押，我接过来。」
-「这个嘛，先生，嘿，嘿，嘿，嘿！见了个鬼——！他下巴搭到脖子上，直蹬了我一分钟；随后他把身子一缩，脖子一收，活只泥龟。『不，』他说，『我不缺钱使；抵押我留着。眼看快到期，兴许再由它拖一阵。保得住，我想。』『是，』我说，『我料你由它拖，拖到寡妇再替它纳一茬税；这点风险，保金大约担得起；可是*我*的保金呢？』我说。『什么意思？』他说。『意思是这样，』我说，『我手里有那块地的第二抵押，我开始为我的保金发抖了。
-
-===Original===
-
-You’ve jest told me,’ I says, ‘that you’re goin’ to foreclose an’ I cal’late to protect myself, an’ I *don’t* cal’late,’ I says, ‘to have to go an’ bid on that prop’ty, an’ put in a lot more money to save my investment, unless I’m ’bleeged to﻿—not *much*! an’ you can jest sign that morgidge over to me, an’ the sooner the quicker,’ I says.”
-David brought his hand down on his thigh with a vigorous slap, the fellow of the one which, John could imagine, had emphasized his demand upon Swinney. The story, to which he had at first listened with polite patience merely, he had found more interesting as it went on, and, excusing himself, he brought up a stool, and mounting it, said, “And what did Swinney say to that?” Mr. Harum emitted a gurgling chuckle, yawned his quid out of his mouth, tossing it over his shoulder in the general direction of the waste basket, and bit off the end of a cigar which he found by slapping his waistcoat pockets. John got down and fetched him a match, which he scratched in the vicinity of his hip pocket, lighted his cigar (John declining to join him on some plausible pretext, having on a previous occasion accepted one of the brand), and after rolling it around with his lips and tongue to the effect that the lighted end described sundry eccentric curves, located it firmly with an upward angle in the left-hand corner of his mouth, gave it a couple of vigorous puffs, and replied to John’s question.
-“Wa’al, ’Zeke Swinney was a perfesser of religion some years ago, an’ mebbe he is now, but what he said to me on this pertic’ler occasion was that he’d see me in hell fust, an’ *then* he wouldn’t.
-“ ‘Wa’al,’ I says, ‘mebbe you won’t, mebbe you will, it’s alwus a pleasure to meet ye,’ I says, ‘but in that case this morgidge bus’nis’ll be a question fer our executors,’ I says, ‘fer *you* don’t never foreclose that morgidge, an’ don’t you fergit it,’ I says.
-“ ‘Oh, you’d like to git holt o’ that prop’ty yourself. I see what you’re up to,’ he says.
-“ ‘Look a-here, ’Zeke Swinney,’ I says, ‘I’ve got an int’rist in that prop’ty, an’ I propose to p’tect it. You’re goin’ to sign that morgidge over to me, or I’ll foreclose and surrygate ye,’ I says, ‘unless you allow to bid in the prop’ty, in which case we’ll see whose weasel-skin’s the longest. But I guess it won’t come to that,’ I says. ‘You kin take your choice,’ I says.
-
-===Chinese===
-
-你方才亲口说要收地；我要保我自己，而我*不*打算，』我说，『跑去那块地上出价，再填进一注钱救我的本——除非万不得已——想得美！你干脆把那笔抵押签转给我，越快越好，』我说。」
-大卫一巴掌拍在自己大腿上——这一掌的孪生兄弟，约翰想得出，当时怎样敲在斯温尼的桌上。这段故事，他起初只是出于礼貌耐着性子听，越听越有味；此刻他告了个便，搬来一张凳子跨上去，问：「斯温尼怎么说？」哈勒姆先生发出一声咕噜般的轻笑，把嘴里的烟团吐出来，朝身后废纸篓的大致方向一甩，拍着马甲口袋摸出一支雪茄，咬掉头。约翰下来替他划了根火柴——他就在后裤袋附近一擦——点上雪茄（约翰借口婉谢了同抽，这个牌子他领教过一回），拿嘴唇和舌头把它盘弄了一阵，点着的那头画出好几道古怪的弧线，末了把它牢牢安顿在左嘴角，冲上一个角度，猛喷两口，这才回答约翰的问话。
-「这个嘛，齐克·斯温尼多年前是位信教的教授——兴许如今还是；可他那天对我说的原话是：先让他下地狱见我，*到时候*还不肯见。
-「『嗯，』我说，『见得着见不着，天知道；同你见面永远是件乐事，』我说，『不过那样的话，这桩抵押的事就归咱们的遗嘱执行人去办了，』我说，『因为你那笔抵押，*永远*收不成，这话你记住，』我说。
-「『哦，你想自己吞那块地。你的算盘我看穿了，』他说。
-「『听着，齐克·斯温尼，』我说，『我在那块地上有权益，我打算护住它。你把那笔抵押签转给我；不然我就收地，叫你靠边，』我说，『除非你打算自己出价吃进——那样咱们就比比谁的黄鼠狼皮长。可我看不至于，』我说，『两条路随你挑，』我说。
-
-===Original===
-
-‘Whether I want to git holt o’ that prop’ty myself ain’t neither here nor there. Mebbe I do, an’ mebbe I don’t, but anyways,’ I says, ‘*you* don’t git it, nor wouldn’t ever, for if I can’t make you sign over, I’ll either do what I said or I’ll back the widder in a defence fer usury. Put that in your pipe an’ smoke it,’ I says.
-“ ‘What do you mean?’ he says, gittin’ half out his chair.
-“ ‘I mean this,’ I says, ‘that the fust six months the widder couldn’t pay she gin you ten dollars to hold off, an’ the next time she gin you fifteen, an’ that you’ve bled her fer shaves to the tune of sixty odd dollars in three years, an’ then got your int’rist in full.’
-“That riz him clean out of his chair,” said David. “ ‘She can’t prove it,’ he says, shakin’ his fist in the air.
-“ ‘Oh, ho! ho!’ I says, tippin’ my chair back agin the wall. ‘If Mis’ Cullom was to swear how an’ where she paid you the money, givin’ chapter an’ verse, and showin’ her own mem’randums even, an’ I was to swear that when I twitted you with gittin’ it you didn’t deny it, but only said that she couldn’t *prove* it, how long do you think it ’ould take a Freeland County jury to find agin ye? I allow, ’Zeke Swinney,’ I says, ‘that you wa’n’t born yestyd’y, but you ain’t so old as you look, not by a dum sight!’ an’ then how I did laugh!
-“Wa’al,” said David, as he got down off the stool and stretched himself, yawning, “I guess I’ve yarned it enough fer one day. Don’t fergit to send Mis’ Cullom that notice, an’ make it up an’ up. I’m goin’ to git the thing off my mind this trip.”
-“Very well, sir,” said John, “but let me ask, did Swinney assign the mortgage without any trouble?”
-“O Lord! yes,” was the reply. “The’ wa’n’t nothin’ else fer him to do. I had another twist on him that I hain’t mentioned. But he put up a great show of doin’ it to obleege me. Wa’al, I thanked him an’ so on, an’ when we’d got through I ast him if he wouldn’t step over to the Eagil an’ take somethin’, an’ he looked kind o’ shocked an’ said he never drinked nothin’. It was ’gin his princ’ples, he said. Ho, ho, ho, ho! Scat my —﻿—﻿—! Princ’ples!” and John heard him chuckling to himself all the way out of the office.
-
-===Chinese===
-
-『我自己想不想要那块地，不相干。兴许想，兴许不想；可横竖，』我说，『*你*拿不到，永远拿不到：你不肯签转，我就照方才说的办；再不然，我帮寡妇打一场高利贷的官司。这个你装烟点上慢慢咂吧去吧，』我说。
-「『什么意思？』他说，半截从椅子里蹿起来。
-「『意思是这样，』我说，『寡妇头一个半年付不出，塞了你十块求缓；再一回塞了你十五；三年里你刮她的头寸、零割的肉，前后六十好几块——利钱又照数全收。』
-这一下把他整个儿从椅子里掀了起来，」大卫说。「『她拿不出凭据，』他朝空中挥着拳说。
-「『哦——嚯！嚯！』我说，把椅子往后一仰，靠上墙。『卡洛姆太太若是一五一十宣誓，说她何时何地把钱付给你，日子地点件件有着落，连她自己的流水账都摆出来；我再宣誓说，我拿这话点你，你没否认，只说她拿不出*凭据*——你说，弗里兰县的陪审团要裁你输，得用几分钟？我承认，齐克·斯温尼，』我说，『你不是昨天才生的；可你也没有看起来那么老——差得远！』说完我那个笑哟！」
-「这个嘛，」大卫一面跨下凳子、伸着懒腰打呵欠，一面说，「今天的闲篇儿够本了。别忘给卡洛姆太太送那句话；字斟句酌地写。这一回我要把这件事从心里卸下来。」
-「好的，先生，」约翰说，「请问：斯温尼转让抵押，没费事吧？」
-「老天，没费事，」回答是。「他没第二条路。我手里还捏着他一把柄，没提呢。可他偏偏摆出一副「专诚帮忙」的大架势。我谢了谢他，等等；办完我请他移步鹰旅店喝一口，他还装出一副受惊的样子，说他从不沾酒，说那违他的原则。嚯，嚯，嚯，嚯！见了个鬼——！原则！」约翰听着他一路嘿嘿地笑出办公室去。
-
-## XVIII / 十八
-===Original===
-
-Considering John’s relations with David Harum, it was natural that he should wish to think as well of him as possible, and he had not (or thought he had not) allowed his mind to be influenced by the disparaging remarks and insinuations which had been made to him, or in his presence, concerning his employer. He had made up his mind to form his opinion upon his own experience with the man, and so far it had not only been pleasant but favorable, and far from justifying the half-jeering, half-malicious talk that had come to his ears. It had been made manifest to him, it was true, that David was capable of a sharp bargain in certain lines, but it seemed to him that it was more for the pleasure of matching his wits against another’s than for any gain involved. Mr. Harum was an experienced and expert horseman, who delighted above all things in dealing in and trading horses, and John soon discovered that, in that community at least, to get the best of a “hoss-trade” by almost any means was considered a venial sin, if a sin at all, and the standards of ordinary business probity were not expected to govern those transactions.
-David had said to him once when he suspected that John’s ideas might have sustained something of a shock, “A hoss-trade ain’t like anythin’ else. A feller may be straighter ’n a string in ev’rythin’ else, an’ never tell the truth﻿—that is, the hull truth﻿—about a hoss. I trade hosses with hoss-traders. They all think they know as much as I do, an’ I dunno but what they do. They hain’t learnt no diff’rent anyway, an’ they’ve had chances enough. If a feller come to me that didn’t think he knowed anythin’ about a hoss, an’ wanted to buy on the square, he’d git, fur’s I knew, square treatment. At any rate I’d tell him all ’t I knew. But when one o’ them smart Alecks comes along and cal’lates to do up old Dave, why he’s got to take his chances, that’s all. An’ mind ye,” asserted David, shaking his forefinger impressively, “it ain’t only them fellers. I’ve ben wuss stuck two three time by church members in good standin’ than anybody I ever dealed with. Take old Deakin Perkins. He’s a terrible feller fer church bus’nis; c’n pray an’ psalm-sing to beat the Jews, an’ in spiritual matters c’n read his title clear the hull time, but when it comes to hoss-tradin’ you got to git up very early in the mornin’ or he’ll skin the eyeteeth out of ye. Yes, sir!
-
-===Chinese===
-
-就约翰同大卫·哈勒姆的关系而论，他自然愿意把这个人往最好里想；那些当着他、或当他的面说过的、关于东家的贬语和影射，他没有（或者自认没有）让它们左右自己。他拿定主意：对这个人的评判，只凭自己的亲身经手；至今为止，那经历不仅愉快，而且偏于好评，同他听到的那些半讥半毒的闲话全然对不上。诚然，他已见识过大卫在几路买卖上砍得下狠价；可在他看来，那多半是为了斗智的乐趣，不为那点实利。哈勒姆先生是位老练的马客，最大的乐子就在贩马换马；约翰很快发现，至少在那一方乡里，「马生意」上不择手段占上风，算轻罪——如果算罪的话——而寻常买卖里的诚信规矩，是不被指望来管这类交易的。
-
-有一回，大卫疑心约翰的观念受了点震动，对他说：「马生意同啥都不一样。一个人旁的样样笔直得像根线，可提起马，就是不说实话——就是说，不全说实话。俺同马贩子做马生意。他们个个当自己懂得不比俺少；俺看兴许真不比俺少。反正他们没学出别的来，机会也给足过他们了。要有谁上俺这儿来，自认对马一窍不通，想照实买，那据俺所知，他得到的就是照实的待遇。至少，俺知道的都告诉他。可那些自作聪明的宝贝蛋子，算计着要收拾老戴夫，那就各安天命，就这么回事。还有你记着，」大卫郑重其事地晃着食指，「不光是那路人。俺吃过的大亏，有两三回是教那些口碑载道的教友给的，比谁给的都狠。就说老珀金斯执事。教会的事务他顶热心；祷告、唱诗，犹太人都赛不过他；灵性的事上，产权状他念得从头到尾清清白白；可一到了马生意——你得起得比鸡早，不然他能把你连犬齿带皮剥了去。真的，先生！
-
-===Original===
-
-Scat my —﻿—﻿—! I believe the old critter *makes* hosses! But the deakin,” added David, “he, he, he, he! the deakin hain’t hardly spoke to me fer some consid’able time, the deakin hain’t. He, he, he!
-“Another thing,” he went on, “the’ ain’t no gamble like a hoss. You may think you know him through an’ through, an’ fust thing you know he’ll be cuttin’ up a lot o’ didos right out o’ nothin’. It stands to reason that sometimes you let a hoss go all on the square﻿—as you know him﻿—an’ the feller that gits him don’t know how to hitch him or treat him, an’ he acts like a diff’rent hoss, an’ the feller allows you swindled him. You see, hosses gits used to places an’ ways to a certain extent, an’ when they’re changed, why they’re apt to act diff’rent. Hosses don’t know but dreadful little, really. Talk about hoss sense﻿—wa’al, the’ ain’t no such thing.”
-Thus spoke David on the subject of his favorite pursuit and pastime, and John thought then that he could understand and condone some things he had seen and heard, at which at first he was inclined to look askance. But this matter of the Widow Cullom’s was a different thing, and as he realized that he was expected to play a part, though a small one, in it, his heart sank within him that he had so far cast his fortunes upon the good will of a man who could plan and carry out so heartless and cruel an undertaking as that which had been revealed to him that afternoon. He spent the evening in his room trying to read, but the widow’s affairs persistently thrust themselves upon his thoughts. All the unpleasant stories he had heard of David came to his mind, and he remembered with misgiving some things which at the time had seemed regular and right enough, but which took on a different color in the light in which he found himself recalling them. He debated with himself whether he should not decline to send Mrs. Cullom the notice as he had been instructed, and left it an open question when he went to bed.
-He wakened somewhat earlier than usual to find that the thermometer had gone up, and the barometer down. The air was full of a steady downpour, half snow, half rain, about the most disheartening combination which the worst climate in the world﻿—that of central New York﻿—can furnish.
-
-===Chinese===
-
-「去他的———！俺都疑心那老东西会*下*马驹子！不过执事嘛，」大卫又添一句，「嘿、嘿、嘿、嘿！执事有相当一阵子不大同俺说话了，执事是不大说了。嘿、嘿、嘿！
-
-「还有一样，」他接着说，「天底下没有哪样赌局赛得过马。你当你把它里外摸透，一转眼，它平白无故就给你耍一串花活。按理说，有时候你照实——照你对它的了解——放一匹马出去，得马那家伙不懂怎么套它、怎么待它，它就换了一副马样，那人就咬定你坑了他。你瞧，马对地方、对规矩，有一定的习惯；一换，行为就容易变。要说马懂什么——说实在的，马懂的那点东西少得可怜。什么『马的灵性』——这个嘛，压根没那回事。」
-
-关于他最钟爱的事业和消遣，大卫如是说；约翰当时觉得，自己见过的、听过的一些起初让他斜眼相看的事，如今可以理解、可以宽宥了。可卡勒姆寡妇这件事是另一码事；待他明白自己竟要在这事里充当一个角色——哪怕小小的角色——他的心沉了下去：自己竟把身家托付给了这样一个人的善意，一个能谋划、能施行那天下午向他摊开的这般狠毒营生的人。一晚上他待在屋里想读点书，寡妇的事却缠着念头不肯走。他听过的关于大卫的一切不愉快的故事全涌了上来；又有几件当时看着规规矩矩、并无不妥的事，如今在他重忆它们的光线里，变了颜色，让他不安。他同自己辩论：是不是该抗命，不把那纸通知发给卡勒姆太太；上床时，这问题还悬着。
-
-他醒得比平常略早，发现温度计升了，气压计降了。天空下着一场不紧不慢的雨雪各半，这大约是全世界最坏的气候——纽约州中部——所能端出的最败人兴致的一种搭配。
-
-===Original===
-
-He passed rather a busy day in the office in an atmosphere redolent of the unsavory odors raised by the proximity of wet boots and garments to the big cylinder stove outside the counter, a compound of stale smells from kitchen and stable.
-After the bank closed he dispatched Peleg Hopkins, the office boy, with the note for Mrs. Cullom. He had abandoned his half-formed intention to revolt, but had made the note not only as little peremptory as was compatible with a clear intimation of its purport as he understood it, but had yielded to a natural impulse in beginning it with an expression of personal regret﻿—a blunder which cost him no little chagrin in the outcome.
-Peleg Hopkins grumbled audibly when he was requested to build the fires on Christmas day, and expressed his opinion that “if there warn’t Bible agin workin’ on Chris’mus, the’ ’d ort ter be”; but when John opened the door of the bank that morning he found the temperature in comfortable contrast to the outside air. The weather had changed again, and a blinding snowstorm, accompanied by a buffeting gale from the northwest, made it almost impossible to see a path and to keep it. In the central part of the town some tentative efforts had been made to open walks, but these were apparent only as slight and tortuous depressions in the depths of snow. In the outskirts, the unfortunate pedestrian had to wade to the knees.
-As John went behind the counter his eye was at once caught by a small parcel lying on his desk, of white note paper, tied with a cotton string, which he found to be addressed, “Mr. John Lenox, Esq., Present,” and as he took it up it seemed heavy for its size.
-Opening it, he found a tiny stocking, knit of white wool, to which was pinned a piece of paper with the legend, “A Merry Christmas from Aunt Polly.” Out of the stocking fell a packet fastened with a rubber strap. Inside were five ten-dollar gold pieces and a slip of paper on which was written, “A Merry Christmas from Your Friend David Harum.” For a moment John’s face burned, and there was a curious smarting of the eyelids as he held the little stocking and its contents in his hand. Surely the hand that had written “Your Friend” on that scrap of paper could not be the hand of an oppressor of widows and orphans.
-
-===Chinese===
-
-这一天他在行里过得相当忙，空气里氤氲着一股湿靴湿衣凑在柜台外那台大圆筒炉边烘出来的浊味——厨房味同马厩味的陈年化合物。
-
-银行关门后，他差遣听差的男孩佩莱格·霍普金斯（Peleg Hopkins），把那张字条送给卡勒姆太太。那个半途而废的造反念头他放弃了；可他写那张字条，不但把它写得同「明白交代来意」这个底线所能兼容的程度一样委婉，还顺着一股天性的冲动，开头先写了一句自己心里的歉意——这个岔子，后来叫他懊恼不已。
-
-让他圣诞节生炉子，佩莱格·霍普金斯咕哝出声，还发表了意见：「要是圣经里没有一条反对圣诞做工的，就该添一条」；可圣诞早晨约翰推开关行的大门，发觉屋里气温同外头一比，舒坦得很。天又变了，一场雪暴卷着西北风劈头盖脸，想看清道、想踩住道，都几乎不能。镇中心有几段试开的步道，可它们只在深雪里显出一道浅浅的、七拐八弯的凹痕。到了镇子外缘，倒霉的行人只好趙雪，深及膝盖。
-
-约翰绕进柜台，一眼就被桌上一个小包裹勾住：白信纸包的，棉线捆着，封皮写着「约翰·伦诺克斯先生台启」；一上手，就那点大小来说，沉得出奇。
-
-拆开，是只小小的袜子，白毛线织的，别着一张纸条，题着：「波莉姨妈贺圣诞」。袜子里掉出一个皮筋箍着的小包。里头是五枚十元金币，还有一张纸条，写着：「你的朋友大卫·哈勒姆，贺圣诞」。有一瞬，约翰的脸发烧，捏着那只小袜子和它的内容，眼皮奇异地刺痛。在那张纸片上写下「你的朋友」的手，断不会同时是欺压寡妇孤儿的手。
-
-===Original===
-
-“This,” said John to himself, “is what he meant when ‘he supposed it wouldn’t take me long to find out what was in my stocking.’ ”
----
-The door opened and a blast and whirl of wind and snow rushed in, ushering the tall, bent form of the Widow Cullom. The drive of the wind was so strong that John vaulted over the low cash counter to push the door shut again. The poor woman was white with snow from the front of her old worsted hood to the bottom of her ragged skirt.
-“You are Mrs. Cullom?” said John. “Wait a moment till I brush off the snow, and then come to the fire in the back room. Mr. Harum will be in directly, I expect.”
-“Be I much late?” she asked. “I made ’s much haste ’s I could. It don’t appear to me ’s if I ever see a blusteriner day, ’n I ain’t as strong as I used to be. Seemed as if I never would git here.”
-“Oh, no,” said John, as he established her before the glowing grate of the Franklin stove in the bank parlor, “not at all. Mr. Harum has not come in himself yet. Shall you mind if I excuse myself a moment while you make yourself as comfortable as possible?” She did not apparently hear him. She was trembling from head to foot with cold and fatigue and nervous excitement. Her dress was soaked to the knees, and as she sat down and put up her feet to the fire John saw a bit of a thin cotton stocking and her deplorable shoes, almost in a state of pulp. A snow-obliterated path led from the back door of the office to David’s house, and John snatched his hat and started for it on a run. As he stamped off some of the snow on the veranda the door was opened for him by Mrs. Bixbee. “Lord sakes!” she exclaimed. “What on earth be you cavortin’ ’round for such a mornin’ ’s this without no overcoat, an’ on a dead run? What’s the matter?”
-“Nothing serious,” he answered, “but I’m in a great hurry. Old Mrs. Cullom has walked up from her house to the office, and she is wet through and almost perished. I thought you’d send her some dry shoes and stockings, and an old shawl or blanket to keep her wet skirt off her knees, and a drop of whisky or something. She’s all of a tremble, and I’m afraid she will have a chill.”
-“Certain! certain!” said the kind creature, and she bustled out of the room, returning in a minute or two with an armful of comforts. “There’s a pair of bedroom slips lined with lamb’s wool, an’ a pair of woolen stockin’s, an’ a blanket shawl.
-
-===Chinese===
-
-「这个，」约翰自语，「就是他那句『想必用不了多久你就会知道袜子里装了什么』的意思。」
-
----
-
-门开了，一股风雪灌进来，送进卡勒姆寡妇那高高偊偊的身影。风势太猛，约翰翻过低低的出纳柜，把门重新顶上。那可怜的女人，从旧绒线兜帽的前脸到破裙子的底边，一身雪白。
-
-「您是卡勒姆太太吧？」约翰说。「等等，我先给您掸掸雪，再请到里间炉边坐。哈勒姆先生想必就来。」
-
-「俺迟得狠不？」她问。「能赶的俺都赶了。俺瞅着，这么撒野的天，俺活这么大没见过；俺也不比从前硬朗了。一路上只当走不到头。」
-
-「不迟，一点也不。」约翰说着，把她安置在银行客厅那座烧得通红的富兰克林炉前。「哈勒姆先生自己还没到。您先怎么舒坦怎么待着，容我告退片刻，您介意吗？」她显然没听见。她从头到脚地抖——冻的，乏的，还有神经的激动。裙裾湿到膝盖，她坐下把脚伸向炉火时，约翰看见一小截薄棉袜，和那双惨不忍睹的鞋——几乎泡成了烂泥。行里后门通往大卫家的小径已被雪抹平，约翰抓起帽子一路跑了过去。他在廊下跺掉些雪，门开了，是比克斯比太太。「老天爷！」她嚷。「这么个早晨，你连大衣都不穿，还一路狂奔，疯什么？出什么事了？」
-
-「没大事，」他答，「就是十万火急。卡勒姆老太太从她家一路走到行里，浑身湿透，人快冻僵了。我想请您给她捎双干鞋干袜，再拿条旧披肩或毯子，把她湿裙子同膝盖隔开，再滴点威士忌什么的。她整个人抖成一片，我怕她要发寒。」
-
-「这就办！这就办！」这善良人说，风风火火出了屋，一两分钟抱回来一怀的暖和物。「这是一双羔羊毛衬里的拖鞋，一双毛线袜，一条毯披肩。
-
-===Original===
-
-This here petticut, ’tain’t what ye’d call bran’ new, but it’s warm and comf’table, an’ I don’t believe she’s got much of anythin’ on ’ceptin’ her dress, an’ I’ll git ye the whisky, but”﻿—here she looked deprecatingly at John﻿—“it ain’t gen’ally known ’t we keep the stuff in the house. I don’t know as it’s right, but though David don’t hardly ever touch it he will have it in the house.”
-“Oh,” said John, laughing, “you may trust my discretion, and we’ll swear Mrs. Cullom to secrecy.”
-“Wa’al, all right,” said Mrs. Bixbee, joining in the laugh as she brought the bottle; “jest a minute till I make a passel of the things to keep the snow out. There, now, I guess you’re fixed, an’ you kin hurry back ’fore she ketches a chill.”
-“Thanks very much,” said John as he started away. “I have something to say to you besides ‘Merry Christmas,’ but I must wait till another time.”
-When John got back to the office David had just preceded him.
-“Wa’al, wa’al,” he was saying, “but you be in a putty consid’able state. Hullo, John! what you got there? Wa’al, you air the stuff! Slips, blanket-shawl, petticut, stockin’s﻿—wa’al, you an’ Polly ben puttin’ your heads together, I guess. What’s that? Whisky! Wa’al, scat my —﻿—﻿—! I didn’t s’pose wild hosses would have drawed it out o’ Polly to let on the’ was any in the house, much less to fetch it out. Jest the thing! Oh, yes ye are, Mis’ Cullom﻿—jest a mouthful with water,” taking the glass from John, “jest a spoonful to git your blood a-goin’, an’ then Mr. Lenox an’ me’ll go into the front room while you make yourself comf’table.”
-“Consarn it all!” exclaimed Mr. Harum as they stood leaning against the teller’s counter, facing the street, “I didn’t cal’late to have Mis’ Cullom hoof it up here the way she done. When I see what kind of a day it was I went out to the barn to have the cutter hitched an’ send for her, an’ I found ev’rythin’ topsy-turvy. That dum’d uneasy sorril colt had got cast in the stall, an’ I ben fussin’ with him ever since. I clean forgot all ’bout Mis’ Cullom till jest now.”
-“Is the colt much injured?” John asked.
-“Wa’al, he won’t trot a twenty gait in some time, I reckon,” replied David. “He’s wrenched his shoulder some, an’ mebbe strained his inside. Don’t seem to take no int’rist in his feed, an’ that’s a bad sign. Consarn a hoss, anyhow! If they’re wuth anythin’ they’re more bother ’n a teethin’ baby.
-
-===Chinese===
-
-「这条衬裙，说新算不上新，可它暖和、舒坦；俺看她除了那身裙子，里头八成没多少货色了。威士忌俺这就去拿，不过」——说到这儿她朝约翰投来劝阻的一眼——「家里存着这物件，一般没人知道。对不对俺说不上；大卫自己虽然几乎不沾，可他非要家里备着。」
-
-「哦，」约翰笑道，「我的嘴您放得了心，回头再叫卡勒姆太太也起个誓。」
-
-「这个嘛，成。」比克斯比太太说，取酒瓶来时也跟着笑；「稍等，俺把这一摊打个包，别灌雪。好了，齐了；你赶紧回去，趁她还没发寒。」
-
-「多谢。」约翰临走说。「除了『圣诞快乐』，我还有话要对您说——只好留到下回了。」
-
-约翰回到行里时，大卫刚比他早一步到。
-
-「这个嘛，这个嘛，」他正说着，「你这可真成了个了不起的人物了。哟，约翰！你抱的什么？嚯，好家伙！拖鞋、毯披肩、衬裙、袜子——这个嘛，你同波莉碰过头了吧，俺猜。那是什么？威士忌！嚯，去他的———！俺原当野马也拖不出波莉的口风、认家里有这玩意儿，更别说抱出来了。正合适！哦，喝得喝得，卡勒姆太太——兑水，一小口，」他从约翰手里接过杯子，「一小勺，让血走起来；完了伦诺克斯先生同俺去前屋，您自管舒坦。」
-
-「真是糟心！」两人倚着出纳柜、面朝大街站着，哈勒姆先生叹道，「俺没算到卡勒姆太太会靠两条腿走上这一趟。一看今天这天气，俺就去马房叫套雪橇去接她，结果里头翻了天。那匹该死的闹腾沙毛驹在栏里打了个滚卡住了，俺伺候它伺候到这会儿。卡勒姆太太的事，俺忘了个干净，刚才才想起来。」
-
-「驹子伤得重不重？」约翰问。
-
-「这个嘛，一时半会儿，二十节的步子它是迈不出来了，俺瞅。」大卫答。「肩膀拧了些，里头兴许也伤了。草料它瞧着不香——这不是好兆头。唉，这马！但凡值点钱的，比出牙的娃娃还磨人。
-
-===Original===
-
-Alwus some dum thing ailin’ ’em, an’ I took consid’able stock in that colt too,” he added regretfully, “an’ I could ’a’ got putty near what I was askin’ fer him last week, an’ putty near what he was wuth, an’ I’ve noticed that most gen’ally alwus when I let a good offer go like that, some cussed thing happens to the hoss. It ain’t a bad idee, in the hoss bus’nis anyway, to be willin’ to let the other feller make a dollar once ’n a while.”
-After that aphorism they waited in silence for a few minutes, and then David called out over his shoulder, “How be you gettin’ along, Mis’ Cullom?”
-“I guess I’m fixed,” she answered, and David walked slowly back into the parlor, leaving John in the front office. He was annoyed to realize that in the bustle over Mrs. Cullom and what followed, he had forgotten to acknowledge the Christmas gift; but, hoping that Mr. Harum had been equally oblivious, promised himself to repair the omission later on. He would have preferred to go out and leave the two to settle their affair without witness or hearer, but his employer, who, as he had found, usually had a reason for his actions, had explicitly requested him to remain, and he had no choice. He perched himself upon one of the office stools and composed himself to await the conclusion of the affair.
-
-===Chinese===
-
-「身上总有哪件该死的毛病。那匹驹子俺原本也上了心，」他惋惜地添一句，「上礼拜，俺差点就按俺要的价出了手——差不多就是它值的价；可俺留意到一条，十有八九，这样的好价一放走，马身上就要出点遭瘟的事。所以说，做马生意，肯时不时让对面那主儿挣一块，不算坏主意。」
-
-这条格言之后，两人默等了几分钟；随后大卫回头喊：「弄得咋样了，卡勒姆太太？」
-
-「齐了，俺瞅。」她答；大卫慢慢踱回客厅，把约翰留在前头营业室。他懊恼地发觉，忙乱卡勒姆太太这一场、连同其后种种，他竟忘了谢那份圣诞礼；不过他巴望哈勒姆先生同样没留神，暗自许愿回头补上。他本想出去，让两位无人旁观无人旁听地了结他们的事；可东家——他已领教过，此人行事向来有名堂——明明白白要他留下，他别无选择。他在一张柜台圆凳上坐定，安下心等这桩事的结局。
-
-## XX / 二十
-===Original===
-
-The widow was looking at David with shining eyes and devouring his words. All the years of trouble and sorrow and privation were wiped out, and she was back in the days of her girlhood. Ah, yes! how well she remembered him as he looked that very day﻿—so handsome, so splendidly dressed, so debonair; and how proud she had been to sit by his side that night, observed and envied of all the village girls.
-“I ain’t goin’ to go over the hull show,” proceeded David, “well ’s I remember it. The’ didn’t nothin’ git away from me that afternoon, an’ once I come near to stickin’ a piece o’ gingerbread into my ear ’stid o’ my mouth. I had my ten-cent piece that Billy P. give me, but he wouldn’t let me buy nothin’; an’ when the gingerbread man come along he says, ‘Air ye hungry, Dave? (I’d told him my name), air ye hungry?’ Wa’al, I was a growin’ boy, an’ I was hungry putty much all the time. He bought two big squares an’ gin me one, an’ when I’d swallered it, he says, ‘Guess you better tackle this one too,’ he says, ‘I’ve dined.’ I didn’t exac’ly know what ‘dined’ meant, but﻿—he, he, he, he!﻿—I tackled it,” and David smacked his lips in memory.
-“Wa’al,” he went on, “we done the hull programmy﻿—gingerbread, lemonade﻿—*pink* lemonade, an’ he took some o’ that﻿—popcorn, peanuts, pep’mint candy, cin’mun candy﻿—scat my —﻿—﻿—! an’ he payin’ fer ev’rythin’﻿—I thought he was jest made o’ money! An’ I remember how we talked about all the doin’s; the ridin’, an’ jumpin’, an’ summersettin’, an’ all﻿—fer he’d got all the shyniss out of me for the time﻿—an’ once I looked up at him, an’ he looked down at me with that curious look in his eyes an’ put his hand on my shoulder. Wa’al, now, I tell ye, I had a queer, crinkly feelin’ go up an’ down my back, an’ I like to up an’ cried.”
-“Dave,” said the widow, “I kin see you two as if you was settin’ there front of me. He was alwus like that. Oh, my! Oh, my! David,” she added solemnly, while two tears rolled slowly down her wrinkled face, “we lived together, husban’ an’ wife, fer seven year, an’ he never give me a cross word.”
-“I don’t doubt it a mossel,” said David simply, leaning over and poking the fire, which operation kept his face out of her sight and was prolonged rather unduly.
-
-===Chinese===
-
-寡妇眼睛发亮地望着大卫，一个字一个字地吞。多年的愁苦与匮乏一扫而空，她回到了做姑娘的日子。啊，是！那一天他的模样她记得多清楚——那样俊，那样一身好衣裳，那样倜傥；那天夜里坐在他身边，受全村姑娘的注视与眼红，她多骄傲。
-「整场戏我不从头讲了，」大卫接着说，「虽说我都记得。那天下午什么也没从我眼皮底下溜掉；有一回我险些把一块姜饼塞进耳朵里，没塞进嘴。比利·P.给我的那枚一毛的银毫子我揣着；他什么都不让我买；卖姜饼的过来，他说：『饿不饿，戴夫？』（我的名字我告诉过他）『饿不饿？』这个嘛，我是半大孩子，差不多永远饿着。他买了两大方，给我一方；我咽下去，他说：『这块你也对付了吧，』他说，『我用过饭了。』『用过饭』是什么意思我不很懂，可是——嘿，嘿，嘿，嘿！——我对付了。」大卫咂着嘴回味。
-「这个嘛，」他接着说，「全套节目我们走了一遍——姜饼，柠檬水——*粉红*的柠檬水，这个他也喝了几口——爆米花，花生，薄荷糖，桂皮糖——见了个鬼——！样样他付钱——我当他整个人是钱做的！我还记得我们聊那一切的名堂：骑马呀，钻圈呀，翻筋斗呀——他一时把我身上的怕生全收走了——有一回我抬头看他，他低头看我，眼睛里那副说不出的神气，一只手搭上我的肩。这个嘛，我告诉你，一股说不清的麻酥酥顺着我的脊梁骨爬上爬下，我险些哭出来。」
-「戴夫，」寡妇说，「你们两个，就像坐在我眼前一样。他一贯是这个样子。哦，天哪！哦，天哪！大卫，」她庄严地添一句，两行泪慢慢滚下她打皱的脸，「我们做夫妻做了七年，他没同我说过一句重话。」
-「我一星半点也不疑心，」大卫简单地说，俯身捅了捅炉火；这一操作把他的脸挪出了她的视线，且拖得略嫌过长。
-
-===Original===
-
-Finally he straightened up and, blowing his nose as it were a trumpet, said:
-“Wa’al, the cirkis fin’ly come to an end, an’ the crowd hustled to git out ’s if they was afraid the tent ’d come down on ’em. I got kind o’ mixed up in ’em, an’ somebody tried to git my tin pail, or I thought he did, an’ the upshot was that I lost sight o’ Billy P., an’ couldn’t make out to ketch a glimpse of him nowhere. An’ *then* I kind o’ come down to earth, kerchug! It was five o’clock, an’ I had better ’n four mile to walk﻿—mostly up hill﻿—an’ if I knowed anything ’bout the old man, an’ I thought I *did*, I had the all-firedist lickin’ ahead of me ’t I’d ever got, an’ that was sayin’ a good deal. But, boy ’s I was, I had grit enough to allow ’twas wuth it, an’ off I put.”
-“Did he lick ye much?” inqured Mrs. Cullom anxiously.
-“Wa’al,” replied David, “he done his best. He was layin’ fer me when I struck the front gate﻿—I knowed it wa’n’t no use to try the back door, an’ he took me by the ear﻿—most pulled it off﻿—an’ marched me off to the barn shed without a word. I never see him so mad. Seemed like he couldn’t speak fer a while, but fin’ly he says, ‘Where you ben all day?’
-“ ‘Down t’ the village,’ I says.
-“ ‘What you ben up to down there?’ he says.
-“ ‘Went to the cirkis,’ I says, thinkin’ I might ’s well make a clean breast on’t.
-“ ‘Where ’d you git the money?’ he says.
-“ ‘Mr. Cullom took me,’ I says.
-“ ‘You lie,’ he says. ‘You stole the money somewheres, an’ I’ll trounce it out of ye, if I kill ye,’ he says.
-“Wa’al,” said David, twisting his shoulders in recollection, “I won’t harrer up your feelin’s. ’S I told you, he done his best. I was willin’ to quit long ’fore he was. Fact was, he overdone it a little, an’ he had to throw water in my face ’fore he got through; an’ he done that as thorough as the other thing. I was somethin’ like a chickin jest out o’ the cistern. I crawled off to bed the best I could, but I didn’t lay on my back fer a good spell, I c’n tell ye.”
-“You poor little critter,” exclaimed Mrs. Cullom sympathetically. “You poor little critter!”
-“ ’Twas more’n wuth it, Mis’ Cullom,” said David emphatically. “I’d had the most enjoy’ble day, I might say the only enjoy’ble day, ’t I’d ever had in my hull life, an’ I hain’t never fergot it. I got over the lickin’ in course of time, but I’ve ben enjoyin’ that cirkis fer forty year.
-
-===Chinese===
-
-末了他直起身，像吹号似的擤了鼻子，说：
-「这个嘛，马戏到底散了场，人群挤着往外涌，仿佛怕大棚塌下来砸着。我夹在人堆里，有人想抢我的白铁桶——反正我当他是——结果是我把比利·P.挤丢了，哪儿也瞅不见他一眼。*这一下*我才落回地上，扑通！五点了，还有四英里上下要走——多半是上坡——照我对老头子的了解——我当自己*了解*——前头等着我的是这辈子顶厉害的一顿打，而这话的分量不轻。可是，孩子归孩子，我那点胆气够我认定：值。撒腿就走。」
-「他狠狠打了你？」卡洛姆太太焦急地问。
-「这个嘛，」大卫答，「他尽力了。我一进前门他就候着——后门我知趣没试——他揪住我耳朵——差点揪下来——一言不发，把我押到牲口棚棚子里。我从没见他火成那样。像有一阵子说不出话；末了他说：『一天在哪儿来？』
-「『下村里去了，』我说。
-「『下去干什么了？』他说。
-「『看马戏了，』我说，想着索性和盘托出。
-「『钱哪儿来的？』他说。
-「『卡洛姆先生带我去的，』我说。
-「『你撒谎，』他说。『钱是你哪儿偷的；今天不打出来，我把你打死，』他说。」
-「这个嘛，」大卫回想得肩膀直拧，「我就不搅你的心了。说了，他尽力了；他还没尽兴我先服了。实情是，他打得过了点，末了还得往我脸上泼水才收场；泼也泼得同打一样彻底。我活像刚从水缸里捞出来的一只鸡。我连滚带爬上了床；好一阵子没法仰着躺，我告诉你。」
-「你这可怜的小家伙，」卡洛姆太太满心怜惜地喊。「你这可怜的小家伙！」
-「值，大大地值，卡洛姆太太，」大卫加重语气说。「我过了顶快活的一天——可以说，一辈子就快活了那一天——我永远没忘。那顿打，慢慢也就好了；那场马戏，我享用了四十年。
-
-===Original===
-
-The’ wa’n’t but one thing to hender, an’ that’s this, that I hain’t never ben able to remember﻿—an’ to this day I lay awake nights tryin’ to﻿—that I said ‘Thank ye’ to Billy P., an’ I never seen him after that day.”
-“How’s that?” asked Mrs. Cullom.
-“Wa’al,” was the reply, “that day was the turnin’ point with me. The next night I lit out with what duds I c’d git together, an’ as much grub ’s I could pack in that tin pail; an’ the next time I see the old house on Buxton Hill the’ hadn’t ben no Harums in it fer years.”
-Here David rose from his chair, yawned and stretched himself, and stood with his back to the fire. The widow looked up anxiously into his face. “Is that all?” she asked after a while.
-“Wa’al, it is an’ it ain’t. I’ve got through yarnin’ about Dave Harum at any rate, an’ mebbe we’d better have a little confab on your matters, seein’ ’t I’ve got you ’way up here such a mornin’ ’s this. I gen’ally do bus’nis fust an’ talkin’ afterward,” he added, “but I kind o’ got to goin’ an’ kept on this time.”
-He put his hand into the breast pocket of his coat and took out three papers, which he shuffled in review as if to verify their identity, and then held them in one hand, tapping them softly upon the palm of the other, as if at a loss how to begin. The widow sat with her eyes fastened upon the papers, trembling with nervous apprehension. Presently he broke the silence.
-“About this here morgidge o’ your’n,” he said, “I sent ye word that I wanted to close the matter up, an’ seein’ ’t you’re here an’ come fer that purpose, I guess we’d better make a job on’t. The’ ain’t no time like the present, as the sayin’ is.”
-“I s’pose it’ll hev to be as you say,” said the widow in a shaking voice.
-“Mis’ Cullom,” said David solemnly, “*you* know, an’ I know, that I’ve got the repitation of bein’ a hard, graspin’, schemin’ man. Mebbe I be. Mebbe I’ve ben hard done by all my hull life, an’ have had to be; an’ mebbe, now ’t I’ve got ahead some, it’s got to be second nature, an’ I can’t seem to help it. ‘Bus’nis is bus’nis’ ain’t part of the golden rule, I allow, but the way it gen’ally runs, fur ’s I’ve found out, is, ‘Do unto the other feller the way he’d like to do unto you, an’ do it fust.’
-
-===Chinese===
-
-只有一样碍事：我始终想不起来——到今天我还夜里睁着眼想——那天我对比利·P.说过『谢谢』没有；还有，打那天起，我再没见过他。」
-「怎么会？」卡洛姆太太问。
-「这个嘛，」回答是，「那一天是我一生的转折点。第二夜我就收拾起凑得拢的破烂，连同白铁桶里塞得下的干粮，跑了；等我再见巴克斯顿山上那所老屋，里头的哈勒姆一家已经走空多年了。」
-说到这里，大卫从椅子里起身，打个呵欠，伸个懒腰，背朝炉火站着。寡妇焦灼地仰起脸。「就这些？」过了一阵她问。
-「这个嘛，是，也不是。戴夫·哈勒姆的闲篇儿，横竖讲完了；这样的大清早，我把您请到这么老高的地方来，咱们还是谈谈您那桩事的好。我平日的规矩，先办正事，后说话，」他添一句，「这一回不知怎么讲上了头，就没收住。」
-他把手伸进上衣胸袋，掏出三张纸，一张张翻检，像验明正身，随后拢在一只手里，拿另一只手掌轻轻拍着，像不知从何开口。寡妇坐着，两眼钉在那几张纸上，紧张得直抖。过了片刻他打破沉默。
-「您这笔抵押，」他说，「我捎话说要了结；您既然来了，又是为这个来的，咱们干脆办了吧。常言道，趁热打铁。」
-「我想，只有照您说的办了，」寡妇声音发颤地说。
-「卡洛姆太太，」大卫郑重地说，「*您*知道，我也知道：我的名声，是个又狠、又贪、又奸的人。兴许我是。兴许我这辈子一直叫人狠着待，不得不狠；兴许如今我稍稍起来了，狠成了第二天性，改也改不掉。『生意是生意』不算金律里的一条，我认账；可照我查明的，这世道的通行跑法是：『对方想怎么对付你，你就先怎么对付他——而且抢先一步。』
-
-===Original===
-
-But, if you want to keep this thing a-runnin’ as it’s goin’ on now fer a spell longer, say one year, or two, or even three, you may, only I’ve got somethin’ to say to ye ’fore ye elect.”
-“Wa’al,” said the poor woman, “I expect it ’d only be pilin’ up wrath agin’ the day o’ wrath. I can’t pay the int’rist now without starvin’, an’ I hain’t got no one to bid in the prop’ty fer me if it was to be sold.”
-“Mis’ Cullom,” said David, “I said I’d got somethin’ more to tell ye, an’ if, when I git through, you don’t think I’ve treated you right, includin’ this mornin’s confab, I hope you’ll fergive me. It’s this, an’ I’m the only person livin’ that ’s knowin’ to it, an’ in fact I may say that I’m the only person that ever was really knowin’ to it. It was before you was married, an’ I’m sure he never told ye, fer I don’t doubt he fergot all about it, but your husband, Billy P. Cullom, that was, made a small investment once on a time, yes, ma’am, he did, an’ in his kind of careless way it jes’ slipped his mind. The amount of cap’tal he put in wa’n’t large, but the rate of int’rist was uncommon high. Now, he never drawed no dividends on’t, an’ they’ve ben ’cumulatin’ fer forty year, more or less, at compound int’rist.”
-The widow started forward, as if to rise from her seat. David put his hand out gently and said, “Jest a minute, Mis’ Cullom, jest a minute, till I git through. Part o’ that cap’tal,” he resumed, “consistin’ of a quarter an’ some odd cents, was invested in the cirkis bus’nis, an’ the rest on’t﻿—the cap’tal, an’ all the cash cap’tal that I started in bus’nis with﻿—was the ten cents your husband give me that day, an’ here,” said David, striking the papers in his left hand with the back of his right, “*here* is the *dividends*! This here second morgidge, not bein’ on record, may jest as well go onto the fire﻿—it’s gettin’ low﻿—an’ here’s a satisfaction piece which I’m goin’ to execute now, that’ll clear the thousan’ dollar one. Come in here, John,” he called out.
-The widow stared at David for a moment speechless, but as the significance of his words dawned upon her, the blood flushed darkly in her face. She sprang to her feet and, throwing up her arms, cried out: “My Lord! My Lord! Dave! Dave Harum! Is it true?﻿—tell me it’s true! You ain’t foolin’ me, air ye, Dave?
-
-===Chinese===
-
-不过，这东西您要愿意照现在这样再让它跑一阵——一年，两年，甚至三年——也可以；只是您选定之前，我还有话对您说。」
-「嗯，」可怜的女人说，「我料着不过是把忿怒越积越多，积到忿怒的日子。如今这利息，不饿死我付不出；真要拍卖，也没有人替我出价。」
-「卡洛姆太太，」大卫说，「我说我还有话，等我讲完，您要觉得我待您不地道——连今儿早晨这场闲谈一并算上——望您包涵。是这样：这件事的底细，如今活着的只有我一个人知道；说实在的，从来真知底细的，也只有我一个。那是您出阁以前的事，我拿得准他从没对您讲过——我不疑心他忘了个精光——您丈夫，已故的比利·P·卡洛姆，早年做过一笔小小的投资。是，太太，真做过；他那人粗心大意，转身就忘了。投的本钱不大；利息却高得离奇。他一文红利也没支取；利滚利，四十年上下，一直滚到今天。」
-寡妇猛地朝前一挺，像要离座。大卫轻轻伸手：「稍待，卡洛姆太太，稍待，容我讲完。那笔本钱，」他接下去，「一部分——两毛五分带几个零头——投在马戏那行上；其余的——连同我起家做生意时的全部现钱本钱——就是您丈夫那天给我的那一毛。喏，」大卫右手背敲着左手的纸，「喏，这就是*红利*！这张第二抵押，没上过登记，进火正好——火也矮了；这里是清偿文书，我这就签，签了那一千块的也就清了。进来吧，约翰，」他朝外喊。
-寡妇瞪着大卫，一时说不出话；可他那番话的意思一透进她心里，血就浓浓地涌上她的脸。她一跃而起，双臂高举，喊：「我的主！我的主！戴夫！戴夫·哈勒姆！是真的吗？——告诉我真的是！你不是哄我吧，戴夫？
-
-===Original===
-
-You wouldn’t fool a poor old woman that never done ye no harm, nor said a mean word agin ye, would ye? Is it true? an’ is my place clear? an’ I don’t owe nobody anythin’﻿—I mean, no money? Tell it agin. Oh, tell it agin! Oh, Dave! it’s too good to be true! Oh! Oh! Oh, *my*! an’ here I be cryin’ like a great baby, an’, an’ ”﻿—fumbling in her pocket﻿—“I do believe I hain’t got no hank’chif﻿—Oh, thank ye,” to John; “I’ll do it up an’ send it back to-morrer. Oh, what made ye do it, Dave?”
-“Set right down an’ take it easy, Mis’ Cullom,” said David soothingly, putting his hands on her shoulders and gently pushing her back into her chair. “Set right down an’ take it easy.﻿—Yes,” to John, “I acknowledge that I signed that.”
-He turned to the widow, who sat wiping her eyes with John’s handkerchief.
-“Yes, ma’am,” he said. “It’s as true as anythin’ kin be. I wouldn’t no more fool ye, ye know I wouldn’t, don’t ye? than I’d﻿—jerk a hoss,” he asseverated. “Your place is clear now, an’ by this time to-morro’ the’ won’t be the scratch of a pen agin it. I’ll send the satisfaction over fer record fust thing in the mornin’.”
-“But, Dave,” protested the widow, “I s’pose ye know what you’re doin’﻿—?”
-“Yes,” he interposed, “I cal’late I do, putty near. You ast me why I done it, an’ I’ll tell ye if ye want to know. I’m payin’ off an old score, an’ gettin’ off cheap, too. That’s what I’m doin’! I thought I’d hinted up to it putty plain, seein’ ’t I’ve talked till my jaws ache; but I’ll sum it up to ye if you like.”
-He stood with his feet aggressively wide apart, one hand in his trousers pocket, and holding in the other the “morgidge,” which he waved from time to time in emphasis.
-“You c’n estimate, I reckon,” he began, “what kind of a bringin’-up I had, an’ what a poor, mis’able, God-fersaken, scairt-to-death little forlorn critter I was; put upon, an’ snubbed, an’ jawed at till I’d come to believe myself﻿—what was rubbed into me the hull time﻿—that I was the most all-’round no-account animul that was ever made out o’ dust, an’ wa’n’t ever likely to be no diff’rent. Lookin’ back, it seems to me that﻿—exceptin’ of Polly﻿—I never had a kind word said to me, nor a day’s fun. Your husband, Billy P. Cullom, was the fust man that ever treated me human up to that time. He give me the only enjoy’ble time ’t I’d ever had, an’ I don’t know ’t anythin’ ’s ever equaled it since.
-
-===Chinese===
-
-你总不肯哄一个从没害过你、也没说过你一句坏话的穷老婆子吧，肯不肯？是真的吗？我的地净了？我谁也不欠了——我是说，不欠钱了？再说一遍。哦，再说一遍！哦，戴夫！这好得不像真的！哦！哦！哦，*天*哪！瞧我哭得像个大娃娃，还，还，」——她往口袋里摸——「我准是一块手帕也没带——哦，谢谢，」对约翰说；「我洗好了明天送还。哦，戴夫，你这是图什么呀？」
-「坐下，稳稳坐下，卡洛姆太太，」大卫安抚她说，两手按住她的肩，轻轻把她送回椅子里。「坐下，稳稳坐下。——是，」对约翰说，「这张是我签的，我认。」
-他转向还在拿约翰的手帕抹眼睛的寡妇。
-「是，太太，」他说，「千真万确，真得不能再真。我绝不哄您——您知道我不会，对不对？——哄您，好比，好比坑一匹马。」他声明。「您的地如今净了；到明天这时候，上头连一笔画的道道都没有了。清偿文书明早头一件事，我送去登记。」
-「可是戴夫，」寡妇拦道，「你自己知道你在干什么吧——？」
-「知道，」他插进来，「我算知道，差不离。您问我图什么；想知道我就告诉您。我在还一笔旧账，还占了大便宜。我干的就是这个！我当自己已经讲得够明白了——讲到腮帮子发酸；不过您乐意，我再给您归拢归拢。」
-他两脚气势汹汹地分开站着，一只手插在裤袋里，另一只手举着那张「抵押」，不时挥一挥加重语气。
-「我受的什么教养，我当年是个怎样可怜、可卑、老天不收、吓得半死的小瘪三，您想也想得出：又欺又骂又数落，数落到我自己都信了——他们一天到晚往我身上揉的就是这个——信自己是上帝造出来顶没出息的一头畜生，永远变不出第二种样子。如今回头看，除了波莉，没人对我说过一句好话，也没让我快活过一天。您丈夫，比利·P·卡洛姆，是头一个把我当人待的人。他把惟一快活的一天给了我自己——后来有什么比得上它的，我也不知道。
-
-===Original===
-
-He spent money on me, an’ he give me money to spend﻿—that had never had a cent to call my own﻿—*an’*, Mis’ Cullom, he took me by the hand, an’ he talked to me, an’ he gin me the fust notion ’t I’d ever had that mebbe I wa’n’t only the scum o’ the earth, as I’d ben teached to believe. I told ye that that day was the turnin’ point of my life. Wa’al, it wa’n’t the lickin’ I got, though that had somethin’ to do with it, but I’d never have had the spunk to run away’s I did if it hadn’t ben for the heartenin’ Billy P. gin me, an’ never knowed it, an’ never knowed it,” he repeated mournfully. “I alwus allowed to pay some o’ that debt back to him, but seein’ ’s I can’t do that, Mis’ Cullom, I’m glad an’ thankful to pay it to his widdo’.”
-“Mebbe he knows, Dave,” said Mrs. Cullom softly.
-“Mebbe he does,” assented David in a low voice.
-Neither spoke for a time, and then the widow said: “David, I can’t thank ye ’s I ought ter﻿—I don’t know how﻿—but I’ll pray for ye night an’ mornin’ ’s long ’s I got breath. An’, Dave,” she added humbly, “I want to take back what I said about the Lord’s providin’.”
-She sat a moment, lost in her thoughts, and then exclaimed, “Oh, it don’t seem ’s if I c’d wait to write to Charley!”
-“I’ve wrote to Charley,” said David, “an’ told him to sell out there an’ come home, an’ to draw on me fer any balance he needed to move him. I’ve got somethin’ in my eye that’ll be easier an’ better payin’ than fightin’ grasshoppers an’ drought in Kansas.”
-“Dave Harum!” cried the widow, rising to her feet, “you ought to ’a’ ben a king!”
-“Wa’al,” said David with a grin, “I don’t know much about the kingin’ bus’nis, but I guess a cloth cap ’n’ a hoss whip ’s more ’n my line than a crown an’ scepter. An’ now,” he added, “ ’s we’ve got through ’th our bus’nis, s’pose you step over to the house an’ see Polly. She’s expectin’ on ye to dinner. Oh, yes,” replying to the look of deprecation in her face as she viewed her shabby frock, “you an’ Polly c’n prink up some if you want to, but we can’t take ‘No’ fer an answer Chris’mus day, clo’es or no clo’es.”
-“I’d really like ter,” said Mrs. Cullom.
-“All right then,” said David cheerfully. “The path is swep’ by this time, I guess, an’ I’ll see ye later. Oh, by the way,” he exclaimed, “the’s somethin’ I fergot.
-
-===Chinese===
-
-他在我身上花钱，还给我钱让我花——我一个子儿也没自己拥有过——*还有*，卡洛姆太太，他攢住我的手，同我说话，头一回叫我起了个念头：兴许我不光是人家教我信的那层地皮上的浮土。我同您说，那一天是我一生的转折。这个嘛，转折不在挨的那顿打——打也有一份功劳——可若不是比利·P.那一次不知不受给我的胆，我横不下心逃出来；他到死也不知道，到死也不知道，」他凄凄地重复。「那笔账，我一直打算还他几分；既然还不到他本人手里，卡洛姆太太，能还给他遗下的寡妇，我高兴，我感激。」
-「兴许他知道呢，戴夫，」卡洛姆太太柔声说。
-「兴许知道，」大卫低声应道。
-两人静了一阵；随后寡妇说：「大卫，谢也谢不到份上——我不会谢——可我要为你祷告，早一遭晚一遭，只要我还有一口气。还有，戴夫，」她谦卑地添一句，「我先前说『上主有预备』那些话，我收回。」
-她坐着出了一会儿神，随后喊：「哦，给查利写信，我一刻也等不了！」
-「我给查利写了，」大卫说，「叫他那边出手，回家来；搬家短的钱，尽管出我的票子。我眼里正有一桩事，又轻省、又来钱，强过在堪萨斯同蝗虫和旱灾打仗。」
-「戴夫·哈勒姆！」寡妇起身喊，「你本该当国王！」
-「这个嘛，」大卫咧嘴一笑，「国王这门营生我不大懂；不过王冠同权杖怕不合我的路数，布帽子加马鞭更对我的劲。好了，」他添一句，「正事办完，请挪步到我家，看看波莉。她等你吃圣诞饭呢。哦，行，」他应着她低头看旧衣裳时的推辞神色，「你同波莉要乐意，拾掇拾掇也使得；可圣诞节这天，说什么也不能『不』，穿什么算什么。」
-「我真想去，」卡洛姆太太说。
-「那就定了，」大卫欢欢喜喜地说。「小路这会儿该扫出来了；回头见。哦，对了，」他喊起来，「还有一桩忘了。
-
-===Original===
-
-I want to make you a proposition, ruther an onusual one, but seein’ ev’rythin’ is as ’tis, perhaps you’ll consider it.”
-“Dave,” declared the widow, “if I could, an’ you ast for it, I’d give ye anythin’ on the face o’ this mortal globe!”
-“Wa’al,” said David, nodding and smiling, “I thought that mebbe, long ’s you got the int’rist of that investment we ben talkin’ about, you’d let me keep what’s left of the princ’pal. Would ye like to see it?”
-Mrs. Cullom looked at him with a puzzled expression without replying.
-David took from his pocket a large wallet, secured by a strap, and, opening it, extracted something enveloped in much faded brown paper. Unfolding this, he displayed upon his broad fat palm an old silver dime black with age.
-“There’s the cap’tal,” he said.
-
-===Chinese===
-
-我向你提个议——相当不寻常的议；不过事已如此，兴许你肯斟酌。」
-「戴夫，」寡妇宣布，「只要办得到，只要你开口，这凡世地面上任何东西我都给！」
-「这个嘛，」大卫点头微笑说，「我是这么想：那笔投资，方才咱们谈的，利息既然归了你，本钱剩下的，就归我留着。想不想看看它？」
-卡洛姆太太一脸疑惑地望着他，没有作答。
-大卫从口袋里摸出一只带袢的大皮夹，打开，取出一样用褪了色的牛皮纸层层裹着的东西。一层层解开，摊在他宽厚的手掌上：一枚旧银毫，一角的，年头把它浸得乌黑。
-「这就是本钱，」他说。
-
-## XXI / 二十一
-===Original===
-
-John walked to the front door with Mrs. Cullom, but she declined with such evident sincerity his offer to carry her bundle to the house that he let her out of the office and returned to the back room. David was sitting before the fire, leaning back in his chair with his hands thrust deep in his trousers pockets. He looked up as John entered and said, “Draw up a chair.”
-John brought a chair and stood by the side of it while he said, “I want to thank you for the Christmas remembrance, which pleased and touched me very deeply; and,” he added diffidently, “I want to say how mortified I am﻿—in fact, I want to apologize for﻿—”
-“Regrettin’?” interrupted David with a motion of his hand toward the chair and a smile of great amusement. “Sho, sho! Se’ down, se’ down. I’m glad you found somethin’ in your stockin’ if it pleased ye, an’ as fur’s that regret o’ your’n was concerned﻿—wa’al﻿—wa’al, I liked ye all the better for’t, I did fer a fact. He, he, he! Appearances was ruther agin me, wasn’t they, the way I told it.”
-“Nevertheless,” said John, seating himself, “I ought not to have﻿—that is to say, I ought to have known﻿—”
-“How could ye,” David broke in, “When I as good as told ye I was cal’latin’ to rob the old lady? He, he, he, he! Scat my —﻿—﻿—! Your face was a picture when I told ye to write that note, though I reckon you didn’t know I noticed it.”
-John laughed and said, “You have been very generous all through, Mr. Harum.”
-“Nothin’ to brag on,” he replied, “nothin’ to brag on. Fur ’s Mis’ Cullom’s matter was concerned, ’twas as I said, jes’ payin’ off an old score; an’ as fur ’s your stockin’, it’s really putty much the same. I’ll allow you’ve earned it, if it’ll set any easier on your stomach.”
-“I can’t say that I have been overworked,” said John with a slight laugh.
-“Mebbe not,” rejoined David, “but you hain’t ben overpaid neither, an’ I want ye to be satisfied. Fact is,” he continued, “my gettin’ you up here was putty consid’able of an experiment, but I ben watchin’ ye putty close, an’ I’m more’n satisfied. Mebbe Timson c’d beat ye at figurin’ an’ countin’ money when you fust come, an’ knowed more about the pertic’ler points of the office, but outside of that he was the biggist dumb-head I ever see, an’ you know how he left things. He hadn’t no tack, fer one thing.
-
-===Chinese===
-
-约翰送卡勒姆太太走到前门；他要替她把小包送到家，她推辞得那样实心实意，他只好送她出门，自己回了里间。大卫坐在炉火前，仰在椅子里，双手深深插在裤袋里。约翰进来，他抬眼说：「拖把椅子。」
-
-约翰搬来椅子，站在椅边说：「我要谢谢您的圣诞心意，它让我欢喜，也让我深深感动；还有，」他训训地补上，「我要说，我实在惭愧——其实，我想为——道歉。」
-
-「后悔了？」大卫打断他，手朝椅子一摆，一脸大大的有趣。「嗐，嗐！坐，坐。袜子里的东西你中意，俺就高兴；至于你那点后悔嘛——这个嘛——这个嘛，俺反倒因此更看中你，真的。嘿，嘿，嘿！照俺那个讲法，局面可着实对俺不利，是不是？」
-
-「话虽如此，」约翰落座，「我不该——或者说，我本该知道——」
-
-「你咋能知道，」大卫截进来，「俺都差明差白告诉你俺要打劫老太太了？嘿、嘿、嘿、嘿！去他的———！俺叫你写那张字条时，你那张脸真是一幅画——俺瞅你自己不知道俺瞧见了。」
-
-约翰笑了：「从头到尾，您都大方得很，哈勒姆先生。」
-
-「没啥可夸的。」他答，「没啥可夸的。卡勒姆太太那桩，正如俺说的，不过是清一笔旧账；你那袜子嘛，其实也差不多是一回事。你要心里摮得平些，俺就认你挣下了它。」
-
-「可说不上操劳过度。」约翰轻笑一声说。
-
-「兴许没操劳过度，」大卫接话，「可你也没多拿一分钱，俺要你心满意足。实情是，」他接着说，「把你弄上来，是桩相当不小的实验；可俺一直盯你盯得紧，俺满意得不能再满意。你刚来时，算数点钱兴许蒂姆森比你强，行里各处的细目他懂的也多；可除此之外，他是俺平生见过最大的木头脑袋——他掠下的那摊子你也见了。头一样：他没一点分寸。
-
-===Original===
-
-Outside of summin’ up figures an’ countin’ money he had a faculty fer gettin’ things t’other-end to that beat all. I’d tell him a thing, an’ explain it to him two three times over, an’ he’d say ‘Yes, yes,’ an’, scat my —﻿—﻿—! when it came to carryin’ on’t out, he hadn’t sensed it a mite﻿—jes’ got it which-end-t’other. An talk! Wa’al, I think it must ’a’ ben a kind of disease with him. He really didn’t mean no harm, mebbe, but he couldn’t no more help lettin’ out anythin’ he knowed, or thought he knowed, than a settin’ hen c’n help settin’. He kep’ me on tenterhooks the hull endurin’ time.”
-“I should say he was honest enough, was he not?” said John.
-“Oh, yes,” replied David with a touch of scorn, “he was honest enough fur ’s money matters was concerned; but he hadn’t no tack, nor no sense, an’ many a time he done more mischief with his gibble-gabble than if he’d took fifty dollars out an’ out. Fact is,” said David, “the kind of honesty that won’t actually steal ’s a kind of fool honesty that’s common enough; but the kind that keeps a feller’s mouth shut when he hadn’t ought to talk ’s about the scurcest thing goin’. I’ll jes’ tell ye, fer example, the last mess he made. You know Purse, that keeps the gen’ral store? Wa’al, he come to me some months ago, on the quiet, an’ said that he wanted to borro’ five hunderd. He didn’t want to git no endorser, but he’d show me his books an’ give me a statement an’ a chattel morgidge fer six months. He didn’t want nobody to know ’t he was anyway pushed fer money because he wanted to git some extensions, an’ so on. I made up my mind it was all right, an’ I done it. Wa’al, about a month or so after he come to me with tears in his eyes, as ye might say, an’ says, ‘I got somethin’ I want to show ye,’ an’ handed out a letter from the house in New York he had some of his biggist dealin’s with, tellin’ him that they regretted”﻿—here David gave John a nudge﻿—“that they couldn’t give him the extensions he ast for, an’ that his paper must be paid as it fell due﻿—some twelve hunderd dollars. ‘Somebody ’s leaked,’ he says, ‘an’ they’ve heard of that morgidge, an’ I’m in a putty scrape,’ he says.
-“ ‘H’m’m,’ I says, ‘what makes ye think so?’
-
-===Chinese===
-
-「除了合计数目、点数钱票，他还天生一门本事：把事情拿反，反得天下无双。俺交代他一件事，掰开揉碎讲他两三遍，他『是了、是了』；等真做出来——去他的———！他一点没往心里去——正反拿了个满拧。还有那张嘴！这个嘛，俺看在他是一种病。他兴许真没坏心，可他憋不住心里那点货——或自以为的货——就像抱窝的母鸡憋不住抱窝。他成天把俺吊在锥子尖上。」
-
-「要我说，他还算诚实，对吧？」约翰说。
-
-「哦，是，」大卫答，带一丝不屑，「钱上的事他诚实够用；可他没分寸、没脑子，他那嘴碎碎出来的祸，多少回比明抢五十块还大。实情是，」大卫说，「那种不至于偷的诚实，是傻诚实，满地都是；可那种在该闭嘴时闭得住的嘴——是天底下顶稀罕的货。俺就给你举个例子，他捅的最后一个娄子。你认得珀斯，开杂货铺的那位？这个嘛，几个月前他悄悄来找俺，说要借五百。他不想找保人，可愿意给俺看账本、开清单，再押一张六个月的动产抵押。他不想叫任何人知道他手头紧——他还想求几家宽限些日子，如此等等。俺搋量着没问题，办了。这个嘛，个把月后，他几乎是含着泪来找俺，说：『俺有个东西给你看。』掏出一封信，纽约一家他有大宗来往的商号来的，说是很遗憾」——大卫在这儿捅了约翰一下——「他申请的宽限给不了，票据到期必须照付——一千二百块上下。『有人走漏了风声，』他说，『他们听着那笔抵押了，俺这一下麻烦大了。』他说。
-
-「『嗯哼，』俺说，『你咋这么想？』
-
-===Original===
-
-“ ‘Can’t be nothin’ else,’ he says; ‘I’ve dealt with them people fer years an’ never ast fer nothin’ but what I got it, an’ now to have ’em round up on me like this, it can’t be nothin’ but what they’ve got wind o’ that chattel morgidge,’ he says.
-“ ‘H’m’m,’ I says. ‘Any o’ their people ben up here lately?’ I says.
-“ ‘That’s jest it,’ he says. ‘One o’ their travellin’ men was up here last week, an’ he come in in the afternoon as chipper as you please, wantin’ to sell me a bill o’ goods, an’ I put him off, sayin’ that I had a putty big stock, an’ so on, an’ he said he’d see me agin in the mornin’﻿—you know that sort of talk,’ he says.
-“ ‘Wa’al,’ I says, ‘did he come in?’
-“ ‘No,’ says Purse, ‘he didn’t. I never set eyes on him agin, an’ more’n that,’ he says, ‘he took the first train in the mornin’, an’ now,’ he says, ‘I expect I’ll have ev’ry last man I owe anythin’ to buzzin’ ’round my ears.’
-“ ‘Wa’al,’ I says, ‘I guess I see about how the land lays, an’ I reckon you ain’t fur out about the morgidge bein’ at the bottom on’t, an’ the’ ain’t no way it c’d ’a’ leaked out ’ceptin’ through that dum’d chuckle-head of a Timson. But this is the way it looks to me﻿—you hain’t heard nothin’ in the village, have ye?’ I says.
-“ ‘No,’ he says. ‘Not *yit*,’ he says.
-“ ‘Wa’al, ye won’t, I don’t believe,’ I says, ‘an’ as fur as that drummer is concerned, you c’n bet,’ I says, ‘that he didn’t nor won’t let on to nobody but his own folks﻿—not till *his* bus’nis is squared up, an’ more ’n that,’ I says, ‘seein’ that your trouble ’s ben made ye by one o’ my help, I don’t see but what I’ll have to see ye through,’ I says. ‘You jes’ give me the address of the New York parties, an’ tell me what you want done, an’ I reckon I c’n fix the thing so ’t they won’t bother ye. I don’t believe,’ I says, ‘that anybody else knows anythin’ yet, an’ I’ll shut up Timson’s yawp so ’s it’ll stay shut.’ ”
-“How did the matter come out?” asked John, “and what did Purse say?”
-“Oh,” replied David, “Purse went off head up an’ tail up. He said he was everlastin’ly obliged to me, an’﻿—he, he, he!﻿—he said ’twas more ’n he expected.
-
-===Chinese===
-
-「『不可能是别的，』他说；『同这家人做了多少年，俺开口要什么从没落空过；如今他们说翻脸就翻脸，只能是听着那笔动产抵押了。』他说。
-
-「『嗯哼，』俺说。『他们的人最近有上来过的没有？』俺说。
-
-「『正说着这个，』他说。『他们一个跑外销的上礼拜来过，下晌进俺店里，那个精神抖撇，要塞给俺一单货；俺推了，说存货不小、等等，他就说明儿早上再来——你知道那路话。』他说。
-
-「『这个嘛，』俺说，『后来来了没有？』
-
-「『没来，』珀斯说，『压根没来。不光没来，』他说，『他赶了第二天一早的头班车走了；这下好了，』他说，『俺欠着钱的，怕要挨个儿围上俺嗡嗡了。』
-
-「『这个嘛，』俺说，『地形俺瞅明白了；你估摸根子在抵押上，俺瞅估得不离谱，而这风声，除了打蒂姆森那个该死的呆鹅嘴里，没第二处漏得出去。可俺是这么看的——村里的闲话，你一句没听着吧？』俺说。
-
-「『没。』他说。『*还没*。』他说。
-
-「『这个嘛，俺看也听不着了；至于那个跑外销的，你只管放心，』俺说，『他没露过、也不会露给自家人以外的一个字——至少*他自己*的账清了之前不会。还不止，』俺说，『你的祸既然是俺手下人给你惹的，俺瞅这事儿俺不管到底说不过去。』俺说。『纽约那家的地址给俺，你想怎么办也告诉俺，俺估摸能把这事抹平，叫他们不再缠你。别人，』俺说，『俺信眼下还一个不知道的；至于蒂姆森那张破锣，俺去把它焊死。』」
-
-「这事后来怎么了结的？」约翰问，「珀斯说什么了？」
-
-「哦，」大卫答，「珀斯走的时候扬眉吐气。他说他对俺感激不尽，还有——嘿、嘿、嘿！——他说这超出他的指望了。
-
-===Original===
-
-You see I charged him what I thought was right on the ’rig’nal deal, an’ he squimmidged some, an’ I reckon he allowed to be putty well bled if I took holt agin; but I done as I agreed on the extension bus’nis, an’ I’m on his paper for twelve hunderd fer nothin’, jest because that nikum-noddy of a Timson let that drummer bamboozle him into talkin’. I found out the hull thing, an’ the very day I wrote to the New York fellers fer Purse, I wrote to Gen’ral Wolsey to find me somebody to take Timson’s place. I allowed I’d ruther have somebody that didn’t know nobody, than such a clackin’ ole he-hen as Chet.”
-“I should have said that it was rather a hazardous thing to do,” said John, “to put a total stranger like me into what is rather a confidential position, as well as a responsible one.”
-“Wa’al,” said David, “in the fust place I knew that the Gen’ral wouldn’t recommend no deadbeat nor no skin, an’ I allowed that if the raw material was OK, I could break it in; an’ if it wa’n’t I should find it out putty quick. Like a young hoss,” he remarked, “if he’s sound an’ kind, an’ got gumption, I’d sooner break him in myself ’n not﻿—fur’s my use goes﻿—an’ if I can’t, nobody can, an’ I get rid on him. You understand?”
-“Yes,” said John with a smile.
-“Wa’al,” continued David, “I liked your letter, an’ when you come I liked your looks. Of course I couldn’t tell jest how you’d take holt, nor if you an’ me ’d hitch. An’ then agin, I didn’t know whether you could stan’ it here after livin’ in a city all your life. I watched ye putty close﻿—closter ’n you knowed of, I guess. I seen right off that you was goin’ to fill your collar, fur’s the work was concerned, an’ though you didn’t know nobody much, an’ couldn’t have no amusement to speak on, you didn’t mope nor sulk, an’ what’s more﻿—though I know I advised ye to stay there fer a spell longer when you spoke about boardin’ somewhere else﻿—I know what the Eagle tavern is in winter; summer, too, fer that matter, though it’s a little better then, an’ I allowed that air test ’d be final. He, he, he! Putty rough, ain’t it?”
-“It is, rather,” said John, laughing. “I’m afraid my endurance is pretty well at an end. Elright’s wife is ill, and the fact is, that since day before yesterday I have been living on what I could buy at the grocery﻿—crackers, cheese, salt fish, canned goods, et cetera.”
-“Scat my —﻿—﻿—!” cried David. “Wa’al! Wa’al!
-
-===Chinese===
-
-「你是知道的，头一笔买卖俺收的费是俺认为公道的数，他还扭捏了一阵；俺估摸他打好了谱：俺再插手，非被他放血放到贫血不可。可宽限那一桩，俺怎么应的怎么办的；他那十二百的票据上，俺白白担着名——就因为蒂姆森那个憨货叫那个跑外销的哄开了牙。整桩事俺查了个底朝天；给珀斯往纽约写信的当天，俺就给沃尔西将军写了信，请他寻个人来顶蒂姆森。俺情愿要一个谁也不认得的，也不要切特这么一只呱嗒的老母鸡——公的。」
-
-「要我说，这可是桩相当冒险的事。」约翰说，「把我这么个全然的外人，放进一个既机要、又担干系的位置。」
-
-「这个嘛，」大卫说，「头一条，俺知道将军荐来的，绝不会是混子也不会是滑头；俺认定：坯子只要正，调教的事俺来；不正，俺也很快就试得出来。就像一匹年轻马，」他说，「只要皮实、性子好、有灵性，合不合用先不论，俺情愿自己亲手调——俺调不出来的，谁也调不出来，那俺就打发了它。明白？」
-
-「明白。」约翰含笑说。
-
-「这个嘛，」大卫接着说，「你的信俺中意；你人一来，模样俺也中意。当然，你会上手到什么份上、你同俺对不对榫，俺说不准。再说，你在城里长到这么大，这地方你熬不熬得住，俺也不知道。俺把你盯得紧——比你晓得的还紧，俺瞅。俺一眼看出：论干活，你这副肩膀撑得起来；你虽然谁也不熟、也没什么消遣可言，可你不蔫也不怨；还有——俺自知你提换地方住的时候，俺劝你再在客栈待一阵——雄鹰客栈的冬天什么样，俺知道；夏天也一样，不过好上一点——俺认定那阵风就是终考。嘿、嘿、嘿！够哈吧？」
-
-「何止够哈。」约翰笑道。「我怕是熬到头了。埃尔赖特的太太病了；实情是，打前天起，我就靠杂货铺买的过活——饼干、干酪、咸鱼、罐头，等等。」
-
-「去他的———！」大卫喊。「嚯！嚯！
-
-===Original===
-
-That’s too dum’d bad! Why on earth﻿—why, you must be *hungry*! Wa’al, you won’t have to eat no salt herrin’ today, because Polly ’n I are expectin’ ye to dinner.”
-Two or three times during the conversation David had gone to the window overlooking his lawn and looked out with a general air of observing the weather, and at this point he did so again, coming back to his seat with a look of satisfaction, for which there was, to John, no obvious reason. He sat for a moment without speaking, and then, looking at his watch, said: “Wa’al, dinner ’s at one o’clock, an’ Polly’s a great one fer bein’ on time. Guess I’ll go out an’ have another look at that pesky colt. You better go over to the house ’bout quarter to one, an’ you c’n make your t’ilet over there. I’m ’fraid if you go over to the Eagle it’ll spoil your appetite. She’d think it might, anyway.”
-So David departed to see the colt, and John got out some of the books and busied himself with them until the time to present himself at David’s house.
-
-===Chinese===
-
-「这就太不像话了！怎么搞的——你这不是*饿着*么！这个嘛，今儿的咸鲱鱼你免了——波莉同俺正等你吃正餐呢。」
-
-这番谈话里，大卫已有两三回踱到俯瞰草坪的窗前，摆出一副观天象的架势张望；此刻他又去了一趟，回到座位时一脸满足——满足的缘由，约翰看不出来。他默坐了片刻，看看表，说：「这个嘛，正餐一点开，波莉最讲究准时。俺出去再瞅瞅那匹闹腾的驹子。你差一刻一点上家那边去，梳洗也在那边。俺怕你再回雄鹰跑一趟，胃口就毁了——反正她会这么想。」
-
-于是大卫看驹子去了；约翰取出几本账，埋头对付，直到该去大卫家报到的时辰。
-
-## XXII / 二十二
-===Original===
-
-“Why, Mis’ Cullom, I’m real glad to see ye. Come right in,” said Mrs. Bixbee as she drew the widow into the “wing settin’ room,” and proceeded to relieve her of her wraps and her bundle. “Set right here by the fire while I take these things of your’n into the kitchen to dry ’em out. I’ll be right back”; and she bustled out of the room. When she came back Mrs. Cullom was sitting with her hands in her lap, and there was in her eyes an expression of smiling peace that was good to see.
-Mrs. Bixbee drew up a chair, and seating herself, said: “Wa’al, I don’t know when I’ve seen ye to git a chance to speak to ye, an’ I was real pleased when David said you was goin’ to be here to dinner. An’ my! how well, you’re lookin’﻿—more like Cynthy Sweetland than I’ve seen ye fer I don’t know when; an’ yet,” she added, looking curiously at her guest, “you ’pear somehow as if you’d ben cryin’.”
-“You’re real kind, I’m sure,” responded Mrs. Cullom, replying to the other’s welcome and remarks seriatim; “I guess, though, I don’t look much like Cynthy Sweetland, if I do feel twenty years younger ’n I did a while ago; an’ I have ben cryin’, I allow, but not fer sorro’, Polly Harum,” she exclaimed, giving the other her maiden name. “Your brother Dave comes putty nigh to bein’ an angel!”
-“Wa’al,” replied Mrs. Bixbee with a twinkle, “I reckon Dave might hev to be fixed up some afore he come out in that pertic’ler shape, but,” she added impressively, “es fur as bein’ a *man* goes, he’s ’bout ’s good ’s they make ’em. I know folks thinks he’s a hard bargainer, an’ closefisted, an’ some on ’em that ain’t fit to lick up his tracks says more’n that. He’s got his own ways, I’ll allow, but down at bottom, an’ all through, I know the’ ain’t no better man livin’. No, ma’am, the’ ain’t, an’ what he’s ben to me, Cynthy Cullom, nobody knows but me﻿—an’﻿—an’﻿—mebbe the Lord﻿—though I hev seen the time,” she said tentatively, “when it seemed to me ’t I knowed more about my affairs ’n He did,” and she looked doubtfully at her companion, who had been following her with affirmative and sympathetic nods, and now drew her chair a little closer, and said softly: “Yes, yes, I know. I ben putty doubtful an’ rebellious myself a good many times, but seems now as if He had had me in His mercy all the time.” Here Aunt Polly’s sense of humor asserted itself. “What’s Dave ben up to now?” she asked.
-
-===Chinese===
-
-「哎呀，卡勒姆太太，见到你俺真高兴。快里边请。」比克斯比太太一边说，一边把寡妇往「厢房客厅」里让，动手替她解下披肩、接过包袱。「你就坐这儿，挨着炉火，俺把这些东西拿厨房去烘烘干，马上回来。」说着便风风火火出了屋。待她回来，卡勒姆太太已经坐定，两手叠在膝头，眼里含着一汪笑意融融的安详，瞧着就叫人心里舒坦。
-比克斯比太太拖过一把椅子坐下，开腔道：「这个嘛，都记不清上回逮着机会跟你说话是哪年月了，大卫说你要来这儿吃饭，俺心里真高兴。哎呀，你气色多好——活脱脱又是当年的辛西·斯威特兰，多少年没见你这模样了；不过嘛，」她打量着客人，好奇地添了一句，「你瞧着倒像是哭过。」
-「多谢你的好话，」卡勒姆太太把对方的欢迎和夸赞一条条挨个儿应承下来，「不过我看，我比不得辛西·斯威特兰了——虽说自觉比前些日子年轻了二十岁；哭是哭过，我认，可不是为伤心事，波莉·哈勒姆，」她唤出对方的闺名。「你弟弟戴夫呀，差一丁点儿就够得上一个天使了！」
-「这个嘛，」比克斯比太太眼里一闪，「俺寻思戴夫要真摆出那副模样，怕是得先拾掇拾掇才成；不过，」她郑重其事地补上一句，「单论当个*男人*，他算是这世上顶好的了。俺知道外头有人说他买卖上死抠、手头紧，有些人连舔他脚印子的资格都没有，嘴还更损。他是有他自个儿的一套，俺认账，可打骨子里、从头到尾，俺就知道活着的人里头，再没有比他更好的了。没有，太太，真没有。他待俺的好处，辛西·卡勒姆，天底下只有俺一个人知道——兴许——兴许还有主知道——不过俺也有过那么些时候，」她试探着说，「觉着俺自个儿的家事，俺比他知道得还清楚。」她拿不准地望了望同伴；对方一路点头附和，满脸同情，这时把椅子挪近了些，轻声说：「是，是，我明白。我自己也不知疑惑过、顶撞过多少回，可如今回头看，主的慈怜原来一直罩着我。」说到这儿，波莉姑妈的幽默劲儿又冒了上来。「戴夫这回又干什么好事啦？」她问。
-
-===Original===
-
-And then the widow told her story, with tears and smiles, and the keen enjoyment which we all have in talking about ourselves to a sympathetic listener like Aunt Polly, whose interjections pointed and illuminated the narrative. When it was finished she leaned forward and kissed Mrs. Cullom on the cheek.
-“I can’t tell ye how glad I be for ye,” she said; “but if I’d known that David held that morgidge, I could hev told ye ye needn’t hev worried yourself a mite. He wouldn’t never have taken your prop’ty, more’n he’d rob a hen-roost. But he done the thing his own way﻿—kind o’ fetched it round fer a Merry Chris’mus, didn’t he? Curious,” she said reflectively, after a momentary pause, “how he lays up things about his childhood,” and then, with a searching look at the Widow Cullom, “you didn’t let on, an’ I didn’t ask ye, but of course you’ve heard the things that some folks says of him, an’ natchally they got some holt on your mind. There’s that story about ’Lish, over to Whitcom﻿—you heard somethin’ about that, didn’t ye?”
-“Yes,” admitted the widow, “I heard somethin’ of it, I s’pose.”
-“Wa’al,” said Mrs. Bixbee, “you never heard the hull story, ner anybody else really, but I’m goin’ to tell it to ye﻿—”
-“Yes,” said Mrs. Cullom assentingly.
-Mrs. Bixbee sat up straight in her chair with her hands on her knees and an air of one who would see justice done.
-“ ’Lish Harum,” she began, “wa’n’t only half-brother to Dave. He was hull-brother to me, though, but notwithstandin’ that, I will say that a meaner boy, a meaner growin’ man, an’ a meaner man never walked the earth. He wa’n’t satisfied to git the best piece an’ the biggist piece﻿—he hated to hev anyone else git anythin’ at all. I don’t believe he ever laughed in his life, except over some kind o’ suff’rin’﻿—man or beast﻿—an’ what’d tickle him the most was to be the means on’t. He took pertic’ler delight in abusin’ an’ tormentin’ Dave, an’ the poor little critter was jest as ’fraid as death of him, an’ good reason. Father was awful hard, but he didn’t go out of his way; but ’Lish never let no chance slip. Wa’al, I ain’t goin’ to give you the hull fam’ly hist’ry, an’ I’ve got to go into the kitchen fer a while ’fore dinner, but what I started out fer ’s this: ’Lish fin’ly settled over to Whitcom.”
-“Did he ever git married?” interrupted Mrs. Cullom.
-“Oh, yes,” replied Mrs.
-
-===Chinese===
-
-于是寡妇讲起了自己的事，一时落泪，一时带笑，带着咱们人人皆有的那股痛快劲儿——对着波莉姑妈这样肯掏心窝子的听客讲自个儿的事；何况她一声声插话，句句点在节骨眼上，把故事照得透亮。讲完了，她探身过去，在卡勒姆太太脸颊上亲了一下。
-「俺说不出俺有多替你高兴，」她说，「可俺要是早知道那张抵押捏在戴维手里，早就告诉你了：你犯不着愁一丝一毫。他断不会夺你的房产，就像他不会去掏鸡窝。只不过他办事有他自个儿的路数——绕了个弯儿，办成一份圣诞礼，是不是？」她顿了顿，若有所思地说：「也怪，小时候的事，他攒得那么牢。」接着她拿锐利的眼光盯住卡勒姆寡妇：「你没露口风，俺也没问，可外头那些闲话你自然是听过的，难怪在你心里扎了些根。惠特科姆那边关于伊莱什的那桩事——你也听说过一点的，是吧？」
-「是，」寡妇承认，「多少听说过一些，我想。」
-「这个嘛，」比克斯比太太说，「从头到尾的整个儿，你没听过，旁人其实也没真听过，俺今儿个就讲给你听——」
-「好。」卡勒姆太太连声应着。
-比克斯比太太在椅子上坐得笔直，两手按着膝盖，一副非把公道讨回来不可的架势。
-「伊莱什·哈勒姆，」她开了腔，「只是戴夫的半拉子兄弟；跟俺倒是同爹同娘的亲兄弟。可话虽这么说，俺还是要讲：天底下再没走过比他更坏的小子、更坏的半大小子、更坏的成年汉子。他自己占着最好的那份、最大的那份还不满足——他见不得旁人得着一星半点儿。俺看他这辈子就没痛痛快快笑过，除非是笑话什么遭罪的东西——人也罢，牲口也罢——顶顶叫他受用的，还是这罪由他亲手造出来。他拿作践戴夫、折磨戴夫当特别的乐子，可怜的小东西怕他怕得要命，也不是没有缘由。爹是狠，可他不专门寻岔儿；伊莱什却回回不肯放过。这个嘛，俺不打算把全家的老底都翻给你听，饭前俺还得去厨房张罗一阵，俺要说的正事儿是这个：伊莱什后来上惠特科姆落了户。」
-「他成过家吗？」卡勒姆太太插了一句。
-「哦，成过，」比克斯比
-
-===Original===
-
-Bixbee, “he got married when he was past forty. It’s curious,” she remarked, in passing, “but it don’t seem as if the’ was ever yit a man so mean but he c’d find some woman was fool enough to marry him, an’ she was a putty decent sort of a woman too, f’m all accounts, an’ good lookin’. Wa’al, she stood him six or seven year, an’ then she run off.”
-“With another man?” queried the widow in an awed voice. Aunt Polly nodded assent with compressed lips.
-“Yes’m,” she went on, “she left him an’ went out West somewhere, an’ that was the last of *her*; an’ when her two boys got old enough to look after themselves a little, they quit him too, an’ they wa’n’t no way growed up neither. Wa’al, the long an’ the short on’t was that ’Lish got goin’ down hill ev’ry way, health an’ all, till he hadn’t nothin’ left but his disposition, an’ fairly got onter the town. The’ wa’n’t nothin’ for it but to send him to the county house, onless somebody ’d s’port him. Wa’al, the committee knew Dave was his brother, an’ one on ’em come to see him to see if he’d come forwud an’ help out, an’ he seen Dave right here in this room, an’ Dave made me stay an’ hear the hull thing. Man’s name was Smith, I remember, a peaked little man with long chin whiskers that he kep’ clawin’ at with his fingers. Dave let him tell his story, an’ he didn’t say nothin’ fer a minute or two, an’ then he says, ‘What made ye come to me?’ he says. ‘Did he send ye?’
-“ ‘Wa’al,’ says Smith, ‘when it was clear that he couldn’t do nuthin’, we ast him if the’ wa’n’t nobody could put up fer him, an’ he said you was his brother, an’ well off, an’ hadn’t ought to let him go t’ the poorhouse.’
-“ ‘He said that, did he?’ says Dave.
-“ ‘Amountin’ to that,’ says Smith.
-“ ‘Wa’al,’ says Dave, ‘it’s a good many years sence I see ’Lish, an’ mebbe you know him better ’n I do. You known him some time, eh?’
-“ ‘Quite a number o’ years,’ says Smith.
-“ ‘What sort of a feller was he,’ says Dave, ‘when he was somebody? Putty good feller? good citizen? good neighber? lib’ral? kind to his fam’ly? ev’rybody like him? gen’ally pop’lar, an’ all that?’
-“ ‘Wa’al,’ says Smith, wigglin’ in his chair an’ pullin’ out his whiskers three four hairs to a time, ‘I guess he come some short of all that.’
-“ ‘E’umph!’ says Dave, ‘I guess he did!
-
-===Chinese===
-
-太太答道，「他过四十才成的家。说来也怪，」她顺口议论一句，「天底下好像还没见过一个男人坏到找不着一个傻女人肯嫁他；他娶的那个，听旁人说，还怪本分的，人也有模有样。这个嘛，她熬了六七年，末了跟人跑了。」
-「跟别的男人跑了？」寡妇的声音里带着几分敬畏，轻声问。波莉姑妈抿紧嘴唇，点了点头。
-「是呐，」她接着讲，「她扔下他，上西部什么地方去了，打那以后就没了*她*的音讯；后来两个儿子稍稍能自个儿照应自个儿了，也都撇了他走人——那会儿他们离长大成人还远着呢。这个嘛，长话短说，伊莱什是里里外外一路败下去，连身子骨一起败，败到末了就剩下一副坏脾气，实打实成了镇上的包袱。没了法子，只能送他进县济贫院，除非有人肯出钱养他。这个嘛，委员会的人知道戴夫是他兄弟，便有一位上门来，探探他肯不肯出面帮衬一把。他见戴夫，就在俺们今儿个待的这间屋里，戴夫还叫俺留下来，从头听到尾。那人姓史密斯，俺记得，一个干瘦的小个子，下巴蓄着长胡子，手指头没完没了地去挠。戴夫由着他把来意讲完，自个儿有一两分钟没吭声，然后才说：『你怎么单找到俺头上来了？』他说，『是他打发你来的？』
-「『这个嘛，』史密斯说，『等明白他实在什么都挣不动了，俺们就问他，还有没有人能照应他，他说你是他兄弟，日子宽裕，不该眼看着让他进贫民院。』
-「『他这么说的，是吗？』戴夫说。
-「『大意如此。』史密斯说。
-「『这个嘛，』戴夫说，『俺有年头没见伊莱什了，兴许你比俺更摸他的底。你认识他有些日子了吧，嗯？』
-「『好些年了。』史密斯说。
-「『他还像个人样儿的时候，』戴夫说，『是个什么样的货色？还算不错的人？好公民？好街坊？手头大方？疼家里人？人人待见？人缘儿顶好，这一类全占？』
-「『这个嘛，』史密斯说，在椅子里不自在地扭着，一下一下地薅胡子，一回三四根，「『俺看哪条他都够不上。』
-「『嗯哼！』戴夫说，『俺看也是！
-
-===Original===
-
-Now, honest,’ he says, ‘*is* the’ man, woman, or child in Whitcom that knows ’Lish Harum that’s got a good word fer him? or ever knowed of his doin’ or sayin’ anythin’ that hadn’t got a mean side to it some way? Didn’t he drive his wife off, out an’ out? an’ didn’t his two boys hev to quit him soon ’s they could travel? *An’*,’ says Dave, ‘if anyone was to ask you to figure out a pattern of the meanist human skunk you was capable of thinkin’ of, wouldn’t it﻿—honest, now!’ Dave says, ‘honest, now﻿—wouldn’t it be ’s near like ’Lish Harum as one buckshot ’s like another?’ ”
-“My!” exclaimed Mrs. Cullom. “What did Mr. Smith say to that?”
-“Wa’al,” replied Mrs. Bixbee, “he didn’t say nuthin’ at fust, not in so many words. He sot fer a minute clawin’ away at his whiskers﻿—an’ he’d got both hands into ’em by that time﻿—an’ then he made a move as if he gin the hull thing up an’ was goin’. Dave set lookin’ at him, an’ then he says, ‘You ain’t goin’, air ye?’
-“ ‘Wa’al,’ says Smith, ‘feelin’ ’s you do, I guess my arrant here ain’t goin’ t’ amount to nothin’, an’ I may ’s well.’
-“ ‘No, you set still a minute,’ says Dave. ‘If you’ll answer my question honest an’ square, I’ve got sunthin’ more to say to ye. Come, now,’ he says.
-“ ‘Wa’al,’ says Smith, with a kind of give-it-up sort of a grin, ‘I guess you sized him up about right. I didn’t come to see you on ’Lish Harum’s account. I come fer the town of Whitcom.’ An’ then he spunked up some an’ says, ‘I don’t give a darn,’ he says, ‘what comes of ’Lish, an’ I don’t know nobody as does, fur’s he’s person’ly concerned; but he’s got to be a town charge less ’n you take ’m off our hands.’
-“Dave turned to me an’ says, jest as if he meant it, ‘How ’d you like to have him here, Polly?’
-“ ‘Dave Harum!’ I says, ‘what be you thinkin’ of, seein’ what he is, an’ alwus was, an’ how he alwus treated you? Lord sakes!’ I says, ‘you ain’t thinkin’ of it!’
-“ ‘Not much,’ he says, with an ugly kind of a smile, such as I never see in his face before, ‘not much! Not under this roof, or any roof of mine, if it wa’n’t more’n my cow stable﻿—an’,’ he says, turnin’ to Smith, ‘this is what I want to say to you: You’ve done all right. I hain’t no fault to find with you.
-
-===Chinese===
-
-『说句实在的，』他说，『惠特科姆认得伊莱什·哈勒姆的男人、女人、娃娃里头——*到底*有没有一个，肯替他说句好话？他做过的、说过的，有哪一件、哪一句不带着一股子刻薄的邪气？他老婆是不是彻头彻尾被他逼走的？他两个儿子不是一能走远道儿就赶紧撇了他？*再说了*，』戴夫说，『要是有人请你凭你所能想出来的，描一副顶顶下作的无赖坯子，你描出来的——凭良心说！』戴夫说，『凭良心——是不是跟伊莱什·哈勒姆一个模子，就像两颗霰弹丸，谁也不比谁差半分？』」
-「天哪！」卡勒姆太太叫出声来，「史密斯先生听了这个怎么说？」
-「这个嘛，」比克斯比太太答道，「他起先一声不吭，一句囫囵话也没憋出来。他坐了那么一分钟，光顾着薅胡子——到这会儿两只手都埋进胡子里去了——然后他动了动身子，像是把这趟差事整个撂下，要走。戴夫坐着瞅他，随后说：『你不是要走吧，嗯？』
-「『这个嘛，』史密斯说，『你既然是这么个心思，俺这趟来怕是白搭，俺不如——』
-「『不忙，你先坐一会儿。』戴夫说，『你要是肯老老实实、直直白白回俺的话，俺还有事跟你说。来吧，』他说。
-「『这个嘛，』史密斯说，脸上挂出一副认栽的笑，『你算是把他看透了。俺来见你，原不是替伊莱什·哈勒姆本人奔走，俺是替惠特科姆全镇来的。』接着他抖起几分精神，说：『伊莱什落得什么下场，』他说，『俺才不管呢；就他那个人说，俺也不知道谁肯管；可他如今成了镇上养的人，你若不把他从俺们手里接过去，总得有个安置。』
-「戴夫转过脸来对俺说，那口气认真得很：『波莉，让他上这儿来，你乐意不？』
-「『戴夫·哈勒姆！』俺说，『你琢磨的什么呀！也不看看他是什么东西、一向是什么东西，他待你又是什么样！老天爷！』俺说，『你不会真这么想吧！』
-「『不乐意。』他说，脸上挂着一种恶狠狠的笑，俺从没在他脸上见过那样的笑，『不乐意！这个屋顶底下不成，俺名下随便哪个屋顶底下都不成——哪怕俺拢共只有一间牛棚——还有，』他转向史密斯说，『俺要跟你说的是这么个事儿：你这趟办得没毛病，俺挑不出你的错儿。
-
-===Original===
-
-But I want you to go back an’ say to ’Lish Harum that you’ve seen me, an’ that I told you that not one cent of my money nor one mossel o’ my food would ever go to keep him alive one minute of time; that if I had an empty hogpen I wouldn’t let him sleep in’t overnight, much less to bunk in with a decent hog. You tell him that I said the poorhouse was his proper dwellin’, barrin’ the jail, an’ that it ’d have to be a dum’d sight poorer house ’n I ever heard of not to be a thousan’ times too good fer him.’ ”
-“My!” exclaimed Mrs. Cullom again. “I can’t really ’magine it of Dave.”
-“Wa’al,” replied Mrs. Bixbee, “I told ye how set he is on his young days, an’ nobody knows how cruel mean ’Lish used to be to him; but I never see it come out of him so ugly before, though I didn’t blame him a mite. But I hain’t told ye the upshot: ‘Now,’ he says to Smith, who set with his mouth gappin’ open, ‘you understand how I feel about the feller, an’ I’ve got good reason for it. I want you to promise me that you’ll say to him, word fer word, jes’ what I’ve said to you about him, an’ I’ll do this: You folks send him to the poorhouse, an’ let him git jes’ what the rest on ’em gits﻿—no more an’ no less﻿—as long ’s he lives. When he dies you git him the tightest coffin you kin buy, to keep him f’m spilin’ the earth as long as may be, an’ then you send me the hull bill. But this has got to be between you an’ me only. You c’n tell the rest of the committee what you like, *but* if you ever tell a livin’ soul about this here understandin’, an’ I find it out, I’ll never pay one cent, an’ you’ll be to blame. I’m willin’, on them terms, to stan’ between the town of Whitcom an’ harm; but fer ’Lish Harum, not one sumarkee! Is it a barg’in?’ Dave says.
-“ ‘Yes, sir,’ says Smith, puttin’ out his hand. ‘An’ I guess,’ he says, ‘f’m all ’t I c’n gather, thet you’re doin’ all ’t we could expect, an’ more too,’ an’ off he put.”
-“How ’d it come out?” asked Mrs. Cullom.
-“ ’Lish lived about two year,” replied Aunt Polly, “an’ Dave done as he agreed, but even then when he come to settle up, he told Smith he didn’t want no more said about it ’n could be helped.”
-“Wa’al,” said Mrs. Cullom, “it seems to me as if David did take care on him after all, fur ’s spendin’ money was concerned.”
-“That’s the way it looks to me,” said Mrs. Bixbee, “but David likes to think t’other.
-
-===Chinese===
-
-可俺要你回去告诉伊莱什·哈勒姆，说你见着俺了，说俺亲口讲了：俺的钱一分一厘、俺的粮食一口一粒，都甭想拿去多续他一分钟的命；俺就算有一口空猪圈，也不留他过一夜，更别提叫他去跟一头体面的猪同圈。你告诉他，俺说了，贫民院才是他正经的归宿——除了大牢不算；就是那贫民院，也得比俺听说过的再寒酸一千倍，才不嫌便宜了他。』」
-「天哪！」卡勒姆太太又叫起来，「戴夫能说出这种话，我真没法儿想象。」
-「这个嘛，」比克斯比太太答道，「俺不是说了嘛，他把他小时候的事看得多重，伊莱什当年又把他整治得多狠，也没人知道；可这股火气从他心里冒出来，冒得这么凶，俺从前还没见过——虽说俺一点儿也不怪他。不过结局俺还没告诉你呢：『听好，』他对史密斯说——史密斯坐在那儿，嘴巴张得老大——『这个人是什么东西，你如今明白俺是副什么心思了，俺自有充分的缘由。你要应下俺一件事：把俺这番话一字不差、原原本本说给他听，俺呢，就做这么几件事：你们把他送进贫民院，他活一天，就让他跟里头旁人得一样的一份——不多一分，不少一毫。他死了，你们给他买一口市面上顶严实的棺材，好叫他尽可能久点儿别糟践地皮，然后把账单整个儿寄给俺。可这事儿只许你我两个人知道。委员会那边，你爱怎么说怎么说，*可是*这层约定你只要漏给一个活人，叫俺知道了，俺一个子儿也不认，到时可怨不得俺。照这些条件，俺愿意替惠特科姆镇挡一挡祸害；可要论伊莱什·哈勒姆——一个铜板也没有！这买卖成不成？』戴夫说。
-「『成，先生。』史密斯说着伸出手来。『俺瞧着，』他说，『就俺打听得来的这些，您做的已经超出俺们指望的了。』说完他就动身走了。」
-「后来怎么收场的呢？」卡勒姆太太问。
-「伊莱什又活了两年上下，」波莉姑妈答道，「戴夫也照约定的办了；可到末了结账的时候，他还嘱咐史密斯，这事儿越少提起越好。」
-「这个嘛，」卡勒姆太太说，「照我看，到头来在花钱上头，戴维到底是照管了他。」
-「俺瞧着也是这么回事，」比克斯比太太说，「可戴夫自个儿偏乐意那么想。
-
-===Original===
-
-He meant to be awful mean, an’ he was﻿—as mean as he could﻿—but the fact is, he didn’t reelly know how. My sakes! Cynthy (looking at the clock), I’ll hev to excuse myself fer a spell. Ef you want to do any fixin’ up ’fore dinner, jest step into my bedroom. I’ve laid some things out on the bed, if you should happen to want any of ’em,” and she hurried out of the room.
-
-===Chinese===
-
-他存心要当个顶刻薄的人，也真当上了——要多刻薄有多刻薄——可实情是，他压根儿不知道怎么个坏法。哎呀俺的天！（望了望钟）辛西，俺得告个便，失陪一会儿。你要是想赶在饭前梳拾梳拾，就进俺卧房去，床上摆了几样东西，兴许你用得上。」说着她急匆匆出了屋。
-
-## XXIII / 二十三
-===Original===
-
-David’s house stood about a hundred feet back from the street, facing the east. The main body of the house was of two stories (through which ran a deep bay in front), with mansard roof. On the south of the main body of the house were two stories of the “wing,” in which were the “settin’ room,” Aunt Polly’s room, and, above, David’s quarters. Ten minutes or so before one o’clock John rang the bell at the front door.
-“Sairy’s busy,” said Mrs. Bixbee apologetically as she let him in, “an’ so I come to the door myself.”
-“Thank you very much,” said John. “Mr. Harum told me to come over a little before one, but perhaps I ought to have waited a few minutes longer.”
-“No, it’s all right,” she replied, “for mebbe you’d like to wash an’ fix up ’fore dinner, so I’ll jes’ show ye where to,” and she led the way upstairs and into the “front parlor bedroom.”
-“There,” she said, “make yourself comf’table, an’ dinner’ll be ready in about ten minutes.”
-For a moment John mentally rubbed his eyes. Then he turned and caught both of Mrs. Bixbee’s hands and looked at her, speechless. When he found words he said: “I don’t know what to say, nor how to thank you properly. I don’t believe you know how kind this is.”
-“Don’t say nothin’ about it,” she protested, but with a look of great satisfaction. “I done it jest t’ relieve my mind, because ever sence you fust come, I ben worryin’ over your bein’ at that nasty tavern,” and she made a motion to go.
-“You and your brother,” said John earnestly, still holding her hands, “have made me a gladder and happier man this Christmas day than I have been for a very long time.”
-“I’m glad on’t,” she said heartily, “an’ I hope you’ll be comf’table an’ contented here. I must go now an’ help Sairy dish up. Come down to the settin’ room when you’re ready,” and she gave his hands a little squeeze.
-“Aunt Po﻿—, I beg pardon, Mrs. Bixbee,” said John, moved by a sudden impulse, “do you think you could find it in your heart to complete my happiness by giving me a kiss? It’s Christmas, you know,” he added smilingly.
-Aunt Polly colored to the roots of her hair. “Wa’al,” she said, with a little laugh, “seein’ ’t I’m old enough to be your mother, I guess ’t won’t hurt me none,” and as she went down the stairs she softly rubbed her lips with the side of her forefinger.
-John understood now why David had looked out of the bank window so often that morning.
-
-===Chinese===
-
-大卫的房子离街面往里退了百来英尺，正面朝东。主楼两层，正面开着一溜深深的凸窗，顶上是孟莎式屋顶。主楼南边接着两层的「厢房」，里头是「起居室」和波莉姑妈的屋子，楼上则是大卫的住处。差十分一点，约翰在前门拉响了门铃。
-「赛丽正忙，」比克斯比太太开门让他进来，带三分歉意说，「俺就自个儿来应门了。」
-「多谢您，」约翰说，「哈勒姆先生叫我差一点之前过来，也许我该再多等几分钟的。」
-「不用，正好，」她答道，「兴许你想饭前洗洗、拾掇拾掇，俺领你去地方。」说着她在头里带路，上楼进了「前客厅卧房」。
-「喏，」她说，「你自个儿随意，饭十来分钟就得。」
-约翰一时在心里直揉眼睛。随后他转过身，一把攥住比克斯比太太的两只手，望着她说不出话来。等找着话，他说：「我不知道说什么好，也不知道怎么正经谢您。我想您自个儿都未必知道，这一手有多厚道。」
-「快别提这个，」她嘴上推辞，脸上却是大大的满足，「俺这么做，图个心里松快——打你头一回来，俺就惦记你住在那么个糟心客栈里。」说着她作势要走。
-「您和您弟弟，」约翰还握着她的手，诚恳地说，「叫我这个圣诞节，成了多少年以来最快活、最幸福的人。」
-「俺高兴着呢，」她由衷地说，「盼你在这儿住得舒坦、住得安生。俺得去帮赛丽上菜了。拾掇好了就下起居室来。」她轻轻捏了捏他的手。
-「波莉姑——请您原谅，比克斯比太太，」约翰一时冲动，说，「您看您心里能不能再成全我一桩，赏我一个亲？今儿可是圣诞节，」他笑着添了一句。
-波莉姑妈红到了头发根。「这个嘛，」她带笑说，「俺当你的娘都绰绰有余了，俺琢磨着这亏不了什么。」她下楼去了，下楼时拿食指侧面轻轻蹭了蹭嘴唇。
-约翰这才明白，那天早上大卫为什么一趟一趟朝银行窗外张望。
-
-===Original===
-
-All his belongings were in Aunt Polly’s best bedroom, having been moved over from the Eagle while he and David had been in the office. A delightful room it was, in immeasurable contrast to his squalid surroundings at that hostelry. The spacious bed, with its snowy counterpane and silk patchwork “comf’table” folded on the foot, the bright fire in the open stove, the big bureau and glass, the soft carpet, the table for writing and reading standing in the bay, his books on the broad mantel, and his dressing things laid out ready to his hand, not to mention an ample supply of *dry* towels on the rack.
-The poor fellow’s life during the weeks which he had lived in Homeville had been utterly in contrast with any previous experience. Nevertheless he had tried to make the best of it, and to endure the monotony, the dullness, the entire lack of companionship and entertainment with what philosophy he could muster. The hours spent in the office were the best part of the day. He could manage to find occupation for all of them, though a village bank is not usually a scene of active bustle. Many of the people who did business there diverted him somewhat, and most of them seemed never too much in a hurry to stand around and talk the sort of thing that interested them. After John had got acquainted with his duties and the people he came in contact with, David gave less personal attention to the affairs of the bank; but he was in and out frequently during the day, and rarely failed to interest his cashier with his observations and remarks.
-But the long winter evenings had been very bad. After supper, a meal which revolted every sense, there had been as many hours to be got through with as he found wakeful, an empty stomach often adding to the number of them, and the only resource for passing the time had been reading, which had often been well-nigh impossible for sheer physical discomfort. As has been remarked, the winter climate of the middle portion of New York State is as bad as can be imagined. His light was a kerosene lamp of half-candle power, and his appliance for warmth consisted of a small wood stove, which (as David would have expressed it) “took two men an’ a boy” to keep in action, and was either red hot or exhausted.
-
-===Chinese===
-
-他全部的家当都已经搬进了波莉姑妈顶好的卧室——趁他和大卫在办事处的工夫，从雄鹰旅店运了过来。好一间叫人欢喜的屋子，跟那客栈里的腌臜住处，一天一地。宽敞的床，雪白的床罩，床脚叠着一床绸子拼花的厚被；敞式炉里火光熊熊；大衣柜带穿衣镜；地毯软和；凸窗里摆着读写用的桌子；他的书搁在宽宽的壁炉台上；梳妆用具顺手放着——更别提架子上足足一摞*干*毛巾了。
-这个可怜的小伙子住在霍姆维尔的几个星期，跟他从前的一切经历全都反着来。尽管如此，他还是尽力往好里过，拿出他攒得出的那点豁达，去捱那单调、那沉闷、那没伴儿也没消遣的日子。在办事处过的那几个钟头，是一天里最好的时光。他总能给这些时间找着事由，虽说一家乡村银行通常谈不上什么热火朝天。来办业务的人里头，好些都能给他解解闷，而且多数人似乎从没有忙到不肯站着聊几句的地步——聊的自然是他们各自惦记的那一类事。待约翰摸熟了业务、认熟了打交道的人，大卫对银行的事就不那么事事亲躬了；可他一天里总要进出好几趟，而他那一套见闻议论，很少有不逗乐他这位出纳的。
-只是那一个一个漫长的冬夜实在难熬。晚饭过后——那顿饭样样倒人胃口——还有多少个钟头要睁着眼捱过去；肚子常常是空的，又给钟头添了数目；消磨时辰的法子只有一样：读书，可往往因为浑身不自在，连书都几乎读不下去。前头说过，纽约州中部地方的冬天，气候坏得只有更坏的才想象得出。他的灯，是一盏火力顶半支蜡烛的煤油灯；取暖的家什，是一只小柴炉——用大卫的话说，「得两个大人搭上个小孩」才伺候得转，而且不是烧得通红，就是烧得干干净净。
-
-===Original===
-
-As from the depths of a spacious lounging chair he surveyed his new surroundings, and contrasted them with those from which he had been rescued out of pure kindness, his heart was full, and it can hardly be imputed to him as a weakness that for a moment his eyes filled with tears of gratitude and happiness﻿—no less.
-Indeed, there were four happy people at David’s table that Christmas day. Aunt Polly had “smartened up” Mrs. Cullom with collar and cuffs, and in various ways which the mind of man comprehendeth not in detail; and there had been some arranging of her hair as well, which altogether had so transformed and transfigured her that John thought that he should hardly have known her for the forlorn creature whom he had encountered in the morning. And as he looked at the still fine eyes, large and brown, and shining for the first time in many a year with a soft light of happiness, he felt that he could understand how it was that Billy P. had married the village girl.
-Mrs. Bixbee was grand in black silk and lace collar fastened with a shell-cameo pin not quite as large as a saucer, and John caught the sparkle of a diamond on her plump left hand﻿—David’s Christmas gift﻿—with regard to which she had spoken apologetically to Mrs. Cullom:
-“I told David that I was ever so much obliged to him, but I didn’t want a dimun’ more’n a cat wanted a flag, an’ I thought it was jest throwin’ away money. But he would have it﻿—said I c’d sell it an’ keep out the poorhouse some day, mebbe.”
-David had not made much change in his usual raiment, but he was shaved to the blood, and his round red face shone with soap and satisfaction. As he tucked his napkin into his shirt collar, Sairy brought in the tureen of oyster soup, and he remarked, as he took his first spoonful of the stew, that he was “hungry ’nough t’ eat a graven imidge,” a condition that John was able to sympathize with after his two days of fasting on crackers and such provisions as he could buy at Purse’s. It was, on the whole, he reflected, the most enjoyable dinner that he ever ate. Never was such a turkey; and to see it give way under David’s skillful knife﻿—wings, drumsticks, second joints, side bones, breast﻿—was an elevating and memorable experience. And such potatoes, mashed in cream; such boiled onions, turnips, Hubbard squash, succotash, stewed tomatoes, celery, cranberries, “currant jell!” Oh!
-
-===Chinese===
-
-他从一把宽敞的安乐椅深处打量这新的四下，拿它跟方才那番纯粹的善心把他从里头捞出来的旧居一比，心里满满当当；他眼里一时涌上感激与幸福的泪水——这总不能算他软弱吧。一点儿也不能。
-说真的，那个圣诞节，大卫的饭桌边坐着四个幸福的人。波莉姑妈拿领子、袖口，再加上一番男人心里没法细究的手艺，把卡勒姆太太「拾掇鲜亮」了；头发也重新篦过一回，这些合在一起，把她改造得脱胎换骨、容光焕发，约翰想，他简直认不出她就是早上遇见的那个凄惶人了。他望着那双依然好看的眼睛——大大的，棕色的，多年来头一回闪着一汪柔和的幸福的光——他觉得自己能明白，当年比利·P怎么会娶了这位村里的姑娘。
-比克斯比太太穿一身黑绸，气派堂堂，花边领子上别着一枚贝雕别针，个头比茶碟只差一点儿；约翰又瞧见她那胖乎乎的左手上钻光一闪——大卫的圣诞礼物。关于这枚戒指，她对卡勒姆太太还赔过一番话：
-「俺告诉戴维，俺承他的情，承得不得了，可俺要钻戒做什么？猫要旗子做什么？俺说这是白白糟蹋钱。可他非叫俺收下——说俺兴许哪天能把它卖了，省得进贫民院。」
-大卫的行头倒没怎么换，只是胡子刮得干干净净，差点见了血，红扑扑的圆脸泛着肥皂和心满意足的光。他把餐巾掖进衬衫领口，赛丽端进牡蛎汤盅，他舀起第一勺，说自己是「饿得能吃下一尊石像」——约翰就着饼干、还有珀斯铺子里能买到的那些吃食，斋戒了两天，这个滋味他深有同感。他心想，总的来说，这是他平生吃过的最痛快的一顿饭。天底下没有那样的火鸡；看它在大卫熟练的刀下节节退让——翅膀、腿、二茬关节、边骨、胸脯——是一桩提气而难忘的经历。还有那样的土豆，奶油里捣的；那样的煮洋葱、芜菁、哈伯德南瓜、豆煮玉米、炖番茄、芹菜、蔓越莓、「醋栗冻」！噢！
-
-===Original===
-
-and to “top off” with, a mince pie to die for and a pudding (new to John, but just you try it some time) of steamed Indian meal and fruit, with a sauce of cream sweetened with shaved maple sugar.
-“What’ll you have?” said David to Mrs. Cullom, “dark meat? white meat?”
-“Anything,” she replied meekly, “I’m not partic’ler. Most any part of a turkey’ll taste good, I guess.”
-“All right,” said David. “Don’t care means a little o’ both. I alwus know what to give Polly﻿—piece o’ the second jint an’ the last-thing-over-the-fence. Nice ’n rich fer scraggly folks,” he remarked. “How fer you, John?﻿—little o’ both, eh?” and he heaped the plate till our friend begged him to keep something for himself.
-“Little too much is jest right,” he asserted.
-When David had filled the plates and handed them along﻿—Sairy was for bringing in and taking out; they did their own helping to vegetables and “passin’ ”﻿—he hesitated a moment, and then got out of his chair and started in the direction of the kitchen door.
-“What’s the matter?” asked Mrs. Bixbee in surprise. “Where you goin’?”
-“Woodshed,” said David.
-“Woodshed!” she exclaimed, making as if to rise and follow.
-“You set still,” said David. “Somethin’ I fergot.”
-“What on earth!” she exclaimed, with an air of annoyance and bewilderment. “What do you want in the woodshed? Can’t you set down an’ let Sairy git it for ye?”
-“No,” he asserted with a grin. “Sairy might sqush it. It must be putty meller by this time.” And out he went.
-“Manners!” ejaculated Mrs. Bixbee. “You’ll think (to John) we’re reg’ler heathin.”
-“I guess not,” said John, smiling and much amused.
-Presently Sairy appeared with four tumblers which she distributed, and was followed by David bearing a bottle. He seated himself and began a struggle to unwire the same with an icepick. Aunt Polly leaned forward with a look of perplexed curiosity.
-“What you got there?” she asked.
-“Vewve Clikot’s universal an’ suv’rin remedy,” said David, reading the label and bringing the corners of his eye and mouth almost together in a wink to John, “fer toothache, earache, burns, scalds, warts, dispepsy, fallin’ o’ the hair, windgall, ringbone, spavin, disapp’inted affections, an’ pips in hens,” and out came the cork with a *wop*, at which both the ladies, even Mrs. Cullom, jumped and cried out.
-“David Harum,” declared his sister with conviction, “I believe thet that’s a bottle of champagne.”
-
-===Chinese===
-
-还有「压轴」的：一张叫人死也值得的肉馅派，一道布丁（约翰头一回见，可你哪天务必一试）——玉米面蒸的，里头和着果干，浇奶油沙司，甜味是枫糖刨花熬的。
-「你用哪样？」大卫问卡勒姆太太，「深色的肉？浅色的肉？」
-「什么都行，」她温顺地说，「我不挑。火鸡哪块都好吃，我想。」
-「好嘞，」大卫说，「说不挑，就是两样都来点儿。波莉爱吃什么俺从来门儿清——二茬关节加『篱笆最后一样』，油水厚，瘦人吃了贴膘。」他说。「约翰你呢？——两样都来点儿，嗯？」他往盘子里堆，堆得咱这位朋友直求他给自个儿留点儿。
-「多点儿才正好。」他一口咬定。
-待大卫把盘子盛满递过去——赛丽管端进端出，蔬菜和「传递」都他们自个儿动手——他迟疑了一下，从椅子上起身，朝厨房门走去。
-「怎么了？」比克斯比太太吃了一惊，「你上哪儿去？」
-「柴棚。」大卫说。
-「柴棚！」她叫起来，作势要起身跟上。
-「你坐着别动，」大卫说，「落了样东西。」
-「老天爷！」她又急又懵，「柴棚里有什么要拿的？你不能坐下，叫赛丽给你取去？」
-「不行，」他咧嘴一笑，「赛丽会把它压坏的。这会儿准捂醇了。」说着他出去了。
-「真是的！」比克斯比太太脱口道，「你会以为（对约翰说）俺们跟野人差不多了。」
-「我看不像。」约翰笑着，给逗得不行。
-不多会儿，赛丽端来四只平底大酒杯，挨个儿摆下；大卫跟着进来，手里一瓶酒。他坐下，动手拿冰锥跟瓶口的铁丝箍较劲。波莉姑妈探过身来，一脸又疑惑又好奇。
-「你拿的什么？」她问。
-「凯歌寡妇牌万应灵丹，」大卫念着标签，眼角嘴角一齐朝约翰那边挤了挤，「主治牙疼、耳朵疼、烧伤、烫伤、瘊子、消化不良、脱发、软肿、环骨瘤、飞节内肿、失恋，兼治母鸡生嗉病」——嘭的一声，软木塞蹦了出来，两位太太——连卡勒姆太太也在内——都吓了一跳，叫出声来。
-「大卫·哈勒姆，」他姐姐斩钉截铁地说，「俺敢说，那是一瓶香槟。
-
-===Original===
-
-“If it ain’t,” said David, pouring into his tumbler, “I ben swindled out o’ four shillin’,” and he passed the bottle to John, who held it up tentatively, looking at Mrs. Bixbee.
-“No, thank ye,” she said with a little toss of the head, “I’m a son o’ temp’rence. I don’t believe,” she remarked to Mrs. Cullom, “thet that bottle ever cost *less* ’n a dollar.” At which remarks David apparently “swallered somethin’ the wrong way,” and for a moment or two was unable to proceed with his dinner. Aunt Polly looked at him suspiciously. It was her experience that, in her intercourse with her brother, he often laughed utterly without reason﻿—so far as she could see.
-“I’ve always heard it was dreadful expensive,” remarked Mrs. Cullom.
-“Let me give you some,” said John, reaching toward her with the bottle. Mrs. Cullom looked first at Mrs. Bixbee and then at David.
-“I don’t know,” she said. “I never tasted any.”
-“Take a little,” said David, nodding approvingly.
-“Just a swallow,” said the widow, whose curiosity had got the better of scruples. She took a swallow of the wine.
-“How do ye like it?” asked David.
-“Well,” she said as she wiped her eyes, into which the gas had driven the tears, “I guess I could get along if I couldn’t have it regular.”
-“Don’t taste good?” suggested David with a grin.
-“Well,” she replied, “I never did care any great for cider, and this tastes to me about as if I was drinkin’ cider an’ snuffin’ horseradish at one and the same time.”
-“How’s that, John?” said David, laughing.
-“I suppose it’s an acquired taste,” said John, returning the laugh and taking a mouthful of the wine with infinite relish. “I don’t think I ever enjoyed a glass of wine so much, or,” turning to Aunt Polly, “ever enjoyed a dinner so much,” which statement completely mollified her feelings, which had been the least bit in the world “set edgeways.”
-“Mebbe your app’tite’s got somethin’ to do with it,” said David, shoveling a knife-load of good things into his mouth. “Polly, this young man’s ben livin’ on crackers an’ salt herrin’ fer a week.”
-“My land!” cried Mrs. Bixbee with an expression of horror. “Is that reelly so? ’Tain’t now, reelly?”
-“Not quite so bad as that,” John answered, smiling; “but Mrs. Elright has been ill for a couple of days and﻿—well, I have been foraging around Purse’s store a little.”
-“Wa’al, of all the mean shames!” exclaimed Aunt Polly indignantly.
-
-===Chinese===
-
-「要不是，」大卫说着往自己杯里倒，「俺就是叫人坑了四个先令。」他把瓶递给约翰；约翰试探地举着，望向比克斯比太太。
-「不，谢谢你，」她小脑袋一扬，「俺是戒酒会的。俺就不信，」她对卡勒姆太太说，「那瓶东西能不值*一块*钱。」这话一出，大卫显然「让什么东西呛着了」，有一两分钟没法接着吃饭。波莉姑妈疑疑惑惑地瞧他。凭她的经验，跟兄弟打交道的日子里，他常常笑得毫无来由——至少她瞧不出来。
-「老听说这东西贵得吓人。」卡勒姆太太说。
-「我给您倒一点儿吧。」约翰说着，拿瓶朝她递过去。卡勒姆太太先看看比克斯比太太，再看看大卫。
-「我不知道，」她说，「我从没尝过。」
-「来一点儿吧。」大卫点头赞许。
-「就一小口。」寡妇说——好奇心到底压过了顾忌。她抿了一口。
-「觉得怎么样？」大卫问。
-「呃，」她一边擦眼睛——气泡的气直冲得她流泪——一边说，「要是常年喝不上，俺想俺也捱得过去。」
-「味道不好？」大卫咧着嘴启发。
-「呃，」她答道，「俺从来就不怎么稀罕苹果酒，这玩意儿喝着，俺觉着就像一边灌苹果酒、一边嗅辣根末儿似的。」
-「怎么样，约翰？」大卫笑问。
-「我看这是要慢慢培养的口味，」约翰回笑，美滋滋地呷了一大口，「我可从没这么受用过一杯酒，也——」他转向波莉姑妈，「从没这么受用过一顿饭。」这话把她方才隐隐「竖起来」的火气熨得平平整整。
-「兴许也有你肚饿的功劳，」大卫说，一刀铲起满满一口好东西送进嘴里，「波莉，这小伙子啃饼干、就咸鲱鱼，啃了一个礼拜了。」
-「俺的天！」比克斯比太太一脸惊骇地叫起来，「当真？不会是真的吧？」
-「没那么惨，」约翰笑着答，「不过埃尔赖特太太病了两天，呃——我是在珀斯铺子里打了两天游击。」
-「这个嘛，天下顶顶刻薄的糟践事儿！」波莉姑妈愤愤地叫道。
-
-===Original===
-
-“David Harum, you’d ought to be ridic’lous t’ allow such a thing.”
-“Wa’al, I never!” said David, holding his knife and fork straight up in either fist as they rested on the table, and staring at his sister. “I believe if the meetin’-house roof was to blow off you’d lay it onto me somehow. I hain’t ben runnin’ the Eagle tavern fer quite a consid’able while. You got the wrong pig by the ear as usual. Jest you pitch into him,” pointing with his fork to John. “It’s his funeral, if anybody’s.”
-“Wa’al,” said Aunt Polly, addressing John in a tone of injury, “I do think you might have let somebody know; I think you’d ortter ’ve known﻿—”
-“Yes, Mrs. Bixbee,” he interrupted, “I did know how kind you are and would have been, and if matters had gone on so much longer I should have appealed to you, I should have indeed; but really,” he added, smiling at her, “a dinner like this is worth fasting a week for.”
-“Wa’al,” she said, mollified again, “you won’t git no more herrin’ ’nless you ask fer ’em.”
-“That is just what your brother said this morning,” replied John, looking at David with a laugh.
-
-===Chinese===
-
-「大卫·哈勒姆，容得下这种事，你可真行。」
-「这个嘛，反了！」大卫说，两把刀叉直挺挺攥在左右拳里，立在桌上，瞪着他姐姐。「俺看呀，礼拜堂的屋顶要是叫风掀了，你也能算到俺头上。雄鹰客栈俺可有些日子没开了。你照例又揪错了猪耳朵。要训，你训他去，」叉子朝约翰一指，「要说谁自作自受，是他。」
-「这个嘛，」波莉姑妈转向约翰，一副受了委屈的腔调，「俺可想你总该捎个信儿给人；俺想你总该如何如何——」
-「是，比克斯比太太，」他打断道，「我确实知道您心善，知道您早乐意照应我；事情要再这么拖下去，我真要来求您了，真的；不过说实在的，」他笑着对她说，「这样一顿饭，饿一个礼拜也值。」
-「这个嘛，」她又软了下来，「可你再要吃鲱鱼，不吭声可就没你的份儿了。」
-「今儿早上您弟弟正是这么说的。」约翰答道，笑着望向大卫。
-
-## XXIV / 二十四
-===Original===
-
-The meal proceeded in silence for a few minutes. Mrs. Cullom had said but little, but John noticed that her diction was more conventional than in her talk with David and himself in the morning, and that her manner at the table was distinctly refined, although she ate with apparent appetite, not to say hunger. Presently she said, with an air of making conversation, “I suppose you’ve always lived in the city, Mr. Lenox?”
-“It has always been my home,” he replied, “but I have been away a good deal.”
-“I suppose folks in the city go to theaters a good deal,” she remarked.
-“They have a great many opportunities,” said John, wondering what she was leading up to. But he was not to discover, for David broke in with a chuckle.
-“Ask Polly, Mis’ Cullom,” he said. “She c’n tell ye all about the theater, Polly kin.” Mrs. Cullom looked from David to Mrs. Bixbee, whose face was suffused.
-“Tell her,” said David, with a grin.
-“I wish you’d shet up,” she exclaimed. “I shan’t do nothin’ of the sort.”
-“Ne’ mind,” said David cheerfully, “*I’ll* tell ye, Mis’ Cullom.”
-“Dave Harum!” expostulated Mrs. Bixbee, but he proceeded without heed of her protest.
-“Polly an’ I,” he said, “went down to New York one spring some years ago. Her nerves was some wore out ’long of diff’rences with Sairy about clearin’ up the woodshed, an’ bread risin’s, an’ not bein’ able to suit herself up to Purse’s in the qual’ty of silk velvit she wanted fer a Sunday-go-to-meetin’ gown, an’ I thought a spell off ’d do her good. Wa’al, the day after we got there I says to her while we was havin’ breakfust﻿—it was picked-up el’phant on toast, near ’s I c’n remember, wa’n’t it, Polly?”
-“That’s as near the truth as most o’ the rest on’t so fur,” said Polly with a sniff.
-“Wa’al, I says to her,” he proceeded, untouched by her scorn, “ ‘How’d you like to go t’ the theater? You hain’t never ben,’ I says, ‘an’ now you’re down here you may jest as well see somethin’ while you got a chanst,’ I says. Up to that *time*” he remarked, as it were in passing, “she’d ben somewhat pre*juced* ’ginst theaters, an’﻿—”
-“Wa’al,” Mrs. Bixbee broke in, “I guess what we see that night was cal’lated﻿—”
-“You hold on,” he interposed. “I’m tellin’ this story. You had a chanst to an’ wouldn’t. Anyway,” he resumed, “she allowed she’d try it once, an’ we agreed we’d go somewheres that night.
-
-===Chinese===
-
-席间静了几分钟。卡勒姆太太话不多，可约翰注意到，她的谈吐比早上跟大卫和他自己说话时更见规矩，餐桌上的举止也分明是文雅人家出身，虽说她吃得胃口大开，简直称得上饿了。过了一会儿，她摆出找话的架势说：「您想必一直在城里住吧，莱诺克斯先生？」
-「那儿一直是我的家，」他答道，「不过我出门的时候多。」
-「城里人想必常上戏园子吧。」她说。
-「他们的机会是多。」约翰说，心里琢磿她要引到哪儿去。可他没琢磿出来，因为大卫一声笑插了进来。
-「问波莉呀，卡勒姆太太，」他说，「戏园子的事她全门儿清，波莉门儿清。」卡勒姆太太的目光从大卫挪到比克斯比太太脸上，后者满脸涨得通红。
-「讲给她听。」大卫咧嘴说。
-「你给我闭嘴！」她嚷道，「俺才不干那种事呢。」
-「不要紧，」大卫乐呵呵地说，「*俺*来讲，卡勒姆太太。」
-「戴维·哈勒姆！」比克斯比太太想拦，可他不理会她的抗议，径自讲下去。
-「几年前有个春天，波莉跟俺一块儿下纽约去了。她的神经有些熬坏了——起因是跟赛丽为收拾柴棚拌嘴，为发面拌嘴，还有上珀斯铺子，愣是买不着合意的绸丝绒，要做一件礼拜天见客的袍子——俺寻思让她出去散散心准有好处。这个嘛，到那儿的第二天，吃早饭的时候，俺跟她说——照俺记得，吃的是现成象肉吐司，是不是，波莉？」
-「到眼下为止，这话跟你后头的一样，也就离实情差得不多。」波莉嗤了一声。
-「这个嘛，俺跟她说，」他不受她讥诮的影响，接着讲，「『想不想上戏园子瞧瞧？你从来没去过，』俺说，『如今人都下来了，有机会还不瞧点什么，』俺说。顺带说一句，」他像随口一提，「到那*会儿*为止，她对戏园子多少存着些偏*见*，还有——」
-「这个嘛，」比克斯比太太插进来，「俺瞧那天晚上俺们看的玩意儿，分明是算准了——」
-「你等等，」他拦住她，「这故事是俺来讲。你有机会讲，你不讲。反正，」他接下去，「她答应了试一回，俺们就说定当晚去个什么地方。
-
-===Original===
-
-But somethin’ happened to put it out o’ my mind, an’ I didn’t think on’t agin till I got back to the hotel fer supper. So I went to the feller at the newsstand an’ says, ‘Got any show-tickits fer tonight?’
-“ ‘Theater?’ he says.
-“ ‘I reckon so,’ I says.
-“ ‘Wa’al,’ he says, ‘I hain’t got nothin’ now but two seats fer ‘Clyanthy.’
-“ ‘Is it a good show?’ I says﻿—‘moral, an’ so on? I’m goin’ to take my sister, an’ she’s a little pertic’ler about some things,’ I says. He kind o’ grinned, the feller did. ‘I’ve took my wife twice, an’ she’s putty pertic’ler herself,’ he says, laughin.’ ”
-“She must ’a’ ben,” remarked Mrs. Bixbee with a sniff that spoke volumes of her opinion of “the feller’s wife.” David emitted a chuckle.
-“Wa’al,” he continued, “I took the tickits on the feller’s recommend, an’ the fact of his wife’s bein’ so pertic’ler, an’ after supper we went. It was a mighty handsome place inside, gilded an’ carved all over like the outside of a cirkis wagin, an’ when we went in the orchestry was playin’ an’ the people was comin’ in, an’ after we’d set a few minutes I says to Polly, ‘What do you think on’t?’ I says.
-“ ‘I don’t see anythin’ very unbecomin’ so fur, an’ the people looks respectable enough,’ she says.
-“ ‘No jail birds in sight fur ’s ye c’n see so fur, be they?’ I says. He, he, he, he!”
-“You needn’t make me out more of a gump ’n I was,” protested Mrs. Bixbee. “An’ you was jest as﻿—” David held up his finger at her.
-“Don’t you sp’ile the story by discountin’ the sequil. Wa’al, putty soon the band struck up some kind of a dancin’ tune, an’ the curt’in went up, an’ a girl come prancin’ down to the footlights an’ begun singin’ an’ dancin’, an’, scat my —﻿—﻿—! to all human appearances you c’d ’a’ covered ev’ry dum thing she had on with a postage stamp.” John stole a glance at Mrs. Cullom. She was staring at the speaker with wide-open eyes of horror and amazement.
-“I guess I wouldn’t go very *fur* into pertic’lers,” said Mrs. Bixbee in a warning tone.
-David bent his head down over his plate and shook from head to foot, and it was nearly a minute before he was able to go on. “Wa’al,” he said, “I heard Polly give a kind of a gasp an’ a snort, ’s if someone ’d throwed water ’n her face. But she didn’t say nothin’, an’, I swan!
-
-===Chinese===
-
-可后来出了点事，俺把这事忘了，直到回旅馆吃晚饭才想起来。俺就走到卖报的柜台那儿，问那伙计：『今儿晚上有戏票没有？』
-「『戏园子？』他说。
-「『俺想是。』俺说。
-「『这个嘛，』他说，『俺眼下就剩两张《克莱安西》的了。』
-「『戏好不好？』俺说——『正派不正派？俺要带俺姐姐去，她有些事上讲究。』俺说。那伙计咧了咧嘴。『俺带俺媳妇去过两回，俺媳妇自个儿也顶讲究。』他笑着说。」
-「她准是够讲究的。」比克斯比太太嗤了一声，对「那伙计的媳妇」的品评尽在不言中。大卫噗嗤一乐。
-「这个嘛，」他接着讲，「俺听那伙计的保荐，又看他媳妇那么讲究，就把票买了，晚饭后俺们去了。场子里头真是气派，贴金雕花，满处都是，活像马戏车的外皮；俺们进去的时候，乐队正奏着，看客陆陆续续进来。坐了几分钟，俺跟波莉说：『你瞧着怎么样？』俺说。
-「『到眼下还没瞧出什么不体面的，人瞅着也都够体面。』她说。
-「『照眼面前看，牢里的鸟儿一只也瞧不见，是不是？』俺说。嘿嘿嘿！」
-「你犯不着把俺编排得比俺那会儿还傻。」比克斯比太太抗议，「再说你自个儿也照样——」大卫朝她竖起一根手指。
-「别拆台，后头还有下文呢。这个嘛，不大会儿，乐队奏起一支什么舞曲，幕升上去了，一个姑娘蹦蹦跳跳来到脚灯前，又唱又跳，哎呀俺的——！明摆着，她身上那一丁点儿行头，一张邮票就贴得过来。」约翰偷眼瞧卡勒姆太太。她正瞪着讲话的人，眼睛睁得溜圆，又惊又骇。
-「俺看你还是别往细里说。」比克斯比太太警告的口气。
-大卫低头对着盘子，从头到脚抖个不停，差不多过了一分钟才缓过来接着讲。「这个嘛，」他说，「俺听见波莉倒抽一口气，哼了一声，像叫人兜头泼了脸水。可她什么也没说，而且——俺发个誓！
-
-===Original===
-
-I didn’t dast to look at her fer a spell; an’ putty soon in come a hull crowd more girls that had left their clo’es in their trunks or somewhere, singin’, an’ dancin’, an’ weavin’ ’round on the stage, an’ after a few minutes I turned an’ looked at Polly. He, he, he, he!”
-“David Harum!” cried Mrs. Bixbee, “ef you’re goin’ to discribe any more o’ them scand’lous goin’s on I sh’ll take my victuals into the kitchin. *I* didn’t see no more of ’em,” she added to Mrs. Cullom and John, “after that fust trollop appeared.”
-“I don’t believe she did,” said David, “fer when I turned she set there with her eys shut tighter ’n a drum, an’ her mouth shut too so’s her nose an’ chin most come together, an’ her face was red enough so ’t a streak o’ red paint ’d ’a’ made a white mark on it. ‘Polly,’ I says, ‘I’m afraid you ain’t gettin’ the wuth o’ your money.’
-“ ‘David Harum,’ she says, with her mouth shut all but a little place in the corner toward me, ‘if you don’t take me out o’ this place, I’ll go without ye,’ she says.
-“ ‘Don’t you think you c’d stan’ it a little longer?’ I says. ‘Mebbe they’ve sent home fer their clo’es,’ I says. He, he, he, he! But with that she jest give a hump to start, an’ I see she meant bus’nis. When Polly Bixbee,” said David impressively, “puts that foot o’ her’n *down* somethin’s got to sqush, an’ don’t you fergit it.” Mrs. Bixbee made no acknowledgment of this tribute to her strength of character. John looked at David.
-“Yes,” he said, with a solemn bend of the head, as if in answer to a question, “I squshed. I says to her, ‘All right. Don’t make no disturbance more’n you c’n help, an’ jes’ put your hank’chif up to your nose ’s if you had the nosebleed,’ an’ we squeezed out of the seats, an’ sneaked up the aisle, an’ by the time we got out into the entry I guess my face was as red as Polly’s. It couldn’t ’a’ ben no redder,” he added.
-“You got a putty fair color as a gen’ral thing,” remarked Mrs. Bixbee dryly.
-“Yes, ma’am; yes, ma’am, I expect that’s so,” he assented, “but I got an extry coat o’ tan follerin’ you out o’ that theater. When we got out into the entry one o’ them fellers that stands ’round steps up to me an’ says, ‘Ain’t your ma feelin’ well?’ he says. ‘Her feelin’s has ben a trifle rumpled up,’ I says, ‘an’ that gen’ally brings on the nosebleed,’ an’ then,” said David, looking over Mrs.
-
-===Chinese===
-
-有一阵俺都不敢看她；不大会儿又进来一大群姑娘，衣裳都撂在箱子里还是哪儿了，唱着，跳着，在台上穿梭绕圈，过了几分钟，俺转过脸去瞧波莉。嘿嘿嘿！」
-「大卫·哈勒姆！」比克斯比太太喊起来，「你要再描摹那些伤风败俗的行止，俺就端着饭上厨房吃去。打头一个浪蹄子出来，」她添了句，对着卡勒姆太太和约翰，「*俺*就再没瞧过一眼。」
-「俺信。」大卫说，「因为俺转过脸的时候，她坐在那儿，眼睛闭得比鼓还紧，嘴也闭得紧紧的，鼻子尖快跟下巴颏碰上了，脸红得——再拿红漆刷一道，倒能刷出白印儿来。『波莉，』俺说，『只怕你这钱花得不值。』
-「『大卫·哈勒姆，』她说，嘴巴只有冲着俺那边的小半扇开一条缝，『你不把俺带出这个地方，俺就自个儿走。』她说。
-「『不能再捱一会儿？』俺说。『兴许他们打发人回家取衣裳去了。』俺说。嘿嘿嘿！可话音没落，她身子一拱就要起，俺瞧出来她是动真格的。波莉·比克斯比，」大卫郑重其事地说，「把她那只脚往下一*跺*，就得有什么东西粉身碎骨，你记住了。」对这番对她性格刚毅的致敬，比克斯比太太不置一词。约翰望着大卫。
-「是，」他郑重地点一下头，像回答一个问句，「俺碎的就是那东西。俺跟她说：『好嘞。能不闹就不闹，掏出你的手绢按在鼻子上，只当是流鼻血。』俺们从座位里挤出去，蹑手蹑脚溜上过道，走到门厅里的时候，俺猜俺的脸跟波莉的一样红。反正红不过它了。」他添一句。
-「你平日的脸色倒也怪红润的。」比克斯比太太干巴巴地说。
-「是，太太；是，太太，俺想也是，」他表示同意，「可跟你出那戏园子的时候，俺又多上了一层釉。走到门厅里，一个专在边上站着的伙计踱过来问俺：『令堂身子不舒坦？』他说。『她老人家的情怀叫人揉搓了一下，』俺说，『那一般就要犯鼻血。』然后，」大卫越过比克斯比
-
-===Original===
-
-Bixbee’s head, “the feller went an’ leaned up agin the wall.”
-“David Harum!” exclaimed Mrs. Bixbee, “that’s a downright *lie*. You never spoke to a soul, an’﻿—an’﻿—ev’rybody knows ’t I ain’t more ’n four years older ’n you be.”
-“Wa’al, you see, Polly,” her brother replied in a smooth tone of measureless aggravation, “the feller wa’n’t acquainted with us, an’ he only went by appearances.”
-Aunt Polly appealed to John: “Ain’t he enough to﻿—to﻿—I d’ know what?”
-“I really don’t see how you live with him,” said John, laughing.
-Mrs. Cullom’s face wore a faint smile, as if she were conscious that something amusing was going on, but was not quite sure what. The widow took things seriously for the most part, poor soul.
-“I reckon you haven’t followed theater-goin’ much after that,” she said to her hostess.
-“No, ma’am,” Mrs. Bixbee replied with emphasis, “you better believe I hain’t. I hain’t never thought of it sence without tinglin’ all over. I believe,” she asserted, “that David ’d ’a’ stayed the thing out if it hadn’t ben fer me; but as true ’s you live, Cynthy Cullom, I was so ’shamed at the little ’t I did see that when I come to go to bed I took my clo’es off in the dark.”
-David threw back his head and roared with laughter. Mrs. Bixbee looked at him with unmixed scorn. “If I couldn’t help makin’ a﻿—” she began, “I’d﻿—”
-“Oh, Lord! Polly,” David broke in, “be sure ’n wrap up when you go out. If you sh’d ketch cold an’ your sense o’ the ridic’lous sh’d strike in you’d be a dead-’n’-goner sure.” This was treated with the silent contempt which it deserved, and David fell upon his dinner with the remark that “he guessed he’d better make up fer lost time,” though as a matter of fact while he had done most of the talking he had by no means suspended another function of his mouth while so engaged.
-For a time nothing more was said which did not relate to the replenishment of plates, glasses, and cups. Finally David cleaned up his plate with his knife blade and a piece of bread, and pushed it away with a sigh of fullness, mentally echoed by John.
-“I feel ’s if a child could play with me,” he remarked. “What’s comin’ now, Polly?”
-“The’s a mince pie, an’ Injun puddin’ with maple sugar an’ cream, an’ ice cream,” she replied.
-“Mercy on us!” he exclaimed. “I guess I’ll have to go an’ jump up an’ down on the verandy. How do you feel, John?
-
-===Chinese===
-
-太太的头顶望过去，「那伙计就走开，往墙根上一靠。」
-「大卫·哈勒姆！」比克斯比太太嚷起来，「这是一句彻头彻尾的*瞎话*。你根本没跟谁说过话，还有——还有——谁都知道俺比你大不过四岁。」
-「这个嘛，你瞧，波莉，」她兄弟用一种把人气个半死的圆滑腔调答道，「那伙计跟俺们不熟，他不过照表面下断语。」
-波莉姑妈向约翰求援：「他够不够——够——俺都说不上来什么！」
-「我真不明白你怎么跟他过活。」约翰笑着说。
-卡勒姆太太脸上浮着一层浅笑，像是知道眼前有什么可乐的事，又拿不准可乐在哪儿。这位寡妇可怜见儿的，多半把什么都当正经。
-「我想打那以后您就不大上戏园子了吧。」她对女主人说。
-「可不，太太，」比克斯比太太重重地说，「你只管信。俺打那回起，想起来就浑身发麻。俺相信，」她一口咬定，「要不是为了俺，戴维是能把那场戏看完的；可是千真万确，辛西·卡勒姆，俺瞧的那一小眼就把俺臊的——到了该上床的时候，俺是摸黑脱的衣裳。」
-大卫仰头大笑。比克斯比太太拿全然的鄙夷望着他。「俺要是忍不住说出一——」她起了个头，「俺就——」
-「哎呀主啊！波莉，」大卫打断她，「出门千万包严实了。你要着了凉，那点怕人笑话的心思再一内攻，你可就真真儿地交代了。」这话得到了它应得的待遇——无人理睬；大卫重新扑向他的饭，说要「补上耽误的工夫」——虽说事实上，讲话讲得最多的一直是他，而且讲的同时，嘴上那另一桩营生也一刻没停。
-有一阵子，席上的话不出添盘添杯添碗的范围。末了，大卫拿刀背和一块面包把盘子刮得干干净净，把它往前一推，叹出一声心满意足的饱嗝——约翰心里也正有同感。
-「俺觉着，小孩都能拿俺耍着玩了。」他说，「底下还有什么，波莉？」
-「有肉馅派，有枫糖奶油印第安布丁，还有冰激凌。」她答道。
-「老天爷！」他叫起来，「俺看俺得去廊子上蹦跶蹦跶了。你觉着怎么样，约翰？
-
-===Original===
-
-I s’pose you got so used to them things at the Eagle ’t you won’t have no stomach fer ’em, eh? Wa’al, fetch ’em along. May ’s well die fer the ole sheep ’s the lamb, but, Polly Bixbee, if you’ve got designs on my life, I may ’s well tell ye right now ’t I’ve left all my prop’ty to the Institution fer Disappinted Hoss Swappers.”
-“That’s putty near next o’ kin, ain’t it?” was the unexpected rejoinder of the injured Polly.
-“Wa’al, scat my —﻿—﻿—!” exclaimed David, hugely amused, “if Polly Bixbee hain’t made a joke! You’ll git yourself into the almanic, Polly, fust thing you know.” Sairy brought in the pie and then the pudding.
-“John,” said David, “if you’ve got a pencil an’ a piece o’ paper handy I’d like to have ye take down a few of my last words ’fore we proceed to the pie an’ puddin’ bus’nis. Any more ‘hoss-redish’ in that bottle?” holding out his glass. “Hi! hi! that’s enough. You take the rest on’t,” which John did, nothing loath.
-David ate his pie in silence, but before he made up his mind to attack the pudding, which was his favorite confection, he gave an audible chuckle, which elicited Mrs. Bixbee’s notice.
-“What you gigglin’ ’bout now?” she asked.
-David laughed. “I was thinkin’ of somethin’ I heard up to Purse’s last night,” he said as he covered his pudding with the thick cream sauce. “Amri Shapless has ben gittin’ married.”
-“Wa’al, I declare!” she exclaimed. “That ole shack! Who in creation could he git to take him?”
-“Lize Annis is the lucky woman,” replied David with a grin.
-“Wa’al, if that don’t beat all!” said Mrs. Bixbee, throwing up her hands, and even from Mrs. Cullom was drawn a “Well, I never!”
-“Fact,” said David, “they was married yestidy forenoon. Squire Parker done the job. Dominie White wouldn’t have nothin’ to do with it!”
-“Squire Parker ’d ortter be ’shamed of himself,” said Mrs. Bixbee indignantly.
-“Don’t you think that trew love had ought to be allowed to take its course?” asked David with an air of sentiment.
-“I think the squire’d ortter be ’shamed of himself,” she reiterated. “S’pose them two old skinamulinks was to go an’ have children?”
-“Polly, you make me blush,” protested her brother. “Hain’t you got no respect fer the holy institution of matrimuny?﻿—and﻿—at cet’ry?” he added, wiping his whole face with his napkin.
-“Much as you hev, I reckon,” she retorted.
-
-===Chinese===
-
-俺想你在这雄鹰客栈把这些玩意儿吃惯了，怕是见了就饱，嗯？这个嘛，端上来吧。反正为老绵羊死不比为羊羔死强。不过波莉·比克斯比，你要是存心谋害俺的性命，俺这会儿就不妨告诉你：俺的全部家当都遗赠给『落空马贩子收容所』了。」
-「那可真算得上顶近的近亲了，是不是？」受了委屈的波莉冷不丁回敬一句。
-「哎呀俺的——！」大卫大叫，乐不可支，「波莉·比克斯比居然说了句笑话！波莉，当心点儿，回头一不留神就上历书了。」赛丽端进派，又端进布丁。
-「约翰，」大卫说，「你要手边有铅笔有纸，趁俺们动手办派和布丁的正事之前，俺想请你记下几句俺的临终遗言。那瓶『马辣根』还有没有？」他把杯子递出去。「喎！喎！够了。剩下的你都包了。」约翰照办，正中下怀。
-大卫闷头吃他的派，可还没等他下决心向布丁进攻——那是他的心头好——就先嘿嘿笑出了声，引得比克斯比太太注意。
-「你这会儿又乐什么？」她问。
-大卫笑了。「俺想起昨晚在珀斯铺子听来的一桩事，」他一边往布丁上浇稠奶油沙司一边说，「阿姆里·沙普利斯娶媳妇了。」
-「哎呀，真是！」她叫起来，「那么个老骨头！天底下谁能看得上他呀？」
-「莱兹·安妮丝就是那位有福气的女人。」大卫咧着嘴答。
-「这个嘛，这可真是天下奇了！」比克斯比太太两手一拍，连卡勒姆太太都漏出一句「哎，从没听说！」
-「真事儿，」大卫说，「昨儿前半晌成的亲。帕克法官办的。怀特牧师说什么也不沾手！」
-「帕克法官就该自个儿臊得慌。」比克斯比太太愤愤然。
-「难道您不觉得，真心相爱就该任它自奔前程么？」大卫一脸多情地问。
-「俺觉得那法官就该臊得慌。」她重申。「要是那两个老不正经的再去养出一窝孩子来呢？」
-「波莉，你说得俺都脸红了，」她兄弟抗议，「你对婚姻这个神圣制度就一点儿也不敬重么？——还有——还有诸如此类？」他补一句，拿餐巾把整张脸抹了一遍。
-「跟你差不多吧，俺想。」她回敬。
-
-===Original===
-
-“Of all the amazin’ things in this world, the amazinist to me is the kind of people that gits married to each other in gen’ral; but this here performence beats ev’rything holler.”
-“Amri give a very good reason for’t,” said David with an air of conviction, and then he broke into a laugh.
-“Ef you got anythin’ to tell, tell it,” said Mrs. Bixbee impatiently.
-“Wa’al,” said David, taking the last of his pudding into his mouth, “if you insist on’t, painful as ’tis. I heard Dick Larrabee tellin’ ’bout it. Amri told Dick day before yestiday that he was thinkin’ of gettin’ married, an’ ast him to go along with him to Parson White’s an’ be a witniss, an’ I reckon a kind of moral support. When it comes to moral supportin’,” remarked David in passing, “Dick’s as good ’s a professional, an’ he’d go an’ see his gran’mother hung sooner ’n miss anythin’, an’ never let his cigar go out durin’ the performence. Dick said he congratilated Am on his choice, an’ said he reckoned they’d be putty ekally yoked together, if nothin’ else.”
-Here David leaned over toward Aunt Polly and said, protestingly, “Don’t gi’ me but jest a teasp’nful o’ that ice cream. I’m so full now ’t I can’t hardly reach the table.” He took a taste of the cream and resumed: “I can’t give it jest as Dick did,” he went on, “but this is about the gist on’t. Him, an’ Lize, an’ Am went to Parson White’s about half after seven o’clock an’ was showed into the parler, an’ in a minute he come in, an’ after sayin’ ‘Good evenin’ ’ all ’round, he says, ‘Well, what c’n I do for ye?’ lookin’ at Am an’ Lize, an’ then at Dick.
-“ ‘Wa’al,’ says Am, ‘me an’ Mis’ Annis here has ben thinkin’ fer some time as how we’d ought to git married.’
-“ ‘*Ought* to git married?’ says Parson White, scowlin’ fust at one an’ then at t’other.
-“ ‘Wa’al,’ says Am, givin’ a kind o’ shuffle with his feet, ‘I didn’t mean *ortter* exac’ly, but jest as *well*﻿—kinder comp’ny,’ he says. ‘We hain’t neither on us got nobody, an’ we thought we might ’s well.’
-“ ‘What have you got to git married on?’ says the dominie after a minute. ‘Anythin’?’ he says.
-“ ‘Wa’al,’ says Am, droppin’ his head sideways an’ borin’ into his ear ’ith his middle finger, ‘I got the promise mebbe of a job o’ work fer a couple o’ days next week.’ ‘H’m’m’m,’ says the dominie, lookin’ at him. ‘Have *you* got anythin’ to git married on?’ the dominie says, turnin’ to Lize.
-
-===Chinese===
-
-「天底下叫人称奇的事里头，顶顶叫俺称奇的，就是一般说来什么样的人跟什么样的人配对儿；可这一出，赛过古往今来一切。」
-「阿姆里说得倒有个顶好的理由。」大卫一脸深信不疑，随即自己笑开了。
-「有什么话你就说。」比克斯比太太不耐烦了。
-「这个嘛，」大卫说着，把最后一口布丁送进嘴，「你们非要听，痛是痛了点儿，俺也说。俺是听迪克·拉腊比讲的。前天，阿姆里跟迪克说他想成家，请迪克一块儿上怀特牧师那儿当个见证——俺想也算个道义后盾。论道义后盾，」大卫顺口评了一句，「迪克抵得上个行家；他自个儿祖母上绞刑他也要赶去瞧，绝不叫这场热闹错过，而且全程雪茄都不带灭的。迪克说，他恭喜阿姆挑得好，还说俺估摸着你们俩套在一副轭上正般配——旁的不敢说。」
-说到这儿，大卫朝波莉姑妈欠过身去，抗议似的说：「冰激凌就给俺一小茶匙。俺这会儿撑得都快够不着桌子了。」他尝了一口冰激凌，接着讲：「俺学不来迪克的原话，」他说，「大意是这么个事儿：他，莱兹，阿姆，七点半上怀特牧师家，给让进客厅，没一分钟牧师进来了，跟大伙儿挨个道了晚上好，说：『好，俺能为您效什么劳？』眼睛瞧瞧阿姆和莱兹，又瞧瞧迪克。
-「『这个嘛，』阿姆说，『俺和这位安妮丝太太寻思有些日子了，俺们该怎么成个家。』
-「『*该*成家？』怀特牧师说，眉头先皱向这个，又皱向那个。
-「『这个嘛，』阿姆说，两只脚磨蹭了一下，『俺不是说的「该」，是说「不妨」——做个伴儿，』他说。『俺们俩都是没个人的人，俺们寻思着不妨就那么办。』
-「『你们拿什么成家？』牧师过了一分钟说。『有点儿什么没有？』他说。
-「『这个嘛，』阿姆说，脑袋歪到一边，中指抠着耳朵眼儿，『俺兴许扒拉着个活儿，下礼拜干两天。』『嗯——』牧师瞧着他说。『*你*拿什么成家？』牧师转过脸问莱兹。
-
-===Original===
-
-‘I’ve got ninety cents comin’ to me fer some work I done last week,’ she says, wiltin’ down onto the sofy an’ beginnin’ to snivvle. Dick says that at that the dominie turned round an’ walked to the other end of the room, an’ he c’d see he was dyin’ to laugh, but he come back with a straight face.
-“ ‘How old air you, Shapless?’ he says to Am. ‘I’ll be fifty-eight or mebbe fifty-nine come next spring,’ says Am.
-“ ‘How old air *you*?’ the dominie says, turnin’ to Lize. She wriggled a minute an’ says, ‘Wa’al, I reckon I’m all o’ thirty,’ she says.”
-“All o’ thirty!” exclaimed Aunt Polly. “The woman ’s most ’s old ’s I be.”
-David laughed and went on with, “Wa’al, Dick said at that the dominie give a kind of a choke, an’ Dick he bust right out, an’ Lize looked at him as if she c’d eat him. Dick said the dominie didn’t say anythin’ fer a minute or two, an’ then he says to Am, ‘I suppose you c’n find somebody that’ll marry you, but I cert’inly won’t, an’ what possesses you to commit such a piece o’ folly,’ he says, ‘passes my understandin’. What earthly reason have you fer wantin’ to marry? On your own showin’,’ he says, ‘neither one on you ’s got a cent o’ money or any settled way o’ gettin’ any.’
-“ ‘That’s jest the very reason,’ says Am, ‘that’s jest the *very reason*. I hain’t got nothin’, an’ Mis’ Annis hain’t got nothin’, an’ we figured that we’d jes’ better git married an’ settle down, an’ make a good home fer us both,’ an’ if that ain’t good reasonin’,” David concluded, “I don’t know what is.”
-“An’ be they actially married?” asked Mrs. Bixbee, still incredulous of anything so preposterous.
-“So Dick says,” was the reply. “He says Am an’ Lize come away f’m the dominie’s putty down in the mouth, but ’fore long Amri braced up an’ allowed that if he had half a dollar he’d try the squire in the mornin’, an’ Dick let him have it. I says to Dick, ‘You’re out fifty cents on that deal,’ an’ he says, slappin’ his leg, ‘I don’t give a dum,’ he says; ‘I wouldn’t ’a’ missed it fer double the money.’ ”
-Here David folded his napkin and put it in the ring, and John finished the cup of clear coffee which Aunt Polly, rather under protest, had given him. Coffee without cream and sugar was incomprehensible to Mrs. Bixbee.
-
-===Chinese===
-
-『俺上礼拜干的活儿，还有九毛钱没结呢。』她说，人蔫到沙发上，抽抽搭搭起来。迪克说，牧师听了这话，转身走到屋子那一头去，瞧得出他憋笑憋得要命，可他绷着脸走回来了。
-「『你多大岁数了，沙普利斯？』他问阿姆。『到来年开春，俺就五十八，兴许五十九了。』阿姆说。
-「『*你*多大？』牧师又转向莱兹。她扭捏了一会儿，说：『这个嘛，俺想俺足足三十了。』她说。」
-「足足三十！」波莉姑妈叫起来，「这女人比俺也小不了几岁嘛。」
-大卫笑着往下讲：「这个嘛，迪克说，牧师听到这儿哽了那么一下，迪克自个儿可绷不住笑出了声，莱兹瞧他的那眼色，活像要生吞了他。迪克说，牧师有一两分钟没言语，然后他对阿姆说：『俺想你总能寻着个肯给你们证婚的，可俺是断断不肯的。什么迷了心窍，叫你们干这么一桩傻事，』他说，『俺实在想不通。你们要成家，究竟图个什么正当理由？照你们自己招的，』他说，『你们俩谁手里都没有一个大子儿，也没个稳当的进项。』
-「『那正是缘由所在，』阿姆说，『正是*那个缘由*。俺什么都没有，安妮丝太太什么都没有，俺们一合计，干脆成了家安顿下来，给俺俩好好立个门户。』——这要不算好理由，」大卫总结道，「俺不知道什么才算。」
-「他们真真儿成亲了？」比克斯比太太问，对这么桩荒唐事还是不能信。
-「迪克这么说。」对方答。「他说阿姆和莱兹从牧师家出来的时候耷拉着脑袋，可不大会儿阿姆里又支棱起来，说手头要有半个银元，明儿一早就去找法官试试，迪克就借给了他。俺跟迪克说：『你这笔买卖折了五毛。』他一拍大腿说：『俺管它呢，』他说；『多给一倍俺也不换这场热闹。』」
-说到这儿，大卫叠好餐巾，套进环里；约翰也喝完了那杯清咖啡——波莉姑妈给他倒的时候可是老大不情愿。不放奶油不放糖的咖啡，比克斯比太太实在没法理解。
-
-## XXIX / 二十九
-===Original===
-
-Although, as time went on and John had come to a better insight of the character of the eccentric person whom Dick had failed to fathom, his half-formed prejudices had fallen away, it must be admitted that he ofttimes found him a good deal of a puzzle. The domains of the serious and the facetious in David’s mind seemed to have no very well defined boundaries.
-The talk had drifted back to the people and gossip of Homeville, but, sooth to say, it had not on this occasion got far away from those topics.
-“Yes,” said Mr. Harum, “Alf Verjoos is on the hull the best off of any of the lot. As I told ye, he made money on top of what the old man left him, an’ he married money. The fam’ly﻿—some on ’em﻿—comes here in the summer, an’ he’s here part o’ the time gen’ally, but the women folks won’t stay here winters, an’ the house is left in care of Alf’s sister who never got married. He don’t care a hill o’ white beans fer anything in Homeville but the old place, and he don’t cal’late to have nobody on his grass, not if he knows it. Him an’ me are on putty friendly terms, but the fact is,” said David, in a semi-confidential tone, “he’s about an even combine of pykery an’ viniger, an’ about as pop’lar in gen’ral ’round here as a skunk in a henhouse; but Mis’ Verjoos is putty well liked; an’ one o’ the girls, Claricy is her name, is a good deal of a fav’rit. Juliet, the other one, don’t mix with the village folks much, an’ sometimes don’t come with the fam’ly at all. She favors her father,” remarked the historian.
-“Inherits his popularity, I conclude,” remarked John, smiling.
-“She does favor him to some extent in that respect,” was the reply; “an’ she’s dark complected like him, but she’s a mighty han’some girl, notwithstandin’. Both on ’em is han’some girls,” observed Mr. Harum, “an’ great fer hosses, an’ that’s the way I got ’quainted with ’em. They’re all fer ridin’ hossback when they’re up here. Did you ever ride a hoss?” he asked.
-“Oh, yes,” said John, “I have ridden a good deal one time and another.”
-“Never c’d see the sense on’t,” declared David. “I c’n imagine gettin’ on to a hoss’s back when ’twas either that or walkin’, but to do it fer the fun o’ the thing ’s more ’n I c’n understand.
-
-===Chinese===
-
-虽说随着时日推移，约翰对这位连迪克也参不透的怪人的品性看得更透了，那些半成形的成见也早已消散，但得承认，他还是常常觉得这人颇是个谜。在大卫的脑子里，正经的疆土同诙谐的疆土，仿佛没有划得清清楚楚的界线。
-话题又漂回了霍姆维尔的人和闲话上；不过说真的，这一回它压根就没离开过这些题目多远。
-「是呀，」哈勒姆先生说，「阿尔夫·弗茹这一伙人里头，总算下来日子最宽裕。我跟你说过的，老头子留给他的之外他又挣了钱，娶媳妇还娶来了钱。他们一家人——一部分——夏天上这儿来，他自个儿多半也来住上一阵，可女眷们冬天不肯待在这儿，宅子就交给阿尔夫那个没出嫁的妹妹照管。霍姆维尔地面上，除了那处老宅子，他什么也不放在心上——一坡白豆子都不值；他也不打算叫谁踩他的草皮，只要他知道得着。他跟我交情还算过得去，可实话说，」大卫半机密地说，「这人差不多是尖刻兑上醋各一半，在这一带的人缘呢，好比黄鼠狼进了鸡棚；不过弗茹太太人缘不坏；两个姑娘里头有一个，叫克拉丽丝的，顶招人喜欢。另一个朱丽叶，不大同村里人来往，有时候压根儿不跟家里人来。她像她爹，」这位掌故家评道。
-「我想，她那好人缘也是承继来的吧，」约翰笑着插话。
-「在那上头她倒真有几分随他，」对方答道；「肤色也跟他一样深，可不管怎么说，是个顶标致的姑娘。两个都是标致姑娘，」哈勒姆先生说，「又都爱马爱得凶，我就是这么同她们认识的。她们上这儿来，就爱骑马。你骑过马没有？」他问。
-「哦，骑过，」约翰说，「前前后后也骑过不少回。」
-「我算从来瞧不出这里头的道理，」大卫宣称。「要是不是骑马就是走路，骑上去我倒还能想得通；可为了好玩儿干这个，就超出我能想明白的范围了。
-
-===Original===
-
-There you be,” he continued, “stuck up four five feet up in the air like a clo’espin, havin’ your backbone chucked up into your skull, an’ takin’ the skin off in spots an’ places, expectin’ ev’ry next minute the critter’ll git out f’m under ye﻿—no, sir,” he protested, “if it come to be that it was either to ride a hossback fer the fun o’ the thing or have somebody kick me, an’ kick me hard, I’d say, ‘Kick away.’ It comes to the same thing fur ’s enjoyment goes, and it’s a dum sight safer.”
-John laughed outright, while David leaned forward with his hands on his knees, looking at him with a broad though somewhat doubtful smile.
-“That being your feeling,” remarked John, “I should think saddle horses would be rather out of your line. Was it a saddle horse that the Misses Verjoos were interested in?”
-“Wa’al, I didn’t buy him fer that,” replied David, “an’ in fact when the feller that sold him to me told me he’d ben rode, I allowed that ought to knock twenty dollars off ’n the price, but I did have such a hoss, an’, outside o’ that, he was a nice piece of hoss flesh. I was up to the barn one mornin’, mebbe four years ago,” he continued, “when in drove the Verjoos carriage with one of the girls, the oldest one, inside, an’ the yeller-haired one on a hossback. ‘Good mornin’. You’re Mr. Harum, ain’t you?’ she says. ‘Good mornin’,’ I says, ‘Harum’s the name ’t I use when I appear in public. You’re Miss Verjoos, I reckon,’ I says.
-“She laughed a little, an’ says, motionin’ with her head to’ds the carriage, ‘My sister is Miss Verjoos. I’m Miss Claricy.’ I took off my cap, an’ the other girl jest bowed her head a little.
-“ ‘I heard you had a hoss ’t I could ride,’ says the one on hossback.
-“ ‘Wa’al,’ I says, lookin’ at her hoss, an’ he was a good one,” remarked David, “ ‘fer a saddle hoss, I shouldn’t think you was entirely out o’ hosses long’s you got that one.’ ‘Oh,’ she says, this is my sister’s hoss. Mine has hurt his leg so badly that I am ’fraid I shan’t be able to ride him this summer.’ ‘Wa’al,’ I says, ‘I’ve got a hoss that’s ben rode, so I was told, but I don’t know of my own knowin’.’
-“ ‘Don’t you ride?’ she says. ‘Hossback?’ I says. ‘Why, of course,’ she says. ‘*No*, ma’am,’ I says, ‘not when I c’n raise the money to pay my *fine*’ She looked kind o’ puzzled at that,” remarked David, “but I see the other girl look at her an’ give a kind of quiet laugh.”
-
-===Chinese===
-
-「你瞧你那样儿，」他接着说，「四脚朝天吊在半空里四五尺高，活像根晒衣夹，脊梁骨一根根顶进脑壳，这儿一块那儿一块地磨掉皮，时时刻刻提防着那畜生从你屁股底下溜走——不，先生，」他抗辩道，「真要是二者必居其一，不为赶路单为好玩儿去骑马呢，还是叫人踹我一顿、往死里踹呢，我就说：『踹吧。』论受用两边一个样，还保险得多。」
-约翰放声大笑；大卫两手按着膝盖，身子前倾，咧开嘴朝他笑着，笑容里却带着几分狐疑。
-「你既抱着这样的感想，」约翰说，「我想鞍马这种东西，你大概是不沾边的了。弗茹家两位小姐相中的，是匹鞍马么？」
-「这个嘛，我买它可不是为的当鞍马，」大卫答道，「老实讲，卖马给我的那家伙说他这马被人骑过，我还说这总该从价钱里扣掉二十块呢。可我手里确实有过这么一匹，再说攋开这层，它也是块好马料。大约四年前的个大清早，我在马房那儿，」他接着说，「弗茹家的马车赶了进来，车里坐着一位姑娘，是大的那位，黄头发那位骑在马上。『早上好。您是哈勒姆先生吧？』她说。『早上好，』我说，『哈勒姆是我出门见人时用的名字。您是弗茹小姐，我猜。』我说。
-「她轻轻笑了一声，朝马车那边点点头说：『我姐姐才是弗茹小姐。我是克拉丽丝小姐。』我摘了帽，车里那位姑娘只微微点了点头。
-「『听说您有一匹我能骑的马，』骑马的那位说。
-「『呃，』我说，一边打量她的马——那是匹好马，」大卫插话道，「『要说鞍马，有你胯下这一匹，我看你也不算断顿。』『哦，』她说，这是我姐姐的马。我那匹把腿伤得不轻，我怕今年一夏都骑不成它了。』『这个嘛，』我说，『我倒是有一匹听说骑过的马，不过是不是真骑过，我没有第一手的底。』
-「『您不骑马么？』她说。『骑马背？』我说。『咦，当然骑的呀，』她说。『*不*骑，小姐，』我说，『只要我凑得出钱来付*罚款*就不骑。』她听了有点儿纳闷，」大卫说，「可我瞧见车里那位朝她望了一眼，悄悄笑了一笑。」
-
-===Original===
-
-“ ‘Can I see him?’ says Miss Claricy. ‘Cert’nly,’ I says, an’ went an’ brought him out. ‘Oh!’ she says to her sister, ‘ain’t he a beauty? C’n I try him?’ she says to me. ‘Wa’al,’ I says, ‘I guess I c’n resk it if you can, but I didn’t buy him fer a saddle hoss, an’ if I’m to own him fer any len’th of time I’d ruther he’d fergit the saddle bus’nis, an’ in any case,’ I says, ‘I wouldn’t like him to git a sore back, an’ then agin,’ I says, ‘I hain’t got no saddle.’
-“ ‘Wa’al,’ she says, givin’ her head a toss, ‘if I couldn’t sit straight I’d never ride agin. I never made a hoss’s back sore in my life,’ she says. ‘We c’n change the saddle,’ she says, an’ off she jumps, an’, scat my —﻿—﻿—!” exclaimed David, “the way she knowed about gettin’ that saddle fixed, pads, straps, girt’s, an’ the hull bus’nis, an’ put up her foot fer me to give her a lift, an’ wheeled that hoss an’ went out o’ the yard a-kitin’, was as slick a piece o’ hoss bus’nis as ever I see. It took fust money, that did,” said Mr. Harum with a confirmatory shake of the head. “Wa’al,” he resumed, “in about a few minutes back she come, lickity-cut, an’ pulled up in front of me. ‘C’n you send my sister’s hoss home?’ she says, ‘an’ then I shan’t have to change agin. I’ll stay on *my* hoss,’ she says, laughin’, an’ then agin laughin’ fit to kill, fer I stood there with my mouth open clear to my back teeth, not bein’ used to doin’ bus’nis ’ith quite so much neatniss an’ dispatch, as the sayin’ is.
-“ ‘Oh, it’s all right,’ she says. ‘Poppa came home last night an’ I’ll have him see you this afternoon or to-morro’.’ ‘But mebbe he ’n I won’t agree about the price,’ I says. ‘Yes, you will,’ she says, ‘an’ if you don’t I won’t make his back sore’﻿—an’ off they went, an’ left me standin’ there like a stick in the mud. I’ve bought an’ sold hosses to some extent fer a consid’able number o’ years,” said Mr. Harum reflectively, “but that partic’ler transaction’s got a peg all to itself.”
-John laughed and asked, “How did it come out? I mean, what sort of an interview did you have with the young woman’s father, the popular Mr. Verjoos?”
-“Oh,” said David, “he druv up to the office the next mornin’, ’bout ten o’clock, an’ come into the back room here, an’ after we’d passed the time o’ day, he says, clearin’ his throat in a way he’s got, ‘He-uh, he-uh!’
-
-===Chinese===
-
-「『我能看看它吗？』克拉丽丝小姐说。『当然，』我说，就去把它牵了出来。『哎呀！』她朝她姐姐说，『它多漂亮啊！我能试试吗？』她问我。『呃，』我说，『你敢试我就敢担着，只是我买它不是当鞍马使的，往后要还归我养些日子，我倒情愿它把鞍子这档子事忘了。再说，』我说，『我不愿意叫它磨破了背；还有一层，』我说，『我压根儿就没有鞍子。』
-「『呃，』她把头一甩，说，『我要是坐不正，往后就再不骑马了。我这辈子没磨破过一匹马的背，』她说。『鞍子可以换嘛，』她说着蹦下来，哎呀我的——！」大卫喊道，「她摆弄那副鞍子的那一手——鞍垫、笼头、肚带，全套家什——又把脚一伸叫我托她上马，然后一拨那马，飞也似的冲出院子，真是我一辈子见过的顶利落的一件马活儿。那可是头一份的本事，没错，」哈勒姆先生说着，肯定地点了点头。「呃，」他接着说，「没过几分钟她又回来了，风驰电掣，在我跟前勒住。『能叫人把我姐姐的马送回去吗？』她说，『那我就不用再换鞍子了。我就待在*我*的马上了，』她说，笑起来；跟着又笑得要死要活——因为我站在那儿，嘴巴一直咧到后槽牙，实在不习惯办事办得这么干净利落、雷厉风行，俗话说的话。」
-「『哦，没关系的，』她说。『爸爸昨儿晚上回家了，今天下午或是明天我就叫他来找您。』『只怕他跟我讲不拢价钱呢，』我说。『讲得拢的，』她说，『讲不拢我也不叫它背破皮』——说完她们就走了，把我搜在那儿，活像根戳在泥里的榄子。这些年我也买卖过一些马，数量不算少，」哈勒姆先生若有所思地说，「可那一笔特别的交易，得单给它钉个榄子。」
-约翰笑了，问：「结果怎么样？我是说，你同那位年轻小姐的父亲、那位人缘好的弗茹先生，是怎样一番会面？」
-「哦，」大卫说，「第二天早上十点来钟，他赶车到了办事处，进了这间后屋，寒暄过了，他就用他那个派头清了清嗓子：『咳呃，咳呃！』
-
-===Original===
-
-he says, ‘my daughter tells me that she run off with a hoss of yours yestidy in rather a summery manner, an﻿—he-uh-uh﻿—I have come to see you about payin’ fer him. What is the price?’ he says.
-“ ‘Wa’al,’ I says, more ’n anythin’ to see what he’d say, ‘what would you say he was wuth?’ An’ with that he kind o’ stiffened a little stiffer ’n he was before, if it could be.
-“ ‘Really,’ he says, ‘he-uh-uh, I haven’t any idea. I haven’t seen the animal, an’ I should not consider myself qual’fied to give an opinion upon his value if I had, but,’ he says, ‘I don’t know that that makes any material diff’rence, however, because I am quite﻿—he-uh, he-uh﻿—in your hands﻿—he-uh!﻿—within limits﻿—he-uh-uh!﻿—within limits,’ he says. That kind o’ riled me,” remarked David. “I see in a minute what was passin’ in his mind. ‘Wa’al,’ I says, ‘Mr. Verjoos, I guess the fact o’ the matter is ’t I’m about as much in the mud as you be in the mire﻿—your daughter’s got my hoss,’ I says. ‘Now you ain’t dealin’ with a hoss jockey,’ I says, ‘though I don’t deny that I buy an’ sell hosses, an’ once in a while make money at it. You’re dealin’ with David Harum, Banker, an’ I consider ’t I’m dealin’ with a lady, or the father of one on her account,’ I says.
-“ ‘He-uh, he-uh! I meant no offense, sir,’ he says.
-“ ‘None bein’ meant, none will be took,’ I says. ‘Now,’ I says,’ I was offered one-seventy-five fer that hoss day before yestidy, an’ wouldn’t take it. I can’t sell him fer that,’ I says.
-“ ‘He-uh, uh! cert’nly not,’ he says.
-“ ‘Wait a minit,’ I says. ‘I can’t sell him fer that because I *said* I wouldn’t; but if you feel like drawin’ your check fer one-seventy-*six*,’ I says, ‘we’ll call it a deal,’ ” The speaker paused with a chuckle.
-“Well?” said John.
-“Wa’al,” said David, “he, he, he, he! That clean took the wind out of him, an’ he got redder ’n a beet. ‘He-uh-uh-uh-huh! really,’ he says, ‘I couldn’t think of offerin’ you less than two hunderd.’
-“ ‘All right,’ I says, ‘I’ll send up fer the hoss. One-seventy-six is my price, no more an’ no less,’ an’ I got up out o’ my chair.”
-“And what did he say then?” asked John.
-“Wa’al,” replied Mr. Harum, “he settled his neck down into his collar an’ necktie an’ cleared his throat a few times, an’ says, ‘You put me in ruther an embarrassin’ position, Mr. Harum. My daughter has set her heart on the hoss, an’﻿—he-uh-uh-uh!’
-
-===Chinese===
-
-「他说：『小女告诉我，她昨天用一种颇嫌轻率的方式，擅自取走了先生一匹马，咳——咳呃——我此来就是为商议马的价钱。价钱几何呢？』他说。
-「『呃，』我说，多半是想看他怎么答，『依您看它值多少？』他一听，本来就已经够僵的身子，又僵了一层——如果还能更僵的话。
-「『说实在的，』他说，『咳——咳呃，我心里毫无成算。我没有见过那牲口，就算见过，我也不认为自己有资格对它的价值发表意见。不过，』他说，『我想这也不至于造成什么实质的差别，因为我完全——咳呃，咳呃——悉听尊便——咳呃！——有个限度——咳呃呃！——有个限度，』他说。这就有点儿惹恼我了，」大卫说。「我一眼就看穿了他心里打的算盘。『呃，』我说，『弗茹先生，我看实情是我掉在泥里、您陷在淖里，彼此彼此——您女儿牵走了我的马，』我说。『您眼下打的交道，可不是马贩子，』我说，『虽然我不否认我买马卖马，时不时还从中挣几个。您打交道的，是银行家大卫·哈勒姆；而我呢，我当自己是同一位淑女打交道——要不就算替她父亲记在这笔账上，』我说。
-「『咳呃，咳呃！我无意冒犯，先生，』他说。
-「『没存那个心，就不领那个情，』我说。『听着，』我说，『前天有人出我一百七十五块买那匹马，我没肯。这个价我卖不得，』我说。
-「『咳呃，呃！那是自然，』他说。
-「『且慢，』我说。『我卖不得，是因为我*说过*不卖；不过您要是乐意开支票，一百七*十六*块，』我说，『咱们就算成交。』」说的人呵呵一笑，顿住了。
-「后来呢？」约翰说。
-「这个嘛，」大卫说，「嘿、嘿、嘿、嘿！这一下把他的风头全拆了，脸红得赛甜菜。『咳——呃——呃——呃啊！说真的，』他说，『少于两百块，我实在开不了口。』
-「『好，』我说，『我派人把马送上去。一百七十六，就这个价，不多不少，』说着我就从椅子里站了起来。」
-「那他怎么说？」约翰问。
-「呃，」哈勒姆先生答道，「他把脖子往领子和领结里缩了缩，清了几回嗓子，说：『您叫我为难了，哈勒姆先生。小女一心在这匹马上，可是——咳——呃——呃——呃！』
-
-===Original===
-
-﻿—with a kind of a smile like a wrinkle in a boot, ‘I can’t very well tell her that I wouldn’t buy him because you wouldn’t accept a higher offer than your own price. I﻿—I think I must accede to your proposition, an’﻿—he-uh-uh﻿—accept the favor,’ he says, draggin’ the words out by the roots.
-“ ‘No favor at all,’ I says, ‘not a bit on’t, not a bit on’t. It was the cleanest an’ slickist deal I ever had,’ I says, ‘an’ I’ve had a good many. That girl o’ your’n,’ I says, ‘if you don’t mind my sayin’ it, comes as near bein’ a full team an’ a cross dog under the wagin as you c’n git; an’ you c’n tell her if you think fit,’ I says, ‘that if she ever wants anythin’ more out o’ *my* barn I’ll throw off twenty-four dollars ev’ry time, if she’ll only do her own buyin’.’
-“Wa’al,” said Mr. Harum, “I didn’t know but what he’d gag a little at that, but he didn’t seem to, an’ when he went off after givin’ me his check, he put out his hand an’ shook hands, a thing he never done before.”
-“That was really very amusing,” was John’s comment.
-“ ’T wa’n’t a bad day’s work either,” observed Mr. Harum. “I’ve sold the crowd a good many hosses since then, an’ I’ve laughed a thousan’ times over that pertic’ler trade. Me ’n Miss Claricy,” he added, “has alwus ben good friends sence that time﻿—an’ she ’n Polly are reg’lar neetups. She never sees me in the street but what it’s ‘How dee do, Mr. H-a-rum?’ An’ I’ll say, ‘Ain’t that ole hoss wore out yet?’ or, ‘When you comin’ ’round to run off with another hoss?’ I’ll say.”
-At this point David got out of his chair, yawned, and walked over to the window.
-“Did you ever in all your born days,” he said, “see such dum’d weather? Jest look out there﻿—no sleighin’, no wheelin’, an’ a barn full wantin’ exercise. Wa’al, I guess I’ll be moseyin’ along.” And out he went.
-
-===Chinese===
-
-「——脸上挂着一种笑，像靴子上的褶子，『我总不好对她说，我不肯买它，是因为你不肯接受高出你自己开的价钱。我——我想我只好依从先生的提议，咳——呃呃——领受这份情了，』他说，一个字一个字从根上往外拽。
-「『什么情不情的，』我说，『一点儿不是，一点儿不是。这是我这辈子顶干净、顶漂亮的买卖，』我说，『我经手过的可多了。您那闺女，』我说，『您别见怪，简直是全套的好牲口外加车底下一条咬人的狗——要什么有什么；您觉得合适就跟她说，』我说，『往后她还想要*我*马房里的什么东西，回回给她减二十四块，只要她亲自来买。』
-「呃，」哈勒姆先生说，「我还当他听了这话要唯一下，他倒像是没有；开完支票临走，还伸出手来同我握了握——这是他从来没有过的。」
-「这可真有意思，」约翰评道。
-「那天的活计也着实不赖，」哈勒姆先生说。「打那以后我卖给他们一家人好些马，那一笔特别的买卖我笑过一千回。我跟克拉丽丝小姐，」他补一句，「打那时起一直是好朋友——她同波莉也常来常往。她在街上一瞧见我，准是：『你好哇，哈——勒——姆先生？』我就说：『那匹老马还没骑垮呀？』要不就说：『你几时再来牵跑一匹呀？』我说。」
-说到这儿，大卫从椅子里起来，打了个哈欠，踱到窗前。
-「你活了这些年，」他说，「见过这种见鬼的天没有？你瞧瞧外头——雪橇走不了，车轮也走不了，满满一马棚的马等着遛。呃，我看我该溜达着去了。」说着他就出去了。
-
-## XXV / 二十五
-===Original===
-
-Two or three days after Christmas John was sitting in his room in the evening when there came a knock at the door, and to his “Come in” there entered Mr. Harum, who was warmly welcomed and entreated to take the big chair, which, after a cursory survey of the apartment and its furnishings, he did, saying, “Wa’al, I thought I’d come in an’ see how Polly’d got you fixed; whether the baskit [casket?] was worthy of the jew’l, as I heard a feller say in a theater once.”
-“I was never more comfortable in my life,” said John. “Mrs. Bixbee has been kindness itself, and even permits me to smoke in the room. Let me give you a cigar.”
-“Heh! You got putty well ’round Polly, I reckon,” said David, looking around the room as he lighted the cigar, “an’ I’m glad you’re comf’table﻿—I reckon ’tis a shade better ’n the Eagle,” he remarked, with his characteristic chuckle.
-“I should say so,” said John emphatically, “and I am more obliged than I can tell you.”
-“All Polly’s doin’s,” asserted David, holding the end of his cigar critically under his nose. “That’s a trifle better article ’n I’m in the habit of smokin’,” he remarked.
-“I think it’s my one extravagance,” said John semi-apologetically, “but I don’t smoke them exclusively. I am very fond of good tobacco, and﻿—”
-“I understand,” said David, “an’ if I had my life to live over agin, knowin’ what I do now, I’d do diff’rent in a number o’ ways. I often think,” he proceeded, as he took a pull at the cigar and emitted the smoke with a chewing movement of his mouth, “of what Andy Brown used to say. Andy was a curious kind of a customer ’t I used to know up to Syrchester. He liked good things, Andy did, an’ didn’t scrimp himself when they was to be had﻿—that is, when he had the go-an’-fetch-it to git ’em with. He used to say, ‘Boys, whenever you git holt of a ten-dollar note you want to git it *into* ye or *onto* ye jest ’s quick ’s you kin. We’re here today an’ gone to-morrer,’ he’d say, ‘an’ the’ ain’t no pocket in a shroud,’ an’ I’m dum’d if I don’t think sometimes,” declared Mr. Harum, “that he wa’n’t very fur off neither. ’T any rate,” he added with a philosophy unexpected by his hearer, “ ’s I look back, it ain’t the money ’t I’ve spent fer the good times ’t I’ve had ’t I regret; it’s the good times ’t I might ’s well ’ve had an’ didn’t.
-
-===Chinese===
-
-圣诞节过后两三天，一天晚上约翰正坐在自己房里，门上响起叩门声；他应了声「请进」，进来的是哈勒姆先生。约翰热络地迎他，请他坐那把大椅子。大卫把这屋子连同陈设草草扫了一眼，也就坐下了，说：「这个嘛，俺想进来瞧瞧，波莉把你安顿得怎么样；那匣子配不配得上那颗珠子——有回在戏园子里听一个伙计这么说的。」
-「我这辈子从没这么舒坦过，」约翰说，「比克斯比太太就是好心的化身，还准我在屋里抽烟呢。来支雪茄。」
-「嘿！你把波莉哄得够圆全的，俺看。」大卫说着，一边点雪茄一边四下打量。「你住得舒坦俺就高兴——俺寻思比雄鹰客栈强那么一星半点儿。」他带着他那标志性的嘿嘿一笑评了一句。
-「岂止一星半点儿，」约翰重重的语气，「我感激到什么份上，嘴上说不出。」
-「全是波莉的手笔。」大卫一口咬定，把雪茄头端端正正搁到鼻子底下品了品。「这货色比俺平日抽的略高一档。」他说。
-「我想这是我唯一铺张的地方，」约翰半带歉意地说，「不过我也不是光抽这种。我就是喜好好烟丝，还有——」
-「俺明白，」大卫说，「俺这辈子要是能从头再过一遍，又带着俺如今这点明白，好多事俺会换个别样办法。俺常常想起，」他吸了一口雪茄，嘴里嚼着似的把烟吐出来，「安迪·布朗常说的话。安迪是个顶古怪的角儿，俺从前在瑟切斯特认得的。他喜好好东西，安迪就喜好，赶上买得起也决不亏待自个儿——就是说，兜里趁那个「去把它拿来」的时候。他常说：『小子们，什么时候攥住一张十块的票子，就赶紧叫它*进*了肚，或者*上*了身。今儿在世上，明儿就没了，』他说，『寿衣上可没缝口袋。』俺敢说，有时候俺真觉得他这话不算离谱。」哈勒姆先生宣称。「反正，」他添了一句，透出一股听者始料未及的哲理，「回头一看，俺为那些痛快日子花掉的钱，俺不心疼；俺心疼的是那些不花钱也照样能痛快、却白白放过去的日子。
-
-===Original===
-
-I’m inclined to think,” he remarked with an air of having given the matter consideration, “that after Adam an’ Eve got bounced out of the gard’n they kicked themselves as much as anythin’ fer not havin’ cleaned up the hull tree while they was about it.”
-John laughed and said that that was very likely among their regrets.
-“Trouble with me was,” said David, “that till I was consid’able older ’n you be I had to scratch grav’l like all possessed, an’ it’s hard work now sometimes to git the idee out of my head but what the money’s wuth more ’n the things. I guess,” he remarked, looking at the ivory-backed brushes and the various toilet knickknacks of cut-glass and silver which adorned John’s bureau, and indicating them with a motion of his hand, “that up to about now you ben in the habit of figurin’ the other way mostly.”
-“Too much so, perhaps,” said John; “but yet, after all, I don’t think I am sorry. I wouldn’t spend the money for those things now, but I am glad I bought them when I did.”
-“Jess so, jess so,” said David appreciatively. He reached over to the table and laid his cigar on the edge of a book, and, reaching for his hip pocket, produced a silver tobacco box, at which he looked contemplatively for a moment, opening and shutting the lid with a snap.
-“There,” he said, holding it out on his palm, “I was twenty years makin’ up my mind to buy that box, an’ to this day I can’t bring myself to carry it all the time. Yes, sir, I wanted that box fer twenty years. I don’t mean to say that I didn’t spend the wuth of it foolishly times over an’ agin, but I couldn’t never make up my mind to put that amount o’ money into that pertic’ler thing. I was alwus figurin’ that some day I’d have a silver tobacco box, an’ I sometimes think the reason it seemed so extrav’gant, an’ I put it off so long, was because I wanted it so much. Now I s’pose you couldn’t understand that, could ye?”
-“Yes,” said John, nodding his head thoughtfully, “I think I can understand it perfectly,” and indeed it spoke pages of David’s biography.
-“Yes, sir,” said David, “I never spent a small amount o’ money but one other time an’ got so much value, only I alwus ben kickin’ myself to think I didn’t do it sooner.”
-“Perhaps,” suggested John, “you enjoyed it all the more for waiting so long.”
-“No,” said David, “it wa’n’t that﻿—I dunno﻿—‘t was the feelin’ ’t I’d got there at last, I guess.
-
-===Chinese===
-
-俺还琢磨，」他一副把这事掂量过的神气，「亚当和夏娃叫人轰出园子以后，最捶胸顿足的一条，八成是悔恨当初没趁手续把那棵树整个儿摘利索。」
-约翰笑了，说在他们俩的悔恨单子上，这一条多半有名。
-「俺的难处是，」大卫说，「长到你这么大——还大不小的一阵子，俺都跟拚了命似的扒挠石子儿，如今有时候还扭转不过来一个念头：总觉得钱比钱买的东西金贵。俺猜，」他望着约翰衣柜上那些象牙背的刷子，还有切玻璃和银子的梳妆小零碎，抬手一一点，「到眼下为止，你算账多半是倒过来算的。」
-「只怕算得太倒过来了，」约翰说，「不过话说回来，我不觉得后悔。那些东西搁现在我不会再买了，可我高兴当初买了。」
-「正是，正是。」大卫深以为然。他探身到桌上，把雪茄搁在一本书的边儿上，伸手摸后裤兜，掏出一只银烟盒来，若有所思地端详了一会儿，啪嗒啪嗒地开合盒盖。
-「喏，」他摊开手掌托着它，「俺足足二十年才拿定主意买这只盒子，到今儿个也没狠下心天天带在身上。是这么回事，先生，俺惦记这盒子惦记了二十年。不是说这些年里俺没把它的钱十倍百倍地胡花掉过，可就是下不了决心，把那么一大笔搁在这一件东西上。俺老盘算着，早晚有一天俺要有一只银烟盒；俺有时候寻思，它之所以显得那么奢靡、俺一拖再拖，就因为俺太稀罕它了。这个你不会明白的，会吗？」
-「会，」约翰若有所思地点头，「我看我完全明白。」——这话也确实把大卫的传记写出了厚厚一册。
-「是，先生，」大卫说，「俺这辈子就一回，花一小笔钱换回这么大的值；只是俺老骂自个儿，怎么不早点儿下手。」
-「也许，」约翰试着说，「正等了那么久，才格外受用。」
-「不，」大卫说，「倒不是那个——俺说不清——俺想，是那种「总算熬到头了」的感觉。
-
-===Original===
-
-Fur’s waitin’ fer things is concerned, the’ is such a thing as waitin’ too long. Your appetite’ll change mebbe. I used to think when I was a youngster that if ever I got where I c’d have all the custard pie I c’d eat that’d be all ’t I’d ask fer. I used to imagine bein’ baked into one an’ eatin’ my way out. Nowdays the’s a good many things I’d sooner have than custard pie, though,” he said with a wink, “I gen’ally do eat two pieces jest to please Polly.”
-John laughed. “What was the other thing?” he asked.
-“Other thing I once bought?” queried David. “Oh, yes, it was the fust hoss I ever owned. I give fifteen dollars fer him, an’ if he wa’n’t a dandy you needn’t pay me a cent. Crowbait wa’n’t no name fer him. He was stun blind on the off side, an’ couldn’t see anythin’ in pertic’ler on the nigh side﻿—couldn’t get nigh ’nough, I reckon﻿—an’ had most ev’rythin’ wrong with him that c’d ail a hoss; but I thought he was a thoroughbred. I was ’bout seventeen year old then, an’ was helpin’ lock-tender on the Erie Canal, an’ when the’ wa’n’t no boat goin’ through I put in most o’ my time cleanin’ that hoss. If he got through ’th less ’n six times a day he got off cheap, an’ once I got up an’ give him a little attention at night. Yes, sir, if I got big money’s wuth out o’ that box it was mostly a matter of feelin’; but as fur ’s that old plugamore of a hoss was concerned, I got it both ways, for I got my fust real start out of his old carkiss.”
-“Yes?” said John encouragingly.
-“Yes, sir,” affirmed David, “I cleaned him up, an’ fed him up, an’ almost got ’im so’st he c’d see enough out of his left eye to shy at a load of hay close by; an’ fin’ly traded him off fer another record-breaker an’ fifteen dollars to boot.”
-“Were you as enthusiastic over the next one as the first?” asked John, laughing.
-“Wa’al,” replied David, relighting his temporarily abandoned cigar against a protest and proffer of a fresh one﻿—“wa’al, he didn’t lay holt on my affections to quite the same extent. I done my duty by him, but I didn’t set up with him nights. You see,” he added with a grin, “I’d got some used to bein’ a hoss owner, an’ the edge had wore off some.” He smoked for a minute or two in silence, with as much apparent relish as if the cigar had not been stale.
-“Aren’t you going on?” asked John at last.
-
-===Chinese===
-
-要说等东西，世上就有「等过了头」这一说。人的口味会变，兴许。俺小时候总想，哪天俺能蛋奶派管够，那就别无所求了。俺常想入非非，把自个儿烤进一只派里，一路吃出条道来。如今，比蛋奶派要紧的东西多了去了——不过，」他挤挤眼，「为了叫波莉高兴，俺一般还是吃两块。」
-约翰笑了。「另一回是什么？」他问。
-「另一回买的东西？」大卫问。「哦，是了，是俺头一匹自个儿的马。俺花十五块买的；他若不是一匹百里挑一的骏马，你一个子儿也不用给俺。说他垮得只剩个架子，那还是客气话。他外侧那只眼全瞎，里侧那只也瞧不大清什么——大抵是凑不近去瞧——浑身上下，凡是马能犯的毛病他一样不落；可俺当他是一匹纯血马。俺那年十七岁上下，在伊利运河上帮人看守船闸，没船过闸的工夫，俺全搭在刷洗那匹马上。一天不到六遍他就别想蒙混，有一回俺夜里还爬起来伺候了他一气。是这么回事，先生，那盒子要是值回票价，多半值在心上；可论那匹老蹩脚马，俺是两头都赚了——俺真正的头一脚，就是从他那把老骨头里挣出来的。」
-「哦？」约翰鼓励地问下去。
-「是，先生，」大卫证实，「俺把他刷洗、把他喂起来，末了差不多把他调教到，左眼能瞅见跟前的一车干草好打个惊闪；后来把他倒腾出去，换来另一匹破纪录的神驹，外加十五块钱。」
-「第二匹你还像头一匹那么痴吗？」约翰笑着问。
-「这个嘛，」大卫答道，顾不上约翰的抗议和递来的新雪茄，把撂下的雪茄重新点上——「这个嘛，他对俺心口的抓拢，就没那么深了。俺对他尽了本分，可没再整宿守着他。你瞧，」他咧嘴一乐，「俺多少习惯了当马主，那股新劲儿磨掉了几分。」他闷头抽了一两分钟，滋滋有味，全不像那雪茄已经走了味。
-「不往下讲了？」约翰终于问。
-
-===Original===
-
-“Wa’al,” he replied, pleased with his audience, “I c’d go on, I s’pose, fast enough an’ fur enough, but I don’t want to tire ye out. I reckon you never had much to do with canals?”
-“No,” said John, smiling, “I can’t say that I have, but I know something about the subject in a general way, and there is no fear of your tiring me out.”
-“All right,” proceeded David. “As I was sayin’, I got another equine wonder an’ fifteen dollars to boot fer my old plug, an’ it wa’n’t a great while before I was in the hoss bus’nis to stay. After between two an’ three years I had fifty or sixty hosses an’ mules, an’ took all sorts of towin’ jobs. Then a big towin’ concern quit bus’nis, an’ I bought their hull stock an’ got my money back three four times over, an’ by the time I was about twenty-one I had got ahead enough to quit the canal an’ all its works fer good, an’ go into other things. But there was where I got my livin’ after I run away f’m Buxton Hill. Before I got the job of lock-tendin’ I had made the trip to Albany an’ back twice﻿—‘walkin’ my passage,’ as they used to call it, an’ I made one trip helpin’ steer, so ’t my canal experience was putty thorough, take it all ’round.”
-“It must have been a pretty hard life,” remarked John.
-David took out his penknife and proceeded to impale his cigar upon the blade thereof. “No,” he said, to John’s proffer of the box, “this’ll last quite a spell yet. Wa’al,” he resumed after a moment, in reply to John’s remark, “viewin’ it all by itself, it *was* a hard life. A thing is hard though, I reckon, because it’s harder ’n somethin’ else, or you think so. Most things go by comparin’. I s’pose if the gen’ral run of trotters never got better ’n three ’n a half that a hoss that c’d do it in three ’d be fast, but we don’t call ’em so nowdays. I s’pose if at that same age you’d had to tackle the life you’d ’a’ found it hard, an’ the’ was hard things about it﻿—trampin’ all night in the rain, fer instance; sleepin’ in barns at times, an’ all that; an’ once the cap’n o’ the boat got mad at somethin’ an’ pitched me head over heels into the canal. It was about the close of navigation an’ the’ was a scum of ice. I scrambled out somehow, but he wouldn’t ’a’ cared if I’d ben drownded. He was an exception, though.
-
-===Chinese===
-
-「这个嘛，」他答道，对有这么个听客很是受用，「要讲，俺还讲得快、讲得长，可俺不想把你听腻了。俺猜你跟运河没打过多少交道？」
-「没有，」约翰笑着说，「不敢说有；不过大概齐还知道一点，你尽管讲。我听着不腻。」
-「好嘞，」大卫接着讲，「俺方才说了，那匹老蹩脚换回另一匹马中奇迹，还搭十五块；没多大工夫，俺就在马这个行当里站住了。两三年下来，俺手里有五六十匹马骡，什么拖带的活儿都接。后来一家大的拖运行当关张，俺把他们的存货整个儿盘了过来，本钱翻回来三四倍；到俺二十一岁上下，攒下的家底够俺永远撇下运河和它的一切营生，改做别的去了。可那就是俺从巴克斯顿山跑出来以后的饭碗。得上看闸的差事以前，俺往返奥尔巴尼两趟——一路「用脚挣船票」，那时人这么讲——还有一趟帮着掌舵，所以论运河的阅历，摊开总算，俺是十成的全乎。」
-「那想必是苦日子。」约翰说。
-大卫掏出小折刀，把雪茄戳在刀尖上。「不，」他对约翰递来的雪茄盒摆摆手，「这支还能烧一气。这个嘛，」他顿了顿，回应约翰那句话，「单拿出来看，那*是*苦日子。可东西之所以苦，俺想，是因为它比别的更苦，或是你以为它更苦。万事全靠比。俺寻思，要是寻常的快马都跑不过三分半，那匹三分里跑完的就算飞毛腿；如今俺们就不这么叫了。俺想，那个岁数换你去捱那种日子，你也会叫苦；那日子里也真有苦处——比如整宿蹚雨；有时睡草料棚，这一路的事；还有一回，船老大为什么事动了火，把俺一个倒栽葱扔进运河。那阵子航期快收了，水面上结着层冰碴。俺好歹扑腾上来；俺要是淹死了，他也不会放在心上。不过他是个例外。
-
-===Original===
-
-The canalers was a rough set in gen’ral, but they averaged fer disposition ’bout like the ord’nary run o’ folks; the’ was mean ones an’ clever ones; them that would put upon ye, an’ them that would treat ye decent. The work was hard an’ the grub wasn’t alwus much better ’n what you﻿—he, he, he!﻿—what you ben gettin’ at the Eagle” (John was now by the way of rather relishing jokes on that subject); “but I hadn’t ben raised in the lap o’ luxury﻿—not to any consid’able extent﻿—not enough to stick my nose up much. The men I worked fer was rough, an’ I got my share of cusses an’ cuffs, an’ once in a while a kick to keep up my spirit of perseverance; but, on the hull, I think I got more kindness ’n I did at home (leavin’ Polly out), an’ as fer gen’ral treatment, none on ’em c’d come up to my father, an’ wuss yet, my oldest brother ’Lish. The cap’n that throwed me overboard was the wust, but alongside o’ ’Lish he was a forty hosspower angil with a hull music store o’ harps; an’ even my father c’d ’a’ given him cards an’ spades; an’ as fer the victuals” (here David dropped his cigar end and pulled from his pocket the silver tobacco box)﻿—“as fer the victuals,” he repeated, “they mostly averaged up putty high after what I’d ben used to. Why, I don’t believe I ever tasted a piece of beefsteak or roast beef in my life till after I left home. When we had meat at all it was pork﻿—boiled pork, fried pork, pigs’ liver, an’ all that, enough to make you ’shamed to look a pig in the face﻿—an’ fer the rest, potatoes, an’ duff, an’ johnnycake, an’ meal mush, an’ milk emptins bread that you c’d smell a mile after it got cold. With ’leven folks on a small farm nuthin’ c’d afford to be eat that c’d be sold, an’ ev’rythin’ that couldn’t be sold had to be eat. Once in a while the’ ’d be pie of some kind, or gingerbread; but with ’leven to eat ’em I didn’t ever git more ’n enough to set me hankerin’.”
-“I must say that I think I should have liked the canal better,” remarked John as David paused. “You were, at any rate, more or less free﻿—that is, comparatively, I should say.”
-“Yes, sir, I did,” said David, “an’ I never see the time, no matter how rough things was, that I wished I was back on Buxton Hill.
-
-===Chinese===
-
-跑运河的一般是些粗人，可论心性，跟寻常百姓也就打个平均；有刁的也有厚的；有存心踩你的，也有拿你当人的。活计累，伙食也不总比你——嘿嘿嘿——比你在雄鹰客栈吃的强多少（如今约翰对拿这个打趣已经挺受用了）；可俺又不是蜜罐里泡大的——谈不上，差得远——不够俺翘鼻子的。俺伺候的东家粗鲁，俺挨的骂、吃的耳刮子一样不缺，偶尔还饶一脚，好维持俺坚韧不拔的志气；可总的说，俺寻思俺在外头得的善待比在家多（把波莉除开）；论待人，哪个也比不上俺爹——更糟的是俺的大哥伊莱什。那个把俺扔下水的船老大顶坏，可跟伊莱什一比，他是尊四十马力的天使，还白饶一整店的天琴；连俺爹也能让他两招；至于吃的」（说到这儿大卫的雪茄头掉了，他从兜里又掏出那只银烟盒）——「至于吃的，」他重申，「照俺过惯的日子比，他们那儿的伙食平均下来高得没边儿。嗐，俺敢说，离了家以前，俺这辈子没尝过一口牛排或烤牛肉。家里开荤就是猪——煮猪肉、煎猪肉、猪肝，这一路，多到叫你没脸正眼瞧一头猪；再就是土豆、蒸面布丁、玉米饼，还有放凉了一里地外就闻得见的酸奶头老面面包。十一个人的嘴对着一个小农场，能卖钱的就一样不能吃，卖不出去的就都得吃。偶尔有回派，或者姜饼；可十一个人分，俺从来没分到过够解馋的，刚把馋虫勾起来就没了。」
-「我得说，运河那条路我应当更喜欢些。」大卫停下来时约翰说。「至少你们多少是自由的——比较而言，我该说。」
-「是，先生，俺喜欢，」大卫说，「不管日子多糙，俺从来没一回想过要回巴克斯顿山去。
-
-===Original===
-
-I used to want to see Polly putty bad once in a while, an’ used to figure that if I ever growed up to be a man, an’ had money enough, I’d buy her a new pair o’ shoes an’ the stuff fer a dress, an’ sometimes my cal’lations went as fur ’s a gold breastpin; but I never wanted to see none o’ the rest on ’em, an’ fer that matter, I never did. Yes, sir, the old ditch was better to me than the place I was borned in, an’, as you say, I wa’n’t nobody’s slave, an’ I wa’n’t scairt to death the hull time. Some o’ the men was rough, but they wa’n’t cruel, as a rule, an’ as I growed up a little I was putty well able to look out fer myself﻿—wa’al, wa’al (looking at his watch), I guess you must ’a’ had enough o’ my meemores fer one sittin’.”
-“No, really,” John protested, “don’t go yet. I have a little proposal to make to you,” and he got up and brought a bottle from the bottom of the washstand.
-“Wa’al,” said David, “fire it out.”
-“That you take another cigar and a little of this,” holding up the bottle.
-“Got any glasses?” asked David with practical mind.
-“One and a tooth mug,” replied John, laughing. “Glass for you, tooth mug for me. Tastes just as good out of a tooth mug.”
-“Wa’al,” said David, with a comical air of yielding as he took the glass and held it out to John, “under protest, stric’ly under protest﻿—sooner than have my clo’es torn. I shall tell Polly﻿—if I should happen to mention it﻿—that you threatened me with vi’lence. Wa’al, here’s lookin’ at ye,” which toast was drunk with the solemnity which befitted it.
-
-===Chinese===
-
-俺只是隔三差五想波莉想得不行，老盘算着，俺要是长成了个男人，又趁了钱，就给她买双新鞋，扯块衣料，有时候盘算得远了，还想添一枚金胸针；可其余那些人，俺一个也不想再见——说到头来，也真一个没再见。是这么回事，先生，那条老水沟待俺，比俺生养的那个地方强；也像你说的，俺不是谁的奴隶，也不用成天价吓个半死。有些人粗，可照例不狠；俺稍稍长大点儿，也就很能照看自个儿了——这个嘛，这个嘛（看了看表），俺这一屁股陈年账，你一听管够了吧。」
-「不，真的，」约翰拦他，「先别走。我有个小小的提议。」说着起身，从盥洗架底下摸出一瓶酒来。
-「这个嘛，」大卫说，「放马过来。」
-「请您再来一支雪茄，再来一点儿这个。」他举了举酒瓶。
-「有杯子吗？」大卫问，很务实。
-「一只玻璃杯，还有一只漱口杯。」约翰笑着答。「玻璃杯给您，漱口杯归我。漱口杯喝起来滋味一样好。」
-「这个嘛，」大卫接过玻璃杯递向约翰，一脸滑稽的从命相，「俺可是抗议着依从的——总比叫你撕破俺的衣裳强。回头俺要是碰巧跟波莉提起，就说你拿凶器逼俺来着。这个嘛，敬你。」这一杯敬得郑重其事，配得上它该有的分量。
-
-## XXVI / 二十六
-===Original===
-
-The two men sat for a while smoking in silence, John taking an occasional sip of his grog. Mr. Harum had swallowed his own liquor “raw,” as was the custom in Homeville and vicinity, following the potation with a mouthful of water. Presently he settled a little farther down in his chair and his face took on a look of amused recollection.
-He looked up and gave a short laugh. “Speakin’ of canals,” he said, as if the subject had only been casually mentioned, “I was thinkin’ of somethin’.”
-“Yes?” said John.
-“E-up,” said David. “That old ditch f’m Albany to Buffalo was an almighty big enterprise in them days, an’ a great thing fer the prosperity of the State, an’ a good many better men ’n I be walked the ole towpath when they was young. Yes, sir, that’s a fact. Wa’al, some years ago I had somethin’ of a deal on with a New York man by the name of Price. He had a place in Newport where his fam’ly spent the summer, an’ where he went as much as he could git away. I was down to New York to see him, an’ we hadn’t got things quite straightened out, an’ he says to me, ‘I’m goin’ over to Newport, where my wife an’ fam’ly is, fer Sunday, an’ why can’t you come with me,’ he says, ‘an’ stay over till Monday? an’ we c’n have the day to ourselves over this matter?’ ‘Wa’al,’ I says, ‘I’m only down here on this bus’nis, an’ as I left a hen on, up home, I’m willin’ to save the time ’stid of waitin’ here fer you to git back, if you don’t think,’ I says, ‘that it’ll put Mis’ Price out any to bring home a stranger without no notice.’
-“ ‘Wa’al,’ he says, laughin’, ‘I guess she c’n manage fer once,’ an’ so I went along. When we got there the’ was a carriage to meet us, an’ two men in uniform, one to drive an’ one to open the door, an’ we got in an’ rode up to the house﻿—cottige, he called it, but it was built of stone, an’ wa’n’t only about two sizes smaller ’n the Fifth Avenue Hotel. Some kind o’ doin’s was goin’ on, fer the house was blazin’ with light, an’ music was playin’.
-“ ‘What’s on?’ says Price to the feller that let us in.
-“ ‘Sir and Lady somebody ’s dinin’ here tonight, sir,’ says the man.
-“ ‘Damn!’ says Price, ‘I fergot all about the cussed thing. Have Mr. Harum showed to a room,’ he says, ‘an’ serve dinner in my office in a quarter of an hour, an’ have somebody show Mr. Harum there when it’s ready.’
-“Wa’al,” pursued David, “I was showed up to a room.
-
-===Chinese===
-
-两人默默抽了一阵子烟，约翰时不时抿一口他的格罗格酒。哈勒姆先生的酒是「净」着咽下去的——霍姆维尔一带都这个规矩——咽完跟着灌一口水。过了一会儿，他往椅子里又沉了沉，脸上浮起一段回忆出来的笑意。
-他抬起头，短促地笑了一声。「说起运河，」他说，仿佛这题目不过是顺口带出来的，「我想起一桩事。」
-「哦？」约翰说。
-「呃——对，」大卫说。「从奥尔巴尼到水牛城那条老沟，搁当年是天大的事业，是本州兴旺的一件大功，好些比我强的人，年轻时都在那条老纤道上走过。真的，先生，这是实情。这个嘛，多年前我同一个纽约人有过一桩交易，他姓普赖斯。他在纽波特有一处宅子，家里人夏天去住，他自个儿一得空也往那儿跑。我下纽约去见他，事情还没完全谈妥，他就对我说：『这个礼拜天我要去纽波特，内人孩子都在那边，你何不跟我一道去，』他说，『住到礼拜一？这一天工夫咱们正好关起门来办这件事？』『呃，』我说，『我这趟下来就为这件事，家里灶上又坐着一只老母鸡，与其在这儿干等你回去，我倒乐意省下这点工夫——只要你不觉得，』我说，『招呼都不打就把个生人带回家，会不会叫普赖斯太太不自在。』
-『呃，』他笑着说，『我看她这一回总还对付得了，』我就跟着去了。到了那儿，有马车来接，还有两个穿号衣的人，一个赶车，一个开车门，我们上了车，一直驶到宅子跟前——他管它叫「村舍」，可它是石头砌的，也就比第五大道旅馆小着两号。宅子里正有什么事儿，满楼灯火通明，音乐演奏着。
-『今儿是什么事儿？』普赖斯问开门的那家伙。
-『某位爵士和爵士夫人今晚在这儿用膳，先生，』那人说。
-『该死！』普赖斯说，『把这遭瘟的事儿忘得精光。领哈勒姆先生到一间房里去，』他说，『一刻钟后在我书房开饭，饭好了叫人领哈勒姆先生过去。』
-「呃，」大卫接着说，「我就被领到楼上一间房里。
-
-===Original===
-
-The’ was lace coverin’s on the bed pillers, an’ a silk an’ lace spread, an’ more dum trinkits an’ bottles an’ lookin’-glasses ’n you c’d shake a stick at, an’ a bathroom, an’ Lord knows what; an’ I washed up, an’ putty soon one o’ them fellers come an’ showed me down to where Price was waitin’. Wa’al, we had all manner o’ things fer supper, an’ champagne, an’ so on, an’ after we got done, Price says, ‘I’ve got to ask you to excuse me, Harum,’ he says. ‘I’ve got to go an’ dress an’ show up in the drawin’-room,’ he says. ‘You smoke your cigar in here, an’ when you want to go to your room jes’ ring the bell.’
-“ ‘All right,’ I says. ‘I’m ’bout ready to turn in anyway.’ ”
-The narrator paused for a moment. John was rather wondering what it all had to do with the Erie Canal, but he said nothing.
-“Wa’al, next mornin’,” David resumed, “I got up an’ shaved an’ dressed, an’ set ’round waitin’ fer the breakfust bell to ring till nigh on to half-past nine o’clock. Bom-by the’ came a knock at the door, an’ I says, ‘Come in,’ an’ in come one o’ them fellers. ‘Beg pah’din, sir,’ he says. ‘Did you ring, sir?’
-“ ‘No,’ I says, ‘I didn’t ring. I was waitin’ to hear the bell.’
-“ ‘Thank you, sir,’ he says. ‘An’ will you have your breakfust now, sir?’
-“ ‘Where?’ I says.
-“ ‘Oh,’ he says, kind o’ grinnin’, ‘I’ll bring it up here, sir, d’rec’ly,’ he says, an’ went off. Putty soon come another knock, an’ in come the feller with a silver tray covered with a big napkin, an’ on it was a couple of rolls wrapped up in a napkin, a b’iled egg done up in another napkin, a cup an’ saucer, a little chiney coffeepot, a little pitcher of cream, some loaf sugar in a silver dish, a little pancake of butter, a silver knife, two little spoons like what the childern play with, a silver pepper duster an’ salt dish, an’ an orange. Oh, yes, the’ was another contraption﻿—a sort of a chiney wineglass. The feller set down the tray an’ says, ‘Anythin’ else you’d like to have, sir?’
-“ ‘No,’ I says, lookin’ it over, ‘I guess there’s enough to last me a day or two,’ an’ with that he kind o’ turned his face away fer a second or two. ‘Thank you, sir,’ he says. ‘The second breakfust is at half-past twelve, sir,’ an’ out he put.
-
-===Chinese===
-
-床枕头上罩着花边套，床上铺着绸子加花边的床罩，小摆设、瓶子、镜子，多得你数不过来，还有浴室，天知道还有些什么；我洗了一把，不多时一个穿号衣的下来领我到普赖斯等着的地方。呃，晚饭端上来各色各样的东西，香槟等等；吃完了，普赖斯说：『失陪了，哈勒姆，』他说。『我得去换礼服，到客厅里应个景，』他说。『你就在这儿抽雪茄，想回房了就摇铃。』
-『好，』我说。『反正我也差不多该睡了。』」
-说书人顿了一顿。约翰正纳闷这一切同伊利运河有什么相干，却没作声。
-「呃，第二天早上，」大卫接着讲，「我起来刮了脸穿了衣裳，坐着等开早饭的铃响，一直等到九点半都快敲过。过一阵子有人敲门，我说：『进来，』进来的又是那号衣家伙中的一个。『请原谅，先生，』他说。『是您摇铃了么，先生？』
-『没有，』我说，『我没摇铃。我是在等铃响。』
-『谢谢您，先生，』他说。『那么您现在就用早饭么，先生？』
-『在哪儿用？』我说。
-『哦，』他有点儿嘻皮地说，『我这就给您送到这屋里来，先生，』他说着走了。不多时又是一敲，那家伙端着银托盘进来，盘上盖着一块大餐巾；托盘上是两个餐巾裹着的圆面包，一个也用餐巾包着的白煮蛋，一副杯碟，一把瓷的小咖啡壶，一小罐奶油，一银碟方糖，一小饼黄油，一把银刀，两把小孩子过家家似的小匙，一只银胡椒筒和盐碟，还有一只橙子。哦对，还有一样家什——一种瓷质的小酒杯。家伙放下托盘说：『您还要点儿别的什么么，先生？』
-『不用了，』我打量着那托盘说，『我看够我吃一两天的了。』他听了把脸扭开了一两秒钟。『谢谢您，先生，』他说。『第二道早饭十二点半开，先生，』说完就出去了。
-
-===Original===
-
-Wa’al,” David continued, “the bread an’ butter was all right enough, exceptin’ they’d fergot the salt in the butter, an’ the coffee was all right; but when it come to the egg, dum’d if I wa’n’t putty nigh out of the race; but I made up my mind it must be hard-b’iled, an’ tackled it on that idee. Seems t’ amuse ye,” he said with a grin, getting up and helping himself. After swallowing the refreshment, and the palliating mouthful of water, he resumed his seat and his narrative.
-“Wa’al, sir,” he said, “that dum’d egg was about ’s near raw as it was when i’ was laid, an’ the’ was a crack in the shell, an’ fust thing I knowed it kind o’ c’lapsed, an’ I give it a grab, an’ it squirtid all over my pants, an’ the floor, an’ on my coat an’ vest, an’ up my sleeve, an’ all over the tray. Scat my —﻿—﻿—! I looked gen’ally like an ab’lition orator before the war. You never see such a mess,” he added, with an expression of rueful recollection. “I believe that dum’d egg held more ’n a pint.”
-John fairly succumbed to a paroxysm of laughter.
-“Funny, wa’n’t it?” said David dryly.
-“Forgive me,” pleaded John, when he got his breath.
-“Oh, that’s all right,” said David, “but it wa’n’t the kind of emotion it kicked up in my breast at the time. I cleaned myself up with a towel well ’s I could, an’ thought I’d step out an’ take the air before the feller ’d come back to git that tray, an’ mebbe rub my nose in’t.”
-“Oh, Lord!” cried John.
-“Yes, sir,” said David, unheeding, “I allowed ’t I’d walk ’round with my mouth open a spell, an’ git a little air on my stomech to last me till that second breakfust; an’ as I was pokin’ ’round the grounds I come to a sort of arbor, an’ there was Price, smokin’ a cigar.
-“ ‘Mornin’, Harum; how you feelin’?’ he says, gettin’ up an’ shakin’ hands; an’ as we passed the time o’ day, I noticed him noticin’ my coat. You see as they dried out, the egg spots got to showin’ agin.
-“ ‘Got somethin’ on your coat there,’ he says.
-“ ‘Yes,’ I says, tryin’ to scratch it out with my finger nail.
-“ ‘Have a cigar?’ he says, handin’ one out.
-“ ‘Never smoke on an empty stomach,’ I says.
-“ ‘What?’ he says.
-“ ‘Bad fer the ap’tite,’ I says, ‘an’ I’m savin’ mine fer that second breakfust o’ your’n.’
-“ ‘What!’ he says, ‘haven’t you had anythin’ to eat?’ An’ then I told him what I ben tellin’ you.
-
-===Chinese===
-
-「呃，」大卫接着说，「面包黄油倒没什么，只是黄油里忘了搁盐；咖啡也还过得去；可轮到那只蛋，见他的鬼，我差点儿就败下阵来；可我拿定主意它总该是煮老了的，就按这个路数下了手。瞧着好笑是吧，」他咧嘴一笑，站起身又给自己斟了一盅。把那口提神的咽下去，再灌一口压阵的水，他重新落座，重新开讲。
-「呃，先生，」他说，「那只见鬼的蛋，生得跟下下来的时候差不多，壳上又有一道纹；说时迟那时快，它整个儿塌了下去，我一把去抓，它噗地喷射出来，溅了我一裤子，溅了地板，溅了外套和背心，灌进袖筒，糊满托盘。哎呀我的——！我那模样，活像战前的一个废奴演说家。你没见过那么狼狈的场面，」他补一句，一脸懊恼的追忆。「我信那只见鬼的蛋装着不止一品脱。」
-约翰当真败给了一阵狂笑。
-「好笑，是不是？」大卫干巴巴地说。
-「饶了我，」约翰缓过气来，告饶道。
-「哦，没什么，」大卫说，「可它当年在我胸口踢起来的，不是这号感情。我用毛巾把自己好歹收拾了一把，寻思趁那家伙回来收托盘之前——免得他再拿它抹我一鼻子——出去走走透透气。」
-「哦，老天！」约翰喊。
-「是这么回事，先生，」大卫不理会，接着说，「我打算张着嘴溜达一阵，叫肚皮上也过过风，撑到那第二道早饭；我在园子里东逛西逛，走到一座凉棚跟前，普赖斯正在那儿抽雪茄。
-『早上好，哈勒姆；觉得怎么样？』他起身握手说；寒暄的当口，我瞧出他在瞧我的外套。你明白，蛋渍一干，又显出来了。
-『你外套上沾了点什么，』他说。
-『是，』我说，拿指甲去抠。
-『抽支雪茄？』他递过一支来。
-『空着肚子从不抽烟，』我说。
-『什么？』他说。
-『伤胃口，』我说，『我这胃口留着吃你那第二道早饭呢。』
-『什么！』他说，『你还没吃过东西？』于是我就把他当了你，把方才这番话对他说了一遍。
-
-===Original===
-
-Wa’al, sir, fust he looked kind o’ mad an’ disgusted, an’ then he laughed till I thought he’d bust, an’ when he quit he says, ‘Excuse me, Harum, it’s too damned bad; but I couldn’t help laughin’ to save my soul. An’ it’s all my fault too,’ he says. ‘I intended to have you take your breakfust with me, but somethin’ happened last night to upset me, an’ I woke with it on my mind, an’ I fergot. Now you jes’ come right into the house, an’ I’ll have somethin’ got fer you that’ll stay your stomach better ’n air,’ he says.
-“ ‘No,’ I says, ‘I’ve made trouble enough fer one day, I guess,’ an’ I wouldn’t go, though he urged me agin an’ agin. ‘You don’t fall in with the customs of this region?’ I says to him.
-“ ‘Not in that pertic’ler, at any rate,’ he says. ‘It’s one o’ the fool notions that my wife an’ the girls brought home f’m Eurup. I have a good solid meal in the mornin’, same as I alwus did,’ he says.”
-Mr. Harum stopped talking to relight his cigar, and after a puff or two, “When I started out,” he said, “I hadn’t no notion of goin’ into all the highways an’ byways, but when I git begun one thing’s apt to lead to another, an’ you never c’n tell jest where I *will* fetch up. Now I started off to tell somethin’ in about two words, an’ I’m putty near as fur off as when I begun.”
-“Well,” said John, “it’s Saturday night, and the longer your story is the better I shall like it. I hope the second breakfast was more of a success than the first one,” he added with a laugh.
-“I managed to average up on the two meals, I guess,” David remarked. “Wa’al,” he resumed, “Price an’ I set ’round talkin’ bus’nis an’ things till about twelve or a little after, mebbe, an’ then he turned to me an’ kind o’ looked me over an’ says, ‘You an’ me is about of a build, an’ if you say so I’ll send one of my coats an’ vests up to your room an’ have the man take yours an’ clean ’em.’
-“ ‘I guess the’ is ruther more egg showin’ than the law allows,’ I says, ‘an’ mebbe that ’d be a good idee; but the pants caught it the wust,’ I says.
-“ ‘Mine’ll fit ye,’ he says.
-“ ‘What’ll your wife say to seein’ me airifyin’ ’round in your git-up?’ I says. He gin me a funny kind of look. ‘My wife?’ he says. ‘Lord, she don’t know more about my clo’es ’n you do.’ That struck me as bein’ ruther curious,” remarked David. “Wouldn’t it you?”
-“Very,” replied John gravely.
-“Yes, sir,” said David.
-
-===Chinese===
-
-「呃，先生，他起先一副又气又嫌的相，跟着就笑，笑得我以为他要炸开；笑完了他说：『恕罪，哈勒姆，这太糟了；可我忍不住，忍住就没了命。这也全怪我，』他说。『我本打算叫你同我一起吃早饭的，可昨晚出了点事叫我心烦，一觉醒来心里还搁着它，就忘了。你这会儿就跟我进屋，我叫人给你弄点东西，比风顶饿顶得多，』他说。
-『不，』我说，『我这一天惹的麻烦够多了，』任他一劝再劝，我也不肯去。「你们这儿的地方风俗，你倒不入伙？』我问他。
-『至少那一项不入，』他说。『那是内人和姑娘们从欧洲带回来的糊涂讲究。我早上照旧吃一顿结结实实的，』他说。」
-哈勒姆先生停下来点雪茄，抽了两口，说：「我起头的时候，根本没打算一头扎进这些大街小巷；可我一开了头，一件事就爱牵出另一件事，你永远说不准我*到底*会扯到哪儿去。瞧，我本来打算两句话讲完一件事，这会儿离讲完还同才开头时差不多远。」
-「呃，」约翰说，「今儿是礼拜六晚上，你的故事越长我越爱听。但愿那第二道早饭比头一道像样些，」他笑着补一句。
-「两顿饭匀下来，我总还算扯平了，」大卫说。「呃，」他接着讲，「我跟普赖斯坐着谈生意谈闲天，谈到十二点上下，兴许还过一点儿，他朝我转过身来，把我上下打量了一番说：『你我这身量差不多，你要是愿意，我叫人把我一件外套一件背心送你房里去，叫那仆人把你的拿去清理清理。』
-『我看是蛋渍露得比法律许的多了点儿，』我说，『这主意兴许不坏；不过裤子遭得最惨，』我说。
-『我的准合你的身，』他说。
-『你太太瞧见我穿着你这行头四处晃悠，会说什么？』我说。他给了我一个怪有趣的眼色。『我的太太？』他说。『老天，她对我的衣裳，知道得不比你多。』我觉得这有点儿古怪，」大卫说。「你不觉得么？」
-「很觉得，」约翰一本正经地答。
-「就是，先生，」大卫说。
-
-===Original===
-
-“Wa’al, when we went into the eatin’ room the table was full, mostly young folks, chatterin’ an’ laughin’. Price int’duced me to his wife, an’ I set down by him at the other end of the table. The’ wa’n’t nothin’ wuth mentionin’; nobody paid any attention to me ’cept now an’ then a word from Price, an’ I wa’n’t fer talkin’ anyway﻿—I c’d have eat a raw dog. After breakfust, as they called it, Price an’ I went out onto the verandy an’ had some coffee, an’ smoked an’ talked fer an hour or so, an’ then he got up an’ excused himself to write a letter. ‘You may like to look at the papers awhile,’ he says. ‘I’ve ordered the hosses at five, an’ if you like I’ll show you ’round a little.’
-“ ‘Won’t your wife be wantin’ ’em?’ I says.
-“ ‘No, I guess she’ll git along,’ he says, kind o’ smilin’.
-“ ‘All right,’ I says, ‘don’t mind me.’ An’ so at five up come the hosses an’ the two fellers in uniform an’ all. I was lookin’ the hosses over when Price come out. ‘Wa’al, what do you think of ’em?’ he says.
-“ ‘Likely pair,’ I says, goin’ over an’ examinin’ the nigh one’s feet an’ legs. ‘Sore forr’ed?’ I says, lookin’ up at the driver.
-“ ‘A trifle, sir,’ he says, touchin’ his hat.
-“ ‘What’s that?’ says Price, comin’ up an’ examinin’ the critter’s face an’ head. ‘I don’t see anythin’ the matter with his forehead,’ he says. I looked up an’ give the driver a wink,” said David with a chuckle, “an’ he give kind of a chokin’ gasp, but in a second was lookin’ as solemn as ever.
-“I can’t tell ye jes’ where we went,” the narrator proceeded, “but anyway it was where all the nabobs turned out, an’ I seen more style an’ git-up in them two hours ’n I ever see in my life, I reckon. The’ didn’t appear to be no one we run across that, accordin’ to Price’s tell, was wuth under five million, though we may ’a’ passed one without his noticin’; an’ the’ was a good many that run to fifteen an’ twenty an’ over, an’ most on ’em, it appeared, was f’m New York. Wa’al, fin’ly we got back to the house a little ’fore seven. On the way back Price says, ‘The’ are goin’ to be three four people to dinner tonight in a quiet way, an’ the’ ain’t no reason why you shouldn’t stay dressed jest as you are, but if you would feel like puttin’ on evenin’ clo’es (that’s what he called ’em), why I’ve got an extry suit that’ll fit ye to a “tee,” ’ he says.
-“ ‘No,’ I says, ‘I guess I better not.
-
-===Chinese===
-
-「呃，我们进了饭厅，一桌人坐得满满的，多半是年轻人，叽叽喳喳又说又笑。普赖斯把我引见给他太太，我在他身边、桌子那一头坐下了。没什么值得一提的；没人理会我，只有普赖斯时不时搭一句话，再说我也无心说话——我都能生吞一条狗。那顿所谓的早饭之后，我和普赖斯出到游廊上喝了咖啡，抽烟闲谈了个把钟头，随后他起身告便，说要写封信。『你可以看看报，消遣一会儿，』他说。『马我定在五点，你要乐意，我带你稍稍转转。』
-『你太太不会要用马么？』我说。
-『不会，我看她过得去，』他有点儿笑着说。
-『好，』我说，『别管我。』
-于是五点钟，马来了，两个穿号衣的家伙等等全套也来了。我正围着马看，普赖斯出来了。『呃，你看它们怎么样？』他说。
-『像样的一对，』我说着走过去查看近侧那匹的蹄子和腿。『前额发炎了？』我抬头问车夫。
-『有一点儿，先生，』他碰了碰帽檐说。
-『什么？』普赖斯说着凑过来，端详那牲口的脸和头。『我看它脑门儿没什么毛病呀，』他说。我抬头朝车夫挤了挤眼，」大卫呵呵笑着说，「他咾了一口气似的，可一转眼又板得同方才一样庄重。
-我们到底去了哪些地方，我说不真了，」讲的人接着说，「反正净是大财主们出没的地界，那两个钟头里见的排场和行头，我这辈子怕也没见过那么多。照普赖斯的说法，一路碰见的，就没有身家不满五百万的——兴许也漏过去一个，是他没留意；好些位是一千五百万、两千万往上的，而且看样子多半是纽约来的。呃，末了不到七点，我们回到宅子。回来的路上普赖斯说：『今晚有三四位客人便饭，你原样穿这一身也没什么不行的，可你要是想穿上晚装（他是这么叫的），我有一套富余的，管保合身到「毫巅」，』他说。
-『不，』我说，『我看我还是不必吧。
-
-===Original===
-
-I reckon I’d better git my grip an’ go to the hotel. I sh’d be ruther bashful to wear your swallertail, an’ all them folks’ll be strangers,’ I says. But he insisted on’t that I sh’d come to dinner anyway, an’ fin’ly I gin in, an’ thinkin’ I might ’s well go the hull hog, I allowed I’d wear his clo’es; ‘but if I do anythin’ or say anythin’ ’t you don’t like,’ says I, ‘don’t say I didn’t warn ye.’ What would you ’a’ done?” Mr. Harum asked.
-“Worn the clothes without the slightest hesitation,” replied John. “Nobody gave your costume a thought.”
-“They didn’t appear to, fer a fact,” said David, “an’ I didn’t either, after I’d slipped up once or twice on the matter of pockets. The same feller brought ’em up to me that fetched the stuff in the mornin’; an’ the rig was complete﻿—coat, vest, pants, shirt, white necktie, an’, by gum! shoes an’ silk socks, an’, sir, scat my —﻿—﻿—! the hull outfit fitted me as if it was made fer me. ‘Shell I wait on you, sir?’ says the man. ‘No,’ I says, ‘I guess I c’n git into the things; but mebbe you might come up in ’bout quarter of an hour an’ put on the finishin’ touches, an’ here,’ I says, ‘I guess that brand of eggs you give me this mornin’ ’s wuth about two dollars apiece.’
-“ ‘Thank you, sir,’ he says, grinnin’, ‘I’d like to furnish ’em right along at that rate, sir, an’ I’ll be up as you say, sir.’ ”
-“You found the way to *his* heart,” said John, smiling.
-“My experience is,” said David dryly, “that most men’s hearts is located ruther closter to their britchis pockets than they are to their breast pockets.”
-“I’m afraid that’s so,” said John.
-“But this feller,” Mr. Harum continued, “was a putty decent kind of a chap. He come up after I’d got into my togs an’ pulled me here, an’ pulled me there, an’ fixed my necktie, an’ hitched me in gen’ral so’st I wa’n’t neither too tight nor too free, an’ when he got through, ‘You’ll do now, sir,’ he says.
-“ ‘Think I will?’ says I.
-“ ‘Couldn’t nobody look more fit, sir,’ he says, an’ I’m dum’d,” said David, with an assertive nod, “when I looked at myself in the lookin’-glass. I scurcely knowed myself, an’ (with a confidential lowering of the voice) when I got back to New York the very fust hard work I done was to go an’ buy the hull rig-out﻿—an’,” he added with a grin, “strange as it may appear, it ain’t wore out *yit*.”
-
-===Chinese===
-
-我看我还是拎起提包住旅馆去。你那燕尾服我穿着要害臊的，再说满座都是生人，』我说。可他一口咬定要我留下赴宴，末了我让了步；转念一想，索性一竿子到底，我就说要穿他的衣裳；『不过我要是做了什么、说了什么你不中意的，』我说，『可别怪我没打过招呼。』换了你，你怎么着？」哈勒姆先生问。
-「毫不含糊地穿上那身衣裳，」约翰答。「谁也没把你那身行头放在心上。」
-「确实像是没人理会，真真的，」大卫说，「我自己也没理会——只是在口袋的位置上失过一两回手。送衣裳上来的，还是早上端托盘的那个家伙；那身行头是全套的——外套、背心、裤子、衬衫、白领结，还有，好家伙！皮鞋和丝袜，而且，先生，哎呀我的——！整套上身，就像照着我做的。
-『要我伺候您更衣么，先生？』那人问。『不用，』我说，『这几件我还钻得进去；不过过一刻钟你兴许可以上来，替我收收尾；还有，』我说，『今儿早上你那种牌子的鸡蛋，我看一只值两块钱。』
-『谢谢您，先生，』他咧嘴笑着说，『这价钱我乐意一直供下去，先生；我照您说的点儿上来，先生。』」
-「你摸着了通*他*心的那条道，」约翰微笑道。
-「依我的经验，」大卫干巴巴地说，「大多数人的心，长的位置离马裤口袋近些，离胸口口袋远些。」
-「恐怕是这样，」约翰说。
-「不过这一个家伙，」哈勒姆先生接着说，「倒是个不赖的汉子。我钻进行头之后他上来了，把我这儿拽拽，那儿扯扯，替我整了领结，前后一收拾，叫我既不绷得慌也不垮得慌；收拾停当，他说：『您这就算成了，先生。』
-『你看着成？』我说。
-『谁也挑不出更齐整的了，先生，』他说；我对着镜子一照，」大卫斩钉截铁地点点头说，「嘿，见他的鬼。我差点儿不认得自己了；还有（他压低嗓门，透个机密），我一回到纽约，头一件苦差事就是跑去置办了同样的一整套；还有，」他咧嘴一乐，「说来你不信，它*到今天*也没穿破。」
-
-## XXVII / 二十七
-===Original===
-
-“People don’t dress for dinner in Homeville, as a rule, then,” John said, smiling.
-“No,” said Mr. Harum, “when they dress fer breakfust that does ’em fer all three meals. I’ve wore them things two three times when I’ve ben down to the city, but I never had ’em on but once up here.”
-“No?” said John.
-“No,” said David, “I put ’em on *once* to show to Polly how city folks dressed﻿—he, he, he, he!﻿—an’ when I come into the room she set forwud on her chair an’ stared at me over her specs. ‘What on airth!’ she says.
-“ ‘I bought these clo’es,’ I says, ‘to wear when bein’ ent’tained by the fust fam’lies. How do I look?’ I says.
-“ ‘Turn ’round,’ she says. ‘You look f’m behind,’ she says, ‘like a redheaded snappin’ bug, an’ in front,’ she says, as I turned agin, ‘like a reg’lar slinkum. I’ll bet,’ she says, ‘that you hain’t throwed away less ’n twenty dollars on that foolishniss.’ Polly’s a very conserv’tive person,” remarked her brother, “and don’t never imagine a vain thing, as the Bible says, not when she *knows* it, an’ I thought it wa’n’t wuth while to argue the point with her.”
-John laughed and said, “Do you recall that memorable interview between the governors of the two Carolinas?”
-“Nothin’ in the historical lit’riture of our great an’ glorious country,” replied Mr. Harum reverently, “sticks closter to my mind﻿—like a burr to a cow’s tail,” he added, by way of illustration. “Thank you, jest a mouthful.”
-“How about the dinner?” John asked after a little interlude. “Was it pleasant?”
-“Fust rate,” declared David. “The young folks was out somewhere else, all but one o’ Price’s girls. The’ was twelve at the table all told. I was int’duced to all of ’em in the parlor, an’ putty soon in come one of the fellers an’ said somethin’ to Mis’ Price that meant dinner was ready, an’ the girl come up to me an’ took holt of my arm. ‘You’re goin’ to take me out,’ she says, an’ we formed a procession an’ marched out to the dinin’ room. ‘You’re to sit by mammer,’ she says, showin’ me, an’ there was my name on a card, sure enough. Wa’al, sir, that table was a show! I couldn’t begin to describe it to ye.
-
-===Chinese===
-
-「这么说，霍姆维尔这儿的人照例不为正餐换礼服。」约翰笑着说。
-「不，」哈勒姆先生说，「他们要是为早饭穿上了，那一日三餐就全齐了。那种行头俺下城的时候穿过两三回，可在这上头，统共就上身过一回。」
-「哦？」约翰说。
-「不，」大卫说，「俺就穿*一回*，给波莉开开眼，瞧瞧城里人穿得什么样——嘿嘿嘿！——俺一进屋，她就在椅子上往前一欠身，从眼镜上头瞪俺。『这是个什么玩意儿！』她说。
-「『俺买的这身衣裳，』俺说，『是头等人家款待的时候穿的。俺这模样怎么样？』俺说。
-「『转过去。』她说。『你从后头看，』她说，『像只红头磕头虫；打前头看，』俺再转回来时她又说，『一副十足的窝囊相。俺敢打赌，』她说，『你这件蠢玩意儿，少说也扔了二十块钱。』」波莉这个人顶顶持重，」她弟弟评道，「从不妄想虚妄的事——圣经理说的——她*明知*的事上绝不，俺寻思犯不上跟她抬这个杠。」
-约翰笑了，说：「两位卡罗来纳州长那次难忘的会谈，您还记得吗？」
-「俺们这个伟大光荣国家的历史文献里，」哈勒姆先生一脸虔敬地答道，「再没有比那段贴俺心贴得紧的了——跟牛尾巴上的芒刺似的。」他打个比方。「谢谢，就沾一嘴。」
-「那顿晚饭呢？」经过这一小段过场，约翰问。「吃得痛快吗？」
-「头一等，」大卫宣称。「年轻人全上别处去了，就剩普莱斯家姑娘里的一个。满桌一共十二位。先在客厅里把俺一个个引见全了，不大会儿进来一个伙计，跟普莱斯太太咕哝了一句，意思是晚饭齐了，那姑娘就走过来挽住俺的胳膊。『您带俺出去，』她说，于是大伙儿排成一串，开进饭厅。『您坐妈妈旁边，』她说，给俺指了指；果然，那儿一张卡片上写着俺的名儿。这个嘛，先生，那张桌子真叫一个气派！俺跟你都说不利落。
-
-===Original===
-
-The’ was a hull flower garden in the middle, an’ a worked tablecloth; four five glasses of all colors an’ sizes at ev’ry plate, an’ a nosegay, an’ five six diff’rent forks an’ a lot o’ knives, though fer that matter,” remarked the speaker, “the’ wa’n’t but one knife in the lot that amounted to anythin’, the rest on ’em wouldn’t hold nothin’; an’ the’ was three four sort of chiney slates with what they call﻿—the﻿—you ’n me﻿—”
-“Menu,” suggested John.
-“I guess that’s it,” said David, “but that wa’n’t the way it was spelt. Wa’al, I set down an’ tucked my napkin into my neck, an’ though I noticed none o’ the rest on ’em seemed to care, I allowed that ’t wa’n’t *my* shirt, an’ mebbe Price might want to wear it agin ’fore ’twas washed.”
-John put his handkerchief over his face and coughed violently. David looked at him sharply. “Subject to them spells?” he asked.
-“Sometimes,” said John when he recovered his voice, and then, with as clear an expression of innocence as he could command, but somewhat irrelevantly, asked, “How did you get on with Mrs. Price?”
-“Oh,” said David, “nicer ’n a cotton hat. She appeared to be a quiet sort of woman that might ’a’ lived anywhere, but she was dressed to kill﻿—an’ so was the rest on ’em, fer that matter,” he remarked with a laugh. “I tried to tell Polly about ’em afterwuds, an’﻿—he, he, he!﻿—she shut me up mighty quick, an’ I thought myself at the time, thinks I, it’s a good thing it’s warm weather, I says to myself. Oh, yes, Mis’ Price made me feel quite to home, but I didn’t talk much the fust part of dinner, an’ I s’pose she was more or less took up with havin’ so many folks at table; but fin’ly she says to me, ‘Mr. Price was so annoyed about your breakfust, Mr. Harum.’
-“ ‘Was he?’ I says. ‘I was afraid you’d be the one that ’d be vexed at me.’
-“ ‘Vexed with you? I don’t understand,’ she says.
-“ ‘ ’Bout the napkin I sp’iled,’ I says. ‘Mebbe not actially sp’iled,’ I says, ‘but it’ll have to go into the wash ’fore it c’n be used agin.’ She kind o’ smiled, an’ says, ‘Really, Mr. Harum, I don’t know what you are talkin’ about.’
-“ ‘Hain’t nobody told ye?’ I says. ‘Well, if they hain’t they will, an’ I may ’s well make a clean breast on’t. I’m awful sorry,’ I says, ‘but this mornin’ when I come to the egg I didn’t see no way to eat it ’cept to peel it, an’ fust I knew it kind of exploded and daubed ev’rythin’ all over creation.
-
-===Chinese===
-
-桌子正当间儿是一整座花园，桌布上满绣着花；每位跟前四五种杯盏，五颜六色、大大小小，还各有一束小花，五六把不同的叉子、一大把刀子——不过说起来，」讲话的人评了一句，「那一堆刀里就一把顶用，其余的什么都切不住；另外还有三四块瓷板，上头印着他们叫作——那个——你我——」
-「菜单。」约翰提了个词儿。
-「俺想就是，」大卫说，「不过拼法不是那么个拼法。这个嘛，俺坐下，把餐巾往脖领里一掖；虽说俺瞧着旁人好像都不在意，可俺琢磨那衬衣又不是*俺的*，普莱斯兴许还没洗就想再穿一回呢。」
-约翰拿手绢捂住脸，咳了个天翻地覆。大卫锐利地睃他一眼。「常犯这毛病？」他问。
-「有时候。」约翰找回嗓音后说，随即拿出他所能摆出的最清白的表情——只是多少有点文不对题——问道：「您跟普莱斯太太处得怎么样？」
-「哦，」大卫说，「比棉帽还熨帖。她瞧着像一位随处住得下的安静女人，可她那身衣裳穿得能杀人——说起来满桌个个都那样，」他笑着评了一句。「俺后来想学给波莉听——嘿嘿嘿！——她三下两下就把俺堵回去了；俺当时自个儿也寻思，这大热天算件好事，俺跟自个儿说。哦，是了，普莱斯太太叫俺宾至如归，可晚饭前半截俺话不多，俺猜她也多少让满桌的人占去了；可末了她对俺说：『哈勒姆先生，普莱斯先生为您那顿早饭，心里可懊恼了。』
-「『是吗？』俺说。『俺还当要恼，也该您恼俺。』
-「『恼您？俺不明白。』她说。
-「『为俺糟蹋的那块餐巾，』俺说。『兴许还不算真糟蹋，』俺说，『可它不进一趟洗衣房，是没法再上桌了。』她微微一笑，说：『真格的，哈勒姆先生，俺不知道您在说什么。』
-「『没人跟您说过？』俺说。『好吧，没人说过早晚也有人会说，俺索性和盘托出。真是对不住，』俺说，『今儿早上吃到那颗蛋，俺瞧着除了剥壳没法下嘴，谁知一剥，它轰的一家伙，把满世界都炸花了。
-
-===Original===
-
-Yes’m,’ I says, ‘it went *off*, ’s ye might say, like old Elder Maybee’s powder,’ I guess,” said David, “that I must ’a’ ben talkin’ ruther louder ’n I thought, fer I looked up an’ noticed that putty much ev’ry one on ’em was lookin’ our way, an’ kind o’ laughin’, an’ Price in pertic’ler was grinnin’ straight at me.
-“ ‘What’s that,’ he says, ‘about Elder Maybee’s powder?’
-“ ‘Oh, nuthin’ much,’ I says, ‘jest a little supprise party the elder had up to his house.’
-“ ‘Tell us about it,’ says Price. ‘Oh, yes, do tell us about it,’ says Mis’ Price.
-“ ‘Wa’al,’ I says, ‘the’ ain’t much to it in the way of a story, but seein’ dinner must be most through,’ I says, ‘I’ll tell ye all the’ was of it. The elder had a small farm ’bout two miles out of the village,’ I says, ‘an’ he was great on raisin’ chickins an’ turkeys. He was a slow, putterin’ kind of an ole foozle, but on the hull a putty decent citizen. Wa’al,’ I says, ‘one year when the poultry was comin’ along, a family o’ skunks moved onto the premises an’ done so well that putty soon, as the elder said, it seemed to him that it was comin’ to be a ch’ice between the chickin bus’nis an’ the skunk bus’nis, an’ though he said he’d heard the’ was money in it, if it was done on a big enough scale, he hadn’t ben edicated to it, he said, and didn’t take to it *any* ways. So,’ I says, ‘he scratched ’round an’ got a lot o’ traps an’ set ’em, an’ the very next mornin’ he went out an’ found he’d ketched an ole he-one﻿—president of the comp’ny. So he went to git his gun to shoot the critter, an’ found he hadn’t got no powder. The boys had used it all up on woodchucks, an’ the’ wa’n’t nothin’ fer it but to git some more down to the village, an’, as he had some more things to git, he hitched up ’long in the forenoon an’ drove down.’ At this,” said David, “one of the ladies, wife to the judge, name o’ Pomfort, spoke up an’ says, ‘Did he leave that poor creature to suffer all that time? Couldn’t it have been put out of it’s misery some other way?’
-“ ‘Wa’al marm,’ I says, ‘I never happened to know but one feller that set out to kill one o’ them things with a club, an’ *he* put in most o’ *his* time fer a week or two up in the woods *hatin’* himself,’ I says. ‘He didn’t mingle in gen’ral soci’ty, an’ in fact,’ I says, ‘he had the hull road to himself, as ye might say, fer a putty consid’able spell.’
-
-===Chinese===
-
-是了，太太，』俺说，『它是*炸*了，可以说，跟梅比长老那罐火药一个样。』」大卫说，「俺想俺那会儿嗓门儿准比自觉的高，因为一抬头，满桌人差不多个个都在朝这边瞧，还都在笑，普莱斯尤其咧着大嘴冲俺乐。
-「『梅比长老的火药，是怎么回事？』他说。
-「『哦，没什么，』俺说，『长老家里的一场小小的突然惊喜会。』
-「『讲讲，』普莱斯说。『哦，一定讲讲。』普莱斯太太说。
-「『这个嘛，』俺说，『当故事讲没啥可讲的，可眼看饭也快吃完了，』俺说，『俺就把有的都倒出来。长老在村外两里地有个小农场，』俺说，『他养鸡养火鸡是一把好手。他是那种慢慢腾腾、磨磨蹭蹭的老糊涂，可总的说是个顶本分的公民。这个嘛，』俺说，『有一年，家禽眼看着要起来了，一窝臭鼬搬进了院子，日子过得那叫一个红火；用长老的话说，眼看就得在鸡行和臭鼬行之间挑一样了。他说他听说臭鼬行里也有钱可赚，只要规模够大，可他没受过那一行的教育，他说，怎么也喜欢不上来。于是，』俺说，『他四处扒挠，弄来一堆夹子下上，第二天一早跑出去一瞧，逮住一只老公的——公司董事长。他就回去取枪，要送那东西上路，一摸，没火药了。小子们打土拨鼠把火药用了个精光，没辙，只好下村里再买；他还有些旁的零碎要办，前半晌就套上车赶下去了。』」大卫说，「讲到这儿，一位太太——法官的太太，姓庞福特的——开了腔：『他把那可怜的小东西撂在那儿受了那么久的罪？就不能想个别的方式叫它解脱么？』
-「『这个嘛，太太，』俺说，『俺就认得一个伙计，起心拿棍子去结果那么个东西，*他*足足一两个礼拜，把大好光阴全搭在树林里*恨*自个儿上了，』俺说。『他不与人来往，实打实的，』俺说，『可以说有那么好一阵子，整条道都归他一个人走。』
-
-===Original===
-
-”
-John threw back his head and laughed. “Did she say any more?” he asked.
-“No,” said David with a chuckle. “All the men set up a great laugh, an’ she colored up in a kind of huff at fust, an’ then she begun to laugh too, an’ then one o’ the waiter fellers put somethin’ down in front of me an’ I went eatin’ agin. But putty soon Price, he says, ‘Come,’ he says, ‘Harum, ain’t you goin’ on? How about that powder?’
-“ ‘Wa’al,’ I says, ‘mebbe we had ought to put that critter out of his misery. The elder went down an’ bought a pound o’ powder an’ had it done up in a brown paper bundle, an’ put it with his other stuff in the bottom of his dem’crat wagin; but it come on to rain some while he was ridin’ back, an’ the stuff got more or less wet, an’ so when he got home he spread it out in a dishpan an’ put it under the kitchen stove to dry, an’ thinkin’ that it wa’n’t dryin’ fast enough, I s’pose, made out to assist Nature, as the sayin’ is, by stirrin’ on’t up with the kitchin poker. Wa’al,’ I says, ‘I don’t jes’ know how it happened, an’ the elder cert’inly didn’t, fer after they’d got him untangled f’m under what was left of the woodshed an’ the kitchin stove, an’ tied him up in cotton battin’, an’ set his leg, an’ put out the house, an’ a few things like that, bom-by he come round a little, an’ the fust thing he says was, “Wa’al, wa’al, wa’al!” “What is it, pa?” says Mis’ Maybee, bendin’ down over him. “That peowder,” he says, in almost no voice, “that peowder! I was jest stirrin’ on’t a little, an’ it went *o‑f‑f*, it went *o‑f‑f*,” he says, “*seemin’ly﻿—in﻿—a﻿—minute*!” an’ that,’ I says to Mis’ Price, ‘was what that egg done.’
-“ ‘We’ll have to forgive you that egg,’ she says, laughin’ like ev’rything, ‘for Elder Maybee’s sake’; an’ in fact,” said David, “they all laughed except one feller. He was an Englishman﻿—I fergit his name. When I got through he looked kind o’ puzzled an’ says” (Mr. Harum imitated his style as well as he could), “ ‘But ra’ally, Mr. Harum, you kneow that’s the way powdah always geoes off, don’t you kneow,’ an’ then,” said David, “they laughed harder ’n ever, an’ the Englishman got redder ’n a beet.”
-“What did you say?” asked John.
-“Nuthin’,” said David. “They was all laughin’ so’t I couldn’t git in a word, an’ then the waiter brought me another plateful of somethin’. Scat my —﻿—﻿—!”
-
-===Chinese===
-
-约翰仰头大笑。「她还有下文吗？」他问。
-「没了，」大卫嘿嘿一笑。「男人们哄堂大笑，她先是气得红了脸，跟着自己也笑了；这时一个伺候席的伙计往俺跟前搁下点什么，俺接着吃。可不大会儿，普莱斯说：『来嘛，』他说，『哈勒姆，不往下讲了？那火药到底怎么着了？』
-「『这个嘛，』俺说，『兴许俺们是得叫那小东西解脱解脱。长老下村买了一磅火药，拿棕纸包成一包，搁在他那辆轻便马车底下，跟别的零碎放一块儿；可回来路上赶上了雨，那玩意儿多少受了潮；到家他就把火药摊进一只洗衣盆，塞到厨房炉子底下烘。俺估摸他嫌干得慢，好比俗话说的，帮自然一把——拿火钩子搅和起来。这个嘛，』俺说，『俺说不清是怎么发生的，长老自然更说不清；因为等他们把他从柴棚和厨房炉子的残骸底下扒拉出来，拿棉絮把他裹上，给他正了腿，把房火扑灭，办完这一路事，好半晌他才缓过点儿气来，头一句话是：「这个嘛，这个嘛，这个嘛！」「怎么了，他爸？」梅比太太俯下身问。「那火、火药，」他声儿细得快没有了，「那火药！俺就搅了它一小下，它就*爆——了*，它就*爆——了*，」他说，「*眨——巴——眼——的功夫*！」』所以，』俺对普莱斯太太说，『那颗蛋就是那么回事。』
-「『看在梅比长老的份上，』她说，笑得前仰后合，『那颗蛋俺们只好饶了您』；」大卫说，「说真的，满桌全笑了，就除了一位。那是个英国人——名字俺忘了。俺讲完，他一脸纳闷地开口」（哈勒姆先生尽力学他的腔调）：「『不过说真的，哈勒姆先生，您知道火药总是这么爆的，对吧，您知道。』」大卫说，「这一下大伙儿笑得更凶了，那英国人脸红得赛甜菜。」
-「你怎么回的？」约翰问。
-「没回，」大卫说。「他们笑成那样，俺插不进嘴，跟着伺候的又给俺上了满满一盘什么。哎呀俺的——！」
-
-===Original===
-
-he exclaimed, “I thought that dinner ’d go on till kingdom come. An’ wine! Wa’al! I begun to feel somethin’ like the old feller did that swallered a full tumbler of white whisky, thinkin’ it was water. The old feller was temp’rence, an’ the boys put up a job on him one hot day at gen’ral trainin’. Somebody ast him afterwuds how it made him feel, an’ he said he felt as if he was sittin’ straddle the meetin’ house, an’ ev’ry shingle was a Jew’s-harp. So I kep’ mum fer a while. But jes’ before we fin’ly got through, an’ I hadn’t said nothin’ fer a spell, Mis’ Price turned to me an’ says, ‘Did you have a pleasant drive this afternoon?’
-“ ‘Yes’m,’ I says, ‘I seen the hull show, putty much. I guess poor folks must be ’t a premium ’round here. I reckon,’ I says, ‘that if they’d club together, the folks your husband p’inted out to me today could *almost* satisfy the requirements of the ’Merican Soci’ty fer For’n Missions.’ Mis’ Price laughed, an’ looked over at her husband. ‘Yes,’ says Price, ‘I told Mr. Harum about some of the people we saw this afternoon, an’ I must say he didn’t appear to be as much impressed as I thought he would. How’s that, Harum?’ he says to me.
-“ ‘Wa’al,’ says I, ‘I was thinkin’ ’t I’d like to bet you two dollars to a last year’s bird’s nest,’ I says, ‘that if all them fellers we seen this afternoon, that air over fifty, c’d be got together, an’ someone was suddinly to holler “**low bridge**!” that nineteen out o’ twenty ’d *duck their heads*.’ ”
-“And then?” queried John.
-“Wa’al,” said David, “all on ’em laughed some, but Price﻿—he jes’ lay back an’ roared, and I found out afterwuds,” added David, “that ev’ry man at the table, except the Englis’man, know’d what ‘low bridge’ meant from actial experience. Wa’al, scat my —﻿—﻿—!” he exclaimed, as he looked at his watch, “it ain’t hardly wuth while undressin’,” and started for the door. As he was halfway through it, he turned and said, “Say, I s’pose *you’d* ’a’ known what to do with that egg,” but he did not wait for a reply.
-
-===Chinese===
-
-他叫道，「俺当时寻思，这顿饭怕是要吃到世界末日。还有那个酒！这个嘛！俺渐渐觉出点儿滋味，像那个老伙计把一满杯白威士忌当水灌下去之后似的。那老伙计是戒酒会的；一年一度的全团操练，大热天，小子们设局灌了他。事后有人问他什么滋味，他说他觉着自个儿骑跨在礼拜堂顶上，每片瓦都是一张口弦琴。所以俺有一阵子装聋作哑。可临到散席之前，俺正好有一会儿没言语，普莱斯太太转过脸问俺：『今儿下午坐车兜得畅快吗？』
-「『畅快，太太，』俺说，『差不多看了个全场。俺猜这一带穷人怕是金贵得很。俺寻思，』俺说，『您丈夫今儿指给俺看的那些人家，只要凑一凑，*差不多*够上美国海外布道会的标准了。』普莱斯太太笑了，朝她丈夫那边望过去。『是，』普莱斯说，『俺把今儿下午见的人家给哈勒姆先生讲了讲；俺得说，他瞧着没俺指望的那么动容。怎么说，哈勒姆？』他对俺说。
-「『这个嘛，』俺说，『俺正想着，拿两块钱赌一只去年的鸟窝，』俺说，『今儿下午见着的那些伙计，凡是过了五十的，全凑到一块儿，要有人猛不丁喊一声「**低头过桥**！」二十个里头准有十九个*把脑袋一猫*。』」
-「后来呢？」约翰问。
-「这个嘛，」大卫说，「人人皆笑，普莱斯——他仰在椅子上笑得直不起腰。俺后来才知道，」大卫添了一句，「席上除了那英国人，个个都亲身领教过『低头过桥』是什么意思。哎呀俺的——！」他看了看表，叫道，「脱衣裳都不值当了。」说着起身朝门口去。走到一半，他回过头说：「哎，俺琢磨*你*准知道那颗蛋该怎么办。」可他没等回话就走了。
-
-## XXVIII / 二十八
-===Original===
-
-It must not be understood that the Harums, Larrabees, Robinsons, Elrights, and sundry who have thus far been mentioned, represented the only types in the prosperous and enterprising village of Homeville, and David perhaps somewhat magnified the onetime importance of the Cullom family, although he was speaking of a period some forty years earlier. Be that as it may, there were now a good many families, most of them descendants of early settlers, who lived in good and even fine houses, and were people of refinement and considerable wealth. These constituted a coterie of their own, though they were on terms of acquaintance and comity with the “village people,” as they designated the rank and file of the Homeville population. To these houses came in the summer sons and daughters, nieces, nephews, and grandchildren, and at the period of which I am writing there had been built on the shore of the lake, or in its vicinity, a number of handsome and stately residences by people who had been attracted by the beauty of the situation and the salubrity of the summer climate. And so, for some months in the pleasant season, the village was enlivened by a concourse of visitors who brought with them urban customs, costumes, and equipages, and gave a good deal of life and color to the village streets. Then did Homeville put its best foot forward and money in its pouch.
-“I ain’t what ye might call an old residenter,” said David, “though I was part raised on Buxton Hill, an’ I ain’t so well ’quainted with the nabobs; but Polly’s lived in the village ever sence she got married, an’ knows their fam’ly hist’ry, dam, an’ sire, an’ pedigree gen’ally. Of course,” he remarked, “I know all the men folks, an’ they know me, but I never ben into none o’ their houses except now an’ then on a matter of bus’nis, an’ I guess,” he said with a laugh, “that Polly ’d allow ’t she don’t spend all her time in that circle. Still,” he added, “they all know her, an’ ev’ry little while some o’ the women folks’ll come in an’ see her. She’s putty popular, Polly is,” he concluded.
-“I should think so, indeed,” remarked John.
-
-===Chinese===
-
-可别以为，方才提到的哈勒姆家、拉勒比家、罗宾逊家、埃尔赖特家以及诸家诸姓，就代表了兴旺进取的霍姆维尔全村的人品；大卫说起卡勒姆家当年的体面，兴许也多少夸大了些——虽说那是四十年前的光景了。且不管这个，如今村里也有不少人家，多半是早期拓荒者的后人，住着好宅子乃至华宅，是有教养、有可观家产的人。他们自成一个小圈子，虽然同「村里人」——他们对霍姆维尔升斗小民的统称——也讲客气、有来往。每到夏天，儿子女儿、侄子侄女、孙儿孙女们回到这些宅子里来；在我执笔的那个时候，湖滨或湖畔四近，已教看中这儿风景之美、夏日气候之爽的外来人盖起了好些漂亮气派的宅邸。于是，好时节里有那么几个月，一群群的游客给村子添了生气，他们带来了城里的规矩、城里的衣装、城里的车马，叫村中的街道平添许多活气与色彩。每到这时节，霍姆维尔便迈出它最体面的那只脚，钱也进了腰包。
-「我不算你所谓的老住户，」大卫说，「虽说我在巴克斯顿山上长大过一阵，同那些阔人也谈不上熟；可波莉打嫁人起就住在村里，他们那些家的家史——母系、父系、血统根底——她一概门儿清。当然，」他说，「那些男人我全认得，他们也认得我，只是除了偶尔为点买卖，我从不进他们哪一家的门；我猜呀，」他笑着说，「波莉也得承认，她的工夫并不是全泡在那个圈子里。话虽如此，」他补一句，「他们全认得她，隔三差五总有哪家的女眷进来看看她。她人缘不坏，我们波莉，」他总结道。
-「我看也是，可不是么，」约翰说。
-
-===Original===
-
-“Yes, sir,” said David, “the’s worse folks ’n Polly Bixbee, if she don’t put on no style; an’ the fact is, that some of the folks that lives here the year ’round, an’ always have, an’ call the rest on us ‘village people,’ ’r’ jest as countryfied in their way ’s me an’ Polly is in our’n﻿—only they don’t know it. ’Bout the only diff’rence is the way they talk an’ live.” John looked at Mr. Harum in some doubt as to the seriousness of the last remark.
-“Go to the ’Piscopal church, an’ have what they call dinner at six o’clock,” said David. “Now, there’s the The’dore Verjooses,” he continued; “the ’rig’nal Verjoos come an’ settled here some time in the thirties, I reckon. He was some kind of a Dutchman, I guess” [“Dutchman” was Mr. Harum’s generic name for all people native to the Continent of Europe]; “but he had some money, an’ bought land an’ morgidges, an’ so on, an’ havin’ money﻿—money was awful scurce in them early days﻿—made more; never spent anythin’ to speak of, an’ died pinchin’ the ’rig’nal cent he started in with.”
-“He was the father of Mr. Verjoos the other banker here, I suppose?” said John.
-“Yes,” said David, “the’ was two boys an’ a sister. The oldest son, Alferd, went into the law an’ done bus’nis in Albany, an’ afterw’ds moved to New York; but he’s always kept up the old place here. The old man left what was a good deal o’ propity fer them days, an’ Alf he kept his share an’ made more. He was in the Assembly two three terms, an’ afterw’ds member of Congress, an’ they do say,” remarked Mr. Harum with a wink, “that he never lost no money by his politics. On the other hand, The’dore made more or less of a muddle on’t, an’ ’mongst ’em they set him up in the bankin’ bus’nis. I say ‘them’ because the Verjooses, an’ the Rogerses, an’ the Swaynes, an’ a lot of ’em, is all more or less related to each other, but Alf’s reely the one at the bottom on’t, an’ after The ’d lost most of his money it was the easiest way to kind o’ keep him on his legs.”
-“He seems a good-natured, easygoing sort of person,” said John by way of comment, and, truth to say, not very much interested.
-“Oh, yes,” said David rather contemptuously, “you could drive him with a tow string. He don’t *know* enough to run away.
-
-===Chinese===
-
-「是呀，先生，」大卫说，「比起波莉·比克斯比来，天下有的是更差劲的人，哪怕她不摆架子；实情是，有些一年到头住在这儿、祖祖辈辈住在这儿、管我们其余人叫『村里人』的角色，论土气，同他们那一路比，我和波莉在我们这一路也不追多让——只是他们自己不知道罢了。差不多唯一的分别，就是他们说话和过日子的路数。」
-约翰望着哈勒姆先生，拿不准末了这句话有几分正经。
-「上圣公会，六点钟吃他们所谓的正餐，」大卫说。「就说西奥多·弗茹他们那一房吧，」他接着说；「老弗茹是三十年代什么时候来这儿落的老籍，我估摸。他算是个荷兰佬——」［「荷兰佬」是哈勒姆先生对一切欧洲大陆土生人士的统称］「——不过他手头有几个钱，置地呀、收抵押呀等等，那个年头钱金贵得吓人，有钱就能生钱；一辈子没花过什么像样的钱，死的时候，起家的那一文老本还攝在手心里。」
-「他就是这儿另一位银行家弗茹先生的父亲吧？」约翰说。
-「是，」大卫说，「哥儿俩，还有一个姐妹。老大阿尔弗雷德入了法律一行，在奥尔巴尼开业，后来搬去了纽约；可这儿的祖宅一直是他撑着的。老头子留下了一份产业，搁那年头算得上一注大家当，阿尔夫保住了自己那份，又挣了更多。他进州议会当了两三届议员，后来又进了国会，人家都说，」哈勒姆先生眨眨眼，「他从没在政治上亏过一个子儿。反过来说，西奥多把家当搞得七零八落，他们一伙人就合力把他扶进银行这一行。我说『一伙人』，是因为弗茹家、罗杰斯家、斯温家等等一大串彼此都沾亲带故，可真正在底下操盘的是阿尔夫；等西奥多把大部分家当赔光了，这是叫他站住脚的最省事的路数。」
-「他看着是个脾气好、好说话的人，」约翰敷衍了一句；说实话，兴味不大。
-「哦，可不是，」大卫不无轻蔑地说，「拿根纤绳就能赶着他走。他还没*聪明*到会跑掉。」
-
-===Original===
-
-But what I was gettin’ at was this: He an’ his wife﻿—he married one of the Tenakers﻿—has lived right here fer the Lord knows how long; born an’ brought up here both on ’em, an’ somehow we’re ‘village people’ an’ they ain’t, that’s all.”
-“Rather a fine distinction,” remarked his hearer, smiling.
-“Yes, sir,” said David. “Now, there’s old maid Allis, relative of the Rogerses, lives all alone down on Clark Street in an old house that hain’t had a coat o’ paint or a new shingle sence the three Thayers was hung, an’ she talks about the folks next door, both sides, that she’s knowed alwus, as ‘village people,’ and I don’t believe,” asserted the speaker, “she was ever away f’m Homeville two weeks in the hull course of her life. She’s a putty decent sort of a woman too,” Mr. Harum admitted. “If the’ was a death in the house she’d go in an’ help, but she wouldn’t never think of askin’ one on ’em to tea.”
-“I suppose you have heard it said,” remarked John, laughing, “that it takes all sorts of people to make a world.”
-“I think I hev heard a rumor to that effect,” said David, “an’ I guess the’ ’s about as much human nature in some folks as the’ is in others, if not more.”
-“And I don’t fancy that it makes very much difference to you,” said John, “whether the Verjooses or Miss Allis call you ‘village people’ or not.”
-“Don’t cut no figger at all,” declared Mr. Harum. “Polly ’n I are too old to set up fer shapes even if we wanted to. A good fair road-gait ’s good enough fer me; three square meals, a small portion of the ‘filthy weed,’ as it’s called in po’try, a hoss ’r two, a ten-dollar note where you c’n lay your hand on’t, an’ once in a while, when your consciunce pricks ye, a little somethin’ to permote the cause o’ temp’rence, an’ make the inwurd moniter quit jerkin’ the reins﻿—wa’al, I guess I c’n git along, heh?”
-“Yes,” said John, by way of making some rejoinder, “if one has all one needs it is enough.”
-“Wa’al, yes,” observed the philosopher, “that’s so, as you might say, up to a certain *point*, an’ in some *ways*. I s’pose a feller could git along, but at the same time I’ve noticed that, gen’ally speakin’, a leetle too big ’s about the right size.”
-“I am told,” said John, after a pause in which the conversation seemed to be dying out for lack of fuel, and apropos of nothing in particular, “that Homeville is quite a summer resort.”
-
-===Chinese===
-
-「可我本来要说是这么一桩事：他同他太太——他娶的是特纳克家的一位——天知道在这村里住了多久；两口子都是这儿土生土长，可不知怎么，我们算『村里人』，他们不算，就是这么回事。」
-「这分别可真精细，」听的人笑道。
-「是呀，先生，」大卫说。「就说老姑娘艾利斯吧，罗杰斯家的亲戚，一个人住在克拉克街上一所老宅里——那宅子打三个塞耶家的人被绞死那年起，就没上过一道漆、换过一片瓦——她提起两边的近邻，从小认识到老的，也叫『村里人』；而且我看，」说话的断言，「她这辈子统共就没离开过霍姆维尔两个礼拜。她也还是个不坏的女人，」哈勒姆先生承认。「谁家死了人，她会进去帮忙；可她绝不会想到请他们哪一位喝杯茶。」
-「你总听过那句俗话吧，」约翰笑着说，「这世界，得各色人等凑齐了才成。」
-「这话的风声我好像是听见过，」大卫说，「而且我看，有些人身上的人味儿，同旁人身上的一般多——没准儿还多些。」
-「我料想，弗茹家也好，艾利斯小姐也好，叫不叫你『村里人』，你都不大在乎，」约翰说。
-「一点儿不碍事，」哈勒姆先生宣称。「我和波莉都老了，就是想摆谱也摆不动了。我呀，一路不紧不慢的常速就挺好；一天三顿踏实饭，一小撮诗里所谓『龌龊的烟草』，一两匹马，一张随手摸得着的十块头钞票，再加上良心发作的时候，偶尔捐那么一点儿，赞助赞助戒酒大业，叫心里那位监国别再拽缰绳——呃，我看我就过得下去，嗯？」
-「是，」约翰应酬道，「人要什么有什么，也就够了。」
-「呃，是呀，」这位哲人评论道，「这话对，可以说，到某个*程度*为止，而且在某些*方面*。我想人是过得下去的；不过同时我也留意到，总的说来，稍微太大一丁点儿，才差不多正好。」
-「听说，」约翰在一段沉默之后说——话头眼看要因为没了柴火而熄下去——说的也并没什么因头，「霍姆维尔是个挺热闹的避暑地。」
-
-===Original===
-
-“Quite a consid’able,” responded Mr. Harum. “It has ben to some extent fer a good many years, an’ it’s gettin’ more an’ more so all the time, only diff’rent. I mean,” he said, “that the folks that come now make more show an’ most on ’em who ain’t visitin’ their relations either has places of their own or hires ’em fer the summer. One time some folks used to come an’ stay at the hotel. The’ was quite a fair one then,” he explained; “but it burned up, an’ wa’n’t never built up agin because it had got not to be thought the fash’nable thing to put up there. Mis’ Robinson (Dug’s wife), an’ Mis’ Truman, ’round on Laylock Street, has some fam’lies that come an’ board with them ev’ry year, but that’s about all the boardin’ the’ is nowdays.” Mr. Harum stopped and looked at his companion thoughtfully for a moment, as if something had just occurred to him.
-“The’ ’ll be more o’ your kind o’ folk ’round, come summer,” he said; and then, on a second thought, “you’re ’Piscopal, ain’t ye?”
-“I have always attended that service,” replied John, smiling, “and I have gone to St. James’s here nearly every Sunday.”
-“Hain’t they taken any notice of ye?” asked David.
-“Mr. Euston, the rector, called upon me,” said John, “but I have made no further acquaintances.”
-“E-um’m!” said David, and, after a moment, in a sort of confidential tone, “Do you like goin’ to church?” he asked.
-“Well,” said John, “that depends﻿—yes, I think I do. I think it is the proper thing,” he concluded weakly.
-“Depends some on how a feller’s ben brought up, don’t ye think so?” said David.
-“I should think it very likely,” John assented, struggling manfully with a yawn.
-“I guess that’s about my case,” remarked Mr. Harum, “an’ I sh’d have to admit that I ain’t much of a hand fer church-goin’. Polly has the princ’pal charge of that branch of the bus’nis, an’ the one I stay away from, when I *don’t* go,” he said with a grin, “ ’s the Prespyteriun.” John laughed.
-“No, sir,” said David, “I ain’t much of a hand for’t. Polly used to worry at me about it till I fin’ly says to her, ‘Polly,’ I says, ‘I’ll tell ye what I’ll do. I’ll compermise with ye,’ I says. ‘I won’t undertake to foller right along in your track﻿—I hain’t got the req’sit speed,’ I says, ‘but f’m now on I’ll go to church reg’lar on Thanksgivin’.’
-
-===Chinese===
-
-「相当热闹，不假，」哈勒姆先生应道。「多少年来就有些热闹，而且一年热似一年，只是热闹得不一样了。我是说，」他说，「如今来的这些个人，排场摆得更大，而且多数不是走亲戚的，要么自己置了宅子，要么夏天租一座。早年间有些人来了住旅馆。那时候旅馆还算像样，」他解释道；「后来烧了，再没重建，因为住那儿渐渐算不上体面事了。罗宾逊太太（杜格的内人），还有莱拉克街那边的杜鲁门太太，年年有几户人家来她们家搭伙，可如今搭伙的营生，差不多也就这点儿了。」
-哈勒姆先生停下来，若有所思地望了同伴一会儿，像忽然想起了什么。
-「等夏天一到，你这一路人会多起来，」他说；随即又转了个念头，「你是圣公会的吧？」
-「我一直是做那个礼拜的，」约翰笑着答，「到这儿以后，差不多每个礼拜天都上圣詹姆斯堂。」
-「他们没招呼过你么？」大卫问。
-「主任牧师尤斯顿先生来看过我，」约翰说，「别的就没什么往来了。」
-「嗯——哼！」大卫应了一声，过了一会儿，带着一种交心的口吻问：「你喜欢上教堂么？」
-「这个嘛，」约翰说，「看情形——嗯，我想是喜欢的。我想这是本分，」他收尾收得没什么力气。
-「也得看一个人是怎么长大的，你说是不是？」大卫说。
-「多半是，」约翰附和着，硬压住一个哈欠。
-「我想我大约就是这种情形，」哈勒姆先生说，「而且我不得不承认，上教堂我不算把好手。那一门生意主要归波莉掌管；我躲开的那一家——在我*不*去的时候，」他咧嘴一笑，「是长老会。」约翰笑了。
-「不，先生，」大卫说，「干这个我真不算把好手。波莉从前为这事磨我，磨到后来我就对她说：『波莉，』我说，『我告诉你我怎么办。我同你妥协，』我说。『我不答应一步不落跟着你的脚印走——我缺那个脚程，』我说，『可是从今往后，每逢感恩节我准上教堂。』」
-
-===Original===
-
-It was putty near Thanksgivin’ time,” he remarked, “an’ I dunno but she thought if she c’d git me started I’d finish the heat, an’ so we fixed it at that.”
-“Of course,” said John with a laugh, “you kept your promise?”
-“Wa’al, sir,” declared David with the utmost gravity, “fer the next five years I never missed attendin’ church on Thanksgivin’ day but *four* times; but after that,” he added, “I had to beg off. It was too much of a strain,” he declared with a chuckle, “an’ it took more time ’n Polly c’d really afford to git me ready.” And so he rambled on upon such topics as suggested themselves to his mind, or in reply to his auditor’s comments and questions, which were, indeed, more perfunctory than otherwise. For the Verjooses, the Rogerses, the Swaynes, and the rest, were people whom John not only did not know, but whom he neither expected nor cared to know; and so his present interest in them was extremely small.
-Outside of his regular occupations, and despite the improvement in his domestic environment, life was so dull for him that he could not imagine its ever being otherwise in Homeville. It was a year since the world﻿—his world﻿—had come to an end, and though his sensations of loss and defeat had passed the acute stage, his mind was far from healthy. He had evaded David’s question, or only half answered it, when he merely replied that the rector had called upon him. The truth was that some tentative advances had been made to him, and Mr. Euston had presented him to a few of the people in his flock; but beyond the point of mere politeness he had made no response, mainly from indifference, but to a degree because of a suspicion that his connection with Mr. Harum would not, to say the least, enhance his position in the minds of certain of the people of Homeville. As has been intimated, it seemed at the outset of his career in the village as if there had been a combination of circumstance and effort to put him on his guard, and, indeed, rather to prejudice him against his employer; and Mr. Harum, as it now appeared to our friend, had on one or two occasions laid himself open to misjudgment, if no more. No allusion had ever been made to the episode of the counterfeit money by either his employer or himself, and it was not till months afterward that the subject was brought up by Mr. Richard Larrabee, who sauntered into the bank one morning.
-
-===Chinese===
-
-「那时候离感恩节也不远了，」他说，「没准儿她盘算着，只要把我发动起来，这一程我能跑完，我们就这样讲定了。」
-「那当然，」约翰笑道，「你说话算话了？」
-「呃，先生，」大卫以最庄重的态度宣称，「往后那五年，感恩节上教堂，我只失谳过*四*回；可再往后，」他补一句，「我只得告免了。太熬人了，」他呵呵笑道，「把我拾擻出门的工夫，也花得叫波莉实在吃不消。」
-他就这么东拉西扯地讲下去，想到什么讲什么，或是应答听的人的评点和发问——那些评点发问，说实在的，多半是敷衍。弗茹家、罗杰斯家、斯温家等等，这些人约翰不但不认识，也没指望认识，更无意认识；所以他眼下的兴味小得很。
-攋开日常的营生，也不顾居家环境已见改善，日子于他实在乏味，乏味到他想不出在霍姆维尔还能有第二种过法。世界——他的世界——完蛋已有一年；失意与挫败之感虽说熬过了最剧烈的阶段，他的心绪离健全还远。方才大卫问起，他只答一句牧师来看过他，其实是回避，顶多算半个回答。实情是，人家对他有过几次试探的亲近，尤斯顿先生也把他引见给羊群里的几位；可是超出客套那一步，他一概没有回应——多半出于淡漠，也有几分是出于一层疑虑：他同哈勒姆先生的这层关系，说得轻些，也未必能抬高他在霍姆维尔某些人心目中的位置。前文已经点过，他刚到村里那阵子，仿佛天时人和凑成一气，要叫他存着戒心，甚至要叫他先入为主地看轻他的东家；而在我们这位朋友如今看来，哈勒姆先生也确实有一两回叫人容易看走了眼，如果不止于此的话。假钞那一段过节，东家从未提起，他自己也从未提起；直到几个月后，才有理查德·拉勒比先生在一个早晨踱进银行，把这话题打开了。
-
-===Original===
-
-Finding no one there but John, he leaned over the counter on his elbows, and, twisting one leg about the other in a restful attitude, proceeded to open up a conversation upon various topics of interest to his mind. Dick was Mr. Harum’s confidential henchman and factotum, although not regularly so employed. His chief object in life was apparently to get as much amusement as possible out of that experience, and he was quite unhampered by overnice notions of delicacy or bashfulness. But, withal, Mr. Larrabee was a very honest and loyal person, strong in his likes and dislikes, devoted to David, for whom he had the greatest admiration, and he had taken a fancy to our friend, stoutly maintaining that he “wa’n’t no more stuck-up ’n you be,” only, as he remarked to Bill Perkins, “he hain’t had the advantigis of your bringin’ up.”
-After some preliminary talk﻿—“Say,” he said to John, “got stuck with any more countyfit money lately?”
-John’s face reddened a little and Dick laughed.
-“The old man told me about it,” he said. “Say, you’d ought to done as he told ye to. You’d ’a’ saved fifteen dollars,” Dick declared, looking at our friend with an expression of the utmost amusement.
-“I don’t quite understand,” said John rather stiffly.
-“Didn’t he tell ye to charge ’em up to the bank, an’ let him take ’em?” asked Dick.
-“Well?” said John shortly.
-“Oh, yes, I know,” said Mr. Larrabee. “He said sumpthin’ to make you think he was goin’ to pass ’em out, an’ you didn’t give him no show to explain, but jest marched into the back room an’ stuck ’em onto the fire. Ho, ho, ho, ho! He told me all about it,” cried Dick. “Say,” he declared, “I dunno ’s I ever see the old man more kind o’ womble-cropped over anythin’. Why, he wouldn’t no more ’a’ passed them bills ’n he’d ’a’ cut his hand off. He, he, he, he! He was jest ticklin’ your heels a little,” said Mr. Larrabee, “to see if you’d kick, an’,” chuckled the speaker, “you *surely* did.”
-“Perhaps I acted rather hastily,” said John, laughing a little from contagion.
-“Wa’al,” said Dick, “Dave’s got ways of his own. I’ve summered an’ wintered with him now for a good many years, an’ *I* ain’t got to the bottom of him yet, an’,” he added, “I don’t know nobody that has.”
-
-===Chinese===
-
-见里头只有约翰一个，他便胳膊肘支在柜台上，一条腿悠闲地绕着另一条腿，就他心头种种有意思的题目攀谈起来。
-迪克是哈勒姆先生的心腹跟班兼万事帮办，虽说并不拿这份工钱。他人生的主要目标，看样子就是从这番阅历里榨出尽量多的乐子，而且全不受那套过分讲究的斯文或害臊的拘束。可是话得说回来，拉勒比先生是个极实诚、极忠心的人，爱憎分明，一心向着大卫，对大卫佩服得五体投地；他还挺喜欢我们这位朋友，一口咬定他「不比你更摆架子」，只是——他同比尔·珀金斯说——「他没摊上你那样的家教」。
-寒暄了一阵之后——「我说，」他对约翰说，「近来又收着假钞没有？」
-约翰的脸微微一红，迪克笑了。
-「老头子跟我说了，」他说。「我说，你当时该照他说的办。那你就省下十五块了，」迪克宣称，一脸的兴致看着我们这位朋友。
-「我不大明白，」约翰相当生硬地说。
-「他不是叫你把那钱记到银行账上，由他收走么？」迪克问。
-「怎么？」约翰简短地说。
-「哦，是，我知道，」拉勒比先生说。「他说了几句什么，叫你以为他要把那些票子花出去；你呢，没给他半点解释的工夫，径直开进后屋，把它们担到火上烧了。喍，喍，喍，喍！他原原本本都告诉我了，」迪克嚷道。「我说，」他宣称，「我还从没见老头子为什么事那么懊头懊脑过。喍，他要把那几张票子花出去，还不如把自个儿的手剁了呢。嘿，嘿，嘿，嘿！他不过是挠了挠你的脚后跟，」拉勒比先生说，「看看你会不会尥蹶子；结果呢，」说话的咯咯笑道，「你*真*尥了。」
-「兴许我是急躁了点儿，」约翰说着，也被逗得笑了。
-「呃，」迪克说，「戴夫自有他戴夫的路数。我跟他过了这么多年的冬夏，连*我*都还没摸到他的底；再说，」他补一句，「我也不认得谁摸到过。」
-
-## XXX / 三十
-===Original===
-
-If John Lenox had kept a diary for the first year of his life in Homeville most of its pages would have been blank.
-The daily routine of the office (he had no assistant but the callow Hopkins) was more exacting than laborious, but it kept him confined seven hours in the twenty-four. Still, there was time in the lengthened days as the year advanced for walking, rowing, and riding or driving about the picturesque country which surrounds Homeville. He and Mr. Harum often drove together after the bank closed, or after “tea,” and it was a pleasure in itself to observe David’s dexterous handling of his horses, and his content and satisfaction in the enjoyment of his favorite pastime. In pursuit of business he “jogged ’round,” as he said, behind the faithful Jinny, but when on pleasure bent, a pair of satin-coated trotters drew him in the latest and “slickest” model of top-buggies.
-“Of course,” he said, “I’d ruther ride all alone than not to ride at all, but the’s twice as much fun in’t when you’ve got somebody along. I ain’t much of a talker, unless I happen to git started” (at which assertion John repressed a smile), “but once in a while I like to have somebody to say somethin’ to. You like to come along, don’t ye?”
-“Very much indeed.”
-“I used to git Polly to come once in a while,” said David, “but it wa’n’t no pleasure to her. She hadn’t never ben used to hosses an’ alwus set on the edge of the seat ready to jump, an’ if one o’ the critters capered a little she’d want to git right out then an’ there. I reckon she never went out but what she thanked mercy when she struck the hoss block to git back with hull bones.”
-“I shouldn’t have thought that she would have been nervous with the reins in your hands,” said John.
-“Wa’al,” replied David, “the last time she come along somethin’ give the team a little scare an’ she reached over an’ made a grab at the lines. That,” he remarked with a grin, “was quite a good while ago. I says to her when we got home, ‘I guess after this you’d better take your airin’s on a stun-boat. You won’t be so liable to git run away with an’ throwed out,’ I says.”
-John laughed a little, but made no comment.
-“After all,” said David, “I dunno ’s I blamed her fer bein’ skittish, but I couldn’t have her grabbin’ the lines.
-
-===Chinese===
-
-约翰·莱诺克斯要是把他在霍姆维尔头一年的日子记成日记，那一本差不多页页都是白的。
-办事处（他底下没有帮手，只有个乳臭未干的霍普金斯）的日常事务，与其说累人，不如说琐碎缠人，可它一天二十四小时里锁他七个钟头。不过，随着年景向前，白日拉长，倒也有工夫去散步、划船，骑马或驾车兜一兜霍姆维尔四下那片风景如画的乡野。银行落账以后，或是「晚茶」以后，他常跟哈勒姆先生一起驾车出去；单看大卫摆弄他那几匹马的利落手法，看他沉在自己这桩心爱的消遣里那份自足惬意，本身就是一桩乐趣。为生意奔忙的时候，照他的话说，他「颠儿颠儿」地赶着忠心的金尼；可要是出去取乐，拉车的就是一对缎子毛皮的光亮快马，车是顶时新、「顶溜光」的活顶小马车。
-「当然，」他说，「赶不上搭伴儿，俺宁可一个人驾；可有人同行，乐子就翻一倍。俺算不上多健谈的，除非恰好打开了话匣子」（对这个断语，约翰憋住了一个笑），「可俺隔三差五也想有个人说说话。你乐意一块儿来，是不是？」
-「非常乐意。」
-「俺从前偶尔拉上波莉，」大卫说，「可对她算不得乐子。她从来没惯过马，永远坐在座位边儿上，随时预备跳车；哪匹小牲口稍稍撒个欢儿，她当场就要求下去。俺估摸她回回出去，两只脚踩回上马石、骨头还囫囵着的时候，都得谢天谢地。」
-「缰绳在您手里，她还会紧张，这我可没想到。」约翰说。
-「这个嘛，」大卫答道，「末了那回她同去，不知什么惊了牲口一下，她探过身来就抓缰绳。那，」他咧嘴一乐，「可是老早以前的事了。到家俺跟她说：『俺想往后你最好坐石船去兜风，不容易叫马惊了把你甩出去。』俺说。」
-约翰笑了笑，没搭腔。
-「说到底，」大卫说，「她胆小俺也不能怪她，可俺不能由着她抓缰绳。
-
-===Original===
-
-It’s curi’s,” he reflected, “I didn’t used to mind what I rode behind, nor who done the drivin’, but I’d have to admit that as I git older I prefer to do it myself, I ride ev’ry once in a while with fellers that c’n drive as well, an’ mebbe better, ’n I can, an’ I know it, but if anythin’ turns up, or looks like it, I can’t help wishin’ ’t I had holt o’ the lines myself.”
-The two passed a good many hours together thus beguiling the time. Whatever David’s other merits as a companion, he was not exacting of response when engaged in conversation, and rarely made any demands upon his auditor.
----
-During that first year John made few additions to his social acquaintance, and if in the summer the sight of a gay party of young people caused some stirrings in his breast, they were not strong enough to induce him to make any attempts toward the acquaintance which he might have formed. He was often conscious of glances of curiosity directed toward himself, and Mr. Euston was asked a good many questions about the latest addition to his congregation.
-Yes, he had called upon Mr. Lenox and his call had been returned. In fact, they had had several visits together﻿—had met out walking once and had gone on in company. Was Mr. Lenox “nice”? Yes, he had made a pleasant impression upon Mr. Euston, and seemed to be a person of intelligence and good breeding﻿—very gentlemanlike. Why did not people know him? Well, Mr. Euston had made some proffers to that end, but Mr. Lenox had merely expressed his thanks. No, Mr. Euston did not know how he happened to be in Homeville and employed by that queer old Mr. Harum, and living with him and his funny old sister; Mr. Lenox had not confided in him at all, and though very civil and pleasant, did not appear to wish to be communicative.
-So our friend did not make his entrance that season into the drawing or dining rooms of any of what David called the “nabobs’ ” houses. By the middle or latter part of October Homeville was deserted of its visitors and as many of that class of its regular population as had the means to go with and a place to go to.
-It was under somewhat different auspices that John entered upon the second winter of his sojourn. It has been made plain that his relations with his employer and the kind and lovable Polly were on a satisfactory and permanent footing.
-
-===Chinese===
-
-也怪，」他若有所思，「早年间俺不在乎身后驾的是什么，也不在乎赶车的是谁；可俺得认账，人上了年纪，就宁可自个儿赶。俺隔三差五也搭那些赶得跟俺一样好、兴许更好的伙计的车，俺心里有数；可一有什么动静，或者像要有什么动静，俺就管不住地想，缰绳要攥在俺自个儿手里才好。」
-两人就这样消磨掉许多个钟头。不论大卫当同伴还有多少别的长处，他聊起天来从不苛求应答，也难得向他那位听客索取什么。
----
-头一年里，约翰在社交相识上几乎没有什么添进项。夏天，望见一伙兴冲冲的年轻人，他胸口也不无荡漾，可那点荡漾还不足以叫他主动去攀那份本来攀得上的交情。他常常觉出人家朝他投来的好奇目光；关于教会里这位新来的会友，尤斯顿先生让人问了一回又一回。
-是，他拜访过莱诺克斯先生，回拜也回过了。其实他们互相走动过几回——有一回散步撞见，还结伴走了一程。莱诺克斯先生「好吗」？好，他给尤斯顿先生的印象很愉快，瞧着是位有见识、有教养的人——很有些绅士风度。那怎么大家都不认识他呢？这个嘛，尤斯顿先生往这上头使过几回劲，可莱诺克斯先生只是道谢。不，尤斯顿先生不知道他怎么落到霍姆维尔来，受雇于那么个古怪的老哈勒姆先生，还同他和他那位滑稽的老姐姐住在一处；莱诺克斯先生压根儿没跟他交过心，人虽然客气可亲，瞧着却不想多说。
-于是咱这位朋友那一季没能在任何一户大卫口中的「大财主」家的客厅或饭厅里登场。到十月过半、将近月底，霍姆维尔就送空了它的游客，连同那一等走得起也有处可去的常住人家。
-约翰迎来旅居的第二个冬天，光景已大不相同。他的东家、还有好心又可爱的波莉待他如何，前文已交代得明白：那是一种妥帖而长久的情分。
-
-===Original===
-
-“I’m dum’d,” said David to Dick Larrabee, “if it hain’t got putty near to the p’int when if I want to git anythin’ out o’ the common run out o’ Polly, I’ll have to ask John to fix it fer me. She’s like a cow with a calf,” he declared.
-“David sets all the store in the world by him,” stated Mrs. Bixbee to a friend, “though he don’t jes’ let on to﻿—not in so many words. He’s got a kind of a notion that his little boy, if he’d lived, would ’a’ ben like him some ways. I never seen the child,” she added, with an expression which made her visitor smile, “but as near ’s I c’n make out f’m Dave’s tell, he must ’a’ ben redheaded. Didn’t you know ’t he’d ever ben married? Wa’al, he was fer a few years, though it’s the one thing﻿—wa’al, I don’t mean exac’ly that﻿—it’s *one* o’ the things he don’t have much to say about. But once in a while he’ll talk about the boy, what he’d be now if he’d lived, an’ so on; an’ he’s the greatest hand fer childern﻿—everlastin’ly pickin’ on ’em up when he’s ridin’ and such as that﻿—an’ I seen him once when we was travelin’ on the cars go an’ take a squawlin’ baby away f’m it’s mother, who looked ready to drop, an’ lay it across that big chest of his, an’ the little thing never gave a whimper after he got it into his arms﻿—jest went right off to sleep. No,” said Mrs. Bixbee, “I never had no childern, an’ I don’t know but what I was glad of it at the time; Jim Bixbee was about as much baby as I thought I could manage, but now﻿—”
-There was some reason for not concluding the sentence, and so we do not know what was in her mind.
-
-===Chinese===
-
-「俺敢说，」大卫对迪克·拉腊比讲，「眼瞅着快到这个地步了：俺想从波莉那儿得点什么寻常不容易到手的好处，都得求约翰替俺去说。她如今像头带犊儿的母牛。」他宣称。
-「大卫把他疼到骨头缝里了，」比克斯比太太对一位朋友说，「虽说他不肯那么露——话不点破。他心里有个念想，他那小男孩要是活着，有几处准得像他。那孩子俺没见过，」她添了一句，那副神情逗得来客直笑，「可照戴夫的说法俺估摸，那孩子准是个红头发。你知道他成过家么？这个嘛，他成过几年家，虽说那是他……这个嘛，俺也不单指那一件——那是他*不大*提的几件事里的一件。可他偶尔也念叨那孩子，说他要是活着，如今该是什么样，这一路的话；他是顶喜欢小孩儿的人——坐车出门见着就往车上抱，这一路的事——有一回俺们坐火车，俺亲眼见他从一个眼看要散架的娘怀里接过一个哭嚎的奶娃娃，往他那个宽胸脯上一横，小东西一进他胳膊就一声不吭了——直挺挺睡了过去。不，」比克斯比太太说，「俺没养过孩子；当年俺是不是庆幸，俺说不好；吉姆·比克斯比那么一个大婴孩，俺就觉着够俺操持的了。可如今——」
-这句话没说完自有它的缘故，所以她心里想的什么，我们也就无从知道了。
-
-## XXXI / 三十一
-===Original===
-
-The year that had passed had seemed a very long one to John, but as the months came and went he had in a measure adjusted himself to the change in his fortunes and environment; and so as time went on the poignancy of his sorrow and regret diminished, as it does with all of us. Yet the sight of a gray-haired man still brought a pang to his heart, and there were times of yearning longing to recall every line of the face, every detail of the dress, the voice, the words, of the girl who had been so dear to him, and who had gone out of his life as irrevocably, it seemed to him, as if by death itself. It may be strange, but it is true that for a very long time it never occurred to him that he might communicate with her by mailing a letter to her New York address to be forwarded, and when the thought came to him the impulse to act upon it was very strong, but he did not do so. Perhaps he would have written had he been less in love with her, but also there was mingled with that sentiment something of bitterness which, though he could not quite explain or justify it, did exist. Then, too, he said to himself, “Of what avail would it be? Only to keep alive a longing for the impossible.” No, he would forget it all. Men had died and worms had eaten them, but not for love. Many men lived all their lives without it and got on very well too, he was aware. Perhaps some day, when he had become thoroughly affiliated and localized, he would wed a village maiden, and rear a Freeland County brood. Our friend, as may be seen, had a pretty healthy mind, and we need not sympathize with him to the disturbance of our own peace.
-Books accumulated in the best bedroom. John’s expenses were small, and there was very little temptation, or indeed opportunity, for spending. At the time of his taking possession of his quarters in David’s house he had raised the question of his contribution to the household expenses, but Mr. Harum had declined to discuss the matter at all and referred him to Mrs. Bixbee, with whom he compromised on a weekly sum which appeared to him absurdly small, but which she protested she was ashamed to accept. After a while a small upright piano made its appearance, with Aunt Polly’s approval.
-“Why, of course,” she said. “You needn’t to hev ast me. I’d like to hev you anyway.
-
-===Chinese===
-
-过去这一年，在约翰觉着实在漫长；可月份来来去去，他对自身际遇和环境的变迁总算安顿了几分；于是随着时光流转，那份悲伤悔恨的尖锐，也像咱们所有人一样，慢慢钝了。然而望见头发花白的男人，他心口还是要疼一下；有些时候，他渴念得厉害，想唤回那张脸的每一根线条、衣着的每一处细节，还有那姑娘的声音、话语——她曾是他心头那么亲的人，而她走出了他的生命；照他看来，走得像死了一样，再唤不回。说来奇怪，却是实情：有很长一段日子，他压根儿没想到可以往她纽约的住址寄一封信请人转交；等这念头冒出来，照着办的冲动又十分强烈，可他没有写。兴许他对她的爱要是少一点儿，倒写得出手；只是那份感情里还掺着一点苦味，他虽然说不清、也摆不平这苦味的道理，可它确确实实在。再说，他跟自己讲：「写了又有什么用？不过叫一份无望的想望多活几天罢了。」不，他要把它统统忘掉。古来的男人们为爱死过、叫虫子啃过——可不是为爱死的。多少人一辈子没有它，照样过得好好的，这个他知道。兴许有朝一日，等他彻头彻尾落了地、生了根，他就娶一位村里的姑娘，养一窝弗里兰县的儿女。咱这位朋友，看得出，心智康健得很；我们不必为他分忧分到搅了自家的安宁。
-顶好的那间卧室里，书越积越多。约翰开销很小，花钱的诱惑本就不多，机会更是几乎没有。搬进大卫家的住处时，他提过一回应摊多少家用，可哈勒姆先生根本不肯商量，把他推给比克斯比太太；太太跟他在一个每周的数目上讲妥——那数目小得叫他觉得荒唐，她却还嫌收了脸上挂不住。过些日子，一架小竖式钢琴进了门，那是波莉姑妈点了头的。
-「哎呀，那还用问，」她说，「你原本不必来问俺。不管怎么着俺都乐意。
-
-===Original===
-
-I like music ever so much, an’ so does David, though I guess it would floor him to try an’ raise a tune. I used to sing quite a little when I was younger, an’ I gen’ally help at church an’ prayer meetin’ now. Why, cert’nly. Why not? When would you play if it wa’n’t in the evenin’? David sleeps over the wing. Do you hear him snore?”
-“Hardly ever,” replied John, smiling. “That is to say, not very much﻿—just enough sometimes to know that he is asleep.”
-“Wa’al,” she said decidedly, “if he’s fur enough off so ’t you can’t hear *him*, I guess he won’t hear *you* much, an’ he sure won’t hear you after he gits to sleep.”
-So the piano came, and was a great comfort and resource. Indeed, before long it became the regular order of things for David and his sister to spend an hour or so on Sunday evenings listening to his music and their own as well﻿—that is, the music of their choice﻿—which latter was mostly to be found in “Carmina Sacra” and “Moody and Sankey”; and Aunt Polly’s heart was glad indeed when she and John together made concord of sweet sounds in some familiar hymn tune, to the great edification of Mr. Harum, whose admiration was unbounded.
----
-“Did I tell you,” said David to Dick Larrabee, “what happened the last time me an’ John went ridin’ together?”
-“Not’s I remember on,” replied Dick.
-“Wa’al, we’ve rode together quite a consid’able,” said Mr. Harum, “but I hadn’t never said anythin’ to him about takin’ a turn at the lines. This day we’d got a piece out into the country an’ I had the brown colts. I says to him, ‘Ever do any drivin’?”
-“ ‘More or less,’ he says.
-“ ‘Like to take the lines fer a spell?’ I says.
-“ ‘Yes,’ he says, lookin’ kind o’ pleased, ‘if you ain’t afraid to trust me with ’em,’ he says.
-“ ‘Wa’al, I’ll be here,’ I says, an’ handed ’em over. Wa’al, sir, I see jest by the way he took holt on ’em it wa’n’t the fust time, an’ we went along to where the road turns in through a piece of woods, an’ the track is narrer, an’ we run slap onto one o’ them dum’d road-engines that had got wee-wawed putty near square across the track. Now I tell ye,” said Mr. Harum, “them hosses didn’t like it fer a cent, an’ tell the truth I didn’t like it no better. We couldn’t go ahead fer we couldn’t git by the cussed thing, an’ the hosses was ’par’ntly tryin’ to git back under the buggy, an’, scat my —﻿—﻿—!
-
-===Chinese===
-
-俺顶喜欢音乐，戴维也一样——虽说俺估摸叫他起个调儿，能把他难趴下。俺年轻那会儿歌唱得不少，如今教堂和祷告会上，俺一般也帮着唱。哎呀，自然可以。为什么不可以？不在晚上弹，你还挑什么时候弹？戴维睡在厢房上头。你听得见他打呼不？」
-「几乎听不见，」约翰笑着答，「就是说，不常听得见——有时候刚好够知道他睡着了。」
-「这个嘛，」她斩钉截铁，「他要远到你看*不见*他，那他也就听不大见*你*；等他睡实了，更是一准儿听不见。」
-于是钢琴来了，成了莫大的安慰和倚傍。真的，没过多久，周日晚间听一两个钟头的音乐，就成了大卫姐弟的定例——听他的音乐，也听他们自己的，即他们点的那一路——多半出在《圣歌集》和《穆迪与桑基》两本里；每回跟约翰一起，在某支熟稔的圣歌调子里弄出一片和谐的妙音，波莉姑妈的心是真欢喜，哈勒姆先生也大受教益，他那分叹服漫无边际。
----
-「俺跟你讲过没有，」大卫对迪克·拉腊比说，「上回俺跟约翰一块儿出去驾车，出了什么事？」
-「记不得你讲过。」迪克答。
-「这个嘛，俺们一道驾过不老少回，」哈勒姆先生说，「可俺从没跟他说过叫他上手缰绳的话。那天俺们出到乡下一截，驾的是那对栗色驹子。俺问他：『驾过车没有？』
-「『多少驾过。』他说。
-「『愿不愿意掌一阵缰绳？』俺说。
-「『愿意，』他说，瞧着有几分欢喜，『只要你不怕交给我。』他说。
-「『这个嘛，俺就在这儿坐着。』俺说着，把缰绳递了过去。这个嘛，先生，光看他接缰绳那一下，俺就知道他不是头一回；俺们一路走到大路拐进一片树林子的地方，道窄了，迎面正撞上那么一台倒霉的路上蒸汽机，歪歪扭扭，横在道上快成个正十字了。俺告诉你，」哈勒姆先生说，「那两匹马一点儿也不喜欢它，说实话俺也一样不喜欢。往前走不成——那挨千刀的玩意儿堵着过不去；两匹马明摆着在想倒退到车厢底下去，哎呀俺的——！」
-
-===Original===
-
-if he didn’t straighten ’em out an’ back ’em ’round in that narrer road, an’ hardly scraped a wheel. Yes, sir,” declared Mr. Harum, “I couldn’t ’a’ done it slicker myself, an’ I don’t know nobody that could.”
-“Guess you must ’a’ felt a little ticklish yourself,” said Dick sympathetically, laughing as usual.
-“Wa’al, you better believe,” declared the other. “The’ was ’bout half a minute when I’d have sold out mighty cheap, an’ took a promise fer the money. He’s welcome to drive any team in *my* barn,” said David, feeling﻿—in which view Mr. Larrabee shared﻿—that encomium was pretty well exhausted in that assertion.
-“I don’t believe,” said Mr. Harum after a moment, in which he and his companion reflected upon the gravity of his last declaration, “that the’s any dum thing that feller can’t do. The last thing ’s a piany. He’s got a little one that stands up on it’s hind legs in his room, an’ he c’n play it with both hands ’thout lookin’ on. Yes, sir, we have reg’lar concerts at my house ev’ry Sunday night, admission free, an’ childern half price, an’,” said David, “you’d ought to hear him an’ Polly sing, an’﻿—he, he, he! you’d ought to *see* her singin’﻿—tickleder ’n a little dog with a nosegay tied to his tail.”
-
-===Chinese===
-
-他不慌不忙把两匹马捋顺，就着那条窄道倒车掉了个头，轮子几乎没蹭着一星。是这么回事，先生，」哈勒姆先生宣称，「俺自个儿也办不了那么利索，俺也不认得谁办得了。」
-「你自己当时八成也捏一把汗吧。」迪克照例笑着说，很是体贴。
-「这个嘛，那还用说，」对方宣称。「有那么半分钟，俺贱卖贱卖，赊账都肯。俺马棚里随便哪一乘车，都随他驾。」大卫说。他觉得——拉腊比先生也作如是观——这句考语已是把话夸到了头。
-「俺不信，」哈勒姆先生过了一会儿说；这一会儿里，他和同伴都掂了掂他上一句宣言的分量。「俺不信有那小伙子办不来的倒霉事。顶新一样是钢琴。他屋里有一架小的，用两条后腿站着的，他能两只手一齐弹，眼睛都不用看。是这么回事，先生，俺家如今每礼拜天晚上开正式音乐会，免票入场，小孩儿半价。还有，」大卫说，「你真该听听他跟波莉唱，还有——嘿嘿嘿！你更该*看看*她唱的模样——美得像条尾巴上拴了花束的小狗儿。」
-
-## XXXII / 三十二
-===Original===
-
-Our friend’s acquaintance with the rector of St. James’s church had grown into something like friendship, and the two men were quite often together in the evening. John went sometimes to Mr. Euston’s house, and not unfrequently the latter would spend an hour in John’s room over a cigar and a chat. On one of the latter occasions, late in the autumn, Mr. Euston went to the piano after sitting a few minutes and looked over some of the music, among which were two or three hymnals. “You are musical,” he said.
-“In a modest way,” was the reply.
-“I am very fond of it,” said the clergyman, “but have little knowledge of it. I wish I had more,” he added in a tone of so much regret as to cause his hearer to look curiously at him. “Yes,” he said, “I wish I knew more﻿—or less. It’s the bane of my existence,” declared the rector with a half laugh. John looked inquiringly at him, but did not respond.
-“I mean the music﻿—so called﻿—at St. James’s,” said Mr. Euston. “I don’t wonder you smile,” he remarked; “but it’s not a matter for smiling with me.”
-“I beg pardon,” said John.
-“No, you need not,” returned the other, “but really﻿—Well, there are a good many unpleasant and disheartening experiences in a clergyman’s life, and I can, I hope, face and endure most of them with patience, but the musical part of my service is a never-ending source of anxiety, perplexity, and annoyance. I think,” said Mr. Euston, “that I expend more nerve tissue upon that branch of my responsibilities than upon all the rest of my work. You see we can not afford to pay any of the singers, and indeed my people﻿—some of them, at least﻿—think fifty dollars is a great sum for poor little Miss Knapp, the organist. The rest are volunteers, or rather, I should say, have been pressed into the service. We are supposed to have two sopranos and two altos; but in effect it happens sometimes that neither of a pair will appear, each expecting the other to be on duty. The tenor, Mr. Hubber, who is an elderly man without any voice to speak of, but a very devout and faithful churchman, is to be depended upon to the extent of his abilities; but Mr. Little, the bass﻿—well,” observed Mr. Euston, “the less said about him the better.”
-“How about the organist?” said John. “I think she does very well, doesn’t she?”
-“Miss Knapp is the one redeeming feature,” replied the rector, “but she has not much courage to interfere.
-
-===Chinese===
-
-我们这位朋友同圣詹姆斯堂主任牧师的交情，已经近乎友谊了，两人晚上时常聚在一处。约翰有时去尤斯顿先生府上，后者也往往到约翰房里消磨一个钟头，抽抽烟聊聊天。深秋的一个这样的晚上，尤斯顿先生坐了几分钟便走到钢琴前，翻了翻琴上的乐谱，其中有两三本赞美诗集。「你懂音乐，」他说。
-「略通一点，」对方答。
-「我很喜爱它，」牧师说，「可是懂得太少。但愿懂得多些，」他补上一句，语气里的憾恨之重，叫听的人不禁诧异地看他。「是啊，」他说，「但愿我懂得多些——要不就少些。它是我此生的祸根，」主任牧师半笑着宣称。约翰询问般地望着他，没有接话。
-「我是说圣詹姆斯堂的那音乐——所谓的音乐，」尤斯顿先生说。「你笑我不足为怪，」他说；「可这在我不是个可笑的题目。」
-「恕我失礼，」约翰说。
-「不，不必，」对方答道，「可是说真的——唉，牧师的一生里有的是不痛快、叫人灰心的遭遇，其中大半，我希望，我都能以忍耐面对、承受；唯独礼拜里的音乐那一门，是我焦虑、惶惑、烦恼的无尽之源。我想，」尤斯顿先生说，「我花在这份职责上的脑髓，比花在其余全部工作上的加起来还多。你瞧，歌者我们是付不起工钱的；说实在的，我的教民——至少有些人——觉得给那位可怜的小个子风琴师纳普小姐五十块就是天大的数目了。其余的都是志愿的，或者不如说，是被拉来服役的。照编制我们有两名女高音、两名女低音；可实际上有时一对儿谁也不露面，一个指望另一个当值。男高音哈伯先生上了年纪，嗓子谈不上了，人却是极虔诚、极尽本分的教友，他那点能力是靠得住的；至于男低音利特尔先生——呃，」尤斯顿先生说，「他这个人，还是少说为妙。」
-「风琴师呢？」约翰说。「我看她弹得挺不错，是不是？」
-「纳普小姐是唯一可取的一点，」牧师答道，「可她不大敢去管。
-
-===Original===
-
-Hubber is nominally the leader, but he knows little of music.” Mr. Euston gave a sorry little laugh. “It’s trying enough,” he said, “one Sunday with another, but on Christmas and Easter, when my people make an unusual effort, and attempt the impossible, it is something deplorable.”
-John could not forbear a little laugh. “I should think it must be pretty trying,” he said.
-“It is simply corroding,” declared Mr. Euston.
-They sat for a while smoking in silence, the contemplation of his woes having apparently driven other topics from the mind of the harassed clergyman. At last he said, turning to our friend:
-“I have heard your voice in church.”
-“Yes?”
-“And I noticed that you sang not only the hymns but the chants, and in a way to suggest the idea that you have had experience and training. I did not come here for the purpose,” said Mr. Euston, after waiting a moment for John to speak, “though I confess the idea has occurred to me before, but it was suggested again by the sight of your piano and music. I know that it is asking a great deal,” he continued, “but do you think you could undertake, for a while at least, to help such a lame dog as I am over the stile? You have no idea,” said the rector earnestly, “what a service you would be doing not only to me, but to my people and the church.”
-John pulled thoughtfully at his mustache for a moment, while Mr. Euston watched his face. “I don’t know,” he said at last in a doubtful tone. “I am afraid you are taking too much for granted﻿—I don’t mean as to my good will, but as to my ability to be of service, for I suppose you mean that I should help in drilling your choir.”
-“Yes,” replied Mr. Euston. “I suppose it would be too much to ask you to sing as well.”
-“I have had no experience in the way of leading or directing,” replied John, ignoring the suggestion, “though I have sung in church more or less, and am familiar with the service, but even admitting my ability to be of use, shouldn’t you be afraid that my interposing might make more trouble than it would help? Wouldn’t your choir resent it? Such people are sometimes jealous, you know.”
-“Oh, dear, yes,” sighed the rector. “But,” he added, “I think I can guarantee that there will be no unpleasant feeling either toward you or about you.
-
-===Chinese===
-
-哈伯名义上是领唱，可他差不多不懂音乐。」尤斯顿先生发出一声苦笑。「平常一个礼拜挨一个礼拜，也就够受的了，」他说，「可一到圣诞节、复活节，我的教民们格外使劲，去够那够不着的东西，那就真正是惨不忍闻了。」
-约翰忍不住笑了。「我想那一定相当难熬，」他说。
-「简直是销魂蚀骨，」尤斯顿先生宣称。
-两人默默抽了一阵子烟；这位受折磨的牧师心里显然装满了他的苦难，别的题目都被挤了出去。末了他转向我们这位朋友说：
-「我在教堂里听见过你的嗓音。」
-「哦？」
-「我留意到你不但唱赞美诗，连应答的启应曲也唱，那个唱法，听着就像受过训练、有过阅历。我今天不是为这个来的，」尤斯顿先生说，他等了约翰一刻，见他没有开口，「虽然我承认这念头早动过，见了你的钢琴和乐谱，它又冒上来了。我知道这要求提得太重，」他接着说，「可你想，你能不能担起来——哪怕只担一阵子——扶我这样一条瘸腿狗越过篱阶？你想象不出，」牧师恳切地说，「这对我不但是多大的恩德，对我的教民和教堂都是。」
-约翰若有所思地拈了一会儿上髭，尤斯顿先生望着他的脸。「我不知道，」他终于带着迟疑的口气说。「我怕你想得太当然——不是指我的好意，是指我出力的本事；我想你的意思是要我帮你操练唱诗班吧。」
-「正是，」尤斯顿先生答。「要是连唱也请你唱，那我想就要求过头了。」
-「领唱也好，指挥也好，我都没有经验，」约翰不接那个茬，答道，「虽说教堂里我也多少唱过，礼拜的规矩也熟；可就算承认我帮得上忙，你不怕我插一手，添的乱比帮的忙还多么？你的唱诗班不会记恨么？这种人有时候是好妒的，你知道。」
-「哎，是啊，」牧师叹道。「不过，」他补一句，「我想我可以担保，对你也好、因你也好，都不会有不痛快的心思。
-
-===Original===
-
-Your being from New York will give you a certain prestige, and their curiosity and the element of novelty will make the beginning easy.”
-There came a knock at the door and Mr. Harum appeared, but, seeing a visitor, was for withdrawing.
-“Don’t go,” said John. “Come in. Of course you know Mr. Euston.”
-“Glad to see ye,” said David, advancing and shaking hands. “You folks talkin’ bus’nis?” he asked before sitting down.
-“I am trying to persuade Mr. Lenox to do me a great favor,” said Mr. Euston.
-“Well, I guess he won’t want such an awful sight o’ persuadin’,” said David, taking a chair, “if he’s able to do it. What does he want of ye?” he asked, turning to John. Mr. Euston explained, and our friend gave his reasons for hesitating﻿—all but the chief one, which was that he was reluctant to commit himself to an undertaking which he apprehended would be not only laborious but disagreeable.
-“Wa’al,” said David, “as fur ’s the bus’nis itself ’s concerned, the hull thing’s all nix-cum-rouse to me; but as fur ’s gettin’ folks to come an’ sing, you c’n git a barn full, an’ take your pick; an’ a feller that c’n git a pair of hosses an’ a buggy out of a tight fix the way you done a while ago ought to be able to break in a little team of half a dozen women or so.”
-“Well,” said John, laughing, “*you* could have done what I was lucky enough to do with the horses, but﻿—”
-“Yes, yes,” David broke in, scratching his cheek, “I guess you got me that time.”
-Mr. Euston perceived that for some reason he had an ally and advocate in Mr. Harum. He rose and said good night, and John escorted him downstairs to the door. “Pray think of it as favorably as you can,” he said, as they shook hands at parting.
-“Putty nice kind of a man,” remarked David when John came back; “putty nice kind of a man. ’Bout the only ’quaintance you’ve made of his kind, ain’t he? Wa’al, he’s all right fur ’s he goes. Comes of good stock, I’m told, an’ looks it. Runs a good deal to emptins in his preachin’ though, they say. How do you find him?”
-“I think I enjoy his conversation more than his sermons,” admitted John with a smile.
-“Less of it at times, ain’t the’?” suggested David.
-
-===Chinese===
-
-你从纽约来，这本身就给你一层身份；他们的好奇心加上新鲜劲儿，会让开头容易。」
-这时有人敲门，哈勒姆先生进来，一见有客，就要退出去。
-「别走，」约翰说。「进来。你当然认识尤斯顿先生。」
-「见到你真高兴，」大卫说着上前握手。落座之前他先问：「你们两位谈买卖呢？」
-「我正想说服伦诺克斯先生帮我一个大忙，」尤斯顿先生说。
-「呃，他要是办得到，我看也不用劝个死去活来，」大卫说着坐下。「他要你干什么？」他转向约翰问。尤斯顿先生解释了；我们这位朋友也摆了他迟疑的理由——只瞒下最主要的那条：他不愿把自己押给一件他料想不但费力而且无趣的事上。
-「这个嘛，」大卫说，「事体本身，整个儿我全是不懂装懂；可要说找人来唱，你能找来满满一马棚，随你挑；再说，一个能把两匹马加一辆单马车从死结里解出来的家伙——你前些日子就露过这一手——调教一挂六七个女人组的小队，总该对付得了。」
-「呃，」约翰笑道，「马那一手，*你*本来也办得到，只是运气叫我碰上了，再说——」
-「是，是，」大卫捫着腮帮子打断他，「那一回算你拿住了我。」
-尤斯顿先生看出，不知为什么，哈勒姆先生是他的同盟兼后援。他起身道了晚安，约翰送他下楼到门口。「请你千万往好里想，」分手握手时他说。
-「不赖的一个人，」约翰回来后大卫评道；「不赖的一个人。他这一路人里，差不多是你交上的独一个，是不是？呃，就他走的这一程来说，人没毛病。出身好人家，听说，瞧着也像。只是据说他讲道，爱多兑泔水。你觉得他怎么样？」
-「我想，听他聊天比听他讲道有意思，」约翰含笑承认。
-「有时候少来它一点儿，不就好了？」大卫提点道。
-
-===Original===
-
-“I may have told ye,” he continued, “that I wa’n’t a very reg’lar churchgoer, but I’ve ben more or less in my time, an’ when I did listen to the sermon all through, it gen’ally seemed to me that if the preacher ’d put all the’ really was in it together he wouldn’t need to have took only ’bout quarter the time; but what with scorin’ fer a start, an’ laggin’ on the back stretch, an’ ev’ry now an’ then breakin’ to a stan’still, I gen’ally wanted to come down out o’ the stand before the race was over. The’s a good many fast quarter hosses,” remarked Mr. Harum, “but them that c’n keep it up fer a full mile is scurce. What you goin’ to do about the music bus’nis, or hain’t ye made up your mind yet?” he asked, changing the subject.
-“I like Mr. Euston,” said John, “and he seems very much in earnest about this matter; but I am not sure,” he added thoughtfully, “that I can do what he wants, and I must say that I am very reluctant to undertake it; still, I don’t know but that I ought to make the trial,” and he looked up at David.
-“I guess I would if I was you,” said the latter. “It can’t do ye no harm, an’ it may do ye some good. The fact is,” he continued, “that you ain’t out o’ danger of runnin’ in a rut. It would do you good mebbe to git more acquainted, an’ mebbe this’ll be the start on’t.”
-“With a little team of half a dozen women, as you called them,” said John. “Mr. Euston has offered to introduce me to anyone I cared to know.”
-“I didn’t mean the singin’ folks,” responded Mr. Harum, “I meant the church folks in gen’ral, an’ it’ll come ’round in a natur’l sort of way﻿—not like bein’ took ’round by Mr. Euston as if you’d *ast* him to. You can’t git along﻿—you may, an’ have fer a spell, but not alwus﻿—with nobody to visit with but me an’ Polly an’ Dick, an’ so on, an’ once in a while with the parson; you ben used to somethin’ diff’rent, an’ while I ain’t sayin’ that Homeville soci’ty, pertic’lerly in the winter, ’s the finest in the land, or that me an’ Polly ain’t all right in our way, you want a change o’ feed once in a while, or you *may* git the colic. Now,” proceeded the speaker, “if this singin’ bus’nis don’t do more’n to give ye somethin’ new to think about, an’ take up an evenin’ now an’ then, even if it bothers ye some, I think mebbe it’ll be a good thing fer ye.
-
-===Chinese===
-
-「我兴许同你说过，」他接着说，「我上教堂不怎么按时候，可我这辈子多少也去过；凡是一篇讲道从头听到尾的，我总觉得，传道人要是把里头真有的货色归拢到一块儿，用四分之一的工夫也就尽够了；无奈他又是起步抢跑，又是后程泄劲，还时不时干脆停蹄站定，我往往等不到赛完就想自己从看台上下来。四分之一英里的快马有的是，」哈勒姆先生评道，「能撔满一英里的可稀罕。音乐这桩事你打算怎么着，拿定主意没有？」他换了个题目问。
-「我喜欢尤斯顿先生，」约翰说，「这件事上他看着也是诚心实意；只是我没有把握，」他若有所思地补道，「我能办成他要的；而且我得说，我很不愿意应承；可话说回来，也许我该试一试。」说着他抬头望大卫。
-「换了我，我看我就应了，」后者说。「坏不了你的事，兴许还对你有些好处。实情是，」他接着说，「你还没脱离往车辙里跑的危险。多结识些人，对你兴许有好处，这一桩兴许就是个起头。」
-「从你所谓的一挂六七个女人组的小队起头，」约翰说。「尤斯顿先生本来也提出，我乐意认识谁，他就引见谁。」
-「我说的不是唱歌的那些，」哈勒姆先生答道，「我说的是教堂里的众人，而且这层交情会顺其自然地转出来——不像叫尤斯顿先生领着挨家串门，倒像你*求*过他似的。光同我呀、波莉呀、迪克呀这一伙子走动，偶尔添个牧师，你是撑不下去的——兴许撑得住一阵子，撑不了一世；你过惯的是另一路日子；我倒不是说霍姆维尔的交际场——尤其是冬天——是全国头一等，也不是说我和波莉我们这一路不行；可草料也得偶尔换一换口味，不然你*会*得氙气的。再说了，」说话的接着讲，「这件唱歌的事，哪怕顶不济，也叫你有点新东西可想，隔三差五占去一个晚上，就算它烦你一些，我看多半是桩好事。
-
-===Original===
-
-They say a reasonable amount o’ fleas is good fer a dog﻿—keeps him from broodin’ over *bein’* a dog, mebbe,” suggested David.
-“Perhaps you are right,” said John. “Indeed, I don’t doubt that you are right, and I will take your advice.”
-“Thank you,” said David a minute or two later on, holding out the glass while John poured, “jest a wisdom toothful. I don’t set up to be no Sol’mon, an’ if you ever find out how I’m bettin’ on a race jest ‘copper’ me an’ you c’n wear di’monds, but I know when a hoss has stood too long in the barn as soon as the next man.”
-It is possible that even Mr. Euston did not fully appreciate the difficulties of the task which he persuaded our friend John to undertake; and it is certain that had the latter known all that they were to be he would have hardened his heart against both the pleadings of the rector and the advice of David. His efforts were welcomed and seconded by Mr. Hubber the tenor, and Miss Knapp the organist, and there was some earnestness displayed at first by the ladies of the choir; but Mr. Little, the bass, proved a hopeless case, and John, wholly against his intentions, and his inclinations as well, had eventually to take over the basso’s duty altogether, as being the easiest way﻿—in fact, the only way﻿—to save his efforts from downright failure.
-Without going in detail into the trials and tribulations incident to the bringing of the musical part of the service at Mr. Euston’s church up to a respectable if not a high standard, it may be said that with unremitting pains this end was accomplished, to the boundless relief and gratitude of that worthy gentleman, and to a good degree of the members of his congregation.
-
-===Chinese===
-
-「人家说，跳蚤适量，于狗有益——兴许免得它为自己*是*条狗想不开，」大卫提点道。
-「也许你说得对，」约翰说。「其实我不怀疑你是对的，我听你的。」
-「谢谢，」过了一两分钟大卫说，约翰斟酒时他递过杯子，「就添一智齿那么满。我不冒充所罗门；往后你要是打听到我赛马押了哪一头，只管反着押，包你戴得上钻石；可是马在棚里站得太久该出去了，这一点，我同旁人一样，一眼就知道。」
-恐怕连尤斯顿先生自己也未必掂量准他劝我们这位朋友约翰担下的差事有多难；而约翰倘若当时知道那难处的全部底细，他一定会硬起心肠，牧师的恳求也好，大卫的忠告也好，一概不听。他的努力受到男高音哈伯先生和风琴师纳普小姐的欢迎与配合，唱诗班的女士们起初也拿出几分认真；无奈男低音利特尔先生朽木难雕，约翰百般违背自己的本意、也违背自己的性情，末了只得把男低音的差事整个接了过来——这是免得心血付诸东流的最省事的路，其实也是唯一的路。
-尤斯顿先生教堂礼拜中的音乐这一门，后来总算提到了一个说得过去的——虽说谈不上高超的——水准；其间经历的种种试炼与磨难，此处不必细表。只消说，靠着一番不懈的辛苦，这个目标达成了；那位可敬的先生松了一口气，感激无涯，他的教民们也大半如此。
-
-## XXXIII / 三十三
-===Original===
-
-On a fine Sunday in summer after the close of the service the exit of the congregation of St. James’s church presents an animated and inspiring spectacle. A good many well-dressed ladies of various ages, and not quite so many well-dressed men, mostly (as David would have put it) “runnin’ a little younger,” come from out the sacred edifice with an expression of relief easily changeable to something gayer. A few drive away in handsome equipages, but most prefer to walk, and there is usually a good deal of smiling talk in groups before parting, in which Mr. Euston likes to join. He leaves matters in the vestry to the care of old Barlow, the sexton, and makes, if one may be permitted the expression, “a quick change.”
-Things had come about very much as David had desired and anticipated, and our friend had met quite a number of the “summer people,” having been waylaid at times by the rector﻿—in whose good graces he stood so high that he might have sung anything short of a comic song during the offertory﻿—and presented willy-nilly. On this particular Sunday he had lingered a while in the gallery after service over some matter connected with the music, and when he came out of the church most of the people had made their way down the front steps and up the street; but standing near the gate was a group of three﻿—the rector and two young women whom John had seen the previous summer, and now recognized as the Misses Verjoos. He raised his hat as he was passing the group, when Mr. Euston detained him: “I want to present you to the Misses Verjoos.” A tall girl, dressed in some black material which gave John the impression of lace, recognized his salutation with a slight bow and a rather indifferent survey from a pair of very somber dark eyes, while her sister, in light colors, gave him a smiling glance from a pair of very blue ones, and, rather to his surprise, put out her hand with the usual declaration of pleasure, happiness, or whatnot.
-“We were just speaking of the singing,” said the rector, “and I was saying that it was all your doing.”
-“You really have done wonders,” condescended she of the somber eyes. “We have only been here a day or two and this is the first time we have been at church.”
-The party moved out of the gate and up the street, the rector leading with Miss Verjoos, followed by our friend and the younger sister.
-
-===Chinese===
-
-夏季一个晴朗的礼拜天，礼拜一散，圣詹姆斯教堂会众涌出的那番光景，热闹又提气。许许多多衣冠楚楚的女眷，老少都有，外加差不多同样多、多半（照大卫的讲法）「嫩那么一小截」的体面男士，从那座神圣的殿堂里出来，一脸如释重负，随时能换上更轻快的神色。少数几位登上有气派的马车驰去，多数宁可步行；分手前照例有成群结伙、笑意盈盈的寒暄，尤斯顿先生最爱掺和进去。他把圣器室里的事务丢给老巴洛——教堂司事——自己则来一个恕我直言的「快换装」。
-事情的发展，同大卫的期望和预料大体合辙；咱这位朋友结识了好一批「避暑客」，有几回叫牧师半路截住——他在牧师跟前红得什么似的，奉献仪式上他哪怕不唱滑稽歌，唱什么都行——不由分说给引见了。就是这特别的一个礼拜天，散堂后他为了音乐上的一桩事在楼座里耽搁了一会儿，出得教堂，大半人已经下了门前台阶、上了街；可门边立着三位——牧师和两位姑娘，约翰去年夏天见过，如今认出是弗茹家两位小姐。他经过那一伙时举了举帽，尤斯顿先生把他叫住：「我给你引见弗茹家两位小姐。」一位高挑的姑娘，一身黑衣，那料子给约翰的观感是花边，对他的致意略一颔首，一双幽深乌黑的眼睛把他淡漠地扫了一遍；她的妹妹一身浅色，一双极蓝的眼睛朝他盈盈一笑，还——倒叫他吃了一惊——伸出手来，说上几句惯常的荣幸、快乐之类的话。
-「我们正说唱歌的事呢，」牧师说，「我正说，那全是你的功劳。」
-「您真是创造了奇迹。」黑眼睛的那位屈尊说。「我们才来一两天，这还是头一回报教堂。」
-一行人出了大门往街上去，牧师同弗茹大小姐在前，咱这位朋友和妹妹殿后。
-
-===Original===
-
-“Indeed you have,” said the latter, seconding her sister’s remark. “I don’t believe even yourself can quite realize what the difference is. My! it is very nice for the rest of us, but it must be a perfect killing bore for you.”
-“I have found it rather trying at times,” said John; “but now﻿—you are so kind﻿—it is beginning to appear to me as the most delightful of pursuits.”
-“Very pretty,” remarked Miss Clara. “Do you say a good deal of that sort of thing?”
-“I am rather out of practice,” replied John. “I haven’t had much opportunity for some time.”
-“I don’t think you need feel discouraged,” she returned. “A good method is everything, and I have no doubt you might soon be in form again.”
-“Thanks for your encouragement,” said John, smiling. “I was beginning to feel quite low in my mind about it.” She laughed a little.
-“I heard quite a good deal about you last year from a very good friend of yours,” said Miss Clara after a pause.
-John looked at her inquiringly.
-“Mrs. Bixbee,” she said. “Isn’t she an old dear?”
-“I have reason to think so, with all my heart,” said John stoutly.
-“She talked a lot about you to me,” said Miss Clara.
-“Yes?”
-“Yes, and if your ears did not burn you have no sense of gratitude. Isn’t Mr. Harum funny?”
-“I have sometimes suspected it,” said John, laughing. “He once told me rather an amusing thing about a young woman’s running off with one of his horses.”
-“Did he tell you that? Really? I wonder what you must have thought of me?”
-“Something of what Mr. Harum did, I fancy,” said John.
-“What was that?”
-“Pardon me,” was the reply, “but I have been snubbed once this morning.” She gave a little laugh.
-“Mr. Harum and I are great ‘neetups,’ as he says. Is ‘neetups’ a nice word?” she asked, looking at her companion.
-“I should think so if I were in Mr. Harum’s place,” said John. “It means ‘cronies,’ I believe, in his dictionary.”
-They had come to where Freeland Street terminates in the Lake Road, which follows the border of the lake to the north and winds around the foot of it to the south and west.
-“Why!” exclaimed Miss Clara, “there comes David. I haven’t seen him this summer.”
-They halted and David drew up, winding the reins about the whipstock and pulling off his buckskin glove.
-“How do you do, Mr. Harum?” said the girl, putting her hand in his.
-“How air ye, Miss Claricy? Glad to see ye agin,” he said.
-
-===Chinese===
-
-「可不是嘛，」妹妹附和姐姐的话说，「连您自己怕也想不到差别有多大。哎呀！俺们旁人听着自然美，可对您自个儿，准闷得要命。」
-「有时候也确实难捱，」约翰说，「可如今——你们这么客气——它在我眼里渐渐显出顶可爱的营生的模样了。」
-「说得怪好听，」克拉拉小姐评道。「这种话您说得多么？」
-「多少有些生疏了，」约翰答，「有些日子没机会练习了。」
-「我看您不必灰心，」她回敬，「方法对头就是一切；我不怀疑您很快就能恢复状态。」
-「多谢鼓励，」约翰微笑道，「我正为这个心气儿低落呢。」她轻轻一笑。
-「去年我从您一位顶好的朋友那儿，听到不少您的事。」克拉拉小姐顿了顿说。
-约翰询问地望着她。
-「比克斯比太太，」她说，「她是不是一位可爱的老太太？」
-「我有十足的理由打心眼里这么认。」约翰斩钉截铁。
-「她跟我说了你好些话。」克拉拉小姐说。
-「哦？」
-「是；您要是耳朵没发烧，那可真没良心。哈勒姆先生滑稽不滑稽？」
-「我有时候疑心他滑稽，」约翰笑着说，「他跟我讲过一件挺好笑的事，说一位年轻姑娘牵了他一匹马就跑。」
-「他跟您讲了？真的？真不知道您当时把我看成什么人了？」
-「大概就是哈勒姆先生看您的那个看法吧，我猜。」约翰说。
-「什么看法？」
-「恕不奉告，」对方答道，「今儿上午我已经碰过一回钉子了。」她轻轻笑了一声。
-「哈勒姆先生跟俺们是顶大的『瓷友』，他这么说的。『瓷友』算句好话吗？」她问，望着她的同伴。
-「我要是站在哈勒姆先生的地位上，我看是好话，」约翰说，「在他的词典里，我想就是『死党』的意思。」
-他们走到弗里兰街的尽头，接上湖滨路：这条路沿湖岸向北，又绕着湖脚折向南和西。
-「哎呀！」克拉拉小姐叫起来，「大卫来了。今年夏天我还没见过他呢。」
-他们站住，大卫把车停稳，拿缰绳在鞭杆上绕了几圈，褪下鹿皮手套。
-「你好哇，哈勒姆先生？」姑娘说着，把手伸给他。
-「你好啊，克拉丽西小姐？再见到你真高兴。」他说。
-
-===Original===
-
-“I’m settin’ up a little ev’ry day now, an’ you don’t look as if you was off your feed much, eh?”
-“No,” she replied, laughing, “I’m in what you call pretty fair condition, I think.”
-“Wa’al, I reckon,” he said, looking at her smiling face with the frankest admiration. “Guess you come out a little finer ev’ry season, don’t ye? Hard work to keep ye out o’ the ‘free-fer-all’ class, I guess. How’s all the folks?”
-“Nicely, thanks,” she replied.
-“That’s right,” said David.
-“How is Mrs. Bixbee?” she inquired.
-“Wa’al,” said David with a grin, “I ben a little down in the mouth lately ’bout Polly﻿—seems to be fallin’ away some﻿—don’t weigh much more ’n I do, I guess;” but Miss Clara only laughed at this gloomy report.
-“How is my horse Kirby?” she asked.
-“Wa’al, the ole bag-o’-bones is breathin’ yet,” said David, chuckling, “but he’s putty well wore out﻿—has to lean up agin the shed to whicker. Guess I’ll have to sell ye another putty soon now. Still, what the’ is left of him ’s ’s good ’s ever ’t will be, an’ I’ll send him up in the mornin’.” He looked from Miss Clara to John, whose salutation he had acknowledged with the briefest of nods.
-“How’d you ketch *him*?” he asked, indicating our friend with a motion of his head. “Had to go after him with a four-quart measure, didn’t ye? or did he let ye corner him?”
-“Mr. Euston caught him for me,” she said, laughing, but coloring perceptibly, while John’s face grew very red. “I think I will run on and join my sister, and Mr. Lenox can drive home with you. Goodbye, Mr. Harum. I shall be glad to have Kirby whenever it is convenient. We shall be glad to see you at Lakelawn,” she said to John cordially, “whenever you can come;” and taking her prayer book and hymnal from him, she sped away.
-“Look at her git over the ground,” said David, turning to watch her while John got into the buggy. “Ain’t that a gait?”
-“She is a charming girl,” said John as old Jinny started off.
-“She’s the one I told you about that run off with my hoss,” remarked David, “an’ I alwus look after him fer her in the winter.”
-“Yes, I know,” said John. “She was laughing about it today, and saying that you and she were great friends.”
-“She was, was she?” said David, highly pleased. “Yes, sir, that’s the girl, an’, scat my —﻿—﻿—! if I was thirty years younger she c’d run off with me jest as easy﻿—an’ I dunno but what she could anyway,” he added.
-
-===Chinese===
-
-「俺如今天天都起来遛一小圈儿，你瞧着胃口也不像差多少，嗯？」
-「不差，」她笑着答，「照你的说法，俺想俺正处在『相当不赖』的状态。」
-「这个嘛，俺信，」他说，以最坦白的叹服望着她那张笑脸。「俺瞅着你一年赛过一年出落，是不是？要想不叫你归进『自由夺标』那一档，怕是要费老劲了。家里人都好？」
-「都好，谢谢。」她答。
-「那就好。」大卫说。
-「比克斯比太太呢？」她问。
-「这个嘛，」大卫咧嘴一笑，「俺近来为波莉有点提不起精神——瞧着一天天掉膘——俺估摸她的分量也不比俺重哪儿去了。」对这份阴郁的病情报告，克拉拉小姐只报以一笑。
-「俺那匹柯比怎么样了？」她问。
-「这个嘛，那把老骨头还在出气，」大卫嘿嘿一笑，「可也磨得差不多了——打响鼻都得靠着棚子歇口气。俺看俺快得再卖你一匹俏货了。不过话说回来，他身上剩下的那些，跟他往后会有的同样好；明儿一早俺就把他送上去。」他从克拉拉望向约翰——对约翰的致意，他只拿最短促的一点头回了礼。
-「*他*你是怎么逮着的？」他拿脑袋朝咱这位朋友一示，「是不是得提着四夸特的大量斗追他？还是他自己肯叫你堵墙角？」
-「是尤斯顿先生替我逮的。」她说，笑着，却明显红了脸，约翰的脸也红透了。「我想我先跑去找姐姐，莱诺克斯先生就坐您的车回去吧。再见，哈勒姆先生。柯比什么时候方便，俺都欢迎。莱克劳恩也欢迎您，」她对约翰热热地说，「什么时候来都行。」说着从他手里接过祷告书和赞美诗集，一溜烟去了。
-「瞧她那脚底下，」大卫说着，扭头目送她，约翰则上了车。「那步子怎么样？」
-「她是个迷人的姑娘。」老金尼起步时约翰说。
-「就是俺跟你说的、牵了俺那匹马就跑的那位，」大卫说，「一到冬天，俺就替她照看那马。」
-「是，我知道，」约翰说，「她今天还笑谈这事，说您和她是顶好的朋友。」
-「是吗，她说这个？」大卫说，乐不可支。「是这么回事，先生，就是这姑娘。哎呀俺的——！俺要是年轻三十岁，她把俺牵走也一样容易——再说俺琢磿着，就现在她也牵得动。」他补了一句。
-
-===Original===
-
-“Charming girl,” repeated John rather thoughtfully.
-“Wa’al,” said David, “I don’t know as much about girls as I do about some things; my experience hain’t laid much in that line, but I wouldn’t like to take a contract to match *her* on any *limit*. I guess,” he added softly, “that the consideration in that deal ’d have to be ‘love an’ affection.’ Git up, old lady,” he exclaimed, and drew the whip along old Jinny’s back like a caress. The mare quickened her pace, and in a few minutes they drove into the barn.
-
-===Chinese===
-
-「迷人的姑娘。」约翰又说了一遍，若有所思。
-「这个嘛，」大卫说，「姑娘这门学问，俺懂的没旁的东西多；俺的阅历没往那条线上铺多少。可谁要跟俺立合同，不管按什么盘口，要配出*她*那么一个，俺可不接。俺猜，」他轻轻地说，「那一注买卖里的『对价』，得写『爱情与情意』才成。驾，老太太。」他喊了一声，鞭子贴着老金尼的背撒过去，像一记爱抚。母马加快了步子，不几分钟，他们赶进了牲口棚。
-
-## XXXIV / 三十四
-===Original===
-
-“Where you ben?” asked Mrs. Bixbee of her brother as the three sat at the one o’clock dinner. “I see you drivin’ off somewheres.”
-“Ben up the Lake Road to ’Lizer Howe’s,” replied David. “He’s got a hoss ’t I’ve some notion o’ buyin’.”
-“Ain’t the’ weekdays enough,” she asked, “to do your horse-tradin’ in ’ithout breakin’ the Sabbath?”
-David threw back his head and lowered a stalk of the last asparagus of the year into his mouth.
-“Some o’ the best deals I ever made,” he said, “was made on a Sunday. Hain’t you never heard the sayin’, ‘The better the day, the better the deal’?”
-“Wa’al,” declared Mrs. Bixbee, “the’ can’t be no blessin’ on money that’s made in that way, an’ you’d be better off without it.”
-“I dunno,” remarked her brother, “but Deakin Perkins might ask a blessin’ on a hoss trade, but I never heard of it’s bein’ done, an’ I don’t know jest how the deakin ’d put it; it’d be two fer the deakin an’ one fer the other feller, though, somehow, you c’n bet.”
-“Humph!” she ejaculated. “I guess nobody ever did; an’ I sh’d think you had money enough an’ horses enough an’ time enough to keep out o’ that bus’nis on Sunday, anyhow.”
-“Wa’al, wa’al,” said David, “mebbe I’ll swear off before long, an’ anyway the’ wa’n’t no blessin’ needed on this trade, fer if you’ll ask ’Lizer he’ll tell ye the’ wa’n’t none made. ’Lizer ’s o’ your way o’ thinkin’ on the subjict.”
-“That’s to his credit, anyway,” she asserted.
-“Jes’ so,” observed her brother; “I’ve gen’ally noticed that folks who was of your way o’ thinkin’ never made no mistakes, an’ ’Lizer ’s a very consistent believer;” whereupon he laughed in a way to arouse both Mrs. Bixbee’s curiosity and suspicion.
-“I don’t see anythin’ in that to laugh at,” she declared.
-“He, he, he, he!” chuckled David.
-“Wa’al, you may ’s well tell it one time ’s another. That’s the way,” she said, turning to John with a smile trembling on her lips, “ ’t he picks at me the hull time.”
-“I’ve noticed it,” said John. “It’s shameful.”
-“I do it hully fer her good,” asserted David with a grin. “If it wa’n’t fer me she’d git in time as narrer as them seven-day Babtists over to Peeble﻿—they call ’em the ‘narrer Babtists.’ You’ve heard on ’em, hain’t you, Polly?”
-“No,” she said, without looking up from her plate, “I never heard on ’em, an’ I don’t much believe you ever did neither.”
-“What!”
-
-===Chinese===
-
-「你上哪儿去了？」一点钟的正餐桌上，三个人坐着，比克斯比太太问她兄弟。「我瞧见你赶车往哪儿去了。」
-「上湖滨路伊莱泽·豪那儿去了，」大卫答。「他有一匹马，我有点想买。」
-「礼拜一到礼拜六还不够你做马生意，」她问，「非得亵渎安息日？」
-大卫头一仰，把今年最后一把芦笋的一茎送进嘴里。
-「我这辈子几桩顶好的买卖，」他说，「就是在礼拜天做的。你没听说过那句俗话么：『日子越圣，生意越盛』？」
-「哼，」比克斯比太太宣称，「那样挣来的钱，上头不会有祝福，你不要它反倒好。」
-「这我说不准，」她兄弟说，「珀金斯执事兴许会给一桩马买卖求个福；反正我没听说过谁这么干过，也不知道执事那张嘴会怎么个说法；不过有一样你可以打赌：到头来总是执事占两成，对方占一成。」
-「哼！」她咦了一声。「我看也没人这么干过；再说我想你钱也够了，马也够了，工夫也够了，礼拜天总躲得开这宗生意吧。」
-「得，得，」大卫说，「兴许不用多久我就戒了它；再说这桩买卖也用不着祝福——不信你去问伊莱泽，他会告诉你根本没做成买卖。这档子事上，伊莱泽同你是一条心。」
-「那总是他的体面，」她断言。
-「正是，」她兄弟说，「我向来留意到，同你一条心的人是从不出错的；伊莱泽还是个顶彻底的信徒。」说着他笑了，那笑法叫比克斯比太太又起了疑心又动了好奇心。
-「我看这里头没什么好笑的，」她宣称。
-「嘿，嘿，嘿，嘿！」大卫呵呵地笑。
-「呃，早晚你总得说出来。他就是这德性，」她转向约翰，唇边颤着一个笑，「一天到晚拿我逗闷子。」
-「我注意到了，」约翰说。「不像话。」
-「我全是为她好，」大卫咧嘴断言。「没有我，她早晚狭得同皮布尔那边那些七日浸礼会的一样——人家管他们叫『窄浸礼会』。你听说过吧，波莉？」
-「没有，」她说，眼睛不离开盘子，「我从没听说过，我也不大信你听说过。」
-「什么！」
-
-===Original===
-
-exclaimed David, “You lived here goin’ on seventy year an’ never heard on ’em?”
-“David Harum!” she cried, “I ain’t within ten year﻿—”
-“Hold on,” he protested, “don’t throw that teacup. I didn’t say you *was*, I only said you was *goin’ on*﻿—an’ about them people over to Peeble, they’ve got the name of the ‘narrer Babtists’ because they’re so narrer in their views that fourteen on ’em c’n sit, side an’ side, in a buggy.” This astonishing statement elicited a laugh even from Aunt Polly, but presently she said:
-“Wa’al, I’m glad you found one man that would stan’ you off on Sunday.”
-“Yes’m,” said her brother, “ ’Lizer ’s jest your kind. I knew ’t he’d hurt his foot, an’ prob’ly couldn’t go to meetin’, an’ sure enough, he was settin’ on the stoop, an’ I drove in an’ pulled up in the lane alongside. We said good mornin’ an’ all that, an’ I ast after the folks an’ how his foot was gettin’ ’long, an’ so on, an’ fin’ly I says, ‘I see your boy drivin’ a hoss the other day that looked a little﻿—f’m the middle o’ the road﻿—as if he might match one I’ve got, an’ I thought I’d drive up this mornin’ an’ see if we couldn’t git up a dicker.’ Wa’al, he give a kind of a hitch in his chair as if his foot hurt him, an’ then he says, ‘I guess I can’t deal with ye today. I don’t never do no bus’nis on Sunday,’ he says.
-“ ‘I’ve heard you was putty pertic’ler,’ I says, ‘but I’m putty busy jest about now, an’ I thought that mebbe once in a way, an’ seein’ that you couldn’t go to meetin’ anyway, an’ that I’ve come quite a ways an’ don’t know when I c’n see you agin, an’ so on, that mebbe you’d think, under all the circumstances, the’ wouldn’t be no great harm in’t﻿—long ’s I don’t pay over no money, at cetery,’ I says.
-“ ‘No,’ he says, shakin’ his head in a sort o’ mournful way, ‘I’m glad to see ye, an’ I’m sorry you’ve took all that trouble fer nuthin’, but my conscience won’t allow me,’ he says, ‘to do no bus’nis on Sunday.’
-“ ‘Wa’al,’ I says, ‘I don’t ask no man to go agin his conscience, but it wouldn’t be no very glarin’ transgression on your part, would it, if I was to go up to the barn all alone by myself an’ look at the hoss?’ I c’d see,” continued Mr. Harum, “that his face kind o’ brightened up at that, but he took his time to answer.
-
-===Chinese===
-
-大卫喊道，「你在这儿住了快七十年，没听说过？」
-「大卫·哈勒姆！」她嚷道，「我离那还差着十年呢——」
-「慢着，」他抗辩道，「别摔茶杯。我没说你*到了*，我只说你*快到了*——再说皮布尔那边的那些人，他们得着『窄浸礼会』这个名号，是因为他们见识窄到十四个人能并排坐进一辆单马车。」
-这句惊人的话连波莉婶婶也逗笑了；可过了一会儿她说：
-「呃，总算给你找着一个礼拜天肯顶住你的人，我高兴。」
-「是，夫人，」她兄弟说，「伊莱泽正是你那一路人。我知道他伤了脚，八成做不了礼拜；果然，他正坐在门廊上，我把车赶进去，在旁边的小道上勒住。我们道了早上好等等一套，我问了问家里人，又问他脚好些没有，如此这般；末了我说：『前几天我瞧见你家小子赶一匹马，从路当中望过去——有点儿像能同我那一匹配对；我想今儿早上赶过来，看看咱们能不能凑成一桩交易。』
-「呃，他在椅子里挪了一挪，倒像脚又疼了，然后说：『我看今儿不能同你打交道。礼拜天我从不做生意，』他说。
-「『听说你挺讲究这个，』我说，『只是我这阵子实在忙；我想着偶尔破一回例——再说你反正也做不了礼拜，我又跑了这么老远的道，往后什么时候再见得着还两说，等等等等——兴许你会觉得，通盘看起来，这也不算多大的罪过——只要我不当场递钱，诸如此类，』我说。
-「『不行，』他说，带着一种悲戚的样式摇着头，『见到你我高兴；你这一趟白跑，我也过意不去；只是我的良心不容许我，』他说，『在礼拜天做生意。』
-「『呃，』我说，『我不勉强谁违背良心；可要是我就这么一个人上马房去看看那匹马，你这边也不算顶刺眼的罪过，算不算？』我瞧得出，」哈勒姆先生接着说，「他听了这话脸上亮了一亮，可他不慌不忙，才开口。
-
-===Original===
-
-‘Wa’al,’ he says fin’ly, ‘I don’t want to lay down no law fer *you*, an’ if *you* don’t see no harm in’t, I guess the’ ain’t nuthin’ to prevent ye.’ So I got down an’ started fer the barn, an’﻿—he, he, he!﻿—when I’d got about a rod he hollered after me, ‘He’s in the end stall,’ he says.
-“Wa’al,” the narrator proceeded, “I looked the critter over an’ made up my mind about what he was wuth to me, an’ went back an’ got in, an’ drove into the yard, an’ turned ’round, an’ drew up agin ’longside the stoop. ’Lizer looked up at me in an askin’ kind of a way, but he didn’t say anythin’.
-“ ‘I s’pose,’ I says, ‘that you wouldn’t want me to say anythin’ more to ye, an’ I may ’s well jog along back.’
-“ ‘Wa’al,’ he says, ‘I can’t very well help hearin’ ye, kin I, if you got anythin’ to say?’
-“ ‘Wa’al,’ I says, ‘the hoss ain’t exac’ly what I expected to find, nor jes’ what I’m lookin’ fer; but I don’t say I wouldn’t ’a’ made a deal with ye if the price had ben right, an’ it hadn’t ben Sunday.’ I reckon,” said David with a wink at John, “that that there foot o’ his’n must ’a’ give him an extry twinge the way he wriggled in his chair; but I couldn’t break his lockjaw yit. So I gathered up the lines an’ took out the whip, an’ made all the motions to go, an’ then I kind o’ stopped an’ says, ‘I don’t want you to go agin your princ’ples nor the law an’ gosp’l on my account, but the’ can’t be no harm in s’posin’ a case, can the’?’ No, he allowed that s’posin’ wa’n’t jest the same as doin’. ‘Wa’al,’ says I, ‘now s’posin’ I’d come up here yestidy as I have today, an’ looked your hoss over, an’ said to you, “What price do you put on him?” what do you s’pose you’d ’a’ said?’
-“ ‘Wa’al,’ he said, ‘puttin’ it that way, I s’pose I’d ’a’ said one-seventy.’
-“ ‘Yes,’ I says, ‘an’ then agin, if I’d said that he wa’n’t wuth that money to me, not bein’ jes’ what I wanted﻿—an’ so he ain’t﻿—but that I’d give one-forty, *cash*, what do you s’pose you’d ’a’ said?’
-“ ‘Wa’al,’ he says, givin’ a hitch, ‘of course I don’t know jes’ what I would have said, but I *guess*,’ he says, ‘ ’t I’d ’a’ said if you’ll make it one-fifty you c’n have the hoss.’
-“ ‘Wa’al, now,’ I says, ’s’posin’ I was to send Dick Larrabee up here in the mornin’ with the money, what do you s’pose you’d do?’
-“ ‘I *s’pose* I’d let him go,’ says ’Lizer.
-“ ‘All right,’ I says, an’ off I put. That conscience o’ ’Lizer’s,” remarked Mr.
-
-===Chinese===
-
-「『呃，』他终于说，『我不愿意给*你*立什么法；*你*要是看不出有什么害处，我想也没什么拦你的。』我就下了车，朝马房走——嘿，嘿，嘿！——走出去一竿远，他在后头喊：『它在顶里头那格，』他说。
-「呃，」说书的接着讲，「我把那牲口里外看了一遍，心里定下它于我值多少，回去上了车，赶进院子，转过来，又在门廊旁边停住。伊莱泽抬眼望我，一副探问的样子，可什么也没说。
-「『我想，』我说，『你也不愿意我再同你多说什么了，我还是颠颠地回去吧。』
-「『呃，』他说，『你要真有什么话，我也拦不住自己不听，是不是？』
-「『这个嘛，』我说，『这马同我指望的不大一样，也不是我要找的那一路；可价钱若是对头，又赶的不是礼拜天，我倒不说不肯同你成交。』我看哪，」大卫朝约翰挤挤眼说，「他那只好脚这会儿准是格外抽了一阵疼——瞧他在椅子里扭的那样子；可他的牙关还咬着。于是我拢起缰绳，抽出马鞭，做出一整套要走的样子，然后又仿佛顺不住，说：『我不愿意叫你为我破了原则、违了律法福音；可假设一桩案子，总没有害处吧，有没有？』没有，他也承认，假设不完全等于实行。
-「『呃，』我说，『现在假设我昨天同今天一样上你这儿来，把你这马看了，对你说：「这马你开什么价？」——你猜你会怎么说？』
-「『呃，』他说，『照这么个问法，我想我会说一百七。』
-「『是，』我说，『再假设，我要说它不值这个数——它不合我要的，也就真不值——可我出一百四，*现钱*，你猜你会怎么说？』
-「『呃，』他又挪了一挪，说，『我当然说不准会说什么；可我*猜*，』他说，『我会说：你凑成一百五，马就归你。』
-「『好，再假设，』我说，『明儿早上我叫迪克·拉勒比把钱送上来，你猜你会怎么办？』
-「『我*猜*我会让他把马牵走，』伊莱泽说。
-「『就这么办，』我说，赶车走了。伊莱泽那副良心，」哈勒姆先生说——
-
-===Original===
-
-Harum in conclusion, “is wuth its weight in gold, *jest about*.”
-“David Harum,” declared Aunt Polly, “you’d ort to be ’shamed o’ yourself.”
-“Wa’al,” said David with an air of meekness, “if I’ve done anythin’ I’m sorry for, I’m willin’ to be forgi’n. Now, s’posin’﻿—”
-“I’ve heard enough ’bout s’posin’ fer one day,” said Mrs. Bixbee decisively, “unless it’s s’posin’ you finish your dinner so’s’t Sairy c’n git through her work sometime.”
-
-===Chinese===
-
-「称起斤两来，差不多真抵得上同等分量的黄金。」
-「大卫·哈勒姆，」波莉婶婶宣称，「你该臊得慌。」
-「呃，」大卫一脸温顺地说，「我要是做了什么亏心事，我情愿求人饶恕。这么说吧，假设——」
-「今天『假设』两个字我听够了，」比克斯比太太斩钉截铁地说，「除非你假设把这顿饭吃完，也好叫萨莉有个收工的时候。」
-
-## XXXIX / 三十九
-===Original===
-
-The road they were on was a favorite drive with the two men, and at the point where they had now arrived David always halted for a look back and down upon the scene below them﻿—to the south, beyond the intervening fields, bright with maturing crops, lay the village; to the west the blue lake, winding its length like a broad river, and the river itself a silver ribbon, till it was lost beneath the southern hills.
-Neither spoke. For a few minutes John took in the scene with the pleasure it always afforded him, and then glanced at his companion, who usually had some comment to make upon anything which stirred his admiration or interest. He was gazing, not at the landscape, but apparently at the top of the dashboard. “Ho, hum,” he said, straightening the reins, with a “clk” to the horses, and they drove along for a while in silence﻿—so long, in fact, that our friend, while aware that the elder man did not usually abandon a topic until he had “had his say out,” was moved to suggest a continuance of the narrative which had been rather abruptly broken off, and in which he had become considerably interested.
-“Was your wife pleased?” he asked at last.
-“Where was I?” asked the other in return.
-“You were on your way home with your purchase,” was the reply.
-“Oh, yes,” Mr. Harum resumed. “It was a little after tea time when I got to the house, an’ I thought prob’ly I’d find her in the settin’ room waitin’ fer me; but she wa’n’t, an’ I went up to the bedroom to find her, feelin’ a little less sure o’ things. She was settin’ lookin’ out o’ winder when I come in, an’ when I spoke to her she didn’t give me no answer except to say, lookin’ up at the clock, ‘What’s kept ye like this?’
-“ ‘Little matter o’ bus’nis,’ I says, lookin’ as smilin’ ’s I knew how, an’ holdin’ the box behind me.
-“ ‘What you got there?’ she says, slewin’ her head ’round to git a sight at it.
-“ ‘Little matter o’ bus’nis,’ I says agin, bringin’ the box to the front an’ feelin’ my face straighten out ’s if you’d run a flat iron over it. She seen the name on the paper.
-“ ‘You ben spendin’ your time there, have ye?’ she says, settin’ up in her chair an’ pointin’ with her finger at the box. ‘*That’s* where you ben the last half hour, hangin’ ’round with them minxes in Mis’ Shoolbred’s. What’s in that box?’ she says, with her face a-blazin’.
-
-===Chinese===
-
-他们走的这条路，是两人心爱的一条驾车道；到了眼下这处地方，大卫总要停一停，回头俯瞰脚下的景致——南边，隔着一片庄稼渐熟的亮堂田野，卧着村庄；西边是蓝色的湖，像一条宽河蜿蜒铺展；河道本身是一根银带，直到没进南面的群山底下。
-谁也没说话。约翰把景致饱看了几分钟——它一向叫他心怡——随后瞟了一眼同伴；往常凡有打动他的叹赏或兴味的事，他总有一番议论。这一刻他凝望着的却不是山水，倒像是挡泥板的顶。「呵，哼。」他说，把缰绳抻直，朝牲口「嘬」了一声；两人闷头赶了一程——闷得实在久了，咱这位朋友明知老人家不到「把话说尽」不撒手一个话头，也不由得想请他把方才突然中断、而自己又听出了兴头的那段事接下去。
-「您太太高兴吗？」他终于问。
-「俺说到哪儿了？」对方反问。
-「您正带着买来的东西回家。」是回答。
-「哦，是了，」哈勒姆先生接下去。「俺到家的时候过茶点不一会儿，俺寻思多半能在起居室里堵着她等俺；可她不在，俺上卧室去找，心里对时局有点儿没底了。俺进去的时候，她正坐着朝窗外望；俺一开口，她也不答话，只抬眼看看钟，说：『什么事把你绊成这样？』
-「『一桩小小的买卖，』俺说，脸上尽量堆着笑，把盒子背在身后。
-「『你手里拿的什么？』她说，脑袋一拧，要瞅它一眼。
-「『一桩小小的买卖，』俺又说了一遍，把盒子转到身前，只觉着脸绷得平平整整，像叫熨斗熨过一道。她看见了纸上的字号。
-「『你把工夫都耗在那儿了，是不是？』她说，在椅子上坐直了，手指头点着那盒子。『这半个钟头你就是这么过的——泡在舒尔布雷德太太那儿那帮狐狸精中间。盒子里装的什么？』她说，脸烧得通红。
-
-===Original===
-
-“ ‘Now, Lizy,’ I says, ‘I wa’n’t there ten minutes if I was that, an’ I ben buyin’ you a bunnit.’
-“ ‘*You﻿—ben﻿—buyin’﻿—me﻿—a﻿—bunnit*?’ she says, stifnin’ up stiffer ’n a stake.
-“ ‘Yes,’ I says, ‘I heard you say somethin’ ’bout a spring bunnit, an’ I thought, seein’ how economicle you was, that I’d buy you a nicer one ’n mebbe you’d feel like yourself. I thought it would please ye,’ I says, tryin’ to rub her the right way.
-“ ‘Let me see it,’ she says, in a voice dryer ’n a lime-burner’s hat, pressin’ her lips together an’ reachin’ out fer the box. Wa’al, sir, she snapped the string with a jerk an’ sent the cover skimmin’ across the room, an’ then, as she hauled the parcel out of the box, she got up onto her feet. Then she tore the paper off on’t an’ looked at it a minute, an’ then took it ’tween her thumb an’ finger, like you hold up a dead rat by the tail, an’ held it off at the end of her reach, an’ looked it all over, with her face gettin’ even redder if it could. Fin’ly she says, in a voice ’tween a whisper ’n a choke:
-“ ‘What’d you pay fer the thing?’
-“ ‘Fifteen dollars,’ I says.
-“ ‘Fifteen *dollars*?’ she says.
-“ ‘Yes,’ I says, ‘don’t ye like it?’ Wa’al,” said David, “she never said a word. She drawed in her arm an’ took holt of the bunnit with her left hand, an’ fust she pulled off one thing an’ dropped it on the floor, fur off as she c’d reach, an’ then another, an’ then another, an’ then, by gum! she went at it with both hands jest as fast as she could work ’em, an’ in less time ’n I’m tellin’ it to ye she picked the thing cleaner ’n any chicken you ever see, an’ when she got down to the carkis she squeezed it up between her two hands, give it a wring an’ a twist like it was a wet dish towel, an’ flung it slap in my face. Then she made a half turn, throwin’ back her head an’ grabbin’ into her hair, an’ give the awfullest screechin’ laugh﻿—one screech after another that you c’d ’a’ heard a mile﻿—an’ then throwed herself face down on the bed, screamin’ an’ kickin’. Wa’al, sir, if I wa’n’t at my wits’ end, you c’n have my watch an’ chain.
-“She wouldn’t let me touch her no way, but, as luck had it, it was one o’ the times when we had a hired girl, an’ hearin’ the noise she come gallopin’ up the stairs.
-
-===Chinese===
-
-「『莉齐，』俺说，『俺在那儿统共没待十分钟，俺是给你买了顶帽子。』
-「『你——给——俺——买了——一顶——帽子？』她说，硬得比木桩子还直。
-「『是，』俺说，『俺听你念叨过开春要顶新帽子；俺寻思，瞧你过日子那么省，俺就给你买顶好点儿的，兴许比你自己舍得出手买的好些。俺想这总归讨你欢心，』俺说，想顺着毛捋。
-「『拿来俺瞧。』她说，嗓音干得赛石灰窑工的帽子，嘴唇抿紧，伸手来够盒子。这个嘛，先生，她一扯把线绳崩断，盒盖甩得满屋飞；跟着把纸包从盒子里拖出来，人也就站起来了。她把外包纸撕了，端详了一分钟，随后大拇指和食指把它拈起来——像拎着条死老鼠的尾巴——直伸到胳膊够不着的地方，前后左右打量，脸要还能更红的话就又红了一层。末了她开口，声音一半是气音一半是哽咽：
-「『这玩意儿你花了多少钱？』
-「『十五块。』俺说。
-「『十五*块*？』她说。
-「『是，』俺说，『你不欢喜？』这个嘛，」大卫说，「她一个字没说。她收回胳膊，左手攥住那帽子，先揪下一样东西，扬手撂在地上，撂得要多远有多远；又一样，又一样；跟着，好家伙！她两只手一齐上，怎么快怎么来，比俺说给你听的功夫还短，就把那顶帽子拾掇得比你所见的任何一只鸡都干净；拾掇到只剩个架子，她两手把它一攥，拧一把、绞一把，像拧一块洗碗的湿布，啪的摔在俺脸上。随后她半旋个身，头往后一甩，两手插进头发里，发出一声顶凄厉的尖笑——一声接一声，一里地外都听得见——然后一头栽倒在床上，脸朝下，又叫又踢。这个嘛，先生，俺要是没黔驴技穷，你把俺的怀表和表链拿去。
-「她怎么也不让俺碰，可赶巧，那阵子俺们正雇着个丫头，她听见动静，咚咚咚奔上楼来。
-
-===Original===
-
-She wa’n’t a young girl, an’ she had a face humbly ’nough to keep her awake nights, but she had some sense, an’﻿—‘You’d bether run fer the docther,’ she says, when she see the state my wife was in. You better believe I done the heat of my life,” said David, “an’ more luck, the doctor was home an’ jest finishin’ his tea. His house an’ office wa’n’t but two three blocks off, an’ in about a few minutes me an’ him an’ his bag was leggin’ it fer my house, though I noticed he didn’t seem to be ’n as much of a twitter ’s I was. He ast me more or less questions, an’ jest as we got to the house he says:
-“ ‘Has your wife had any thin’ to ’larm or shock her this evenin’?’
-“ ‘Nothin’ ’t I know on,’ I says, ‘ ’cept I bought her a new bunnit that didn’t seem to come quite up to her idees.’ At that,” remarked Mr. Harum, “he give me a funny look, an’ we went in an’ upstairs.
-“The hired girl,” he proceeded, “had got her quieted down some, but when we went in she looked up, an’ seein’ me, set up another screech, an’ he told me to go downstairs an’ he’d come down putty soon, an’ after a while he did.
-“ ‘Wa’al?’ I says.
-“ ‘She’s quiet fer the present,’ he says, takin’ a pad o’ paper out o’ his pocket, an’ writin’ on it.
-“ ‘Do you know Mis’ Jones, your next-door neighbor?’ he says. I allowed ’t I had a speakin’ acquaintance with her.
-“ ‘Wa’al,’ he says, ‘fust, you step in an’ tell her I’m here an’ want to see her, and ast her if she won’t come right along; an’ then you go down to my office an’ have these things sent up; an’ then,’ he says, ‘you go down town an’ send this’﻿—handin’ me a note that he’d wrote an’ put in an envelope﻿—‘up to the hospital﻿—better send it up with a hack, or, better yet, go yourself,’ he says, ‘an’ hurry. You can’t be no use here,’ he says. ‘I’ll stay, but I want a nurse here in an hour, an’ less if possible.’ I was putty well scared,” said David, “by all that, an’ I says, ‘Lord,’ I says, ‘is she as bad off as that? What is it ails her?’
-“ ‘Don’t you know?’ says the doc, givin’ me a queer look.
-“ ‘No,’ I says, ‘she hain’t ben fust rate fer a spell back, but I couldn’t git nothin’ out of her what was the matter, an’ don’t know what pertic’ler thing ails her now, unless it’s that dum’d bunnit,’ I says.
-“At that the doctor laughed a little, kind as if he couldn’t help it.
-
-===Chinese===
-
-她不是个年轻姑娘了，那张脸也丑得够她夜里睡不着觉，可她有些见识，而且——『你顶好快去请大夫，』她瞧见俺媳妇那副光景，说。你只管信，俺这辈子没跑过那么一阵，」大卫说，「更走运，大夫在家，正喝完茶。他的住宅兼诊所离俺家不过两三个街区，不几分钟，俺、他、还有他的药箱，一路小跑直奔俺家——虽说俺瞧他不像俺那样火烧眉毛。他或多或少问了俺几句，到家门口的时候他说：
-「『今儿晚上，尊夫人可曾遇上什么惊吓或是刺激？』
-「『俺所知道的没有，』俺说，『只有俺给她买了顶新帽子，好像不大合她的心意。』一听这话，」哈勒姆先生说，「他拿古怪的眼神看了俺一眼，俺们就进屋上了楼。
-「那丫头，」他接着讲，「已经哄得她安静了些；可俺们一进去，她抬头瞧见俺，又是一声尖叫；大夫叫俺下楼去，说他一会儿就下来，过了一阵他下来了。
-「『怎么样？』俺说。
-「『眼下算是安静了，』他说，从兜里掏出一沓纸，往上写着什么。
-「『您认得隔壁的琼斯太太吧？』他说。俺表示跟她有点头之交。
-「『这个嘛，』他说，『你先过去一趟，告诉她俺在这儿，要见她，问问她能不能这就过来；然后你到俺诊所去，叫人把这些东西送上来；再然后，』他说，『你下城里去，把这封』——他递给俺一张写好装了封的信——『送到医院去——顶好搭辆马车送去，或者，更好，你自个儿跑一趟，』他说，『要快。你在这儿帮不上忙，』他说，『俺留下。可俺要一个看护，一个钟头之内到，越快越好。』俺叫这一切唬得不轻，」大卫说，「俺就说：『老天爷，』俺说，『她病到那个地步了？她到底是什么毛病？』
-「『您不知道？』大夫说，拿古怪的眼神瞧俺。
-「『不知道，』俺说，『她前一阵子就一直不大利索，可俺从她嘴里掏不出个病因，如今也说不准是哪一桩事磨她，除非是那顶倒霉的帽子，』俺说。
-「一听这话，大夫笑了笑，那样子像是憋不住。
-
-===Original===
-
-“ ‘I don’t think that was hully to blame,’ he says; ‘may have hurried matters up a little﻿—somethin’ that was liable to happen any time in the next two months.’
-“ ‘You don’t mean it?’ I says.
-“ ‘Yes,’ he says. ‘Now you git out as fast as you can. Wait a minute,’ he says. ‘How old is your wife?’
-“ ‘F’m what she told me ’fore we was married,’ I says, ‘she’s thirty-one.’
-“ ‘Oh!’ he says, raisin’ his eyebrows. ‘All right; hurry up, now,’
-“I dusted around putty lively, an’ inside of an hour was back with the nurse, an ’jest after we got inside the door﻿—” David paused thoughtfully for a moment and then, lowering his tone a little, “jest as we got inside the front door, a door upstairs opened an’ I heard a little ‘Waa! waa!’ like it was the leetlist kind of a new lamb﻿—an’ I tell you,” said David, with a little quaver in his voice, and looking straight over the off horse’s ears, “nothin’ ’t I ever heard before nor since ever fetched me, right where I *lived*, as that did. The nurse, she made a dive fer the stairs, wavin’ me back with her hand, an’ I﻿—wa’al﻿—I went into the settin’ room, an﻿—wa’al﻿—ne’ mind.
-“I dunno how long I set there list’nin’ to ’em movin’ ’round overhead, an’ wonderin’ what was goin’ on; but fin’ly I heard a step on the stair an’ I went out into the entry, an’ it was Mis’ Jones. ‘How be they?’ I says.
-“ ‘We don’t quite know yet,’ she says. ‘The little boy is a nice formed little feller,’ she says, ‘an’ them childern very often grow up, but he is *very little*,’ she says.
-“ ‘An’ how ’bout my wife?’ I says.
-“ ‘Wa’al,’ she says, ‘we don’t know jes’ yet, but she is quiet now, an’ we’ll hope fer the best. If you want me,’ she says, ‘I’ll come any time, night or day, but I must go now. The doctor will stay all night, an’ the nurse will stay till you c’n git someone to take her place,’ an’ she went home, an’,” declared David, “you’ve hearn tell of the ‘salt of the earth,’ an’ if that woman wa’n’t more on’t than a hoss c’n draw down hill, the’ ain’t no such thing.”
-“Did they live?” asked John after a brief silence, conscious of the bluntness of his question, but curious as to the sequel.
-“The child did,” replied David; “not to grow up, but till he was ’twixt six an’ seven; but my wife never left her bed, though she lived three four weeks.
-
-===Chinese===
-
-「『俺想那倒不能全怪它，』他说，『兴许把它催快了些——那本来就是往后两个月里随时要来的事。』
-「『当真？』俺说。
-「『当真，』他说，『现在你有多快闪人多快。慢着，』他说，『尊夫人多大年纪？』
-「『照她婚前跟俺讲的，』俺说，『三十一。』
-「『哦！』他说，眉毛一抬，『行了；快去吧。』
-「俺手脚着实麻利，不到一个钟头，就领着看护回来了；俺们前脚跨进门——」大卫若有所思地顿了顿，然后把嗓音压低了些——「俺们前脚进门厅，楼上一扇门开了，俺听见一小声『哇！哇！』，像顶小顶小的一只新羊羔——俺告诉你，」大卫说，嗓音里带着一丝颤，眼睛直望着外侧那匹马的耳朵，「俺这辈子，之前之后，再没有什么声音像那一声，一下打到俺*心坎上*。看护一头朝楼梯冲，抬手把俺往后一拦；俺呢——这个嘛——俺进了起居室，然后——算了，不提了。
-「俺在里头坐了多久，听着他们头顶上挪来挪去，猜着外头到底怎么个光景，俺说不上；末了俺听见楼梯上有了脚步，俺出去到过道里，是琼斯太太。『他们怎么样？』俺说。
-「『还拿不准，』她说，『小男孩是个周正的小家伙，』她说，『这样的孩子往往养得大，可他*实在小得可怜*，』她说。
-「『俺媳妇呢？』俺说。
-「『这个嘛，』她说，『眼下还说不好；她这会儿安静了，咱们往好里盼。你要用得着俺，』她说，『俺白天黑夜随叫随到；可俺这会儿得走了。大夫会守一整夜，看护也会守到你寻着接替的人。』她回家了；」大卫宣称，「『世上的盐』你总听说过——那女人要不是比一匹马下坡拉得动的还多，世上就没有那个东西了。」
-「他们都没事吗？」短暂沉默后约翰问，自觉问得直白，可又实在惦记下文。
-「孩子活下来了，」大卫答，「没长大——活到六七岁之间；俺媳妇再没下过床，虽说又熬了三四个礼拜。
-
-===Original===
-
-She never seemed to take no int’rist in the little feller, nor nothin’ else much; but one day﻿—it was Sunday, long to the last﻿—she seemed a little more chipper ’n usual. I was settin’ with her, an’ I said to her how much better she seemed to be, tryin’ to chirk her up.
-“ ‘No,’ she says, ‘I ain’t goin’ to live.’
-“ ‘Don’t ye say that,’ I says.
-“ ‘No,’ she says, ‘I ain’t, an’ I don’t care.’
-“I didn’t know jest what to say, an’ she spoke agin:
-“ ‘I want to tell you, Dave,’ she says, ‘that you’ve ben good an’ kind to me.’
-“ ‘I’ve tried to,’ I says, ‘an’ Lizy,’ I says, ‘I’ll never fergive myself about that bunnit, long ’s I live.’
-“ ‘That hadn’t really nothin’ to do with it,’ she says, ‘an’ you meant all right, though,’ she says, almost in a whisper, an’ the’ came across her face, not a smile exac’ly, but somethin’ like a little riffle on a piece o’ still water, ‘that bunnit *was* enough to kill most *any*body.’ ”
-
-===Chinese===
-
-她好像对那小家伙再没起过什么兴头，对旁的事也大抵如此；可有一天——是个礼拜天，已经拖到最后了——她瞧着比平日稍微爽利些。俺守在她旁边，说与她听她气色好多了，想宽她的心。
-「『不，』她说，『俺活不成了。』
-「『快别这么说，』俺说。
-「『不，』她说，『俺活不成，俺也不在乎。』
-「俺一时不知说什么好，她又开口：
-「『俺想告诉你，戴夫，』她说，『你一直待俺好，待俺亲。』
-「『俺是尽力来着，』俺说，『还有莉齐，』俺说，『那顶帽子的事，俺一辈子不能饶俺自个儿。』
-「『那实在算不得什么，』她说，『你原是一番好意，』她说，声音低得几乎是气音；她脸上掠过的不是笑，倒像一泓静水上细细的一道涟漪——『那顶帽子，*确实*够送掉大多数*任何*人的命。』」
-
-## XXXV / 三十五
-===Original===
-
-After dinner John went to his room and David and his sister seated themselves on the “verandy.” Mr. Harum lighted a cigar and enjoyed his tobacco for a time in silence, while Mrs. Bixbee perused, with rather perfunctory diligence, the columns of her weekly church paper.
-“I seen a sight fer sore eyes this mornin’,” quoth David presently.
-“What was that?” asked Aunt Polly, looking up over her glasses.
-“Claricy Verjoos fer one part on’t,” said David.
-“The Verjooses hev come, hev they? Wa’al, that’s good. I hope she’ll come up an’ see me.”
-David nodded. “An’ the other part on’t was,” he said, “she an’ that young feller of our’n was walkin’ together, an’ a putty slick pair they made too.”
-“Ain’t she purty?” said Mrs. Bixbee.
-“They don’t make ’em no puttier,” affirmed David; “an’ they was a nice pair. I couldn’t help thinkin’,” he remarked, “what a nice hitch up they’d make.”
-“Guess the’ ain’t much chance o’ that,” she observed.
-“No, I guess not either,” said David.
-“He hain’t got anythin’ to speak of, I s’pose, an’ though I reckon she’ll hev prop’ty some day, all that set o’ folks seems to marry money, an’ someone’s alwus dyin’ an’ leavin’ some on ’em some more. The’ ain’t nothin’ truer in the Bible,” declared Mrs. Bixbee with conviction, “ ’n that sayin’ thet them that has gits.”
-“That’s seemin’ly about the way it runs in gen’ral,” said David.
-“It don’t seem right,” said Mrs. Bixbee, with her eyes on her brother’s face. “Now there was all that money one o’ Mis’ Elbert Swayne’s relations left her last year, an’ Lucy Scramm, that’s poorer ’n poverty’s back kitchin, an’ the same relation to him that Mis’ Swayne was, only got a thousan’ dollars, an’ the Swaynes rich already. Not but what the thousan’ was a godsend to the Scramms, but he might jest as well ’a’ left ’em comf’tibly off as not, ’stid of pilin’ more onto the Swaynes that didn’t need it.”
-“Does seem kind o’ tough,” David observed, leaning forward to drop his cigar ash clear of the veranda floor, “but that’s the way things goes, an’ I’ve often had to notice that a man’ll sometimes do the foolishist thing or the meanest thing in his hull life after he’s dead.”
-“You never told me,” said Mrs. Bixbee, after a minute or two, in which she appeared to be following up a train of reflection, “much of anythin’ about John’s matters. Hain’t he ever told you anythin’ more ’n what you’ve told me?
-
-===Chinese===
-
-饭后约翰回自己房里去了，大卫同他妹妹在「游廊」上坐下。哈勒姆先生点起一支雪茄，冈头享受了一阵烟草；比克斯比太太捧着她那份教会周报，那股勤勉多少带点敷衍。
-「今儿早上我可见着件养眼的事，」大卫过了一阵说。
-「什么事？」波莉婶婶从眼镜上头抬起眼来问。
-「一半是克拉丽丝·弗茹，」大卫说。
-「弗茹家来了，是么？呃，好哇。我盼着她上来看我。」
-大卫点头。「另一半是，」他说，「她同咱们那个小伙子正并肩走着，凑成挺精神的一对儿。」
-「她长得标致吧？」比克斯比太太说。
-「再标致也造不出来了，」大卫断言；「这一对儿也真般配。我不由得想，」他说，「他俩要是配成一双，多好。」
-「我看没什么指望，」她说。
-「是啊，我看也没有，」大卫说。
-「他大概没什么家底可言；她呢，虽说早晚会有产业——那一伙人好像专同钱结亲，又总有谁死了，再给他们哪一位撞下一笔。圣经里再没有哪句，」比克斯比太太深信不疑地宣称，「比『有的还要给他』更真的了。」
-「大面上看，世道也就是这么个走法，」大卫说。
-「这瞧着不对，」比克斯比太太眼睛望着兄弟的脸说。「就说去年埃尔伯特·斯温太太的一位亲戚留给她的那一大注钱；露西·斯克拉姆呢，穷得赛过穷的后厨房，论亲戚同那位故人是同一样的远近，只得了一千块——斯温家本来就有钱。那一千块对斯克拉姆家固然是雪中送炭，可他留着的人舒舒服服也是留，何苦再往不缺钱的斯温家上头堆呢。」
-「瞧着是有点儿狠，」大卫说着，欠身把雪茄灰弹到游廊外头去，「可世道就这样；我常不得不留意到，一个人一辈子顶糊涂、顶刻薄的事，有时候是在他死了以后干的。」
-「你从来没跟我细说过，」过了一两分钟，比克斯比太太说——这一阵她像是顺着一条思路在想——「约翰的那些事。他跟你说过的，就没有多出你告诉我的这些么？
-
-===Original===
-
-or don’t ye want me to know? Didn’t his father leave anythin’?”
-“The’ was a little money,” replied her brother, blowing out a cloud of smoke, “an’ a lot of unlikely chances, but nothin’ to live on.”
-“An’ the’ wa’n’t nothin’ for ’t but he had to come up here?” she queried.
-“He’d ’a’ had to work on a salary somewhere, I reckon,” was the reply. “The’ was one thing,” added David thoughtfully after a moment, “that’ll mebbe come to somethin’ some time, but it may be a good while fust, an’ don’t you ever let on to him nor nobody else ’t I ever said anythin’ about it.”
-“I won’t open my head to a livin’ soul,” she declared. “What was it?”
-“Wa’al, I don’t know ’s I ever told ye,” he said, “but a good many years ago I took some little hand in the oil bus’nis, but though I didn’t git in as deep as I wish now ’t I had, I’ve alwus kept up a kind of int’rist in what goes on in that line.”
-“No, I guess you never told me,” she said. “Where you goin’?” as he got out of his chair.
-“Goin’ to git my cap,” he answered. “Dum the dum things! I don’t believe the’s a fly in Freeland County that hain’t danced the wild kachuky on my head sence we set here. Be I much specked?” he asked, as he bent his bald poll for her inspection.
-“Oh, go ’long!” she cried, as she gave him a laughing push.
-“ ’Mongst other-things,” he resumed, when he had returned to his chair and relighted his cigar, “the’ was a piece of about ten or twelve hunderd acres of land down in Pennsylvany havin’ some coal on it, he told me he understood, but all the timber, ten inch an’ over, ’d ben sold off. He told me that his father’s head clerk told him that the old gentleman had tried fer a long time to dispose of it; but it called fer too much to develop it, I guess; ’t any rate he couldn’t, an’ John’s got it to pay taxes on.”
-“I shouldn’t think it was wuth anythin’ to him but jest a bill of expense,” observed Mrs. Bixbee.
-“Tain’t now,” said David, “an’ mebbe won’t be fer a good while; still, it’s wuth somethin’, an’ I advised him to hold onto it on gen’ral princ’ples. I don’t know the pertic’ler prop’ty, of course,” he continued, “but I do know somethin’ of that section of country, fer I done a little prospectin’ ’round there myself once on a time. But it wa’n’t in the oil territory them days, or wa’n’t known to be, anyway.”
-“But it’s eatin’ itself up with taxes, ain’t it?” objected Mrs. Bixbee.
-
-===Chinese===
-
-「还是你不愿叫我知道？他父亲就没留下点什么？」
-「有一点钱，」她兄弟答道，喷出一口烟，「还有一大堆指望不上的机会，可没有能赖以为生的。」
-「他就非得上这儿来，没有第二条路？」她问。
-「依我看，他反正得在什么地方挣份薪水干活，」对方答。
-「倒有一样东西，」大卫过了一刻若有所思地补道，「兴许早晚值点什么，可也许得先等上好一阵；你千万别对他、也别对任何人露半个字，说我提起过它。」
-「我同一个活人不张嘴，」她宣称。「是什么？」
-「呃，不知我同你说过没有，」他说，「多年以前，石油那行我小小沾过一手；虽说如今后悔当年陷得不够深，那一行的动静我却始终留着几分兴味。」
-「没有，我看你没说过，」她说。「你上哪儿去？」这时他从椅子里起来了。
-「去拿我的帽子，」他答。「见鬼的见鬼东西！我看弗里兰全县的苍蝇，打咱们坐下起，没有一只没在我脑袋上跳过狂野的卡丘恰。我头上点子多不多？」他弯下那颗秃脑袋请她验看。
-「去你的吧！」她喊，笑着推了他一把。
-「这里头有一样，」他回到椅子上重新点着雪茄，接着说，「宾夕法尼亚有一片地，一千一二百英亩，底下有点煤，据他说是这么个底；十英寸以上的树木全卖掉了。他父亲的掌柜头儿告诉他，老先生想脱手想了很久；可要开发它，垫的本太大，我猜；反正他脱不成，如今轮到约翰替它缴税。」
-「我看它于他一文不值，就是一张开销单，」比克斯比太太说。
-「眼下不值，」大卫说，「兴许好一阵都不值；可它总有点值，我劝他照老规矩攋住不放。那宗产业具体什么样，我自然不知道，」他接着说，「可那一带地方我知道个大概，早年我自己还在那儿探过一小回。只是那时候它不算油田，反正没人知道是。」
-「可它这不是拿税钱自己啿自己么？」比克斯比太太反驳。
-
-===Original===
-
-“Wa’al,” he replied, “it’s free an’ clear, an’ the taxes ain’t so very much﻿—though they do stick it to an outside owner down there﻿—an’ the p’int is here: I’ve alwus thought they didn’t drill deep enough in that section. The’ was some little traces of oil the time I told ye of, an’ I’ve heard lately that the’s some talk of a move to test the territory agin, an’, if anythin’ was to be found, the young feller’s prop’ty might be wuth somethin’, but,” he added, “of course the’ ain’t no tellin’.”
+约翰和妻子住在湖边一栋他们自己盖的房子里。大卫和他妹妹每个礼拜天来吃饭，这是定例。起初，比克斯比太太对桌上的酒斜过几回眼，如今倒不反对了。身为「戒酒会的一分子」，香槟她是从没被劝动尝过一口，只除了一回，被说动着抿了一小口红葡萄酒。「这个嘛，」她撇着嘴说，「我想，喝这种*这么个味儿*的东西，罪过多不到哪儿去，祸也闯不出多大。」
 
-===Chinese===
-
-「呃，」他答道，「它是无债一身轻，税也不是顶重——虽说那边对个外地业主是要敲一敲的——要紧的是这一条：我一向觉得，那一带钻井钻得不够深。我同你说过的那回，就见过点儿油苗；近来又听说，有人正张罗着再试试那片矿区。真找着了什么，小伙子那宗产业兴许就值了钱；不过，」他补一句，「当然，谁也说不准。」
-
-## XXXVI / 三十六
-===Original===
-
-“Well,” said Miss Verjoos, when her sister overtook her, Mr. Euston having stopped at his own gate, “you and your latest discovery seemed to be getting on pretty well from the occasional sounds which came to my ears. What is he like?”
-“He’s charming,” declared Miss Clara.
-“Indeed,” remarked her sister, lifting her eyebrows. “You seem to have come to a pretty broad conclusion in a very short period of time. ‘Charming’ doesn’t leave very much to be added on longer acquaintance, does it?”
-“Oh, yes it does,” said Miss Clara, laughing. “There are all degrees: Charming, very charming, most charming, and *perfectly* charming.”
-“To be sure,” replied the other. “And there is the descending scale: Perfectly charming, most charming, very charming, charming, very pleasant, quite nice, and, oh, yes, well enough. Of course you have asked him to call.”
-“Yes, I have,” said Miss Clara.
-“Don’t you think that mamma﻿—”
-“No, I don’t,” declared the girl with decision. “I know from what Mr. Euston said, and I know from the little talk I had with him this morning, from his manner and﻿—je ne sais quoi﻿—that he will be a welcome addition to a set of people in which every single one knows just what every other one will say on any given subject and on any occasion. You know how it is.”
-“Well,” said the elder sister, smiling and half shutting her eyes with a musing look, “I think myself that we all know each other a little too well to make our affairs very exciting. Let us hope the new man will be all you anticipate, and,” she added with a little laugh, and a side glance at her sister, “that there will be enough of him to go ’round.”
-It hardly needs to be said that the aristocracy of Homeville and all the summer visitors and residents devoted their time to getting as much pleasure and amusement out of their life as was to be afforded by the opportunities at hand: Boating, tennis, riding, driving; an occasional picnic, by invitation, at one or the other of two very pretty waterfalls, far enough away to make the drive there and back a feature; as much dancing in an informal way as could be managed by the younger people; and a certain amount of flirtation, of course (but of a very harmless sort), to supply zest to all the rest. But it is not intended to give a minute account of the life, nor to describe in detail all the pursuits and festivities which prevailed during the season.
-
-===Chinese===
-
-「哟，」姐姐被妹妹追上时说——尤斯顿先生已在自己家门口停下——「你和你新近发掘的这位，听着倒处得不坏，一星半点儿的声音都进了俺耳朵。他是个什么样的人？」
-「他魅力十足。」克拉拉小姐宣称。
-「是吗，」姐姐挑了挑眉，「这么短的工夫，你就得出这么宽的一个结论。『魅力十足』——再处下去，可添的词儿就不多了，是吧？」
-「哦，多得很呢。」克拉拉小姐笑着说，「档次有的是：有魅力、很有魅力、最有魅力，还有*完美地*有魅力。」
-「可不，」对方答道，「还有往下降的那一串呢：完美地有魅力、最有魅力、很有魅力、有魅力、很愉快、挺好，哦，还有，还过得去。你当然请他去府上了。」
-「请了。」克拉拉小姐说。
-「你不觉得妈妈——」
-「不觉得。」姑娘斩钉截铁。「俺从尤斯顿先生的话里知道，也从今儿早上跟他那几句交谈里知道——从他的举止，还有——那个说不清的什么——知道他到了那样一伙人里，准受欢迎；那一伙里，人人早就把别人在任何题目、任何场合要说什么背得滚瓜烂熟。你知道那个味儿。」
-「这个嘛，」姐姐笑着说，眼睛半阖，一副出神的模样，「俺自己也想，咱们彼此熟得过了头，熟得咱们的事儿都没什么看头了。但愿这位新人样样如你所料，还有，」她轻轻一笑，斜睟妹妹一眼，「但愿他一个人够大伙儿分的。」
-不必多说：霍姆维尔的贵族们，连同全部避暑的游客和住户，都把工夫花在手边的机会所能挤出的欢乐上——划船，网球，骑马，驾车；偶尔应人之邀，去两处都很秀美的瀑布中的一处野餐，路远得恰到好处，来回一趟车马自成一番景致；年轻人还有多少不算正式的舞可跳；当然，还少不了一定量级的调情（不过全然无害的那种），给其余一切添点儿作料。但这本书并不打算把那种生活记账似的一一开列，也不打算细描一季里流行的全部营生与宴游。
-
-===Original===
-
-Enough to say that our friend soon had opportunity to partake in them as much and often as was compatible with his duties. His first call at Lakelawn happened to be on an evening when the ladies were not at home, and it is quite certain that upon this, the occasion of his first essay of the sort, he experienced a strong feeling of relief to be able to leave cards instead of meeting a number of strange people, as he had thought would be likely.
-One morning, some days later, Peleg Hopkins came in with a grin and said, “The’s some folks eout in front wants you to come eout an’ see ’em.”
-“Who are they?” asked John, who for the moment was in the back room and had not seen the carriage drive up.
-“The two Verjoos gals,” said Peleg with another distortion of his freckled countenance. “One on ’em hailed me as I was comin’ in and ast me to ast you to come eout.” John laughed a little as he wondered what their feeling would be were they aware that they were denominated as the “Verjoos gals” by people of Peleg’s standing in the community.
-“We were so sorry to miss your visit the other evening,” said Miss Clara, after the usual salutations.
-John said something about the loss having been his own, and after a few remarks of no special moment the young woman proceeded to set forth her errand.
-“Do you know the Bensons from Syrchester?” she asked.
-John replied that he knew who they were but had not the pleasure of their acquaintance.
-“Well,” said Miss Clara, “they are extremely nice people, and Mrs. Benson is very musical; in fact, Mr. Benson does something in that line himself. They have with them for a few days a violinist, Fairman I think his name is, from Boston, and a pianist﻿—what was it, Juliet?”
-“Schlitz, I think,” said Miss Verjoos.
-“Oh, yes, that is it, and they are coming to the house tonight, and we are going to have some music in an informal sort of way. We shall be glad to have you come if you can.”
-“I shall be delighted,” said John sincerely. “At what time?”
-“Any time you like,” she said; “but the Bensons will probably get there about half-past eight or nine o’clock.”
-“Thank you very much, and I shall be delighted,” he repeated.
-Miss Clara looked at him for a moment with a hesitating air.
-“There is another thing,” she said.
-“Yes?”
-“Yes,” she replied, “I may as well tell you that you will surely be asked to sing.
-
-===Chinese===
-
-只消说：咱这位朋友很快就得了机会，在公务许可的范围内多多地、常常地参加进去。他头一回到莱克劳恩拜访，偏偏挑了个女主人们都不在家的晚上；而他这头一回实践此道，能留下名片、不必会那一屋子他原以为多半躲不开的生人，实在叫他有说不出的轻松。
-几天后的一个上午，佩莱格·霍普金斯龇着牙进来：「前头有几位，要你出去见见。」
-「谁呀？」约翰问；他这会儿在里屋，没看见马车赶到。
-「弗茹家那两个丫头。」佩莱格说，那张麻斑脸又是一番歪扭。「俺进来的时候，其中一个招呼俺，叫俺请你出去。」约翰不由失笑，心想这两位要是知道自己在佩莱格这般身份的人嘴里是「弗茹家那两个丫头」，不知作何感想。
-「那天晚上没遇上您，真叫我们遗憾。」客套过之后，克拉拉小姐说。
-约翰说了几句损失在他自己一头的话；几不相干的应酬之后，姑娘直奔来意。
-「您认得瑟切斯特的本森一家吗？」她问。
-约翰答说知道有这么一家，无缘结识。
-「是这样，」克拉拉小姐说，「他们是顶好的人家；本森太太极懂音乐，其实本森先生自己也在那一行里有点营生。他们家里这几日有位小提琴手，费尔曼，俺想是这名字，波士顿来的；还有一位钢琴师——叫什么来着，朱丽叶？」
-「施利茨，我想是。」弗茹小姐说。
-「哦，对，就是这个。他们今晚要来舍下，我们要不拘形式地弄点儿音乐。您要是得空，我们很盼您来。」
-「我很乐意，」约翰诚恳地说，「几点？」
-「随您什么时候都行，」她说，「不过本森一家大概八点半或九点到。」
-「多谢，我一定来。」他又说了一遍。
-克拉拉小姐迟疑地望了他片刻。
-「还有一件事。」她说。
-「嗯？」
-「是，」她答，「俺不妨直说，您准会被请唱歌。
-
-===Original===
-
-Quite a good many people who have heard you in the quartet in church are anxious to hear you sing alone, Mrs. Benson among them.”
-John’s face fell a little.
-“You do sing other than church music, do you not?” she asked.
-“Yes,” he admitted, “I know some other music.”
-“Do you think it would be a bore to you.”
-“No,” said John, who indeed saw no way out of it; “I will bring some music, with pleasure, if you wish.”
-“That’s very nice of you,” said Miss Clara, “and you will give us all a great deal of pleasure.”
-He looked at her with a smile.
-“That will depend,” he said, and after a moment, “Who will play for me?”
-“I had not thought of that,” was the reply. “I think I rather took it for granted that you could play for yourself. Can’t you?”
-“After a fashion, and simple things,” he said, “but on an occasion I would rather not attempt it.”
-The girl looked at her sister in some perplexity.
-“I should think,” suggested Miss Verjoos, speaking for the second time, “that Mr. or Herr Schlitz would play your accompaniments, particularly if Mrs. Benson were to ask him, and if he can play for the violin I should fancy he can for the voice.”
-“Very well,” said John, “we will let it go at that.” As he spoke David came round the corner of the bank and up to the carriage.
-“How d’y’ do, Miss Verjoos? How air ye, Miss Claricy?” he asked, taking off his straw hat and mopping his face and head with his handkerchief. “Guess we’re goin’ to lose our sleighin’, ain’t we?”
-“It seems to be going pretty fast,” replied Miss Clara, laughing.
-“Yes’m,” he remarked, “we sh’ll be scrapin’ bare ground putty soon now if this weather holds on. How’s the old hoss now you got him agin?” he asked. “Seem to ’ve wintered putty well? Putty chipper, is he?”
-“Better than ever,” she affirmed. “He seems to grow younger every year.”
-“Come, now,” said David, “that ain’t a-goin’ to do. I cal’lated to sell ye another hoss *this* summer anyway. Ben dependin’ on’t in fact, to pay a dividend. The bankin’ bus’nis has been so neglected since this feller come that it don’t amount to much any more,” and he laid his hand on John’s shoulder, who colored a little as he caught a look of demure amusement in the somber eyes of the elder sister.
-“After that,” he said, “I think I had better get back to my neglected duties,” and he bowed his adieus.
-
-===Chinese===
-
-教堂四重唱里听过您的好些人，都巴望听您独唱，本森太太就是其中一位。」
-约翰的脸微微一沉。
-「您总不见得只会唱圣堂音乐吧？」她问。
-「不，」他承认，「别的也懂一些。」
-「您看这会不会叫您厌烦。」
-「不会，」约翰说——他实在也瞧不出退路，「您愿意的话，我很乐意带些谱子来。」
-「您真好，」克拉拉小姐说，「您会给大家添许多乐趣。」
-他含笑望她。
-「那得看情形。」他说；顿了顿又说，「谁替我伴奏？」
-「这个我倒没想到，」她答，「我多少把您当作自己能伴奏的人了。您不能吗？」
-「凑合能，简单的行，」他说，「可这种场合，我宁愿不试。」
-姑娘有些为难地望向姐姐。
-「俺想，」弗茹小姐第二次开腔，「施利茨先生会替您伴奏的，尤其要是本森太太开口请他；他既然能给小提琴伴奏，俺想给嗓子伴奏也不在话下。」
-「好极了，」约翰说，「就这么定了。」话音未落，大卫从银行拐角绕出来，走到马车跟前。
-「你好哇，弗茹小姐？你好，克拉丽西小姐？」他摘下草帽，拿手绢抹着脸和头顶。「俺们那点雪橇道怕是保不住了，是不是？」
-「化得是快。」克拉拉小姐笑着答。
-「是呐，」他说，「这天气再这么撑着，俺们很快就得刮光地皮了。你那匹老马回到手里怎么样？」他问，「过冬过得还体面？还精神？」
-「比哪年都好，」她一口咬定，「他瞧着一年比一年年轻。」
-「喎，快别这样，」大卫说，「俺本来就盘算好*今*年夏天再卖你一匹的。实话跟你交代，俺还指着这个开股息呢。自打这小子来了，银行这摊生意没人搭理，眼看就不成个买卖了。」他一只手搭上约翰的肩膀；约翰撞见大小姐那双幽深的眼睛里一丝端庄的笑意，脸微微一红。
-「既然如此，」他说，「我看我还是回我那摊没人搭理的公务去吧。」他鞠躬道了别。
-
-===Original===
-
-“No, sir,” said Miss Clara to David, “you must get your dividend out of someone else this summer.”
-“Wa’al,” said he, “I see I made a mistake takin’ such good care on him. Guess I’ll have to turn him over to Dug Robinson to winter next year. Ben havin’ a little visit with John?” he asked. Miss Clara colored a little, with something of the same look which John had seen in her sister’s face.
-“We are going to have some music at the house tonight, and Mr. Lenox has kindly promised to sing for us,” she replied.
-“He has, has he?” said David, full of interest. “Wa’al, he’s the feller c’n do it if anybody can. We have singin’ an’ music up t’ the house ev’ry Sunday night﻿—me an’ Polly an’ him﻿—an’ it’s fine. Yes, ma’am, I don’t know much about music myself, but I c’n beat time, an’ he’s got a stack o’ music more’n a mile high, an’ one o’ the songs he sings’ll jest make the windows rattle. That’s my fav’rit,” averred Mr. Harum.
-“Do you remember the name of it?” asked Miss Clara.
-“No,” he said; “John told me, an’ I guess I’d know it if I heard it; but it’s about a feller sittin’ one day by the org’n an’ not feelin’ exac’ly right﻿—kind o’ tired an’ out o’ sorts an’ not knowin’ jes’ where he was drivin’ at﻿—jes’ joggin’ ’long with a loose rein fer quite a piece, an’ so on; an’ then, by an’ by, strikin’ right into his gait an’ goin’ on stronger ’n stronger, an’ fin’ly finishin’ up with an A﻿—men that carries him quarter way round the track ’fore he c’n pull up. That’s my fav’rit,” Mr. Harum repeated, “ ’cept when him an’ Polly sings together, an’ if that ain’t a show﻿—pertic’lerly Polly﻿—I don’t want a cent. No, ma’am, when him an’ Polly gits good an’ goin’ you can’t see ’em fer dust.”
-“I should like to hear them,” said Miss Clara, laughing, “and I should particularly like to hear your favorite, the one which ends with the Amen﻿—the very *large* A﻿—men.”
-“Seventeen hands,” declared Mr. Harum. “Must you be goin’? Wa’al, glad to have seen ye. Polly’s hopin’ you’ll come an’ see her putty soon.”
-“I will,” she promised. “Give her my love, and tell her so, please.”
-They drove away and David sauntered in, went behind the desks, and perched himself up on a stool near the teller’s counter as he often did when in the office, and John was not particularly engaged.
-“Got you roped in, have they?” he said, using his hat as a fan. “Scat my —﻿—﻿—! but ain’t this a ringtail squealer?”
-
-===Chinese===
-
-「不行，先生，」克拉拉小姐对大卫说，「今年夏天，您的股息得从别人身上开出来。」
-「这个嘛，」他说，「俺明白了，把他保养得太好是俺的失算。明年俺得把他交给杜格·罗宾逊去过冬。方才跟约翰小叙来着？」他问。克拉拉小姐微微一红，神情跟约翰在她姐姐脸上见过的那副有几分像。
-「我们今晚要在家弄点儿音乐，莱诺克斯先生好心答应唱一个。」她答。
-「是吗，他答应啦？」大卫说，兴味十足。「这个嘛，要说有人唱得了，就是这小子。俺们家如今每礼拜天晚上都唱都奏——俺、波莉、他——好得很。是，太太，俺自个儿不大懂音乐，可俺会打拍子；他的乐谱堆得比一里高的烟囱还高，他唱的歌里有一支，唱起来窗玻璃都哗哗响。那是俺的心头好。」哈勒姆先生一口担保。
-「歌名您记得吗？」克拉拉小姐问。
-「记不得，」他说，「约翰跟俺说过，俺想俺一听就能认出来；说的是一个小子，有一天坐在风琴跟前，浑身不大得劲——有点儿乏，有点儿蔫，也说不清自己到底要往哪儿去——就像松着缰绳溜溜达达遛了好一程，这么一路的；跟着，不知不觉铆上自个儿的步点，越走越有劲，末了一个『阿——门』收尾，那一嗓子驮着他沿跑道又冲出四分之一里才勒得住。那是俺的心头好，」哈勒姆先生重申，「只除了他跟波莉合唱的时候；那个要还不算一出好戏——尤其是波莉——俺一个子儿也不要。是，太太，他俩正经跑起来，你隔着尘土都瞧不见人影。」
-「俺想听听他们，」克拉拉小姐笑着说，「尤其想听听您那支心头好，那支拿阿门收尾的——顶*大*的那个阿——门。」
-「十七掌高的。」哈勒姆先生宣称。「这就得走了？这个嘛，见着你们真高兴。波莉盼你早点儿去看她呢。」
-「俺一定去，」她应承，「替俺问候她，就这么跟她说，劳驾。」
-马车走了，大卫溜溜达达进了银行，绕到桌子后头，照他没事时常有的那样，在出纳柜台边的一张高凳上蹲下来。
-「把你套进来了，是不是？」他拿帽子扇着风。「哎呀俺的——！这还不算一场顶刮刮的热闹么？」
-
-===Original===
-
-“It is very hot,” responded John.
-“Miss Claricy says you’re goin’ to sing fer ’em up to their house tonight.”
-“Yes,” said John, with a slight shrug of the shoulders, as he pinned a paper strap around a pile of bills and began to count out another.
-“Don’t feel very fierce for it, I guess, do ye?” said David, looking shrewdly at him.
-“Not very,” said John, with a short laugh.
-“Feel a little skittish ’bout it, eh?” suggested Mr. Harum. “Don’t see why ye should﻿—anybody that c’n put up a tune the way you kin.”
-“It’s rather different,” observed the younger man, “singing for you and Mrs. Bixbee and standing up before a lot of strange people.”
-“H-m, h-m,” said David with a nod; “diff’rence ’tween joggin’ along on the road an’ drivin’ a fust heat on the track; in one case the’ ain’t nothin’ up, an’ ye don’t care whether you git there a little more previously or a little less; an’ in the other the’s the crowd, an’ the judges, an’ the stake, an’ your record, an’ mebbe the pool box into the barg’in, that’s all got to be considered. Feller don’t mind it so much after he gits fairly off, but thinkin’ on’t beforehand ’s fidgity bus’nis.”
-“You have illustrated it exactly,” said John, laughing, and much amused at David’s very characteristic, as well as accurate, illustration.
----
-“My!” exclaimed Aunt Polly, when John came into the sitting room after dinner dressed to go out. “My, don’t he look nice? I never see you in them clo’es. Come here a minute,” and she picked a thread off his sleeve and took the opportunity to turn him round for the purpose of giving him a thorough inspection.
-“That wa’n’t what you said when you see me in *my* gold-plated harniss,” remarked David, with a grin. “You didn’t say nothin’ putty to me.”
-“Humph! I guess the’s some diff’rence,” observed Mrs. Bixbee with scorn, and her brother laughed.
-“How was you cal’latin’ to git there?” he asked, looking at our friend’s evening shoes.
-“I thought at first I would walk,” was the reply, “but I rather think I will stop at Robinson’s and get him to send me over.”
-“I guess you won’t do nothin’ o’ the sort,” declared David. “Tom’s all hitched to take you over, an’ when you’re ready jes’ ring the bell.”
-“You’re awfully kind,” said John gratefully, “but I don’t know when I shall be coming home.”
-“Come back when you git a good ready,” said Mr. Harum.
-
-===Chinese===
-
-「天真热。」约翰应道。
-「克拉丽西小姐说，今晚你要上他们家唱歌。」
-「是。」约翰说着，微微一耸肩，一边拿纸带把一搭钞票扎起，一边点起另一搭。
-「心里不怎么来劲，俺猜，嗯？」大卫精明地望着他说。
-「不怎么来劲。」约翰短短一笑。
-「有点儿发怦，啊？」哈勒姆先生提点他，「俺看犯不上——能把调门立起来立得像你那样的。」
-「这不一样，」年轻人说，「唱给你和比克斯比太太听是一回事，站到一屋子生人跟前是另一回事。」
-「嗯，嗯，」大卫点头，「就好比道上信步溜达，跟在赛道上跑头一档正式比赛的分别：前一种，什么都不押着，早到一步晚到一步全不相干；后一种呢，有看台，有裁判，有彩头，有你的纪录，兴许还饶上赌注匣，哪一样都得掂量。起跑顺了，后头倒不怎么怦；就是临场前那一阵想，最是叫人坐立不安。」
-「您比得再准没有了。」约翰笑着说；大卫这比喻又本色又地道，把他逗得不轻。
----
-「哎呀！」约翰晚饭后衣冠齐整地走进起居室，波莉姑妈叫起来，「哎呀，瞧他这模样多齐整！这身穿戴俺可头一回见。过来站一站。」她从他袖子上拈下一根线头，顺势把他转了个圈，上上下下好一番检阅。
-「俺穿俺那套『镀金马具』那回，你可不是这话，」大卫咧嘴说，「你可没说俺一句囫囵好话。」
-「哼！俺看是有点儿分别。」比克斯比太太鄙夷地说，她兄弟哈哈一笑。
-「你盘算怎么过去？」他望着咱这位朋友的晚礼鞋问。
-「我本想走着去，」是回答，「不过我想顺路在罗宾逊家停一停，请他把我送过去。」
-「俺看你还是省了这份心，」大卫宣布，「汤姆早套好了，专等你过去；你一预备停当，拉铃就是。」
-「您们太好了，」约翰感激地说，「可我说不准什么时候回来。」
-「你什么时候尽兴什么时候回。」哈勒姆先生说。
-
-===Original===
-
-“If you keep him an’ the hoss waitin’ a spell, I guess they won’t take cold this weather.”
-
-===Chinese===
-
-「你就是叫他跟马多等上一阵，这样的天气，俺想他们也不会着凉。」
-
-## XXXVII / 三十七
-===Original===
-
-The Verjoos house, of old red brick, stands about a hundred feet back from the north side of the Lake Road, on the south shore of the lake. Since its original construction a porte-cochère has been built upon the front. A very broad hall, from which rises the stairway with a double turn and landing, divides the main body of the house through the middle. On the left, as one enters, is the great drawing room; on the right a parlor opening into a library; and beyond, the dining room, which looks out over the lake. The hall opens in the rear upon a broad, covered veranda, facing the lake, with a flight of steps to a lawn which slopes down to the lake shore, a distance of some hundred and fifty yards.
-John had to pass through a little flock of young people who stood near and about the entrance to the drawing room, and having given his package of music to the maid in waiting, with a request that it be put upon the piano, he mounted the stairs to deposit his hat and coat, and then went down.
-In the south end of the drawing room were some twenty people sitting and standing about, most of them the elders of the families who constituted society in Homeville, many of whom John had met, and nearly all of whom he knew by sight and name. On the edge of the group, and halfway down the room, were Mrs. Verjoos and her younger daughter, who gave him a cordial greeting; and the elder lady was kind enough to repeat her daughter’s morning assurances of regret that they were out on the occasion of his call.
-“I trust you have been as good as your word,” said Miss Clara, “and brought some music.”
-“Yes, it is on the piano,” he replied, looking across the room to where the instrument stood.
-The girl laughed. “I wish,” she said, “you could have heard what Mr. Harum said this morning about your singing, particularly his description of ‘The Lost Chord,’ and I wish that I could repeat it just as he gave it.”
-
-===Chinese===
-
-弗茹家的宅子是老红砖砌的，坐落在湖滨路北侧——湖的南岸——约莫一百英尺深的地方。初建之后，正面前头又添了一座车廊。一道极宽的门厅把宅子正身从当中分开，楼梯就从门厅里拔起，两折一台。进门左手是大客厅；右手一间起居室，通书房；再往里是餐厅，窗外正望湖面。门厅后头通一道宽宽的有顶游廊，面湖；一段石阶下去是一片草坪，缓缓斜向湖岸，总共约一百五十码。
-约翰得从聚在大客厅门口一带的一小群年轻人中间穿过去；他把乐谱卷交给侍立的女仆，托她擞到钢琴上，先上楼安顿了帽子外衣，再下来。
-大客厅南头坐着站着约有二十位，多半是构成霍姆维尔上流社会的那几家的长辈；其中许多约翰见过，几乎全部他都识面知名。在这群人的边上、屋子中腰，是弗茹太太和她的小女儿；母女俩热诚地招呼他；老太太还客客气气地把女儿早上那番「那天您来正好不在、真是抱歉」的话重叙了一遍。
-「我相信你说到做到，」克拉拉小姐说，「把乐谱带来了。」
-「带了，在钢琴上了，」他答，目光越过屋子落在那架琴上。
-姑娘笑了。「真希望你，」她说，「亲耳听听哈勒姆先生今儿早上怎么议论你唱的歌，尤其是他那段对《失落的和音》的描摹；更希望我能一字不差地学给你听。」
-
-===Original===
-
-“It’s about a feller sittin’ one day by the org’n,” came a voice from behind John’s shoulder, so like David’s as fairly to startle him, “an’ not feelin’ exac’ly right﻿—kind o’ tired an’ out o’ sorts, an’ not knowin’ jes’ where he was drivin’ at﻿—jes’ joggin’ along with a loose rein fer quite a piece, an’ so on; an’ then, by an’ by, strikin’ right into his gait an’ goin’ on stronger an’ stronger, an’ fin’ly finishin’ up with an A﻿—men that carries him quarter way ’round the track ’fore he c’n pull up.” They all laughed except Miss Verjoos, whose gravity was unbroken, save that behind the dusky windows of her eyes, as she looked at John, there was for an instant a gleam of mischievous drollery.
-“Good evening, Mr. Lenox,” she said. “I am very glad to see you,” and hardly waiting for his response, she turned and walked away.
-“That is Juliet all over,” said her sister. “You would not think to see her ordinarily that she was given to that sort of thing, but once in a while, when she feels like it﻿—well﻿—pranks! She is the funniest creature that ever lived, I believe, and can mimic and imitate any mortal creature. She sat in the carriage this morning, and one might have fancied from her expression that she hardly heard a word, but I haven’t a doubt that she could repeat every syllable that was uttered. Oh, here come the Bensons and their musicians.”
-John stepped back a pace or two toward the end of the room, but was presently recalled and presented to the newcomers. After a little talk the Bensons settled themselves in the corner at the lower end of the room, where seats were placed for the two musicians, and our friend took a seat near where he had been standing. The violinist adjusted his folding music rest. Miss Clara stepped over to the entrance door and put up her finger at the young people in the hall. “After the music begins,” she said, with a shake of the head, “if I hear one sound of giggling or chattering, I will send every one of you young heathen home. Remember now! This isn’t your party at all.”
-“But, Clara, dear,” said Sue Tenaker (aged fifteen), “if we are very good and quiet do you think they would play for us to dance a little by and by?”
-“Impudence!” exclaimed Miss Clara, giving the girl’s cheek a playful slap and going back to her place. Miss Verjoos came in and took a chair by her sister. Mrs.
-
-===Chinese===
-
-「说的是一个人有一天坐在管风琴跟前，」约翰肩后响起一个嗓音，像大卫像得叫人吓一跳，「身子不大对劲——有点儿乏，有点儿烦，自己也不知道要往哪儿去——松着缰绳溜溜达达走了老大一程，如此这般；随后呢，渐渐上了步子，一步紧似一步，末了用一声阿——门收尾，那一声带着他绕着跑道跑过四分之一圈，才收得住。」众人都笑了，唯独弗茹小姐的庄重纹丝不动；只是她望着约翰时，那两扇幽暗的窗后头，闪过一瞬淘气的狡黠。
-「晚上好，伦诺克斯先生，」她说。「见到你很高兴。」话音未落，不等他答腔，她转身走开了。
-「朱丽叶就是这么个人，」她姐姐说。平日见她，你想不到她会来这一手；可偶尔兴头一来——嗐——全是恶作剧！我相信天底下再没有比她更滑稽的人了，什么活物她都学得惟妙惟肖。今儿早上她坐在马车里，那神情看着像是半个字也没听进；可她说得出方才每一个音节，这一点我毫不怀疑。哦，本森家的和他们请的乐师来了。」
-约翰朝屋子那头退开一两步，随即又被叫住，引见给新来的几位。寒暄了几句，本森夫妇在屋子那头的角落里落座，那里给两位乐师安了座位；我们这位朋友在方才站着的地方近旁坐下了。小提琴手支起他的折叠谱架。克拉拉小姐踱到门口，朝门厅里的年轻人竖起一根手指。「音乐一开始，」她说，摇着头，「只要叫我听见一声嗤笑、一句叽喳，我就把你们这帮小异教徒一个不落全轰回家。记住了！这晚会压根儿不是给你们开的。」
-「可是，克拉拉，亲爱的，」休·特纳克说（芳龄十五），「要是我们乖乖的、安安静静的，你说待会儿他们肯为我们奏一曲，让我们跳一会儿舞么？」
-「放肆！」克拉拉小姐喊道，玩笑地拍了一下姑娘的脸蛋，回到自己座位。弗茹小姐进来，在她姐姐身边坐下。本森太太
-
-===Original===
-
-Benson leaned forward and raised her eyebrows at Miss Clara, who took a quick survey of the room and nodded in return. Herr Schlitz seated himself on the piano chair, pushed it a little back, drew it a little forward to the original place, looked under the piano at the pedals, took out his handkerchief and wiped his face and hands, and after arpeggioing up and down the keyboard, swung into a waltz of Chopin’s (“Opus 34, Number 1”), a favorite of our friend’s, and which he would have thoroughly enjoyed﻿—for it was splendidly played﻿—if he had not been uneasily apprehensive that he might be asked to sing after it. And while on some accounts he would have been glad of the opportunity to “have it over,” he felt a cowardly sense of relief when the violinist came forward for the next number. There had been enthusiastic applause at the north end of the room, and more or less clapping of hands at the south end, but not enough to impel the pianist to supplement his performance at the time. The violin number was so well received that Mr. Fairman added a little minuet of Boccherini’s without accompaniment, and then John felt that his time had surely come. But he had to sit, drawing long breaths, through a Liszt fantasie on themes from Faust before his suspense was ended by Miss Clara, who was apparently mistress of ceremonies and who said to him, “Will you sing now, Mr. Lenox?”
-He rose and went to the end of the room where the pianist was sitting. “I have been asked to sing,” he said to that gentleman. “Can I induce you to be so kind as to play for me?”
-“I am sure he will,” said Mrs. Benson, looking at Herr Schlitz.
-“Oh, yes, I blay for you if you vant,” he said. “Vhere is your moosic?” They went over to the piano. “Oh, ho! Jensen, Lassen, Helmund, Grieg﻿—you zing dem?”
-“Some of them,” said John. The pianist opened the Jensen album.
-“You want to zing one of dese?” he asked.
-“As well as anything,” replied John, who had changed his mind a dozen times in the last ten minutes and was ready to accept any suggestion.
-“Ver’ goot,” said the other. “Ve dry dis: ‘Lehn deine wang’ an meine Wang’ ’.” His face brightened as John began to sing the German words. In a measure or two the singer and player were in perfect accord, and as the former found his voice the ends of his fingers grew warm again.
-
-===Chinese===
-
-朝前欠身，朝克拉拉小姐扬了扬眉；后者把屋子飞快扫了一圈，点头回礼。施利茨先生在琴凳上坐下，把凳子往后挪了挪，又往前拉回原处，弯腰看了看琴底下踏板，掏出手帕擦了脸和手，然后在键盘上上下下刮了一遍琶音，就势荡进了一支肖邦的圆舞曲（「作品三十四之一」）——那是我们这位朋友的至爱，他也本可以彻底陶醉一番——因为弹得实在漂亮——若不是心里七上八下，怕的是弹完之后要轮到他唱。虽说从某些方面讲，他巴不得有机会「把它了掉」，可轮到小提琴手上前奏下一曲时，他还是生出一种怡懦的如释重负。屋子北头响起热烈的掌声，南头也多少拍了几下手，只是还不足以催动钢琴家当场加演。小提琴那一曲大受欢迎，费尔曼先生又无伴奏加了一小段博凯里尼的小步舞曲；这时约翰觉得，他的时刻真真切切到了。可他还得深一口浅一口地坐着，挨完一首李斯特根据《浮士德》主题写的幻想曲；他的煎熬才由克拉拉小姐来终结——她显然是今晚的司仪——她对他说：「现在请你唱，好么，伦诺克斯先生？」
-他起身走到钢琴家坐着的那头。「有人点我唱，」他对那位先生说。「能不能劳您大驾，替我伴奏？」
-「他一定肯的，」本森太太望着施利茨先生说。
-「哦，肯，你要唱我就弹，」他说。「你的乐谱在哪里？」两人走到钢琴边。「哦嗬！延森、拉森、赫尔蒙德、格里格——这些你都唱？」
-「唱过一些，」约翰说。钢琴家翻开延森的曲集。
-「你想唱这里头的一首？」他问。
-「哪首都行，」约翰答；这十分钟里他已经改了十几回主意，什么提议都肯接受了。
-「很好，」对方说。「我们试试这首：《把你的脸颊贴上我的脸颊》。」约翰开口唱德文歌词，他的脸亮了起来。一两小节之后，唱的弹的已完全合拍；唱的人嗓子一顺，指尖的暖意也回来了。
-
-===Original===
-
-At the end of the song the applause was distributed about as after the Chopin waltz.
-“*Sehr schön!*” exclaimed Herr Schlitz, looking up and nodding; “you must zing zome more,” and he played the first bars of “Marie, am Fenster sitzest du,” humming the words under his breath, and quite oblivious of anyone but himself and the singer.
-“*Zierlich*,” he said when the song was done, reaching for the collection of Lassen. “Mit deinen blauen Augen,” he hummed, keeping time with his hands, but at this point Miss Clara came across the room, followed by her sister.
-“Mrs. Tenaker,” she said, laughing, “asked me to ask you, Mr. Lenox, if you wouldn’t please sing something they could understand.”
-“I have a song I should like to hear you sing,” said Miss Verjoos. “There is an obligato for violin and we have a violinist here. It is a beautiful song﻿—‘Tosti’s Beauty’s Eyes.’ Do you know it?”
-“Yes,” he replied.
-“Will you sing it for me?” she asked.
-“With the greatest pleasure,” he answered.
-Once, as he sang the lines of the song, he looked up. Miss Verjoos was sitting with her elbows on the arm of her chair, her cheek resting upon her clasped hands and her dusky eyes were fastened upon his face. As the song concluded she rose and walked away. Mrs. Tenaker came over to the piano and put out her hand.
-“Thank you so much for your singing, Mr. Lenox,” she said. “Would you like to do an old woman a favor?”
-“Very much so,” said John, smiling and looking first at Mrs. Tenaker and then about the room, “but there are no old women here as far as I can see.”
-“Very pretty, sir, very pretty,” she said, looking very graciously at him. “Will you sing ‘Annie Laurie’ for me?”
-“With all my heart,” he said, bowing. He looked at Herr Schlitz, who shook his head.
-“Let me play it for you,” said Mrs. Benson, coming over to the piano.
-“Where do you want it?” she asked, modulating softly from one key to another.
-“I think D flat will be about right,” he replied. “Kindly play a little bit of it.”
-The sound of the symphony brought most of even the young people into the drawing room. At the end of the first verse there was a subdued rustle of applause, a little more after the second, and at the end of the song so much of a burst of approval as could be produced by the audience. Mrs. Benson looked up into John’s face and smiled.
-
-===Chinese===
-
-一曲唱罢，掌声的分布，同肖邦圆舞曲之后差不多。
-「*美极了*（Sehr schön）！」施利茨先生抬头点着脑袋喊道；「你一定得再唱几首，」说着他弹起《玛丽，你坐在窗前》的头几小节，嗓子底下哼着词，眼里除了自己同唱歌的人，再没有别人。
-「*雅致*（Zierlich），」这首唱完他说，伸手去够拉森的曲集。《用你蓝色的眼睛》，他哼着，两只手打着拍子；可就在这时，克拉拉小姐穿过屋子走来，她姐姐跟着。
-「特纳克太太，」她笑着说，「托我问问您，伦诺克斯先生，能不能请您唱点儿他们听得懂的。」
-「有一支歌，我很想听你唱，」弗茹小姐说。「带一段小提琴助奏，咱们这儿正好有一位小提琴手。那是一支很美的歌——托斯蒂的《美人之眼》。你会么？」
-「会，」他答。
-「为我唱它，好么？」她问。
-「不胜荣幸，」他答。
-唱到中途有一刻，他抬起了眼。弗茹小姐坐着，臂肘支在扶手上，面颊倚着交握的双手，那双幽暗的眼睛定在他的脸上。歌唱完，她起身走开了。特纳克太太踱到钢琴边，伸出手来。
-「多谢你的歌，伦诺克斯先生，」她说。「愿意帮老太太一个忙么？」
-「非常愿意，」约翰笑着说，先看看特纳克太太，又望望满屋，「只是就我所见，这儿一位老太太也没有。」
-「嘴真甜，先生，真甜，」她一脸和气地望着他说。「肯为我唱一支《安妮·劳丽》么？」
-「全心全意，」他欠身说。他望向施利茨先生，那位摇了摇头。
-「我来替你弹，」本森太太说着走到钢琴边。
-「你要什么调？」她问，手指从一个调轻柔地滑向另一个调。
-「我想降 D 大约正好，」他答。「麻烦先过一小段。」
-前奏一起，连年轻人也大半涌进了客厅。第一段唱完，一阵压低了的掌声窸窣；第二段之后多了一点；到全曲终了，满座能拿出多少喝彩，就拿出多少。本森太太抬眼望着约翰的脸，笑了。
-
-===Original===
+她同伦诺克斯太太一见面就对上了脾气；至于后者，在大卫那里已经完全（而且不止）顶替了克拉丽丝小姐（如今是埃尔顿太太）的位置。真的，婚后头一年，有一天他跟我们这位朋友说：「我说，约翰，弄不好咱们得把你那位媳妇套到边档去。」
 
-“We appear to have scored the success of the evening,” she said with a touch of sarcasm. Miss Clara joined them.
-“What a dear old song that is!” she said. “Did you see Aunt Charlie (Mrs. Tenaker) wiping her eyes?﻿—and that lovely thing of Tosti’s! We are ever so much obliged to you, Mr. Lenox.”
-John bowed his acknowledgments.
-“Will you take Mrs. Benson out to supper? There is a special table for you musical people at the east end of the veranda.”
-“Is this merely a segregation or a distinction?” said John as they sat down.
-“We shall have to wait developments to decide that point, I should say,” replied Mrs. Benson. “I suppose that fifth place was put on the off chance that Mr. Benson might be of our party, but,” she said, with a short laugh, “he is probably nine fathoms deep in a flirtation with Sue Tenaker. He shares Artemas Ward’s tastes, who said, you may remember, that he liked little girls﻿—big ones too.”
-A maid appeared with a tray of eatables, and presently another with a tray on which were glasses and a bottle of Pommery Sec. “Miss Clara’s compliments,” she said.
-“What do you think now?” asked Mrs. Benson, laughing.
-“Distinctly a distinction, I should say,” he replied.
-“*Das ist nicht so schlecht*,” grunted Herr Schlitz as he put half a pâté into his mouth, “bot I vould brefer beer.”
-“The music has been a great treat to me,” remarked John. “I have heard nothing of the sort for two years.”
-“You have quite contributed your share of the entertainment,” said Mrs. Benson.
-“You and I together,” he responded, smiling.
-“You have got a be-oodifool woice,” said Herr Schlitz, speaking with a mouthful of salad, “und you zing ligh a moosician, und you bronounce your vorts very goot.”
-“Thank you,” said John.
-After supper there was more singing in the drawing room, but it was not of a very classical order. Something short and taking for violin and piano was followed by an announcement from Herr Schlitz.
-“I zing you a zong,” he said. The worthy man “breferred beer,” but had, perhaps, found the wine quicker in effect, and in a tremendous bass voice he roared out, “Im tiefen Keller sitz’ ich hier, auf einem Fass voll Reben,” which, if not wholly understood by the audience, had some of its purport conveyed by the threefold repetition of “*trinke*” at the end of each verse.
-
-===Chinese===
-
-「看来今夜的成功叫我们挣下了，」她略带讥诮地说。克拉拉小姐过来了。
-「多好的一支老歌呀！」她说。「你见着查理婶婶（特纳克太太）擦眼睛没有？——还有托斯蒂那支可爱的曲子！真是多谢你了，伦诺克斯先生。」
-约翰欠身致谢。
-「请护送本森太太去用晚餐好吗？游廊东头给你们乐师们设了一桌专席。」
-「这算是隔离呢，还是优待？」落座后约翰说。
-「这一条嘛，依我看得等事态发展再作定论，」本森太太答。「我猜那第五个位子是抱着万一的心思摆的，万一本森先生也算我们一伙；可是，」她短促一笑，「他这会儿多半正同休·特纳克调情，一猛子扎下去九英寻深。他的口味同阿蒂默斯·沃德一样——你总记得沃德说过，他喜欢小姑娘——大姑娘也喜欢。」
-一个女仆端着一托盘吃食来了，随后又一个端着杯子和一瓶波美里干香槟。「克拉拉小姐敬上的，」她说。
-「现在你怎么说？」本森太太笑着问。
-「分明是优待了，」他答。
-「*这不算差*（Das ist nicht so schlecht），」施利茨先生把半个肉酱饼塞进嘴里，咕哝道，「不过我还是更爱啤酒。」
-「今晚的音乐于我是一顿大飨，」约翰说。「这一路的东西，我有两年没听过了。」
-「余兴里你那份也出得足足的，」本森太太说。
-「你我合算的，」他微笑着应道。
-「你有一副漂——亮滴嗓音，」施利茨先生满嘴沙拉地说，「你唱起来像个音乐家，你滴字咬得也非趁。」
-「谢谢，」约翰说。
-晚饭之后，客厅里又有歌唱，格调却不怎么古典。小提琴钢琴合奏了一支短小上口的曲子之后，施利茨先生宣布了一件事。「我给你们唱一支歌，」他说。这位可敬的人「更爱啤酒」，只是兴许发觉葡萄酒上头更快；他放开一副惊天动地的男低音吼道：「我坐在这深深的酒窖里，坐在一桶葡萄美酒上」——听众纵然不全听得懂，可每段末尾那三声「*喝呀*（trinke）」，总把大意送到家了。
-
-===Original===
-
-Then a deputation waited upon John, to ask in behalf of the girls and boys if he knew and could sing “Solomon Levi.”
-“Yes,” he said, sitting down at the piano, “if you’ll all sing with me,” and it came to pass that that classic, followed by “Bring Back My Bonnie to Me,” “Paddy Duffy’s Cart,” “There’s Music in the Air,” and sundry other ditties dear to all hearts, was given by “the full strength of the company” with such enthusiasm that even Mr. Fairman was moved to join in with his violin; and when the “Soldier’s Farewell” was given, Herr Schlitz would have sung the windows out of their frames had they not been open. Altogether, the evening’s programme was brought to an end with a grand climax.
-“Thank you very much,” said John as he said good night to Mrs. Verjoos. “I don’t know when I have enjoyed an evening so much.”
-“Thank *you* very much,” she returned graciously. “You have given us all a great deal of pleasure.”
-“Yes,” said Miss Verjoos, giving her hand with a mischievous gleam in her half-shut eyes, “I was enchanted with ‘Solomon Levi.’ ”
-
-===Chinese===
-
-随后一个代表团晋见约翰，代表姑娘小伙们请问，他识不识得、会不会唱《所罗门·利维》。
-「会，」他说着在钢琴前坐下，「只要你们都跟我一块儿唱。」于是那支经典，连同《把我的邦妮带回我身边》《帕迪·达菲的马车》《空气里有音乐》，以及众所心爱的其他若干小曲，由「全班人马」以如此的热情轮番献演，连费尔曼先生也感动得操起了小提琴加入合唱；到唱《士兵的告别》时，若不是窗子本来开着，施利茨先生真能把窗框唱出去。总而言之，晚会的节目在一片壮丽的高潮中收了场。
-「多谢您，」约翰向弗茹太太道晚安时说。「我都不记得几时这么尽兴过一晚上。」
-「该*我们*多谢你，」她雍容地答道。「你带给了我们大家许多快乐。」
-「是啊，」弗茹小姐伸出手来，半阖的眼里闪着狡黠，「《所罗门·利维》把我迷住了。」
-
-## XXXVIII / 三十八
-===Original===
-
-David and John had been driving for some time in silence. The elder man was apparently musing upon something which had been suggested to his mind. The horses slackened their gait to a walk as they began the ascent of a long hill. Presently the silence was broken by a sound which caused John to turn his head with a look of surprised amusement﻿—Mr. Harum was singing. The tune, if it could be so called, was scaleless, and these were the words:
-
-> “*Mon*day *mor*nin’ I *mar*ried me a *wife*,
-
-*Think*in’ to *lead* a *more* contented *life*;
-
-*Fid*dlin’ an’ *danc*in’ *the*’ was *played*,
-
-To *see* how un*happy* poor *I* was *made*.
-> “*Tues*day *morn*in’, *‘bout* break o’ *day*,
-
-*While* my *head* on the *pil*ler did *lay*,
-
-She *tuned* up her *clack*, an’ *scold*ed *more*
-
-*Than* I *ever* heard be*fore*.”
-
-===Chinese===
-
-大卫和约翰驾车走了一程，谁也没言语。老人家心里显然转着一件勾出来的事。上长坡了，两匹马放缓成走步。忽然寂静里冒出一个声音，叫约翰又惊又乐地回过头——哈勒姆先生在唱歌。那调子——要是也能叫调子——不入任何音阶，词是这样的：
-
-> 「礼拜一清早，俺娶了个媳妇，
-
-指望往后的日子多几分安舒；
-
-提琴也拉了，舞也跳了，
-
-倒瞧瞧俺这苦命人落了个什么。
-
-> 「礼拜二清早，天刚放亮，
-
-俺的脑袋还枕在枕头上，
-
-她那副聒噪嗓子一开腔，
-
-骂出来的名堂，比俺这辈子听过的都高涨。
-
-===Original===
-
-“Never heard me sing before, did ye?” he said, looking with a grin at his companion, who laughed and said that he had never had that pleasure. “Wa’al, that’s all ’t I remember on’t,” said David, “an’ I dunno ’s I’ve thought about it in thirty year. The’ was a number o’ verses which carried ’em through the rest o’ the week, an’ ended up in a case of ’sault an’ battery, I rec’lect, but I don’t remember jest how. Somethin’ we ben sayin’ put the thing into my head, I guess.”
-“I should like to hear the rest of it,” said John, smiling.
-David made no reply to this, and seemed to be turning something over in his mind. At last he said:
-“Mebbe Polly’s told ye that I’m a wid’wer.”
-John admitted that Mrs. Bixbee had said as much as that.
-“Yes, sir,” said David, “I’m a wid’wer of long standin’.”
-No appropriate comment suggesting itself to his listener, none was made.
-“I hain’t never cared to say much about it to Polly,” he remarked, “though fer that matter Jim Bixbee, f’m all accounts, was about as poor a shack as ever was turned out, I guess, an’﻿—”
-John took advantage of the slight hesitation to interpose against what he apprehended might be a lengthy digression on the subject of the deceased Bixbee by saying:
-“You were quite a young fellow when you were married, I infer.”
-“Two or three years younger ’n you be, I guess,” said David, looking at him, “an’ a putty green colt too in some ways,” he added, handing over the reins and whip while he got out his silver tobacco box and helped himself to a liberal portion of its contents. It was plain that he was in the mood for personal reminiscences.
-“As I look back on’t now,” he began, “it kind o’ seems as if it must ’a’ ben some other feller, an’ yet I remember it all putty dum’d well too﻿—all but one thing, an’ that the biggist part on’t, an’ that is how I ever come to git married at all. She was a widdo’ at the time, an’ kep’ the boardin’ house where I was livin’. It was up to Syrchester. I was better lookin’ them days ’n I be now﻿—had more hair at any rate﻿—though,” he remarked with a grin, “I was alwus a better goer than I was a looker. I was doin’ fairly well,” he continued, “but mebbe not so well as was thought by some.
-“Wa’al, she was a good-lookin’ woman, some older ’n I was. She seemed to take some shine to me. I’d roughed it putty much alwus, an’ she was putty clever to me.
-
-===Chinese===
-
-「头一回听俺唱吧？」他咧嘴望着同伴说；对方笑答从没得过这份耳福。「这个嘛，俺记得的就这些，」大卫说，「有三十年没想起它了。后头还有好几段，把一个礼拜剩下的日子唱完，末了以一场打架斗殴收场，俺记得是，怎么收的记不清了。想来是俺们方才哪句话，把这玩意儿勾上了俺的心头。」
-「我倒想听听后头的。」约翰微笑说。
-大卫没接这话，像是心里又翻起什么。末了他说：
-「波莉兴许跟你说过，俺是个鳏夫。」
-约翰承认比克斯比太太说过这个话。
-「是，先生，」大卫说，「俺是个鳏夫，年头还不短。」
-听客想不出得体的话，便一句没说。
-「俺从来不大多跟波莉提这个，」他说，「虽说讲起来，吉姆·比克斯比照各方的说法，也是天下少有的窝囊废——还有——」
-约翰趁这一顿，赶紧拦住他担心要扯远的亡故比克斯比专题，插话道：「我猜您成亲那会儿还相当年轻。」
-「比你小两三岁吧，俺估摸，」大卫望着他说，「而且有几处也是个顶青的生马驹子。」他补一句，把缰绳和鞭子递过去，腾手掏出银烟盒，满满装了一斗。他这会儿显然正是讲身世的心情。
-「如今回头看，」他开了腔，「倒像那是别的什么小子的事；可俺又桩桩件件记得清清楚楚——就除了一样，而那偏偏是顶大的一块：俺到底怎么会成的亲。她那阵子是个寡妇，开着俺寄宿的那个公寓，在瑟切斯特。俺那些日子比如今耐看——至少头发多些——不过，」他咧嘴一乐，「俺向来是跑起来比看起来的强。俺的日子过得不算坏，」他接着说，「可兴许没有有些人想的那么好。
-「这个嘛，她是个好看的女人，比俺大几岁。她好像对俺有点意思。俺一向糙惯了，她待俺也怪厚道。
-
-===Original===
-
-She was a good talker, liked a joke an’ a laugh, an’ had some education, an’ it come about that I got to beauin’ her ’round quite a consid’able, and used to go an’ set in her room or the parlor with her sometimes evenin’s an’ all that, an’ I wouldn’t deny that I liked it putty well.”
-It was some minutes before Mr. Harum resumed his narrative. The reins were sagging over the dashboard, held loosely between the first two fingers and thumb of his left hand, while with his right he had been making abstracted cuts at the thistles and other eligible marks along the roadside.
-“Wa’al,” he said at last, “we was married, an’ our wheels tracked putty well fer quite a consid’able spell. I got to thinkin’ more of her all the time, an’ she me, seemin’ly. We took a few days off together two three times that summer, to Niag’ry, an’ Saratogy, an’ ’round, an’ had real good times. I got to thinkin’ that the state of matrimony was a putty good institution. When it come along fall, I was doin’ well enough so ’t she could give up bus’nis, an’ I hired a house an’ we set up housekeepin’. It was really more on my account than her’n, fer I got to kind o’ feelin’ that when the meat was tough or the pie wa’n’t done on the bottom that I was ’sociated with it, an’ gen’ally I wanted a place of my own. But,” he added, “I guess it was a mistake, fur ’s she was concerned.”
-“Why?” said John, feeling that some show of interest was incumbent.
-“I reckon,” said David, “ ’t she kind o’ missed the comp’ny an’ the talk at table, an’ the goin’s on gen’ally, an’ mebbe the work of runnin’ the place﻿—she was a great worker﻿—an’ it got to be some diff’rent, I s’pose, after a spell, settin’ down to three meals a day with jest only me ’stid of a tableful, to say nothin’ of the evenin’s. I was glad enough to have a place of my own, but at the same time I hadn’t ben used to settin’ ’round with nothin’ pertic’ler to do or say, with somebody else that hadn’t neither, an’ I wa’n’t then nor ain’t now, fer that matter, any great hand fer readin’. Then, too, we’d moved into a diff’rent part o’ the town where my wife wa’n’t acquainted. Wa’al, anyway, fust things begun to drag some﻿—she begun to have spells of not speakin’, an’ then she begun to git notions about me. Once in a while I’d have to go down town on some bus’nis in the evenin’.
-
-===Chinese===
-
-她会说话，爱笑话爱热闹，也有些文化；一来二去，俺就围着她献起殷勤来，献得还不少，有些晚上常去她屋里或客厅坐坐，这一路的事。俺不否认，俺受用得很。」
-有好几分钟，哈勒姆先生没有接着讲。缰绳松松搭在挡泥板上，左手两根指头和拇指虚虚拢着；右手一路朝路边的蓟草和一切够得着的靶子心不在焉地甩鞭子。
-「这个嘛，」他终于说，「俺们成了亲，两只车轮顺着同一道辙走了好一阵。俺一天比一天多想着她，她瞧着也一天比一天多想着俺。那年夏天俺们一道歇了两三回工，去尼亚加拉、萨拉托加一带转了转，过得真痛快。俺渐渐觉得，婚姻这个制度怪不赖。到了秋天，俺的日子好到她可以把买卖撂下不做了，俺赁了一处房，俺们自立了门户。说实在的，多一半是为俺自个儿：肉老了、派底下没烤透的时候，俺渐渐觉着这些跟俺有了干系，况且俺总归想有个自个儿的家。不过，」他添一句，「就她来说，俺想这是个错招。」
-「为什么？」约翰说，觉得总得表示一下兴味。
-「俺估摸，」大卫说，「她是想那一屋子饭客、饭桌上的谈笑、人来客往的热闹了，兴许还有操持那摊生意的忙活——她是个顶能干的人——过上一阵，一天三顿、对面只坐着俺一个，跟从前一桌人比，滋味总归不同，更别说一个个晚上了。有个自个儿的家，俺高兴还来不及；可话说回来，俺也没惯过跟一个没话找话的人一块干坐着——俺自个儿也无话可找；再说，念书这个营生，俺那时谈不上，如今也谈不上。还有，俺们搬到了城里另一头，俺媳妇那边人生地不熟。这个嘛，反正，起头的事儿就渐渐拖沓了——她开始一阵一阵不说话，跟着开始对俺起疑心。俺时不时晚上得进城办事。
-
-===Original===
-
-She didn’t seem to mind it at fust, but bom-by she got it into her head that the’ wa’n’t so much bus’nis goin’ on as I made out, an’ though along that time she’d set sometimes mebbe the hull evenin’ without sayin’ anythin’ more ’n yes or no, an’ putty often not that, yet if I went out there’d be a flare-up; an’ as things went on the’d be spells fer a fortni’t together when I couldn’t any time of day git a word out of her hardly, unless it was to go fer me ’bout somethin’ that mebbe I’d done an’ mebbe I hadn’t﻿—it didn’t make no diff’rence. An’ when them spells was on, what she didn’t take out o’ me she did out o’ the house﻿—diggin’ an’ scrubbin’, takin’ up carpits, layin’ down carpits, shiftin’ the furniture, eatin’ one day in the kitchin an’ another in the settin’ room, an’ sleepin’ most anywhere. She wa’n’t real well after a while, an’ the wuss she seemed to feel, the fiercer she was fer scrubbin’ an’ diggin’ an’ upsettin’ things in gen’ral, an’ bom-by she got so she couldn’t keep a hired girl in the house more ’n a day or two at a time. She either wouldn’t have ’em, or they wouldn’t stay, an’ more ’n half the time we was without one. This can’t int’rist you much, can it?” said Mr. Harum, turning to his companion.
-“On the contrary,” replied John, “it interests me very much. I was thinking,” he added, “that probably the state of your wife’s health had a good deal to do with her actions and views of things, but it must have been pretty hard on you all the same.”
-“Wa’al, yes,” said David, “I guess that’s so. Her health wa’n’t jes’ right, an’ she showed it in her looks. I noticed that she’d pined an’ pindled some, but I thought the’ was some natural criss-crossedniss mixed up into it too. But I tried to make allow’nces an’ the best o’ things, an’ git along ’s well ’s I could; but things kind o’ got wuss an’ wuss. I told ye that she begun to have notions about me, an’ ’tain’t hardly nec’sary to say what shape they took, an’ after a while, mebbe a year ’n a half, she got so ’t she wa’n’t satisfied to know where I was *nights*﻿—she wanted to know where I was *daytimes*. Kind o’ makes me laugh now,” he observed, “it seems so redic’lous; but it wa’n’t no laughin’ matter then. If I looked out o’ winder she’d hint it up to me that I was watchin’ some woman.
-
-===Chinese===
-
-起先她好像不介意，可后来她认定了，城里没那么多生意好忙；虽说那一阵她能整晚整晚坐着，除了『是』『不』多半一个字不吐——常常连这两个字也免——可俺一出门就有一场火。日子这么走下去，有一搭没一搭就是半个月，一天里无论什么时辰俺休想从她嘴里掏出一句话，除非是冲着俺来，为一件俺兴许干过、兴许没干过的事——那全不相干。那种阵头一上来，她不在俺身上出气，就在房子身上出气——又刨又刷，掀地毯，铺地毯，挪家具，今儿在厨房开饭，明儿在起居室开饭，睡觉更是随哪儿倒哪儿。过了一阵她身子就不大好了，而且她越是难受，刷的刨的、翻箱倒柜的火气越旺；到后来，雇来的丫头在她家没有一个待得住两天的。不是她不要，就是人家不肯留，一大半日子家里没个帮手。这些个你听不进多少兴味吧？」哈勒姆先生转过脸对同伴说。
-「恰恰相反，」约翰答，「我听着很有兴味。我方才在想，」他添一句，「多半是尊夫人的身子骨，跟她的行事、跟她看事情的眼光大有关连；可饶是这么着，您也实在难捱。」
-「这个嘛，是，」大卫说，「俺想是这个理。她的身子骨不大利索，脸色也看得出来。俺瞧她消瘦憔悴了些，可俺当时还当，里头也掺着几分天生的别扭。俺试着体谅，往好处想，能凑合多好凑合多好；可事情还是一糟一糟下去。俺跟你说过她起头对俺起疑心，那些疑心走的什么路数，俺不必细说；过了一年半上下，她不满足于知道俺*夜里*在哪儿了——她要知道俺*白天*在哪儿。如今想想俺都想笑，」他说，「瞧着那么荒唐；可那时候一点儿也不好笑。俺朝窗外望一眼，她就要点俺：是不是瞅上哪个女人了。
-
-===Original===
-
-She grudged me even to look at a picture paper; an’ one day when we happened to be walkin’ together she showed feelin’ about one o’ them wooden Injun women outside a cigar store.”
-“Oh, come now, Mr. Harum,” said John, laughing.
-“Wa’al,” said David with a short laugh, “mebbe I did stretch that a little; but ’s I told ye, she wanted to know where I was daytimes well ’s nights, an’ ev’ry once ’n a while she’d turn up at my bus’nis place, an’ if I wa’n’t there she’d set an’ wait fer me, an’ I’d either have to go home with her or have it out in the office. I don’t mean to say that all the sort of thing I’m tellin’ ye of kep’ up all the time. It kind o’ run in streaks; but the streaks kep’ comin’ oftener an’ oftener, an’ you couldn’t never tell when the’ was goin’ to appear. Matters ’d go along putty well fer a while, an’ then, all of a sudden, an’ fer nothin’ ’t I could see, the’ ’d come on a thunder shower ’fore you c’d git in out o’ the wet.”
-“Singular,” said John thoughtfully.
-“Yes, sir,” said David. “Wa’al, it come along to the second spring, ’bout the first of May. She’d ben more like folks fer about a week mebbe ’n she had fer a long spell, an’ I begun to chirk up some. I don’t remember jest how I got the idee, but f’m somethin’ she let drop I gathered that she was thinkin’ of havin’ a new bunnit. I will say this for her,” remarked David, “that she was an economical woman, an’ never spent no money jest fer the sake o’ spendin’ it. Wa’al, we’d got along so nice fer a while that I felt more ’n usual like pleasin’ her, an’ I allowed to myself that if she wanted a new bunnit, money shouldn’t stand in the way, an’ I set out to give her a supprise.”
-They had reached the level at the top of the long hill and the horses had broken into a trot, when Mr. Harum’s narrative was interrupted and his equanimity upset by the onslaught of an excessively shrill, active, and conscientious dog of the “yellow” variety, which barked and sprang about in front of the mares with such frantic assiduity as at last to communicate enough of its excitement to them to cause them to bolt forward on a run, passing the yellow nuisance, which, with the facility of long practice, dodged the cut which David made at it in passing. It was with some little trouble that the horses were brought back to a sober pace.
-“Dum that dum’d dog!”
-
-===Chinese===
-
-连画报俺多瞧一眼她都不乐意；有一天俺们碰巧一道走路，雪茄铺子外头那木头印第安女人，她也拿出心事来。」
-「得了吧，哈勒姆先生。」约翰笑起来。
-「这个嘛，」大卫干笑一声，「那一条兴许有几分夸大；可俺跟你说了，她白天要知道俺在哪儿，晚上也要知道，隔三差五还上俺的铺子去；俺要不在，她就坐下等，俺要么跟她回家，要么在铺子里当场了断。俺不是说俺讲的这一路事常年不断。它是一阵一阵的；可一阵比一阵来得勤，你永远说不准哪阵要来。事情能顺顺当当走一程，跟着，说变就变，也看不出个所以然，雷阵雨说来就来了，躲都躲不及。」
-「真怪。」约翰若有所思。
-「是，先生，」大卫说。「这个嘛，这就到了第二个春天，五月初。她有个把礼拜比平常像样了些，俺也提起点精神。俺记不得那念头是怎么起的，反正是从她漏的什么话里，俺咂摸出她在想一顶新帽子。俺得替她说一句，」大卫评道，「她是个节俭的女人，从不为花钱而花钱。这个嘛，那一阵俺们处得那么好，俺比平常更想讨她欢喜；俺跟自个儿盘算，她要新帽子，钱不算回事，俺就着手给她来个突然惊喜。」
-他们已经上到长坡顶上的平路，两匹马放开了小跑；哈勒姆先生的叙述忽然被打断，他的泰然也失了守——一条嗓门奇尖、劲头奇足、责任心奇重的黄狗，冲着两匹母马前前后后狂吠猛扑，那份奋不顾身到底把它的激动传给了马，马撒开蹄子直冲过去，越过了那条黄毛祸害；那狗凭着多年练出的功夫，闪过了大卫路过时朝它甩的一鞭。费了点事，马才收回到稳当的步子。
-「那倒霉狗真倒霉透了！」
-
-===Original===
-
-exclaimed David with fervor, looking back to where the object of his execrations was still discharging convulsive yelps at the retreating vehicle, “I’d give a five-dollar note to git one good lick at him. I’d make him holler ‘pen-an’-ink’ *once*! Why anybody’s willin’ to have such a dum’d, wuthless, pestiferous varmint as that ’round ’s more ’n I c’n understand. I’ll bet that the days they churn, that critter, unless they ketch him an’ tie him up the night before, ’ll be under the barn all day, an’ he’s jest blowed off steam enough to run a dog churn a hull forenoon.”
-Whether or not the episode of the dog had diverted Mr. Harum’s mind from his previous topic, he did not resume it until John ventured to remind him of it, with “You were saying something about the surprise for your wife.”
-“That’s so,” said David. “Yes, wa’al, when I went home that night I stopped into a mil’nery store, an’ after I’d stood ’round a minute, a girl come up an’ ast me if she c’d show me anythin’.
-“ ‘I want to buy a bunnit,’ I says, an’ she kind o’ laughed. ‘No,’ I says, ‘it ain’t fer me, it’s fer a lady,’ I says; an’ then we both laughed.
-“ ‘What sort of a bunnit do you want?’ she says.
-“ ‘Wa’al, I dunno,’ I says, ‘this is the fust time I ever done anythin’ in the bunnit line.’ So she went over to a glass case an’ took one out an’ held it up, turnin’ it ’round on her hand.
-“ ‘Wa’al,’ I says, ‘I guess it’s putty enough fur ’s it goes, but the’ don’t seem to be much of anythin’ *to* it. Hain’t you got somethin’ a little bit bigger an’﻿—’
-“ ‘Showier?’ she says. ‘How is this?’ she says, doin’ the same trick with another.
-“ ‘Wa’al,’ I says, ‘that looks more like it, but I had an idee that the A1, trible-extry fine article had more traps on’t, an’ most any one might have on either one o’ them you’ve showed me an’ not attrac’ no attention at all. You needn’t mind expense,’ I says.
-“ ‘Oh, very well,’ she says, ‘I guess I know what you want,’ an’ goes over to another case an’ fetches out another bunnit twice as big as either the others, an’ with more notions on’t than you c’d shake a stick at﻿—flowers, an’ gard’n stuff, an’ fruit, an’ glass beads, an’ feathers, an’ all that, till you couldn’t see what they was fixed on to. She took holt on’t with both hands, the girl did, an’ put it onto her head, an’ kind o’ smiled an’ turned ’round slow so ’t I c’d git a gen’ral view on’t.
-
-===Chinese===
-
-大卫切齿地骂，回头看那条挨他咒的东西还在朝远去的车一抽一抽地叫。「俺出五块的票子，换结结实实抽它一鞭。俺叫它喊一声『钢笔水』，喊*一*声！怎么有人肯养那么一条倒霉、没用、招灾惹祸的畜生，俺想不通。俺敢打赌，他们家搅黄油那天，那家伙——除非头天夜里把他逮住拴起来——一整天准钻在牲口棚底下不出来；他这股撒掉的气，够狗力黄油机转一整个前晌。」
-狗这一出究竟有没有把哈勒姆先生的心思从原来的题目上岔开，反正他不接着讲了，直到约翰试着一提：「您刚说到给您太太的意外惊喜。」
-「正是，」大卫说。「是，这个嘛，那天晚上俺回家，顺脚进了一家女帽店；俺在店里杵了一会儿，一个姑娘走过来问俺要看什么。
-「『俺要买顶帽子，』俺说；她哧哧笑了。『不是，』俺说，『不是俺戴，是给一位太太，』俺说；这一下俺俩都乐了。
-「『您要什么样的帽子？』她说。
-「『这个嘛，俺说不上，』俺说，『俺头一回在帽子上做买卖。』她就去一个玻璃柜里取出一顶，托在手上，转着圈给俺瞧。
-「『这个嘛，』俺说，『就它自个儿说，够俊的了，可瞧着不像有多少*货*。有没有稍大点儿的，还有——』
-「『更扎眼的？』她说，『这顶怎么样？』说着拿另一顶照样来了一遍。
-「『这个嘛，』俺说，『有点儿那个意思了。可俺原先的印象，头等三绝的好货，上头的零碎儿该更多；你给俺看的这两顶，随便哪顶谁戴上街都招不来一眼。你别管价钱，』俺说。
-「『哦，好办，』她说，『俺知道您要什么了。』她走到另一口柜子跟前，又取出一顶，比先前哪顶都大一倍，上头的名堂多得你拿棍子都数不过来——花呀，园子里的出产呀，果子呀，玻璃珠子呀，羽毛呀，这一路，到底缝在什么上头都瞧不出来了。那姑娘两手捧着它，戴到自己头上，微微一笑，慢慢转了一圈，好叫俺看个四面八方。
-
-===Original===
-
-“ ‘Style all right?’ I says.
-“ ‘The very best of its kind,’ she says.
-“ ‘How ’bout the *kind*?’ I says.
-“ ‘The very best of its style,’ she says.”
-John laughed outright. David looked at him for a moment with a doubtful grin.
-“She *was* a slick one, wa’n’t she?” he said. “What a hoss trader she would ’a’ made. I didn’t ketch on at the time, but I rec’lected afterward. Wa’al,” he resumed, after this brief digression, “ ‘how much is it?’ I says.
-“ ‘Fifteen dollars,’ she says.
-“ ‘What?’ I says. ‘Scat my —﻿—﻿—! I c’d buy head rigging enough to last me ten years fer that.’
-“ ‘We couldn’t sell it for less,’ she says.
-“ ‘S’posin’ the lady ’t I’m buyin’ it fer don’t jest like it,’ I says, ‘can you alter it or swap somethin’ else for it?’
-“ ‘Cert’nly, within a reasonable time,’ she says.
-“ ‘Wa’al, all right,’ I says, ‘do her up.’ An’ so she wrapped the thing ’round with soft paper an’ put it in a box, an’ I paid for’t an’ moseyed along up home, feelin’ that ev’ry man, woman, an’ child had their eyes on my parcel, but thinkin’ how tickled my wife would be.”
-
-===Chinese===
+我险些忘了一个人，他的谈吐还没见诸铅字，却至少被四个人认为极有意思。他的名字叫大卫·伦诺克斯。
 
-「『样子行吗？』俺说。
-「『这一款里的头一份。』她说。
-「『那*款*呢？』俺说。
-「『这一样式里的头一份。』她说。」
-约翰放声大笑。大卫拿将信将疑的咧嘴望了他一会儿。
-「她可真是只老油子，是不是？」他说，「她要干贩马这一行，得是多大一把好手。俺当时没转过筋，过后才回过味来。这个嘛，」这一小段跑题之后他接着讲，「『多少钱？』俺说。
-「『十五块。』她说。
-「『什么？』俺说。『哎呀俺的——！这点钱够俺买十年的头上行头。』
-「『少了俺们不卖。』她说。
-「『俺买它的那位太太要是不中意呢，』俺说，『能改吗？或者换点儿别的？』
-「『自然能，限期之内。』她说。
-「『这个嘛，行了，』俺说，『给她包上。』她拿软纸把那玩意儿一层层裹好，装进盒子；俺付了钱，慢悠悠蹭回家去，只觉着满街的男人女人小孩，眼睛全钉在俺这包东西上，心里想的却是俺媳妇见了该多欢喜。」
+我想，就写到这里吧。

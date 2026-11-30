@@ -1,3 +1,2644 @@
+===Original===
+
+To
+
+**Major James Annand (15th Battalion 48th Highlanders, C.E.F.)**
+
+in return for the gift
+
+of
+
+his friendship
+
+===Chinese===
+
+献给
+
+**詹姆斯·安南德少校（加拿大远征军第48高地营第15营）**
+
+以报
+
+他的友谊之赠
+
+===Original===
+
+> In the eastern quarter dawn breaks, the stars flicker pale.
+
+The morning cock at Ju-nan mounts the wall and crows.
+
+The songs are over, the clock run down, but still the feast is set.
+
+The Moon grows dim and the stars are few; morning has come to the world.
+
+At a thousand gates and ten thousand doors the fish-shaped keys turn;
+
+Round the Palace and up by the Castle, the crows and magpies are flying.
+> — “Cockcrow Song,” Anon. (1st Century BC)
+
+===Chinese===
+
+> 东方欲明星烂烂，
+
+汝南晨鸡登坛唤。
+
+曲终漏尽严具陈，
+
+月没星稀天下旦。
+
+千门万户递鱼钥，
+
+宫中城上飞乌鹊。
+> ——《鸡鸣歌》，无名氏（公元前一世纪）
+
+## Part / 第一部 薇拉与妮娜
+===Original===
+
+I Vera and Nina
+
+===Chinese===
+
+I 薇拉与妮娜
+
+### I / 一
+===Original===
+
+There are certain things that I feel, as I look through this bundle of manuscript, that I must say. The first is that of course no writer ever has fulfilled his intention and no writer ever will; secondly, that there was, when I began, another intention than that of dealing with my subject adequately, namely that of keeping myself outside the whole of it; I was to be, in the most abstract and immaterial sense of the word, a voice, and that simply because this business of seeing Russian psychology through English eyes has no excuse except that it *is* English. That is its only interest, its only atmosphere, its only motive, and if you are going to tell me that any aspect of Russia psychological, mystical, practical, or commercial seen through an English medium is either Russia as she really is or Russia as Russians see her, I say to you, without hesitation, that you don’t know of what you are talking.
+Of Russia and the Russians I know nothing, but of the effect upon myself and my ideas of life that Russia and the Russians have made during these last three years I know something. You are perfectly free to say that neither myself nor my ideas of life are of the slightest importance to anyone. To that I would say that anyone’s ideas about life are of importance and that anyone’s ideas about Russian life are of interest﻿ ﻿… and beyond that, I have simply been compelled to write. I have not been able to help myself, and all the faults and any virtues in this story come from that. The facts are true, the inferences absolutely my own, so that you may reject them at any moment and substitute others. It is true that I have known Vera Michailovna, Nina, Alexei Petrovitch, Henry, Jerry, and the rest﻿—some of them intimately﻿—and many of the conversations here recorded I have myself heard. Nevertheless the inferences are my own, and I think there is no Russian who, were he to read this book, would not say that those inferences were wrong. In an earlier record, to which this is in some ways a sequel,1 my inferences were, almost without exception, wrong, and there is no Russian alive for whom this book can have any kind of value except as a happy example of the mistakes that the Englishman can make about the Russian.
+But it is over those very mistakes that the two souls, Russian and English, so different, so similar, so friendly, so hostile, may meet.﻿ ﻿…
+
+===Chinese===
+
+翻检这一捆稿子，有几件事我觉得必须说。头一件：当然，从来没有作家实现过他的意图，将来也不会有；第二件：动笔时我还有另一个意图，除了把题材处理周全之外——那就是把自己置身于整个故事之外。我本来只该做——就这个词最抽象、最无形的意义说——一个声音，而这仅仅因为，用英国的眼睛看俄国的灵魂这件事，若说还有什么理由，那理由就是它是英国的。那是它全部的趣味、全部的气氛、全部的动机；你要是想对我说，透过一个英国中介看到的俄国的任何一面——心理的、神秘的、实际的或商业的——要么是俄国本来的样子，要么是俄国人眼中的俄国，那我毫不迟疑地对你说：你根本不知道自己在说什么。
+俄国和俄国人，我一无所知；可这三年来，俄国和俄国人加在我本人和我的生活观念上的影响，我知道一些。你完全有自由说，我和我的生活观念对谁都无足轻重。对此我要说：任何人的生活观念都举足轻重，任何人关于俄国生活的观念都有趣味……再说，我简直是被迫非写不可。我管不住自己，这个故事里一切的毛病和任何的好处都来源于此。事实是真的，推论全然是我自己的，所以你随时可以拒收，另换一套。我确实认识薇拉·米哈伊洛夫娜、妮娜、阿列克谢·彼得罗维奇、亨利、杰里和其余的人——其中几位过从甚密——这里记录的许多谈话是我亲耳听见的。尽管如此，推论仍是我自己的，而且我想，随便哪个俄国人读了这本书，都会说那些推论错了。在先前那一部记录里——本书在某些方面是它的续篇——我的推论几乎无一例外都错了；对今天活着的任何一个俄国人，这本书都谈不上任何价值，除了作为一个愉快的例证，证明英国人关于俄国人能犯多大的错。
+可恰恰是隔着这些错，这两个灵魂，俄国的和英国的，那么不同、那么相似、那么友好、那么敌对，才得相会。……
+
+===Original===
+
+And in any case the thing has been too strong for me. I have no other defence. For one’s interest in life is stronger, God knows how much stronger, than one’s discretion, and one’s love of life than one’s wisdom, and one’s curiosity in life than one’s ability to record it. At least, as I have said, I have endeavoured to keep my own history, my own desires, my own temperament out of this, as much as is humanly possible.﻿ ﻿…
+And the facts are true.
+
+===Chinese===
+
+再 说，这件事对我来说实在太强了。此外我拿不出别的辩护。人对生活的兴味，天知道比人的分寸强多少，人对生活的爱比人的智慧强，人对生活的好奇比人记录生活的本事强。至少，如我所说，我已尽力把我自己的历史、我自己的欲望、我自己的脾气，从这本书里排除出去，尽了人力所能达到的限度。……
+而事实是真的。
+
+### II / 二
+===Original===
+
+They had been travelling for a week, and had quite definitely decided that they had nothing whatever in common. As they stood there, lost and desolate on the grimy platform of the Finland station, this same thought must have been paramount in their minds: “Thank God we shan’t have to talk to one another any longer. Whatever else may happen in this strange place that at least we’re spared.” They were probably quite unconscious of the contrast they presented, unconscious because, at this time, young Bohun never, I should imagine, visualised himself as anything more definite than absolutely “right,” and Lawrence simply never thought about himself at all. But they were perfectly aware of their mutual dissatisfaction, although they were of course absolutely polite. I heard of it afterwards from both sides, and I will say quite frankly that my sympathy was all with Lawrence. Young Bohun can have been no fun as a travelling companion at that time. If you had looked at him there standing on the Finland station platform and staring haughtily about for porters you must have thought him the most self-satisfied of mortals. “That fellow wants kicking,” you would have said. Good-looking, thin, tall, large black eyes, black eyelashes, clean and neat and “right” at the end of his journey as he had been at the beginning of it, just foreign-looking enough with his black hair and pallor to make him interesting﻿—he was certainly arresting. But it was the self-satisfaction that would have struck anyone. And he had reason; he was at that very moment experiencing the most triumphant moment of his life.
+He was only twenty-three, and was already as it seemed to the youthfully limited circle of his vision, famous. Before the war he had been, as he quite frankly admitted to myself and all his friends, nothing but ambitious. “Of course I edited the *Granta* for a year,” he would say, “and I don’t think I did it badly.﻿ ﻿… But that wasn’t very much.”
+No, it really wasn’t a great deal, and we couldn’t tell him that it was. He had always intended, however, to be a great man; the *Granta* was simply a stepping-stone. He was already, during his second year at Cambridge, casting about as to the best way to penetrate, swiftly and securely, the fastnesses of London journalism. Then the war came, and he had an impulse of perfectly honest and selfless patriotism﻿ ﻿…
+
+===Chinese===
+
+他们已经同行了一个星期，并且十分明确地断定彼此毫无共同之处。此刻他们站在芬兰站肮脏的月台上，迷茫而凄凉，心里想必都转着同一个念头：“感谢上帝，咱们再不用彼此说话了。这个古怪地方还要出什么乱子随它去，至少这一样是免了。”他们多半全然不觉得自己合起来是多么鲜明的一对——不觉得，因为那时的博亨，我想，从没把自己想象成比绝对“正确”更具体的东西，而劳伦斯则压根不想自己。可他们对彼此的不满心里透亮，虽然礼数上自然一丝不差。这事我后来从两边都听说了，坦白讲，我的同情全在劳伦斯一边。那时的小博亨做旅伴，准不是个乐子。你只要看见他站在芬兰站的月台上，傲然四顾找搬运夫，一定当他是最自满的凡人。“那家伙欠踹，”你会这样说。英俊，瘦高，黑色的大眼睛，黑睫毛，一路下来同启程时一样干净、齐整、“正确”，黑头发加苍白脸，那点外国味恰到好处地叫人觉得有趣——他确实是惹眼的。可谁都会先挨上那股自满。他有他的理由：此刻他正经历着一生最得胜的时刻。
+他只有二十三岁，而且，以他那年轻人有限的视野看，已经成名。战前，正如他对我、对所有朋友坦白承认的，他一无所有，只有野心。“当然，我编过一年《格兰塔》，”他会说，“而且我不认为编得坏。……可那也不算什么。”
+是，那确实算不得什么，我们也照实不能说它算什么。然而他一向打定主意要做个大人物；《格兰塔》不过一块垫脚石。在剑桥的第二年，他已经在盘算怎样又快又稳地打进伦敦新闻界的堡垒。随后战争来了，他起了一阵完全诚实、无私的爱国冲动……
+
+===Original===
+
+, not quite selfless perhaps, because he certainly saw himself as a mighty hero, winning V.C.’s and saving forlorn hopes, finally received by his native village under an archway of flags and mottoes (the local postmaster, who had never treated him very properly, would make the speech of welcome). The reality did him some good, but not very much, because when he had been in France only a fortnight he was gassed and sent home with a weak heart. His heart remained weak, which made him interesting to women and allowed time for his poetry. He was given an easy post in the Foreign Office and, in the autumn of 1916 he published *Discipline: Sonnets and Poems*. This appeared at a very fortunate moment, when the more serious of British idealists were searching for signs of a general improvement, through the stress of war, of poor humanity.﻿ ﻿… “Thank God, there are our young poets,” they said.
+The little book had excellent notices in the papers, and one poem in especial “How God spoke to Jones at Breakfast-time” was selected for especial praise because of its admirable realism and force. One paper said that the British breakfast-table lived in that poem “in all its tiniest most insignificant details,” as no breakfast-table, save possibly that of Major Pendennis at the beginning of *Pendennis* has lived before. One paper said, “Mr. Bohun merits that much-abused word ‘genius.’ ”
+The young author carried these notices about with him and I have seen them all. But there was more than this. Bohun had been for the last four years cultivating Russian. He had been led into this through a real, genuine interest. He read the novelists and set himself to learn the Russian language. That, as anyone who has tried it will know is no easy business, but Henry Bohun was no fool, and the Russian refugee who taught him was no fool. After Henry’s return from France he continued his lessons, and by the spring of 1916 he could read easily, write fairly, and speak atrociously. He then adopted Russia, an easy thing to do, because his supposed mastery of the language gave him a tremendous advantage over his friends. “I assure you that’s not so,” he would say. “You can’t judge Chekhov till you’ve read him in the original. Wait till you can read him in Russian.” “No, I don’t think the Russian characters are like that,” he would declare.
+
+===Chinese===
+
+也许不十分无私，因为他分明看见自己是个大英雄，赢得维多利亚十字勋章，挽回绝望的战局，末了由家乡的父老在旗子和标语的拱门下迎接（一直没把他当回事的本地邮政局长将致欢迎辞）。现实给了他一点好处，但不多，因为他到法国才两个星期就中了毒气，心脏带着毛病被送回了家。他的心脏一直没好利索，这叫他在女人眼里有趣起来，也给他的诗留出了工夫。他在外交部得了个清闲职位，1916年秋天出版了《纪律：十四行诗与诗歌》。它出的时机极好，英国理想主义者中比较严肃的那一派，正苦于战事，四处搜寻人性普遍好转的迹象。……“感谢上帝，还有我们的青年诗人，”他们说。
+这本小书在报上得了极好的评论，特别有一首《上帝如何在早餐时对琼斯说话》，因它那可赞的写实和力度被挑出来特别表扬。一家报纸说，英国的早餐桌活在那首诗里，“连最细小、最不起眼的细节都全了”，自古没有哪张早餐桌这样活过，也许《潘登尼斯》开头潘登尼斯少校那张除外。另一家报纸说：“博亨先生当得起那个用滥了的词——‘天才’。”
+年轻的作者把这些评论随身带着，我全都看过。还不止这些。博亨四年来一直在修俄文。领他进门的，是一份真真切切的兴趣。他读小说家们，下决心学俄语。谁试过谁知道，那不是桩容易事，可亨利·博亨不是傻子，教他的那位俄国流亡者也不是。亨利从法国回来后继续上课，到1916年春，他读已经轻松，写还过得去，说得一塌糊涂。于是他收养了俄国，这容易得很，因为他那想象中的语言优势叫他大大压过朋友们一头。“我向你保证不是那样的，”他会说，“契诃夫你没读原文就评不了。等你读得懂俄文再说。”“不，我认为俄国人不是那个样子，”他会宣布。
+
+===Original===
+
+“It’s a queer thing, but you’d almost think I had some Russian blood in me﻿ ﻿… I sympathise so.” He followed closely the books that emphasised the more sentimental side of the Russian character, being of course grossly sentimental himself at heart. He saw Russia glittering with fire and colour, and Russians, large, warm, and simple, willing to be patronised, eagerly confessing their sins, rushing forward to make him happy, entertaining him forever and ever with a free and glorious hospitality.
+“I really think I do understand Russia,” he would say modestly. He said it to me when he had been in Russia two days.
+Then, in addition to the success of his poems and the general interest that he himself aroused the final ambition of his young heart was realised. The Foreign Office decided to send him to Petrograd to help in the great work of British propaganda.
+He sailed from Newcastle on December 2, 1916.﻿ ﻿…
+
+===Chinese===
+
+“怪事，你几乎要以为我身上有俄国血统……我太同情他们了。”他紧追那些渲染俄国人性格中伤感一面的书，自己骨子里当然也是伤感得一塌糊涂。他看见俄国火光与彩色闪亮，俄国人高大、热心、单纯，乐意受人抬举，急切地忏悔自己的罪，抢着来叫他高兴，用自由而豪爽的殷勤招待他，永世无穷。
+“我真觉得我懂俄国，”他会谦虚地说。到俄国的第三天，他就对我说了这句话。
+随后，除了诗集的成功和他本人引起的普遍兴趣，他这颗年轻的心最后一个抱负也实现了。外交部决定派他去彼得格勒，协助英国宣传的大业。
+他于1916年12月2日自纽卡斯尔启航。……
+
+### III / 三
+===Original===
+
+At this point I am inevitably reminded of that other Englishman who, two years earlier than Bohun, had arrived in Russia with his own pack of dreams and expectations.
+But John Trenchard, of whose life and death I have tried elsewhere to say something, was young Bohun’s opposite, and I do not think that the strange unexpectedness of Russia can he exemplified more strongly than by the similarity of appeal that she could make to two so various characters. John was shy, self-doubting, humble, brave, and a gentleman﻿—Bohun was brave and a gentleman, but the rest had yet to be added to him. How he would have patronised Trenchard if he had known him! And yet at heart they were not perhaps so dissimilar. At the end of my story it will be apparent, I think, that they were not.
+That journey from Newcastle to Bergen, from Bergen to Torneo, from Torneo to Petrograd is a tiresome business. There is much waiting at Customhouses, disarrangement of trains and horses and meals, long wearisome hours of stuffy carriages and grimy windowpanes. Bohun I suspect suffered, too, from that sudden sharp precipitance into a world that knew not *Discipline* and recked nothing of the *Granta*. Obviously none of the passengers on the boat from Newcastle had ever heard of *Discipline*. They clutched in their hands the works of Mr. Oppenheim, Mr. Compton Mackenzie, and Mr. O’Henry and looked at Bohun, I imagine, with indifferent superiority. He had been told at the Foreign Office that his especial travelling companion was to be Jerry Lawrence. If he had hoped for anything from this direction one glance at Jerry’s brick-red face and stalwart figure must have undeceived him. Jerry, although he was now thirty-two years of age, looked still very much the undergraduate. My slight acquaintance with him had been in those earlier Cambridge days, through a queer mutual friend, Dune, who at that time seemed to promise so magnificently, who afterwards disappeared so mysteriously. You would never have supposed that Lawrence, Captain of the University Rugger during his last two years, Captain of the English team through all the Internationals of the season 1913﻿–﻿14, could have had anything in common, except football, with Dune, artist and poet if ever there was one. But on the few occasions when I saw them together it struck me that football was the very least part of their common ground.
+
+===Chinese===
+
+写到这里，我不免想起另一个英国人，比博亨早两年，揣着自己的一包梦想和期望来到俄国。
+可是约翰·特伦查德——他的生死我已在别处试写过一些——恰恰是小博亨的反面；俄国能以同样的魅力吸引两个如此不同的人，再没有比这更有力地说明她那出人意料的怪了。约翰害羞、自疑、谦卑、勇敢，是个绅士——博亨也勇敢，也是绅士，可其余几样还得慢慢往他身上添。他要是认识了特伦查德，会怎样抬举他啊！然而骨子里，他们俩也许并不那么不同。到我故事的结尾，我想会看得很清楚：确实不远。
+从纽卡斯尔到卑尔根，从卑尔根到托尔尼奥，从托尔尼奥到彼得格勒，这样一趟旅途是件烦人的营生。海关久等，火车马匹饭食种种乱套，闷罐车厢和发乌的窗玻璃，一熬长长的几个钟头。我疑心博亨还另有一层苦：猛地跌进一个不识《纪律》、不知《格兰塔》为何物的世界。纽卡斯尔船上那些乘客，显然一个也没听说过《纪律》。他们手里攥着奥本海姆先生、康普顿·麦肯齐先生、欧·亨利先生的大作，我想，用一种漠然的了优越打量博亨。外交部通知过他，与他同行的特别旅伴是杰里·劳伦斯。他若还朝这头指望过什么，只消看一眼杰里那砖红的脸和结实的身板就该醒悟了。杰里虽已三十二岁，看上去仍十足是个大学生。我同他的那点相识是在早年的剑桥，靠一位古怪的共同朋友邓恩，那人当年前途显得那么辉煌，后来消失得那么神秘。你绝想不到劳伦斯——最后两年是大学橄榄球队的队长，1913–14赛季整个国际赛期间英格兰队的队长——除了足球还能同邓恩——不折不扣的艺术家兼诗人——有什么共同语言。可我同他们俩在一起的那几回，都觉出足球在他们共同的地盘里，还是顶小顶小的一块。
+
+===Original===
+
+And that was the first occasion on which I suspected that Jerry Lawrence was not quite what he seemed.﻿ ﻿…
+I can imagine Lawrence standing straddleways on the deck of the *Jupiter*, his short thick legs wide apart, his broad back indifferent to everything and everybody, his rather plump, ugly, good-natured face staring out to sea as though he saw nothing at all. He always gave the impression of being half asleep, he had a way of suddenly lurching on his legs as though in another moment his desire for slumber would be too strong for him, and would send him crashing to the ground. He would be smoking an ancient briar, and his thick red hands would be clasped behind his back.﻿ ﻿…
+No encouraging figure for Bohun’s aestheticism.
+I can see as though I had been present Bohun’s approach to him, his patronising introduction, his kindly suggestion that they should eat their meals together, Jerry’s smiling, lazy acquiescence. I can imagine how Bohun decided to himself that “he must make the best of this chap. After all, it was a long tiresome journey, and anything was better than having no one to talk to.﻿ ﻿…” But Jerry, unfortunately, was in a bad temper at the start. He did not want to go out to Russia at all. His father, old Stephen Lawrence, had been for many years the manager of some works in Petrograd, and the first fifteen years of Jerry’s life had been spent in Russia. I did not, at the time when I made Jerry’s acquaintance at Cambridge, know this; had I realised it I would have understood many things about him which puzzled me. He never alluded to Russia, never apparently thought of it, never read a Russian book, had, it seemed, no connection of any kind with any living soul in that country.
+Old Lawrence retired, and took a fine large ugly palace in Clapham to end his days in.﻿ ﻿…
+Suddenly, after Lawrence had been in France for two years, had won the Military Cross there and, as he put it, “was just settling inside his skin,” the authorities realised his Russian knowledge, and decided to transfer him to the British Military Mission in Petrograd. His anger when he was sent back to London and informed of this was extreme. He hadn’t the least desire to return to Russia, he was very happy where he was, he had forgotten all his Russian; I can see him, saying very little, looking like a sulky child and kicking his heel up and down across the carpet.
+
+===Chinese===
+
+而我头一回起疑心，杰里·劳伦斯不是他表面的那个样子，就是在那时。……
+我想象得出劳伦斯叉开腿立在“朱庇特号”的甲板上，两条短粗的腿分得开开的，宽阔的背对一切人一切事都不理会，那张相当肥蠢、和气的脸望着海，仿佛什么也没看见。他总给人半睡半醒的印象，还有个忽然朝一边晃的毛病，仿佛再过一刻睡意就要压倒他，把他撂倒在甲板上。他会叼着一杆老山毛榉烟斗，两只粗红的手反剪在背后。……
+对博亨的审美，这可不是个提气的形象。
+我仿佛亲眼看见博亨怎样凑近他，抬举地自我引见，好心提议两人搭伙吃饭，杰里含笑懒懒地应承。我想象得出博亨怎样暗自打定主意：“这家伙只好凑合。到底路长人乏，总比没人说话强。……”可不幸，杰里一上来就在火头上。他压根不想去俄国。他父亲老斯蒂芬·劳伦斯多年来在彼得格勒当一家工厂的经理，杰里一生头十五年就是在俄国过的。我在剑桥结识杰里那会儿不知道这层；若知道，他身上许多叫我不解的事我早就懂了。他从不提俄国，显然也从不想它，一本俄国书也不读，同那个国家的活人仿佛没有一丝一毫的牵连。
+老劳伦斯退了休，在克拉彭置下一座又大又丑的好宅子养老。……
+忽然，劳伦斯在法国待满两年、得了军功十字勋章、“正像他自己说的，刚刚在自己这层皮里住安稳”，上头想起了他的俄文底子，决定调他去彼得格勒的英国军事使团。被送回伦敦、接到调令时，他的火气大极了。他一点也不想回俄国，眼下这样他很快活，俄文他忘了个精光；我看得见他，话不多，像个赌气的孩子，鞋跟在地毯上一下一下地磕。
+
+===Original===
+
+“Just the man we want out there, Lawrence,” he told me somebody said to him; “keep them in order.”
+“Keep them in order!” That tickled his sense of humour. He was to laugh frequently, afterwards, when he thought of it. He always chewed a joke as a cow chews the cud.
+So that he was in no pleasant temper when he met Bohun on the decks of the *Jupiter*. That journey must have had its humours for any observer who knew the two men. During the first half of it I imagine that Bohun talked and Lawrence slumbered. Bohun patronised, was kind and indulgent, and showed very plainly that he thought his companion the dullest and heaviest of mortals. Then he told Lawrence about Russia; he explained everything to him, the morals, psychology, fighting qualities, strengths, and weaknesses. The climax arrived when he announced: “But it’s the mysticism of the Russian peasant which will save the world. That adoration of God.﻿ ﻿…”
+“Rot!” interrupted Lawrence.
+Bohun was indignant. “Of course if you know better﻿—” he said.
+“I do,” said Lawrence, “I lived there for fifteen years. Ask my old governor about the mysticism of the Russian peasant. He’ll tell you.”
+Bohun felt that he was justified in his annoyance. As he said to me afterwards: “The fellow had simply been laughing at me. He might have told me about his having been there.” At that time, to Bohun, the most terrible thing in the world was to be laughed at.
+After that Bohun asked Jerry questions. But Jerry refused to give himself away. “I don’t know,” he said, “I’ve forgotten it all. I don’t suppose I ever did know much about it.”
+At Haparanda, most unfortunately, Bohun was insulted. The Swedish Customs Officer there, tired at the constant appearance of self-satisfied gentlemen with Red Passports, decided that Bohun was carrying medicine in his private bags. Bohun refused to open his portmanteau, simply because he “was a courier and wasn’t going to be insulted by a dirty foreigner.” Nevertheless “the dirty foreigner” had his way and Bohun looked rather a fool. Jerry had not sympathised sufficiently with Bohun in this affair.﻿ ﻿… “He only grinned,” Bohun told me indignantly afterwards. “No sense of patriotism at all. After all, Englishmen ought to stick together.”
+Finally, Bohun tested Jerry’s literary knowledge. Jerry seemed to have none. He liked Fielding, and a man called Farnol and Jack London.
+He never read poetry.
+
+===Chinese===
+
+“你正是那边要的人，劳伦斯，”他告诉我，有人对他这么说，“管住他们。”
+“管住他们！”这可挠着了他的幽默。后来想起这话他常常笑。他嚼一个笑话，总像牛倒嚼。
+所以他在“朱庇特号”甲板上遇见博亨时，气正不顺。这趟旅程，在认得他们俩的旁观者眼里，一定自有它的妙处。前一半我想是博亨说，劳伦斯睡。博亨抬举人，又和气又迁就，同时明明白白表示，他觉得这位同伴是天下顶闷顶沉的凡人。随后他给劳伦斯讲俄国；什么都讲给他听：道德、心理、战斗素质、长处和短处。到宣布“可是，救得了这个世界的，是俄国庄稼汉的神秘主义。那份对上帝的崇拜。……”时，高潮到了。
+“扯淡！”劳伦斯打断。
+博亨愤慨了。“当然，要是你知道得更清楚——”他说。
+“是清楚，”劳伦斯说，“我在那儿住了十五年。问我家老头子，俄国庄稼汉的神秘主义是怎么回事。他会告诉你。”
+博亨觉得自己的恼怒完全有理。正如他后来对我说的：“那家伙一直是在笑我。他在那儿住过，他本可以先说一声。”在那时候的博亨看来，世上最可怕的事就是被人笑。
+打那以后博亨改问杰里问题。可杰里不肯露底。“不知道，”他说，“全忘了。我看我本来也知道得不多。”
+最倒霉的是，在哈帕兰达，博亨受了一场侮辱。那里的瑞典海关关员，被接二连三的红皮护照、自满先生们弄烦了，认定博亨的私人行李里装着药品。博亨拒绝打开旅行箱，理由很简单：“他是信使，不能受一个肮脏外国人的侮辱。”可“肮脏的外国人”照旧开了箱，博亨落了个大傻样。这件事里杰里对博亨的同情又不够。……“他光是咧嘴笑，”博亨事后愤愤地告诉我，“一点爱国心都没有。到底，英国人就该抱团。”
+末了，博亨考了考杰里的文学修养。杰里仿佛一无可取。他喜欢菲尔丁，还有一个叫法诺尔的，还有杰克·伦敦。
+他从不读诗。
+
+===Original===
+
+But, a strange thing, he was interested in Greek. He had bought the works of Euripides and Aeschylus in the Loeb Library, and he thought them “thundering good.” He had never read a word of any Russian author. “Never *Anna*? Never *War and Peace*? Never *Karamazov*? Never Chekhov?”
+No, never.
+Bohun gave him up.
+
+===Chinese===
+
+可是，怪事，他对希腊有兴趣。他买了洛布丛书的欧盟庇得斯和埃斯库罗斯，觉得它们“好得震天响”。俄国作家他一个字也没读过。“从没读过《安娜》？从没读过《战争与和平》？从没读过《卡拉马佐夫》？契诃夫也没读过？”
+没有，从没读过。
+博亨把他放弃了。
+
+### IV / 四
+===Original===
+
+It should be obvious enough then that they hailed their approaching separation with relief. Bohun had been promised by one of the secretaries at the Embassy that rooms would be found for him. Jerry intended to “hang out” at one of the hotels. The Astoria was, he believed, the right place.
+“I shall go to the France for tonight,” Bohun declared, having lived, it would seem, in Petrograd all his days. “Look me up, old man, won’t you?”
+Jerry smiled his slow smile. “I will,” he said. “So long.”
+We will now follow the adventures of Henry. He had in him, I know, a tiny, tiny creature with sharp ironical eyes and pointed springing feet who watched his poses, his sentimentalities and heroics with affectionate scorn. This same creature watched him now as he waited to collect his bags, and then stood on the gleaming steps of the station whilst the porters fetched an *isvostchick*, and the rain fell in long thundering lines of steel upon the bare and desolate streets.
+“You’re very miserable and lonely,” the Creature said; “you didn’t expect this.”
+No, Henry had not expected this, and he also had not expected that the *isvostchick* would demand eight roubles for his fare to the France. Henry knew that this was the barest extortion, and he had sworn to himself long ago that he would allow nobody to “do” him. He looked at the rain and submitted. “After all, it’s war time,” he whispered to the Creature.
+He huddled himself into the cab, his baggage piled all about him, and tried by pulling at the hood to protect himself from the elements. He has told me that he felt that the rain was laughing at him; the cab was so slow that he seemed to be sitting in the middle of pools and melting snow; he was dirty, tired, hungry, and really not far from tears. Poor Henry was very, very young.﻿ ﻿…
+He scarcely looked at the Neva as he crossed the bridge; all the length of the Quay he saw only the hunched, heavy back of the old cabman and the spurting, jumping rain, the vast stone grave-like buildings and the high grey sky. He drove through the Red Square that swung in the rain. He was thinking about the eight roubles.﻿ ﻿… He pulled up with a jerk outside the France hotel.
+
+===Chinese===
+
+所以不消说，两人都如释重负地迎接即将到来的分手。大使馆一位秘书答应过博亨，会替他找好房间。杰里打算随便“混住”哪家旅馆。阿斯托利亚，他相信，是正地方。
+“我今晚先住法兰西旅馆，”博亨宣布，那口气仿佛在彼得格勒住了一辈子。“来看我，老伙计，好不好？”
+杰里慢吞吞地笑了。“会的，”他说，“再会。”
+现在让我们跟着亨利去历他的险。我知道，他身体里住着一个小小的、小小的生灵，长着一双尖利的讥诮的眼睛和一双蹦跳的尖脚，带着钟爱的轻蔑看他装腔、看他伤感、看他演英雄。此刻这生灵又看着他：等着收行李，随后立在车站亮晃晃的台阶上，听差去雇马车，雨顺着长长的、雷鸣似的钢线砸在光秃荒凉的街上。
+“你又惨又孤单，”那生灵说，“这你可没料到。”
+是，亨利没料到这个，也没料到去法兰西旅馆的车钱那马车夫会要八个卢布。亨利知道这是最露骨的敲诈，他早就对自己发过誓，谁也别想“宰”他。他望了望雨，屈服了。“到底，这是战时，”他悄声对那生灵说。
+他缩进车厢，行李在四周围堆着，拽了拽车篷想躲一躲风雨。他后来告诉我，他觉得那雨在笑他；车慢得要命，他仿佛坐在水洼和融雪的正当中；他又脏、又累、又饿，离哭当真不远。可怜的亨利年纪太小太小了。……
+过桥时他几乎没看涅瓦河一眼；沿着长长的河岸，他只看见老车夫佝偻沉重的背影和乱迸乱跳的雨，看见坟墓似的大石头房子和高压的灰天。他驶过在雨里摇荡的红场。他一路都在想那八个卢布。……车在法兰西旅馆门口猛地一颠，停住了。
+
+===Original===
+
+Here he tried, I am sure, to recover his dignity, but he was met by a large, stout, eastern-looking gentleman with peacock feathers in his round cap who smiled gently when he heard about the eight roubles, and ushered Henry into the dark hall with a kindly patronage that admitted of no reply.
+The France is a good hotel, and its host is one of the kindest of mortals, but it is in many ways Russian rather than Continental in its atmosphere. That ought to have pleased and excited so sympathetic a soul as Henry. I am afraid that this moment of his arrival was the first realisation in his life of that stern truth that that which seems romantic in retrospect is only too often unpleasantly realistic in its actual experience.
+He stepped into the dark hall, damp like a well, with a whirring snarling clock on the wall and a heavy glass door pulled by a rope swinging and shifting, the walls and door and rack with the letters shifting too. In this rocking world there seemed to be no stable thing. He was dirty and tired and humiliated. He explained to his host, who smiled but seemed to be thinking of other things, that he wanted a bath and a room and a meal. He was promised these things, but there was no conviction abroad that the France had gone up in the world since Henry Bohun had crossed its threshold. An old man with a grey beard and the fixed and glittering eye of the “Ancient Mariner” told him to follow him. How well I know those strange, cold, winding passages of the France, creeping in and out across boards that shiver and shake, with walls pressing in upon you so thin and rocky that the wind whistles and screams and the paper makes ghostly shadows and signs as though unseen fingers moved it. There is that smell, too, which a Russian hotel alone, of all the hostelries in the world, can produce, a smell of damp and cabbage soup, of sunflower seeds and cigarette-ends, of drainage and patchouli, of, in some odd way, the sea and fish and wet pavements. It is a smell that will, until I die, be presented to me by those dark half-hidden passages, warrens of intricate fumbling ways with boards suddenly rising like little mountains in the path; behind the wainscot one hears the scuttling of innumerable rats.
+The Ancient Mariner showed Henry to his room and left him. Henry was depressed at what he saw.
+
+===Chinese===
+
+在这里，我敢说，他竭力想挽回尊严，可迎上来的是一位高大肥胖、东方模样的绅士，圆帽上插着孔雀翎，听说了那八个卢布，只是温和地一笑，以一种不容分说的好心的抬举，把亨利让进了黑黢黢的门厅。
+法兰西是家好旅馆，老板是天下顶和气的人之一，可它的气氛，许多方面是俄式的，不是欧陆式的。这原该叫亨利这样一位富于同情的灵魂欢喜、兴奋。我怕的是，抵达的这一刻，是他生平头一回认清那条严峻的真理：回头看去罗曼蒂克的东西，身临其境时往往现实得叫人不快。
+他跨进黑黢黢的门厅，潮得像一口井，墙上一座钟嗡嗡地怒吼，一扇沉重的玻璃门被一根绳子拉着，晃着、错位着，墙、门和放信件的格子架也跟着错位。在这个摇晃的世界里，仿佛没有一样东西是稳的。他又脏又累又受了辱。他对老板说，他要洗澡、要房间、要饭；老板笑着，心里却像想着别的。这些东西都答应了，可满屋子没有一个信念：自从亨利·博亨跨过这道门槛，法兰西旅馆就算升了天。一个灰白胡子老头，一双“老水手”式凝定放光的眼睛，叫他跟上。法兰西旅馆那些古怪、阴冷、七拐八绕的过道我熟得很：在发颤摇晃的木板上进进出出，墙壁薄而嶙峋地朝你挤过来，风在里头呼啸、尖叫，墙纸投出鬼影、打着鬼手势，仿佛有看不见的手指在拨它。还有那股气味，全世界只俄国旅馆拿得出：潮气和白菜汤味，葵花子籽壳和烟头味，下水道和广藿香味，还有几分说不清道不明的海、鱼和湿漉漉的石板味。这股气味，直到我死，都会由那些黑黢黢、半掩半露的过道呈到我面前——那些迷宫似的摸黑的小路，木板动不动在脚下鼓起一座小山；护墙板后头，听得见数不清的老鼠奔突。
+老水手把亨利领到房间，走了。亨利一见那屋子就凉了。
+
+===Original===
+
+His room was a slip cut out of other rooms, and its one window was faced by a high black wall down whose surface gleaming water trickled. The bare boards showed large and gaping cracks; there was a washstand, a bed, a chest of drawers, and a faded padded armchair with a hole in it. In the corner near the window was an icon of tinsel and wood; a little round marble-topped table offered a dusty carafe of water. A heavy red-plush bell-rope tapped the wall.
+He sat down in the faded armchair and instantly fell asleep. Was the room hypnotic? Why not? There are stranger things than that in Petrograd.﻿ ﻿… I myself am aware of what walls and streets and rivers, engaged on their own secret life in that most secret of towns, can do to the mere mortals who interfere with their stealthy concerns. Henry dreamt; he was never afterwards able to tell me of what he had dreamt, but it had been a long heavy cobwebby affair, in which the walls of the hotel seemed to open and to close, black little figures moving like ants up and down across the winding ways. He saw innumerable carafes and basins and beds, the wallpaper whistling, the rats scuttling, and lines of cigarette-ends, black and yellow, moving in trails like worms across the boards. All men like worms, like ants, like rats and the gleaming water trickling interminably down the high black wall. Of course he was tired after his long journey, hungry too, and depressed.﻿ ﻿… He awoke to find the Ancient Mariner watching him. He screamed. The Mariner reassured him with a toothless smile, gripped him by the arm and showed him the bathroom.
+“*Pajaluista!*” said the Mariner.
+Although Henry had learnt Russian, so unexpected was the pronunciation of this familiar word that it was as though the old man had said “Open Sesame!”.﻿ ﻿…
+
+===Chinese===
+
+他的房间是从别的房间里裁下的一条，唯一的窗户对着一堵高高的黑墙，发亮的水顺着墙面淌。光地板上裂着大缝；有一只洗脸架，一张床，一口五斗柜，一把褪了色的、瘪了一块的软椅。窗边的角落里有一尊锡箔和木头做的圣像；一张小圆大理石面桌上摆着一瓶落了灰的水。一根红丝绒的铃绳沉沉地拍着墙。
+他往那把褪色的软椅里一坐，立刻睡着了。是那屋子会催眠吗？有什么不会的？彼得格勒里比这怪的事多着呢。……我自己就知道，那些墙、街和河，在那座最秘密的城里忙它们自己的秘密营生时，能对打扰它们悄悄勾当的凡人干出什么来。亨利做梦了；他后来始终没能告诉我梦见了什么，只知那是一场又长又沉、挂满蛛网的事：旅馆的墙仿佛开了又合，黑色的小人影像蚂蚁在七拐八绕的路上爬上爬下。他看见数不清的水瓶、脸盆和床，墙纸吹口哨，老鼠奔逃，一行行黑黄相间的烟头像虫子拖着队爬过地板。所有的人都像虫子，像蚂蚁，像老鼠，还有那淌不完的发亮的水，顺着高高的黑墙往下淌。当然，他长途劳顿，又饿，又灰心。……他一觉醒来，发现老水手正盯着他。他尖叫一声。老水手用一个没牙的笑叫他安心，攥住他的胳膊，领他去看浴室。
+“请吧！”老水手说。
+亨利虽然学过俄语，这个熟字的发音却出乎意料，仿佛老头说的是“芝麻开门！”。……
+
+### V / 五
+===Original===
+
+He felt happy and consoled after a bath, a shave, and breakfast. Always I should think he reacted very quickly to his own physical sensations, and he was, as yet, too young to know that you cannot lay ghosts by the simple brushing of your hair and sponging your face. After his breakfast he lay down on the bed and again fell asleep, but this time not to dream; he slept like a Briton, dreamless, healthy and clean. He awoke as sure of himself as ever.﻿ ﻿… The first incantation had not, you see, been enough.﻿ ﻿…
+He plunged into the city. It was raining with that thick dark rain that seems to have mud in it before it has fallen. The town was veiled in thin mist, figures appearing and disappearing, tram-bells ringing, and those strange wild cries in the Russian tongue that seem at one’s first hearing so romantic and startling, rising sharply and yet lazily into the air. He plunged along and found himself in the Nevski Prospect﻿—he could not mistake its breadth and assurance, dull though it seemed in the mud and rain.
+But he was above all things a romantic and sentimental youth, and he was determined to see this country as he had expected to see it; so he plodded on, his coat-collar up, British obstinacy in his eyes and a little excited flutter in his heart whenever a bright colour, an Eastern face, a street pedlar, a bunched-up, high-backed coachman, anything or anyone unusual presented itself.
+He saw on his right a great church; it stood back from the street, having in front of it a desolate little arrangement of bushes and public seats and winding paths. The church itself was approached by flights of steps that disappeared under the shadow of a high dome supported by vast stone pillars. Letters in gold flamed across the building above the pillars.
+Henry passed the intervening ground and climbed the steps. Under the pillars before the heavy, swinging doors were two rows of beggars; they were dirtier, more tousled and tangled, fiercer and more ironically falsely submissive than any beggars that, he had ever seen. He described one fellow to me, a fierce brigand with a high black hat of feathers, a soiled Cossack coat and tall dirty red leather boots; his eyes were fires, Henry said. At any rate that is what Henry liked to think they were. There was a woman with no legs and a man with neither nose nor ears.
+
+===Chinese===
+
+洗了澡，刮了脸，吃了早饭，他觉得又快活又宽慰。照我看，他一向对身体的感受起反应起得极快，何况他还太年轻，不知道鬼魂不是梳梳头、擦擦脸就能安顿的。早饭后他往床上一躺又睡着了，这回没有梦；他睡得像个英国人，无梦，健康，干净。醒来时，他同先前一样自信满满。……你瞧，头一道咒语还不够。……
+他一头扎进这座城。天正下着那种又浓又黑的雨，仿佛没落地就先带了泥。全城罩在薄雾里，人影现了又没，电车叮当，俄语里那些狂野的古怪叫喊——初听那么罗曼蒂克、那么惊心——又尖利又懒散地升上空中。他一路闯去，闯到了涅瓦大街——那气派和笃定不会认错，尽管在泥泞雨水中显得灰扑扑的。
+可他到底是个罗曼蒂克的、伤感的孩子，打定了主意要按自己料想的样子来看这个国度；于是他埋头往前走，衣领竖着，眼里是英国人的执拗，心口一小阵兴奋的扑腾——每逢一点鲜亮的颜色、一张东方的脸、一个街头小贩、一个缩着脖子的、高背的马车夫，任何不寻常的东西或人。
+他看见右手边一座大教堂；它退在街后，前面是一小片荒凉的灌木、公用的座椅和弯弯的小径。教堂本身要登几段台阶才到，台阶没入高高的穹顶投下的影子，穹顶撑在巨大的石柱上。金色的字母在柱子上方的建筑上燃烧。
+亨利穿过空地，登上台阶。沉重的摆动的门前的廊柱下，立着两排乞丐；比他生平见过的任何乞丐都更脏、更蓬头垢面、更凶，也更讥诮地、更假模假样地卑顺。他向我形容过其中一个，一条凶悍的响马，戴一顶高高的羽毛黑帽，穿一件油污的哥萨克外衣，一双脏兮兮的红色高统皮靴；他的眼睛是两团火，亨利说。至少亨利愿意这么想。还有一个没有腿的女人，一个鼻子耳朵都没有的男人。
+
+===Original===
+
+I am sure that they watched Henry with supplicating hostility. He entered the church and was instantly swallowed up by a vast multitude.
+He described to me afterwards that it was as though he had been pushed (by the evil, eager fingers of the beggars no doubt) into deep water. He rose with a gasp, and was first conscious of a strange smell of dirt and tallow and something that he did not know, but was afterwards to recognise as the scent of sunflower seed. He was pushed upon, pressed and pulled, fingered and crushed. He did not mind﻿—he was glad﻿—this was what he wanted. He looked about him and found that he and all the people round him were swimming in a hazy golden mist flung into the air from the thousands of lighted candles that danced in the breeze blowing through the building. The whole vast shining floor was covered with peasants, pressed, packed together. Peasants, men and women﻿—he did not see a single member of the middle-class. In front of him under the altar there was a blaze of light, and figures moved in the blaze uncertainly, indistinctly. Now and then a sudden quiver passed across the throng, as wind blows through the corn. Here and there men and women knelt, but for the most part they stood steadfast, motionless, staring in front of them. He looked at them and discovered that they had the faces of children﻿—simple, trustful, unintelligent, unhumorous children﻿—and eyes, always kindlier than any he had ever seen in other human beings. They stood there gravely, with no signs of religious fervour, with no marks of impatience or weariness and also with no evidence of any especial interest in what was occurring. It might have been a vast concourse of sleepwalkers.
+He saw that three soldiers near to him were holding hands.﻿ ﻿…
+From the lighted altars came the echoing whisper of a monotonous chant. The sound rose and fell, scarcely a voice, scarcely an appeal, something rising from the place itself and sinking back into it again without human agency.
+After a time he saw a strange movement that at first he could not understand. Then watching, he found that unlit candles were being passed from line to line, one man leaning forward and tapping the man in front of him with the candle, the man in front passing it, in his turn, forward, and so on until at last it reached the altar where it was lighted and fastened into its sconce.
+
+===Chinese===
+
+我敢说他们望着亨利，眼里是恳求的敌意。他进了教堂，立刻被巨大的人群吞没。
+他后来向我形容，那就像被人一推（多半是乞丐们那些恶毒而急切的手指），推进了深水。他喘着冒出头，先闻到一股奇怪的气味，污垢、油脂，还有一样他叫不出、后来才认出的——葵花子的香。他被挤、被压、被拽、被摸索、被夹。他不在乎——他高兴——这正是他要的。他四下张望，发现他同周围所有的人都游在一层雾蒙蒙的金霭里，那霭是成千支点着的蜡烛抛上空中的，烛火在穿堂的风里舞。整片发亮的大地面铺满了农民，挤紧，压实。农民，男人和女人——中产阶级他一个也没看见。他前面的圣坛下一片光焰腾腾，人影在光焰里晃动，看不真切。人群不时掠过一阵突来的颤，像风过麦田。到处有男男女女跪着，但大半都笔直地站着，一动不动，望着前面。他打量他们，发现他们长着孩子的脸——单纯、轻信、不聪明、不苟言笑的孩子——眼睛呢，永远比他在旁人身上见过的更和善。他们严肃地立在那里，没有宗教狂热的迹象，没有不耐或疲倦的痕迹，对眼前进行的事也没有特别的兴致。那仿佛是一场大规模的梦游者的集会。
+他看见近旁三个士兵手拉着手。……
+从灯烛辉煌的祭坛传来单调的圣咏的回声似的低吟。那声音起起落落，几乎不成声，几乎不成为呼求，像是从这个地方本身升起来，又沉回它里面去，不经人手。
+过了一阵他看见一种起初看不懂的奇怪动作。细看之下，才发现是没点的蜡烛在一排排人手里传递，一个人俯身用蜡烛点点前面那人的背，前面的人接过去再往前传，如此往下，最后传到祭坛，点亮，插进烛座。
+
+===Original===
+
+This tapping with the candles happened incessantly throughout the vast crowd. Henry himself was tapped, and felt suddenly as though he had been admitted a member of some secret society. He felt the tap again and again, and soon he seemed to be hypnotised by the low chant at the altar and the motionless silent crowd and the dim golden mist. He stood, not thinking, not living, away, away, questioning nothing, wanting nothing.﻿ ﻿…
+He must of course finish with his romantic notion. People pushed around him, struggling to get out. He turned to go and was faced, he told me, with a remarkable figure. His description, romantic and sentimental though he tried to make it, resolved itself into nothing more than the sketch of an ordinary peasant, tall, broad, black-bearded, neatly clad in blue shirt, black trousers, and high boots. This fellow stood apparently away from the crowd, apart, and watched it all, as you so often may see the Russian peasant doing, with indifferent gaze. In his mild blue eyes Bohun fancied that he saw all kinds of things﻿—power, wisdom, prophecy﻿—a figure apart and symbolic. But how easy in Russia it is to see symbols and how often those symbols fail to justify themselves! Well, I let Bohun have his fancies. “I should know that man anywhere again,” he declared. “It was as though he knew what was going to happen and was ready for it.” Then I suppose he saw my smile, for he broke off and said no more.
+And here for a moment I leave him and his adventures.
+
+===Chinese===
+
+这用蜡烛点人的动作，在浩大的人群里不停进行。亨利自己也被点了一下，忽然觉得自己被某个秘密会社接收为会员了。他一次又一次被点，不久他仿佛被祭坛前低低的吟唱、静止无声的人群和昏金色的雾催了眠。他站着，不想，不活，远去，远去，什么也不问，什么也不要。……
+他的罗曼蒂克念头当然得分个了结。人们在他四围挤着往外拥。他转身要走，同——他告诉我——一个异样的人物打了照面。他那段形容，尽管竭力往浪漫伤感里描，归结起来不过是普通一个农民的素描：高个子，宽肩膀，黑胡子，蓝衬衫、黑裤子、高统靴，穿得干净齐整。这人仿佛立在人群之外，隔开一点，冷眼看着这一切——俄国农民这样子你常常看得见。博亨在他那双温和的蓝眼睛里，自以为看见了种种东西——力量、智慧、预言——一个孤立的、象征的身影。可在俄国，看见象征多么容易，而那些象征又是多么经常兑现不了！好吧，我由着博亨去想他的。“那个人我到哪儿都再认得出来，”他宣布，“他那样子，仿佛知道要出什么事，而且在等着它。”随后我猜他看见了我在笑，便收住不说了。
+这里，我把他和他的奇遇暂时放下。
+
+### VI / 六
+===Original===
+
+I must speak, for a moment, of myself. Throughout the autumn and winter of 1914 and the spring and summer of 1915 I was with the Russian Red Cross on the Polish and Galician fronts. During the summer and early autumn of 1915 I shared with the Ninth Army the retreat through Galicia. Never very strong physically, owing to a lameness of the left hip from which I have suffered from birth, the difficulties of the retreat and the loss of my two greatest friends gave opportunities to my arch-enemy Sciatica to do what he wished with me, and in October 1915 I was forced to leave the Front and return to Petrograd. I was an invalid throughout the whole of that winter, and only gradually during the spring of 1916 was able to pull myself back to an old shadow of my former vigour and energy. I saw that I would never be good for the Front again, but I minded that the less now in that the events of the summer of 1915 had left me without heart or desire, the merest spectator of life, passive and, I cynically believed, indifferent. I was nothing to anyone, nor was anyone anything to me. The desire of my heart had slipped like a laughing ghost away from my ken﻿—men of my slow warmth and cautious suspicion do not easily admit a new guest.﻿ ﻿…
+Moreover during this spring of 1916 Petrograd, against my knowledge, wove webs about my feet. I had never shared the common belief that Moscow was the only town in Russia. I had always known that Petrograd had its own grace and beauty, but it was not until, sore and sick at heart, lonely and bitter against fate, haunted always by the face and laughter of one whom I would never see again, I wandered about the canals and quays and deserted byways of the city that I began to understand its spirit. I took, to the derision of my few friends, two tumbledown rooms on Pilot’s Island, at the far end of Ekateringofsky Prospect. Here amongst tangled grass, old, deserted boats, stranded, ruined cottages and abraided piers, I hung above the sea.
+
+===Chinese===
+
+我得说一会儿我自己。1914年秋冬和1915年春夏，我随俄国红十字会待在波兰和加利西亚前线。1915年夏末初秋，我又同第九集团军一道经历了加利西亚大撤退。我身体向来不强，先天左胯的残疾让我吃了一辈子苦，撤退的艰辛加上两位至友的丧生，给我的死敌坐骨神经痛大开了方便之门，它爱拿我怎样就怎样，1915年10月我被迫离开前线，回到彼得格勒。那一整个冬天我是个病人，直到1916年春才慢慢拽回来几分旧日精力的影子。我明白自己再上也顶不了用了，可我也不那么在意了，因为1915年夏天的那些事已把我掏得没了心气、没了欲望，只剩一个生活的旁观者，被动的，而且——我犬儒地相信——冷漠的。我对谁都不是什么，谁对我也不是什么。我心中的愿望像个笑着的鬼影，溜出了我的视野——我这种温吞而多疑的人，是不轻易再放新客进门的。……
+再说，1916年这个春天，彼得格勒背着我，在我脚下结起了网。我从不信莫斯科是俄国唯一的城那种通说。我一向知道彼得格勒自有它的风致和美，可直到我心痛身虚、孤单而怨命、永远被一张再不能见的脸和一阵笑声纠缠着，在这座城的运河、河岸和僻巷里乱走时，我才开始懂它的魂。我不顾寥寥几个朋友的嗤笑，在皮洛特岛上、叶卡捷琳戈夫斯基大街的尽头，赁下了两间破屋。这里，乱草丛中，废旧的老船，搁浅的破屋，剥蚀的木桩之间，我悬在海的上空。
+
+===Original===
+
+Not indeed the sea of my Glebeshire memories; this was a sluggish, tideless sea, but in the winter one sheet of ice, stretching far beyond the barrier of the eye, catching into its frosted heart every colour of the sky and air, the lights of the town, the lamps of imprisoned barges, the moon, the sun, the stars, the purple sunsets, and the strange, mysterious lights that flash from the shadows of the hovering snow-clouds. My rooms were desolate perhaps, bare boards with holes, an old cracked mirror, a stove, a bookcase, a photograph, and a sketch of Rafiel Cove. My friends looked and shivered; I, staring from my window on to the entrance into the waterways of the city, felt that any magic might come out of that strange desolation and silence. A shadow like the sweeping of the wing of a great bird would hover above the ice; a bell from some boat would ring, then the church bells of the city would answer it; the shadow would pass and the moon would rise, deep gold, and lie hard and sharp against the thick, impending air; the shadow would pass and the stars come out, breaking with an almost audible crackle through the stuff of the sky﻿ ﻿… and only five minutes away the shop-lights were glittering, the *isvostchicks* crying to clear the road, the tram-bells clanging, the boys shouting the news. Around and about me marvellous silence.﻿ ﻿…
+In the early autumn of 1916 I met at a dinner-party Nicolai Leontievitch Markovitch. In the course of a conversation I informed him that I had been for a year with the Ninth Army in Galicia, and he then asked me whether I had met his wife’s uncle Alexei Petrovitch Semyonov, who was also with the Ninth Army. It happened that I had known Alexei Petrovitch very well and the sound of his name brought back to me so vividly events and persons with whom we had both been connected that I had difficulty in controlling my sudden emotion. Markovitch invited me to his house. He lived, he told me, with his wife in a flat in the Anglisky Prospect; his sister-in-law and another of his wife’s uncles, a brother of Alexei Petrovitch, also lived with them. I said that I would be very glad to come.
+It is impossible to describe how deeply, in the days that followed, I struggled against the attraction that this invitation presented to me.
+
+===Chinese===
+
+自然不是我记忆里格勒本郡的海；这是一片滞缓的、无潮的海，可一到冬天便是一整幅冰，铺到目力的界桩之外，把它霜结的心窝里收进天空和空气的每一种颜色，全城的灯火，被困驳船的灯，月亮，太阳，星星，紫色的落日，还有从盘旋雪云的暗影里闪出的那些古怪、神秘的光。我的房间也许荒凉，光地板带着窟窿，一面裂纹的旧镜子，一只炉子，一只书架，一张照片和一幅拉菲尔小湾的素描。朋友们看了打寒噤；我却望着窗外这座城市水路的入海口，觉得任何魔法都可能从那奇怪的荒凉和寂静里出来。一道影子，像大鸟掠过的翅，会悬在冰上；哪条船上一口钟响，城里的教堂钟便应它；影子过去，月亮升起来，深金色，又硬又利地贴在浓重的、低垂的空气上；影子过去，星星出来，几乎带着听得见的脆响，挣破天的布面……而五分钟外，铺子的灯正亮，马车夫喊着开道，电车铃铛响，孩子们喊着号外。我的四周，是奇妙的寂静。……
+1916年初秋，我在一次晚宴上认识了尼古拉·列昂季那维奇·马尔科维奇。谈话间我告诉他，我随第九集团军在加利西亚待过一年，他于是问我有没有见过他妻子的舅舅阿列克谢·彼得罗维奇·谢苗诺夫，那人也在第九集团军。恰好我同阿列克谢·彼得罗维奇熟得很，他的名字一响，把我们两人都连着的人和事便栩栩地涌回来，我竟一时按捺不住突来的激动。马尔科维奇邀我去他家。他说他同妻子住在英国大街的一套公寓里；他妻子的妹妹、还有他妻子的另一位舅舅，阿列克谢·彼得罗维奇的弟弟，也同住。我说我很乐意去。
+随后那些日子里，我怎样同这份邀请的吸引力搏斗，深到什么地步，没法形容。
+
+===Original===
+
+I had succeeded during all these months in avoiding any contact with the incidents or characters of the preceding year. I had written no letters and had received none; I had resolutely avoided meeting any members of my old Atriad when they came to the town.
+But now I succumbed. Perhaps something of my old vitality and curiosity was already creeping back into my bones, perhaps time was already dimming my memories﻿—at any rate, on an evening early in October I paid my call. Alexei Petrovitch was not present; he was on the Galician front, in Tarnople. I found Markovitch, his wife Vera Michailovna, his sister-in-law Nina Michailovna, his wife’s uncle Ivan Petrovitch and a young man Boris Nicolaievitch Grogoff. Markovitch himself was a thin, loose, untidy man with pale yellow hair thinning on top, a ragged, pale beard, a nose with a tendency to redden at any sudden insult or unkind word and an expression perpetually anxious.
+Vera Michailovna on the other hand was a fine young woman, and it must have been the first thought of all who met them as to why she had married him. She gave an impression of great strength; her figure tall and her bosom full, her dark eyes large and clear. She had black hair, a vast quantity of it, piled upon her head. Her face was finely moulded, her lips strong, red, sharply marked. She looked like a woman who had already made up her mind upon all things in life and could face them all. Her expression was often stern and almost insolently scornful, but also she could be tender, and her heart would shine from her eyes. She moved slowly and gracefully, and quite without self-consciousness.
+A strange contrast was her sister, Nina Michailovna, a girl still, it seemed, in childhood, pretty, with brown hair, laughing eyes, and a trembling mouth that seemed ever on the edge of laughter. Her body was soft and plump; she had lovely hands, of which she was obviously very proud. Vera dressed sternly, often in black, with a soft white collar, almost like a nurse or nun. Nina was always in gay colours; she wore clothes, as it seemed to me, in very bad taste, colours clashing, strange bows and ribbons and lace that had nothing to do with the dress to which they were attached. She was always eating sweets, laughed a great deal, had a shrill piercing voice, and was never still. Ivan Petrovitch, the uncle, was very different from my Semyonov.
+
+===Chinese===
+
+这几个月里，我成功地避开了上一年的一切人事。信我没写，也没收到；老伙伴们进城来，我一概躲开不见。
+可这一回我屈服了。兴许我那点旧日的活力和好奇已经悄悄回到骨头里，兴许时间已经在把我的回忆磨淡——总之，十月初的一个傍晚，我登门造访了。阿列克谢·彼得罗维奇不在；他在加利西亚前线，在塔尔诺波尔。我见到马尔科维奇、他的妻子薇拉·米哈伊洛夫娜、他妻子的妹妹妮娜·米哈伊洛夫娜、他妻子的舅舅伊万·彼得罗维奇，还有一位年轻人，鲍里斯·尼古拉那维奇·格罗戈夫。马尔科维奇本人瘦弱、邋遢，淡黄的头发顶上见稀，一部参差的浅色胡子，一个受一点突然的冒犯或恶话就要红起来的鼻子，一脸常驻的焦急。
+薇拉·米哈伊洛夫娜正相反，是位出众的少妇，见了他们俩的人，头一个念头想必都是：她怎么会嫁给他。她给人一种极有力量的印象；身量高，胸脯丰满，深色的眼睛又大又亮。她一头黑发，多得很，堆在头顶。脸型端正，嘴唇厚实、红润、轮廓分明。她看上去像一个对生活里的一切都已拿定主意、而且样样对付得了的女人。她的神情时常严厉，几乎近于放肆的轻蔑，可她也能温柔，那时她的心就从眼睛里照出来。她行动缓慢而优美，全无自我意识。
+同她形成古怪对照的是她妹妹妮娜·米哈伊洛夫娜，一个仿佛还停在童年里的姑娘，俊俏，棕色头发，爱笑的眼睛，一张永远像要笑出声的、哆嗦着的嘴。她身子软而丰腴；一双手很好看，她显然也极为之得意。薇拉穿得素严，常穿黑，配软白领，几乎像护士或修女。妮娜永远一身艳色；她的衣裳照我看品位极坏，颜色打架，古怪的蝴蝶结、缎带和花边，同它们所附的裙子毫不相干。她总在吃糖，笑个不停，嗓音又尖又亮，一刻不得安生。舅舅伊万·彼得罗维奇同我那位谢苗诺夫则是另一路。
+
+===Original===
+
+He was short, fat, and dressed with great neatness and taste. He had a short black moustache, a head nearly bald, and a round chubby face with small smiling eyes. He was a *chinovnik*, and held his position in some Government office with great pride and solemnity. It was his chief aim, I found, to be considered cosmopolitan, and when he discovered the feeble quality of my French he insisted in speaking always to me in his strange confused English, a language quite of his own, with sudden startling phrases which he had “snatched” as he expressed it from Shakespeare and the Bible. He was the kindest soul alive, and all he asked was that he should be left alone and that no one should quarrel with him. He confided to me that he hated quarrels, and that it was an eternal sorrow to him that the Russian people should enjoy so greatly that pastime. I discovered that he was terrified of his brother, Alexei, and at that I was not surprised. His weakness was that he was inpenetrably stupid, and it was quite impossible to make him understand anything that was not immediately in line with his own experiences﻿—unusual obtuseness in a Russian. He was vain about his clothes, especially about his shoes, which he had always made in London; he was sentimental and very easily hurt.
+Very different again was the young man Boris Nicolaievitch Grogoff. No relation of the family, he seemed to spend most of his time in the Markovitch flat. A handsome young man, strongly built, with a head of untidy curly yellow hair, blue eyes, high cheek bones, long hands with which he was forever gesticulating. Grogoff was an internationalist Socialist and expressed his opinions at the top of his voice whenever he could find an occasion. He would sit for hours staring moodily at the floor, or glaring fiercely upon the company. Then suddenly he would burst out, walking about, flinging up his arms, shouting. I saw at once that Markovitch did not like him and that he despised Markovitch. He did not seem to me a very wise young man, but I liked his energy, his kindness, sudden generosities, and honesty. I could not see his reason for being so much in this company.
+During the autumn of 1916 I spent more and more time with the Markovitches. I cannot tell you what was exactly the reason. Vera Michailovna perhaps, although let no one imagine that I fell in love with her or ever thought of doing so.
+
+===Chinese===
+
+他矮胖，衣裳穿得极其整洁考究。黑黑的小胡子，脑袋几乎秃顶，一张圆滚滚的胖脸，笑眯眯的小眼睛。他是公务员，以极大的骄傲和庄严守着他的政府差事。我发现他的头号志愿是让人当他见多识广的世界公民，等他发现我那法语不顶用，他就坚持永远用他那套稀奇古怪、混杂不清的英语同我说话——那完全是他自造的一门语言，时不时蹦出几句他——用他的话说——从莎士比亚和《圣经》里“捞”来的惊人之语。他是天底下最好心的灵魂，全部所求无非别搅扰他、别同他吵。他向我吐露，他恨吵架，俄国人民那么爱这门消遣，是他永恒的悲哀。我发现他怕他哥哥阿列克谢，这我不奇怪。他的短处是愚钝得刀枪不入，凡是不能同他自身经验直接挂钩的事，就休想叫他明白——这在俄国人里是少见的心钝。他讲究衣裳，尤其讲究鞋，他的鞋永远在伦敦定做；他伤感，极易受伤。
+再一个截然不同的是年轻人鲍里斯·尼古拉那维奇·格罗戈夫。他不是这家人的亲戚，工夫倒像大半耗在马尔科维奇家。俊朗的青年，身板结实，一头乱蓬蓬的黄卷发，蓝眼睛，高颧骨，一双长手永远在比划。格罗戈夫是国际派社会党人，一逮着机会就放开最大嗓门发表主张。他会几个钟头阴沉沉瞪着地板，或恶狠狠扫视满座。随后忽然爆发，来回走，抡胳膊，喊。我立刻看出马尔科维奇不喜欢他，他也看不起马尔科维奇。我看他不算个多聪明的青年，可我喜欢他的那股劲、他的和气、突如其来的慷慨和诚实。我看不出他凭什么老泡在这一伙里。
+1916年整个秋天，我在马尔科维奇家消磨的时光越来越多。我说不出确切的缘故。兴许是薇拉·米哈伊洛夫娜吧——尽管谁也别以为我爱上了她，或起过那样的念头。
+
+===Original===
+
+No, my time for that was over. But I felt from the first that she was a fine, understanding creature, that she sympathised with me without pitying me, that she would be a good and loyal friend, and that I, on my side could give her comprehension and fidelity. They made me feel at home with them; there had been as yet no house in Petrograd whither I could go easily and without ceremony, which I could leave at any moment that I wished. Soon they did not notice whether I were there or no; they continued their ordinary lives and Nina, to whom I was old, plain, and feeble, treated me with a friendly indifference that did not hurt as it might have done in England. Boris Grogoff patronised and laughed at me, but would give me anything in the way of help, property, or opinions, did I need it. I was in fact by Christmas time a member of the family. They nicknamed me “Durdles,” after many jokes about my surname and reminiscences of *Edwin Drood* (my Russian name was Ivan Andreievitch). We had merry times in spite of the troubles and distresses now crowding upon Russia.
+And now I come to the first of the links in my story. It was with this family that Henry Bohun was to lodge.
+
+===Chinese===
+
+不，我的那个年代过去了。可我头一回就觉出，她是个出色的、善解人的生灵，她同情我而不可怜我，她会是一位忠实的挚友，而我这一边，也能给她理解和忠诚。他们叫我在他们跟前不拘形迹；那时彼得格勒还没有第二户人家，我能这样随来随去、要走就走。很快他们就不留意我在不在；他们照过他们的日子，妮娜——在她眼里我又老、又丑、又弱——拿一种友好的淡然待我，那淡然若在英格兰是会伤人的，在这儿却不。鲍里斯·格罗戈夫抬举我、笑话我，可我需要时，人力、财物、主意，他什么都肯给。事实上，到圣诞前后，我已是这一家的人了。他们给我起了绰号“杜杜”，先拿我的姓氏打了一堆趣，又想起《埃德温·德鲁德之谜》（我的俄国名字是伊万·安德烈耶维奇）。尽管烦恼和苦难这时正朝俄国蜂拥而来，我们过的是快活日子。
+现在，我来到我故事的第一个环扣。亨利·博亨要寄宿的，正是这一家。
+
+### VII / 七
+===Original===
+
+Some three years before, when Ivan Petrovitch had gone to live with the Markovitches, it had occurred to them that they had two empty rooms and that these would accommodate one or two paying guests. It seemed to them still more attractive that these guests should be English, and I expect that it was Ivan Petrovitch who emphasised this. The British Consulate was asked to assist them, and after a few inconspicuous clerks and young business men they entertained for a whole six months the Hon. Charles Trafford, one of the junior secretaries at the Embassy. At the end of those six months the Hon. Charles, burdened with debt, and weakened by little sleep and much liquor, was removed to a less exciting atmosphere. With all his faults, he left faithful friends in the Markovitch flat, and he, on his side, gave so enthusiastic an account of Mme. Markovitch’s attempts to restrain and modify his impetuosities that the Embassy recommended her care and guidance to other young secretaries. The war came and Vera Michailovna declared that she could have lodgers no longer, and a terrible blow this was to Ivan Petrovitch. Then suddenly, towards the end of 1916, she changed her mind and announced to the Embassy that she was ready for anyone whom they could send her. Henry Bohun was offered, accepted, and prepared for. Ivan Petrovitch was a happy man once more.
+I never discovered that Markovitch was much consulted in these affairs. Vera Michailovna “ran” the flat financially, industrially, and spiritually. Markovitch meanwhile was busy with his inventions. I have, as yet, said nothing about Nicolai Leontievitch’s inventions. I hesitate, indeed, to speak of them, although they are so essential, and indeed important a part of my story. I hesitate simply because I do not wish this narrative to be at all fantastic, but that it should stick quite honestly and obviously to the truth. It is certain moreover that what is naked truth to one man seems the falsest fancy to another, and after all I have, from beginning to end, only my own conscience to satisfy.
+
+===Chinese===
+
+大约三年前，伊万·彼得罗维奇搬来同马尔科维奇家同住时，他们想起家里有两间空屋，可以安置一两个搭伙的房客。更叫他们觉得美的是，房客最好是英国人，我想强调这一点的正是伊万·彼得罗维奇。他们请英国领事馆帮忙，先后来过几个不起眼的文书和年轻生意人之后，他们款待了整整半年查尔斯·特拉福德 Honourable ——使馆的一位三等秘书。那六个月过完， Honourable 的查尔斯债务缠身，又被少睡多酒淘虚了身子，被调去了一个不那么刺激的岗位。毛病归毛病，他在马尔科维奇家却留下了忠实的朋友；他这一边呢，又把马尔科维奇太太怎样约束和修剪他的莽撞形容得那样起劲，于是使馆把她管教年轻人的这份照护，推荐给了别的年轻秘书。战争来了，薇拉·米哈伊洛夫娜宣布不能再收房客，这对伊万·彼得罗维奇是一记闷棍。随后忽然，1916年将尽时，她改了主意，通知使馆，他们送谁来她都接待。亨利·博亨就这样被送来、被收下、被盼着。伊万·彼得罗维奇又做了快活人。
+这些事上马尔科维奇被商量过多少，我从没有发现。薇拉·米哈伊洛夫娜在财权、事务和精神上“总管”这套公寓。马尔科维奇呢，忙着他的发明。关于尼古拉·列昂季那维奇的发明，我至今一字未提。说实话我不大愿意讲它们，尽管它们是我故事里那么要紧、那么重要的一环。我不愿意，只因为我不希望这篇叙事有一点奇幻色彩，而希望它老老实实、明明白白地贴着真相。况且，对一个人是赤裸真相的东西，对另一个人往往像最假的胡编，说到底，我从头到尾要对得过去的，只有我自己的良心。
+
+===Original===
+
+The history of the human soul and its relation to divinity, which is, I think, the only history worth any man’s pursuit must push its way, again and again, through this same tangled territory which infests the region lying between truth and fantasy; one passes suddenly into a world that seems pure falsehood, so askew, so obscure, so twisted and coloured is it. One is through, one looks back and it lies behind one as the clearest truth. Such an experience makes one tender to other men’s fancies and less impatient of the vague and half-defined travellers’ tales that other men tell. Childe Roland is not the only traveller who has challenged the Dark Tower.
+In the Middle Ages Nicolai Leontievitch Markovitch would have been called, I suppose, a Magician﻿—a very halfhearted and unsatisfactory one he would always have been﻿—and he would have been most certainly burnt at the stake before he had accomplished any magic worthy of the name. His inventions, so far as I saw anything of them, were innocent and simple enough. It was the man himself rather than his inventions that arrested the attention. About the time of Bohun’s arrival upon the scene it was a new kind of ink that he had discovered, and for many weeks the Markovitch flat dripped ink from every pore. He had no laboratory, no scientific materials, nor, I think, any profound knowledge. The room where he worked was a small boxlike place off the living-room, a cheerless enough abode with a little high barred window in it as in a prison-cell, cardboard-boxes piled high with feminine garments, a sewing-machine, old dusty books, and a broken-down perambulator occupying most of the space. I never could understand why the perambulator was there, as the Markovitches had no children. Nicolai Leontievitch sat at a table under the little window, and his favourite position was to sit with the chair perched on one leg and so, rocking in this insecure position, he brooded over his bottles and glasses and trays. This room was so dark even in the middle of the day that he was often compelled to use a lamp. There he hovered, with his ragged beard, his ink-stained fingers and his red-rimmed eyes, making strange noises to himself and envolving from his materials continual little explosions that caused him infinite satisfaction.
+
+===Chinese===
+
+人类灵魂同神性的关系史——我想，这是唯一值得一个人追的历史——必须一次又一次地从这片乱地里杀出路来，这片乱地盘踞在真实与幻想之间的地带；人一脚踏进一个仿佛纯粹虚假的世界，那么斜，那么暗，那么扭曲、染色。走出来回头一望，它却躺在身后，清楚得是再明白不过的真相。这样的经历叫人宽容旁人的奇想，也叫人少一点不耐，听那些含糊其辞、半清不楚的旅人故事。向黑塔挑战过的，不止罗兰公子一个。
+在中世纪，尼古拉·列昂季那维奇·马尔科维奇我想会被叫作术士——而且永远是个三心二意、不像样的术士——不等他炼出一桩够格的魔法，就准被绑上火刑柱烧了。他的发明，就我见过的而言，无辜而简单得很。真正留住人注意的，是这个人本身，不是他的发明。博亨登场前后那段日子，他新发现的是一种墨水，于是好几个星期，马尔科维奇家的公寓每个毛孔都在滴墨。他没有实验室，没有科学器材，我想也没有什么深奥的学问。他干活的那间屋是起居室隔出的一间小方匣，够阴凄的，开着一扇装铁栏的小高窗，像牢房里那样，纸板箱堆满女人的衣裳，一架缝纫机，积灰的旧书，还有一辆破童车占去大半地方。我一直不懂那辆童车为什么在那儿，马尔科维奇家又没有孩子。尼古拉·列昂季那维奇坐在小窗底下的桌前，他最爱的姿势是椅子跷在一条腿上，就这么悬悬地摇着，对着他的瓶瓶罐罐和托盘出神。那间屋即使正午也是暗的，他时常不得不点灯。他就在那儿徘徊，乱胡子，墨水染污的手指，红圈套红圈的眼睛，自己对自己发出怪声，从他的材料里不新变出小爆炸，叫他无限受用。
+
+===Original===
+
+He did not mind interruptions, nor did he ever complain of the noise in the other room, terrific though it often was. He would be absorbed, in a trance, lost in another world, and surely amiable and harmless enough. And yet not entirely amiable. His eyes would close to little spots of dull, lifeless colour﻿—the only thing alive about him seemed to be his hands that moved and stirred as though they did not belong to his body at all, but had an independent existence of their own﻿—and his heels protruding from under his chair were like horrid little animals waiting, malevolently, on guard.
+His inventions were, of course, never successful, and he contributed, therefore, nothing to the maintenance of his household. Vera Michailovna had means of her own, and there were also the paying guests. But he suffered from no sense of distress at his impecuniosity. I discovered very quickly that Vera Michailovna kept the family purse, and one of the earliest sources of family trouble was, I fancy, his constant demands for money. Before the war he had, I believe, been drunk whenever it was possible. Because drink was difficult to obtain, and in a flood of patriotism roused by the enthusiasm of the early days of the war, he declared himself a teetotaller, and marvellously he kept his vows. This abstinence was now one of his greatest prides, and he liked to tell you about it. Nevertheless he needed money as badly as ever, and he borrowed whenever he could. One of the first things that Vera Michailovna told me was that I was on no account to open my purse to him. I was not always able to keep my promise.
+On this particular evening of Bohun’s arrival I came, by invitation, to supper. They had told me about their Englishman, and had asked me indeed to help the first awkward half-hour over the stile. It may seem strange that the British Embassy should have chosen so uncouth a host as Nicolai Leontievitch for their innocent secretaries, but it was only the more enterprising of the young men who preferred to live in a Russian family; most of them inhabited elegant flats of their own, ornamented with coloured stuffs and gaily decorated cups and bright trays from the Jews’ Market, together with English comforts and luxuries dragged all the way from London.
+
+===Chinese===
+
+他不怕人打搅，也从没抱怨过隔壁屋里的吵嚷，尽管那吵嚷时常可怕。他会出神，入定，整个人丢在另一个世界里，够和气、够无害的了。然而又不全然和气。他的眼睛会闭成两点暗淡无生气的色斑——他身上唯一活着的仿佛只剩那双手，动呀搅呀，仿佛根本不属于他的身体，自有它们独立的生命——椅子底下伸出的两只脚后跟，则像两只丑恶的小畜生，恶狠狠地候着，守着。
+他的发明自然从来没有成过，因此对家计毫无贡献。薇拉·米哈伊洛夫娜有自己的进项，再有就是房客的房钱。可他对自己不名一文毫不痛心。我很快就发现，钱袋握在薇拉·米哈伊洛夫娜手里，而家里最早的一个苦源，我想，就是他没完没了地要钱。战前，我相信他是逢喝得着必醉。后来酒难弄了，加上开战头几天的热潮激出的一股爱国心，他宣布戒了酒，而且奇迹般守住了誓。这节制如今是他最大的骄傲之一，他爱拿它对你讲。尽管如此，他要钱要得同从前一样急，逮着机会就借。薇拉·米哈伊洛夫娜最早囑咐我的一件事，就是无论如何不能为他开钱袋。我的诺言不是回回守得住。
+博亨来的这个特定的晚上，我是应邀来吃晚饭的。他们同我讲过他们那位英国人，还确实请我帮他跨过头半个钟头那道难堪的坎。英国使馆竟给天真的秘书们挑了尼古拉·列昂季那维奇这样一位粗手粗脚的主人，似乎奇怪，可也只有那些更有闯劲的年轻人愿意住进俄国人家里；多数人住自己优雅的公寓，挂着从犹太人市场海来的花布、彩绘杯和亮漆托盘，再加上从伦敦一路拖来的英式舒服和奢侈品。
+
+===Original===
+
+Moreover, Markovitch figured very slightly in the consciousness of his guests, and the rest of the flat was roomy and clean and light. It was, like most of the homes of the Russian Intelligentzia, overburdened with family history. Amazing the things that Russians will gather together and keep, one must suppose, only because they are too lethargic to do away with them. On the walls of the Markovitch dining-room all kinds of pictures were hung﻿—old family photographs yellow and dusty, old calendars, prints of ships at sea, and young men hanging over stiles, and old ladies having tea, photographs of the Kremlin and the Lavra at Kiev, copies of Ivan and his murdered son and Serov’s portrait of Chaliapine as Boris Godounov. Bookcases there were with tattered editions of Pushkin and Lermontov. The middle of the living-room was occupied with an enormous table covered by a dark red cloth, and this table was the centre of the life of the family. A large clock wheezed and groaned against the wall, and various chairs of different shapes and sizes filled up most of the remaining space. Nevertheless, although everything in the room looked old except the white and gleaming stove, Vera Michailovna spread over the place the impress of her strong and active personality. It was not a sluggish room, nor was it untidy as so many Russian rooms are. Around the table everybody sat. It seemed that at all hours of the day and night some kind of meal was in progress there; and it was almost certain that from half-past two in the afternoon until half-past two on the following morning the samovar would be found there, presiding with sleepy dignity over the whole family and caring nothing for anybody. I can smell now that especial smell of tea and radishes and salted fish, and can hear the wheeze of the clock, the hum of the samovar, Nina’s shrill laugh and Boris’s deep voice.﻿ ﻿… I owe that room a great deal. It was there that I was taken out of myself and memories that fared no better for their perpetual resurrection. That room called me back to life.
+On this evening there was to be, in honour of young Bohun, an especially fine dinner. A message had come from him that he would appear with his boxes at half-past seven.
+
+===Chinese===
+
+何况，在房客们的意识里，马尔科维奇这个人存在感极低，公寓其余部分却宽敞、干净、亮堂。它同大多数俄国知识分子的家一样，被家族史压得超重。俄国人攒下并留着的那些东西真叫人惊奇——想必只因为他们懒得扔。马尔科维奇家饭厅的墙上挂满了各式画——发黄蒙尘的家族老照片，旧年历，海上帆船和趴在栅栏上的青年、喝茶的老太太的版画，克里姆林宫和基辅洞窟修道院的照片，伊凡雷帝杀子的复制品，还有谢罗夫画的夏里亚宾饰鲍里斯·戈都诺夫的像。书架上是一堆破烂的普希金和莱蒙托夫。起居室正中是一张蒙深红布的大桌子，这张桌子是全家生活的中心。墙上一座大钟喘气叹气，各种形状大小的椅子填满了其余的空当。然而，尽管屋里除了白亮亮的炉子外样样显旧，薇拉·米哈伊洛夫娜却把她的干练泼辣印在了整个地方。这不是一间死气沉沉的屋子，也不像那么多俄国屋子那样凌乱。全家围着桌子坐。仿佛一天到晚什么时候那里都在开饭；而且几乎可以担保，从下午两点半到次日凌晨两点半，茶炊都蹲在那儿，顶着睡意威严地主宰全家，不理会任何人。我如今还闻得到那股茶、小萝卜和咸鱼的特有气味，还听得见钟的喘喘、茶炊的嗡嗡、妮娜的尖笑和鲍里斯的低嗓。……我欠那间屋子很多。正是在那里，我被从自己心里、从那些越追忆越无益的追忆里拽了出来。那间屋子把我唤回了生活。
+这天晚上，为着小博亨，要开一顿格外丰盛的晚饭。他捎来话说，七点半带着行李箱到。
+
+===Original===
+
+When I arrived Vera was busy in the kitchen, and Nina adding in her bedroom extra ribbons and laces to her costume; Boris Nicolaievitch was not present; Nicolai Leontievitch was working in his den.
+I went through to him. He did not look up as I came in. The room was darker than usual; the green shade over the lamp was tilted wickedly as though it were cocking its eye at Markovitch’s vain hopes, and there was the man himself, one cheek a ghastly green, his hair on end and his chair precariously balanced.
+I heard him say as though he repeated an incantation﻿—“*Nu Vot﻿ ﻿… Nu Vot﻿ ﻿… Nu Vot.*”
+“*Zdras te*, Nicolai Leontievitch,” I said. Then I did not disturb him but sat down on a rickety chair and waited. Ink dripped from his table on to the floor. One bottle lay on its side, the ink oozing out, other bottles stood, some filled, some half-filled, some empty.
+“Ah, ha!” he cried, and there was a little explosion; a cork spurted out and struck the ceiling; there was smoke and the crackling of glass. He turned round and faced me, a smudge of ink on one of his cheeks, and that customary nervous unhappy smile on his lips.
+“Well, how goes it?” I asked.
+“Well enough.” He touched his cheek then sucked his fingers. “I must wash. We have a guest tonight. And the news, what’s the latest?”
+He always asked me this question, having apparently the firm conviction that an Englishman must know more about the war than a man of any other nationality. But he didn’t pause for an answer﻿—“News﻿—but of course there is none. What can you expect from this Russia of ours?﻿—and the rest﻿—it’s all too far away for any of us to know anything about it﻿—only Germany’s close at hand. Yes. Remember that. You forget it sometimes in England. She’s very near indeed.﻿ ﻿… We’ve got a guest coming﻿—from the English Embassy. His name’s Boon and a funny name too. You don’t know him, do you?”
+No, I didn’t know him. I laughed. Why should he think that I always knew everybody, I who kept to myself so?
+“The English always stick together. That’s more than can be said for us Russians. We’re a rotten lot. Well, I must go and wash.”
+Then, whether by a sudden chance of light and shade, or if you like to have it, by a sudden revelation on the part of a beneficent Providence, he really did look malevolent, standing in the middle of the dirty little room, malevolent and pathetic too, like a cross, sick bird.
+
+===Chinese===
+
+我到的时候，薇拉在厨房里忙，妮娜在自己屋里往行头上一层层加缎带和花边；鲍里斯·尼古拉那维奇不在；尼古拉·列昂季那维奇在他的小窝里干活。
+我穿过去看他。我进去他没抬头。屋里比平常更暗，灯上的绿罩子歪得促狭，仿佛正睨着马尔科维奇的那些徒劳的希望，而那个人本人就在那儿，一边脸颊一片惨绿，头发根根直竖，椅子悬在半条腿上。
+我听见他像念咒似的反复念——“这个……这个……这个。”
+“您好，尼古拉·列昂季那维奇，”我说。我没搅他，在一把摇晃的破椅子上坐下等着。墨水顺着他的桌子往地板上滴。一只瓶子倒了，墨水渗出来，其余的瓶子立着，有的满，有的半满，有的空。
+“啊，哈！”他喊，接着一声小小的爆炸；一只软木塞喷射出去，打在天花板上；一阵烟，玻璃的噼啪。他转过身来对着我，一边腮帮上一道墨渍，嘴上挂着惯常的、紧张的、不幸的微笑。
+“呃，怎么样？”我问。
+“还凑合。”他摸了摸脸，又嘆嘆手指。“我得洗洗。今晚咱们有客。还有新闻，最新的？”
+他老拿这个问题问我，显然坚信英国人打仗的事必定比任何别国的人知道得多。可他不等回答——“新闻——当然没有新闻。咱们这个俄国还能指望什么？——其余的呢——离得太远，谁也闹不清——只有德国近在眼前。是。记住这个。你们在英国有时候忘了。它真的非常近。……咱们有客要来——英国使馆的。他姓布恩，也是个滑稽姓。您不认识他吧？”
+不，我不认识。我笑了。他凭什么以为我谁都认得，我这样不与人来往的人？
+“英国人总是抱团。这一点可比咱们俄国人强。咱们是一伙烂货。好，我去洗了。”
+随后，不知是光影的一下偶然，还是——随你怎么说——仁慈上苍的一下点拨，他站在那间肮脏小屋的当间，那样子真显得恶，恶而且可怜，像一只害了病的、落了难的鸟。
+
+===Original===
+
+“Vera’s got a good dinner ready. That’s one thing, Ivan Andreievitch,” he said; “and vodka﻿—a little bottle. We got it from a friend. But I don’t drink now, you know.”
+He went off and I, going into the other room, found Vera Michailovna giving last touches to the table. I sat and watched with pleasure her calm assured movements. She really was splendid, I thought, with the fine carriage of her head, her large mild eyes, her firm strong hands.
+“All ready for the guest, Vera Michailovna?” I asked.
+“Yes,” she answered, smiling at me, “I hope so. He won’t be very particular, will he, because we aren’t princes?”
+“I can’t answer for him,” I replied, smiling back at her. “But he can’t be more particular than the Hon. Charles﻿—and he was a great success.”
+The Hon. Charles was a standing legend in the family, and we always laughed when we mentioned him.
+“I don’t know”﻿—she stopped her work at the table and stood, her hand up to her brow as though she would shade her eyes from the light﻿—“I wish he wasn’t coming﻿—the new Englishman, I mean. Better perhaps as we were﻿—Nicholas﻿—” she stopped short. “Oh, I don’t know! They’re difficult times, Ivan Andreievitch.”
+The door opened and old Uncle Ivan came in. He was dressed very smartly with a clean white shirt and a black bow tie and black patent leather shoes, and his round face shone as the sun.
+“Ah, Mr. Durward,” he said, trotting forward. “Good health to you! What excellent weather we’re sharing.”
+“So we are, M. Semyonov,” I answered him. “Although it did rain most of yesterday you know. But weather of the soul perhaps you mean? In that case I’m very glad to hear that you are well.”
+“Ah﻿—of the soul?” He always spoke his words very carefully, clipping and completing them, and then standing back to look at them as though they were china ornaments arranged on a shining table. “No﻿—my soul today is not of the first rank, I’m afraid.”
+It was obvious that he was in a state of the very greatest excitement; he could not keep still, but walked up and down beside the long table, fingering the knives and forks.
+Then Nina burst in upon us in one of her frantic rages. Her tempers were famous both for their ferocity and the swiftness of their passing. In the course of them she was like some impassioned bird of brilliant plumages, tossing her feathers, fluttering behind the bars of her cage at some impertinent, teasing passerby.
+
+===Chinese===
+
+“薇拉备好了一顿好饭。这是一件，伊万·安德烈耶维奇，”他说，“还有伏特加——一小瓶。从一个朋友那儿弄的。可我如今不喝了，您知道。”
+他走了，我进了另一间屋，见薇拉·米哈伊洛夫娜正给桌子收尾。我坐着，快意地看她那从容笃定的动作。她真好，我想，头颈那么端庄，眼睛那么大而温厚，双手那么结实有力。
+“都为客人备好了，薇拉·米哈伊洛夫娜？”我问。
+“好了，”她含笑答我，“但愿好了。他不会很挑剔吧，我们又不是王公？”
+“这个我可担保不了，”我笑着回她，“可他再挑剔也挑剔不过 Honourable 的查尔斯——而他是大获全胜的。”
+ Honourable 的查尔斯是这个家里一部活的传奇，提起来我们总要笑。
+“我不知道”——她停下桌上的活计，站着，一只手抬到眉边，像要挡住灯光——“我倒盼着他别来——我是说那位新英国人。兴许还像从前那样好——就尼古拉斯——”她猛地收住。“哦，我不知道！这日子难，伊万·安德烈耶维奇。”
+门开了，伊万老舅舅进来。他穿得很精神，干净的白衬衫，黑领结，黑漆皮鞋，圆脸亮得像太阳。
+“啊，杜沃德先生，”他小步快走过来，“恭祝康健！咱们共享的天气多好。”
+“可不是嘛，谢苗诺夫先生，”我答他，“虽然您知道，昨天大半都在下雨。您指的多半是灵魂的天气？那我就很高兴听到您安好。”
+“啊——灵魂的？”他说话永远字斟句酌，把每个词裁得圆圆的、完完整整，随后退后一步端详它们，仿佛它们是摆亮桌上的一件件瓷器。“不——我的灵魂今天恐怕不算上等。”
+看得出他正处在最大的亢奋里；他安坐不下来，沿着长桌走来走去，手指拨弄着刀叉。
+随后妮娜带着她那狂怒中的一阵冲了进来。她的脾气出名，一是凶，二是来得快去得快。发作起来，她像一只羽毛华丽的热带鸟，抖着毛，隔着笼栏朝哪个冒失撩逗的路人扑腾。
+
+===Original===
+
+She stood there now in the doorway, gesticulating with her hands.
+“*Nu, Tznaiesh schto?* Michael Alexandrovitch has put me off﻿—says he is busy all night at the office. He busy all night! Don’t I know the business he’s after? And it’s the third time﻿—I won’t see him again﻿—no, I won’t. He﻿—”
+“Good evening, Nina Michailovna,” I said, smiling. She turned to me.
+“Durdles﻿—Mr. Durdles﻿—only listen. It was all arranged for tonight﻿—the *Parisian*, and then we were to come straight back﻿—”
+“But your guest﻿—” I began.
+However the torrent continued. The door opened and Boris Grogoff came in. Instantly she turned upon him.
+“There’s your fine friend!” she cried; “Michael Alexandrovitch isn’t coming. Put me off at the last moment, and it’s the third time. And I might have gone to Musikalnaya Drama. I was asked by﻿—”
+“Well, why not?” Grogoff interrupted calmly. “If he had something better to do﻿—”
+Then she turned upon him, screaming, and in a moment they were at it, tooth and nail, heaping up old scores, producing fact after fact to prove, the one to the other, false friendship, lying manners, deceitful promises, perjured records. Vera tried to interrupt, Markovitch said something, I began a remonstrance﻿—in a moment we were all at it, and the room was a whirl of noise. In the tempest it was only I who heard the door open. I turned and saw Henry Bohun standing there.
+I smile now when I think of that moment of his arrival, go fitting to the characters of the place, so appropriate a symbol of what was to come. Bohun was beautifully dressed, spotlessly neat, in a bowler hat a little to one side, a light-blue silk scarf, a dark-blue overcoat. His face wore an expression of dignified self-appreciation. It was as though he stood there breathing blessings on the house that he had sanctified by his arrival. He looked, too, with it all, such a boy that my heart was touched. And there was something good and honest about his eyes.
+He may have spoken, but certainly no one heard him in the confusion.
+I just caught Nina’s shrill voice: “Listen all of you! There you are! You hear what he says! That I told him it was to be Tuesday when, everybody knows﻿—Verotchka! Ah﻿—Verotchka! He says﻿—” Then she paused; I caught her amazed glance at the door, her gasp, a scream of stifled laughter, and behold she was gone!
+Then they all saw.
+
+===Chinese===
+
+此刻她站在门口，双手直比划。
+“喏，你知道吗？米哈伊尔·亚历山德罗维奇把我甩了——说他在公事房要忙一整夜。他忙一整夜！他忙的什么勾当我不知道？这已是第三回——我再也不见他了——不，不见了。他——”
+“晚上好，妮娜·米哈伊洛夫娜，”我含笑说。她转向我。
+“杜杜——杜杜先生——您听。本来今晚都说好了——去巴黎人剧院，完了直接回来——”
+“可你们的客人——”我开口。
+洪流却继续奔涌。门开了，鲍里斯·格罗戈夫进来。她立刻调转炮口。
+“瞧你那位好朋友！”她喊，“米哈伊尔·亚历山德罗维奇不来了。最后一刻甩了我，这是第三回。我还本可以去音乐话剧剧院的。人家请我的是——”
+“嗐，那又怎样？”格罗戈夫不动声色地打断，“他要是有更要紧的事——”
+她扑上去冲他尖叫，转眼两人就撕咬到一处，牙齿指甲齐上，翻老账，一件事实接一件事实地抛，向对方证明：假朋友、谎话连篇、骗人的许诺、发过誓的记录。薇拉想劝，马尔科维奇说了句什么，我也开口相劝——转眼我们全体都卷了进去，满屋一片声浪。风暴里只有我听见门开。我回头，看见亨利·博亨站在那儿。
+此刻想起他到达的那一幕我还要笑：它同这一家人的脾性扣得那么准，同往后的事又是一个多么合适的象征。博亨衣冠楚楚，一尘不染，圆顶帽微微歪戴，浅蓝丝围巾，深蓝大衣。脸上是一副庄重的自我欣赏。那样子仿佛他立在那里，正为他一亲芳泽——他一到便使之圣洁——的这座宅邸祝祷。可这一副气派底下，他又那么像个孩子，叫我心里一动。他眼睛里还有一点又好又诚实的东西。
+他也许开了口，可那一片乱里谁也没听见。
+我只捕到妮娜尖利的嗓音：“你们大家听着！瞧啊！听见他说什么了！说我告诉他定的是星期二，可谁都知道——薇拉奇卡！啊——薇拉奇卡！他说——”随后她顿住；我捕到她朝门口那惊愕的一瞥、她的一声抽气、一阵憋住的笑——瞧，人没了！
+随后大家都看见了。
+
+===Original===
+
+There was instant silence, a terrible pause, and then Bohun’s polite gentle voice: “Is this where Mr. Markovitch lives? I beg your pardon﻿—”
+Great awkwardness followed. It is quite an illusion to suppose that Russians are easy, affable hosts. I know of no people in the world who are so unable to put you at your ease if there is something unfortunate in the air. They have few easy social graces, and they are inclined to abandon at once a situation if it is made difficult for them. If it needs an effort to make a guest happy they leave him alone and trust to a providence in whose powers, however, they entirely disbelieve. Bohun was led to his room, his bags being carried by old Sacha, the Markovitch’s servant, and the *dvornik*.
+His bags, I remember, were very splendid, and I saw the eyes of Uncle Ivan grow large as he watched their progress. Then with a sigh he drew a chair up to the table and began eating *zakuska*, putting salt-fish and radishes and sausage on to his plate and eating them with a fork.
+“*Dyadya*, Ivan!” Vera said reproachfully. “Not yet﻿—we haven’t begun. Ivan Andreievitch, what do you think? Will he want hot water?”
+She hurried after him.
+The evening thus unfortunately begun was not happily continued. There was a blight upon us all. I did my best, but I was in considerable pain and very tired. Moreover, I was not favourably impressed with my first sight of young Bohun. He seemed to me foolish and conceited. Uncle Ivan was afraid of him. He made only one attack.
+“It was a very fruitful journey that you had, sir, I hope?”
+“I beg your pardon,” said Bohun.
+“A very fruitful journey﻿—nothing burdensome nor extravagant?”
+“Oh, all right, thanks,” Bohun answered, trying unsuccessfully to show that he was not surprised at my friend’s choice of words. But Uncle Ivan saw that he had not been successful and his lip trembled. Markovitch was silent and Boris Nicolaievitch sulked. Only once towards the end of the meal Bohun interested me.
+“I wonder,” he asked me, “whether you know a fellow called Lawrence? He travelled from England with me. A man who’s played a lot of football.”
+“Not Jerry Lawrence, the international!” I said. “Surely he can’t have come out here?” Of course it was the same. I was interested and strangely pleased. The thought of Lawrence’s square back and cheery smile was extremely agreeable just then.
+“Oh! I’m very glad,” I answered.
+
+===Chinese===
+
+霎时死静，一阵可怕的停顿，随后是博亨客气文雅的嗓音：“请问马尔科维奇先生住在这儿吗？失礼了——”
+接着是一场大尴尬。以为俄国人都是随和可亲的主人，纯属错觉。依我说，世上再没有哪个民族，在气氛不对时这样不会叫你自在。他们的社交里缺现成的圆转，局面一给他们弄难了，他们就干脆撂下。要费力气才能叫客人快活，他们就由他去，交给天意——而天意的本事，他们又全然不信。博亨被领去他的房间，行李由马尔科维奇家的老萨莎和看门人抬着。
+我记得他那几口箱子非常气派，我看见伊万舅舅望着它们抬过去，眼睛越睁越大。随后他叹口气，把椅子拖到桌边，吃起冷盘来，把咸鱼、小萝卜、香肠拨到盘里，用叉子吃着。
+“伊万舅舅！”薇拉嗔道，“还没开始呢。伊万·安德烈耶维奇，您说呢？他要热水吗？”
+她急急跟了过去。
+这样倒霉开了头的晚上，续得也不顺。我们人人头上像罩着什么。我尽了力，可我疼得厉害，又乏。再说，小博亨给我的头一眼印象并不好。我觉得他又蠢又自负。伊万舅舅怕他。只进攻了一次。
+“先生这趟旅途想必十分丰硕吧？”
+“您说什么？”博亨问。
+“十分丰硕的旅途——不累赘也不奢华？”
+“哦，还好，谢谢，”博亨答，竭力想显出对我这位朋友用词毫不惊讶，却没成功。伊万舅舅看出自己没成功，嘴唇抖了。马尔科维奇沉默，鲍里斯·尼古拉那维奇生闷气。只是快到饭末，博亨才叫我发生了一点兴趣。
+“不知道，”他问我，“您认不认识一个叫劳伦斯的家伙？他同我一路从英国来。一个踢过好多足球的人。”
+“总不会是杰里·劳伦斯，打国际赛的！”我说，“他可不该到这儿来？”当然正是他。我发生兴趣，还莫名地高兴。想着劳伦斯那方方的背和快活的笑，此刻极其受用。
+“哦！我很高兴，”我答。
+
+===Original===
+
+“I must get him to come and see me. I knew him pretty well at one time. Where’s he to be found?”
+Bohun, with an air of rather gentle surprise, as though he could not help thinking it strange that anyone should take an interest in Lawrence’s movements, told me where he was lodging.
+“And I hope you also will find your way to me sometime,” I added. “It’s an out-of-place grimy spot, I’m afraid. You might bring Lawrence round one evening.”
+Soon after that, feeling that I could do no more towards retrieving an evening definitely lost, I departed. At the last I caught Markovitch’s eye. He seemed to be watching for something. A new invention perhaps. He was certainly an unhappy man.
+
+===Chinese===
+
+“我一定叫他来看我。我一度同他相当熟。上哪儿找他？”
+博亨带着一种温和的惊讶——仿佛有人竟关心劳伦斯的行踪，他觉得不能不奇怪——把他的住址告诉了我。
+“也盼您哪天找到我那儿去，”我补一句，“那地方又偏又脏，恐怕。哪天晚上带劳伦斯一起来。”
+不久，眼看这注定了的晚上再无可挽回，我便告辞了。临走我撞见马尔科维奇的眼睛。他仿佛在守着什么。兴许又是一项新发明。他确实是个不幸福的人。
+
+### VIII / VIII
+===Original===
+
+I was to meet Jerry Lawrence sooner than I had expected. And it was in this way.
+Two days after the evening that I have just described I was driven to go and see Vera Michailovna. I was driven, partly by my curiosity, partly by my depression, and partly by my loneliness. This same loneliness was, I believe, at this time beginning to affect us all. I should be considered perhaps to be speaking with exaggeration if I were to borrow the title of one of Mrs. Oliphant’s old-fashioned and charming novels and to speak of Petrograd as already “A Beleaguered City”﻿—beleaguered, moreover, in very much the same sense as that other old city was. From the very beginning of the war Petrograd was isolated﻿—isolated not by the facts of the war, its geographical position or any of the obvious causes, but simply by the contempt and hatred with which it was regarded. From very old days it was spoken of as a German town. “If you want to know Russia don’t go to Petrograd.” “Simply a cosmopolitan town like any other.” “A smaller Berlin”﻿—and so on, and so on. This sense of outside contempt influenced its own attitude to the world. It was always at war with Moscow. It showed you when you first arrived its Nevski, its ordered squares, its official buildings, as though it would say: “I suppose you will take the same view as the rest. If you don’t wish to look any deeper here you are. I’m not going to help you.”
+As the war developed it lost whatever gaiety and humour it had. After the fall of Warsaw the attitude of the Russian people in general became fatalistic. Much nonsense was talked in the foreign press about “Russia coming back again and again.” “Russia, the harder she was pressed the harder she resisted,” and the ghost of Napoleon retreating from Moscow was presented to every home in Europe; but the plain truth was that, after Warsaw, the temper of the people changed. Things were going wrong once more as they had always gone wrong in Russian history, and as they always would go wrong. Then followed bewilderment. What to do? Whose fault was it all? Shall we blame our blood or our rulers? Our rulers, certainly, as we always, with justice, have blamed them﻿—our blood, too, perhaps. From the fall of Warsaw, in spite of momentary flashes of splendour and courage, the Russians were a blindfolded, naked people, fighting a nation fully armed.
+
+===Chinese===
+
+我比预想的更早见到了杰里·劳伦斯（Jerry Lawrence）。事情是这样的。
+我刚描述过的那个晚上之后两天，我忍不住要去见薇拉·米哈伊洛夫娜。驱使我去的一部分是好奇，一部分是沮丧，还有一部分是孤独。我相信，正是这种孤独感，在当时开始攫住我们每一个人。倘若我借奥利芬特夫人某部旧派而迷人的小说的书名，说彼得格勒已经是一座“被围之城”——而且被围的意味，同那座古城几乎如出一辙——人们大概要说我夸大其词了。从战争一开始，彼得格勒就是孤立的——它的孤立并非由于战事本身、地理位置或任何显而易见的原因，而仅仅由于外人对它的蔑视与憎恶。很早以前，它就被说成是一座德国城市。“想了解俄国，就别去彼得格勒。”“不过是个同别处无二的世界性都会。”“一座小一号的柏林”——如此等等，不一而足。这种遭人轻蔑的感觉，也影响了它自己对世界的态度。它永远在同莫斯科交战。你初来乍到，它把涅夫斯基大街、齐整的广场、气派的官署大厦指给你看，仿佛在说：“我想你也会随大流这么看。你若不肯往深处看，那就请便。我是不会帮你的。”
+随着战争推移，它把仅有的那点欢乐和幽默也丢掉了。华沙陷落之后，俄国百姓的心态普遍变得听天由命。外国报刊上充斥着“俄国一次又一次卷土重来”之类的胡话，“俄国受压越重，反抗越强”，拿破仑兵败莫斯科的幽灵被送进了欧洲千家万户；可是明摆着的事实是：华沙之后，人心变了。事情又在出岔子，正如俄国历史上事情总在出岔子，往后也永远会出岔子。接着来的是惶惑。怎么办？这一切是谁的过错？该怪我们的血统，还是怪我们的统治者？当然是怪统治者，我们一向这样怪，而且怪得有理——或许血统也要怪上一份。自华沙陷落以后，纵然偶有壮烈与英勇的闪光，俄国人始终是一个蒙着眼、赤着身的民族，在同全副武装的敌国作战。
+
+===Original===
+
+Now, Europe was vast continents away, and only Germany, that old Germany whose soul was hateful, whose practical spirit was terribly admirable, was close at hand. The Russian people turned hither and thither, first to its Czar, then to its generals, then to its democratic spirit, then to its idealism﻿—and there was no hope anywhere. They appealed for Liberty. In the autumn of 1916 a great prayer from the whole country went up that the bandage might be taken from its eyes, and soon, lest when the light did at last come the eyes should be so unused to it that they should see nothing. Nicholas had his opportunity﻿—the greatest opportunity perhaps ever offered to man. He refused it. From that moment the easiest way was closed, and only a most perilous rocky path remained.
+With every week of that winter of 1916, Petrograd stepped deeper and deeper into the darkness. Its strangeness grew and grew upon me as the days filed through. I wondered whether my illness and the troubles of the preceding year made me see everything at an impossible angle﻿—or it was perhaps my isolated lodging, my crumbling rooms, with the grey expanse of sea and sky in front of them that was responsible. Whatever it was, Petrograd soon came to be to me a place with a most terrible secret life of its own.
+There is an old poem of Pushkin’s that Alexandre Benois has most marvellously illustrated, which has for its theme the rising of the river Neva in November 1824. On that occasion the splendid animal devoured the town, and in Pushkin’s poem you feel the devastating power of the beast, and in Benois’ pictures you can see it licking its lips as it swallowed down pillars and bridges and streets and squares with poor little fragments of humanity clutching and crying and fruitlessly appealing.
+This poem only emphasised for me the suspicion that I had originally had, that the great river and the marshy swamp around it despised contemptuously the buildings that man had raised beside and upon it, and that even the buildings in their turn despised the human beings who thronged them. It could only be some sense of this kind that could make one so repeatedly conscious that one’s feet were treading ancient ground.
+
+===Chinese===
+
+如今，欧洲远隔重重大陆，近在眼前的只有德国——那个旧日的德国，灵魂可惜可恨，务实精神却又令人叹服得可怕。俄国人民东张西望，先求沙皇，再求将军们，又求自己的民主精神，再求自己的理想主义——处处皆无指望。他们祈求自由。1916年秋，全国上下发出一声宏大的祷告：愿蒙眼的布带早日取下，而且要快，免得光明终于降临时，那双眼睛久不惯光，反而什么也看不见了。尼古拉有过他的机会——那也许是上天给过一个人的最大的机会。他拒绝了。从那一刻起，最省力的路关闭了，只剩一条凶险万状的乱石小径。
+随着1916年那个冬天一周一周过去，彼得格勒一步步陷进更深的黑暗。日子一天天流走，它的怪异在我心头越积越沉。我不知道，是我前一年的病和种种变故叫我戴上了歪斜的镜片看一切——还是该怪我那离群索居的寓所、那几间破败的屋子，和屋前灰蒙蒙的一片海天。不管是什么缘故，彼得格勒很快就在我心里成了一个自有其可怕隐秘生命的地方。
+普希金有一首旧诗，写的是1824年11月涅瓦河的暴涨，亚历山大·贝努瓦为它作过精妙绝伦的插图。那一次，这头华美的巨兽吞掉了全城。在普希金的诗里，你能感到这野兽摧枯拉朽的伟力；在贝努瓦的画里，你能看见它舔着嘴唇，把廊柱、桥梁、街道、广场，连同那些攀附着、哭喊着、徒然哀求着的可怜的人类碎屑，一股脑儿吞下肚去。
+这首诗只是坐实了我心底原先的疑心：那条大河和它四周泥泞的沼泽，正冷眼睥睨着人在它身旁、在它身上建起的屋宇；而那些屋宇转过来又睥睨着其中熙攘的人群。惟其有这种感觉，人才会一次又一次地意识到，脚下踩的是太古的土地。
+
+===Original===
+
+The town, raised all of a piece by Peter the Great, could claim no ancient history at all; but through every stick and stone that had been laid there stirred the spirit and soul of the ground, so that out of one of the sluggish canals one might expect at any moment to see the horrid and scaly head of some palaeolithic monster with dead and greedy eyes slowly push its way up that it might gaze at the little black hurrying atoms as they crossed and recrossed the grey bridge. There are many places in Petrograd where life is utterly dead; where some building, half-completed, has fallen into red and green decay; where the water lies still under iridescent scum and thick clotted reeds seem to stand at bay, concealing in their depths some terrible monster.
+At such a spot I have often fancied that the eyes of countless inhabitants of that earlier world are watching me, and that not far away the waters of Neva are gathering, gathering, gathering their mighty momentum for some instant, when, with a great heave and swell, they will toss the whole fabric of brick and mortar from their shoulders, flood the streets and squares, and then sink tranquilly back into great sheets of unruffled waters marked only with reeds and the sharp cry of some travelling bird.
+All this may be fantastic enough, I only know that it was sufficiently real to me during that winter of 1916 to be ever at the back of my mind; and I believe that some sense of that kind had in all sober reality something to do with that strange weight of uneasy anticipation that we all of us, yes, the most unimaginative amongst us, felt at this time.
+Upon this afternoon when I went to pay my call on Vera Michailovna, the real snow began to fall. We had had the false preliminary attempt a fortnight before; now in the quiet persistent determination, the solid soft resilience beneath one’s feet, and the patient aquiescence of roofs and bridges and cobbles one knew that the real winter had come. Already, although it was only four o’clock in the afternoon, there was darkness, with the strange almost metallic glow as of the light from an inverted looking-glass that snow makes upon the air.
+
+===Chinese===
+
+这座城是彼得大帝一锤定音、平地建起的，本说不上什么古老的历史；可是铺在那里的每一根木、每一块石之间，都悸动着这片土地的精魄，于是你会觉得，说不定哪一刻，哪条死水运河里就会慢慢拱出一颗洪荒怪兽的脑袋，鳞甲森然，一双死沉沉的贪婪眼睛，好教它瞧一瞧那些小黑点般匆匆的人影，如何在灰桥上来来去去。彼得格勒有许多地方，生命死得透透的：某座半途而废的建筑，烂得红一片绿一片；水面在虹彩的浮沫下纹丝不动，浓稠纠结的芦苇像在负隅而立，深处藏着什么可怕的怪物。在这样的地方，我常常恍然觉得，那个太古世界无数生灵的眼睛正望着我；不远处的涅瓦河水，正在聚积，聚积，再聚积它磅礴的势头，只等某个瞬息，猛然一掀一涨，把整座砖石营构从肩头抖落，灌满街道和广场，然后静静退回成一大幅波澜不惊的水面，水上只余芦苇，和某只过路水鸟的一声尖唳。
+这一切也许够荒唐的了。我只知道，在1916年那个冬天，这一切对我真实得很，无时无刻不伏在我心底；而且我相信，某种这样的预感，的的确确同我们人人——是的，连我们当中最无想象力的人——此时都感到的那阵莫名而不安的重压，有些干系。
+就在我登门拜访薇拉·米哈伊洛夫娜的这个下午，真正的雪落了下来。半个月前有过一场虚晃一招的预演；而此刻，从那安静而不屈不挠的劲儿里，从脚下厚实松软的弹性里，从屋顶、桥梁、石板路那默默的顺从里，你知道，真正的冬天来了。虽然才下午四点，天已经黑了，空气里浮着雪带来的那种奇异的、近乎金属的光泽，像一面倒扣的镜子映出的光。
+
+===Original===
+
+I had not far to go, but the long stretch of the Ekateringofsky Canal was black and gloomy and desolate, repeating here and there the pale yellow reflection of some lamp, but for the most part dim and dead, with the hulks of barges lying like sleeping monsters on its surface. As I turned into Anglisky Prospect I found stretched like a black dado, far down the street, against the wall, a queue of waiting women. They would be there until the early morning, many of them, and it was possible that then the bread would not be sufficient. And this not from any real lack, but simply from the mistakes of a bungling, peculating Government. No wonder that one’s heart was heavy.
+I found Vera Michailovna to my relief alone. When Sacha brought me into the room she was doing what I think I had never seen her do before, sitting unoccupied, her eyes staring in front of her, her hands folded on her lap.
+“I don’t believe that I’ve ever caught you idle before, Vera Michailovna,” I said.
+“Oh, I’m glad you’ve come!” She caught my hand with an eagerness very different from her usual calm, quiet greeting. “Sit down. It’s an extraordinary thing. At that very moment I was wishing for you.”
+“What is it I can do for you?” I asked. “You know that I would do anything for you.”
+“Yes, I know that you would. But﻿—well. You can’t help me because I don’t know what’s the matter with me.”
+“That’s very unlike you,” I said.
+“Yes, I know it is﻿—and perhaps that’s why I am frightened. It’s so vague; and you know I long ago determined that if I couldn’t define a trouble and have it there in front of me, so that I could strangle it﻿—why I wouldn’t bother about it. But those things are so easy to say.”
+She got up and began to walk up and down the room. That again was utterly unlike her, and altogether I seemed to be seeing, this afternoon, some quite new Vera Michailovna, someone more intimate, more personal, more appealing. I realised suddenly that she had never before, at any period of our friendship, asked for my help﻿—not even for my sympathy. She was so strong and reliant and independent, cared so little for the opinion of others, and shut down so closely upon herself her private life, that I could not have imagined her asking help from anyone. And of the two of us, she was the man, the strong determined soul, the brave and self-reliant character.
+
+===Chinese===
+
+路并不远，可叶卡捷琳戈夫斯基运河那一长段又黑又暗又荒凉，河面这儿那儿映出几点昏黄的灯影，其余大半昏沉死寂，驳船的笨躯像睡熟的怪兽一样浮在水上。拐上英国大街时，我看见沿墙根朝街的深处远远排开一条黑色的横带——一队等候的女人。她们中许多人要一直站到后半夜，而到那时面包还可能不够分。这并非因为真的缺粮，只因为一个笨拙无能、贪贿成风的政府把事情办砸了。难怪人心里沉甸甸的。
+让我松一口气的是，薇拉·米哈伊洛夫娜独自在家。萨莎领我进屋时，她正做着一件事，我想我从没见她做过：无所事事地坐着，两眼直勾勾望着前方，双手交叠在膝上。
+“我看我从没撞见过你闲着，薇拉·米哈伊洛夫娜。”我说。
+“啊，你来了我真高兴！”她一把抓住我的手，那份急切，同她平日安静从容的招呼判若两人。“坐吧。真是奇怪。就在方才那一刻，我正盼着你来呢。”
+“我能为你做点什么呢？”我问。“你知道，为你我什么都肯做。”
+“是的，我知道你肯。可是——唉。你帮不上我，因为我自己也不知道我这是怎么了。”
+“这可太不像你了。”我说。
+“是的，我知道不像——也许正因如此我才害怕。这事这么含糊；你知道，我早就拿定了主意，凡是一个说不清、道不明、摆不到眼前、没法掐死的烦恼，我就不为它费神。可这种话，说起来终究容易。”
+她站起身，在屋里来回踱步。这也不像她。总而言之，这天下午我仿佛见到了一个全然陌生的薇拉·米哈伊洛夫娜，一个更亲近、更有血肉、更打动人的人。我猛然醒悟：在我们相交的这些年月里，她从没求过我帮忙——连一句同情也没讨过。她是那样坚强、自恃、独立，那样不在乎旁人的看法，把自己的私生活捂得那样严实，我根本无法想象她会向任何人开口求助。我们两个之间，她才是男人，才是那个坚强果决的灵魂，那个勇敢自立的角色。
+
+===Original===
+
+It seemed to me ludicrous that she should ask for my help. Nevertheless I was greatly touched.
+“I would do anything for you,” I said.
+She turned to me, a splendid figure, her head, with its crown of black hair, lifted, her hands on her hips, her eyes gravely regarding me.
+“There are three things,” she said, “perhaps all of them nothing.﻿ ﻿… And yet all of them disturbing. First my husband. He’s beginning to drink again.”
+“Drink?” I said; “where can he get it from?”
+“I don’t know. I must discover. But it isn’t the actual drinking. Everyone in our country drinks if he can. Only what has made my husband break his resolve? He was so proud of it. You know how proud he was. And he lies about it. He says he is not drinking. He never used to lie about anything. That was not one of his faults.”
+“Perhaps his inventions,” I suggested.
+“Pouf! His inventions! You know better than that, Ivan Andreievitch. No, no. It is something.﻿ ﻿… He’s not himself. Well, then, secondly, there’s Nina. The other night did you notice anything?”
+“Only that she lost her temper. But she’s always doing that.”
+“No, it’s more than that. She’s unhappy, and I don’t like the life she’s leading. Always out at cinematographs and theatres and restaurants, and with a lot of boys who mean no harm, I know﻿—but they’re idiotic, they’re no good.﻿ ﻿… Now, when the war’s like this and the suffering.﻿ ﻿… To be always at the cinematograph! But I’ve lost my authority over her, Ivan Andreievitch. She doesn’t care any longer what I say to her. Once, and not so long ago, I meant so much to her. She’s changed, she’s harder, more careless, more selfish. You know, Ivan Andreievitch, that Nina’s simply everything to me. I don’t talk about myself, do I? but at least I can say that since﻿—oh, many, many years, she’s been the whole world and more than the whole world to me. Our mother and father were killed in a railway accident coming up from Odessa when Nina was very small, and since then Nina’s been mine﻿—all mine!”
+She said that word with sudden passion, flinging it at me with a fierce gesture of her hands. “Do you know what it is to want that something should belong to you, belong entirely to you, and to no one else? I’ve been too proud to say, but I’ve wanted that terribly all my life. I haven’t had children, although I prayed for them, and perhaps now it is as well. But Nina!
+
+===Chinese===
+
+她竟然向我求助，我觉得近乎可笑。可我还是深深感动了。
+“为你我什么都肯做。”我说。
+她朝我转过身来，仪态堂堂，戴着一头黑发的头颅高高扬起，双手叉腰，目光沉静地打量着我。
+“有三件事，”她说，“也许全都不算什么。……可又全都叫人心神不宁。第一件，是我丈夫。他又开始喝酒了。”
+“喝酒？”我说；“他能从哪儿弄到酒？”
+“我不知道。我得查出来。可毛病不在喝酒本身。在我们国家，谁弄得到酒谁就喝。可是什么叫他破了戒？他从前多么以此为豪。你知道他多么看重这个。他还撒谎。他说他没喝。他从前是从不撒谎的。撒谎可不在他的毛病之列。”
+“也许是为他那些发明。”我试着说。
+“呸！他的发明！这你还不明白吗，伊万·安德烈耶维奇。不，不对。是别的什么。……他不对劲了。那么，第二件，是妮娜。前几天晚上，你察觉到什么了吗？”
+“只察觉她发了脾气。可她老是这样。”
+“不，不止这个。她不快活，我不喜欢她眼下过的日子。老是往外跑，看电影、上戏园子、下馆子，同一帮小伙子混——我知道他们没有坏心——可他们蠢，没出息。……如今战争打成这样，生灵涂炭。……还整天泡在电影院里！可我对她已经没有管束的力量了，伊万·安德烈耶维奇。我对她说什么，她再也不放在心上。就在不久之前，我在她心里还那么有分量。她变了，变硬了，更漫不经心，更自私了。你知道的，伊万·安德烈耶维奇，妮娜就是我的全部。我从不谈自己，对不对？可至少我可以说，从——哦，许多许多年前起，她就是我的整个世界，比整个世界还要多。我们的母亲和父亲从敖德萨北上的路上死于火车失事，那时妮娜还很小，从那以后，妮娜就是我一个人的——全是我一个人的！”
+她说出“一个人”这几个字时忽然满腔激愤，双手猛地一挥，像把它掷到我脸上。“你可知道，盼望一样东西属于你，完完全全属于你，不属于任何别人，是什么滋味？我一直骄傲得不肯说，可我一辈子都在苦苦盼望这个。我没有生过孩子，虽然我祈求过，如今看来或许倒也是好事。可是妮娜！”
+
+===Original===
+
+She’s known she was mine, and, until now, she’s loved to know it. But now she’s escaping from me, and she knows that too, and is ashamed. I think I could bear anything but that sense that she herself has that she’s being wrong﻿—I hate her to be ashamed.”
+“Perhaps,” I suggested, “it’s time that she went out into the world now and worked. There are a thousand things that a woman can do.”
+“No﻿—not Nina. I’ve spoilt her, perhaps; I don’t know. I always liked to feel that she needed my help. I didn’t want to make her too self-reliant. That was wrong of me, and I shall be punished for it.”
+“Speak to her,” I said. “She loves you so much that one word from you to her will be enough.”
+“No,” Vera Michailovna said slowly. “It won’t be enough now. A year ago, yes. But now she’s escaping as fast as she can.”
+“Perhaps she’s in love with someone,” I suggested.
+“No. I should have seen at once if it had been that. I would rather it were that. I think she would come back to me then. No, I suppose that this had to happen. I was foolish to think that it would not. But it leaves one alone﻿—it﻿—”
+She pulled herself up at that, regarding me with sudden shyness, as though she would forbid me to hint that she had shown the slightest emotion, or made in any way an appeal for pity.
+I was silent, then I said:
+“And the third thing, Vera Michailovna?”
+“Uncle Alexei is coming back.” That startled me. I felt my heart give one frantic leap.
+“Alexei Petrovitch!” I cried. “When? How soon?”
+“I don’t know. I’ve had a letter.” She felt in her dress, found the letter and read it through. “Soon, perhaps. He’s leaving the Front for good. He’s disgusted with it all, he says. He’s going to take up his Petrograd practice again.”
+“Will he live with you?”
+“No. God forbid!”
+She felt then, perhaps, that her cry had revealed more than she intended, because she smiled and, trying to speak lightly, said:
+“No. We’re old enemies, my uncle and I. We don’t get on. He thinks me sentimental, I think him﻿—but never mind what I think him. He has a bad effect on my husband.”
+“A bad effect?” I repeated.
+“Yes. He irritates him. He laughs at his inventions, you know.”
+I nodded my head. Yes, with my earlier experience of him I could understand that he would do that.
+“He’s a cynical, embittered man,” I said. “He believes in nothing and in nobody.
+
+===Chinese===
+
+“她知道自己是我的人，而且直到如今，她一直乐于知道这一点。可现在她在从我身边逃走，她自己心里也明白，还为此羞愧。我想我什么都受得了，唯独受不了她心里那种做错了事的自我感觉——我恨她羞愧。”
+“也许，”我提议道，“如今正是她走进社会去工作的时候。女人能做的事有千千万。”
+“不——妮娜不行。也许是我惯坏了她；我不知道。我一向喜欢觉得她需要我的帮助。我不想让她太自立足。这是我的错处，我会为此受罚的。”
+“跟她谈谈，”我说。“她那样爱你，你一句话就够了。”
+“不，”薇拉·米哈伊洛夫娜慢慢地说。“现在一句话不够了。一年前也许够。可现在她正在拼命从我身边逃走。”
+“也许她爱上什么人了。”我试着说。
+“不是。若是那样，我一眼就能看出来。我倒宁愿是那样。我想，若真是那样，她还会回到我身边来。不，我看这是注定要来的。我从前以为它不会来，真是傻。可这叫人孤单——它——”
+说到这里她猛然收住，带着突然的羞怯望着我，仿佛不许我暗示她流露过一丝感情，或是发过半点乞怜之声。
+我沉默了，然后说：“那么第三件事呢，薇拉·米哈伊洛夫娜？”
+“阿列克谢舅舅要回来了。”
+这话吓了我一跳。我感到心口猛地一颤。
+“阿列克谢·彼得罗维奇！”我叫道。“什么时候？多快？”
+“不知道。我收到一封信。”她在衣袋里摸索，找出信来从头到尾念了一遍。“也许快了。他这次要永远离开前线。他说他对这一切都厌透了。他打算重操彼得格勒的旧业。”
+“他会住到你们家来吗？”
+“不。千万别！”
+也许这时她觉得自己的叫喊泄露了过多的心事，于是她笑了笑，故意装出轻描淡写的口气说：
+“不。我们是老对头了，我这位舅舅和我。我们合不来。他嫌我多愁善感，我嫌他——算了，别管我嫌他什么。他对我丈夫影响不好。”
+“影响不好？”我重复道。
+“是的。他招他烦。你不知道吗，他笑话他的那些发明。”
+我点了点头。是啊，凭我早先同他打过的交道，我完全能想见他会干出这种事来。
+“他是个玩世不恭、满腔怨毒的人，”我说。“他什么都不信，谁也不信。”
+
+===Original===
+
+And yet he has his fine side﻿—”
+“No, he has no fine side,” she interrupted me fiercely. “None. He is a bad man. I’ve known him all my life, and I’m not to be deceived.”
+Then in a softer, quieter tone she continued:
+“But tell me, Ivan Andreievitch. I’ve wanted before to ask you. You were with him on the Front last year. We have heard that he had a great love affair there, and that the Sister whom he loved was killed. Is that true?”
+“Yes,” I said, “that is true.”
+“Was he very much in love with her?”
+“I believe terribly.”
+“And it hurt him deeply when she was killed?”
+“Desperately deeply.”
+“But what kind of woman was she? What type? It’s so strange to me. Uncle Alexei﻿ ﻿… with his love affairs!”
+I looked up, smiling. “She was your very opposite, Vera Michailovna, in everything. Like a child﻿—with no knowledge, no experience, no self-reliance﻿—nothing. She was wonderful in her ignorance and bravery. We all thought her wonderful.”
+“And she loved *him*?”
+“Yes﻿—she loved him.”
+“How strange! Perhaps there is some good in him somewhere. But to us at any rate he always brings trouble. This affair may have changed him. They say he is very different. Worse perhaps﻿—”
+She broke out then into a cry:
+“I want to get away, Ivan Andreievitch! To get away, to escape, to leave Russia and everything in it behind me! To escape!”
+It was just then that Sacha knocked on the door. She came in to say that there was an Englishman in the hall inquiring for the other Englishman who had come yesterday, that he wanted to know when he would be back.
+“Perhaps I can help,” I said. I went out into the hall and there I found Jerry Lawrence.
+He stood there in the dusk of the little hall looking as resolute and unconcerned as an Englishman, in a strange and uncertain world, is expected to look. Not that he ever considered the attitudes fitting to adopt on certain occasions. He would tell you, if you inquired, that “he couldn’t stand those fellows who looked into every glass they passed.” His brow wore now a simple and innocent frown like that of a healthy baby presented for the first time with a strange and alarming rattle. It was only later that I was to arrive at some faint conception of Lawrence’s marvellous acceptance of anything that might happen to turn up. Vice, cruelty, unsuspected beauty, terror, remorse, hatred, and ignorance﻿—he accepted them all once they were there in front of him.
+
+===Chinese===
+
+“不过他也有他高贵的一面——”
+“不，他没有什么高贵的一面，”她激烈地打断我。“没有。他是个坏人。我认识他一辈子了，骗不了我。”
+随后她换上一种柔和些、安静些的声调，接着说：
+“可是告诉我，伊万·安德烈耶维奇。这话我早就想问你了。去年你在前线同他在一起。我们听说他在那边有过一场轰轰烈烈的恋爱，他爱的那位女护士后来死了。是真的吗？”
+“是的，”我说，“是真的。”
+“他很爱她吗？”
+“我想是爱极了。”
+“她死的时候，他伤得很深吧？”
+“深得没法说。”
+“可她是个怎样的女人？哪一类人？我真想不透。阿列克谢舅舅……居然会谈恋爱！”
+我抬起头，笑了。“她同你恰恰相反，薇拉·米哈伊洛夫娜，样样相反。像个孩子——没有见识，没有阅历，一点也不自立——什么都没有。她那份天真与勇敢真是了不起。我们个个都觉得她了不起。”
+“她居然爱他？”
+“是——她爱他。”
+“多奇怪！也许他心里到底还藏着几分好的。可不管怎么说，他带给我们的总是麻烦。这件事也许改变了他。人们说他大不一样了。也许更糟了——”
+说到这里，她忽然脱口喊道：
+“我想走，伊万·安德烈耶维奇！想走，想逃，想把俄罗斯和俄罗斯的一切都丢在身后！想逃！”
+正在这时，萨莎敲了敲门。她进来说，大厅里有位英国人，来找昨天来的那位英国人，想知道他什么时候回来。
+“也许我能帮上忙。”我说。我出去走进大厅，就在那儿见到了杰里·劳伦斯。
+他站在小门厅的暮色里，那副坚决而满不在乎的神情，正是一个英国人身处陌生莫测的世界时应有的神情。倒不是说他惯于斟酌什么场合该端什么架子。你若问起，他会告诉你，他“看不惯那种路过一面镜子就要照一照的家伙”。此刻他眉头上挂着一道简单天真的皱痕，像一个健康的婴儿头一回见到一只古怪吓人的拨浪鼓。要到后来，我才对劳伦斯那种凡事来了便照单全收的惊人本领有了些微的领会。邪恶、残忍、料想不到的美、恐怖、悔恨、仇恨、愚昧——只要真摆到了他眼前，他一概接受。
+
+===Original===
+
+He sometimes, as I shall on a later occasion, show, allowed himself a free expression of his views in the company of those whom he could trust, but they were never the views of a suspicious or a disappointed man. It was not that he had great faith in human nature. He had, I think, very little. Nor was he without curiosity﻿—far from it. But once a thing was really there he wasted no time over exclamations as to the horror or beauty or abomination of its actual presence. There was as he once explained to me, “precious little time to waste.” Those who thought him a dull, silent fellow﻿—and they were many﻿—made of course an almost ludicrous mistake, but most people in life are, I take it, too deeply occupied with their own personal history to do more than estimate at its surface value the appearance of others﻿ ﻿… but after all such a dispensation makes, in all probability for the general happiness.﻿ ﻿…
+On this present occasion Jerry Lawrence stood there exactly as I had seen him stand many times on the football field waiting for the referee’s whistle, his thick short body held together, his mouth shut and his eyes on guard. He did not at first recognise me.
+“You’ve forgotten me,” I said.
+“I beg your pardon,” he answered in his husky good-natured voice, like the rumble of an amiable bulldog.
+“My name is Durward,” I said, holding out my hand. “And years ago we had a mutual friend in Olva Dune.”
+That pleased him. He gripped my hand very heartily and smiled a big ugly smile. “Why, yes,” he said. “Of course. How are you? Feeling fit? Damned long ago all that, isn’t it? Hope you’re really fit?”
+“Oh, I’m all right,” I answered. “I was never a Hercules, you know. I heard that you were here from Bohun. I was going to write to you. But it’s excellent that we should meet like this.”
+“I was after young Bohun,” he explained. “But it’s pleasant to find there’s another fellow in the town one knows. I’ve been a bit at sea these two days. To tell you the truth I never wanted to come.” I heard a rumble in his throat that sounded like “silly blighters.”
+“Come in,” I said. “You must meet Madame Markovitch with whom Bohun is staying﻿—and then wait a bit. He won’t be long, I expect.”
+The idea of this seemed to fill Jerry with alarm. He turned back toward the door. “Oh! I don’t think﻿ ﻿… she won’t want﻿ ﻿… better another time﻿ ﻿…” his mouth was filled with indistinct rumblings.
+
+===Chinese===
+
+在信得过的人中间，他有时也放言无忌地大发议论——这一点容我以后再细讲——可那从来不是一个多疑者或失意者的议论。这倒不是说他对人性的信心有多深。我想，他的信心很浅。他也并非没有好奇心——远非如此。可是一旦事情真的到了眼前，他就绝不再浪费工夫，去惊叹它实际呈现的可怖、美丽或可憎。正如他有一次对我解释的：“工夫金贵得很，浪费不起。”那些把他当作乏味寡言之辈的人——这种人很多——自然是大错特错，错得近乎可笑。不过我想，世上大多数人，都太埋头于自己那本个人的历史，对旁人的相貌至多照着表面估个价而已……但说到底，这样的安排，多半倒成全了众人的安乐。……
+这时，杰里·劳伦斯站在那儿，那姿态同我从前在足球场上多次见过的一模一样——等着裁判开球的哨声：敦实矮壮的身子收得紧紧的，闭着嘴，眼睛放哨。他起初没有认出我。
+“你把我忘了。”我说。
+“对不住，”他用他那沙哑而和善的嗓音答道，像一条好脾气的斗牛犬的低吼。
+“我姓德沃德，”我伸出手去说。“多年前咱们有过一位共同的朋友，奥尔瓦·杜恩。”
+这话叫他高兴了。他热热乎乎地攥住我的手，咧开一个大大的、不算好看的笑。“哎呀，是啊，”他说。“当然记得。你好吗？身子骨硬朗吗？那都是老早以前的事了，是不是？希望你真的硬朗？”
+“哦，我还好，”我答道。“你知道，我从来当不成赫拉克勒斯。我是从博亨那儿听说你来了。我正要给你写信呢。不过咱们这样碰上了，再好没有。”
+“我是来找小博亨的，”他解释道。“不过在这城里又碰见一个熟人，也挺美。这两天我有点儿两眼一抹黑。跟你说实话，我压根儿就不想来。”我听见他喉咙里咕哝了一团含混的声音，像是“一群蠢货”。
+“进来吧，”我说。“你得见见博亨借住的那家的马尔科维奇夫人——然后等一等。我想他去不了多久。”
+这个主意似乎把杰里吓了一跳。他转身又朝门口退。“哦！我看……她不会愿意……还是改天吧……”他嘴里含混地咕哝个不停。
+
+===Original===
+
+“Nonsense.” I caught his arm. “She is delightful. You must make yourself at home here. They’ll be only too glad.”
+“Does she speak English?” he asked.
+“No,” I answered. “But that’s all right.”
+He backed again towards the door.
+“My Russian’s so slow,” he said. “Never been here since I was a kid. I’d rather not, really﻿—”
+However, I dragged him in and introduced him. I had quite a fatherly desire, as I watched him, that “he should make good.” But I’m afraid that that first interview was not a great success. Vera Michailovna was strange that afternoon, excited and disturbed as I had never known her, and I could see that it was only with the greatest difficulty that she could bring herself to think about Jerry at all.
+And Jerry himself was so unresponsive that I could have beaten him. Why, you’re duller than you used to be, I thought to myself, and wondered how I could have suspected, in those days, subtle depths and mysterious comprehensions. Vera Michailovna asked him questions about France and London but, quite obviously, did not listen to his answers.
+After ten minutes he pulled himself up slowly from his chair:
+“Well, I must be going,” he said. “Tell young Bohun I shall be waiting for him tonight﻿—7:30﻿—Astoria﻿—” He turned to Vera Michailovna to say goodbye, and then, suddenly, as she rose and their eyes met, they seemed to strike some unexpected chord of sympathy. It took both of them, I think, by surprise; for quite a moment they stared at one another.
+“Please come whenever you want to see your friend,” she said, “we shall be delighted.”
+“Thank you,” he answered simply, and went.
+When he had gone she said to me:
+“I like that man. One could trust him.”
+“Yes, one could,” I answered her.
+
+===Chinese===
+
+“胡说。”我一把抓住他的胳膊。“她这人再可爱不过。你只管把这儿当自己家。他们会非常高兴的。”
+“她说英语吗？”他问。
+“不说，”我答。“不过没关系。”
+他又朝门口退。
+“我的俄语太迟钝，”他说。“打小时候来过一回，就再没来过。我真的宁可不——”
+但我还是把他拽了进去，引见了一番。我望着他，心里真怀着几分父辈的期望，盼他“能拿出个样子来”。可惜我恐怕，这头一面的成绩不算漂亮。那天下午薇拉·米哈伊洛夫娜神情反常，激动不安得我从未见过，我看得出，她要费天大的劲儿，才能勉强把心思挪到杰里身上来。
+而杰里自己又那样叫人搭不上话，简直让我想揍他。哎呀，你比从前更乏味了，我暗自想道，一面纳闷，当年我怎么会疑心他有什么幽深的城府、什么神秘的洞见。薇拉·米哈伊洛夫娜问了他些法国和伦敦的情形，可是明摆着，并不听他回答。
+十分钟后，他慢腾腾地从椅子里撑起身来。
+“呃，我该走了，”他说。“告诉小博亨，我今晚等他——7:30——阿斯托利亚——”他转向薇拉·米哈伊洛夫娜道别。就在她站起身来、两人目光相接的一刹那，他们之间仿佛拨响了一根意想不到的同情之弦。我想，他们两个都吃了一惊；两人竟怔怔地对望了好一会儿。
+“你想见你朋友的时候，请随时来，”她说，“我们都非常高兴。”
+“谢谢你，”他简单地答了一句，走了。
+他走之后，她对我说：
+“我喜欢这个人。可以信得过他。”
+“是的，可以信得过。”我回答她。
+
+### IX / 九
+===Original===
+
+I must return now to young Henry Bohun. I would like to arouse your sympathy for him, but sympathy’s a dangerous medicine for the young, who are only too ready, so far as their self-confidence goes, to take a mile if you give them an inch. But with Bohun it was simply a case of re-delivering, piece by piece, the mile that he had had no possible right to imagine in his possession, and at the end of his relinquishment he was as naked and impoverished a soul as any life with youth and health on its side can manage to sustain. He was very miserable during these first weeks, and then it must be remembered that Petrograd was, at this time, no very happy place for anybody. Bohun was not a coward﻿—he would have stood the worst things in France without flinching﻿—but he was neither old enough nor young enough to face without a tremor the queer world of nerves and unfulfilled expectation in which he found himself. In the first place, Petrograd was so very different from anything that he had expected. Its size and space, its power of reducing the human figure to a sudden speck of insignificance, its strange lights and shadows, its waste spaces and cold, empty, moonlit squares, its jumble of modern and medieval civilisation, above all, its supreme indifference to all and sundry﻿—these things cowed and humiliated him. He was sharp enough to realise that here he was nobody at all. Then he had not expected to be so absolutely cut off from all that he had known. The Western world simply did not seem to exist. The papers came so slowly that on their arrival they were not worth reading. He had not told his friends in England to send his letters through the Embassy bag, with the result that they would not, he was informed, reach him for months.
+Of his work I do not intend here to speak﻿—it does not come into this story﻿—but he found that it was most complicated and difficult, and kicks rather than halfpence would be the certain reward. And Bohun hated kicks.﻿ ﻿…
+Finally, he could not be said to be happy in the Markovitch flat. He had, poor boy, heard so much about Russian hospitality, and had formed, from the reading of the books of Mr. Stephen Graham and others, delightful pictures of the warmest hearts in the world holding out the warmest hands before the warmest samovars. In its spirit that was true enough, but it was not true in the way that Bohun expected it.
+
+===Chinese===
+
+现在得回到小亨利·博亨了。我很想激起你对他的同情，可同情对年轻人是味危险的药，他们的自信心，你给一寸，就敢要一里。而博亨的情形只是把那一里一寸一寸地收回去——那一里他本来就不可能有权利想象在自己手里；等到交割完毕，他那灵魂之赤贫精光，但凡沾着年轻和健康的底子的人生，也就堪堪撑得住罢了。这几个星期他苦得很，再说也得记着，那时的彼得格勒对谁都不是个快活地方。博亨不是懦夫——法国最糟的事他也能面不改色地顶住——可要他毫不发抖地面对那片神经的和未遂期待的怪世界，他既不够老，也不够年轻。首先，彼得格勒同他料想的一切差得太远。它的规模和空旷，它把人的身影忽然缩成一粒微尘的本事，它古怪的光影，它荒废的空地和又冷又空、月色照着的广场，它现代与中世纪文明的乱炖，尤其是它对一切人等彻头彻尾的漠然——这些都镇住了他、羞辱了他。他机灵，立刻看出自己在这儿根本什么也不是。其次，他没料到会同他熟知的一切这样彻底地隔断。西方世界仿佛干脆不存在。报纸来得那么慢，到手上时已不值得读。他忘了嘱咐英国的朋友把信走使馆邮袋，结果人家告诉他，几个月内到不了他手上。
+他的工作我不打算在这里说——不进这个故事——可他发现它又复杂又难，赏赐十拿九稳不是铜板而是窝心脚。而博亨最恨窝心脚。……
+末了，在马尔科维奇家的公寓里，也说不上快活。可怜的孩子，他听过那么多俄国式殷勤的美谈，又从斯蒂芬·格雷厄姆先生等人的书里，读过一幅幅可爱的图景：世上最热的心，在最热的茶炊前，伸出最热的手。精神上这倒也不假，可那方式同博亨料想的不一样。
+
+===Original===
+
+The Markovitches, during those first weeks, left him to look after himself because they quite honestly believed that that was the thing that he would prefer. Uncle Ivan tried to entertain him, but Bohun found him a bore, and with the ruthless intolerance of the very young, showed him so. The family did not put itself out to please him in any way. He had his room and his latchkey. There was always coffee in the morning, dinner at half-past six, and the samovar from half-past nine onwards. But the Markovitch family life was not turned from its normal course. Why should it be?
+And then he was laughed at. Nina laughed at him. Everything about him seemed to Nina ridiculous﻿—his cold bath in the morning, his trouser-press, the little silver-topped bottles on his table, the crease in his trousers, his shining neat hair, the pearl pin in his black tie, his precise and careful speech, the way that he said “*Nu tak﻿ ﻿… Spasebo﻿ ﻿… gavoreet﻿ ﻿… gariachy*﻿ ﻿…” She was never tired of imitating him; and very soon he caught her strutting about the dining-room with a man’s cap on her head, twisting a cane and bargaining with an *isvostchick*﻿—this last because, only the evening before, he had told them with great pride of his cleverness in that especial direction. The fun was good-natured enough, but it was, as Russian chaff generally is, quite regardless of sensitive feelings. Nina chaffed everybody and nobody minded, but Bohun did not know this, and minded very much indeed. He showed during dinner that evening that he was hurt, and sat over his cabbage soup very dignified and silent. This made everyone uncomfortable, although Vera told me afterwards that she found it difficult not to laugh. The family did not make themselves especially pleasant, as Henry felt they ought to have done﻿—they continued the even tenor of their way. He was met by one of those sudden cold horrible waves of isolated terror with which it pleases Russia sometimes to overwhelm one. The snow was falling; the town was settling into a suspicious ominous quiet. There was no light in the sky, and horrible winds blew round the corners of abandoned streets. Henry was desperately homesick. He would have cut and run, had there been any possible means of doing it. He did not remember the wild joy with which he had heard, only a few weeks before, that he was to come to Petrograd.
+
+===Chinese===
+
+头几个星期，马尔科维奇一家任他自己照管自己，因为他们真心相信他喜欢这样。伊万舅舅试过招待他，可博亨觉得他乏味，就拿极年轻人的那副不留情面的不容忍，摆在了脸上。这一家没有为他费一点心。他有他的房间，有他的弹簧钥匙。早晨总有咖啡，六点半有饭，九点半以后有茶炊。可马尔科维奇家的日子照旧照它本来的轨道过。凭什么要变呢？
+再说，他还被人笑。妮娜笑他。他身上的一切在妮娜看来都可实——早晨的冷水澡，裤线夹，桌上那几只银盖小瓶，裤缝的笔直，头发又亮又服帖，黑领带上的珍珠别针，他那字斟句酌的说话，还有他嘴里那几句“那么……谢谢……说……热的……”她学他学不厌；没多久他就撞见她头上扣一顶男人帽子，拄着手杖，在饭厅里迈方步，同一个想象中的马车夫讲价钱——最后这一样，是因为就在前一晚，他还非常得意地夸过自己在那方面的本事。玩笑都是好性气的，可俄国的打趣照例如此，全不管人敏感的心。妮娜见了谁都打趣，谁也不往心里去，可博亨不知道这个，往心里去了，往得厉害。那天晚饭他露出了受伤害的样子，对着白菜汤坐得端端正正，一言不发。这一来大家都不自在，虽然薇拉后来对我说，她好不容易才忍住不笑。这一家没有特意来讨好他——照他的心思他们本该这样的——日子照旧四平八稳地过。他撞上了俄国有时高兴了拿来压人的那种孤立的恐怖的冷浪。雪在下；全城渐渐沉入一种可疑的、不祥的安静。天上没有光，可怖的风在空街的拐角上刮。亨利想家想得要命。只要有半点可能，他早就割席逃了。他已想不起几个星期前听说要来彼得格勒时那阵狂喜。
+
+===Original===
+
+He had forgotten even the splendours of *Discipline*. He only knew that he was lonely and frightened and homesick. He seemed to be without a friend in the world.
+But he was proud. He confided in nobody. He went about with his head up, and everyone thought him the most conceited young puppy who had ever trotted the Petrograd streets. And, although he never owned it even to himself, Jerry Lawrence seemed to him now the one friendly soul in all the world. You could be sure that Lawrence would be always the same; he would not laugh at you behind your back, if he disliked something he would say so. You knew where you were with him, and in the uncertain world in which poor Bohun found himself that simply was everything. Bohun would have denied it vehemently if you told him that he had once looked down on Lawrence, or despised him for his inartistic mind. Lawrence was “a fine fellow”; he might seem a little slow at first, “but you wait and you will see what kind of a chap he is.” Nevertheless Bohun was not able to be forever in his company; work separated them, and then Lawrence lodged with Baron Wilderling on the Admiralty Quay, a long way from Anglisky Prospect. Therefore, at the end of three weeks, Henry Bohun discovered himself to be profoundly wretched. There seemed to be no hope anywhere. Even the artist in him was disappointed. He went to the Ballet and saw Tchaikovsky’s *Swan Lake*; but bearing Diagilev’s splendours in front of him, and knowing nothing about the technique of ballet-dancing he was bored and cross and contemptuous. He went to *Eugene Onegin* and enjoyed it, because there was still a great deal of the schoolgirl in him; but after that he was flung on to Glinka’s *Russlan and Ludmilla*, and this seemed to him quite interminable and to have nothing to do with the gentleman and lady mentioned in the title. He tried a play at the Alexander Theatre; it was, he saw, by Andréeff, whose art he had told many people in England he admired, but now he mixed him up in his mind with Kuprin, and the play was all about a circus﻿—very confused and gloomy. As for literature, he purchased some new poems by Balmont, some essays by Merejkowsky, and André Biely’s *St. Petersburg*, but the first of these he found pretentious, the second dull, and the third quite impossibly obscure.
+
+===Chinese===
+
+连《纪律》的荣光他也忘了。他只知道他又孤单、又害怕、又想家。他仿佛普天之下没有一个朋友。
+可他骄傲。他谁也不吐露。他昂着头走来走去，人人当他是彼得格勒街上蹓跶过的最自负的小狗崽。而且，虽然他连对自己都不认，此刻杰里·劳伦斯在他眼里竟成了世上唯一友好的灵魂。劳伦斯你靠得住，他永远一个样；他不背后笑你，不喜欢就直说。跟他你总知道自己在哪儿，而在可怜的博亨落入的这个无常的世界里，这就等于一切。你要是对他说，他从前看低过劳伦斯，瞧不起他没有艺术头脑，他会激烈否认。劳伦斯“是条好汉”；起先也许显得有点钝，“可你等着，瞧瞧他是怎样一个人。”话虽如此，博亨也没法总守着他；工作把他们分开，何况劳伦斯寄宿在海军部河岸的维尔德林男爵家，离英国大街老远。于是，三个星期下来，亨利·博亨发现自己苦到了底。四处仿佛全无指望。连他身上那个艺术家也失望。他去着芭蕾，看了柴可夫斯基的《天鹅湖》；可心里装着佳吉列夫的排场，又全不懂芭蕾舞的技法，只觉得又闷又恼又轻蔑。他去听《叶甫盖尼·奥涅金》，倒喜欢了，因为他身上还有不少女学生气；可随后又给灌了一出格林卡的《鲁斯兰与柳德米拉》，他觉得它简直没完没了，而且同题目里提到的那位先生和那位小姐毫不相干。他去亚历山大剧院试了一场话剧；一看，是安德烈耶夫的，他在英国对多少人夸过自己激赏他的艺术，如今脑子里却把他同库普林搅成一团，那出戏又全是马戏——乱糟糟，阴沉沉。至于文学，他买了巴尔蒙特的新诗集、梅列日科夫斯基的文论，还有安德烈·别雷的《彼得堡》，可他读着第一种矫揉造作，第二种沉闷，第三种深奥得完全没法读。
+
+===Original===
+
+He did not confess to himself that it might perhaps be his ignorance of the Russian language that was at fault. He went to the Hermitage and the Alexander Galleries, and purchased coloured postcards of the works of Somov, Benois, Douboginsky, Lançeray, and Ostroymova﻿—all the quite obvious people. He wrote home to his mother “that from what he could see of Russian Art it seemed to him to have a real future in front of it”﻿—and he bought little painted wooden animals and figures at the Peasants’ Workshops and stuck them up on the front of his stove.
+“I like them because they are so essentially Russian,” he said to me, pointing out a red spotted cow and a green giraffe. “No other country could have been responsible for them.”
+Poor boy, I had not the heart to tell him that they had been made in Germany.
+However, as I have said, in spite of his painted toys and his operas he was, at the end of three weeks, a miserable man. Anybody could see that he was miserable, and Vera Michailovna saw it. She took him in hand, and at once his life was changed. I was present at the beginning of the change.
+It was the evening of Rasputin’s murder. The town of course talked of nothing else﻿—it had been talking, without cessation, since two o’clock that afternoon. The dirty, sinister figure of the monk with his magnetic eyes, his greasy beard, his robe, his girdle, and all his other properties, brooded gigantic over all of us. He was brought into immediate personal relationship with the humblest, most insignificant creature in the city, and with him incredible shadows and shapes, from Dostoevsky, from Gogol, from Lermontov, from Nekrasov﻿—from whom you please﻿—all the shadows of whom one is eternally subconsciously aware in Russia﻿—faced us and reminded us that they were not shadows but realities.
+The details of his murder were not accurately known﻿—it was only sure that, at last, after so many false rumours of attempted assassination, he was truly gone, and this world would be bothered by his evil presence no longer.
+Pictures formed in one’s mind as one listened. The day was fiercely cold, and this seemed to add to the horror of it all﻿—to the Hoffmannesque fantasy of the party, the lights, the supper, and the women, the murder with its mixture of religion and superstition and melodrama, the body flung out at last so easily and swiftly, on to the frozen river.
+
+===Chinese===
+
+他不肯对自己承认，兴许毛病出在他的俄文不行。他去看了冬宫和亚历山大画廊，买了索莫夫、贝努瓦、杜布津斯基、兰塞罗、奥斯特罗乌莫娃作品的彩色明信片——全是最面熟的那几位。他写信回家告诉他母亲：“就我目力所及的俄国艺术看，它面前似乎有一条实实在在的远大前程。”——他又在农民作坊买了些彩绘的小木兽小木人，粘在炉子前脸儿上。
+“我喜欢它们，就因为它们本质上太俄国了，”他指着一只带红斑的母牛和一只绿色的长颈鹿对我说，“别的哪个国家也造不出来。”
+可怜的孩子，我不忍心告诉他，那是德国造。
+然而，正如我说过的，尽管有彩绘玩具和歌剧，三个星期下来，他还是个苦人。谁都看得出他苦，薇拉·米哈伊洛夫娜也看出了。她把他接过去调理，他的日子立刻变了。这场变化的开头我就在场。
+那是拉斯普京被杀的当晚。全城自然满城只有这一个话题——从下午两点起就没停过嘴。那修士肮脏、阴险的身影，他那带磁力的眼睛、油腻的胡子、他的道袍、腰绳和全套行头，黑压压地笼在我们所有人头顶上。他同城里最卑微、最不起眼的生灵都结上了切身的干系；同他一起，种种不可思议的影子——陀思妥耶夫斯基的、果戈理的、莱蒙托夫的、涅克拉索夫的——随你的便——在俄国你会永远下意识意识着的那些影子——都迎面而来，提醒我们它们不是影子，是实体。
+他被杀的详情当时还不确知——只知道，闹了那么多次行刺的假传闻之后，这回他真的没了，这个世界再不受他那邪恶的存在搅扰了。
+人听着听着，脑子里就现出画面。那天冷得刺骨，这似乎更添了恐怖——给那霍夫曼式的奇宴添了幻彩：灯、宵夜、女人们，那桩搅和着宗教、迷信和闹剧的凶杀，末了那具尸体那么轻易、那么利落地抛出去，抛上封冻的河。
+
+===Original===
+
+How many souls must have asked themselves that day﻿—“Why, if this is so easy, do we not proceed further? A man dies more simply than you thought﻿—only resolution﻿ ﻿… only resolution.”
+I know that that evening I found it impossible to remain in my lonely rooms; I went round to the Markovitch flat. I found Vera Michailovna and Bohun preparing to go out; they were alone in the flat. He looked at me apprehensively. I think that I appeared to him at that time a queer, moody, ill-disposed fellow, who was too old to understand the true character of young men’s impetuous souls. It may be that he was right.﻿ ﻿…
+“Will you come with us, Ivan Andreievitch?” Vera Michailovna asked me. “We’re going to the little cinema on Ekateringofsky﻿—a piece of local colour for Mr. Bohun.”
+“I’ll come anywhere with you,” I said. “And we’ll talk about Rasputin.”
+Bohun was only too ready. The affair seemed to his romantic soul too good to be true. Because we none of us knew, at that time, what had really happened, a fine field was offered for every rumour and conjecture.
+Bohun had collected some wonderful stories. I saw that, apart from Rasputin, he was a new man﻿—something had happened to him. It was not long before I discovered that what had happened was that Vera Michailovna had been kind to him. Vera’s most beautiful quality was her motherliness. I do not intend that much-abused word in any sentimental fashion. She did not shed tears over a dirty baby in the street, nor did she drag decrepit old men into the flat to give them milk and fifty kopecks﻿—but let someone appeal to the strength and bravery in her, and she responded magnificently. I believe that to be true of very many Russian women, who are always their most natural selves when something appeals to the best in them. Vera Michailovna had a strength and a security in her protection of souls weaker than her own that had about it nothing forced or pretentious or self-conscious﻿—it was simply the natural woman acting as she was made to act. She saw that Bohun was lonely and miserable and, now that the first awkwardness was passed and he was no longer a stranger, she was able, gently and unobtrusively, to show him that she was his friend. I think that she had not liked him at first; but if you want a Russian to like you, the thing to do is to show him that you need him.
+
+===Chinese===
+
+那一天，多少灵魂必定问过自己——“嗐，既然这么容易，何不再进一步？一个人死起来，比你以为的简单——只消下决心……只消下决心。”
+我知道，那天晚上我守不住自己那几间冷屋；我遛到马尔科维奇家去。只见薇拉·米哈伊洛夫娜和博亨正准备出门；公寓里就他们两个。他忧心忡忡地望了我一眼。我想，在他眼里，我那时是个古怪的、阴郁的、不怀好意的家伙，年纪太大，懂不了年轻灵魂的急脾气。兴许他说得对。……
+“您同我们一起去吗，伊万·安德烈耶维奇？”薇拉·米哈伊洛夫娜问我，“我们去叶卡捷琳戈夫斯基那家小电影院——给博亨先生来一点本地风光。”
+“您去哪儿我都奉陪，”我说，“咱们路上谈谈拉斯普京。”
+博亨求之不得。这件事在他那颗浪漫的灵魂看来，好得叫人不敢信。因为我们当时谁也不知道真情实况，谣言和揣测有了好大一片用武之地。
+博亨搜罗了几段精彩的故事。我看得出，撇开拉斯普京不谈，他换了个人——他身上出了什么事。不久我就发现，出的事是：薇拉·米哈伊洛夫娜对他好起来了。薇拉最美的一样品性是她的母性。我说这个词，不带那层滥用的伤感。她不会为街上一个脏娃娃落泪，也不会把风烛残年的老头拖进公寓给他牛奶和五十戈比——可是谁要向她身上的坚强和勇敢呼求，她的回应壮丽得很。我相信许多许多俄国女人都是这样，一旦什么东西求到了她们身上最好的那部分，她们便最是本色的自己。薇拉·米哈伊洛夫娜护佑比她弱的灵魂时，那份力量和安稳，毫无勉强、做作或自觉——那不过是天生的女人按她的天性行事。她看出博亨孤单、苦，如今最初的那点别扭已经过去，他不再是外人了，她便能够轻轻地、不着痕迹地让他知道，她是他的朋友。我想她起初并不喜欢他；可你要是想叫一个俄国人喜欢你，诀窍就是让他看出你需要他。
+
+===Original===
+
+It is amazing to watch their readiness to receive dependent souls whom they are in no kind of way qualified to protect﻿—but they do their best, and although the result is invariably bad for everybody’s character, a great deal of affection is created.
+As we walked to the cinema she asked him, very gently and rather shyly, about his home and his people and English life. She must have asked all her English guests the same questions, but Bohun, I fancy, gave her rather original answers. He let himself go, and became very young and rather absurd, but also sympathetic. We were, all three of us, gay and silly, as one very often suddenly is, in Russia, in the middle of even disastrous situations. It had been a day of most beautiful weather, the mud was frozen, the streets clean, the sky deep blue, the air harshly sweet. The night blazed with stars that seemed to swing through the haze of the frost like a curtain moved, very gently, by the wind. The Ekateringofsky Canal was blue with the stars lying like scraps of quicksilver all about it, and the trees and houses were deep black in outline above it. I could feel that the people in the street were happy. The murder of Rasputin was a sign, a symbol; his figure had been behind the scenes so long that it had become mythical, something beyond human power﻿—and now, behold, it was not beyond human power at all, but was there like a dead stinking fish. I could see the thought in their minds as they hurried along: “Ah, he is gone, the dirty fellow﻿—*Slava Bogu*﻿—the war will soon be over.”
+I, myself, felt the influence. Perhaps now the war would go better, perhaps Stunner and Protopopoff and the rest of them would be dismissed, and clean men﻿ ﻿… it was still time for the Czar.﻿ ﻿… And I heard Bohun, in his funny, slow, childish Russian: “But you understand, Vera Michailovna, that my father knows nothing about writing, nothing at all﻿—so that it wouldn’t matter very much what he said.﻿ ﻿… Yes, he’s military﻿—been in the Army always.﻿ ﻿…”
+Along the canal the little trees that in the spring would be green flames were touched now very faintly by silver frost. A huge barge lay black against the blue water; in the middle of it the rain had left a pool that was not frozen and under the light of a street lamp blazed gold﻿—very strange the sudden gleam.﻿ ﻿…
+
+===Chinese===
+
+看他们收留依赖的灵魂那份爽快，真叫人称奇——那些灵魂他们根本没本事保护——可他们尽其所能，虽然结果照例对人人的品性都没好处，感情却生出了一大堆。
+去电影院的路上，她轻轻地、还有点害羞地问他家里的事、家里人、英国的生活。这些话想必她对每位英国客人都问过，可博亨，我想，回答回得相当别致。他放开了，变得很年轻，也有点傻气，可也讨人喜欢。我们三个都又轻佻又发傻，人在俄国常会这样，哪怕陷在最糟的处境当中，也会忽然来这么一阵。那天天气好极了，泥冻住了，街道干净，天深蓝，空气又冽又甜。夜里繁星怒放，仿佛穿过霜的薄霭荡来荡去，像一幅被风轻轻掀动的帘子。叶卡捷琳戈夫运河泛着蓝，星星像水银碎屑撒满河面，树和房子的轮廓在它上头深黑。我感觉得出街上的人们是快乐的。拉斯普京之死是一个信号，一个象征；他的身影在幕后待了那么久，久到成了神话，成了人力以外的东西——如今瞧，它根本不是人力以外的东西，就躺在那儿，像一条死臭鱼。我看得见他们匆匆走过时心里的念头：“啊，他完了，那个脏家伙——谢天谢地——战争快完了。”
+我自己也受了这感染。兴许战争这就会好起来，兴许斯图尔梅尔、普罗托波波夫和那一伙会被撵走，干净的人……沙皇还来得及。……我还听见博亨，用他那又慢又孩子气的滑稽俄语说：“可您要明白，薇拉·米哈伊洛夫娜，我父亲对写作一窍不通，一窍不通——所以他说什么都无妨。……对，他是军人——一直在军队里。……”
+沿运河那一排小树，到了春天会是一簇簇绿火，此刻覆着极淡的银霜。一条大驳船黑黑地偎着蓝水；船当间存了一汪没冻上的雨水，在一盏路灯底下金光闪闪——那一闪亮得突兀。……
+
+===Original===
+
+We passed the little wooden shelter where an old man in a high furry cap kept oranges and apples and nuts and sweets in paper. One candle illuminated his little store. He looked out from the darkness behind him like an old prehistoric man. His shed was peaked like a cocked hat, an old fat woman sat beside him knitting and drinking a glass of tea.﻿ ﻿…
+“I’m sorry, Vera Michailovna, that you can’t read English.﻿ ﻿…” Bohun’s careful voice was explaining, “Only Wells and Locke and Jack London.﻿ ﻿…”
+I heard Vera Michailovna’s voice. Then Bohun again:
+“No, I write very slowly﻿—yes, I correct an awful lot.﻿ ﻿…”
+We stumbled amongst the darkness of the cobbles; where pools had been the ice crackled beneath our feet, then the snow scrunched.﻿ ﻿… I loved the sound, the sharp clear scent of the air, the pools of stars in the sky, the pools of ice at our feet, the blue like the thinnest glass stretched across the sky. I felt the poignancy of my age, of the country where I was, of Bohun’s youth and confidence, of the war, of disease and death﻿—but behind it all happiness at the strange sense that I had tonight, that came to me sometimes from I knew not where, that the undercurrent of the river of life was stronger than the eddies and whirlpools on its surface, that it knew whither it was speeding, and that the purpose behind its force was strong and true and good.﻿ ﻿…
+“Oh,” I heard Bohun say, “I’m not really very young, Vera Michailovna. After all, it’s what you’ve done rather than your actual years.﻿ ﻿…”
+“You’re older than you’ll ever be again, Bohun, if that’s any consolation to you,” I said.
+We had arrived. The cinema door blazed with light, and around it was gathered a group of soldiers and women and children, peering in at a soldiers’ band, which, placed on benches in a corner of the room, played away for its very life. Outside, around the door were large bills announcing “The Woman without a Soul, Drama in four parts,” and there were fine pictures of women falling over precipices, men shot in bedrooms, and parties in which all the guests shrank back in extreme horror from the heroine. We went inside and were overwhelmed by the band, so that we could not hear one another speak. The floor was covered with sunflower seeds, and there was a strong smell of soldiers’ boots and bad cigarettes and urine.
+
+===Chinese===
+
+我们走过一座小木棚，一个戴高皮帽的老头在里面守着纸包的橘子、苹果、坚果和糖。一支蜡烛照亮他那爿小店。他从背后的黑暗里望出来，像个上古的人。他的棚子尖顶像一顶三角帽，一个胖老太婆坐在他旁边织毛线，喝一杯茶。……
+“真遗憾，薇拉·米哈伊洛夫娜，您不能读英文。……”博亨那斟字酌句的嗓音在解释，“只有威尔斯、洛克和杰克·伦敦。……”
+我听见薇拉·米哈伊洛夫娜的声音。随后又是博亨：
+“不，我写得极慢——是，改得凶极了。……”
+我们在黑黢黢的石路上深一脚浅一脚；有水洼的地方，冰在脚下咔咔地裂，随后又是雪的咯吱。……我爱那声音，爱空气尖利清爽的气味，爱天上一汪一汪的星，爱脚下一汪一汪的冰，爱那像最薄的玻璃绷在天上的蓝。我感到我的年纪、我所在的国度、博亨的年轻与自信、战争、疾病与死亡，一切刺人的滋味——可这一切底下，是幸福：因为我今夜有了一种奇怪的感觉——它有时不知从哪儿来到我身上——生命之河的潜流比它表面的涡流和漩涡更强，它知道自己奔向何方，它那力量背后的目的是坚强的、真的、好的。……
+“哦，”我听见博亨说，“我其实不算很小，薇拉·米哈伊洛夫娜。到底，要紧的是你干过什么，不是你的岁数。……”
+“你比往后的任何时候都老，博亨，这话要是能安慰你，”我说。
+我们到了。电影院门口灯火通明，四周围着一群士兵、女人和孩子，扒着看一支士兵乐队，乐队安置在屋角的长凳上，正拼命地演奏。门外墙上贴着大张海报：“《没有灵魂的女人》，四幕剧”，还有精美的画：女人跌下悬崖，男人在卧室里饮弹，宾客们在宴席上从女主角面前惊恐万状地缩回去。我们进去，被乐队声吞没，彼此说话都听不见。地板上铺满葵花子壳，一股士兵的靴子、劣质香烟和尿的浓味。
+
+===Original===
+
+We bought tickets from an old Jewess behind the pigeonhole and then, pushing the curtain aside, stumbled into darkness. Here the smell was different, being, quite simply that of human flesh not very carefully washed. Although, as we stumbled to some seats at the back, we could feel that we were alone, it had the impression that multitudes of people pressed in upon us, and when the lights did go up we found that the little hall was indeed packed to its extremest limit.
+No one could have denied that it was a cheerful scene. Soldiers, sailors, peasants, women, and children crowded together upon the narrow benches. There was a great consumption of sunflower seeds, and the narrow passage down the middle of the room was littered with fragments. Two stout and elaborate policemen leaned against the wall surveying the public with a friendly if superior air. There was a tremendous amount of noise. Mingled with the strains of the band beyond the curtain were cries and calls and loud roars of laughter. The soldiers embraced the girls, and the children, their fingers in their mouths, wandered from bench to bench, and a mangy dog begged wherever he thought that he saw a kindly face. All the faces were kindly﻿—kindly, ignorant, and astoundingly young. As I felt that youth I felt also separation; I and my like could emphasise as we pleased the goodness, docility, mysticism even of these people, but we were walking in a country of darkness. I caught a laugh, the glance of some women, the voice of a young soldier﻿—I felt behind us, watching us, the thick heavy figure of Rasputin. I smelt the eastern scent of the sunflower seeds, I looked back and glanced at the impenetrable superiority of the two policemen, and I laughed at myself for the knowledge that I thought I had, for the security upon which I thought that I rested, for the familiarity with which I had fancied I could approach my neighbours.﻿ ﻿… I was not wise, I was not secure, I had no claim to familiarity.﻿ ﻿…
+The lights were down and we were shown pictures of Paris. Because the cinema was a little one and the prices small the films were faded and torn, so that the Opera and the Place de la Concorde and the Louvre and the Seine danced and wriggled and broke before our eyes. They looked strange enough to us and only accented our isolation and the odd semi-civilisation in which we were living.
+
+===Chinese===
+
+我们从票洞后面一个犹太老太婆手里买了票，随后撩开门帘，摸黑进去。里头的气味又不一样了，简单说，就是没好好洗过的人肉味。我们磕磕绊绊摸到后排座位时，只觉得黑压压的人群朝我们挤来；灯一亮，果然，小厅塞得严丝合缝。
+谁也不能否认那场面快活。士兵、水兵、农民、女人、孩子，挤在窄板凳上。葵花子嗑得遍地，屋子正中那条窄过道上撒满了壳。两个肥硕、讲究的警察倚着墙，用一种友好而居高临下的神气打量观众。噪声震天。同幕布后乐队的乐声搅在一起的，是喊声、叫声和一阵阵大笑。士兵搂着姑娘们，孩子们含着手指头，从一条板凳遛到另一条板凳，一条癞皮狗逢着自以为和善的脸就去讨食。所有的脸都和气——和气、无知，而且年轻得惊人。我觉出那份年轻，也觉出了隔阂；我同我这一类人，爱怎么夸这些人善良、驯顺、甚至神秘都行，可我们是在一片黑暗的国度里走路。我捕捉到一声笑、几个女人的眼波、一个年轻士兵的嗓音——我觉得我们背后，那拉斯普京肥硕沉重的身影正看着。我嗅着葵花子东方的香气，回头瞥了瞥那两个警察莫测高深的优越，笑起自己来——笑我自以为有的那点知识，笑我自以为倚着的那点安稳，笑我自以为可以同邻居们称兄道弟的那份熟络。……我不聪明，我不安稳，我根本不配熟络。……
+灯灭了，给我们放巴黎的片子。这家电影院小，票价低，片子又旧又破，歌剧院、协和广场、卢浮宫、塞纳河在我们眼前跳着、扭着、断着。它们在我们看来够古怪了，只把我们同外界的隔绝和我们所过的那种半文明日子，映得更醒目。
+
+===Original===
+
+There were comments all around the room in exactly the spirit of children before a conjurer at a party.﻿ ﻿… The smell grew steadily stronger and stronger﻿ ﻿… my head swam a little and I seemed to see Rasputin, swelling in his black robe, catching us all into its folds, sweeping us up into the starlight sky. We were under the flare of the light again. I caught Bohun’s happy eyes; he was talking eagerly to Vera Michailovna, not removing his eyes from her face. She had conquered him; I fancied as I looked at her that her thoughts were elsewhere.
+There followed a Vaudeville entertainment. A woman and a man in peasants’ dress came and laughed raucously, without meaning, their eyes narrowly searching the depths of the house, then they stamped their feet and whirled around, struck one another, laughed again, and vanished.
+The applause was halfhearted. Then there was a trainer of dogs, a black-eyed Tartar with four very miserable little fox-terriers, who shivered and trembled and jumped reluctantly through hoops. The audience liked this, and cried and shouted and threw paper pellets at the dogs. A stout perspiring Jew in a shabby evening suit came forward and begged for decorum. Then there appeared a stout little man in a top hat who wished to recite verses of, I gathered, a violent indecency. I was uncomfortable about Vera Michailovna, but I need not have been. The indecency was of no importance to her, and she was interested in the human tragedy of the performer. Tragedy it was. The man was hungry and dirty and not far from tears. He forgot his verses and glanced nervously into the wings as though he expected to be beaten publicly by the perspiring Jew.
+He stammered; his mouth wobbled; he covered it with a dirty hand. He could not continue.
+The audience was sympathetic. They listened in encouraging silence; then they clapped; then they shouted friendly words to him. You could feel throughout the room an intense desire that he should succeed. He responded a little to the encouragement, but could not remember his verses. He struggled, struggled, did a hurried little breakdown dance, bowed and vanished into the wings, to be beaten, I have no doubt, by the Jewish gentleman.
+
+===Chinese===
+
+满屋的议论，那劲头同孩子们在游艺会上看变戏法一模一样。……气味越来越重，越来越重……我的头有点晕，仿佛看见拉斯普京，裹着黑袍胀大开来，把我们全都兜进袍褶，扫上星光的天空。灯又亮了。我撞见博亨那双快活的眼睛；他正热切地对薇拉·米哈伊洛夫娜说话，眼睛不离她的脸。她把他收服了；我望着她，只觉得她的心思在别处。
+随后是杂耍。一对穿农家衣裳的男女上来，无缘无故地哑着嗓子笑，眼睛细细往观众深处搜，随后顿脚，打转，互相扇耳光，又笑，退场。
+掌声稀稀拉拉。接着是驯狗，一个黑眼睛的鞑靼人，带四条可怜至极的小猎狐㹴，抖抖索索，老大不情愿地钻圈。观众爱看这个，又叫又喊，还朝狗扔纸团。一个穿旧礼服、汗涔涔的胖犹太人上前，请大家守秩序。随后上来一个戴大礼帽的矮胖子，要朗诵诗，我听下来，是猥亵得厉害的那种。我为薇拉·米哈伊洛夫娜不自在，其实不必。猥亵在她不算一回事，她看的是那卖艺人的人间悲剧。也真是悲剧。那人又饿又脏，离哭不远了。他忘了词，惶惶地朝台侧张望，仿佛等着挨那个汗涔涔的犹太人当众一顿打。
+他结巴；嘴直哆嗦；用一只脏手捂住。他背不下去了。
+观众是同情的。他们用鼓励的沉默听；随后鼓掌；随后朝他喊友好的话。满屋子都感觉得出一股热切的劲儿，盼他成功。他受了点鼓励，可词还是想不起来。他挣，挣，急急跳了一小段踢踏舞，鞠一躬，没进侧幕去了——我毫不怀疑，挨犹太先生一顿好打。
+
+===Original===
+
+We watched a little of the *Drama of the Woman Without a Soul*, but the sense of being in a large vat filled with boiling human flesh into whose depths we were pressed ever more and more deeply was at last too much for us, and we stumbled our way into the open air. The black shadow of the barge, the jagged outline of the huddled buildings against the sky, the black tower at the end of the canal, all these swam in the crystal air.
+We took deep breaths of the freshness and purity; cheerful noises were on every side of us, the band and laughter; a church bell with its deep note and silver tinkle; the snow was vast and deep and hard all about us. We walked back very happily to Anglisky Prospect. Vera Michailovna said good night to me and went in. Before he followed her, Bohun turned round to me:
+“Isn’t she splendid?” he whispered. “By God, Durward, I’d do anything for her.﻿ ﻿… Do you think she likes me?”
+“Why not?” I asked.
+“I want her to﻿—frightfully. I’d do anything for her. Do you think she’d like to learn English?”
+“I don’t know,” I said. “Ask her.”
+He disappeared. As I walked home I felt about me the new interaction of human lives and souls﻿—ambitions, hopes, youth. And the crisis, behind these, of the world’s history made up, as it was, of the same interactions of human and divine. The fortunes and adventures of the soul on its journey towards its own country, its hopes and fears, struggles and despairs, its rejections and joy and rewards﻿—its death and destruction﻿—all this in terms of human life and the silly blundering conditions of this splendid glorious earth.﻿ ﻿… Here was Vera Michailovna and her husband, Nina and Boris Grogoff, Bohun and Lawrence, myself and Semyonov﻿—a jumbled lot﻿—with all our pitiful self-important little histories, our crimes and virtues so insignificant and so quickly over, and behind them the fine stuff of the human and divine soul, pushing on through all raillery and incongruity to its goal. Why, I had caught up, once more, that interest in life that I had, I thought, so utterly lost! I stopped for a moment by the frozen canal and laughed to myself. The drama of life was, after all, too strong for my weak indifference. I felt that night as though I had stepped into a new house with lighted rooms and fires and friends waiting for me.
+
+===Chinese===
+
+《没有灵魂的女人》我们又看了一小截，可那种坐在一口大缸里、缸里滚沸着人肉、把我们越按越深的感觉，终于叫我们受不了，我们跌跌撞撞挤到露天。驳船的黑影，拥簇的房屋衬着天的锯齿轮廓，运河尽头那座黑塔，都在水晶般的空气里浮着。
+我们深深吸着那份清新纯净；四面是快活的声响，乐队和笑声；一口钟沉沉一声、银铃一串；雪在我们四周，茫茫、深深、硬硬。我们快快活活走回英国大街。薇拉·米哈伊洛夫娜同我道了晚安，进去了。博亨跟进去之前，回过身来：
+“她多好，是不是？”他低声说，“老天，杜沃德，我什么都肯为她干。……你说她喜欢我吗？”
+“为什么不喜欢？”我问。
+“我巴望她喜欢——想得要命。我什么都肯为她干。你说她想学英文吗？”
+“不知道，”我说，“问她去。”
+他进去了。我一路回家，感到四周人的生命与灵魂新的交互——野心、希望、青春。而在这些背后，世界历史的危机，也正由同样的人与神的交互构成。灵魂奔向自己家园的路上的际遇与奇遇——它的希望与恐惧、挣扎与绝望、它的被弃与欢喜与报偿——它的死与毁灭——这一切，都以人的生命、以这个辉煌绚烂的地球上种种傻气的、磕磕绊绊的条件来演。……这里有薇拉·米哈伊洛夫娜和她丈夫，妮娜和鲍里斯·格罗戈夫，博亨和劳伦斯，我同谢苗诺夫——乱糟糟的一伙——带着我们各自那点可怜的、自命不凡的小历史，我们的罪与德那么微不足道、那么转眼即逝，而它们背后，是人与神的灵魂的好料子，穿过一切嘲笑与不谐，往它的目标赶。嘿，我对生活的兴味，原以为丢得干干净净的，又叫我捡回来了！我在冻运河边站了一刻，自己笑了。生活的这出戏，到底还是比我软弱的冷淡强。那一夜我觉得，自己像跨进了一座新宅子，屋里灯亮着，炉火燃着，朋友等着我。
+
+===Original===
+
+Afterwards, I was so closely stirred by the sense of impending events that I could not sleep, but sat at my window watching the faint lights of the sky shift and waver over the frozen ice.﻿ ﻿…
+
+===Chinese===
+
+后来，大事将临的感觉搅得我那么紧，我睡不着，坐在窗前，望着天上微弱的光在封冻的冰上挪移、摇曳。……
+
+### X / 十
+===Original===
+
+We were approaching Christmas. The weather of these weeks was wonderfully beautiful, sharply cold, the sky pale bird’s-egg blue, the ice and the snow glittering, shining with a thousand colours. There began now a strange relationship between Markovitch and myself.
+There was something ineffectual and pessimistic about me that made Russians often feel in me a kindred soul. At the Front, Russians had confided in me again and again, but that was not astonishing, because they confided in everyone. Nevertheless, they felt that I was less English than the rest, and rather blamed me in their minds, I think, for being so. I don’t know what it was that suddenly decided Markovitch to “make me part of his life.” I certainly did not on my side make any advances.
+One evening he came to see me and stayed for hours. Then he came two or three times within the following fortnight. He gave me the effect of not caring in the least whether I were there or no, whether I replied or remained silent, whether I asked questions or simply pursued my own work. And I, on my side, had soon in my consciousness his odd, irascible, nervous, pleading, shy and boastful figure painted permanently, so that his actual physical presence seemed to be unimportant. There he was, as he liked to stand up against the white stove in my draughty room, his rather dirty nervous hands waving in front of me, his thin hair on end, his ragged beard giving his eyes an added expression of anxiety. His body was a poor affair, his legs thin and uncertain, an incipient stomach causing his waistcoat suddenly to fall inwards somewhere halfway up his chest, his feet in ill-shapen boots, and his neck absurdly small inside his high stiff collar. His stiff collar jutting sharply into his weak chin was perhaps his most striking feature. Most Russians of his careless habits wore soft collars or students’ shirts that fastened tight about the neck, but this high white collar was with Markovitch a sign and a symbol, the banner of his early ambitions; it was the first and last of him. He changed it every day, it was always high and sharp, gleaming and clean, and it must have hurt him very much. He wore with it a shabby black tie that ran as far up the collar as it could go, and there was a sense of pathos and struggle about this tie as though it were a wild animal trying to escape over an imprisoning wall.
+
+===Chinese===
+
+我们快到圣诞节了。这几个星期的天气美极了，冷得凛冽，天空是淡得像鸟蛋壳的蓝色，冰雪闪闪发光，映出千种颜色。就在这时，马尔科维奇和我之间开始了一段奇怪的关系。
+我身上有一种无所作为的、悲观的东西，常让俄国人觉得我是他们的同类。在前线，俄国人一再向我倾吐心事，那倒不奇怪，因为他们对谁都倾吐。不过，他们总觉得我比起其他英国人少了些英国气，我想，心里还暗暗为此怪我。不知道是什么使马尔科维奇突然决定“把我纳入他的生活”。我这边肯定没有主动示过好。
+一天晚上他来看我，一坐几个钟头。随后半个月里又来了两三次。他给人的感觉是，我在不在、我搭不搭腔、我是发问还是只顾做自己的事，他全然无所谓。而我这边呢，他那个古怪的、暴躁的、神经质的、带点恳求、又羞怯又爱吹嘘的身影，很快就在我心里定格成了一幅永久的画像，以致他本人到不到场反倒显得不重要了。他就在那儿，爱站在我那间四面透风的屋里的白炉子跟前，那双不大干净的神经质的手在我眼前挥动，稀疏的头发根根直立，乱蓬蓬的胡子给他的眼睛平添几分焦虑。他的身子是个可怜的构造：两条腿细而站不稳，初起的肚子让他的背心在胸口半腰处忽然向里塌陷，脚上一双变了形的靴子，脖子在高高的硬领里显得小得可笑。那副硬领尖尖地顶着他软弱的下巴，兴许是他最显眼的特征。他那副懒散习气的俄国人多半穿软领，或者穿领口紧扣的学生衫，可马尔科维奇的这副高白领是一种记号、一个象征，是他早年抱负的旗帜；这是他的第一样东西，也是最后一样。他每天换领子，领子总是又高又尖，雪亮干净，想必硌得他很疼。领子底下配一条寒酸的黑色领带，能拉多高就拉多高，这领带透着一种挣扎的悲怆，仿佛一只野兽想翻越囚禁它的高墙。
+
+===Original===
+
+He would stand clutching my stove as though it assured his safety in a dangerous country; then suddenly he would break away from it and start careering up and down my room, stopping for an instant to gaze through my window at the sea and the ships, then off again, swinging his arms, his anxious eyes searching everywhere for confirmation of the ambitions that still enflamed him.
+For the root and soul of him was that he was greatly ambitious. He had been born, I learnt, in some small town in the Moscow province, and his father had been a schoolmaster in the place﻿—a kind of Perodonov, I should imagine, from the things that Markovitch told me about him. The father, at any rate, was a mean, malicious, and grossly sensual creature, and he finally lost his post through his improper behaviour towards some of his own small pupils. The family then came to evil days, and at a very early age young Markovitch was sent to Petrograd to earn what he could with his wits. He managed to secure the post of a secretary to an old fellow who was engaged in writing the life of his grandfather﻿—a difficult book, as the grandfather had been a voluminous letter-writer, and this correspondence had to be collected and tabulated. For months, and even years, young Markovitch laboriously endeavoured to arrange these old yellow letters, dull, pathetic, incoherent. His patron grew slowly imbecile, but through the fogs that increasingly besieged him saw only this one thing clearly, that the letters must be arranged. He kept Markovitch relentlessly at his table, allowing him no pleasures, feeding him miserably and watching him personally undress every evening lest he should have secreted certain letters somewhere on his body. There was something almost sadist apparently in the old gentleman’s observation of Markovitch’s labours.
+It was during these years that Markovitch’s ambitions took flame. He was always as he told me having “amazing ideas.” I asked him﻿—What kind of ideas? “Ideas by which the world would be transformed.﻿ ﻿… Those letters were all old, you know, and dusty, and yellow, and eaten, some of them, by rats, and they’d lie on the floor and I’d try to arrange them in little piles according to their dates.﻿ ﻿… There’d be rows of little packets all across the floor﻿ ﻿…
+
+===Chinese===
+
+他常抓住我的炉子站着，仿佛在这危险的国度里炉子能保他平安；随后又忽然撒开手，在我屋里横冲直撞地踱来踱去，停下一瞬，隔着窗望一望海和船，接着又走起来，抡着胳膊，那双焦虑的眼睛四处搜寻，想为他胸中仍在燃烧的抱负找到印证。
+因为他的根和灵魂，便是野心勃勃。我得知他生在莫斯科省的某座小城，父亲是当地的学堂教师——从马尔科维奇讲给我的那些事看，我想是个佩罗东诺夫式的人物。不管怎样，那位父亲是个卑鄙、恶毒、极其好色之徒，最后因为对自己年幼的学生行为不检点而丢了差事。家道从此败落，小小年纪的马尔科维奇便被送到彼得格勒，靠脑子挣一口饭吃。
+他设法谋到一个秘书的位子，伺候一位正撰写自己祖父传记的老先生——那是本难弄的书，因为祖父生前写信写得极多，这些通信都得收集起来、编目整理。一连数月甚至数年，年轻的马尔科维奇辛辛苦苦地整理那些发黄的旧信，枯燥、可怜、颠三倒四。他的东家慢慢变得痴呆，可在他日益浓重的迷雾里，只有一件事看得真切：信必须整理。他毫不留情地把马尔科维奇摁在桌前，不给他一点消遣，给他吃得很坏，还每晚亲自监视他脱衣裳，生怕他把某些信藏在自己身上什么地方。这位老先生观察马尔科维奇干活的架势，几乎有种虐待狂的味道。
+正是在那几年，马尔科维奇的野心燃起来了。他告诉我，他总有“惊人的想法”。我问他——什么样的想法？“能把世界翻个新的想法。……那些信都是旧的，你知道，落满灰、发了黄，有几封还被老鼠啃了，摊得一地都是，我按日期把它们一摞一摞码好。……满屋子一排排的小纸包……
+
+===Original===
+
+, and then somehow, when one’s back was turned, they’d move, all of their own wicked purpose﻿—and one would have to begin all over again, bending with one’s back aching, and seeing always the stupid handwriting.﻿ ﻿… I hated it, Ivan Andreievitch, of course I hated it, but I had to do it for the money. And I lived in his house, too, and as he got madder it wasn’t pleasant. He wanted me to sleep with him because he saw things in the middle of the night, and he’d catch hold of me and scream and twist his fat legs round me﻿ ﻿… no, it wasn’t agreeable. *On ne sympatichne saff-szem.* He wasn’t a nice man at all. But while I was sorting the letters these ideas would come to me and I would be on fire.﻿ ﻿… It seemed to me that I was to save the world, and that it would not be difficult if only one might be resolute enough. That was the trouble﻿—to be resolute. One might say to oneself, ‘On Friday October 13th I will do so-and-so, and then on Saturday November 3rd I will do so-and-so, and then on December 24th it will be finished.’ But then on October 13th one is, maybe, in quite another mood﻿—one is even ill possibly﻿—and so nothing is done and the whole plan is ruined. I would think all day as to how I would make myself resolute, and I would say when old Feodor Stepanovitch would pinch my ear and deny me more soup, ‘Ah ha, you wait, you old pig-face﻿—you wait until I’ve mastered my resolution﻿—and then I’ll show you!’ I fancied, for instance, that if I could command myself sufficiently I could just go to people and say, ‘You must have bathhouses like this and this’﻿—I had all the plans ready, you know, and in the hottest room you have couches like this, and you have a machine that beats your back﻿—so, so, so﻿—not those dirty old things that leave bits of green stuff all over you﻿—and so on, and so on. But better ideas than that, ideas about poverty and wealth, no more kings, you know, nor police, but not your cheap Socialism that fellows like Boris Nicolaievitch shout about; no, real happiness, so that no one need work as I did for an old beast who didn’t give you enough soup, and have to keep quiet, all the same and say nothing. Ideas came like flocks of birds, so many that I couldn’t gather them all but had sometimes to let the best ones go.
+
+===Chinese===
+
+，然后不知怎么，一转身它们就自己动了，全是那些信存心使坏——你只好从头再来，弯着腰，背疼得厉害，眼前老是那笔蠢字。……我恨那差事，伊万·安德烈耶维奇，当然恨，可为了钱不得不干。我还住在老头子家里，他越疯，日子越不好过。半夜他看见什么东西，就要我陪他睡，他会一把抓住我，尖叫，把两条肥腿盘到我身上……不，那滋味不好受。On ne sympatichne saff-szem. 他压根不是个好人。可我分拣那些信的时候，那些想法就来了，我就烧起来了。……我觉得我是来拯救世界的，只要一个人够坚决，这并不难。难就难在——坚决。你可以对自己说：‘十月十三号星期五，我做某某事；然后十一月三号星期六，做某某事；到十二月二十四号，一切就都成了。’可到了十月十三号，人也许换了另一种心绪——甚至兴许病了——于是什么也没做，全盘计划都毁了。我整天想怎样才能叫自己坚决起来，老费奥多尔·斯捷潘诺维奇拧我耳朵、不许我再喝汤的时候，我就说：‘好啊，你等着，你这老猪脸——等我练成了决心——看我不收拾你！’比如我想，只要我能把自己管得够狠，我就能直接走到人们面前说：‘你们得有这样的、这样的澡堂’——图纸我都画好了，你知道，最热的屋子里摆这样的躺椅，还有一台机器捶你的背——这样、这样、这样——可不是那种脏兮兮的旧玩意儿，捶得你一身绿渣——等等，等等。可比这更好的想法也有，关于贫和富的想法，再也没有国王，你知道，也没有警察——可不是鲍里斯·尼古拉耶维奇那号人嚷嚷的廉价社会主义；不，是真正的幸福，谁也不必像我那样，给一个不给你喝够汤的老畜生干活，还得忍气吞声，什么都不说。想法像鸟群一样飞来，多得抓不过来，有时候只好眼睁睁放走最好的那些。
+
+===Original===
+
+And I had no one to talk to about them﻿—only the old cook and the girl in the kitchen, who had a child by old Feodor that he wouldn’t own﻿—but she swore it was his, and told everyone the time when it happened and where it was and all.﻿ ﻿… Then the old man fell downstairs and broke his neck, and he’d left me some money to go on with the letters.﻿ ﻿…”
+At this point Markovitch’s face would become suddenly triumphantly malevolent, like the face of a schoolboy who remembers a trick that he played on a hated master. “Do you think I went on with them, Ivan Andreievitch? no, not I﻿ ﻿… but I kept the money.”
+“That was wrong of you,” I would say gravely.
+“Yes﻿—wrong of course. But hadn’t he been wrong always? And after all, isn’t everybody wrong? We Russians have no conscience, you know, about anything, and that’s simply because we can’t make up our minds as to what’s wrong and what’s right, and even if we do make up our minds it seems a pity not to let yourself go when you may be dead tomorrow. Wrong and right.﻿ ﻿… What words!﻿ ﻿… Who knows? Perhaps it would have been the greatest wrong in the world to go on with the letters, wasting everybody’s time, and for myself, too, who had so many ideas, that life simply would never be long enough to think them all out.”
+It seemed that shortly after this he had luck with a little invention, and this piece of luck was, I should imagine, the ruin of his career, as pieces of luck so often are the ruin of careers. I could never understand what precisely his invention was, it had something to do with the closing of doors, something that you pulled at the bottom of the door, so that it shut softly and didn’t creak with the wind. A Jew bought the invention, and gave Markovitch enough money to lead him confidently to believe that his fortune was made. Of course it was not, he never had luck with an invention again, but he was bursting with pride and happiness, set up house for himself in a little flat on the Vassily Ostrov﻿—and met Vera Michailovna. I wish I could give some true idea of the change that came over him when he reached this part of his story. When he had spoken of his childhood, his father, his first struggles to live, his life with his old patron, he had not attempted to hide the evil, the malice, the envy that there was in his soul.
+
+===Chinese===
+
+这些想法又没人可讲——只有厨房里的老厨娘和一个女仆，那女仆给老费奥多尔生了个孩子，他不认账——可她赌咒说是他的，把什么时候、在哪儿、一五一十逢人便讲。……后来老头子下楼摔断了脖子，还留了点钱给我，让我继续整理那些信。……”
+讲到这里，马尔科维奇的脸会突然变得得意而狠毒，像一个学生想起了自己作弄某位可恨老师的恶作剧。“你以为我接着整理了，伊万·安德烈耶维奇？不，我才没有……可钱我留下了。”
+“这可是你的不是。”我会板着脸说。
+“是——当然是我的不是。可他不是一辈子都在不是吗？说到底，谁没有不是？我们俄国人呀，对什么事都没有良心，这不过是因为我们拿不准什么错、什么对；就算拿准了，想想明天兴许就死了，这时候再不放纵一下，未免可惜。错和对。……多吓人的字眼！……谁知道呢？没准儿接着整理那些信才是天底下最大的错，浪费所有人的工夫，也浪费我自己的——我有那么多想法，一辈子也根本想不完。”
+那之后不久，他似乎靠一个小发明走了运，而依我看，正是这步运毁了他的前程——运气这东西毁掉前程的还少吗。我始终没弄明白他的发明究竟是什么，同关门有点关系，是安在门底下的一种拉动装置，让门轻轻合上，不叫风吹得吱呀作响。一个犹太人买下了这项发明，付给马尔科维奇的钱足以让他信心十足地以为自己的财运到了。当然并没有，他的发明从此再没走运过，可他当时骄傲和幸福得都要涨破了，在瓦西里岛上一套小公寓里安了家——并且遇见了薇拉·米哈伊洛夫娜。我多希望能如实描摹出他讲到这一段时整个人换了一副什么样。先前说起童年、父亲、最初为糊口挣扎、跟老东家过的那些日子时，他并不想遮掩灵魂里那些恶毒、怨怼和嫉妒。
+
+===Original===
+
+He had even emphasised it, I might fancy, for my own especial benefit, so that I might see that he was not such a weak, romantic, sentimental creature as I had supposed﻿—although God knows I had never fancied him romantic. Now when he spoke of his wife his whole body changed. “She married me out of pity,” he told me. “I hated her for that, and I loved her for that, and I hate and love her for it still.”
+Here I interrupted him and told him that perhaps it was better that he should not confide in me the inner history of his marriage.
+“Why not?” he asked me suspiciously.
+“Because I’m only an acquaintance, you scarcely know me. You may regret it afterwards when you’re in another mood.”
+“Oh, you English!” he said contemptuously; “you’re always to be trusted. As a nation you’re not, but as one man to another you’re not interested enough in human nature to give away secrets.”
+“Well, tell me what you like,” I said. “Only I make no promises about anything.”
+“I don’t want you to,” he retorted; “I’m only telling you what everyone knows. Wasn’t I aware from the first moment that she married me out of pity, and didn’t they all know it, and laugh and tell her she was a fool. She knew that she was a fool too, but she was very young, and thought it fine to sacrifice herself for an idea. I was ill and I talked to her about my future. She believed in it, she thought I could do wonderful things if only someone looked after me. And at the same time despised me for wanting to be looked after.﻿ ﻿… And then I wasn’t so ugly as I am now. She had some money of her own, and we took in lodgers, and I loved her, as I love her now, so that I could kiss her feet and then hate her because she was kind to me. She only cares for her sister, Nina; and because I was jealous of the girl and hated to see Vera good to her I had her to live with us, just to torture myself and show that I was stronger than all of them if I liked.﻿ ﻿… And so I am, than her beastly uncle the doctor and all the rest of them﻿—let him do what he likes.﻿ ﻿…”
+It was the first time that he had mentioned Semyonov.
+“He’s coming back,” I said.
+“Oh, is he?” snarled Markovitch. “Well, he’d better look out.” Then his voice, his face, even the shape of his body, changed once again. “I’m not a bad man, Ivan Andreievitch. No, I’m not.﻿ ﻿… You think so of course, and I don’t mind if you do.
+
+===Chinese===
+
+他甚至故意——我倒觉得，是特意讲给我听的——把它渲染了一番，好叫我明白他并非我想象的那种软弱、多情、感伤的货色，虽然天知道我从没觉得他多情。可一说起妻子，他整个人都变了。“她是出于怜悯才嫁给我的，”他告诉我，“为此我恨她，也为此我爱她，到如今我还是又恨又爱。”
+到这里我打断他，说他婚事的内情，也许还是不必向我倾吐为好。
+“为什么不能？”他狐疑地问。
+“因为我不过是个相识的人，你几乎不了解我。日后你换了心境，也许会后悔。”
+“哼，你们英国人！”他不屑地说，“人家老是信得过你们。作为一个国家，你们不是那样；可是人对人，你们对人性又不那么上心，不至于把秘密泄露出去。”
+“那你想说什么就说什么吧，”我说，“只是我什么都不答应。”
+“我也不要你答应，”他顶了一句，“我讲的不过是人人都知道的事。她出于怜悯嫁给我，我头一刻就明白，他们大家不也知道吗，笑她，说她是个傻子。她自己知道傻，可她那时年轻得很，觉得为一个理想牺牲自己很了不起。我正病着，跟她谈我的将来。她信了，她以为只要有人照应我，我能干出惊天动地的事。同时又瞧不起我要人照应。……再说，那时我还没现在这么丑。她自己有点钱，我们收房客，我爱她，像现在一样爱，爱到可以亲她的脚，又因为她待我好而恨她。她心里只有她妹妹尼娜；我嫉妒那姑娘，见不得薇拉对她好，偏把她接来同住，就为折磨我自己，也显示只要我愿意，我比他们所有的人都强。……我确实强，比她那位当医生的畜生舅舅，比他们那一帮子都强——随他干什么去。……”
+这是他头一回提起谢苗诺夫。
+“他要回来了。”我说。
+“哦，是吗？”马尔科维奇咆哮道，“好啊，他最好小心点。”接着他的嗓音、他的脸、连他身子的形状，又都变了。“我不是坏人，伊万·安德烈耶维奇。不，我不是。……你当然那么想，你想你的，我不在乎。
+
+===Original===
+
+But I love Vera, and if she loved me I could do great things. I could astonish them all. I hear them say, ‘Ah, that Nicholas Markovitch, he’s no good﻿ ﻿… with his inventions. What did a fine woman like that marry such a man for?’ I know what they say. But I’m strong if I like. I gave up drink when I wished. I can give up anything. And when I succeed they’ll see﻿—and then we’ll have enough money not to need these people staying with us and despising us.﻿ ﻿…”
+“No one despises you, Nicolai Leontievitch,” I interrupted.
+“And what does it matter if they do?” he fiercely retorted. “I despise them﻿—all of them. It’s easy for them when everything goes well with them, but with me everything goes wrong. Everything!﻿ ﻿… But I’m strong enough to make everything go right﻿—and I will.”
+This was, for the time, the end of his confidences. He had, I was sure, something further to tell me, some plan, some purpose, but he decided suddenly that he would keep it to himself, although I am convinced that he had only told me his earlier story in order that I might understand this new idea of his. But I did not urge him to tell me. My interest in life had not yet sufficiently revived; it was, after all, none of my business.
+For the rest, it seemed that he had been wildly enthusiastic about the war at its commencement. He had had great ideas about Russia, but now he had given up all hope. Russia was doomed; and Germany, whom he hated and admired, would eat her up. And what did it matter? Perhaps Germany would “run Russia,” and then there would be order and less thieving, and this horrible war would stop. How foolish it had been to suppose that anyone in Russia would ever do anything. They were all fools and knaves and idle in Russia﻿—like himself.
+And so he left me.
+
+===Chinese===
+
+可我爱薇拉，她若爱我，我能干出大事。我能让他们全都大吃一惊。我听见他们说：‘唉，那个尼古拉·马尔科维奇，他不行……搞他那些发明。那么好的一个女人，嫁给这么个东西图什么？’他们说什么我知道。可我强着呢，只要我愿意。我想戒酒就戒了。我什么都戒得掉。等我成了，他们瞧着吧——到那时我们的钱够了，就不用这些人住在我们家、瞧不起我们了。……”
+“没有人瞧不起你，尼古拉·列昂季耶维奇。”我打断他。
+“就算瞧得起又怎样？”他狠狠地顶回来，“我还瞧不起他们呢——他们一概。他们事事顺遂，说漂亮话容易，可我事事不顺。事事！……可我够强，强得能把事事都扳过来——我一定扳过来。”
+这一番掏心窝的话，到此暂告一段。我敢肯定，他还有话要对我说，有什么打算、什么图谋，可他忽然决定藏进自己肚里，虽然我深信，他把早年的经历讲给我听，无非是要我领会他这个新的念想。但我没有催他说。我对人生的兴致还没缓过来；说到底，这不关我的事。
+至于其余的，看起来开战那阵子他曾对战争狂热过。他对俄国有过宏大的构想，如今却全然绝望了。俄国完了；他既恨又敬佩的德国会把她吞掉。可那又有什么要紧？没准儿德国来“管俄国”，倒会有秩序，偷窃也少些，这场可怖的战争也会停下来。指望俄国有谁会做成什么事，这是何等的愚蠢。俄国人人都是蠢货、无赖、懒骨头——跟他自己一个样。
+他就这么离开了我。
+
+### XI / XI
+===Original===
+
+On Christmas Eve, late in the evening, I went into a church. It was my favourite church in Petrograd, rising at the English Prospect end of the Quay, with its white rounded towers pure and quiet and modest.
+I had been depressed all day. I had not been well, and the weather was harsh, a bitterly cold driving wind beating down the streets and stroking the ice of the canal into a dull grey colour. Christmas seemed to lift into sharper, bitterer irony the ghastly horrors of this end endless war. Last Christmas I had been too ill to care, and the Christmas before I had been at the Front when the war had been young and full of hope, and I had seen enough nobility and self-sacrifice to be reassured about the true stuff of the human soul. Now all that seemed to be utterly gone. On the one side my mind was filled with my friends, John Trenchard and Marie Ivanovna. The sacrifice that they had made seemed to be wicked and useless. I had lost altogether that conviction of the continuance and persistence of their souls that I had, for so long, carried with me. They were dead, dead﻿ ﻿… simply dead. There at the Front one had believed in many things. Here in this frozen and starving town, with every ghost working against every human, there was assurance of nothing﻿—only deep foreboding and an ominous silence. The murder of Rasputin still hung over every head. The first sense of liberty had passed, and now his dirty malicious soul seemed to be watching us all, reminding us that he had not left us, but was waiting for the striking of some vast catastrophe that the friends whom he had left behind him to carry on his work were preparing. It was this sense of moving so desperately and so hopelessly in the dark that was with me. Any chance that there had seemed to be of Russia rising from the war with a free soul appeared now to be utterly gone. Before our eyes the powers that ruled us were betraying us, laughing at us, selling us. And we did not know who was our enemy, who our friend, whom to believe, of whom to take counsel. Peculation and lying and the basest intrigue was on every side of us, hunger for which there was no necessity, want in a land packed with everything. I believe that there may have been very well another side to the picture, but at that time we could not see; we did not wish to see, we were blindfolded men.﻿ ﻿…
+
+===Chinese===
+
+圣诞前夜，夜深时分，我走进一座教堂。那是我在彼得格勒最喜欢的教堂，矗立在大堤的英国大街口，白色的圆塔纯净、安静、谦卓。
+我整天心情低沉。身体不适，天气又严酷，一阵刺骨的疾风顺着街道刮过来，把运河上的冰拂成一种呆滞的灰色。圣诞节似乎把这场没完没了的战争的可怖惨状，抬举成更尖利、更辛辣的讽刺。去年圣诞我病得顾不上在意；再前一年圣诞，我在前线，那时战争还年轻，还满怀希望，我见够了高贵与自我牺牲，尽可对人类灵魂真正的质地放宽心。如今这一切似乎荡然无存。一方面，我心里装着我的朋友约翰·特伦查德和玛丽·伊万诺夫娜。他们所作的牺牲，如今看来既邪恶又无用。我早已失去那种信念——相信他们的灵魂仍在延续、仍在持存——这信念我曾随身携带了那么久。他们死了，死了……就是死了。在前线的时候，人还信仰过许多东西。而在这座冻馁之城，每一个鬼魅都在同每一个活人作对，什么都不再可靠——只有深深的预感和不祥的寂静。拉斯普京被谋杀的阴云，仍旧压在每个人头上。初闻消息时的解脱感已经过去，如今他那肮脏恶毒的灵魂仿佛仍在盯着我们大家，提醒我们他并没有离开，只是在等一场大浩劫落下——那场浩劫，正由他留下继续他事业的党羽们筹备着。正是这种在黑暗中拼命挣扎、全无指望地摸索的感觉，一直缠着我。俄国带着自由的灵魂从战争中站起来的任何机会——哪怕曾经仿佛有过——如今看来也已完全断绝。我们眼睁睁看着统治者背叛我们、嘲笑我们、出卖我们。而我们不知道谁是敌人，谁是朋友，该信谁，该向谁讨主意。贪贿、谎言和最下流的阴谋在我们四面，本不必有的饥饿，本应丰足的土地上的匮乏。我相信这幅图画很可能还有另一面，可在那时我们看不见；也不愿看见——我们是蒙着眼的人。……
+
+===Original===
+
+I entered the church and found that the service was over. I passed through the aisle into the little rounded cup of dark and gold where the altars were. Here there were still collected a company of people, kneeling, some of them, in front of the candles, others standing there, motionless like statues, their hands folded, gazing before them. The candles flung a mist of dim embroidery upon the walls, and within the mist the dark figures of the priests moved to and fro. An old priest with long white hair was standing behind a desk close to me, and reading a long prayer in an unswerving monotonous voice. There was the scent of candles and cold stone and hot human breath in the little place. The tawdry gilt of the icons glittered in the candlelight, and an echo of the cold wind creeping up the long dark aisle blew the light about so that the gilt was like flashing piercing eyes. I wrapped my *shuba* closely about me, and stood there lost in a hazy, indefinite dream.
+I was comforted and touched by the placid, mild, kindly faces of those standing near me. “No evil here.﻿ ﻿…” I thought. “Only ignorance, and for that others are responsible.”
+I was lost in my dream and I did not know of what I was dreaming. The priest’s voice went on, and the lights flickered, and it was as though someone, a long way off, were trying to give me a message that it was important that I should hear, important for myself and for others. There came over me, whence I know not, a sudden conviction of the fearful power of Evil, a sudden realisation, as though I had been shown something, a scene or a picture or writing which had brought this home to me.﻿ ﻿… The lights seemed to darken, the priest’s figure faded, and I felt as though the message that someone had been trying to deliver to me had been withdrawn. I waited a moment, looking about me in a bewildered fashion, as though I had in reality just woken from sleep. Then I left the church.
+Outside the cold air was intense. I walked to the end of the Quay and leaned on the stone parapet. The Neva seemed vast like a huge, white, impending shadow; it swept in a colossal wave of frozen ice out to the far horizon, where tiny, twinkling lights met it and closed it in.
+
+===Chinese===
+
+我走进教堂，发现礼拜已经结束。我穿过侧廊，走进那个圆圆的、金黑交织的小小圣坛区。
+这里还聚着一群人，有的跪在烛前，有的站在那里一动不动，像雕像一般，双手交叠，凝望着前方。烛光在墙上投下一片朦胧的锦绣般的雾，雾中神甫们黑色的身影来来去去。一位长发皓首的老神甫站在我近旁的读经台后，用一种平稳而单调的声音诵着长长的祷文。小小的地方弥漫着蜡烛、冷石头和人的热气息的气味。圣像上俗艳的描金在烛光里闪烁，一股寒风顺着长长的黑暗侧廊溜进来的余息把烛火吹得摇晃，那些金色便像一双双闪动的、刺人的眼睛。我裹紧身上的皮袄，站在那里，沉入一场模糊而恍惚的梦。
+身旁那些人平和、温良、慈爱的面容给了我安慰和触动。“这里没有邪恶。……”我想。“只有愚昧，而那要怪的不是他们。”
+我沉在梦里，却不知道自己梦的是什么。神甫的声音继续着，灯焰摇曳，仿佛有个人在很远的地方，正竭力要传给我一个讯息，一个我务必听到的讯息，对我、对别人都至关紧要。不知从哪里，我突然生出一个确信：邪恶有着何等可怕的力量；一种陡然的领悟，仿佛有人给我看了什么——一幅场景、一张画、一行文字——把这事钉进了我心里。……灯光似乎暗了下去，神甫的身影淡了，我觉得那个一直想传给我的讯息，仿佛又收了回去。我等了片刻，茫然地环顾四周，仿佛真的刚刚从睡梦中醒来。随后我离开了教堂。
+外面寒气砭骨。我走到大堤尽头，倚在石栏上。涅瓦河浩浩茫茫，像一片巨大、惨白、当头压下的阴影；它化作一列冰封的巨浪，一直铺展到遥远的天际，那里几点闪烁的微光迎着它，把它围拢。
+
+===Original===
+
+The bridges that crossed it held forth their lights, and there were the gleams, like travelling stars, of the passing trams, but all these were utterly insignificant against the vast body of the contemptuous ice. On the farther shore the buildings rose in a thin, tapering line, looking as though they had been made of black tissue paper, against the solid weight of the cold, stony sky. The Peter and Paul Fortress, the towers of the Mohammedan Mosque were thin, immaterial, ghostly, and the whole line of the town was simply a black pencilled shadow against the ice, smoke that might be scattered with one heave of the force of the river. The Neva was silent, but beneath that silence beat what force and power, what contempt and scorn, what silent purposes?
+I saw then, near me, and gazing, like myself, on to the river the tall, broad figure of a peasant, standing, without movement, black against the sky.
+He seemed to dominate the scene, to be stronger and more contemptuous than the ice itself, but also to be in sympathy with it.
+I made some movement, and he turned and looked at me. He was a fine man, with a black beard and noble carriage. He passed down the Quay and I turned towards home.
+
+===Chinese===
+
+跨河的桥梁亮着灯火，过路的电车拖着星星般流动的光，可在那傲视一切、浩大无边的冰体面前，这一切都渺小得不值一顾。对岸的楼宇细细尖尖地排成一线，衬在冷而多石的、沉甸甸的天幕上，仿佛是黑纸剪出来的。彼得保罗要塞、清真寺的尖塔，都单薄、缥缈、如鬼似魅；整条城市的轮廓线，映在冰上不过是一道铅笔描出的黑影，像一缕烟，河的力量只消一耸身就能把它吹散。涅瓦河沉默着。可那沉默底下，跳动着怎样的力量与伟力，怎样的轻蔑与讥嘲，怎样无声的图谋？
+这时我看见，在我近旁，有一个农民模样的人，高大魁伟，同我一样凝望着河，一动不动地站着，衬着天空，一身黑影。
+他仿佛凌驾着整个景象，比冰本身更强悍、更傲慢，却又同它心意相通。
+我稍稍动了一下，他转过头来看我。他是条好汉，黑胡须，仪表堂堂。他沿着大堤走过去了，我也转身回家。
+
+### XII / 十二
+===Original===
+
+About four o’clock on Christmas afternoon I took some flowers to Vera Michailovna. I found that the long sitting-room had been cleared of all furniture save the big table and the chairs round it. About a dozen middle-aged ladies were sitting about the table and solemnly playing Lotto. So serious were they that they scarcely looked up when I came in. Vera Michailovna said my name and they smiled and some of them bowed, but their eyes never left the numbered cards. “*Dvar﻿ ﻿… Peedecat﻿ ﻿… Cheteeriy﻿ ﻿… Zurock Tree﻿ ﻿… Semdecet Voisim*”﻿ ﻿… came from a stout and good-natured lady reading the numbers as she took them from the box. Most of the ladies were healthy, perspiring, and of a most amiable appearance. They might, many of them, have been the wives of English country clergymen, so domestic and unalarmed were they. I recognised two Markovitch aunts and a Semyonov cousin.
+There was a hush and a solemnity about the proceedings. Vera Michailovna was very busy in the kitchen, her face flushed and her sleeves rolled up; Sacha, the servant, malevolently assisting her and scolding continually the stout and agitated country girl who had been called in for the occasion.
+“All goes well,” Vera smilingly assured me. “Half-past six it is﻿—don’t be late.”
+“I will be in time,” I said.
+“Do you know, I’ve asked your English friend. The big one.”
+“Lawrence?﻿ ﻿… Is he coming?”
+“Yes. At least I understood so on the telephone, but he sounded confused. Do you think he will want to come?”
+“I’m sure he will,” I answered.
+“Afterwards I wasn’t sure. I thought he might think it impertinent when we know him so little. But he could easily have said if he didn’t want to come, couldn’t he?”
+There seemed to me something unusual in the way that she asked me these questions. She did not usually care whether people were offended or no. She had not time to consider that, and in any case she despised people who took offence easily.
+I would perhaps have said something, but the country girl dropped a plate and Sacha leapt upon the opportunity. “Drunk!﻿ ﻿… What did I say, having such a girl? Is it not better to do things for yourself? But no﻿—of course no one cares for my advice, as though last year the same thing.﻿ ﻿…” And so on.
+I left them and went home to prepare for the feast.
+I returned punctually at half-past six and found everyone there.
+
+===Chinese===
+
+圣诞节下午四点钟光景，我带了些鲜花去看薇拉·米哈伊洛夫娜。只见长客厅里的家具全搬空了，只剩那张大桌子和桌边的椅子。十几位中年太太围桌坐着，一本正经地玩罗托牌。她们那么投入，我进门时几乎没人抬头。薇拉·米哈伊洛夫娜念了我的名字，她们笑了笑，有几位点了点头，可眼睛始终没离开那些标着号码的牌。“Dvar… Peedecat… Cheteeriy… Zurock Tree… Semdecet Voisim”……——一位胖胖的和气太太从盒子里摸出号码牌，拖着调子念出来。太太们大多身体健康、满面红光、一团和气。她们当中许多人，看着就像英国乡村牧师的太太，那么居家，那么安泰。我认出两位马尔科维奇家的姑妈和一位谢苗诺夫家的表亲。
+这场面透着一种肃静和郑重。薇拉·米哈伊洛夫娜正在厨房里忙得不可开交，脸通红，袖子挽得老高；女仆萨莎黑着脸给她打下手，嘴里不停地骂那个临时叫来帮忙的、胖乎乎慌了神的乡下丫头。
+“一切都顺利，”薇拉笑吟吟地跟我说，“六点半开席——可别迟到。”
+“我准时到。”我说。
+“您知道吗，我把您那位英国朋友也请了。大个子那位。”
+“劳伦斯？……他来吗？”
+“来。至少我在电话里是这么领会的，不过他声音听着慌慌的。您说他会愿意来吗？”
+“他一定愿意。”我回答。
+“后来我又拿不准了。想也许他觉得我们跟他交情还浅，这样请他冒失。可他要是不愿意来，说一声不就得了，对不对？”
+她问这些话的样子，我觉得有点异样。她平日并不在乎人家恼不恼。她没工夫去想这个，何况她本来就瞧不起动不动见怪的人。
+我也许还想说什么，乡下丫头摔了一个盘子，萨莎立刻抓住机会发作：“喝多了！……我早说什么来着，雇这么个丫头？什么事不如自己动手？可没人听我的，去年不也是这样。……”如此等等。
+我离开她们，回家去为赴宴打扮。
+六点半我准时回来，人都到齐了。
+
+===Original===
+
+Many of the ladies had gone, but the aunts remained, and there were other uncles and some cousins. We must have been in all between twenty and thirty people. The table was now magnificently spread. There was a fine glittering Father Christmas in the middle, a Father Christmas of German make, I am afraid. Ribbons and frosted strips of coloured paper ran in lines up and down the cloth. The *zakuska* were on a side-table near the door﻿—herrings and ham and smoked fish and radishes and mushrooms and tongue and caviar and, most unusual of all in those days, a decanter of vodka.
+No one had begun yet; everyone stood about, a little uneasy and awkward, with continuous glances flung at the *zakuska* table. Of the company Markovitch first caught my eye. I had never seen him so clean and smart before. His high, piercing collar was of course the first thing that one saw; then one perceived that his hair was brushed, his beard trimmed, and that he wore a very decent suit of rather shiny black. This washing and scouring of him gave him a curiously subdued and imprisoned air; I felt sympathetic towards him; I could see that he was anxious to please, happy at the prospect of being a successful host, and, tonight, most desperately in love with his wife. That last stood out and beyond all else. His eyes continually sought her face; he had the eyes of a dog watching and waiting for its master’s appreciative word.
+I had never before seen Vera Michailovna so fine and independent and, at the same time, so kind and gracious. She was dressed in white, very plain and simple, her shining black hair piled high on her head, her kind, good eyes watching everyone and everything to see that all were pleased. She, too, was happy tonight, but happy also in a strange, subdued, quiescent way, and I felt, as I always did about her, that her soul was still asleep and untouched, and that much of her reliance and independence came from that. Uncle Ivan was in his smart clothes, his round face very red and he wore his air of rather ladylike but inoffensive superiority. He stood near the table with the *zakuska*, and his eyes rested there. I do not now remember many of the Markovitch and Semyonov relations. There was a tall thin young man, rather bald, with a short black moustache; he was nervous and self-assertive, and he had a high, shrill voice. He talked incessantly.
+
+===Chinese===
+
+太太们走了大半，姑妈们留下了，又来了几位舅舅和一些表亲。我们总共大约有二三十人。桌子此刻摆得极为丰盛。当中立着一个亮闪闪的漂亮圣诞老人——恐怕是德国货。彩带和结着霜纹的彩色纸条一条条横竖拉过桌布。下酒小菜（zakuska）摆在门边的一张条桌上——青鱼、火腿、熏鱼、小萝卜、蘑菇、口条、鱼子酱，还有那个年头最不寻常的——一瓶伏特加。
+还没人动筷；大家都站着，有点拘谨，有点不自在，眼睛却不住往摆小菜的条桌上瞟。这一屋子人里，马尔科维奇最先撞进我眼里。我从没见他这么干净、这么齐整过。那副又高又尖的领子自然是第一眼就看见的；再看才发觉他头发梳过了，胡子修过了，身上那套黑西服虽有点发亮，倒也相当体面。这一番洗刷拾掇，给他平添一种古怪的驯顺和拘囚之气；我对他生出几分同情；看得出他一心想讨人喜欢，盼着当好一个风光的主人，而且今晚，正死心塌地地爱着他的妻子。这最后一条压倒了一切。他的眼睛不断地找她的脸；那是一双狗的眼睛，巴巴地望着、等着主人一句称许。
+我也从没见过薇拉·米哈伊洛夫娜这样华贵、这样自主，同时又这样和蔼、这样优雅。她一身白衣，素净简单，乌亮的头发高高堆在头顶，那双善良的眼睛照看着每一个人、每一样东西，务求大家尽兴。她今晚也是快乐的，但那快乐也是奇特地收敛着、静息着，而我对她一向的感觉又一次浮上来：她的灵魂还在沉睡，无人触动，她那许多的从容与自主，正是由此而来。伊万舅舅穿上了他的漂亮衣裳，圆脸红扑扑的，带着他那副有点娘气却不招人厌的优越神气。他站在摆小菜的桌边，眼睛就落在那上面。马尔科维奇家和谢苗诺夫家的亲戚，如今我记不得几位了。有一个又高又瘦的年轻人，头发已相当稀，留着两撇黑短髭；他神经质又好强，嗓门又高又尖，说个不停。
+
+===Original===
+
+There were several delightful, middle-aged women, quiet and ready to be pleased with everything﻿—the best Russian type of all perhaps, women who knew life, who were generously tolerant, kindhearted, with a quiet sense of humour and no nonsense about them. There was one fat red-faced man in a very tight black coat, who gave his opinion always about food and drink. He was from Moscow﻿—his name Paul Leontievitch Rozanov﻿—and I met him on a later occasion of which I shall have to tell in its place. Then there were two young girls who giggled a great deal and whispered together. They hung around Nina and stroked her hair and admired her dress, and laughed at Boris Grogoff and anyone else who was near them.
+Nina was immensely happy. She loved parties of course, and especially parties in which she was the hostess. She was like a young kitten or puppy in a white frock, with her hair tumbling over her eyes. She was greatly excited, and as joyous as though there were no war, and no afflicted Russia, and nothing serious in all the world. This was the first occasion on which I suspected that Grogoff cared for her. Outwardly he did nothing but chaff and tease her, and she responded in that quick rather sharp and very often crudely personal way at which foreigners for the first time in Russian company so often wonder. Badinage with Russians so quickly passes to lively and noisy quarrelling, which in its turn so suddenly fades into quiet contented amiability that it is little wonder that the observer feels rather breathless at it all. Grogoff was a striking figure, with his fine height and handsome head and bold eyes, but there was something about him that I did not like. Immensely self-confident, he nevertheless seldom opened his mouth without betraying great ignorance about almost everything. He was hopelessly ill-educated, and was the more able therefore from the very little knowledge that he had to construct a very simple Socialist creed in which the main statutes were that everything should be taken from the rich and given to the poor, the peasants should have all the land, and the rulers of the world be beheaded. He had no knowledge of other countries, although he talked very freely of what he called his “International Principles.”
+
+===Chinese===
+
+还有几位很可爱的中年妇人，安静，对什么都乐意满意——兴许是俄国人里最好的一种类型，懂生活，宽厚能容，心肠好，有不动声色的幽默，也不装腔作势。有个红脸膛的胖子，穿一件紧绷绷的黑上衣，对吃喝永远有高见。他是莫斯科来的——名叫帕维尔·列昂季耶维奇·罗扎诺夫——后来我还在另一个场合遇见他，那件事我到时再讲。还有两个年轻姑娘，老咯咯地笑，交头接耳。她们缠着尼娜，摸她的头发，夸她的裙子，笑鲍里斯·格罗戈夫，也笑身边随便什么人。
+尼娜快活极了。她本来就爱热闹，尤其爱她自己当女主人的热闹。她像一只穿着白裙裳的小猫儿小狗儿，头发披散下来遮住眼睛。她兴奋得很，快活得仿佛世上没有战争，没有受难的俄国，天下没有任何正经事。正是在这个场合，我头一回疑心格罗戈夫对她有意。他表面上光会打趣她、逗弄她，她回敬起来又快又尖，常常直戳人家的私处——初到俄国人堆里的外国人见了，总要纳罕。同俄国人打趣，三言两语就变作热闹的大吵，大吵又忽然化为安安静静的融洽亲热，难怪旁观的人要被弄得喘不过气来。格罗戈夫仪表堂堂，个子高，头型好看，眼神大胆，可他身上有我不喜欢的地方。他自信得不得了，偏偏一张嘴就露出对几乎样样事的一窍不通。他受的教育少得没救，也正因此，凭着肚里那一点点知识，搭起一套极简单的社会主义信条，主要条款是：把富人的统统拿过来分给穷人，土地全归农民，把统治世界的人一律砍头。别国他一无所知，却大谈特谈他所谓的“国际原则”。
+
+===Original===
+
+I could not respect him as I could many Russian revolutionaries, because he had never on any occasion put himself out or suffered any inconvenience for his principles, living as he did, comfortably, with all the food and clothes that he needed. At the same time he was, on the other hand, kindly and warmhearted, and professed friendship for me, although he despised what he called my “Capitalistic tendencies.” Had he only known, he was far richer and more autocratic than I!
+In the midst of this company Henry Bohun was rather shy and uncomfortable. He was suspicious always that they would laugh at his Russian (what mattered it if they did?), and he was distressed by the noise and boisterous friendliness of everyone. I could not help smiling to myself as I watched him. He was learning very fast. He would not tell anyone now that “he really thought that he did understand Russia,” nor would he offer to put his friends right about Russian characteristics and behaviour. He watched the young giggling girls, and the fat Rozanov, and the shrill young man with ill-concealed distress. Very far these from the Lizas and Natachas of his literary imagination﻿—and yet not so far either, had he only known.
+He pinned all his faith, as I could see, to Vera Michailovna, who did gloriously fulfil his self-instituted standards. And yet he did not know her at all! He was to suffer pain there too.
+At dinner he was unfortunately seated between one of the giggling girls and a very deaf old lady who was the great-aunt of Nina and Vera. This old lady trembled like an aspen leaf, and was continually dropping beneath the table a little black bag that she carried. She could make nothing of Bohun’s Russian, even if she heard it, and was under the impression that he was a Frenchman. She began a long quivering story about Paris to which she had once been, how she had lost herself, and how a delightful Frenchman had put her on her right path again.﻿ ﻿… “A chivalrous people, your countrymen”﻿ ﻿… she repeated, nodding her head so that her long silver earrings rattled again﻿—“gay and chivalrous!” Bohun was not, I am afraid, as chivalrous as he might have been, because he knew that the girl on his other side was laughing at his attempts to explain that he was not a Frenchman. “Stupid old woman!” he said to me afterwards. “She dropped her bag under the table at least twenty times!”
+
+===Chinese===
+
+我敬重不了他，不像敬重许多俄国革命者那样，因为他从来没有为他的原则费过一点心、吃过一点亏，日子过得舒舒服服，吃的穿的样样不缺。不过另一方面，他为人厚道热心，对我表示友好，尽管瞧不起他所谓的我那些“资本主义倾向”。他哪里知道，他比我阔得多，也专横得多！
+在这一屋子人当中，亨利·博亨显得相当羞怯、局促。他老是疑心人家会笑话他的俄语（笑话了又怎样？），又让大伙儿的吵嚷和热络的亲热弄得苦不堪言。我看着他，禁不住暗自发笑。他学得很快。如今他再不会逢人便说“他真的认为自己确实懂得俄国”了，也不会主动去纠正朋友们对俄国人性情举止的看法了。他望着那两个咯咯笑的姑娘、胖子罗扎诺夫和那个尖嗓门的年轻人，掩饰不住地发窘。这些人同他文学想象里的丽莎们和娜塔莎们相去千里——其实也并不那么远，只是他不知道罢了。
+我看得出，他把全部信心押在薇拉·米哈伊洛夫娜身上，而她也确实辉煌地达到了他自己立下的标准。可他根本不了解她！他在她那儿也要吃苦头的。
+入席时，不巧他被安排在两个咯咯笑的姑娘之一和一位极聋的老太太中间——老太太是尼娜和薇拉的姨婆。老太太抖得像白杨叶子，手里一只小黑提包不住往桌下掉。博亨的俄语她听不出名堂，就算听见了也不成，一口咬定他是法国人。她颤颤巍巍讲起一段长长的往事，说她有一年到过巴黎，怎么迷了路，一位可爱的法国人怎么把她引回正路……“一个侠义的民族，您的同胞……”她连连点头，点得长长的银耳坠子直晃——“又快活又侠义！”恐怕博亨并没有拿出他本可以有的侠义，因为他知道另一边的姑娘正在笑话他百般解释自己不是法国人的努力。“蠢老太婆！”事后他跟我说，“她的包往桌子底下掉了至少二十回！”
+
+===Original===
+
+Meanwhile the astonishing fact was that the success of the dinner was Jerry Lawrence. He was placed on Vera Michailovna’s left hand, Rozanov, the Moscow merchant near to him, and I did not hear him say anything very bright or illuminating, but everyone felt, I think, that he was a cheerful and dependable person. I always felt, when I observed him, that he understood the Russian character far better than any of us. He had none of the self-assertion of the average Englishman and, at the same time, he had his opinions and his preferences. He took every kind of chaff with good-humoured indifference, but I think it was above everything else his tolerance that pleased the Russians. Nothing shocked him, which did not at all mean that he had no code of honour or morals. His code was severe and stern, but his sense of human fallibility, and the fine fight that human nature was always making against stupendous odds stirred him to a fine and comprehending clarity. He had many faults. He was obstinate, often dull and lethargic, in many ways grossly ill-educated and sometimes wilfully obtuse﻿—but he was a fine friend, a noble enemy, and a chivalrous lover. There was nothing mean nor petty in him, and his views of life and the human soul were wider and more all-embracing than in any Englishman I have ever known. You may say of course that it is sentimental nonsense to suppose at all that the human soul is making a fine fight against odds. Even I, at this period, was tempted to think that it might be nonsense, but it is a view as good as another, after all, and so ignorant are all of us that no one has a right to say that anything is impossible!
+After drinking the vodka and eating the *zakuska*, we sat down to table and devoured crayfish soup. Everyone became lively. Politics of course, were discussed.
+I heard Rozanov say, “Ah, you in Petrograd! What do you know of things? Don’t let me hurt anyone’s feelings, pray.﻿ ﻿… Most excellent soup, Vera Michailovna﻿—I congratulate you.﻿ ﻿… But you just wait until Moscow takes things in hand. Why only the other day Maklakoff said to a friend of mine﻿—‘It’s all nonsense,’ he said.”
+And the shrill-voiced young man told a story﻿—“But it wasn’t the same man at all. She was so confused when she saw what she’d done, that I give you my word she was on the point of crying. I could see tears﻿ ﻿… just trembling﻿—on the edge.
+
+===Chinese===
+
+与此同时，一件出人意料的事是：这顿饭席上的主心骨竟是杰里·劳伦斯。他坐在薇拉·米哈伊洛夫娜左手边，莫斯科商人罗扎诺夫挨着他。我没听见他说出什么特别机警、特别精辟的话来，可是我觉得，人人都感到这是个快活可靠的人。我每次观察他，总觉得他比我们谁都更懂得俄国人的性格。他没有一般英国人的那种好强争先，同时又有他的主见和好恶。人家怎么打趣他，他都好脾气地由它去，但我想，最讨俄国人喜欢的，还是他那份宽容。什么也不能叫他吃惊，而这绝不等于他没有荣誉或道德的准绳。他的准绳严正峻厉，但他对人性难免有过的认识，对人性在同压倒性的厄运搏斗时打的那场漂亮仗的认识，把他磨炼出一种明澈通达。他有许多毛病。他固执，常常迟钝疲沓，许多方面受的教育少得可怜，有时还故意装糊涂——可他是个好朋友，是个磊落的对手，是个侠骨的情人。他身上没有一点卑劣小气，他对人生和人类灵魂的见解，比我知道的任何英国人都更宽广、更能包容。你当然可以说，认定人类灵魂在同厄运打一场漂亮仗，本来就是多愁善感的胡话。就连我，在那个时期，也曾忍不住想这兴许就是胡话；可这见解毕竟同别的见解一样站得住，何况我们人人都这么无知，谁也没有资格说什么事绝不可能！
+喝了伏特加、吃了小菜，我们入席，狼吞虎咽地吃龙虾汤。人人都活跃起来。政治，当然，谈起来了。
+我听见罗扎诺夫说：“唉，你们彼得格勒！你们懂什么事？请别叫我伤了谁的感情。……汤好极了，薇拉·米哈伊洛夫娜——恭喜您。……不过你们就等着莫斯科出手吧。前几天马拉科夫还跟我的一个朋友说呢——‘全是胡扯，’他说。”
+那个尖嗓门的年轻人讲起一段故事——“可那根本不是同一个人。她看见自己闯的祸，慌成那样，我向您起誓，她差点儿哭出来。我看得见眼泪……就在眼边上打颤。
+
+===Original===
+
+‘Oh, I beg your pardon,’ she said, and the man was such a fool.﻿ ﻿…”
+Markovitch was busy about the drinks. There was some sherry and some light red wine. Markovitch was proud of having been able to secure it. He was beaming with pride. He explained to everybody how it had been done. He walked round the table and stood, for an instant, with his hand on Vera Michailovna’s shoulder. The pies with fish and cabbage in them were handed round. He jested with the old great-aunt. He shouted in her ear:
+“Now, Aunt Isabella﻿ ﻿… some wine. Good for you, you know﻿—keep you young.﻿ ﻿…”
+“No, no, no﻿ ﻿…” she protested, laughing and shaking her earrings, with tears in her eyes. But he filled her glass and she drank it and coughed, still protesting.
+“Thank you, thank you,” she chattered as Bohun dived under the table and found her bag for her. I saw that he did not like the crayfish soup, and was distressed because he had so large a helping.
+He blushed and looked at his plate, then began again to eat and stopped.
+“Don’t you like it?” one of the giggling girls asked him. “But it’s very good. Have another ‘Pie!’ ”
+The meal continued. There were little suckling pigs with *kasha*, a kind of brown buckwheat. Everyone was gayer and gayer. Now all talked at once, and no one listened to anything that anyone else said. Of them all, Nina was by far the gayest. She had drunk no wine﻿—she always said that she could not bear the nasty stuff, and although everyone tried to persuade her, telling her that now when you could not get it anywhere, it was wicked not to drink it, she would not change her mind. It was simply youth and happiness that radiated from her, and also perhaps some other excitement for which I could not account. Grogoff tried to make her drink. She defied him. He came over to her chair, but she pushed him away, and then lightly slapped his cheek. Everyone laughed. Then he whispered something to her. For an instant the gaiety left her eyes. “You shouldn’t say that!” she answered almost angrily. He went back to his seat. I was sitting next to her, and she was very charming to me, seeing that I had all that I needed and showing that she liked me. “You mustn’t be gloomy and ill and miserable,” she whispered to me. “Oh! I’ve seen you! There’s no need. Come to us and we’ll make you as happy as we can﻿—Vera and I.﻿ ﻿… We both love you.”
+
+===Chinese===
+
+‘哦，请原谅，’她说，偏那男人蠢得要命。……”
+马尔科维奇张罗着酒水。有些雪利酒，还有些淡红酒。马尔科维奇为居然能弄到这些得意得很，脸上放着光。他逢人就讲这是怎么弄到的。他绕着桌子走，在薇拉·米哈伊洛夫娜椅子边站了一瞬，手搭在她肩上。鱼肉白菜馅的烤饼传了一圈。他同老姨婆打趣，凑着她的耳朵喊：
+“来，伊莎贝拉姨婆……喝点酒。对您有好处，知道吗——保您年轻。……”
+“不，不，不……”她直摆手，笑得耳坠子直晃，眼里含着泪。他还是给她斟满了，她喝了，呛咳着，还在推辞。
+“谢谢，谢谢，”她絮絮地说，博亨钻到桌子底下替她把包捡了上来。我看他不喜欢那龙虾汤，面前那么一大碗，愁得慌。
+他脸红了，低头看盘子，又动手吃，又停下。
+“您不喜欢吗？”一个爱笑的姑娘问他，“这很好吃的。再来一块‘饼’吧！”
+席面继续。上了乳猪配荞麦粥（kasha），一种棕色的荞麦粒。大家越来越快活。这时人人同时说话，谁也不听别人说什么。所有人里头，数尼娜最快活。她滴酒未沾——她总说那劳什子她受不了，任凭大家劝，说如今这东西哪儿也弄不到，不喝是造孽，她也不改口。从她身上四溢出来的，纯粹是青春和快乐，兴许还有另一种我说不上来的兴奋。格罗戈夫逼她喝酒。她偏不依。他凑到她椅子边，她把他推开，又轻轻扇了他一个嘴巴。大家都笑。接着他凑到她耳边说了句什么。有一瞬，她眼里的快活不见了。“不许说这个！”她答道，几乎是气恼了。他回了座。我坐在她旁边，她对我非常好，看我什么都不缺，还流露出喜欢我的意思。“不许闷闷不乐、病病歪歪、愁眉苦脸的，”她凑在我耳边说，“哦！我都看见了！用不着那样。到我们这儿来，我们尽力让您快活——我和薇拉。……我们都爱您。”
+
+===Original===
+
+“My dear, I’m much too old and stupid for you to bother about!”
+She put her hand on my arm. “I know that I’m wicked and care only for pleasure.﻿ ﻿… Vera’s always saying so. But I can be better if you want me to be.”
+This was flattering, but I knew that it was only her general happiness that made her talk like that. And at once she was after something else. “Your Englishman,” she said, looking across the table at Lawrence, “I like his face. I should be frightened of him, though.”
+“Oh no, you wouldn’t,” I answered. “He wouldn’t hurt anyone.”
+She continued to look at him and he, glancing up, their eyes met. She smiled and he smiled. Then he raised his glass and drank.
+“I mustn’t drink,” she called across the table. “It’s only water and that’s bad luck.”
+“Oh, you can challenge any amount of bad luck﻿—I’m sure,” he called back to her.
+I fancied that Grogoff did not like this. He was drinking a great deal. He roughly called Nina’s attention.
+“Nina﻿ ﻿… Ah﻿—Nina!”
+But she, although I am certain that she heard him, paid no attention.
+He called again more loudly:
+“Nina﻿ ﻿… Nina!”
+“Well?” She turned towards him, her eyes laughing at him.
+“Drink my health.”
+“I can’t. I have only water.”
+“Then you must drink wine.”
+“I won’t. I detest it.”
+“But you must.”
+He came over to her and poured a little red wine into her water. She turned and emptied the glass over his hand. For an instant his face was dark with rage.
+“I’ll pay you for that,” I heard him whisper.
+She shrugged her shoulders. “He’s tiresome, Boris.﻿ ﻿…” she said, “I like your Englishman better.”
+We were ever gayer and gayer. There were now of course no cakes nor biscuits, but there was jam with our tea, and there were even some chocolates. I noticed that Vera and Lawrence were getting on together famously. They talked and laughed, and her eyes were full of pleasure.
+Markovitch came up and stood behind them, watching them. His eyes devoured his wife.
+“Vera!” he said suddenly.
+“Yes!” she cried. She had not known that he was behind her; she was startled. She turned round and he came forward and kissed her hand. She let him do this, as she let him do everything, with the indulgence that one allows a child. He stood, afterwards, half in the shadow, watching her.
+And now the moment for the event of the evening had arrived.
+
+===Chinese===
+
+“亲爱的，我太老太蠢，不值得你费心！”
+她把手搭在我胳膊上。“我知道我又坏又贪玩。……薇拉总这么说。可您要我做更好的人，我就做得成。”
+这话叫人受用，可我知道，不过是她满心的快活让她这么说罢了。一转眼她又想起别的。“您那位英国人，”她说，眼睛越过桌子望着劳伦斯，“我喜欢他的脸。不过我会怕他。”
+“哦不，您不会怕的，”我回答，“他不会伤人。”
+她继续望着他，他一抬眼，两下目光相遇。她笑了，他也笑了。随后他举起杯子，喝了。
+“我不许自己喝酒，”她隔着桌子喊，“我只有水，喝水是要倒霉的。”
+“哦，多少霉运您都斗得过——我保险。”他隔着桌子回她。
+我察觉格罗戈夫不喜欢这样。他酒喝得很凶。他粗声粗气地喊尼娜：
+“尼娜……喂——尼娜！”
+可她分明听见了，却只当没有。
+他更大声地喊：
+“尼娜……尼娜！”
+“干什么？”她转过脸去，眼睛里全是笑他。
+“祝我健康。”
+“祝不成。我只有水。”
+“那就得喝酒。”
+“我不。我讨厌酒。”
+“你必须喝。”
+他走过去，往她的水里兑了一点红酒。她一转身，把整杯水泼在他手上。有一瞬，他的脸气得发黑。
+“这笔账我要你还。”我听见他低声说。
+她耸耸肩。“他真烦人，鲍里斯。……”她说，“我更喜欢您那位英国人。”
+我们越来越快活。如今当然没有蛋糕饼干了，可茶里果子酱管够，甚至还有几块巧克力。我注意到薇拉和劳伦斯谈得极投机。他们有说有笑，她眼里满是欢喜。
+马尔科维奇走过来，站在他们身后望着。他的眼睛恨不得把妻子吞下去。
+“薇拉！”他忽然喊。
+“哎！”她应了一声。她不知道他在身后，吓了一跳。她转过身，他上前吻了她的手。她由他这样做，就像由着他做一切事那样，带着大人容让孩子的纵容。随后他站到半阴影里，望着她。
+这时，今夜正戏的时刻到了。
+
+===Original===
+
+The doors of Markovitch’s little workroom were suddenly opened, and there﻿—instead of the shabby untidy dark little hole﻿—there was a splendid Christmas tree blazing with a hundred candles. Coloured balls and frosted silver and wooden figures of red and blue hung all about the tree﻿—it was most beautifully done. On a table close at hand were presents. We all clapped our hands. We were childishly delighted. The old great-aunt cried with pleasure. Boris Grogoff suddenly looked like a happy boy of ten. Happiest and proudest of them all was Markovitch. He stood there, a large pair of scissors in his hand, waiting to cut the string round the parcels. We said again and again, “Marvellous!” “Wonderful!” “Splendid!”﻿ ﻿… “But this year﻿—however did you find it, Vera Michailovna?” “To take such trouble!﻿ ﻿…” “Splendid! Splendid!” Then we were given our presents. Vera, it was obvious had chosen them, for there was taste and discrimination in the choice of every one. Mine was a little old religious figure in beaten silver﻿—Lawrence had a silver snuffbox.﻿ ﻿… Everyone was delighted. We clapped our hands. We shouted. Someone cried “Cheers for our host and hostess!”
+We gave them, and in no half measure. We shouted. Boris Grogoff cried, “More cheers!”
+It was then that I saw Markovitch’s face that had been puckered with pleasure like the face of a delighted child suddenly stiffen, his hand moved forward, then dropped. I turned and found, standing in the doorway, quietly watching us, Alexei Petrovitch Semyonov.
+
+===Chinese===
+
+马尔科维奇那间小工作室的门忽然打开，那里面——不再是那间寒酸、杂乱、黑魆魆的小破屋——立着一棵辉煌的圣诞树，上百支蜡烛烧得正旺。彩色小球、结霜的银饰、红红蓝蓝的木头小人挂满一树——布置得漂亮极了。近旁一张桌上摆着礼物。我们都拍起手来，欢喜得像一群孩子。老姨婆高兴得直哭。鲍里斯·格罗戈夫一下子像个十岁的快活男孩。所有人里最快活、最得意的，是马尔科维奇。他站在那儿，手里攥着一把大剪刀，等着剪开包裹上的绳子。我们一迭声地说“妙极了！”“了不起！”“好漂亮！”……“今年这光景——您是怎么弄到的，薇拉·米哈伊洛夫娜？”“费这么大心思！……”“漂亮！漂亮！”然后礼物分到各人手里。一望便知是薇拉挑的，因为每一件都挑得有品味、有分别。我的是一尊锤揲银的小圣像——劳伦斯得了一只银鼻烟盒。……人人欢喜。我们拍手，欢呼。有人喊：“为我们的男女主人欢呼三声！”
+我们欢呼了，而且毫不吝啬。我们大喊。鲍里斯·格罗戈夫喊：“再来三声！”
+就在那时，我看见马尔科维奇那张乐得皱作一团的孩子似的脸忽然僵住，他的手往前一伸，又垂了下去。我一回头，看见阿列克谢·彼得罗维奇·谢苗诺夫站在门口，静静地望着我们。
+
+### XIII / XIII
+===Original===
+
+I stared at him. I could not take my eyes away. I instantly forgot everyone else, the room, the tree, the lights.﻿ ﻿… With a force, with a poignancy and pathos and brutality that were more cruel than I could have believed possible that other world came back to me. Ah! I could see now that all these months I had been running away from this very thing, seeking to pretend that it did not exist, that it had never existed. All in vain﻿—utterly in vain. I saw Semyonov as I had just seen him, sitting on his horse outside the shining white house at O﻿—﻿—. Then Semyonov operating in a stinking room, under a red light, his arms bathed in blood; then Semyonov and Trenchard; then Semyonov speaking to Marie Ivanovna, her eyes searching his face; then that day when I woke from my dream in the orchard to find his eyes staring at me through the bright green trees, and afterwards when we went in to look at her dead; then worst of all that ride back to the “Stab” with my hand on his thick, throbbing arm.﻿ ﻿… Semyonov in the Forest, working, sneering, hating us, despising us, carrying his tragedy in his eyes and defying us to care; Semyonov that last time of all, vanishing into the darkness with his “Nothing!” that lingering echo of a defiant desperate soul that had stayed with me, against my bidding, ever since I had heard it.
+What a fool had I been to know these people! I had felt from the first to what it must lead, and I might have avoided it and I would not. I looked at him, I faced him, I smiled. He was the same as he had been. A little stouter, perhaps, his pale hair and square-cut beard looking as though it had been carved from some pale honey-coloured wood, the thick stolidity of his long body and short legs, the squareness of his head, the coldness of his eyes and the violent red of his lips, all were just as they had been﻿—the same man, save that now he was in civilian clothes, in a black suit with a black bow tie. There was a smile on his lips, that same smile half sneer half friendliness that I knew so well. His eyes were veiled.﻿ ﻿…
+He was, I believe, as violently surprised to see me as I had been to see him, but he held himself in complete control!
+He said, “Why, Durward!﻿ ﻿… Ivan Andreievitch!” Then he greeted the others.
+I was able, now, to notice the general effect of his arrival.
+
+===Chinese===
+
+我盯着他看。眼睛挪不开。顷刻间其他一切我都忘了——房间、圣诞树、灯火。……那个世界带着一股力量，带着一种酸楚、悲怆和残狠，回到我身上，其残酷超出了我所能相信的程度。啊！我如今才明白，这几个月来我一直在逃避的正是这个，硬要装作它不存在，装作它从来不曾存在过。全都白费——全然白费。我看见谢苗诺夫，像方才看见的那样，骑在马上，停在O———那座亮闪闪的白房子外。然后是谢苗诺夫在一间恶臭的手术室里，红灯光下开刀，双臂浸在血里；然后是谢苗诺夫和特伦查德；然后是谢苗诺夫同玛丽·伊万诺夫娜说话，她的眼睛在他脸上搜寻；然后是那一天，我从果园的梦里醒来，发现他的眼睛隔着鲜绿的树丛盯着我，随后我们进屋去看她死了的样子；再然后，最难受的，是回“大本营”的那一路，我的手放在他粗壮的、脉搏突突跳的手臂上。……谢苗诺夫在“林中”，工作着，讥诮着，恨我们，鄙夷我们，把他的悲剧扛在眼睛里，挑衅似的看谁敢来怜惜；还有最后一面的谢苗诺夫，一声“没有！”便隐入黑暗，那一声余音，一个桀骜而绝望的灵魂留下的回响，自从我听见它，便不听我的吩咐，一直缠着我。
+我结识这些人，是何等的傻！我起初就预感到这一切必将引向哪里，我本可以避开，却偏不避开。我望着他，面对着他，微笑了。他还是老样子。也许稍稍发福了些，淡色的头发和修剪齐整的胡须，仿佛是用浅蜜色的木头雕出来的；长长的身子和短短的腿那样敦实厚重；方方的头颅，冷冷的眼睛，嘴唇红得扎眼——一切仍是老样子——同一个人，只是如今穿上了便服，一套黑西装，系一条黑蝴蝶结。他唇上挂着笑，还是那种半讥半亲的笑，我再熟悉不过。他的眼睛蒙着一层纱。……
+我相信，他见到我，其震惊之烈决不亚于我见到他，可他把一切都控制得纹丝不露！
+他说：“咦，德沃德！……伊万·安德烈耶维奇！”接着便同其他人见礼。
+此刻我才顾得上留意他到场产生的整体效果。
+
+===Original===
+
+It was as though a cold wind had suddenly burst through the windows, blown out all the candles upon the tree and plunged the place into darkness. Those who did not know him felt that, with his entrance, the gaiety was gone. Markovitch’s face was pale, he was looking at Vera who, for an instant, had stood, quite silently, staring at her uncle, then, recovering herself, moved forward.
+“Why, Uncle Alexei!” she cried, holding out her hand. “You’re too late for the tree! Why didn’t you tell us? Then you could have come to dinner﻿ ﻿… and now it is all over. Why didn’t you tell us?”
+He took her hand, and, very solemnly, bent down and kissed it.
+“I didn’t know myself, dear Vera Michailovna. I only arrived in Petrograd yesterday; and then in my house everything was wrong, and I’ve been busy all day. But I felt that I must run in and give you the greetings of the season.﻿ ﻿… Ah, Nicholas, how are you? And you, Ivan?﻿ ﻿… I telephoned to you.﻿ ﻿… Nina, my dear.﻿ ﻿…” And so on. He went round and shook hands with them all. He was introduced to Bohun and Lawrence. He was very genial, praising the tree, laughing, shouting in the ears of the great-aunt. But no one responded. As so frequently happens in Russia the atmosphere was suddenly changed. No one had anything to say. The candles on the tree were blown out. Of course, the evening was not nearly ended. There would be tea and games, perhaps﻿—at any rate everyone would sit and sit until three or four if, for no other reason, simply because it demanded too much energy to rise and make farewells. But the spirit of the party was utterly dead.﻿ ﻿…
+The samovar hissed at the end of the table. Vera Michailovna sat there making tea for everyone. Semyonov (I should now in the heart of his relations, have thought of him as Alexei Petrovitch, but so long had he been Semyonov to me that Semyonov he must remain) was next to her, and I saw that he took trouble, talking to her, smiling, his stiff strong white fingers now and then stroking his thick beard, his red lips parting a little, then closing so firmly that it seemed that they would never open again.
+I noticed that his eyes often wandered towards me. He was uneasy about my presence there, I thought, and that disturbed me. I felt as I looked at him the same confusion as I had always felt. I did not hate him.
+
+===Chinese===
+
+仿佛一阵寒风猛然破窗而入，吹灭了树上所有的蜡烛，把整个地方推进了黑暗。不认识他的人也感觉到，他一进门，欢乐便没了。马尔科维奇脸色发白，他望着薇拉；薇拉方才有那么一瞬，一声不响地站着，直勾勾盯着她的舅舅，随后定住神，迎上前去。
+“哎呀，阿列克谢舅舅！”她叫道，伸出手去。“你来得太晚，圣诞树都完了！你怎么不早告诉我们？那样你还能赶上晚饭……如今全都结束了。你怎么不早告诉我们？”
+他握住她的手，郑重其事地俯身吻了吻。
+“我自己也不曾料到，亲爱的薇拉·米哈伊洛夫娜。我昨天才到彼得格勒；家里一切都乱着，我忙了一整天。可我觉得总得跑来一趟，给你们送上节日的问好。……啊，尼古拉斯，你好吗？还有你，伊万？……我给你打过电话。……妮娜，亲爱的。……”如此等等。他绕场一周，同所有人握手。人家给他引见了博亨和劳伦斯。他非常和气，夸圣诞树，哈哈笑，凑着老姑妈的耳朵大声嚷。可是没有人应景。正如俄国常有的事，气氛霎时变了。谁都没有话说了。树上的蜡烛熄了。当然，这个晚上还远没有到头。还会有茶，兴许还有游戏——无论如何，人人都会一直坐啊坐，坐到三四点钟，哪怕仅仅因为站起来告辞太费力气。可聚会的魂魄已经死透了。……
+茶炊在桌子那头嘶嘶响。薇拉·米哈伊洛夫娜坐在那里给每个人斟茶。谢苗诺夫（按说如今在他亲属中间，我本该管他叫阿列克谢·彼得罗维奇，可他在我心中做谢苗诺夫做了那么久，便只好仍是谢苗诺夫）坐在她旁边。我看得出他很费了些心思：同她说话，微笑，僵硬有力的白手指不时捋着浓须，红嘴唇微微张开，又闭得那样紧，仿佛再也不会张开。
+我注意到他的眼睛不时溜向我。我想，我在场叫他不安，而这也叫我不安。我望着他，感到同以往一样的迷乱。我并不恨他。
+
+===Original===
+
+His strength of character, his fearlessness, these things in a country famous for neither quality I was driven to admire and to respect. And I could not hate what I admired.
+And yet my fear gathered and gathered in volume as I watched him. What would he do with these people? What plans had he? What purpose? What secret, selfish ambitions was he out now to secure?
+Markovitch was silent, drinking his tea, watching his wife, watching us all with his nervous frowning expression.
+I rose to go and then, when I had said farewell to everyone and went towards the door, Semyonov joined me.
+“Well, Ivan Andreievitch,” he said. “So we have not finished with one another yet.”
+He looked at me with his steady unswerving eyes; he smiled.
+I also smiled as I found my coat and hat in the little hall. Sacha helped me into my *shuba*. He stood, his lips a little apart, watching me.
+“What have you been doing all this time?” he asked me.
+“I’ve been ill,” I answered.
+“Not bad, I hope.”
+“No, not bad. But enough to keep me very idle.”
+“As much of an optimist as ever?”
+“Was I an optimist?”
+“Why, surely. A charming one. Do you love Russia as truly as ever?”
+I laughed, my hand on the door. “That’s my affair, Alexei Petrovitch,” I answered.
+“Certainly,” he said, smiling. “You’re looking older, you know.”
+“You too,” I said.
+“Yes, perhaps. Would I still think you sentimental, do you suppose?”
+“It is of no importance, Alexei Petrovitch,” I said. “I’m sure you have other better things to do. Are you remaining in Petrograd?”
+He looked at me then very seriously, his eyes staring straight into mine.
+“I hope so.”
+“You will work at your practice?”
+“Perhaps.” He nodded to me. “Strange to find you here.﻿ ﻿…” he said. “We shall meet again. Good night.”
+He closed the door behind me.
+
+===Chinese===
+
+他性格的坚毅，他的无所畏惧——在一个以两者皆无著称的国度里，这两样逼得我不能不钦佩、不能不敬重。而我无法恨我所钦佩的人。
+然而我望着他，心头的惧意一阵阵增厚。他要拿这些人怎么样？他有什么盘算？什么目的？如今他出来，要攫取的是哪些见不得人的私欲？
+马尔科维奇沉默着喝茶，望着妻子，带着他那紧张皱眉的神情望着我们大家。
+我起身告辞，同大家道过别，朝门口走去，谢苗诺夫跟了上来。
+“呃，伊万·安德烈耶维奇，”他说。“看来咱们俩的账还没了呢。”
+他用那双稳稳不移的眼睛望着我；他微笑。
+我在小门厅里找到大衣和帽子，也报以微笑。萨莎帮着我穿皮袄。他站在一旁，嘴唇微微张着，望着我。
+“这一向你在做什么？”他问我。
+“我病了一场。”我答。
+“不要紧吧，我希望。”
+“嗯，不要紧。只是闲得很，什么都干不了。”
+“还是那么爱往好处想？”
+“我从前爱往好处想吗？”
+“那还用说。还是个招人喜欢的乐天派。你还像从前那样真心爱俄国吗？”
+我的手按在门上，笑了。“那是我的私事，阿列克谢·彼得罗维奇。”我答道。
+“当然。”他微笑着说。“你见老了呢，知道吗。”
+“你也一样。”我说。
+“是啊，也许。你猜，我如今还会觉得你多愁善感吗？”
+“这不打紧，阿列克谢·彼得罗维奇，”我说。“我确信您还有更要紧的正事。您要留在彼得格勒吗？”
+这时他非常严肃地看着我，眼睛直直盯进我的眼睛。
+“但愿如此。”
+“您要重操旧业行医？”
+“也许。”他向我点头。“想不到在这儿碰见你。……”他说。“我们还会见面的。晚安。”
+他随手替我关上了门。
+
+### XIV / XIV
+===Original===
+
+Next day I fell ill. I had felt unwell for several weeks, and now I woke up to a bad feverish cold, my body one vast ache, and at the same time impersonal, away from me, floating over above me, sinking under me, tied to me only by pain.﻿ ﻿…
+I was too utterly apathetic to care. The old woman who looked after my rooms telephoned to my doctor, a stout, red-faced jolly man, who came and laughed at me, ordered me some medicine, said that I was in a high fever, and left me. After that, I was, for several days, caught into a world of dreams and nightmares. No one, I think, came near me, save my old woman, Marfa, and a new acquaintance of mine, the Rat.
+The Rat I had met some weeks before outside my house. I had been returning one evening, through the dark, with a heavy bag of books which I had fetched from an English friend of mine who lodged in the Millionnaya. I had had a cab for most of the distance, but that had stopped on the other side of the bridge﻿—it could not drive amongst the rubbish pebbles and spars of my island. As I staggered along with my bag a figure had risen, as it seemed to me, out of the ground and asked huskily whether he could help me. I had only a few steps to go, but he seized my burden and went in front of me. I submitted. I told him my door and he entered the dark passage, climbed the rickety stairs and entered my room. Here we were both astonished. He, when I had lighted my lamp, was staggered by the splendour and luxury of my life, I, as I looked at him, by the wildness and uncouthness of his appearance. He was as a savage from the centre of Africa, thick ragged hair and beard, a powerful body in rags, and his whole attitude to the world primeval and utterly primitive. His mouth was cruel; his eyes, as almost always with the Russian peasant, mild and kindly. I do not intend to take up much space here with an account of him, but he did, after this first meeting, in some sort attach himself to me. I never learned his name nor where he lived; he was I should suppose an absolutely abominable plunderer and pirate and ruffian. He would appear suddenly in my room, stand by the door and talk﻿—but talk with the ignorance, naivete, brutal simplicity of an utterly abandoned baby. Nothing mystical or beautiful about the Rat.
+
+===Chinese===
+
+第二天我病倒了。几个星期以来我一直不舒服，如今一觉醒来，是一场凶险的热感冒，浑身上下没一处不疼，同时又觉得这身子不是自己的，离我而去，浮在我上方，沉到我脚下，只有疼痛还把它同我拴在一起。……
+我冷漠之极，满不在乎。照看我屋子的老太婆给我的医生打了电话——一个红脸膛的胖个子，快快活活，来了就冲我打趣，开了点药，说我发着高烧，便走了。此后一连几天，我被卷进一个梦与梦魇的世界。我想，除老太婆玛尔法和我新近结识的那位“耗子”，没有人靠近过我。
+耗子，是我几个星期前在家门口认识的。一天晚上，我摸黑回家，提着沉甸甸的一袋书，是从住在米利翁纳亚街的一位英国朋友那里取来的。大半路程我雇了马车，可到了桥那头就走不了了——我住的那个岛上遍地碎石瓦砾、木条杂物，马车没法行。我提着袋子踉踉跄跄走着，一条人影像是从地里冒出来似的，沙着嗓子问要不要帮忙。我本只剩几步路，他却一把夺过我的重负，走在我前头。我由他去了。我告诉了他我的房门，他便钻进黑洞洞的过道，爬上摇摇晃晃的楼梯，进了我的屋子。
+到了屋里，我们俩都吃了一惊。我点上灯，他为我生活的阔绰奢华而咋舌；我望着他，也为他那副野人般的粗蠢模样而咋舌。他活像从中部非洲来的野人，乱蓬蓬的头发和胡须，一身破衣裹着的强壮身子，对世界的整个态度是太古的、全然原始的。他的嘴残忍；眼睛呢，同俄国庄稼汉几乎无一例外的一样，温良和善。我不打算在这里花太多笔墨写他，只是自那第一次见面后，他多少算是缠上了我。我从没打听出他的名字，也不知道他住哪儿；我料想他是个彻头彻尾、无可救药的劫掠者、海盗、恶棍。他会突然出现在我屋里，站在门边说话——可那谈吐，是无知、天真、粗鲁的简单，像个完全没人管的婴孩。耗子身上没有一丝神秘或美好的东西。
+
+===Original===
+
+He did not disguise from me in the least that there was no crime that he had not committed﻿—murder, rape, arson, immorality of the most hideous, sacrilege, the basest betrayal of his best friends﻿—he was not only savage and outlaw, he was deliberate anarchist and murderer. He had no redeeming point that I could anywhere discover. I did not in the least mind his entering my room when he pleased. I had there nothing of any value; he could take my life even, had he a mind to that.﻿ ﻿… The naive abysmal depths of his depravity interested me. He formed a kind of attachment to me. He told me that he would do anything for me. He had a strange tact which prevented him from intruding upon me when I was occupied. He was as quick as any cultured civilised cosmopolitan to see if he was not wanted. He developed a certain cleanliness; he told me, with an air of disdainful superiority, that he had been to the public baths. I gave him an old suit of mine and a pair of boots. He very seldom asked for anything; once and again he would point to something and say that he would like to have it; if I said that he could not he expressed no disappointment; sometimes he stole it, but he always acknowledged that he had done so if I asked him, although he would lie stupendously on other occasions for no reason at all.
+“Now you must bring that back,” I would say sternly.
+“Oh no, *barin*.﻿ ﻿… Why? You have so many things. Surely you will not object. Perhaps I will bring it﻿—and perhaps not.”
+“You must certainly bring it,” I would say.
+“We will see,” he would say, smiling at me in the friendliest fashion.
+He was the only absolutely happy Russian I have ever known. He had no passages of despair. He had been in prison, he would be in prison again. He had spasms of the most absolute ferocity. On one occasion I thought that I should be his next victim, and for a moment my fate hung, I think, in the balance. But he changed his mind. He had a real liking for me, I think. When he could get it, he drank a kind of furniture polish, the only substitute in these days for vodka. This was an absolutely killing drink, and I tried to prove to him that frequent indulgence in it meant an early decease. That did not affect him in the least. Death had no horror for him although, I foresaw, with justice as after events proved, that if he were faced with it he would be a very desperate coward.
+
+===Chinese===
+
+他一点也不向我隐瞒：天下没有一桩罪他不曾犯过——凶杀、强奸、纵火、最丑恶的淫行、渎神、对至交好友最下作的背叛——他不仅是野人和法外之徒，还是个成心的无政府主义者、杀人犯。他身上找不出任何一点可赎救的地方。他高兴进我屋子就进，我毫不在乎。屋里没有任何值钱的东西；他若想要，取我性命都行。……他那种天真烂漫、深不见底的堕落，倒让我觉得有趣。
+他对我生出了一种依恋。他对我说，他为我什么都肯干。他有一种古怪的乖觉，我忙的时候从不来搅扰。主人不欢迎他时，他一眼就看出来，同任何有教养的文明世界公民一样灵敏。他还渐渐讲究起干净来；他带着居高临下的鄙夷神气告诉我，他去公共澡堂洗过澡了。我给了他一套旧衣裳、一双靴子。他极少开口要什么；偶尔指一指某样东西，说他想要；我说不行，他也不露出失望；有时干脆偷走，可只要我问他，他总承认是自己拿的——尽管在别的场合，他会毫无来由地撒下弥天大谎。
+“那东西您得给我送回来。”我会严厉地说。
+“哦，不行，老爷。……为什么呢？您的物件这么多。您总不至于舍不得吧。兴许我送回来——兴许不。”
+“你一定得送回来。”我说。
+“再说吧。”他说，冲我极亲热地笑着。
+他是我认识的唯一一个绝对快活的俄国人。他没有绝望的时刻。他坐过牢，往后还会坐牢。他会突发十足的兽性。有一回我以为自己就要成为他的下一个牺牲品了，有一瞬间，我的命运大约真是悬在半空的。可他改了主意。我想，他是真心喜欢我。弄得到的时候，他喝一种家具上光蜡水，那是那些年头伏特加唯一的代用品。这东西是绝对要命的饮料，我竭力向他证明，常喝它就意味着早死。这话对他毫无影响。死亡吓不着他——尽管我预感（后来的事证明我没预感错），真到面对面时，他会是个丧胆落魄的大懦夫。
+
+===Original===
+
+He liked very much my cigarettes, and I gave him these on condition that he did not spit sunflower seeds over my floor. He kept his word about this.
+He chatted incessantly, and sometimes I listened and sometimes not. He had no politics and was indeed comfortably ignorant of any sort of geography or party division. There were for him only the rich and the poor. He knew nothing about the war, but he hoped, he frankly told me, that there would be anarchy in Petrograd, so that he might rob and plunder.
+“I will look after you then, *barin*,” he answered me, “so that no one shall touch you.” I thanked him. He was greatly amused by my Russian accent, although he had no interest in the fact that I was English, nor did he want to hear in the least about London or any foreign town. Marfa, my old servant, was, of course, horrified at this acquaintanceship of mine, and warned me that it would mean both my death and hers. He liked to tease and frighten her, but he was never rude to her and offered sometimes to help her with her work, an offer that she always indignantly refused. He had some children, he told me, but he did not know where they were. He tried to respect my hospitality, never bringing any friends of his with him, and only once coming when he was the worse for drink. On that occasion he cried and endeavoured to embrace me. He apologised for this the next day.
+They would try to take him soon, he supposed, for a soldier, but he thought that he would be able to escape. He hated the police, and would murder them all if he could. He told me great tales of their cruelty, and he cursed them most bitterly. I pointed out to him that society must be protected, but he did not see why this need be so. It was, he thought, wrong that some people had so much and others so little, but this was as far as his social investigations penetrated.
+He was really distressed by my illness. Marfa told me that one day when I was delirious he cried. At the same time he pointed out to her that, if I died, certain things in my rooms would be his. He liked a silver cigarette case of mine, and my watch chain, and a signet ring that I wore. I saw him vaguely, an uncertain shadow in the mists of the first days of my fever.
+
+===Chinese===
+
+他非常喜欢我的香烟，我便给他抽，条件是不许往我地板上吐葵花子壳。这一点他倒说了算数。
+他话匣子一开就没完，有时我听，有时不听。他没有政治，说实在的，对任何地理或党派之分都懵然不知，倒也安生。在他眼里只有富人和穷人。战争的事他一概不知，但他坦白对我说，他盼着彼得格勒大乱，好让他抢个痛快。
+“到那时我会罩着您，老爷，”他回答我，“谁也不许碰您一根汗毛。”我谢了他。我的俄国口音叫他乐不可支，尽管我是英国人这事他毫无兴趣，伦敦也好哪个外国城市也好，他一丁点也不想听。我的老仆玛尔法，自然被我这段交情吓坏了，警告我说这早晚要了我们主仆两条命。他爱逗她吓她，可从不对她无礼，有时还主动帮她干活——这类好意回回都被她愤愤地拒绝。他说他有几个孩子，可不知道都在哪儿。他尽力顾全我的体面，从不带朋友上门，只有一次喝得半醉来了。那一回他哭了，还硬要搂我。第二天他为这事道了歉。
+他想，他们很快就要抓他去当兵了，不过他觉得他逃得掉。他恨警察，要是能，会把他们斩尽杀绝。他给我讲了许多警察如何凶残的故事，咒他们咒得咬牙切齿。我对他说，社会总得有人保护，可他不明白为什么非这样不可。有的人那么多、有的人那么少，他觉得这不对——他的社会调查研究，也就到此为止了。
+我的病真叫他难过。玛尔法告诉我，有一天我说胡话，他还哭了。可同时他又向她指出，我要是死了，屋里有些东西就归他了。他喜欢我的银烟盒、我的表链，还有我戴的那枚图章戒指。发头几天烧的那片迷雾里，我影影绰绰见过他，一道飘忽不定的影子。
+
+===Original===
+
+I was not, I suppose, in actual fact, seriously ill, and yet I abandoned myself to my fate, allowing myself to slip without the slightest attempt at resistance, along the easiest way, towards death or idiocy or paralysis, towards anything that meant the indifferent passivity of inaction. I had bad, confused dreams. The silence irritated me. I fancied to myself that the sea ought to make some sound, that it was holding itself deliberately quiescent in preparation for some event. I remember that Marfa and the doctor prevented me from rising to look from my window that I might see why the sea was not roaring. Someone said to me in my dreams something about “Ice,” and again and again I repeated the word to myself as though it were intensely significant. “Ice! Ice! Ice!﻿ ﻿… Yes, that was what I wanted to know!” My idea from this was that the floor upon which I rested was exceedingly thin, made only of paper in fact, and that at any moment it might give way and precipitate me upon the ice. This terrified me, and the way that the cold blew up through the cracks in the floor was disturbing enough. I knew that my doctor thought me mad to remain in such a place. But above all I was overwhelmed by the figure of Semyonov. He haunted me in all my dreams, his presence never left me for a single instant. I could not be sure whether he were in the room or no, but certainly he was close to me﻿ ﻿… watching me, sneering at me as he had so often done before.
+I was conscious also of Petrograd, of the town itself, in every one of its amazingly various manifestations. I saw it all laid out as though I were a great height above it﻿—the fashionable streets, the Nevski and the Morskaia with the carriages and the motorcars and trams, the kiosks and the bazaars, the women with their baskets of apples, the boys with the newspapers, the smart cinematographs, the shop in the Morskaia with the coloured stones in the window, the oculist and the pastrycook’s and the hairdressers and the large “English shop” at the corner of the Nevski, and Pivato’s the restaurant, and close beside it the art shop with popular postcards and books on Serov and Vrubel, and the Astoria Hotel with its shining windows staring on to St. Isaac’s Square.
+
+===Chinese===
+
+实际上，我大概算不上病得沉重，可我自暴自弃听凭命运摆布，不作丝毫抵抗，顺坡滑下去，滑向死亡、白痴或瘫痪，滑向任何意味着麻木不仁、无所作为的东西。
+我做着混乱的噩梦。寂静叫我烦躁。我恍惚觉得大海本该有些声响，是它故意按住自己不动，在为什么大事做着准备。我记得玛尔法和医生拦住我，不让我起身去窗口看看，大海为什么不咆哮。梦里有人对我说了句关于“冰”的话，我便一遍遍在心里重复这个词，仿佛它意味深长。“冰！冰！冰！……对了，这正是我想知道的！”由此我生出个念头：我躺着的这层地板薄极了，其实是纸糊的，随时会塌，把我摔到冰上去。这念头吓坏了我，寒气从地板缝里灌上来的那股劲，也够叫人心惊。我知道，医生觉得我待在这种地方简直是疯了。但最要命的是谢苗诺夫的身影。他纠缠着我所有的梦，一刻不曾离开我。我说不准他究竟在不在屋里，可他肯定就在我近旁……盯着我，讥诮我，像他从前常做的那样。
+我也感知着彼得格勒，感知着这座城本身，感知它那千奇百怪的方方面面。我仿佛从极高的地方俯瞰它整个摊开在下面——时兴的街道，马车、汽车、电车往来其间的涅夫斯基大街和莫尔斯卡亚街，售货亭和集市，损着苹果篮的女人，卖报的男孩，漂亮的电影院，莫尔斯卡亚街那家橱窗里摆着彩色宝石的铺子，眼科医生、糕点铺、理发店，涅夫斯基大街拐角上的那家大“英国商店”，皮瓦托餐馆，紧挨着它的那家美术品店，卖大众明信片和谢罗夫、弗鲁贝尔画册，还有阿斯托利亚旅馆，亮闪闪的窗子正对着圣以撒广场。
+
+===Original===
+
+And I saw the Nevski, that straight and proud street, filled with every kind of vehicle and black masses of people, rolling like thick clouds up and down, here and there, the hum of their talk rising like mist from the snow. And there was the Kazan Cathedral, haughty and proud, and the book shop with the French books and complete sets of Chekhov and Merejkowsky in the window, and the bridges and the palaces and the square before the Alexander Theatre, and Elisseieff’s the provision shop, and all the banks, and the shops with gloves and shirts, all looking ill-fitting as though they were never meant to be worn, and then the little dirty shops poked in between the grand ones, the shop with rubber goods and the shop with an Aquarium, goldfish and snails and a tortoise, and the shop with oranges and bananas. Then, too, there was the Arcade with the theatre where they acted *Romance* and *Potash and Perlmutter* (almost as they do in London), and on the other side of the street, at the corner of the Sadovia, the bazaar with all its shops and its trembling mist of people. I watched the Nevski, and saw how it slipped into the Neva with the Red Square on one side of it, and St. Isaac’s Square on the other, and the great station at the far end of it, and about these two lines the Neva and the Nevski, the whole town sprawled and crept, ebbed and flowed. Away from the splendour it stretched, dirty and decrepit and untended, here piles of evil flats, there old wooden buildings with cobbled courts, and the canals twisting and creeping up and down through it all. It was all bathed, as I looked down upon it, in coloured mist. The air was purple and gold and light blue, fading into the snow and ice and transforming it. Everywhere there were the masts of ships and the smell of the sea and rough deserted places﻿—and shadows moved behind the shadows, and yet more shadows behind *them*, so that it was all uncertain and unstable, and only the river knew what it was about.
+Over the whole town Semyonov and I moved together, and the ice and snow silenced our steps, and no one in the whole place spoke a word, so that we had to lower our voices and whispered.﻿ ﻿…
+
+===Chinese===
+
+我还看见涅夫斯基大街，那条笔直而骄傲的街，塞满各式车辆和黑压压的人群，人像浓云般滚滚地上下翻涌，说话的嗡嗡声像雾一样从雪地上腾起。那里有喀山大教堂，倨傲而气派；有那家书店，橱窗里是法文书和成套的契诃夫、梅列日科夫斯基；有桥梁、宫殿和亚历山大剧院前的广场；有叶利谢耶夫食品店，有所有的银行，有卖手套卖衬衫的铺子——那些货色看着都不合身，仿佛从来就没打算给人穿；还有挤在大铺子中间的那些脏兮兮的小店：卖橡胶用品的店，摆着水族箱、金鱼、螺蛳和一只乌龟的店，卖橙子香蕉的店。还有那座带剧院的拱廊商场，里面正演着《罗曼史》和《帕塔什与珀尔马特》（差不多跟伦敦演的一样），街对面萨多瓦街口，是有满铺满摊、人雾颤动的市场。
+我望着涅夫斯基大街，看它一头扎进涅瓦河，一边是红场，一边是圣以撒广场，街尽头是大车站；而整座城就绕着涅瓦河与涅夫斯基大街这两条线，蔓生着，爬行着，涨落着。离了那片繁华，它便伸展出去，肮脏、破败、无人照管：这边是一堆一堆的破烂公寓，那边是庭院铺着鹅卵石的老木屋，运河曲曲折折，在这一切中间穿来穿去。
+我俯瞰之下，这一切都浸在一团彩色的雾里。空气是紫的、金的、淡蓝的，融进冰雪，又把冰雪点化。处处是船的桅杆、海的气味和粗粝荒凉的角落——影子后面还有影子动，那些影子后面又有影子，于是这一切都恍惚不定，只有那条河知道自己打的什么主意。
+谢苗诺夫和我一道在整座城上空移动，冰雪压灭了我们的脚步，全城没有一个人说一句话，于是我们只得放低声音，窃窃私语。……
+
+### XV / 十五
+===Original===
+
+Suddenly I was better. I quite recovered from my fever and only lay still on my bed, weak, and very hungry. I was happy, happy as I had not been since I came to Petrograd. I felt all the luxury of convalescence creeping into my bones. All that I need do was to lie there and let people feed me and read a little if it did not make my head ache. I had a watercolour painted by Alexander Benois on the wall opposite me, a night in the Caucasus, with a heavy sweep of black hill, a deep blue steady sky, and a thin grey road running into endless distance. A pleasing picture, with no finality in its appeal﻿—intimate too, so that it was one’s own road and one’s own hill. I had bought it extravagantly, at last year’s *Mir Eskoustva*, and now I was pleased at my extravagance.
+Marfa was very good to me, feeding me, and being cross with me to make me take an interest in things, and acting with wonderful judgement about my visitors. Numbers of people, English and Russian, came to see me﻿—I had not known that I had so many friends. I felt amiable to all the world, and hopeful about it, too. I looked back on the period before my illness as a bad dream.
+People told me I was foolish to live out in this wretched place of mine, where it was cold and wild and lonely. And then when they came again they were not so sure, and they looked out on the ice that shone in waves and shadows of light under the sun, and thought that perhaps they too would try. But of course, I knew well that they would not.﻿ ﻿…
+As I grew stronger I felt an intense and burning interest in the history that had been developing when I fell ill. I heard that Vera Michailovna and Nina had called many times. Markovitch had been, and Henry Bohun and Lawrence.
+Then, one sunny afternoon, Henry Bohun came in and I was surprised at my pleasure at the sight of him. He was shocked at the change in me, and was too young to conceal it.
+“Oh, you do look bad!” were his first words as he sat down by my bed. “I say, are you comfortable here? Wouldn’t you rather be somewhere with conveniences﻿—telephone and lifts and things?”
+“Not at all!” I answered. “I’ve got a telephone. I’m very happy where I am.”
+“It is a queer place,” he said. “Isn’t it awfully unhealthy?”
+“Quite the reverse﻿—with the sea in front of it! About the healthiest spot in Petrograd!”
+“But I should get the blues here. So lonely and quiet.
+
+===Chinese===
+
+我忽然好起来了。热度退尽，只是还躺在床上，虚弱，而且饿得很。我快活，来彼得格勒以后从没这样快活过。康复期的奢侈滋味渗进了骨头里。我什么也不用做，只消躺着，让人喂，头不疼就读一点书。对面墙上挂着一幅亚历山大·贝努瓦的水彩，高加索的一夜：一道浓黑的山的弧线，一片沉静的深蓝天穹，一条灰色细路伸向无穷的远方。一幅叫人惬意的画，意味无穷又不把话说尽——还亲近，仿佛那路是我自己的路，山是我自己的山。去年在“艺术世界”（Mir Eskoustva）展览上我不惜血本买下了它，如今倒为自己的挥霍得意了。
+玛尔法待我极好，喂我吃的，跟我怄气好叫我打起精神，对我的来访者调度得极有分寸。一拨一拨的人，英国人俄国人，都来看我——我不知道自己竟有这么多朋友。我对全人类都和气起来，对世事也抱着希望了。回望病前那段日子，恍如一场噩梦。
+人人都说我傻，住在我这破地方，又冷又荒又孤单。可等他们再来，又拿不准了；他们望着窗外阳光下如波浪与光影般明亮的冰面，心想也许自己也该试试。当然，我心里有数，他们不会的。……
+身体一有劲，我对病倒时正在展开的那部历史，就烧起一股强烈的热望。听说薇拉·米哈伊洛夫娜和尼娜来过好几趟。马尔科维奇来过，亨利·博亨和劳伦斯也来过。
+后来，一个晴朗的下午，亨利·博亨进来了，我竟为自己的高兴吃了一惊。他见到我的变化吓了一跳，又年轻，藏不住。
+“哦，你气色可真糟！”他在我床边坐下，头一句就是这个。“我说，你住这儿舒服吗？不想搬到方便点的地方去——有电话、有电梯什么的？”
+“一点也不想！”我回答，“我有电话。住这儿快活得很。”
+“这地方真怪，”他说，“不是很不卫生吗？”
+“恰恰相反——门前就是海！全彼得格勒顶养人的地方！”
+“换了我可要发愁。这么孤零零、静悄悄的。
+
+===Original===
+
+Petrograd is a strange town! Most people don’t dream there’s a queer place like this.”
+“That’s why I like it,” I said. “I expect there are lots of queer places in Petrograd if you only knew.”
+He wandered about the room, looking at my few pictures and my books and my writing-table. At last he sat down again by my bed.
+“Now tell me all the news,” I said.
+“News?” he asked. He looked uncomfortable, and I saw at once that he had come to confide something in me. “What sort of news? Political?”
+“Anything.”
+“Well, politics are about the same. They say there’s going to be an awful row in February when the Duma meets﻿—but then other people say there won’t be a row at all until the war is over.”
+“What else do they say?”
+“They say Protopopoff is up to all sorts of tricks. That he says prayers with the Empress and they summon Rasputin’s ghost.﻿ ﻿… That’s all rot of course. But he does just what the Empress tells him, and they’re going to enslave the whole country and hand it over to Germany.”
+“What will they do that for?” I asked.
+“Why, then, the Czarevitch will have it﻿—under Germany. They say that none of the munitions are going to the Front, and Protopopoff’s keeping them all to blow up the people here with.”
+“What else?” I asked sarcastically.
+“No, but really, there’s something in it, I expect.” Henry looked serious and important. “Then on the other hand, Clutton-Davies says the Czar’s absolutely all right, dead keen on the war and hates Germany﻿ ﻿… *I* don’t know﻿—but Clutton-Davies sees him nearly every day.”
+“Anything else?” I asked.
+“Oh, food’s worse than ever! Going up every day, and the bread queues are longer and longer. The Germans have spies in the queues, women who go up and down telling people it’s all England’s fault.”
+“And people are just the same?”
+“Just the same; Donons’ and the Bear are crowded every day. You can’t get a table. So are the cinematographs and the theatres. I went to the Ballet last night.”
+“What was it?”
+“*La Fille Mal Gardée*﻿—Karsavina dancing divinely. Everyone was there.”
+This closed the strain of public information. I led him further.
+“Well, Bohun, what about our friends the Markovitches?” I asked. “How are you getting on there?”
+He blushed and looked at his boots.
+“All right,” he said. “They’re very decent.”
+Then he burst out with: “I say, Durward, what do you think of this uncle that’s turned up, the doctor chap?”
+
+===Chinese===
+
+彼得格勒是座奇怪的城！多数人做梦也想不到有这么个怪地方。”
+“我就喜欢它这点，”我说，“我看彼得格勒有的是怪地方，只看你知不知道。”
+他在屋里踱来踱去，看看我那几幅画、我的书和我的写字台。末了又在我床边坐下。
+“好了，把新闻都讲给我听。”我说。
+“新闻？”他反问，神情不自在，我一眼看出他是有心事要对我讲。“哪类新闻？政治的？”
+“随便什么。”
+“嗯，政治还是老样子。都说二月杜马开会要大闹一场——可又有人说，仗打完之前根本闹不起来。”
+“还说什么？”
+“说普罗托波波夫什么鬼把戏都玩。说他跟皇后一起祷告，两人一起召拉斯普京的亡魂。……当然是胡扯。可他确实皇后说什么他干什么，他们要把全国变成奴隶，交给德国。”
+“他们图什么？”我问。
+“嘿，那样皇储就能坐天下——在德国底下。都说军火根本没运到前线，普罗托波波夫全扣下了，留着炸这儿的老百姓。”
+“还有呢？”我讷谑地问。
+“不，说真的，我看这里头有名堂。”亨利一副郑重其事的样子。“可另一方面，克拉顿-戴维斯说沙皇完全没问题，打仗死心塌地，恨德国入骨……我就不知道了——不过克拉顿-戴维斯差不多天天见他。”
+“还有别的吗？”
+“哦，吃的比任何时候都紧！天天涨价，面包队越排越长。德国人往队伍里派了奸细，都是女人，来来回回地跟人说这全是英国的错。”
+“人呢？还是老样子？”
+“老样子；多农餐厅和熊餐厅天天客满，桌子都抢不着。电影院剧院也一样。我昨晚看芭蕾去了。”
+“什么戏？”
+“《关不住的女儿》——卡萨维娜跳得跟仙女似的。谁都在场。”
+公共消息这一路就到此为止。我引他往深处走。
+“那么，博亨，咱们的朋友马尔科维奇一家怎么样？”我问，“你在那儿处得如何？”
+他红了脸，看自己的靴子。
+“挺好，”他说，“人都很不赖。”
+随后他脱口而出：“我说，德沃德，你对那位冒出来的舅舅怎么看，就是当医生的那位？”
+
+===Original===
+
+“Nothing particular. Why?”
+“You were with him at the Front, weren’t you?”
+“I was.”
+“Was he a good doctor?”
+“Excellent.”
+“He had a love affair at the Front, hadn’t he?”
+“Yes.”
+“And she was killed?”
+“Yes.”
+“Poor devil.﻿ ﻿…” Then he added: “Did he mind very much?”
+“Very much.”
+“Funny thing, you wouldn’t think he would.”
+“Why not,” I asked.
+“Oh, he looks a hard sort of fellow﻿—as though he’d stand anything. I wouldn’t like to have a row with him.”
+“Has he been to the Markovitches much lately?”
+“Yes﻿—almost every evening.”
+“What does he do there?”
+“Oh, just sits and talks. Markovitch can’t bear him. You can see that easily enough. He teases him.”
+“How do you mean?” I asked.
+“Oh, he laughs at him all the time, at his inventions and that kind of thing. Markovitch gets awfully wild. He is bit of an ass, isn’t he?”
+“Do you like Semyonov?” I asked.
+“I do rather,” said Henry. “He’s very decent to me. I had a walk with him one afternoon. He said you were awfully brave at the Front.”
+“Thank him for nothing,” I said.
+“And he said you didn’t like him﻿—don’t you?”
+“Ah, that’s too old a story,” I answered. “We know what we feel about one another.”
+“Well, Lawrence simply hates him,” continued Bohun. “He says he’s the most thundering cad, and as bad as you make them. I don’t see how he can tell.”
+This interested me extremely. “When did he tell you this?” I asked.
+“Yesterday. I asked him what he had to judge by and he said instinct. I said he’d no right to go only by that.”
+“Has Lawrence been much to the Markovitches?”
+“Yes﻿—once or twice. He just sits there and never opens his mouth.”
+“Very wise of him if he hasn’t got anything to say.”
+“No, but really﻿—do you think so? It doesn’t make him popular.”
+“Why, who doesn’t like him?”
+“Nobody,” answered Henry ungrammatically. “None of the English anyway. They can’t stand him at the Embassy or the Mission. They say he’s fearfully stuck-up and thinks about nothing but himself.﻿ ﻿… I don’t agree, of course﻿—all the same, he might make himself more agreeable to people.”
+“What nonsense!” I answered hotly. “Lawrence is one of the best fellows that ever breathed. The Markovitches don’t dislike him, do they?”
+“No, he’s quite different with them. Vera Michailovna likes him I know.”
+It was the first time that he had mentioned her name to me. He turned towards me now, his face crimson. “I say﻿—that’s really what I came to talk about, Durward.
+
+===Chinese===
+
+“没什么特别的看法。怎么问？”
+“你打仗时跟他一起在前线，是吧？”
+“是。”
+“他是个好医生吗？”
+“顶好。”
+“他在前线有过一段情事，对吧？”
+“对。”
+“后来她死了？”
+“死了。”
+“可怜的家伙。……”他顿了顿又问：“他当时很伤心吗？”
+“很伤心。”
+“怪了，看不出来他会。”
+“为什么看不出来？”我问。
+“哦，他那副样子是个硬心肠的人——仿佛什么都扛得住。我可不想跟他闹翻。”
+“他近来常去马尔科维奇家吗？”
+“常去——差不多每天晚上。”
+“去了干什么？”
+“哦，就是坐着聊天。马尔科维奇受不了他。这谁都看得出来。他逗他。”
+“怎么个逗法？”我问。
+“哦，一个劲儿笑话他，笑他的发明什么的。马尔科维奇气得要疯。他也是有点蠢，对吧？”
+“你喜欢谢苗诺夫吗？”我问。
+“还算喜欢，”亨利说，“他待我很好。有天下午我跟他散过一回步。他说你在前线特别勇敢。”
+“替我谢谢他。”
+“他还说你不喜欢他——你不喜欢吗？”
+“啊，那是段太旧的公案了，”我回答，“我们对彼此的心思，彼此心里有数。”
+“反正劳伦斯顶讨厌他，”博亨接着说，“说他是个天字第一号的无赖，坏得没法再坏。我不懂他凭什么断定。”
+这话叫我极感兴趣。“他什么时候跟你说的？”我问。
+“昨天。我问他拿什么作判断，他说是直觉。我说光凭直觉没权利下断语。”
+“劳伦斯常去马尔科维奇家吗？”
+“去——去过一两回。他就那么坐着，一句话不开口。”
+“他要是无话可说，不开口再聪明不过。”
+“不，说真的——你也这么想？这可不讨人喜欢。”
+“怎么，谁不喜欢他？”
+“谁都不喜欢，”亨利这话说得不成语法。“反正英国人没一个喜欢。使馆里、使团里都容不下他。说他傲得吓人，心里除了自己没别的。……我当然不同意——不过话说回来，他也未免太不随和。”
+“胡说八道！”我动气了，“劳伦斯是天底下数得着的好人。马尔科维奇一家不讨厌他吧？”
+“不，他在他们跟前完全是另一个人。薇拉·米哈伊洛夫娜就喜欢他，我知道。”
+这是他头一回在我面前提她的名字。他朝我转过身来，脸涨得通红。“我说——我今天来，其实就是要讲这个，德沃德。
+
+===Original===
+
+I care for her madly!﻿ ﻿… I’d die for her. I would really. I love her, Durward. I see now I’ve never loved anybody before.”
+“Well, what will you do about it?”
+“Do about it?﻿ ﻿… Why nothing, of course. It’s all perfectly hopeless. In the first place, there’s Markovitch.”
+“Yes. There’s Markovitch,” I agreed.
+“She doesn’t care for him﻿—does she? You know that﻿—” He waited, eagerly staring into my face.
+I had a temptation to laugh. He was so very young, so very helpless, and yet﻿—that sense of his youth had pathos in it too, and I suddenly liked young Bohun﻿—for the first time.
+“Look here, Bohun,” I said, trying to speak with a proper solemnity. “Don’t be a young ass. You know that it’s hopeless, any feeling of that kind. She *does* care for her husband. She could never care for you in that way, and you’d only make trouble for them all if you went on with it.﻿ ﻿… On the other hand, she needs a friend badly. You can do that for her. Be her pal. See that things are all right in the house. Make a friend of Markovitch himself. Look after *him*!”
+“Look after Markovitch!” Bohun exclaimed.
+“Yes﻿ ﻿… I don’t want to be melodramatic, but there’s trouble coming there; and if you’re the friend of them all, you can help﻿—more than you know. Only none of the other business﻿—”
+Bohun flushed. “She doesn’t know﻿—she never will. I only want to be a friend of hers, as you put it. Anything else is hopeless, of course. I’m not the kind of fellow she’d ever look at, even if Markovitch wasn’t there. But if I can do anything﻿ ﻿… I’d be awfully glad. What kind of trouble do you mean?” he asked.
+“Probably nothing,” I said; “only she wants a friend. And Markovitch wants one too.”
+There was a pause﻿—then Bohun said, “I say, Durward﻿—what an awful ass I was.”
+“What about?” I asked.
+“About my poetry﻿—and all that. Thinking it so important.”
+“Yes,” I said, “you were.”
+“I’ve written some poetry to her and I tore it up,” he ended.
+“That’s a good thing,” said I.
+“I’m glad I told you,” he said. He got up to go. “I say, Durward﻿—”
+“Well,” I asked.
+“You’re an awfully funny chap. Not a bit what you look﻿—”
+“That’s all right,” I said; “I know what you mean.”
+“Well, good night,” he said, and went.
+
+===Chinese===
+
+我爱她爱得要命！……我肯为她死。真的肯。我爱她，德沃德。我如今才明白，我从前谁也没爱过。”
+“那么你打算怎么办？”
+“怎么办？……自然什么都不办。完全没有指望。头一条，有马尔科维奇在。”
+“是。有马尔科维奇在。”我随声附和。
+“她不喜欢他——对吧？这你知道——”他等着我，眼睛急切地盯着我的脸。
+我有点想笑。他那么年轻，那么无措，然而——他这份年轻里又有一种动人的东西，我忽然喜欢起年轻的博亨来——头一回喜欢。
+“听我说，博亨，”我尽量拿出应有的郑重，“别犯傻。你知道这种感情没有指望。她喜欢她的丈夫。她那种感情永远不会给你，你再缠下去，只会给他们全家添乱。……不过话说回来，她极需要一位朋友。这个你做得到。做她的伙伴。留心家里诸事都顺。跟马尔科维奇本人也交个朋友。多照应照应他！”
+“照应马尔科维奇！”博亨叫起来。
+“是……我不想危言耸听，可那家里要有麻烦了；你要是他们大家的朋友，就帮得上忙——比你以为的还大。只是不许有别的念头——”
+博亨脸红了。“她不知道——永远不会知道。我只想做她的朋友，照你说的。别的当然没指望。就算没有马尔科维奇，我也不是她肯看一眼的那号人。可要是我能出点力……我乐意极了。你说的是哪种麻烦？”他问。
+“多半什么也不是，”我说，“只不过她要个朋友。马尔科维奇也要。”
+停了片刻——博亨说：“我说，德沃德——我先前多蠢啊。”
+“哪方面？”我问。
+“我的诗——还有那一套。把它们当成天大的事。”
+“是，”我说，“是蠢。”
+“我给她写过几首诗，后来撕了。”他末了说。
+“斯得好。”我说。
+“亏得跟你说出来了。”他说。他起身要走。“我说，德沃德——”
+“嗯？”我问。
+“你这人真有意思。跟你那副长相一点都不像——”
+“行了，”我说，“我懂你的意思。”
+“那，晚安。”他说完就走了。
+
+### XVI / 十六
+===Original===
+
+I thought that night, as I lay cosily in my dusky room, of those old stories by Wilkie Collins that had once upon a time so deeply engrossed my interest﻿—stories in which, because someone has disappeared on a snowy night, or painted his face blue, or locked up a room and lost the key, or broken down in his carriage on a windy night at the crossroads, dozens of people are involved, diaries are written, confessions are made, and all the characters move along different roads towards the same lighted, comfortable Inn. That is the kind of story that intrigues me, whether it be written about outside mysteries by Wilkie Collins or inside mysteries by the great creator of *The Golden Bowl* or mysteries of both kinds, such as Henry Galleon has given us. I remember a friend of mine, James Maradick, once saying to me, “It’s no use trying to keep out of things. As soon as they want to put you in﻿—you’re in. The moment you’re born, you’re done for.”
+It’s just that spectacle of some poor innocent being suddenly caught into some affair, against his will, without his knowledge, but to the most serious alteration of his character and fortunes, that one watches with a delight almost malicious﻿—whether it be *The Woman in White*, *The Wings of the Dove*, or *The Roads* that offer it us. Well, I had now to face the fact that something of this kind had happened to myself.
+I was drawn in﻿—and I was glad. I luxuriated in my gladness, lying there in my room under the wavering, uncertain light of two candles, hearing the church bells clanging and echoing mysteriously beyond the wall. I lay there with a consciousness of being on the very verge of some adventure, with the assurance, too, that I was to be of use once more, to play my part, to fling aside, thank God, that old cloak of apathetic disappointment, of selfish betrayal, of cynical disbelief. Semyonov had brought the old life back to me and I had shrunk from the impact of it; but he had brought back to me, too, the presences of my absent friends who, during these weary months, had been lost to me. It seemed to me that, in the flickering twilight, John and Marie were bringing forward to me Vera and Nina and Jerry and asking me to look after them.﻿ ﻿… I would do my best.
+And while I was thinking of these things Vera Michailovna came in.
+
+===Chinese===
+
+那天夜里，我舒舒服服躺在我幽暗的房间里，想起了威尔基·柯林斯那些老故事——它们当年曾那样紧紧抓住我——故事里，只因有人在雪夜里失踪了，或把脸涂成蓝色，或锁上一间屋子丢了钥匙，或在起风的夜里于十字路口翻了车，几十个人便被卷了进来，日记一篇篇写出来，忏悔一场场做出来，所有人物沿着各不相同的路，走向同一家灯火通明、温暖舒适的客栈。正是这种故事叫我着迷，不管是威尔基·柯林斯写的外部之谜，《金碗》那位伟大作家写的内心之谜，还是亨利·加利恩给我们的那种内外兼备之谜。我记得我的朋友詹姆斯·马拉迪克有一回对我说：“想置身事外是没用的。人家一要你进去——你就在里头了。你一落地，就完了。”
+正是这样一种光景——某个无辜的可怜人，违背己意、浑然不觉地被突然拽进一桩事里，性格和命运却被彻底改写——让人带着近乎恶意的兴致看下去，不管它来自《白衣女人》、《鸽翼》，还是《路》。好了，如今我不得不面对这个事实：这样的事落到我自己头上了。
+我被卷进去了——而且我高兴。我躺在这房间里，在两支蜡烛摇曳不定的光下，奢侈地品味着这份高兴，听着墙外教堂钟声铮铮，神秘地回荡。我躺在那儿，意识到自己正站在一场奇遇的边上，还带着一种确信：我又要有用了，要扮演我的角色了，要甩掉——感谢上帝——那件旧斗篷了：冷漠的失意，自私的背叛，犬償的不信。谢苗诺夫把旧日的生活带回到我面前，我曾畏缩过；可他也带回了我不在场的朋友们——那几个疲惫的月份里，我失去了他们。在闪烁的幽光里，我仿佛看见约翰和玛丽把薇拉、尼娜和杰里领到我面前，托付我照看他们。……我必尽力。
+我正想着这些，薇拉·米哈伊洛夫娜进来了。
+
+===Original===
+
+She was suddenly in the room, standing there, her furs up to her throat, her body in shadow, but her large, grave eyes shining through the candlelight, her mouth smiling.
+“Is it all right?” she said, coming forward. “I’m not in the way? You’re not sleeping?”
+I told her that I was delighted to see her.
+“I’ve been almost every day, but Marfa told me you were not well enough. She *does* guard you﻿—like a dragon. But tonight Nina and I are going to Rozanov’s, to a party, and she said she’d meet me here.﻿ ﻿… Shan’t I worry you?”
+“Worry me! You’re the most restful friend I have﻿—” I felt so glad to see her that I was surprised at my own happiness. She sat down near to me, very quietly, moving, as she always did, softly and surely.
+I could see that she was distressed because I looked ill, but she asked me no tiresome questions, said nothing about my madness in living as I did (always so irritating, as though I were a stupid child), praised the room, admired the Benois picture, and then talked in her soft, kindly voice.
+“We’ve missed you so much, Nina and I,” she said. “I told Nina that if she came tonight she wasn’t to make a noise and disturb you.”
+“She can make as much noise as she likes,” I said. “I like the right kind of noise.”
+We talked a little about politics and England and anything that came into our minds. We both felt, I know, a delightful, easy intimacy and friendliness and trust. I had never with any other woman felt such a sense of friendship, something almost masculine in its comradeship and honesty. And tonight this bond between us strengthened wonderfully. I blessed my luck. I saw that there were dark lines under her eyes and that she was pale.
+“You’re tired,” I said.
+“Yes, I am,” she acknowledged. “And I don’t know why. At least, I do know. I’m going to use you selfishly, Durdles. I’m going to tell you all my troubles and ask your help in every possible way. I’m going to let you off nothing.”
+I took her hand.
+“I’m proud,” I said, “now and always.”
+“Do you know that I’ve never asked anyone’s help before? I was rather conceited that I could get on always without it. When I was very small I wouldn’t take a word of advice from anyone, and mother and father, when I was tiny, used to consult me about everything. Then they were killed and I *had* to go on alone.﻿ ﻿… And after that, when I married Nicholas, it was I again who decided everything.
+
+===Chinese===
+
+她一下子就在屋里了，站在那儿，皮衣一直裹到喉咙，身子隐在暗处，只有那双大而端凝的眼睛透过烛光发亮，嘴角含笑。
+“方便吗？”她走上前来说，“不打扰你？没在睡吧？”
+我告诉她，见到她我很高兴。
+“我几乎天天来，可玛尔法总说你身体还不够好。她可真护着你——像条龙。今晚我和尼娜要去罗扎诺夫家参加聚会，她说在这儿跟我碰头。……不会吵着你吧？”
+“吵！你是我朋友里最叫人安静的一个——”我见着她那么高兴，连自己都吃惊。她在近旁坐下，非常安静，一举一动像往常一样轻柔而稳当。
+我看得出，我的病容令她难过，可她一句烦人的话也不问，也不说我这么住着是发疯（这话总是气人，仿佛我是个傻孩子），反倒夸这屋子，赞那幅贝努瓦的画，然后才用她那柔和敦厚的声音说话。
+“我和尼娜可想你了，”她说，“我跟尼娜说，今晚她来不许吵你。”
+“她爱怎么吵就怎么吵，”我说，“我喜欢对路子的吵闹。”
+我们稍稍谈了谈政治、英国，想到什么谈什么。我知道，我们两个都感到一种愉快、松弛的亲密、友好和信任。同任何别的女人在一起，我都不曾有过这样的友谊感，一种近乎男性之间的同志情谊和坦荡。今晚我们之间的这条纽带更是奇妙地加固了。我为自己的运气祝福。我看见她眼下有黑影，脸色苍白。
+“你累了。”我说。
+“是，累了，”她承认，“又不知道为什么。不，我知道。我要自私地用你了，迪尔多斯。我要把我所有的苦恼都讲给你，事事都要你帮忙。一点也不放过你。”
+我握住她的手。
+“我引以为荣，”我说，“现在，永远。”
+“你可知道，我从没求过人帮忙？从前颇有点自负，觉得一个人总过得下去。我很小的时候，谁的一句劝都不听，爸妈那时大事小事都来问我。后来他们死了，我只得一个人走下去。……再后来嫁了尼古拉，还是我样样拿主意。”
+
+===Original===
+
+And my mistakes taught me nothing. I didn’t want them to teach me.”
+She spoke that last word fiercely, and through the note that came into her voice I saw suddenly the potentialities that were in her, the other creature that she might be if she were ever awakened.
+She talked then for a long time. She didn’t move at all; her head rested on her hand and her eyes watched me. As I listened I thought of my other friend Marie, who now was dead, and how restless she was when she spoke, moving about the room, stopping to demand my approval, protesting against my criticism, laughing, crying out.﻿ ﻿… Vera was so still, so wise, too, in comparison with Marie, braver too﻿—and yet the same heart, the same charity, the same nobility.
+But she was my friend, and Marie I had loved.﻿ ﻿… The difference in that! And how much easier now to help than it had been then, simply because one’s own soul *was* one’s own and one stood by oneself!
+How happy a thing freedom is﻿—and how lonely!
+She told me many things that I need not repeat here, but, as she talked, I saw how, far more deeply than I had imagined, Nina had been the heart of the whole of her life. She had watched over her, protected her, advised her, warned her, and loved her, passionately, jealously, almost madly all the time.
+“When I married Nicholas,” she said, “I thought of Nina more than anyone else. That was wrong.﻿ ﻿… I ought to have thought most of Nicholas; but I knew that I could give her a home, that she could have everything she wanted. And still she would be with me. Nicholas was only too ready for that. I thought I would care for her until someone came who was worthy of her, and who would look after her far better than I ever could.
+“But the only person who had come was Boris Grogoff. He loved Nina from the first moment, in his own careless, conceited, opinionated way.”
+“Why did you let him come so often to the house if you didn’t approve of him?” I asked.
+“How could I prevent it?” she asked me. “We Russians are not like the English. In England I know you just shut the door and say, ‘Not at home.’
+“Here if anyone wanted to come he comes. Very often we hate him for coming, but still there it is. It is too much trouble to turn him out, besides it wouldn’t be kind﻿—and anyway they wouldn’t go. You can be as rude as you like here and nobody cares. For a long while Nina paid no attention to Boris.
+
+===Chinese===
+
+“我的错也没教会我什么。我也不想叫它们教我。”
+最后一个词她说得激烈，从她声音里的这个调子，我忽然看见了她身上的种种可能，看见她一旦被唤醒会成为怎样的另一种造物。
+随后她讲了很久。她一动不动；头枕在手上，眼睛望着我。我听着，想起我另一位朋友玛丽——她如今死了——想起她说话时多么不安生，在屋里走来走去，停下来要我称许，抗议我的批评，笑，喊。……相形之下薇拉多么安静，也多么明智，也更有勇气——然而同一颗心，同样的仁慈，同样的高贵。
+可她是我的朋友，而玛丽，是我爱过的人。……这其间的分别！如今帮忙又比当年容易了多少，只因为一个人的灵魂如今是自己的，一个人独立站着！
+自由是件多么好的东西——又是多么孤单！
+她讲了许多事，这里不必重复，可她讲着讲着，我看出来，尼娜远比我想象的更深地是她整个生命的中心。她守护她，保护她，劝她，警告她，爱她——热烈地、带着妒意地、几乎疯狂地，一直如此。
+“嫁给尼古拉的时候，”她说，“我想得最多的是尼娜。这是错的。……我本该最想尼古拉；可我知道我能给尼娜一个家，她要什么有什么，而且她还能同我在一起。尼古拉对此求之不得。我想，我要照看她，直到有配得上她的人来，那个人会照应得远比我好。
+“可来了的唯一一个人，是鲍里斯·格罗戈夫。他从第一眼就爱尼娜，用他自己那种漫不经心、自负武断的方式爱着。”
+“你既然看不上他，怎么还让他那样常来家里？”我问。
+“我拦得住吗？”她反问我，“我们俄国人不像你们英国人。在英国，我知道，你们只消关上门，说一句‘不在家’。
+“在这儿，谁想来他就来。我们常常恨他来，可他就是来了。赶他出去太费事，何况也不厚道——反正他们也不走。在这儿你爱多粗鲁就多粗鲁，没人在乎。有很长一段时间，尼娜根本不理鲍里斯。
+
+===Original===
+
+She doesn’t like him. She will never like him, I’m sure. But now, these last weeks, I’ve begun to be afraid. In some way, he has power over her﻿—not much power, but a little﻿—and she is so young, so ignorant﻿—she knows nothing.
+“Until lately she always told me everything. Now she tells me nothing. She’s strange with me; angry for nothing. Then sorry and sweet again﻿—then suddenly angry.﻿ ﻿… She’s excited and wild, going out all the time, but unhappy too.﻿ ﻿… I *know* she’s unhappy. I can feel it as though it were myself.”
+“You’re imagining things,” I said. “Now when the war’s reached this period we’re all nervous and overstrung. The atmosphere of this town is enough to make anyone fancy that they see anything. Nina’s all right.”
+“I’m losing her! I’m losing her!” Vera cried, suddenly stretching out her hand as though in a gesture of appeal. “She must stay with me. I don’t know what’s happening to her. Ah, and I’m so lonely without her!”
+There was silence between us for a little, and then she went on.
+“Durdles, I did wrong to marry Nicholas﻿—wrong to Nina, wrong to Nicholas, wrong to myself, I thought it was right. I didn’t love Nicholas﻿—I never loved him and I never pretended to. He knew that I did not. But I thought then that I was above love, that knowledge was what mattered. Ideas﻿—saving the world﻿—and he had *such* ideas! Wonderful! There was, I thought, nothing that he would not be able to do if only he were helped enough. He wanted help in every way. He was such a child, so unhappy, so lonely, I thought that I could give him everything that he needed. Don’t fancy that I thought that I sacrificed myself. I felt that I was the luckiest girl in all the world﻿—and still, now when I see that he is not strong enough for his ideas I care for him as I did then, and I would never let any trouble touch him if I could help it. But if﻿—if﻿—”
+She paused, turned away from me, looking towards the window.
+“If, after all, I was wrong. If, after all, I was meant to love. If love were to come now﻿ ﻿… real love﻿ ﻿… now.﻿ ﻿…”
+She broke off, suddenly stood up, and very low, almost whispering, said:
+“I have fancied lately that it might come. And then, what should I do? Oh, what should I do? With Nicholas and Nina and all the trouble there is now in the world﻿—and Russia﻿—I’m afraid of myself﻿—and ashamed.﻿ ﻿…”
+I could not speak. I was utterly astonished.
+
+===Chinese===
+
+“她不喜欢他。她永远不会喜欢他，我确信。可如今，最近这几个星期，我开始怕了。不知怎么，他对她有了权力——不大的权力，可有一点——而她又那么年轻，那么无知——她什么都不懂。
+“到不久前，她什么事都告诉我。如今她什么都不说了。她对我生分；无缘无故地生气。过后又后悔，又甜蜜——忽然又恼。……她兴奋，撒野，一天到晚往外跑，可又不快活。……我知道她不快活。我感觉得到，就像是我自己不快活。”
+“你多虑了，”我说，“仗打到这个节骨眼上，人人都神经紧张。这座城的空气足以叫任何人疑神见鬼。尼娜没事。”
+“我要失去她了！我要失去她了！”薇拉喊起来，忽然伸出手，像求告的姿势。“她必须留在我身边。我不知道她出了什么事。啊，没有她我多么孤单！”
+我们之间静了一会儿，她又接着说下去。
+“迪尔多斯，我嫁给尼古拉是错的——对不起尼娜，对不起尼古拉，也对不起我自己。我当时以为是对的。我不爱尼古拉——从没爱过，也从不假装爱。他知道我不爱。可我那时以为自己超乎爱情之上，以为要紧的是见识。理想——拯救世界——而他有那样的理想！了不起的理想！我当时想，只要扶他扶得够，没有他做不成的事。他样样要人扶。他又那么孩子气，那么不快活，那么孤单，我想我能给他需要的一切。别以为我觉得自己牺牲了什么。我那时觉得自己是天下最幸运的姑娘——如今也是，尽管我看出他撑不起他的那些理想，我还是像当年那样在乎他，只要我做得到，绝不让一点烦恼碰他。可要是——要是——”
+她停住，从我身边转开脸，望着窗子那边。
+“要是，到头来我错了呢。要是，到头来我天生是为了爱的呢。要是爱如今来了……真正的爱……如今。……”
+她薯地收住，忽然站起来，声音低得几乎耳语：
+“我近来常常觉得它也许会来。那时候，我怎么办？哦，我怎么办？有尼古拉，有尼娜，有如今世上的这一切乱子——还有俄国——我怕我自己——也羞愧。……”
+我说不出话。我惊呆了。
+
+===Original===
+
+Could it be Bohun of whom she was speaking? No, I saw at once that the idea was ludicrous. But if not﻿—.
+I took her hand.
+“Vera,” I said. “Believe me. I’m much older than you, and I know. Love’s always selfish, always cruel to others, always means trouble, sorrow, and disappointment. But it’s worth it, even when it brings complete disaster. Life isn’t life without it.”
+I felt her hand tremble in mine.
+“I don’t know,” she said, “I know nothing of it, except my love for Nina. It isn’t that now there’s anybody. Don’t think that. There is no one﻿—no one. Only my self-confidence is gone. I can’t see clearly any more. My duty is to Nina and Nicholas. And if they are happy nothing else matters﻿—nothing. And I’m afraid that I’m going to do them harm.”
+She paused as though she were listening. “There’s no one there, is there?” she asked me﻿—“there by the door?”
+“No﻿—no one.”
+“There are so many noises in this house. Don’t they disturb you?”
+“I don’t think of them now. I’m used to them﻿—and in fact I like them.”
+She went on: “It’s Uncle Alexei of course. He comes to see us nearly every day. He’s very pleasant, more pleasant than he has ever been before, but he has a dreadful effect on Nicholas﻿—”
+“I know the effect he can have,” I said.
+“I know that Nicholas has been feeling for a long time that his inventions are no use. He will never own it to me or to anyone﻿—but I can tell. I know it so well. The war came and his new feeling about Russia carried him along. He put everything into that. Now that has failed him, and he despises himself for having expected it to do otherwise. He’s raging about, trying to find something that he can believe in, and Uncle Alexei knows that and plays on that.﻿ ﻿… He teases him; he drives him wild and then makes him happy again. He can do anything with him he pleases. He always could. But now he has some plan. I used to think that he simply laughed at people because it amused him to see how weak they can be. But now there’s more than that. He’s been hurt himself at last, and that has hurt his pride, and he wants to hurt back.﻿ ﻿… It’s all in the dark. The war’s in the dark﻿ ﻿… everything.﻿ ﻿…” Then she smiled and put her hand on my arm. “That’s why I’ve come to you, because I trust you and believe you and know you say what you mean.”
+Once before Marie had said those same words to me. It was as though I heard her voice again.
+
+===Chinese===
+
+她说的是博亨吗？不，我立刻看出这念头荒唐。可若不是——。
+我握住她的手。
+“薇拉，”我说，“相信我。我比你年长得多，我懂。爱情永远是自私的，永远伤及旁人，永远意味着麻烦、愁苦和失望。可它值得，哪怕它带来彻底的灾难。没有它，人生不成其为人生。”
+我觉出她的手在我手里发抖。
+“我不知道，”她说，“我对此一无所知，除了我对尼娜的爱。并不是如今有了什么人。别那么想。没有人——没有人。只是我的自信没了。我再也看不清了。我的责任是对尼娜和尼古拉。只要他们快活，别的都不算什么——什么都不算。可我怕我会害了他们。”
+她顿住，仿佛在听。“那儿没有人吧？”她问我——“门边上？”
+“没有——没人。”
+“这屋子里响动真多。不吵你吗？”
+“如今不觉得了。习惯了——说实在的，还挺喜欢。”
+她接着说：“当然是阿列克谢舅舅。他差不多天天来看我们。他很和气，比从前任何时候都和气，可他对尼古拉的影响可怕极了——”
+“我知道他能有什么影响。”我说。
+“我知道，尼古拉长久以来就觉得他的发明没用。他对我、对谁都不会承认——可我看得出来。我看得太清楚了。战争来了，他对俄国的那份新感情裹挟着他往前走。他把一切都投进去了。如今那也破灭了，他又瞧不起自己，怪自己当初不该指望别的。他到处暴怒地转，想找个能信的东西，阿列克谢舅舅知道这一点，就拨着这一点。……他逗他；把他逼得发疯，再把他哄高兴。他要他怎样他就能怎样。一向如此。可如今他有了什么盘算。我从前以为他捉弄人，不过是看着人能软弱到什么地步觉得好玩。如今不止了。他自己终于受了伤，伤了自尊，他要还回去。……全在黑暗里。战争在黑暗里……一切。……”随后她笑了笑，手搭上我的胳膊。“所以我来找你，因为我信你，信得过你，知道你心里怎么想嘴上就怎么说。”
+从前玛丽也对我说过一模一样的话。那仿佛是她的声音又在我耳边响起。
+
+===Original===
+
+“I won’t fail you,” I said.
+There was a knock on the door, it was flung open as though by the wind, and Nina was with us. Her face was rosy with the cold, her eyes laughed under her little round fur cap. She came running across the room, pulled herself up with a little cry beside the bed, and then flung herself upon me, throwing her arms around my neck and kissing me.
+“My dear Nina!” cried Vera.
+She looked up, laughing.
+“Why not? Poor Durdles. Are you better? *Biédnie*﻿ ﻿… give me your hands. But﻿—how cold they are! And there are draughts everywhere. I’ve brought you some chocolates﻿—and a book.”
+“My dear!﻿ ﻿…” Vera cried again. “He won’t like *that*,” pointing to a work of fiction by a modern Russian literary lady whose heart and brain are of the succulent variety.
+“Why not? She’s very good. It’s lovely! All about impossible people! Durdles, *dear*! I’ll give up the party. We won’t go. We’ll sit here and entertain you. I’ll send Boris away. We’ll tell him we don’t want him.”
+“Boris!” cried Vera.
+“Yes,” Nina laughed a little uneasily, I thought. “I know you said he wasn’t to come. He’ll quarrel with Rozanov of course. But he said he would. And so how was one to prevent him? You’re always so tiresome, Vera.﻿ ﻿… I’m not a baby now, nor is Boris. If he wants to come he shall come.”
+Vera stood away from us both. I could see that she was very angry. I had never seen her angry before.
+“You know that it’s impossible, Nina,” she said. “You know that Rozanov hates him. And besides﻿—there are other reasons. You know them perfectly well, Nina.”
+Nina stood there pouting, tears were in her eyes.
+“You’re unfair,” she said. “You don’t let me do anything. You give me no freedom, I don’t care for Boris, but if he wants to go he shall go. I’m grown up now. You have your Lawrence. Let me have my Boris.”
+“My Lawrence?” asked Vera.
+“Yes. You know that you’re always wanting him to come﻿—always looking for him. I like him, too. I like him very much. But you never let me talk to him. You never﻿—”
+“Quiet, Nina.” Vera’s voice was trembling. Her face was sterner than I’d ever seen it. “You’re making me angry.”
+“I don’t care how angry I make you. It’s true. You’re impossible now. Why shouldn’t I have my friends? I’ve nobody now. You never let me have anybody. And I like Mr. Lawrence﻿—”
+She began to sob, looking the most desolate figure.
+Vera turned.
+
+===Chinese===
+
+“我不会辜负你。”我说。
+门上响起敲击声，门仿佛被风一下子掀开，尼娜到了。她的脸冻得红扑扑，圆圆的小皮帽底下眼睛里全是笑。她一阵风跑过屋子，在床边喊了一声收住脚，随即扑到我身上，搂住我的脖子亲我。
+“我亲爱的尼娜！”薇拉喊。
+她抬起头，笑着。
+“怎么不行？可怜的迪尔多斯。你好些了吗？Biédnie……把手给我。呀——手多凉！这屋里到处是穿堂风。我给你带了巧克力——还有一本书。”
+“亲爱的！……”薇拉又喊了一声，“他不会喜欢那个的。”她指的是当代俄国某位文学女士的一部小说，那位女士的心和脑都是多汁品种的。
+“怎么不喜欢？她写得好。美极了！全是些不可能的人！迪尔多斯，亲爱的！聚会我不去了。咱们不去。咱们就坐这儿陪你玩儿。我把鲍里斯打发走。告诉他说我们不要他。”
+“鲍里斯！”薇拉喊。
+“是。”尼娜笑起来，我觉得笑得有点不自然。“我知道你说过不许他来。他准要跟罗扎诺夫吵架。可他非要来。叫我怎么拦？你总是这么烦人，薇拉。……我如今不是小娃娃了，鲍里斯也不是。他想来就来。”
+薇拉从我们两人身边退开。我看得出她非常生气。我从没见她生过气。
+“你知道那不可能，尼娜，”她说，“你知道罗扎诺夫恨他。再说——还有别的原因。你心里完全清楚，尼娜。”
+尼娜站在那儿看1着嘴，眼里含着泪。
+“你不公平，”她说，“什么都不让我做。一点自由不给我。我又不在乎鲍里斯，可他想去就去。我长大了。你有你的劳伦斯。也让我有我的鲍里斯。”
+“我的劳伦斯？”薇拉问。
+“是。你明知道你老想他来——老张望他。我也喜欢他。我非常喜欢他。可你从不让我跟他说话。你从不——”
+“住口，尼娜。”薇拉的声音在抖。她的脸比我见过的任何时候都严厉。“你要惹我生气了。”
+“惹就惹。是真的。你现在真没法处。我凭什么不能有我的朋友？我如今谁都没有。你从不让我有任何人。我喜欢劳伦斯先生——”
+她哭起来，一副天下最凄惶的样子。
+薇拉转过身。
+
+===Original===
+
+“You don’t know what you’ve said, Nina, nor how you’ve hurt.﻿ ﻿… You can go to your party as you please﻿—”
+And before I could stop her she was gone.
+Nina turned to me a breathless, tearful face. She waited; we heard the door below closed.
+“Oh, Durdles, what have I done?”
+“Go after her! Stop her!” I said.
+Nina vanished and I was alone. My room was intensely quiet.
+
+===Chinese===
+
+“你不知道自己说了什么，尼娜，也不知道伤了人。……你爱去聚会就去吧——”
+我还没来得及拦她，她人已经走了。
+尼娜转向我，一张挂满泪水、喘息的脸。她等着；我们听见楼下门关上了。
+“哦，迪尔多斯，我干了什么呀？”
+“追去！拦住她！”我说。
+尼娜一溜烟没了，只剩我一个人。我的房间静极了。
+
+### XVII / XVII
+===Original===
+
+They didn’t come to see me again together. Vera came twice, kind and good as always, but with no more confidences; and Nina once with flowers and fruit and a wild chattering tongue about the cinemas and Smyrnov, who was delighting the world at the Narodny Dom, and the wonderful performance of Lermontov’s *Masquerade* that was shortly to take place at the Alexander Theatre.
+“Are you and Vera friends again?” I asked her.
+“Oh yes! Why not?” And she went on, snapping a chocolate almond between her teeth﻿—“The one at the Piccadilly is the best. It’s an Italian one, and there’s a giant in it who throws people all over the place, out of windows and everywhere. Ah! how lovely!﻿ ﻿… I wish I could go every night.”
+“You ought to be helping with the war,” I said severely.
+“Oh, I hate the war!” she answered. “We’re all terribly tired of it. Tanya’s given up going to the English hospital now, and is just meaning to be as gay as she can be; and Zinaida Fyodorovna had just come back from her Otriad on the Galician front, and she says it’s shocking there now﻿—no food or dancing or anything. Why doesn’t everyone make peace?”
+“Do you want the Germans to rule Russia?” I asked.
+“Why not?” she said, laughing. “We can’t do it ourselves. We don’t care who does it. The English can do it if they like, only they’re too lazy to bother. The Germans aren’t lazy, and if they were here we’d have lots of theatres and cinematographs.”
+“Don’t you love your country?” I asked.
+“This isn’t our country,” she answered. “It just belongs to the Empress and Protopopoff.”
+“Supposing it became your country and the Emperor went?”
+“Oh, then it would belong to a million different people, and in the end no one would have anything. Can’t you see how they’d fight?”﻿ ﻿… She burst out laughing: “Boris and Nicholas and Uncle Alexei and all the others!”
+Then she was suddenly serious.
+“I know, Durdles, you consider that I’m so young and frivolous that I don’t think of anything serious. But I can see things like anyone else. Can’t you see that we’re all so disappointed with ourselves that nothing matters? We thought the war was going to be so fine﻿—but now it’s just like the Japanese one, all robbery and lies﻿—and we can’t do anything to stop it.”
+“Perhaps some day someone will,” I said.
+“Oh yes!” she answered scornfully, “men like Boris.”
+
+===Chinese===
+
+她们没有再一起来看我。薇拉来过两回，还像往常一样善良亲切，却不再吐露心事；妮娜来过一回，带着花和水果，一张嘴叽叽喳喳说个没完，说电影，说正在人民宫倾倒众人的斯米尔诺夫，说不久要在亚历山大剧院上演的莱蒙托夫名剧《假面舞会》，那该多精彩。
+“你同薇拉和好了？”我问她。
+“和好啦！干吗不和好？”她说着，牙齿呀嘣咬开一颗巧克力杏仁——“皮卡迪利那家最好。是意大利片，里头有个巨人，把人扔得满天飞，从窗户里往外扔，哪儿都扔。啊！真好看！……恨不得天天晚上去。”
+“你该去为战争出把力。”我严肃地说。
+“嗐，我恨透了这场战争！”她答道。“我们全都烦得要死。唐妮现在不去英国医院了，一心只想怎么快活怎么来；济娜伊达·费奥多罗夫娜刚从加利西亚前线她的支队回来，说那边如今糟透了——没吃的，没舞跳，什么都没有。大家干吗不媾和？”
+“你想让德国人来统治俄国？”我问。
+“干吗不？”她笑着说。“我们自己反正义不了。谁爱义谁义，我们无所谓。英国人想义也行，只是他们懒得费那个神。德国人不懒，他们要是来了，我们就有好多戏院、好多电影院。”
+“你不爱你的国家？”我问。
+“这又不是我们的国家，”她答。“这是皇后和普罗托波波夫的。”
+“假如它变成你的国家，皇帝走了呢？”
+“嗐，那它就归一百万人分，到头来谁也落不着什么。你没看见他们会怎么打吗？”……她放声大笑：“鲍里斯、尼古拉斯、阿列克谢舅舅，还有所有的那些人！”
+随后她忽然正色起来。
+“我知道，杜杜，你们觉得我又年轻又轻浮，什么都不往心里去。可我跟别人一样看得见。你难道看不见吗？我们对自己都失望透了，什么都没什么要紧了。我们原以为这场战争会多么了不起——可如今它就跟日本人那场一样，全是抢和谎——我们又拦不住它。”
+“也许有一天有人拦得住。”我说。
+“哦，是啊！”她轻蔑地答，“鲍里斯那号人呗。”
+
+===Original===
+
+After that she refused to be grave for a moment, danced about the room, singing, and finally vanished, a whirlwind of blue silk.
+---
+A week later I was out in the world again. That curious sense of excitement that had first come to me during the early days of my illness burnt now more fiercely than ever. I cannot say what it was exactly that I thought was going to happen. I have often looked back, as many other people must have done, to those days in February and wondered whether I foresaw anything of what was to come, and what were the things that might have seemed to me significant if I had noticed them. And here I am deliberately speaking of both public and private affairs. I cannot quite frankly dissever the two. At the Front, a year and a half before, I had discovered how intermingled the souls of individuals and the souls of countries were, and how permanent private history seemed to me and how transient public events; but whether that was true or no before, it was now most certain that it was the story of certain individuals that I was to record﻿—the history that was being made behind them could at its best be only a background.
+I seemed to step into a city ablaze with a sinister glory. If that appears melodramatic I can only say that the dazzling winter weather of those weeks was melodramatic. Never before had I seen the huge buildings tower so high, never before felt the shadows so vast, the squares and streets so limitless in their capacity for swallowing light and colour. The sky was a bitter changeless blue; the buildings black; the snow and ice, glittering with purple and gold, swept by vast swinging shadows as though huge doors opened and shut in heaven, or monstrous birds hovered, their wings spread, motionless in the limitless space.
+And all this had, as ever, nothing to do with human life. The little courtyards with their woodstacks and their coloured houses, carts and the cobbled squares and the little stumpy trees that bordered the canals and the little wooden huts beside the bridges with their candles and fruit﻿—these were human and friendly and good, but they had their precarious condition like the rest of us.
+On the first afternoon of my new liberty I found myself in the Nevski Prospect, bewildered by the crowds and the talk and trams and motors and carts that passed in unending sequence up and down the long street.
+
+===Chinese===
+
+此后她一分钟也不肯正经了，唱着歌在屋里团团转，最后化作一阵蓝绸子的旋风，一卷而去。
+---
+一星期后，我又重新走到了外面的世界。那股古怪的兴奋劲——起初生病头几天就有了的——如今烧得比什么时候都旺。我说不清自己究竟以为要发生什么。我常常回想——想必许多人也这样——回想二月的那些日子，琢潣我当时是否预感到了后来的事，又有哪些征兆，倘若我留意，本会觉得非同小可。在这里，我是故意把公事和私事放在一起说的。老实说，我没法把两者剖开。一年半以前在前线，我就发现个人的灵魂同国家的灵魂交织得多么深，也发现私人的历史在我看来多么恒久，而公共的事件多么仓促；但不管从前是否如此，如今最确定不过的是：我要记下的，是几个人的故事——在她们背后展开的历史，充其量不过是一幅背景。
+我仿佛一步跨进了一座燃着不祥光焰的城。这话若嫌夸张，我只能说，那几个星期耀眼的冬日天气，本来就是夸张的。我从未见过那些巨厦高高耸立到这般地步，从未感到影子如此浩大，广场和街道吞起光和色彩来，那样无边无际。天空是一种冷冽不变的蓝；楼宇是黑的；冰雪闪着紫与金，被大团大团摆荡的影子扫过，仿佛天上有巨大的门开了又合，又仿佛有怪鸟展着翅，一动不动地悬在无边的太空里。
+而这一切，一如既往，同人的生活毫不相干。那些小院子，柴垛，彩色的房子，大车，铺鹅卵石的广场，运河边矮墩墩的小树，桥头小木屋里的蜡烛和水果——这些才是人的、亲切的、善良的，可它们也同我们大家一样，命悬一线。
+重获自由头一天下午，我发觉自己站在涅夫斯基大街上，被人流、人语、电车、汽车和大车搅得眼花缭乱，它们一浪接一浪，在长长的街道上来来去去，没有个完。
+
+===Original===
+
+Standing at the corner of the Sadovia and the Nevski one was carried straight to the point of the golden spire that guarded the farther end of the great street. All was gold, the surface of the road was like a golden stream, the canal was gold, the thin spire caught into its piercing line all the colour of the swiftly fading afternoon; the wheels of the carriages gleamed, the flower-baskets of the women glittered like shining foam, the snow flung its crystal colour into the air like thin fire dim before the sun. The street seemed to have gathered on to its pavements the citizens of every country under the sun. Tartars, Mongols, Little Russians, Chinamen, Japanese, French officers, British officers, peasants and fashionable women, schoolboys, officials, actors and artists and business men and priests and sailors and beggars and hawkers and, guarding them all, friendly, urbane, filled with a pleasant self-importance that seemed at that hour the simplest and easiest of attitudes, the police. *Rum﻿—rum﻿—rum﻿—whirr﻿—whirr﻿—whirr﻿—whirr*﻿—like the regular beat of a shuttle the hum rose and fell, as the sun faded into rosy mist and white vapours stole above the still canals.
+I turned to go home and felt someone touch my elbow.
+I swung round and there, his broad face ruddy with the cold, was Jerry Lawrence.
+I was delighted to see him and told him so.
+“Well, I’m damned glad,” he said gruffly. “I thought you might have a grudge against me.”
+“A grudge?” I said. “Why?”
+“Haven’t been to see you. Heard you were ill, but didn’t think you’d want me hanging round.”
+“Why this modesty?” I asked.
+“No﻿—well﻿—you know what I mean.” He shuffled his feet. “No good in a sickroom.”
+“Mine wasn’t exactly a sickroom,” I said. “But I heard that you did come.”
+“Yes. I came twice,” he answered, looking at me shyly. “Your old woman wouldn’t let me see you.”
+“Never mind that,” I said; “let’s have an evening together soon.”
+“Yes﻿—as soon as you like.” He looked up and down the street. “There are some things I’d like to ask your advice about.”
+“Certainly,” I said.
+“What do you say to coming and dining at my place? Ever met Wilderling?”
+“Wilderling?” I could not remember for the moment the name.
+“Yes﻿—the old josser I live with. Fine old man﻿—got a point of view of his own!”
+“Delighted,” I said.
+“Tomorrow. Eight o’clock. Don’t dress.”
+He was just going off when he turned again.
+
+===Chinese===
+
+站在萨多瓦街和涅夫斯基大街的街角，一眼便被引到那金色的尖塔顶上——它守着这条大街的尽头。满眼是金：路面像一条金河，运河是金的，细细的尖塔用它刺破天际的一线，收尽了午后迅速消隐的全部颜色；马车的轮辐闪闪，女人臂上的花篮像发亮的泡沫，冰雪把它的晶莹泼向空中，像太阳前面黯淡的薄火。这条街仿佛把天底下所有国家的公民都收拢到了它的人行道上。鞑靼人、蒙古人、小俄罗斯人、中国人、日本人、法国军官、英国军官、庄稼汉、摩登女子、中小学生、官僚、演员、画家、生意人、神甫、水兵、乞丐、小贩，还有照看这一切的警察们——和和气气，彬彬有礼，满心一种愉快的自命不凡，在那个时辰，这似乎是最简单最省事的态度。嗡——嗡——嗡——呼——呼——呼——嗡嗡的人声像梭子一样规律地起落，太阳淡进玫瑰色的雾里，白茫茫的水汽悄悄爬上静止的运河。
+我转身要回家，觉得有人碰了碰我的胳膊肘。
+我一回身，是杰里·劳伦斯，宽宽的脸膛冻得通红。
+我见到他很高兴，也这么对他说了。
+“嗬，我他妈的真高兴。”他粗声粗气地说。“还当你记我的仇呢。”
+“记仇？”我说。“为什么？”
+“没去看你呀。听说你病了，可想着你未必愿意我在旁边转悠。”
+“怎么忽然谦逊起来了？”我问。
+“没——呃——你懂的。”他两脚蹭来蹭去。“病房里有我用不着的地方。”
+“我那屋子倒也算不得病房，”我说。“不过我听说你来过。”
+“来过。来了两回。”他答，羞怯地望着我。“你家老太婆不让我见你。”
+“那不碍事，”我说。“哪天咱们找个晚上聚聚。”
+“好——随你什么时候。”他朝街两头望了望。“有些事我想讨讨你的主意。”
+“没问题。”我说。
+“上我那儿吃顿晚饭怎么样？见过维尔德林没有？”
+“维尔德林？”我一时想不起这个名字。
+“对——跟我同住的那个老家伙。好老头——自有他一套看法！”
+“荣幸之至。”我说。
+“明晚。八点。不用穿礼服。”
+他刚要走，又回过头来。
+
+===Original===
+
+“Awfully glad you’re better,” he said. He cleared his throat, looked at me in a very friendly way, then smiled.
+“*Awfully* glad you’re better,” he repeated, then went off, rolling his broad figure into the evening mist.
+I turned towards home.
+
+===Chinese===
+
+“你好了，真他妈高兴。”他说。他清了清嗓子，非常友好地看了我一眼，然后笑了。
+“真高兴你好了。”他又说了一遍，随后迈开步子，那宽阔的身躯滚进暮霭里去了。
+我转身朝家走去。
+
+### XVIII / 十八
+===Original===
+
+I arrived at the Baron’s punctually at eight o’clock. His flat was in a small side street off the English Quay. I paused for a moment, before turning into its dark recesses, to gather in the vast expanse of the frozen river and the long white quay. It was as though I had found my way behind a towering wall that now closed me in with a smile of contemptuous derision. There was no sound in the shining air and the only figure was a guard who moved monotonously up and down outside the Winter Palace.
+I rang the bell and the “Schwitzer,” bowing very ceremoniously, told me the flat was on the second floor. I went up a broad stone staircase and found a heavy oak door with brass nails confronting me. When this slowly swung open I discovered a very old man with white hair bowing before me. He was a splendid figure in a uniform of dark blue, his tall thin figure straight and slim, his white moustaches so neat and fierce that they seemed to keep guard over the rest of his face as though they warned him that they would stand no nonsense. There was an air of hushed splendour behind him, and I could hear the heavy, solemn ticking of a clock keeping guard over all the austere sanctities of the place. When I had taken off my *shuba* and goloshes I was ushered into a magnificent room with a high gold clock on the mantelpiece, gilt chairs, heavy dark carpets and large portraits frowning from the grey walls. The whole room was bitterly silent, save for the tick of the clock. There was no fire in the fireplace, but a large gleaming white stove flung out a close scented heat from the further corner of the room. There were two long glass bookcases, some little tables with gilt legs, and a fine Japanese screen of dull gold. The only other piece of furniture was a huge grand piano near the window.
+I sat down and was instantly caught into the solemn silence. There was something threatening in the hush of it all. “We do what we’re told,” the clock seemed to say, “and so must you.” I thought of the ice and snow beyond the windows, and, in spite of myself, shivered.
+Then the door opened and the Baron came in. He stood for a moment by the door, staring in front of him as though he could not penetrate the heavy and dusky air, and seen thus, under the height and space of the room, he seemed so small as to be almost ridiculous. But he was not ridiculous for long.
+
+===Chinese===
+
+八点整，我准时到了男爵府上。他的公寓在离英国堤岸不远的一条小侧街上。拐进那黑黢黢的巷口之前，我停了片刻，把结冻的大河和长长的白色堤岸尽收眼底。那感觉仿佛我摸到了一道高墙背后，如今这墙带着轻蔑的冷笑把我关了进来。清亮的空气里没有一点声音，唯一的一个人影，是冬宫外一个卫兵，单调地来回走动。
+我按了铃，那位“门房”（Schwitzer）礼数周全地躬身告诉我，公寓在二楼。我登上宽阔的石阶，面前是一扇钉着铜钉的厚橡木门。门缓缓荡开，一位白发老人向我躬身。他身穿深蓝制服，仪表堂堂，瘦高的身形挺直颅长，两撮白胡子齐整而威风，仿佛守卫着他脸上的其余部分，警告人休得放肆。他身后是一片静穆的富丽，一座时钟沉重而庄严的滴答声守卫着这地方的一切森严的圣物。我脱下皮大衣（shuba）和套鞋，被引进一间气派的屋子：壁炉架上立着高高的金色时钟，镀金椅子，厚重深色的地毯，灰色墙上大幅肖像板着脸。满屋死寂，只有钟的滴答。壁炉里没有火，一台雪亮的大白炉从屋子深处的角落里散出一股紧裹着的、带香气的热。还有两只长玻璃书柜，几张细腿镀金的小桌，一架精美的暗金色日本屏风。屋里最后一件家具，是窗边一台大三角钢琴。
+我坐下，立刻被这片庄严的寂静收了进去。这寂静里有一种威吓。“我们奉命行事，”那钟仿佛在说，“你也得如此。”我想起窗外封冻的冰雪，不由自主打了个寒噪。
+随后门开了，男爵进来。他在门边站了片刻，直望着前方，仿佛穿透不了这浓重昏暗的空气；在这屋子的高阔之下这么看去，他小得近乎可笑。但他没有可笑多久。
+
+===Original===
+
+As he approached one was struck at once by the immaculate efficiency that followed him like a protecting shadow. In himself he was a scrupulously neat old man with weary and dissipated eyes, but behind the weariness, the neatness, and dissipation was a spirit of indomitable determination and resolution. He wore a little white Imperial and a long white moustache. His hair was brushed back and his forehead shone like marble. He wore a black suit, white spats, and long, pointed, black patent-leather shoes. He had the smallest feet I have ever seen on any man.
+He greeted me with great courtesy. His voice was soft, and he spoke perfect English, save for a very slight accent that was rather charming; this gave his words a certain naivete. He rubbed his hands and smiled in a gentle but determined way, as though he meant no harm by it, but had decided that it was a necessary thing to do. I forget of what we talked, but I know that I surrendered myself at once to an atmosphere that had been strange to me for so long that I had almost forgotten its character﻿—an atmosphere of discipline, order, comfort, and above all, of security. My mind flew to the Markovitches, and I smiled to myself at the thought of the contrast.
+Then, strangely, when I had once thought of the Markovitch flat the picture haunted me for the rest of the evening. I could see the Baron’s gilt chairs and gold clock, his little Imperial and shining shoes only through the cloudy disorder of the Markovitch tables and chairs. There was poor Markovitch in his dark little room perched on his chair with his boots, with his hands, with his hair﻿ ﻿… and there was poor Uncle and there poor Vera.﻿ ﻿… Why was I pitying them? I gloried in them. That is Russia﻿ ﻿… This is.﻿ ﻿…
+“Allow me to introduce you to my wife,” the Baron said, bending forward, the very points of his toes expressing amiability.
+The Baroness was a large solid lady with a fine white bosom and strong white arms. Her face was homely and kind; I saw at once that she adored her husband; her placid smile carried beneath its placidity a tremulous anxiety that he should be pleased, and her mild eyes swam in the light of his encouragement. I was sure, however, that the calm and discipline that I felt in the things around me came as much from her domesticity as from his discipline.
+
+===Chinese===
+
+他一走近，人就立刻感到一种无懈可击的干练，像护身的影子一样跟着他。他本身是个一丝不苟的整洁老人，一双疲惫而放荡过的眼睛；可在这疲惫、整洁和放荡背后，是一股不屈不挠的决心和果敢。他蓄着一小撮白色唇须，两撇长长的白髭。头发向后梳，前额亮得像大理石。他穿一身黑西服，白鞋罩，尖头的黑漆皮长鞋。我从未在任何男人脚上见过那么小的脚。
+他极其客气地招呼我。他嗓音柔和，说一口地道的英语，只带一点点口音，倒还悦耳；这口音给他的话添了几分天真。他搓着手，温和而坚决地微笑，仿佛并无恶意，只是断定这件事非做不可。我们谈了什么我忘了，只知道我立刻向一种气氛投降了——那气氛对我生疏了太久，我几乎忘了它的品性——一种纪律、秩序、舒适，尤其是安全的气氛。我的心飞到马尔科维奇一家，想到那反差，自己暗笑了。
+可怪的是，一旦想起马尔科维奇家的公寓，那画面便纠缠了我一晚上。男爵的镀金椅子和金钟，他的小唇须和锃亮的皮鞋，我只能透过马尔科维奇家桌椅的云雾般的凌乱去看。可怜的马尔科维奇，蹲在他黑乎乎的小屋里他那把椅子上，摆弄他的靴子，摆弄他的手，挠他的头发……可怜的舅舅，可怜的薇拉。……我为什么可怜他们？我以他们为荣。那才是俄国……这才是。……
+“请允许我向您介绍我的妻子。”男爵欠身说，连他的鞋尖都透着和气。
+男爵夫人是位宽大结实的夫人，胸口白净漂亮，胳膊白而有力。她面相家常而和善；我一眼看出她敬爱丈夫；她安详的微笑底下藏着一份颤巍巍的焦虑，唯恐他不痛快，她温和的眼睛泡在他嘉许的光里。不过我确信，我在身周感到的这份宁静和纪律，一半来自她的治家，一半才来自他的治军。
+
+===Original===
+
+She was a fortunate woman in that she had attained the ambition of her life﻿—to govern the household of a man whom she could both love and fear.
+Lawrence came in, and we went through high folding doors into the dining-room. This room had dark-blue wallpaper, electric lights heavily shaded, and soft heavy carpets. The table itself was flooded with light﻿—the rest of the room was dusk. I wondered as I looked about me why the Wilderlings had taken Lawrence as a paying guest. Before my visit I had imagined that they were poor, as so many of the better-class Russians were, but here were no signs of poverty. I decided that.
+Our dinner was good, and the wine was excellent. We talked, of course, politics, and the Baron was admirably frank.
+“I won’t disguise from you, M. Durward,” he said, “that some of us watch your English effort at winning the heart of this country with sympathy, but also, if I am not offending you, with some humour. I’m not speaking only of your propaganda efforts. You’ve got, I know, one or two literary gentlemen here﻿—a novelist, I think, and a professor and a journalist. Well, soon you’ll find them inefficient, and decide that you must have some commercial gentlemen, and then, disappointed with them, you’ll decide for the military﻿ ﻿… and still the great heart of Russia will remain untouched.”
+“Yes,” I said, “because your class are determined that the peasant shall remain uneducated, and until he is educated he will be unable to approach any of us.”
+“Quite so,” said the Baron smiling at me very cheerfully. “I perceive, M. Durward, that you are a democrat. So are we all, these days.﻿ ﻿… You look surprised, but I assure you that the good of the people in the interests of the people is the only thing for which any of us care. Only some of us know Russia pretty well, and we know that the Russian peasant is not ready for liberty, and if you were to give him liberty tonight you would plunge his country into the most desperate torture of anarchy and carnage known in history. A little more soup?﻿—we are offering you only a slight dinner.”
+“Yes, but, Baron,” I said, “would you tell me when it is intended that the Russian peasant shall begin his upward course towards light and learning? If that day is to be forever postponed?”
+“It will not be forever postponed,” said the Baron gently.
+
+===Chinese===
+
+她是位有福的女人：她达到了她毕生的抱负——执掌一个她既爱又怕的男人的家。
+劳伦斯到了，我们穿过高大的折门进了饭厅。这间屋子糊着深蓝墙纸，电灯罩着厚厚的灯罩，铺着柔软厚重的地毯。唯有餐桌浸在光里——屋子其余处是昏暗的。我环顾四周，心里纳闷维尔德林夫妇为什么收劳伦斯做包膳食宿的房客。来之前我想他们穷——上等俄国人多半如此——可这里毫无贫穷的迹象。
+晚饭很好，酒极好。我们谈的自然是政治，男爵坦率得令人佩服。
+“我不向您隐瞒，德沃德先生，”他说，“你们英国人努力赢取这个国家的人心，我们当中有人是怀着同情看的，不过——恕我冒犯——也带着几分好笑。我说的不只是你们的宣传。我知道，你们这儿有一两位文人——一位小说家，我想，还有一位教授、一位记者。很快你们就会发现他们不顶事，断定还得来几位商界先生；对他们失望之后，你们又会转向军人……可俄国这颗伟大的心，依旧岿然不动。”
+“是啊，”我说，“因为你们那个阶层打定了主意，农民必须继续无知；一天不受教育，他就一天亲近不了我们任何人。”
+“正是如此。”男爵喜滋滋地朝我笑，“我看得出，德沃德先生，您是位民主派。如今我们谁不是呢。……您面露惊讶，可我向您保证，为了人民利益的福祉，是我们人人唯一关心的东西。只不过我们中有些人相当了解俄国，我们知道俄国农民还没准备好自由；今晚你若把自由给他，你就会把他的国家推进史上最绝望的无政府和屠杀的酷刑。再来一点汤？——我们只略备了便饭。”
+“可是，男爵，”我说，“您能否告诉我，俄国农民哪一天才开始他向光明和学问的上升之路？如果那一天要永远推迟？”
+“不会永远推迟。”男爵温言说。
+
+===Original===
+
+“Let us finish the war, and education shall be given slowly, under wise direction, to every man, woman, and child in the country. Our Czar is the most liberal ruler in Europe﻿—and he knows what is good for his children.”
+“And Protopopoff and Stürmer?” I asked.
+“Protopopoff is a zealous, loyal liberal, but he has been made to see during these last months that Russia is not at this moment ready for freedom. Stürmer﻿—well, M. Stürmer is gone.”
+“So you, yourself, Baron,” I asked, “would oppose at this moment all reform?”
+“With every drop of blood in my body,” he answered, and his hand flat against the tablecloth quivered. “At this crisis admit one change and your dyke is burst, your land flooded. Every Russian is asked at this moment to believe in simple things﻿—his religion, his Czar, his country. Grant your reforms, and in a week every babbler in the country will be off his head, talking, screaming, fighting. The Germans will occupy Russia at their own good time, you will be beaten on the West and civilisation will be set back two hundred years. The only hope for Russia is unity, and for unity you must have discipline, and for discipline, in Russia at any rate, you must have an autocracy.”
+As he spoke the furniture, the grey walls, the heavy carpets, seemed to whisper an echo of his words: “Unity﻿ ﻿… Discipline﻿ ﻿… Discipline﻿ ﻿… Autocracy﻿ ﻿… Autocracy﻿ ﻿… Autocracy.﻿ ﻿…”
+“Then tell me, Baron,” I said, “if it isn’t an impertinent question, do you feel so secure in your position that you have no fears at all? Does such a crisis, as for instance Milyukoff’s protest last November, mean nothing? You know the discontent.﻿ ﻿… Is there no fear.﻿ ﻿… ?”
+“Fear!” He interrupted me, his voice swift and soft and triumphant. “M. Durward, are you so ignorant of Russia that you consider the outpourings of a few idealistic Intelligentzia, professors and teachers and poets, as important? What about the people, M. Durward? You ask any peasant in the Moscow Government, or little Russia, or the Ukraine whether he will remain loyal to his Little Father or no! Ask﻿—and the question you suggested to me will be answered.”
+“Then, you feel both secure and justified?” I said.
+“We feel both secure and justified,” he answered me, smiling.
+After that our conversation was personal and social. Lawrence was very quiet.
+
+===Chinese===
+
+“打完这场仗，教育将在贤明的指导之下，缓缓地给予这个国家的每一个男人、女人和孩子。我们的沙皇是全欧洲最开明的君主——他知道什么对他的孩子们好。”
+“那普罗托波波夫和施图尔默呢？”我问。
+“普罗托波波夫是位热忱、忠诚的自由派，只是这几个月他被人点醒：俄国此刻还没准备好自由。施图尔默嘛——这个，施图尔默先生已经去职了。”
+“那么您本人，男爵，”我问，“此刻也要反对一切改革了？”
+“用我身体里的每一滴血反对。”他答道，平贴在桌布上的手微微发抖。“这当口放进一个变革，你的堤就溃了，你的土地就淹了。此刻要求每个俄国人相信的是最简单的几样东西——他的宗教，他的沙皇，他的祖国。你一给改革，不出一个星期，全国每一个碎嘴子都要发昏，讲话的、尖叫的、打架的。德国人会挑个方便日子占领俄国，你们在西线吃败仗，文明倒退两百年。俄国唯一的希望是统一，要统一就得有纪律，而要有纪律——在俄国无论如何——就得有专制。”
+他说话时，家具、灰墙、厚地毯仿佛都在低声应和他的话：“统一……纪律……纪律……专制……专制……专制。……”
+“那么告诉我，男爵，”我说，“若不是个冒失的问题——您对您的地位这般有把握，竟没有一丝畏惧？诸如米留可夫去年十一月的抗议那样的危机，就毫无意义？您知道民怨。……就一点不怕……？”
+“怕！”他打断我，声音急促、轻柔而得意，“德沃德先生，您对俄国就这么无知，竟把几个理想主义知识界（Intelligentzia）的教授、教员、诗人的高谈阔论当回事？人民呢，德沃德先生？您去问问莫斯科省、小俄罗斯或乌克兰的任何一个农民，他还忠不忠于他的小父亲！去问吧——您向我提的问题自会有答案。”
+“那么，你们既安心，又理直气壮？”我说。
+“我们既安心，又理直气壮。”他微笑着回答我。
+此后我们的谈话就是私人闲话了。劳伦斯很安静。
+
+===Original===
+
+I observed that the Baroness had a motherly affection for him, that she saw that he had everything that he wanted, and that she gave him every now and then little friendly confidential smiles. As the meal proceeded, as I drank the most excellent wine and the warm austerity of my surroundings gathered ever more closely around me, I wondered whether after all my apprehensions and forebodings of the last weeks had not been the merest sick man’s cowardice. Surely if any kingdom in the world was secure, it was this official Russia. I could see it stretching through the space and silence of that vast land, its servants in every village, its paths and roads all leading back to the central citadel, its whispered orders flying through the air from district to district, its judgements, its rewards, its sins, its virtues, resting upon a basis of superstition and ignorance and apathy, the three sure friends of autocracy through history!
+And on the other side﻿—who? The Rat, Boris Grogoff, Markovitch. Yes, the Baron had reason for his confidence.﻿ ﻿… I thought for a moment of that figure that I had seen on Christmas Eve by the river﻿—the strong grave bearded peasant whose gaze had seemed to go so far beyond the bounds of my own vision. But no! Russia’s mystical peasant﻿—that was an old tale. Once, on the Front, when I had seen him facing the enemy with bare hands, I had, myself, believed it. Now I thought once more of the Rat﻿—*that* was the type whom I must now confront.
+I had a most agreeable evening. I do not know how long it had been since I had tasted luxury and comfort and the true fruits of civilisation. The Baron was a most admirable teller of stories, with a capital sense of humour. After dinner the Baroness left us for half an hour, and the Baron became very pleasantly Rabelaisian, speaking of his experiences in Paris and London, Vienna and Berlin so easily and with so ready a wit that the evening flew. The Baroness returned and, seeing that it was after eleven, I made my farewells. Lawrence said that he would walk with me down the quay before turning into bed. My host and hostess pressed me to come as often as possible. The Baron’s last words to me were:
+“Have no fears, M. Durward. There is much talk in this country, but we are a lazy people.”
+The “we” rang strangely in my ears.
+
+===Chinese===
+
+我注意到男爵夫人对他有一份慈母般的感情，事事看他什么都不缺，还不时朝他投去友好的、知心的微笑。饭一程一程下去，我喝着极好的酒，身周那温暖的森严越裹越紧，我不禁想：我这几个星期的忧虑和预感，会不会不过是一个病夫的怯懦？倘若世上真有哪个王国固若金汤，那准是这个官家俄国。我看见它铺展在那片广袤土地的空旷与寂静之上，每个村子都有它的仆役，条条路径都通回中央的城堡，口授的低令从一区飞到一区，它的判决、它的赏赐、它的罪、它的德，都安放在迷信、无知和麻木这三块基石上——历史上专制制度的三位铁杆朋友！
+而在另一边——是谁？老鼠，鲍里斯·格罗戈夫，马尔科维奇。是的，男爵的自信有他的道理。……我想起圣诞夜在河边见过的那个身影——那个健壮、端凝、蓄须的农民，他的目光仿佛远远越过我目力的边界。可是不！俄国神秘的农民——那是老掉牙的故事了。从前在前线，我亲眼见他赤手空拳面对敌人，我自己也信过。如今我又想起老鼠——那才是我如今必须面对的类型。
+我过了一个极痛快的晚上。不知有多少时候没尝过奢侈、舒适和文明的真正果实了。男爵讲故事的本事一流，幽默感绝佳。饭后男爵夫人退了半个钟头，男爵变得很惬意地拉伯雷起来，谈起他在巴黎、伦敦、维也纳、柏林的经历，那样从容，那样妙语如珠，晚上飞也似的过去了。男爵夫人回来，我看已过十一点，起身告辞。劳伦斯说睡前陪我沿堤岸走走。男女主人再三请我常来。男爵送我的最后一句话是：
+“不必担心，德沃德先生。这个国家空话很多，可我们是个懒惰的民族。”
+那声“我们”，在我耳朵里响得古怪。
+
+===Original===
+
+“He’s of course no more a Russian than you or I,” I said to Lawrence, as we started down the quay.
+“Oh yes, he is!” Lawrence said. “Quite genuine﻿—not a drop of German blood in spite of the name. But he’s a Prussian at heart﻿—a Prussian of the Prussians. By that I don’t mean in the least that he wants Germany to win the war. He doesn’t﻿—his interests are all here, and you mayn’t believe me, but I assure you he’s a Patriot. He loves Russia, and he wants what’s best for her﻿—and believes that to be Autocracy.”
+After that Lawrence shut up. He would not say another word. We walked for a long time in silence. The evening was most beautiful. A golden moon flung the snow into dazzling relief against the deep black of the palaces. Across the Neva the line of towers and minarets and chimneys ran like a huge fissure in the golden, light from sky to sky.
+“You said there was something you wanted to ask my advice about?”
+I broke the silence.
+He looked at me with his long slow considering stare. He mumbled something; then, with a sudden gesture, he gripped my arm, and his heavy body quivering with the urgency of his words he said:
+“It’s Vera Markovitch.﻿ ﻿… I’d give my body and soul and spirit for her happiness and safety.﻿ ﻿… God forgive me, I’d give my country and my honour.﻿ ﻿… I ache and long for her, so that I’m afraid for my sanity. I’ve never loved a woman, nor lusted for one, nor touched one in my whole life, Durward﻿—and now﻿ ﻿… and now﻿ ﻿… I’ve gone right in. I’ve spoken no word to anyone; but I couldn’t stand my own silence.﻿ ﻿… Durward, you’ve got to help me!”
+I walked on, seeing the golden light and the curving arc of snow and the little figures moving like dolls from light to shadow. Lawrence! I had never thought of him as an urgent lover; even now, although I could still feel his hand quivering on my arm, I could have laughed at the ludicrous incongruity of romance, and that stolid thickset figure. And at the same time I was afraid. Lawrence in love was no boy on the threshold of life like Bohun﻿ ﻿… here was no trivial passion. I realised even in that first astonished moment the trouble that might be in store for all of us.
+“Look here, Lawrence!” I said at last. “The first thing that you may as well realise is that it is hopeless. Vera Michailovna has confided in me a good deal lately, and she is devoted to her husband, thinks of nothing else.
+
+===Chinese===
+
+“他当然和你我一样，算不得俄国人。”我们沿堤岸走去时，我对劳伦斯说。
+“哦不，他是！”劳伦斯说，“地道得很——别看那姓氏，一滴德意志血也没有。可他骨子里是个普鲁士人——普鲁士人里的普鲁士人。这绝不是说他盼德国打赢。他不盼——他的利益全在这儿，你也许不信，可我向你保证，他是个爱国者。他爱俄国，想要俄国得到最好的——而他认为那最好的就是专制。”
+说完劳伦斯就闭了口，再不肯多说一个字。我们默默地走了很久。夜色美极了。金色的月亮把雪照得炫目，衬着宫殿深黑的墙身。涅瓦河对岸，塔楼、尖顶和烟囱连成一线，像天光之间一道巨大的裂隙。
+“你说有件事要请教我的意见？”
+我打破了沉默。
+他用他那悠长缓慢、掂量人的目光望着我。他咕哝了句什么；随后，一个突兀的手势，他一把攥住我的胳膊，他那沉重的身子因话语的急切而发抖：
+“是薇拉·马尔科维奇。……为了她的幸福和平安，我肯交出我的身、我的魂、我的灵。……上帝饶恕我，我肯交出我的祖国和我的名誉。……我渴望她，想她想得发疼，疼得我怕自己失掉理智。我这一辈子没爱过一个女人，没贪过一个女人，没碰过一个，德沃德——可如今……如今……我陷到底了。我对谁也没吐过一个字；可我受不住自己的沉默了。……德沃德，你得帮我！”
+我继续往前走，望着金色的光、雪的弧线，小小的人影像木偶一样从光里移进影里。劳伦斯！我从来没把他想成一个火烧火燎的情人；即使此刻，虽然还能觉出他的手在我臂上发抖，我仍可以笑出声来——浪漫，配上那敦实粗壮的身坯，多么不协调的滑稽。可同时我也怕。恋爱中的劳伦斯，不是博亨那种站在人生门槛上的男孩子……这可不是一段无足轻重的情热。就在那吃惊的头一刻，我已明白这会给我们所有人带来怎样的麻烦。
+“听我说，劳伦斯！”我终于开口，“头一件，你不妨先明白：没有指望。薇拉·米哈伊洛夫娜近来对我推心置腹，她一心在丈夫身上，别的什么都不想。
+
+===Original===
+
+She’s simple, naive, with all her sense and wisdom.﻿ ﻿…”
+“Hopeless!” he interrupted, and he gave a kind of grim chuckle of derision. “My dear Durward, what do you suppose I’m after?﻿ ﻿… rape and adultery and Markovitch after us with a pistol? I tell you﻿—” and here he spoke fiercely, as though he were challenging the whole icebound world around us﻿—“that I want nothing but her happiness, her safety, her comfort! Do you suppose that I’m such an ass as not to recognise the kind of thing that my loving her would lead to? I tell you I’m after nothing for myself, and that not because I’m a fine unselfish character, but simply because the thing’s too big to let anything into it but herself. She shall never know that I care twopence about her, but she’s got to be happy and she’s got to be safe.﻿ ﻿… Just now, she’s neither of those things, and that’s why I’ve spoken to you.﻿ ﻿… She’s unhappy and she’s afraid, and that’s got to change. I wouldn’t have spoken of this to you if I thought you’d be so shortsighted.﻿ ﻿…”
+“All right! All right!” I said testily. “You may be a kind of Galahad, Lawrence, outside all natural law. I don’t know, but you’ll forgive me if I go for a moment on my own experience﻿—and that experience is, that you can start on as highbrow an elevation as you like, but love doesn’t stand still, and the body’s the body, and tomorrow isn’t yesterday﻿—not by no means. Moreover, Markovitch is a Russian and a peculiar one at that. Finally, remember that I want Vera Michailovna to be happy quite as much as you do!”
+He was suddenly grave and almost boyish in his next words.
+“I know that﻿—you’re a decent chap, Durward﻿—I know it’s hard to believe me, but I just ask you to wait and test me. No one knows of this﻿—that I’d swear﻿—and no one shall; but what’s the matter with her, Durward, what’s she afraid of? That’s why I spoke to you. You know her, and I’ll throttle you here where we stand if you don’t tell me just what the trouble is. I don’t care for confidences or anything of the sort. You must break them all and tell me﻿—”
+His hand was on my arm again, his big ugly face, now grim and obstinate, close against mine.
+“I’ll tell you,” I said slowly, “all I know, which is almost nothing. The trouble is Semyonov, the doctor. Why or how I can’t say, although I’ve seen enough of him in the past to know the trouble he *can* be.
+
+===Chinese===
+
+她又单纯，又天真，尽管又明白事理又有智慧。……”
+“没有指望！”他打断我，发出一种狞笑似的嘲弄，“我亲爱的德沃德，你以为我图什么？……强奸、通奸，然后马尔科维奇提着手枪追我们？我告诉你——”说到这里他凶狠起来，仿佛向四周整个冰封的世界挑战，“我什么也不要，只要她幸福、平安、舒心！你以为我蠢到认不出我爱她会引出什么事？我告诉你，我自己一无所图，不是因为我品格多么高尚无私，只是因为这件事太大了，大得除了她本人，什么都容不下。她永远不会知道我在乎她一个铜板，可她必须幸福，必须平安。……眼下她两样都不是，所以我才来找你。……她不幸福，她在怕，这必须改变。我要是知道你目光这么短浅，就不对你提了。……”
+“行了！行了！”我不耐烦地说，“你或许是一位超乎自然法则之外的加拉哈德，劳伦斯。我不知道；不过原谅我，容我凭自己的经验说一句——我的经验是：你起点爱摆多高都可以，可爱情不会站着不动，肉体就是肉体，明天不是昨天——绝不是。再说，马尔科维奇是个俄国人，还是个特别的俄国人。最后，记住：薇拉·米哈伊洛夫娜的幸福，我要得不比你少！”
+他忽然郑重起来，下面的话几乎像个孩子。
+“这我知道——你是个好人，德沃德——我知道叫人信服难，我只请你等着，考验我。这件事没有人知道——这我可以起誓——也不许任何人知道；可她到底怎么了，德沃德，她在怕什么？我才是为这个找你。你了解她，你不把麻烦一五一十告诉我，我就地掐死你。我不管什么信托不信托。你必须把一切捅破，告诉我——”
+他的手又落在我胳膊上，他那张又大又丑的脸凑近我，又狠又倔。
+“我告诉你，”我慢慢地说，“我所知道的一切，其实少得很。麻烦在谢苗诺夫，那个医生。为什么、怎么一回事，我说不上，不过他从前的事我见得够多，知道他能掀起怎样的麻烦。”
+
+===Original===
+
+She’s afraid of him, and Markovitch is afraid of him. He likes playing on people’s nerves. He’s a bitter, disappointed man, who loved desperately once, as only real sensualists can﻿ ﻿… and now he’s in love with a ghost. That’s why real life maddens him.”
+“Semyonov!” Lawrence whispered the name.
+We had come to the end of the quay. My dear church with its round grey wall stood glistening in the moonlight, the shadows from the snow rippling up its sides, as though it lay under water. We stood and looked across the river.
+“I’ve always hated that fellow,” Lawrence said. “I’ve only seen him about twice, but I believe I hated him before I saw him.﻿ ﻿… All right, Durward, that’s what I wanted to know. Thank you. Good night.”
+And before I could speak he had gripped my hand, had turned back, and was walking swiftly away, across the golden-lighted quay.
+
+===Chinese===
+
+她怕他，马尔科维奇也怕他。他爱拨弄人的神经。他是个怨愤失意的人，从前不顾一切地爱过一回——只有真正的肉欲之徒才那样爱……如今他爱的是一个亡魂。所以现实生活叫他发疯。”
+“谢苗诺夫！”劳伦斯低声念这名字。
+我们走到了堤岸尽头。我那可爱的教堂，圆圆的灰墙在月光里莹莹发亮，雪的影子一层层漾上墙身，仿佛它卧在水底。我们站住，望着河对岸。
+“我一向恨那家伙，”劳伦斯说，“统共只见过他两回，可我相信未见他之前就恨了。……好吧，德沃德，我要知道的就是这个。谢谢。晚安。”
+我还没来得及开口，他已经攥住我的手，转身大步走了，穿过那洒满金光的堤岸。
+
+### XIX / 十九
+===Original===
+
+From the moment that Lawrence left me, vanishing into the heart of the snow and ice, I was obsessed by a conviction of approaching danger and peril. It has been one of the most disastrous weaknesses of my life that I have always shrunk from precipitate action. Before the war it had seemed to many of us that life could be jockeyed into decisions by words and theories and speculations. The swift, and, as it were, revengeful precipitancy of the last three years had driven me into a self-distrust and cowardice which had grown and grown until life had seemed veiled and distant and mysteriously obscure. From my own obscurity, against my will, against my courage, against my own knowledge of myself, circumstances were demanding that I should advance and act. It was of no avail to myself that I should act unwisely, that I should perhaps only precipitate a crisis that I could not help. I was forced to act when I would have given my soul to hold aloof, and in this town, whose darkness and light, intrigue and display, words and action, seemed to derive some mysterious force from the very soil, from the very air, the smallest action achieved monstrous proportions. When you have lived for some years in Russia you do not wonder that its citizens prefer inaction to demonstration﻿—the soil is so much stronger than the men who live upon it.
+Nevertheless, for a fortnight I did nothing. Private affairs of an especially tiresome kind filled my days﻿—I saw neither Lawrence nor Vera, and, during that period, I scarcely left my rooms.
+There was much expectation in the town that February 14th, when the Duma was appointed to meet, would be a critical day. Fine things were said of the challenging speeches that would be made, of the firm stand that the Cadet party intended to take, of the crisis with which the Court party would be faced.
+Of course nothing occurred. It may be safely said that, in Russian affairs, no crisis occurs, either in the place or at the time, or in the manner in which it is expected. Time with us here refuses to be caught by the throat. That is the revenge that it takes on the scorn with which, in Russia, it is always covered.
+On the 20th of February I received an invitation to Nina’s birthday party. She would be eighteen on the 28th. She scribbed at the bottom of Vera’s note:
+
+===Chinese===
+
+劳伦斯一离开我，消失在冰雪深处，我就被一种大难临头的预感缠住了。我此生最致命的弱点之一，就是遇事总怕仓促行事。战前，我们许多人仿佛都觉得，凭言辞、理论和空想就能把生活逼出个决断来。近三年那疾风骤雨般的、仿佛挟着报复的急转直下，把我逼进了自我怀疑和怯懦里，这怀疑和怯懦越长越大，直到人生整个罩上了面纱，遥远而莫名地晦暗。从我自己这片晦暗里，违着我的意志、违着我的勇气、违着我对我自己的认识，形势偏偏要逼我上前，逼我行动。我行动得明智与否，会不会只是促发一个我根本无力于此的危机，对我都无济于事。我情愿舍了魂灵去袖手旁观，却被逼着行动；而在这座城里——它的黑暗与光明、阴谋与排场、言辞与行动，仿佛都得着一种神秘的力，从这土壤里、这空气里生出来——最微小的行动也会膨胀成庞然大物。在俄国住上几年，你就不会再奇怪它的国民宁取无为而不取声张——那土壤远比住在它上面的人强大。
+话虽如此，整整半个月我什么也没做。一批格外烦人的私事填满了我的日子——劳伦斯和薇拉我都没见着，那段时间我几乎没出过门。
+城里议论纷纷，都说2月14日杜马开会那天会是要紧关头。人们把要放的挑战性演说说得天花乱坠，说立宪民主党要如何立场坚定，说宫廷党将面临怎样的危机。
+当然，什么也没发生。可以放胆说一句：俄国的事，危机从不在人们预期的地点、时间或方式里发生。在这里，时间拒绝被人扼住咽喉。这是它对俄国人一贯加于它的轻蔑的报复。
+2月20日，我收到尼娜生日聚会的请帖。她28日满十八岁。她在薇拉的便条底下涂了几行字：
+
+===Original===
+
+> **Dear Durdles**﻿—If you don’t come I will never forgive you.﻿—Your loving **Nina.**
+
+===Chinese===
+
+> **亲爱的迪尔多斯**——你不来我就永远不原谅你。——爱你的**尼娜**。
+
+===Original===
+
+The immediate problem was a present. I knew that Nina adored presents, but Petrograd was now no easy place for purchases, and I wished, I suppose as a kind of tribute to her youth and freshness and colour, to give her something for which she would really care. I sallied out on a wonderful afternoon when the town was a blaze of colour, the walls dark red, dark brown, violet, pink, and the snow a dazzling glitter of crystal. The bells were ringing for some festival, echoing as do no other bells in the world from wall to wall, roof to roof, canal to canal. Everybody moved as though they were inspired with a gay sense of adventure, men and women laughing; the *isvostchicks* surveying possible fares with an eye less patronising and lugubrious than usual, the flower women and the beggars and the little Chinese boys and the wicked old men who stare at you as though they were dreaming of Eastern debauches, shared in the sun and tang of the air and high colour of the sky and snow.
+I pushed my way into the shop in the Morskaia that had the coloured stones﻿—the blue and azure and purple stones﻿—in the window. Inside the shop, which had a fine gleaming floor, and an old man with a tired eye, there were stones of every colour, but there was nothing there for Nina﻿—all was too elaborate and grand.
+Near the Nevski is a fine shop of pictures with snow scenes and blue rivers and Italian landscapes, and copies of Repin and Verestchagin, and portraits of the Czar. I searched here, but all were too sophisticated in their bright brown frames, and their air of being the latest thing from Paris and London. Then I crossed the road, threading my way through the carriages and motor cars, past the old white-bearded sweeper with the broom held aloft, gazing at the sky, and plunged into the English Shop to see whether I might buy something warm for Nina. Here, indeed, I could fancy that I was in the High Street in Chester, or Leicester, or Truro, or Canterbury. A demure English provincialism was over everything, and a young man in a high white collar and a shiny black coat, washed his hands as he told me that “they hadn’t any in stock at the moment, but they were expecting a delivery of goods at any minute.” Russian shopmen, it is almost needless to say, do not care whether they have goods in stock or no. They have other things to think about.
+
+===Chinese===
+
+眼面前的问题是礼物。我知道尼娜顶喜欢礼物，可如今的彼得格勒不是个买东西的省心地方，而我想送她一件她真心喜欢的东西——也算是对她的青春、鲜嫩和亮色的一份敬意吧。我挑了个大好的下午出门，那时满城一片色彩的燃烧：墙壁是深红、深棕、紫、粉，雪则是一片炫目的水晶闪光。钟声正为某个节庆敲响，从墙到墙、从屋顶到屋顶、从运河到运河地回荡，世上没有别的钟声这样。人人走动得像被一股快活的冒险劲儿灌注了，男男女女都在笑；马车夫（isvostchicks）打量可能的乘客，眼神比平日少了些居高临下的愁苦；卖花女、乞丐、中国小孩，还有那些盯着你瞧、仿佛正梦见东方荒淫的老坏蛋们，都分享着阳光、空气的清冣和天空与雪的高彩。
+我挤进莫尔斯卡亚那家橱窗里摆着彩色石头的铺子——蓝的、青的、紫的石头。铺子里地面铮亮，守着个眼神疲惫的老人，石头五颜六色什么都有，可没有一件配得上尼娜——样样都太繁复、太阔气。
+涅瓦大街（Nevski）附近有家不错的画店，卖雪景、蓝色的河、意大利风景，还有列宾和韦列夏金的复制品、沙皇的肖像。我在这里找了找，可所有的画都装在亮棕色的框子里，一副刚从巴黎伦敦赶时髦来的神气，太世故了。随后我穿过马路，从马车汽车中间绕过去，路过那个白胡子老清扫工——他举着扫帚，仰头望天——一头扎进英国商店，看能不能给尼娜买件暖和东西。在这里，我真可以当自己在切斯特、莱斯特、特鲁罗或坎特伯雷的大街上。一种端凝的英国外省气息罩着一切，一个戴高白领、穿亮面黑外套的年轻人一面洗手一面对我说：“眼下没有货，不过随时可能到一批。”俄国铺子里的伙计有没有货根本不当回事——这几乎不用说了。他们有别的要想。
+
+===Original===
+
+The air was filled with the chatter of English governesses, and an English clergyman and his wife were earnestly turning over a selection of woollen comforters.
+Nothing here for Nina﻿—nothing at all. I hurried away. With a sudden flash of inspiration I realised that it was in the Jews’ Market that I would find what I wanted. I snatched at the bulging neck of a sleeping coachman, and before he was fully awake was in his sledge, and had told him my destination. He grumbled and wished to know how much I intended to pay him, and when I said one and a half roubles, answered that he would not take me for less than three. I threatened him then with the fat and good-natured policeman who always guarded the confused junction of the Morskaia and Nevski, and he was frightened and moved on. I sighed as I remembered the days not so long before, when that same coachman would have thought it an honour to drive me for half a rouble. Down the Sadovya we slipped, bumping over the uneven surface of the snow, and the shops grew smaller and the cinemas more stringent, and the women and men with their barrows of fruit and coloured notepaper and toys more frequent. Then through the market with the booths and the church with its golden towers, until we stood before the hooded entrance to the Jews’ Paradise. I paid him, and without listening to his discontented cries pushed my way in. The Jews’ Market is a series of covered arcades with a square in the middle of it, and in the middle of the square a little church with some doll-like trees. These arcades are Western in their hideous covering of glass and the ugliness of the exterior of the wooden shops that line them, but the crowd that throngs them is Eastern, so that in the strange eyes and voices, the wild gestures, the laughs, the cries, the singing, and the dancing that meets one here it is as though a new world was suddenly born﻿—a world offensive, dirty, voluble, blackguardly perhaps, but intriguing, tempting, and ironical. The arcades are generally so crowded that one can move only at a slow pace and, on every side one is pestered by the equivalents of the old English cry: “What do you lack? What do you lack?”
+
+===Chinese===
+
+空气里满是英国家庭女教师的叽叽喳喳，一位英国牧师和太太正起劲地翻拣一堆羊毛围巾。
+这里没有尼娜的东西——完全没有。我赶紧走开。灵光一闪，我忽然想到：我要的东西，得去犹太市场找。我一把拽住一个睡着的车夫的后脖颈，不等他全醒过来已经坐进雪橇，报了去处。他嘟嘟囔囔，要先问清我打算给多少钱，我说一个半卢布，他回答少于三个不拉。我拿那个老是守在莫尔斯卡亚和涅瓦大街混乱路口的胖胖的和气警察吓唬他，他怕了，走了起来。我想起不久前的日子不由叹气——那时还是这样的车夫，半个卢布拉我一趟还当是给面子。我们顺着萨多瓦亚街滑下去，在高低不平的雪面上颠簸，铺子越来越小，电影院越来越寒碜，推着水果、彩信纸和玩具小车子的男女越来越密。然后穿过市场，穿过那些货棚和金顶教堂，直到停在一带带篷的入口前——犹太市场的门口。我付了钱，不听他不满的叫嚷，挤了进去。犹太市场是一连串带顶的拱廊，当中围出一个广场，广场中央一座小教堂，缀着几棵玩具似的树。这些拱廊，玻璃顶棚之丑、两侧木铺门面之陋，都是西方式的；可挤满其中的人群是东方的——那些奇异的眼睛和嗓音、狂野的手势、大笑、喊叫、歌唱和舞蹈，迎面而来，仿佛一个新世界忽然降生——一个冒犯的、肮脏的、聒噪的、也许下流的世界，却勾人、诱人、带着讥诮。拱廊里通常挤得人只能慢慢挪，四面八方都有人缠着你，喊的是那句老英国吆喝的对等物：“您要点什么？您缺什么？”
+
+===Original===
+
+Every mixture of blood and race that the world contains is to be seen here, but they are all﻿—Tartars, Jews, Chinese, Japanese, Indians, Arabs, Muslim, and Christian﻿—formed by some subtle colour of atmosphere, so that they seem all alike to be citizens of some secret little town, sprung to life just for a day, in the heart of this other city. Perhaps it is the dull pale mist that the glass flings down, perhaps it is the uncleanly dust-clogged air; whatever it be, there is a stain of grey shadowy smoke upon all this world, and icons and shabby jewels, and piles of Eastern clothes, and old brass pots, and silver, hilted swords, and golden-tasselled Tartar coats gleam through the shadow and wink and stare.
+Today the arcades were so crowded that I could scarcely move, and the noise was deafening.
+Many soldiers were there, looking with indulgent amusement upon the scene, and the Jews with their skullcaps and the fat, huge-breasted Jewish women screamed and shrieked and waved their arms like boughs in a storm. I stopped at many shops and fingered the cheap silver toys, the little blue and green icons, the buckles and beads and rosaries that thronged the trays, but I could not find anything for Nina. Then suddenly I saw a square box of mother-of-pearl and silver, so charming and simple, the figures on the silver lid so gracefully carved that I decided at once.
+The Jew in charge of it wanted twice as much as I was ready to give, and we argued for ten minutes before a kindly and appreciative crowd. At last we arranged a compromise, and I moved away, pleased and satisfied. I stepped out of the arcade and faced the little Square. It was, at that instant, fantastic and oddly coloured; the sun, about to set, hung in the misty sky a perfect round crimson globe, and it was perched, almost maliciously, just above the tower of the little church.
+The rest of the world was grey. The Square was a thick mass of human beings so tightly wedged together that it seemed to move backwards and forwards like a floor of black wood pushed by a lever. One lamp burnt behind the window of the church, the old houses leaned forward as though listening to the babel below their eaves.
+But it was the sun that seemed to me then so evil and secret and cunning.
+
+===Chinese===
+
+世上所有的混血和种族，这里都能见到，可是他们——鞑靼人、犹太人、中国人、日本人、印度人、阿拉伯人、穆斯林和基督徒——都被某种微妙的空气之色熏染过，看上去全像某座秘密小城的市民，那城只为一天而在大城的中心活转过来。也许是因为玻璃顶棚洒下的暗淡雾光，也许是因为那不洁的、塞满灰尘的空气；不管是什么，整个世界上蒙着一层灰蒙蒙的烟影，圣像、寒酸的珠宝、成堆的东方衣裳、旧铜锅、银柄刀剑、缀金穗的鞑靼长袍，都在阴影里发亮，眨眼、盯着你。
+今天拱廊里挤得我几乎动弹不得，吵嚷震耳欲聋。
+许多士兵在场，带着纵容的兴味看这光景；戴小圆帽的犹太人和肥硕高胸的犹太女人尖叫着、呼喊着，挥动的胳膊像暴风雨里的树枝。我在许多铺子前停下，摸弄那些廉价银玩具、小小的蓝绿圣像、挤满托盘的带扣、珠子和念珠，可找不出配尼娜的东西。忽然，我看见一只珍珠母和银的小方盒，那么可爱、那么素净，银盖上的人像雕得那么雅致，我当场就定了。
+管摊的犹太人要的价钱是我预备给的两倍，我们在一群和气而看得津津有味的人面前足足磨了十分钟，最后各让一步。我心满意足地走开。跨出拱廊，正对小广场。那一刻它奇诡而颜色古怪：将落的太阳悬在雾蒙蒙的天上，一轮浑圆的深红球体，几乎不怀好意地端坐在小教堂的尖塔正上方。
+其余的世界一片灰。广场上人黑压压一大团，挤得那么紧，仿佛一块黑木头地板被人拿杠杆推着前后晃动。教堂窗后点着一盏灯，老房子向前倾着，像在听屋檐下那一锅沸反盈天。
+可那时在我看来又邪又诡又刁的，是那轮太阳。
+
+===Original===
+
+Its deep red was aloof and menacing, and its outline so sharp that it was detached from the sky as though it were human, and would presently move and advance towards us. I don’t know what there was in that crowd of struggling human beings and that detached red sun.﻿ ﻿… The air was cruel, and through all the arcades that seemed to run like veins to this heart of the place I could feel the cold and the dark and the smoky dusk creeping forward to veil us all with deepest night.
+I turned away and then saw, advancing towards me, as though he had just come from the church, pushing his way, and waving a friendly hand to me, Semyonov.
+
+===Chinese===
+
+它的深红孤高而含威胁，轮廓锐利得脱开了天空，仿佛是个人，眼看就要动起来，朝我们逼过来。我说不清那团挣扎的人群和那轮分离的红日里有什么。……空气是残忍的，透过一条条拱廊——它们像血管一样通向这地方的心脏——我觉出寒冷、黑暗和烟色的黄昏正悄悄合围，要用最深的夜把我们都罩住。
+我转过身，随即看见谢苗诺夫正朝我走来，仿佛刚从教堂里出来，一边分开人群，一边朝我友好地挥手。
+
+### XX / XX
+===Original===
+
+His greeting was most amiable. He was wearing a rather short fur coat that only reached to a little below his knees, and the fur of the coat was of a deep rich brown, so that his pale square yellow beard contrasted with this so abruptly as to seem false. His body was as ever thick and self-confident, and the round fur cap that he wore was cocked ever so slightly to one side. I did not want to see him, but I was caught. I fancied that he knew very well that I wanted to escape, and that now, for sheer perversity, he would see that I did not. Indeed, he caught my arm and drew me out of the Market. We passed into the dusky streets.
+“Now, Ivan Andreievitch,” he said, “this is very pleasant﻿ ﻿… very.﻿ ﻿… You elude me, you know, which is unkind with two so old acquaintances. Of course I know that you dislike me, and I don’t suppose that I have the highest opinion of *you*, but, nevertheless, we should be interested in one another. Our common experience.﻿ ﻿…” He broke off with a little shiver, and pulled his fur coat closer around him.
+I knew that all that I wanted was to break away. We had passed quickly on leaving the Market into some of the meanest streets of Petrograd. This was the Petrograd of Dostoevsky, the Petrograd of *Poor Folk* and *Crime and Punishment* and *The Despised and Rejected*.﻿ ﻿… Monstrous groups of flats towered above us, and in the gathering dusk the figures that slipped in and out of the doors were furtive shadows and ghosts. No one seemed to speak; you could see no faces under the spare pale-flamed lamps, only hear whispers and smell rotten stinks and feel the snow, foul and soiled under one’s feet.﻿ ﻿…
+“Look here, Semyonov,” I said, slipping from the control of his hand, “it’s just as you say. We don’t like one another, and we know one another well enough to say so. Neither you nor I wish to revive the past, and there’s nothing in the present that we have in common.”
+“Nothing!” He laughed. “What about my delightful nieces and their home circle? You were always one to shrink from the truth, Ivan Andreievitch. You fancy that you can sink into the bosom of a charming family and escape the disadvantages.﻿ ﻿… Not at all. There are always disadvantages in a Russian family. *I* am the disadvantage in this one.” He laughed again, and insisted on taking my arm once more.
+
+===Chinese===
+
+他的招呼极其和蔼。他穿着一件相当短的皮大衣，只到膝下一点，皮子是深浓的棕色，他那淡黄色的方胡子衬在上面，突兀得像假的。他的身子一如既往地敦实而自负，头上那顶圆皮帽微微歪向一边。我并不想见到他，却被逮了个正着。我恍惚觉得，他很清楚我想脱身，如今纯粹为了呕气，偏不让我走。果然，他挽住我的胳膊，把我拉出了市场。我们走进昏暗的街道。
+“呃，伊万·安德烈耶维奇，”他说，“这真是愉快极了……愉快极了。……你总躲着我，这可不该，咱们这么老的交情。我当然知道你不喜欢我，我想我对*你*的评价也高不到哪儿去，可是呢，咱们彼此该是彼此的趣事。咱们共同的那段经历。……”他打了个小小的寒噪，收住话头，把皮大衣裹紧了些。
+我心里只有一件事：脱身。出了市场我们便快步走进彼得格勒几条最寒碜的街。这是陀思妥耶夫斯基的彼得格勒，《穷人》《罪与罚》《被侮辱与被损害的》的彼得格勒。……怪模怪样的公寓楼群黑压压压在我们头顶，渐浓的暮色里，从门洞里溜进溜出的人影，是鬼祟的暗影和幽灵。似乎没有一个人说话；稀疏的惨白灯下你看不清一张脸，只听得见窃窃私语，闻得到腐烂的恶臭，感觉得到脚下又脏又污的雪。……
+“你听着，谢苗诺夫，”我从他手底下挣出胳膊，说，“正像你说的。咱们互相不喜欢，又熟到可以把话挑明。你我都不想重提过去，如今又毫无共通之处。”
+“毫无共通之处！”他笑了。“那我那两位可爱的外甥女和她们的家庭圈子算什么？你从来就是个不敢直面事实的人，伊万·安德烈耶维奇。你妄想钻进一个可爱家庭的怀抱，就能躲开它的坏处。……没门。俄国家庭里永远有坏处。这个家的坏处就是我。”他又笑了，执意重新挽住我的胳膊。
+
+===Original===
+
+“If you feel so strongly about me, Durward” (when he used my surname he always accented the second syllable very strongly) “all you have to do is to cut my niece Vera out of your visiting list. That, I imagine, is the last thing that you wish. Well, then﻿—”
+“Vera Michailovna is my friend,” I said hotly﻿—it was foolish of me to be so easily provoked, but I could not endure his sneering tone. “If you imply﻿—”
+“Nonsense,” he answered sharply, “I imply nothing. Do you suppose that I have been more than a month here without discovering the facts? It’s your English friend Lawrence who is in love with Vera﻿—and Vera with him.”
+“That is a lie!” I cried.
+He laughed. “You English,” he said, “are not so unobservant as you seem, but you hate facts. Vera and your friend Lawrence have been in love with one another since their first meeting, and my dear nephew-in-law Markovitch knows it.”
+“That’s impossible,” I cried. “He﻿—”
+“No,” Semyonov replied, “I was wrong. He does not know it﻿—he suspects. And my nephew-in-law in a state of suspicion is a delightful study.”
+By now we were in a narrow street, so dark that we stumbled at every step. We seemed to be quite alone.
+It was I who now caught his arm. “Semyonov!” I said, and my urgency stopped him so that he stood where he was. “Leave them alone! Leave them alone! They’ve done no harm to you, they can offer you nothing, they are not intelligent enough for you nor amusing enough. Even if it is true what you say it will pass﻿—Lawrence will go away. I will see that he does. Only leave them alone! For God’s sake, let them be!”
+His face was very close to mine, and, looking at it in the gathering dark, it was as though it were a face of glass behind which other faces passed and repassed. I cannot hope to give any idea of the strange mingling of regret, malice, pride, pain, scorn, and humour that those eyes showed. His red lips parted as though he would speak, for a moment he turned away from me and looked down the black tunnel of the street, then he walked forward again.
+“You are wrong, my friend,” he said, “if you imagine that there is no amusement for me in the study of my family. It *is* my family, you know. I have none other. Perhaps it has never occurred to you, Durward, that possibly I am a lonely man.”
+As he spoke I heard again the echo of that voice as it vanished into the darkness.﻿ ﻿… “No one?” and the answer: “No one.”
+
+===Chinese===
+
+“你既然对我嫌恶成这样，德沃德”（他叫我姓氏时，总把第二个音节咬得特别重）“那你只消把我外甥女薇拉从你的拜访名单上划掉就是。我料想，这是你最不愿做的事。那么——”
+“薇拉·米哈伊洛夫娜是我的朋友。”我激动地说——这么轻易就被激怒，实在愚蠢，可我受不了他那讥诮的腔调。“你要是暗指——”
+“胡说，”他尖刻地答，“我什么也不暗指。你以为我来了一个多月，会摸不清事实？是你那位英国朋友劳伦斯爱上了薇拉——薇拉也爱他。”
+“这是谎话！”我叫起来。
+他笑了。“你们英国人，”他说，“并非像看上去那么不长眼，只是你们恨事实。薇拉和你那位朋友劳伦斯，打头一回见面就相爱了，我那位亲爱的外甥女婿马尔科维奇是知道的。”
+“这不可能，”我喊道。“他——”
+“不，”谢苗诺夫答，“我说错了。他并不知道——他起疑。而我那位外甥女婿起疑时的样子，可是好看的把戏。”
+这时我们已走进一条窄街，黑得步步绊脚。四下里似乎只有我们两个。
+这回是我抓住了他的胳膊。“谢苗诺夫！”我喊道，我的急切竟使他站住了。“放过他们吧！放过他们吧！他们没害过你，他们给不了你什么，他们对你来说不够聪明，也不够有趣。就算你说的是真的，也会过去的——劳伦斯会走。我保证他会走。只求你放过他们！看在上帝份上，由他们去吧！”
+他的脸离我很近，在渐深的黑暗里望着它，它仿佛是一张玻璃脸，后面有别的脸孔来来去去。那双眼睛里悔恨、恶毒、骄傲、痛苦、轻蔑、谐谑奇异交织的样子，我没法形容出万分之一。他的红唇张开，像要说话，有一瞬他别过脸去，朝那条黑隧道似的街望了一眼，随后又朝前走了。
+“你错了，我的朋友，”他说，“你要是以为观察我这一家人对我来说没有乐趣。这*是*我的家，你要明白。我没有别的家。德沃德，也许你从没想过，我可能是个孤独的人。”
+他说着，我又听见那个消失在黑暗里的声音的回响。……“没有人？”回答是：“没有人。”
+
+===Original===
+
+﻿ ﻿…
+“Don’t imagine,” he continued, “that I am asking for your pity. That indeed would be humorous. I pity no one, and I despise the men who have it to bestow﻿ ﻿… but there are situations in life that are intolerable, Ivan Andreievitch, and any man who *is* a man will see that he escapes from such a thing. May I not find in the bosom of my family such an escape?” He laughed.
+“I know nothing about that,” I began hotly. “All I know is﻿—”
+But he went on as though he had not heard me.
+“Have you ever thought about death since you came away from the Front, Durward? It used to occupy your mind a good deal while you were there, I remember﻿—in a foolish, romantic, sentimental way of course. You’ll forgive my saying that your views of death were those of a secondhand novelist﻿—all the same I’ll do you the justice of acknowledging that you had studied it at first hand. You’re not a coward, you know.”
+I was struck most vividly with a sense of his uneasiness. During those other days uneasy was the very last thing that I ever would have said that he was﻿—even after his catastrophe his grip of his soul did not loosen. It was just that loosening that I felt now; he had less control of the beasts that dwelt beneath the ground of his house, and he could hear them snarl and whine, and could feel the floor quiver with the echo of their movements.
+I suddenly knew that I was afraid of him no longer.
+“Now, see, Alexei Petrovitch,” I said, “it isn’t death that we want to talk about now. It is a much simpler thing. It is, that you shouldn’t for your own amusement simply go in and spoil the lives of some of my friends for nothing at all except your own stupid pride. If that’s your plan I’m going to prevent it.”
+“Why, Ivan Andreievitch,” he cried, laughing, “this is a challenge.”
+“You can take it as what you please,” I answered gravely.
+“But, incorrigible sentimentalist,” he went on, “tell me﻿—are you, English and moralist and believer in a good and righteous God as you are, are you really going to encourage this abominable adultery, this open, ruthless wrecking of a good man’s home? You surprise me; this is a new light on your otherwise rather uninteresting character.”
+“Never mind my character,” I answered him; “all you’ve got to do is to leave Vera Michailovna alone. There’ll be no wrecking of homes, unless you are the wrecker.”
+He put his hand on my arm again.
+
+===Chinese===
+
+……“别以为，”他接着说，“我是在讨你的怜悯。那才真叫滑稽。我不怜悯任何人，也瞧不起有怜悯可施的人……可生活里有些境况是叫人受不了的，伊万·安德烈耶维奇，凡是真正*算得上*男子汉的，都会想法子逃开这种东西。难道我不可以在自家亲人的怀抱里找到这样一个逃处？”他笑了。
+“这个我不知道，”我激动地说。“我只知道——”
+可他径直说下去，仿佛没听见我。
+“你从前线回来以后，还想过死吗，德沃德？我记得你在前线时，死在你心里占的地方不小——当然，是以那种愚蠢的、罗曼蒂克的、多愁善感的方式。请原谅我直言：你对死亡的见解，是一个二流小说家的见解——不过话说回来，公道地讲，你毕竟亲身研究过它。你并不是懦夫，这你知道。”
+我极其鲜明地感到他的不安。从前那些日子里，“不安”二字怎么也轮不到他身上——即使大难之后，他对自己灵魂的钳制也从未松过。此刻我感到的，正是那钳制的松动；他对屋子地底下那群野兽的控制弱了，他听得见它们喍叫哀鸣，感觉得到地板随着它们的骚动而震颤。
+我突然明白，我不再怕他了。
+“你听着，阿列克谢·彼得罗维奇，”我说，“现在咱们要谈的不是死。是件简单得多的事。就是：你不该拿别人寻开心，不该单单为了你那愚蠢的骄傲，跑去毁掉我几个朋友的生活。你要打的是这个主意，我就要拦你。”
+“哎呀，伊万·安德烈耶维奇，”他笑着叫道，“这是下战书啊。”
+“你爱当什么当什么。”我正色答道。
+“可是，无可救药的感情主义者，”他接着说，“告诉我——你，一个英国人，一个道德家，一个信着良善公义之上帝的人，你当真要怂恿这可憎的通奸，这场对一个好人家庭明目张胆、冷酷无情的破坏？你叫我吃惊；这给你那本来相当无趣的人格添了一道新光。”
+“少管我的人格，”我回答他。“你只消别去纠缠薇拉·米哈伊洛夫娜。这个家毁不了——除非毁它的人是你。”
+他又把手搭上我的胳膊。
+
+===Original===
+
+“Listen, Durward,” he said, “I’ll tell you a little story. I’m a doctor you know, and many curious things occur within my province. Well, some years ago I knew a man who was very miserable and very proud. His pride resented that he should be miserable, and he was always suspecting that people saw his weakness, and as he despised human nature, and thought his companions fools and deserving of all that they got, and more, he couldn’t bear the thought that they should perceive that he allowed himself to be unhappy. He coveted death. If it meant extinction he could imagine nothing pleasanter than so restful an aloofness, quiet and apart and alone, whilst others hurried and scrambled and pursued the future.﻿ ﻿…
+“And if death did not mean extinction then he thought that he might snatch and secure for himself something which in life had eluded him. So he coveted death. But he was too proud to reach it by suicide. That seemed to him a contemptible and cowardly evasion, and such an easy solution would have denied the purpose of all his life. So he looked about him and discovered amongst his friends a man whose character he knew well, a man idealistic and foolish and romantic, like yourself, Ivan Andreievitch, only caring more for ideas, more impulsive and more reckless. He found this man and made him his friend. He played with him as a cat does with a mouse. He enjoyed life for about a year and then he was murdered.﻿ ﻿…”
+“Murdered!” I exclaimed.
+“Yes﻿—shot by his idealistic friend. I envy him that year. He must have experienced many breathless sensations. When the murderer was tried his only explanation was that he had been irritated and disappointed.
+“ ‘Disappointed of what?’ asked the judge.
+“ ‘Of everything in which he believed.﻿ ﻿…’ said the man.
+“It seemed a poor excuse for a murder; he is still, I have no doubt, in Siberia.
+“But I envy my friend. That was a delightful death to die.﻿ ﻿… Good night, Ivan Andreievitch.”
+He waved his hand at me and was gone. I was quite alone in the long black street, engulfed by the high, overhanging flats.
+
+===Chinese===
+
+“你听着，德沃德，”他说，“我给你讲个小故事。你知道，我是个医生，我这一行里有许多稀奇事。呃，若干年前我认识一个人，非常痛苦，又非常骄傲。他的骄傲见不得自己痛苦，他总疑心别人看穿了他的软弱；而他既然鄙夷人性，认定身边的人都是蠢货、吃多大亏都活该、还得再多吃些，那么一想到人家会看出他容许自己不快活，他就受不了。他觊觎死亡。倘若死就是寂灭，他想不出比这更惬意的超脱了——安静，离群，独自一人，任凭别人奔忙、争抢、追赶前程。……
+“倘若死不意味着寂灭，那么他想，他或许能抢到、抓牢一件生前总也抓不着的东西。于是他觊觎死亡。但他骄傲得不屑于自杀。在他看来那是下贱懦弱的逃避，那样轻巧的解脱，会否定他一生的宗旨。于是他四下寻找，在朋友当中发现了一个他知根知底的人——一个理想主义、愚蠢、罗曼蒂克的人，就像你，伊万·安德烈耶维奇，只是更看重理念，更冲动，更不管不顾。他找到这个人，同他做了朋友。他拿他耍弄，像猫耍老鼠。他痛痛快快活了一年，然后他被谋杀了。……”
+“谋杀！”我失声道。
+“是啊——被他那位理想主义的朋友开枪打死的。我羡慕他那一年。他一定尝过许多叫人屏息的滋味。凶手受审时，唯一的解释是说他被惹恼了，失望了。
+“「对什么失望？」法官问。
+“「对他信的一切。……”那人说。
+“作为杀人的理由，这借口未免可怜；毫无疑问，他如今还在西伯利亚。
+“可我羡慕我那位朋友。那样一种死法，死得漂亮。……晚安，伊万·安德烈耶维奇。”
+他向我挥挥手，走了。长街上只剩我一个，被两边高高探出的公寓楼吞没了。
+
+### XXI / 二十一
+===Original===
+
+Late on the afternoon of Nina’s birthday, when I was on the point of setting out for the English Prospect, the Rat appeared. I had not seen him for several weeks; but there he was, stepping suddenly out of the shadows of my room, dirty and disreputable and cheerful. He had been, I perceived, drinking furniture polish.
+“Good evening, *barin*.”
+“Good evening,” I said sternly. “I told you not to come here when you were drunk.”
+“I’m not drunk,” he said, offended, “only a little. It’s not much that you can get these days. I want some money, *barin*.”
+“I’ve none for you,” I answered.
+“It’s only a little﻿—God knows that I wouldn’t ask you for much, but I’m going to be very busy these next days, and it’s work that won’t bring pay quickly. There’ll be pay later, and then I will return it to you.”
+“There’s nothing for you tonight,” I said.
+He laughed. “You’re a fine man, *barin*. A foreigner is fine﻿—that’s where the poor Russian is unhappy. I love you, *barin*, and I will look after you, and if, as you say, there isn’t any money here, one must pray to God and he will show one the way.”
+“What’s this work you’re going to do?” I asked him.
+“There’s going to be trouble the other side of the river in a day or two,” he answered, “and I’m going to help.”
+“Help what?” I asked.
+“Help the trouble,” he answered, smiling.
+“Behave like a blackguard, in fact.”
+“Ah, blackguard, *barin*!” he protested, using a Russian word that is worse than blackguard. “Why these names?﻿ ﻿… I’m not a good man, God have mercy on my soul, but then I pretend nothing. I am what you see.﻿ ﻿… If there’s going to be trouble in the town I may as well be there. Why not I as well as another? And it is to your advantage, *barin*, that I should be.”
+“Why to my advantage?” I asked him.
+“Because I am your friend, and we’ll protect you,” he answered.
+“I wouldn’t trust you a yard,” I told him.
+“Well, perhaps you’re right,” he said. “We are as God made us﻿—I am no better than the rest.”
+“No, indeed you’re not,” I answered him. “Why do you think there’ll be trouble?”
+“I know.﻿ ﻿… Perhaps a lot of trouble, perhaps only a little. But it will be a fine time for those of us who have nothing to lose.﻿ ﻿… So you have no money for me?”
+“Nothing.”
+“A mere rouble or so?”
+“Nothing.”
+“Well, I must be off.﻿ ﻿… I am your friend. Don’t forget,” and he was gone.
+
+===Chinese===
+
+尼娜生日那天傍晚，我正要动身去英国大道，老鼠来了。我好几个星期没见他了；可他就在那儿，突然从我房间的暗处跨出来，邋過，寒磣，乐呵呵。我瞧出他喝的是家具上光蜡。
+“晚上好，老爷（barin）。”
+“晚上好。”我板着脸说，“我说过，喝醉了不许上这儿来。”
+“我没醉，”他受了委屈似的说，“就一点点。如今也弄不着多的。我要点钱，老爷。”
+“没你的份。”我回答。
+“就一点儿——天知道我不会多要您的，可这几天我要大忙了，那活儿钱回得慢。往后有进项，我再还您。”
+“今晚什么也没有。”我说。
+他笑了。“您是位好老爷。外国人好——可怜的俄国人就苦在这儿。我爱您，老爷，我会照应您的；既然您说这儿一个钱也没有，那就只好求上帝指条路了。”
+“你要去干什么活？”我问他。
+“一两天后河对岸要出事，”他答道，“我去帮忙。”
+“帮忙干什么？”我问。
+“帮那个事。”他笑着答。
+“说白了，去当无赖。”
+“哎，无赖，老爷！”他抗议道，用了一个俄语词，比无赖难听得多的词，“干吗这么骂人？……我不是好人，上帝可怜我的灵魂，可我从不装假。我就是您看见的这副样子。……城里要出事，我不去凑凑热闹？凭什么别人去得我去不得？再说，我在场对您有利，老爷。”
+“为什么对我有利？”
+“因为我是您的朋友，我们会保护您。”他答。
+“你呀，一寸都不能信。”我对他说。
+“嗯，兴许您说得对，”他说，“上帝造我们什么样就是什么样——我不比别人强。”
+“是，你是不比谁强。”我答他，“你凭什么觉得要出事？”
+“我知道。……兴许是大事，兴许是小事。可对我们这些没什么可输的人来说，是好时候。……这么说，没钱给我？”
+“没有。”
+“一卢布上下也不行？”
+“没有。”
+“好吧，我该走了。……我是您朋友。别忘了。”人已经没了。
+
+===Original===
+
+It had been arranged that Nina and Vera, Lawrence and Bohun and I should meet outside the Giniselli at five minutes to eight. I left my little silver box at the flat, paid some other calls, and just as eight o’clock was striking arrived outside the Giniselli. This is Petrograd’s apology for a music-hall﻿—in other words, it is nothing but the good old-fashioned circus.
+Then, again, it is not quite the circus of one’s English youth, because it has a very distinct Russian atmosphere of its own. The point really is the enthusiasm of the audience, because it is an enthusiasm that in these sophisticated, twentieth-century days is simply not to be found in any other country in Europe. I am an old-fashioned man and, quite frankly, I adore a circus; and when I can find one with the right sawdust smell, the right clown, and the right enthusiasm, I am happy. The smart night is a Saturday, and then, if you go, you will see, in the little horseboxes close to the arena, beautiful women in jewellery and powder, and young officers, and fat merchants in priceless *shubas*. But tonight was not a Saturday, and therefore the audience was very democratic, screaming catcalls from the misty distances of the gallery, and showering sunflower seeds upon the heads of the bourgeoisie, who were, for the most part, of the smaller shopkeeper kind.
+Nina, tonight, was looking very pretty and excited. She was wearing a white silk dress with blue bows, and all her hair was piled on the top of her head in imitation of Vera﻿—but this only had the effect of making her seem incredibly young and naive, as though she had put her hair up just for the evening because there was to be a party. It was explained that Markovitch was working but would be present at supper. Vera was quiet, but looked happier, I thought, than I had seen her for a long time. Bohun was looking after her, and Lawrence was with Nina. I sat behind the four of them, in the back of the little box, like a presiding Benevolence.
+Mostly I thought of how lovely Vera was tonight, and why it was, too, that more people did not care for her. I knew that she was not popular, that she was considered proud and reserved and cold. As she sat there now, motionless, her hands on her lap, her whole being seemed to me to radiate goodness and gentleness and a loving heart.
+
+===Chinese===
+
+讲好了尼娜和薇拉、劳伦斯、博亨和我在八点差五分于吉尼塞利门口碰头。我把小银烟盒落在公寓里，又拜了两处客，八点整敲响时到了吉尼塞利门外。这是彼得格勒对音乐厅的交代——说白了，它就是那座老式的好马戏团。
+不过它也不完全是英国人少年时代的那个马戏团，因为它自有一种非常鲜明的俄国气。要害其实在观众的热狂，因为这份热狂，在这世故的二十世纪，欧洲任何别国都寻不见了。我是个老派人，坦白说，我爱马戏爱得要命；只要锯末味儿对、小丑对、热狂也对，我就幸福。排场的夜场是星期六，那时你去，会看见场边小包厢里，珠光宝气的漂亮女人、年轻军官，还有裹着贵重皮大衣的胖商人。可今晚不是星期六，观众因此非常平民，从雾蒙蒙的顶层楼座远远发出嘘声尖啸，把葵花籽雨点般撒到资产阶级头上——资产阶级大体是小铺主一流。
+尼娜今晚很好看，很兴奋。她穿一件级蓝蝴蝶结的白绸裙，头发全盘上头顶，学薇拉的样子——可这一学只落得她显得出奇地年轻、天真，仿佛只因晚上有聚会，才专为这一晚把头发盘起来的。有人解释说，马尔科维奇在做事，宵夜时才到。薇拉安静，可气色，我觉得，比许久以来见过的都好。博亨照应着她，劳伦斯陪着尼娜。我坐在他们四个身后，包厢后头，像一尊主事的善神。
+我多半在想薇拉今晚多么可爱，也想为什么喜欢她的人不多。我知道她不受欢迎，人家说她傲、说她矜持、说她冷。此刻她坐在那儿，一动不动，手搁在膝上，她的整个存在在我看来都在放射善良、温柔和一颗爱心。
+
+===Original===
+
+I knew that she could be impatient with stupid people, and irritated by sentimentality, and infuriated by meanness and cruelty, but the whole size and grandeur of her nobility seemed to me to shine all about her and set her apart from the rest of human beings. She was not a woman whom I ever could have loved﻿—she had not the weaknesses and naiveties and appealing helplessness that drew love from one’s heart. Nor could I have ever dared to face the depth and splendour of the passion that there was in her﻿—I was not built on that heroic scale. God forgive me if, as I watched them, I felt a sudden glow of almost eager triumph at the thought of Lawrence as her lover! I checked it. My heart was suddenly heavy.
+Such a development could only mean tragedy, and I knew it. I had even sworn to Semyonov that I would prevent it. I looked at them and felt my helpless weakness. Who was I to prevent anything? And who was there now, in the whole world, who would be guided by my opinion? They might have me as a confidant because they trusted me, but after that﻿ ﻿… no, I had no illusions. I was pushed off the edge of the world, hanging on still with one quivering hand﻿—soon my grip would loosen﻿—and, God help me, I did not want to go.
+Nina turned back to me and, with a little excited clap of her hands, drew my attention to the gallant Madame Gineselli, who, although by no means a chicken, arrayed in silver tights and a large black picture-hat, stood on one foot on the back of her white horse and bowed to the already hysterical gallery. Mr. Gineselli cracked his whip, and the white horse ambled along and the sawdust flew up into our eyes, and Madame bent her knees first in and then out, and the bourgeoisie clapped their hands and the gallery shouted “*Brava.*” Gineselli cracked his whip and there was the clown “Jackomeno, beloved of his Russian public,” as it was put on the programme; and indeed so he seemed to be, for he was greeted with roars of applause. There was nothing very especially Russian about him, however, and when he had taken his coat off and brushed a place on which to put it and then flung it on the ground and stamped on it, I felt quite at home with him and ready for anything.
+He called up one of the attendants and asked him whether he had ever played the guitar.
+
+===Chinese===
+
+我知道她对蠢人会不耐烦，见矫情会着恼，遇小气残忍会大怒，可她那高贵的气度和规模，在我看来灿然四照，把她从其余的人类里分别出来。她不是我可能爱上的那种女人——她没有那些能把爱从人心里勾出来的弱点、天真和动人的无助。她内心的激情有那样的深度和壮丽，我也永远不敢直面——我不是照那个英雄尺度造的。上帝饶恕我：望着他们两个时，一想到劳伦斯做她的情人，我竟掠过一阵近乎热切的得意！我按住了它。我的心忽然沉了。
+这样的发展只能是悲剧，这我知道。我甚至对谢苗诺夫起过誓，要阻止它。我望着他们，感到自己无用的软弱。我算老几，阻止得了什么？如今普天之下，又有谁还听我的主意？他们信我，拿我当知心人，也就到此为止……不，我不存幻想。我已被推下世界的边缘，一只手还打着颤扒着——很快就要扒不住了——上帝帮我，我还不想走。
+尼娜回头，兴奋地拍了拍手，把我的注意引向英姿玦玦的吉尼塞利夫人——她绝说不上年轻了，却裹着银色紧身衣、戴一顶黑色阔边帽，单脚立在她那白马背上，向已经沸腾的楼座鞠躬。吉尼塞利先生鞭子一响，白马溜蹄前行，锯末飞进我们眼睛，夫人的膝盖先向内一屈、再向外一展，资产阶级鼓掌，楼座喊“Brava”。吉尼塞利又一声鞭响，小丑上场了——“亚科梅诺，俄国观众的宠儿”，节目单上这么写；看来的确是，他一露面便是吼成一片的喝彩。不过他身上实在没有什么特别俄国的地方，等他脱下外衣、掸一掸放衣裳的地方、把外衣往地上一摔再踏上一只脚，我就觉得同他宾至如归，什么也都准备好了。
+他唤来一个服务员，问他会不会弹吉他。
+
+===Original===
+
+I don’t know what it was that the attendant answered, because something else suddenly transfixed my attention﻿—the vision of Nina’s little white-gloved hand resting on Lawrence’s broad knee. I saw at once, as though she had told me, that she had committed herself to a most desperate venture. I could fancy the resolution that she had summoned to take the step, the way that now her heart would be furiously beating, and the excited chatter with which she would try to cover up her action. Vera and Bohun could not, from where they were sitting, see what she had done; Lawrence did not move, his back was set like a rock; he stared steadfastly at the arena. Nina never ceased talking, her ribbons fluttering and her other hand gesticulating.
+I could not take my eyes from that little white hand. I should have been, I suppose, ashamed of her, indignant for her, but I could only feel that she was, poor child, in for the most desperate rebuff. I could see from where I sat her cheek, hot and crimson, and her shrill voice never stopped.
+The interval arrived, to my intense relief, and we all went out into the dark passage that smelt of sawdust and horses. Almost at once Nina detached me from the others and walked off with me towards the lighted hall.
+“You saw,” she said.
+“Saw what?” I asked.
+“Saw what I was doing.”
+I felt that she was quivering all over, and she looked so ridiculously young, with her trembling lip and blue hat on one side and burning cheeks, that I felt that I wanted to take her into my arms and kiss and pet her.
+“I saw that you had your hand on his knee,” I said. “That was silly of you, Nina.”
+“Why shouldn’t I?” she answered furiously. “Why shouldn’t I enjoy life like everyone else? Why should Vera have everything?”
+“Vera!” I cried. “What has it to do with Vera?”
+She didn’t answer my question. She put her hand on my arm, pressing close up to me as though she wanted my protection.
+“Durdles, I want him for my friend. I do﻿—I do. When I look at him and think of Boris and the others I don’t want to speak to any one of them again. I only want him for my friend. I’m getting old now, and they can’t treat me as a child any longer. I’ll show them. I know what I’ll do if I can’t have the friends I want and if Vera is always managing me﻿—I’ll go off to Boris.”
+“My dear Nina,” I said, “you mustn’t do that. You don’t care for him.”
+
+===Chinese===
+
+服务员答了什么我没听见，因为另一件事忽然攥住了我——尼娜那只戴白手套的小手，正搁在劳伦斯宽阔的膝盖上。我立刻明白了，就像她亲口告诉我一样：她把自己交给了一桩最不顾死活的冒险。我猜想得出她下这个决心攒了多大的决断，此刻她的心准在狂跳，她又用怎样兴奋的絮叨去掩护这个动作。薇拉和博亨从他们的座位上看不见她干的事；劳伦斯一动不动，背挺得像块岩石；他目不转睛地盯着场子。尼娜的话没停过，缎带飘着，另一只手比划着。
+我的眼睛离不开那只小手。照理我该为她羞，替她愤，可我只觉得她，可怜的孩子，眼看要挨最狠的一记回绝。从我坐的地方看得见她的脸蛋，烧得通红，尖利的嗓门一直没停。
+中场休息到了，我大大松了口气，大家都出去，走进那满是锯末和马味的黑暗过道。尼娜几乎立刻把我从人堆里拉出来，同我一起朝亮着灯的门厅走。
+“你看见了。”她说。
+“看见什么？”我问。
+“看见我在做什么。”
+我觉得她浑身发抖，她那副模样年轻得可笑——嘴唇哆嗦，歪戴一顶蓝帽子，两颊烧着——我真想把她搂进怀里又亲又疼。
+“我看见你的手放在他膝盖上。”我说，“你真傻，尼娜。”
+“我凭什么不？”她勃然大怒，“凭什么别人能享受生活我不能？凭什么薇拉什么都占？”
+“薇拉！”我喊，“这跟薇拉有什么相干？”
+她不答。她把手搭在我胳膊上，紧紧贴着我，像是要我的保护。
+“迪尔多斯，我要他做我的朋友。真的——真的。我一望见他，再想想鲍里斯和那帮人，我一个都不想理了。我只要他做我的朋友。我如今长大了，他们不能再拿我当小孩。我要让他们看看。我知道我要是交不上我要的朋友，薇拉又老是这样管着我——我就投鲍里斯去。”
+“我亲爱的尼娜，”我说，“可不能那样。你不喜欢他。”
+
+===Original===
+
+“No, I know I don’t﻿—but I will go if everybody thinks me a baby. And Durdles﻿—Durdles, please﻿—make him like me﻿—your Mr. Lawrence.”
+She said his name with the funniest little accent.
+“Nina, dear,” I said, “will you take a little piece of advice from me?”
+“What is it?” she asked doubtfully.
+“Well, this.﻿ ﻿… Don’t you make any move yourself. Just wait and you’ll see he’ll like you. You’ll make him shy if you﻿—”
+But she interrupted me furiously in one of her famous tempers.
+“Oh, you Englishmen with your shyness and your waiting and your coldness! I hate you all, and I wish we were fighting with the Germans against you. Yes, I do﻿—and I hope the Germans win. You never have any blood. You’re all cold as ice.﻿ ﻿… And what do you mean spying on me? Yes, you were﻿—sitting behind and spying! You’re always finding out what we’re doing, and putting it all down in a book. I hate you, and I won’t ever ask your advice again.”
+She rushed off, and I was following her when the bell rang for the beginning of the second part. We all went in, Nina chattering and laughing with Bohun just as though she had never been in a temper in her life.
+Then a dreadful thing happened. We arrived at the box, and Vera, Bohun, and Nina sat in the seats they had occupied before. I waited for Lawrence to sit down, but he turned round to me.
+“I say, Durward﻿—you sit next to Nina Michailovna this time. She’ll be bored having me all the while.”
+“No, no!” I began to protest, but Nina, her voice shaking, cried:
+“Yes, Durdles, you sit down next to me﻿—please.”
+I don’t think that Lawrence perceived anything. He said very cheerfully, “That’s right﻿—and I’ll sit behind and see that you all behave.”
+I sat down and the second part began. The second part was wrestling. The bell rang, the curtains parted, and instead of the splendid horses and dogs there appeared a procession of some of the most obese and monstrous types of humanity. Almost naked, they wandered round the arena, mountains of flesh glistening in the electric light. A little man, all puffed up like a poulter pigeon, then advanced into the middle of the arena, and was greeted with wild applause from the gallery. To this he bowed and then announced in a terrific voice, “Gentlemen, you are about to see some of the most magnificent wrestling in the world. Allow me to introduce to you the combatants.”
+
+===Chinese===
+
+“是，我知道我不喜欢——可要是人人都拿我当娃娃，我就去。还有迪尔多斯——迪尔多斯，求求你——叫他喜欢我——你的那位劳伦斯先生。”
+她说他名字时的那点小口音，有趣极了。
+“尼娜，亲爱的，”我说，“肯不肯听我一句小小的劝？”
+“什么劝？”她将信将疑地问。
+“是这样。……你先什么动作也别做。只管等，你会看到他会喜欢你的。你要是一抢先，他倒害臊——”
+可她勃然大怒，发起她那种有名的脾气，把我打断了。
+“哦，你们英国人，就知道害臊、干等、冷淡！我恨你们所有人，真盼我们跟德国人一伙打你们。真的，我就盼德国人赢。你们一点儿血性都没有。个个冷得像冰。……还有，你凭什么监视我？对，你就是——坐在后头监视！你们老打听我们干什么，还一笔一笔记在小本子上。我恨你，再不问你的主意了。”
+她冲走了，我正要跟上去，下半场的铃响了。大家进去了，尼娜同博亨有说有笑，仿佛她这辈子没发过脾气。
+随后出了一件糟心的事。我们到了包厢，薇拉、博亨和尼娜都坐回原位。我等着劳伦斯坐下，他却朝我转过身来。
+“我说，德沃德——这回你坐尼娜·米哈伊洛夫娜旁边吧。老挨着我，她该闷了。”
+“别，别！”我正要推辞，尼娜却声音发抖地喊：
+“来，迪尔多斯，你坐我旁边——求你了。”
+我看劳伦斯什么也没觉出来。他高高兴兴地说：“这就对了——我坐后头，看着你们都规规矩矩。”
+我坐下，下半场开始了。下半场是摔跤。铃响，幕分，出现在眼前的不是骏马和狗，而是一队最臃肿、最庞大的类型的人。他们近乎赤裸，绕场缓行，一座座肉山在电灯下油光发亮。一个小个子男人，胸脯鼓得像只球胸鸽，随后走到场子中央，迎来楼座狂热的欢呼。他四下鞠躬，然后用洪钟般的嗓音宣布：“先生们，诸位即将目睹举世无双的精彩角力。请允许我向诸位介绍角力士。”
+
+===Original===
+
+He then shouted out the names: “Ivan Strogoff of Kiev﻿—Paul Rosing of Odessa﻿—Jacob Smyerioff of Petrograd﻿—John Meriss from Africa (this the most hideous of negroes)﻿—Karl Tubiloff of Helsingfors.﻿ ﻿…” and so on. The gentlemen named smirked and bowed. They all marched off, and then, in a moment, one couple returned, shook hands, and, under the breathless attention of the whole house, began to wrestle.
+They did not, however, command my attention. I could think of nothing but the little crushed figure next to me. I stole a look at her and saw that a large tear was hanging on one eyelash ready to fall. I looked hurriedly away. Poor child! And her birthday! I cursed Lawrence for his clumsiness. What did it matter if she had put her hand on his knee? He ought to have taken it and patted it. But it was more than likely, as I knew very well, that he had never even noticed her action. He was marvellously unaware of all kinds of things, and it was only too possible that Nina scarcely existed for him. I longed to comfort her, and I did then a foolish thing. I put out my hand and let it rest for a moment on her dress.
+Instantly she moved away with a sharp little gesture.
+Five minutes later I heard a little whisper: “Durdles, it’s so hot here﻿—and I hate these naked men. Shall we go? Ask Vera﻿—”
+The first bout had just come to an end. The little man with the swelling chest was alone, strutting up and down, and answering questions hurled at him from the gallery.
+“Uncle Vanya, where’s Michael of Odessa?”
+“Ah, he’s a soldier in the army now.”
+“Uncle Vanya﻿ ﻿… Uncle Vanya﻿ ﻿… Uncle Vanya﻿ ﻿…”
+“Well, well, what is it?”
+“Why isn’t Chornaya Maska wrestling tonight?”
+“Ah, he’s busy.”
+“What’s he busy with?”
+“Never mind, he’s busy.”
+“What’s he busy with?﻿ ﻿… Uncle Vanya﻿ ﻿… Uncle Vanya﻿ ﻿…”
+“*Shto?*”
+“Isn’t it true that Michael’s dead now?”
+“So they say.”
+“Is it true?”
+“Uncle Vanya﻿ ﻿… Uncle Vanya.﻿ ﻿…”
+The message had passed along that Nina was tired and wanted to go. We all moved out through the passage and into the cold fresh air.
+“It was quite time,” said Vera. “I was going to suggest it myself.”
+“I hope you liked it,” said Lawrence politely to Nina.
+“No, I hated it,” she answered furiously, and turned her back on him.
+It could not be said that the birthday party was promising very well.
+
+===Chinese===
+
+接着他高唱起名字：“基辅的伊万·斯特罗戈夫——敖德萨的保罗·罗辛——彼得格勒的雅各布·斯梅里奥夫——来自非洲的约翰·梅里斯（这是个最丑的黑人）——赫尔辛福斯的卡尔·图比洛夫。……”等等。点到名的先生们得意地鞠躬。他们列队退场，片刻后一对回转上来，握了握手，在全场的屏息之下，扭作一团。
+可他们拴不住我的注意。我心里只剩身旁那个小小的、受了挫的身影。我偷眼看她，看见一滴大泪珠挂在一根睫毛上，眼看要落。我赶紧把目光移开。可怜的孩子！还是她的生日！我心里咒劳伦斯笨手笨脚。她把手放他膝盖上又怎么了？他该握住它拍一拍才是。可十有八九——这我很清楚——他根本没留意她的动作。他对各种各样的事出奇地浑然不觉，尼娜在他眼里八成根本不存在。我想安慰她，还干了件蠢事：伸出手去，在她裙子上轻轻搭了一下。
+她立刻一个尖锐的小动作躲开了。
+五分钟后我听见一句耳语：“迪尔多斯，这儿真热——这些光身子男人我讨厌。咱们走吧？去问问薇拉——”
+第一局刚完。那位胸脯鼓胀的小个子独个儿在场子里踱来踱去，回应楼座抛下来的问题。
+“万尼亚大叔，敖德萨的米哈伊尔呢？”
+“嗐，他当兵去了。”
+“万尼亚大叔……万尼亚大叔……万尼亚大叔……”
+“哎，哎，什么事？”
+“黑面具怎么今晚不上场？”
+“嗐，他有事。”
+“什么事？”
+“别管了，他有事。”
+“什么事嘛？……万尼亚大叔……万尼亚大叔……”
+“Shto？”
+“米哈伊尔是不是死了？”
+“都这么说。”
+“是真的吗？”
+“万尼亚大叔……万尼亚大叔。……”
+尼娜累了想回去的话传过去了。我们鱼贯穿过过道，走进清冽的夜气里。
+“也该走了，”薇拉说，“我正想提议呢。”
+“希望你喜欢今晚。”劳伦斯客气地对尼娜说。
+“不，讨厌死了。”她狠狠地答，掉过背去给他一个后脑勺。
+没法说，这个生日聚会开局有多吉利。
+
+### XXII / XXII
+===Original===
+
+And yet for the first half-hour it really seemed that it would “go” very well indeed. It had been agreed that it was to be absolutely a “family” party, and Uncle Ivan, Semyonov, and Boris Grogoff were the only additions to our number. Markovitch was there of course, and I saw at once that he was eager to be agreeable and to be the best possible host. As I had often noticed before, there was something pathetic about Markovitch when he wished to be agreeable. He had neither the figure nor the presence with which to be fascinating, and he did not know in the least how to bring out his best points.
+Especially when he tried, as he was sometimes ill-advised enough to do, to flirt with young girls, he was a dismal failure. He was intended, by nature, to be mysterious and malevolent, and had he only had a malevolent spirit there would have been no tragedy﻿—but in the confused welter that he called his soul, malevolence was the least of the elements, and other things﻿—love, sympathy, twisted self-pity, ambition, courage, and cowardice﻿—drowned it. He was on his best behaviour tonight, and over the points of his high white collar his peaked, ugly, anxious face peered, appealing to the Fates for generosity.
+But the Fates despise those who appeal.
+I very soon saw that he was on excellent terms with Semyonov, and this could only be, I was sure, because Semyonov had been flattering him. Very soon I learnt the truth. I was standing near the table, watching the company, when I found Markovitch at my side.
+“Very glad you’ve come, Ivan Andreievitch,” he said. “I’ve been meaning to come and see you, only I’ve been too busy.”
+“How’s the ink getting along?” I asked him.
+“Oh, the ink!” He brushed my words scornfully aside. “No, that’s nothing. We must postpone that to a more propitious time. Meanwhile﻿—meanwhile, Ivan Andreievitch, I’ve hit it at last!”
+“What is it this time?” I asked.
+He could hardly speak for his excitement. “It’s wood﻿—the bark﻿—the bark of the tree, you know﻿—a new kind of fibre for cloth. If I hadn’t got to look after these people here, I’d take you and show you now. You’re a clever fellow﻿—you’d understand at once. I’ve been showing it to Alexei” (he nodded in the direction of Semyonov), “and he entirely agrees with me that there’s every kind of possibility in it.
+
+===Chinese===
+
+可是头半个钟头，这聚会看上去真要顺顺当当了。大家讲好了，这回彻头彻尾是“家宴”，添的客只有伊万舅舅、谢苗诺夫和鲍里斯·格罗戈夫三个。
+马尔科维奇自然在场，我一眼就看出，他一心想讨人喜欢，想做个再好不过的主人。我从前就常注意到，马尔科维奇想讨人喜欢的时候，总有点叫人心酸。他既没有迷人的身段，也没有迷人的风度，又全然不懂怎样把自己的长处亮出来。尤其是他有时不知轻重，竟去同年轻姑娘调笑，那更是一败涂地。他天生就该做个神秘而狠毒的人，倘若他真有一副狠毒的心肠，倒也不会有悲剧——可在他称作灵魂的那锅乱粥里，狠毒是最少的一样，别的东西——爱、怜惘、拧巴的自怜、野心、勇气、怯懦——把它淹没了。今晚他行的是最好的礼数，高高的白硬领上头，探出他那张尖削、丑陋、惶惶不安的脸，向命运女神乞求宽仁。
+可命运女神最看不起乞求的人。
+我很快看出他同谢苗诺夫处得极好，我敢肯定，这只能是谢苗诺夫奉承出来的。没多久我就知道了底细。我正站在桌旁望着众人，发觉马尔科维奇到了我身边。
+“你能来我真高兴，伊万·安德烈耶维奇，”他说。“我一直想去看你，只是太忙了。”
+“墨水的事怎么样了？”我问他。
+“嗐，墨水！”他不屑地把我这话挥开。“那个不算什么。得等到更合适的时机再谈。眼下——眼下，伊万·安德烈耶维奇，我终于找着门道了！”
+“这回又是什么？”我问。
+他兴奋得几乎说不出话。“是木头——树皮——树皮，你明白吗——一种新的织布纤维。要不是这里得由我照应，我这会儿就带你去看。你是个聪明人——一看就懂。我拿给阿列克谢看过了”（他朝谢苗诺夫那边点点头），“他完全同意我，这里头什么样的发展都有。
+
+===Original===
+
+The thing will be to get the labour﻿—that’s the trouble nowadays﻿—but I’ll find somebody﻿—one of these timber men.﻿ ﻿…”
+So that was it, was it? I looked across at Semyonov, who was now seated on Vera’s right hand just opposite Boris Grogoff. He was very quiet, very still, looking about him, his square pale beard a kind of symbol of the secret immobility of his soul. I fancied that I detected behind his placidity an almost relieved self-satisfaction, as though things were going very much better than he had expected.
+“So Alexei Petrovitch thinks well of it, does he?” I asked.
+“Most enthusiastic,” answered Markovitch eagerly. “He’s gone into the thing thoroughly with me, and has made some admirable suggestions.﻿ ﻿… Ivan Andreievitch, I think I should tell you﻿—I misjudged him. I wasn’t fair on what I said to you the other day about him. Or perhaps it is that being at the Front has changed him, softened him a bit. His love affair there, you know, made him more sympathetic and kindly. I believe he means well to us all. Vera won’t agree with me. She’s more cynical than she used to be. I don’t like that in her. She never had a suspicious nature before, but now she doesn’t trust one.”
+“You don’t tell her enough,” I interrupted.
+“Tell her?” he looked at me doubtfully. “What is there I should tell her?”
+“Everything!” I answered.
+“Everything?” His eyes suddenly narrowed, his face was sharp and suspicious. “Does she tell me everything? Answer me that, Ivan Andreievitch. There was a time once﻿—but now﻿—I give my confidences where I’m trusted. If she treated me fairly﻿—”
+There was no chance to say more; they called us to the table. I took my place between Nina and Ivan.
+As I have said, the supper began very merrily. Boris Grogoff was, I think, a little drunk when he arrived; at any rate he was noisy from the very beginning. I have wondered often since whether he had any private knowledge that night which elated and excited him, and was responsible in part, perhaps, for what presently occurred. It may well have been so, although at the time, of course, nothing of the kind occurred to me. Nina appeared to have recovered her spirits. She was sitting next to Lawrence, and chattered and laughed with him in her ordinary fashion.
+And now, stupidly enough, when I try to recall exactly the steps that led up to the catastrophe, I find it difficult to see things clearly.
+
+===Chinese===
+
+难在找人工——如今就是这难处——不过我会找到人的——那些木材商里的某一个。……”
+原来如此，是吗？我望过桌面，谢苗诺夫此刻坐在薇拉右手边，正对着鲍里斯·格罗戈夫。他非常安静，非常沉静，环顾四周，方方的淡色胡须简直是他灵魂隐秘不动的象征。我恍惚觉得，在他那份平静背后察觉出一丝近乎释然的自得，仿佛事情进行得远比他预想的顺利。
+“这么说，阿列克谢·彼得罗维奇很看好它？”我问。
+“热心得不得了。”马尔科维奇急切地答。“他同我把这事从头到尾研究了一遍，还提了些高明的主意。……伊万·安德烈耶维奇，有句话我该告诉你——我看错他了。前几天我同你说的那些话，不公平。也许是前线把他变了，磨软了些。他在那边的那场恋爱，你知道，叫他多了同情心、多了和气。我相信他对我们大家是一片好意。薇拉不同意我。她比从前爱讥诮了。我不喜欢她这一点。她从前不是个多疑的人，可如今她谁也不信。”
+“是你对她讲得太少。”我插嘴道。
+“讲？”他狐疑地看着我。“我有什么该对她讲的？”
+“什么都该讲！”我答。
+“什么都讲？”他的眼睛倏地眯起来，脸变得尖刻而多疑。“她什么都告诉我吗？你回答我，伊万·安德烈耶维奇。从前倒是有过那么个时候——可如今——我把心里话讲给信得过我的人。她若待我公平——”
+没容再说下去；大家招呼入席了。我在妮娜和伊万舅舅中间坐下。
+如我所说，晚饭开始时非常热闹。鲍里斯·格罗戈夫来的时候，我想就已有几分醉了；无论如何，他从一开头就嚷嚷。此后我常琢潣，那晚他是不是知道什么外人不知道的事，叫他那样兴高采烈、亢奋不已，或许也因此才有后来的那一场。很可能正是这样，虽然当时我自然一点也没往这上头想。妮娜像是恢复了兴致。她挨着劳伦斯坐，照她平日的样子同他又说又笑。
+可如今，真要命，当我想确切回忆酿成那场灾祸的每一步时，却发现看不清楚了。
+
+===Original===
+
+I remember that very quickly I was conscious that there was danger in the air. I was conscious of it first in the eyes of Semyonov, those steady, watching, relentless eyes so aloof as to be inhuman. He was on the other side of the table, and suddenly I said to myself, “He’s expecting something to happen.” Then, directly after that I caught Vera’s eye, and I saw that she too was anxious. She looked pale and tired and sad.
+I caught myself in the next instant saying to myself, “Well, she’s got Lawrence to look after her now”﻿—so readily does the spirit that is beyond one’s grasp act above and outside one’s poor human will.
+I saw then that the trouble was once again, as it had often been before, Grogoff. He was drinking heavily the rather poor claret which Markovitch had managed to secure from somewhere. He addressed the world in general.
+“I tell you that we’re going to stop this filthy war,” he cried. “And if our government won’t do it, we’ll take things into our own hands.﻿ ﻿…”
+“Well,” said Semyonov, smiling, “that’s a thing that no Russian has ever said before, for certain.”
+Everyone laughed, and Grogoff flushed. “Oh, it’s easy to sneer!” he said. “Just because there’ve been miserable cowards in Russian history, you think it will always be so. I tell you it is not so. The time is coming when tyranny will topple from its throne, and we’ll show Europe the way to liberty.”
+“By which you mean,” said Semyonov, “that you’ll involve Russia in at least three more wars in addition to the one she’s at present so magnificently losing.”
+“I tell you,” screamed Grogoff, now so excited that he was standing on his feet and waving his glass in the air, “that this time you have not cowards to deal with. This will not be as it was in 1905; I know of what I’m speaking.”
+Semyonov leant over the table and whispered something in Markovitch’s ear. I had seen that Markovitch had already been longing to speak. He jumped up on to his feet, fiercely excited, his eyes flaming.
+“It’s nonsense that you are talking, sheer nonsense!” he cried. “Russia’s lost the war, and all we who believed in her have our hearts broken. Russia won’t be mended by a few vapouring idiots who talk and talk without taking action.”
+“What do you call me?” screamed Grogoff.
+“I mention no names,” said Markovitch, his little eyes dancing with anger. “Take it or no as you please.
+
+===Chinese===
+
+我记得，很快就觉出空气里有危险。最先是从谢苗诺夫的眼睛里觉出的——那双稳稳的、盯视的、无情的眼睛，疏远得不似生人。他在桌子对面，我突然对自己说：“他在等着出事。”紧接着我又遇上薇拉的目光，我看她也惶惶不安。她面色苍白，倦容满面，愁眉不展。
+下一瞬我发觉自己心里在说：“也好，如今她有劳伦斯照看了”——人心里那股掌控不住的心魔，就是这样轻易地凌驾于人可怜的意志之上，自作主张。
+接着我看出，祸根又和从前许多次一样，是格罗戈夫。他正大杯大杯地灌着不知马尔科维奇从哪儿弄来的劣质红酒，冲着满座的人开讲。
+“我告诉你们，这场肮脏的战争我们要叫它停下，”他喊道。“政府要是不干，我们就自己动手。……”
+“好哇，”谢苗诺夫微笑着说，“这话呀，保证从来还没有一个俄国人说过。”
+哄堂大笑，格罗戈夫涨红了脸。“嗐，讥笑人还不容易！”他说。“就因为俄国历史上出过些可怜的懦夫，你们就以为永远都得这样。我告诉你们，不会的。暴政从宝座上栽下来的日子就要到了，我们要给欧洲指一条通向自由的路。”
+“照你这话的意思，”谢苗诺夫说，“就是除了眼下正输得那样壮丽的这场战争，还要让俄国至少再打三场。”
+“我告诉你们，”格罗戈夫尖声喊，这时他兴奋得站起身，把酒杯在空中挥舞，“这一回你们对付的可不是懦夫了。不会像1905年那样了；我说这话是有底的。”
+谢苗诺夫隔着桌子俯过身，在马尔科维奇耳边嘀咕了句什么。我早看出马尔科维奇早就憋着要说话了。他雺地跳起来，狂怒地激动着，两眼喷火。
+“你们讲的全是胡话，不折不扣的胡话！”他喊道。“俄国把战争输掉了，我们所有信过她的人心都碎了。俄国不是几个光会空谈、不办实事的夸夸其谈的蠢货补得好的。”
+“你说谁呢？”格罗戈夫尖叫。
+“我没点谁的名，”马尔科维奇说，小眼睛气得直跳。“爱往自己身上揽就揽，随你的便。”
+
+===Original===
+
+But I say that we have had enough of all this vapouring talk, all this pretence of courage. Let us admit that freedom has failed in Russia, that she must now submit herself to the yoke.”
+“Coward! Coward!” screamed Grogoff.
+“It’s you who are the coward!” cried Markovitch.
+“Call me that and I’ll show you!”
+“I do call you it!”
+There was an instant’s pause, during which we all of us had, I suppose, some idea of trying to intervene.
+But it was too late. Grogoff raised his hand and, with all his force, flung his glass at Markovitch. Markovitch ducked his head, and the glass smashed with a shattering tinkle on the wall behind him.
+We all cried out, but the only thing of which I was conscious was that Lawrence had sprung from his seat, had crossed to where Vera was standing, and had put his hand on her arm. She glanced up at him. That look which they exchanged, a look of revelation, of happiness, of sudden marvellous security, was so significant that I could have cried out to them both, “Look out! Look out!”
+But if I had cried they would not have heard me.
+My next instinct was to turn to Markovitch. He was frowning, coughing a little, and feeling the top of his collar. His face was turned towards Grogoff and he was speaking﻿—could catch some words: “No right﻿ ﻿… in my own house﻿ ﻿… Boris﻿ ﻿… I apologise﻿ ﻿… please don’t think of it.” But his eyes were not looking at Boris at all; they were turned towards Vera, staring at her, begging her, beseeching her.﻿ ﻿… What had he seen? How much had he understood? And Nina? And Semyonov?
+But at once, in a way most truly Russian, the atmosphere had changed. It was Nina who controlled the situation. “Boris,” she cried, “come here!”
+We all waited in silence. He looked at her, a little sulkily, his head hanging, but his eyes glancing up at her.
+He seemed nothing then but a boy caught in some misdemeanour, obstinate, sulky, but ready to make peace if a chance were offered him.
+“Boris, come here!”
+He moved across to her, looking her full in the face, his mouth sulky, but his eyes rebelliously smiling.
+“Well﻿ ﻿… well.﻿ ﻿…”
+She stood away from the table, drawn to her full height, her eyes commanding him: “How dare you! Boris, how dare you! My birthday﻿—*mine*﻿—and you’ve spoilt it, spoilt it all. Come here﻿—up close!”
+He came to her until his hands were almost on her body; he hung his head, standing over her.
+
+===Chinese===
+
+我只说，这种夸夸其谈我们受够了，这种冒充的勇气我们受够了。咱们就承认吧，自由在俄国失败了，她如今只得低头套上枷锁。”
+“懦夫！懦夫！”格罗戈夫尖叫。
+“懦夫的正是你！”马尔科维奇喊。
+“你再骂一句试试！”
+“骂了又怎样！”
+有一瞬的停顿，我想那一刻我们人人都有点想上前劝解。
+可已经迟了。格罗戈夫抬手，用尽全力把酒杯朝马尔科维奇掷去。马尔科维奇一缩头，杯子喍啦一声，在他身后的墙上摔得粉碎。
+我们都惊呼起来，可我唯一意识到的是：劳伦斯已从座位上跳起，走到薇拉站着的地方，一只手搭上了她的胳膊。她抬眼望他。他们交换的那一眼——袒露的、幸福的、藦然间笃定安稳的一眼——意味太深了，我简直要朝他们两个喊出来：“小心！小心！”
+可就算我喊了，他们也听不见。
+我下一个本能是转向马尔科维奇。他皱着眉，轻轻咳着，摸着领口。他的脸朝着格罗戈夫，嘴里说着话——我能听清几个字：“没道理……在我自己家里……鲍里斯……我道歉……请别放在心上。”可他的眼睛根本没看鲍里斯；它们转向薇拉，盯着她，求她，恳她。……他看见了什么？他明白了多少？妮娜呢？谢苗诺夫呢？
+可紧接着，以一种最地道俄国式的方式，气氛变了。掌控住局面的是妮娜。“鲍里斯，”她喊道，“过来！”
+我们全都屏息等着。他望着她，有点怄气，头垂着，眼睛却瞟着她。
+那一刻他不过是个犯了错被逮住的男孩，又犟又怄，可只要有人递个台阶，也肯讲和。
+“鲍里斯，过来！”
+他挪到她跟前，直直望住她的脸，嘴还嘟着，眼里却叛逆地笑着。
+“呃……呃。……”
+她从桌边站开，个子挺得笔直，眼睛威严地逼着他：“你好大的胆！鲍里斯，你好大的胆！我的生日——*我的*生日——叫你搅了，全搅了。过来——贴过来！”
+他走到她跟前，双手几乎要碰到她身上；他垂着头，居高临下地立着。
+
+===Original===
+
+She stood back as though she were going to strike him, then suddenly with a laugh she sprang upon the chair beside her, flung her arms round his neck and kissed him; then, still standing on the chair, turned and faced us all.
+“Now, that’s enough﻿—all of you. Michael, Uncle Ivan, Uncle Alexei, Durdles﻿—how dare you, all of you? You’re all as bad﻿—every one of you. I’ll punish all of you if we have any more politics. Beastly politics! What do they matter? It’s my birthday. My *birthday*, I tell you. It *shan’t* be spoilt.”
+She seemed to me so excited as not to know what she was saying. What had she seen? What did she know?﻿ ﻿… Meanwhile Grogoff was elated, wildly pleased like a boy who, contrary to all his expectations, had won a prize.
+He went up to Markovitch with his hand out:
+“Nicholas﻿—forgive me﻿—*Prasteete*﻿—I forgot myself. I’m ashamed﻿—my abominable temper. We are friends. You were right, too. We talk here in Russia too much, far too much, and when the moment comes for action we shrink back. We see too far perhaps. Who knows? But you were right and I am a fool. You’ve taught me a lesson by your nobility. Thank you, Nicholas. And all of you﻿—I apologise to all of you.”
+We moved away from the table. Vera came over to us, and then sat on the sofa with her arm around Nina’s neck. Nina was very quiet now, sitting there, her cheeks flushed, smiling, but as though she were thinking of something quite different.
+Someone proposed that we should play Petits Cheveaux. We gathered around the table, and soon everyone was laughing and gambling.
+Only once I looked up and saw that Markovitch was gazing at Vera; and once again I looked at Vera and saw that she was staring before her, seeing nothing, lost in some vision﻿—but it was not of Markovitch that she was thinking.﻿ ﻿…
+I was the first to leave﻿—I said good night to everyone. I could hear their laughter as I waited at the bottom of the stairs for the *dvornik* to let me out.
+But when I was in the street the world was breathlessly still. I walked up the Prospect﻿—no soul was in sight, only the scattered lamps, the pale snow, and the houses. At the end of the Canal I stopped. The silence was intense.
+It seemed to me then that in the very centre of the Canal the ice suddenly cracked, slowly pulled apart, leaving a still pool of black water.
+
+===Chinese===
+
+她向后一撤，像要打他，随即却笑着跳上身旁的椅子，一把攔住他的脖子吻了他；然后仍站在椅子上，转过身来面对我们大家。
+“好了，够了——你们全都一样。米哈伊尔、伊万舅舅、阿列克谢舅舅、杜杜——你们好大的胆，一个个的！你们都不是好东西——全都一样。再有人谈政治，我就把你们一个个都罚。讨厌的政治！它算得了什么？今天是我的生日。*我的*生日，听见没有。*不许*搅了它。”
+在我看来她兴奋得都不知道自己在说什么了。她看见了什么？她知道了什么？……这厢格罗戈夫得意洋洋，乐得发狂，像个万万没想到却中了彩的男孩。
+他走到马尔科维奇跟前，伸出手：
+“尼古拉斯——原谅我——*普拉斯基捷*——我忘形了。我羞愧——我这该死的脾气。咱们还是朋友。你说的也在理。我们俄国人是话说得太多，太多太多了，等到该行动的时刻一到，又缩回去。兴许是我们看得太远。谁知道呢？可你是对的，我是个蠢货。你的高风亮节给我上了一课。谢谢你，尼古拉斯。还有你们诸位——我向你们大家道歉。”
+我们离了餐桌。薇拉走到我们这边，然后在沙发上坐下，一条胳膊攔着妮娜的脖子。妮娜此刻安静了，坐在那里，两颊绯红，微笑着，心思却仿佛在别处。
+有人提议玩小马赛。我们围到桌边，很快人人又笑又叫地赌了起来。
+只有一回我抬头，撞见马尔科维奇正凝视着薇拉；又一回我望向薇拉，见她直直望着前方，什么也没看见，沉在某个幻境里——可她想的不是马尔科维奇。……
+我最先告辞——同每个人道了晚安。我在楼梯底下等看门人放我出去时，还听得见他们的笑声。
+可到了街上，天地间静得叫人屏息。我沿着大街走——一个人影也没有，只有疏疏落落的灯、惨白的雪和一排排房子。走到运河尽头我停住了。寂静浓得化不开。
+就在那一刻，我仿佛看见运河正中央的冰突然裂开，慢慢向两边分开，让出一泓静止的黑水。
+
+===Original===
+
+The water slowly stirred, rippled, then a long, horned, and scaly head pushed up. I could see the shining scales on its thick side and the ribbed horn on the back of the neck. Beneath it the water stirred and heaved. With dead glazed eyes it stared upon the world, then slowly, as though it were drawn from below, it sank. The water rippled in narrowing circles﻿—then all was still.﻿ ﻿…
+The moon came out from behind filmy shadow. The world was intensely light, and I saw that the ice of the canal had never been broken, and that no pool of black water caught the moon’s rays.
+It was fiercely cold and I hurried home, pulling my *shuba* more closely about me.
+
+===Chinese===
+
+黑水缓缓动了动，起了涟漪，随后一颗长长的、带角的、鳞甲的头颅拱了出来。我看得见它粗壮身侧闪亮的鳞，和颈后楞楞的角。它身下的水翻腾涌动。它用一双死板的、蒙着翳的眼睛瞪着这个世界，随后慢慢地，仿佛被什么东西从下面拽下去似的，沉了。水面一圈圈涟漪收拢——然后一切归于寂静。……
+月亮从薄纱似的暗影后面出来了。天地大亮，我看见运河的冰从来不曾裂开，也没有什么黑水潭承着月光。
+天冷得刺骨，我裹紧皮袄，匆匆赶回家去。
+
+## Part / 第二部 劳伦斯
+===Original===
+
+II Lawrence
+
+===Chinese===
+
+II 劳伦斯
+
 ### I / 一
 ===Original===
 
@@ -566,297 +3207,6 @@ After he had gone I drew back the blinds and let the moonlight flood the room.
 “晚安，伊万·安德烈耶维奇，”他说，“谈得很痛快。”
 “很痛快，”我回答，“晚安。”
 他走后，我拉开百叶窗，让月光漫进屋来。
-
-### IX / 九
-===Original===
-
-… We were all gathered together in the office. I heard one of the Russians say in an agitated whisper, “Don’t turn on the light!﻿ ﻿… Don’t turn on the light! They can see!”
-We were all in half-darkness, our faces mistily white. I could hear Peroxide breathing in a tremulous manner, as though in a moment she would break into hysteria.
-“We’ll go into the inside room. We can turn the light on there,” said Burrows. We all passed into the reception-room of the office, a nice airy place with the library along one wall and bright coloured maps on the other. We stood together and considered the matter.
-“It’s real!” said Burrows, his red, cheery face perplexed and strained. “Who’d have thought it?”
-“Of course it’s real!” cried Bohun impatiently (Burrows’ optimism had been often difficult to bear with indulgence).
-“Now you see! What about your beautiful Russian mystic now?”
-“Oh dear!” cried the little Russian typist. “And my mother!﻿ ﻿… What ever shall I do? She’ll hear reports and think that I’m being murdered. I shall never get across.”
-“You’d better stay with me tonight, Miss Peredonov,” said Peroxide firmly. “My flat’s quite close here in Gagarinsky. We shall be delighted to have you.”
-“You can telephone to your mother, Miss Peredonov,” said Burrows. “No difficulty at all.”
-It was then that Bohun took me aside.
-“Look here!” he said. “I’m worried. Vera and Nina were going to the Astoria to have tea with Semyonov this afternoon. I should think the Astoria might be rather a hot spot if this spreads. And I wouldn’t trust Semyonov. Will you come down with me there now?”
-“Yes,” I said, “of course I’ll come.”
-We said a word to Burrows, put on our *shubas* and goloshes, and started down the stairs. At every door there were anxious faces. Out of one flat came a very fat Jew.
-“Gentlemen, what is this all about?”
-“Riots,” said Bohun.
-“Is there shooting?”
-“Yes,” said Bohun.
-“*Bozhe moi! Bozhe moi!* And I live over on Vassily Ostrov! What do you advise, *Gaspoda*? Will the bridges be up?”
-“Very likely,” I answered. “I should stay here.”
-“And they are shooting?” he asked again.
-“They are,” I answered.
-“Gentlemen, gentlemen﻿—stay for a moment. Perhaps together we could think.﻿ ﻿… I am all alone here except for a lady﻿ ﻿… most unfortunate.﻿ ﻿…”
-But we could not stay.
-The world into which we stepped was wonderful.
-
-===Chinese===
-
-……我们都聚在办事处里。我听见一个俄国人激动地低声说：“别开灯！……别开灯！他们看得见！”
-我们都处在半明半暗里，脸白蒙蒙的。我听得见“双氧水”（Peroxide）呼吸发颤，好像马上就要歇斯底里发作。
-“我们到里间去，那儿可以开灯，”伯罗斯（Burrows）说。我们全都走进办事处的会客室，那是个敞亮的好地方，一面墙排着书架，另一面挂着色彩鲜艳的地图。我们站在一起商量。
-“是真的！”伯罗斯说，他那张红润快活的脸上又困惑又紧张，“谁想得到呢？”
-“当然是真的！”博亨（Bohun）不耐烦地喊道（伯罗斯的乐观，要宽宏地忍住可不容易），“现在你还有什么话说？你那位可爱的俄国神秘主义朋友怎么样啦？”
-“哎呀！”矮小的俄国打字员喊道，“还有我妈呢！……我可怎么办？她会听到传言，以为我被杀害了。我永远也过不了河回家了。”
-“你今晚就住我那儿吧，佩列多诺夫（Peredonov）小姐，”“双氧水”一口咬定，“我的寓所就在附近加加林斯基。我们很高兴有你做伴。”
-“你可以给你母亲打个电话，佩列多诺夫小姐，”伯罗斯说，“一点也不难。”
-就在这时，博亨把我拉到一边。
-“听着！”他说，“我不放心。薇拉和妮娜今天下午要同谢苗诺夫（Semyonov）去阿斯托利亚（Astoria）吃茶。要是乱子闹大，我看阿斯托利亚多半是个是非之地。再说谢苗诺夫那人我不信。你现在愿意跟我一起到那边去吗？”
-“愿意，”我说，“我当然去。”
-我们同伯罗斯打了个招呼，穿上皮大衣和套鞋，下了楼。家家门口都是一张张焦急的脸。一套房间里走出一个很胖的犹太人。
-“先生们，这是怎么回事？”
-“闹乱子了，”博亨说。
-“开枪了吗？”
-“开了，”博亨说。
-“我的上帝！我的上帝！我可住在瓦西里岛那边！先生们，你看怎么办？吊桥会拉起来吗？”
-“很可能，”我答道，“我劝你待在这儿。”
-“他们真的在开枪？”他又问。
-“真的，”我答。
-“先生们，先生们——且慢走。也许咱们一起能想出个主意。……我这里就孤身一人，只有一位太太……太不幸了。……”
-可我们不能留下。
-我们踏进的那个世界，美妙极了。
-
-===Original===
-
-The background of snow under the star-blazing sky made it even more fantastic than it naturally was. We slipped into the crowd and, becoming part of it, were at once, as one so often is, sympathetic with it. It seemed such a childish, helpless, and good-natured throng. No one seemed to know anything of arms or directions. There were, as I have already said, many women and little children, and some of the civilians who had rifles looked quite helpless. I saw one boy holding his gun upside down. No one paid any attention to us. There was as yet no class note in the demonstration, and the only hostile cries I heard were against Protopopoff and the police. We moved back into the street behind the Fontanka, and here I saw a wonderful sight. Someone had lighted a large bonfire in the middle of the street and the flames tossed higher and higher into the air, bringing down the stars in flights of gold, flinging up the snow until it seemed to radiate in lines and circles of white light high over the very roofs of the houses. In front of the fire a soldier, mounted on a horse, addressed a small crowd of women and boys. On the end of his rifle was a ragged red cloth.
-I could not see his face. I saw his arms wave, and the fire behind him exaggerated his figure and then dropped it into a straggling silhouette against the snow. The street seemed deserted except for this group, although now I could hear distant shouting on every side of me, and the monotonous *clap-clap-clap-clap* of a machine-gun.
-I heard him say, “*Tovaristchi!* now is your time! Don’t hesitate in the sacred cause of freedom! As our brethren did in the famous days of the French Revolution, so must we do now. All the Army is coming over to our side. The Preobrojenski have come over to us and have arrested their officers and taken their arms. We must finish with Protopopoff and our other tyrants, and see that we have a just rule. *Tovaristchi!* there will never be such a chance again, and you will repent forever if you have not played your part in the great fight for freedom!”
-So it went on. It did not seem that his audience was greatly impressed. It was bewildered and dazed. But the fire leapt up behind him giving him a legendary splendour, and the whole picture was romantic and unreal like a gaudy painting on a coloured screen.
-We hurried through into the Nevski, and this we found nearly deserted.
-
-===Chinese===
-
-星火满天底下一片雪原做背景，把这世界衬得比它本来的样子更加奇幻。我们溜进人群，一成为它的一份子，立刻就像人常有的那样，对它生出同情来。这似乎是那样一群孩子气的、无依无靠的、好性子的人。谁也不懂兵器，也辨不清方向。正如我说过的，人群里有好多女人和小孩，有些扛着步枪的平民看上去全然不知所措。我看见一个小子倒端着枪。没有人理会我们。游行这时还没有什么阶级的调子，我听到的唯一带敌意的喊声，是冲着普罗托波波夫（Protopopoff）和警察去的。我们退到喷泉河后头的街上，在这里我看见一幅奇景。有人在街心点起一大堆篝火，火舌越蹿越高，直入空中，把星星成群地扑落下来，又把雪抛起来，雪仿佛化作一道道、一圈圈白光，高高地射到房子的屋脊上。火堆前面，一个士兵骑在马上，对着一小群女人和孩子演讲。他的枪口上扎着一块破破烂烂的红布。
-我看不见他的脸。只见他挥着手臂，背后的火光把他的身影忽而放大，忽而投成一条拖沓的黑影，贴在雪地上。街上除了这一伙人似乎空无一人，虽然此刻我四面都听得见远处的呐喊，还有机关枪单调的哒哒哒哒。
-我听见他说：“同志们！现在是你们的时候了！在这自由的神圣事业里不要迟疑！正如我们的弟兄们在法国大革命那些著名的日子里所做的，我们现在也必须做。全军都在倒向我们这边。普列奥布拉任斯基团已经倒过来了，逮捕了他们的军官，缴了他们的枪。我们必须同普罗托波波夫和别的暴君算总账，争一个公道的统治。同志们！这样的机会再也不会有了，你们若不在这场自由的大搏斗里尽一份力，将来要悔恨一辈子！”
-他就这么讲下去。他的听众似乎并不怎么被打动，只是又惶惑又发呆。可火光在他背后蹿起来，给他添了一层传奇的光彩，整幅画面浪漫而不真实，像彩色屏风上一幅艳俗的画。
-我们匆匆穿过去到了涅瓦大街，发现这里几乎空了。
-
-===Original===
-
-The trams of course had stopped, a few figures hurried along, and once an *isvostchick* went racing down towards the river.
-“Well, now, we seem to be out of it,” said Bohun, with a sigh of relief. “I must say I’m not sorry. I don’t mind France, where you can tell which is the front and which the back, but this kind of thing does get on one’s nerves. I daresay it’s only local. We shall find them all as easy as anything at the Astoria, and wondering what we’re making a fuss about.”
-At that moment we were joined by an English merchant whom we both knew, a stout elderly man who had lived all his life in Russia. I was surprised to find him in a state of extreme terror. I had always known him as a calm, conceited, stupid fellow, with a great liking for Russian ladies. This pastime he was able as a bachelor to enjoy to the full. Now, however, instead of the ruddy, coarse, self-confident merchant there was a pallid, trembling jellyfish.
-“I say, you fellows,” he asked, catching my arm. “Where are you off to?”
-“We’re off to the Astoria,” I answered.
-“Let me come with you. I’m not frightened, not at all﻿—all the same I don’t want to be left alone. I was in the 1905 affair. That was enough for me. Where are they firing﻿—do you know?”
-“All over the place,” said Bohun, enjoying himself. “They’ll be down here in a minute.”
-“Good God! Do you really think so? It’s terrible﻿—these fellows﻿—once they get loose they stick at nothing.﻿ ﻿… I remember in 1905.﻿ ﻿… Good heavens! Where had we better go? It’s very exposed here, isn’t it?”
-“It’s very exposed everywhere,” said Bohun. “I doubt whether any of us are alive in the morning.”
-“Good heavens! You don’t say so! Why should they interfere with us?”
-“Oh, rich, you know, and that kind of thing. And then we’re Englishmen. They’ll clear out all the English.”
-“Oh, I’m not really English. My mother was Russian. I could show them my papers.﻿ ﻿…”
-Bohun laughed. “I’m only kidding you, Watchett,” he said. “We’re safe enough. Look, there’s not a soul about!” We were at the corner of the Moika now; all was absolutely quiet. Two women and a man were standing on the bridge talking together. A few stars clustered above the bend of the Canal seemed to shift and waver ever so slightly through a gathering mist, like the smoke of blowing candles.
-
-===Chinese===
-
-电车自然停了，几个人影匆匆赶路，偶尔有一辆马车顺着朝河的方向飞跑下去。
-“好了，咱们算是脱开身了，”博亨松了口气说，“说老实话我不遗憾。法国那种地方我不在乎，那儿分得出哪儿是前面哪儿是后面，这种事可真磨人的神经。我看不过是局部闹闹。咱们到了阿斯托利亚，准会发现他们个个若无其事，还纳闷咱们干吗大惊小怪。”
-这时一个我们俩都认识的英国商人加入了我们，是个上了年纪的胖子，一辈子住在俄国。我惊讶地发现他吓得不轻。我一向知道他是个心平气和、自负愚蠢的家伙，特别贪恋俄国太太们。这门嗜好，他身为单身汉，尽可充分受用。可此刻，那个红光满面、粗俗自信的商人不见了，只剩一条脸色发白、浑身发抖的海蜇。
-“我说，二位，”他一把抓住我的胳膊问，“你们上哪儿去？”
-“我们去阿斯托利亚，”我答。
-“带我一块儿去吧。我不怕，一点不怕——只是我不想一个人待着。1905年那回我在场。那回我可受够了。他们在哪儿开枪——你们知道吗？”
-“到处都开，”博亨说，心里很得意，“马上就要打到这儿来了。”
-“天哪！你真这么想？太可怕了——这帮家伙——一旦放开手脚，什么事都干得出来。……我记得1905年那回。……老天爷！咱们最好上哪儿去？这儿太暴露了，是不是？”
-“哪儿都暴露，”博亨说，“我疑心咱们几个明早还能不能活着。”
-“老天爷！不会吧！他们干吗要动我们？”
-“嗐，有钱呗，这一类。再说咱们是英国人。英国人他们要一扫而光。”
-“哦，我不算真英国人。我母亲是俄国人。我可以给他们看证件。……”
-博亨笑了。“我是逗你玩的，沃切特（Watchett），”他说，“咱们够安全的。瞧，一个人影也没有！”我们此刻已到莫伊卡河的街角，四下里绝对安静。两个女人一个男人站在桥上说话。运河拐弯处的上空，几颗星聚在一处，仿佛透过渐渐聚拢的薄雾微微晃动，像吹蜡烛时冒出的烟。
-
-===Original===
-
-“It seems all right,” said the merchant, sniffing the air suspiciously as though he expected to smell blood. We turned towards the Morskaia. One of the women detached herself from the group and came to us.
-“Don’t go down the Morskaia,” she said, whispering, as though some hostile figure were leaning over her shoulder. “They’re firing round the Telephone Exchange.” Even as she spoke I heard the sharp clatter of the machine-gun break out again, but now very close, and with an intimate note as though it were the same gun that I had heard before, which had been tracking me down round the town.
-“Do you hear that?” said the merchant.
-“Come on,” said Bohun. “We’ll go down the Moika. That seems safe enough!”
-How strangely in the flick of a bullet the town had changed! Yesterday every street had been friendly, obvious, and open; they were now no longer streets, but secret blind avenues with strange trees, fantastic doors, shuttered windows, a grinning moon, malicious stars, and snow that lay there simply to prevent every sound. It was a town truly beleaguered as towns are in dreams. The uncanny awe with which I moved across the bridge was increased when the man with the women turned towards me, and I saw that he was﻿—or seemed to be﻿—that same grave bearded peasant whom I had seen by the river, whom Henry had seen in the Cathedral, who remained with one, as passing strangers sometimes do, like a symbol or a message or a threat.
-He stood, with the Nevski behind him, calm and grave, and even it seemed a little amused, watching me as I crossed. I said to Bohun, “Did you ever see that fellow before?”
-Bohun turned and looked.
-“No,” he said.
-“Don’t you remember? The man that first day in the Kazan?”
-“They’re all alike,” Bohun said. “One can’t tell.﻿ ﻿…”
-“Oh, come on,” said the merchant. “Let’s get to the Astoria.”
-We started down the Moika, past that faded picture-shop where there are always large moth-eaten canvases of cornfields under the moon and Russian weddings and Italian lakes. We had got very nearly to the little street with the wooden hoardings when the merchant gripped my arm.
-“What’s that?” he gulped. The silence now was intense. We could not hear the machine-gun nor any shouting. The world was like a picture smoking under a moon now red and hard.
-
-===Chinese===
-
-“看来没事，”商人说着，疑神疑鬼地嗅着空气，仿佛指望嗅出血腥味来。我们朝莫尔斯卡亚街拐过去。那伙人里一个女人离开众人，朝我们走来。
-“别走莫尔斯卡亚街，”她说，声音压得低低的，好像有个敌人正俯在她肩头。“电话局那一带在开枪。”她话音未落，我就听见机关枪又尖锐地哒哒起来，这回近得很，那声调熟稔亲切，仿佛就是我方才听见的那一挺，一路跟踪着我绕遍全城。
-“听见了吗？”商人说。
-“走，”博亨说，“咱们沿莫伊卡河走。那条道总够安全了吧！”
-一颗子弹的工夫，这座城变得多么奇怪！昨天每条街都亲切、明白、敞亮；如今它们不再是街，而成了一条条秘密的、盲目的巷子，长着怪树，开着奇幻的门，窗户上了板，月亮呲着牙，星星含着恶意，雪躺在那里专为吞掉一切声响。这是一座真正被围困的城，像梦里被围困的城一样。我走过桥时那种莫名的敬畏，在桥头那男人转过脸来时更重了——他就是，或者说像是，我在河边见过的、亨利在大教堂里见过的那个严肃的胡子农民，他跟着人，像过路的陌生人有时会的那样，留驻在人心头，像一个象征，一封信，或一个威胁。
-他站在那里，背后是涅瓦大街，平静、严肃，甚至似乎有几分觉得好笑，望着我走过去。我对博亨说：“你从前见过这家伙吗？”
-博亨回头看了看。
-“没有，”他说。
-“不记得了？头一天在喀山大教堂里的那个人？”
-“他们长得都一个样，”博亨说，“认不出的。……”
-“哦，走吧，”商人说，“快到阿斯托利亚去吧。”
-我们顺着莫伊卡河往下走，经过那家褪了色的画店，那里永远挂着几幅虫蛀的大画：月光下的麦田、俄国婚礼、意大利的湖。我们差不多走到那条围着木头板墙的小街，商人一把攥住我的胳膊。
-“那是什么？”他倒吸一口气。此刻静极了。机关枪听不见了，喊声也听不见了。世界像一幅画，在一轮如今又红又硬的月亮底下冒着烟。
-
-===Original===
-
-Against the wall of the street two women were huddled, one on her knees, her head pressed against the thighs of the other, who stood stretched as though crucified, her arms out, staring on to the Canal. Beside a little kiosk, on the space exactly in front of the side street, lay a man on his face. His bowler-hat had rolled towards the kiosk; his arms were stretched out so that he looked oddly like the shadow of the woman against the wall.
-Instead of one hand there was a pool of blood. The other hand with all the fingers stretched was yellow against the snow.
-As we came up a bullet from the Morskaia struck the kiosk.
-The woman, not moving from the wall, said, “They’ve shot my husband﻿ ﻿… he did nothing.”
-The other woman, on her knees, only cried without ceasing.
-The merchant said, “I’m going back﻿—to the Europe,” and he turned and ran.
-“What’s down that street?” I said to the woman, as though I expected her to say “Hobgoblins.” Bohun said, “This is rather beastly.﻿ ﻿… We ought to move that fellow out of that. He may be alive still.”
-And how silly such a sentence when only yesterday, just here, there was the beggar who sold bootlaces, and just there, where the man lay, an old muddled *isvostchick* asleep on his box!
-We moved forward, and instantly it was as though I were in the middle of a vast desert quite alone with all the hosts of heaven aiming at me malicious darts. As I bent down my back was so broad that it stretched across Petrograd, and my feet were tiny like frogs.
-We pulled at the man. His head rolled and his face turned over, and the mouth was full of snow. It was so still that I whispered, whether to Bohun or myself, “God, I wish somebody would shout!” Then I heard the wood of the kiosk crack, ever so slightly, like an opening door, and panic flooded me as I had never known it do during all my time at the Front.
-“I’ve no strength,” I said to Bohun.
-“Pull for God’s sake!” he answered. We dragged the body a little way; my hand clutched the thigh, which was hard and cold under the stuff of his clothing. His head rolled round, and his eyes now were covered with snow. We dragged him, and he bumped grotesquely. We had him under the wall, near the two women, and the blood welled out and dripped in a spreading pool at the women’s feet.
-“Now,” said Bohun, “we’ve got to run for it.”
-
-===Chinese===
-
-街的墙根蜷着两个女人，一个跪着，头抵在另一个的大腿上；那一个直挺挺站着，像被钉上十字架，两臂张开，直勾勾望着运河。一座小小的售货亭旁，正对着横街的那块空地上，俯卧着一个男人。他的圆顶礼帽滚到了售货亭边；两臂伸直摊开，那样子出奇地像墙上那个女人的影子。
-一只手没有了，原处是一摊血。另一只手五指张开，贴在雪上，蜡黄蜡黄。
-我们走近时，一颗从莫尔斯卡亚街飞来的子弹打在售货亭上。
-那靠墙的女人一动不动，说：“他们打死了我的丈夫……他什么也没做。”
-跪着的那个女人只是哭个不停。
-商人说：“我回……回欧罗巴饭店去，”说着一转身跑了。
-“那条街上有什么？”我对那女人说，倒好像指望她答一句“妖怪”。博亨说：“这情景真够呛。……咱们该把那家伙挪开。他说不定还活着。”
-这话显得多么荒唐——就在昨天，就在这儿，还有卖鞋带的小贩，就在那人躺着的地方，还有一个糊涂的老马车夫蜷在车座上打盹！
-我们往前挪，霎时间我仿佛立在一片浩瀚的荒漠正中，孤身一人，天上的千军万马都朝我瞄准放恶毒的箭。我一弯腰，我的背竟宽得横跨整个彼得格勒，而我的两只脚小得像青蛙。
-我们拉那个人。他的头滚了滚，脸翻过来，嘴里塞满了雪。四下静极了，我低声说——不知是对博亨还是对自己——“上帝，真盼有人喊一嗓子！”接着我听见售货亭的木头咔的一响，轻轻的，像一扇门开了一条缝，恐慌一下子漫过我，我在前线那些日子从来没这样过。
-“我没了力气，”我对博亨说。
-“看在上帝份上拉呀！”他答。我们把尸体拖了一小段；我的手攥住那人的大腿，隔着裤料又硬又凉。他的头滚过去，眼睛蒙上了雪。我们拖着他，他的身体怪模怪样地一下一下磕碰着。把他弄到墙根，挨着那两个女人，血涌出来，滴成越摊越大的一摊，淌到女人们脚边。
-“好了，”博亨说，“咱们得跑了。”
-
-===Original===
-
-“Do you know,” said I, as though I were making a sudden discovery, “I don’t think I can.” I leaned back against the wall and looked at the pool of blood near the kiosk where the man had been.
-“Oh, but you’ve got to,” said Bohun, who seemed to feel no fear. “We can’t stay here all night.”
-“No, I know,” I answered. “But the trouble is﻿—I’m not myself.” And I was not. That *was* the trouble. I was not John Durward at all. Some stranger was here with a new heart, poor shrivelled limbs, an enormous nose, a hot mouth with no eyes at all. This stranger had usurped my clothes and he refused to move. He was tied to the wall and he would not obey me.
-Bohun looked at me. “I say, Durward, come on, it’s only a step. We must get to the Astoria.”
-But the picture of the Astoria did not stir me. I should have seen Nina and Vera waiting there, and that should have at once determined me. So it would have been had I been myself. This other man was there.﻿ ﻿… Nina and Vera meant nothing to him at all. But I could not explain that to Bohun. “I can’t go﻿ ﻿…” I saw Bohun’s eyes﻿—I was dreadfully ashamed. “You go on﻿ ﻿…” I muttered. I wanted to tell him that I did not think that I could endure to feel again that awful expansion of my back and the turning my feet into toads.
-“Of course I can’t leave you,” he said.
-And suddenly I sprang back into my own clothes again. I flung the charlatan out and he flumped off into air.
-“Come on,” I said, and I ran. No bullets whizzed past us. I was ashamed of running, and we walked quite quietly over the rest of the open space.
-“Funny thing,” I said, “I was damned frightened for a moment.”
-“It’s the silence and the houses,” said Bohun.
-Strangely enough I remember nothing between that moment and our arrival at the Astoria. We must have skirted the Canal, keeping in the shadow of the wall, then crossed the Saint Isaac’s Square. The next thing I can recall is our standing, rather breathless, in the hall of the Astoria, and the first persons I saw there were Vera and Nina, together at the bottom of the staircase, saying nothing, waiting.
-In front of them was a motley crowd of Russian officers all talking and gesticulating together. I came nearer to Vera and at once I said to myself, “Lawrence is here somewhere.” She was standing, her head up, watching the doors, her eyes glowed with anticipation, her lips were a little parted.
-
-===Chinese===
-
-“你知道吗，”我说，好像忽然有了新发现，“我怕是跑不动了。”我往后一靠，靠在墙上，望着售货亭旁那人躺过的地方的一摊血。
-“嗐，可你必须跑，”博亨说，他好像不知道怕，“咱们不能在这儿站一夜。”
-“是，我知道，”我答，“可麻烦的是——我不像我自已了。”我确实不像。麻烦就在这儿。我根本不是约翰·杜沃德（John Durward）了。这里站着一个陌生人，揣着一颗新的心，可怜的枯瘦的四肢，一只大鼻子，一张滚烫的嘴，压根儿没有眼睛。这陌生人篡夺了我的衣裳，拒绝挪动。他被拴在墙上，不听我使唤。
-博亨望着我。“我说，杜沃德（Durward），走吧，就一步路。我们必须到阿斯托利亚去。”
-可阿斯托利亚这幅图景打动不了我。我本该看见妮娜和薇拉在那里等着，那本该立刻给我下了决心。要是我还是我自己，就会那样。可站在这儿的是另一个人。……妮娜和薇拉对他毫无意义。这话我又没法对博亨讲。“我走不了了……”我看见博亨的眼睛——我羞愧难当。“你先走……”我咕哝道。我想告诉他，我自觉再受不住一回脊背那张开、两脚变成蟾蜍的可怕滋味了。
-“我当然不能丢下你，”他说。
-忽然间我一纵身，又跳回了自己的躯壳。我把那骗子整个扔出去，噗的一声化作了空气。
-“走，”我说着就跑。没有子弹从我们身边呼啸而过。我一边跑一边臊得慌，剩下那段开阔地我们是安安静静走过去的。
-“怪事，”我说，“刚才那阵子我怕得要死。”
-“是这安静，还有这些房子，”博亨说。
-说来奇怪，从那一刻到我们抵达阿斯托利亚，中间的事我一点也不记得了。我们一定是沿着运河、贴着墙根的影子走的，然后穿过了圣以撒广场。我记得的下一件事，是我们气喘吁吁地站在阿斯托利亚的大厅里，我在那里最先看见的两个人是薇拉和妮娜，并肩站在楼梯脚下，一言不发，等着。
-她们前面是一群五颜六色的俄国军官，都在一齐说话、打手势。我朝薇拉走近，立刻对自己说：“劳伦斯就在这附近什么地方。”她站着，昂着头，盯着门口，眼睛闪着期待的光，嘴唇微微张开。
-
-===Original===
-
-She never moved at all, but was so vital that the rest of the people seemed dolls beside her. As we came towards them Nina turned round and spoke to someone, and I saw that it was Semyonov who stood at the bottom of the staircase, his thick legs apart, stroking his beard with his hand.
-We came forward and Nina began at once﻿—
-“Durdles﻿—tell us! What’s happened?”
-“I don’t know,” I answered. The lights after the dark and the snow bewildered me, and the noise and excitement of the Russian officers were deafening.
-Nina went on, her face lit. “Can’t you tell us anything? We haven’t heard a word. We came just in an ordinary way about four o’clock. There wasn’t a sound, and then, just as we were sitting down to tea, they all came bursting in, saying that all the officers were being murdered, and that Protopopoff was killed, and that﻿—”
-“That’s true anyway,” said a young Russian officer, turning round to us excitedly. “I had it from a friend of mine who was passing just as they stuck him in the stomach. He saw it all; they dragged him out of his house and stuck him in the stomach﻿—”
-“They say the Czar’s been shot,” said another officer, a fat, red-faced man with very bright red trousers, “and that Rodziancko’s formed a government﻿ ﻿…”
-I heard on every side such words as “People﻿—Rodziancko﻿—Protopopoff﻿—Freedom,” and the officer telling his tale again. “And they stuck him in the stomach just as he was passing his house﻿ ﻿…”
-Through all this tale Vera never moved. I saw, to my surprise, that Lawrence was there now, standing near her but never speaking. Semyonov stood on the stairs watching.
-Suddenly I saw that she wanted me.
-“Ivan Andreievitch,” she said, “will you do something for me?” She spoke very low, and her eyes did not look at me, but beyond us all out to the door.
-“Certainly,” I said.
-“Will you keep Alexei Petrovitch here? Mr. Lawrence and Mr. Bohun can see us home. I don’t want him to come with us. Will you ask him to wait and speak to you?”
-I went up to him. “Semyonov,” I said, “I want a word with you, if I may﻿—”
-“Certainly,” he said, with that irritating smile of his, as though he knew exactly of what I was thinking.
-We moved up the dark stairs. As we went I heard Vera’s clear, calm voice:
-“Will you see us home, Mr. Lawrence?﻿ ﻿… I think it’s quite safe to go now.”
-We stopped on the first floor under the electric light.
-
-===Chinese===
-
-她一动也不动，却那么富于生气，旁边的人都成了木头人。我们朝她们走去时，妮娜回过头对什么人说话，我看清那是谢苗诺夫，他站在楼梯脚下，两条粗腿叉开，一只手捋着胡子。
-我们走上前，妮娜立刻开口——
-“杜杜（Durdles）——快告诉我们！出什么事了？”
-“我不知道，”我答。灯火在黑暗和雪之后照得我发晕，俄国军官们的喧嚷震耳欲聋。
-妮娜接着说，满脸放光：“你就一点也告诉不了我们？我们一个字也没听到。我们四点钟平平静静地来的，一点动静也没有，随后刚坐下吃茶，人们就一窝蜂涌进来，说军官们全被杀了，普罗托波波夫被杀了，还说——”
-“那一条反正不假，”一个年轻的俄国军官激动地转过身来对我们说，“我从一个朋友那儿听来的，他正好路过，他们朝他肚子上捅刀子的那一刻他都看见了，全看见了；他们把他从家里拖出来，朝他肚子上捅了一刀——”
-“他们说沙皇被枪毙了，”另一个军官说，是个红脸膛的胖子，穿一条鲜红鲜红的马裤，“说罗坚柯（Rodziancko）已经组了政府。……”
-我四面听到的不外乎“人民——罗坚柯——普罗托波波夫——自由”，还有那个军官把他的故事又讲一遍。“就打他路过自家门口，他们朝他肚子上捅了一刀。……”
-这个故事讲的全过程中，薇拉一动不动。我惊讶地看见，劳伦斯此刻也在那里，站在她近旁，却一言不发。谢苗诺夫立在楼梯上看着。
-忽然我看出来她有求于我。
-“伊万·安德烈耶维奇，”她说，“你肯替我做件事吗？”她说得极低，眼睛不看我，越过我们大家，直望着门口。
-“当然肯，”我说。
-“你把阿列克谢·彼得罗维奇留在这儿好不好？劳伦斯先生和博亨先生可以送我们回家。我不要他同我们一起走。你请他等一等，同你说说话好不好？”
-我走到他跟前。“谢苗诺夫，”我说，“我想同你说句话，要是可以的话——”
-“当然可以，”他说，脸上带着他那副气人的微笑，仿佛我心里想什么他一清二楚。
-我们走上幽暗的楼梯。走的时候我听见薇拉清朗平静的声音：
-“劳伦斯先生，你送送我们好吗？……我想现在回去很安全了。”
-我们在二楼电灯底下停住。
-
-===Original===
-
-There were two easy-chairs there, with a dusty palm behind them. We sat down.
-“You haven’t really got anything to say to me,” he began.
-“Oh yes, I have,” I said.
-“No﻿ ﻿… You simply suggested conversation because Vera asked you to do so.”
-“I suggested a conversation,” I answered, “because I had something of some seriousness to tell you.”
-“Well, she needn’t have been afraid,” he went on. “I wasn’t going home with them. I want to stop and watch these ridiculous people a little longer.﻿ ﻿… What had you got to say, my philosophical, optimistic friend?”
-He looked quite his old self, sitting stockily in the chair, his strong thighs pressing against the cane as though they’d burst it, his thick square beard more wiry than ever, and his lips red and shining. He seemed to have regained his old self-possession and confidence.
-“What I wanted to say,” I began, “is that I’m going to tell you once more to leave Markovitch alone. I know the other day﻿—that alone﻿—”
-“Oh *that*!” he brushed it aside impatiently. “There are bigger things than that just now, Durward. You lack, as I have always said, two very essential things, a sense of humour and a sense of proportion. And you pretend to know Russia whilst you are without those two admirable gifts!
-“However, let us forget personalities.﻿ ﻿… There are better things here!”
-As he spoke two young Russian officers came tumbling up the stairs. They were talking excitedly, not listening to one another, red in the face and tripping over their swords. They went up to the next floor, their voices very shrill.
-“So much for your sentimental Russia,” said Semyonov. He spoke very quietly. “How I shall love to see these fools all toppled over, and then the fools who toppled them toppled in their turn.
-“Durward, you’re a fool too, but you’re English, and at least you’ve got a conscience. I tell you, you’ll see in these next months such cowardice, such selfishness, such meanness, such ignorance as the world has never known﻿—and all in the name of Freedom! Why, they’re chattering about freedom already downstairs as hard as they can go!”
-“As usual, Semyonov,” I answered hotly, “you believe in the good of no one. If there’s really a Revolution coming, which I still doubt, it may lead to the noblest liberation.”
-“Oh, you’re an ass!” he interrupted quietly. “Nobility and the human race!
-
-===Chinese===
-
-那里摆着两把安乐椅，椅后一盆蒙尘的棕榈。我们坐下。
-“你其实没什么话要同我讲，”他先开口。
-“哦，有的，”我说。
-“没有……你不过是薇拉叫你这样，你才敷衍着找话。”
-“我找话，”我答道，“是因为我有一件正经事要告诉你。”
-“嗐，她大可不必害怕，”他接着说，“我本就不打算同她们一道回去。我想留下，再看看这帮可笑的人。……”
-“你要说什么，我这位哲学的、乐观的朋友？”
-他看上去完全是老样子了，敦敦实实坐在椅子里，两条粗壮的大腿抵着藤椅帮，像要把它撑破，方方的厚胡子比往常更硬挺，嘴唇红而发亮。他仿佛恢复了往日的镇定与自信。
-“我要说的是，”我开始，“我要再劝你一次：别去招马尔科维奇。我知道那天——单是那一件事——”
-“嗐，那个！”他不耐烦地把它挥开，“如今有比那更大的事呢，杜沃德。正如我一向说的，你缺两样顶要紧的东西：幽默感和分寸感。你连这两样可敬的天赋都没有，还假装懂俄国！”
-“不过，咱们不谈私事。……这里有更好的看头！”
-他说话间，两个年轻的俄国军官连滚带爬地奔上楼来，激动地各自嚷嚷，谁也不听谁的，脸涨得通红，佩刀绊着腿。他们上了更上一层楼，嗓门尖利得很。
-“你那感伤的俄国，不过如此，”谢苗诺夫说。他说得很平静。“看这帮蠢货统统栽跟头，再看栽了他们跟头的那些蠢货轮到自己栽跟头，我该多爱看啊。”
-“杜沃德，你也是个蠢货，可你是英国人，至少你还有良心。我告诉你，往后这几个月，你会见到世上从未见过的怯懦、自私、卑鄙、无知——而且全都打着自由的旗号！瞧，楼下这帮人这会儿不是正拼命大谈自由么！”
-“跟往常一样，谢苗诺夫，”我气愤地答，“你不信任何人有好处。就算真的要来一场革命——我仍旧怀疑——它也可能引出一场最高贵的解放。”
-“嗐，你是个蠢驴！”他平静地打断我，“高贵，还有人类！”
-
-===Original===
-
-I tell you, Ivan Andreievitch of the noble character, that the human race is rotten; that it is composed of selfishness, vice, and meanness; that it is hypocritical beyond the bounds of hypocrisy, and that of all mean cowardly nations on this earth the Russian nation is the meanest and most cowardly!﻿ ﻿… That fine talk of ours that you English slobber over!﻿—a mere excuse for idleness, and you’ll know it before another year is through. I despise mankind with a contempt that every day’s fresh experience only the more justifies. Only once have I found someone who had a great soul, and she, too, if I had secured her, might have disappointed me.﻿ ﻿… No, my time is coming. I shall see at last my fellow-men in their true colours, and I shall even perhaps help them to display them. My worthy Markovitch, for example﻿—”
-“What about Markovitch?” I asked sharply.
-He got up, smiling. He put his hand on my shoulder.
-“He shall be driven by ghosts,” he answered, and turned off to the stairs.
-He looked back for a moment. “The funny thing is, I like you, Durward,” he said.
-
-===Chinese===
-
-我告诉你，品格高贵的伊万·安德烈耶维奇：人类这个种族是腐烂的；它由自私、堕落和卑鄙组成；它虚伪得越出了虚伪的界限；而天下一切卑鄙怯懦的民族里，俄国民族最卑鄙、最怯懦！……我们那一套高论，你们英国人淌着口水赞美的那一套！——不过是懒惰的借口罢了，不出一年你就会明白。我蔑视人类，这份蔑视，每 天新鲜的经历都只会给它添新的凭据。我只发现过一个有伟大灵魂的人，而她，倘若当年我得到了她，说不定也会叫我失望。……不，我的时辰快到了。我终于要看见我的同胞现出本色，说不定还能帮他们把本色亮出来。比方说，我那位可敬的马尔科维奇——”
-“马尔科维奇怎么？”我厉声问。
-他站起来，微笑着，把手搭在我肩上。
-“我要叫鬼魂来赶他，”他答完，转身朝楼梯走去。
-他回头望了片刻。“有趣的是，我还挺喜欢你，杜沃德，”他说。
 
 ### V / 五
 ===Original===
@@ -1531,6 +3881,297 @@ Then things happened quickly. There was a sudden strange silence below; I saw a 
 “才不是呢！”伯罗斯说，“他们忙自己的还忙不过来。”
 随后事情来得飞快。底下忽然一片奇怪的寂静；我看见喷泉河的桥上不知谁点起的一堆火腾起一道急火；我听见那同一个声音又尖锐地喊了一声，一秒钟后，与其说听见，不如说觉出一只蜜蜂似的嗖的一声擦过我的耳朵；我意识到一颗子弹打在我身后的砖墙上。
 那一颗子弹，把我卷进了革命。……
+
+### IX / 九
+===Original===
+
+… We were all gathered together in the office. I heard one of the Russians say in an agitated whisper, “Don’t turn on the light!﻿ ﻿… Don’t turn on the light! They can see!”
+We were all in half-darkness, our faces mistily white. I could hear Peroxide breathing in a tremulous manner, as though in a moment she would break into hysteria.
+“We’ll go into the inside room. We can turn the light on there,” said Burrows. We all passed into the reception-room of the office, a nice airy place with the library along one wall and bright coloured maps on the other. We stood together and considered the matter.
+“It’s real!” said Burrows, his red, cheery face perplexed and strained. “Who’d have thought it?”
+“Of course it’s real!” cried Bohun impatiently (Burrows’ optimism had been often difficult to bear with indulgence).
+“Now you see! What about your beautiful Russian mystic now?”
+“Oh dear!” cried the little Russian typist. “And my mother!﻿ ﻿… What ever shall I do? She’ll hear reports and think that I’m being murdered. I shall never get across.”
+“You’d better stay with me tonight, Miss Peredonov,” said Peroxide firmly. “My flat’s quite close here in Gagarinsky. We shall be delighted to have you.”
+“You can telephone to your mother, Miss Peredonov,” said Burrows. “No difficulty at all.”
+It was then that Bohun took me aside.
+“Look here!” he said. “I’m worried. Vera and Nina were going to the Astoria to have tea with Semyonov this afternoon. I should think the Astoria might be rather a hot spot if this spreads. And I wouldn’t trust Semyonov. Will you come down with me there now?”
+“Yes,” I said, “of course I’ll come.”
+We said a word to Burrows, put on our *shubas* and goloshes, and started down the stairs. At every door there were anxious faces. Out of one flat came a very fat Jew.
+“Gentlemen, what is this all about?”
+“Riots,” said Bohun.
+“Is there shooting?”
+“Yes,” said Bohun.
+“*Bozhe moi! Bozhe moi!* And I live over on Vassily Ostrov! What do you advise, *Gaspoda*? Will the bridges be up?”
+“Very likely,” I answered. “I should stay here.”
+“And they are shooting?” he asked again.
+“They are,” I answered.
+“Gentlemen, gentlemen﻿—stay for a moment. Perhaps together we could think.﻿ ﻿… I am all alone here except for a lady﻿ ﻿… most unfortunate.﻿ ﻿…”
+But we could not stay.
+The world into which we stepped was wonderful.
+
+===Chinese===
+
+……我们都聚在办事处里。我听见一个俄国人激动地低声说：“别开灯！……别开灯！他们看得见！”
+我们都处在半明半暗里，脸白蒙蒙的。我听得见“双氧水”（Peroxide）呼吸发颤，好像马上就要歇斯底里发作。
+“我们到里间去，那儿可以开灯，”伯罗斯（Burrows）说。我们全都走进办事处的会客室，那是个敞亮的好地方，一面墙排着书架，另一面挂着色彩鲜艳的地图。我们站在一起商量。
+“是真的！”伯罗斯说，他那张红润快活的脸上又困惑又紧张，“谁想得到呢？”
+“当然是真的！”博亨（Bohun）不耐烦地喊道（伯罗斯的乐观，要宽宏地忍住可不容易），“现在你还有什么话说？你那位可爱的俄国神秘主义朋友怎么样啦？”
+“哎呀！”矮小的俄国打字员喊道，“还有我妈呢！……我可怎么办？她会听到传言，以为我被杀害了。我永远也过不了河回家了。”
+“你今晚就住我那儿吧，佩列多诺夫（Peredonov）小姐，”“双氧水”一口咬定，“我的寓所就在附近加加林斯基。我们很高兴有你做伴。”
+“你可以给你母亲打个电话，佩列多诺夫小姐，”伯罗斯说，“一点也不难。”
+就在这时，博亨把我拉到一边。
+“听着！”他说，“我不放心。薇拉和妮娜今天下午要同谢苗诺夫（Semyonov）去阿斯托利亚（Astoria）吃茶。要是乱子闹大，我看阿斯托利亚多半是个是非之地。再说谢苗诺夫那人我不信。你现在愿意跟我一起到那边去吗？”
+“愿意，”我说，“我当然去。”
+我们同伯罗斯打了个招呼，穿上皮大衣和套鞋，下了楼。家家门口都是一张张焦急的脸。一套房间里走出一个很胖的犹太人。
+“先生们，这是怎么回事？”
+“闹乱子了，”博亨说。
+“开枪了吗？”
+“开了，”博亨说。
+“我的上帝！我的上帝！我可住在瓦西里岛那边！先生们，你看怎么办？吊桥会拉起来吗？”
+“很可能，”我答道，“我劝你待在这儿。”
+“他们真的在开枪？”他又问。
+“真的，”我答。
+“先生们，先生们——且慢走。也许咱们一起能想出个主意。……我这里就孤身一人，只有一位太太……太不幸了。……”
+可我们不能留下。
+我们踏进的那个世界，美妙极了。
+
+===Original===
+
+The background of snow under the star-blazing sky made it even more fantastic than it naturally was. We slipped into the crowd and, becoming part of it, were at once, as one so often is, sympathetic with it. It seemed such a childish, helpless, and good-natured throng. No one seemed to know anything of arms or directions. There were, as I have already said, many women and little children, and some of the civilians who had rifles looked quite helpless. I saw one boy holding his gun upside down. No one paid any attention to us. There was as yet no class note in the demonstration, and the only hostile cries I heard were against Protopopoff and the police. We moved back into the street behind the Fontanka, and here I saw a wonderful sight. Someone had lighted a large bonfire in the middle of the street and the flames tossed higher and higher into the air, bringing down the stars in flights of gold, flinging up the snow until it seemed to radiate in lines and circles of white light high over the very roofs of the houses. In front of the fire a soldier, mounted on a horse, addressed a small crowd of women and boys. On the end of his rifle was a ragged red cloth.
+I could not see his face. I saw his arms wave, and the fire behind him exaggerated his figure and then dropped it into a straggling silhouette against the snow. The street seemed deserted except for this group, although now I could hear distant shouting on every side of me, and the monotonous *clap-clap-clap-clap* of a machine-gun.
+I heard him say, “*Tovaristchi!* now is your time! Don’t hesitate in the sacred cause of freedom! As our brethren did in the famous days of the French Revolution, so must we do now. All the Army is coming over to our side. The Preobrojenski have come over to us and have arrested their officers and taken their arms. We must finish with Protopopoff and our other tyrants, and see that we have a just rule. *Tovaristchi!* there will never be such a chance again, and you will repent forever if you have not played your part in the great fight for freedom!”
+So it went on. It did not seem that his audience was greatly impressed. It was bewildered and dazed. But the fire leapt up behind him giving him a legendary splendour, and the whole picture was romantic and unreal like a gaudy painting on a coloured screen.
+We hurried through into the Nevski, and this we found nearly deserted.
+
+===Chinese===
+
+星火满天底下一片雪原做背景，把这世界衬得比它本来的样子更加奇幻。我们溜进人群，一成为它的一份子，立刻就像人常有的那样，对它生出同情来。这似乎是那样一群孩子气的、无依无靠的、好性子的人。谁也不懂兵器，也辨不清方向。正如我说过的，人群里有好多女人和小孩，有些扛着步枪的平民看上去全然不知所措。我看见一个小子倒端着枪。没有人理会我们。游行这时还没有什么阶级的调子，我听到的唯一带敌意的喊声，是冲着普罗托波波夫（Protopopoff）和警察去的。我们退到喷泉河后头的街上，在这里我看见一幅奇景。有人在街心点起一大堆篝火，火舌越蹿越高，直入空中，把星星成群地扑落下来，又把雪抛起来，雪仿佛化作一道道、一圈圈白光，高高地射到房子的屋脊上。火堆前面，一个士兵骑在马上，对着一小群女人和孩子演讲。他的枪口上扎着一块破破烂烂的红布。
+我看不见他的脸。只见他挥着手臂，背后的火光把他的身影忽而放大，忽而投成一条拖沓的黑影，贴在雪地上。街上除了这一伙人似乎空无一人，虽然此刻我四面都听得见远处的呐喊，还有机关枪单调的哒哒哒哒。
+我听见他说：“同志们！现在是你们的时候了！在这自由的神圣事业里不要迟疑！正如我们的弟兄们在法国大革命那些著名的日子里所做的，我们现在也必须做。全军都在倒向我们这边。普列奥布拉任斯基团已经倒过来了，逮捕了他们的军官，缴了他们的枪。我们必须同普罗托波波夫和别的暴君算总账，争一个公道的统治。同志们！这样的机会再也不会有了，你们若不在这场自由的大搏斗里尽一份力，将来要悔恨一辈子！”
+他就这么讲下去。他的听众似乎并不怎么被打动，只是又惶惑又发呆。可火光在他背后蹿起来，给他添了一层传奇的光彩，整幅画面浪漫而不真实，像彩色屏风上一幅艳俗的画。
+我们匆匆穿过去到了涅瓦大街，发现这里几乎空了。
+
+===Original===
+
+The trams of course had stopped, a few figures hurried along, and once an *isvostchick* went racing down towards the river.
+“Well, now, we seem to be out of it,” said Bohun, with a sigh of relief. “I must say I’m not sorry. I don’t mind France, where you can tell which is the front and which the back, but this kind of thing does get on one’s nerves. I daresay it’s only local. We shall find them all as easy as anything at the Astoria, and wondering what we’re making a fuss about.”
+At that moment we were joined by an English merchant whom we both knew, a stout elderly man who had lived all his life in Russia. I was surprised to find him in a state of extreme terror. I had always known him as a calm, conceited, stupid fellow, with a great liking for Russian ladies. This pastime he was able as a bachelor to enjoy to the full. Now, however, instead of the ruddy, coarse, self-confident merchant there was a pallid, trembling jellyfish.
+“I say, you fellows,” he asked, catching my arm. “Where are you off to?”
+“We’re off to the Astoria,” I answered.
+“Let me come with you. I’m not frightened, not at all﻿—all the same I don’t want to be left alone. I was in the 1905 affair. That was enough for me. Where are they firing﻿—do you know?”
+“All over the place,” said Bohun, enjoying himself. “They’ll be down here in a minute.”
+“Good God! Do you really think so? It’s terrible﻿—these fellows﻿—once they get loose they stick at nothing.﻿ ﻿… I remember in 1905.﻿ ﻿… Good heavens! Where had we better go? It’s very exposed here, isn’t it?”
+“It’s very exposed everywhere,” said Bohun. “I doubt whether any of us are alive in the morning.”
+“Good heavens! You don’t say so! Why should they interfere with us?”
+“Oh, rich, you know, and that kind of thing. And then we’re Englishmen. They’ll clear out all the English.”
+“Oh, I’m not really English. My mother was Russian. I could show them my papers.﻿ ﻿…”
+Bohun laughed. “I’m only kidding you, Watchett,” he said. “We’re safe enough. Look, there’s not a soul about!” We were at the corner of the Moika now; all was absolutely quiet. Two women and a man were standing on the bridge talking together. A few stars clustered above the bend of the Canal seemed to shift and waver ever so slightly through a gathering mist, like the smoke of blowing candles.
+
+===Chinese===
+
+电车自然停了，几个人影匆匆赶路，偶尔有一辆马车顺着朝河的方向飞跑下去。
+“好了，咱们算是脱开身了，”博亨松了口气说，“说老实话我不遗憾。法国那种地方我不在乎，那儿分得出哪儿是前面哪儿是后面，这种事可真磨人的神经。我看不过是局部闹闹。咱们到了阿斯托利亚，准会发现他们个个若无其事，还纳闷咱们干吗大惊小怪。”
+这时一个我们俩都认识的英国商人加入了我们，是个上了年纪的胖子，一辈子住在俄国。我惊讶地发现他吓得不轻。我一向知道他是个心平气和、自负愚蠢的家伙，特别贪恋俄国太太们。这门嗜好，他身为单身汉，尽可充分受用。可此刻，那个红光满面、粗俗自信的商人不见了，只剩一条脸色发白、浑身发抖的海蜇。
+“我说，二位，”他一把抓住我的胳膊问，“你们上哪儿去？”
+“我们去阿斯托利亚，”我答。
+“带我一块儿去吧。我不怕，一点不怕——只是我不想一个人待着。1905年那回我在场。那回我可受够了。他们在哪儿开枪——你们知道吗？”
+“到处都开，”博亨说，心里很得意，“马上就要打到这儿来了。”
+“天哪！你真这么想？太可怕了——这帮家伙——一旦放开手脚，什么事都干得出来。……我记得1905年那回。……老天爷！咱们最好上哪儿去？这儿太暴露了，是不是？”
+“哪儿都暴露，”博亨说，“我疑心咱们几个明早还能不能活着。”
+“老天爷！不会吧！他们干吗要动我们？”
+“嗐，有钱呗，这一类。再说咱们是英国人。英国人他们要一扫而光。”
+“哦，我不算真英国人。我母亲是俄国人。我可以给他们看证件。……”
+博亨笑了。“我是逗你玩的，沃切特（Watchett），”他说，“咱们够安全的。瞧，一个人影也没有！”我们此刻已到莫伊卡河的街角，四下里绝对安静。两个女人一个男人站在桥上说话。运河拐弯处的上空，几颗星聚在一处，仿佛透过渐渐聚拢的薄雾微微晃动，像吹蜡烛时冒出的烟。
+
+===Original===
+
+“It seems all right,” said the merchant, sniffing the air suspiciously as though he expected to smell blood. We turned towards the Morskaia. One of the women detached herself from the group and came to us.
+“Don’t go down the Morskaia,” she said, whispering, as though some hostile figure were leaning over her shoulder. “They’re firing round the Telephone Exchange.” Even as she spoke I heard the sharp clatter of the machine-gun break out again, but now very close, and with an intimate note as though it were the same gun that I had heard before, which had been tracking me down round the town.
+“Do you hear that?” said the merchant.
+“Come on,” said Bohun. “We’ll go down the Moika. That seems safe enough!”
+How strangely in the flick of a bullet the town had changed! Yesterday every street had been friendly, obvious, and open; they were now no longer streets, but secret blind avenues with strange trees, fantastic doors, shuttered windows, a grinning moon, malicious stars, and snow that lay there simply to prevent every sound. It was a town truly beleaguered as towns are in dreams. The uncanny awe with which I moved across the bridge was increased when the man with the women turned towards me, and I saw that he was﻿—or seemed to be﻿—that same grave bearded peasant whom I had seen by the river, whom Henry had seen in the Cathedral, who remained with one, as passing strangers sometimes do, like a symbol or a message or a threat.
+He stood, with the Nevski behind him, calm and grave, and even it seemed a little amused, watching me as I crossed. I said to Bohun, “Did you ever see that fellow before?”
+Bohun turned and looked.
+“No,” he said.
+“Don’t you remember? The man that first day in the Kazan?”
+“They’re all alike,” Bohun said. “One can’t tell.﻿ ﻿…”
+“Oh, come on,” said the merchant. “Let’s get to the Astoria.”
+We started down the Moika, past that faded picture-shop where there are always large moth-eaten canvases of cornfields under the moon and Russian weddings and Italian lakes. We had got very nearly to the little street with the wooden hoardings when the merchant gripped my arm.
+“What’s that?” he gulped. The silence now was intense. We could not hear the machine-gun nor any shouting. The world was like a picture smoking under a moon now red and hard.
+
+===Chinese===
+
+“看来没事，”商人说着，疑神疑鬼地嗅着空气，仿佛指望嗅出血腥味来。我们朝莫尔斯卡亚街拐过去。那伙人里一个女人离开众人，朝我们走来。
+“别走莫尔斯卡亚街，”她说，声音压得低低的，好像有个敌人正俯在她肩头。“电话局那一带在开枪。”她话音未落，我就听见机关枪又尖锐地哒哒起来，这回近得很，那声调熟稔亲切，仿佛就是我方才听见的那一挺，一路跟踪着我绕遍全城。
+“听见了吗？”商人说。
+“走，”博亨说，“咱们沿莫伊卡河走。那条道总够安全了吧！”
+一颗子弹的工夫，这座城变得多么奇怪！昨天每条街都亲切、明白、敞亮；如今它们不再是街，而成了一条条秘密的、盲目的巷子，长着怪树，开着奇幻的门，窗户上了板，月亮呲着牙，星星含着恶意，雪躺在那里专为吞掉一切声响。这是一座真正被围困的城，像梦里被围困的城一样。我走过桥时那种莫名的敬畏，在桥头那男人转过脸来时更重了——他就是，或者说像是，我在河边见过的、亨利在大教堂里见过的那个严肃的胡子农民，他跟着人，像过路的陌生人有时会的那样，留驻在人心头，像一个象征，一封信，或一个威胁。
+他站在那里，背后是涅瓦大街，平静、严肃，甚至似乎有几分觉得好笑，望着我走过去。我对博亨说：“你从前见过这家伙吗？”
+博亨回头看了看。
+“没有，”他说。
+“不记得了？头一天在喀山大教堂里的那个人？”
+“他们长得都一个样，”博亨说，“认不出的。……”
+“哦，走吧，”商人说，“快到阿斯托利亚去吧。”
+我们顺着莫伊卡河往下走，经过那家褪了色的画店，那里永远挂着几幅虫蛀的大画：月光下的麦田、俄国婚礼、意大利的湖。我们差不多走到那条围着木头板墙的小街，商人一把攥住我的胳膊。
+“那是什么？”他倒吸一口气。此刻静极了。机关枪听不见了，喊声也听不见了。世界像一幅画，在一轮如今又红又硬的月亮底下冒着烟。
+
+===Original===
+
+Against the wall of the street two women were huddled, one on her knees, her head pressed against the thighs of the other, who stood stretched as though crucified, her arms out, staring on to the Canal. Beside a little kiosk, on the space exactly in front of the side street, lay a man on his face. His bowler-hat had rolled towards the kiosk; his arms were stretched out so that he looked oddly like the shadow of the woman against the wall.
+Instead of one hand there was a pool of blood. The other hand with all the fingers stretched was yellow against the snow.
+As we came up a bullet from the Morskaia struck the kiosk.
+The woman, not moving from the wall, said, “They’ve shot my husband﻿ ﻿… he did nothing.”
+The other woman, on her knees, only cried without ceasing.
+The merchant said, “I’m going back﻿—to the Europe,” and he turned and ran.
+“What’s down that street?” I said to the woman, as though I expected her to say “Hobgoblins.” Bohun said, “This is rather beastly.﻿ ﻿… We ought to move that fellow out of that. He may be alive still.”
+And how silly such a sentence when only yesterday, just here, there was the beggar who sold bootlaces, and just there, where the man lay, an old muddled *isvostchick* asleep on his box!
+We moved forward, and instantly it was as though I were in the middle of a vast desert quite alone with all the hosts of heaven aiming at me malicious darts. As I bent down my back was so broad that it stretched across Petrograd, and my feet were tiny like frogs.
+We pulled at the man. His head rolled and his face turned over, and the mouth was full of snow. It was so still that I whispered, whether to Bohun or myself, “God, I wish somebody would shout!” Then I heard the wood of the kiosk crack, ever so slightly, like an opening door, and panic flooded me as I had never known it do during all my time at the Front.
+“I’ve no strength,” I said to Bohun.
+“Pull for God’s sake!” he answered. We dragged the body a little way; my hand clutched the thigh, which was hard and cold under the stuff of his clothing. His head rolled round, and his eyes now were covered with snow. We dragged him, and he bumped grotesquely. We had him under the wall, near the two women, and the blood welled out and dripped in a spreading pool at the women’s feet.
+“Now,” said Bohun, “we’ve got to run for it.”
+
+===Chinese===
+
+街的墙根蜷着两个女人，一个跪着，头抵在另一个的大腿上；那一个直挺挺站着，像被钉上十字架，两臂张开，直勾勾望着运河。一座小小的售货亭旁，正对着横街的那块空地上，俯卧着一个男人。他的圆顶礼帽滚到了售货亭边；两臂伸直摊开，那样子出奇地像墙上那个女人的影子。
+一只手没有了，原处是一摊血。另一只手五指张开，贴在雪上，蜡黄蜡黄。
+我们走近时，一颗从莫尔斯卡亚街飞来的子弹打在售货亭上。
+那靠墙的女人一动不动，说：“他们打死了我的丈夫……他什么也没做。”
+跪着的那个女人只是哭个不停。
+商人说：“我回……回欧罗巴饭店去，”说着一转身跑了。
+“那条街上有什么？”我对那女人说，倒好像指望她答一句“妖怪”。博亨说：“这情景真够呛。……咱们该把那家伙挪开。他说不定还活着。”
+这话显得多么荒唐——就在昨天，就在这儿，还有卖鞋带的小贩，就在那人躺着的地方，还有一个糊涂的老马车夫蜷在车座上打盹！
+我们往前挪，霎时间我仿佛立在一片浩瀚的荒漠正中，孤身一人，天上的千军万马都朝我瞄准放恶毒的箭。我一弯腰，我的背竟宽得横跨整个彼得格勒，而我的两只脚小得像青蛙。
+我们拉那个人。他的头滚了滚，脸翻过来，嘴里塞满了雪。四下静极了，我低声说——不知是对博亨还是对自己——“上帝，真盼有人喊一嗓子！”接着我听见售货亭的木头咔的一响，轻轻的，像一扇门开了一条缝，恐慌一下子漫过我，我在前线那些日子从来没这样过。
+“我没了力气，”我对博亨说。
+“看在上帝份上拉呀！”他答。我们把尸体拖了一小段；我的手攥住那人的大腿，隔着裤料又硬又凉。他的头滚过去，眼睛蒙上了雪。我们拖着他，他的身体怪模怪样地一下一下磕碰着。把他弄到墙根，挨着那两个女人，血涌出来，滴成越摊越大的一摊，淌到女人们脚边。
+“好了，”博亨说，“咱们得跑了。”
+
+===Original===
+
+“Do you know,” said I, as though I were making a sudden discovery, “I don’t think I can.” I leaned back against the wall and looked at the pool of blood near the kiosk where the man had been.
+“Oh, but you’ve got to,” said Bohun, who seemed to feel no fear. “We can’t stay here all night.”
+“No, I know,” I answered. “But the trouble is﻿—I’m not myself.” And I was not. That *was* the trouble. I was not John Durward at all. Some stranger was here with a new heart, poor shrivelled limbs, an enormous nose, a hot mouth with no eyes at all. This stranger had usurped my clothes and he refused to move. He was tied to the wall and he would not obey me.
+Bohun looked at me. “I say, Durward, come on, it’s only a step. We must get to the Astoria.”
+But the picture of the Astoria did not stir me. I should have seen Nina and Vera waiting there, and that should have at once determined me. So it would have been had I been myself. This other man was there.﻿ ﻿… Nina and Vera meant nothing to him at all. But I could not explain that to Bohun. “I can’t go﻿ ﻿…” I saw Bohun’s eyes﻿—I was dreadfully ashamed. “You go on﻿ ﻿…” I muttered. I wanted to tell him that I did not think that I could endure to feel again that awful expansion of my back and the turning my feet into toads.
+“Of course I can’t leave you,” he said.
+And suddenly I sprang back into my own clothes again. I flung the charlatan out and he flumped off into air.
+“Come on,” I said, and I ran. No bullets whizzed past us. I was ashamed of running, and we walked quite quietly over the rest of the open space.
+“Funny thing,” I said, “I was damned frightened for a moment.”
+“It’s the silence and the houses,” said Bohun.
+Strangely enough I remember nothing between that moment and our arrival at the Astoria. We must have skirted the Canal, keeping in the shadow of the wall, then crossed the Saint Isaac’s Square. The next thing I can recall is our standing, rather breathless, in the hall of the Astoria, and the first persons I saw there were Vera and Nina, together at the bottom of the staircase, saying nothing, waiting.
+In front of them was a motley crowd of Russian officers all talking and gesticulating together. I came nearer to Vera and at once I said to myself, “Lawrence is here somewhere.” She was standing, her head up, watching the doors, her eyes glowed with anticipation, her lips were a little parted.
+
+===Chinese===
+
+“你知道吗，”我说，好像忽然有了新发现，“我怕是跑不动了。”我往后一靠，靠在墙上，望着售货亭旁那人躺过的地方的一摊血。
+“嗐，可你必须跑，”博亨说，他好像不知道怕，“咱们不能在这儿站一夜。”
+“是，我知道，”我答，“可麻烦的是——我不像我自已了。”我确实不像。麻烦就在这儿。我根本不是约翰·杜沃德（John Durward）了。这里站着一个陌生人，揣着一颗新的心，可怜的枯瘦的四肢，一只大鼻子，一张滚烫的嘴，压根儿没有眼睛。这陌生人篡夺了我的衣裳，拒绝挪动。他被拴在墙上，不听我使唤。
+博亨望着我。“我说，杜沃德（Durward），走吧，就一步路。我们必须到阿斯托利亚去。”
+可阿斯托利亚这幅图景打动不了我。我本该看见妮娜和薇拉在那里等着，那本该立刻给我下了决心。要是我还是我自己，就会那样。可站在这儿的是另一个人。……妮娜和薇拉对他毫无意义。这话我又没法对博亨讲。“我走不了了……”我看见博亨的眼睛——我羞愧难当。“你先走……”我咕哝道。我想告诉他，我自觉再受不住一回脊背那张开、两脚变成蟾蜍的可怕滋味了。
+“我当然不能丢下你，”他说。
+忽然间我一纵身，又跳回了自己的躯壳。我把那骗子整个扔出去，噗的一声化作了空气。
+“走，”我说着就跑。没有子弹从我们身边呼啸而过。我一边跑一边臊得慌，剩下那段开阔地我们是安安静静走过去的。
+“怪事，”我说，“刚才那阵子我怕得要死。”
+“是这安静，还有这些房子，”博亨说。
+说来奇怪，从那一刻到我们抵达阿斯托利亚，中间的事我一点也不记得了。我们一定是沿着运河、贴着墙根的影子走的，然后穿过了圣以撒广场。我记得的下一件事，是我们气喘吁吁地站在阿斯托利亚的大厅里，我在那里最先看见的两个人是薇拉和妮娜，并肩站在楼梯脚下，一言不发，等着。
+她们前面是一群五颜六色的俄国军官，都在一齐说话、打手势。我朝薇拉走近，立刻对自己说：“劳伦斯就在这附近什么地方。”她站着，昂着头，盯着门口，眼睛闪着期待的光，嘴唇微微张开。
+
+===Original===
+
+She never moved at all, but was so vital that the rest of the people seemed dolls beside her. As we came towards them Nina turned round and spoke to someone, and I saw that it was Semyonov who stood at the bottom of the staircase, his thick legs apart, stroking his beard with his hand.
+We came forward and Nina began at once﻿—
+“Durdles﻿—tell us! What’s happened?”
+“I don’t know,” I answered. The lights after the dark and the snow bewildered me, and the noise and excitement of the Russian officers were deafening.
+Nina went on, her face lit. “Can’t you tell us anything? We haven’t heard a word. We came just in an ordinary way about four o’clock. There wasn’t a sound, and then, just as we were sitting down to tea, they all came bursting in, saying that all the officers were being murdered, and that Protopopoff was killed, and that﻿—”
+“That’s true anyway,” said a young Russian officer, turning round to us excitedly. “I had it from a friend of mine who was passing just as they stuck him in the stomach. He saw it all; they dragged him out of his house and stuck him in the stomach﻿—”
+“They say the Czar’s been shot,” said another officer, a fat, red-faced man with very bright red trousers, “and that Rodziancko’s formed a government﻿ ﻿…”
+I heard on every side such words as “People﻿—Rodziancko﻿—Protopopoff﻿—Freedom,” and the officer telling his tale again. “And they stuck him in the stomach just as he was passing his house﻿ ﻿…”
+Through all this tale Vera never moved. I saw, to my surprise, that Lawrence was there now, standing near her but never speaking. Semyonov stood on the stairs watching.
+Suddenly I saw that she wanted me.
+“Ivan Andreievitch,” she said, “will you do something for me?” She spoke very low, and her eyes did not look at me, but beyond us all out to the door.
+“Certainly,” I said.
+“Will you keep Alexei Petrovitch here? Mr. Lawrence and Mr. Bohun can see us home. I don’t want him to come with us. Will you ask him to wait and speak to you?”
+I went up to him. “Semyonov,” I said, “I want a word with you, if I may﻿—”
+“Certainly,” he said, with that irritating smile of his, as though he knew exactly of what I was thinking.
+We moved up the dark stairs. As we went I heard Vera’s clear, calm voice:
+“Will you see us home, Mr. Lawrence?﻿ ﻿… I think it’s quite safe to go now.”
+We stopped on the first floor under the electric light.
+
+===Chinese===
+
+她一动也不动，却那么富于生气，旁边的人都成了木头人。我们朝她们走去时，妮娜回过头对什么人说话，我看清那是谢苗诺夫，他站在楼梯脚下，两条粗腿叉开，一只手捋着胡子。
+我们走上前，妮娜立刻开口——
+“杜杜（Durdles）——快告诉我们！出什么事了？”
+“我不知道，”我答。灯火在黑暗和雪之后照得我发晕，俄国军官们的喧嚷震耳欲聋。
+妮娜接着说，满脸放光：“你就一点也告诉不了我们？我们一个字也没听到。我们四点钟平平静静地来的，一点动静也没有，随后刚坐下吃茶，人们就一窝蜂涌进来，说军官们全被杀了，普罗托波波夫被杀了，还说——”
+“那一条反正不假，”一个年轻的俄国军官激动地转过身来对我们说，“我从一个朋友那儿听来的，他正好路过，他们朝他肚子上捅刀子的那一刻他都看见了，全看见了；他们把他从家里拖出来，朝他肚子上捅了一刀——”
+“他们说沙皇被枪毙了，”另一个军官说，是个红脸膛的胖子，穿一条鲜红鲜红的马裤，“说罗坚柯（Rodziancko）已经组了政府。……”
+我四面听到的不外乎“人民——罗坚柯——普罗托波波夫——自由”，还有那个军官把他的故事又讲一遍。“就打他路过自家门口，他们朝他肚子上捅了一刀。……”
+这个故事讲的全过程中，薇拉一动不动。我惊讶地看见，劳伦斯此刻也在那里，站在她近旁，却一言不发。谢苗诺夫立在楼梯上看着。
+忽然我看出来她有求于我。
+“伊万·安德烈耶维奇，”她说，“你肯替我做件事吗？”她说得极低，眼睛不看我，越过我们大家，直望着门口。
+“当然肯，”我说。
+“你把阿列克谢·彼得罗维奇留在这儿好不好？劳伦斯先生和博亨先生可以送我们回家。我不要他同我们一起走。你请他等一等，同你说说话好不好？”
+我走到他跟前。“谢苗诺夫，”我说，“我想同你说句话，要是可以的话——”
+“当然可以，”他说，脸上带着他那副气人的微笑，仿佛我心里想什么他一清二楚。
+我们走上幽暗的楼梯。走的时候我听见薇拉清朗平静的声音：
+“劳伦斯先生，你送送我们好吗？……我想现在回去很安全了。”
+我们在二楼电灯底下停住。
+
+===Original===
+
+There were two easy-chairs there, with a dusty palm behind them. We sat down.
+“You haven’t really got anything to say to me,” he began.
+“Oh yes, I have,” I said.
+“No﻿ ﻿… You simply suggested conversation because Vera asked you to do so.”
+“I suggested a conversation,” I answered, “because I had something of some seriousness to tell you.”
+“Well, she needn’t have been afraid,” he went on. “I wasn’t going home with them. I want to stop and watch these ridiculous people a little longer.﻿ ﻿… What had you got to say, my philosophical, optimistic friend?”
+He looked quite his old self, sitting stockily in the chair, his strong thighs pressing against the cane as though they’d burst it, his thick square beard more wiry than ever, and his lips red and shining. He seemed to have regained his old self-possession and confidence.
+“What I wanted to say,” I began, “is that I’m going to tell you once more to leave Markovitch alone. I know the other day﻿—that alone﻿—”
+“Oh *that*!” he brushed it aside impatiently. “There are bigger things than that just now, Durward. You lack, as I have always said, two very essential things, a sense of humour and a sense of proportion. And you pretend to know Russia whilst you are without those two admirable gifts!
+“However, let us forget personalities.﻿ ﻿… There are better things here!”
+As he spoke two young Russian officers came tumbling up the stairs. They were talking excitedly, not listening to one another, red in the face and tripping over their swords. They went up to the next floor, their voices very shrill.
+“So much for your sentimental Russia,” said Semyonov. He spoke very quietly. “How I shall love to see these fools all toppled over, and then the fools who toppled them toppled in their turn.
+“Durward, you’re a fool too, but you’re English, and at least you’ve got a conscience. I tell you, you’ll see in these next months such cowardice, such selfishness, such meanness, such ignorance as the world has never known﻿—and all in the name of Freedom! Why, they’re chattering about freedom already downstairs as hard as they can go!”
+“As usual, Semyonov,” I answered hotly, “you believe in the good of no one. If there’s really a Revolution coming, which I still doubt, it may lead to the noblest liberation.”
+“Oh, you’re an ass!” he interrupted quietly. “Nobility and the human race!
+
+===Chinese===
+
+那里摆着两把安乐椅，椅后一盆蒙尘的棕榈。我们坐下。
+“你其实没什么话要同我讲，”他先开口。
+“哦，有的，”我说。
+“没有……你不过是薇拉叫你这样，你才敷衍着找话。”
+“我找话，”我答道，“是因为我有一件正经事要告诉你。”
+“嗐，她大可不必害怕，”他接着说，“我本就不打算同她们一道回去。我想留下，再看看这帮可笑的人。……”
+“你要说什么，我这位哲学的、乐观的朋友？”
+他看上去完全是老样子了，敦敦实实坐在椅子里，两条粗壮的大腿抵着藤椅帮，像要把它撑破，方方的厚胡子比往常更硬挺，嘴唇红而发亮。他仿佛恢复了往日的镇定与自信。
+“我要说的是，”我开始，“我要再劝你一次：别去招马尔科维奇。我知道那天——单是那一件事——”
+“嗐，那个！”他不耐烦地把它挥开，“如今有比那更大的事呢，杜沃德。正如我一向说的，你缺两样顶要紧的东西：幽默感和分寸感。你连这两样可敬的天赋都没有，还假装懂俄国！”
+“不过，咱们不谈私事。……这里有更好的看头！”
+他说话间，两个年轻的俄国军官连滚带爬地奔上楼来，激动地各自嚷嚷，谁也不听谁的，脸涨得通红，佩刀绊着腿。他们上了更上一层楼，嗓门尖利得很。
+“你那感伤的俄国，不过如此，”谢苗诺夫说。他说得很平静。“看这帮蠢货统统栽跟头，再看栽了他们跟头的那些蠢货轮到自己栽跟头，我该多爱看啊。”
+“杜沃德，你也是个蠢货，可你是英国人，至少你还有良心。我告诉你，往后这几个月，你会见到世上从未见过的怯懦、自私、卑鄙、无知——而且全都打着自由的旗号！瞧，楼下这帮人这会儿不是正拼命大谈自由么！”
+“跟往常一样，谢苗诺夫，”我气愤地答，“你不信任何人有好处。就算真的要来一场革命——我仍旧怀疑——它也可能引出一场最高贵的解放。”
+“嗐，你是个蠢驴！”他平静地打断我，“高贵，还有人类！”
+
+===Original===
+
+I tell you, Ivan Andreievitch of the noble character, that the human race is rotten; that it is composed of selfishness, vice, and meanness; that it is hypocritical beyond the bounds of hypocrisy, and that of all mean cowardly nations on this earth the Russian nation is the meanest and most cowardly!﻿ ﻿… That fine talk of ours that you English slobber over!﻿—a mere excuse for idleness, and you’ll know it before another year is through. I despise mankind with a contempt that every day’s fresh experience only the more justifies. Only once have I found someone who had a great soul, and she, too, if I had secured her, might have disappointed me.﻿ ﻿… No, my time is coming. I shall see at last my fellow-men in their true colours, and I shall even perhaps help them to display them. My worthy Markovitch, for example﻿—”
+“What about Markovitch?” I asked sharply.
+He got up, smiling. He put his hand on my shoulder.
+“He shall be driven by ghosts,” he answered, and turned off to the stairs.
+He looked back for a moment. “The funny thing is, I like you, Durward,” he said.
+
+===Chinese===
+
+我告诉你，品格高贵的伊万·安德烈耶维奇：人类这个种族是腐烂的；它由自私、堕落和卑鄙组成；它虚伪得越出了虚伪的界限；而天下一切卑鄙怯懦的民族里，俄国民族最卑鄙、最怯懦！……我们那一套高论，你们英国人淌着口水赞美的那一套！——不过是懒惰的借口罢了，不出一年你就会明白。我蔑视人类，这份蔑视，每 天新鲜的经历都只会给它添新的凭据。我只发现过一个有伟大灵魂的人，而她，倘若当年我得到了她，说不定也会叫我失望。……不，我的时辰快到了。我终于要看见我的同胞现出本色，说不定还能帮他们把本色亮出来。比方说，我那位可敬的马尔科维奇——”
+“马尔科维奇怎么？”我厉声问。
+他站起来，微笑着，把手搭在我肩上。
+“我要叫鬼魂来赶他，”他答完，转身朝楼梯走去。
+他回头望了片刻。“有趣的是，我还挺喜欢你，杜沃德，”他说。
 
 ### X / 十
 ===Original===
@@ -2750,203 +5391,14 @@ He was so cold that his teeth were chattering, and he crept back from his window
 “我也饿。”
 他冷得牙齿打战，从窗前爬开，爬进他那间小屋最深最深的角落，蜷在地板上，瞪着，瞪着，可什么也没看见。
 
-### XV / 十五
+## Part / 第三部 马尔科维奇与谢苗诺夫
 ===Original===
 
-This is obviously the place for the story, based, of course, on the very modest and slender account given me by the hero of it, of young Bohun’s knightly adventure. In its inception the whole affair is still mysterious to me. Looking back from this distance of time I see that he was engaged on one knightly adventure after another﻿—first Vera, then Markovitch, lastly Nina. The first I caught at the very beginning, the second I may be said to have inspired, but to the third I was completely blind. I was blind, I suppose, because, in the first place, Nina had, from the beginning, laughed at Bohun, and in the second, she had been entirely occupied with Lawrence.
-Bohun’s knight-errantry came upon her with, I am sure, as great a shock of surprise as it did upon me. And yet, when you come to think of it, it was the most natural thing. They were the only two of our party who had any claim to real youth, and they were still so young that they could believe in one ideal after another as quick as you can catch goldfish in a bowl of water. Bohun would, of course, have indignantly denied that he was out to help anybody, but that, nevertheless, was the direction in which his character led him; and once Russia had stripped from him that thin coat of self-satisfaction, he had nothing to do but mount his white charger and enter the tournament.
-I’ve no idea when he first thought of Nina. He did not, of course, like her at the beginning, and I doubt whether she caused him any real concern, too, until her flight to Grogoff. That shocked him terribly. He confessed as much to me. She had always been so happy and easy about life. Nothing was serious to her. I remember once telling her she ought to take the war more deeply. I was a bit of a prig about it, I suppose. At any rate she thought me one.﻿ ﻿… And then to go off to a fellow like Grogoff!
-He thought of it the more seriously when he saw the agony Vera was in. She did not ask him to help her, and so he did nothing; but he watched her efforts, the letters that she wrote, the eagerness with which she ravished the post, her fruitless visits to Grogoff’s flat, her dejected misery over her failure. He began himself to form plans, not, I am convinced, from any especial affection for Nina, but simply because he had the soul of a knight, although, thank God, he didn’t know it.
+III Markovitch and Semyonov
 
 ===Chinese===
 
-这里显然该讲一讲小博亨的骑士奇遇了——当然，依据的只是那位主人公提供的一点点简简单单的说法。这件事的起头，我至今觉得神秘。隔着这段岁月回头看，我看出他是在一桩接一桩地干骑士的奇遇——先是薇拉，再是马尔科维奇，末了是妮娜。头一件我一开始就撞上了，第二件可以说有我一份怂恿，可第三件我全然失明。我失明，我想，一来是因为妮娜从一开头就笑话博亨，二来她整个心思都在劳伦斯身上。
-博亨的游侠精神落到她身上，给她的惊愕，我敢说同给我的不相上下。然而细想起来，那又是再自然不过的事。我们这一伙里，只有他们两个还当得起真正的年轻，而他们又都还年轻到可以一个理想接一个理想地信，快得像从一盆水里捞金鱼。博亨当然会愤愤否认他是出去救什么人的，可他的性子偏偏把他往那条路上引；而俄国一旦从他身上剥掉了那层薄薄的自满外衣，他就只剩一件事可做：跨上他的白马，进场比武。
-他头一回想起妮娜是什么时候，我毫无所知。起初他当然不喜欢她，而且在她投奔格罗戈夫那件事之前，我怕她也真没叫他操过什么心。那件事狠狠吓着了他。他对我承认过。她一向那么快活，对生活那么轻松。什么都不当真。我记得有一回劝她该把战争看得深些，说得有点道学，她怕是也把我当了个道学先生。……可她竟跟了格罗戈夫那样的人跑了！
-看见薇拉的煎熬，他把这事想得更重了。她没有求他帮忙，他也就没动；可他看着她的种种奔走，她写的信，她拆信时那种急切，她去格罗戈夫公寓的徒劳往返，她失败后的垂头丧气。他自己开始盘算起办法来——我深信，不是出于对妮娜有什么特别的情意，只因为他有一副骑士的灵魂，虽然，感谢上帝，他自己并不知道。
-
-===Original===
-
-I expect, too, that he was pretty dissatisfied with his knight-errantries. His impassioned devotion to Vera had led to nothing at all, his enthusiasm for Russia had led to a most unsatisfactory Revolution, and his fatherly protection of Markovitch had inspired apparently nothing more fruitful than distrust. I would like to emphasise that it was in no way from any desire to interfere in other people’s affairs that young Bohun undertook these Quests. He had none of my own meddlesome quality. He had, I think, very little curiosity and no psychological self-satisfaction, but he had a kind heart, an adventurous spirit, and a hatred for the wrong and injustice which seemed just now to be creeping about the world; but all this, again thank God, was entirely subconscious. He knew nothing whatever about himself.
-The thought of Nina worried him more and more. After he went to bed at night, he would hear her laugh and see her mocking smile and listen to her shrill imitations of his own absurdities. She had been the one happy person amongst them all, and now﻿—! Well, he had seen enough of Boris Grogoff to know what sort of fellow he was. He came at last to the conclusion that, after a week or two she would be “sick to death of it,” and longing to get away, but then “her pride would keep her at it. She’d got a devil of a lot of pride.” He waited, then, for a while, and hoped, I suppose, that some of Vera’s appeals would succeed. They did not; and then it struck him that Vera was the very last person to whom Nina would yield﻿—just because she wanted to yield to her most, which was pretty subtle of him and very near the truth.
-No one else seemed to be making any very active efforts, and at last he decided that he must do something himself. He discovered Grogoff’s address, went to the Gagarinskaya and looked up at the flat, hung about a bit in the hope of seeing Nina. Then he did see her at Rozanov’s party, and this, although he said nothing to me about it at the time, had a tremendous effect on him. He thought she looked “awful.” All the joy had gone from her; she was years older, miserable, and defiant. He didn’t speak to her, but from that night he made up his mind. Rozanov’s party may be said to have been really the turning-point of his life.
-
-===Chinese===
-
-我还料想，他对自己那些游侠事业也相当不满意。他对薇拉的一片痴心一无所成，他对俄国的热忱换来一场很不叫人满意的革命，他对马尔科维奇的父兄式的保护，收获显然不出一个“疑”字。我要强调，小博亨担负这些远征，绝不是出于插手旁人闲事的瘾。他没有我那副好管闲事的素质。我想，他好奇心很少，也没有那种心理上的自得，可他有一副好心肠，一股爱冒险的劲，还有一股对奸邪不公的恨——这些那时节仿佛正在世界各处爬；而这一切，又得感谢上帝，全然在潜意识里。他对自己一无所知。
-妮娜的影子越来越叫他放心不下。夜里上了床，他会听见她的笑，看见她讥诮的笑，听见她尖着嗓子学他自己的荒唐样。她原是他们中间唯一快活的人，如今——！哼，格罗戈夫是什么货色，他见得够多了。他终于得出结论：过上一两个星期，她就会“腻死它了”，一心想逃；可那时“她的傲气会把她钉在那儿。她的傲气多得要命”。于是他等了一阵，我猜还指望薇拉的几番恳求能成。都没成；随后他忽然悟到，薇拉恰恰是妮娜最不肯屈服的人——正因为妮娜最想屈服的就是她。这一层想得很细，也很接近真相。
-别人似乎谁也没有什么积极的动作，末了他断定必须自己动手。他探到了格罗戈夫的住址，去加加林斯卡亚抬头望那套公寓，在附近遛了一阵，盼着能瞥见妮娜。后来他果真在罗扎诺夫家的晚会上见到了她，这件事他当时对我只字未提，对他却影响至巨。他觉得她那样子“糟透了”。快乐全从她身上走了；她老了好几岁，凄凄惶惶，又倔强着。他没同她说话，可从那晚起他打定了主意。可以说，罗扎诺夫家的晚会真是他一生的转折点。
-
-===Original===
-
-It was the night that he came out of his shell, grew up, faced the world﻿—and it was the night that he discovered that he cared about Nina.
-The vision of her poor little tired face, her “rather dirty white dress,” her “grown-up” hair, her timidity and her loneliness, never left him for a moment. All the time that I thought he was occupied only with the problem of Markovitch and Semyonov, he was much more deeply occupied with Nina. So unnaturally secretive can young men be!
-At last he decided on a plan. He chose the Monday, the day of the Bourse meeting, because he fancied that Grogoff would be present at that and he might therefore catch Nina alone, and because he and his fellow-propagandists would be expected also at the meeting and he would therefore be free of his office earlier on that afternoon. He had no idea at all how he would get into the flat, but he thought that fortune would be certain to favour him. He always thought that.
-Well, fortune did. He left the office and arrived in the Gagarinskaya about half-past five in the evening. He walked about a little, and then saw a bearded tall fellow drive up in an *isvostchick*. He recognised this man as Lenin, the soul of the anti-Government party, and a man who was afterwards to figure very prominently in Russia’s politics. This fellow argued very hotly with the *isvostchick* about his fare, then vanished through the double doors. Bohun followed him. Outside Grogoff’s flat Lenin waited and rang the bell. Bohun waited on the floor below; then, when he heard the door open, he noiselessly slipped up the stairs, and, as Lenin entered, followed behind him whilst the old servant’s back was turned helping Lenin with his coat. He found, as he had hoped, a crowd of cloaks and a *shuba* hanging beside the door in the dark corner of the wall. He crept behind these. He heard Lenin say to the servant that, after all, he would not take off his coat, as he was leaving again immediately. Then directly afterwards Grogoff came into the hall.
-That was the moment of crisis. Did Grogoff go to the rack for his coat and all was over; a very unpleasant scene must follow﻿—a ludicrous expulsion, a fling or two at the amiable habits of thieving and deceit on the part of the British nation, and any hope of seeing Nina ruined perhaps forever. Worst of all, the ignominy of it!
-
-===Chinese===
-
-那是他从壳里钻出来的夜，是长大成人、直面世界的夜——也是他发现自己心里有妮娜的夜。
-她那张可怜的小倦脸，她那身“顶脏的白裙子”，她那“大人式的”头发，她的胆怯和孤单，一刻也不曾离开他。我原以为他心里只装着马尔科维奇和谢苗诺夫那个难题，其实装得更深的是妮娜。年轻人的心事，竟可以藏得这样深！
-末了他定下了计划。他挑了星期一，交易所集会的那天，一则他料想格罗戈夫会在场，他兴许能撞见妮娜独自在家，二则那天下午他和他的宣传同僚们也该去赴会，办公处能早点脱身。怎么进那套公寓，他一点主意也没有，可他想命运必定帮他。他一向那么想。
-嗬，命运真帮了。他离开办公处，傍晚五点半光景到了加加林斯卡亚。他遛了一小会儿，看见一个留胡子的高个子坐马车来了。他认出此人是列宁，反政府党的灵魂，一个日后在俄国政治里举足轻重的人物。这家伙同马车夫激烈地争了一阵车钱，随后没进双重门里去了。博亨跟上他。在格罗戈夫公寓门外，列宁等着摁铃。博亨在下一层等着；随后听见门开，他悄没声地遛上楼梯，趁老仆人转身帮列宁脱大衣的当儿，跟着列宁一道进了门。他如愿在门旁墙角的暗处发现了一堆外套和一件皮大衣挂着。他钻到它们后面。他听见列宁对仆人说，他到底不脱大衣了，因为马上还要走。紧跟着格罗戈夫进了门厅。
-这就是关头。格罗戈夫要是走到衣架前拿大衣，一切都完：接下来必是一场很不体面的戏——一次可笑的驱逐，几句骂英国民族偷鸡摸狗的痛快话，见妮娜的指望也许永远断了。最糟的是那份丢人！
-
-===Original===
-
-No young man likes to be discovered hidden behind a coatrack, however honest his original intentions!
-His heart beat to suffocation as he peeped between the coats.﻿ ﻿… Grogoff was already wearing his own overcoat. It was, thank God, too warm an evening for a *shuba*. The men shook hands, and Grogoff saying something rather deferentially about the meeting, Lenin, in short, brusque tones, put him immediately in his place. Then they went out together, the door closed behind them, and the flat was as silent as an aquarium. He waited for a while, and then, hearing nothing, crept into the hall. Perhaps Nina was out. If the old servant saw him she would think him a burglar and would certainly scream. He pushed back the door in front of him, stepped forward, and almost stepped upon Nina!
-She gave a little cry, not seeing whom it was. She was looking very untidy, her hair loose down her back, and a rough apron over her dress. She looked ill, and there were heavy black lines under her eyes as though she had not slept for weeks.
-Then she saw who it was and, in spite of herself, smiled.
-“Genry!” she exclaimed.
-“Yes,” he said in a whisper, closing the door very softly behind him. “Look here, don’t scream or do anything foolish. I don’t want that old woman to catch me.”
-He has no very clear memory of the conversation that followed. She stood with her back to the wall, staring at him, and every now and again taking up a corner of her pinafore and biting it. He remembered that action of hers especially as being absurdly childish. But the overwhelming impression that he had of her was of her terror﻿—terror of everything and of everybody, of everybody apparently except himself. (She told him afterwards that he was the only person in the world who could have rescued her just then because she simply couldn’t be frightened of someone at whom she’d laughed so often.) She was terrified, of course, of Grogoff﻿—she couldn’t mention his name without trembling﻿—but she was terrified also of the old servant, of the flat, of the room, of the clock, of every sound or hint of a sound that there was in the world. She to be so frightened! She of whom he would have said that she was equal to anyone or anything! What she must have been through during those weeks to have brought her to this!﻿ ﻿… But she told him very little.
-
-===Chinese===
-
-再端正的小伙子也不喜欢被人发现藏在衣架后头，哪怕他初衷百般端正！
-他从大衣缝里张望，心跳得透不过气来。……格罗戈夫已经穿着自己的大衣了。感谢上帝，那晚天暖，用不着皮大衣。两人握手，格罗戈夫就集会的事恭恭敬敬说了句什么，列宁三言两语、粗声粗气，立刻把他压回原位。随后两人一同出去，门在他们身后关上，公寓静得像一座水族馆。他等了一阵，毫无动静，便遛进门厅。妮娜也许出去了。老仆婆要是看见他，会当他强盗，准会尖叫。他推开面前的门，跨步进去，几乎踩在妮娜身上！
-她尖叫了一声，没看清来的是谁。她样子很邋遢，头发披散在背上，裙子外头罩一条粗布围裙。她气色不好，眼睛下面两道浓重的黑影，仿佛几个星期没睡了。
-随后她看清是谁，禁不住笑了。
-“亨里！”她喊。
-“是，”他压着嗓子说，随手轻轻把门掩上，“听我说，别叫，别干傻事。我不想叫那老太婆撞见。”
-接下来的谈话，他记得不很清楚。她背贴着墙站着，瞪着他，时不时掀起围裙一角咬着。他特别记得她这个动作，孩子气得可笑。可她给他压倒一切的印象是恐惧——对一切、对所有人的恐惧，显然唯独除了他。（她后来告诉他，他是世上唯一那时救得了她的人，因为对一个被她笑话过那么多次的人，她实在害怕不起来。）她当然怕格罗戈夫——提他的名字她都要抖——可她也怕那老仆婆，怕这套公寓，怕那间屋，怕那口钟，怕世上每一种声音、每一丝声息。她竟会这样怕！她，他本会说谁、什么都不怕的那一个！这几个星期她必是经了什么，才落到这般田地！……可她对他讲得很少。
-
-===Original===
-
-He urged her at once that she must come away with him, there and then, just as she was. She simply shook her head at that. “No﻿ ﻿… No﻿ ﻿… No﻿ ﻿…” she kept repeating. “You don’t understand.”
-“I do understand,” he answered, always whispering, and with one ear on the door lest the old woman should hear and come in. “We’ve got very little time,” he said. “Grogoff will never let you go if he’s here. I know why you don’t come back﻿—you think we’ll all look down on you for having gone. But that’s nonsense. We are all simply miserable without you.”
-But she simply continued to repeat “No﻿ ﻿… No﻿ ﻿…” Then, as he urged her still further, she begged him to go away. She said that he simply didn’t know what Grogoff would do if he returned and found him, and although he’d gone to a meeting he might return at any moment. Then, as though to urge upon him Grogoff’s ferocity, in little hoarse whispers she let him see some of the things that during these weeks she’d endured. He’d beaten her, thrown things at her, kept her awake hour after hour at night making her sing to him﻿ ﻿… and, of course, worst things, things far, far worse that she would never tell to anybody, not even to Vera! Poor Nina, she had indeed been punished for her innocent impetuosities. She was broken in body and soul; she had faced reality at last and been beaten by it. She suddenly turned away from him, buried her head in her arm, as a tiny child does, and cried.﻿ ﻿…
-It was then that he discovered he loved her. He went to her, put his arm round her, kissed her, stroked her hair, whispering little consoling things to her. She suddenly collapsed, burying her head in his breast and watering his waistcoat with her tears.﻿ ﻿…
-After that he seemed to be able to do anything with her that he pleased. He whispered to her to go and get her hat, then her coat, then to hurry up and come along.﻿ ﻿… As he gave these last commands he heard the door open, turned and saw Masha, Grogoff’s old witch of a servant, facing him.
-The scene that followed must have had its ludicrous side. The old woman didn’t scream or make any kind of noise, she simply asked him what he was doing there; he answered that he was going out for a walk with the mistress of the house. She said that he should do nothing of the kind. He told her to stand away from the door. She refused to move.
-
-===Chinese===
-
-他立刻催她，说她必须马上同他走，就这个样子，说走就走。她只是摇头。“不……不……不……”她只是反复地说，“你不明白。”
-“我明白，”他答，一直压着嗓子，一只耳朵听着门口，怕那老太婆听见进来。“咱们时间很少，”他说，“格罗戈夫要是在家，绝不会放你走。我知道你为什么不回去——你以为我们大家都会因为你出走过而看轻你。那是胡说。没有你，我们一个个都苦透了。”
-可她只是一个劲儿“不……不……”他再催，她反过来求他走。说他根本不知道格罗戈夫要是回来撞见他，会干出什么；虽说他是去开会了，可随时会回来。随后，像是要叫他领教格罗戈夫的凶暴，她用嘶哑的低声一句一句，让他看了这几个星期她受的一些东西。他打过她，朝她摔东西，夜里一小时一小时不叫她睡，逼她唱歌给他听……还有，自然，更坏的，坏得多的那些，她永远不会告诉任何人，连薇拉也不告诉！可怜的妮娜，她那一场天真莽撞，报应实在够重了。她身心都垮了；她终于撞上了现实，被它打倒了。她忽然从他面前转过身去，把头埋进臂弯，像很小的孩子那样，哭了。……
-就在那时他发现他爱她。他走到她跟前，搂住她，亲她，抚她的头发，低声安慰她。她一下子垮了，把头埋进他胸口，眼泪把他的马甲都浸湿了。……
-打那以后，他仿佛要她怎样她就怎样了。他低声叫她去拿帽子，再拿大衣，再快点、跟上。……他正下这几道最后的命令，听见门响，一回头，看见玛莎，格罗戈夫那个老妖婆仆人，正对着他。
-接下来那一场面想必有它滑稽的一面。老太婆没有叫，也没出一点声，只问他在这儿干什么；他答说，他要同这家的女主人出去散散步。她说休想。他叫她从门口让开。她不动。
-
-===Original===
-
-He then rushed at her, caught her round the waist, and a most impossible struggle ensued up and down the middle of the room. He called to Nina to run, and had the satisfaction of seeing her dart through the door like a frightened hare. The old woman bit and scratched and kicked, making sounds all the time like a kettle just on the boil. Suddenly, when he thought that Nina had had time to get well away, he gave the old woman a very unceremonious push which sent her back against Grogoff’s chief cabinet, and he had the comfort to hear the whole of this crash to the ground as he closed the door behind him. Out in the street he found Nina, and soon afterwards an *isvostchick*. She crouched up close against him, staring in front of her, saying nothing, shivering and shivering.﻿ ﻿… As he felt her hot hand shake inside his, he vowed that he would never leave her again. I don’t believe that he ever will.
-So he took her home, and his Knight Errantry was justified at last.
-
-===Chinese===
-
-他随即朝她冲过去，拦腰抱住，屋当间立刻展开了一场绝无可能的扭打。他喊妮娜快跑，眼看她像受惊的野兔一样窜出门去，心满意足。老太婆又咬又抓又踹，嘴里一路响着水壶烧开的声音。估摸妮娜已经跑得够远了，他突然把老太婆非常失礼地一推，推得她倒撞在格罗戈夫的立柜上；他带上身后那扇门，舒舒服服听见那一柜子东西轰然塌地。到了街上他找到妮娜，不久又遇上了一辆马车。她紧紧偎着他，直望着前面，一句话不说，抖，只是抖。……他觉着她滚烫的手在自己手里发抖，发下誓愿：再也不离开她了。我不信他会离开。
-于是他把她送回了家，他的游侠事业到底有了个交代。
-
-### XVI / 十六
-===Original===
-
-These events had for a moment distracted my mind, but as soon as I was alone I felt the ever-increasing burden of my duty towards Markovitch.
-The sensation was absolutely dreamlike in its insistence on the one hand that I should take some kind of action, and its preventing me, on the other, from taking any action at all. I felt the strange inertia of the spectator in the nightmare, who sees the house tumbling about his head and cannot move. Besides, what action could I take? I couldn’t stand over Markovitch, forbid him to stir from the flat, or imprison Semyonov in his room, or warn the police﻿ ﻿… besides, there were now no police. Moreover, Vera and Bohun and the others were surely capable of watching Markovitch. Nevertheless something in my heart insisted that it was I who was to figure in this.﻿ ﻿… Through the dusk of the streets, in the pale ghostly shadows that prelude the coming of the white nights, I seemed to see three pursuing figures, Semyonov, Markovitch, and myself. I was pursuing, and yet held.
-I went back to my flat, but all that night I could not sleep. Already the first music of the May Day processions could be heard, distant trumpets and drums, before I sank into uneasy, bewildered slumber.
-I dreamt then dreams so fantastic and irresolute that I cannot now disentangle them. I remember that I was standing beside the banks of the Neva. The river was rising, flinging on its course in the great tempestuous way that it always has during the first days of its release from the ice. The sky grew darker﻿—the water rose. I sought refuge in the top gallery of a church with light green domes, and from here I watched the flood, first as it covered the quays, tumbling in cascades of glittering water over the high parapet, trickling in little lines and pools, then rising into sheeted levels, then billowing in waves against the walls of the house, flooding the doors and the windows, until so far as the eye could reach there were only high towers remaining above its grasp. I do not know what happened to my security, and saw at length the waters stretch from sky to sky, one dark, tossing ocean.
-The sun rose, a dead yellow; slowly the waters sank again, islands appeared, stretches of mud and waste. Heaving their huge bodies out of the ocean, vast monsters crawled through the mud, scaled and horned, lying like logs beneath the dead sun.
-
-===Chinese===
-
-这些事一时岔开了我的心，可我一独自一人，就又觉出我对马尔科维奇的那份责任，分量越来越沉。
-那感觉绝对像梦：一头逼着我采取某种行动，一头又叫我什么行动也采取不了。我体会到噩梦里看客的那种奇怪的惰性：眼见房子塌到自己头上，却动弹不得。再说，我能采取什么行动？我不能守在马尔科维奇身边，不许他迈出公寓一步；不能把谢苗诺夫锁进他的房间；也不能报警……再说，如今连警察也没有了。何况，薇拉、博亨和其余人 surely 有本事看住马尔科维奇。然而我心里有什么硬坚持着，这回登场的必将是我。……透过街上的暮色，透过白夜将至之前那苍白的、鬼影般的微光，我仿佛看见三个追赶的人影：谢苗诺夫、马尔科维奇，还有我。我在追赶，却又被拽住。
-我回到自己的寓所，可那一夜怎么也睡不着。五一游行队伍最初的乐声已经听得见了，遥远的号角和鼓，然后我才沉进不安的、恍惚的睡眠。
-随后我做的梦那么奇幻、那么无定，如今理不清了。我记得我站在涅瓦河岸。河水在涨，用它开冻头几天惯有的那种狂放的大气势翻腾。天越来越黑——水越涨越高。我逃进一座淡绿色圆顶的教堂的高层回廊，从这里看洪水，先看它淹过河堤，成瀑的发亮的水翻过高高的石栏，一线线一摊摊地淌；随后涨成整片的平镜；随后一浪一浪拍着房子的墙，灌进门和窗，直到目力所及，只剩高塔还露在它抓不到的地方。我的安稳怎么了我不知道，末了只见大水从天边接到天边，一片黑压压翻腾的海洋。
-太阳升起来，一种死黄色；水又慢慢退了，岛屿露出来，一片片泥滩和荒地。庞大的怪物从海洋里挺出巨大的身子，在泥里爬，披着鳞，长着角，像一根根木头躺在死太阳底下。
-
-===Original===
-
-The waters sank﻿—forests rose. The sun sank and there was black night, then a faint dawn, and in the early light of a lovely morning a man appeared standing on the beach, shading his eyes, gazing out to sea. I fancied that in that strong bearded figure I recognised my peasant, who had seemed to haunt my steps so often. Gravely he looked round him, then turned back into the forest.﻿ ﻿…
-Was my dream thus? Frankly I do not know﻿—too neat an allegory to be true, perhaps﻿—and yet there was something of this in it. I know that I saw Boris, and the Rat, and Vera, and Semyonov, and Markovitch, appearing, vanishing, reappearing, and that I was strongly conscious that the submerged and ruined world did not *touch* them, and was only a background to their own individual activities.﻿ ﻿… I know that Markovitch seemed to come to me again and cry, “Be patient﻿ ﻿… be patient.﻿ ﻿… Have faith﻿ ﻿… be faithful!”
-I know that I woke struggling to keep him with me, crying out that he was not to leave me, that that way was danger.﻿ ﻿… I woke to find my room flooded with sunshine, and my old woman looking at me with disapproval.
-“Wake up, Barin,” she was saying, “it’s three o’clock.”
-“Three o’clock?” I muttered, trying to pull myself together.
-“Three in the afternoon﻿ ﻿… I have some tea for you.”
-When I realised the time I had the sensation of the wildest panic. I jumped from my bed, pushing the old woman out of the room. I had betrayed my trust! I had betrayed my trust! I felt assured that some awful catastrophe had occurred, something that I might have prevented. When I was dressed, disregarding my housekeeper’s cries, I rushed out into the street. At my end of the Ekaterinsgofsky Canal I was stopped by great throngs of men and women returning homewards from the procession. They were marching, most of them, in ordered lines across the street, arm in arm, singing the “Marseillaise.”
-Very different from the procession a few weeks before. That had been dumb, cowed, bewildered. This was the movement of a people conscious of their freedom, sure of themselves, disdaining the world. Everywhere bands were playing, banners were glittering, and from the very heart of the soil, as it seemed, the “Marseillaise” was rising.
-Although the sun only shone at brief intervals, there was a sense of spring warmth in the air.
-
-===Chinese===
-
-水退了——森林起来了。太阳落了，一片漆黑的长夜，随后一线淡淡的黎明，在一个可爱的清晨的早光里，海滩上立起一个人，手搭凉棚，望着海出神。我恍惚在那强壮的、有胡子的身影里认出了我的那个农民，他仿佛老是缠着我的脚步。他庄严地四下看了看，随后转身回森林里去了。……
-我的梦是这样的吗？坦白说，我不知道——这个寓言太工整，兴许不是真的——可里面总有几分这个。我知道我看见了鲍里斯、“耗子”、薇拉、谢苗诺夫和马尔科维奇，出现了，隐没了，又出现；我还强烈地意识到，那个淹没了的、破败的世界根本没碰着他们，只是他们各自活动的背景。……我知道马尔科维奇仿佛又来到我面前，喊道：“要有耐心……要有耐心。……要有信……要忠！”
-我知道我惊醒了，挣扎着要留住他，喊着他别丢下我，那条路是危险。……醒来只见满屋阳光，我的老太婆正一脸不以为然地望着我。
-“醒醒，老爷，”她说着，“三点了。”
-“三点？”我咕哝着，想让自己清醒过来。
-“下午三点……我给您沏了茶。”
-一明白时辰，我一阵最狂乱的恐慌。我从床上跳起来，把老太婆推出屋去。我辜负了我的托付！我辜负了我的托付！我确信出了什么可怕的大祸，什么我本可以拦住的事。穿好衣裳，不顾管家婆的叫喊，我冲上街去。在叶卡捷琳戈夫运河我这头，我被游行归来的人群拦住了，男男女女，浩浩荡荡。他们大半排着整齐的横列过街，挽着胳膊，唱着《马赛曲》。
-同几个星期前那场游行何其不同。那一场是哑的、怯的、惶惶的。这一场是一个自觉自由的民族的步伐，自信，睥睨世界。四面八方乐队在奏，旗帜在闪，《马赛曲》仿佛从泥土的心脏里升起来。
-太阳虽然只断断续续地照，空气里已有一股春的暖意。
-
-===Original===
-
-For some time I could not cross the street, then I broke through and almost ran down the deserted stretch of the Canal. I arrived almost breathless at the door in the English Prospect. There I found Sacha watching the people and listening to the distant bands.
-“Sacha!” I cried, “is Alexei Petrovitch at home?”
-“No, Barin,” she answered, looking at me in some surprise. “He went out about a quarter of an hour ago.”
-“And Nicholas Markovitch?”
-“He went out just now.”
-“Did he tell you where he was going?”
-“No, Barin, but I heard Alexei Petrovitch tell him, an hour back, that he was going to Katerinhof.”
-I did not listen to more. I turned and went. Katerinhof was a park, ten minutes distant from my island; it was so called because there was there the wooden palace of Katherine the Great. She had once made it her place of summer residence, but it was now given over to the people and was, during the spring and summer, used by them as a kind of fair and pleasure-garden. The place had always been to me romantic and melancholy, with the old faded wooden palace, the deserted ponds, and the desolate trees. I had never been there in the summer. I don’t know with what idea I hurried there. I can only say that I had no choice but to go, and that I went as though I were still continuing my dream of the morning.
-Great numbers of people were hurrying there also. The road was thronged, and many of them sang as they went.
-Looking back now it has entirely a dreamlike colour. I stepped from the road under the trees, and was at once in a world of incredible fantasy. So far as the eye could see there were peasants; the air was filled with an indescribable din. As I stepped deeper into the shelter of the leafless trees the colour seemed, like fluttering banners, to mingle and spread and sway before my eyes. Near to me were the tub-thumpers now so common to us all in Petrograd﻿—men of the Grogoff kind stamping and shouting on their platforms, surrounded by open-mouthed soldiers and peasants.
-Here, too, were the quacks such as you might see at any fair in Europe﻿—quack dentists, quack medicine-men, men with ointments for healing sores, men with pills, and little bottles of bright liquid, and tricks for ruptures and broken legs and arms. A little way beyond them were the pedlars. Here were the wildest men in the world.
-
-===Chinese===
-
-有好一阵我过不了街，随后我冲开人群，沿着空荡荡的那段运河几乎跑起来。到英国大街那扇门时，我已经上气不接下气。我看见萨莎在门口看人群，听远处的乐队。
-“萨莎！”我喊，“阿列克谢·彼得罗维奇在家吗？”
-“不在，老爷，”她有些诧异地望着我说，“他一刻钟前出去了。”
-“那尼古拉斯·马尔科维奇呢？”
-“他刚刚出去。”
-“他说去哪儿了吗？”
-“没说，老爷，可我听见阿列克谢·彼得罗维奇一个钟头前对他说，他要去看卡捷琳霍夫。”
-我没再听下去，转身就走。卡捷琳霍夫是一座园子，离我的岛十分钟路；得这个名字，是因为那里有叶卡捷琳娜女皇的木宫殿。她一度拿它做夏宫，如今已交给人民，春夏两季被他们当集市和游乐园用。那地方在我眼里一向又罗曼蒂克又凄凉，旧木宫褪了色，池塘荒着，树木寂寞。我从没在夏天去过。我说不清自己急着去那里怀着什么念头，只能说，我别无选择，非去不可，而且我走去，仿佛还在续早晨那场梦。
-大批的人也正往那儿赶。路上挤满了人，许多一路唱着歌。
-如今回头看，那一切完全是一场梦的颜色。我一从大路跨进树下，立刻进了个奇幻得不可思议的世界。极目所望全是乡下人；空气里是一片没法形容的嘴闹。我朝光秃秃的树的荫庇里越走越深，那些颜色仿佛像飘动的旗，在我眼前搅和、铺展、摇荡。我近旁是那些鼓动家——如今我们彼得格勒人人都看惯了——格罗戈夫那一类家伙，在他们的台子上顿足喊叫，四周围着张大了嘴的士兵和农民。
-这里还有江湖郎中，欧洲随便哪个集市上都见得着的那种——拔牙的郎中，卖药的郎中，卖生肌膏的，卖丸药的，卖一小瓶一小瓶亮晶晶药水的，还有专治疝气和断手断腿的招数。再过去一点是小贩。这儿有全世界最无法无天的人。
-
-===Original===
-
-Tartars and Letts and Indians, Asiatics with long yellow faces, and strange fellows from Northern Russia. They had everything to sell, bright beads and looking-glasses and little lacquered trays, coloured boxes, red and green and yellow, lace and silk and cloths of every colour, purple and crimson and gold. From all these men there rose a deafening gabble.
-I pressed farther, although the crowd now around me was immense, and so I reached the heart of the fair. Here were enormous merry-go-rounds, and I had never seen such glittering things. They were from China, Japan, where you will. They were hung in shining, gleaming colours, covered with tinsel and silver, and, as they went tossing round, emitting from their hearts a wild barbaric wail that may have been, in some far Eastern city, the great song of all the lovers of the world for all I know, the colours flashed and wheeled and dazzled, and the light glittered from stem to stem of the brown silent trees. Here was the very soul of the East. Near me a Chinaman, squatting on his haunches, was showing before a gaping crowd the exploits of his trained mice, who walked up and down little crimson ladders, poked their trembling noses through holes of purple silk, and ran shivering down precipices of golden embroidery. Near to him two Japanese were catching swords in their mouths, and beyond them again a great number of Chinese were tumbling and wrestling, and near to them again some Japanese children did little tricks, catching coloured balls in wooden cups and turning somersaults.
-Around all these a vast mass of peasants pushed and struggled. Like children they watched and smiled and laughed, and always, like the flood of the dream, their numbers seemed to increase and increase.﻿ ﻿…
-The noise was deafening, but always above the merry-go-rounds and the cheap-jacks and the shrill screams of the Japanese and the cries of the pedlars I heard the chant of the “Marseillaise” carried on high through the brown leafless park. I was bewildered and dazzled by the noise and the light. I turned desperately, pushing with my hands as one does in a dream.
-Then I saw Markovitch and Semyonov.
-I had no doubt at all that the moment had at last arrived. It was as though I had seen it all somewhere before. Semyonov was standing a little apart leaning against a tree, watching with his sarcastic smile the movements of the crowd.
-
-===Chinese===
-
-鞑靼人、列特人、印度人，长着黄长脸的亚洲人，还有俄国北边来的怪家伙。他们什么都卖，亮珠子、小镜子、描漆小托盘，红的绿的黄的颜色盒子，各种颜色的花边、绸子和布，紫的、绯的、金的。所有这些人的嘴里升起一片震耳欲聋的聒噪。
-我接着往里挤，四围的人群已经无比庞大，就这样我挤到了集市的中心。这里有巨大的旋转木马，我从没见过那样闪闪发光的东西。它们来自中国、日本，哪儿随你说。它们挂着发亮的、闪彩的颜色，糊满金银箔，转起来时从心里发出一支野蛮的呼啸，兴许在哪座远东的城里，正是普天下恋人共唱的大歌，也说不定；那些颜色闪烁着、旋转着、炫人眼目，光从一株株棕色的无言的树身上溜到另一株。这里正是东方的魂灵。我旁边一个中国人蹲着，向围看的人群表演他驯鼠的绝技，老鼠在深红色的小梯子上爬上爬下，把哆哆嗦嗦的鼻子从紫绸的洞里探出来，顺着金绣的悬崖发抖地跑下去。他旁边两个日本人用嘴接剑，再过去一大群中国人在翻筋斗摔跤，他们旁边几个日本小孩耍小把戏，用木杯接彩球，翻跟头。
-这一切四周围着黑压压的一大批农民，推推搡搡。他们像孩子一样看着、微笑着、大笑着，而且总像梦里那洪水一样，人数仿佛越涨越多。……
-噪声震耳欲聋，可总是越过旋转木马、越过卖便宜货的小贩、越过日本人的尖叫和小贩的吆喝，我听见《马赛曲》的歌声高扬在棕色无叶的园子上空。噪声和光晃得我又乱又花。我拼命转身，像梦里那样用手推开人群。
-随后我看见了马尔科维奇和谢苗诺夫。
-我毫不怀疑，时刻终于到了。就仿佛这一切我从前在哪儿见过。谢苗诺夫略微站在一边，倚着一棵树，带着他讥诮的笑看着人群的动向。
-
-===Original===
-
-Markovitch was a little way off. I could see his eyes fixed absolutely on Semyonov. He did not move nor notice the people who jostled him. Semyonov made a movement with his hand as though he had suddenly come to some decision. He walked slowly away in the direction of the palace. Markovitch, keeping a considerable distance from him, followed. For a moment I was held by the crowd around me, and when at last I got free Semyonov had disappeared, and I could just see Markovitch turning the corner of the palace.
-I ran across the grass, trying to call out, but I could not hear my own voice. I turned the corner, and instantly I was in a strange place of peace. The old building with its wooden lattices and pillars stood melancholy guard over the dead pond on whose surface some fragments of ice still lay. There was no sun, only a heavy, oppressive air. All the noise was muffled as though a heavy door had swung to.
-They were standing quite close to me. Semyonov had turned and faced us both. I saw him smile, and his lips moved. A moment later I saw Markovitch fling his hand forward, and in the air the light on the revolver twinkled. I heard no sound, but I saw Semyonov raise his arm, as though in self-defence. His face, lifted strangely to the bare branches, was triumphant, and I heard quite clearly the words, like a cry of joy and welcome:
-“At last!﻿ ﻿… At last!”
-He tumbled forward on his face.
-I saw Markovitch turn the revolver on himself, and then heard a report, sharp and deafening, as though we had been in a small room. I saw Markovitch put his hand to his side, and his mouth, open as though in astonishment, was suddenly filled with blood. I ran to him, caught him in my arms; he turned on me a face full of puzzled wonder, I caught the word “Vera,” and he crumpled up against my heart.
-Even as I held him, I heard coming closer and closer the rough triumphant notes of the “Marseillaise.”
-
-===Chinese===
-
-马尔科维奇离他有一小截路。我看得出他的眼睛死死钉在谢苗诺夫身上。他一动不动，撞他的人也不觉。谢苗诺夫的手动了一下，仿佛忽然打定了什么主意。他朝宫殿的方向慢慢走去。马尔科维奇同他保持相当的距离，跟了上去。有一阵我被身边的人群缠住，等终于脱开身，谢苗诺夫已经不见了，我只来得及看见马尔科维奇转过宫殿的墙角。
-我跑过草地，想喊，可我听不见自己的声音。我转过墙角，霎时进了一片奇怪的安宁之地。那座旧建筑，带着木格子和木柱，忧郁地守着死寂的池塘，塘面还躺着几片残冰。没有太阳，只有一股沉闷压抑的空气。所有的噪声都闷住了，仿佛一扇厚门砰地关上。
-他们站得离我很近。谢苗诺夫已转过身来，面对我们两个。我看见他微笑，嘴唇动了动。片刻后，我看见马尔科维奇的手朝前挥出，空中，左轮枪上的一点光闪了闪。我没有听见枪声，只看见谢苗诺夫抬起手臂，像是在自卫。他的脸古怪地仰向光秃秃的枝桠，是得胜的脸，我还清清楚楚听见那句话，像一声欢喜的、迎迓的呼喊：
-“到底来了！……到底来了！”
-他脸朝下载倒。
-我看见马尔科维奇把左轮枪转过来对准自己，随后听见一声枪响，又尖又震，仿佛我们是在一间小屋里。我看见马尔科维奇把手按到腰上，他那因惊讶而张开的嘴，忽然涌满了血。我奔过去，把他抱进怀里；他朝我转过一张满是困惑惊奇的脸，我捕捉到“薇拉”两个字，随后他瘫软在我心头。
-就在我抱着他的时候，我听见《马赛曲》那粗犷得胜的调子，越走越近，越走越近。
+III 马尔科维奇与谢苗诺夫
 
 ### I / 一
 ===Original===
@@ -3425,213 +5877,6 @@ But, I had to go. There was nothing more just then to be done.
 “就这么定了。”
 “定不了，”我答，“不把她接回来，我们绝不肯罢休。”
 可我不得不走。当时已无可再为了。
-
-### IX / 九
-===Original===
-
-On the afternoon of Easter Monday I was reminded by Bohun of an engagement that I had made some weeks before to go that evening to a party at the house of a rich merchant, Rozanov by name. I have, I think, mentioned him earlier in this book. I cannot conceive why I had ever made the promise, and in the afternoon, meeting Bohun at Watkins’ bookshop in the Morskaia, I told him that I couldn’t go.
-“Oh, come along!” he said. “It’s your duty.”
-“Why my duty?”
-“They’re all talking as hard as they can about saving the world by turning the other cheek, and so on; and a few practical facts about Germany from you will do a world of good.”
-“Oh, your propaganda!” I said.
-“No, it isn’t my propaganda,” he answered. “It’s a matter of life and death to get these people to go on with the war, and every little helps.”
-“Well, I’ll come,” I said, shaking my head at the bookseller, who was anxious that I should buy the latest works of Mrs. Elinor Glyn and Miss Ethel Dell. I had in fact reflected that a short excursion into other worlds would be good for me. During these weeks I had been living in the very heart of the Markovitches, and it would be healthy to escape for a moment.
-But I was not to escape.
-I met Bohun at the top of the English Prospect, and we decided to walk. Rozanov lived in the street behind the Kazan Cathedral. I did not know very much about him except that he was a very wealthy merchant, who had made his money by selling cheap sweets to the peasant. He lived, I knew, an immoral and self-indulgent life, and his hobby was the quite indiscriminate collection of modern Russian paintings, his walls being plastered with innumerable works by Benois, Somoff, Dobeijinsky, Yakofflyeff, and Lançeray. He had also two Serovs, a fine Vrubel, and several Ryepins. He had also a fine private collection of indecent drawings.
-“I really don’t know what on earth we’re going to this man for,” I said discontentedly. “I was weak this afternoon.”
-“No, you weren’t,” said Bohun. “And I’ll tell you frankly that I’m jolly glad not to be having a meal at home tonight. Do you know, I don’t believe I can stick that flat much longer!”
-“Why, are things worse?” I asked.
-“It’s getting so jolly creepy,” Bohun said. “Everything goes on normally enough outwardly, but I suppose there’s been some tremendous row. Of course I don’t knew anything about that.
-
-===Chinese===
-
-复活节星期一下午，博亨提醒我，几个星期前我答应过当晚去参加一个富商罗扎诺夫家的晚会。我想我在本书前头提到过他。我当时怎么会应下这个约，实在想不明白；下午在莫尔斯卡亚沃特金斯书店碰见博亨，我告诉他我去不了。
-“哦，来吧！”他说，“这是你的义务。”
-“怎么是我的义务？”
-“他们都在拼命谈什么转过另一边脸烦好拯救世界，等等；你讲几句关于德国的实在话，大有好处。”
-“哦，你们的宣传！”我说。
-“不，不是我的宣传，”他答，“叫这些人把战争打下去，是生死攸关的事，一点一滴都有用。”
-“好吧，我去，”我说，一边朝书店老板摇头，他正热心叫我买埃莉诺·格琳太太和伊索尔·德尔小姐的最新作品。其实我心里也盘算过，到别的世界里走一遭，对我有好处。这几个星期我一直住在马尔科维奇家的心窝里，暂时逃开一下，于健康有益。
-可我没能逃开。
-我在英国大街顶头碰见博亨，我们决定步行去。罗扎诺夫住在喀山大教堂后面那条街上。他的底细我不大知道，只知道是个极富的商人，靠向农民卖廉价糖果发的家。我知道他过着不道德、放纵的日子，他的癖好是不分青红皂白地收藏现代俄国绘画，墙上糊满了贝努瓦、索莫夫、多别任斯基、雅科夫列夫、兰塞罗的无数作品。他还有两幅谢罗夫，一幅上好的弗鲁贝尔，好几幅列宾。他还藏有一批上好的不雅画。
-
-===Original===
-
-After what you told me the other night though, I seem to see everything twice its natural size.”
-“What do you mean?” I asked him.
-“You know when something queer’s going on inside a house you seem to notice the furniture of the rooms much more than you ordinarily do. I remember once a fellow’s piano making me quite sick whenever I looked at it. I didn’t know why; I don’t know why now, but the funny thing is that another man who knew him once said exactly the same thing to me about it. He felt it too. Of course we’re none of us quite normal just now. The whole town seems to be turning upside down. I’m always imagining there are animals in the canals; and don’t you notice what lots of queer fellows there are in the Nevski now, and Chinese and Japs﻿—all sorts of wild men. And last night I had a dream that all the lumps of ice in the Nevski turned into griffins and went marching through the Red Square eating everyone up on their way.﻿ ﻿…” Bohun laughed. “That’s because *I’d* eaten something of course﻿—too much *paskha* probably.
-“But, seriously, I came in this evening at five o’clock, and the first thing I noticed was that little red lacquer musical box of Semyonov’s. You know it. The one with a sportsman in a top hat and a horse and a dog on the lid. He brought it with some other little things when he moved in. It’s a jolly thing to look at, but it’s got two most irritating tunes. One’s like ‘The Blue Bells of Scotland.’ You said yourself the other day it would drive you mad if you heard it often. Well, there it was, jangling away in its self-sufficient wheezy voice. Semyonov was sitting in the armchair reading the newspaper, Markovitch was standing behind the chair with the strangest look on his face. Suddenly, just as I came in he bent down and I heard him say: ‘Won’t you stop the beastly thing?’ ‘Certainly,’ said Semyonov, and he went across in his heavy plodding kind of way and stopped it. I went off to my room and then, upon my word, five minutes after I heard it begin again, thin and reedy through the walls. But when I came back into the dining-room there was no one there. You can’t think how that tune irritated me, and I tried to stop it. I went up to it, but I couldn’t find the hinge or the key. So on it went, over and over again. Then there’s another thing.
-
-===Chinese===
-
-“我说，这日子过得发毛，”博亨说，“表面上一切都照常，可我看背后准出过大吵。当然，那件事我什么也不知道。不过，听了你前几天夜里告诉我的话，我看什么都比本来的大两号。”
-“这话怎么说？”我问他。
-“你知道，家里出了什么怪事，屋里的家什你留心得就比平常多。我记得有一回，一个家伙的钢琴，我一看见就恶心。不知为什么；现在也不明白，可怪的是，另一个认识他的人，后来对我说了一模一样的话。他也有那个感觉。当然，咱们眼下谁都不大正常。全城都像在翻个个儿。我老觉得运河里藏着牲口；你没注意到涅瓦大街上现在有多少怪人吗，还有中国人和日本人——各式各样的野人。昨夜我做了一个梦，梦见涅瓦河里所有的冰块都变成了狮身隼首兽，开过红场，一路把人全吃了。……”博亨笑了。“那自然是因为我吃坏了——八成是酸奶糕吃多了。
-“不过说正经的，今天傍晚五点我回家，头一件留意到的就是谢苗诺夫那个小红漆音乐盒。你知道的。盖上有一个戴大礼帽的猎人、一匹马、一条狗的那个。他搬来时连同几样小东西一起带来的。那玩意儿看着好玩，可它有两支顶气人的曲子。一支像《苏格兰的蓝铃花》。前几天你自己还说，常听要听疯的。好，它就在那儿，用它那自满的、喘气的嗓子叮叮咚咚响个不停。谢苗诺夫坐在安乐椅里看报，马尔科维奇站在椅子后头，脸上的神色再怪不过。就在我进门的时候，他忽然弯下腰，我听见他说：‘你能不能叫这该死的东西停停？’‘当然可以，’谢苗诺夫说，拖着他那沉重的步子走过去停了它。我回自己屋去了，说真的，五分钟后又听见它隔着墙响起来，细细的，像笛。可等我回到饭厅，一个人也没有。你想不到那曲子多叫我烦，我就想去停它。我走到跟前，可找不到铰链也找不到发条。于是它响啊，响啊，没完没了。还有一件事。
-
-===Original===
-
-Have you ever noticed how some chairs will creak in a room, just as though someone were sitting down or getting up? It always, in ordinary times, makes you jump, but when you’re strung up about something﻿—! There’s a chair in the Markovitches’ dining-room just like that. It creaks more like a human being than anything you ever heard, and tonight I could have sworn Semyonov got up out of it. It was just like his heavy slow movement. However, there wasn’t anyone there. Do you think all this silly?” he asked.
-“No, indeed I don’t,” I answered.
-“Then there’s a picture. You know that awful painting of a mid-Victorian ancestor of Vera’s﻿—a horrible old man with bushy eyebrows and a high, rather dirty-looking stock?”
-“Yes, I know it,” I said.
-“It’s one of those pictures with eyes that follow you all round the room. At least it has now. I usen’t to notice them. Now they stare at you as though they’d eat you, and I know that Markovitch feels them because he keeps looking up at the beastly thing. Then there’s﻿—But no, I’m not going to talk any more about it. It isn’t any good. One gets thinking of anything these days. One’s nerves are all on edge. And that flat’s too full of people anyway.”
-“Yes, it is,” I agreed.
-We arrived at Rozanov’s house, and went up in a very elegant heavily-gilt lift. Once in the flat we were enveloped in a cloud of men and women, tobacco smoke, and so many pictures that it was like tumbling into an art-dealer’s. Where there weren’t pictures there was gilt, and where there wasn’t gilt there was naked statuary, and where there wasn’t naked statuary there was Rozanov, very red and stout and smiling, gay in a tightly fitting black tail coat, white waistcoat and black trousers. Who all the people were I haven’t the least idea. There was a great many. A number of Jews and Jewesses, amiable, prosperous, and kindly, an artist or two, a novelist, a lady pianist, two or three actors. I noticed these. Then there was an old maid, a Mlle. Finisterre, famous in Petrograd society for her bitterness and acrimony, and in appearance an exact copy of Balzac’s Sophie Gamond.
-
-===Chinese===
-
-你留意过吗，有的椅子在屋里会自己嘎吱响，就像有人坐下或站起？平常时这总能吓你一跳，可你要是正为着什么事绷着神经——！马尔科维奇家饭厅里就有那么一把椅子。它响起来比什么都像人，今晚我几乎可以发誓是谢苗诺夫从那椅子上站了起来。那正是他那种沉重迟缓的动作。可那儿明明没有人。你看这些傻不傻？”他问。
-“不，一点也不傻，”我答。
-“还有一张画。你知道薇拉那张维多利亚中期的祖先像——一个可怕的老头，浓眉毛，高高的、脏兮似的领巾？”
-“是，我知道，”我说。
-“那是那种眼睛满屋追着人看的画。至少现在是了。我从前没留意。如今它瞪着你，恨不得吃了你，我知道马尔科维奇也有感觉，因为他老抬头看那玩意儿。还有——算了，不说了。没好处。这些日子人会疑神疑鬼。谁的神经都绷着。再说那套公寓人也太满了。”
-“是太满了，”我同意。
-我们到了罗扎诺夫家，坐一部很考究的重镀金电梯上去。一进门厅，我们便被一团男女、烟草的烟雾和数不清的画裹住了，像一跤跌进画商的铺子。没有画的地方有镀金，没有镀金的地方有裸体雕像，没有裸体雕像的地方就是罗扎诺夫，红红的、胖胖的、满脸堆笑，一身紧窄的黑燕尾服、白背心、黑裤子，喜气洋洋。这些人都是谁，我全然不知。人很多。有一批犹太男女，和气、富态、心肠好，一两位画家，一位小说家，一位女钢琴家，两三位演员。这些是我留意到的。还有一位老小姐，菲尼斯特尔小姐，彼得格勒交际场上出名的毒舌刻薄，相貌活脱是巴尔扎克笔下索菲·加蒙的翻版。
-
-===Original===
-
-I noticed several of those charming, quiet, wise women of whom Russia is so prodigal, a man or two whom I had met at different times, especially one officer, one of the finest, bravest, and truest men I have ever known; some of the inevitable giggling girls﻿—and then suddenly, standing quite alone, Nina!
-Her loneliness was the first thing that struck me. She stood back against the wall underneath the shining frames, looking about her with a nervous, timid smile. Her hair was piled up on top of her head in the old way that she used to do when she was trying to imitate Vera, and I don’t know why but that seemed to me a good omen, as though she were already on her way back to us. She was wearing a very simple white frock.
-In spite of her smile she looked unhappy, and I could see that during this last week experience had not been kind to her, because there was an air of shyness and uncertainty which had never been there before. I was just going over to speak to her when two of the giggling girls surrounded her and carried her off.
-I carried the little picture of her in my mind all through the noisy, strident meal that followed. I couldn’t see her from where I sat, nor did I once catch the tones of her voice, although I listened. Only a month ago there would have been no party at which Nina was present where her voice would not have risen above all others.
-No one watching us would have believed any stories about food shortage in Petrograd. I daresay at this very moment in Berlin they are having just such meals. Until the last echo of the last trump has died away in the fastnesses of the advancing mountains the rich will be getting from somewhere the things that they desire! I have no memory of what we had to eat that night, but I know that it was all very magnificent and noisy, kindhearted and generous and vulgar. A great deal of wine was drunk, and by the end of the meal everyone was talking as loudly as possible. I had for companion the beautiful Mlle. Finisterre. She had lived all her life in Petrograd, and she had a contempt for the citizens of that fine town worthy of Semyonov himself. Opposite us sat a stout, good-natured Jewess, who was very happily enjoying her food. She was certainly the most harmless being in creation, and was probably guilty of a thousand generosities and kindnesses in her private life. Nevertheless, Mlle.
-
-===Chinese===
-
-我留意到好几位那种俄国特别多产的可亲、安静、聪明的女人，一两个在不同场合见过的人，尤其是一位军官，我所认识的最优秀、最勇敢、最真诚的人之一；还有那少不了的咯咯笑的姑娘们——随后，忽然，独自站着的，妮娜！
-她的孤单是头一件打动我的。她退靠着墙，站在发亮的画框底下，带着紧张而胆怯的微笑四下张望。她的头发照老样子堆在头顶上，那是她从前学薇拉时梳的样式，不知怎么，在我看来这是个好兆头，仿佛她已经在回到我们这里的路上。她穿一条很素的白裙子。
-尽管笑着，她看上去不快活，我看得出这一星期经验没有善待她，因为她添了一层从前没有的羞怯和没把握。我正要过去同她说话，两个咯咯笑的姑娘围住她，把她拉走了。
-随后那顿嘈杂刺耳的饭，我自始至终心头都带着她这幅小像。从我坐的地方望不见她，也一次没捕捉到她的嗓音，虽然我竖着耳朵听。就在一个月前，只要有妮娜在的晚会，她的嗓音不压过所有人才怪。
-谁要是看着我们这桌，绝不会相信彼得格勒缺粮的传闻。我敢说此时此刻的柏林，人们正吃着同样的一席。哪怕最后的号角声已经在挺进的大山的堡垒里消尽了余音，阔人总会有地方弄到他们想要的东西！那晚吃了什么，我毫无记忆，只知道一切都丰盛而嘈杂，好心、慷慨而俗气。酒喝了很多，饭吃到后来人人都在放最大嗓门说话。同我并肩坐的是美丽的菲尼斯特尔小姐。她一辈子住在彼得格勒，对这座漂亮城的市民怀着一股不屑，直赶得上谢苗诺夫本人。我们对面坐着一个富态、好心的犹太太太，正快快活活地享受她的饭菜。她实在是天下最无害的生灵，私生活里怕是行过一千件善事。然而菲尼斯特尔
-
-===Original===
-
-Finisterre had for her a dark and sinister hatred, and the remarks that she made about her, in her bitter and piercing voice, must have reached their victim. She also abused her host very roundly, beginning to tell me in the fullest detail the history of an especially unpleasant scandal in which he had notoriously figured. I stopped her at last.
-“It seems to me,” I said, “that it would be better not to say these things about him while you’re eating his bread and salt.”
-She laughed shrilly, and tapped me on the arm with a bony finger.
-“Oh, you English!﻿ ﻿… always so moral and strict about the proprieties﻿ ﻿… and always so hypercritical too. Oh, you amuse me! I’m French, you see﻿—not Russian at all; these poor people see through nothing﻿—but we French!”
-After dinner there was a strange scene. We all moved into the long, over-decorated drawing-room. We sat about, admired the pictures (a beautiful one by Somoff I especially remember﻿—an autumn scene with eighteenth-century figures and colours so soft and deep that the effect was inexpressibly delicate and mysterious), talked and then fell into one of those Russian silences that haunt every Russian party. I call those silences “Russian,” because I know nothing like them in any other part of the world. It is as though the souls of the whole company suddenly vanished through the windows, leaving only the bodies and clothes. Everyone sits, eyes half closed, mouths shut, hands motionless, host and hostess, desperately abandoning every attempt at rescue, gaze about them in despair.
-The mood may easily last well into the morning, when the guests, still silent, will depart, assuring everybody that they have enjoyed themselves immensely, and really believing that they have; or it may happen that some remark will suddenly be made, and instantly back through the windows the souls will come, eagerly catching up their bodies again, and a babel will arise, deafening, baffling, stupefying. Or it may happen that a Russian will speak with sudden authority, almost like a prophet, and will continue for half an hour and more, pouring out his soul, and no one will dream of thinking it an improper exhibition.
-In fine, anything can happen at a Russian party. What happened on this occasion was this.
-
-===Chinese===
-
-小姐对她怀着一份阴毒的恨，用她那又尖又刻薄的嗓音议论她的话，一定句句传到了受难者的耳朵里。她还把男主人骂了个痛快，开始给我绘声绘色地讲一桩他名声在外的特别难听的丑闻。我最后拦住了她。
-“依我看，”我说，“吃着人家的面包和盐，最好别说人家这些话。”
-她尖声笑了，用一根瘦骨嶙峋的手指点点我的胳膊。
-“哦，你们英国人！……永远这样道德，这样讲究体统……也永远这样假正经。哦，你们真逗乐我！我是法国人，您瞧——根本不是俄国人；这些可怜人什么都看不透——可我们法国人！”
-饭后有一幕怪戏。我们全挪进那间长长的、过分雕琢的客厅。四散坐着，赏画（我记得特别清楚索莫夫的一幅美的——一幅秋景，人物是十八世纪的，颜色那么柔、那么深，效果说不出的精致而神秘），谈话，然后落进那种每个俄国晚会都躲不开的俄国式的沉默。我管那些沉默叫“俄国式”，因为世界别处我没见过类似的。就仿佛满座的灵魂忽然从窗子溜走了，只留下身体和衣裳。人人坐着，眼半闭，嘴合拢，手不动，主人和主妇孤注一掷地放弃了一切搭救的努力，绝望地四下张望。
-这阵情绪很容易一直拖到后半夜，客人们仍旧一言不发地散去，向人人保证他们过得快活极了，而且真心相信自己快活极了；也可能忽然有谁说出一句话，灵魂们立刻从窗子里涌回来，急急各自认领自己的身体，于是一片嘈杂升起，震耳欲聋，叫人发懵。也可能有个俄国人忽然带着近乎先知的口吻说起话来，一气讲上半个钟头，把灵魂倾倒出来，谁也不会觉得那是一失体面的当众表演。
-总之，俄国晚会上什么事都可能发生。这一晚发生的是这样一件事。
-
-===Original===
-
-The silence had lasted for some minutes, and I was wondering for how much longer I could endure it (I had one eye on Nina somewhere in the background, and the other on Bohun restlessly kicking his patent-leather shoes one against the other), when suddenly a quiet, ordinary little woman seated near me said:
-“The thing for Russia to do now is to abandon all resistance and so shame the world.” She was a mild, pleasant-looking woman, with the eyes of a very gentle cow, and spoke exactly as though she were still pursuing her own private thoughts. It was enough; the windows flew open, the souls came flooding in, and such a torrent of sound poured over the carpet that the naked statuary itself seemed to shiver at the threatened deluge. Everyone talked; everyone, even, shouted. Just as, during the last weeks, the streets had echoed to the words “Liberty,” “Democracy,” “Socialism,” “Brotherhood,” “Anti-annexation,” “Peace of the world,” so now the art gallery echoed. The very pictures shook in their frames.
-One old man in a white beard continued to cry, over and over again, “Firearms are not our weapons﻿ ﻿… bullets are not our weapons. It’s the Peace of God, the Peace of God that we need.”
-One lady (a handsome Jewess) jumped up from her chair, and standing before us all recited a kind of chant, of which I only caught sentences once, and again:
-“Russia must redeem the world from its sin﻿ ﻿… this slaughter must be slayed﻿ ﻿… Russia the Saviour of the world﻿ ﻿… this slaughter must be slayed.”
-I had for some time been watching Bohun. He had travelled a long journey since that original departure from England in December; but I was not sure whether he had travelled far enough to forget his English terror of making a fool of himself. Apparently he had.﻿ ﻿… He said, his voice shaking a little, blushing as he spoke:
-“What about Germany?”
-The lady in the middle of the floor turned upon him furiously:
-“Germany! Germany will learn her lesson from us. When we lay down our arms her people, too, will lay down theirs.”
-“Supposing she doesn’t?”
-The interest of the room was now centred on him, and everyone else was silent.
-“That is not our fault. We shall have made our example.”
-A little hum of applause followed this reply, and that irritated Bohun. He raised his voice:
-“Yes, and what about your allies, England and France, are you going to betray them?”
-
-===Chinese===
-
-沉默已持续了几分钟，我正掂量自己还能忍多久（我一只眼睛盯着坐在后排什么地方的妮娜，另一只盯着博亨，他正不安地拿两只漆皮鞋你碰我我碰你），忽然，坐在我近旁一个安静的、不起眼的小女人说：
-“俄国现在该做的，是放弃一切抵抗，叫全世界羞愧。”她是个温和、模样讨喜的女人，长着一双极温顺的母牛眼，说话的口气就像还在自顾自地想心事。这就够了；窗子全飞开了，灵魂们涌进来，一股声浪朝地毯上倾泻，连那些裸体雕像都在将至的洪水面前打了个寒噤。人人都说；人人都在喊。正像前几个星期，满街回响的是“自由”“民主”“社会主义”“博爱”“反兼并”“世界和平”，此刻这间画廊里回响的也是这些。画在框子里都发颤。
-一个白胡子老头一遍一遍地喊：“火器不是我们的武器……子弹不是我们的武器。我们要的是上帝的和平，上帝的和平。”
-一位太太（漂亮的犹太太太）从椅子上跳起来，站在我们大家面前，朗诵起一种颂歌，我只偶尔捕捉到几句：
-“俄国必须把世界从罪里赎回来……这场屠戮必须屠戮掉……俄国，世界的救主……这场屠戮必须屠戮掉。”
-我已注意了博亨一阵。打十二月离开英国那趟启程以来，他走了很长的路；可他走得够不够远、远到忘了英国人怕出丑的那份恐惧，我拿不准。看样子是忘了。……他开口了，嗓音有点抖，说着脸就红了：
-“那么德国呢？”
-站在屋当中的那位太太狂怒地转向他：
-“德国！德国会从我们这里学到她的教训。我们放下武器，她的人民也会放下他们的。”
-“要是她不放呢？”
-满屋的兴趣如今都聚在他身上，别人都静了。
-“那不是我们的过错。我们做出了我们的榜样。”
-这句话赢来一阵低低的喝彩，可它激恼了博亨。他提高了嗓门：
-“好，那你们的盟友呢，英国和法国，你们打算背叛他们吗？”
-
-===Original===
-
-Several voices took him up now. A man continued:
-“It is not betrayal. We are not betraying the proletariat of England and France. They are our friends. But the alliance with the French and English Capitalistic Governments was made not by us but by our own Capitalistic Government, which is now destroyed.”
-“Very well, then,” said Bohun. “But when the war began did you not﻿—all of you, not only your Government, but you people now sitting in this room﻿—did you not all beg and pray England to come in? During those days before England’s intervention, did you not threaten to call us cowards and traitors if we did not come in? *Pomnite?*”
-There was a storm of answers to this. I could not distinguish much of what it was. I was fixed by Mlle. Finisterre’s eagle eye, gleaming at the thought of the storm that was rising.
-“That’s not our affair.﻿ ﻿… That’s not our affair,” I heard voices crying. “We did support you. For years we supported you. We lost millions of men in your service.﻿ ﻿… Now this terrible slaughter must cease, and Russia show the way to peace.”
-Bohun’s moment then came upon him. He sprang to his feet, his face crimson, his body quivering; so desperate was his voice, so urgent his distress that the whole room was held.
-“What has happened to you all? Don’t you see, don’t you see what you are doing? What has come to you, you who were the most modest people in Europe and are now suddenly the most conceited? What do you hope to do by this surrender?
-“Do you know, in the first place, what you will do? You will deliver the peoples of three-quarters of the globe into hopeless slavery; you will lose, perhaps forever, the opportunity of democracy; you will establish the grossest kind of militarism for all time. Why do you think Germany is going to listen to you? What sign has she ever shown that she would? When have her people ever turned away or shown horror at any of the beastly things her rulers have been doing in this war?﻿ ﻿… What about your own Revolution? Do you believe in it? Do you treasure it? Do you want it to last? Do you suppose for a moment that, if you bow to Germany, she won’t instantly trample out your Revolution and give you hack your monarchy? How can she afford to have a revolutionary republic close to her own gates? What is she doing at this moment? Piling up armies with which to invade you, and conquer you, and lead you into slavery.
-
-===Chinese===
-
-好几个声音接了上来。一个男人接着说：
-“那不是背叛。我们不是背叛英法两国的无产阶级。他们是我们的朋友。可同法英资本主义政府的同盟，不是我们订的，是我们自己的资本主义政府订的，那个政府如今已经埋葬了。”
-“很好，”博亨说，“可战争一开始，你们不是——你们全体，不光是你们的政府，还有今夜坐在这屋里的人——不是都哀求、祷告英国参战吗？英国参战前那些日子，你们不是威胁说，我们不参战就要骂我们懦夫、骂我们叛徒吗？记得吗？”
-回答他的是一阵风暴。说了些什么，我大多分辨不出。菲尼斯特尔小姐的鹰眼把我钉住了，想到正在掀起的风暴，那眼闪闪发光。
-“那不关我们的事。……那不关我们的事，”我听见一些声音喊，“我们支援过你们。支援了你们好多年。我们为你们损了千百万条人命。……如今这场可怕的屠戮必须停止，由俄国来指一条和平的路。”
-随后博亨的时刻到了。他霍地站起，满脸绛红，浑身发抖；他的声音那样孤注一掷，他的激愤那样追人，满屋都被他攥住了。
-“你们都怎么了？你们看不见吗，看不见自己在干什么吗？你们出了什么事，欧洲最谦虚的人民，一变而成了最自负的？你们指望这场投降于成什么？
-“你们可知道，头一件，你们会干什么？你们会把全球四分之三的人民交进无望的奴役；你们会失掉，也许永远失掉，民主的机会；你们会给千秋万代立起最粗劣的军国主义。你们凭什么以为德国会听你们的？她哪一点表示过她会听？这一场战争里她的统治者干的那些兽行，她的人民几时转过脸去、几时露出过惊骇？……还有你们自己的革命呢？你们信它吗？你们珍惜它吗？你们要它长存吗？你们会不会有一刻以为，你们一旦向德国低头，她不会立刻踩灭你们的革命，把你们的君主制还给你们？一个紧挨她家门口的革命共和国，她怎么容得下？她此刻在干什么？在囤积大军，要侵略你们，征服你们，把你们领进奴役。
-
-===Original===
-
-What have you done so far by your Revolutionary orders? What have you done by relaxing discipline in the army? What good have you done to anyone or anything? Is anyone the happier? Isn’t there disorder everywhere﻿—aren’t all your works stopping and your industries failing? What about the eighty million peasants who have been liberated in the course of a night? Who’s going to lead them if you are not? This thing has happened by its own force, and you are sitting down under it, doing nothing. Why did it succeed? Simply because there was nothing to oppose it. Authority depended on the army, not on the Czar, and the army was the people. So it is with the other armies of the world. Do you think that the other armies couldn’t do just as you did if they wished. They could, in half an hour. They hate the war as much as you do, but they have also patriotism. They see that their country must be made strong first before other countries will listen to its ideas. But where is your patriotism? Has the word Russia been mentioned once by you since the Revolution? Never once.﻿ ﻿… ‘Democracy,’ ‘Brotherhood’﻿—but how are Democracy and Brotherhood to be secured unless other countries respect you.﻿ ﻿… Oh, I tell you it’s absurd!﻿ ﻿… It’s more than absurd, it’s wicked, it’s rotten.﻿ ﻿…”
-Poor boy, he was very near tears. He sat down suddenly, staring blankly in front of him, his hands clenched.
-Rozanov answered him, Rozanov flushed, his fat body swollen with food and drink, a little unsteady on his legs, and the light of the true mystic in his pig-like eyes. He came forward into the middle of the circle.
-“That’s perhaps true what you say,” he cried; “it’s very English, very honest, and, if you will forgive me, young man, very simple. You say that we Russians are conceited. No, we are not conceited, but we see farther than the rest of the world. Is that our curse? Perhaps it is, but equally, perhaps, we may save the world by it. Now look at me! Am I a fine man? No, I am not. Everyone knows I am not. No man could look at my face and say that I am a fine man. I have done disgraceful things all my life. All present know some of the things I have done, and there are some worse things which nobody knows save myself. Well, then.﻿ ﻿… Am I going to stop doing such things? Am I now, at fifty-five, about to become instantly a saint? Indeed not.
-
-===Chinese===
-
-你们的革命号令，到如今干成了什么？你们松了军队的纪律，干成了什么？你们对任何人、任何事有过什么好处？有谁更幸福了？到处不是乱了吗——你们的工程不是停了、工业不是垮了吗？那一夜之间被解放的八千万农民怎么办？你们不去带他们，谁去带？这件事是靠它自己的力量发生的，你们却坐在它底下，无所作为。它为什么成功？只因为没有什么可抵挡它。权威靠的是军队，不是沙皇，而军队就是人民。世界的其他军队也是这样。你们以为别国的军队要是愿意，干不出你们干的事？干得出，半个钟头就干得出。他们同你们一样恨这场战争，可他们还有爱国心。他们明白，自己的国家先得强起来，别国才会听它的道理。可你们的爱国心呢？革命以来，‘俄国’这个词你们提过一次吗？一次也没有。……‘民主’‘博爱’——可别的国家不敬重你们，民主和博爱拿什么保住？……哦，我告诉你们，这是荒唐！……不止荒唐，这是作恶，是腐烂。……”
-可怜的孩子，他几乎要落泪了。他猛地坐下，茫然瞪着前面，双手紧握。
-回答他的是罗扎诺夫，罗扎诺夫红着脸，胖身子叫酒饭撑得发涨，腿都有点站不稳，猪眼里亮着真信者的光。他走到圈子中央。
-“你说的兴许是实情，”他喊道，“很英国，很诚实，还有，恕我直言，年轻人，很简单。你说我们俄国人自负。不，我们不自负，只是我们比世上其余人看得远。这是我们的祸吗？也许是，可也一样，也许我们能靠它救世界。瞧瞧我！我是个好人吗？不，我不是。谁都知道我不是。谁看着我的脸，也说不出我是好人。我一辈子干的丢人事多了。在座各位知道我干的一些，还有些更糟的，只有我一个人知道。好。……那我往后就不干了吗？我如今五十五岁，转眼就成圣人了吗？才不呢。
-
-===Original===
-
-I shall continue to do the things that I have already done, and I shall drop into a beastly old age. I know it.
-“So, young man, I am a fair witness. You may trust me to speak the truth as I see it. I believe in Christ. I believe in the Christ-life, the Christ-soul. If I could, I would stop my beastliness and become Christlike. I have tried on several occasions, and failed, because I have no character. But does that mean that I do not believe in it when I see it? Not at all. I believe in it more than ever. And so with Russia﻿—you don’t see far enough, young man, neither you nor any of your countrymen. It is one of your greatest failings that you do not care for ideas. How is this war going to end? By the victory of Germany? Perhaps.﻿ ﻿… Perhaps even it may be that Russia by her weakness will help to that victory. But is that the end? No.﻿ ﻿… If Russia has an Idea and because of her faith in that Idea, she will sacrifice everything, will be buffeted on both cheeks, will be led into slavery, will deliver up her land and her people, will be mocked at by all the world﻿ ﻿… perhaps that is her destiny.﻿ ﻿… She will endure all that in order that her Idea may persist. And her Idea will persist. Are not the Germans and Austrians human like ourselves? Slowly, perhaps very slowly, they will say to themselves: ‘There is Russia who believes in the peace of the world, in the brotherhood of man, and she will sacrifice everything for it, she will go out, as Christ did, and be tortured and be crucified﻿—and then on the third day she will rise again.’ Is not that the history of every triumphant Idea?﻿ ﻿… You say that meanwhile Germany will triumph. Perhaps for a time she may, but our Idea will not die.
-“The further Germany goes, the deeper will that Idea penetrate into her heart. At the end she will die of it, and a new Germany will be born into a new world.﻿ ﻿… I tell you I am an evil man, but I believe in God and in the righteousness of God.”
-What do I remember after those words of Rozanov? It was like a voice speaking to me across a great gulf of waters﻿—but that voice was honest. I do not know what happened after his speech. I think there was a lot of talk. I cannot remember.
-Only just before I was going I was near Nina for a moment.
-She looked up at me just as she used to do.
-“Durdles﻿—is Vera all right?”
-“She’s miserable, Nina, because you’re not there.
-
-===Chinese===
-
-我要接着干我已经干的事，将来掉进一个龌龊的晚年。这我知道。
-“所以，年轻人，我是个可靠的见证。你们可以放心，我照我看见的说真话。我信基督。我信基督的生活、基督的灵魂。只要办得到，我愿意戒了我的龌龊，变得像基督。我试过好几回，都失败了，因为我没有品性。可这难道意味着，我看见它就不信它了吗？一点也不。我比先前更信它。俄国也是这样——你看得不够远，年轻人，你和你的同胞谁都一样。你们不在乎观念，这是你们最大的短处之一。这场战争会怎样收场？以德国的胜利收场？也许。……也许甚至俄国还会以她的软弱成全那场胜利。可那就是终局了吗？不。……倘若俄国有一个观念，倘若她出于对这个观念的信仰，肯牺牲一切，两边脸颊挨打，被领进奴役，交出她的土地和人民，被全世界嗤笑……也许那就是她的命运。……她忍受这一切，为的是她的观念能存续。而她的观念会存续。德国人、奥地利人难道不也是同我们一样的人？慢慢地，也许非常慢，他们会对自己说：‘俄国信世界的和平，信人类的博爱，她肯为它牺牲一切，她会像基督那样走出去，受苦，被钉上十字架——到第三天她要复活。’这不正是每一个得胜的观念的历史吗？……你们说，这期间德国要得胜。兴许有一时她会，可我们的观念不会死。
-“德国走得越远，这观念扎进她心里越深。到末了她要死于这个观念，一个新的德国将诞生进一个新的世界。……我告诉你，我是个恶人，可我信上帝，信上帝的公义。”
-罗扎诺夫这些话之后，我还记得什么？那像一个声音隔着大片的水向我说话——可那声音是诚实的。他讲完之后出了什么事，我不知道。大概是谈了很多。我记不得了。
-只记得临走前，有一小会儿我在妮娜身边。
-她抬起头望我，正像她从前的样子。
-“杜杜——薇拉好吗？”
-“她很苦，妮娜，因为你不在。
-
-===Original===
-
-Come back to us.”
-But she shook her head.
-“No, no, I can’t. Give her my﻿—” Then she stopped. “No, tell her nothing.”
-“Can I tell her you’re happy?” I asked.
-“Oh, I’m all right,” she answered roughly, turning away from me.
-
-===Chinese===
-
-回到我们这儿来吧。”
-可她摇了摇头。
-“不，不，我不能。替我向她问——”说到这儿她停住了。“不，什么也别告诉她。”
-“我能告诉她你快活吗？”我问。
-“哦，我挺好，”她粗声答，从我身边转过脸去。
 
 ### V / 五
 ===Original===
@@ -4148,6 +6393,213 @@ Vera said nothing to any of us. She got up slowly, looked about her for a moment
 薇拉对我们谁也没说话。她慢慢站起来，四下张望了一刻，仿佛叫灯光照花了眼，随后跟尼古拉斯去了。我转向谢苗诺夫。
 “你最好回你自己那儿去，”我说。
 “先不，谢谢，”他微笑着答。
+
+### IX / 九
+===Original===
+
+On the afternoon of Easter Monday I was reminded by Bohun of an engagement that I had made some weeks before to go that evening to a party at the house of a rich merchant, Rozanov by name. I have, I think, mentioned him earlier in this book. I cannot conceive why I had ever made the promise, and in the afternoon, meeting Bohun at Watkins’ bookshop in the Morskaia, I told him that I couldn’t go.
+“Oh, come along!” he said. “It’s your duty.”
+“Why my duty?”
+“They’re all talking as hard as they can about saving the world by turning the other cheek, and so on; and a few practical facts about Germany from you will do a world of good.”
+“Oh, your propaganda!” I said.
+“No, it isn’t my propaganda,” he answered. “It’s a matter of life and death to get these people to go on with the war, and every little helps.”
+“Well, I’ll come,” I said, shaking my head at the bookseller, who was anxious that I should buy the latest works of Mrs. Elinor Glyn and Miss Ethel Dell. I had in fact reflected that a short excursion into other worlds would be good for me. During these weeks I had been living in the very heart of the Markovitches, and it would be healthy to escape for a moment.
+But I was not to escape.
+I met Bohun at the top of the English Prospect, and we decided to walk. Rozanov lived in the street behind the Kazan Cathedral. I did not know very much about him except that he was a very wealthy merchant, who had made his money by selling cheap sweets to the peasant. He lived, I knew, an immoral and self-indulgent life, and his hobby was the quite indiscriminate collection of modern Russian paintings, his walls being plastered with innumerable works by Benois, Somoff, Dobeijinsky, Yakofflyeff, and Lançeray. He had also two Serovs, a fine Vrubel, and several Ryepins. He had also a fine private collection of indecent drawings.
+“I really don’t know what on earth we’re going to this man for,” I said discontentedly. “I was weak this afternoon.”
+“No, you weren’t,” said Bohun. “And I’ll tell you frankly that I’m jolly glad not to be having a meal at home tonight. Do you know, I don’t believe I can stick that flat much longer!”
+“Why, are things worse?” I asked.
+“It’s getting so jolly creepy,” Bohun said. “Everything goes on normally enough outwardly, but I suppose there’s been some tremendous row. Of course I don’t knew anything about that.
+
+===Chinese===
+
+复活节星期一下午，博亨提醒我，几个星期前我答应过当晚去参加一个富商罗扎诺夫家的晚会。我想我在本书前头提到过他。我当时怎么会应下这个约，实在想不明白；下午在莫尔斯卡亚沃特金斯书店碰见博亨，我告诉他我去不了。
+“哦，来吧！”他说，“这是你的义务。”
+“怎么是我的义务？”
+“他们都在拼命谈什么转过另一边脸烦好拯救世界，等等；你讲几句关于德国的实在话，大有好处。”
+“哦，你们的宣传！”我说。
+“不，不是我的宣传，”他答，“叫这些人把战争打下去，是生死攸关的事，一点一滴都有用。”
+“好吧，我去，”我说，一边朝书店老板摇头，他正热心叫我买埃莉诺·格琳太太和伊索尔·德尔小姐的最新作品。其实我心里也盘算过，到别的世界里走一遭，对我有好处。这几个星期我一直住在马尔科维奇家的心窝里，暂时逃开一下，于健康有益。
+可我没能逃开。
+我在英国大街顶头碰见博亨，我们决定步行去。罗扎诺夫住在喀山大教堂后面那条街上。他的底细我不大知道，只知道是个极富的商人，靠向农民卖廉价糖果发的家。我知道他过着不道德、放纵的日子，他的癖好是不分青红皂白地收藏现代俄国绘画，墙上糊满了贝努瓦、索莫夫、多别任斯基、雅科夫列夫、兰塞罗的无数作品。他还有两幅谢罗夫，一幅上好的弗鲁贝尔，好几幅列宾。他还藏有一批上好的不雅画。
+
+===Original===
+
+After what you told me the other night though, I seem to see everything twice its natural size.”
+“What do you mean?” I asked him.
+“You know when something queer’s going on inside a house you seem to notice the furniture of the rooms much more than you ordinarily do. I remember once a fellow’s piano making me quite sick whenever I looked at it. I didn’t know why; I don’t know why now, but the funny thing is that another man who knew him once said exactly the same thing to me about it. He felt it too. Of course we’re none of us quite normal just now. The whole town seems to be turning upside down. I’m always imagining there are animals in the canals; and don’t you notice what lots of queer fellows there are in the Nevski now, and Chinese and Japs﻿—all sorts of wild men. And last night I had a dream that all the lumps of ice in the Nevski turned into griffins and went marching through the Red Square eating everyone up on their way.﻿ ﻿…” Bohun laughed. “That’s because *I’d* eaten something of course﻿—too much *paskha* probably.
+“But, seriously, I came in this evening at five o’clock, and the first thing I noticed was that little red lacquer musical box of Semyonov’s. You know it. The one with a sportsman in a top hat and a horse and a dog on the lid. He brought it with some other little things when he moved in. It’s a jolly thing to look at, but it’s got two most irritating tunes. One’s like ‘The Blue Bells of Scotland.’ You said yourself the other day it would drive you mad if you heard it often. Well, there it was, jangling away in its self-sufficient wheezy voice. Semyonov was sitting in the armchair reading the newspaper, Markovitch was standing behind the chair with the strangest look on his face. Suddenly, just as I came in he bent down and I heard him say: ‘Won’t you stop the beastly thing?’ ‘Certainly,’ said Semyonov, and he went across in his heavy plodding kind of way and stopped it. I went off to my room and then, upon my word, five minutes after I heard it begin again, thin and reedy through the walls. But when I came back into the dining-room there was no one there. You can’t think how that tune irritated me, and I tried to stop it. I went up to it, but I couldn’t find the hinge or the key. So on it went, over and over again. Then there’s another thing.
+
+===Chinese===
+
+“我说，这日子过得发毛，”博亨说，“表面上一切都照常，可我看背后准出过大吵。当然，那件事我什么也不知道。不过，听了你前几天夜里告诉我的话，我看什么都比本来的大两号。”
+“这话怎么说？”我问他。
+“你知道，家里出了什么怪事，屋里的家什你留心得就比平常多。我记得有一回，一个家伙的钢琴，我一看见就恶心。不知为什么；现在也不明白，可怪的是，另一个认识他的人，后来对我说了一模一样的话。他也有那个感觉。当然，咱们眼下谁都不大正常。全城都像在翻个个儿。我老觉得运河里藏着牲口；你没注意到涅瓦大街上现在有多少怪人吗，还有中国人和日本人——各式各样的野人。昨夜我做了一个梦，梦见涅瓦河里所有的冰块都变成了狮身隼首兽，开过红场，一路把人全吃了。……”博亨笑了。“那自然是因为我吃坏了——八成是酸奶糕吃多了。
+“不过说正经的，今天傍晚五点我回家，头一件留意到的就是谢苗诺夫那个小红漆音乐盒。你知道的。盖上有一个戴大礼帽的猎人、一匹马、一条狗的那个。他搬来时连同几样小东西一起带来的。那玩意儿看着好玩，可它有两支顶气人的曲子。一支像《苏格兰的蓝铃花》。前几天你自己还说，常听要听疯的。好，它就在那儿，用它那自满的、喘气的嗓子叮叮咚咚响个不停。谢苗诺夫坐在安乐椅里看报，马尔科维奇站在椅子后头，脸上的神色再怪不过。就在我进门的时候，他忽然弯下腰，我听见他说：‘你能不能叫这该死的东西停停？’‘当然可以，’谢苗诺夫说，拖着他那沉重的步子走过去停了它。我回自己屋去了，说真的，五分钟后又听见它隔着墙响起来，细细的，像笛。可等我回到饭厅，一个人也没有。你想不到那曲子多叫我烦，我就想去停它。我走到跟前，可找不到铰链也找不到发条。于是它响啊，响啊，没完没了。还有一件事。
+
+===Original===
+
+Have you ever noticed how some chairs will creak in a room, just as though someone were sitting down or getting up? It always, in ordinary times, makes you jump, but when you’re strung up about something﻿—! There’s a chair in the Markovitches’ dining-room just like that. It creaks more like a human being than anything you ever heard, and tonight I could have sworn Semyonov got up out of it. It was just like his heavy slow movement. However, there wasn’t anyone there. Do you think all this silly?” he asked.
+“No, indeed I don’t,” I answered.
+“Then there’s a picture. You know that awful painting of a mid-Victorian ancestor of Vera’s﻿—a horrible old man with bushy eyebrows and a high, rather dirty-looking stock?”
+“Yes, I know it,” I said.
+“It’s one of those pictures with eyes that follow you all round the room. At least it has now. I usen’t to notice them. Now they stare at you as though they’d eat you, and I know that Markovitch feels them because he keeps looking up at the beastly thing. Then there’s﻿—But no, I’m not going to talk any more about it. It isn’t any good. One gets thinking of anything these days. One’s nerves are all on edge. And that flat’s too full of people anyway.”
+“Yes, it is,” I agreed.
+We arrived at Rozanov’s house, and went up in a very elegant heavily-gilt lift. Once in the flat we were enveloped in a cloud of men and women, tobacco smoke, and so many pictures that it was like tumbling into an art-dealer’s. Where there weren’t pictures there was gilt, and where there wasn’t gilt there was naked statuary, and where there wasn’t naked statuary there was Rozanov, very red and stout and smiling, gay in a tightly fitting black tail coat, white waistcoat and black trousers. Who all the people were I haven’t the least idea. There was a great many. A number of Jews and Jewesses, amiable, prosperous, and kindly, an artist or two, a novelist, a lady pianist, two or three actors. I noticed these. Then there was an old maid, a Mlle. Finisterre, famous in Petrograd society for her bitterness and acrimony, and in appearance an exact copy of Balzac’s Sophie Gamond.
+
+===Chinese===
+
+你留意过吗，有的椅子在屋里会自己嘎吱响，就像有人坐下或站起？平常时这总能吓你一跳，可你要是正为着什么事绷着神经——！马尔科维奇家饭厅里就有那么一把椅子。它响起来比什么都像人，今晚我几乎可以发誓是谢苗诺夫从那椅子上站了起来。那正是他那种沉重迟缓的动作。可那儿明明没有人。你看这些傻不傻？”他问。
+“不，一点也不傻，”我答。
+“还有一张画。你知道薇拉那张维多利亚中期的祖先像——一个可怕的老头，浓眉毛，高高的、脏兮似的领巾？”
+“是，我知道，”我说。
+“那是那种眼睛满屋追着人看的画。至少现在是了。我从前没留意。如今它瞪着你，恨不得吃了你，我知道马尔科维奇也有感觉，因为他老抬头看那玩意儿。还有——算了，不说了。没好处。这些日子人会疑神疑鬼。谁的神经都绷着。再说那套公寓人也太满了。”
+“是太满了，”我同意。
+我们到了罗扎诺夫家，坐一部很考究的重镀金电梯上去。一进门厅，我们便被一团男女、烟草的烟雾和数不清的画裹住了，像一跤跌进画商的铺子。没有画的地方有镀金，没有镀金的地方有裸体雕像，没有裸体雕像的地方就是罗扎诺夫，红红的、胖胖的、满脸堆笑，一身紧窄的黑燕尾服、白背心、黑裤子，喜气洋洋。这些人都是谁，我全然不知。人很多。有一批犹太男女，和气、富态、心肠好，一两位画家，一位小说家，一位女钢琴家，两三位演员。这些是我留意到的。还有一位老小姐，菲尼斯特尔小姐，彼得格勒交际场上出名的毒舌刻薄，相貌活脱是巴尔扎克笔下索菲·加蒙的翻版。
+
+===Original===
+
+I noticed several of those charming, quiet, wise women of whom Russia is so prodigal, a man or two whom I had met at different times, especially one officer, one of the finest, bravest, and truest men I have ever known; some of the inevitable giggling girls﻿—and then suddenly, standing quite alone, Nina!
+Her loneliness was the first thing that struck me. She stood back against the wall underneath the shining frames, looking about her with a nervous, timid smile. Her hair was piled up on top of her head in the old way that she used to do when she was trying to imitate Vera, and I don’t know why but that seemed to me a good omen, as though she were already on her way back to us. She was wearing a very simple white frock.
+In spite of her smile she looked unhappy, and I could see that during this last week experience had not been kind to her, because there was an air of shyness and uncertainty which had never been there before. I was just going over to speak to her when two of the giggling girls surrounded her and carried her off.
+I carried the little picture of her in my mind all through the noisy, strident meal that followed. I couldn’t see her from where I sat, nor did I once catch the tones of her voice, although I listened. Only a month ago there would have been no party at which Nina was present where her voice would not have risen above all others.
+No one watching us would have believed any stories about food shortage in Petrograd. I daresay at this very moment in Berlin they are having just such meals. Until the last echo of the last trump has died away in the fastnesses of the advancing mountains the rich will be getting from somewhere the things that they desire! I have no memory of what we had to eat that night, but I know that it was all very magnificent and noisy, kindhearted and generous and vulgar. A great deal of wine was drunk, and by the end of the meal everyone was talking as loudly as possible. I had for companion the beautiful Mlle. Finisterre. She had lived all her life in Petrograd, and she had a contempt for the citizens of that fine town worthy of Semyonov himself. Opposite us sat a stout, good-natured Jewess, who was very happily enjoying her food. She was certainly the most harmless being in creation, and was probably guilty of a thousand generosities and kindnesses in her private life. Nevertheless, Mlle.
+
+===Chinese===
+
+我留意到好几位那种俄国特别多产的可亲、安静、聪明的女人，一两个在不同场合见过的人，尤其是一位军官，我所认识的最优秀、最勇敢、最真诚的人之一；还有那少不了的咯咯笑的姑娘们——随后，忽然，独自站着的，妮娜！
+她的孤单是头一件打动我的。她退靠着墙，站在发亮的画框底下，带着紧张而胆怯的微笑四下张望。她的头发照老样子堆在头顶上，那是她从前学薇拉时梳的样式，不知怎么，在我看来这是个好兆头，仿佛她已经在回到我们这里的路上。她穿一条很素的白裙子。
+尽管笑着，她看上去不快活，我看得出这一星期经验没有善待她，因为她添了一层从前没有的羞怯和没把握。我正要过去同她说话，两个咯咯笑的姑娘围住她，把她拉走了。
+随后那顿嘈杂刺耳的饭，我自始至终心头都带着她这幅小像。从我坐的地方望不见她，也一次没捕捉到她的嗓音，虽然我竖着耳朵听。就在一个月前，只要有妮娜在的晚会，她的嗓音不压过所有人才怪。
+谁要是看着我们这桌，绝不会相信彼得格勒缺粮的传闻。我敢说此时此刻的柏林，人们正吃着同样的一席。哪怕最后的号角声已经在挺进的大山的堡垒里消尽了余音，阔人总会有地方弄到他们想要的东西！那晚吃了什么，我毫无记忆，只知道一切都丰盛而嘈杂，好心、慷慨而俗气。酒喝了很多，饭吃到后来人人都在放最大嗓门说话。同我并肩坐的是美丽的菲尼斯特尔小姐。她一辈子住在彼得格勒，对这座漂亮城的市民怀着一股不屑，直赶得上谢苗诺夫本人。我们对面坐着一个富态、好心的犹太太太，正快快活活地享受她的饭菜。她实在是天下最无害的生灵，私生活里怕是行过一千件善事。然而菲尼斯特尔
+
+===Original===
+
+Finisterre had for her a dark and sinister hatred, and the remarks that she made about her, in her bitter and piercing voice, must have reached their victim. She also abused her host very roundly, beginning to tell me in the fullest detail the history of an especially unpleasant scandal in which he had notoriously figured. I stopped her at last.
+“It seems to me,” I said, “that it would be better not to say these things about him while you’re eating his bread and salt.”
+She laughed shrilly, and tapped me on the arm with a bony finger.
+“Oh, you English!﻿ ﻿… always so moral and strict about the proprieties﻿ ﻿… and always so hypercritical too. Oh, you amuse me! I’m French, you see﻿—not Russian at all; these poor people see through nothing﻿—but we French!”
+After dinner there was a strange scene. We all moved into the long, over-decorated drawing-room. We sat about, admired the pictures (a beautiful one by Somoff I especially remember﻿—an autumn scene with eighteenth-century figures and colours so soft and deep that the effect was inexpressibly delicate and mysterious), talked and then fell into one of those Russian silences that haunt every Russian party. I call those silences “Russian,” because I know nothing like them in any other part of the world. It is as though the souls of the whole company suddenly vanished through the windows, leaving only the bodies and clothes. Everyone sits, eyes half closed, mouths shut, hands motionless, host and hostess, desperately abandoning every attempt at rescue, gaze about them in despair.
+The mood may easily last well into the morning, when the guests, still silent, will depart, assuring everybody that they have enjoyed themselves immensely, and really believing that they have; or it may happen that some remark will suddenly be made, and instantly back through the windows the souls will come, eagerly catching up their bodies again, and a babel will arise, deafening, baffling, stupefying. Or it may happen that a Russian will speak with sudden authority, almost like a prophet, and will continue for half an hour and more, pouring out his soul, and no one will dream of thinking it an improper exhibition.
+In fine, anything can happen at a Russian party. What happened on this occasion was this.
+
+===Chinese===
+
+小姐对她怀着一份阴毒的恨，用她那又尖又刻薄的嗓音议论她的话，一定句句传到了受难者的耳朵里。她还把男主人骂了个痛快，开始给我绘声绘色地讲一桩他名声在外的特别难听的丑闻。我最后拦住了她。
+“依我看，”我说，“吃着人家的面包和盐，最好别说人家这些话。”
+她尖声笑了，用一根瘦骨嶙峋的手指点点我的胳膊。
+“哦，你们英国人！……永远这样道德，这样讲究体统……也永远这样假正经。哦，你们真逗乐我！我是法国人，您瞧——根本不是俄国人；这些可怜人什么都看不透——可我们法国人！”
+饭后有一幕怪戏。我们全挪进那间长长的、过分雕琢的客厅。四散坐着，赏画（我记得特别清楚索莫夫的一幅美的——一幅秋景，人物是十八世纪的，颜色那么柔、那么深，效果说不出的精致而神秘），谈话，然后落进那种每个俄国晚会都躲不开的俄国式的沉默。我管那些沉默叫“俄国式”，因为世界别处我没见过类似的。就仿佛满座的灵魂忽然从窗子溜走了，只留下身体和衣裳。人人坐着，眼半闭，嘴合拢，手不动，主人和主妇孤注一掷地放弃了一切搭救的努力，绝望地四下张望。
+这阵情绪很容易一直拖到后半夜，客人们仍旧一言不发地散去，向人人保证他们过得快活极了，而且真心相信自己快活极了；也可能忽然有谁说出一句话，灵魂们立刻从窗子里涌回来，急急各自认领自己的身体，于是一片嘈杂升起，震耳欲聋，叫人发懵。也可能有个俄国人忽然带着近乎先知的口吻说起话来，一气讲上半个钟头，把灵魂倾倒出来，谁也不会觉得那是一失体面的当众表演。
+总之，俄国晚会上什么事都可能发生。这一晚发生的是这样一件事。
+
+===Original===
+
+The silence had lasted for some minutes, and I was wondering for how much longer I could endure it (I had one eye on Nina somewhere in the background, and the other on Bohun restlessly kicking his patent-leather shoes one against the other), when suddenly a quiet, ordinary little woman seated near me said:
+“The thing for Russia to do now is to abandon all resistance and so shame the world.” She was a mild, pleasant-looking woman, with the eyes of a very gentle cow, and spoke exactly as though she were still pursuing her own private thoughts. It was enough; the windows flew open, the souls came flooding in, and such a torrent of sound poured over the carpet that the naked statuary itself seemed to shiver at the threatened deluge. Everyone talked; everyone, even, shouted. Just as, during the last weeks, the streets had echoed to the words “Liberty,” “Democracy,” “Socialism,” “Brotherhood,” “Anti-annexation,” “Peace of the world,” so now the art gallery echoed. The very pictures shook in their frames.
+One old man in a white beard continued to cry, over and over again, “Firearms are not our weapons﻿ ﻿… bullets are not our weapons. It’s the Peace of God, the Peace of God that we need.”
+One lady (a handsome Jewess) jumped up from her chair, and standing before us all recited a kind of chant, of which I only caught sentences once, and again:
+“Russia must redeem the world from its sin﻿ ﻿… this slaughter must be slayed﻿ ﻿… Russia the Saviour of the world﻿ ﻿… this slaughter must be slayed.”
+I had for some time been watching Bohun. He had travelled a long journey since that original departure from England in December; but I was not sure whether he had travelled far enough to forget his English terror of making a fool of himself. Apparently he had.﻿ ﻿… He said, his voice shaking a little, blushing as he spoke:
+“What about Germany?”
+The lady in the middle of the floor turned upon him furiously:
+“Germany! Germany will learn her lesson from us. When we lay down our arms her people, too, will lay down theirs.”
+“Supposing she doesn’t?”
+The interest of the room was now centred on him, and everyone else was silent.
+“That is not our fault. We shall have made our example.”
+A little hum of applause followed this reply, and that irritated Bohun. He raised his voice:
+“Yes, and what about your allies, England and France, are you going to betray them?”
+
+===Chinese===
+
+沉默已持续了几分钟，我正掂量自己还能忍多久（我一只眼睛盯着坐在后排什么地方的妮娜，另一只盯着博亨，他正不安地拿两只漆皮鞋你碰我我碰你），忽然，坐在我近旁一个安静的、不起眼的小女人说：
+“俄国现在该做的，是放弃一切抵抗，叫全世界羞愧。”她是个温和、模样讨喜的女人，长着一双极温顺的母牛眼，说话的口气就像还在自顾自地想心事。这就够了；窗子全飞开了，灵魂们涌进来，一股声浪朝地毯上倾泻，连那些裸体雕像都在将至的洪水面前打了个寒噤。人人都说；人人都在喊。正像前几个星期，满街回响的是“自由”“民主”“社会主义”“博爱”“反兼并”“世界和平”，此刻这间画廊里回响的也是这些。画在框子里都发颤。
+一个白胡子老头一遍一遍地喊：“火器不是我们的武器……子弹不是我们的武器。我们要的是上帝的和平，上帝的和平。”
+一位太太（漂亮的犹太太太）从椅子上跳起来，站在我们大家面前，朗诵起一种颂歌，我只偶尔捕捉到几句：
+“俄国必须把世界从罪里赎回来……这场屠戮必须屠戮掉……俄国，世界的救主……这场屠戮必须屠戮掉。”
+我已注意了博亨一阵。打十二月离开英国那趟启程以来，他走了很长的路；可他走得够不够远、远到忘了英国人怕出丑的那份恐惧，我拿不准。看样子是忘了。……他开口了，嗓音有点抖，说着脸就红了：
+“那么德国呢？”
+站在屋当中的那位太太狂怒地转向他：
+“德国！德国会从我们这里学到她的教训。我们放下武器，她的人民也会放下他们的。”
+“要是她不放呢？”
+满屋的兴趣如今都聚在他身上，别人都静了。
+“那不是我们的过错。我们做出了我们的榜样。”
+这句话赢来一阵低低的喝彩，可它激恼了博亨。他提高了嗓门：
+“好，那你们的盟友呢，英国和法国，你们打算背叛他们吗？”
+
+===Original===
+
+Several voices took him up now. A man continued:
+“It is not betrayal. We are not betraying the proletariat of England and France. They are our friends. But the alliance with the French and English Capitalistic Governments was made not by us but by our own Capitalistic Government, which is now destroyed.”
+“Very well, then,” said Bohun. “But when the war began did you not﻿—all of you, not only your Government, but you people now sitting in this room﻿—did you not all beg and pray England to come in? During those days before England’s intervention, did you not threaten to call us cowards and traitors if we did not come in? *Pomnite?*”
+There was a storm of answers to this. I could not distinguish much of what it was. I was fixed by Mlle. Finisterre’s eagle eye, gleaming at the thought of the storm that was rising.
+“That’s not our affair.﻿ ﻿… That’s not our affair,” I heard voices crying. “We did support you. For years we supported you. We lost millions of men in your service.﻿ ﻿… Now this terrible slaughter must cease, and Russia show the way to peace.”
+Bohun’s moment then came upon him. He sprang to his feet, his face crimson, his body quivering; so desperate was his voice, so urgent his distress that the whole room was held.
+“What has happened to you all? Don’t you see, don’t you see what you are doing? What has come to you, you who were the most modest people in Europe and are now suddenly the most conceited? What do you hope to do by this surrender?
+“Do you know, in the first place, what you will do? You will deliver the peoples of three-quarters of the globe into hopeless slavery; you will lose, perhaps forever, the opportunity of democracy; you will establish the grossest kind of militarism for all time. Why do you think Germany is going to listen to you? What sign has she ever shown that she would? When have her people ever turned away or shown horror at any of the beastly things her rulers have been doing in this war?﻿ ﻿… What about your own Revolution? Do you believe in it? Do you treasure it? Do you want it to last? Do you suppose for a moment that, if you bow to Germany, she won’t instantly trample out your Revolution and give you hack your monarchy? How can she afford to have a revolutionary republic close to her own gates? What is she doing at this moment? Piling up armies with which to invade you, and conquer you, and lead you into slavery.
+
+===Chinese===
+
+好几个声音接了上来。一个男人接着说：
+“那不是背叛。我们不是背叛英法两国的无产阶级。他们是我们的朋友。可同法英资本主义政府的同盟，不是我们订的，是我们自己的资本主义政府订的，那个政府如今已经埋葬了。”
+“很好，”博亨说，“可战争一开始，你们不是——你们全体，不光是你们的政府，还有今夜坐在这屋里的人——不是都哀求、祷告英国参战吗？英国参战前那些日子，你们不是威胁说，我们不参战就要骂我们懦夫、骂我们叛徒吗？记得吗？”
+回答他的是一阵风暴。说了些什么，我大多分辨不出。菲尼斯特尔小姐的鹰眼把我钉住了，想到正在掀起的风暴，那眼闪闪发光。
+“那不关我们的事。……那不关我们的事，”我听见一些声音喊，“我们支援过你们。支援了你们好多年。我们为你们损了千百万条人命。……如今这场可怕的屠戮必须停止，由俄国来指一条和平的路。”
+随后博亨的时刻到了。他霍地站起，满脸绛红，浑身发抖；他的声音那样孤注一掷，他的激愤那样追人，满屋都被他攥住了。
+“你们都怎么了？你们看不见吗，看不见自己在干什么吗？你们出了什么事，欧洲最谦虚的人民，一变而成了最自负的？你们指望这场投降于成什么？
+“你们可知道，头一件，你们会干什么？你们会把全球四分之三的人民交进无望的奴役；你们会失掉，也许永远失掉，民主的机会；你们会给千秋万代立起最粗劣的军国主义。你们凭什么以为德国会听你们的？她哪一点表示过她会听？这一场战争里她的统治者干的那些兽行，她的人民几时转过脸去、几时露出过惊骇？……还有你们自己的革命呢？你们信它吗？你们珍惜它吗？你们要它长存吗？你们会不会有一刻以为，你们一旦向德国低头，她不会立刻踩灭你们的革命，把你们的君主制还给你们？一个紧挨她家门口的革命共和国，她怎么容得下？她此刻在干什么？在囤积大军，要侵略你们，征服你们，把你们领进奴役。
+
+===Original===
+
+What have you done so far by your Revolutionary orders? What have you done by relaxing discipline in the army? What good have you done to anyone or anything? Is anyone the happier? Isn’t there disorder everywhere﻿—aren’t all your works stopping and your industries failing? What about the eighty million peasants who have been liberated in the course of a night? Who’s going to lead them if you are not? This thing has happened by its own force, and you are sitting down under it, doing nothing. Why did it succeed? Simply because there was nothing to oppose it. Authority depended on the army, not on the Czar, and the army was the people. So it is with the other armies of the world. Do you think that the other armies couldn’t do just as you did if they wished. They could, in half an hour. They hate the war as much as you do, but they have also patriotism. They see that their country must be made strong first before other countries will listen to its ideas. But where is your patriotism? Has the word Russia been mentioned once by you since the Revolution? Never once.﻿ ﻿… ‘Democracy,’ ‘Brotherhood’﻿—but how are Democracy and Brotherhood to be secured unless other countries respect you.﻿ ﻿… Oh, I tell you it’s absurd!﻿ ﻿… It’s more than absurd, it’s wicked, it’s rotten.﻿ ﻿…”
+Poor boy, he was very near tears. He sat down suddenly, staring blankly in front of him, his hands clenched.
+Rozanov answered him, Rozanov flushed, his fat body swollen with food and drink, a little unsteady on his legs, and the light of the true mystic in his pig-like eyes. He came forward into the middle of the circle.
+“That’s perhaps true what you say,” he cried; “it’s very English, very honest, and, if you will forgive me, young man, very simple. You say that we Russians are conceited. No, we are not conceited, but we see farther than the rest of the world. Is that our curse? Perhaps it is, but equally, perhaps, we may save the world by it. Now look at me! Am I a fine man? No, I am not. Everyone knows I am not. No man could look at my face and say that I am a fine man. I have done disgraceful things all my life. All present know some of the things I have done, and there are some worse things which nobody knows save myself. Well, then.﻿ ﻿… Am I going to stop doing such things? Am I now, at fifty-five, about to become instantly a saint? Indeed not.
+
+===Chinese===
+
+你们的革命号令，到如今干成了什么？你们松了军队的纪律，干成了什么？你们对任何人、任何事有过什么好处？有谁更幸福了？到处不是乱了吗——你们的工程不是停了、工业不是垮了吗？那一夜之间被解放的八千万农民怎么办？你们不去带他们，谁去带？这件事是靠它自己的力量发生的，你们却坐在它底下，无所作为。它为什么成功？只因为没有什么可抵挡它。权威靠的是军队，不是沙皇，而军队就是人民。世界的其他军队也是这样。你们以为别国的军队要是愿意，干不出你们干的事？干得出，半个钟头就干得出。他们同你们一样恨这场战争，可他们还有爱国心。他们明白，自己的国家先得强起来，别国才会听它的道理。可你们的爱国心呢？革命以来，‘俄国’这个词你们提过一次吗？一次也没有。……‘民主’‘博爱’——可别的国家不敬重你们，民主和博爱拿什么保住？……哦，我告诉你们，这是荒唐！……不止荒唐，这是作恶，是腐烂。……”
+可怜的孩子，他几乎要落泪了。他猛地坐下，茫然瞪着前面，双手紧握。
+回答他的是罗扎诺夫，罗扎诺夫红着脸，胖身子叫酒饭撑得发涨，腿都有点站不稳，猪眼里亮着真信者的光。他走到圈子中央。
+“你说的兴许是实情，”他喊道，“很英国，很诚实，还有，恕我直言，年轻人，很简单。你说我们俄国人自负。不，我们不自负，只是我们比世上其余人看得远。这是我们的祸吗？也许是，可也一样，也许我们能靠它救世界。瞧瞧我！我是个好人吗？不，我不是。谁都知道我不是。谁看着我的脸，也说不出我是好人。我一辈子干的丢人事多了。在座各位知道我干的一些，还有些更糟的，只有我一个人知道。好。……那我往后就不干了吗？我如今五十五岁，转眼就成圣人了吗？才不呢。
+
+===Original===
+
+I shall continue to do the things that I have already done, and I shall drop into a beastly old age. I know it.
+“So, young man, I am a fair witness. You may trust me to speak the truth as I see it. I believe in Christ. I believe in the Christ-life, the Christ-soul. If I could, I would stop my beastliness and become Christlike. I have tried on several occasions, and failed, because I have no character. But does that mean that I do not believe in it when I see it? Not at all. I believe in it more than ever. And so with Russia﻿—you don’t see far enough, young man, neither you nor any of your countrymen. It is one of your greatest failings that you do not care for ideas. How is this war going to end? By the victory of Germany? Perhaps.﻿ ﻿… Perhaps even it may be that Russia by her weakness will help to that victory. But is that the end? No.﻿ ﻿… If Russia has an Idea and because of her faith in that Idea, she will sacrifice everything, will be buffeted on both cheeks, will be led into slavery, will deliver up her land and her people, will be mocked at by all the world﻿ ﻿… perhaps that is her destiny.﻿ ﻿… She will endure all that in order that her Idea may persist. And her Idea will persist. Are not the Germans and Austrians human like ourselves? Slowly, perhaps very slowly, they will say to themselves: ‘There is Russia who believes in the peace of the world, in the brotherhood of man, and she will sacrifice everything for it, she will go out, as Christ did, and be tortured and be crucified﻿—and then on the third day she will rise again.’ Is not that the history of every triumphant Idea?﻿ ﻿… You say that meanwhile Germany will triumph. Perhaps for a time she may, but our Idea will not die.
+“The further Germany goes, the deeper will that Idea penetrate into her heart. At the end she will die of it, and a new Germany will be born into a new world.﻿ ﻿… I tell you I am an evil man, but I believe in God and in the righteousness of God.”
+What do I remember after those words of Rozanov? It was like a voice speaking to me across a great gulf of waters﻿—but that voice was honest. I do not know what happened after his speech. I think there was a lot of talk. I cannot remember.
+Only just before I was going I was near Nina for a moment.
+She looked up at me just as she used to do.
+“Durdles﻿—is Vera all right?”
+“She’s miserable, Nina, because you’re not there.
+
+===Chinese===
+
+我要接着干我已经干的事，将来掉进一个龌龊的晚年。这我知道。
+“所以，年轻人，我是个可靠的见证。你们可以放心，我照我看见的说真话。我信基督。我信基督的生活、基督的灵魂。只要办得到，我愿意戒了我的龌龊，变得像基督。我试过好几回，都失败了，因为我没有品性。可这难道意味着，我看见它就不信它了吗？一点也不。我比先前更信它。俄国也是这样——你看得不够远，年轻人，你和你的同胞谁都一样。你们不在乎观念，这是你们最大的短处之一。这场战争会怎样收场？以德国的胜利收场？也许。……也许甚至俄国还会以她的软弱成全那场胜利。可那就是终局了吗？不。……倘若俄国有一个观念，倘若她出于对这个观念的信仰，肯牺牲一切，两边脸颊挨打，被领进奴役，交出她的土地和人民，被全世界嗤笑……也许那就是她的命运。……她忍受这一切，为的是她的观念能存续。而她的观念会存续。德国人、奥地利人难道不也是同我们一样的人？慢慢地，也许非常慢，他们会对自己说：‘俄国信世界的和平，信人类的博爱，她肯为它牺牲一切，她会像基督那样走出去，受苦，被钉上十字架——到第三天她要复活。’这不正是每一个得胜的观念的历史吗？……你们说，这期间德国要得胜。兴许有一时她会，可我们的观念不会死。
+“德国走得越远，这观念扎进她心里越深。到末了她要死于这个观念，一个新的德国将诞生进一个新的世界。……我告诉你，我是个恶人，可我信上帝，信上帝的公义。”
+罗扎诺夫这些话之后，我还记得什么？那像一个声音隔着大片的水向我说话——可那声音是诚实的。他讲完之后出了什么事，我不知道。大概是谈了很多。我记不得了。
+只记得临走前，有一小会儿我在妮娜身边。
+她抬起头望我，正像她从前的样子。
+“杜杜——薇拉好吗？”
+“她很苦，妮娜，因为你不在。
+
+===Original===
+
+Come back to us.”
+But she shook her head.
+“No, no, I can’t. Give her my﻿—” Then she stopped. “No, tell her nothing.”
+“Can I tell her you’re happy?” I asked.
+“Oh, I’m all right,” she answered roughly, turning away from me.
+
+===Chinese===
+
+回到我们这儿来吧。”
+可她摇了摇头。
+“不，不，我不能。替我向她问——”说到这儿她停住了。“不，什么也别告诉她。”
+“我能告诉她你快活吗？”我问。
+“哦，我挺好，”她粗声答，从我身边转过脸去。
 
 ### X / 十
 ===Original===
@@ -4915,27 +7367,203 @@ With a little sob of joy and shame too, Nina was locked in Vera’s arms.
 我听见薇拉哭出了声。我赶紧跟过去，只见屋子当间紧紧偎在一起站着的是亨利·博亨和妮娜！
 妮娜带着一声又欢喜又羞愧的呜咽，被锁在薇拉的怀里。
 
+### XV / 十五
 ===Original===
 
-To
-
-**Major James Annand (15th Battalion 48th Highlanders, C.E.F.)**
-
-in return for the gift
-
-of
-
-his friendship
+This is obviously the place for the story, based, of course, on the very modest and slender account given me by the hero of it, of young Bohun’s knightly adventure. In its inception the whole affair is still mysterious to me. Looking back from this distance of time I see that he was engaged on one knightly adventure after another﻿—first Vera, then Markovitch, lastly Nina. The first I caught at the very beginning, the second I may be said to have inspired, but to the third I was completely blind. I was blind, I suppose, because, in the first place, Nina had, from the beginning, laughed at Bohun, and in the second, she had been entirely occupied with Lawrence.
+Bohun’s knight-errantry came upon her with, I am sure, as great a shock of surprise as it did upon me. And yet, when you come to think of it, it was the most natural thing. They were the only two of our party who had any claim to real youth, and they were still so young that they could believe in one ideal after another as quick as you can catch goldfish in a bowl of water. Bohun would, of course, have indignantly denied that he was out to help anybody, but that, nevertheless, was the direction in which his character led him; and once Russia had stripped from him that thin coat of self-satisfaction, he had nothing to do but mount his white charger and enter the tournament.
+I’ve no idea when he first thought of Nina. He did not, of course, like her at the beginning, and I doubt whether she caused him any real concern, too, until her flight to Grogoff. That shocked him terribly. He confessed as much to me. She had always been so happy and easy about life. Nothing was serious to her. I remember once telling her she ought to take the war more deeply. I was a bit of a prig about it, I suppose. At any rate she thought me one.﻿ ﻿… And then to go off to a fellow like Grogoff!
+He thought of it the more seriously when he saw the agony Vera was in. She did not ask him to help her, and so he did nothing; but he watched her efforts, the letters that she wrote, the eagerness with which she ravished the post, her fruitless visits to Grogoff’s flat, her dejected misery over her failure. He began himself to form plans, not, I am convinced, from any especial affection for Nina, but simply because he had the soul of a knight, although, thank God, he didn’t know it.
 
 ===Chinese===
 
-献给
+这里显然该讲一讲小博亨的骑士奇遇了——当然，依据的只是那位主人公提供的一点点简简单单的说法。这件事的起头，我至今觉得神秘。隔着这段岁月回头看，我看出他是在一桩接一桩地干骑士的奇遇——先是薇拉，再是马尔科维奇，末了是妮娜。头一件我一开始就撞上了，第二件可以说有我一份怂恿，可第三件我全然失明。我失明，我想，一来是因为妮娜从一开头就笑话博亨，二来她整个心思都在劳伦斯身上。
+博亨的游侠精神落到她身上，给她的惊愕，我敢说同给我的不相上下。然而细想起来，那又是再自然不过的事。我们这一伙里，只有他们两个还当得起真正的年轻，而他们又都还年轻到可以一个理想接一个理想地信，快得像从一盆水里捞金鱼。博亨当然会愤愤否认他是出去救什么人的，可他的性子偏偏把他往那条路上引；而俄国一旦从他身上剥掉了那层薄薄的自满外衣，他就只剩一件事可做：跨上他的白马，进场比武。
+他头一回想起妮娜是什么时候，我毫无所知。起初他当然不喜欢她，而且在她投奔格罗戈夫那件事之前，我怕她也真没叫他操过什么心。那件事狠狠吓着了他。他对我承认过。她一向那么快活，对生活那么轻松。什么都不当真。我记得有一回劝她该把战争看得深些，说得有点道学，她怕是也把我当了个道学先生。……可她竟跟了格罗戈夫那样的人跑了！
+看见薇拉的煎熬，他把这事想得更重了。她没有求他帮忙，他也就没动；可他看着她的种种奔走，她写的信，她拆信时那种急切，她去格罗戈夫公寓的徒劳往返，她失败后的垂头丧气。他自己开始盘算起办法来——我深信，不是出于对妮娜有什么特别的情意，只因为他有一副骑士的灵魂，虽然，感谢上帝，他自己并不知道。
 
-**詹姆斯·安南德少校（加拿大远征军第48高地营第15营）**
+===Original===
 
-以报
+I expect, too, that he was pretty dissatisfied with his knight-errantries. His impassioned devotion to Vera had led to nothing at all, his enthusiasm for Russia had led to a most unsatisfactory Revolution, and his fatherly protection of Markovitch had inspired apparently nothing more fruitful than distrust. I would like to emphasise that it was in no way from any desire to interfere in other people’s affairs that young Bohun undertook these Quests. He had none of my own meddlesome quality. He had, I think, very little curiosity and no psychological self-satisfaction, but he had a kind heart, an adventurous spirit, and a hatred for the wrong and injustice which seemed just now to be creeping about the world; but all this, again thank God, was entirely subconscious. He knew nothing whatever about himself.
+The thought of Nina worried him more and more. After he went to bed at night, he would hear her laugh and see her mocking smile and listen to her shrill imitations of his own absurdities. She had been the one happy person amongst them all, and now﻿—! Well, he had seen enough of Boris Grogoff to know what sort of fellow he was. He came at last to the conclusion that, after a week or two she would be “sick to death of it,” and longing to get away, but then “her pride would keep her at it. She’d got a devil of a lot of pride.” He waited, then, for a while, and hoped, I suppose, that some of Vera’s appeals would succeed. They did not; and then it struck him that Vera was the very last person to whom Nina would yield﻿—just because she wanted to yield to her most, which was pretty subtle of him and very near the truth.
+No one else seemed to be making any very active efforts, and at last he decided that he must do something himself. He discovered Grogoff’s address, went to the Gagarinskaya and looked up at the flat, hung about a bit in the hope of seeing Nina. Then he did see her at Rozanov’s party, and this, although he said nothing to me about it at the time, had a tremendous effect on him. He thought she looked “awful.” All the joy had gone from her; she was years older, miserable, and defiant. He didn’t speak to her, but from that night he made up his mind. Rozanov’s party may be said to have been really the turning-point of his life.
 
-他的友谊之赠
+===Chinese===
+
+我还料想，他对自己那些游侠事业也相当不满意。他对薇拉的一片痴心一无所成，他对俄国的热忱换来一场很不叫人满意的革命，他对马尔科维奇的父兄式的保护，收获显然不出一个“疑”字。我要强调，小博亨担负这些远征，绝不是出于插手旁人闲事的瘾。他没有我那副好管闲事的素质。我想，他好奇心很少，也没有那种心理上的自得，可他有一副好心肠，一股爱冒险的劲，还有一股对奸邪不公的恨——这些那时节仿佛正在世界各处爬；而这一切，又得感谢上帝，全然在潜意识里。他对自己一无所知。
+妮娜的影子越来越叫他放心不下。夜里上了床，他会听见她的笑，看见她讥诮的笑，听见她尖着嗓子学他自己的荒唐样。她原是他们中间唯一快活的人，如今——！哼，格罗戈夫是什么货色，他见得够多了。他终于得出结论：过上一两个星期，她就会“腻死它了”，一心想逃；可那时“她的傲气会把她钉在那儿。她的傲气多得要命”。于是他等了一阵，我猜还指望薇拉的几番恳求能成。都没成；随后他忽然悟到，薇拉恰恰是妮娜最不肯屈服的人——正因为妮娜最想屈服的就是她。这一层想得很细，也很接近真相。
+别人似乎谁也没有什么积极的动作，末了他断定必须自己动手。他探到了格罗戈夫的住址，去加加林斯卡亚抬头望那套公寓，在附近遛了一阵，盼着能瞥见妮娜。后来他果真在罗扎诺夫家的晚会上见到了她，这件事他当时对我只字未提，对他却影响至巨。他觉得她那样子“糟透了”。快乐全从她身上走了；她老了好几岁，凄凄惶惶，又倔强着。他没同她说话，可从那晚起他打定了主意。可以说，罗扎诺夫家的晚会真是他一生的转折点。
+
+===Original===
+
+It was the night that he came out of his shell, grew up, faced the world﻿—and it was the night that he discovered that he cared about Nina.
+The vision of her poor little tired face, her “rather dirty white dress,” her “grown-up” hair, her timidity and her loneliness, never left him for a moment. All the time that I thought he was occupied only with the problem of Markovitch and Semyonov, he was much more deeply occupied with Nina. So unnaturally secretive can young men be!
+At last he decided on a plan. He chose the Monday, the day of the Bourse meeting, because he fancied that Grogoff would be present at that and he might therefore catch Nina alone, and because he and his fellow-propagandists would be expected also at the meeting and he would therefore be free of his office earlier on that afternoon. He had no idea at all how he would get into the flat, but he thought that fortune would be certain to favour him. He always thought that.
+Well, fortune did. He left the office and arrived in the Gagarinskaya about half-past five in the evening. He walked about a little, and then saw a bearded tall fellow drive up in an *isvostchick*. He recognised this man as Lenin, the soul of the anti-Government party, and a man who was afterwards to figure very prominently in Russia’s politics. This fellow argued very hotly with the *isvostchick* about his fare, then vanished through the double doors. Bohun followed him. Outside Grogoff’s flat Lenin waited and rang the bell. Bohun waited on the floor below; then, when he heard the door open, he noiselessly slipped up the stairs, and, as Lenin entered, followed behind him whilst the old servant’s back was turned helping Lenin with his coat. He found, as he had hoped, a crowd of cloaks and a *shuba* hanging beside the door in the dark corner of the wall. He crept behind these. He heard Lenin say to the servant that, after all, he would not take off his coat, as he was leaving again immediately. Then directly afterwards Grogoff came into the hall.
+That was the moment of crisis. Did Grogoff go to the rack for his coat and all was over; a very unpleasant scene must follow﻿—a ludicrous expulsion, a fling or two at the amiable habits of thieving and deceit on the part of the British nation, and any hope of seeing Nina ruined perhaps forever. Worst of all, the ignominy of it!
+
+===Chinese===
+
+那是他从壳里钻出来的夜，是长大成人、直面世界的夜——也是他发现自己心里有妮娜的夜。
+她那张可怜的小倦脸，她那身“顶脏的白裙子”，她那“大人式的”头发，她的胆怯和孤单，一刻也不曾离开他。我原以为他心里只装着马尔科维奇和谢苗诺夫那个难题，其实装得更深的是妮娜。年轻人的心事，竟可以藏得这样深！
+末了他定下了计划。他挑了星期一，交易所集会的那天，一则他料想格罗戈夫会在场，他兴许能撞见妮娜独自在家，二则那天下午他和他的宣传同僚们也该去赴会，办公处能早点脱身。怎么进那套公寓，他一点主意也没有，可他想命运必定帮他。他一向那么想。
+嗬，命运真帮了。他离开办公处，傍晚五点半光景到了加加林斯卡亚。他遛了一小会儿，看见一个留胡子的高个子坐马车来了。他认出此人是列宁，反政府党的灵魂，一个日后在俄国政治里举足轻重的人物。这家伙同马车夫激烈地争了一阵车钱，随后没进双重门里去了。博亨跟上他。在格罗戈夫公寓门外，列宁等着摁铃。博亨在下一层等着；随后听见门开，他悄没声地遛上楼梯，趁老仆人转身帮列宁脱大衣的当儿，跟着列宁一道进了门。他如愿在门旁墙角的暗处发现了一堆外套和一件皮大衣挂着。他钻到它们后面。他听见列宁对仆人说，他到底不脱大衣了，因为马上还要走。紧跟着格罗戈夫进了门厅。
+这就是关头。格罗戈夫要是走到衣架前拿大衣，一切都完：接下来必是一场很不体面的戏——一次可笑的驱逐，几句骂英国民族偷鸡摸狗的痛快话，见妮娜的指望也许永远断了。最糟的是那份丢人！
+
+===Original===
+
+No young man likes to be discovered hidden behind a coatrack, however honest his original intentions!
+His heart beat to suffocation as he peeped between the coats.﻿ ﻿… Grogoff was already wearing his own overcoat. It was, thank God, too warm an evening for a *shuba*. The men shook hands, and Grogoff saying something rather deferentially about the meeting, Lenin, in short, brusque tones, put him immediately in his place. Then they went out together, the door closed behind them, and the flat was as silent as an aquarium. He waited for a while, and then, hearing nothing, crept into the hall. Perhaps Nina was out. If the old servant saw him she would think him a burglar and would certainly scream. He pushed back the door in front of him, stepped forward, and almost stepped upon Nina!
+She gave a little cry, not seeing whom it was. She was looking very untidy, her hair loose down her back, and a rough apron over her dress. She looked ill, and there were heavy black lines under her eyes as though she had not slept for weeks.
+Then she saw who it was and, in spite of herself, smiled.
+“Genry!” she exclaimed.
+“Yes,” he said in a whisper, closing the door very softly behind him. “Look here, don’t scream or do anything foolish. I don’t want that old woman to catch me.”
+He has no very clear memory of the conversation that followed. She stood with her back to the wall, staring at him, and every now and again taking up a corner of her pinafore and biting it. He remembered that action of hers especially as being absurdly childish. But the overwhelming impression that he had of her was of her terror﻿—terror of everything and of everybody, of everybody apparently except himself. (She told him afterwards that he was the only person in the world who could have rescued her just then because she simply couldn’t be frightened of someone at whom she’d laughed so often.) She was terrified, of course, of Grogoff﻿—she couldn’t mention his name without trembling﻿—but she was terrified also of the old servant, of the flat, of the room, of the clock, of every sound or hint of a sound that there was in the world. She to be so frightened! She of whom he would have said that she was equal to anyone or anything! What she must have been through during those weeks to have brought her to this!﻿ ﻿… But she told him very little.
+
+===Chinese===
+
+再端正的小伙子也不喜欢被人发现藏在衣架后头，哪怕他初衷百般端正！
+他从大衣缝里张望，心跳得透不过气来。……格罗戈夫已经穿着自己的大衣了。感谢上帝，那晚天暖，用不着皮大衣。两人握手，格罗戈夫就集会的事恭恭敬敬说了句什么，列宁三言两语、粗声粗气，立刻把他压回原位。随后两人一同出去，门在他们身后关上，公寓静得像一座水族馆。他等了一阵，毫无动静，便遛进门厅。妮娜也许出去了。老仆婆要是看见他，会当他强盗，准会尖叫。他推开面前的门，跨步进去，几乎踩在妮娜身上！
+她尖叫了一声，没看清来的是谁。她样子很邋遢，头发披散在背上，裙子外头罩一条粗布围裙。她气色不好，眼睛下面两道浓重的黑影，仿佛几个星期没睡了。
+随后她看清是谁，禁不住笑了。
+“亨里！”她喊。
+“是，”他压着嗓子说，随手轻轻把门掩上，“听我说，别叫，别干傻事。我不想叫那老太婆撞见。”
+接下来的谈话，他记得不很清楚。她背贴着墙站着，瞪着他，时不时掀起围裙一角咬着。他特别记得她这个动作，孩子气得可笑。可她给他压倒一切的印象是恐惧——对一切、对所有人的恐惧，显然唯独除了他。（她后来告诉他，他是世上唯一那时救得了她的人，因为对一个被她笑话过那么多次的人，她实在害怕不起来。）她当然怕格罗戈夫——提他的名字她都要抖——可她也怕那老仆婆，怕这套公寓，怕那间屋，怕那口钟，怕世上每一种声音、每一丝声息。她竟会这样怕！她，他本会说谁、什么都不怕的那一个！这几个星期她必是经了什么，才落到这般田地！……可她对他讲得很少。
+
+===Original===
+
+He urged her at once that she must come away with him, there and then, just as she was. She simply shook her head at that. “No﻿ ﻿… No﻿ ﻿… No﻿ ﻿…” she kept repeating. “You don’t understand.”
+“I do understand,” he answered, always whispering, and with one ear on the door lest the old woman should hear and come in. “We’ve got very little time,” he said. “Grogoff will never let you go if he’s here. I know why you don’t come back﻿—you think we’ll all look down on you for having gone. But that’s nonsense. We are all simply miserable without you.”
+But she simply continued to repeat “No﻿ ﻿… No﻿ ﻿…” Then, as he urged her still further, she begged him to go away. She said that he simply didn’t know what Grogoff would do if he returned and found him, and although he’d gone to a meeting he might return at any moment. Then, as though to urge upon him Grogoff’s ferocity, in little hoarse whispers she let him see some of the things that during these weeks she’d endured. He’d beaten her, thrown things at her, kept her awake hour after hour at night making her sing to him﻿ ﻿… and, of course, worst things, things far, far worse that she would never tell to anybody, not even to Vera! Poor Nina, she had indeed been punished for her innocent impetuosities. She was broken in body and soul; she had faced reality at last and been beaten by it. She suddenly turned away from him, buried her head in her arm, as a tiny child does, and cried.﻿ ﻿…
+It was then that he discovered he loved her. He went to her, put his arm round her, kissed her, stroked her hair, whispering little consoling things to her. She suddenly collapsed, burying her head in his breast and watering his waistcoat with her tears.﻿ ﻿…
+After that he seemed to be able to do anything with her that he pleased. He whispered to her to go and get her hat, then her coat, then to hurry up and come along.﻿ ﻿… As he gave these last commands he heard the door open, turned and saw Masha, Grogoff’s old witch of a servant, facing him.
+The scene that followed must have had its ludicrous side. The old woman didn’t scream or make any kind of noise, she simply asked him what he was doing there; he answered that he was going out for a walk with the mistress of the house. She said that he should do nothing of the kind. He told her to stand away from the door. She refused to move.
+
+===Chinese===
+
+他立刻催她，说她必须马上同他走，就这个样子，说走就走。她只是摇头。“不……不……不……”她只是反复地说，“你不明白。”
+“我明白，”他答，一直压着嗓子，一只耳朵听着门口，怕那老太婆听见进来。“咱们时间很少，”他说，“格罗戈夫要是在家，绝不会放你走。我知道你为什么不回去——你以为我们大家都会因为你出走过而看轻你。那是胡说。没有你，我们一个个都苦透了。”
+可她只是一个劲儿“不……不……”他再催，她反过来求他走。说他根本不知道格罗戈夫要是回来撞见他，会干出什么；虽说他是去开会了，可随时会回来。随后，像是要叫他领教格罗戈夫的凶暴，她用嘶哑的低声一句一句，让他看了这几个星期她受的一些东西。他打过她，朝她摔东西，夜里一小时一小时不叫她睡，逼她唱歌给他听……还有，自然，更坏的，坏得多的那些，她永远不会告诉任何人，连薇拉也不告诉！可怜的妮娜，她那一场天真莽撞，报应实在够重了。她身心都垮了；她终于撞上了现实，被它打倒了。她忽然从他面前转过身去，把头埋进臂弯，像很小的孩子那样，哭了。……
+就在那时他发现他爱她。他走到她跟前，搂住她，亲她，抚她的头发，低声安慰她。她一下子垮了，把头埋进他胸口，眼泪把他的马甲都浸湿了。……
+打那以后，他仿佛要她怎样她就怎样了。他低声叫她去拿帽子，再拿大衣，再快点、跟上。……他正下这几道最后的命令，听见门响，一回头，看见玛莎，格罗戈夫那个老妖婆仆人，正对着他。
+接下来那一场面想必有它滑稽的一面。老太婆没有叫，也没出一点声，只问他在这儿干什么；他答说，他要同这家的女主人出去散散步。她说休想。他叫她从门口让开。她不动。
+
+===Original===
+
+He then rushed at her, caught her round the waist, and a most impossible struggle ensued up and down the middle of the room. He called to Nina to run, and had the satisfaction of seeing her dart through the door like a frightened hare. The old woman bit and scratched and kicked, making sounds all the time like a kettle just on the boil. Suddenly, when he thought that Nina had had time to get well away, he gave the old woman a very unceremonious push which sent her back against Grogoff’s chief cabinet, and he had the comfort to hear the whole of this crash to the ground as he closed the door behind him. Out in the street he found Nina, and soon afterwards an *isvostchick*. She crouched up close against him, staring in front of her, saying nothing, shivering and shivering.﻿ ﻿… As he felt her hot hand shake inside his, he vowed that he would never leave her again. I don’t believe that he ever will.
+So he took her home, and his Knight Errantry was justified at last.
+
+===Chinese===
+
+他随即朝她冲过去，拦腰抱住，屋当间立刻展开了一场绝无可能的扭打。他喊妮娜快跑，眼看她像受惊的野兔一样窜出门去，心满意足。老太婆又咬又抓又踹，嘴里一路响着水壶烧开的声音。估摸妮娜已经跑得够远了，他突然把老太婆非常失礼地一推，推得她倒撞在格罗戈夫的立柜上；他带上身后那扇门，舒舒服服听见那一柜子东西轰然塌地。到了街上他找到妮娜，不久又遇上了一辆马车。她紧紧偎着他，直望着前面，一句话不说，抖，只是抖。……他觉着她滚烫的手在自己手里发抖，发下誓愿：再也不离开她了。我不信他会离开。
+于是他把她送回了家，他的游侠事业到底有了个交代。
+
+### XVI / 十六
+===Original===
+
+These events had for a moment distracted my mind, but as soon as I was alone I felt the ever-increasing burden of my duty towards Markovitch.
+The sensation was absolutely dreamlike in its insistence on the one hand that I should take some kind of action, and its preventing me, on the other, from taking any action at all. I felt the strange inertia of the spectator in the nightmare, who sees the house tumbling about his head and cannot move. Besides, what action could I take? I couldn’t stand over Markovitch, forbid him to stir from the flat, or imprison Semyonov in his room, or warn the police﻿ ﻿… besides, there were now no police. Moreover, Vera and Bohun and the others were surely capable of watching Markovitch. Nevertheless something in my heart insisted that it was I who was to figure in this.﻿ ﻿… Through the dusk of the streets, in the pale ghostly shadows that prelude the coming of the white nights, I seemed to see three pursuing figures, Semyonov, Markovitch, and myself. I was pursuing, and yet held.
+I went back to my flat, but all that night I could not sleep. Already the first music of the May Day processions could be heard, distant trumpets and drums, before I sank into uneasy, bewildered slumber.
+I dreamt then dreams so fantastic and irresolute that I cannot now disentangle them. I remember that I was standing beside the banks of the Neva. The river was rising, flinging on its course in the great tempestuous way that it always has during the first days of its release from the ice. The sky grew darker﻿—the water rose. I sought refuge in the top gallery of a church with light green domes, and from here I watched the flood, first as it covered the quays, tumbling in cascades of glittering water over the high parapet, trickling in little lines and pools, then rising into sheeted levels, then billowing in waves against the walls of the house, flooding the doors and the windows, until so far as the eye could reach there were only high towers remaining above its grasp. I do not know what happened to my security, and saw at length the waters stretch from sky to sky, one dark, tossing ocean.
+The sun rose, a dead yellow; slowly the waters sank again, islands appeared, stretches of mud and waste. Heaving their huge bodies out of the ocean, vast monsters crawled through the mud, scaled and horned, lying like logs beneath the dead sun.
+
+===Chinese===
+
+这些事一时岔开了我的心，可我一独自一人，就又觉出我对马尔科维奇的那份责任，分量越来越沉。
+那感觉绝对像梦：一头逼着我采取某种行动，一头又叫我什么行动也采取不了。我体会到噩梦里看客的那种奇怪的惰性：眼见房子塌到自己头上，却动弹不得。再说，我能采取什么行动？我不能守在马尔科维奇身边，不许他迈出公寓一步；不能把谢苗诺夫锁进他的房间；也不能报警……再说，如今连警察也没有了。何况，薇拉、博亨和其余人 surely 有本事看住马尔科维奇。然而我心里有什么硬坚持着，这回登场的必将是我。……透过街上的暮色，透过白夜将至之前那苍白的、鬼影般的微光，我仿佛看见三个追赶的人影：谢苗诺夫、马尔科维奇，还有我。我在追赶，却又被拽住。
+我回到自己的寓所，可那一夜怎么也睡不着。五一游行队伍最初的乐声已经听得见了，遥远的号角和鼓，然后我才沉进不安的、恍惚的睡眠。
+随后我做的梦那么奇幻、那么无定，如今理不清了。我记得我站在涅瓦河岸。河水在涨，用它开冻头几天惯有的那种狂放的大气势翻腾。天越来越黑——水越涨越高。我逃进一座淡绿色圆顶的教堂的高层回廊，从这里看洪水，先看它淹过河堤，成瀑的发亮的水翻过高高的石栏，一线线一摊摊地淌；随后涨成整片的平镜；随后一浪一浪拍着房子的墙，灌进门和窗，直到目力所及，只剩高塔还露在它抓不到的地方。我的安稳怎么了我不知道，末了只见大水从天边接到天边，一片黑压压翻腾的海洋。
+太阳升起来，一种死黄色；水又慢慢退了，岛屿露出来，一片片泥滩和荒地。庞大的怪物从海洋里挺出巨大的身子，在泥里爬，披着鳞，长着角，像一根根木头躺在死太阳底下。
+
+===Original===
+
+The waters sank﻿—forests rose. The sun sank and there was black night, then a faint dawn, and in the early light of a lovely morning a man appeared standing on the beach, shading his eyes, gazing out to sea. I fancied that in that strong bearded figure I recognised my peasant, who had seemed to haunt my steps so often. Gravely he looked round him, then turned back into the forest.﻿ ﻿…
+Was my dream thus? Frankly I do not know﻿—too neat an allegory to be true, perhaps﻿—and yet there was something of this in it. I know that I saw Boris, and the Rat, and Vera, and Semyonov, and Markovitch, appearing, vanishing, reappearing, and that I was strongly conscious that the submerged and ruined world did not *touch* them, and was only a background to their own individual activities.﻿ ﻿… I know that Markovitch seemed to come to me again and cry, “Be patient﻿ ﻿… be patient.﻿ ﻿… Have faith﻿ ﻿… be faithful!”
+I know that I woke struggling to keep him with me, crying out that he was not to leave me, that that way was danger.﻿ ﻿… I woke to find my room flooded with sunshine, and my old woman looking at me with disapproval.
+“Wake up, Barin,” she was saying, “it’s three o’clock.”
+“Three o’clock?” I muttered, trying to pull myself together.
+“Three in the afternoon﻿ ﻿… I have some tea for you.”
+When I realised the time I had the sensation of the wildest panic. I jumped from my bed, pushing the old woman out of the room. I had betrayed my trust! I had betrayed my trust! I felt assured that some awful catastrophe had occurred, something that I might have prevented. When I was dressed, disregarding my housekeeper’s cries, I rushed out into the street. At my end of the Ekaterinsgofsky Canal I was stopped by great throngs of men and women returning homewards from the procession. They were marching, most of them, in ordered lines across the street, arm in arm, singing the “Marseillaise.”
+Very different from the procession a few weeks before. That had been dumb, cowed, bewildered. This was the movement of a people conscious of their freedom, sure of themselves, disdaining the world. Everywhere bands were playing, banners were glittering, and from the very heart of the soil, as it seemed, the “Marseillaise” was rising.
+Although the sun only shone at brief intervals, there was a sense of spring warmth in the air.
+
+===Chinese===
+
+水退了——森林起来了。太阳落了，一片漆黑的长夜，随后一线淡淡的黎明，在一个可爱的清晨的早光里，海滩上立起一个人，手搭凉棚，望着海出神。我恍惚在那强壮的、有胡子的身影里认出了我的那个农民，他仿佛老是缠着我的脚步。他庄严地四下看了看，随后转身回森林里去了。……
+我的梦是这样的吗？坦白说，我不知道——这个寓言太工整，兴许不是真的——可里面总有几分这个。我知道我看见了鲍里斯、“耗子”、薇拉、谢苗诺夫和马尔科维奇，出现了，隐没了，又出现；我还强烈地意识到，那个淹没了的、破败的世界根本没碰着他们，只是他们各自活动的背景。……我知道马尔科维奇仿佛又来到我面前，喊道：“要有耐心……要有耐心。……要有信……要忠！”
+我知道我惊醒了，挣扎着要留住他，喊着他别丢下我，那条路是危险。……醒来只见满屋阳光，我的老太婆正一脸不以为然地望着我。
+“醒醒，老爷，”她说着，“三点了。”
+“三点？”我咕哝着，想让自己清醒过来。
+“下午三点……我给您沏了茶。”
+一明白时辰，我一阵最狂乱的恐慌。我从床上跳起来，把老太婆推出屋去。我辜负了我的托付！我辜负了我的托付！我确信出了什么可怕的大祸，什么我本可以拦住的事。穿好衣裳，不顾管家婆的叫喊，我冲上街去。在叶卡捷琳戈夫运河我这头，我被游行归来的人群拦住了，男男女女，浩浩荡荡。他们大半排着整齐的横列过街，挽着胳膊，唱着《马赛曲》。
+同几个星期前那场游行何其不同。那一场是哑的、怯的、惶惶的。这一场是一个自觉自由的民族的步伐，自信，睥睨世界。四面八方乐队在奏，旗帜在闪，《马赛曲》仿佛从泥土的心脏里升起来。
+太阳虽然只断断续续地照，空气里已有一股春的暖意。
+
+===Original===
+
+For some time I could not cross the street, then I broke through and almost ran down the deserted stretch of the Canal. I arrived almost breathless at the door in the English Prospect. There I found Sacha watching the people and listening to the distant bands.
+“Sacha!” I cried, “is Alexei Petrovitch at home?”
+“No, Barin,” she answered, looking at me in some surprise. “He went out about a quarter of an hour ago.”
+“And Nicholas Markovitch?”
+“He went out just now.”
+“Did he tell you where he was going?”
+“No, Barin, but I heard Alexei Petrovitch tell him, an hour back, that he was going to Katerinhof.”
+I did not listen to more. I turned and went. Katerinhof was a park, ten minutes distant from my island; it was so called because there was there the wooden palace of Katherine the Great. She had once made it her place of summer residence, but it was now given over to the people and was, during the spring and summer, used by them as a kind of fair and pleasure-garden. The place had always been to me romantic and melancholy, with the old faded wooden palace, the deserted ponds, and the desolate trees. I had never been there in the summer. I don’t know with what idea I hurried there. I can only say that I had no choice but to go, and that I went as though I were still continuing my dream of the morning.
+Great numbers of people were hurrying there also. The road was thronged, and many of them sang as they went.
+Looking back now it has entirely a dreamlike colour. I stepped from the road under the trees, and was at once in a world of incredible fantasy. So far as the eye could see there were peasants; the air was filled with an indescribable din. As I stepped deeper into the shelter of the leafless trees the colour seemed, like fluttering banners, to mingle and spread and sway before my eyes. Near to me were the tub-thumpers now so common to us all in Petrograd﻿—men of the Grogoff kind stamping and shouting on their platforms, surrounded by open-mouthed soldiers and peasants.
+Here, too, were the quacks such as you might see at any fair in Europe﻿—quack dentists, quack medicine-men, men with ointments for healing sores, men with pills, and little bottles of bright liquid, and tricks for ruptures and broken legs and arms. A little way beyond them were the pedlars. Here were the wildest men in the world.
+
+===Chinese===
+
+有好一阵我过不了街，随后我冲开人群，沿着空荡荡的那段运河几乎跑起来。到英国大街那扇门时，我已经上气不接下气。我看见萨莎在门口看人群，听远处的乐队。
+“萨莎！”我喊，“阿列克谢·彼得罗维奇在家吗？”
+“不在，老爷，”她有些诧异地望着我说，“他一刻钟前出去了。”
+“那尼古拉斯·马尔科维奇呢？”
+“他刚刚出去。”
+“他说去哪儿了吗？”
+“没说，老爷，可我听见阿列克谢·彼得罗维奇一个钟头前对他说，他要去看卡捷琳霍夫。”
+我没再听下去，转身就走。卡捷琳霍夫是一座园子，离我的岛十分钟路；得这个名字，是因为那里有叶卡捷琳娜女皇的木宫殿。她一度拿它做夏宫，如今已交给人民，春夏两季被他们当集市和游乐园用。那地方在我眼里一向又罗曼蒂克又凄凉，旧木宫褪了色，池塘荒着，树木寂寞。我从没在夏天去过。我说不清自己急着去那里怀着什么念头，只能说，我别无选择，非去不可，而且我走去，仿佛还在续早晨那场梦。
+大批的人也正往那儿赶。路上挤满了人，许多一路唱着歌。
+如今回头看，那一切完全是一场梦的颜色。我一从大路跨进树下，立刻进了个奇幻得不可思议的世界。极目所望全是乡下人；空气里是一片没法形容的嘴闹。我朝光秃秃的树的荫庇里越走越深，那些颜色仿佛像飘动的旗，在我眼前搅和、铺展、摇荡。我近旁是那些鼓动家——如今我们彼得格勒人人都看惯了——格罗戈夫那一类家伙，在他们的台子上顿足喊叫，四周围着张大了嘴的士兵和农民。
+这里还有江湖郎中，欧洲随便哪个集市上都见得着的那种——拔牙的郎中，卖药的郎中，卖生肌膏的，卖丸药的，卖一小瓶一小瓶亮晶晶药水的，还有专治疝气和断手断腿的招数。再过去一点是小贩。这儿有全世界最无法无天的人。
+
+===Original===
+
+Tartars and Letts and Indians, Asiatics with long yellow faces, and strange fellows from Northern Russia. They had everything to sell, bright beads and looking-glasses and little lacquered trays, coloured boxes, red and green and yellow, lace and silk and cloths of every colour, purple and crimson and gold. From all these men there rose a deafening gabble.
+I pressed farther, although the crowd now around me was immense, and so I reached the heart of the fair. Here were enormous merry-go-rounds, and I had never seen such glittering things. They were from China, Japan, where you will. They were hung in shining, gleaming colours, covered with tinsel and silver, and, as they went tossing round, emitting from their hearts a wild barbaric wail that may have been, in some far Eastern city, the great song of all the lovers of the world for all I know, the colours flashed and wheeled and dazzled, and the light glittered from stem to stem of the brown silent trees. Here was the very soul of the East. Near me a Chinaman, squatting on his haunches, was showing before a gaping crowd the exploits of his trained mice, who walked up and down little crimson ladders, poked their trembling noses through holes of purple silk, and ran shivering down precipices of golden embroidery. Near to him two Japanese were catching swords in their mouths, and beyond them again a great number of Chinese were tumbling and wrestling, and near to them again some Japanese children did little tricks, catching coloured balls in wooden cups and turning somersaults.
+Around all these a vast mass of peasants pushed and struggled. Like children they watched and smiled and laughed, and always, like the flood of the dream, their numbers seemed to increase and increase.﻿ ﻿…
+The noise was deafening, but always above the merry-go-rounds and the cheap-jacks and the shrill screams of the Japanese and the cries of the pedlars I heard the chant of the “Marseillaise” carried on high through the brown leafless park. I was bewildered and dazzled by the noise and the light. I turned desperately, pushing with my hands as one does in a dream.
+Then I saw Markovitch and Semyonov.
+I had no doubt at all that the moment had at last arrived. It was as though I had seen it all somewhere before. Semyonov was standing a little apart leaning against a tree, watching with his sarcastic smile the movements of the crowd.
+
+===Chinese===
+
+鞑靼人、列特人、印度人，长着黄长脸的亚洲人，还有俄国北边来的怪家伙。他们什么都卖，亮珠子、小镜子、描漆小托盘，红的绿的黄的颜色盒子，各种颜色的花边、绸子和布，紫的、绯的、金的。所有这些人的嘴里升起一片震耳欲聋的聒噪。
+我接着往里挤，四围的人群已经无比庞大，就这样我挤到了集市的中心。这里有巨大的旋转木马，我从没见过那样闪闪发光的东西。它们来自中国、日本，哪儿随你说。它们挂着发亮的、闪彩的颜色，糊满金银箔，转起来时从心里发出一支野蛮的呼啸，兴许在哪座远东的城里，正是普天下恋人共唱的大歌，也说不定；那些颜色闪烁着、旋转着、炫人眼目，光从一株株棕色的无言的树身上溜到另一株。这里正是东方的魂灵。我旁边一个中国人蹲着，向围看的人群表演他驯鼠的绝技，老鼠在深红色的小梯子上爬上爬下，把哆哆嗦嗦的鼻子从紫绸的洞里探出来，顺着金绣的悬崖发抖地跑下去。他旁边两个日本人用嘴接剑，再过去一大群中国人在翻筋斗摔跤，他们旁边几个日本小孩耍小把戏，用木杯接彩球，翻跟头。
+这一切四周围着黑压压的一大批农民，推推搡搡。他们像孩子一样看着、微笑着、大笑着，而且总像梦里那洪水一样，人数仿佛越涨越多。……
+噪声震耳欲聋，可总是越过旋转木马、越过卖便宜货的小贩、越过日本人的尖叫和小贩的吆喝，我听见《马赛曲》的歌声高扬在棕色无叶的园子上空。噪声和光晃得我又乱又花。我拼命转身，像梦里那样用手推开人群。
+随后我看见了马尔科维奇和谢苗诺夫。
+我毫不怀疑，时刻终于到了。就仿佛这一切我从前在哪儿见过。谢苗诺夫略微站在一边，倚着一棵树，带着他讥诮的笑看着人群的动向。
+
+===Original===
+
+Markovitch was a little way off. I could see his eyes fixed absolutely on Semyonov. He did not move nor notice the people who jostled him. Semyonov made a movement with his hand as though he had suddenly come to some decision. He walked slowly away in the direction of the palace. Markovitch, keeping a considerable distance from him, followed. For a moment I was held by the crowd around me, and when at last I got free Semyonov had disappeared, and I could just see Markovitch turning the corner of the palace.
+I ran across the grass, trying to call out, but I could not hear my own voice. I turned the corner, and instantly I was in a strange place of peace. The old building with its wooden lattices and pillars stood melancholy guard over the dead pond on whose surface some fragments of ice still lay. There was no sun, only a heavy, oppressive air. All the noise was muffled as though a heavy door had swung to.
+They were standing quite close to me. Semyonov had turned and faced us both. I saw him smile, and his lips moved. A moment later I saw Markovitch fling his hand forward, and in the air the light on the revolver twinkled. I heard no sound, but I saw Semyonov raise his arm, as though in self-defence. His face, lifted strangely to the bare branches, was triumphant, and I heard quite clearly the words, like a cry of joy and welcome:
+“At last!﻿ ﻿… At last!”
+He tumbled forward on his face.
+I saw Markovitch turn the revolver on himself, and then heard a report, sharp and deafening, as though we had been in a small room. I saw Markovitch put his hand to his side, and his mouth, open as though in astonishment, was suddenly filled with blood. I ran to him, caught him in my arms; he turned on me a face full of puzzled wonder, I caught the word “Vera,” and he crumpled up against my heart.
+Even as I held him, I heard coming closer and closer the rough triumphant notes of the “Marseillaise.”
+
+===Chinese===
+
+马尔科维奇离他有一小截路。我看得出他的眼睛死死钉在谢苗诺夫身上。他一动不动，撞他的人也不觉。谢苗诺夫的手动了一下，仿佛忽然打定了什么主意。他朝宫殿的方向慢慢走去。马尔科维奇同他保持相当的距离，跟了上去。有一阵我被身边的人群缠住，等终于脱开身，谢苗诺夫已经不见了，我只来得及看见马尔科维奇转过宫殿的墙角。
+我跑过草地，想喊，可我听不见自己的声音。我转过墙角，霎时进了一片奇怪的安宁之地。那座旧建筑，带着木格子和木柱，忧郁地守着死寂的池塘，塘面还躺着几片残冰。没有太阳，只有一股沉闷压抑的空气。所有的噪声都闷住了，仿佛一扇厚门砰地关上。
+他们站得离我很近。谢苗诺夫已转过身来，面对我们两个。我看见他微笑，嘴唇动了动。片刻后，我看见马尔科维奇的手朝前挥出，空中，左轮枪上的一点光闪了闪。我没有听见枪声，只看见谢苗诺夫抬起手臂，像是在自卫。他的脸古怪地仰向光秃秃的枝桠，是得胜的脸，我还清清楚楚听见那句话，像一声欢喜的、迎迓的呼喊：
+“到底来了！……到底来了！”
+他脸朝下载倒。
+我看见马尔科维奇把左轮枪转过来对准自己，随后听见一声枪响，又尖又震，仿佛我们是在一间小屋里。我看见马尔科维奇把手按到腰上，他那因惊讶而张开的嘴，忽然涌满了血。我奔过去，把他抱进怀里；他朝我转过一张满是困惑惊奇的脸，我捕捉到“薇拉”两个字，随后他瘫软在我心头。
+就在我抱着他的时候，我听见《马赛曲》那粗犷得胜的调子，越走越近，越走越近。
 
 ## Endnotes / 尾注
 ===Original===
@@ -4957,2631 +7585,3 @@ his friendship
 5. 新生活！ ↩︎
 6. 正是。 ↩︎
 7. 对极了！对极了！对极了！ ↩︎
-
-===Original===
-
-> In the eastern quarter dawn breaks, the stars flicker pale.
-
-The morning cock at Ju-nan mounts the wall and crows.
-
-The songs are over, the clock run down, but still the feast is set.
-
-The Moon grows dim and the stars are few; morning has come to the world.
-
-At a thousand gates and ten thousand doors the fish-shaped keys turn;
-
-Round the Palace and up by the Castle, the crows and magpies are flying.
-> — “Cockcrow Song,” Anon. (1st Century BC)
-
-===Chinese===
-
-> 东方欲明星烂烂，
-
-汝南晨鸡登坛唤。
-
-曲终漏尽严具陈，
-
-月没星稀天下旦。
-
-千门万户递鱼钥，
-
-宫中城上飞乌鹊。
-> ——《鸡鸣歌》，无名氏（公元前一世纪）
-
-### I / 一
-===Original===
-
-There are certain things that I feel, as I look through this bundle of manuscript, that I must say. The first is that of course no writer ever has fulfilled his intention and no writer ever will; secondly, that there was, when I began, another intention than that of dealing with my subject adequately, namely that of keeping myself outside the whole of it; I was to be, in the most abstract and immaterial sense of the word, a voice, and that simply because this business of seeing Russian psychology through English eyes has no excuse except that it *is* English. That is its only interest, its only atmosphere, its only motive, and if you are going to tell me that any aspect of Russia psychological, mystical, practical, or commercial seen through an English medium is either Russia as she really is or Russia as Russians see her, I say to you, without hesitation, that you don’t know of what you are talking.
-Of Russia and the Russians I know nothing, but of the effect upon myself and my ideas of life that Russia and the Russians have made during these last three years I know something. You are perfectly free to say that neither myself nor my ideas of life are of the slightest importance to anyone. To that I would say that anyone’s ideas about life are of importance and that anyone’s ideas about Russian life are of interest﻿ ﻿… and beyond that, I have simply been compelled to write. I have not been able to help myself, and all the faults and any virtues in this story come from that. The facts are true, the inferences absolutely my own, so that you may reject them at any moment and substitute others. It is true that I have known Vera Michailovna, Nina, Alexei Petrovitch, Henry, Jerry, and the rest﻿—some of them intimately﻿—and many of the conversations here recorded I have myself heard. Nevertheless the inferences are my own, and I think there is no Russian who, were he to read this book, would not say that those inferences were wrong. In an earlier record, to which this is in some ways a sequel,1 my inferences were, almost without exception, wrong, and there is no Russian alive for whom this book can have any kind of value except as a happy example of the mistakes that the Englishman can make about the Russian.
-But it is over those very mistakes that the two souls, Russian and English, so different, so similar, so friendly, so hostile, may meet.﻿ ﻿…
-
-===Chinese===
-
-翻检这一捆稿子，有几件事我觉得必须说。头一件：当然，从来没有作家实现过他的意图，将来也不会有；第二件：动笔时我还有另一个意图，除了把题材处理周全之外——那就是把自己置身于整个故事之外。我本来只该做——就这个词最抽象、最无形的意义说——一个声音，而这仅仅因为，用英国的眼睛看俄国的灵魂这件事，若说还有什么理由，那理由就是它是英国的。那是它全部的趣味、全部的气氛、全部的动机；你要是想对我说，透过一个英国中介看到的俄国的任何一面——心理的、神秘的、实际的或商业的——要么是俄国本来的样子，要么是俄国人眼中的俄国，那我毫不迟疑地对你说：你根本不知道自己在说什么。
-俄国和俄国人，我一无所知；可这三年来，俄国和俄国人加在我本人和我的生活观念上的影响，我知道一些。你完全有自由说，我和我的生活观念对谁都无足轻重。对此我要说：任何人的生活观念都举足轻重，任何人关于俄国生活的观念都有趣味……再说，我简直是被迫非写不可。我管不住自己，这个故事里一切的毛病和任何的好处都来源于此。事实是真的，推论全然是我自己的，所以你随时可以拒收，另换一套。我确实认识薇拉·米哈伊洛夫娜、妮娜、阿列克谢·彼得罗维奇、亨利、杰里和其余的人——其中几位过从甚密——这里记录的许多谈话是我亲耳听见的。尽管如此，推论仍是我自己的，而且我想，随便哪个俄国人读了这本书，都会说那些推论错了。在先前那一部记录里——本书在某些方面是它的续篇——我的推论几乎无一例外都错了；对今天活着的任何一个俄国人，这本书都谈不上任何价值，除了作为一个愉快的例证，证明英国人关于俄国人能犯多大的错。
-可恰恰是隔着这些错，这两个灵魂，俄国的和英国的，那么不同、那么相似、那么友好、那么敌对，才得相会。……
-
-===Original===
-
-And in any case the thing has been too strong for me. I have no other defence. For one’s interest in life is stronger, God knows how much stronger, than one’s discretion, and one’s love of life than one’s wisdom, and one’s curiosity in life than one’s ability to record it. At least, as I have said, I have endeavoured to keep my own history, my own desires, my own temperament out of this, as much as is humanly possible.﻿ ﻿…
-And the facts are true.
-
-===Chinese===
-
-再 说，这件事对我来说实在太强了。此外我拿不出别的辩护。人对生活的兴味，天知道比人的分寸强多少，人对生活的爱比人的智慧强，人对生活的好奇比人记录生活的本事强。至少，如我所说，我已尽力把我自己的历史、我自己的欲望、我自己的脾气，从这本书里排除出去，尽了人力所能达到的限度。……
-而事实是真的。
-
-### II / 二
-===Original===
-
-They had been travelling for a week, and had quite definitely decided that they had nothing whatever in common. As they stood there, lost and desolate on the grimy platform of the Finland station, this same thought must have been paramount in their minds: “Thank God we shan’t have to talk to one another any longer. Whatever else may happen in this strange place that at least we’re spared.” They were probably quite unconscious of the contrast they presented, unconscious because, at this time, young Bohun never, I should imagine, visualised himself as anything more definite than absolutely “right,” and Lawrence simply never thought about himself at all. But they were perfectly aware of their mutual dissatisfaction, although they were of course absolutely polite. I heard of it afterwards from both sides, and I will say quite frankly that my sympathy was all with Lawrence. Young Bohun can have been no fun as a travelling companion at that time. If you had looked at him there standing on the Finland station platform and staring haughtily about for porters you must have thought him the most self-satisfied of mortals. “That fellow wants kicking,” you would have said. Good-looking, thin, tall, large black eyes, black eyelashes, clean and neat and “right” at the end of his journey as he had been at the beginning of it, just foreign-looking enough with his black hair and pallor to make him interesting﻿—he was certainly arresting. But it was the self-satisfaction that would have struck anyone. And he had reason; he was at that very moment experiencing the most triumphant moment of his life.
-He was only twenty-three, and was already as it seemed to the youthfully limited circle of his vision, famous. Before the war he had been, as he quite frankly admitted to myself and all his friends, nothing but ambitious. “Of course I edited the *Granta* for a year,” he would say, “and I don’t think I did it badly.﻿ ﻿… But that wasn’t very much.”
-No, it really wasn’t a great deal, and we couldn’t tell him that it was. He had always intended, however, to be a great man; the *Granta* was simply a stepping-stone. He was already, during his second year at Cambridge, casting about as to the best way to penetrate, swiftly and securely, the fastnesses of London journalism. Then the war came, and he had an impulse of perfectly honest and selfless patriotism﻿ ﻿…
-
-===Chinese===
-
-他们已经同行了一个星期，并且十分明确地断定彼此毫无共同之处。此刻他们站在芬兰站肮脏的月台上，迷茫而凄凉，心里想必都转着同一个念头：“感谢上帝，咱们再不用彼此说话了。这个古怪地方还要出什么乱子随它去，至少这一样是免了。”他们多半全然不觉得自己合起来是多么鲜明的一对——不觉得，因为那时的博亨，我想，从没把自己想象成比绝对“正确”更具体的东西，而劳伦斯则压根不想自己。可他们对彼此的不满心里透亮，虽然礼数上自然一丝不差。这事我后来从两边都听说了，坦白讲，我的同情全在劳伦斯一边。那时的小博亨做旅伴，准不是个乐子。你只要看见他站在芬兰站的月台上，傲然四顾找搬运夫，一定当他是最自满的凡人。“那家伙欠踹，”你会这样说。英俊，瘦高，黑色的大眼睛，黑睫毛，一路下来同启程时一样干净、齐整、“正确”，黑头发加苍白脸，那点外国味恰到好处地叫人觉得有趣——他确实是惹眼的。可谁都会先挨上那股自满。他有他的理由：此刻他正经历着一生最得胜的时刻。
-他只有二十三岁，而且，以他那年轻人有限的视野看，已经成名。战前，正如他对我、对所有朋友坦白承认的，他一无所有，只有野心。“当然，我编过一年《格兰塔》，”他会说，“而且我不认为编得坏。……可那也不算什么。”
-是，那确实算不得什么，我们也照实不能说它算什么。然而他一向打定主意要做个大人物；《格兰塔》不过一块垫脚石。在剑桥的第二年，他已经在盘算怎样又快又稳地打进伦敦新闻界的堡垒。随后战争来了，他起了一阵完全诚实、无私的爱国冲动……
-
-===Original===
-
-, not quite selfless perhaps, because he certainly saw himself as a mighty hero, winning V.C.’s and saving forlorn hopes, finally received by his native village under an archway of flags and mottoes (the local postmaster, who had never treated him very properly, would make the speech of welcome). The reality did him some good, but not very much, because when he had been in France only a fortnight he was gassed and sent home with a weak heart. His heart remained weak, which made him interesting to women and allowed time for his poetry. He was given an easy post in the Foreign Office and, in the autumn of 1916 he published *Discipline: Sonnets and Poems*. This appeared at a very fortunate moment, when the more serious of British idealists were searching for signs of a general improvement, through the stress of war, of poor humanity.﻿ ﻿… “Thank God, there are our young poets,” they said.
-The little book had excellent notices in the papers, and one poem in especial “How God spoke to Jones at Breakfast-time” was selected for especial praise because of its admirable realism and force. One paper said that the British breakfast-table lived in that poem “in all its tiniest most insignificant details,” as no breakfast-table, save possibly that of Major Pendennis at the beginning of *Pendennis* has lived before. One paper said, “Mr. Bohun merits that much-abused word ‘genius.’ ”
-The young author carried these notices about with him and I have seen them all. But there was more than this. Bohun had been for the last four years cultivating Russian. He had been led into this through a real, genuine interest. He read the novelists and set himself to learn the Russian language. That, as anyone who has tried it will know is no easy business, but Henry Bohun was no fool, and the Russian refugee who taught him was no fool. After Henry’s return from France he continued his lessons, and by the spring of 1916 he could read easily, write fairly, and speak atrociously. He then adopted Russia, an easy thing to do, because his supposed mastery of the language gave him a tremendous advantage over his friends. “I assure you that’s not so,” he would say. “You can’t judge Chekhov till you’ve read him in the original. Wait till you can read him in Russian.” “No, I don’t think the Russian characters are like that,” he would declare.
-
-===Chinese===
-
-也许不十分无私，因为他分明看见自己是个大英雄，赢得维多利亚十字勋章，挽回绝望的战局，末了由家乡的父老在旗子和标语的拱门下迎接（一直没把他当回事的本地邮政局长将致欢迎辞）。现实给了他一点好处，但不多，因为他到法国才两个星期就中了毒气，心脏带着毛病被送回了家。他的心脏一直没好利索，这叫他在女人眼里有趣起来，也给他的诗留出了工夫。他在外交部得了个清闲职位，1916年秋天出版了《纪律：十四行诗与诗歌》。它出的时机极好，英国理想主义者中比较严肃的那一派，正苦于战事，四处搜寻人性普遍好转的迹象。……“感谢上帝，还有我们的青年诗人，”他们说。
-这本小书在报上得了极好的评论，特别有一首《上帝如何在早餐时对琼斯说话》，因它那可赞的写实和力度被挑出来特别表扬。一家报纸说，英国的早餐桌活在那首诗里，“连最细小、最不起眼的细节都全了”，自古没有哪张早餐桌这样活过，也许《潘登尼斯》开头潘登尼斯少校那张除外。另一家报纸说：“博亨先生当得起那个用滥了的词——‘天才’。”
-年轻的作者把这些评论随身带着，我全都看过。还不止这些。博亨四年来一直在修俄文。领他进门的，是一份真真切切的兴趣。他读小说家们，下决心学俄语。谁试过谁知道，那不是桩容易事，可亨利·博亨不是傻子，教他的那位俄国流亡者也不是。亨利从法国回来后继续上课，到1916年春，他读已经轻松，写还过得去，说得一塌糊涂。于是他收养了俄国，这容易得很，因为他那想象中的语言优势叫他大大压过朋友们一头。“我向你保证不是那样的，”他会说，“契诃夫你没读原文就评不了。等你读得懂俄文再说。”“不，我认为俄国人不是那个样子，”他会宣布。
-
-===Original===
-
-“It’s a queer thing, but you’d almost think I had some Russian blood in me﻿ ﻿… I sympathise so.” He followed closely the books that emphasised the more sentimental side of the Russian character, being of course grossly sentimental himself at heart. He saw Russia glittering with fire and colour, and Russians, large, warm, and simple, willing to be patronised, eagerly confessing their sins, rushing forward to make him happy, entertaining him forever and ever with a free and glorious hospitality.
-“I really think I do understand Russia,” he would say modestly. He said it to me when he had been in Russia two days.
-Then, in addition to the success of his poems and the general interest that he himself aroused the final ambition of his young heart was realised. The Foreign Office decided to send him to Petrograd to help in the great work of British propaganda.
-He sailed from Newcastle on December 2, 1916.﻿ ﻿…
-
-===Chinese===
-
-“怪事，你几乎要以为我身上有俄国血统……我太同情他们了。”他紧追那些渲染俄国人性格中伤感一面的书，自己骨子里当然也是伤感得一塌糊涂。他看见俄国火光与彩色闪亮，俄国人高大、热心、单纯，乐意受人抬举，急切地忏悔自己的罪，抢着来叫他高兴，用自由而豪爽的殷勤招待他，永世无穷。
-“我真觉得我懂俄国，”他会谦虚地说。到俄国的第三天，他就对我说了这句话。
-随后，除了诗集的成功和他本人引起的普遍兴趣，他这颗年轻的心最后一个抱负也实现了。外交部决定派他去彼得格勒，协助英国宣传的大业。
-他于1916年12月2日自纽卡斯尔启航。……
-
-### III / 三
-===Original===
-
-At this point I am inevitably reminded of that other Englishman who, two years earlier than Bohun, had arrived in Russia with his own pack of dreams and expectations.
-But John Trenchard, of whose life and death I have tried elsewhere to say something, was young Bohun’s opposite, and I do not think that the strange unexpectedness of Russia can he exemplified more strongly than by the similarity of appeal that she could make to two so various characters. John was shy, self-doubting, humble, brave, and a gentleman﻿—Bohun was brave and a gentleman, but the rest had yet to be added to him. How he would have patronised Trenchard if he had known him! And yet at heart they were not perhaps so dissimilar. At the end of my story it will be apparent, I think, that they were not.
-That journey from Newcastle to Bergen, from Bergen to Torneo, from Torneo to Petrograd is a tiresome business. There is much waiting at Customhouses, disarrangement of trains and horses and meals, long wearisome hours of stuffy carriages and grimy windowpanes. Bohun I suspect suffered, too, from that sudden sharp precipitance into a world that knew not *Discipline* and recked nothing of the *Granta*. Obviously none of the passengers on the boat from Newcastle had ever heard of *Discipline*. They clutched in their hands the works of Mr. Oppenheim, Mr. Compton Mackenzie, and Mr. O’Henry and looked at Bohun, I imagine, with indifferent superiority. He had been told at the Foreign Office that his especial travelling companion was to be Jerry Lawrence. If he had hoped for anything from this direction one glance at Jerry’s brick-red face and stalwart figure must have undeceived him. Jerry, although he was now thirty-two years of age, looked still very much the undergraduate. My slight acquaintance with him had been in those earlier Cambridge days, through a queer mutual friend, Dune, who at that time seemed to promise so magnificently, who afterwards disappeared so mysteriously. You would never have supposed that Lawrence, Captain of the University Rugger during his last two years, Captain of the English team through all the Internationals of the season 1913﻿–﻿14, could have had anything in common, except football, with Dune, artist and poet if ever there was one. But on the few occasions when I saw them together it struck me that football was the very least part of their common ground.
-
-===Chinese===
-
-写到这里，我不免想起另一个英国人，比博亨早两年，揣着自己的一包梦想和期望来到俄国。
-可是约翰·特伦查德——他的生死我已在别处试写过一些——恰恰是小博亨的反面；俄国能以同样的魅力吸引两个如此不同的人，再没有比这更有力地说明她那出人意料的怪了。约翰害羞、自疑、谦卑、勇敢，是个绅士——博亨也勇敢，也是绅士，可其余几样还得慢慢往他身上添。他要是认识了特伦查德，会怎样抬举他啊！然而骨子里，他们俩也许并不那么不同。到我故事的结尾，我想会看得很清楚：确实不远。
-从纽卡斯尔到卑尔根，从卑尔根到托尔尼奥，从托尔尼奥到彼得格勒，这样一趟旅途是件烦人的营生。海关久等，火车马匹饭食种种乱套，闷罐车厢和发乌的窗玻璃，一熬长长的几个钟头。我疑心博亨还另有一层苦：猛地跌进一个不识《纪律》、不知《格兰塔》为何物的世界。纽卡斯尔船上那些乘客，显然一个也没听说过《纪律》。他们手里攥着奥本海姆先生、康普顿·麦肯齐先生、欧·亨利先生的大作，我想，用一种漠然的了优越打量博亨。外交部通知过他，与他同行的特别旅伴是杰里·劳伦斯。他若还朝这头指望过什么，只消看一眼杰里那砖红的脸和结实的身板就该醒悟了。杰里虽已三十二岁，看上去仍十足是个大学生。我同他的那点相识是在早年的剑桥，靠一位古怪的共同朋友邓恩，那人当年前途显得那么辉煌，后来消失得那么神秘。你绝想不到劳伦斯——最后两年是大学橄榄球队的队长，1913–14赛季整个国际赛期间英格兰队的队长——除了足球还能同邓恩——不折不扣的艺术家兼诗人——有什么共同语言。可我同他们俩在一起的那几回，都觉出足球在他们共同的地盘里，还是顶小顶小的一块。
-
-===Original===
-
-And that was the first occasion on which I suspected that Jerry Lawrence was not quite what he seemed.﻿ ﻿…
-I can imagine Lawrence standing straddleways on the deck of the *Jupiter*, his short thick legs wide apart, his broad back indifferent to everything and everybody, his rather plump, ugly, good-natured face staring out to sea as though he saw nothing at all. He always gave the impression of being half asleep, he had a way of suddenly lurching on his legs as though in another moment his desire for slumber would be too strong for him, and would send him crashing to the ground. He would be smoking an ancient briar, and his thick red hands would be clasped behind his back.﻿ ﻿…
-No encouraging figure for Bohun’s aestheticism.
-I can see as though I had been present Bohun’s approach to him, his patronising introduction, his kindly suggestion that they should eat their meals together, Jerry’s smiling, lazy acquiescence. I can imagine how Bohun decided to himself that “he must make the best of this chap. After all, it was a long tiresome journey, and anything was better than having no one to talk to.﻿ ﻿…” But Jerry, unfortunately, was in a bad temper at the start. He did not want to go out to Russia at all. His father, old Stephen Lawrence, had been for many years the manager of some works in Petrograd, and the first fifteen years of Jerry’s life had been spent in Russia. I did not, at the time when I made Jerry’s acquaintance at Cambridge, know this; had I realised it I would have understood many things about him which puzzled me. He never alluded to Russia, never apparently thought of it, never read a Russian book, had, it seemed, no connection of any kind with any living soul in that country.
-Old Lawrence retired, and took a fine large ugly palace in Clapham to end his days in.﻿ ﻿…
-Suddenly, after Lawrence had been in France for two years, had won the Military Cross there and, as he put it, “was just settling inside his skin,” the authorities realised his Russian knowledge, and decided to transfer him to the British Military Mission in Petrograd. His anger when he was sent back to London and informed of this was extreme. He hadn’t the least desire to return to Russia, he was very happy where he was, he had forgotten all his Russian; I can see him, saying very little, looking like a sulky child and kicking his heel up and down across the carpet.
-
-===Chinese===
-
-而我头一回起疑心，杰里·劳伦斯不是他表面的那个样子，就是在那时。……
-我想象得出劳伦斯叉开腿立在“朱庇特号”的甲板上，两条短粗的腿分得开开的，宽阔的背对一切人一切事都不理会，那张相当肥蠢、和气的脸望着海，仿佛什么也没看见。他总给人半睡半醒的印象，还有个忽然朝一边晃的毛病，仿佛再过一刻睡意就要压倒他，把他撂倒在甲板上。他会叼着一杆老山毛榉烟斗，两只粗红的手反剪在背后。……
-对博亨的审美，这可不是个提气的形象。
-我仿佛亲眼看见博亨怎样凑近他，抬举地自我引见，好心提议两人搭伙吃饭，杰里含笑懒懒地应承。我想象得出博亨怎样暗自打定主意：“这家伙只好凑合。到底路长人乏，总比没人说话强。……”可不幸，杰里一上来就在火头上。他压根不想去俄国。他父亲老斯蒂芬·劳伦斯多年来在彼得格勒当一家工厂的经理，杰里一生头十五年就是在俄国过的。我在剑桥结识杰里那会儿不知道这层；若知道，他身上许多叫我不解的事我早就懂了。他从不提俄国，显然也从不想它，一本俄国书也不读，同那个国家的活人仿佛没有一丝一毫的牵连。
-老劳伦斯退了休，在克拉彭置下一座又大又丑的好宅子养老。……
-忽然，劳伦斯在法国待满两年、得了军功十字勋章、“正像他自己说的，刚刚在自己这层皮里住安稳”，上头想起了他的俄文底子，决定调他去彼得格勒的英国军事使团。被送回伦敦、接到调令时，他的火气大极了。他一点也不想回俄国，眼下这样他很快活，俄文他忘了个精光；我看得见他，话不多，像个赌气的孩子，鞋跟在地毯上一下一下地磕。
-
-===Original===
-
-“Just the man we want out there, Lawrence,” he told me somebody said to him; “keep them in order.”
-“Keep them in order!” That tickled his sense of humour. He was to laugh frequently, afterwards, when he thought of it. He always chewed a joke as a cow chews the cud.
-So that he was in no pleasant temper when he met Bohun on the decks of the *Jupiter*. That journey must have had its humours for any observer who knew the two men. During the first half of it I imagine that Bohun talked and Lawrence slumbered. Bohun patronised, was kind and indulgent, and showed very plainly that he thought his companion the dullest and heaviest of mortals. Then he told Lawrence about Russia; he explained everything to him, the morals, psychology, fighting qualities, strengths, and weaknesses. The climax arrived when he announced: “But it’s the mysticism of the Russian peasant which will save the world. That adoration of God.﻿ ﻿…”
-“Rot!” interrupted Lawrence.
-Bohun was indignant. “Of course if you know better﻿—” he said.
-“I do,” said Lawrence, “I lived there for fifteen years. Ask my old governor about the mysticism of the Russian peasant. He’ll tell you.”
-Bohun felt that he was justified in his annoyance. As he said to me afterwards: “The fellow had simply been laughing at me. He might have told me about his having been there.” At that time, to Bohun, the most terrible thing in the world was to be laughed at.
-After that Bohun asked Jerry questions. But Jerry refused to give himself away. “I don’t know,” he said, “I’ve forgotten it all. I don’t suppose I ever did know much about it.”
-At Haparanda, most unfortunately, Bohun was insulted. The Swedish Customs Officer there, tired at the constant appearance of self-satisfied gentlemen with Red Passports, decided that Bohun was carrying medicine in his private bags. Bohun refused to open his portmanteau, simply because he “was a courier and wasn’t going to be insulted by a dirty foreigner.” Nevertheless “the dirty foreigner” had his way and Bohun looked rather a fool. Jerry had not sympathised sufficiently with Bohun in this affair.﻿ ﻿… “He only grinned,” Bohun told me indignantly afterwards. “No sense of patriotism at all. After all, Englishmen ought to stick together.”
-Finally, Bohun tested Jerry’s literary knowledge. Jerry seemed to have none. He liked Fielding, and a man called Farnol and Jack London.
-He never read poetry.
-
-===Chinese===
-
-“你正是那边要的人，劳伦斯，”他告诉我，有人对他这么说，“管住他们。”
-“管住他们！”这可挠着了他的幽默。后来想起这话他常常笑。他嚼一个笑话，总像牛倒嚼。
-所以他在“朱庇特号”甲板上遇见博亨时，气正不顺。这趟旅程，在认得他们俩的旁观者眼里，一定自有它的妙处。前一半我想是博亨说，劳伦斯睡。博亨抬举人，又和气又迁就，同时明明白白表示，他觉得这位同伴是天下顶闷顶沉的凡人。随后他给劳伦斯讲俄国；什么都讲给他听：道德、心理、战斗素质、长处和短处。到宣布“可是，救得了这个世界的，是俄国庄稼汉的神秘主义。那份对上帝的崇拜。……”时，高潮到了。
-“扯淡！”劳伦斯打断。
-博亨愤慨了。“当然，要是你知道得更清楚——”他说。
-“是清楚，”劳伦斯说，“我在那儿住了十五年。问我家老头子，俄国庄稼汉的神秘主义是怎么回事。他会告诉你。”
-博亨觉得自己的恼怒完全有理。正如他后来对我说的：“那家伙一直是在笑我。他在那儿住过，他本可以先说一声。”在那时候的博亨看来，世上最可怕的事就是被人笑。
-打那以后博亨改问杰里问题。可杰里不肯露底。“不知道，”他说，“全忘了。我看我本来也知道得不多。”
-最倒霉的是，在哈帕兰达，博亨受了一场侮辱。那里的瑞典海关关员，被接二连三的红皮护照、自满先生们弄烦了，认定博亨的私人行李里装着药品。博亨拒绝打开旅行箱，理由很简单：“他是信使，不能受一个肮脏外国人的侮辱。”可“肮脏的外国人”照旧开了箱，博亨落了个大傻样。这件事里杰里对博亨的同情又不够。……“他光是咧嘴笑，”博亨事后愤愤地告诉我，“一点爱国心都没有。到底，英国人就该抱团。”
-末了，博亨考了考杰里的文学修养。杰里仿佛一无可取。他喜欢菲尔丁，还有一个叫法诺尔的，还有杰克·伦敦。
-他从不读诗。
-
-===Original===
-
-But, a strange thing, he was interested in Greek. He had bought the works of Euripides and Aeschylus in the Loeb Library, and he thought them “thundering good.” He had never read a word of any Russian author. “Never *Anna*? Never *War and Peace*? Never *Karamazov*? Never Chekhov?”
-No, never.
-Bohun gave him up.
-
-===Chinese===
-
-可是，怪事，他对希腊有兴趣。他买了洛布丛书的欧盟庇得斯和埃斯库罗斯，觉得它们“好得震天响”。俄国作家他一个字也没读过。“从没读过《安娜》？从没读过《战争与和平》？从没读过《卡拉马佐夫》？契诃夫也没读过？”
-没有，从没读过。
-博亨把他放弃了。
-
-### IV / 四
-===Original===
-
-It should be obvious enough then that they hailed their approaching separation with relief. Bohun had been promised by one of the secretaries at the Embassy that rooms would be found for him. Jerry intended to “hang out” at one of the hotels. The Astoria was, he believed, the right place.
-“I shall go to the France for tonight,” Bohun declared, having lived, it would seem, in Petrograd all his days. “Look me up, old man, won’t you?”
-Jerry smiled his slow smile. “I will,” he said. “So long.”
-We will now follow the adventures of Henry. He had in him, I know, a tiny, tiny creature with sharp ironical eyes and pointed springing feet who watched his poses, his sentimentalities and heroics with affectionate scorn. This same creature watched him now as he waited to collect his bags, and then stood on the gleaming steps of the station whilst the porters fetched an *isvostchick*, and the rain fell in long thundering lines of steel upon the bare and desolate streets.
-“You’re very miserable and lonely,” the Creature said; “you didn’t expect this.”
-No, Henry had not expected this, and he also had not expected that the *isvostchick* would demand eight roubles for his fare to the France. Henry knew that this was the barest extortion, and he had sworn to himself long ago that he would allow nobody to “do” him. He looked at the rain and submitted. “After all, it’s war time,” he whispered to the Creature.
-He huddled himself into the cab, his baggage piled all about him, and tried by pulling at the hood to protect himself from the elements. He has told me that he felt that the rain was laughing at him; the cab was so slow that he seemed to be sitting in the middle of pools and melting snow; he was dirty, tired, hungry, and really not far from tears. Poor Henry was very, very young.﻿ ﻿…
-He scarcely looked at the Neva as he crossed the bridge; all the length of the Quay he saw only the hunched, heavy back of the old cabman and the spurting, jumping rain, the vast stone grave-like buildings and the high grey sky. He drove through the Red Square that swung in the rain. He was thinking about the eight roubles.﻿ ﻿… He pulled up with a jerk outside the France hotel.
-
-===Chinese===
-
-所以不消说，两人都如释重负地迎接即将到来的分手。大使馆一位秘书答应过博亨，会替他找好房间。杰里打算随便“混住”哪家旅馆。阿斯托利亚，他相信，是正地方。
-“我今晚先住法兰西旅馆，”博亨宣布，那口气仿佛在彼得格勒住了一辈子。“来看我，老伙计，好不好？”
-杰里慢吞吞地笑了。“会的，”他说，“再会。”
-现在让我们跟着亨利去历他的险。我知道，他身体里住着一个小小的、小小的生灵，长着一双尖利的讥诮的眼睛和一双蹦跳的尖脚，带着钟爱的轻蔑看他装腔、看他伤感、看他演英雄。此刻这生灵又看着他：等着收行李，随后立在车站亮晃晃的台阶上，听差去雇马车，雨顺着长长的、雷鸣似的钢线砸在光秃荒凉的街上。
-“你又惨又孤单，”那生灵说，“这你可没料到。”
-是，亨利没料到这个，也没料到去法兰西旅馆的车钱那马车夫会要八个卢布。亨利知道这是最露骨的敲诈，他早就对自己发过誓，谁也别想“宰”他。他望了望雨，屈服了。“到底，这是战时，”他悄声对那生灵说。
-他缩进车厢，行李在四周围堆着，拽了拽车篷想躲一躲风雨。他后来告诉我，他觉得那雨在笑他；车慢得要命，他仿佛坐在水洼和融雪的正当中；他又脏、又累、又饿，离哭当真不远。可怜的亨利年纪太小太小了。……
-过桥时他几乎没看涅瓦河一眼；沿着长长的河岸，他只看见老车夫佝偻沉重的背影和乱迸乱跳的雨，看见坟墓似的大石头房子和高压的灰天。他驶过在雨里摇荡的红场。他一路都在想那八个卢布。……车在法兰西旅馆门口猛地一颠，停住了。
-
-===Original===
-
-Here he tried, I am sure, to recover his dignity, but he was met by a large, stout, eastern-looking gentleman with peacock feathers in his round cap who smiled gently when he heard about the eight roubles, and ushered Henry into the dark hall with a kindly patronage that admitted of no reply.
-The France is a good hotel, and its host is one of the kindest of mortals, but it is in many ways Russian rather than Continental in its atmosphere. That ought to have pleased and excited so sympathetic a soul as Henry. I am afraid that this moment of his arrival was the first realisation in his life of that stern truth that that which seems romantic in retrospect is only too often unpleasantly realistic in its actual experience.
-He stepped into the dark hall, damp like a well, with a whirring snarling clock on the wall and a heavy glass door pulled by a rope swinging and shifting, the walls and door and rack with the letters shifting too. In this rocking world there seemed to be no stable thing. He was dirty and tired and humiliated. He explained to his host, who smiled but seemed to be thinking of other things, that he wanted a bath and a room and a meal. He was promised these things, but there was no conviction abroad that the France had gone up in the world since Henry Bohun had crossed its threshold. An old man with a grey beard and the fixed and glittering eye of the “Ancient Mariner” told him to follow him. How well I know those strange, cold, winding passages of the France, creeping in and out across boards that shiver and shake, with walls pressing in upon you so thin and rocky that the wind whistles and screams and the paper makes ghostly shadows and signs as though unseen fingers moved it. There is that smell, too, which a Russian hotel alone, of all the hostelries in the world, can produce, a smell of damp and cabbage soup, of sunflower seeds and cigarette-ends, of drainage and patchouli, of, in some odd way, the sea and fish and wet pavements. It is a smell that will, until I die, be presented to me by those dark half-hidden passages, warrens of intricate fumbling ways with boards suddenly rising like little mountains in the path; behind the wainscot one hears the scuttling of innumerable rats.
-The Ancient Mariner showed Henry to his room and left him. Henry was depressed at what he saw.
-
-===Chinese===
-
-在这里，我敢说，他竭力想挽回尊严，可迎上来的是一位高大肥胖、东方模样的绅士，圆帽上插着孔雀翎，听说了那八个卢布，只是温和地一笑，以一种不容分说的好心的抬举，把亨利让进了黑黢黢的门厅。
-法兰西是家好旅馆，老板是天下顶和气的人之一，可它的气氛，许多方面是俄式的，不是欧陆式的。这原该叫亨利这样一位富于同情的灵魂欢喜、兴奋。我怕的是，抵达的这一刻，是他生平头一回认清那条严峻的真理：回头看去罗曼蒂克的东西，身临其境时往往现实得叫人不快。
-他跨进黑黢黢的门厅，潮得像一口井，墙上一座钟嗡嗡地怒吼，一扇沉重的玻璃门被一根绳子拉着，晃着、错位着，墙、门和放信件的格子架也跟着错位。在这个摇晃的世界里，仿佛没有一样东西是稳的。他又脏又累又受了辱。他对老板说，他要洗澡、要房间、要饭；老板笑着，心里却像想着别的。这些东西都答应了，可满屋子没有一个信念：自从亨利·博亨跨过这道门槛，法兰西旅馆就算升了天。一个灰白胡子老头，一双“老水手”式凝定放光的眼睛，叫他跟上。法兰西旅馆那些古怪、阴冷、七拐八绕的过道我熟得很：在发颤摇晃的木板上进进出出，墙壁薄而嶙峋地朝你挤过来，风在里头呼啸、尖叫，墙纸投出鬼影、打着鬼手势，仿佛有看不见的手指在拨它。还有那股气味，全世界只俄国旅馆拿得出：潮气和白菜汤味，葵花子籽壳和烟头味，下水道和广藿香味，还有几分说不清道不明的海、鱼和湿漉漉的石板味。这股气味，直到我死，都会由那些黑黢黢、半掩半露的过道呈到我面前——那些迷宫似的摸黑的小路，木板动不动在脚下鼓起一座小山；护墙板后头，听得见数不清的老鼠奔突。
-老水手把亨利领到房间，走了。亨利一见那屋子就凉了。
-
-===Original===
-
-His room was a slip cut out of other rooms, and its one window was faced by a high black wall down whose surface gleaming water trickled. The bare boards showed large and gaping cracks; there was a washstand, a bed, a chest of drawers, and a faded padded armchair with a hole in it. In the corner near the window was an icon of tinsel and wood; a little round marble-topped table offered a dusty carafe of water. A heavy red-plush bell-rope tapped the wall.
-He sat down in the faded armchair and instantly fell asleep. Was the room hypnotic? Why not? There are stranger things than that in Petrograd.﻿ ﻿… I myself am aware of what walls and streets and rivers, engaged on their own secret life in that most secret of towns, can do to the mere mortals who interfere with their stealthy concerns. Henry dreamt; he was never afterwards able to tell me of what he had dreamt, but it had been a long heavy cobwebby affair, in which the walls of the hotel seemed to open and to close, black little figures moving like ants up and down across the winding ways. He saw innumerable carafes and basins and beds, the wallpaper whistling, the rats scuttling, and lines of cigarette-ends, black and yellow, moving in trails like worms across the boards. All men like worms, like ants, like rats and the gleaming water trickling interminably down the high black wall. Of course he was tired after his long journey, hungry too, and depressed.﻿ ﻿… He awoke to find the Ancient Mariner watching him. He screamed. The Mariner reassured him with a toothless smile, gripped him by the arm and showed him the bathroom.
-“*Pajaluista!*” said the Mariner.
-Although Henry had learnt Russian, so unexpected was the pronunciation of this familiar word that it was as though the old man had said “Open Sesame!”.﻿ ﻿…
-
-===Chinese===
-
-他的房间是从别的房间里裁下的一条，唯一的窗户对着一堵高高的黑墙，发亮的水顺着墙面淌。光地板上裂着大缝；有一只洗脸架，一张床，一口五斗柜，一把褪了色的、瘪了一块的软椅。窗边的角落里有一尊锡箔和木头做的圣像；一张小圆大理石面桌上摆着一瓶落了灰的水。一根红丝绒的铃绳沉沉地拍着墙。
-他往那把褪色的软椅里一坐，立刻睡着了。是那屋子会催眠吗？有什么不会的？彼得格勒里比这怪的事多着呢。……我自己就知道，那些墙、街和河，在那座最秘密的城里忙它们自己的秘密营生时，能对打扰它们悄悄勾当的凡人干出什么来。亨利做梦了；他后来始终没能告诉我梦见了什么，只知那是一场又长又沉、挂满蛛网的事：旅馆的墙仿佛开了又合，黑色的小人影像蚂蚁在七拐八绕的路上爬上爬下。他看见数不清的水瓶、脸盆和床，墙纸吹口哨，老鼠奔逃，一行行黑黄相间的烟头像虫子拖着队爬过地板。所有的人都像虫子，像蚂蚁，像老鼠，还有那淌不完的发亮的水，顺着高高的黑墙往下淌。当然，他长途劳顿，又饿，又灰心。……他一觉醒来，发现老水手正盯着他。他尖叫一声。老水手用一个没牙的笑叫他安心，攥住他的胳膊，领他去看浴室。
-“请吧！”老水手说。
-亨利虽然学过俄语，这个熟字的发音却出乎意料，仿佛老头说的是“芝麻开门！”。……
-
-### IX / 九
-===Original===
-
-I must return now to young Henry Bohun. I would like to arouse your sympathy for him, but sympathy’s a dangerous medicine for the young, who are only too ready, so far as their self-confidence goes, to take a mile if you give them an inch. But with Bohun it was simply a case of re-delivering, piece by piece, the mile that he had had no possible right to imagine in his possession, and at the end of his relinquishment he was as naked and impoverished a soul as any life with youth and health on its side can manage to sustain. He was very miserable during these first weeks, and then it must be remembered that Petrograd was, at this time, no very happy place for anybody. Bohun was not a coward﻿—he would have stood the worst things in France without flinching﻿—but he was neither old enough nor young enough to face without a tremor the queer world of nerves and unfulfilled expectation in which he found himself. In the first place, Petrograd was so very different from anything that he had expected. Its size and space, its power of reducing the human figure to a sudden speck of insignificance, its strange lights and shadows, its waste spaces and cold, empty, moonlit squares, its jumble of modern and medieval civilisation, above all, its supreme indifference to all and sundry﻿—these things cowed and humiliated him. He was sharp enough to realise that here he was nobody at all. Then he had not expected to be so absolutely cut off from all that he had known. The Western world simply did not seem to exist. The papers came so slowly that on their arrival they were not worth reading. He had not told his friends in England to send his letters through the Embassy bag, with the result that they would not, he was informed, reach him for months.
-Of his work I do not intend here to speak﻿—it does not come into this story﻿—but he found that it was most complicated and difficult, and kicks rather than halfpence would be the certain reward. And Bohun hated kicks.﻿ ﻿…
-Finally, he could not be said to be happy in the Markovitch flat. He had, poor boy, heard so much about Russian hospitality, and had formed, from the reading of the books of Mr. Stephen Graham and others, delightful pictures of the warmest hearts in the world holding out the warmest hands before the warmest samovars. In its spirit that was true enough, but it was not true in the way that Bohun expected it.
-
-===Chinese===
-
-现在得回到小亨利·博亨了。我很想激起你对他的同情，可同情对年轻人是味危险的药，他们的自信心，你给一寸，就敢要一里。而博亨的情形只是把那一里一寸一寸地收回去——那一里他本来就不可能有权利想象在自己手里；等到交割完毕，他那灵魂之赤贫精光，但凡沾着年轻和健康的底子的人生，也就堪堪撑得住罢了。这几个星期他苦得很，再说也得记着，那时的彼得格勒对谁都不是个快活地方。博亨不是懦夫——法国最糟的事他也能面不改色地顶住——可要他毫不发抖地面对那片神经的和未遂期待的怪世界，他既不够老，也不够年轻。首先，彼得格勒同他料想的一切差得太远。它的规模和空旷，它把人的身影忽然缩成一粒微尘的本事，它古怪的光影，它荒废的空地和又冷又空、月色照着的广场，它现代与中世纪文明的乱炖，尤其是它对一切人等彻头彻尾的漠然——这些都镇住了他、羞辱了他。他机灵，立刻看出自己在这儿根本什么也不是。其次，他没料到会同他熟知的一切这样彻底地隔断。西方世界仿佛干脆不存在。报纸来得那么慢，到手上时已不值得读。他忘了嘱咐英国的朋友把信走使馆邮袋，结果人家告诉他，几个月内到不了他手上。
-他的工作我不打算在这里说——不进这个故事——可他发现它又复杂又难，赏赐十拿九稳不是铜板而是窝心脚。而博亨最恨窝心脚。……
-末了，在马尔科维奇家的公寓里，也说不上快活。可怜的孩子，他听过那么多俄国式殷勤的美谈，又从斯蒂芬·格雷厄姆先生等人的书里，读过一幅幅可爱的图景：世上最热的心，在最热的茶炊前，伸出最热的手。精神上这倒也不假，可那方式同博亨料想的不一样。
-
-===Original===
-
-The Markovitches, during those first weeks, left him to look after himself because they quite honestly believed that that was the thing that he would prefer. Uncle Ivan tried to entertain him, but Bohun found him a bore, and with the ruthless intolerance of the very young, showed him so. The family did not put itself out to please him in any way. He had his room and his latchkey. There was always coffee in the morning, dinner at half-past six, and the samovar from half-past nine onwards. But the Markovitch family life was not turned from its normal course. Why should it be?
-And then he was laughed at. Nina laughed at him. Everything about him seemed to Nina ridiculous﻿—his cold bath in the morning, his trouser-press, the little silver-topped bottles on his table, the crease in his trousers, his shining neat hair, the pearl pin in his black tie, his precise and careful speech, the way that he said “*Nu tak﻿ ﻿… Spasebo﻿ ﻿… gavoreet﻿ ﻿… gariachy*﻿ ﻿…” She was never tired of imitating him; and very soon he caught her strutting about the dining-room with a man’s cap on her head, twisting a cane and bargaining with an *isvostchick*﻿—this last because, only the evening before, he had told them with great pride of his cleverness in that especial direction. The fun was good-natured enough, but it was, as Russian chaff generally is, quite regardless of sensitive feelings. Nina chaffed everybody and nobody minded, but Bohun did not know this, and minded very much indeed. He showed during dinner that evening that he was hurt, and sat over his cabbage soup very dignified and silent. This made everyone uncomfortable, although Vera told me afterwards that she found it difficult not to laugh. The family did not make themselves especially pleasant, as Henry felt they ought to have done﻿—they continued the even tenor of their way. He was met by one of those sudden cold horrible waves of isolated terror with which it pleases Russia sometimes to overwhelm one. The snow was falling; the town was settling into a suspicious ominous quiet. There was no light in the sky, and horrible winds blew round the corners of abandoned streets. Henry was desperately homesick. He would have cut and run, had there been any possible means of doing it. He did not remember the wild joy with which he had heard, only a few weeks before, that he was to come to Petrograd.
-
-===Chinese===
-
-头几个星期，马尔科维奇一家任他自己照管自己，因为他们真心相信他喜欢这样。伊万舅舅试过招待他，可博亨觉得他乏味，就拿极年轻人的那副不留情面的不容忍，摆在了脸上。这一家没有为他费一点心。他有他的房间，有他的弹簧钥匙。早晨总有咖啡，六点半有饭，九点半以后有茶炊。可马尔科维奇家的日子照旧照它本来的轨道过。凭什么要变呢？
-再说，他还被人笑。妮娜笑他。他身上的一切在妮娜看来都可实——早晨的冷水澡，裤线夹，桌上那几只银盖小瓶，裤缝的笔直，头发又亮又服帖，黑领带上的珍珠别针，他那字斟句酌的说话，还有他嘴里那几句“那么……谢谢……说……热的……”她学他学不厌；没多久他就撞见她头上扣一顶男人帽子，拄着手杖，在饭厅里迈方步，同一个想象中的马车夫讲价钱——最后这一样，是因为就在前一晚，他还非常得意地夸过自己在那方面的本事。玩笑都是好性气的，可俄国的打趣照例如此，全不管人敏感的心。妮娜见了谁都打趣，谁也不往心里去，可博亨不知道这个，往心里去了，往得厉害。那天晚饭他露出了受伤害的样子，对着白菜汤坐得端端正正，一言不发。这一来大家都不自在，虽然薇拉后来对我说，她好不容易才忍住不笑。这一家没有特意来讨好他——照他的心思他们本该这样的——日子照旧四平八稳地过。他撞上了俄国有时高兴了拿来压人的那种孤立的恐怖的冷浪。雪在下；全城渐渐沉入一种可疑的、不祥的安静。天上没有光，可怖的风在空街的拐角上刮。亨利想家想得要命。只要有半点可能，他早就割席逃了。他已想不起几个星期前听说要来彼得格勒时那阵狂喜。
-
-===Original===
-
-He had forgotten even the splendours of *Discipline*. He only knew that he was lonely and frightened and homesick. He seemed to be without a friend in the world.
-But he was proud. He confided in nobody. He went about with his head up, and everyone thought him the most conceited young puppy who had ever trotted the Petrograd streets. And, although he never owned it even to himself, Jerry Lawrence seemed to him now the one friendly soul in all the world. You could be sure that Lawrence would be always the same; he would not laugh at you behind your back, if he disliked something he would say so. You knew where you were with him, and in the uncertain world in which poor Bohun found himself that simply was everything. Bohun would have denied it vehemently if you told him that he had once looked down on Lawrence, or despised him for his inartistic mind. Lawrence was “a fine fellow”; he might seem a little slow at first, “but you wait and you will see what kind of a chap he is.” Nevertheless Bohun was not able to be forever in his company; work separated them, and then Lawrence lodged with Baron Wilderling on the Admiralty Quay, a long way from Anglisky Prospect. Therefore, at the end of three weeks, Henry Bohun discovered himself to be profoundly wretched. There seemed to be no hope anywhere. Even the artist in him was disappointed. He went to the Ballet and saw Tchaikovsky’s *Swan Lake*; but bearing Diagilev’s splendours in front of him, and knowing nothing about the technique of ballet-dancing he was bored and cross and contemptuous. He went to *Eugene Onegin* and enjoyed it, because there was still a great deal of the schoolgirl in him; but after that he was flung on to Glinka’s *Russlan and Ludmilla*, and this seemed to him quite interminable and to have nothing to do with the gentleman and lady mentioned in the title. He tried a play at the Alexander Theatre; it was, he saw, by Andréeff, whose art he had told many people in England he admired, but now he mixed him up in his mind with Kuprin, and the play was all about a circus﻿—very confused and gloomy. As for literature, he purchased some new poems by Balmont, some essays by Merejkowsky, and André Biely’s *St. Petersburg*, but the first of these he found pretentious, the second dull, and the third quite impossibly obscure.
-
-===Chinese===
-
-连《纪律》的荣光他也忘了。他只知道他又孤单、又害怕、又想家。他仿佛普天之下没有一个朋友。
-可他骄傲。他谁也不吐露。他昂着头走来走去，人人当他是彼得格勒街上蹓跶过的最自负的小狗崽。而且，虽然他连对自己都不认，此刻杰里·劳伦斯在他眼里竟成了世上唯一友好的灵魂。劳伦斯你靠得住，他永远一个样；他不背后笑你，不喜欢就直说。跟他你总知道自己在哪儿，而在可怜的博亨落入的这个无常的世界里，这就等于一切。你要是对他说，他从前看低过劳伦斯，瞧不起他没有艺术头脑，他会激烈否认。劳伦斯“是条好汉”；起先也许显得有点钝，“可你等着，瞧瞧他是怎样一个人。”话虽如此，博亨也没法总守着他；工作把他们分开，何况劳伦斯寄宿在海军部河岸的维尔德林男爵家，离英国大街老远。于是，三个星期下来，亨利·博亨发现自己苦到了底。四处仿佛全无指望。连他身上那个艺术家也失望。他去着芭蕾，看了柴可夫斯基的《天鹅湖》；可心里装着佳吉列夫的排场，又全不懂芭蕾舞的技法，只觉得又闷又恼又轻蔑。他去听《叶甫盖尼·奥涅金》，倒喜欢了，因为他身上还有不少女学生气；可随后又给灌了一出格林卡的《鲁斯兰与柳德米拉》，他觉得它简直没完没了，而且同题目里提到的那位先生和那位小姐毫不相干。他去亚历山大剧院试了一场话剧；一看，是安德烈耶夫的，他在英国对多少人夸过自己激赏他的艺术，如今脑子里却把他同库普林搅成一团，那出戏又全是马戏——乱糟糟，阴沉沉。至于文学，他买了巴尔蒙特的新诗集、梅列日科夫斯基的文论，还有安德烈·别雷的《彼得堡》，可他读着第一种矫揉造作，第二种沉闷，第三种深奥得完全没法读。
-
-===Original===
-
-He did not confess to himself that it might perhaps be his ignorance of the Russian language that was at fault. He went to the Hermitage and the Alexander Galleries, and purchased coloured postcards of the works of Somov, Benois, Douboginsky, Lançeray, and Ostroymova﻿—all the quite obvious people. He wrote home to his mother “that from what he could see of Russian Art it seemed to him to have a real future in front of it”﻿—and he bought little painted wooden animals and figures at the Peasants’ Workshops and stuck them up on the front of his stove.
-“I like them because they are so essentially Russian,” he said to me, pointing out a red spotted cow and a green giraffe. “No other country could have been responsible for them.”
-Poor boy, I had not the heart to tell him that they had been made in Germany.
-However, as I have said, in spite of his painted toys and his operas he was, at the end of three weeks, a miserable man. Anybody could see that he was miserable, and Vera Michailovna saw it. She took him in hand, and at once his life was changed. I was present at the beginning of the change.
-It was the evening of Rasputin’s murder. The town of course talked of nothing else﻿—it had been talking, without cessation, since two o’clock that afternoon. The dirty, sinister figure of the monk with his magnetic eyes, his greasy beard, his robe, his girdle, and all his other properties, brooded gigantic over all of us. He was brought into immediate personal relationship with the humblest, most insignificant creature in the city, and with him incredible shadows and shapes, from Dostoevsky, from Gogol, from Lermontov, from Nekrasov﻿—from whom you please﻿—all the shadows of whom one is eternally subconsciously aware in Russia﻿—faced us and reminded us that they were not shadows but realities.
-The details of his murder were not accurately known﻿—it was only sure that, at last, after so many false rumours of attempted assassination, he was truly gone, and this world would be bothered by his evil presence no longer.
-Pictures formed in one’s mind as one listened. The day was fiercely cold, and this seemed to add to the horror of it all﻿—to the Hoffmannesque fantasy of the party, the lights, the supper, and the women, the murder with its mixture of religion and superstition and melodrama, the body flung out at last so easily and swiftly, on to the frozen river.
-
-===Chinese===
-
-他不肯对自己承认，兴许毛病出在他的俄文不行。他去看了冬宫和亚历山大画廊，买了索莫夫、贝努瓦、杜布津斯基、兰塞罗、奥斯特罗乌莫娃作品的彩色明信片——全是最面熟的那几位。他写信回家告诉他母亲：“就我目力所及的俄国艺术看，它面前似乎有一条实实在在的远大前程。”——他又在农民作坊买了些彩绘的小木兽小木人，粘在炉子前脸儿上。
-“我喜欢它们，就因为它们本质上太俄国了，”他指着一只带红斑的母牛和一只绿色的长颈鹿对我说，“别的哪个国家也造不出来。”
-可怜的孩子，我不忍心告诉他，那是德国造。
-然而，正如我说过的，尽管有彩绘玩具和歌剧，三个星期下来，他还是个苦人。谁都看得出他苦，薇拉·米哈伊洛夫娜也看出了。她把他接过去调理，他的日子立刻变了。这场变化的开头我就在场。
-那是拉斯普京被杀的当晚。全城自然满城只有这一个话题——从下午两点起就没停过嘴。那修士肮脏、阴险的身影，他那带磁力的眼睛、油腻的胡子、他的道袍、腰绳和全套行头，黑压压地笼在我们所有人头顶上。他同城里最卑微、最不起眼的生灵都结上了切身的干系；同他一起，种种不可思议的影子——陀思妥耶夫斯基的、果戈理的、莱蒙托夫的、涅克拉索夫的——随你的便——在俄国你会永远下意识意识着的那些影子——都迎面而来，提醒我们它们不是影子，是实体。
-他被杀的详情当时还不确知——只知道，闹了那么多次行刺的假传闻之后，这回他真的没了，这个世界再不受他那邪恶的存在搅扰了。
-人听着听着，脑子里就现出画面。那天冷得刺骨，这似乎更添了恐怖——给那霍夫曼式的奇宴添了幻彩：灯、宵夜、女人们，那桩搅和着宗教、迷信和闹剧的凶杀，末了那具尸体那么轻易、那么利落地抛出去，抛上封冻的河。
-
-===Original===
-
-How many souls must have asked themselves that day﻿—“Why, if this is so easy, do we not proceed further? A man dies more simply than you thought﻿—only resolution﻿ ﻿… only resolution.”
-I know that that evening I found it impossible to remain in my lonely rooms; I went round to the Markovitch flat. I found Vera Michailovna and Bohun preparing to go out; they were alone in the flat. He looked at me apprehensively. I think that I appeared to him at that time a queer, moody, ill-disposed fellow, who was too old to understand the true character of young men’s impetuous souls. It may be that he was right.﻿ ﻿…
-“Will you come with us, Ivan Andreievitch?” Vera Michailovna asked me. “We’re going to the little cinema on Ekateringofsky﻿—a piece of local colour for Mr. Bohun.”
-“I’ll come anywhere with you,” I said. “And we’ll talk about Rasputin.”
-Bohun was only too ready. The affair seemed to his romantic soul too good to be true. Because we none of us knew, at that time, what had really happened, a fine field was offered for every rumour and conjecture.
-Bohun had collected some wonderful stories. I saw that, apart from Rasputin, he was a new man﻿—something had happened to him. It was not long before I discovered that what had happened was that Vera Michailovna had been kind to him. Vera’s most beautiful quality was her motherliness. I do not intend that much-abused word in any sentimental fashion. She did not shed tears over a dirty baby in the street, nor did she drag decrepit old men into the flat to give them milk and fifty kopecks﻿—but let someone appeal to the strength and bravery in her, and she responded magnificently. I believe that to be true of very many Russian women, who are always their most natural selves when something appeals to the best in them. Vera Michailovna had a strength and a security in her protection of souls weaker than her own that had about it nothing forced or pretentious or self-conscious﻿—it was simply the natural woman acting as she was made to act. She saw that Bohun was lonely and miserable and, now that the first awkwardness was passed and he was no longer a stranger, she was able, gently and unobtrusively, to show him that she was his friend. I think that she had not liked him at first; but if you want a Russian to like you, the thing to do is to show him that you need him.
-
-===Chinese===
-
-那一天，多少灵魂必定问过自己——“嗐，既然这么容易，何不再进一步？一个人死起来，比你以为的简单——只消下决心……只消下决心。”
-我知道，那天晚上我守不住自己那几间冷屋；我遛到马尔科维奇家去。只见薇拉·米哈伊洛夫娜和博亨正准备出门；公寓里就他们两个。他忧心忡忡地望了我一眼。我想，在他眼里，我那时是个古怪的、阴郁的、不怀好意的家伙，年纪太大，懂不了年轻灵魂的急脾气。兴许他说得对。……
-“您同我们一起去吗，伊万·安德烈耶维奇？”薇拉·米哈伊洛夫娜问我，“我们去叶卡捷琳戈夫斯基那家小电影院——给博亨先生来一点本地风光。”
-“您去哪儿我都奉陪，”我说，“咱们路上谈谈拉斯普京。”
-博亨求之不得。这件事在他那颗浪漫的灵魂看来，好得叫人不敢信。因为我们当时谁也不知道真情实况，谣言和揣测有了好大一片用武之地。
-博亨搜罗了几段精彩的故事。我看得出，撇开拉斯普京不谈，他换了个人——他身上出了什么事。不久我就发现，出的事是：薇拉·米哈伊洛夫娜对他好起来了。薇拉最美的一样品性是她的母性。我说这个词，不带那层滥用的伤感。她不会为街上一个脏娃娃落泪，也不会把风烛残年的老头拖进公寓给他牛奶和五十戈比——可是谁要向她身上的坚强和勇敢呼求，她的回应壮丽得很。我相信许多许多俄国女人都是这样，一旦什么东西求到了她们身上最好的那部分，她们便最是本色的自己。薇拉·米哈伊洛夫娜护佑比她弱的灵魂时，那份力量和安稳，毫无勉强、做作或自觉——那不过是天生的女人按她的天性行事。她看出博亨孤单、苦，如今最初的那点别扭已经过去，他不再是外人了，她便能够轻轻地、不着痕迹地让他知道，她是他的朋友。我想她起初并不喜欢他；可你要是想叫一个俄国人喜欢你，诀窍就是让他看出你需要他。
-
-===Original===
-
-It is amazing to watch their readiness to receive dependent souls whom they are in no kind of way qualified to protect﻿—but they do their best, and although the result is invariably bad for everybody’s character, a great deal of affection is created.
-As we walked to the cinema she asked him, very gently and rather shyly, about his home and his people and English life. She must have asked all her English guests the same questions, but Bohun, I fancy, gave her rather original answers. He let himself go, and became very young and rather absurd, but also sympathetic. We were, all three of us, gay and silly, as one very often suddenly is, in Russia, in the middle of even disastrous situations. It had been a day of most beautiful weather, the mud was frozen, the streets clean, the sky deep blue, the air harshly sweet. The night blazed with stars that seemed to swing through the haze of the frost like a curtain moved, very gently, by the wind. The Ekateringofsky Canal was blue with the stars lying like scraps of quicksilver all about it, and the trees and houses were deep black in outline above it. I could feel that the people in the street were happy. The murder of Rasputin was a sign, a symbol; his figure had been behind the scenes so long that it had become mythical, something beyond human power﻿—and now, behold, it was not beyond human power at all, but was there like a dead stinking fish. I could see the thought in their minds as they hurried along: “Ah, he is gone, the dirty fellow﻿—*Slava Bogu*﻿—the war will soon be over.”
-I, myself, felt the influence. Perhaps now the war would go better, perhaps Stunner and Protopopoff and the rest of them would be dismissed, and clean men﻿ ﻿… it was still time for the Czar.﻿ ﻿… And I heard Bohun, in his funny, slow, childish Russian: “But you understand, Vera Michailovna, that my father knows nothing about writing, nothing at all﻿—so that it wouldn’t matter very much what he said.﻿ ﻿… Yes, he’s military﻿—been in the Army always.﻿ ﻿…”
-Along the canal the little trees that in the spring would be green flames were touched now very faintly by silver frost. A huge barge lay black against the blue water; in the middle of it the rain had left a pool that was not frozen and under the light of a street lamp blazed gold﻿—very strange the sudden gleam.﻿ ﻿…
-
-===Chinese===
-
-看他们收留依赖的灵魂那份爽快，真叫人称奇——那些灵魂他们根本没本事保护——可他们尽其所能，虽然结果照例对人人的品性都没好处，感情却生出了一大堆。
-去电影院的路上，她轻轻地、还有点害羞地问他家里的事、家里人、英国的生活。这些话想必她对每位英国客人都问过，可博亨，我想，回答回得相当别致。他放开了，变得很年轻，也有点傻气，可也讨人喜欢。我们三个都又轻佻又发傻，人在俄国常会这样，哪怕陷在最糟的处境当中，也会忽然来这么一阵。那天天气好极了，泥冻住了，街道干净，天深蓝，空气又冽又甜。夜里繁星怒放，仿佛穿过霜的薄霭荡来荡去，像一幅被风轻轻掀动的帘子。叶卡捷琳戈夫运河泛着蓝，星星像水银碎屑撒满河面，树和房子的轮廓在它上头深黑。我感觉得出街上的人们是快乐的。拉斯普京之死是一个信号，一个象征；他的身影在幕后待了那么久，久到成了神话，成了人力以外的东西——如今瞧，它根本不是人力以外的东西，就躺在那儿，像一条死臭鱼。我看得见他们匆匆走过时心里的念头：“啊，他完了，那个脏家伙——谢天谢地——战争快完了。”
-我自己也受了这感染。兴许战争这就会好起来，兴许斯图尔梅尔、普罗托波波夫和那一伙会被撵走，干净的人……沙皇还来得及。……我还听见博亨，用他那又慢又孩子气的滑稽俄语说：“可您要明白，薇拉·米哈伊洛夫娜，我父亲对写作一窍不通，一窍不通——所以他说什么都无妨。……对，他是军人——一直在军队里。……”
-沿运河那一排小树，到了春天会是一簇簇绿火，此刻覆着极淡的银霜。一条大驳船黑黑地偎着蓝水；船当间存了一汪没冻上的雨水，在一盏路灯底下金光闪闪——那一闪亮得突兀。……
-
-===Original===
-
-We passed the little wooden shelter where an old man in a high furry cap kept oranges and apples and nuts and sweets in paper. One candle illuminated his little store. He looked out from the darkness behind him like an old prehistoric man. His shed was peaked like a cocked hat, an old fat woman sat beside him knitting and drinking a glass of tea.﻿ ﻿…
-“I’m sorry, Vera Michailovna, that you can’t read English.﻿ ﻿…” Bohun’s careful voice was explaining, “Only Wells and Locke and Jack London.﻿ ﻿…”
-I heard Vera Michailovna’s voice. Then Bohun again:
-“No, I write very slowly﻿—yes, I correct an awful lot.﻿ ﻿…”
-We stumbled amongst the darkness of the cobbles; where pools had been the ice crackled beneath our feet, then the snow scrunched.﻿ ﻿… I loved the sound, the sharp clear scent of the air, the pools of stars in the sky, the pools of ice at our feet, the blue like the thinnest glass stretched across the sky. I felt the poignancy of my age, of the country where I was, of Bohun’s youth and confidence, of the war, of disease and death﻿—but behind it all happiness at the strange sense that I had tonight, that came to me sometimes from I knew not where, that the undercurrent of the river of life was stronger than the eddies and whirlpools on its surface, that it knew whither it was speeding, and that the purpose behind its force was strong and true and good.﻿ ﻿…
-“Oh,” I heard Bohun say, “I’m not really very young, Vera Michailovna. After all, it’s what you’ve done rather than your actual years.﻿ ﻿…”
-“You’re older than you’ll ever be again, Bohun, if that’s any consolation to you,” I said.
-We had arrived. The cinema door blazed with light, and around it was gathered a group of soldiers and women and children, peering in at a soldiers’ band, which, placed on benches in a corner of the room, played away for its very life. Outside, around the door were large bills announcing “The Woman without a Soul, Drama in four parts,” and there were fine pictures of women falling over precipices, men shot in bedrooms, and parties in which all the guests shrank back in extreme horror from the heroine. We went inside and were overwhelmed by the band, so that we could not hear one another speak. The floor was covered with sunflower seeds, and there was a strong smell of soldiers’ boots and bad cigarettes and urine.
-
-===Chinese===
-
-我们走过一座小木棚，一个戴高皮帽的老头在里面守着纸包的橘子、苹果、坚果和糖。一支蜡烛照亮他那爿小店。他从背后的黑暗里望出来，像个上古的人。他的棚子尖顶像一顶三角帽，一个胖老太婆坐在他旁边织毛线，喝一杯茶。……
-“真遗憾，薇拉·米哈伊洛夫娜，您不能读英文。……”博亨那斟字酌句的嗓音在解释，“只有威尔斯、洛克和杰克·伦敦。……”
-我听见薇拉·米哈伊洛夫娜的声音。随后又是博亨：
-“不，我写得极慢——是，改得凶极了。……”
-我们在黑黢黢的石路上深一脚浅一脚；有水洼的地方，冰在脚下咔咔地裂，随后又是雪的咯吱。……我爱那声音，爱空气尖利清爽的气味，爱天上一汪一汪的星，爱脚下一汪一汪的冰，爱那像最薄的玻璃绷在天上的蓝。我感到我的年纪、我所在的国度、博亨的年轻与自信、战争、疾病与死亡，一切刺人的滋味——可这一切底下，是幸福：因为我今夜有了一种奇怪的感觉——它有时不知从哪儿来到我身上——生命之河的潜流比它表面的涡流和漩涡更强，它知道自己奔向何方，它那力量背后的目的是坚强的、真的、好的。……
-“哦，”我听见博亨说，“我其实不算很小，薇拉·米哈伊洛夫娜。到底，要紧的是你干过什么，不是你的岁数。……”
-“你比往后的任何时候都老，博亨，这话要是能安慰你，”我说。
-我们到了。电影院门口灯火通明，四周围着一群士兵、女人和孩子，扒着看一支士兵乐队，乐队安置在屋角的长凳上，正拼命地演奏。门外墙上贴着大张海报：“《没有灵魂的女人》，四幕剧”，还有精美的画：女人跌下悬崖，男人在卧室里饮弹，宾客们在宴席上从女主角面前惊恐万状地缩回去。我们进去，被乐队声吞没，彼此说话都听不见。地板上铺满葵花子壳，一股士兵的靴子、劣质香烟和尿的浓味。
-
-===Original===
-
-We bought tickets from an old Jewess behind the pigeonhole and then, pushing the curtain aside, stumbled into darkness. Here the smell was different, being, quite simply that of human flesh not very carefully washed. Although, as we stumbled to some seats at the back, we could feel that we were alone, it had the impression that multitudes of people pressed in upon us, and when the lights did go up we found that the little hall was indeed packed to its extremest limit.
-No one could have denied that it was a cheerful scene. Soldiers, sailors, peasants, women, and children crowded together upon the narrow benches. There was a great consumption of sunflower seeds, and the narrow passage down the middle of the room was littered with fragments. Two stout and elaborate policemen leaned against the wall surveying the public with a friendly if superior air. There was a tremendous amount of noise. Mingled with the strains of the band beyond the curtain were cries and calls and loud roars of laughter. The soldiers embraced the girls, and the children, their fingers in their mouths, wandered from bench to bench, and a mangy dog begged wherever he thought that he saw a kindly face. All the faces were kindly﻿—kindly, ignorant, and astoundingly young. As I felt that youth I felt also separation; I and my like could emphasise as we pleased the goodness, docility, mysticism even of these people, but we were walking in a country of darkness. I caught a laugh, the glance of some women, the voice of a young soldier﻿—I felt behind us, watching us, the thick heavy figure of Rasputin. I smelt the eastern scent of the sunflower seeds, I looked back and glanced at the impenetrable superiority of the two policemen, and I laughed at myself for the knowledge that I thought I had, for the security upon which I thought that I rested, for the familiarity with which I had fancied I could approach my neighbours.﻿ ﻿… I was not wise, I was not secure, I had no claim to familiarity.﻿ ﻿…
-The lights were down and we were shown pictures of Paris. Because the cinema was a little one and the prices small the films were faded and torn, so that the Opera and the Place de la Concorde and the Louvre and the Seine danced and wriggled and broke before our eyes. They looked strange enough to us and only accented our isolation and the odd semi-civilisation in which we were living.
-
-===Chinese===
-
-我们从票洞后面一个犹太老太婆手里买了票，随后撩开门帘，摸黑进去。里头的气味又不一样了，简单说，就是没好好洗过的人肉味。我们磕磕绊绊摸到后排座位时，只觉得黑压压的人群朝我们挤来；灯一亮，果然，小厅塞得严丝合缝。
-谁也不能否认那场面快活。士兵、水兵、农民、女人、孩子，挤在窄板凳上。葵花子嗑得遍地，屋子正中那条窄过道上撒满了壳。两个肥硕、讲究的警察倚着墙，用一种友好而居高临下的神气打量观众。噪声震天。同幕布后乐队的乐声搅在一起的，是喊声、叫声和一阵阵大笑。士兵搂着姑娘们，孩子们含着手指头，从一条板凳遛到另一条板凳，一条癞皮狗逢着自以为和善的脸就去讨食。所有的脸都和气——和气、无知，而且年轻得惊人。我觉出那份年轻，也觉出了隔阂；我同我这一类人，爱怎么夸这些人善良、驯顺、甚至神秘都行，可我们是在一片黑暗的国度里走路。我捕捉到一声笑、几个女人的眼波、一个年轻士兵的嗓音——我觉得我们背后，那拉斯普京肥硕沉重的身影正看着。我嗅着葵花子东方的香气，回头瞥了瞥那两个警察莫测高深的优越，笑起自己来——笑我自以为有的那点知识，笑我自以为倚着的那点安稳，笑我自以为可以同邻居们称兄道弟的那份熟络。……我不聪明，我不安稳，我根本不配熟络。……
-灯灭了，给我们放巴黎的片子。这家电影院小，票价低，片子又旧又破，歌剧院、协和广场、卢浮宫、塞纳河在我们眼前跳着、扭着、断着。它们在我们看来够古怪了，只把我们同外界的隔绝和我们所过的那种半文明日子，映得更醒目。
-
-===Original===
-
-There were comments all around the room in exactly the spirit of children before a conjurer at a party.﻿ ﻿… The smell grew steadily stronger and stronger﻿ ﻿… my head swam a little and I seemed to see Rasputin, swelling in his black robe, catching us all into its folds, sweeping us up into the starlight sky. We were under the flare of the light again. I caught Bohun’s happy eyes; he was talking eagerly to Vera Michailovna, not removing his eyes from her face. She had conquered him; I fancied as I looked at her that her thoughts were elsewhere.
-There followed a Vaudeville entertainment. A woman and a man in peasants’ dress came and laughed raucously, without meaning, their eyes narrowly searching the depths of the house, then they stamped their feet and whirled around, struck one another, laughed again, and vanished.
-The applause was halfhearted. Then there was a trainer of dogs, a black-eyed Tartar with four very miserable little fox-terriers, who shivered and trembled and jumped reluctantly through hoops. The audience liked this, and cried and shouted and threw paper pellets at the dogs. A stout perspiring Jew in a shabby evening suit came forward and begged for decorum. Then there appeared a stout little man in a top hat who wished to recite verses of, I gathered, a violent indecency. I was uncomfortable about Vera Michailovna, but I need not have been. The indecency was of no importance to her, and she was interested in the human tragedy of the performer. Tragedy it was. The man was hungry and dirty and not far from tears. He forgot his verses and glanced nervously into the wings as though he expected to be beaten publicly by the perspiring Jew.
-He stammered; his mouth wobbled; he covered it with a dirty hand. He could not continue.
-The audience was sympathetic. They listened in encouraging silence; then they clapped; then they shouted friendly words to him. You could feel throughout the room an intense desire that he should succeed. He responded a little to the encouragement, but could not remember his verses. He struggled, struggled, did a hurried little breakdown dance, bowed and vanished into the wings, to be beaten, I have no doubt, by the Jewish gentleman.
-
-===Chinese===
-
-满屋的议论，那劲头同孩子们在游艺会上看变戏法一模一样。……气味越来越重，越来越重……我的头有点晕，仿佛看见拉斯普京，裹着黑袍胀大开来，把我们全都兜进袍褶，扫上星光的天空。灯又亮了。我撞见博亨那双快活的眼睛；他正热切地对薇拉·米哈伊洛夫娜说话，眼睛不离她的脸。她把他收服了；我望着她，只觉得她的心思在别处。
-随后是杂耍。一对穿农家衣裳的男女上来，无缘无故地哑着嗓子笑，眼睛细细往观众深处搜，随后顿脚，打转，互相扇耳光，又笑，退场。
-掌声稀稀拉拉。接着是驯狗，一个黑眼睛的鞑靼人，带四条可怜至极的小猎狐㹴，抖抖索索，老大不情愿地钻圈。观众爱看这个，又叫又喊，还朝狗扔纸团。一个穿旧礼服、汗涔涔的胖犹太人上前，请大家守秩序。随后上来一个戴大礼帽的矮胖子，要朗诵诗，我听下来，是猥亵得厉害的那种。我为薇拉·米哈伊洛夫娜不自在，其实不必。猥亵在她不算一回事，她看的是那卖艺人的人间悲剧。也真是悲剧。那人又饿又脏，离哭不远了。他忘了词，惶惶地朝台侧张望，仿佛等着挨那个汗涔涔的犹太人当众一顿打。
-他结巴；嘴直哆嗦；用一只脏手捂住。他背不下去了。
-观众是同情的。他们用鼓励的沉默听；随后鼓掌；随后朝他喊友好的话。满屋子都感觉得出一股热切的劲儿，盼他成功。他受了点鼓励，可词还是想不起来。他挣，挣，急急跳了一小段踢踏舞，鞠一躬，没进侧幕去了——我毫不怀疑，挨犹太先生一顿好打。
-
-===Original===
-
-We watched a little of the *Drama of the Woman Without a Soul*, but the sense of being in a large vat filled with boiling human flesh into whose depths we were pressed ever more and more deeply was at last too much for us, and we stumbled our way into the open air. The black shadow of the barge, the jagged outline of the huddled buildings against the sky, the black tower at the end of the canal, all these swam in the crystal air.
-We took deep breaths of the freshness and purity; cheerful noises were on every side of us, the band and laughter; a church bell with its deep note and silver tinkle; the snow was vast and deep and hard all about us. We walked back very happily to Anglisky Prospect. Vera Michailovna said good night to me and went in. Before he followed her, Bohun turned round to me:
-“Isn’t she splendid?” he whispered. “By God, Durward, I’d do anything for her.﻿ ﻿… Do you think she likes me?”
-“Why not?” I asked.
-“I want her to﻿—frightfully. I’d do anything for her. Do you think she’d like to learn English?”
-“I don’t know,” I said. “Ask her.”
-He disappeared. As I walked home I felt about me the new interaction of human lives and souls﻿—ambitions, hopes, youth. And the crisis, behind these, of the world’s history made up, as it was, of the same interactions of human and divine. The fortunes and adventures of the soul on its journey towards its own country, its hopes and fears, struggles and despairs, its rejections and joy and rewards﻿—its death and destruction﻿—all this in terms of human life and the silly blundering conditions of this splendid glorious earth.﻿ ﻿… Here was Vera Michailovna and her husband, Nina and Boris Grogoff, Bohun and Lawrence, myself and Semyonov﻿—a jumbled lot﻿—with all our pitiful self-important little histories, our crimes and virtues so insignificant and so quickly over, and behind them the fine stuff of the human and divine soul, pushing on through all raillery and incongruity to its goal. Why, I had caught up, once more, that interest in life that I had, I thought, so utterly lost! I stopped for a moment by the frozen canal and laughed to myself. The drama of life was, after all, too strong for my weak indifference. I felt that night as though I had stepped into a new house with lighted rooms and fires and friends waiting for me.
-
-===Chinese===
-
-《没有灵魂的女人》我们又看了一小截，可那种坐在一口大缸里、缸里滚沸着人肉、把我们越按越深的感觉，终于叫我们受不了，我们跌跌撞撞挤到露天。驳船的黑影，拥簇的房屋衬着天的锯齿轮廓，运河尽头那座黑塔，都在水晶般的空气里浮着。
-我们深深吸着那份清新纯净；四面是快活的声响，乐队和笑声；一口钟沉沉一声、银铃一串；雪在我们四周，茫茫、深深、硬硬。我们快快活活走回英国大街。薇拉·米哈伊洛夫娜同我道了晚安，进去了。博亨跟进去之前，回过身来：
-“她多好，是不是？”他低声说，“老天，杜沃德，我什么都肯为她干。……你说她喜欢我吗？”
-“为什么不喜欢？”我问。
-“我巴望她喜欢——想得要命。我什么都肯为她干。你说她想学英文吗？”
-“不知道，”我说，“问她去。”
-他进去了。我一路回家，感到四周人的生命与灵魂新的交互——野心、希望、青春。而在这些背后，世界历史的危机，也正由同样的人与神的交互构成。灵魂奔向自己家园的路上的际遇与奇遇——它的希望与恐惧、挣扎与绝望、它的被弃与欢喜与报偿——它的死与毁灭——这一切，都以人的生命、以这个辉煌绚烂的地球上种种傻气的、磕磕绊绊的条件来演。……这里有薇拉·米哈伊洛夫娜和她丈夫，妮娜和鲍里斯·格罗戈夫，博亨和劳伦斯，我同谢苗诺夫——乱糟糟的一伙——带着我们各自那点可怜的、自命不凡的小历史，我们的罪与德那么微不足道、那么转眼即逝，而它们背后，是人与神的灵魂的好料子，穿过一切嘲笑与不谐，往它的目标赶。嘿，我对生活的兴味，原以为丢得干干净净的，又叫我捡回来了！我在冻运河边站了一刻，自己笑了。生活的这出戏，到底还是比我软弱的冷淡强。那一夜我觉得，自己像跨进了一座新宅子，屋里灯亮着，炉火燃着，朋友等着我。
-
-===Original===
-
-Afterwards, I was so closely stirred by the sense of impending events that I could not sleep, but sat at my window watching the faint lights of the sky shift and waver over the frozen ice.﻿ ﻿…
-
-===Chinese===
-
-后来，大事将临的感觉搅得我那么紧，我睡不着，坐在窗前，望着天上微弱的光在封冻的冰上挪移、摇曳。……
-
-## Part / 第二部 劳伦斯
-===Original===
-
-II Lawrence
-
-===Chinese===
-
-II 劳伦斯
-
-## Part / 第三部 马尔科维奇与谢苗诺夫
-===Original===
-
-III Markovitch and Semyonov
-
-===Chinese===
-
-III 马尔科维奇与谢苗诺夫
-
-### V / 五
-===Original===
-
-He felt happy and consoled after a bath, a shave, and breakfast. Always I should think he reacted very quickly to his own physical sensations, and he was, as yet, too young to know that you cannot lay ghosts by the simple brushing of your hair and sponging your face. After his breakfast he lay down on the bed and again fell asleep, but this time not to dream; he slept like a Briton, dreamless, healthy and clean. He awoke as sure of himself as ever.﻿ ﻿… The first incantation had not, you see, been enough.﻿ ﻿…
-He plunged into the city. It was raining with that thick dark rain that seems to have mud in it before it has fallen. The town was veiled in thin mist, figures appearing and disappearing, tram-bells ringing, and those strange wild cries in the Russian tongue that seem at one’s first hearing so romantic and startling, rising sharply and yet lazily into the air. He plunged along and found himself in the Nevski Prospect﻿—he could not mistake its breadth and assurance, dull though it seemed in the mud and rain.
-But he was above all things a romantic and sentimental youth, and he was determined to see this country as he had expected to see it; so he plodded on, his coat-collar up, British obstinacy in his eyes and a little excited flutter in his heart whenever a bright colour, an Eastern face, a street pedlar, a bunched-up, high-backed coachman, anything or anyone unusual presented itself.
-He saw on his right a great church; it stood back from the street, having in front of it a desolate little arrangement of bushes and public seats and winding paths. The church itself was approached by flights of steps that disappeared under the shadow of a high dome supported by vast stone pillars. Letters in gold flamed across the building above the pillars.
-Henry passed the intervening ground and climbed the steps. Under the pillars before the heavy, swinging doors were two rows of beggars; they were dirtier, more tousled and tangled, fiercer and more ironically falsely submissive than any beggars that, he had ever seen. He described one fellow to me, a fierce brigand with a high black hat of feathers, a soiled Cossack coat and tall dirty red leather boots; his eyes were fires, Henry said. At any rate that is what Henry liked to think they were. There was a woman with no legs and a man with neither nose nor ears.
-
-===Chinese===
-
-洗了澡，刮了脸，吃了早饭，他觉得又快活又宽慰。照我看，他一向对身体的感受起反应起得极快，何况他还太年轻，不知道鬼魂不是梳梳头、擦擦脸就能安顿的。早饭后他往床上一躺又睡着了，这回没有梦；他睡得像个英国人，无梦，健康，干净。醒来时，他同先前一样自信满满。……你瞧，头一道咒语还不够。……
-他一头扎进这座城。天正下着那种又浓又黑的雨，仿佛没落地就先带了泥。全城罩在薄雾里，人影现了又没，电车叮当，俄语里那些狂野的古怪叫喊——初听那么罗曼蒂克、那么惊心——又尖利又懒散地升上空中。他一路闯去，闯到了涅瓦大街——那气派和笃定不会认错，尽管在泥泞雨水中显得灰扑扑的。
-可他到底是个罗曼蒂克的、伤感的孩子，打定了主意要按自己料想的样子来看这个国度；于是他埋头往前走，衣领竖着，眼里是英国人的执拗，心口一小阵兴奋的扑腾——每逢一点鲜亮的颜色、一张东方的脸、一个街头小贩、一个缩着脖子的、高背的马车夫，任何不寻常的东西或人。
-他看见右手边一座大教堂；它退在街后，前面是一小片荒凉的灌木、公用的座椅和弯弯的小径。教堂本身要登几段台阶才到，台阶没入高高的穹顶投下的影子，穹顶撑在巨大的石柱上。金色的字母在柱子上方的建筑上燃烧。
-亨利穿过空地，登上台阶。沉重的摆动的门前的廊柱下，立着两排乞丐；比他生平见过的任何乞丐都更脏、更蓬头垢面、更凶，也更讥诮地、更假模假样地卑顺。他向我形容过其中一个，一条凶悍的响马，戴一顶高高的羽毛黑帽，穿一件油污的哥萨克外衣，一双脏兮兮的红色高统皮靴；他的眼睛是两团火，亨利说。至少亨利愿意这么想。还有一个没有腿的女人，一个鼻子耳朵都没有的男人。
-
-===Original===
-
-I am sure that they watched Henry with supplicating hostility. He entered the church and was instantly swallowed up by a vast multitude.
-He described to me afterwards that it was as though he had been pushed (by the evil, eager fingers of the beggars no doubt) into deep water. He rose with a gasp, and was first conscious of a strange smell of dirt and tallow and something that he did not know, but was afterwards to recognise as the scent of sunflower seed. He was pushed upon, pressed and pulled, fingered and crushed. He did not mind﻿—he was glad﻿—this was what he wanted. He looked about him and found that he and all the people round him were swimming in a hazy golden mist flung into the air from the thousands of lighted candles that danced in the breeze blowing through the building. The whole vast shining floor was covered with peasants, pressed, packed together. Peasants, men and women﻿—he did not see a single member of the middle-class. In front of him under the altar there was a blaze of light, and figures moved in the blaze uncertainly, indistinctly. Now and then a sudden quiver passed across the throng, as wind blows through the corn. Here and there men and women knelt, but for the most part they stood steadfast, motionless, staring in front of them. He looked at them and discovered that they had the faces of children﻿—simple, trustful, unintelligent, unhumorous children﻿—and eyes, always kindlier than any he had ever seen in other human beings. They stood there gravely, with no signs of religious fervour, with no marks of impatience or weariness and also with no evidence of any especial interest in what was occurring. It might have been a vast concourse of sleepwalkers.
-He saw that three soldiers near to him were holding hands.﻿ ﻿…
-From the lighted altars came the echoing whisper of a monotonous chant. The sound rose and fell, scarcely a voice, scarcely an appeal, something rising from the place itself and sinking back into it again without human agency.
-After a time he saw a strange movement that at first he could not understand. Then watching, he found that unlit candles were being passed from line to line, one man leaning forward and tapping the man in front of him with the candle, the man in front passing it, in his turn, forward, and so on until at last it reached the altar where it was lighted and fastened into its sconce.
-
-===Chinese===
-
-我敢说他们望着亨利，眼里是恳求的敌意。他进了教堂，立刻被巨大的人群吞没。
-他后来向我形容，那就像被人一推（多半是乞丐们那些恶毒而急切的手指），推进了深水。他喘着冒出头，先闻到一股奇怪的气味，污垢、油脂，还有一样他叫不出、后来才认出的——葵花子的香。他被挤、被压、被拽、被摸索、被夹。他不在乎——他高兴——这正是他要的。他四下张望，发现他同周围所有的人都游在一层雾蒙蒙的金霭里，那霭是成千支点着的蜡烛抛上空中的，烛火在穿堂的风里舞。整片发亮的大地面铺满了农民，挤紧，压实。农民，男人和女人——中产阶级他一个也没看见。他前面的圣坛下一片光焰腾腾，人影在光焰里晃动，看不真切。人群不时掠过一阵突来的颤，像风过麦田。到处有男男女女跪着，但大半都笔直地站着，一动不动，望着前面。他打量他们，发现他们长着孩子的脸——单纯、轻信、不聪明、不苟言笑的孩子——眼睛呢，永远比他在旁人身上见过的更和善。他们严肃地立在那里，没有宗教狂热的迹象，没有不耐或疲倦的痕迹，对眼前进行的事也没有特别的兴致。那仿佛是一场大规模的梦游者的集会。
-他看见近旁三个士兵手拉着手。……
-从灯烛辉煌的祭坛传来单调的圣咏的回声似的低吟。那声音起起落落，几乎不成声，几乎不成为呼求，像是从这个地方本身升起来，又沉回它里面去，不经人手。
-过了一阵他看见一种起初看不懂的奇怪动作。细看之下，才发现是没点的蜡烛在一排排人手里传递，一个人俯身用蜡烛点点前面那人的背，前面的人接过去再往前传，如此往下，最后传到祭坛，点亮，插进烛座。
-
-===Original===
-
-This tapping with the candles happened incessantly throughout the vast crowd. Henry himself was tapped, and felt suddenly as though he had been admitted a member of some secret society. He felt the tap again and again, and soon he seemed to be hypnotised by the low chant at the altar and the motionless silent crowd and the dim golden mist. He stood, not thinking, not living, away, away, questioning nothing, wanting nothing.﻿ ﻿…
-He must of course finish with his romantic notion. People pushed around him, struggling to get out. He turned to go and was faced, he told me, with a remarkable figure. His description, romantic and sentimental though he tried to make it, resolved itself into nothing more than the sketch of an ordinary peasant, tall, broad, black-bearded, neatly clad in blue shirt, black trousers, and high boots. This fellow stood apparently away from the crowd, apart, and watched it all, as you so often may see the Russian peasant doing, with indifferent gaze. In his mild blue eyes Bohun fancied that he saw all kinds of things﻿—power, wisdom, prophecy﻿—a figure apart and symbolic. But how easy in Russia it is to see symbols and how often those symbols fail to justify themselves! Well, I let Bohun have his fancies. “I should know that man anywhere again,” he declared. “It was as though he knew what was going to happen and was ready for it.” Then I suppose he saw my smile, for he broke off and said no more.
-And here for a moment I leave him and his adventures.
-
-===Chinese===
-
-这用蜡烛点人的动作，在浩大的人群里不停进行。亨利自己也被点了一下，忽然觉得自己被某个秘密会社接收为会员了。他一次又一次被点，不久他仿佛被祭坛前低低的吟唱、静止无声的人群和昏金色的雾催了眠。他站着，不想，不活，远去，远去，什么也不问，什么也不要。……
-他的罗曼蒂克念头当然得分个了结。人们在他四围挤着往外拥。他转身要走，同——他告诉我——一个异样的人物打了照面。他那段形容，尽管竭力往浪漫伤感里描，归结起来不过是普通一个农民的素描：高个子，宽肩膀，黑胡子，蓝衬衫、黑裤子、高统靴，穿得干净齐整。这人仿佛立在人群之外，隔开一点，冷眼看着这一切——俄国农民这样子你常常看得见。博亨在他那双温和的蓝眼睛里，自以为看见了种种东西——力量、智慧、预言——一个孤立的、象征的身影。可在俄国，看见象征多么容易，而那些象征又是多么经常兑现不了！好吧，我由着博亨去想他的。“那个人我到哪儿都再认得出来，”他宣布，“他那样子，仿佛知道要出什么事，而且在等着它。”随后我猜他看见了我在笑，便收住不说了。
-这里，我把他和他的奇遇暂时放下。
-
-## Part / 第一部 薇拉与妮娜
-===Original===
-
-I Vera and Nina
-
-===Chinese===
-
-I 薇拉与妮娜
-
-### VI / 六
-===Original===
-
-I must speak, for a moment, of myself. Throughout the autumn and winter of 1914 and the spring and summer of 1915 I was with the Russian Red Cross on the Polish and Galician fronts. During the summer and early autumn of 1915 I shared with the Ninth Army the retreat through Galicia. Never very strong physically, owing to a lameness of the left hip from which I have suffered from birth, the difficulties of the retreat and the loss of my two greatest friends gave opportunities to my arch-enemy Sciatica to do what he wished with me, and in October 1915 I was forced to leave the Front and return to Petrograd. I was an invalid throughout the whole of that winter, and only gradually during the spring of 1916 was able to pull myself back to an old shadow of my former vigour and energy. I saw that I would never be good for the Front again, but I minded that the less now in that the events of the summer of 1915 had left me without heart or desire, the merest spectator of life, passive and, I cynically believed, indifferent. I was nothing to anyone, nor was anyone anything to me. The desire of my heart had slipped like a laughing ghost away from my ken﻿—men of my slow warmth and cautious suspicion do not easily admit a new guest.﻿ ﻿…
-Moreover during this spring of 1916 Petrograd, against my knowledge, wove webs about my feet. I had never shared the common belief that Moscow was the only town in Russia. I had always known that Petrograd had its own grace and beauty, but it was not until, sore and sick at heart, lonely and bitter against fate, haunted always by the face and laughter of one whom I would never see again, I wandered about the canals and quays and deserted byways of the city that I began to understand its spirit. I took, to the derision of my few friends, two tumbledown rooms on Pilot’s Island, at the far end of Ekateringofsky Prospect. Here amongst tangled grass, old, deserted boats, stranded, ruined cottages and abraided piers, I hung above the sea.
-
-===Chinese===
-
-我得说一会儿我自己。1914年秋冬和1915年春夏，我随俄国红十字会待在波兰和加利西亚前线。1915年夏末初秋，我又同第九集团军一道经历了加利西亚大撤退。我身体向来不强，先天左胯的残疾让我吃了一辈子苦，撤退的艰辛加上两位至友的丧生，给我的死敌坐骨神经痛大开了方便之门，它爱拿我怎样就怎样，1915年10月我被迫离开前线，回到彼得格勒。那一整个冬天我是个病人，直到1916年春才慢慢拽回来几分旧日精力的影子。我明白自己再上也顶不了用了，可我也不那么在意了，因为1915年夏天的那些事已把我掏得没了心气、没了欲望，只剩一个生活的旁观者，被动的，而且——我犬儒地相信——冷漠的。我对谁都不是什么，谁对我也不是什么。我心中的愿望像个笑着的鬼影，溜出了我的视野——我这种温吞而多疑的人，是不轻易再放新客进门的。……
-再说，1916年这个春天，彼得格勒背着我，在我脚下结起了网。我从不信莫斯科是俄国唯一的城那种通说。我一向知道彼得格勒自有它的风致和美，可直到我心痛身虚、孤单而怨命、永远被一张再不能见的脸和一阵笑声纠缠着，在这座城的运河、河岸和僻巷里乱走时，我才开始懂它的魂。我不顾寥寥几个朋友的嗤笑，在皮洛特岛上、叶卡捷琳戈夫斯基大街的尽头，赁下了两间破屋。这里，乱草丛中，废旧的老船，搁浅的破屋，剥蚀的木桩之间，我悬在海的上空。
-
-===Original===
-
-Not indeed the sea of my Glebeshire memories; this was a sluggish, tideless sea, but in the winter one sheet of ice, stretching far beyond the barrier of the eye, catching into its frosted heart every colour of the sky and air, the lights of the town, the lamps of imprisoned barges, the moon, the sun, the stars, the purple sunsets, and the strange, mysterious lights that flash from the shadows of the hovering snow-clouds. My rooms were desolate perhaps, bare boards with holes, an old cracked mirror, a stove, a bookcase, a photograph, and a sketch of Rafiel Cove. My friends looked and shivered; I, staring from my window on to the entrance into the waterways of the city, felt that any magic might come out of that strange desolation and silence. A shadow like the sweeping of the wing of a great bird would hover above the ice; a bell from some boat would ring, then the church bells of the city would answer it; the shadow would pass and the moon would rise, deep gold, and lie hard and sharp against the thick, impending air; the shadow would pass and the stars come out, breaking with an almost audible crackle through the stuff of the sky﻿ ﻿… and only five minutes away the shop-lights were glittering, the *isvostchicks* crying to clear the road, the tram-bells clanging, the boys shouting the news. Around and about me marvellous silence.﻿ ﻿…
-In the early autumn of 1916 I met at a dinner-party Nicolai Leontievitch Markovitch. In the course of a conversation I informed him that I had been for a year with the Ninth Army in Galicia, and he then asked me whether I had met his wife’s uncle Alexei Petrovitch Semyonov, who was also with the Ninth Army. It happened that I had known Alexei Petrovitch very well and the sound of his name brought back to me so vividly events and persons with whom we had both been connected that I had difficulty in controlling my sudden emotion. Markovitch invited me to his house. He lived, he told me, with his wife in a flat in the Anglisky Prospect; his sister-in-law and another of his wife’s uncles, a brother of Alexei Petrovitch, also lived with them. I said that I would be very glad to come.
-It is impossible to describe how deeply, in the days that followed, I struggled against the attraction that this invitation presented to me.
-
-===Chinese===
-
-自然不是我记忆里格勒本郡的海；这是一片滞缓的、无潮的海，可一到冬天便是一整幅冰，铺到目力的界桩之外，把它霜结的心窝里收进天空和空气的每一种颜色，全城的灯火，被困驳船的灯，月亮，太阳，星星，紫色的落日，还有从盘旋雪云的暗影里闪出的那些古怪、神秘的光。我的房间也许荒凉，光地板带着窟窿，一面裂纹的旧镜子，一只炉子，一只书架，一张照片和一幅拉菲尔小湾的素描。朋友们看了打寒噤；我却望着窗外这座城市水路的入海口，觉得任何魔法都可能从那奇怪的荒凉和寂静里出来。一道影子，像大鸟掠过的翅，会悬在冰上；哪条船上一口钟响，城里的教堂钟便应它；影子过去，月亮升起来，深金色，又硬又利地贴在浓重的、低垂的空气上；影子过去，星星出来，几乎带着听得见的脆响，挣破天的布面……而五分钟外，铺子的灯正亮，马车夫喊着开道，电车铃铛响，孩子们喊着号外。我的四周，是奇妙的寂静。……
-1916年初秋，我在一次晚宴上认识了尼古拉·列昂季那维奇·马尔科维奇。谈话间我告诉他，我随第九集团军在加利西亚待过一年，他于是问我有没有见过他妻子的舅舅阿列克谢·彼得罗维奇·谢苗诺夫，那人也在第九集团军。恰好我同阿列克谢·彼得罗维奇熟得很，他的名字一响，把我们两人都连着的人和事便栩栩地涌回来，我竟一时按捺不住突来的激动。马尔科维奇邀我去他家。他说他同妻子住在英国大街的一套公寓里；他妻子的妹妹、还有他妻子的另一位舅舅，阿列克谢·彼得罗维奇的弟弟，也同住。我说我很乐意去。
-随后那些日子里，我怎样同这份邀请的吸引力搏斗，深到什么地步，没法形容。
-
-===Original===
-
-I had succeeded during all these months in avoiding any contact with the incidents or characters of the preceding year. I had written no letters and had received none; I had resolutely avoided meeting any members of my old Atriad when they came to the town.
-But now I succumbed. Perhaps something of my old vitality and curiosity was already creeping back into my bones, perhaps time was already dimming my memories﻿—at any rate, on an evening early in October I paid my call. Alexei Petrovitch was not present; he was on the Galician front, in Tarnople. I found Markovitch, his wife Vera Michailovna, his sister-in-law Nina Michailovna, his wife’s uncle Ivan Petrovitch and a young man Boris Nicolaievitch Grogoff. Markovitch himself was a thin, loose, untidy man with pale yellow hair thinning on top, a ragged, pale beard, a nose with a tendency to redden at any sudden insult or unkind word and an expression perpetually anxious.
-Vera Michailovna on the other hand was a fine young woman, and it must have been the first thought of all who met them as to why she had married him. She gave an impression of great strength; her figure tall and her bosom full, her dark eyes large and clear. She had black hair, a vast quantity of it, piled upon her head. Her face was finely moulded, her lips strong, red, sharply marked. She looked like a woman who had already made up her mind upon all things in life and could face them all. Her expression was often stern and almost insolently scornful, but also she could be tender, and her heart would shine from her eyes. She moved slowly and gracefully, and quite without self-consciousness.
-A strange contrast was her sister, Nina Michailovna, a girl still, it seemed, in childhood, pretty, with brown hair, laughing eyes, and a trembling mouth that seemed ever on the edge of laughter. Her body was soft and plump; she had lovely hands, of which she was obviously very proud. Vera dressed sternly, often in black, with a soft white collar, almost like a nurse or nun. Nina was always in gay colours; she wore clothes, as it seemed to me, in very bad taste, colours clashing, strange bows and ribbons and lace that had nothing to do with the dress to which they were attached. She was always eating sweets, laughed a great deal, had a shrill piercing voice, and was never still. Ivan Petrovitch, the uncle, was very different from my Semyonov.
-
-===Chinese===
-
-这几个月里，我成功地避开了上一年的一切人事。信我没写，也没收到；老伙伴们进城来，我一概躲开不见。
-可这一回我屈服了。兴许我那点旧日的活力和好奇已经悄悄回到骨头里，兴许时间已经在把我的回忆磨淡——总之，十月初的一个傍晚，我登门造访了。阿列克谢·彼得罗维奇不在；他在加利西亚前线，在塔尔诺波尔。我见到马尔科维奇、他的妻子薇拉·米哈伊洛夫娜、他妻子的妹妹妮娜·米哈伊洛夫娜、他妻子的舅舅伊万·彼得罗维奇，还有一位年轻人，鲍里斯·尼古拉那维奇·格罗戈夫。马尔科维奇本人瘦弱、邋遢，淡黄的头发顶上见稀，一部参差的浅色胡子，一个受一点突然的冒犯或恶话就要红起来的鼻子，一脸常驻的焦急。
-薇拉·米哈伊洛夫娜正相反，是位出众的少妇，见了他们俩的人，头一个念头想必都是：她怎么会嫁给他。她给人一种极有力量的印象；身量高，胸脯丰满，深色的眼睛又大又亮。她一头黑发，多得很，堆在头顶。脸型端正，嘴唇厚实、红润、轮廓分明。她看上去像一个对生活里的一切都已拿定主意、而且样样对付得了的女人。她的神情时常严厉，几乎近于放肆的轻蔑，可她也能温柔，那时她的心就从眼睛里照出来。她行动缓慢而优美，全无自我意识。
-同她形成古怪对照的是她妹妹妮娜·米哈伊洛夫娜，一个仿佛还停在童年里的姑娘，俊俏，棕色头发，爱笑的眼睛，一张永远像要笑出声的、哆嗦着的嘴。她身子软而丰腴；一双手很好看，她显然也极为之得意。薇拉穿得素严，常穿黑，配软白领，几乎像护士或修女。妮娜永远一身艳色；她的衣裳照我看品位极坏，颜色打架，古怪的蝴蝶结、缎带和花边，同它们所附的裙子毫不相干。她总在吃糖，笑个不停，嗓音又尖又亮，一刻不得安生。舅舅伊万·彼得罗维奇同我那位谢苗诺夫则是另一路。
-
-===Original===
-
-He was short, fat, and dressed with great neatness and taste. He had a short black moustache, a head nearly bald, and a round chubby face with small smiling eyes. He was a *chinovnik*, and held his position in some Government office with great pride and solemnity. It was his chief aim, I found, to be considered cosmopolitan, and when he discovered the feeble quality of my French he insisted in speaking always to me in his strange confused English, a language quite of his own, with sudden startling phrases which he had “snatched” as he expressed it from Shakespeare and the Bible. He was the kindest soul alive, and all he asked was that he should be left alone and that no one should quarrel with him. He confided to me that he hated quarrels, and that it was an eternal sorrow to him that the Russian people should enjoy so greatly that pastime. I discovered that he was terrified of his brother, Alexei, and at that I was not surprised. His weakness was that he was inpenetrably stupid, and it was quite impossible to make him understand anything that was not immediately in line with his own experiences﻿—unusual obtuseness in a Russian. He was vain about his clothes, especially about his shoes, which he had always made in London; he was sentimental and very easily hurt.
-Very different again was the young man Boris Nicolaievitch Grogoff. No relation of the family, he seemed to spend most of his time in the Markovitch flat. A handsome young man, strongly built, with a head of untidy curly yellow hair, blue eyes, high cheek bones, long hands with which he was forever gesticulating. Grogoff was an internationalist Socialist and expressed his opinions at the top of his voice whenever he could find an occasion. He would sit for hours staring moodily at the floor, or glaring fiercely upon the company. Then suddenly he would burst out, walking about, flinging up his arms, shouting. I saw at once that Markovitch did not like him and that he despised Markovitch. He did not seem to me a very wise young man, but I liked his energy, his kindness, sudden generosities, and honesty. I could not see his reason for being so much in this company.
-During the autumn of 1916 I spent more and more time with the Markovitches. I cannot tell you what was exactly the reason. Vera Michailovna perhaps, although let no one imagine that I fell in love with her or ever thought of doing so.
-
-===Chinese===
-
-他矮胖，衣裳穿得极其整洁考究。黑黑的小胡子，脑袋几乎秃顶，一张圆滚滚的胖脸，笑眯眯的小眼睛。他是公务员，以极大的骄傲和庄严守着他的政府差事。我发现他的头号志愿是让人当他见多识广的世界公民，等他发现我那法语不顶用，他就坚持永远用他那套稀奇古怪、混杂不清的英语同我说话——那完全是他自造的一门语言，时不时蹦出几句他——用他的话说——从莎士比亚和《圣经》里“捞”来的惊人之语。他是天底下最好心的灵魂，全部所求无非别搅扰他、别同他吵。他向我吐露，他恨吵架，俄国人民那么爱这门消遣，是他永恒的悲哀。我发现他怕他哥哥阿列克谢，这我不奇怪。他的短处是愚钝得刀枪不入，凡是不能同他自身经验直接挂钩的事，就休想叫他明白——这在俄国人里是少见的心钝。他讲究衣裳，尤其讲究鞋，他的鞋永远在伦敦定做；他伤感，极易受伤。
-再一个截然不同的是年轻人鲍里斯·尼古拉那维奇·格罗戈夫。他不是这家人的亲戚，工夫倒像大半耗在马尔科维奇家。俊朗的青年，身板结实，一头乱蓬蓬的黄卷发，蓝眼睛，高颧骨，一双长手永远在比划。格罗戈夫是国际派社会党人，一逮着机会就放开最大嗓门发表主张。他会几个钟头阴沉沉瞪着地板，或恶狠狠扫视满座。随后忽然爆发，来回走，抡胳膊，喊。我立刻看出马尔科维奇不喜欢他，他也看不起马尔科维奇。我看他不算个多聪明的青年，可我喜欢他的那股劲、他的和气、突如其来的慷慨和诚实。我看不出他凭什么老泡在这一伙里。
-1916年整个秋天，我在马尔科维奇家消磨的时光越来越多。我说不出确切的缘故。兴许是薇拉·米哈伊洛夫娜吧——尽管谁也别以为我爱上了她，或起过那样的念头。
-
-===Original===
-
-No, my time for that was over. But I felt from the first that she was a fine, understanding creature, that she sympathised with me without pitying me, that she would be a good and loyal friend, and that I, on my side could give her comprehension and fidelity. They made me feel at home with them; there had been as yet no house in Petrograd whither I could go easily and without ceremony, which I could leave at any moment that I wished. Soon they did not notice whether I were there or no; they continued their ordinary lives and Nina, to whom I was old, plain, and feeble, treated me with a friendly indifference that did not hurt as it might have done in England. Boris Grogoff patronised and laughed at me, but would give me anything in the way of help, property, or opinions, did I need it. I was in fact by Christmas time a member of the family. They nicknamed me “Durdles,” after many jokes about my surname and reminiscences of *Edwin Drood* (my Russian name was Ivan Andreievitch). We had merry times in spite of the troubles and distresses now crowding upon Russia.
-And now I come to the first of the links in my story. It was with this family that Henry Bohun was to lodge.
-
-===Chinese===
-
-不，我的那个年代过去了。可我头一回就觉出，她是个出色的、善解人的生灵，她同情我而不可怜我，她会是一位忠实的挚友，而我这一边，也能给她理解和忠诚。他们叫我在他们跟前不拘形迹；那时彼得格勒还没有第二户人家，我能这样随来随去、要走就走。很快他们就不留意我在不在；他们照过他们的日子，妮娜——在她眼里我又老、又丑、又弱——拿一种友好的淡然待我，那淡然若在英格兰是会伤人的，在这儿却不。鲍里斯·格罗戈夫抬举我、笑话我，可我需要时，人力、财物、主意，他什么都肯给。事实上，到圣诞前后，我已是这一家的人了。他们给我起了绰号“杜杜”，先拿我的姓氏打了一堆趣，又想起《埃德温·德鲁德之谜》（我的俄国名字是伊万·安德烈耶维奇）。尽管烦恼和苦难这时正朝俄国蜂拥而来，我们过的是快活日子。
-现在，我来到我故事的第一个环扣。亨利·博亨要寄宿的，正是这一家。
-
-### VII / 七
-===Original===
-
-Some three years before, when Ivan Petrovitch had gone to live with the Markovitches, it had occurred to them that they had two empty rooms and that these would accommodate one or two paying guests. It seemed to them still more attractive that these guests should be English, and I expect that it was Ivan Petrovitch who emphasised this. The British Consulate was asked to assist them, and after a few inconspicuous clerks and young business men they entertained for a whole six months the Hon. Charles Trafford, one of the junior secretaries at the Embassy. At the end of those six months the Hon. Charles, burdened with debt, and weakened by little sleep and much liquor, was removed to a less exciting atmosphere. With all his faults, he left faithful friends in the Markovitch flat, and he, on his side, gave so enthusiastic an account of Mme. Markovitch’s attempts to restrain and modify his impetuosities that the Embassy recommended her care and guidance to other young secretaries. The war came and Vera Michailovna declared that she could have lodgers no longer, and a terrible blow this was to Ivan Petrovitch. Then suddenly, towards the end of 1916, she changed her mind and announced to the Embassy that she was ready for anyone whom they could send her. Henry Bohun was offered, accepted, and prepared for. Ivan Petrovitch was a happy man once more.
-I never discovered that Markovitch was much consulted in these affairs. Vera Michailovna “ran” the flat financially, industrially, and spiritually. Markovitch meanwhile was busy with his inventions. I have, as yet, said nothing about Nicolai Leontievitch’s inventions. I hesitate, indeed, to speak of them, although they are so essential, and indeed important a part of my story. I hesitate simply because I do not wish this narrative to be at all fantastic, but that it should stick quite honestly and obviously to the truth. It is certain moreover that what is naked truth to one man seems the falsest fancy to another, and after all I have, from beginning to end, only my own conscience to satisfy.
-
-===Chinese===
-
-大约三年前，伊万·彼得罗维奇搬来同马尔科维奇家同住时，他们想起家里有两间空屋，可以安置一两个搭伙的房客。更叫他们觉得美的是，房客最好是英国人，我想强调这一点的正是伊万·彼得罗维奇。他们请英国领事馆帮忙，先后来过几个不起眼的文书和年轻生意人之后，他们款待了整整半年查尔斯·特拉福德 Honourable ——使馆的一位三等秘书。那六个月过完， Honourable 的查尔斯债务缠身，又被少睡多酒淘虚了身子，被调去了一个不那么刺激的岗位。毛病归毛病，他在马尔科维奇家却留下了忠实的朋友；他这一边呢，又把马尔科维奇太太怎样约束和修剪他的莽撞形容得那样起劲，于是使馆把她管教年轻人的这份照护，推荐给了别的年轻秘书。战争来了，薇拉·米哈伊洛夫娜宣布不能再收房客，这对伊万·彼得罗维奇是一记闷棍。随后忽然，1916年将尽时，她改了主意，通知使馆，他们送谁来她都接待。亨利·博亨就这样被送来、被收下、被盼着。伊万·彼得罗维奇又做了快活人。
-这些事上马尔科维奇被商量过多少，我从没有发现。薇拉·米哈伊洛夫娜在财权、事务和精神上“总管”这套公寓。马尔科维奇呢，忙着他的发明。关于尼古拉·列昂季那维奇的发明，我至今一字未提。说实话我不大愿意讲它们，尽管它们是我故事里那么要紧、那么重要的一环。我不愿意，只因为我不希望这篇叙事有一点奇幻色彩，而希望它老老实实、明明白白地贴着真相。况且，对一个人是赤裸真相的东西，对另一个人往往像最假的胡编，说到底，我从头到尾要对得过去的，只有我自己的良心。
-
-===Original===
-
-The history of the human soul and its relation to divinity, which is, I think, the only history worth any man’s pursuit must push its way, again and again, through this same tangled territory which infests the region lying between truth and fantasy; one passes suddenly into a world that seems pure falsehood, so askew, so obscure, so twisted and coloured is it. One is through, one looks back and it lies behind one as the clearest truth. Such an experience makes one tender to other men’s fancies and less impatient of the vague and half-defined travellers’ tales that other men tell. Childe Roland is not the only traveller who has challenged the Dark Tower.
-In the Middle Ages Nicolai Leontievitch Markovitch would have been called, I suppose, a Magician﻿—a very halfhearted and unsatisfactory one he would always have been﻿—and he would have been most certainly burnt at the stake before he had accomplished any magic worthy of the name. His inventions, so far as I saw anything of them, were innocent and simple enough. It was the man himself rather than his inventions that arrested the attention. About the time of Bohun’s arrival upon the scene it was a new kind of ink that he had discovered, and for many weeks the Markovitch flat dripped ink from every pore. He had no laboratory, no scientific materials, nor, I think, any profound knowledge. The room where he worked was a small boxlike place off the living-room, a cheerless enough abode with a little high barred window in it as in a prison-cell, cardboard-boxes piled high with feminine garments, a sewing-machine, old dusty books, and a broken-down perambulator occupying most of the space. I never could understand why the perambulator was there, as the Markovitches had no children. Nicolai Leontievitch sat at a table under the little window, and his favourite position was to sit with the chair perched on one leg and so, rocking in this insecure position, he brooded over his bottles and glasses and trays. This room was so dark even in the middle of the day that he was often compelled to use a lamp. There he hovered, with his ragged beard, his ink-stained fingers and his red-rimmed eyes, making strange noises to himself and envolving from his materials continual little explosions that caused him infinite satisfaction.
-
-===Chinese===
-
-人类灵魂同神性的关系史——我想，这是唯一值得一个人追的历史——必须一次又一次地从这片乱地里杀出路来，这片乱地盘踞在真实与幻想之间的地带；人一脚踏进一个仿佛纯粹虚假的世界，那么斜，那么暗，那么扭曲、染色。走出来回头一望，它却躺在身后，清楚得是再明白不过的真相。这样的经历叫人宽容旁人的奇想，也叫人少一点不耐，听那些含糊其辞、半清不楚的旅人故事。向黑塔挑战过的，不止罗兰公子一个。
-在中世纪，尼古拉·列昂季那维奇·马尔科维奇我想会被叫作术士——而且永远是个三心二意、不像样的术士——不等他炼出一桩够格的魔法，就准被绑上火刑柱烧了。他的发明，就我见过的而言，无辜而简单得很。真正留住人注意的，是这个人本身，不是他的发明。博亨登场前后那段日子，他新发现的是一种墨水，于是好几个星期，马尔科维奇家的公寓每个毛孔都在滴墨。他没有实验室，没有科学器材，我想也没有什么深奥的学问。他干活的那间屋是起居室隔出的一间小方匣，够阴凄的，开着一扇装铁栏的小高窗，像牢房里那样，纸板箱堆满女人的衣裳，一架缝纫机，积灰的旧书，还有一辆破童车占去大半地方。我一直不懂那辆童车为什么在那儿，马尔科维奇家又没有孩子。尼古拉·列昂季那维奇坐在小窗底下的桌前，他最爱的姿势是椅子跷在一条腿上，就这么悬悬地摇着，对着他的瓶瓶罐罐和托盘出神。那间屋即使正午也是暗的，他时常不得不点灯。他就在那儿徘徊，乱胡子，墨水染污的手指，红圈套红圈的眼睛，自己对自己发出怪声，从他的材料里不新变出小爆炸，叫他无限受用。
-
-===Original===
-
-He did not mind interruptions, nor did he ever complain of the noise in the other room, terrific though it often was. He would be absorbed, in a trance, lost in another world, and surely amiable and harmless enough. And yet not entirely amiable. His eyes would close to little spots of dull, lifeless colour﻿—the only thing alive about him seemed to be his hands that moved and stirred as though they did not belong to his body at all, but had an independent existence of their own﻿—and his heels protruding from under his chair were like horrid little animals waiting, malevolently, on guard.
-His inventions were, of course, never successful, and he contributed, therefore, nothing to the maintenance of his household. Vera Michailovna had means of her own, and there were also the paying guests. But he suffered from no sense of distress at his impecuniosity. I discovered very quickly that Vera Michailovna kept the family purse, and one of the earliest sources of family trouble was, I fancy, his constant demands for money. Before the war he had, I believe, been drunk whenever it was possible. Because drink was difficult to obtain, and in a flood of patriotism roused by the enthusiasm of the early days of the war, he declared himself a teetotaller, and marvellously he kept his vows. This abstinence was now one of his greatest prides, and he liked to tell you about it. Nevertheless he needed money as badly as ever, and he borrowed whenever he could. One of the first things that Vera Michailovna told me was that I was on no account to open my purse to him. I was not always able to keep my promise.
-On this particular evening of Bohun’s arrival I came, by invitation, to supper. They had told me about their Englishman, and had asked me indeed to help the first awkward half-hour over the stile. It may seem strange that the British Embassy should have chosen so uncouth a host as Nicolai Leontievitch for their innocent secretaries, but it was only the more enterprising of the young men who preferred to live in a Russian family; most of them inhabited elegant flats of their own, ornamented with coloured stuffs and gaily decorated cups and bright trays from the Jews’ Market, together with English comforts and luxuries dragged all the way from London.
-
-===Chinese===
-
-他不怕人打搅，也从没抱怨过隔壁屋里的吵嚷，尽管那吵嚷时常可怕。他会出神，入定，整个人丢在另一个世界里，够和气、够无害的了。然而又不全然和气。他的眼睛会闭成两点暗淡无生气的色斑——他身上唯一活着的仿佛只剩那双手，动呀搅呀，仿佛根本不属于他的身体，自有它们独立的生命——椅子底下伸出的两只脚后跟，则像两只丑恶的小畜生，恶狠狠地候着，守着。
-他的发明自然从来没有成过，因此对家计毫无贡献。薇拉·米哈伊洛夫娜有自己的进项，再有就是房客的房钱。可他对自己不名一文毫不痛心。我很快就发现，钱袋握在薇拉·米哈伊洛夫娜手里，而家里最早的一个苦源，我想，就是他没完没了地要钱。战前，我相信他是逢喝得着必醉。后来酒难弄了，加上开战头几天的热潮激出的一股爱国心，他宣布戒了酒，而且奇迹般守住了誓。这节制如今是他最大的骄傲之一，他爱拿它对你讲。尽管如此，他要钱要得同从前一样急，逮着机会就借。薇拉·米哈伊洛夫娜最早囑咐我的一件事，就是无论如何不能为他开钱袋。我的诺言不是回回守得住。
-博亨来的这个特定的晚上，我是应邀来吃晚饭的。他们同我讲过他们那位英国人，还确实请我帮他跨过头半个钟头那道难堪的坎。英国使馆竟给天真的秘书们挑了尼古拉·列昂季那维奇这样一位粗手粗脚的主人，似乎奇怪，可也只有那些更有闯劲的年轻人愿意住进俄国人家里；多数人住自己优雅的公寓，挂着从犹太人市场海来的花布、彩绘杯和亮漆托盘，再加上从伦敦一路拖来的英式舒服和奢侈品。
-
-===Original===
-
-Moreover, Markovitch figured very slightly in the consciousness of his guests, and the rest of the flat was roomy and clean and light. It was, like most of the homes of the Russian Intelligentzia, overburdened with family history. Amazing the things that Russians will gather together and keep, one must suppose, only because they are too lethargic to do away with them. On the walls of the Markovitch dining-room all kinds of pictures were hung﻿—old family photographs yellow and dusty, old calendars, prints of ships at sea, and young men hanging over stiles, and old ladies having tea, photographs of the Kremlin and the Lavra at Kiev, copies of Ivan and his murdered son and Serov’s portrait of Chaliapine as Boris Godounov. Bookcases there were with tattered editions of Pushkin and Lermontov. The middle of the living-room was occupied with an enormous table covered by a dark red cloth, and this table was the centre of the life of the family. A large clock wheezed and groaned against the wall, and various chairs of different shapes and sizes filled up most of the remaining space. Nevertheless, although everything in the room looked old except the white and gleaming stove, Vera Michailovna spread over the place the impress of her strong and active personality. It was not a sluggish room, nor was it untidy as so many Russian rooms are. Around the table everybody sat. It seemed that at all hours of the day and night some kind of meal was in progress there; and it was almost certain that from half-past two in the afternoon until half-past two on the following morning the samovar would be found there, presiding with sleepy dignity over the whole family and caring nothing for anybody. I can smell now that especial smell of tea and radishes and salted fish, and can hear the wheeze of the clock, the hum of the samovar, Nina’s shrill laugh and Boris’s deep voice.﻿ ﻿… I owe that room a great deal. It was there that I was taken out of myself and memories that fared no better for their perpetual resurrection. That room called me back to life.
-On this evening there was to be, in honour of young Bohun, an especially fine dinner. A message had come from him that he would appear with his boxes at half-past seven.
-
-===Chinese===
-
-何况，在房客们的意识里，马尔科维奇这个人存在感极低，公寓其余部分却宽敞、干净、亮堂。它同大多数俄国知识分子的家一样，被家族史压得超重。俄国人攒下并留着的那些东西真叫人惊奇——想必只因为他们懒得扔。马尔科维奇家饭厅的墙上挂满了各式画——发黄蒙尘的家族老照片，旧年历，海上帆船和趴在栅栏上的青年、喝茶的老太太的版画，克里姆林宫和基辅洞窟修道院的照片，伊凡雷帝杀子的复制品，还有谢罗夫画的夏里亚宾饰鲍里斯·戈都诺夫的像。书架上是一堆破烂的普希金和莱蒙托夫。起居室正中是一张蒙深红布的大桌子，这张桌子是全家生活的中心。墙上一座大钟喘气叹气，各种形状大小的椅子填满了其余的空当。然而，尽管屋里除了白亮亮的炉子外样样显旧，薇拉·米哈伊洛夫娜却把她的干练泼辣印在了整个地方。这不是一间死气沉沉的屋子，也不像那么多俄国屋子那样凌乱。全家围着桌子坐。仿佛一天到晚什么时候那里都在开饭；而且几乎可以担保，从下午两点半到次日凌晨两点半，茶炊都蹲在那儿，顶着睡意威严地主宰全家，不理会任何人。我如今还闻得到那股茶、小萝卜和咸鱼的特有气味，还听得见钟的喘喘、茶炊的嗡嗡、妮娜的尖笑和鲍里斯的低嗓。……我欠那间屋子很多。正是在那里，我被从自己心里、从那些越追忆越无益的追忆里拽了出来。那间屋子把我唤回了生活。
-这天晚上，为着小博亨，要开一顿格外丰盛的晚饭。他捎来话说，七点半带着行李箱到。
-
-===Original===
-
-When I arrived Vera was busy in the kitchen, and Nina adding in her bedroom extra ribbons and laces to her costume; Boris Nicolaievitch was not present; Nicolai Leontievitch was working in his den.
-I went through to him. He did not look up as I came in. The room was darker than usual; the green shade over the lamp was tilted wickedly as though it were cocking its eye at Markovitch’s vain hopes, and there was the man himself, one cheek a ghastly green, his hair on end and his chair precariously balanced.
-I heard him say as though he repeated an incantation﻿—“*Nu Vot﻿ ﻿… Nu Vot﻿ ﻿… Nu Vot.*”
-“*Zdras te*, Nicolai Leontievitch,” I said. Then I did not disturb him but sat down on a rickety chair and waited. Ink dripped from his table on to the floor. One bottle lay on its side, the ink oozing out, other bottles stood, some filled, some half-filled, some empty.
-“Ah, ha!” he cried, and there was a little explosion; a cork spurted out and struck the ceiling; there was smoke and the crackling of glass. He turned round and faced me, a smudge of ink on one of his cheeks, and that customary nervous unhappy smile on his lips.
-“Well, how goes it?” I asked.
-“Well enough.” He touched his cheek then sucked his fingers. “I must wash. We have a guest tonight. And the news, what’s the latest?”
-He always asked me this question, having apparently the firm conviction that an Englishman must know more about the war than a man of any other nationality. But he didn’t pause for an answer﻿—“News﻿—but of course there is none. What can you expect from this Russia of ours?﻿—and the rest﻿—it’s all too far away for any of us to know anything about it﻿—only Germany’s close at hand. Yes. Remember that. You forget it sometimes in England. She’s very near indeed.﻿ ﻿… We’ve got a guest coming﻿—from the English Embassy. His name’s Boon and a funny name too. You don’t know him, do you?”
-No, I didn’t know him. I laughed. Why should he think that I always knew everybody, I who kept to myself so?
-“The English always stick together. That’s more than can be said for us Russians. We’re a rotten lot. Well, I must go and wash.”
-Then, whether by a sudden chance of light and shade, or if you like to have it, by a sudden revelation on the part of a beneficent Providence, he really did look malevolent, standing in the middle of the dirty little room, malevolent and pathetic too, like a cross, sick bird.
-
-===Chinese===
-
-我到的时候，薇拉在厨房里忙，妮娜在自己屋里往行头上一层层加缎带和花边；鲍里斯·尼古拉那维奇不在；尼古拉·列昂季那维奇在他的小窝里干活。
-我穿过去看他。我进去他没抬头。屋里比平常更暗，灯上的绿罩子歪得促狭，仿佛正睨着马尔科维奇的那些徒劳的希望，而那个人本人就在那儿，一边脸颊一片惨绿，头发根根直竖，椅子悬在半条腿上。
-我听见他像念咒似的反复念——“这个……这个……这个。”
-“您好，尼古拉·列昂季那维奇，”我说。我没搅他，在一把摇晃的破椅子上坐下等着。墨水顺着他的桌子往地板上滴。一只瓶子倒了，墨水渗出来，其余的瓶子立着，有的满，有的半满，有的空。
-“啊，哈！”他喊，接着一声小小的爆炸；一只软木塞喷射出去，打在天花板上；一阵烟，玻璃的噼啪。他转过身来对着我，一边腮帮上一道墨渍，嘴上挂着惯常的、紧张的、不幸的微笑。
-“呃，怎么样？”我问。
-“还凑合。”他摸了摸脸，又嘆嘆手指。“我得洗洗。今晚咱们有客。还有新闻，最新的？”
-他老拿这个问题问我，显然坚信英国人打仗的事必定比任何别国的人知道得多。可他不等回答——“新闻——当然没有新闻。咱们这个俄国还能指望什么？——其余的呢——离得太远，谁也闹不清——只有德国近在眼前。是。记住这个。你们在英国有时候忘了。它真的非常近。……咱们有客要来——英国使馆的。他姓布恩，也是个滑稽姓。您不认识他吧？”
-不，我不认识。我笑了。他凭什么以为我谁都认得，我这样不与人来往的人？
-“英国人总是抱团。这一点可比咱们俄国人强。咱们是一伙烂货。好，我去洗了。”
-随后，不知是光影的一下偶然，还是——随你怎么说——仁慈上苍的一下点拨，他站在那间肮脏小屋的当间，那样子真显得恶，恶而且可怜，像一只害了病的、落了难的鸟。
-
-===Original===
-
-“Vera’s got a good dinner ready. That’s one thing, Ivan Andreievitch,” he said; “and vodka﻿—a little bottle. We got it from a friend. But I don’t drink now, you know.”
-He went off and I, going into the other room, found Vera Michailovna giving last touches to the table. I sat and watched with pleasure her calm assured movements. She really was splendid, I thought, with the fine carriage of her head, her large mild eyes, her firm strong hands.
-“All ready for the guest, Vera Michailovna?” I asked.
-“Yes,” she answered, smiling at me, “I hope so. He won’t be very particular, will he, because we aren’t princes?”
-“I can’t answer for him,” I replied, smiling back at her. “But he can’t be more particular than the Hon. Charles﻿—and he was a great success.”
-The Hon. Charles was a standing legend in the family, and we always laughed when we mentioned him.
-“I don’t know”﻿—she stopped her work at the table and stood, her hand up to her brow as though she would shade her eyes from the light﻿—“I wish he wasn’t coming﻿—the new Englishman, I mean. Better perhaps as we were﻿—Nicholas﻿—” she stopped short. “Oh, I don’t know! They’re difficult times, Ivan Andreievitch.”
-The door opened and old Uncle Ivan came in. He was dressed very smartly with a clean white shirt and a black bow tie and black patent leather shoes, and his round face shone as the sun.
-“Ah, Mr. Durward,” he said, trotting forward. “Good health to you! What excellent weather we’re sharing.”
-“So we are, M. Semyonov,” I answered him. “Although it did rain most of yesterday you know. But weather of the soul perhaps you mean? In that case I’m very glad to hear that you are well.”
-“Ah﻿—of the soul?” He always spoke his words very carefully, clipping and completing them, and then standing back to look at them as though they were china ornaments arranged on a shining table. “No﻿—my soul today is not of the first rank, I’m afraid.”
-It was obvious that he was in a state of the very greatest excitement; he could not keep still, but walked up and down beside the long table, fingering the knives and forks.
-Then Nina burst in upon us in one of her frantic rages. Her tempers were famous both for their ferocity and the swiftness of their passing. In the course of them she was like some impassioned bird of brilliant plumages, tossing her feathers, fluttering behind the bars of her cage at some impertinent, teasing passerby.
-
-===Chinese===
-
-“薇拉备好了一顿好饭。这是一件，伊万·安德烈耶维奇，”他说，“还有伏特加——一小瓶。从一个朋友那儿弄的。可我如今不喝了，您知道。”
-他走了，我进了另一间屋，见薇拉·米哈伊洛夫娜正给桌子收尾。我坐着，快意地看她那从容笃定的动作。她真好，我想，头颈那么端庄，眼睛那么大而温厚，双手那么结实有力。
-“都为客人备好了，薇拉·米哈伊洛夫娜？”我问。
-“好了，”她含笑答我，“但愿好了。他不会很挑剔吧，我们又不是王公？”
-“这个我可担保不了，”我笑着回她，“可他再挑剔也挑剔不过 Honourable 的查尔斯——而他是大获全胜的。”
- Honourable 的查尔斯是这个家里一部活的传奇，提起来我们总要笑。
-“我不知道”——她停下桌上的活计，站着，一只手抬到眉边，像要挡住灯光——“我倒盼着他别来——我是说那位新英国人。兴许还像从前那样好——就尼古拉斯——”她猛地收住。“哦，我不知道！这日子难，伊万·安德烈耶维奇。”
-门开了，伊万老舅舅进来。他穿得很精神，干净的白衬衫，黑领结，黑漆皮鞋，圆脸亮得像太阳。
-“啊，杜沃德先生，”他小步快走过来，“恭祝康健！咱们共享的天气多好。”
-“可不是嘛，谢苗诺夫先生，”我答他，“虽然您知道，昨天大半都在下雨。您指的多半是灵魂的天气？那我就很高兴听到您安好。”
-“啊——灵魂的？”他说话永远字斟句酌，把每个词裁得圆圆的、完完整整，随后退后一步端详它们，仿佛它们是摆亮桌上的一件件瓷器。“不——我的灵魂今天恐怕不算上等。”
-看得出他正处在最大的亢奋里；他安坐不下来，沿着长桌走来走去，手指拨弄着刀叉。
-随后妮娜带着她那狂怒中的一阵冲了进来。她的脾气出名，一是凶，二是来得快去得快。发作起来，她像一只羽毛华丽的热带鸟，抖着毛，隔着笼栏朝哪个冒失撩逗的路人扑腾。
-
-===Original===
-
-She stood there now in the doorway, gesticulating with her hands.
-“*Nu, Tznaiesh schto?* Michael Alexandrovitch has put me off﻿—says he is busy all night at the office. He busy all night! Don’t I know the business he’s after? And it’s the third time﻿—I won’t see him again﻿—no, I won’t. He﻿—”
-“Good evening, Nina Michailovna,” I said, smiling. She turned to me.
-“Durdles﻿—Mr. Durdles﻿—only listen. It was all arranged for tonight﻿—the *Parisian*, and then we were to come straight back﻿—”
-“But your guest﻿—” I began.
-However the torrent continued. The door opened and Boris Grogoff came in. Instantly she turned upon him.
-“There’s your fine friend!” she cried; “Michael Alexandrovitch isn’t coming. Put me off at the last moment, and it’s the third time. And I might have gone to Musikalnaya Drama. I was asked by﻿—”
-“Well, why not?” Grogoff interrupted calmly. “If he had something better to do﻿—”
-Then she turned upon him, screaming, and in a moment they were at it, tooth and nail, heaping up old scores, producing fact after fact to prove, the one to the other, false friendship, lying manners, deceitful promises, perjured records. Vera tried to interrupt, Markovitch said something, I began a remonstrance﻿—in a moment we were all at it, and the room was a whirl of noise. In the tempest it was only I who heard the door open. I turned and saw Henry Bohun standing there.
-I smile now when I think of that moment of his arrival, go fitting to the characters of the place, so appropriate a symbol of what was to come. Bohun was beautifully dressed, spotlessly neat, in a bowler hat a little to one side, a light-blue silk scarf, a dark-blue overcoat. His face wore an expression of dignified self-appreciation. It was as though he stood there breathing blessings on the house that he had sanctified by his arrival. He looked, too, with it all, such a boy that my heart was touched. And there was something good and honest about his eyes.
-He may have spoken, but certainly no one heard him in the confusion.
-I just caught Nina’s shrill voice: “Listen all of you! There you are! You hear what he says! That I told him it was to be Tuesday when, everybody knows﻿—Verotchka! Ah﻿—Verotchka! He says﻿—” Then she paused; I caught her amazed glance at the door, her gasp, a scream of stifled laughter, and behold she was gone!
-Then they all saw.
-
-===Chinese===
-
-此刻她站在门口，双手直比划。
-“喏，你知道吗？米哈伊尔·亚历山德罗维奇把我甩了——说他在公事房要忙一整夜。他忙一整夜！他忙的什么勾当我不知道？这已是第三回——我再也不见他了——不，不见了。他——”
-“晚上好，妮娜·米哈伊洛夫娜，”我含笑说。她转向我。
-“杜杜——杜杜先生——您听。本来今晚都说好了——去巴黎人剧院，完了直接回来——”
-“可你们的客人——”我开口。
-洪流却继续奔涌。门开了，鲍里斯·格罗戈夫进来。她立刻调转炮口。
-“瞧你那位好朋友！”她喊，“米哈伊尔·亚历山德罗维奇不来了。最后一刻甩了我，这是第三回。我还本可以去音乐话剧剧院的。人家请我的是——”
-“嗐，那又怎样？”格罗戈夫不动声色地打断，“他要是有更要紧的事——”
-她扑上去冲他尖叫，转眼两人就撕咬到一处，牙齿指甲齐上，翻老账，一件事实接一件事实地抛，向对方证明：假朋友、谎话连篇、骗人的许诺、发过誓的记录。薇拉想劝，马尔科维奇说了句什么，我也开口相劝——转眼我们全体都卷了进去，满屋一片声浪。风暴里只有我听见门开。我回头，看见亨利·博亨站在那儿。
-此刻想起他到达的那一幕我还要笑：它同这一家人的脾性扣得那么准，同往后的事又是一个多么合适的象征。博亨衣冠楚楚，一尘不染，圆顶帽微微歪戴，浅蓝丝围巾，深蓝大衣。脸上是一副庄重的自我欣赏。那样子仿佛他立在那里，正为他一亲芳泽——他一到便使之圣洁——的这座宅邸祝祷。可这一副气派底下，他又那么像个孩子，叫我心里一动。他眼睛里还有一点又好又诚实的东西。
-他也许开了口，可那一片乱里谁也没听见。
-我只捕到妮娜尖利的嗓音：“你们大家听着！瞧啊！听见他说什么了！说我告诉他定的是星期二，可谁都知道——薇拉奇卡！啊——薇拉奇卡！他说——”随后她顿住；我捕到她朝门口那惊愕的一瞥、她的一声抽气、一阵憋住的笑——瞧，人没了！
-随后大家都看见了。
-
-===Original===
-
-There was instant silence, a terrible pause, and then Bohun’s polite gentle voice: “Is this where Mr. Markovitch lives? I beg your pardon﻿—”
-Great awkwardness followed. It is quite an illusion to suppose that Russians are easy, affable hosts. I know of no people in the world who are so unable to put you at your ease if there is something unfortunate in the air. They have few easy social graces, and they are inclined to abandon at once a situation if it is made difficult for them. If it needs an effort to make a guest happy they leave him alone and trust to a providence in whose powers, however, they entirely disbelieve. Bohun was led to his room, his bags being carried by old Sacha, the Markovitch’s servant, and the *dvornik*.
-His bags, I remember, were very splendid, and I saw the eyes of Uncle Ivan grow large as he watched their progress. Then with a sigh he drew a chair up to the table and began eating *zakuska*, putting salt-fish and radishes and sausage on to his plate and eating them with a fork.
-“*Dyadya*, Ivan!” Vera said reproachfully. “Not yet﻿—we haven’t begun. Ivan Andreievitch, what do you think? Will he want hot water?”
-She hurried after him.
-The evening thus unfortunately begun was not happily continued. There was a blight upon us all. I did my best, but I was in considerable pain and very tired. Moreover, I was not favourably impressed with my first sight of young Bohun. He seemed to me foolish and conceited. Uncle Ivan was afraid of him. He made only one attack.
-“It was a very fruitful journey that you had, sir, I hope?”
-“I beg your pardon,” said Bohun.
-“A very fruitful journey﻿—nothing burdensome nor extravagant?”
-“Oh, all right, thanks,” Bohun answered, trying unsuccessfully to show that he was not surprised at my friend’s choice of words. But Uncle Ivan saw that he had not been successful and his lip trembled. Markovitch was silent and Boris Nicolaievitch sulked. Only once towards the end of the meal Bohun interested me.
-“I wonder,” he asked me, “whether you know a fellow called Lawrence? He travelled from England with me. A man who’s played a lot of football.”
-“Not Jerry Lawrence, the international!” I said. “Surely he can’t have come out here?” Of course it was the same. I was interested and strangely pleased. The thought of Lawrence’s square back and cheery smile was extremely agreeable just then.
-“Oh! I’m very glad,” I answered.
-
-===Chinese===
-
-霎时死静，一阵可怕的停顿，随后是博亨客气文雅的嗓音：“请问马尔科维奇先生住在这儿吗？失礼了——”
-接着是一场大尴尬。以为俄国人都是随和可亲的主人，纯属错觉。依我说，世上再没有哪个民族，在气氛不对时这样不会叫你自在。他们的社交里缺现成的圆转，局面一给他们弄难了，他们就干脆撂下。要费力气才能叫客人快活，他们就由他去，交给天意——而天意的本事，他们又全然不信。博亨被领去他的房间，行李由马尔科维奇家的老萨莎和看门人抬着。
-我记得他那几口箱子非常气派，我看见伊万舅舅望着它们抬过去，眼睛越睁越大。随后他叹口气，把椅子拖到桌边，吃起冷盘来，把咸鱼、小萝卜、香肠拨到盘里，用叉子吃着。
-“伊万舅舅！”薇拉嗔道，“还没开始呢。伊万·安德烈耶维奇，您说呢？他要热水吗？”
-她急急跟了过去。
-这样倒霉开了头的晚上，续得也不顺。我们人人头上像罩着什么。我尽了力，可我疼得厉害，又乏。再说，小博亨给我的头一眼印象并不好。我觉得他又蠢又自负。伊万舅舅怕他。只进攻了一次。
-“先生这趟旅途想必十分丰硕吧？”
-“您说什么？”博亨问。
-“十分丰硕的旅途——不累赘也不奢华？”
-“哦，还好，谢谢，”博亨答，竭力想显出对我这位朋友用词毫不惊讶，却没成功。伊万舅舅看出自己没成功，嘴唇抖了。马尔科维奇沉默，鲍里斯·尼古拉那维奇生闷气。只是快到饭末，博亨才叫我发生了一点兴趣。
-“不知道，”他问我，“您认不认识一个叫劳伦斯的家伙？他同我一路从英国来。一个踢过好多足球的人。”
-“总不会是杰里·劳伦斯，打国际赛的！”我说，“他可不该到这儿来？”当然正是他。我发生兴趣，还莫名地高兴。想着劳伦斯那方方的背和快活的笑，此刻极其受用。
-“哦！我很高兴，”我答。
-
-===Original===
-
-“I must get him to come and see me. I knew him pretty well at one time. Where’s he to be found?”
-Bohun, with an air of rather gentle surprise, as though he could not help thinking it strange that anyone should take an interest in Lawrence’s movements, told me where he was lodging.
-“And I hope you also will find your way to me sometime,” I added. “It’s an out-of-place grimy spot, I’m afraid. You might bring Lawrence round one evening.”
-Soon after that, feeling that I could do no more towards retrieving an evening definitely lost, I departed. At the last I caught Markovitch’s eye. He seemed to be watching for something. A new invention perhaps. He was certainly an unhappy man.
-
-===Chinese===
-
-“我一定叫他来看我。我一度同他相当熟。上哪儿找他？”
-博亨带着一种温和的惊讶——仿佛有人竟关心劳伦斯的行踪，他觉得不能不奇怪——把他的住址告诉了我。
-“也盼您哪天找到我那儿去，”我补一句，“那地方又偏又脏，恐怕。哪天晚上带劳伦斯一起来。”
-不久，眼看这注定了的晚上再无可挽回，我便告辞了。临走我撞见马尔科维奇的眼睛。他仿佛在守着什么。兴许又是一项新发明。他确实是个不幸福的人。
-
-### VIII / VIII
-===Original===
-
-I was to meet Jerry Lawrence sooner than I had expected. And it was in this way.
-Two days after the evening that I have just described I was driven to go and see Vera Michailovna. I was driven, partly by my curiosity, partly by my depression, and partly by my loneliness. This same loneliness was, I believe, at this time beginning to affect us all. I should be considered perhaps to be speaking with exaggeration if I were to borrow the title of one of Mrs. Oliphant’s old-fashioned and charming novels and to speak of Petrograd as already “A Beleaguered City”﻿—beleaguered, moreover, in very much the same sense as that other old city was. From the very beginning of the war Petrograd was isolated﻿—isolated not by the facts of the war, its geographical position or any of the obvious causes, but simply by the contempt and hatred with which it was regarded. From very old days it was spoken of as a German town. “If you want to know Russia don’t go to Petrograd.” “Simply a cosmopolitan town like any other.” “A smaller Berlin”﻿—and so on, and so on. This sense of outside contempt influenced its own attitude to the world. It was always at war with Moscow. It showed you when you first arrived its Nevski, its ordered squares, its official buildings, as though it would say: “I suppose you will take the same view as the rest. If you don’t wish to look any deeper here you are. I’m not going to help you.”
-As the war developed it lost whatever gaiety and humour it had. After the fall of Warsaw the attitude of the Russian people in general became fatalistic. Much nonsense was talked in the foreign press about “Russia coming back again and again.” “Russia, the harder she was pressed the harder she resisted,” and the ghost of Napoleon retreating from Moscow was presented to every home in Europe; but the plain truth was that, after Warsaw, the temper of the people changed. Things were going wrong once more as they had always gone wrong in Russian history, and as they always would go wrong. Then followed bewilderment. What to do? Whose fault was it all? Shall we blame our blood or our rulers? Our rulers, certainly, as we always, with justice, have blamed them﻿—our blood, too, perhaps. From the fall of Warsaw, in spite of momentary flashes of splendour and courage, the Russians were a blindfolded, naked people, fighting a nation fully armed.
-
-===Chinese===
-
-我比预想的更早见到了杰里·劳伦斯（Jerry Lawrence）。事情是这样的。
-我刚描述过的那个晚上之后两天，我忍不住要去见薇拉·米哈伊洛夫娜。驱使我去的一部分是好奇，一部分是沮丧，还有一部分是孤独。我相信，正是这种孤独感，在当时开始攫住我们每一个人。倘若我借奥利芬特夫人某部旧派而迷人的小说的书名，说彼得格勒已经是一座“被围之城”——而且被围的意味，同那座古城几乎如出一辙——人们大概要说我夸大其词了。从战争一开始，彼得格勒就是孤立的——它的孤立并非由于战事本身、地理位置或任何显而易见的原因，而仅仅由于外人对它的蔑视与憎恶。很早以前，它就被说成是一座德国城市。“想了解俄国，就别去彼得格勒。”“不过是个同别处无二的世界性都会。”“一座小一号的柏林”——如此等等，不一而足。这种遭人轻蔑的感觉，也影响了它自己对世界的态度。它永远在同莫斯科交战。你初来乍到，它把涅夫斯基大街、齐整的广场、气派的官署大厦指给你看，仿佛在说：“我想你也会随大流这么看。你若不肯往深处看，那就请便。我是不会帮你的。”
-随着战争推移，它把仅有的那点欢乐和幽默也丢掉了。华沙陷落之后，俄国百姓的心态普遍变得听天由命。外国报刊上充斥着“俄国一次又一次卷土重来”之类的胡话，“俄国受压越重，反抗越强”，拿破仑兵败莫斯科的幽灵被送进了欧洲千家万户；可是明摆着的事实是：华沙之后，人心变了。事情又在出岔子，正如俄国历史上事情总在出岔子，往后也永远会出岔子。接着来的是惶惑。怎么办？这一切是谁的过错？该怪我们的血统，还是怪我们的统治者？当然是怪统治者，我们一向这样怪，而且怪得有理——或许血统也要怪上一份。自华沙陷落以后，纵然偶有壮烈与英勇的闪光，俄国人始终是一个蒙着眼、赤着身的民族，在同全副武装的敌国作战。
-
-===Original===
-
-Now, Europe was vast continents away, and only Germany, that old Germany whose soul was hateful, whose practical spirit was terribly admirable, was close at hand. The Russian people turned hither and thither, first to its Czar, then to its generals, then to its democratic spirit, then to its idealism﻿—and there was no hope anywhere. They appealed for Liberty. In the autumn of 1916 a great prayer from the whole country went up that the bandage might be taken from its eyes, and soon, lest when the light did at last come the eyes should be so unused to it that they should see nothing. Nicholas had his opportunity﻿—the greatest opportunity perhaps ever offered to man. He refused it. From that moment the easiest way was closed, and only a most perilous rocky path remained.
-With every week of that winter of 1916, Petrograd stepped deeper and deeper into the darkness. Its strangeness grew and grew upon me as the days filed through. I wondered whether my illness and the troubles of the preceding year made me see everything at an impossible angle﻿—or it was perhaps my isolated lodging, my crumbling rooms, with the grey expanse of sea and sky in front of them that was responsible. Whatever it was, Petrograd soon came to be to me a place with a most terrible secret life of its own.
-There is an old poem of Pushkin’s that Alexandre Benois has most marvellously illustrated, which has for its theme the rising of the river Neva in November 1824. On that occasion the splendid animal devoured the town, and in Pushkin’s poem you feel the devastating power of the beast, and in Benois’ pictures you can see it licking its lips as it swallowed down pillars and bridges and streets and squares with poor little fragments of humanity clutching and crying and fruitlessly appealing.
-This poem only emphasised for me the suspicion that I had originally had, that the great river and the marshy swamp around it despised contemptuously the buildings that man had raised beside and upon it, and that even the buildings in their turn despised the human beings who thronged them. It could only be some sense of this kind that could make one so repeatedly conscious that one’s feet were treading ancient ground.
-
-===Chinese===
-
-如今，欧洲远隔重重大陆，近在眼前的只有德国——那个旧日的德国，灵魂可惜可恨，务实精神却又令人叹服得可怕。俄国人民东张西望，先求沙皇，再求将军们，又求自己的民主精神，再求自己的理想主义——处处皆无指望。他们祈求自由。1916年秋，全国上下发出一声宏大的祷告：愿蒙眼的布带早日取下，而且要快，免得光明终于降临时，那双眼睛久不惯光，反而什么也看不见了。尼古拉有过他的机会——那也许是上天给过一个人的最大的机会。他拒绝了。从那一刻起，最省力的路关闭了，只剩一条凶险万状的乱石小径。
-随着1916年那个冬天一周一周过去，彼得格勒一步步陷进更深的黑暗。日子一天天流走，它的怪异在我心头越积越沉。我不知道，是我前一年的病和种种变故叫我戴上了歪斜的镜片看一切——还是该怪我那离群索居的寓所、那几间破败的屋子，和屋前灰蒙蒙的一片海天。不管是什么缘故，彼得格勒很快就在我心里成了一个自有其可怕隐秘生命的地方。
-普希金有一首旧诗，写的是1824年11月涅瓦河的暴涨，亚历山大·贝努瓦为它作过精妙绝伦的插图。那一次，这头华美的巨兽吞掉了全城。在普希金的诗里，你能感到这野兽摧枯拉朽的伟力；在贝努瓦的画里，你能看见它舔着嘴唇，把廊柱、桥梁、街道、广场，连同那些攀附着、哭喊着、徒然哀求着的可怜的人类碎屑，一股脑儿吞下肚去。
-这首诗只是坐实了我心底原先的疑心：那条大河和它四周泥泞的沼泽，正冷眼睥睨着人在它身旁、在它身上建起的屋宇；而那些屋宇转过来又睥睨着其中熙攘的人群。惟其有这种感觉，人才会一次又一次地意识到，脚下踩的是太古的土地。
-
-===Original===
-
-The town, raised all of a piece by Peter the Great, could claim no ancient history at all; but through every stick and stone that had been laid there stirred the spirit and soul of the ground, so that out of one of the sluggish canals one might expect at any moment to see the horrid and scaly head of some palaeolithic monster with dead and greedy eyes slowly push its way up that it might gaze at the little black hurrying atoms as they crossed and recrossed the grey bridge. There are many places in Petrograd where life is utterly dead; where some building, half-completed, has fallen into red and green decay; where the water lies still under iridescent scum and thick clotted reeds seem to stand at bay, concealing in their depths some terrible monster.
-At such a spot I have often fancied that the eyes of countless inhabitants of that earlier world are watching me, and that not far away the waters of Neva are gathering, gathering, gathering their mighty momentum for some instant, when, with a great heave and swell, they will toss the whole fabric of brick and mortar from their shoulders, flood the streets and squares, and then sink tranquilly back into great sheets of unruffled waters marked only with reeds and the sharp cry of some travelling bird.
-All this may be fantastic enough, I only know that it was sufficiently real to me during that winter of 1916 to be ever at the back of my mind; and I believe that some sense of that kind had in all sober reality something to do with that strange weight of uneasy anticipation that we all of us, yes, the most unimaginative amongst us, felt at this time.
-Upon this afternoon when I went to pay my call on Vera Michailovna, the real snow began to fall. We had had the false preliminary attempt a fortnight before; now in the quiet persistent determination, the solid soft resilience beneath one’s feet, and the patient aquiescence of roofs and bridges and cobbles one knew that the real winter had come. Already, although it was only four o’clock in the afternoon, there was darkness, with the strange almost metallic glow as of the light from an inverted looking-glass that snow makes upon the air.
-
-===Chinese===
-
-这座城是彼得大帝一锤定音、平地建起的，本说不上什么古老的历史；可是铺在那里的每一根木、每一块石之间，都悸动着这片土地的精魄，于是你会觉得，说不定哪一刻，哪条死水运河里就会慢慢拱出一颗洪荒怪兽的脑袋，鳞甲森然，一双死沉沉的贪婪眼睛，好教它瞧一瞧那些小黑点般匆匆的人影，如何在灰桥上来来去去。彼得格勒有许多地方，生命死得透透的：某座半途而废的建筑，烂得红一片绿一片；水面在虹彩的浮沫下纹丝不动，浓稠纠结的芦苇像在负隅而立，深处藏着什么可怕的怪物。在这样的地方，我常常恍然觉得，那个太古世界无数生灵的眼睛正望着我；不远处的涅瓦河水，正在聚积，聚积，再聚积它磅礴的势头，只等某个瞬息，猛然一掀一涨，把整座砖石营构从肩头抖落，灌满街道和广场，然后静静退回成一大幅波澜不惊的水面，水上只余芦苇，和某只过路水鸟的一声尖唳。
-这一切也许够荒唐的了。我只知道，在1916年那个冬天，这一切对我真实得很，无时无刻不伏在我心底；而且我相信，某种这样的预感，的的确确同我们人人——是的，连我们当中最无想象力的人——此时都感到的那阵莫名而不安的重压，有些干系。
-就在我登门拜访薇拉·米哈伊洛夫娜的这个下午，真正的雪落了下来。半个月前有过一场虚晃一招的预演；而此刻，从那安静而不屈不挠的劲儿里，从脚下厚实松软的弹性里，从屋顶、桥梁、石板路那默默的顺从里，你知道，真正的冬天来了。虽然才下午四点，天已经黑了，空气里浮着雪带来的那种奇异的、近乎金属的光泽，像一面倒扣的镜子映出的光。
-
-===Original===
-
-I had not far to go, but the long stretch of the Ekateringofsky Canal was black and gloomy and desolate, repeating here and there the pale yellow reflection of some lamp, but for the most part dim and dead, with the hulks of barges lying like sleeping monsters on its surface. As I turned into Anglisky Prospect I found stretched like a black dado, far down the street, against the wall, a queue of waiting women. They would be there until the early morning, many of them, and it was possible that then the bread would not be sufficient. And this not from any real lack, but simply from the mistakes of a bungling, peculating Government. No wonder that one’s heart was heavy.
-I found Vera Michailovna to my relief alone. When Sacha brought me into the room she was doing what I think I had never seen her do before, sitting unoccupied, her eyes staring in front of her, her hands folded on her lap.
-“I don’t believe that I’ve ever caught you idle before, Vera Michailovna,” I said.
-“Oh, I’m glad you’ve come!” She caught my hand with an eagerness very different from her usual calm, quiet greeting. “Sit down. It’s an extraordinary thing. At that very moment I was wishing for you.”
-“What is it I can do for you?” I asked. “You know that I would do anything for you.”
-“Yes, I know that you would. But﻿—well. You can’t help me because I don’t know what’s the matter with me.”
-“That’s very unlike you,” I said.
-“Yes, I know it is﻿—and perhaps that’s why I am frightened. It’s so vague; and you know I long ago determined that if I couldn’t define a trouble and have it there in front of me, so that I could strangle it﻿—why I wouldn’t bother about it. But those things are so easy to say.”
-She got up and began to walk up and down the room. That again was utterly unlike her, and altogether I seemed to be seeing, this afternoon, some quite new Vera Michailovna, someone more intimate, more personal, more appealing. I realised suddenly that she had never before, at any period of our friendship, asked for my help﻿—not even for my sympathy. She was so strong and reliant and independent, cared so little for the opinion of others, and shut down so closely upon herself her private life, that I could not have imagined her asking help from anyone. And of the two of us, she was the man, the strong determined soul, the brave and self-reliant character.
-
-===Chinese===
-
-路并不远，可叶卡捷琳戈夫斯基运河那一长段又黑又暗又荒凉，河面这儿那儿映出几点昏黄的灯影，其余大半昏沉死寂，驳船的笨躯像睡熟的怪兽一样浮在水上。拐上英国大街时，我看见沿墙根朝街的深处远远排开一条黑色的横带——一队等候的女人。她们中许多人要一直站到后半夜，而到那时面包还可能不够分。这并非因为真的缺粮，只因为一个笨拙无能、贪贿成风的政府把事情办砸了。难怪人心里沉甸甸的。
-让我松一口气的是，薇拉·米哈伊洛夫娜独自在家。萨莎领我进屋时，她正做着一件事，我想我从没见她做过：无所事事地坐着，两眼直勾勾望着前方，双手交叠在膝上。
-“我看我从没撞见过你闲着，薇拉·米哈伊洛夫娜。”我说。
-“啊，你来了我真高兴！”她一把抓住我的手，那份急切，同她平日安静从容的招呼判若两人。“坐吧。真是奇怪。就在方才那一刻，我正盼着你来呢。”
-“我能为你做点什么呢？”我问。“你知道，为你我什么都肯做。”
-“是的，我知道你肯。可是——唉。你帮不上我，因为我自己也不知道我这是怎么了。”
-“这可太不像你了。”我说。
-“是的，我知道不像——也许正因如此我才害怕。这事这么含糊；你知道，我早就拿定了主意，凡是一个说不清、道不明、摆不到眼前、没法掐死的烦恼，我就不为它费神。可这种话，说起来终究容易。”
-她站起身，在屋里来回踱步。这也不像她。总而言之，这天下午我仿佛见到了一个全然陌生的薇拉·米哈伊洛夫娜，一个更亲近、更有血肉、更打动人的人。我猛然醒悟：在我们相交的这些年月里，她从没求过我帮忙——连一句同情也没讨过。她是那样坚强、自恃、独立，那样不在乎旁人的看法，把自己的私生活捂得那样严实，我根本无法想象她会向任何人开口求助。我们两个之间，她才是男人，才是那个坚强果决的灵魂，那个勇敢自立的角色。
-
-===Original===
-
-It seemed to me ludicrous that she should ask for my help. Nevertheless I was greatly touched.
-“I would do anything for you,” I said.
-She turned to me, a splendid figure, her head, with its crown of black hair, lifted, her hands on her hips, her eyes gravely regarding me.
-“There are three things,” she said, “perhaps all of them nothing.﻿ ﻿… And yet all of them disturbing. First my husband. He’s beginning to drink again.”
-“Drink?” I said; “where can he get it from?”
-“I don’t know. I must discover. But it isn’t the actual drinking. Everyone in our country drinks if he can. Only what has made my husband break his resolve? He was so proud of it. You know how proud he was. And he lies about it. He says he is not drinking. He never used to lie about anything. That was not one of his faults.”
-“Perhaps his inventions,” I suggested.
-“Pouf! His inventions! You know better than that, Ivan Andreievitch. No, no. It is something.﻿ ﻿… He’s not himself. Well, then, secondly, there’s Nina. The other night did you notice anything?”
-“Only that she lost her temper. But she’s always doing that.”
-“No, it’s more than that. She’s unhappy, and I don’t like the life she’s leading. Always out at cinematographs and theatres and restaurants, and with a lot of boys who mean no harm, I know﻿—but they’re idiotic, they’re no good.﻿ ﻿… Now, when the war’s like this and the suffering.﻿ ﻿… To be always at the cinematograph! But I’ve lost my authority over her, Ivan Andreievitch. She doesn’t care any longer what I say to her. Once, and not so long ago, I meant so much to her. She’s changed, she’s harder, more careless, more selfish. You know, Ivan Andreievitch, that Nina’s simply everything to me. I don’t talk about myself, do I? but at least I can say that since﻿—oh, many, many years, she’s been the whole world and more than the whole world to me. Our mother and father were killed in a railway accident coming up from Odessa when Nina was very small, and since then Nina’s been mine﻿—all mine!”
-She said that word with sudden passion, flinging it at me with a fierce gesture of her hands. “Do you know what it is to want that something should belong to you, belong entirely to you, and to no one else? I’ve been too proud to say, but I’ve wanted that terribly all my life. I haven’t had children, although I prayed for them, and perhaps now it is as well. But Nina!
-
-===Chinese===
-
-她竟然向我求助，我觉得近乎可笑。可我还是深深感动了。
-“为你我什么都肯做。”我说。
-她朝我转过身来，仪态堂堂，戴着一头黑发的头颅高高扬起，双手叉腰，目光沉静地打量着我。
-“有三件事，”她说，“也许全都不算什么。……可又全都叫人心神不宁。第一件，是我丈夫。他又开始喝酒了。”
-“喝酒？”我说；“他能从哪儿弄到酒？”
-“我不知道。我得查出来。可毛病不在喝酒本身。在我们国家，谁弄得到酒谁就喝。可是什么叫他破了戒？他从前多么以此为豪。你知道他多么看重这个。他还撒谎。他说他没喝。他从前是从不撒谎的。撒谎可不在他的毛病之列。”
-“也许是为他那些发明。”我试着说。
-“呸！他的发明！这你还不明白吗，伊万·安德烈耶维奇。不，不对。是别的什么。……他不对劲了。那么，第二件，是妮娜。前几天晚上，你察觉到什么了吗？”
-“只察觉她发了脾气。可她老是这样。”
-“不，不止这个。她不快活，我不喜欢她眼下过的日子。老是往外跑，看电影、上戏园子、下馆子，同一帮小伙子混——我知道他们没有坏心——可他们蠢，没出息。……如今战争打成这样，生灵涂炭。……还整天泡在电影院里！可我对她已经没有管束的力量了，伊万·安德烈耶维奇。我对她说什么，她再也不放在心上。就在不久之前，我在她心里还那么有分量。她变了，变硬了，更漫不经心，更自私了。你知道的，伊万·安德烈耶维奇，妮娜就是我的全部。我从不谈自己，对不对？可至少我可以说，从——哦，许多许多年前起，她就是我的整个世界，比整个世界还要多。我们的母亲和父亲从敖德萨北上的路上死于火车失事，那时妮娜还很小，从那以后，妮娜就是我一个人的——全是我一个人的！”
-她说出“一个人”这几个字时忽然满腔激愤，双手猛地一挥，像把它掷到我脸上。“你可知道，盼望一样东西属于你，完完全全属于你，不属于任何别人，是什么滋味？我一直骄傲得不肯说，可我一辈子都在苦苦盼望这个。我没有生过孩子，虽然我祈求过，如今看来或许倒也是好事。可是妮娜！”
-
-===Original===
-
-She’s known she was mine, and, until now, she’s loved to know it. But now she’s escaping from me, and she knows that too, and is ashamed. I think I could bear anything but that sense that she herself has that she’s being wrong﻿—I hate her to be ashamed.”
-“Perhaps,” I suggested, “it’s time that she went out into the world now and worked. There are a thousand things that a woman can do.”
-“No﻿—not Nina. I’ve spoilt her, perhaps; I don’t know. I always liked to feel that she needed my help. I didn’t want to make her too self-reliant. That was wrong of me, and I shall be punished for it.”
-“Speak to her,” I said. “She loves you so much that one word from you to her will be enough.”
-“No,” Vera Michailovna said slowly. “It won’t be enough now. A year ago, yes. But now she’s escaping as fast as she can.”
-“Perhaps she’s in love with someone,” I suggested.
-“No. I should have seen at once if it had been that. I would rather it were that. I think she would come back to me then. No, I suppose that this had to happen. I was foolish to think that it would not. But it leaves one alone﻿—it﻿—”
-She pulled herself up at that, regarding me with sudden shyness, as though she would forbid me to hint that she had shown the slightest emotion, or made in any way an appeal for pity.
-I was silent, then I said:
-“And the third thing, Vera Michailovna?”
-“Uncle Alexei is coming back.” That startled me. I felt my heart give one frantic leap.
-“Alexei Petrovitch!” I cried. “When? How soon?”
-“I don’t know. I’ve had a letter.” She felt in her dress, found the letter and read it through. “Soon, perhaps. He’s leaving the Front for good. He’s disgusted with it all, he says. He’s going to take up his Petrograd practice again.”
-“Will he live with you?”
-“No. God forbid!”
-She felt then, perhaps, that her cry had revealed more than she intended, because she smiled and, trying to speak lightly, said:
-“No. We’re old enemies, my uncle and I. We don’t get on. He thinks me sentimental, I think him﻿—but never mind what I think him. He has a bad effect on my husband.”
-“A bad effect?” I repeated.
-“Yes. He irritates him. He laughs at his inventions, you know.”
-I nodded my head. Yes, with my earlier experience of him I could understand that he would do that.
-“He’s a cynical, embittered man,” I said. “He believes in nothing and in nobody.
-
-===Chinese===
-
-“她知道自己是我的人，而且直到如今，她一直乐于知道这一点。可现在她在从我身边逃走，她自己心里也明白，还为此羞愧。我想我什么都受得了，唯独受不了她心里那种做错了事的自我感觉——我恨她羞愧。”
-“也许，”我提议道，“如今正是她走进社会去工作的时候。女人能做的事有千千万。”
-“不——妮娜不行。也许是我惯坏了她；我不知道。我一向喜欢觉得她需要我的帮助。我不想让她太自立足。这是我的错处，我会为此受罚的。”
-“跟她谈谈，”我说。“她那样爱你，你一句话就够了。”
-“不，”薇拉·米哈伊洛夫娜慢慢地说。“现在一句话不够了。一年前也许够。可现在她正在拼命从我身边逃走。”
-“也许她爱上什么人了。”我试着说。
-“不是。若是那样，我一眼就能看出来。我倒宁愿是那样。我想，若真是那样，她还会回到我身边来。不，我看这是注定要来的。我从前以为它不会来，真是傻。可这叫人孤单——它——”
-说到这里她猛然收住，带着突然的羞怯望着我，仿佛不许我暗示她流露过一丝感情，或是发过半点乞怜之声。
-我沉默了，然后说：“那么第三件事呢，薇拉·米哈伊洛夫娜？”
-“阿列克谢舅舅要回来了。”
-这话吓了我一跳。我感到心口猛地一颤。
-“阿列克谢·彼得罗维奇！”我叫道。“什么时候？多快？”
-“不知道。我收到一封信。”她在衣袋里摸索，找出信来从头到尾念了一遍。“也许快了。他这次要永远离开前线。他说他对这一切都厌透了。他打算重操彼得格勒的旧业。”
-“他会住到你们家来吗？”
-“不。千万别！”
-也许这时她觉得自己的叫喊泄露了过多的心事，于是她笑了笑，故意装出轻描淡写的口气说：
-“不。我们是老对头了，我这位舅舅和我。我们合不来。他嫌我多愁善感，我嫌他——算了，别管我嫌他什么。他对我丈夫影响不好。”
-“影响不好？”我重复道。
-“是的。他招他烦。你不知道吗，他笑话他的那些发明。”
-我点了点头。是啊，凭我早先同他打过的交道，我完全能想见他会干出这种事来。
-“他是个玩世不恭、满腔怨毒的人，”我说。“他什么都不信，谁也不信。”
-
-===Original===
-
-And yet he has his fine side﻿—”
-“No, he has no fine side,” she interrupted me fiercely. “None. He is a bad man. I’ve known him all my life, and I’m not to be deceived.”
-Then in a softer, quieter tone she continued:
-“But tell me, Ivan Andreievitch. I’ve wanted before to ask you. You were with him on the Front last year. We have heard that he had a great love affair there, and that the Sister whom he loved was killed. Is that true?”
-“Yes,” I said, “that is true.”
-“Was he very much in love with her?”
-“I believe terribly.”
-“And it hurt him deeply when she was killed?”
-“Desperately deeply.”
-“But what kind of woman was she? What type? It’s so strange to me. Uncle Alexei﻿ ﻿… with his love affairs!”
-I looked up, smiling. “She was your very opposite, Vera Michailovna, in everything. Like a child﻿—with no knowledge, no experience, no self-reliance﻿—nothing. She was wonderful in her ignorance and bravery. We all thought her wonderful.”
-“And she loved *him*?”
-“Yes﻿—she loved him.”
-“How strange! Perhaps there is some good in him somewhere. But to us at any rate he always brings trouble. This affair may have changed him. They say he is very different. Worse perhaps﻿—”
-She broke out then into a cry:
-“I want to get away, Ivan Andreievitch! To get away, to escape, to leave Russia and everything in it behind me! To escape!”
-It was just then that Sacha knocked on the door. She came in to say that there was an Englishman in the hall inquiring for the other Englishman who had come yesterday, that he wanted to know when he would be back.
-“Perhaps I can help,” I said. I went out into the hall and there I found Jerry Lawrence.
-He stood there in the dusk of the little hall looking as resolute and unconcerned as an Englishman, in a strange and uncertain world, is expected to look. Not that he ever considered the attitudes fitting to adopt on certain occasions. He would tell you, if you inquired, that “he couldn’t stand those fellows who looked into every glass they passed.” His brow wore now a simple and innocent frown like that of a healthy baby presented for the first time with a strange and alarming rattle. It was only later that I was to arrive at some faint conception of Lawrence’s marvellous acceptance of anything that might happen to turn up. Vice, cruelty, unsuspected beauty, terror, remorse, hatred, and ignorance﻿—he accepted them all once they were there in front of him.
-
-===Chinese===
-
-“不过他也有他高贵的一面——”
-“不，他没有什么高贵的一面，”她激烈地打断我。“没有。他是个坏人。我认识他一辈子了，骗不了我。”
-随后她换上一种柔和些、安静些的声调，接着说：
-“可是告诉我，伊万·安德烈耶维奇。这话我早就想问你了。去年你在前线同他在一起。我们听说他在那边有过一场轰轰烈烈的恋爱，他爱的那位女护士后来死了。是真的吗？”
-“是的，”我说，“是真的。”
-“他很爱她吗？”
-“我想是爱极了。”
-“她死的时候，他伤得很深吧？”
-“深得没法说。”
-“可她是个怎样的女人？哪一类人？我真想不透。阿列克谢舅舅……居然会谈恋爱！”
-我抬起头，笑了。“她同你恰恰相反，薇拉·米哈伊洛夫娜，样样相反。像个孩子——没有见识，没有阅历，一点也不自立——什么都没有。她那份天真与勇敢真是了不起。我们个个都觉得她了不起。”
-“她居然爱他？”
-“是——她爱他。”
-“多奇怪！也许他心里到底还藏着几分好的。可不管怎么说，他带给我们的总是麻烦。这件事也许改变了他。人们说他大不一样了。也许更糟了——”
-说到这里，她忽然脱口喊道：
-“我想走，伊万·安德烈耶维奇！想走，想逃，想把俄罗斯和俄罗斯的一切都丢在身后！想逃！”
-正在这时，萨莎敲了敲门。她进来说，大厅里有位英国人，来找昨天来的那位英国人，想知道他什么时候回来。
-“也许我能帮上忙。”我说。我出去走进大厅，就在那儿见到了杰里·劳伦斯。
-他站在小门厅的暮色里，那副坚决而满不在乎的神情，正是一个英国人身处陌生莫测的世界时应有的神情。倒不是说他惯于斟酌什么场合该端什么架子。你若问起，他会告诉你，他“看不惯那种路过一面镜子就要照一照的家伙”。此刻他眉头上挂着一道简单天真的皱痕，像一个健康的婴儿头一回见到一只古怪吓人的拨浪鼓。要到后来，我才对劳伦斯那种凡事来了便照单全收的惊人本领有了些微的领会。邪恶、残忍、料想不到的美、恐怖、悔恨、仇恨、愚昧——只要真摆到了他眼前，他一概接受。
-
-===Original===
-
-He sometimes, as I shall on a later occasion, show, allowed himself a free expression of his views in the company of those whom he could trust, but they were never the views of a suspicious or a disappointed man. It was not that he had great faith in human nature. He had, I think, very little. Nor was he without curiosity﻿—far from it. But once a thing was really there he wasted no time over exclamations as to the horror or beauty or abomination of its actual presence. There was as he once explained to me, “precious little time to waste.” Those who thought him a dull, silent fellow﻿—and they were many﻿—made of course an almost ludicrous mistake, but most people in life are, I take it, too deeply occupied with their own personal history to do more than estimate at its surface value the appearance of others﻿ ﻿… but after all such a dispensation makes, in all probability for the general happiness.﻿ ﻿…
-On this present occasion Jerry Lawrence stood there exactly as I had seen him stand many times on the football field waiting for the referee’s whistle, his thick short body held together, his mouth shut and his eyes on guard. He did not at first recognise me.
-“You’ve forgotten me,” I said.
-“I beg your pardon,” he answered in his husky good-natured voice, like the rumble of an amiable bulldog.
-“My name is Durward,” I said, holding out my hand. “And years ago we had a mutual friend in Olva Dune.”
-That pleased him. He gripped my hand very heartily and smiled a big ugly smile. “Why, yes,” he said. “Of course. How are you? Feeling fit? Damned long ago all that, isn’t it? Hope you’re really fit?”
-“Oh, I’m all right,” I answered. “I was never a Hercules, you know. I heard that you were here from Bohun. I was going to write to you. But it’s excellent that we should meet like this.”
-“I was after young Bohun,” he explained. “But it’s pleasant to find there’s another fellow in the town one knows. I’ve been a bit at sea these two days. To tell you the truth I never wanted to come.” I heard a rumble in his throat that sounded like “silly blighters.”
-“Come in,” I said. “You must meet Madame Markovitch with whom Bohun is staying﻿—and then wait a bit. He won’t be long, I expect.”
-The idea of this seemed to fill Jerry with alarm. He turned back toward the door. “Oh! I don’t think﻿ ﻿… she won’t want﻿ ﻿… better another time﻿ ﻿…” his mouth was filled with indistinct rumblings.
-
-===Chinese===
-
-在信得过的人中间，他有时也放言无忌地大发议论——这一点容我以后再细讲——可那从来不是一个多疑者或失意者的议论。这倒不是说他对人性的信心有多深。我想，他的信心很浅。他也并非没有好奇心——远非如此。可是一旦事情真的到了眼前，他就绝不再浪费工夫，去惊叹它实际呈现的可怖、美丽或可憎。正如他有一次对我解释的：“工夫金贵得很，浪费不起。”那些把他当作乏味寡言之辈的人——这种人很多——自然是大错特错，错得近乎可笑。不过我想，世上大多数人，都太埋头于自己那本个人的历史，对旁人的相貌至多照着表面估个价而已……但说到底，这样的安排，多半倒成全了众人的安乐。……
-这时，杰里·劳伦斯站在那儿，那姿态同我从前在足球场上多次见过的一模一样——等着裁判开球的哨声：敦实矮壮的身子收得紧紧的，闭着嘴，眼睛放哨。他起初没有认出我。
-“你把我忘了。”我说。
-“对不住，”他用他那沙哑而和善的嗓音答道，像一条好脾气的斗牛犬的低吼。
-“我姓德沃德，”我伸出手去说。“多年前咱们有过一位共同的朋友，奥尔瓦·杜恩。”
-这话叫他高兴了。他热热乎乎地攥住我的手，咧开一个大大的、不算好看的笑。“哎呀，是啊，”他说。“当然记得。你好吗？身子骨硬朗吗？那都是老早以前的事了，是不是？希望你真的硬朗？”
-“哦，我还好，”我答道。“你知道，我从来当不成赫拉克勒斯。我是从博亨那儿听说你来了。我正要给你写信呢。不过咱们这样碰上了，再好没有。”
-“我是来找小博亨的，”他解释道。“不过在这城里又碰见一个熟人，也挺美。这两天我有点儿两眼一抹黑。跟你说实话，我压根儿就不想来。”我听见他喉咙里咕哝了一团含混的声音，像是“一群蠢货”。
-“进来吧，”我说。“你得见见博亨借住的那家的马尔科维奇夫人——然后等一等。我想他去不了多久。”
-这个主意似乎把杰里吓了一跳。他转身又朝门口退。“哦！我看……她不会愿意……还是改天吧……”他嘴里含混地咕哝个不停。
-
-===Original===
-
-“Nonsense.” I caught his arm. “She is delightful. You must make yourself at home here. They’ll be only too glad.”
-“Does she speak English?” he asked.
-“No,” I answered. “But that’s all right.”
-He backed again towards the door.
-“My Russian’s so slow,” he said. “Never been here since I was a kid. I’d rather not, really﻿—”
-However, I dragged him in and introduced him. I had quite a fatherly desire, as I watched him, that “he should make good.” But I’m afraid that that first interview was not a great success. Vera Michailovna was strange that afternoon, excited and disturbed as I had never known her, and I could see that it was only with the greatest difficulty that she could bring herself to think about Jerry at all.
-And Jerry himself was so unresponsive that I could have beaten him. Why, you’re duller than you used to be, I thought to myself, and wondered how I could have suspected, in those days, subtle depths and mysterious comprehensions. Vera Michailovna asked him questions about France and London but, quite obviously, did not listen to his answers.
-After ten minutes he pulled himself up slowly from his chair:
-“Well, I must be going,” he said. “Tell young Bohun I shall be waiting for him tonight﻿—7:30﻿—Astoria﻿—” He turned to Vera Michailovna to say goodbye, and then, suddenly, as she rose and their eyes met, they seemed to strike some unexpected chord of sympathy. It took both of them, I think, by surprise; for quite a moment they stared at one another.
-“Please come whenever you want to see your friend,” she said, “we shall be delighted.”
-“Thank you,” he answered simply, and went.
-When he had gone she said to me:
-“I like that man. One could trust him.”
-“Yes, one could,” I answered her.
-
-===Chinese===
-
-“胡说。”我一把抓住他的胳膊。“她这人再可爱不过。你只管把这儿当自己家。他们会非常高兴的。”
-“她说英语吗？”他问。
-“不说，”我答。“不过没关系。”
-他又朝门口退。
-“我的俄语太迟钝，”他说。“打小时候来过一回，就再没来过。我真的宁可不——”
-但我还是把他拽了进去，引见了一番。我望着他，心里真怀着几分父辈的期望，盼他“能拿出个样子来”。可惜我恐怕，这头一面的成绩不算漂亮。那天下午薇拉·米哈伊洛夫娜神情反常，激动不安得我从未见过，我看得出，她要费天大的劲儿，才能勉强把心思挪到杰里身上来。
-而杰里自己又那样叫人搭不上话，简直让我想揍他。哎呀，你比从前更乏味了，我暗自想道，一面纳闷，当年我怎么会疑心他有什么幽深的城府、什么神秘的洞见。薇拉·米哈伊洛夫娜问了他些法国和伦敦的情形，可是明摆着，并不听他回答。
-十分钟后，他慢腾腾地从椅子里撑起身来。
-“呃，我该走了，”他说。“告诉小博亨，我今晚等他——7:30——阿斯托利亚——”他转向薇拉·米哈伊洛夫娜道别。就在她站起身来、两人目光相接的一刹那，他们之间仿佛拨响了一根意想不到的同情之弦。我想，他们两个都吃了一惊；两人竟怔怔地对望了好一会儿。
-“你想见你朋友的时候，请随时来，”她说，“我们都非常高兴。”
-“谢谢你，”他简单地答了一句，走了。
-他走之后，她对我说：
-“我喜欢这个人。可以信得过他。”
-“是的，可以信得过。”我回答她。
-
-### X / 十
-===Original===
-
-We were approaching Christmas. The weather of these weeks was wonderfully beautiful, sharply cold, the sky pale bird’s-egg blue, the ice and the snow glittering, shining with a thousand colours. There began now a strange relationship between Markovitch and myself.
-There was something ineffectual and pessimistic about me that made Russians often feel in me a kindred soul. At the Front, Russians had confided in me again and again, but that was not astonishing, because they confided in everyone. Nevertheless, they felt that I was less English than the rest, and rather blamed me in their minds, I think, for being so. I don’t know what it was that suddenly decided Markovitch to “make me part of his life.” I certainly did not on my side make any advances.
-One evening he came to see me and stayed for hours. Then he came two or three times within the following fortnight. He gave me the effect of not caring in the least whether I were there or no, whether I replied or remained silent, whether I asked questions or simply pursued my own work. And I, on my side, had soon in my consciousness his odd, irascible, nervous, pleading, shy and boastful figure painted permanently, so that his actual physical presence seemed to be unimportant. There he was, as he liked to stand up against the white stove in my draughty room, his rather dirty nervous hands waving in front of me, his thin hair on end, his ragged beard giving his eyes an added expression of anxiety. His body was a poor affair, his legs thin and uncertain, an incipient stomach causing his waistcoat suddenly to fall inwards somewhere halfway up his chest, his feet in ill-shapen boots, and his neck absurdly small inside his high stiff collar. His stiff collar jutting sharply into his weak chin was perhaps his most striking feature. Most Russians of his careless habits wore soft collars or students’ shirts that fastened tight about the neck, but this high white collar was with Markovitch a sign and a symbol, the banner of his early ambitions; it was the first and last of him. He changed it every day, it was always high and sharp, gleaming and clean, and it must have hurt him very much. He wore with it a shabby black tie that ran as far up the collar as it could go, and there was a sense of pathos and struggle about this tie as though it were a wild animal trying to escape over an imprisoning wall.
-
-===Chinese===
-
-我们快到圣诞节了。这几个星期的天气美极了，冷得凛冽，天空是淡得像鸟蛋壳的蓝色，冰雪闪闪发光，映出千种颜色。就在这时，马尔科维奇和我之间开始了一段奇怪的关系。
-我身上有一种无所作为的、悲观的东西，常让俄国人觉得我是他们的同类。在前线，俄国人一再向我倾吐心事，那倒不奇怪，因为他们对谁都倾吐。不过，他们总觉得我比起其他英国人少了些英国气，我想，心里还暗暗为此怪我。不知道是什么使马尔科维奇突然决定“把我纳入他的生活”。我这边肯定没有主动示过好。
-一天晚上他来看我，一坐几个钟头。随后半个月里又来了两三次。他给人的感觉是，我在不在、我搭不搭腔、我是发问还是只顾做自己的事，他全然无所谓。而我这边呢，他那个古怪的、暴躁的、神经质的、带点恳求、又羞怯又爱吹嘘的身影，很快就在我心里定格成了一幅永久的画像，以致他本人到不到场反倒显得不重要了。他就在那儿，爱站在我那间四面透风的屋里的白炉子跟前，那双不大干净的神经质的手在我眼前挥动，稀疏的头发根根直立，乱蓬蓬的胡子给他的眼睛平添几分焦虑。他的身子是个可怜的构造：两条腿细而站不稳，初起的肚子让他的背心在胸口半腰处忽然向里塌陷，脚上一双变了形的靴子，脖子在高高的硬领里显得小得可笑。那副硬领尖尖地顶着他软弱的下巴，兴许是他最显眼的特征。他那副懒散习气的俄国人多半穿软领，或者穿领口紧扣的学生衫，可马尔科维奇的这副高白领是一种记号、一个象征，是他早年抱负的旗帜；这是他的第一样东西，也是最后一样。他每天换领子，领子总是又高又尖，雪亮干净，想必硌得他很疼。领子底下配一条寒酸的黑色领带，能拉多高就拉多高，这领带透着一种挣扎的悲怆，仿佛一只野兽想翻越囚禁它的高墙。
-
-===Original===
-
-He would stand clutching my stove as though it assured his safety in a dangerous country; then suddenly he would break away from it and start careering up and down my room, stopping for an instant to gaze through my window at the sea and the ships, then off again, swinging his arms, his anxious eyes searching everywhere for confirmation of the ambitions that still enflamed him.
-For the root and soul of him was that he was greatly ambitious. He had been born, I learnt, in some small town in the Moscow province, and his father had been a schoolmaster in the place﻿—a kind of Perodonov, I should imagine, from the things that Markovitch told me about him. The father, at any rate, was a mean, malicious, and grossly sensual creature, and he finally lost his post through his improper behaviour towards some of his own small pupils. The family then came to evil days, and at a very early age young Markovitch was sent to Petrograd to earn what he could with his wits. He managed to secure the post of a secretary to an old fellow who was engaged in writing the life of his grandfather﻿—a difficult book, as the grandfather had been a voluminous letter-writer, and this correspondence had to be collected and tabulated. For months, and even years, young Markovitch laboriously endeavoured to arrange these old yellow letters, dull, pathetic, incoherent. His patron grew slowly imbecile, but through the fogs that increasingly besieged him saw only this one thing clearly, that the letters must be arranged. He kept Markovitch relentlessly at his table, allowing him no pleasures, feeding him miserably and watching him personally undress every evening lest he should have secreted certain letters somewhere on his body. There was something almost sadist apparently in the old gentleman’s observation of Markovitch’s labours.
-It was during these years that Markovitch’s ambitions took flame. He was always as he told me having “amazing ideas.” I asked him﻿—What kind of ideas? “Ideas by which the world would be transformed.﻿ ﻿… Those letters were all old, you know, and dusty, and yellow, and eaten, some of them, by rats, and they’d lie on the floor and I’d try to arrange them in little piles according to their dates.﻿ ﻿… There’d be rows of little packets all across the floor﻿ ﻿…
-
-===Chinese===
-
-他常抓住我的炉子站着，仿佛在这危险的国度里炉子能保他平安；随后又忽然撒开手，在我屋里横冲直撞地踱来踱去，停下一瞬，隔着窗望一望海和船，接着又走起来，抡着胳膊，那双焦虑的眼睛四处搜寻，想为他胸中仍在燃烧的抱负找到印证。
-因为他的根和灵魂，便是野心勃勃。我得知他生在莫斯科省的某座小城，父亲是当地的学堂教师——从马尔科维奇讲给我的那些事看，我想是个佩罗东诺夫式的人物。不管怎样，那位父亲是个卑鄙、恶毒、极其好色之徒，最后因为对自己年幼的学生行为不检点而丢了差事。家道从此败落，小小年纪的马尔科维奇便被送到彼得格勒，靠脑子挣一口饭吃。
-他设法谋到一个秘书的位子，伺候一位正撰写自己祖父传记的老先生——那是本难弄的书，因为祖父生前写信写得极多，这些通信都得收集起来、编目整理。一连数月甚至数年，年轻的马尔科维奇辛辛苦苦地整理那些发黄的旧信，枯燥、可怜、颠三倒四。他的东家慢慢变得痴呆，可在他日益浓重的迷雾里，只有一件事看得真切：信必须整理。他毫不留情地把马尔科维奇摁在桌前，不给他一点消遣，给他吃得很坏，还每晚亲自监视他脱衣裳，生怕他把某些信藏在自己身上什么地方。这位老先生观察马尔科维奇干活的架势，几乎有种虐待狂的味道。
-正是在那几年，马尔科维奇的野心燃起来了。他告诉我，他总有“惊人的想法”。我问他——什么样的想法？“能把世界翻个新的想法。……那些信都是旧的，你知道，落满灰、发了黄，有几封还被老鼠啃了，摊得一地都是，我按日期把它们一摞一摞码好。……满屋子一排排的小纸包……
-
-===Original===
-
-, and then somehow, when one’s back was turned, they’d move, all of their own wicked purpose﻿—and one would have to begin all over again, bending with one’s back aching, and seeing always the stupid handwriting.﻿ ﻿… I hated it, Ivan Andreievitch, of course I hated it, but I had to do it for the money. And I lived in his house, too, and as he got madder it wasn’t pleasant. He wanted me to sleep with him because he saw things in the middle of the night, and he’d catch hold of me and scream and twist his fat legs round me﻿ ﻿… no, it wasn’t agreeable. *On ne sympatichne saff-szem.* He wasn’t a nice man at all. But while I was sorting the letters these ideas would come to me and I would be on fire.﻿ ﻿… It seemed to me that I was to save the world, and that it would not be difficult if only one might be resolute enough. That was the trouble﻿—to be resolute. One might say to oneself, ‘On Friday October 13th I will do so-and-so, and then on Saturday November 3rd I will do so-and-so, and then on December 24th it will be finished.’ But then on October 13th one is, maybe, in quite another mood﻿—one is even ill possibly﻿—and so nothing is done and the whole plan is ruined. I would think all day as to how I would make myself resolute, and I would say when old Feodor Stepanovitch would pinch my ear and deny me more soup, ‘Ah ha, you wait, you old pig-face﻿—you wait until I’ve mastered my resolution﻿—and then I’ll show you!’ I fancied, for instance, that if I could command myself sufficiently I could just go to people and say, ‘You must have bathhouses like this and this’﻿—I had all the plans ready, you know, and in the hottest room you have couches like this, and you have a machine that beats your back﻿—so, so, so﻿—not those dirty old things that leave bits of green stuff all over you﻿—and so on, and so on. But better ideas than that, ideas about poverty and wealth, no more kings, you know, nor police, but not your cheap Socialism that fellows like Boris Nicolaievitch shout about; no, real happiness, so that no one need work as I did for an old beast who didn’t give you enough soup, and have to keep quiet, all the same and say nothing. Ideas came like flocks of birds, so many that I couldn’t gather them all but had sometimes to let the best ones go.
-
-===Chinese===
-
-，然后不知怎么，一转身它们就自己动了，全是那些信存心使坏——你只好从头再来，弯着腰，背疼得厉害，眼前老是那笔蠢字。……我恨那差事，伊万·安德烈耶维奇，当然恨，可为了钱不得不干。我还住在老头子家里，他越疯，日子越不好过。半夜他看见什么东西，就要我陪他睡，他会一把抓住我，尖叫，把两条肥腿盘到我身上……不，那滋味不好受。On ne sympatichne saff-szem. 他压根不是个好人。可我分拣那些信的时候，那些想法就来了，我就烧起来了。……我觉得我是来拯救世界的，只要一个人够坚决，这并不难。难就难在——坚决。你可以对自己说：‘十月十三号星期五，我做某某事；然后十一月三号星期六，做某某事；到十二月二十四号，一切就都成了。’可到了十月十三号，人也许换了另一种心绪——甚至兴许病了——于是什么也没做，全盘计划都毁了。我整天想怎样才能叫自己坚决起来，老费奥多尔·斯捷潘诺维奇拧我耳朵、不许我再喝汤的时候，我就说：‘好啊，你等着，你这老猪脸——等我练成了决心——看我不收拾你！’比如我想，只要我能把自己管得够狠，我就能直接走到人们面前说：‘你们得有这样的、这样的澡堂’——图纸我都画好了，你知道，最热的屋子里摆这样的躺椅，还有一台机器捶你的背——这样、这样、这样——可不是那种脏兮兮的旧玩意儿，捶得你一身绿渣——等等，等等。可比这更好的想法也有，关于贫和富的想法，再也没有国王，你知道，也没有警察——可不是鲍里斯·尼古拉耶维奇那号人嚷嚷的廉价社会主义；不，是真正的幸福，谁也不必像我那样，给一个不给你喝够汤的老畜生干活，还得忍气吞声，什么都不说。想法像鸟群一样飞来，多得抓不过来，有时候只好眼睁睁放走最好的那些。
-
-===Original===
-
-And I had no one to talk to about them﻿—only the old cook and the girl in the kitchen, who had a child by old Feodor that he wouldn’t own﻿—but she swore it was his, and told everyone the time when it happened and where it was and all.﻿ ﻿… Then the old man fell downstairs and broke his neck, and he’d left me some money to go on with the letters.﻿ ﻿…”
-At this point Markovitch’s face would become suddenly triumphantly malevolent, like the face of a schoolboy who remembers a trick that he played on a hated master. “Do you think I went on with them, Ivan Andreievitch? no, not I﻿ ﻿… but I kept the money.”
-“That was wrong of you,” I would say gravely.
-“Yes﻿—wrong of course. But hadn’t he been wrong always? And after all, isn’t everybody wrong? We Russians have no conscience, you know, about anything, and that’s simply because we can’t make up our minds as to what’s wrong and what’s right, and even if we do make up our minds it seems a pity not to let yourself go when you may be dead tomorrow. Wrong and right.﻿ ﻿… What words!﻿ ﻿… Who knows? Perhaps it would have been the greatest wrong in the world to go on with the letters, wasting everybody’s time, and for myself, too, who had so many ideas, that life simply would never be long enough to think them all out.”
-It seemed that shortly after this he had luck with a little invention, and this piece of luck was, I should imagine, the ruin of his career, as pieces of luck so often are the ruin of careers. I could never understand what precisely his invention was, it had something to do with the closing of doors, something that you pulled at the bottom of the door, so that it shut softly and didn’t creak with the wind. A Jew bought the invention, and gave Markovitch enough money to lead him confidently to believe that his fortune was made. Of course it was not, he never had luck with an invention again, but he was bursting with pride and happiness, set up house for himself in a little flat on the Vassily Ostrov﻿—and met Vera Michailovna. I wish I could give some true idea of the change that came over him when he reached this part of his story. When he had spoken of his childhood, his father, his first struggles to live, his life with his old patron, he had not attempted to hide the evil, the malice, the envy that there was in his soul.
-
-===Chinese===
-
-这些想法又没人可讲——只有厨房里的老厨娘和一个女仆，那女仆给老费奥多尔生了个孩子，他不认账——可她赌咒说是他的，把什么时候、在哪儿、一五一十逢人便讲。……后来老头子下楼摔断了脖子，还留了点钱给我，让我继续整理那些信。……”
-讲到这里，马尔科维奇的脸会突然变得得意而狠毒，像一个学生想起了自己作弄某位可恨老师的恶作剧。“你以为我接着整理了，伊万·安德烈耶维奇？不，我才没有……可钱我留下了。”
-“这可是你的不是。”我会板着脸说。
-“是——当然是我的不是。可他不是一辈子都在不是吗？说到底，谁没有不是？我们俄国人呀，对什么事都没有良心，这不过是因为我们拿不准什么错、什么对；就算拿准了，想想明天兴许就死了，这时候再不放纵一下，未免可惜。错和对。……多吓人的字眼！……谁知道呢？没准儿接着整理那些信才是天底下最大的错，浪费所有人的工夫，也浪费我自己的——我有那么多想法，一辈子也根本想不完。”
-那之后不久，他似乎靠一个小发明走了运，而依我看，正是这步运毁了他的前程——运气这东西毁掉前程的还少吗。我始终没弄明白他的发明究竟是什么，同关门有点关系，是安在门底下的一种拉动装置，让门轻轻合上，不叫风吹得吱呀作响。一个犹太人买下了这项发明，付给马尔科维奇的钱足以让他信心十足地以为自己的财运到了。当然并没有，他的发明从此再没走运过，可他当时骄傲和幸福得都要涨破了，在瓦西里岛上一套小公寓里安了家——并且遇见了薇拉·米哈伊洛夫娜。我多希望能如实描摹出他讲到这一段时整个人换了一副什么样。先前说起童年、父亲、最初为糊口挣扎、跟老东家过的那些日子时，他并不想遮掩灵魂里那些恶毒、怨怼和嫉妒。
-
-===Original===
-
-He had even emphasised it, I might fancy, for my own especial benefit, so that I might see that he was not such a weak, romantic, sentimental creature as I had supposed﻿—although God knows I had never fancied him romantic. Now when he spoke of his wife his whole body changed. “She married me out of pity,” he told me. “I hated her for that, and I loved her for that, and I hate and love her for it still.”
-Here I interrupted him and told him that perhaps it was better that he should not confide in me the inner history of his marriage.
-“Why not?” he asked me suspiciously.
-“Because I’m only an acquaintance, you scarcely know me. You may regret it afterwards when you’re in another mood.”
-“Oh, you English!” he said contemptuously; “you’re always to be trusted. As a nation you’re not, but as one man to another you’re not interested enough in human nature to give away secrets.”
-“Well, tell me what you like,” I said. “Only I make no promises about anything.”
-“I don’t want you to,” he retorted; “I’m only telling you what everyone knows. Wasn’t I aware from the first moment that she married me out of pity, and didn’t they all know it, and laugh and tell her she was a fool. She knew that she was a fool too, but she was very young, and thought it fine to sacrifice herself for an idea. I was ill and I talked to her about my future. She believed in it, she thought I could do wonderful things if only someone looked after me. And at the same time despised me for wanting to be looked after.﻿ ﻿… And then I wasn’t so ugly as I am now. She had some money of her own, and we took in lodgers, and I loved her, as I love her now, so that I could kiss her feet and then hate her because she was kind to me. She only cares for her sister, Nina; and because I was jealous of the girl and hated to see Vera good to her I had her to live with us, just to torture myself and show that I was stronger than all of them if I liked.﻿ ﻿… And so I am, than her beastly uncle the doctor and all the rest of them﻿—let him do what he likes.﻿ ﻿…”
-It was the first time that he had mentioned Semyonov.
-“He’s coming back,” I said.
-“Oh, is he?” snarled Markovitch. “Well, he’d better look out.” Then his voice, his face, even the shape of his body, changed once again. “I’m not a bad man, Ivan Andreievitch. No, I’m not.﻿ ﻿… You think so of course, and I don’t mind if you do.
-
-===Chinese===
-
-他甚至故意——我倒觉得，是特意讲给我听的——把它渲染了一番，好叫我明白他并非我想象的那种软弱、多情、感伤的货色，虽然天知道我从没觉得他多情。可一说起妻子，他整个人都变了。“她是出于怜悯才嫁给我的，”他告诉我，“为此我恨她，也为此我爱她，到如今我还是又恨又爱。”
-到这里我打断他，说他婚事的内情，也许还是不必向我倾吐为好。
-“为什么不能？”他狐疑地问。
-“因为我不过是个相识的人，你几乎不了解我。日后你换了心境，也许会后悔。”
-“哼，你们英国人！”他不屑地说，“人家老是信得过你们。作为一个国家，你们不是那样；可是人对人，你们对人性又不那么上心，不至于把秘密泄露出去。”
-“那你想说什么就说什么吧，”我说，“只是我什么都不答应。”
-“我也不要你答应，”他顶了一句，“我讲的不过是人人都知道的事。她出于怜悯嫁给我，我头一刻就明白，他们大家不也知道吗，笑她，说她是个傻子。她自己知道傻，可她那时年轻得很，觉得为一个理想牺牲自己很了不起。我正病着，跟她谈我的将来。她信了，她以为只要有人照应我，我能干出惊天动地的事。同时又瞧不起我要人照应。……再说，那时我还没现在这么丑。她自己有点钱，我们收房客，我爱她，像现在一样爱，爱到可以亲她的脚，又因为她待我好而恨她。她心里只有她妹妹尼娜；我嫉妒那姑娘，见不得薇拉对她好，偏把她接来同住，就为折磨我自己，也显示只要我愿意，我比他们所有的人都强。……我确实强，比她那位当医生的畜生舅舅，比他们那一帮子都强——随他干什么去。……”
-这是他头一回提起谢苗诺夫。
-“他要回来了。”我说。
-“哦，是吗？”马尔科维奇咆哮道，“好啊，他最好小心点。”接着他的嗓音、他的脸、连他身子的形状，又都变了。“我不是坏人，伊万·安德烈耶维奇。不，我不是。……你当然那么想，你想你的，我不在乎。
-
-===Original===
-
-But I love Vera, and if she loved me I could do great things. I could astonish them all. I hear them say, ‘Ah, that Nicholas Markovitch, he’s no good﻿ ﻿… with his inventions. What did a fine woman like that marry such a man for?’ I know what they say. But I’m strong if I like. I gave up drink when I wished. I can give up anything. And when I succeed they’ll see﻿—and then we’ll have enough money not to need these people staying with us and despising us.﻿ ﻿…”
-“No one despises you, Nicolai Leontievitch,” I interrupted.
-“And what does it matter if they do?” he fiercely retorted. “I despise them﻿—all of them. It’s easy for them when everything goes well with them, but with me everything goes wrong. Everything!﻿ ﻿… But I’m strong enough to make everything go right﻿—and I will.”
-This was, for the time, the end of his confidences. He had, I was sure, something further to tell me, some plan, some purpose, but he decided suddenly that he would keep it to himself, although I am convinced that he had only told me his earlier story in order that I might understand this new idea of his. But I did not urge him to tell me. My interest in life had not yet sufficiently revived; it was, after all, none of my business.
-For the rest, it seemed that he had been wildly enthusiastic about the war at its commencement. He had had great ideas about Russia, but now he had given up all hope. Russia was doomed; and Germany, whom he hated and admired, would eat her up. And what did it matter? Perhaps Germany would “run Russia,” and then there would be order and less thieving, and this horrible war would stop. How foolish it had been to suppose that anyone in Russia would ever do anything. They were all fools and knaves and idle in Russia﻿—like himself.
-And so he left me.
-
-===Chinese===
-
-可我爱薇拉，她若爱我，我能干出大事。我能让他们全都大吃一惊。我听见他们说：‘唉，那个尼古拉·马尔科维奇，他不行……搞他那些发明。那么好的一个女人，嫁给这么个东西图什么？’他们说什么我知道。可我强着呢，只要我愿意。我想戒酒就戒了。我什么都戒得掉。等我成了，他们瞧着吧——到那时我们的钱够了，就不用这些人住在我们家、瞧不起我们了。……”
-“没有人瞧不起你，尼古拉·列昂季耶维奇。”我打断他。
-“就算瞧得起又怎样？”他狠狠地顶回来，“我还瞧不起他们呢——他们一概。他们事事顺遂，说漂亮话容易，可我事事不顺。事事！……可我够强，强得能把事事都扳过来——我一定扳过来。”
-这一番掏心窝的话，到此暂告一段。我敢肯定，他还有话要对我说，有什么打算、什么图谋，可他忽然决定藏进自己肚里，虽然我深信，他把早年的经历讲给我听，无非是要我领会他这个新的念想。但我没有催他说。我对人生的兴致还没缓过来；说到底，这不关我的事。
-至于其余的，看起来开战那阵子他曾对战争狂热过。他对俄国有过宏大的构想，如今却全然绝望了。俄国完了；他既恨又敬佩的德国会把她吞掉。可那又有什么要紧？没准儿德国来“管俄国”，倒会有秩序，偷窃也少些，这场可怖的战争也会停下来。指望俄国有谁会做成什么事，这是何等的愚蠢。俄国人人都是蠢货、无赖、懒骨头——跟他自己一个样。
-他就这么离开了我。
-
-### XI / XI
-===Original===
-
-On Christmas Eve, late in the evening, I went into a church. It was my favourite church in Petrograd, rising at the English Prospect end of the Quay, with its white rounded towers pure and quiet and modest.
-I had been depressed all day. I had not been well, and the weather was harsh, a bitterly cold driving wind beating down the streets and stroking the ice of the canal into a dull grey colour. Christmas seemed to lift into sharper, bitterer irony the ghastly horrors of this end endless war. Last Christmas I had been too ill to care, and the Christmas before I had been at the Front when the war had been young and full of hope, and I had seen enough nobility and self-sacrifice to be reassured about the true stuff of the human soul. Now all that seemed to be utterly gone. On the one side my mind was filled with my friends, John Trenchard and Marie Ivanovna. The sacrifice that they had made seemed to be wicked and useless. I had lost altogether that conviction of the continuance and persistence of their souls that I had, for so long, carried with me. They were dead, dead﻿ ﻿… simply dead. There at the Front one had believed in many things. Here in this frozen and starving town, with every ghost working against every human, there was assurance of nothing﻿—only deep foreboding and an ominous silence. The murder of Rasputin still hung over every head. The first sense of liberty had passed, and now his dirty malicious soul seemed to be watching us all, reminding us that he had not left us, but was waiting for the striking of some vast catastrophe that the friends whom he had left behind him to carry on his work were preparing. It was this sense of moving so desperately and so hopelessly in the dark that was with me. Any chance that there had seemed to be of Russia rising from the war with a free soul appeared now to be utterly gone. Before our eyes the powers that ruled us were betraying us, laughing at us, selling us. And we did not know who was our enemy, who our friend, whom to believe, of whom to take counsel. Peculation and lying and the basest intrigue was on every side of us, hunger for which there was no necessity, want in a land packed with everything. I believe that there may have been very well another side to the picture, but at that time we could not see; we did not wish to see, we were blindfolded men.﻿ ﻿…
-
-===Chinese===
-
-圣诞前夜，夜深时分，我走进一座教堂。那是我在彼得格勒最喜欢的教堂，矗立在大堤的英国大街口，白色的圆塔纯净、安静、谦卓。
-我整天心情低沉。身体不适，天气又严酷，一阵刺骨的疾风顺着街道刮过来，把运河上的冰拂成一种呆滞的灰色。圣诞节似乎把这场没完没了的战争的可怖惨状，抬举成更尖利、更辛辣的讽刺。去年圣诞我病得顾不上在意；再前一年圣诞，我在前线，那时战争还年轻，还满怀希望，我见够了高贵与自我牺牲，尽可对人类灵魂真正的质地放宽心。如今这一切似乎荡然无存。一方面，我心里装着我的朋友约翰·特伦查德和玛丽·伊万诺夫娜。他们所作的牺牲，如今看来既邪恶又无用。我早已失去那种信念——相信他们的灵魂仍在延续、仍在持存——这信念我曾随身携带了那么久。他们死了，死了……就是死了。在前线的时候，人还信仰过许多东西。而在这座冻馁之城，每一个鬼魅都在同每一个活人作对，什么都不再可靠——只有深深的预感和不祥的寂静。拉斯普京被谋杀的阴云，仍旧压在每个人头上。初闻消息时的解脱感已经过去，如今他那肮脏恶毒的灵魂仿佛仍在盯着我们大家，提醒我们他并没有离开，只是在等一场大浩劫落下——那场浩劫，正由他留下继续他事业的党羽们筹备着。正是这种在黑暗中拼命挣扎、全无指望地摸索的感觉，一直缠着我。俄国带着自由的灵魂从战争中站起来的任何机会——哪怕曾经仿佛有过——如今看来也已完全断绝。我们眼睁睁看着统治者背叛我们、嘲笑我们、出卖我们。而我们不知道谁是敌人，谁是朋友，该信谁，该向谁讨主意。贪贿、谎言和最下流的阴谋在我们四面，本不必有的饥饿，本应丰足的土地上的匮乏。我相信这幅图画很可能还有另一面，可在那时我们看不见；也不愿看见——我们是蒙着眼的人。……
-
-===Original===
-
-I entered the church and found that the service was over. I passed through the aisle into the little rounded cup of dark and gold where the altars were. Here there were still collected a company of people, kneeling, some of them, in front of the candles, others standing there, motionless like statues, their hands folded, gazing before them. The candles flung a mist of dim embroidery upon the walls, and within the mist the dark figures of the priests moved to and fro. An old priest with long white hair was standing behind a desk close to me, and reading a long prayer in an unswerving monotonous voice. There was the scent of candles and cold stone and hot human breath in the little place. The tawdry gilt of the icons glittered in the candlelight, and an echo of the cold wind creeping up the long dark aisle blew the light about so that the gilt was like flashing piercing eyes. I wrapped my *shuba* closely about me, and stood there lost in a hazy, indefinite dream.
-I was comforted and touched by the placid, mild, kindly faces of those standing near me. “No evil here.﻿ ﻿…” I thought. “Only ignorance, and for that others are responsible.”
-I was lost in my dream and I did not know of what I was dreaming. The priest’s voice went on, and the lights flickered, and it was as though someone, a long way off, were trying to give me a message that it was important that I should hear, important for myself and for others. There came over me, whence I know not, a sudden conviction of the fearful power of Evil, a sudden realisation, as though I had been shown something, a scene or a picture or writing which had brought this home to me.﻿ ﻿… The lights seemed to darken, the priest’s figure faded, and I felt as though the message that someone had been trying to deliver to me had been withdrawn. I waited a moment, looking about me in a bewildered fashion, as though I had in reality just woken from sleep. Then I left the church.
-Outside the cold air was intense. I walked to the end of the Quay and leaned on the stone parapet. The Neva seemed vast like a huge, white, impending shadow; it swept in a colossal wave of frozen ice out to the far horizon, where tiny, twinkling lights met it and closed it in.
-
-===Chinese===
-
-我走进教堂，发现礼拜已经结束。我穿过侧廊，走进那个圆圆的、金黑交织的小小圣坛区。
-这里还聚着一群人，有的跪在烛前，有的站在那里一动不动，像雕像一般，双手交叠，凝望着前方。烛光在墙上投下一片朦胧的锦绣般的雾，雾中神甫们黑色的身影来来去去。一位长发皓首的老神甫站在我近旁的读经台后，用一种平稳而单调的声音诵着长长的祷文。小小的地方弥漫着蜡烛、冷石头和人的热气息的气味。圣像上俗艳的描金在烛光里闪烁，一股寒风顺着长长的黑暗侧廊溜进来的余息把烛火吹得摇晃，那些金色便像一双双闪动的、刺人的眼睛。我裹紧身上的皮袄，站在那里，沉入一场模糊而恍惚的梦。
-身旁那些人平和、温良、慈爱的面容给了我安慰和触动。“这里没有邪恶。……”我想。“只有愚昧，而那要怪的不是他们。”
-我沉在梦里，却不知道自己梦的是什么。神甫的声音继续着，灯焰摇曳，仿佛有个人在很远的地方，正竭力要传给我一个讯息，一个我务必听到的讯息，对我、对别人都至关紧要。不知从哪里，我突然生出一个确信：邪恶有着何等可怕的力量；一种陡然的领悟，仿佛有人给我看了什么——一幅场景、一张画、一行文字——把这事钉进了我心里。……灯光似乎暗了下去，神甫的身影淡了，我觉得那个一直想传给我的讯息，仿佛又收了回去。我等了片刻，茫然地环顾四周，仿佛真的刚刚从睡梦中醒来。随后我离开了教堂。
-外面寒气砭骨。我走到大堤尽头，倚在石栏上。涅瓦河浩浩茫茫，像一片巨大、惨白、当头压下的阴影；它化作一列冰封的巨浪，一直铺展到遥远的天际，那里几点闪烁的微光迎着它，把它围拢。
-
-===Original===
-
-The bridges that crossed it held forth their lights, and there were the gleams, like travelling stars, of the passing trams, but all these were utterly insignificant against the vast body of the contemptuous ice. On the farther shore the buildings rose in a thin, tapering line, looking as though they had been made of black tissue paper, against the solid weight of the cold, stony sky. The Peter and Paul Fortress, the towers of the Mohammedan Mosque were thin, immaterial, ghostly, and the whole line of the town was simply a black pencilled shadow against the ice, smoke that might be scattered with one heave of the force of the river. The Neva was silent, but beneath that silence beat what force and power, what contempt and scorn, what silent purposes?
-I saw then, near me, and gazing, like myself, on to the river the tall, broad figure of a peasant, standing, without movement, black against the sky.
-He seemed to dominate the scene, to be stronger and more contemptuous than the ice itself, but also to be in sympathy with it.
-I made some movement, and he turned and looked at me. He was a fine man, with a black beard and noble carriage. He passed down the Quay and I turned towards home.
-
-===Chinese===
-
-跨河的桥梁亮着灯火，过路的电车拖着星星般流动的光，可在那傲视一切、浩大无边的冰体面前，这一切都渺小得不值一顾。对岸的楼宇细细尖尖地排成一线，衬在冷而多石的、沉甸甸的天幕上，仿佛是黑纸剪出来的。彼得保罗要塞、清真寺的尖塔，都单薄、缥缈、如鬼似魅；整条城市的轮廓线，映在冰上不过是一道铅笔描出的黑影，像一缕烟，河的力量只消一耸身就能把它吹散。涅瓦河沉默着。可那沉默底下，跳动着怎样的力量与伟力，怎样的轻蔑与讥嘲，怎样无声的图谋？
-这时我看见，在我近旁，有一个农民模样的人，高大魁伟，同我一样凝望着河，一动不动地站着，衬着天空，一身黑影。
-他仿佛凌驾着整个景象，比冰本身更强悍、更傲慢，却又同它心意相通。
-我稍稍动了一下，他转过头来看我。他是条好汉，黑胡须，仪表堂堂。他沿着大堤走过去了，我也转身回家。
-
-### XII / 十二
-===Original===
-
-About four o’clock on Christmas afternoon I took some flowers to Vera Michailovna. I found that the long sitting-room had been cleared of all furniture save the big table and the chairs round it. About a dozen middle-aged ladies were sitting about the table and solemnly playing Lotto. So serious were they that they scarcely looked up when I came in. Vera Michailovna said my name and they smiled and some of them bowed, but their eyes never left the numbered cards. “*Dvar﻿ ﻿… Peedecat﻿ ﻿… Cheteeriy﻿ ﻿… Zurock Tree﻿ ﻿… Semdecet Voisim*”﻿ ﻿… came from a stout and good-natured lady reading the numbers as she took them from the box. Most of the ladies were healthy, perspiring, and of a most amiable appearance. They might, many of them, have been the wives of English country clergymen, so domestic and unalarmed were they. I recognised two Markovitch aunts and a Semyonov cousin.
-There was a hush and a solemnity about the proceedings. Vera Michailovna was very busy in the kitchen, her face flushed and her sleeves rolled up; Sacha, the servant, malevolently assisting her and scolding continually the stout and agitated country girl who had been called in for the occasion.
-“All goes well,” Vera smilingly assured me. “Half-past six it is﻿—don’t be late.”
-“I will be in time,” I said.
-“Do you know, I’ve asked your English friend. The big one.”
-“Lawrence?﻿ ﻿… Is he coming?”
-“Yes. At least I understood so on the telephone, but he sounded confused. Do you think he will want to come?”
-“I’m sure he will,” I answered.
-“Afterwards I wasn’t sure. I thought he might think it impertinent when we know him so little. But he could easily have said if he didn’t want to come, couldn’t he?”
-There seemed to me something unusual in the way that she asked me these questions. She did not usually care whether people were offended or no. She had not time to consider that, and in any case she despised people who took offence easily.
-I would perhaps have said something, but the country girl dropped a plate and Sacha leapt upon the opportunity. “Drunk!﻿ ﻿… What did I say, having such a girl? Is it not better to do things for yourself? But no﻿—of course no one cares for my advice, as though last year the same thing.﻿ ﻿…” And so on.
-I left them and went home to prepare for the feast.
-I returned punctually at half-past six and found everyone there.
-
-===Chinese===
-
-圣诞节下午四点钟光景，我带了些鲜花去看薇拉·米哈伊洛夫娜。只见长客厅里的家具全搬空了，只剩那张大桌子和桌边的椅子。十几位中年太太围桌坐着，一本正经地玩罗托牌。她们那么投入，我进门时几乎没人抬头。薇拉·米哈伊洛夫娜念了我的名字，她们笑了笑，有几位点了点头，可眼睛始终没离开那些标着号码的牌。“Dvar… Peedecat… Cheteeriy… Zurock Tree… Semdecet Voisim”……——一位胖胖的和气太太从盒子里摸出号码牌，拖着调子念出来。太太们大多身体健康、满面红光、一团和气。她们当中许多人，看着就像英国乡村牧师的太太，那么居家，那么安泰。我认出两位马尔科维奇家的姑妈和一位谢苗诺夫家的表亲。
-这场面透着一种肃静和郑重。薇拉·米哈伊洛夫娜正在厨房里忙得不可开交，脸通红，袖子挽得老高；女仆萨莎黑着脸给她打下手，嘴里不停地骂那个临时叫来帮忙的、胖乎乎慌了神的乡下丫头。
-“一切都顺利，”薇拉笑吟吟地跟我说，“六点半开席——可别迟到。”
-“我准时到。”我说。
-“您知道吗，我把您那位英国朋友也请了。大个子那位。”
-“劳伦斯？……他来吗？”
-“来。至少我在电话里是这么领会的，不过他声音听着慌慌的。您说他会愿意来吗？”
-“他一定愿意。”我回答。
-“后来我又拿不准了。想也许他觉得我们跟他交情还浅，这样请他冒失。可他要是不愿意来，说一声不就得了，对不对？”
-她问这些话的样子，我觉得有点异样。她平日并不在乎人家恼不恼。她没工夫去想这个，何况她本来就瞧不起动不动见怪的人。
-我也许还想说什么，乡下丫头摔了一个盘子，萨莎立刻抓住机会发作：“喝多了！……我早说什么来着，雇这么个丫头？什么事不如自己动手？可没人听我的，去年不也是这样。……”如此等等。
-我离开她们，回家去为赴宴打扮。
-六点半我准时回来，人都到齐了。
-
-===Original===
-
-Many of the ladies had gone, but the aunts remained, and there were other uncles and some cousins. We must have been in all between twenty and thirty people. The table was now magnificently spread. There was a fine glittering Father Christmas in the middle, a Father Christmas of German make, I am afraid. Ribbons and frosted strips of coloured paper ran in lines up and down the cloth. The *zakuska* were on a side-table near the door﻿—herrings and ham and smoked fish and radishes and mushrooms and tongue and caviar and, most unusual of all in those days, a decanter of vodka.
-No one had begun yet; everyone stood about, a little uneasy and awkward, with continuous glances flung at the *zakuska* table. Of the company Markovitch first caught my eye. I had never seen him so clean and smart before. His high, piercing collar was of course the first thing that one saw; then one perceived that his hair was brushed, his beard trimmed, and that he wore a very decent suit of rather shiny black. This washing and scouring of him gave him a curiously subdued and imprisoned air; I felt sympathetic towards him; I could see that he was anxious to please, happy at the prospect of being a successful host, and, tonight, most desperately in love with his wife. That last stood out and beyond all else. His eyes continually sought her face; he had the eyes of a dog watching and waiting for its master’s appreciative word.
-I had never before seen Vera Michailovna so fine and independent and, at the same time, so kind and gracious. She was dressed in white, very plain and simple, her shining black hair piled high on her head, her kind, good eyes watching everyone and everything to see that all were pleased. She, too, was happy tonight, but happy also in a strange, subdued, quiescent way, and I felt, as I always did about her, that her soul was still asleep and untouched, and that much of her reliance and independence came from that. Uncle Ivan was in his smart clothes, his round face very red and he wore his air of rather ladylike but inoffensive superiority. He stood near the table with the *zakuska*, and his eyes rested there. I do not now remember many of the Markovitch and Semyonov relations. There was a tall thin young man, rather bald, with a short black moustache; he was nervous and self-assertive, and he had a high, shrill voice. He talked incessantly.
-
-===Chinese===
-
-太太们走了大半，姑妈们留下了，又来了几位舅舅和一些表亲。我们总共大约有二三十人。桌子此刻摆得极为丰盛。当中立着一个亮闪闪的漂亮圣诞老人——恐怕是德国货。彩带和结着霜纹的彩色纸条一条条横竖拉过桌布。下酒小菜（zakuska）摆在门边的一张条桌上——青鱼、火腿、熏鱼、小萝卜、蘑菇、口条、鱼子酱，还有那个年头最不寻常的——一瓶伏特加。
-还没人动筷；大家都站着，有点拘谨，有点不自在，眼睛却不住往摆小菜的条桌上瞟。这一屋子人里，马尔科维奇最先撞进我眼里。我从没见他这么干净、这么齐整过。那副又高又尖的领子自然是第一眼就看见的；再看才发觉他头发梳过了，胡子修过了，身上那套黑西服虽有点发亮，倒也相当体面。这一番洗刷拾掇，给他平添一种古怪的驯顺和拘囚之气；我对他生出几分同情；看得出他一心想讨人喜欢，盼着当好一个风光的主人，而且今晚，正死心塌地地爱着他的妻子。这最后一条压倒了一切。他的眼睛不断地找她的脸；那是一双狗的眼睛，巴巴地望着、等着主人一句称许。
-我也从没见过薇拉·米哈伊洛夫娜这样华贵、这样自主，同时又这样和蔼、这样优雅。她一身白衣，素净简单，乌亮的头发高高堆在头顶，那双善良的眼睛照看着每一个人、每一样东西，务求大家尽兴。她今晚也是快乐的，但那快乐也是奇特地收敛着、静息着，而我对她一向的感觉又一次浮上来：她的灵魂还在沉睡，无人触动，她那许多的从容与自主，正是由此而来。伊万舅舅穿上了他的漂亮衣裳，圆脸红扑扑的，带着他那副有点娘气却不招人厌的优越神气。他站在摆小菜的桌边，眼睛就落在那上面。马尔科维奇家和谢苗诺夫家的亲戚，如今我记不得几位了。有一个又高又瘦的年轻人，头发已相当稀，留着两撇黑短髭；他神经质又好强，嗓门又高又尖，说个不停。
-
-===Original===
-
-There were several delightful, middle-aged women, quiet and ready to be pleased with everything﻿—the best Russian type of all perhaps, women who knew life, who were generously tolerant, kindhearted, with a quiet sense of humour and no nonsense about them. There was one fat red-faced man in a very tight black coat, who gave his opinion always about food and drink. He was from Moscow﻿—his name Paul Leontievitch Rozanov﻿—and I met him on a later occasion of which I shall have to tell in its place. Then there were two young girls who giggled a great deal and whispered together. They hung around Nina and stroked her hair and admired her dress, and laughed at Boris Grogoff and anyone else who was near them.
-Nina was immensely happy. She loved parties of course, and especially parties in which she was the hostess. She was like a young kitten or puppy in a white frock, with her hair tumbling over her eyes. She was greatly excited, and as joyous as though there were no war, and no afflicted Russia, and nothing serious in all the world. This was the first occasion on which I suspected that Grogoff cared for her. Outwardly he did nothing but chaff and tease her, and she responded in that quick rather sharp and very often crudely personal way at which foreigners for the first time in Russian company so often wonder. Badinage with Russians so quickly passes to lively and noisy quarrelling, which in its turn so suddenly fades into quiet contented amiability that it is little wonder that the observer feels rather breathless at it all. Grogoff was a striking figure, with his fine height and handsome head and bold eyes, but there was something about him that I did not like. Immensely self-confident, he nevertheless seldom opened his mouth without betraying great ignorance about almost everything. He was hopelessly ill-educated, and was the more able therefore from the very little knowledge that he had to construct a very simple Socialist creed in which the main statutes were that everything should be taken from the rich and given to the poor, the peasants should have all the land, and the rulers of the world be beheaded. He had no knowledge of other countries, although he talked very freely of what he called his “International Principles.”
-
-===Chinese===
-
-还有几位很可爱的中年妇人，安静，对什么都乐意满意——兴许是俄国人里最好的一种类型，懂生活，宽厚能容，心肠好，有不动声色的幽默，也不装腔作势。有个红脸膛的胖子，穿一件紧绷绷的黑上衣，对吃喝永远有高见。他是莫斯科来的——名叫帕维尔·列昂季耶维奇·罗扎诺夫——后来我还在另一个场合遇见他，那件事我到时再讲。还有两个年轻姑娘，老咯咯地笑，交头接耳。她们缠着尼娜，摸她的头发，夸她的裙子，笑鲍里斯·格罗戈夫，也笑身边随便什么人。
-尼娜快活极了。她本来就爱热闹，尤其爱她自己当女主人的热闹。她像一只穿着白裙裳的小猫儿小狗儿，头发披散下来遮住眼睛。她兴奋得很，快活得仿佛世上没有战争，没有受难的俄国，天下没有任何正经事。正是在这个场合，我头一回疑心格罗戈夫对她有意。他表面上光会打趣她、逗弄她，她回敬起来又快又尖，常常直戳人家的私处——初到俄国人堆里的外国人见了，总要纳罕。同俄国人打趣，三言两语就变作热闹的大吵，大吵又忽然化为安安静静的融洽亲热，难怪旁观的人要被弄得喘不过气来。格罗戈夫仪表堂堂，个子高，头型好看，眼神大胆，可他身上有我不喜欢的地方。他自信得不得了，偏偏一张嘴就露出对几乎样样事的一窍不通。他受的教育少得没救，也正因此，凭着肚里那一点点知识，搭起一套极简单的社会主义信条，主要条款是：把富人的统统拿过来分给穷人，土地全归农民，把统治世界的人一律砍头。别国他一无所知，却大谈特谈他所谓的“国际原则”。
-
-===Original===
-
-I could not respect him as I could many Russian revolutionaries, because he had never on any occasion put himself out or suffered any inconvenience for his principles, living as he did, comfortably, with all the food and clothes that he needed. At the same time he was, on the other hand, kindly and warmhearted, and professed friendship for me, although he despised what he called my “Capitalistic tendencies.” Had he only known, he was far richer and more autocratic than I!
-In the midst of this company Henry Bohun was rather shy and uncomfortable. He was suspicious always that they would laugh at his Russian (what mattered it if they did?), and he was distressed by the noise and boisterous friendliness of everyone. I could not help smiling to myself as I watched him. He was learning very fast. He would not tell anyone now that “he really thought that he did understand Russia,” nor would he offer to put his friends right about Russian characteristics and behaviour. He watched the young giggling girls, and the fat Rozanov, and the shrill young man with ill-concealed distress. Very far these from the Lizas and Natachas of his literary imagination﻿—and yet not so far either, had he only known.
-He pinned all his faith, as I could see, to Vera Michailovna, who did gloriously fulfil his self-instituted standards. And yet he did not know her at all! He was to suffer pain there too.
-At dinner he was unfortunately seated between one of the giggling girls and a very deaf old lady who was the great-aunt of Nina and Vera. This old lady trembled like an aspen leaf, and was continually dropping beneath the table a little black bag that she carried. She could make nothing of Bohun’s Russian, even if she heard it, and was under the impression that he was a Frenchman. She began a long quivering story about Paris to which she had once been, how she had lost herself, and how a delightful Frenchman had put her on her right path again.﻿ ﻿… “A chivalrous people, your countrymen”﻿ ﻿… she repeated, nodding her head so that her long silver earrings rattled again﻿—“gay and chivalrous!” Bohun was not, I am afraid, as chivalrous as he might have been, because he knew that the girl on his other side was laughing at his attempts to explain that he was not a Frenchman. “Stupid old woman!” he said to me afterwards. “She dropped her bag under the table at least twenty times!”
-
-===Chinese===
-
-我敬重不了他，不像敬重许多俄国革命者那样，因为他从来没有为他的原则费过一点心、吃过一点亏，日子过得舒舒服服，吃的穿的样样不缺。不过另一方面，他为人厚道热心，对我表示友好，尽管瞧不起他所谓的我那些“资本主义倾向”。他哪里知道，他比我阔得多，也专横得多！
-在这一屋子人当中，亨利·博亨显得相当羞怯、局促。他老是疑心人家会笑话他的俄语（笑话了又怎样？），又让大伙儿的吵嚷和热络的亲热弄得苦不堪言。我看着他，禁不住暗自发笑。他学得很快。如今他再不会逢人便说“他真的认为自己确实懂得俄国”了，也不会主动去纠正朋友们对俄国人性情举止的看法了。他望着那两个咯咯笑的姑娘、胖子罗扎诺夫和那个尖嗓门的年轻人，掩饰不住地发窘。这些人同他文学想象里的丽莎们和娜塔莎们相去千里——其实也并不那么远，只是他不知道罢了。
-我看得出，他把全部信心押在薇拉·米哈伊洛夫娜身上，而她也确实辉煌地达到了他自己立下的标准。可他根本不了解她！他在她那儿也要吃苦头的。
-入席时，不巧他被安排在两个咯咯笑的姑娘之一和一位极聋的老太太中间——老太太是尼娜和薇拉的姨婆。老太太抖得像白杨叶子，手里一只小黑提包不住往桌下掉。博亨的俄语她听不出名堂，就算听见了也不成，一口咬定他是法国人。她颤颤巍巍讲起一段长长的往事，说她有一年到过巴黎，怎么迷了路，一位可爱的法国人怎么把她引回正路……“一个侠义的民族，您的同胞……”她连连点头，点得长长的银耳坠子直晃——“又快活又侠义！”恐怕博亨并没有拿出他本可以有的侠义，因为他知道另一边的姑娘正在笑话他百般解释自己不是法国人的努力。“蠢老太婆！”事后他跟我说，“她的包往桌子底下掉了至少二十回！”
-
-===Original===
-
-Meanwhile the astonishing fact was that the success of the dinner was Jerry Lawrence. He was placed on Vera Michailovna’s left hand, Rozanov, the Moscow merchant near to him, and I did not hear him say anything very bright or illuminating, but everyone felt, I think, that he was a cheerful and dependable person. I always felt, when I observed him, that he understood the Russian character far better than any of us. He had none of the self-assertion of the average Englishman and, at the same time, he had his opinions and his preferences. He took every kind of chaff with good-humoured indifference, but I think it was above everything else his tolerance that pleased the Russians. Nothing shocked him, which did not at all mean that he had no code of honour or morals. His code was severe and stern, but his sense of human fallibility, and the fine fight that human nature was always making against stupendous odds stirred him to a fine and comprehending clarity. He had many faults. He was obstinate, often dull and lethargic, in many ways grossly ill-educated and sometimes wilfully obtuse﻿—but he was a fine friend, a noble enemy, and a chivalrous lover. There was nothing mean nor petty in him, and his views of life and the human soul were wider and more all-embracing than in any Englishman I have ever known. You may say of course that it is sentimental nonsense to suppose at all that the human soul is making a fine fight against odds. Even I, at this period, was tempted to think that it might be nonsense, but it is a view as good as another, after all, and so ignorant are all of us that no one has a right to say that anything is impossible!
-After drinking the vodka and eating the *zakuska*, we sat down to table and devoured crayfish soup. Everyone became lively. Politics of course, were discussed.
-I heard Rozanov say, “Ah, you in Petrograd! What do you know of things? Don’t let me hurt anyone’s feelings, pray.﻿ ﻿… Most excellent soup, Vera Michailovna﻿—I congratulate you.﻿ ﻿… But you just wait until Moscow takes things in hand. Why only the other day Maklakoff said to a friend of mine﻿—‘It’s all nonsense,’ he said.”
-And the shrill-voiced young man told a story﻿—“But it wasn’t the same man at all. She was so confused when she saw what she’d done, that I give you my word she was on the point of crying. I could see tears﻿ ﻿… just trembling﻿—on the edge.
-
-===Chinese===
-
-与此同时，一件出人意料的事是：这顿饭席上的主心骨竟是杰里·劳伦斯。他坐在薇拉·米哈伊洛夫娜左手边，莫斯科商人罗扎诺夫挨着他。我没听见他说出什么特别机警、特别精辟的话来，可是我觉得，人人都感到这是个快活可靠的人。我每次观察他，总觉得他比我们谁都更懂得俄国人的性格。他没有一般英国人的那种好强争先，同时又有他的主见和好恶。人家怎么打趣他，他都好脾气地由它去，但我想，最讨俄国人喜欢的，还是他那份宽容。什么也不能叫他吃惊，而这绝不等于他没有荣誉或道德的准绳。他的准绳严正峻厉，但他对人性难免有过的认识，对人性在同压倒性的厄运搏斗时打的那场漂亮仗的认识，把他磨炼出一种明澈通达。他有许多毛病。他固执，常常迟钝疲沓，许多方面受的教育少得可怜，有时还故意装糊涂——可他是个好朋友，是个磊落的对手，是个侠骨的情人。他身上没有一点卑劣小气，他对人生和人类灵魂的见解，比我知道的任何英国人都更宽广、更能包容。你当然可以说，认定人类灵魂在同厄运打一场漂亮仗，本来就是多愁善感的胡话。就连我，在那个时期，也曾忍不住想这兴许就是胡话；可这见解毕竟同别的见解一样站得住，何况我们人人都这么无知，谁也没有资格说什么事绝不可能！
-喝了伏特加、吃了小菜，我们入席，狼吞虎咽地吃龙虾汤。人人都活跃起来。政治，当然，谈起来了。
-我听见罗扎诺夫说：“唉，你们彼得格勒！你们懂什么事？请别叫我伤了谁的感情。……汤好极了，薇拉·米哈伊洛夫娜——恭喜您。……不过你们就等着莫斯科出手吧。前几天马拉科夫还跟我的一个朋友说呢——‘全是胡扯，’他说。”
-那个尖嗓门的年轻人讲起一段故事——“可那根本不是同一个人。她看见自己闯的祸，慌成那样，我向您起誓，她差点儿哭出来。我看得见眼泪……就在眼边上打颤。
-
-===Original===
-
-‘Oh, I beg your pardon,’ she said, and the man was such a fool.﻿ ﻿…”
-Markovitch was busy about the drinks. There was some sherry and some light red wine. Markovitch was proud of having been able to secure it. He was beaming with pride. He explained to everybody how it had been done. He walked round the table and stood, for an instant, with his hand on Vera Michailovna’s shoulder. The pies with fish and cabbage in them were handed round. He jested with the old great-aunt. He shouted in her ear:
-“Now, Aunt Isabella﻿ ﻿… some wine. Good for you, you know﻿—keep you young.﻿ ﻿…”
-“No, no, no﻿ ﻿…” she protested, laughing and shaking her earrings, with tears in her eyes. But he filled her glass and she drank it and coughed, still protesting.
-“Thank you, thank you,” she chattered as Bohun dived under the table and found her bag for her. I saw that he did not like the crayfish soup, and was distressed because he had so large a helping.
-He blushed and looked at his plate, then began again to eat and stopped.
-“Don’t you like it?” one of the giggling girls asked him. “But it’s very good. Have another ‘Pie!’ ”
-The meal continued. There were little suckling pigs with *kasha*, a kind of brown buckwheat. Everyone was gayer and gayer. Now all talked at once, and no one listened to anything that anyone else said. Of them all, Nina was by far the gayest. She had drunk no wine﻿—she always said that she could not bear the nasty stuff, and although everyone tried to persuade her, telling her that now when you could not get it anywhere, it was wicked not to drink it, she would not change her mind. It was simply youth and happiness that radiated from her, and also perhaps some other excitement for which I could not account. Grogoff tried to make her drink. She defied him. He came over to her chair, but she pushed him away, and then lightly slapped his cheek. Everyone laughed. Then he whispered something to her. For an instant the gaiety left her eyes. “You shouldn’t say that!” she answered almost angrily. He went back to his seat. I was sitting next to her, and she was very charming to me, seeing that I had all that I needed and showing that she liked me. “You mustn’t be gloomy and ill and miserable,” she whispered to me. “Oh! I’ve seen you! There’s no need. Come to us and we’ll make you as happy as we can﻿—Vera and I.﻿ ﻿… We both love you.”
-
-===Chinese===
-
-‘哦，请原谅，’她说，偏那男人蠢得要命。……”
-马尔科维奇张罗着酒水。有些雪利酒，还有些淡红酒。马尔科维奇为居然能弄到这些得意得很，脸上放着光。他逢人就讲这是怎么弄到的。他绕着桌子走，在薇拉·米哈伊洛夫娜椅子边站了一瞬，手搭在她肩上。鱼肉白菜馅的烤饼传了一圈。他同老姨婆打趣，凑着她的耳朵喊：
-“来，伊莎贝拉姨婆……喝点酒。对您有好处，知道吗——保您年轻。……”
-“不，不，不……”她直摆手，笑得耳坠子直晃，眼里含着泪。他还是给她斟满了，她喝了，呛咳着，还在推辞。
-“谢谢，谢谢，”她絮絮地说，博亨钻到桌子底下替她把包捡了上来。我看他不喜欢那龙虾汤，面前那么一大碗，愁得慌。
-他脸红了，低头看盘子，又动手吃，又停下。
-“您不喜欢吗？”一个爱笑的姑娘问他，“这很好吃的。再来一块‘饼’吧！”
-席面继续。上了乳猪配荞麦粥（kasha），一种棕色的荞麦粒。大家越来越快活。这时人人同时说话，谁也不听别人说什么。所有人里头，数尼娜最快活。她滴酒未沾——她总说那劳什子她受不了，任凭大家劝，说如今这东西哪儿也弄不到，不喝是造孽，她也不改口。从她身上四溢出来的，纯粹是青春和快乐，兴许还有另一种我说不上来的兴奋。格罗戈夫逼她喝酒。她偏不依。他凑到她椅子边，她把他推开，又轻轻扇了他一个嘴巴。大家都笑。接着他凑到她耳边说了句什么。有一瞬，她眼里的快活不见了。“不许说这个！”她答道，几乎是气恼了。他回了座。我坐在她旁边，她对我非常好，看我什么都不缺，还流露出喜欢我的意思。“不许闷闷不乐、病病歪歪、愁眉苦脸的，”她凑在我耳边说，“哦！我都看见了！用不着那样。到我们这儿来，我们尽力让您快活——我和薇拉。……我们都爱您。”
-
-===Original===
-
-“My dear, I’m much too old and stupid for you to bother about!”
-She put her hand on my arm. “I know that I’m wicked and care only for pleasure.﻿ ﻿… Vera’s always saying so. But I can be better if you want me to be.”
-This was flattering, but I knew that it was only her general happiness that made her talk like that. And at once she was after something else. “Your Englishman,” she said, looking across the table at Lawrence, “I like his face. I should be frightened of him, though.”
-“Oh no, you wouldn’t,” I answered. “He wouldn’t hurt anyone.”
-She continued to look at him and he, glancing up, their eyes met. She smiled and he smiled. Then he raised his glass and drank.
-“I mustn’t drink,” she called across the table. “It’s only water and that’s bad luck.”
-“Oh, you can challenge any amount of bad luck﻿—I’m sure,” he called back to her.
-I fancied that Grogoff did not like this. He was drinking a great deal. He roughly called Nina’s attention.
-“Nina﻿ ﻿… Ah﻿—Nina!”
-But she, although I am certain that she heard him, paid no attention.
-He called again more loudly:
-“Nina﻿ ﻿… Nina!”
-“Well?” She turned towards him, her eyes laughing at him.
-“Drink my health.”
-“I can’t. I have only water.”
-“Then you must drink wine.”
-“I won’t. I detest it.”
-“But you must.”
-He came over to her and poured a little red wine into her water. She turned and emptied the glass over his hand. For an instant his face was dark with rage.
-“I’ll pay you for that,” I heard him whisper.
-She shrugged her shoulders. “He’s tiresome, Boris.﻿ ﻿…” she said, “I like your Englishman better.”
-We were ever gayer and gayer. There were now of course no cakes nor biscuits, but there was jam with our tea, and there were even some chocolates. I noticed that Vera and Lawrence were getting on together famously. They talked and laughed, and her eyes were full of pleasure.
-Markovitch came up and stood behind them, watching them. His eyes devoured his wife.
-“Vera!” he said suddenly.
-“Yes!” she cried. She had not known that he was behind her; she was startled. She turned round and he came forward and kissed her hand. She let him do this, as she let him do everything, with the indulgence that one allows a child. He stood, afterwards, half in the shadow, watching her.
-And now the moment for the event of the evening had arrived.
-
-===Chinese===
-
-“亲爱的，我太老太蠢，不值得你费心！”
-她把手搭在我胳膊上。“我知道我又坏又贪玩。……薇拉总这么说。可您要我做更好的人，我就做得成。”
-这话叫人受用，可我知道，不过是她满心的快活让她这么说罢了。一转眼她又想起别的。“您那位英国人，”她说，眼睛越过桌子望着劳伦斯，“我喜欢他的脸。不过我会怕他。”
-“哦不，您不会怕的，”我回答，“他不会伤人。”
-她继续望着他，他一抬眼，两下目光相遇。她笑了，他也笑了。随后他举起杯子，喝了。
-“我不许自己喝酒，”她隔着桌子喊，“我只有水，喝水是要倒霉的。”
-“哦，多少霉运您都斗得过——我保险。”他隔着桌子回她。
-我察觉格罗戈夫不喜欢这样。他酒喝得很凶。他粗声粗气地喊尼娜：
-“尼娜……喂——尼娜！”
-可她分明听见了，却只当没有。
-他更大声地喊：
-“尼娜……尼娜！”
-“干什么？”她转过脸去，眼睛里全是笑他。
-“祝我健康。”
-“祝不成。我只有水。”
-“那就得喝酒。”
-“我不。我讨厌酒。”
-“你必须喝。”
-他走过去，往她的水里兑了一点红酒。她一转身，把整杯水泼在他手上。有一瞬，他的脸气得发黑。
-“这笔账我要你还。”我听见他低声说。
-她耸耸肩。“他真烦人，鲍里斯。……”她说，“我更喜欢您那位英国人。”
-我们越来越快活。如今当然没有蛋糕饼干了，可茶里果子酱管够，甚至还有几块巧克力。我注意到薇拉和劳伦斯谈得极投机。他们有说有笑，她眼里满是欢喜。
-马尔科维奇走过来，站在他们身后望着。他的眼睛恨不得把妻子吞下去。
-“薇拉！”他忽然喊。
-“哎！”她应了一声。她不知道他在身后，吓了一跳。她转过身，他上前吻了她的手。她由他这样做，就像由着他做一切事那样，带着大人容让孩子的纵容。随后他站到半阴影里，望着她。
-这时，今夜正戏的时刻到了。
-
-===Original===
-
-The doors of Markovitch’s little workroom were suddenly opened, and there﻿—instead of the shabby untidy dark little hole﻿—there was a splendid Christmas tree blazing with a hundred candles. Coloured balls and frosted silver and wooden figures of red and blue hung all about the tree﻿—it was most beautifully done. On a table close at hand were presents. We all clapped our hands. We were childishly delighted. The old great-aunt cried with pleasure. Boris Grogoff suddenly looked like a happy boy of ten. Happiest and proudest of them all was Markovitch. He stood there, a large pair of scissors in his hand, waiting to cut the string round the parcels. We said again and again, “Marvellous!” “Wonderful!” “Splendid!”﻿ ﻿… “But this year﻿—however did you find it, Vera Michailovna?” “To take such trouble!﻿ ﻿…” “Splendid! Splendid!” Then we were given our presents. Vera, it was obvious had chosen them, for there was taste and discrimination in the choice of every one. Mine was a little old religious figure in beaten silver﻿—Lawrence had a silver snuffbox.﻿ ﻿… Everyone was delighted. We clapped our hands. We shouted. Someone cried “Cheers for our host and hostess!”
-We gave them, and in no half measure. We shouted. Boris Grogoff cried, “More cheers!”
-It was then that I saw Markovitch’s face that had been puckered with pleasure like the face of a delighted child suddenly stiffen, his hand moved forward, then dropped. I turned and found, standing in the doorway, quietly watching us, Alexei Petrovitch Semyonov.
-
-===Chinese===
-
-马尔科维奇那间小工作室的门忽然打开，那里面——不再是那间寒酸、杂乱、黑魆魆的小破屋——立着一棵辉煌的圣诞树，上百支蜡烛烧得正旺。彩色小球、结霜的银饰、红红蓝蓝的木头小人挂满一树——布置得漂亮极了。近旁一张桌上摆着礼物。我们都拍起手来，欢喜得像一群孩子。老姨婆高兴得直哭。鲍里斯·格罗戈夫一下子像个十岁的快活男孩。所有人里最快活、最得意的，是马尔科维奇。他站在那儿，手里攥着一把大剪刀，等着剪开包裹上的绳子。我们一迭声地说“妙极了！”“了不起！”“好漂亮！”……“今年这光景——您是怎么弄到的，薇拉·米哈伊洛夫娜？”“费这么大心思！……”“漂亮！漂亮！”然后礼物分到各人手里。一望便知是薇拉挑的，因为每一件都挑得有品味、有分别。我的是一尊锤揲银的小圣像——劳伦斯得了一只银鼻烟盒。……人人欢喜。我们拍手，欢呼。有人喊：“为我们的男女主人欢呼三声！”
-我们欢呼了，而且毫不吝啬。我们大喊。鲍里斯·格罗戈夫喊：“再来三声！”
-就在那时，我看见马尔科维奇那张乐得皱作一团的孩子似的脸忽然僵住，他的手往前一伸，又垂了下去。我一回头，看见阿列克谢·彼得罗维奇·谢苗诺夫站在门口，静静地望着我们。
-
-### XIII / XIII
-===Original===
-
-I stared at him. I could not take my eyes away. I instantly forgot everyone else, the room, the tree, the lights.﻿ ﻿… With a force, with a poignancy and pathos and brutality that were more cruel than I could have believed possible that other world came back to me. Ah! I could see now that all these months I had been running away from this very thing, seeking to pretend that it did not exist, that it had never existed. All in vain﻿—utterly in vain. I saw Semyonov as I had just seen him, sitting on his horse outside the shining white house at O﻿—﻿—. Then Semyonov operating in a stinking room, under a red light, his arms bathed in blood; then Semyonov and Trenchard; then Semyonov speaking to Marie Ivanovna, her eyes searching his face; then that day when I woke from my dream in the orchard to find his eyes staring at me through the bright green trees, and afterwards when we went in to look at her dead; then worst of all that ride back to the “Stab” with my hand on his thick, throbbing arm.﻿ ﻿… Semyonov in the Forest, working, sneering, hating us, despising us, carrying his tragedy in his eyes and defying us to care; Semyonov that last time of all, vanishing into the darkness with his “Nothing!” that lingering echo of a defiant desperate soul that had stayed with me, against my bidding, ever since I had heard it.
-What a fool had I been to know these people! I had felt from the first to what it must lead, and I might have avoided it and I would not. I looked at him, I faced him, I smiled. He was the same as he had been. A little stouter, perhaps, his pale hair and square-cut beard looking as though it had been carved from some pale honey-coloured wood, the thick stolidity of his long body and short legs, the squareness of his head, the coldness of his eyes and the violent red of his lips, all were just as they had been﻿—the same man, save that now he was in civilian clothes, in a black suit with a black bow tie. There was a smile on his lips, that same smile half sneer half friendliness that I knew so well. His eyes were veiled.﻿ ﻿…
-He was, I believe, as violently surprised to see me as I had been to see him, but he held himself in complete control!
-He said, “Why, Durward!﻿ ﻿… Ivan Andreievitch!” Then he greeted the others.
-I was able, now, to notice the general effect of his arrival.
-
-===Chinese===
-
-我盯着他看。眼睛挪不开。顷刻间其他一切我都忘了——房间、圣诞树、灯火。……那个世界带着一股力量，带着一种酸楚、悲怆和残狠，回到我身上，其残酷超出了我所能相信的程度。啊！我如今才明白，这几个月来我一直在逃避的正是这个，硬要装作它不存在，装作它从来不曾存在过。全都白费——全然白费。我看见谢苗诺夫，像方才看见的那样，骑在马上，停在O———那座亮闪闪的白房子外。然后是谢苗诺夫在一间恶臭的手术室里，红灯光下开刀，双臂浸在血里；然后是谢苗诺夫和特伦查德；然后是谢苗诺夫同玛丽·伊万诺夫娜说话，她的眼睛在他脸上搜寻；然后是那一天，我从果园的梦里醒来，发现他的眼睛隔着鲜绿的树丛盯着我，随后我们进屋去看她死了的样子；再然后，最难受的，是回“大本营”的那一路，我的手放在他粗壮的、脉搏突突跳的手臂上。……谢苗诺夫在“林中”，工作着，讥诮着，恨我们，鄙夷我们，把他的悲剧扛在眼睛里，挑衅似的看谁敢来怜惜；还有最后一面的谢苗诺夫，一声“没有！”便隐入黑暗，那一声余音，一个桀骜而绝望的灵魂留下的回响，自从我听见它，便不听我的吩咐，一直缠着我。
-我结识这些人，是何等的傻！我起初就预感到这一切必将引向哪里，我本可以避开，却偏不避开。我望着他，面对着他，微笑了。他还是老样子。也许稍稍发福了些，淡色的头发和修剪齐整的胡须，仿佛是用浅蜜色的木头雕出来的；长长的身子和短短的腿那样敦实厚重；方方的头颅，冷冷的眼睛，嘴唇红得扎眼——一切仍是老样子——同一个人，只是如今穿上了便服，一套黑西装，系一条黑蝴蝶结。他唇上挂着笑，还是那种半讥半亲的笑，我再熟悉不过。他的眼睛蒙着一层纱。……
-我相信，他见到我，其震惊之烈决不亚于我见到他，可他把一切都控制得纹丝不露！
-他说：“咦，德沃德！……伊万·安德烈耶维奇！”接着便同其他人见礼。
-此刻我才顾得上留意他到场产生的整体效果。
-
-===Original===
-
-It was as though a cold wind had suddenly burst through the windows, blown out all the candles upon the tree and plunged the place into darkness. Those who did not know him felt that, with his entrance, the gaiety was gone. Markovitch’s face was pale, he was looking at Vera who, for an instant, had stood, quite silently, staring at her uncle, then, recovering herself, moved forward.
-“Why, Uncle Alexei!” she cried, holding out her hand. “You’re too late for the tree! Why didn’t you tell us? Then you could have come to dinner﻿ ﻿… and now it is all over. Why didn’t you tell us?”
-He took her hand, and, very solemnly, bent down and kissed it.
-“I didn’t know myself, dear Vera Michailovna. I only arrived in Petrograd yesterday; and then in my house everything was wrong, and I’ve been busy all day. But I felt that I must run in and give you the greetings of the season.﻿ ﻿… Ah, Nicholas, how are you? And you, Ivan?﻿ ﻿… I telephoned to you.﻿ ﻿… Nina, my dear.﻿ ﻿…” And so on. He went round and shook hands with them all. He was introduced to Bohun and Lawrence. He was very genial, praising the tree, laughing, shouting in the ears of the great-aunt. But no one responded. As so frequently happens in Russia the atmosphere was suddenly changed. No one had anything to say. The candles on the tree were blown out. Of course, the evening was not nearly ended. There would be tea and games, perhaps﻿—at any rate everyone would sit and sit until three or four if, for no other reason, simply because it demanded too much energy to rise and make farewells. But the spirit of the party was utterly dead.﻿ ﻿…
-The samovar hissed at the end of the table. Vera Michailovna sat there making tea for everyone. Semyonov (I should now in the heart of his relations, have thought of him as Alexei Petrovitch, but so long had he been Semyonov to me that Semyonov he must remain) was next to her, and I saw that he took trouble, talking to her, smiling, his stiff strong white fingers now and then stroking his thick beard, his red lips parting a little, then closing so firmly that it seemed that they would never open again.
-I noticed that his eyes often wandered towards me. He was uneasy about my presence there, I thought, and that disturbed me. I felt as I looked at him the same confusion as I had always felt. I did not hate him.
-
-===Chinese===
-
-仿佛一阵寒风猛然破窗而入，吹灭了树上所有的蜡烛，把整个地方推进了黑暗。不认识他的人也感觉到，他一进门，欢乐便没了。马尔科维奇脸色发白，他望着薇拉；薇拉方才有那么一瞬，一声不响地站着，直勾勾盯着她的舅舅，随后定住神，迎上前去。
-“哎呀，阿列克谢舅舅！”她叫道，伸出手去。“你来得太晚，圣诞树都完了！你怎么不早告诉我们？那样你还能赶上晚饭……如今全都结束了。你怎么不早告诉我们？”
-他握住她的手，郑重其事地俯身吻了吻。
-“我自己也不曾料到，亲爱的薇拉·米哈伊洛夫娜。我昨天才到彼得格勒；家里一切都乱着，我忙了一整天。可我觉得总得跑来一趟，给你们送上节日的问好。……啊，尼古拉斯，你好吗？还有你，伊万？……我给你打过电话。……妮娜，亲爱的。……”如此等等。他绕场一周，同所有人握手。人家给他引见了博亨和劳伦斯。他非常和气，夸圣诞树，哈哈笑，凑着老姑妈的耳朵大声嚷。可是没有人应景。正如俄国常有的事，气氛霎时变了。谁都没有话说了。树上的蜡烛熄了。当然，这个晚上还远没有到头。还会有茶，兴许还有游戏——无论如何，人人都会一直坐啊坐，坐到三四点钟，哪怕仅仅因为站起来告辞太费力气。可聚会的魂魄已经死透了。……
-茶炊在桌子那头嘶嘶响。薇拉·米哈伊洛夫娜坐在那里给每个人斟茶。谢苗诺夫（按说如今在他亲属中间，我本该管他叫阿列克谢·彼得罗维奇，可他在我心中做谢苗诺夫做了那么久，便只好仍是谢苗诺夫）坐在她旁边。我看得出他很费了些心思：同她说话，微笑，僵硬有力的白手指不时捋着浓须，红嘴唇微微张开，又闭得那样紧，仿佛再也不会张开。
-我注意到他的眼睛不时溜向我。我想，我在场叫他不安，而这也叫我不安。我望着他，感到同以往一样的迷乱。我并不恨他。
-
-===Original===
-
-His strength of character, his fearlessness, these things in a country famous for neither quality I was driven to admire and to respect. And I could not hate what I admired.
-And yet my fear gathered and gathered in volume as I watched him. What would he do with these people? What plans had he? What purpose? What secret, selfish ambitions was he out now to secure?
-Markovitch was silent, drinking his tea, watching his wife, watching us all with his nervous frowning expression.
-I rose to go and then, when I had said farewell to everyone and went towards the door, Semyonov joined me.
-“Well, Ivan Andreievitch,” he said. “So we have not finished with one another yet.”
-He looked at me with his steady unswerving eyes; he smiled.
-I also smiled as I found my coat and hat in the little hall. Sacha helped me into my *shuba*. He stood, his lips a little apart, watching me.
-“What have you been doing all this time?” he asked me.
-“I’ve been ill,” I answered.
-“Not bad, I hope.”
-“No, not bad. But enough to keep me very idle.”
-“As much of an optimist as ever?”
-“Was I an optimist?”
-“Why, surely. A charming one. Do you love Russia as truly as ever?”
-I laughed, my hand on the door. “That’s my affair, Alexei Petrovitch,” I answered.
-“Certainly,” he said, smiling. “You’re looking older, you know.”
-“You too,” I said.
-“Yes, perhaps. Would I still think you sentimental, do you suppose?”
-“It is of no importance, Alexei Petrovitch,” I said. “I’m sure you have other better things to do. Are you remaining in Petrograd?”
-He looked at me then very seriously, his eyes staring straight into mine.
-“I hope so.”
-“You will work at your practice?”
-“Perhaps.” He nodded to me. “Strange to find you here.﻿ ﻿…” he said. “We shall meet again. Good night.”
-He closed the door behind me.
-
-===Chinese===
-
-他性格的坚毅，他的无所畏惧——在一个以两者皆无著称的国度里，这两样逼得我不能不钦佩、不能不敬重。而我无法恨我所钦佩的人。
-然而我望着他，心头的惧意一阵阵增厚。他要拿这些人怎么样？他有什么盘算？什么目的？如今他出来，要攫取的是哪些见不得人的私欲？
-马尔科维奇沉默着喝茶，望着妻子，带着他那紧张皱眉的神情望着我们大家。
-我起身告辞，同大家道过别，朝门口走去，谢苗诺夫跟了上来。
-“呃，伊万·安德烈耶维奇，”他说。“看来咱们俩的账还没了呢。”
-他用那双稳稳不移的眼睛望着我；他微笑。
-我在小门厅里找到大衣和帽子，也报以微笑。萨莎帮着我穿皮袄。他站在一旁，嘴唇微微张着，望着我。
-“这一向你在做什么？”他问我。
-“我病了一场。”我答。
-“不要紧吧，我希望。”
-“嗯，不要紧。只是闲得很，什么都干不了。”
-“还是那么爱往好处想？”
-“我从前爱往好处想吗？”
-“那还用说。还是个招人喜欢的乐天派。你还像从前那样真心爱俄国吗？”
-我的手按在门上，笑了。“那是我的私事，阿列克谢·彼得罗维奇。”我答道。
-“当然。”他微笑着说。“你见老了呢，知道吗。”
-“你也一样。”我说。
-“是啊，也许。你猜，我如今还会觉得你多愁善感吗？”
-“这不打紧，阿列克谢·彼得罗维奇，”我说。“我确信您还有更要紧的正事。您要留在彼得格勒吗？”
-这时他非常严肃地看着我，眼睛直直盯进我的眼睛。
-“但愿如此。”
-“您要重操旧业行医？”
-“也许。”他向我点头。“想不到在这儿碰见你。……”他说。“我们还会见面的。晚安。”
-他随手替我关上了门。
-
-### XIV / XIV
-===Original===
-
-Next day I fell ill. I had felt unwell for several weeks, and now I woke up to a bad feverish cold, my body one vast ache, and at the same time impersonal, away from me, floating over above me, sinking under me, tied to me only by pain.﻿ ﻿…
-I was too utterly apathetic to care. The old woman who looked after my rooms telephoned to my doctor, a stout, red-faced jolly man, who came and laughed at me, ordered me some medicine, said that I was in a high fever, and left me. After that, I was, for several days, caught into a world of dreams and nightmares. No one, I think, came near me, save my old woman, Marfa, and a new acquaintance of mine, the Rat.
-The Rat I had met some weeks before outside my house. I had been returning one evening, through the dark, with a heavy bag of books which I had fetched from an English friend of mine who lodged in the Millionnaya. I had had a cab for most of the distance, but that had stopped on the other side of the bridge﻿—it could not drive amongst the rubbish pebbles and spars of my island. As I staggered along with my bag a figure had risen, as it seemed to me, out of the ground and asked huskily whether he could help me. I had only a few steps to go, but he seized my burden and went in front of me. I submitted. I told him my door and he entered the dark passage, climbed the rickety stairs and entered my room. Here we were both astonished. He, when I had lighted my lamp, was staggered by the splendour and luxury of my life, I, as I looked at him, by the wildness and uncouthness of his appearance. He was as a savage from the centre of Africa, thick ragged hair and beard, a powerful body in rags, and his whole attitude to the world primeval and utterly primitive. His mouth was cruel; his eyes, as almost always with the Russian peasant, mild and kindly. I do not intend to take up much space here with an account of him, but he did, after this first meeting, in some sort attach himself to me. I never learned his name nor where he lived; he was I should suppose an absolutely abominable plunderer and pirate and ruffian. He would appear suddenly in my room, stand by the door and talk﻿—but talk with the ignorance, naivete, brutal simplicity of an utterly abandoned baby. Nothing mystical or beautiful about the Rat.
-
-===Chinese===
-
-第二天我病倒了。几个星期以来我一直不舒服，如今一觉醒来，是一场凶险的热感冒，浑身上下没一处不疼，同时又觉得这身子不是自己的，离我而去，浮在我上方，沉到我脚下，只有疼痛还把它同我拴在一起。……
-我冷漠之极，满不在乎。照看我屋子的老太婆给我的医生打了电话——一个红脸膛的胖个子，快快活活，来了就冲我打趣，开了点药，说我发着高烧，便走了。此后一连几天，我被卷进一个梦与梦魇的世界。我想，除老太婆玛尔法和我新近结识的那位“耗子”，没有人靠近过我。
-耗子，是我几个星期前在家门口认识的。一天晚上，我摸黑回家，提着沉甸甸的一袋书，是从住在米利翁纳亚街的一位英国朋友那里取来的。大半路程我雇了马车，可到了桥那头就走不了了——我住的那个岛上遍地碎石瓦砾、木条杂物，马车没法行。我提着袋子踉踉跄跄走着，一条人影像是从地里冒出来似的，沙着嗓子问要不要帮忙。我本只剩几步路，他却一把夺过我的重负，走在我前头。我由他去了。我告诉了他我的房门，他便钻进黑洞洞的过道，爬上摇摇晃晃的楼梯，进了我的屋子。
-到了屋里，我们俩都吃了一惊。我点上灯，他为我生活的阔绰奢华而咋舌；我望着他，也为他那副野人般的粗蠢模样而咋舌。他活像从中部非洲来的野人，乱蓬蓬的头发和胡须，一身破衣裹着的强壮身子，对世界的整个态度是太古的、全然原始的。他的嘴残忍；眼睛呢，同俄国庄稼汉几乎无一例外的一样，温良和善。我不打算在这里花太多笔墨写他，只是自那第一次见面后，他多少算是缠上了我。我从没打听出他的名字，也不知道他住哪儿；我料想他是个彻头彻尾、无可救药的劫掠者、海盗、恶棍。他会突然出现在我屋里，站在门边说话——可那谈吐，是无知、天真、粗鲁的简单，像个完全没人管的婴孩。耗子身上没有一丝神秘或美好的东西。
-
-===Original===
-
-He did not disguise from me in the least that there was no crime that he had not committed﻿—murder, rape, arson, immorality of the most hideous, sacrilege, the basest betrayal of his best friends﻿—he was not only savage and outlaw, he was deliberate anarchist and murderer. He had no redeeming point that I could anywhere discover. I did not in the least mind his entering my room when he pleased. I had there nothing of any value; he could take my life even, had he a mind to that.﻿ ﻿… The naive abysmal depths of his depravity interested me. He formed a kind of attachment to me. He told me that he would do anything for me. He had a strange tact which prevented him from intruding upon me when I was occupied. He was as quick as any cultured civilised cosmopolitan to see if he was not wanted. He developed a certain cleanliness; he told me, with an air of disdainful superiority, that he had been to the public baths. I gave him an old suit of mine and a pair of boots. He very seldom asked for anything; once and again he would point to something and say that he would like to have it; if I said that he could not he expressed no disappointment; sometimes he stole it, but he always acknowledged that he had done so if I asked him, although he would lie stupendously on other occasions for no reason at all.
-“Now you must bring that back,” I would say sternly.
-“Oh no, *barin*.﻿ ﻿… Why? You have so many things. Surely you will not object. Perhaps I will bring it﻿—and perhaps not.”
-“You must certainly bring it,” I would say.
-“We will see,” he would say, smiling at me in the friendliest fashion.
-He was the only absolutely happy Russian I have ever known. He had no passages of despair. He had been in prison, he would be in prison again. He had spasms of the most absolute ferocity. On one occasion I thought that I should be his next victim, and for a moment my fate hung, I think, in the balance. But he changed his mind. He had a real liking for me, I think. When he could get it, he drank a kind of furniture polish, the only substitute in these days for vodka. This was an absolutely killing drink, and I tried to prove to him that frequent indulgence in it meant an early decease. That did not affect him in the least. Death had no horror for him although, I foresaw, with justice as after events proved, that if he were faced with it he would be a very desperate coward.
-
-===Chinese===
-
-他一点也不向我隐瞒：天下没有一桩罪他不曾犯过——凶杀、强奸、纵火、最丑恶的淫行、渎神、对至交好友最下作的背叛——他不仅是野人和法外之徒，还是个成心的无政府主义者、杀人犯。他身上找不出任何一点可赎救的地方。他高兴进我屋子就进，我毫不在乎。屋里没有任何值钱的东西；他若想要，取我性命都行。……他那种天真烂漫、深不见底的堕落，倒让我觉得有趣。
-他对我生出了一种依恋。他对我说，他为我什么都肯干。他有一种古怪的乖觉，我忙的时候从不来搅扰。主人不欢迎他时，他一眼就看出来，同任何有教养的文明世界公民一样灵敏。他还渐渐讲究起干净来；他带着居高临下的鄙夷神气告诉我，他去公共澡堂洗过澡了。我给了他一套旧衣裳、一双靴子。他极少开口要什么；偶尔指一指某样东西，说他想要；我说不行，他也不露出失望；有时干脆偷走，可只要我问他，他总承认是自己拿的——尽管在别的场合，他会毫无来由地撒下弥天大谎。
-“那东西您得给我送回来。”我会严厉地说。
-“哦，不行，老爷。……为什么呢？您的物件这么多。您总不至于舍不得吧。兴许我送回来——兴许不。”
-“你一定得送回来。”我说。
-“再说吧。”他说，冲我极亲热地笑着。
-他是我认识的唯一一个绝对快活的俄国人。他没有绝望的时刻。他坐过牢，往后还会坐牢。他会突发十足的兽性。有一回我以为自己就要成为他的下一个牺牲品了，有一瞬间，我的命运大约真是悬在半空的。可他改了主意。我想，他是真心喜欢我。弄得到的时候，他喝一种家具上光蜡水，那是那些年头伏特加唯一的代用品。这东西是绝对要命的饮料，我竭力向他证明，常喝它就意味着早死。这话对他毫无影响。死亡吓不着他——尽管我预感（后来的事证明我没预感错），真到面对面时，他会是个丧胆落魄的大懦夫。
-
-===Original===
-
-He liked very much my cigarettes, and I gave him these on condition that he did not spit sunflower seeds over my floor. He kept his word about this.
-He chatted incessantly, and sometimes I listened and sometimes not. He had no politics and was indeed comfortably ignorant of any sort of geography or party division. There were for him only the rich and the poor. He knew nothing about the war, but he hoped, he frankly told me, that there would be anarchy in Petrograd, so that he might rob and plunder.
-“I will look after you then, *barin*,” he answered me, “so that no one shall touch you.” I thanked him. He was greatly amused by my Russian accent, although he had no interest in the fact that I was English, nor did he want to hear in the least about London or any foreign town. Marfa, my old servant, was, of course, horrified at this acquaintanceship of mine, and warned me that it would mean both my death and hers. He liked to tease and frighten her, but he was never rude to her and offered sometimes to help her with her work, an offer that she always indignantly refused. He had some children, he told me, but he did not know where they were. He tried to respect my hospitality, never bringing any friends of his with him, and only once coming when he was the worse for drink. On that occasion he cried and endeavoured to embrace me. He apologised for this the next day.
-They would try to take him soon, he supposed, for a soldier, but he thought that he would be able to escape. He hated the police, and would murder them all if he could. He told me great tales of their cruelty, and he cursed them most bitterly. I pointed out to him that society must be protected, but he did not see why this need be so. It was, he thought, wrong that some people had so much and others so little, but this was as far as his social investigations penetrated.
-He was really distressed by my illness. Marfa told me that one day when I was delirious he cried. At the same time he pointed out to her that, if I died, certain things in my rooms would be his. He liked a silver cigarette case of mine, and my watch chain, and a signet ring that I wore. I saw him vaguely, an uncertain shadow in the mists of the first days of my fever.
-
-===Chinese===
-
-他非常喜欢我的香烟，我便给他抽，条件是不许往我地板上吐葵花子壳。这一点他倒说了算数。
-他话匣子一开就没完，有时我听，有时不听。他没有政治，说实在的，对任何地理或党派之分都懵然不知，倒也安生。在他眼里只有富人和穷人。战争的事他一概不知，但他坦白对我说，他盼着彼得格勒大乱，好让他抢个痛快。
-“到那时我会罩着您，老爷，”他回答我，“谁也不许碰您一根汗毛。”我谢了他。我的俄国口音叫他乐不可支，尽管我是英国人这事他毫无兴趣，伦敦也好哪个外国城市也好，他一丁点也不想听。我的老仆玛尔法，自然被我这段交情吓坏了，警告我说这早晚要了我们主仆两条命。他爱逗她吓她，可从不对她无礼，有时还主动帮她干活——这类好意回回都被她愤愤地拒绝。他说他有几个孩子，可不知道都在哪儿。他尽力顾全我的体面，从不带朋友上门，只有一次喝得半醉来了。那一回他哭了，还硬要搂我。第二天他为这事道了歉。
-他想，他们很快就要抓他去当兵了，不过他觉得他逃得掉。他恨警察，要是能，会把他们斩尽杀绝。他给我讲了许多警察如何凶残的故事，咒他们咒得咬牙切齿。我对他说，社会总得有人保护，可他不明白为什么非这样不可。有的人那么多、有的人那么少，他觉得这不对——他的社会调查研究，也就到此为止了。
-我的病真叫他难过。玛尔法告诉我，有一天我说胡话，他还哭了。可同时他又向她指出，我要是死了，屋里有些东西就归他了。他喜欢我的银烟盒、我的表链，还有我戴的那枚图章戒指。发头几天烧的那片迷雾里，我影影绰绰见过他，一道飘忽不定的影子。
-
-===Original===
-
-I was not, I suppose, in actual fact, seriously ill, and yet I abandoned myself to my fate, allowing myself to slip without the slightest attempt at resistance, along the easiest way, towards death or idiocy or paralysis, towards anything that meant the indifferent passivity of inaction. I had bad, confused dreams. The silence irritated me. I fancied to myself that the sea ought to make some sound, that it was holding itself deliberately quiescent in preparation for some event. I remember that Marfa and the doctor prevented me from rising to look from my window that I might see why the sea was not roaring. Someone said to me in my dreams something about “Ice,” and again and again I repeated the word to myself as though it were intensely significant. “Ice! Ice! Ice!﻿ ﻿… Yes, that was what I wanted to know!” My idea from this was that the floor upon which I rested was exceedingly thin, made only of paper in fact, and that at any moment it might give way and precipitate me upon the ice. This terrified me, and the way that the cold blew up through the cracks in the floor was disturbing enough. I knew that my doctor thought me mad to remain in such a place. But above all I was overwhelmed by the figure of Semyonov. He haunted me in all my dreams, his presence never left me for a single instant. I could not be sure whether he were in the room or no, but certainly he was close to me﻿ ﻿… watching me, sneering at me as he had so often done before.
-I was conscious also of Petrograd, of the town itself, in every one of its amazingly various manifestations. I saw it all laid out as though I were a great height above it﻿—the fashionable streets, the Nevski and the Morskaia with the carriages and the motorcars and trams, the kiosks and the bazaars, the women with their baskets of apples, the boys with the newspapers, the smart cinematographs, the shop in the Morskaia with the coloured stones in the window, the oculist and the pastrycook’s and the hairdressers and the large “English shop” at the corner of the Nevski, and Pivato’s the restaurant, and close beside it the art shop with popular postcards and books on Serov and Vrubel, and the Astoria Hotel with its shining windows staring on to St. Isaac’s Square.
-
-===Chinese===
-
-实际上，我大概算不上病得沉重，可我自暴自弃听凭命运摆布，不作丝毫抵抗，顺坡滑下去，滑向死亡、白痴或瘫痪，滑向任何意味着麻木不仁、无所作为的东西。
-我做着混乱的噩梦。寂静叫我烦躁。我恍惚觉得大海本该有些声响，是它故意按住自己不动，在为什么大事做着准备。我记得玛尔法和医生拦住我，不让我起身去窗口看看，大海为什么不咆哮。梦里有人对我说了句关于“冰”的话，我便一遍遍在心里重复这个词，仿佛它意味深长。“冰！冰！冰！……对了，这正是我想知道的！”由此我生出个念头：我躺着的这层地板薄极了，其实是纸糊的，随时会塌，把我摔到冰上去。这念头吓坏了我，寒气从地板缝里灌上来的那股劲，也够叫人心惊。我知道，医生觉得我待在这种地方简直是疯了。但最要命的是谢苗诺夫的身影。他纠缠着我所有的梦，一刻不曾离开我。我说不准他究竟在不在屋里，可他肯定就在我近旁……盯着我，讥诮我，像他从前常做的那样。
-我也感知着彼得格勒，感知着这座城本身，感知它那千奇百怪的方方面面。我仿佛从极高的地方俯瞰它整个摊开在下面——时兴的街道，马车、汽车、电车往来其间的涅夫斯基大街和莫尔斯卡亚街，售货亭和集市，损着苹果篮的女人，卖报的男孩，漂亮的电影院，莫尔斯卡亚街那家橱窗里摆着彩色宝石的铺子，眼科医生、糕点铺、理发店，涅夫斯基大街拐角上的那家大“英国商店”，皮瓦托餐馆，紧挨着它的那家美术品店，卖大众明信片和谢罗夫、弗鲁贝尔画册，还有阿斯托利亚旅馆，亮闪闪的窗子正对着圣以撒广场。
-
-===Original===
-
-And I saw the Nevski, that straight and proud street, filled with every kind of vehicle and black masses of people, rolling like thick clouds up and down, here and there, the hum of their talk rising like mist from the snow. And there was the Kazan Cathedral, haughty and proud, and the book shop with the French books and complete sets of Chekhov and Merejkowsky in the window, and the bridges and the palaces and the square before the Alexander Theatre, and Elisseieff’s the provision shop, and all the banks, and the shops with gloves and shirts, all looking ill-fitting as though they were never meant to be worn, and then the little dirty shops poked in between the grand ones, the shop with rubber goods and the shop with an Aquarium, goldfish and snails and a tortoise, and the shop with oranges and bananas. Then, too, there was the Arcade with the theatre where they acted *Romance* and *Potash and Perlmutter* (almost as they do in London), and on the other side of the street, at the corner of the Sadovia, the bazaar with all its shops and its trembling mist of people. I watched the Nevski, and saw how it slipped into the Neva with the Red Square on one side of it, and St. Isaac’s Square on the other, and the great station at the far end of it, and about these two lines the Neva and the Nevski, the whole town sprawled and crept, ebbed and flowed. Away from the splendour it stretched, dirty and decrepit and untended, here piles of evil flats, there old wooden buildings with cobbled courts, and the canals twisting and creeping up and down through it all. It was all bathed, as I looked down upon it, in coloured mist. The air was purple and gold and light blue, fading into the snow and ice and transforming it. Everywhere there were the masts of ships and the smell of the sea and rough deserted places﻿—and shadows moved behind the shadows, and yet more shadows behind *them*, so that it was all uncertain and unstable, and only the river knew what it was about.
-Over the whole town Semyonov and I moved together, and the ice and snow silenced our steps, and no one in the whole place spoke a word, so that we had to lower our voices and whispered.﻿ ﻿…
-
-===Chinese===
-
-我还看见涅夫斯基大街，那条笔直而骄傲的街，塞满各式车辆和黑压压的人群，人像浓云般滚滚地上下翻涌，说话的嗡嗡声像雾一样从雪地上腾起。那里有喀山大教堂，倨傲而气派；有那家书店，橱窗里是法文书和成套的契诃夫、梅列日科夫斯基；有桥梁、宫殿和亚历山大剧院前的广场；有叶利谢耶夫食品店，有所有的银行，有卖手套卖衬衫的铺子——那些货色看着都不合身，仿佛从来就没打算给人穿；还有挤在大铺子中间的那些脏兮兮的小店：卖橡胶用品的店，摆着水族箱、金鱼、螺蛳和一只乌龟的店，卖橙子香蕉的店。还有那座带剧院的拱廊商场，里面正演着《罗曼史》和《帕塔什与珀尔马特》（差不多跟伦敦演的一样），街对面萨多瓦街口，是有满铺满摊、人雾颤动的市场。
-我望着涅夫斯基大街，看它一头扎进涅瓦河，一边是红场，一边是圣以撒广场，街尽头是大车站；而整座城就绕着涅瓦河与涅夫斯基大街这两条线，蔓生着，爬行着，涨落着。离了那片繁华，它便伸展出去，肮脏、破败、无人照管：这边是一堆一堆的破烂公寓，那边是庭院铺着鹅卵石的老木屋，运河曲曲折折，在这一切中间穿来穿去。
-我俯瞰之下，这一切都浸在一团彩色的雾里。空气是紫的、金的、淡蓝的，融进冰雪，又把冰雪点化。处处是船的桅杆、海的气味和粗粝荒凉的角落——影子后面还有影子动，那些影子后面又有影子，于是这一切都恍惚不定，只有那条河知道自己打的什么主意。
-谢苗诺夫和我一道在整座城上空移动，冰雪压灭了我们的脚步，全城没有一个人说一句话，于是我们只得放低声音，窃窃私语。……
-
-### XIX / 十九
-===Original===
-
-From the moment that Lawrence left me, vanishing into the heart of the snow and ice, I was obsessed by a conviction of approaching danger and peril. It has been one of the most disastrous weaknesses of my life that I have always shrunk from precipitate action. Before the war it had seemed to many of us that life could be jockeyed into decisions by words and theories and speculations. The swift, and, as it were, revengeful precipitancy of the last three years had driven me into a self-distrust and cowardice which had grown and grown until life had seemed veiled and distant and mysteriously obscure. From my own obscurity, against my will, against my courage, against my own knowledge of myself, circumstances were demanding that I should advance and act. It was of no avail to myself that I should act unwisely, that I should perhaps only precipitate a crisis that I could not help. I was forced to act when I would have given my soul to hold aloof, and in this town, whose darkness and light, intrigue and display, words and action, seemed to derive some mysterious force from the very soil, from the very air, the smallest action achieved monstrous proportions. When you have lived for some years in Russia you do not wonder that its citizens prefer inaction to demonstration﻿—the soil is so much stronger than the men who live upon it.
-Nevertheless, for a fortnight I did nothing. Private affairs of an especially tiresome kind filled my days﻿—I saw neither Lawrence nor Vera, and, during that period, I scarcely left my rooms.
-There was much expectation in the town that February 14th, when the Duma was appointed to meet, would be a critical day. Fine things were said of the challenging speeches that would be made, of the firm stand that the Cadet party intended to take, of the crisis with which the Court party would be faced.
-Of course nothing occurred. It may be safely said that, in Russian affairs, no crisis occurs, either in the place or at the time, or in the manner in which it is expected. Time with us here refuses to be caught by the throat. That is the revenge that it takes on the scorn with which, in Russia, it is always covered.
-On the 20th of February I received an invitation to Nina’s birthday party. She would be eighteen on the 28th. She scribbed at the bottom of Vera’s note:
-
-===Chinese===
-
-劳伦斯一离开我，消失在冰雪深处，我就被一种大难临头的预感缠住了。我此生最致命的弱点之一，就是遇事总怕仓促行事。战前，我们许多人仿佛都觉得，凭言辞、理论和空想就能把生活逼出个决断来。近三年那疾风骤雨般的、仿佛挟着报复的急转直下，把我逼进了自我怀疑和怯懦里，这怀疑和怯懦越长越大，直到人生整个罩上了面纱，遥远而莫名地晦暗。从我自己这片晦暗里，违着我的意志、违着我的勇气、违着我对我自己的认识，形势偏偏要逼我上前，逼我行动。我行动得明智与否，会不会只是促发一个我根本无力于此的危机，对我都无济于事。我情愿舍了魂灵去袖手旁观，却被逼着行动；而在这座城里——它的黑暗与光明、阴谋与排场、言辞与行动，仿佛都得着一种神秘的力，从这土壤里、这空气里生出来——最微小的行动也会膨胀成庞然大物。在俄国住上几年，你就不会再奇怪它的国民宁取无为而不取声张——那土壤远比住在它上面的人强大。
-话虽如此，整整半个月我什么也没做。一批格外烦人的私事填满了我的日子——劳伦斯和薇拉我都没见着，那段时间我几乎没出过门。
-城里议论纷纷，都说2月14日杜马开会那天会是要紧关头。人们把要放的挑战性演说说得天花乱坠，说立宪民主党要如何立场坚定，说宫廷党将面临怎样的危机。
-当然，什么也没发生。可以放胆说一句：俄国的事，危机从不在人们预期的地点、时间或方式里发生。在这里，时间拒绝被人扼住咽喉。这是它对俄国人一贯加于它的轻蔑的报复。
-2月20日，我收到尼娜生日聚会的请帖。她28日满十八岁。她在薇拉的便条底下涂了几行字：
-
-===Original===
-
-> **Dear Durdles**﻿—If you don’t come I will never forgive you.﻿—Your loving **Nina.**
-
-===Chinese===
-
-> **亲爱的迪尔多斯**——你不来我就永远不原谅你。——爱你的**尼娜**。
-
-===Original===
-
-The immediate problem was a present. I knew that Nina adored presents, but Petrograd was now no easy place for purchases, and I wished, I suppose as a kind of tribute to her youth and freshness and colour, to give her something for which she would really care. I sallied out on a wonderful afternoon when the town was a blaze of colour, the walls dark red, dark brown, violet, pink, and the snow a dazzling glitter of crystal. The bells were ringing for some festival, echoing as do no other bells in the world from wall to wall, roof to roof, canal to canal. Everybody moved as though they were inspired with a gay sense of adventure, men and women laughing; the *isvostchicks* surveying possible fares with an eye less patronising and lugubrious than usual, the flower women and the beggars and the little Chinese boys and the wicked old men who stare at you as though they were dreaming of Eastern debauches, shared in the sun and tang of the air and high colour of the sky and snow.
-I pushed my way into the shop in the Morskaia that had the coloured stones﻿—the blue and azure and purple stones﻿—in the window. Inside the shop, which had a fine gleaming floor, and an old man with a tired eye, there were stones of every colour, but there was nothing there for Nina﻿—all was too elaborate and grand.
-Near the Nevski is a fine shop of pictures with snow scenes and blue rivers and Italian landscapes, and copies of Repin and Verestchagin, and portraits of the Czar. I searched here, but all were too sophisticated in their bright brown frames, and their air of being the latest thing from Paris and London. Then I crossed the road, threading my way through the carriages and motor cars, past the old white-bearded sweeper with the broom held aloft, gazing at the sky, and plunged into the English Shop to see whether I might buy something warm for Nina. Here, indeed, I could fancy that I was in the High Street in Chester, or Leicester, or Truro, or Canterbury. A demure English provincialism was over everything, and a young man in a high white collar and a shiny black coat, washed his hands as he told me that “they hadn’t any in stock at the moment, but they were expecting a delivery of goods at any minute.” Russian shopmen, it is almost needless to say, do not care whether they have goods in stock or no. They have other things to think about.
-
-===Chinese===
-
-眼面前的问题是礼物。我知道尼娜顶喜欢礼物，可如今的彼得格勒不是个买东西的省心地方，而我想送她一件她真心喜欢的东西——也算是对她的青春、鲜嫩和亮色的一份敬意吧。我挑了个大好的下午出门，那时满城一片色彩的燃烧：墙壁是深红、深棕、紫、粉，雪则是一片炫目的水晶闪光。钟声正为某个节庆敲响，从墙到墙、从屋顶到屋顶、从运河到运河地回荡，世上没有别的钟声这样。人人走动得像被一股快活的冒险劲儿灌注了，男男女女都在笑；马车夫（isvostchicks）打量可能的乘客，眼神比平日少了些居高临下的愁苦；卖花女、乞丐、中国小孩，还有那些盯着你瞧、仿佛正梦见东方荒淫的老坏蛋们，都分享着阳光、空气的清冣和天空与雪的高彩。
-我挤进莫尔斯卡亚那家橱窗里摆着彩色石头的铺子——蓝的、青的、紫的石头。铺子里地面铮亮，守着个眼神疲惫的老人，石头五颜六色什么都有，可没有一件配得上尼娜——样样都太繁复、太阔气。
-涅瓦大街（Nevski）附近有家不错的画店，卖雪景、蓝色的河、意大利风景，还有列宾和韦列夏金的复制品、沙皇的肖像。我在这里找了找，可所有的画都装在亮棕色的框子里，一副刚从巴黎伦敦赶时髦来的神气，太世故了。随后我穿过马路，从马车汽车中间绕过去，路过那个白胡子老清扫工——他举着扫帚，仰头望天——一头扎进英国商店，看能不能给尼娜买件暖和东西。在这里，我真可以当自己在切斯特、莱斯特、特鲁罗或坎特伯雷的大街上。一种端凝的英国外省气息罩着一切，一个戴高白领、穿亮面黑外套的年轻人一面洗手一面对我说：“眼下没有货，不过随时可能到一批。”俄国铺子里的伙计有没有货根本不当回事——这几乎不用说了。他们有别的要想。
-
-===Original===
-
-The air was filled with the chatter of English governesses, and an English clergyman and his wife were earnestly turning over a selection of woollen comforters.
-Nothing here for Nina﻿—nothing at all. I hurried away. With a sudden flash of inspiration I realised that it was in the Jews’ Market that I would find what I wanted. I snatched at the bulging neck of a sleeping coachman, and before he was fully awake was in his sledge, and had told him my destination. He grumbled and wished to know how much I intended to pay him, and when I said one and a half roubles, answered that he would not take me for less than three. I threatened him then with the fat and good-natured policeman who always guarded the confused junction of the Morskaia and Nevski, and he was frightened and moved on. I sighed as I remembered the days not so long before, when that same coachman would have thought it an honour to drive me for half a rouble. Down the Sadovya we slipped, bumping over the uneven surface of the snow, and the shops grew smaller and the cinemas more stringent, and the women and men with their barrows of fruit and coloured notepaper and toys more frequent. Then through the market with the booths and the church with its golden towers, until we stood before the hooded entrance to the Jews’ Paradise. I paid him, and without listening to his discontented cries pushed my way in. The Jews’ Market is a series of covered arcades with a square in the middle of it, and in the middle of the square a little church with some doll-like trees. These arcades are Western in their hideous covering of glass and the ugliness of the exterior of the wooden shops that line them, but the crowd that throngs them is Eastern, so that in the strange eyes and voices, the wild gestures, the laughs, the cries, the singing, and the dancing that meets one here it is as though a new world was suddenly born﻿—a world offensive, dirty, voluble, blackguardly perhaps, but intriguing, tempting, and ironical. The arcades are generally so crowded that one can move only at a slow pace and, on every side one is pestered by the equivalents of the old English cry: “What do you lack? What do you lack?”
-
-===Chinese===
-
-空气里满是英国家庭女教师的叽叽喳喳，一位英国牧师和太太正起劲地翻拣一堆羊毛围巾。
-这里没有尼娜的东西——完全没有。我赶紧走开。灵光一闪，我忽然想到：我要的东西，得去犹太市场找。我一把拽住一个睡着的车夫的后脖颈，不等他全醒过来已经坐进雪橇，报了去处。他嘟嘟囔囔，要先问清我打算给多少钱，我说一个半卢布，他回答少于三个不拉。我拿那个老是守在莫尔斯卡亚和涅瓦大街混乱路口的胖胖的和气警察吓唬他，他怕了，走了起来。我想起不久前的日子不由叹气——那时还是这样的车夫，半个卢布拉我一趟还当是给面子。我们顺着萨多瓦亚街滑下去，在高低不平的雪面上颠簸，铺子越来越小，电影院越来越寒碜，推着水果、彩信纸和玩具小车子的男女越来越密。然后穿过市场，穿过那些货棚和金顶教堂，直到停在一带带篷的入口前——犹太市场的门口。我付了钱，不听他不满的叫嚷，挤了进去。犹太市场是一连串带顶的拱廊，当中围出一个广场，广场中央一座小教堂，缀着几棵玩具似的树。这些拱廊，玻璃顶棚之丑、两侧木铺门面之陋，都是西方式的；可挤满其中的人群是东方的——那些奇异的眼睛和嗓音、狂野的手势、大笑、喊叫、歌唱和舞蹈，迎面而来，仿佛一个新世界忽然降生——一个冒犯的、肮脏的、聒噪的、也许下流的世界，却勾人、诱人、带着讥诮。拱廊里通常挤得人只能慢慢挪，四面八方都有人缠着你，喊的是那句老英国吆喝的对等物：“您要点什么？您缺什么？”
-
-===Original===
-
-Every mixture of blood and race that the world contains is to be seen here, but they are all﻿—Tartars, Jews, Chinese, Japanese, Indians, Arabs, Muslim, and Christian﻿—formed by some subtle colour of atmosphere, so that they seem all alike to be citizens of some secret little town, sprung to life just for a day, in the heart of this other city. Perhaps it is the dull pale mist that the glass flings down, perhaps it is the uncleanly dust-clogged air; whatever it be, there is a stain of grey shadowy smoke upon all this world, and icons and shabby jewels, and piles of Eastern clothes, and old brass pots, and silver, hilted swords, and golden-tasselled Tartar coats gleam through the shadow and wink and stare.
-Today the arcades were so crowded that I could scarcely move, and the noise was deafening.
-Many soldiers were there, looking with indulgent amusement upon the scene, and the Jews with their skullcaps and the fat, huge-breasted Jewish women screamed and shrieked and waved their arms like boughs in a storm. I stopped at many shops and fingered the cheap silver toys, the little blue and green icons, the buckles and beads and rosaries that thronged the trays, but I could not find anything for Nina. Then suddenly I saw a square box of mother-of-pearl and silver, so charming and simple, the figures on the silver lid so gracefully carved that I decided at once.
-The Jew in charge of it wanted twice as much as I was ready to give, and we argued for ten minutes before a kindly and appreciative crowd. At last we arranged a compromise, and I moved away, pleased and satisfied. I stepped out of the arcade and faced the little Square. It was, at that instant, fantastic and oddly coloured; the sun, about to set, hung in the misty sky a perfect round crimson globe, and it was perched, almost maliciously, just above the tower of the little church.
-The rest of the world was grey. The Square was a thick mass of human beings so tightly wedged together that it seemed to move backwards and forwards like a floor of black wood pushed by a lever. One lamp burnt behind the window of the church, the old houses leaned forward as though listening to the babel below their eaves.
-But it was the sun that seemed to me then so evil and secret and cunning.
-
-===Chinese===
-
-世上所有的混血和种族，这里都能见到，可是他们——鞑靼人、犹太人、中国人、日本人、印度人、阿拉伯人、穆斯林和基督徒——都被某种微妙的空气之色熏染过，看上去全像某座秘密小城的市民，那城只为一天而在大城的中心活转过来。也许是因为玻璃顶棚洒下的暗淡雾光，也许是因为那不洁的、塞满灰尘的空气；不管是什么，整个世界上蒙着一层灰蒙蒙的烟影，圣像、寒酸的珠宝、成堆的东方衣裳、旧铜锅、银柄刀剑、缀金穗的鞑靼长袍，都在阴影里发亮，眨眼、盯着你。
-今天拱廊里挤得我几乎动弹不得，吵嚷震耳欲聋。
-许多士兵在场，带着纵容的兴味看这光景；戴小圆帽的犹太人和肥硕高胸的犹太女人尖叫着、呼喊着，挥动的胳膊像暴风雨里的树枝。我在许多铺子前停下，摸弄那些廉价银玩具、小小的蓝绿圣像、挤满托盘的带扣、珠子和念珠，可找不出配尼娜的东西。忽然，我看见一只珍珠母和银的小方盒，那么可爱、那么素净，银盖上的人像雕得那么雅致，我当场就定了。
-管摊的犹太人要的价钱是我预备给的两倍，我们在一群和气而看得津津有味的人面前足足磨了十分钟，最后各让一步。我心满意足地走开。跨出拱廊，正对小广场。那一刻它奇诡而颜色古怪：将落的太阳悬在雾蒙蒙的天上，一轮浑圆的深红球体，几乎不怀好意地端坐在小教堂的尖塔正上方。
-其余的世界一片灰。广场上人黑压压一大团，挤得那么紧，仿佛一块黑木头地板被人拿杠杆推着前后晃动。教堂窗后点着一盏灯，老房子向前倾着，像在听屋檐下那一锅沸反盈天。
-可那时在我看来又邪又诡又刁的，是那轮太阳。
-
-===Original===
-
-Its deep red was aloof and menacing, and its outline so sharp that it was detached from the sky as though it were human, and would presently move and advance towards us. I don’t know what there was in that crowd of struggling human beings and that detached red sun.﻿ ﻿… The air was cruel, and through all the arcades that seemed to run like veins to this heart of the place I could feel the cold and the dark and the smoky dusk creeping forward to veil us all with deepest night.
-I turned away and then saw, advancing towards me, as though he had just come from the church, pushing his way, and waving a friendly hand to me, Semyonov.
-
-===Chinese===
-
-它的深红孤高而含威胁，轮廓锐利得脱开了天空，仿佛是个人，眼看就要动起来，朝我们逼过来。我说不清那团挣扎的人群和那轮分离的红日里有什么。……空气是残忍的，透过一条条拱廊——它们像血管一样通向这地方的心脏——我觉出寒冷、黑暗和烟色的黄昏正悄悄合围，要用最深的夜把我们都罩住。
-我转过身，随即看见谢苗诺夫正朝我走来，仿佛刚从教堂里出来，一边分开人群，一边朝我友好地挥手。
-
-### XV / 十五
-===Original===
-
-Suddenly I was better. I quite recovered from my fever and only lay still on my bed, weak, and very hungry. I was happy, happy as I had not been since I came to Petrograd. I felt all the luxury of convalescence creeping into my bones. All that I need do was to lie there and let people feed me and read a little if it did not make my head ache. I had a watercolour painted by Alexander Benois on the wall opposite me, a night in the Caucasus, with a heavy sweep of black hill, a deep blue steady sky, and a thin grey road running into endless distance. A pleasing picture, with no finality in its appeal﻿—intimate too, so that it was one’s own road and one’s own hill. I had bought it extravagantly, at last year’s *Mir Eskoustva*, and now I was pleased at my extravagance.
-Marfa was very good to me, feeding me, and being cross with me to make me take an interest in things, and acting with wonderful judgement about my visitors. Numbers of people, English and Russian, came to see me﻿—I had not known that I had so many friends. I felt amiable to all the world, and hopeful about it, too. I looked back on the period before my illness as a bad dream.
-People told me I was foolish to live out in this wretched place of mine, where it was cold and wild and lonely. And then when they came again they were not so sure, and they looked out on the ice that shone in waves and shadows of light under the sun, and thought that perhaps they too would try. But of course, I knew well that they would not.﻿ ﻿…
-As I grew stronger I felt an intense and burning interest in the history that had been developing when I fell ill. I heard that Vera Michailovna and Nina had called many times. Markovitch had been, and Henry Bohun and Lawrence.
-Then, one sunny afternoon, Henry Bohun came in and I was surprised at my pleasure at the sight of him. He was shocked at the change in me, and was too young to conceal it.
-“Oh, you do look bad!” were his first words as he sat down by my bed. “I say, are you comfortable here? Wouldn’t you rather be somewhere with conveniences﻿—telephone and lifts and things?”
-“Not at all!” I answered. “I’ve got a telephone. I’m very happy where I am.”
-“It is a queer place,” he said. “Isn’t it awfully unhealthy?”
-“Quite the reverse﻿—with the sea in front of it! About the healthiest spot in Petrograd!”
-“But I should get the blues here. So lonely and quiet.
-
-===Chinese===
-
-我忽然好起来了。热度退尽，只是还躺在床上，虚弱，而且饿得很。我快活，来彼得格勒以后从没这样快活过。康复期的奢侈滋味渗进了骨头里。我什么也不用做，只消躺着，让人喂，头不疼就读一点书。对面墙上挂着一幅亚历山大·贝努瓦的水彩，高加索的一夜：一道浓黑的山的弧线，一片沉静的深蓝天穹，一条灰色细路伸向无穷的远方。一幅叫人惬意的画，意味无穷又不把话说尽——还亲近，仿佛那路是我自己的路，山是我自己的山。去年在“艺术世界”（Mir Eskoustva）展览上我不惜血本买下了它，如今倒为自己的挥霍得意了。
-玛尔法待我极好，喂我吃的，跟我怄气好叫我打起精神，对我的来访者调度得极有分寸。一拨一拨的人，英国人俄国人，都来看我——我不知道自己竟有这么多朋友。我对全人类都和气起来，对世事也抱着希望了。回望病前那段日子，恍如一场噩梦。
-人人都说我傻，住在我这破地方，又冷又荒又孤单。可等他们再来，又拿不准了；他们望着窗外阳光下如波浪与光影般明亮的冰面，心想也许自己也该试试。当然，我心里有数，他们不会的。……
-身体一有劲，我对病倒时正在展开的那部历史，就烧起一股强烈的热望。听说薇拉·米哈伊洛夫娜和尼娜来过好几趟。马尔科维奇来过，亨利·博亨和劳伦斯也来过。
-后来，一个晴朗的下午，亨利·博亨进来了，我竟为自己的高兴吃了一惊。他见到我的变化吓了一跳，又年轻，藏不住。
-“哦，你气色可真糟！”他在我床边坐下，头一句就是这个。“我说，你住这儿舒服吗？不想搬到方便点的地方去——有电话、有电梯什么的？”
-“一点也不想！”我回答，“我有电话。住这儿快活得很。”
-“这地方真怪，”他说，“不是很不卫生吗？”
-“恰恰相反——门前就是海！全彼得格勒顶养人的地方！”
-“换了我可要发愁。这么孤零零、静悄悄的。
-
-===Original===
-
-Petrograd is a strange town! Most people don’t dream there’s a queer place like this.”
-“That’s why I like it,” I said. “I expect there are lots of queer places in Petrograd if you only knew.”
-He wandered about the room, looking at my few pictures and my books and my writing-table. At last he sat down again by my bed.
-“Now tell me all the news,” I said.
-“News?” he asked. He looked uncomfortable, and I saw at once that he had come to confide something in me. “What sort of news? Political?”
-“Anything.”
-“Well, politics are about the same. They say there’s going to be an awful row in February when the Duma meets﻿—but then other people say there won’t be a row at all until the war is over.”
-“What else do they say?”
-“They say Protopopoff is up to all sorts of tricks. That he says prayers with the Empress and they summon Rasputin’s ghost.﻿ ﻿… That’s all rot of course. But he does just what the Empress tells him, and they’re going to enslave the whole country and hand it over to Germany.”
-“What will they do that for?” I asked.
-“Why, then, the Czarevitch will have it﻿—under Germany. They say that none of the munitions are going to the Front, and Protopopoff’s keeping them all to blow up the people here with.”
-“What else?” I asked sarcastically.
-“No, but really, there’s something in it, I expect.” Henry looked serious and important. “Then on the other hand, Clutton-Davies says the Czar’s absolutely all right, dead keen on the war and hates Germany﻿ ﻿… *I* don’t know﻿—but Clutton-Davies sees him nearly every day.”
-“Anything else?” I asked.
-“Oh, food’s worse than ever! Going up every day, and the bread queues are longer and longer. The Germans have spies in the queues, women who go up and down telling people it’s all England’s fault.”
-“And people are just the same?”
-“Just the same; Donons’ and the Bear are crowded every day. You can’t get a table. So are the cinematographs and the theatres. I went to the Ballet last night.”
-“What was it?”
-“*La Fille Mal Gardée*﻿—Karsavina dancing divinely. Everyone was there.”
-This closed the strain of public information. I led him further.
-“Well, Bohun, what about our friends the Markovitches?” I asked. “How are you getting on there?”
-He blushed and looked at his boots.
-“All right,” he said. “They’re very decent.”
-Then he burst out with: “I say, Durward, what do you think of this uncle that’s turned up, the doctor chap?”
-
-===Chinese===
-
-彼得格勒是座奇怪的城！多数人做梦也想不到有这么个怪地方。”
-“我就喜欢它这点，”我说，“我看彼得格勒有的是怪地方，只看你知不知道。”
-他在屋里踱来踱去，看看我那几幅画、我的书和我的写字台。末了又在我床边坐下。
-“好了，把新闻都讲给我听。”我说。
-“新闻？”他反问，神情不自在，我一眼看出他是有心事要对我讲。“哪类新闻？政治的？”
-“随便什么。”
-“嗯，政治还是老样子。都说二月杜马开会要大闹一场——可又有人说，仗打完之前根本闹不起来。”
-“还说什么？”
-“说普罗托波波夫什么鬼把戏都玩。说他跟皇后一起祷告，两人一起召拉斯普京的亡魂。……当然是胡扯。可他确实皇后说什么他干什么，他们要把全国变成奴隶，交给德国。”
-“他们图什么？”我问。
-“嘿，那样皇储就能坐天下——在德国底下。都说军火根本没运到前线，普罗托波波夫全扣下了，留着炸这儿的老百姓。”
-“还有呢？”我讷谑地问。
-“不，说真的，我看这里头有名堂。”亨利一副郑重其事的样子。“可另一方面，克拉顿-戴维斯说沙皇完全没问题，打仗死心塌地，恨德国入骨……我就不知道了——不过克拉顿-戴维斯差不多天天见他。”
-“还有别的吗？”
-“哦，吃的比任何时候都紧！天天涨价，面包队越排越长。德国人往队伍里派了奸细，都是女人，来来回回地跟人说这全是英国的错。”
-“人呢？还是老样子？”
-“老样子；多农餐厅和熊餐厅天天客满，桌子都抢不着。电影院剧院也一样。我昨晚看芭蕾去了。”
-“什么戏？”
-“《关不住的女儿》——卡萨维娜跳得跟仙女似的。谁都在场。”
-公共消息这一路就到此为止。我引他往深处走。
-“那么，博亨，咱们的朋友马尔科维奇一家怎么样？”我问，“你在那儿处得如何？”
-他红了脸，看自己的靴子。
-“挺好，”他说，“人都很不赖。”
-随后他脱口而出：“我说，德沃德，你对那位冒出来的舅舅怎么看，就是当医生的那位？”
-
-===Original===
-
-“Nothing particular. Why?”
-“You were with him at the Front, weren’t you?”
-“I was.”
-“Was he a good doctor?”
-“Excellent.”
-“He had a love affair at the Front, hadn’t he?”
-“Yes.”
-“And she was killed?”
-“Yes.”
-“Poor devil.﻿ ﻿…” Then he added: “Did he mind very much?”
-“Very much.”
-“Funny thing, you wouldn’t think he would.”
-“Why not,” I asked.
-“Oh, he looks a hard sort of fellow﻿—as though he’d stand anything. I wouldn’t like to have a row with him.”
-“Has he been to the Markovitches much lately?”
-“Yes﻿—almost every evening.”
-“What does he do there?”
-“Oh, just sits and talks. Markovitch can’t bear him. You can see that easily enough. He teases him.”
-“How do you mean?” I asked.
-“Oh, he laughs at him all the time, at his inventions and that kind of thing. Markovitch gets awfully wild. He is bit of an ass, isn’t he?”
-“Do you like Semyonov?” I asked.
-“I do rather,” said Henry. “He’s very decent to me. I had a walk with him one afternoon. He said you were awfully brave at the Front.”
-“Thank him for nothing,” I said.
-“And he said you didn’t like him﻿—don’t you?”
-“Ah, that’s too old a story,” I answered. “We know what we feel about one another.”
-“Well, Lawrence simply hates him,” continued Bohun. “He says he’s the most thundering cad, and as bad as you make them. I don’t see how he can tell.”
-This interested me extremely. “When did he tell you this?” I asked.
-“Yesterday. I asked him what he had to judge by and he said instinct. I said he’d no right to go only by that.”
-“Has Lawrence been much to the Markovitches?”
-“Yes﻿—once or twice. He just sits there and never opens his mouth.”
-“Very wise of him if he hasn’t got anything to say.”
-“No, but really﻿—do you think so? It doesn’t make him popular.”
-“Why, who doesn’t like him?”
-“Nobody,” answered Henry ungrammatically. “None of the English anyway. They can’t stand him at the Embassy or the Mission. They say he’s fearfully stuck-up and thinks about nothing but himself.﻿ ﻿… I don’t agree, of course﻿—all the same, he might make himself more agreeable to people.”
-“What nonsense!” I answered hotly. “Lawrence is one of the best fellows that ever breathed. The Markovitches don’t dislike him, do they?”
-“No, he’s quite different with them. Vera Michailovna likes him I know.”
-It was the first time that he had mentioned her name to me. He turned towards me now, his face crimson. “I say﻿—that’s really what I came to talk about, Durward.
-
-===Chinese===
-
-“没什么特别的看法。怎么问？”
-“你打仗时跟他一起在前线，是吧？”
-“是。”
-“他是个好医生吗？”
-“顶好。”
-“他在前线有过一段情事，对吧？”
-“对。”
-“后来她死了？”
-“死了。”
-“可怜的家伙。……”他顿了顿又问：“他当时很伤心吗？”
-“很伤心。”
-“怪了，看不出来他会。”
-“为什么看不出来？”我问。
-“哦，他那副样子是个硬心肠的人——仿佛什么都扛得住。我可不想跟他闹翻。”
-“他近来常去马尔科维奇家吗？”
-“常去——差不多每天晚上。”
-“去了干什么？”
-“哦，就是坐着聊天。马尔科维奇受不了他。这谁都看得出来。他逗他。”
-“怎么个逗法？”我问。
-“哦，一个劲儿笑话他，笑他的发明什么的。马尔科维奇气得要疯。他也是有点蠢，对吧？”
-“你喜欢谢苗诺夫吗？”我问。
-“还算喜欢，”亨利说，“他待我很好。有天下午我跟他散过一回步。他说你在前线特别勇敢。”
-“替我谢谢他。”
-“他还说你不喜欢他——你不喜欢吗？”
-“啊，那是段太旧的公案了，”我回答，“我们对彼此的心思，彼此心里有数。”
-“反正劳伦斯顶讨厌他，”博亨接着说，“说他是个天字第一号的无赖，坏得没法再坏。我不懂他凭什么断定。”
-这话叫我极感兴趣。“他什么时候跟你说的？”我问。
-“昨天。我问他拿什么作判断，他说是直觉。我说光凭直觉没权利下断语。”
-“劳伦斯常去马尔科维奇家吗？”
-“去——去过一两回。他就那么坐着，一句话不开口。”
-“他要是无话可说，不开口再聪明不过。”
-“不，说真的——你也这么想？这可不讨人喜欢。”
-“怎么，谁不喜欢他？”
-“谁都不喜欢，”亨利这话说得不成语法。“反正英国人没一个喜欢。使馆里、使团里都容不下他。说他傲得吓人，心里除了自己没别的。……我当然不同意——不过话说回来，他也未免太不随和。”
-“胡说八道！”我动气了，“劳伦斯是天底下数得着的好人。马尔科维奇一家不讨厌他吧？”
-“不，他在他们跟前完全是另一个人。薇拉·米哈伊洛夫娜就喜欢他，我知道。”
-这是他头一回在我面前提她的名字。他朝我转过身来，脸涨得通红。“我说——我今天来，其实就是要讲这个，德沃德。
-
-===Original===
-
-I care for her madly!﻿ ﻿… I’d die for her. I would really. I love her, Durward. I see now I’ve never loved anybody before.”
-“Well, what will you do about it?”
-“Do about it?﻿ ﻿… Why nothing, of course. It’s all perfectly hopeless. In the first place, there’s Markovitch.”
-“Yes. There’s Markovitch,” I agreed.
-“She doesn’t care for him﻿—does she? You know that﻿—” He waited, eagerly staring into my face.
-I had a temptation to laugh. He was so very young, so very helpless, and yet﻿—that sense of his youth had pathos in it too, and I suddenly liked young Bohun﻿—for the first time.
-“Look here, Bohun,” I said, trying to speak with a proper solemnity. “Don’t be a young ass. You know that it’s hopeless, any feeling of that kind. She *does* care for her husband. She could never care for you in that way, and you’d only make trouble for them all if you went on with it.﻿ ﻿… On the other hand, she needs a friend badly. You can do that for her. Be her pal. See that things are all right in the house. Make a friend of Markovitch himself. Look after *him*!”
-“Look after Markovitch!” Bohun exclaimed.
-“Yes﻿ ﻿… I don’t want to be melodramatic, but there’s trouble coming there; and if you’re the friend of them all, you can help﻿—more than you know. Only none of the other business﻿—”
-Bohun flushed. “She doesn’t know﻿—she never will. I only want to be a friend of hers, as you put it. Anything else is hopeless, of course. I’m not the kind of fellow she’d ever look at, even if Markovitch wasn’t there. But if I can do anything﻿ ﻿… I’d be awfully glad. What kind of trouble do you mean?” he asked.
-“Probably nothing,” I said; “only she wants a friend. And Markovitch wants one too.”
-There was a pause﻿—then Bohun said, “I say, Durward﻿—what an awful ass I was.”
-“What about?” I asked.
-“About my poetry﻿—and all that. Thinking it so important.”
-“Yes,” I said, “you were.”
-“I’ve written some poetry to her and I tore it up,” he ended.
-“That’s a good thing,” said I.
-“I’m glad I told you,” he said. He got up to go. “I say, Durward﻿—”
-“Well,” I asked.
-“You’re an awfully funny chap. Not a bit what you look﻿—”
-“That’s all right,” I said; “I know what you mean.”
-“Well, good night,” he said, and went.
-
-===Chinese===
-
-我爱她爱得要命！……我肯为她死。真的肯。我爱她，德沃德。我如今才明白，我从前谁也没爱过。”
-“那么你打算怎么办？”
-“怎么办？……自然什么都不办。完全没有指望。头一条，有马尔科维奇在。”
-“是。有马尔科维奇在。”我随声附和。
-“她不喜欢他——对吧？这你知道——”他等着我，眼睛急切地盯着我的脸。
-我有点想笑。他那么年轻，那么无措，然而——他这份年轻里又有一种动人的东西，我忽然喜欢起年轻的博亨来——头一回喜欢。
-“听我说，博亨，”我尽量拿出应有的郑重，“别犯傻。你知道这种感情没有指望。她喜欢她的丈夫。她那种感情永远不会给你，你再缠下去，只会给他们全家添乱。……不过话说回来，她极需要一位朋友。这个你做得到。做她的伙伴。留心家里诸事都顺。跟马尔科维奇本人也交个朋友。多照应照应他！”
-“照应马尔科维奇！”博亨叫起来。
-“是……我不想危言耸听，可那家里要有麻烦了；你要是他们大家的朋友，就帮得上忙——比你以为的还大。只是不许有别的念头——”
-博亨脸红了。“她不知道——永远不会知道。我只想做她的朋友，照你说的。别的当然没指望。就算没有马尔科维奇，我也不是她肯看一眼的那号人。可要是我能出点力……我乐意极了。你说的是哪种麻烦？”他问。
-“多半什么也不是，”我说，“只不过她要个朋友。马尔科维奇也要。”
-停了片刻——博亨说：“我说，德沃德——我先前多蠢啊。”
-“哪方面？”我问。
-“我的诗——还有那一套。把它们当成天大的事。”
-“是，”我说，“是蠢。”
-“我给她写过几首诗，后来撕了。”他末了说。
-“斯得好。”我说。
-“亏得跟你说出来了。”他说。他起身要走。“我说，德沃德——”
-“嗯？”我问。
-“你这人真有意思。跟你那副长相一点都不像——”
-“行了，”我说，“我懂你的意思。”
-“那，晚安。”他说完就走了。
-
-### XVI / 十六
-===Original===
-
-I thought that night, as I lay cosily in my dusky room, of those old stories by Wilkie Collins that had once upon a time so deeply engrossed my interest﻿—stories in which, because someone has disappeared on a snowy night, or painted his face blue, or locked up a room and lost the key, or broken down in his carriage on a windy night at the crossroads, dozens of people are involved, diaries are written, confessions are made, and all the characters move along different roads towards the same lighted, comfortable Inn. That is the kind of story that intrigues me, whether it be written about outside mysteries by Wilkie Collins or inside mysteries by the great creator of *The Golden Bowl* or mysteries of both kinds, such as Henry Galleon has given us. I remember a friend of mine, James Maradick, once saying to me, “It’s no use trying to keep out of things. As soon as they want to put you in﻿—you’re in. The moment you’re born, you’re done for.”
-It’s just that spectacle of some poor innocent being suddenly caught into some affair, against his will, without his knowledge, but to the most serious alteration of his character and fortunes, that one watches with a delight almost malicious﻿—whether it be *The Woman in White*, *The Wings of the Dove*, or *The Roads* that offer it us. Well, I had now to face the fact that something of this kind had happened to myself.
-I was drawn in﻿—and I was glad. I luxuriated in my gladness, lying there in my room under the wavering, uncertain light of two candles, hearing the church bells clanging and echoing mysteriously beyond the wall. I lay there with a consciousness of being on the very verge of some adventure, with the assurance, too, that I was to be of use once more, to play my part, to fling aside, thank God, that old cloak of apathetic disappointment, of selfish betrayal, of cynical disbelief. Semyonov had brought the old life back to me and I had shrunk from the impact of it; but he had brought back to me, too, the presences of my absent friends who, during these weary months, had been lost to me. It seemed to me that, in the flickering twilight, John and Marie were bringing forward to me Vera and Nina and Jerry and asking me to look after them.﻿ ﻿… I would do my best.
-And while I was thinking of these things Vera Michailovna came in.
-
-===Chinese===
-
-那天夜里，我舒舒服服躺在我幽暗的房间里，想起了威尔基·柯林斯那些老故事——它们当年曾那样紧紧抓住我——故事里，只因有人在雪夜里失踪了，或把脸涂成蓝色，或锁上一间屋子丢了钥匙，或在起风的夜里于十字路口翻了车，几十个人便被卷了进来，日记一篇篇写出来，忏悔一场场做出来，所有人物沿着各不相同的路，走向同一家灯火通明、温暖舒适的客栈。正是这种故事叫我着迷，不管是威尔基·柯林斯写的外部之谜，《金碗》那位伟大作家写的内心之谜，还是亨利·加利恩给我们的那种内外兼备之谜。我记得我的朋友詹姆斯·马拉迪克有一回对我说：“想置身事外是没用的。人家一要你进去——你就在里头了。你一落地，就完了。”
-正是这样一种光景——某个无辜的可怜人，违背己意、浑然不觉地被突然拽进一桩事里，性格和命运却被彻底改写——让人带着近乎恶意的兴致看下去，不管它来自《白衣女人》、《鸽翼》，还是《路》。好了，如今我不得不面对这个事实：这样的事落到我自己头上了。
-我被卷进去了——而且我高兴。我躺在这房间里，在两支蜡烛摇曳不定的光下，奢侈地品味着这份高兴，听着墙外教堂钟声铮铮，神秘地回荡。我躺在那儿，意识到自己正站在一场奇遇的边上，还带着一种确信：我又要有用了，要扮演我的角色了，要甩掉——感谢上帝——那件旧斗篷了：冷漠的失意，自私的背叛，犬償的不信。谢苗诺夫把旧日的生活带回到我面前，我曾畏缩过；可他也带回了我不在场的朋友们——那几个疲惫的月份里，我失去了他们。在闪烁的幽光里，我仿佛看见约翰和玛丽把薇拉、尼娜和杰里领到我面前，托付我照看他们。……我必尽力。
-我正想着这些，薇拉·米哈伊洛夫娜进来了。
-
-===Original===
-
-She was suddenly in the room, standing there, her furs up to her throat, her body in shadow, but her large, grave eyes shining through the candlelight, her mouth smiling.
-“Is it all right?” she said, coming forward. “I’m not in the way? You’re not sleeping?”
-I told her that I was delighted to see her.
-“I’ve been almost every day, but Marfa told me you were not well enough. She *does* guard you﻿—like a dragon. But tonight Nina and I are going to Rozanov’s, to a party, and she said she’d meet me here.﻿ ﻿… Shan’t I worry you?”
-“Worry me! You’re the most restful friend I have﻿—” I felt so glad to see her that I was surprised at my own happiness. She sat down near to me, very quietly, moving, as she always did, softly and surely.
-I could see that she was distressed because I looked ill, but she asked me no tiresome questions, said nothing about my madness in living as I did (always so irritating, as though I were a stupid child), praised the room, admired the Benois picture, and then talked in her soft, kindly voice.
-“We’ve missed you so much, Nina and I,” she said. “I told Nina that if she came tonight she wasn’t to make a noise and disturb you.”
-“She can make as much noise as she likes,” I said. “I like the right kind of noise.”
-We talked a little about politics and England and anything that came into our minds. We both felt, I know, a delightful, easy intimacy and friendliness and trust. I had never with any other woman felt such a sense of friendship, something almost masculine in its comradeship and honesty. And tonight this bond between us strengthened wonderfully. I blessed my luck. I saw that there were dark lines under her eyes and that she was pale.
-“You’re tired,” I said.
-“Yes, I am,” she acknowledged. “And I don’t know why. At least, I do know. I’m going to use you selfishly, Durdles. I’m going to tell you all my troubles and ask your help in every possible way. I’m going to let you off nothing.”
-I took her hand.
-“I’m proud,” I said, “now and always.”
-“Do you know that I’ve never asked anyone’s help before? I was rather conceited that I could get on always without it. When I was very small I wouldn’t take a word of advice from anyone, and mother and father, when I was tiny, used to consult me about everything. Then they were killed and I *had* to go on alone.﻿ ﻿… And after that, when I married Nicholas, it was I again who decided everything.
-
-===Chinese===
-
-她一下子就在屋里了，站在那儿，皮衣一直裹到喉咙，身子隐在暗处，只有那双大而端凝的眼睛透过烛光发亮，嘴角含笑。
-“方便吗？”她走上前来说，“不打扰你？没在睡吧？”
-我告诉她，见到她我很高兴。
-“我几乎天天来，可玛尔法总说你身体还不够好。她可真护着你——像条龙。今晚我和尼娜要去罗扎诺夫家参加聚会，她说在这儿跟我碰头。……不会吵着你吧？”
-“吵！你是我朋友里最叫人安静的一个——”我见着她那么高兴，连自己都吃惊。她在近旁坐下，非常安静，一举一动像往常一样轻柔而稳当。
-我看得出，我的病容令她难过，可她一句烦人的话也不问，也不说我这么住着是发疯（这话总是气人，仿佛我是个傻孩子），反倒夸这屋子，赞那幅贝努瓦的画，然后才用她那柔和敦厚的声音说话。
-“我和尼娜可想你了，”她说，“我跟尼娜说，今晚她来不许吵你。”
-“她爱怎么吵就怎么吵，”我说，“我喜欢对路子的吵闹。”
-我们稍稍谈了谈政治、英国，想到什么谈什么。我知道，我们两个都感到一种愉快、松弛的亲密、友好和信任。同任何别的女人在一起，我都不曾有过这样的友谊感，一种近乎男性之间的同志情谊和坦荡。今晚我们之间的这条纽带更是奇妙地加固了。我为自己的运气祝福。我看见她眼下有黑影，脸色苍白。
-“你累了。”我说。
-“是，累了，”她承认，“又不知道为什么。不，我知道。我要自私地用你了，迪尔多斯。我要把我所有的苦恼都讲给你，事事都要你帮忙。一点也不放过你。”
-我握住她的手。
-“我引以为荣，”我说，“现在，永远。”
-“你可知道，我从没求过人帮忙？从前颇有点自负，觉得一个人总过得下去。我很小的时候，谁的一句劝都不听，爸妈那时大事小事都来问我。后来他们死了，我只得一个人走下去。……再后来嫁了尼古拉，还是我样样拿主意。”
-
-===Original===
-
-And my mistakes taught me nothing. I didn’t want them to teach me.”
-She spoke that last word fiercely, and through the note that came into her voice I saw suddenly the potentialities that were in her, the other creature that she might be if she were ever awakened.
-She talked then for a long time. She didn’t move at all; her head rested on her hand and her eyes watched me. As I listened I thought of my other friend Marie, who now was dead, and how restless she was when she spoke, moving about the room, stopping to demand my approval, protesting against my criticism, laughing, crying out.﻿ ﻿… Vera was so still, so wise, too, in comparison with Marie, braver too﻿—and yet the same heart, the same charity, the same nobility.
-But she was my friend, and Marie I had loved.﻿ ﻿… The difference in that! And how much easier now to help than it had been then, simply because one’s own soul *was* one’s own and one stood by oneself!
-How happy a thing freedom is﻿—and how lonely!
-She told me many things that I need not repeat here, but, as she talked, I saw how, far more deeply than I had imagined, Nina had been the heart of the whole of her life. She had watched over her, protected her, advised her, warned her, and loved her, passionately, jealously, almost madly all the time.
-“When I married Nicholas,” she said, “I thought of Nina more than anyone else. That was wrong.﻿ ﻿… I ought to have thought most of Nicholas; but I knew that I could give her a home, that she could have everything she wanted. And still she would be with me. Nicholas was only too ready for that. I thought I would care for her until someone came who was worthy of her, and who would look after her far better than I ever could.
-“But the only person who had come was Boris Grogoff. He loved Nina from the first moment, in his own careless, conceited, opinionated way.”
-“Why did you let him come so often to the house if you didn’t approve of him?” I asked.
-“How could I prevent it?” she asked me. “We Russians are not like the English. In England I know you just shut the door and say, ‘Not at home.’
-“Here if anyone wanted to come he comes. Very often we hate him for coming, but still there it is. It is too much trouble to turn him out, besides it wouldn’t be kind﻿—and anyway they wouldn’t go. You can be as rude as you like here and nobody cares. For a long while Nina paid no attention to Boris.
-
-===Chinese===
-
-“我的错也没教会我什么。我也不想叫它们教我。”
-最后一个词她说得激烈，从她声音里的这个调子，我忽然看见了她身上的种种可能，看见她一旦被唤醒会成为怎样的另一种造物。
-随后她讲了很久。她一动不动；头枕在手上，眼睛望着我。我听着，想起我另一位朋友玛丽——她如今死了——想起她说话时多么不安生，在屋里走来走去，停下来要我称许，抗议我的批评，笑，喊。……相形之下薇拉多么安静，也多么明智，也更有勇气——然而同一颗心，同样的仁慈，同样的高贵。
-可她是我的朋友，而玛丽，是我爱过的人。……这其间的分别！如今帮忙又比当年容易了多少，只因为一个人的灵魂如今是自己的，一个人独立站着！
-自由是件多么好的东西——又是多么孤单！
-她讲了许多事，这里不必重复，可她讲着讲着，我看出来，尼娜远比我想象的更深地是她整个生命的中心。她守护她，保护她，劝她，警告她，爱她——热烈地、带着妒意地、几乎疯狂地，一直如此。
-“嫁给尼古拉的时候，”她说，“我想得最多的是尼娜。这是错的。……我本该最想尼古拉；可我知道我能给尼娜一个家，她要什么有什么，而且她还能同我在一起。尼古拉对此求之不得。我想，我要照看她，直到有配得上她的人来，那个人会照应得远比我好。
-“可来了的唯一一个人，是鲍里斯·格罗戈夫。他从第一眼就爱尼娜，用他自己那种漫不经心、自负武断的方式爱着。”
-“你既然看不上他，怎么还让他那样常来家里？”我问。
-“我拦得住吗？”她反问我，“我们俄国人不像你们英国人。在英国，我知道，你们只消关上门，说一句‘不在家’。
-“在这儿，谁想来他就来。我们常常恨他来，可他就是来了。赶他出去太费事，何况也不厚道——反正他们也不走。在这儿你爱多粗鲁就多粗鲁，没人在乎。有很长一段时间，尼娜根本不理鲍里斯。
-
-===Original===
-
-She doesn’t like him. She will never like him, I’m sure. But now, these last weeks, I’ve begun to be afraid. In some way, he has power over her﻿—not much power, but a little﻿—and she is so young, so ignorant﻿—she knows nothing.
-“Until lately she always told me everything. Now she tells me nothing. She’s strange with me; angry for nothing. Then sorry and sweet again﻿—then suddenly angry.﻿ ﻿… She’s excited and wild, going out all the time, but unhappy too.﻿ ﻿… I *know* she’s unhappy. I can feel it as though it were myself.”
-“You’re imagining things,” I said. “Now when the war’s reached this period we’re all nervous and overstrung. The atmosphere of this town is enough to make anyone fancy that they see anything. Nina’s all right.”
-“I’m losing her! I’m losing her!” Vera cried, suddenly stretching out her hand as though in a gesture of appeal. “She must stay with me. I don’t know what’s happening to her. Ah, and I’m so lonely without her!”
-There was silence between us for a little, and then she went on.
-“Durdles, I did wrong to marry Nicholas﻿—wrong to Nina, wrong to Nicholas, wrong to myself, I thought it was right. I didn’t love Nicholas﻿—I never loved him and I never pretended to. He knew that I did not. But I thought then that I was above love, that knowledge was what mattered. Ideas﻿—saving the world﻿—and he had *such* ideas! Wonderful! There was, I thought, nothing that he would not be able to do if only he were helped enough. He wanted help in every way. He was such a child, so unhappy, so lonely, I thought that I could give him everything that he needed. Don’t fancy that I thought that I sacrificed myself. I felt that I was the luckiest girl in all the world﻿—and still, now when I see that he is not strong enough for his ideas I care for him as I did then, and I would never let any trouble touch him if I could help it. But if﻿—if﻿—”
-She paused, turned away from me, looking towards the window.
-“If, after all, I was wrong. If, after all, I was meant to love. If love were to come now﻿ ﻿… real love﻿ ﻿… now.﻿ ﻿…”
-She broke off, suddenly stood up, and very low, almost whispering, said:
-“I have fancied lately that it might come. And then, what should I do? Oh, what should I do? With Nicholas and Nina and all the trouble there is now in the world﻿—and Russia﻿—I’m afraid of myself﻿—and ashamed.﻿ ﻿…”
-I could not speak. I was utterly astonished.
-
-===Chinese===
-
-“她不喜欢他。她永远不会喜欢他，我确信。可如今，最近这几个星期，我开始怕了。不知怎么，他对她有了权力——不大的权力，可有一点——而她又那么年轻，那么无知——她什么都不懂。
-“到不久前，她什么事都告诉我。如今她什么都不说了。她对我生分；无缘无故地生气。过后又后悔，又甜蜜——忽然又恼。……她兴奋，撒野，一天到晚往外跑，可又不快活。……我知道她不快活。我感觉得到，就像是我自己不快活。”
-“你多虑了，”我说，“仗打到这个节骨眼上，人人都神经紧张。这座城的空气足以叫任何人疑神见鬼。尼娜没事。”
-“我要失去她了！我要失去她了！”薇拉喊起来，忽然伸出手，像求告的姿势。“她必须留在我身边。我不知道她出了什么事。啊，没有她我多么孤单！”
-我们之间静了一会儿，她又接着说下去。
-“迪尔多斯，我嫁给尼古拉是错的——对不起尼娜，对不起尼古拉，也对不起我自己。我当时以为是对的。我不爱尼古拉——从没爱过，也从不假装爱。他知道我不爱。可我那时以为自己超乎爱情之上，以为要紧的是见识。理想——拯救世界——而他有那样的理想！了不起的理想！我当时想，只要扶他扶得够，没有他做不成的事。他样样要人扶。他又那么孩子气，那么不快活，那么孤单，我想我能给他需要的一切。别以为我觉得自己牺牲了什么。我那时觉得自己是天下最幸运的姑娘——如今也是，尽管我看出他撑不起他的那些理想，我还是像当年那样在乎他，只要我做得到，绝不让一点烦恼碰他。可要是——要是——”
-她停住，从我身边转开脸，望着窗子那边。
-“要是，到头来我错了呢。要是，到头来我天生是为了爱的呢。要是爱如今来了……真正的爱……如今。……”
-她薯地收住，忽然站起来，声音低得几乎耳语：
-“我近来常常觉得它也许会来。那时候，我怎么办？哦，我怎么办？有尼古拉，有尼娜，有如今世上的这一切乱子——还有俄国——我怕我自己——也羞愧。……”
-我说不出话。我惊呆了。
-
-===Original===
-
-Could it be Bohun of whom she was speaking? No, I saw at once that the idea was ludicrous. But if not﻿—.
-I took her hand.
-“Vera,” I said. “Believe me. I’m much older than you, and I know. Love’s always selfish, always cruel to others, always means trouble, sorrow, and disappointment. But it’s worth it, even when it brings complete disaster. Life isn’t life without it.”
-I felt her hand tremble in mine.
-“I don’t know,” she said, “I know nothing of it, except my love for Nina. It isn’t that now there’s anybody. Don’t think that. There is no one﻿—no one. Only my self-confidence is gone. I can’t see clearly any more. My duty is to Nina and Nicholas. And if they are happy nothing else matters﻿—nothing. And I’m afraid that I’m going to do them harm.”
-She paused as though she were listening. “There’s no one there, is there?” she asked me﻿—“there by the door?”
-“No﻿—no one.”
-“There are so many noises in this house. Don’t they disturb you?”
-“I don’t think of them now. I’m used to them﻿—and in fact I like them.”
-She went on: “It’s Uncle Alexei of course. He comes to see us nearly every day. He’s very pleasant, more pleasant than he has ever been before, but he has a dreadful effect on Nicholas﻿—”
-“I know the effect he can have,” I said.
-“I know that Nicholas has been feeling for a long time that his inventions are no use. He will never own it to me or to anyone﻿—but I can tell. I know it so well. The war came and his new feeling about Russia carried him along. He put everything into that. Now that has failed him, and he despises himself for having expected it to do otherwise. He’s raging about, trying to find something that he can believe in, and Uncle Alexei knows that and plays on that.﻿ ﻿… He teases him; he drives him wild and then makes him happy again. He can do anything with him he pleases. He always could. But now he has some plan. I used to think that he simply laughed at people because it amused him to see how weak they can be. But now there’s more than that. He’s been hurt himself at last, and that has hurt his pride, and he wants to hurt back.﻿ ﻿… It’s all in the dark. The war’s in the dark﻿ ﻿… everything.﻿ ﻿…” Then she smiled and put her hand on my arm. “That’s why I’ve come to you, because I trust you and believe you and know you say what you mean.”
-Once before Marie had said those same words to me. It was as though I heard her voice again.
-
-===Chinese===
-
-她说的是博亨吗？不，我立刻看出这念头荒唐。可若不是——。
-我握住她的手。
-“薇拉，”我说，“相信我。我比你年长得多，我懂。爱情永远是自私的，永远伤及旁人，永远意味着麻烦、愁苦和失望。可它值得，哪怕它带来彻底的灾难。没有它，人生不成其为人生。”
-我觉出她的手在我手里发抖。
-“我不知道，”她说，“我对此一无所知，除了我对尼娜的爱。并不是如今有了什么人。别那么想。没有人——没有人。只是我的自信没了。我再也看不清了。我的责任是对尼娜和尼古拉。只要他们快活，别的都不算什么——什么都不算。可我怕我会害了他们。”
-她顿住，仿佛在听。“那儿没有人吧？”她问我——“门边上？”
-“没有——没人。”
-“这屋子里响动真多。不吵你吗？”
-“如今不觉得了。习惯了——说实在的，还挺喜欢。”
-她接着说：“当然是阿列克谢舅舅。他差不多天天来看我们。他很和气，比从前任何时候都和气，可他对尼古拉的影响可怕极了——”
-“我知道他能有什么影响。”我说。
-“我知道，尼古拉长久以来就觉得他的发明没用。他对我、对谁都不会承认——可我看得出来。我看得太清楚了。战争来了，他对俄国的那份新感情裹挟着他往前走。他把一切都投进去了。如今那也破灭了，他又瞧不起自己，怪自己当初不该指望别的。他到处暴怒地转，想找个能信的东西，阿列克谢舅舅知道这一点，就拨着这一点。……他逗他；把他逼得发疯，再把他哄高兴。他要他怎样他就能怎样。一向如此。可如今他有了什么盘算。我从前以为他捉弄人，不过是看着人能软弱到什么地步觉得好玩。如今不止了。他自己终于受了伤，伤了自尊，他要还回去。……全在黑暗里。战争在黑暗里……一切。……”随后她笑了笑，手搭上我的胳膊。“所以我来找你，因为我信你，信得过你，知道你心里怎么想嘴上就怎么说。”
-从前玛丽也对我说过一模一样的话。那仿佛是她的声音又在我耳边响起。
-
-===Original===
-
-“I won’t fail you,” I said.
-There was a knock on the door, it was flung open as though by the wind, and Nina was with us. Her face was rosy with the cold, her eyes laughed under her little round fur cap. She came running across the room, pulled herself up with a little cry beside the bed, and then flung herself upon me, throwing her arms around my neck and kissing me.
-“My dear Nina!” cried Vera.
-She looked up, laughing.
-“Why not? Poor Durdles. Are you better? *Biédnie*﻿ ﻿… give me your hands. But﻿—how cold they are! And there are draughts everywhere. I’ve brought you some chocolates﻿—and a book.”
-“My dear!﻿ ﻿…” Vera cried again. “He won’t like *that*,” pointing to a work of fiction by a modern Russian literary lady whose heart and brain are of the succulent variety.
-“Why not? She’s very good. It’s lovely! All about impossible people! Durdles, *dear*! I’ll give up the party. We won’t go. We’ll sit here and entertain you. I’ll send Boris away. We’ll tell him we don’t want him.”
-“Boris!” cried Vera.
-“Yes,” Nina laughed a little uneasily, I thought. “I know you said he wasn’t to come. He’ll quarrel with Rozanov of course. But he said he would. And so how was one to prevent him? You’re always so tiresome, Vera.﻿ ﻿… I’m not a baby now, nor is Boris. If he wants to come he shall come.”
-Vera stood away from us both. I could see that she was very angry. I had never seen her angry before.
-“You know that it’s impossible, Nina,” she said. “You know that Rozanov hates him. And besides﻿—there are other reasons. You know them perfectly well, Nina.”
-Nina stood there pouting, tears were in her eyes.
-“You’re unfair,” she said. “You don’t let me do anything. You give me no freedom, I don’t care for Boris, but if he wants to go he shall go. I’m grown up now. You have your Lawrence. Let me have my Boris.”
-“My Lawrence?” asked Vera.
-“Yes. You know that you’re always wanting him to come﻿—always looking for him. I like him, too. I like him very much. But you never let me talk to him. You never﻿—”
-“Quiet, Nina.” Vera’s voice was trembling. Her face was sterner than I’d ever seen it. “You’re making me angry.”
-“I don’t care how angry I make you. It’s true. You’re impossible now. Why shouldn’t I have my friends? I’ve nobody now. You never let me have anybody. And I like Mr. Lawrence﻿—”
-She began to sob, looking the most desolate figure.
-Vera turned.
-
-===Chinese===
-
-“我不会辜负你。”我说。
-门上响起敲击声，门仿佛被风一下子掀开，尼娜到了。她的脸冻得红扑扑，圆圆的小皮帽底下眼睛里全是笑。她一阵风跑过屋子，在床边喊了一声收住脚，随即扑到我身上，搂住我的脖子亲我。
-“我亲爱的尼娜！”薇拉喊。
-她抬起头，笑着。
-“怎么不行？可怜的迪尔多斯。你好些了吗？Biédnie……把手给我。呀——手多凉！这屋里到处是穿堂风。我给你带了巧克力——还有一本书。”
-“亲爱的！……”薇拉又喊了一声，“他不会喜欢那个的。”她指的是当代俄国某位文学女士的一部小说，那位女士的心和脑都是多汁品种的。
-“怎么不喜欢？她写得好。美极了！全是些不可能的人！迪尔多斯，亲爱的！聚会我不去了。咱们不去。咱们就坐这儿陪你玩儿。我把鲍里斯打发走。告诉他说我们不要他。”
-“鲍里斯！”薇拉喊。
-“是。”尼娜笑起来，我觉得笑得有点不自然。“我知道你说过不许他来。他准要跟罗扎诺夫吵架。可他非要来。叫我怎么拦？你总是这么烦人，薇拉。……我如今不是小娃娃了，鲍里斯也不是。他想来就来。”
-薇拉从我们两人身边退开。我看得出她非常生气。我从没见她生过气。
-“你知道那不可能，尼娜，”她说，“你知道罗扎诺夫恨他。再说——还有别的原因。你心里完全清楚，尼娜。”
-尼娜站在那儿看1着嘴，眼里含着泪。
-“你不公平，”她说，“什么都不让我做。一点自由不给我。我又不在乎鲍里斯，可他想去就去。我长大了。你有你的劳伦斯。也让我有我的鲍里斯。”
-“我的劳伦斯？”薇拉问。
-“是。你明知道你老想他来——老张望他。我也喜欢他。我非常喜欢他。可你从不让我跟他说话。你从不——”
-“住口，尼娜。”薇拉的声音在抖。她的脸比我见过的任何时候都严厉。“你要惹我生气了。”
-“惹就惹。是真的。你现在真没法处。我凭什么不能有我的朋友？我如今谁都没有。你从不让我有任何人。我喜欢劳伦斯先生——”
-她哭起来，一副天下最凄惶的样子。
-薇拉转过身。
-
-===Original===
-
-“You don’t know what you’ve said, Nina, nor how you’ve hurt.﻿ ﻿… You can go to your party as you please﻿—”
-And before I could stop her she was gone.
-Nina turned to me a breathless, tearful face. She waited; we heard the door below closed.
-“Oh, Durdles, what have I done?”
-“Go after her! Stop her!” I said.
-Nina vanished and I was alone. My room was intensely quiet.
-
-===Chinese===
-
-“你不知道自己说了什么，尼娜，也不知道伤了人。……你爱去聚会就去吧——”
-我还没来得及拦她，她人已经走了。
-尼娜转向我，一张挂满泪水、喘息的脸。她等着；我们听见楼下门关上了。
-“哦，迪尔多斯，我干了什么呀？”
-“追去！拦住她！”我说。
-尼娜一溜烟没了，只剩我一个人。我的房间静极了。
-
-### XVII / XVII
-===Original===
-
-They didn’t come to see me again together. Vera came twice, kind and good as always, but with no more confidences; and Nina once with flowers and fruit and a wild chattering tongue about the cinemas and Smyrnov, who was delighting the world at the Narodny Dom, and the wonderful performance of Lermontov’s *Masquerade* that was shortly to take place at the Alexander Theatre.
-“Are you and Vera friends again?” I asked her.
-“Oh yes! Why not?” And she went on, snapping a chocolate almond between her teeth﻿—“The one at the Piccadilly is the best. It’s an Italian one, and there’s a giant in it who throws people all over the place, out of windows and everywhere. Ah! how lovely!﻿ ﻿… I wish I could go every night.”
-“You ought to be helping with the war,” I said severely.
-“Oh, I hate the war!” she answered. “We’re all terribly tired of it. Tanya’s given up going to the English hospital now, and is just meaning to be as gay as she can be; and Zinaida Fyodorovna had just come back from her Otriad on the Galician front, and she says it’s shocking there now﻿—no food or dancing or anything. Why doesn’t everyone make peace?”
-“Do you want the Germans to rule Russia?” I asked.
-“Why not?” she said, laughing. “We can’t do it ourselves. We don’t care who does it. The English can do it if they like, only they’re too lazy to bother. The Germans aren’t lazy, and if they were here we’d have lots of theatres and cinematographs.”
-“Don’t you love your country?” I asked.
-“This isn’t our country,” she answered. “It just belongs to the Empress and Protopopoff.”
-“Supposing it became your country and the Emperor went?”
-“Oh, then it would belong to a million different people, and in the end no one would have anything. Can’t you see how they’d fight?”﻿ ﻿… She burst out laughing: “Boris and Nicholas and Uncle Alexei and all the others!”
-Then she was suddenly serious.
-“I know, Durdles, you consider that I’m so young and frivolous that I don’t think of anything serious. But I can see things like anyone else. Can’t you see that we’re all so disappointed with ourselves that nothing matters? We thought the war was going to be so fine﻿—but now it’s just like the Japanese one, all robbery and lies﻿—and we can’t do anything to stop it.”
-“Perhaps some day someone will,” I said.
-“Oh yes!” she answered scornfully, “men like Boris.”
-
-===Chinese===
-
-她们没有再一起来看我。薇拉来过两回，还像往常一样善良亲切，却不再吐露心事；妮娜来过一回，带着花和水果，一张嘴叽叽喳喳说个没完，说电影，说正在人民宫倾倒众人的斯米尔诺夫，说不久要在亚历山大剧院上演的莱蒙托夫名剧《假面舞会》，那该多精彩。
-“你同薇拉和好了？”我问她。
-“和好啦！干吗不和好？”她说着，牙齿呀嘣咬开一颗巧克力杏仁——“皮卡迪利那家最好。是意大利片，里头有个巨人，把人扔得满天飞，从窗户里往外扔，哪儿都扔。啊！真好看！……恨不得天天晚上去。”
-“你该去为战争出把力。”我严肃地说。
-“嗐，我恨透了这场战争！”她答道。“我们全都烦得要死。唐妮现在不去英国医院了，一心只想怎么快活怎么来；济娜伊达·费奥多罗夫娜刚从加利西亚前线她的支队回来，说那边如今糟透了——没吃的，没舞跳，什么都没有。大家干吗不媾和？”
-“你想让德国人来统治俄国？”我问。
-“干吗不？”她笑着说。“我们自己反正义不了。谁爱义谁义，我们无所谓。英国人想义也行，只是他们懒得费那个神。德国人不懒，他们要是来了，我们就有好多戏院、好多电影院。”
-“你不爱你的国家？”我问。
-“这又不是我们的国家，”她答。“这是皇后和普罗托波波夫的。”
-“假如它变成你的国家，皇帝走了呢？”
-“嗐，那它就归一百万人分，到头来谁也落不着什么。你没看见他们会怎么打吗？”……她放声大笑：“鲍里斯、尼古拉斯、阿列克谢舅舅，还有所有的那些人！”
-随后她忽然正色起来。
-“我知道，杜杜，你们觉得我又年轻又轻浮，什么都不往心里去。可我跟别人一样看得见。你难道看不见吗？我们对自己都失望透了，什么都没什么要紧了。我们原以为这场战争会多么了不起——可如今它就跟日本人那场一样，全是抢和谎——我们又拦不住它。”
-“也许有一天有人拦得住。”我说。
-“哦，是啊！”她轻蔑地答，“鲍里斯那号人呗。”
-
-===Original===
-
-After that she refused to be grave for a moment, danced about the room, singing, and finally vanished, a whirlwind of blue silk.
----
-A week later I was out in the world again. That curious sense of excitement that had first come to me during the early days of my illness burnt now more fiercely than ever. I cannot say what it was exactly that I thought was going to happen. I have often looked back, as many other people must have done, to those days in February and wondered whether I foresaw anything of what was to come, and what were the things that might have seemed to me significant if I had noticed them. And here I am deliberately speaking of both public and private affairs. I cannot quite frankly dissever the two. At the Front, a year and a half before, I had discovered how intermingled the souls of individuals and the souls of countries were, and how permanent private history seemed to me and how transient public events; but whether that was true or no before, it was now most certain that it was the story of certain individuals that I was to record﻿—the history that was being made behind them could at its best be only a background.
-I seemed to step into a city ablaze with a sinister glory. If that appears melodramatic I can only say that the dazzling winter weather of those weeks was melodramatic. Never before had I seen the huge buildings tower so high, never before felt the shadows so vast, the squares and streets so limitless in their capacity for swallowing light and colour. The sky was a bitter changeless blue; the buildings black; the snow and ice, glittering with purple and gold, swept by vast swinging shadows as though huge doors opened and shut in heaven, or monstrous birds hovered, their wings spread, motionless in the limitless space.
-And all this had, as ever, nothing to do with human life. The little courtyards with their woodstacks and their coloured houses, carts and the cobbled squares and the little stumpy trees that bordered the canals and the little wooden huts beside the bridges with their candles and fruit﻿—these were human and friendly and good, but they had their precarious condition like the rest of us.
-On the first afternoon of my new liberty I found myself in the Nevski Prospect, bewildered by the crowds and the talk and trams and motors and carts that passed in unending sequence up and down the long street.
-
-===Chinese===
-
-此后她一分钟也不肯正经了，唱着歌在屋里团团转，最后化作一阵蓝绸子的旋风，一卷而去。
----
-一星期后，我又重新走到了外面的世界。那股古怪的兴奋劲——起初生病头几天就有了的——如今烧得比什么时候都旺。我说不清自己究竟以为要发生什么。我常常回想——想必许多人也这样——回想二月的那些日子，琢潣我当时是否预感到了后来的事，又有哪些征兆，倘若我留意，本会觉得非同小可。在这里，我是故意把公事和私事放在一起说的。老实说，我没法把两者剖开。一年半以前在前线，我就发现个人的灵魂同国家的灵魂交织得多么深，也发现私人的历史在我看来多么恒久，而公共的事件多么仓促；但不管从前是否如此，如今最确定不过的是：我要记下的，是几个人的故事——在她们背后展开的历史，充其量不过是一幅背景。
-我仿佛一步跨进了一座燃着不祥光焰的城。这话若嫌夸张，我只能说，那几个星期耀眼的冬日天气，本来就是夸张的。我从未见过那些巨厦高高耸立到这般地步，从未感到影子如此浩大，广场和街道吞起光和色彩来，那样无边无际。天空是一种冷冽不变的蓝；楼宇是黑的；冰雪闪着紫与金，被大团大团摆荡的影子扫过，仿佛天上有巨大的门开了又合，又仿佛有怪鸟展着翅，一动不动地悬在无边的太空里。
-而这一切，一如既往，同人的生活毫不相干。那些小院子，柴垛，彩色的房子，大车，铺鹅卵石的广场，运河边矮墩墩的小树，桥头小木屋里的蜡烛和水果——这些才是人的、亲切的、善良的，可它们也同我们大家一样，命悬一线。
-重获自由头一天下午，我发觉自己站在涅夫斯基大街上，被人流、人语、电车、汽车和大车搅得眼花缭乱，它们一浪接一浪，在长长的街道上来来去去，没有个完。
-
-===Original===
-
-Standing at the corner of the Sadovia and the Nevski one was carried straight to the point of the golden spire that guarded the farther end of the great street. All was gold, the surface of the road was like a golden stream, the canal was gold, the thin spire caught into its piercing line all the colour of the swiftly fading afternoon; the wheels of the carriages gleamed, the flower-baskets of the women glittered like shining foam, the snow flung its crystal colour into the air like thin fire dim before the sun. The street seemed to have gathered on to its pavements the citizens of every country under the sun. Tartars, Mongols, Little Russians, Chinamen, Japanese, French officers, British officers, peasants and fashionable women, schoolboys, officials, actors and artists and business men and priests and sailors and beggars and hawkers and, guarding them all, friendly, urbane, filled with a pleasant self-importance that seemed at that hour the simplest and easiest of attitudes, the police. *Rum﻿—rum﻿—rum﻿—whirr﻿—whirr﻿—whirr﻿—whirr*﻿—like the regular beat of a shuttle the hum rose and fell, as the sun faded into rosy mist and white vapours stole above the still canals.
-I turned to go home and felt someone touch my elbow.
-I swung round and there, his broad face ruddy with the cold, was Jerry Lawrence.
-I was delighted to see him and told him so.
-“Well, I’m damned glad,” he said gruffly. “I thought you might have a grudge against me.”
-“A grudge?” I said. “Why?”
-“Haven’t been to see you. Heard you were ill, but didn’t think you’d want me hanging round.”
-“Why this modesty?” I asked.
-“No﻿—well﻿—you know what I mean.” He shuffled his feet. “No good in a sickroom.”
-“Mine wasn’t exactly a sickroom,” I said. “But I heard that you did come.”
-“Yes. I came twice,” he answered, looking at me shyly. “Your old woman wouldn’t let me see you.”
-“Never mind that,” I said; “let’s have an evening together soon.”
-“Yes﻿—as soon as you like.” He looked up and down the street. “There are some things I’d like to ask your advice about.”
-“Certainly,” I said.
-“What do you say to coming and dining at my place? Ever met Wilderling?”
-“Wilderling?” I could not remember for the moment the name.
-“Yes﻿—the old josser I live with. Fine old man﻿—got a point of view of his own!”
-“Delighted,” I said.
-“Tomorrow. Eight o’clock. Don’t dress.”
-He was just going off when he turned again.
-
-===Chinese===
-
-站在萨多瓦街和涅夫斯基大街的街角，一眼便被引到那金色的尖塔顶上——它守着这条大街的尽头。满眼是金：路面像一条金河，运河是金的，细细的尖塔用它刺破天际的一线，收尽了午后迅速消隐的全部颜色；马车的轮辐闪闪，女人臂上的花篮像发亮的泡沫，冰雪把它的晶莹泼向空中，像太阳前面黯淡的薄火。这条街仿佛把天底下所有国家的公民都收拢到了它的人行道上。鞑靼人、蒙古人、小俄罗斯人、中国人、日本人、法国军官、英国军官、庄稼汉、摩登女子、中小学生、官僚、演员、画家、生意人、神甫、水兵、乞丐、小贩，还有照看这一切的警察们——和和气气，彬彬有礼，满心一种愉快的自命不凡，在那个时辰，这似乎是最简单最省事的态度。嗡——嗡——嗡——呼——呼——呼——嗡嗡的人声像梭子一样规律地起落，太阳淡进玫瑰色的雾里，白茫茫的水汽悄悄爬上静止的运河。
-我转身要回家，觉得有人碰了碰我的胳膊肘。
-我一回身，是杰里·劳伦斯，宽宽的脸膛冻得通红。
-我见到他很高兴，也这么对他说了。
-“嗬，我他妈的真高兴。”他粗声粗气地说。“还当你记我的仇呢。”
-“记仇？”我说。“为什么？”
-“没去看你呀。听说你病了，可想着你未必愿意我在旁边转悠。”
-“怎么忽然谦逊起来了？”我问。
-“没——呃——你懂的。”他两脚蹭来蹭去。“病房里有我用不着的地方。”
-“我那屋子倒也算不得病房，”我说。“不过我听说你来过。”
-“来过。来了两回。”他答，羞怯地望着我。“你家老太婆不让我见你。”
-“那不碍事，”我说。“哪天咱们找个晚上聚聚。”
-“好——随你什么时候。”他朝街两头望了望。“有些事我想讨讨你的主意。”
-“没问题。”我说。
-“上我那儿吃顿晚饭怎么样？见过维尔德林没有？”
-“维尔德林？”我一时想不起这个名字。
-“对——跟我同住的那个老家伙。好老头——自有他一套看法！”
-“荣幸之至。”我说。
-“明晚。八点。不用穿礼服。”
-他刚要走，又回过头来。
-
-===Original===
-
-“Awfully glad you’re better,” he said. He cleared his throat, looked at me in a very friendly way, then smiled.
-“*Awfully* glad you’re better,” he repeated, then went off, rolling his broad figure into the evening mist.
-I turned towards home.
-
-===Chinese===
-
-“你好了，真他妈高兴。”他说。他清了清嗓子，非常友好地看了我一眼，然后笑了。
-“真高兴你好了。”他又说了一遍，随后迈开步子，那宽阔的身躯滚进暮霭里去了。
-我转身朝家走去。
-
-### XVIII / 十八
-===Original===
-
-I arrived at the Baron’s punctually at eight o’clock. His flat was in a small side street off the English Quay. I paused for a moment, before turning into its dark recesses, to gather in the vast expanse of the frozen river and the long white quay. It was as though I had found my way behind a towering wall that now closed me in with a smile of contemptuous derision. There was no sound in the shining air and the only figure was a guard who moved monotonously up and down outside the Winter Palace.
-I rang the bell and the “Schwitzer,” bowing very ceremoniously, told me the flat was on the second floor. I went up a broad stone staircase and found a heavy oak door with brass nails confronting me. When this slowly swung open I discovered a very old man with white hair bowing before me. He was a splendid figure in a uniform of dark blue, his tall thin figure straight and slim, his white moustaches so neat and fierce that they seemed to keep guard over the rest of his face as though they warned him that they would stand no nonsense. There was an air of hushed splendour behind him, and I could hear the heavy, solemn ticking of a clock keeping guard over all the austere sanctities of the place. When I had taken off my *shuba* and goloshes I was ushered into a magnificent room with a high gold clock on the mantelpiece, gilt chairs, heavy dark carpets and large portraits frowning from the grey walls. The whole room was bitterly silent, save for the tick of the clock. There was no fire in the fireplace, but a large gleaming white stove flung out a close scented heat from the further corner of the room. There were two long glass bookcases, some little tables with gilt legs, and a fine Japanese screen of dull gold. The only other piece of furniture was a huge grand piano near the window.
-I sat down and was instantly caught into the solemn silence. There was something threatening in the hush of it all. “We do what we’re told,” the clock seemed to say, “and so must you.” I thought of the ice and snow beyond the windows, and, in spite of myself, shivered.
-Then the door opened and the Baron came in. He stood for a moment by the door, staring in front of him as though he could not penetrate the heavy and dusky air, and seen thus, under the height and space of the room, he seemed so small as to be almost ridiculous. But he was not ridiculous for long.
-
-===Chinese===
-
-八点整，我准时到了男爵府上。他的公寓在离英国堤岸不远的一条小侧街上。拐进那黑黢黢的巷口之前，我停了片刻，把结冻的大河和长长的白色堤岸尽收眼底。那感觉仿佛我摸到了一道高墙背后，如今这墙带着轻蔑的冷笑把我关了进来。清亮的空气里没有一点声音，唯一的一个人影，是冬宫外一个卫兵，单调地来回走动。
-我按了铃，那位“门房”（Schwitzer）礼数周全地躬身告诉我，公寓在二楼。我登上宽阔的石阶，面前是一扇钉着铜钉的厚橡木门。门缓缓荡开，一位白发老人向我躬身。他身穿深蓝制服，仪表堂堂，瘦高的身形挺直颅长，两撮白胡子齐整而威风，仿佛守卫着他脸上的其余部分，警告人休得放肆。他身后是一片静穆的富丽，一座时钟沉重而庄严的滴答声守卫着这地方的一切森严的圣物。我脱下皮大衣（shuba）和套鞋，被引进一间气派的屋子：壁炉架上立着高高的金色时钟，镀金椅子，厚重深色的地毯，灰色墙上大幅肖像板着脸。满屋死寂，只有钟的滴答。壁炉里没有火，一台雪亮的大白炉从屋子深处的角落里散出一股紧裹着的、带香气的热。还有两只长玻璃书柜，几张细腿镀金的小桌，一架精美的暗金色日本屏风。屋里最后一件家具，是窗边一台大三角钢琴。
-我坐下，立刻被这片庄严的寂静收了进去。这寂静里有一种威吓。“我们奉命行事，”那钟仿佛在说，“你也得如此。”我想起窗外封冻的冰雪，不由自主打了个寒噪。
-随后门开了，男爵进来。他在门边站了片刻，直望着前方，仿佛穿透不了这浓重昏暗的空气；在这屋子的高阔之下这么看去，他小得近乎可笑。但他没有可笑多久。
-
-===Original===
-
-As he approached one was struck at once by the immaculate efficiency that followed him like a protecting shadow. In himself he was a scrupulously neat old man with weary and dissipated eyes, but behind the weariness, the neatness, and dissipation was a spirit of indomitable determination and resolution. He wore a little white Imperial and a long white moustache. His hair was brushed back and his forehead shone like marble. He wore a black suit, white spats, and long, pointed, black patent-leather shoes. He had the smallest feet I have ever seen on any man.
-He greeted me with great courtesy. His voice was soft, and he spoke perfect English, save for a very slight accent that was rather charming; this gave his words a certain naivete. He rubbed his hands and smiled in a gentle but determined way, as though he meant no harm by it, but had decided that it was a necessary thing to do. I forget of what we talked, but I know that I surrendered myself at once to an atmosphere that had been strange to me for so long that I had almost forgotten its character﻿—an atmosphere of discipline, order, comfort, and above all, of security. My mind flew to the Markovitches, and I smiled to myself at the thought of the contrast.
-Then, strangely, when I had once thought of the Markovitch flat the picture haunted me for the rest of the evening. I could see the Baron’s gilt chairs and gold clock, his little Imperial and shining shoes only through the cloudy disorder of the Markovitch tables and chairs. There was poor Markovitch in his dark little room perched on his chair with his boots, with his hands, with his hair﻿ ﻿… and there was poor Uncle and there poor Vera.﻿ ﻿… Why was I pitying them? I gloried in them. That is Russia﻿ ﻿… This is.﻿ ﻿…
-“Allow me to introduce you to my wife,” the Baron said, bending forward, the very points of his toes expressing amiability.
-The Baroness was a large solid lady with a fine white bosom and strong white arms. Her face was homely and kind; I saw at once that she adored her husband; her placid smile carried beneath its placidity a tremulous anxiety that he should be pleased, and her mild eyes swam in the light of his encouragement. I was sure, however, that the calm and discipline that I felt in the things around me came as much from her domesticity as from his discipline.
-
-===Chinese===
-
-他一走近，人就立刻感到一种无懈可击的干练，像护身的影子一样跟着他。他本身是个一丝不苟的整洁老人，一双疲惫而放荡过的眼睛；可在这疲惫、整洁和放荡背后，是一股不屈不挠的决心和果敢。他蓄着一小撮白色唇须，两撇长长的白髭。头发向后梳，前额亮得像大理石。他穿一身黑西服，白鞋罩，尖头的黑漆皮长鞋。我从未在任何男人脚上见过那么小的脚。
-他极其客气地招呼我。他嗓音柔和，说一口地道的英语，只带一点点口音，倒还悦耳；这口音给他的话添了几分天真。他搓着手，温和而坚决地微笑，仿佛并无恶意，只是断定这件事非做不可。我们谈了什么我忘了，只知道我立刻向一种气氛投降了——那气氛对我生疏了太久，我几乎忘了它的品性——一种纪律、秩序、舒适，尤其是安全的气氛。我的心飞到马尔科维奇一家，想到那反差，自己暗笑了。
-可怪的是，一旦想起马尔科维奇家的公寓，那画面便纠缠了我一晚上。男爵的镀金椅子和金钟，他的小唇须和锃亮的皮鞋，我只能透过马尔科维奇家桌椅的云雾般的凌乱去看。可怜的马尔科维奇，蹲在他黑乎乎的小屋里他那把椅子上，摆弄他的靴子，摆弄他的手，挠他的头发……可怜的舅舅，可怜的薇拉。……我为什么可怜他们？我以他们为荣。那才是俄国……这才是。……
-“请允许我向您介绍我的妻子。”男爵欠身说，连他的鞋尖都透着和气。
-男爵夫人是位宽大结实的夫人，胸口白净漂亮，胳膊白而有力。她面相家常而和善；我一眼看出她敬爱丈夫；她安详的微笑底下藏着一份颤巍巍的焦虑，唯恐他不痛快，她温和的眼睛泡在他嘉许的光里。不过我确信，我在身周感到的这份宁静和纪律，一半来自她的治家，一半才来自他的治军。
-
-===Original===
-
-She was a fortunate woman in that she had attained the ambition of her life﻿—to govern the household of a man whom she could both love and fear.
-Lawrence came in, and we went through high folding doors into the dining-room. This room had dark-blue wallpaper, electric lights heavily shaded, and soft heavy carpets. The table itself was flooded with light﻿—the rest of the room was dusk. I wondered as I looked about me why the Wilderlings had taken Lawrence as a paying guest. Before my visit I had imagined that they were poor, as so many of the better-class Russians were, but here were no signs of poverty. I decided that.
-Our dinner was good, and the wine was excellent. We talked, of course, politics, and the Baron was admirably frank.
-“I won’t disguise from you, M. Durward,” he said, “that some of us watch your English effort at winning the heart of this country with sympathy, but also, if I am not offending you, with some humour. I’m not speaking only of your propaganda efforts. You’ve got, I know, one or two literary gentlemen here﻿—a novelist, I think, and a professor and a journalist. Well, soon you’ll find them inefficient, and decide that you must have some commercial gentlemen, and then, disappointed with them, you’ll decide for the military﻿ ﻿… and still the great heart of Russia will remain untouched.”
-“Yes,” I said, “because your class are determined that the peasant shall remain uneducated, and until he is educated he will be unable to approach any of us.”
-“Quite so,” said the Baron smiling at me very cheerfully. “I perceive, M. Durward, that you are a democrat. So are we all, these days.﻿ ﻿… You look surprised, but I assure you that the good of the people in the interests of the people is the only thing for which any of us care. Only some of us know Russia pretty well, and we know that the Russian peasant is not ready for liberty, and if you were to give him liberty tonight you would plunge his country into the most desperate torture of anarchy and carnage known in history. A little more soup?﻿—we are offering you only a slight dinner.”
-“Yes, but, Baron,” I said, “would you tell me when it is intended that the Russian peasant shall begin his upward course towards light and learning? If that day is to be forever postponed?”
-“It will not be forever postponed,” said the Baron gently.
-
-===Chinese===
-
-她是位有福的女人：她达到了她毕生的抱负——执掌一个她既爱又怕的男人的家。
-劳伦斯到了，我们穿过高大的折门进了饭厅。这间屋子糊着深蓝墙纸，电灯罩着厚厚的灯罩，铺着柔软厚重的地毯。唯有餐桌浸在光里——屋子其余处是昏暗的。我环顾四周，心里纳闷维尔德林夫妇为什么收劳伦斯做包膳食宿的房客。来之前我想他们穷——上等俄国人多半如此——可这里毫无贫穷的迹象。
-晚饭很好，酒极好。我们谈的自然是政治，男爵坦率得令人佩服。
-“我不向您隐瞒，德沃德先生，”他说，“你们英国人努力赢取这个国家的人心，我们当中有人是怀着同情看的，不过——恕我冒犯——也带着几分好笑。我说的不只是你们的宣传。我知道，你们这儿有一两位文人——一位小说家，我想，还有一位教授、一位记者。很快你们就会发现他们不顶事，断定还得来几位商界先生；对他们失望之后，你们又会转向军人……可俄国这颗伟大的心，依旧岿然不动。”
-“是啊，”我说，“因为你们那个阶层打定了主意，农民必须继续无知；一天不受教育，他就一天亲近不了我们任何人。”
-“正是如此。”男爵喜滋滋地朝我笑，“我看得出，德沃德先生，您是位民主派。如今我们谁不是呢。……您面露惊讶，可我向您保证，为了人民利益的福祉，是我们人人唯一关心的东西。只不过我们中有些人相当了解俄国，我们知道俄国农民还没准备好自由；今晚你若把自由给他，你就会把他的国家推进史上最绝望的无政府和屠杀的酷刑。再来一点汤？——我们只略备了便饭。”
-“可是，男爵，”我说，“您能否告诉我，俄国农民哪一天才开始他向光明和学问的上升之路？如果那一天要永远推迟？”
-“不会永远推迟。”男爵温言说。
-
-===Original===
-
-“Let us finish the war, and education shall be given slowly, under wise direction, to every man, woman, and child in the country. Our Czar is the most liberal ruler in Europe﻿—and he knows what is good for his children.”
-“And Protopopoff and Stürmer?” I asked.
-“Protopopoff is a zealous, loyal liberal, but he has been made to see during these last months that Russia is not at this moment ready for freedom. Stürmer﻿—well, M. Stürmer is gone.”
-“So you, yourself, Baron,” I asked, “would oppose at this moment all reform?”
-“With every drop of blood in my body,” he answered, and his hand flat against the tablecloth quivered. “At this crisis admit one change and your dyke is burst, your land flooded. Every Russian is asked at this moment to believe in simple things﻿—his religion, his Czar, his country. Grant your reforms, and in a week every babbler in the country will be off his head, talking, screaming, fighting. The Germans will occupy Russia at their own good time, you will be beaten on the West and civilisation will be set back two hundred years. The only hope for Russia is unity, and for unity you must have discipline, and for discipline, in Russia at any rate, you must have an autocracy.”
-As he spoke the furniture, the grey walls, the heavy carpets, seemed to whisper an echo of his words: “Unity﻿ ﻿… Discipline﻿ ﻿… Discipline﻿ ﻿… Autocracy﻿ ﻿… Autocracy﻿ ﻿… Autocracy.﻿ ﻿…”
-“Then tell me, Baron,” I said, “if it isn’t an impertinent question, do you feel so secure in your position that you have no fears at all? Does such a crisis, as for instance Milyukoff’s protest last November, mean nothing? You know the discontent.﻿ ﻿… Is there no fear.﻿ ﻿… ?”
-“Fear!” He interrupted me, his voice swift and soft and triumphant. “M. Durward, are you so ignorant of Russia that you consider the outpourings of a few idealistic Intelligentzia, professors and teachers and poets, as important? What about the people, M. Durward? You ask any peasant in the Moscow Government, or little Russia, or the Ukraine whether he will remain loyal to his Little Father or no! Ask﻿—and the question you suggested to me will be answered.”
-“Then, you feel both secure and justified?” I said.
-“We feel both secure and justified,” he answered me, smiling.
-After that our conversation was personal and social. Lawrence was very quiet.
-
-===Chinese===
-
-“打完这场仗，教育将在贤明的指导之下，缓缓地给予这个国家的每一个男人、女人和孩子。我们的沙皇是全欧洲最开明的君主——他知道什么对他的孩子们好。”
-“那普罗托波波夫和施图尔默呢？”我问。
-“普罗托波波夫是位热忱、忠诚的自由派，只是这几个月他被人点醒：俄国此刻还没准备好自由。施图尔默嘛——这个，施图尔默先生已经去职了。”
-“那么您本人，男爵，”我问，“此刻也要反对一切改革了？”
-“用我身体里的每一滴血反对。”他答道，平贴在桌布上的手微微发抖。“这当口放进一个变革，你的堤就溃了，你的土地就淹了。此刻要求每个俄国人相信的是最简单的几样东西——他的宗教，他的沙皇，他的祖国。你一给改革，不出一个星期，全国每一个碎嘴子都要发昏，讲话的、尖叫的、打架的。德国人会挑个方便日子占领俄国，你们在西线吃败仗，文明倒退两百年。俄国唯一的希望是统一，要统一就得有纪律，而要有纪律——在俄国无论如何——就得有专制。”
-他说话时，家具、灰墙、厚地毯仿佛都在低声应和他的话：“统一……纪律……纪律……专制……专制……专制。……”
-“那么告诉我，男爵，”我说，“若不是个冒失的问题——您对您的地位这般有把握，竟没有一丝畏惧？诸如米留可夫去年十一月的抗议那样的危机，就毫无意义？您知道民怨。……就一点不怕……？”
-“怕！”他打断我，声音急促、轻柔而得意，“德沃德先生，您对俄国就这么无知，竟把几个理想主义知识界（Intelligentzia）的教授、教员、诗人的高谈阔论当回事？人民呢，德沃德先生？您去问问莫斯科省、小俄罗斯或乌克兰的任何一个农民，他还忠不忠于他的小父亲！去问吧——您向我提的问题自会有答案。”
-“那么，你们既安心，又理直气壮？”我说。
-“我们既安心，又理直气壮。”他微笑着回答我。
-此后我们的谈话就是私人闲话了。劳伦斯很安静。
-
-===Original===
-
-I observed that the Baroness had a motherly affection for him, that she saw that he had everything that he wanted, and that she gave him every now and then little friendly confidential smiles. As the meal proceeded, as I drank the most excellent wine and the warm austerity of my surroundings gathered ever more closely around me, I wondered whether after all my apprehensions and forebodings of the last weeks had not been the merest sick man’s cowardice. Surely if any kingdom in the world was secure, it was this official Russia. I could see it stretching through the space and silence of that vast land, its servants in every village, its paths and roads all leading back to the central citadel, its whispered orders flying through the air from district to district, its judgements, its rewards, its sins, its virtues, resting upon a basis of superstition and ignorance and apathy, the three sure friends of autocracy through history!
-And on the other side﻿—who? The Rat, Boris Grogoff, Markovitch. Yes, the Baron had reason for his confidence.﻿ ﻿… I thought for a moment of that figure that I had seen on Christmas Eve by the river﻿—the strong grave bearded peasant whose gaze had seemed to go so far beyond the bounds of my own vision. But no! Russia’s mystical peasant﻿—that was an old tale. Once, on the Front, when I had seen him facing the enemy with bare hands, I had, myself, believed it. Now I thought once more of the Rat﻿—*that* was the type whom I must now confront.
-I had a most agreeable evening. I do not know how long it had been since I had tasted luxury and comfort and the true fruits of civilisation. The Baron was a most admirable teller of stories, with a capital sense of humour. After dinner the Baroness left us for half an hour, and the Baron became very pleasantly Rabelaisian, speaking of his experiences in Paris and London, Vienna and Berlin so easily and with so ready a wit that the evening flew. The Baroness returned and, seeing that it was after eleven, I made my farewells. Lawrence said that he would walk with me down the quay before turning into bed. My host and hostess pressed me to come as often as possible. The Baron’s last words to me were:
-“Have no fears, M. Durward. There is much talk in this country, but we are a lazy people.”
-The “we” rang strangely in my ears.
-
-===Chinese===
-
-我注意到男爵夫人对他有一份慈母般的感情，事事看他什么都不缺，还不时朝他投去友好的、知心的微笑。饭一程一程下去，我喝着极好的酒，身周那温暖的森严越裹越紧，我不禁想：我这几个星期的忧虑和预感，会不会不过是一个病夫的怯懦？倘若世上真有哪个王国固若金汤，那准是这个官家俄国。我看见它铺展在那片广袤土地的空旷与寂静之上，每个村子都有它的仆役，条条路径都通回中央的城堡，口授的低令从一区飞到一区，它的判决、它的赏赐、它的罪、它的德，都安放在迷信、无知和麻木这三块基石上——历史上专制制度的三位铁杆朋友！
-而在另一边——是谁？老鼠，鲍里斯·格罗戈夫，马尔科维奇。是的，男爵的自信有他的道理。……我想起圣诞夜在河边见过的那个身影——那个健壮、端凝、蓄须的农民，他的目光仿佛远远越过我目力的边界。可是不！俄国神秘的农民——那是老掉牙的故事了。从前在前线，我亲眼见他赤手空拳面对敌人，我自己也信过。如今我又想起老鼠——那才是我如今必须面对的类型。
-我过了一个极痛快的晚上。不知有多少时候没尝过奢侈、舒适和文明的真正果实了。男爵讲故事的本事一流，幽默感绝佳。饭后男爵夫人退了半个钟头，男爵变得很惬意地拉伯雷起来，谈起他在巴黎、伦敦、维也纳、柏林的经历，那样从容，那样妙语如珠，晚上飞也似的过去了。男爵夫人回来，我看已过十一点，起身告辞。劳伦斯说睡前陪我沿堤岸走走。男女主人再三请我常来。男爵送我的最后一句话是：
-“不必担心，德沃德先生。这个国家空话很多，可我们是个懒惰的民族。”
-那声“我们”，在我耳朵里响得古怪。
-
-===Original===
-
-“He’s of course no more a Russian than you or I,” I said to Lawrence, as we started down the quay.
-“Oh yes, he is!” Lawrence said. “Quite genuine﻿—not a drop of German blood in spite of the name. But he’s a Prussian at heart﻿—a Prussian of the Prussians. By that I don’t mean in the least that he wants Germany to win the war. He doesn’t﻿—his interests are all here, and you mayn’t believe me, but I assure you he’s a Patriot. He loves Russia, and he wants what’s best for her﻿—and believes that to be Autocracy.”
-After that Lawrence shut up. He would not say another word. We walked for a long time in silence. The evening was most beautiful. A golden moon flung the snow into dazzling relief against the deep black of the palaces. Across the Neva the line of towers and minarets and chimneys ran like a huge fissure in the golden, light from sky to sky.
-“You said there was something you wanted to ask my advice about?”
-I broke the silence.
-He looked at me with his long slow considering stare. He mumbled something; then, with a sudden gesture, he gripped my arm, and his heavy body quivering with the urgency of his words he said:
-“It’s Vera Markovitch.﻿ ﻿… I’d give my body and soul and spirit for her happiness and safety.﻿ ﻿… God forgive me, I’d give my country and my honour.﻿ ﻿… I ache and long for her, so that I’m afraid for my sanity. I’ve never loved a woman, nor lusted for one, nor touched one in my whole life, Durward﻿—and now﻿ ﻿… and now﻿ ﻿… I’ve gone right in. I’ve spoken no word to anyone; but I couldn’t stand my own silence.﻿ ﻿… Durward, you’ve got to help me!”
-I walked on, seeing the golden light and the curving arc of snow and the little figures moving like dolls from light to shadow. Lawrence! I had never thought of him as an urgent lover; even now, although I could still feel his hand quivering on my arm, I could have laughed at the ludicrous incongruity of romance, and that stolid thickset figure. And at the same time I was afraid. Lawrence in love was no boy on the threshold of life like Bohun﻿ ﻿… here was no trivial passion. I realised even in that first astonished moment the trouble that might be in store for all of us.
-“Look here, Lawrence!” I said at last. “The first thing that you may as well realise is that it is hopeless. Vera Michailovna has confided in me a good deal lately, and she is devoted to her husband, thinks of nothing else.
-
-===Chinese===
-
-“他当然和你我一样，算不得俄国人。”我们沿堤岸走去时，我对劳伦斯说。
-“哦不，他是！”劳伦斯说，“地道得很——别看那姓氏，一滴德意志血也没有。可他骨子里是个普鲁士人——普鲁士人里的普鲁士人。这绝不是说他盼德国打赢。他不盼——他的利益全在这儿，你也许不信，可我向你保证，他是个爱国者。他爱俄国，想要俄国得到最好的——而他认为那最好的就是专制。”
-说完劳伦斯就闭了口，再不肯多说一个字。我们默默地走了很久。夜色美极了。金色的月亮把雪照得炫目，衬着宫殿深黑的墙身。涅瓦河对岸，塔楼、尖顶和烟囱连成一线，像天光之间一道巨大的裂隙。
-“你说有件事要请教我的意见？”
-我打破了沉默。
-他用他那悠长缓慢、掂量人的目光望着我。他咕哝了句什么；随后，一个突兀的手势，他一把攥住我的胳膊，他那沉重的身子因话语的急切而发抖：
-“是薇拉·马尔科维奇。……为了她的幸福和平安，我肯交出我的身、我的魂、我的灵。……上帝饶恕我，我肯交出我的祖国和我的名誉。……我渴望她，想她想得发疼，疼得我怕自己失掉理智。我这一辈子没爱过一个女人，没贪过一个女人，没碰过一个，德沃德——可如今……如今……我陷到底了。我对谁也没吐过一个字；可我受不住自己的沉默了。……德沃德，你得帮我！”
-我继续往前走，望着金色的光、雪的弧线，小小的人影像木偶一样从光里移进影里。劳伦斯！我从来没把他想成一个火烧火燎的情人；即使此刻，虽然还能觉出他的手在我臂上发抖，我仍可以笑出声来——浪漫，配上那敦实粗壮的身坯，多么不协调的滑稽。可同时我也怕。恋爱中的劳伦斯，不是博亨那种站在人生门槛上的男孩子……这可不是一段无足轻重的情热。就在那吃惊的头一刻，我已明白这会给我们所有人带来怎样的麻烦。
-“听我说，劳伦斯！”我终于开口，“头一件，你不妨先明白：没有指望。薇拉·米哈伊洛夫娜近来对我推心置腹，她一心在丈夫身上，别的什么都不想。
-
-===Original===
-
-She’s simple, naive, with all her sense and wisdom.﻿ ﻿…”
-“Hopeless!” he interrupted, and he gave a kind of grim chuckle of derision. “My dear Durward, what do you suppose I’m after?﻿ ﻿… rape and adultery and Markovitch after us with a pistol? I tell you﻿—” and here he spoke fiercely, as though he were challenging the whole icebound world around us﻿—“that I want nothing but her happiness, her safety, her comfort! Do you suppose that I’m such an ass as not to recognise the kind of thing that my loving her would lead to? I tell you I’m after nothing for myself, and that not because I’m a fine unselfish character, but simply because the thing’s too big to let anything into it but herself. She shall never know that I care twopence about her, but she’s got to be happy and she’s got to be safe.﻿ ﻿… Just now, she’s neither of those things, and that’s why I’ve spoken to you.﻿ ﻿… She’s unhappy and she’s afraid, and that’s got to change. I wouldn’t have spoken of this to you if I thought you’d be so shortsighted.﻿ ﻿…”
-“All right! All right!” I said testily. “You may be a kind of Galahad, Lawrence, outside all natural law. I don’t know, but you’ll forgive me if I go for a moment on my own experience﻿—and that experience is, that you can start on as highbrow an elevation as you like, but love doesn’t stand still, and the body’s the body, and tomorrow isn’t yesterday﻿—not by no means. Moreover, Markovitch is a Russian and a peculiar one at that. Finally, remember that I want Vera Michailovna to be happy quite as much as you do!”
-He was suddenly grave and almost boyish in his next words.
-“I know that﻿—you’re a decent chap, Durward﻿—I know it’s hard to believe me, but I just ask you to wait and test me. No one knows of this﻿—that I’d swear﻿—and no one shall; but what’s the matter with her, Durward, what’s she afraid of? That’s why I spoke to you. You know her, and I’ll throttle you here where we stand if you don’t tell me just what the trouble is. I don’t care for confidences or anything of the sort. You must break them all and tell me﻿—”
-His hand was on my arm again, his big ugly face, now grim and obstinate, close against mine.
-“I’ll tell you,” I said slowly, “all I know, which is almost nothing. The trouble is Semyonov, the doctor. Why or how I can’t say, although I’ve seen enough of him in the past to know the trouble he *can* be.
-
-===Chinese===
-
-她又单纯，又天真，尽管又明白事理又有智慧。……”
-“没有指望！”他打断我，发出一种狞笑似的嘲弄，“我亲爱的德沃德，你以为我图什么？……强奸、通奸，然后马尔科维奇提着手枪追我们？我告诉你——”说到这里他凶狠起来，仿佛向四周整个冰封的世界挑战，“我什么也不要，只要她幸福、平安、舒心！你以为我蠢到认不出我爱她会引出什么事？我告诉你，我自己一无所图，不是因为我品格多么高尚无私，只是因为这件事太大了，大得除了她本人，什么都容不下。她永远不会知道我在乎她一个铜板，可她必须幸福，必须平安。……眼下她两样都不是，所以我才来找你。……她不幸福，她在怕，这必须改变。我要是知道你目光这么短浅，就不对你提了。……”
-“行了！行了！”我不耐烦地说，“你或许是一位超乎自然法则之外的加拉哈德，劳伦斯。我不知道；不过原谅我，容我凭自己的经验说一句——我的经验是：你起点爱摆多高都可以，可爱情不会站着不动，肉体就是肉体，明天不是昨天——绝不是。再说，马尔科维奇是个俄国人，还是个特别的俄国人。最后，记住：薇拉·米哈伊洛夫娜的幸福，我要得不比你少！”
-他忽然郑重起来，下面的话几乎像个孩子。
-“这我知道——你是个好人，德沃德——我知道叫人信服难，我只请你等着，考验我。这件事没有人知道——这我可以起誓——也不许任何人知道；可她到底怎么了，德沃德，她在怕什么？我才是为这个找你。你了解她，你不把麻烦一五一十告诉我，我就地掐死你。我不管什么信托不信托。你必须把一切捅破，告诉我——”
-他的手又落在我胳膊上，他那张又大又丑的脸凑近我，又狠又倔。
-“我告诉你，”我慢慢地说，“我所知道的一切，其实少得很。麻烦在谢苗诺夫，那个医生。为什么、怎么一回事，我说不上，不过他从前的事我见得够多，知道他能掀起怎样的麻烦。”
-
-===Original===
-
-She’s afraid of him, and Markovitch is afraid of him. He likes playing on people’s nerves. He’s a bitter, disappointed man, who loved desperately once, as only real sensualists can﻿ ﻿… and now he’s in love with a ghost. That’s why real life maddens him.”
-“Semyonov!” Lawrence whispered the name.
-We had come to the end of the quay. My dear church with its round grey wall stood glistening in the moonlight, the shadows from the snow rippling up its sides, as though it lay under water. We stood and looked across the river.
-“I’ve always hated that fellow,” Lawrence said. “I’ve only seen him about twice, but I believe I hated him before I saw him.﻿ ﻿… All right, Durward, that’s what I wanted to know. Thank you. Good night.”
-And before I could speak he had gripped my hand, had turned back, and was walking swiftly away, across the golden-lighted quay.
-
-===Chinese===
-
-她怕他，马尔科维奇也怕他。他爱拨弄人的神经。他是个怨愤失意的人，从前不顾一切地爱过一回——只有真正的肉欲之徒才那样爱……如今他爱的是一个亡魂。所以现实生活叫他发疯。”
-“谢苗诺夫！”劳伦斯低声念这名字。
-我们走到了堤岸尽头。我那可爱的教堂，圆圆的灰墙在月光里莹莹发亮，雪的影子一层层漾上墙身，仿佛它卧在水底。我们站住，望着河对岸。
-“我一向恨那家伙，”劳伦斯说，“统共只见过他两回，可我相信未见他之前就恨了。……好吧，德沃德，我要知道的就是这个。谢谢。晚安。”
-我还没来得及开口，他已经攥住我的手，转身大步走了，穿过那洒满金光的堤岸。
-
-### XX / XX
-===Original===
-
-His greeting was most amiable. He was wearing a rather short fur coat that only reached to a little below his knees, and the fur of the coat was of a deep rich brown, so that his pale square yellow beard contrasted with this so abruptly as to seem false. His body was as ever thick and self-confident, and the round fur cap that he wore was cocked ever so slightly to one side. I did not want to see him, but I was caught. I fancied that he knew very well that I wanted to escape, and that now, for sheer perversity, he would see that I did not. Indeed, he caught my arm and drew me out of the Market. We passed into the dusky streets.
-“Now, Ivan Andreievitch,” he said, “this is very pleasant﻿ ﻿… very.﻿ ﻿… You elude me, you know, which is unkind with two so old acquaintances. Of course I know that you dislike me, and I don’t suppose that I have the highest opinion of *you*, but, nevertheless, we should be interested in one another. Our common experience.﻿ ﻿…” He broke off with a little shiver, and pulled his fur coat closer around him.
-I knew that all that I wanted was to break away. We had passed quickly on leaving the Market into some of the meanest streets of Petrograd. This was the Petrograd of Dostoevsky, the Petrograd of *Poor Folk* and *Crime and Punishment* and *The Despised and Rejected*.﻿ ﻿… Monstrous groups of flats towered above us, and in the gathering dusk the figures that slipped in and out of the doors were furtive shadows and ghosts. No one seemed to speak; you could see no faces under the spare pale-flamed lamps, only hear whispers and smell rotten stinks and feel the snow, foul and soiled under one’s feet.﻿ ﻿…
-“Look here, Semyonov,” I said, slipping from the control of his hand, “it’s just as you say. We don’t like one another, and we know one another well enough to say so. Neither you nor I wish to revive the past, and there’s nothing in the present that we have in common.”
-“Nothing!” He laughed. “What about my delightful nieces and their home circle? You were always one to shrink from the truth, Ivan Andreievitch. You fancy that you can sink into the bosom of a charming family and escape the disadvantages.﻿ ﻿… Not at all. There are always disadvantages in a Russian family. *I* am the disadvantage in this one.” He laughed again, and insisted on taking my arm once more.
-
-===Chinese===
-
-他的招呼极其和蔼。他穿着一件相当短的皮大衣，只到膝下一点，皮子是深浓的棕色，他那淡黄色的方胡子衬在上面，突兀得像假的。他的身子一如既往地敦实而自负，头上那顶圆皮帽微微歪向一边。我并不想见到他，却被逮了个正着。我恍惚觉得，他很清楚我想脱身，如今纯粹为了呕气，偏不让我走。果然，他挽住我的胳膊，把我拉出了市场。我们走进昏暗的街道。
-“呃，伊万·安德烈耶维奇，”他说，“这真是愉快极了……愉快极了。……你总躲着我，这可不该，咱们这么老的交情。我当然知道你不喜欢我，我想我对*你*的评价也高不到哪儿去，可是呢，咱们彼此该是彼此的趣事。咱们共同的那段经历。……”他打了个小小的寒噪，收住话头，把皮大衣裹紧了些。
-我心里只有一件事：脱身。出了市场我们便快步走进彼得格勒几条最寒碜的街。这是陀思妥耶夫斯基的彼得格勒，《穷人》《罪与罚》《被侮辱与被损害的》的彼得格勒。……怪模怪样的公寓楼群黑压压压在我们头顶，渐浓的暮色里，从门洞里溜进溜出的人影，是鬼祟的暗影和幽灵。似乎没有一个人说话；稀疏的惨白灯下你看不清一张脸，只听得见窃窃私语，闻得到腐烂的恶臭，感觉得到脚下又脏又污的雪。……
-“你听着，谢苗诺夫，”我从他手底下挣出胳膊，说，“正像你说的。咱们互相不喜欢，又熟到可以把话挑明。你我都不想重提过去，如今又毫无共通之处。”
-“毫无共通之处！”他笑了。“那我那两位可爱的外甥女和她们的家庭圈子算什么？你从来就是个不敢直面事实的人，伊万·安德烈耶维奇。你妄想钻进一个可爱家庭的怀抱，就能躲开它的坏处。……没门。俄国家庭里永远有坏处。这个家的坏处就是我。”他又笑了，执意重新挽住我的胳膊。
-
-===Original===
-
-“If you feel so strongly about me, Durward” (when he used my surname he always accented the second syllable very strongly) “all you have to do is to cut my niece Vera out of your visiting list. That, I imagine, is the last thing that you wish. Well, then﻿—”
-“Vera Michailovna is my friend,” I said hotly﻿—it was foolish of me to be so easily provoked, but I could not endure his sneering tone. “If you imply﻿—”
-“Nonsense,” he answered sharply, “I imply nothing. Do you suppose that I have been more than a month here without discovering the facts? It’s your English friend Lawrence who is in love with Vera﻿—and Vera with him.”
-“That is a lie!” I cried.
-He laughed. “You English,” he said, “are not so unobservant as you seem, but you hate facts. Vera and your friend Lawrence have been in love with one another since their first meeting, and my dear nephew-in-law Markovitch knows it.”
-“That’s impossible,” I cried. “He﻿—”
-“No,” Semyonov replied, “I was wrong. He does not know it﻿—he suspects. And my nephew-in-law in a state of suspicion is a delightful study.”
-By now we were in a narrow street, so dark that we stumbled at every step. We seemed to be quite alone.
-It was I who now caught his arm. “Semyonov!” I said, and my urgency stopped him so that he stood where he was. “Leave them alone! Leave them alone! They’ve done no harm to you, they can offer you nothing, they are not intelligent enough for you nor amusing enough. Even if it is true what you say it will pass﻿—Lawrence will go away. I will see that he does. Only leave them alone! For God’s sake, let them be!”
-His face was very close to mine, and, looking at it in the gathering dark, it was as though it were a face of glass behind which other faces passed and repassed. I cannot hope to give any idea of the strange mingling of regret, malice, pride, pain, scorn, and humour that those eyes showed. His red lips parted as though he would speak, for a moment he turned away from me and looked down the black tunnel of the street, then he walked forward again.
-“You are wrong, my friend,” he said, “if you imagine that there is no amusement for me in the study of my family. It *is* my family, you know. I have none other. Perhaps it has never occurred to you, Durward, that possibly I am a lonely man.”
-As he spoke I heard again the echo of that voice as it vanished into the darkness.﻿ ﻿… “No one?” and the answer: “No one.”
-
-===Chinese===
-
-“你既然对我嫌恶成这样，德沃德”（他叫我姓氏时，总把第二个音节咬得特别重）“那你只消把我外甥女薇拉从你的拜访名单上划掉就是。我料想，这是你最不愿做的事。那么——”
-“薇拉·米哈伊洛夫娜是我的朋友。”我激动地说——这么轻易就被激怒，实在愚蠢，可我受不了他那讥诮的腔调。“你要是暗指——”
-“胡说，”他尖刻地答，“我什么也不暗指。你以为我来了一个多月，会摸不清事实？是你那位英国朋友劳伦斯爱上了薇拉——薇拉也爱他。”
-“这是谎话！”我叫起来。
-他笑了。“你们英国人，”他说，“并非像看上去那么不长眼，只是你们恨事实。薇拉和你那位朋友劳伦斯，打头一回见面就相爱了，我那位亲爱的外甥女婿马尔科维奇是知道的。”
-“这不可能，”我喊道。“他——”
-“不，”谢苗诺夫答，“我说错了。他并不知道——他起疑。而我那位外甥女婿起疑时的样子，可是好看的把戏。”
-这时我们已走进一条窄街，黑得步步绊脚。四下里似乎只有我们两个。
-这回是我抓住了他的胳膊。“谢苗诺夫！”我喊道，我的急切竟使他站住了。“放过他们吧！放过他们吧！他们没害过你，他们给不了你什么，他们对你来说不够聪明，也不够有趣。就算你说的是真的，也会过去的——劳伦斯会走。我保证他会走。只求你放过他们！看在上帝份上，由他们去吧！”
-他的脸离我很近，在渐深的黑暗里望着它，它仿佛是一张玻璃脸，后面有别的脸孔来来去去。那双眼睛里悔恨、恶毒、骄傲、痛苦、轻蔑、谐谑奇异交织的样子，我没法形容出万分之一。他的红唇张开，像要说话，有一瞬他别过脸去，朝那条黑隧道似的街望了一眼，随后又朝前走了。
-“你错了，我的朋友，”他说，“你要是以为观察我这一家人对我来说没有乐趣。这*是*我的家，你要明白。我没有别的家。德沃德，也许你从没想过，我可能是个孤独的人。”
-他说着，我又听见那个消失在黑暗里的声音的回响。……“没有人？”回答是：“没有人。”
-
-===Original===
-
-﻿ ﻿…
-“Don’t imagine,” he continued, “that I am asking for your pity. That indeed would be humorous. I pity no one, and I despise the men who have it to bestow﻿ ﻿… but there are situations in life that are intolerable, Ivan Andreievitch, and any man who *is* a man will see that he escapes from such a thing. May I not find in the bosom of my family such an escape?” He laughed.
-“I know nothing about that,” I began hotly. “All I know is﻿—”
-But he went on as though he had not heard me.
-“Have you ever thought about death since you came away from the Front, Durward? It used to occupy your mind a good deal while you were there, I remember﻿—in a foolish, romantic, sentimental way of course. You’ll forgive my saying that your views of death were those of a secondhand novelist﻿—all the same I’ll do you the justice of acknowledging that you had studied it at first hand. You’re not a coward, you know.”
-I was struck most vividly with a sense of his uneasiness. During those other days uneasy was the very last thing that I ever would have said that he was﻿—even after his catastrophe his grip of his soul did not loosen. It was just that loosening that I felt now; he had less control of the beasts that dwelt beneath the ground of his house, and he could hear them snarl and whine, and could feel the floor quiver with the echo of their movements.
-I suddenly knew that I was afraid of him no longer.
-“Now, see, Alexei Petrovitch,” I said, “it isn’t death that we want to talk about now. It is a much simpler thing. It is, that you shouldn’t for your own amusement simply go in and spoil the lives of some of my friends for nothing at all except your own stupid pride. If that’s your plan I’m going to prevent it.”
-“Why, Ivan Andreievitch,” he cried, laughing, “this is a challenge.”
-“You can take it as what you please,” I answered gravely.
-“But, incorrigible sentimentalist,” he went on, “tell me﻿—are you, English and moralist and believer in a good and righteous God as you are, are you really going to encourage this abominable adultery, this open, ruthless wrecking of a good man’s home? You surprise me; this is a new light on your otherwise rather uninteresting character.”
-“Never mind my character,” I answered him; “all you’ve got to do is to leave Vera Michailovna alone. There’ll be no wrecking of homes, unless you are the wrecker.”
-He put his hand on my arm again.
-
-===Chinese===
-
-……“别以为，”他接着说，“我是在讨你的怜悯。那才真叫滑稽。我不怜悯任何人，也瞧不起有怜悯可施的人……可生活里有些境况是叫人受不了的，伊万·安德烈耶维奇，凡是真正*算得上*男子汉的，都会想法子逃开这种东西。难道我不可以在自家亲人的怀抱里找到这样一个逃处？”他笑了。
-“这个我不知道，”我激动地说。“我只知道——”
-可他径直说下去，仿佛没听见我。
-“你从前线回来以后，还想过死吗，德沃德？我记得你在前线时，死在你心里占的地方不小——当然，是以那种愚蠢的、罗曼蒂克的、多愁善感的方式。请原谅我直言：你对死亡的见解，是一个二流小说家的见解——不过话说回来，公道地讲，你毕竟亲身研究过它。你并不是懦夫，这你知道。”
-我极其鲜明地感到他的不安。从前那些日子里，“不安”二字怎么也轮不到他身上——即使大难之后，他对自己灵魂的钳制也从未松过。此刻我感到的，正是那钳制的松动；他对屋子地底下那群野兽的控制弱了，他听得见它们喍叫哀鸣，感觉得到地板随着它们的骚动而震颤。
-我突然明白，我不再怕他了。
-“你听着，阿列克谢·彼得罗维奇，”我说，“现在咱们要谈的不是死。是件简单得多的事。就是：你不该拿别人寻开心，不该单单为了你那愚蠢的骄傲，跑去毁掉我几个朋友的生活。你要打的是这个主意，我就要拦你。”
-“哎呀，伊万·安德烈耶维奇，”他笑着叫道，“这是下战书啊。”
-“你爱当什么当什么。”我正色答道。
-“可是，无可救药的感情主义者，”他接着说，“告诉我——你，一个英国人，一个道德家，一个信着良善公义之上帝的人，你当真要怂恿这可憎的通奸，这场对一个好人家庭明目张胆、冷酷无情的破坏？你叫我吃惊；这给你那本来相当无趣的人格添了一道新光。”
-“少管我的人格，”我回答他。“你只消别去纠缠薇拉·米哈伊洛夫娜。这个家毁不了——除非毁它的人是你。”
-他又把手搭上我的胳膊。
-
-===Original===
-
-“Listen, Durward,” he said, “I’ll tell you a little story. I’m a doctor you know, and many curious things occur within my province. Well, some years ago I knew a man who was very miserable and very proud. His pride resented that he should be miserable, and he was always suspecting that people saw his weakness, and as he despised human nature, and thought his companions fools and deserving of all that they got, and more, he couldn’t bear the thought that they should perceive that he allowed himself to be unhappy. He coveted death. If it meant extinction he could imagine nothing pleasanter than so restful an aloofness, quiet and apart and alone, whilst others hurried and scrambled and pursued the future.﻿ ﻿…
-“And if death did not mean extinction then he thought that he might snatch and secure for himself something which in life had eluded him. So he coveted death. But he was too proud to reach it by suicide. That seemed to him a contemptible and cowardly evasion, and such an easy solution would have denied the purpose of all his life. So he looked about him and discovered amongst his friends a man whose character he knew well, a man idealistic and foolish and romantic, like yourself, Ivan Andreievitch, only caring more for ideas, more impulsive and more reckless. He found this man and made him his friend. He played with him as a cat does with a mouse. He enjoyed life for about a year and then he was murdered.﻿ ﻿…”
-“Murdered!” I exclaimed.
-“Yes﻿—shot by his idealistic friend. I envy him that year. He must have experienced many breathless sensations. When the murderer was tried his only explanation was that he had been irritated and disappointed.
-“ ‘Disappointed of what?’ asked the judge.
-“ ‘Of everything in which he believed.﻿ ﻿…’ said the man.
-“It seemed a poor excuse for a murder; he is still, I have no doubt, in Siberia.
-“But I envy my friend. That was a delightful death to die.﻿ ﻿… Good night, Ivan Andreievitch.”
-He waved his hand at me and was gone. I was quite alone in the long black street, engulfed by the high, overhanging flats.
-
-===Chinese===
-
-“你听着，德沃德，”他说，“我给你讲个小故事。你知道，我是个医生，我这一行里有许多稀奇事。呃，若干年前我认识一个人，非常痛苦，又非常骄傲。他的骄傲见不得自己痛苦，他总疑心别人看穿了他的软弱；而他既然鄙夷人性，认定身边的人都是蠢货、吃多大亏都活该、还得再多吃些，那么一想到人家会看出他容许自己不快活，他就受不了。他觊觎死亡。倘若死就是寂灭，他想不出比这更惬意的超脱了——安静，离群，独自一人，任凭别人奔忙、争抢、追赶前程。……
-“倘若死不意味着寂灭，那么他想，他或许能抢到、抓牢一件生前总也抓不着的东西。于是他觊觎死亡。但他骄傲得不屑于自杀。在他看来那是下贱懦弱的逃避，那样轻巧的解脱，会否定他一生的宗旨。于是他四下寻找，在朋友当中发现了一个他知根知底的人——一个理想主义、愚蠢、罗曼蒂克的人，就像你，伊万·安德烈耶维奇，只是更看重理念，更冲动，更不管不顾。他找到这个人，同他做了朋友。他拿他耍弄，像猫耍老鼠。他痛痛快快活了一年，然后他被谋杀了。……”
-“谋杀！”我失声道。
-“是啊——被他那位理想主义的朋友开枪打死的。我羡慕他那一年。他一定尝过许多叫人屏息的滋味。凶手受审时，唯一的解释是说他被惹恼了，失望了。
-“「对什么失望？」法官问。
-“「对他信的一切。……”那人说。
-“作为杀人的理由，这借口未免可怜；毫无疑问，他如今还在西伯利亚。
-“可我羡慕我那位朋友。那样一种死法，死得漂亮。……晚安，伊万·安德烈耶维奇。”
-他向我挥挥手，走了。长街上只剩我一个，被两边高高探出的公寓楼吞没了。
-
-### XXI / 二十一
-===Original===
-
-Late on the afternoon of Nina’s birthday, when I was on the point of setting out for the English Prospect, the Rat appeared. I had not seen him for several weeks; but there he was, stepping suddenly out of the shadows of my room, dirty and disreputable and cheerful. He had been, I perceived, drinking furniture polish.
-“Good evening, *barin*.”
-“Good evening,” I said sternly. “I told you not to come here when you were drunk.”
-“I’m not drunk,” he said, offended, “only a little. It’s not much that you can get these days. I want some money, *barin*.”
-“I’ve none for you,” I answered.
-“It’s only a little﻿—God knows that I wouldn’t ask you for much, but I’m going to be very busy these next days, and it’s work that won’t bring pay quickly. There’ll be pay later, and then I will return it to you.”
-“There’s nothing for you tonight,” I said.
-He laughed. “You’re a fine man, *barin*. A foreigner is fine﻿—that’s where the poor Russian is unhappy. I love you, *barin*, and I will look after you, and if, as you say, there isn’t any money here, one must pray to God and he will show one the way.”
-“What’s this work you’re going to do?” I asked him.
-“There’s going to be trouble the other side of the river in a day or two,” he answered, “and I’m going to help.”
-“Help what?” I asked.
-“Help the trouble,” he answered, smiling.
-“Behave like a blackguard, in fact.”
-“Ah, blackguard, *barin*!” he protested, using a Russian word that is worse than blackguard. “Why these names?﻿ ﻿… I’m not a good man, God have mercy on my soul, but then I pretend nothing. I am what you see.﻿ ﻿… If there’s going to be trouble in the town I may as well be there. Why not I as well as another? And it is to your advantage, *barin*, that I should be.”
-“Why to my advantage?” I asked him.
-“Because I am your friend, and we’ll protect you,” he answered.
-“I wouldn’t trust you a yard,” I told him.
-“Well, perhaps you’re right,” he said. “We are as God made us﻿—I am no better than the rest.”
-“No, indeed you’re not,” I answered him. “Why do you think there’ll be trouble?”
-“I know.﻿ ﻿… Perhaps a lot of trouble, perhaps only a little. But it will be a fine time for those of us who have nothing to lose.﻿ ﻿… So you have no money for me?”
-“Nothing.”
-“A mere rouble or so?”
-“Nothing.”
-“Well, I must be off.﻿ ﻿… I am your friend. Don’t forget,” and he was gone.
-
-===Chinese===
-
-尼娜生日那天傍晚，我正要动身去英国大道，老鼠来了。我好几个星期没见他了；可他就在那儿，突然从我房间的暗处跨出来，邋過，寒磣，乐呵呵。我瞧出他喝的是家具上光蜡。
-“晚上好，老爷（barin）。”
-“晚上好。”我板着脸说，“我说过，喝醉了不许上这儿来。”
-“我没醉，”他受了委屈似的说，“就一点点。如今也弄不着多的。我要点钱，老爷。”
-“没你的份。”我回答。
-“就一点儿——天知道我不会多要您的，可这几天我要大忙了，那活儿钱回得慢。往后有进项，我再还您。”
-“今晚什么也没有。”我说。
-他笑了。“您是位好老爷。外国人好——可怜的俄国人就苦在这儿。我爱您，老爷，我会照应您的；既然您说这儿一个钱也没有，那就只好求上帝指条路了。”
-“你要去干什么活？”我问他。
-“一两天后河对岸要出事，”他答道，“我去帮忙。”
-“帮忙干什么？”我问。
-“帮那个事。”他笑着答。
-“说白了，去当无赖。”
-“哎，无赖，老爷！”他抗议道，用了一个俄语词，比无赖难听得多的词，“干吗这么骂人？……我不是好人，上帝可怜我的灵魂，可我从不装假。我就是您看见的这副样子。……城里要出事，我不去凑凑热闹？凭什么别人去得我去不得？再说，我在场对您有利，老爷。”
-“为什么对我有利？”
-“因为我是您的朋友，我们会保护您。”他答。
-“你呀，一寸都不能信。”我对他说。
-“嗯，兴许您说得对，”他说，“上帝造我们什么样就是什么样——我不比别人强。”
-“是，你是不比谁强。”我答他，“你凭什么觉得要出事？”
-“我知道。……兴许是大事，兴许是小事。可对我们这些没什么可输的人来说，是好时候。……这么说，没钱给我？”
-“没有。”
-“一卢布上下也不行？”
-“没有。”
-“好吧，我该走了。……我是您朋友。别忘了。”人已经没了。
-
-===Original===
-
-It had been arranged that Nina and Vera, Lawrence and Bohun and I should meet outside the Giniselli at five minutes to eight. I left my little silver box at the flat, paid some other calls, and just as eight o’clock was striking arrived outside the Giniselli. This is Petrograd’s apology for a music-hall﻿—in other words, it is nothing but the good old-fashioned circus.
-Then, again, it is not quite the circus of one’s English youth, because it has a very distinct Russian atmosphere of its own. The point really is the enthusiasm of the audience, because it is an enthusiasm that in these sophisticated, twentieth-century days is simply not to be found in any other country in Europe. I am an old-fashioned man and, quite frankly, I adore a circus; and when I can find one with the right sawdust smell, the right clown, and the right enthusiasm, I am happy. The smart night is a Saturday, and then, if you go, you will see, in the little horseboxes close to the arena, beautiful women in jewellery and powder, and young officers, and fat merchants in priceless *shubas*. But tonight was not a Saturday, and therefore the audience was very democratic, screaming catcalls from the misty distances of the gallery, and showering sunflower seeds upon the heads of the bourgeoisie, who were, for the most part, of the smaller shopkeeper kind.
-Nina, tonight, was looking very pretty and excited. She was wearing a white silk dress with blue bows, and all her hair was piled on the top of her head in imitation of Vera﻿—but this only had the effect of making her seem incredibly young and naive, as though she had put her hair up just for the evening because there was to be a party. It was explained that Markovitch was working but would be present at supper. Vera was quiet, but looked happier, I thought, than I had seen her for a long time. Bohun was looking after her, and Lawrence was with Nina. I sat behind the four of them, in the back of the little box, like a presiding Benevolence.
-Mostly I thought of how lovely Vera was tonight, and why it was, too, that more people did not care for her. I knew that she was not popular, that she was considered proud and reserved and cold. As she sat there now, motionless, her hands on her lap, her whole being seemed to me to radiate goodness and gentleness and a loving heart.
-
-===Chinese===
-
-讲好了尼娜和薇拉、劳伦斯、博亨和我在八点差五分于吉尼塞利门口碰头。我把小银烟盒落在公寓里，又拜了两处客，八点整敲响时到了吉尼塞利门外。这是彼得格勒对音乐厅的交代——说白了，它就是那座老式的好马戏团。
-不过它也不完全是英国人少年时代的那个马戏团，因为它自有一种非常鲜明的俄国气。要害其实在观众的热狂，因为这份热狂，在这世故的二十世纪，欧洲任何别国都寻不见了。我是个老派人，坦白说，我爱马戏爱得要命；只要锯末味儿对、小丑对、热狂也对，我就幸福。排场的夜场是星期六，那时你去，会看见场边小包厢里，珠光宝气的漂亮女人、年轻军官，还有裹着贵重皮大衣的胖商人。可今晚不是星期六，观众因此非常平民，从雾蒙蒙的顶层楼座远远发出嘘声尖啸，把葵花籽雨点般撒到资产阶级头上——资产阶级大体是小铺主一流。
-尼娜今晚很好看，很兴奋。她穿一件级蓝蝴蝶结的白绸裙，头发全盘上头顶，学薇拉的样子——可这一学只落得她显得出奇地年轻、天真，仿佛只因晚上有聚会，才专为这一晚把头发盘起来的。有人解释说，马尔科维奇在做事，宵夜时才到。薇拉安静，可气色，我觉得，比许久以来见过的都好。博亨照应着她，劳伦斯陪着尼娜。我坐在他们四个身后，包厢后头，像一尊主事的善神。
-我多半在想薇拉今晚多么可爱，也想为什么喜欢她的人不多。我知道她不受欢迎，人家说她傲、说她矜持、说她冷。此刻她坐在那儿，一动不动，手搁在膝上，她的整个存在在我看来都在放射善良、温柔和一颗爱心。
-
-===Original===
-
-I knew that she could be impatient with stupid people, and irritated by sentimentality, and infuriated by meanness and cruelty, but the whole size and grandeur of her nobility seemed to me to shine all about her and set her apart from the rest of human beings. She was not a woman whom I ever could have loved﻿—she had not the weaknesses and naiveties and appealing helplessness that drew love from one’s heart. Nor could I have ever dared to face the depth and splendour of the passion that there was in her﻿—I was not built on that heroic scale. God forgive me if, as I watched them, I felt a sudden glow of almost eager triumph at the thought of Lawrence as her lover! I checked it. My heart was suddenly heavy.
-Such a development could only mean tragedy, and I knew it. I had even sworn to Semyonov that I would prevent it. I looked at them and felt my helpless weakness. Who was I to prevent anything? And who was there now, in the whole world, who would be guided by my opinion? They might have me as a confidant because they trusted me, but after that﻿ ﻿… no, I had no illusions. I was pushed off the edge of the world, hanging on still with one quivering hand﻿—soon my grip would loosen﻿—and, God help me, I did not want to go.
-Nina turned back to me and, with a little excited clap of her hands, drew my attention to the gallant Madame Gineselli, who, although by no means a chicken, arrayed in silver tights and a large black picture-hat, stood on one foot on the back of her white horse and bowed to the already hysterical gallery. Mr. Gineselli cracked his whip, and the white horse ambled along and the sawdust flew up into our eyes, and Madame bent her knees first in and then out, and the bourgeoisie clapped their hands and the gallery shouted “*Brava.*” Gineselli cracked his whip and there was the clown “Jackomeno, beloved of his Russian public,” as it was put on the programme; and indeed so he seemed to be, for he was greeted with roars of applause. There was nothing very especially Russian about him, however, and when he had taken his coat off and brushed a place on which to put it and then flung it on the ground and stamped on it, I felt quite at home with him and ready for anything.
-He called up one of the attendants and asked him whether he had ever played the guitar.
-
-===Chinese===
-
-我知道她对蠢人会不耐烦，见矫情会着恼，遇小气残忍会大怒，可她那高贵的气度和规模，在我看来灿然四照，把她从其余的人类里分别出来。她不是我可能爱上的那种女人——她没有那些能把爱从人心里勾出来的弱点、天真和动人的无助。她内心的激情有那样的深度和壮丽，我也永远不敢直面——我不是照那个英雄尺度造的。上帝饶恕我：望着他们两个时，一想到劳伦斯做她的情人，我竟掠过一阵近乎热切的得意！我按住了它。我的心忽然沉了。
-这样的发展只能是悲剧，这我知道。我甚至对谢苗诺夫起过誓，要阻止它。我望着他们，感到自己无用的软弱。我算老几，阻止得了什么？如今普天之下，又有谁还听我的主意？他们信我，拿我当知心人，也就到此为止……不，我不存幻想。我已被推下世界的边缘，一只手还打着颤扒着——很快就要扒不住了——上帝帮我，我还不想走。
-尼娜回头，兴奋地拍了拍手，把我的注意引向英姿玦玦的吉尼塞利夫人——她绝说不上年轻了，却裹着银色紧身衣、戴一顶黑色阔边帽，单脚立在她那白马背上，向已经沸腾的楼座鞠躬。吉尼塞利先生鞭子一响，白马溜蹄前行，锯末飞进我们眼睛，夫人的膝盖先向内一屈、再向外一展，资产阶级鼓掌，楼座喊“Brava”。吉尼塞利又一声鞭响，小丑上场了——“亚科梅诺，俄国观众的宠儿”，节目单上这么写；看来的确是，他一露面便是吼成一片的喝彩。不过他身上实在没有什么特别俄国的地方，等他脱下外衣、掸一掸放衣裳的地方、把外衣往地上一摔再踏上一只脚，我就觉得同他宾至如归，什么也都准备好了。
-他唤来一个服务员，问他会不会弹吉他。
-
-===Original===
-
-I don’t know what it was that the attendant answered, because something else suddenly transfixed my attention﻿—the vision of Nina’s little white-gloved hand resting on Lawrence’s broad knee. I saw at once, as though she had told me, that she had committed herself to a most desperate venture. I could fancy the resolution that she had summoned to take the step, the way that now her heart would be furiously beating, and the excited chatter with which she would try to cover up her action. Vera and Bohun could not, from where they were sitting, see what she had done; Lawrence did not move, his back was set like a rock; he stared steadfastly at the arena. Nina never ceased talking, her ribbons fluttering and her other hand gesticulating.
-I could not take my eyes from that little white hand. I should have been, I suppose, ashamed of her, indignant for her, but I could only feel that she was, poor child, in for the most desperate rebuff. I could see from where I sat her cheek, hot and crimson, and her shrill voice never stopped.
-The interval arrived, to my intense relief, and we all went out into the dark passage that smelt of sawdust and horses. Almost at once Nina detached me from the others and walked off with me towards the lighted hall.
-“You saw,” she said.
-“Saw what?” I asked.
-“Saw what I was doing.”
-I felt that she was quivering all over, and she looked so ridiculously young, with her trembling lip and blue hat on one side and burning cheeks, that I felt that I wanted to take her into my arms and kiss and pet her.
-“I saw that you had your hand on his knee,” I said. “That was silly of you, Nina.”
-“Why shouldn’t I?” she answered furiously. “Why shouldn’t I enjoy life like everyone else? Why should Vera have everything?”
-“Vera!” I cried. “What has it to do with Vera?”
-She didn’t answer my question. She put her hand on my arm, pressing close up to me as though she wanted my protection.
-“Durdles, I want him for my friend. I do﻿—I do. When I look at him and think of Boris and the others I don’t want to speak to any one of them again. I only want him for my friend. I’m getting old now, and they can’t treat me as a child any longer. I’ll show them. I know what I’ll do if I can’t have the friends I want and if Vera is always managing me﻿—I’ll go off to Boris.”
-“My dear Nina,” I said, “you mustn’t do that. You don’t care for him.”
-
-===Chinese===
-
-服务员答了什么我没听见，因为另一件事忽然攥住了我——尼娜那只戴白手套的小手，正搁在劳伦斯宽阔的膝盖上。我立刻明白了，就像她亲口告诉我一样：她把自己交给了一桩最不顾死活的冒险。我猜想得出她下这个决心攒了多大的决断，此刻她的心准在狂跳，她又用怎样兴奋的絮叨去掩护这个动作。薇拉和博亨从他们的座位上看不见她干的事；劳伦斯一动不动，背挺得像块岩石；他目不转睛地盯着场子。尼娜的话没停过，缎带飘着，另一只手比划着。
-我的眼睛离不开那只小手。照理我该为她羞，替她愤，可我只觉得她，可怜的孩子，眼看要挨最狠的一记回绝。从我坐的地方看得见她的脸蛋，烧得通红，尖利的嗓门一直没停。
-中场休息到了，我大大松了口气，大家都出去，走进那满是锯末和马味的黑暗过道。尼娜几乎立刻把我从人堆里拉出来，同我一起朝亮着灯的门厅走。
-“你看见了。”她说。
-“看见什么？”我问。
-“看见我在做什么。”
-我觉得她浑身发抖，她那副模样年轻得可笑——嘴唇哆嗦，歪戴一顶蓝帽子，两颊烧着——我真想把她搂进怀里又亲又疼。
-“我看见你的手放在他膝盖上。”我说，“你真傻，尼娜。”
-“我凭什么不？”她勃然大怒，“凭什么别人能享受生活我不能？凭什么薇拉什么都占？”
-“薇拉！”我喊，“这跟薇拉有什么相干？”
-她不答。她把手搭在我胳膊上，紧紧贴着我，像是要我的保护。
-“迪尔多斯，我要他做我的朋友。真的——真的。我一望见他，再想想鲍里斯和那帮人，我一个都不想理了。我只要他做我的朋友。我如今长大了，他们不能再拿我当小孩。我要让他们看看。我知道我要是交不上我要的朋友，薇拉又老是这样管着我——我就投鲍里斯去。”
-“我亲爱的尼娜，”我说，“可不能那样。你不喜欢他。”
-
-===Original===
-
-“No, I know I don’t﻿—but I will go if everybody thinks me a baby. And Durdles﻿—Durdles, please﻿—make him like me﻿—your Mr. Lawrence.”
-She said his name with the funniest little accent.
-“Nina, dear,” I said, “will you take a little piece of advice from me?”
-“What is it?” she asked doubtfully.
-“Well, this.﻿ ﻿… Don’t you make any move yourself. Just wait and you’ll see he’ll like you. You’ll make him shy if you﻿—”
-But she interrupted me furiously in one of her famous tempers.
-“Oh, you Englishmen with your shyness and your waiting and your coldness! I hate you all, and I wish we were fighting with the Germans against you. Yes, I do﻿—and I hope the Germans win. You never have any blood. You’re all cold as ice.﻿ ﻿… And what do you mean spying on me? Yes, you were﻿—sitting behind and spying! You’re always finding out what we’re doing, and putting it all down in a book. I hate you, and I won’t ever ask your advice again.”
-She rushed off, and I was following her when the bell rang for the beginning of the second part. We all went in, Nina chattering and laughing with Bohun just as though she had never been in a temper in her life.
-Then a dreadful thing happened. We arrived at the box, and Vera, Bohun, and Nina sat in the seats they had occupied before. I waited for Lawrence to sit down, but he turned round to me.
-“I say, Durward﻿—you sit next to Nina Michailovna this time. She’ll be bored having me all the while.”
-“No, no!” I began to protest, but Nina, her voice shaking, cried:
-“Yes, Durdles, you sit down next to me﻿—please.”
-I don’t think that Lawrence perceived anything. He said very cheerfully, “That’s right﻿—and I’ll sit behind and see that you all behave.”
-I sat down and the second part began. The second part was wrestling. The bell rang, the curtains parted, and instead of the splendid horses and dogs there appeared a procession of some of the most obese and monstrous types of humanity. Almost naked, they wandered round the arena, mountains of flesh glistening in the electric light. A little man, all puffed up like a poulter pigeon, then advanced into the middle of the arena, and was greeted with wild applause from the gallery. To this he bowed and then announced in a terrific voice, “Gentlemen, you are about to see some of the most magnificent wrestling in the world. Allow me to introduce to you the combatants.”
-
-===Chinese===
-
-“是，我知道我不喜欢——可要是人人都拿我当娃娃，我就去。还有迪尔多斯——迪尔多斯，求求你——叫他喜欢我——你的那位劳伦斯先生。”
-她说他名字时的那点小口音，有趣极了。
-“尼娜，亲爱的，”我说，“肯不肯听我一句小小的劝？”
-“什么劝？”她将信将疑地问。
-“是这样。……你先什么动作也别做。只管等，你会看到他会喜欢你的。你要是一抢先，他倒害臊——”
-可她勃然大怒，发起她那种有名的脾气，把我打断了。
-“哦，你们英国人，就知道害臊、干等、冷淡！我恨你们所有人，真盼我们跟德国人一伙打你们。真的，我就盼德国人赢。你们一点儿血性都没有。个个冷得像冰。……还有，你凭什么监视我？对，你就是——坐在后头监视！你们老打听我们干什么，还一笔一笔记在小本子上。我恨你，再不问你的主意了。”
-她冲走了，我正要跟上去，下半场的铃响了。大家进去了，尼娜同博亨有说有笑，仿佛她这辈子没发过脾气。
-随后出了一件糟心的事。我们到了包厢，薇拉、博亨和尼娜都坐回原位。我等着劳伦斯坐下，他却朝我转过身来。
-“我说，德沃德——这回你坐尼娜·米哈伊洛夫娜旁边吧。老挨着我，她该闷了。”
-“别，别！”我正要推辞，尼娜却声音发抖地喊：
-“来，迪尔多斯，你坐我旁边——求你了。”
-我看劳伦斯什么也没觉出来。他高高兴兴地说：“这就对了——我坐后头，看着你们都规规矩矩。”
-我坐下，下半场开始了。下半场是摔跤。铃响，幕分，出现在眼前的不是骏马和狗，而是一队最臃肿、最庞大的类型的人。他们近乎赤裸，绕场缓行，一座座肉山在电灯下油光发亮。一个小个子男人，胸脯鼓得像只球胸鸽，随后走到场子中央，迎来楼座狂热的欢呼。他四下鞠躬，然后用洪钟般的嗓音宣布：“先生们，诸位即将目睹举世无双的精彩角力。请允许我向诸位介绍角力士。”
-
-===Original===
-
-He then shouted out the names: “Ivan Strogoff of Kiev﻿—Paul Rosing of Odessa﻿—Jacob Smyerioff of Petrograd﻿—John Meriss from Africa (this the most hideous of negroes)﻿—Karl Tubiloff of Helsingfors.﻿ ﻿…” and so on. The gentlemen named smirked and bowed. They all marched off, and then, in a moment, one couple returned, shook hands, and, under the breathless attention of the whole house, began to wrestle.
-They did not, however, command my attention. I could think of nothing but the little crushed figure next to me. I stole a look at her and saw that a large tear was hanging on one eyelash ready to fall. I looked hurriedly away. Poor child! And her birthday! I cursed Lawrence for his clumsiness. What did it matter if she had put her hand on his knee? He ought to have taken it and patted it. But it was more than likely, as I knew very well, that he had never even noticed her action. He was marvellously unaware of all kinds of things, and it was only too possible that Nina scarcely existed for him. I longed to comfort her, and I did then a foolish thing. I put out my hand and let it rest for a moment on her dress.
-Instantly she moved away with a sharp little gesture.
-Five minutes later I heard a little whisper: “Durdles, it’s so hot here﻿—and I hate these naked men. Shall we go? Ask Vera﻿—”
-The first bout had just come to an end. The little man with the swelling chest was alone, strutting up and down, and answering questions hurled at him from the gallery.
-“Uncle Vanya, where’s Michael of Odessa?”
-“Ah, he’s a soldier in the army now.”
-“Uncle Vanya﻿ ﻿… Uncle Vanya﻿ ﻿… Uncle Vanya﻿ ﻿…”
-“Well, well, what is it?”
-“Why isn’t Chornaya Maska wrestling tonight?”
-“Ah, he’s busy.”
-“What’s he busy with?”
-“Never mind, he’s busy.”
-“What’s he busy with?﻿ ﻿… Uncle Vanya﻿ ﻿… Uncle Vanya﻿ ﻿…”
-“*Shto?*”
-“Isn’t it true that Michael’s dead now?”
-“So they say.”
-“Is it true?”
-“Uncle Vanya﻿ ﻿… Uncle Vanya.﻿ ﻿…”
-The message had passed along that Nina was tired and wanted to go. We all moved out through the passage and into the cold fresh air.
-“It was quite time,” said Vera. “I was going to suggest it myself.”
-“I hope you liked it,” said Lawrence politely to Nina.
-“No, I hated it,” she answered furiously, and turned her back on him.
-It could not be said that the birthday party was promising very well.
-
-===Chinese===
-
-接着他高唱起名字：“基辅的伊万·斯特罗戈夫——敖德萨的保罗·罗辛——彼得格勒的雅各布·斯梅里奥夫——来自非洲的约翰·梅里斯（这是个最丑的黑人）——赫尔辛福斯的卡尔·图比洛夫。……”等等。点到名的先生们得意地鞠躬。他们列队退场，片刻后一对回转上来，握了握手，在全场的屏息之下，扭作一团。
-可他们拴不住我的注意。我心里只剩身旁那个小小的、受了挫的身影。我偷眼看她，看见一滴大泪珠挂在一根睫毛上，眼看要落。我赶紧把目光移开。可怜的孩子！还是她的生日！我心里咒劳伦斯笨手笨脚。她把手放他膝盖上又怎么了？他该握住它拍一拍才是。可十有八九——这我很清楚——他根本没留意她的动作。他对各种各样的事出奇地浑然不觉，尼娜在他眼里八成根本不存在。我想安慰她，还干了件蠢事：伸出手去，在她裙子上轻轻搭了一下。
-她立刻一个尖锐的小动作躲开了。
-五分钟后我听见一句耳语：“迪尔多斯，这儿真热——这些光身子男人我讨厌。咱们走吧？去问问薇拉——”
-第一局刚完。那位胸脯鼓胀的小个子独个儿在场子里踱来踱去，回应楼座抛下来的问题。
-“万尼亚大叔，敖德萨的米哈伊尔呢？”
-“嗐，他当兵去了。”
-“万尼亚大叔……万尼亚大叔……万尼亚大叔……”
-“哎，哎，什么事？”
-“黑面具怎么今晚不上场？”
-“嗐，他有事。”
-“什么事？”
-“别管了，他有事。”
-“什么事嘛？……万尼亚大叔……万尼亚大叔……”
-“Shto？”
-“米哈伊尔是不是死了？”
-“都这么说。”
-“是真的吗？”
-“万尼亚大叔……万尼亚大叔。……”
-尼娜累了想回去的话传过去了。我们鱼贯穿过过道，走进清冽的夜气里。
-“也该走了，”薇拉说，“我正想提议呢。”
-“希望你喜欢今晚。”劳伦斯客气地对尼娜说。
-“不，讨厌死了。”她狠狠地答，掉过背去给他一个后脑勺。
-没法说，这个生日聚会开局有多吉利。
-
-### XXII / XXII
-===Original===
-
-And yet for the first half-hour it really seemed that it would “go” very well indeed. It had been agreed that it was to be absolutely a “family” party, and Uncle Ivan, Semyonov, and Boris Grogoff were the only additions to our number. Markovitch was there of course, and I saw at once that he was eager to be agreeable and to be the best possible host. As I had often noticed before, there was something pathetic about Markovitch when he wished to be agreeable. He had neither the figure nor the presence with which to be fascinating, and he did not know in the least how to bring out his best points.
-Especially when he tried, as he was sometimes ill-advised enough to do, to flirt with young girls, he was a dismal failure. He was intended, by nature, to be mysterious and malevolent, and had he only had a malevolent spirit there would have been no tragedy﻿—but in the confused welter that he called his soul, malevolence was the least of the elements, and other things﻿—love, sympathy, twisted self-pity, ambition, courage, and cowardice﻿—drowned it. He was on his best behaviour tonight, and over the points of his high white collar his peaked, ugly, anxious face peered, appealing to the Fates for generosity.
-But the Fates despise those who appeal.
-I very soon saw that he was on excellent terms with Semyonov, and this could only be, I was sure, because Semyonov had been flattering him. Very soon I learnt the truth. I was standing near the table, watching the company, when I found Markovitch at my side.
-“Very glad you’ve come, Ivan Andreievitch,” he said. “I’ve been meaning to come and see you, only I’ve been too busy.”
-“How’s the ink getting along?” I asked him.
-“Oh, the ink!” He brushed my words scornfully aside. “No, that’s nothing. We must postpone that to a more propitious time. Meanwhile﻿—meanwhile, Ivan Andreievitch, I’ve hit it at last!”
-“What is it this time?” I asked.
-He could hardly speak for his excitement. “It’s wood﻿—the bark﻿—the bark of the tree, you know﻿—a new kind of fibre for cloth. If I hadn’t got to look after these people here, I’d take you and show you now. You’re a clever fellow﻿—you’d understand at once. I’ve been showing it to Alexei” (he nodded in the direction of Semyonov), “and he entirely agrees with me that there’s every kind of possibility in it.
-
-===Chinese===
-
-可是头半个钟头，这聚会看上去真要顺顺当当了。大家讲好了，这回彻头彻尾是“家宴”，添的客只有伊万舅舅、谢苗诺夫和鲍里斯·格罗戈夫三个。
-马尔科维奇自然在场，我一眼就看出，他一心想讨人喜欢，想做个再好不过的主人。我从前就常注意到，马尔科维奇想讨人喜欢的时候，总有点叫人心酸。他既没有迷人的身段，也没有迷人的风度，又全然不懂怎样把自己的长处亮出来。尤其是他有时不知轻重，竟去同年轻姑娘调笑，那更是一败涂地。他天生就该做个神秘而狠毒的人，倘若他真有一副狠毒的心肠，倒也不会有悲剧——可在他称作灵魂的那锅乱粥里，狠毒是最少的一样，别的东西——爱、怜惘、拧巴的自怜、野心、勇气、怯懦——把它淹没了。今晚他行的是最好的礼数，高高的白硬领上头，探出他那张尖削、丑陋、惶惶不安的脸，向命运女神乞求宽仁。
-可命运女神最看不起乞求的人。
-我很快看出他同谢苗诺夫处得极好，我敢肯定，这只能是谢苗诺夫奉承出来的。没多久我就知道了底细。我正站在桌旁望着众人，发觉马尔科维奇到了我身边。
-“你能来我真高兴，伊万·安德烈耶维奇，”他说。“我一直想去看你，只是太忙了。”
-“墨水的事怎么样了？”我问他。
-“嗐，墨水！”他不屑地把我这话挥开。“那个不算什么。得等到更合适的时机再谈。眼下——眼下，伊万·安德烈耶维奇，我终于找着门道了！”
-“这回又是什么？”我问。
-他兴奋得几乎说不出话。“是木头——树皮——树皮，你明白吗——一种新的织布纤维。要不是这里得由我照应，我这会儿就带你去看。你是个聪明人——一看就懂。我拿给阿列克谢看过了”（他朝谢苗诺夫那边点点头），“他完全同意我，这里头什么样的发展都有。
-
-===Original===
-
-The thing will be to get the labour﻿—that’s the trouble nowadays﻿—but I’ll find somebody﻿—one of these timber men.﻿ ﻿…”
-So that was it, was it? I looked across at Semyonov, who was now seated on Vera’s right hand just opposite Boris Grogoff. He was very quiet, very still, looking about him, his square pale beard a kind of symbol of the secret immobility of his soul. I fancied that I detected behind his placidity an almost relieved self-satisfaction, as though things were going very much better than he had expected.
-“So Alexei Petrovitch thinks well of it, does he?” I asked.
-“Most enthusiastic,” answered Markovitch eagerly. “He’s gone into the thing thoroughly with me, and has made some admirable suggestions.﻿ ﻿… Ivan Andreievitch, I think I should tell you﻿—I misjudged him. I wasn’t fair on what I said to you the other day about him. Or perhaps it is that being at the Front has changed him, softened him a bit. His love affair there, you know, made him more sympathetic and kindly. I believe he means well to us all. Vera won’t agree with me. She’s more cynical than she used to be. I don’t like that in her. She never had a suspicious nature before, but now she doesn’t trust one.”
-“You don’t tell her enough,” I interrupted.
-“Tell her?” he looked at me doubtfully. “What is there I should tell her?”
-“Everything!” I answered.
-“Everything?” His eyes suddenly narrowed, his face was sharp and suspicious. “Does she tell me everything? Answer me that, Ivan Andreievitch. There was a time once﻿—but now﻿—I give my confidences where I’m trusted. If she treated me fairly﻿—”
-There was no chance to say more; they called us to the table. I took my place between Nina and Ivan.
-As I have said, the supper began very merrily. Boris Grogoff was, I think, a little drunk when he arrived; at any rate he was noisy from the very beginning. I have wondered often since whether he had any private knowledge that night which elated and excited him, and was responsible in part, perhaps, for what presently occurred. It may well have been so, although at the time, of course, nothing of the kind occurred to me. Nina appeared to have recovered her spirits. She was sitting next to Lawrence, and chattered and laughed with him in her ordinary fashion.
-And now, stupidly enough, when I try to recall exactly the steps that led up to the catastrophe, I find it difficult to see things clearly.
-
-===Chinese===
-
-难在找人工——如今就是这难处——不过我会找到人的——那些木材商里的某一个。……”
-原来如此，是吗？我望过桌面，谢苗诺夫此刻坐在薇拉右手边，正对着鲍里斯·格罗戈夫。他非常安静，非常沉静，环顾四周，方方的淡色胡须简直是他灵魂隐秘不动的象征。我恍惚觉得，在他那份平静背后察觉出一丝近乎释然的自得，仿佛事情进行得远比他预想的顺利。
-“这么说，阿列克谢·彼得罗维奇很看好它？”我问。
-“热心得不得了。”马尔科维奇急切地答。“他同我把这事从头到尾研究了一遍，还提了些高明的主意。……伊万·安德烈耶维奇，有句话我该告诉你——我看错他了。前几天我同你说的那些话，不公平。也许是前线把他变了，磨软了些。他在那边的那场恋爱，你知道，叫他多了同情心、多了和气。我相信他对我们大家是一片好意。薇拉不同意我。她比从前爱讥诮了。我不喜欢她这一点。她从前不是个多疑的人，可如今她谁也不信。”
-“是你对她讲得太少。”我插嘴道。
-“讲？”他狐疑地看着我。“我有什么该对她讲的？”
-“什么都该讲！”我答。
-“什么都讲？”他的眼睛倏地眯起来，脸变得尖刻而多疑。“她什么都告诉我吗？你回答我，伊万·安德烈耶维奇。从前倒是有过那么个时候——可如今——我把心里话讲给信得过我的人。她若待我公平——”
-没容再说下去；大家招呼入席了。我在妮娜和伊万舅舅中间坐下。
-如我所说，晚饭开始时非常热闹。鲍里斯·格罗戈夫来的时候，我想就已有几分醉了；无论如何，他从一开头就嚷嚷。此后我常琢潣，那晚他是不是知道什么外人不知道的事，叫他那样兴高采烈、亢奋不已，或许也因此才有后来的那一场。很可能正是这样，虽然当时我自然一点也没往这上头想。妮娜像是恢复了兴致。她挨着劳伦斯坐，照她平日的样子同他又说又笑。
-可如今，真要命，当我想确切回忆酿成那场灾祸的每一步时，却发现看不清楚了。
-
-===Original===
-
-I remember that very quickly I was conscious that there was danger in the air. I was conscious of it first in the eyes of Semyonov, those steady, watching, relentless eyes so aloof as to be inhuman. He was on the other side of the table, and suddenly I said to myself, “He’s expecting something to happen.” Then, directly after that I caught Vera’s eye, and I saw that she too was anxious. She looked pale and tired and sad.
-I caught myself in the next instant saying to myself, “Well, she’s got Lawrence to look after her now”﻿—so readily does the spirit that is beyond one’s grasp act above and outside one’s poor human will.
-I saw then that the trouble was once again, as it had often been before, Grogoff. He was drinking heavily the rather poor claret which Markovitch had managed to secure from somewhere. He addressed the world in general.
-“I tell you that we’re going to stop this filthy war,” he cried. “And if our government won’t do it, we’ll take things into our own hands.﻿ ﻿…”
-“Well,” said Semyonov, smiling, “that’s a thing that no Russian has ever said before, for certain.”
-Everyone laughed, and Grogoff flushed. “Oh, it’s easy to sneer!” he said. “Just because there’ve been miserable cowards in Russian history, you think it will always be so. I tell you it is not so. The time is coming when tyranny will topple from its throne, and we’ll show Europe the way to liberty.”
-“By which you mean,” said Semyonov, “that you’ll involve Russia in at least three more wars in addition to the one she’s at present so magnificently losing.”
-“I tell you,” screamed Grogoff, now so excited that he was standing on his feet and waving his glass in the air, “that this time you have not cowards to deal with. This will not be as it was in 1905; I know of what I’m speaking.”
-Semyonov leant over the table and whispered something in Markovitch’s ear. I had seen that Markovitch had already been longing to speak. He jumped up on to his feet, fiercely excited, his eyes flaming.
-“It’s nonsense that you are talking, sheer nonsense!” he cried. “Russia’s lost the war, and all we who believed in her have our hearts broken. Russia won’t be mended by a few vapouring idiots who talk and talk without taking action.”
-“What do you call me?” screamed Grogoff.
-“I mention no names,” said Markovitch, his little eyes dancing with anger. “Take it or no as you please.
-
-===Chinese===
-
-我记得，很快就觉出空气里有危险。最先是从谢苗诺夫的眼睛里觉出的——那双稳稳的、盯视的、无情的眼睛，疏远得不似生人。他在桌子对面，我突然对自己说：“他在等着出事。”紧接着我又遇上薇拉的目光，我看她也惶惶不安。她面色苍白，倦容满面，愁眉不展。
-下一瞬我发觉自己心里在说：“也好，如今她有劳伦斯照看了”——人心里那股掌控不住的心魔，就是这样轻易地凌驾于人可怜的意志之上，自作主张。
-接着我看出，祸根又和从前许多次一样，是格罗戈夫。他正大杯大杯地灌着不知马尔科维奇从哪儿弄来的劣质红酒，冲着满座的人开讲。
-“我告诉你们，这场肮脏的战争我们要叫它停下，”他喊道。“政府要是不干，我们就自己动手。……”
-“好哇，”谢苗诺夫微笑着说，“这话呀，保证从来还没有一个俄国人说过。”
-哄堂大笑，格罗戈夫涨红了脸。“嗐，讥笑人还不容易！”他说。“就因为俄国历史上出过些可怜的懦夫，你们就以为永远都得这样。我告诉你们，不会的。暴政从宝座上栽下来的日子就要到了，我们要给欧洲指一条通向自由的路。”
-“照你这话的意思，”谢苗诺夫说，“就是除了眼下正输得那样壮丽的这场战争，还要让俄国至少再打三场。”
-“我告诉你们，”格罗戈夫尖声喊，这时他兴奋得站起身，把酒杯在空中挥舞，“这一回你们对付的可不是懦夫了。不会像1905年那样了；我说这话是有底的。”
-谢苗诺夫隔着桌子俯过身，在马尔科维奇耳边嘀咕了句什么。我早看出马尔科维奇早就憋着要说话了。他雺地跳起来，狂怒地激动着，两眼喷火。
-“你们讲的全是胡话，不折不扣的胡话！”他喊道。“俄国把战争输掉了，我们所有信过她的人心都碎了。俄国不是几个光会空谈、不办实事的夸夸其谈的蠢货补得好的。”
-“你说谁呢？”格罗戈夫尖叫。
-“我没点谁的名，”马尔科维奇说，小眼睛气得直跳。“爱往自己身上揽就揽，随你的便。”
-
-===Original===
-
-But I say that we have had enough of all this vapouring talk, all this pretence of courage. Let us admit that freedom has failed in Russia, that she must now submit herself to the yoke.”
-“Coward! Coward!” screamed Grogoff.
-“It’s you who are the coward!” cried Markovitch.
-“Call me that and I’ll show you!”
-“I do call you it!”
-There was an instant’s pause, during which we all of us had, I suppose, some idea of trying to intervene.
-But it was too late. Grogoff raised his hand and, with all his force, flung his glass at Markovitch. Markovitch ducked his head, and the glass smashed with a shattering tinkle on the wall behind him.
-We all cried out, but the only thing of which I was conscious was that Lawrence had sprung from his seat, had crossed to where Vera was standing, and had put his hand on her arm. She glanced up at him. That look which they exchanged, a look of revelation, of happiness, of sudden marvellous security, was so significant that I could have cried out to them both, “Look out! Look out!”
-But if I had cried they would not have heard me.
-My next instinct was to turn to Markovitch. He was frowning, coughing a little, and feeling the top of his collar. His face was turned towards Grogoff and he was speaking﻿—could catch some words: “No right﻿ ﻿… in my own house﻿ ﻿… Boris﻿ ﻿… I apologise﻿ ﻿… please don’t think of it.” But his eyes were not looking at Boris at all; they were turned towards Vera, staring at her, begging her, beseeching her.﻿ ﻿… What had he seen? How much had he understood? And Nina? And Semyonov?
-But at once, in a way most truly Russian, the atmosphere had changed. It was Nina who controlled the situation. “Boris,” she cried, “come here!”
-We all waited in silence. He looked at her, a little sulkily, his head hanging, but his eyes glancing up at her.
-He seemed nothing then but a boy caught in some misdemeanour, obstinate, sulky, but ready to make peace if a chance were offered him.
-“Boris, come here!”
-He moved across to her, looking her full in the face, his mouth sulky, but his eyes rebelliously smiling.
-“Well﻿ ﻿… well.﻿ ﻿…”
-She stood away from the table, drawn to her full height, her eyes commanding him: “How dare you! Boris, how dare you! My birthday﻿—*mine*﻿—and you’ve spoilt it, spoilt it all. Come here﻿—up close!”
-He came to her until his hands were almost on her body; he hung his head, standing over her.
-
-===Chinese===
-
-我只说，这种夸夸其谈我们受够了，这种冒充的勇气我们受够了。咱们就承认吧，自由在俄国失败了，她如今只得低头套上枷锁。”
-“懦夫！懦夫！”格罗戈夫尖叫。
-“懦夫的正是你！”马尔科维奇喊。
-“你再骂一句试试！”
-“骂了又怎样！”
-有一瞬的停顿，我想那一刻我们人人都有点想上前劝解。
-可已经迟了。格罗戈夫抬手，用尽全力把酒杯朝马尔科维奇掷去。马尔科维奇一缩头，杯子喍啦一声，在他身后的墙上摔得粉碎。
-我们都惊呼起来，可我唯一意识到的是：劳伦斯已从座位上跳起，走到薇拉站着的地方，一只手搭上了她的胳膊。她抬眼望他。他们交换的那一眼——袒露的、幸福的、藦然间笃定安稳的一眼——意味太深了，我简直要朝他们两个喊出来：“小心！小心！”
-可就算我喊了，他们也听不见。
-我下一个本能是转向马尔科维奇。他皱着眉，轻轻咳着，摸着领口。他的脸朝着格罗戈夫，嘴里说着话——我能听清几个字：“没道理……在我自己家里……鲍里斯……我道歉……请别放在心上。”可他的眼睛根本没看鲍里斯；它们转向薇拉，盯着她，求她，恳她。……他看见了什么？他明白了多少？妮娜呢？谢苗诺夫呢？
-可紧接着，以一种最地道俄国式的方式，气氛变了。掌控住局面的是妮娜。“鲍里斯，”她喊道，“过来！”
-我们全都屏息等着。他望着她，有点怄气，头垂着，眼睛却瞟着她。
-那一刻他不过是个犯了错被逮住的男孩，又犟又怄，可只要有人递个台阶，也肯讲和。
-“鲍里斯，过来！”
-他挪到她跟前，直直望住她的脸，嘴还嘟着，眼里却叛逆地笑着。
-“呃……呃。……”
-她从桌边站开，个子挺得笔直，眼睛威严地逼着他：“你好大的胆！鲍里斯，你好大的胆！我的生日——*我的*生日——叫你搅了，全搅了。过来——贴过来！”
-他走到她跟前，双手几乎要碰到她身上；他垂着头，居高临下地立着。
-
-===Original===
-
-She stood back as though she were going to strike him, then suddenly with a laugh she sprang upon the chair beside her, flung her arms round his neck and kissed him; then, still standing on the chair, turned and faced us all.
-“Now, that’s enough﻿—all of you. Michael, Uncle Ivan, Uncle Alexei, Durdles﻿—how dare you, all of you? You’re all as bad﻿—every one of you. I’ll punish all of you if we have any more politics. Beastly politics! What do they matter? It’s my birthday. My *birthday*, I tell you. It *shan’t* be spoilt.”
-She seemed to me so excited as not to know what she was saying. What had she seen? What did she know?﻿ ﻿… Meanwhile Grogoff was elated, wildly pleased like a boy who, contrary to all his expectations, had won a prize.
-He went up to Markovitch with his hand out:
-“Nicholas﻿—forgive me﻿—*Prasteete*﻿—I forgot myself. I’m ashamed﻿—my abominable temper. We are friends. You were right, too. We talk here in Russia too much, far too much, and when the moment comes for action we shrink back. We see too far perhaps. Who knows? But you were right and I am a fool. You’ve taught me a lesson by your nobility. Thank you, Nicholas. And all of you﻿—I apologise to all of you.”
-We moved away from the table. Vera came over to us, and then sat on the sofa with her arm around Nina’s neck. Nina was very quiet now, sitting there, her cheeks flushed, smiling, but as though she were thinking of something quite different.
-Someone proposed that we should play Petits Cheveaux. We gathered around the table, and soon everyone was laughing and gambling.
-Only once I looked up and saw that Markovitch was gazing at Vera; and once again I looked at Vera and saw that she was staring before her, seeing nothing, lost in some vision﻿—but it was not of Markovitch that she was thinking.﻿ ﻿…
-I was the first to leave﻿—I said good night to everyone. I could hear their laughter as I waited at the bottom of the stairs for the *dvornik* to let me out.
-But when I was in the street the world was breathlessly still. I walked up the Prospect﻿—no soul was in sight, only the scattered lamps, the pale snow, and the houses. At the end of the Canal I stopped. The silence was intense.
-It seemed to me then that in the very centre of the Canal the ice suddenly cracked, slowly pulled apart, leaving a still pool of black water.
-
-===Chinese===
-
-她向后一撤，像要打他，随即却笑着跳上身旁的椅子，一把攔住他的脖子吻了他；然后仍站在椅子上，转过身来面对我们大家。
-“好了，够了——你们全都一样。米哈伊尔、伊万舅舅、阿列克谢舅舅、杜杜——你们好大的胆，一个个的！你们都不是好东西——全都一样。再有人谈政治，我就把你们一个个都罚。讨厌的政治！它算得了什么？今天是我的生日。*我的*生日，听见没有。*不许*搅了它。”
-在我看来她兴奋得都不知道自己在说什么了。她看见了什么？她知道了什么？……这厢格罗戈夫得意洋洋，乐得发狂，像个万万没想到却中了彩的男孩。
-他走到马尔科维奇跟前，伸出手：
-“尼古拉斯——原谅我——*普拉斯基捷*——我忘形了。我羞愧——我这该死的脾气。咱们还是朋友。你说的也在理。我们俄国人是话说得太多，太多太多了，等到该行动的时刻一到，又缩回去。兴许是我们看得太远。谁知道呢？可你是对的，我是个蠢货。你的高风亮节给我上了一课。谢谢你，尼古拉斯。还有你们诸位——我向你们大家道歉。”
-我们离了餐桌。薇拉走到我们这边，然后在沙发上坐下，一条胳膊攔着妮娜的脖子。妮娜此刻安静了，坐在那里，两颊绯红，微笑着，心思却仿佛在别处。
-有人提议玩小马赛。我们围到桌边，很快人人又笑又叫地赌了起来。
-只有一回我抬头，撞见马尔科维奇正凝视着薇拉；又一回我望向薇拉，见她直直望着前方，什么也没看见，沉在某个幻境里——可她想的不是马尔科维奇。……
-我最先告辞——同每个人道了晚安。我在楼梯底下等看门人放我出去时，还听得见他们的笑声。
-可到了街上，天地间静得叫人屏息。我沿着大街走——一个人影也没有，只有疏疏落落的灯、惨白的雪和一排排房子。走到运河尽头我停住了。寂静浓得化不开。
-就在那一刻，我仿佛看见运河正中央的冰突然裂开，慢慢向两边分开，让出一泓静止的黑水。
-
-===Original===
-
-The water slowly stirred, rippled, then a long, horned, and scaly head pushed up. I could see the shining scales on its thick side and the ribbed horn on the back of the neck. Beneath it the water stirred and heaved. With dead glazed eyes it stared upon the world, then slowly, as though it were drawn from below, it sank. The water rippled in narrowing circles﻿—then all was still.﻿ ﻿…
-The moon came out from behind filmy shadow. The world was intensely light, and I saw that the ice of the canal had never been broken, and that no pool of black water caught the moon’s rays.
-It was fiercely cold and I hurried home, pulling my *shuba* more closely about me.
-
-===Chinese===
-
-黑水缓缓动了动，起了涟漪，随后一颗长长的、带角的、鳞甲的头颅拱了出来。我看得见它粗壮身侧闪亮的鳞，和颈后楞楞的角。它身下的水翻腾涌动。它用一双死板的、蒙着翳的眼睛瞪着这个世界，随后慢慢地，仿佛被什么东西从下面拽下去似的，沉了。水面一圈圈涟漪收拢——然后一切归于寂静。……
-月亮从薄纱似的暗影后面出来了。天地大亮，我看见运河的冰从来不曾裂开，也没有什么黑水潭承着月光。
-天冷得刺骨，我裹紧皮袄，匆匆赶回家去。

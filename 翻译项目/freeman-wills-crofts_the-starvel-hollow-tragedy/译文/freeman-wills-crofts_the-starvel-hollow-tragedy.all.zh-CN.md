@@ -1,3 +1,29 @@
+## Dedication / 献词
+===Original===
+To
+
+===Chinese===
+献给
+
+===Original===
+			**my wife**
+
+===Chinese===
+			**我的妻子**
+
+===Original===
+			who suggested the idea
+
+===Chinese===
+			正是她提出了那个构想
+
+===Original===
+			from which this story grew
+
+
+===Chinese===
+			这个故事由此而生
+
 ## I · The Tragedy / I · 惨案
 
 ===Original===
@@ -13455,29 +13481,3 @@ To bring this tale of the Starvel Hollow Tragedy to a close it remains only to b
 ===Chinese===
 
 这段斯塔维尔洼地惨案的故事至此只须再补一句便可收束：一场轰动一时的审判过后，赫伯特·菲尔波特以性命抵偿了他的罪行；而再看这幅图景较为光明的一面——皮尔斯·温珀与露丝·埃弗里尔缔结了神圣婚姻的良缘，双双寻得了那份幸福；那幸福曾几何时，眼看要与二人终身无缘。
-
-## Dedication / 献词
-===Original===
-To
-
-===Chinese===
-献给
-
-===Original===
-			**my wife**
-
-===Chinese===
-			**我的妻子**
-
-===Original===
-			who suggested the idea
-
-===Chinese===
-			正是她提出了那个构想
-
-===Original===
-			from which this story grew
-
-
-===Chinese===
-			这个故事由此而生

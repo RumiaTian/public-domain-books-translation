@@ -1,695 +1,3 @@
-## A Toy Princess / 玩具公主
-
-===Original===
-More than a thousand years ago, in a country quite on the other side of the world, it fell out that the people all grew so very polite that they hardly ever spoke to each other. And they never said more than was quite necessary, as “Just so,” “Yes indeed,” “Thank you,” and “If you please.” And it was thought to be the rudest thing in the world for anyone to say they liked or disliked, or loved or hated, or were happy or miserable. No one ever laughed aloud, and if anyone had been seen to cry they would at once have been avoided by their friends.
-
-===Chinese===
-一千多年前，在世界的另一头有一个国家，那里的人们变得彬彬有礼过了头，结果彼此之间几乎绝口不说话。他们绝不多说一句必要之外的话，无非是“正是如此”“的确如此”“谢谢”和“劳驾”这么几句。谁要是说出自己喜欢什么、讨厌什么，爱什么、恨什么，是快活还是难过，都被认为是天下最失礼的事。谁也不放声大笑；要是叫人瞧见谁哭了，朋友们立刻就会躲开他。
-
-===Original===
-The King of this country married a Princess from a neighbouring land, who was very good and beautiful, but the people in her own home were as unlike her husband’s people as it was possible to be. They laughed, and talked, and were noisy and merry when they were happy, and cried and lamented if they were sad. In fact, whatever they felt they showed at once, and the Princess was just like them.
-
-===Chinese===
-这个国家的国王娶了一位邻国公主。公主又善良又美丽，只是她娘家的人同她丈夫的臣民，恰恰是天下最不像的两路人：他们高兴时又说又笑、热热闹闹、欢欢喜喜，悲伤时就放声痛哭、哀哀悲叹。总之，心里有什么感触，脸上就立刻现出什么，公主也正是这脾气。
-
-===Original===
-So when she came to her new home, she could not at all understand her subjects, or make out why there was no shouting and cheering to welcome her, and why everyone was so distant and formal. After a time, when she found they never changed, but were always the same, just as stiff and quiet, she wept, and began to pine for her own old home.
-
-===Chinese===
-于是到了新家，她全然不能理解她的臣民，也弄不明白为什么没有欢呼喝彩来迎接她，为什么人人都这样疏远、这样拘谨。过了一阵子，她见他们从不变通，永远是老样子，永远那样呆板沉默，便哭了，思念起自己的故土来。
-
-===Original===
-Every day she grew thinner and paler. The courtiers were much too polite to notice how ill their young Queen looked; but she knew it herself, and believed she was going to die.
-
-===Chinese===
-她一天比一天消瘦，一天比一天苍白。廷臣们礼数太重，谁也不肯点破年轻王后病成了什么样子；可她自己心里明白，觉得自己是活不成了。
-
-===Original===
-Now she had a fairy godmother, named Taboret, whom she loved very dearly, and who was always kind to her. When she knew her end was drawing near she sent for her godmother, and when she came had a long talk with her quite alone.
-
-===Chinese===
-她有一位仙女教母，名叫塔博蕾（Taboret），她非常敬爱教母，教母也一向待她慈爱。她知道自己大限将至，便派人去请教母来；教母到了以后，两人单独密谈了许久。
-
-===Original===
-No one knew what was said, and soon afterwards a little Princess was born, and the Queen died. Of course all the courtiers were sorry for the poor Queen’s death, but it would have been thought rude to say so. So, although there was a grand funeral, and the court put on mourning, everything else went on much as it had done before.
-
-===Chinese===
-没有人知道她们说了些什么。不久，一位小公主降生了，王后便去世了。廷臣们自然都哀怜可怜的王后之死，但说出来便会被认为失礼。所以，尽管举行了盛大的葬礼，宫廷也挂了孝，其余一切照旧，同从前没什么两样。
-
-===Original===
-The little baby was christened Ursula, and given to some court ladies to be taken charge of. Poor little Princess! She cried hard enough, and nothing could stop her.
-
-===Chinese===
-小婴儿行了洗礼，取名厄休拉（Ursula），交给几位宫廷女官照料。可怜的小公主！她哭得可凶了，怎么也止不住。
-
-===Original===
-All her ladies were frightened, and said that they had not heard such a dreadful noise for a long time. But, till she was about two years old, nothing could stop her crying when she was cold or hungry, or crowing when she was pleased.
-
-===Chinese===
-女官们都吓坏了，说这么可怕的声音，她们许久没有听见过。可是直到两岁上下，她冷了饿了照旧哭个不停，高兴了照旧咯咯直笑，谁也拿她没法子。
-
-===Original===
-After that she began to understand a little what was meant when her nurses told her, in cold, polite tones, that she was being naughty, and she grew much quieter.
-
-===Chinese===
-打那以后，乳母们用冷冰冰、客客气气的声调说她不听话，她渐渐能听懂一点了，也就安静了许多。
-
-===Original===
-She was a pretty little girl, with a round baby face and big merry blue eyes; but as she grew older, her eyes grew less and less merry and bright, and her fat little face grew thin and pale. She was not allowed to play with any other children, lest she might learn bad manners; and she was not taught any games or given any toys. So she passed most of her time, when she was not at her lessons, looking out of the window at the birds flying against the clear blue sky; and sometimes she would give a sad little sigh when her ladies were not listening.
-
-===Chinese===
-她是个漂亮的小姑娘，圆圆的娃娃脸，一双快活的蓝色大眼睛。可她越长越大，那双眼睛的快活和神采却越来越少，胖乎乎的小脸也渐渐消瘦、苍白。不许她同别的孩子一起玩，怕她学坏规矩；也没人教她游戏，没人给她玩具。于是，不上课的时候，她多半是望着窗外，看鸟儿在晴朗的碧空里飞翔；有时趁女官们不留神，她会小小地、伤心地叹一口气。
-
-===Original===
-One day the old fairy Taboret made herself invisible, and flew over to the King’s palace to see how things were going on there. She went straight up to the nursery, where she found poor little Ursula sitting by the window, with her head leaning on her hand.
-
-===Chinese===
-一天，老仙女塔博蕾隐去了身形，飞到国王的宫殿，看看那边情形如何。她径直上了育婴室，只见可怜的小厄休拉坐在窗边，一手托着腮。
-
-===Original===
-It was a very grand room, but there were no toys or dolls about, and when the fairy saw this, she frowned to herself and shook her head.
-
-===Chinese===
-那是一间极华丽的屋子，可四下里没有一件玩具、一个布娃娃。仙女见了，暗暗皱眉，摇了摇头。
-
-===Original===
-“Your Royal Highness’s dinner is now ready,” said the head nurse to Ursula.
-
-===Chinese===
-“殿下的晚饭已经备好了。”保姆长对厄休拉说。
-
-===Original===
-“I don’t want any dinner,” said Ursula, without turning her head.
-
-===Chinese===
-“我不想吃饭。”厄休拉说，头也不回。
-
-===Original===
-“I think I have told your Royal Highness before that it is not polite to say you don’t want anything, or that you don’t like it,” said the nurse. “We are waiting for your Royal Highness.”
-
-===Chinese===
-“殿下，我记得早禀告过了，说自己不想吃什么、不喜欢什么，都是不礼貌的。”保姆说，“我们都候着殿下呢。”
-
-===Original===
-So the Princess got up and went to the dinner-table, and Taboret watched them all the time. When she saw how pale little Ursula was, and how little she ate, and that there was no talking or laughing allowed, she sighed and frowned even more than before, and then she flew back to her fairy home, where she sat for some hours in deep thought.
-
-===Chinese===
-于是公主起身走向餐桌，塔博蕾在一旁看着这一切。她见小厄休拉脸色那样苍白，吃得那样少，席间又不许说笑，不由得叹了口气，眉头皱得更紧了。随后她飞回仙府，坐在那里沉思了好几个钟头。
-
-===Original===
-At last she rose, and went out to pay a visit to the largest shop in Fairyland.
-
-===Chinese===
-最后她站起身，动身去拜访仙境（Fairyland）最大的一家铺子。
-
-===Original===
-It was a queer sort of shop. It was neither a grocer’s, nor a draper’s, nor a hatter’s. Yet it contained sugar, and dresses, and hats. But the sugar was magic sugar, which transformed any liquid into which it was put; the dresses each had some special charm, and the hats were wishing-caps. It was, in fact, a shop where every sort of spell or charm was sold.
-
-===Chinese===
-那是一家古怪的铺子。它既不是杂货铺，也不是绸缎庄，更不是帽子店，可铺子里又有糖，有衣裳，有帽子。只是那糖是魔法糖，放进什么液体里，什么液体就要变形；那些衣裳每一件都带着特别的魔力，帽子则全是许愿帽。其实，这是一家出售各式咒语法术的铺子。
-
-===Original===
-Into this shop Taboret flew; and as she was well known there as a good customer, the master of the shop came forward to meet her at once, and bowing, begged to know what he could get for her.
-
-===Chinese===
-塔博蕾飞进这家铺子。她是这儿有名的老主顾，店主一见她便迎上前来，躬着身问她要点什么货。
-
-===Original===
-“I want,” said Taboret, “a Princess.”
-
-===Chinese===
-“我要，”塔博蕾说，“一位公主。”
-
-===Original===
-“A Princess!” said the shopman, who was in reality an old wizard. “What size do you want it? I have one or two in stock.”
-
-===Chinese===
-“一位公主！”店伙说——他其实就是个老巫师。“您要多大尺寸的？我手头现成一两位都有。”
-
-===Original===
-“It must look now about six years old. But it must grow.”
-
-===Chinese===
-“现在看上去要有六岁上下。可她还必须会长。”
-
-===Original===
-“I can make you one,” said the wizard, “but it’ll come rather expensive.”
-
-===Chinese===
-“我可以给您做一个，”巫师说，“不过价钱可不便宜。”
-
-===Original===
-“I don’t mind that,” said Taboret. “See! I want it to look exactly like this,” and so saying she took a portrait of Ursula out of her bosom and gave it to the old man, who examined it carefully.
-
-===Chinese===
-“那我不在乎，”塔博蕾说，“瞧！我要她同这个一模一样。”说着，她从怀里取出一张厄休拉的画像，递给老人，老人细细端详了一番。
-
-===Original===
-“I’ll get it for you,” he said. “When will you want it?”
-
-===Chinese===
-“我给您办妥。”他说，“您几时要？”
-
-===Original===
-“As soon as possible,” said Taboret. “By tomorrow evening if possible. How much will it cost?”
-
-===Chinese===
-“越快越好，”塔博蕾说，“最好明晚就要。要多少钱？”
-
-===Original===
-“It’ll come to a good deal,” said the wizard, thoughtfully. “I have such difficulty in getting these things properly made in these days. What sort of a voice is it to have?”
-
-===Chinese===
-“那可得花一大笔，”巫师若有所思地说，“如今这年月，要把这种东西做得像样，实在不容易。她要一副什么样的嗓子？”
-
-===Original===
-“It need not be at all talkative,” said Taboret, “so that won’t add much to the price. It need only say, ‘If you please,’ ‘No, thank you,’ ‘Certainly,’ and ‘Just so.’ ”
-
-===Chinese===
-“用不着多话，”塔博蕾说，“这倒加不了几个钱。她只要会说‘劳驾’‘不，谢谢’‘当然’和‘正是如此’就够了。”
-
-===Original===
-“Well, under those circumstances,” said the wizard, “I will do it for four cat’s footfalls, two fish’s screams, and two swan’s songs.”
-
-===Chinese===
-“好吧，既然这样，”巫师说，“四声猫的脚步、两声鱼的尖叫，再加两支天鹅的歌，我就给您做。”
-
-===Original===
-“It is too much,” cried Taboret. “I’ll give you the footfalls and the screams, but to ask for swans’ songs!”
-
-===Chinese===
-“太贵了！”塔博蕾叫道，“脚步和尖叫我都依你，居然还要天鹅的歌！”
-
-===Original===
-She did not really think it dear, but she always made a point of trying to beat tradesmen down.
-
-===Chinese===
-她其实并不觉得贵，只是她向来有个规矩，总要跟做买卖的讲讲价。
-
-===Original===
-“I can’t do it for less,” said the wizard, “and if you think it too much, you’d better try another shop.”
-
-===Chinese===
-“少一个子儿也不行，”巫师说，“您嫌贵，就请上别家铺子问去。”
-
-===Original===
-“As I am really in a hurry for it, and cannot spend time in searching about, I suppose I must have it,” said Taboret; “but I consider the price very high. When will it be ready?”
-
-===Chinese===
-“我实在是急等着用，没工夫挨家去寻，”塔博蕾说，“看来只好依你了；可我认为这价钱实在太高。几时能做好？”
-
-===Original===
-“By tomorrow evening.”
-
-===Chinese===
-“明晚。”
-
-===Original===
-“Very well, then, be sure it is ready for me by the time I call for it, and whatever you do, don’t make it at all noisy or rough in its ways;” and Taboret swept out of the shop and returned to her home.
-
-===Chinese===
-“那么好，我来取的时候，千万要备妥了。还有，无论如何，别把她做得爱吵闹、毛手毛脚。”说罢，塔博蕾一甩身子出了铺子，回家去了。
-
-===Original===
-Next evening she returned and asked if her job was done.
-
-===Chinese===
-第二天晚上她又来了，问她的活计做好了没有。
-
-===Original===
-“I will fetch it, and I am sure you will like it,” said the wizard, leaving the shop as he spoke. Presently he came back, leading by the hand a pretty little girl of about six years old﻿—a little girl so like the Princess Ursula that no one could have told them apart.
-
-===Chinese===
-“我去把她领来，保管您中意。”巫师说着便出了铺子。不多时他回来了，手里牵着一个六岁模样的漂亮小姑娘——那小姑娘同厄休拉公主像得叫人分辨不出彼此。
-
-===Original===
-“Well,” said Taboret, “it looks well enough. But are you sure that it’s a good piece of workmanship, and won’t give way anywhere?”
-
-===Chinese===
-“嗯，”塔博蕾说，“模样倒还周正。可你保准这活计做得结实，哪儿都不会散架吗？”
-
-===Original===
-“It’s as good a piece of work as ever was done,” said the wizard, proudly, striking the child on the back as he spoke, “Look at it! Examine it all over, and see if you find a flaw anywhere. There’s not one fairy in twenty who could tell it from the real thing, and no mortal could.”
-
-===Chinese===
-“这活计做得天下少有，”巫师骄傲地说，一边在那孩子背上拍了一下，“您瞧瞧！上上下下仔细验一验，看能不能挑出一处毛病。二十个仙女里也挑不出一个能认出她是假的，凡人就更是想都别想了。”
-
-===Original===
-“It seems to be fairly made,” said Taboret, approvingly, as she turned the little girl round. “Now I’ll pay you, and then will be off;” with which she raised her wand in the air and waved it three times, and there arose a series of strange sounds.
-
-===Chinese===
-“做工还算过得去。”塔博蕾说着，赞许地把小姑娘转过身来看了看。“现在付钱，付完就走。”说着她把魔杖向空中一举，挥了三下，顿时响起一串奇怪的声音。
-
-===Original===
-The first was a low tramping, the second shrill and piercing screams, the third voices of wonderful beauty, singing a very sorrowful song.
-
-===Chinese===
-头一声是低低的踏步声，第二声是尖利刺耳的尖叫，第三声是美妙无比的歌喉，唱着一支十分哀伤的歌。
-
-===Original===
-The wizard caught all the sounds and pocketed them at once, and Taboret, without ceremony, picked up the child, took her head downwards under her arm, and flew away.
-
-===Chinese===
-巫师把那些声音一一接住，立刻装进了口袋。塔博蕾也不客气，拎起那孩子，头朝下往腋下一夹，飞走了。
-
-===Original===
-At court that night the little Princess had been naughty, and had refused to go to bed. It was a long time before her ladies could get her into her crib, and when she was there, she did not really go to sleep, only lay still and pretended, till everyone went away; then she got up and stole noiselessly to the window, and sat down on the window-seat all curled up in a little bunch, while she looked out wistfully at the moon. She was such a pretty soft little thing, with all her warm bright hair falling over her shoulders, that it would have been hard for most people to be angry with her. She leaned her chin on her tiny white hands, and as she gazed out, the tears rose to her great blue eyes; but remembering that her ladies would call this naughty, she wiped them hastily away with her nightgown sleeve.
-
-===Chinese===
-这天夜里，宫里的小公主不听话，闹着不肯睡觉。女官们费了好大的劲才把她哄进小床，可她上了床也没有真睡，只静静躺着装睡，等人都走了，她就爬起来，蹑手蹑脚地溜到窗前，蜷成小小一团坐在窗座上，怅然望着月亮。她是那样一个娇软可爱的小东西，一头暖色明亮的头发披散在肩上，多数人见了都很难对她生气。她把下巴搁在白白的小手上，望着望着，泪珠涌上了蓝色的大眼睛；可她想起女官们会说这是淘气，便赶紧用睡衣的袖子把泪擦掉了。
-
-===Original===
-“Ah moon, pretty bright moon!” she said to herself, “I wonder if they let you cry when you want to. I think I’d like to go up there and live with you; I’m sure it would be nicer than being here.”
-
-===Chinese===
-“啊，月亮，又亮又美的月亮！”她自言自语道，“不知道你要哭的时候，他们让不让你哭。我想，我情愿上你那儿去，同你一起住；那一定比待在这儿好。”
-
-===Original===
-“Would you like to go away with me?” said a voice close beside her; and looking up she saw a funny old woman in a red cloak, standing near to her. She was not frightened, for the old woman had a kind smile and bright black eyes, though her nose was hooked and her chin long.
-
-===Chinese===
-“愿意跟我走吗？”她身旁一个声音说道。她抬起头，看见一个滑稽的老婆婆站在近旁，披着红斗篷。她并不害怕，因为老婆婆虽然长着鹰钩鼻子、长下巴，笑容却很慈祥，一双眼又黑又亮。
-
-===Original===
-“Where would you take me?” said the little Princess, sucking her thumb, and staring with all her might.
-
-===Chinese===
-“你要带我去哪儿？”小公主嘬着大拇指，使足了劲盯着她问。
-
-===Original===
-“I’d take you to the seashore, where you’d be able to play about on the sands, and where you’d have-some little boys and girls to play with, and no one to tell you not to make a noise.”
-
-===Chinese===
-“我带你到海边去，你可以在沙滩上跑来跑去地玩儿，还有几个小男孩小女孩陪你玩儿，谁也不会叫你别吵闹。”
-
-===Original===
-“I’ll go,” cried Ursula, springing up at once.
-
-===Chinese===
-“我愿意去！”厄休拉喊道，一下子跳了起来。
-
-===Original===
-“Come along,” said the old woman, taking her tenderly in her arms and folding her in her warm red cloak. Then they rose up in the air, and flew out of the window, right away over the tops of the houses.
-
-===Chinese===
-“那就走吧。”老婆婆说着，温柔地把她抱进怀里，用暖和的红斗篷把她裹住。随后两人腾空而起，飞出窗外，越过一重重屋顶，一直飞远了。
-
-===Original===
-The night air was sharp, and Ursula soon fell asleep; but still they kept flying on, on, over hill and dale, for miles and miles, away from the palace, towards the sea.
-
-===Chinese===
-夜里的空气冷冽，厄休拉很快就睡着了；可她们还在不停地飞呀飞，翻山越谷，飞了一程又一程，离宫殿越来越远，向着大海飞去。
-
-===Original===
-Far away from the court and the palace, in a tiny fishing village, on the sea, was a little hut where a fisherman named Mark lived with his wife and three children. He was a poor man, and lived on the fish he caught in his little boat. The children, Oliver, Philip, and little Bell, were rosy-cheeked and bright-eyed. They played all day long on the shore, and shouted till they were hoarse. To this village the fairy bore the still sleeping Ursula, and gently placed her on the doorstep of Mark’s cottage; then she kissed her cheeks, and with one gust blew the door open, and disappeared before anyone could come to see who it was.
-
-===Chinese===
-远离宫廷的地方，海边有一座小小的渔村，村里一间小屋里住着渔夫马克（Mark）和他的妻子、三个孩子。他家境贫寒，全靠小船捕来的鱼过活。三个孩子奥利弗（Oliver）、菲利普（Philip）和小贝尔（Bell），个个脸颊红润、眼睛明亮，整天在海滩上玩耍，喊叫得嗓子都哑了。仙女抱着熟睡未醒的厄休拉来到这村子，轻轻把她放在马克家的门槛上，亲了亲她的脸颊，又一口气把门吹开，趁人还没出来看清是谁，就隐去了身影。
-
-===Original===
-The fisherman and his wife were sitting quietly within. She was making the children clothes, and he was mending his net, when without any noise the door opened and the cold night air blew in.
-
-===Chinese===
-渔夫和妻子正安安静静坐在屋里。她在给孩子们缝衣裳，他在补鱼网，忽听得门悄没声儿地开了，夜里的寒气灌了进来。
-
-===Original===
-“Wife,” said the fisherman, “just see who’s at the door.”
-
-===Chinese===
-“孩子他妈，”渔夫说，“去看看门口是谁。”
-
-===Original===
-The wife got up and went to the door, and there lay Ursula, still sleeping soundly, in her little white nightdress.
-
-===Chinese===
-妻子起身走到门口，只见厄休拉躺在那儿，穿着小小的白睡裙，还睡得正香。
-
-===Original===
-The woman gave a little scream at sight of the child, and called to her husband.
-
-===Chinese===
-那女人一见这孩子，轻轻尖叫了一声，忙喊她丈夫。
-
-===Original===
-“Husband, see, here’s a little girl!” and so saying she lifted her in her arms, and carried her into the cottage. When she was brought into the warmth and light, Ursula awoke, and sitting up, stared about her in fright. She did not cry, as another child might have done, but she trembled very much, and was almost too frightened to speak.
-
-===Chinese===
-“当家的，快瞧，有个小姑娘！”说着她把她抱起来，抱进屋里。一到暖和亮堂的屋里，厄休拉就醒了，坐起身，惊慌地四下张望。她没有像别的孩子那样哭，只是抖得厉害，吓得几乎说不出话来。
-
-===Original===
-Oddly enough, she had forgotten all about her strange flight through the air, and could remember nothing to tell the fisherman and his wife, but that she was the Princess Ursula; and, on hearing this, the good man and woman thought the poor little girl must be a trifle mad. However, when they examined her little nightdress, made of white fine linen and embroidery, with a crown worked in one corner, they agreed that she must belong to very grand people. They said it would be cruel to send the poor little thing away on such a cold night, and they must of course keep her till she was claimed. So the woman gave her some warm bread-and-milk, and put her to bed with their own little girl.
-
-===Chinese===
-奇怪的是，她把那趟空中奇异的飞行忘了个干净，除了自己是厄休拉公主之外，什么也说不出来给渔夫夫妇听。两口子一听，心想这可怜的小姑娘只怕脑筋有点毛病。可他们细看她那件小睡裙——上好的白亚麻布，绣着花，一角还绣着一顶王冠——便认定她必是大富大贵人家的孩子。他们说，这么冷的天把可怜的小东西赶出门去，未免太狠心了，自然得留下她，等她家里人来认领。于是女人给她吃了些热乎的牛奶泡面包，安排她同自家的小女儿一起睡了。
-
-===Original===
-In the morning, when the court ladies came to wake Princess Ursula, they found her sleeping as usual in her little bed, and little did they think it was not she, but a toy Princess placed there in her stead. Indeed the ladies were much pleased; for when they said, “It is time for your Royal Highness to arise,” she only answered, “Certainly,” and let herself be dressed without another word. And as the time passed, and she was never naughty, and scarcely ever spoke, all said she was vastly improved, and she grew to be a great favourite.
-
-===Chinese===
-早晨，宫廷女官们来唤醒厄休拉公主，见她同往常一样睡在小床上，万万想不到那已不是她，而是一个顶替她的玩具公主。女官们实在欢喜：她们说“殿下该起身了”，她只答一声“当然”，便一言不发任人穿戴。日子久了，她从不出岔子，几乎从不说话，人人夸她大有长进，她成了众人的心头宠。
-
-===Original===
-The ladies all said that the young Princess bid fair to have the most elegant manners in the country, and the King smiled and noticed her with pleasure.
-
-===Chinese===
-女官们都说，小公主将来必是全国举止最优雅的人，国王也面带笑容，欢喜地留意她。
-
-===Original===
-In the meantime, in the fisherman’s cottage far away, the real Ursula grew tall and straight as an alder, and merry and lighthearted as a bird.
-
-===Chinese===
-这时候，在远方渔夫的小屋里，真正的厄休拉出落得像赤杨一样挺拔，像小鸟一样快活无忧。
-
-===Original===
-No one came to claim her, so the good fisherman and his wife kept her and brought her up among their own little ones. She played with them on the beach, and learned her lessons with them at school, and her old life had become like a dream she barely remembered.
-
-===Chinese===
-没有人来认领她，好心的渔夫夫妇便留下她，同自己的孩子们一起抚养。她同他们在海滩上玩耍，同他们一起上学念书，从前的生活渐渐像一场梦，她几乎记不得了。
-
-===Original===
-But sometimes the mother would take out the little embroidered nightgown and show it to her, and wonder whence she came, and to whom she belonged.
-
-===Chinese===
-只是有时候，渔夫的妻子会取出那件绣花小睡裙给她看，心里疑惑她究竟从哪里来，是谁家的孩子。
-
-===Original===
-“I don’t care who I belong to,” said Ursula; “they won’t come and take me from you, and that’s all I care about.” So she grew tall and fair, and as she grew, the toy Princess, in her place at the court, grew too, and always was just like her, only that whereas Ursula’s face was sunburnt and her cheeks red, the face of the toy Princess was pale, with only a very slight tint in her cheeks.
-
-===Chinese===
-“我不管我是谁家的，”厄休拉说，“反正他们不会来把我从你们身边带走，我只管这个。”就这样，她越长越高，越长越漂亮。她长，宫里顶替她的那个玩具公主也跟着长，模样总是同她一模一样，只是厄休拉的脸晒得黑红的，两颊红扑扑，玩具公主的脸却白净净的，两颊只隐隐透出一点血色。
-
-===Original===
-Years passed, and Ursula at the cottage was a tall young woman, and Ursula at the court was thought to be the most beautiful there, and everyone admired her manners, though she never said anything but “If you please,” “No, thank you,” “Certainly,” and “Just so.”
-
-===Chinese===
-一年年过去，小屋里的厄休拉长成了亭亭玉立的少女；宫里的厄休拉也被公认为宫中第一美人，人人称道她的举止，尽管她除了“劳驾”“不，谢谢”“当然”和“正是如此”，从来不曾说别的。
-
-===Original===
-The King was now an old man, and the fisherman Mark and his wife were grey-headed. Most of their fishing was now done by their eldest son, Oliver, who was their great pride. Ursula waited on them, and cleaned the house, and did the needlework, and was so useful that they could not have done without her. The fairy Taboret had come to the cottage from time to time, unseen by anyone, to see Ursula, and always finding her healthy and merry, was pleased to think of how she had saved her from a dreadful life. But one evening when she paid them a visit, not having been there for some time, she saw something which made her pause and consider. Oliver and Ursula were standing together watching the waves, and Taboret stopped to hear what they said﻿—
-
-===Chinese===
-国王已经老了，渔夫马克和妻子也白了头。打鱼的事多半交给了大儿子奥利弗，他是老两口的骄傲。厄休拉伺候二老，收拾屋子，做针线活，处处得力，老两口离了她简直不行。仙女塔博蕾时不时隐身到小屋来看厄休拉，每回见她健康快活，想到自己把她从一种可怕的生活里救了出来，心里很是欣慰。可是有天傍晚，她隔了好些日子再来，却看见了叫她驻足沉思的一幕：奥利弗和厄休拉并肩站着看海浪，塔博蕾停下来听他们说些什么——
-
-===Original===
-“When we are married,” said Oliver, softly, “we will live in that little cottage yonder, so that we can come and see them every day. But that will not be till little Bell is old enough to take your place, for how would my mother do without you?”
-
-===Chinese===
-“等我们成了亲，”奥利弗柔声说，“就住到那边那座小屋里去，好天天回来看望他们。不过那得等小贝尔长大了能接替你才行，要不然，我娘离了你可怎么过呢？”
-
-===Original===
-“And we had better not tell them,” said Ursula, “that we mean to marry, or else the thought that they are preventing us will make them unhappy.”
-
-===Chinese===
-“咱们还是先别告诉他们我们要成亲的事，”厄休拉说，“不然他们想着是自己拦着咱们，心里会难过的。”
-
-===Original===
-When Taboret heard this she became grave, and pondered for a long time. At last she flew back to the court to see how things were going on there. She found the King in the middle of a state council. On seeing this, she at once made herself visible, when the King begged her to be seated near him, as he was always glad of her help and advice.
-
-===Chinese===
-塔博蕾听了，神色郑重起来，思量了许久。最后她飞回宫去，看看那边情形如何。她见国王正开枢密会议，便立刻现了身形。国王忙请她坐到自己身边，因为她的鼎力相助和金玉良言，是他一向求之不得的。
-
-===Original===
-“You find us,” said his Majesty, “just about to resign our sceptre into younger and more vigorous hands; in fact, we think we are growing too old to reign, and mean to abdicate in favour of our dear daughter, who will reign in our stead.”
-
-===Chinese===
-“您来得正巧，”陛下说，“我们正要把权杖交到更年轻、更有活力的手里。不瞒您说，我们自觉年老，不堪再执掌王位，打算逊位给我们的爱女，让她代我们统治。”
-
-===Original===
-“Before you do any such thing,” said Taboret, “just let me have a little private conversation with you;” and she led the King into a corner, much to his surprise and alarm.
-
-===Chinese===
-“您且慢这么办，”塔博蕾说，“先让我同您私下说几句话。”说着便把国王领到一个角落里，弄得他又惊又怕。
-
-===Original===
-In about half an hour he returned to the council, looking very white, and with a dreadful expression on his face, whilst he held a handkerchief to his eyes.
-
-===Chinese===
-约莫半个钟头后，他回到议席上，脸色惨白，神情可怕，一方手帕掩着眼睛。
-
-===Original===
-“My lords,” he faltered, “pray pardon our apparently extraordinary behaviour. We have just received a dreadful blow; we hear on authority, which we cannot doubt, that our dear, dear daughter”﻿—here sobs choked his voice, and he was almost unable to proceed﻿—“is﻿—is﻿—in fact, not our daughter at all, and only a *sham*.” Here the King sank back in his chair, overpowered with grief, and the fairy Taboret, stepping to the front, told the courtiers the whole story; how she had stolen the real Princess, because she feared they were spoiling her, and how she had placed a toy Princess in her place. The courtiers looked from one to another in surprise, but it was evident they did not believe her.
-
-===Chinese===
-“列位爱卿，”他哆哆嗦嗦地说，“恕我们这般失态。我们刚遭了一个可怕的打击：据确凿无疑的消息，我们亲爱的、亲爱的女儿”——说到这里，呜咽噎住了他的喉咙，他几乎说不下去——“她——她——其实根本不是我们的女儿，只是个*冒牌货*。”国王说完，悲伤得瘫倒在椅子里。仙女塔博蕾走上前来，把事情原原本本告诉了廷臣们：她怎样偷走了真公主，因为怕他们把她娇惯坏了；又怎样放了一个玩具公主顶替她。廷臣们面面相觑，满脸惊愕，可他们分明不信她的话。
-
-===Original===
-“The Princess is a truly charming young lady,” said the Prime Minister.
-
-===Chinese===
-“公主是位真正惹人喜爱的少女。”首相说。
-
-===Original===
-“Has your Majesty any reason to complain of her Royal Highness’s conduct?” asked the old Chancellor.
-
-===Chinese===
-“陛下可曾有什么缘由，要怪罪殿下的行止吗？”老宰相问。
-
-===Original===
-“None whatever,” sobbed the King; “she was ever an excellent daughter.”
-
-===Chinese===
-“从来没有，”国王呜咽道，“她从来是个孝顺的好女儿。”
-
-===Original===
-“Then I don’t see,” said the Chancellor, “what reason your Majesty can have for paying any attention to what this﻿—this person says.”
-
-===Chinese===
-“那么恕老臣直言，”宰相说，“陛下还有什么理由，要把这——这位的话当回事呢？”
-
-===Original===
-“If you don’t believe me, you old idiots,” cried Taboret, “call the Princess here, and I’ll soon prove my words.”
-
-===Chinese===
-“你们这些老糊涂，要是不信我，”塔博蕾喊道，“就把公主叫来，我立刻证明给你们看。”
-
-===Original===
-“By all means,” cried they.
-
-===Chinese===
-“那再好不过。”他们齐声喊道。
-
-===Original===
-So the King commanded that her Royal Highness should be summoned.
-
-===Chinese===
-于是国王下旨，宣公主上殿。
-
-===Original===
-In a few minutes she came, attended by her ladies. She said nothing, but then she never did speak till she was spoken to. So she entered, and stood in the middle of the room silently.
-
-===Chinese===
-不多时她来了，身后跟着女官们。她一言不发——本来她也从不先开口，总要等人先对她说话。她走进来，默默站在大殿中央。
-
-===Original===
-“We have desired that your presence be requested,” the King was beginning, but Taboret without any ceremony advanced towards her, and struck her lightly on the head with her wand. In a moment the head rolled on the floor, leaving the body standing motionless as before, and showing that it was but an empty shell. “Just so,” said the head, as it rolled towards the King, and he and the courtiers nearly swooned with fear.
-
-===Chinese===
-“我们方才命人请殿下前来——”国王刚开口，塔博蕾却毫不客气地抢上前去，用魔杖在她头上轻轻一敲。那颗头颅登时滚落在地，身子却仍旧一动不动站在原处，分明只是一具空壳。“正是如此。”那头颅一边朝国王滚过去一边说。国王和廷臣们吓得差点晕过去。
-
-===Original===
-When they were a little recovered, the King spoke again. “The fairy tells me,” he said, “that there is somewhere a real Princess whom she wishes us to adopt as our daughter. And in the meantime let her Royal Highness be carefully placed in a cupboard, and a general mourning be proclaimed for this dire event.”
-
-===Chinese===
-等他们稍稍定下神来，国王又开口了。“仙女告诉我，”他说，“说世上还有一位真公主，她希望我们收为女儿。眼下，且请把殿下小心安放到橱柜里去，并为这一惨事下令举国服丧。”
-
-===Original===
-So saying he glanced tenderly at the body and head, and turned weeping away.
-
-===Chinese===
-说着，他深情地望了一眼那身躯和头颅，掩面哭着转过身去。
-
-===Original===
-So it was settled that Taboret was to fetch Princess Ursula, and the King and council were to be assembled to meet her.
-
-===Chinese===
-事情就这样定了：由塔博蕾去接厄休拉公主回来，国王和枢密大臣齐集一堂迎候她。
-
-===Original===
-That evening the fairy flew to Mark’s cottage, and told them the whole truth about Ursula, and that they must part from her.
-
-===Chinese===
-当天晚上，仙女飞到马克家，把厄休拉的真情实况说了，又说他们必须同她分别了。
-
-===Original===
-Loud were their lamentations, and great their grief, when they heard she must leave them. Poor Ursula herself sobbed bitterly.
-
-===Chinese===
-听说她必须离开，一家人哭声震天，悲恸万分。可怜的厄休拉自己也哭得死去活来。
-
-===Original===
-“Never mind,” she cried after a time, “if I am really a great Princess, I will have you all to live with me. I am sure the King, my father, will wish it, when he hears how good you have all been to me.”
-
-===Chinese===
-“别难过，”过了一会儿她喊道，“要是我真是位尊贵的公主，我就接你们全家都来同我一起住。我父王听说了你们大家待我的好处，一定乐意的。”
-
-===Original===
-On the appointed day, Taboret came for Ursula in a grand coach and four, and drove her away to the court. It was a long, long drive; and she stopped on the way and had the Princess dressed in a splendid white silk dress trimmed with gold, and put pearls round her neck and in her hair, that she might appear properly at court.
-
-===Chinese===
-到了约定的日子，塔博蕾乘一辆华丽的四驾马车来接厄休拉，载着她往王宫去。车走了很久很久；半路上她停下车，让公主换上一身缀着金饰的华贵白绸裙，又在她颈间和发间戴上珍珠，好让她体体面面地出现在宫廷里。
-
-===Original===
-The King and all the council were assembled with great pomp, to greet their new Princess, and all looked grave and anxious. At last the door opened, and Taboret appeared, leading the young girl by the hand.
-
-===Chinese===
-国王和全体枢密大臣盛装列队，齐集迎接他们的新公主，个个神情肃穆而焦虑。终于门开了，塔博蕾牵着少女的手走了进来。
-
-===Original===
-“That is your father!” said she to Ursula, pointing to the King; and on this, Ursula, needing no other bidding, ran at once to him, and putting her arms round his neck, gave him a sounding kiss.
-
-===Chinese===
-“那是你的父亲！”她指着国王对厄休拉说。厄休拉也不用再多吩咐，立刻朝他跑过去，搂住他的脖子，响亮地亲了他一口。
-
-===Original===
-His Majesty almost swooned, and all the courtiers shut their eyes and shivered.
-
-===Chinese===
-陛下险些晕过去，廷臣们个个闭眼发抖。
-
-===Original===
-“This is really!” said one.
-
-===Chinese===
-“这可真是的！”一位说。
-
-===Original===
-“This is truly!” said another.
-
-===Chinese===
-“这可实在是的！”另一位说。
-
-===Original===
-“What have I done?” cried Ursula, looking from one to another, and seeing that something was wrong, but not knowing what. “Have I kissed the wrong person?” On hearing which everyone groaned.
-
-===Chinese===
-“我做错了什么？”厄休拉喊道，看看这个又看看那个，觉得有点不对，又不知道错在哪里。“难道我亲错了人？”此言一出，众人无不哀叹。
-
-===Original===
-“Come now,” cried Taboret, “if you don’t like her, I shall take her away to those who do. I’ll give you a week, and then I’ll come back and see how you’re treating her. She’s a great deal too good for any of you.” So saying she flew away: on her wand, leaving Ursula to get on with her new friends as best she might. But Ursula could not get on with them at all, as she soon began to see.
-
-===Chinese===
-“好了，”塔博蕾喊道，“你们不喜欢她，我就带她走，去找喜欢她的人。给你们一个礼拜，到时候我回来看你们怎么待她。她呀，比你们哪一个都好出百倍。”说完她跨上魔杖飞走了，留下厄休拉同这些新朋友尽力相处。可厄休拉很快就发现，她同他们根本处不来。
-
-===Original===
-If she spoke or moved they looked shocked, and at last she was so frightened and troubled by them that she burst into tears, at which they were more shocked still.
-
-===Chinese===
-她一开口、一动弹，他们就露出惊骇的神色；到后来，她被他们吓得心烦意乱，忍不住放声大哭，他们见了就更加惊骇了。
-
-===Original===
-“This is indeed a change after our sweet Princess,” said one lady to another.
-
-===Chinese===
-“比起我们那位可人疼的公主来，这可真是天壤之别啊。”一位女官对另一位说。
-
-===Original===
-“Yes, indeed,” was the answer, “when one remembers how even after her head was struck off she behaved so beautifully, and only said, ‘Just so.’ ”
-
-===Chinese===
-“可不是嘛，”对方答道，“想想看，就连头被敲下来之后，她的仪态还是那样端庄，只说了一声‘正是如此’。”
-
-===Original===
-And all the ladies disliked poor Ursula, and soon showed her their dislike. Before the end of the week, when Taboret was to return, she had grown quite thin and pale, and seemed afraid of speaking above a whisper.
-
-===Chinese===
-女官们个个讨厌可怜的厄休拉，不多久便把厌烦摆在了脸上。还没到一个礼拜，也就是塔博蕾快回来的时候，她已经变得又瘦又白，说起话来连比耳语高一点的声气都不敢了。
-
-===Original===
-“Why, what is wrong?” cried Taboret, when she returned and saw how much poor Ursula had changed. “Don’t you like being here? Aren’t they kind to you?”
-
-===Chinese===
-“哎呀，这是怎么了？”塔博蕾回来看见可怜的厄休拉变成这副样子，叫了起来，“你不喜欢住在这儿？他们待你不好吗？”
-
-===Original===
-“Take me back, dear Taboret,” cried Ursula, weeping. “Take me back to Oliver, and Philip, and Bell. As for these people, I hate them.”
-
-===Chinese===
-“带我回去吧，亲爱的塔博蕾，”厄休拉哭着喊道，“带我回奥利弗、菲利普和贝尔那儿去。至于这些人，我恨他们。”
-
-===Original===
-And she wept again.
-
-===Chinese===
-说着她又哭了。
-
-===Original===
-Taboret only smiled and patted her head, and then went into the King and courtiers.
-
-===Chinese===
-塔博蕾只是笑笑，拍拍她的头，随后便到国王和廷臣们那里去了。
-
-===Original===
-“Now, how is it,” she cried, “I find the Princess Ursula in tears? and I am sure you are making her unhappy. When you had that bit of wood-and-leather Princess, you could behave well enough to it, but now that you have a real flesh-and-blood woman, you none of you care for her.”
-
-===Chinese===
-“喂，这是怎么回事，”她喊道，“我一来就见厄休拉公主在哭？不用问，是你们叫她受了委屈。先前你们有那个木头皮革做的公主，待它倒也够体面的；如今换了有血有肉的真人，你们倒一个个都不把她放在心上了。”
-
-===Original===
-“Our late dear daughter﻿—” began the King, when the fairy interrupted him.
-
-===Chinese===
-“我们先前那位亲爱的女儿——”国王刚开口，仙女便打断了他。
-
-===Original===
-“I do believe,” she said, “that you would like to have the doll back again. Now I will give you your choice. Which will you have﻿—my Princess Ursula, the real one, or your Princess Ursula, the sham?”
-
-===Chinese===
-“我算是看明白了，”她说，“你们是想把那布娃娃要回去。好，我让你们自己挑。你们要哪一个——我的厄休拉公主，真的，还是你们的厄休拉公主，假的？”
-
-===Original===
-The King sank back into his chair. “I am not equal to this,” he said: “summon the council, and let them settle it by vote.” So the council were summoned, and the fairy explained to them why they were wanted.
-
-===Chinese===
-国王颓然坐回椅子里。“这么大的事我裁夺不了，”他说，“召枢密会议来，叫他们投票定夺吧。”于是枢密大臣们被召了来，仙女向他们说明了缘由。
-
-===Original===
-“Let both Princesses be fetched,” she said; and the toy Princess was brought in with great care from her cupboard, and her head stood on the table beside her, and the real Princess came in with her eyes still red from crying and her bosom heaving.
-
-===Chinese===
-“把两位公主都请来吧。”她说。玩具公主被小心翼翼地从橱柜里捧了出来，头颅端端正正立在桌上她身旁；真公主走了进来，眼睛还哭得通红，胸脯一起一伏。
-
-===Original===
-“I should think there could be no doubt which one would prefer,” said the Prime Minister to the Chancellor.
-
-===Chinese===
-“我想，该选哪一个，总不至于有什么疑问吧。”首相对宰相说。
-
-===Original===
-“I should think not either,” answered the Chancellor.
-
-===Chinese===
-“我也想不出会有什么疑问。”宰相答道。
-
-===Original===
-“Then vote,” said Taboret; and they all voted, and every vote was for the sham Ursula, and not one for the real one. Taboret only laughed.
-
-===Chinese===
-“那就投票吧。”塔博蕾说。于是众人投票，票票都投给假的厄休拉，没有一票投给真的。塔博蕾只是笑。
-
-===Original===
-“You are a pack of sillies and idiots,” she said, “but you shall have what you want;” and she picked up the head, and with a wave of her wand stuck it on to the body, and it moved round slowly and said, “Certainly,” just in its old voice; and on hearing this, all the courtiers gave something as like a cheer as they thought polite, whilst the old King could not speak for joy.
-
-===Chinese===
-“你们是一帮傻子和笨蛋，”她说，“可你们想要什么，就叫你们得什么。”说罢她拾起那头颅，魔杖一挥，把它安回身子上。头颅缓缓转了一圈，用它从前的嗓音说了声“当然”。廷臣们一听，都发出了自认为不失体面的欢呼，老国王更是欢喜得说不出话来。
-
-===Original===
-“We will,” he cried, “at once make our arrangements for abdicating and leaving the government in the hands of our dear daughter;” and on hearing this the courtiers all applauded again.
-
-===Chinese===
-“我们即刻安排逊位，”他喊道，“把国政交到我们亲爱的女儿手里。”廷臣们听了，又齐声喝彩。
-
-===Original===
-But Taboret laughed scornfully, and taking up the real Ursula in her arms, flew back with her to Mark’s cottage.
-
-===Chinese===
-塔博蕾却冷冷一笑，抱起真正的厄休拉，带着她飞回马克家的小屋去了。
-
-===Original===
-In the evening the city was illuminated, and there were great rejoicings at the recovery of the Princess, but Ursula remained in the cottage and married Oliver, and lived happily with him for the rest of her life.
-
-===Chinese===
-当天晚上，城里张灯结彩，为公主失而复得举行盛大的欢庆；可厄休拉留在了小渔屋里，嫁给了奥利弗，同他幸福地过了一辈子。
-
 ## On a Pincushion / 针插之上
 
 ===Original===
@@ -733,6 +41,1530 @@ After a pause the Shawl-pin said, “I wish those Bracelets up there would leave
 
 ===Chinese===
 “我来讲一个，”胸针说，“这故事我知道千真万确，因为那时我还没被切割、没被打磨，事情发生的地方，我本人就在场。”说罢清了清嗓子，胸针便这样讲了起来。
+
+### The Story of Vain Lamorna / 虚荣的拉莫娜的故事
+
+===Original===
+A pretty young girl was standing by a brook, bending over it talking to her own reflection.
+
+===Chinese===
+一个俊俏的姑娘站在溪边，俯下身去，同水中自己的影子说话。
+
+===Original===
+“You are so pretty!” she said. “There is not such a pretty face as yours in all the village.”
+
+===Chinese===
+“你多俊啊！”她说，“全村也找不出第二张像你这样俊的脸。”
+
+===Original===
+The girl’s name was Lamorna, and she was the daughter of a farmer. Everyone told her she was very pretty, and so indeed she was. She had bright brown hair and big brown eyes, and a mouth like a rosebud. The brook by which she stood ran into the sea about half a mile farther down, and it was full of water people. Water people are a sort of elves, who live beneath the water, and never come to the surface, because if they were to breathe the air they would die.
+
+===Chinese===
+这姑娘名叫拉莫娜（Lamorna），是个农夫的女儿。人人都说她俊，她也确实俊。她有一头亮棕色的头发，一双棕色的大眼睛，一张玫瑰花苞似的小嘴。她身旁那条小溪再往下约莫半英里便流入大海，溪里住满了水中人（water people）。水中人是一类小精灵，住在水底下，从不到水面上来，因为一呼吸空气，他们就会死。
+
+===Original===
+They are not mermaids, but are shaped exactly like men, only they are never more than two or three inches high. They are very kindly and well-disposed towards human beings, and never hurt anyone who does not hurt them.
+
+===Chinese===
+他们不是美人鱼，模样倒同人一模一样，只是个子从来不超过两三英寸高。他们对人类和和气气，从不伤害不伤害他们的人。
+
+===Original===
+But when the little water people flitted up and down under the water, and heard what Lamorna said as she bent over the brook, they shook their heads and sighed and said—
+
+===Chinese===
+可是，当这些小小的水中人在水底游来游去，听见拉莫娜俯在溪边说的那些话，他们便摇着头，叹着气说——
+
+===Original===
+“Lamorna! Lamorna! you will come to no good end if you are so vain.” But Lamorna did not hear them, and went on just the same, watching her fair face, and smiling that she might see her pretty row of white teeth; and there she stayed till the clock struck six, and she started away in a fright, knowing she would be late, to get her father’s supper, and he would be angry with her.
+
+===Chinese===
+“拉莫娜！拉莫娜！你这样虚荣，将来不会有好下场。”可是拉莫娜听不见他们，照旧端详着自己那张漂亮的脸，还特意微笑，好看看自己那口整齐漂亮的白牙。她在那儿一直待到钟敲六点，才慌忙抽身跑开——她知道要迟了，父亲的晚饭还没做，他要发火的。
+
+===Original===
+No sooner was she gone than there came down to the side of the brook a young fisherman, who had been watching her unperceived. He went to his boat, and pushing it off rowed out to sea and began to fish. His name was Erick, and the water people knew him well. They often watched him, and knew that he was neither cruel nor wicked, but always was careful not to torture the fish he caught, but killed them at once. So they all liked him, and threw the best fish under his boat. Today he seemed very sad, and sat leaning his head on his hand, scarcely noticing his lines.
+
+===Chinese===
+她前脚刚走，一个年轻的渔夫便来到溪边——他一直在暗地里望着她。他走到自己的小船旁，把船推离岸，划出海去，开始下钓。他名叫埃里克（Erick），水中人都同他熟。他们常常望着他，知道他既不残忍也不狠毒，钓上鱼来总是小心着不折磨它们，而是一下子弄死。所以他们都喜欢他，把最好的鱼赶到他船底下。今天他看上去很伤心，坐在那儿，一手托着头，几乎忘了照看钓线。
+
+===Original===
+“Ah, Lamorna!” he sighed to himself, “when we were children you said you loved me, and promised me to be my wife, and now you will not speak to me, though you know how I love you.”
+
+===Chinese===
+“唉，拉莫娜！”他暗自叹道，“小时候你说过你爱我，答应过要做我的妻子；如今你连话都不同我讲了，虽然你知道我多爱你。”
+
+===Original===
+The water people had all gathered around his boat, and when they heard this they shook their heads and looked very grave.
+
+===Chinese===
+水中人都围拢到他船边，听了这话，他们摇摇头，神色十分凝重。
+
+===Original===
+“So it is all for Lamorna,” cried one, “worthless Lamorna, who does nothing but look at her own reflection, and loves nothing so much as her own pretty face.”
+
+===Chinese===
+“原来都是为了拉莫娜，”一个喊道，“那个没用的拉莫娜，成天什么也不做，只顾照自己的影子，天底下她最爱的，就是自己那张俊脸。”
+
+===Original===
+“Who is she,” said another, “that she should scorn the love of a good young man like Erick? She has nothing but her good looks, and they will soon leave her. How can we punish her?”
+
+===Chinese===
+“她算老几，”另一个说，“竟看不起埃里克这样好后生的爱情？她除了那张脸什么也没有，而那张脸很快就要离开她了。咱们怎么罚罚她？”
+
+===Original===
+“Nay,” said a third; “what good will it do to Erick for us to punish her? Rather let us think how we can cure her of her vanity and win him her love.”
+
+===Chinese===
+“不，”第三个说，“咱们罚她，对埃里克有什么好处？不如想想怎么治好她的虚荣，再替他赢得她的爱。”
+
+===Original===
+“But you can never cure her of her vanity;” said the first, “as long as she can see herself in her looking-glass or the brook; while she can see her own face, she will continue to be vain and foolish.”
+
+===Chinese===
+“可她的虚荣是治不好的，”头一个说，“只要她还照得见镜子、照得见溪水；她照得见自己那张脸一天，就要虚荣一天、傻一天。”
+
+===Original===
+“Then what is to be done?” they cried all together; and there was silence, till at last a very wise old water elf spoke up and said—
+
+===Chinese===
+“那可怎么办呢？”他们齐声喊道。一片沉默之后，终于有一位非常睿智的老水精灵开了口，说——
+
+===Original===
+“We cannot keep her from looking in glasses or in the brook. There is only one thing, therefore, to be done. It will be difficult, but it is quite possible. We must wait till she is leaning over the water looking at herself, and then we must steal her reflection.”
+
+===Chinese===
+“咱们拦不住她照镜子、照溪水。所以只有一条路可走。这事难办，可办得到。咱们得等她俯在水上照自己的时候，把她的倒影偷走。”
+
+===Original===
+On hearing this all the elves gave a loud cheer. “You have got it,” they cried. “Ah, what a fine thing it is to have a mind like that!”
+
+===Chinese===
+众精灵一听，齐声欢呼。“您想出来了！”他们喊道，“啊，有这样的头脑，多了不起！”
+
+===Original===
+“If my poor dear son had not imprudently gone over the top looking after a flying fish, and so been suffocated, he would have grown up just such another,” said a lady elf with a sigh.
+
+===Chinese===
+“我那可怜的宝贝儿子，要不是冒冒失失地追一条飞鱼、越出了水顶闷死了，长大了准也是这样的人物。”一位精灵太太叹道。
+
+===Original===
+“With such a mind as that,” said another old lady elf solemnly, “one could rule countries or take cities.”
+
+===Chinese===
+“有这样的头脑，”另一位精灵太太一本正经地说，“都能安邦，都能攻城呢。”
+
+===Original===
+On this, the old elf who had made the suggestion bowed all round and smiled pleasantly, for he was a great favourite with the lady elves, and prided himself on his good manners.
+
+===Chinese===
+听了这话，出主意的那位老精灵四下作揖，笑吟吟的——他在精灵太太们中间本是最得宠的，对自己的好风度颇为得意。
+
+===Original===
+“We now have to think,” he went on, “how this can be done, for reflections are such difficult things to keep under water when one has got them, and rise to the top like bubbles. We must make a number of sand ropes to catch it with, and all pull it down together at a given signal.”
+
+===Chinese===
+“现在咱们得想想这事怎么办，”他接着说，“倒影这东西，到手之后要摁在水里可不容易，它们像气泡一样直往水面上冒。咱们得搓许多沙绳去捉它，再约好信号，一齐把它拽下来。”
+
+===Original===
+“But,” said a very young elf, “she still will be able to go and look at herself in her looking-glass.”
+
+===Chinese===
+“可是，”一个很年幼的精灵说，“她还是可以回家，对着镜子照自己呀。”
+
+===Original===
+On hearing this the elves all burst into a scornful laugh, and would have scolded the young elf for talking about what he did not understand; but the wise old elf stopped them with a wave of his hand, and said that he himself would explain to the young elf his mistake, as he was never angry with ignorance in the young, but he wished rather to correct it than blame it.
+
+===Chinese===
+众精灵一听，齐声冷笑起来，本要斥责这小精灵不懂装懂；睿智的老精灵摆手拦住了他们，说自己亲自来给小精灵讲明白他错在哪里——他从不对年幼者的无知动气，只想纠正，不想责备。
+
+===Original===
+“Do not suppose, my young friend,” he said, blandly, “that people have more than one reflection. It is a common mistake to suppose so, but in reality there is only one reflection to each object; only, as the object moves before a glass, the reflection moves too, so that all sides of it are shown. If we can steal this vain girl’s image as she leans over the brook, she will not be able to see herself in any glass.” He stopped, and all the elves applauded his wisdom again; and the young elf felt quite ashamed of his mistake.
+
+===Chinese===
+“我的小朋友，你可不要以为，”他温文和善地说，“一个人有好几个倒影。人人都这么以为，其实每样东西只有一个倒影；只是东西在镜前移动，倒影也跟着动，才把它的四面八方都照了出来。咱们只消趁这虚荣的姑娘俯在溪边，把她的影像偷走，那她照什么镜子，也照不见自己了。”他停下来，众精灵又为他的智慧鼓掌，小精灵则羞得满脸通红。
+
+===Original===
+But now everyone began to think of how this thing was to be done, and all busied themselves making sand ropes, with which the reflection was to be caught and tied. They agreed that it could be best secured by moonlight, when the water was very smooth; and on every moonlight night some of them waited near the surface, to see if it appeared, and give warning to the others.
+
+===Chinese===
+于是大家开始琢磨这件事该怎么办，人人都忙着搓沙绳，好去捉那倒影、捆那倒影。他们商量定了：最好趁月光下水面最平的时候动手。此后每逢月夜，总有几个守在近水面处，看倒影出不出来，好给大伙儿报信。
+
+===Original===
+But Lamorna of course knew nothing of all these plans, and was still happy looking at herself in her glass, and never thinking of poor Erick.
+
+===Chinese===
+这些打算，拉莫娜自然一概不知，照旧快快活活地对着镜子自我欣赏，从不把可怜的埃里克放在心上。
+
+===Original===
+When he came to see her in the evening, and sat by the fire watching her, she did not notice him, but kept her eyes fixed on the mirror over the chimneypiece, and if he spoke to her of his love, she would laugh and turn away. Then if he sighed she would laugh still more and say—
+
+===Chinese===
+晚上他来看她，坐在炉边望着她，她也不理会，只顾盯着壁炉架上方那面镜子；他若对她说起他的爱情，她就笑着扭过头去。他若叹气，她就笑得更响，说——
+
+===Original===
+“Get yourself a wife, my good Erick; that will stop your sighing.”
+
+===Chinese===
+“给你自己娶个媳妇吧，我的好埃里克；那样你就不叹气了。”
+
+===Original===
+“I never can have any wife but you, Lamorna,” he would answer.
+
+===Chinese===
+“除了你，我这辈子谁也不娶，拉莫娜。”他总是这样回答。
+
+===Original===
+“Then you will have to wait a long time single,” she returned merrily; “I do not mean to marry for ages—perhaps never—certainly not a fisherman.”
+
+===Chinese===
+“那你就打着光棍慢慢等吧，”她快快活活地回敬，“多少年内我不打算嫁人——兴许永远不嫁——反正绝不嫁渔夫。”
+
+===Original===
+One night, when he went in to see her, he found her standing at the door looking at the moon, which shone brightly.
+
+===Chinese===
+一天晚上，他进屋来看她，见她站在门口望着明月，月光正亮。
+
+===Original===
+“Let us take a walk,” he said; “let us go down to the sea.”
+
+===Chinese===
+“咱们出去走走吧，”他说，“到海边去。”
+
+===Original===
+“Yes,” said Lamorna, “I will come;” and first she ran into the house, and fetched a scarlet handkerchief, and tied it over her head, not because she was cold, but because she thought it made her look prettier.
+
+===Chinese===
+“好，”拉莫娜说，“我来。”她先跑进屋，取来一条猩红的头巾兜在头上——倒不是冷，是觉得那样更好看。
+
+===Original===
+“Let us go down to the water’s edge,” said she, taking Erick’s arm; and then they strolled down to the beach together.
+
+===Chinese===
+“咱们到水边去吧。”她说着，挽起埃里克的胳膊，两人便一路缓步走到海滩上。
+
+===Original===
+The sea was smooth as glass, and the bright big moon made it almost as bright as day. A row of steep rocks stood out into the sea, and on to these Lamorna would go, because she wanted to bend over and see herself in her scarlet handkerchief in the moonlight. So they sat down on the edge of the rocks, and Lamorna leaned down till she could see all her figure and her pretty face in the deep clear water. And, when they saw her appearing, the elves who watched gave notice to all the others, who stood waiting in a crowd with their ropes in their hands.
+
+===Chinese===
+海面平得像玻璃，又大又亮的月亮把海上照得几乎同白昼一样。一排陡峭的礁石伸进海里，拉莫娜偏要上那礁石去，因为她想俯下身，看看月光下兜着猩红头巾的自己。两人便在礁石边上坐下，拉莫娜俯下身去，直到清亮深深的水里照出她整个人影和她那张俊脸。守望的精灵们一见她露面，立刻给其余的报信，众人手拿沙绳，正成群守候着。
+
+===Original===
+“Look at the moon, dear Lamorna,” said Erick. “See how beautiful it is!”
+
+===Chinese===
+“看看月亮吧，亲爱的拉莫娜，”埃里克说，“多美呀！”
+
+===Original===
+“Yes, it is lovely,” said she. But she did not lift her eyes from her own image. Then, at a given signal, the water elves threw up their sand ropes, and caught her reflection, and all pulled it together, and Lamorna started back with a shudder.
+
+===Chinese===
+“是啊，真美。”她说，眼睛却始终没离开自己的影子。这时，信号一响，水精灵们甩起沙绳，兜住了她的倒影，一齐往下一拽。拉莫娜打了个寒噤，猛地缩回身来。
+
+===Original===
+“Erick,” she cried, gasping, “is anything the matter with the moon? Is it gone behind a cloud?”
+
+===Chinese===
+“埃里克，”她喘着气喊道，“月亮出什么事了？是不是叫云遮住了？”
+
+===Original===
+“No,” said Erick, surprised; “see, there it is, as bright as ever.”
+
+===Chinese===
+“没有啊，”埃里克吃惊地说，“瞧，月亮好好在那儿，同先前一样亮。”
+
+===Original===
+Lamorna bent over the water again, and again drew back trembling, for her pretty reflection had quite disappeared, and she could see it nowhere.
+
+===Chinese===
+拉莫娜又俯身向水面，又哆哆嗦嗦缩了回来——她那俊俏的倒影完全不见了，哪儿也找不着。
+
+===Original===
+“Erick,” she cried, “I don’t feel well. Will you help me to go home?”
+
+===Chinese===
+“埃里克，”她喊道，“我不舒服。你扶我回家好吗？”
+
+===Original===
+Erick jumped up at once, and lifted her tenderly across the rocks, and helped her up the beach to her house.
+
+===Chinese===
+埃里克立刻跳起来，温存地扶她越过礁石，搀着她走上海滩，把她送到家。
+
+===Original===
+Meantime the water elves were almost wild with delight. They were pleased at the thought that they were helping Erick; but they were also pleased for themselves, that they had got such a pretty new plaything as Lamorna’s reflection. It was thirty times as big as any of them, and they had to keep it tied down, lest it should rise to the surface and float away. So they found a special grotto for it—between some large rocks, and there they fastened it down—and all were allowed to look at it, though no one might touch it, for fear it should be injured. It looked very pretty, with the bright red kerchief over the head, and the lips smiling sweetly just as Lamorna’s had smiled when she bent over the water.
+
+===Chinese===
+这时候，水精灵们欢喜得都快疯了。想到是在帮埃里克，他们高兴；想到自己也得了一件新鲜玩物——拉莫娜的倒影这样漂亮，他们同样高兴。那倒影比他们哪个都大上三十倍，得牢牢捆住，生怕它浮上水面漂走。他们专给它寻了一处洞府——在几块大礁石中间——把它捆在那里。谁都可以去看，谁也不许碰，怕碰坏了。它好看极了：头上兜着鲜红的头巾，嘴唇甜甜地微笑，正像拉莫娜俯在水面上时那样笑着。
+
+===Original===
+“Now we know how she did her hair, and can do ours like it,” said the young maiden elves; and they were never tired of examining it. At last one said—
+
+===Chinese===
+“这下我们知道她是怎么梳的头了，咱们也照着梳。”年轻的精灵姑娘们说，怎么看也看不厌。终于有一个说——
+
+===Original===
+“It is so pretty, and poor Lamorna can never see it now. Shall we never set it free, and let it return to her?”
+
+===Chinese===
+“它这么好看，可怜的拉莫娜却再也看不见它了。咱们就永远不放了它、让它回到她那儿去吗？”
+
+===Original===
+“On the day that she no longer cares about it, when she has ceased to be vain,” said the old elf gravely, “we will cut its ropes, and it will fly to her wherever she is.”
+
+===Chinese===
+“等到她不再把它放在心上、不再虚荣的那一天，”老精灵庄重地说，“咱们就剪断绳子，它自己会飞到她身边去，无论她在哪儿。”
+
+===Original===
+“But she may have grown old by then, and have changed so much that it would not know her,” said the young elf.
+
+===Chinese===
+“可到那时她也许老了，变得那么厉害，它认不得她了。”小精灵说。
+
+===Original===
+“Then it will change too,” said the old elf; “if even a wrinkle comes on Lamorna’s face it will at once appear on the face of her image here, and should her hair become grey its hair would be grey also.”
+
+===Chinese===
+“那它也会跟着变，”老精灵说，“拉莫娜脸上哪怕添一条皱纹，立刻也会爬上它这儿这张脸；她的头发要是白了，它的头发也要白。”
+
+===Original===
+“Then it will be very amusing,” cried the elves; “we can watch it and know how Lamorna is going on, and if she looks well or ill.”
+
+===Chinese===
+“那可有意思了，”精灵们喊道，“咱们看着它，就知道拉莫娜过得怎么样，气色是好是坏。”
+
+===Original===
+When Lamorna got home she felt frightened and uncomfortable, and she was cross with Erick for looking at her.
+
+===Chinese===
+拉莫娜到了家，心里又害怕又不自在，埃里克望着她，她还恼了他。
+
+===Original===
+“Erick,” she said, “don’t you know that it’s very rude to stare?”
+
+===Chinese===
+“埃里克，”她说，“你不知道直勾勾盯着人看，是很失礼的吗？”
+
+===Original===
+“Dear Lamorna, I feared you were ill,” said Erick, humbly.
+
+===Chinese===
+“亲爱的拉莫娜，我是怕你病了。”埃里克低声下气地说。
+
+===Original===
+“I am not ill,” said Lamorna, pouting; “so do look another way.”
+
+===Chinese===
+“我才没病，”拉莫娜噘着嘴说，“你往别处看吧。”
+
+===Original===
+“I shall never be able to please you, Lamorna,” said Erick, sighing, as he looked away. “Are you determined always to be unkind to me?”
+
+===Chinese===
+“我永远也讨不了你的欢心了，拉莫娜，”埃里克叹着气说，把目光挪开，“你是打定了主意，要一直这样狠心待我吗？”
+
+===Original===
+“Oh, don’t talk so, Erick,” cried Lamorna. “How you tease me!”
+
+===Chinese===
+“哦，别这么说，埃里克，”拉莫娜喊道，“你多会折磨人哪！”
+
+===Original===
+“Do I tease you?” said Erick, very gravely. “I won’t do so any more;” and he got up and kissed her forehead, and went away without saying another word.
+
+===Chinese===
+“我折磨你？”埃里克正色说，“那我再也不了。”他起身吻了吻她的额头，一句话没再说，走了。
+
+===Original===
+When Lamorna was left alone, she jumped up and ran to the looking-glass, in her usual way; but when she looked in it she stood still, staring in surprise, for she saw nothing!
+
+===Chinese===
+屋里只剩拉莫娜一人，她照老习惯，一骨碌爬起来跑到镜子跟前；可她往镜里一照，竟愣在那里，惊得直瞪眼——她什么也照不见！
+
+===Original===
+“There must be something wrong with the light,” she said, and she moved the candles; but when she turned again to the glass it was just the same. She saw the reflection of the room—only her own image was wanting.
+
+===Chinese===
+“一定是灯光不对。”她说着，把蜡烛挪了挪；再回头照镜子，还是老样子。屋里样样都照得见——单单少了她自己的影子。
+
+===Original===
+“I declare it makes one feel quite uncomfortable,” she said. “I must be ill. I’ll go to bed at once; tomorrow, doubtless, I shall wake up quite well.” So she went to bed.
+
+===Chinese===
+“说真的，这叫人心里发毛，”她说，“我准是病了。我这就睡觉；明天一觉醒来，保准什么事都没有。”她便上床睡了。
+
+===Original===
+Next morning she sprang up when the first rays of the sun shone in at the window, and ran at once to her looking-glass. But it was just the same as the previous evening. No likeness of herself could she see. At last she began to cry outright.
+
+===Chinese===
+第二天一早，头一线太阳照进窗子，她一跃而起，立刻奔到镜子跟前。可镜子同头天晚上一模一样，她怎么也照不见自己的模样。终于，她放声大哭起来。
+
+===Original===
+“I never heard of such an absurd thing!” she sobbed. “Not to be able to see one’s own face in the glass. Either I must be very ill, or else something must be wrong with the glasses. And I dare not tell anyone, for fear they should laugh or think I’m going mad. But I think I’ll go down and tell Erick about it. He won’t laugh at me, at any rate.”
+
+===Chinese===
+“我从来没听说过这么荒唐的事！”她抽抽搭搭地哭道，“自己的脸，镜子里竟照不见！要么我病得不轻，要么这些镜子出了毛病。可我又不敢告诉人，怕人家笑话，还当我疯了。不过我想，我还是下楼去，把这事告诉埃里克吧。无论如何，他是不会笑话我的。”
+
+===Original===
+So she dressed as quickly as she could; but when she had to do her hair without seeing it she cried again till her eyes were red. She would not look in a glass all day, but when the evening came she went down the village to the cottage where Erick lived. She tapped at the door, and it was opened by Erick’s mother, who stood behind it with a pale face and red eyes.
+
+===Chinese===
+于是她急急忙忙穿好衣裳；可摸着黑梳头，看不见，又哭了一场，哭得眼睛通红。一整天她没照一回镜子；到了晚上，她往村子那头去，到埃里克住的小屋。她敲敲门，开门的是埃里克的母亲，只见她躲在门后，脸色苍白，眼睛红红的。
+
+===Original===
+“Can I speak to Erick?” asked Lamorna.
+
+===Chinese===
+“我能同埃里克说句话吗？”拉莫娜问。
+
+===Original===
+“You cannot speak to him, for he is not here,” said his mother, coldly. “And it is all your doing. He was so grieved by the unkind things you said to him last night that he could not bear to stay here any longer, so he is gone to enlist for a soldier, and go to the war;” and his mother began to cry afresh. Lamorna stared in surprise.
+
+===Chinese===
+“你同他说不上话了，他不在家，”他母亲冷冷地说，“这都怪你。昨晚你说的那些狠心话，伤得他再也待不下去，他投军打仗去了。”说着他母亲又哭起来。拉莫娜怔住了。
+
+===Original===
+“Why, how could it be my doing?” she said. “If Erick was so silly as to mind what I said, I can’t help that,” and she turned away in a huff. “But he needn’t have gone away just now,” she added, beginning to whimper, “for I wanted to speak to him.”
+
+===Chinese===
+“咦，怎么会怪我？”她说，“埃里克要是傻到把我那些话当了真，那我也没法子。”她气呼呼地转过身去。“可他也犯不着偏偏这会儿走，”她又呜呜咽咽地补了一句，“我还有话要同他说呢。”
+
+===Original===
+“Then you should not have been so cruel to him,” said his mother; and she looked closely at Lamorna, to see if she showed signs of repentance.
+
+===Chinese===
+“那你先前就不该那样狠心待他。”他母亲说着，把拉莫娜细细端详，看她有没有一点悔意。
+
+===Original===
+“Why are you looking at me?” cried Lamorna. “Have I done my hair badly, or do I look amiss?” for she felt frightened as she could not see herself, lest her looks might have changed.
+
+===Chinese===
+“您盯着我看什么？”拉莫娜喊道，“是我头发梳坏了，还是我脸色不对？”——她照不见自己，心里直发慌，生怕模样已经变了。
+
+===Original===
+“You are a vain, heartless girl, Lamorna,” cried the woman, angrily. “I only looked at you to see if you were sorry that Erick had gone, and you are thinking all the time of your own looks, forsooth!” and she slammed the door in her face.
+
+===Chinese===
+“你是个虚荣、没心肝的姑娘，拉莫娜，”妇人怒冲冲地喊道，“我瞧你，不过是想看你是不是为埃里克走了难过；你倒好，一心想的还是你那张脸！”说罢砰的一声，当着她的面把门关上了。
+
+===Original===
+Lamorna turned back and went home. She tried to laugh when she told her father that Erick had gone to the war; but in reality she felt far more inclined to cry.
+
+===Chinese===
+拉莫娜转身回家去了。她告诉父亲埃里克打仗去了，还强装出笑来；其实她心里想的，倒不如说是哭。
+
+===Original===
+“I should not have minded telling Erick,” she thought, “but I should not dare to say anything to anyone else, lest they should think me mad.”
+
+===Chinese===
+“这事告诉埃里克倒不打紧，”她想，“可换成别人，我说什么也不敢开口，怕人家当我疯了。”
+
+===Original===
+As the time passed away, and she had new dresses and could not see herself in them, she cried afresh.
+
+===Chinese===
+日子过去，她添了新衣裳，却照不见自己穿上它们的模样，又哭了一场。
+
+===Original===
+“I don’t know what I shall do,” she sobbed, as she stood in front of a looking-glass in a fine new dress that she had never worn before, and yet could not see herself in it. “I believe I shall go out of my mind. And I daresay I am growing frightfully ugly without knowing it.” And she began to fret, and lie awake at night, and grow quite pale and thin.
+
+===Chinese===
+“我不知道自己可怎么办，”她站在镜子前呜呜咽咽地说——身上穿着一件从没上过身的新裙子，镜子里却照不见自己。“我看我要疯了。没准儿我已经丑得吓人，自己还不知道呢。”她开始焦心，夜里睡不着觉，人也变得又黄又瘦。
+
+===Original===
+“What is the matter with you. Lamorna?” said one of the neighbours. “You’re growing quite thin. You mustn’t get to look like that at your age, or you’ll lose all your good looks;” and Lamorna shivered with fear as she listened. And again, another woman said to her, “Lamorna, you’ve not done your hair well today. You must not grow untidy, or you’ll never look pretty;” and Lamorna, who knew that her hair was not so well done because she could not see it, ran away to hide her tears.
+
+===Chinese===
+“你是怎么了，拉莫娜？”一位邻居说，“你瘦多啦。年纪轻轻的可不能熬成这副模样，不然你那张俊脸可就全毁了。”拉莫娜听着，吓得直打颤。后来又有一位妇人对她说：“拉莫娜，你今天头发梳得不好。可不能邋遢下去，不然你再也俊不起来啦。”拉莫娜知道头发正是由于照不见才没梳好，便跑开去，偷偷藏起眼泪。
+
+===Original===
+So a year passed, and nothing had been heard of Erick.
+
+===Chinese===
+就这样过了一年，埃里克音信全无。
+
+===Original===
+Lamorna had plenty of other lovers, but as she grew cross and bad-tempered, and her enticing looks began to leave her, her lovers left her too.
+
+===Chinese===
+拉莫娜的追求者原本不少，可她脾气越来越坏，那副招人的模样也渐渐离她而去，追求者们也就都散了。
+
+===Original===
+Every year there was a great fair held in the village, to which Lamorna had always gone, dressed in her best, and looking her prettiest; so when the time came round for the fair again, she determined to go, and to dress herself as smartly as possible, that no one might say she was less pretty than formerly. So she chose the prettiest dress she could find, and trimmed it with cherry-coloured ribbons, and then she took out her hat, and looked at it, and thought it was too plain.
+
+===Chinese===
+每年村里都要办一个大集市，拉莫娜从前年年都去，穿上最好的衣裳，打扮得漂漂亮亮。又到了赶集的日子，她打定主意还是要去，还要尽量打扮得花枝招展，好叫人说不出她比从前逊色半分。她挑了能寻见的最好看的一条裙子，缀上樱桃色的缎带，又取出帽子来端详，只嫌太素净。
+
+===Original===
+“If I could get a new feather for it,” she said, “or some flowers, it would be much better. I’ll go out and see what I can find.”
+
+===Chinese===
+“要是能给它插根新羽毛，”她说，“或者添几朵花，就好多了。我出去看看，能寻点什么来。”
+
+===Original===
+She went to the village and looked at all the shop windows, and saw nothing that would suit her; so then she turned into the fields, thinking she would pick some flowers to make a wreath instead.
+
+===Chinese===
+她到村里逛遍了所有的橱窗，没一样中意的，便拐进田野里，想着不如摘些野花，编个花环也好。
+
+===Original===
+She looked in all the banks and hedges, but all the flowers she saw she thought too plain, and she threw them away as soon as she had gathered them.
+
+===Chinese===
+她寻遍了田埂和树篱，可见到的花她都嫌太素净，摘到手，转身就扔了。
+
+===Original===
+“If I can’t find anything prettier than these,” she said, “I will not go to the fair at all,” and she began to be cross.
+
+===Chinese===
+“要是找不见比这些更好看的，”她说，“我干脆就不去赶集了。”她开始恼起来。
+
+===Original===
+At last she came to a large old tree, and on one of its lowest boughs was seated the loveliest bird she had ever seen in her life. Its body was bright blue, but its wings were striped gold and green, and it shone as if it had been set with jewels.
+
+===Chinese===
+终于，她来到一棵高大的老树前，只见最低的一根枝上，栖着她生平见过的最可爱的一只鸟。鸟身是亮蓝的，翅膀却是金色和绿色相间的条纹，浑身闪闪发亮，像镶满了宝石。
+
+===Original===
+“Oh, what a beauty!” thought Lamorna; “if I could but get some of its feathers for my hat, how happy I should be!” and she looked at the bird longingly. Presently she took up a large stone, and going softly under the tree, threw it up at the bird, but the stone fell on the other side and missed the bird, who sat quite still and did not stir.
+
+===Chinese===
+“哦，多漂亮啊！”拉莫娜心想，“要是能弄到它几根羽毛插帽子上，我该多高兴！”她眼巴巴地望着那鸟。不一会儿，她拾起一块大石头，蹑手蹑脚绕到树下，朝鸟掷上去；石头落在另一头，没打中，那鸟一动也不动。
+
+===Original===
+“You silly creature!” said Lamorna, “if you sit so still, I shall easily be able to catch you.” So she ran to the back of the tree and climbed up it on to the lowest bough, and bending across tried to seize the bird. But the bird fluttered in her grasp, and she lost her balance and fell from the bough on her face. Underneath the tree was a little heap of sharp stones, on to which Lamorna fell, and her face was cut right across, and the blood gushed out. At first she lost her senses with the fall, but she soon recovered herself and started up and ran home crying. Of course she could not see the cut, but she felt the blood flowing down, and she washed and bandaged it as best she could. But when her father came in he stared at her in surprise.
+
+===Chinese===
+“你这傻东西！”拉莫娜说，“你坐着不动，我还不容易抓吗？”她便跑到树后，攀着树爬上去，上了最低的那根枝，探过身去捉那鸟。可鸟在她手里扑腾，她一个没站稳，脸朝下从枝上摔了下去。树底下正好堆着一小堆尖石头，拉莫娜恰恰摔在石堆上，脸上划开一道大口子，血涌了出来。她当场摔得不省人事，好在不久便缓过来，爬起身，哭着跑回家去。伤口她自己自然看不见，只觉得血往下淌，她尽力洗了洗，包扎上。可父亲一进门，就吃惊地直盯着她。
+
+===Original===
+“Why, girl,” he cried, “what have you done to yourself?”
+
+===Chinese===
+“哎呀，丫头，”他喊道，“你把自己弄成什么样了？”
+
+===Original===
+“I have fallen down and cut my face,” said Lamorna shortly.
+
+===Chinese===
+“摔了一跤，划破了脸。”拉莫娜没好气地说。
+
+===Original===
+“Cut your face—that you have, and a bad cut too. But what made you put on the plaster like that—half on and half off? I’ll go out and ask some of the women to come in and do it for you, if you can’t manage it better than that for yourself.”
+
+===Chinese===
+“划破了脸——可不是，还划得不轻。可你怎么把膏药贴成那样——一半贴着，一半翘着？你要是连自己都伺候不好，我出去请几位大娘来，替你贴吧。”
+
+===Original===
+So Lamorna’s face was bandaged, and of course she could not go to the fair. All thought it a very bad cut, and that it would most likely leave a scar for life. She had to lie in bed for many days, and she felt very sick and ill. But while she was thus lying alone she thought of a great many things which had never entered her head before; and most of all of Erick. She remembered how she had repaid his love with scorn, and she thought of how vain she had been of her beauty; and now it would all be gone, if ever he saw her again.
+
+===Chinese===
+于是拉莫娜的脸包上了绷带，集市自然去不成了。大家都说这口子伤得不轻，多半要留一辈子的疤。她一躺躺了许多天，浑身又难受又虚弱。可就在这样独自躺着的时候，她想起许许多多从前从没进过脑子的事，想得最多的，是埃里克。她想起自己是怎样用轻蔑回报他的爱，想起自己曾怎样为这张脸虚荣；如今，万一他再见到她，这一切都要没了。
+
+===Original===
+“And if it had not been for my vanity,” she sighed to herself, “I need not have been hurt at all. It was only that which made me want the bird’s wing. Ah, what a little thing beauty is to be so vain of!”
+
+===Chinese===
+“要不是我这虚荣心，”她暗自叹道，“我根本不会受这个伤。就是为了它，我才非要那鸟的翅膀不可。唉，一张脸算得了什么，也值得那样虚荣！”
+
+===Original===
+When her face was healed she strolled to the water’s edge, and stood looking down at it. All the neighbours had been very kind to her during her illness, and no one said anything to her about the mark on her face, but she knew well that her beauty was gone forever.
+
+===Chinese===
+脸上的伤好了，她信步走到水边，站在那里低头望着水。她养病期间，邻居们都待她很好，脸上那道印子谁也没同她提起，可她自己清楚，她的美貌是一去不返了。
+
+===Original===
+“If Erick would only come back,” she said as she stood looking at the water, “I should not now be always thinking about my looks, as he talked to me; I would think of him instead.”
+
+===Chinese===
+“埃里克要是能回来就好了，”她站在水边说，“他若是在身边同我说话，我就不会像现在这样，老想着自己的模样了；我会想着他。”
+
+===Original===
+When the water elves heard her words, they flew to the wise old elf, and said—
+
+===Chinese===
+水精灵们听见了这些话，急忙飞到睿智的老精灵跟前，说——
+
+===Original===
+“See how hardly she has been punished. She is quite cured of her vanity. Let us cut the ropes of sand, and let her image free.”
+
+===Chinese===
+“瞧，她受的罚够重了。她的虚荣全治好了。咱们剪断沙绳，放她的影子自由吧。”
+
+===Original===
+But the old elf shook his head, and said—
+
+===Chinese===
+可老精灵摇了摇头，说——
+
+===Original===
+“Not just yet. Wait a little longer.”
+
+===Chinese===
+“还不到时候。再等等。”
+
+===Original===
+As Lamorna stood gazing over the water, she did not know that someone came up behind her, but she heard her name called, and looking round she saw a soldier with only one arm standing by her. He was so altered and brown that she looked at him for some time before she saw that it was Erick. Then she gave a little cry, and holding out her hands called him by his name.
+
+===Chinese===
+拉莫娜正伫立望着水面，不知道身后来了人；忽然听见有人喊她的名字，回头一看，一个只剩一条胳膊的士兵站在她身旁。他变得那样厉害，晒得那样黑，她端详了好一会儿，才认出是埃里克。她轻轻叫了一声，伸出一双手，喊出了他的名字。
+
+===Original===
+“Did you really know me again, dear Lamorna?” he said, coming up to her. “I thought you would quite have forgotten me by now. And see how changed I am—I have only one arm.”
+
+===Chinese===
+“你真的又认出我了，亲爱的拉莫娜？”他走上前来，说，“我还以为你早把我忘得干干净净了呢。瞧我变成什么样了——我只有一条胳膊了。”
+
+===Original===
+Then Lamorna turned her face, and showed him the scar. “I am more changed than you, Erick,” she said; “see here.” But she thought, “Now he will cease to love me, when he sees how ugly I am grown,” and she felt inclined to cry.
+
+===Chinese===
+拉莫娜便转过脸，把那道疤指给他看。“我变得比你厉害，埃里克，”她说，“你瞧。”心里却想：“他见我变得这么丑，就不会再爱我了。”她直想哭。
+
+===Original===
+But Erick said nothing about her face. Only he asked her if she were glad he was come back.
+
+===Chinese===
+埃里克却对她脸上的事只字不提，只问她，他回来了，她高兴不高兴。
+
+===Original===
+“I am very, very glad,” she said. “Ah, how I missed you after you were gone!”
+
+===Chinese===
+“我高兴，高兴极了，”她说，“啊，你走了以后，我多想你呀！”
+
+===Original===
+“Is that really true, Lamorna?” said Erick. “And all the time I was away I thought of no one but you; and now I should not dare: to ask you to be the wife of a poor broken-down fellow like me.”
+
+===Chinese===
+“那是真的吗，拉莫娜？”埃里克说，“我离开的这些日子，心里想的只有你一个人；可如今，我竟不敢开口，请你嫁给像我这样一个残废的穷汉了。”
+
+===Original===
+“But if you will have me, Erick,” said Lamorna, “I will be your wife and love you dearly;” and they kissed each other, and settled that they would be married as soon as they could. And then they went home to tell Erick’s mother, and were as happy as they could be.
+
+===Chinese===
+“可只要你要我，埃里克，”拉莫娜说，“我就做你的妻子，真心实意地爱你。”两人亲吻了，说定尽快成婚。随后他们回家，把这事告诉埃里克的母亲，快活得什么似的。
+
+===Original===
+So they were married, and on the evening afterwards Lamorna asked Erick to go down with her to the rocks on which they had sat the evening before he went away. It was a beautiful moonlight night, and the sea was smooth as glass.
+
+===Chinese===
+于是他们成了婚。婚后头一个晚上，拉莫娜请埃里克同她一起，到那些礁石上去——他出走前那晚，两人坐过的正是那礁石。那是一个美丽的月夜，海面平得像玻璃。
+
+===Original===
+“It was on just such a night as this that we last sat here,” said Erick; “but how different you were then! Do you remember how unkind you were to me that night?”
+
+===Chinese===
+“咱们上一回坐在这儿，正是这样一个夜晚，”埃里克说，“可你那时同现在多不一样！你还记得那晚，你待我多狠心吗？”
+
+===Original===
+“Yes, Erick, indeed I do,” said she. “But my looks were different then as well. I don’t mind about them for myself, but I wish I had not lost my pretty face, as you used to admire it.”
+
+===Chinese===
+“记得，埃里克，我真记得，”她说，“不过那时我的模样，也同现在不一样。倒不是我自己心疼它，只可惜我丢了那张俊脸——你从前是那样喜欢它。”
+
+===Original===
+When the water elves heard these words, the old elf said—
+
+===Chinese===
+水精灵们听了这些话，老精灵说——
+
+===Original===
+“Now is the time!” and they all hastened to the reflection and cut the sand ropes, and with a mighty crash it rose straight through the water to the surface, exactly beneath Lamorna’s gaze.
+
+===Chinese===
+“正是时候！”他们急忙赶到那倒影跟前，剪断沙绳。只听哗啦一声巨响，它笔直穿过水，升上水面，恰恰停在拉莫娜俯望的下面。
+
+===Original===
+“Erick!” she cried with a start, “what’s the matter? Has anything happened to the moon?”
+
+===Chinese===
+“埃里克！”她一惊，喊道，“怎么了？月亮出什么事了？”
+
+===Original===
+“No, dear Lamorna, it is all right. Are you ill?” asked Erick anxiously.
+
+===Chinese===
+“没有，亲爱的拉莫娜，什么事也没有。你不舒服吗？”埃里克焦急地问。
+
+===Original===
+“I think I must have been ill for the last year, and now I am quite well again,” said Lamorna, as she looked at her own face in the water.
+
+===Chinese===
+“我想，过去这一年我一定是病着，如今可全好了。”拉莫娜说着，望着水中自己的脸。
+
+===Original===
+“How much my cheek is marked! But I don’t mind it if you don’t, dear Erick;” and Erick kissed the scar, and told her he loved her all the better for it.
+
+===Chinese===
+“我脸上这道疤多深啊！可只要你不嫌，我就不嫌，亲爱的埃里克。”埃里克吻了吻那道疤，告诉她，正是为它，他更爱她了。
+
+===Original===
+The water elves made a great festival when they heard this, and danced till morning.
+
+===Chinese===
+水精灵们听了这话，大摆喜庆，直跳到天亮。
+
+===Original===
+“Anyhow, that is one good thing we have done in the past year,” they said. “We have cured Vain Lamorna.”
+
+===Chinese===
+“不管怎么说，过去这一年，我们总算做成了一件好事，”他们说，“我们治好了虚荣的拉莫娜。”
+
+===Original===
+“Ah, a terrible thing is vanity!” said the Shawl-pin solemnly. “I have suffered from it. I myself make a point of pricking anyone who I think is getting too vain.”
+
+===Chinese===
+“啊，虚荣是件可怕的东西！”披肩别针一本正经地说，“我就吃过它的亏。如今谁要是虚荣过了头，我是必定要扎他一下的。”
+
+===Original===
+“It rather depends on what one has to be vain of,” said the Brooch. “Of course some people are vain of almost nothing.”
+
+===Chinese===
+“那也得看虚荣的是什么，”胸针说，“自然，有些人的虚荣，简直说不上是为了什么。”
+
+===Original===
+“I like your story,” said the Pin, “but I cannot say that I consider it natural.”
+
+===Chinese===
+“你这故事我喜欢，”大头针说，“只是照我看，它未免不合情理。”
+
+===Original===
+“It is true, nevertheless,” said the Brooch. “Now someone else must tell one. Perhaps the Shawl-pin will oblige us.”
+
+===Chinese===
+“可它千真万确是真的，”胸针说，“这回该换别人讲一个了。要不，就劳驾披肩别针吧。”
+
+===Original===
+The Shawl-pin hesitated for some time, and then said he would try and remember a story which was told to him many years back by an Indian Scarf into which he was often stuck.
+
+===Chinese===
+披肩别针迟疑了好一阵子，才说他愿意试试，能不能想起一个故事——那是许多年前，一条他常被人别在上面的印度披巾（Indian Scarf）讲给他听的。
+
+### The Seeds of Love / 爱的种子
+
+===Original===
+Many years ago, in a country far over the sea, was a little village standing by a great river; and over the river was a bridge, with gates which were opened and shut when carriages and horses went through. A little white cottage stood close beside the bridge, and in it lived an old woman and her two granddaughters, whose business it was to open and shut the heavy iron gates. The woman was very old, and her two granddaughters were the children of her two sons, who were both dead; so the young girls were cousins. They were just the same age, but not the least alike. They were named Zaire and Blanchelys. Blanchelys had gold-coloured hair, and eyes like blue cornflowers, and she laughed and sang from morning till night. Zaire’s hair was black as a raven’s wing, and her eyes were like large sloes. She was called the prettiest girl in all the village, but no one loved her as they did the blue-eyed Blanchelys.
+
+===Chinese===
+许多年以前，在远隔重洋的一个国度里，有一座傍着大河的小村庄；河上架着一座桥，桥头装有闸门，车马经过时便开闸闭闸。桥旁紧挨着一座小小的白色农舍，里面住着一位老婆婆和她的两个孙女，开闭那两扇沉重的铁门便是她们的差事。老婆婆年事已高，两个孙女是她两个儿子的孩子，两个儿子都已去世，所以这两个姑娘是堂姐妹。她们俩正好同岁，模样性子却半点不像，一个取名扎伊尔（Zaire），一个取名布兰雪莉丝（Blanchelys）。布兰雪莉丝有一头金色的头发，一双眼睛像蓝色的矢车菊，从早到晚又说又笑、歌声不断。扎伊尔的头发黑得像乌鸦的翅膀，眼睛像两颗饱满的黑刺李。村里人都说她是全村最漂亮的姑娘，可是谁也不像喜爱蓝眼睛的布兰雪莉丝那样喜爱她。
+
+===Original===
+The old grandmother did nothing but sit by the fire and knit; so one or other of the girls was always out attending to the gates and receiving the tolls of the passersby. Zaire grumbled at the work, but Blanchelys did it cheerfully, and always said a pleasant word to each of the villagers as they came over the bridge.
+
+One winter the old grandmother was feebler than ever, and on Christmas Eve she called the two girls to her bedside and said﻿—
+
+===Chinese===
+老祖母什么活儿也不做，只坐在炉边织毛线；于是两个姑娘总有一个守在外头，照管闸门，向过路人收取过路钱。这差事扎伊尔嫌苦，布兰雪莉丝却做得欢欢喜喜，村人过桥时，她总要对每个人说上一句好听的话。
+
+有一年冬天，老祖母的身体比往年更加衰弱了。圣诞节前夜，她把两个姑娘叫到床前，说道——
+
+===Original===
+“My dear children, I feel that my end is now fast approaching, but before I die I have something to say to you both. I trust you will always be good girls, and then you are sure to be happy. I have little to leave you except my blessing, but there is something more I have for each of you. That is these two little candles; they are magic candles, and when you set them alight there will appear to you a fairy who will grant you the wish of your heart. If it is a good wish it will be a good fairy that appears, but if it is a wicked wish it will be a wicked fairy that comes; so I advise you to beware, for bad fairies help none. You must burn your candles alone on a night when there is neither moon nor star, and you can only have one wish, for when that is granted the candle will burn out; but if you will take my advice you will never light them at all. Many, many years ago they were brought over the sea, from a strange land where animals spoke and men and women flew, by a sailor who gave them to my grandmother, who gave them to my mother, who gave them to me. So I have had them all my life, but no one has ever used them, for we all thought that if people live honestly and do their duty, they are sure to be happy without the help of any fairy folk.”
+
+===Chinese===
+“亲爱的孩子们，我觉得自己的大限已经近了，可在死之前，我有话要嘱咐你们俩。我信得过你们会永远做好姑娘，那样你们就一定幸福。除了我的祝福，我没什么留给你们的，不过还有一样东西，要一人一件。就是这两支小蜡烛：它们是魔法蜡烛，你们点起蜡烛，就会有一位仙女出现在你们面前，满足你们心里的愿望。若是好愿望，出现的就是好仙女；若是恶愿望，来的就是恶仙女。所以我劝你们千万当心，恶仙女可是谁也帮不了的。你们必须独自一人、在既没有月亮也没有星星的夜里点蜡烛，而且只能许一个愿，因为愿望一实现，蜡烛也就燃尽了。可你们要是肯听我的话，就永远别去点它们。许多许多年前，一个水手把它们从海外带了回来——那是个奇怪的国土，那里的野兽会说话，男男女女都会飞。水手把它们给了我的祖母，祖母给了我的母亲，母亲又给了我。所以它们跟了我一辈子，可谁也没有用过，因为我们一家人都相信：人只要活得清白、尽好自己的本分，不用仙灵帮扶，也一定能得到幸福。”
+
+===Original===
+So saying the good woman drew from under her pillow two tiny candles, and gave one to each of the two girls, who stood by her bedside. They took them in great surprise, and Blanchelys stooped down and kissed her, and as she did so the old woman died.
+
+Blanchelys grieved and wept much, for she had loved her well, but Zaire was so busy thinking of her magic candle that she did not grieve for her grandmother’s death, but sat brooding over what great thing she should wish for when she lit it.
+
+===Chinese===
+这位善良的老人说着，从枕头底下摸出两支小小的蜡烛，递给站在床前的两个姑娘，一人一支。她们又惊又奇地接了过来。布兰雪莉丝俯下身去吻她，就在吻她的时候，老人咽了气。
+
+布兰雪莉丝伤心极了，哭了好久，因为她深爱着祖母；扎伊尔却一心惦记着她那支魔法蜡烛，祖母死了也不怎么悲伤，只坐在那儿盘算：点蜡烛的时候，该许一桩什么样的大愿才好。
+
+===Original===
+“I will keep it till I know of something I long for very much indeed,” she said to herself. So she put the candle safely away; and Blanchelys put hers away also, meaning to take her grandmother’s advice, and never to light it. So the two girls lived in the same little cottage, going out as before to open the gates for the passersby. On the other side of the river was a grand castle which belonged to the King. Long ago he used to stay there to hunt, but now he was grown too old, and the castle was never used. One day the girls heard that the King’s son was coming, and all the village was to be decorated in his honour. The first day he rode through it on his way to the hunt, Zaire and Blanchelys knew that he would cross the bridge; so they both dressed themselves in their very best to come out and open the gates; but Zaire said to Blanchelys, “You stand back, and let me go first, for, as people say I am the prettiest girl in the village, it is right I should be seen.” So Blanchelys stood behind and looked over her cousin’s shoulder.
+
+===Chinese===
+“我要把它收起来，等我知道了自己真正盼望的东西再说。”她自言自语道。于是她把蜡烛妥妥帖帖地收好；布兰雪莉丝也把自己那支收了起来，打定主意听祖母的话，永远不去点它。两个姑娘照旧住在那座小农舍里，照旧出门为过路人开闸关门。河对岸有一座华丽的城堡，是国王的产业。从前国王常去那儿小住行猎，如今他年事已高，城堡便一直空着。一天，姑娘们听说国王的儿子要来了，全村都要张灯结彩地迎候他。国王的儿子头一回穿村去行猎的那天，扎伊尔和布兰雪莉丝知道他必得过桥，两人都穿上自己最好的衣裳，出来开闸；可扎伊尔对布兰雪莉丝说：“你退后些，让我站在前头。人家都说我是全村最漂亮的姑娘，理该让大伙儿看见我。”于是布兰雪莉丝退到后头，从她的肩膀上望出去。
+
+===Original===
+She saw the party of riders coming across the bridge, and they were all splendidly dressed in coloured velvets and gold, and in the middle, riding on a snow-white horse, was the King’s son, clad in a suit of burnished gold, that sparkled and shone in the sunlight. His hair, which was darker and redder than his golden dress, hung over his shoulders and stood out around his head like fine wires. On his head was a velvet cap, from which hung a long white feather fastened down by a diamond clasp; and as he smiled and talked to those around him, Blanchelys thought she never had seen anyone so beautiful in her life. In front of the party rode trumpeters, blowing on their trumpets, to clear the way, and behind were servants and pages leading hounds and bearing hawks.
+
+===Chinese===
+她看见一队骑手过桥而来，个个穿着彩色的天鹅绒和金缕衣裳，华美极了；队伍当中，国王的儿子骑着一匹雪白的马，周身一袭擦得锃亮的金色衣装，在阳光下熠熠生辉。他的头发比那身金衣颜色更深、更红，披散在肩头，像细细的金丝在头四周支棱着。他头戴一顶天鹅绒帽子，帽上垂着一根长长的白羽毛，用一枚钻石别扣扣住；他微笑着同左右说话，布兰雪莉丝觉得，自己生平从没见过这样俊美的人。队伍前头有号手骑马吹号开道，后面是牵着猎犬、架着猎鹰的仆人和侍童。
+
+===Original===
+But none of the party noticed the two girls who stood at the cottage door, and the horses’ feet raised a cloud of dust, which flew into Zaire’s face, and she fell into a passion. “If that is all one gets, forsooth, for opening the gate for the King’s son,” she cried, “I will never do it again.” But Blanchelys stood at the door and watched the party of horsemen till they were quite out of sight, and then she sighed. “I would stand at the gate all day if he would only ride by once,” she said, and her cousin laughed at her scornfully. But when the royal party rode back, Blanchelys opened the gate, and stood and gazed at the King’s son as before, and when she returned into the cottage she wept silently, and when she slept at night she dreamed of the King’s son. Every day he came across the bridge on his snow-white horse as he rode to the hunt, and every day Blanchelys came out and opened the gates and gazed on his face; but he never noticed her, and she sighed as she turned again to the cottage. So the days passed, and Blanchelys grew thin and pale. Zaire laughed at her, and asked what ailed her. “If you lose all your good looks like that,” she said, “you will never get a husband.”
+
+===Chinese===
+可这一队人马，谁也没有留意站在农舍门口的两个姑娘。马蹄扬起一片尘土，扑了扎伊尔一脸，她顿时大怒。“好啊，给国王的儿子开闸，原来就落得这么个报答！”她嚷道，“往后再也不干了。”布兰雪莉丝却站在门口，望着那队骑手直到完全看不见了，才叹了口气。“只要他能打这儿经过一回，我就是整天站在闸门口也甘心。”她说。扎伊尔听见了，嗤笑她。等王室一行猎罢回程，布兰雪莉丝又开了闸，照旧站在那儿凝望国王的儿子；回到农舍，她暗暗地哭，夜里睡着了，梦见的还是国王的儿子。他每天骑着雪白的马去行猎，每天打桥上过；布兰雪莉丝每天出来开闸，望着他的脸，可他从来不曾留意她，她只好叹着气转回屋去。就这样一天天过去，布兰雪莉丝瘦了，也白了。扎伊尔笑话她，问她哪儿不舒坦。“你要是照这么损下去，”她说，“可就永远嫁不出去啦。”
+
+===Original===
+“I want no husband whom I shall ever wed,” said Blanchelys sadly; and at that Zaire laughed the more.
+
+One night when Zaire was sleeping soundly Blanchelys, who had lain awake all night, rose out of her little bed, and stepping softly to the window, looked out at the night. There were neither moon nor stars, and the night was very dark.
+
+“I must be quick,” said Blanchelys, “for soon the sun will rise.”
+
+===Chinese===
+“我想嫁的那一个，我是永远嫁不成的。”布兰雪莉丝悲哀地说；扎伊尔听了，笑得越发厉害了。
+
+一天夜里，扎伊尔睡得正香，布兰雪莉丝却一直醒着。她从小床上爬起来，轻手轻脚走到窗前，望着外面的夜色。那晚无月也无星，夜黑得很。
+
+“我得赶紧，”布兰雪莉丝说，“太阳很快就要升起来了。”
+
+===Original===
+So she dressed herself quickly, but she left her hair hanging down her back, and trod noiselessly to the cupboard, and softly opened the door. She took out the candle, and hid it in her bosom. Then she crept from the room, down the passage, and into the little garden. In the middle of the garden stood a great yew-tree, whose branches almost touched the ground. It looked like a great black giant in the night, and Blanchelys trembled as she looked at it; but she summoned her courage, and going up to the tree crept under its branches, and knelt down, leaning against the trunk. It was black, black night, but not a breeze was blowing, and it was as hot as if the sun was shining. Blanchelys stuck her candle firmly in the ground, and then lit it. Directly it began to burn, there came a little rustling sound through the trees like the flapping of doves’ wings, and then in front of where Blanchelys knelt, in the light of the candle she saw a boy, who was not like anyone she had ever seen before, so beautiful was he. He had curly golden hair, which spread round his head like a halo, and he wore on his hair a wreath of pink roses, and he carried a branch of roses in his hand. His robe was white, but it did not hide his bare feet, on which were golden sandals; and a golden girdle was round his waist. From his shoulders grew soft pink wings, and his face was as beautiful as an angel’s.
+
+===Chinese===
+她匆匆穿上衣裳，头发却任它披在背后，然后轻手轻脚走到橱柜前，悄悄打开柜门，取出蜡烛，藏进怀里。接着她溜出房间，穿过过道，进了小花园。花园正中立着一棵高大的紫杉，枝条几乎垂到地上。夜里它就像一个黑色的大巨人，布兰雪莉丝望着它，直打哆嗦；可她鼓起勇气，走到树前，钻进枝条底下，靠着树干跪了下来。夜黑得伸手不见五指，却一丝风也没有，闷热得就像太阳正烤着大地。布兰雪莉丝把蜡烛牢牢插进土里，点着了。蜡烛刚一燃起，林间便传来一阵窸窸窣窣的轻响，像鸽子扑扇翅膀的声音；随后，在布兰雪莉丝跪着的地方前面，烛光里出现了一个男孩——他美得同她见过的任何人都不一样。他有一头卷曲的金发，像光环一样围着头；发间戴着一圈粉红玫瑰编的花环，手里擎着一枝玫瑰。他身披白袍，白袍遮不住他赤裸的双脚，脚上是一双金色的凉鞋；腰间束着金带。肩上生着一对柔嫩的粉红色翅膀，脸庞美得像天使一样。
+
+===Original===
+“I am Love. What do you want with me?” said the boy; and at the sound of his voice all the wood-doves in the neighbouring trees awoke and began to coo. But Blanchelys trembled and looked at him in silence; and he spoke again﻿—
+
+“Speak quickly﻿—tell me what is your heart’s wish, for soon your candle will have burnt out, and then I shall vanish.” Then Blanchelys summoned all her courage, and clasping her hands, said in a low, trembling voice﻿—
+
+“Give me the love of the King’s son.”
+
+Love looked at her for a moment, and he smiled and laughed low to himself; then he gently shook the branch of roses he carried, and into his hand from the heart of the roses fell some tiny seeds.
+
+===Chinese===
+“我是爱神（Love）。你来找我做什么？”男孩说。他的声音一响，邻近树上的林鸽全都醒了，咕咕地叫起来。布兰雪莉丝只是发着抖，默默望着他；他又开口道——
+
+“快说吧——告诉我你心里的愿望，你的蜡烛很快就要燃尽了，到那时我就要消失了。”布兰雪莉丝这才鼓足全部的勇气，双手合握，用低低的、发颤的声音说——
+
+“请把国王的儿子的爱给我。”
+
+爱神望了她片刻，微笑起来，低低地自笑了一声；随后他轻轻摇了摇手中那枝玫瑰，几粒细小的种子便从玫瑰的花心里落进他的手心。
+
+===Original===
+“Take them,” he said, holding them out to Blanchelys, “and plant them in the earth just as the sun is rising; but ere you cover them up breathe over them the name of him whose love you desire. From them will spring a rose-tree, and as it grows so his love for you will grow. While that tree lives he will love you more than all the world, but should it pine and die his love for you would wane and die also, and then only one thing in the world would make it live again. And beware of one thing, that is the prick of the thorns which grow upon the tree; for should one pierce your skin, and draw the blood, be it never so little, the wound will never heal, even if it do not kill you. Farewell, and see that you guard well your tree.”
+
+===Chinese===
+“拿着，”他把种子递给布兰雪莉丝，说，“趁着太阳刚刚升起的时候，把它们种进土里；盖上土之前，先对着它们呼出那个人的名字——你所渴望他爱你的那个人。种子里会长出一棵玫瑰树，树长多高，他对你的爱就长多深。只要这树活着，他就会爱你胜过世上的一切；可若是这树枯萎死去，他对你的爱也会跟着枯萎死去，那时普天之下只有一样东西能叫它再活过来。还有一桩要当心：小心树上长的刺。哪怕刺尖只扎破你一点皮、流出一滴血，哪怕再少，那伤口也永远不会愈合，即便不送掉你的性命。再会了，千万看顾好你的树。”
+
+===Original===
+“Stay for one moment,” entreated Blanchelys. “Tell me how and where I should seek you if I want to find you.”
+
+“I am to be found in many places,” answered Love. “But I am often where you would never seek me, and seldom where you would look for me. Farewell!” And again there was a soft whirring of wings, and in a moment Love had disappeared, and the light from the candle died out, and Blanchelys was left alone under the tree in the dark night. The wood-doves stopped cooing, and all was still again. Then she rose from her knees, and turned into the house. She could not see the seeds in the darkness, but she grasped them firmly in one hand as she crept again into her little bed. Zaire moved in her sleep, but she did not wake.
+
+===Chinese===
+“请再留一刻，”布兰雪莉丝恳求道，“告诉我，要是我想找你，该到哪儿去找、怎么找呢？”
+
+“许多地方都找得到我，”爱神答道，“可我常常在你想不到去找的地方，却难得在你四处寻找的地方。再会了！”接着又是一阵轻轻的振翅声，一转眼爱神就不见了，烛光也熄灭了，黑夜里只剩下布兰雪莉丝独自跪在树下。林鸽不再咕咕地叫，四下里又静了下来。她从地上起身，回屋去了。黑暗里她看不见那些种子，只是把它们紧紧攥在一只手里，悄悄爬回自己的小床。扎伊尔在睡梦中翻了个身，却没有醒。
+
+===Original===
+As the first rays of the sun began to shine, Blanchelys arose again, and examined her seeds. They were more like jewels than seeds, for they were bright clear red, like rubies, and each one was in the form of a heart. Blanchelys kissed them, and then she sought about for a spot in which to sow them. At last she took a flowerpot and filled it with earth, and in it laid the seeds, and breathed over them the name of the King’s son, and covered them over with earth. Then she put the flowerpot in the window of her room. “Now I can watch it both night and day,” she said, “and see that no harm comes to it.”
+
+That morning, when the King’s son rode past to the hunt, he stopped at the cottage door, and asked Blanchelys to give him a glass of water. It was the first time he had ever spoken to her, and her heart beat high with joy. At night, when she went to look at her flowerpot, she found that a tiny shoot was appearing above the earth in the pot.
+
+===Chinese===
+太阳初升，第一缕阳光照进来，布兰雪莉丝又起了床，细看她的种子。那与其说是种子，不如说是宝石：颗颗鲜红透亮，像红宝石，而且每一粒都是一颗心的形状。布兰雪莉丝吻了吻它们，四处寻一块播种的地方。最后她找来一只花盆，装满土，把种子放进去，对着它们呼出国王的儿子的名字，再盖上土。然后她把花盆摆在自己房间的窗台上。“这下我日夜都能看着它了，”她说，“保管它不受一点伤害。”
+
+那天早晨，国王的儿子骑马去行猎，路过农舍门口时停了下来，请布兰雪莉丝给他倒一杯水。这是他头一回同她说话，她的心欢喜得怦怦直跳。夜里她去看花盆，发现盆里的土上冒出了一株小小的嫩芽。
+
+===Original===
+Next day as the Prince rode past he stopped again at the cottage, and every day he stopped and spoke with Blanchelys, and every day stayed with her a longer time; and the plant in the pot grew larger and larger, till at last Blanchelys saw that it was a rose-tree, and that it was covered with tiny buds.
+
+One evening, when the Prince came back from hunting, he came into the cottage with Blanchelys, and asked her if she would be his wife, and told her that when he was King she should be Queen.
+
+Blanchelys wept for joy; and when she went to look at her flower she found that one of the buds had burst into a splendid white rose, which scented the whole room.
+
+So Blanchelys married the King’s son, and there were great rejoicings at the wedding all over the country, and illuminations everywhere; and Blanchelys had fine ladies to wait on her, and beautiful jewels given to her, and fine dresses made for her; but what she valued more than all was her pot with the rose-tree in it, which grew more and more beautiful every day, for fresh roses bloomed.
+
+===Chinese===
+第二天王子打这儿经过，又在农舍前停下；往后他天天停下来同布兰雪莉丝说话，一天待得比一天久。盆里的植株越长越大，后来布兰雪莉丝看出，那是一棵玫瑰树，树上缀满了小小的花苞。
+
+一天傍晚，王子行猎回来，同布兰雪莉丝一起走进农舍，问她肯不肯做他的妻子，还对她说，等他做了国王，她就是王后。
+
+布兰雪莉丝喜得直落泪；她去看她的花，只见其中一个花苞绽开了一朵美丽的白玫瑰，香气溢满了整个屋子。
+
+就这样，布兰雪莉丝嫁给了国王的儿子。婚礼那天举国欢庆，处处张灯结彩。布兰雪莉丝有贵妇侍奉左右，有人送她美丽的珠宝，有人为她缝制华服；可她看得比这一切都贵重的，还是那盆玫瑰树。树一天比一天美，新开的玫瑰一朵接着一朵。
+
+===Original===
+But Zaire was bitterly jealous of Blanchelys, because she was going to be Queen, though Blanchelys was very kind to her and gave her beautiful things, and took her to live with her at the palace. Still Zaire hated her, and thought night and day of how she could do her any harm, and as she saw how happy Blanchelys was, and how much her husband loved her, she hated her all the more. So the time passed on. Blanchelys’ rose had grown into a big tree, and she had planted it in the palace garden, just beneath her bedroom window, so that it might be the first thing she saw when she woke in the morning. All her ladies knew that Princess Blanchelys’ favourite spot in the palace garden was close to the beautiful rose-tree, where she would sit for hours gazing up at its flowers and smelling them. She never allowed anyone to gather them, and she always watered it herself. Her first care in the morning was to examine her rose-tree, whilst she brushed from it all insects, and cut off the dead leaves. And sometimes, when no one was there to see, she would press her lips to the roses; but Zaire watched her secretly, and longed to know why Blanchelys loved the tree so much.
+
+===Chinese===
+可扎伊尔嫉妒得要命，因为布兰雪莉丝就要做王后了。尽管布兰雪莉丝待她极好，送她漂亮东西，还接她进宫同住，扎伊尔还是恨她，日夜琢磨怎么害她；眼见布兰雪莉丝那样幸福，丈夫那样爱她，她就恨得越发深了。日子就这样过去。布兰雪莉丝的玫瑰长成了大树，她把它移栽到御花园里，正对着自己卧房的窗下，好让每天清晨一睁眼，头一样看见的就是它。侍女们都知道，布兰雪莉丝公主在御花园里最爱待的地方，就是那棵美丽的玫瑰树旁；她常常在那儿一坐几个钟头，仰头赏花、闻香。她从不许任何人摘花，浇水也总是亲自动手。每天早晨她头一件事就是查看她的玫瑰树，拂去上面的虫子，剪掉枯叶。有时四下无人，她还会把嘴唇贴到玫瑰上。这一切扎伊尔都偷偷看在眼里，一心想知道，布兰雪莉丝为什么这样疼这棵树。
+
+===Original===
+After a time, Blanchelys had a little son, who was heir to the crown, and she was even happier than before, and her husband loved her better. The bells were rung at the birth of the prince, and all the people rejoiced. And the rose-tree grew so fast, that when Blanchelys came out into the garden, with her baby in her arms, it was quite a big tree, and she was able to stand under the shade of its branches.
+
+===Chinese===
+过了些时日，布兰雪莉丝生下一个小儿子，是王位的继承人；她比先前更幸福了，丈夫也更爱她了。小王子降生那天，钟声齐鸣，万民欢腾。玫瑰树也长得飞快，等布兰雪莉丝抱着婴儿到花园里来时，它已是一棵相当大的树，她可以站在枝叶的浓荫底下了。
+
+===Original===
+“You are a very happy woman, cousin Blanchelys,” said Zaire, coming up to her from behind, as she stood under the tree.
+
+“Yes, indeed, I am happy,” said Blanchelys, looking at the baby in her arms. “And I hope, dear cousin Zaire, that you will be as happy as I am.”
+
+“That is impossible,” said Zaire, “for one day you will be Queen, and I never shall.”
+
+“I am not so happy because I am going to be Queen,” said Blanchelys, “but because I love my husband and baby so dearly.”
+
+“And, next to them, what do you love best?” asked Zaire.
+
+===Chinese===
+“布兰雪莉丝堂妹，你可真是个有福气的人。”她正站在树下，扎伊尔从她身后走上前来，说。
+
+“是啊，我确实幸福，”布兰雪莉丝望着怀里的婴儿说，“我也盼着，亲爱的扎伊尔堂姐，你能同我一样幸福。”
+
+“那是不可能的，”扎伊尔说，“因为总有一天你要做王后，我却永远做不上。”
+
+“我幸福，倒不是因为要做王后，”布兰雪莉丝说，“是因为我这样深深地爱着我的丈夫和孩子。”
+
+“那么除了他们，你最宝贝什么？”扎伊尔问。
+
+===Original===
+“Next to them, I love my rose-tree,” said Blanchelys; and she laughed, and wound her arms round the tree-trunk.
+
+“Then if that tree were to die, would you be very unhappy, cousin Blanchelys?” asked Zaire, and her eyes glittered eagerly.
+
+“Yes, if my tree were to die, I think it would break my heart,” said Blanchelys, and she turned quite pale at the thought.
+
+===Chinese===
+“除了他们，我就爱我的玫瑰树了。”布兰雪莉丝说着笑了，伸手搂住树干。
+
+“那么，这树要是死了，布兰雪莉丝堂妹，你会非常难过吧？”扎伊尔问，眼睛里闪着热切的光。
+
+“是啊，我的树要是死了，我想我的心也要碎了。”布兰雪莉丝说。想到这里，她的脸都白了。
+
+===Original===
+But from that day Zaire thought of nothing but how she could kill the rose-tree that her cousin loved so much. First she pulled off its leaves, and cut its branches, but fresh leaves grew in the old ones’ places, and the maimed branches budded and sprouted anew. Then she took a sharp knife, and pierced it through the trunk, and peeled off the bark, so that it bled. But the gash soon healed up, and the bark grew again, so that the tree was finer than before. Zaire might do what she could, but the tree grew and grew, and she could not hurt it.
+
+===Chinese===
+打那天起，扎伊尔心里想的就只有一件事：怎样害死堂妹这么疼爱的玫瑰树。起先她揪掉树叶，砍断枝条，可新叶又在旧叶的地方生出来，伤残的枝条重新抽芽发枝。接着她拿了把锋利的刀，把树干扎了个对穿，又剥掉树皮，树便淌出血来。可刀口很快愈合，树皮重新长好，树反倒比先前更壮了。扎伊尔能想的法子都想了，树却越长越大，她怎么也伤不了它。
+
+===Original===
+Soon after the baby prince was born the old King fell ill and died, so Blanchelys and her husband were to be crowned King and Queen. Again the country was illuminated for the coronation, and Blanchelys and her husband sat on two golden thrones while the crowns were placed on their heads, and the baby lay in a golden cradle at their feet.
+
+Queen Blanchelys was dressed in white satin and gold, with some of her dear roses in her dress, and she smiled and wept for joy; and all the crowd cheered and shouted. But when Zaire saw Blanchelys seated on her golden throne, her hatred and envy knew no bounds, and she wept with rage; for she saw that Blanchelys was better and fairer than she, though she too wore a grand satin dress, and had jewels in her hair.
+
+===Chinese===
+小王子降生后不久，老国王病故了，布兰雪莉丝和丈夫就要加冕为王后和国王。加冕礼上全国又是一片灯火。布兰雪莉丝和丈夫坐上两座金王座，王冠戴到他们头上，婴儿就睡在他们脚边一只金摇篮里。
+
+布兰雪莉丝王后穿着白缎金绣的礼服，衣上缀着她心爱的几朵玫瑰，欢喜得又笑又泪；人群里欢声雷动。可扎伊尔一见布兰雪莉丝坐上金王座，恨与妒便再没有边际，气得直哭：她分明看出，布兰雪莉丝比她更善良、更美丽——虽说她自己也穿着华丽的缎裙，发间也戴着珠宝。
+
+===Original===
+At night a great ball was given in the palace; but Zaire would not dance, and stood in a corner watching Blanchelys, her lips trembling with rage. At last she started up with a thought in her mind, and ran into the palace garden, in the dark night. In one hand she held tightly grasped the little wax candle her grandmother had given her long before. The night was dark and cold, there were neither moon nor stars, and a shrill wind whistled, and Zaire shivered and trembled in her yellow satin dress. The rain began to fall, but she lifted her skirts and picked her way among the puddles in her thin shining shoes till she came to where stood Blanchelys’ rose-tree.
+
+===Chinese===
+当晚宫里举行盛大的舞会；扎伊尔却不肯跳舞，只站在一个角落里盯着布兰雪莉丝，嘴唇气得直哆嗦。终于，她心里冒出一个念头，猛地起身，跑进黑夜里的大花园。她一只手紧紧攥着祖母很久以前给她的那支小蜡烛。夜又黑又冷，无月也无星，寒风尖啸，扎伊尔穿着黄缎子衣裙，冻得瑟瑟发抖。下起雨来，她提起裙子，穿着薄薄的亮鞋，在水洼间拣着路走，一直走到布兰雪莉丝的玫瑰树前。
+
+===Original===
+Here she stopped, and taking the candle, planted it firmly in the ground and lit it. The wind blew and the rain fell, but the candle burnt on steadily. All at once there was the sound of a hiss like a serpent’s hiss, and in front of Zaire was the ugly figure of a grizzly hag clothed in black. Round her head she wore a crown of twisted living snakes, who moved their heads and spit venom on all sides. In her hand, which was more like a claw than a hand, she carried a staff, round which twined a snake who had seven heads, the first a serpent’s, the second a monkey’s, the third a toad’s, the fourth a vulture’s, the fifth a tiger’s, and the sixth and seventh a man’s and a woman’s; and all the heads hissed and chattered and spit and shrieked with anger. About her feet crawled frogs and toads and loathsome reptiles of all sorts, but most hideous of all was her face, for it was so seamed and wrinkled with rage and anger that it looked more like a fiend’s than a woman’s.
+
+===Chinese===
+她在树前停下，取出蜡烛，牢牢插进土里，点着了。风吹着，雨下着，蜡烛却稳稳地燃着。忽然响起一阵嘶嘶声，像毒蛇吐信；扎伊尔面前现出一个丑陋的身影——一个灰发蓬乱的老妖婆，一身黑衣。她头上盘着一顶活蛇拧成的王冠，蛇们摆动着头，向四面八方喷吐毒液。她那只手不像手，倒像一只爪子，爪里拄着一根杖，杖上缠着一条七个头的蛇：第一个头是蛇头，第二个是猴头，第三个是癞蛤蟆头，第四个是兀鹫头，第五个是虎头，第六、第七个是男人和女人的头；那些头一个个怒气冲冲，又嘶又叫，又喷毒又尖啸。她脚边爬满了青蛙、癞蛤蟆和种种叫人恶心的爬虫，可最骇人的还是她那张脸：那张脸叫愤怒和怨毒绞出了密密的皱纹，看着不像人脸，倒像恶鬼的脸。
+
+===Original===
+“What do you want with me?” she hissed in a voice that made Zaire tremble. “Speak﻿—what is your wish?”
+
+Then Zaire pointed to the rose-tree, and said, “Tell me how to kill that tree.”
+
+The hag chuckled, and drew from her bosom a small viper, which she held out to Zaire, who trembled still more, but took it in her hand and held it, though it was as cold as stone and very slimy.
+
+===Chinese===
+“你来找我做什么？”她嘶嘶地说，那声音叫扎伊尔直打颤。“说吧——你有什么愿望？”
+
+扎伊尔指了指玫瑰树，说：“告诉我怎样才能弄死那棵树。”
+
+老妖婆咯咯地笑了几声，从怀里掏出一条小蝰蛇，递给扎伊尔。扎伊尔抖得更厉害了，还是伸手接住、攥着——那蛇凉得像石头，浑身黏滑。
+
+===Original===
+“Take that,” croaked the witch, “and dig to the roots of the rose-tree. Lay it among them and it will twist around them, and as it tightens its hold so shall the tree die.”
+
+“Who are you, and what is your name?” gasped Zaire.
+
+“I am Envy,” answered the hag; and then again Zaire heard a long low hiss, and the old woman had disappeared and left her alone still holding the cold slimy viper. At once she returned to the palace, and took it to a light when no one was watching her. It was bright green, and glittered as it moved. Its eyes were flaming scarlet, and from its mouth came a long forked tongue, and it hissed spitefully, but it did not attempt to hurt Zaire, and she kissed and caressed it, then hiding it in her bosom went back to dance at the ball.
+
+===Chinese===
+“拿去，”老巫婆哑着嗓子说，“挖到玫瑰树的根，把它放在树根中间。它会缠上树根，越缠越紧，树也就跟着死了。”
+
+“你是谁？叫什么名字？”扎伊尔喘着气问。
+
+“我就是妒忌（Envy）。”老妖婆答道。接着又是一声长长的低嘶，老婆婆不见了，只剩下扎伊尔独自站在那儿，手里还攥着那条又冷又滑的蝰蛇。她立刻回到宫里，趁没人看见，把它拿到灯下细看。那蛇浑身翠绿，一动便闪闪发亮；眼睛是火焰般的猩红色，嘴里吐出长长的分叉的信子，恶狠狠地嘶嘶叫，却不来伤害扎伊尔。她亲吻它、抚爱它，把它藏进怀里，回舞池跳舞去了。
+
+===Original===
+Next morning, as was her wont, Queen Blanchelys came down with the baby in her arms to her rose-tree, and Zaire stepped out from behind the tree and watched her as before.
+
+“Ah, my sweet tree, each day you are more beautiful, and I am happier,” said Queen Blanchelys, and she put her white arms round the tree-trunk and laid her cheek against it and caressed it as before.
+
+===Chinese===
+第二天早晨，布兰雪莉丝王后照例抱着婴儿下楼，到玫瑰树前来；扎伊尔从树后闪出来，照旧暗中盯着她。
+
+“啊，我亲爱的树，你一天比一天美，我也一天比一天幸福。”布兰雪莉丝王后说着，伸出雪白的手臂搂住树干，把脸颊贴上去，像从前一样爱抚它。
+
+===Original===
+“Your pet seems well, cousin Blanchelys,” said Zaire, coming to where she stood.
+
+“What! are you there, cousin Zaire?” said Blanchelys, drawing back from the tree.
+
+“And see, I have also a new pet,” said Zaire; and she drew from her bosom the cold long snake, and let it twist about her arms and throat.
+
+“What hideous creature have you there, cousin Zaire?” cried Blanchelys, trembling and hiding her eyes from the snake.
+
+===Chinese===
+“布兰雪莉丝堂妹，你的宝贝气色不错啊。”扎伊尔说着，走到她跟前。
+
+“咦！扎伊尔堂姐，你在这儿哪？”布兰雪莉丝说着，从树旁退开一步。
+
+“瞧，我也得了个新宝贝。”扎伊尔说着，从怀里掏出那条冰凉的长蛇，任它缠在自己手臂上、脖颈上。
+
+“扎伊尔堂姐，你那儿抱的是个什么东西，这么吓人？”布兰雪莉丝叫道，浑身发抖，不敢正眼看那条蛇。
+
+===Original===
+“You have a pet, why should I not have one also?” said Zaire, as she kissed the snake’s glittering green head.
+
+“But you will surely not make a pet of that dreadful snake?” said Blanchelys. “Dear cousin Zaire, throw it away, and I will give you a beautiful pet﻿—a dove, or a gazelle, or a rose-tree like mine.”
+
+“I would not change my snake for anything in all the wide world,” said Zaire; and her eyes glittered almost like the snake’s own, as she turned away still fondling it; but Queen Blanchelys shuddered, and felt very sad, though she knew not why.
+
+===Chinese===
+“你有宝贝，我怎么就不能有一个？”扎伊尔说着，吻了吻蛇那闪闪发光的绿脑袋。
+
+“可你总不会把那么可怕的蛇当宝贝养吧？”布兰雪莉丝说，“亲爱的扎伊尔堂姐，把它扔了吧，我送你个好宝贝——一只鸽子，一头小瞪羚，或是一棵同我这棵一样的玫瑰树。”
+
+“拿普天之下的东西来，我也不换我的蛇。”扎伊尔说。她转身走开时还在抚弄那条蛇，眼睛里闪的光，几乎同蛇眼一模一样。布兰雪莉丝王后打了个寒噤，心里说不出的难过，自己也不知道为什么。
+
+===Original===
+Zaire waited till night, and then she took a spade and went into the garden to dig at the roots of the rose-tree. It was quite dark, and no one could see her. She dug and dug till she came to the long deep roots that went far into the earth, and then she stood on the ground beside the hole and took the snake from her bosom and kissed it.
+
+===Chinese===
+扎伊尔等到夜里，拿了一把铁锹，进花园去掘玫瑰树的根。四下漆黑，谁也看不见她。她挖呀挖呀，一直挖到那些深深扎进土里的长根，才站在坑边，从怀里掏出蛇来，吻了吻它。
+
+===Original===
+“Pretty snake,” she said softly, “tighten about the roots of the tree, and kill it as quickly as you can, that it may die and cousin Blanchelys may mourn.”
+
+Then she took the snake in her little white hand and placed it among the tree’s roots. For a moment it lay quite still, then it began to coil itself slowly about them, and to twist itself round and round them.
+
+Zaire laughed as she watched it. “Goodbye, sweet snake,” she said; “do your work well.” Then she filled up the hole with earth and smoothed the top so that no one should see.
+
+===Chinese===
+“漂亮的蛇儿，”她柔声说，“缠住树根，使紧劲儿，快快把树缠死，好叫它死了，布兰雪莉丝堂妹伤心。”
+
+随后她用雪白的小手拿起蛇，放进树根中间。蛇起先一动不动地躺着，随后便慢慢盘上树根，一圈一圈地缠了起来。
+
+扎伊尔看着，笑了。“再见吧，亲爱的蛇儿，”她说，“好好当你的差。”说完她把坑用土填平，把表面抹得平平整整，叫人看不出痕迹。
+
+===Original===
+Next day when Queen Blanchelys came to look at her tree she found it drooping, so she called to the gardeners to give it water, but not all the water in the world could refresh it, and each day it drooped more and more, and the flowers began to die and fall away. Poor Queen Blanchelys watched it with tears in her eyes. She sent for gardeners from far and near, but they could do nothing for it, and the Queen was sick at heart, and grew pale and thin, for she knew that her husband was beginning to love her less and less, Every day he rode out hunting with Zaire, and at all the Court balls he danced with no one else. Queen Blanchelys mourned in silence till the last leaf fell from her tree.
+
+“Now I will stay here no longer,” she said, “since my tree is dead and my husband no longer loves me. I will go and find Love, and ask him to help me.” So she rose in the night, and wrapped herself in a large cloak, and said goodbye to her baby, and started alone.
+
+===Chinese===
+第二天，布兰雪莉丝王后来看她的树，见它蔫蔫地垂着头，便叫园丁来浇水；可把天下的水全浇上，也救不活它了。树一天比一天更蔫，花开始枯死、凋落。可怜的布兰雪莉丝王后含泪守着它。她把远近的园丁都请了来，可谁也没有法子。王后心里害了病，人变得又白又瘦，因为她知道，丈夫爱她爱得一天淡似一天。他天天带着扎伊尔骑马行猎，宫里所有的舞会上，他同谁也不跳，只同扎伊尔跳。布兰雪莉丝王后默默哀伤，直到树上最后一片叶子落尽。
+
+“我再也不能待在这儿了，”她说，“我的树死了，丈夫也不爱我了。我要去找爱神，求他帮帮我。”于是她趁着夜色起身，裹上一件大斗篷，同小宝宝道了别，独自上路了。
+
+===Original===
+She wandered and wandered and wandered till she came to the village where she was born, and to the little house by the bridge where she had lived.
+
+===Chinese===
+她走啊走，走啊走，一直走回她出生的村庄，走回桥边那座她住过的小屋。
+
+===Original===
+She went into the garden where the yew-tree stood, and where she had seen Love before, but no Love was there now, and when she asked the neighbours if he had passed that way they stared at her and thought her mad. So she went on and on, night and day, till her feet were sore and her face burnt with the sun. She was so weary that she could scarcely walk, but still she pressed on, looking everywhere for Love, but seeing him nowhere. At last she came to a church in which a grand wedding was taking place. “Here shall I surely find him,” she said, and she quickened her steps, and went into the church and sat down among the people. She waited till the wedding was over, and then watched the bridal procession coming out to see if Love was amongst them. The bride was grandly dressed, and there were many smart carriages and finely dressed people, but nowhere amongst them did she see the figure of Love, and she turned from the church with a heavy heart. As she went along the road, she came to a large tree under which sat a couple of lovers courting. “Ah, here will Love surely be,” she said, and she drew near the tree, and stood silently watching the young people as they whispered and laughed together; but Love was not there, and Queen Blanchelys sought him in vain. Then she went on again till she came to a green, on which were playing a number of children.
+
+===Chinese===
+她走进那座立着紫杉的花园——她从前就是在那儿见到爱神的——可如今爱神不在。她问邻居们可曾见他从这儿经过，他们都瞪着她，只当她疯了。她只好又往前走，日夜不停，走得脚都疼了，脸叫太阳晒得火辣辣的。她累得几乎迈不动步，还是不肯歇，到处寻找爱神，却哪儿也见不着他。后来她来到一座教堂，里头正举行一场盛大的婚礼。“在这儿准能找到他。”她说着加快脚步，走进教堂，在人群里坐下。她等到婚礼结束，盯着看新娘一行人走出来，看爱神可在其中。新娘穿得雍容华贵，门外停着许多漂亮马车，站满衣饰体面的宾客，可她始终没看到爱神的身影，便怀着沉重的心离开了教堂。走在路上，她来到一棵大树下，树下坐着一对正在谈情的恋人。“啊，爱神准在这儿。”她说着凑近树旁，静静站着，看那两个年轻人凑在一起低语、欢笑；可爱神不在那儿，布兰雪莉丝王后又扑了个空。她再往前走，走到一片草地上，一群孩子正在那儿玩耍。
+
+===Original===
+“Now among these little ones shall I find him,” she said, and she waited and looked on at their games, but still she saw no trace of Love. So she went on and on and on, till she was so weary that she could toil no farther, and stopped on a desolate barren plain on which stood a few miserable cottages, and near them an old church and churchyard. Close by, the sea roared loud, and wild seabirds flew all about. Queen Blanchelys dropped exhausted on a little mound in front of a cottage door, and overheard two women who were talking together as they sat spinning.
+
+===Chinese===
+“这回在这些小家伙中间，总该找到他了吧。”她说。她等在一旁，看孩子们做游戏，可还是不见爱神的踪影。她只好继续走啊走啊走啊，走得再也支撑不住，在一片荒凉贫瘠的旷野上停了下来。旷野上立着几座破败的农舍，近旁有一座老教堂和一片教堂墓地。近处大海轰鸣，野海鸟四处乱飞。布兰雪莉丝王后精疲力竭，倒在一家农舍门前的小土墩上，听见两个坐在那儿纺线的女人说话。
+
+===Original===
+“He made her work for him day and night,” said one, “and never gave her a kind word.”
+
+“He beat and kicked her,” said the other; “it’s very well for her that he is dead.”
+
+“They are beginning to toll the bell for the funeral now,” said the first, “but there’ll be very few mourners there, I expect. He was the wickedest man for miles round.”
+
+Then Queen Blanchelys looked across to the church, and heard the bell tolling, and saw a small dark procession winding towards the churchyard.
+
+She raised herself from the ground and turned towards the churchyard.
+
+“Poor woman! she is unhappy; so am I,” she said with tears in her eyes.
+
+===Chinese===
+“他逼她日夜替他做工，”一个说，“连句好话也没给过她。”
+
+“他还打她踢她，”另一个说，“他死了，倒是她的造化。”
+
+“这会儿开始敲丧钟了，”头一个说，“我看去送葬的没几个人。方圆多少里，就数他最坏。”
+
+布兰雪莉丝王后朝教堂望去，听见钟声当当地敲着，看见一小队黑压压的人影，迤逦走向墓地。
+
+她从地上撑起身来，转身朝墓地走去。
+
+“可怜的女人！她不幸福，我也是。”她眼里噙着泪说。
+
+===Original===
+The priest was already reading the service beside the grave when she reached it. Only one woman stood beside it, but when she looked at her, Queen Blanchelys’ heart beat high, for close by her was Love dressed as a mourner. She waited till the service was over, and the woman and the priest had turned away, and then she sprang forward and caught Love by the cloak, and sank at his feet.
+
+===Chinese===
+她走到墓旁时，牧师已经在坟前诵读经文。坟边只站着一个女人；可布兰雪莉丝王后朝那女人望去时，心猛地跳了起来——因为她身边紧挨着的爱神，一身送葬人的装束。她等到仪式完毕，那女人和牧师都转身离去，才抢上前去，一把抓住爱神的斗篷，跪倒在他脚边。
+
+===Original===
+“Help me, sweet Love!” she cried, and then began to weep.
+
+“Poor Queen Blanchelys!” said Love, “your rose-tree is dead, then.” His face looked sad, and his cheeks were pale and thin.
+
+“My tree is dead,” sobbed Queen Blanchelys, “and the King loves me no more. Ah, tell me who has killed my tree?”
+
+“Your cousin Zaire has killed it,” said Love. “She asked Envy to help her, and Envy has given her a viper, which she laid at the tree’s roots, and it has spat its deadly venom on to the red heart which is in the centre of the trunk and killed it.”
+
+===Chinese===
+“救救我，亲爱的爱神！”她喊道，接着放声大哭。
+
+“可怜的布兰雪莉丝王后！”爱神说，“这么说，你的玫瑰树死了。”他面色悲伤，双颊苍白消瘦。
+
+“我的树死了，”布兰雪莉丝王后抽泣着说，“国王也不爱我了。啊，告诉我，是谁害死了我的树？”
+
+“是你堂姐扎伊尔害死了它。”爱神说，“她求妒忌帮忙，妒忌给了她一条蝰蛇。她把蛇放在树根上，蛇把致命的毒液吐进树干正中那颗红心里，树就死了。”
+
+===Original===
+“Tell me, then, how to make it live again,” gasped the Queen.
+
+“There is only one thing in the world that can do that!” said Love.
+
+“And what is that?” asked the Queen.
+
+“The blood from your own heart,” said Love. “You must pierce your heart with a thorn from the tree, and let it flow to the tree’s roots. Then, when it touches the snake it will shrivel and die, and the tree will bloom out afresh.”
+
+===Chinese===
+“那告诉我，怎样才能叫它重新活过来。”王后喘着气说。
+
+“普天之下，只有一样东西办得到！”爱神说。
+
+“是什么？”王后问。
+
+“你自己心里的血。”爱神说，“你必须用树上的一根刺刺穿你的心，让血流到树根上去。血一沾到那条蛇，蛇就会枯萎死去，树也会重新开出花来。”
+
+===Original===
+When Queen Blanchelys heard this she turned very pale, but she rose and left the churchyard, and turned homeward. She walked for many days, for it was far to the palace, and as she drew near to it she saw that it was all decorated with flags as if for some great rejoicing. So she stopped and asked a countrywoman what it was for.
+
+===Chinese===
+布兰雪莉丝王后听了，脸色煞白，可她还是站起身，离开墓地，踏上了回家的路。王宫路远，她走了许多天。快到的时候，她看见宫里挂满了旗子，像在庆祝什么大喜事。她停下来，问一个村妇这是怎么回事。
+
+===Original===
+“You must indeed be a stranger, that you do not know that,” answered the good woman. “Tomorrow the King marries the Princess Zaire, the late Queen’s cousin. Queen Blanchelys has now been dead many years, so tomorrow the marriage will take place, and all the decorations are in honour of the wedding.”
+
+===Chinese===
+“您想必真是外乡人，连这个都不知道。”那好心的女人答道，“明天国王就要娶扎伊尔公主——先王后的堂姐。布兰雪莉丝王后已经死了好些年了，所以明天就办喜事，这些装点全是为着婚礼。”
+
+===Original===
+Then Queen Blanchelys asked the woman if the late Queen had not left a little son, and where it now was.
+
+“It is always with the King, and he is so fond of it, that people say Princess Zaire is jealous of it, and would send it away if she dared,” said the woman.
+
+===Chinese===
+布兰雪莉丝王后又问，先王后可曾留下一个小儿子，如今在哪儿。
+
+“他总带在国王身边，国王疼他疼得不得了。人家都说，扎伊尔公主嫉妒这孩子，要是敢的话，早把他撵走了。”那女人说。
+
+===Original===
+Queen Blanchelys thanked her and then sat down by the roadside, and waited till night came and everyone was asleep in bed. Then she rose and stole quietly into the palace, when no one heard her, and first she took a piece of paper, and on it she wrote how she had gone away because the King did not love her, and how Love had told her that Zaire had killed her rose-tree from jealousy, and had stolen the King’s love, and she prayed that the King would be good to her little son when she was dead, and that she might be buried under her rose-tree. Then she went upstairs, and first she went to the bedside of her cousin Zaire. “Ah, cruel cousin Zaire,” she said, “I have never hurt you. Why did you hate me so? But you shall never be Queen, in my place, though you are dreaming it now.”
+
+===Chinese===
+布兰雪莉丝王后谢过她，在路边坐下，直等到夜幕降临，人人都上了床、睡熟了，她才起身，趁没人听见，悄悄溜进王宫。她先取来一张纸，在纸上写下：她如何因为国王不再爱她而出走；爱神又如何告诉她，扎伊尔出于嫉妒害死了她的玫瑰树，夺走了国王的爱；她恳求国王在她死后善待她的小儿子，并求把她葬在玫瑰树下。然后她上了楼，先走到堂姐扎伊尔的床边。“啊，狠心的扎伊尔堂姐，”她说，“我从没伤害过你，你为什么这样恨我？可是你永远别想顶了我的位子做王后，哪怕你此刻正做着这个梦。”
+
+===Original===
+Then she went to the bedside of her little son, and she kissed him and fondled him, but she did not wake him.
+
+“Ah, little son,” she said, “if I had not come home tonight, tomorrow you would have had a cruel stepmother in my place, but now you will never have any stepmother, and your father will always love you well.”
+
+Then last of all she went to the bedside of her husband the King, and laid her letter on the pillow, close by his head.
+
+“Alas! dear husband,” she said, “tonight I am looking at you, and you do not see me, but tomorrow morning you will be looking at me, when I shall not see you.”
+
+===Chinese===
+随后她走到小儿子的床边，吻他、抚爱他，却没有叫醒他。
+
+“啊，小儿子，”她说，“今夜我要是不回来，明天你就要有个狠心的后娘顶替我；可如今你永远不会有什么后娘了，你父亲会永远好好地爱你。”
+
+最后，她走到丈夫国王的床边，把信放在枕头上，紧挨着他的头。
+
+“唉！亲爱的丈夫，”她说，“今夜我望着你，你却看不见我；明早晨你望着我时，我却再也看不见你了。”
+
+===Original===
+Then she kissed him softly thrice, and bid him adieu, and went out of the palace to her dear rose-tree in the garden. It was nothing now but a bare black stump. So Queen Blanchelys lay down on the ground, and put her arms round the trunk, and from the dead branch she tore a long smooth thorn, and pierced her heart with it, and the drops of blood trickled to the roots of the tree, and at once the serpent at the roots shrivelled and died, and the tree again began to bud and sprout.
+
+===Chinese===
+随后她轻轻地吻了他三次，同他诀别，走出王宫，来到花园里她心爱的玫瑰树前。如今它只剩一根光秃秃的黑树桩了。布兰雪莉丝王后躺在地上，伸手搂住树干，从枯枝上折下一根又长又光滑的刺，刺进了自己的心。一滴一滴的血渗到树根上，根上的蛇立刻枯萎死去，树又抽芽发枝了。
+
+===Original===
+When the King woke in the morning the first thing he saw was the Queen’s letter, and he took it and read it at once, and as he read his cheeks turned pale, and he sighed bitterly, and then he called his courtiers, and told them what had happened, and they all went out into the garden to the rose-tree, under which lay poor Queen Blanchelys dead. But the tree which before was only a piece of dead wood was covered with green leaves and rosebuds.
+
+===Chinese===
+清晨国王醒来，头一样看见的就是王后的信。他拿过来立刻读了，读着读着，脸颊变得惨白，长长地悲叹；随后他召来廷臣，告诉他们发生的事，众人一起走进花园，来到玫瑰树下——可怜的布兰雪莉丝王后就躺在树下，死了。可先前只是一段枯木的那棵树，如今已缀满绿叶和玫瑰的花苞。
+
+===Original===
+The King kissed the Queen’s pale face, and ordered that there should be a grand funeral, and that she should be buried under her rose-tree, and from that day forth the King thought of no one but Queen Blanchelys, and each day sat by her grave under her rose-tree; but Zaire was stripped of all her fine dresses and jewels, and had the clothes which she wore before she came to the palace, and was banished from the land, and had to beg her bread from door to door.
+
+===Chinese===
+国王吻了吻王后苍白的脸，下令为她举行盛大的葬礼，把她葬在玫瑰树下。从那天起，国王心里就只有布兰雪莉丝王后一个人，天天坐在玫瑰树下她的坟旁。扎伊尔则被剥去了所有的华服珠宝，换上她进宫前穿的衣裳，逐出国境，只得挨家挨户讨饭为生。
+
+===Original===
+But when the rose-tree burst into bloom, the roses, which were white before, were as red as the blood which sprang from the Queen’s heart, and which had coloured them.
+
+===Chinese===
+待到玫瑰树繁花盛开，从前的白玫瑰，红得就像从王后心头涌出的血——正是那血，把它们染红了。
+
+---
+
+===Original===
+“Now I call that an uncomfortable story,” said the Brooch, in rather a husky voice. “For my part, I like stories that end up all right.”
+
+The Pin did not speak, for it was crying quietly, and was dreadfully ashamed of its tears being seen. Even the Bracelets had stopped chattering, and come down to listen. The Shawl-pin smiled. He felt his story had been a success, so he did not mind what the Brooch said.
+
+“Now it is your turn,” said the Brooch to the Pin, who, after thinking a little, said he would tell them a story once told him by an Opal Ring he knew, when he asked how it came by its wonderful colours.
+
+===Chinese===
+“哼，这个故事听得人心里不好受，”胸针说，嗓音有些沙哑，“要叫我讲，我爱听结局圆满的故事。”
+
+大头针没有作声，因为它正悄悄地哭着，又怕人瞧见它的眼泪，羞得不得了。连手镯们也停了叽叽呱喳，下来听了。披肩别针微微一笑。他觉得自己的故事讲得成功，胸针说什么，他也不在乎。
+
+“这回轮到你了。”胸针对大头针说。大头针想了想，说他要讲一个故事，是一位他认识的蛋白石戒指（Opal Ring）讲给他的——当初他问那戒指，它那变幻的奇彩是怎么来的，戒指便讲了这段故事。
+
+### The Story of the Opal / 蛋白石的故事
+
+===Original===
+The Sun was shining brightly one hot summer day, and a little Sunbeam slid down his long golden ladder, and crept unperceived under the leaves of a large tree. All the Sunbeams are in reality tiny Sun-fairies, run down to earth on golden ladders, which look to mortals like rays of the Sun. When they see a cloud coming they climb their ladders in an instant, and draw them up after them into the Sun. The Sun is ruled by a mighty fairy, who every morning tells his tiny servants, the beams, where they are to shine, and every evening counts them on their return, to see he has the right number. It is not known, but the Sun and Moon are enemies, and that is why they never shine at the same time. The fairy of the Moon is a woman, and all her beams are tiny women, who come down on the loveliest little ladders, like threads of silver. No one knows why the Sun and Moon quarrelled. Once they were very good friends. Some say it is because the Sun wished to marry her, and she did not like him, but preferred a sea king, for whose sake she always keeps near the world. Others think it is because of a piece of land which the Moon claimed as her own, and on which the Sun one day shone so strongly that he dried up and killed all the plants and grass there, which offended the Moon very much. Anyhow, it remains that they are bitter enemies, and the Sunbeams and Moonbeams may not play together.
+
+===Chinese===
+一个炎热的夏日，太阳明亮地照着，一道小阳光（Sunbeam）顺着自己长长的金梯子溜下来，悄悄钻进一棵大树的叶子里。其实所有的阳光都是小小的太阳仙子，顺着金梯子下到人间；在凡人眼里，那梯子便是一道道太阳的光线。一看见云来了，他们立刻爬上梯子，把梯子收上去，带回太阳里。太阳由一位威力无边的仙子统治，每天早晨，他吩咐小仆从们——那些光线——该到哪儿去照耀；每天傍晚，他又数着他们回来，看看数目对不对。没有人知道这层底细：太阳和月亮原是冤家，所以从来不肯同时照耀。月亮的仙子是位女的，她的光线全是小小的女子，顺着顶可爱的小梯子下来，那梯子像一根根银线。谁也不知道太阳和月亮当年为什么争吵；他们曾经是要好的朋友。有人说，是因为太阳向她求婚，她不喜欢他，倒看中了一位海中之王，为了他，她才总是守在人世近旁。也有人想，是为了一块地——月亮说那地是她的，太阳却有一日照得太毒，把地上的花草都晒死了，月亮为此大为恼怒。总之，他们至今是不共戴天的仇人，小阳光和小月光（Moonbeam）也就不许在一起玩耍。
+
+===Original===
+On the day on which my story begins, the Sunbeam about whom I am going to tell you crept into a tree, and sat down near a Bullfinch’s nest, and watched the Bullfinch and its mate.
+
+“Why should I not have a mate also?” he said to himself; and then he began to feel very sad, for the Sunbeams never mate. Yet he was the prettiest little fellow you could imagine. His hair was bright gold, and he sat still, leaning one arm on his tiny ladder, and listening to the chatter of the birds.
+
+===Chinese===
+在我这个故事开始的那天，我要讲的那道小阳光爬进一棵树，在一只红腹灰雀（Bullfinch）的窝旁坐下，看着红腹灰雀和它的伴侣。
+
+“为什么我就不能也有一个伴侣呢？”他自言自语道，随即难过起来，因为阳光是从来不成双的。可他又是你所能想象的最漂亮的小家伙：一头明亮的金发，安安静静坐在那儿，一只小手臂支在小梯子上，听着鸟儿们叽叽喳喳。
+
+===Original===
+“But I shall try to keep awake tonight to see her,” said a young Bullfinch.
+
+“Nonsense!” said its mother. “You shall do no such thing.”
+
+“But the Nightingale says she is so very lovely,” said a Wren, looking out from her little nest in a hedge close by.
+
+“The Nightingale!” said the old Bullfinch, scornfully. “Everyone knows that the Nightingale was moonstruck long ago. Who can trust a word he says?”
+
+“Nevertheless, I should like to see her,” said the Wren.
+
+“I have seen her, and the Nightingale is right,” said a Wood-dove in its soft, cooing tones. “I was awake last night and saw her; she is more lovely than anything that ever came here before.”
+
+===Chinese===
+“今晚我说什么也要熬着不睡，去看看她。”一只小红腹灰雀说。
+
+“胡说！”它妈妈说，“不许你干这种事。”
+
+“可夜莺（Nightingale）说，她美极了。”一只鹪鹩（Wren）从近旁树篱里自己的小窝中探出头来，说。
+
+“夜莺！”老红腹灰雀不屑地说，“谁不知道夜莺早叫月光迷了心窍。他的话一句也信不得。”
+
+“话虽这么说，我还是想见见她。”鹪鹩说。
+
+“我见过她，夜莺说得不错。”一只林鸽（Wood-dove）用柔柔的、咕咕的声调说，“昨夜我醒着，看见了她；比她更可爱的，还从没有到这儿来过呢。”
+
+===Original===
+“Of whom are you talking?” asked the Sunbeam; and he shot across to the Bullfinch’s nest. All the birds were silent when they saw him. At last the Bullfinch said, “Only of a Moonbeam, your Highness. No one your Highness would care about,” for the Bullfinch remembered the quarrel between the Sun and Moon, and did not like to say much.
+
+“What is she like?” asked the Sunbeam. “I have never seen a Moonbeam.”
+
+“I have seen her, and she is as beautiful as an angel,” said the Wood-dove. “But you should ask the Nightingale. He knows more about her than anyone, for he always comes out to sing to her.”
+
+===Chinese===
+“你们在说谁？”小阳光问着，一闪身射到红腹灰雀窝边。鸟儿们一见他，都不作声了。最后红腹灰雀说：“不过是说起一位小月光罢了，殿下。不是殿下会放在心上的人。”原来红腹灰雀记得太阳和月亮那场仇怨，不敢多说。
+
+“她长什么样？”小阳光问，“我从来没见过小月光。”
+
+“我见过她，她美得像天使。”林鸽说，“不过你该去问夜莺，他比谁都了解她，因为他天天出来唱歌给她听。”
+
+===Original===
+“Where is the Nightingale?” asked the Sunbeam.
+
+“He is resting now,” said the Wren, “and will not say a word. But later, as the Sun begins to set, he will come out and tell you.”
+
+“At the time when all decent birds are going to roost,” grumbled the Bullfinch.
+
+“I will wait till the Nightingale comes,” said the Sunbeam.
+
+===Chinese===
+“夜莺在哪儿？”小阳光问。
+
+“他这会儿在歇着，”鹪鹩说，“一句话也不肯讲。等太阳快落山的时候，他会出来告诉你的。”
+
+“挑的正是个体面鸟儿都归窝的时辰。”红腹灰雀嘟囔道。
+
+“那我就等夜莺来。”小阳光说。
+
+===Original===
+So all day long he shone about the tree. As the Sun moved slowly down, his ladder dropped with it lower and lower, for it was fastened to the Sun at one end; and if he had allowed the Sun to disappear before he had run back and drawn it up, the ladder would have broken against the earth, and the poor little Sunbeam could never have gone home again, but would have wandered about, becoming paler and paler every minute, till at last he died.
+
+But some time before the Sun had gone, when it was still shining in a glorious bed of red and gold, the Nightingale arose, and, coming forth from his concealment, began to sing loud and clear.
+
+===Chinese===
+于是他一整天都在树间照耀。太阳缓缓西沉，他的梯子也随之越落越低，因为梯子的一头是系在太阳上的；他要是来不及跑回去把梯子收起，让太阳先落了下去，梯子就会在地球上撞断，可怜的小阳光就再也回不了家，只能四处飘荡，一分钟比一分钟暗淡，最后死去。
+
+不过在太阳落尽之前，它还悬在一片红金交辉的霞光里的时候，夜莺起来了，从藏身的地方出来，放声唱起清亮的歌。
+
+===Original===
+“Oh, is it you at last?” said the Sunbeam. “How I have waited for you. Tell me quickly about this Moonbeam of whom they are all talking.”
+
+“What shall I tell you of her?” sang the Nightingale. “She is more beautiful than the rose. She is the most beautiful thing I have ever seen. Her hair is silver, and the light of her eyes is far more lovely than yours. But why should you want to know about her? You belong to the Sun, and hate Moonbeams.”
+
+“I do not hate them,” said the Sunbeam sadly. “What are they like? Show this one to me some night, dear Nightingale.”
+
+“I cannot show her to you now,” answered the Nightingale; “for she will not come out till long after the Sun has set; but wait a few days, and when the Moon is full she will come a little before the Sun sets, and if you hide beneath a leaf you may look at her. But you must promise not to shine on her, or you might hurt her, or break her ladder.
+
+“I will promise,” said the Sunbeam, and every day he came back to the same tree at sunset, to talk to the Nightingale about the Moonbeam, till the Bullfinch was quite angry.
+
+===Chinese===
+“啊，你可算来了？”小阳光说，“我等了你好久。快告诉我，他们都念叨的那位小月光是什么样儿。”
+
+“要我说她什么好呢？”夜莺唱道，“她比玫瑰还美，是我平生见过的最美的东西。她的头发是银色的，眼中的光比你的光可爱得多。可你为什么想要知道她？你是太阳的人，恨小月光们。”
+
+“我不恨她们，”小阳光悲哀地说，“她们是什么样的？哪个晚上带我见见她吧，亲爱的夜莺。”
+
+“这会儿我可不能让你见她，”夜莺答道，“她要等太阳落下很久之后才肯出来。可你等几天，等到月亮圆了，她会在太阳落山前一小会儿就到；那时你藏在一片叶子底下，就可以看看她。不过你得答应我，别照到她身上，不然你可能伤了她，或是弄断她的梯子。
+
+“我答应。”小阳光说。从此他每天日落时分都回到这棵树上，同夜莺谈那位小月光，谈得红腹灰雀恼火极了。
+
+===Original===
+“Tonight I shall see her at last,” he said to himself, for the Moon was almost full, and would rise before the Sun had set. He hid in the oak-leaves, trembling with expectation.
+
+“She is coming!” said the Nightingale, and the Sunbeam peeped out from the branches, and watched. In a minute or two a tiny silver ladder like a thread was placed among the leaves, near the Nightingale’s nest, and down it came the Moonbeam, and our little Sunbeam looked out and saw her.
+
+===Chinese===
+“今晚我终于要见到她了。”他自言自语道，因为月亮差不多圆了，会在太阳落山之前升起来。他藏在橡树叶子里，激动得直发抖。
+
+“她来了！”夜莺说。小阳光从枝叶间探出头去看。不消一两分钟，一架银线似的细小梯子架到了夜莺窝近旁的叶子中间，小月光顺着梯子下来了，我们的小阳光探头望见了她。
+
+===Original===
+She did not at all look as he had expected she would, but he agreed with the Nightingale that she was the loveliest thing he had ever seen. She was all silver, and pale greeny blue. Her hair and eyes shone like stars. All the Sunbeams looked bright, and hot, but she looked as cool as the sea; yet she glittered like a diamond. The Sunbeam gazed at her in surprise, unable to say a word, till all at once he saw that his little ladder was bending. The Sun was sinking, and he had only just time to scramble back, and draw his ladder after him.
+
+===Chinese===
+她的模样同他想的完全不一样，可他也同夜莺一样认定，她是自己平生见过的最可爱的。她通身银白，透着淡淡的青碧色；头发和眼睛像星星一样闪亮。阳光们个个看着又亮又灼热，她却清凉得像海水，却又像钻石一样闪闪发光。小阳光惊呆了，望着她说不出一句话，直到忽然看见自己的小梯子弯了。太阳正在下沉，他刚刚来得及爬回去，把梯子收上。
+
+===Original===
+The Moonbeam only saw his light vanishing, and did not see him.
+
+“To whom were you talking, dear Nightingale?” she asked, putting her beautiful white arms round his neck, and leaning her head on his bosom.
+
+“To a Sunbeam,” answered the Nightingale. “Ah, how beautiful he is! I was telling him about you. He longs to see you.”
+
+“I have never seen a Sunbeam,” said the Moonbeam, wistfully. “I should like to see one so much;” and all night long she sat close beside the Nightingale, with her head leaning on his breast, whilst he sang to her of the Sunbeam; and his song was so loud and clear that it awoke the Bullfinch, who flew into a rage, and declared that if it went on any longer she would speak to the Owl about it, and have it stopped. For the Owl was chief judge, and always ate the little birds when they did not behave themselves.
+
+===Chinese===
+小月光只看见那道光消失了，却没有看见他。
+
+“你刚才在同谁说话，亲爱的夜莺？”她问着，把美丽雪白的手臂搂住他的脖子，头靠在他胸前。
+
+“同一道小阳光。”夜莺答道，“啊，他多美啊！我正同他说起你呢。他渴望见你。”
+
+“我从没见过小阳光，”小月光怅然说，“我真想见一见。”整夜她都紧挨着夜莺坐着，头靠在他胸口，听他唱小阳光的歌。他的歌声那么响亮清越，把红腹灰雀吵醒了。红腹灰雀大发脾气，声言要是再这样唱下去，她就要去禀告猫头鹰（the Owl），叫他来管。因为猫头鹰是首席法官，小鸟们谁不安分，他就把谁吃掉。
+
+===Original===
+But the Nightingale never ceased, and the Moonbeam listened till the tears rose in her eyes and her lips quivered.
+
+“Tonight, then, I shall see him,” whispered the Moonbeam, as she kissed the Nightingale, and bid him adieu.
+
+“And tonight he will see you,” said the Nightingale, as he settled to rest among the leaves.
+
+===Chinese===
+可夜莺唱个不停，小月光听着听着，眼泪涌上了眼睛，嘴唇也颤动起来。
+
+“那么今晚，我就能见到他了。”小月光吻着夜莺，同他道别时低声说。
+
+“今晚他也会见到你。”夜莺说罢，在叶子间安顿下来歇息。
+
+===Original===
+All that next day was cloudy, and the Sun did not shine, but towards evening the clouds passed away and the Sun came forth, and no sooner had it appeared than the Nightingale saw our Sunbeam’s ladder placed close to his nest, and in an instant the Sunbeam was beside him.
+
+“Dear, dear Nightingale,” he said caressingly, “you are right. She is more lovely than the dawn. I have thought of her all night and all day. Tell me, will she come again tonight? I will wait to see her.”
+
+“Yes, she will come, and you may speak to her, but you must not touch her,” said the Nightingale; and then they were silent and waited.
+
+===Chinese===
+第二天整天都是阴天，太阳没有露面；将近傍晚，云散了，太阳出来了。太阳刚一露头，夜莺就看见我们小阳光的梯子架到了自己窝边，一转眼，小阳光已到他身旁。
+
+“亲爱的、亲爱的夜莺，”他亲热地说，“你说得对，她比朝霞还可爱。我想了她一整夜又一整日。告诉我，今夜她还会来吗？我要等着见她。”
+
+“会的，她会来。你可以同她说话，但万万碰不得她。”夜莺说。随后他们便默默等着。
+
+===Original===
+Underneath the oak-tree lay a large white Stone, a common white Stone, neither beautiful nor useful, for it lay there where it had fallen, and bitterly lamented that it had no object in life. It never spoke to the birds, who scarcely knew it could speak; but sometimes, if the Nightingale lighted upon it, and touched it with his soft breast, or the Moonbeam shone upon it, it felt as if it would break with grief that it should be so stupid and useless. It watched the Sunbeams and Moonbeams come down on their ladders, and wondered that none of the birds but the Nightingale thought the Moonbeam beautiful. That evening, as the Sunbeam sat waiting, the Stone watched it eagerly, and when the Moonbeam placed her tiny ladder among the leaves, and slid down it, it listened to all that was said.
+
+===Chinese===
+橡树底下躺着一块大白石头，一块普普通通的白石头，既不好看，也没用处，就那么躺在落下的地方，苦苦悲叹自己活着没有一点意义。它从不跟鸟儿们说话，鸟儿们几乎不知道它还会说话。可有时夜莺落在它身上，用柔软的胸脯碰一碰它，或是小月光照到它身上，它就难过得仿佛要碎裂开来，恨自己竟这样蠢、这样无用。它看着阳光们、月光们顺着梯子上上下下，奇怪除了夜莺，怎么没有一只鸟儿觉得小月光美。那天傍晚，小阳光坐着等候的时候，石头急切地望着他；等小月光把她那小小的梯子架到叶子中间、顺着梯子滑下来，它便把他们的谈话听了个一字不落。
+
+===Original===
+At first the Moonbeam did not speak, for she did not see the Sunbeam, but she came close to the Nightingale, and kissed it as usual.
+
+“Have you seen him again?” she asked. And, on hearing this, the Sunbeam shot out from among the green leaves, and stood before her.
+
+For a few minutes she was silent; then she began to shiver and sob, and drew nearer to the Nightingale, and if the Sunbeam tried to approach her, she climbed up her ladder, and went farther still.
+
+“Do not be frightened, dearest Moonbeam,” cried he piteously; “I would not, indeed, do you any harm, you are so very lovely, and I love you so much.”
+
+===Chinese===
+起初小月光没有说话，因为她没有看见小阳光，只是凑到夜莺跟前，照常吻了吻他。
+
+“你又见到他了吗？”她问。小阳光一听这话，从绿叶间一闪而出，站到她面前。
+
+她默默站了几分钟，接着发起抖来，抽抽噎噎地哭，往夜莺身边挪；小阳光每想凑近她一步，她就往梯子上爬，躲得更远。
+
+“别怕，最亲爱的小月光，”他哀恳地喊道，“我真的不会伤害你；你这么可爱，我这么爱你。”
+
+===Original===
+The Moonbeam turned away sobbing.
+
+“I do not want you to love me,” she said, “for if you touch me I shall die. It would have been much better for you not to have seen me; and now I cannot go back and be happy in the Moon, for I shall be always thinking of you.”
+
+“Could it have been better not to love, as I love you? I do not care if I die or not, now that I have seen you; and see,” said the Sunbeam sadly, “my end is sure, for the Sun is fast sinking, and I shall not return to it, I shall stay with you.”
+
+===Chinese===
+小月光哭着转过身去。
+
+“我不要你爱我，”她说，“你一碰我，我就会死的。你要是从来没见过我，那该多好；如今我再也回不去、再也不能在月亮里快活了，因为我会永远想着你。”
+
+“难道像我这般爱过你，倒不如不曾爱好？既然见到了你，我死不死都不要紧了。再说，”小阳光悲哀地说，“我的死期是注定的：太阳正飞快地沉下去，我不回去了，我要同你待在一起。”
+
+===Original===
+“Go, while you have time,” cried the Moonbeam. But even as she spoke the Sun sank beneath the horizon, and the tiny gold ladder of the Sunbeam broke with a snap, and the two sides fell to earth and melted away.
+
+“See,” said the Sunbeam, “I cannot return now, neither do I wish it. I will remain here with you till I die.”
+
+“No, no,” cried the Moonbeam. “Oh, I shall have killed you! What shall I do? And look, there are clouds drifting near the Moon; if one of them floats across my ladder it will break it. But I cannot go and leave you here;” and she leaned across the leaves to where the Sunbeam sat, and looked into his eyes. But the Nightingale saw that a tiny white cloud was sailing close by the Moon﻿—a little cloud no bigger than a spot of white wool, but quite big and strong enough to break the Moonbeam’s little ladder.
+
+===Chinese===
+“趁还来得及，快走呀！”小月光喊道。可就在她说话的当儿，太阳沉下了地平线，小阳光那小小的金梯子啪的一声断了，断成两截跌在地上，消融不见了。
+
+“你看，”小阳光说，“如今我回不去了，我也不想回去了。我就留在这儿陪着你，一直到死。”
+
+“不，不，”小月光喊道，“啊，是我害死了你！我可怎么办呢？你看，有云朝月亮那边飘过去了；要有一朵飘过我的梯子，就会把它撞断的。可我又不能走，把你一个人撇在这儿。”她隔着叶子朝小阳光坐的地方俯过身去，望进他的眼睛。可夜莺看见，一小朵白云正贴着月亮驶来——那云只有一撮白羊毛那么大，却足够大、足够结实，撞得断小月光的小梯子。
+
+===Original===
+“Go, go at once. See! your ladder will break,” he sang to her; but she did not notice him, but sat watching the Sunbeam sadly. For a moment the Moon’s light was obscured, as the tiny cloud sailed past it; then the little silver ladder fell to earth, broken in two and shrunk away; but the Moonbeam did not heed it.
+
+“It does not matter,” she said, “for I should never have gone back and left you here, now that I have seen you.”
+
+So all night long they sat together in the oak-tree, and the Nightingale sang to them, and the other birds grumbled that he kept them awake. But the two were very happy, though the Sunbeam knew he was growing paler every moment, for he could not live twenty-four hours away from the Sun.
+
+===Chinese===
+“走，快走呀！看，你的梯子要断了！”他朝她唱道；可她没有留意他，只坐在那儿伤心地望着小阳光。小白云驶过月亮时，月光暗了一瞬；随后那小小的银梯子跌落在地，断成两截，缩得没了。小月光却没有理会。
+
+“不要紧，”她说，“既然见到了你，我本来就决计不肯回去、不肯把你一个人撇在这儿的。”
+
+于是他们整夜一同坐在橡树上，夜莺为他们歌唱，别的鸟儿嘟嘟囔囔，怨他吵得它们睡不成觉。两个却快活极了，虽然小阳光知道自己一刻比一刻暗淡，因为离了太阳，他活不过二十四小时。
+
+===Original===
+When the dawn began to appear, the Moonbeam shivered and trembled.
+
+“The strong Sun,” she said, “would kill me, but I fear something even worse than the Sun. See how heavy the clouds are! Surely it is going to rain, and rain would kill us both at once. Oh, where can we look for shelter before it comes?”
+
+The Sunbeam looked up, and saw that the rain was coming.
+
+“Come,” he said, “let us go;” and they wandered out into the forest, and sought for a sheltering place, but every moment they grew weaker.
+
+===Chinese===
+天快破晓时，小月光哆嗦起来，浑身发颤。
+
+“烈日，”她说，“会烧死我；可我怕的还有比太阳更凶的。瞧云多沉啊！眼看就要下雨了，雨一下子就会把我们俩都浇死。啊，趁雨还没来，我们上哪儿找一处藏身的地方呢？”
+
+小阳光抬头一望，看见雨就要来了。
+
+“来，”他说，“咱们走。”他们飘进树林，寻一处避雨的地方，却一刻比一刻虚弱。
+
+===Original===
+When they were gone, the Stone looked up at the Nightingale and said﻿—
+
+“Oh, why did they go? I like to hear them talk, and they are so pretty; they can find no shelter out there, and they will die at once. See! in my side there is a large hole where it is quite dark, and into which no rain can come. Fly after them and tell them to come; that I will shelter them.” So the Nightingale spread his wings, and flew singing﻿—
+
+“Come back, come back! The Stone will shelter you. Come back at once before the rain falls.”
+
+===Chinese===
+他们走后，石头仰起头望着夜莺，说——
+
+“唉，他们为什么走了呢？我爱听他们说话，他们那么美；他们在外头找不到藏身的地方，会立刻死的。你看！我身子一边有个大洞，洞里黑洞洞的，雨一点儿也进不来。快飞去追他们，叫他们回来，就说我会护住他们。”于是夜莺张开翅膀，一路唱着飞去——
+
+“回来吧，回来吧！石头会护住你们。趁雨还没下，快回来吧！”
+
+===Original===
+They had wandered out into an open field, but when she heard the Nightingale, the Moonbeam turned her head and said﻿—
+
+“Surely that is the Nightingale singing. See! he is calling us.”
+
+“Follow me,” sang the bird. “Back at once to shelter in the Stone.” But the Moonbeam tottered and fell.
+
+“I am grown so weak and pale,” she said, “I can no longer move.”
+
+Then the Nightingale flew to earth. “Climb upon my back,” he said, “and I will take you both back to the Stone.” So they both sat upon his back, and he flew with them to the large Stone beneath the tree.
+
+“Go in,” he said, stopping in front of the hole; and both passed into the hole, and nestled in the darkness within the Stone.
+
+===Chinese===
+他们已经飘到一片开阔的田野里；小月光听见夜莺的歌声，回过头说——
+
+“那准是夜莺在唱。听！他在叫我们呢。”
+
+“跟我来，”鸟儿唱道，“快回去，到石头里避雨。”可小月光摇晃着，跌倒了。
+
+“我变得这么虚弱、这么暗淡，”她说，“一步也挪不动了。”
+
+夜莺于是飞落地上。“爬到我背上来，”他说，“我把你们俩都驮回石头那儿去。”两个就都坐上他的背，他驮着他们飞回树下那块大石头。
+
+“进去吧。”他停在洞口说。两个都进了洞，在石头里面的黑暗中偎作一团。
+
+===Original===
+Then the rain began. All day long it rained, and the Nightingale sat in his nest half asleep. But when the Moon rose, after the Sun had set, the clouds cleared away, and the air was again full of tiny silver ladders, down which the Moonbeams came, but the Nightingale looked in vain for his own particular Moonbeam. He knew she could not shine on him again, therefore he mourned, and sang a sorrowful song. Then he flew down to the Stone, and sang a song at the mouth of the hole, but there came no answer. So he looked down the hole, into the Stone, but there was no trace of the Sunbeam or the Moonbeam﻿—only one shining spot of light, where they had rested. Then the Nightingale knew that they had faded away and died.
+
+===Chinese===
+雨下起来了，下了整整一天，夜莺半睡半醒地蹲在窝里。太阳落山后，月亮升起来，云散了，半空中又架满了细小的银梯子，小月光们顺着梯子下来，可夜莺望来望去，怎么也望不见他自己的那位小月光。他知道她再也不能照临自己了，便哀伤起来，唱了一支悲歌。随后他飞落到石头上，对着洞口唱了一支歌，里面没有回音。他朝洞里、朝石头深处张望，石洞里已没有小阳光和小月光的踪影——只剩一小团光，幽幽地亮着，那是他们歇过的地方。夜莺明白了：他们已经渐渐消散，死了。
+
+===Original===
+“They could not live away from the Sun and Moon,” he said. “Still, I wish I had never told the Sunbeam of her beauty; then she would be here now.” So all night long he sang his saddest songs, and told their story again and again.
+
+When the Bullfinch heard of it she was quite pleased. “Now, at last,” she said, “we shall hear the end of the Moonbeam. I am heartily glad, for I was sick of her.”
+
+“How much they must have loved each other!” said the Dove. “I am glad at least that they died together,” and she cooed sadly.
+
+===Chinese===
+“离了太阳和月亮，他们是活不成的，”他说，“可我多希望自己从没同小阳光讲过她的美丽，那样她如今还在呢。”于是他整夜唱着他最悲伤的歌，把他们的故事唱了一遍又一遍。
+
+红腹灰雀听说了，倒挺高兴。“这下好了，”她说，“咱们总算等到小月光的下场了。我打心眼儿里高兴，早就烦透她了。”
+
+“他们俩一定是深深相爱的！”林鸽说，“至少他们是死在一处了，这让我高兴。”她哀哀地咕咕叫着。
+
+===Original===
+But through the Stone wherein the beams had sheltered, shot up bright beautiful rays of light, silver and gold. They coloured it all over with: every colour of the rainbow, and when the Sun or Moon warmed it with their light it became quite brilliant. So that the Stone, from being the ugliest thing in the whole forest, became the most beautiful.
+
+Men found it and called it the Opal. But the Nightingale knew that it was the Sunbeam and Moonbeam who, in dying, had suffused the Stone with their mingled colours and light; and the Nightingale will never forget them, for every night he sings their story, and that is why his song is so sad.
+
+===Chinese===
+可就在那两道光曾经栖身的石头里，射出了明亮美丽的光芒，一道银，一道金。他们把石头周身染遍了彩虹的每一种颜色；太阳或月亮用光照暖它时，它便璀璨生辉。就这样，这块全森林最丑的石头，成了最美的石头。
+
+人们找到了它，管它叫蛋白石（the Opal）。只有夜莺知道，是小阳光和小月光临死的时候，把他们交融的颜色和光浸透了这块石头。夜莺永远不会忘记他们，因为他每夜都唱着他们的故事——他的歌所以那样哀伤，原因就在这里。
+
+---
+
+===Original===
+“I like that kind of story,” said the Brooch; “it is instructive as well as amusing. Now we know why the Opal has changing colours.”
+
+“I cannot bring myself to believe anything so improbable,” said the Shawl-pin, scornfully. “I have known a great number of Opals, and they never told me any such thing.”
+
+“Do you dispute my word?” said the Pin, fiercely, and a quarrel was just going to begin when a hand descended on the Pincushion, and taking up the Shawl-pin and Brooch, bore them both away.
+
+“Shawl-pins are always quarrelsome,” said the Pin to itself, “and my story was the best after all.” And then, having nothing else to do, it went to sleep.
+
+===Chinese===
+“这样的故事我爱听，”胸针说，“既有趣味，又有教益。这下我们知道蛋白石的颜色为什么会变了。”
+
+“这么不可信的事，我可没法让自己相信。”披肩别针不屑地说，“我认识过的蛋白石多了，他们可从没跟我讲过这种话。”
+
+“你敢说我讲的是假话？”大头针怒冲冲地说。一场争吵眼看就要开场，恰在这时，一只手落到针插上，拈起披肩别针和胸针，把两个都拿走了。
+
+“披肩别针就爱抬杠，”大头针自言自语道，“说到底，还是我的故事最好。”说完，它没有别的事可做，便睡觉去了。
 
 ## Siegfrid and Handa / 齐格弗里德与汉达
 
@@ -2482,1529 +3314,697 @@ One of his remaining nuts Rupert gave to the King to hang over the palace door, 
 ===Chinese===
 剩下的坚果，鲁珀特献了一颗给国王，悬在宫门之上，抵御一切邪恶仙女的妖法；另一颗，他同特雷维娜始终珍藏着——两口儿后来一辈子过得那样和美，说不定正是这个缘故。
 
-### The Seeds of Love / 爱的种子
+## A Toy Princess / 玩具公主
 
 ===Original===
-Many years ago, in a country far over the sea, was a little village standing by a great river; and over the river was a bridge, with gates which were opened and shut when carriages and horses went through. A little white cottage stood close beside the bridge, and in it lived an old woman and her two granddaughters, whose business it was to open and shut the heavy iron gates. The woman was very old, and her two granddaughters were the children of her two sons, who were both dead; so the young girls were cousins. They were just the same age, but not the least alike. They were named Zaire and Blanchelys. Blanchelys had gold-coloured hair, and eyes like blue cornflowers, and she laughed and sang from morning till night. Zaire’s hair was black as a raven’s wing, and her eyes were like large sloes. She was called the prettiest girl in all the village, but no one loved her as they did the blue-eyed Blanchelys.
+More than a thousand years ago, in a country quite on the other side of the world, it fell out that the people all grew so very polite that they hardly ever spoke to each other. And they never said more than was quite necessary, as “Just so,” “Yes indeed,” “Thank you,” and “If you please.” And it was thought to be the rudest thing in the world for anyone to say they liked or disliked, or loved or hated, or were happy or miserable. No one ever laughed aloud, and if anyone had been seen to cry they would at once have been avoided by their friends.
 
 ===Chinese===
-许多年以前，在远隔重洋的一个国度里，有一座傍着大河的小村庄；河上架着一座桥，桥头装有闸门，车马经过时便开闸闭闸。桥旁紧挨着一座小小的白色农舍，里面住着一位老婆婆和她的两个孙女，开闭那两扇沉重的铁门便是她们的差事。老婆婆年事已高，两个孙女是她两个儿子的孩子，两个儿子都已去世，所以这两个姑娘是堂姐妹。她们俩正好同岁，模样性子却半点不像，一个取名扎伊尔（Zaire），一个取名布兰雪莉丝（Blanchelys）。布兰雪莉丝有一头金色的头发，一双眼睛像蓝色的矢车菊，从早到晚又说又笑、歌声不断。扎伊尔的头发黑得像乌鸦的翅膀，眼睛像两颗饱满的黑刺李。村里人都说她是全村最漂亮的姑娘，可是谁也不像喜爱蓝眼睛的布兰雪莉丝那样喜爱她。
+一千多年前，在世界的另一头有一个国家，那里的人们变得彬彬有礼过了头，结果彼此之间几乎绝口不说话。他们绝不多说一句必要之外的话，无非是“正是如此”“的确如此”“谢谢”和“劳驾”这么几句。谁要是说出自己喜欢什么、讨厌什么，爱什么、恨什么，是快活还是难过，都被认为是天下最失礼的事。谁也不放声大笑；要是叫人瞧见谁哭了，朋友们立刻就会躲开他。
 
 ===Original===
-The old grandmother did nothing but sit by the fire and knit; so one or other of the girls was always out attending to the gates and receiving the tolls of the passersby. Zaire grumbled at the work, but Blanchelys did it cheerfully, and always said a pleasant word to each of the villagers as they came over the bridge.
+The King of this country married a Princess from a neighbouring land, who was very good and beautiful, but the people in her own home were as unlike her husband’s people as it was possible to be. They laughed, and talked, and were noisy and merry when they were happy, and cried and lamented if they were sad. In fact, whatever they felt they showed at once, and the Princess was just like them.
 
-One winter the old grandmother was feebler than ever, and on Christmas Eve she called the two girls to her bedside and said﻿—
-
-===Chinese===
-老祖母什么活儿也不做，只坐在炉边织毛线；于是两个姑娘总有一个守在外头，照管闸门，向过路人收取过路钱。这差事扎伊尔嫌苦，布兰雪莉丝却做得欢欢喜喜，村人过桥时，她总要对每个人说上一句好听的话。
-
-有一年冬天，老祖母的身体比往年更加衰弱了。圣诞节前夜，她把两个姑娘叫到床前，说道——
-
-===Original===
-“My dear children, I feel that my end is now fast approaching, but before I die I have something to say to you both. I trust you will always be good girls, and then you are sure to be happy. I have little to leave you except my blessing, but there is something more I have for each of you. That is these two little candles; they are magic candles, and when you set them alight there will appear to you a fairy who will grant you the wish of your heart. If it is a good wish it will be a good fairy that appears, but if it is a wicked wish it will be a wicked fairy that comes; so I advise you to beware, for bad fairies help none. You must burn your candles alone on a night when there is neither moon nor star, and you can only have one wish, for when that is granted the candle will burn out; but if you will take my advice you will never light them at all. Many, many years ago they were brought over the sea, from a strange land where animals spoke and men and women flew, by a sailor who gave them to my grandmother, who gave them to my mother, who gave them to me. So I have had them all my life, but no one has ever used them, for we all thought that if people live honestly and do their duty, they are sure to be happy without the help of any fairy folk.”
-
-===Chinese===
-“亲爱的孩子们，我觉得自己的大限已经近了，可在死之前，我有话要嘱咐你们俩。我信得过你们会永远做好姑娘，那样你们就一定幸福。除了我的祝福，我没什么留给你们的，不过还有一样东西，要一人一件。就是这两支小蜡烛：它们是魔法蜡烛，你们点起蜡烛，就会有一位仙女出现在你们面前，满足你们心里的愿望。若是好愿望，出现的就是好仙女；若是恶愿望，来的就是恶仙女。所以我劝你们千万当心，恶仙女可是谁也帮不了的。你们必须独自一人、在既没有月亮也没有星星的夜里点蜡烛，而且只能许一个愿，因为愿望一实现，蜡烛也就燃尽了。可你们要是肯听我的话，就永远别去点它们。许多许多年前，一个水手把它们从海外带了回来——那是个奇怪的国土，那里的野兽会说话，男男女女都会飞。水手把它们给了我的祖母，祖母给了我的母亲，母亲又给了我。所以它们跟了我一辈子，可谁也没有用过，因为我们一家人都相信：人只要活得清白、尽好自己的本分，不用仙灵帮扶，也一定能得到幸福。”
-
-===Original===
-So saying the good woman drew from under her pillow two tiny candles, and gave one to each of the two girls, who stood by her bedside. They took them in great surprise, and Blanchelys stooped down and kissed her, and as she did so the old woman died.
-
-Blanchelys grieved and wept much, for she had loved her well, but Zaire was so busy thinking of her magic candle that she did not grieve for her grandmother’s death, but sat brooding over what great thing she should wish for when she lit it.
-
-===Chinese===
-这位善良的老人说着，从枕头底下摸出两支小小的蜡烛，递给站在床前的两个姑娘，一人一支。她们又惊又奇地接了过来。布兰雪莉丝俯下身去吻她，就在吻她的时候，老人咽了气。
-
-布兰雪莉丝伤心极了，哭了好久，因为她深爱着祖母；扎伊尔却一心惦记着她那支魔法蜡烛，祖母死了也不怎么悲伤，只坐在那儿盘算：点蜡烛的时候，该许一桩什么样的大愿才好。
-
-===Original===
-“I will keep it till I know of something I long for very much indeed,” she said to herself. So she put the candle safely away; and Blanchelys put hers away also, meaning to take her grandmother’s advice, and never to light it. So the two girls lived in the same little cottage, going out as before to open the gates for the passersby. On the other side of the river was a grand castle which belonged to the King. Long ago he used to stay there to hunt, but now he was grown too old, and the castle was never used. One day the girls heard that the King’s son was coming, and all the village was to be decorated in his honour. The first day he rode through it on his way to the hunt, Zaire and Blanchelys knew that he would cross the bridge; so they both dressed themselves in their very best to come out and open the gates; but Zaire said to Blanchelys, “You stand back, and let me go first, for, as people say I am the prettiest girl in the village, it is right I should be seen.” So Blanchelys stood behind and looked over her cousin’s shoulder.
-
-===Chinese===
-“我要把它收起来，等我知道了自己真正盼望的东西再说。”她自言自语道。于是她把蜡烛妥妥帖帖地收好；布兰雪莉丝也把自己那支收了起来，打定主意听祖母的话，永远不去点它。两个姑娘照旧住在那座小农舍里，照旧出门为过路人开闸关门。河对岸有一座华丽的城堡，是国王的产业。从前国王常去那儿小住行猎，如今他年事已高，城堡便一直空着。一天，姑娘们听说国王的儿子要来了，全村都要张灯结彩地迎候他。国王的儿子头一回穿村去行猎的那天，扎伊尔和布兰雪莉丝知道他必得过桥，两人都穿上自己最好的衣裳，出来开闸；可扎伊尔对布兰雪莉丝说：“你退后些，让我站在前头。人家都说我是全村最漂亮的姑娘，理该让大伙儿看见我。”于是布兰雪莉丝退到后头，从她的肩膀上望出去。
-
-===Original===
-She saw the party of riders coming across the bridge, and they were all splendidly dressed in coloured velvets and gold, and in the middle, riding on a snow-white horse, was the King’s son, clad in a suit of burnished gold, that sparkled and shone in the sunlight. His hair, which was darker and redder than his golden dress, hung over his shoulders and stood out around his head like fine wires. On his head was a velvet cap, from which hung a long white feather fastened down by a diamond clasp; and as he smiled and talked to those around him, Blanchelys thought she never had seen anyone so beautiful in her life. In front of the party rode trumpeters, blowing on their trumpets, to clear the way, and behind were servants and pages leading hounds and bearing hawks.
-
-===Chinese===
-她看见一队骑手过桥而来，个个穿着彩色的天鹅绒和金缕衣裳，华美极了；队伍当中，国王的儿子骑着一匹雪白的马，周身一袭擦得锃亮的金色衣装，在阳光下熠熠生辉。他的头发比那身金衣颜色更深、更红，披散在肩头，像细细的金丝在头四周支棱着。他头戴一顶天鹅绒帽子，帽上垂着一根长长的白羽毛，用一枚钻石别扣扣住；他微笑着同左右说话，布兰雪莉丝觉得，自己生平从没见过这样俊美的人。队伍前头有号手骑马吹号开道，后面是牵着猎犬、架着猎鹰的仆人和侍童。
-
-===Original===
-But none of the party noticed the two girls who stood at the cottage door, and the horses’ feet raised a cloud of dust, which flew into Zaire’s face, and she fell into a passion. “If that is all one gets, forsooth, for opening the gate for the King’s son,” she cried, “I will never do it again.” But Blanchelys stood at the door and watched the party of horsemen till they were quite out of sight, and then she sighed. “I would stand at the gate all day if he would only ride by once,” she said, and her cousin laughed at her scornfully. But when the royal party rode back, Blanchelys opened the gate, and stood and gazed at the King’s son as before, and when she returned into the cottage she wept silently, and when she slept at night she dreamed of the King’s son. Every day he came across the bridge on his snow-white horse as he rode to the hunt, and every day Blanchelys came out and opened the gates and gazed on his face; but he never noticed her, and she sighed as she turned again to the cottage. So the days passed, and Blanchelys grew thin and pale. Zaire laughed at her, and asked what ailed her. “If you lose all your good looks like that,” she said, “you will never get a husband.”
-
-===Chinese===
-可这一队人马，谁也没有留意站在农舍门口的两个姑娘。马蹄扬起一片尘土，扑了扎伊尔一脸，她顿时大怒。“好啊，给国王的儿子开闸，原来就落得这么个报答！”她嚷道，“往后再也不干了。”布兰雪莉丝却站在门口，望着那队骑手直到完全看不见了，才叹了口气。“只要他能打这儿经过一回，我就是整天站在闸门口也甘心。”她说。扎伊尔听见了，嗤笑她。等王室一行猎罢回程，布兰雪莉丝又开了闸，照旧站在那儿凝望国王的儿子；回到农舍，她暗暗地哭，夜里睡着了，梦见的还是国王的儿子。他每天骑着雪白的马去行猎，每天打桥上过；布兰雪莉丝每天出来开闸，望着他的脸，可他从来不曾留意她，她只好叹着气转回屋去。就这样一天天过去，布兰雪莉丝瘦了，也白了。扎伊尔笑话她，问她哪儿不舒坦。“你要是照这么损下去，”她说，“可就永远嫁不出去啦。”
-
-===Original===
-“I want no husband whom I shall ever wed,” said Blanchelys sadly; and at that Zaire laughed the more.
-
-One night when Zaire was sleeping soundly Blanchelys, who had lain awake all night, rose out of her little bed, and stepping softly to the window, looked out at the night. There were neither moon nor stars, and the night was very dark.
-
-“I must be quick,” said Blanchelys, “for soon the sun will rise.”
-
-===Chinese===
-“我想嫁的那一个，我是永远嫁不成的。”布兰雪莉丝悲哀地说；扎伊尔听了，笑得越发厉害了。
-
-一天夜里，扎伊尔睡得正香，布兰雪莉丝却一直醒着。她从小床上爬起来，轻手轻脚走到窗前，望着外面的夜色。那晚无月也无星，夜黑得很。
-
-“我得赶紧，”布兰雪莉丝说，“太阳很快就要升起来了。”
-
-===Original===
-So she dressed herself quickly, but she left her hair hanging down her back, and trod noiselessly to the cupboard, and softly opened the door. She took out the candle, and hid it in her bosom. Then she crept from the room, down the passage, and into the little garden. In the middle of the garden stood a great yew-tree, whose branches almost touched the ground. It looked like a great black giant in the night, and Blanchelys trembled as she looked at it; but she summoned her courage, and going up to the tree crept under its branches, and knelt down, leaning against the trunk. It was black, black night, but not a breeze was blowing, and it was as hot as if the sun was shining. Blanchelys stuck her candle firmly in the ground, and then lit it. Directly it began to burn, there came a little rustling sound through the trees like the flapping of doves’ wings, and then in front of where Blanchelys knelt, in the light of the candle she saw a boy, who was not like anyone she had ever seen before, so beautiful was he. He had curly golden hair, which spread round his head like a halo, and he wore on his hair a wreath of pink roses, and he carried a branch of roses in his hand. His robe was white, but it did not hide his bare feet, on which were golden sandals; and a golden girdle was round his waist. From his shoulders grew soft pink wings, and his face was as beautiful as an angel’s.
-
-===Chinese===
-她匆匆穿上衣裳，头发却任它披在背后，然后轻手轻脚走到橱柜前，悄悄打开柜门，取出蜡烛，藏进怀里。接着她溜出房间，穿过过道，进了小花园。花园正中立着一棵高大的紫杉，枝条几乎垂到地上。夜里它就像一个黑色的大巨人，布兰雪莉丝望着它，直打哆嗦；可她鼓起勇气，走到树前，钻进枝条底下，靠着树干跪了下来。夜黑得伸手不见五指，却一丝风也没有，闷热得就像太阳正烤着大地。布兰雪莉丝把蜡烛牢牢插进土里，点着了。蜡烛刚一燃起，林间便传来一阵窸窸窣窣的轻响，像鸽子扑扇翅膀的声音；随后，在布兰雪莉丝跪着的地方前面，烛光里出现了一个男孩——他美得同她见过的任何人都不一样。他有一头卷曲的金发，像光环一样围着头；发间戴着一圈粉红玫瑰编的花环，手里擎着一枝玫瑰。他身披白袍，白袍遮不住他赤裸的双脚，脚上是一双金色的凉鞋；腰间束着金带。肩上生着一对柔嫩的粉红色翅膀，脸庞美得像天使一样。
-
-===Original===
-“I am Love. What do you want with me?” said the boy; and at the sound of his voice all the wood-doves in the neighbouring trees awoke and began to coo. But Blanchelys trembled and looked at him in silence; and he spoke again﻿—
-
-“Speak quickly﻿—tell me what is your heart’s wish, for soon your candle will have burnt out, and then I shall vanish.” Then Blanchelys summoned all her courage, and clasping her hands, said in a low, trembling voice﻿—
-
-“Give me the love of the King’s son.”
-
-Love looked at her for a moment, and he smiled and laughed low to himself; then he gently shook the branch of roses he carried, and into his hand from the heart of the roses fell some tiny seeds.
-
-===Chinese===
-“我是爱神（Love）。你来找我做什么？”男孩说。他的声音一响，邻近树上的林鸽全都醒了，咕咕地叫起来。布兰雪莉丝只是发着抖，默默望着他；他又开口道——
-
-“快说吧——告诉我你心里的愿望，你的蜡烛很快就要燃尽了，到那时我就要消失了。”布兰雪莉丝这才鼓足全部的勇气，双手合握，用低低的、发颤的声音说——
-
-“请把国王的儿子的爱给我。”
-
-爱神望了她片刻，微笑起来，低低地自笑了一声；随后他轻轻摇了摇手中那枝玫瑰，几粒细小的种子便从玫瑰的花心里落进他的手心。
-
-===Original===
-“Take them,” he said, holding them out to Blanchelys, “and plant them in the earth just as the sun is rising; but ere you cover them up breathe over them the name of him whose love you desire. From them will spring a rose-tree, and as it grows so his love for you will grow. While that tree lives he will love you more than all the world, but should it pine and die his love for you would wane and die also, and then only one thing in the world would make it live again. And beware of one thing, that is the prick of the thorns which grow upon the tree; for should one pierce your skin, and draw the blood, be it never so little, the wound will never heal, even if it do not kill you. Farewell, and see that you guard well your tree.”
-
-===Chinese===
-“拿着，”他把种子递给布兰雪莉丝，说，“趁着太阳刚刚升起的时候，把它们种进土里；盖上土之前，先对着它们呼出那个人的名字——你所渴望他爱你的那个人。种子里会长出一棵玫瑰树，树长多高，他对你的爱就长多深。只要这树活着，他就会爱你胜过世上的一切；可若是这树枯萎死去，他对你的爱也会跟着枯萎死去，那时普天之下只有一样东西能叫它再活过来。还有一桩要当心：小心树上长的刺。哪怕刺尖只扎破你一点皮、流出一滴血，哪怕再少，那伤口也永远不会愈合，即便不送掉你的性命。再会了，千万看顾好你的树。”
-
-===Original===
-“Stay for one moment,” entreated Blanchelys. “Tell me how and where I should seek you if I want to find you.”
-
-“I am to be found in many places,” answered Love. “But I am often where you would never seek me, and seldom where you would look for me. Farewell!” And again there was a soft whirring of wings, and in a moment Love had disappeared, and the light from the candle died out, and Blanchelys was left alone under the tree in the dark night. The wood-doves stopped cooing, and all was still again. Then she rose from her knees, and turned into the house. She could not see the seeds in the darkness, but she grasped them firmly in one hand as she crept again into her little bed. Zaire moved in her sleep, but she did not wake.
-
-===Chinese===
-“请再留一刻，”布兰雪莉丝恳求道，“告诉我，要是我想找你，该到哪儿去找、怎么找呢？”
-
-“许多地方都找得到我，”爱神答道，“可我常常在你想不到去找的地方，却难得在你四处寻找的地方。再会了！”接着又是一阵轻轻的振翅声，一转眼爱神就不见了，烛光也熄灭了，黑夜里只剩下布兰雪莉丝独自跪在树下。林鸽不再咕咕地叫，四下里又静了下来。她从地上起身，回屋去了。黑暗里她看不见那些种子，只是把它们紧紧攥在一只手里，悄悄爬回自己的小床。扎伊尔在睡梦中翻了个身，却没有醒。
-
-===Original===
-As the first rays of the sun began to shine, Blanchelys arose again, and examined her seeds. They were more like jewels than seeds, for they were bright clear red, like rubies, and each one was in the form of a heart. Blanchelys kissed them, and then she sought about for a spot in which to sow them. At last she took a flowerpot and filled it with earth, and in it laid the seeds, and breathed over them the name of the King’s son, and covered them over with earth. Then she put the flowerpot in the window of her room. “Now I can watch it both night and day,” she said, “and see that no harm comes to it.”
-
-That morning, when the King’s son rode past to the hunt, he stopped at the cottage door, and asked Blanchelys to give him a glass of water. It was the first time he had ever spoken to her, and her heart beat high with joy. At night, when she went to look at her flowerpot, she found that a tiny shoot was appearing above the earth in the pot.
-
-===Chinese===
-太阳初升，第一缕阳光照进来，布兰雪莉丝又起了床，细看她的种子。那与其说是种子，不如说是宝石：颗颗鲜红透亮，像红宝石，而且每一粒都是一颗心的形状。布兰雪莉丝吻了吻它们，四处寻一块播种的地方。最后她找来一只花盆，装满土，把种子放进去，对着它们呼出国王的儿子的名字，再盖上土。然后她把花盆摆在自己房间的窗台上。“这下我日夜都能看着它了，”她说，“保管它不受一点伤害。”
-
-那天早晨，国王的儿子骑马去行猎，路过农舍门口时停了下来，请布兰雪莉丝给他倒一杯水。这是他头一回同她说话，她的心欢喜得怦怦直跳。夜里她去看花盆，发现盆里的土上冒出了一株小小的嫩芽。
-
-===Original===
-Next day as the Prince rode past he stopped again at the cottage, and every day he stopped and spoke with Blanchelys, and every day stayed with her a longer time; and the plant in the pot grew larger and larger, till at last Blanchelys saw that it was a rose-tree, and that it was covered with tiny buds.
-
-One evening, when the Prince came back from hunting, he came into the cottage with Blanchelys, and asked her if she would be his wife, and told her that when he was King she should be Queen.
-
-Blanchelys wept for joy; and when she went to look at her flower she found that one of the buds had burst into a splendid white rose, which scented the whole room.
-
-So Blanchelys married the King’s son, and there were great rejoicings at the wedding all over the country, and illuminations everywhere; and Blanchelys had fine ladies to wait on her, and beautiful jewels given to her, and fine dresses made for her; but what she valued more than all was her pot with the rose-tree in it, which grew more and more beautiful every day, for fresh roses bloomed.
-
-===Chinese===
-第二天王子打这儿经过，又在农舍前停下；往后他天天停下来同布兰雪莉丝说话，一天待得比一天久。盆里的植株越长越大，后来布兰雪莉丝看出，那是一棵玫瑰树，树上缀满了小小的花苞。
-
-一天傍晚，王子行猎回来，同布兰雪莉丝一起走进农舍，问她肯不肯做他的妻子，还对她说，等他做了国王，她就是王后。
-
-布兰雪莉丝喜得直落泪；她去看她的花，只见其中一个花苞绽开了一朵美丽的白玫瑰，香气溢满了整个屋子。
-
-就这样，布兰雪莉丝嫁给了国王的儿子。婚礼那天举国欢庆，处处张灯结彩。布兰雪莉丝有贵妇侍奉左右，有人送她美丽的珠宝，有人为她缝制华服；可她看得比这一切都贵重的，还是那盆玫瑰树。树一天比一天美，新开的玫瑰一朵接着一朵。
-
-===Original===
-But Zaire was bitterly jealous of Blanchelys, because she was going to be Queen, though Blanchelys was very kind to her and gave her beautiful things, and took her to live with her at the palace. Still Zaire hated her, and thought night and day of how she could do her any harm, and as she saw how happy Blanchelys was, and how much her husband loved her, she hated her all the more. So the time passed on. Blanchelys’ rose had grown into a big tree, and she had planted it in the palace garden, just beneath her bedroom window, so that it might be the first thing she saw when she woke in the morning. All her ladies knew that Princess Blanchelys’ favourite spot in the palace garden was close to the beautiful rose-tree, where she would sit for hours gazing up at its flowers and smelling them. She never allowed anyone to gather them, and she always watered it herself. Her first care in the morning was to examine her rose-tree, whilst she brushed from it all insects, and cut off the dead leaves. And sometimes, when no one was there to see, she would press her lips to the roses; but Zaire watched her secretly, and longed to know why Blanchelys loved the tree so much.
-
-===Chinese===
-可扎伊尔嫉妒得要命，因为布兰雪莉丝就要做王后了。尽管布兰雪莉丝待她极好，送她漂亮东西，还接她进宫同住，扎伊尔还是恨她，日夜琢磨怎么害她；眼见布兰雪莉丝那样幸福，丈夫那样爱她，她就恨得越发深了。日子就这样过去。布兰雪莉丝的玫瑰长成了大树，她把它移栽到御花园里，正对着自己卧房的窗下，好让每天清晨一睁眼，头一样看见的就是它。侍女们都知道，布兰雪莉丝公主在御花园里最爱待的地方，就是那棵美丽的玫瑰树旁；她常常在那儿一坐几个钟头，仰头赏花、闻香。她从不许任何人摘花，浇水也总是亲自动手。每天早晨她头一件事就是查看她的玫瑰树，拂去上面的虫子，剪掉枯叶。有时四下无人，她还会把嘴唇贴到玫瑰上。这一切扎伊尔都偷偷看在眼里，一心想知道，布兰雪莉丝为什么这样疼这棵树。
-
-===Original===
-After a time, Blanchelys had a little son, who was heir to the crown, and she was even happier than before, and her husband loved her better. The bells were rung at the birth of the prince, and all the people rejoiced. And the rose-tree grew so fast, that when Blanchelys came out into the garden, with her baby in her arms, it was quite a big tree, and she was able to stand under the shade of its branches.
-
-===Chinese===
-过了些时日，布兰雪莉丝生下一个小儿子，是王位的继承人；她比先前更幸福了，丈夫也更爱她了。小王子降生那天，钟声齐鸣，万民欢腾。玫瑰树也长得飞快，等布兰雪莉丝抱着婴儿到花园里来时，它已是一棵相当大的树，她可以站在枝叶的浓荫底下了。
-
-===Original===
-“You are a very happy woman, cousin Blanchelys,” said Zaire, coming up to her from behind, as she stood under the tree.
-
-“Yes, indeed, I am happy,” said Blanchelys, looking at the baby in her arms. “And I hope, dear cousin Zaire, that you will be as happy as I am.”
-
-“That is impossible,” said Zaire, “for one day you will be Queen, and I never shall.”
-
-“I am not so happy because I am going to be Queen,” said Blanchelys, “but because I love my husband and baby so dearly.”
-
-“And, next to them, what do you love best?” asked Zaire.
-
-===Chinese===
-“布兰雪莉丝堂妹，你可真是个有福气的人。”她正站在树下，扎伊尔从她身后走上前来，说。
-
-“是啊，我确实幸福，”布兰雪莉丝望着怀里的婴儿说，“我也盼着，亲爱的扎伊尔堂姐，你能同我一样幸福。”
-
-“那是不可能的，”扎伊尔说，“因为总有一天你要做王后，我却永远做不上。”
-
-“我幸福，倒不是因为要做王后，”布兰雪莉丝说，“是因为我这样深深地爱着我的丈夫和孩子。”
-
-“那么除了他们，你最宝贝什么？”扎伊尔问。
-
-===Original===
-“Next to them, I love my rose-tree,” said Blanchelys; and she laughed, and wound her arms round the tree-trunk.
-
-“Then if that tree were to die, would you be very unhappy, cousin Blanchelys?” asked Zaire, and her eyes glittered eagerly.
-
-“Yes, if my tree were to die, I think it would break my heart,” said Blanchelys, and she turned quite pale at the thought.
-
-===Chinese===
-“除了他们，我就爱我的玫瑰树了。”布兰雪莉丝说着笑了，伸手搂住树干。
-
-“那么，这树要是死了，布兰雪莉丝堂妹，你会非常难过吧？”扎伊尔问，眼睛里闪着热切的光。
-
-“是啊，我的树要是死了，我想我的心也要碎了。”布兰雪莉丝说。想到这里，她的脸都白了。
-
-===Original===
-But from that day Zaire thought of nothing but how she could kill the rose-tree that her cousin loved so much. First she pulled off its leaves, and cut its branches, but fresh leaves grew in the old ones’ places, and the maimed branches budded and sprouted anew. Then she took a sharp knife, and pierced it through the trunk, and peeled off the bark, so that it bled. But the gash soon healed up, and the bark grew again, so that the tree was finer than before. Zaire might do what she could, but the tree grew and grew, and she could not hurt it.
-
-===Chinese===
-打那天起，扎伊尔心里想的就只有一件事：怎样害死堂妹这么疼爱的玫瑰树。起先她揪掉树叶，砍断枝条，可新叶又在旧叶的地方生出来，伤残的枝条重新抽芽发枝。接着她拿了把锋利的刀，把树干扎了个对穿，又剥掉树皮，树便淌出血来。可刀口很快愈合，树皮重新长好，树反倒比先前更壮了。扎伊尔能想的法子都想了，树却越长越大，她怎么也伤不了它。
-
-===Original===
-Soon after the baby prince was born the old King fell ill and died, so Blanchelys and her husband were to be crowned King and Queen. Again the country was illuminated for the coronation, and Blanchelys and her husband sat on two golden thrones while the crowns were placed on their heads, and the baby lay in a golden cradle at their feet.
-
-Queen Blanchelys was dressed in white satin and gold, with some of her dear roses in her dress, and she smiled and wept for joy; and all the crowd cheered and shouted. But when Zaire saw Blanchelys seated on her golden throne, her hatred and envy knew no bounds, and she wept with rage; for she saw that Blanchelys was better and fairer than she, though she too wore a grand satin dress, and had jewels in her hair.
-
-===Chinese===
-小王子降生后不久，老国王病故了，布兰雪莉丝和丈夫就要加冕为王后和国王。加冕礼上全国又是一片灯火。布兰雪莉丝和丈夫坐上两座金王座，王冠戴到他们头上，婴儿就睡在他们脚边一只金摇篮里。
-
-布兰雪莉丝王后穿着白缎金绣的礼服，衣上缀着她心爱的几朵玫瑰，欢喜得又笑又泪；人群里欢声雷动。可扎伊尔一见布兰雪莉丝坐上金王座，恨与妒便再没有边际，气得直哭：她分明看出，布兰雪莉丝比她更善良、更美丽——虽说她自己也穿着华丽的缎裙，发间也戴着珠宝。
-
-===Original===
-At night a great ball was given in the palace; but Zaire would not dance, and stood in a corner watching Blanchelys, her lips trembling with rage. At last she started up with a thought in her mind, and ran into the palace garden, in the dark night. In one hand she held tightly grasped the little wax candle her grandmother had given her long before. The night was dark and cold, there were neither moon nor stars, and a shrill wind whistled, and Zaire shivered and trembled in her yellow satin dress. The rain began to fall, but she lifted her skirts and picked her way among the puddles in her thin shining shoes till she came to where stood Blanchelys’ rose-tree.
-
-===Chinese===
-当晚宫里举行盛大的舞会；扎伊尔却不肯跳舞，只站在一个角落里盯着布兰雪莉丝，嘴唇气得直哆嗦。终于，她心里冒出一个念头，猛地起身，跑进黑夜里的大花园。她一只手紧紧攥着祖母很久以前给她的那支小蜡烛。夜又黑又冷，无月也无星，寒风尖啸，扎伊尔穿着黄缎子衣裙，冻得瑟瑟发抖。下起雨来，她提起裙子，穿着薄薄的亮鞋，在水洼间拣着路走，一直走到布兰雪莉丝的玫瑰树前。
-
-===Original===
-Here she stopped, and taking the candle, planted it firmly in the ground and lit it. The wind blew and the rain fell, but the candle burnt on steadily. All at once there was the sound of a hiss like a serpent’s hiss, and in front of Zaire was the ugly figure of a grizzly hag clothed in black. Round her head she wore a crown of twisted living snakes, who moved their heads and spit venom on all sides. In her hand, which was more like a claw than a hand, she carried a staff, round which twined a snake who had seven heads, the first a serpent’s, the second a monkey’s, the third a toad’s, the fourth a vulture’s, the fifth a tiger’s, and the sixth and seventh a man’s and a woman’s; and all the heads hissed and chattered and spit and shrieked with anger. About her feet crawled frogs and toads and loathsome reptiles of all sorts, but most hideous of all was her face, for it was so seamed and wrinkled with rage and anger that it looked more like a fiend’s than a woman’s.
-
-===Chinese===
-她在树前停下，取出蜡烛，牢牢插进土里，点着了。风吹着，雨下着，蜡烛却稳稳地燃着。忽然响起一阵嘶嘶声，像毒蛇吐信；扎伊尔面前现出一个丑陋的身影——一个灰发蓬乱的老妖婆，一身黑衣。她头上盘着一顶活蛇拧成的王冠，蛇们摆动着头，向四面八方喷吐毒液。她那只手不像手，倒像一只爪子，爪里拄着一根杖，杖上缠着一条七个头的蛇：第一个头是蛇头，第二个是猴头，第三个是癞蛤蟆头，第四个是兀鹫头，第五个是虎头，第六、第七个是男人和女人的头；那些头一个个怒气冲冲，又嘶又叫，又喷毒又尖啸。她脚边爬满了青蛙、癞蛤蟆和种种叫人恶心的爬虫，可最骇人的还是她那张脸：那张脸叫愤怒和怨毒绞出了密密的皱纹，看着不像人脸，倒像恶鬼的脸。
-
-===Original===
-“What do you want with me?” she hissed in a voice that made Zaire tremble. “Speak﻿—what is your wish?”
-
-Then Zaire pointed to the rose-tree, and said, “Tell me how to kill that tree.”
-
-The hag chuckled, and drew from her bosom a small viper, which she held out to Zaire, who trembled still more, but took it in her hand and held it, though it was as cold as stone and very slimy.
-
-===Chinese===
-“你来找我做什么？”她嘶嘶地说，那声音叫扎伊尔直打颤。“说吧——你有什么愿望？”
-
-扎伊尔指了指玫瑰树，说：“告诉我怎样才能弄死那棵树。”
-
-老妖婆咯咯地笑了几声，从怀里掏出一条小蝰蛇，递给扎伊尔。扎伊尔抖得更厉害了，还是伸手接住、攥着——那蛇凉得像石头，浑身黏滑。
-
-===Original===
-“Take that,” croaked the witch, “and dig to the roots of the rose-tree. Lay it among them and it will twist around them, and as it tightens its hold so shall the tree die.”
-
-“Who are you, and what is your name?” gasped Zaire.
-
-“I am Envy,” answered the hag; and then again Zaire heard a long low hiss, and the old woman had disappeared and left her alone still holding the cold slimy viper. At once she returned to the palace, and took it to a light when no one was watching her. It was bright green, and glittered as it moved. Its eyes were flaming scarlet, and from its mouth came a long forked tongue, and it hissed spitefully, but it did not attempt to hurt Zaire, and she kissed and caressed it, then hiding it in her bosom went back to dance at the ball.
-
-===Chinese===
-“拿去，”老巫婆哑着嗓子说，“挖到玫瑰树的根，把它放在树根中间。它会缠上树根，越缠越紧，树也就跟着死了。”
-
-“你是谁？叫什么名字？”扎伊尔喘着气问。
-
-“我就是妒忌（Envy）。”老妖婆答道。接着又是一声长长的低嘶，老婆婆不见了，只剩下扎伊尔独自站在那儿，手里还攥着那条又冷又滑的蝰蛇。她立刻回到宫里，趁没人看见，把它拿到灯下细看。那蛇浑身翠绿，一动便闪闪发亮；眼睛是火焰般的猩红色，嘴里吐出长长的分叉的信子，恶狠狠地嘶嘶叫，却不来伤害扎伊尔。她亲吻它、抚爱它，把它藏进怀里，回舞池跳舞去了。
-
-===Original===
-Next morning, as was her wont, Queen Blanchelys came down with the baby in her arms to her rose-tree, and Zaire stepped out from behind the tree and watched her as before.
-
-“Ah, my sweet tree, each day you are more beautiful, and I am happier,” said Queen Blanchelys, and she put her white arms round the tree-trunk and laid her cheek against it and caressed it as before.
-
-===Chinese===
-第二天早晨，布兰雪莉丝王后照例抱着婴儿下楼，到玫瑰树前来；扎伊尔从树后闪出来，照旧暗中盯着她。
-
-“啊，我亲爱的树，你一天比一天美，我也一天比一天幸福。”布兰雪莉丝王后说着，伸出雪白的手臂搂住树干，把脸颊贴上去，像从前一样爱抚它。
-
-===Original===
-“Your pet seems well, cousin Blanchelys,” said Zaire, coming to where she stood.
-
-“What! are you there, cousin Zaire?” said Blanchelys, drawing back from the tree.
-
-“And see, I have also a new pet,” said Zaire; and she drew from her bosom the cold long snake, and let it twist about her arms and throat.
-
-“What hideous creature have you there, cousin Zaire?” cried Blanchelys, trembling and hiding her eyes from the snake.
-
-===Chinese===
-“布兰雪莉丝堂妹，你的宝贝气色不错啊。”扎伊尔说着，走到她跟前。
-
-“咦！扎伊尔堂姐，你在这儿哪？”布兰雪莉丝说着，从树旁退开一步。
-
-“瞧，我也得了个新宝贝。”扎伊尔说着，从怀里掏出那条冰凉的长蛇，任它缠在自己手臂上、脖颈上。
-
-“扎伊尔堂姐，你那儿抱的是个什么东西，这么吓人？”布兰雪莉丝叫道，浑身发抖，不敢正眼看那条蛇。
-
-===Original===
-“You have a pet, why should I not have one also?” said Zaire, as she kissed the snake’s glittering green head.
-
-“But you will surely not make a pet of that dreadful snake?” said Blanchelys. “Dear cousin Zaire, throw it away, and I will give you a beautiful pet﻿—a dove, or a gazelle, or a rose-tree like mine.”
-
-“I would not change my snake for anything in all the wide world,” said Zaire; and her eyes glittered almost like the snake’s own, as she turned away still fondling it; but Queen Blanchelys shuddered, and felt very sad, though she knew not why.
-
-===Chinese===
-“你有宝贝，我怎么就不能有一个？”扎伊尔说着，吻了吻蛇那闪闪发光的绿脑袋。
-
-“可你总不会把那么可怕的蛇当宝贝养吧？”布兰雪莉丝说，“亲爱的扎伊尔堂姐，把它扔了吧，我送你个好宝贝——一只鸽子，一头小瞪羚，或是一棵同我这棵一样的玫瑰树。”
-
-“拿普天之下的东西来，我也不换我的蛇。”扎伊尔说。她转身走开时还在抚弄那条蛇，眼睛里闪的光，几乎同蛇眼一模一样。布兰雪莉丝王后打了个寒噤，心里说不出的难过，自己也不知道为什么。
-
-===Original===
-Zaire waited till night, and then she took a spade and went into the garden to dig at the roots of the rose-tree. It was quite dark, and no one could see her. She dug and dug till she came to the long deep roots that went far into the earth, and then she stood on the ground beside the hole and took the snake from her bosom and kissed it.
-
-===Chinese===
-扎伊尔等到夜里，拿了一把铁锹，进花园去掘玫瑰树的根。四下漆黑，谁也看不见她。她挖呀挖呀，一直挖到那些深深扎进土里的长根，才站在坑边，从怀里掏出蛇来，吻了吻它。
-
-===Original===
-“Pretty snake,” she said softly, “tighten about the roots of the tree, and kill it as quickly as you can, that it may die and cousin Blanchelys may mourn.”
-
-Then she took the snake in her little white hand and placed it among the tree’s roots. For a moment it lay quite still, then it began to coil itself slowly about them, and to twist itself round and round them.
-
-Zaire laughed as she watched it. “Goodbye, sweet snake,” she said; “do your work well.” Then she filled up the hole with earth and smoothed the top so that no one should see.
-
-===Chinese===
-“漂亮的蛇儿，”她柔声说，“缠住树根，使紧劲儿，快快把树缠死，好叫它死了，布兰雪莉丝堂妹伤心。”
-
-随后她用雪白的小手拿起蛇，放进树根中间。蛇起先一动不动地躺着，随后便慢慢盘上树根，一圈一圈地缠了起来。
-
-扎伊尔看着，笑了。“再见吧，亲爱的蛇儿，”她说，“好好当你的差。”说完她把坑用土填平，把表面抹得平平整整，叫人看不出痕迹。
-
-===Original===
-Next day when Queen Blanchelys came to look at her tree she found it drooping, so she called to the gardeners to give it water, but not all the water in the world could refresh it, and each day it drooped more and more, and the flowers began to die and fall away. Poor Queen Blanchelys watched it with tears in her eyes. She sent for gardeners from far and near, but they could do nothing for it, and the Queen was sick at heart, and grew pale and thin, for she knew that her husband was beginning to love her less and less, Every day he rode out hunting with Zaire, and at all the Court balls he danced with no one else. Queen Blanchelys mourned in silence till the last leaf fell from her tree.
-
-“Now I will stay here no longer,” she said, “since my tree is dead and my husband no longer loves me. I will go and find Love, and ask him to help me.” So she rose in the night, and wrapped herself in a large cloak, and said goodbye to her baby, and started alone.
-
-===Chinese===
-第二天，布兰雪莉丝王后来看她的树，见它蔫蔫地垂着头，便叫园丁来浇水；可把天下的水全浇上，也救不活它了。树一天比一天更蔫，花开始枯死、凋落。可怜的布兰雪莉丝王后含泪守着它。她把远近的园丁都请了来，可谁也没有法子。王后心里害了病，人变得又白又瘦，因为她知道，丈夫爱她爱得一天淡似一天。他天天带着扎伊尔骑马行猎，宫里所有的舞会上，他同谁也不跳，只同扎伊尔跳。布兰雪莉丝王后默默哀伤，直到树上最后一片叶子落尽。
-
-“我再也不能待在这儿了，”她说，“我的树死了，丈夫也不爱我了。我要去找爱神，求他帮帮我。”于是她趁着夜色起身，裹上一件大斗篷，同小宝宝道了别，独自上路了。
-
-===Original===
-She wandered and wandered and wandered till she came to the village where she was born, and to the little house by the bridge where she had lived.
-
-===Chinese===
-她走啊走，走啊走，一直走回她出生的村庄，走回桥边那座她住过的小屋。
-
-===Original===
-She went into the garden where the yew-tree stood, and where she had seen Love before, but no Love was there now, and when she asked the neighbours if he had passed that way they stared at her and thought her mad. So she went on and on, night and day, till her feet were sore and her face burnt with the sun. She was so weary that she could scarcely walk, but still she pressed on, looking everywhere for Love, but seeing him nowhere. At last she came to a church in which a grand wedding was taking place. “Here shall I surely find him,” she said, and she quickened her steps, and went into the church and sat down among the people. She waited till the wedding was over, and then watched the bridal procession coming out to see if Love was amongst them. The bride was grandly dressed, and there were many smart carriages and finely dressed people, but nowhere amongst them did she see the figure of Love, and she turned from the church with a heavy heart. As she went along the road, she came to a large tree under which sat a couple of lovers courting. “Ah, here will Love surely be,” she said, and she drew near the tree, and stood silently watching the young people as they whispered and laughed together; but Love was not there, and Queen Blanchelys sought him in vain. Then she went on again till she came to a green, on which were playing a number of children.
-
-===Chinese===
-她走进那座立着紫杉的花园——她从前就是在那儿见到爱神的——可如今爱神不在。她问邻居们可曾见他从这儿经过，他们都瞪着她，只当她疯了。她只好又往前走，日夜不停，走得脚都疼了，脸叫太阳晒得火辣辣的。她累得几乎迈不动步，还是不肯歇，到处寻找爱神，却哪儿也见不着他。后来她来到一座教堂，里头正举行一场盛大的婚礼。“在这儿准能找到他。”她说着加快脚步，走进教堂，在人群里坐下。她等到婚礼结束，盯着看新娘一行人走出来，看爱神可在其中。新娘穿得雍容华贵，门外停着许多漂亮马车，站满衣饰体面的宾客，可她始终没看到爱神的身影，便怀着沉重的心离开了教堂。走在路上，她来到一棵大树下，树下坐着一对正在谈情的恋人。“啊，爱神准在这儿。”她说着凑近树旁，静静站着，看那两个年轻人凑在一起低语、欢笑；可爱神不在那儿，布兰雪莉丝王后又扑了个空。她再往前走，走到一片草地上，一群孩子正在那儿玩耍。
-
-===Original===
-“Now among these little ones shall I find him,” she said, and she waited and looked on at their games, but still she saw no trace of Love. So she went on and on and on, till she was so weary that she could toil no farther, and stopped on a desolate barren plain on which stood a few miserable cottages, and near them an old church and churchyard. Close by, the sea roared loud, and wild seabirds flew all about. Queen Blanchelys dropped exhausted on a little mound in front of a cottage door, and overheard two women who were talking together as they sat spinning.
-
-===Chinese===
-“这回在这些小家伙中间，总该找到他了吧。”她说。她等在一旁，看孩子们做游戏，可还是不见爱神的踪影。她只好继续走啊走啊走啊，走得再也支撑不住，在一片荒凉贫瘠的旷野上停了下来。旷野上立着几座破败的农舍，近旁有一座老教堂和一片教堂墓地。近处大海轰鸣，野海鸟四处乱飞。布兰雪莉丝王后精疲力竭，倒在一家农舍门前的小土墩上，听见两个坐在那儿纺线的女人说话。
-
-===Original===
-“He made her work for him day and night,” said one, “and never gave her a kind word.”
-
-“He beat and kicked her,” said the other; “it’s very well for her that he is dead.”
-
-“They are beginning to toll the bell for the funeral now,” said the first, “but there’ll be very few mourners there, I expect. He was the wickedest man for miles round.”
-
-Then Queen Blanchelys looked across to the church, and heard the bell tolling, and saw a small dark procession winding towards the churchyard.
-
-She raised herself from the ground and turned towards the churchyard.
-
-“Poor woman! she is unhappy; so am I,” she said with tears in her eyes.
-
-===Chinese===
-“他逼她日夜替他做工，”一个说，“连句好话也没给过她。”
-
-“他还打她踢她，”另一个说，“他死了，倒是她的造化。”
-
-“这会儿开始敲丧钟了，”头一个说，“我看去送葬的没几个人。方圆多少里，就数他最坏。”
-
-布兰雪莉丝王后朝教堂望去，听见钟声当当地敲着，看见一小队黑压压的人影，迤逦走向墓地。
-
-她从地上撑起身来，转身朝墓地走去。
-
-“可怜的女人！她不幸福，我也是。”她眼里噙着泪说。
-
-===Original===
-The priest was already reading the service beside the grave when she reached it. Only one woman stood beside it, but when she looked at her, Queen Blanchelys’ heart beat high, for close by her was Love dressed as a mourner. She waited till the service was over, and the woman and the priest had turned away, and then she sprang forward and caught Love by the cloak, and sank at his feet.
-
-===Chinese===
-她走到墓旁时，牧师已经在坟前诵读经文。坟边只站着一个女人；可布兰雪莉丝王后朝那女人望去时，心猛地跳了起来——因为她身边紧挨着的爱神，一身送葬人的装束。她等到仪式完毕，那女人和牧师都转身离去，才抢上前去，一把抓住爱神的斗篷，跪倒在他脚边。
-
-===Original===
-“Help me, sweet Love!” she cried, and then began to weep.
-
-“Poor Queen Blanchelys!” said Love, “your rose-tree is dead, then.” His face looked sad, and his cheeks were pale and thin.
-
-“My tree is dead,” sobbed Queen Blanchelys, “and the King loves me no more. Ah, tell me who has killed my tree?”
-
-“Your cousin Zaire has killed it,” said Love. “She asked Envy to help her, and Envy has given her a viper, which she laid at the tree’s roots, and it has spat its deadly venom on to the red heart which is in the centre of the trunk and killed it.”
-
-===Chinese===
-“救救我，亲爱的爱神！”她喊道，接着放声大哭。
-
-“可怜的布兰雪莉丝王后！”爱神说，“这么说，你的玫瑰树死了。”他面色悲伤，双颊苍白消瘦。
-
-“我的树死了，”布兰雪莉丝王后抽泣着说，“国王也不爱我了。啊，告诉我，是谁害死了我的树？”
-
-“是你堂姐扎伊尔害死了它。”爱神说，“她求妒忌帮忙，妒忌给了她一条蝰蛇。她把蛇放在树根上，蛇把致命的毒液吐进树干正中那颗红心里，树就死了。”
-
-===Original===
-“Tell me, then, how to make it live again,” gasped the Queen.
-
-“There is only one thing in the world that can do that!” said Love.
-
-“And what is that?” asked the Queen.
-
-“The blood from your own heart,” said Love. “You must pierce your heart with a thorn from the tree, and let it flow to the tree’s roots. Then, when it touches the snake it will shrivel and die, and the tree will bloom out afresh.”
-
-===Chinese===
-“那告诉我，怎样才能叫它重新活过来。”王后喘着气说。
-
-“普天之下，只有一样东西办得到！”爱神说。
-
-“是什么？”王后问。
-
-“你自己心里的血。”爱神说，“你必须用树上的一根刺刺穿你的心，让血流到树根上去。血一沾到那条蛇，蛇就会枯萎死去，树也会重新开出花来。”
-
-===Original===
-When Queen Blanchelys heard this she turned very pale, but she rose and left the churchyard, and turned homeward. She walked for many days, for it was far to the palace, and as she drew near to it she saw that it was all decorated with flags as if for some great rejoicing. So she stopped and asked a countrywoman what it was for.
-
-===Chinese===
-布兰雪莉丝王后听了，脸色煞白，可她还是站起身，离开墓地，踏上了回家的路。王宫路远，她走了许多天。快到的时候，她看见宫里挂满了旗子，像在庆祝什么大喜事。她停下来，问一个村妇这是怎么回事。
-
-===Original===
-“You must indeed be a stranger, that you do not know that,” answered the good woman. “Tomorrow the King marries the Princess Zaire, the late Queen’s cousin. Queen Blanchelys has now been dead many years, so tomorrow the marriage will take place, and all the decorations are in honour of the wedding.”
-
-===Chinese===
-“您想必真是外乡人，连这个都不知道。”那好心的女人答道，“明天国王就要娶扎伊尔公主——先王后的堂姐。布兰雪莉丝王后已经死了好些年了，所以明天就办喜事，这些装点全是为着婚礼。”
-
-===Original===
-Then Queen Blanchelys asked the woman if the late Queen had not left a little son, and where it now was.
-
-“It is always with the King, and he is so fond of it, that people say Princess Zaire is jealous of it, and would send it away if she dared,” said the woman.
-
-===Chinese===
-布兰雪莉丝王后又问，先王后可曾留下一个小儿子，如今在哪儿。
-
-“他总带在国王身边，国王疼他疼得不得了。人家都说，扎伊尔公主嫉妒这孩子，要是敢的话，早把他撵走了。”那女人说。
-
-===Original===
-Queen Blanchelys thanked her and then sat down by the roadside, and waited till night came and everyone was asleep in bed. Then she rose and stole quietly into the palace, when no one heard her, and first she took a piece of paper, and on it she wrote how she had gone away because the King did not love her, and how Love had told her that Zaire had killed her rose-tree from jealousy, and had stolen the King’s love, and she prayed that the King would be good to her little son when she was dead, and that she might be buried under her rose-tree. Then she went upstairs, and first she went to the bedside of her cousin Zaire. “Ah, cruel cousin Zaire,” she said, “I have never hurt you. Why did you hate me so? But you shall never be Queen, in my place, though you are dreaming it now.”
-
-===Chinese===
-布兰雪莉丝王后谢过她，在路边坐下，直等到夜幕降临，人人都上了床、睡熟了，她才起身，趁没人听见，悄悄溜进王宫。她先取来一张纸，在纸上写下：她如何因为国王不再爱她而出走；爱神又如何告诉她，扎伊尔出于嫉妒害死了她的玫瑰树，夺走了国王的爱；她恳求国王在她死后善待她的小儿子，并求把她葬在玫瑰树下。然后她上了楼，先走到堂姐扎伊尔的床边。“啊，狠心的扎伊尔堂姐，”她说，“我从没伤害过你，你为什么这样恨我？可是你永远别想顶了我的位子做王后，哪怕你此刻正做着这个梦。”
-
-===Original===
-Then she went to the bedside of her little son, and she kissed him and fondled him, but she did not wake him.
-
-“Ah, little son,” she said, “if I had not come home tonight, tomorrow you would have had a cruel stepmother in my place, but now you will never have any stepmother, and your father will always love you well.”
-
-Then last of all she went to the bedside of her husband the King, and laid her letter on the pillow, close by his head.
-
-“Alas! dear husband,” she said, “tonight I am looking at you, and you do not see me, but tomorrow morning you will be looking at me, when I shall not see you.”
-
-===Chinese===
-随后她走到小儿子的床边，吻他、抚爱他，却没有叫醒他。
-
-“啊，小儿子，”她说，“今夜我要是不回来，明天你就要有个狠心的后娘顶替我；可如今你永远不会有什么后娘了，你父亲会永远好好地爱你。”
-
-最后，她走到丈夫国王的床边，把信放在枕头上，紧挨着他的头。
-
-“唉！亲爱的丈夫，”她说，“今夜我望着你，你却看不见我；明早晨你望着我时，我却再也看不见你了。”
-
-===Original===
-Then she kissed him softly thrice, and bid him adieu, and went out of the palace to her dear rose-tree in the garden. It was nothing now but a bare black stump. So Queen Blanchelys lay down on the ground, and put her arms round the trunk, and from the dead branch she tore a long smooth thorn, and pierced her heart with it, and the drops of blood trickled to the roots of the tree, and at once the serpent at the roots shrivelled and died, and the tree again began to bud and sprout.
-
-===Chinese===
-随后她轻轻地吻了他三次，同他诀别，走出王宫，来到花园里她心爱的玫瑰树前。如今它只剩一根光秃秃的黑树桩了。布兰雪莉丝王后躺在地上，伸手搂住树干，从枯枝上折下一根又长又光滑的刺，刺进了自己的心。一滴一滴的血渗到树根上，根上的蛇立刻枯萎死去，树又抽芽发枝了。
-
-===Original===
-When the King woke in the morning the first thing he saw was the Queen’s letter, and he took it and read it at once, and as he read his cheeks turned pale, and he sighed bitterly, and then he called his courtiers, and told them what had happened, and they all went out into the garden to the rose-tree, under which lay poor Queen Blanchelys dead. But the tree which before was only a piece of dead wood was covered with green leaves and rosebuds.
-
-===Chinese===
-清晨国王醒来，头一样看见的就是王后的信。他拿过来立刻读了，读着读着，脸颊变得惨白，长长地悲叹；随后他召来廷臣，告诉他们发生的事，众人一起走进花园，来到玫瑰树下——可怜的布兰雪莉丝王后就躺在树下，死了。可先前只是一段枯木的那棵树，如今已缀满绿叶和玫瑰的花苞。
-
-===Original===
-The King kissed the Queen’s pale face, and ordered that there should be a grand funeral, and that she should be buried under her rose-tree, and from that day forth the King thought of no one but Queen Blanchelys, and each day sat by her grave under her rose-tree; but Zaire was stripped of all her fine dresses and jewels, and had the clothes which she wore before she came to the palace, and was banished from the land, and had to beg her bread from door to door.
-
-===Chinese===
-国王吻了吻王后苍白的脸，下令为她举行盛大的葬礼，把她葬在玫瑰树下。从那天起，国王心里就只有布兰雪莉丝王后一个人，天天坐在玫瑰树下她的坟旁。扎伊尔则被剥去了所有的华服珠宝，换上她进宫前穿的衣裳，逐出国境，只得挨家挨户讨饭为生。
-
-===Original===
-But when the rose-tree burst into bloom, the roses, which were white before, were as red as the blood which sprang from the Queen’s heart, and which had coloured them.
-
-===Chinese===
-待到玫瑰树繁花盛开，从前的白玫瑰，红得就像从王后心头涌出的血——正是那血，把它们染红了。
-
----
-
-===Original===
-“Now I call that an uncomfortable story,” said the Brooch, in rather a husky voice. “For my part, I like stories that end up all right.”
-
-The Pin did not speak, for it was crying quietly, and was dreadfully ashamed of its tears being seen. Even the Bracelets had stopped chattering, and come down to listen. The Shawl-pin smiled. He felt his story had been a success, so he did not mind what the Brooch said.
-
-“Now it is your turn,” said the Brooch to the Pin, who, after thinking a little, said he would tell them a story once told him by an Opal Ring he knew, when he asked how it came by its wonderful colours.
-
-===Chinese===
-“哼，这个故事听得人心里不好受，”胸针说，嗓音有些沙哑，“要叫我讲，我爱听结局圆满的故事。”
-
-大头针没有作声，因为它正悄悄地哭着，又怕人瞧见它的眼泪，羞得不得了。连手镯们也停了叽叽呱喳，下来听了。披肩别针微微一笑。他觉得自己的故事讲得成功，胸针说什么，他也不在乎。
-
-“这回轮到你了。”胸针对大头针说。大头针想了想，说他要讲一个故事，是一位他认识的蛋白石戒指（Opal Ring）讲给他的——当初他问那戒指，它那变幻的奇彩是怎么来的，戒指便讲了这段故事。
-
-### The Story of the Opal / 蛋白石的故事
-
-===Original===
-The Sun was shining brightly one hot summer day, and a little Sunbeam slid down his long golden ladder, and crept unperceived under the leaves of a large tree. All the Sunbeams are in reality tiny Sun-fairies, run down to earth on golden ladders, which look to mortals like rays of the Sun. When they see a cloud coming they climb their ladders in an instant, and draw them up after them into the Sun. The Sun is ruled by a mighty fairy, who every morning tells his tiny servants, the beams, where they are to shine, and every evening counts them on their return, to see he has the right number. It is not known, but the Sun and Moon are enemies, and that is why they never shine at the same time. The fairy of the Moon is a woman, and all her beams are tiny women, who come down on the loveliest little ladders, like threads of silver. No one knows why the Sun and Moon quarrelled. Once they were very good friends. Some say it is because the Sun wished to marry her, and she did not like him, but preferred a sea king, for whose sake she always keeps near the world. Others think it is because of a piece of land which the Moon claimed as her own, and on which the Sun one day shone so strongly that he dried up and killed all the plants and grass there, which offended the Moon very much. Anyhow, it remains that they are bitter enemies, and the Sunbeams and Moonbeams may not play together.
-
-===Chinese===
-一个炎热的夏日，太阳明亮地照着，一道小阳光（Sunbeam）顺着自己长长的金梯子溜下来，悄悄钻进一棵大树的叶子里。其实所有的阳光都是小小的太阳仙子，顺着金梯子下到人间；在凡人眼里，那梯子便是一道道太阳的光线。一看见云来了，他们立刻爬上梯子，把梯子收上去，带回太阳里。太阳由一位威力无边的仙子统治，每天早晨，他吩咐小仆从们——那些光线——该到哪儿去照耀；每天傍晚，他又数着他们回来，看看数目对不对。没有人知道这层底细：太阳和月亮原是冤家，所以从来不肯同时照耀。月亮的仙子是位女的，她的光线全是小小的女子，顺着顶可爱的小梯子下来，那梯子像一根根银线。谁也不知道太阳和月亮当年为什么争吵；他们曾经是要好的朋友。有人说，是因为太阳向她求婚，她不喜欢他，倒看中了一位海中之王，为了他，她才总是守在人世近旁。也有人想，是为了一块地——月亮说那地是她的，太阳却有一日照得太毒，把地上的花草都晒死了，月亮为此大为恼怒。总之，他们至今是不共戴天的仇人，小阳光和小月光（Moonbeam）也就不许在一起玩耍。
-
-===Original===
-On the day on which my story begins, the Sunbeam about whom I am going to tell you crept into a tree, and sat down near a Bullfinch’s nest, and watched the Bullfinch and its mate.
-
-“Why should I not have a mate also?” he said to himself; and then he began to feel very sad, for the Sunbeams never mate. Yet he was the prettiest little fellow you could imagine. His hair was bright gold, and he sat still, leaning one arm on his tiny ladder, and listening to the chatter of the birds.
-
-===Chinese===
-在我这个故事开始的那天，我要讲的那道小阳光爬进一棵树，在一只红腹灰雀（Bullfinch）的窝旁坐下，看着红腹灰雀和它的伴侣。
-
-“为什么我就不能也有一个伴侣呢？”他自言自语道，随即难过起来，因为阳光是从来不成双的。可他又是你所能想象的最漂亮的小家伙：一头明亮的金发，安安静静坐在那儿，一只小手臂支在小梯子上，听着鸟儿们叽叽喳喳。
-
-===Original===
-“But I shall try to keep awake tonight to see her,” said a young Bullfinch.
-
-“Nonsense!” said its mother. “You shall do no such thing.”
-
-“But the Nightingale says she is so very lovely,” said a Wren, looking out from her little nest in a hedge close by.
-
-“The Nightingale!” said the old Bullfinch, scornfully. “Everyone knows that the Nightingale was moonstruck long ago. Who can trust a word he says?”
-
-“Nevertheless, I should like to see her,” said the Wren.
-
-“I have seen her, and the Nightingale is right,” said a Wood-dove in its soft, cooing tones. “I was awake last night and saw her; she is more lovely than anything that ever came here before.”
-
-===Chinese===
-“今晚我说什么也要熬着不睡，去看看她。”一只小红腹灰雀说。
-
-“胡说！”它妈妈说，“不许你干这种事。”
-
-“可夜莺（Nightingale）说，她美极了。”一只鹪鹩（Wren）从近旁树篱里自己的小窝中探出头来，说。
-
-“夜莺！”老红腹灰雀不屑地说，“谁不知道夜莺早叫月光迷了心窍。他的话一句也信不得。”
-
-“话虽这么说，我还是想见见她。”鹪鹩说。
-
-“我见过她，夜莺说得不错。”一只林鸽（Wood-dove）用柔柔的、咕咕的声调说，“昨夜我醒着，看见了她；比她更可爱的，还从没有到这儿来过呢。”
-
-===Original===
-“Of whom are you talking?” asked the Sunbeam; and he shot across to the Bullfinch’s nest. All the birds were silent when they saw him. At last the Bullfinch said, “Only of a Moonbeam, your Highness. No one your Highness would care about,” for the Bullfinch remembered the quarrel between the Sun and Moon, and did not like to say much.
-
-“What is she like?” asked the Sunbeam. “I have never seen a Moonbeam.”
-
-“I have seen her, and she is as beautiful as an angel,” said the Wood-dove. “But you should ask the Nightingale. He knows more about her than anyone, for he always comes out to sing to her.”
-
-===Chinese===
-“你们在说谁？”小阳光问着，一闪身射到红腹灰雀窝边。鸟儿们一见他，都不作声了。最后红腹灰雀说：“不过是说起一位小月光罢了，殿下。不是殿下会放在心上的人。”原来红腹灰雀记得太阳和月亮那场仇怨，不敢多说。
-
-“她长什么样？”小阳光问，“我从来没见过小月光。”
-
-“我见过她，她美得像天使。”林鸽说，“不过你该去问夜莺，他比谁都了解她，因为他天天出来唱歌给她听。”
-
-===Original===
-“Where is the Nightingale?” asked the Sunbeam.
-
-“He is resting now,” said the Wren, “and will not say a word. But later, as the Sun begins to set, he will come out and tell you.”
-
-“At the time when all decent birds are going to roost,” grumbled the Bullfinch.
-
-“I will wait till the Nightingale comes,” said the Sunbeam.
-
-===Chinese===
-“夜莺在哪儿？”小阳光问。
-
-“他这会儿在歇着，”鹪鹩说，“一句话也不肯讲。等太阳快落山的时候，他会出来告诉你的。”
-
-“挑的正是个体面鸟儿都归窝的时辰。”红腹灰雀嘟囔道。
-
-“那我就等夜莺来。”小阳光说。
-
-===Original===
-So all day long he shone about the tree. As the Sun moved slowly down, his ladder dropped with it lower and lower, for it was fastened to the Sun at one end; and if he had allowed the Sun to disappear before he had run back and drawn it up, the ladder would have broken against the earth, and the poor little Sunbeam could never have gone home again, but would have wandered about, becoming paler and paler every minute, till at last he died.
-
-But some time before the Sun had gone, when it was still shining in a glorious bed of red and gold, the Nightingale arose, and, coming forth from his concealment, began to sing loud and clear.
-
-===Chinese===
-于是他一整天都在树间照耀。太阳缓缓西沉，他的梯子也随之越落越低，因为梯子的一头是系在太阳上的；他要是来不及跑回去把梯子收起，让太阳先落了下去，梯子就会在地球上撞断，可怜的小阳光就再也回不了家，只能四处飘荡，一分钟比一分钟暗淡，最后死去。
-
-不过在太阳落尽之前，它还悬在一片红金交辉的霞光里的时候，夜莺起来了，从藏身的地方出来，放声唱起清亮的歌。
-
-===Original===
-“Oh, is it you at last?” said the Sunbeam. “How I have waited for you. Tell me quickly about this Moonbeam of whom they are all talking.”
-
-“What shall I tell you of her?” sang the Nightingale. “She is more beautiful than the rose. She is the most beautiful thing I have ever seen. Her hair is silver, and the light of her eyes is far more lovely than yours. But why should you want to know about her? You belong to the Sun, and hate Moonbeams.”
-
-“I do not hate them,” said the Sunbeam sadly. “What are they like? Show this one to me some night, dear Nightingale.”
-
-“I cannot show her to you now,” answered the Nightingale; “for she will not come out till long after the Sun has set; but wait a few days, and when the Moon is full she will come a little before the Sun sets, and if you hide beneath a leaf you may look at her. But you must promise not to shine on her, or you might hurt her, or break her ladder.
-
-“I will promise,” said the Sunbeam, and every day he came back to the same tree at sunset, to talk to the Nightingale about the Moonbeam, till the Bullfinch was quite angry.
-
-===Chinese===
-“啊，你可算来了？”小阳光说，“我等了你好久。快告诉我，他们都念叨的那位小月光是什么样儿。”
-
-“要我说她什么好呢？”夜莺唱道，“她比玫瑰还美，是我平生见过的最美的东西。她的头发是银色的，眼中的光比你的光可爱得多。可你为什么想要知道她？你是太阳的人，恨小月光们。”
-
-“我不恨她们，”小阳光悲哀地说，“她们是什么样的？哪个晚上带我见见她吧，亲爱的夜莺。”
-
-“这会儿我可不能让你见她，”夜莺答道，“她要等太阳落下很久之后才肯出来。可你等几天，等到月亮圆了，她会在太阳落山前一小会儿就到；那时你藏在一片叶子底下，就可以看看她。不过你得答应我，别照到她身上，不然你可能伤了她，或是弄断她的梯子。
-
-“我答应。”小阳光说。从此他每天日落时分都回到这棵树上，同夜莺谈那位小月光，谈得红腹灰雀恼火极了。
-
-===Original===
-“Tonight I shall see her at last,” he said to himself, for the Moon was almost full, and would rise before the Sun had set. He hid in the oak-leaves, trembling with expectation.
-
-“She is coming!” said the Nightingale, and the Sunbeam peeped out from the branches, and watched. In a minute or two a tiny silver ladder like a thread was placed among the leaves, near the Nightingale’s nest, and down it came the Moonbeam, and our little Sunbeam looked out and saw her.
-
-===Chinese===
-“今晚我终于要见到她了。”他自言自语道，因为月亮差不多圆了，会在太阳落山之前升起来。他藏在橡树叶子里，激动得直发抖。
-
-“她来了！”夜莺说。小阳光从枝叶间探出头去看。不消一两分钟，一架银线似的细小梯子架到了夜莺窝近旁的叶子中间，小月光顺着梯子下来了，我们的小阳光探头望见了她。
-
-===Original===
-She did not at all look as he had expected she would, but he agreed with the Nightingale that she was the loveliest thing he had ever seen. She was all silver, and pale greeny blue. Her hair and eyes shone like stars. All the Sunbeams looked bright, and hot, but she looked as cool as the sea; yet she glittered like a diamond. The Sunbeam gazed at her in surprise, unable to say a word, till all at once he saw that his little ladder was bending. The Sun was sinking, and he had only just time to scramble back, and draw his ladder after him.
-
-===Chinese===
-她的模样同他想的完全不一样，可他也同夜莺一样认定，她是自己平生见过的最可爱的。她通身银白，透着淡淡的青碧色；头发和眼睛像星星一样闪亮。阳光们个个看着又亮又灼热，她却清凉得像海水，却又像钻石一样闪闪发光。小阳光惊呆了，望着她说不出一句话，直到忽然看见自己的小梯子弯了。太阳正在下沉，他刚刚来得及爬回去，把梯子收上。
-
-===Original===
-The Moonbeam only saw his light vanishing, and did not see him.
-
-“To whom were you talking, dear Nightingale?” she asked, putting her beautiful white arms round his neck, and leaning her head on his bosom.
-
-“To a Sunbeam,” answered the Nightingale. “Ah, how beautiful he is! I was telling him about you. He longs to see you.”
-
-“I have never seen a Sunbeam,” said the Moonbeam, wistfully. “I should like to see one so much;” and all night long she sat close beside the Nightingale, with her head leaning on his breast, whilst he sang to her of the Sunbeam; and his song was so loud and clear that it awoke the Bullfinch, who flew into a rage, and declared that if it went on any longer she would speak to the Owl about it, and have it stopped. For the Owl was chief judge, and always ate the little birds when they did not behave themselves.
-
-===Chinese===
-小月光只看见那道光消失了，却没有看见他。
-
-“你刚才在同谁说话，亲爱的夜莺？”她问着，把美丽雪白的手臂搂住他的脖子，头靠在他胸前。
-
-“同一道小阳光。”夜莺答道，“啊，他多美啊！我正同他说起你呢。他渴望见你。”
-
-“我从没见过小阳光，”小月光怅然说，“我真想见一见。”整夜她都紧挨着夜莺坐着，头靠在他胸口，听他唱小阳光的歌。他的歌声那么响亮清越，把红腹灰雀吵醒了。红腹灰雀大发脾气，声言要是再这样唱下去，她就要去禀告猫头鹰（the Owl），叫他来管。因为猫头鹰是首席法官，小鸟们谁不安分，他就把谁吃掉。
-
-===Original===
-But the Nightingale never ceased, and the Moonbeam listened till the tears rose in her eyes and her lips quivered.
-
-“Tonight, then, I shall see him,” whispered the Moonbeam, as she kissed the Nightingale, and bid him adieu.
-
-“And tonight he will see you,” said the Nightingale, as he settled to rest among the leaves.
-
-===Chinese===
-可夜莺唱个不停，小月光听着听着，眼泪涌上了眼睛，嘴唇也颤动起来。
-
-“那么今晚，我就能见到他了。”小月光吻着夜莺，同他道别时低声说。
-
-“今晚他也会见到你。”夜莺说罢，在叶子间安顿下来歇息。
-
-===Original===
-All that next day was cloudy, and the Sun did not shine, but towards evening the clouds passed away and the Sun came forth, and no sooner had it appeared than the Nightingale saw our Sunbeam’s ladder placed close to his nest, and in an instant the Sunbeam was beside him.
-
-“Dear, dear Nightingale,” he said caressingly, “you are right. She is more lovely than the dawn. I have thought of her all night and all day. Tell me, will she come again tonight? I will wait to see her.”
-
-“Yes, she will come, and you may speak to her, but you must not touch her,” said the Nightingale; and then they were silent and waited.
-
-===Chinese===
-第二天整天都是阴天，太阳没有露面；将近傍晚，云散了，太阳出来了。太阳刚一露头，夜莺就看见我们小阳光的梯子架到了自己窝边，一转眼，小阳光已到他身旁。
-
-“亲爱的、亲爱的夜莺，”他亲热地说，“你说得对，她比朝霞还可爱。我想了她一整夜又一整日。告诉我，今夜她还会来吗？我要等着见她。”
-
-“会的，她会来。你可以同她说话，但万万碰不得她。”夜莺说。随后他们便默默等着。
-
-===Original===
-Underneath the oak-tree lay a large white Stone, a common white Stone, neither beautiful nor useful, for it lay there where it had fallen, and bitterly lamented that it had no object in life. It never spoke to the birds, who scarcely knew it could speak; but sometimes, if the Nightingale lighted upon it, and touched it with his soft breast, or the Moonbeam shone upon it, it felt as if it would break with grief that it should be so stupid and useless. It watched the Sunbeams and Moonbeams come down on their ladders, and wondered that none of the birds but the Nightingale thought the Moonbeam beautiful. That evening, as the Sunbeam sat waiting, the Stone watched it eagerly, and when the Moonbeam placed her tiny ladder among the leaves, and slid down it, it listened to all that was said.
-
-===Chinese===
-橡树底下躺着一块大白石头，一块普普通通的白石头，既不好看，也没用处，就那么躺在落下的地方，苦苦悲叹自己活着没有一点意义。它从不跟鸟儿们说话，鸟儿们几乎不知道它还会说话。可有时夜莺落在它身上，用柔软的胸脯碰一碰它，或是小月光照到它身上，它就难过得仿佛要碎裂开来，恨自己竟这样蠢、这样无用。它看着阳光们、月光们顺着梯子上上下下，奇怪除了夜莺，怎么没有一只鸟儿觉得小月光美。那天傍晚，小阳光坐着等候的时候，石头急切地望着他；等小月光把她那小小的梯子架到叶子中间、顺着梯子滑下来，它便把他们的谈话听了个一字不落。
-
-===Original===
-At first the Moonbeam did not speak, for she did not see the Sunbeam, but she came close to the Nightingale, and kissed it as usual.
-
-“Have you seen him again?” she asked. And, on hearing this, the Sunbeam shot out from among the green leaves, and stood before her.
-
-For a few minutes she was silent; then she began to shiver and sob, and drew nearer to the Nightingale, and if the Sunbeam tried to approach her, she climbed up her ladder, and went farther still.
-
-“Do not be frightened, dearest Moonbeam,” cried he piteously; “I would not, indeed, do you any harm, you are so very lovely, and I love you so much.”
-
-===Chinese===
-起初小月光没有说话，因为她没有看见小阳光，只是凑到夜莺跟前，照常吻了吻他。
-
-“你又见到他了吗？”她问。小阳光一听这话，从绿叶间一闪而出，站到她面前。
-
-她默默站了几分钟，接着发起抖来，抽抽噎噎地哭，往夜莺身边挪；小阳光每想凑近她一步，她就往梯子上爬，躲得更远。
-
-“别怕，最亲爱的小月光，”他哀恳地喊道，“我真的不会伤害你；你这么可爱，我这么爱你。”
-
-===Original===
-The Moonbeam turned away sobbing.
-
-“I do not want you to love me,” she said, “for if you touch me I shall die. It would have been much better for you not to have seen me; and now I cannot go back and be happy in the Moon, for I shall be always thinking of you.”
-
-“Could it have been better not to love, as I love you? I do not care if I die or not, now that I have seen you; and see,” said the Sunbeam sadly, “my end is sure, for the Sun is fast sinking, and I shall not return to it, I shall stay with you.”
-
-===Chinese===
-小月光哭着转过身去。
-
-“我不要你爱我，”她说，“你一碰我，我就会死的。你要是从来没见过我，那该多好；如今我再也回不去、再也不能在月亮里快活了，因为我会永远想着你。”
-
-“难道像我这般爱过你，倒不如不曾爱好？既然见到了你，我死不死都不要紧了。再说，”小阳光悲哀地说，“我的死期是注定的：太阳正飞快地沉下去，我不回去了，我要同你待在一起。”
-
-===Original===
-“Go, while you have time,” cried the Moonbeam. But even as she spoke the Sun sank beneath the horizon, and the tiny gold ladder of the Sunbeam broke with a snap, and the two sides fell to earth and melted away.
-
-“See,” said the Sunbeam, “I cannot return now, neither do I wish it. I will remain here with you till I die.”
-
-“No, no,” cried the Moonbeam. “Oh, I shall have killed you! What shall I do? And look, there are clouds drifting near the Moon; if one of them floats across my ladder it will break it. But I cannot go and leave you here;” and she leaned across the leaves to where the Sunbeam sat, and looked into his eyes. But the Nightingale saw that a tiny white cloud was sailing close by the Moon﻿—a little cloud no bigger than a spot of white wool, but quite big and strong enough to break the Moonbeam’s little ladder.
-
-===Chinese===
-“趁还来得及，快走呀！”小月光喊道。可就在她说话的当儿，太阳沉下了地平线，小阳光那小小的金梯子啪的一声断了，断成两截跌在地上，消融不见了。
-
-“你看，”小阳光说，“如今我回不去了，我也不想回去了。我就留在这儿陪着你，一直到死。”
-
-“不，不，”小月光喊道，“啊，是我害死了你！我可怎么办呢？你看，有云朝月亮那边飘过去了；要有一朵飘过我的梯子，就会把它撞断的。可我又不能走，把你一个人撇在这儿。”她隔着叶子朝小阳光坐的地方俯过身去，望进他的眼睛。可夜莺看见，一小朵白云正贴着月亮驶来——那云只有一撮白羊毛那么大，却足够大、足够结实，撞得断小月光的小梯子。
-
-===Original===
-“Go, go at once. See! your ladder will break,” he sang to her; but she did not notice him, but sat watching the Sunbeam sadly. For a moment the Moon’s light was obscured, as the tiny cloud sailed past it; then the little silver ladder fell to earth, broken in two and shrunk away; but the Moonbeam did not heed it.
-
-“It does not matter,” she said, “for I should never have gone back and left you here, now that I have seen you.”
-
-So all night long they sat together in the oak-tree, and the Nightingale sang to them, and the other birds grumbled that he kept them awake. But the two were very happy, though the Sunbeam knew he was growing paler every moment, for he could not live twenty-four hours away from the Sun.
-
-===Chinese===
-“走，快走呀！看，你的梯子要断了！”他朝她唱道；可她没有留意他，只坐在那儿伤心地望着小阳光。小白云驶过月亮时，月光暗了一瞬；随后那小小的银梯子跌落在地，断成两截，缩得没了。小月光却没有理会。
-
-“不要紧，”她说，“既然见到了你，我本来就决计不肯回去、不肯把你一个人撇在这儿的。”
-
-于是他们整夜一同坐在橡树上，夜莺为他们歌唱，别的鸟儿嘟嘟囔囔，怨他吵得它们睡不成觉。两个却快活极了，虽然小阳光知道自己一刻比一刻暗淡，因为离了太阳，他活不过二十四小时。
-
-===Original===
-When the dawn began to appear, the Moonbeam shivered and trembled.
-
-“The strong Sun,” she said, “would kill me, but I fear something even worse than the Sun. See how heavy the clouds are! Surely it is going to rain, and rain would kill us both at once. Oh, where can we look for shelter before it comes?”
-
-The Sunbeam looked up, and saw that the rain was coming.
-
-“Come,” he said, “let us go;” and they wandered out into the forest, and sought for a sheltering place, but every moment they grew weaker.
-
-===Chinese===
-天快破晓时，小月光哆嗦起来，浑身发颤。
-
-“烈日，”她说，“会烧死我；可我怕的还有比太阳更凶的。瞧云多沉啊！眼看就要下雨了，雨一下子就会把我们俩都浇死。啊，趁雨还没来，我们上哪儿找一处藏身的地方呢？”
-
-小阳光抬头一望，看见雨就要来了。
-
-“来，”他说，“咱们走。”他们飘进树林，寻一处避雨的地方，却一刻比一刻虚弱。
-
-===Original===
-When they were gone, the Stone looked up at the Nightingale and said﻿—
-
-“Oh, why did they go? I like to hear them talk, and they are so pretty; they can find no shelter out there, and they will die at once. See! in my side there is a large hole where it is quite dark, and into which no rain can come. Fly after them and tell them to come; that I will shelter them.” So the Nightingale spread his wings, and flew singing﻿—
-
-“Come back, come back! The Stone will shelter you. Come back at once before the rain falls.”
-
-===Chinese===
-他们走后，石头仰起头望着夜莺，说——
-
-“唉，他们为什么走了呢？我爱听他们说话，他们那么美；他们在外头找不到藏身的地方，会立刻死的。你看！我身子一边有个大洞，洞里黑洞洞的，雨一点儿也进不来。快飞去追他们，叫他们回来，就说我会护住他们。”于是夜莺张开翅膀，一路唱着飞去——
-
-“回来吧，回来吧！石头会护住你们。趁雨还没下，快回来吧！”
-
-===Original===
-They had wandered out into an open field, but when she heard the Nightingale, the Moonbeam turned her head and said﻿—
-
-“Surely that is the Nightingale singing. See! he is calling us.”
-
-“Follow me,” sang the bird. “Back at once to shelter in the Stone.” But the Moonbeam tottered and fell.
-
-“I am grown so weak and pale,” she said, “I can no longer move.”
-
-Then the Nightingale flew to earth. “Climb upon my back,” he said, “and I will take you both back to the Stone.” So they both sat upon his back, and he flew with them to the large Stone beneath the tree.
-
-“Go in,” he said, stopping in front of the hole; and both passed into the hole, and nestled in the darkness within the Stone.
-
-===Chinese===
-他们已经飘到一片开阔的田野里；小月光听见夜莺的歌声，回过头说——
-
-“那准是夜莺在唱。听！他在叫我们呢。”
-
-“跟我来，”鸟儿唱道，“快回去，到石头里避雨。”可小月光摇晃着，跌倒了。
-
-“我变得这么虚弱、这么暗淡，”她说，“一步也挪不动了。”
-
-夜莺于是飞落地上。“爬到我背上来，”他说，“我把你们俩都驮回石头那儿去。”两个就都坐上他的背，他驮着他们飞回树下那块大石头。
-
-“进去吧。”他停在洞口说。两个都进了洞，在石头里面的黑暗中偎作一团。
-
-===Original===
-Then the rain began. All day long it rained, and the Nightingale sat in his nest half asleep. But when the Moon rose, after the Sun had set, the clouds cleared away, and the air was again full of tiny silver ladders, down which the Moonbeams came, but the Nightingale looked in vain for his own particular Moonbeam. He knew she could not shine on him again, therefore he mourned, and sang a sorrowful song. Then he flew down to the Stone, and sang a song at the mouth of the hole, but there came no answer. So he looked down the hole, into the Stone, but there was no trace of the Sunbeam or the Moonbeam﻿—only one shining spot of light, where they had rested. Then the Nightingale knew that they had faded away and died.
-
-===Chinese===
-雨下起来了，下了整整一天，夜莺半睡半醒地蹲在窝里。太阳落山后，月亮升起来，云散了，半空中又架满了细小的银梯子，小月光们顺着梯子下来，可夜莺望来望去，怎么也望不见他自己的那位小月光。他知道她再也不能照临自己了，便哀伤起来，唱了一支悲歌。随后他飞落到石头上，对着洞口唱了一支歌，里面没有回音。他朝洞里、朝石头深处张望，石洞里已没有小阳光和小月光的踪影——只剩一小团光，幽幽地亮着，那是他们歇过的地方。夜莺明白了：他们已经渐渐消散，死了。
-
-===Original===
-“They could not live away from the Sun and Moon,” he said. “Still, I wish I had never told the Sunbeam of her beauty; then she would be here now.” So all night long he sang his saddest songs, and told their story again and again.
-
-When the Bullfinch heard of it she was quite pleased. “Now, at last,” she said, “we shall hear the end of the Moonbeam. I am heartily glad, for I was sick of her.”
-
-“How much they must have loved each other!” said the Dove. “I am glad at least that they died together,” and she cooed sadly.
-
-===Chinese===
-“离了太阳和月亮，他们是活不成的，”他说，“可我多希望自己从没同小阳光讲过她的美丽，那样她如今还在呢。”于是他整夜唱着他最悲伤的歌，把他们的故事唱了一遍又一遍。
-
-红腹灰雀听说了，倒挺高兴。“这下好了，”她说，“咱们总算等到小月光的下场了。我打心眼儿里高兴，早就烦透她了。”
-
-“他们俩一定是深深相爱的！”林鸽说，“至少他们是死在一处了，这让我高兴。”她哀哀地咕咕叫着。
-
-===Original===
-But through the Stone wherein the beams had sheltered, shot up bright beautiful rays of light, silver and gold. They coloured it all over with: every colour of the rainbow, and when the Sun or Moon warmed it with their light it became quite brilliant. So that the Stone, from being the ugliest thing in the whole forest, became the most beautiful.
-
-Men found it and called it the Opal. But the Nightingale knew that it was the Sunbeam and Moonbeam who, in dying, had suffused the Stone with their mingled colours and light; and the Nightingale will never forget them, for every night he sings their story, and that is why his song is so sad.
-
-===Chinese===
-可就在那两道光曾经栖身的石头里，射出了明亮美丽的光芒，一道银，一道金。他们把石头周身染遍了彩虹的每一种颜色；太阳或月亮用光照暖它时，它便璀璨生辉。就这样，这块全森林最丑的石头，成了最美的石头。
-
-人们找到了它，管它叫蛋白石（the Opal）。只有夜莺知道，是小阳光和小月光临死的时候，把他们交融的颜色和光浸透了这块石头。夜莺永远不会忘记他们，因为他每夜都唱着他们的故事——他的歌所以那样哀伤，原因就在这里。
-
----
-
-===Original===
-“I like that kind of story,” said the Brooch; “it is instructive as well as amusing. Now we know why the Opal has changing colours.”
-
-“I cannot bring myself to believe anything so improbable,” said the Shawl-pin, scornfully. “I have known a great number of Opals, and they never told me any such thing.”
-
-“Do you dispute my word?” said the Pin, fiercely, and a quarrel was just going to begin when a hand descended on the Pincushion, and taking up the Shawl-pin and Brooch, bore them both away.
-
-“Shawl-pins are always quarrelsome,” said the Pin to itself, “and my story was the best after all.” And then, having nothing else to do, it went to sleep.
-
-===Chinese===
-“这样的故事我爱听，”胸针说，“既有趣味，又有教益。这下我们知道蛋白石的颜色为什么会变了。”
-
-“这么不可信的事，我可没法让自己相信。”披肩别针不屑地说，“我认识过的蛋白石多了，他们可从没跟我讲过这种话。”
-
-“你敢说我讲的是假话？”大头针怒冲冲地说。一场争吵眼看就要开场，恰在这时，一只手落到针插上，拈起披肩别针和胸针，把两个都拿走了。
-
-“披肩别针就爱抬杠，”大头针自言自语道，“说到底，还是我的故事最好。”说完，它没有别的事可做，便睡觉去了。
-
-### The Story of Vain Lamorna / 虚荣的拉莫娜的故事
-
-===Original===
-A pretty young girl was standing by a brook, bending over it talking to her own reflection.
-
-===Chinese===
-一个俊俏的姑娘站在溪边，俯下身去，同水中自己的影子说话。
-
-===Original===
-“You are so pretty!” she said. “There is not such a pretty face as yours in all the village.”
-
-===Chinese===
-“你多俊啊！”她说，“全村也找不出第二张像你这样俊的脸。”
-
-===Original===
-The girl’s name was Lamorna, and she was the daughter of a farmer. Everyone told her she was very pretty, and so indeed she was. She had bright brown hair and big brown eyes, and a mouth like a rosebud. The brook by which she stood ran into the sea about half a mile farther down, and it was full of water people. Water people are a sort of elves, who live beneath the water, and never come to the surface, because if they were to breathe the air they would die.
-
 ===Chinese===
-这姑娘名叫拉莫娜（Lamorna），是个农夫的女儿。人人都说她俊，她也确实俊。她有一头亮棕色的头发，一双棕色的大眼睛，一张玫瑰花苞似的小嘴。她身旁那条小溪再往下约莫半英里便流入大海，溪里住满了水中人（water people）。水中人是一类小精灵，住在水底下，从不到水面上来，因为一呼吸空气，他们就会死。
+这个国家的国王娶了一位邻国公主。公主又善良又美丽，只是她娘家的人同她丈夫的臣民，恰恰是天下最不像的两路人：他们高兴时又说又笑、热热闹闹、欢欢喜喜，悲伤时就放声痛哭、哀哀悲叹。总之，心里有什么感触，脸上就立刻现出什么，公主也正是这脾气。
 
 ===Original===
-They are not mermaids, but are shaped exactly like men, only they are never more than two or three inches high. They are very kindly and well-disposed towards human beings, and never hurt anyone who does not hurt them.
+So when she came to her new home, she could not at all understand her subjects, or make out why there was no shouting and cheering to welcome her, and why everyone was so distant and formal. After a time, when she found they never changed, but were always the same, just as stiff and quiet, she wept, and began to pine for her own old home.
 
 ===Chinese===
-他们不是美人鱼，模样倒同人一模一样，只是个子从来不超过两三英寸高。他们对人类和和气气，从不伤害不伤害他们的人。
+于是到了新家，她全然不能理解她的臣民，也弄不明白为什么没有欢呼喝彩来迎接她，为什么人人都这样疏远、这样拘谨。过了一阵子，她见他们从不变通，永远是老样子，永远那样呆板沉默，便哭了，思念起自己的故土来。
 
 ===Original===
-But when the little water people flitted up and down under the water, and heard what Lamorna said as she bent over the brook, they shook their heads and sighed and said—
+Every day she grew thinner and paler. The courtiers were much too polite to notice how ill their young Queen looked; but she knew it herself, and believed she was going to die.
 
 ===Chinese===
-可是，当这些小小的水中人在水底游来游去，听见拉莫娜俯在溪边说的那些话，他们便摇着头，叹着气说——
+她一天比一天消瘦，一天比一天苍白。廷臣们礼数太重，谁也不肯点破年轻王后病成了什么样子；可她自己心里明白，觉得自己是活不成了。
 
 ===Original===
-“Lamorna! Lamorna! you will come to no good end if you are so vain.” But Lamorna did not hear them, and went on just the same, watching her fair face, and smiling that she might see her pretty row of white teeth; and there she stayed till the clock struck six, and she started away in a fright, knowing she would be late, to get her father’s supper, and he would be angry with her.
+Now she had a fairy godmother, named Taboret, whom she loved very dearly, and who was always kind to her. When she knew her end was drawing near she sent for her godmother, and when she came had a long talk with her quite alone.
 
 ===Chinese===
-“拉莫娜！拉莫娜！你这样虚荣，将来不会有好下场。”可是拉莫娜听不见他们，照旧端详着自己那张漂亮的脸，还特意微笑，好看看自己那口整齐漂亮的白牙。她在那儿一直待到钟敲六点，才慌忙抽身跑开——她知道要迟了，父亲的晚饭还没做，他要发火的。
+她有一位仙女教母，名叫塔博蕾（Taboret），她非常敬爱教母，教母也一向待她慈爱。她知道自己大限将至，便派人去请教母来；教母到了以后，两人单独密谈了许久。
 
 ===Original===
-No sooner was she gone than there came down to the side of the brook a young fisherman, who had been watching her unperceived. He went to his boat, and pushing it off rowed out to sea and began to fish. His name was Erick, and the water people knew him well. They often watched him, and knew that he was neither cruel nor wicked, but always was careful not to torture the fish he caught, but killed them at once. So they all liked him, and threw the best fish under his boat. Today he seemed very sad, and sat leaning his head on his hand, scarcely noticing his lines.
+No one knew what was said, and soon afterwards a little Princess was born, and the Queen died. Of course all the courtiers were sorry for the poor Queen’s death, but it would have been thought rude to say so. So, although there was a grand funeral, and the court put on mourning, everything else went on much as it had done before.
 
 ===Chinese===
-她前脚刚走，一个年轻的渔夫便来到溪边——他一直在暗地里望着她。他走到自己的小船旁，把船推离岸，划出海去，开始下钓。他名叫埃里克（Erick），水中人都同他熟。他们常常望着他，知道他既不残忍也不狠毒，钓上鱼来总是小心着不折磨它们，而是一下子弄死。所以他们都喜欢他，把最好的鱼赶到他船底下。今天他看上去很伤心，坐在那儿，一手托着头，几乎忘了照看钓线。
+没有人知道她们说了些什么。不久，一位小公主降生了，王后便去世了。廷臣们自然都哀怜可怜的王后之死，但说出来便会被认为失礼。所以，尽管举行了盛大的葬礼，宫廷也挂了孝，其余一切照旧，同从前没什么两样。
 
 ===Original===
-“Ah, Lamorna!” he sighed to himself, “when we were children you said you loved me, and promised me to be my wife, and now you will not speak to me, though you know how I love you.”
+The little baby was christened Ursula, and given to some court ladies to be taken charge of. Poor little Princess! She cried hard enough, and nothing could stop her.
 
 ===Chinese===
-“唉，拉莫娜！”他暗自叹道，“小时候你说过你爱我，答应过要做我的妻子；如今你连话都不同我讲了，虽然你知道我多爱你。”
+小婴儿行了洗礼，取名厄休拉（Ursula），交给几位宫廷女官照料。可怜的小公主！她哭得可凶了，怎么也止不住。
 
 ===Original===
-The water people had all gathered around his boat, and when they heard this they shook their heads and looked very grave.
+All her ladies were frightened, and said that they had not heard such a dreadful noise for a long time. But, till she was about two years old, nothing could stop her crying when she was cold or hungry, or crowing when she was pleased.
 
 ===Chinese===
-水中人都围拢到他船边，听了这话，他们摇摇头，神色十分凝重。
+女官们都吓坏了，说这么可怕的声音，她们许久没有听见过。可是直到两岁上下，她冷了饿了照旧哭个不停，高兴了照旧咯咯直笑，谁也拿她没法子。
 
 ===Original===
-“So it is all for Lamorna,” cried one, “worthless Lamorna, who does nothing but look at her own reflection, and loves nothing so much as her own pretty face.”
+After that she began to understand a little what was meant when her nurses told her, in cold, polite tones, that she was being naughty, and she grew much quieter.
 
 ===Chinese===
-“原来都是为了拉莫娜，”一个喊道，“那个没用的拉莫娜，成天什么也不做，只顾照自己的影子，天底下她最爱的，就是自己那张俊脸。”
+打那以后，乳母们用冷冰冰、客客气气的声调说她不听话，她渐渐能听懂一点了，也就安静了许多。
 
 ===Original===
-“Who is she,” said another, “that she should scorn the love of a good young man like Erick? She has nothing but her good looks, and they will soon leave her. How can we punish her?”
+She was a pretty little girl, with a round baby face and big merry blue eyes; but as she grew older, her eyes grew less and less merry and bright, and her fat little face grew thin and pale. She was not allowed to play with any other children, lest she might learn bad manners; and she was not taught any games or given any toys. So she passed most of her time, when she was not at her lessons, looking out of the window at the birds flying against the clear blue sky; and sometimes she would give a sad little sigh when her ladies were not listening.
 
 ===Chinese===
-“她算老几，”另一个说，“竟看不起埃里克这样好后生的爱情？她除了那张脸什么也没有，而那张脸很快就要离开她了。咱们怎么罚罚她？”
+她是个漂亮的小姑娘，圆圆的娃娃脸，一双快活的蓝色大眼睛。可她越长越大，那双眼睛的快活和神采却越来越少，胖乎乎的小脸也渐渐消瘦、苍白。不许她同别的孩子一起玩，怕她学坏规矩；也没人教她游戏，没人给她玩具。于是，不上课的时候，她多半是望着窗外，看鸟儿在晴朗的碧空里飞翔；有时趁女官们不留神，她会小小地、伤心地叹一口气。
 
 ===Original===
-“Nay,” said a third; “what good will it do to Erick for us to punish her? Rather let us think how we can cure her of her vanity and win him her love.”
+One day the old fairy Taboret made herself invisible, and flew over to the King’s palace to see how things were going on there. She went straight up to the nursery, where she found poor little Ursula sitting by the window, with her head leaning on her hand.
 
 ===Chinese===
-“不，”第三个说，“咱们罚她，对埃里克有什么好处？不如想想怎么治好她的虚荣，再替他赢得她的爱。”
+一天，老仙女塔博蕾隐去了身形，飞到国王的宫殿，看看那边情形如何。她径直上了育婴室，只见可怜的小厄休拉坐在窗边，一手托着腮。
 
 ===Original===
-“But you can never cure her of her vanity;” said the first, “as long as she can see herself in her looking-glass or the brook; while she can see her own face, she will continue to be vain and foolish.”
+It was a very grand room, but there were no toys or dolls about, and when the fairy saw this, she frowned to herself and shook her head.
 
 ===Chinese===
-“可她的虚荣是治不好的，”头一个说，“只要她还照得见镜子、照得见溪水；她照得见自己那张脸一天，就要虚荣一天、傻一天。”
+那是一间极华丽的屋子，可四下里没有一件玩具、一个布娃娃。仙女见了，暗暗皱眉，摇了摇头。
 
 ===Original===
-“Then what is to be done?” they cried all together; and there was silence, till at last a very wise old water elf spoke up and said—
+“Your Royal Highness’s dinner is now ready,” said the head nurse to Ursula.
 
 ===Chinese===
-“那可怎么办呢？”他们齐声喊道。一片沉默之后，终于有一位非常睿智的老水精灵开了口，说——
+“殿下的晚饭已经备好了。”保姆长对厄休拉说。
 
 ===Original===
-“We cannot keep her from looking in glasses or in the brook. There is only one thing, therefore, to be done. It will be difficult, but it is quite possible. We must wait till she is leaning over the water looking at herself, and then we must steal her reflection.”
+“I don’t want any dinner,” said Ursula, without turning her head.
 
 ===Chinese===
-“咱们拦不住她照镜子、照溪水。所以只有一条路可走。这事难办，可办得到。咱们得等她俯在水上照自己的时候，把她的倒影偷走。”
+“我不想吃饭。”厄休拉说，头也不回。
 
 ===Original===
-On hearing this all the elves gave a loud cheer. “You have got it,” they cried. “Ah, what a fine thing it is to have a mind like that!”
+“I think I have told your Royal Highness before that it is not polite to say you don’t want anything, or that you don’t like it,” said the nurse. “We are waiting for your Royal Highness.”
 
 ===Chinese===
-众精灵一听，齐声欢呼。“您想出来了！”他们喊道，“啊，有这样的头脑，多了不起！”
+“殿下，我记得早禀告过了，说自己不想吃什么、不喜欢什么，都是不礼貌的。”保姆说，“我们都候着殿下呢。”
 
 ===Original===
-“If my poor dear son had not imprudently gone over the top looking after a flying fish, and so been suffocated, he would have grown up just such another,” said a lady elf with a sigh.
+So the Princess got up and went to the dinner-table, and Taboret watched them all the time. When she saw how pale little Ursula was, and how little she ate, and that there was no talking or laughing allowed, she sighed and frowned even more than before, and then she flew back to her fairy home, where she sat for some hours in deep thought.
 
 ===Chinese===
-“我那可怜的宝贝儿子，要不是冒冒失失地追一条飞鱼、越出了水顶闷死了，长大了准也是这样的人物。”一位精灵太太叹道。
+于是公主起身走向餐桌，塔博蕾在一旁看着这一切。她见小厄休拉脸色那样苍白，吃得那样少，席间又不许说笑，不由得叹了口气，眉头皱得更紧了。随后她飞回仙府，坐在那里沉思了好几个钟头。
 
 ===Original===
-“With such a mind as that,” said another old lady elf solemnly, “one could rule countries or take cities.”
+At last she rose, and went out to pay a visit to the largest shop in Fairyland.
 
 ===Chinese===
-“有这样的头脑，”另一位精灵太太一本正经地说，“都能安邦，都能攻城呢。”
+最后她站起身，动身去拜访仙境（Fairyland）最大的一家铺子。
 
 ===Original===
-On this, the old elf who had made the suggestion bowed all round and smiled pleasantly, for he was a great favourite with the lady elves, and prided himself on his good manners.
+It was a queer sort of shop. It was neither a grocer’s, nor a draper’s, nor a hatter’s. Yet it contained sugar, and dresses, and hats. But the sugar was magic sugar, which transformed any liquid into which it was put; the dresses each had some special charm, and the hats were wishing-caps. It was, in fact, a shop where every sort of spell or charm was sold.
 
 ===Chinese===
-听了这话，出主意的那位老精灵四下作揖，笑吟吟的——他在精灵太太们中间本是最得宠的，对自己的好风度颇为得意。
+那是一家古怪的铺子。它既不是杂货铺，也不是绸缎庄，更不是帽子店，可铺子里又有糖，有衣裳，有帽子。只是那糖是魔法糖，放进什么液体里，什么液体就要变形；那些衣裳每一件都带着特别的魔力，帽子则全是许愿帽。其实，这是一家出售各式咒语法术的铺子。
 
 ===Original===
-“We now have to think,” he went on, “how this can be done, for reflections are such difficult things to keep under water when one has got them, and rise to the top like bubbles. We must make a number of sand ropes to catch it with, and all pull it down together at a given signal.”
+Into this shop Taboret flew; and as she was well known there as a good customer, the master of the shop came forward to meet her at once, and bowing, begged to know what he could get for her.
 
 ===Chinese===
-“现在咱们得想想这事怎么办，”他接着说，“倒影这东西，到手之后要摁在水里可不容易，它们像气泡一样直往水面上冒。咱们得搓许多沙绳去捉它，再约好信号，一齐把它拽下来。”
+塔博蕾飞进这家铺子。她是这儿有名的老主顾，店主一见她便迎上前来，躬着身问她要点什么货。
 
 ===Original===
-“But,” said a very young elf, “she still will be able to go and look at herself in her looking-glass.”
+“I want,” said Taboret, “a Princess.”
 
 ===Chinese===
-“可是，”一个很年幼的精灵说，“她还是可以回家，对着镜子照自己呀。”
+“我要，”塔博蕾说，“一位公主。”
 
 ===Original===
-On hearing this the elves all burst into a scornful laugh, and would have scolded the young elf for talking about what he did not understand; but the wise old elf stopped them with a wave of his hand, and said that he himself would explain to the young elf his mistake, as he was never angry with ignorance in the young, but he wished rather to correct it than blame it.
+“A Princess!” said the shopman, who was in reality an old wizard. “What size do you want it? I have one or two in stock.”
 
 ===Chinese===
-众精灵一听，齐声冷笑起来，本要斥责这小精灵不懂装懂；睿智的老精灵摆手拦住了他们，说自己亲自来给小精灵讲明白他错在哪里——他从不对年幼者的无知动气，只想纠正，不想责备。
+“一位公主！”店伙说——他其实就是个老巫师。“您要多大尺寸的？我手头现成一两位都有。”
 
 ===Original===
-“Do not suppose, my young friend,” he said, blandly, “that people have more than one reflection. It is a common mistake to suppose so, but in reality there is only one reflection to each object; only, as the object moves before a glass, the reflection moves too, so that all sides of it are shown. If we can steal this vain girl’s image as she leans over the brook, she will not be able to see herself in any glass.” He stopped, and all the elves applauded his wisdom again; and the young elf felt quite ashamed of his mistake.
+“It must look now about six years old. But it must grow.”
 
 ===Chinese===
-“我的小朋友，你可不要以为，”他温文和善地说，“一个人有好几个倒影。人人都这么以为，其实每样东西只有一个倒影；只是东西在镜前移动，倒影也跟着动，才把它的四面八方都照了出来。咱们只消趁这虚荣的姑娘俯在溪边，把她的影像偷走，那她照什么镜子，也照不见自己了。”他停下来，众精灵又为他的智慧鼓掌，小精灵则羞得满脸通红。
+“现在看上去要有六岁上下。可她还必须会长。”
 
 ===Original===
-But now everyone began to think of how this thing was to be done, and all busied themselves making sand ropes, with which the reflection was to be caught and tied. They agreed that it could be best secured by moonlight, when the water was very smooth; and on every moonlight night some of them waited near the surface, to see if it appeared, and give warning to the others.
+“I can make you one,” said the wizard, “but it’ll come rather expensive.”
 
 ===Chinese===
-于是大家开始琢磨这件事该怎么办，人人都忙着搓沙绳，好去捉那倒影、捆那倒影。他们商量定了：最好趁月光下水面最平的时候动手。此后每逢月夜，总有几个守在近水面处，看倒影出不出来，好给大伙儿报信。
+“我可以给您做一个，”巫师说，“不过价钱可不便宜。”
 
 ===Original===
-But Lamorna of course knew nothing of all these plans, and was still happy looking at herself in her glass, and never thinking of poor Erick.
+“I don’t mind that,” said Taboret. “See! I want it to look exactly like this,” and so saying she took a portrait of Ursula out of her bosom and gave it to the old man, who examined it carefully.
 
 ===Chinese===
-这些打算，拉莫娜自然一概不知，照旧快快活活地对着镜子自我欣赏，从不把可怜的埃里克放在心上。
+“那我不在乎，”塔博蕾说，“瞧！我要她同这个一模一样。”说着，她从怀里取出一张厄休拉的画像，递给老人，老人细细端详了一番。
 
 ===Original===
-When he came to see her in the evening, and sat by the fire watching her, she did not notice him, but kept her eyes fixed on the mirror over the chimneypiece, and if he spoke to her of his love, she would laugh and turn away. Then if he sighed she would laugh still more and say—
+“I’ll get it for you,” he said. “When will you want it?”
 
 ===Chinese===
-晚上他来看她，坐在炉边望着她，她也不理会，只顾盯着壁炉架上方那面镜子；他若对她说起他的爱情，她就笑着扭过头去。他若叹气，她就笑得更响，说——
+“我给您办妥。”他说，“您几时要？”
 
 ===Original===
-“Get yourself a wife, my good Erick; that will stop your sighing.”
+“As soon as possible,” said Taboret. “By tomorrow evening if possible. How much will it cost?”
 
 ===Chinese===
-“给你自己娶个媳妇吧，我的好埃里克；那样你就不叹气了。”
+“越快越好，”塔博蕾说，“最好明晚就要。要多少钱？”
 
 ===Original===
-“I never can have any wife but you, Lamorna,” he would answer.
+“It’ll come to a good deal,” said the wizard, thoughtfully. “I have such difficulty in getting these things properly made in these days. What sort of a voice is it to have?”
 
 ===Chinese===
-“除了你，我这辈子谁也不娶，拉莫娜。”他总是这样回答。
+“那可得花一大笔，”巫师若有所思地说，“如今这年月，要把这种东西做得像样，实在不容易。她要一副什么样的嗓子？”
 
 ===Original===
-“Then you will have to wait a long time single,” she returned merrily; “I do not mean to marry for ages—perhaps never—certainly not a fisherman.”
+“It need not be at all talkative,” said Taboret, “so that won’t add much to the price. It need only say, ‘If you please,’ ‘No, thank you,’ ‘Certainly,’ and ‘Just so.’ ”
 
 ===Chinese===
-“那你就打着光棍慢慢等吧，”她快快活活地回敬，“多少年内我不打算嫁人——兴许永远不嫁——反正绝不嫁渔夫。”
+“用不着多话，”塔博蕾说，“这倒加不了几个钱。她只要会说‘劳驾’‘不，谢谢’‘当然’和‘正是如此’就够了。”
 
 ===Original===
-One night, when he went in to see her, he found her standing at the door looking at the moon, which shone brightly.
+“Well, under those circumstances,” said the wizard, “I will do it for four cat’s footfalls, two fish’s screams, and two swan’s songs.”
 
 ===Chinese===
-一天晚上，他进屋来看她，见她站在门口望着明月，月光正亮。
+“好吧，既然这样，”巫师说，“四声猫的脚步、两声鱼的尖叫，再加两支天鹅的歌，我就给您做。”
 
 ===Original===
-“Let us take a walk,” he said; “let us go down to the sea.”
+“It is too much,” cried Taboret. “I’ll give you the footfalls and the screams, but to ask for swans’ songs!”
 
 ===Chinese===
-“咱们出去走走吧，”他说，“到海边去。”
+“太贵了！”塔博蕾叫道，“脚步和尖叫我都依你，居然还要天鹅的歌！”
 
 ===Original===
-“Yes,” said Lamorna, “I will come;” and first she ran into the house, and fetched a scarlet handkerchief, and tied it over her head, not because she was cold, but because she thought it made her look prettier.
+She did not really think it dear, but she always made a point of trying to beat tradesmen down.
 
 ===Chinese===
-“好，”拉莫娜说，“我来。”她先跑进屋，取来一条猩红的头巾兜在头上——倒不是冷，是觉得那样更好看。
+她其实并不觉得贵，只是她向来有个规矩，总要跟做买卖的讲讲价。
 
 ===Original===
-“Let us go down to the water’s edge,” said she, taking Erick’s arm; and then they strolled down to the beach together.
+“I can’t do it for less,” said the wizard, “and if you think it too much, you’d better try another shop.”
 
 ===Chinese===
-“咱们到水边去吧。”她说着，挽起埃里克的胳膊，两人便一路缓步走到海滩上。
+“少一个子儿也不行，”巫师说，“您嫌贵，就请上别家铺子问去。”
 
 ===Original===
-The sea was smooth as glass, and the bright big moon made it almost as bright as day. A row of steep rocks stood out into the sea, and on to these Lamorna would go, because she wanted to bend over and see herself in her scarlet handkerchief in the moonlight. So they sat down on the edge of the rocks, and Lamorna leaned down till she could see all her figure and her pretty face in the deep clear water. And, when they saw her appearing, the elves who watched gave notice to all the others, who stood waiting in a crowd with their ropes in their hands.
+“As I am really in a hurry for it, and cannot spend time in searching about, I suppose I must have it,” said Taboret; “but I consider the price very high. When will it be ready?”
 
 ===Chinese===
-海面平得像玻璃，又大又亮的月亮把海上照得几乎同白昼一样。一排陡峭的礁石伸进海里，拉莫娜偏要上那礁石去，因为她想俯下身，看看月光下兜着猩红头巾的自己。两人便在礁石边上坐下，拉莫娜俯下身去，直到清亮深深的水里照出她整个人影和她那张俊脸。守望的精灵们一见她露面，立刻给其余的报信，众人手拿沙绳，正成群守候着。
+“我实在是急等着用，没工夫挨家去寻，”塔博蕾说，“看来只好依你了；可我认为这价钱实在太高。几时能做好？”
 
 ===Original===
-“Look at the moon, dear Lamorna,” said Erick. “See how beautiful it is!”
+“By tomorrow evening.”
 
 ===Chinese===
-“看看月亮吧，亲爱的拉莫娜，”埃里克说，“多美呀！”
+“明晚。”
 
 ===Original===
-“Yes, it is lovely,” said she. But she did not lift her eyes from her own image. Then, at a given signal, the water elves threw up their sand ropes, and caught her reflection, and all pulled it together, and Lamorna started back with a shudder.
+“Very well, then, be sure it is ready for me by the time I call for it, and whatever you do, don’t make it at all noisy or rough in its ways;” and Taboret swept out of the shop and returned to her home.
 
 ===Chinese===
-“是啊，真美。”她说，眼睛却始终没离开自己的影子。这时，信号一响，水精灵们甩起沙绳，兜住了她的倒影，一齐往下一拽。拉莫娜打了个寒噤，猛地缩回身来。
+“那么好，我来取的时候，千万要备妥了。还有，无论如何，别把她做得爱吵闹、毛手毛脚。”说罢，塔博蕾一甩身子出了铺子，回家去了。
 
 ===Original===
-“Erick,” she cried, gasping, “is anything the matter with the moon? Is it gone behind a cloud?”
+Next evening she returned and asked if her job was done.
 
 ===Chinese===
-“埃里克，”她喘着气喊道，“月亮出什么事了？是不是叫云遮住了？”
+第二天晚上她又来了，问她的活计做好了没有。
 
 ===Original===
-“No,” said Erick, surprised; “see, there it is, as bright as ever.”
+“I will fetch it, and I am sure you will like it,” said the wizard, leaving the shop as he spoke. Presently he came back, leading by the hand a pretty little girl of about six years old﻿—a little girl so like the Princess Ursula that no one could have told them apart.
 
 ===Chinese===
-“没有啊，”埃里克吃惊地说，“瞧，月亮好好在那儿，同先前一样亮。”
+“我去把她领来，保管您中意。”巫师说着便出了铺子。不多时他回来了，手里牵着一个六岁模样的漂亮小姑娘——那小姑娘同厄休拉公主像得叫人分辨不出彼此。
 
 ===Original===
-Lamorna bent over the water again, and again drew back trembling, for her pretty reflection had quite disappeared, and she could see it nowhere.
+“Well,” said Taboret, “it looks well enough. But are you sure that it’s a good piece of workmanship, and won’t give way anywhere?”
 
 ===Chinese===
-拉莫娜又俯身向水面，又哆哆嗦嗦缩了回来——她那俊俏的倒影完全不见了，哪儿也找不着。
+“嗯，”塔博蕾说，“模样倒还周正。可你保准这活计做得结实，哪儿都不会散架吗？”
 
 ===Original===
-“Erick,” she cried, “I don’t feel well. Will you help me to go home?”
+“It’s as good a piece of work as ever was done,” said the wizard, proudly, striking the child on the back as he spoke, “Look at it! Examine it all over, and see if you find a flaw anywhere. There’s not one fairy in twenty who could tell it from the real thing, and no mortal could.”
 
 ===Chinese===
-“埃里克，”她喊道，“我不舒服。你扶我回家好吗？”
+“这活计做得天下少有，”巫师骄傲地说，一边在那孩子背上拍了一下，“您瞧瞧！上上下下仔细验一验，看能不能挑出一处毛病。二十个仙女里也挑不出一个能认出她是假的，凡人就更是想都别想了。”
 
 ===Original===
-Erick jumped up at once, and lifted her tenderly across the rocks, and helped her up the beach to her house.
+“It seems to be fairly made,” said Taboret, approvingly, as she turned the little girl round. “Now I’ll pay you, and then will be off;” with which she raised her wand in the air and waved it three times, and there arose a series of strange sounds.
 
 ===Chinese===
-埃里克立刻跳起来，温存地扶她越过礁石，搀着她走上海滩，把她送到家。
+“做工还算过得去。”塔博蕾说着，赞许地把小姑娘转过身来看了看。“现在付钱，付完就走。”说着她把魔杖向空中一举，挥了三下，顿时响起一串奇怪的声音。
 
 ===Original===
-Meantime the water elves were almost wild with delight. They were pleased at the thought that they were helping Erick; but they were also pleased for themselves, that they had got such a pretty new plaything as Lamorna’s reflection. It was thirty times as big as any of them, and they had to keep it tied down, lest it should rise to the surface and float away. So they found a special grotto for it—between some large rocks, and there they fastened it down—and all were allowed to look at it, though no one might touch it, for fear it should be injured. It looked very pretty, with the bright red kerchief over the head, and the lips smiling sweetly just as Lamorna’s had smiled when she bent over the water.
+The first was a low tramping, the second shrill and piercing screams, the third voices of wonderful beauty, singing a very sorrowful song.
 
 ===Chinese===
-这时候，水精灵们欢喜得都快疯了。想到是在帮埃里克，他们高兴；想到自己也得了一件新鲜玩物——拉莫娜的倒影这样漂亮，他们同样高兴。那倒影比他们哪个都大上三十倍，得牢牢捆住，生怕它浮上水面漂走。他们专给它寻了一处洞府——在几块大礁石中间——把它捆在那里。谁都可以去看，谁也不许碰，怕碰坏了。它好看极了：头上兜着鲜红的头巾，嘴唇甜甜地微笑，正像拉莫娜俯在水面上时那样笑着。
+头一声是低低的踏步声，第二声是尖利刺耳的尖叫，第三声是美妙无比的歌喉，唱着一支十分哀伤的歌。
 
 ===Original===
-“Now we know how she did her hair, and can do ours like it,” said the young maiden elves; and they were never tired of examining it. At last one said—
+The wizard caught all the sounds and pocketed them at once, and Taboret, without ceremony, picked up the child, took her head downwards under her arm, and flew away.
 
 ===Chinese===
-“这下我们知道她是怎么梳的头了，咱们也照着梳。”年轻的精灵姑娘们说，怎么看也看不厌。终于有一个说——
+巫师把那些声音一一接住，立刻装进了口袋。塔博蕾也不客气，拎起那孩子，头朝下往腋下一夹，飞走了。
 
 ===Original===
-“It is so pretty, and poor Lamorna can never see it now. Shall we never set it free, and let it return to her?”
+At court that night the little Princess had been naughty, and had refused to go to bed. It was a long time before her ladies could get her into her crib, and when she was there, she did not really go to sleep, only lay still and pretended, till everyone went away; then she got up and stole noiselessly to the window, and sat down on the window-seat all curled up in a little bunch, while she looked out wistfully at the moon. She was such a pretty soft little thing, with all her warm bright hair falling over her shoulders, that it would have been hard for most people to be angry with her. She leaned her chin on her tiny white hands, and as she gazed out, the tears rose to her great blue eyes; but remembering that her ladies would call this naughty, she wiped them hastily away with her nightgown sleeve.
 
 ===Chinese===
-“它这么好看，可怜的拉莫娜却再也看不见它了。咱们就永远不放了它、让它回到她那儿去吗？”
+这天夜里，宫里的小公主不听话，闹着不肯睡觉。女官们费了好大的劲才把她哄进小床，可她上了床也没有真睡，只静静躺着装睡，等人都走了，她就爬起来，蹑手蹑脚地溜到窗前，蜷成小小一团坐在窗座上，怅然望着月亮。她是那样一个娇软可爱的小东西，一头暖色明亮的头发披散在肩上，多数人见了都很难对她生气。她把下巴搁在白白的小手上，望着望着，泪珠涌上了蓝色的大眼睛；可她想起女官们会说这是淘气，便赶紧用睡衣的袖子把泪擦掉了。
 
 ===Original===
-“On the day that she no longer cares about it, when she has ceased to be vain,” said the old elf gravely, “we will cut its ropes, and it will fly to her wherever she is.”
+“Ah moon, pretty bright moon!” she said to herself, “I wonder if they let you cry when you want to. I think I’d like to go up there and live with you; I’m sure it would be nicer than being here.”
 
 ===Chinese===
-“等到她不再把它放在心上、不再虚荣的那一天，”老精灵庄重地说，“咱们就剪断绳子，它自己会飞到她身边去，无论她在哪儿。”
+“啊，月亮，又亮又美的月亮！”她自言自语道，“不知道你要哭的时候，他们让不让你哭。我想，我情愿上你那儿去，同你一起住；那一定比待在这儿好。”
 
 ===Original===
-“But she may have grown old by then, and have changed so much that it would not know her,” said the young elf.
+“Would you like to go away with me?” said a voice close beside her; and looking up she saw a funny old woman in a red cloak, standing near to her. She was not frightened, for the old woman had a kind smile and bright black eyes, though her nose was hooked and her chin long.
 
 ===Chinese===
-“可到那时她也许老了，变得那么厉害，它认不得她了。”小精灵说。
+“愿意跟我走吗？”她身旁一个声音说道。她抬起头，看见一个滑稽的老婆婆站在近旁，披着红斗篷。她并不害怕，因为老婆婆虽然长着鹰钩鼻子、长下巴，笑容却很慈祥，一双眼又黑又亮。
 
 ===Original===
-“Then it will change too,” said the old elf; “if even a wrinkle comes on Lamorna’s face it will at once appear on the face of her image here, and should her hair become grey its hair would be grey also.”
+“Where would you take me?” said the little Princess, sucking her thumb, and staring with all her might.
 
 ===Chinese===
-“那它也会跟着变，”老精灵说，“拉莫娜脸上哪怕添一条皱纹，立刻也会爬上它这儿这张脸；她的头发要是白了，它的头发也要白。”
+“你要带我去哪儿？”小公主嘬着大拇指，使足了劲盯着她问。
 
 ===Original===
-“Then it will be very amusing,” cried the elves; “we can watch it and know how Lamorna is going on, and if she looks well or ill.”
+“I’d take you to the seashore, where you’d be able to play about on the sands, and where you’d have-some little boys and girls to play with, and no one to tell you not to make a noise.”
 
 ===Chinese===
-“那可有意思了，”精灵们喊道，“咱们看着它，就知道拉莫娜过得怎么样，气色是好是坏。”
+“我带你到海边去，你可以在沙滩上跑来跑去地玩儿，还有几个小男孩小女孩陪你玩儿，谁也不会叫你别吵闹。”
 
 ===Original===
-When Lamorna got home she felt frightened and uncomfortable, and she was cross with Erick for looking at her.
+“I’ll go,” cried Ursula, springing up at once.
 
 ===Chinese===
-拉莫娜到了家，心里又害怕又不自在，埃里克望着她，她还恼了他。
+“我愿意去！”厄休拉喊道，一下子跳了起来。
 
 ===Original===
-“Erick,” she said, “don’t you know that it’s very rude to stare?”
+“Come along,” said the old woman, taking her tenderly in her arms and folding her in her warm red cloak. Then they rose up in the air, and flew out of the window, right away over the tops of the houses.
 
 ===Chinese===
-“埃里克，”她说，“你不知道直勾勾盯着人看，是很失礼的吗？”
+“那就走吧。”老婆婆说着，温柔地把她抱进怀里，用暖和的红斗篷把她裹住。随后两人腾空而起，飞出窗外，越过一重重屋顶，一直飞远了。
 
 ===Original===
-“Dear Lamorna, I feared you were ill,” said Erick, humbly.
+The night air was sharp, and Ursula soon fell asleep; but still they kept flying on, on, over hill and dale, for miles and miles, away from the palace, towards the sea.
 
 ===Chinese===
-“亲爱的拉莫娜，我是怕你病了。”埃里克低声下气地说。
+夜里的空气冷冽，厄休拉很快就睡着了；可她们还在不停地飞呀飞，翻山越谷，飞了一程又一程，离宫殿越来越远，向着大海飞去。
 
 ===Original===
-“I am not ill,” said Lamorna, pouting; “so do look another way.”
+Far away from the court and the palace, in a tiny fishing village, on the sea, was a little hut where a fisherman named Mark lived with his wife and three children. He was a poor man, and lived on the fish he caught in his little boat. The children, Oliver, Philip, and little Bell, were rosy-cheeked and bright-eyed. They played all day long on the shore, and shouted till they were hoarse. To this village the fairy bore the still sleeping Ursula, and gently placed her on the doorstep of Mark’s cottage; then she kissed her cheeks, and with one gust blew the door open, and disappeared before anyone could come to see who it was.
 
 ===Chinese===
-“我才没病，”拉莫娜噘着嘴说，“你往别处看吧。”
+远离宫廷的地方，海边有一座小小的渔村，村里一间小屋里住着渔夫马克（Mark）和他的妻子、三个孩子。他家境贫寒，全靠小船捕来的鱼过活。三个孩子奥利弗（Oliver）、菲利普（Philip）和小贝尔（Bell），个个脸颊红润、眼睛明亮，整天在海滩上玩耍，喊叫得嗓子都哑了。仙女抱着熟睡未醒的厄休拉来到这村子，轻轻把她放在马克家的门槛上，亲了亲她的脸颊，又一口气把门吹开，趁人还没出来看清是谁，就隐去了身影。
 
 ===Original===
-“I shall never be able to please you, Lamorna,” said Erick, sighing, as he looked away. “Are you determined always to be unkind to me?”
+The fisherman and his wife were sitting quietly within. She was making the children clothes, and he was mending his net, when without any noise the door opened and the cold night air blew in.
 
 ===Chinese===
-“我永远也讨不了你的欢心了，拉莫娜，”埃里克叹着气说，把目光挪开，“你是打定了主意，要一直这样狠心待我吗？”
+渔夫和妻子正安安静静坐在屋里。她在给孩子们缝衣裳，他在补鱼网，忽听得门悄没声儿地开了，夜里的寒气灌了进来。
 
 ===Original===
-“Oh, don’t talk so, Erick,” cried Lamorna. “How you tease me!”
+“Wife,” said the fisherman, “just see who’s at the door.”
 
 ===Chinese===
-“哦，别这么说，埃里克，”拉莫娜喊道，“你多会折磨人哪！”
+“孩子他妈，”渔夫说，“去看看门口是谁。”
 
 ===Original===
-“Do I tease you?” said Erick, very gravely. “I won’t do so any more;” and he got up and kissed her forehead, and went away without saying another word.
+The wife got up and went to the door, and there lay Ursula, still sleeping soundly, in her little white nightdress.
 
 ===Chinese===
-“我折磨你？”埃里克正色说，“那我再也不了。”他起身吻了吻她的额头，一句话没再说，走了。
+妻子起身走到门口，只见厄休拉躺在那儿，穿着小小的白睡裙，还睡得正香。
 
 ===Original===
-When Lamorna was left alone, she jumped up and ran to the looking-glass, in her usual way; but when she looked in it she stood still, staring in surprise, for she saw nothing!
+The woman gave a little scream at sight of the child, and called to her husband.
 
 ===Chinese===
-屋里只剩拉莫娜一人，她照老习惯，一骨碌爬起来跑到镜子跟前；可她往镜里一照，竟愣在那里，惊得直瞪眼——她什么也照不见！
+那女人一见这孩子，轻轻尖叫了一声，忙喊她丈夫。
 
 ===Original===
-“There must be something wrong with the light,” she said, and she moved the candles; but when she turned again to the glass it was just the same. She saw the reflection of the room—only her own image was wanting.
+“Husband, see, here’s a little girl!” and so saying she lifted her in her arms, and carried her into the cottage. When she was brought into the warmth and light, Ursula awoke, and sitting up, stared about her in fright. She did not cry, as another child might have done, but she trembled very much, and was almost too frightened to speak.
 
 ===Chinese===
-“一定是灯光不对。”她说着，把蜡烛挪了挪；再回头照镜子，还是老样子。屋里样样都照得见——单单少了她自己的影子。
+“当家的，快瞧，有个小姑娘！”说着她把她抱起来，抱进屋里。一到暖和亮堂的屋里，厄休拉就醒了，坐起身，惊慌地四下张望。她没有像别的孩子那样哭，只是抖得厉害，吓得几乎说不出话来。
 
 ===Original===
-“I declare it makes one feel quite uncomfortable,” she said. “I must be ill. I’ll go to bed at once; tomorrow, doubtless, I shall wake up quite well.” So she went to bed.
+Oddly enough, she had forgotten all about her strange flight through the air, and could remember nothing to tell the fisherman and his wife, but that she was the Princess Ursula; and, on hearing this, the good man and woman thought the poor little girl must be a trifle mad. However, when they examined her little nightdress, made of white fine linen and embroidery, with a crown worked in one corner, they agreed that she must belong to very grand people. They said it would be cruel to send the poor little thing away on such a cold night, and they must of course keep her till she was claimed. So the woman gave her some warm bread-and-milk, and put her to bed with their own little girl.
 
 ===Chinese===
-“说真的，这叫人心里发毛，”她说，“我准是病了。我这就睡觉；明天一觉醒来，保准什么事都没有。”她便上床睡了。
+奇怪的是，她把那趟空中奇异的飞行忘了个干净，除了自己是厄休拉公主之外，什么也说不出来给渔夫夫妇听。两口子一听，心想这可怜的小姑娘只怕脑筋有点毛病。可他们细看她那件小睡裙——上好的白亚麻布，绣着花，一角还绣着一顶王冠——便认定她必是大富大贵人家的孩子。他们说，这么冷的天把可怜的小东西赶出门去，未免太狠心了，自然得留下她，等她家里人来认领。于是女人给她吃了些热乎的牛奶泡面包，安排她同自家的小女儿一起睡了。
 
 ===Original===
-Next morning she sprang up when the first rays of the sun shone in at the window, and ran at once to her looking-glass. But it was just the same as the previous evening. No likeness of herself could she see. At last she began to cry outright.
+In the morning, when the court ladies came to wake Princess Ursula, they found her sleeping as usual in her little bed, and little did they think it was not she, but a toy Princess placed there in her stead. Indeed the ladies were much pleased; for when they said, “It is time for your Royal Highness to arise,” she only answered, “Certainly,” and let herself be dressed without another word. And as the time passed, and she was never naughty, and scarcely ever spoke, all said she was vastly improved, and she grew to be a great favourite.
 
 ===Chinese===
-第二天一早，头一线太阳照进窗子，她一跃而起，立刻奔到镜子跟前。可镜子同头天晚上一模一样，她怎么也照不见自己的模样。终于，她放声大哭起来。
+早晨，宫廷女官们来唤醒厄休拉公主，见她同往常一样睡在小床上，万万想不到那已不是她，而是一个顶替她的玩具公主。女官们实在欢喜：她们说“殿下该起身了”，她只答一声“当然”，便一言不发任人穿戴。日子久了，她从不出岔子，几乎从不说话，人人夸她大有长进，她成了众人的心头宠。
 
 ===Original===
-“I never heard of such an absurd thing!” she sobbed. “Not to be able to see one’s own face in the glass. Either I must be very ill, or else something must be wrong with the glasses. And I dare not tell anyone, for fear they should laugh or think I’m going mad. But I think I’ll go down and tell Erick about it. He won’t laugh at me, at any rate.”
+The ladies all said that the young Princess bid fair to have the most elegant manners in the country, and the King smiled and noticed her with pleasure.
 
 ===Chinese===
-“我从来没听说过这么荒唐的事！”她抽抽搭搭地哭道，“自己的脸，镜子里竟照不见！要么我病得不轻，要么这些镜子出了毛病。可我又不敢告诉人，怕人家笑话，还当我疯了。不过我想，我还是下楼去，把这事告诉埃里克吧。无论如何，他是不会笑话我的。”
+女官们都说，小公主将来必是全国举止最优雅的人，国王也面带笑容，欢喜地留意她。
 
 ===Original===
-So she dressed as quickly as she could; but when she had to do her hair without seeing it she cried again till her eyes were red. She would not look in a glass all day, but when the evening came she went down the village to the cottage where Erick lived. She tapped at the door, and it was opened by Erick’s mother, who stood behind it with a pale face and red eyes.
+In the meantime, in the fisherman’s cottage far away, the real Ursula grew tall and straight as an alder, and merry and lighthearted as a bird.
 
 ===Chinese===
-于是她急急忙忙穿好衣裳；可摸着黑梳头，看不见，又哭了一场，哭得眼睛通红。一整天她没照一回镜子；到了晚上，她往村子那头去，到埃里克住的小屋。她敲敲门，开门的是埃里克的母亲，只见她躲在门后，脸色苍白，眼睛红红的。
+这时候，在远方渔夫的小屋里，真正的厄休拉出落得像赤杨一样挺拔，像小鸟一样快活无忧。
 
 ===Original===
-“Can I speak to Erick?” asked Lamorna.
+No one came to claim her, so the good fisherman and his wife kept her and brought her up among their own little ones. She played with them on the beach, and learned her lessons with them at school, and her old life had become like a dream she barely remembered.
 
 ===Chinese===
-“我能同埃里克说句话吗？”拉莫娜问。
+没有人来认领她，好心的渔夫夫妇便留下她，同自己的孩子们一起抚养。她同他们在海滩上玩耍，同他们一起上学念书，从前的生活渐渐像一场梦，她几乎记不得了。
 
 ===Original===
-“You cannot speak to him, for he is not here,” said his mother, coldly. “And it is all your doing. He was so grieved by the unkind things you said to him last night that he could not bear to stay here any longer, so he is gone to enlist for a soldier, and go to the war;” and his mother began to cry afresh. Lamorna stared in surprise.
+But sometimes the mother would take out the little embroidered nightgown and show it to her, and wonder whence she came, and to whom she belonged.
 
 ===Chinese===
-“你同他说不上话了，他不在家，”他母亲冷冷地说，“这都怪你。昨晚你说的那些狠心话，伤得他再也待不下去，他投军打仗去了。”说着他母亲又哭起来。拉莫娜怔住了。
+只是有时候，渔夫的妻子会取出那件绣花小睡裙给她看，心里疑惑她究竟从哪里来，是谁家的孩子。
 
 ===Original===
-“Why, how could it be my doing?” she said. “If Erick was so silly as to mind what I said, I can’t help that,” and she turned away in a huff. “But he needn’t have gone away just now,” she added, beginning to whimper, “for I wanted to speak to him.”
+“I don’t care who I belong to,” said Ursula; “they won’t come and take me from you, and that’s all I care about.” So she grew tall and fair, and as she grew, the toy Princess, in her place at the court, grew too, and always was just like her, only that whereas Ursula’s face was sunburnt and her cheeks red, the face of the toy Princess was pale, with only a very slight tint in her cheeks.
 
 ===Chinese===
-“咦，怎么会怪我？”她说，“埃里克要是傻到把我那些话当了真，那我也没法子。”她气呼呼地转过身去。“可他也犯不着偏偏这会儿走，”她又呜呜咽咽地补了一句，“我还有话要同他说呢。”
+“我不管我是谁家的，”厄休拉说，“反正他们不会来把我从你们身边带走，我只管这个。”就这样，她越长越高，越长越漂亮。她长，宫里顶替她的那个玩具公主也跟着长，模样总是同她一模一样，只是厄休拉的脸晒得黑红的，两颊红扑扑，玩具公主的脸却白净净的，两颊只隐隐透出一点血色。
 
 ===Original===
-“Then you should not have been so cruel to him,” said his mother; and she looked closely at Lamorna, to see if she showed signs of repentance.
+Years passed, and Ursula at the cottage was a tall young woman, and Ursula at the court was thought to be the most beautiful there, and everyone admired her manners, though she never said anything but “If you please,” “No, thank you,” “Certainly,” and “Just so.”
 
 ===Chinese===
-“那你先前就不该那样狠心待他。”他母亲说着，把拉莫娜细细端详，看她有没有一点悔意。
+一年年过去，小屋里的厄休拉长成了亭亭玉立的少女；宫里的厄休拉也被公认为宫中第一美人，人人称道她的举止，尽管她除了“劳驾”“不，谢谢”“当然”和“正是如此”，从来不曾说别的。
 
 ===Original===
-“Why are you looking at me?” cried Lamorna. “Have I done my hair badly, or do I look amiss?” for she felt frightened as she could not see herself, lest her looks might have changed.
+The King was now an old man, and the fisherman Mark and his wife were grey-headed. Most of their fishing was now done by their eldest son, Oliver, who was their great pride. Ursula waited on them, and cleaned the house, and did the needlework, and was so useful that they could not have done without her. The fairy Taboret had come to the cottage from time to time, unseen by anyone, to see Ursula, and always finding her healthy and merry, was pleased to think of how she had saved her from a dreadful life. But one evening when she paid them a visit, not having been there for some time, she saw something which made her pause and consider. Oliver and Ursula were standing together watching the waves, and Taboret stopped to hear what they said﻿—
 
 ===Chinese===
-“您盯着我看什么？”拉莫娜喊道，“是我头发梳坏了，还是我脸色不对？”——她照不见自己，心里直发慌，生怕模样已经变了。
+国王已经老了，渔夫马克和妻子也白了头。打鱼的事多半交给了大儿子奥利弗，他是老两口的骄傲。厄休拉伺候二老，收拾屋子，做针线活，处处得力，老两口离了她简直不行。仙女塔博蕾时不时隐身到小屋来看厄休拉，每回见她健康快活，想到自己把她从一种可怕的生活里救了出来，心里很是欣慰。可是有天傍晚，她隔了好些日子再来，却看见了叫她驻足沉思的一幕：奥利弗和厄休拉并肩站着看海浪，塔博蕾停下来听他们说些什么——
 
 ===Original===
-“You are a vain, heartless girl, Lamorna,” cried the woman, angrily. “I only looked at you to see if you were sorry that Erick had gone, and you are thinking all the time of your own looks, forsooth!” and she slammed the door in her face.
+“When we are married,” said Oliver, softly, “we will live in that little cottage yonder, so that we can come and see them every day. But that will not be till little Bell is old enough to take your place, for how would my mother do without you?”
 
 ===Chinese===
-“你是个虚荣、没心肝的姑娘，拉莫娜，”妇人怒冲冲地喊道，“我瞧你，不过是想看你是不是为埃里克走了难过；你倒好，一心想的还是你那张脸！”说罢砰的一声，当着她的面把门关上了。
+“等我们成了亲，”奥利弗柔声说，“就住到那边那座小屋里去，好天天回来看望他们。不过那得等小贝尔长大了能接替你才行，要不然，我娘离了你可怎么过呢？”
 
 ===Original===
-Lamorna turned back and went home. She tried to laugh when she told her father that Erick had gone to the war; but in reality she felt far more inclined to cry.
+“And we had better not tell them,” said Ursula, “that we mean to marry, or else the thought that they are preventing us will make them unhappy.”
 
 ===Chinese===
-拉莫娜转身回家去了。她告诉父亲埃里克打仗去了，还强装出笑来；其实她心里想的，倒不如说是哭。
+“咱们还是先别告诉他们我们要成亲的事，”厄休拉说，“不然他们想着是自己拦着咱们，心里会难过的。”
 
 ===Original===
-“I should not have minded telling Erick,” she thought, “but I should not dare to say anything to anyone else, lest they should think me mad.”
+When Taboret heard this she became grave, and pondered for a long time. At last she flew back to the court to see how things were going on there. She found the King in the middle of a state council. On seeing this, she at once made herself visible, when the King begged her to be seated near him, as he was always glad of her help and advice.
 
 ===Chinese===
-“这事告诉埃里克倒不打紧，”她想，“可换成别人，我说什么也不敢开口，怕人家当我疯了。”
+塔博蕾听了，神色郑重起来，思量了许久。最后她飞回宫去，看看那边情形如何。她见国王正开枢密会议，便立刻现了身形。国王忙请她坐到自己身边，因为她的鼎力相助和金玉良言，是他一向求之不得的。
 
 ===Original===
-As the time passed away, and she had new dresses and could not see herself in them, she cried afresh.
+“You find us,” said his Majesty, “just about to resign our sceptre into younger and more vigorous hands; in fact, we think we are growing too old to reign, and mean to abdicate in favour of our dear daughter, who will reign in our stead.”
 
 ===Chinese===
-日子过去，她添了新衣裳，却照不见自己穿上它们的模样，又哭了一场。
+“您来得正巧，”陛下说，“我们正要把权杖交到更年轻、更有活力的手里。不瞒您说，我们自觉年老，不堪再执掌王位，打算逊位给我们的爱女，让她代我们统治。”
 
 ===Original===
-“I don’t know what I shall do,” she sobbed, as she stood in front of a looking-glass in a fine new dress that she had never worn before, and yet could not see herself in it. “I believe I shall go out of my mind. And I daresay I am growing frightfully ugly without knowing it.” And she began to fret, and lie awake at night, and grow quite pale and thin.
+“Before you do any such thing,” said Taboret, “just let me have a little private conversation with you;” and she led the King into a corner, much to his surprise and alarm.
 
 ===Chinese===
-“我不知道自己可怎么办，”她站在镜子前呜呜咽咽地说——身上穿着一件从没上过身的新裙子，镜子里却照不见自己。“我看我要疯了。没准儿我已经丑得吓人，自己还不知道呢。”她开始焦心，夜里睡不着觉，人也变得又黄又瘦。
+“您且慢这么办，”塔博蕾说，“先让我同您私下说几句话。”说着便把国王领到一个角落里，弄得他又惊又怕。
 
 ===Original===
-“What is the matter with you. Lamorna?” said one of the neighbours. “You’re growing quite thin. You mustn’t get to look like that at your age, or you’ll lose all your good looks;” and Lamorna shivered with fear as she listened. And again, another woman said to her, “Lamorna, you’ve not done your hair well today. You must not grow untidy, or you’ll never look pretty;” and Lamorna, who knew that her hair was not so well done because she could not see it, ran away to hide her tears.
+In about half an hour he returned to the council, looking very white, and with a dreadful expression on his face, whilst he held a handkerchief to his eyes.
 
 ===Chinese===
-“你是怎么了，拉莫娜？”一位邻居说，“你瘦多啦。年纪轻轻的可不能熬成这副模样，不然你那张俊脸可就全毁了。”拉莫娜听着，吓得直打颤。后来又有一位妇人对她说：“拉莫娜，你今天头发梳得不好。可不能邋遢下去，不然你再也俊不起来啦。”拉莫娜知道头发正是由于照不见才没梳好，便跑开去，偷偷藏起眼泪。
+约莫半个钟头后，他回到议席上，脸色惨白，神情可怕，一方手帕掩着眼睛。
 
 ===Original===
-So a year passed, and nothing had been heard of Erick.
+“My lords,” he faltered, “pray pardon our apparently extraordinary behaviour. We have just received a dreadful blow; we hear on authority, which we cannot doubt, that our dear, dear daughter”﻿—here sobs choked his voice, and he was almost unable to proceed﻿—“is﻿—is﻿—in fact, not our daughter at all, and only a *sham*.” Here the King sank back in his chair, overpowered with grief, and the fairy Taboret, stepping to the front, told the courtiers the whole story; how she had stolen the real Princess, because she feared they were spoiling her, and how she had placed a toy Princess in her place. The courtiers looked from one to another in surprise, but it was evident they did not believe her.
 
 ===Chinese===
-就这样过了一年，埃里克音信全无。
+“列位爱卿，”他哆哆嗦嗦地说，“恕我们这般失态。我们刚遭了一个可怕的打击：据确凿无疑的消息，我们亲爱的、亲爱的女儿”——说到这里，呜咽噎住了他的喉咙，他几乎说不下去——“她——她——其实根本不是我们的女儿，只是个*冒牌货*。”国王说完，悲伤得瘫倒在椅子里。仙女塔博蕾走上前来，把事情原原本本告诉了廷臣们：她怎样偷走了真公主，因为怕他们把她娇惯坏了；又怎样放了一个玩具公主顶替她。廷臣们面面相觑，满脸惊愕，可他们分明不信她的话。
 
 ===Original===
-Lamorna had plenty of other lovers, but as she grew cross and bad-tempered, and her enticing looks began to leave her, her lovers left her too.
+“The Princess is a truly charming young lady,” said the Prime Minister.
 
 ===Chinese===
-拉莫娜的追求者原本不少，可她脾气越来越坏，那副招人的模样也渐渐离她而去，追求者们也就都散了。
+“公主是位真正惹人喜爱的少女。”首相说。
 
 ===Original===
-Every year there was a great fair held in the village, to which Lamorna had always gone, dressed in her best, and looking her prettiest; so when the time came round for the fair again, she determined to go, and to dress herself as smartly as possible, that no one might say she was less pretty than formerly. So she chose the prettiest dress she could find, and trimmed it with cherry-coloured ribbons, and then she took out her hat, and looked at it, and thought it was too plain.
+“Has your Majesty any reason to complain of her Royal Highness’s conduct?” asked the old Chancellor.
 
 ===Chinese===
-每年村里都要办一个大集市，拉莫娜从前年年都去，穿上最好的衣裳，打扮得漂漂亮亮。又到了赶集的日子，她打定主意还是要去，还要尽量打扮得花枝招展，好叫人说不出她比从前逊色半分。她挑了能寻见的最好看的一条裙子，缀上樱桃色的缎带，又取出帽子来端详，只嫌太素净。
+“陛下可曾有什么缘由，要怪罪殿下的行止吗？”老宰相问。
 
 ===Original===
-“If I could get a new feather for it,” she said, “or some flowers, it would be much better. I’ll go out and see what I can find.”
+“None whatever,” sobbed the King; “she was ever an excellent daughter.”
 
 ===Chinese===
-“要是能给它插根新羽毛，”她说，“或者添几朵花，就好多了。我出去看看，能寻点什么来。”
+“从来没有，”国王呜咽道，“她从来是个孝顺的好女儿。”
 
 ===Original===
-She went to the village and looked at all the shop windows, and saw nothing that would suit her; so then she turned into the fields, thinking she would pick some flowers to make a wreath instead.
+“Then I don’t see,” said the Chancellor, “what reason your Majesty can have for paying any attention to what this﻿—this person says.”
 
 ===Chinese===
-她到村里逛遍了所有的橱窗，没一样中意的，便拐进田野里，想着不如摘些野花，编个花环也好。
+“那么恕老臣直言，”宰相说，“陛下还有什么理由，要把这——这位的话当回事呢？”
 
 ===Original===
-She looked in all the banks and hedges, but all the flowers she saw she thought too plain, and she threw them away as soon as she had gathered them.
+“If you don’t believe me, you old idiots,” cried Taboret, “call the Princess here, and I’ll soon prove my words.”
 
 ===Chinese===
-她寻遍了田埂和树篱，可见到的花她都嫌太素净，摘到手，转身就扔了。
+“你们这些老糊涂，要是不信我，”塔博蕾喊道，“就把公主叫来，我立刻证明给你们看。”
 
 ===Original===
-“If I can’t find anything prettier than these,” she said, “I will not go to the fair at all,” and she began to be cross.
+“By all means,” cried they.
 
 ===Chinese===
-“要是找不见比这些更好看的，”她说，“我干脆就不去赶集了。”她开始恼起来。
+“那再好不过。”他们齐声喊道。
 
 ===Original===
-At last she came to a large old tree, and on one of its lowest boughs was seated the loveliest bird she had ever seen in her life. Its body was bright blue, but its wings were striped gold and green, and it shone as if it had been set with jewels.
+So the King commanded that her Royal Highness should be summoned.
 
 ===Chinese===
-终于，她来到一棵高大的老树前，只见最低的一根枝上，栖着她生平见过的最可爱的一只鸟。鸟身是亮蓝的，翅膀却是金色和绿色相间的条纹，浑身闪闪发亮，像镶满了宝石。
+于是国王下旨，宣公主上殿。
 
 ===Original===
-“Oh, what a beauty!” thought Lamorna; “if I could but get some of its feathers for my hat, how happy I should be!” and she looked at the bird longingly. Presently she took up a large stone, and going softly under the tree, threw it up at the bird, but the stone fell on the other side and missed the bird, who sat quite still and did not stir.
+In a few minutes she came, attended by her ladies. She said nothing, but then she never did speak till she was spoken to. So she entered, and stood in the middle of the room silently.
 
 ===Chinese===
-“哦，多漂亮啊！”拉莫娜心想，“要是能弄到它几根羽毛插帽子上，我该多高兴！”她眼巴巴地望着那鸟。不一会儿，她拾起一块大石头，蹑手蹑脚绕到树下，朝鸟掷上去；石头落在另一头，没打中，那鸟一动也不动。
+不多时她来了，身后跟着女官们。她一言不发——本来她也从不先开口，总要等人先对她说话。她走进来，默默站在大殿中央。
 
 ===Original===
-“You silly creature!” said Lamorna, “if you sit so still, I shall easily be able to catch you.” So she ran to the back of the tree and climbed up it on to the lowest bough, and bending across tried to seize the bird. But the bird fluttered in her grasp, and she lost her balance and fell from the bough on her face. Underneath the tree was a little heap of sharp stones, on to which Lamorna fell, and her face was cut right across, and the blood gushed out. At first she lost her senses with the fall, but she soon recovered herself and started up and ran home crying. Of course she could not see the cut, but she felt the blood flowing down, and she washed and bandaged it as best she could. But when her father came in he stared at her in surprise.
+“We have desired that your presence be requested,” the King was beginning, but Taboret without any ceremony advanced towards her, and struck her lightly on the head with her wand. In a moment the head rolled on the floor, leaving the body standing motionless as before, and showing that it was but an empty shell. “Just so,” said the head, as it rolled towards the King, and he and the courtiers nearly swooned with fear.
 
 ===Chinese===
-“你这傻东西！”拉莫娜说，“你坐着不动，我还不容易抓吗？”她便跑到树后，攀着树爬上去，上了最低的那根枝，探过身去捉那鸟。可鸟在她手里扑腾，她一个没站稳，脸朝下从枝上摔了下去。树底下正好堆着一小堆尖石头，拉莫娜恰恰摔在石堆上，脸上划开一道大口子，血涌了出来。她当场摔得不省人事，好在不久便缓过来，爬起身，哭着跑回家去。伤口她自己自然看不见，只觉得血往下淌，她尽力洗了洗，包扎上。可父亲一进门，就吃惊地直盯着她。
+“我们方才命人请殿下前来——”国王刚开口，塔博蕾却毫不客气地抢上前去，用魔杖在她头上轻轻一敲。那颗头颅登时滚落在地，身子却仍旧一动不动站在原处，分明只是一具空壳。“正是如此。”那头颅一边朝国王滚过去一边说。国王和廷臣们吓得差点晕过去。
 
 ===Original===
-“Why, girl,” he cried, “what have you done to yourself?”
+When they were a little recovered, the King spoke again. “The fairy tells me,” he said, “that there is somewhere a real Princess whom she wishes us to adopt as our daughter. And in the meantime let her Royal Highness be carefully placed in a cupboard, and a general mourning be proclaimed for this dire event.”
 
 ===Chinese===
-“哎呀，丫头，”他喊道，“你把自己弄成什么样了？”
+等他们稍稍定下神来，国王又开口了。“仙女告诉我，”他说，“说世上还有一位真公主，她希望我们收为女儿。眼下，且请把殿下小心安放到橱柜里去，并为这一惨事下令举国服丧。”
 
 ===Original===
-“I have fallen down and cut my face,” said Lamorna shortly.
+So saying he glanced tenderly at the body and head, and turned weeping away.
 
 ===Chinese===
-“摔了一跤，划破了脸。”拉莫娜没好气地说。
+说着，他深情地望了一眼那身躯和头颅，掩面哭着转过身去。
 
 ===Original===
-“Cut your face—that you have, and a bad cut too. But what made you put on the plaster like that—half on and half off? I’ll go out and ask some of the women to come in and do it for you, if you can’t manage it better than that for yourself.”
+So it was settled that Taboret was to fetch Princess Ursula, and the King and council were to be assembled to meet her.
 
 ===Chinese===
-“划破了脸——可不是，还划得不轻。可你怎么把膏药贴成那样——一半贴着，一半翘着？你要是连自己都伺候不好，我出去请几位大娘来，替你贴吧。”
+事情就这样定了：由塔博蕾去接厄休拉公主回来，国王和枢密大臣齐集一堂迎候她。
 
 ===Original===
-So Lamorna’s face was bandaged, and of course she could not go to the fair. All thought it a very bad cut, and that it would most likely leave a scar for life. She had to lie in bed for many days, and she felt very sick and ill. But while she was thus lying alone she thought of a great many things which had never entered her head before; and most of all of Erick. She remembered how she had repaid his love with scorn, and she thought of how vain she had been of her beauty; and now it would all be gone, if ever he saw her again.
+That evening the fairy flew to Mark’s cottage, and told them the whole truth about Ursula, and that they must part from her.
 
 ===Chinese===
-于是拉莫娜的脸包上了绷带，集市自然去不成了。大家都说这口子伤得不轻，多半要留一辈子的疤。她一躺躺了许多天，浑身又难受又虚弱。可就在这样独自躺着的时候，她想起许许多多从前从没进过脑子的事，想得最多的，是埃里克。她想起自己是怎样用轻蔑回报他的爱，想起自己曾怎样为这张脸虚荣；如今，万一他再见到她，这一切都要没了。
+当天晚上，仙女飞到马克家，把厄休拉的真情实况说了，又说他们必须同她分别了。
 
 ===Original===
-“And if it had not been for my vanity,” she sighed to herself, “I need not have been hurt at all. It was only that which made me want the bird’s wing. Ah, what a little thing beauty is to be so vain of!”
+Loud were their lamentations, and great their grief, when they heard she must leave them. Poor Ursula herself sobbed bitterly.
 
 ===Chinese===
-“要不是我这虚荣心，”她暗自叹道，“我根本不会受这个伤。就是为了它，我才非要那鸟的翅膀不可。唉，一张脸算得了什么，也值得那样虚荣！”
+听说她必须离开，一家人哭声震天，悲恸万分。可怜的厄休拉自己也哭得死去活来。
 
 ===Original===
-When her face was healed she strolled to the water’s edge, and stood looking down at it. All the neighbours had been very kind to her during her illness, and no one said anything to her about the mark on her face, but she knew well that her beauty was gone forever.
+“Never mind,” she cried after a time, “if I am really a great Princess, I will have you all to live with me. I am sure the King, my father, will wish it, when he hears how good you have all been to me.”
 
 ===Chinese===
-脸上的伤好了，她信步走到水边，站在那里低头望着水。她养病期间，邻居们都待她很好，脸上那道印子谁也没同她提起，可她自己清楚，她的美貌是一去不返了。
+“别难过，”过了一会儿她喊道，“要是我真是位尊贵的公主，我就接你们全家都来同我一起住。我父王听说了你们大家待我的好处，一定乐意的。”
 
 ===Original===
-“If Erick would only come back,” she said as she stood looking at the water, “I should not now be always thinking about my looks, as he talked to me; I would think of him instead.”
+On the appointed day, Taboret came for Ursula in a grand coach and four, and drove her away to the court. It was a long, long drive; and she stopped on the way and had the Princess dressed in a splendid white silk dress trimmed with gold, and put pearls round her neck and in her hair, that she might appear properly at court.
 
 ===Chinese===
-“埃里克要是能回来就好了，”她站在水边说，“他若是在身边同我说话，我就不会像现在这样，老想着自己的模样了；我会想着他。”
+到了约定的日子，塔博蕾乘一辆华丽的四驾马车来接厄休拉，载着她往王宫去。车走了很久很久；半路上她停下车，让公主换上一身缀着金饰的华贵白绸裙，又在她颈间和发间戴上珍珠，好让她体体面面地出现在宫廷里。
 
 ===Original===
-When the water elves heard her words, they flew to the wise old elf, and said—
+The King and all the council were assembled with great pomp, to greet their new Princess, and all looked grave and anxious. At last the door opened, and Taboret appeared, leading the young girl by the hand.
 
 ===Chinese===
-水精灵们听见了这些话，急忙飞到睿智的老精灵跟前，说——
+国王和全体枢密大臣盛装列队，齐集迎接他们的新公主，个个神情肃穆而焦虑。终于门开了，塔博蕾牵着少女的手走了进来。
 
 ===Original===
-“See how hardly she has been punished. She is quite cured of her vanity. Let us cut the ropes of sand, and let her image free.”
+“That is your father!” said she to Ursula, pointing to the King; and on this, Ursula, needing no other bidding, ran at once to him, and putting her arms round his neck, gave him a sounding kiss.
 
 ===Chinese===
-“瞧，她受的罚够重了。她的虚荣全治好了。咱们剪断沙绳，放她的影子自由吧。”
+“那是你的父亲！”她指着国王对厄休拉说。厄休拉也不用再多吩咐，立刻朝他跑过去，搂住他的脖子，响亮地亲了他一口。
 
 ===Original===
-But the old elf shook his head, and said—
+His Majesty almost swooned, and all the courtiers shut their eyes and shivered.
 
 ===Chinese===
-可老精灵摇了摇头，说——
+陛下险些晕过去，廷臣们个个闭眼发抖。
 
 ===Original===
-“Not just yet. Wait a little longer.”
+“This is really!” said one.
 
 ===Chinese===
-“还不到时候。再等等。”
+“这可真是的！”一位说。
 
 ===Original===
-As Lamorna stood gazing over the water, she did not know that someone came up behind her, but she heard her name called, and looking round she saw a soldier with only one arm standing by her. He was so altered and brown that she looked at him for some time before she saw that it was Erick. Then she gave a little cry, and holding out her hands called him by his name.
+“This is truly!” said another.
 
 ===Chinese===
-拉莫娜正伫立望着水面，不知道身后来了人；忽然听见有人喊她的名字，回头一看，一个只剩一条胳膊的士兵站在她身旁。他变得那样厉害，晒得那样黑，她端详了好一会儿，才认出是埃里克。她轻轻叫了一声，伸出一双手，喊出了他的名字。
+“这可实在是的！”另一位说。
 
 ===Original===
-“Did you really know me again, dear Lamorna?” he said, coming up to her. “I thought you would quite have forgotten me by now. And see how changed I am—I have only one arm.”
+“What have I done?” cried Ursula, looking from one to another, and seeing that something was wrong, but not knowing what. “Have I kissed the wrong person?” On hearing which everyone groaned.
 
 ===Chinese===
-“你真的又认出我了，亲爱的拉莫娜？”他走上前来，说，“我还以为你早把我忘得干干净净了呢。瞧我变成什么样了——我只有一条胳膊了。”
+“我做错了什么？”厄休拉喊道，看看这个又看看那个，觉得有点不对，又不知道错在哪里。“难道我亲错了人？”此言一出，众人无不哀叹。
 
 ===Original===
-Then Lamorna turned her face, and showed him the scar. “I am more changed than you, Erick,” she said; “see here.” But she thought, “Now he will cease to love me, when he sees how ugly I am grown,” and she felt inclined to cry.
+“Come now,” cried Taboret, “if you don’t like her, I shall take her away to those who do. I’ll give you a week, and then I’ll come back and see how you’re treating her. She’s a great deal too good for any of you.” So saying she flew away: on her wand, leaving Ursula to get on with her new friends as best she might. But Ursula could not get on with them at all, as she soon began to see.
 
 ===Chinese===
-拉莫娜便转过脸，把那道疤指给他看。“我变得比你厉害，埃里克，”她说，“你瞧。”心里却想：“他见我变得这么丑，就不会再爱我了。”她直想哭。
+“好了，”塔博蕾喊道，“你们不喜欢她，我就带她走，去找喜欢她的人。给你们一个礼拜，到时候我回来看你们怎么待她。她呀，比你们哪一个都好出百倍。”说完她跨上魔杖飞走了，留下厄休拉同这些新朋友尽力相处。可厄休拉很快就发现，她同他们根本处不来。
 
 ===Original===
-But Erick said nothing about her face. Only he asked her if she were glad he was come back.
+If she spoke or moved they looked shocked, and at last she was so frightened and troubled by them that she burst into tears, at which they were more shocked still.
 
 ===Chinese===
-埃里克却对她脸上的事只字不提，只问她，他回来了，她高兴不高兴。
+她一开口、一动弹，他们就露出惊骇的神色；到后来，她被他们吓得心烦意乱，忍不住放声大哭，他们见了就更加惊骇了。
 
 ===Original===
-“I am very, very glad,” she said. “Ah, how I missed you after you were gone!”
+“This is indeed a change after our sweet Princess,” said one lady to another.
 
 ===Chinese===
-“我高兴，高兴极了，”她说，“啊，你走了以后，我多想你呀！”
+“比起我们那位可人疼的公主来，这可真是天壤之别啊。”一位女官对另一位说。
 
 ===Original===
-“Is that really true, Lamorna?” said Erick. “And all the time I was away I thought of no one but you; and now I should not dare: to ask you to be the wife of a poor broken-down fellow like me.”
+“Yes, indeed,” was the answer, “when one remembers how even after her head was struck off she behaved so beautifully, and only said, ‘Just so.’ ”
 
 ===Chinese===
-“那是真的吗，拉莫娜？”埃里克说，“我离开的这些日子，心里想的只有你一个人；可如今，我竟不敢开口，请你嫁给像我这样一个残废的穷汉了。”
+“可不是嘛，”对方答道，“想想看，就连头被敲下来之后，她的仪态还是那样端庄，只说了一声‘正是如此’。”
 
 ===Original===
-“But if you will have me, Erick,” said Lamorna, “I will be your wife and love you dearly;” and they kissed each other, and settled that they would be married as soon as they could. And then they went home to tell Erick’s mother, and were as happy as they could be.
+And all the ladies disliked poor Ursula, and soon showed her their dislike. Before the end of the week, when Taboret was to return, she had grown quite thin and pale, and seemed afraid of speaking above a whisper.
 
 ===Chinese===
-“可只要你要我，埃里克，”拉莫娜说，“我就做你的妻子，真心实意地爱你。”两人亲吻了，说定尽快成婚。随后他们回家，把这事告诉埃里克的母亲，快活得什么似的。
+女官们个个讨厌可怜的厄休拉，不多久便把厌烦摆在了脸上。还没到一个礼拜，也就是塔博蕾快回来的时候，她已经变得又瘦又白，说起话来连比耳语高一点的声气都不敢了。
 
 ===Original===
-So they were married, and on the evening afterwards Lamorna asked Erick to go down with her to the rocks on which they had sat the evening before he went away. It was a beautiful moonlight night, and the sea was smooth as glass.
+“Why, what is wrong?” cried Taboret, when she returned and saw how much poor Ursula had changed. “Don’t you like being here? Aren’t they kind to you?”
 
 ===Chinese===
-于是他们成了婚。婚后头一个晚上，拉莫娜请埃里克同她一起，到那些礁石上去——他出走前那晚，两人坐过的正是那礁石。那是一个美丽的月夜，海面平得像玻璃。
+“哎呀，这是怎么了？”塔博蕾回来看见可怜的厄休拉变成这副样子，叫了起来，“你不喜欢住在这儿？他们待你不好吗？”
 
 ===Original===
-“It was on just such a night as this that we last sat here,” said Erick; “but how different you were then! Do you remember how unkind you were to me that night?”
+“Take me back, dear Taboret,” cried Ursula, weeping. “Take me back to Oliver, and Philip, and Bell. As for these people, I hate them.”
 
 ===Chinese===
-“咱们上一回坐在这儿，正是这样一个夜晚，”埃里克说，“可你那时同现在多不一样！你还记得那晚，你待我多狠心吗？”
+“带我回去吧，亲爱的塔博蕾，”厄休拉哭着喊道，“带我回奥利弗、菲利普和贝尔那儿去。至于这些人，我恨他们。”
 
 ===Original===
-“Yes, Erick, indeed I do,” said she. “But my looks were different then as well. I don’t mind about them for myself, but I wish I had not lost my pretty face, as you used to admire it.”
+And she wept again.
 
 ===Chinese===
-“记得，埃里克，我真记得，”她说，“不过那时我的模样，也同现在不一样。倒不是我自己心疼它，只可惜我丢了那张俊脸——你从前是那样喜欢它。”
+说着她又哭了。
 
 ===Original===
-When the water elves heard these words, the old elf said—
+Taboret only smiled and patted her head, and then went into the King and courtiers.
 
 ===Chinese===
-水精灵们听了这些话，老精灵说——
+塔博蕾只是笑笑，拍拍她的头，随后便到国王和廷臣们那里去了。
 
 ===Original===
-“Now is the time!” and they all hastened to the reflection and cut the sand ropes, and with a mighty crash it rose straight through the water to the surface, exactly beneath Lamorna’s gaze.
+“Now, how is it,” she cried, “I find the Princess Ursula in tears? and I am sure you are making her unhappy. When you had that bit of wood-and-leather Princess, you could behave well enough to it, but now that you have a real flesh-and-blood woman, you none of you care for her.”
 
 ===Chinese===
-“正是时候！”他们急忙赶到那倒影跟前，剪断沙绳。只听哗啦一声巨响，它笔直穿过水，升上水面，恰恰停在拉莫娜俯望的下面。
+“喂，这是怎么回事，”她喊道，“我一来就见厄休拉公主在哭？不用问，是你们叫她受了委屈。先前你们有那个木头皮革做的公主，待它倒也够体面的；如今换了有血有肉的真人，你们倒一个个都不把她放在心上了。”
 
 ===Original===
-“Erick!” she cried with a start, “what’s the matter? Has anything happened to the moon?”
+“Our late dear daughter﻿—” began the King, when the fairy interrupted him.
 
 ===Chinese===
-“埃里克！”她一惊，喊道，“怎么了？月亮出什么事了？”
+“我们先前那位亲爱的女儿——”国王刚开口，仙女便打断了他。
 
 ===Original===
-“No, dear Lamorna, it is all right. Are you ill?” asked Erick anxiously.
+“I do believe,” she said, “that you would like to have the doll back again. Now I will give you your choice. Which will you have﻿—my Princess Ursula, the real one, or your Princess Ursula, the sham?”
 
 ===Chinese===
-“没有，亲爱的拉莫娜，什么事也没有。你不舒服吗？”埃里克焦急地问。
+“我算是看明白了，”她说，“你们是想把那布娃娃要回去。好，我让你们自己挑。你们要哪一个——我的厄休拉公主，真的，还是你们的厄休拉公主，假的？”
 
 ===Original===
-“I think I must have been ill for the last year, and now I am quite well again,” said Lamorna, as she looked at her own face in the water.
+The King sank back into his chair. “I am not equal to this,” he said: “summon the council, and let them settle it by vote.” So the council were summoned, and the fairy explained to them why they were wanted.
 
 ===Chinese===
-“我想，过去这一年我一定是病着，如今可全好了。”拉莫娜说着，望着水中自己的脸。
+国王颓然坐回椅子里。“这么大的事我裁夺不了，”他说，“召枢密会议来，叫他们投票定夺吧。”于是枢密大臣们被召了来，仙女向他们说明了缘由。
 
 ===Original===
-“How much my cheek is marked! But I don’t mind it if you don’t, dear Erick;” and Erick kissed the scar, and told her he loved her all the better for it.
+“Let both Princesses be fetched,” she said; and the toy Princess was brought in with great care from her cupboard, and her head stood on the table beside her, and the real Princess came in with her eyes still red from crying and her bosom heaving.
 
 ===Chinese===
-“我脸上这道疤多深啊！可只要你不嫌，我就不嫌，亲爱的埃里克。”埃里克吻了吻那道疤，告诉她，正是为它，他更爱她了。
+“把两位公主都请来吧。”她说。玩具公主被小心翼翼地从橱柜里捧了出来，头颅端端正正立在桌上她身旁；真公主走了进来，眼睛还哭得通红，胸脯一起一伏。
 
 ===Original===
-The water elves made a great festival when they heard this, and danced till morning.
+“I should think there could be no doubt which one would prefer,” said the Prime Minister to the Chancellor.
 
 ===Chinese===
-水精灵们听了这话，大摆喜庆，直跳到天亮。
+“我想，该选哪一个，总不至于有什么疑问吧。”首相对宰相说。
 
 ===Original===
-“Anyhow, that is one good thing we have done in the past year,” they said. “We have cured Vain Lamorna.”
+“I should think not either,” answered the Chancellor.
 
 ===Chinese===
-“不管怎么说，过去这一年，我们总算做成了一件好事，”他们说，“我们治好了虚荣的拉莫娜。”
+“我也想不出会有什么疑问。”宰相答道。
 
 ===Original===
-“Ah, a terrible thing is vanity!” said the Shawl-pin solemnly. “I have suffered from it. I myself make a point of pricking anyone who I think is getting too vain.”
+“Then vote,” said Taboret; and they all voted, and every vote was for the sham Ursula, and not one for the real one. Taboret only laughed.
 
 ===Chinese===
-“啊，虚荣是件可怕的东西！”披肩别针一本正经地说，“我就吃过它的亏。如今谁要是虚荣过了头，我是必定要扎他一下的。”
+“那就投票吧。”塔博蕾说。于是众人投票，票票都投给假的厄休拉，没有一票投给真的。塔博蕾只是笑。
 
 ===Original===
-“It rather depends on what one has to be vain of,” said the Brooch. “Of course some people are vain of almost nothing.”
+“You are a pack of sillies and idiots,” she said, “but you shall have what you want;” and she picked up the head, and with a wave of her wand stuck it on to the body, and it moved round slowly and said, “Certainly,” just in its old voice; and on hearing this, all the courtiers gave something as like a cheer as they thought polite, whilst the old King could not speak for joy.
 
 ===Chinese===
-“那也得看虚荣的是什么，”胸针说，“自然，有些人的虚荣，简直说不上是为了什么。”
+“你们是一帮傻子和笨蛋，”她说，“可你们想要什么，就叫你们得什么。”说罢她拾起那头颅，魔杖一挥，把它安回身子上。头颅缓缓转了一圈，用它从前的嗓音说了声“当然”。廷臣们一听，都发出了自认为不失体面的欢呼，老国王更是欢喜得说不出话来。
 
 ===Original===
-“I like your story,” said the Pin, “but I cannot say that I consider it natural.”
+“We will,” he cried, “at once make our arrangements for abdicating and leaving the government in the hands of our dear daughter;” and on hearing this the courtiers all applauded again.
 
 ===Chinese===
-“你这故事我喜欢，”大头针说，“只是照我看，它未免不合情理。”
+“我们即刻安排逊位，”他喊道，“把国政交到我们亲爱的女儿手里。”廷臣们听了，又齐声喝彩。
 
 ===Original===
-“It is true, nevertheless,” said the Brooch. “Now someone else must tell one. Perhaps the Shawl-pin will oblige us.”
+But Taboret laughed scornfully, and taking up the real Ursula in her arms, flew back with her to Mark’s cottage.
 
 ===Chinese===
-“可它千真万确是真的，”胸针说，“这回该换别人讲一个了。要不，就劳驾披肩别针吧。”
+塔博蕾却冷冷一笑，抱起真正的厄休拉，带着她飞回马克家的小屋去了。
 
 ===Original===
-The Shawl-pin hesitated for some time, and then said he would try and remember a story which was told to him many years back by an Indian Scarf into which he was often stuck.
+In the evening the city was illuminated, and there were great rejoicings at the recovery of the Princess, but Ursula remained in the cottage and married Oliver, and lived happily with him for the rest of her life.
 
 ===Chinese===
-披肩别针迟疑了好一阵子，才说他愿意试试，能不能想起一个故事——那是许多年前，一条他常被人别在上面的印度披巾（Indian Scarf）讲给他听的。
+当天晚上，城里张灯结彩，为公主失而复得举行盛大的欢庆；可厄休拉留在了小渔屋里，嫁给了奥利弗，同他幸福地过了一辈子。
 
 ## Through the Fire / 穿过火焰
 

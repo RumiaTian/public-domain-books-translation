@@ -1,4 +1,6 @@
 file,size_kb,status
+dedication.md,0.1,done
+dramatis-personae.md,2.0,done
 chapter-1.md,58.0,done
 chapter-2.md,66.1,done
 chapter-3.md,76.4,done
@@ -7,5 +9,3 @@ chapter-5.md,89.3,done
 chapter-6.md,58.4,done
 chapter-7.md,78.6,done
 chapter-8.md,100.7,done
-dedication.md,0.1,done
-dramatis-personae.md,2.0,done

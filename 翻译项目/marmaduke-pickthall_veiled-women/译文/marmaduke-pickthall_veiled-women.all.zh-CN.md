@@ -746,72 +746,6 @@ Sawwâb the eunuch held the carriage door for her, and murmured “Praise to All
 
 阉人萨瓦布替她扶着车门，把她关进车里时，低声念了一句“赞美安拉！”她只把他看作一个训练有素的仆人，对他那阴冷的意味，还毫无察觉。
 
-## IX / 九
-
-===Original===
-
-The Englishwoman had surrendered to the importunities of all the household, and submitted to be dressed entirely as an Eastern bride. Her feet and hands had been well dyed with henna overnight; her hair was intricately plaited, smeared with ointment smelling strong of ambergris and sprinkled with gold dust until it made a close and shining covering; her lips and cheeks were painted, and her eyes enlarged with kohl. Then came the putting on of splendid clothes amid a din of chatter, above which strains of music could be heard, wafted by gusts from the selamlik, where festivity had reigned for two days past. A jewelled crown completing her apparel, she was led with joy-cries to the great reception-room, and there enthroned upon the dais. The room was fairly full of visitors already, and every minute there were fresh arrivals.
-Early that morning, Gulbeyzah had shown Barakah her future lodging﻿—five rooms within the women’s portion of the house, but self-contained, and with a private door to the selamlik. She had beheld a salon hung with mirrors, full of gilded chairs and tables; and then the nuptial chamber, the bed with silken bedclothes, much too good to use, beneath a canopy of cloth-of-gold embroidered. Four monstrous candles placed around the bed looked ceremonial, and the perfume of rare flowers reminded her of English death-rooms.
-
-===Chinese===
-
-英国女人终究拗不过合宅上下的纠缠，只得顺从，任人把她从头到脚装扮成一位东方新娘。她的手脚连夜用指甲花染料好好染过；头发编成繁复的辫子，抹上气味浓烈的龙涎香膏，又撒上金粉，直到盘成一顶紧贴发亮的冠盖；嘴唇和脸颊涂了脂粉，眼睛用眼墨描得大了。随后便在一片嘈嘈切切中穿上华服，喧声之上还阵阵飘来乐声，是被风一阵阵从塞拉姆利克送来的——那边已经连日欢宴了两天。待一顶镶珠嵌宝的冠冕为她的盛装收了尾，她便在欢呼声中被领进大客厅，安置在高台上端坐。厅里已经坐满了宾客，而且每一分钟都有新客到来。
-那天清早，古尔贝雅扎已领巴拉卡看过她日后的居所——在宅子女眷区里的五间房，却自成一体，另有一扇私门直通塞拉姆利克。她看了一间四壁挂镜的客厅，满摆着镀金的椅子和桌子；随后是洞房——床上铺着丝绸衾褥，好得叫人不忍使用，头顶罩着绣花的金锦华盖。床的四周立着四支粗大的蜡烛，一派仪典的气象，稀有花卉的芬芳却使她想起英国人家停灵的房间。
-
-===Original===
-
-The vision of that room oppressed her now as she sat idle, feeling like a wooden image, and met the criticizing stare of strangers who perfunctorily blessed her. At first Gulbeyzah stayed with her and played interpreter. Murjânah Khânum came and kissed her, praying: “May the crown upon thy brow inure thee to the burden of responsibility, may the rich robes and the throne foreshadow honour for thee; may the ordeal of long stillness teach thee patience and long-suffering with dignity. May all our blessings and our prayers today secure thee fruitfulness, and mayst thou live to see thy children’s children flourish round thee. Our Lord preserve thee ever in His grace. Amîn.”
-Apart from this soft murmur of the Turkish lady, she discerned no hint of a religious feeling with regard to marriage. After an hour Gulbeyzah mingled with the throng of visitors, and Barakah was left alone to face the curiosity, the unknown talk about her. Every one of all those women used strong scent, and the smoke of divers kinds of incense dimmed the air. The bride herself was saturated with perfumery; which, however, could not drown the odour of her own new garments. This grew sickening. Her brain swam. She was stuck there like a painted doll to be appraised, inspected.
-
-===Chinese===
-
-此刻她枯坐着，那房间的景象沉沉压在心头，只觉自己像一尊木偶，迎着陌生女客们品评的目光，听她们敷衍地念一句吉利话。起初古尔贝雅扎还陪着她充当通译。穆尔贾娜·哈努姆走来吻了吻她，祷告道：“愿你额上的冠冕使你习惯于担子的分量，愿锦衣与宝座为你预示尊荣；愿长久端坐的磨难教你有耐心、教你能带着尊严忍受。愿我们今日一切的祝福与祷告保你多生多养，愿你活着见到孙儿孙女在你身旁繁盛兴旺。愿我主永远以他的恩典护佑你。阿敏（Amîn）。”
-除了这位土耳其夫人轻柔的祝祷，她察觉不出这桩婚事里还存有半点宗教的意味。一个钟头后，古尔贝雅扎便汇入宾客的人潮，巴拉卡被独自撇下，独自面对众人的好奇，面对那些她听不懂的、关于她自己的谈论。那些女人个个用着浓烈的香脂，种种熏香的烟气把空气熏得迷蒙。新娘子自己也叫香脂香粉浸了个透；然而这仍旧盖不住她一身新衣的气味。那气味愈来愈叫人发呕。她脑子里发晕。她被钉在那里，像一尊上了彩的偶人，任人估价、任人验看。
-
-===Original===
-
-Anon the crowd was drawn away from her. She sat unnoticed. A group of female musicians had arrived, with them a well-known singer. There ensued a frightful caterwauling, as it seemed to Barakah, but the rest were charmed, to judge from their enraptured “Ah’s!” and ravished gestures.
-Then a brown girl, clad diaphanously, writhed a dance of lewd suggestion, ogling the bride the while maliciously. Her performance was applauded even by Murjânah Khânum. Gulbeyzah flew up to the bride and whispered: “We are in great luck! Tâhir, the greatest singer in the world, has been performing for the bridegroom’s friends in the selamlik. He is coming here to sing to us, behind that screen. Look! Those are his children.” A small boy and girl had stolen shyly in, and were made much of, being passed from hand to hand. Gulbeyzah ran off to convey the news to other rooms.
-
-===Chinese===
-
-不多时，人群便从她身边引开了。她坐在那里，无人理会。一队女乐师到了，随行的还有一位有名的歌者。接着便响起一片可怕的嚎唱——在巴拉卡听来是如此；可瞧众人那心醉神迷的“啊——”和销魂荡魄的手势，分明是个个听入了迷。
-随后一个棕色肌肤的姑娘，一身薄纱半透，扭摆出一场旖旎撩人的舞蹈，一面不怀好意地朝新娘卖弄眼波。她的表演博得满堂喝彩，连穆尔贾娜·哈努姆也鼓了掌。古尔贝雅扎飞跑到新娘跟前，悄声说：“咱们交了大运！塔希尔（Tâhir）——全世界最伟大的歌者——方才在塞拉姆利克为新郎的朋友们献唱来着。他就要到我们这儿来，隔着那道屏风唱给我们听。瞧！那是他的孩子。”一个小男孩和一个小女孩已经怯生生地溜了进来，众人你传我递地好生疼爱他们。古尔贝雅扎又跑开了，往别的屋子报信去了。
-
-===Original===
-
-Another minute and dead silence fell. All watched the screen. Up leapt an eerie note, sustained till it became a terror to the ear, when all at once it broke into a shower of trills like impish laughter. This was repeated thrice, and then the singer struck a solemn and majestic measure﻿—a religious strain, which his strange voice embroidered with all human passions in their natural tones. Barakah forgot her weariness. This singing was like nothing she had ever heard. It seemed to dignify all life with a tremendous meaning. All unawares she joined the gusty sigh which swept the whole assembly when the last note died. There followed a quick panting melody of lover’s sighs, more like a bird’s song than the effort of a human voice; then came a wail of more than human anguish, and then the singing ceased quite unexpectedly. There was a storm of moans and prayers for more, but Tâhir, the great singer, had already gone.
-Barakah became once more aware of stiffness, headache, and a burning mouth. She called to Hamdi, Yûsuf’s little brother, one of her former pupils, to bring water to her. He ran off at once, but brought, instead of water, cloying sherbet which increased her thirst. Her eyelids were so stiffened they would hardly close; her eyeballs ached; the stiffness of the paint upon her cheeks became an iron mask. She felt pilloried, derided, miserably alone, when lo! a small soft hand touched hers confidingly. It was the singer’s little daughter, who, grown tired of sweets and petting, had come to the one lonely person in the room, the quiet place. She looked up in the face of Barakah and smiled. Her brother, a still smaller child, had followed her. They both sat down without the slightest ceremony, and with their heads against her knees, their hands in hers, fell fast asleep. This little group, when it was noticed, caused much laughter and a shout: “Mabrûkah!” (lucky). The bride, a statue of endurance, paid no heed.
-
-===Chinese===
-
-再过一分钟，全场死一般的寂静落了下来。众人都望着那道屏风。一个诡异的音符腾地跃起，绵绵不绝，直到变成耳朵的恐怖，忽然又迸散作一阵颤音的急雨，好似小鬼的嬉笑。这样反复了三遍，歌者才转入庄严恢宏的节拍——一支宗教的曲调，他那奇异的嗓音在上面绣出人间一切激情的本色。巴拉卡忘了自己的疲惫。这样的歌唱她从未听过。它仿佛以一种巨大的意义为整个人生加冕。末一个音消歇时，一声浩叹席卷全场，她不知不觉也随着叹出了口。随后是一支急促喘息的旋律，尽是爱人的叹息，与其说是人声的功夫，不如说更像鸟儿的歌啭；接着来了一声哀号，痛楚得超出凡人；然后歌声戛然而止，全出意料。满堂顿时一片呻吟，纷纷恳求再唱，可是那位伟大的歌者塔希尔，早已去了。
-巴拉卡重新觉察到周身僵直、头痛、口里如烧。她唤哈姆迪（Hamdi）——优素福的小弟弟、她从前的学生之一——去给她端水来。他立刻跑去了，可端来的不是水，而是一杯甜得发腻的果子露（sherbet），越发添了她的渴。她的眼皮僵得几乎合不拢；眼球发痛；两颊上脂粉的干硬成了一副铁面具。她自觉像上了枷示众，受人哄笑，凄凄惶惶孤身一人——不想忽地有一只软软的小手信任地碰了碰她的手。原来是那歌者的小女儿，糖果吃腻了、疼爱受够了，自己寻到屋里唯一冷清的人、那冷清的角落来了。她仰起脸望着巴拉卡，笑了。她弟弟，一个更小的孩子，也跟了来。两个小家伙毫不拘礼地坐下，头靠着她的膝，手放进她的手里，很快睡熟了。这一小簇人儿让人瞧见时，引起哄堂大笑，有人喊了一声：“穆巴鲁卡！”（Mabrûkah，有福的）。新娘呢，一尊忍耐的雕像，全不理会。
-
-===Original===
-
-At last a great noise came from the selamlik. A eunuch rushed to say that the procession of the bridegroom to the mosque had just returned. At once, a heavy veil, precluding sight, was flung on Barakah. The bride’s train formed. With tapers and with garlands, amid joy-cries, she was led to her own gilded salon, and there left alone. In the same instant, so it seemed to her, the bridegroom came. Her veil was lifted. She felt like to die. She dared not raise her eyes for fear of weeping. The ritual words she had been schooled to say escaped her memory. But, as luck befell, they were unneeded.
-“*Grand Dieu!*” cried Yûsuf Bey. “The fools﻿—the miscreants have made you look like one of them. Your face﻿—your hair! *Ah, mon amour! Ma colombe!*”
-She was obliged to laugh, and the nice-looking, eager youth laughed with her. Fatigue and headache fell off from her like a garment.
-
-===Chinese===
-
-终于，塞拉姆利克那边起了一阵大喧哗。一名阉人奔进来禀报：新郎往清真寺去的仪仗刚刚回来了。立刻，一幅厚重的面纱抛上巴拉卡的头上，遮得密不透光。新娘的送亲队列排成了。人们擎着小蜡烛、捧着花环，在欢呼声中把她领进她自己那间金碧辉煌的客厅，随后将她独自留在那里。在她感觉里几乎是同一瞬间，新郎来了。她的面纱揭起了。她只觉得自己要死过去了。她不敢抬眼，只怕泪水夺眶而出。人家教熟了她的那几句仪文，此刻全从记忆里逃了个干净。也是机缘凑巧，那些话竟用不着。
-“*Grand Dieu!*（我的上帝！）”优素福·贝伊叫道。“这些傻瓜——这帮恶棍把您弄得跟她们一个模样了。您的脸——您的头发！*Ah, mon amour! Ma colombe!*（啊，我的爱人！我的小鸽子！）”
-她不由得笑了，那俊俏热切的年轻人也跟着她笑。疲惫和头痛像一件衣裳似的从她身上脱落了。
-
-===Original===
-
-On the next afternoon, when Barakah, at peace with all the world, was sitting in her gilded parlour, on the cushioned windowsill, peeping through the lattice at red masts and flags, the decorations for her wedding not yet taken down, it happened that she called for water. That cry resounded through the whole haremlik in the hours of heat, and slaves with pitchers waited always ready to obey it. The girl who answered brought a vase of amber fluid, which she proclaimed the most delicious sherbet known to woman. The lady Fitnah had herself prepared it for the bride’s delight. Barakah took one sip, disliked the taste, and, only waiting for politeness till the maid had gone, poured out the rest upon a plant of jasmine in a flowerpot which stood upon a shelf within the lattice. A little later she was very sick, and went and lay down on her bed. She was feeling better when her husband was announced.
-“Yûsuf!” she cried, as he came in, “it is so curious. Madame your mother sent me up some special sherbet. I tasted it, and found it disagreeable, so I emptied all the rest upon the plant there. Then I felt so ill﻿—”
-She got no further. Yûsuf, following the direction of her gesture, had fixed his eyes upon the flowerpot. They were riveted. The plant was dead, a shrivelled, blackened object. With one despairing cry he clutched his forehead and rushed headlong from the room.
-
-===Chinese===
-
-次日下午，巴拉卡与全世界都相安无事，坐在她那间金碧辉煌的客厅里铺了垫子的窗台上，从格棂里张望红色的桅杆和旗帜——她婚礼的装点还没有撤下。这时她恰巧唤人要水。在暑热的时辰，这一声呼唤会响彻整个哈雷姆利克，捧着水壶的女奴们总候在一旁，随时听命。应声而来的姑娘端来一壶琥珀色的饮料，说这是女人家所能尝到的最可口的果子露，是菲特娜夫人亲手为新娘调制的。巴拉卡抿了一口，嫌那味道不对，只碍着礼数等那女仆退下了，才把剩下的尽数倒在窗棂内搁板上一盆茉莉花上。过了一小会儿，她大吐起来，便走过去躺到床上。仆人通报丈夫到时，她正觉得好些了。
-“优素福！”他进来时她喊道，“真是奇怪。您母亲大人打发人给我送上一种特制的果子露。我尝了尝，觉得味道不好，就把剩下的全倒在那一盆花上了。后来我就难受得——”
-她的话没能说完。优素福顺着她手势的方向，双眼已经落在那盆花上。目光钉在那里，再也拔不动。那株花已经死了，成了一件枯萎发黑的东西。他一声绝望的喊叫，双手抱住前额，夺门狂奔而去。
-
 ## V / 五
 
 ===Original===
@@ -1567,6 +1501,72 @@ She pressed both hands to her left side as if it pained her.
 “三个月——我记下了！”菲特娜恭顺地应道；随即又压着嗓子自言自语：“三天——都嫌太长！我看你是存心耍我，你这‘三个月’老爹！也罢，把你的药带来。可我们先要不拘什么礼数，试试寻常的毒药。真要等满三个月，优素福可就完了！”
 
 她双手按住左肋，仿佛那里作痛。
+
+## IX / 九
+
+===Original===
+
+The Englishwoman had surrendered to the importunities of all the household, and submitted to be dressed entirely as an Eastern bride. Her feet and hands had been well dyed with henna overnight; her hair was intricately plaited, smeared with ointment smelling strong of ambergris and sprinkled with gold dust until it made a close and shining covering; her lips and cheeks were painted, and her eyes enlarged with kohl. Then came the putting on of splendid clothes amid a din of chatter, above which strains of music could be heard, wafted by gusts from the selamlik, where festivity had reigned for two days past. A jewelled crown completing her apparel, she was led with joy-cries to the great reception-room, and there enthroned upon the dais. The room was fairly full of visitors already, and every minute there were fresh arrivals.
+Early that morning, Gulbeyzah had shown Barakah her future lodging﻿—five rooms within the women’s portion of the house, but self-contained, and with a private door to the selamlik. She had beheld a salon hung with mirrors, full of gilded chairs and tables; and then the nuptial chamber, the bed with silken bedclothes, much too good to use, beneath a canopy of cloth-of-gold embroidered. Four monstrous candles placed around the bed looked ceremonial, and the perfume of rare flowers reminded her of English death-rooms.
+
+===Chinese===
+
+英国女人终究拗不过合宅上下的纠缠，只得顺从，任人把她从头到脚装扮成一位东方新娘。她的手脚连夜用指甲花染料好好染过；头发编成繁复的辫子，抹上气味浓烈的龙涎香膏，又撒上金粉，直到盘成一顶紧贴发亮的冠盖；嘴唇和脸颊涂了脂粉，眼睛用眼墨描得大了。随后便在一片嘈嘈切切中穿上华服，喧声之上还阵阵飘来乐声，是被风一阵阵从塞拉姆利克送来的——那边已经连日欢宴了两天。待一顶镶珠嵌宝的冠冕为她的盛装收了尾，她便在欢呼声中被领进大客厅，安置在高台上端坐。厅里已经坐满了宾客，而且每一分钟都有新客到来。
+那天清早，古尔贝雅扎已领巴拉卡看过她日后的居所——在宅子女眷区里的五间房，却自成一体，另有一扇私门直通塞拉姆利克。她看了一间四壁挂镜的客厅，满摆着镀金的椅子和桌子；随后是洞房——床上铺着丝绸衾褥，好得叫人不忍使用，头顶罩着绣花的金锦华盖。床的四周立着四支粗大的蜡烛，一派仪典的气象，稀有花卉的芬芳却使她想起英国人家停灵的房间。
+
+===Original===
+
+The vision of that room oppressed her now as she sat idle, feeling like a wooden image, and met the criticizing stare of strangers who perfunctorily blessed her. At first Gulbeyzah stayed with her and played interpreter. Murjânah Khânum came and kissed her, praying: “May the crown upon thy brow inure thee to the burden of responsibility, may the rich robes and the throne foreshadow honour for thee; may the ordeal of long stillness teach thee patience and long-suffering with dignity. May all our blessings and our prayers today secure thee fruitfulness, and mayst thou live to see thy children’s children flourish round thee. Our Lord preserve thee ever in His grace. Amîn.”
+Apart from this soft murmur of the Turkish lady, she discerned no hint of a religious feeling with regard to marriage. After an hour Gulbeyzah mingled with the throng of visitors, and Barakah was left alone to face the curiosity, the unknown talk about her. Every one of all those women used strong scent, and the smoke of divers kinds of incense dimmed the air. The bride herself was saturated with perfumery; which, however, could not drown the odour of her own new garments. This grew sickening. Her brain swam. She was stuck there like a painted doll to be appraised, inspected.
+
+===Chinese===
+
+此刻她枯坐着，那房间的景象沉沉压在心头，只觉自己像一尊木偶，迎着陌生女客们品评的目光，听她们敷衍地念一句吉利话。起初古尔贝雅扎还陪着她充当通译。穆尔贾娜·哈努姆走来吻了吻她，祷告道：“愿你额上的冠冕使你习惯于担子的分量，愿锦衣与宝座为你预示尊荣；愿长久端坐的磨难教你有耐心、教你能带着尊严忍受。愿我们今日一切的祝福与祷告保你多生多养，愿你活着见到孙儿孙女在你身旁繁盛兴旺。愿我主永远以他的恩典护佑你。阿敏（Amîn）。”
+除了这位土耳其夫人轻柔的祝祷，她察觉不出这桩婚事里还存有半点宗教的意味。一个钟头后，古尔贝雅扎便汇入宾客的人潮，巴拉卡被独自撇下，独自面对众人的好奇，面对那些她听不懂的、关于她自己的谈论。那些女人个个用着浓烈的香脂，种种熏香的烟气把空气熏得迷蒙。新娘子自己也叫香脂香粉浸了个透；然而这仍旧盖不住她一身新衣的气味。那气味愈来愈叫人发呕。她脑子里发晕。她被钉在那里，像一尊上了彩的偶人，任人估价、任人验看。
+
+===Original===
+
+Anon the crowd was drawn away from her. She sat unnoticed. A group of female musicians had arrived, with them a well-known singer. There ensued a frightful caterwauling, as it seemed to Barakah, but the rest were charmed, to judge from their enraptured “Ah’s!” and ravished gestures.
+Then a brown girl, clad diaphanously, writhed a dance of lewd suggestion, ogling the bride the while maliciously. Her performance was applauded even by Murjânah Khânum. Gulbeyzah flew up to the bride and whispered: “We are in great luck! Tâhir, the greatest singer in the world, has been performing for the bridegroom’s friends in the selamlik. He is coming here to sing to us, behind that screen. Look! Those are his children.” A small boy and girl had stolen shyly in, and were made much of, being passed from hand to hand. Gulbeyzah ran off to convey the news to other rooms.
+
+===Chinese===
+
+不多时，人群便从她身边引开了。她坐在那里，无人理会。一队女乐师到了，随行的还有一位有名的歌者。接着便响起一片可怕的嚎唱——在巴拉卡听来是如此；可瞧众人那心醉神迷的“啊——”和销魂荡魄的手势，分明是个个听入了迷。
+随后一个棕色肌肤的姑娘，一身薄纱半透，扭摆出一场旖旎撩人的舞蹈，一面不怀好意地朝新娘卖弄眼波。她的表演博得满堂喝彩，连穆尔贾娜·哈努姆也鼓了掌。古尔贝雅扎飞跑到新娘跟前，悄声说：“咱们交了大运！塔希尔（Tâhir）——全世界最伟大的歌者——方才在塞拉姆利克为新郎的朋友们献唱来着。他就要到我们这儿来，隔着那道屏风唱给我们听。瞧！那是他的孩子。”一个小男孩和一个小女孩已经怯生生地溜了进来，众人你传我递地好生疼爱他们。古尔贝雅扎又跑开了，往别的屋子报信去了。
+
+===Original===
+
+Another minute and dead silence fell. All watched the screen. Up leapt an eerie note, sustained till it became a terror to the ear, when all at once it broke into a shower of trills like impish laughter. This was repeated thrice, and then the singer struck a solemn and majestic measure﻿—a religious strain, which his strange voice embroidered with all human passions in their natural tones. Barakah forgot her weariness. This singing was like nothing she had ever heard. It seemed to dignify all life with a tremendous meaning. All unawares she joined the gusty sigh which swept the whole assembly when the last note died. There followed a quick panting melody of lover’s sighs, more like a bird’s song than the effort of a human voice; then came a wail of more than human anguish, and then the singing ceased quite unexpectedly. There was a storm of moans and prayers for more, but Tâhir, the great singer, had already gone.
+Barakah became once more aware of stiffness, headache, and a burning mouth. She called to Hamdi, Yûsuf’s little brother, one of her former pupils, to bring water to her. He ran off at once, but brought, instead of water, cloying sherbet which increased her thirst. Her eyelids were so stiffened they would hardly close; her eyeballs ached; the stiffness of the paint upon her cheeks became an iron mask. She felt pilloried, derided, miserably alone, when lo! a small soft hand touched hers confidingly. It was the singer’s little daughter, who, grown tired of sweets and petting, had come to the one lonely person in the room, the quiet place. She looked up in the face of Barakah and smiled. Her brother, a still smaller child, had followed her. They both sat down without the slightest ceremony, and with their heads against her knees, their hands in hers, fell fast asleep. This little group, when it was noticed, caused much laughter and a shout: “Mabrûkah!” (lucky). The bride, a statue of endurance, paid no heed.
+
+===Chinese===
+
+再过一分钟，全场死一般的寂静落了下来。众人都望着那道屏风。一个诡异的音符腾地跃起，绵绵不绝，直到变成耳朵的恐怖，忽然又迸散作一阵颤音的急雨，好似小鬼的嬉笑。这样反复了三遍，歌者才转入庄严恢宏的节拍——一支宗教的曲调，他那奇异的嗓音在上面绣出人间一切激情的本色。巴拉卡忘了自己的疲惫。这样的歌唱她从未听过。它仿佛以一种巨大的意义为整个人生加冕。末一个音消歇时，一声浩叹席卷全场，她不知不觉也随着叹出了口。随后是一支急促喘息的旋律，尽是爱人的叹息，与其说是人声的功夫，不如说更像鸟儿的歌啭；接着来了一声哀号，痛楚得超出凡人；然后歌声戛然而止，全出意料。满堂顿时一片呻吟，纷纷恳求再唱，可是那位伟大的歌者塔希尔，早已去了。
+巴拉卡重新觉察到周身僵直、头痛、口里如烧。她唤哈姆迪（Hamdi）——优素福的小弟弟、她从前的学生之一——去给她端水来。他立刻跑去了，可端来的不是水，而是一杯甜得发腻的果子露（sherbet），越发添了她的渴。她的眼皮僵得几乎合不拢；眼球发痛；两颊上脂粉的干硬成了一副铁面具。她自觉像上了枷示众，受人哄笑，凄凄惶惶孤身一人——不想忽地有一只软软的小手信任地碰了碰她的手。原来是那歌者的小女儿，糖果吃腻了、疼爱受够了，自己寻到屋里唯一冷清的人、那冷清的角落来了。她仰起脸望着巴拉卡，笑了。她弟弟，一个更小的孩子，也跟了来。两个小家伙毫不拘礼地坐下，头靠着她的膝，手放进她的手里，很快睡熟了。这一小簇人儿让人瞧见时，引起哄堂大笑，有人喊了一声：“穆巴鲁卡！”（Mabrûkah，有福的）。新娘呢，一尊忍耐的雕像，全不理会。
+
+===Original===
+
+At last a great noise came from the selamlik. A eunuch rushed to say that the procession of the bridegroom to the mosque had just returned. At once, a heavy veil, precluding sight, was flung on Barakah. The bride’s train formed. With tapers and with garlands, amid joy-cries, she was led to her own gilded salon, and there left alone. In the same instant, so it seemed to her, the bridegroom came. Her veil was lifted. She felt like to die. She dared not raise her eyes for fear of weeping. The ritual words she had been schooled to say escaped her memory. But, as luck befell, they were unneeded.
+“*Grand Dieu!*” cried Yûsuf Bey. “The fools﻿—the miscreants have made you look like one of them. Your face﻿—your hair! *Ah, mon amour! Ma colombe!*”
+She was obliged to laugh, and the nice-looking, eager youth laughed with her. Fatigue and headache fell off from her like a garment.
+
+===Chinese===
+
+终于，塞拉姆利克那边起了一阵大喧哗。一名阉人奔进来禀报：新郎往清真寺去的仪仗刚刚回来了。立刻，一幅厚重的面纱抛上巴拉卡的头上，遮得密不透光。新娘的送亲队列排成了。人们擎着小蜡烛、捧着花环，在欢呼声中把她领进她自己那间金碧辉煌的客厅，随后将她独自留在那里。在她感觉里几乎是同一瞬间，新郎来了。她的面纱揭起了。她只觉得自己要死过去了。她不敢抬眼，只怕泪水夺眶而出。人家教熟了她的那几句仪文，此刻全从记忆里逃了个干净。也是机缘凑巧，那些话竟用不着。
+“*Grand Dieu!*（我的上帝！）”优素福·贝伊叫道。“这些傻瓜——这帮恶棍把您弄得跟她们一个模样了。您的脸——您的头发！*Ah, mon amour! Ma colombe!*（啊，我的爱人！我的小鸽子！）”
+她不由得笑了，那俊俏热切的年轻人也跟着她笑。疲惫和头痛像一件衣裳似的从她身上脱落了。
+
+===Original===
+
+On the next afternoon, when Barakah, at peace with all the world, was sitting in her gilded parlour, on the cushioned windowsill, peeping through the lattice at red masts and flags, the decorations for her wedding not yet taken down, it happened that she called for water. That cry resounded through the whole haremlik in the hours of heat, and slaves with pitchers waited always ready to obey it. The girl who answered brought a vase of amber fluid, which she proclaimed the most delicious sherbet known to woman. The lady Fitnah had herself prepared it for the bride’s delight. Barakah took one sip, disliked the taste, and, only waiting for politeness till the maid had gone, poured out the rest upon a plant of jasmine in a flowerpot which stood upon a shelf within the lattice. A little later she was very sick, and went and lay down on her bed. She was feeling better when her husband was announced.
+“Yûsuf!” she cried, as he came in, “it is so curious. Madame your mother sent me up some special sherbet. I tasted it, and found it disagreeable, so I emptied all the rest upon the plant there. Then I felt so ill﻿—”
+She got no further. Yûsuf, following the direction of her gesture, had fixed his eyes upon the flowerpot. They were riveted. The plant was dead, a shrivelled, blackened object. With one despairing cry he clutched his forehead and rushed headlong from the room.
+
+===Chinese===
+
+次日下午，巴拉卡与全世界都相安无事，坐在她那间金碧辉煌的客厅里铺了垫子的窗台上，从格棂里张望红色的桅杆和旗帜——她婚礼的装点还没有撤下。这时她恰巧唤人要水。在暑热的时辰，这一声呼唤会响彻整个哈雷姆利克，捧着水壶的女奴们总候在一旁，随时听命。应声而来的姑娘端来一壶琥珀色的饮料，说这是女人家所能尝到的最可口的果子露，是菲特娜夫人亲手为新娘调制的。巴拉卡抿了一口，嫌那味道不对，只碍着礼数等那女仆退下了，才把剩下的尽数倒在窗棂内搁板上一盆茉莉花上。过了一小会儿，她大吐起来，便走过去躺到床上。仆人通报丈夫到时，她正觉得好些了。
+“优素福！”他进来时她喊道，“真是奇怪。您母亲大人打发人给我送上一种特制的果子露。我尝了尝，觉得味道不好，就把剩下的全倒在那一盆花上了。后来我就难受得——”
+她的话没能说完。优素福顺着她手势的方向，双眼已经落在那盆花上。目光钉在那里，再也拔不动。那株花已经死了，成了一件枯萎发黑的东西。他一声绝望的喊叫，双手抱住前额，夺门狂奔而去。
 
 ## X / 十
 
@@ -2606,342 +2606,6 @@ The women never heard that tale of shame.
 
 女人们始终不曾听到那件耻辱的故事。
 
-## XIX / 十九
-
-===Original===
-
-Never in her life had Barakah seen so many strange old women. There were always four or five of them within her chamber, squatting on mats along the wall, conversing in low tones, ready at a breath to rearrange her pillows, or fetch some posset that was ordered for her. They were all of apelike ugliness, and, going barefoot, moved as noiselessly as ghosts.
-
-The Frankish doctor﻿—an Italian﻿—had pronounced her much too frail to nurse her baby﻿—a decision which excited such dependants of the house as were eligible for the post of foster-mother. This was a great prize, kinship by milk, among the Muslims, being esteemed as genuine and binding as by blood. The wet-nurse thus became a near relation of the family, and all her race had claims upon its bounty. Barakah felt jealous of the woman who usurped her function, till she heard from Fitnah Khânum that the choice had fallen on the wife of her old friend Ghandûr. The girl, a former slave of the harem, was then presented to her, the baby in her arms; and won her heart by her excessive gratitude. She was touched, too, by the transports of Ghandûr, who sang thanksgiving to her lattice in his simple way. His chant was something in this manner:
-
-===Chinese===
-
-巴拉卡有生以来，从没见过这么多古怪的老太婆。她房里总坐着四五个，蹲在沿墙的席子上低声交谈，一声招呼便随时替她重新摆好枕头，或去端为她配好的热奶饮。她们个个丑得像猿猴，赤着脚，走动起来悄无声息，如同鬼魅。
-
-法兰克医生——一位意大利人——判定她身子太弱，哺育不了自己的婴孩——这一裁断，让宅子里够格竞争乳母之位的仆妇们好一阵激动。这可是份厚赏：在穆斯林中间，乳汁结下的亲缘，被看得同血亲一样真切、一样有约束力。乳母就此成了这家亲近的亲戚，她全族的人都有权沾这家的恩泽。巴拉卡起初还嫉妒那个僭夺了她职分的女人，直到听菲特娜·哈努姆说，人选落在她老朋友甘杜尔的妻子身上。那姑娘原是内宅的一个奴婢，随即被领来见她，怀里抱着婴孩；她那过分的感激赢得了巴拉卡的心。甘杜尔欣喜若狂的样子也叫她感动，他用他那质朴的方式，对着她的窗棂唱起了谢恩歌。他唱的大致是这样：
-
-===Original===
-
-> “The sun is in my eyes! O happy day!
- 
-
- I grope as one half-blind. Behold the bounty of my lord!
- 
-
- I, the poor slave of Allah,
- 
-
- Am now the father of his son Abdallah,
- 
-
- My wife the mother of his son, by leave of Allah,
- 
-
- My little boy the brother of a child most blest, inshallah!
- 
-
- The gracious consort of my lord, istaghfar Allah!
- 
-
- Has granted to our lowliness a share in her good gift from Allah.
- 
-
- May Allah bless my lord and lady in their noble offspring, and preserve his life to be the luminary of our future days.”
-
-===Chinese===
-
-> “太阳晃花了我的眼！哦，快乐的日子！
- 
-
- 我像半盲的人一般摸索。看啊，我老爷的恩泽！
- 
-
- 我，安拉可怜的奴仆，
- 
-
- 如今做了他儿子阿卜杜拉的父亲，
- 
-
- 我的妻子做了他儿子的母亲，蒙安拉的允准，
- 
-
- 我的小子做了那至福孩子的兄弟，若安拉意欲！
- 
-
- 我老爷仁德的夫人，求安拉宽恕（istaghfar Allah）！
- 
-
- 竟恩准我们这份卑微，分沾她自安拉领受的厚礼。
- 
-
- 愿安拉降福我老爷和夫人，并他们尊贵的子嗣，保他长命，做我们往后岁月的明灯。”
-
-===Original===
-
-She liked to hear him, his voice so near at hand produced a sense of true devotion and security. Missing his chant upon the following day, she inquired what had become of him. She was informed that, consequent upon his wife’s preferment, he had been appointed to a small position in the Government. It made her sad.
-
-Her son was given over to the harem midwives to fulfil no end of ceremonies destined to frustrate the powers of evil. For a week he was not left alone or in the dark a single second. They carried him in a procession through the house, his future kingdom, and as each door was opened, sprinkled salt mixed with the seven seeds to exorcize the jinn who lurked within. Soon after birth his face had been defiled with certain powders, which Barakah could not persuade the women to wash off. It was a necessary precaution, they assured her, against jealous powers of darkness who, if they had an inkling of his beauty, would destroy him. Chief among these was the discarded wife of Adam, alluded to as El Carînah (the companion), the cause of man’s first fall, who hates Eve’s daughters and resents their great fertility. Where a child seems lovely and the mother shows delight in its appearance, she attacks them both; if, on the contrary, she sees it ugly and hears words of disappointment, she lets it live to spite the seed of Adam. For one so powerful, she must be very stupid to be taken in by such pretences, Barakah remarked; but they cried out that such was not the case, but Allah in His mercy had set limits to her sight and hearing. Each day the infant was the central figure in some ancient rite believed essential to its welfare.
-
-===Chinese===
-
-她喜欢听他唱；他的声音就在近旁，令人生出一种真切的虔敬与安稳之感。第二天没听见他的歌声，她便打听他去了哪里。有人告诉她，随着他妻子的高升，他已被安插进政府里的一个小职位。这让她难过。
-
-她的儿子被交给内宅的接生婆们，去履行没完没了的仪式，专为挫败邪魔之力。整整一个星期，没有一秒钟让他独处，也没有一秒让他待在黑暗里。她们抱着他巡行全宅——他未来的王国——每开一扇门，便撒上掺了七种籽实的盐，驱逐潜伏在门内的恶灵。出生后不久，他的脸便被抹上某些粉末，巴拉卡怎么也劝不动那些女人给洗掉。她们向她担保，这是必要的防备，防的是好妒的黑暗之力——它们若嗅出他的俊美，就会毁了他。其中的头一号，便是亚当被休弃的发妻，人称埃尔·卡里娜（El Carînah，“同伴”之意），人类最初堕落的根由；她恨夏娃的女儿们，忌恨她们旺盛的生育。哪里的孩子看着可爱、做母亲的又面露得意，她就对母子俩一齐下手；反之，她若见孩子生得丑、又听得失望的话，便放他活着，好气一气亚当的子孙。巴拉卡说，这样厉害的角色，竟会被这点伎俩瞒过，想必蠢得很；她们却叫嚷起来，说绝非如此，而是安拉大发慈悲，给她的眼和耳设了限度。每一天，这婴孩都是某项古老仪式的中心人物，那些仪式被信为他的福祉所系。
-
-===Original===
-
-As Barakah lay in bed and watched the pattern of the lattice, her whole existence passing like a dream before her, she sought to reconcile her former English with her present Eastern life. Her son was a fine boy, they all assured her. It saddened her that she had no relations of her own to take a pride in him. In this mood she asked Yûsuf to write a little note to Mrs. Cameron entreating her to come one day and see the baby. He did so, and the answer was that she would come with pleasure.
-
-Elated by the prospect of this visit, Barakah wished to have her offspring made presentable; but when she gave command to wash his face and wrap him in nice clothes, the goodies screamed aloud, and fetched the lady Fitnah to remonstrate with her. She gave way, perforce; and Mrs. Cameron beheld the infant at his worst.
-
-===Chinese===
-
-巴拉卡躺在床上，望着窗棂的格影，自己的一生如一场梦从眼前掠过，她想把自己前半生的英国旧我，同眼前的东方生活调和起来。她的儿子是个漂亮男孩——她们全都这样向她担保。难过的是，她自己没有亲族，不能为他骄傲。正是在这种心绪下，她请优素福写了张小便条给卡梅伦夫人，恳求她哪天过来瞧瞧婴儿。他写了，回话说她乐意前来。
-
-一想到这次造访，巴拉卡喜不自胜，想把孩子拾掇得体面些；可她一下令给孩子洗脸、裹上漂亮的衣裳，那班老妈子便高声尖叫起来，搬来菲特娜夫人劝阻她。她只得让步；卡梅伦夫人看到的，便是这婴孩最不堪的模样。
-
-===Original===
-
-The visitor was very kind in her address to Barakah; but, when she held the baby for a minute, looking down at it, the latter, watching keenly, saw upon her face a quiver of extreme disfavour mixed with pity. The whiteness of her hands and face showed the child yellow; Barakah had thought him white as snow till then. A flush of anger and humiliation reached her brain.
-
-“His face is dirty, the poor little one! Our Lord preserve him!” the visitor remarked in Arabic as she returned the baby to his nurse; at which there was an outburst of applause from the onlookers. They called down blessings on the lady’s head, desiring she might have herself a thousand children, not like this one, puny and unpleasant, but most beautiful.
-
-Barakah, consumed with rage, murmured hoarsely in response to Mrs. Cameron’s farewell. The moment she was gone she burst out weeping.
-
-===Chinese===
-
-访客对巴拉卡的言辞极尽亲切；可当她把婴儿抱了片刻、低头端详时，一旁冷眼紧盯的巴拉卡，看见她脸上掠过一丝极度的嫌恶，混着怜悯。她手和脸的白皙，衬得孩子发黄；在那之前，巴拉卡一直当他白得像雪。一股愤怒与屈辱的热血直冲上头。
-
-“他的脸脏兮兮的，可怜的小家伙！愿我们的主保佑他！”访客用阿拉伯语说着，把婴孩交还给他的乳母；这话博得旁观众人一阵喝彩。她们连声为夫人祝祷，愿她自己生上一千个孩子，个个不像这一个——又羸弱又不讨喜——而是漂亮极了。
-
-巴拉卡强压怒火，哑着嗓子含混地应答卡梅伦夫人的道别。她一走，巴拉卡便放声大哭。
-
-===Original===
-
-“She did not like the child! She scorned my son, because he is not altogether white as she is.”
-
-“Thou mistakest, O my dear! Be comforted!” cried Fitnah Khânum, while the other women round her exchanged pitying glances.
-
-“Thou art not yet perfect in our prudent customs; but thy friend, though not a Muslimah, has learnt them, having been much longer in the land. Hast thou forgotten my instructions touching El Carînah? Nor is she alone to be redoubted, since Allah Himself abhors a boastful spirit, and dishonours those who make too much of any creature.﻿ ﻿…”
-
-“O Lord! I know all that!” wailed Barakah. “But she disliked my child, despised him! I﻿—I saw it!”
-
-===Chinese===
-
-“她不喜欢这孩子！她看轻我的儿子，就因为他不像她那样浑身白。”
-
-“你弄错了，哦，亲爱的！想开些！”菲特娜·哈努姆喊道，周围的其余女人交换着怜悯的眼色。
-
-“你还未尽通我们这些谨慎的风俗；可你的朋友虽非穆斯林女子（Muslimah），却也学会了，因为她在这片土地上住得久得多。你可忘了我关于埃尔·卡里娜的那番叮嘱？何况要忌惮的还不止她一个，因为安拉自己也厌恶自夸的心，贬辱那些把任何造物夸得太甚的人。……”
-
-“哦，主啊！这些我都知道！”巴拉卡哭喊道。“可她不喜欢我的孩子，看轻他！我——我亲眼看见的！”
-
-===Original===
-
-Conviction that the portion of the human race from which she sprang beheld her son as little better than a monkey, tortured Barakah. She had looked upon him as a mediator, but now sought revenge. Hot, feverish dreams of hate disturbed her rest; and when a spell of khamsîn weather robbed the world of energy she grew as weak and fretful as her thoughts were wild.
-
-Already Barakah had kept her bed a fortnight longer than any Eastern woman would have dreamt of doing after childbirth. The lady Fitnah, seeing she did not gain strength, believed that some debilitating vile afrît was in her. The Frankish doctor said there was no cause for fear. She called him fool and worse, in her own circle; since by his disregard or ignorance of pious formulas he had left the door ajar for evil spirits. Resolved to stop the mischief, when no man was by she hung a plant of garlic in the room, burnt potent odours till its air grew suffocating, and dosed the patient with a paste compounded of the dust of mummies mixed with human milk. When these means failed to drive away the enemy, she sat down in despair among her cronies, and braced herself to try the last resort of all.
-
-===Chinese===
-
-她由此确信，自己出身的那一族人，把她儿子看得比猴子好不了多少；这念头折磨着巴拉卡。她本把他当作联结两边的中间人，如今却一心复仇。炽热狂乱的仇恨之梦搅扰她的安眠；待到一阵喀姆辛（khamsîn）热风天气夺去全世界的元气，她便愈发虚弱烦躁，恰如她的思绪一般狂乱。
-
-巴拉卡产后卧床，早已比任何东方女人梦中所敢想的多躺了半个月。菲特娜夫人见她不见起色，认定她体内盘着某个蚀人元气的下作阿弗里特妖灵。法兰克医生说没有可惧之处。她在自己的圈子里骂他是蠢货，还有更难听的；因为他无视或不懂敬神的仪轨，等于给邪灵留了半掩的门。她决心堵住这祸患，趁没有男人在旁，在屋里挂起一整棵大蒜，焚烧浓烈的香气，直到满屋空气令人窒息，又给病人灌下一种用木乃伊粉末调着人乳做成的膏糊。这些法子都赶不走那仇敌，她便绝望地在老姐妹们中间坐下，横下心来试那万不得已的最后一招。
-
-===Original===
-
-This was the “zâr”﻿—a very awful ceremony, of which she was exceedingly afraid. Her wish to hold it in the house﻿—risking the Pasha’s favour, and her life through terror﻿—was proof of her devoted love for Barakah. The dear one must be healed at any price.
-
-Accordingly, she summoned negresses of those who hold familiar intercourse with demons, bought a kid and several fowls alive, and made arrangements to secure the sickroom to herself and her confederates for two good hours upon a certain afternoon.
-
-===Chinese===
-
-这就是扎尔——一场可怖至极的仪式，她对它怕得要命。她偏要在这宅子里行它——冒着失掉帕夏恩宠、因恐惧而送命的风险——正证明了她对巴拉卡的挚爱。这位心爱的人儿，无论如何也要治好。
-
-于是她唤来几个黑人女子——正是那类与魔鬼过从甚密的——买了一只小山羊和几只活鸡，又安排妥当，要在某个下午把病房包占下来，归她和她的同伙们足足用上两个钟头。
-
-===Original===
-
-Barakah was roused out of a troubled sleep by women moving out the furniture from both bedchamber and salon, and covering the floor with worn-out linen and the cheapest matting. They went, and she lay wondering, when Fitnah Khânum came and bade her have no fear. The ceremony she was going to witness was a potent medicine, well calculated to restore her health completely. Many servants, female children, and familiars of the household trooped in with noiseless feet and squatted down along the wall. Then came a group of half a dozen negresses, fantastically dressed in rags of finery, with ringing anklets; one of whom embraced a struggling little goat, while the others bore live chickens by the feet. Bold-eyed and with a swaggering gait, they marched up to the bed, and seemed to offer up the fowls and kid to Barakah, who could not understand the words they uttered in a screeching chant. They then danced back to the adjoining room, of which the door stood open. Upon the threshold madness seemed to seize them. They fell upon the kid with cries of glee. The creature, bleating piteously, was flung into an earthen bowl placed there in readiness. Amid mad laughter knives were brandished and brought down, hands helping to extract the creature’s life. The fowls were likewise gashed and torn asunder; the matting round grew foul with steaming entrails. Another minute and the slayers reappeared, their black arms purpled to the elbow, dripping blood, their faces and their lips defiled with it; and then began a devilish dance of self-abandonment, all the more horrible for its approach to beauty. The sleek skin of the dancers caught blue lights; their fixed eyes gleamed enormous, like those painted on the lids of mummies. Barakah believed herself in hell, forever lost; it was as if an iron hand compressed her throat. Her heart beat wildly. One of the women, the most shameless, lurched towards her, stretching out a bloodstained hand. Her heart gave one tremendous beat and then stood still.
-
-===Chinese===
-
-巴拉卡从纷乱的睡梦中惊醒，女人们正把家具从卧室和客厅里搬出去，往地上铺破旧的亚麻布和最便宜的草席。她们去了，她躺着纳闷，菲特娜·哈努姆便走来，嘱咐她别怕。她即将亲眼目睹的这场仪式，是一剂猛药，保管能让她的身子完全康复。宅子里许多仆人、女童和常来常往的熟人蹑着脚鱼贯而入，沿墙蹲坐。随后来了六个黑人女子，穿着绫罗的破片扮出的奇装异服，脚镯叮当作响；其中一个怀里搂着一只挣扎的小山羊，其余的手里倒提着活鸡。她们眼神泼辣，步态张扬，一路走到床前，仿佛是把鸡和羊献上给巴拉卡，口中尖声唱着什么，她一句也听不懂。接着她们舞回隔壁的房间，那边的门敞开着。一上门槛，疯狂似乎攫住了她们。她们欢呼着扑向那小山羊。那生灵哀哀地叫着，被扔进一只预先备好的陶盆。疯狂的笑声中，刀子挥起又落下，一双手也上来帮着结果它的性命。那些鸡同样被剁开、撕碎；四周的草席被冒着热气的肠肚弄得污秽不堪。又过了一分钟，杀生者们重新露面，黑色的手臂直到肘弯都染成了紫红，滴着血，脸上唇上尽是血污；随后开始了一场自弃的魔舞，因其逼近于美而愈发骇人。舞者们光洁的皮肤映出幽蓝的光；她们僵直的眼睛瞪得灼灼极大，就像画在木乃伊眼睑上的那些。巴拉卡只当自己落进了地狱，永世沉沦；仿佛一只铁手扼住了她的喉咙。她的心狂跳。其中一个最不知羞的女人，踉跄着朝她走来，伸出一只血污的手。她的心猛跳了一下，随即停住了。
-
-===Original===
-
-When she recovered consciousness it was to find the lady Fitnah bending over her. The negresses had gone, the room was cleansed, the furniture replaced exactly as before. She might have thought she had been dreaming had not Yûsuf’s mother whispered eagerly:
-
-“Breathe not a word to Yûsuf or our lord the Pasha. Deny by Allah that thou sawest anything. If not, the afrît which we have with pains extracted will return and kill thee.”
-
-In her weak state of mind, oppressed with dreadful and disgusting images, Barakah believed the words and shuddered. She was ill for weeks.
-
-===Chinese===
-
-她恢复知觉时，发现菲特娜夫人正俯身望着她。黑人女子们已经走了，屋子收拾干净了，家具原封不动地放回了原处。若不是优素福的母亲急切地附耳低语，她简直要以为自己做了一场梦：
-
-“对优素福和帕夏老爷一个字也休提。凭安拉起誓，一口咬定你什么也没看见。不然的话，我们费尽力气拔除的那阿弗里特妖灵就会回来，要了你的命。”
-
-巴拉卡心神虚弱，被可怕又可憎的景象压着，信了这话，打了个寒噤。她一病便是好几个星期。
-
-## XL / 四十
-
-===Original===
-It was strange how, with her broken spirit, she regained a kindly interest in all around her. She had found the keynote of harem existence﻿—resignation; not merely passive, but exultant as an act of worship. The gross, full-blooded speech, the something cruel in these women, which in the day of sentimental pride had seemed intolerable, was but the natural outcome of relentless vision. In the first fervour of her self-abasement she stood beside the deathbed of Murjânah Khânum, watched her last struggle, and endured the death-room orgies without flinching. Thenceforth she took up the old Muslim standpoint, denouncing all the fallacies of Europe. Having won from Yûsuf the confession that he kept three other women, she had them brought to the old Pasha’s palace, where she lived thenceforward, to rid his dealings of the surreptitiousness which smacks of vice. She received them sometimes in her rooms, and took benignant notice of their children, but remained aloof. They called her “the great lady,” and deferred to her.
-
-When the festivals of visitation of the dead came round, she would withdraw into the tomb for days together, but showed no mournfulness at other seasons. When Englishwomen called on her (as sometimes happened, for Yûsuf held a high position in the Government), she spoke in stilted French, and never hinted that she knew their language, or was other than the thing she seemed﻿—a Turkish lady. She felt assured that, had she carried out her plan and fled to Europe after her son’s death, she would have gone mad in that sentimental atmosphere with all her memories. More than the English, she disliked some French and German ladies who, without renouncing their religion or their nationality, had married Muslims. These, in their visits, showed a curiosity, and used a tone of patronage, which was offensive. Of races less exclusive than the English, they kept their European friends, maintained their liberty. They had no real conception of the harem life.
-
-===Chinese===
-说来奇怪，她心已摧折，反倒重新对周遭一切生出一种亲切的兴趣。她找到了内宅生存的要义——顺从；不止是消极的顺从，而是欢欣踊跃、当作一场敬拜来行的顺从。这些女人粗豪血气的言语，她们身上那一点残酷，在她自伤自怜的年月里原是难以容忍的，如今看来，不过是无情洞见的自然结果。在自甘卑下的最初热忱里，她守在穆尔贾娜·哈努姆的临终榻旁，看着她最后的挣扎，眼睛也不眨一下地受住了停灵房里那场放浪的喧闹。从那以后，她站上了旧日穆斯林的立场，痛斥欧洲的一切谬见。她从优素福口中问出了他另养着三个女人的实话，便把她们接进老帕夏的宅邸——她自己此后便住在那里——好除去他行事中那股透着邪僻味的鬼祟气。她有时在自己房里接见她们，对她们的孩子也和颜悦色地垂顾一二，却始终保持着距离。她们称她“大夫人”，对她恭敬从命。
-
-每逢谒墓的节期来临，她便一连数日隐进墓室里去，别的时节却不见半点哀容。有英国女人来拜会她时（这样的事间或有之，因为优素福在政府里身居高位），她便拿一口生硬做作的法语应答，绝不露半点口风，说自己懂得她们的语言，也不叫人疑心自己不是眼下这副身份——一位土耳其贵妇。她深信，倘若当年果真依计而行、在儿子死后逃往欧洲，带着满腹记忆置身那种伤感多情的空气里，她早就疯了。比起英国女人，她更厌恶某些法国和德国的女人——她们既不舍弃自己的宗教，也不舍弃自己的国籍，却嫁了穆斯林。这一类人来拜访时，总带着几分猎奇，端着一副居高临下的腔调，实在叫人反感。她们所属的种族不像英国人那样排外，她们保住了自己的欧洲朋友，维持着自己的自由。她们对内宅生活却全无真切的领会。
-
-===Original===
-She was angry with her daughter when the latter told her:
-
-“At marriage I shall make my husband promise to have me alone before I yield to him. It is become the fashion in the noblest houses. Of course, if I should fail to bear a son, I should release him.”
-
-“Endeavour to retain him by thy charms,” the mother scolded. “O foolish one, to make him promise is to make him sin. In following the madness of the Frankish women, thou dost but court deception in the Frankish manner. It all comes of the reading of French stories without knowledge or intelligence.”
-
-It vexed her soul to see young girls forsaking the old stately way to hanker for the trash of Europe, which they misconceived. Afîfah had no notion of that mutual love and comradeship which is the sole excuse for monogamic marriage; she merely thought it fine to be an only wife. When harem ladies talked of feminine emancipation, they understood it to involve licentiousness. Their genius was at once too indolent and too direct ever to harbour European vapours.
-
-===Chinese===
-女儿对她说了下面一番话，她不禁动怒：
-
-“成婚的时候，我要我的丈夫许下诺言：在我委身于他之前，答应此生只有我一个。这如今已成了最高门第八家的风尚。当然，倘若我生不出儿子，我便放他自由。”
-
-“要用你的魅力去拴住他，”母亲呵斥道。“哦，傻丫头，叫他许诺，便是叫他犯罪。你追着法兰克女人的疯癫跑，不过是照法兰克的路数自招欺瞒。说到底，都是没见识、没头脑，偏偏又读法国小说读出来的。”
-
-眼见年轻姑娘们抛开旧日端庄的做派，去渴慕欧洲的那些玩意儿——还尽是误解了的玩意儿——她心里便有气。阿菲法（Afîfah）全然不懂那种两情相悦、同心相伴的情谊，而那正是一夫一妻婚姻唯一说得过去的理由；她不过是觉得做唯一的妻子很有体面。内宅的女人们谈论妇女解放，她们所理解的解放，必然连着淫荡。她们的性子又太懒散、又太直截，断然容不下欧洲的那些虚浮气泡。
-
-===Original===
-But these vagaries were restricted to a score of wealthy houses, and even there the harem life went on the same. There were the lattices, the veils, the eunuchs, and some few slaves in spite of many edicts; the ladies still had their old interests and rules and customs; the same old women hawked the news and bawdy tales from house to house; and superstition flourished more than ever. Young wives who had been bred up in the Frankish culture, and insisted on the husband talking French in private, consulted witches when the baby ailed, or sent a portion of his clothing to be bloodstained at a zâr.
-
-Afîfah married in due course a high official, and Barakah spent half the year with her. The mother had her little circle of old friends, and many protégés﻿—in particular the house of Ghandûr, whose firstborn, Ali, she regarded always as her son. Her age seemed not unhappy.
-
-===Chinese===
-然而这些奇思异想，也不过限于二十来家富贵宅门，便在那些人家，内宅生活也照旧运转。窗棂还是窗棂，面纱还是面纱，阉人照旧当差，纵然法令颁了一道又一道，也还留着少数奴隶；太太们照旧有她们的老兴致、老规矩、老风俗；还是那班老太婆，挨家挨户兜售新闻和荤话；迷信反倒比以往任何时候都昌盛。在法兰克文化里调教长大、非要丈夫私下里讲法语的小媳妇们，孩子一病，照样去问巫婆，或者把孩子的一件衣裳送去，叫它在扎尔仪式上沾上血。
-
-阿菲法到时嫁给了一位高官，巴拉卡一年里便有半年同她一起过。做母亲的有她自己一小圈老友，还有许多受她照拂的人——尤其是甘杜尔一家：他家头生的儿子阿里，她始终看作自己的儿子。她的晚年，看上去并不算不幸。
-
-===Original===
-On a summer evening, she was sitting on the roof of the old Pasha’s palace, watching the sunset with Gulbeyzah, Na’imah, and two of Yûsuf’s sisters who had come to visit her. Red light as of a conflagration shone around them. The shadow cast towards them by the parapet was vastly elongated and as black as ink. A tray with fruit and sherbet rested on the ground, and a slave-girl, squatting on her heels before them, awaiting their good pleasure to remove it, followed their conversation with an eager smile.
-
-The English had been five-and-twenty years in Cairo, and mighty changes had distressed the world of men, but the harem seemed changeless in its calm seclusion. Beliefs as old as Egypt lingered there, and new things introduced were made to serve old customs. Yet the ladies had been sighing at the growth of innovations.
-
-“Dost thou remember, O my sweet one, the little window in the servants’ passage where I used to sit and dream as a young maiden?” sighed Gulbeyzah. “Is it still there? I must go down and see it! And the little lover on the roof who waved his arms so wildly? I wonder did he die of me, the poor young man! Thou didst blame me for that small amusement; but, by Allah, girls in these days are less innocent. My granddaughters read French books till their brains are addled. They had better sit alone and dream as I did.”
-
-“The best of life is thinking with hands idle,” answered Na’imah. “All women do it, and so form their minds. But the girls today have no resources. They despise embroidery. They needs must be amused by some strange sight, excited by unhealthy reading, or they die of ennui.”
-
-===Chinese===
-一个夏日的傍晚，她坐在老帕夏宅邸的屋顶上，同古尔贝雅扎、纳伊玛（Na’imah），还有来看她的优素福的两个妹妹，一起望着日落。大火也似的红光罩着她们。女儿墙朝她们投来的影子拉得极长，黑得像墨。地上搁着一只托盘，盛着水果和果子露；一个小女奴蹲踞在她们跟前，只等她们兴尽了便好撤下，脸上带着热切的笑，听着她们谈话。
-
-英国人到开罗已经二十五年，翻天覆地的巨变搅扰了男人的世界，内宅却在它静穆的幽居里纹丝未改。与埃及一样古老的信仰在那里流连不去，新引进的东西，也都被拿来供旧风俗驱使。然而太太们一直在为种种新潮的滋长而叹息。
-
-“你还记得吗，我的心肝，仆人过道里那扇小窗？我做小姑娘的时候，常坐在那里做梦。”古尔贝雅扎叹道。“它还在吗？我一定得下去瞧瞧！还有屋顶上那个小情人，两条胳膊挥得那么疯？我真疑心他是为我死的，那可怜的年轻人！你那时还为那桩小小的消遣怪过我；可是凭安拉起誓，如今的女孩子们可不如我那时清白。我的孙女们读法国书，把脑子都读糊涂了。她们还不如像我当年那样，独自坐着做梦呢。”
-
-“人生至乐，就是闲着双手出神。”纳伊玛答道。“女人人人都这么着，心思也就这么养成。可如今的姑娘们全无寄托。她们瞧不起刺绣。她们非要有什么稀奇景儿逗趣，靠不健康的读物来刺激，不然就要闷死了。”
-
-===Original===
-“Look, look!” exclaimed Gulbeyzah suddenly.
-
-They all stared in the direction which her finger pointed.
-
-The slave, who had been waiting their good pleasure to remove the tray, had started up and stood against the parapet, looking out towards the sunset, with her back towards them. Both her arms were raised as for an incantation. The rosy light enveloped her as with a halo. Her shadow, grown enormous, covered half the roof.
-
-“I seek refuge in Allah. Is she worshipping the sun?” gasped Na’imah. “She should be punished for such gross impiety.”
-
-“She is going to give that crow his salutation,” said Gulbeyzah.
-
-The bird had wheeled away, but now drew near again.
-
-===Chinese===
-“看哪，看哪！”古尔贝雅扎忽然喊道。
-
-众人都朝她手指的方向望去。
-
-那个一直候着撤托盘的小女奴，这时已一跃而起，背朝她们立在女儿墙边，望着落日的方向。她双臂高举，仿佛在念诵咒文。玫瑰色的光把她整个人裹住，像一圈光轮。她那涨得巨大的影子，罩住了半个屋顶。
-
-“我求安拉庇佑。她莫不是在拜太阳？”纳伊玛倒吸一口气。“这样恶俗的不敬，该受责罚。”
-
-“她这是要向那只乌鸦行礼呢。”古尔贝雅扎说。
-
-那鸟儿本已盘旋远去，这时又飞近了。
-
-===Original===
-> “If good the news, O bird, alight and welcome;
- 
-
- If bad, draw up thy claws and hie away!”
-
-===Chinese===
-> “鸟儿啊，若是佳音，请落下来，受我欢迎；
- 
-
- 若是凶讯，就收起利爪，快快飞去！”
-
-===Original===
-The slave-girl having chanted the time-honoured formula, turned to resume her attitude of patient waiting. She grinned to find herself the object of all eyes.
-
-“I shamed him,” she remarked, with a wide flash of teeth, as she sat down once more.
-
-“Thou knowest the history﻿—not so, O my flower?” said Na’imah.
-
-“Umm ed-Dahak has related it a thousand times﻿—the Lord have mercy on her!” Barakah made answer in a tone of fond remembrance.
-
-===Chinese===
-小女奴唱罢这句世代相传的老话，便转过身去，重新摆出耐心等候的姿态。发觉自己成了众目所瞩，她咧嘴一笑。
-
-“我臊了他一臊。”她说着，齿光一闪，重新蹲坐下去。
-
-“这个典故你是知道的——对不对，我的花儿？”纳伊玛说。
-
-“乌姆·埃德-达哈克（Umm ed-Dahak）讲过它一千遍了——愿主怜悯她！”巴拉卡用一腔温存的怀念答道。
-
-===Original===
-“O light of my eyes, surely every woman here in Egypt knows it!” giggled Yûsuf’s youngest sister. “They say it has been handed down among us from the days of our lord Noah, when we sent up the petition.”
-
-“That every girl might be allowed four husbands?” asked Gulbeyzah.
-
-“More! more!﻿—or so old Umm ed-Dahak used to tell me﻿—as many as she could endure, my sweet!” laughed Barakah.
-
-“May Allah destroy the house of that most wicked crow, who has kept us waiting all these thousands of long years till now!” groaned Na’imah.
-
-===Chinese===
-“哦，我眼里的光，埃及这里的女人哪个不知道它！”优素福最小的妹妹咯咯笑道。“据说打从我们的主努哈的时代、我们递上那道请愿书的时候起，它就在我们中间一代代传了下来。”
-
-“就是求让每个姑娘准许配四个丈夫的那道？”古尔贝雅扎问。
-
-“不止！不止！——老乌姆·埃德-达哈克当年就是这样告诉我——她受得住多少，便有多少，我的心肝！”巴拉卡笑道。
-
-“愿安拉毁了那只最歹毒的乌鸦的家，害我们干等了这几千年漫长的岁月，一直等到今天！”纳伊玛呻吟道。
-
-===Original===
-“How long! How long, O Lord!” sighed out Gulbeyzah in a comic ecstasy.
-
-“Never in my time, that is certain, under Allah,” answered Barakah. “But perhaps you young ones.﻿ ﻿…”
-
-“Young ones! O Allah, listen to her! Ah, alas for us!” cried Yûsuf’s youngest sister, with a sobbing laugh. Whereat the ladies looked into each other’s faces, illumined by the greenish light which follows sunset. A silence and a shudder fell upon them.
-
-“Allah have mercy on us!” Gulbeyzah broke the stillness with a shrug. “Behold us finished for the joys of this low world.”
-
-“The praise to Allah!” answered Na’imah devoutly.
-
-They were all old withered bodies, for the grave.
-
-===Chinese===
-“还要多久！还要多久，哦，主啊！”古尔贝雅扎长叹一声，做出如痴如狂的可笑劲儿。
-
-“在我这辈子是等不上啦，这是千真万确的，凭安拉说。”巴拉卡答道。“不过你们这些年轻的，或许……”
-
-“年轻的！哦，安拉啊，听听她说的！唉，我们好苦哇！”优素福最小的妹妹喊道，笑声里带着呜咽。众夫人闻言面面相觑，落日之后那泛青的绿光照亮了她们的脸。一阵沉默、一阵战栗，落到她们身上。
-
-“安拉怜悯我们吧！”古尔贝雅扎耸了耸肩，打破了寂静。“瞧我们这份儿，尘世的乐子算是享到头了。”
-
-“赞美安拉！”纳伊玛虔诚地应道。
-
-她们个个都是衰老干瘪的身躯，只等着进坟墓了。
-
 ## XV / 十五
 
 ===Original===
@@ -3839,6 +3503,184 @@ The hour of trial came at length﻿—an anguish worse than death, succeeded by 
 
 考验的时辰终于来到——一场比死更甚的剧痛，随后继之以一片天堂般安宁的幸福。满宅欢呼雷动，产房里祝福纷落如雨，她由此知道，自己生了一个儿子。她望见格棂上傍晚的青色，听见疲倦的城市低语，如流水之声；她在巨大的满足中被摇哄着，沉沉睡去。
 
+## XIX / 十九
+
+===Original===
+
+Never in her life had Barakah seen so many strange old women. There were always four or five of them within her chamber, squatting on mats along the wall, conversing in low tones, ready at a breath to rearrange her pillows, or fetch some posset that was ordered for her. They were all of apelike ugliness, and, going barefoot, moved as noiselessly as ghosts.
+
+The Frankish doctor﻿—an Italian﻿—had pronounced her much too frail to nurse her baby﻿—a decision which excited such dependants of the house as were eligible for the post of foster-mother. This was a great prize, kinship by milk, among the Muslims, being esteemed as genuine and binding as by blood. The wet-nurse thus became a near relation of the family, and all her race had claims upon its bounty. Barakah felt jealous of the woman who usurped her function, till she heard from Fitnah Khânum that the choice had fallen on the wife of her old friend Ghandûr. The girl, a former slave of the harem, was then presented to her, the baby in her arms; and won her heart by her excessive gratitude. She was touched, too, by the transports of Ghandûr, who sang thanksgiving to her lattice in his simple way. His chant was something in this manner:
+
+===Chinese===
+
+巴拉卡有生以来，从没见过这么多古怪的老太婆。她房里总坐着四五个，蹲在沿墙的席子上低声交谈，一声招呼便随时替她重新摆好枕头，或去端为她配好的热奶饮。她们个个丑得像猿猴，赤着脚，走动起来悄无声息，如同鬼魅。
+
+法兰克医生——一位意大利人——判定她身子太弱，哺育不了自己的婴孩——这一裁断，让宅子里够格竞争乳母之位的仆妇们好一阵激动。这可是份厚赏：在穆斯林中间，乳汁结下的亲缘，被看得同血亲一样真切、一样有约束力。乳母就此成了这家亲近的亲戚，她全族的人都有权沾这家的恩泽。巴拉卡起初还嫉妒那个僭夺了她职分的女人，直到听菲特娜·哈努姆说，人选落在她老朋友甘杜尔的妻子身上。那姑娘原是内宅的一个奴婢，随即被领来见她，怀里抱着婴孩；她那过分的感激赢得了巴拉卡的心。甘杜尔欣喜若狂的样子也叫她感动，他用他那质朴的方式，对着她的窗棂唱起了谢恩歌。他唱的大致是这样：
+
+===Original===
+
+> “The sun is in my eyes! O happy day!
+ 
+
+ I grope as one half-blind. Behold the bounty of my lord!
+ 
+
+ I, the poor slave of Allah,
+ 
+
+ Am now the father of his son Abdallah,
+ 
+
+ My wife the mother of his son, by leave of Allah,
+ 
+
+ My little boy the brother of a child most blest, inshallah!
+ 
+
+ The gracious consort of my lord, istaghfar Allah!
+ 
+
+ Has granted to our lowliness a share in her good gift from Allah.
+ 
+
+ May Allah bless my lord and lady in their noble offspring, and preserve his life to be the luminary of our future days.”
+
+===Chinese===
+
+> “太阳晃花了我的眼！哦，快乐的日子！
+ 
+
+ 我像半盲的人一般摸索。看啊，我老爷的恩泽！
+ 
+
+ 我，安拉可怜的奴仆，
+ 
+
+ 如今做了他儿子阿卜杜拉的父亲，
+ 
+
+ 我的妻子做了他儿子的母亲，蒙安拉的允准，
+ 
+
+ 我的小子做了那至福孩子的兄弟，若安拉意欲！
+ 
+
+ 我老爷仁德的夫人，求安拉宽恕（istaghfar Allah）！
+ 
+
+ 竟恩准我们这份卑微，分沾她自安拉领受的厚礼。
+ 
+
+ 愿安拉降福我老爷和夫人，并他们尊贵的子嗣，保他长命，做我们往后岁月的明灯。”
+
+===Original===
+
+She liked to hear him, his voice so near at hand produced a sense of true devotion and security. Missing his chant upon the following day, she inquired what had become of him. She was informed that, consequent upon his wife’s preferment, he had been appointed to a small position in the Government. It made her sad.
+
+Her son was given over to the harem midwives to fulfil no end of ceremonies destined to frustrate the powers of evil. For a week he was not left alone or in the dark a single second. They carried him in a procession through the house, his future kingdom, and as each door was opened, sprinkled salt mixed with the seven seeds to exorcize the jinn who lurked within. Soon after birth his face had been defiled with certain powders, which Barakah could not persuade the women to wash off. It was a necessary precaution, they assured her, against jealous powers of darkness who, if they had an inkling of his beauty, would destroy him. Chief among these was the discarded wife of Adam, alluded to as El Carînah (the companion), the cause of man’s first fall, who hates Eve’s daughters and resents their great fertility. Where a child seems lovely and the mother shows delight in its appearance, she attacks them both; if, on the contrary, she sees it ugly and hears words of disappointment, she lets it live to spite the seed of Adam. For one so powerful, she must be very stupid to be taken in by such pretences, Barakah remarked; but they cried out that such was not the case, but Allah in His mercy had set limits to her sight and hearing. Each day the infant was the central figure in some ancient rite believed essential to its welfare.
+
+===Chinese===
+
+她喜欢听他唱；他的声音就在近旁，令人生出一种真切的虔敬与安稳之感。第二天没听见他的歌声，她便打听他去了哪里。有人告诉她，随着他妻子的高升，他已被安插进政府里的一个小职位。这让她难过。
+
+她的儿子被交给内宅的接生婆们，去履行没完没了的仪式，专为挫败邪魔之力。整整一个星期，没有一秒钟让他独处，也没有一秒让他待在黑暗里。她们抱着他巡行全宅——他未来的王国——每开一扇门，便撒上掺了七种籽实的盐，驱逐潜伏在门内的恶灵。出生后不久，他的脸便被抹上某些粉末，巴拉卡怎么也劝不动那些女人给洗掉。她们向她担保，这是必要的防备，防的是好妒的黑暗之力——它们若嗅出他的俊美，就会毁了他。其中的头一号，便是亚当被休弃的发妻，人称埃尔·卡里娜（El Carînah，“同伴”之意），人类最初堕落的根由；她恨夏娃的女儿们，忌恨她们旺盛的生育。哪里的孩子看着可爱、做母亲的又面露得意，她就对母子俩一齐下手；反之，她若见孩子生得丑、又听得失望的话，便放他活着，好气一气亚当的子孙。巴拉卡说，这样厉害的角色，竟会被这点伎俩瞒过，想必蠢得很；她们却叫嚷起来，说绝非如此，而是安拉大发慈悲，给她的眼和耳设了限度。每一天，这婴孩都是某项古老仪式的中心人物，那些仪式被信为他的福祉所系。
+
+===Original===
+
+As Barakah lay in bed and watched the pattern of the lattice, her whole existence passing like a dream before her, she sought to reconcile her former English with her present Eastern life. Her son was a fine boy, they all assured her. It saddened her that she had no relations of her own to take a pride in him. In this mood she asked Yûsuf to write a little note to Mrs. Cameron entreating her to come one day and see the baby. He did so, and the answer was that she would come with pleasure.
+
+Elated by the prospect of this visit, Barakah wished to have her offspring made presentable; but when she gave command to wash his face and wrap him in nice clothes, the goodies screamed aloud, and fetched the lady Fitnah to remonstrate with her. She gave way, perforce; and Mrs. Cameron beheld the infant at his worst.
+
+===Chinese===
+
+巴拉卡躺在床上，望着窗棂的格影，自己的一生如一场梦从眼前掠过，她想把自己前半生的英国旧我，同眼前的东方生活调和起来。她的儿子是个漂亮男孩——她们全都这样向她担保。难过的是，她自己没有亲族，不能为他骄傲。正是在这种心绪下，她请优素福写了张小便条给卡梅伦夫人，恳求她哪天过来瞧瞧婴儿。他写了，回话说她乐意前来。
+
+一想到这次造访，巴拉卡喜不自胜，想把孩子拾掇得体面些；可她一下令给孩子洗脸、裹上漂亮的衣裳，那班老妈子便高声尖叫起来，搬来菲特娜夫人劝阻她。她只得让步；卡梅伦夫人看到的，便是这婴孩最不堪的模样。
+
+===Original===
+
+The visitor was very kind in her address to Barakah; but, when she held the baby for a minute, looking down at it, the latter, watching keenly, saw upon her face a quiver of extreme disfavour mixed with pity. The whiteness of her hands and face showed the child yellow; Barakah had thought him white as snow till then. A flush of anger and humiliation reached her brain.
+
+“His face is dirty, the poor little one! Our Lord preserve him!” the visitor remarked in Arabic as she returned the baby to his nurse; at which there was an outburst of applause from the onlookers. They called down blessings on the lady’s head, desiring she might have herself a thousand children, not like this one, puny and unpleasant, but most beautiful.
+
+Barakah, consumed with rage, murmured hoarsely in response to Mrs. Cameron’s farewell. The moment she was gone she burst out weeping.
+
+===Chinese===
+
+访客对巴拉卡的言辞极尽亲切；可当她把婴儿抱了片刻、低头端详时，一旁冷眼紧盯的巴拉卡，看见她脸上掠过一丝极度的嫌恶，混着怜悯。她手和脸的白皙，衬得孩子发黄；在那之前，巴拉卡一直当他白得像雪。一股愤怒与屈辱的热血直冲上头。
+
+“他的脸脏兮兮的，可怜的小家伙！愿我们的主保佑他！”访客用阿拉伯语说着，把婴孩交还给他的乳母；这话博得旁观众人一阵喝彩。她们连声为夫人祝祷，愿她自己生上一千个孩子，个个不像这一个——又羸弱又不讨喜——而是漂亮极了。
+
+巴拉卡强压怒火，哑着嗓子含混地应答卡梅伦夫人的道别。她一走，巴拉卡便放声大哭。
+
+===Original===
+
+“She did not like the child! She scorned my son, because he is not altogether white as she is.”
+
+“Thou mistakest, O my dear! Be comforted!” cried Fitnah Khânum, while the other women round her exchanged pitying glances.
+
+“Thou art not yet perfect in our prudent customs; but thy friend, though not a Muslimah, has learnt them, having been much longer in the land. Hast thou forgotten my instructions touching El Carînah? Nor is she alone to be redoubted, since Allah Himself abhors a boastful spirit, and dishonours those who make too much of any creature.﻿ ﻿…”
+
+“O Lord! I know all that!” wailed Barakah. “But she disliked my child, despised him! I﻿—I saw it!”
+
+===Chinese===
+
+“她不喜欢这孩子！她看轻我的儿子，就因为他不像她那样浑身白。”
+
+“你弄错了，哦，亲爱的！想开些！”菲特娜·哈努姆喊道，周围的其余女人交换着怜悯的眼色。
+
+“你还未尽通我们这些谨慎的风俗；可你的朋友虽非穆斯林女子（Muslimah），却也学会了，因为她在这片土地上住得久得多。你可忘了我关于埃尔·卡里娜的那番叮嘱？何况要忌惮的还不止她一个，因为安拉自己也厌恶自夸的心，贬辱那些把任何造物夸得太甚的人。……”
+
+“哦，主啊！这些我都知道！”巴拉卡哭喊道。“可她不喜欢我的孩子，看轻他！我——我亲眼看见的！”
+
+===Original===
+
+Conviction that the portion of the human race from which she sprang beheld her son as little better than a monkey, tortured Barakah. She had looked upon him as a mediator, but now sought revenge. Hot, feverish dreams of hate disturbed her rest; and when a spell of khamsîn weather robbed the world of energy she grew as weak and fretful as her thoughts were wild.
+
+Already Barakah had kept her bed a fortnight longer than any Eastern woman would have dreamt of doing after childbirth. The lady Fitnah, seeing she did not gain strength, believed that some debilitating vile afrît was in her. The Frankish doctor said there was no cause for fear. She called him fool and worse, in her own circle; since by his disregard or ignorance of pious formulas he had left the door ajar for evil spirits. Resolved to stop the mischief, when no man was by she hung a plant of garlic in the room, burnt potent odours till its air grew suffocating, and dosed the patient with a paste compounded of the dust of mummies mixed with human milk. When these means failed to drive away the enemy, she sat down in despair among her cronies, and braced herself to try the last resort of all.
+
+===Chinese===
+
+她由此确信，自己出身的那一族人，把她儿子看得比猴子好不了多少；这念头折磨着巴拉卡。她本把他当作联结两边的中间人，如今却一心复仇。炽热狂乱的仇恨之梦搅扰她的安眠；待到一阵喀姆辛（khamsîn）热风天气夺去全世界的元气，她便愈发虚弱烦躁，恰如她的思绪一般狂乱。
+
+巴拉卡产后卧床，早已比任何东方女人梦中所敢想的多躺了半个月。菲特娜夫人见她不见起色，认定她体内盘着某个蚀人元气的下作阿弗里特妖灵。法兰克医生说没有可惧之处。她在自己的圈子里骂他是蠢货，还有更难听的；因为他无视或不懂敬神的仪轨，等于给邪灵留了半掩的门。她决心堵住这祸患，趁没有男人在旁，在屋里挂起一整棵大蒜，焚烧浓烈的香气，直到满屋空气令人窒息，又给病人灌下一种用木乃伊粉末调着人乳做成的膏糊。这些法子都赶不走那仇敌，她便绝望地在老姐妹们中间坐下，横下心来试那万不得已的最后一招。
+
+===Original===
+
+This was the “zâr”﻿—a very awful ceremony, of which she was exceedingly afraid. Her wish to hold it in the house﻿—risking the Pasha’s favour, and her life through terror﻿—was proof of her devoted love for Barakah. The dear one must be healed at any price.
+
+Accordingly, she summoned negresses of those who hold familiar intercourse with demons, bought a kid and several fowls alive, and made arrangements to secure the sickroom to herself and her confederates for two good hours upon a certain afternoon.
+
+===Chinese===
+
+这就是扎尔——一场可怖至极的仪式，她对它怕得要命。她偏要在这宅子里行它——冒着失掉帕夏恩宠、因恐惧而送命的风险——正证明了她对巴拉卡的挚爱。这位心爱的人儿，无论如何也要治好。
+
+于是她唤来几个黑人女子——正是那类与魔鬼过从甚密的——买了一只小山羊和几只活鸡，又安排妥当，要在某个下午把病房包占下来，归她和她的同伙们足足用上两个钟头。
+
+===Original===
+
+Barakah was roused out of a troubled sleep by women moving out the furniture from both bedchamber and salon, and covering the floor with worn-out linen and the cheapest matting. They went, and she lay wondering, when Fitnah Khânum came and bade her have no fear. The ceremony she was going to witness was a potent medicine, well calculated to restore her health completely. Many servants, female children, and familiars of the household trooped in with noiseless feet and squatted down along the wall. Then came a group of half a dozen negresses, fantastically dressed in rags of finery, with ringing anklets; one of whom embraced a struggling little goat, while the others bore live chickens by the feet. Bold-eyed and with a swaggering gait, they marched up to the bed, and seemed to offer up the fowls and kid to Barakah, who could not understand the words they uttered in a screeching chant. They then danced back to the adjoining room, of which the door stood open. Upon the threshold madness seemed to seize them. They fell upon the kid with cries of glee. The creature, bleating piteously, was flung into an earthen bowl placed there in readiness. Amid mad laughter knives were brandished and brought down, hands helping to extract the creature’s life. The fowls were likewise gashed and torn asunder; the matting round grew foul with steaming entrails. Another minute and the slayers reappeared, their black arms purpled to the elbow, dripping blood, their faces and their lips defiled with it; and then began a devilish dance of self-abandonment, all the more horrible for its approach to beauty. The sleek skin of the dancers caught blue lights; their fixed eyes gleamed enormous, like those painted on the lids of mummies. Barakah believed herself in hell, forever lost; it was as if an iron hand compressed her throat. Her heart beat wildly. One of the women, the most shameless, lurched towards her, stretching out a bloodstained hand. Her heart gave one tremendous beat and then stood still.
+
+===Chinese===
+
+巴拉卡从纷乱的睡梦中惊醒，女人们正把家具从卧室和客厅里搬出去，往地上铺破旧的亚麻布和最便宜的草席。她们去了，她躺着纳闷，菲特娜·哈努姆便走来，嘱咐她别怕。她即将亲眼目睹的这场仪式，是一剂猛药，保管能让她的身子完全康复。宅子里许多仆人、女童和常来常往的熟人蹑着脚鱼贯而入，沿墙蹲坐。随后来了六个黑人女子，穿着绫罗的破片扮出的奇装异服，脚镯叮当作响；其中一个怀里搂着一只挣扎的小山羊，其余的手里倒提着活鸡。她们眼神泼辣，步态张扬，一路走到床前，仿佛是把鸡和羊献上给巴拉卡，口中尖声唱着什么，她一句也听不懂。接着她们舞回隔壁的房间，那边的门敞开着。一上门槛，疯狂似乎攫住了她们。她们欢呼着扑向那小山羊。那生灵哀哀地叫着，被扔进一只预先备好的陶盆。疯狂的笑声中，刀子挥起又落下，一双手也上来帮着结果它的性命。那些鸡同样被剁开、撕碎；四周的草席被冒着热气的肠肚弄得污秽不堪。又过了一分钟，杀生者们重新露面，黑色的手臂直到肘弯都染成了紫红，滴着血，脸上唇上尽是血污；随后开始了一场自弃的魔舞，因其逼近于美而愈发骇人。舞者们光洁的皮肤映出幽蓝的光；她们僵直的眼睛瞪得灼灼极大，就像画在木乃伊眼睑上的那些。巴拉卡只当自己落进了地狱，永世沉沦；仿佛一只铁手扼住了她的喉咙。她的心狂跳。其中一个最不知羞的女人，踉跄着朝她走来，伸出一只血污的手。她的心猛跳了一下，随即停住了。
+
+===Original===
+
+When she recovered consciousness it was to find the lady Fitnah bending over her. The negresses had gone, the room was cleansed, the furniture replaced exactly as before. She might have thought she had been dreaming had not Yûsuf’s mother whispered eagerly:
+
+“Breathe not a word to Yûsuf or our lord the Pasha. Deny by Allah that thou sawest anything. If not, the afrît which we have with pains extracted will return and kill thee.”
+
+In her weak state of mind, oppressed with dreadful and disgusting images, Barakah believed the words and shuddered. She was ill for weeks.
+
+===Chinese===
+
+她恢复知觉时，发现菲特娜夫人正俯身望着她。黑人女子们已经走了，屋子收拾干净了，家具原封不动地放回了原处。若不是优素福的母亲急切地附耳低语，她简直要以为自己做了一场梦：
+
+“对优素福和帕夏老爷一个字也休提。凭安拉起誓，一口咬定你什么也没看见。不然的话，我们费尽力气拔除的那阿弗里特妖灵就会回来，要了你的命。”
+
+巴拉卡心神虚弱，被可怕又可憎的景象压着，信了这话，打了个寒噤。她一病便是好几个星期。
+
 ## XX / 二十
 
 ===Original===
@@ -4393,108 +4235,6 @@ Muhammad lived, for which his mother gave wild thanks to Allah, and performed a 
 
 穆罕默德活了下来。为这个，他母亲向安拉发了狂似地道谢，把悬心吊胆时许下的一百件善举一一行了个遍。可一年之后，她的小女儿就死于同一场灾殃；此后经年，她又接连被它夺走了五个孩子。
 
-## XXIX / 二十九
-===Original===
-News from the world of men reached the harem like voices from the street without. From time to time some item, interesting them, was cried in tones of censure or approval; but always in a manner of abstraction. This apathy arose from centuries of strict seclusion, in which, through change of dynasties and strife of factions, the privilege of the harem had been respected. The women felt that politics could not come near them; the government which ruled the men was none of theirs. A realm within the realm, they had their own excitements, their own concerns of life and death and amorous crime. Events the most important failed to move them, while trifling breaches of religion or old custom caused a vast commotion in that nursery of fanaticism.
-
-One day, when Barakah was out driving in her carriage, she was stopped near Abdîn palace by the pressure of excited crowds and heard the sounds of angry tumult. The driver backed the horses and then turned. On reaching home she asked the eunuch of the matter.
-
-He shrugged: “It is the soldiers, O my lady. They are angry at the coming of the Frank commissioners.”
-===Chinese===
-男人世界的消息传进哈雷姆，就像墙外街上的声响。时或有条新闻叫她们感兴趣，被人以非难或赞许的口吻传说着；却总带着一种心不在焉的神气。这种冷漠，源自数百年严格的深闺幽闭——其间任凭王朝更迭、党争纷起，哈雷姆的特权始终备受尊重。女人们觉得政治挨不着她们的身；统治男人们的那个政府，同她们毫不相干。国中之国，她们自有自己的骚动，自有自己的生死大事与情爱罪案。天大的事件也打动不了她们，倒是些微违犯教门或古礼的小事，会在这狂热的温床里掀起滔天的波澜。
-
-一天，巴拉卡乘车外出，在阿布丁宫（Abdîn）附近被激动的人群堵住去路，听见了怒气冲冲的喧嚷。车夫勒马倒退，随后掉头折返。到家以后，她问那阉人是怎么回事。
-
-他耸耸肩：“是士兵们闹事，我的夫人。他们是冲着法兰克专员们的到来在动怒。”
-===Original===
-It was then that she presumed to question Yûsuf, and learnt that two commissioners, one French, one English, had come to take control of the finances of the country. The Khedive, that jovial libertine and spendthrift, was now bankrupt. The Europeans, as his creditors, assumed the reins.
-
-“But why the English?” questioned Barakah with irritation, for up to then the French alone had been a power in Egypt.
-
-“Wallahi, just because their men are clever,” was the answer. “They bought up all our Sovereign’s shares in the canal. Their guile is great, but greater Allah’s mercy, for the arrival of these Franks is good for me. Knowing both their languages I am put forward to receive them, and so rise in honour.”
-
-In fact, a few days later he was made a Pasha.
-===Chinese===
-就是在那时，她才大着胆子去问优素福，这才知道来了两位专员，一位法国人，一位英国人，是来接管这个国家财政的。赫迪夫——那位快活的浪荡子和败家子——如今破产了。欧洲人作为他的债主，接过了缰绳。
-
-“可为什么还有英国人？”巴拉卡愠怒地质问，因为在那以前，埃及称得上势力的唯有法国一家。
-
-“凭安拉，就因为他们的人精明，”对方这样回答。“他们把咱们君王名下的运河股份全数买了去。他们的狡诈固然厉害，安拉的仁慈却更伟大，因为这些法兰克人一来，于我反倒有好处。两国语言我都通晓，便被推举出来接待他们，身价也就随之水涨船高。”
-
-果然，没过几天，他被封为帕夏。
-===Original===
-But Barakah could not regard the case thus philosophically. The intrusion of the English frightened her. If they should ever come to lord it in the country her degradation would be unendurable. She confided her displeasure to Muhammad, who took an interest in politics as schoolboys will. He bade her have no fear; the Muslims would destroy them presently. The women told her God would intervene. But things went rapidly from bad to worse.
-
-Since a French force under Bonaparte had entered Cairo, before the era of Muhammad Ali, no such fury had possessed the world of women as that which seized them on the deposition of the Khedive Ismaîl. Whatever touched the majesty of El Islam excited them; vile infidels had here contrived the downfall of a Muslim ruler. And there ensued a host of innovations, in which the hand of unbelief was plainly visible.
-
-The slave-trade had been formally abolished under Ismaîl, to please the Franks, but with the customary wink of that facetious monarch. The trade continued gaily with his sly connivance. Now, in his son’s reign, it began to be suppressed in earnest. The slaves themselves were loud in lamentation. When it was known that slavery itself was menaced, the harem chattered like ten thousand angry parrots.
-===Chinese===
-巴拉卡却不能这样达观地看待这件事。英国人的闯入令她心惊。倘若他们有朝一日当真在这个国家作威作福，她所受的屈辱将叫她无法忍受。她把自己的不快说给穆罕默德听；这孩子对政治的热衷，正像学童们惯有的那样。他叫她不必害怕；穆斯林们很快就会把他们收拾掉。女人们对她说，真主自会出面干预。可时局急转直下，一天坏似一天。
-
-自从当年波拿巴率法军开进开罗——那还在穆罕默德·阿里当政之前——女人的世界就不曾像赫迪夫伊斯梅尔被废黜时这样怒火中烧过。凡是触动伊斯兰威严的事都叫她们激动；卑劣的异教徒这回竟设局搞垮了一位穆斯林君主。随后又来了一连串的新政，其中分明可见不信教者插手的痕迹。
-
-奴隶贸易在伊斯梅尔治下就曾为讨好法兰克人明令废止，只是那位爱打趣的君王照例眨了眨眼。买卖在他的默许下欢欢喜喜照做不误。如今到了他儿子在位，才当真查禁起来。奴隶们自己反倒放声哀叹。待到风闻奴隶制度本身也危在旦夕，整座哈雷姆便像一万只怒气冲冲的鹦鹉一般聒噪起来。
-===Original===
-“The Lord have mercy on us! It is gross impiety,” screamed Fitnah Khânum. “Does not the august Koran lay down strict rules for the control of slaves? Is it not therefore Allah’s will that they exist?”
-
-“The trade in slaves is holy,” cried Gulbeyzah; “bringing every year a thousand converts out of heathendom. If some are slain, it is no matter, since the death of heathens is uncounted, like the death of beasts. Without the cruel raids, the bloodshed, the survivors had not known salvation. Praise be to Allah, they cannot suppress the trade in us white people, since a father’s right to sell his child resides in nature. Only since the English meddle do we hear such wickedness.”
-===Chinese===
-“愿真主怜悯我们！这是大大的不敬啊，”菲特娜·哈努姆尖叫道。“尊贵的《古兰经》难道没有定下管束奴隶的严规吗？那么他们存在，岂不正是安拉的意旨？”
-
-“奴隶买卖是神圣的，”古尔贝雅扎喊道，“它每年从异教之地带来上千个皈依的人。纵使有些人死在半路也不要紧，异教徒的死是不上数的，如同牲口的死一般。若没有那些残酷的掳掠、那些流血，活下来的人便无从得救。赞美安拉，他们禁绝不了买卖咱们白人的这门生意，因为父亲卖儿女的权利原是天经地义。打从英国人插手以来，咱们才听得见这样的邪说。”
-===Original===
-Besides the slave-trade, good old customs were abolished﻿—one ceremony called the trampling, in particular, in which a sheik, renowned for piety, was wont to ride on horseback over strewn believers. Some people thought the world was coming to an end, and looked for the appearance of the final prophet. The times were full of omens, portents, monstrous births. The French and English, in collusion, gave command in Egypt; the monarch was a puppet in their hands. The apathy of men amazed the women looking on. The good Khedive appeared a devil to those hot noncombatants; rebellion a plain duty upon all believers. They prayed for a deliverer to be raised up; and in the absence of the prophet whom they half expected, applauded the exertions of a simple soldier, who ventured to oppose the wicked rulers.
-===Chinese===
-除了奴隶买卖，一些古老的好风俗也被废除了——尤其是一种称作“践踏礼”（the trampling）的仪式：一位以虔诚著称的谢赫（sheik），惯常策马从横陈于地的信众身上踏过。有些人以为世界末日到了，巴望最后那位先知现身。时世满是凶兆、异象和怪胎。法国人和英国人串通一气，在埃及发号施令；君主成了他们手中的傀儡。男子们的麻木不仁，叫旁观的妇女们骇然。好端端的赫迪夫，在这些激昂的局外看客眼里俨然是个魔鬼；造反则是全体信士一桩义不容辞的本分。她们祈求上天使一位救主兴起；在她们半心巴望的那位先知迟迟不至时，便为一位敢与那班恶主相抗的寻常军人的奔走喝彩。
-===Original===
-With the exception of some Turks, who sneered from pride of race, the whole harem acclaimed Arâbi from his first appearance as a champion. The women viewed the question very simply. Here, on one hand, was a man who wished to free the land from foreign interference, whose cry of Egypt for the Egyptians, must mean Egypt for the Muslims, since the Copts were nobody; on the other, an infirm, if not a wicked, ruler who was letting all the privilege of El Islam be torn away. In vain their men assured them the Khedive was a good Muslim, and only deferential to the Franks from sheer expediency; that Arâbi’s faction was the work of clever rascals, and boasted not one man of solid parts. They took religious ground and would not listen. They taught their children to admire Arâbi. Muhammad, now a student in the school of war, assisted by his faithful Ali, fought five boys who dared to ridicule the peasant soldier. Though beaten many times the two did not give way, though Ali, for his own part, would have fled thrice over. But Muhammad was indomitable. Bruised and bleeding, he returned with fury to the charge, till his opponents fled in pure religious terror of such dauntless rage. A few weeks later the whole land was cringing before Arâbi’s power. And then excitements followed thick and fast. Muhammad brought his mother all the latest rumours. One day it was:
-===Chinese===
-除了几个出于种族傲慢而嗤之以鼻的土耳其人，全哈雷姆从阿拉比（Arâbi）一露面就把他当作英雄来拥戴。女人们看这问题简单得很。一边，是一个要把这片土地从外国干涉中解救出来的人，他喊的“埃及人的埃及”，必定就是“穆斯林的埃及”，因为科普特人压根算不得数；另一边，是一个软弱——若不说邪恶——的君主，眼睁睁听任伊斯兰的种种特权被人一一撕去。家中的男人们再三向她们保证，说赫迪夫是个好穆斯林，对法兰克人低声下气不过是权宜之计；又说阿拉比一党是几个精明的无赖捣鼓出来的，拿不出一个有真才实干的人。全是白费唇舌。她们占定宗教的立场，什么也听不进去。她们教孩子们敬慕阿拉比。穆罕默德如今是战争学校的学生，在忠心的阿里帮拳下，同五个敢笑话那农夫军人的男孩干了一仗又一仗。虽说屡屡吃亏，两个人也不肯退让，尽管就阿里本心而论，他早想逃上三回了。可穆罕默德是不屈不挠的。他带着一身青肿和血污，一次次怒气冲冲地扑上去再战，直打得对手们对这股无畏的狂怒生出由衷的宗教恐惧，抱头逃散。几星期后，整个国家都在阿拉比的威势面前俯首帖耳。跟着，种种叫人兴奋的消息接踵而至。穆罕默德把最新的传闻一条条带给他母亲。有一天他说：
-===Original===
-“Great tidings, O my mother! All the Franks are flying! Ali and I have been to watch them at the railway station. Such a crowd! The faithful, past all patience, have risen up at Tantah and Iskenderîyeh and slain thousands of them.”
-
-A number of the loyal Turks were also flying. Amînah Khânum and Bedr-ul-Budûr came to take leave of Barakah. They were bound for Alexandria, in the train of the Khedive, and thence would take ship for Constantinople if things grew no better. Muhammad, when informed of their departure, rendered praise to Allah.
-
-“They are vanquished,” he remarked. “But would to Allah that we had more Turks on our side. These fellahin, though braggarts, are great cowards. They need the whip to urge them into battle. I, who am half a Turk and half an Englishman, cannot endure the sluggishness of this Nile mud.”
-===Chinese===
-“天大的喜信，母亲大人！法兰克人全在逃命啦！我和阿里到火车站看他们来着。好大的一群人！信士们在坦塔（Tantah）和伊斯肯德利耶（Iskenderîyeh，即亚历山大港）忍无可忍，奋起暴动，杀掉了他们好几千人。”
-
-一批效忠王室的土耳其人也在逃。阿米娜·哈努姆和白德尔-布杜尔来向巴拉卡辞行。她们要随赫迪夫的行列前往亚历山大港，倘若时局不见好转，再从那里搭船去君士坦丁堡。穆罕默德得悉她们要走，口口声声赞美安拉。
-
-“他们是败定了，”他议论道，“但愿安拉保佑，咱们这边多些土耳其人才好。这些费拉农人虽说会吹，胆子却小得可怜，得拿鞭子抽着才肯上阵。我呢，半个土耳其人半个英国人，实在受不得这尼罗河淤泥的疲沓劲儿。”
-===Original===
-The boy forgot the portion of his blood which was derived from Fitnah Khânum, his paternal grandmother. It was Nile mud of the thickest, but it did not show in him. All hot and noble counsels moved him to enthusiasm; the lukewarm and the philosophical enraged his soul. Stupidity or insolence in an inferior he could not brook. If his commands were not obeyed at once and with intelligence, he struck hard with the first instrument that came to hand, and called down Allah’s wrath on the offender. The old Pasha was delighted by those outbursts, as showing the commanding spirit of his Turkish race.
-
-“When all these lowborn troubles have passed over, we must procure him some small government,” he said to Yûsuf, who acquiesced with a pathetic smile. He had not that supreme contempt for the Egyptian rebels which kept his aged father calm amid the storm. He held a good position, and he feared to lose it; whereas his father had retired from public life.
-===Chinese===
-这孩子忘了他血脉里承自祖母菲特娜·哈努姆的那一份。那原是最浓稠的尼罗河淤泥，只是在他身上不显罢了。一切热烈而高贵的议论都叫他热血沸腾；不温不火与达观冷静之论则激得他心头火起。下人的愚钝或无礼，他一刻也容不得。他的吩咐若不立刻被机灵地照办，他便抄起手边头一件家什狠狠打下去，还求安拉降怒于那冒犯的人。老帕夏见了这些发作欢喜得很，说这显出了他土耳其血统的统帅气魄。
-
-“等这些出身微贱的家伙闹出的乱子都过去了，咱们得给他谋个一官半职，”他对优素福说。优素福报以一丝可怜的微笑，默认了。他对埃及叛党没有他老父那一份极度的蔑视——正是那份蔑视，让老人在风暴之中安之若素。他身居好差事，唯恐失掉；他父亲却早已退出宦途。
-===Original===
-Barakah delighted in her son’s account of the disorders. His excitement and the animation of each glance and gesture provided her with pictures upon which she brooded in the vacancy of summer days. The air which drifted through her lattice was oppressive, the sunlight like a furnace fire without; the voices of the street complained of dust and heat; the ceaseless buzz of flies benumbed the brain; the call for water rang incessantly through all the house, and even Umm ed-Dahak felt too weak to talk. But Barakah was happy, since Muhammad spent much time with her, finding her conversation more congenial to his patriotic mood than that of Yûsuf. In his absence she lay still and smoked, and quenched her thirst at frequent intervals, taking scant notice of her little daughter﻿—the only other of her many children who had managed to survive the second year. Umm ed-Dahak loved the child and schooled her privately, telling her stories of man’s love and woman’s duty, and teaching her to pose and ogle in the proper way. But for the rest she was of no importance; Muhammad’s known affection for her was her only merit.
-===Chinese===
-巴拉卡津津有味地听儿子讲那些乱子。他的兴奋，他顾盼举手之间的一颦一动，在她眼前展开一幅幅图画，供她在夏日空落落的光阴里细细咀嚼。从花窗飘进来的空气沉滞闷人，窗外的日光像炉膛里的火；街上一片声地抱怨着尘土和酷热；苍蝇无休无止的嗡嗡叫人头脑发木；要水的呼唤在整座宅子里响个不停，连乌姆·埃德-达哈克也懒怠开口了。巴拉卡却是快活的，因为穆罕默德有许多时光守着她，觉得同她说话比同优素福说话更合他爱国的兴致。他不在跟前时，她便静静躺着抽烟，隔一会儿便饮点什么解渴，几乎不大理会她的小女儿——她那一大群孩子里，除了穆罕默德，唯独这一个熬过了两岁。乌姆·埃德-达哈克疼这孩子，私下里调教她，给她讲男人的爱情和女人的本分的故事，教她怎样摆姿势、递眼色才算合乎体统。除此之外，这孩子无足轻重；穆罕默德疼爱她乃是人人皆知的，这便是她唯一的可取之处了。
-===Original===
-One afternoon Muhammad came in with a mien of wild excitement and, having kissed his mother’s hand, cried out:
-
-“Most dreadful news! O horror! O revenge! The English have destroyed Iskenderîyeh with their cruel guns! The English only, since the French, more honourable, fled from the hateful sight with tears of shame. Simply because the forts were being mended, and work was not relaxed at their command. But, praise to Allah, we have hurt them also. Quite half their fleet has been destroyed by our brave fire. After this, we give no quarter﻿—no, by Allah! It is holy war. Muhammad Tewfik is proclaimed a scoundrel. Our Arâbi is Dictator. The army is to be augmented fourfold by forced levies. I met a boy, no older than myself, who goes to fight. I go this minute to implore my father to let me likewise join the army in the field.”
-===Chinese===
-一天下午，穆罕默德带着狂热的兴奋神色走进来，吻过母亲的手，大声嚷道：
-
-“最可怕的消息！哦，可恨！哦，报仇啊！英国人用他们狠毒的炮火毁了伊斯肯德利耶！只英国人一家干的，法国人还要些脸面，含着羞愧的眼泪躲开了那可憎的场面。就因为炮台正在修缮，他们下了命令，工事也没有停。可是，赞美安拉，咱们也伤了他们：他们整整一半的舰队，叫咱们英勇的炮火给报销了。从此以后，咱们绝不留情——不，凭安拉！这是圣战。穆罕默德·陶菲克被宣布为恶棍。咱们的阿拉比做了独裁者。军队要用强征扩充四倍。我碰上一个年纪不比我大的男孩，就要上阵去了。我这会儿就去求父亲，让他准我也一样投军出征。”
-===Original===
-“Thy age is but fifteen. O Lord, he must not go!” cried out his mother in an agony of apprehension.
-
-“I am a man full-grown, proficient in all exercises that belong to war. As young as I are going. Think, it is against the English, O my mother﻿—thy vile enemies!”
-
-Embracing her without a thought for her despair, he left her in great haste to find his father.
-===Chinese===
-“你才十五岁。天哪，万万不能让他去！”他母亲忧惧万分地喊道。
-
-“我是十足的成年人了，凡属战争的操练样样在行。同我一般年纪的都在去呢。想想吧，这是打英国人，哦母亲——你那些狠毒的仇敌！”
-
-他搂了她一下，全不顾她的绝望，急匆匆丢下她，找他父亲去了。
-
 ## XXV / 二十五
 ===Original===
 Her boy was her delight in life. No other woman was allowed to scold him. When Yûsuf slapped him in the cause of order, which happened often, for the child was naughty, she made it up to him with sugarplums and fond caresses. In his father’s absence Muhammad was the lord of the harem; all vied to please him. His foster-mother and the servants told him fairy stories in which good children killed all kinds of monsters. One, which he never tired of hearing, ended thus:
@@ -4968,6 +4708,108 @@ The lover-like, protecting air became him rarely.
 “别难过，心爱的，这不是你的过错。同学们讥笑皈依的人；可是不要紧。我仍旧要一口咬定，你生来就走在这正道上了。你永远是我最亲爱的母亲，又受疼爱，又受敬重。”
 
 那副情人似的、护佑人的神气，在他身上难得地相称。
+
+## XXIX / 二十九
+===Original===
+News from the world of men reached the harem like voices from the street without. From time to time some item, interesting them, was cried in tones of censure or approval; but always in a manner of abstraction. This apathy arose from centuries of strict seclusion, in which, through change of dynasties and strife of factions, the privilege of the harem had been respected. The women felt that politics could not come near them; the government which ruled the men was none of theirs. A realm within the realm, they had their own excitements, their own concerns of life and death and amorous crime. Events the most important failed to move them, while trifling breaches of religion or old custom caused a vast commotion in that nursery of fanaticism.
+
+One day, when Barakah was out driving in her carriage, she was stopped near Abdîn palace by the pressure of excited crowds and heard the sounds of angry tumult. The driver backed the horses and then turned. On reaching home she asked the eunuch of the matter.
+
+He shrugged: “It is the soldiers, O my lady. They are angry at the coming of the Frank commissioners.”
+===Chinese===
+男人世界的消息传进哈雷姆，就像墙外街上的声响。时或有条新闻叫她们感兴趣，被人以非难或赞许的口吻传说着；却总带着一种心不在焉的神气。这种冷漠，源自数百年严格的深闺幽闭——其间任凭王朝更迭、党争纷起，哈雷姆的特权始终备受尊重。女人们觉得政治挨不着她们的身；统治男人们的那个政府，同她们毫不相干。国中之国，她们自有自己的骚动，自有自己的生死大事与情爱罪案。天大的事件也打动不了她们，倒是些微违犯教门或古礼的小事，会在这狂热的温床里掀起滔天的波澜。
+
+一天，巴拉卡乘车外出，在阿布丁宫（Abdîn）附近被激动的人群堵住去路，听见了怒气冲冲的喧嚷。车夫勒马倒退，随后掉头折返。到家以后，她问那阉人是怎么回事。
+
+他耸耸肩：“是士兵们闹事，我的夫人。他们是冲着法兰克专员们的到来在动怒。”
+===Original===
+It was then that she presumed to question Yûsuf, and learnt that two commissioners, one French, one English, had come to take control of the finances of the country. The Khedive, that jovial libertine and spendthrift, was now bankrupt. The Europeans, as his creditors, assumed the reins.
+
+“But why the English?” questioned Barakah with irritation, for up to then the French alone had been a power in Egypt.
+
+“Wallahi, just because their men are clever,” was the answer. “They bought up all our Sovereign’s shares in the canal. Their guile is great, but greater Allah’s mercy, for the arrival of these Franks is good for me. Knowing both their languages I am put forward to receive them, and so rise in honour.”
+
+In fact, a few days later he was made a Pasha.
+===Chinese===
+就是在那时，她才大着胆子去问优素福，这才知道来了两位专员，一位法国人，一位英国人，是来接管这个国家财政的。赫迪夫——那位快活的浪荡子和败家子——如今破产了。欧洲人作为他的债主，接过了缰绳。
+
+“可为什么还有英国人？”巴拉卡愠怒地质问，因为在那以前，埃及称得上势力的唯有法国一家。
+
+“凭安拉，就因为他们的人精明，”对方这样回答。“他们把咱们君王名下的运河股份全数买了去。他们的狡诈固然厉害，安拉的仁慈却更伟大，因为这些法兰克人一来，于我反倒有好处。两国语言我都通晓，便被推举出来接待他们，身价也就随之水涨船高。”
+
+果然，没过几天，他被封为帕夏。
+===Original===
+But Barakah could not regard the case thus philosophically. The intrusion of the English frightened her. If they should ever come to lord it in the country her degradation would be unendurable. She confided her displeasure to Muhammad, who took an interest in politics as schoolboys will. He bade her have no fear; the Muslims would destroy them presently. The women told her God would intervene. But things went rapidly from bad to worse.
+
+Since a French force under Bonaparte had entered Cairo, before the era of Muhammad Ali, no such fury had possessed the world of women as that which seized them on the deposition of the Khedive Ismaîl. Whatever touched the majesty of El Islam excited them; vile infidels had here contrived the downfall of a Muslim ruler. And there ensued a host of innovations, in which the hand of unbelief was plainly visible.
+
+The slave-trade had been formally abolished under Ismaîl, to please the Franks, but with the customary wink of that facetious monarch. The trade continued gaily with his sly connivance. Now, in his son’s reign, it began to be suppressed in earnest. The slaves themselves were loud in lamentation. When it was known that slavery itself was menaced, the harem chattered like ten thousand angry parrots.
+===Chinese===
+巴拉卡却不能这样达观地看待这件事。英国人的闯入令她心惊。倘若他们有朝一日当真在这个国家作威作福，她所受的屈辱将叫她无法忍受。她把自己的不快说给穆罕默德听；这孩子对政治的热衷，正像学童们惯有的那样。他叫她不必害怕；穆斯林们很快就会把他们收拾掉。女人们对她说，真主自会出面干预。可时局急转直下，一天坏似一天。
+
+自从当年波拿巴率法军开进开罗——那还在穆罕默德·阿里当政之前——女人的世界就不曾像赫迪夫伊斯梅尔被废黜时这样怒火中烧过。凡是触动伊斯兰威严的事都叫她们激动；卑劣的异教徒这回竟设局搞垮了一位穆斯林君主。随后又来了一连串的新政，其中分明可见不信教者插手的痕迹。
+
+奴隶贸易在伊斯梅尔治下就曾为讨好法兰克人明令废止，只是那位爱打趣的君王照例眨了眨眼。买卖在他的默许下欢欢喜喜照做不误。如今到了他儿子在位，才当真查禁起来。奴隶们自己反倒放声哀叹。待到风闻奴隶制度本身也危在旦夕，整座哈雷姆便像一万只怒气冲冲的鹦鹉一般聒噪起来。
+===Original===
+“The Lord have mercy on us! It is gross impiety,” screamed Fitnah Khânum. “Does not the august Koran lay down strict rules for the control of slaves? Is it not therefore Allah’s will that they exist?”
+
+“The trade in slaves is holy,” cried Gulbeyzah; “bringing every year a thousand converts out of heathendom. If some are slain, it is no matter, since the death of heathens is uncounted, like the death of beasts. Without the cruel raids, the bloodshed, the survivors had not known salvation. Praise be to Allah, they cannot suppress the trade in us white people, since a father’s right to sell his child resides in nature. Only since the English meddle do we hear such wickedness.”
+===Chinese===
+“愿真主怜悯我们！这是大大的不敬啊，”菲特娜·哈努姆尖叫道。“尊贵的《古兰经》难道没有定下管束奴隶的严规吗？那么他们存在，岂不正是安拉的意旨？”
+
+“奴隶买卖是神圣的，”古尔贝雅扎喊道，“它每年从异教之地带来上千个皈依的人。纵使有些人死在半路也不要紧，异教徒的死是不上数的，如同牲口的死一般。若没有那些残酷的掳掠、那些流血，活下来的人便无从得救。赞美安拉，他们禁绝不了买卖咱们白人的这门生意，因为父亲卖儿女的权利原是天经地义。打从英国人插手以来，咱们才听得见这样的邪说。”
+===Original===
+Besides the slave-trade, good old customs were abolished﻿—one ceremony called the trampling, in particular, in which a sheik, renowned for piety, was wont to ride on horseback over strewn believers. Some people thought the world was coming to an end, and looked for the appearance of the final prophet. The times were full of omens, portents, monstrous births. The French and English, in collusion, gave command in Egypt; the monarch was a puppet in their hands. The apathy of men amazed the women looking on. The good Khedive appeared a devil to those hot noncombatants; rebellion a plain duty upon all believers. They prayed for a deliverer to be raised up; and in the absence of the prophet whom they half expected, applauded the exertions of a simple soldier, who ventured to oppose the wicked rulers.
+===Chinese===
+除了奴隶买卖，一些古老的好风俗也被废除了——尤其是一种称作“践踏礼”（the trampling）的仪式：一位以虔诚著称的谢赫（sheik），惯常策马从横陈于地的信众身上踏过。有些人以为世界末日到了，巴望最后那位先知现身。时世满是凶兆、异象和怪胎。法国人和英国人串通一气，在埃及发号施令；君主成了他们手中的傀儡。男子们的麻木不仁，叫旁观的妇女们骇然。好端端的赫迪夫，在这些激昂的局外看客眼里俨然是个魔鬼；造反则是全体信士一桩义不容辞的本分。她们祈求上天使一位救主兴起；在她们半心巴望的那位先知迟迟不至时，便为一位敢与那班恶主相抗的寻常军人的奔走喝彩。
+===Original===
+With the exception of some Turks, who sneered from pride of race, the whole harem acclaimed Arâbi from his first appearance as a champion. The women viewed the question very simply. Here, on one hand, was a man who wished to free the land from foreign interference, whose cry of Egypt for the Egyptians, must mean Egypt for the Muslims, since the Copts were nobody; on the other, an infirm, if not a wicked, ruler who was letting all the privilege of El Islam be torn away. In vain their men assured them the Khedive was a good Muslim, and only deferential to the Franks from sheer expediency; that Arâbi’s faction was the work of clever rascals, and boasted not one man of solid parts. They took religious ground and would not listen. They taught their children to admire Arâbi. Muhammad, now a student in the school of war, assisted by his faithful Ali, fought five boys who dared to ridicule the peasant soldier. Though beaten many times the two did not give way, though Ali, for his own part, would have fled thrice over. But Muhammad was indomitable. Bruised and bleeding, he returned with fury to the charge, till his opponents fled in pure religious terror of such dauntless rage. A few weeks later the whole land was cringing before Arâbi’s power. And then excitements followed thick and fast. Muhammad brought his mother all the latest rumours. One day it was:
+===Chinese===
+除了几个出于种族傲慢而嗤之以鼻的土耳其人，全哈雷姆从阿拉比（Arâbi）一露面就把他当作英雄来拥戴。女人们看这问题简单得很。一边，是一个要把这片土地从外国干涉中解救出来的人，他喊的“埃及人的埃及”，必定就是“穆斯林的埃及”，因为科普特人压根算不得数；另一边，是一个软弱——若不说邪恶——的君主，眼睁睁听任伊斯兰的种种特权被人一一撕去。家中的男人们再三向她们保证，说赫迪夫是个好穆斯林，对法兰克人低声下气不过是权宜之计；又说阿拉比一党是几个精明的无赖捣鼓出来的，拿不出一个有真才实干的人。全是白费唇舌。她们占定宗教的立场，什么也听不进去。她们教孩子们敬慕阿拉比。穆罕默德如今是战争学校的学生，在忠心的阿里帮拳下，同五个敢笑话那农夫军人的男孩干了一仗又一仗。虽说屡屡吃亏，两个人也不肯退让，尽管就阿里本心而论，他早想逃上三回了。可穆罕默德是不屈不挠的。他带着一身青肿和血污，一次次怒气冲冲地扑上去再战，直打得对手们对这股无畏的狂怒生出由衷的宗教恐惧，抱头逃散。几星期后，整个国家都在阿拉比的威势面前俯首帖耳。跟着，种种叫人兴奋的消息接踵而至。穆罕默德把最新的传闻一条条带给他母亲。有一天他说：
+===Original===
+“Great tidings, O my mother! All the Franks are flying! Ali and I have been to watch them at the railway station. Such a crowd! The faithful, past all patience, have risen up at Tantah and Iskenderîyeh and slain thousands of them.”
+
+A number of the loyal Turks were also flying. Amînah Khânum and Bedr-ul-Budûr came to take leave of Barakah. They were bound for Alexandria, in the train of the Khedive, and thence would take ship for Constantinople if things grew no better. Muhammad, when informed of their departure, rendered praise to Allah.
+
+“They are vanquished,” he remarked. “But would to Allah that we had more Turks on our side. These fellahin, though braggarts, are great cowards. They need the whip to urge them into battle. I, who am half a Turk and half an Englishman, cannot endure the sluggishness of this Nile mud.”
+===Chinese===
+“天大的喜信，母亲大人！法兰克人全在逃命啦！我和阿里到火车站看他们来着。好大的一群人！信士们在坦塔（Tantah）和伊斯肯德利耶（Iskenderîyeh，即亚历山大港）忍无可忍，奋起暴动，杀掉了他们好几千人。”
+
+一批效忠王室的土耳其人也在逃。阿米娜·哈努姆和白德尔-布杜尔来向巴拉卡辞行。她们要随赫迪夫的行列前往亚历山大港，倘若时局不见好转，再从那里搭船去君士坦丁堡。穆罕默德得悉她们要走，口口声声赞美安拉。
+
+“他们是败定了，”他议论道，“但愿安拉保佑，咱们这边多些土耳其人才好。这些费拉农人虽说会吹，胆子却小得可怜，得拿鞭子抽着才肯上阵。我呢，半个土耳其人半个英国人，实在受不得这尼罗河淤泥的疲沓劲儿。”
+===Original===
+The boy forgot the portion of his blood which was derived from Fitnah Khânum, his paternal grandmother. It was Nile mud of the thickest, but it did not show in him. All hot and noble counsels moved him to enthusiasm; the lukewarm and the philosophical enraged his soul. Stupidity or insolence in an inferior he could not brook. If his commands were not obeyed at once and with intelligence, he struck hard with the first instrument that came to hand, and called down Allah’s wrath on the offender. The old Pasha was delighted by those outbursts, as showing the commanding spirit of his Turkish race.
+
+“When all these lowborn troubles have passed over, we must procure him some small government,” he said to Yûsuf, who acquiesced with a pathetic smile. He had not that supreme contempt for the Egyptian rebels which kept his aged father calm amid the storm. He held a good position, and he feared to lose it; whereas his father had retired from public life.
+===Chinese===
+这孩子忘了他血脉里承自祖母菲特娜·哈努姆的那一份。那原是最浓稠的尼罗河淤泥，只是在他身上不显罢了。一切热烈而高贵的议论都叫他热血沸腾；不温不火与达观冷静之论则激得他心头火起。下人的愚钝或无礼，他一刻也容不得。他的吩咐若不立刻被机灵地照办，他便抄起手边头一件家什狠狠打下去，还求安拉降怒于那冒犯的人。老帕夏见了这些发作欢喜得很，说这显出了他土耳其血统的统帅气魄。
+
+“等这些出身微贱的家伙闹出的乱子都过去了，咱们得给他谋个一官半职，”他对优素福说。优素福报以一丝可怜的微笑，默认了。他对埃及叛党没有他老父那一份极度的蔑视——正是那份蔑视，让老人在风暴之中安之若素。他身居好差事，唯恐失掉；他父亲却早已退出宦途。
+===Original===
+Barakah delighted in her son’s account of the disorders. His excitement and the animation of each glance and gesture provided her with pictures upon which she brooded in the vacancy of summer days. The air which drifted through her lattice was oppressive, the sunlight like a furnace fire without; the voices of the street complained of dust and heat; the ceaseless buzz of flies benumbed the brain; the call for water rang incessantly through all the house, and even Umm ed-Dahak felt too weak to talk. But Barakah was happy, since Muhammad spent much time with her, finding her conversation more congenial to his patriotic mood than that of Yûsuf. In his absence she lay still and smoked, and quenched her thirst at frequent intervals, taking scant notice of her little daughter﻿—the only other of her many children who had managed to survive the second year. Umm ed-Dahak loved the child and schooled her privately, telling her stories of man’s love and woman’s duty, and teaching her to pose and ogle in the proper way. But for the rest she was of no importance; Muhammad’s known affection for her was her only merit.
+===Chinese===
+巴拉卡津津有味地听儿子讲那些乱子。他的兴奋，他顾盼举手之间的一颦一动，在她眼前展开一幅幅图画，供她在夏日空落落的光阴里细细咀嚼。从花窗飘进来的空气沉滞闷人，窗外的日光像炉膛里的火；街上一片声地抱怨着尘土和酷热；苍蝇无休无止的嗡嗡叫人头脑发木；要水的呼唤在整座宅子里响个不停，连乌姆·埃德-达哈克也懒怠开口了。巴拉卡却是快活的，因为穆罕默德有许多时光守着她，觉得同她说话比同优素福说话更合他爱国的兴致。他不在跟前时，她便静静躺着抽烟，隔一会儿便饮点什么解渴，几乎不大理会她的小女儿——她那一大群孩子里，除了穆罕默德，唯独这一个熬过了两岁。乌姆·埃德-达哈克疼这孩子，私下里调教她，给她讲男人的爱情和女人的本分的故事，教她怎样摆姿势、递眼色才算合乎体统。除此之外，这孩子无足轻重；穆罕默德疼爱她乃是人人皆知的，这便是她唯一的可取之处了。
+===Original===
+One afternoon Muhammad came in with a mien of wild excitement and, having kissed his mother’s hand, cried out:
+
+“Most dreadful news! O horror! O revenge! The English have destroyed Iskenderîyeh with their cruel guns! The English only, since the French, more honourable, fled from the hateful sight with tears of shame. Simply because the forts were being mended, and work was not relaxed at their command. But, praise to Allah, we have hurt them also. Quite half their fleet has been destroyed by our brave fire. After this, we give no quarter﻿—no, by Allah! It is holy war. Muhammad Tewfik is proclaimed a scoundrel. Our Arâbi is Dictator. The army is to be augmented fourfold by forced levies. I met a boy, no older than myself, who goes to fight. I go this minute to implore my father to let me likewise join the army in the field.”
+===Chinese===
+一天下午，穆罕默德带着狂热的兴奋神色走进来，吻过母亲的手，大声嚷道：
+
+“最可怕的消息！哦，可恨！哦，报仇啊！英国人用他们狠毒的炮火毁了伊斯肯德利耶！只英国人一家干的，法国人还要些脸面，含着羞愧的眼泪躲开了那可憎的场面。就因为炮台正在修缮，他们下了命令，工事也没有停。可是，赞美安拉，咱们也伤了他们：他们整整一半的舰队，叫咱们英勇的炮火给报销了。从此以后，咱们绝不留情——不，凭安拉！这是圣战。穆罕默德·陶菲克被宣布为恶棍。咱们的阿拉比做了独裁者。军队要用强征扩充四倍。我碰上一个年纪不比我大的男孩，就要上阵去了。我这会儿就去求父亲，让他准我也一样投军出征。”
+===Original===
+“Thy age is but fifteen. O Lord, he must not go!” cried out his mother in an agony of apprehension.
+
+“I am a man full-grown, proficient in all exercises that belong to war. As young as I are going. Think, it is against the English, O my mother﻿—thy vile enemies!”
+
+Embracing her without a thought for her despair, he left her in great haste to find his father.
+===Chinese===
+“你才十五岁。天哪，万万不能让他去！”他母亲忧惧万分地喊道。
+
+“我是十足的成年人了，凡属战争的操练样样在行。同我一般年纪的都在去呢。想想吧，这是打英国人，哦母亲——你那些狠毒的仇敌！”
+
+他搂了她一下，全不顾她的绝望，急匆匆丢下她，找他父亲去了。
 
 ## XXX / 三十
 ===Original===
@@ -5546,90 +5388,6 @@ Innumerable ranks of horsemen passed, dust-stained and weary, with faces resolut
 
 “英国人！安拉啊，救救我！”巴拉卡喃喃道。直到那一刻，她才想起还有战争这回事。
 
-## XXXIX / 三十九
-
-===Original===
-“You asked for a private interview. It is a little unusual, I believe, in this country; but I granted your request upon the understanding that you have important secrets to communicate, as stated in your letter. Let me see﻿—ah, here it is!”
-
-The English official﻿—a broad-shouldered, fresh-complexioned man inclined to baldness﻿—having studied her appearance through a monocle, let fall that weapon and, disturbing papers on his desk, produced the letter she had written to him, which looked somehow pitiful.
-
-“I am an English lady. My name is Mary Smith. I did a very wicked thing. I turned Muhammadan, and married a Turkish gentleman, a Pasha, here in Cairo. I want to leave him and return to Christianity. I am an English lady, by name Mary Smith; not what they call me. I am prepared to take my oath that this is true, and Mrs. Cameron can tell you﻿—I must get away!”
-
-===Chinese===
-“你要求单独会面。我相信，这在这个国家多少有些不寻常；但我应允了你的请求，依据的是你在信中的申明——你有重要的机密要相告。让我瞧瞧——啊，在这儿！”
-
-那位英国官员——一个宽肩膀、面色红润、头顶见稀的男人——先用单片眼镜端详了一番她的模样，随后放下那件武器，翻乱桌上的公文，找出她写给他的那封信；那信瞧着竟有几分可怜。
-
-我是个英国女人。我的名字是玛丽·史密斯。我做了一件十分罪恶的事。我皈依了伊斯兰，在开罗这里嫁给了一位土耳其绅士、一位帕夏。我要离开他，回到基督教里来。我是英国女人，名叫玛丽·史密斯；不是他们叫我的那个名字。我情愿起誓证明这是真的，卡梅伦夫人可以对您说——我必须逃出去！
-
-===Original===
-“What is all this, and who is Mrs. Cameron? In what way does your private history concern me? I beg you to pass on to the important statement which you have to make.”
-
-“I ask your help to get away from the harem.”
-
-At that the Englishman resumed his eyeglass and surveyed her with a slight gape of amazement.
-
-The scene of conversation was a large room, sparsely furnished with a desk, a table and a few plain chairs. The light from the high window shone on Barakah who, to prove that she was really English, had removed her face-veil. The critic’s wondering stare first made her conscious of the discrepancy with her request of highly raddled cheeks and lips, and kohled eyes﻿—the touches Umm ed-Dahak had declared so beautiful. She was not a European any longer. Her very words resounded with a foreign accent. From the moment of her entering the presence of this hateful man, she had been persuaded of the folly of her errand, out of heart with it. Her speech, when uttered, carried no conviction.
-
-===Chinese===
-“这都是些什么话？卡梅伦夫人又是谁？你的私事与我有什么相干？我请你还是言归正传，说说你有必要申明的重要事项吧。”
-
-“我请求您帮我离开这内宅。”
-
-听了这话，那英国人重新举单片眼镜，微微张着嘴，惊讶地打量她。
-
-交谈的场所是一间大屋，陈设寥寥：一张书桌、一张桌子和几把素净的椅子。高窗透下的光正照在巴拉卡身上——为了证明自己真是英国人，她已摘去了面纱。这位品评者惊异的凝视，才使她头一回意识到，这一身妆扮与自己的请求多么不称：双颊和嘴唇涂得俗艳，眼睛描着眼墨——正是乌姆·埃德-达哈克夸为极美的那些妆点。她已经不再是个欧洲人了。她一开口，字字都带着外国腔。从踏进这个可憎男人面前的那一刻起，她便已明白此行的荒唐，心灰意冷了。话出了口，也全无说服力。
-
-===Original===
-“Indeed, indeed, I am an Englishwoman,” she persisted, with a kind of whimper. “I want to get away from here and lead a Christian life.”
-
-But while she spoke the words her hands were busy readjusting the white muslin mouth-veil as a step towards going.
-
-The great official shrugged his shoulders “Is that all you have to say?”
-
-“Perhaps﻿—I mean, I know that I did wrong to come here.” She was quivering from head to foot with shame. The act of sitting on a chair embarrassed her. She was completely out of touch with English ways.
-
-===Chinese===
-“真的，真的，我是个英国女人，”她近乎呜咽地坚持道。“我要离开这儿，过基督徒的生活。”
-
-可话音未落，她的双手已忙着重新掩好那方白色细纱的口纱，权作离去的第一步。
-
-这位大官员耸了耸肩。“你要说的就这些吗？”
-
-“也许——我是说，我知道自己上这儿来是错了。”她羞得从头到脚直打颤。坐椅子这个动作也叫她局促不安。她与英国人的规矩已全然隔膜了。
-
-===Original===
-“Well, I don’t quite see what I can do for you,” said her appraiser, in a tone of bland reproach. “You see we are here as guardians of the laws and customs of the country. We could hardly, therefore, interfere in a case such as yours﻿—a harem quarrel. As for the religious controversy, I can tell you we avoid it like hot coals. Our one desire is to uphold the institutions of the country. Really, my dear lady, I think the only thing for you to do is to go straight home and make the best of it.”
-
-At that she rose. He passed before her to the door and held it open. She thought of offering her hand, but his grand bow forbade it; and she went out in profound humiliation.
-
-“Well, art thou happy?” chuckled Umm ed-Dahak, still believing that she was the servant of a criminal intrigue. She prattled merrily till they regained the carriage and were driving homeward, when she noticed that her lady trembled and looked sad.
-
-“Alas!” she cried. “My dove, my poor one, is it so? Woe, woe for womankind! There comes a time to all of us when love escapes.”
-
-===Chinese===
-“这个嘛，我实在看不出能为你做点什么，”她那位品评者用一种温和的责备口吻说道。“你要明白，我们在这里是本国法律和风俗的守护者。因此，像你这样的案子——一场内宅口角——我们几乎无从干预。至于宗教上的争执，我可以告诉你，我们避之犹如烫手的火炭。我们唯一的愿望，就是维护这个国家的种种制度。说真的，亲爱的女士，我看你唯一可走的路，就是径直回家去，将就着把日子过好。”
-
-听了这话，她站起身来。他抢在她前头走到门边，替她拉开门。她本想伸手相握，却被他那堂皇的一躬止住了；她便在深深的屈辱中走了出去。
-
-“怎么样，您称心了吗？”乌姆·埃德-达哈克窃笑着问，心里还当自家主母是在为一桩犯罪的密谋跑腿。她一路絮絮地说笑，直到两人重新登上马车、往家赶去，才发觉她的夫人浑身发抖、面带愁容。
-
-“哎呀！”她叫道。“我的鸽子，我可怜的人儿，当真如此吗？悲哉，悲哉，我们女人家！我们谁都有爱情悄然溜走的那一天。”
-
-===Original===
-But Barakah surveyed a wider disillusion.
-
-Until just now she had been strong in the conceit that she was different from Eastern women, recognizably of higher race. From her dreams with Umm ed-Dahak, built on memories of Mrs. Cameron’s entreaties and the Consul’s arguments, she had derived the notion that she was of value to the English, who would fain reclaim her. Now that mirage, born of the sleepy harem atmosphere, was swept away; and she was nothing. With English people, she would always long for Orientals; with Orientals, feel a yearning for the life of Europe.
-
-And in religion, likewise, she was nothing. A Christian by conviction after years of scoffing, she was doomed to play the part of a Muhammadan, to lose her soul. And she was glad to be returning to the life so lately dreaded, the vision of herself in English eyes had so appalled her. Well, she was nothing, and her soul of small account. The harem was her natural home; the teaching of the wise and kindly Prophet her protection. She now beheld the vanity of all her struggles, the vulgarity of much concern about the future. God was merciful! In self-annihilation there was peace. Thus through her striving after Christianity she reached at last the living heart of El Islam.
-
-===Chinese===
-巴拉卡眼里映出的，却是一场更广大的幻灭。
-
-直到方才，她还固守着一股自矜：觉得自己与东方女子不同，一望便知属于更高的种族。在与乌姆·埃德-达哈克共做的那些梦里——那梦建立在卡梅伦夫人的恳求和领事的说辞之上——她得出了这样的念头：她对英国人自有价值，他们会乐意把她收回去。如今，那生于昏昏欲睡的内宅氛围中的海市蜃楼被一扫而空；她什么也不是了。与英国人相处，她会永远渴念东方人；与东方人相处，又会向往欧洲的生活。
-
-在宗教上，她同样什么也不是。嘲弄了多年之后诚心归信了基督，她却注定要扮演一个穆斯林，注定要失去自己的灵魂。而她竟庆幸就要回到不久前还惧怕的生活里去——她自己在英国人眼中的模样，已把她吓成这样。罢了，她什么也不是，她的灵魂也无足轻重。内宅是她天生的家；那位睿智仁厚的先知的教诲，是她的庇护。她如今看清了自己一切挣扎的虚妄，看清了为未来操心劳神的庸人自扰。真主是慈悲的！在自我的泯灭中有安宁。就这样，经由她对基督教的苦苦追求，她终于抵达了伊斯兰教那活的心灵。
-
 ## XXXV / 三十五
 
 ===Original===
@@ -6101,3 +5859,245 @@ The street in blazing sunlight was flowing with a many-coloured crowd, which kep
 
 ===Chinese===
 烈日灼灼的街上，流动着五彩斑斓的人群，嘁嘁喳喳嚷个不停，闹得巴拉卡没法凝神细想。她预先排演过的那一幕场面，此刻显得荒唐可笑。她一阵惊慌，只想回头；可是乌姆·埃德-达哈克在肘边低声替她壮胆。转眼间，她已走进一道大门，门里是一个宽阔的石厅，士兵们在厅里懒懒散散地倚着。乌姆·埃德-达哈克一招手，其中一个士兵迎上前来。老太婆便走到一边，在门槛上蹲下身来；巴拉卡吓得半死，独自一人被领了进去。
+
+## XXXIX / 三十九
+
+===Original===
+“You asked for a private interview. It is a little unusual, I believe, in this country; but I granted your request upon the understanding that you have important secrets to communicate, as stated in your letter. Let me see﻿—ah, here it is!”
+
+The English official﻿—a broad-shouldered, fresh-complexioned man inclined to baldness﻿—having studied her appearance through a monocle, let fall that weapon and, disturbing papers on his desk, produced the letter she had written to him, which looked somehow pitiful.
+
+“I am an English lady. My name is Mary Smith. I did a very wicked thing. I turned Muhammadan, and married a Turkish gentleman, a Pasha, here in Cairo. I want to leave him and return to Christianity. I am an English lady, by name Mary Smith; not what they call me. I am prepared to take my oath that this is true, and Mrs. Cameron can tell you﻿—I must get away!”
+
+===Chinese===
+“你要求单独会面。我相信，这在这个国家多少有些不寻常；但我应允了你的请求，依据的是你在信中的申明——你有重要的机密要相告。让我瞧瞧——啊，在这儿！”
+
+那位英国官员——一个宽肩膀、面色红润、头顶见稀的男人——先用单片眼镜端详了一番她的模样，随后放下那件武器，翻乱桌上的公文，找出她写给他的那封信；那信瞧着竟有几分可怜。
+
+我是个英国女人。我的名字是玛丽·史密斯。我做了一件十分罪恶的事。我皈依了伊斯兰，在开罗这里嫁给了一位土耳其绅士、一位帕夏。我要离开他，回到基督教里来。我是英国女人，名叫玛丽·史密斯；不是他们叫我的那个名字。我情愿起誓证明这是真的，卡梅伦夫人可以对您说——我必须逃出去！
+
+===Original===
+“What is all this, and who is Mrs. Cameron? In what way does your private history concern me? I beg you to pass on to the important statement which you have to make.”
+
+“I ask your help to get away from the harem.”
+
+At that the Englishman resumed his eyeglass and surveyed her with a slight gape of amazement.
+
+The scene of conversation was a large room, sparsely furnished with a desk, a table and a few plain chairs. The light from the high window shone on Barakah who, to prove that she was really English, had removed her face-veil. The critic’s wondering stare first made her conscious of the discrepancy with her request of highly raddled cheeks and lips, and kohled eyes﻿—the touches Umm ed-Dahak had declared so beautiful. She was not a European any longer. Her very words resounded with a foreign accent. From the moment of her entering the presence of this hateful man, she had been persuaded of the folly of her errand, out of heart with it. Her speech, when uttered, carried no conviction.
+
+===Chinese===
+“这都是些什么话？卡梅伦夫人又是谁？你的私事与我有什么相干？我请你还是言归正传，说说你有必要申明的重要事项吧。”
+
+“我请求您帮我离开这内宅。”
+
+听了这话，那英国人重新举单片眼镜，微微张着嘴，惊讶地打量她。
+
+交谈的场所是一间大屋，陈设寥寥：一张书桌、一张桌子和几把素净的椅子。高窗透下的光正照在巴拉卡身上——为了证明自己真是英国人，她已摘去了面纱。这位品评者惊异的凝视，才使她头一回意识到，这一身妆扮与自己的请求多么不称：双颊和嘴唇涂得俗艳，眼睛描着眼墨——正是乌姆·埃德-达哈克夸为极美的那些妆点。她已经不再是个欧洲人了。她一开口，字字都带着外国腔。从踏进这个可憎男人面前的那一刻起，她便已明白此行的荒唐，心灰意冷了。话出了口，也全无说服力。
+
+===Original===
+“Indeed, indeed, I am an Englishwoman,” she persisted, with a kind of whimper. “I want to get away from here and lead a Christian life.”
+
+But while she spoke the words her hands were busy readjusting the white muslin mouth-veil as a step towards going.
+
+The great official shrugged his shoulders “Is that all you have to say?”
+
+“Perhaps﻿—I mean, I know that I did wrong to come here.” She was quivering from head to foot with shame. The act of sitting on a chair embarrassed her. She was completely out of touch with English ways.
+
+===Chinese===
+“真的，真的，我是个英国女人，”她近乎呜咽地坚持道。“我要离开这儿，过基督徒的生活。”
+
+可话音未落，她的双手已忙着重新掩好那方白色细纱的口纱，权作离去的第一步。
+
+这位大官员耸了耸肩。“你要说的就这些吗？”
+
+“也许——我是说，我知道自己上这儿来是错了。”她羞得从头到脚直打颤。坐椅子这个动作也叫她局促不安。她与英国人的规矩已全然隔膜了。
+
+===Original===
+“Well, I don’t quite see what I can do for you,” said her appraiser, in a tone of bland reproach. “You see we are here as guardians of the laws and customs of the country. We could hardly, therefore, interfere in a case such as yours﻿—a harem quarrel. As for the religious controversy, I can tell you we avoid it like hot coals. Our one desire is to uphold the institutions of the country. Really, my dear lady, I think the only thing for you to do is to go straight home and make the best of it.”
+
+At that she rose. He passed before her to the door and held it open. She thought of offering her hand, but his grand bow forbade it; and she went out in profound humiliation.
+
+“Well, art thou happy?” chuckled Umm ed-Dahak, still believing that she was the servant of a criminal intrigue. She prattled merrily till they regained the carriage and were driving homeward, when she noticed that her lady trembled and looked sad.
+
+“Alas!” she cried. “My dove, my poor one, is it so? Woe, woe for womankind! There comes a time to all of us when love escapes.”
+
+===Chinese===
+“这个嘛，我实在看不出能为你做点什么，”她那位品评者用一种温和的责备口吻说道。“你要明白，我们在这里是本国法律和风俗的守护者。因此，像你这样的案子——一场内宅口角——我们几乎无从干预。至于宗教上的争执，我可以告诉你，我们避之犹如烫手的火炭。我们唯一的愿望，就是维护这个国家的种种制度。说真的，亲爱的女士，我看你唯一可走的路，就是径直回家去，将就着把日子过好。”
+
+听了这话，她站起身来。他抢在她前头走到门边，替她拉开门。她本想伸手相握，却被他那堂皇的一躬止住了；她便在深深的屈辱中走了出去。
+
+“怎么样，您称心了吗？”乌姆·埃德-达哈克窃笑着问，心里还当自家主母是在为一桩犯罪的密谋跑腿。她一路絮絮地说笑，直到两人重新登上马车、往家赶去，才发觉她的夫人浑身发抖、面带愁容。
+
+“哎呀！”她叫道。“我的鸽子，我可怜的人儿，当真如此吗？悲哉，悲哉，我们女人家！我们谁都有爱情悄然溜走的那一天。”
+
+===Original===
+But Barakah surveyed a wider disillusion.
+
+Until just now she had been strong in the conceit that she was different from Eastern women, recognizably of higher race. From her dreams with Umm ed-Dahak, built on memories of Mrs. Cameron’s entreaties and the Consul’s arguments, she had derived the notion that she was of value to the English, who would fain reclaim her. Now that mirage, born of the sleepy harem atmosphere, was swept away; and she was nothing. With English people, she would always long for Orientals; with Orientals, feel a yearning for the life of Europe.
+
+And in religion, likewise, she was nothing. A Christian by conviction after years of scoffing, she was doomed to play the part of a Muhammadan, to lose her soul. And she was glad to be returning to the life so lately dreaded, the vision of herself in English eyes had so appalled her. Well, she was nothing, and her soul of small account. The harem was her natural home; the teaching of the wise and kindly Prophet her protection. She now beheld the vanity of all her struggles, the vulgarity of much concern about the future. God was merciful! In self-annihilation there was peace. Thus through her striving after Christianity she reached at last the living heart of El Islam.
+
+===Chinese===
+巴拉卡眼里映出的，却是一场更广大的幻灭。
+
+直到方才，她还固守着一股自矜：觉得自己与东方女子不同，一望便知属于更高的种族。在与乌姆·埃德-达哈克共做的那些梦里——那梦建立在卡梅伦夫人的恳求和领事的说辞之上——她得出了这样的念头：她对英国人自有价值，他们会乐意把她收回去。如今，那生于昏昏欲睡的内宅氛围中的海市蜃楼被一扫而空；她什么也不是了。与英国人相处，她会永远渴念东方人；与东方人相处，又会向往欧洲的生活。
+
+在宗教上，她同样什么也不是。嘲弄了多年之后诚心归信了基督，她却注定要扮演一个穆斯林，注定要失去自己的灵魂。而她竟庆幸就要回到不久前还惧怕的生活里去——她自己在英国人眼中的模样，已把她吓成这样。罢了，她什么也不是，她的灵魂也无足轻重。内宅是她天生的家；那位睿智仁厚的先知的教诲，是她的庇护。她如今看清了自己一切挣扎的虚妄，看清了为未来操心劳神的庸人自扰。真主是慈悲的！在自我的泯灭中有安宁。就这样，经由她对基督教的苦苦追求，她终于抵达了伊斯兰教那活的心灵。
+
+## XL / 四十
+
+===Original===
+It was strange how, with her broken spirit, she regained a kindly interest in all around her. She had found the keynote of harem existence﻿—resignation; not merely passive, but exultant as an act of worship. The gross, full-blooded speech, the something cruel in these women, which in the day of sentimental pride had seemed intolerable, was but the natural outcome of relentless vision. In the first fervour of her self-abasement she stood beside the deathbed of Murjânah Khânum, watched her last struggle, and endured the death-room orgies without flinching. Thenceforth she took up the old Muslim standpoint, denouncing all the fallacies of Europe. Having won from Yûsuf the confession that he kept three other women, she had them brought to the old Pasha’s palace, where she lived thenceforward, to rid his dealings of the surreptitiousness which smacks of vice. She received them sometimes in her rooms, and took benignant notice of their children, but remained aloof. They called her “the great lady,” and deferred to her.
+
+When the festivals of visitation of the dead came round, she would withdraw into the tomb for days together, but showed no mournfulness at other seasons. When Englishwomen called on her (as sometimes happened, for Yûsuf held a high position in the Government), she spoke in stilted French, and never hinted that she knew their language, or was other than the thing she seemed﻿—a Turkish lady. She felt assured that, had she carried out her plan and fled to Europe after her son’s death, she would have gone mad in that sentimental atmosphere with all her memories. More than the English, she disliked some French and German ladies who, without renouncing their religion or their nationality, had married Muslims. These, in their visits, showed a curiosity, and used a tone of patronage, which was offensive. Of races less exclusive than the English, they kept their European friends, maintained their liberty. They had no real conception of the harem life.
+
+===Chinese===
+说来奇怪，她心已摧折，反倒重新对周遭一切生出一种亲切的兴趣。她找到了内宅生存的要义——顺从；不止是消极的顺从，而是欢欣踊跃、当作一场敬拜来行的顺从。这些女人粗豪血气的言语，她们身上那一点残酷，在她自伤自怜的年月里原是难以容忍的，如今看来，不过是无情洞见的自然结果。在自甘卑下的最初热忱里，她守在穆尔贾娜·哈努姆的临终榻旁，看着她最后的挣扎，眼睛也不眨一下地受住了停灵房里那场放浪的喧闹。从那以后，她站上了旧日穆斯林的立场，痛斥欧洲的一切谬见。她从优素福口中问出了他另养着三个女人的实话，便把她们接进老帕夏的宅邸——她自己此后便住在那里——好除去他行事中那股透着邪僻味的鬼祟气。她有时在自己房里接见她们，对她们的孩子也和颜悦色地垂顾一二，却始终保持着距离。她们称她“大夫人”，对她恭敬从命。
+
+每逢谒墓的节期来临，她便一连数日隐进墓室里去，别的时节却不见半点哀容。有英国女人来拜会她时（这样的事间或有之，因为优素福在政府里身居高位），她便拿一口生硬做作的法语应答，绝不露半点口风，说自己懂得她们的语言，也不叫人疑心自己不是眼下这副身份——一位土耳其贵妇。她深信，倘若当年果真依计而行、在儿子死后逃往欧洲，带着满腹记忆置身那种伤感多情的空气里，她早就疯了。比起英国女人，她更厌恶某些法国和德国的女人——她们既不舍弃自己的宗教，也不舍弃自己的国籍，却嫁了穆斯林。这一类人来拜访时，总带着几分猎奇，端着一副居高临下的腔调，实在叫人反感。她们所属的种族不像英国人那样排外，她们保住了自己的欧洲朋友，维持着自己的自由。她们对内宅生活却全无真切的领会。
+
+===Original===
+She was angry with her daughter when the latter told her:
+
+“At marriage I shall make my husband promise to have me alone before I yield to him. It is become the fashion in the noblest houses. Of course, if I should fail to bear a son, I should release him.”
+
+“Endeavour to retain him by thy charms,” the mother scolded. “O foolish one, to make him promise is to make him sin. In following the madness of the Frankish women, thou dost but court deception in the Frankish manner. It all comes of the reading of French stories without knowledge or intelligence.”
+
+It vexed her soul to see young girls forsaking the old stately way to hanker for the trash of Europe, which they misconceived. Afîfah had no notion of that mutual love and comradeship which is the sole excuse for monogamic marriage; she merely thought it fine to be an only wife. When harem ladies talked of feminine emancipation, they understood it to involve licentiousness. Their genius was at once too indolent and too direct ever to harbour European vapours.
+
+===Chinese===
+女儿对她说了下面一番话，她不禁动怒：
+
+“成婚的时候，我要我的丈夫许下诺言：在我委身于他之前，答应此生只有我一个。这如今已成了最高门第八家的风尚。当然，倘若我生不出儿子，我便放他自由。”
+
+“要用你的魅力去拴住他，”母亲呵斥道。“哦，傻丫头，叫他许诺，便是叫他犯罪。你追着法兰克女人的疯癫跑，不过是照法兰克的路数自招欺瞒。说到底，都是没见识、没头脑，偏偏又读法国小说读出来的。”
+
+眼见年轻姑娘们抛开旧日端庄的做派，去渴慕欧洲的那些玩意儿——还尽是误解了的玩意儿——她心里便有气。阿菲法（Afîfah）全然不懂那种两情相悦、同心相伴的情谊，而那正是一夫一妻婚姻唯一说得过去的理由；她不过是觉得做唯一的妻子很有体面。内宅的女人们谈论妇女解放，她们所理解的解放，必然连着淫荡。她们的性子又太懒散、又太直截，断然容不下欧洲的那些虚浮气泡。
+
+===Original===
+But these vagaries were restricted to a score of wealthy houses, and even there the harem life went on the same. There were the lattices, the veils, the eunuchs, and some few slaves in spite of many edicts; the ladies still had their old interests and rules and customs; the same old women hawked the news and bawdy tales from house to house; and superstition flourished more than ever. Young wives who had been bred up in the Frankish culture, and insisted on the husband talking French in private, consulted witches when the baby ailed, or sent a portion of his clothing to be bloodstained at a zâr.
+
+Afîfah married in due course a high official, and Barakah spent half the year with her. The mother had her little circle of old friends, and many protégés﻿—in particular the house of Ghandûr, whose firstborn, Ali, she regarded always as her son. Her age seemed not unhappy.
+
+===Chinese===
+然而这些奇思异想，也不过限于二十来家富贵宅门，便在那些人家，内宅生活也照旧运转。窗棂还是窗棂，面纱还是面纱，阉人照旧当差，纵然法令颁了一道又一道，也还留着少数奴隶；太太们照旧有她们的老兴致、老规矩、老风俗；还是那班老太婆，挨家挨户兜售新闻和荤话；迷信反倒比以往任何时候都昌盛。在法兰克文化里调教长大、非要丈夫私下里讲法语的小媳妇们，孩子一病，照样去问巫婆，或者把孩子的一件衣裳送去，叫它在扎尔仪式上沾上血。
+
+阿菲法到时嫁给了一位高官，巴拉卡一年里便有半年同她一起过。做母亲的有她自己一小圈老友，还有许多受她照拂的人——尤其是甘杜尔一家：他家头生的儿子阿里，她始终看作自己的儿子。她的晚年，看上去并不算不幸。
+
+===Original===
+On a summer evening, she was sitting on the roof of the old Pasha’s palace, watching the sunset with Gulbeyzah, Na’imah, and two of Yûsuf’s sisters who had come to visit her. Red light as of a conflagration shone around them. The shadow cast towards them by the parapet was vastly elongated and as black as ink. A tray with fruit and sherbet rested on the ground, and a slave-girl, squatting on her heels before them, awaiting their good pleasure to remove it, followed their conversation with an eager smile.
+
+The English had been five-and-twenty years in Cairo, and mighty changes had distressed the world of men, but the harem seemed changeless in its calm seclusion. Beliefs as old as Egypt lingered there, and new things introduced were made to serve old customs. Yet the ladies had been sighing at the growth of innovations.
+
+“Dost thou remember, O my sweet one, the little window in the servants’ passage where I used to sit and dream as a young maiden?” sighed Gulbeyzah. “Is it still there? I must go down and see it! And the little lover on the roof who waved his arms so wildly? I wonder did he die of me, the poor young man! Thou didst blame me for that small amusement; but, by Allah, girls in these days are less innocent. My granddaughters read French books till their brains are addled. They had better sit alone and dream as I did.”
+
+“The best of life is thinking with hands idle,” answered Na’imah. “All women do it, and so form their minds. But the girls today have no resources. They despise embroidery. They needs must be amused by some strange sight, excited by unhealthy reading, or they die of ennui.”
+
+===Chinese===
+一个夏日的傍晚，她坐在老帕夏宅邸的屋顶上，同古尔贝雅扎、纳伊玛（Na’imah），还有来看她的优素福的两个妹妹，一起望着日落。大火也似的红光罩着她们。女儿墙朝她们投来的影子拉得极长，黑得像墨。地上搁着一只托盘，盛着水果和果子露；一个小女奴蹲踞在她们跟前，只等她们兴尽了便好撤下，脸上带着热切的笑，听着她们谈话。
+
+英国人到开罗已经二十五年，翻天覆地的巨变搅扰了男人的世界，内宅却在它静穆的幽居里纹丝未改。与埃及一样古老的信仰在那里流连不去，新引进的东西，也都被拿来供旧风俗驱使。然而太太们一直在为种种新潮的滋长而叹息。
+
+“你还记得吗，我的心肝，仆人过道里那扇小窗？我做小姑娘的时候，常坐在那里做梦。”古尔贝雅扎叹道。“它还在吗？我一定得下去瞧瞧！还有屋顶上那个小情人，两条胳膊挥得那么疯？我真疑心他是为我死的，那可怜的年轻人！你那时还为那桩小小的消遣怪过我；可是凭安拉起誓，如今的女孩子们可不如我那时清白。我的孙女们读法国书，把脑子都读糊涂了。她们还不如像我当年那样，独自坐着做梦呢。”
+
+“人生至乐，就是闲着双手出神。”纳伊玛答道。“女人人人都这么着，心思也就这么养成。可如今的姑娘们全无寄托。她们瞧不起刺绣。她们非要有什么稀奇景儿逗趣，靠不健康的读物来刺激，不然就要闷死了。”
+
+===Original===
+“Look, look!” exclaimed Gulbeyzah suddenly.
+
+They all stared in the direction which her finger pointed.
+
+The slave, who had been waiting their good pleasure to remove the tray, had started up and stood against the parapet, looking out towards the sunset, with her back towards them. Both her arms were raised as for an incantation. The rosy light enveloped her as with a halo. Her shadow, grown enormous, covered half the roof.
+
+“I seek refuge in Allah. Is she worshipping the sun?” gasped Na’imah. “She should be punished for such gross impiety.”
+
+“She is going to give that crow his salutation,” said Gulbeyzah.
+
+The bird had wheeled away, but now drew near again.
+
+===Chinese===
+“看哪，看哪！”古尔贝雅扎忽然喊道。
+
+众人都朝她手指的方向望去。
+
+那个一直候着撤托盘的小女奴，这时已一跃而起，背朝她们立在女儿墙边，望着落日的方向。她双臂高举，仿佛在念诵咒文。玫瑰色的光把她整个人裹住，像一圈光轮。她那涨得巨大的影子，罩住了半个屋顶。
+
+“我求安拉庇佑。她莫不是在拜太阳？”纳伊玛倒吸一口气。“这样恶俗的不敬，该受责罚。”
+
+“她这是要向那只乌鸦行礼呢。”古尔贝雅扎说。
+
+那鸟儿本已盘旋远去，这时又飞近了。
+
+===Original===
+> “If good the news, O bird, alight and welcome;
+ 
+
+ If bad, draw up thy claws and hie away!”
+
+===Chinese===
+> “鸟儿啊，若是佳音，请落下来，受我欢迎；
+ 
+
+ 若是凶讯，就收起利爪，快快飞去！”
+
+===Original===
+The slave-girl having chanted the time-honoured formula, turned to resume her attitude of patient waiting. She grinned to find herself the object of all eyes.
+
+“I shamed him,” she remarked, with a wide flash of teeth, as she sat down once more.
+
+“Thou knowest the history﻿—not so, O my flower?” said Na’imah.
+
+“Umm ed-Dahak has related it a thousand times﻿—the Lord have mercy on her!” Barakah made answer in a tone of fond remembrance.
+
+===Chinese===
+小女奴唱罢这句世代相传的老话，便转过身去，重新摆出耐心等候的姿态。发觉自己成了众目所瞩，她咧嘴一笑。
+
+“我臊了他一臊。”她说着，齿光一闪，重新蹲坐下去。
+
+“这个典故你是知道的——对不对，我的花儿？”纳伊玛说。
+
+“乌姆·埃德-达哈克（Umm ed-Dahak）讲过它一千遍了——愿主怜悯她！”巴拉卡用一腔温存的怀念答道。
+
+===Original===
+“O light of my eyes, surely every woman here in Egypt knows it!” giggled Yûsuf’s youngest sister. “They say it has been handed down among us from the days of our lord Noah, when we sent up the petition.”
+
+“That every girl might be allowed four husbands?” asked Gulbeyzah.
+
+“More! more!﻿—or so old Umm ed-Dahak used to tell me﻿—as many as she could endure, my sweet!” laughed Barakah.
+
+“May Allah destroy the house of that most wicked crow, who has kept us waiting all these thousands of long years till now!” groaned Na’imah.
+
+===Chinese===
+“哦，我眼里的光，埃及这里的女人哪个不知道它！”优素福最小的妹妹咯咯笑道。“据说打从我们的主努哈的时代、我们递上那道请愿书的时候起，它就在我们中间一代代传了下来。”
+
+“就是求让每个姑娘准许配四个丈夫的那道？”古尔贝雅扎问。
+
+“不止！不止！——老乌姆·埃德-达哈克当年就是这样告诉我——她受得住多少，便有多少，我的心肝！”巴拉卡笑道。
+
+“愿安拉毁了那只最歹毒的乌鸦的家，害我们干等了这几千年漫长的岁月，一直等到今天！”纳伊玛呻吟道。
+
+===Original===
+“How long! How long, O Lord!” sighed out Gulbeyzah in a comic ecstasy.
+
+“Never in my time, that is certain, under Allah,” answered Barakah. “But perhaps you young ones.﻿ ﻿…”
+
+“Young ones! O Allah, listen to her! Ah, alas for us!” cried Yûsuf’s youngest sister, with a sobbing laugh. Whereat the ladies looked into each other’s faces, illumined by the greenish light which follows sunset. A silence and a shudder fell upon them.
+
+“Allah have mercy on us!” Gulbeyzah broke the stillness with a shrug. “Behold us finished for the joys of this low world.”
+
+“The praise to Allah!” answered Na’imah devoutly.
+
+They were all old withered bodies, for the grave.
+
+===Chinese===
+“还要多久！还要多久，哦，主啊！”古尔贝雅扎长叹一声，做出如痴如狂的可笑劲儿。
+
+“在我这辈子是等不上啦，这是千真万确的，凭安拉说。”巴拉卡答道。“不过你们这些年轻的，或许……”
+
+“年轻的！哦，安拉啊，听听她说的！唉，我们好苦哇！”优素福最小的妹妹喊道，笑声里带着呜咽。众夫人闻言面面相觑，落日之后那泛青的绿光照亮了她们的脸。一阵沉默、一阵战栗，落到她们身上。
+
+“安拉怜悯我们吧！”古尔贝雅扎耸了耸肩，打破了寂静。“瞧我们这份儿，尘世的乐子算是享到头了。”
+
+“赞美安拉！”纳伊玛虔诚地应道。
+
+她们个个都是衰老干瘪的身躯，只等着进坟墓了。

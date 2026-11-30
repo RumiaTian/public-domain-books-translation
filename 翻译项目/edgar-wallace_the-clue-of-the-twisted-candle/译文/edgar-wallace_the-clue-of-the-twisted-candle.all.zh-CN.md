@@ -2180,770 +2180,6 @@ Kara said nothing until the car was out of earshot then he lay back on the down 
 
 直到汽车驶出听得见的地方，卡拉一言未发；随后他仰倒在羽绒坐垫上，任凭一阵狂怒与渎神的咒骂在周身发作开来。
 
-## IX / 九
-
-===Original===
-> “My dear Mr. Meredith,
-> “I cannot tell you how unhappy and humiliated I feel that my little joke with you should have had such an uncomfortable ending. As you know, and as I have given you proof, I have the greatest admiration in the world for one whose work for humanity has won such universal recognition.
-> “I hope that we shall both forget this unhappy morning and that you will give me an opportunity of rendering to you in person, the apologies which are due to you. I feel that anything less will neither rehabilitate me in your esteem, nor secure for me the remnants of my shattered self-respect.
-> “I am hoping you will dine with me next week and meet a most interesting man, George Gathercole, who has just returned from Patagonia﻿—I only received his letter this morning﻿—having made most remarkable discoveries concerning that country.
-> “I feel sure that you are large enough minded and too much a man of the world to allow my foolish fit of temper to disturb a relationship which I have always hoped would be mutually pleasant. If you will allow Gathercole, who will be unconscious of the part he is playing, to act as peacemaker between yourself and myself, I shall feel that his trip, which has cost me a large sum of money, will not have been wasted.
-> “I am, dear Mr. Meredith,
-> “Yours very sincerely,
-> “Remington Kara.”
-
-===Chinese===
-> 「亲爱的梅雷迪思先生：
-> 「我同您开的那个小小的玩笑，竟落得这样难堪的收场，我的懊丧与羞惭，实非言语所能奉告。您知道，而且我也曾向您证明过：对于一位以造福人群的功业赢得举世推崇的人，我怀有的是天下至深的敬意。
-> 「我盼望我们两人都能忘掉那个不愉快的早晨，也盼望您给我一个当面向您致歉的机会——这番礼数本就是您应得的。我觉得，再少于此，既不能恢复您对我的器重，也保不住我那破碎自尊心里剩下的残余。
-> 「我正巴望您下星期来舍间便饭，见一位极有趣的人物——乔治·加瑟科尔，他刚从巴塔哥尼亚回来——他的信我今早才收到——在那地方有了极其了不起的发现。
-> 「我确信您胸襟阔大，又久历世故，断不会让我那一阵愚蠢的脾气，搅扰一段我素来希望彼此都觉愉快的交情。倘若您肯让加瑟科尔——他对自己扮演的角色将一无所知——在你我之间充一回复和的中间人，我便觉得他这一趟花了我一大笔钱的旅行，总算不曾虚掷。
-> 「亲爱的梅雷迪思先生，我仍是
-> 「您至为真挚的
-> 「雷明顿·卡拉。」
-
-===Original===
-Kara folded the letter and inserted it in its envelope. He rang a bell on his table and the girl who had so filled T. X. with a sense of awe came from an adjoining room.
-
-“You will see that this is delivered, Miss Holland.”
-
-She inclined her head and stood waiting. Kara rose from his desk and began to pace the room.
-
-“Do you know T. X. Meredith?” he asked suddenly.
-
-“I have heard of him,” said the girl.
-
-“A man with a singular mind,” said Kara; “a man against whom my favourite weapon would fail.”
-
-She looked at him with interest in her eyes.
-
-“What is your favourite weapon, Mr. Kara?” she asked.
-
-“Fear,” he said.
-
-===Chinese===
-卡拉把信折好，装进信封。他按了按桌上的铃，那位曾令T.X.心生敬畏的姑娘从隔壁房间走了出来。
-
-「这封信，请你务必把它送到，霍兰德小姐（Miss Holland）。」
-
-她微微颔首，站着等候。卡拉从桌后起身，开始在屋里踱步。
-
-「你认识T.X.梅雷迪思吗？」他忽然问道。
-
-「听说过。」姑娘答道。
-
-「一个心思卓绝的人，」卡拉说，「一个叫我那件心爱的武器全然无从施展的人。」
-
-她望着他，眼里透出几分兴致。
-
-「您心爱的武器是什么，卡拉先生？」她问。
-
-「恐惧。」他说。
-
-===Original===
-If he expected her to give him any encouragement to proceed he was disappointed. Probably he required no such encouragement, for in the presence of his social inferiors he was somewhat monopolizing.
-
-“Cut a man’s flesh and it heals,” he said. “Whip a man and the memory of it passes, frighten him, fill him with a sense of foreboding and apprehension and let him believe that something dreadful is going to happen either to himself or to someone he loves﻿—better the latter﻿—and you will hurt him beyond forgetfulness. Fear is a tyrant and a despot, more terrible than the rack, more potent than the stake. Fear is many-eyed and sees horrors where normal vision only sees the ridiculous.”
-
-“Is that your creed?” she asked quietly.
-
-“Part of it, Miss Holland,” he smiled.
-
-She played idly with the letter she held in her hand, balancing it on the edge of the desk, her eyes downcast.
-
-“What would justify the use of such an awful weapon?” she asked.
-
-“It is amply justified to secure an end,” he said blandly. “For example﻿—I want something﻿—I cannot obtain that something through the ordinary channel or by the employment of ordinary means. It is essential to me, to my happiness, to my comfort, or my amour-propre, that that something shall be possessed by me. If I can buy it, well and good. If I can buy those who can use their influence to secure this thing for me, so much the better. If I can obtain it by any merit I possess, I utilize that merit, providing always, that I can secure my object in the time, otherwise﻿—”
-
-He shrugged his shoulders.
-
-===Chinese===
-倘若他指望她再怂恿几句，那他算是失望了。不过他多半也无需这种怂恿，因为在身份不及他的人面前，他向来是独占话头的那一个。
-
-「割破一个人的皮肉，创口自会愈合，」他说，「鞭打一个人，痛楚的记忆终会消散。可你吓唬他，让他满心塞满不祥的预感与忧惧，让他相信某件可怕的事就要落到他自己、或是他所爱的人头上——后者更好——你便伤他伤到永世不能淡忘。恐惧是暴君，是专制的君主，比拉肢刑架更可怕，比火刑柱更厉害。恐惧生着千百只眼睛，在寻常目光只看得见可笑的地方，它偏看得见种种惨怖。」
-
-「这就是您的信条？」她平静地问。
-
-「是其中一部分，霍兰德小姐。」他微笑道。
-
-她漫不经心地摆弄着手里的信，把它立在桌沿上持平，眼帘低垂。
-
-「什么样的事由，才配动用这样一件可怕的家伙？」她问。
-
-「只要能达到目的，便绰绰有余地理直气壮。」他淡淡地说。「譬如——我想要一件东西——走寻常门路、用寻常手段，我弄不到手。而这件东西之于我，之于我的幸福、我的安逸，或我的自尊心（amour-propre），势在必得。若能用钱买到，再好不过；若能买通那些有势力替我弄到它的人，更是锦上添花；若凭我自己的任何长处能够到手，我便动用那点长处——只消我总能赶在时限之内达到目的；不然的话——」
-
-他耸了耸肩。
-
-===Original===
-“I see,” she said, nodding her head quickly. “I suppose that is how blackmailers feel.”
-
-He frowned.
-
-“That is a word I never use, nor do I like to hear it employed,” he said. “Blackmail suggests to me a vulgar attempt to obtain money.”
-
-“Which is generally very badly wanted by the people who use it,” said the girl, with a little smile, “and, according to your argument, they are also justified.”
-
-“It is a matter of plane,” he said airily. “Viewed from my standpoint, they are sordid criminals﻿—the sort of person that T. X. meets, I presume, in the course of his daily work. T. X.,” he went on somewhat oracularly, “is a man for whom I have a great deal of respect. You will probably meet him again, for he will find an opportunity of asking you a few questions about myself. I need hardly tell you﻿—”
-
-He lifted his shoulders with a deprecating smile.
-
-“I shall certainly not discuss your business with any person,” said the girl coldly.
-
-“I am paying you 3 pounds a week, I think,” he said. “I intend increasing that to 5 pounds because you suit me most admirably.”
-
-“Thank you,” said the girl quietly, “but I am already being paid quite sufficient.”
-
-===Chinese===
-「我明白了，」她连连点头道，「我想，敲诈勒索之流的心里，大约也就是这般滋味。」
-
-他皱起了眉头。
-
-「那个字眼我从来不用，也不爱听人说出口，」他说，「敲诈二字在我听来，是一种捞钱的粗鄙伎俩。」
-
-「可干这营生的人，多半正缺钱缺得厉害呢，」姑娘微微笑道，「照您的道理推下来，他们倒也理直气壮。」
-
-「那是个层次问题。」他轻飘飘地说。「依我的立场看，他们是卑污的罪犯——想必就是T.X.日常公务里打交道的那路人。说到T.X.，」他接着往下说，口气俨然先知，「这个人我极为敬重。你多半还会见到他，因为他会寻个机会，向你打听几件关于我的事。我用不着多叮嘱——」
-
-他带着歉然的微笑耸了耸肩。
-
-「我断然不会同任何人谈论您的事务。」姑娘冷冷地说。
-
-「我付你每周三英镑，我想没错吧，」他说，「我打算加到五英镑，因为你实在合我的意，合得不能再合了。」
-
-「谢谢您，」姑娘平静地说，「可我拿的工钱已经尽够了。」
-
-===Original===
-She left him, a little astonished and not a little ruffled.
-
-To refuse the favours of Remington Kara was, by him, regarded as something of an affront. Half his quarrel with T. X. was that gentleman’s curious indifference to the benevolent attitude which Kara had persistently adopted in his dealings with the detective.
-
-He rang the bell, this time for his valet.
-
-“Fisher,” he said, “I am expecting a visit from a gentleman named Gathercole﻿—a one-armed gentleman whom you must look after if he comes. Detain him on some pretext or other because he is rather difficult to get hold of and I want to see him. I am going out now and I shall be back at 6:30. Do whatever you can to prevent him going away until I return. He will probably be interested if you take him into the library.”
-
-“Very good, sir,” said the urbane Fisher, “will you change before you go out?”
-
-Kara shook his head.
-
-“I think I will go as I am,” he said. “Get me my fur coat. This beastly cold kills me,” he shivered as he glanced into the bleak street. “Keep my fire going, put all my private letters in my bedroom, and see that Miss Holland has her lunch.”
-
-===Chinese===
-她离他而去；他略感错愕，心里也颇有些恼火。
-
-拒受雷明顿·卡拉的恩惠，在他看来多少算得一种冒犯。他与T.X.的那场龃龉，一半也是因为那位先生对卡拉一味在这位侦探面前摆出的恩主姿态，竟报以莫名其妙的冷淡。
-
-他又按铃，这一回叫的是贴身男仆。
-
-「费希尔（Fisher），」他说，「我在等一位姓加瑟科尔的先生来访——是位独臂的先生，他若来了，你务必好生招呼。随便寻个什么由头把他留住，因为此人行踪很不好抓摸，而我要见他。我这就要出去，六点半回来。你想尽办法别放他走，等我回来。要是领他到书房去坐坐，他多半会有兴致。」
-
-「是，老爷，」温文有礼的费希尔说，「您出门前要更衣吗？」
-
-卡拉摇了摇头。
-
-「我想就这一身去吧，」他说，「把我的皮大衣拿来。这该死的冷天真要我的命。」他朝凄清的街上望了一眼，打了个寒战。「炉火别让它熄了，我的私人信件都搁到卧室里去，还有，留心让霍兰德小姐吃上午饭。」
-
-===Original===
-Fisher followed him to his car, wrapped the fur rug about his legs, closed the door carefully and returned to the house. From thence onward his behaviour was somewhat extraordinary for a well-bred servant. That he should return to Kara’s study and set the papers in order was natural and proper.
-
-That he should conduct a rapid examination of all the drawers in Kara’s desk might be excused on the score of diligence, since he was, to some extent, in the confidence of his employer.
-
-Kara was given to making friends of his servants﻿—up to a point. In his more generous moments he would address his bodyguard as “Fred,” and on more occasions than one, and for no apparent reason, had tipped his servant over and above his salary.
-
-Mr. Fred Fisher found little to reward him for his search until he came upon Kara’s cheque book which told him that on the previous day the Greek had drawn 6,000 pounds in cash from the bank. This interested him mightily and he replaced the cheque book with the tightened lips and the fixed gaze of a man who was thinking rapidly. He paid a visit to the library, where the secretary was engaged in making copies of Kara’s correspondence, answering letters appealing for charitable donations, and in the hack words which fall to the secretaries of the great.
-
-===Chinese===
-费希尔送他上车，拿毛毯裹住他的双腿，小心翼翼地带上车门，回到宅子里。打这时起，他的行止对一个有教养的仆人来说就颇不寻常了。他回到卡拉的书房，把文件理得整整齐齐，这原是自然又本分的事。
-
-他把卡拉书桌里所有的抽屉飞快查了一遍，这一层若往勤勉上解说，倒也情有可原，毕竟他在某种程度上也算参与着主人的机密。
-
-卡拉有个脾气，爱与仆人们结交——但也只到某个分寸为止。他兴致慷慨的时候，会管他的贴身护卫叫「弗雷德」；还不止一回，无缘无故地赏过仆人薪水之外的小费。
-
-弗雷德·费希尔先生搜了半天，所得寥寥，直到翻出卡拉的支票簿，才知道头一天那位希腊人从银行里提取了六千英镑现钞。这一发现叫他大感兴趣。他把支票簿放回原处，抿紧嘴唇，目光定定的，是一副正飞快转着念头的人的模样。他到书房去了一趟——女秘书正在那里誊抄卡拉的信件，回复请求慈善捐助的来信，做着那些落到大人物秘书头上的例行俗务。
-
-===Original===
-He replenished the fire, asked deferentially for any instructions and returned again to his quest. This time he made the bedroom the scene of his investigations. The safe he did not attempt to touch, but there was a small bureau in which Kara would have placed his private correspondence of the morning. This however yielded no result.
-
-By the side of the bed on a small table was a telephone, the sight of which apparently afforded the servant a little amusement. This was the private phone which Kara had been instrumental in having fixed to Scotland Yard﻿—as he had explained to his servants.
-
-“Rum cove,” said Fisher.
-
-He paused for a moment before the closed door of the room and smilingly surveyed the great steel latch which spanned the door and fitted into an iron socket securely screwed to the framework. He lifted it gingerly﻿—there was a little knob for the purpose﻿—and let it fall gently into the socket which had been made to receive it on the door itself.
-
-“Rum cove,” he said again, and lifting the latch to the hook which held it up, left the room, closing the door softly behind him. He walked down the corridor, with a meditative frown, and began to descend the stairs to the hall.
-
-===Chinese===
-他给炉子添了火，恭恭敬敬问了一声可还有什么吩咐，便回头继续他的搜查。这一回，他把侦查的场地挪到了卧室。保险柜他没敢去碰，但有一张小写字台，卡拉早晨收到的私人信函照理会搁在里面。然而这一处也毫无所获。
-
-床边的小几上摆着一架电话，这物件显然让这位仆人觉出些趣味。那是一架直通苏格兰场的私人电话——卡拉本人是这么向仆人们解释的。
-
-「怪家伙。」费希尔说。
-
-他在那扇关着的房门前略停了停，笑吟吟地打量那根横贯门面、插进一道用螺钉牢牢固定在门框上的铁槽里的大钢闩。他轻轻把它抬起——专为这用途装着一个小旋钮——又轻轻放落，让它落进门上那道专为承闩而设的槽口里。
-
-「怪家伙。」他又说了一遍，把门闩抬到挂闩的钩子上钩牢，离开房间，随手轻轻带上门。他眉头微蹙，一路若有所思地走过走廊，下楼朝门厅去了。
-
-===Original===
-He was less than halfway down when the one maid of Kara’s household came up to meet him.
-
-“There’s a gentleman who wants to see Mr. Kara,” she said, “here is his card.”
-
-Fisher took the card from the salver and read, “Mr. George Gathercole, Junior Travellers’ Club.”
-
-“I’ll see this gentleman,” he said, with a sudden brisk interest.
-
-He found the visitor standing in the hall.
-
-===Chinese===
-他下到一半还不到，卡拉家唯一的女仆迎面上来。
-
-「有位先生要见卡拉先生，」她说，「这是他的名片。」
-
-费希尔从托盘上接过名片，念道：「乔治·加瑟科尔先生，青年旅行家俱乐部（Junior Travellers’ Club）。」
-
-「这位先生我来接待。」他说，陡然来了麻利的兴致。
-
-只见来客站在门厅里。
-
-===Original===
-He was a man who would have attracted attention, if only from the somewhat eccentric nature of his dress and his unkempt appearance. He was dressed in a well-worn overcoat of a somewhat pronounced check, he had a top-hat, glossy and obviously new, at the back of his head, and the lower part of his face was covered by a ragged beard. This he was plucking with nervous jerks, talking to himself the while, and casting a disparaging eye upon the portrait of Remington Kara which hung above the marble fireplace. A pair of pince-nez sat crookedly on his nose and two fat volumes under his arm completed the picture. Fisher, who was an observer of some discernment, noticed under the overcoat a creased blue suit, large black boots and a pair of pearl studs.
-
-The newcomer glared round at the valet.
-
-“Take these!” he ordered peremptorily, pointing to the books under his arm.
-
-Fisher hastened to obey and noted with some wonder that the visitor did not attempt to assist him either by loosening his hold of the volumes or raising his hand. Accidentally the valet’s hand pressed against the other’s sleeve and he received a shock, for the forearm was clearly an artificial one. It was against a wooden surface beneath the sleeve that his knuckles struck, and this view of the stranger’s infirmity was confirmed when the other reached round with his right hand, took hold of the gloved left hand and thrust it into the pocket of his overcoat.
-
-“Where is Kara?” growled the stranger.
-
-===Chinese===
-这是个走到哪儿都惹人注目的人物，单凭那身颇见古怪的衣着和不修边幅的模样便够了。他穿一件磨得半旧的外衣，格纹相当扎眼；一顶亮闪闪、一望而知崭新的礼帽扣在后脑勺上；下半张脸让一部蓬乱的胡须盖没了。他正一下一下神经质地捻着胡子，嘴里自言自语，一面拿挑剔轻蔑的眼光，打量悬在大理石壁炉上方的雷明顿·卡拉画像。一副夹鼻眼镜歪架在鼻梁上，胳膊底下夹着两部厚墩墩的书，这幅图像就此凑齐了。费希尔是个颇有眼力的观察者，还留意到外衣底下是一套皱巴巴的蓝西装、一双黑色大靴子和一对珍珠袖扣。
-
-新来的客人朝男仆瞪眼扫了一遭。
-
-「接着！」他指着自己腋下的书，不容分说地下令。
-
-费希尔赶紧从命，却不无诧异地注意到：来客既不松一松夹书的劲儿，也不抬一抬手，全不打算帮他一把。男仆的手无意间碰着对方的衣袖，不由吃了一惊——那截前臂分明是假的。他的指节磕在袖子底下一层木面上；跟着对方伸出右手绕过去，攥住戴手套的左手，把它塞进外衣口袋——这位陌生客残了手臂的判断，就此坐实了。
-
-「卡拉在哪儿？」陌生人低吼道。
-
-===Original===
-“He will be back very shortly, sir,” said the urbane Fisher.
-
-“Out, is he?” boomed the visitor. “Then I shan’t wait. What the devil does he mean by being out? He’s had three years to be out!”
-
-“Mr. Kara expects you, sir. He told me he would be in at six o’clock at the latest.”
-
-“Six o’clock, ye gods!” stormed the man impatiently. “What dog am I that I should wait till six?”
-
-He gave a savage little tug at his beard.
-
-“Six o’clock, eh? You will tell Mr. Kara that I called. Give me those books.”
-
-===Chinese===
-「他很快就回来，先生。」温文有礼的费希尔说。
-
-「出去了，是吗？」来客嗡声嗡气地喝道，「那我就不等了。他出去算是什么意思？他要出去，这三年还出去得不够吗！」
-
-「卡拉先生正恭候您呢，先生。他吩咐过我，最迟六点钟准在家。」
-
-「六点钟，天老爷！」那人不耐烦地发作道，「我算条什么狗，得干等到六点？」
-
-他狠狠扯了一把胡子。
-
-「六点钟，嗯？你告诉卡拉先生，我来过了。把书还我。」
-
-===Original===
-“But I assure you, sir﻿—” stammered Fisher.
-
-“Give me those books!” roared the other.
-
-Deftly he lifted his left hand from the pocket, crooked the elbow by some quick manipulation, and thrust the books, which the valet most reluctantly handed to him, back to the place from whence he had taken them.
-
-“Tell Mr. Kara I will call at my own time﻿—do you understand, at my own time. Good morning to you.”
-
-“If you would only wait, sir,” pleaded the agonized Fisher.
-
-“Wait be hanged,” snarled the other. “I’ve waited three years, I tell you. Tell Mr. Kara to expect me when he sees me!”
-
-===Chinese===
-「可是您放心，先生——」费希尔结结巴巴地说。
-
-「把书还我！」对方吼道。
-
-他灵巧地把左手从口袋里抬起来，迅捷一弄，弯起臂肘，把男仆极不情愿递还给他的那两部书，重新夹回原先取书的去处。
-
-「告诉卡拉先生，我自会挑我自己的时候来——你明白吗，我自己的时候。祝您早安。」
-
-「您只要肯稍等一等，先生，」苦不堪言的费希尔央求道。
-
-「等个鬼，」对方咬牙切齿地说，「告诉你，我等了三年了。叫卡拉先生准备着——他什么时候见着我，我什么时候就到了！」
-
-===Original===
-He went out and most unnecessarily banged the door behind him. Fisher went back to the library. The girl was sealing up some letters as he entered and looked up.
-
-“I am afraid, Miss Holland, I’ve got myself into very serious trouble.”
-
-“What is that, Fisher?” asked the girl.
-
-“There was a gentleman coming to see Mr. Kara, whom Mr. Kara particularly wanted to see.”
-
-“Mr. Gathercole,” said the girl quickly.
-
-Fisher nodded.
-
-“Yes, miss, I couldn’t get him to stay though.”
-
-===Chinese===
-他扬长而去，还全无必要地把门砰的一声甩上。费希尔回到书房。他进去时，姑娘正在给几封信封口，闻声抬起头来。
-
-「我怕是闯下大祸了，霍兰德小姐。」
-
-「怎么回事，费希尔？」姑娘问。
-
-「方才有位先生来见卡拉先生，正是卡拉先生特别要见的人。」
-
-「加瑟科尔先生。」姑娘立刻道。
-
-费希尔点点头。
-
-「正是，小姐，可我怎么也留他不住。」
-
-===Original===
-She pursed her lips thoughtfully.
-
-“Mr. Kara will be very cross, but I don’t see how you can help it. I wish you had called me.”
-
-“He never gave a chance, miss,” said Fisher, with a little smile, “but if he comes again I’ll show him straight up to you.”
-
-She nodded.
-
-“Is there anything you want, miss?” he asked as he stood at the door.
-
-“What time did Mr. Kara say he would be back?”
-
-“At six o’clock, miss,” the man replied.
-
-===Chinese===
-她若有所思地抿了抿嘴。
-
-「卡拉先生要大发脾气的，不过我看这也怨不得你。方才真该叫我的。」
-
-「他压根儿没给这个机会，小姐，」费希尔微微笑道，「不过他要是再来，我径直领他上来见您。」
-
-她点了点头。
-
-「小姐还有什么要用的吗？」他站在门口问。
-
-「卡拉先生说几点回来？」
-
-「六点钟，小姐。」男仆答道。
-
-===Original===
-“There is rather an important letter here which has to be delivered.”
-
-“Shall I ring up for a messenger?”
-
-“No, I don’t think that would be advisable. You had better take it yourself.”
-
-Kara was in the habit of employing Fisher as a confidential messenger when the occasion demanded such employment.
-
-“I will go with pleasure, miss,” he said.
-
-===Chinese===
-「这儿有封相当要紧的信，得送出去。」
-
-「要我叫个信差来吗？」
-
-「不，我看那不大妥当。还是你自己送去吧。」
-
-每逢需要专人递送的场合，卡拉惯常差费希尔充当这机要的信使。
-
-「我乐意跑一趟，小姐。」他说。
-
-===Original===
-It was a heaven-sent opportunity for Fisher, who had been inventing some excuse for leaving the house. She handed him the letter and he read without a droop of eyelid the superscription:
-
-“T. X. Meredith, Esq., Special Service Dept., Scotland Yard, Whitehall.”
-
-===Chinese===
-这对费希尔真是天赐良机——他正编着由头想离开宅子呢。她把信交给他，他眼皮也不眨一下，读过了信封上的地址：
-
-「白厅，苏格兰场，特别勤务科，T.X.梅雷迪思先生启。」
-
-===Original===
-He put it carefully in his pocket and went from the room to change. Large as the house was Kara did not employ a regular staff of servants. A maid and a valet comprised the whole of the indoor staff. His cook, and the other domestics, necessary for conducting an establishment of that size, were engaged by the day.
-
-Kara had returned from the country earlier than had been anticipated, and, save for Fisher, the only other person in the house beside the girl, was the middle-aged domestic who was parlourmaid, serving-maid and housekeeper in one.
-
-Miss Holland sat at her desk to all appearance reading over the letters she had typed that afternoon but her mind was very far from the correspondence before her. She heard the soft thud of the front door closing, and rising she crossed the room rapidly and looked down through the window to the street. She watched Fisher until he was out of sight; then she descended to the hall and to the kitchen.
-
-===Chinese===
-他把信小心放进口袋，出房更衣去了。宅子虽大，卡拉却不用一整套常住的仆人。一名女仆、一名男仆，便是内宅人手的全部。操持这样一份门面必不可少的厨娘和其他仆役，都是按日雇的。
-
-卡拉从乡间回来得比预想的早，这时宅子里除了姑娘，除了费希尔，只剩那位一身兼充客厅侍女、杂役女仆和管家的中年女仆。
-
-霍兰德小姐坐在写字台前，看模样是在校读那天下午打好的信件，心思却早已离眼前这些信函十万八千里。她听见前门轻轻合上的一声闷响，霍地起身，快步穿过房间，凭窗俯瞰街面。她望着费希尔，直到他踪影全无；随即便下楼到门厅，又到了厨房。
-
-===Original===
-It was not the first visit she had made to the big underground room with its vaulted roof and its great ranges﻿—which were seldom used nowadays, for Kara gave no dinners.
-
-The maid﻿—who was also cook﻿—arose up as the girl entered.
-
-“It’s a sight for sore eyes to see you in my kitchen, miss,” she smiled.
-
-“I’m afraid you’re rather lonely, Mrs. Beale,” said the girl sympathetically.
-
-“Lonely, miss!” cried the maid. “I fairly get the creeps sitting here hour after hour. It’s that door that gives me the hump.”
-
-===Chinese===
-这间拱顶地下大厨房，连同那些大灶眼，她不是头一回来了——如今那些大灶难得生火，因为卡拉从不设宴。
-
-那女仆——她也兼着厨娘——见姑娘进来，便站起身。
-
-「小姐肯光临我这厨房，真叫人眼里都舒坦。」她笑道。
-
-「你一个人怪冷清的吧，比尔太太（Mrs. Beale）。」姑娘同情地说。
-
-「冷清，小姐！」女仆嚷道，「我在这儿一坐一个钟头一个钟头的，浑身发毛。就是那扇门，瞧着就叫人心里堵得慌。」
-
-===Original===
-She pointed to the far end of the kitchen to a soiled looking door of unpainted wood.
-
-“That’s Mr. Kara’s wine cellar﻿—nobody’s been in it but him. I know he goes in sometimes because I tried a dodge that my brother﻿—who’s a policeman﻿—taught me. I stretched a bit of white cotton across it an’ it was broke the next morning.”
-
-“Mr. Kara keeps some of his private papers in there,” said the girl quietly, “he has told me so himself.”
-
-“H’m,” said the woman doubtfully, “I wish he’d brick it up﻿—the same as he has the lower cellar﻿—I get the horrors sittin’ here at night expectin’ the door to open an’ the ghost of the mad lord to come out﻿—him that was killed in Africa.”
-
-Miss Holland laughed.
-
-===Chinese===
-她指了厨房尽头那扇没上过漆的木门，门面脏兮兮的。
-
-「那是卡拉先生的酒窖——除了他，谁也没进去过。我知道他有时进去，因为我使过一回我兄弟教我的小巧招儿——他是个警察。我横着绷了一小条白棉线，第二天一早就断了。」
-
-「卡拉先生把些私人文件存放在那里面，」姑娘平静地说，「他亲口跟我这样讲过。」
-
-「哼，」女仆将信将疑，「我倒盼着他把它砌死——像底下那层地窖一样——我夜里坐在这儿，老提心吊胆，怕那门忽然开了，钻出那位疯老爷的鬼魂来——就是死在非洲的那一位。」
-
-霍兰德小姐笑了。
-
-===Original===
-“I want you to go out now,” she said, “I have no stamps.”
-
-Mrs. Beale obeyed with alacrity and whilst she was assuming a hat﻿—being desirous of maintaining her prestige as housekeeper in the eyes of Cadogan Square, the girl ascended to the upper floor.
-
-Again she watched from the window the disappearing figure.
-
-Once out of sight Miss Holland went to work with a remarkable deliberation and thoroughness. From her bag she produced a small purse and opened it. In that case was a new steel key. She passed swiftly down the corridor to Kara’s room and made straight for the safe.
-
-In two seconds it was open and she was examining its contents. It was a large safe of the usual type. There were four steel drawers fitted at the back and at the bottom of the strong box. Two of these were unlocked and contained nothing more interesting than accounts relating to Kara’s estate in Albania.
-
-===Chinese===
-「我现在要你出去一趟，」她说，「我这里没有邮票了。」
-
-比尔太太欣然从命。趁她戴帽子的当口——她一心要在卡多根广场众人眼里保住自己身为管家的体面——姑娘登上了楼上。
-
-她又凭窗望着那远去的身影，直到望不见为止。
-
-身影一消失，霍兰德小姐便动起手来，那份沉着和周密都非同小可。她从提包里取出一只小钱袋，打了开来。袋里是一把崭新的钢钥匙。她快步走过走廊，进了卡拉的房间，径直奔保险柜而去。
-
-不到两秒钟，柜门开了，她检视起里面的东西。那是一只寻常式样的大保险柜，后部和底部装着四个钢抽屉。有两只没有上锁，里面除了与卡拉阿尔巴尼亚产业有关的账目之外，再没有什么有趣的东西。
-
-===Original===
-The top pair were locked. She was prepared for this contingency and a second key was as efficacious as the first. An examination of the first drawer did not produce all that she had expected. She returned the papers to the drawer, pushed it to and locked it. She gave her attention to the second drawer. Her hand shook a little as she pulled it open. It was her last chance, her last hope.
-
-There were a number of small jewel-boxes almost filling the drawer. She took them out one by one and at the bottom she found what she had been searching for and that which had filled her thoughts for the past three months.
-
-It was a square case covered in red morocco leather. She inserted her shaking hand and took it out with a triumphant little cry.
-
-“At last,” she said aloud, and then a hand grasped her wrist and in a panic she turned to meet the smiling face of Kara.
-
-===Chinese===
-上面那一对是锁着的。这一层她早有准备，第二把钥匙同第一把一样灵验。第一只抽屉查过了，所得却不及她所指望的。她把文件放回抽屉，推上，锁好，又把注意力挪到第二只抽屉上。拉开抽屉时，她的手微微发颤。这是她最后的机会，最后的指望。
-
-抽屉里几乎塞满了为数不少的小首饰盒。她一只一只往外拿，终于在盒底找到了她一直在搜寻的东西——那件三个月来填满她心头的东西。
-
-那是一方红色摩洛哥山羊皮包面的方匣子。她把发颤的手伸进去，将它取了出来，得意地轻轻欢呼了一声。
-
-「总算到手了。」她出声说道。话音未落，一只手已经攥住了她的手腕；她惊惶转身，正对上卡拉那张笑吟吟的脸。
-
-## XXI The Narrative of John Lexman / 约翰·莱克斯曼的自述
-
-===Original===
-“I am, as you may all know, a writer of stories which depend for their success upon the creation and unravelment of criminological mysteries. The Chief Commissioner has been good enough to tell you that my stories were something more than a mere seeking after sensation, and that I endeavoured in the course of those narratives to propound obscure but possible situations, and, with the ingenuity that I could command, to offer to those problems a solution acceptable, not only to the general reader, but to the police expert.
-“Although I did not regard my earlier work with any great seriousness and indeed only sought after exciting situations and incidents, I can see now, looking back, that underneath the work which seemed at the time purposeless, there was something very much like a scheme of studies.
-“You must forgive this egotism in me because it is necessary that I should make this explanation and you, who are in the main police officers of considerable experience and discernment, should appreciate the fact that as I was able to get inside the minds of the fictitious criminals I portrayed, so am I now able to follow the mind of the man who committed this murder, or if not to follow his mind, to recreate the psychology of the slayer of Remington Kara.
-“In the possession of most of you are the vital facts concerning this man. You know the type of man he was, you have instances of his terrible ruthlessness, you know that he was a blot upon God’s earth, a vicious wicked ego, seeking the gratification of that strange bloodlust and pain-lust, which is to be found in so few criminals.”
-
-===Chinese===
-「诸位想必都知道，我是个写小说的，那些小说的成败，全系于罪案疑团的编织与拆解。承蒙总监美言，已向诸位讲过：我的小说并不只是单纯追逐刺激，我在那些故事里，还力求摆出一些冷僻却并非不可能的情境，并尽我所能运用机杼，为这些难题给出一个不但令普通话者、也令警务行家都能首肯的解答。
-
-「我早年并不曾把自己的作品看得多么郑重，实实在在只追求刺激的场面与情节；如今回首，我才看出，在那份当年貌似无所用心的营生底下，竟埋着一套近乎治学功课的东西。
-
-「我这番自炫，诸位务请包涵，因为这层交代省不得。诸位多半是阅历深厚、眼光老到的警官，自能体会：当年我既能钻进我笔下那些虚构罪犯的心窍，如今我同样能循着行凶此人的心路行走——退一步说，纵使追不上他的心路，也能重构出杀害雷明顿·卡拉的那个凶手的心理。
-
-「有关此人的紧要事实，诸位大半都掌握在手。你们知道他是何等样人，手头有他那种骇人冷酷的实例，你们知道他是上帝地面上的一块污渍，一个凶邪毒辣的自我，一味贪求那种血欲与虐欲的满足——这在罪犯中间也是寥寥无几的。」
-
-===Original===
-John Lexman went on to describe the killing of Vassalaro.
-“I know now how that occurred,” he said. “I had received on the previous Christmas eve amongst other presents, a pistol from an unknown admirer. That unknown admirer was Kara, who had planned this murder some three months ahead. He it was, who sent me the Browning, knowing as he did that I had never used such a weapon and that therefore I would be chary about using it. I might have put the pistol away in a cupboard out of reach and the whole of his carefully thought out plan would have miscarried.
-“But Kara was systematic in all things. Three weeks after I received the weapon, a clumsy attempt was made to break into my house in the middle of the night. It struck me at the time it was clumsy, because the burglar made a tremendous amount of noise and disappeared soon after he began his attempt, doing no more damage than to break a window in my dining-room. Naturally my mind went to the possibility of a further attempt of this kind, as my house stood on the outskirts of the village, and it was only natural that I should take the pistol from one of my boxes and put it somewhere handy. To make doubly sure, Kara came down the next day and heard the full story of the outrage.
-“He did not speak of pistols, but I remember now, though I did not remember at the time, that I mentioned the fact that I had a handy weapon. A fortnight later a second attempt was made to enter the house. I say an attempt, but again I do not believe that the intention was at all serious. The outrage was designed to keep that pistol of mine in a get-at-able place.
-
-===Chinese===
-约翰·莱克斯曼接着讲述了瓦萨拉罗被杀的经过。
-
-「那桩事如今我摸清了底细，」他说，「头一年的圣诞前夜，我收到各式礼物，其中有一支手枪，送礼人是一位不具名的仰慕者。那位不具名的仰慕者正是卡拉，这桩谋杀他早在三个月前便已谋划停当。正是他把那支勃朗宁（Browning）手枪寄给了我：他明知我从未摆弄过这种家伙，因而必然轻易不敢动用。我原本满可以把枪收进柜子高深处够不着的地方，他那一整套惨淡经营的计划便会全盘落空。
-
-「然而卡拉行事，向来讲究章法。枪到手三个星期后，一天半夜，有人毛手毛脚地想闯进我的宅子。当时我便觉得那手脚笨得蹊跷：那窃贼弄出好大一阵响动，刚一上手便溜得无影无踪，只砸碎了饭厅一扇窗，再没造成半点损失。我那宅子坐落在村边上，我自然想到这类勾当恐怕还有下回，于是顺理成章，便把那支枪从一口箱子里取出来，搁在了随手够得着的地方。为求万无一失，第二天卡拉便下乡来了，把这场祸事的来龙去脉听了个周详。
-
-「他绝口不提手枪二字，可是如今我想起来了——当时倒不曾留意——我曾对他提起，说我手头有一件顺手的家伙。半个月后，又有人第二次试图闯进宅子。我说是一次『尝试』，实则那一回我也不信来人有多少诚意。那场祸事，无非是要教我那支枪一直搁在够得着的地方罢了。
-
-
-===Original===
-“And again Kara came down to see us on the day following the burglary, and again I must have told him, though I have no distinct recollection of the fact, of what had happened the previous night. It would have been unnatural if I had not mentioned the fact, as it was a matter which had formed a subject of discussion between myself, my wife and the servants.
-“Then came the threatening letter, with Kara providentially at hand. On the night of the murder, whilst Kara was still in my house, I went out to find his chauffeur. Kara remained a few minutes with my wife and then on some excuse went into the library. There he loaded the pistol, placing one cartridge in the chamber, and trusting to luck that I did not pull the trigger until I had it pointed at my victim. Here he took his biggest chance, because, before sending the weapon to me, he had had the spring of the Browning so eased that the slightest touch set it off and, as you know, the pistol being automatic, the explosion of one cartridge, reloading and firing the next and so on, it was probably that a chance touch would have brought his scheme to nought﻿—probably me also.
-“Of what happened on that night you are aware.”
-He went on to tell of his trial and conviction and skimmed over the life he led until that morning on Dartmoor.
-
-===Chinese===
-「窃案次日，卡拉照旧下乡来看我们；照旧，我必定又把头天夜里的事对他说了——虽说如今已记不真切。那件事在我、我妻子和仆人们之间足足议论过一场，我若只字不提，反倒不合情理。
-
-「接着恐吓信来了，而卡拉又凑巧就在跟前，简直如有天意。凶案当晚，卡拉还在我家里，我出门去找他的司机。卡拉陪我妻子坐了几分钟，便寻个由头进了书房。就在那里，他给那支枪装上了子弹，往弹膛里压进一发，然后听天由命，只指望我不等枪口对准那被害人，决不扣动扳机。这是他押下的最大一注。因为寄枪给我之前，他早叫人把那支勃朗宁的簧片修得松松的，指头稍一触碰便会走火；而诸位知道，那是一支自动手枪，一发击发之后又会自行装填、连发下一发，如此说来，一次失手的磕碰，便很可能教他全盘计划化为泡影——多半也搭上我一条性命。
-
-「那天夜里的事，诸位都已知道。」
-
-他接着讲到自己受审与定罪，又把此后的狱中生涯一笔带过，一直讲到达特穆尔（Dartmoor）监狱里的那个早晨。
-
-
-===Original===
-“Kara knew my innocence had been proved and his hatred for me being his great obsession, since I had the thing he had wanted but no longer wanted, let that be understood﻿—he saw the misery he had planned for me and my dear wife being brought to a sudden end. He had, by the way, already planned and carried his plan into execution, a system of tormenting her.
-“You did not know,” he turned to T. X., “that scarcely a month passed, but some disreputable villain called at her flat, with a story that he had been released from Portland or Wormwood Scrubbs that morning and that he had seen me. The story each messenger brought was one sufficient to break the heart of any but the bravest woman. It was a story of ill-treatment by brutal officials, of my illness, of my madness, of everything calculated to harrow the feelings of a tenderhearted and faithful wife.
-“That was Kara’s scheme. Not to hurt with the whip or with the knife, but to cut deep at the heart with his evil tongue, to cut to the raw places of the mind. When he found that I was to be released﻿—he may have guessed, or he may have discovered by some underhand method; that a pardon was about to be signed﻿—he conceived his great plan. He had less than two days to execute it.
-“Through one of his agents he discovered a warder who had been in some trouble with the authorities, a man who was avaricious and was even then on the brink of being discharged from the service for trafficking with prisoners. The bribe he offered this man was a heavy one and the warder accepted.
-
-===Chinese===
-「卡拉知道我的清白已经坐实，而他对我怀的仇恨又是他的一大心魔——须知我曾拥有他想要过、而如今不再想要的东西，这一点请诸位记下——他眼见为我和我亲爱的妻子筹划好的苦难就要戛然而止。附带说一句，他早已设计出一套折磨她的法子，而且业已付诸施行。
-
-「你当时并不知情，」他转向T.X.，「几乎月月都有那么一个下三滥的恶棍上门，到她的寓所叩门，自称当天早晨才从波特兰（Portland）或沃姆伍德·斯克拉布（Wormwood Scrubbs）监狱里放出来，还说见过我。每个报信人捎来的故事，都足以叫天下除了最刚强的女子之外的任何一颗心为之破碎。故事讲的是狠毒官吏如何虐待我，讲我的病、我的疯癫，讲尽了一切足以剜痛一颗温柔而忠贞之妻的心的事。
-
-「那便是卡拉的方略。不动鞭子，不动刀子，只用那条恶毒的舌头往心口深处割，专往心魂的嫩肉上剜。待他得知我行将获释——他或是猜着的，或是用什么阴私法子探得的；赦令眼看就要签署——他便起意筹划他那盘大计。留给他施为的，不足两日。
-
-「他手下一个眼线，替他寻着一名与上司有旧账的狱卒——此人贪财成性，当时已因与囚犯私相交易、眼看便要革差。他开给那人的贿赂数目极重，狱卒应下了。
-
-
-===Original===
-“Kara had purchased a new monoplane and as you know he was an excellent aviator. With this new machine he flew to Devon and arrived at dawn in one of the unfrequented parts of the moor.
-“The story of my own escape needs no telling. My narrative really begins from the moment I put my foot upon the deck of the *Mpret*. The first person I asked to see was, naturally, my wife. Kara, however, insisted on my going to the cabin he had prepared and changing my clothes, and until then I did not realise I was still in my convict’s garb. A clean change was waiting for me, and the luxury of soft shirts and well-fitting garments after the prison uniform I cannot describe.
-“After I was dressed I was taken by the Greek steward to the larger stateroom and there I found my darling waiting for me.”
-His voice sank almost to a whisper, and it was a minute or two before he had mastered his emotions.
-
-===Chinese===
-「卡拉购置了一架新单翼机（monoplane），而诸位知道，他是顶出色的飞行家。他驾着这架新机器飞抵德文郡，破晓时分降落在荒原上一处人迹罕至的所在。
-
-「我自己如何脱逃，无须细讲。我的叙述，实在是从脚踏上姆普雷特号（*Mpret*）甲板的那一刻才开始的。我头一个要求相见的人，自然是妻子。然而卡拉执意要我先到他备下的舱房里更衣；直到那时我才省悟，自己身上还穿着囚犯的衣裳。一套干净的换洗衣裳早已候着，脱下号衣之后，软衬衫与合身衣裳的那份奢华，我无法形容。
-
-「穿戴停当，希腊籍侍者领我进了那间大舱房，我的爱妻果然等在那里。」
-
-他的声音低得近乎耳语，过了一两分钟，他才按捺住激动的情绪。
-
-===Original===
-“She had been suspicious of Kara, but he had been very insistent. He had detailed the plans and shown her the monoplane, but even then she would not trust herself on board, and she had been waiting in a motorboat, moving parallel with the yacht, until she saw the landing and realized, as she thought, that Kara was not playing her false. The motorboat had been hired by Kara and the two men inside were probably as well-bribed as the warder.
-“The joy of freedom can only be known to those who have suffered the horrors of restraint. That is a trite enough statement, but when one is describing elemental things there is no room for subtlety. The voyage was a fairly eventless one. We saw very little of Kara, who did not intrude himself upon us, and our main excitement lay in the apprehension that we should be held up by a British destroyer or, that when we reached Gibraltar, we should be searched by the Brit’s authorities. Kara had foreseen that possibility and had taken in enough coal to last him for the run.
-“We had a fairly stormy passage in the Mediterranean, but after that nothing happened until we arrived at Durazzo. We had to go ashore in disguise, because Kara told us that the English Consul might see us and make some trouble. We wore Turkish dresses, Grace heavily veiled and I wearing a greasy old kaftan which, with my somewhat emaciated face and my unshaven appearance, passed me without comment.
-“Kara’s home was and is about eighteen miles from Durazzo. It is not on the main road, but it is reached by following one of the rocky mountain paths which wind and twist among the hills to the southeast of the town. The country is wild and mainly uncultivated. We had to pass through swamps and skirt huge lagoons as we mounted higher and higher from terrace to terrace and came to the roads which crossed the mountains.
-
-===Chinese===
-「她素来疑心卡拉，无奈他再三再四地苦劝。他把计划原原本本讲给她听，还带她看了那架单翼机，可纵然如此，她仍不肯让自己登上那条游艇，只是一直待在一条汽艇里，与游艇并行而进，直到望见降落的一幕，才——她当时如此以为——认定卡拉并没有诓她。那条汽艇是卡拉雇下的，艇上两个汉子到手的贿赂，多半不比那狱卒少。
-
-「自由之乐，唯有尝过拘禁之恐怖的人方能体味。这话陈腐得很，可描述起最原始的事物，容不得精微曲折。这一程航行相当平淡。卡拉难得照面，也不来搅扰我们；我们主要的紧张，全在一路提心吊胆，生怕被一艘英国驱逐舰拦停，或是到了直布罗陀（Gibraltar），遭英国当局搜检。卡拉早料到这一层，已装足了煤，够烧完全程。
-
-「在地中海上我们遇了些风浪，此后一路无事，直到抵临杜拉佐。我们只得化装上岸，因为卡拉说，英国领事万一瞧见我们，恐怕要生出枝节。我们一身土耳其装束：格蕾丝厚厚罩着面纱，我套一件油渍斑驳的旧卡夫坦长袍（kaftan）——配上我微见清瘦的脸和久未修剃的须发，一路行来竟无人盘问。
-
-「卡拉的家宅，从前在、如今仍在离杜拉佐约十八英里处。它不在大路上，须循着一条多石的山径，在城东南的群山间盘旋缭绕而上。那一带乡野荒僻，大半未经垦殖。我们穿过沼泽，绕过一片片大潟湖，从一层台地攀上又一层台地，越上越高，终至上了横贯群山的道路。
-
-
-===Original===
-“Kara’s, palace, you could call it no less, is really built within sight of the sea. It is on the Acroceraunian Peninsula near Cape Linguetta. Hereabouts the country is more populated and better cultivated. We passed great slopes entirely covered with mulberry and olive trees, whilst in the valleys there were fields of maize and corn. The palazzo stands on a lofty plateau. It is approached by two paths, which can be and have been well defended in the past against the Sultan’s troops or against the bands which have been raised by rival villages with the object of storming and plundering this stronghold.
-“The Skipetars, a bloodthirsty crowd without pity or remorse, were faithful enough to their chief, as Kara was. He paid them so well that it was not profitable to rob him; moreover he kept their own turbulent elements fully occupied with the little raids which he or his agents organized from time to time. The palazzo was built rather in the Moorish than in the Turkish style.
-“It was a sort of Eastern type to which was grafted an Italian architecture﻿—a house of white-columned courts, of big paved yards, fountains and cool, dark rooms.
-
-===Chinese===
-「卡拉的宅第——称它一声宫殿也不为过——实实在在起在望得见海的地方，坐落在阿克罗采劳尼亚半岛（Acroceraunian Peninsula）上，邻近林圭塔角（Cape Linguetta）。这一带人烟较稠，垦殖也较精。我们经过的大片坡地满覆着桑树与橄榄树，谷地里则是一畦畦玉米和麦子。那座宫邸立在一方高峻的台地上，有两条小径可通；这两条路既可凭险而守，往昔也确曾守得固若金汤——无论对苏丹的兵马，还是对仇家村寨纠集而来、意在攻劫洗掠这座堡垒的股匪。
-
-「斯基佩塔尔人（Skipetars），一群嗜血成性、不知怜悯悔恨为何物的暴徒，对卡拉这样的首领倒尽够忠心。他出手如此阔绰，抢他反倒无利可图；况且那些山民中不安分的分子，也被他或他的代理人时不时应办的小小劫掠拴得满满当当。那座宫邸的建制，与其说是土耳其式，毋宁说更近摩尔式。
-
-「那是一种东方底子上嫁接了意大利建筑的宅子——白柱庭院、铺石大院、喷泉，还有一间间幽暗清凉的屋子。
-
-
-===Original===
-“When I passed through the gates I realized for the first time something of Kara’s importance. There were a score of servants, all Eastern, perfectly trained, silent and obsequious. He led us to his own room.
-“It was a big apartment with divans running round the wall, the most ornate French drawing room suite and an enormous Persian carpet, one of the finest of the kind that has ever been turned out of Shiraz. Here, let me say, that throughout the trip his attitude to me had been perfectly friendly and towards Grace all that I could ask of my best friend, considerate and tactful.
-“We had hardly reached his room before he said to me with that bonhomie which he had observed throughout the trip, ‘You would like to see your room?’
-“I expressed a wish to that effect. He clapped his hands and a big Albanian servant came through the curtained doorway, made the usual salaam, and Kara spoke to him a few words in a language which I presume was Turkish.
-
-===Chinese===
-「穿过大门时，我才头一遭多少领教到卡拉的分量。仆役二十来名，全是东方人，调教得无可挑剔，沉默而恭顺。他领我们进了他自己的房间。
-
-「那是一间很大的厅堂，沿墙一周皆是长榻，摆着一套极尽华丽的大法式客厅家具，还有一大块波斯地毯——堪称设拉子（Shiraz）织坊有史所出的此中珍品之一。容我在此说一句：一路行来，他待我的态度够得上十足的友好，待格蕾丝更是体贴周到、玲珑得体，好到连我最好的朋友也不过如此。
-
-「我们才进他的房间，他便拿一路未离身的那股和气劲儿对我说：『想看看您的房间吧？』
-
-「我表示正有此意。他击了击掌，一个高大的阿尔巴尼亚仆人自垂帘门口趋入，行了照例的萨拉姆躬身礼（salaam），卡拉用一种我揣测是土耳其语的话对他说了几句。
-
-
-===Original===
-“ ‘He will show you the way,’ said Kara with his most genial smile.
-“I followed the servant through the curtains which had hardly fallen behind me before I was seized by four men, flung violently on the ground, a filthy tarbosch was thrust into my mouth and before I knew what was happening I was bound hand and foot.
-“As I realised the gross treachery of the man, my first frantic thoughts were of Grace and her safety. I struggled with the strength of three men, but they were too many for me and I was dragged along the passage, a door was opened and I was flung into a bare room. I must have been lying on the floor for half an hour when they came for me, this time accompanied by a middle-aged man named Savolio, who was either an Italian or a Greek.
-
-===Chinese===
-「『他给您引路。』卡拉说着，脸上堆起他那份顶和蔼的笑。
-
-「我随那仆人穿过帘幕，帘子在我背后还未落定，四条大汉已一拥而上，把我狠狠掼翻在地，一团污秽的塔博什毡帽（tarbosch）塞进我嘴里，不等我明白出了什么事，手脚已被捆了个结实。
-
-「待我醒悟此人是何等彻头彻尾的背信弃义，我最初狂乱中的念头，全在格蕾丝和她的安危上。我拿出三条大汉的气力挣扎，怎奈他们人多，我被拖着走过一道走廊，一扇门开了，我被摔进一间空荡荡的屋子。约摸在地板上躺了半个钟头，他们又来提我，这回添了个中年人，名叫萨沃利奥（Savolio），不是意大利人便是希腊人。
-
-===Original===
-“He spoke English fairly well and he made it clear to me that I had to behave myself. I was led back to the room from whence I had come and found Kara sitting in one of those big armchairs which he affected, smoking a cigarette. Confronting him, still in her Turkish dress, was poor Grace. She was not bound I was pleased to see, but when on my entrance she rose and made as if to come towards me, she was unceremoniously thrown back by the guardian who stood at her side.
-“ ‘Mr. John Lexman,’ drawled Kara, ‘you are at the beginning of a great disillusionment. I have a few things to tell you which will make you feel rather uncomfortable.’ It was then that I heard for the first time that my pardon had been signed and my innocence discovered.
-“ ‘Having taken a great deal of trouble to get you in prison,’ said Kara, ‘it isn’t likely that I’m going to allow all my plans to be undone, and my plan is to make you both extremely uncomfortable.’
-“He did not raise his voice, speaking still in the same conversational tone, suave and half amused.
-
-===Chinese===
-「他英语讲得颇不坏，并向我言明：我须放规矩些。我被带回方才那间屋子，只见卡拉坐在他素来偏爱的那种大扶手椅里，叼着一支香烟。与他相对而立的，是仍穿着土耳其衣裙的可怜的格蕾丝。我欣慰地看到她并未被捆绑；可我一进门她便起身作势要朝我扑来，立时被守在旁边的看守不由分说地搡了回去。
-
-「『约翰·莱克斯曼先生，』卡拉拖着调子说，『您正站在一场大幻灭的开头。我有几件事要告诉您，保管叫您相当不自在。』正是在那时，我头一回听说：我的赦令业已签署，我的清白业已查明。
-
-「『我费了偌大的周章才把您送进监狱，』卡拉说，『岂能容我全盘计划尽付东流。我的计划，便是要叫你们两位极端地不自在。』
-
-「他声调并不抬高，说来说去仍是那副闲话家常的腔调，温文从容，还带着三分玩味。
-
-
-===Original===
-“ ‘I hate you for two things,’ he said, and ticked them off on his fingers: ‘the first is that you took the woman that I wanted. To a man of my temperament that is an unpardonable crime. I have never wanted women either as friends or as amusement. I am one of the few people in the world who are self-sufficient. It happened that I wanted your wife and she rejected me because apparently she preferred you.’
-“He looked at me quizzically.
-“ ‘You are thinking at this moment,’ he went on slowly, ‘that I want her now, and that it is part of my revenge that I shall put her straight in my harem. Nothing is farther from my desires or my thoughts. The Black Roman is not satisfied with the leavings of such poor trash as you. I hate you both equally and for both of you there is waiting an experience more terrible than even your elastic imagination can conjure. You understand what that means?’ he asked me still retaining his calm.
-“I did not reply. I dared not look at Grace, to whom he turned.
-
-===Chinese===
-「『我恨你，为着两桩事，』他说着扳起指头，『其一，你夺了我想要的女人。对我这种脾性的人，那是无可宽赦的罪过。我从不曾要过女人，当朋友不要，当消遣也不要。我是世上寥寥可数、无求于外物的人之一。偏巧我想要你的妻子，而她回绝了我，因为明摆着她中意的是你。』
-
-「他一脸揶揄地望着我。
-
-「『这会儿你心里在想，』他不紧不慢地接着说，『我如今还要她，我的报复里有一节，便是把她径直收进我的后宫。再没有比这离我的欲念和心思更远的了。黑罗马人不屑于拾掇你们这号可怜废物剩下的残羹。我对你们两个恨得一模一样，而等着你们两位的，是一场可怕得连你那伸缩自如的想象力也召唤不出的遭遇。你明白这是什么意思么？』他问我，神色自始至终不失其平静。
-
-「我没有作声。他转向格蕾丝，我竟不敢朝她看。
-
-
-===Original===
-“ ‘I believe you love your husband, my friend,’ he said; ‘your love will be put to a very severe test. You shall see him the mere wreckage of the man he is. You shall see him brutalized below the level of the cattle in the field. I will give you both no joys, no ease of mind. From this moment you are slaves, and worse than slaves.’
-“He clapped his hands. The interview was ended and from that moment I only saw Grace once.”
-John Lexman stopped and buried his face in his hands.
-“They took me to an underground dungeon cut in the solid rock. In many ways it resembled the dungeon of the Château of Chillon, in that its only window looked out upon a wild, storm-swept lake and its floor was jagged rock. I have called it underground, as indeed it was on that side, for the palazzo was built upon a steep slope running down from the spur of the hills.
-
-===Chinese===
-「『我相信你爱你的丈夫，我的朋友，』他说，『你这份爱要经受一场极严峻的考验。你将眼看着他沦为此人今日模样的一具残骸。你将眼看着他堕落到连田里的牲口都不如。我不给你们两位任何欢愉，任何心安。从这一刻起，你们是奴隶，比奴隶还不如。』
-
-「他拍了拍手。会面就此收场，而自那一刻起，格蕾丝我只见过一面。」
-
-约翰·莱克斯曼停下来，双手掩面。
-
-「他们把我押进一座从整块山岩中凿出的地牢。它在许多方面都像西庸城堡（Château of Chillon）的地牢：唯一的一扇窗望出去，是一片任凭风雨肆虐的荒湖；地上是嶙峋的乱石。我说它地下，就那一面而言确是如此，因为那宫邸建在自山嘴陡然斜落下来的一道坡上。
-
-
-===Original===
-“They chained me by the legs and left me to my own devices. Once a day they gave me a little goat flesh and a pannikin of water and once a week Kara would come in and outside the radius of my chain he would open a little camp stool and sitting down smoke his cigarette and talk. My God! the things that man said! The things he described! The horrors he related! And always it was Grace who was the centre of his description. And he would relate the stories he was telling to her about myself. I cannot describe them. They are beyond repetition.”
-John Lexman shuddered and closed his eyes.
-“That was his weapon. He did not confront me with the torture of my darling, he did not bring tangible evidence of her suffering﻿—he just sat and talked, describing with a remarkable clarity of language which seemed incredible in a foreigner, the ‘amusements’ which he himself had witnessed.
-
-===Chinese===
-「他们给我双腿锁上铁链，任我自生自灭。一天一回，给我些许山羊肉、一小铁罐水；一星期一回，卡拉进来，在铁链半径之外支开一张小马扎，坐下抽他的烟，说他的话。我的上帝！那个人说出口的话！他描画的那些事！他讲述的那些恐怖！而格蕾丝永远是他描画的中心。他还转述他讲给她听的、关于我本人的种种故事。我描摹不出。那些事没法复述。」
-
-约翰·莱克斯曼打了个寒噤，阖上了眼睛。
-
-「那便是他的武器。他不曾把我爱妻受刑的惨状摆到我眼前，不曾拿出她受苦的真凭实据——他只是坐着，说话，以一种发生在一个外国人身上简直难以置信的惊人明晰的语汇，描画他亲眼见过的那些『消遣』。
-
-===Original===
-“I thought I should go mad. Twice I sprang at him and twice the chain about my legs threw me headlong on that cruel floor. Once he brought the jailer in to whip me, but I took the whipping with such phlegm that it gave him no satisfaction. I told you I had seen Grace only once and this is how it happened.
-“It was after the flogging, and Kara, who was a veritable demon in his rage, planned to have his revenge for my indifference. They brought Grace out upon a boat and rowed the boat to where I could see it from my window. There the whip which had been applied to me was applied to her. I can’t tell you any more about that,” he said brokenly, “but I wish, you don’t know how fervently, that I had broken down and given the dog the satisfaction he wanted. My God! It was horrible!
-“When the winter came they used to take me out with chains on my legs to gather in wood from the forest. There was no reason why I should be given this work, but the truth was, as I discovered from Salvolio, that Kara thought my dungeon was too warm. It was sheltered from the winds by the hill behind and even on the coldest days and nights it was not unbearable. Then Kara went away for some time. I think he must have gone to England, and he came back in a white fury. One of his big plans had gone wrong and the mental torture he inflicted upon me was more acute than ever.
-
-===Chinese===
-「我以为自己要发疯。我两次朝他扑去，两次都教腿上的铁链掼在那无情的地面上。有一回他唤狱卒进来鞭我，我却漠然受鞭，弄得他毫无快意可言。我告诉过诸位，格蕾丝我只见过一面——情形便是这样。
-
-「就在那场鞭笞之后。卡拉盛怒之下活脱是个魔鬼，决计为我那份冷漠讨还报复。他们把格蕾丝带上一条船，把船划到我从窗口望得见的地方。抽过我的那条鞭子，便在那里抽在她身上。往下的事，我说不下去了，」他语声断续地说，「可我但愿——你们不知道我盼得多么恳切——自己当时熬不住垮了下来，把那条狗想望的快意给了他。我的上帝！那太可怕了！
-
-「入冬以后，他们惯常带我出去，腿上带着镣，到林子里拾柴。这活计本派不着我，实情——我后来从萨沃利奥口中探得——是卡拉嫌我的地牢太暖。牢后一座山冈替它挡住了风，纵是最冷的白昼黑夜，也并非熬不过去。后来卡拉出门了一阵子。我想他必是去了英国，回来时暴怒如狂。他的一桩大计坏了事，于是他加在我身上的精神折磨，比以往更加狠毒了。
-
-
-===Original===
-“In the old days he used to come once a week; now he came almost every day. He usually arrived in the afternoon and I was surprised one night to be awakened from my sleep to see him standing at the door, a lantern in his hand, his inevitable cigarette in his mouth. He always wore the Albanian costume when he was in the country, those white kilted skirts and zouave jackets which the hillsmen affect and, if anything, it added to his demoniacal appearance. He put down the lantern and leant against the wall.
-“ ‘I’m afraid that wife of yours is breaking up, Lexman,’ he drawled; ‘she isn’t the good, stout, English stuff that I thought she was.’
-“I made no reply. I had found by bitter experience that if I intruded into the conversation, I should only suffer the more.
-“ ‘I have sent down to Durazzo to get a doctor,’ he went on; ‘naturally having taken all this trouble I don’t want to lose you by death. She is breaking up,’ he repeated with relish and yet with an undertone of annoyance in his voice; ‘she asked for you three times this morning.’
-
-===Chinese===
-「早先他一星期来一回；如今几乎日日都来。他通常午后到。可有一夜，我从睡梦中惊醒，见他立在门口，一手提着灯笼，嘴里照例叼着那支烟，不由得我诧异。他在乡间总穿阿尔巴尼亚装束，便是山民们好穿的那种白色褶裙和祖阿夫式短上衣（zouave jacket）——这身穿戴若说有什么用处，也只是更添他几分魔鬼气象。他放下灯笼，倚墙而立。
-
-「『恐怕你那位太太快撑不住了，莱克斯曼，』他懒洋洋地说，『她可不是我本以为的那种上好、结实的英国料子。』
-
-「我不答腔。惨痛的经验早教会我：我若硬插进话去，只有多吃苦头。
-
-「『我已打发人到杜拉佐请医生去了，』他接着说，『费了这么些周章，我自然不愿你们死了。她快撑不住了，』他津津有味地重复道，语声里却透着一丝恼意，『今天早晨她要了你三回。』
-
-
-===Original===
-“I kept myself under control as I had never expected that a man so desperately circumstanced could do.
-“ ‘Kara,’ I said as quietly as I could, ‘what has she done that she should deserve this hell in which she has lived?’
-“He sent out a long ring of smoke and watched its progress across the dungeon.
-
-===Chinese===
-「我按捺住了自己，这份定力，连我自己都想不到身处如此绝境的人竟能有。
-
-「『卡拉，』我竭力放平声音说，『她到底做了什么，该受这一场她日日夜夜活着的地狱？』
-
-「他吐出一个长长的烟圈，看着它缓缓飘过地牢。
-
-===Original===
-“ ‘What has she done?’ he said, keeping his eye on the ring﻿—I shall always remember every look, every gesture, and every intonation of his voice. ‘Why, she has done all that a woman can do for a man like me. She has made me feel little. Until I had a rebuff from her, I had all the world at my feet, Lexman. I did as I liked. If I crooked my little finger, people ran after me and that one experience with her has broken me. Oh, don’t think,’ he went on quickly, ‘that I am broken in love. I never loved her very much, it was just a passing passion, but she killed my self-confidence. After then, whenever I came to a crucial moment in my affairs, when the big manner, the big certainty was absolutely necessary for me to carry my way, whenever I was most confident of myself and my ability and my scheme, a vision of this damned girl rose and I felt that momentary weakening, that memory of defeat, which made all the difference between success and failure.
-“ ‘I hated her and I hate her still,’ he said with vehemence; ‘if she dies I shall hate her more because she will remain everlastingly unbroken to menace my thoughts and spoil my schemes through all eternity.’
-“He leant forward, his elbows on his knees, his clenched fist under his chin﻿—how well I can see him!﻿—and stared at me.
-
-===Chinese===
-「『她做了什么？』他说，眼睛不离那烟圈——他的每一个眼神、每一个手势、他声音的每一种腔调，我到死都记得。『嗐，她把我这样的男人所能受的，都受全了。她叫我自觉渺小。在她回绝我之前，莱克斯曼，整个世界都伏在我脚下。我为所欲为；我小指头一弯，人人争相趋奉。而同她的那一遭，把我折断了。哦，别以为，』他赶忙接下去，『我是为情所碎。我从不曾怎样爱她，那不过是一阵过眼的欲情，可她杀了我的自信。打那以后，每逢我的事体临到紧要关头，每逢我最需要那份大派头、大把握来压场通关节，每当我对自己、对我的能力、对我的计划最有把握的时候，这该死的丫头的影子便浮上来，我便觉出那一霎的气馁，那一记败绩的记忆——而成败之别，正悬在这一线上。
-
-「『我恨过她，如今恨意未消，』他切齿说道，『她若死了，我只会恨得更深：因为她将永远不曾被摧折，要千秋万世胁迫我的思想、糟蹋我的计划。』
-
-「他俯身向前，两肘支膝，攥紧的拳头抵着下颏——他那样子我至今看得清清楚楚！——直瞪着我。
-
-
-===Original===
-“ ‘I could have been king here in this land,’ he said, waving his hand toward the interior, ‘I could have bribed and shot my way to the throne of Albania. Don’t you realize what that means to a man like me? There is still a chance and if I could keep your wife alive, if I could see her broken in reason and in health, a poor, skeleton, gibbering thing that knelt at my feet when I came near her I should recover the mastery of myself. Believe me,’ he said, nodding his head, ‘your wife will have the best medical advice that it is possible to obtain.’
-“Kara went out and I did not see him again for a very long time. He sent word, just a scrawled note in the morning, to say my wife had died.”
-John Lexman rose up from his seat, and paced the apartment, his head upon his breast.
-
-===Chinese===
-「『我本可以在这一方土地上称王，』他朝内地一挥手，说，『我本可以一路贿买、一路枪杀，杀上阿尔巴尼亚的王座。你可明白，这对我这样的人意味着什么？如今仍有一线机会，而我若能留你妻子一命，若能眼见她心智与健康俱毁，变成一个可怜的、皮包骨的、满口呓语的东西，我一走近便跪倒在我脚边——我便能收回对自己的主宰。相信我，』他点着头说，『你妻子将得到不惜工本、能请得到的最好的医诊。』
-
-「卡拉出去了，此后很久我再没见到他。他捎来一句话，不过是早晨一张涂鸦般的字条，说我妻子死了。」
-
-约翰·莱克斯曼从座位上站起身，垂着头在屋里踱来踱去。
-
-
-===Original===
-“From that moment,” he said, “I lived only for one thing, to punish Remington Kara. And gentlemen, I punished him.”
-He stood in the centre of the room and thumped his broad chest with his clenched hand.
-“I killed Remington Kara,” he said, and there was a little gasp of astonishment from every man present save one. That one was T. X. Meredith, who had known all the time.
-
-===Chinese===
-「从那一刻起，」他说，「我只为一件事活着：惩罚雷明顿·卡拉。而诸位先生，我惩罚了他。」
-
-他站在房间中央，攥紧拳头捶着自己宽阔的胸膛。
-
-「我杀了雷明顿·卡拉。」他说。在座众人无不倒抽一口冷气，只有一人例外——那便是T.X.梅雷迪思，他从头到尾早已知道。
-
 ## V / 五
 
 ===Original===
@@ -4646,6 +3882,494 @@ Kara nodded solemnly.
 
 「真可谓匠心独运，」T.X.说，「我要是有你这么一副脑筋，」他顿了顿，「我准拿它干点事情——用枪。」他补上一句，一面走出了房间。
 
+## IX / 九
+
+===Original===
+> “My dear Mr. Meredith,
+> “I cannot tell you how unhappy and humiliated I feel that my little joke with you should have had such an uncomfortable ending. As you know, and as I have given you proof, I have the greatest admiration in the world for one whose work for humanity has won such universal recognition.
+> “I hope that we shall both forget this unhappy morning and that you will give me an opportunity of rendering to you in person, the apologies which are due to you. I feel that anything less will neither rehabilitate me in your esteem, nor secure for me the remnants of my shattered self-respect.
+> “I am hoping you will dine with me next week and meet a most interesting man, George Gathercole, who has just returned from Patagonia﻿—I only received his letter this morning﻿—having made most remarkable discoveries concerning that country.
+> “I feel sure that you are large enough minded and too much a man of the world to allow my foolish fit of temper to disturb a relationship which I have always hoped would be mutually pleasant. If you will allow Gathercole, who will be unconscious of the part he is playing, to act as peacemaker between yourself and myself, I shall feel that his trip, which has cost me a large sum of money, will not have been wasted.
+> “I am, dear Mr. Meredith,
+> “Yours very sincerely,
+> “Remington Kara.”
+
+===Chinese===
+> 「亲爱的梅雷迪思先生：
+> 「我同您开的那个小小的玩笑，竟落得这样难堪的收场，我的懊丧与羞惭，实非言语所能奉告。您知道，而且我也曾向您证明过：对于一位以造福人群的功业赢得举世推崇的人，我怀有的是天下至深的敬意。
+> 「我盼望我们两人都能忘掉那个不愉快的早晨，也盼望您给我一个当面向您致歉的机会——这番礼数本就是您应得的。我觉得，再少于此，既不能恢复您对我的器重，也保不住我那破碎自尊心里剩下的残余。
+> 「我正巴望您下星期来舍间便饭，见一位极有趣的人物——乔治·加瑟科尔，他刚从巴塔哥尼亚回来——他的信我今早才收到——在那地方有了极其了不起的发现。
+> 「我确信您胸襟阔大，又久历世故，断不会让我那一阵愚蠢的脾气，搅扰一段我素来希望彼此都觉愉快的交情。倘若您肯让加瑟科尔——他对自己扮演的角色将一无所知——在你我之间充一回复和的中间人，我便觉得他这一趟花了我一大笔钱的旅行，总算不曾虚掷。
+> 「亲爱的梅雷迪思先生，我仍是
+> 「您至为真挚的
+> 「雷明顿·卡拉。」
+
+===Original===
+Kara folded the letter and inserted it in its envelope. He rang a bell on his table and the girl who had so filled T. X. with a sense of awe came from an adjoining room.
+
+“You will see that this is delivered, Miss Holland.”
+
+She inclined her head and stood waiting. Kara rose from his desk and began to pace the room.
+
+“Do you know T. X. Meredith?” he asked suddenly.
+
+“I have heard of him,” said the girl.
+
+“A man with a singular mind,” said Kara; “a man against whom my favourite weapon would fail.”
+
+She looked at him with interest in her eyes.
+
+“What is your favourite weapon, Mr. Kara?” she asked.
+
+“Fear,” he said.
+
+===Chinese===
+卡拉把信折好，装进信封。他按了按桌上的铃，那位曾令T.X.心生敬畏的姑娘从隔壁房间走了出来。
+
+「这封信，请你务必把它送到，霍兰德小姐（Miss Holland）。」
+
+她微微颔首，站着等候。卡拉从桌后起身，开始在屋里踱步。
+
+「你认识T.X.梅雷迪思吗？」他忽然问道。
+
+「听说过。」姑娘答道。
+
+「一个心思卓绝的人，」卡拉说，「一个叫我那件心爱的武器全然无从施展的人。」
+
+她望着他，眼里透出几分兴致。
+
+「您心爱的武器是什么，卡拉先生？」她问。
+
+「恐惧。」他说。
+
+===Original===
+If he expected her to give him any encouragement to proceed he was disappointed. Probably he required no such encouragement, for in the presence of his social inferiors he was somewhat monopolizing.
+
+“Cut a man’s flesh and it heals,” he said. “Whip a man and the memory of it passes, frighten him, fill him with a sense of foreboding and apprehension and let him believe that something dreadful is going to happen either to himself or to someone he loves﻿—better the latter﻿—and you will hurt him beyond forgetfulness. Fear is a tyrant and a despot, more terrible than the rack, more potent than the stake. Fear is many-eyed and sees horrors where normal vision only sees the ridiculous.”
+
+“Is that your creed?” she asked quietly.
+
+“Part of it, Miss Holland,” he smiled.
+
+She played idly with the letter she held in her hand, balancing it on the edge of the desk, her eyes downcast.
+
+“What would justify the use of such an awful weapon?” she asked.
+
+“It is amply justified to secure an end,” he said blandly. “For example﻿—I want something﻿—I cannot obtain that something through the ordinary channel or by the employment of ordinary means. It is essential to me, to my happiness, to my comfort, or my amour-propre, that that something shall be possessed by me. If I can buy it, well and good. If I can buy those who can use their influence to secure this thing for me, so much the better. If I can obtain it by any merit I possess, I utilize that merit, providing always, that I can secure my object in the time, otherwise﻿—”
+
+He shrugged his shoulders.
+
+===Chinese===
+倘若他指望她再怂恿几句，那他算是失望了。不过他多半也无需这种怂恿，因为在身份不及他的人面前，他向来是独占话头的那一个。
+
+「割破一个人的皮肉，创口自会愈合，」他说，「鞭打一个人，痛楚的记忆终会消散。可你吓唬他，让他满心塞满不祥的预感与忧惧，让他相信某件可怕的事就要落到他自己、或是他所爱的人头上——后者更好——你便伤他伤到永世不能淡忘。恐惧是暴君，是专制的君主，比拉肢刑架更可怕，比火刑柱更厉害。恐惧生着千百只眼睛，在寻常目光只看得见可笑的地方，它偏看得见种种惨怖。」
+
+「这就是您的信条？」她平静地问。
+
+「是其中一部分，霍兰德小姐。」他微笑道。
+
+她漫不经心地摆弄着手里的信，把它立在桌沿上持平，眼帘低垂。
+
+「什么样的事由，才配动用这样一件可怕的家伙？」她问。
+
+「只要能达到目的，便绰绰有余地理直气壮。」他淡淡地说。「譬如——我想要一件东西——走寻常门路、用寻常手段，我弄不到手。而这件东西之于我，之于我的幸福、我的安逸，或我的自尊心（amour-propre），势在必得。若能用钱买到，再好不过；若能买通那些有势力替我弄到它的人，更是锦上添花；若凭我自己的任何长处能够到手，我便动用那点长处——只消我总能赶在时限之内达到目的；不然的话——」
+
+他耸了耸肩。
+
+===Original===
+“I see,” she said, nodding her head quickly. “I suppose that is how blackmailers feel.”
+
+He frowned.
+
+“That is a word I never use, nor do I like to hear it employed,” he said. “Blackmail suggests to me a vulgar attempt to obtain money.”
+
+“Which is generally very badly wanted by the people who use it,” said the girl, with a little smile, “and, according to your argument, they are also justified.”
+
+“It is a matter of plane,” he said airily. “Viewed from my standpoint, they are sordid criminals﻿—the sort of person that T. X. meets, I presume, in the course of his daily work. T. X.,” he went on somewhat oracularly, “is a man for whom I have a great deal of respect. You will probably meet him again, for he will find an opportunity of asking you a few questions about myself. I need hardly tell you﻿—”
+
+He lifted his shoulders with a deprecating smile.
+
+“I shall certainly not discuss your business with any person,” said the girl coldly.
+
+“I am paying you 3 pounds a week, I think,” he said. “I intend increasing that to 5 pounds because you suit me most admirably.”
+
+“Thank you,” said the girl quietly, “but I am already being paid quite sufficient.”
+
+===Chinese===
+「我明白了，」她连连点头道，「我想，敲诈勒索之流的心里，大约也就是这般滋味。」
+
+他皱起了眉头。
+
+「那个字眼我从来不用，也不爱听人说出口，」他说，「敲诈二字在我听来，是一种捞钱的粗鄙伎俩。」
+
+「可干这营生的人，多半正缺钱缺得厉害呢，」姑娘微微笑道，「照您的道理推下来，他们倒也理直气壮。」
+
+「那是个层次问题。」他轻飘飘地说。「依我的立场看，他们是卑污的罪犯——想必就是T.X.日常公务里打交道的那路人。说到T.X.，」他接着往下说，口气俨然先知，「这个人我极为敬重。你多半还会见到他，因为他会寻个机会，向你打听几件关于我的事。我用不着多叮嘱——」
+
+他带着歉然的微笑耸了耸肩。
+
+「我断然不会同任何人谈论您的事务。」姑娘冷冷地说。
+
+「我付你每周三英镑，我想没错吧，」他说，「我打算加到五英镑，因为你实在合我的意，合得不能再合了。」
+
+「谢谢您，」姑娘平静地说，「可我拿的工钱已经尽够了。」
+
+===Original===
+She left him, a little astonished and not a little ruffled.
+
+To refuse the favours of Remington Kara was, by him, regarded as something of an affront. Half his quarrel with T. X. was that gentleman’s curious indifference to the benevolent attitude which Kara had persistently adopted in his dealings with the detective.
+
+He rang the bell, this time for his valet.
+
+“Fisher,” he said, “I am expecting a visit from a gentleman named Gathercole﻿—a one-armed gentleman whom you must look after if he comes. Detain him on some pretext or other because he is rather difficult to get hold of and I want to see him. I am going out now and I shall be back at 6:30. Do whatever you can to prevent him going away until I return. He will probably be interested if you take him into the library.”
+
+“Very good, sir,” said the urbane Fisher, “will you change before you go out?”
+
+Kara shook his head.
+
+“I think I will go as I am,” he said. “Get me my fur coat. This beastly cold kills me,” he shivered as he glanced into the bleak street. “Keep my fire going, put all my private letters in my bedroom, and see that Miss Holland has her lunch.”
+
+===Chinese===
+她离他而去；他略感错愕，心里也颇有些恼火。
+
+拒受雷明顿·卡拉的恩惠，在他看来多少算得一种冒犯。他与T.X.的那场龃龉，一半也是因为那位先生对卡拉一味在这位侦探面前摆出的恩主姿态，竟报以莫名其妙的冷淡。
+
+他又按铃，这一回叫的是贴身男仆。
+
+「费希尔（Fisher），」他说，「我在等一位姓加瑟科尔的先生来访——是位独臂的先生，他若来了，你务必好生招呼。随便寻个什么由头把他留住，因为此人行踪很不好抓摸，而我要见他。我这就要出去，六点半回来。你想尽办法别放他走，等我回来。要是领他到书房去坐坐，他多半会有兴致。」
+
+「是，老爷，」温文有礼的费希尔说，「您出门前要更衣吗？」
+
+卡拉摇了摇头。
+
+「我想就这一身去吧，」他说，「把我的皮大衣拿来。这该死的冷天真要我的命。」他朝凄清的街上望了一眼，打了个寒战。「炉火别让它熄了，我的私人信件都搁到卧室里去，还有，留心让霍兰德小姐吃上午饭。」
+
+===Original===
+Fisher followed him to his car, wrapped the fur rug about his legs, closed the door carefully and returned to the house. From thence onward his behaviour was somewhat extraordinary for a well-bred servant. That he should return to Kara’s study and set the papers in order was natural and proper.
+
+That he should conduct a rapid examination of all the drawers in Kara’s desk might be excused on the score of diligence, since he was, to some extent, in the confidence of his employer.
+
+Kara was given to making friends of his servants﻿—up to a point. In his more generous moments he would address his bodyguard as “Fred,” and on more occasions than one, and for no apparent reason, had tipped his servant over and above his salary.
+
+Mr. Fred Fisher found little to reward him for his search until he came upon Kara’s cheque book which told him that on the previous day the Greek had drawn 6,000 pounds in cash from the bank. This interested him mightily and he replaced the cheque book with the tightened lips and the fixed gaze of a man who was thinking rapidly. He paid a visit to the library, where the secretary was engaged in making copies of Kara’s correspondence, answering letters appealing for charitable donations, and in the hack words which fall to the secretaries of the great.
+
+===Chinese===
+费希尔送他上车，拿毛毯裹住他的双腿，小心翼翼地带上车门，回到宅子里。打这时起，他的行止对一个有教养的仆人来说就颇不寻常了。他回到卡拉的书房，把文件理得整整齐齐，这原是自然又本分的事。
+
+他把卡拉书桌里所有的抽屉飞快查了一遍，这一层若往勤勉上解说，倒也情有可原，毕竟他在某种程度上也算参与着主人的机密。
+
+卡拉有个脾气，爱与仆人们结交——但也只到某个分寸为止。他兴致慷慨的时候，会管他的贴身护卫叫「弗雷德」；还不止一回，无缘无故地赏过仆人薪水之外的小费。
+
+弗雷德·费希尔先生搜了半天，所得寥寥，直到翻出卡拉的支票簿，才知道头一天那位希腊人从银行里提取了六千英镑现钞。这一发现叫他大感兴趣。他把支票簿放回原处，抿紧嘴唇，目光定定的，是一副正飞快转着念头的人的模样。他到书房去了一趟——女秘书正在那里誊抄卡拉的信件，回复请求慈善捐助的来信，做着那些落到大人物秘书头上的例行俗务。
+
+===Original===
+He replenished the fire, asked deferentially for any instructions and returned again to his quest. This time he made the bedroom the scene of his investigations. The safe he did not attempt to touch, but there was a small bureau in which Kara would have placed his private correspondence of the morning. This however yielded no result.
+
+By the side of the bed on a small table was a telephone, the sight of which apparently afforded the servant a little amusement. This was the private phone which Kara had been instrumental in having fixed to Scotland Yard﻿—as he had explained to his servants.
+
+“Rum cove,” said Fisher.
+
+He paused for a moment before the closed door of the room and smilingly surveyed the great steel latch which spanned the door and fitted into an iron socket securely screwed to the framework. He lifted it gingerly﻿—there was a little knob for the purpose﻿—and let it fall gently into the socket which had been made to receive it on the door itself.
+
+“Rum cove,” he said again, and lifting the latch to the hook which held it up, left the room, closing the door softly behind him. He walked down the corridor, with a meditative frown, and began to descend the stairs to the hall.
+
+===Chinese===
+他给炉子添了火，恭恭敬敬问了一声可还有什么吩咐，便回头继续他的搜查。这一回，他把侦查的场地挪到了卧室。保险柜他没敢去碰，但有一张小写字台，卡拉早晨收到的私人信函照理会搁在里面。然而这一处也毫无所获。
+
+床边的小几上摆着一架电话，这物件显然让这位仆人觉出些趣味。那是一架直通苏格兰场的私人电话——卡拉本人是这么向仆人们解释的。
+
+「怪家伙。」费希尔说。
+
+他在那扇关着的房门前略停了停，笑吟吟地打量那根横贯门面、插进一道用螺钉牢牢固定在门框上的铁槽里的大钢闩。他轻轻把它抬起——专为这用途装着一个小旋钮——又轻轻放落，让它落进门上那道专为承闩而设的槽口里。
+
+「怪家伙。」他又说了一遍，把门闩抬到挂闩的钩子上钩牢，离开房间，随手轻轻带上门。他眉头微蹙，一路若有所思地走过走廊，下楼朝门厅去了。
+
+===Original===
+He was less than halfway down when the one maid of Kara’s household came up to meet him.
+
+“There’s a gentleman who wants to see Mr. Kara,” she said, “here is his card.”
+
+Fisher took the card from the salver and read, “Mr. George Gathercole, Junior Travellers’ Club.”
+
+“I’ll see this gentleman,” he said, with a sudden brisk interest.
+
+He found the visitor standing in the hall.
+
+===Chinese===
+他下到一半还不到，卡拉家唯一的女仆迎面上来。
+
+「有位先生要见卡拉先生，」她说，「这是他的名片。」
+
+费希尔从托盘上接过名片，念道：「乔治·加瑟科尔先生，青年旅行家俱乐部（Junior Travellers’ Club）。」
+
+「这位先生我来接待。」他说，陡然来了麻利的兴致。
+
+只见来客站在门厅里。
+
+===Original===
+He was a man who would have attracted attention, if only from the somewhat eccentric nature of his dress and his unkempt appearance. He was dressed in a well-worn overcoat of a somewhat pronounced check, he had a top-hat, glossy and obviously new, at the back of his head, and the lower part of his face was covered by a ragged beard. This he was plucking with nervous jerks, talking to himself the while, and casting a disparaging eye upon the portrait of Remington Kara which hung above the marble fireplace. A pair of pince-nez sat crookedly on his nose and two fat volumes under his arm completed the picture. Fisher, who was an observer of some discernment, noticed under the overcoat a creased blue suit, large black boots and a pair of pearl studs.
+
+The newcomer glared round at the valet.
+
+“Take these!” he ordered peremptorily, pointing to the books under his arm.
+
+Fisher hastened to obey and noted with some wonder that the visitor did not attempt to assist him either by loosening his hold of the volumes or raising his hand. Accidentally the valet’s hand pressed against the other’s sleeve and he received a shock, for the forearm was clearly an artificial one. It was against a wooden surface beneath the sleeve that his knuckles struck, and this view of the stranger’s infirmity was confirmed when the other reached round with his right hand, took hold of the gloved left hand and thrust it into the pocket of his overcoat.
+
+“Where is Kara?” growled the stranger.
+
+===Chinese===
+这是个走到哪儿都惹人注目的人物，单凭那身颇见古怪的衣着和不修边幅的模样便够了。他穿一件磨得半旧的外衣，格纹相当扎眼；一顶亮闪闪、一望而知崭新的礼帽扣在后脑勺上；下半张脸让一部蓬乱的胡须盖没了。他正一下一下神经质地捻着胡子，嘴里自言自语，一面拿挑剔轻蔑的眼光，打量悬在大理石壁炉上方的雷明顿·卡拉画像。一副夹鼻眼镜歪架在鼻梁上，胳膊底下夹着两部厚墩墩的书，这幅图像就此凑齐了。费希尔是个颇有眼力的观察者，还留意到外衣底下是一套皱巴巴的蓝西装、一双黑色大靴子和一对珍珠袖扣。
+
+新来的客人朝男仆瞪眼扫了一遭。
+
+「接着！」他指着自己腋下的书，不容分说地下令。
+
+费希尔赶紧从命，却不无诧异地注意到：来客既不松一松夹书的劲儿，也不抬一抬手，全不打算帮他一把。男仆的手无意间碰着对方的衣袖，不由吃了一惊——那截前臂分明是假的。他的指节磕在袖子底下一层木面上；跟着对方伸出右手绕过去，攥住戴手套的左手，把它塞进外衣口袋——这位陌生客残了手臂的判断，就此坐实了。
+
+「卡拉在哪儿？」陌生人低吼道。
+
+===Original===
+“He will be back very shortly, sir,” said the urbane Fisher.
+
+“Out, is he?” boomed the visitor. “Then I shan’t wait. What the devil does he mean by being out? He’s had three years to be out!”
+
+“Mr. Kara expects you, sir. He told me he would be in at six o’clock at the latest.”
+
+“Six o’clock, ye gods!” stormed the man impatiently. “What dog am I that I should wait till six?”
+
+He gave a savage little tug at his beard.
+
+“Six o’clock, eh? You will tell Mr. Kara that I called. Give me those books.”
+
+===Chinese===
+「他很快就回来，先生。」温文有礼的费希尔说。
+
+「出去了，是吗？」来客嗡声嗡气地喝道，「那我就不等了。他出去算是什么意思？他要出去，这三年还出去得不够吗！」
+
+「卡拉先生正恭候您呢，先生。他吩咐过我，最迟六点钟准在家。」
+
+「六点钟，天老爷！」那人不耐烦地发作道，「我算条什么狗，得干等到六点？」
+
+他狠狠扯了一把胡子。
+
+「六点钟，嗯？你告诉卡拉先生，我来过了。把书还我。」
+
+===Original===
+“But I assure you, sir﻿—” stammered Fisher.
+
+“Give me those books!” roared the other.
+
+Deftly he lifted his left hand from the pocket, crooked the elbow by some quick manipulation, and thrust the books, which the valet most reluctantly handed to him, back to the place from whence he had taken them.
+
+“Tell Mr. Kara I will call at my own time﻿—do you understand, at my own time. Good morning to you.”
+
+“If you would only wait, sir,” pleaded the agonized Fisher.
+
+“Wait be hanged,” snarled the other. “I’ve waited three years, I tell you. Tell Mr. Kara to expect me when he sees me!”
+
+===Chinese===
+「可是您放心，先生——」费希尔结结巴巴地说。
+
+「把书还我！」对方吼道。
+
+他灵巧地把左手从口袋里抬起来，迅捷一弄，弯起臂肘，把男仆极不情愿递还给他的那两部书，重新夹回原先取书的去处。
+
+「告诉卡拉先生，我自会挑我自己的时候来——你明白吗，我自己的时候。祝您早安。」
+
+「您只要肯稍等一等，先生，」苦不堪言的费希尔央求道。
+
+「等个鬼，」对方咬牙切齿地说，「告诉你，我等了三年了。叫卡拉先生准备着——他什么时候见着我，我什么时候就到了！」
+
+===Original===
+He went out and most unnecessarily banged the door behind him. Fisher went back to the library. The girl was sealing up some letters as he entered and looked up.
+
+“I am afraid, Miss Holland, I’ve got myself into very serious trouble.”
+
+“What is that, Fisher?” asked the girl.
+
+“There was a gentleman coming to see Mr. Kara, whom Mr. Kara particularly wanted to see.”
+
+“Mr. Gathercole,” said the girl quickly.
+
+Fisher nodded.
+
+“Yes, miss, I couldn’t get him to stay though.”
+
+===Chinese===
+他扬长而去，还全无必要地把门砰的一声甩上。费希尔回到书房。他进去时，姑娘正在给几封信封口，闻声抬起头来。
+
+「我怕是闯下大祸了，霍兰德小姐。」
+
+「怎么回事，费希尔？」姑娘问。
+
+「方才有位先生来见卡拉先生，正是卡拉先生特别要见的人。」
+
+「加瑟科尔先生。」姑娘立刻道。
+
+费希尔点点头。
+
+「正是，小姐，可我怎么也留他不住。」
+
+===Original===
+She pursed her lips thoughtfully.
+
+“Mr. Kara will be very cross, but I don’t see how you can help it. I wish you had called me.”
+
+“He never gave a chance, miss,” said Fisher, with a little smile, “but if he comes again I’ll show him straight up to you.”
+
+She nodded.
+
+“Is there anything you want, miss?” he asked as he stood at the door.
+
+“What time did Mr. Kara say he would be back?”
+
+“At six o’clock, miss,” the man replied.
+
+===Chinese===
+她若有所思地抿了抿嘴。
+
+「卡拉先生要大发脾气的，不过我看这也怨不得你。方才真该叫我的。」
+
+「他压根儿没给这个机会，小姐，」费希尔微微笑道，「不过他要是再来，我径直领他上来见您。」
+
+她点了点头。
+
+「小姐还有什么要用的吗？」他站在门口问。
+
+「卡拉先生说几点回来？」
+
+「六点钟，小姐。」男仆答道。
+
+===Original===
+“There is rather an important letter here which has to be delivered.”
+
+“Shall I ring up for a messenger?”
+
+“No, I don’t think that would be advisable. You had better take it yourself.”
+
+Kara was in the habit of employing Fisher as a confidential messenger when the occasion demanded such employment.
+
+“I will go with pleasure, miss,” he said.
+
+===Chinese===
+「这儿有封相当要紧的信，得送出去。」
+
+「要我叫个信差来吗？」
+
+「不，我看那不大妥当。还是你自己送去吧。」
+
+每逢需要专人递送的场合，卡拉惯常差费希尔充当这机要的信使。
+
+「我乐意跑一趟，小姐。」他说。
+
+===Original===
+It was a heaven-sent opportunity for Fisher, who had been inventing some excuse for leaving the house. She handed him the letter and he read without a droop of eyelid the superscription:
+
+“T. X. Meredith, Esq., Special Service Dept., Scotland Yard, Whitehall.”
+
+===Chinese===
+这对费希尔真是天赐良机——他正编着由头想离开宅子呢。她把信交给他，他眼皮也不眨一下，读过了信封上的地址：
+
+「白厅，苏格兰场，特别勤务科，T.X.梅雷迪思先生启。」
+
+===Original===
+He put it carefully in his pocket and went from the room to change. Large as the house was Kara did not employ a regular staff of servants. A maid and a valet comprised the whole of the indoor staff. His cook, and the other domestics, necessary for conducting an establishment of that size, were engaged by the day.
+
+Kara had returned from the country earlier than had been anticipated, and, save for Fisher, the only other person in the house beside the girl, was the middle-aged domestic who was parlourmaid, serving-maid and housekeeper in one.
+
+Miss Holland sat at her desk to all appearance reading over the letters she had typed that afternoon but her mind was very far from the correspondence before her. She heard the soft thud of the front door closing, and rising she crossed the room rapidly and looked down through the window to the street. She watched Fisher until he was out of sight; then she descended to the hall and to the kitchen.
+
+===Chinese===
+他把信小心放进口袋，出房更衣去了。宅子虽大，卡拉却不用一整套常住的仆人。一名女仆、一名男仆，便是内宅人手的全部。操持这样一份门面必不可少的厨娘和其他仆役，都是按日雇的。
+
+卡拉从乡间回来得比预想的早，这时宅子里除了姑娘，除了费希尔，只剩那位一身兼充客厅侍女、杂役女仆和管家的中年女仆。
+
+霍兰德小姐坐在写字台前，看模样是在校读那天下午打好的信件，心思却早已离眼前这些信函十万八千里。她听见前门轻轻合上的一声闷响，霍地起身，快步穿过房间，凭窗俯瞰街面。她望着费希尔，直到他踪影全无；随即便下楼到门厅，又到了厨房。
+
+===Original===
+It was not the first visit she had made to the big underground room with its vaulted roof and its great ranges﻿—which were seldom used nowadays, for Kara gave no dinners.
+
+The maid﻿—who was also cook﻿—arose up as the girl entered.
+
+“It’s a sight for sore eyes to see you in my kitchen, miss,” she smiled.
+
+“I’m afraid you’re rather lonely, Mrs. Beale,” said the girl sympathetically.
+
+“Lonely, miss!” cried the maid. “I fairly get the creeps sitting here hour after hour. It’s that door that gives me the hump.”
+
+===Chinese===
+这间拱顶地下大厨房，连同那些大灶眼，她不是头一回来了——如今那些大灶难得生火，因为卡拉从不设宴。
+
+那女仆——她也兼着厨娘——见姑娘进来，便站起身。
+
+「小姐肯光临我这厨房，真叫人眼里都舒坦。」她笑道。
+
+「你一个人怪冷清的吧，比尔太太（Mrs. Beale）。」姑娘同情地说。
+
+「冷清，小姐！」女仆嚷道，「我在这儿一坐一个钟头一个钟头的，浑身发毛。就是那扇门，瞧着就叫人心里堵得慌。」
+
+===Original===
+She pointed to the far end of the kitchen to a soiled looking door of unpainted wood.
+
+“That’s Mr. Kara’s wine cellar﻿—nobody’s been in it but him. I know he goes in sometimes because I tried a dodge that my brother﻿—who’s a policeman﻿—taught me. I stretched a bit of white cotton across it an’ it was broke the next morning.”
+
+“Mr. Kara keeps some of his private papers in there,” said the girl quietly, “he has told me so himself.”
+
+“H’m,” said the woman doubtfully, “I wish he’d brick it up﻿—the same as he has the lower cellar﻿—I get the horrors sittin’ here at night expectin’ the door to open an’ the ghost of the mad lord to come out﻿—him that was killed in Africa.”
+
+Miss Holland laughed.
+
+===Chinese===
+她指了厨房尽头那扇没上过漆的木门，门面脏兮兮的。
+
+「那是卡拉先生的酒窖——除了他，谁也没进去过。我知道他有时进去，因为我使过一回我兄弟教我的小巧招儿——他是个警察。我横着绷了一小条白棉线，第二天一早就断了。」
+
+「卡拉先生把些私人文件存放在那里面，」姑娘平静地说，「他亲口跟我这样讲过。」
+
+「哼，」女仆将信将疑，「我倒盼着他把它砌死——像底下那层地窖一样——我夜里坐在这儿，老提心吊胆，怕那门忽然开了，钻出那位疯老爷的鬼魂来——就是死在非洲的那一位。」
+
+霍兰德小姐笑了。
+
+===Original===
+“I want you to go out now,” she said, “I have no stamps.”
+
+Mrs. Beale obeyed with alacrity and whilst she was assuming a hat﻿—being desirous of maintaining her prestige as housekeeper in the eyes of Cadogan Square, the girl ascended to the upper floor.
+
+Again she watched from the window the disappearing figure.
+
+Once out of sight Miss Holland went to work with a remarkable deliberation and thoroughness. From her bag she produced a small purse and opened it. In that case was a new steel key. She passed swiftly down the corridor to Kara’s room and made straight for the safe.
+
+In two seconds it was open and she was examining its contents. It was a large safe of the usual type. There were four steel drawers fitted at the back and at the bottom of the strong box. Two of these were unlocked and contained nothing more interesting than accounts relating to Kara’s estate in Albania.
+
+===Chinese===
+「我现在要你出去一趟，」她说，「我这里没有邮票了。」
+
+比尔太太欣然从命。趁她戴帽子的当口——她一心要在卡多根广场众人眼里保住自己身为管家的体面——姑娘登上了楼上。
+
+她又凭窗望着那远去的身影，直到望不见为止。
+
+身影一消失，霍兰德小姐便动起手来，那份沉着和周密都非同小可。她从提包里取出一只小钱袋，打了开来。袋里是一把崭新的钢钥匙。她快步走过走廊，进了卡拉的房间，径直奔保险柜而去。
+
+不到两秒钟，柜门开了，她检视起里面的东西。那是一只寻常式样的大保险柜，后部和底部装着四个钢抽屉。有两只没有上锁，里面除了与卡拉阿尔巴尼亚产业有关的账目之外，再没有什么有趣的东西。
+
+===Original===
+The top pair were locked. She was prepared for this contingency and a second key was as efficacious as the first. An examination of the first drawer did not produce all that she had expected. She returned the papers to the drawer, pushed it to and locked it. She gave her attention to the second drawer. Her hand shook a little as she pulled it open. It was her last chance, her last hope.
+
+There were a number of small jewel-boxes almost filling the drawer. She took them out one by one and at the bottom she found what she had been searching for and that which had filled her thoughts for the past three months.
+
+It was a square case covered in red morocco leather. She inserted her shaking hand and took it out with a triumphant little cry.
+
+“At last,” she said aloud, and then a hand grasped her wrist and in a panic she turned to meet the smiling face of Kara.
+
+===Chinese===
+上面那一对是锁着的。这一层她早有准备，第二把钥匙同第一把一样灵验。第一只抽屉查过了，所得却不及她所指望的。她把文件放回抽屉，推上，锁好，又把注意力挪到第二只抽屉上。拉开抽屉时，她的手微微发颤。这是她最后的机会，最后的指望。
+
+抽屉里几乎塞满了为数不少的小首饰盒。她一只一只往外拿，终于在盒底找到了她一直在搜寻的东西——那件三个月来填满她心头的东西。
+
+那是一方红色摩洛哥山羊皮包面的方匣子。她把发颤的手伸进去，将它取了出来，得意地轻轻欢呼了一声。
+
+「总算到手了。」她出声说道。话音未落，一只手已经攥住了她的手腕；她惊惶转身，正对上卡拉那张笑吟吟的脸。
+
 ## X / 十
 
 ===Original===
@@ -6127,312 +5851,6 @@ Did Belinda Mary stab Kara or kill the dog? That she killed one hound or the oth
 脖颈上套着项圈，圈上还连着几节挣断的链环。T.X.若有所思地登上台阶，出去到了厨房。
 
 贝琳达·玛丽刺的是卡拉，还是杀了那条狗？她杀了此犬或彼犬，二者必居其一，这是可以断定的；两条犬都是她杀的，也并非没有可能。
-
-## XIX / 十九
-
-===Original===
-One would not readily associate the party of top-booted sewermen who descend nightly to the subterranean passages of London with the stout viceconsul at Durazzo. Yet it was one unimaginative man who lived in Lambeth and had no knowledge that there was such a place as Durazzo who was responsible for bringing this comfortable official out of his bed in the early hours of the morning causing him﻿—albeit reluctantly and with violent and insubordinate language﻿—to conduct certain investigations in the crowded bazaars.
-
-At first he was unsuccessful because there were many Hussein Effendis in Durazzo. He sent an invitation to the American Consul to come over to tiffin and help him.
-
-“Why the dickens the Foreign Office should suddenly be interested in Hussein Effendi, I cannot for the life of me understand.”
-
-“The Foreign Department has to be interested in something, you know,” said the genial American. “I receive some of the quaintest requests from Washington; I rather fancy they only wire you to find if they are there.”
-
-===Chinese===
-人们很难把每夜下到伦敦地下沟道、脚蹬高筒靴子的那班下水道工人，同杜拉佐那位肥硕的副领事联想到一处。然而，恰恰是兰贝斯（Lambeth）住着一个缺乏想象力的人——他根本不知道世上有杜拉佐这么个地方——就是此人，害得这位养尊处优的官员凌晨时分便被从被窝里请了起来，叫他——尽管老大不情愿，嘴里还骂骂咧咧、大不敬——到人烟稠密的集市上查访了一番。
-
-起初他一无所获，因为杜拉佐的侯赛因·埃芬迪实在太多。他发帖子请美国领事过来吃午饭，帮他一把。
-
-「外交部为什么突然对侯赛因·埃芬迪感起兴趣来，我打死也想不明白。」
-
-「要知道，外交部总得对什么感兴趣才行。」和气的美国人说，「我常从华盛顿接到一些顶古怪的公事；我倒觉得，他们拍电报给你，无非是想看看你还在不在任上。」
-
-===Original===
-“Why are you doing this?”
-
-“I’ve seen Hakaat Bey,” said the English official. “I wonder what this fellow has been doing? There is probably a wigging for me in the offing.”
-
-At about the same time the sewerman in the bosom of his own family was taking loud and noisy sips from a big mug of tea.
-
-“Don’t you be surprised,” he said to his admiring better half, “if I have to go up to the Old Bailey to give evidence.”
-
-“Lord! Joe!” she said with interest, “what has happened?”
-
-The sewer man filled his pipe and told the story with a wealth of rambling detail. He gave particulars of the hour he had descended the Victoria Street shaft, of what Bill Morgan had said to him as they were going down, of what he had said to Harry Carter as they splashed along the low-roofed tunnel, of how he had a funny feeling that he was going to make a discovery, and so on and so forth until he reached his long delayed climax.
-
-===Chinese===
-「你这又是为的什么？」
-
-「我见过哈卡特贝伊（Hakaat Bey）。」这位英国官员说，「不知这家伙干了些什么？八成儿一顿申斥正在路上，就要落到我头上了。」
-
-大约同一时刻，那位下水道工人正坐在自家亲人中间，就着一大缸子茶，喝得咕噜咕噜山响。
-
-「要是我得去老贝利（Old Bailey）出庭作证，你可别大惊小怪。」他对满怀崇拜的老婆说。
-
-「老天爷！乔（Joe）！」她来了兴致，「出什么事了？」
-
-下水道工人装满烟斗，把事情原原本本讲了开来，枝枝蔓蔓，细节丰富。他细说了自己是几点钟下的维多利亚街竖井，下井时比尔·摩根（Bill Morgan）对他说了什么，两人蹚着水走过低顶隧道时他又对哈利·卡特（Harry Carter）说了什么，还有他怎样隐约觉得自家要有个大发现，如此等等，一路铺陈，直到他那姗姗来迟的高潮。
-
-===Original===
----
-
-T. X. waited up very late that night and at twelve o’clock his patience was rewarded, for the Foreign Office messenger brought a telegram to him. It was addressed to the Chief Secretary and ran:
-
-> “No. 847. Yours 63952 of yesterday’s date. Begins. Hussein Effendi a prosperous merchant of this city left for Italy to place his daughter in convent Marie Theressa, Florence Hussein being Christian. He goes on to Paris. Apply Ralli Theokritis et Cie., Rue de l’Opera. Ends.”
-
-===Chinese===
-这天夜里T.X.一直熬到很晚，到十二点钟，他的耐心得了报偿——外交部的信差给他送来一封电报。电报是拍给首席秘书的，全文如下：
-
-> 「第 847 号。复贵方昨日 63952 号电。开始。侯赛因·埃芬迪，本市殷实商人，已赴意大利，因其为基督徒，送其女入佛罗伦萨玛丽·特蕾莎女修道院（convent Marie Theressa）寄读。此人续赴巴黎。请洽拉利·塞奥克雷蒂斯公司（Ralli Theokritis et Cie.），歌剧院街（Rue de l'Opera）。完毕。」
-
-===Original===
-Half an hour later T. X. had a telephone connection through to Paris and was instructing the British police agent in that city. He received a further telephone report from Paris the next morning and one which gave him infinite satisfaction. Very slowly but surely he was gathering together the pieces of this baffling mystery and was fitting them together. Hussein Effendi would probably supply the last missing segments.
-
-At eight o’clock that night the door opened and the man who represented T. X. in Paris came in carrying a travelling ulster on his arm. T. X. gave him a nod and then, as the newcomer stood with the door open, obviously waiting for somebody to follow him, he said,
-
-“Show him in﻿—I will see him alone.”
-
-There walked into his office, a tall man wearing a frock coat and a red fez. He was a man from fifty-five to sixty, powerfully built, with a grave dark face and a thin fringe of white beard. He salaamed as he entered.
-
-===Chinese===
-半小时后，T.X.接通了巴黎的电话，向英国驻该市的警务专员下达指示。第二天上午他又接到巴黎的一份电话报告，那份报告叫他心满意足。他正在一点一点、却又确凿无疑地把这桩令人困惑的谜案的碎片集拢起来，一一拼合。缺的最后几块，多半就要由侯赛因·埃芬迪补上了。
-
-当晚八点，房门开了，T.X.驻巴黎的代表走了进来，臂上搭一件旅行用的长外套。T.X.朝他点了点头；却见来人站在敞开的门口，显然在等什么人跟进，便说道：
-
-「请他进来——我要单独见他。」
-
-走进他办公室的是个高个子男人，穿长礼服，戴一顶红色非斯帽（fez），年纪五十五六，身板结实，一张黝黑的面孔不苟言笑，颔下一圈稀疏的白须。进门时，他行了一个萨拉姆礼（salaam）。
-
-===Original===
-“You speak French, I believe,” said T. X. presently.
-
-The other bowed.
-
-“My agent has explained to you,” said T. X. in French, “that I desire some information for the purpose of clearing up a crime which has been committed in this country. I have given you my assurance, if that assurance was necessary, that you would come to no harm as a result of anything you might tell me.”
-
-“That I understand, Effendi,” said the tall Turk; “the Americans and the English have always been good friends of mine and I have been frequently in London. Therefore, I shall be very pleased to be of any help to you.”
-
-===Chinese===
-「我想，您会说法语。」片刻之后T.X.说。
-
-对方躬了躬身。
-
-「我的人员已向您说明，」T.X.用法语讲，「我为查明本国发生的一桩罪案，需要向您了解一些情况。我已向您保证——倘若还需要保证的话——无论您对我说了什么，您都不会因此惹上任何麻烦。」
-
-「这个我明白，埃芬迪。」高个子土耳其人说，「美国人和英国人一向是我的好朋友，我也常来伦敦。所以，能帮上您的忙，我非常乐意。」
-
-===Original===
-T. X. walked to a closed bookcase on one side of the room, unlocked it, took out an object wrapped in white tissue paper. He laid this on the table, the Turk watching the proceedings with an impassive face. Very slowly the Commissioner unrolled the little bundle and revealed at last a long, slim knife, rusted and stained, with a hilt, which in its untarnished days had evidently been of chased silver. He lifted the dagger from the table and handed it to the Turk.
-
-“This is yours, I believe,” he said softly.
-
-The man turned it over, stepping nearer the table that he might secure the advantage of a better light. He examined the blade near the hilt and handed the weapon back to T. X.
-
-“That is my knife,” he said.
-
-===Chinese===
-T.X.走到房间一侧那口上了锁的书柜前，开锁取出一件用白薄纸包裹的物事，把它放在桌上；土耳其人面无表情地望着这一套流程。总监极慢地解开小包，最后露出的是一把细长的刀，锈迹斑斑，污渍点点，刀柄在未失光泽的年月里显然是雕花的银器。他把这把匕首从桌上拿起，递给土耳其人。
-
-「我想，这是您的吧。」他轻声说。
-
-那人把刀翻过来，凑近桌前，好借一个亮些的光线。他细看了近柄处的刀身，把刀交还给T.X.。
-
-「这是我的刀。」他说。
-
-===Original===
-T. X. smiled.
-
-“You understand, of course, that I saw ‘Hussein Effendi of Durazzo’ inscribed in Arabic near the hilt.”
-
-The Turk inclined his head.
-
-“With this weapon,” T. X. went on, speaking with slow emphasis, “a murder was committed in this town.”
-
-===Chinese===
-T.X.笑了。
-
-「您自然明白，我看见了近柄处用阿拉伯文镌着『杜拉佐的侯赛因·埃芬迪』。」
-
-土耳其人微微颔首。
-
-「用这把凶器，」T.X.接着说，字字着力，「在本城，有人犯下了一桩谋杀。」
-
-===Original===
-There was no sign of interest or astonishment, or indeed of any emotion whatever.
-
-“It is the will of God,” he said calmly; “these things happen even in a great city like London.”
-
-“It was your knife,” suggested T. X.
-
-“But my hand was in Durazzo, Effendi,” said the Turk.
-
-===Chinese===
-他脸上不见好奇，不见惊讶，实际上什么情绪也没有。
-
-「这是上帝的旨意。」他平静地说，「这种事，就连伦敦这样的大都市里也会发生。」
-
-「这是您的刀。」T.X.提点道。
-
-「可我的手那会儿在杜拉佐呢，埃芬迪。」土耳其人说。
-
-===Original===
-He looked at the knife again.
-
-“So the Black Roman is dead, Effendi.”
-
-“The Black Roman?” asked T. X., a little puzzled.
-
-“The Greek they call Kara,” said the Turk; “he was a very wicked man.”
-
-===Chinese===
-他又看了看那把刀。
-
-「这么说，黑罗马人死了，埃芬迪。」
-
-「黑罗马人？」T.X.问，有些不解。
-
-「就是他们叫卡拉的那个希腊人，」土耳其人说，「他是个非常邪恶的人。」
-
-===Original===
-T. X. was up on his feet now, leaning across the table and looking at the other with narrowed eyes.
-
-“How did you know it was Kara?” he asked quickly.
-
-The Turk shrugged his shoulders.
-
-“Who else could it be?” he said; “are not your newspapers filled with the story?”
-
-===Chinese===
-T.X.这时已站起身，隔着桌子俯身向前，眯起眼睛打量对方。
-
-「你怎么知道是卡拉？」他急急地问。
-
-土耳其人耸了耸肩。
-
-「还能是谁？」他说，「你们的报纸上不都登满这件事了吗？」
-
-===Original===
-T. X. sat back again, disappointed and a little annoyed with himself.
-
-“That is true, Hussein Effendi, but I did not think you read the papers.”
-
-“Neither do I, master,” replied the other coolly, “nor did I know that Kara had been killed until I saw this knife. How came this in your possession?”
-
-“It was found in a rain sewer,” said T. X., “into which the murderer had apparently dropped it. But if you have not read the newspapers, Effendi, then you admit that you know who committed this murder.”
-
-===Chinese===
-T.X.重新坐下，大失所望，也有点生自己的气。
-
-「这话不假，侯赛因·埃芬迪，只是我原以为您不看报。」
-
-「我确实不看，大人。」对方不动声色地答道，「而且直到看见这把刀，我才知道卡拉被杀了。这刀怎么落到您手里的？」
-
-「它是在一条雨水下水道里找到的，」T.X.说，「凶手显然是把它丢在了那里。可是，埃芬迪，您既然没看报纸，那就等于承认，您知道这桩谋杀是谁干的了。」
-
-===Original===
-The Turk raised his hands slowly to a level with his shoulders.
-
-“Though I am a Christian,” he said, “there are many wise sayings of my father’s religion which I remember. And one of these, Effendi, was, ‘the wicked must die in the habitations of the just, by the weapons of the worthy shall the wicked perish.’ Your Excellency, I am a worthy man, for never have I done a dishonest thing in my life. I have traded fairly with Greeks, with Italians, have with Frenchmen and with Englishmen, also with Jews. I have never sought to rob them nor to hurt them. If I have killed men, God knows it was not because I desired their death, but because their lives were dangerous to me and to mine. Ask the blade all your questions and see what answer it gives. Until it speaks I am as dumb as the blade, for it is also written that ‘the soldier is the servant of his sword,’ and also, ‘the wise servant is dumb about his master’s affairs.’ ”
-
-T. X. laughed helplessly.
-
-“I had hoped that you might be able to help me, hoped and feared,” he said; “if you cannot speak it is not my business to force you either by threat or by act. I am grateful to you for having come over, although the visit has been rather fruitless so far as I am concerned.”
-
-===Chinese===
-土耳其人缓缓举起双手，与肩齐平。
-
-「我虽是个基督徒，」他说，「先父所奉宗教里许多智慧的箴言，我还记得。其中有一句，埃芬迪，说的是：『恶人必死于义人的居所；恶人必亡于配得之人的刀下。』大人，我是个配得的人，因为我一生从未做过一件不义之事。我与希腊人公平交易，与意大利人公平交易，与法国人、英国人，也与犹太人。我从未想掠夺他们，也从未想伤害他们。我若杀过人，上帝知道，那绝非因为我愿意他们死，而是因为他们的性命危及我和我的家人。您有什么问题，都去问这把刀，看它如何作答。在它开口之前，我同刀一样哑口无言，因为经上还写着：『士兵乃其剑之仆』；又写着：『聪明的仆人，对主人之事守口如瓶。』」
-
-T.X.无可奈何地笑了。
-
-「我原指望您或许能帮我一把——又盼又怕。」他说，「您若不能说，我也无权用威胁或手段逼您。多谢您远道而来，尽管这次会面在我看来一无所获。」
-
-===Original===
-He smiled again and offered his hand.
-
-“Excellency,” said the old Turk soberly, “there are some things in life that are well left alone and there are moments when justice should be so blind that she does not see guilt; here is such a moment.”
-
-And this ended the interview, one on which T. X. had set very high hopes. His gloom carried to Portman Place, where he had arranged to meet Belinda Mary.
-
-“Where is Mr. Lexman going to give this famous lecture of his?” was the question with which she greeted him, “and, please, what is the subject?”
-
-===Chinese===
-他又笑了笑，伸出手去。
-
-「大人，」老土耳其人正色道，「人生在世，有些事还是不管为妙；也有些时刻，正义应当瞎到连罪恶也看不见——眼下便是这样一个时刻。」
-
-会谈到此结束——T.X.原本对它抱了极高的期望。他带着一肚子闷气去了波特曼坊，他约好在那里同贝琳达·玛丽见面。
-
-「莱克斯曼先生打算在哪儿作他那个大名鼎鼎的演讲？」她一见他就问，「还有，劳驾，讲的是什么题目？」
-
-===Original===
-“It is on a subject which is of supreme interest to me;” he said gravely; “he has called his lecture ‘The Clue of the Twisted Candle.’ There is no clearer brain being employed in the business of criminal detection than John Lexman’s. Though he uses his genius for the construction of stories, were it employed in the legitimate business of police work, I am certain he would make a mark second to none in the world. He is determined on giving this lecture and he has issued a number of invitations. These include the Chiefs of the Secret Police of nearly all the civilized countries of the world. O’Grady is on his way from America, he wirelessed me this morning to that effect. Even the Chief of the Russian police has accepted the invitation, because, as you know, this murder has excited a great deal of interest in police circles everywhere. John Lexman is not only going to deliver this lecture,” he said slowly, “but he is going to tell us who committed the murder and how it was committed.”
-
-She thought a moment.
-
-“Where will it be delivered?”
-
-“I don’t know,” he said in astonishment; “does that matter?”
-
-===Chinese===
-「讲的题目，正同我利害攸关。」他神色郑重地说，「他给演讲起名叫『扭曲蜡烛的线索』。如今干罪案侦探这一行的，没有一颗头脑比约翰·莱克斯曼的更清明。他的天才虽都用在编造故事上，倘若用来干正当的警务，我敢说他定能做出天下无双的名堂。他决意要作这次演讲，已经发出了一批请帖，受邀的几乎包括全世界文明各国的秘密警察首脑。奥格雷迪正从美国动身，今早还为此给我发来了无线电报。连俄国警察的首脑也接受了邀请，因为你也知道，这桩谋杀已激起各地警界莫大的关注。约翰·莱克斯曼不单要作这场演讲，」他缓缓地说，「他还要告诉我们，谋杀是谁作的，又是怎么作的。」
-
-她想了一会儿。
-
-「演讲在哪儿举行？」
-
-「我不知道啊。」他讶然道，「这要紧吗？」
-
-===Original===
-“It matters a great deal,” she said emphatically, “especially if I want it delivered in a certain place. Would you induce Mr. Lexman to lecture at my house?”
-
-“At Portman Place?” he asked.
-
-She shook her head.
-
-“No, I have a house of my own. A furnished house I have rented at Blackheath. Will you induce Mr. Lexman to give the lecture there?”
-
-===Chinese===
-「要紧得很。」她加重了语气，「尤其是当我想让它在某个特定地方举行的时候。你能不能劝莱克斯曼先生到我家里去讲？」
-
-「在波特曼坊？」他问。
-
-她摇了摇头。
-
-「不，我自己有一处房子，是在布莱克希思（Blackheath）租的一幢带家具的屋子。你能不能劝莱克斯曼先生到那里去讲？」
-
-===Original===
-“But why?” he asked.
-
-“Please don’t ask questions,” she pleaded, “do this for me, Tommy.”
-
-He saw she was in earnest.
-
-“I’ll write to old Lexman this afternoon,” he promised.
-
-===Chinese===
-「可是为什么？」他问。
-
-「请别问东问西的。」她央求道，「为我办这件事吧，汤米。」
-
-他看出她是当真的。
-
-「今天下午我就写信给老莱克斯曼。」他允诺道。
-
-===Original===
-John Lexman telephoned his reply.
-
-“I should prefer somewhere out of London,” he said, “and since Miss Bartholomew has some interest in the matter, may I extend my invitation to her? I promise she shall not be any more shocked than a good woman need be.”
-
-And so it came about that the name of Belinda Mary Bartholomew was added to the selected list of police chiefs, who were making for London at that moment to hear from the man who had guaranteed the solution of the story of Kara and his killing; the unravelment of the mystery which surrounded his death, and the significance of the twisted candles, which at that moment were reposing in the Black Museum at Scotland Yard.
-
-===Chinese===
-约翰·莱克斯曼用电话作了答复。
-
-「我更愿意选伦敦城外的什么地方。」他说，「既然巴塞洛缪小姐与此事有些干系，我可否把请帖也发给她一张？我担保，她所受的惊吓，绝不会超出一个好女人所必须受的。」
-
-事情就这样定了：贝琳达·玛丽·巴塞洛缪的大名，添进了那份精心挑选的警察首脑名单——这些人此刻正从四面八方向伦敦赶来，要听那个人亲口讲述卡拉其人、其死之谜的答案；听他解开围绕他死亡的重重疑团，道出那几支扭曲蜡烛的奥义——就在此刻，它们正安躺在苏格兰场的黑色博物馆（Black Museum）里。
 
 ## XV / 十五
 
@@ -8660,6 +8078,312 @@ T.X.做了个绝望的手势。
 
 「这事咱们吃饭的时候再商量吧。」她讲求实际地说，便把他带走了。
 
+## XIX / 十九
+
+===Original===
+One would not readily associate the party of top-booted sewermen who descend nightly to the subterranean passages of London with the stout viceconsul at Durazzo. Yet it was one unimaginative man who lived in Lambeth and had no knowledge that there was such a place as Durazzo who was responsible for bringing this comfortable official out of his bed in the early hours of the morning causing him﻿—albeit reluctantly and with violent and insubordinate language﻿—to conduct certain investigations in the crowded bazaars.
+
+At first he was unsuccessful because there were many Hussein Effendis in Durazzo. He sent an invitation to the American Consul to come over to tiffin and help him.
+
+“Why the dickens the Foreign Office should suddenly be interested in Hussein Effendi, I cannot for the life of me understand.”
+
+“The Foreign Department has to be interested in something, you know,” said the genial American. “I receive some of the quaintest requests from Washington; I rather fancy they only wire you to find if they are there.”
+
+===Chinese===
+人们很难把每夜下到伦敦地下沟道、脚蹬高筒靴子的那班下水道工人，同杜拉佐那位肥硕的副领事联想到一处。然而，恰恰是兰贝斯（Lambeth）住着一个缺乏想象力的人——他根本不知道世上有杜拉佐这么个地方——就是此人，害得这位养尊处优的官员凌晨时分便被从被窝里请了起来，叫他——尽管老大不情愿，嘴里还骂骂咧咧、大不敬——到人烟稠密的集市上查访了一番。
+
+起初他一无所获，因为杜拉佐的侯赛因·埃芬迪实在太多。他发帖子请美国领事过来吃午饭，帮他一把。
+
+「外交部为什么突然对侯赛因·埃芬迪感起兴趣来，我打死也想不明白。」
+
+「要知道，外交部总得对什么感兴趣才行。」和气的美国人说，「我常从华盛顿接到一些顶古怪的公事；我倒觉得，他们拍电报给你，无非是想看看你还在不在任上。」
+
+===Original===
+“Why are you doing this?”
+
+“I’ve seen Hakaat Bey,” said the English official. “I wonder what this fellow has been doing? There is probably a wigging for me in the offing.”
+
+At about the same time the sewerman in the bosom of his own family was taking loud and noisy sips from a big mug of tea.
+
+“Don’t you be surprised,” he said to his admiring better half, “if I have to go up to the Old Bailey to give evidence.”
+
+“Lord! Joe!” she said with interest, “what has happened?”
+
+The sewer man filled his pipe and told the story with a wealth of rambling detail. He gave particulars of the hour he had descended the Victoria Street shaft, of what Bill Morgan had said to him as they were going down, of what he had said to Harry Carter as they splashed along the low-roofed tunnel, of how he had a funny feeling that he was going to make a discovery, and so on and so forth until he reached his long delayed climax.
+
+===Chinese===
+「你这又是为的什么？」
+
+「我见过哈卡特贝伊（Hakaat Bey）。」这位英国官员说，「不知这家伙干了些什么？八成儿一顿申斥正在路上，就要落到我头上了。」
+
+大约同一时刻，那位下水道工人正坐在自家亲人中间，就着一大缸子茶，喝得咕噜咕噜山响。
+
+「要是我得去老贝利（Old Bailey）出庭作证，你可别大惊小怪。」他对满怀崇拜的老婆说。
+
+「老天爷！乔（Joe）！」她来了兴致，「出什么事了？」
+
+下水道工人装满烟斗，把事情原原本本讲了开来，枝枝蔓蔓，细节丰富。他细说了自己是几点钟下的维多利亚街竖井，下井时比尔·摩根（Bill Morgan）对他说了什么，两人蹚着水走过低顶隧道时他又对哈利·卡特（Harry Carter）说了什么，还有他怎样隐约觉得自家要有个大发现，如此等等，一路铺陈，直到他那姗姗来迟的高潮。
+
+===Original===
+---
+
+T. X. waited up very late that night and at twelve o’clock his patience was rewarded, for the Foreign Office messenger brought a telegram to him. It was addressed to the Chief Secretary and ran:
+
+> “No. 847. Yours 63952 of yesterday’s date. Begins. Hussein Effendi a prosperous merchant of this city left for Italy to place his daughter in convent Marie Theressa, Florence Hussein being Christian. He goes on to Paris. Apply Ralli Theokritis et Cie., Rue de l’Opera. Ends.”
+
+===Chinese===
+这天夜里T.X.一直熬到很晚，到十二点钟，他的耐心得了报偿——外交部的信差给他送来一封电报。电报是拍给首席秘书的，全文如下：
+
+> 「第 847 号。复贵方昨日 63952 号电。开始。侯赛因·埃芬迪，本市殷实商人，已赴意大利，因其为基督徒，送其女入佛罗伦萨玛丽·特蕾莎女修道院（convent Marie Theressa）寄读。此人续赴巴黎。请洽拉利·塞奥克雷蒂斯公司（Ralli Theokritis et Cie.），歌剧院街（Rue de l'Opera）。完毕。」
+
+===Original===
+Half an hour later T. X. had a telephone connection through to Paris and was instructing the British police agent in that city. He received a further telephone report from Paris the next morning and one which gave him infinite satisfaction. Very slowly but surely he was gathering together the pieces of this baffling mystery and was fitting them together. Hussein Effendi would probably supply the last missing segments.
+
+At eight o’clock that night the door opened and the man who represented T. X. in Paris came in carrying a travelling ulster on his arm. T. X. gave him a nod and then, as the newcomer stood with the door open, obviously waiting for somebody to follow him, he said,
+
+“Show him in﻿—I will see him alone.”
+
+There walked into his office, a tall man wearing a frock coat and a red fez. He was a man from fifty-five to sixty, powerfully built, with a grave dark face and a thin fringe of white beard. He salaamed as he entered.
+
+===Chinese===
+半小时后，T.X.接通了巴黎的电话，向英国驻该市的警务专员下达指示。第二天上午他又接到巴黎的一份电话报告，那份报告叫他心满意足。他正在一点一点、却又确凿无疑地把这桩令人困惑的谜案的碎片集拢起来，一一拼合。缺的最后几块，多半就要由侯赛因·埃芬迪补上了。
+
+当晚八点，房门开了，T.X.驻巴黎的代表走了进来，臂上搭一件旅行用的长外套。T.X.朝他点了点头；却见来人站在敞开的门口，显然在等什么人跟进，便说道：
+
+「请他进来——我要单独见他。」
+
+走进他办公室的是个高个子男人，穿长礼服，戴一顶红色非斯帽（fez），年纪五十五六，身板结实，一张黝黑的面孔不苟言笑，颔下一圈稀疏的白须。进门时，他行了一个萨拉姆礼（salaam）。
+
+===Original===
+“You speak French, I believe,” said T. X. presently.
+
+The other bowed.
+
+“My agent has explained to you,” said T. X. in French, “that I desire some information for the purpose of clearing up a crime which has been committed in this country. I have given you my assurance, if that assurance was necessary, that you would come to no harm as a result of anything you might tell me.”
+
+“That I understand, Effendi,” said the tall Turk; “the Americans and the English have always been good friends of mine and I have been frequently in London. Therefore, I shall be very pleased to be of any help to you.”
+
+===Chinese===
+「我想，您会说法语。」片刻之后T.X.说。
+
+对方躬了躬身。
+
+「我的人员已向您说明，」T.X.用法语讲，「我为查明本国发生的一桩罪案，需要向您了解一些情况。我已向您保证——倘若还需要保证的话——无论您对我说了什么，您都不会因此惹上任何麻烦。」
+
+「这个我明白，埃芬迪。」高个子土耳其人说，「美国人和英国人一向是我的好朋友，我也常来伦敦。所以，能帮上您的忙，我非常乐意。」
+
+===Original===
+T. X. walked to a closed bookcase on one side of the room, unlocked it, took out an object wrapped in white tissue paper. He laid this on the table, the Turk watching the proceedings with an impassive face. Very slowly the Commissioner unrolled the little bundle and revealed at last a long, slim knife, rusted and stained, with a hilt, which in its untarnished days had evidently been of chased silver. He lifted the dagger from the table and handed it to the Turk.
+
+“This is yours, I believe,” he said softly.
+
+The man turned it over, stepping nearer the table that he might secure the advantage of a better light. He examined the blade near the hilt and handed the weapon back to T. X.
+
+“That is my knife,” he said.
+
+===Chinese===
+T.X.走到房间一侧那口上了锁的书柜前，开锁取出一件用白薄纸包裹的物事，把它放在桌上；土耳其人面无表情地望着这一套流程。总监极慢地解开小包，最后露出的是一把细长的刀，锈迹斑斑，污渍点点，刀柄在未失光泽的年月里显然是雕花的银器。他把这把匕首从桌上拿起，递给土耳其人。
+
+「我想，这是您的吧。」他轻声说。
+
+那人把刀翻过来，凑近桌前，好借一个亮些的光线。他细看了近柄处的刀身，把刀交还给T.X.。
+
+「这是我的刀。」他说。
+
+===Original===
+T. X. smiled.
+
+“You understand, of course, that I saw ‘Hussein Effendi of Durazzo’ inscribed in Arabic near the hilt.”
+
+The Turk inclined his head.
+
+“With this weapon,” T. X. went on, speaking with slow emphasis, “a murder was committed in this town.”
+
+===Chinese===
+T.X.笑了。
+
+「您自然明白，我看见了近柄处用阿拉伯文镌着『杜拉佐的侯赛因·埃芬迪』。」
+
+土耳其人微微颔首。
+
+「用这把凶器，」T.X.接着说，字字着力，「在本城，有人犯下了一桩谋杀。」
+
+===Original===
+There was no sign of interest or astonishment, or indeed of any emotion whatever.
+
+“It is the will of God,” he said calmly; “these things happen even in a great city like London.”
+
+“It was your knife,” suggested T. X.
+
+“But my hand was in Durazzo, Effendi,” said the Turk.
+
+===Chinese===
+他脸上不见好奇，不见惊讶，实际上什么情绪也没有。
+
+「这是上帝的旨意。」他平静地说，「这种事，就连伦敦这样的大都市里也会发生。」
+
+「这是您的刀。」T.X.提点道。
+
+「可我的手那会儿在杜拉佐呢，埃芬迪。」土耳其人说。
+
+===Original===
+He looked at the knife again.
+
+“So the Black Roman is dead, Effendi.”
+
+“The Black Roman?” asked T. X., a little puzzled.
+
+“The Greek they call Kara,” said the Turk; “he was a very wicked man.”
+
+===Chinese===
+他又看了看那把刀。
+
+「这么说，黑罗马人死了，埃芬迪。」
+
+「黑罗马人？」T.X.问，有些不解。
+
+「就是他们叫卡拉的那个希腊人，」土耳其人说，「他是个非常邪恶的人。」
+
+===Original===
+T. X. was up on his feet now, leaning across the table and looking at the other with narrowed eyes.
+
+“How did you know it was Kara?” he asked quickly.
+
+The Turk shrugged his shoulders.
+
+“Who else could it be?” he said; “are not your newspapers filled with the story?”
+
+===Chinese===
+T.X.这时已站起身，隔着桌子俯身向前，眯起眼睛打量对方。
+
+「你怎么知道是卡拉？」他急急地问。
+
+土耳其人耸了耸肩。
+
+「还能是谁？」他说，「你们的报纸上不都登满这件事了吗？」
+
+===Original===
+T. X. sat back again, disappointed and a little annoyed with himself.
+
+“That is true, Hussein Effendi, but I did not think you read the papers.”
+
+“Neither do I, master,” replied the other coolly, “nor did I know that Kara had been killed until I saw this knife. How came this in your possession?”
+
+“It was found in a rain sewer,” said T. X., “into which the murderer had apparently dropped it. But if you have not read the newspapers, Effendi, then you admit that you know who committed this murder.”
+
+===Chinese===
+T.X.重新坐下，大失所望，也有点生自己的气。
+
+「这话不假，侯赛因·埃芬迪，只是我原以为您不看报。」
+
+「我确实不看，大人。」对方不动声色地答道，「而且直到看见这把刀，我才知道卡拉被杀了。这刀怎么落到您手里的？」
+
+「它是在一条雨水下水道里找到的，」T.X.说，「凶手显然是把它丢在了那里。可是，埃芬迪，您既然没看报纸，那就等于承认，您知道这桩谋杀是谁干的了。」
+
+===Original===
+The Turk raised his hands slowly to a level with his shoulders.
+
+“Though I am a Christian,” he said, “there are many wise sayings of my father’s religion which I remember. And one of these, Effendi, was, ‘the wicked must die in the habitations of the just, by the weapons of the worthy shall the wicked perish.’ Your Excellency, I am a worthy man, for never have I done a dishonest thing in my life. I have traded fairly with Greeks, with Italians, have with Frenchmen and with Englishmen, also with Jews. I have never sought to rob them nor to hurt them. If I have killed men, God knows it was not because I desired their death, but because their lives were dangerous to me and to mine. Ask the blade all your questions and see what answer it gives. Until it speaks I am as dumb as the blade, for it is also written that ‘the soldier is the servant of his sword,’ and also, ‘the wise servant is dumb about his master’s affairs.’ ”
+
+T. X. laughed helplessly.
+
+“I had hoped that you might be able to help me, hoped and feared,” he said; “if you cannot speak it is not my business to force you either by threat or by act. I am grateful to you for having come over, although the visit has been rather fruitless so far as I am concerned.”
+
+===Chinese===
+土耳其人缓缓举起双手，与肩齐平。
+
+「我虽是个基督徒，」他说，「先父所奉宗教里许多智慧的箴言，我还记得。其中有一句，埃芬迪，说的是：『恶人必死于义人的居所；恶人必亡于配得之人的刀下。』大人，我是个配得的人，因为我一生从未做过一件不义之事。我与希腊人公平交易，与意大利人公平交易，与法国人、英国人，也与犹太人。我从未想掠夺他们，也从未想伤害他们。我若杀过人，上帝知道，那绝非因为我愿意他们死，而是因为他们的性命危及我和我的家人。您有什么问题，都去问这把刀，看它如何作答。在它开口之前，我同刀一样哑口无言，因为经上还写着：『士兵乃其剑之仆』；又写着：『聪明的仆人，对主人之事守口如瓶。』」
+
+T.X.无可奈何地笑了。
+
+「我原指望您或许能帮我一把——又盼又怕。」他说，「您若不能说，我也无权用威胁或手段逼您。多谢您远道而来，尽管这次会面在我看来一无所获。」
+
+===Original===
+He smiled again and offered his hand.
+
+“Excellency,” said the old Turk soberly, “there are some things in life that are well left alone and there are moments when justice should be so blind that she does not see guilt; here is such a moment.”
+
+And this ended the interview, one on which T. X. had set very high hopes. His gloom carried to Portman Place, where he had arranged to meet Belinda Mary.
+
+“Where is Mr. Lexman going to give this famous lecture of his?” was the question with which she greeted him, “and, please, what is the subject?”
+
+===Chinese===
+他又笑了笑，伸出手去。
+
+「大人，」老土耳其人正色道，「人生在世，有些事还是不管为妙；也有些时刻，正义应当瞎到连罪恶也看不见——眼下便是这样一个时刻。」
+
+会谈到此结束——T.X.原本对它抱了极高的期望。他带着一肚子闷气去了波特曼坊，他约好在那里同贝琳达·玛丽见面。
+
+「莱克斯曼先生打算在哪儿作他那个大名鼎鼎的演讲？」她一见他就问，「还有，劳驾，讲的是什么题目？」
+
+===Original===
+“It is on a subject which is of supreme interest to me;” he said gravely; “he has called his lecture ‘The Clue of the Twisted Candle.’ There is no clearer brain being employed in the business of criminal detection than John Lexman’s. Though he uses his genius for the construction of stories, were it employed in the legitimate business of police work, I am certain he would make a mark second to none in the world. He is determined on giving this lecture and he has issued a number of invitations. These include the Chiefs of the Secret Police of nearly all the civilized countries of the world. O’Grady is on his way from America, he wirelessed me this morning to that effect. Even the Chief of the Russian police has accepted the invitation, because, as you know, this murder has excited a great deal of interest in police circles everywhere. John Lexman is not only going to deliver this lecture,” he said slowly, “but he is going to tell us who committed the murder and how it was committed.”
+
+She thought a moment.
+
+“Where will it be delivered?”
+
+“I don’t know,” he said in astonishment; “does that matter?”
+
+===Chinese===
+「讲的题目，正同我利害攸关。」他神色郑重地说，「他给演讲起名叫『扭曲蜡烛的线索』。如今干罪案侦探这一行的，没有一颗头脑比约翰·莱克斯曼的更清明。他的天才虽都用在编造故事上，倘若用来干正当的警务，我敢说他定能做出天下无双的名堂。他决意要作这次演讲，已经发出了一批请帖，受邀的几乎包括全世界文明各国的秘密警察首脑。奥格雷迪正从美国动身，今早还为此给我发来了无线电报。连俄国警察的首脑也接受了邀请，因为你也知道，这桩谋杀已激起各地警界莫大的关注。约翰·莱克斯曼不单要作这场演讲，」他缓缓地说，「他还要告诉我们，谋杀是谁作的，又是怎么作的。」
+
+她想了一会儿。
+
+「演讲在哪儿举行？」
+
+「我不知道啊。」他讶然道，「这要紧吗？」
+
+===Original===
+“It matters a great deal,” she said emphatically, “especially if I want it delivered in a certain place. Would you induce Mr. Lexman to lecture at my house?”
+
+“At Portman Place?” he asked.
+
+She shook her head.
+
+“No, I have a house of my own. A furnished house I have rented at Blackheath. Will you induce Mr. Lexman to give the lecture there?”
+
+===Chinese===
+「要紧得很。」她加重了语气，「尤其是当我想让它在某个特定地方举行的时候。你能不能劝莱克斯曼先生到我家里去讲？」
+
+「在波特曼坊？」他问。
+
+她摇了摇头。
+
+「不，我自己有一处房子，是在布莱克希思（Blackheath）租的一幢带家具的屋子。你能不能劝莱克斯曼先生到那里去讲？」
+
+===Original===
+“But why?” he asked.
+
+“Please don’t ask questions,” she pleaded, “do this for me, Tommy.”
+
+He saw she was in earnest.
+
+“I’ll write to old Lexman this afternoon,” he promised.
+
+===Chinese===
+「可是为什么？」他问。
+
+「请别问东问西的。」她央求道，「为我办这件事吧，汤米。」
+
+他看出她是当真的。
+
+「今天下午我就写信给老莱克斯曼。」他允诺道。
+
+===Original===
+John Lexman telephoned his reply.
+
+“I should prefer somewhere out of London,” he said, “and since Miss Bartholomew has some interest in the matter, may I extend my invitation to her? I promise she shall not be any more shocked than a good woman need be.”
+
+And so it came about that the name of Belinda Mary Bartholomew was added to the selected list of police chiefs, who were making for London at that moment to hear from the man who had guaranteed the solution of the story of Kara and his killing; the unravelment of the mystery which surrounded his death, and the significance of the twisted candles, which at that moment were reposing in the Black Museum at Scotland Yard.
+
+===Chinese===
+约翰·莱克斯曼用电话作了答复。
+
+「我更愿意选伦敦城外的什么地方。」他说，「既然巴塞洛缪小姐与此事有些干系，我可否把请帖也发给她一张？我担保，她所受的惊吓，绝不会超出一个好女人所必须受的。」
+
+事情就这样定了：贝琳达·玛丽·巴塞洛缪的大名，添进了那份精心挑选的警察首脑名单——这些人此刻正从四面八方向伦敦赶来，要听那个人亲口讲述卡拉其人、其死之谜的答案；听他解开围绕他死亡的重重疑团，道出那几支扭曲蜡烛的奥义——就在此刻，它们正安躺在苏格兰场的黑色博物馆（Black Museum）里。
+
 ## XX / 二十
 
 ===Original===
@@ -8695,6 +8419,282 @@ He looked tired, but returned the Commissioner’s greeting with a cheerful mien
 众人起身迎她，T.X.把她介绍给诸位。也正是在这时，仆人通报约翰·莱克斯曼到了。
 
 他一脸倦色，但应答总监的问候时神采奕奕。在座诸人的名姓他一概知道，正如他们也知道他。他手里有几页讲稿，放在为他备下的小桌上；介绍完毕，他走到桌前，几乎不加任何开场白，便开了口。
+
+## XXI The Narrative of John Lexman / 约翰·莱克斯曼的自述
+
+===Original===
+“I am, as you may all know, a writer of stories which depend for their success upon the creation and unravelment of criminological mysteries. The Chief Commissioner has been good enough to tell you that my stories were something more than a mere seeking after sensation, and that I endeavoured in the course of those narratives to propound obscure but possible situations, and, with the ingenuity that I could command, to offer to those problems a solution acceptable, not only to the general reader, but to the police expert.
+“Although I did not regard my earlier work with any great seriousness and indeed only sought after exciting situations and incidents, I can see now, looking back, that underneath the work which seemed at the time purposeless, there was something very much like a scheme of studies.
+“You must forgive this egotism in me because it is necessary that I should make this explanation and you, who are in the main police officers of considerable experience and discernment, should appreciate the fact that as I was able to get inside the minds of the fictitious criminals I portrayed, so am I now able to follow the mind of the man who committed this murder, or if not to follow his mind, to recreate the psychology of the slayer of Remington Kara.
+“In the possession of most of you are the vital facts concerning this man. You know the type of man he was, you have instances of his terrible ruthlessness, you know that he was a blot upon God’s earth, a vicious wicked ego, seeking the gratification of that strange bloodlust and pain-lust, which is to be found in so few criminals.”
+
+===Chinese===
+「诸位想必都知道，我是个写小说的，那些小说的成败，全系于罪案疑团的编织与拆解。承蒙总监美言，已向诸位讲过：我的小说并不只是单纯追逐刺激，我在那些故事里，还力求摆出一些冷僻却并非不可能的情境，并尽我所能运用机杼，为这些难题给出一个不但令普通话者、也令警务行家都能首肯的解答。
+
+「我早年并不曾把自己的作品看得多么郑重，实实在在只追求刺激的场面与情节；如今回首，我才看出，在那份当年貌似无所用心的营生底下，竟埋着一套近乎治学功课的东西。
+
+「我这番自炫，诸位务请包涵，因为这层交代省不得。诸位多半是阅历深厚、眼光老到的警官，自能体会：当年我既能钻进我笔下那些虚构罪犯的心窍，如今我同样能循着行凶此人的心路行走——退一步说，纵使追不上他的心路，也能重构出杀害雷明顿·卡拉的那个凶手的心理。
+
+「有关此人的紧要事实，诸位大半都掌握在手。你们知道他是何等样人，手头有他那种骇人冷酷的实例，你们知道他是上帝地面上的一块污渍，一个凶邪毒辣的自我，一味贪求那种血欲与虐欲的满足——这在罪犯中间也是寥寥无几的。」
+
+===Original===
+John Lexman went on to describe the killing of Vassalaro.
+“I know now how that occurred,” he said. “I had received on the previous Christmas eve amongst other presents, a pistol from an unknown admirer. That unknown admirer was Kara, who had planned this murder some three months ahead. He it was, who sent me the Browning, knowing as he did that I had never used such a weapon and that therefore I would be chary about using it. I might have put the pistol away in a cupboard out of reach and the whole of his carefully thought out plan would have miscarried.
+“But Kara was systematic in all things. Three weeks after I received the weapon, a clumsy attempt was made to break into my house in the middle of the night. It struck me at the time it was clumsy, because the burglar made a tremendous amount of noise and disappeared soon after he began his attempt, doing no more damage than to break a window in my dining-room. Naturally my mind went to the possibility of a further attempt of this kind, as my house stood on the outskirts of the village, and it was only natural that I should take the pistol from one of my boxes and put it somewhere handy. To make doubly sure, Kara came down the next day and heard the full story of the outrage.
+“He did not speak of pistols, but I remember now, though I did not remember at the time, that I mentioned the fact that I had a handy weapon. A fortnight later a second attempt was made to enter the house. I say an attempt, but again I do not believe that the intention was at all serious. The outrage was designed to keep that pistol of mine in a get-at-able place.
+
+===Chinese===
+约翰·莱克斯曼接着讲述了瓦萨拉罗被杀的经过。
+
+「那桩事如今我摸清了底细，」他说，「头一年的圣诞前夜，我收到各式礼物，其中有一支手枪，送礼人是一位不具名的仰慕者。那位不具名的仰慕者正是卡拉，这桩谋杀他早在三个月前便已谋划停当。正是他把那支勃朗宁（Browning）手枪寄给了我：他明知我从未摆弄过这种家伙，因而必然轻易不敢动用。我原本满可以把枪收进柜子高深处够不着的地方，他那一整套惨淡经营的计划便会全盘落空。
+
+「然而卡拉行事，向来讲究章法。枪到手三个星期后，一天半夜，有人毛手毛脚地想闯进我的宅子。当时我便觉得那手脚笨得蹊跷：那窃贼弄出好大一阵响动，刚一上手便溜得无影无踪，只砸碎了饭厅一扇窗，再没造成半点损失。我那宅子坐落在村边上，我自然想到这类勾当恐怕还有下回，于是顺理成章，便把那支枪从一口箱子里取出来，搁在了随手够得着的地方。为求万无一失，第二天卡拉便下乡来了，把这场祸事的来龙去脉听了个周详。
+
+「他绝口不提手枪二字，可是如今我想起来了——当时倒不曾留意——我曾对他提起，说我手头有一件顺手的家伙。半个月后，又有人第二次试图闯进宅子。我说是一次『尝试』，实则那一回我也不信来人有多少诚意。那场祸事，无非是要教我那支枪一直搁在够得着的地方罢了。
+
+
+===Original===
+“And again Kara came down to see us on the day following the burglary, and again I must have told him, though I have no distinct recollection of the fact, of what had happened the previous night. It would have been unnatural if I had not mentioned the fact, as it was a matter which had formed a subject of discussion between myself, my wife and the servants.
+“Then came the threatening letter, with Kara providentially at hand. On the night of the murder, whilst Kara was still in my house, I went out to find his chauffeur. Kara remained a few minutes with my wife and then on some excuse went into the library. There he loaded the pistol, placing one cartridge in the chamber, and trusting to luck that I did not pull the trigger until I had it pointed at my victim. Here he took his biggest chance, because, before sending the weapon to me, he had had the spring of the Browning so eased that the slightest touch set it off and, as you know, the pistol being automatic, the explosion of one cartridge, reloading and firing the next and so on, it was probably that a chance touch would have brought his scheme to nought﻿—probably me also.
+“Of what happened on that night you are aware.”
+He went on to tell of his trial and conviction and skimmed over the life he led until that morning on Dartmoor.
+
+===Chinese===
+「窃案次日，卡拉照旧下乡来看我们；照旧，我必定又把头天夜里的事对他说了——虽说如今已记不真切。那件事在我、我妻子和仆人们之间足足议论过一场，我若只字不提，反倒不合情理。
+
+「接着恐吓信来了，而卡拉又凑巧就在跟前，简直如有天意。凶案当晚，卡拉还在我家里，我出门去找他的司机。卡拉陪我妻子坐了几分钟，便寻个由头进了书房。就在那里，他给那支枪装上了子弹，往弹膛里压进一发，然后听天由命，只指望我不等枪口对准那被害人，决不扣动扳机。这是他押下的最大一注。因为寄枪给我之前，他早叫人把那支勃朗宁的簧片修得松松的，指头稍一触碰便会走火；而诸位知道，那是一支自动手枪，一发击发之后又会自行装填、连发下一发，如此说来，一次失手的磕碰，便很可能教他全盘计划化为泡影——多半也搭上我一条性命。
+
+「那天夜里的事，诸位都已知道。」
+
+他接着讲到自己受审与定罪，又把此后的狱中生涯一笔带过，一直讲到达特穆尔（Dartmoor）监狱里的那个早晨。
+
+
+===Original===
+“Kara knew my innocence had been proved and his hatred for me being his great obsession, since I had the thing he had wanted but no longer wanted, let that be understood﻿—he saw the misery he had planned for me and my dear wife being brought to a sudden end. He had, by the way, already planned and carried his plan into execution, a system of tormenting her.
+“You did not know,” he turned to T. X., “that scarcely a month passed, but some disreputable villain called at her flat, with a story that he had been released from Portland or Wormwood Scrubbs that morning and that he had seen me. The story each messenger brought was one sufficient to break the heart of any but the bravest woman. It was a story of ill-treatment by brutal officials, of my illness, of my madness, of everything calculated to harrow the feelings of a tenderhearted and faithful wife.
+“That was Kara’s scheme. Not to hurt with the whip or with the knife, but to cut deep at the heart with his evil tongue, to cut to the raw places of the mind. When he found that I was to be released﻿—he may have guessed, or he may have discovered by some underhand method; that a pardon was about to be signed﻿—he conceived his great plan. He had less than two days to execute it.
+“Through one of his agents he discovered a warder who had been in some trouble with the authorities, a man who was avaricious and was even then on the brink of being discharged from the service for trafficking with prisoners. The bribe he offered this man was a heavy one and the warder accepted.
+
+===Chinese===
+「卡拉知道我的清白已经坐实，而他对我怀的仇恨又是他的一大心魔——须知我曾拥有他想要过、而如今不再想要的东西，这一点请诸位记下——他眼见为我和我亲爱的妻子筹划好的苦难就要戛然而止。附带说一句，他早已设计出一套折磨她的法子，而且业已付诸施行。
+
+「你当时并不知情，」他转向T.X.，「几乎月月都有那么一个下三滥的恶棍上门，到她的寓所叩门，自称当天早晨才从波特兰（Portland）或沃姆伍德·斯克拉布（Wormwood Scrubbs）监狱里放出来，还说见过我。每个报信人捎来的故事，都足以叫天下除了最刚强的女子之外的任何一颗心为之破碎。故事讲的是狠毒官吏如何虐待我，讲我的病、我的疯癫，讲尽了一切足以剜痛一颗温柔而忠贞之妻的心的事。
+
+「那便是卡拉的方略。不动鞭子，不动刀子，只用那条恶毒的舌头往心口深处割，专往心魂的嫩肉上剜。待他得知我行将获释——他或是猜着的，或是用什么阴私法子探得的；赦令眼看就要签署——他便起意筹划他那盘大计。留给他施为的，不足两日。
+
+「他手下一个眼线，替他寻着一名与上司有旧账的狱卒——此人贪财成性，当时已因与囚犯私相交易、眼看便要革差。他开给那人的贿赂数目极重，狱卒应下了。
+
+
+===Original===
+“Kara had purchased a new monoplane and as you know he was an excellent aviator. With this new machine he flew to Devon and arrived at dawn in one of the unfrequented parts of the moor.
+“The story of my own escape needs no telling. My narrative really begins from the moment I put my foot upon the deck of the *Mpret*. The first person I asked to see was, naturally, my wife. Kara, however, insisted on my going to the cabin he had prepared and changing my clothes, and until then I did not realise I was still in my convict’s garb. A clean change was waiting for me, and the luxury of soft shirts and well-fitting garments after the prison uniform I cannot describe.
+“After I was dressed I was taken by the Greek steward to the larger stateroom and there I found my darling waiting for me.”
+His voice sank almost to a whisper, and it was a minute or two before he had mastered his emotions.
+
+===Chinese===
+「卡拉购置了一架新单翼机（monoplane），而诸位知道，他是顶出色的飞行家。他驾着这架新机器飞抵德文郡，破晓时分降落在荒原上一处人迹罕至的所在。
+
+「我自己如何脱逃，无须细讲。我的叙述，实在是从脚踏上姆普雷特号（*Mpret*）甲板的那一刻才开始的。我头一个要求相见的人，自然是妻子。然而卡拉执意要我先到他备下的舱房里更衣；直到那时我才省悟，自己身上还穿着囚犯的衣裳。一套干净的换洗衣裳早已候着，脱下号衣之后，软衬衫与合身衣裳的那份奢华，我无法形容。
+
+「穿戴停当，希腊籍侍者领我进了那间大舱房，我的爱妻果然等在那里。」
+
+他的声音低得近乎耳语，过了一两分钟，他才按捺住激动的情绪。
+
+===Original===
+“She had been suspicious of Kara, but he had been very insistent. He had detailed the plans and shown her the monoplane, but even then she would not trust herself on board, and she had been waiting in a motorboat, moving parallel with the yacht, until she saw the landing and realized, as she thought, that Kara was not playing her false. The motorboat had been hired by Kara and the two men inside were probably as well-bribed as the warder.
+“The joy of freedom can only be known to those who have suffered the horrors of restraint. That is a trite enough statement, but when one is describing elemental things there is no room for subtlety. The voyage was a fairly eventless one. We saw very little of Kara, who did not intrude himself upon us, and our main excitement lay in the apprehension that we should be held up by a British destroyer or, that when we reached Gibraltar, we should be searched by the Brit’s authorities. Kara had foreseen that possibility and had taken in enough coal to last him for the run.
+“We had a fairly stormy passage in the Mediterranean, but after that nothing happened until we arrived at Durazzo. We had to go ashore in disguise, because Kara told us that the English Consul might see us and make some trouble. We wore Turkish dresses, Grace heavily veiled and I wearing a greasy old kaftan which, with my somewhat emaciated face and my unshaven appearance, passed me without comment.
+“Kara’s home was and is about eighteen miles from Durazzo. It is not on the main road, but it is reached by following one of the rocky mountain paths which wind and twist among the hills to the southeast of the town. The country is wild and mainly uncultivated. We had to pass through swamps and skirt huge lagoons as we mounted higher and higher from terrace to terrace and came to the roads which crossed the mountains.
+
+===Chinese===
+「她素来疑心卡拉，无奈他再三再四地苦劝。他把计划原原本本讲给她听，还带她看了那架单翼机，可纵然如此，她仍不肯让自己登上那条游艇，只是一直待在一条汽艇里，与游艇并行而进，直到望见降落的一幕，才——她当时如此以为——认定卡拉并没有诓她。那条汽艇是卡拉雇下的，艇上两个汉子到手的贿赂，多半不比那狱卒少。
+
+「自由之乐，唯有尝过拘禁之恐怖的人方能体味。这话陈腐得很，可描述起最原始的事物，容不得精微曲折。这一程航行相当平淡。卡拉难得照面，也不来搅扰我们；我们主要的紧张，全在一路提心吊胆，生怕被一艘英国驱逐舰拦停，或是到了直布罗陀（Gibraltar），遭英国当局搜检。卡拉早料到这一层，已装足了煤，够烧完全程。
+
+「在地中海上我们遇了些风浪，此后一路无事，直到抵临杜拉佐。我们只得化装上岸，因为卡拉说，英国领事万一瞧见我们，恐怕要生出枝节。我们一身土耳其装束：格蕾丝厚厚罩着面纱，我套一件油渍斑驳的旧卡夫坦长袍（kaftan）——配上我微见清瘦的脸和久未修剃的须发，一路行来竟无人盘问。
+
+「卡拉的家宅，从前在、如今仍在离杜拉佐约十八英里处。它不在大路上，须循着一条多石的山径，在城东南的群山间盘旋缭绕而上。那一带乡野荒僻，大半未经垦殖。我们穿过沼泽，绕过一片片大潟湖，从一层台地攀上又一层台地，越上越高，终至上了横贯群山的道路。
+
+
+===Original===
+“Kara’s, palace, you could call it no less, is really built within sight of the sea. It is on the Acroceraunian Peninsula near Cape Linguetta. Hereabouts the country is more populated and better cultivated. We passed great slopes entirely covered with mulberry and olive trees, whilst in the valleys there were fields of maize and corn. The palazzo stands on a lofty plateau. It is approached by two paths, which can be and have been well defended in the past against the Sultan’s troops or against the bands which have been raised by rival villages with the object of storming and plundering this stronghold.
+“The Skipetars, a bloodthirsty crowd without pity or remorse, were faithful enough to their chief, as Kara was. He paid them so well that it was not profitable to rob him; moreover he kept their own turbulent elements fully occupied with the little raids which he or his agents organized from time to time. The palazzo was built rather in the Moorish than in the Turkish style.
+“It was a sort of Eastern type to which was grafted an Italian architecture﻿—a house of white-columned courts, of big paved yards, fountains and cool, dark rooms.
+
+===Chinese===
+「卡拉的宅第——称它一声宫殿也不为过——实实在在起在望得见海的地方，坐落在阿克罗采劳尼亚半岛（Acroceraunian Peninsula）上，邻近林圭塔角（Cape Linguetta）。这一带人烟较稠，垦殖也较精。我们经过的大片坡地满覆着桑树与橄榄树，谷地里则是一畦畦玉米和麦子。那座宫邸立在一方高峻的台地上，有两条小径可通；这两条路既可凭险而守，往昔也确曾守得固若金汤——无论对苏丹的兵马，还是对仇家村寨纠集而来、意在攻劫洗掠这座堡垒的股匪。
+
+「斯基佩塔尔人（Skipetars），一群嗜血成性、不知怜悯悔恨为何物的暴徒，对卡拉这样的首领倒尽够忠心。他出手如此阔绰，抢他反倒无利可图；况且那些山民中不安分的分子，也被他或他的代理人时不时应办的小小劫掠拴得满满当当。那座宫邸的建制，与其说是土耳其式，毋宁说更近摩尔式。
+
+「那是一种东方底子上嫁接了意大利建筑的宅子——白柱庭院、铺石大院、喷泉，还有一间间幽暗清凉的屋子。
+
+
+===Original===
+“When I passed through the gates I realized for the first time something of Kara’s importance. There were a score of servants, all Eastern, perfectly trained, silent and obsequious. He led us to his own room.
+“It was a big apartment with divans running round the wall, the most ornate French drawing room suite and an enormous Persian carpet, one of the finest of the kind that has ever been turned out of Shiraz. Here, let me say, that throughout the trip his attitude to me had been perfectly friendly and towards Grace all that I could ask of my best friend, considerate and tactful.
+“We had hardly reached his room before he said to me with that bonhomie which he had observed throughout the trip, ‘You would like to see your room?’
+“I expressed a wish to that effect. He clapped his hands and a big Albanian servant came through the curtained doorway, made the usual salaam, and Kara spoke to him a few words in a language which I presume was Turkish.
+
+===Chinese===
+「穿过大门时，我才头一遭多少领教到卡拉的分量。仆役二十来名，全是东方人，调教得无可挑剔，沉默而恭顺。他领我们进了他自己的房间。
+
+「那是一间很大的厅堂，沿墙一周皆是长榻，摆着一套极尽华丽的大法式客厅家具，还有一大块波斯地毯——堪称设拉子（Shiraz）织坊有史所出的此中珍品之一。容我在此说一句：一路行来，他待我的态度够得上十足的友好，待格蕾丝更是体贴周到、玲珑得体，好到连我最好的朋友也不过如此。
+
+「我们才进他的房间，他便拿一路未离身的那股和气劲儿对我说：『想看看您的房间吧？』
+
+「我表示正有此意。他击了击掌，一个高大的阿尔巴尼亚仆人自垂帘门口趋入，行了照例的萨拉姆躬身礼（salaam），卡拉用一种我揣测是土耳其语的话对他说了几句。
+
+
+===Original===
+“ ‘He will show you the way,’ said Kara with his most genial smile.
+“I followed the servant through the curtains which had hardly fallen behind me before I was seized by four men, flung violently on the ground, a filthy tarbosch was thrust into my mouth and before I knew what was happening I was bound hand and foot.
+“As I realised the gross treachery of the man, my first frantic thoughts were of Grace and her safety. I struggled with the strength of three men, but they were too many for me and I was dragged along the passage, a door was opened and I was flung into a bare room. I must have been lying on the floor for half an hour when they came for me, this time accompanied by a middle-aged man named Savolio, who was either an Italian or a Greek.
+
+===Chinese===
+「『他给您引路。』卡拉说着，脸上堆起他那份顶和蔼的笑。
+
+「我随那仆人穿过帘幕，帘子在我背后还未落定，四条大汉已一拥而上，把我狠狠掼翻在地，一团污秽的塔博什毡帽（tarbosch）塞进我嘴里，不等我明白出了什么事，手脚已被捆了个结实。
+
+「待我醒悟此人是何等彻头彻尾的背信弃义，我最初狂乱中的念头，全在格蕾丝和她的安危上。我拿出三条大汉的气力挣扎，怎奈他们人多，我被拖着走过一道走廊，一扇门开了，我被摔进一间空荡荡的屋子。约摸在地板上躺了半个钟头，他们又来提我，这回添了个中年人，名叫萨沃利奥（Savolio），不是意大利人便是希腊人。
+
+===Original===
+“He spoke English fairly well and he made it clear to me that I had to behave myself. I was led back to the room from whence I had come and found Kara sitting in one of those big armchairs which he affected, smoking a cigarette. Confronting him, still in her Turkish dress, was poor Grace. She was not bound I was pleased to see, but when on my entrance she rose and made as if to come towards me, she was unceremoniously thrown back by the guardian who stood at her side.
+“ ‘Mr. John Lexman,’ drawled Kara, ‘you are at the beginning of a great disillusionment. I have a few things to tell you which will make you feel rather uncomfortable.’ It was then that I heard for the first time that my pardon had been signed and my innocence discovered.
+“ ‘Having taken a great deal of trouble to get you in prison,’ said Kara, ‘it isn’t likely that I’m going to allow all my plans to be undone, and my plan is to make you both extremely uncomfortable.’
+“He did not raise his voice, speaking still in the same conversational tone, suave and half amused.
+
+===Chinese===
+「他英语讲得颇不坏，并向我言明：我须放规矩些。我被带回方才那间屋子，只见卡拉坐在他素来偏爱的那种大扶手椅里，叼着一支香烟。与他相对而立的，是仍穿着土耳其衣裙的可怜的格蕾丝。我欣慰地看到她并未被捆绑；可我一进门她便起身作势要朝我扑来，立时被守在旁边的看守不由分说地搡了回去。
+
+「『约翰·莱克斯曼先生，』卡拉拖着调子说，『您正站在一场大幻灭的开头。我有几件事要告诉您，保管叫您相当不自在。』正是在那时，我头一回听说：我的赦令业已签署，我的清白业已查明。
+
+「『我费了偌大的周章才把您送进监狱，』卡拉说，『岂能容我全盘计划尽付东流。我的计划，便是要叫你们两位极端地不自在。』
+
+「他声调并不抬高，说来说去仍是那副闲话家常的腔调，温文从容，还带着三分玩味。
+
+
+===Original===
+“ ‘I hate you for two things,’ he said, and ticked them off on his fingers: ‘the first is that you took the woman that I wanted. To a man of my temperament that is an unpardonable crime. I have never wanted women either as friends or as amusement. I am one of the few people in the world who are self-sufficient. It happened that I wanted your wife and she rejected me because apparently she preferred you.’
+“He looked at me quizzically.
+“ ‘You are thinking at this moment,’ he went on slowly, ‘that I want her now, and that it is part of my revenge that I shall put her straight in my harem. Nothing is farther from my desires or my thoughts. The Black Roman is not satisfied with the leavings of such poor trash as you. I hate you both equally and for both of you there is waiting an experience more terrible than even your elastic imagination can conjure. You understand what that means?’ he asked me still retaining his calm.
+“I did not reply. I dared not look at Grace, to whom he turned.
+
+===Chinese===
+「『我恨你，为着两桩事，』他说着扳起指头，『其一，你夺了我想要的女人。对我这种脾性的人，那是无可宽赦的罪过。我从不曾要过女人，当朋友不要，当消遣也不要。我是世上寥寥可数、无求于外物的人之一。偏巧我想要你的妻子，而她回绝了我，因为明摆着她中意的是你。』
+
+「他一脸揶揄地望着我。
+
+「『这会儿你心里在想，』他不紧不慢地接着说，『我如今还要她，我的报复里有一节，便是把她径直收进我的后宫。再没有比这离我的欲念和心思更远的了。黑罗马人不屑于拾掇你们这号可怜废物剩下的残羹。我对你们两个恨得一模一样，而等着你们两位的，是一场可怕得连你那伸缩自如的想象力也召唤不出的遭遇。你明白这是什么意思么？』他问我，神色自始至终不失其平静。
+
+「我没有作声。他转向格蕾丝，我竟不敢朝她看。
+
+
+===Original===
+“ ‘I believe you love your husband, my friend,’ he said; ‘your love will be put to a very severe test. You shall see him the mere wreckage of the man he is. You shall see him brutalized below the level of the cattle in the field. I will give you both no joys, no ease of mind. From this moment you are slaves, and worse than slaves.’
+“He clapped his hands. The interview was ended and from that moment I only saw Grace once.”
+John Lexman stopped and buried his face in his hands.
+“They took me to an underground dungeon cut in the solid rock. In many ways it resembled the dungeon of the Château of Chillon, in that its only window looked out upon a wild, storm-swept lake and its floor was jagged rock. I have called it underground, as indeed it was on that side, for the palazzo was built upon a steep slope running down from the spur of the hills.
+
+===Chinese===
+「『我相信你爱你的丈夫，我的朋友，』他说，『你这份爱要经受一场极严峻的考验。你将眼看着他沦为此人今日模样的一具残骸。你将眼看着他堕落到连田里的牲口都不如。我不给你们两位任何欢愉，任何心安。从这一刻起，你们是奴隶，比奴隶还不如。』
+
+「他拍了拍手。会面就此收场，而自那一刻起，格蕾丝我只见过一面。」
+
+约翰·莱克斯曼停下来，双手掩面。
+
+「他们把我押进一座从整块山岩中凿出的地牢。它在许多方面都像西庸城堡（Château of Chillon）的地牢：唯一的一扇窗望出去，是一片任凭风雨肆虐的荒湖；地上是嶙峋的乱石。我说它地下，就那一面而言确是如此，因为那宫邸建在自山嘴陡然斜落下来的一道坡上。
+
+
+===Original===
+“They chained me by the legs and left me to my own devices. Once a day they gave me a little goat flesh and a pannikin of water and once a week Kara would come in and outside the radius of my chain he would open a little camp stool and sitting down smoke his cigarette and talk. My God! the things that man said! The things he described! The horrors he related! And always it was Grace who was the centre of his description. And he would relate the stories he was telling to her about myself. I cannot describe them. They are beyond repetition.”
+John Lexman shuddered and closed his eyes.
+“That was his weapon. He did not confront me with the torture of my darling, he did not bring tangible evidence of her suffering﻿—he just sat and talked, describing with a remarkable clarity of language which seemed incredible in a foreigner, the ‘amusements’ which he himself had witnessed.
+
+===Chinese===
+「他们给我双腿锁上铁链，任我自生自灭。一天一回，给我些许山羊肉、一小铁罐水；一星期一回，卡拉进来，在铁链半径之外支开一张小马扎，坐下抽他的烟，说他的话。我的上帝！那个人说出口的话！他描画的那些事！他讲述的那些恐怖！而格蕾丝永远是他描画的中心。他还转述他讲给她听的、关于我本人的种种故事。我描摹不出。那些事没法复述。」
+
+约翰·莱克斯曼打了个寒噤，阖上了眼睛。
+
+「那便是他的武器。他不曾把我爱妻受刑的惨状摆到我眼前，不曾拿出她受苦的真凭实据——他只是坐着，说话，以一种发生在一个外国人身上简直难以置信的惊人明晰的语汇，描画他亲眼见过的那些『消遣』。
+
+===Original===
+“I thought I should go mad. Twice I sprang at him and twice the chain about my legs threw me headlong on that cruel floor. Once he brought the jailer in to whip me, but I took the whipping with such phlegm that it gave him no satisfaction. I told you I had seen Grace only once and this is how it happened.
+“It was after the flogging, and Kara, who was a veritable demon in his rage, planned to have his revenge for my indifference. They brought Grace out upon a boat and rowed the boat to where I could see it from my window. There the whip which had been applied to me was applied to her. I can’t tell you any more about that,” he said brokenly, “but I wish, you don’t know how fervently, that I had broken down and given the dog the satisfaction he wanted. My God! It was horrible!
+“When the winter came they used to take me out with chains on my legs to gather in wood from the forest. There was no reason why I should be given this work, but the truth was, as I discovered from Salvolio, that Kara thought my dungeon was too warm. It was sheltered from the winds by the hill behind and even on the coldest days and nights it was not unbearable. Then Kara went away for some time. I think he must have gone to England, and he came back in a white fury. One of his big plans had gone wrong and the mental torture he inflicted upon me was more acute than ever.
+
+===Chinese===
+「我以为自己要发疯。我两次朝他扑去，两次都教腿上的铁链掼在那无情的地面上。有一回他唤狱卒进来鞭我，我却漠然受鞭，弄得他毫无快意可言。我告诉过诸位，格蕾丝我只见过一面——情形便是这样。
+
+「就在那场鞭笞之后。卡拉盛怒之下活脱是个魔鬼，决计为我那份冷漠讨还报复。他们把格蕾丝带上一条船，把船划到我从窗口望得见的地方。抽过我的那条鞭子，便在那里抽在她身上。往下的事，我说不下去了，」他语声断续地说，「可我但愿——你们不知道我盼得多么恳切——自己当时熬不住垮了下来，把那条狗想望的快意给了他。我的上帝！那太可怕了！
+
+「入冬以后，他们惯常带我出去，腿上带着镣，到林子里拾柴。这活计本派不着我，实情——我后来从萨沃利奥口中探得——是卡拉嫌我的地牢太暖。牢后一座山冈替它挡住了风，纵是最冷的白昼黑夜，也并非熬不过去。后来卡拉出门了一阵子。我想他必是去了英国，回来时暴怒如狂。他的一桩大计坏了事，于是他加在我身上的精神折磨，比以往更加狠毒了。
+
+
+===Original===
+“In the old days he used to come once a week; now he came almost every day. He usually arrived in the afternoon and I was surprised one night to be awakened from my sleep to see him standing at the door, a lantern in his hand, his inevitable cigarette in his mouth. He always wore the Albanian costume when he was in the country, those white kilted skirts and zouave jackets which the hillsmen affect and, if anything, it added to his demoniacal appearance. He put down the lantern and leant against the wall.
+“ ‘I’m afraid that wife of yours is breaking up, Lexman,’ he drawled; ‘she isn’t the good, stout, English stuff that I thought she was.’
+“I made no reply. I had found by bitter experience that if I intruded into the conversation, I should only suffer the more.
+“ ‘I have sent down to Durazzo to get a doctor,’ he went on; ‘naturally having taken all this trouble I don’t want to lose you by death. She is breaking up,’ he repeated with relish and yet with an undertone of annoyance in his voice; ‘she asked for you three times this morning.’
+
+===Chinese===
+「早先他一星期来一回；如今几乎日日都来。他通常午后到。可有一夜，我从睡梦中惊醒，见他立在门口，一手提着灯笼，嘴里照例叼着那支烟，不由得我诧异。他在乡间总穿阿尔巴尼亚装束，便是山民们好穿的那种白色褶裙和祖阿夫式短上衣（zouave jacket）——这身穿戴若说有什么用处，也只是更添他几分魔鬼气象。他放下灯笼，倚墙而立。
+
+「『恐怕你那位太太快撑不住了，莱克斯曼，』他懒洋洋地说，『她可不是我本以为的那种上好、结实的英国料子。』
+
+「我不答腔。惨痛的经验早教会我：我若硬插进话去，只有多吃苦头。
+
+「『我已打发人到杜拉佐请医生去了，』他接着说，『费了这么些周章，我自然不愿你们死了。她快撑不住了，』他津津有味地重复道，语声里却透着一丝恼意，『今天早晨她要了你三回。』
+
+
+===Original===
+“I kept myself under control as I had never expected that a man so desperately circumstanced could do.
+“ ‘Kara,’ I said as quietly as I could, ‘what has she done that she should deserve this hell in which she has lived?’
+“He sent out a long ring of smoke and watched its progress across the dungeon.
+
+===Chinese===
+「我按捺住了自己，这份定力，连我自己都想不到身处如此绝境的人竟能有。
+
+「『卡拉，』我竭力放平声音说，『她到底做了什么，该受这一场她日日夜夜活着的地狱？』
+
+「他吐出一个长长的烟圈，看着它缓缓飘过地牢。
+
+===Original===
+“ ‘What has she done?’ he said, keeping his eye on the ring﻿—I shall always remember every look, every gesture, and every intonation of his voice. ‘Why, she has done all that a woman can do for a man like me. She has made me feel little. Until I had a rebuff from her, I had all the world at my feet, Lexman. I did as I liked. If I crooked my little finger, people ran after me and that one experience with her has broken me. Oh, don’t think,’ he went on quickly, ‘that I am broken in love. I never loved her very much, it was just a passing passion, but she killed my self-confidence. After then, whenever I came to a crucial moment in my affairs, when the big manner, the big certainty was absolutely necessary for me to carry my way, whenever I was most confident of myself and my ability and my scheme, a vision of this damned girl rose and I felt that momentary weakening, that memory of defeat, which made all the difference between success and failure.
+“ ‘I hated her and I hate her still,’ he said with vehemence; ‘if she dies I shall hate her more because she will remain everlastingly unbroken to menace my thoughts and spoil my schemes through all eternity.’
+“He leant forward, his elbows on his knees, his clenched fist under his chin﻿—how well I can see him!﻿—and stared at me.
+
+===Chinese===
+「『她做了什么？』他说，眼睛不离那烟圈——他的每一个眼神、每一个手势、他声音的每一种腔调，我到死都记得。『嗐，她把我这样的男人所能受的，都受全了。她叫我自觉渺小。在她回绝我之前，莱克斯曼，整个世界都伏在我脚下。我为所欲为；我小指头一弯，人人争相趋奉。而同她的那一遭，把我折断了。哦，别以为，』他赶忙接下去，『我是为情所碎。我从不曾怎样爱她，那不过是一阵过眼的欲情，可她杀了我的自信。打那以后，每逢我的事体临到紧要关头，每逢我最需要那份大派头、大把握来压场通关节，每当我对自己、对我的能力、对我的计划最有把握的时候，这该死的丫头的影子便浮上来，我便觉出那一霎的气馁，那一记败绩的记忆——而成败之别，正悬在这一线上。
+
+「『我恨过她，如今恨意未消，』他切齿说道，『她若死了，我只会恨得更深：因为她将永远不曾被摧折，要千秋万世胁迫我的思想、糟蹋我的计划。』
+
+「他俯身向前，两肘支膝，攥紧的拳头抵着下颏——他那样子我至今看得清清楚楚！——直瞪着我。
+
+
+===Original===
+“ ‘I could have been king here in this land,’ he said, waving his hand toward the interior, ‘I could have bribed and shot my way to the throne of Albania. Don’t you realize what that means to a man like me? There is still a chance and if I could keep your wife alive, if I could see her broken in reason and in health, a poor, skeleton, gibbering thing that knelt at my feet when I came near her I should recover the mastery of myself. Believe me,’ he said, nodding his head, ‘your wife will have the best medical advice that it is possible to obtain.’
+“Kara went out and I did not see him again for a very long time. He sent word, just a scrawled note in the morning, to say my wife had died.”
+John Lexman rose up from his seat, and paced the apartment, his head upon his breast.
+
+===Chinese===
+「『我本可以在这一方土地上称王，』他朝内地一挥手，说，『我本可以一路贿买、一路枪杀，杀上阿尔巴尼亚的王座。你可明白，这对我这样的人意味着什么？如今仍有一线机会，而我若能留你妻子一命，若能眼见她心智与健康俱毁，变成一个可怜的、皮包骨的、满口呓语的东西，我一走近便跪倒在我脚边——我便能收回对自己的主宰。相信我，』他点着头说，『你妻子将得到不惜工本、能请得到的最好的医诊。』
+
+「卡拉出去了，此后很久我再没见到他。他捎来一句话，不过是早晨一张涂鸦般的字条，说我妻子死了。」
+
+约翰·莱克斯曼从座位上站起身，垂着头在屋里踱来踱去。
+
+
+===Original===
+“From that moment,” he said, “I lived only for one thing, to punish Remington Kara. And gentlemen, I punished him.”
+He stood in the centre of the room and thumped his broad chest with his clenched hand.
+“I killed Remington Kara,” he said, and there was a little gasp of astonishment from every man present save one. That one was T. X. Meredith, who had known all the time.
+
+===Chinese===
+「从那一刻起，」他说，「我只为一件事活着：惩罚雷明顿·卡拉。而诸位先生，我惩罚了他。」
+
+他站在房间中央，攥紧拳头捶着自己宽阔的胸膛。
+
+「我杀了雷明顿·卡拉。」他说。在座众人无不倒抽一口冷气，只有一人例外——那便是T.X.梅雷迪思，他从头到尾早已知道。
 
 ## XXII / 二十二
 

@@ -1,4 +1,6 @@
 file,size_kb,status
+dedication.md,0.0,done
+preface.md,1.3,done
 chapter-1.md,22.6,done
 chapter-2.md,16.7,done
 chapter-3.md,12.3,done
@@ -16,5 +18,3 @@ chapter-14.md,17.7,done
 chapter-15.md,30.6,done
 chapter-16.md,6.3,done
 afterword.md,1.4,done
-dedication.md,0.0,done
-preface.md,1.3,done

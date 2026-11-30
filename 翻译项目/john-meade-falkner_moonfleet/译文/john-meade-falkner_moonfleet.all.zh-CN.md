@@ -1,3 +1,163 @@
+## Epigraph / 题词
+
+===Original===
+We thought there was no more behind
+					
+
+					But such a day tomorrow as today
+					
+
+					And to be a boy eternal.
+
+> Shakespeare
+===Chinese===
+我们原以为身后别无其他，
+
+只盼明日也如今日一般，
+
+而少年永驻，长为少年。
+
+> 莎士比亚
+
+## Dedication / 题献
+
+===Original===
+To all Mohunes
+
+of fleet and moonfleet
+
+				*in agro dorcestrensi*
+
+				living or dead
+===Chinese===
+献给 Fleet 与 Moonfleet 的
+
+全体 Mohune 家族人等
+
+				*于多塞特之地*（in agro dorcestrensi）
+
+				无论存殁
+
+## Epigraph / 题词
+
+===Original===
+Says the Cap’n to the Crew,
+					
+
+					We have slipped the Revenue,
+					
+
+					I can see the cliffs of Dover on the lee:
+					
+
+					Tip the signal to the *Swan*,
+					
+
+					And anchor broadside on,
+					
+
+					And out with the kegs of Eau-de-Vie,
+					
+
+					Says the Cap’n:
+					
+
+					Out with the kegs of Eau-de-Vie.
+
+Says the Lander to his men,
+					
+
+					Get your grummets on the pin,
+					
+
+					There’s a blue light burning out at sea.
+					
+
+					The windward anchors creep,
+					
+
+					And the Gauger’s fast asleep,
+					
+
+					And the kegs are bobbing one, two, three,
+					
+
+					Says the Lander:
+					
+
+					The kegs are bobbing one, two, three.
+
+But the bold Preventive man
+					
+
+					Primes the powder in his pan
+					
+
+					And cries to the Posse, Follow me.
+					
+
+					We will take this smuggling gang,
+					
+
+					And those that fight shall hang
+					
+
+					Dingle dangle from the execution tree,
+					
+
+					Says the Gauger:
+					
+
+					Dingle dangle with the weary moon to see.
+===Chinese===
+船长对水手们说道：
+
+我们已甩开了缉私船，
+
+多佛的悬崖正在下风一面：
+
+给*天鹅号*打出信号，
+
+抛锚横舷停靠，
+
+把白兰地酒桶搬出来，
+
+船长说道：
+
+把白兰地酒桶搬出来。
+
+接货人对伙伴们说道：
+
+把索环套上销钉，
+
+海面上燃起了蓝色信号灯。
+
+上风锚悄悄爬动，
+
+税务官睡意正浓，
+
+酒桶颠簸着一、二、三，
+
+接货人说道：
+
+酒桶颠簸着一、二、三。
+
+可那大胆的缉私队员
+
+往火药池里装好火药，
+
+招呼队勇们：跟我来。
+
+我们要拿下这帮走私贩，
+
+胆敢顽抗的统统绞死，
+
+在绞刑树上晃晃荡荡，
+
+税务官说道：
+
+晃晃荡荡，还有倦月相看。
+
 ## I In Moonfleet Village / 一 Moonfleet 村中
 
 ===Original===
@@ -179,27 +339,6 @@ Mr. Glennie, who knew more about such things than anyone else, told me that Bla
 ===Chinese===
 Glennie 先生对这类事情比谁都见多识广。他告诉我，Blackbeard 不是别人，正是 John Mohune 上校，大约一百年前去世。照他的说法，Mohune 上校在那场对抗查理一世的惨烈内战里，背弃了家族世代效忠的立场，去附从了叛党。他因此被国会任命为卡里斯布鲁克城堡的总督，在那里当上了国王的狱卒，却辜负了这份信托。原来，国王身上常年贴身藏着一颗大钻石，那是他的王兄法兰西国王从前赠给他的；Mohune 打听到了这颗宝石的风声，便许诺说，只要宝石归他，国王陛下越狱的事他就睁一只眼闭一只眼。于是这个恶人受了贿，再次背信弃义：在约定国王出逃的钟点，带着一小队士兵赶到，撞见陛下正从窗口往外逃，便把他押到看守更严的牢房里去，还向国会呈报，说全亏 Mohune 上校警惕，国王的出逃才未能得逞。可是 Glennie 先生说得多对啊：我们不该因恶人心怀不平，不该嫉妒那行恶计的人。嫌疑落到了 Mohune 上校头上；他被撤了总督之职，回到 Moonfleet 的家中。此后他深居简出，为国家两党所不齿，直到死去——那大约正是查理二世欣然复辟的时节。可就连死了，他也得不到安息；人们说，他把那笔受贿放走国王的财宝藏在了什么地方，又不敢去起出来，只得让秘密随他一同埋进坟墓，于是他不得不从坟墓里出来，想再把财宝弄到手。Glennie 先生从来不肯说他信不信这个故事，只指出善灵与恶灵显现的事，《圣经》里都有记载，可教堂墓园不大像是 Mohune 上校寻宝的地方；因为财宝若真埋在那里，他生前有的是机会，早该起出来一百回了。且不管这些，我白天胆大如狮，也确实常去教堂墓园，因为从那儿望海，眼界最开阔；可一到夜里，给多大的赏钱也别想让我去。而且我自己对这传说也并非没有见证：姑母摔断腿的那天夜里，我步行去 Ringstave 请 Hawkins 医生，走的是山岗上那条小路，从那里可以俯瞰一英里外的教堂墓园；就在那儿，我千真万确地看见一点火光在教堂附近移来移去——凌晨两点钟，正经人是决不会在那儿的。
 
-## Epigraph / 题词
-
-===Original===
-We thought there was no more behind
-					
-
-					But such a day tomorrow as today
-					
-
-					And to be a boy eternal.
-
-> Shakespeare
-===Chinese===
-我们原以为身后别无其他，
-
-只盼明日也如今日一般，
-
-而少年永驻，长为少年。
-
-> 莎士比亚
-
 ## II The Floods / 二 洪水
 
 ===Original===
@@ -376,126 +515,6 @@ So we three came back to the village together; but looking up at Elzevir once wh
 The next Sunday, when we went to church, all was quiet as usual, there was no Elzevir, and no more noises, and I never heard the Mohunes move again.
 ===Chinese===
 下一个礼拜天我们去做礼拜，一切同往常一样安静：Elzevir 没有来，响声也没有了，而且打那以后，我再没有听见 Mohune 家的人动过。
-
-## Epigraph / 题词
-
-===Original===
-Says the Cap’n to the Crew,
-					
-
-					We have slipped the Revenue,
-					
-
-					I can see the cliffs of Dover on the lee:
-					
-
-					Tip the signal to the *Swan*,
-					
-
-					And anchor broadside on,
-					
-
-					And out with the kegs of Eau-de-Vie,
-					
-
-					Says the Cap’n:
-					
-
-					Out with the kegs of Eau-de-Vie.
-
-Says the Lander to his men,
-					
-
-					Get your grummets on the pin,
-					
-
-					There’s a blue light burning out at sea.
-					
-
-					The windward anchors creep,
-					
-
-					And the Gauger’s fast asleep,
-					
-
-					And the kegs are bobbing one, two, three,
-					
-
-					Says the Lander:
-					
-
-					The kegs are bobbing one, two, three.
-
-But the bold Preventive man
-					
-
-					Primes the powder in his pan
-					
-
-					And cries to the Posse, Follow me.
-					
-
-					We will take this smuggling gang,
-					
-
-					And those that fight shall hang
-					
-
-					Dingle dangle from the execution tree,
-					
-
-					Says the Gauger:
-					
-
-					Dingle dangle with the weary moon to see.
-===Chinese===
-船长对水手们说道：
-
-我们已甩开了缉私船，
-
-多佛的悬崖正在下风一面：
-
-给*天鹅号*打出信号，
-
-抛锚横舷停靠，
-
-把白兰地酒桶搬出来，
-
-船长说道：
-
-把白兰地酒桶搬出来。
-
-接货人对伙伴们说道：
-
-把索环套上销钉，
-
-海面上燃起了蓝色信号灯。
-
-上风锚悄悄爬动，
-
-税务官睡意正浓，
-
-酒桶颠簸着一、二、三，
-
-接货人说道：
-
-酒桶颠簸着一、二、三。
-
-可那大胆的缉私队员
-
-往火药池里装好火药，
-
-招呼队勇们：跟我来。
-
-我们要拿下这帮走私贩，
-
-胆敢顽抗的统统绞死，
-
-在绞刑树上晃晃荡荡，
-
-税务官说道：
-
-晃晃荡荡，还有倦月相看。
 
 ## III A Discovery / 三 一项发现
 
@@ -5849,22 +5868,3 @@ And of ourselves let me speak last. The Manor House is a stately home again, wit
 ===Chinese===
 
 末了说说我们自己。庄园宅又成了一处气派的宅邸，有齐整的草坪和带石栏的台地；夏天的傍晚，我们坐在那里，望淡蓝的炊烟袅袅挂在村子上空。在庄园林里，我的妻子和我，看着一个小 Grace、一个小 John，还有我们的长子小 Elzevir 嬉戏玩耍；如今我们的女儿已经长成，在我们眼里美得如同圣殿磨光的角石；儿子们都出门去了，在海上和陆上为乔治王效力。至于我们自己，Grace 和我，从不离开我们这幸福的 Moonfleet，安心看着黎明给长长的崖线镶上金边，看着夜色踏着露水走过片片草场；看着春天给山毛榉的枝头披上绿，看着南墙上的无花果成熟：而在这一切背后，永恒的大海如帷幕般铺展，永远如一，又永远变幻。然而我最爱看它被秋天的狂风抽打得暴怒发狂的时候，爱听卵石碾转的轰鸣与翻搅，像一架巨大的风琴整夜奏响。每逢那时，我便在床上翻个身，感谢上帝——也许比世上任何活着的人都更出自真心——庆幸自己此刻不是正在 Moonfleet 海滩上为活命而搏斗。而且不止一次，我手里攥着绳索站在那同一个可怕的地方，奋力搭救一个挣扎的可怜人；可是在他救我的那样一个夜里，闯过浪头活着上来的，我再没有见过一个。
-
-## Dedication / 题献
-
-===Original===
-To all Mohunes
-
-of fleet and moonfleet
-
-				*in agro dorcestrensi*
-
-				living or dead
-===Chinese===
-献给 Fleet 与 Moonfleet 的
-
-全体 Mohune 家族人等
-
-				*于多塞特之地*（in agro dorcestrensi）
-
-				无论存殁

@@ -1,1084 +1,4 @@
-### I / I
-
-===Original===
-The events which we have just described, and the discussions to which they gave rise, took place in the twenty-fifth century of the Christian era. Humanity was not destroyed by the shock of the comet, although this was the most memorable event in its entire history, and one never forgotten, notwithstanding the many transformations which the race has since undergone. The Earth had continued to rotate and the Sun to shine; little children had become old men, and their places had been filled by others in the eternal succession of generations. Centuries and ages had succeeded each other, and humanity, slowly advancing in knowledge and happiness, through a thousand transitory interruptions, had reached its apogee and accomplished its destiny.
-
-But how vast these series of transformations—physical and mental!
-
-===Chinese===
-我们方才记述的种种事件，以及由此引发的种种讨论，发生在基督教纪元的二十五世纪。人类并未因彗星（comet）撞击而毁灭，尽管那是人类整个历史上最值得纪念的事件，而且尽管人类此后经历了种种变迁，它从未被遗忘。地球继续旋转，太阳继续照耀；孩童变成了老人，他们的位置又由他人填补，世代永续相承。世纪与纪元接连更替，人类在知识与幸福中缓慢前行，历经千般短暂的波折，终于抵达顶峰，完成了自己的使命。
-
-然而，这一系列变迁——无论身体上的还是精神上的——又是何等浩瀚！
-
-===Original===
-The population of Europe, from the year 1900 to the year 3000, had increased from 375 to 700 millions; that of Asia, from 875 to 1000 millions; that of the Americas, from 120 to 1,500 millions; that of Africa, from 75 to 200 millions; that of Australia, from 5 to 60 millions; which, for the total population of the globe, gives an increase of 2,010 millions. And this increase had continued, with some fluctuations.
-
-Language had become transformed. The never-ceasing progress of science and industry had created a large number of new words, generally of Greek derivation. At the same time, the English language had spread over the entire world. From the twenty-fifth to the thirtieth centuries, the spoken language of Europe was based upon a mixture of English, of French, and of Greek derivatives. Every effort to create artificially a new universal language had failed.
-
-===Chinese===
-自1900年至3000年，欧洲人口从三亿七千五百万增至七亿；亚洲从八亿七千五百万增至十亿；美洲从一亿二千万增至十五亿；非洲从七千五百万增至二亿；澳洲从五百万增至六千万；就全球总人口而言，共增加了二十亿零一百万。而且这一增长虽有起伏，仍在继续。
-
-语言已经发生了嬗变。科学与工业永不休止的进步创造出大量新词，多源于希腊语。与此同时，英语传遍了整个世界。从二十五世纪到三十世纪，欧洲的口语以英语、法语和希腊语派生词的混合为基础。一切人为创造新的世界通用语言的尝试都归于失败。
-
-===Original===
-Long before the twenty-fifth century, war had disappeared, and it became difficult to conceive how a race which pretended to knowledge and reason could have endured so long the yoke of clever rascals who lived at its expense. In vain had later sovereigns proclaimed, in high-sounding words, that war was a divine institution; that it was the natural result of the struggle for existence; that it constituted the noblest of professions; that patriotism was the chief of virtues. In vain were battlefields called fields of honor; in vain were the statues of the victors erected in the most populous cities. It was, at last, observed that, with the exception of certain ants, no animal species had set an example of such boundless folly as the human race; that the struggle for life did not consist in slaughtering one another, but in the conquest of nature; that all the resources of humanity were absolutely wasted in the bottomless gulf of standing armies; and that the mere obligation of military service, as formulated by law, was an encroachment upon human liberty, so serious that, under the guise of honor, slavery had been reestablished.
-
-===Chinese===
-早在二十五世纪之前，战争就已消亡；人们已难以理解，一个自诩拥有知识与理性的种族，何以竟能如此长久地忍受那班靠它供养的狡诈无赖的奴役。后世君主曾用冠冕堂皇的言辞宣告：战争是神明的制度，是生存斗争的自然结果，是最崇高的职业；爱国主义乃诸德之首。这一切全是徒劳。把战场称作荣誉之场，是徒劳；把胜利者的雕像竖立在人烟最稠密的城市里，也是徒劳。人们终于看出：除了某些蚂蚁之外，再没有任何动物物种给人类做出过如此无边愚蠢的榜样；生存斗争并不在于互相残杀，而在于征服自然；人类的一切资财都白白耗费在常备军这个无底深渊之中；而法律明文规定的兵役义务，乃是对人类自由的严重侵犯——在荣誉的名义之下，奴隶制实际上已被重建。
-
-===Original===
-Men perceived that the military system meant the maintenance of an army of parasites and idlers, yielding a passive obedience to the orders of diplomats, who were simply speculating upon human credulity. In early times, war had been carried on between villages, for the advantage and glory of chieftains, and this kind of petty warfare still prevailed in the nineteenth century, between the villages of central Africa, where even young men and women, persuaded of their slavery, were seen, at certain times, to present themselves voluntarily at the places where they were to be sacrificed. Reason having, at last, begun to prevail, men had then formed themselves into provinces, and a warfare between provinces arose—Athens contending with Sparta, Rome with Carthage, Paris with Dijon; and history had celebrated the glorious wars of the Duke of Burgundy against the king of France, of the Normans against the Parisians, of the Belgians against the Flemish, of the Saxons against the Bavarians, of the Venetians against the Florentines, etc., etc. Later, nations had been formed, thus doing away with provincial flags and boundaries; but men continued to teach their children to hate their neighbors, and citizens were accoutred for the sole purpose of mutual extermination. Interminable wars arose, wars ceaselessly renewed, between France, England, Germany, Italy, Spain, Austria, Russia, Turkey, etc. The development of weapons of destruction had kept pace with the progress of chemistry, mechanics, aeronautics, and most of the other sciences, and theorists were to be found, especially among statesmen, who declared that war was the necessary condition of progress, forgetting that it was only the sorry heritage of barbarism, and that the majority of those who have contributed to the progress of science and industry, electricity, physics, mechanics, etc., have all been the most pacific of men. Statistics had proved that war regularly claimed forty million victims per century, 1,100 per day, without truce or intermission, and had made 1,200 million corpses in three thousand years. It was not surprising that nations had been exhausted and ruined, since in the nineteenth century alone they had expended, to this end, the sum of 700,000 million francs. These divisions, appealing to patriotic sentiments skillfully kept alive by politicians who lived upon them, long prevented Europe from imitating the example of America in the suppression of its armies, which consumed all its vital forces and wasted yearly more than ten thousand million francs of the resources acquired at such sacrifice by the laborer, and from forming a United States of Europe. But though man could not make up his mind to do away with the tinsel of national vanity, woman came to his rescue.
-
-===Chinese===
-人们认识到，军事制度意味着豢养一支寄生游惰的军队，对外交官的命令绝对服从——而那些外交官不过是在利用人类的轻信投机牟利。上古时代，战争在村落之间进行，为的是酋长们的利益与荣光；这种细碎的战事到了十九世纪仍盛行于非洲中部的村落之间，在那里，甚至能看见深信自己身为奴隶的青年男女，在某些时节自愿前往将要把他们献祭的地方。理性终于开始占上风之后，人们便结成了行省，于是省与省之间又起干戈——雅典与斯巴达争雄，罗马与迦太基交兵，巴黎与第戎相攻；历史还曾歌颂勃艮第公爵对法兰西国王的辉煌战事、诺曼人对巴黎人的战事、比利时人对佛兰芒人的战事、萨克森人对巴伐利亚人的战事、威尼斯人对佛罗伦萨人的战事，等等，等等。后来，民族国家形成了，行省的旗帜与疆界随之消亡；但人们仍在教导子女憎恨邻邦，公民被武装起来，唯一的目的就是互相残灭。法兰西、英格兰、德意志、意大利、西班牙、奥地利、俄罗斯、土耳其等等之间，战争无休无止，连绵不绝。毁灭性武器的发展与化学、机械、航空及其他大多数科学的进步齐头并进；总能找到一些理论家——尤其是在政治家中——宣称战争是进步的必要条件，却忘了它不过是野蛮时代可悲的遗产，忘了那些为科学与工业、电学、物理学、机械学等的进步作出贡献的人，绝大多数都酷爱和平。统计数字证明，战争每个世纪都要夺走四千万条人命，每天一千一百人，不留停战与喘息，三千年间造就了十二亿具尸体。各国被耗竭、被拖垮，毫不奇怪——仅十九世纪一个世纪，各国为此耗费的款项就高达七千亿法郎。这些分裂局面，靠政客们精心煽动、赖以为生的爱国情绪维系，长久阻碍着欧洲效法美洲废除军队的榜样——那些军队吞噬着欧洲的全部生命力，每年浪费掉劳动者以巨大牺牲换来的资财一百多亿法郎——也阻碍着欧罗巴合众国（United States of Europe）的建立。然而，当男人终究下不了决心抛弃民族虚荣的浮华装饰时，女人来搭救了他。
-
-===Original===
-Under the inspiration of a woman of spirit, a league was formed of the mothers of Europe, for the purpose of educating their children, especially their daughters, to a horror of the barbarities of war. The folly of men, the frivolity of the pretexts which arrayed nations against each other, the knavery of statesmen who moved heaven and earth to excite patriotism and blind the eyes of peoples; the absolute uselessness of the wars of the past and of that European equilibrium which was always disturbed and never established; the ruin of nations; fields of battle strewn with the dead and the mangled, who, an hour before, lived joyously in the bountiful sun of nature; widows and orphans—in short, all the misery of war was forced upon the mind, by conversation, recital and reading. In a single generation, this rational education had freed the young from this remnant of animalism, and inculcated a sentiment of profound horror for all which recalled the barbarism of other days. Still, governments refused to disarm, and the war budget was voted from year to year. It was then that the young girls resolved never to marry a man who had borne arms; and they kept their vow.
-
-===Chinese===
-在一位有胆识的女性的感召下，欧洲的母亲们结成了一个同盟，宗旨是把子女——尤其是女儿们——教育得对战争的野蛮深恶痛绝。男人的愚蠢、使各国互相敌对的借口的轻率、那些千方百计煽动爱国主义、蒙蔽人民双眼的政客的奸诈、往日战争与那从未真正建立、却总被打破的欧洲均势的绝对无用、国家的凋敝、陈尸狼藉的战场——一小时之前，那些死难者与伤残者还沐浴在大自然丰沛的阳光下欢乐生活——还有寡妇与孤儿——总之，战争带来的一切苦难，都通过交谈、讲述和阅读，被深深地印入人心。只经过一代人，这种理性教育就把青年从这兽性的残余中解放出来，并在他们心中培植起对一切令人忆及往昔野蛮之事的深切憎恶。然而，各国政府仍拒绝裁军，战争预算仍一年一年地被表决通过。于是少女们立下决心：绝不嫁给扛过枪的男人；并且她们恪守了誓言。
-
-===Original===
-The early years of this league were trying ones, even for the young girls: for the choice of more than one fell upon some fine-looking officer, and, but for the universal reprobation, her heart might have yielded. There were, it is true, some desertions; but, as those who formed these marriages were, from the outset, despised and ostracized by society, they were not numerous. Public opinion was formed, and it was impossible to stem the tide.
-
-For about five years there was scarcely a single marriage or union. Every citizen was a soldier, in France, in Germany, in Italy, in Spain, in every nation of Europe—all ready for a confederation of States, but never recoiling before questions represented by the national flag. The women held their ground; they felt that truth was on their side, but their firmness would deliver humanity from the slavery which oppressed it, and that they could not fail of victory. To the passionate objurgations of certain men, they replied: “No; we will have nothing more to do with fools;” and, if this state of affairs continued, they had decided to keep their vow, or to emigrate to America, where, centuries before, the military system had disappeared.
-
-===Chinese===
-这个同盟最初几年的日子不好过，对少女们也是如此：因为不止一位姑娘的芳心落在了某个英俊军官身上，若不是遭到众人一致的谴责，她的心也许早已动摇。诚然，也出现过一些叛离者；但由于结成这类婚姻的人从一开始就遭到社会的鄙视与排斥，这样的人终究不多。舆论已经形成，这股潮流再也无法阻挡。
-
-大约有五年光景，几乎没有任何婚配与结合。在法兰西、在德意志、在意大利、在西班牙，在欧洲的每一个国家，每个公民都是士兵——人人都愿意结成国家联盟，却从不在国旗所代表的问题面前退缩半步。妇女们坚守阵地；她们感到真理在自己一边，她们的坚定将把人类从压迫着它的奴役中解救出来，她们不可能不胜。对于某些男人怒气冲冲的咒骂，她们回答说：「不；我们再也不跟傻瓜打交道了。」倘若这种局面再继续下去，她们已下定决心恪守誓言，或者干脆移居美洲——几个世纪以前，那里的军事制度就已经消失。
-
-===Original===
-The most eloquent appeals for disarmament were made at every session to the committee of administrators of the state, formerly called deputies or senators. Finally, after a lapse of five years, face to face with this wall of feminine opposition, which, day by day, grew stronger and more impregnable, the deputies of every country, as if animated by a common motive, eloquently advocated the cause of women, and that very week disarmament was voted in Germany, France, Italy, Austria and Spain.
-
-It was springtime. There was no disorder. Innumerable marriages followed. Russia and England had held aloof from the movement, the suffrage of women in these countries not having been unanimous. But as all the states of Europe were formed into a republic the ensuing year, uniting in a single confederated state, on the invitation of the government of the United States of Europe, these two great nations also decreed a gradual disarmament. Long before this time, India had been lost to England, and the latter had become a republic. As for Russia, the monarchical form of government still existed. It was then the middle of the twenty-fourth century, and from that epoch the narrow sentiment of patriotism was replaced by the general one of humanity.
-
-===Chinese===
-每一次会议上，都有人向国家行政委员会——即从前所谓的众议员或参议员——发出最雄辩的裁军呼吁。终于，五年之后，面对这堵日益坚固、无法攻破的女性反对之墙，各国的议员们仿佛被同一种动机所驱使，转而慷慨陈词支持妇女的事业；就在那一周，德意志、法兰西、意大利、奥地利和西班牙都表决通过了裁军。
-
-正值春天。没有发生任何乱子。随后是无数桩婚事。俄罗斯和英格兰原本置身于这场运动之外，因为这两个国家的妇女表决并不一致。但一年之后，欧洲所有国家联合组成单一的联邦制共和国；应欧罗巴合众国政府之邀，这两个大国也颁布了逐步裁军的法令。早在许久之前，印度已脱离英格兰，后者也已变为共和国。至于俄罗斯，那时君主政体依然存在。此时正是二十四世纪中叶；从那个时代起，狭隘的爱国主义情感便被全人类的普遍情感所取代。
-
-===Original===
-Delivered from the ball and chain of military slavery, Europe had immediately gotten rid of the bureaucracy which had also exhausted nations, condemned to perish, as it were, by plethora. But for this a radical revolution was necessary. From that time on, Europe had advanced as by magic in a marvellous progress—social, scientific, artistic and industrial. Taxation, diminished by nine-tenths, served only for the maintenance of internal order, the security of life and property, the support of schools, and the encouragement of new researches. But individual initiative was far more effective than the old-time official centralization which for so many years had stifled individual effort, and bureaucracy was dead and buried.
-
-At last one breathed freely, one lived. In order to pay 700,000 millions every century to citizens withdrawn from all productive work, and to maintain the bureaucracy, governments had been obliged to increase taxation to a fearful degree. The result was that everything was taxed; the air one breathes, the water one drinks, the light and heat of the sun, bread, wine and every article of food, clothing, houses, the streets of cities, the country roads, animals, horses, oxen, dogs, cats, hens, rabbits, birds in cages, plants, flowers, musical instruments, pianos, organs, violins, zithers, flutes, trumpets, trades and professions, the married and the unmarried, children, furniture—everything, absolutely everything; and this taxation had grown until it equalled the net product of all human labor, with the single exception of the “daily bread.” Then, all work had ceased. It seemed thenceforth impossible to live. It was this state of affairs which led to the great social revolution of the international socialists, of which mention was made at the beginning of this book, and to others which followed it. But these upheavals had not definitely liberated Europe from the barbarism of bygone days, and it was to the young women’s league that humanity owes its deliverance.
-
-===Chinese===
-摆脱了军事奴役的镣铐之后，欧洲立即除掉了同样使各国疲惫不堪的官僚制度——那可以说是一种注定要因冗赘过度而灭亡的制度。但为此必须来一场彻底的革命。从那时起，欧洲如施了魔法一般突飞猛进，在社会、科学、艺术与工业上都有奇迹般的进步。赋税削减了十分之九，只用于维持国内秩序、保障生命财产、兴办学校以及鼓励新的研究。而个人的主动性远比那多年来窒息个人努力的旧时官方集权有效得多，官僚制已寿终正寝、入土为安。
-
-人们终于能自由呼吸、畅快生活了。为了每百年向那些脱离一切生产劳动的公民支付七千亿的巨款，并供养官僚机构，各国政府曾被迫把赋税提高到可怕的程度。结果是样样东西都要纳税：人呼吸的空气、喝的水、太阳的光与热、面包、酒和每一样食品、衣着、房屋、城市的街道、乡间的道路、牲畜——马、牛、狗、猫、母鸡、兔子、笼中的鸟——植物、花卉、乐器——钢琴、风琴、小提琴、齐特琴、长笛、小号——各行各业、已婚者与未婚者、儿童、家具——一切，绝对的一切；这种赋税不断增长，直到等于人类劳动的全部净产值，唯一的例外是「每日的口粮」。于是，一切劳动都停止了。此后人似乎再也无法活下去。正是这种局面导致了本书开篇提到过的国际社会主义者的伟大社会革命，以及随之而来的多次革命。但这些动荡并没有使欧洲彻底摆脱往昔的野蛮；人类的得救，终究要归功于少女们的同盟。
-
-===Original===
-The unification of nations, of ideas, of languages, had brought about also that of weights and measures. No nation had resisted the universal adoption of the metric system, based upon the dimensions of the planet itself. A single kind of money was in circulation. One initial meridian ruled in geography. This meridian passed through the observatory of Greenwich, and at its antipode the day changed its name at noon.
-
-Nations which we call modern had vanished like those of the past. France had disappeared in the twenty-eighth century, after an existence of about two thousand years. Germany disappeared in the thirty-second; Italy in the twenty-ninth; England had spread over the surface of the ocean.
-
-===Chinese===
-国家、思想、语言的统一，也带来了度量衡的统一。没有一个国家抵制以地球本身的尺寸为基础的米制的普遍采用。流通中只有一种货币。地理上由唯一的一条本初子午线一统天下。这条子午线穿过格林尼治（Greenwich）天文台；在它的对跖点上，日子在正午更换名称。
-
-我们称之为现代的那些国家，已像往古的国家一样烟消云散。法兰西消失于二十八世纪，存在了约两千年。德意志消失于三十二世纪；意大利消失于二十九世纪；英格兰则已扩散到大洋的表面之上。
-
-===Original===
-Meteorology had attained the precision of astronomy, and about the thirtieth century the weather could be predicted without error.
-
-The forests, sacrificed to agriculture and the manufacture of paper, had entirely disappeared.
-
-The legal rate of interest had fallen to one-half of one percent.
-
-Electricity had taken the place of steam. Railroads and pneumatic tubes were still in use, but only for the transportation of freight. Voyages were made preferably by dirigible balloons, aeroplanes and airships, especially in the daytime.
-
-===Chinese===
-气象学已达到天文学般的精确，大约到三十世纪，天气预报已能毫厘不爽。
-
-森林早已为农业和造纸业作出牺牲，消失殆尽。
-
-法定利率已降到百分之零点五。
-
-电取代了蒸汽。铁路与气动管道仍在使用，但只用于货运。人们出行更愿意乘坐可操纵气球、飞机和飞艇，尤以白昼为多。
-
-===Original===
-This very fact of aerial navigation would have done away with frontiers if the progress of reason had not already abolished them. Constant intercourse between all parts of the globe had brought about internationalism, and the absolutely free exchange of goods and ideas. Customhouses had been suppressed.
-
-The telephonoscope disseminated immediately the most important and interesting news. A comedy played at Chicago or Paris could be heard and seen in every city of the world.
-
-Astronomy had attained its end: the knowledge of the life of other worlds and the establishment of communication with them. All philosophy, all religion, was founded upon the progress of astronomy.
-
-Marvellous instruments in optics and physics had been invented. A new substance took the place of glass, and had yielded the most unexpected results to science. New natural forces had been conquered.
-
-===Chinese===
-即使理性的进步尚未废除国界，航空这一事实本身也早晚会把国界抹去。全球各地持续不断的交往带来了国际主义，带来了商品与思想的绝对自由交流。海关已被撤销。
-
-可视电话（telephonoscope）当即传播最重要、最有趣的新闻。在芝加哥或巴黎上演的一出喜剧，可以在世界每一座城市里听到、看到。
-
-天文学达到了它的目的：认识其他世界的生命，并与之建立通信。一切哲学、一切宗教，都建立在天文学的进步之上。
-
-光学与物理学领域发明了奇妙的仪器。一种新物质取代了玻璃，为科学带来了最出乎意料的成果。新的自然力已被征服。
-
-===Original===
-Social progress had been no less great than that of science. Machines driven by electricity had gradually taken the place of manual labor. At the same time the production of food had become entirely revolutionized. Chemical synthesis had succeeded in producing sugar, albumen, the amides and fats, from the air, water and vegetables, and, by skillfully varying the proportions, in forming the most advantageous combinations of carbon, hydrogen, oxygen and nitrogen, so that sumptuous repasts no longer consisted of the smoking remains of slaughtered animals—beef, veal, lamb, pork, chicken, fish and birds—but were served amid the harmonies of music in rooms adorned with plants ever green and flowers ever in bloom, in an atmosphere laden with perfumes. Freed from the vulgar necessity of masticating meats, the mouth absorbed the principles necessary for the repair of organic tissues in exquisite drinks, fruits, cakes and pills.
-
-===Chinese===
-社会的进步丝毫不逊于科学。电力驱动的机器逐渐取代了手工劳动。与此同时，食物的生产发生了彻底的革命。化学合成成功地从空气、水和植物中制造出糖、白蛋白、酰胺和脂肪，并通过巧妙地变换比例，组合出碳、氢、氧、氮最有利的搭配；于是盛馔不再由被宰杀动物的烟熏火燎的残骸构成——牛肉、小牛肉、羊肉、猪肉、鸡肉、鱼肉、禽肉——而是在音乐的和声中，在四季常青的草木与常开不败的鲜花装点的厅堂里，在弥漫香气的氛围中奉上。嘴巴摆脱了咀嚼肉食的粗俗必要，从精美的饮料、水果、糕点和药丸中摄取修补机体组织所需的养分。
-
-===Original===
-About the thirtieth century, especially, the nervous system began to grow more delicate, and developed in unexpected ways. Woman was still somewhat more narrow-minded than man, and her mental operations differed from his as before (her exquisite sensibility responding to sentimental considerations before reason could act in the lower cells), and her head had remained smaller, her forehead narrower; but the former was so elegantly placed upon a neck of such supple grace, and rose so nobly from the shoulders and the bust, that it compelled more than ever the admiration of man, not only as a whole, but also by the penetrating sweetness and beauty of the mouth and the light curls of its luxuriant hair. Although comparatively smaller than that of man, the head of woman had nevertheless increased in size with the exercise of the intellectual faculties; but the cerebral circonvolutions had experienced the most change, having become more numerous and more pronounced in both sexes. In short, the head had grown, the body had diminished in size. Giants were no longer to be seen.
-
-===Chinese===
-大约自三十世纪起，神经系统开始变得更精细，并以前所未料的方式发展。女子仍比男子心胸略窄，其心智活动一如既往有别于男子（她那细腻的感性总在理性于下层细胞里发挥作用之前，便先对情感的考量作出回应），她的头颅仍然较小，额头仍然较窄；但这颗头颅那样雅致地安放在柔美灵活的颈项之上，又那样高贵地从肩头与胸脯挺起，比以往任何时候都更令男子倾倒——不仅因其整体，更因那唇间透出的动人甜美与秀美、那丰茂发间轻卷的波纹。女子的头颅虽比男子的略小，却随着智力官能的运用而有所增大；但变化最大的是大脑的沟回，在两性中都变得更繁多、更显著。总之，头长大了，身体变小了。再也见不到巨人了。
-
-===Original===
-Four permanent causes had modified insensibly the human form; the development of the intellectual faculties and of the brain, the decrease in manual labor and bodily exercise, the transformation of food, and the marriage system. The first had increased the size of the cranium as compared with the rest of the body; the second had decreased the strength of the limbs; the third had diminished the size of the abdomen and made the teeth finer and smaller; the tendency of the fourth had been rather to perpetuate the classic forms of human beauty: masculine beauty, the nobility of an uplifted countenance, and the graceful outlines of womanhood. About the two hundredth century of our era, a single race existed, rather small in stature, light colored, in which anthropologists might, perhaps, have discovered some form of Anglo-Saxon and Chinese descent.
-
-Humanity had tended towards unity, one race, one language, one general government, one religion. There were no more state religions; only the voice of an enlightened conscience, and in this unity former anthropological differences had disappeared.
-
-===Chinese===
-四种恒久的原因在不知不觉中改变了人类的形体：智力官能与大脑的发展，手工劳动与身体锻炼的减少，食物的变革，以及婚姻制度。第一种原因使颅骨相对于身体其余部分增大；第二种使四肢的力量减弱；第三种使腹部缩小、牙齿变得更细更小；第四种的趋向则更在于使人类之美的古典形态永存：男性之美——昂扬面容的高贵，以及女性身段的优雅线条。大约在我们纪元的二百世纪，世上只存在一个种族，身材偏矮，肤色浅淡，人类学家或许能从中辨认出某种盎格鲁-撒克逊与中国人血统的形迹。
-
-人类趋向于大一统：一个种族，一种语言，一个统一的政府，一种宗教。国教不复存在，只剩开明良心的声音；在这种大一统中，昔日人类学上的差异已烟消云散。
-
-===Original===
-In former ages poets had prophesied that in the marvellous progress of things man would finally acquire wings, and fly through the air by his muscular force alone; but they had not studied the origin of anthropomorphic structure and had forgotten that for a man to have at the same time arms and wings, he must belong to a zoölogical order of sextupeds which does not exist on our planet; for man belongs to the quadrupeds, a type which has been gradually modified. But though he had not acquired new natural organs, he had acquired artificial ones, to say nothing of his physical transformation. He had conquered the region of the air and could soar in the sky by light apparatus, whose motor power was electricity, and the atmosphere had become his domain as it had been that of the birds. It is very probable that if in the course of ages a winged race could have acquired, by the development of its faculties of observation, a brain analogous to that of even the most primitive man, it would have soon dominated the human species and replaced it by a new one—a winged race of the same zoölogical type as the quadrupeds and bipeds. But the force of gravity is an obstacle to any such organic development of the winged species, and humanity, grown more perfect, had remained master of the world.
-
-At the same time, in the lapse of ages, the animal population of the globe had completely changed. The wild species, lions, tigers, hyenas, panthers, elephants, giraffes, kangaroos, as also whales and seals, had become extinct.
-
-===Chinese===
-从前的诗人曾预言，随着事物的奇迹般进步，人终将长出翅膀，仅凭肌肉的力量翱翔于空中；但他们没有研究过人类形态结构的起源，忘记了人若想同时拥有手臂与翅膀，就必须属于一种我们星球上并不存在的六足动物目；因为人属于四足类——那是一种逐渐演变而来的类型。不过，人虽未获得新的天然器官，却获得了人工器官，更不必说其身体的其他变化了。他征服了天空的疆域，能凭借以电力为动力的轻巧器械腾空翱翔；大气层成了他的领地，一如它曾是鸟儿的领地。极有可能的是：倘若在悠悠岁月中，某个有翼种族能凭其观察能力的发展，获得哪怕与最原始的人相近的大脑，它便会迅速统治人类物种，并以一个新的种族取而代之——一个与四足类和两足类同属一动物类型的有翼种族。但重力阻碍着有翼物种任何此类机体的发展，而日益完善的人类，始终是世界的主宰。
-
-与此同时，在漫漫岁月中，地球上的动物种群已彻底改变。野生动物物种——狮、虎、鬣狗、豹、象、长颈鹿、袋鼠，还有鲸和海豹——都已灭绝。
-
-### II / II
-
-===Original===
-About the one hundredth century of the Christian era all resemblance between the human race and monkeys had disappeared.
-
-The nervous sensibility of man had become intensified to a marvellous degree. The sense of sight, of hearing, of smell, of touch, and of taste, had gradually acquired a delicacy far exceeding that of their earlier and grosser manifestations. Through the study of the electrical properties of living organisms, a seventh sense, the electric sense, was created outright, so to speak; and everyone possessed the power of attracting and repelling both living and inert matter, to a degree depending upon the temperament of the individual. But by far the most important of all the senses, the one which played the greatest role in men’s relation to each other, was the eighth, the psychic sense, by which communication at a distance became possible.
-
-===Chinese===
-大约到基督教纪元的一百世纪，人猿之间的一切相似之处都已消失。
-
-人的神经感受力已强化到惊人的程度。视觉、听觉、嗅觉、触觉和味觉逐渐获得了一种远超其早先粗糙表现的精细。通过对生物体电特性的研究，第七感——电感，可以说被径直创造了出来；每个人都拥有吸引与排斥生命物质和惰性物质的能力，程度因个人气质而异。但在所有感官中最重要的、在人与人的关系中作用最大的，是第八感——心灵感（psychic sense），凭借它，远距离通信成为可能。
-
-===Original===
-A glimpse has been had of two other senses also, but their development had been arrested from the very outset. The first had to do with the visibility of the ultra violet rays, so sensitive to chemical tests, but wholly invisible to the human eye. Experiments made in this direction has resulted in the acquisition of no new power, and had considerably impaired those previously enjoyed. The second was the sense of orientation; but every effort made to develop it had proved a failure, notwithstanding the attempt to make use of the results of researches in terrestrial magnetism.
-
-For some time past, the offspring of the once titled and aristocratic classes of society had formed a sickly and feeble race, and the governing body was recruited from among the more virile members of the lower class, who, however, were in their turn soon enervated by a worldly life. Subsequently, marriages were regulated on established principles of selection and heredity.
-
-===Chinese===
-另外两种感官也曾初露端倪，但其发展从一开始就停滞了。第一种与紫外线的可见性有关——紫外线对化学试验极为敏感，却完全不能为人眼所见。朝这个方向进行的实验没有获得任何新的能力，反而大大损害了原先享有的能力。第二种是方向感；尽管人们曾试图利用地磁研究的成果，一切发展它的努力都以失败告终。
-
-一段时间以来，昔日有爵位的贵族阶层的后裔已形成一个病弱衰颓的种族，统治机构的人员便从下层阶级中较有活力的成员里选拔；然而这些人不久又被世俗生活消磨得委靡不振。后来，婚姻便依照既定的选择与遗传原则加以规范。
-
-===Original===
-The development of man’s intellectual faculties, and the cultivation of psychical science, had wrought great changes in humanity. Latent faculties of the soul had been discovered, faculties which had remained dormant for perhaps a million years, during the earlier reign of the grosser instincts, and, in proportion as food based upon chemical principles was substituted for the coarse nourishment which had prevailed for so long a time, these faculties came to light and underwent a brilliant development. As a mental operation, thought became a different thing from what it now is. Mind acted readily upon mind at a distance, by virtue of a transcendental magnetism, of which even children knew how to avail themselves.
-
-===Chinese===
-人类智力官能的发展与心灵科学的修习，给人类带来了巨大变化。灵魂中潜在的能力被发现——这些能力在粗鄙本能当道的早先时代，也许已经沉睡了一百万年——随着以化学原理为基础的食物取代了长期盛行的粗劣食粮，这些能力显露出来，并获得了辉煌的发展。作为一种心智活动，思维已变得与今天截然不同。心灵凭借一种超验的磁力隔着距离直接作用于心灵，连孩童都知道如何运用它。
-
-===Original===
-The first interastral communication was with the planet Mars, and the second with Venus, the latter being maintained to the end of the world; the former was interrupted by the death of the inhabitants of Mars; whereas intercourse with Jupiter was only just beginning as the human race neared its own end. A rigid application of the principles of selection in the formation of marriages had resulted in a really new race, resembling ours in organic form, but possessing wholly different intellectual powers. For the once barbarous and often blind methods of medicine, and even of surgery, had been substituted by those derived from a knowledge of hypnotic, magnetic and psychic forces, and telepathy had become a great and fruitful science.
-
-===Chinese===
-第一次星际通信是同火星（Mars）进行的，第二次是同金星（Venus）；后者一直维持到世界末日，前者则因火星居民的死亡而中断；而与木星（Jupiter）的交往，在人类临近自身终点时才刚刚开始。在婚姻的缔结中严格运用选择原则，造就了一个真正崭新的种族：有机形态与我们相似，智能却截然不同。从催眠力、磁力和心灵力的知识中衍生的新疗法，取代了昔日野蛮而常常盲目的药物乃至外科手段；心灵感应已成为一门宏大而富于成果的科学。
-
-===Original===
-Simultaneously with man the planet also had been transformed. Industry had produced mighty but ephemeral results. In the twenty-fifth century, whose events we have just described, Paris had been for a long time a seaport, and electric ships from the Atlantic, and from the Pacific by the Isthmus of Panama, arrived at the quays of the abbey of Saint Denis, beyond which the great capital extended far to the north. The passage from the abbey of Saint Denis to the port of London was made in a few hours, and many travellers availed themselves of this route, in preference to the regular air route, the tunnel, and the viaduct over the channel. Outside of Paris the same activity reigned; for, in the twenty-fifth century also, the canal uniting the Mediterranean with the Atlantic had been completed, and the long detour by way of the Straits of Gibraltar had been abandoned; and on the other hand a metallic tube, for carriages driven by compressed air, united the Iberian republic, formerly Spain and Portugal, with western Algeria, formerly Morocco. Paris and Chicago then had nine million inhabitants, London, ten; New York, twelve. Paris, continuing its growth toward the west from century to century, now extended from the confluence of the Marne beyond St. Germain. All great cities had grown at the expense of the country. Agricultural products were manufactured by electricity; hydrogen was extracted from seawater; the energy of waterfalls and tides were utilized for lighting purposes at a distance; the solar rays, stored in summer, were distributed in winter, and the seasons had almost disappeared, especially since the introduction of heat wells, which brought to the surface of the soil the seemingly inexhaustible heat of the Earth’s interior.
-
-===Chinese===
-与人同步，行星本身也已改观。工业创造出强大却昙花一现的成果。在我们方才记述过其事的二十五世纪，巴黎早已是一座海港，来自大西洋的电动船，以及取道巴拿马地峡来自太平洋的电动船，驶抵圣但尼修道院（abbey of Saint Denis）的码头，大都会的城区在修道院之外向北远远延伸。从圣但尼修道院到伦敦港的水路只需几个钟头，许多旅行者宁愿取道这条路线，而不走正规的空中航线、海底隧道和海峡高架桥。巴黎之外同样一派繁忙：同样在二十五世纪，沟通地中海与大西洋的运河已经完工，取道直布罗陀海峡的漫长绕行已被废弃；另一方面，一条供压缩空气驱动车辆行驶的金属管道，把伊比利亚共和国——昔日的西班牙和葡萄牙——与西阿尔及利亚（昔日的摩洛哥）连接起来。彼时巴黎与芝加哥各有九百万人口，伦敦一千万，纽约一千二百万。巴黎一个世纪又一个世纪地持续向西扩展，此时已从马恩河汇流处延伸到圣日耳曼之外。所有大城市都是靠吞噬乡村而膨胀的。农产品用电制造；氢从海水中提取；瀑布与潮汐的能量被用来远程照明；夏季储存的太阳光线在冬季分发，季节几乎消失了，尤其是在引入热井之后——热井把地球内部那似乎永不枯竭的热量引到了地表。
-
-===Original===
-But what is the twenty-fifth century in comparison with the thirtieth, the fortieth, the hundredth!
-
-Everyone knows the legend of the Arab of Kazwani, as related by a traveller of the thirteenth century, who at that time, moreover, had no idea of the duration of the epochs of nature. “Passing one day,” he said, “by a very ancient and very populous city, I asked one of its inhabitants how long a time it had been founded. ‘Truly,’ he replied, ‘it is a powerful city, but we do not know how long it has existed, and our ancestors are as ignorant upon this subject as we.’
-
-===Chinese===
-可是，二十五世纪比起三十世纪、四十世纪、一百世纪来，又算得了什么！
-
-人人知道卡兹瓦尼（Kazwani）的阿拉伯人的传说，那是一位十三世纪旅行家讲述的——况且那位旅行家当时对自然纪元的长短还毫无概念。「一天，」他说，「我路过一座非常古老、人烟稠密的城市，问其中一位居民，这座城市建立多久了。『实在说，』他答道，『这是一座强大的城市，但我们不知道它存在了多久，我们的祖先在这个问题上和我们一样一无所知。』
-
-===Original===
-“Five centuries later I passed by the same spot, and could perceive no trace of the city. I asked a peasant who was gathering herbs on its former site, how long it had been destroyed. ‘Of a truth,’ he replied, ‘that is a strange question. This field has always been what it now is.’ ‘But was there not formerly a splendid city here?’ I asked. ‘Never,’ he answered, ‘at least so far as we can judge from what we have seen, and our fathers have never told us of any such thing.’
-
-“On my return five hundred years later to the same place I found it occupied by the sea; on the shore stood a group of fishermen, of whom I asked at what period the land had been covered by the ocean. ‘Is that question worthy of a man like you?’ they replied; ‘this spot has always been such as you see it today.’
-
-“At the end of five hundred years I returned again, and the sea had disappeared. I inquired of a solitary man whom I encountered, when this change had taken place; and he gave me the same reply.
-
-===Chinese===
-「五个世纪之后，我又经过同一个地方，却看不出城市的任何痕迹。我问一个正在旧址上采药的农民，城市被毁多久了。『说真的，』他答道，『这问题真奇怪。这块地一向就是现在这个样子。』『可这里从前不是有一座繁华的城市吗？』我问。『从来没有，』他回答，『至少就我们所见来判断是这样，我们的父辈也从未对我们讲起过这样的事。』
-
-「五百年后我重访故地，发现那里已被大海占据；岸边站着一群渔夫，我问他们陆地是什么时候被海洋淹没的。『这样的问题也配你这样的人来问吗？』他们答道，『这个地方向来就是你今天看到的这副模样。』
-
-「五百年期满之后我又回来，大海已经消失。我向遇到的一个孤独的人打听，这场变化是何时发生的；他给了我同样的回答。
-
-===Original===
-“Finally, after an equal lapse of time, I returned once more, to find a flourishing city, more populous and richer in monuments than that which I had at first visited; and when I sought information as to its origin, its inhabitants replied: ‘The date of its foundation is lost in antiquity. We do not know how long it has existed, and our fathers knew no more of this than we do.’ ”
-
-How this fable illustrates the brevity of human memory and the narrowness of our horizons in time as well as in space! We think that the Earth has always been what it now is; we conceive with difficulty of the secular changes through which it has passed; the vastness of these periods overwhelms us, as in astronomy we are overwhelmed by the vast distances of space.
-
-===Chinese===
-「最后，又过了同样长的时间，我再次归来，发现那里是一座繁荣的城市，比我最初见过的那座人口更多、古迹更富丽；当我打听它的起源时，居民们回答说：『它奠基的日期已湮没于远古。我们不知道它存在了多久，我们的父辈对此也所知不多于我们。』」
-
-这则寓言何其生动地说明了人类记忆之短促、我们时空视野之狭隘！我们以为地球一向就是现在这副模样；我们难以设想它所经历的漫长变迁；这些时期的浩瀚令我们无所适从，正如在天文学中，空间的遥远令我们无所适从一样。
-
-===Original===
-The time had come when Paris had ceased to be the capital of the world.
-
-After the fusion of the United States of Europe into a single confederation, the Russian republic from St. Petersburg to Constantinople had formed a sort of barrier against the invasion of the Chinese, who had already established populous cities on the shores of the Caspian sea. The nations of the past having disappeared before the march of progress, and the nationalities of France, England, Germany, Italy and Spain having for the same reason passed away, communication between the east and west, between Europe and America, had become more and more easy; and the sea being no longer an obstacle to the march of humanity, free now as the Sun, the new territory of the vast continent of America had been preferred by industrial enterprise to the exhausted lands of western Europe, and already in the twenty-fifth century the center of civilization was located on the shores of Lake Michigan in a new Athens of nine million inhabitants, rivalling Paris. Thereafter the elegant French capital had followed the example of its predecessors, Rome, Athens, Memphis, Thebes, Nineveh and Babylon. The wealth, the resources of every kind, the great attractions, were elsewhere.
-
-===Chinese===
-巴黎不再是世界首都的时代到来了。
-
-欧罗巴合众国融合为单一联邦之后，从圣彼得堡到君士坦丁堡的俄罗斯共和国曾构成一道抵御中国人入侵的屏障——那时中国人已在里海沿岸建立了人烟稠密的城市。往昔的国家已在进步的进程中消逝，法兰西、英格兰、德意志、意大利和西班牙这些民族也因同样的原因不复存在；东西方之间、欧美之间的交通变得越来越便捷；大海既不再成为人类前进的障碍，人类如今像太阳一样自由，美洲大陆这片广袤的新领土便比西欧那些耗竭的土地更受工业企业的青睐；早在二十五世纪，文明的中心就已坐落在密歇根湖畔一座九百万人口的新雅典，与巴黎分庭抗礼。此后，这座优雅的法兰西都城便步了其前辈罗马、雅典、孟菲斯、底比斯、尼尼微和巴比伦的后尘。财富、各色资源、巨大的吸引力，都移往别处了。
-
-===Original===
-In Spain, Italy and France, gradually abandoned by their inhabitants, solitude spread slowly over the ruins of former cities. Lisbon had disappeared, destroyed by the sea; Madrid, Rome, Naples and Florence were in ruins. A little later, Paris, Lyons and Marseilles were overtaken by the same fate.
-
-Human types and languages had undergone such transformations that it would have been impossible for an ethnologist or a linguist to discover anything belonging to the past. For a long time neither Spanish, Portuguese, Italian, French, English nor German had been spoken. Europe had migrated beyond the Atlantic, and Asia had invaded Europe. The Chinese to the number of a thousand million had spread over western Europe. Mingling with the Anglo-Saxon race, they formed in some measure a new one. Their principal capital stretched like an endless street along each side of the canal from Bordeaux to Toulouse and Narbonne.
-
-===Chinese===
-在西班牙、意大利和法兰西，居民渐渐迁离，荒寂缓缓漫过昔日城市的废墟。里斯本已消失，被大海吞毁；马德里、罗马、那不勒斯和佛罗伦萨沦为废墟。不久之后，巴黎、里昂和马赛也遭遇了同样的命运。
-
-人的类型和语言经历了如此巨变，以致民族学家或语言学家再也找不到任何属于过去的东西。西班牙语、葡萄牙语、意大利语、法语、英语、德语，早已无人再说。欧洲迁移到了大西洋之外，亚洲则侵入了欧洲。为数十亿的中国人散布到西欧各地，与盎格鲁-撒克逊种族混合，在某种程度上形成了一个新种族。他们的主要都城沿着从波尔多经图卢兹到纳博讷的运河两岸延伸，宛如一条没有尽头的长街。
-
-===Original===
-The causes which led to the foundation of Lutetia on an island in the Seine, which had raised this city of the Parisians to the zenith of its power in the twenty-fifth century, were no longer operative, and Paris had disappeared simultaneously with the causes to which it owed its origin and splendor. Commerce had taken possession of the Mediterranean and the great oceanic highways, and the Iberian canal had become the emporium of the world.
-
-The littoral of the south and west of ancient France had been protected by dikes against the invasion of the sea, but, owing to the increase of population in the south and southwest, the north and northwest had been neglected, and the slow and continual subsidence of this region, observed ever since the time of Caesar, had reduced its level below that of the sea; and as the channel was ever widening, and the cliffs between Cape Helder and Havre were being worn away by the action of the sea, the Dutch dikes had been abandoned to the ocean, which had invaded the Netherlands, Belgium, and northern France, Amsterdam, Utrecht, Rotterdam, Antwerp, Versailles, Lille, Amiens and Rouen had sunk below the water, and ships floated above their sea-covered ruins.
-
-===Chinese===
-使卢泰西亚（Lutetia）奠基于塞纳河中一座岛上的种种原因，使这座巴黎人的城市在二十五世纪登上权力顶峰的种种原因，都已不再起作用；巴黎随着成就其起源与辉煌的原因一同消失了。商业占据了地中海和各大洋的通道，伊比利亚运河成了世界的贸易中枢。
-
-古法兰西南部和西部的沿海地带曾有海堤护卫，抵御海水的侵袭；但由于人口向南、向西南聚集，北部和西北部遭到了忽视；这一地区自恺撒时代以来就被观测到的缓慢而持续的下沉，已使其地面降到海平面以下；加之海峡不断展宽，黑尔德角与勒阿弗尔之间的峭壁不断被海浪蚀去，荷兰人的海堤已被拱手让给海洋；大海侵入了荷兰、比利时和法兰西北部，阿姆斯特丹、乌得勒支、鹿特丹、安特卫普、凡尔赛、里尔、亚眠和鲁昂都沉入了水下，船只在没顶的废墟之上来往行驶。
-
-===Original===
-Paris itself, finally abandoned in the sixtieth century, when the sea had surrounded it as it now does Havre, was, in the eighty-fifth century, covered with water to the height of the towers of Notre Dame, and all that memorable plain, where were wrought out, during so many years, the most brilliant of the world’s civilizations, was swept by angry waves.4
-
-===Chinese===
-巴黎本身，最终在六十世纪被人遗弃，那时大海已把它团团围住，如同今天围住勒阿弗尔一般；到八十五世纪，水已涨到巴黎圣母院塔楼的高度；那片令人追怀的平原——世间最灿烂的文明曾在此经营多年——任由怒涛扫荡。4
-
-===Original===
-As in the case of languages, ideas, customs and laws, so, also, the manner of reckoning time had changed. It was still reckoned by years and centuries, but the Christian era had been discarded, as also the holy days of the calendar and the eras of the Mussulman, Jewish, Chinese and African chronologies. There was now a single calendar for the entire race, composed of twelve months, divided into four equal trimesters of three months of thirty-one, thirty, and thirty days, each trimester containing exactly thirteen weeks. New Year’s Day was a fête day, and was not reckoned in with the year; every *bisextile* year there were two. The week had been retained. Every year commenced on the same day—Monday; and the same dates always corresponded to the same days of the week. The year began with the vernal equinox all over the world. The era, a purely astronomical division of time, began with the coincidence of the December solstice with perihelion, and was renewed every 25,765 years. This rational method had succeeded the fantastic divisions of time formerly in use.
-
-===Chinese===
-正如语言、思想、风俗和法律一样，计算时间的方式也改变了。时间仍以年和世纪计，但基督教纪元已被弃用，历法中的宗教节日以及穆斯林、犹太、中国和非洲的各种纪年也一并废止。如今全人类只有一部历法，由十二个月组成，分为四个各含三个月的相等季度，三个月分别为三十一天、三十天、三十天，每季恰好十三个星期。元旦是一个节日，不计入年内；每逢闰年（*bisextile*）便有两个这样的节日。星期被保留下来。每年都从同一天开始——星期一；相同的日期总是对应星期中相同的日子。全世界的一年都从春分开始。纪元是纯粹天文学的时间划分，以十二月冬至与近日点重合为起点，每25,765年更新一次。这种理性的方法取代了从前使用的种种荒诞的时间划分。
-
-===Original===
-The geographical features of France, of Europe and of the entire world had become modified, from century to century. Seas had replaced continents, and new deposits at the bottom of the ocean covered the vanished ages, forming new geological strata. Elsewhere, continents had taken the place of seas. At the mouth of the Rhone, for example, where the dry land had already encroached upon the sea from Arles to the littoral, the continent gained to the south; in Italy, the deposits of the Po had continued to gain upon the Adriatic, as those of the Nile, the Tiber, and other rivers of later origin, had gained upon the Mediterranean; and in other places the dunes had increased, by various amounts, the domain of the dry land. The contours of seas and continents had so changed that it would have been absolutely impossible to make out the ancient geographical maps of history.
-
-The historian of nature does not deal with periods of five centuries, like the Arab of the thirteenth century mentioned in the legend related a moment ago. Ten times this period would scarcely suffice to modify, sensibly, the configuration of the land, for five thousand years are but a ripple on the ocean of time. It is by tens of thousands of years that one must reckon if one would see continents sink below the level of seas, and new territories emerging into the sunlight, as the result of the secular changes in the level of the Earth’s crust, whose thickness and density varies from place to place, and whose weight, resting upon the still plastic and mobile interior, causes vast areas to oscillate. A slight disturbance of the equilibrium, an insignificant dip of the scales, a change of less than a hundred meters, often, in the length of the Earth’s diameter of twelve thousand kilometers, is sufficient to transform the surface of the world.
-
-===Chinese===
-法兰西、欧洲乃至整个世界的地理面貌，一个世纪又一个世纪地发生着改变。海洋取代了大陆，洋底新的沉积物覆盖了消逝的时代，形成新的地质地层。在别处，大陆又取代了海洋。例如在罗讷河口，旱地从阿尔勒到海滨早已向大海进逼，大陆在南面扩展；在意大利，波河的冲积物不断向亚得里亚海推进，正如尼罗河、台伯河以及其他较晚形成的河流的冲积物向地中海推进一样；在另外一些地方，沙丘又不同程度地扩大了陆地的疆域。海洋与大陆的轮廓变化如此之大，要辨认历史上的古地图已绝对不可能了。
-
-自然的历史学家不以五个世纪的时期来考量，不像方才传说中提到的那位十三世纪的阿拉伯人。十倍于此的时期也几乎不足以使陆地的形貌发生可察觉的改变，因为五千年不过是时间海洋上的一圈涟漪。要想看到大陆沉入海平面之下、新的疆域沐浴着阳光升起——那正是地壳水准长期缓慢变动的结果——必须以数万年为单位来计算；地壳的厚度与密度处处不同，它的重量压在仍然具有可塑性、仍在流动的内层之上，使广大的区域起伏振荡。均衡的轻微扰动、天平毫不显眼的倾斜、在地球一万两千公里直径上不到一百米的变化，就足以改变世界的面貌。
-
-===Original===
-And if we examine the ensemble of the history of the Earth, by periods of one hundred thousand years, for example, we see, that in ten of these great epochs, that is, in a million years, the surface of the globe has been many times transformed.
-
-===Chinese===
-而如果我们以十万年为一个时期来考察地球历史的全貌，就会看到，在十个这样的大纪元里，也就是在一百万年里，地球的表面已经多次改换面目。
-
-===Original===
-If we advance into the future a period of one or two million years, we witness a vast flux and reflux of life and things. How many times in this period of ten or twenty thousand centuries, how many times have the waves of the sea covered the former dwelling-places of man! How many times the Earth has emerged anew, fresh and regenerated, from the abysses of the ocean! In primitive times, when the still warm and liquid planet was covered only by a thin shell, cooling on the surface of the burning ocean within, these changes took place brusquely, by sudden breaking down of natural barriers, earthquakes, volcanic eruptions, and the uprising of mountain ranges. Later, as this superficial crust grew thicker and became consolidated, these transformations were more gradual; the slow contraction of the Earth had led to the formation of hollow spaces within the solid envelope, to the falling in of portions of this envelope upon the liquid nucleus, and finally to oscillating movements which had changed the profile of the continents. Later still, insensible modifications had been produced by external agents; on the one hand the rivers, constantly carrying to their mouths the debris of the mountains, had filled up the depths of the sea and slowly increased the area of the dry land, making in time inland cities of ancient seaports; and on the other hand, the action of the waves and of storms, constantly eating away the shores, had increased the area of the ocean at the expense of the dry land. Ceaselessly the geographical configuration of the shore had changed. For the historian our planet had become another world. Everything had changed: continents, seas, shores, races, languages, customs, body and mind, sentiments, ideas—everything. France beneath the waves, the bottom of the Atlantic in the light of the Sun, a portion of the United States gone, a continent in the place of Oceanica, China submerged; death where was life, and life where was death; and everywhere sunk into eternal oblivion all which had once constituted the glory and greatness of nations. If today one of us should emigrate to Mars, he would find himself more at home than if, after the lapse of these future ages, he should return to the Earth.
-
-===Chinese===
-如果我们向未来推进一两百万年，我们将目睹生命与万物的浩瀚消长。在这十个或二十个千年的时期里，海浪多少次淹没了人类昔日的居所！大地又多少次从大洋的深渊中崭新地、焕然一新地重新露出！在太古时代，当这颗仍然炽热熔融的行星只覆盖着一层薄壳、在这层壳下灼热海洋的表面冷却凝固时，这些变化发生得突兀猛烈：天然屏障骤然崩塌、地震、火山喷发、山脉隆起。后来，随着表壳增厚固化，这些变化趋于缓慢；地球的缓慢收缩使固体外壳内部形成空腔，使外壳的一部分坍陷到液体核心之上，最终造成改变大陆轮廓的振荡运动。再往后，外部营力造成了不知不觉的变动：一方面，河流不断把高山的碎屑携往河口，填平海底，缓缓扩大陆地的面积，日久天长使古代的海港变成内陆城市；另一方面，波浪与风暴的作用不断啃噬海岸，以陆地的一部分为代价扩大了海洋的面积。海岸的地理轮廓始终在变化。对历史学家而言，我们的星球已成了另一个世界。一切都变了：大陆、海洋、海岸、种族、语言、风俗、身体与心智、情感、思想——一切。法兰西没入波涛之下，大西洋的洋底沐浴在阳光里，合众国的一部分消失了，大洋洲的位置上升起一片大陆，中国被淹没；有生之处成死地，有死之处育生机；昔日构成各国荣光与伟大的种种，处处沉入永恒的遗忘。今天我们中若有人移居火星，他会觉得比在这些未来的岁月流逝之后再回到地球更自在。
-
-### III / III
-
-===Original===
-While these great changes in the planets were taking place, humanity had continued to advance; for progress is the supreme law. Terrestrial life, which began with the rudimentary protozoans, without mouths, blind, deaf, mute and almost wholly destitute of sensation, had acquired successively the marvellous organs of sense, and had finally reached its climax in man, who, having also grown more perfect with the lapse of centuries, had risen from his primitive savage condition as the slave of nature to the position of a sovereign who ruled the world by mind, and who had made it a paradise of happiness, of pure contemplation, of knowledge and of pleasure.
-
-Men had attained that degree of intelligence which enabled them to live wisely and tranquilly. After a general disarmament had been brought about, so rapid an increase in public riches and so great an amelioration in the well-being of every citizen was observed, that the efforts of intelligence and labor, no longer wasted by this intellectual suicide, had been directed to the conquest of new forces of nature and the constant improvement of civilization. The human body had become insensibly transformed, or more exactly, transfigured.
-
-===Chinese===
-当行星上这些巨大变化正在进行之时，人类仍在继续前进；因为进步是至高无上的法则。地球生命发端于最原始的原生动物——无口、盲目、聋哑，几乎全无感觉——此后陆续获得了奇妙的感官，终于在人类身上达到顶点；而人类也随着世纪的流逝渐臻完善，从身为自然之奴的原始野蛮状态，上升为以心智统治世界的君主，把世界变成了一个幸福、纯然观照、知识与欢乐的乐园。
-
-人类已达到那种能够明智而安宁地生活的智力程度。普遍裁军实现之后，公共财富增长如此之快，每个公民的福祉改善如此之大，以致智力与劳动的努力不再被这种自我戕害所浪费，转而投向对自然新力量的征服和文明的不断改进。人的身体在不知不觉中被改变了，或者更确切地说，被升华了。
-
-===Original===
-Nearly all men were intelligent. They remembered with a smile the childish ambitions of their ancestors whose aspiration was to be some*one* rather than some*thing*, and who had struggled so feverishly for outward show. They had learned that happiness resides in the soul, that contentment is found only in study, that love is the sun of the heart, that life is short and ought not to be lived superficially; and thus all were happy in the possession of liberty of conscience, and careless of those things which one cannot carry away.
-
-Woman had acquired a perfect beauty. Her form had lost the fullness of the Greek model and had become more slender; her skin was of a translucent whiteness; her eyes were illuminated by the light of dreams; her long and silky hair, in whose deep chestnut were blended all the ruddy tints of the setting sun, fell in waves of rippling light; the heavy animal jaw had become idealized, the mouth had grown smaller, and in the presence of its sweet smile, at the sight of its dazzling pearls between the soft rose of the lips, one could not understand how lovers could have pressed such fervent kisses upon the lips of women of earlier times, specimens of whose teeth, resembling those of animals, had been preserved in the museums of ethnography. It really seemed as if a new race had come into existence, infinitely superior to that to which Aristotle, Kepler, Victor Hugo, Phryne, or Diana of Poictiers had belonged.
-
-Thanks to the progress in physiology, hygiene, and antiseptic science, as well as to the general well-being and intelligence of the race the duration of human life had been greatly prolonged, and it was not unusual to see persons who had attained the age of 150 years. Death had not been conquered, but the secret of living without growing old had been found, and the characteristics of youth were retained beyond the age of one hundred.
-
-===Chinese===
-几乎人人都有智慧。他们含笑忆起祖先那孩子气的抱负——祖先们渴望的是成为某个「人物」而非某件「东西」，为外在的排场狂热争斗。他们已经懂得：幸福寓于灵魂，满足唯在求索，爱是心中的太阳，生命短促，不该浮皮潦草地度过；于是人人都幸福地享有良心的自由，对那些生不带来死不带去的东西毫不挂怀。
-
-女子获得了完美的美。她的形体失去了希腊模特儿的丰腴，变得更修长；她的皮肤是半透明的白皙；她的眼睛被梦想之光照亮；她那丝绸般的长发，深栗色中融汇着落日的全部红晕，如荡漾的波光倾泻而下；沉重的兽性下颚变得理想化了，嘴变小了；面对那甜美的微笑，看见柔软的玫瑰色双唇之间露出的夺目珍珠，人们简直无法理解，从前的恋人怎么能在昔日女子的唇上印下那样炽热的吻——那些女子牙齿的标本还保存在人种学博物馆里，形状与兽齿相似。这真仿佛诞生了一个新的种族，远远胜过亚里士多德、开普勒、维克多·雨果、弗里内（Phryne）或普瓦捷的狄安娜（Diana of Poictiers）所属的那个种族。
-
-由于生理学、卫生学与防腐科学的进步，也由于这个种族普遍的安康与智力，人的寿命大大延长，见到活到一百五十岁的人并不稀奇。死亡尚未被征服，但青春不老的秘诀已经找到，青年的特征可以保持到百岁之后。
-
-===Original===
-But one fatherland existed on the planet, which, like a chorus heard above the chords of some vast harmony, marched onward to its high destiny, shining in the splendor of intellectual supremacy.
-
-The internal heat of the globe, the light and warmth of the Sun, terrestrial magnetism, atmospheric electricity, interplanetary attraction, the psychic forces of the human soul, the unknown forces which preside over destinies—all these science had conquered and controlled for the benefit of mankind. The only limits to its conquests were the limitations of the human faculties themselves, which, indeed, are feeble, especially when we compare them with those of certain extraterrestrial beings.
-
-All the results of this vast progress, so slowly and gradually acquired by the toil of centuries, must, in obedience to a law, mysterious and inconceivable for the petty race of man, reach at last their apogee, when further advance becomes impossible. The geometric curve which represents this progress of the race, falls as it rises: starting from zero, from the primitive nebulous cosmos, ascending through the ages of planetary and human history to its lofty summit, to descend thereafter into a night that knows no morrow.
-
-Yes! all this progress, all this knowledge, all this happiness and glory, must one day be swallowed up in oblivion, and the voice of history itself be forever silenced. Life had a beginning: it must have an end. The sun of human hopes had risen, had ascended victoriously to its meridian, it was now to set and to disappear in endless night. To what end then all this glory, all this struggling, all these conquests, all these vanities, if light and life must come to an end?
-
-===Chinese===
-地球上只剩一个祖国，它像回荡在宏大和声弦之上的合唱，向着崇高的命运前进，闪耀着智力至上的光辉。
-
-地球内部的热、太阳的光与热、地磁、大气电、行星际引力、人类灵魂的心灵力、主宰命运的种种未知之力——科学已把这一切征服并驾驭，为人类造福。它征伐的唯一限度，就是人类官能自身的局限；而这些官能，说实话，是薄弱的，尤其当我们拿它们与某些地外生命的官能相比时。
-
-这一切巨大进步的成果——经过若干世纪的辛劳才如此缓慢、如此循序渐进地获得——必定要遵从一条对渺小的人类而言神秘而不可理解的法则，最终到达顶点，从此再无前进的可能。描绘这一种族进步的几何曲线，上升之后便是下落：从零出发，从原始的星云状宇宙出发，穿过行星史与人类史的诸纪元升上高峰，此后便沉入一个再无明日的黑夜。
-
-是啊！这一切进步、这一切知识、这一切幸福与荣光，终有一天要被遗忘吞没，历史的声音本身也将永远沉寂。生命有开端：就必有终结。人类希望之日已经升起，已经胜利地登上中天，如今要沉落，要消失在无尽的长夜里。那么，这一切荣光、这一切奋斗、这一切征服、这一切浮华，倘若光明与生命终归要完结，又是为了什么？
-
-===Original===
-Martyrs and apostles, in every cause, have poured out blood upon the Earth, destined also in its turn to perish.
-
-Everything is doomed to decay, and death must remain the final sovereign of the world. Have you ever thought, in viewing a village cemetery, how small it is, to contain the generations buried there from time immemorable? Man existed before the last glacial epoch, which dates back 200,000 years; and the age of man extends over a period of more than 250,000 years. Written history dates from yesterday. Cut and polished flints have been found at Paris, proving the presence of man on the banks of the Seine long before the first historic record of the Gauls. The Parisians of the close of the nineteenth century walk upon ground consecrated by more than ten thousand years of ancestry. What remains of all who have swarmed in this forum of the world? What is left of the Romans, the Greeks, and the Asiatics, whose empires lasted for centuries? What remains of the millions who have existed? Not even a handful of ashes.
-
-A human being dies every second, or about 86,000 a day, and an equal number, or to speak more exactly, a little more than 86,000 are born daily. This figure, true for the nineteenth century, applies to a long period, if we increase it proportionately to the time. The population of the globe has increased from epoch to epoch. In the time of Alexander there were perhaps a thousand million living beings on the surface of the Earth. At the end of the nineteenth century fifteen hundred million; in the twenty-second century two thousand million; in the twenty-ninth three thousand million; at its maximum the population of the globe had reached one hundred thousand million. Then it had begun to decrease.
-
-===Chinese===
-殉道者与传道者，为着各自的信念，把鲜血洒遍了地球——而这地球自己也注定终将灭亡。
-
-万物注定衰朽，死亡必将是世界最后的君王。你可曾想过，望着一片乡村墓地，它竟那样小，却装下了太古以来埋葬于斯的世世代代？人类存在于最后一次冰期之前，那冰期可追溯到二十万年前；而人类的年岁绵延逾二十五万年。成文的历史始于昨日。在巴黎曾发现打制并磨光的燧石，证明远在高卢人的最早历史记载之前，人就已生活在塞纳河畔。十九世纪末的巴黎人，脚踏的是一万多年间祖辈奉为神圣的土地。所有曾簇拥在这世界广场上的人，如今还剩下什么？罗马人、希腊人、亚洲人，其帝国绵延数百年，还留下什么？存在过的亿万人还剩下什么？连一把灰都不剩。
-
-每秒钟有一人死亡，即每天约八万六千人；而有同等数目——更确切地说，略多于八万六千人——每天出生。这个数字是对十九世纪而言的，但若按时间成比例放大，它适用于一个很长的时期。全球人口一个纪元一个纪元地增长。亚历山大时代，地球表面或许有十亿生灵；十九世纪末有十五亿；二十二世纪二十亿；二十九世纪三十亿；到极盛时，全球人口达到了一千亿。此后便开始减少。
-
-===Original===
-Of the innumerable human bodies which have lived, not one remains. All have been resolved into their elements, which have again formed new individuals.
-
-All that fills the passing day—labor, pleasure, grief and happiness—vanishes with it into oblivion. Time flies, and the past exists no longer; what has been, has disappeared in the gulf of eternity. The visible world is vanishing every instant. Only the invisible is real and enduring.
-
-During the ten million years of history, the human race, surviving generation after generation, as if it were a real thing, had been greatly modified from both a physical and moral point of view. It had always remained master of the world, and no new race had aspired to its sovereignty; for races do not come down from heaven or rise from hell; no Minerva is born full-armed, no Venus awakes full-grown in a shell of pearl on the seashore; everything grows, and the human race, with its long line of ancestry, was from the very beginning the natural result of the vital evolution of the planet. Under the law of progress, it had emerged from the limbo of animalism, and by the continued action of this same law of progress it had become gradually perfected, modified and refined.
-
-===Chinese===
-曾经活过的无数人体，一具也不存。全部都分解为元素，而这些元素又构成了新的个体。
-
-充塞着匆匆一日的一切——劳作、欢乐、悲伤与幸福——都随它一同湮没于遗忘。时间飞逝，过去已不存在；曾经存在的，都消失在永恒的深渊里。可见的世界每一瞬息都在消逝。唯有不可见的才是真实而持久的。
-
-在历史的一千万年间，人类一代一代存续下来，仿佛一个真实的实体，从身体和道德两方面都发生了巨大变化。它始终是世界的主宰，没有新的种族觊觎过它的主权；因为种族不会从天而降，也不会自地狱升起；没有密涅瓦（Minerva）是全副武装降生的，没有维纳斯（Venus）在海滨的珍珠贝壳里一觉醒来便已长成；万物都是生长而来，而人类连同其漫长的祖先世系，从一开始就是这颗行星生命演化的自然结果。在进步法则之下，它从兽性的边缘走出；又在这同一进步法则的持续作用下，逐渐变得完善、改变、精纯。
-
-===Original===
-But the time had come when the conditions of terrestrial life began to fail; when humanity, instead of advancing, was itself to enter upon its downward path.
-
-The internal heat of the globe, still considerable in the nineteenth century, although it had ceased to have any effect upon surface temperature, which was maintained solely by the Sun, had slowly diminished, and the Earth had, at last, become entirely cold. This had not directly influenced the physical conditions of terrestrial life, which continued to depend upon the atmosphere and solar heat. The cooling of the Earth cannot bring about the end of the world.
-
-Imperceptibly, from century to century, the Earth’s surface had become levelled. The action of the rain, snow, frost and solar heat upon the mountains, the waters of torrents, rivulets and rivers, had slowly carried to the sea the debris of every continental elevation. The bottom of the sea had risen, and in nine million years the mountains had almost entirely disappeared. Meanwhile, the planet had grown old faster than the Sun; the conditions favorable to life had disappeared more rapidly than the solar light and heat.
-
-This conception of the planet’s future conforms to our present knowledge of the universe. Doubtless, our logic is radically incomplete, puerile even, in comparison with the real and eternal Truth, and might be justly compared with that of two ants talking together about the history of France. But, confessing the modesty which befits the finite in presence of the infinite, and acknowledging our nothingness as compared with the universe, we cannot avoid the necessity of appearing logical to ourselves; we cannot assume that the abdication of reason is a better proof of wisdom than the use of it. We believe that an intelligent order presides over the universe and controls the destiny of worlds and their inhabitants; that the larger members of the solar system must last longer than the lesser ones, and, consequently, that the life of each planet is not equally dependent upon the Sun, and cannot, therefore, continue indefinitely, any more than the Sun itself. Moreover, direct observation confirms this general conception of the universe. The Earth, an extinct sun, has cooled more rapidly than the Sun. Jupiter, so immense, is still in its youth. The Moon, smaller than Mars, has reached the more advanced stages of astral life, perhaps even has reached its end. Mars, smaller than the Earth, is more advanced than the Earth and less so than the Moon. Our planet, in its turn, must die before Jupiter, and this, also, must take place before the Sun becomes extinct.
-
-===Chinese===
-然而，地球生命的条件开始衰竭的时代到来了；人类不再前进，而是自己踏上了下坡路。
-
-十九世纪时地球内部的热仍然可观，尽管它已不再影响地表温度——地表温度全靠太阳维持——此后它缓慢衰减，地球终于完全冷透了。这并没有直接影响地球生命的物理条件，后者依旧取决于大气和太阳热。地球的冷却并不能导致世界的终结。
-
-一个世纪又一个世纪，地球表面在不知不觉中被夷平。雨、雪、霜冻和太阳热对山岭的作用，急流、小溪与江河的水，把大陆每一处高地的碎屑缓缓送入大海。海底升高了，九百万年间，山脉几乎完全消失。与此同时，这颗行星比太阳衰老得更快；有利于生命的条件，比太阳的光和热消失得更为迅速。
-
-关于行星未来的这种构想，符合我们目前对宇宙的认识。毫无疑问，与真实而永恒的真理相比，我们的逻辑根本不完整，甚至近乎幼稚，大可以比作两只蚂蚁在一起谈论法兰西的历史。但是，承认有限者在无限面前应有的谦逊，承认我们与宇宙相比的微不足道，我们仍无法回避让自己显得合乎逻辑的必要；我们不能设想理性的退位比理性的运用更能证明智慧。我们相信，一种智慧的秩序主宰着宇宙，掌管着诸世界及其居民的命运；太阳系中较大的成员必定比较小的成员存续更久，因而每一颗行星的生命对太阳的依赖并不均等，也就不能无限延续，正如太阳本身一样。况且，直接的观测也证实了这一宇宙的总构想。地球，一颗熄灭的太阳，比太阳冷却得更快。木星那样巨大，仍处于青年。月球比火星小，已达到星体生命的较晚阶段，也许甚至已经到了尽头。火星比地球小，比地球更衰老，但又不及月球。我们这颗行星，轮到它，必定死在木星之前；而木星的死，也要发生在太阳熄灭之前。
-
-===Original===
-Consider, in fact, the relative sizes of the Earth and the other planets. The diameter of Jupiter is eleven times that of the Earth, and the diameter of the Sun about ten times that of Jupiter. The diameter of Saturn is nine times that of the Earth. It seems to us, therefore, natural to believe that Jupiter and Saturn will endure longer than our planet, Venus, Mars or Mercury, those pygmies of the system!
-
-Events justified these deductions of science. Dangers lay in wait for us in the immensity of space; a thousand accidents might have befallen us, in the form of comets, extinct or flaming suns, nebulae, etc. But the planet did not perish by an accident. Old age awaited the Earth, as it waits for all other things, and it grew old faster than the Sun. It lost the conditions necessary for life more rapidly than the central luminary lost its heat and its light.
-
-During the long periods of its vital splendor, when, leading the chorus of the worlds, it bore on its surface an intelligent race, victors over the blind forces of nature, a protecting atmosphere, beneath which went on all the play of life and happiness, guarded its flourishing empires. An essential element of nature, water, regulated terrestrial life; from the very beginning this element had entered into the composition of every substance, vegetable, animal and human. It formed the active principle of atmospheric circulation; it was the chief agent in the changes of climate and seasons; it was the sovereign of the terrestrial state.
-
-===Chinese===
-试想地球与其他行星的相对大小。木星的直径是地球的十一倍，太阳的直径约为木星的十倍。土星的直径是地球的九倍。因此，在我们看来，相信木星和土星会比我们的行星、金星、火星或水星——太阳系的那些侏儒——存续更久，是顺理成章的！
-
-事态证实了科学的这些推断。危险在空间的浩瀚中等着我们；千百种意外都可能落到我们头上，以彗星、熄灭的或燃烧的太阳、星云等等的形式。但这颗行星并未毁于意外。衰老等待着地球，正如它等待着其他一切；而且它比太阳老得更快。它丧失生命必需条件的速度，比中央那颗巨星丧失其热与光的速度更快。
-
-在它生命力辉煌的漫长纪元里，当地球引领着诸世界的合唱，在其表面承载着一个战胜了盲目自然力的智慧种族时，一层庇护的大气——生命与幸福的一切活动都在其下进行——护卫着它繁荣的帝国。自然的一种基本元素——水，调节着地球的生命；从一开始，这种元素就进入了每一种植物、动物和人类躯体的构成。它是大气循环的能动原理；它是气候与季节变迁的首要动因；它是这个地球国度的君主。
-
-===Original===
-From century to century the quantity of water in the sea, the rivers and the atmosphere diminished. A portion of the rain water was absorbed by the Earth, and did not return to the sea; for, instead of flowing into the sea over impermeable strata, and so forming either springs or subterranean and submarine watercourses, it had filtered deeper within the surface, insensibly filling every void, every fissure, and saturating the rocks to a great depth. So long as the internal heat of the globe was sufficient to prevent the indefinite descent of this water, and to convert it into vapor, a considerable quantity remained upon the surface; but the time came when the internal heat of the globe was entirely dispersed in space and offered no obstacle to infiltration. Then the surface water gradually diminished; it united with the rocks, in the form of hydrates, and thus disappeared from circulation.
-
-===Chinese===
-一个世纪又一个世纪，海洋、河流和大气中的水量在减少。一部分雨水被地球吸收了，没有回到海里；因为它不再顺着不透水的地层流入海中、形成泉水或地下与海底的水流，而是渗入更深处，不知不觉填满每一处空隙、每一条裂缝，使岩石饱和到很大的深度。只要地球内部的热足以阻止这水无限下渗、足以使它化为蒸汽，相当的水量就会留在地表；但地球内部的热终于完全消散于空间、再也无力阻拦渗滤的时代到来了。于是地表水逐渐减少；它与岩石结合成水合物，从而从循环中消失了。
-
-===Original===
-Indeed, were the loss of the surface water of the globe to amount only to a few tenths of a millimeter yearly, in ten million years none would remain.
-
-This vapor of water in the atmosphere had made warmth and life possible; with its disappearance came cold and death. If at present the aqueous vapor of the atmosphere should disappear, the heat of the sun would be incapable of maintaining animal and vegetable life; life which, moreover, could not exist, inasmuch as vegetables and animals are chiefly composed of water.5
-
-The invisible vapor of water, distributed through the atmosphere, exercises the greatest possible influence on temperature. In quantity this vapor seems almost negligible, since oxygen and nitrogen alone form ninety-nine and one-half percent of the air we breathe; and the remaining one-half of one percent contains, besides the vapor of water, carbonic acid, ammonia and other substances. There is scarcely more than a quarter of one percent of aqueous vapor. If we consider the constituent atoms of the atmosphere, the physicist tells us that for two hundred atoms of oxygen and nitrogen there is scarcely one of water-vapor; but this one atom has eighty times more absorptive energy than the two hundred others.
-
-The radiant heat of the Sun, after traversing the atmosphere, warms the surface of the Earth. The heat waves reflected from the warmed earth are not lost in space. The aqueous vapor atoms, acting like a barrier, turn them back and preserve them for our benefit.
-
-===Chinese===
-的确，哪怕全球地表水的损失每年只达到十分之几毫米，一千万年之后也会点滴不剩。
-
-大气中的水汽曾使温暖与生命成为可能；随着它的消失而来的，是寒冷与死亡。倘若今天大气中的水汽消失，太阳的热将无力维持动物和植物的生命；何况没有水生命本就无法存在，因为动植物的躯体主要是由水构成的。5
-
-分布于大气中的无形水汽，对温度产生着极大的影响。就数量而言，这种水汽似乎微不足道，因为仅氧与氮就构成我们所呼吸空气的百分之九十九点五；剩下的百分之零点五里，除水汽外还含有碳酸、氨和其他物质。水汽几乎不超过百分之零点二五。如果考虑大气的组成原子，物理学家告诉我们，每两百个氧、氮原子中才勉强有一个水汽原子；但这一个原子的吸收能量，比那两百个原子还要强八十倍。
-
-太阳的辐射热穿过大气之后，温暖地球的表面。从晒暖的地面反射回去的热波并不消失于空间。水汽原子像一道屏障，把它们挡回来，为我们保存。
-
-===Original===
-This is one of the most brilliant and the most fruitful discoveries of modern physics. The oxygen and nitrogen molecules of dry air do not oppose the radiation of heat; but, as we have just said, one molecule of water-vapor possesses eighty times the absorptive energy of the other two hundred molecules of dry air, and consequently such a molecule is sixteen thousand times more efficacious in so far as the conservation of heat is concerned. So that it is the vapor of water and not the air, properly speaking, which regulates the conditions of life upon the Earth.
-
-If one should remove this vapor from the surrounding atmosphere, a loss of heat would go on at the surface similar to that which takes place in high altitudes, for the atmosphere would then be as powerless to retain heat as a vacuum is. A cold like that at the surface of the Moon would be the result. The soil would still receive heat directly from the sun, but even during the daytime this heat would not be retained, and after sunset the Earth would be exposed to the glacial cold of space, which appears to be about 273° below zero. Thus vegetable, animal and human life would be impossible, if it had not already become so, through the very disappearance of the water.
-
-===Chinese===
-这是现代物理学最辉煌、最富成果的发现之一。干空气的氧分子和氮分子并不阻碍热的辐射；但如前所述，一个水汽分子具有其余两百个干空气分子八十倍的吸收能量，因而就保存热量而言，这样一个分子的效力等于它们的一万六千倍。因此，严格说来，调节地球生命条件的，是水汽，而不是空气。
-
-倘若把这水汽从周围大气中除去，地表的热量损失就会像高海拔处那样持续进行，因为那时大气保持热量的能力将如真空一样无能为力。结果会出现月球表面那样的寒冷。土壤仍会直接从太阳获得热量，但即使在白昼这热量也无法保持，日落之后，地球便暴露在宇宙的严寒之中——那严寒看来约为零下273度。于是，植物、动物和人类的生命都将无法存在，其实光是水的消失就早已使它们无法存在了。
-
-===Original===
-Certainly we may and must admit that water has not been so essential a condition of life on all the worlds of space as it has been upon our own. The resources of nature are not limited by human observation. There must be, there are, in the limitless realms of space, millions and millions of suns differing from ours, systems of worlds in which other substances, other chemical combinations, other physical and mechanical conditions, other environments, have produced beings absolutely unlike ourselves, living another life, possessed of other senses, differing in organization from ourselves far more than the fish or mollusk of the deep sea differs from the bird or the butterfly. But we are here studying the conditions of terrestrial life, and these conditions are determined by the constitution of the planet itself.
-
-The gradual filtration of water into the interior of the Earth, keeping pace with the radiation of the Earth’s original heat into space, the slow formation of oxides and hydrates, in about eight million years reduced by three-fourths the quantity of water in circulation on the Earth’s surface. As a consequence of the disappearance of continental elevations, whose debris, obeying passively the laws of gravity, were slowly carried by the rain, the wind, and the streams to the sea, the Earth had become almost level and the seas more shallow; but as evaporation and the formation of aqueous vapor goes on only from the surface and does not depend upon the depth, the atmosphere was still rich in vapor. The conditions of life upon the planet were then similar to those we now observe on Mars; where we see that great oceans have disappeared or have become mere inland seas of slight depth, that the continents are vast plains, that evaporation is active, that a considerable quantity of aqueous vapor still exists, that rains are rare, that snows abound in the polar regions and are almost entirely melted during the summer of each year—in short, a world still habitable by beings analogous to those that people the Earth.
-
-===Chinese===
-当然，我们可以而且必须承认：水在空间诸世界上并非都像在我们的世界上一样，是生命如此必不可少的条件。自然的资源不会以人类的观测为限。在那无边无际的空间领域里，必定存在着、也确实存在着千千万万颗不同于我们太阳的太阳，存在着无数世界体系，其中别的物质、别的化合、别的物理与机械条件、别的环境，造就了与我们截然不同的生命，过着另一种生活，拥有别样的感官，其组织构造与我们的差异，远甚于深海的鱼或软体动物之于鸟或蝶。但我们在这里研究的是地球生命的条件，而这些条件是由行星自身的构造决定的。
-
-水向地球内部的缓慢渗滤，与地球原始热向空间的辐射同步进行，氧化物与水合物的缓慢生成，在大约八百万年间使地球表面循环的水量减少了四分之三。由于大陆高地的消失——它们的碎屑顺从重力的法则，被雨水、风和溪流缓缓送入大海——地球已变得几乎平坦，海洋变得更浅；但由于蒸发和水汽的形成只发生在表面而不取决于深度，大气中依然富含水汽。那时这颗行星上的生命条件，与我们今天在火星上观察到的相似：在那里，我们看见大洋已经消失，或已沦为浅浅的内陆海；大陆是辽阔的平原；蒸发旺盛；仍有相当数量的水汽；降雨稀少；两极积雪丰厚，每年夏天又几乎完全消融——总之，那仍是一个可以居住着与地球上人类相似生物的世界。
-
-===Original===
-This epoch marked the apogee of the human race. Thenceforward the conditions of life grew less favorable, and from century to century, from generation to generation, underwent marked change. Vegetable and animal species, the human race itself, everything in short, became transformed. But whereas, hitherto, these metamorphoses had enriched, embellished and perfected life, the day had come when decadence was to begin.
-
-During more than a hundred thousand years it was insensible, for the parabolic curve of life did not suddenly fall away from its highest point. Humanity had reached a degree of civilization, of intellectual greatness, of physical and moral well-being, of scientific, artistic and industrial perfection, incomparably beyond anything of which we know. For several million years the central heat of the globe had been utilized in winter for general warming purposes by towns, villages, manufactories and every variety of industry. When this failing source of heat had finally become exhausted, the heat of the sun had been stored subject to the wants of the race, hydrogen had been extracted from seawater, the energy of waterfalls, and subsequently that of the tides, had been transformed into light and heat, and the entire planet had become the plaything of science, which disposed at will of all its elements. The human senses, perfected to a degree which we should now qualify as supernatural, and those newly acquired, mentioned above, become with the lapse of time more highly developed; humanity released more and more from the empire of matter; a new system of alimentation; the spirit governing the body and the gross appetites of former times forgotten; the psychic faculties in perpetual play, acting at a distance over the entire surface of the globe, communicating under certain conditions with even the inhabitants of Mars and Venus; apparatus which we cannot imagine replacing those optical instruments with which physical astronomy had begun its investigations; the whole world made new in its perceptions and interests; an enlightened social condition from which envy and jealousy, as well as robbery, suffering and murder had disappeared—this, indeed, was a real humanity of flesh and bone like our own, but as far above it in intellectual supremacy as we are above the simians of the tertiary epoch.
-
-===Chinese===
-这个纪元标志着人类的顶点。从此以后，生命条件日益不利，一个世纪又一个世纪、一代人又一代人地发生显著变化。动植物物种、人类自身，总之万事万物，都在改变。但迄今为止，这些蜕变一直在丰富、美化、完善着生命；而衰落将始的那一天，终于到来了。
-
-在十万多年的时间里，这种衰落并不明显，因为生命的抛物线并不会从顶点骤然跌落。人类已达到的文明程度、智力之伟大、身心之安康、科学艺术工业之完美，远非我们今日所知的一切可比。数百万年以来，地球中心的热在冬季被城镇、乡村、工场和各行各业用于普遍取暖。当这一渐竭的热源最终耗尽时，太阳的热被储存起来随人类的需要取用，氢从海水中提取出来，瀑布的能量、以及其后的潮汐的能量，被转化为光和热，整颗行星成了科学的玩物，任其支配一切元素。人类的感官完善到我们今天会称之为超自然的地步，上文提到的那些新获得的感官又与日俱进；人类越来越摆脱物质的支配；新的营养体系；心灵驾驭着肉体，昔日粗鄙的食欲已被遗忘；心灵官能时刻运转，隔着距离作用于全球各地，在一定条件下甚至能与火星和金星的居民通信；种种我们无法想象的装置，取代了物理天文学当初用来开始其探索的那些光学仪器；整个世界在感知与旨趣上焕然一新；一种开明的社会状态，嫉妒与眼红、连同盗窃、苦难与凶杀都已绝迹——这确确实实仍是一个和我们一样有血有肉的人类，但其智力之至上，超越我们之远，一如我们超越第三纪的猿类。
-
-===Original===
-Human intelligence had so completely mastered the forces of nature that it seemed as if so glorious an era never could come to an end. The decrease in the amount of water, however, commenced to alarm even the most optimistic. The great oceans had disappeared. The crust of the Earth, once so thin and mobile, had gradually increased in thickness, and, notwithstanding the internal pressure, the Earth had become almost completely solidified. Oscillations of the surface were no longer possible, for it had become entirely rigid. The seas which remained were confined to the tropics. The poles were frozen. The continents of olden times, where so many other foci of civilization had shone so brilliantly, were immense deserts. Step by step humanity had migrated towards the tropical zone, still watered by streams, lakes and seas. There were no more mountains, no more condensers of snow.
-
-As the quantity of water and rainfall diminished, and, as the springs failed and the aqueous vapor of the atmosphere grew less, vegetation had entirely changed its aspect, increasing the volume of its leaves and the length of its roots, seeking in every way to absorb the humidity necessary for life. Species which had not been able to adjust themselves to the new conditions had vanished; the rest were transformed. Not a tree or a plant with which we are familiar was to be seen. There were no oaks, nor ashes, nor elms, nor willows, and the landscape bore no resemblance to that of today. Rudimentary species of cryptogams only survived.
-
-Like changes had taken place in the animal kingdom. Animal forms had been greatly modified. The wild species had either disappeared or been domesticated. The scarcity of water had modified the food of herbivora as well as carnivora. The most recent species, evolved from those which preceded them, were smaller, with less fat and a larger skeleton. The number of plants had sensibly decreased. Less of the carbonic acid of the air was absorbed, and a proportionally greater quantity existed in the atmosphere. As for the human race, its metamorphosis was so absolute that it was with an astonishment bordering on incredulity that one saw in geological museums fossil specimens of men of the twentieth or one hundredth century, with great brutal teeth and coarse intestines; it was difficult to admit that organisms so gross could really be the ancestors of intellectual man.
-
-===Chinese===
-人类的智慧如此彻底地驾驭了自然力，这样一个辉煌的时代似乎永远不会终结。然而，水量的减少开始使连最乐观的人也惊慌起来。大洋消失了。曾经薄而流动的地壳逐渐增厚，尽管有内部的压力，地球几乎完全固化了。地表的振荡不再可能，因为它已彻底僵固。残存的海洋局限于热带。两极封冻。往昔的大陆——那么多别的文明中心曾在其上灿烂辉煌——成了无边的荒漠。人类一步一步向仍受溪流、湖泊和海洋滋润的热带迁移。再没有山，再没有积雪的凝聚器。
-
-随着水量与降雨的减少，随着泉源的枯竭和大气水汽的稀薄，植被完全改变了面貌：叶片增大，根须加长，千方百计地吸取生存所需的湿气。没能适应新条件的物种消失了；其余的发生了蜕变。再看不到一棵我们熟悉的树木花草。没有橡树，没有白蜡树，没有榆树，没有柳树，风光与今日毫无相似之处。只有隐花植物的原始物种幸存下来。
-
-动物界也发生了同样的变化。动物的形态大大改变了。野生物种或已消失，或已被驯化。水的匮乏改变了食草动物和食肉动物的食性。由先前物种演化而来的最新物种体型更小，脂肪更少，骨骼更大。植物的数量明显减少。空气中的碳酸被吸收得少了，大气中便相应地存留了更多的碳酸。至于人类种族，其蜕变如此彻底，以致人们在地质博物馆里看到二十世纪或一百世纪人类的化石标本——粗大的兽性牙齿、粗劣的肠胃——时，惊讶得近乎难以置信；很难承认如此粗鄙的机体当真是智慧人类的祖先。
-
-===Original===
-Though millions of years had passed, the Sun still poured upon the Earth almost the same quantity of heat and light. At most, the loss had not exceeded one-tenth. The only difference was that the Sun appeared a little yellower and a little smaller.
-
-The Moon still revolved about the Earth, but more slowly. Its distance from the Earth had increased and its *apparent* diameter had diminished. At the same time the period of the Earth’s rotation had lengthened. This slower rotatory motion of the Earth, increase in the distance of the Moon, and lengthening of the lunar month, were the results of the friction of the tides, whose action resembled that of a brake. If the Earth and the Moon last long enough, and there are still oceans and tides, calculation would enable us to predict that the time would come when the periodic time of the Earth’s rotation would finally equal the lunar month, so that there would be but five and one-quarter days in the year: the Earth would then always present the same side to the Moon. But this would require more than 150 million years. The period of which we are speaking, ten million years, is but a fifteenth of the above; and the time of the Earth’s rotation, instead of being seventy times, was only four and one-half times greater than it now is, or about 110 hours.
-
-These long days exposed the Earth to the prolonged action of the Sun, but except in those regions where its rays were normal to the surface, that is to say in the equatorial zone between the two tropical circles, this exposure availed nothing; the obliquity of the ecliptic had not changed; the inclination of the axis of the Earth being the same, about two degrees, and the changes in the eccentricity of the Earth’s orbit had produced no sensible effect upon the seasons or the climate.
-
-The human form, food, respiration, organic functions, physical and intellectual life, ideas, opinions, religion, science, language—all had changed. Of present man almost nothing survived.
-
-===Chinese===
-几百万年过去了，太阳仍向地球倾泻着几乎同样多的热和光。至多，损失没有超过十分之一。唯一的差别是太阳显得略黄一些、略小一些。
-
-月球仍绕着地球旋转，但更慢了。它与地球的距离增加了，其*视*直径减小了。与此同时，地球自转的周期加长了。地球这种更慢的自转、月地距离的增加、太阴月的变长，都是潮汐摩擦的结果，其作用类似制动闸。倘若地球与月球存续得足够久，仍有海洋与潮汐，计算将使我们能够预言：总有一天，地球自转的周期最终会等于太阴月，于是一年将只有五又四分之一天：那时地球将永远以同一面对着月球。但这需要一亿五千万年以上。我们所说的这个纪元——一千万年——只是上述时长的十五分之一；地球自转的时长不是现今的七十倍，而仅是现今的四倍半，约合110小时。
-
-这些漫长的白昼使地球长时间暴露在太阳的作用之下，但除了太阳光线垂直照射表面的地区——即两条回归线之间的赤道地带——这种照射并无益处；黄道的倾角没有改变，地轴的倾角依旧，约为两度，地球轨道偏心率的变化也没有对季节或气候产生任何可察觉的影响。
-
-人的形态、食物、呼吸、机体功能、身体与智力的生活、观念、见解、宗教、科学、语言——一切都变了。现今的人类几乎什么都没有留下。
-
-### IV / IV
-
-===Original===
-The last habitable regions of the globe were two wide valleys near the equator, the basins of dried up seas; valleys of slight depth, for the general level was almost absolutely uniform. No mountain peaks, ravines or wild gorges, not a single wooded valley or precipice was to be seen; the world was one vast plain, from which rivers and seas had gradually disappeared. But as the action of meteorological agents, rainfall and streams, had diminished in intensity with the loss of water, the last hollows of the sea bottom had not been entirely filled up, and shallow valleys remained, vestiges of the former structure of the globe. In these a little ice and moisture were left, but the circulation of water in the atmosphere had ceased, and the rivers flowed in subterranean channels as in invisible veins.
-
-As the atmosphere contained no aqueous vapor, the sky was always cloudless, and there was neither rain nor snow. The sun, less dazzling and less hot than formerly, shone with the yellowish splendor of a topaz. The color of the sky was sea-green rather than blue. The volume of the atmosphere had diminished considerably. Its oxygen and nitrogen had become in part fixed in metallic combinations, as oxides and nitrides, and its carbonic acid had slowly increased, as vegetation, deprived of water, became more and more rare and absorbed an ever decreasing amount of this gas. But the mass of the Earth, owing to the constant fall of meteorites, bolides and uranolites, had increased with time; so that the atmosphere, though considerably less in volume, had retained its density and exerted nearly the same pressure.
-
-===Chinese===
-全球最后可居住的地区是赤道附近的两条宽阔谷地——干涸海洋的盆地；谷地很浅，因为总地面几乎绝对平整。看不到山峰、沟壑或荒峡，没有一条林木葱茏的山谷、一处峭壁；世界是一片辽阔的平原，河流与海洋已从其上渐渐消失。但由于气象营力——降雨与溪流——的作用已随水的流失而减弱，海底最后的洼地没有被完全填平，留下了一些浅浅的谷地，作为往昔地球构造的遗迹。这些谷地里还残存着一点冰和湿气，但大气中的水循环已经停止，河水在地下河道里流淌，宛如看不见的脉络。
-
-由于大气中不含水汽，天空永远无云，既无雨也无雪。太阳不如从前那样灼目和炙热，闪耀着黄玉般的淡黄光辉。天空的颜色与其说是蓝，不如说是海绿。大气的体积已大为缩小。其中的氧和氮有一部分已固定为金属化合物——氧化物和氮化物——而碳酸却在缓慢增加，因为缺水的植被越来越稀少，吸收这种气体的量日益减少。但地球的质量，由于陨石、火流星和陨星的不断坠落，却随时间增加了；因此大气虽然体积大为缩小，却保持着密度，施加的压力几乎照旧。
-
-===Original===
-Strangely enough, the snow and ice had diminished as the Earth grew cold; the cause of this low temperature was the absence of water vapor from the atmosphere, which had decreased with the superficial area of the sea. As the water penetrated the interior of the Earth and the general level became more uniform, first the depth and then the area of seas had been reduced, the invisible envelope of aqueous vapor had lost its protecting power, and the day came when the return of the heat received from the sun was no longer prevented, it was radiated into space as rapidly as it was received, as if it fell upon a mirror incapable of absorbing its rays.
-
-Such was the condition of the Earth. The last representatives of the human race had survived all these physical transformations solely by virtue of its genius of invention and power of adaptation. Its last efforts had been directed toward extracting nutritious substances from the air, from subterranean water, and from plants, and replacing the vanished vapor of the air by buildings and roofs of glass.
-
-===Chinese===
-说来奇怪，地球变冷了，冰雪反倒减少了；低温的原因是大气中水汽的缺失，而水汽是随着海洋面积的缩小而减少的。随着水渗入地球内部、总地面趋于平整，海的深度先是减小，随后是面积；无形的水汽帷幕失去了保护力，太阳带来的热量不再能被截留的那一天终于到来了——得到多少热，就辐射出去多少热，仿佛落在一片无法吸收光线的镜面上。
-
-这就是地球的状况。人类最后的代表，全凭发明的天才与适应的能力，才在这一切物理变迁中幸存下来。他们最后的努力，是设法从空气、地下水和植物中提取营养物质，并用玻璃的房屋与屋顶来替代空气中消失的水汽。
-
-===Original===
-It was necessary at any cost to capture these solar rays and to prevent their radiation into space. It was easy to store up this heat in large quantities, for the Sun shone unobscured by any cloud and the day was long—fifty-five hours.
-
-For a long time the efforts of architects had been solely directed towards this imprisonment of the Sun’s rays and the prevention of their dispersion during the fifty-five hours of the night. They had succeeded in accomplishing this by an ingenious arrangement of glass roofs, superposed one upon the other, and by movable screens. All combustible material had long before been exhausted; and even the hydrogen extracted from water was difficult to obtain.
-
-The mean temperature in the open air during the daytime was not very low, not falling below −10°.6 Notwithstanding the changes which the ages had wrought in vegetable life, no species of plants could exist, even in this equatorial zone.
-
-===Chinese===
-无论如何也要捕获这些太阳光线，阻止它们辐射回空间。大量储存这种热量并不难，因为太阳照耀着，不被任何云遮蔽，而白昼很漫长——五十五个小时。
-
-长期以来，建筑师们的心血全部用在囚禁太阳光线、防止它们在五十五小时的长夜里散逸之上。他们凭借玻璃屋顶层层叠架的巧妙安排和活动遮屏做到了这一点。一切可燃材料早已耗尽；连从水中提取氢也来之不易。
-
-白昼露天环境中的平均温度并不很低，不低于零下10度。6 尽管漫长的岁月使植物界发生了种种变化，任何植物物种都无法生存，即使在这个赤道地带也是如此。
-
-===Original===
-As for the other latitudes, they had been totally uninhabitable for thousands of years, in spite of every effort made to live in them. In the latitudes of Paris, Nice, Rome, Naples, Algiers and Tunis, all protective atmospheric action had ceased, and the oblique rays of the sun had proved insufficient to warm the soil which was frozen to a great depth, like a veritable block of ice. The world’s population had gradually diminished from ten milliards to nine, to eight, and then to seven, one-half the surface of the globe being then habitable. As the habitable zone became more and more restricted to the equator, the population had still further diminished, as had also the mean length of human life, and the day came when only a few hundred millions remained, scattered in groups along the equator, and maintaining life only by the artifices of a laborious and scientific industry.
-
-Later still, toward the end, only two groups of a few hundred human beings were left, occupying the last surviving centers of industry. From all the rest of the globe the human race had slowly but inexorably disappeared—dried up, exhausted, degenerated, from century to century, through the lack of an assimilable atmosphere and sufficient food. Its last remnants seemed to have lapsed back into barbarism, vegetating like the Eskimo of the north. These two ancient centers of civilization, themselves yielding to decay, had survived only at the cost of a constant struggle between industrial genius and implacable nature.
-
-===Chinese===
-至于其他纬度，早在几千年前就完全无法居住了，尽管人们做过一切在那里生存的努力。在巴黎、尼斯、罗马、那不勒斯、阿尔及尔和突尼斯的纬度上，大气的保护作用已完全停止，斜射的阳光不足以温暖冻结到极深处的土壤——那简直像一块实实在在的冰。世界人口从一百亿逐渐减少到九十亿、八十亿、再七十亿，那时地球表面尚有一半可以居住。随着可居住地带越来越收缩于赤道，人口进一步减少，人的平均寿命也同样缩短；终于到了只剩几亿人的时候，他们一群一群散居在赤道沿线，仅靠艰辛而科学的工业技艺维持生命。
-
-再往后，临近终点时，只剩下两群共几百人，占据着最后幸存的工业中心。在地球其余的一切地方，人类已经缓慢而无可挽回地消失了——由于缺乏可以同化的大气和充足的食物，一个世纪又一个世纪地干瘪、耗竭、退化。他们最后的残余似乎又堕回了野蛮状态，像北方的爱斯基摩人那样苟延残喘。这两处古老的文明中心，自身也在衰朽，全靠工业天才与无情自然之间的不断搏斗才得以存续。
-
-===Original===
-Even here, between the tropics and the equator, the two remaining groups of human beings which still contrived to exist in face of a thousand hardships which yearly became more insupportable, did so only by subsisting, so to speak, on what their predecessors had left behind. These two ocean valleys, one of which was near the bottom of what is now the Pacific ocean, the other to the south of the present island of Ceylon, had formerly been the sites of two immense cities of glass—iron and glass having been, for a long time, the materials chiefly employed in building construction. They resembled vast winter-gardens, without upper stories, with transparent ceilings of immense height. Here were to be found the last plants, except those cultivated in the subterranean galleries leading to rivers flowing under ground.
-
-Elsewhere the surface of the Earth was a ruin, and even here only the last vestiges of a vanished greatness were to be seen.
-
-===Chinese===
-即便在这里，在回归线与赤道之间，这两群在一年难过一年的千般苦楚中挣扎求存的人类，也几乎是靠先辈的遗产过活。这两处海洋谷地，一处靠近今日太平洋的海底，另一处在今锡兰岛以南，从前是两座巨大的玻璃城市的所在地——铁和玻璃长久以来是建筑的主要材料。它们像广袤的冬季花园，没有楼层，有着高得惊人的透明穹顶。这里生长着最后的植物——除了那些种植在通往地下河流的地下廊道里的以外。
-
-在别处，地球的表面是一片废墟；即使在这里，所能见到的也只是一个消逝了的伟大时代的最后遗迹。
-
-===Original===
-In the first of these ancient cities of glass, the sole survivors were two old men, and the grandson of one of them, Omegar, who had seen his mother and sisters die, one after the other, of consumption, and who now wandered in despair through these vast solitudes. Of these old men, one had formerly been a philosopher and had consecrated his long life to the study of the history of perishing humanity; the other was a physician who had in vain sought to save from consumption the last inhabitants of the world. Their bodies seemed wasted by anaemia rather than by age. They were pale as specters, with long, white beards, and only their moral energy sustained them yet an instant against the decree of destiny. But they could not struggle longer against this destiny, and one day Omegar found them stretched lifeless, side by side. From the dying hands of one fell the last history ever written, the history of the final transformations of humanity, written half a century before. The second had died in his laboratory while endeavoring to keep in order the nourishment tubes, automatically regulated by machinery propelled by solar engines.
-
-The last servants, long before developed by education from the simian race, had succumbed many years before, as had also the great majority of the animal species domesticated for the service of humanity. Horses, dogs, reindeers, and certain large birds used in aerial service, yet survived, but so entirely changed that they bore no resemblance to their progenitors.
-
-===Chinese===
-在第一座这样的玻璃古城里，仅存的活人是两个老人和其中一人的孙子欧米伽尔（Omegar）。他亲眼看着母亲和姐妹们一个接一个死于痨病，如今绝望地在这浩瀚的荒寂中徘徊。两个老人之中，一个从前是哲学家，把漫长的一生奉献给了对垂死人类历史的研究；另一个是医生，曾徒劳地想把世界上最后的居民从痨病中拯救回来。他们的身体与其说被年岁耗损，不如说被贫血耗损。他们苍白得像幽灵，蓄着长长的白须，唯有精神力量还支撑着他们，在命运的判决面前再苟延片刻。但他们再也无法与命运抗争了；一天，欧米伽尔发现他们并排躺在那里，已经没了气息。一人垂死的手中落下了一部前所未有的最后的历史——人类的最后变迁史，写于半个世纪之前。另一个死在实验室里，那时他正在设法维持营养管的运转，那些管道由太阳能发动机驱动的机器自动调节。
-
-最后的仆人们——很久以前由猿类经教育培养而成——多年前已经死绝，绝大多数为人类服务而驯化的动物物种也是如此。马、狗、驯鹿以及用于空中勤务的某些大鸟尚存，但已变得全然认不出它们祖先的模样。
-
-===Original===
-It was evident that the race was irrevocably doomed. Science had disappeared with scientists, art with artists, and the survivors lived only upon the past. The heart knew no more hope, the spirit no ambition. The light was in the past; the future was an eternal night. All was over. The glories of days gone by had forever vanished. If, in preceding centuries, some traveller, wandering in these solitudes, thought he had rediscovered the sites of Paris, Rome, or the brilliant capitals which had succeeded them, he was the victim of his own imagination; for these sites had not existed for millions of years, having been swept away by the waters of the sea. Vague traditions had floated down through the ages, thanks to the printing-press and the recorders of the great events of history; but even these traditions were uncertain and often false. For, as to Paris, the annals of history contained only some references to a maritime Paris; of its existence as the capital of France for thousands of years, there was no trace nor memory. The names which to us seem immortal, Confucius, Plato, Muhammad, Alexander, Caesar, Charlemagne, and Napoleon, had perished and were forgotten. Art had, indeed, preserved noble memories; but these memories did not extend as far back as the infancy of humanity, and reached only a few million years into the past. Omegar lingered in an ancient gallery of pictures, bequeathed by former centuries, and contemplated the great cities which had disappeared. Only one of these pictures related to what had once been Europe, and was a view of Paris, consisting of a promontory projecting into the sea, crowned by an astronomical temple and gay with helicopterons circling above the lofty towers of its terraces. Immense ships were plowing the sea. This classic Paris was the Paris of the one hundred and seventieth century of the Christian era, corresponding to the one hundred and fifty-seventh of the astronomical era—the Paris which existed immediately prior to the final submergence of the land. Even its name had changed; for words change like persons and things. Nearby, other pictures portrayed the great but less ancient cities which had risen in America, Australia, Asia, and afterwards upon the continents which had emerged from the ocean. And so this museum of the past recalled in succession the passing pomps of humanity down to the end.
-
-===Chinese===
-种族的覆灭已无可挽回。科学随科学家一同消失，艺术随艺术家一同消失，幸存者只是靠过去活着。心里不再有希望，精神不再有抱负。光明在过去；未来是永恒的黑夜。一切都完了。往昔的荣光已永远消逝。倘若在前几个世纪里，有哪个旅行者徘徊于这些荒寂之中，以为重新找到了巴黎、罗马或那些继起的辉煌都城的故址，那他不过是自己想象的牺牲品；因为这些故址已有几百万年不复存在，早被海水扫荡一空。朦胧的传说得以流传千载，全靠印刷术和那些历史大事的记录者；但连这些传说也不确定，而且往往失实。至于巴黎，史册里只有几处关于一座滨海巴黎的记载；它作为法兰西都城存在了几千年这件事，没有任何痕迹，也没有任何记忆。在我们看来不朽的那些名字——孔子、柏拉图、穆罕默德、亚历山大、恺撒、查理曼和拿破仑——都已死去，都被遗忘。艺术确实保存了高贵的记忆；但这些记忆并不能上溯到人类的婴孩时代，只能追溯到几百万年前。欧米伽尔在一座古老的画廊里流连，那是前几个世纪遗赠下来的，他凝视着那些已经消失的伟大城市。其中只有一幅画的是昔日的欧罗巴，是一幅巴黎的景色：一道海岬伸入海中，顶上矗立着一座天文圣殿，直升机（helicopterons）在层层高塔的上空盘旋，给平台平添生趣。巨轮正在耕犁海面。这座古典的巴黎是基督教纪元一百七十世纪的巴黎，相当于天文学纪元一百五十七世纪——即陆地最终沉没之前不久的巴黎。连它的名字也变了；因为词语同人、同事物一样会变。近旁的其他画作，描绘的是崛起于美洲、澳大利亚、亚洲以及后来从大洋中升起的诸大陆上的伟大而较晚的城市。这座往昔的博物馆就这样依次唤起人类接连逝去的浮华，直到尽头。
-
-===Original===
-The end! The hour had struck on the timepiece of destiny. Omegar knew the life of the world henceforth was in the past, that no future existed for it, and that the present even was vanishing like the dream of a moment. The last heir of the human race felt the overwhelming sentiment of the vanity of things. Should he wait for some inconceivable miracle to save him from his fate? Should he bury his companions, and share their tomb with them? Should he endeavor to prolong for a few days, a few weeks, a few years even, a solitary, useless and despairing existence? All day long he wandered through the vast and silent galleries, and at night abandoned himself to the drowsiness which oppressed him. All about him was dark—the darkness of the sepulchre.
-
-A sweet dream, however, stirred his slumbering thought, and surrounded his soul with a halo of angelic brightness. Sleep brought him the illusion of life. He was no longer alone. A seductive image which he had seen more than once before, stood before him. Eyes caressing as the light of heaven, deep as the infinite, gazed upon him and attracted him. He was in a garden filled with the perfume of flowers. Birds sang in the nests amid the foliage. And in the distant landscape, framed in plants and flowers, were the vast ruins of dead cities. Then he saw a lake, on whose rippling surface two swans glided, bearing a cradle from which a newborn child stretched toward him its arms.
-
-===Chinese===
-尽头！命运时计上的钟点已经敲响。欧米伽尔知道，世界从此以后的生命只在过去，它不再有未来，就连当下也正像一瞬的梦那样消逝。人类最后的继承人感到了万事皆空的沉重情绪。他该等待某个不可思议的奇迹来拯救他脱离命运吗？他该埋葬同伴，与他们同穴长眠吗？他该设法把一种孤独、无用而绝望的生命再延长几天、几周、甚至几年吗？他整天在浩瀚而寂静的画廊里徘徊，夜里便沉入压得他喘不过气的困倦。他四周一片黑暗——坟墓般的黑暗。
-
-然而，一个甜美的梦搅动了他沉睡的思绪，用天使般的光晕环绕住他的灵魂。睡眠带给他生命的幻觉。他不再孤独。一个他不止一次见过的、魅人的形象站在他面前。那双眼睛，温柔如天光，深邃如无穷，凝视着他，吸引着他。他置身于一座满是花香的花园。鸟儿在枝叶间的巢中歌唱。而在远方的景色里，镶在草木与花卉的框中，是死去的城市的巨大废墟。随后他看见一片湖泊，两只天鹅在粼粼的水面上滑行，托着一只摇篮，一个新生的婴儿从摇篮里向他伸出双臂。
-
-===Original===
-Never had such a ray of light illuminated his soul. So deep was his emotion that he suddenly awoke, opened his eyes, and found confronting him only the somber reality. Then a sadness more terrible even than any he had known filled his whole being. He could not find an instant of repose. He rose, went to his couch, and waited anxiously for the morning. He remembered his dream, but he did not believe in it. He felt, vaguely, that another human being existed somewhere; but his degenerate race had lost, in part, its psychic power, and perhaps, also, woman always exerts upon man an attraction more powerful than that which man exerts upon woman. When the day broke, when the last man saw the ruins of his ancient city standing out upon the sky of dawn, when he found himself alone with the two last dead, he realized more than ever his unavoidable destiny, and decided to terminate at once a life so hopelessly miserable.
-
-Going into the laboratory, he sought a bottle whose contents were well known to him, uncorked it, and carried it to his lips, to empty it at a draught. But, at the very moment the vial touched his lips, he felt a hand upon his arm.
-
-He turned suddenly. There was no one in the laboratory, and in the gallery he found only the two dead.
-
-===Chinese===
-从来没有这样一道光照亮过他的灵魂。他的情感如此深切，以至猛然惊醒，睁开眼睛，面对他的却只有阴郁的现实。于是一种比他经历过的任何悲哀都更可怕的悲哀充满了他的全身。他找不到片刻安宁。他起身，回到卧榻，焦灼地等待天明。他记得他的梦，但他不相信它。他隐隐约约地感到，某处还存在着另一个人；但他那退化的种族已部分丧失了心灵感应的力量；也许还因为，女子对男子的吸引力，向来比男子对女子的更强。天亮了，当这最后一个男人看到古城的废墟在黎明的天幕上显现出来，当他发现自己与两个最后的死者孤独相伴时，他比任何时候都更清楚地认识到自己无可逃避的命运，于是决定立即了结这毫无希望、悲惨至极的生命。
-
-他走进实验室，找出一个他熟知其内容的瓶子，拔开瓶塞，举到唇边，要一饮而尽。可就在瓶子触到嘴唇的一刹那，他感到有一只手搭在了他的手臂上。
-
-他猛然转身。实验室里空无一人，画廊里也只有那两个死者。
-
-### V / V
-
-===Original===
-In the ruins of the other equatorial city, occupying a once submerged valley south of the island of Ceylon, was a young girl, whose mother and older sister had perished of consumption and cold, and who was now left alone, the last surviving member of the last family of the race. A few trees, of northern species, had been preserved under the spacious dome of glass, and beneath their scanty foliage, holding the cold hands of her mother who had died the night before, the young girl sat alone, doomed to death in the very flower of her age. The night was cold. In the sky above the full moon shone like a golden torch, but its yellow rays were as cold as the silver beams of the ancient Selene. In the vast room reigned the stillness and solitude of death, broken only by the young girl’s breathing, which seemed to animate the silence with the semblance of life.
-
-===Chinese===
-在另一座赤道城市的废墟里——那城市占据着锡兰岛以南一处曾经没入水中的谷地——住着一个少女。她的母亲和姐姐已死于痨病和寒冷，如今只剩她孤身一人，是这最后一个家族、也是人类最后一名幸存的成员。几棵北方树种的大树，保存在宽敞的玻璃穹顶之下；在它们稀疏的枝叶下，少女握着昨夜死去的母亲那双冰冷的手，独自坐着，正当年华便被判了死刑。夜是冷的。天上一轮满月，像一支金色的火炬；但它黄色的光辉，同古时塞勒涅（Selene）的银辉一样寒冷。广大的房间里弥漫着死亡的寂静与孤独，只有少女的呼吸打破它，仿佛以生命的模样唤醒这沉寂。
-
-===Original===
-She was not weeping. Her sixteen years contained more experience and knowledge than sixty years of the world’s prime. She knew that she was the sole survivor of this last group of human beings, and that every happiness, every joy and every hope had vanished forever. There was no present, no future; only solitude and silence, the physical and moral impossibility of life, and soon eternal sleep. She thought of the woman of bygone days, of those who had lived the real life of humanity, of lovers, wives and mothers, but to her red and tearless eyes appeared only images of death; while beyond the walls of glass stretched a barren desert, covered by the last ice and the last snow. Now her young heart beat violently in her breast, till her slender hands could no longer compress its tumult; and now life seemed arrested in her bosom, and every respiration suspended. If for a moment she fell asleep, in her dreams she played again with her laughing and carefree sister, while her mother sung in a pure and penetrating voice the beautiful inspirations of the last poets; and she seemed to see, once more, the last fêtes of a brilliant society, as if reflected from the surface of some distant mirror. Then, on awakening, these magic memories faded into the somber reality. Alone! Alone in the world, and tomorrow death, without having known life! To struggle against this unavoidable fate was useless; the decree of destiny was without appeal, and there was nothing to do but to submit, to await the inevitable end, since without food or air organic life was impossible—or else to anticipate death and deliver oneself at once from a joyless existence and a certain doom. She passed into the bathroom, where the warm water was still flowing, although the appliances which art had designed to supply the wants of life were no longer in working order; for the last remaining servants (descendants of ancient simian species, modified, as the human race had been, by the changing conditions of life,) had also succumbed to the insufficiency of water. She plunged into the perfumed bath, turned the key which regulated the supply of electricity derived from subterranean watercourses still unfrozen, and for a moment seemed to forget the decree of destiny in the enjoyment of this refreshing rest. Had any indiscreet spectator beheld her as, standing upon the bearskin before the large mirror, she began to arrange the tresses of her long auburn hair, he would have detected a smile upon her lips, showing that, for an instant, she was oblivious of her dark future. Passing into another room, she approached the apparatus which furnished the food of that time, extracted from the water, air, and the plants and fruits automatically cultivated in the greenhouses.
-
-===Chinese===
-她没有哭。她的十六个年头，比世界全盛时代的六十年容纳了更多的阅历与知识。她知道自己是这最后一群人中唯一的幸存者，知道一切幸福、一切欢乐、一切希望都已永远消逝。没有现在，没有未来；只有孤独与沉寂，身体与精神上生命的不可能，以及不久之后永恒的长眠。她想起往昔的女子，那些过着人类真实生活的人，情侣、妻子与母亲；但她那双红肿而无泪的眼睛里，浮现的只有死亡的景象；玻璃墙外，伸展着一片荒芜的沙漠，覆盖着最后的冰、最后的雪。时而，她年轻的心在胸中剧烈跳动，直到纤细的双手再也按不住它的激荡；时而，生命仿佛在她胸中停顿，每一次呼吸都中止了。倘若她一时睡去，梦中便又同欢笑无忧的姐姐嬉戏，母亲则以纯净而动人的歌喉，唱着最后一批诗人的美丽灵感；她还仿佛再度看见一个辉煌社交界的最后庆典，宛如映照在某面遥远的镜面上。随后，一觉醒来，这些魔幻的记忆便隐没于阴郁的现实。孤独！举世孤独，而明天就是死亡，却还不曾尝过生命！同这无可逃避的命运抗争是徒劳的；命运的判决不容上诉，除了俯首听命、等待必然的结局——因为没有食物和空气，有机的生命便不可能——便是抢先迎接死亡，立刻把自己从一个毫无欢乐的生命和注定的厄运中解脱出来。她走进浴室，温水仍在流淌，尽管那些为生活所需而设计的器械早已失灵；因为最后残存的仆人（古代猿类的后裔，像人类一样被变迁的生活条件所改变）也已死于水的匮乏。她浸入香馥的浴水，转动钥匙，接通从尚未冻结的地下水道引来的电流，在这提神休息的享受中，一时仿佛忘却了命运的判决。倘若有哪个冒失的旁观者看见她站在大镜子前的熊皮上，开始梳理她赤褐色长发的一绺绺发辫，便会察觉她唇边的一丝微笑，说明她一时忘却了自己黑暗的未来。她走进另一个房间，走向那台供给当时食物的机器——食物从水、空气以及温室里自动培育的植物和果实中制取。
-
-===Original===
-It was still in working order, like a clock which has been wound up. For thousands of years the genius of man had been almost exclusively applied to the struggle with destiny. The last remaining water had been forced to circulate in subterranean canals, where also the solar heat had been stored. The last animals had been trained to serve these machines, and the nutritious properties of the last plants had been utilized to the utmost. Men had finally succeeded in living upon almost nothing, so far as quantity was concerned; every newly discovered form of food being completely assimilable. Cities had finally been built of glass, open to the Sun, to which was conveyed every substance necessary to the synthesis of the food which replaced the products of nature. But as time passed, it became more and more difficult to obtain the necessaries of life. The mine was at last exhausted. Matter had been conquered by intelligence; but the day had come when intelligence itself was overmatched, when every worker had died at his post and the Earth’s storehouse had been depleted. Unwilling to abandon this desperate struggle, man had put forth every effort. But he could not prevent the Earth’s absorption of water, and the last resources of a science which seemed greater even than nature itself had been exhausted.
-
-===Chinese===
-那机器还在运转，像一座上了发条的钟。几千年来，人类的才智几乎全部投入了同命运的搏斗。最后的一点水被迫在地下沟渠中循环，太阳的热也被储存在那里。最后的动物被训练来伺候这些机器，最后的植物的营养特性被利用到了极致。就数量而言，人类终于做到了几乎不靠任何东西生活；每一种新发现的食物形态都能被完全同化。城市最终用玻璃建成，向太阳敞开，一切为合成食物——替代自然产物——所必需的物质都被输送到那里。但随着时间流逝，获取生活必需品越来越难。矿藏终于枯竭。物质已被智慧征服；但智慧本身力不从心的那一天到来了——每个劳动者都死在了自己的岗位上，地球的库藏已经耗尽。人类不愿放弃这场绝望的斗争，作出了每一分努力。但他无法阻止地球吸收水分；那门似乎比自然本身还要强大的科学，其最后的资源也已用尽。
-
-===Original===
-Eva returned to the body of her mother, and once more took the cold hands in her own. The psychic faculties of the race in these its latter days had acquired, as we have said, transcendent powers, and she thought for a moment to summon her mother from the tomb. It seemed to her as if she must have one more approving glance, one more counsel. A single idea took possession of her, so fascinating her that she even lost the desire to die. She saw afar the soul which should respond to her own. Every man belonging to that company of which she was the last survivor had died before her birth. Woman had outlived the sex once called strong. In the pictures upon the walls of the great library, in books, engravings and statues, she saw represented the great men of the city, but she had never seen a living man; and still dreaming, strange and disquieting forms passed before her. She was transported into an unknown and mysterious world, into a new life, and love did not seem to be yet wholly banished from earth. During the reign of cold, all electrical communication between the two last cities left upon the Earth had been interrupted. Their inhabitants could speak no more with each other, see each other no more, nor feel each other’s presence. Yet she was as well acquainted with the ocean city as if she had seen it, and when she fixed her eyes upon the great terrestrial globe suspended from the ceiling of the library, and then, closing them, concentrated all her will and psychic power upon the object of her thoughts, she acted at a distance as effectively, though in a different way, as in former days men had done when communicating with each other by electricity. She called, and felt that another heard and understood. The preceding night she had transported herself to the ancient city in which Omegar lived, and had appeared to him for an instant in a dream. That very morning she had witnessed his despairing act and by a supreme effort of the will had arrested his arm. And now, stretched in her chair beside the dead body of her mother, heavy with sleep, her solitary soul wandered in dreams above the ocean city, seeking the companionship of the only mate left upon the Earth. And far away, in that ocean city, Omegar heard her call. Slowly, as in a dream, he ascended the platform from which the airships used to take their flight. Yielding to a mysterious influence, he obeyed the distant summons. Speeding toward the west, the electric airship passed above the frozen regions of the tropics, once the site of the Pacific ocean, Polynesia, Malaisia and the Sunda islands, and stopped at the landing of the crystal palace. The young girl, startled from her dream by the traveller, who fell from the air at her feet, fled in terror to the farther end of the immense hall, lifting the heavy curtain of skin which separated it from the library. When the young man reached her side, he stopped, knelt, and took her hand in his, saying simply: “You called me. I have come.” And then he added: “I have known you for a long time. I knew that you existed, I have often seen you; you are the constant thought of my heart, but I did not dare to come.”
-
-===Chinese===
-伊娃（Eva）回到母亲遗体旁，又一次把那双冰冷的手握在自己手里。如前所述，人类的心灵官能在末期已获得超凡的力量，她一时起了念头，想把母亲从坟墓中唤回。她觉得仿佛必须再看一眼赞许的目光，再听一句叮嘱。一个念头攫住了她，那样令她着迷，以致连死的欲望都消失了。她远远望见了那颗应当回应她自己的灵魂。属于她所承继的那群人的男子，都在她出生之前死去。女子比那个曾被称作强壮的性别活得更久。在大图书馆墙壁上的画里，在书籍、版画和雕像中，她见过这座城市伟人的形象，但她从未见过一个活着的男人；于是在冥想之中，奇异而不安的形影从她眼前掠过。她被带入一个未知而神秘的世界，带入一种新的生命，爱似乎还没有完全从地球上放逐。寒冷统治期间，地球上最后剩下的两座城市之间的一切电气通信都中断了。两城的居民再不能彼此交谈，再不能相见，再不能感知彼此的存在。然而她对那座海洋之城了如指掌，仿佛亲眼见过；当她凝视着悬挂在图书馆天花板上的大地球仪，然后闭上眼睛，把全部意志和心灵力集中于她所思的对象时，她便在远处发生作用，效力不减当年人们用电互通音讯，只是方式不同。她呼唤着，并感到有一个人听见并理解了。前一夜，她曾把自己移送到欧米伽尔居住的古城，在一瞬的梦里向他显现。就在那天早晨，她目睹了他绝望的举动，以极度的意志努力按住了他的手臂。此刻，她躺在母亲遗体旁的椅中，睡意沉重，她孤独的灵魂在梦中飞越海洋之城，寻求地球上仅剩的伴侣的陪伴。而在远方，在那座海洋之城里，欧米伽尔听见了她的呼唤。慢慢地，如在梦中，他登上飞艇从前起飞的平台。他屈服于一种神秘的影响，服从了遥远的召唤。电飞艇向西疾驰，越过热带冰封的地域——昔日的太平洋、波利尼西亚、马来群岛和巽他群岛的故址——停在水晶宫的落客台上。少女被这位从空中跌落在她脚边的旅人从梦中惊起，惊恐地逃到大厅尽头的远处，掀起把大厅与图书馆隔开的沉重的皮帘。当青年男子走到她身边时，他停下脚步，跪了下来，把她的手握在自己手里，简单地说：「是你呼唤我。我来了。」随后他又说：「我认识你很久了。我知道你的存在，我时常看见你；你是我心中不变的思念，但我不敢前来。」
-
-===Original===
-She bade him rise, saying: “My friend, I know that we are alone in the world, and that we are about to die. A will stronger than my own compelled me to call you. It seemed as if it were the supreme desire of my mother, supreme even in death. See, she sleeps thus since yesterday. How long the night is!”
-
-The young man, kneeling, had taken the hand of the dead, and they both stood there beside the funeral couch, as if in prayer.
-
-He leaned gently toward the young girl, and their heads touched. He let fall the hand of the dead.
-
-Eva shuddered. “No,” she said.
-
-===Chinese===
-她请他起身，说：「我的朋友，我知道我们孤零零地活在这世上，也知道我们快要死了。一种比我更强的意志迫使我呼唤你。那仿佛是我母亲的至高意愿，至死不渝的意愿。看，她从昨天起就这样沉睡。夜多么漫长啊！」
-
-青年男子跪着，握住了死者的手；两人就这样并立在灵榻旁，仿佛在祈祷。
-
-他轻轻地俯向少女，两人的头彼此相触。他松开了死者的手。
-
-伊娃颤了一下。「不。」她说。
-
-===Original===
-Then, suddenly, he sprang to his feet in terror; the dead woman had revived. She had withdrawn the hand which he had taken in his own, and had opened her eyes. She made a movement, looking at them.
-
-“I wake from a strange dream,” she said, without seeming surprised at the presence of Omegar. “Behold, my children, my dream;” and she pointed to the planet Jupiter, shining with dazzling splendor in the sky.
-
-And as they gazed upon the star, to their astonished vision, it appeared to approach them, to grow larger, to take the place of the frozen scene about them.
-
-===Chinese===
-突然，他惊恐地跳了起来：死去的女人复活了。她抽回了被他握着的手，睁开了眼睛。她动了一动，望着他们。
-
-「我从一个奇怪的梦中醒来，」她说着，对欧米伽尔的在场似乎并不惊讶。「看哪，我的孩子们，我的梦；」她指着木星，它正以夺目的光辉闪耀在天上。
-
-当他们凝望这颗星辰时，在惊讶的目光中，它仿佛向他们逼近，变大，取代了他们四周冰封的景象。
-
-===Original===
-Its immense seas were covered with ships. Aerial fleets cleaved the air. The shores of its seas and the mouths of its great rivers were the scenes of a prodigious activity. Brilliant cities appeared, peopled by moving multitudes. Neither the details of their habitations nor the forms of these new beings could be distinguished, but one divined that here was a humanity quite different from ours, living in the bosom of another nature, having other senses at its disposal; and one felt also that this vast world was incomparably superior to the Earth.
-
-“Behold, where we shall be tomorrow!” said the dying woman. “We shall find there all the human race, perfected and transformed. Jupiter has received the inheritance of the Earth. Our world has accomplished its mission, and life is over here below. Farewell!”
-
-She stretched out her arms to them; they bent over her pale face and pressed a long kiss upon her forehead. But they perceived that this forehead was cold as marble, in spite of this strange awakening.
-
-The dead woman had closed her eyes, to open them no more.
-
-===Chinese===
-它浩瀚的海洋上覆满了船只。空中舰队划破长空。海岸和大河的河口是一派惊人的繁忙。辉煌的城市显现出来，人群熙攘往来。他们的居所的细节和这些新生命的形态都分辨不清，但人们可以感悟到：这里有一个与我们截然不同的人类，生活在另一种自然的怀抱中，拥有别样的感官；人们还能感到，这个浩大的世界远胜于地球，无与伦比。
-
-「看哪，明天我们将到那里去！」垂死的女人说。「我们将在那里找到整个人类，完善了的、蜕变了的。木星继承了地球的遗产。我们的世界已经完成了它的使命，下界生命已经终结。别了！」
-
-她向他们伸出双臂；两人俯向她苍白的脸，在她额上印下长长的一吻。但他们发觉，尽管有这样奇异的苏醒，那额头已冷得像大理石。
-
-死去的女人阖上了双眼，再也没有睁开。
-
-### VI / VI
-
-===Original===
-It is sweet to live. Love atones for every loss; in its joys all else is forgotten. Ineffable music of the heart, thy divine melody fills the soul with an ecstasy of infinite happiness! What illustrious historians have celebrated the heroes of the world’s progress, the glories of war, the conquests of mind and of spirit! Yet after so many centuries of labor and struggle, there remained only two palpitating hearts, the kisses of two lovers. All had perished except love; and love, the supreme sentiment, endured, shining like an inextinguishable beacon over the immense ocean of the vanished ages.
-
-Death! They did not dream of it. Did they not suffice for each other? What if the cold froze their very marrow? Did they not possess in their hearts a warmth which defied the cold of nature? Did not the sun still shine gloriously, and was not the final doom of the world yet far distant? Omegar bent every energy to the maintenance of the marvellous system which had been devised for the automatic extraction by chemical processes of the nutritive principles of the air, water and plants, and in this he seemed to be successful. So in other days, after the fall of the Roman empire, the barbarians had been seen to utilize during centuries the aqueducts, baths and thermal springs, all the creations of the civilization of the Caesars, and to draw from a vanished industry the sources of their own strength.
-
-===Chinese===
-活着是甜美的。爱补偿了一切损失；在爱的欢乐里，其余的一切都被忘却。心之无法言说的音乐啊，你神圣的旋律以无尽幸福的狂喜充满灵魂！多少显赫的史家歌颂过世界进步的英雄、战争的荣光、心智与精神的征服！然而，在这么多世纪的劳作与斗争之后，剩下的只有两颗跳动的心，一对恋人的吻。一切都消亡了，唯独爱还在；爱，这至高的情感，依然长存，像一座不灭的灯塔，闪耀在消逝诸纪元的浩瀚海洋之上。
-
-死亡！他们连想都不去想它。他们彼此拥有，难道还不够吗？哪怕严寒冻彻骨髓又算得了什么？他们心中不是怀着一股蔑视天然严寒的暖意吗？太阳不是依然辉煌地照耀，世界最终的劫数不是还很遥远吗？欧米伽尔把全部精力用来维护那套奇妙的系统——它以化学方法自动地从空气、水和植物中提取营养要素——在这上面他似乎还算成功。正如罗马帝国覆亡之后的其他时代，人们曾看见蛮族在几个世纪里享用高架引水渠、浴场和温泉，享用恺撒们文明的一切创造，从一门消失的工业中汲取自身力量的源泉。
-
-===Original===
-But one day, wonderful as it was, this system gave out. The subterranean waters themselves ceased to flow. The soil was frozen to a great depth. The rays of the sun still warmed the air within the glass-covered dwellings, but no plant could live longer; the supply of water was exhausted.
-
-The combined efforts of science and industry were impotent to give to the atmosphere the nutritive qualities possessed by those of other worlds, and the human organism constantly clamored for the regenerating principles which, as we have seen, had been derived from the air, water and plants. These sources were now exhausted.
-
-===Chinese===
-然而有一天，这系统再奇妙，也耗竭了。连地下水也停止了流动。土壤冻结到了极深处。太阳的光线还能温暖玻璃穹顶居所内的空气，但再也没有植物能活下去；水的供给已经枯竭。
-
-科学与工业合力，也无法赋予这大气以别的世界的大气所具有的营养特性，而人的机体不断渴求那些再生的要素——如我们所见，它们一向取自空气、水和植物。这些源泉如今都枯竭了。
-
-===Original===
-This last human pair struggled against these insurmountable obstacles, and recognized the uselessness of farther contest, yet they were not resigned to death. Before knowing each other they had awaited it fearlessly. Now each wished to defend the other, the beloved one, against pitiless destiny. The very idea of seeing Omegar lying inanimate beside her, filled Eva with such anguish that she could not bear the thought. And he, too, vainly longed to carry away his well beloved from a world doomed to decay, to fly with her to that brilliant Jupiter which awaited them, and not to abandon to the Earth the body he adored.
-
-He thought that, perhaps, there still existed, somewhere upon the Earth, a spot which had retained a little of that life-giving water without which existence was impossible; and, although already they were both almost without strength, he formed the supreme resolution of setting out to seek for it. The electric aeronef was still in working order. Forsaking the city which was now only a tomb, the two last survivors of a vanished humanity abandoned these inhospitable regions and set out to seek some unknown oasis.
-
-===Chinese===
-这最后的一对人与这些无法逾越的障碍搏斗，认识到再斗下去也是徒劳，但他们不肯向死亡低头。相识之前，他们曾无畏地等待死亡。如今，每个人都想保卫对方、保卫所爱的人，抵御无情的命运。一想到欧米伽尔没有生气地躺在自己身旁，伊娃便充满无法承受的痛楚。而他也徒然渴望把心爱的人从一个注定衰朽的世界带走，同她一起飞向那颗等待着他们的辉煌的木星，不肯让他所崇拜的躯体留给地球。
-
-他想，地球上或许还有什么地方，存留着一点那赋予生命的水——没有它，生存便不可能——于是，尽管两人都几乎没有了力气，他下定了最后的决心：出发去找。电飞行器还能运转。这两位消失了的人类最后的幸存者，抛下那座如今只是坟墓的城市，离开这些不宜居住的地区，启程去寻找某处未知的绿洲。
-
-===Original===
-The ancient kingdoms of the world passed under their feet. They saw the remains of great cities, made illustrious by the splendors of civilization, lying in ruins along the equator. The silence of death covered them all. Omegar recognized the ancient city which he had recently left, but he knew that there, also the supreme source of life was lacking, and they did not stop. They traversed thus, in their solitary airship, the regions which had witnessed the last stages of the life of humanity; but death, and silence, and the frozen desert was everywhere. No more fields, no more vegetation; the watercourses were visible as on a map, and it was evident that along their banks life had been prolonged; but they were now dried up forever. And when, at times, some motionless lake was distinguished in the lower level, it was like a lake of stone; for even at the equator the sun was powerless to melt the eternal ice. A kind of bear, with long fur, was still to be seen wandering over the frozen earth, seeking in the crevices of the rocks its scanty vegetable food. From time to time, also, they descried a kind of penguin and sea-cows walking upon the ice, and large, gray polar birds in awkward flight, or alighting mournfully.
-
-===Chinese===
-世界古昔的王国从他们脚下掠过。他们看见大城市的残迹——曾因文明的辉煌而显赫——沿着赤道躺卧在废墟中。死亡的寂静笼罩着这一切。欧米伽尔认出了他不久前才离开的那座古城，但他知道那里也同样缺少生命的至高源泉，他们没有停留。他们就这样乘着孤独的飞艇，飞越了目睹人类生命最后阶段的那些地区；然而死亡、沉寂和冰封的荒漠无处不在。再没有田畴，再没有植被；水道像地图上一样清晰可辨，显然沿河两岸生命曾延续得更久；但如今它们已永远干涸。时而，在低洼处还能辨认出一片凝然不动的湖，那湖像一片石头；因为即使在赤道，太阳也无力融化那永恒的冰。还能看见一种长毛的熊在冻土上游荡，在岩石的缝隙里寻找它可怜的植物食粮。他们还不时瞥见一种企鹅和海牛在冰上行走，还有灰色的大极地鸟笨拙地飞着，或凄然栖落。
-
-===Original===
-Nowhere was the sought-for oasis found. The Earth was indeed dead.
-
-Night came. Not a cloud obscured the sky. A warmer current from the south had carried them over what was formerly Africa, now a frozen waste. The mechanism of the aeronef had ceased to work. Exhausted by cold rather than by hunger, they threw themselves upon the bearskins in the bottom of the car.
-
-Perceiving a ruin, they alighted. It was an immense quadrangular base, revealing traces of an enormous stone stairway. It was still possible to recognize one of the ancient Egyptian pyramids which, in the middle of the desert, survived the civilization which it represented. With all Egypt, Nubia and Abyssinia, it had sunk below the level of the sea, and had afterwards emerged into the light and been restored in the heart of a new capital by a new civilization, more brilliant than that of Thebes and of Memphis, and finally had been again abandoned to the desert. It was the only remaining monument of the earlier life of humanity, and owed its stability to its geometric form.
-
-===Chinese===
-哪里也找不到要找的绿洲。地球确乎死了。
-
-夜来了。天空没有一丝云。一股来自南方的暖气流把他们带到了昔日的非洲上空——如今是一片冰封的荒原。飞行器的机械停止了运转。他们与其说是饿，不如说是冻得筋疲力尽，扑倒在吊舱底部的熊皮上。
-
-望见一处废墟，他们落了下来。那是一个巨大的四方形基座，显出一条庞大石阶的痕迹。还能认出这是一座古埃及金字塔；它在大漠中央，比它所代表的文明活得更久。它同整个埃及、努比亚和阿比西尼亚一起，曾沉入海平面之下，后来又重新露出天日，在一座新都城的心脏被一个比底比斯和孟菲斯更辉煌的新文明修复，最终又被弃还给沙漠。它是人类早期生活仅存的纪念物，其稳固全靠它的几何形态。
-
-===Original===
-“Let us rest here,” said Eva, “since we are doomed to die. Who, indeed, has escaped death? Let me die in peace in your arms.”
-
-They sought a corner of the ruin and sat down beside each other, face to face with the silent desert. The young girl cowered upon the ground, pressing her husband in her arms, still striving with all her might against the penetrating cold. He drew her to his heart, and warmed her with his kisses.
-
-“I love you, and I am dying,” she said. “But, no, we will not die. See that star, which calls us!”
-
-===Chinese===
-「我们就在这里歇息吧，」伊娃说，「既然我们注定要死。谁又能逃过死亡呢？让我在你的怀抱里安然死去。」
-
-他们在废墟中寻了个角落，并肩坐下，面对沉默的沙漠。少女蜷缩在地上，把丈夫搂在怀中，仍在全力抵御那刺骨的严寒。他把她搂上心头，用吻温暖她。
-
-「我爱你，我快死了，」她说。「可是不，我们不会死。看那颗星，它在召唤我们！」
-
-===Original===
-At the same moment they heard behind them a slight noise, issuing from the ancient tomb of Cheops, a noise like that the wind makes in the leaves. Shuddering, they turned, together, in the direction whence the sound came. A white shadow, which seemed to be self-luminous, for the night was already dark and there was no moon, glided rather than walked toward them, and stopped before their astonished eyes.
-
-“Fear nothing,” it said. “I come to seek you. No, you shall not die. No one has ever died. Time flows into eternity; eternity remains.
-
-“I was Cheops, King of Egypt, and I reigned over this country in the early days of the world. As a slave, I have since expiated my crimes in many existences, and when at length my soul deserved immortality I lived upon Neptune, Ganymede, Rhea, Titan, Saturn, Mars, and other worlds as yet unknown to you. Jupiter is now my home. In the days of humanity’s greatness, Jupiter was not habitable for intelligent beings. It was passing through the necessary stages of preparation. Now this immense world is the heir to all human achievement. Worlds succeed each other in time as in space. All is eternal, and merges into the divine. Confide in me, and follow me.”
-
-===Chinese===
-就在同一刻，他们听见身后传来一阵轻微的响动，出自基奥普斯（Cheops）的古墓，一种像风拂树叶的声响。他们战栗着，一同朝声音来处转过身去。一个白色的影子，仿佛自行发光——夜已黑，又没有月亮——与其说是走来，不如说是飘到他们跟前，停在他们惊讶的目光之前。
-
-「不要怕，」它说。「我来寻找你们。不，你们不会死。从来没有人死过。时间流入永恒；永恒长存。
-
-「我曾是在埃及王基奥普斯，在世界之初统治过这个国度。此后我做过奴隶，在多次轮回中赎了我的罪；当我的灵魂终于配得上不朽时，我先后生活在海王星、木卫三、土卫五、土卫六、土星、火星以及其他你们还不知道的世界上。如今木星是我的家园。在人类伟大的时代，木星还不宜于智慧生命居住。它正经历必不可少的准备阶段。如今这个浩大的世界是人类一切成就的继承者。诸世界在时间中相续，一如在空间中相续。一切皆永恒，并融入神性。信赖我，跟我来。」
-
-===Original===
-And as the old Pharaoh was still speaking, they felt a delicious fluid penetrate their souls, as sometimes the ear is filled with an exquisite melody. A sense of calm and transcendent happiness flowed in their veins. Never, in any dream, in any ecstasy, had they ever experienced such joy.
-
-Eva pressed Omegar in her arms. “I love you,” she repeated. Her voice was only a breath. He touched his lips to her already cold mouth, and heard them murmur: “How I could have loved!”
-
-===Chinese===
-老法老还在说话时，他们感到一股甜美的流渗入灵魂，就像耳朵有时被一段精妙的旋律充满。一种平静而超凡的幸福感流进他们的血脉。无论哪个梦、哪次狂喜，他们都不曾体验过这样的欢乐。
-
-伊娃把欧米伽尔紧搂在怀中。「我爱你，」她重复着。她的声音只剩一口气。他把唇贴上她已然冰凉的嘴，听见唇间低语：「我本可以多么爱你！」
-
-===Original===
-Jupiter was shining majestically above them, and in the glorious light of his rays their sight grew dim and their eyes gently closed.
-
-The spectre rose into space and vanished. And one to whom it is given to see, not with the bodily eyes, which perceive only material vibrations, but with the eyes of the soul, which perceive psychical vibrations, might have seen two small flames shining side by side, united by a common attraction, and rising, together with the phantom, into the heavens.
-
-===Chinese===
-木星在他们头顶庄严地照耀；在它光辉的射线里，他们的视力渐渐模糊，双眼轻轻地阖上了。
-
-幽灵升入太空，消失了。而凡是有幸不用肉眼——那只能感知物质振动——而用灵魂之眼——那能感知心灵振动——去看的人，本可以看见两簇小小的火焰并肩闪耀，被共同的引力联结着，随那幽灵一起升入天宇。
-
-## Endnotes / 尾注
-
-===Original===
-1. For about 300 years the observatory of Paris had ceased to be an observing station, and had been perpetuated only as the central administrative bureau of French astronomy. Astronomical observations were made under far more satisfactory conditions upon mountain summits in a pure atmosphere, free from disturbing influences. Observers were in direct and constant communication by telephone with the central office, whose instruments were used only to verify certain discoveries or to satisfy the curiosity of savants detained in Paris by their sedentary occupation. ↩︎
-
-2. It is needless to remind the reader that the language of the twenty-fifth century is here translated into that of the nineteenth. ↩︎
-
-3. St. Matthew, xxiv and xvi; St. Mark, xiii; St. Luke, xvii and xxi. ↩︎
-
-===Chinese===
-1. 大约三百年来，巴黎天文台已不再是观测站，仅作为法兰西天文学的中央行政局而延续。天文观测在纯净大气、不受干扰的高山之巅，以远为满意的条件进行。观测者们通过电话与中央办公室保持直接而持续的联系，后者的仪器只用来验证某些发现，或满足那些因案牍工作滞留巴黎的学者的好奇心。 ↩︎
-
-2. 无须提醒读者，二十五世纪的语言在此已译为十九世纪的语言。 ↩︎
-
-3. 《马太福音》第二十四、十六章；《马可福音》第十三章；《路加福音》第十七、二十一章。 ↩︎
-
-===Original===
-4. In the nineteenth century, researches in natural history had revealed the fact that secular vertical oscillations, vary with the locality, were taking place in the earth’s crust, and had proved that, from prehistoric times, the soil of western and southern France had been slowly sinking and the sea slowly gaining upon the land. One after another, the islands of Jersey, of Minquiers, of Chaussey, of Écrehou, of Cezembre, of Mont-Saint-Michel, had been detached from the continent by the sea; the cities of Is, Helion, Tommen, Portzmeûr, Harbour, Saint Louis, Monny, Bourgneuf, La Feillette, Paluel and Nazado had been buried beneath its waves, and the Armorican peninsula had slowly retreated before the advancing waters. The hour of this invasion by the sea had struck, from century to century, also for Herbavilla; to the west of Nantes; for Saint-Denis-Chef-de-Caux, to the north of Havre; for Saint-Etienne-de-Paluel and for Gardoine, to the north of Dol; for Tolente, to the west of Brest; more than eighty habitable cities of Holland had been submerged in the eleventh century, etc., etc. In other regions the reverse had taken place, and the sea had retired; but to the north and west of Paris this double action of the subsidence of the land and the wearing away of the shores had, in less than seven thousand years, made Paris accessible to ships of the greatest tonnage. ↩︎
-
-===Chinese===
-4. 十九世纪，博物学的研究已经揭示：地壳中正在发生因地而异的长期垂直振荡，并已证明自史前时代以来，法兰西西部和南部的土壤一直在缓慢下沉，大海在缓慢向陆地进逼。泽西岛、曼基耶、肖塞、埃克雷奥、塞泽姆布尔、圣米歇尔山诸岛相继被海水分割出大陆；伊斯、埃利翁、托门、波尔兹默、哈尔布尔、圣路易、莫尼、布尔讷夫、拉费耶特、帕吕埃尔和纳扎多等城市已被海浪埋没，阿摩里卡半岛在上涨的海水面前缓缓后退。这场大海入侵的钟点，一个世纪又一个世纪地，也为埃尔巴维拉（南特以西）、圣但尼-舍夫-德科（勒阿弗尔以北）、圣艾蒂安-德帕吕埃尔与加尔杜瓦讷（多勒以北）、托朗特（布雷斯特以西）敲响；荷兰八十多座可居住的城市已在十一世纪被淹没，等等，等等。在另一些地区则发生了相反的情形，大海退去；但在巴黎以北和以西，陆地下沉与海岸侵蚀的双重作用，在不到七千年里，已使最大吨位的船舶能够驶抵巴黎。 ↩︎
-
-===Original===
-5. Of all terrestrial substances water has the greatest specific heat. It cools more slowly than any other. Its specific heat is four times greater than that of air. When the temperature of a kilogram of water falls one degree, it raises the temperature of four kilograms of air one degree. But water is seven hundred and seventy times heavier than air, so that if we compare two equal volumes of water and air, we find that a cubic meter of water, in losing one degree of temperature, raises the temperature of seven hundred and seventy times four, or 3080 cubic meters of air by the same amount. This is the explanation of the influence of the sea in modifying the climate of continents. The heat of summer is stored in the ocean and is slowly given out in winter. This explains why islands and seashores have no extremes of climate. The heat of summer is tempered by the breezes, and the cold of winter is alleviated by the heat stored in the water. ↩︎
-
-6. Many readers will regard this climate quite bearable, inasmuch, as in our own day regions may be cited whose mean temperature is much lower, yet which are nevertheless habitable, as, for example, Verchnoiansk, whose mean annual temperature is −19.3°. But in these regions there is a summer during which the ice melts; and if in January the temperature falls to −60°, and even lower, in July they enjoy a temperature of fifteen and twenty degrees above zero. But at the stage which we have now reached in the history of the world, this mean temperature of the equatorial zone was constant, and it was impossible for ice ever to melt again. ↩︎
-
-===Chinese===
-5. 在一切地上的物质中，水的比热最大。它比任何其他物质冷却得都慢。它的比热是空气的四倍。当一公斤水的温度降低一度时，它能使四公斤空气的温度升高一度。但水比空气重七百七十倍，因此若比较相同体积的水和空气，我们会发现一立方米的水在失去一度温度时，能使七百七十乘四即3080立方米的空气升高同样的温度。这就解释了海洋之所以能调节大陆气候的缘由。夏天的热量储存在海洋里，冬天缓缓释放。这解释了为什么岛屿和海岸没有气候的极端。夏热为清风所缓和，冬寒为水中储存的热所减轻。 ↩︎
-
-6. 许多读者会认为这种气候相当可以忍受，因为在我们今天，可以举出一些平均温度低得多却仍可居住的地区，例如维尔霍扬斯克（Verchnoiansk），其年平均温度为零下19.3度。但在这些地区，夏天冰会融化；哪怕一月气温降到零下60度甚至更低，七月里仍能享受零上十五至二十度的温度。但在我们此刻所及的世界历史阶段，这一赤道地带的平均温度是恒定的，冰再也不可能融化了。 ↩︎
-
-## Epilogue / 尾声
-
-===Original===
-> “And the angel lifted up his hand to heaven and sware by Him that liveth forever and ever that there should be time no longer.”
-> — Rev. 10:6
-
-===Chinese===
-> 「天使向天举起手来，指着那位永永远远活着的起誓说：不再有时日了。」
-> ——《启示录》10:6
-
-### Φ / Φ
-
-===Original===
-The Earth was dead. The other planets also had died one after the other. The Sun was extinguished. But the stars still shone; there were still suns and worlds.
-
-In the measureless duration of eternity, time, an essentially relative conception, is determined by each world, and even in each world this conception is dependent upon the consciousness of the individual. Each world measures its own duration. The year of the Earth is not that of Neptune. The latter is 164 times the former, and yet is not longer relatively to the absolute. There is no common measure between time and eternity. In empty space there is no time, no years, no centuries; only the possibility of a measurement of time which becomes real the moment a revolving world appears. Without some periodic motion no conception whatever of time is possible.
-
-===Chinese===
-地球死了。其他行星也相继死去。太阳熄灭了。但群星仍在闪耀；宇宙中仍有太阳和世界。
-
-在永恒那不可度量的绵延中，时间——一个本质上是相对的概念——由每个世界各自确定；甚至在同一个世界里，这一概念也取决于个体的意识。每个世界量度自己的绵延。地球的一年不同于海王星的一年。后者是前者的164倍，但相对于绝对而言并不更长。时间与永恒之间没有公度。在空虚的空间里没有时间，没有年，没有世纪；只有量度时间的可能性——一旦出现一个旋转的世界，这可能性便成为现实。没有某种周期运动，就不可能有任何时间概念。
-
-===Original===
-The Earth no longer existed, nor her celestial companion, the little isle of Mars, nor the beautiful sphere of Venus, nor the colossal world of Jupiter, nor the strange universe of Saturn, which had lost its rings, nor the slow-moving Uranus and Neptune—not even the glorious Sun, in whose fecundating heat these mansions of the heavens had basked for so many centuries. The Sun was a dark ball, the planets also; and still this invisible system sped on in the glacial cold of starry space. So far as life is concerned, all these worlds were dead, did not exist. They survived their past history like the ruins of the dead cities of Assyria which the archaeologist uncovers in the desert, moving on their way in darkness through the invisible and the unknown.
-
-===Chinese===
-地球不复存在了，连同它的天侣们：小小的火星之岛、美丽的金星之球、木星那巨大的世界、失去了光环的土星的奇境、迟缓的天王星与海王星——连那颗辉煌的太阳也不在了，天宇中的这些邸宅，曾有多少个世纪沐浴在他赋育生命的热量之中。太阳成了一个黑球，行星也一样；而这看不见的体系，依然在繁星空间的严寒中疾驰。就生命而言，所有这些世界都已死去，都已不存在。它们像考古学家在大漠中发掘出的亚述死城的废墟一样，守着自己的往史，在黑暗中穿行于不可见与未知之中。
-
-===Original===
-No genius, no magician could recall the vanished past, when the Earth floated bathed in light, with its broad green fields waking to the morning sun, its rivers winding like long serpents through the verdant meadows, its woods alive with the songs of birds, its forests filled with deep and mysterious shadows, its seas heaving with the tides or roaring in the tempest, its mountain slopes furrowed with rushing streams and cascades, its gardens enameled with flowers, its nests of birds and cradles of children, and its toiling population, whose activity had transformed it and who lived so joyously a life perpetuated by the delights of an endless love. All this happiness seemed eternal. What has become of those mornings and evenings, of those flowers and those lovers, of that light and perfume, of those harmonies and joys, of those beauties and dreams? All is dead, has disappeared in the darkness of night.
-
-===Chinese===
-任何天才、任何魔法师都无法召回那消逝的过去——那时地球漂浮着，沐浴在光明之中，宽阔的绿野迎着朝阳苏醒，河流像长蛇蜿蜒穿过青翠的草场，树林里满是鸟儿的歌唱，森林里充满深邃神秘的暗影，海洋随潮涌动或在风暴中咆哮，山坡被奔流的溪涧和瀑布犁出沟壑，花园里缀满如珐琅的花朵，有鸟儿的巢、婴孩的摇篮，还有辛劳的人民——他们的活动改变了地球，他们活得那样欢欣，一种由无尽之爱的欢愉延续着的生命。这一切幸福看似永恒。那些清晨与黄昏、那些花朵与恋人、那光与芳馨、那些和声与欢乐、那些美与梦，如今何在？一切都死了，都消失在夜的黑暗里。
-
-===Original===
-The world dead, all the planets dead, the Sun extinguished. The solar system annihilated, time itself suspended.
-
-Time lapses into eternity. But eternity remains, and time is born again.
-
-Before the existence of the Earth, throughout an eternity, suns and worlds existed, peopled with beings like ourselves. Millions of years before the Earth was, they were. The past of the universe has been as brilliant as the present, the future will be as the past, the present is of no importance.
-
-===Chinese===
-世界死了，所有的行星死了，太阳熄灭了。太阳系湮灭了，时间本身也悬搁了。
-
-时间流逝入永恒。但永恒长存，时间再度诞生。
-
-在地球存在之前，在整个永恒之中，就存在着太阳和世界，栖息着像我们一样的生命。在地球诞生的几百万年前，它们已在。宇宙的过去与现在一样辉煌，未来将与过去一样，而现在无关紧要。
-
-===Original===
-In examining the past history of the Earth, we might go back to a time when our planet shone in space, a veritable sun, appearing as Jupiter and Saturn do now, shrouded in a dense atmosphere charged with warm vapors; and we might follow all its transformations down to the period of man. We have seen that when its heat was entirely dissipated, its waters absorbed, the aqueous vapor of its atmosphere gone, and this atmosphere itself more or less absorbed, our planet must have presented the appearance of those great lunar deserts seen through the telescope (with certain differences due to the action of causes peculiar to the Earth), with its final geographical configurations, its dried-up shores and watercourses, a planetary corpse, a dead and frozen world. It still bears, however, within its bosom an unexpended energy—that of its motion of translation about the Sun, an energy which, transformed into heat by the sudden destruction of its motion, would suffice to melt it and to reduce it, in part, to a state of vapor, thus inaugurating a new epoch; but for an instant only, for, if this motion of translation were destroyed, the Earth would fall into the Sun and its independent existence would come to an end. If suddenly arrested it would move in a straight line toward the Sun, with an increasing velocity, and reach the Sun in sixty-five days; were its motion gradually arrested, it would move in a spiral, to be swallowed up, at last, in the central luminary.
-
-The entire history of terrestrial life is before our eyes. It has its commencement and its end; and its duration, however many the centuries which compose it, is preceded and followed by eternity—is, indeed, but a single instant lost in eternity.
-
-For a long time after the Earth had ceased to be the abode of life, the colossal worlds of Jupiter and Saturn, passing more slowly from their solar to their planetary stage, reigned in their turn among the planets, with the splendor of a vitality incomparably superior to that of our Earth. But they, also, waxed old and descended into the night of the tomb.
-
-===Chinese===
-考察地球的既往，我们可以回到这样一段时间：我们的行星在太空中闪耀，是一颗真正的太阳，外观一如现在的木星和土星，裹着饱含暖雾的稠密大气；我们可以追随它的种种变迁，直到人类的时代。我们已经看到，当它的热完全消散、水被吸收、大气中的水汽散尽、大气本身也被或多或少吸收之后，我们的行星想必呈现出的模样，正是望远镜里那些广袤的月球荒漠的样子（由于地球特有因素的作用，略有差异）：带着它最后的地理轮廓、干涸的海岸与水道，一具行星的尸体，一个死寂冰封的世界。然而它的怀抱里还存着一份未耗尽的能量——绕太阳公转的能量；这份能量若因运动的骤然毁灭而转化为热，足以把它熔化，并使它部分化为蒸气，从而开启一个新纪元；但这只能维持一瞬，因为公转一旦被摧毁，地球便会坠入太阳，它的独立存在便告终结。倘若突然被遏止，它将沿直线向太阳坠落，速度越来越快，六十五天抵达太阳；倘若它的运动被逐渐遏止，它将沿螺旋线运行，最终被中央的巨星吞没。
-
-地球生命的全部历史就在我们眼前。它有开端，有终结；它的绵延，无论由多少个世纪组成，前其后后都是永恒——其实不过是迷失在永恒中的一瞬。
-
-在地球不再是生命居所之后的很长时间里，木星和土星这些巨大的世界，较慢地从太阳阶段过渡到行星阶段，轮到它们在诸行星中称雄，焕发着远胜地球的生命力的光辉。但它们也衰老了，坠入了坟墓之夜。
-
-### Χ / Χ
-
-===Original===
-Had the Earth, like Jupiter, for example, retained long enough the elements of life, death would have come only with the extinction of the Sun. But the length of the life of a world is proportional to its size and its elements of vitality.
-
-The solar heat is due to two principal causes—the condensation of the original nebula, and the fall of meteorites. According to the best established calculations of thermodynamics, the former has produced a quantity of heat eighteen million times greater than that which the Sun radiates yearly, supposing the original nebula was cold, which there is no reason to believe was the case. It is, therefore, certain that the solar temperature produced by this condensation far exceeded the above. If condensation continues, the radiation of heat may go on for centuries without loss.
-
-===Chinese===
-倘若地球，比如像木星那样，把生命的要素保有得足够长久，死亡便只会随太阳的熄灭而来。但一个世界的寿命，与它的大小及其生命力要素成正比。
-
-太阳的热源自两个主要成因——原始星云的凝聚，和陨石的坠落。依照热力学最可靠的计算，前者产生的热量，是太阳每年辐射热量的1800万倍——这是假定原始星云是冷的，而我们没有理由相信情况如此。因此可以肯定，这一凝聚所产生的太阳温度远超上述数字。倘若凝聚继续下去，热的辐射可以历尽世纪而不衰减。
-
-===Original===
-The heat emitted every second is equal to that which would result from the combustion of eleven quadrillions six hundred thousand milliards of tons of coal burning at once! The Earth intercepts only one five hundredth millionth part of the radiant heat, and this one five hundredth millionth suffices to maintain all terrestrial life. Of sixty-seven millions of light and heat rays which the Sun radiates into space, only one is received and utilized by the planets.
-
-Well! to maintain this source of heat it is only necessary that the rate of condensation should be such that the Sun’s diameter should decrease seventy-seven meters a year, or one kilometer in thirteen years. This contraction is so gradual that it would be wholly imperceptible. Nine thousand five hundred years would be required to reduce the diameter by one single second of arc. Even if the Sun be actually in a gaseous state, its temperature, so far from growing less, or even remaining stationary, would increase by the very fact of contraction; for if on the one hand the temperature of a gaseous body falls when it condenses, on the other hand the heat generated by contraction is more than sufficient to prevent a fall in temperature, and the amount of heat increases until a liquid state is reached. The Sun seems to have reached this stage.
-
-===Chinese===
-太阳每秒发出的热，等于一万一千六百万亿吨煤同时燃烧所产生的热！地球只截获辐射热的两亿分之一，而这两亿分之一就足以维持全部地球生命。太阳向空间辐射的每六千七百万道光与热线中，只有一道被行星接收和利用。
-
-好！要维持这个热源，只需凝聚的速率恰好使太阳的直径每年缩短七十七米，即十三年缩短一公里。这种收缩极其缓慢，将完全无法察觉。要把直径缩小一角秒，需要九千五百年。即使太阳确实处于气态，它的温度非但不会降低、甚至不会保持不变，反而会因收缩而升高；因为气体凝聚时温度固然下降，但另一方面，凝聚所产生的热又足以阻止温度下降，热量不断增加，直到达到液态。太阳似乎已到了这一阶段。
-
-===Original===
-The condensation of the Sun, whose density is only one-fourth that of the Earth, may thus of itself maintain for centuries, at least for ten million years, the light and heat of this brilliant star. But we have just spoken of a second source of heat: the fall of meteorites. One hundred and forty-six million meteorites fall upon the Earth yearly. A vastly greater number fall into the Sun, because of its greater attraction. If their mass equals about the one hundredth part of the mass of the Earth, their fall would suffice to maintain the temperature—not by their combustion, for if the Sun itself was being consumed it would not have lasted more than six thousand years, but by the sudden transformation of the energy of motion into heat, the velocity of impact being 650,000 meters per second, so great is the solar attraction.
-
-If the Earth should fall into the Sun, it would make good for ninety-five years the actual loss of solar energy; Venus would make good this loss for eighty-four years; Mercury for seven; Mars for thirteen; Jupiter for 32,254; Saturn for 9652; Uranus for 1610; and Neptune for 1890 years. That is to say, the fall of all the planets into the Sun would produce heat enough to maintain the present rate of expenditure for about 46,000 years.
-
-===Chinese===
-太阳的密度仅为地球的四分之一，仅凭它的凝聚，便可以把这颗辉煌星辰的光和热维持若干世纪——至少一千万年。但我们刚才还谈到第二个热源：陨石的坠落。每年有一亿四千六百万颗陨石落到地球上。落入太阳的要多得多，因为太阳的引力更大。倘若陨石的总质量约为地球质量的一百分之一，它们的坠落便足以维持太阳的温度——不是靠燃烧，因为倘若太阳自身在被烧掉，它撑不过六千年——而是靠运动能向热的骤然转化；太阳引力如此之大，撞击速度高达每秒65万米。
-
-倘若地球坠入太阳，可补偿太阳能量现时损失九十五年；金星可补偿此损失八十四年；水星七年；火星十三年；木星32,254年；土星9652年；天王星1610年；海王星1890年。也就是说，所有行星坠入太阳所产生的热，约可维持现今的消耗速率46,000年。
-
-===Original===
-It is therefore certain that the fall of meteors greatly lengthens the life of the Sun. One thirty-third millionth of the solar mass added each year would compensate for the loss, and half of this would be sufficient if we admit that condensation shares equally with the fall of meteorites in the maintenance of solar heat; centuries would have to pass before any acceleration of the planets’ velocities would be apparent.
-
-Owing to these two causes alone we may, therefore, admit a future for the Sun of at least twenty million years; and this period cannot but be increased by other unknown causes, to say nothing of an encounter with a swarm of meteorites.
-
-The Sun therefore was the last living member of the system; the last animated by the warmth of life.
-
-===Chinese===
-因此可以肯定，陨石的坠落大大延长了太阳的寿命。每年只需补入太阳质量的三千三百万分之一即可补偿损耗；倘若我们承认凝聚与陨石坠落同等分担太阳热的维持，那么一半就够了；行星速度要出现任何可察觉的加快，还得过去许多个世纪。
-
-因此，单凭这两个成因，我们便可承认太阳至少还有两千万年的未来；这一期限还必定会被其他未知原因所延长，更不必说与陨石群相遇的情形了。
-
-于是，太阳是这体系里最后一个活着的成员；最后一个被生命的温暖所激荡的。
-
-===Original===
-But the Sun also went out. After having so long poured upon his celestial children his vivifying beams, the black spots upon his surface increased in number and in extent, his brilliant photosphere grew dull, and his hitherto dazzling surface became congealed. An enormous red ball took the place of the dazzling center of the vanished worlds.
-
-For a long time this enormous star maintained a high surface temperature, and a sort of phosphorescent atmosphere; its virgin soil, illumined by the light of the stars and by the electric influences which formed a kind of atmosphere, gave birth to a marvelous flora, to an unknown fauna, to beings differing absolutely in organization from those who had succeeded each other upon the worlds of its system.
-
-But for the Sun also the end came, and the hour sounded on the timepiece of destiny when the whole solar system was stricken from the book of life. And one after another the stars, each one of which is a sun, a solar system, shared the same fate; yet the universe continued to exist as it does today.
-
-===Chinese===
-但太阳也熄灭了。在他把赋生的光束如此长久地倾泻给天上的儿女之后，他表面的黑斑在数量和范围上不断增加，他明亮的光球黯淡下去，他一向夺目的表面凝固了。一颗巨大的红球取代了那消逝诸世界曾经夺目的中心。
-
-很长一段时间里，这颗巨大的星辰维持着很高的表面温度，和一种磷光般的大气；它未经开垦的土壤，被星光和电的影响照亮——那些电的影响形成了一种大气——孕育出奇异的植物群、未知的动物群，孕育出与其体系诸世界先后居民的组织截然不同的生命。
-
-但对太阳来说，终结也到来了；整个太阳系从生命之册上被抹去的那一刻，在命运的时计上敲响了。而那些恒星——每一颗都是一个太阳、一个太阳系——也一颗接一颗遭遇了同样的命运；宇宙却一如既往地继续存在。
-
-### Ψ / Ψ
-
-===Original===
-The science of mathematics tells us: “The solar system does not appear to possess at present more than the one four hundred and fifty-fourth part of the transformable energy which it had in the nebulous state. Although this remainder constitutes a fund whose magnitude confounds our imagination, it will also some day be exhausted. Later, the transformation will be complete for the entire universe, resulting in a general equilibrium of temperature and pressure.
-
-“Energy will not then be susceptible of transformation. This does not mean annihilation, a word without meaning, nor does it mean the absence of motion, properly speaking, since the same sum of energy will always exist in the form of atomic motion, but the absence of all sensible motion, of all differentiation, the absolute uniformity of conditions, that is to say, absolute death.”
-
-Such is the present statement of the science of mathematics.
-
-===Chinese===
-数学科学告诉我们：「太阳系目前所拥有的可转化能量，看来不超过它在星云态时所具有的四百五十四分之一。尽管这一剩余构成一笔其浩瀚令我们想象为难的基金，它也终有一天会耗竭。此后，对整个宇宙而言，转化将告完成，导致温度与压力的普遍平衡。
-
-「那时能量将不再能够转化。这并不意味着湮灭——一个毫无意义的词——也不意味着严格说来运动的消失，因为同样的能量总和将永远以原子运动的形式存在；而是意味着一切可感运动的消失，一切差异的消失，条件的绝对均一，也就是说，绝对的死亡。」
-
-这就是数学科学目前的论断。
-
-===Original===
-Experiment and observation prove that on the one hand the quantity of matter, and on the other hand the quantity of energy also, remains constant, whatever the change in form or in position; but they also show that the universe tends to a state of equilibrium, a condition in which its heat will be uniformly distributed.
-
-The heat of the Sun and of all the stars seems to be due to the transformation of their initial energy of motion, to molecular impacts; the heat thus generated is being constantly radiated into space, and this radiation will go on until every sun is cooled down to the temperature of space itself.
-
-If we admit that the sciences of today, mechanics, physics and mathematics, are trustworthy, and that the laws which now control the operations of nature and of reason are permanent, this must be the fate of the universe.
-
-===Chinese===
-实验与观测证明，一方面物质的量、另一方面能量的量，无论形式或位置如何变化，都保持恒定；但它们同样表明，宇宙趋于一种平衡态，一种热将均匀分布的状态。
-
-太阳和一切恒星的热，似乎都源自它们初始运动能向分子撞击的转化；由此产生的热不断向空间辐射，这一辐射将持续下去，直到每一颗太阳都冷却到与空间本身相同的温度。
-
-倘若我们承认今日的科学——力学、物理学和数学——是可靠的，承认如今支配着自然与理性运作的法则是恒久的，这便必定是宇宙的命运。
-
-===Original===
-Far from being eternal, the Earth on which we live has had a beginning. In eternity a hundred million years, a thousand million years or centuries, are as a day. There is an eternity behind us and before us, and all apparent duration is but a point. A scientific investigation of nature and acquaintance with its laws raises, therefore, the question already raised by the theologians, whether Plato, Zoroaster, Saint Augustine, Saint Thomas Aquinas, or some young seminarist who has just taken orders: “What was God doing before the creation of the universe, and what will he do after its end?” Or, under a less anthromorphic form, since God is unknowable: “What was the condition of the universe prior to the present order of things, and what will it be after this order has passed away?”
-
-Note that the question is the same, whether we admit a personal God, reasoning and acting toward a definite end, or, whether we deny the existence of any spiritual being, and admit only the existence of indestructible atoms and forces representing an invariable sum of energy.
-
-===Chinese===
-我们居住的地球远非永恒，它有一个开端。在永恒之中，一亿年、十亿年或多少个世纪，都如同一日。我们身后有永恒，身前也有永恒，一切表观的绵延都不过是一点。因此，对自然的科学考察和对自然法则的熟识，提出了神学家们早已提出的问题——无论是柏拉图、琐罗亚斯德、圣奥古斯丁、圣托马斯·阿奎那，还是某个刚领圣职的年轻修士：「上帝在创造宇宙之前做什么，宇宙终结之后又将做什么？」或者，以较少拟人色彩的形式——既然上帝不可知：「在现今的事物秩序之前，宇宙处于何种状况；这一秩序消逝之后，又将是何种状况？」
-
-请注意，无论我们承认一个人格的上帝，为一个明确的目的而推理、而行动，还是否认任何精神存在的存在、只承认不灭的原子与代表恒定能量总和的力，问题都是同一个。
-
-===Original===
-In the first case, why should God, an eternal and uncreated power, remain inactive? Or, having remained inactive, satisfied with the absolute infinity of his nature which nothing could augment, why did he change this state and create matter and force?
-
-The theologian may reply: “Because it was his good pleasure.” But philosophy is not satisfied with this change in the divine purpose. In the second case, since the origin of the present condition of things only dates back a certain time, and since there can be no effect without a cause, we have the right to ask what was the condition of things anterior to the formation of the present universe.
-
-Although energy is indestructible, we certainly cannot deny the tendency toward its universal dissipation, and this must lead to absolute repose and death, for the conclusions of mathematics are irresistible.
-
-Nevertheless, we do not concede this.
-
-Why?
-
-Because the universe is not a definite quantity.
-
-===Chinese===
-在第一种情形下，上帝——一种永恒的、非被造的权能——为什么无所作为？或者，既然一直无所作为，满足于他那无可增损的本性之绝对无限，他又为什么要改变这种状态，创造出物质和力？
-
-神学家可以回答：「因为这是他的乐意。」但哲学不满足于神圣目的的这一改变。在第二种情形下，既然现今事物状况的起源只能上溯到某个时间，既然没有无因之果，我们就有权问：在现今宇宙形成之前，事物是什么状况。
-
-能量虽不灭，我们却当然不能否认它普遍耗散的趋势，而这必定导致绝对的安息与死亡，因为数学的结论是无法抗拒的。
-
-尽管如此，我们并不承认这一点。
-
-为什么？
-
-因为宇宙不是一个有限的量。
-
-### Ω / Ω
-
-===Original===
-It is impossible to conceive of a limit to the extension of matter. Limitless space, the inexhaustible source of the transformation of potential energy into visible motion, and thence into heat and other forces, confronts us, and not a simple, finished piece of mechanism, running like a clock and stopping forever.
-
-The future of the universe is its past. If the universe were to have had an end, this end would have been reached long ago, and we should not be here to study this problem.
-
-===Chinese===
-物质广延的界限是无法设想的。无垠的空间——势能转化为可见运动、再转化为热及其他力量的不竭源泉——呈现在我们面前；而不是一座上好发条、走完便永远停摆的简单的成品机器。
-
-宇宙的未来就是它的过去。倘若宇宙终有尽头，这尽头早就该到了，我们也就不会在这里研究这个问题了。
-
-===Original===
-It is because our conceptions are finite, that things have a beginning and an end. We cannot conceive of an absolutely endless series of transformations, either in the future or in the past, nor that an equally endless series of material combinations, of planets, suns, sun-systems, milky ways, stellar universes, can succeed each other. Nevertheless, the heavens are there to show us the infinite. Nor can we comprehend any better the infinity of space or of time; yet it is impossible for us to conceive of a limit to either, for our thought overleaps the limit, and is impotent to conceive of bounds beyond which there is no space nor time. One may travel forever, in any direction, without reaching a boundary, and as soon as anyone affirms that at a certain moment duration ceases, we refuse our assent; for we cannot confound time with the human measures of it.
-
-These measures are relative and arbitrary; but time itself exists, like space, independently of them. Suppress everything, space and time would still remain; that is to say, space which material things may occupy, and the possibility of the succession of events. If this were not so, neither space nor time would be really measurable, not even in thought, since thought would not exist. But it is impossible for the mind even to suppress either the one or the other. Strictly speaking, it is neither space nor time that we are speaking of, but infinity and eternity, relative to which every measure, however great, is but a point.
-
-===Chinese===
-正因为我们的概念是有限的，事物才有始有终。我们无法设想一种绝对无穷的转化系列——无论在将来还是在过去——也无法设想同样无穷的物质组合系列：行星、太阳、太阳系、银河、恒星宇宙，能够彼此相续。然而，天宇就在那里，向我们昭示无限。我们对空间和时间的无限，也同样的无法把握；但我们不可能为二者设想一个界限，因为思想一跃便越过界限，无力构想那没有空间也没有时间的边界之外。人可以朝任何方向永远旅行而遇不到边界；一旦有人断言绵延在某一时刻终止，我们便拒绝赞同；因为我们不能把时间与人的时间量度混为一谈。
-
-这些量度是相对的、任意的；但时间本身与空间一样，独立于它们而存在。抹去一切，空间与时间仍将留存；也就是说，留存着物质之物可以占据的空间，和事件相续的可能性。倘若不是这样，空间与时间就根本不可量度，甚至在思想中也不可，因为思想将不存在。但心智连取消二者之一都做不到。严格说来，我们谈论的既不是空间也不是时间，而是无限与永恒——与之相比，任何量度无论多么巨大，都不过是一点。
-
-===Original===
-We do not comprehend or conceive of infinite space or time, because we are incapable of it. But this incapacity does not invalidate the existence of the absolute. In confessing that we do not comprehend infinity, we feel it about us, and that space, as bounded by a wall or any barrier whatever, is in itself an absurd idea. And we are equally incapable of denying the possibility of the existence, at some instant of time, of a system of worlds whose motions would measure time without creating it. Do our clocks create time? No, they do but measure it. In the presence of the absolute, our measures of both time and space vanish; but the absolute remains.
-
-We live, then, in the infinite, without doubting it for an instant. The hand which holds this pen is composed of eternal and indestructible elements, and the atoms which constituted it existed in the solar nebula whence our planet came, and will exist forever. Your lungs breathe, your brains think, with matter and forces which acted millions of years ago and will act endlessly. And the little globule which we inhabit floats, not at the center of a limited universe, but in the depth of infinity, as truly as does the most distant star which the telescope can discover.
-
-===Chinese===
-我们不理解、也设想不出无限的空间或时间，因为我们没有这种能力。但这种无能并不否定绝对的存在。在承认自己不理解无限时，我们仍感到它就在我们四周，感到被一堵墙或任何屏障围起来的空间本身就是一个荒谬的观念。我们同样无法否认：在某个时刻，可能存在一个世界的体系，其运动量度时间而不创造时间。我们的钟表创造时间吗？不，它们只是量度时间。在绝对面前，我们对时间与空间的量度都消散了；但绝对依然存在。
-
-于是，我们活在无限之中，一刻也不曾怀疑。握着这支笔的手，由永恒而不灭的元素构成；组成它的那些原子，曾存在于我们的行星所自来的太阳星云之中，并将永远存在。你的肺在呼吸，你的脑在思考，用的是几百万年前就在起作用、并将无穷尽地起作用的物质与力。而我们栖居的小小寰球，漂浮之处不是一个有限宇宙的中心，而是无限的深处——望远镜所能发现的最遥远的恒星，也同样真实地漂浮在那里。
-
-===Original===
-The best definition of the universe ever given, to which there was nothing to add, is Pascal’s, “A sphere whose center is everywhere and circumference nowhere.”
-
-It is this infinity which assures the eternity of the universe.
-
-===Chinese===
-有史以来对宇宙最好的定义、无可增补的，是帕斯卡（Pascal）的定义：「一个球，中心无处不在，圆周无处可寻。」
-
-正是这无限，保证了宇宙的永恒。
-
-===Original===
-Stars, systems, myriads, milliards, universes succeed each other without end in every direction.
-
-We do not live near a center which does not exist, and the Earth, like the farthest star, lies in the fathomless infinite.
-
-No bounds to space. Fly in thought in any direction with any velocity for months, years, centuries, forever, we shall meet with no limit, approach no boundary, we shall always remain in the vestibule of the infinite before us.
-
-No bounds to time. Live in imagination through future ages, add centuries to centuries, epoch to epoch, we shall never attain the end, we shall always remain in the vestibule of the eternity which opens before us.
-
-===Chinese===
-恒星、体系、万千、亿万、宇宙，在每一个方向上无尽相续。
-
-我们并不生活在某个并不存在的中心附近；地球一如最遥远的恒星，卧于不可测的无限之中。
-
-空间没有边界。任凭思想朝任何方向、以任何速度飞翔，飞几个月、几年、几个世纪、永远，我们不会遇到任何界限，不会接近任何边陲；我们将永远置身于展现在前的无限的前庭。
-
-时间没有尽头。任凭想象度过未来的世代，世纪加世纪、纪元加纪元，我们永远不会抵达终点；我们将永远置身于在面前敞开的永恒的前庭。
-
-===Original===
-In our little sphere of terrestrial observation we see that, through all the transformations of matter and motion, the same quantity of each remains, though under new forms. Living beings afford a perpetual illustration of this: they are born, they grow by appropriating substances from the world without, and when they die they break up and restore to nature the elements of which they are composed. But by a law whose action never ceases other bodies are constituted from these same elements. Every star may be likened to an organized being, even as regards its internal heat. A body is alive so long as respiration and the circulation of the blood makes it possible for the various organs to perform their functions. When equilibrium and repose are reached, death follows; but after death all the substances of which the body was formed are wrought into other beings. Dissolution is the prelude to recreation. Analogy leads us to believe that the same is true of the cosmos. Nothing can be destroyed.
-
-*There is an incommensurable Power, which we are obliged to recognize as limitless in space and without beginning or end in time, and this Power is that which persists through all the changes in those sensible appearances under which the universe presents itself to us.*
-
-For this reason there will always be suns and worlds, not like ours, but still suns and worlds succeeding each other through all eternity.
-
-And for us this visible universe can only be the changing *appearance* of the absolute and eternal *reality*.
-
-===Chinese===
-在我们地球观测的小小范围里，我们看到：无论物质与运动如何变迁，各自的总量不变，只是换了新的形式。生命体为此提供了永久的例证：它们出生，靠从外界摄取物质而生长，死亡时分解，把构成自身的元素归还自然。而凭借一条永不停息的法则，别的躯体又由这些同样的元素构成。每颗恒星都可以比作一个有机体，就连它的内部热量也是如此。只要呼吸和血液循环能使各器官履行职能，躯体就活着。一旦达到平衡与安息，死亡便随之而来；但死后，躯体的一切物质又被铸入别的生命。解体是再造的序曲。类比使我们相信，宇宙也是如此。没有什么能够被毁灭。
-
-*有一种无可度量的权能，我们不得不承认它在空间中无限、在时间上无始无终；这权能，就是在宇宙呈现于我们的那些可感表象的一切变迁之中恒常长存者。*
-
-因此，将永远有太阳和世界，不似我们的，却仍是太阳和世界，在整个永恒中彼此相续。
-
-而对我们来说，这个可见的宇宙，只能是绝对而永恒的*实在*那变动不居的*表象*。
-
-### Α / Α
-
-===Original===
-It is in virtue of this transcendent law that, long after the death of the Earth, of the giant planets and the central luminary, while our old and darkened sun was still speeding through boundless space, with its dead worlds on which terrestrial and planetary life had once engaged in the futile struggle for daily existence, another extinct sun, issuing from the depths of infinity, collided obliquely with it and brought it to rest!
-
-===Chinese===
-正是凭借这条超验的法则，在地球、巨行星和中央巨星死去很久之后，当我们那颗衰老黯淡的太阳依然载着它的死寂世界——地上生命和行星生命曾在那些世界上为日常生存进行过徒劳的挣扎——在无垠空间中疾驰时，另一颗从无限深处而来的熄灭的太阳，斜斜地与它相撞，使它停了下来！
-
-===Original===
-Then in the vast night of space, from the shock of these two mighty bodies was suddenly kindled a stupendous conflagration, and an immense gaseous nebula was formed, which trembled for an instant like a flaring flame, and then sped on into regions unknown. Its temperature was several million degrees. All which here below had been earth, water, air, minerals, plants, atoms; all which had constituted man, his flesh, his palpitating heart, his flashing eye, his armed hand, his thinking brain, his entrancing beauty; the victor and the vanquished, the executioner and his victim, and those inferior souls still wearing the fetters of matter—all were changed into fire. And so with the worlds of Mars, Venus, Jupiter, Saturn, and the rest. It was the resurrection of visible nature. But those superior souls which had acquired immortality continued to live forever in the hierarchy of the invisible psychic universe. The conscious existence of mankind had attained an ideal state. Mankind had passed by transmigration through the worlds to a new life with God, and freed from the burdens of matter, soared with an endless progress in eternal light.
-
-The immense gaseous nebula, which absorbed all former worlds, thus transformed into vapor, began to turn upon itself. And in the zones of condensation of this primordial star-mist, new worlds were born, as heretofore the Earth was.
-
-So another universe began, whose genesis some future Moses and Laplace would tell, a new creation, extraterrestrial, superhuman, inexhaustible, resembling neither the Earth nor Mars, nor Saturn, nor the Sun.
-
-===Chinese===
-于是，在空间的大夜里，这两个巨大天体的撞击骤然燃起一场惊人的大火，一片浩瀚的气体星云形成了，它像一道炽烈的火焰颤抖了片刻，随后驰入未知的疆域。它的温度高达数百万度。此地曾是土、水、空气、矿物、植物、原子的一切；曾构成人的一切——他的血肉、他搏动的心、他闪光的眼睛、他持械的手、他思考的脑、他令人心醉的美；征服者与被征服者、刽子手与受难者，还有那些仍戴着物质枷锁的低等灵魂——一切都化成了火。火星、金星、木星、土星和其他诸世界也是如此。这是可见自然的复活。而那些获得了不朽的高等灵魂，继续活在不朽的心灵宇宙的层级之中，永远。人类的意识存在已达到理想之境。人类经轮回穿越诸世界，与上帝同在、进入新的生命，摆脱了物质的重负，在永恒的光中携着无尽的进步翱翔。
-
-这片吞没了此前一切世界的巨大气体星云——万物由此化作了蒸气——开始自转。在这片原始星雾的凝聚带里，新的世界诞生了，一如当年的地球。
-
-于是另一个宇宙开始了，它的创生将由未来的摩西和拉普拉斯来讲述——一个新的创造，地外的、超人的、不竭的，既不像地球，也不像火星、土星或太阳。
-
-===Original===
-And new humanities arose, new civilizations, new vanities, another Babylon, another Thebes, another Athens, another Rome, another Paris, new palaces, temples, glories and loves. And all these things possessed nothing of the Earth, whose very memory had passed away like a shadow.
-
-And these universes passed away in their turn. But infinite space remained, peopled with worlds, and stars, and souls, and suns; and time went on forever.
-
-For there can be neither end nor beginning.
-
-===Chinese===
-新的人类兴起了，新的文明、新的浮华，另一座巴比伦，另一座底比斯，另一座雅典，另一座罗马，另一座巴黎，新的宫殿、神庙、荣光与爱。而这一切已不占有地球的任何东西，连对地球的记忆也早已像影子一样消逝。
-
-这些宇宙也相继逝去。但无限的空间仍在，栖满了世界、星辰、灵魂与太阳；时间永远前行。
-
-因为既不会有终结，也不会有开端。
+## Part I / 第一部
 
 ### I / I
 
@@ -2202,22 +1122,6 @@ The president rang his bell for order. He was about to sum up what had been said
 
 “那么，让我们不必怀着绝望去等待 7 月 13 日至 14 日的夜晚吧。我建议有条件的人到芝加哥去度过这几个节日，或者更好一些，去旧金山、檀香山或努美阿。跨大西洋的电动飞艇数量众多、管理完善，数以百万计的旅客可以在星期六夜里之前完成这趟旅程。”
 
-## List of Illustrations / 插图目录
-
-===Original===
-1. Diagram showing the intersection of the comet's orbit with that of the Earth.
-2. Diagram of the outer solar system showing the paths of various comets and the planets.
-3. The telephonoscope message sent from Mars, showing pictograms of the comet, the Moon, the Earth and the estimated impact point in Italy.
-
-===Chinese===
-1. 示意图，展示彗星轨道与地球轨道的交汇。
-2. 太阳系外圈示意图，展示多颗彗星与各行星的运行路径。
-3. 自火星发来的可视电话（telephonoscope）讯息，以图形符号标示彗星、月球、地球以及预计撞击点所在的意大利。
-
-## Part I / 第一部
-
-## Part II / 第二部
-
 ### V / V
 
 ===Original===
@@ -2806,3 +1710,1099 @@ The comet had, above all, been the pretext for the discussion of every possible 
 但这场大灾变并没有带来世界的末日。损失被人类生命力的显著回升弥补了，正如从前毁灭性战争之后曾经观察到的那样；地球继续在太阳的光里运转，人类继续向更高的命运前进。
 
 归根到底，彗星不过是一个由头，促成了对世界末日这个重大课题一切可能侧面的讨论。
+
+## Part II / 第二部
+
+### I / I
+
+===Original===
+The events which we have just described, and the discussions to which they gave rise, took place in the twenty-fifth century of the Christian era. Humanity was not destroyed by the shock of the comet, although this was the most memorable event in its entire history, and one never forgotten, notwithstanding the many transformations which the race has since undergone. The Earth had continued to rotate and the Sun to shine; little children had become old men, and their places had been filled by others in the eternal succession of generations. Centuries and ages had succeeded each other, and humanity, slowly advancing in knowledge and happiness, through a thousand transitory interruptions, had reached its apogee and accomplished its destiny.
+
+But how vast these series of transformations—physical and mental!
+
+===Chinese===
+我们方才记述的种种事件，以及由此引发的种种讨论，发生在基督教纪元的二十五世纪。人类并未因彗星（comet）撞击而毁灭，尽管那是人类整个历史上最值得纪念的事件，而且尽管人类此后经历了种种变迁，它从未被遗忘。地球继续旋转，太阳继续照耀；孩童变成了老人，他们的位置又由他人填补，世代永续相承。世纪与纪元接连更替，人类在知识与幸福中缓慢前行，历经千般短暂的波折，终于抵达顶峰，完成了自己的使命。
+
+然而，这一系列变迁——无论身体上的还是精神上的——又是何等浩瀚！
+
+===Original===
+The population of Europe, from the year 1900 to the year 3000, had increased from 375 to 700 millions; that of Asia, from 875 to 1000 millions; that of the Americas, from 120 to 1,500 millions; that of Africa, from 75 to 200 millions; that of Australia, from 5 to 60 millions; which, for the total population of the globe, gives an increase of 2,010 millions. And this increase had continued, with some fluctuations.
+
+Language had become transformed. The never-ceasing progress of science and industry had created a large number of new words, generally of Greek derivation. At the same time, the English language had spread over the entire world. From the twenty-fifth to the thirtieth centuries, the spoken language of Europe was based upon a mixture of English, of French, and of Greek derivatives. Every effort to create artificially a new universal language had failed.
+
+===Chinese===
+自1900年至3000年，欧洲人口从三亿七千五百万增至七亿；亚洲从八亿七千五百万增至十亿；美洲从一亿二千万增至十五亿；非洲从七千五百万增至二亿；澳洲从五百万增至六千万；就全球总人口而言，共增加了二十亿零一百万。而且这一增长虽有起伏，仍在继续。
+
+语言已经发生了嬗变。科学与工业永不休止的进步创造出大量新词，多源于希腊语。与此同时，英语传遍了整个世界。从二十五世纪到三十世纪，欧洲的口语以英语、法语和希腊语派生词的混合为基础。一切人为创造新的世界通用语言的尝试都归于失败。
+
+===Original===
+Long before the twenty-fifth century, war had disappeared, and it became difficult to conceive how a race which pretended to knowledge and reason could have endured so long the yoke of clever rascals who lived at its expense. In vain had later sovereigns proclaimed, in high-sounding words, that war was a divine institution; that it was the natural result of the struggle for existence; that it constituted the noblest of professions; that patriotism was the chief of virtues. In vain were battlefields called fields of honor; in vain were the statues of the victors erected in the most populous cities. It was, at last, observed that, with the exception of certain ants, no animal species had set an example of such boundless folly as the human race; that the struggle for life did not consist in slaughtering one another, but in the conquest of nature; that all the resources of humanity were absolutely wasted in the bottomless gulf of standing armies; and that the mere obligation of military service, as formulated by law, was an encroachment upon human liberty, so serious that, under the guise of honor, slavery had been reestablished.
+
+===Chinese===
+早在二十五世纪之前，战争就已消亡；人们已难以理解，一个自诩拥有知识与理性的种族，何以竟能如此长久地忍受那班靠它供养的狡诈无赖的奴役。后世君主曾用冠冕堂皇的言辞宣告：战争是神明的制度，是生存斗争的自然结果，是最崇高的职业；爱国主义乃诸德之首。这一切全是徒劳。把战场称作荣誉之场，是徒劳；把胜利者的雕像竖立在人烟最稠密的城市里，也是徒劳。人们终于看出：除了某些蚂蚁之外，再没有任何动物物种给人类做出过如此无边愚蠢的榜样；生存斗争并不在于互相残杀，而在于征服自然；人类的一切资财都白白耗费在常备军这个无底深渊之中；而法律明文规定的兵役义务，乃是对人类自由的严重侵犯——在荣誉的名义之下，奴隶制实际上已被重建。
+
+===Original===
+Men perceived that the military system meant the maintenance of an army of parasites and idlers, yielding a passive obedience to the orders of diplomats, who were simply speculating upon human credulity. In early times, war had been carried on between villages, for the advantage and glory of chieftains, and this kind of petty warfare still prevailed in the nineteenth century, between the villages of central Africa, where even young men and women, persuaded of their slavery, were seen, at certain times, to present themselves voluntarily at the places where they were to be sacrificed. Reason having, at last, begun to prevail, men had then formed themselves into provinces, and a warfare between provinces arose—Athens contending with Sparta, Rome with Carthage, Paris with Dijon; and history had celebrated the glorious wars of the Duke of Burgundy against the king of France, of the Normans against the Parisians, of the Belgians against the Flemish, of the Saxons against the Bavarians, of the Venetians against the Florentines, etc., etc. Later, nations had been formed, thus doing away with provincial flags and boundaries; but men continued to teach their children to hate their neighbors, and citizens were accoutred for the sole purpose of mutual extermination. Interminable wars arose, wars ceaselessly renewed, between France, England, Germany, Italy, Spain, Austria, Russia, Turkey, etc. The development of weapons of destruction had kept pace with the progress of chemistry, mechanics, aeronautics, and most of the other sciences, and theorists were to be found, especially among statesmen, who declared that war was the necessary condition of progress, forgetting that it was only the sorry heritage of barbarism, and that the majority of those who have contributed to the progress of science and industry, electricity, physics, mechanics, etc., have all been the most pacific of men. Statistics had proved that war regularly claimed forty million victims per century, 1,100 per day, without truce or intermission, and had made 1,200 million corpses in three thousand years. It was not surprising that nations had been exhausted and ruined, since in the nineteenth century alone they had expended, to this end, the sum of 700,000 million francs. These divisions, appealing to patriotic sentiments skillfully kept alive by politicians who lived upon them, long prevented Europe from imitating the example of America in the suppression of its armies, which consumed all its vital forces and wasted yearly more than ten thousand million francs of the resources acquired at such sacrifice by the laborer, and from forming a United States of Europe. But though man could not make up his mind to do away with the tinsel of national vanity, woman came to his rescue.
+
+===Chinese===
+人们认识到，军事制度意味着豢养一支寄生游惰的军队，对外交官的命令绝对服从——而那些外交官不过是在利用人类的轻信投机牟利。上古时代，战争在村落之间进行，为的是酋长们的利益与荣光；这种细碎的战事到了十九世纪仍盛行于非洲中部的村落之间，在那里，甚至能看见深信自己身为奴隶的青年男女，在某些时节自愿前往将要把他们献祭的地方。理性终于开始占上风之后，人们便结成了行省，于是省与省之间又起干戈——雅典与斯巴达争雄，罗马与迦太基交兵，巴黎与第戎相攻；历史还曾歌颂勃艮第公爵对法兰西国王的辉煌战事、诺曼人对巴黎人的战事、比利时人对佛兰芒人的战事、萨克森人对巴伐利亚人的战事、威尼斯人对佛罗伦萨人的战事，等等，等等。后来，民族国家形成了，行省的旗帜与疆界随之消亡；但人们仍在教导子女憎恨邻邦，公民被武装起来，唯一的目的就是互相残灭。法兰西、英格兰、德意志、意大利、西班牙、奥地利、俄罗斯、土耳其等等之间，战争无休无止，连绵不绝。毁灭性武器的发展与化学、机械、航空及其他大多数科学的进步齐头并进；总能找到一些理论家——尤其是在政治家中——宣称战争是进步的必要条件，却忘了它不过是野蛮时代可悲的遗产，忘了那些为科学与工业、电学、物理学、机械学等的进步作出贡献的人，绝大多数都酷爱和平。统计数字证明，战争每个世纪都要夺走四千万条人命，每天一千一百人，不留停战与喘息，三千年间造就了十二亿具尸体。各国被耗竭、被拖垮，毫不奇怪——仅十九世纪一个世纪，各国为此耗费的款项就高达七千亿法郎。这些分裂局面，靠政客们精心煽动、赖以为生的爱国情绪维系，长久阻碍着欧洲效法美洲废除军队的榜样——那些军队吞噬着欧洲的全部生命力，每年浪费掉劳动者以巨大牺牲换来的资财一百多亿法郎——也阻碍着欧罗巴合众国（United States of Europe）的建立。然而，当男人终究下不了决心抛弃民族虚荣的浮华装饰时，女人来搭救了他。
+
+===Original===
+Under the inspiration of a woman of spirit, a league was formed of the mothers of Europe, for the purpose of educating their children, especially their daughters, to a horror of the barbarities of war. The folly of men, the frivolity of the pretexts which arrayed nations against each other, the knavery of statesmen who moved heaven and earth to excite patriotism and blind the eyes of peoples; the absolute uselessness of the wars of the past and of that European equilibrium which was always disturbed and never established; the ruin of nations; fields of battle strewn with the dead and the mangled, who, an hour before, lived joyously in the bountiful sun of nature; widows and orphans—in short, all the misery of war was forced upon the mind, by conversation, recital and reading. In a single generation, this rational education had freed the young from this remnant of animalism, and inculcated a sentiment of profound horror for all which recalled the barbarism of other days. Still, governments refused to disarm, and the war budget was voted from year to year. It was then that the young girls resolved never to marry a man who had borne arms; and they kept their vow.
+
+===Chinese===
+在一位有胆识的女性的感召下，欧洲的母亲们结成了一个同盟，宗旨是把子女——尤其是女儿们——教育得对战争的野蛮深恶痛绝。男人的愚蠢、使各国互相敌对的借口的轻率、那些千方百计煽动爱国主义、蒙蔽人民双眼的政客的奸诈、往日战争与那从未真正建立、却总被打破的欧洲均势的绝对无用、国家的凋敝、陈尸狼藉的战场——一小时之前，那些死难者与伤残者还沐浴在大自然丰沛的阳光下欢乐生活——还有寡妇与孤儿——总之，战争带来的一切苦难，都通过交谈、讲述和阅读，被深深地印入人心。只经过一代人，这种理性教育就把青年从这兽性的残余中解放出来，并在他们心中培植起对一切令人忆及往昔野蛮之事的深切憎恶。然而，各国政府仍拒绝裁军，战争预算仍一年一年地被表决通过。于是少女们立下决心：绝不嫁给扛过枪的男人；并且她们恪守了誓言。
+
+===Original===
+The early years of this league were trying ones, even for the young girls: for the choice of more than one fell upon some fine-looking officer, and, but for the universal reprobation, her heart might have yielded. There were, it is true, some desertions; but, as those who formed these marriages were, from the outset, despised and ostracized by society, they were not numerous. Public opinion was formed, and it was impossible to stem the tide.
+
+For about five years there was scarcely a single marriage or union. Every citizen was a soldier, in France, in Germany, in Italy, in Spain, in every nation of Europe—all ready for a confederation of States, but never recoiling before questions represented by the national flag. The women held their ground; they felt that truth was on their side, but their firmness would deliver humanity from the slavery which oppressed it, and that they could not fail of victory. To the passionate objurgations of certain men, they replied: “No; we will have nothing more to do with fools;” and, if this state of affairs continued, they had decided to keep their vow, or to emigrate to America, where, centuries before, the military system had disappeared.
+
+===Chinese===
+这个同盟最初几年的日子不好过，对少女们也是如此：因为不止一位姑娘的芳心落在了某个英俊军官身上，若不是遭到众人一致的谴责，她的心也许早已动摇。诚然，也出现过一些叛离者；但由于结成这类婚姻的人从一开始就遭到社会的鄙视与排斥，这样的人终究不多。舆论已经形成，这股潮流再也无法阻挡。
+
+大约有五年光景，几乎没有任何婚配与结合。在法兰西、在德意志、在意大利、在西班牙，在欧洲的每一个国家，每个公民都是士兵——人人都愿意结成国家联盟，却从不在国旗所代表的问题面前退缩半步。妇女们坚守阵地；她们感到真理在自己一边，她们的坚定将把人类从压迫着它的奴役中解救出来，她们不可能不胜。对于某些男人怒气冲冲的咒骂，她们回答说：「不；我们再也不跟傻瓜打交道了。」倘若这种局面再继续下去，她们已下定决心恪守誓言，或者干脆移居美洲——几个世纪以前，那里的军事制度就已经消失。
+
+===Original===
+The most eloquent appeals for disarmament were made at every session to the committee of administrators of the state, formerly called deputies or senators. Finally, after a lapse of five years, face to face with this wall of feminine opposition, which, day by day, grew stronger and more impregnable, the deputies of every country, as if animated by a common motive, eloquently advocated the cause of women, and that very week disarmament was voted in Germany, France, Italy, Austria and Spain.
+
+It was springtime. There was no disorder. Innumerable marriages followed. Russia and England had held aloof from the movement, the suffrage of women in these countries not having been unanimous. But as all the states of Europe were formed into a republic the ensuing year, uniting in a single confederated state, on the invitation of the government of the United States of Europe, these two great nations also decreed a gradual disarmament. Long before this time, India had been lost to England, and the latter had become a republic. As for Russia, the monarchical form of government still existed. It was then the middle of the twenty-fourth century, and from that epoch the narrow sentiment of patriotism was replaced by the general one of humanity.
+
+===Chinese===
+每一次会议上，都有人向国家行政委员会——即从前所谓的众议员或参议员——发出最雄辩的裁军呼吁。终于，五年之后，面对这堵日益坚固、无法攻破的女性反对之墙，各国的议员们仿佛被同一种动机所驱使，转而慷慨陈词支持妇女的事业；就在那一周，德意志、法兰西、意大利、奥地利和西班牙都表决通过了裁军。
+
+正值春天。没有发生任何乱子。随后是无数桩婚事。俄罗斯和英格兰原本置身于这场运动之外，因为这两个国家的妇女表决并不一致。但一年之后，欧洲所有国家联合组成单一的联邦制共和国；应欧罗巴合众国政府之邀，这两个大国也颁布了逐步裁军的法令。早在许久之前，印度已脱离英格兰，后者也已变为共和国。至于俄罗斯，那时君主政体依然存在。此时正是二十四世纪中叶；从那个时代起，狭隘的爱国主义情感便被全人类的普遍情感所取代。
+
+===Original===
+Delivered from the ball and chain of military slavery, Europe had immediately gotten rid of the bureaucracy which had also exhausted nations, condemned to perish, as it were, by plethora. But for this a radical revolution was necessary. From that time on, Europe had advanced as by magic in a marvellous progress—social, scientific, artistic and industrial. Taxation, diminished by nine-tenths, served only for the maintenance of internal order, the security of life and property, the support of schools, and the encouragement of new researches. But individual initiative was far more effective than the old-time official centralization which for so many years had stifled individual effort, and bureaucracy was dead and buried.
+
+At last one breathed freely, one lived. In order to pay 700,000 millions every century to citizens withdrawn from all productive work, and to maintain the bureaucracy, governments had been obliged to increase taxation to a fearful degree. The result was that everything was taxed; the air one breathes, the water one drinks, the light and heat of the sun, bread, wine and every article of food, clothing, houses, the streets of cities, the country roads, animals, horses, oxen, dogs, cats, hens, rabbits, birds in cages, plants, flowers, musical instruments, pianos, organs, violins, zithers, flutes, trumpets, trades and professions, the married and the unmarried, children, furniture—everything, absolutely everything; and this taxation had grown until it equalled the net product of all human labor, with the single exception of the “daily bread.” Then, all work had ceased. It seemed thenceforth impossible to live. It was this state of affairs which led to the great social revolution of the international socialists, of which mention was made at the beginning of this book, and to others which followed it. But these upheavals had not definitely liberated Europe from the barbarism of bygone days, and it was to the young women’s league that humanity owes its deliverance.
+
+===Chinese===
+摆脱了军事奴役的镣铐之后，欧洲立即除掉了同样使各国疲惫不堪的官僚制度——那可以说是一种注定要因冗赘过度而灭亡的制度。但为此必须来一场彻底的革命。从那时起，欧洲如施了魔法一般突飞猛进，在社会、科学、艺术与工业上都有奇迹般的进步。赋税削减了十分之九，只用于维持国内秩序、保障生命财产、兴办学校以及鼓励新的研究。而个人的主动性远比那多年来窒息个人努力的旧时官方集权有效得多，官僚制已寿终正寝、入土为安。
+
+人们终于能自由呼吸、畅快生活了。为了每百年向那些脱离一切生产劳动的公民支付七千亿的巨款，并供养官僚机构，各国政府曾被迫把赋税提高到可怕的程度。结果是样样东西都要纳税：人呼吸的空气、喝的水、太阳的光与热、面包、酒和每一样食品、衣着、房屋、城市的街道、乡间的道路、牲畜——马、牛、狗、猫、母鸡、兔子、笼中的鸟——植物、花卉、乐器——钢琴、风琴、小提琴、齐特琴、长笛、小号——各行各业、已婚者与未婚者、儿童、家具——一切，绝对的一切；这种赋税不断增长，直到等于人类劳动的全部净产值，唯一的例外是「每日的口粮」。于是，一切劳动都停止了。此后人似乎再也无法活下去。正是这种局面导致了本书开篇提到过的国际社会主义者的伟大社会革命，以及随之而来的多次革命。但这些动荡并没有使欧洲彻底摆脱往昔的野蛮；人类的得救，终究要归功于少女们的同盟。
+
+===Original===
+The unification of nations, of ideas, of languages, had brought about also that of weights and measures. No nation had resisted the universal adoption of the metric system, based upon the dimensions of the planet itself. A single kind of money was in circulation. One initial meridian ruled in geography. This meridian passed through the observatory of Greenwich, and at its antipode the day changed its name at noon.
+
+Nations which we call modern had vanished like those of the past. France had disappeared in the twenty-eighth century, after an existence of about two thousand years. Germany disappeared in the thirty-second; Italy in the twenty-ninth; England had spread over the surface of the ocean.
+
+===Chinese===
+国家、思想、语言的统一，也带来了度量衡的统一。没有一个国家抵制以地球本身的尺寸为基础的米制的普遍采用。流通中只有一种货币。地理上由唯一的一条本初子午线一统天下。这条子午线穿过格林尼治（Greenwich）天文台；在它的对跖点上，日子在正午更换名称。
+
+我们称之为现代的那些国家，已像往古的国家一样烟消云散。法兰西消失于二十八世纪，存在了约两千年。德意志消失于三十二世纪；意大利消失于二十九世纪；英格兰则已扩散到大洋的表面之上。
+
+===Original===
+Meteorology had attained the precision of astronomy, and about the thirtieth century the weather could be predicted without error.
+
+The forests, sacrificed to agriculture and the manufacture of paper, had entirely disappeared.
+
+The legal rate of interest had fallen to one-half of one percent.
+
+Electricity had taken the place of steam. Railroads and pneumatic tubes were still in use, but only for the transportation of freight. Voyages were made preferably by dirigible balloons, aeroplanes and airships, especially in the daytime.
+
+===Chinese===
+气象学已达到天文学般的精确，大约到三十世纪，天气预报已能毫厘不爽。
+
+森林早已为农业和造纸业作出牺牲，消失殆尽。
+
+法定利率已降到百分之零点五。
+
+电取代了蒸汽。铁路与气动管道仍在使用，但只用于货运。人们出行更愿意乘坐可操纵气球、飞机和飞艇，尤以白昼为多。
+
+===Original===
+This very fact of aerial navigation would have done away with frontiers if the progress of reason had not already abolished them. Constant intercourse between all parts of the globe had brought about internationalism, and the absolutely free exchange of goods and ideas. Customhouses had been suppressed.
+
+The telephonoscope disseminated immediately the most important and interesting news. A comedy played at Chicago or Paris could be heard and seen in every city of the world.
+
+Astronomy had attained its end: the knowledge of the life of other worlds and the establishment of communication with them. All philosophy, all religion, was founded upon the progress of astronomy.
+
+Marvellous instruments in optics and physics had been invented. A new substance took the place of glass, and had yielded the most unexpected results to science. New natural forces had been conquered.
+
+===Chinese===
+即使理性的进步尚未废除国界，航空这一事实本身也早晚会把国界抹去。全球各地持续不断的交往带来了国际主义，带来了商品与思想的绝对自由交流。海关已被撤销。
+
+可视电话（telephonoscope）当即传播最重要、最有趣的新闻。在芝加哥或巴黎上演的一出喜剧，可以在世界每一座城市里听到、看到。
+
+天文学达到了它的目的：认识其他世界的生命，并与之建立通信。一切哲学、一切宗教，都建立在天文学的进步之上。
+
+光学与物理学领域发明了奇妙的仪器。一种新物质取代了玻璃，为科学带来了最出乎意料的成果。新的自然力已被征服。
+
+===Original===
+Social progress had been no less great than that of science. Machines driven by electricity had gradually taken the place of manual labor. At the same time the production of food had become entirely revolutionized. Chemical synthesis had succeeded in producing sugar, albumen, the amides and fats, from the air, water and vegetables, and, by skillfully varying the proportions, in forming the most advantageous combinations of carbon, hydrogen, oxygen and nitrogen, so that sumptuous repasts no longer consisted of the smoking remains of slaughtered animals—beef, veal, lamb, pork, chicken, fish and birds—but were served amid the harmonies of music in rooms adorned with plants ever green and flowers ever in bloom, in an atmosphere laden with perfumes. Freed from the vulgar necessity of masticating meats, the mouth absorbed the principles necessary for the repair of organic tissues in exquisite drinks, fruits, cakes and pills.
+
+===Chinese===
+社会的进步丝毫不逊于科学。电力驱动的机器逐渐取代了手工劳动。与此同时，食物的生产发生了彻底的革命。化学合成成功地从空气、水和植物中制造出糖、白蛋白、酰胺和脂肪，并通过巧妙地变换比例，组合出碳、氢、氧、氮最有利的搭配；于是盛馔不再由被宰杀动物的烟熏火燎的残骸构成——牛肉、小牛肉、羊肉、猪肉、鸡肉、鱼肉、禽肉——而是在音乐的和声中，在四季常青的草木与常开不败的鲜花装点的厅堂里，在弥漫香气的氛围中奉上。嘴巴摆脱了咀嚼肉食的粗俗必要，从精美的饮料、水果、糕点和药丸中摄取修补机体组织所需的养分。
+
+===Original===
+About the thirtieth century, especially, the nervous system began to grow more delicate, and developed in unexpected ways. Woman was still somewhat more narrow-minded than man, and her mental operations differed from his as before (her exquisite sensibility responding to sentimental considerations before reason could act in the lower cells), and her head had remained smaller, her forehead narrower; but the former was so elegantly placed upon a neck of such supple grace, and rose so nobly from the shoulders and the bust, that it compelled more than ever the admiration of man, not only as a whole, but also by the penetrating sweetness and beauty of the mouth and the light curls of its luxuriant hair. Although comparatively smaller than that of man, the head of woman had nevertheless increased in size with the exercise of the intellectual faculties; but the cerebral circonvolutions had experienced the most change, having become more numerous and more pronounced in both sexes. In short, the head had grown, the body had diminished in size. Giants were no longer to be seen.
+
+===Chinese===
+大约自三十世纪起，神经系统开始变得更精细，并以前所未料的方式发展。女子仍比男子心胸略窄，其心智活动一如既往有别于男子（她那细腻的感性总在理性于下层细胞里发挥作用之前，便先对情感的考量作出回应），她的头颅仍然较小，额头仍然较窄；但这颗头颅那样雅致地安放在柔美灵活的颈项之上，又那样高贵地从肩头与胸脯挺起，比以往任何时候都更令男子倾倒——不仅因其整体，更因那唇间透出的动人甜美与秀美、那丰茂发间轻卷的波纹。女子的头颅虽比男子的略小，却随着智力官能的运用而有所增大；但变化最大的是大脑的沟回，在两性中都变得更繁多、更显著。总之，头长大了，身体变小了。再也见不到巨人了。
+
+===Original===
+Four permanent causes had modified insensibly the human form; the development of the intellectual faculties and of the brain, the decrease in manual labor and bodily exercise, the transformation of food, and the marriage system. The first had increased the size of the cranium as compared with the rest of the body; the second had decreased the strength of the limbs; the third had diminished the size of the abdomen and made the teeth finer and smaller; the tendency of the fourth had been rather to perpetuate the classic forms of human beauty: masculine beauty, the nobility of an uplifted countenance, and the graceful outlines of womanhood. About the two hundredth century of our era, a single race existed, rather small in stature, light colored, in which anthropologists might, perhaps, have discovered some form of Anglo-Saxon and Chinese descent.
+
+Humanity had tended towards unity, one race, one language, one general government, one religion. There were no more state religions; only the voice of an enlightened conscience, and in this unity former anthropological differences had disappeared.
+
+===Chinese===
+四种恒久的原因在不知不觉中改变了人类的形体：智力官能与大脑的发展，手工劳动与身体锻炼的减少，食物的变革，以及婚姻制度。第一种原因使颅骨相对于身体其余部分增大；第二种使四肢的力量减弱；第三种使腹部缩小、牙齿变得更细更小；第四种的趋向则更在于使人类之美的古典形态永存：男性之美——昂扬面容的高贵，以及女性身段的优雅线条。大约在我们纪元的二百世纪，世上只存在一个种族，身材偏矮，肤色浅淡，人类学家或许能从中辨认出某种盎格鲁-撒克逊与中国人血统的形迹。
+
+人类趋向于大一统：一个种族，一种语言，一个统一的政府，一种宗教。国教不复存在，只剩开明良心的声音；在这种大一统中，昔日人类学上的差异已烟消云散。
+
+===Original===
+In former ages poets had prophesied that in the marvellous progress of things man would finally acquire wings, and fly through the air by his muscular force alone; but they had not studied the origin of anthropomorphic structure and had forgotten that for a man to have at the same time arms and wings, he must belong to a zoölogical order of sextupeds which does not exist on our planet; for man belongs to the quadrupeds, a type which has been gradually modified. But though he had not acquired new natural organs, he had acquired artificial ones, to say nothing of his physical transformation. He had conquered the region of the air and could soar in the sky by light apparatus, whose motor power was electricity, and the atmosphere had become his domain as it had been that of the birds. It is very probable that if in the course of ages a winged race could have acquired, by the development of its faculties of observation, a brain analogous to that of even the most primitive man, it would have soon dominated the human species and replaced it by a new one—a winged race of the same zoölogical type as the quadrupeds and bipeds. But the force of gravity is an obstacle to any such organic development of the winged species, and humanity, grown more perfect, had remained master of the world.
+
+At the same time, in the lapse of ages, the animal population of the globe had completely changed. The wild species, lions, tigers, hyenas, panthers, elephants, giraffes, kangaroos, as also whales and seals, had become extinct.
+
+===Chinese===
+从前的诗人曾预言，随着事物的奇迹般进步，人终将长出翅膀，仅凭肌肉的力量翱翔于空中；但他们没有研究过人类形态结构的起源，忘记了人若想同时拥有手臂与翅膀，就必须属于一种我们星球上并不存在的六足动物目；因为人属于四足类——那是一种逐渐演变而来的类型。不过，人虽未获得新的天然器官，却获得了人工器官，更不必说其身体的其他变化了。他征服了天空的疆域，能凭借以电力为动力的轻巧器械腾空翱翔；大气层成了他的领地，一如它曾是鸟儿的领地。极有可能的是：倘若在悠悠岁月中，某个有翼种族能凭其观察能力的发展，获得哪怕与最原始的人相近的大脑，它便会迅速统治人类物种，并以一个新的种族取而代之——一个与四足类和两足类同属一动物类型的有翼种族。但重力阻碍着有翼物种任何此类机体的发展，而日益完善的人类，始终是世界的主宰。
+
+与此同时，在漫漫岁月中，地球上的动物种群已彻底改变。野生动物物种——狮、虎、鬣狗、豹、象、长颈鹿、袋鼠，还有鲸和海豹——都已灭绝。
+
+### II / II
+
+===Original===
+About the one hundredth century of the Christian era all resemblance between the human race and monkeys had disappeared.
+
+The nervous sensibility of man had become intensified to a marvellous degree. The sense of sight, of hearing, of smell, of touch, and of taste, had gradually acquired a delicacy far exceeding that of their earlier and grosser manifestations. Through the study of the electrical properties of living organisms, a seventh sense, the electric sense, was created outright, so to speak; and everyone possessed the power of attracting and repelling both living and inert matter, to a degree depending upon the temperament of the individual. But by far the most important of all the senses, the one which played the greatest role in men’s relation to each other, was the eighth, the psychic sense, by which communication at a distance became possible.
+
+===Chinese===
+大约到基督教纪元的一百世纪，人猿之间的一切相似之处都已消失。
+
+人的神经感受力已强化到惊人的程度。视觉、听觉、嗅觉、触觉和味觉逐渐获得了一种远超其早先粗糙表现的精细。通过对生物体电特性的研究，第七感——电感，可以说被径直创造了出来；每个人都拥有吸引与排斥生命物质和惰性物质的能力，程度因个人气质而异。但在所有感官中最重要的、在人与人的关系中作用最大的，是第八感——心灵感（psychic sense），凭借它，远距离通信成为可能。
+
+===Original===
+A glimpse has been had of two other senses also, but their development had been arrested from the very outset. The first had to do with the visibility of the ultra violet rays, so sensitive to chemical tests, but wholly invisible to the human eye. Experiments made in this direction has resulted in the acquisition of no new power, and had considerably impaired those previously enjoyed. The second was the sense of orientation; but every effort made to develop it had proved a failure, notwithstanding the attempt to make use of the results of researches in terrestrial magnetism.
+
+For some time past, the offspring of the once titled and aristocratic classes of society had formed a sickly and feeble race, and the governing body was recruited from among the more virile members of the lower class, who, however, were in their turn soon enervated by a worldly life. Subsequently, marriages were regulated on established principles of selection and heredity.
+
+===Chinese===
+另外两种感官也曾初露端倪，但其发展从一开始就停滞了。第一种与紫外线的可见性有关——紫外线对化学试验极为敏感，却完全不能为人眼所见。朝这个方向进行的实验没有获得任何新的能力，反而大大损害了原先享有的能力。第二种是方向感；尽管人们曾试图利用地磁研究的成果，一切发展它的努力都以失败告终。
+
+一段时间以来，昔日有爵位的贵族阶层的后裔已形成一个病弱衰颓的种族，统治机构的人员便从下层阶级中较有活力的成员里选拔；然而这些人不久又被世俗生活消磨得委靡不振。后来，婚姻便依照既定的选择与遗传原则加以规范。
+
+===Original===
+The development of man’s intellectual faculties, and the cultivation of psychical science, had wrought great changes in humanity. Latent faculties of the soul had been discovered, faculties which had remained dormant for perhaps a million years, during the earlier reign of the grosser instincts, and, in proportion as food based upon chemical principles was substituted for the coarse nourishment which had prevailed for so long a time, these faculties came to light and underwent a brilliant development. As a mental operation, thought became a different thing from what it now is. Mind acted readily upon mind at a distance, by virtue of a transcendental magnetism, of which even children knew how to avail themselves.
+
+===Chinese===
+人类智力官能的发展与心灵科学的修习，给人类带来了巨大变化。灵魂中潜在的能力被发现——这些能力在粗鄙本能当道的早先时代，也许已经沉睡了一百万年——随着以化学原理为基础的食物取代了长期盛行的粗劣食粮，这些能力显露出来，并获得了辉煌的发展。作为一种心智活动，思维已变得与今天截然不同。心灵凭借一种超验的磁力隔着距离直接作用于心灵，连孩童都知道如何运用它。
+
+===Original===
+The first interastral communication was with the planet Mars, and the second with Venus, the latter being maintained to the end of the world; the former was interrupted by the death of the inhabitants of Mars; whereas intercourse with Jupiter was only just beginning as the human race neared its own end. A rigid application of the principles of selection in the formation of marriages had resulted in a really new race, resembling ours in organic form, but possessing wholly different intellectual powers. For the once barbarous and often blind methods of medicine, and even of surgery, had been substituted by those derived from a knowledge of hypnotic, magnetic and psychic forces, and telepathy had become a great and fruitful science.
+
+===Chinese===
+第一次星际通信是同火星（Mars）进行的，第二次是同金星（Venus）；后者一直维持到世界末日，前者则因火星居民的死亡而中断；而与木星（Jupiter）的交往，在人类临近自身终点时才刚刚开始。在婚姻的缔结中严格运用选择原则，造就了一个真正崭新的种族：有机形态与我们相似，智能却截然不同。从催眠力、磁力和心灵力的知识中衍生的新疗法，取代了昔日野蛮而常常盲目的药物乃至外科手段；心灵感应已成为一门宏大而富于成果的科学。
+
+===Original===
+Simultaneously with man the planet also had been transformed. Industry had produced mighty but ephemeral results. In the twenty-fifth century, whose events we have just described, Paris had been for a long time a seaport, and electric ships from the Atlantic, and from the Pacific by the Isthmus of Panama, arrived at the quays of the abbey of Saint Denis, beyond which the great capital extended far to the north. The passage from the abbey of Saint Denis to the port of London was made in a few hours, and many travellers availed themselves of this route, in preference to the regular air route, the tunnel, and the viaduct over the channel. Outside of Paris the same activity reigned; for, in the twenty-fifth century also, the canal uniting the Mediterranean with the Atlantic had been completed, and the long detour by way of the Straits of Gibraltar had been abandoned; and on the other hand a metallic tube, for carriages driven by compressed air, united the Iberian republic, formerly Spain and Portugal, with western Algeria, formerly Morocco. Paris and Chicago then had nine million inhabitants, London, ten; New York, twelve. Paris, continuing its growth toward the west from century to century, now extended from the confluence of the Marne beyond St. Germain. All great cities had grown at the expense of the country. Agricultural products were manufactured by electricity; hydrogen was extracted from seawater; the energy of waterfalls and tides were utilized for lighting purposes at a distance; the solar rays, stored in summer, were distributed in winter, and the seasons had almost disappeared, especially since the introduction of heat wells, which brought to the surface of the soil the seemingly inexhaustible heat of the Earth’s interior.
+
+===Chinese===
+与人同步，行星本身也已改观。工业创造出强大却昙花一现的成果。在我们方才记述过其事的二十五世纪，巴黎早已是一座海港，来自大西洋的电动船，以及取道巴拿马地峡来自太平洋的电动船，驶抵圣但尼修道院（abbey of Saint Denis）的码头，大都会的城区在修道院之外向北远远延伸。从圣但尼修道院到伦敦港的水路只需几个钟头，许多旅行者宁愿取道这条路线，而不走正规的空中航线、海底隧道和海峡高架桥。巴黎之外同样一派繁忙：同样在二十五世纪，沟通地中海与大西洋的运河已经完工，取道直布罗陀海峡的漫长绕行已被废弃；另一方面，一条供压缩空气驱动车辆行驶的金属管道，把伊比利亚共和国——昔日的西班牙和葡萄牙——与西阿尔及利亚（昔日的摩洛哥）连接起来。彼时巴黎与芝加哥各有九百万人口，伦敦一千万，纽约一千二百万。巴黎一个世纪又一个世纪地持续向西扩展，此时已从马恩河汇流处延伸到圣日耳曼之外。所有大城市都是靠吞噬乡村而膨胀的。农产品用电制造；氢从海水中提取；瀑布与潮汐的能量被用来远程照明；夏季储存的太阳光线在冬季分发，季节几乎消失了，尤其是在引入热井之后——热井把地球内部那似乎永不枯竭的热量引到了地表。
+
+===Original===
+But what is the twenty-fifth century in comparison with the thirtieth, the fortieth, the hundredth!
+
+Everyone knows the legend of the Arab of Kazwani, as related by a traveller of the thirteenth century, who at that time, moreover, had no idea of the duration of the epochs of nature. “Passing one day,” he said, “by a very ancient and very populous city, I asked one of its inhabitants how long a time it had been founded. ‘Truly,’ he replied, ‘it is a powerful city, but we do not know how long it has existed, and our ancestors are as ignorant upon this subject as we.’
+
+===Chinese===
+可是，二十五世纪比起三十世纪、四十世纪、一百世纪来，又算得了什么！
+
+人人知道卡兹瓦尼（Kazwani）的阿拉伯人的传说，那是一位十三世纪旅行家讲述的——况且那位旅行家当时对自然纪元的长短还毫无概念。「一天，」他说，「我路过一座非常古老、人烟稠密的城市，问其中一位居民，这座城市建立多久了。『实在说，』他答道，『这是一座强大的城市，但我们不知道它存在了多久，我们的祖先在这个问题上和我们一样一无所知。』
+
+===Original===
+“Five centuries later I passed by the same spot, and could perceive no trace of the city. I asked a peasant who was gathering herbs on its former site, how long it had been destroyed. ‘Of a truth,’ he replied, ‘that is a strange question. This field has always been what it now is.’ ‘But was there not formerly a splendid city here?’ I asked. ‘Never,’ he answered, ‘at least so far as we can judge from what we have seen, and our fathers have never told us of any such thing.’
+
+“On my return five hundred years later to the same place I found it occupied by the sea; on the shore stood a group of fishermen, of whom I asked at what period the land had been covered by the ocean. ‘Is that question worthy of a man like you?’ they replied; ‘this spot has always been such as you see it today.’
+
+“At the end of five hundred years I returned again, and the sea had disappeared. I inquired of a solitary man whom I encountered, when this change had taken place; and he gave me the same reply.
+
+===Chinese===
+「五个世纪之后，我又经过同一个地方，却看不出城市的任何痕迹。我问一个正在旧址上采药的农民，城市被毁多久了。『说真的，』他答道，『这问题真奇怪。这块地一向就是现在这个样子。』『可这里从前不是有一座繁华的城市吗？』我问。『从来没有，』他回答，『至少就我们所见来判断是这样，我们的父辈也从未对我们讲起过这样的事。』
+
+「五百年后我重访故地，发现那里已被大海占据；岸边站着一群渔夫，我问他们陆地是什么时候被海洋淹没的。『这样的问题也配你这样的人来问吗？』他们答道，『这个地方向来就是你今天看到的这副模样。』
+
+「五百年期满之后我又回来，大海已经消失。我向遇到的一个孤独的人打听，这场变化是何时发生的；他给了我同样的回答。
+
+===Original===
+“Finally, after an equal lapse of time, I returned once more, to find a flourishing city, more populous and richer in monuments than that which I had at first visited; and when I sought information as to its origin, its inhabitants replied: ‘The date of its foundation is lost in antiquity. We do not know how long it has existed, and our fathers knew no more of this than we do.’ ”
+
+How this fable illustrates the brevity of human memory and the narrowness of our horizons in time as well as in space! We think that the Earth has always been what it now is; we conceive with difficulty of the secular changes through which it has passed; the vastness of these periods overwhelms us, as in astronomy we are overwhelmed by the vast distances of space.
+
+===Chinese===
+「最后，又过了同样长的时间，我再次归来，发现那里是一座繁荣的城市，比我最初见过的那座人口更多、古迹更富丽；当我打听它的起源时，居民们回答说：『它奠基的日期已湮没于远古。我们不知道它存在了多久，我们的父辈对此也所知不多于我们。』」
+
+这则寓言何其生动地说明了人类记忆之短促、我们时空视野之狭隘！我们以为地球一向就是现在这副模样；我们难以设想它所经历的漫长变迁；这些时期的浩瀚令我们无所适从，正如在天文学中，空间的遥远令我们无所适从一样。
+
+===Original===
+The time had come when Paris had ceased to be the capital of the world.
+
+After the fusion of the United States of Europe into a single confederation, the Russian republic from St. Petersburg to Constantinople had formed a sort of barrier against the invasion of the Chinese, who had already established populous cities on the shores of the Caspian sea. The nations of the past having disappeared before the march of progress, and the nationalities of France, England, Germany, Italy and Spain having for the same reason passed away, communication between the east and west, between Europe and America, had become more and more easy; and the sea being no longer an obstacle to the march of humanity, free now as the Sun, the new territory of the vast continent of America had been preferred by industrial enterprise to the exhausted lands of western Europe, and already in the twenty-fifth century the center of civilization was located on the shores of Lake Michigan in a new Athens of nine million inhabitants, rivalling Paris. Thereafter the elegant French capital had followed the example of its predecessors, Rome, Athens, Memphis, Thebes, Nineveh and Babylon. The wealth, the resources of every kind, the great attractions, were elsewhere.
+
+===Chinese===
+巴黎不再是世界首都的时代到来了。
+
+欧罗巴合众国融合为单一联邦之后，从圣彼得堡到君士坦丁堡的俄罗斯共和国曾构成一道抵御中国人入侵的屏障——那时中国人已在里海沿岸建立了人烟稠密的城市。往昔的国家已在进步的进程中消逝，法兰西、英格兰、德意志、意大利和西班牙这些民族也因同样的原因不复存在；东西方之间、欧美之间的交通变得越来越便捷；大海既不再成为人类前进的障碍，人类如今像太阳一样自由，美洲大陆这片广袤的新领土便比西欧那些耗竭的土地更受工业企业的青睐；早在二十五世纪，文明的中心就已坐落在密歇根湖畔一座九百万人口的新雅典，与巴黎分庭抗礼。此后，这座优雅的法兰西都城便步了其前辈罗马、雅典、孟菲斯、底比斯、尼尼微和巴比伦的后尘。财富、各色资源、巨大的吸引力，都移往别处了。
+
+===Original===
+In Spain, Italy and France, gradually abandoned by their inhabitants, solitude spread slowly over the ruins of former cities. Lisbon had disappeared, destroyed by the sea; Madrid, Rome, Naples and Florence were in ruins. A little later, Paris, Lyons and Marseilles were overtaken by the same fate.
+
+Human types and languages had undergone such transformations that it would have been impossible for an ethnologist or a linguist to discover anything belonging to the past. For a long time neither Spanish, Portuguese, Italian, French, English nor German had been spoken. Europe had migrated beyond the Atlantic, and Asia had invaded Europe. The Chinese to the number of a thousand million had spread over western Europe. Mingling with the Anglo-Saxon race, they formed in some measure a new one. Their principal capital stretched like an endless street along each side of the canal from Bordeaux to Toulouse and Narbonne.
+
+===Chinese===
+在西班牙、意大利和法兰西，居民渐渐迁离，荒寂缓缓漫过昔日城市的废墟。里斯本已消失，被大海吞毁；马德里、罗马、那不勒斯和佛罗伦萨沦为废墟。不久之后，巴黎、里昂和马赛也遭遇了同样的命运。
+
+人的类型和语言经历了如此巨变，以致民族学家或语言学家再也找不到任何属于过去的东西。西班牙语、葡萄牙语、意大利语、法语、英语、德语，早已无人再说。欧洲迁移到了大西洋之外，亚洲则侵入了欧洲。为数十亿的中国人散布到西欧各地，与盎格鲁-撒克逊种族混合，在某种程度上形成了一个新种族。他们的主要都城沿着从波尔多经图卢兹到纳博讷的运河两岸延伸，宛如一条没有尽头的长街。
+
+===Original===
+The causes which led to the foundation of Lutetia on an island in the Seine, which had raised this city of the Parisians to the zenith of its power in the twenty-fifth century, were no longer operative, and Paris had disappeared simultaneously with the causes to which it owed its origin and splendor. Commerce had taken possession of the Mediterranean and the great oceanic highways, and the Iberian canal had become the emporium of the world.
+
+The littoral of the south and west of ancient France had been protected by dikes against the invasion of the sea, but, owing to the increase of population in the south and southwest, the north and northwest had been neglected, and the slow and continual subsidence of this region, observed ever since the time of Caesar, had reduced its level below that of the sea; and as the channel was ever widening, and the cliffs between Cape Helder and Havre were being worn away by the action of the sea, the Dutch dikes had been abandoned to the ocean, which had invaded the Netherlands, Belgium, and northern France, Amsterdam, Utrecht, Rotterdam, Antwerp, Versailles, Lille, Amiens and Rouen had sunk below the water, and ships floated above their sea-covered ruins.
+
+===Chinese===
+使卢泰西亚（Lutetia）奠基于塞纳河中一座岛上的种种原因，使这座巴黎人的城市在二十五世纪登上权力顶峰的种种原因，都已不再起作用；巴黎随着成就其起源与辉煌的原因一同消失了。商业占据了地中海和各大洋的通道，伊比利亚运河成了世界的贸易中枢。
+
+古法兰西南部和西部的沿海地带曾有海堤护卫，抵御海水的侵袭；但由于人口向南、向西南聚集，北部和西北部遭到了忽视；这一地区自恺撒时代以来就被观测到的缓慢而持续的下沉，已使其地面降到海平面以下；加之海峡不断展宽，黑尔德角与勒阿弗尔之间的峭壁不断被海浪蚀去，荷兰人的海堤已被拱手让给海洋；大海侵入了荷兰、比利时和法兰西北部，阿姆斯特丹、乌得勒支、鹿特丹、安特卫普、凡尔赛、里尔、亚眠和鲁昂都沉入了水下，船只在没顶的废墟之上来往行驶。
+
+===Original===
+Paris itself, finally abandoned in the sixtieth century, when the sea had surrounded it as it now does Havre, was, in the eighty-fifth century, covered with water to the height of the towers of Notre Dame, and all that memorable plain, where were wrought out, during so many years, the most brilliant of the world’s civilizations, was swept by angry waves.4
+
+===Chinese===
+巴黎本身，最终在六十世纪被人遗弃，那时大海已把它团团围住，如同今天围住勒阿弗尔一般；到八十五世纪，水已涨到巴黎圣母院塔楼的高度；那片令人追怀的平原——世间最灿烂的文明曾在此经营多年——任由怒涛扫荡。4
+
+===Original===
+As in the case of languages, ideas, customs and laws, so, also, the manner of reckoning time had changed. It was still reckoned by years and centuries, but the Christian era had been discarded, as also the holy days of the calendar and the eras of the Mussulman, Jewish, Chinese and African chronologies. There was now a single calendar for the entire race, composed of twelve months, divided into four equal trimesters of three months of thirty-one, thirty, and thirty days, each trimester containing exactly thirteen weeks. New Year’s Day was a fête day, and was not reckoned in with the year; every *bisextile* year there were two. The week had been retained. Every year commenced on the same day—Monday; and the same dates always corresponded to the same days of the week. The year began with the vernal equinox all over the world. The era, a purely astronomical division of time, began with the coincidence of the December solstice with perihelion, and was renewed every 25,765 years. This rational method had succeeded the fantastic divisions of time formerly in use.
+
+===Chinese===
+正如语言、思想、风俗和法律一样，计算时间的方式也改变了。时间仍以年和世纪计，但基督教纪元已被弃用，历法中的宗教节日以及穆斯林、犹太、中国和非洲的各种纪年也一并废止。如今全人类只有一部历法，由十二个月组成，分为四个各含三个月的相等季度，三个月分别为三十一天、三十天、三十天，每季恰好十三个星期。元旦是一个节日，不计入年内；每逢闰年（*bisextile*）便有两个这样的节日。星期被保留下来。每年都从同一天开始——星期一；相同的日期总是对应星期中相同的日子。全世界的一年都从春分开始。纪元是纯粹天文学的时间划分，以十二月冬至与近日点重合为起点，每25,765年更新一次。这种理性的方法取代了从前使用的种种荒诞的时间划分。
+
+===Original===
+The geographical features of France, of Europe and of the entire world had become modified, from century to century. Seas had replaced continents, and new deposits at the bottom of the ocean covered the vanished ages, forming new geological strata. Elsewhere, continents had taken the place of seas. At the mouth of the Rhone, for example, where the dry land had already encroached upon the sea from Arles to the littoral, the continent gained to the south; in Italy, the deposits of the Po had continued to gain upon the Adriatic, as those of the Nile, the Tiber, and other rivers of later origin, had gained upon the Mediterranean; and in other places the dunes had increased, by various amounts, the domain of the dry land. The contours of seas and continents had so changed that it would have been absolutely impossible to make out the ancient geographical maps of history.
+
+The historian of nature does not deal with periods of five centuries, like the Arab of the thirteenth century mentioned in the legend related a moment ago. Ten times this period would scarcely suffice to modify, sensibly, the configuration of the land, for five thousand years are but a ripple on the ocean of time. It is by tens of thousands of years that one must reckon if one would see continents sink below the level of seas, and new territories emerging into the sunlight, as the result of the secular changes in the level of the Earth’s crust, whose thickness and density varies from place to place, and whose weight, resting upon the still plastic and mobile interior, causes vast areas to oscillate. A slight disturbance of the equilibrium, an insignificant dip of the scales, a change of less than a hundred meters, often, in the length of the Earth’s diameter of twelve thousand kilometers, is sufficient to transform the surface of the world.
+
+===Chinese===
+法兰西、欧洲乃至整个世界的地理面貌，一个世纪又一个世纪地发生着改变。海洋取代了大陆，洋底新的沉积物覆盖了消逝的时代，形成新的地质地层。在别处，大陆又取代了海洋。例如在罗讷河口，旱地从阿尔勒到海滨早已向大海进逼，大陆在南面扩展；在意大利，波河的冲积物不断向亚得里亚海推进，正如尼罗河、台伯河以及其他较晚形成的河流的冲积物向地中海推进一样；在另外一些地方，沙丘又不同程度地扩大了陆地的疆域。海洋与大陆的轮廓变化如此之大，要辨认历史上的古地图已绝对不可能了。
+
+自然的历史学家不以五个世纪的时期来考量，不像方才传说中提到的那位十三世纪的阿拉伯人。十倍于此的时期也几乎不足以使陆地的形貌发生可察觉的改变，因为五千年不过是时间海洋上的一圈涟漪。要想看到大陆沉入海平面之下、新的疆域沐浴着阳光升起——那正是地壳水准长期缓慢变动的结果——必须以数万年为单位来计算；地壳的厚度与密度处处不同，它的重量压在仍然具有可塑性、仍在流动的内层之上，使广大的区域起伏振荡。均衡的轻微扰动、天平毫不显眼的倾斜、在地球一万两千公里直径上不到一百米的变化，就足以改变世界的面貌。
+
+===Original===
+And if we examine the ensemble of the history of the Earth, by periods of one hundred thousand years, for example, we see, that in ten of these great epochs, that is, in a million years, the surface of the globe has been many times transformed.
+
+===Chinese===
+而如果我们以十万年为一个时期来考察地球历史的全貌，就会看到，在十个这样的大纪元里，也就是在一百万年里，地球的表面已经多次改换面目。
+
+===Original===
+If we advance into the future a period of one or two million years, we witness a vast flux and reflux of life and things. How many times in this period of ten or twenty thousand centuries, how many times have the waves of the sea covered the former dwelling-places of man! How many times the Earth has emerged anew, fresh and regenerated, from the abysses of the ocean! In primitive times, when the still warm and liquid planet was covered only by a thin shell, cooling on the surface of the burning ocean within, these changes took place brusquely, by sudden breaking down of natural barriers, earthquakes, volcanic eruptions, and the uprising of mountain ranges. Later, as this superficial crust grew thicker and became consolidated, these transformations were more gradual; the slow contraction of the Earth had led to the formation of hollow spaces within the solid envelope, to the falling in of portions of this envelope upon the liquid nucleus, and finally to oscillating movements which had changed the profile of the continents. Later still, insensible modifications had been produced by external agents; on the one hand the rivers, constantly carrying to their mouths the debris of the mountains, had filled up the depths of the sea and slowly increased the area of the dry land, making in time inland cities of ancient seaports; and on the other hand, the action of the waves and of storms, constantly eating away the shores, had increased the area of the ocean at the expense of the dry land. Ceaselessly the geographical configuration of the shore had changed. For the historian our planet had become another world. Everything had changed: continents, seas, shores, races, languages, customs, body and mind, sentiments, ideas—everything. France beneath the waves, the bottom of the Atlantic in the light of the Sun, a portion of the United States gone, a continent in the place of Oceanica, China submerged; death where was life, and life where was death; and everywhere sunk into eternal oblivion all which had once constituted the glory and greatness of nations. If today one of us should emigrate to Mars, he would find himself more at home than if, after the lapse of these future ages, he should return to the Earth.
+
+===Chinese===
+如果我们向未来推进一两百万年，我们将目睹生命与万物的浩瀚消长。在这十个或二十个千年的时期里，海浪多少次淹没了人类昔日的居所！大地又多少次从大洋的深渊中崭新地、焕然一新地重新露出！在太古时代，当这颗仍然炽热熔融的行星只覆盖着一层薄壳、在这层壳下灼热海洋的表面冷却凝固时，这些变化发生得突兀猛烈：天然屏障骤然崩塌、地震、火山喷发、山脉隆起。后来，随着表壳增厚固化，这些变化趋于缓慢；地球的缓慢收缩使固体外壳内部形成空腔，使外壳的一部分坍陷到液体核心之上，最终造成改变大陆轮廓的振荡运动。再往后，外部营力造成了不知不觉的变动：一方面，河流不断把高山的碎屑携往河口，填平海底，缓缓扩大陆地的面积，日久天长使古代的海港变成内陆城市；另一方面，波浪与风暴的作用不断啃噬海岸，以陆地的一部分为代价扩大了海洋的面积。海岸的地理轮廓始终在变化。对历史学家而言，我们的星球已成了另一个世界。一切都变了：大陆、海洋、海岸、种族、语言、风俗、身体与心智、情感、思想——一切。法兰西没入波涛之下，大西洋的洋底沐浴在阳光里，合众国的一部分消失了，大洋洲的位置上升起一片大陆，中国被淹没；有生之处成死地，有死之处育生机；昔日构成各国荣光与伟大的种种，处处沉入永恒的遗忘。今天我们中若有人移居火星，他会觉得比在这些未来的岁月流逝之后再回到地球更自在。
+
+### III / III
+
+===Original===
+While these great changes in the planets were taking place, humanity had continued to advance; for progress is the supreme law. Terrestrial life, which began with the rudimentary protozoans, without mouths, blind, deaf, mute and almost wholly destitute of sensation, had acquired successively the marvellous organs of sense, and had finally reached its climax in man, who, having also grown more perfect with the lapse of centuries, had risen from his primitive savage condition as the slave of nature to the position of a sovereign who ruled the world by mind, and who had made it a paradise of happiness, of pure contemplation, of knowledge and of pleasure.
+
+Men had attained that degree of intelligence which enabled them to live wisely and tranquilly. After a general disarmament had been brought about, so rapid an increase in public riches and so great an amelioration in the well-being of every citizen was observed, that the efforts of intelligence and labor, no longer wasted by this intellectual suicide, had been directed to the conquest of new forces of nature and the constant improvement of civilization. The human body had become insensibly transformed, or more exactly, transfigured.
+
+===Chinese===
+当行星上这些巨大变化正在进行之时，人类仍在继续前进；因为进步是至高无上的法则。地球生命发端于最原始的原生动物——无口、盲目、聋哑，几乎全无感觉——此后陆续获得了奇妙的感官，终于在人类身上达到顶点；而人类也随着世纪的流逝渐臻完善，从身为自然之奴的原始野蛮状态，上升为以心智统治世界的君主，把世界变成了一个幸福、纯然观照、知识与欢乐的乐园。
+
+人类已达到那种能够明智而安宁地生活的智力程度。普遍裁军实现之后，公共财富增长如此之快，每个公民的福祉改善如此之大，以致智力与劳动的努力不再被这种自我戕害所浪费，转而投向对自然新力量的征服和文明的不断改进。人的身体在不知不觉中被改变了，或者更确切地说，被升华了。
+
+===Original===
+Nearly all men were intelligent. They remembered with a smile the childish ambitions of their ancestors whose aspiration was to be some*one* rather than some*thing*, and who had struggled so feverishly for outward show. They had learned that happiness resides in the soul, that contentment is found only in study, that love is the sun of the heart, that life is short and ought not to be lived superficially; and thus all were happy in the possession of liberty of conscience, and careless of those things which one cannot carry away.
+
+Woman had acquired a perfect beauty. Her form had lost the fullness of the Greek model and had become more slender; her skin was of a translucent whiteness; her eyes were illuminated by the light of dreams; her long and silky hair, in whose deep chestnut were blended all the ruddy tints of the setting sun, fell in waves of rippling light; the heavy animal jaw had become idealized, the mouth had grown smaller, and in the presence of its sweet smile, at the sight of its dazzling pearls between the soft rose of the lips, one could not understand how lovers could have pressed such fervent kisses upon the lips of women of earlier times, specimens of whose teeth, resembling those of animals, had been preserved in the museums of ethnography. It really seemed as if a new race had come into existence, infinitely superior to that to which Aristotle, Kepler, Victor Hugo, Phryne, or Diana of Poictiers had belonged.
+
+Thanks to the progress in physiology, hygiene, and antiseptic science, as well as to the general well-being and intelligence of the race the duration of human life had been greatly prolonged, and it was not unusual to see persons who had attained the age of 150 years. Death had not been conquered, but the secret of living without growing old had been found, and the characteristics of youth were retained beyond the age of one hundred.
+
+===Chinese===
+几乎人人都有智慧。他们含笑忆起祖先那孩子气的抱负——祖先们渴望的是成为某个「人物」而非某件「东西」，为外在的排场狂热争斗。他们已经懂得：幸福寓于灵魂，满足唯在求索，爱是心中的太阳，生命短促，不该浮皮潦草地度过；于是人人都幸福地享有良心的自由，对那些生不带来死不带去的东西毫不挂怀。
+
+女子获得了完美的美。她的形体失去了希腊模特儿的丰腴，变得更修长；她的皮肤是半透明的白皙；她的眼睛被梦想之光照亮；她那丝绸般的长发，深栗色中融汇着落日的全部红晕，如荡漾的波光倾泻而下；沉重的兽性下颚变得理想化了，嘴变小了；面对那甜美的微笑，看见柔软的玫瑰色双唇之间露出的夺目珍珠，人们简直无法理解，从前的恋人怎么能在昔日女子的唇上印下那样炽热的吻——那些女子牙齿的标本还保存在人种学博物馆里，形状与兽齿相似。这真仿佛诞生了一个新的种族，远远胜过亚里士多德、开普勒、维克多·雨果、弗里内（Phryne）或普瓦捷的狄安娜（Diana of Poictiers）所属的那个种族。
+
+由于生理学、卫生学与防腐科学的进步，也由于这个种族普遍的安康与智力，人的寿命大大延长，见到活到一百五十岁的人并不稀奇。死亡尚未被征服，但青春不老的秘诀已经找到，青年的特征可以保持到百岁之后。
+
+===Original===
+But one fatherland existed on the planet, which, like a chorus heard above the chords of some vast harmony, marched onward to its high destiny, shining in the splendor of intellectual supremacy.
+
+The internal heat of the globe, the light and warmth of the Sun, terrestrial magnetism, atmospheric electricity, interplanetary attraction, the psychic forces of the human soul, the unknown forces which preside over destinies—all these science had conquered and controlled for the benefit of mankind. The only limits to its conquests were the limitations of the human faculties themselves, which, indeed, are feeble, especially when we compare them with those of certain extraterrestrial beings.
+
+All the results of this vast progress, so slowly and gradually acquired by the toil of centuries, must, in obedience to a law, mysterious and inconceivable for the petty race of man, reach at last their apogee, when further advance becomes impossible. The geometric curve which represents this progress of the race, falls as it rises: starting from zero, from the primitive nebulous cosmos, ascending through the ages of planetary and human history to its lofty summit, to descend thereafter into a night that knows no morrow.
+
+Yes! all this progress, all this knowledge, all this happiness and glory, must one day be swallowed up in oblivion, and the voice of history itself be forever silenced. Life had a beginning: it must have an end. The sun of human hopes had risen, had ascended victoriously to its meridian, it was now to set and to disappear in endless night. To what end then all this glory, all this struggling, all these conquests, all these vanities, if light and life must come to an end?
+
+===Chinese===
+地球上只剩一个祖国，它像回荡在宏大和声弦之上的合唱，向着崇高的命运前进，闪耀着智力至上的光辉。
+
+地球内部的热、太阳的光与热、地磁、大气电、行星际引力、人类灵魂的心灵力、主宰命运的种种未知之力——科学已把这一切征服并驾驭，为人类造福。它征伐的唯一限度，就是人类官能自身的局限；而这些官能，说实话，是薄弱的，尤其当我们拿它们与某些地外生命的官能相比时。
+
+这一切巨大进步的成果——经过若干世纪的辛劳才如此缓慢、如此循序渐进地获得——必定要遵从一条对渺小的人类而言神秘而不可理解的法则，最终到达顶点，从此再无前进的可能。描绘这一种族进步的几何曲线，上升之后便是下落：从零出发，从原始的星云状宇宙出发，穿过行星史与人类史的诸纪元升上高峰，此后便沉入一个再无明日的黑夜。
+
+是啊！这一切进步、这一切知识、这一切幸福与荣光，终有一天要被遗忘吞没，历史的声音本身也将永远沉寂。生命有开端：就必有终结。人类希望之日已经升起，已经胜利地登上中天，如今要沉落，要消失在无尽的长夜里。那么，这一切荣光、这一切奋斗、这一切征服、这一切浮华，倘若光明与生命终归要完结，又是为了什么？
+
+===Original===
+Martyrs and apostles, in every cause, have poured out blood upon the Earth, destined also in its turn to perish.
+
+Everything is doomed to decay, and death must remain the final sovereign of the world. Have you ever thought, in viewing a village cemetery, how small it is, to contain the generations buried there from time immemorable? Man existed before the last glacial epoch, which dates back 200,000 years; and the age of man extends over a period of more than 250,000 years. Written history dates from yesterday. Cut and polished flints have been found at Paris, proving the presence of man on the banks of the Seine long before the first historic record of the Gauls. The Parisians of the close of the nineteenth century walk upon ground consecrated by more than ten thousand years of ancestry. What remains of all who have swarmed in this forum of the world? What is left of the Romans, the Greeks, and the Asiatics, whose empires lasted for centuries? What remains of the millions who have existed? Not even a handful of ashes.
+
+A human being dies every second, or about 86,000 a day, and an equal number, or to speak more exactly, a little more than 86,000 are born daily. This figure, true for the nineteenth century, applies to a long period, if we increase it proportionately to the time. The population of the globe has increased from epoch to epoch. In the time of Alexander there were perhaps a thousand million living beings on the surface of the Earth. At the end of the nineteenth century fifteen hundred million; in the twenty-second century two thousand million; in the twenty-ninth three thousand million; at its maximum the population of the globe had reached one hundred thousand million. Then it had begun to decrease.
+
+===Chinese===
+殉道者与传道者，为着各自的信念，把鲜血洒遍了地球——而这地球自己也注定终将灭亡。
+
+万物注定衰朽，死亡必将是世界最后的君王。你可曾想过，望着一片乡村墓地，它竟那样小，却装下了太古以来埋葬于斯的世世代代？人类存在于最后一次冰期之前，那冰期可追溯到二十万年前；而人类的年岁绵延逾二十五万年。成文的历史始于昨日。在巴黎曾发现打制并磨光的燧石，证明远在高卢人的最早历史记载之前，人就已生活在塞纳河畔。十九世纪末的巴黎人，脚踏的是一万多年间祖辈奉为神圣的土地。所有曾簇拥在这世界广场上的人，如今还剩下什么？罗马人、希腊人、亚洲人，其帝国绵延数百年，还留下什么？存在过的亿万人还剩下什么？连一把灰都不剩。
+
+每秒钟有一人死亡，即每天约八万六千人；而有同等数目——更确切地说，略多于八万六千人——每天出生。这个数字是对十九世纪而言的，但若按时间成比例放大，它适用于一个很长的时期。全球人口一个纪元一个纪元地增长。亚历山大时代，地球表面或许有十亿生灵；十九世纪末有十五亿；二十二世纪二十亿；二十九世纪三十亿；到极盛时，全球人口达到了一千亿。此后便开始减少。
+
+===Original===
+Of the innumerable human bodies which have lived, not one remains. All have been resolved into their elements, which have again formed new individuals.
+
+All that fills the passing day—labor, pleasure, grief and happiness—vanishes with it into oblivion. Time flies, and the past exists no longer; what has been, has disappeared in the gulf of eternity. The visible world is vanishing every instant. Only the invisible is real and enduring.
+
+During the ten million years of history, the human race, surviving generation after generation, as if it were a real thing, had been greatly modified from both a physical and moral point of view. It had always remained master of the world, and no new race had aspired to its sovereignty; for races do not come down from heaven or rise from hell; no Minerva is born full-armed, no Venus awakes full-grown in a shell of pearl on the seashore; everything grows, and the human race, with its long line of ancestry, was from the very beginning the natural result of the vital evolution of the planet. Under the law of progress, it had emerged from the limbo of animalism, and by the continued action of this same law of progress it had become gradually perfected, modified and refined.
+
+===Chinese===
+曾经活过的无数人体，一具也不存。全部都分解为元素，而这些元素又构成了新的个体。
+
+充塞着匆匆一日的一切——劳作、欢乐、悲伤与幸福——都随它一同湮没于遗忘。时间飞逝，过去已不存在；曾经存在的，都消失在永恒的深渊里。可见的世界每一瞬息都在消逝。唯有不可见的才是真实而持久的。
+
+在历史的一千万年间，人类一代一代存续下来，仿佛一个真实的实体，从身体和道德两方面都发生了巨大变化。它始终是世界的主宰，没有新的种族觊觎过它的主权；因为种族不会从天而降，也不会自地狱升起；没有密涅瓦（Minerva）是全副武装降生的，没有维纳斯（Venus）在海滨的珍珠贝壳里一觉醒来便已长成；万物都是生长而来，而人类连同其漫长的祖先世系，从一开始就是这颗行星生命演化的自然结果。在进步法则之下，它从兽性的边缘走出；又在这同一进步法则的持续作用下，逐渐变得完善、改变、精纯。
+
+===Original===
+But the time had come when the conditions of terrestrial life began to fail; when humanity, instead of advancing, was itself to enter upon its downward path.
+
+The internal heat of the globe, still considerable in the nineteenth century, although it had ceased to have any effect upon surface temperature, which was maintained solely by the Sun, had slowly diminished, and the Earth had, at last, become entirely cold. This had not directly influenced the physical conditions of terrestrial life, which continued to depend upon the atmosphere and solar heat. The cooling of the Earth cannot bring about the end of the world.
+
+Imperceptibly, from century to century, the Earth’s surface had become levelled. The action of the rain, snow, frost and solar heat upon the mountains, the waters of torrents, rivulets and rivers, had slowly carried to the sea the debris of every continental elevation. The bottom of the sea had risen, and in nine million years the mountains had almost entirely disappeared. Meanwhile, the planet had grown old faster than the Sun; the conditions favorable to life had disappeared more rapidly than the solar light and heat.
+
+This conception of the planet’s future conforms to our present knowledge of the universe. Doubtless, our logic is radically incomplete, puerile even, in comparison with the real and eternal Truth, and might be justly compared with that of two ants talking together about the history of France. But, confessing the modesty which befits the finite in presence of the infinite, and acknowledging our nothingness as compared with the universe, we cannot avoid the necessity of appearing logical to ourselves; we cannot assume that the abdication of reason is a better proof of wisdom than the use of it. We believe that an intelligent order presides over the universe and controls the destiny of worlds and their inhabitants; that the larger members of the solar system must last longer than the lesser ones, and, consequently, that the life of each planet is not equally dependent upon the Sun, and cannot, therefore, continue indefinitely, any more than the Sun itself. Moreover, direct observation confirms this general conception of the universe. The Earth, an extinct sun, has cooled more rapidly than the Sun. Jupiter, so immense, is still in its youth. The Moon, smaller than Mars, has reached the more advanced stages of astral life, perhaps even has reached its end. Mars, smaller than the Earth, is more advanced than the Earth and less so than the Moon. Our planet, in its turn, must die before Jupiter, and this, also, must take place before the Sun becomes extinct.
+
+===Chinese===
+然而，地球生命的条件开始衰竭的时代到来了；人类不再前进，而是自己踏上了下坡路。
+
+十九世纪时地球内部的热仍然可观，尽管它已不再影响地表温度——地表温度全靠太阳维持——此后它缓慢衰减，地球终于完全冷透了。这并没有直接影响地球生命的物理条件，后者依旧取决于大气和太阳热。地球的冷却并不能导致世界的终结。
+
+一个世纪又一个世纪，地球表面在不知不觉中被夷平。雨、雪、霜冻和太阳热对山岭的作用，急流、小溪与江河的水，把大陆每一处高地的碎屑缓缓送入大海。海底升高了，九百万年间，山脉几乎完全消失。与此同时，这颗行星比太阳衰老得更快；有利于生命的条件，比太阳的光和热消失得更为迅速。
+
+关于行星未来的这种构想，符合我们目前对宇宙的认识。毫无疑问，与真实而永恒的真理相比，我们的逻辑根本不完整，甚至近乎幼稚，大可以比作两只蚂蚁在一起谈论法兰西的历史。但是，承认有限者在无限面前应有的谦逊，承认我们与宇宙相比的微不足道，我们仍无法回避让自己显得合乎逻辑的必要；我们不能设想理性的退位比理性的运用更能证明智慧。我们相信，一种智慧的秩序主宰着宇宙，掌管着诸世界及其居民的命运；太阳系中较大的成员必定比较小的成员存续更久，因而每一颗行星的生命对太阳的依赖并不均等，也就不能无限延续，正如太阳本身一样。况且，直接的观测也证实了这一宇宙的总构想。地球，一颗熄灭的太阳，比太阳冷却得更快。木星那样巨大，仍处于青年。月球比火星小，已达到星体生命的较晚阶段，也许甚至已经到了尽头。火星比地球小，比地球更衰老，但又不及月球。我们这颗行星，轮到它，必定死在木星之前；而木星的死，也要发生在太阳熄灭之前。
+
+===Original===
+Consider, in fact, the relative sizes of the Earth and the other planets. The diameter of Jupiter is eleven times that of the Earth, and the diameter of the Sun about ten times that of Jupiter. The diameter of Saturn is nine times that of the Earth. It seems to us, therefore, natural to believe that Jupiter and Saturn will endure longer than our planet, Venus, Mars or Mercury, those pygmies of the system!
+
+Events justified these deductions of science. Dangers lay in wait for us in the immensity of space; a thousand accidents might have befallen us, in the form of comets, extinct or flaming suns, nebulae, etc. But the planet did not perish by an accident. Old age awaited the Earth, as it waits for all other things, and it grew old faster than the Sun. It lost the conditions necessary for life more rapidly than the central luminary lost its heat and its light.
+
+During the long periods of its vital splendor, when, leading the chorus of the worlds, it bore on its surface an intelligent race, victors over the blind forces of nature, a protecting atmosphere, beneath which went on all the play of life and happiness, guarded its flourishing empires. An essential element of nature, water, regulated terrestrial life; from the very beginning this element had entered into the composition of every substance, vegetable, animal and human. It formed the active principle of atmospheric circulation; it was the chief agent in the changes of climate and seasons; it was the sovereign of the terrestrial state.
+
+===Chinese===
+试想地球与其他行星的相对大小。木星的直径是地球的十一倍，太阳的直径约为木星的十倍。土星的直径是地球的九倍。因此，在我们看来，相信木星和土星会比我们的行星、金星、火星或水星——太阳系的那些侏儒——存续更久，是顺理成章的！
+
+事态证实了科学的这些推断。危险在空间的浩瀚中等着我们；千百种意外都可能落到我们头上，以彗星、熄灭的或燃烧的太阳、星云等等的形式。但这颗行星并未毁于意外。衰老等待着地球，正如它等待着其他一切；而且它比太阳老得更快。它丧失生命必需条件的速度，比中央那颗巨星丧失其热与光的速度更快。
+
+在它生命力辉煌的漫长纪元里，当地球引领着诸世界的合唱，在其表面承载着一个战胜了盲目自然力的智慧种族时，一层庇护的大气——生命与幸福的一切活动都在其下进行——护卫着它繁荣的帝国。自然的一种基本元素——水，调节着地球的生命；从一开始，这种元素就进入了每一种植物、动物和人类躯体的构成。它是大气循环的能动原理；它是气候与季节变迁的首要动因；它是这个地球国度的君主。
+
+===Original===
+From century to century the quantity of water in the sea, the rivers and the atmosphere diminished. A portion of the rain water was absorbed by the Earth, and did not return to the sea; for, instead of flowing into the sea over impermeable strata, and so forming either springs or subterranean and submarine watercourses, it had filtered deeper within the surface, insensibly filling every void, every fissure, and saturating the rocks to a great depth. So long as the internal heat of the globe was sufficient to prevent the indefinite descent of this water, and to convert it into vapor, a considerable quantity remained upon the surface; but the time came when the internal heat of the globe was entirely dispersed in space and offered no obstacle to infiltration. Then the surface water gradually diminished; it united with the rocks, in the form of hydrates, and thus disappeared from circulation.
+
+===Chinese===
+一个世纪又一个世纪，海洋、河流和大气中的水量在减少。一部分雨水被地球吸收了，没有回到海里；因为它不再顺着不透水的地层流入海中、形成泉水或地下与海底的水流，而是渗入更深处，不知不觉填满每一处空隙、每一条裂缝，使岩石饱和到很大的深度。只要地球内部的热足以阻止这水无限下渗、足以使它化为蒸汽，相当的水量就会留在地表；但地球内部的热终于完全消散于空间、再也无力阻拦渗滤的时代到来了。于是地表水逐渐减少；它与岩石结合成水合物，从而从循环中消失了。
+
+===Original===
+Indeed, were the loss of the surface water of the globe to amount only to a few tenths of a millimeter yearly, in ten million years none would remain.
+
+This vapor of water in the atmosphere had made warmth and life possible; with its disappearance came cold and death. If at present the aqueous vapor of the atmosphere should disappear, the heat of the sun would be incapable of maintaining animal and vegetable life; life which, moreover, could not exist, inasmuch as vegetables and animals are chiefly composed of water.5
+
+The invisible vapor of water, distributed through the atmosphere, exercises the greatest possible influence on temperature. In quantity this vapor seems almost negligible, since oxygen and nitrogen alone form ninety-nine and one-half percent of the air we breathe; and the remaining one-half of one percent contains, besides the vapor of water, carbonic acid, ammonia and other substances. There is scarcely more than a quarter of one percent of aqueous vapor. If we consider the constituent atoms of the atmosphere, the physicist tells us that for two hundred atoms of oxygen and nitrogen there is scarcely one of water-vapor; but this one atom has eighty times more absorptive energy than the two hundred others.
+
+The radiant heat of the Sun, after traversing the atmosphere, warms the surface of the Earth. The heat waves reflected from the warmed earth are not lost in space. The aqueous vapor atoms, acting like a barrier, turn them back and preserve them for our benefit.
+
+===Chinese===
+的确，哪怕全球地表水的损失每年只达到十分之几毫米，一千万年之后也会点滴不剩。
+
+大气中的水汽曾使温暖与生命成为可能；随着它的消失而来的，是寒冷与死亡。倘若今天大气中的水汽消失，太阳的热将无力维持动物和植物的生命；何况没有水生命本就无法存在，因为动植物的躯体主要是由水构成的。5
+
+分布于大气中的无形水汽，对温度产生着极大的影响。就数量而言，这种水汽似乎微不足道，因为仅氧与氮就构成我们所呼吸空气的百分之九十九点五；剩下的百分之零点五里，除水汽外还含有碳酸、氨和其他物质。水汽几乎不超过百分之零点二五。如果考虑大气的组成原子，物理学家告诉我们，每两百个氧、氮原子中才勉强有一个水汽原子；但这一个原子的吸收能量，比那两百个原子还要强八十倍。
+
+太阳的辐射热穿过大气之后，温暖地球的表面。从晒暖的地面反射回去的热波并不消失于空间。水汽原子像一道屏障，把它们挡回来，为我们保存。
+
+===Original===
+This is one of the most brilliant and the most fruitful discoveries of modern physics. The oxygen and nitrogen molecules of dry air do not oppose the radiation of heat; but, as we have just said, one molecule of water-vapor possesses eighty times the absorptive energy of the other two hundred molecules of dry air, and consequently such a molecule is sixteen thousand times more efficacious in so far as the conservation of heat is concerned. So that it is the vapor of water and not the air, properly speaking, which regulates the conditions of life upon the Earth.
+
+If one should remove this vapor from the surrounding atmosphere, a loss of heat would go on at the surface similar to that which takes place in high altitudes, for the atmosphere would then be as powerless to retain heat as a vacuum is. A cold like that at the surface of the Moon would be the result. The soil would still receive heat directly from the sun, but even during the daytime this heat would not be retained, and after sunset the Earth would be exposed to the glacial cold of space, which appears to be about 273° below zero. Thus vegetable, animal and human life would be impossible, if it had not already become so, through the very disappearance of the water.
+
+===Chinese===
+这是现代物理学最辉煌、最富成果的发现之一。干空气的氧分子和氮分子并不阻碍热的辐射；但如前所述，一个水汽分子具有其余两百个干空气分子八十倍的吸收能量，因而就保存热量而言，这样一个分子的效力等于它们的一万六千倍。因此，严格说来，调节地球生命条件的，是水汽，而不是空气。
+
+倘若把这水汽从周围大气中除去，地表的热量损失就会像高海拔处那样持续进行，因为那时大气保持热量的能力将如真空一样无能为力。结果会出现月球表面那样的寒冷。土壤仍会直接从太阳获得热量，但即使在白昼这热量也无法保持，日落之后，地球便暴露在宇宙的严寒之中——那严寒看来约为零下273度。于是，植物、动物和人类的生命都将无法存在，其实光是水的消失就早已使它们无法存在了。
+
+===Original===
+Certainly we may and must admit that water has not been so essential a condition of life on all the worlds of space as it has been upon our own. The resources of nature are not limited by human observation. There must be, there are, in the limitless realms of space, millions and millions of suns differing from ours, systems of worlds in which other substances, other chemical combinations, other physical and mechanical conditions, other environments, have produced beings absolutely unlike ourselves, living another life, possessed of other senses, differing in organization from ourselves far more than the fish or mollusk of the deep sea differs from the bird or the butterfly. But we are here studying the conditions of terrestrial life, and these conditions are determined by the constitution of the planet itself.
+
+The gradual filtration of water into the interior of the Earth, keeping pace with the radiation of the Earth’s original heat into space, the slow formation of oxides and hydrates, in about eight million years reduced by three-fourths the quantity of water in circulation on the Earth’s surface. As a consequence of the disappearance of continental elevations, whose debris, obeying passively the laws of gravity, were slowly carried by the rain, the wind, and the streams to the sea, the Earth had become almost level and the seas more shallow; but as evaporation and the formation of aqueous vapor goes on only from the surface and does not depend upon the depth, the atmosphere was still rich in vapor. The conditions of life upon the planet were then similar to those we now observe on Mars; where we see that great oceans have disappeared or have become mere inland seas of slight depth, that the continents are vast plains, that evaporation is active, that a considerable quantity of aqueous vapor still exists, that rains are rare, that snows abound in the polar regions and are almost entirely melted during the summer of each year—in short, a world still habitable by beings analogous to those that people the Earth.
+
+===Chinese===
+当然，我们可以而且必须承认：水在空间诸世界上并非都像在我们的世界上一样，是生命如此必不可少的条件。自然的资源不会以人类的观测为限。在那无边无际的空间领域里，必定存在着、也确实存在着千千万万颗不同于我们太阳的太阳，存在着无数世界体系，其中别的物质、别的化合、别的物理与机械条件、别的环境，造就了与我们截然不同的生命，过着另一种生活，拥有别样的感官，其组织构造与我们的差异，远甚于深海的鱼或软体动物之于鸟或蝶。但我们在这里研究的是地球生命的条件，而这些条件是由行星自身的构造决定的。
+
+水向地球内部的缓慢渗滤，与地球原始热向空间的辐射同步进行，氧化物与水合物的缓慢生成，在大约八百万年间使地球表面循环的水量减少了四分之三。由于大陆高地的消失——它们的碎屑顺从重力的法则，被雨水、风和溪流缓缓送入大海——地球已变得几乎平坦，海洋变得更浅；但由于蒸发和水汽的形成只发生在表面而不取决于深度，大气中依然富含水汽。那时这颗行星上的生命条件，与我们今天在火星上观察到的相似：在那里，我们看见大洋已经消失，或已沦为浅浅的内陆海；大陆是辽阔的平原；蒸发旺盛；仍有相当数量的水汽；降雨稀少；两极积雪丰厚，每年夏天又几乎完全消融——总之，那仍是一个可以居住着与地球上人类相似生物的世界。
+
+===Original===
+This epoch marked the apogee of the human race. Thenceforward the conditions of life grew less favorable, and from century to century, from generation to generation, underwent marked change. Vegetable and animal species, the human race itself, everything in short, became transformed. But whereas, hitherto, these metamorphoses had enriched, embellished and perfected life, the day had come when decadence was to begin.
+
+During more than a hundred thousand years it was insensible, for the parabolic curve of life did not suddenly fall away from its highest point. Humanity had reached a degree of civilization, of intellectual greatness, of physical and moral well-being, of scientific, artistic and industrial perfection, incomparably beyond anything of which we know. For several million years the central heat of the globe had been utilized in winter for general warming purposes by towns, villages, manufactories and every variety of industry. When this failing source of heat had finally become exhausted, the heat of the sun had been stored subject to the wants of the race, hydrogen had been extracted from seawater, the energy of waterfalls, and subsequently that of the tides, had been transformed into light and heat, and the entire planet had become the plaything of science, which disposed at will of all its elements. The human senses, perfected to a degree which we should now qualify as supernatural, and those newly acquired, mentioned above, become with the lapse of time more highly developed; humanity released more and more from the empire of matter; a new system of alimentation; the spirit governing the body and the gross appetites of former times forgotten; the psychic faculties in perpetual play, acting at a distance over the entire surface of the globe, communicating under certain conditions with even the inhabitants of Mars and Venus; apparatus which we cannot imagine replacing those optical instruments with which physical astronomy had begun its investigations; the whole world made new in its perceptions and interests; an enlightened social condition from which envy and jealousy, as well as robbery, suffering and murder had disappeared—this, indeed, was a real humanity of flesh and bone like our own, but as far above it in intellectual supremacy as we are above the simians of the tertiary epoch.
+
+===Chinese===
+这个纪元标志着人类的顶点。从此以后，生命条件日益不利，一个世纪又一个世纪、一代人又一代人地发生显著变化。动植物物种、人类自身，总之万事万物，都在改变。但迄今为止，这些蜕变一直在丰富、美化、完善着生命；而衰落将始的那一天，终于到来了。
+
+在十万多年的时间里，这种衰落并不明显，因为生命的抛物线并不会从顶点骤然跌落。人类已达到的文明程度、智力之伟大、身心之安康、科学艺术工业之完美，远非我们今日所知的一切可比。数百万年以来，地球中心的热在冬季被城镇、乡村、工场和各行各业用于普遍取暖。当这一渐竭的热源最终耗尽时，太阳的热被储存起来随人类的需要取用，氢从海水中提取出来，瀑布的能量、以及其后的潮汐的能量，被转化为光和热，整颗行星成了科学的玩物，任其支配一切元素。人类的感官完善到我们今天会称之为超自然的地步，上文提到的那些新获得的感官又与日俱进；人类越来越摆脱物质的支配；新的营养体系；心灵驾驭着肉体，昔日粗鄙的食欲已被遗忘；心灵官能时刻运转，隔着距离作用于全球各地，在一定条件下甚至能与火星和金星的居民通信；种种我们无法想象的装置，取代了物理天文学当初用来开始其探索的那些光学仪器；整个世界在感知与旨趣上焕然一新；一种开明的社会状态，嫉妒与眼红、连同盗窃、苦难与凶杀都已绝迹——这确确实实仍是一个和我们一样有血有肉的人类，但其智力之至上，超越我们之远，一如我们超越第三纪的猿类。
+
+===Original===
+Human intelligence had so completely mastered the forces of nature that it seemed as if so glorious an era never could come to an end. The decrease in the amount of water, however, commenced to alarm even the most optimistic. The great oceans had disappeared. The crust of the Earth, once so thin and mobile, had gradually increased in thickness, and, notwithstanding the internal pressure, the Earth had become almost completely solidified. Oscillations of the surface were no longer possible, for it had become entirely rigid. The seas which remained were confined to the tropics. The poles were frozen. The continents of olden times, where so many other foci of civilization had shone so brilliantly, were immense deserts. Step by step humanity had migrated towards the tropical zone, still watered by streams, lakes and seas. There were no more mountains, no more condensers of snow.
+
+As the quantity of water and rainfall diminished, and, as the springs failed and the aqueous vapor of the atmosphere grew less, vegetation had entirely changed its aspect, increasing the volume of its leaves and the length of its roots, seeking in every way to absorb the humidity necessary for life. Species which had not been able to adjust themselves to the new conditions had vanished; the rest were transformed. Not a tree or a plant with which we are familiar was to be seen. There were no oaks, nor ashes, nor elms, nor willows, and the landscape bore no resemblance to that of today. Rudimentary species of cryptogams only survived.
+
+Like changes had taken place in the animal kingdom. Animal forms had been greatly modified. The wild species had either disappeared or been domesticated. The scarcity of water had modified the food of herbivora as well as carnivora. The most recent species, evolved from those which preceded them, were smaller, with less fat and a larger skeleton. The number of plants had sensibly decreased. Less of the carbonic acid of the air was absorbed, and a proportionally greater quantity existed in the atmosphere. As for the human race, its metamorphosis was so absolute that it was with an astonishment bordering on incredulity that one saw in geological museums fossil specimens of men of the twentieth or one hundredth century, with great brutal teeth and coarse intestines; it was difficult to admit that organisms so gross could really be the ancestors of intellectual man.
+
+===Chinese===
+人类的智慧如此彻底地驾驭了自然力，这样一个辉煌的时代似乎永远不会终结。然而，水量的减少开始使连最乐观的人也惊慌起来。大洋消失了。曾经薄而流动的地壳逐渐增厚，尽管有内部的压力，地球几乎完全固化了。地表的振荡不再可能，因为它已彻底僵固。残存的海洋局限于热带。两极封冻。往昔的大陆——那么多别的文明中心曾在其上灿烂辉煌——成了无边的荒漠。人类一步一步向仍受溪流、湖泊和海洋滋润的热带迁移。再没有山，再没有积雪的凝聚器。
+
+随着水量与降雨的减少，随着泉源的枯竭和大气水汽的稀薄，植被完全改变了面貌：叶片增大，根须加长，千方百计地吸取生存所需的湿气。没能适应新条件的物种消失了；其余的发生了蜕变。再看不到一棵我们熟悉的树木花草。没有橡树，没有白蜡树，没有榆树，没有柳树，风光与今日毫无相似之处。只有隐花植物的原始物种幸存下来。
+
+动物界也发生了同样的变化。动物的形态大大改变了。野生物种或已消失，或已被驯化。水的匮乏改变了食草动物和食肉动物的食性。由先前物种演化而来的最新物种体型更小，脂肪更少，骨骼更大。植物的数量明显减少。空气中的碳酸被吸收得少了，大气中便相应地存留了更多的碳酸。至于人类种族，其蜕变如此彻底，以致人们在地质博物馆里看到二十世纪或一百世纪人类的化石标本——粗大的兽性牙齿、粗劣的肠胃——时，惊讶得近乎难以置信；很难承认如此粗鄙的机体当真是智慧人类的祖先。
+
+===Original===
+Though millions of years had passed, the Sun still poured upon the Earth almost the same quantity of heat and light. At most, the loss had not exceeded one-tenth. The only difference was that the Sun appeared a little yellower and a little smaller.
+
+The Moon still revolved about the Earth, but more slowly. Its distance from the Earth had increased and its *apparent* diameter had diminished. At the same time the period of the Earth’s rotation had lengthened. This slower rotatory motion of the Earth, increase in the distance of the Moon, and lengthening of the lunar month, were the results of the friction of the tides, whose action resembled that of a brake. If the Earth and the Moon last long enough, and there are still oceans and tides, calculation would enable us to predict that the time would come when the periodic time of the Earth’s rotation would finally equal the lunar month, so that there would be but five and one-quarter days in the year: the Earth would then always present the same side to the Moon. But this would require more than 150 million years. The period of which we are speaking, ten million years, is but a fifteenth of the above; and the time of the Earth’s rotation, instead of being seventy times, was only four and one-half times greater than it now is, or about 110 hours.
+
+These long days exposed the Earth to the prolonged action of the Sun, but except in those regions where its rays were normal to the surface, that is to say in the equatorial zone between the two tropical circles, this exposure availed nothing; the obliquity of the ecliptic had not changed; the inclination of the axis of the Earth being the same, about two degrees, and the changes in the eccentricity of the Earth’s orbit had produced no sensible effect upon the seasons or the climate.
+
+The human form, food, respiration, organic functions, physical and intellectual life, ideas, opinions, religion, science, language—all had changed. Of present man almost nothing survived.
+
+===Chinese===
+几百万年过去了，太阳仍向地球倾泻着几乎同样多的热和光。至多，损失没有超过十分之一。唯一的差别是太阳显得略黄一些、略小一些。
+
+月球仍绕着地球旋转，但更慢了。它与地球的距离增加了，其*视*直径减小了。与此同时，地球自转的周期加长了。地球这种更慢的自转、月地距离的增加、太阴月的变长，都是潮汐摩擦的结果，其作用类似制动闸。倘若地球与月球存续得足够久，仍有海洋与潮汐，计算将使我们能够预言：总有一天，地球自转的周期最终会等于太阴月，于是一年将只有五又四分之一天：那时地球将永远以同一面对着月球。但这需要一亿五千万年以上。我们所说的这个纪元——一千万年——只是上述时长的十五分之一；地球自转的时长不是现今的七十倍，而仅是现今的四倍半，约合110小时。
+
+这些漫长的白昼使地球长时间暴露在太阳的作用之下，但除了太阳光线垂直照射表面的地区——即两条回归线之间的赤道地带——这种照射并无益处；黄道的倾角没有改变，地轴的倾角依旧，约为两度，地球轨道偏心率的变化也没有对季节或气候产生任何可察觉的影响。
+
+人的形态、食物、呼吸、机体功能、身体与智力的生活、观念、见解、宗教、科学、语言——一切都变了。现今的人类几乎什么都没有留下。
+
+### IV / IV
+
+===Original===
+The last habitable regions of the globe were two wide valleys near the equator, the basins of dried up seas; valleys of slight depth, for the general level was almost absolutely uniform. No mountain peaks, ravines or wild gorges, not a single wooded valley or precipice was to be seen; the world was one vast plain, from which rivers and seas had gradually disappeared. But as the action of meteorological agents, rainfall and streams, had diminished in intensity with the loss of water, the last hollows of the sea bottom had not been entirely filled up, and shallow valleys remained, vestiges of the former structure of the globe. In these a little ice and moisture were left, but the circulation of water in the atmosphere had ceased, and the rivers flowed in subterranean channels as in invisible veins.
+
+As the atmosphere contained no aqueous vapor, the sky was always cloudless, and there was neither rain nor snow. The sun, less dazzling and less hot than formerly, shone with the yellowish splendor of a topaz. The color of the sky was sea-green rather than blue. The volume of the atmosphere had diminished considerably. Its oxygen and nitrogen had become in part fixed in metallic combinations, as oxides and nitrides, and its carbonic acid had slowly increased, as vegetation, deprived of water, became more and more rare and absorbed an ever decreasing amount of this gas. But the mass of the Earth, owing to the constant fall of meteorites, bolides and uranolites, had increased with time; so that the atmosphere, though considerably less in volume, had retained its density and exerted nearly the same pressure.
+
+===Chinese===
+全球最后可居住的地区是赤道附近的两条宽阔谷地——干涸海洋的盆地；谷地很浅，因为总地面几乎绝对平整。看不到山峰、沟壑或荒峡，没有一条林木葱茏的山谷、一处峭壁；世界是一片辽阔的平原，河流与海洋已从其上渐渐消失。但由于气象营力——降雨与溪流——的作用已随水的流失而减弱，海底最后的洼地没有被完全填平，留下了一些浅浅的谷地，作为往昔地球构造的遗迹。这些谷地里还残存着一点冰和湿气，但大气中的水循环已经停止，河水在地下河道里流淌，宛如看不见的脉络。
+
+由于大气中不含水汽，天空永远无云，既无雨也无雪。太阳不如从前那样灼目和炙热，闪耀着黄玉般的淡黄光辉。天空的颜色与其说是蓝，不如说是海绿。大气的体积已大为缩小。其中的氧和氮有一部分已固定为金属化合物——氧化物和氮化物——而碳酸却在缓慢增加，因为缺水的植被越来越稀少，吸收这种气体的量日益减少。但地球的质量，由于陨石、火流星和陨星的不断坠落，却随时间增加了；因此大气虽然体积大为缩小，却保持着密度，施加的压力几乎照旧。
+
+===Original===
+Strangely enough, the snow and ice had diminished as the Earth grew cold; the cause of this low temperature was the absence of water vapor from the atmosphere, which had decreased with the superficial area of the sea. As the water penetrated the interior of the Earth and the general level became more uniform, first the depth and then the area of seas had been reduced, the invisible envelope of aqueous vapor had lost its protecting power, and the day came when the return of the heat received from the sun was no longer prevented, it was radiated into space as rapidly as it was received, as if it fell upon a mirror incapable of absorbing its rays.
+
+Such was the condition of the Earth. The last representatives of the human race had survived all these physical transformations solely by virtue of its genius of invention and power of adaptation. Its last efforts had been directed toward extracting nutritious substances from the air, from subterranean water, and from plants, and replacing the vanished vapor of the air by buildings and roofs of glass.
+
+===Chinese===
+说来奇怪，地球变冷了，冰雪反倒减少了；低温的原因是大气中水汽的缺失，而水汽是随着海洋面积的缩小而减少的。随着水渗入地球内部、总地面趋于平整，海的深度先是减小，随后是面积；无形的水汽帷幕失去了保护力，太阳带来的热量不再能被截留的那一天终于到来了——得到多少热，就辐射出去多少热，仿佛落在一片无法吸收光线的镜面上。
+
+这就是地球的状况。人类最后的代表，全凭发明的天才与适应的能力，才在这一切物理变迁中幸存下来。他们最后的努力，是设法从空气、地下水和植物中提取营养物质，并用玻璃的房屋与屋顶来替代空气中消失的水汽。
+
+===Original===
+It was necessary at any cost to capture these solar rays and to prevent their radiation into space. It was easy to store up this heat in large quantities, for the Sun shone unobscured by any cloud and the day was long—fifty-five hours.
+
+For a long time the efforts of architects had been solely directed towards this imprisonment of the Sun’s rays and the prevention of their dispersion during the fifty-five hours of the night. They had succeeded in accomplishing this by an ingenious arrangement of glass roofs, superposed one upon the other, and by movable screens. All combustible material had long before been exhausted; and even the hydrogen extracted from water was difficult to obtain.
+
+The mean temperature in the open air during the daytime was not very low, not falling below −10°.6 Notwithstanding the changes which the ages had wrought in vegetable life, no species of plants could exist, even in this equatorial zone.
+
+===Chinese===
+无论如何也要捕获这些太阳光线，阻止它们辐射回空间。大量储存这种热量并不难，因为太阳照耀着，不被任何云遮蔽，而白昼很漫长——五十五个小时。
+
+长期以来，建筑师们的心血全部用在囚禁太阳光线、防止它们在五十五小时的长夜里散逸之上。他们凭借玻璃屋顶层层叠架的巧妙安排和活动遮屏做到了这一点。一切可燃材料早已耗尽；连从水中提取氢也来之不易。
+
+白昼露天环境中的平均温度并不很低，不低于零下10度。6 尽管漫长的岁月使植物界发生了种种变化，任何植物物种都无法生存，即使在这个赤道地带也是如此。
+
+===Original===
+As for the other latitudes, they had been totally uninhabitable for thousands of years, in spite of every effort made to live in them. In the latitudes of Paris, Nice, Rome, Naples, Algiers and Tunis, all protective atmospheric action had ceased, and the oblique rays of the sun had proved insufficient to warm the soil which was frozen to a great depth, like a veritable block of ice. The world’s population had gradually diminished from ten milliards to nine, to eight, and then to seven, one-half the surface of the globe being then habitable. As the habitable zone became more and more restricted to the equator, the population had still further diminished, as had also the mean length of human life, and the day came when only a few hundred millions remained, scattered in groups along the equator, and maintaining life only by the artifices of a laborious and scientific industry.
+
+Later still, toward the end, only two groups of a few hundred human beings were left, occupying the last surviving centers of industry. From all the rest of the globe the human race had slowly but inexorably disappeared—dried up, exhausted, degenerated, from century to century, through the lack of an assimilable atmosphere and sufficient food. Its last remnants seemed to have lapsed back into barbarism, vegetating like the Eskimo of the north. These two ancient centers of civilization, themselves yielding to decay, had survived only at the cost of a constant struggle between industrial genius and implacable nature.
+
+===Chinese===
+至于其他纬度，早在几千年前就完全无法居住了，尽管人们做过一切在那里生存的努力。在巴黎、尼斯、罗马、那不勒斯、阿尔及尔和突尼斯的纬度上，大气的保护作用已完全停止，斜射的阳光不足以温暖冻结到极深处的土壤——那简直像一块实实在在的冰。世界人口从一百亿逐渐减少到九十亿、八十亿、再七十亿，那时地球表面尚有一半可以居住。随着可居住地带越来越收缩于赤道，人口进一步减少，人的平均寿命也同样缩短；终于到了只剩几亿人的时候，他们一群一群散居在赤道沿线，仅靠艰辛而科学的工业技艺维持生命。
+
+再往后，临近终点时，只剩下两群共几百人，占据着最后幸存的工业中心。在地球其余的一切地方，人类已经缓慢而无可挽回地消失了——由于缺乏可以同化的大气和充足的食物，一个世纪又一个世纪地干瘪、耗竭、退化。他们最后的残余似乎又堕回了野蛮状态，像北方的爱斯基摩人那样苟延残喘。这两处古老的文明中心，自身也在衰朽，全靠工业天才与无情自然之间的不断搏斗才得以存续。
+
+===Original===
+Even here, between the tropics and the equator, the two remaining groups of human beings which still contrived to exist in face of a thousand hardships which yearly became more insupportable, did so only by subsisting, so to speak, on what their predecessors had left behind. These two ocean valleys, one of which was near the bottom of what is now the Pacific ocean, the other to the south of the present island of Ceylon, had formerly been the sites of two immense cities of glass—iron and glass having been, for a long time, the materials chiefly employed in building construction. They resembled vast winter-gardens, without upper stories, with transparent ceilings of immense height. Here were to be found the last plants, except those cultivated in the subterranean galleries leading to rivers flowing under ground.
+
+Elsewhere the surface of the Earth was a ruin, and even here only the last vestiges of a vanished greatness were to be seen.
+
+===Chinese===
+即便在这里，在回归线与赤道之间，这两群在一年难过一年的千般苦楚中挣扎求存的人类，也几乎是靠先辈的遗产过活。这两处海洋谷地，一处靠近今日太平洋的海底，另一处在今锡兰岛以南，从前是两座巨大的玻璃城市的所在地——铁和玻璃长久以来是建筑的主要材料。它们像广袤的冬季花园，没有楼层，有着高得惊人的透明穹顶。这里生长着最后的植物——除了那些种植在通往地下河流的地下廊道里的以外。
+
+在别处，地球的表面是一片废墟；即使在这里，所能见到的也只是一个消逝了的伟大时代的最后遗迹。
+
+===Original===
+In the first of these ancient cities of glass, the sole survivors were two old men, and the grandson of one of them, Omegar, who had seen his mother and sisters die, one after the other, of consumption, and who now wandered in despair through these vast solitudes. Of these old men, one had formerly been a philosopher and had consecrated his long life to the study of the history of perishing humanity; the other was a physician who had in vain sought to save from consumption the last inhabitants of the world. Their bodies seemed wasted by anaemia rather than by age. They were pale as specters, with long, white beards, and only their moral energy sustained them yet an instant against the decree of destiny. But they could not struggle longer against this destiny, and one day Omegar found them stretched lifeless, side by side. From the dying hands of one fell the last history ever written, the history of the final transformations of humanity, written half a century before. The second had died in his laboratory while endeavoring to keep in order the nourishment tubes, automatically regulated by machinery propelled by solar engines.
+
+The last servants, long before developed by education from the simian race, had succumbed many years before, as had also the great majority of the animal species domesticated for the service of humanity. Horses, dogs, reindeers, and certain large birds used in aerial service, yet survived, but so entirely changed that they bore no resemblance to their progenitors.
+
+===Chinese===
+在第一座这样的玻璃古城里，仅存的活人是两个老人和其中一人的孙子欧米伽尔（Omegar）。他亲眼看着母亲和姐妹们一个接一个死于痨病，如今绝望地在这浩瀚的荒寂中徘徊。两个老人之中，一个从前是哲学家，把漫长的一生奉献给了对垂死人类历史的研究；另一个是医生，曾徒劳地想把世界上最后的居民从痨病中拯救回来。他们的身体与其说被年岁耗损，不如说被贫血耗损。他们苍白得像幽灵，蓄着长长的白须，唯有精神力量还支撑着他们，在命运的判决面前再苟延片刻。但他们再也无法与命运抗争了；一天，欧米伽尔发现他们并排躺在那里，已经没了气息。一人垂死的手中落下了一部前所未有的最后的历史——人类的最后变迁史，写于半个世纪之前。另一个死在实验室里，那时他正在设法维持营养管的运转，那些管道由太阳能发动机驱动的机器自动调节。
+
+最后的仆人们——很久以前由猿类经教育培养而成——多年前已经死绝，绝大多数为人类服务而驯化的动物物种也是如此。马、狗、驯鹿以及用于空中勤务的某些大鸟尚存，但已变得全然认不出它们祖先的模样。
+
+===Original===
+It was evident that the race was irrevocably doomed. Science had disappeared with scientists, art with artists, and the survivors lived only upon the past. The heart knew no more hope, the spirit no ambition. The light was in the past; the future was an eternal night. All was over. The glories of days gone by had forever vanished. If, in preceding centuries, some traveller, wandering in these solitudes, thought he had rediscovered the sites of Paris, Rome, or the brilliant capitals which had succeeded them, he was the victim of his own imagination; for these sites had not existed for millions of years, having been swept away by the waters of the sea. Vague traditions had floated down through the ages, thanks to the printing-press and the recorders of the great events of history; but even these traditions were uncertain and often false. For, as to Paris, the annals of history contained only some references to a maritime Paris; of its existence as the capital of France for thousands of years, there was no trace nor memory. The names which to us seem immortal, Confucius, Plato, Muhammad, Alexander, Caesar, Charlemagne, and Napoleon, had perished and were forgotten. Art had, indeed, preserved noble memories; but these memories did not extend as far back as the infancy of humanity, and reached only a few million years into the past. Omegar lingered in an ancient gallery of pictures, bequeathed by former centuries, and contemplated the great cities which had disappeared. Only one of these pictures related to what had once been Europe, and was a view of Paris, consisting of a promontory projecting into the sea, crowned by an astronomical temple and gay with helicopterons circling above the lofty towers of its terraces. Immense ships were plowing the sea. This classic Paris was the Paris of the one hundred and seventieth century of the Christian era, corresponding to the one hundred and fifty-seventh of the astronomical era—the Paris which existed immediately prior to the final submergence of the land. Even its name had changed; for words change like persons and things. Nearby, other pictures portrayed the great but less ancient cities which had risen in America, Australia, Asia, and afterwards upon the continents which had emerged from the ocean. And so this museum of the past recalled in succession the passing pomps of humanity down to the end.
+
+===Chinese===
+种族的覆灭已无可挽回。科学随科学家一同消失，艺术随艺术家一同消失，幸存者只是靠过去活着。心里不再有希望，精神不再有抱负。光明在过去；未来是永恒的黑夜。一切都完了。往昔的荣光已永远消逝。倘若在前几个世纪里，有哪个旅行者徘徊于这些荒寂之中，以为重新找到了巴黎、罗马或那些继起的辉煌都城的故址，那他不过是自己想象的牺牲品；因为这些故址已有几百万年不复存在，早被海水扫荡一空。朦胧的传说得以流传千载，全靠印刷术和那些历史大事的记录者；但连这些传说也不确定，而且往往失实。至于巴黎，史册里只有几处关于一座滨海巴黎的记载；它作为法兰西都城存在了几千年这件事，没有任何痕迹，也没有任何记忆。在我们看来不朽的那些名字——孔子、柏拉图、穆罕默德、亚历山大、恺撒、查理曼和拿破仑——都已死去，都被遗忘。艺术确实保存了高贵的记忆；但这些记忆并不能上溯到人类的婴孩时代，只能追溯到几百万年前。欧米伽尔在一座古老的画廊里流连，那是前几个世纪遗赠下来的，他凝视着那些已经消失的伟大城市。其中只有一幅画的是昔日的欧罗巴，是一幅巴黎的景色：一道海岬伸入海中，顶上矗立着一座天文圣殿，直升机（helicopterons）在层层高塔的上空盘旋，给平台平添生趣。巨轮正在耕犁海面。这座古典的巴黎是基督教纪元一百七十世纪的巴黎，相当于天文学纪元一百五十七世纪——即陆地最终沉没之前不久的巴黎。连它的名字也变了；因为词语同人、同事物一样会变。近旁的其他画作，描绘的是崛起于美洲、澳大利亚、亚洲以及后来从大洋中升起的诸大陆上的伟大而较晚的城市。这座往昔的博物馆就这样依次唤起人类接连逝去的浮华，直到尽头。
+
+===Original===
+The end! The hour had struck on the timepiece of destiny. Omegar knew the life of the world henceforth was in the past, that no future existed for it, and that the present even was vanishing like the dream of a moment. The last heir of the human race felt the overwhelming sentiment of the vanity of things. Should he wait for some inconceivable miracle to save him from his fate? Should he bury his companions, and share their tomb with them? Should he endeavor to prolong for a few days, a few weeks, a few years even, a solitary, useless and despairing existence? All day long he wandered through the vast and silent galleries, and at night abandoned himself to the drowsiness which oppressed him. All about him was dark—the darkness of the sepulchre.
+
+A sweet dream, however, stirred his slumbering thought, and surrounded his soul with a halo of angelic brightness. Sleep brought him the illusion of life. He was no longer alone. A seductive image which he had seen more than once before, stood before him. Eyes caressing as the light of heaven, deep as the infinite, gazed upon him and attracted him. He was in a garden filled with the perfume of flowers. Birds sang in the nests amid the foliage. And in the distant landscape, framed in plants and flowers, were the vast ruins of dead cities. Then he saw a lake, on whose rippling surface two swans glided, bearing a cradle from which a newborn child stretched toward him its arms.
+
+===Chinese===
+尽头！命运时计上的钟点已经敲响。欧米伽尔知道，世界从此以后的生命只在过去，它不再有未来，就连当下也正像一瞬的梦那样消逝。人类最后的继承人感到了万事皆空的沉重情绪。他该等待某个不可思议的奇迹来拯救他脱离命运吗？他该埋葬同伴，与他们同穴长眠吗？他该设法把一种孤独、无用而绝望的生命再延长几天、几周、甚至几年吗？他整天在浩瀚而寂静的画廊里徘徊，夜里便沉入压得他喘不过气的困倦。他四周一片黑暗——坟墓般的黑暗。
+
+然而，一个甜美的梦搅动了他沉睡的思绪，用天使般的光晕环绕住他的灵魂。睡眠带给他生命的幻觉。他不再孤独。一个他不止一次见过的、魅人的形象站在他面前。那双眼睛，温柔如天光，深邃如无穷，凝视着他，吸引着他。他置身于一座满是花香的花园。鸟儿在枝叶间的巢中歌唱。而在远方的景色里，镶在草木与花卉的框中，是死去的城市的巨大废墟。随后他看见一片湖泊，两只天鹅在粼粼的水面上滑行，托着一只摇篮，一个新生的婴儿从摇篮里向他伸出双臂。
+
+===Original===
+Never had such a ray of light illuminated his soul. So deep was his emotion that he suddenly awoke, opened his eyes, and found confronting him only the somber reality. Then a sadness more terrible even than any he had known filled his whole being. He could not find an instant of repose. He rose, went to his couch, and waited anxiously for the morning. He remembered his dream, but he did not believe in it. He felt, vaguely, that another human being existed somewhere; but his degenerate race had lost, in part, its psychic power, and perhaps, also, woman always exerts upon man an attraction more powerful than that which man exerts upon woman. When the day broke, when the last man saw the ruins of his ancient city standing out upon the sky of dawn, when he found himself alone with the two last dead, he realized more than ever his unavoidable destiny, and decided to terminate at once a life so hopelessly miserable.
+
+Going into the laboratory, he sought a bottle whose contents were well known to him, uncorked it, and carried it to his lips, to empty it at a draught. But, at the very moment the vial touched his lips, he felt a hand upon his arm.
+
+He turned suddenly. There was no one in the laboratory, and in the gallery he found only the two dead.
+
+===Chinese===
+从来没有这样一道光照亮过他的灵魂。他的情感如此深切，以至猛然惊醒，睁开眼睛，面对他的却只有阴郁的现实。于是一种比他经历过的任何悲哀都更可怕的悲哀充满了他的全身。他找不到片刻安宁。他起身，回到卧榻，焦灼地等待天明。他记得他的梦，但他不相信它。他隐隐约约地感到，某处还存在着另一个人；但他那退化的种族已部分丧失了心灵感应的力量；也许还因为，女子对男子的吸引力，向来比男子对女子的更强。天亮了，当这最后一个男人看到古城的废墟在黎明的天幕上显现出来，当他发现自己与两个最后的死者孤独相伴时，他比任何时候都更清楚地认识到自己无可逃避的命运，于是决定立即了结这毫无希望、悲惨至极的生命。
+
+他走进实验室，找出一个他熟知其内容的瓶子，拔开瓶塞，举到唇边，要一饮而尽。可就在瓶子触到嘴唇的一刹那，他感到有一只手搭在了他的手臂上。
+
+他猛然转身。实验室里空无一人，画廊里也只有那两个死者。
+
+### V / V
+
+===Original===
+In the ruins of the other equatorial city, occupying a once submerged valley south of the island of Ceylon, was a young girl, whose mother and older sister had perished of consumption and cold, and who was now left alone, the last surviving member of the last family of the race. A few trees, of northern species, had been preserved under the spacious dome of glass, and beneath their scanty foliage, holding the cold hands of her mother who had died the night before, the young girl sat alone, doomed to death in the very flower of her age. The night was cold. In the sky above the full moon shone like a golden torch, but its yellow rays were as cold as the silver beams of the ancient Selene. In the vast room reigned the stillness and solitude of death, broken only by the young girl’s breathing, which seemed to animate the silence with the semblance of life.
+
+===Chinese===
+在另一座赤道城市的废墟里——那城市占据着锡兰岛以南一处曾经没入水中的谷地——住着一个少女。她的母亲和姐姐已死于痨病和寒冷，如今只剩她孤身一人，是这最后一个家族、也是人类最后一名幸存的成员。几棵北方树种的大树，保存在宽敞的玻璃穹顶之下；在它们稀疏的枝叶下，少女握着昨夜死去的母亲那双冰冷的手，独自坐着，正当年华便被判了死刑。夜是冷的。天上一轮满月，像一支金色的火炬；但它黄色的光辉，同古时塞勒涅（Selene）的银辉一样寒冷。广大的房间里弥漫着死亡的寂静与孤独，只有少女的呼吸打破它，仿佛以生命的模样唤醒这沉寂。
+
+===Original===
+She was not weeping. Her sixteen years contained more experience and knowledge than sixty years of the world’s prime. She knew that she was the sole survivor of this last group of human beings, and that every happiness, every joy and every hope had vanished forever. There was no present, no future; only solitude and silence, the physical and moral impossibility of life, and soon eternal sleep. She thought of the woman of bygone days, of those who had lived the real life of humanity, of lovers, wives and mothers, but to her red and tearless eyes appeared only images of death; while beyond the walls of glass stretched a barren desert, covered by the last ice and the last snow. Now her young heart beat violently in her breast, till her slender hands could no longer compress its tumult; and now life seemed arrested in her bosom, and every respiration suspended. If for a moment she fell asleep, in her dreams she played again with her laughing and carefree sister, while her mother sung in a pure and penetrating voice the beautiful inspirations of the last poets; and she seemed to see, once more, the last fêtes of a brilliant society, as if reflected from the surface of some distant mirror. Then, on awakening, these magic memories faded into the somber reality. Alone! Alone in the world, and tomorrow death, without having known life! To struggle against this unavoidable fate was useless; the decree of destiny was without appeal, and there was nothing to do but to submit, to await the inevitable end, since without food or air organic life was impossible—or else to anticipate death and deliver oneself at once from a joyless existence and a certain doom. She passed into the bathroom, where the warm water was still flowing, although the appliances which art had designed to supply the wants of life were no longer in working order; for the last remaining servants (descendants of ancient simian species, modified, as the human race had been, by the changing conditions of life,) had also succumbed to the insufficiency of water. She plunged into the perfumed bath, turned the key which regulated the supply of electricity derived from subterranean watercourses still unfrozen, and for a moment seemed to forget the decree of destiny in the enjoyment of this refreshing rest. Had any indiscreet spectator beheld her as, standing upon the bearskin before the large mirror, she began to arrange the tresses of her long auburn hair, he would have detected a smile upon her lips, showing that, for an instant, she was oblivious of her dark future. Passing into another room, she approached the apparatus which furnished the food of that time, extracted from the water, air, and the plants and fruits automatically cultivated in the greenhouses.
+
+===Chinese===
+她没有哭。她的十六个年头，比世界全盛时代的六十年容纳了更多的阅历与知识。她知道自己是这最后一群人中唯一的幸存者，知道一切幸福、一切欢乐、一切希望都已永远消逝。没有现在，没有未来；只有孤独与沉寂，身体与精神上生命的不可能，以及不久之后永恒的长眠。她想起往昔的女子，那些过着人类真实生活的人，情侣、妻子与母亲；但她那双红肿而无泪的眼睛里，浮现的只有死亡的景象；玻璃墙外，伸展着一片荒芜的沙漠，覆盖着最后的冰、最后的雪。时而，她年轻的心在胸中剧烈跳动，直到纤细的双手再也按不住它的激荡；时而，生命仿佛在她胸中停顿，每一次呼吸都中止了。倘若她一时睡去，梦中便又同欢笑无忧的姐姐嬉戏，母亲则以纯净而动人的歌喉，唱着最后一批诗人的美丽灵感；她还仿佛再度看见一个辉煌社交界的最后庆典，宛如映照在某面遥远的镜面上。随后，一觉醒来，这些魔幻的记忆便隐没于阴郁的现实。孤独！举世孤独，而明天就是死亡，却还不曾尝过生命！同这无可逃避的命运抗争是徒劳的；命运的判决不容上诉，除了俯首听命、等待必然的结局——因为没有食物和空气，有机的生命便不可能——便是抢先迎接死亡，立刻把自己从一个毫无欢乐的生命和注定的厄运中解脱出来。她走进浴室，温水仍在流淌，尽管那些为生活所需而设计的器械早已失灵；因为最后残存的仆人（古代猿类的后裔，像人类一样被变迁的生活条件所改变）也已死于水的匮乏。她浸入香馥的浴水，转动钥匙，接通从尚未冻结的地下水道引来的电流，在这提神休息的享受中，一时仿佛忘却了命运的判决。倘若有哪个冒失的旁观者看见她站在大镜子前的熊皮上，开始梳理她赤褐色长发的一绺绺发辫，便会察觉她唇边的一丝微笑，说明她一时忘却了自己黑暗的未来。她走进另一个房间，走向那台供给当时食物的机器——食物从水、空气以及温室里自动培育的植物和果实中制取。
+
+===Original===
+It was still in working order, like a clock which has been wound up. For thousands of years the genius of man had been almost exclusively applied to the struggle with destiny. The last remaining water had been forced to circulate in subterranean canals, where also the solar heat had been stored. The last animals had been trained to serve these machines, and the nutritious properties of the last plants had been utilized to the utmost. Men had finally succeeded in living upon almost nothing, so far as quantity was concerned; every newly discovered form of food being completely assimilable. Cities had finally been built of glass, open to the Sun, to which was conveyed every substance necessary to the synthesis of the food which replaced the products of nature. But as time passed, it became more and more difficult to obtain the necessaries of life. The mine was at last exhausted. Matter had been conquered by intelligence; but the day had come when intelligence itself was overmatched, when every worker had died at his post and the Earth’s storehouse had been depleted. Unwilling to abandon this desperate struggle, man had put forth every effort. But he could not prevent the Earth’s absorption of water, and the last resources of a science which seemed greater even than nature itself had been exhausted.
+
+===Chinese===
+那机器还在运转，像一座上了发条的钟。几千年来，人类的才智几乎全部投入了同命运的搏斗。最后的一点水被迫在地下沟渠中循环，太阳的热也被储存在那里。最后的动物被训练来伺候这些机器，最后的植物的营养特性被利用到了极致。就数量而言，人类终于做到了几乎不靠任何东西生活；每一种新发现的食物形态都能被完全同化。城市最终用玻璃建成，向太阳敞开，一切为合成食物——替代自然产物——所必需的物质都被输送到那里。但随着时间流逝，获取生活必需品越来越难。矿藏终于枯竭。物质已被智慧征服；但智慧本身力不从心的那一天到来了——每个劳动者都死在了自己的岗位上，地球的库藏已经耗尽。人类不愿放弃这场绝望的斗争，作出了每一分努力。但他无法阻止地球吸收水分；那门似乎比自然本身还要强大的科学，其最后的资源也已用尽。
+
+===Original===
+Eva returned to the body of her mother, and once more took the cold hands in her own. The psychic faculties of the race in these its latter days had acquired, as we have said, transcendent powers, and she thought for a moment to summon her mother from the tomb. It seemed to her as if she must have one more approving glance, one more counsel. A single idea took possession of her, so fascinating her that she even lost the desire to die. She saw afar the soul which should respond to her own. Every man belonging to that company of which she was the last survivor had died before her birth. Woman had outlived the sex once called strong. In the pictures upon the walls of the great library, in books, engravings and statues, she saw represented the great men of the city, but she had never seen a living man; and still dreaming, strange and disquieting forms passed before her. She was transported into an unknown and mysterious world, into a new life, and love did not seem to be yet wholly banished from earth. During the reign of cold, all electrical communication between the two last cities left upon the Earth had been interrupted. Their inhabitants could speak no more with each other, see each other no more, nor feel each other’s presence. Yet she was as well acquainted with the ocean city as if she had seen it, and when she fixed her eyes upon the great terrestrial globe suspended from the ceiling of the library, and then, closing them, concentrated all her will and psychic power upon the object of her thoughts, she acted at a distance as effectively, though in a different way, as in former days men had done when communicating with each other by electricity. She called, and felt that another heard and understood. The preceding night she had transported herself to the ancient city in which Omegar lived, and had appeared to him for an instant in a dream. That very morning she had witnessed his despairing act and by a supreme effort of the will had arrested his arm. And now, stretched in her chair beside the dead body of her mother, heavy with sleep, her solitary soul wandered in dreams above the ocean city, seeking the companionship of the only mate left upon the Earth. And far away, in that ocean city, Omegar heard her call. Slowly, as in a dream, he ascended the platform from which the airships used to take their flight. Yielding to a mysterious influence, he obeyed the distant summons. Speeding toward the west, the electric airship passed above the frozen regions of the tropics, once the site of the Pacific ocean, Polynesia, Malaisia and the Sunda islands, and stopped at the landing of the crystal palace. The young girl, startled from her dream by the traveller, who fell from the air at her feet, fled in terror to the farther end of the immense hall, lifting the heavy curtain of skin which separated it from the library. When the young man reached her side, he stopped, knelt, and took her hand in his, saying simply: “You called me. I have come.” And then he added: “I have known you for a long time. I knew that you existed, I have often seen you; you are the constant thought of my heart, but I did not dare to come.”
+
+===Chinese===
+伊娃（Eva）回到母亲遗体旁，又一次把那双冰冷的手握在自己手里。如前所述，人类的心灵官能在末期已获得超凡的力量，她一时起了念头，想把母亲从坟墓中唤回。她觉得仿佛必须再看一眼赞许的目光，再听一句叮嘱。一个念头攫住了她，那样令她着迷，以致连死的欲望都消失了。她远远望见了那颗应当回应她自己的灵魂。属于她所承继的那群人的男子，都在她出生之前死去。女子比那个曾被称作强壮的性别活得更久。在大图书馆墙壁上的画里，在书籍、版画和雕像中，她见过这座城市伟人的形象，但她从未见过一个活着的男人；于是在冥想之中，奇异而不安的形影从她眼前掠过。她被带入一个未知而神秘的世界，带入一种新的生命，爱似乎还没有完全从地球上放逐。寒冷统治期间，地球上最后剩下的两座城市之间的一切电气通信都中断了。两城的居民再不能彼此交谈，再不能相见，再不能感知彼此的存在。然而她对那座海洋之城了如指掌，仿佛亲眼见过；当她凝视着悬挂在图书馆天花板上的大地球仪，然后闭上眼睛，把全部意志和心灵力集中于她所思的对象时，她便在远处发生作用，效力不减当年人们用电互通音讯，只是方式不同。她呼唤着，并感到有一个人听见并理解了。前一夜，她曾把自己移送到欧米伽尔居住的古城，在一瞬的梦里向他显现。就在那天早晨，她目睹了他绝望的举动，以极度的意志努力按住了他的手臂。此刻，她躺在母亲遗体旁的椅中，睡意沉重，她孤独的灵魂在梦中飞越海洋之城，寻求地球上仅剩的伴侣的陪伴。而在远方，在那座海洋之城里，欧米伽尔听见了她的呼唤。慢慢地，如在梦中，他登上飞艇从前起飞的平台。他屈服于一种神秘的影响，服从了遥远的召唤。电飞艇向西疾驰，越过热带冰封的地域——昔日的太平洋、波利尼西亚、马来群岛和巽他群岛的故址——停在水晶宫的落客台上。少女被这位从空中跌落在她脚边的旅人从梦中惊起，惊恐地逃到大厅尽头的远处，掀起把大厅与图书馆隔开的沉重的皮帘。当青年男子走到她身边时，他停下脚步，跪了下来，把她的手握在自己手里，简单地说：「是你呼唤我。我来了。」随后他又说：「我认识你很久了。我知道你的存在，我时常看见你；你是我心中不变的思念，但我不敢前来。」
+
+===Original===
+She bade him rise, saying: “My friend, I know that we are alone in the world, and that we are about to die. A will stronger than my own compelled me to call you. It seemed as if it were the supreme desire of my mother, supreme even in death. See, she sleeps thus since yesterday. How long the night is!”
+
+The young man, kneeling, had taken the hand of the dead, and they both stood there beside the funeral couch, as if in prayer.
+
+He leaned gently toward the young girl, and their heads touched. He let fall the hand of the dead.
+
+Eva shuddered. “No,” she said.
+
+===Chinese===
+她请他起身，说：「我的朋友，我知道我们孤零零地活在这世上，也知道我们快要死了。一种比我更强的意志迫使我呼唤你。那仿佛是我母亲的至高意愿，至死不渝的意愿。看，她从昨天起就这样沉睡。夜多么漫长啊！」
+
+青年男子跪着，握住了死者的手；两人就这样并立在灵榻旁，仿佛在祈祷。
+
+他轻轻地俯向少女，两人的头彼此相触。他松开了死者的手。
+
+伊娃颤了一下。「不。」她说。
+
+===Original===
+Then, suddenly, he sprang to his feet in terror; the dead woman had revived. She had withdrawn the hand which he had taken in his own, and had opened her eyes. She made a movement, looking at them.
+
+“I wake from a strange dream,” she said, without seeming surprised at the presence of Omegar. “Behold, my children, my dream;” and she pointed to the planet Jupiter, shining with dazzling splendor in the sky.
+
+And as they gazed upon the star, to their astonished vision, it appeared to approach them, to grow larger, to take the place of the frozen scene about them.
+
+===Chinese===
+突然，他惊恐地跳了起来：死去的女人复活了。她抽回了被他握着的手，睁开了眼睛。她动了一动，望着他们。
+
+「我从一个奇怪的梦中醒来，」她说着，对欧米伽尔的在场似乎并不惊讶。「看哪，我的孩子们，我的梦；」她指着木星，它正以夺目的光辉闪耀在天上。
+
+当他们凝望这颗星辰时，在惊讶的目光中，它仿佛向他们逼近，变大，取代了他们四周冰封的景象。
+
+===Original===
+Its immense seas were covered with ships. Aerial fleets cleaved the air. The shores of its seas and the mouths of its great rivers were the scenes of a prodigious activity. Brilliant cities appeared, peopled by moving multitudes. Neither the details of their habitations nor the forms of these new beings could be distinguished, but one divined that here was a humanity quite different from ours, living in the bosom of another nature, having other senses at its disposal; and one felt also that this vast world was incomparably superior to the Earth.
+
+“Behold, where we shall be tomorrow!” said the dying woman. “We shall find there all the human race, perfected and transformed. Jupiter has received the inheritance of the Earth. Our world has accomplished its mission, and life is over here below. Farewell!”
+
+She stretched out her arms to them; they bent over her pale face and pressed a long kiss upon her forehead. But they perceived that this forehead was cold as marble, in spite of this strange awakening.
+
+The dead woman had closed her eyes, to open them no more.
+
+===Chinese===
+它浩瀚的海洋上覆满了船只。空中舰队划破长空。海岸和大河的河口是一派惊人的繁忙。辉煌的城市显现出来，人群熙攘往来。他们的居所的细节和这些新生命的形态都分辨不清，但人们可以感悟到：这里有一个与我们截然不同的人类，生活在另一种自然的怀抱中，拥有别样的感官；人们还能感到，这个浩大的世界远胜于地球，无与伦比。
+
+「看哪，明天我们将到那里去！」垂死的女人说。「我们将在那里找到整个人类，完善了的、蜕变了的。木星继承了地球的遗产。我们的世界已经完成了它的使命，下界生命已经终结。别了！」
+
+她向他们伸出双臂；两人俯向她苍白的脸，在她额上印下长长的一吻。但他们发觉，尽管有这样奇异的苏醒，那额头已冷得像大理石。
+
+死去的女人阖上了双眼，再也没有睁开。
+
+### VI / VI
+
+===Original===
+It is sweet to live. Love atones for every loss; in its joys all else is forgotten. Ineffable music of the heart, thy divine melody fills the soul with an ecstasy of infinite happiness! What illustrious historians have celebrated the heroes of the world’s progress, the glories of war, the conquests of mind and of spirit! Yet after so many centuries of labor and struggle, there remained only two palpitating hearts, the kisses of two lovers. All had perished except love; and love, the supreme sentiment, endured, shining like an inextinguishable beacon over the immense ocean of the vanished ages.
+
+Death! They did not dream of it. Did they not suffice for each other? What if the cold froze their very marrow? Did they not possess in their hearts a warmth which defied the cold of nature? Did not the sun still shine gloriously, and was not the final doom of the world yet far distant? Omegar bent every energy to the maintenance of the marvellous system which had been devised for the automatic extraction by chemical processes of the nutritive principles of the air, water and plants, and in this he seemed to be successful. So in other days, after the fall of the Roman empire, the barbarians had been seen to utilize during centuries the aqueducts, baths and thermal springs, all the creations of the civilization of the Caesars, and to draw from a vanished industry the sources of their own strength.
+
+===Chinese===
+活着是甜美的。爱补偿了一切损失；在爱的欢乐里，其余的一切都被忘却。心之无法言说的音乐啊，你神圣的旋律以无尽幸福的狂喜充满灵魂！多少显赫的史家歌颂过世界进步的英雄、战争的荣光、心智与精神的征服！然而，在这么多世纪的劳作与斗争之后，剩下的只有两颗跳动的心，一对恋人的吻。一切都消亡了，唯独爱还在；爱，这至高的情感，依然长存，像一座不灭的灯塔，闪耀在消逝诸纪元的浩瀚海洋之上。
+
+死亡！他们连想都不去想它。他们彼此拥有，难道还不够吗？哪怕严寒冻彻骨髓又算得了什么？他们心中不是怀着一股蔑视天然严寒的暖意吗？太阳不是依然辉煌地照耀，世界最终的劫数不是还很遥远吗？欧米伽尔把全部精力用来维护那套奇妙的系统——它以化学方法自动地从空气、水和植物中提取营养要素——在这上面他似乎还算成功。正如罗马帝国覆亡之后的其他时代，人们曾看见蛮族在几个世纪里享用高架引水渠、浴场和温泉，享用恺撒们文明的一切创造，从一门消失的工业中汲取自身力量的源泉。
+
+===Original===
+But one day, wonderful as it was, this system gave out. The subterranean waters themselves ceased to flow. The soil was frozen to a great depth. The rays of the sun still warmed the air within the glass-covered dwellings, but no plant could live longer; the supply of water was exhausted.
+
+The combined efforts of science and industry were impotent to give to the atmosphere the nutritive qualities possessed by those of other worlds, and the human organism constantly clamored for the regenerating principles which, as we have seen, had been derived from the air, water and plants. These sources were now exhausted.
+
+===Chinese===
+然而有一天，这系统再奇妙，也耗竭了。连地下水也停止了流动。土壤冻结到了极深处。太阳的光线还能温暖玻璃穹顶居所内的空气，但再也没有植物能活下去；水的供给已经枯竭。
+
+科学与工业合力，也无法赋予这大气以别的世界的大气所具有的营养特性，而人的机体不断渴求那些再生的要素——如我们所见，它们一向取自空气、水和植物。这些源泉如今都枯竭了。
+
+===Original===
+This last human pair struggled against these insurmountable obstacles, and recognized the uselessness of farther contest, yet they were not resigned to death. Before knowing each other they had awaited it fearlessly. Now each wished to defend the other, the beloved one, against pitiless destiny. The very idea of seeing Omegar lying inanimate beside her, filled Eva with such anguish that she could not bear the thought. And he, too, vainly longed to carry away his well beloved from a world doomed to decay, to fly with her to that brilliant Jupiter which awaited them, and not to abandon to the Earth the body he adored.
+
+He thought that, perhaps, there still existed, somewhere upon the Earth, a spot which had retained a little of that life-giving water without which existence was impossible; and, although already they were both almost without strength, he formed the supreme resolution of setting out to seek for it. The electric aeronef was still in working order. Forsaking the city which was now only a tomb, the two last survivors of a vanished humanity abandoned these inhospitable regions and set out to seek some unknown oasis.
+
+===Chinese===
+这最后的一对人与这些无法逾越的障碍搏斗，认识到再斗下去也是徒劳，但他们不肯向死亡低头。相识之前，他们曾无畏地等待死亡。如今，每个人都想保卫对方、保卫所爱的人，抵御无情的命运。一想到欧米伽尔没有生气地躺在自己身旁，伊娃便充满无法承受的痛楚。而他也徒然渴望把心爱的人从一个注定衰朽的世界带走，同她一起飞向那颗等待着他们的辉煌的木星，不肯让他所崇拜的躯体留给地球。
+
+他想，地球上或许还有什么地方，存留着一点那赋予生命的水——没有它，生存便不可能——于是，尽管两人都几乎没有了力气，他下定了最后的决心：出发去找。电飞行器还能运转。这两位消失了的人类最后的幸存者，抛下那座如今只是坟墓的城市，离开这些不宜居住的地区，启程去寻找某处未知的绿洲。
+
+===Original===
+The ancient kingdoms of the world passed under their feet. They saw the remains of great cities, made illustrious by the splendors of civilization, lying in ruins along the equator. The silence of death covered them all. Omegar recognized the ancient city which he had recently left, but he knew that there, also the supreme source of life was lacking, and they did not stop. They traversed thus, in their solitary airship, the regions which had witnessed the last stages of the life of humanity; but death, and silence, and the frozen desert was everywhere. No more fields, no more vegetation; the watercourses were visible as on a map, and it was evident that along their banks life had been prolonged; but they were now dried up forever. And when, at times, some motionless lake was distinguished in the lower level, it was like a lake of stone; for even at the equator the sun was powerless to melt the eternal ice. A kind of bear, with long fur, was still to be seen wandering over the frozen earth, seeking in the crevices of the rocks its scanty vegetable food. From time to time, also, they descried a kind of penguin and sea-cows walking upon the ice, and large, gray polar birds in awkward flight, or alighting mournfully.
+
+===Chinese===
+世界古昔的王国从他们脚下掠过。他们看见大城市的残迹——曾因文明的辉煌而显赫——沿着赤道躺卧在废墟中。死亡的寂静笼罩着这一切。欧米伽尔认出了他不久前才离开的那座古城，但他知道那里也同样缺少生命的至高源泉，他们没有停留。他们就这样乘着孤独的飞艇，飞越了目睹人类生命最后阶段的那些地区；然而死亡、沉寂和冰封的荒漠无处不在。再没有田畴，再没有植被；水道像地图上一样清晰可辨，显然沿河两岸生命曾延续得更久；但如今它们已永远干涸。时而，在低洼处还能辨认出一片凝然不动的湖，那湖像一片石头；因为即使在赤道，太阳也无力融化那永恒的冰。还能看见一种长毛的熊在冻土上游荡，在岩石的缝隙里寻找它可怜的植物食粮。他们还不时瞥见一种企鹅和海牛在冰上行走，还有灰色的大极地鸟笨拙地飞着，或凄然栖落。
+
+===Original===
+Nowhere was the sought-for oasis found. The Earth was indeed dead.
+
+Night came. Not a cloud obscured the sky. A warmer current from the south had carried them over what was formerly Africa, now a frozen waste. The mechanism of the aeronef had ceased to work. Exhausted by cold rather than by hunger, they threw themselves upon the bearskins in the bottom of the car.
+
+Perceiving a ruin, they alighted. It was an immense quadrangular base, revealing traces of an enormous stone stairway. It was still possible to recognize one of the ancient Egyptian pyramids which, in the middle of the desert, survived the civilization which it represented. With all Egypt, Nubia and Abyssinia, it had sunk below the level of the sea, and had afterwards emerged into the light and been restored in the heart of a new capital by a new civilization, more brilliant than that of Thebes and of Memphis, and finally had been again abandoned to the desert. It was the only remaining monument of the earlier life of humanity, and owed its stability to its geometric form.
+
+===Chinese===
+哪里也找不到要找的绿洲。地球确乎死了。
+
+夜来了。天空没有一丝云。一股来自南方的暖气流把他们带到了昔日的非洲上空——如今是一片冰封的荒原。飞行器的机械停止了运转。他们与其说是饿，不如说是冻得筋疲力尽，扑倒在吊舱底部的熊皮上。
+
+望见一处废墟，他们落了下来。那是一个巨大的四方形基座，显出一条庞大石阶的痕迹。还能认出这是一座古埃及金字塔；它在大漠中央，比它所代表的文明活得更久。它同整个埃及、努比亚和阿比西尼亚一起，曾沉入海平面之下，后来又重新露出天日，在一座新都城的心脏被一个比底比斯和孟菲斯更辉煌的新文明修复，最终又被弃还给沙漠。它是人类早期生活仅存的纪念物，其稳固全靠它的几何形态。
+
+===Original===
+“Let us rest here,” said Eva, “since we are doomed to die. Who, indeed, has escaped death? Let me die in peace in your arms.”
+
+They sought a corner of the ruin and sat down beside each other, face to face with the silent desert. The young girl cowered upon the ground, pressing her husband in her arms, still striving with all her might against the penetrating cold. He drew her to his heart, and warmed her with his kisses.
+
+“I love you, and I am dying,” she said. “But, no, we will not die. See that star, which calls us!”
+
+===Chinese===
+「我们就在这里歇息吧，」伊娃说，「既然我们注定要死。谁又能逃过死亡呢？让我在你的怀抱里安然死去。」
+
+他们在废墟中寻了个角落，并肩坐下，面对沉默的沙漠。少女蜷缩在地上，把丈夫搂在怀中，仍在全力抵御那刺骨的严寒。他把她搂上心头，用吻温暖她。
+
+「我爱你，我快死了，」她说。「可是不，我们不会死。看那颗星，它在召唤我们！」
+
+===Original===
+At the same moment they heard behind them a slight noise, issuing from the ancient tomb of Cheops, a noise like that the wind makes in the leaves. Shuddering, they turned, together, in the direction whence the sound came. A white shadow, which seemed to be self-luminous, for the night was already dark and there was no moon, glided rather than walked toward them, and stopped before their astonished eyes.
+
+“Fear nothing,” it said. “I come to seek you. No, you shall not die. No one has ever died. Time flows into eternity; eternity remains.
+
+“I was Cheops, King of Egypt, and I reigned over this country in the early days of the world. As a slave, I have since expiated my crimes in many existences, and when at length my soul deserved immortality I lived upon Neptune, Ganymede, Rhea, Titan, Saturn, Mars, and other worlds as yet unknown to you. Jupiter is now my home. In the days of humanity’s greatness, Jupiter was not habitable for intelligent beings. It was passing through the necessary stages of preparation. Now this immense world is the heir to all human achievement. Worlds succeed each other in time as in space. All is eternal, and merges into the divine. Confide in me, and follow me.”
+
+===Chinese===
+就在同一刻，他们听见身后传来一阵轻微的响动，出自基奥普斯（Cheops）的古墓，一种像风拂树叶的声响。他们战栗着，一同朝声音来处转过身去。一个白色的影子，仿佛自行发光——夜已黑，又没有月亮——与其说是走来，不如说是飘到他们跟前，停在他们惊讶的目光之前。
+
+「不要怕，」它说。「我来寻找你们。不，你们不会死。从来没有人死过。时间流入永恒；永恒长存。
+
+「我曾是在埃及王基奥普斯，在世界之初统治过这个国度。此后我做过奴隶，在多次轮回中赎了我的罪；当我的灵魂终于配得上不朽时，我先后生活在海王星、木卫三、土卫五、土卫六、土星、火星以及其他你们还不知道的世界上。如今木星是我的家园。在人类伟大的时代，木星还不宜于智慧生命居住。它正经历必不可少的准备阶段。如今这个浩大的世界是人类一切成就的继承者。诸世界在时间中相续，一如在空间中相续。一切皆永恒，并融入神性。信赖我，跟我来。」
+
+===Original===
+And as the old Pharaoh was still speaking, they felt a delicious fluid penetrate their souls, as sometimes the ear is filled with an exquisite melody. A sense of calm and transcendent happiness flowed in their veins. Never, in any dream, in any ecstasy, had they ever experienced such joy.
+
+Eva pressed Omegar in her arms. “I love you,” she repeated. Her voice was only a breath. He touched his lips to her already cold mouth, and heard them murmur: “How I could have loved!”
+
+===Chinese===
+老法老还在说话时，他们感到一股甜美的流渗入灵魂，就像耳朵有时被一段精妙的旋律充满。一种平静而超凡的幸福感流进他们的血脉。无论哪个梦、哪次狂喜，他们都不曾体验过这样的欢乐。
+
+伊娃把欧米伽尔紧搂在怀中。「我爱你，」她重复着。她的声音只剩一口气。他把唇贴上她已然冰凉的嘴，听见唇间低语：「我本可以多么爱你！」
+
+===Original===
+Jupiter was shining majestically above them, and in the glorious light of his rays their sight grew dim and their eyes gently closed.
+
+The spectre rose into space and vanished. And one to whom it is given to see, not with the bodily eyes, which perceive only material vibrations, but with the eyes of the soul, which perceive psychical vibrations, might have seen two small flames shining side by side, united by a common attraction, and rising, together with the phantom, into the heavens.
+
+===Chinese===
+木星在他们头顶庄严地照耀；在它光辉的射线里，他们的视力渐渐模糊，双眼轻轻地阖上了。
+
+幽灵升入太空，消失了。而凡是有幸不用肉眼——那只能感知物质振动——而用灵魂之眼——那能感知心灵振动——去看的人，本可以看见两簇小小的火焰并肩闪耀，被共同的引力联结着，随那幽灵一起升入天宇。
+
+## Epilogue / 尾声
+
+===Original===
+> “And the angel lifted up his hand to heaven and sware by Him that liveth forever and ever that there should be time no longer.”
+> — Rev. 10:6
+
+===Chinese===
+> 「天使向天举起手来，指着那位永永远远活着的起誓说：不再有时日了。」
+> ——《启示录》10:6
+
+### Φ / Φ
+
+===Original===
+The Earth was dead. The other planets also had died one after the other. The Sun was extinguished. But the stars still shone; there were still suns and worlds.
+
+In the measureless duration of eternity, time, an essentially relative conception, is determined by each world, and even in each world this conception is dependent upon the consciousness of the individual. Each world measures its own duration. The year of the Earth is not that of Neptune. The latter is 164 times the former, and yet is not longer relatively to the absolute. There is no common measure between time and eternity. In empty space there is no time, no years, no centuries; only the possibility of a measurement of time which becomes real the moment a revolving world appears. Without some periodic motion no conception whatever of time is possible.
+
+===Chinese===
+地球死了。其他行星也相继死去。太阳熄灭了。但群星仍在闪耀；宇宙中仍有太阳和世界。
+
+在永恒那不可度量的绵延中，时间——一个本质上是相对的概念——由每个世界各自确定；甚至在同一个世界里，这一概念也取决于个体的意识。每个世界量度自己的绵延。地球的一年不同于海王星的一年。后者是前者的164倍，但相对于绝对而言并不更长。时间与永恒之间没有公度。在空虚的空间里没有时间，没有年，没有世纪；只有量度时间的可能性——一旦出现一个旋转的世界，这可能性便成为现实。没有某种周期运动，就不可能有任何时间概念。
+
+===Original===
+The Earth no longer existed, nor her celestial companion, the little isle of Mars, nor the beautiful sphere of Venus, nor the colossal world of Jupiter, nor the strange universe of Saturn, which had lost its rings, nor the slow-moving Uranus and Neptune—not even the glorious Sun, in whose fecundating heat these mansions of the heavens had basked for so many centuries. The Sun was a dark ball, the planets also; and still this invisible system sped on in the glacial cold of starry space. So far as life is concerned, all these worlds were dead, did not exist. They survived their past history like the ruins of the dead cities of Assyria which the archaeologist uncovers in the desert, moving on their way in darkness through the invisible and the unknown.
+
+===Chinese===
+地球不复存在了，连同它的天侣们：小小的火星之岛、美丽的金星之球、木星那巨大的世界、失去了光环的土星的奇境、迟缓的天王星与海王星——连那颗辉煌的太阳也不在了，天宇中的这些邸宅，曾有多少个世纪沐浴在他赋育生命的热量之中。太阳成了一个黑球，行星也一样；而这看不见的体系，依然在繁星空间的严寒中疾驰。就生命而言，所有这些世界都已死去，都已不存在。它们像考古学家在大漠中发掘出的亚述死城的废墟一样，守着自己的往史，在黑暗中穿行于不可见与未知之中。
+
+===Original===
+No genius, no magician could recall the vanished past, when the Earth floated bathed in light, with its broad green fields waking to the morning sun, its rivers winding like long serpents through the verdant meadows, its woods alive with the songs of birds, its forests filled with deep and mysterious shadows, its seas heaving with the tides or roaring in the tempest, its mountain slopes furrowed with rushing streams and cascades, its gardens enameled with flowers, its nests of birds and cradles of children, and its toiling population, whose activity had transformed it and who lived so joyously a life perpetuated by the delights of an endless love. All this happiness seemed eternal. What has become of those mornings and evenings, of those flowers and those lovers, of that light and perfume, of those harmonies and joys, of those beauties and dreams? All is dead, has disappeared in the darkness of night.
+
+===Chinese===
+任何天才、任何魔法师都无法召回那消逝的过去——那时地球漂浮着，沐浴在光明之中，宽阔的绿野迎着朝阳苏醒，河流像长蛇蜿蜒穿过青翠的草场，树林里满是鸟儿的歌唱，森林里充满深邃神秘的暗影，海洋随潮涌动或在风暴中咆哮，山坡被奔流的溪涧和瀑布犁出沟壑，花园里缀满如珐琅的花朵，有鸟儿的巢、婴孩的摇篮，还有辛劳的人民——他们的活动改变了地球，他们活得那样欢欣，一种由无尽之爱的欢愉延续着的生命。这一切幸福看似永恒。那些清晨与黄昏、那些花朵与恋人、那光与芳馨、那些和声与欢乐、那些美与梦，如今何在？一切都死了，都消失在夜的黑暗里。
+
+===Original===
+The world dead, all the planets dead, the Sun extinguished. The solar system annihilated, time itself suspended.
+
+Time lapses into eternity. But eternity remains, and time is born again.
+
+Before the existence of the Earth, throughout an eternity, suns and worlds existed, peopled with beings like ourselves. Millions of years before the Earth was, they were. The past of the universe has been as brilliant as the present, the future will be as the past, the present is of no importance.
+
+===Chinese===
+世界死了，所有的行星死了，太阳熄灭了。太阳系湮灭了，时间本身也悬搁了。
+
+时间流逝入永恒。但永恒长存，时间再度诞生。
+
+在地球存在之前，在整个永恒之中，就存在着太阳和世界，栖息着像我们一样的生命。在地球诞生的几百万年前，它们已在。宇宙的过去与现在一样辉煌，未来将与过去一样，而现在无关紧要。
+
+===Original===
+In examining the past history of the Earth, we might go back to a time when our planet shone in space, a veritable sun, appearing as Jupiter and Saturn do now, shrouded in a dense atmosphere charged with warm vapors; and we might follow all its transformations down to the period of man. We have seen that when its heat was entirely dissipated, its waters absorbed, the aqueous vapor of its atmosphere gone, and this atmosphere itself more or less absorbed, our planet must have presented the appearance of those great lunar deserts seen through the telescope (with certain differences due to the action of causes peculiar to the Earth), with its final geographical configurations, its dried-up shores and watercourses, a planetary corpse, a dead and frozen world. It still bears, however, within its bosom an unexpended energy—that of its motion of translation about the Sun, an energy which, transformed into heat by the sudden destruction of its motion, would suffice to melt it and to reduce it, in part, to a state of vapor, thus inaugurating a new epoch; but for an instant only, for, if this motion of translation were destroyed, the Earth would fall into the Sun and its independent existence would come to an end. If suddenly arrested it would move in a straight line toward the Sun, with an increasing velocity, and reach the Sun in sixty-five days; were its motion gradually arrested, it would move in a spiral, to be swallowed up, at last, in the central luminary.
+
+The entire history of terrestrial life is before our eyes. It has its commencement and its end; and its duration, however many the centuries which compose it, is preceded and followed by eternity—is, indeed, but a single instant lost in eternity.
+
+For a long time after the Earth had ceased to be the abode of life, the colossal worlds of Jupiter and Saturn, passing more slowly from their solar to their planetary stage, reigned in their turn among the planets, with the splendor of a vitality incomparably superior to that of our Earth. But they, also, waxed old and descended into the night of the tomb.
+
+===Chinese===
+考察地球的既往，我们可以回到这样一段时间：我们的行星在太空中闪耀，是一颗真正的太阳，外观一如现在的木星和土星，裹着饱含暖雾的稠密大气；我们可以追随它的种种变迁，直到人类的时代。我们已经看到，当它的热完全消散、水被吸收、大气中的水汽散尽、大气本身也被或多或少吸收之后，我们的行星想必呈现出的模样，正是望远镜里那些广袤的月球荒漠的样子（由于地球特有因素的作用，略有差异）：带着它最后的地理轮廓、干涸的海岸与水道，一具行星的尸体，一个死寂冰封的世界。然而它的怀抱里还存着一份未耗尽的能量——绕太阳公转的能量；这份能量若因运动的骤然毁灭而转化为热，足以把它熔化，并使它部分化为蒸气，从而开启一个新纪元；但这只能维持一瞬，因为公转一旦被摧毁，地球便会坠入太阳，它的独立存在便告终结。倘若突然被遏止，它将沿直线向太阳坠落，速度越来越快，六十五天抵达太阳；倘若它的运动被逐渐遏止，它将沿螺旋线运行，最终被中央的巨星吞没。
+
+地球生命的全部历史就在我们眼前。它有开端，有终结；它的绵延，无论由多少个世纪组成，前其后后都是永恒——其实不过是迷失在永恒中的一瞬。
+
+在地球不再是生命居所之后的很长时间里，木星和土星这些巨大的世界，较慢地从太阳阶段过渡到行星阶段，轮到它们在诸行星中称雄，焕发着远胜地球的生命力的光辉。但它们也衰老了，坠入了坟墓之夜。
+
+### Χ / Χ
+
+===Original===
+Had the Earth, like Jupiter, for example, retained long enough the elements of life, death would have come only with the extinction of the Sun. But the length of the life of a world is proportional to its size and its elements of vitality.
+
+The solar heat is due to two principal causes—the condensation of the original nebula, and the fall of meteorites. According to the best established calculations of thermodynamics, the former has produced a quantity of heat eighteen million times greater than that which the Sun radiates yearly, supposing the original nebula was cold, which there is no reason to believe was the case. It is, therefore, certain that the solar temperature produced by this condensation far exceeded the above. If condensation continues, the radiation of heat may go on for centuries without loss.
+
+===Chinese===
+倘若地球，比如像木星那样，把生命的要素保有得足够长久，死亡便只会随太阳的熄灭而来。但一个世界的寿命，与它的大小及其生命力要素成正比。
+
+太阳的热源自两个主要成因——原始星云的凝聚，和陨石的坠落。依照热力学最可靠的计算，前者产生的热量，是太阳每年辐射热量的1800万倍——这是假定原始星云是冷的，而我们没有理由相信情况如此。因此可以肯定，这一凝聚所产生的太阳温度远超上述数字。倘若凝聚继续下去，热的辐射可以历尽世纪而不衰减。
+
+===Original===
+The heat emitted every second is equal to that which would result from the combustion of eleven quadrillions six hundred thousand milliards of tons of coal burning at once! The Earth intercepts only one five hundredth millionth part of the radiant heat, and this one five hundredth millionth suffices to maintain all terrestrial life. Of sixty-seven millions of light and heat rays which the Sun radiates into space, only one is received and utilized by the planets.
+
+Well! to maintain this source of heat it is only necessary that the rate of condensation should be such that the Sun’s diameter should decrease seventy-seven meters a year, or one kilometer in thirteen years. This contraction is so gradual that it would be wholly imperceptible. Nine thousand five hundred years would be required to reduce the diameter by one single second of arc. Even if the Sun be actually in a gaseous state, its temperature, so far from growing less, or even remaining stationary, would increase by the very fact of contraction; for if on the one hand the temperature of a gaseous body falls when it condenses, on the other hand the heat generated by contraction is more than sufficient to prevent a fall in temperature, and the amount of heat increases until a liquid state is reached. The Sun seems to have reached this stage.
+
+===Chinese===
+太阳每秒发出的热，等于一万一千六百万亿吨煤同时燃烧所产生的热！地球只截获辐射热的两亿分之一，而这两亿分之一就足以维持全部地球生命。太阳向空间辐射的每六千七百万道光与热线中，只有一道被行星接收和利用。
+
+好！要维持这个热源，只需凝聚的速率恰好使太阳的直径每年缩短七十七米，即十三年缩短一公里。这种收缩极其缓慢，将完全无法察觉。要把直径缩小一角秒，需要九千五百年。即使太阳确实处于气态，它的温度非但不会降低、甚至不会保持不变，反而会因收缩而升高；因为气体凝聚时温度固然下降，但另一方面，凝聚所产生的热又足以阻止温度下降，热量不断增加，直到达到液态。太阳似乎已到了这一阶段。
+
+===Original===
+The condensation of the Sun, whose density is only one-fourth that of the Earth, may thus of itself maintain for centuries, at least for ten million years, the light and heat of this brilliant star. But we have just spoken of a second source of heat: the fall of meteorites. One hundred and forty-six million meteorites fall upon the Earth yearly. A vastly greater number fall into the Sun, because of its greater attraction. If their mass equals about the one hundredth part of the mass of the Earth, their fall would suffice to maintain the temperature—not by their combustion, for if the Sun itself was being consumed it would not have lasted more than six thousand years, but by the sudden transformation of the energy of motion into heat, the velocity of impact being 650,000 meters per second, so great is the solar attraction.
+
+If the Earth should fall into the Sun, it would make good for ninety-five years the actual loss of solar energy; Venus would make good this loss for eighty-four years; Mercury for seven; Mars for thirteen; Jupiter for 32,254; Saturn for 9652; Uranus for 1610; and Neptune for 1890 years. That is to say, the fall of all the planets into the Sun would produce heat enough to maintain the present rate of expenditure for about 46,000 years.
+
+===Chinese===
+太阳的密度仅为地球的四分之一，仅凭它的凝聚，便可以把这颗辉煌星辰的光和热维持若干世纪——至少一千万年。但我们刚才还谈到第二个热源：陨石的坠落。每年有一亿四千六百万颗陨石落到地球上。落入太阳的要多得多，因为太阳的引力更大。倘若陨石的总质量约为地球质量的一百分之一，它们的坠落便足以维持太阳的温度——不是靠燃烧，因为倘若太阳自身在被烧掉，它撑不过六千年——而是靠运动能向热的骤然转化；太阳引力如此之大，撞击速度高达每秒65万米。
+
+倘若地球坠入太阳，可补偿太阳能量现时损失九十五年；金星可补偿此损失八十四年；水星七年；火星十三年；木星32,254年；土星9652年；天王星1610年；海王星1890年。也就是说，所有行星坠入太阳所产生的热，约可维持现今的消耗速率46,000年。
+
+===Original===
+It is therefore certain that the fall of meteors greatly lengthens the life of the Sun. One thirty-third millionth of the solar mass added each year would compensate for the loss, and half of this would be sufficient if we admit that condensation shares equally with the fall of meteorites in the maintenance of solar heat; centuries would have to pass before any acceleration of the planets’ velocities would be apparent.
+
+Owing to these two causes alone we may, therefore, admit a future for the Sun of at least twenty million years; and this period cannot but be increased by other unknown causes, to say nothing of an encounter with a swarm of meteorites.
+
+The Sun therefore was the last living member of the system; the last animated by the warmth of life.
+
+===Chinese===
+因此可以肯定，陨石的坠落大大延长了太阳的寿命。每年只需补入太阳质量的三千三百万分之一即可补偿损耗；倘若我们承认凝聚与陨石坠落同等分担太阳热的维持，那么一半就够了；行星速度要出现任何可察觉的加快，还得过去许多个世纪。
+
+因此，单凭这两个成因，我们便可承认太阳至少还有两千万年的未来；这一期限还必定会被其他未知原因所延长，更不必说与陨石群相遇的情形了。
+
+于是，太阳是这体系里最后一个活着的成员；最后一个被生命的温暖所激荡的。
+
+===Original===
+But the Sun also went out. After having so long poured upon his celestial children his vivifying beams, the black spots upon his surface increased in number and in extent, his brilliant photosphere grew dull, and his hitherto dazzling surface became congealed. An enormous red ball took the place of the dazzling center of the vanished worlds.
+
+For a long time this enormous star maintained a high surface temperature, and a sort of phosphorescent atmosphere; its virgin soil, illumined by the light of the stars and by the electric influences which formed a kind of atmosphere, gave birth to a marvelous flora, to an unknown fauna, to beings differing absolutely in organization from those who had succeeded each other upon the worlds of its system.
+
+But for the Sun also the end came, and the hour sounded on the timepiece of destiny when the whole solar system was stricken from the book of life. And one after another the stars, each one of which is a sun, a solar system, shared the same fate; yet the universe continued to exist as it does today.
+
+===Chinese===
+但太阳也熄灭了。在他把赋生的光束如此长久地倾泻给天上的儿女之后，他表面的黑斑在数量和范围上不断增加，他明亮的光球黯淡下去，他一向夺目的表面凝固了。一颗巨大的红球取代了那消逝诸世界曾经夺目的中心。
+
+很长一段时间里，这颗巨大的星辰维持着很高的表面温度，和一种磷光般的大气；它未经开垦的土壤，被星光和电的影响照亮——那些电的影响形成了一种大气——孕育出奇异的植物群、未知的动物群，孕育出与其体系诸世界先后居民的组织截然不同的生命。
+
+但对太阳来说，终结也到来了；整个太阳系从生命之册上被抹去的那一刻，在命运的时计上敲响了。而那些恒星——每一颗都是一个太阳、一个太阳系——也一颗接一颗遭遇了同样的命运；宇宙却一如既往地继续存在。
+
+### Ψ / Ψ
+
+===Original===
+The science of mathematics tells us: “The solar system does not appear to possess at present more than the one four hundred and fifty-fourth part of the transformable energy which it had in the nebulous state. Although this remainder constitutes a fund whose magnitude confounds our imagination, it will also some day be exhausted. Later, the transformation will be complete for the entire universe, resulting in a general equilibrium of temperature and pressure.
+
+“Energy will not then be susceptible of transformation. This does not mean annihilation, a word without meaning, nor does it mean the absence of motion, properly speaking, since the same sum of energy will always exist in the form of atomic motion, but the absence of all sensible motion, of all differentiation, the absolute uniformity of conditions, that is to say, absolute death.”
+
+Such is the present statement of the science of mathematics.
+
+===Chinese===
+数学科学告诉我们：「太阳系目前所拥有的可转化能量，看来不超过它在星云态时所具有的四百五十四分之一。尽管这一剩余构成一笔其浩瀚令我们想象为难的基金，它也终有一天会耗竭。此后，对整个宇宙而言，转化将告完成，导致温度与压力的普遍平衡。
+
+「那时能量将不再能够转化。这并不意味着湮灭——一个毫无意义的词——也不意味着严格说来运动的消失，因为同样的能量总和将永远以原子运动的形式存在；而是意味着一切可感运动的消失，一切差异的消失，条件的绝对均一，也就是说，绝对的死亡。」
+
+这就是数学科学目前的论断。
+
+===Original===
+Experiment and observation prove that on the one hand the quantity of matter, and on the other hand the quantity of energy also, remains constant, whatever the change in form or in position; but they also show that the universe tends to a state of equilibrium, a condition in which its heat will be uniformly distributed.
+
+The heat of the Sun and of all the stars seems to be due to the transformation of their initial energy of motion, to molecular impacts; the heat thus generated is being constantly radiated into space, and this radiation will go on until every sun is cooled down to the temperature of space itself.
+
+If we admit that the sciences of today, mechanics, physics and mathematics, are trustworthy, and that the laws which now control the operations of nature and of reason are permanent, this must be the fate of the universe.
+
+===Chinese===
+实验与观测证明，一方面物质的量、另一方面能量的量，无论形式或位置如何变化，都保持恒定；但它们同样表明，宇宙趋于一种平衡态，一种热将均匀分布的状态。
+
+太阳和一切恒星的热，似乎都源自它们初始运动能向分子撞击的转化；由此产生的热不断向空间辐射，这一辐射将持续下去，直到每一颗太阳都冷却到与空间本身相同的温度。
+
+倘若我们承认今日的科学——力学、物理学和数学——是可靠的，承认如今支配着自然与理性运作的法则是恒久的，这便必定是宇宙的命运。
+
+===Original===
+Far from being eternal, the Earth on which we live has had a beginning. In eternity a hundred million years, a thousand million years or centuries, are as a day. There is an eternity behind us and before us, and all apparent duration is but a point. A scientific investigation of nature and acquaintance with its laws raises, therefore, the question already raised by the theologians, whether Plato, Zoroaster, Saint Augustine, Saint Thomas Aquinas, or some young seminarist who has just taken orders: “What was God doing before the creation of the universe, and what will he do after its end?” Or, under a less anthromorphic form, since God is unknowable: “What was the condition of the universe prior to the present order of things, and what will it be after this order has passed away?”
+
+Note that the question is the same, whether we admit a personal God, reasoning and acting toward a definite end, or, whether we deny the existence of any spiritual being, and admit only the existence of indestructible atoms and forces representing an invariable sum of energy.
+
+===Chinese===
+我们居住的地球远非永恒，它有一个开端。在永恒之中，一亿年、十亿年或多少个世纪，都如同一日。我们身后有永恒，身前也有永恒，一切表观的绵延都不过是一点。因此，对自然的科学考察和对自然法则的熟识，提出了神学家们早已提出的问题——无论是柏拉图、琐罗亚斯德、圣奥古斯丁、圣托马斯·阿奎那，还是某个刚领圣职的年轻修士：「上帝在创造宇宙之前做什么，宇宙终结之后又将做什么？」或者，以较少拟人色彩的形式——既然上帝不可知：「在现今的事物秩序之前，宇宙处于何种状况；这一秩序消逝之后，又将是何种状况？」
+
+请注意，无论我们承认一个人格的上帝，为一个明确的目的而推理、而行动，还是否认任何精神存在的存在、只承认不灭的原子与代表恒定能量总和的力，问题都是同一个。
+
+===Original===
+In the first case, why should God, an eternal and uncreated power, remain inactive? Or, having remained inactive, satisfied with the absolute infinity of his nature which nothing could augment, why did he change this state and create matter and force?
+
+The theologian may reply: “Because it was his good pleasure.” But philosophy is not satisfied with this change in the divine purpose. In the second case, since the origin of the present condition of things only dates back a certain time, and since there can be no effect without a cause, we have the right to ask what was the condition of things anterior to the formation of the present universe.
+
+Although energy is indestructible, we certainly cannot deny the tendency toward its universal dissipation, and this must lead to absolute repose and death, for the conclusions of mathematics are irresistible.
+
+Nevertheless, we do not concede this.
+
+Why?
+
+Because the universe is not a definite quantity.
+
+===Chinese===
+在第一种情形下，上帝——一种永恒的、非被造的权能——为什么无所作为？或者，既然一直无所作为，满足于他那无可增损的本性之绝对无限，他又为什么要改变这种状态，创造出物质和力？
+
+神学家可以回答：「因为这是他的乐意。」但哲学不满足于神圣目的的这一改变。在第二种情形下，既然现今事物状况的起源只能上溯到某个时间，既然没有无因之果，我们就有权问：在现今宇宙形成之前，事物是什么状况。
+
+能量虽不灭，我们却当然不能否认它普遍耗散的趋势，而这必定导致绝对的安息与死亡，因为数学的结论是无法抗拒的。
+
+尽管如此，我们并不承认这一点。
+
+为什么？
+
+因为宇宙不是一个有限的量。
+
+### Ω / Ω
+
+===Original===
+It is impossible to conceive of a limit to the extension of matter. Limitless space, the inexhaustible source of the transformation of potential energy into visible motion, and thence into heat and other forces, confronts us, and not a simple, finished piece of mechanism, running like a clock and stopping forever.
+
+The future of the universe is its past. If the universe were to have had an end, this end would have been reached long ago, and we should not be here to study this problem.
+
+===Chinese===
+物质广延的界限是无法设想的。无垠的空间——势能转化为可见运动、再转化为热及其他力量的不竭源泉——呈现在我们面前；而不是一座上好发条、走完便永远停摆的简单的成品机器。
+
+宇宙的未来就是它的过去。倘若宇宙终有尽头，这尽头早就该到了，我们也就不会在这里研究这个问题了。
+
+===Original===
+It is because our conceptions are finite, that things have a beginning and an end. We cannot conceive of an absolutely endless series of transformations, either in the future or in the past, nor that an equally endless series of material combinations, of planets, suns, sun-systems, milky ways, stellar universes, can succeed each other. Nevertheless, the heavens are there to show us the infinite. Nor can we comprehend any better the infinity of space or of time; yet it is impossible for us to conceive of a limit to either, for our thought overleaps the limit, and is impotent to conceive of bounds beyond which there is no space nor time. One may travel forever, in any direction, without reaching a boundary, and as soon as anyone affirms that at a certain moment duration ceases, we refuse our assent; for we cannot confound time with the human measures of it.
+
+These measures are relative and arbitrary; but time itself exists, like space, independently of them. Suppress everything, space and time would still remain; that is to say, space which material things may occupy, and the possibility of the succession of events. If this were not so, neither space nor time would be really measurable, not even in thought, since thought would not exist. But it is impossible for the mind even to suppress either the one or the other. Strictly speaking, it is neither space nor time that we are speaking of, but infinity and eternity, relative to which every measure, however great, is but a point.
+
+===Chinese===
+正因为我们的概念是有限的，事物才有始有终。我们无法设想一种绝对无穷的转化系列——无论在将来还是在过去——也无法设想同样无穷的物质组合系列：行星、太阳、太阳系、银河、恒星宇宙，能够彼此相续。然而，天宇就在那里，向我们昭示无限。我们对空间和时间的无限，也同样的无法把握；但我们不可能为二者设想一个界限，因为思想一跃便越过界限，无力构想那没有空间也没有时间的边界之外。人可以朝任何方向永远旅行而遇不到边界；一旦有人断言绵延在某一时刻终止，我们便拒绝赞同；因为我们不能把时间与人的时间量度混为一谈。
+
+这些量度是相对的、任意的；但时间本身与空间一样，独立于它们而存在。抹去一切，空间与时间仍将留存；也就是说，留存着物质之物可以占据的空间，和事件相续的可能性。倘若不是这样，空间与时间就根本不可量度，甚至在思想中也不可，因为思想将不存在。但心智连取消二者之一都做不到。严格说来，我们谈论的既不是空间也不是时间，而是无限与永恒——与之相比，任何量度无论多么巨大，都不过是一点。
+
+===Original===
+We do not comprehend or conceive of infinite space or time, because we are incapable of it. But this incapacity does not invalidate the existence of the absolute. In confessing that we do not comprehend infinity, we feel it about us, and that space, as bounded by a wall or any barrier whatever, is in itself an absurd idea. And we are equally incapable of denying the possibility of the existence, at some instant of time, of a system of worlds whose motions would measure time without creating it. Do our clocks create time? No, they do but measure it. In the presence of the absolute, our measures of both time and space vanish; but the absolute remains.
+
+We live, then, in the infinite, without doubting it for an instant. The hand which holds this pen is composed of eternal and indestructible elements, and the atoms which constituted it existed in the solar nebula whence our planet came, and will exist forever. Your lungs breathe, your brains think, with matter and forces which acted millions of years ago and will act endlessly. And the little globule which we inhabit floats, not at the center of a limited universe, but in the depth of infinity, as truly as does the most distant star which the telescope can discover.
+
+===Chinese===
+我们不理解、也设想不出无限的空间或时间，因为我们没有这种能力。但这种无能并不否定绝对的存在。在承认自己不理解无限时，我们仍感到它就在我们四周，感到被一堵墙或任何屏障围起来的空间本身就是一个荒谬的观念。我们同样无法否认：在某个时刻，可能存在一个世界的体系，其运动量度时间而不创造时间。我们的钟表创造时间吗？不，它们只是量度时间。在绝对面前，我们对时间与空间的量度都消散了；但绝对依然存在。
+
+于是，我们活在无限之中，一刻也不曾怀疑。握着这支笔的手，由永恒而不灭的元素构成；组成它的那些原子，曾存在于我们的行星所自来的太阳星云之中，并将永远存在。你的肺在呼吸，你的脑在思考，用的是几百万年前就在起作用、并将无穷尽地起作用的物质与力。而我们栖居的小小寰球，漂浮之处不是一个有限宇宙的中心，而是无限的深处——望远镜所能发现的最遥远的恒星，也同样真实地漂浮在那里。
+
+===Original===
+The best definition of the universe ever given, to which there was nothing to add, is Pascal’s, “A sphere whose center is everywhere and circumference nowhere.”
+
+It is this infinity which assures the eternity of the universe.
+
+===Chinese===
+有史以来对宇宙最好的定义、无可增补的，是帕斯卡（Pascal）的定义：「一个球，中心无处不在，圆周无处可寻。」
+
+正是这无限，保证了宇宙的永恒。
+
+===Original===
+Stars, systems, myriads, milliards, universes succeed each other without end in every direction.
+
+We do not live near a center which does not exist, and the Earth, like the farthest star, lies in the fathomless infinite.
+
+No bounds to space. Fly in thought in any direction with any velocity for months, years, centuries, forever, we shall meet with no limit, approach no boundary, we shall always remain in the vestibule of the infinite before us.
+
+No bounds to time. Live in imagination through future ages, add centuries to centuries, epoch to epoch, we shall never attain the end, we shall always remain in the vestibule of the eternity which opens before us.
+
+===Chinese===
+恒星、体系、万千、亿万、宇宙，在每一个方向上无尽相续。
+
+我们并不生活在某个并不存在的中心附近；地球一如最遥远的恒星，卧于不可测的无限之中。
+
+空间没有边界。任凭思想朝任何方向、以任何速度飞翔，飞几个月、几年、几个世纪、永远，我们不会遇到任何界限，不会接近任何边陲；我们将永远置身于展现在前的无限的前庭。
+
+时间没有尽头。任凭想象度过未来的世代，世纪加世纪、纪元加纪元，我们永远不会抵达终点；我们将永远置身于在面前敞开的永恒的前庭。
+
+===Original===
+In our little sphere of terrestrial observation we see that, through all the transformations of matter and motion, the same quantity of each remains, though under new forms. Living beings afford a perpetual illustration of this: they are born, they grow by appropriating substances from the world without, and when they die they break up and restore to nature the elements of which they are composed. But by a law whose action never ceases other bodies are constituted from these same elements. Every star may be likened to an organized being, even as regards its internal heat. A body is alive so long as respiration and the circulation of the blood makes it possible for the various organs to perform their functions. When equilibrium and repose are reached, death follows; but after death all the substances of which the body was formed are wrought into other beings. Dissolution is the prelude to recreation. Analogy leads us to believe that the same is true of the cosmos. Nothing can be destroyed.
+
+*There is an incommensurable Power, which we are obliged to recognize as limitless in space and without beginning or end in time, and this Power is that which persists through all the changes in those sensible appearances under which the universe presents itself to us.*
+
+For this reason there will always be suns and worlds, not like ours, but still suns and worlds succeeding each other through all eternity.
+
+And for us this visible universe can only be the changing *appearance* of the absolute and eternal *reality*.
+
+===Chinese===
+在我们地球观测的小小范围里，我们看到：无论物质与运动如何变迁，各自的总量不变，只是换了新的形式。生命体为此提供了永久的例证：它们出生，靠从外界摄取物质而生长，死亡时分解，把构成自身的元素归还自然。而凭借一条永不停息的法则，别的躯体又由这些同样的元素构成。每颗恒星都可以比作一个有机体，就连它的内部热量也是如此。只要呼吸和血液循环能使各器官履行职能，躯体就活着。一旦达到平衡与安息，死亡便随之而来；但死后，躯体的一切物质又被铸入别的生命。解体是再造的序曲。类比使我们相信，宇宙也是如此。没有什么能够被毁灭。
+
+*有一种无可度量的权能，我们不得不承认它在空间中无限、在时间上无始无终；这权能，就是在宇宙呈现于我们的那些可感表象的一切变迁之中恒常长存者。*
+
+因此，将永远有太阳和世界，不似我们的，却仍是太阳和世界，在整个永恒中彼此相续。
+
+而对我们来说，这个可见的宇宙，只能是绝对而永恒的*实在*那变动不居的*表象*。
+
+### Α / Α
+
+===Original===
+It is in virtue of this transcendent law that, long after the death of the Earth, of the giant planets and the central luminary, while our old and darkened sun was still speeding through boundless space, with its dead worlds on which terrestrial and planetary life had once engaged in the futile struggle for daily existence, another extinct sun, issuing from the depths of infinity, collided obliquely with it and brought it to rest!
+
+===Chinese===
+正是凭借这条超验的法则，在地球、巨行星和中央巨星死去很久之后，当我们那颗衰老黯淡的太阳依然载着它的死寂世界——地上生命和行星生命曾在那些世界上为日常生存进行过徒劳的挣扎——在无垠空间中疾驰时，另一颗从无限深处而来的熄灭的太阳，斜斜地与它相撞，使它停了下来！
+
+===Original===
+Then in the vast night of space, from the shock of these two mighty bodies was suddenly kindled a stupendous conflagration, and an immense gaseous nebula was formed, which trembled for an instant like a flaring flame, and then sped on into regions unknown. Its temperature was several million degrees. All which here below had been earth, water, air, minerals, plants, atoms; all which had constituted man, his flesh, his palpitating heart, his flashing eye, his armed hand, his thinking brain, his entrancing beauty; the victor and the vanquished, the executioner and his victim, and those inferior souls still wearing the fetters of matter—all were changed into fire. And so with the worlds of Mars, Venus, Jupiter, Saturn, and the rest. It was the resurrection of visible nature. But those superior souls which had acquired immortality continued to live forever in the hierarchy of the invisible psychic universe. The conscious existence of mankind had attained an ideal state. Mankind had passed by transmigration through the worlds to a new life with God, and freed from the burdens of matter, soared with an endless progress in eternal light.
+
+The immense gaseous nebula, which absorbed all former worlds, thus transformed into vapor, began to turn upon itself. And in the zones of condensation of this primordial star-mist, new worlds were born, as heretofore the Earth was.
+
+So another universe began, whose genesis some future Moses and Laplace would tell, a new creation, extraterrestrial, superhuman, inexhaustible, resembling neither the Earth nor Mars, nor Saturn, nor the Sun.
+
+===Chinese===
+于是，在空间的大夜里，这两个巨大天体的撞击骤然燃起一场惊人的大火，一片浩瀚的气体星云形成了，它像一道炽烈的火焰颤抖了片刻，随后驰入未知的疆域。它的温度高达数百万度。此地曾是土、水、空气、矿物、植物、原子的一切；曾构成人的一切——他的血肉、他搏动的心、他闪光的眼睛、他持械的手、他思考的脑、他令人心醉的美；征服者与被征服者、刽子手与受难者，还有那些仍戴着物质枷锁的低等灵魂——一切都化成了火。火星、金星、木星、土星和其他诸世界也是如此。这是可见自然的复活。而那些获得了不朽的高等灵魂，继续活在不朽的心灵宇宙的层级之中，永远。人类的意识存在已达到理想之境。人类经轮回穿越诸世界，与上帝同在、进入新的生命，摆脱了物质的重负，在永恒的光中携着无尽的进步翱翔。
+
+这片吞没了此前一切世界的巨大气体星云——万物由此化作了蒸气——开始自转。在这片原始星雾的凝聚带里，新的世界诞生了，一如当年的地球。
+
+于是另一个宇宙开始了，它的创生将由未来的摩西和拉普拉斯来讲述——一个新的创造，地外的、超人的、不竭的，既不像地球，也不像火星、土星或太阳。
+
+===Original===
+And new humanities arose, new civilizations, new vanities, another Babylon, another Thebes, another Athens, another Rome, another Paris, new palaces, temples, glories and loves. And all these things possessed nothing of the Earth, whose very memory had passed away like a shadow.
+
+And these universes passed away in their turn. But infinite space remained, peopled with worlds, and stars, and souls, and suns; and time went on forever.
+
+For there can be neither end nor beginning.
+
+===Chinese===
+新的人类兴起了，新的文明、新的浮华，另一座巴比伦，另一座底比斯，另一座雅典，另一座罗马，另一座巴黎，新的宫殿、神庙、荣光与爱。而这一切已不占有地球的任何东西，连对地球的记忆也早已像影子一样消逝。
+
+这些宇宙也相继逝去。但无限的空间仍在，栖满了世界、星辰、灵魂与太阳；时间永远前行。
+
+因为既不会有终结，也不会有开端。
+
+## Endnotes / 尾注
+
+===Original===
+1. For about 300 years the observatory of Paris had ceased to be an observing station, and had been perpetuated only as the central administrative bureau of French astronomy. Astronomical observations were made under far more satisfactory conditions upon mountain summits in a pure atmosphere, free from disturbing influences. Observers were in direct and constant communication by telephone with the central office, whose instruments were used only to verify certain discoveries or to satisfy the curiosity of savants detained in Paris by their sedentary occupation. ↩︎
+
+2. It is needless to remind the reader that the language of the twenty-fifth century is here translated into that of the nineteenth. ↩︎
+
+3. St. Matthew, xxiv and xvi; St. Mark, xiii; St. Luke, xvii and xxi. ↩︎
+
+===Chinese===
+1. 大约三百年来，巴黎天文台已不再是观测站，仅作为法兰西天文学的中央行政局而延续。天文观测在纯净大气、不受干扰的高山之巅，以远为满意的条件进行。观测者们通过电话与中央办公室保持直接而持续的联系，后者的仪器只用来验证某些发现，或满足那些因案牍工作滞留巴黎的学者的好奇心。 ↩︎
+
+2. 无须提醒读者，二十五世纪的语言在此已译为十九世纪的语言。 ↩︎
+
+3. 《马太福音》第二十四、十六章；《马可福音》第十三章；《路加福音》第十七、二十一章。 ↩︎
+
+===Original===
+4. In the nineteenth century, researches in natural history had revealed the fact that secular vertical oscillations, vary with the locality, were taking place in the earth’s crust, and had proved that, from prehistoric times, the soil of western and southern France had been slowly sinking and the sea slowly gaining upon the land. One after another, the islands of Jersey, of Minquiers, of Chaussey, of Écrehou, of Cezembre, of Mont-Saint-Michel, had been detached from the continent by the sea; the cities of Is, Helion, Tommen, Portzmeûr, Harbour, Saint Louis, Monny, Bourgneuf, La Feillette, Paluel and Nazado had been buried beneath its waves, and the Armorican peninsula had slowly retreated before the advancing waters. The hour of this invasion by the sea had struck, from century to century, also for Herbavilla; to the west of Nantes; for Saint-Denis-Chef-de-Caux, to the north of Havre; for Saint-Etienne-de-Paluel and for Gardoine, to the north of Dol; for Tolente, to the west of Brest; more than eighty habitable cities of Holland had been submerged in the eleventh century, etc., etc. In other regions the reverse had taken place, and the sea had retired; but to the north and west of Paris this double action of the subsidence of the land and the wearing away of the shores had, in less than seven thousand years, made Paris accessible to ships of the greatest tonnage. ↩︎
+
+===Chinese===
+4. 十九世纪，博物学的研究已经揭示：地壳中正在发生因地而异的长期垂直振荡，并已证明自史前时代以来，法兰西西部和南部的土壤一直在缓慢下沉，大海在缓慢向陆地进逼。泽西岛、曼基耶、肖塞、埃克雷奥、塞泽姆布尔、圣米歇尔山诸岛相继被海水分割出大陆；伊斯、埃利翁、托门、波尔兹默、哈尔布尔、圣路易、莫尼、布尔讷夫、拉费耶特、帕吕埃尔和纳扎多等城市已被海浪埋没，阿摩里卡半岛在上涨的海水面前缓缓后退。这场大海入侵的钟点，一个世纪又一个世纪地，也为埃尔巴维拉（南特以西）、圣但尼-舍夫-德科（勒阿弗尔以北）、圣艾蒂安-德帕吕埃尔与加尔杜瓦讷（多勒以北）、托朗特（布雷斯特以西）敲响；荷兰八十多座可居住的城市已在十一世纪被淹没，等等，等等。在另一些地区则发生了相反的情形，大海退去；但在巴黎以北和以西，陆地下沉与海岸侵蚀的双重作用，在不到七千年里，已使最大吨位的船舶能够驶抵巴黎。 ↩︎
+
+===Original===
+5. Of all terrestrial substances water has the greatest specific heat. It cools more slowly than any other. Its specific heat is four times greater than that of air. When the temperature of a kilogram of water falls one degree, it raises the temperature of four kilograms of air one degree. But water is seven hundred and seventy times heavier than air, so that if we compare two equal volumes of water and air, we find that a cubic meter of water, in losing one degree of temperature, raises the temperature of seven hundred and seventy times four, or 3080 cubic meters of air by the same amount. This is the explanation of the influence of the sea in modifying the climate of continents. The heat of summer is stored in the ocean and is slowly given out in winter. This explains why islands and seashores have no extremes of climate. The heat of summer is tempered by the breezes, and the cold of winter is alleviated by the heat stored in the water. ↩︎
+
+6. Many readers will regard this climate quite bearable, inasmuch, as in our own day regions may be cited whose mean temperature is much lower, yet which are nevertheless habitable, as, for example, Verchnoiansk, whose mean annual temperature is −19.3°. But in these regions there is a summer during which the ice melts; and if in January the temperature falls to −60°, and even lower, in July they enjoy a temperature of fifteen and twenty degrees above zero. But at the stage which we have now reached in the history of the world, this mean temperature of the equatorial zone was constant, and it was impossible for ice ever to melt again. ↩︎
+
+===Chinese===
+5. 在一切地上的物质中，水的比热最大。它比任何其他物质冷却得都慢。它的比热是空气的四倍。当一公斤水的温度降低一度时，它能使四公斤空气的温度升高一度。但水比空气重七百七十倍，因此若比较相同体积的水和空气，我们会发现一立方米的水在失去一度温度时，能使七百七十乘四即3080立方米的空气升高同样的温度。这就解释了海洋之所以能调节大陆气候的缘由。夏天的热量储存在海洋里，冬天缓缓释放。这解释了为什么岛屿和海岸没有气候的极端。夏热为清风所缓和，冬寒为水中储存的热所减轻。 ↩︎
+
+6. 许多读者会认为这种气候相当可以忍受，因为在我们今天，可以举出一些平均温度低得多却仍可居住的地区，例如维尔霍扬斯克（Verchnoiansk），其年平均温度为零下19.3度。但在这些地区，夏天冰会融化；哪怕一月气温降到零下60度甚至更低，七月里仍能享受零上十五至二十度的温度。但在我们此刻所及的世界历史阶段，这一赤道地带的平均温度是恒定的，冰再也不可能融化了。 ↩︎
+
+## List of Illustrations / 插图目录
+
+===Original===
+1. Diagram showing the intersection of the comet's orbit with that of the Earth.
+2. Diagram of the outer solar system showing the paths of various comets and the planets.
+3. The telephonoscope message sent from Mars, showing pictograms of the comet, the Moon, the Earth and the estimated impact point in Italy.
+
+===Chinese===
+1. 示意图，展示彗星轨道与地球轨道的交汇。
+2. 太阳系外圈示意图，展示多颗彗星与各行星的运行路径。
+3. 自火星发来的可视电话（telephonoscope）讯息，以图形符号标示彗星、月球、地球以及预计撞击点所在的意大利。

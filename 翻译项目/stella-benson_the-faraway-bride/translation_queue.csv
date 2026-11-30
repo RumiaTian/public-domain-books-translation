@@ -1,4 +1,6 @@
 file,size_kb,status
+introduction.md,12.1,done
+preamble.md,0.3,done
 chapter-1.md,31.8,done
 chapter-2.md,22.4,done
 chapter-3.md,26.2,done
@@ -15,5 +17,3 @@ chapter-13.md,49.9,done
 chapter-14.md,58.8,done
 appendix.md,35.4,done
 endnotes.md,0.1,done
-introduction.md,12.1,done
-preamble.md,0.3,done

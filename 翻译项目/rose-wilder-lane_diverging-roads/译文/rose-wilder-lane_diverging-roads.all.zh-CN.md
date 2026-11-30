@@ -1,3 +1,33 @@
+## Prologue / 序曲
+
+===Original===
+
+The tale of California’s early days is an epic, an immortal song of daring, of hope, of the urge of youth to unknown trails, of struggle, and of heartbreak. Across the great American plains the adventurers came, scrawling the story of their passing in lines of blood; they came around the Horn in windjammers, beating their way northward in the strange Pacific; they forced their way into the wilderness, awakening California’s hills from centuries-long sleep, and they pitched their tents and built their cabins by thousands in Cherokee Valley.
+
+Those were the great days of Cherokee, days of feverish activity, of hard, fierce living, of marvelous event. The tales came down to Masonville, where the stage stopped to change horses, and drivers, express-messengers, and prospectors gathered in Mason’s bar. The Chinese laundryman had found beside his cabin a nugget worth sixteen hundred dollars; the stage to Honey Creek had been held up just north of Cherokee Hill; Jim Thane had struck it rich on North Branch.
+
+Mason, prospering, ordered a billiard-table sent up from San Francisco, built a dance-hall. Richardson came in with his family and put up a general store. Cherokee was booming; Cherokee miners came down with their sacks of gold-dust, and Masonville thrived.
+
+But the great days passed. The time came when placer mining no longer paid in Cherokee, and the camp moved on across the mountains. Cherokee Valley was left behind, a desolate little hollow among the hills, denuded of its trees, disfigured here and there by the scars of shallow tunnels where hope still fought against defeat. A handful of dogged miners remained, and a few Portuguese families living in little cabins, harvesting a bare subsistence from the unwilling soil.
+
+A few discouraged men came down to Masonville and took up homestead claims, clearing the chaparral from their rolling acres, sowing grain or setting out fruit-trees. They had wives and children; in time they built a schoolhouse. Later the railroad came through, and there was a station and a small bank.
+
+But the stirring times of enterprise and daring were gone forever. The epic had ended in bad verse. Masonville slipped quietly to sleep, like an old man sitting in the sun with his memories. And youth, taking up its old immortal song of courage and of hope, went on to farther unknown trails and different adventure.
+
+===Chinese===
+
+加利福尼亚早年的故事是一部史诗，是一支不朽的歌，唱的是胆气，是希望，是青春奔向未知小径的躁动，是拼搏，也是心碎。冒险家们横越美洲大平原而来，用一行行血迹潦草写下他们途经的故事；他们乘着大帆船绕过合恩角，在陌生的太平洋上抢风转向，一路向北；他们强行闯入荒野，把加利福尼亚的群山从长达几个世纪的沉睡中唤醒，成千上万的人在切罗基谷（Cherokee Valley）搭起帐篷、盖起木屋。
+
+那是切罗基的鼎盛岁月，狂热忙乱、艰苦而凶猛地活着、奇事迭出的岁月。种种传闻传到山下的梅森维尔（Masonville）——驿车在那儿换马，车夫、快递信使和探矿人都聚在梅森（Mason）的酒馆里。华人洗衣匠在自己小屋旁边拾到一块价值一千六百美元的天然金块；开往蜂蜜溪（Honey Creek）的驿车在切罗基山（Cherokee Hill）北边刚遭了劫；吉姆·塞恩（Jim Thane）在北支流（North Branch）发了横财。
+
+梅森发了家，叫人从旧金山运来一张台球桌，又盖起一座舞厅。理查森（Richardson）带着一家老小来到镇上，开了一间杂货铺。切罗基一片兴旺；切罗基的矿工们背着满袋的金砂下来，梅森维尔也随之繁盛起来。
+
+然而鼎盛的日子过去了。到了后来，切罗基的砂金开采再也无利可图，营地便往群山那头迁去了。切罗基谷被抛在身后，成了丘岭间一座荒凉的小洼地，树木被伐得精光，四处是浅矿洞留下的疮疤，在那里面，希望仍在同败局苦苦相搏。少数执拗的矿工留了下来，还有几户葡萄牙人家，住在小小的木屋里，从这片不情愿的泥土上刨出勉强糊口的收成。
+
+几个灰了心的人下到梅森维尔，占下宅地，从起伏的田亩上清走丛莽，播种谷物，栽种果树。他们有妻有儿；过些年，他们盖起了一座校舍。后来铁路通了过来，有了一个车站和一家小银行。
+
+然而，那干事业、逞胆气的沸腾岁月一去不返了。史诗以蹩脚的诗句收了尾。梅森维尔悄悄滑进了睡乡，像一位坐在太阳底下怀想往事的老人。而青春，重新唱起它那支关于勇气与希望的不老歌，继续奔向更远的未知小径，奔向别样的历险。
+
 ## I / 一
 
 ===Original===
@@ -819,538 +849,6 @@ She crushed her face into the pillow and wept silently. It seemed the last unkin
 「少来这套。不，我告诉你。我不肯自有我的道理，关你什么事？」
 
 她把脸埋进枕头，无声地哭。布朗太太开聚会竟不请她，这似乎是命运最后的一番刻薄。
-
-## IX / 九
-
-===Original===
-In the mornings Helen went to work. The first confusion of the Merchants’ Exchange had cleared a little. She began to see a pattern in the fluctuations of the market quotations. January wheat, February wheat, May corn, became a drama to her, and while she snatched the figures from the wire and tossed them to the waiting boy, saw them chalked up on the huge board, and heard the shouts of the brokers, she caught glimpses of the worldwide gamble in lives and fortunes.
-
-But it was only another great spectacle in which she had no part. She was merely a living mechanical attachment to the network of wires. She wanted to tear herself away, to have a life of her own, a life that went forward, instead of swinging like a pendulum between home and the office.
-
-She did not want to work. She had never wanted to work. Working had been only a means of reaching sooner her own life with Paul. The road had run straight before her to that end. But now Paul would not let her follow it; he did not want her to work with him at Ripley; she would have to wait until he made money enough to support her. And she hated work.
-
-Resting her chin on one palm, listening half consciously for her call to interrupt the ceaseless clicking of the sounder, she gazed across the marble counter and the vaulted room; the gesticulating brokers, the scurrying messengers, faded into a background against which she saw again the light and color and movement of the night when she had met Mr. Kennedy. She heard his voice. “What’s the use of living if you don’t hit the high spots?”
-
-===Chinese===
-清晨，海伦去上班。商人交易所最初那片纷乱已经稍稍澄清。她开始在行情报价的起落中看出一种格局。一月小麦、二月小麦、五月玉米，在她眼里成了一出戏剧；她从电线上飞快地抓下数字，抛给等候的听差，看着它们被粉笔写上巨大的行情板，听着经纪人们的叫喊，间或窥见那场以生命和财富为注的全球性赌博。
-
-可这不过是又一场与她无关的盛大景观。她不过是电线网络上一件有生命的机械附件。她想挣脱出去，去过一种属于自己的生活，一种向前走的生活，而不是像钟摆一样在家和办公室之间荡来荡去。
-
-她不想工作。她从来就不想工作。工作不过是让她早些抵达与保罗的共同生活的一种手段。通往那个目标的路，曾笔直地展现在她面前。可如今保罗不许她走这条路；他不要她跟自己在里普利一起工作；她只好等他挣到足够的钱来养活她。而她恨工作。
-
-她用一只手掌托着下巴，半清醒地听着音响器不停的嗒嗒声，等自己的呼叫插进来；她的目光越过大理石柜台和拱顶大厅，那些打着手势的经纪人、奔忙的信差渐渐褪成一片背景，衬着这片背景，她又看见了遇见肯尼迪先生那晚的光影、色彩与人影。她听见他的声音。「活着要是不能尽情享乐，还有什么意思？」
-
-===Original===
-She hurried home at night, expecting she knew not what. But it had not happened. Restlessness took possession of her, and she turned for hours on her pillow, dozing only to hear the clicking of telegraph-sounders, and music, and to find herself dancing on the floor of the Merchants’ Exchange with a strange man who had Mr. Kennedy’s eyes. On the eleventh day she received a letter from Paul, which quieted the turmoil of her thoughts like a dash of cold water. In his even neat handwriting he wrote:
-
-> I suppose the folks you write about are all right. They sound pretty queer to me. I don’t pretend to know anything about San Francisco, though. But I don’t see how you are going to hold down a job and keep up with the way they seem to spend their time, though I will not say anything about dancing. You know I could not do it and stay in the church, but I do not mean to bring that up again in a letter. You were mighty fine and straight and sincere about that, and if you do not feel the call to join I would not urge you. But I do not think I would like your new friends. I would rather a girl was not so pretty, but used less slang when she talks.
-
-The words gained force by echoing a stifled opinion of her own. With no other standard than her own instinct, she had had moments of criticising Louise and momma. But she had quickly hidden the criticism in the depths of her mind, because they were companions and she had not been able to find any others. Now they stood revealed through Paul’s eyes as glaringly cheap and vulgar.
-
-Her longing for a good time, if she must have it with such people, appeared weak and foolish to her. She felt older and steadier when she went home that night. Then, just as she entered the door, the telephone rang and Louise called that Gilbert Kennedy wanted to speak to her.
-
-===Chinese===
-夜里她匆匆赶回家，期待着连自己也不知道是什么的东西。可那件事没有发生。烦躁攫住了她，她在枕上翻来覆去几个钟头，迷迷糊糊地睡着，却只听见电报音响器的嗒嗒声，还有音乐，然后发现自己正在商人交易所的场地上，同一个长着肯尼迪先生那种眼睛的陌生男人跳舞。到了第十一天，她收到保罗的一封信，那封信像一瓢冷水，浇熄了她心头的纷乱。他用那手匀净整齐的字写道：
-
-> 我想你信里写的那些人都还不错。在我听来他们挺古怪。当然，我并不假装了解旧金山。可我不明白，你怎么能既保住饭碗，又跟得上他们那种打发时间的方式；不过跳舞的事我就不说什么了。你知道，我要是那样做，就没法继续待在教会里了，但我不打算在信里再提这件事。在那件事上你的态度非常好，坦率又真诚，如果你没有入教的感动，我也不会催你。只是我想我不会喜欢你那些新朋友。我倒宁愿一个姑娘不那么漂亮，说话时少用些俚语。
-
-这些话之所以有力量，是因为它们应和了她自己心头一缕被压下去的想法。除了自己的本能，她没有别的衡量标准，她也曾有过片刻对露易丝和妈妈的挑剔。但她很快就把这种批评藏进了心底，因为她们是她的同伴，而她找不到别的同伴。如今透过保罗的眼睛，她们赤裸裸地显出一股扎眼的廉价与俗气。
-
-她对寻欢作乐的渴望，如果非得跟这样的人在一起才能实现，在她看来就显得软弱而愚蠢了。那晚回家时，她觉得自己老成些了，也沉稳些了。然而就在她跨进门的那一刻，电话铃响了，露易丝大声说吉尔伯特·肯尼迪要跟她讲话。
-
-===Original===
-It was impossible to analyze his fascination. Uncounted times she had gone over all he had said, all she could conjecture about him, vainly seeking an explanation of it. The mere sound of his voice revived the spell like an incantation, and her halfhearted resistance succumbed to it.
-
-Before the dressing-table, hurrying to make herself beautiful for an evening with him, she leaned closer to the glass and tried to find the answer in the gray eyes looking back at her. But they only grew eager, and her reflection faded, to leave her brooding on the memory of his face, half mocking and half serious, and the tired hunger of his eyes.
-
-“Have a heart, for the lovea Mike!” cried Louise. “Give me a chance. You aren’t using the mirror yourself, even!” She slipped into the chair Helen left and, pushing back her mass of golden hair, gazed searchingly at her face. “Got to get my lashes dyed again; they’re growing out. Say, you certainly did make a hit with Kennedy!”
-
-“Where’s the nail polish?” Helen asked, searching in the hopeless disorder of the bureau drawers. “Oh, here it is. What do you know about him?”
-
-“Well, he’s one of those Los Angeles Kennedys. You know, old man was indicted for something awhile ago. Loads of money.” Louise, dabbing on cold-cream, spoke in jerks. “His brother was the one that ran off with Cissy Leroy, and his wife shot her up. Don’t you remember? It was in all the papers. I used to know Cissy, too. She was an awful good sport, really. Don’t you love that big car of his?”
-
-===Chinese===
-他的魅力是无法分析的。她把他说过的话、她所能揣测的关于他的一切，翻来覆去想过无数次，徒劳地寻求一个解释。单单是他声音一响，那咒语便像念了咒文一般复活了，她那半心半意的抵抗随即缴械。
-
-梳妆台前，她赶着把自己打扮漂亮，好去同他消磨一个晚上；她凑近镜子，想从那双回望着她的灰眼睛里找出答案。可那双眼睛只是变得越来越热切，随后她的影像淡去了，只剩下她默默想着他的脸——半是嘲弄半是认真——和他眼中那种倦怠的渴望。
-
-「行行好吧，千万！」露易丝嚷道。「也给我一个机会。你自己这会儿又不用镜子！」她一屁股坐进海伦空出的椅子，把一头浓密的金发往后一推，细细端详自己的脸。「睫毛又得去染了，都长出来了。哎，你可真是把肯尼迪迷住了！」
-
-「指甲油在哪儿？」海伦一边问，一边在五斗柜抽屉那毫无希望的凌乱里翻找。「哦，在这儿。你对他都知道些什么？」
-
-「这个么，他是洛杉矶那边的肯尼迪家的人。你知道吧，老爷子前一阵子因为什么事被起诉过。有的是钱。」露易丝往脸上拍着冷霜，话一截一截地往外蹦。「他哥哥就是跟西西·勒罗伊私奔的那个，他嫂子开枪把她打伤了。你不记得了？报上登得满天飞。我从前也认识西西。她真是个顶有趣的人，真的。你不喜欢他那辆大汽车吗？」
-
-===Original===
-Helen did not answer. In her revulsion she felt that she was not at all interested in Gilbert Kennedy, and she had the sensation of being freed from a weight.
-
-Momma, slipping a rustling gown over her head, spoke through the folds. “He’s a live wire,” she praised. She settled the straps over her shoulders, tossing a fond smile at Helen. “Hook me up, dearie? Yes, he’s a live wire all right, and you’ve certainly got him coming.”
-
-A sudden thought chilled Helen to the fingertips. She fumbled with the hooks.
-
-“He isn’t married, is he?”
-
-“Married! Well, I should say not! What do you think I am?” momma demanded. “Do you think I’d steer you or Louise up against anything like that?” Her voice softened. “I know too well what unhappiness comes from someone taking another lady’s husband away from his home and family, though he does pay the alimony regular as the day comes around, I will say that for him. I hope never to live to see the day my girl, or you either, does a thing like that.” There was genuine emotion in her voice. Helen felt a rush of affectionate pity for her, and Louise, springing up, threw her bare arms around her mother.
-
-“Don’t you worry, angel momma! I see myself doing it!” she cried.
-
-===Chinese===
-海伦没有回答。在一阵反感之中，她觉得自己对吉尔伯特·肯尼迪毫无兴趣，还有一种如释重负的感觉。
-
-妈妈把一件窸窣作响的长裙往头上一套，隔着裙褶开口说话。「他可是个生龙活虎的人物。」她夸道。她把肩带在肩头安置停当，朝海伦抛去一个慈爱的笑。「替我把钩子钩上，宝贝？是啊，他确实是个生龙活虎的人物，你也真把他攥到手心里了。」
-
-一个突然的念头让海伦凉到了指尖。她的手指在钩子上摸索着。
-
-「他没有结婚吧？」
-
-「结婚！嘿，当然没有！你把我当成什么人了？」妈妈质问道。「你以为我会让你或者露易丝去沾那种事？」她的声音软了下来。「一个女人把另一位太太的丈夫从他的家里拖走，会带来什么样的不幸，我太清楚了——不过他付赡养费倒是像日子一到就送来，从不拖欠，这一点我得替他说句公道话。我到死也不愿看到那一天，我的闺女——你也是一样——干出那种事来。」她的声音里有真切的情感。海伦对她涌起一阵怜爱的同情，露易丝一跃而起，张开光裸的手臂搂住了母亲。
-
-「你别担心，天使妈妈！我像会干那种事的人吗！」她嚷道。
-
-===Original===
-At such moments of warmhearted sincerity Helen was fond of them both. She felt ashamed while she finished dressing. They were lovely to her, she thought, and they accepted people as they were, without sneaking little criticisms and feelings of superiority. She did not know what she thought about anything.
-
-Her indecisions were cut short by the squawk of an automobile-horn beneath the windows. With last hasty slaps of powder-puffs and a snatching of gloves, they hurried down to meet Mr. Kennedy at the door, and again Helen felt his charm like a tangible current between them. Words choked in her throat, and she stood silent in a little whirlpool of greetings.
-
-There were three indistinct figures already in the tonneau; a glowing cigar-end lighted a fat, jolly face, and two feminine voices greeted momma and Louise. Hesitating on the curb, Helen felt a warm, possessive hand close on her arm.
-
-“Get out, Dick. Climb in back. This little girl’s going in front with me.” The dominating voice made the words like an irresistible force. Not until she was sitting beside him and a docile young man had wedged himself into the crowded space behind, did it occur to her to question it.
-
-“Do you always boss people like that?”
-
-===Chinese===
-在这种热心真诚的时刻，海伦是喜欢她们母女俩的。她一边把衣服穿戴完毕，一边觉得羞愧。她想，她们待她真好，而且她们照着一个人的本相接受他，不偷偷摸摸地挑剔人，不暗暗觉得自己高人一等。她不知道自己对任何事究竟是怎么想的。
-
-她那摇摆不定的心思，被窗下汽车喇叭的一声锐鸣打断了。她们胡乱扑了几下粉、抓起手套，便匆匆下楼，到门口迎候肯尼迪先生；他的魅力又一次像一股实实在在的电流横在两人之间。话堵在她喉咙里，她一声不响地站在寒暄的小小漩涡中央。
-
-车后座里已经有三个模糊的人影；一支雪茄的红光照亮一张肥胖快活的脸，两个女人的声音向妈妈和露易丝打招呼。海伦在路边迟疑着，一只温热的、占有欲十足的手已经握住了她的手臂。
-
-「下去，迪克。爬到后面去。这位小姑娘坐前头，跟我一起。」那发号施令的嗓音让这些话成了一股不可抗拒的力量。直到她在他身旁坐下、一个乖顺的青年挤进后面拥挤的车厢，她才想起来该对这件事表示异议。
-
-「你总是这样对人发号施令吗？」
-===Original===
-They were racing smoothly down a slope, and his answer came through the rushing of the wind past her ears. “Always.” The gleam of a headlight passed across his face and she saw it keen, alert, intensely alive. “Ask, and you’ll have to argue. Command, and people jump. It’s the man that orders what he wants that gets it. Philosophy taught in ten lessons,” he added in a contemptuous undertone. “Well, little girl, you haven’t been forgetting me, have you?”
-
-She disregarded the change of tone. His idea had struck her as extraordinarily true. It had never occurred to her. She turned it over in her mind.
-
-“A girl ought to be able to work it, too,” she said.
-
-He laughed.
-
-“Maybe. She finds it easier to work a man.”
-
-===Chinese===
-汽车正顺着一段坡道平稳地飞驰而下，他的回答穿过耳边呼啸的风声传来。「一向如此。」一道车灯的光掠过他的脸，她看见那张脸敏锐、机警、生气勃勃。「请求，你就得费口舌争辩。命令，人们就照办。发号施令说出自己要什么的人，才能得到它。十堂课就能教会的人生哲学。」他用轻蔑的低声补了一句。「哎，小姑娘，你没把我忘了吧？」
-
-她没有理会他语气的转变。他这个想法让她觉得异常真切。她从来没有这么想过。她在心里翻来覆去地掂量着它。
-
-「一个女孩子也该能使这一套行得通。」她说。
-
-他笑了。
-
-「也许吧。不过她会发现，摆布一个男人更容易。」
-
-===Original===
-“I’m too polite to agree that all of you are soft things.”
-
-“You’re too clever to find any of us hard to handle.”
-
-“Yes? Isn’t it too bad putty is so uninteresting?”
-
-She was astounded at her own words. They came from her lips with no volition of her own, leaping automatically in response to his. She felt only the stimulation of his interest, of his electrical presence beside her, of their swift rush through the darkness pierced by flashing lights.
-
-“You don’t, of course, compare me to putty?”
-
-“Well, of course, it does set and stay put, in the end. You can depend on it.”
-
-===Chinese===
-「我太讲礼貌了，才不好附和说你们男人个个都是软东西。」
-
-「你也太聪明了，不会觉得我们当中有谁难对付。」
-
-「是吗？油灰那么乏味，多可惜呀？」
-
-她被自己的话吓了一跳。这些话未经她自己的意志便出了口，应着他的话自动地蹦出来。她只感到一种刺激——来自他的兴味，来自他在身旁那仿佛带着电的存在，来自他们在黑暗中的疾驰，一道道闪光刺破那黑暗。
-
-「你该不会是把我比作油灰吧？」
-
-「这个嘛，油灰到最后当然会变硬定住，一动不动。这一点你尽可以放心。」
-
-===Original===
-“You can count on me, all right. I’m crazy about you.”
-
-“Crazy people are unaccountable.”
-
-Her heart was racing. The speed of the car, the rush of the air, were in her veins. She had never dreamed that she could talk like this. This man aroused in her qualities she had never known she possessed, and their discovery intoxicated her.
-
-He was silent a moment, turning the car into a quieter street. There was laughter behind them, one of the others called: “We should worry about the cops! Go to it, Bert!” He did not reply, and the leap of the car swept their chatter backward again.
-
-“Going too fast for you?” She read a double meaning and a challenge in the words.
-
-===Chinese===
-「你尽管信我好了。我为你都快疯了。」
-
-「疯子是靠不住的。」
-
-她的心狂跳着。汽车的速度、空气的奔流，都灌进了她的血管。她做梦也想不到自己能这样说话。这个男人唤起了她身上连她自己都不知道的品质，而这种发现使她陶醉。
-
-他沉默了片刻，把车拐进一条安静些的街。身后传来笑声，另一个声音喊道：「咱们才不怕警察呢！开你的，伯特！」他没有答话，汽车一跃，又把他们的说笑抛到了身后。
-
-「对你来说太快了吗？」她从这句话里读出了双重含义和一记挑战。
-
-===Original===
-“I’ve never gone too fast!” she answered. “I love to ride like this. Where are we going?”
-
-“Anywhere you want to go, as long as it’s with me.”
-
-“Then let’s just keep going and never get there. Do you know what I thought you meant the other night when you said we’d go to the beach?”
-
-“No, what?” He was interested.
-
-She told him. This was safer ground, and she enlarged her mental picture of the still, moonlit beach, the white breakers foaming along the shore, the salt wind, and the darkness, and the car plunging down a long white boulevard.
-
-“Do you mean to tell me you’d never been to the beach resorts before?”
-
-===Chinese===
-「我从来没有觉得太快过！」她答道。「我就爱这样兜风。我们要去哪儿？」
-
-「你想去哪儿就去哪儿，只要跟我在一起。」
-
-「那我们就一直这么开下去，永远别到站。你知道那天晚上你说我们去海滩的时候，我以为你是什么意思吗？」
-
-「不知道，什么意思？」他来了兴致。
-
-她告诉了他。这是块更安全的立足之地，于是她在心里把那幅图画铺展得更大：寂静的、洒满月光的海滩，白色的浪花沿着岸边翻涌起沫，咸涩的风，还有黑暗，以及汽车沿着一条长长的白色林荫大道疾冲而下。
-
-「你是说，你从前从来没有去过海滨游乐场？」
-
-===Original===
-“Isn’t it funny?” she laughed.
-
-“You’re a damn game little kid.”
-
-She found that the words pleased her more than anything he had yet said.
-
-They sped on in silence. Helen found occupation enough in the sheer delight of going so swiftly through a blur of light and darkness toward an unknown end. She did not resist the fascination of the man beside her; there was exhilaration in his being there, security in his necessary attention to handling the big machine. They passed the park gates, and the car leaped like a live thing at the touch of a whip, plunging faster down the smooth road between dark masses of shrubbery. A clean, moist odor of the forest mixed with a salt tang in the air, and the headlights were like funnels of light cutting into the solid night a space for them to pass.
-
-“Isn’t it wonderful!” Helen sighed, and despised the inadequacy of the word.
-
-“I like the bright lights better myself.” After a pause, he added, “Country bred, aren’t you?” His inflection was not a question.
-
-===Chinese===
-「很好笑吧？」她笑了。
-
-「你这家伙真是有股子胆气，真见鬼。」
-
-她发现这句话比他迄今为止说过的任何话都更让她高兴。
-
-他们默默疾驰着。海伦光是品味那种纯粹的快乐就够忙的了——这样飞快地穿过一片明暗模糊的光影，奔向一个未知的终点。她不再抗拒身旁这个男人的魅力；他在那里，本身就是一种兴奋，他必须全神贯注驾驶这辆大车，又给人一种安全。他们驶过公园的大门，汽车像一头活物，被鞭子一触便纵身而起，更快地扑下两旁黑压压灌木丛夹峙的平滑道路。森林里洁净而湿润的气息混着空气中一缕咸味，车灯像漏斗般的光柱，在结结实实的黑夜里剖开一段供他们通行的空间。
-
-「这不是妙极了吗！」海伦叹道，随即又嫌这个词太不敷用了。
-
-「我自己更喜欢亮堂的灯光。」顿了一顿，他又补上一句，「乡下长大的，对吧？」他的语调并不是在发问。
-===Original===
-She replied in the same tone.
-
-“College man, I suppose.”
-
-“How did you dope that?”
-
-“ ‘Inhibitions,’ ” she answered.
-
-“What? O‑o‑oh! So you haven’t been forgetting me?”
-
-“I didn’t forget the word,” she said. “I looked it up.”
-
-===Chinese===
-她用同样的语调回答。
-
-「念过大学的吧，我猜。」
-
-「你怎么推出来的？」
-
-「『抑制』。」她答道。
-
-「什么？哦——哦——哦！这么说你没把我忘了？」
-
-「我没忘的是那个词。」她说。「我查过字典了。」
-
-===Original===
-“Well, make up your mind to get rid of ’em?”
-
-“I’d get rid of anything I didn’t want.”
-
-“Going to get rid of me?”
-
-“No,” she said coolly. “I’ll just let you go.”
-
-It struck her that she was utterly mad. She had never dreamed of talking like that to anyone. What was she doing and why?
-
-“Don’t you believe it one minute!” His voice had the dominating ring again, and suddenly she felt that she had started a force she was powerless to control. The situation was out of her hands, running away with her. Her only safety was silence, and she shrank into it.
-
-===Chinese===
-「那么，你打定主意要把它们甩掉了吗？」
-
-「凡是我不想要的东西，我都会甩掉。」
-
-「打算把我甩掉吗？」
-
-「不。」她冷冷地说。「我只是放你走。」
-
-她猛然意识到自己完全疯了。她做梦也没想过对谁这样讲话。她在干什么？又是为什么？
-
-「你才不会呢，一分钟也别想！」他的嗓音里又带上了那种发号施令的音响，她忽然觉得自己已经点燃了一股她无力控制的力量。局面脱出了她的掌握，带着她一路狂奔。她唯一的安全是沉默，她缩进了沉默里。
-
-===Original===
-When the car stopped she jumped out of it quickly and attached herself to momma. In the hot, smoky room they found a table at the edge of the dancing floor, and she slipped into the chair farthest from him, ordering lemonade. Exhilaration left her; again she could think of nothing that seemed worth saying, and she felt his amused eyes upon her while she sat looking at the red crepe-paper decorations overhead and the maze of dancing couples. It was some time before the rhythm of the music began to beat in her blood and the scene lost its tawdriness and became gay.
-
-“Everybody’s doing it now!” Louise hummed, looking at him under her long lashes. The others were dancing, and the three sat alone at the table. “Everybody’s doing it, doing it, doing it. Everybody’s doing it, but you﻿—and me.”
-
-“Go and grab off somebody else,” he answered good-humoredly. “I’m dancing with Helen﻿—when she gets over being afraid of me.” He lighted a cigarette casually.
-
-“Oh, really? I’d love to dance. Only I don’t do it very well.”
-
-His arms were around her and they were dancing before she perceived how neatly she had risen to the bait. She stumbled and lost a step in her fury.
-
-===Chinese===
-车一停她就赶紧跳下车，紧贴到妈妈身边。在那间烟熏火燎、闷热的屋子里，他们在舞池边找到一张桌子，她溜进离他最远的那把椅子里，点了柠檬水。兴奋离她而去；她又想不出一句似乎值得说的话，只觉得他那双含着戏谑的眼睛落在她身上，而她坐着，望头顶上红色的皱纸装饰和那一团舞伴的迷宫。过了一阵子，音乐的节拍才开始在她血液里擂动，这场景才褪去俗艳，变得欢快起来。
-
-「如今人人都在这么干！」露易丝垂着长长的睫毛看他，哼唱着。别人都下场跳舞去了，三个人单独坐在桌旁。「人人都在这么干，这么干，这么干。人人都在这么干——除了你——和我。」
-
-「去抓个别人吧。」他好脾气地答道。「我要跟海伦跳——等她不再怕我的时候。」他随手点起一支香烟。
-
-「哦，是吗？我很愿意跳。只是我跳得不太好。」
-
-还没等她明白过来自己是多么利落地上了钩，他的手臂已经搂住她，两人已经跳起来了。她在盛怒之下绊了一下，踩错了一步。
-
-===Original===
-“No? Not afraid of me?” he laughed. “Well, don’t be. What’s the use?”
-
-“It isn’t that,” she said. “Only I don’t know how to play your game. And I don’t want to play it. And I’m not going to. You’re too clever.”
-
-“Don’t be afraid,” he said, and his arm tightened. They missed step again, and she lost the swing of the music. “Let yourself go, relax,” he ordered. “Let the music﻿—that’s better.”
-
-They circled the floor again, but her feet were heavy, and the knowledge that she was dancing badly added to her effort. Phrases half formed themselves in her mind and escaped. She wanted to be able to carry off the situation well, to make her meaning clear in some graceful, indirect way, but she could not.
-
-“It’s this way,” she said. “I’m not your kind. Maybe I talked that way for a while, but I’m not really. I﻿—well﻿—I’m not. I wish you’d leave me alone. I really do.”
-
-===Chinese===
-「不是？不怕我？」他笑了。「那就别怕吧。怕有什么用？」
-
-「不是那个。」她说。「只是我不会玩你那一套。我也不想玩。我更不会去玩。你太聪明了。」
-
-「别怕。」他说，手臂收紧了。他们又踩错了拍子，她也丢了音乐的律动。「放开自己，放松。」他命令道。「跟着音乐——这就好些了。」
-
-他们又绕着舞池转，可她的脚步沉重，知道自己跳得糟，越发力不从心。一个个句子在她心里刚具雏形就溜走了。她想把这一局漂亮地应付过去，用某种优雅而婉转的方式把自己的意思说明白，可她做不到。
-
-「是这么回事。」她说。「我不是你那一类人。也许有一阵子我说话像那一类人，可我其实不是。我——这个——我不是。我希望你别再来纠缠我。真的。」
-
-===Original===
-The music ended with a crash, and two thumps of many feet echoed the last two notes. He still held her close, and she felt that inexplicable charm like the attraction of a magnet for steel.
-
-“You really do?” His tone thrilled her with an intoxicating warmth. The smile in his eyes was both caressing and confident. Consciously she kept back the answering smile it commanded, looking at him gravely.
-
-“I really do.”
-
-“All right.” His quick acquiescence was exactly what she had wanted, and it made her unhappy. They walked back to the table, and for hours she was very gay, watching him dance with momma and Louise. She crowded into the tonneau during their quick, restless dashes from one dancing place to the next. She laughed a great deal, and when they met Duddy and Bob somewhere a little after midnight she danced with each of them. But she felt that having a good time was almost as hard work as earning a living.
-
-It was nearly two weeks before she went out again with momma and Louise, and this time she did not see him at all. Louise was astonished by his failure to telephone.
-
-===Chinese===
-音乐在一声轰响中收束，许多双脚的两下踏地应和着最后两个音符。他仍旧紧紧搂着她，她感到那股说不清的魅力，就像磁石对钢铁的吸引。
-
-「真的吗？」他的语调带着一种令人陶醉的暖意，让她战栗。他眼中的笑意既是爱抚又是笃定。她有意压住那笑意所召唤的回答的微笑，庄重地望着他。
-
-「真的。」
-
-「好吧。」他这么痛快地应允，恰恰正是她想要的，而这反而让她不快乐。他们走回桌旁，一连几个钟头她都兴高采烈，看他同妈妈和露易丝跳舞。在他们从一家舞场到另一家舞场疾速而不安的辗转之间，她挤在汽车后座里。她笑了很多回，午夜刚过、他们在什么地方碰到达迪和鲍勃时，她又同他们每人跳了舞。可是她觉得，寻欢作乐简直跟谋生一样辛苦。
-
-过了将近两个星期，她才又跟妈妈和露易丝出去，这一次压根儿没见到他。露易丝对他竟不来电话大为惊讶。
-===Original===
-“What in the world did you do with that Kennedy man?” she wanted to know. “You must have been an awful boob. Why, he was simply dippy about you. Believe me, I’d have strung him along if I’d had your chance. And a machine like a palace car, too!” she mourned.
-
-“Oh, well, baby, Helen doesn’t know much about handling men,” momma comforted her. “She did the best she could. You never can tell about ’em, anyway. And maybe he’s out of town.”
-
-But this was not true, for Louise had seen him only that afternoon with a stunning girl in a million dollars’ worth of sables.
-
-Helen was swept by crosscurrents of feeling. She told herself that she did not care what he did. She repeated this until she saw that the repetition proved its untruth. Then she let her imagination follow him. But it could do this only blindly. She could picture his home only by combining the magnificence of the St. Francis with scraps from novels she had read, and while she could see him running up imposing steps, passing through a great door and handing his coat to a dignified man servant, either a butler or a footman, she could not follow him further. She could see him with a beautiful girl at a table in a private room of a café; there were no longer any veils between her and that side of a man’s life, and she no longer shrank from facing the world as it exists. But she knew that this was only one of his many interests and occupations. She would have liked to know the others.
-
-===Chinese===
-「你到底对那个肯尼迪做了些什么？」她非要问个明白。「你准是傻透了。嗐，他简直为你神魂颠倒。真的，要是我有你那个机会，我准会吊着他胃口不放。还有那么一辆宫殿似的汽车！」她痛惜道。
-
-「哦，好了，宝贝，海伦不太懂得怎么摆布男人。」妈妈安慰她。「她已经尽了力。再说这种事谁说得准呢。没准儿他出城去了。」
-
-可这并不是实情，因为露易丝就在那天下午看见过他，身边带着一个美貌惊人的姑娘，裹着一身价值上百万美元的貂皮。
-
-海伦被一股股交叉的感情激流席卷着。她对自己说，他做什么她都不在乎。她把这句话重复了一遍又一遍，直到她看出这重复恰恰证明了它的虚假。于是她任凭自己的想象去追随他。可这想象只能盲目地追。她只能把圣弗朗西斯酒店的气派同她读过的小说里的零星片段拼在一起，来构想他的家；她能看见他跑上一段气派的台阶、穿过一扇大门、把大衣递给一位神色庄重的男仆——男管家也好，男侍也好——再往里就跟不进去了。她能看见他同一位美丽的姑娘坐在一家咖啡馆雅座的桌旁；她与男人生活中那一面之间，再没有遮掩的纱幕，她也不再畏缩着不敢正视这世界本来的样子。但她知道，这不过是他诸多兴味和营生中的一样。她倒很想知道其余那些。
-
-===Original===
-She turned to thoughts of Paul as one comes from a dark room into clear light. At times she felt an affection for him that made her present life seem like a feverish dream. She imagined herself living in a pretty little house with him. There would be white curtains at the windows and roses over the porch. When the housework was all beautifully done she would sit on the porch, embroidering a centerpiece or a dainty waist. The gate would click, and he would come up the walk, his feet making a crunching sound on the gravel. She would run to meet him. It had been so long since she had seen him that his face was vague. When with an effort she brought from her memory the straight-looking blue eyes, the full, firm lips, the cleft in his chin, she saw how boyish he looked. He was a dear boy.
-
-The days went by, each like the day before. The rains had begun. Every morning, in a ceaseless drizzle from gray skies, she rushed down a sidewalk filmed with running water and crowded into a streetcar jammed with irritated people and dripping umbrellas. When she reached the office her feet were wet and cold and the hems of her skirts flapped damply at her ankles.
-
-She had a series of colds, and her head ached while she copied endless quotations from relentlessly clicking sounders. At night she rode wearily home, clinging to a strap, and crawled into bed. Her muscles ached and her throat was sore. Momma, even in the scurry of dressing for the evening, stopped to bring her a glass of hot whiskey-and-water, and she drank it gratefully. When at last she was alone she read awhile before going to sleep. One forgot the dreariness of living, swept away into an artificial world of adventure and romance.
-
-Christmas came, and she recklessly spent all her money for gifts to send home; socks and ties and a shaving cup for her father, a length of black silk and a ten-dollar gold piece for her mother, hair ribbons and a Carmen bracelet for Mabel, a knife and a pocketbook with a two-dollar bill in it for Tommy. They made a large, exciting bundle, and when she stood in line at the post-office she pictured happily the delight there would be when it was opened. She hated work with a hatred that increased daily, but there was a deep satisfaction in feeling that she could do such things as this with money she herself had earned.
-
-===Chinese===
-她转向对保罗的思念，就像一个人从黑暗的房间走进明亮的天光里。有时她对他怀着一腔柔情，使她眼下的生活恍如一场发着烧的梦。她想象自己同他住在一所漂亮的小房子里。窗上挂着白色窗帘，门廊上爬满玫瑰。家务都漂漂亮亮做完之后，她就坐在门廊上，绣一幅桌面装饰巾，或一件精致的衫子。院门咔哒一响，他便沿着小径走来，鞋跟踩在砾石上发出咯吱声。她会跑上前去迎他。她太久没有见过他，他的脸已经模糊了。当她费力地从记忆里唤出那双坦率的蓝眼睛、那两片丰满而坚定的嘴唇、下巴上那道凹痕时，她才看出他有多么孩子气。他是个可爱的男孩。
-
-日子一天天过去，每一天都同前一天一样。雨季开始了。每天清晨，灰色的天空下飘着连绵的细雨，她奔过覆着一层流水的人行道，挤进塞满烦躁的人群和滴水的雨伞的电车。到了办公室，她的双脚又湿又冷，裙摆湿漉漉地拍打着脚踝。
-
-她一场感冒接着一场感冒，在无休止嗒嗒作响的音响器前抄录着没完没了的行情，头阵阵作痛。夜里她抓着吊带，疲惫地乘车回家，爬上床去。她浑身肌肉酸痛，喉咙也疼。妈妈哪怕在赶着梳妆外出的忙乱中，也会停下来给她端一杯热的威士忌加水，她感激地喝了。终于只剩她一个人时，她看一会儿书再睡。人会把生活的枯燥乏味忘掉，被卷进一个由冒险和浪漫堆成的虚幻世界。
-
-圣诞节到了，她豁出去把所有的钱都花在了寄回家的礼物上：给父亲的袜子和领带、一只刮胡杯；给母亲的一段黑绸子和一枚十美元金币；给梅布尔的发带和一只卡门手镯；给汤米的小刀和一个装着一张两美元纸币的皮夹。这些礼物捆成鼓鼓囊囊、令人兴奋的一大包，她排在邮局的队伍里时，快活地想象着包裹打开时家里的欢喜。她对工作的憎恨与日俱增，可一想到自己能用亲手挣来的钱办成这样的事，心底又有一种深深的满足。
-
-===Original===
-The brokers at the Merchants’ Exchange gave her twenty dollars at Christmas, and with this she bought a gilt vanity-case for Louise, gloves for momma, and Paul’s present. She thought a long time about that and at last chose a monogrammed stickpin, with an old English *P* deeply cut in the gold.
-
-He sent her a celluloid box lined with puffed pink sateen, holding a comb and brush set. It made a poor showing among the flood of presents that poured in for momma and Louise, but she would have been ashamed of being ashamed of it. However, she let them think it came from her mother. She had not told them about Paul, feeling a dim necessity of shielding that part of her life from Louise’s comments.
-
-There were parties every night Christmas week, but she did not go to any of them. She was in the throes of grippe and though the work at the office was light it took all her sick energy. Even on New Year’s night she stayed at home, resisting all the urgings of Louise and momma, who told her she was missing the time of her life. She went resolutely to bed, to lie in the darkness and realize that it was New Year’s night, that her life was going by and she was getting nothing she wanted. “It’s the man that orders what he wants that gets it.” Gilbert Kennedy’s voice came back to her.
-
-Rain was beating on the windowpanes, and through the sound of it she heard the distant uproar of many voices and a constant staccato of fireworks crackling through the dripping night in triumphant expression of the inextinguishable gaiety of the city. She thought of Paul. So much had happened since she saw him, so much had come between them. He had been living and growing older, too. It was impossible to see what his real life had been through his matter-of-fact letters, chronicle of where he had been, how much money he was saving, on which Sundays the minister had had dinner at his house. Only occasional phrases were clear in her memory. “When we are married﻿—” She could still thrill over that. And he always signed his letters, “lovingly, Paul.” And once, speaking of a Sunday-school picnic, he had written, “I wish you had been there. There was no girl that could touch you.”
-
-There was comfort and warmth in the thought that he loved her. When she saw him again everything would be all right. She went to sleep resolving that she would work hard, save her money, go home for a visit in March or April, and ask him to come. The hills would be green, the orchards would be iridescent with the colors of spring, and she would wear a thin white dress﻿—
-
-In February her mother wrote and asked for more money.
-
-===Chinese===
-商人交易所的经纪人们圣诞节给了她二十美元，她拿这笔钱给露易丝买了一只镀金化妆盒，给妈妈买了手套，又置办了给保罗的礼物。为这件礼物她想了很久，最后选中一枚带花押的领带别针，金子上深深刻着一个古体英文的 *P* 字。
-
-他寄给她一只赛璐珞盒子，衬着鼓起的粉色棉缎，里面装着一副梳子刷子。在涌到妈妈和露易丝名下的那一大堆礼物中间，它显得很寒酸，可她若为它感到羞愧，她又会为这份羞愧而羞愧。不过，她还是让她们以为那是她母亲寄来的。她一直没有跟她们提起保罗，隐约觉得有必要把生活中这一角护起来，不让露易丝的评头论足碰着。
-
-圣诞节那一周夜夜有聚会，可她一场也没去。她正被流感折磨着，虽然办公室的活计清闲，也耗尽了她病中的全部力气。连除夕夜她都待在家里，任凭露易丝和妈妈怎么怂恿也不去，她们说她错过了一生里最好的时光。她断然上了床，躺在黑暗里，意识到这是除夕夜，意识到自己的生命正在一日日过去，而她想要的东西一样也没有得到。「发号施令说出自己要什么的人，才能得到它。」吉尔伯特·肯尼迪的声音又回到她耳边。
-
-雨点敲打着窗玻璃，透过雨声，她听见远处许多人声的喧腾，还有一阵接一阵断续的爆竹，在湿漉漉的夜里噼啪炸响，得意洋洋地宣示着这座城市扑不灭的欢乐。她想起保罗。自她见他一面以来，发生了多少事啊，又有多少东西横亘在他们中间。他也一直在生活着，也在见老。他那一封封一本正经的信——记的都是他到过哪些地方、攒了多少钱、哪几个星期天牧师来他家吃了饭——叫人看不出他真实的生活是什么样子。只有偶尔的几个字句还清晰地留在她记忆里。「等我们结了婚——」她想起这句仍会心头一热。他给信落款总是「爱你的保罗」。还有一回，写到主日学校野餐的事，他写道：「真希望你也来了。没有哪个姑娘比得上你。」
-
-想到他爱她，心里便有了慰藉和暖意。等再见到他，一切都会好起来的。她入睡前打定主意：要努力工作，攒下钱，三四月间回家一趟，请他也来。那时山冈该绿了，果园里该闪着春天斑斓的色彩了，而她要穿一件薄薄的白裙子——
-
-二月里，她母亲来信要钱。
-
-===Original===
-> Old Nell died last week. Tommy found her dead in the pasture when he went to get the cows. We will have to have a new horse for the spring plowing, and your father has found a good six-year-old, blind in one eye, that we can get cheap. We will have to have sixty dollars, and if you can spare it, it will come in very handy. We would pay you back later. I would not ask you for it only you are making a good salary, and I would rather get it from you than from the bank. It would be only a loan, for I would not ask you to give it to us. If you can let us have it, please let me know right away.
-
-She had saved thirty dollars and had just drawn her half-month’s pay. Momma would gladly wait for her share of the month’s expenses. As soon as she was through work she went to the post-office and got a money-order for sixty dollars. She felt a fierce pride in being able to do it, and she was glad to know that she was helping at home, but there was rage in her heart.
-
-It seemed to her that fate was against her, that she would go on working forever, and never get anything she wanted. She saw weeks and months and years of work stretching ahead of her like the interminable series of ties in a railroad track, vanishing in as barren a perspective.
-
-For nearly three years her whole life had been work. Those few evenings at the cafés had been her only gaiety. She had copied innumerable market quotations, sent uncounted messages, been a mere machine, and for what? She did not want to work, she wanted to live.
-
-===Chinese===
-> 老内尔上星期死了。汤米去牵奶牛的时候，发现她死在牧场上。春耕得添一匹新马，你父亲相中了一匹不错的六岁口，瞎了一只眼，价钱便宜。我们得有六十美元，你要是匀得出，可就帮了大忙了。以后我们会还你的。要不是你如今挣着不错的薪水，我是不会跟你开口的，而且我宁愿问你要，也不愿去找银行。这只是借，我不会要你白白给我们的。你要是能拿出这笔钱，请立刻告诉我。
-
-她已经攒下三十美元，又刚领了半个月的薪水。这个月的那份开销，妈妈会乐意等她。一下班她就去了邮局，开了一张六十美元的汇票。能为家里办成这件事，她心里涌起一股炽烈的自豪，她也高兴自己能帮上家里，可她心头同时燃着一团怒火。
-
-在她看来，命运在跟她作对，她将无穷无尽地工作下去，永远得不到她想要的任何东西。她看见一周周、一月月、一年年的劳作在她面前铺展开去，像铁轨下那一根根没有尽头的枕木，消失在同样荒芜的远景里。
-
-将近三年来，她的全部生活就是工作。在咖啡馆里的那几个夜晚，是她仅有的一点欢乐。她抄过数不清的行情，发过数不清的电文，做着一架纯粹的机器——图的是什么？她不想工作，她想生活。
-===Original===
-That night she went to the beach with the crowd. Bob was there and Duddy and a score of others she had met in cafés. There again was the stir of shifting colors under brilliant lights, the eddy and swirl of dancers, sparkling eyes, white hands, a glimmer of rings, perfume, laughter, and through it all the music, throbbing, swaying, blending all sensations into one quickening rhythm, one exhilarating vibration of nerves and spirit. Helen felt weariness slip from her shoulders; she felt that she was soaring like a lark; she could have burst into song.
-
-She danced. She danced eagerly, joyously, carried by the music as by the crest of a wave. Repartee slipped from her lips as readily as from Louise’s; she found that it did not matter what one said, only that one said it quickly; her sallies were met by applauding laughter. In the automobile, dashing from place to place, she took off her hat and, facing the rushing wind, sang aloud for pure joy.
-
-They encountered Gilbert Kennedy just after midnight. She turned a flushed, radiant face to him when he came over to their table. She felt sure of herself, ready for anything. He leaned past her to shake hands with momma, who greeted him in chorus with Louise.
-
-“Back in our midst once more!” he said to Helen over his shoulder. He brought up a chair beside hers, and she saw in his first glance that he was tired and moody. She felt the lessening of his magnetic vitality; it seemed to have drained away through some inner lesion. He ordered straight Scotch and snapped his fingers impatiently until the waiter brought it.
-
-“Who you with, Bert? Didn’t see your car outside,” said Duddy.
-
-“Oh, I was with some crowd. Don’t know where they are. Haven’t got the car,” he answered.
-
-===Chinese===
-那天夜里她跟一伙人去了海滩。鲍勃在那儿，达迪也在，还有二十来个她在咖啡馆里结识的别的人。那里又是那一片辉光灯下流转的色彩，舞者们的回旋与卷涌，亮晶晶的眼睛，白皙的手，戒指的微光，香水，笑声，而贯穿这一切的是音乐，悸动着，摇曳着，把所有感觉融成一股越燃越旺的节拍，一种令神经与精神同时振奋的震颤。海伦觉得疲惫从肩头滑落了；她觉得自己像一只云雀直冲上天；她简直要放声歌唱。
-
-她跳了舞。她跳得热切而欢畅，被音乐托着，如同被浪峰托着。妙语从她唇边溜出来，同从露易丝唇边溜出来一样利索；她发现说什么无关紧要，要紧的是说得快；她的一句句俏皮话换来阵阵喝彩的笑声。在从一处疾驰向另一处的汽车上，她摘下帽子，迎着扑面的疾风，纯出于快乐放声唱起歌来。
-
-刚过午夜，他们碰见了吉尔伯特·肯尼迪。他朝他们那桌走过来时，她转向他的是一张绯红、焕发的脸。她对自己有了把握，对什么都敢应付。他从她身侧俯身过去同妈妈握手，妈妈和露易丝齐声向他问好。
-
-「又回到我们中间来了！」他侧过头对海伦说。他拖过一把椅子在她身旁坐下，她从他的第一瞥里就看出他又疲惫又阴郁。她感到他那磁石般的生命力正在衰减，仿佛正从某处内里的创口流失殆尽。他要了一杯纯苏格兰威士忌，不耐烦地打着响指，直到侍者把它端来。
-
-「你跟谁一起呢，伯特？没瞧见你的车停在外面。」达迪说。
-
-「哦，跟一伙人。不知道他们上哪儿去了。车没开出来。」他答道。
-
-===Original===
-“Stick around with us then.” “I bet you’ve been hitting the high spots, and smashed it!” Bob and Duddy said simultaneously. But the orchestra was beginning another tune, and only Helen noticed that in the general pushing back of chairs he did not reply.
-
-She shook her head at the question in his eyes, and he asked no one else to dance. Of course, after that, she had to refuse the others, too, and they were left sitting at the bare table ringed with the imprints of wet glasses. An unaccountable depression was settling on her; she felt sorry and full of pity, she did not know why, and an impulse to put her hand on his smooth, fair hair surprised and horrified her.
-
-“Rotten life, isn’t it?” he said. It was a tone so new in him that she did not know how to reply.
-
-“I’m sorry,” she answered.
-
-“Sorry? Good Lord, what for?”
-
-“I don’t know. I just am. I’m sorry for﻿—whatever it is that’s happened.” She saw that she had made a mistake, and the remnant of her exhilaration fluttered out like a spent candle. She sat looking at the dancers in silence, and they appeared to her peculiar and curious, going round and round with terrific energy, getting nowhere. The music had become an external thing, too, and she observed the perspiring musicians working wearily, with glances at the clock.
-
-===Chinese===
-「那就跟我们一起待着吧。」「我打赌你准是玩了个痛快，把车都撞坏了吧！」鲍勃和达迪同时说。可乐队已经奏起了另一支曲子，在众人纷纷推开椅子起身的一片忙乱中，只有海伦注意到他没有作答。
-
-对他眼里探询的目光，她摇了摇头，他便也没有再请别人跳。当然，打那以后，别人来请她也都只得回绝，他们俩便被留在那张光秃秃的桌子旁，桌上一圈湿酒杯的印子。一阵说不出的消沉落到她心头；她觉得难过，满心怜惜，却不知为什么；一股想把手放到他那头柔滑金发上的冲动，让她又惊又怕。
-
-「这日子真烂，不是吗？」他说。这语调在他身上太陌生了，她竟不知怎么回答。
-
-「我很难过。」她答道。
-
-「难过？老天爷，为什么？」
-
-「我不知道。我就是难过。我为——不管出了什么事——难过。」她看出自己说错了话，残存的那点兴奋像一支燃尽的蜡烛，摇曳着熄灭了。她坐着默默看那些跳舞的人，他们显得古怪又蹊跷，怀着惊人的劲头一圈圈转个不停，哪儿也到不了。音乐也变成了一种身外之物，她看见那些汗涔涔的乐手疲惫地演奏着，不时望一眼时钟。
-
-===Original===
-“Funny,” she said at length.
-
-“What?”
-
-“All these people﻿—and me, too﻿—doing this kind of thing. We don’t get anything out of it. What do we do it for?”
-
-“Oh, safety-valve. Watts discovered the steam-engine on the principle.” His voice was very tired.
-
-The more she considered the idea, the more her admiration for him grew. She was not in the least afraid of him now; she was eager to talk to him. Her hand went out detainingly when he rose, but he disregarded it. “So long,” he said carelessly, and she saw that, absorbed in some preoccupation, he hardly knew that she was there. She let him go and sat turning an empty glass between her fingers, lost in speculations concerning him. Though she spent many of her evenings at the beach during several weeks, she did not see him again, and she heard one night that he had gone broke and left town.
-
-She could not believe that disaster had conquered him. That last meeting and his disappearance had increased the charm he had for her. Her mind recurred to him, drawn by an irresistible fascination. She had only to brood on the memory of him for a moment and a thrill ran through her body. It could not be that she loved him. Why, she did not even know him.
-
-===Chinese===
-「真好笑。」她终于开口。
-
-「什么？」
-
-「所有这些人——连我也在内——都在干这种事。我们从中什么也得不到。我们图的是什么呢？」
-
-「哦，安全阀呗。瓦特就是根据这个原理发明蒸汽机的。」他的声音疲惫极了。
-
-这个想法她越琢磨，对他的倾慕就越深。此刻她一点也不怕他了；她渴望同他说话。他起身时她伸出手想留住他，他却没有理会。「再见。」他心不在焉地说，她看得出，他整个儿陷在某种心事里，几乎不知道她在那儿。她任他走了，自己坐着，手指间转动一只空杯子，满心都是对他的种种猜想。那之后的几个星期里，她有许多个晚上都消磨在海滩上，却再没有见到他，直到某天夜里，她听说他破了产，离开了这座城市。
-
-她无法相信灾祸竟把他压垮了。最后那一次见面和他的失踪，反而加深了他对她的魅力。她的心思一次次回到他身上，被一种不可抗拒的痴迷牵引着。她只要默默想他片刻，一阵战栗便会传遍全身。她不可能是在爱他。嗐，她甚至连他的底细都不了解呢。
-
-## Prologue / 序曲
-
-===Original===
-
-The tale of California’s early days is an epic, an immortal song of daring, of hope, of the urge of youth to unknown trails, of struggle, and of heartbreak. Across the great American plains the adventurers came, scrawling the story of their passing in lines of blood; they came around the Horn in windjammers, beating their way northward in the strange Pacific; they forced their way into the wilderness, awakening California’s hills from centuries-long sleep, and they pitched their tents and built their cabins by thousands in Cherokee Valley.
-
-Those were the great days of Cherokee, days of feverish activity, of hard, fierce living, of marvelous event. The tales came down to Masonville, where the stage stopped to change horses, and drivers, express-messengers, and prospectors gathered in Mason’s bar. The Chinese laundryman had found beside his cabin a nugget worth sixteen hundred dollars; the stage to Honey Creek had been held up just north of Cherokee Hill; Jim Thane had struck it rich on North Branch.
-
-Mason, prospering, ordered a billiard-table sent up from San Francisco, built a dance-hall. Richardson came in with his family and put up a general store. Cherokee was booming; Cherokee miners came down with their sacks of gold-dust, and Masonville thrived.
-
-But the great days passed. The time came when placer mining no longer paid in Cherokee, and the camp moved on across the mountains. Cherokee Valley was left behind, a desolate little hollow among the hills, denuded of its trees, disfigured here and there by the scars of shallow tunnels where hope still fought against defeat. A handful of dogged miners remained, and a few Portuguese families living in little cabins, harvesting a bare subsistence from the unwilling soil.
-
-A few discouraged men came down to Masonville and took up homestead claims, clearing the chaparral from their rolling acres, sowing grain or setting out fruit-trees. They had wives and children; in time they built a schoolhouse. Later the railroad came through, and there was a station and a small bank.
-
-But the stirring times of enterprise and daring were gone forever. The epic had ended in bad verse. Masonville slipped quietly to sleep, like an old man sitting in the sun with his memories. And youth, taking up its old immortal song of courage and of hope, went on to farther unknown trails and different adventure.
-
-===Chinese===
-
-加利福尼亚早年的故事是一部史诗，是一支不朽的歌，唱的是胆气，是希望，是青春奔向未知小径的躁动，是拼搏，也是心碎。冒险家们横越美洲大平原而来，用一行行血迹潦草写下他们途经的故事；他们乘着大帆船绕过合恩角，在陌生的太平洋上抢风转向，一路向北；他们强行闯入荒野，把加利福尼亚的群山从长达几个世纪的沉睡中唤醒，成千上万的人在切罗基谷（Cherokee Valley）搭起帐篷、盖起木屋。
-
-那是切罗基的鼎盛岁月，狂热忙乱、艰苦而凶猛地活着、奇事迭出的岁月。种种传闻传到山下的梅森维尔（Masonville）——驿车在那儿换马，车夫、快递信使和探矿人都聚在梅森（Mason）的酒馆里。华人洗衣匠在自己小屋旁边拾到一块价值一千六百美元的天然金块；开往蜂蜜溪（Honey Creek）的驿车在切罗基山（Cherokee Hill）北边刚遭了劫；吉姆·塞恩（Jim Thane）在北支流（North Branch）发了横财。
-
-梅森发了家，叫人从旧金山运来一张台球桌，又盖起一座舞厅。理查森（Richardson）带着一家老小来到镇上，开了一间杂货铺。切罗基一片兴旺；切罗基的矿工们背着满袋的金砂下来，梅森维尔也随之繁盛起来。
-
-然而鼎盛的日子过去了。到了后来，切罗基的砂金开采再也无利可图，营地便往群山那头迁去了。切罗基谷被抛在身后，成了丘岭间一座荒凉的小洼地，树木被伐得精光，四处是浅矿洞留下的疮疤，在那里面，希望仍在同败局苦苦相搏。少数执拗的矿工留了下来，还有几户葡萄牙人家，住在小小的木屋里，从这片不情愿的泥土上刨出勉强糊口的收成。
-
-几个灰了心的人下到梅森维尔，占下宅地，从起伏的田亩上清走丛莽，播种谷物，栽种果树。他们有妻有儿；过些年，他们盖起了一座校舍。后来铁路通了过来，有了一个车站和一家小银行。
-
-然而，那干事业、逞胆气的沸腾岁月一去不返了。史诗以蹩脚的诗句收了尾。梅森维尔悄悄滑进了睡乡，像一位坐在太阳底下怀想往事的老人。而青春，重新唱起它那支关于勇气与希望的不老歌，继续奔向更远的未知小径，奔向别样的历险。
 
 ## V / 五
 
@@ -2974,6 +2472,508 @@ She was white and faint when she got home, and Momma suggested a bromo-seltzer a
 
 到家时她脸色苍白，人发虚。妈妈劝她服一剂溴塞尔策（bromo-seltzer），又要把胭脂借给她。可肯尼迪先生没有来电话，那天晚上她没有跟他们出去，径自睡了。过了十一天，他才来了电话。
 
+## IX / 九
+
+===Original===
+In the mornings Helen went to work. The first confusion of the Merchants’ Exchange had cleared a little. She began to see a pattern in the fluctuations of the market quotations. January wheat, February wheat, May corn, became a drama to her, and while she snatched the figures from the wire and tossed them to the waiting boy, saw them chalked up on the huge board, and heard the shouts of the brokers, she caught glimpses of the worldwide gamble in lives and fortunes.
+
+But it was only another great spectacle in which she had no part. She was merely a living mechanical attachment to the network of wires. She wanted to tear herself away, to have a life of her own, a life that went forward, instead of swinging like a pendulum between home and the office.
+
+She did not want to work. She had never wanted to work. Working had been only a means of reaching sooner her own life with Paul. The road had run straight before her to that end. But now Paul would not let her follow it; he did not want her to work with him at Ripley; she would have to wait until he made money enough to support her. And she hated work.
+
+Resting her chin on one palm, listening half consciously for her call to interrupt the ceaseless clicking of the sounder, she gazed across the marble counter and the vaulted room; the gesticulating brokers, the scurrying messengers, faded into a background against which she saw again the light and color and movement of the night when she had met Mr. Kennedy. She heard his voice. “What’s the use of living if you don’t hit the high spots?”
+
+===Chinese===
+清晨，海伦去上班。商人交易所最初那片纷乱已经稍稍澄清。她开始在行情报价的起落中看出一种格局。一月小麦、二月小麦、五月玉米，在她眼里成了一出戏剧；她从电线上飞快地抓下数字，抛给等候的听差，看着它们被粉笔写上巨大的行情板，听着经纪人们的叫喊，间或窥见那场以生命和财富为注的全球性赌博。
+
+可这不过是又一场与她无关的盛大景观。她不过是电线网络上一件有生命的机械附件。她想挣脱出去，去过一种属于自己的生活，一种向前走的生活，而不是像钟摆一样在家和办公室之间荡来荡去。
+
+她不想工作。她从来就不想工作。工作不过是让她早些抵达与保罗的共同生活的一种手段。通往那个目标的路，曾笔直地展现在她面前。可如今保罗不许她走这条路；他不要她跟自己在里普利一起工作；她只好等他挣到足够的钱来养活她。而她恨工作。
+
+她用一只手掌托着下巴，半清醒地听着音响器不停的嗒嗒声，等自己的呼叫插进来；她的目光越过大理石柜台和拱顶大厅，那些打着手势的经纪人、奔忙的信差渐渐褪成一片背景，衬着这片背景，她又看见了遇见肯尼迪先生那晚的光影、色彩与人影。她听见他的声音。「活着要是不能尽情享乐，还有什么意思？」
+
+===Original===
+She hurried home at night, expecting she knew not what. But it had not happened. Restlessness took possession of her, and she turned for hours on her pillow, dozing only to hear the clicking of telegraph-sounders, and music, and to find herself dancing on the floor of the Merchants’ Exchange with a strange man who had Mr. Kennedy’s eyes. On the eleventh day she received a letter from Paul, which quieted the turmoil of her thoughts like a dash of cold water. In his even neat handwriting he wrote:
+
+> I suppose the folks you write about are all right. They sound pretty queer to me. I don’t pretend to know anything about San Francisco, though. But I don’t see how you are going to hold down a job and keep up with the way they seem to spend their time, though I will not say anything about dancing. You know I could not do it and stay in the church, but I do not mean to bring that up again in a letter. You were mighty fine and straight and sincere about that, and if you do not feel the call to join I would not urge you. But I do not think I would like your new friends. I would rather a girl was not so pretty, but used less slang when she talks.
+
+The words gained force by echoing a stifled opinion of her own. With no other standard than her own instinct, she had had moments of criticising Louise and momma. But she had quickly hidden the criticism in the depths of her mind, because they were companions and she had not been able to find any others. Now they stood revealed through Paul’s eyes as glaringly cheap and vulgar.
+
+Her longing for a good time, if she must have it with such people, appeared weak and foolish to her. She felt older and steadier when she went home that night. Then, just as she entered the door, the telephone rang and Louise called that Gilbert Kennedy wanted to speak to her.
+
+===Chinese===
+夜里她匆匆赶回家，期待着连自己也不知道是什么的东西。可那件事没有发生。烦躁攫住了她，她在枕上翻来覆去几个钟头，迷迷糊糊地睡着，却只听见电报音响器的嗒嗒声，还有音乐，然后发现自己正在商人交易所的场地上，同一个长着肯尼迪先生那种眼睛的陌生男人跳舞。到了第十一天，她收到保罗的一封信，那封信像一瓢冷水，浇熄了她心头的纷乱。他用那手匀净整齐的字写道：
+
+> 我想你信里写的那些人都还不错。在我听来他们挺古怪。当然，我并不假装了解旧金山。可我不明白，你怎么能既保住饭碗，又跟得上他们那种打发时间的方式；不过跳舞的事我就不说什么了。你知道，我要是那样做，就没法继续待在教会里了，但我不打算在信里再提这件事。在那件事上你的态度非常好，坦率又真诚，如果你没有入教的感动，我也不会催你。只是我想我不会喜欢你那些新朋友。我倒宁愿一个姑娘不那么漂亮，说话时少用些俚语。
+
+这些话之所以有力量，是因为它们应和了她自己心头一缕被压下去的想法。除了自己的本能，她没有别的衡量标准，她也曾有过片刻对露易丝和妈妈的挑剔。但她很快就把这种批评藏进了心底，因为她们是她的同伴，而她找不到别的同伴。如今透过保罗的眼睛，她们赤裸裸地显出一股扎眼的廉价与俗气。
+
+她对寻欢作乐的渴望，如果非得跟这样的人在一起才能实现，在她看来就显得软弱而愚蠢了。那晚回家时，她觉得自己老成些了，也沉稳些了。然而就在她跨进门的那一刻，电话铃响了，露易丝大声说吉尔伯特·肯尼迪要跟她讲话。
+
+===Original===
+It was impossible to analyze his fascination. Uncounted times she had gone over all he had said, all she could conjecture about him, vainly seeking an explanation of it. The mere sound of his voice revived the spell like an incantation, and her halfhearted resistance succumbed to it.
+
+Before the dressing-table, hurrying to make herself beautiful for an evening with him, she leaned closer to the glass and tried to find the answer in the gray eyes looking back at her. But they only grew eager, and her reflection faded, to leave her brooding on the memory of his face, half mocking and half serious, and the tired hunger of his eyes.
+
+“Have a heart, for the lovea Mike!” cried Louise. “Give me a chance. You aren’t using the mirror yourself, even!” She slipped into the chair Helen left and, pushing back her mass of golden hair, gazed searchingly at her face. “Got to get my lashes dyed again; they’re growing out. Say, you certainly did make a hit with Kennedy!”
+
+“Where’s the nail polish?” Helen asked, searching in the hopeless disorder of the bureau drawers. “Oh, here it is. What do you know about him?”
+
+“Well, he’s one of those Los Angeles Kennedys. You know, old man was indicted for something awhile ago. Loads of money.” Louise, dabbing on cold-cream, spoke in jerks. “His brother was the one that ran off with Cissy Leroy, and his wife shot her up. Don’t you remember? It was in all the papers. I used to know Cissy, too. She was an awful good sport, really. Don’t you love that big car of his?”
+
+===Chinese===
+他的魅力是无法分析的。她把他说过的话、她所能揣测的关于他的一切，翻来覆去想过无数次，徒劳地寻求一个解释。单单是他声音一响，那咒语便像念了咒文一般复活了，她那半心半意的抵抗随即缴械。
+
+梳妆台前，她赶着把自己打扮漂亮，好去同他消磨一个晚上；她凑近镜子，想从那双回望着她的灰眼睛里找出答案。可那双眼睛只是变得越来越热切，随后她的影像淡去了，只剩下她默默想着他的脸——半是嘲弄半是认真——和他眼中那种倦怠的渴望。
+
+「行行好吧，千万！」露易丝嚷道。「也给我一个机会。你自己这会儿又不用镜子！」她一屁股坐进海伦空出的椅子，把一头浓密的金发往后一推，细细端详自己的脸。「睫毛又得去染了，都长出来了。哎，你可真是把肯尼迪迷住了！」
+
+「指甲油在哪儿？」海伦一边问，一边在五斗柜抽屉那毫无希望的凌乱里翻找。「哦，在这儿。你对他都知道些什么？」
+
+「这个么，他是洛杉矶那边的肯尼迪家的人。你知道吧，老爷子前一阵子因为什么事被起诉过。有的是钱。」露易丝往脸上拍着冷霜，话一截一截地往外蹦。「他哥哥就是跟西西·勒罗伊私奔的那个，他嫂子开枪把她打伤了。你不记得了？报上登得满天飞。我从前也认识西西。她真是个顶有趣的人，真的。你不喜欢他那辆大汽车吗？」
+
+===Original===
+Helen did not answer. In her revulsion she felt that she was not at all interested in Gilbert Kennedy, and she had the sensation of being freed from a weight.
+
+Momma, slipping a rustling gown over her head, spoke through the folds. “He’s a live wire,” she praised. She settled the straps over her shoulders, tossing a fond smile at Helen. “Hook me up, dearie? Yes, he’s a live wire all right, and you’ve certainly got him coming.”
+
+A sudden thought chilled Helen to the fingertips. She fumbled with the hooks.
+
+“He isn’t married, is he?”
+
+“Married! Well, I should say not! What do you think I am?” momma demanded. “Do you think I’d steer you or Louise up against anything like that?” Her voice softened. “I know too well what unhappiness comes from someone taking another lady’s husband away from his home and family, though he does pay the alimony regular as the day comes around, I will say that for him. I hope never to live to see the day my girl, or you either, does a thing like that.” There was genuine emotion in her voice. Helen felt a rush of affectionate pity for her, and Louise, springing up, threw her bare arms around her mother.
+
+“Don’t you worry, angel momma! I see myself doing it!” she cried.
+
+===Chinese===
+海伦没有回答。在一阵反感之中，她觉得自己对吉尔伯特·肯尼迪毫无兴趣，还有一种如释重负的感觉。
+
+妈妈把一件窸窣作响的长裙往头上一套，隔着裙褶开口说话。「他可是个生龙活虎的人物。」她夸道。她把肩带在肩头安置停当，朝海伦抛去一个慈爱的笑。「替我把钩子钩上，宝贝？是啊，他确实是个生龙活虎的人物，你也真把他攥到手心里了。」
+
+一个突然的念头让海伦凉到了指尖。她的手指在钩子上摸索着。
+
+「他没有结婚吧？」
+
+「结婚！嘿，当然没有！你把我当成什么人了？」妈妈质问道。「你以为我会让你或者露易丝去沾那种事？」她的声音软了下来。「一个女人把另一位太太的丈夫从他的家里拖走，会带来什么样的不幸，我太清楚了——不过他付赡养费倒是像日子一到就送来，从不拖欠，这一点我得替他说句公道话。我到死也不愿看到那一天，我的闺女——你也是一样——干出那种事来。」她的声音里有真切的情感。海伦对她涌起一阵怜爱的同情，露易丝一跃而起，张开光裸的手臂搂住了母亲。
+
+「你别担心，天使妈妈！我像会干那种事的人吗！」她嚷道。
+
+===Original===
+At such moments of warmhearted sincerity Helen was fond of them both. She felt ashamed while she finished dressing. They were lovely to her, she thought, and they accepted people as they were, without sneaking little criticisms and feelings of superiority. She did not know what she thought about anything.
+
+Her indecisions were cut short by the squawk of an automobile-horn beneath the windows. With last hasty slaps of powder-puffs and a snatching of gloves, they hurried down to meet Mr. Kennedy at the door, and again Helen felt his charm like a tangible current between them. Words choked in her throat, and she stood silent in a little whirlpool of greetings.
+
+There were three indistinct figures already in the tonneau; a glowing cigar-end lighted a fat, jolly face, and two feminine voices greeted momma and Louise. Hesitating on the curb, Helen felt a warm, possessive hand close on her arm.
+
+“Get out, Dick. Climb in back. This little girl’s going in front with me.” The dominating voice made the words like an irresistible force. Not until she was sitting beside him and a docile young man had wedged himself into the crowded space behind, did it occur to her to question it.
+
+“Do you always boss people like that?”
+
+===Chinese===
+在这种热心真诚的时刻，海伦是喜欢她们母女俩的。她一边把衣服穿戴完毕，一边觉得羞愧。她想，她们待她真好，而且她们照着一个人的本相接受他，不偷偷摸摸地挑剔人，不暗暗觉得自己高人一等。她不知道自己对任何事究竟是怎么想的。
+
+她那摇摆不定的心思，被窗下汽车喇叭的一声锐鸣打断了。她们胡乱扑了几下粉、抓起手套，便匆匆下楼，到门口迎候肯尼迪先生；他的魅力又一次像一股实实在在的电流横在两人之间。话堵在她喉咙里，她一声不响地站在寒暄的小小漩涡中央。
+
+车后座里已经有三个模糊的人影；一支雪茄的红光照亮一张肥胖快活的脸，两个女人的声音向妈妈和露易丝打招呼。海伦在路边迟疑着，一只温热的、占有欲十足的手已经握住了她的手臂。
+
+「下去，迪克。爬到后面去。这位小姑娘坐前头，跟我一起。」那发号施令的嗓音让这些话成了一股不可抗拒的力量。直到她在他身旁坐下、一个乖顺的青年挤进后面拥挤的车厢，她才想起来该对这件事表示异议。
+
+「你总是这样对人发号施令吗？」
+===Original===
+They were racing smoothly down a slope, and his answer came through the rushing of the wind past her ears. “Always.” The gleam of a headlight passed across his face and she saw it keen, alert, intensely alive. “Ask, and you’ll have to argue. Command, and people jump. It’s the man that orders what he wants that gets it. Philosophy taught in ten lessons,” he added in a contemptuous undertone. “Well, little girl, you haven’t been forgetting me, have you?”
+
+She disregarded the change of tone. His idea had struck her as extraordinarily true. It had never occurred to her. She turned it over in her mind.
+
+“A girl ought to be able to work it, too,” she said.
+
+He laughed.
+
+“Maybe. She finds it easier to work a man.”
+
+===Chinese===
+汽车正顺着一段坡道平稳地飞驰而下，他的回答穿过耳边呼啸的风声传来。「一向如此。」一道车灯的光掠过他的脸，她看见那张脸敏锐、机警、生气勃勃。「请求，你就得费口舌争辩。命令，人们就照办。发号施令说出自己要什么的人，才能得到它。十堂课就能教会的人生哲学。」他用轻蔑的低声补了一句。「哎，小姑娘，你没把我忘了吧？」
+
+她没有理会他语气的转变。他这个想法让她觉得异常真切。她从来没有这么想过。她在心里翻来覆去地掂量着它。
+
+「一个女孩子也该能使这一套行得通。」她说。
+
+他笑了。
+
+「也许吧。不过她会发现，摆布一个男人更容易。」
+
+===Original===
+“I’m too polite to agree that all of you are soft things.”
+
+“You’re too clever to find any of us hard to handle.”
+
+“Yes? Isn’t it too bad putty is so uninteresting?”
+
+She was astounded at her own words. They came from her lips with no volition of her own, leaping automatically in response to his. She felt only the stimulation of his interest, of his electrical presence beside her, of their swift rush through the darkness pierced by flashing lights.
+
+“You don’t, of course, compare me to putty?”
+
+“Well, of course, it does set and stay put, in the end. You can depend on it.”
+
+===Chinese===
+「我太讲礼貌了，才不好附和说你们男人个个都是软东西。」
+
+「你也太聪明了，不会觉得我们当中有谁难对付。」
+
+「是吗？油灰那么乏味，多可惜呀？」
+
+她被自己的话吓了一跳。这些话未经她自己的意志便出了口，应着他的话自动地蹦出来。她只感到一种刺激——来自他的兴味，来自他在身旁那仿佛带着电的存在，来自他们在黑暗中的疾驰，一道道闪光刺破那黑暗。
+
+「你该不会是把我比作油灰吧？」
+
+「这个嘛，油灰到最后当然会变硬定住，一动不动。这一点你尽可以放心。」
+
+===Original===
+“You can count on me, all right. I’m crazy about you.”
+
+“Crazy people are unaccountable.”
+
+Her heart was racing. The speed of the car, the rush of the air, were in her veins. She had never dreamed that she could talk like this. This man aroused in her qualities she had never known she possessed, and their discovery intoxicated her.
+
+He was silent a moment, turning the car into a quieter street. There was laughter behind them, one of the others called: “We should worry about the cops! Go to it, Bert!” He did not reply, and the leap of the car swept their chatter backward again.
+
+“Going too fast for you?” She read a double meaning and a challenge in the words.
+
+===Chinese===
+「你尽管信我好了。我为你都快疯了。」
+
+「疯子是靠不住的。」
+
+她的心狂跳着。汽车的速度、空气的奔流，都灌进了她的血管。她做梦也想不到自己能这样说话。这个男人唤起了她身上连她自己都不知道的品质，而这种发现使她陶醉。
+
+他沉默了片刻，把车拐进一条安静些的街。身后传来笑声，另一个声音喊道：「咱们才不怕警察呢！开你的，伯特！」他没有答话，汽车一跃，又把他们的说笑抛到了身后。
+
+「对你来说太快了吗？」她从这句话里读出了双重含义和一记挑战。
+
+===Original===
+“I’ve never gone too fast!” she answered. “I love to ride like this. Where are we going?”
+
+“Anywhere you want to go, as long as it’s with me.”
+
+“Then let’s just keep going and never get there. Do you know what I thought you meant the other night when you said we’d go to the beach?”
+
+“No, what?” He was interested.
+
+She told him. This was safer ground, and she enlarged her mental picture of the still, moonlit beach, the white breakers foaming along the shore, the salt wind, and the darkness, and the car plunging down a long white boulevard.
+
+“Do you mean to tell me you’d never been to the beach resorts before?”
+
+===Chinese===
+「我从来没有觉得太快过！」她答道。「我就爱这样兜风。我们要去哪儿？」
+
+「你想去哪儿就去哪儿，只要跟我在一起。」
+
+「那我们就一直这么开下去，永远别到站。你知道那天晚上你说我们去海滩的时候，我以为你是什么意思吗？」
+
+「不知道，什么意思？」他来了兴致。
+
+她告诉了他。这是块更安全的立足之地，于是她在心里把那幅图画铺展得更大：寂静的、洒满月光的海滩，白色的浪花沿着岸边翻涌起沫，咸涩的风，还有黑暗，以及汽车沿着一条长长的白色林荫大道疾冲而下。
+
+「你是说，你从前从来没有去过海滨游乐场？」
+
+===Original===
+“Isn’t it funny?” she laughed.
+
+“You’re a damn game little kid.”
+
+She found that the words pleased her more than anything he had yet said.
+
+They sped on in silence. Helen found occupation enough in the sheer delight of going so swiftly through a blur of light and darkness toward an unknown end. She did not resist the fascination of the man beside her; there was exhilaration in his being there, security in his necessary attention to handling the big machine. They passed the park gates, and the car leaped like a live thing at the touch of a whip, plunging faster down the smooth road between dark masses of shrubbery. A clean, moist odor of the forest mixed with a salt tang in the air, and the headlights were like funnels of light cutting into the solid night a space for them to pass.
+
+“Isn’t it wonderful!” Helen sighed, and despised the inadequacy of the word.
+
+“I like the bright lights better myself.” After a pause, he added, “Country bred, aren’t you?” His inflection was not a question.
+
+===Chinese===
+「很好笑吧？」她笑了。
+
+「你这家伙真是有股子胆气，真见鬼。」
+
+她发现这句话比他迄今为止说过的任何话都更让她高兴。
+
+他们默默疾驰着。海伦光是品味那种纯粹的快乐就够忙的了——这样飞快地穿过一片明暗模糊的光影，奔向一个未知的终点。她不再抗拒身旁这个男人的魅力；他在那里，本身就是一种兴奋，他必须全神贯注驾驶这辆大车，又给人一种安全。他们驶过公园的大门，汽车像一头活物，被鞭子一触便纵身而起，更快地扑下两旁黑压压灌木丛夹峙的平滑道路。森林里洁净而湿润的气息混着空气中一缕咸味，车灯像漏斗般的光柱，在结结实实的黑夜里剖开一段供他们通行的空间。
+
+「这不是妙极了吗！」海伦叹道，随即又嫌这个词太不敷用了。
+
+「我自己更喜欢亮堂的灯光。」顿了一顿，他又补上一句，「乡下长大的，对吧？」他的语调并不是在发问。
+===Original===
+She replied in the same tone.
+
+“College man, I suppose.”
+
+“How did you dope that?”
+
+“ ‘Inhibitions,’ ” she answered.
+
+“What? O‑o‑oh! So you haven’t been forgetting me?”
+
+“I didn’t forget the word,” she said. “I looked it up.”
+
+===Chinese===
+她用同样的语调回答。
+
+「念过大学的吧，我猜。」
+
+「你怎么推出来的？」
+
+「『抑制』。」她答道。
+
+「什么？哦——哦——哦！这么说你没把我忘了？」
+
+「我没忘的是那个词。」她说。「我查过字典了。」
+
+===Original===
+“Well, make up your mind to get rid of ’em?”
+
+“I’d get rid of anything I didn’t want.”
+
+“Going to get rid of me?”
+
+“No,” she said coolly. “I’ll just let you go.”
+
+It struck her that she was utterly mad. She had never dreamed of talking like that to anyone. What was she doing and why?
+
+“Don’t you believe it one minute!” His voice had the dominating ring again, and suddenly she felt that she had started a force she was powerless to control. The situation was out of her hands, running away with her. Her only safety was silence, and she shrank into it.
+
+===Chinese===
+「那么，你打定主意要把它们甩掉了吗？」
+
+「凡是我不想要的东西，我都会甩掉。」
+
+「打算把我甩掉吗？」
+
+「不。」她冷冷地说。「我只是放你走。」
+
+她猛然意识到自己完全疯了。她做梦也没想过对谁这样讲话。她在干什么？又是为什么？
+
+「你才不会呢，一分钟也别想！」他的嗓音里又带上了那种发号施令的音响，她忽然觉得自己已经点燃了一股她无力控制的力量。局面脱出了她的掌握，带着她一路狂奔。她唯一的安全是沉默，她缩进了沉默里。
+
+===Original===
+When the car stopped she jumped out of it quickly and attached herself to momma. In the hot, smoky room they found a table at the edge of the dancing floor, and she slipped into the chair farthest from him, ordering lemonade. Exhilaration left her; again she could think of nothing that seemed worth saying, and she felt his amused eyes upon her while she sat looking at the red crepe-paper decorations overhead and the maze of dancing couples. It was some time before the rhythm of the music began to beat in her blood and the scene lost its tawdriness and became gay.
+
+“Everybody’s doing it now!” Louise hummed, looking at him under her long lashes. The others were dancing, and the three sat alone at the table. “Everybody’s doing it, doing it, doing it. Everybody’s doing it, but you﻿—and me.”
+
+“Go and grab off somebody else,” he answered good-humoredly. “I’m dancing with Helen﻿—when she gets over being afraid of me.” He lighted a cigarette casually.
+
+“Oh, really? I’d love to dance. Only I don’t do it very well.”
+
+His arms were around her and they were dancing before she perceived how neatly she had risen to the bait. She stumbled and lost a step in her fury.
+
+===Chinese===
+车一停她就赶紧跳下车，紧贴到妈妈身边。在那间烟熏火燎、闷热的屋子里，他们在舞池边找到一张桌子，她溜进离他最远的那把椅子里，点了柠檬水。兴奋离她而去；她又想不出一句似乎值得说的话，只觉得他那双含着戏谑的眼睛落在她身上，而她坐着，望头顶上红色的皱纸装饰和那一团舞伴的迷宫。过了一阵子，音乐的节拍才开始在她血液里擂动，这场景才褪去俗艳，变得欢快起来。
+
+「如今人人都在这么干！」露易丝垂着长长的睫毛看他，哼唱着。别人都下场跳舞去了，三个人单独坐在桌旁。「人人都在这么干，这么干，这么干。人人都在这么干——除了你——和我。」
+
+「去抓个别人吧。」他好脾气地答道。「我要跟海伦跳——等她不再怕我的时候。」他随手点起一支香烟。
+
+「哦，是吗？我很愿意跳。只是我跳得不太好。」
+
+还没等她明白过来自己是多么利落地上了钩，他的手臂已经搂住她，两人已经跳起来了。她在盛怒之下绊了一下，踩错了一步。
+
+===Original===
+“No? Not afraid of me?” he laughed. “Well, don’t be. What’s the use?”
+
+“It isn’t that,” she said. “Only I don’t know how to play your game. And I don’t want to play it. And I’m not going to. You’re too clever.”
+
+“Don’t be afraid,” he said, and his arm tightened. They missed step again, and she lost the swing of the music. “Let yourself go, relax,” he ordered. “Let the music﻿—that’s better.”
+
+They circled the floor again, but her feet were heavy, and the knowledge that she was dancing badly added to her effort. Phrases half formed themselves in her mind and escaped. She wanted to be able to carry off the situation well, to make her meaning clear in some graceful, indirect way, but she could not.
+
+“It’s this way,” she said. “I’m not your kind. Maybe I talked that way for a while, but I’m not really. I﻿—well﻿—I’m not. I wish you’d leave me alone. I really do.”
+
+===Chinese===
+「不是？不怕我？」他笑了。「那就别怕吧。怕有什么用？」
+
+「不是那个。」她说。「只是我不会玩你那一套。我也不想玩。我更不会去玩。你太聪明了。」
+
+「别怕。」他说，手臂收紧了。他们又踩错了拍子，她也丢了音乐的律动。「放开自己，放松。」他命令道。「跟着音乐——这就好些了。」
+
+他们又绕着舞池转，可她的脚步沉重，知道自己跳得糟，越发力不从心。一个个句子在她心里刚具雏形就溜走了。她想把这一局漂亮地应付过去，用某种优雅而婉转的方式把自己的意思说明白，可她做不到。
+
+「是这么回事。」她说。「我不是你那一类人。也许有一阵子我说话像那一类人，可我其实不是。我——这个——我不是。我希望你别再来纠缠我。真的。」
+
+===Original===
+The music ended with a crash, and two thumps of many feet echoed the last two notes. He still held her close, and she felt that inexplicable charm like the attraction of a magnet for steel.
+
+“You really do?” His tone thrilled her with an intoxicating warmth. The smile in his eyes was both caressing and confident. Consciously she kept back the answering smile it commanded, looking at him gravely.
+
+“I really do.”
+
+“All right.” His quick acquiescence was exactly what she had wanted, and it made her unhappy. They walked back to the table, and for hours she was very gay, watching him dance with momma and Louise. She crowded into the tonneau during their quick, restless dashes from one dancing place to the next. She laughed a great deal, and when they met Duddy and Bob somewhere a little after midnight she danced with each of them. But she felt that having a good time was almost as hard work as earning a living.
+
+It was nearly two weeks before she went out again with momma and Louise, and this time she did not see him at all. Louise was astonished by his failure to telephone.
+
+===Chinese===
+音乐在一声轰响中收束，许多双脚的两下踏地应和着最后两个音符。他仍旧紧紧搂着她，她感到那股说不清的魅力，就像磁石对钢铁的吸引。
+
+「真的吗？」他的语调带着一种令人陶醉的暖意，让她战栗。他眼中的笑意既是爱抚又是笃定。她有意压住那笑意所召唤的回答的微笑，庄重地望着他。
+
+「真的。」
+
+「好吧。」他这么痛快地应允，恰恰正是她想要的，而这反而让她不快乐。他们走回桌旁，一连几个钟头她都兴高采烈，看他同妈妈和露易丝跳舞。在他们从一家舞场到另一家舞场疾速而不安的辗转之间，她挤在汽车后座里。她笑了很多回，午夜刚过、他们在什么地方碰到达迪和鲍勃时，她又同他们每人跳了舞。可是她觉得，寻欢作乐简直跟谋生一样辛苦。
+
+过了将近两个星期，她才又跟妈妈和露易丝出去，这一次压根儿没见到他。露易丝对他竟不来电话大为惊讶。
+===Original===
+“What in the world did you do with that Kennedy man?” she wanted to know. “You must have been an awful boob. Why, he was simply dippy about you. Believe me, I’d have strung him along if I’d had your chance. And a machine like a palace car, too!” she mourned.
+
+“Oh, well, baby, Helen doesn’t know much about handling men,” momma comforted her. “She did the best she could. You never can tell about ’em, anyway. And maybe he’s out of town.”
+
+But this was not true, for Louise had seen him only that afternoon with a stunning girl in a million dollars’ worth of sables.
+
+Helen was swept by crosscurrents of feeling. She told herself that she did not care what he did. She repeated this until she saw that the repetition proved its untruth. Then she let her imagination follow him. But it could do this only blindly. She could picture his home only by combining the magnificence of the St. Francis with scraps from novels she had read, and while she could see him running up imposing steps, passing through a great door and handing his coat to a dignified man servant, either a butler or a footman, she could not follow him further. She could see him with a beautiful girl at a table in a private room of a café; there were no longer any veils between her and that side of a man’s life, and she no longer shrank from facing the world as it exists. But she knew that this was only one of his many interests and occupations. She would have liked to know the others.
+
+===Chinese===
+「你到底对那个肯尼迪做了些什么？」她非要问个明白。「你准是傻透了。嗐，他简直为你神魂颠倒。真的，要是我有你那个机会，我准会吊着他胃口不放。还有那么一辆宫殿似的汽车！」她痛惜道。
+
+「哦，好了，宝贝，海伦不太懂得怎么摆布男人。」妈妈安慰她。「她已经尽了力。再说这种事谁说得准呢。没准儿他出城去了。」
+
+可这并不是实情，因为露易丝就在那天下午看见过他，身边带着一个美貌惊人的姑娘，裹着一身价值上百万美元的貂皮。
+
+海伦被一股股交叉的感情激流席卷着。她对自己说，他做什么她都不在乎。她把这句话重复了一遍又一遍，直到她看出这重复恰恰证明了它的虚假。于是她任凭自己的想象去追随他。可这想象只能盲目地追。她只能把圣弗朗西斯酒店的气派同她读过的小说里的零星片段拼在一起，来构想他的家；她能看见他跑上一段气派的台阶、穿过一扇大门、把大衣递给一位神色庄重的男仆——男管家也好，男侍也好——再往里就跟不进去了。她能看见他同一位美丽的姑娘坐在一家咖啡馆雅座的桌旁；她与男人生活中那一面之间，再没有遮掩的纱幕，她也不再畏缩着不敢正视这世界本来的样子。但她知道，这不过是他诸多兴味和营生中的一样。她倒很想知道其余那些。
+
+===Original===
+She turned to thoughts of Paul as one comes from a dark room into clear light. At times she felt an affection for him that made her present life seem like a feverish dream. She imagined herself living in a pretty little house with him. There would be white curtains at the windows and roses over the porch. When the housework was all beautifully done she would sit on the porch, embroidering a centerpiece or a dainty waist. The gate would click, and he would come up the walk, his feet making a crunching sound on the gravel. She would run to meet him. It had been so long since she had seen him that his face was vague. When with an effort she brought from her memory the straight-looking blue eyes, the full, firm lips, the cleft in his chin, she saw how boyish he looked. He was a dear boy.
+
+The days went by, each like the day before. The rains had begun. Every morning, in a ceaseless drizzle from gray skies, she rushed down a sidewalk filmed with running water and crowded into a streetcar jammed with irritated people and dripping umbrellas. When she reached the office her feet were wet and cold and the hems of her skirts flapped damply at her ankles.
+
+She had a series of colds, and her head ached while she copied endless quotations from relentlessly clicking sounders. At night she rode wearily home, clinging to a strap, and crawled into bed. Her muscles ached and her throat was sore. Momma, even in the scurry of dressing for the evening, stopped to bring her a glass of hot whiskey-and-water, and she drank it gratefully. When at last she was alone she read awhile before going to sleep. One forgot the dreariness of living, swept away into an artificial world of adventure and romance.
+
+Christmas came, and she recklessly spent all her money for gifts to send home; socks and ties and a shaving cup for her father, a length of black silk and a ten-dollar gold piece for her mother, hair ribbons and a Carmen bracelet for Mabel, a knife and a pocketbook with a two-dollar bill in it for Tommy. They made a large, exciting bundle, and when she stood in line at the post-office she pictured happily the delight there would be when it was opened. She hated work with a hatred that increased daily, but there was a deep satisfaction in feeling that she could do such things as this with money she herself had earned.
+
+===Chinese===
+她转向对保罗的思念，就像一个人从黑暗的房间走进明亮的天光里。有时她对他怀着一腔柔情，使她眼下的生活恍如一场发着烧的梦。她想象自己同他住在一所漂亮的小房子里。窗上挂着白色窗帘，门廊上爬满玫瑰。家务都漂漂亮亮做完之后，她就坐在门廊上，绣一幅桌面装饰巾，或一件精致的衫子。院门咔哒一响，他便沿着小径走来，鞋跟踩在砾石上发出咯吱声。她会跑上前去迎他。她太久没有见过他，他的脸已经模糊了。当她费力地从记忆里唤出那双坦率的蓝眼睛、那两片丰满而坚定的嘴唇、下巴上那道凹痕时，她才看出他有多么孩子气。他是个可爱的男孩。
+
+日子一天天过去，每一天都同前一天一样。雨季开始了。每天清晨，灰色的天空下飘着连绵的细雨，她奔过覆着一层流水的人行道，挤进塞满烦躁的人群和滴水的雨伞的电车。到了办公室，她的双脚又湿又冷，裙摆湿漉漉地拍打着脚踝。
+
+她一场感冒接着一场感冒，在无休止嗒嗒作响的音响器前抄录着没完没了的行情，头阵阵作痛。夜里她抓着吊带，疲惫地乘车回家，爬上床去。她浑身肌肉酸痛，喉咙也疼。妈妈哪怕在赶着梳妆外出的忙乱中，也会停下来给她端一杯热的威士忌加水，她感激地喝了。终于只剩她一个人时，她看一会儿书再睡。人会把生活的枯燥乏味忘掉，被卷进一个由冒险和浪漫堆成的虚幻世界。
+
+圣诞节到了，她豁出去把所有的钱都花在了寄回家的礼物上：给父亲的袜子和领带、一只刮胡杯；给母亲的一段黑绸子和一枚十美元金币；给梅布尔的发带和一只卡门手镯；给汤米的小刀和一个装着一张两美元纸币的皮夹。这些礼物捆成鼓鼓囊囊、令人兴奋的一大包，她排在邮局的队伍里时，快活地想象着包裹打开时家里的欢喜。她对工作的憎恨与日俱增，可一想到自己能用亲手挣来的钱办成这样的事，心底又有一种深深的满足。
+
+===Original===
+The brokers at the Merchants’ Exchange gave her twenty dollars at Christmas, and with this she bought a gilt vanity-case for Louise, gloves for momma, and Paul’s present. She thought a long time about that and at last chose a monogrammed stickpin, with an old English *P* deeply cut in the gold.
+
+He sent her a celluloid box lined with puffed pink sateen, holding a comb and brush set. It made a poor showing among the flood of presents that poured in for momma and Louise, but she would have been ashamed of being ashamed of it. However, she let them think it came from her mother. She had not told them about Paul, feeling a dim necessity of shielding that part of her life from Louise’s comments.
+
+There were parties every night Christmas week, but she did not go to any of them. She was in the throes of grippe and though the work at the office was light it took all her sick energy. Even on New Year’s night she stayed at home, resisting all the urgings of Louise and momma, who told her she was missing the time of her life. She went resolutely to bed, to lie in the darkness and realize that it was New Year’s night, that her life was going by and she was getting nothing she wanted. “It’s the man that orders what he wants that gets it.” Gilbert Kennedy’s voice came back to her.
+
+Rain was beating on the windowpanes, and through the sound of it she heard the distant uproar of many voices and a constant staccato of fireworks crackling through the dripping night in triumphant expression of the inextinguishable gaiety of the city. She thought of Paul. So much had happened since she saw him, so much had come between them. He had been living and growing older, too. It was impossible to see what his real life had been through his matter-of-fact letters, chronicle of where he had been, how much money he was saving, on which Sundays the minister had had dinner at his house. Only occasional phrases were clear in her memory. “When we are married﻿—” She could still thrill over that. And he always signed his letters, “lovingly, Paul.” And once, speaking of a Sunday-school picnic, he had written, “I wish you had been there. There was no girl that could touch you.”
+
+There was comfort and warmth in the thought that he loved her. When she saw him again everything would be all right. She went to sleep resolving that she would work hard, save her money, go home for a visit in March or April, and ask him to come. The hills would be green, the orchards would be iridescent with the colors of spring, and she would wear a thin white dress﻿—
+
+In February her mother wrote and asked for more money.
+
+===Chinese===
+商人交易所的经纪人们圣诞节给了她二十美元，她拿这笔钱给露易丝买了一只镀金化妆盒，给妈妈买了手套，又置办了给保罗的礼物。为这件礼物她想了很久，最后选中一枚带花押的领带别针，金子上深深刻着一个古体英文的 *P* 字。
+
+他寄给她一只赛璐珞盒子，衬着鼓起的粉色棉缎，里面装着一副梳子刷子。在涌到妈妈和露易丝名下的那一大堆礼物中间，它显得很寒酸，可她若为它感到羞愧，她又会为这份羞愧而羞愧。不过，她还是让她们以为那是她母亲寄来的。她一直没有跟她们提起保罗，隐约觉得有必要把生活中这一角护起来，不让露易丝的评头论足碰着。
+
+圣诞节那一周夜夜有聚会，可她一场也没去。她正被流感折磨着，虽然办公室的活计清闲，也耗尽了她病中的全部力气。连除夕夜她都待在家里，任凭露易丝和妈妈怎么怂恿也不去，她们说她错过了一生里最好的时光。她断然上了床，躺在黑暗里，意识到这是除夕夜，意识到自己的生命正在一日日过去，而她想要的东西一样也没有得到。「发号施令说出自己要什么的人，才能得到它。」吉尔伯特·肯尼迪的声音又回到她耳边。
+
+雨点敲打着窗玻璃，透过雨声，她听见远处许多人声的喧腾，还有一阵接一阵断续的爆竹，在湿漉漉的夜里噼啪炸响，得意洋洋地宣示着这座城市扑不灭的欢乐。她想起保罗。自她见他一面以来，发生了多少事啊，又有多少东西横亘在他们中间。他也一直在生活着，也在见老。他那一封封一本正经的信——记的都是他到过哪些地方、攒了多少钱、哪几个星期天牧师来他家吃了饭——叫人看不出他真实的生活是什么样子。只有偶尔的几个字句还清晰地留在她记忆里。「等我们结了婚——」她想起这句仍会心头一热。他给信落款总是「爱你的保罗」。还有一回，写到主日学校野餐的事，他写道：「真希望你也来了。没有哪个姑娘比得上你。」
+
+想到他爱她，心里便有了慰藉和暖意。等再见到他，一切都会好起来的。她入睡前打定主意：要努力工作，攒下钱，三四月间回家一趟，请他也来。那时山冈该绿了，果园里该闪着春天斑斓的色彩了，而她要穿一件薄薄的白裙子——
+
+二月里，她母亲来信要钱。
+
+===Original===
+> Old Nell died last week. Tommy found her dead in the pasture when he went to get the cows. We will have to have a new horse for the spring plowing, and your father has found a good six-year-old, blind in one eye, that we can get cheap. We will have to have sixty dollars, and if you can spare it, it will come in very handy. We would pay you back later. I would not ask you for it only you are making a good salary, and I would rather get it from you than from the bank. It would be only a loan, for I would not ask you to give it to us. If you can let us have it, please let me know right away.
+
+She had saved thirty dollars and had just drawn her half-month’s pay. Momma would gladly wait for her share of the month’s expenses. As soon as she was through work she went to the post-office and got a money-order for sixty dollars. She felt a fierce pride in being able to do it, and she was glad to know that she was helping at home, but there was rage in her heart.
+
+It seemed to her that fate was against her, that she would go on working forever, and never get anything she wanted. She saw weeks and months and years of work stretching ahead of her like the interminable series of ties in a railroad track, vanishing in as barren a perspective.
+
+For nearly three years her whole life had been work. Those few evenings at the cafés had been her only gaiety. She had copied innumerable market quotations, sent uncounted messages, been a mere machine, and for what? She did not want to work, she wanted to live.
+
+===Chinese===
+> 老内尔上星期死了。汤米去牵奶牛的时候，发现她死在牧场上。春耕得添一匹新马，你父亲相中了一匹不错的六岁口，瞎了一只眼，价钱便宜。我们得有六十美元，你要是匀得出，可就帮了大忙了。以后我们会还你的。要不是你如今挣着不错的薪水，我是不会跟你开口的，而且我宁愿问你要，也不愿去找银行。这只是借，我不会要你白白给我们的。你要是能拿出这笔钱，请立刻告诉我。
+
+她已经攒下三十美元，又刚领了半个月的薪水。这个月的那份开销，妈妈会乐意等她。一下班她就去了邮局，开了一张六十美元的汇票。能为家里办成这件事，她心里涌起一股炽烈的自豪，她也高兴自己能帮上家里，可她心头同时燃着一团怒火。
+
+在她看来，命运在跟她作对，她将无穷无尽地工作下去，永远得不到她想要的任何东西。她看见一周周、一月月、一年年的劳作在她面前铺展开去，像铁轨下那一根根没有尽头的枕木，消失在同样荒芜的远景里。
+
+将近三年来，她的全部生活就是工作。在咖啡馆里的那几个夜晚，是她仅有的一点欢乐。她抄过数不清的行情，发过数不清的电文，做着一架纯粹的机器——图的是什么？她不想工作，她想生活。
+===Original===
+That night she went to the beach with the crowd. Bob was there and Duddy and a score of others she had met in cafés. There again was the stir of shifting colors under brilliant lights, the eddy and swirl of dancers, sparkling eyes, white hands, a glimmer of rings, perfume, laughter, and through it all the music, throbbing, swaying, blending all sensations into one quickening rhythm, one exhilarating vibration of nerves and spirit. Helen felt weariness slip from her shoulders; she felt that she was soaring like a lark; she could have burst into song.
+
+She danced. She danced eagerly, joyously, carried by the music as by the crest of a wave. Repartee slipped from her lips as readily as from Louise’s; she found that it did not matter what one said, only that one said it quickly; her sallies were met by applauding laughter. In the automobile, dashing from place to place, she took off her hat and, facing the rushing wind, sang aloud for pure joy.
+
+They encountered Gilbert Kennedy just after midnight. She turned a flushed, radiant face to him when he came over to their table. She felt sure of herself, ready for anything. He leaned past her to shake hands with momma, who greeted him in chorus with Louise.
+
+“Back in our midst once more!” he said to Helen over his shoulder. He brought up a chair beside hers, and she saw in his first glance that he was tired and moody. She felt the lessening of his magnetic vitality; it seemed to have drained away through some inner lesion. He ordered straight Scotch and snapped his fingers impatiently until the waiter brought it.
+
+“Who you with, Bert? Didn’t see your car outside,” said Duddy.
+
+“Oh, I was with some crowd. Don’t know where they are. Haven’t got the car,” he answered.
+
+===Chinese===
+那天夜里她跟一伙人去了海滩。鲍勃在那儿，达迪也在，还有二十来个她在咖啡馆里结识的别的人。那里又是那一片辉光灯下流转的色彩，舞者们的回旋与卷涌，亮晶晶的眼睛，白皙的手，戒指的微光，香水，笑声，而贯穿这一切的是音乐，悸动着，摇曳着，把所有感觉融成一股越燃越旺的节拍，一种令神经与精神同时振奋的震颤。海伦觉得疲惫从肩头滑落了；她觉得自己像一只云雀直冲上天；她简直要放声歌唱。
+
+她跳了舞。她跳得热切而欢畅，被音乐托着，如同被浪峰托着。妙语从她唇边溜出来，同从露易丝唇边溜出来一样利索；她发现说什么无关紧要，要紧的是说得快；她的一句句俏皮话换来阵阵喝彩的笑声。在从一处疾驰向另一处的汽车上，她摘下帽子，迎着扑面的疾风，纯出于快乐放声唱起歌来。
+
+刚过午夜，他们碰见了吉尔伯特·肯尼迪。他朝他们那桌走过来时，她转向他的是一张绯红、焕发的脸。她对自己有了把握，对什么都敢应付。他从她身侧俯身过去同妈妈握手，妈妈和露易丝齐声向他问好。
+
+「又回到我们中间来了！」他侧过头对海伦说。他拖过一把椅子在她身旁坐下，她从他的第一瞥里就看出他又疲惫又阴郁。她感到他那磁石般的生命力正在衰减，仿佛正从某处内里的创口流失殆尽。他要了一杯纯苏格兰威士忌，不耐烦地打着响指，直到侍者把它端来。
+
+「你跟谁一起呢，伯特？没瞧见你的车停在外面。」达迪说。
+
+「哦，跟一伙人。不知道他们上哪儿去了。车没开出来。」他答道。
+
+===Original===
+“Stick around with us then.” “I bet you’ve been hitting the high spots, and smashed it!” Bob and Duddy said simultaneously. But the orchestra was beginning another tune, and only Helen noticed that in the general pushing back of chairs he did not reply.
+
+She shook her head at the question in his eyes, and he asked no one else to dance. Of course, after that, she had to refuse the others, too, and they were left sitting at the bare table ringed with the imprints of wet glasses. An unaccountable depression was settling on her; she felt sorry and full of pity, she did not know why, and an impulse to put her hand on his smooth, fair hair surprised and horrified her.
+
+“Rotten life, isn’t it?” he said. It was a tone so new in him that she did not know how to reply.
+
+“I’m sorry,” she answered.
+
+“Sorry? Good Lord, what for?”
+
+“I don’t know. I just am. I’m sorry for﻿—whatever it is that’s happened.” She saw that she had made a mistake, and the remnant of her exhilaration fluttered out like a spent candle. She sat looking at the dancers in silence, and they appeared to her peculiar and curious, going round and round with terrific energy, getting nowhere. The music had become an external thing, too, and she observed the perspiring musicians working wearily, with glances at the clock.
+
+===Chinese===
+「那就跟我们一起待着吧。」「我打赌你准是玩了个痛快，把车都撞坏了吧！」鲍勃和达迪同时说。可乐队已经奏起了另一支曲子，在众人纷纷推开椅子起身的一片忙乱中，只有海伦注意到他没有作答。
+
+对他眼里探询的目光，她摇了摇头，他便也没有再请别人跳。当然，打那以后，别人来请她也都只得回绝，他们俩便被留在那张光秃秃的桌子旁，桌上一圈湿酒杯的印子。一阵说不出的消沉落到她心头；她觉得难过，满心怜惜，却不知为什么；一股想把手放到他那头柔滑金发上的冲动，让她又惊又怕。
+
+「这日子真烂，不是吗？」他说。这语调在他身上太陌生了，她竟不知怎么回答。
+
+「我很难过。」她答道。
+
+「难过？老天爷，为什么？」
+
+「我不知道。我就是难过。我为——不管出了什么事——难过。」她看出自己说错了话，残存的那点兴奋像一支燃尽的蜡烛，摇曳着熄灭了。她坐着默默看那些跳舞的人，他们显得古怪又蹊跷，怀着惊人的劲头一圈圈转个不停，哪儿也到不了。音乐也变成了一种身外之物，她看见那些汗涔涔的乐手疲惫地演奏着，不时望一眼时钟。
+
+===Original===
+“Funny,” she said at length.
+
+“What?”
+
+“All these people﻿—and me, too﻿—doing this kind of thing. We don’t get anything out of it. What do we do it for?”
+
+“Oh, safety-valve. Watts discovered the steam-engine on the principle.” His voice was very tired.
+
+The more she considered the idea, the more her admiration for him grew. She was not in the least afraid of him now; she was eager to talk to him. Her hand went out detainingly when he rose, but he disregarded it. “So long,” he said carelessly, and she saw that, absorbed in some preoccupation, he hardly knew that she was there. She let him go and sat turning an empty glass between her fingers, lost in speculations concerning him. Though she spent many of her evenings at the beach during several weeks, she did not see him again, and she heard one night that he had gone broke and left town.
+
+She could not believe that disaster had conquered him. That last meeting and his disappearance had increased the charm he had for her. Her mind recurred to him, drawn by an irresistible fascination. She had only to brood on the memory of him for a moment and a thrill ran through her body. It could not be that she loved him. Why, she did not even know him.
+
+===Chinese===
+「真好笑。」她终于开口。
+
+「什么？」
+
+「所有这些人——连我也在内——都在干这种事。我们从中什么也得不到。我们图的是什么呢？」
+
+「哦，安全阀呗。瓦特就是根据这个原理发明蒸汽机的。」他的声音疲惫极了。
+
+这个想法她越琢磨，对他的倾慕就越深。此刻她一点也不怕他了；她渴望同他说话。他起身时她伸出手想留住他，他却没有理会。「再见。」他心不在焉地说，她看得出，他整个儿陷在某种心事里，几乎不知道她在那儿。她任他走了，自己坐着，手指间转动一只空杯子，满心都是对他的种种猜想。那之后的几个星期里，她有许多个晚上都消磨在海滩上，却再没有见到他，直到某天夜里，她听说他破了产，离开了这座城市。
+
+她无法相信灾祸竟把他压垮了。最后那一次见面和他的失踪，反而加深了他对她的魅力。她的心思一次次回到他身上，被一种不可抗拒的痴迷牵引着。她只要默默想他片刻，一阵战栗便会传遍全身。她不可能是在爱他。嗐，她甚至连他的底细都不了解呢。
+
 ## X / 十
 
 ===Original===
@@ -4376,144 +4376,6 @@ But she did not do it. She telephoned from the station, giving up the apartment 
 她想，她要回旧公寓去一趟，把留在那儿的东西收拾了带走。那念头里有一种坚硬的苦涩，苦涩得几乎发甜。在那个她爱过也受过苦的地方无动于衷地站着，用毫不在意的手去碰那些浸透回忆的物件，将是对往昔的一场亵渎，正好证明往昔已经死得多么彻底。
 可她没有这么做。她从车站打了电话，退掉公寓，丢弃了里面的随身物件，留下转寄信件的地址。随后她把心对回忆关上，回油田去了。
 
-## XIX / 十九
-
-===Original===
-The shortcake was a triumph when she set it, steaming hot and oozing amber juice, on the table between them. “You certainly are a wonder, Helen!” Paul said, struck by its crumbling perfection. “Here we haven’t been in the house an hour, and with a simple twist of the wrist you give a fellow a dinner like this! Lucky we aren’t living a couple of centuries ago. You’d been burned for a witch.” His eyes, resting on her, were filled with warm light.
-Already he seemed to irradiate a glow of contentment; the hint of sternness in his face had melted in a joy that was almost boyish, and all day there had been a touch of possessive pride in his contemplation of her. It intoxicated her; she felt the exhilaration of victory in her submission to it, and a sense of her power over him gave sparkle to her delight in his nearness.
-Her bubbling spirits had been irrepressible; she had flashed into whimsicalities, laughed at him, teased him, melted into sudden tendernesses. Together they had played with lighthearted absurdities, chattering nonsense while they explored a rocky canyon in Alumn Rock Park, a canyon peopled only with bright-eyed furtive creatures of the forest whisking through tangled underbrush and over fallen logs. They had looked at each other with dancing eyes, smothering bursts of mirth like children hiding some riotous joke, when they came down into the holiday crowd around the hotdog counters at the park gate, and side by side with Portuguese and Italians, they had bought ice-cream cones from a hurdy-gurdy and listened to the band.
-Now she looked at him across her own dinner-table, and felt that the last touch of perfection had been given a happy day. She laughed delightedly.
-
-===Chinese===
-那张酥饼真是一场胜利——她把它端上桌时还热气腾腾，渗着琥珀色的果汁，摆在两人中间。「你可真是个奇才，海伦！」保罗说，它那酥松欲碎的完美令他叹服。「咱们进家门还不到一个钟头，你手腕轻轻一转，就给一个家伙变出这样一顿晚餐！幸亏咱们不是活在两百年前，要不然你准会被当女巫烧死。」他凝视着她的那双眼睛里，盛满了温暖的光。
-他仿佛已经在向外散发着满足的光辉；他脸上那一点严峻的痕迹，已在一种近乎孩子气的欢快里融化了，而一整天，他端详她时总带着一丝占有者的骄傲。这使她陶醉；她在对他的顺从里尝到胜利的兴奋，而那种自己能左右他的感觉，又给她因他亲近而生的喜悦添上了光彩。
-她那冒泡般欢腾的心绪按捺不住；她时而迸出奇思妙想，时而笑话他、逗弄他，时而又突然化作绵绵的柔情。他们一起玩着轻飘飘的傻把戏，一边胡言乱语，一边探进阿拉姆岩公园（Alumn Rock Park）里一道岩石嶙峋的峡谷——谷中只住着林间那些眼睛发亮、行动诡秘的小生灵，窜过缠结的灌木丛，越过倒伏的树干。当他们下到公园大门口围着热狗柜台的假日人群里时，两人相视而望，眼睛闪闪的，像藏着什么闹腾笑话的孩子一样憋着笑；他们和葡萄牙人、意大利人并肩站着，从手摇风琴摊车上买了蛋卷冰淇淋，听乐队演奏。
-此刻她隔着自家的餐桌望他，觉得这个快乐的日子已被添上最后一笔圆满。她快活地笑了。
-
-===Original===
-“It’s a funny thing when you think of it,” he went on, pouring cream over the fruity slices. “Here you’re working all week in an office﻿—just about as good a little business woman as they make ’em, I guess﻿—and then on top of it you come home and cook like mother never did. It beats me.”
-“Well﻿—you see I like to cook,” she said. “It’s recreation. Lots of successful business men are pretty good golf players. Besides I’m not a business woman any more. I’ve left the office. Shall I pour your coffee now?”
-“Left the office!” he exclaimed. “What for? When?”
-“The other day. I don’t know why. I felt﻿—oh, I don’t know. I just quit. Why, Paul!” She was startled by his expression.
-
-===Chinese===
-「仔细想想还真是有意思，」他接着说，一面往那些浸透果汁的饼块上浇着奶油。「你瞧，你一整个星期都在办公室里上班——我看差不多是顶出色的小女商人了——可除此之外，你回到家还能做饭，做出连妈妈都从来没做出过的饭菜。我真想不透。」
-「这个嘛——你知道，我喜欢做饭，」她说。「这是消遣。好多成功的实业家高尔夫也打得挺棒呢。再说我已经不是女商人了。办公室的职我辞掉了。现在就给你倒咖啡吗？」
-「辞了职！」他叫了起来。「为什么？什么时候？」
-「前几天。我也不知道为什么。我就是觉得——哦，说不清。我就是不干了。怎么了，保罗！」他的神情把她吓了一跳。
-
-===Original===
-“Well﻿—it would rather surprise anybody,” he said. “A sudden change like this. You didn’t give me any idea﻿—” There was a shade of reproach in his tone, which shifted quickly to pugnacity. “That partner of yours﻿—what’s-his-name? He hasn’t been putting anything over on you?”
-“Why, no, of course not! I just made up my mind to stop selling land. I’m tired of it. Besides, it looks as though there’d be a slump in the business.”
-“Well, you can’t tell. However, you may be right,” he conceded. He smiled ruefully. “It’s going to be pretty hard on me, though﻿—your quitting. It’s a long way to Masonville.”
-“To Masonville?” she repeated in surprise.
-“Aren’t you going there?”
-
-===Chinese===
-「嗯——这确实会让谁都要吃一惊，」他说。「这样突然的变化。你事先一点口风也没向我露——」他语气里带着一丝责备，随即又转为好斗。「你那位合伙人——叫什么来着？他没在你身上耍什么花招吧？」
-「哪儿的话，当然没有！我只是拿定主意不再卖地了。我干腻了。再说，这行生意看来要萧条。」
-「嗯，这可说不准。不过，也许你是对的。」他让步道，随即苦笑了一下。「只是你这辞职，对我可够狠的——梅森维尔离这儿可不近。」
-「去梅森维尔？」她诧异地重复道。
-「你不是要上那儿去吗？」
-
-===Original===
-“Why on earth should I go to Masonville?” She caught at the words, not quite quickly enough to stop them. “Oh, I know﻿—my mother. Of course. But, to tell the truth, Paul, I’m fond of her and all that, you know I’ve been up to see her a good many times﻿—but after all we’ve been apart a long time, and my life’s been so different. She doesn’t exactly know what to make of me. I honestly don’t think either of us would be very happy if I were to go back there now. She has Mabel, you know, and the baby. It isn’t as though﻿—” Floundering in her explanations, she broke through them, with a smile, to frankness. “As a matter of fact, I never even thought of going back there.”
-There was bewilderment in his eyes, but he repressed a question.
-“Just as you like, of course. Naturally I supposed﻿—but I’m glad you aren’t going. Two lumps, please.”
-“As though I wouldn’t remember!” she laughed. But as she dropped the sugar into his cup and tilted the percolator, a memory flashed across her mind. She saw him sitting at a little table in a dairy lunchroom, struggling to hide his embarrassment, carefully dipping two spoonsful of sugar from the chipped white bowl, and the memory brought with it many others.
-
-===Chinese===
-「我到底为什么要去梅森维尔？」她想拦住话头，却不够快，话已经出了口。「哦，我知道了——我妈。当然啦。可是，说实话，保罗，我是爱她的，这不用提，你知道我上去看过她好多趟——可我们毕竟分开这么久了，我的生活又变得这样不一样。她简直有点不知道该拿我怎么办。老实说，我要是这会儿回去，我们俩谁都不会太快乐的。她有梅布尔呢，你知道，还有小宝宝。总不至于——」她在解释里扑腾着，终于带着一笑冲破它们，坦白起来。「事实上，我压根儿就没想过回那儿去。」
-他眼里有一层困惑，但他把一个疑问压了下去。
-「当然随你喜欢。我自然是这么以为的——不过你没去倒让我高兴。请来两块方糖。」
-「好像我会不记得似的！」她笑了。可是当她把糖块放进他杯里、侧起咖啡壶的时候，一段记忆掠过她的心头。她看见他坐在一家奶品简餐馆的小桌旁，竭力掩饰自己的窘迫，从磕了口的白碗里小心地舀出两匙糖——这段记忆还带来了许许多多别的记忆。
-
-===Original===
-The iridescent mood of the afternoon was gone, and reaching for the deeper and more firm basis of emotion between them, she braced herself to speak of another thing she had not told him.
-Constraint had fallen upon them; they were separated by their diverging thoughts, and uneasily, with effort, they broke the silence with disconnected scraps of talk. Time was going by; already twilight crept into the room, and looking at his watch, Paul spoke of his train. Helen led the way to the porch, where the shade of climbing rose-vines softened the last clear gray light of the day. There was sadness in this wan reflection of the departed sunlight; the air was still, and the creaking of the wicker chair, when Helen settled into it, the sharp crackle of Paul’s match as he lighted his after-dinner cigar, seemed irreverently loud. With a sudden keen need to be nearer him, Helen drew a deep breath, preparing to speak and to clear away forever the last barrier between them.
-But his words met hers before they were uttered.
-“What are you going to do, then, Helen?﻿—If you aren’t going home?” he added, before her uncomprehension.
-“Oh, that! Why﻿—I haven’t thought exactly. I’d like to stay at home, stay here in my own house. There’s so much to do in a house,” she said, vaguely. “I’ve never had time to do it before.”
-
-===Chinese===
-午后那种流光溢彩的心境已经消逝，她朝两人之间更深沉、更坚实的感情根基靠去，振作起来，要把另一件没告诉过他的事说出来。
-拘束之感落到了他们身上；两人被各自岔开的心思隔开，局促不安地、费着力气，用东拉西扯的碎语打破沉默。时间在流逝；暮色已经悄悄爬进屋里，保罗看了看表，提起他要赶的火车。海伦带头走到门廊上，攀缘蔷薇藤的浓荫，把这一天最后一片清亮的灰色天光滤得柔和了。这逝去阳光的黯淡返照里含着一种悲凉；空气纹丝不动，海伦坐进藤椅时藤椅的吱呀声、保罗点饭后雪茄时火柴刺耳的哧响，都显得放肆地响。怀着一种要挨近他的突然而强烈的需要，海伦深深吸了口气，准备开口，把两人之间最后一道屏障永远清除掉。
-可她的话还没出口，就迎上了他的话。
-「那么，你打算做什么呢，海伦？——要是你不回家的话？」面对她茫然的神情，他补了一句。
-「哦，那个呀！这个——我还没细想。我想待在家里，待在我自己的房子里。一座房子里有那么多事可做呢。」她含含糊糊地说。「我以前从来抽不出工夫做这些。」
-
-===Original===
-His voice was indulgent.
-“That’ll be fine! It’s just what you ought to have a chance to do. But, see here, Helen, of course it’s none of my business yet, in a way, but naturally I’d worry about it. It takes an income to keep up a house, you know. I’d like﻿—you know everything I’ve got is﻿—is just the same as yours, already.”
-“Paul, you dear! Don’t worry about that at all. If I needed any help I’d ask you, truly. But I don’t.”
-“Well, we might as well look at it practically,” he persisted. “It’s going to figure up maybe more than you think to keep this house going. Not that I want you to give it up if you’d rather stay here,” he parenthesized, quickly. “I’d rather have you here than in Masonville, and I’d rather have you in Ripley than here, for that matter. Say, why couldn’t you come down there? I could fix up that little bungalow on Harper Street. And everyone knows you’re an old friend of mother’s.”
-
-===Chinese===
-他的声音是纵容的。
-「那太好了！这正是你该有机会做的事。不过，听我说，海伦，从某种意义上讲，这当然还不关我的事，可我自然会惦记。你知道，维持一座房子得有一份收入。我想——你知道，我所拥有的一切——已经——就跟是你的一样了。」
-「保罗，你这可爱的人儿！千万别为这个操心。我要是需要什么帮助，会向你开口的，真的。可我不需要。」
-「唉，咱们不如从实际出发来看这事，」他坚持道。「维持这座房子，算起账来也许比你以为的要多。倒不是我要你放弃它，你要是宁愿待在这儿——」他赶紧插了一句。「我宁可你在这儿，也不愿你在梅森维尔，而且说实在的，我宁可你在里普利，也不愿你在这儿。哎，你何不干脆搬下来住呢？我可以把哈珀街（Harper Street）上那座小平房收拾出来。反正人人都知道你是妈妈的老朋友。」
-
-===Original===
-“I might do something like that,” she said at random. She was troubled by the knowledge that their hour was slipping past and the conversation going in the wrong direction.
-“It would cost you hardly anything to live there. And we could﻿—”
-“Yes,” she said. “I’d love that part of it. You know how I’d like to see you every minute. But there’s plenty of time. I’ll think about it, dear.”
-“That’s just the point. There is so much time. A whole year and more before I can﻿—and it would be just like you to half starve yourself and never say a word to me about it.”
-“O Paul!” she laughed, “you are so funny! And I love you for it. Well, then, listen. I have a little over twelve hundred dollars in the bank. Not much, is it, to show for all the years I’ve been working? But it will keep me from growing gaunt and hollow-eyed for lack of food, quite a little while. And if I really did need more there’s a whole world full of money all around me, you know. So please don’t worry. I promise to eat and eat. I promise never to stop eating as long as I live. Regularly, three times a day, every single day!”
-
-===Chinese===
-「我也许可以那样办。」她随口应道。他们的时光正在溜走，谈话却越走越偏，这让她心烦意乱。
-「住在那儿，你几乎花不了什么钱。而且咱们还可以——」
-「是啊，」她说。「那一点我最喜欢了。你知道我多想每分钟都见着你。可时间还多着呢。我会考虑的，亲爱的。」
-「问题恰恰在这儿。时间太多了。还得整整一年还多我才能——而你偏偏就是那种人，会让自己饿个半死，却对我一个字也不提。」
-「哦，保罗！」她笑了。「你这人真逗！我就是爱你这一点。那好，你听着。我在银行里存着一千二百多美元。不算多，是吧，就当是我干了这么些年的凭证？可它足够让我好一阵子不至于饿得面黄肌瘦、眼窝深陷了。再说我真要是还需要更多，你知道，我周围可是满满一世界的钱呢。所以请别担心。我保证吃了又吃。我保证只要活着就不停嘴。规规矩矩，一天三顿，一天也不落下！」
-
-===Original===
-“All right,” he said. His cigar-end glowed red for a minute through the gathering dusk. She put her hand on his sleeve, and it moved beneath her fingers until its firm, warm grip closed over them. Palm against palm and fingers interlaced, they sat in silence. “It’s going to be a long time,” he said. After a long moment he added gruffly, “I suppose you’ve﻿—begun the thing﻿—seen a lawyer?”
-“I’m going to, this week. I﻿—hate to﻿—somehow. It’s so﻿—”
-“You poor dear! I wish to heaven you didn’t have to go through it. But I suppose it won’t be﻿—there won’t be any trouble. Tell me, Helen, honestly. You do want to do it? You aren’t keeping﻿—anything from me?”
-“No. I do want to. But there’s something I’ve got to tell you. He’s come back.” He was instantly so still that his immobility was more startling than a cry. At the faint relaxing of his hand, her own fled, and clenched on the arm of her chair. Quietly, in a voice that was stiff from being held steady, she told him something of her interview with Bert. “I thought you ought to know. I didn’t want you to hear it from someone else.”
-
-===Chinese===
-「好吧。」他说。透过渐浓的暮色，他的雪茄烟头红亮了一阵。她把手搭在他袖子上，那条手臂在她指下动了动，直到它坚定而温暖的握持覆住了她的手指。掌心贴着掌心，手指交扣着，两人默默坐着。「那会是很长的一段时间。」他说。过了好一会儿，他粗声粗气地补了一句：「我想你已经——把那件事办起来了——见过律师了？」
-「这星期就去办。我——不知怎么——真不愿意。这事太——」
-「你这可怜的宝贝！我求老天爷别让你受这个罪。不过我想不至于——不会有什么麻烦的。告诉我，海伦，说老实话。你确实是想办这件事的吧？你没有——瞒着我什么事吧？」
-「没有。我确实是想办的。可有件事我得告诉你。他回来了。」他霎时僵住了，那份纹丝不动比一声喊叫更吓人。他的手微微一松，她自己的手便抽了回去，攥在椅子扶手上。她平静地、用一种因强自稳住而发僵的声音，把她同伯特见面的情形讲了一些给他听。「我想你应该知道。我不愿意你从别人嘴里听说这事。」
-
-===Original===
-“I’m glad you told me. But﻿—don’t let’s ever speak of him again.” His gesture of repugnance flung the cigar in a glowing arc over the porch railing, and it lay a red coal in the grass.
-“I don’t want to.” She rose to face him, putting her hands on his shoulders. “But, Paul, I want you to understand. He never was anything to me, really. Nothing real, I mean. It was just because I was a foolish girl and lonely and tired of working﻿—and I didn’t understand. We never were really *married*.” She stumbled among inadequate words, trying to make him feel what she felt. “There wasn’t any reality between us, any real love, nothing solid to build a marriage on. And I think there is between you and me.”
-“The only thing I want,” he said, his arms around her, “the only thing I want in the world is just to take you home and take care of you.”
-She kissed him, a hushed solemnity in her heart. He was so good, so fine and strong. With all her soul she longed to be worthy of him, to make him happy, to be able to build with him a serene and beautiful life.
-
-===Chinese===
-「你告诉了我，我很高兴。不过——咱们往后别再提他了。」他嫌恶地一挥手，把那支雪茄划出一道亮弧，甩过门廊栏杆，落在草地上，成了一块红炭。
-「我也不想提。」她站起来面对他，双手扶上他的肩。「可是，保罗，我要你明白。他其实从来什么都不是，真的。我是说，没有一点真实的分量。那不过因为我是个傻姑娘，又孤单，又干工作干累了——而我又不懂。我们从来没有真正*结过婚*。」她在词不达意的字句间磕磕绊绊，想让他感受到她的感受。「我们之间没有任何真实的东西，没有真正的爱情，没有任何可以拿来筑起一桩婚姻的坚实基础。而我想，你和我之间是有的。」
-「我唯一想要的，」他说着，双臂搂住她，「这世上我唯一想要的事，就是把你带回家，好好照顾你。」
-她吻了他，心里怀着一种屏息的庄严。他是这样善良，这样美好而坚强。她全心全意地渴望配得上他，渴望让他幸福，渴望能和他一起筑起一种宁静而美满的生活。
-
----
-
-===Original===
-The days went by with surprising slowness. In the mornings, waking with the first twittering of the birds in the vines over the sleeping porch, she started upright, to relax again on the pillows and stretch luxuriously between the cool sheets, with delicious realization that the whole, long day was hers. But her body, filled with energy, rebelled at inaction. She rose, busying her mind with small plans while she dressed and breakfasted. At ten o’clock she could think of nothing more to do to the house or the garden, and still time stretched before her, prolonged indefinitely, empty.
-The house, lamentably failing as an occupation, became a prison. She escaped from it to the streets. She shopped leisurely, comparing colors and fabrics and prices, seeking the bargains she had been obliged to forego while she was working. An afternoon spent in this way might save her a dollar, and her business sense grinned at her sardonically. She might meet an acquaintance, a woman who lived near her, and over ices elaborately disguised with syrups and nuts they could talk of the movies, the weather, the stupidities of servants. Time had become an adversary to be destroyed as pleasantly as possible. In the long, lazy afternoons she sat on a neighboring porch, listening to talk about details, magnified, distorted, handled over and over again, and while her fingers were busy at an embroidery hoop, stitching bits of thread back and forth through bits of cloth, her mind yawned with boredom.
-At night, letting down her hair, she looked back at a day gone from her life, a day spent in sweeping and dusting and making pleasant a house that must be swept and dusted and made pleasant on the morrow, a day that had accomplished several inches of scalloping on a tablecloth, and she was overwhelmed with a sense of futility. “After all, I’ve rather enjoyed it,” she said. “To enjoy a day﻿—what more can one do with it?” The argument rang hollow in her mind, answered only by an uneasy silence.
-
-===Chinese===
-日子过得慢得出奇。清晨，她随着睡廊上方藤蔓间最早啁啾的鸟鸣醒来，猛地坐起身，随即又放松在枕头上，在凉爽的被单间舒舒服服地伸个懒腰，美滋滋地意识到这长长的整整一天都属于她。可是她那充满精力的身体不肯安于无所事事。她起了床，一边穿衣吃早饭，一边让脑子里装满小小的打算。到了十点钟，她已经想不出这房子或园子还有什么可收拾的了，而时间仍在她面前延展开去，无限地拖长，空空荡荡。
-这房子作为一项营生，可悲地失了职，变成一座监狱。她从那儿逃到街上。她从容地购物，比较颜色、料子和价钱，寻觅那些她上班时不得不割舍的便宜货。这样打发掉一个下午，也许能给她省下一块钱，她的生意头脑便朝她讥诮地咧嘴一笑。她也许会碰上一个熟人，一位住在近处的太太，两人对着浇了糖浆、撒了果仁、装点得煞费苦心的冰淇淋，谈谈电影，谈谈天气，谈谈佣人们的蠢事。时间已经变成一个敌人，得尽量快活地把它消灭掉才好。在一个个漫长而懒洋洋的下午，她坐在邻居家的门廊上，听人谈论种种细故——被放大、被歪曲、翻来覆去摆弄了无数遍的细故——她的手指忙着绣花绷子，让一缕缕线在一方方布上来回穿引，而她的脑子却无聊得直打呵欠。
-夜里，放下长发，她回望从自己生命里又过去的一天——一天用来扫扫擦擦，把一座房子拾掇得舒舒服服，而明天这房子还得再扫、再擦、再拾掇；一天下来，成果是桌布上多绣出几寸荷叶边——她被一种徒劳之感淹没了。「不管怎么说，这一天我过得还挺快活。」她说。「把一天用来享受——除此之外，人还能拿它怎么办呢？」这番道理在她心里回响，空洞洞的，只有一种不安的沉默回答它。
-
-===Original===
-If she were with Paul the days would mean more, she told herself. But it seemed best to remain in San José until the first legal formalities were done. The case, her lawyer told her, would come on the court calendar in four or five weeks. She would have no difficulty in getting a decree. “But can’t you charge something to make it more impressive? No violence? He never hit you or threw anything at you?” The lawyer’s eyes filled with a certain eagerness. Wincing, she told him with cold fury that she would charge nothing but desertion. No, she wanted no alimony. When, disappointed, he had jotted these details on a pad and tried with professional jocularity to make her smile, she escaped, shrinking with loathing.
-Something like this she must endure again, upon a witness-stand in open court. Better to face it alone, to finish it and push it behind her into the past before she went to Ripley to meet the shrewd interest of Mrs. Masters and the warmth of Paul’s sympathy. Meantime her life seemed motionless as a treadmill is motionless, and a vague irritation nagged at her nerves.
-She began to frequent the public library. In a locked room, to which the librarian gave her the key after an embarrassed scrutiny, she found on forbidden shelves a history of marriage, and curled among the cushions on her window-seat, she spent an afternoon absorbed in tracing that institution from the first faint appreciation of the property value of women into the labyrinth of custom and morality to which it led. She became interested in marriage laws, and discovered with amazement the contracts so blithely entered upon by men and women who would not so unquestioningly subscribe to any other legal agreement. When she wearied of this subject, she turned to others and, with an interest sharpened by the European news, she devoured history and floundered beyond her depths in economics. She bought a French dictionary and grammar and, finding them but palely alluring in themselves, she boldly attacked *La Livre de Mon Ami*, digging the meaning from its charming pages eagerly as a miner washing gold. But the nights found her still haunted by a restlessness as miserable and vague as that of unused muscles. “I wish I were doing something!” she cried.
-
-===Chinese===
-要是和保罗在一起，这些日子就会更有意义些，她对自己说。可是最好还是留在圣何塞，等头几道法律手续办完。她的律师告诉她，案子过四五个星期就会排上法庭的日程。她拿到判决不会有任何困难。「可你就不能指控点什么，好让案子更有分量些？没有暴力？他从来没打过你，也没朝你摔过什么东西？」律师的眼睛里涌起一种热切。她皱了皱眉，带着冰冷的怒意告诉他，除了遗弃，她什么也不控。不，她不要赡养费。他失望地把这些细节记在便笺簿上，又拿出职业性的打趣想逗她一笑，她却怀着厌恶缩着身子走掉了。
-这样的场面，她还得上公开法庭的证人席再忍受一遍。最好独自去面对它，把它了结，推到身后、推进过去，然后再去里普利，去面对马斯特斯太太精明的关注和保罗同情的暖意。这期间，她的生活仿佛像踏车一样原地不动，一种说不清的烦躁啃噬着她的神经。
-她开始常去公共图书馆。在一间上锁的房间里——图书管理员把她尴尬地打量一番之后，才把钥匙交给她——她在不对外开放的书架上找到一部婚姻史，于是蜷在窗座的一堆软垫间，用一下午的工夫专心致志地追溯这个制度：从人们最早隐约认识到妇女的财产价值起，一路追进它所通向的那座习俗与道德的迷宫。她对婚姻法发生了兴趣，惊讶地发现，男男女女竟会那样轻快地签下这种契约，而对任何别的法律协议，他们可绝不会这样不加疑问地认可。这个题目读腻了，她便转向别的；欧洲的新闻磨利了她的兴味，她狼吞虎咽地读历史，又在经济学里蹚到了深过头顶的地方。她买了一部法语词典和一本语法书，觉得它们本身淡而无味，便大胆地攻起了《友人之书》（*La Livre de Mon Ami*），像淘金的矿工一样，急切地从它迷人的书页里淘取意义。可是到了夜里，她仍被一种不安纠缠着，那不安像久不使用的肌肉的酸胀，又难受，又说不清。「真希望我在做着点什么！」她喊道。
-
 ## XV / 十五
 
 ===Original===
@@ -5257,6 +5119,144 @@ She was cutting roses to fill the emptied vase when she thought of Paul. He came
 这房子显得陌生，刚过晌午的阳光从起居室的窗子里流泻进来。它安安静静、空空落落，令人欢喜。长长的时辰、一个又一个星期、一个又一个月份，在她面前铺展开来，像一页一页的白纸，她高兴往上写什么，就写什么。
 她把一个个房间走了一遍，扶正一幅画，挪动一把椅子，收起一瓶蔫了的花。窗帘微微掀动，一股清凉的风从敞开的窗子里灌进来，吹乱了她的头发。这风仿佛也从她的思绪里吹过；她觉得自己干净、凉爽、焕然一新。她怀着一种深深的、单纯的欢喜，开始想些小小的事情。她要把那个来打扫的女人辞了；她要自己擦窗子、掸家具上的灰、洗碗。明天她要去买几块方格布，做几条围裙。说不定梅布尔和孩子会来住几天；她要写信请他们来。
 她正在剪玫瑰，要把空下来的花瓶插满，这时她想起了保罗。他来到她的思念里，简简单单，就像伯特回来之前那样。她想着，要打电话请他下个星期天来，她要给他做一个蜜桃酥饼——想罢，她心头一暖，腮边现出一个酒窝。
+
+## XIX / 十九
+
+===Original===
+The shortcake was a triumph when she set it, steaming hot and oozing amber juice, on the table between them. “You certainly are a wonder, Helen!” Paul said, struck by its crumbling perfection. “Here we haven’t been in the house an hour, and with a simple twist of the wrist you give a fellow a dinner like this! Lucky we aren’t living a couple of centuries ago. You’d been burned for a witch.” His eyes, resting on her, were filled with warm light.
+Already he seemed to irradiate a glow of contentment; the hint of sternness in his face had melted in a joy that was almost boyish, and all day there had been a touch of possessive pride in his contemplation of her. It intoxicated her; she felt the exhilaration of victory in her submission to it, and a sense of her power over him gave sparkle to her delight in his nearness.
+Her bubbling spirits had been irrepressible; she had flashed into whimsicalities, laughed at him, teased him, melted into sudden tendernesses. Together they had played with lighthearted absurdities, chattering nonsense while they explored a rocky canyon in Alumn Rock Park, a canyon peopled only with bright-eyed furtive creatures of the forest whisking through tangled underbrush and over fallen logs. They had looked at each other with dancing eyes, smothering bursts of mirth like children hiding some riotous joke, when they came down into the holiday crowd around the hotdog counters at the park gate, and side by side with Portuguese and Italians, they had bought ice-cream cones from a hurdy-gurdy and listened to the band.
+Now she looked at him across her own dinner-table, and felt that the last touch of perfection had been given a happy day. She laughed delightedly.
+
+===Chinese===
+那张酥饼真是一场胜利——她把它端上桌时还热气腾腾，渗着琥珀色的果汁，摆在两人中间。「你可真是个奇才，海伦！」保罗说，它那酥松欲碎的完美令他叹服。「咱们进家门还不到一个钟头，你手腕轻轻一转，就给一个家伙变出这样一顿晚餐！幸亏咱们不是活在两百年前，要不然你准会被当女巫烧死。」他凝视着她的那双眼睛里，盛满了温暖的光。
+他仿佛已经在向外散发着满足的光辉；他脸上那一点严峻的痕迹，已在一种近乎孩子气的欢快里融化了，而一整天，他端详她时总带着一丝占有者的骄傲。这使她陶醉；她在对他的顺从里尝到胜利的兴奋，而那种自己能左右他的感觉，又给她因他亲近而生的喜悦添上了光彩。
+她那冒泡般欢腾的心绪按捺不住；她时而迸出奇思妙想，时而笑话他、逗弄他，时而又突然化作绵绵的柔情。他们一起玩着轻飘飘的傻把戏，一边胡言乱语，一边探进阿拉姆岩公园（Alumn Rock Park）里一道岩石嶙峋的峡谷——谷中只住着林间那些眼睛发亮、行动诡秘的小生灵，窜过缠结的灌木丛，越过倒伏的树干。当他们下到公园大门口围着热狗柜台的假日人群里时，两人相视而望，眼睛闪闪的，像藏着什么闹腾笑话的孩子一样憋着笑；他们和葡萄牙人、意大利人并肩站着，从手摇风琴摊车上买了蛋卷冰淇淋，听乐队演奏。
+此刻她隔着自家的餐桌望他，觉得这个快乐的日子已被添上最后一笔圆满。她快活地笑了。
+
+===Original===
+“It’s a funny thing when you think of it,” he went on, pouring cream over the fruity slices. “Here you’re working all week in an office﻿—just about as good a little business woman as they make ’em, I guess﻿—and then on top of it you come home and cook like mother never did. It beats me.”
+“Well﻿—you see I like to cook,” she said. “It’s recreation. Lots of successful business men are pretty good golf players. Besides I’m not a business woman any more. I’ve left the office. Shall I pour your coffee now?”
+“Left the office!” he exclaimed. “What for? When?”
+“The other day. I don’t know why. I felt﻿—oh, I don’t know. I just quit. Why, Paul!” She was startled by his expression.
+
+===Chinese===
+「仔细想想还真是有意思，」他接着说，一面往那些浸透果汁的饼块上浇着奶油。「你瞧，你一整个星期都在办公室里上班——我看差不多是顶出色的小女商人了——可除此之外，你回到家还能做饭，做出连妈妈都从来没做出过的饭菜。我真想不透。」
+「这个嘛——你知道，我喜欢做饭，」她说。「这是消遣。好多成功的实业家高尔夫也打得挺棒呢。再说我已经不是女商人了。办公室的职我辞掉了。现在就给你倒咖啡吗？」
+「辞了职！」他叫了起来。「为什么？什么时候？」
+「前几天。我也不知道为什么。我就是觉得——哦，说不清。我就是不干了。怎么了，保罗！」他的神情把她吓了一跳。
+
+===Original===
+“Well﻿—it would rather surprise anybody,” he said. “A sudden change like this. You didn’t give me any idea﻿—” There was a shade of reproach in his tone, which shifted quickly to pugnacity. “That partner of yours﻿—what’s-his-name? He hasn’t been putting anything over on you?”
+“Why, no, of course not! I just made up my mind to stop selling land. I’m tired of it. Besides, it looks as though there’d be a slump in the business.”
+“Well, you can’t tell. However, you may be right,” he conceded. He smiled ruefully. “It’s going to be pretty hard on me, though﻿—your quitting. It’s a long way to Masonville.”
+“To Masonville?” she repeated in surprise.
+“Aren’t you going there?”
+
+===Chinese===
+「嗯——这确实会让谁都要吃一惊，」他说。「这样突然的变化。你事先一点口风也没向我露——」他语气里带着一丝责备，随即又转为好斗。「你那位合伙人——叫什么来着？他没在你身上耍什么花招吧？」
+「哪儿的话，当然没有！我只是拿定主意不再卖地了。我干腻了。再说，这行生意看来要萧条。」
+「嗯，这可说不准。不过，也许你是对的。」他让步道，随即苦笑了一下。「只是你这辞职，对我可够狠的——梅森维尔离这儿可不近。」
+「去梅森维尔？」她诧异地重复道。
+「你不是要上那儿去吗？」
+
+===Original===
+“Why on earth should I go to Masonville?” She caught at the words, not quite quickly enough to stop them. “Oh, I know﻿—my mother. Of course. But, to tell the truth, Paul, I’m fond of her and all that, you know I’ve been up to see her a good many times﻿—but after all we’ve been apart a long time, and my life’s been so different. She doesn’t exactly know what to make of me. I honestly don’t think either of us would be very happy if I were to go back there now. She has Mabel, you know, and the baby. It isn’t as though﻿—” Floundering in her explanations, she broke through them, with a smile, to frankness. “As a matter of fact, I never even thought of going back there.”
+There was bewilderment in his eyes, but he repressed a question.
+“Just as you like, of course. Naturally I supposed﻿—but I’m glad you aren’t going. Two lumps, please.”
+“As though I wouldn’t remember!” she laughed. But as she dropped the sugar into his cup and tilted the percolator, a memory flashed across her mind. She saw him sitting at a little table in a dairy lunchroom, struggling to hide his embarrassment, carefully dipping two spoonsful of sugar from the chipped white bowl, and the memory brought with it many others.
+
+===Chinese===
+「我到底为什么要去梅森维尔？」她想拦住话头，却不够快，话已经出了口。「哦，我知道了——我妈。当然啦。可是，说实话，保罗，我是爱她的，这不用提，你知道我上去看过她好多趟——可我们毕竟分开这么久了，我的生活又变得这样不一样。她简直有点不知道该拿我怎么办。老实说，我要是这会儿回去，我们俩谁都不会太快乐的。她有梅布尔呢，你知道，还有小宝宝。总不至于——」她在解释里扑腾着，终于带着一笑冲破它们，坦白起来。「事实上，我压根儿就没想过回那儿去。」
+他眼里有一层困惑，但他把一个疑问压了下去。
+「当然随你喜欢。我自然是这么以为的——不过你没去倒让我高兴。请来两块方糖。」
+「好像我会不记得似的！」她笑了。可是当她把糖块放进他杯里、侧起咖啡壶的时候，一段记忆掠过她的心头。她看见他坐在一家奶品简餐馆的小桌旁，竭力掩饰自己的窘迫，从磕了口的白碗里小心地舀出两匙糖——这段记忆还带来了许许多多别的记忆。
+
+===Original===
+The iridescent mood of the afternoon was gone, and reaching for the deeper and more firm basis of emotion between them, she braced herself to speak of another thing she had not told him.
+Constraint had fallen upon them; they were separated by their diverging thoughts, and uneasily, with effort, they broke the silence with disconnected scraps of talk. Time was going by; already twilight crept into the room, and looking at his watch, Paul spoke of his train. Helen led the way to the porch, where the shade of climbing rose-vines softened the last clear gray light of the day. There was sadness in this wan reflection of the departed sunlight; the air was still, and the creaking of the wicker chair, when Helen settled into it, the sharp crackle of Paul’s match as he lighted his after-dinner cigar, seemed irreverently loud. With a sudden keen need to be nearer him, Helen drew a deep breath, preparing to speak and to clear away forever the last barrier between them.
+But his words met hers before they were uttered.
+“What are you going to do, then, Helen?﻿—If you aren’t going home?” he added, before her uncomprehension.
+“Oh, that! Why﻿—I haven’t thought exactly. I’d like to stay at home, stay here in my own house. There’s so much to do in a house,” she said, vaguely. “I’ve never had time to do it before.”
+
+===Chinese===
+午后那种流光溢彩的心境已经消逝，她朝两人之间更深沉、更坚实的感情根基靠去，振作起来，要把另一件没告诉过他的事说出来。
+拘束之感落到了他们身上；两人被各自岔开的心思隔开，局促不安地、费着力气，用东拉西扯的碎语打破沉默。时间在流逝；暮色已经悄悄爬进屋里，保罗看了看表，提起他要赶的火车。海伦带头走到门廊上，攀缘蔷薇藤的浓荫，把这一天最后一片清亮的灰色天光滤得柔和了。这逝去阳光的黯淡返照里含着一种悲凉；空气纹丝不动，海伦坐进藤椅时藤椅的吱呀声、保罗点饭后雪茄时火柴刺耳的哧响，都显得放肆地响。怀着一种要挨近他的突然而强烈的需要，海伦深深吸了口气，准备开口，把两人之间最后一道屏障永远清除掉。
+可她的话还没出口，就迎上了他的话。
+「那么，你打算做什么呢，海伦？——要是你不回家的话？」面对她茫然的神情，他补了一句。
+「哦，那个呀！这个——我还没细想。我想待在家里，待在我自己的房子里。一座房子里有那么多事可做呢。」她含含糊糊地说。「我以前从来抽不出工夫做这些。」
+
+===Original===
+His voice was indulgent.
+“That’ll be fine! It’s just what you ought to have a chance to do. But, see here, Helen, of course it’s none of my business yet, in a way, but naturally I’d worry about it. It takes an income to keep up a house, you know. I’d like﻿—you know everything I’ve got is﻿—is just the same as yours, already.”
+“Paul, you dear! Don’t worry about that at all. If I needed any help I’d ask you, truly. But I don’t.”
+“Well, we might as well look at it practically,” he persisted. “It’s going to figure up maybe more than you think to keep this house going. Not that I want you to give it up if you’d rather stay here,” he parenthesized, quickly. “I’d rather have you here than in Masonville, and I’d rather have you in Ripley than here, for that matter. Say, why couldn’t you come down there? I could fix up that little bungalow on Harper Street. And everyone knows you’re an old friend of mother’s.”
+
+===Chinese===
+他的声音是纵容的。
+「那太好了！这正是你该有机会做的事。不过，听我说，海伦，从某种意义上讲，这当然还不关我的事，可我自然会惦记。你知道，维持一座房子得有一份收入。我想——你知道，我所拥有的一切——已经——就跟是你的一样了。」
+「保罗，你这可爱的人儿！千万别为这个操心。我要是需要什么帮助，会向你开口的，真的。可我不需要。」
+「唉，咱们不如从实际出发来看这事，」他坚持道。「维持这座房子，算起账来也许比你以为的要多。倒不是我要你放弃它，你要是宁愿待在这儿——」他赶紧插了一句。「我宁可你在这儿，也不愿你在梅森维尔，而且说实在的，我宁可你在里普利，也不愿你在这儿。哎，你何不干脆搬下来住呢？我可以把哈珀街（Harper Street）上那座小平房收拾出来。反正人人都知道你是妈妈的老朋友。」
+
+===Original===
+“I might do something like that,” she said at random. She was troubled by the knowledge that their hour was slipping past and the conversation going in the wrong direction.
+“It would cost you hardly anything to live there. And we could﻿—”
+“Yes,” she said. “I’d love that part of it. You know how I’d like to see you every minute. But there’s plenty of time. I’ll think about it, dear.”
+“That’s just the point. There is so much time. A whole year and more before I can﻿—and it would be just like you to half starve yourself and never say a word to me about it.”
+“O Paul!” she laughed, “you are so funny! And I love you for it. Well, then, listen. I have a little over twelve hundred dollars in the bank. Not much, is it, to show for all the years I’ve been working? But it will keep me from growing gaunt and hollow-eyed for lack of food, quite a little while. And if I really did need more there’s a whole world full of money all around me, you know. So please don’t worry. I promise to eat and eat. I promise never to stop eating as long as I live. Regularly, three times a day, every single day!”
+
+===Chinese===
+「我也许可以那样办。」她随口应道。他们的时光正在溜走，谈话却越走越偏，这让她心烦意乱。
+「住在那儿，你几乎花不了什么钱。而且咱们还可以——」
+「是啊，」她说。「那一点我最喜欢了。你知道我多想每分钟都见着你。可时间还多着呢。我会考虑的，亲爱的。」
+「问题恰恰在这儿。时间太多了。还得整整一年还多我才能——而你偏偏就是那种人，会让自己饿个半死，却对我一个字也不提。」
+「哦，保罗！」她笑了。「你这人真逗！我就是爱你这一点。那好，你听着。我在银行里存着一千二百多美元。不算多，是吧，就当是我干了这么些年的凭证？可它足够让我好一阵子不至于饿得面黄肌瘦、眼窝深陷了。再说我真要是还需要更多，你知道，我周围可是满满一世界的钱呢。所以请别担心。我保证吃了又吃。我保证只要活着就不停嘴。规规矩矩，一天三顿，一天也不落下！」
+
+===Original===
+“All right,” he said. His cigar-end glowed red for a minute through the gathering dusk. She put her hand on his sleeve, and it moved beneath her fingers until its firm, warm grip closed over them. Palm against palm and fingers interlaced, they sat in silence. “It’s going to be a long time,” he said. After a long moment he added gruffly, “I suppose you’ve﻿—begun the thing﻿—seen a lawyer?”
+“I’m going to, this week. I﻿—hate to﻿—somehow. It’s so﻿—”
+“You poor dear! I wish to heaven you didn’t have to go through it. But I suppose it won’t be﻿—there won’t be any trouble. Tell me, Helen, honestly. You do want to do it? You aren’t keeping﻿—anything from me?”
+“No. I do want to. But there’s something I’ve got to tell you. He’s come back.” He was instantly so still that his immobility was more startling than a cry. At the faint relaxing of his hand, her own fled, and clenched on the arm of her chair. Quietly, in a voice that was stiff from being held steady, she told him something of her interview with Bert. “I thought you ought to know. I didn’t want you to hear it from someone else.”
+
+===Chinese===
+「好吧。」他说。透过渐浓的暮色，他的雪茄烟头红亮了一阵。她把手搭在他袖子上，那条手臂在她指下动了动，直到它坚定而温暖的握持覆住了她的手指。掌心贴着掌心，手指交扣着，两人默默坐着。「那会是很长的一段时间。」他说。过了好一会儿，他粗声粗气地补了一句：「我想你已经——把那件事办起来了——见过律师了？」
+「这星期就去办。我——不知怎么——真不愿意。这事太——」
+「你这可怜的宝贝！我求老天爷别让你受这个罪。不过我想不至于——不会有什么麻烦的。告诉我，海伦，说老实话。你确实是想办这件事的吧？你没有——瞒着我什么事吧？」
+「没有。我确实是想办的。可有件事我得告诉你。他回来了。」他霎时僵住了，那份纹丝不动比一声喊叫更吓人。他的手微微一松，她自己的手便抽了回去，攥在椅子扶手上。她平静地、用一种因强自稳住而发僵的声音，把她同伯特见面的情形讲了一些给他听。「我想你应该知道。我不愿意你从别人嘴里听说这事。」
+
+===Original===
+“I’m glad you told me. But﻿—don’t let’s ever speak of him again.” His gesture of repugnance flung the cigar in a glowing arc over the porch railing, and it lay a red coal in the grass.
+“I don’t want to.” She rose to face him, putting her hands on his shoulders. “But, Paul, I want you to understand. He never was anything to me, really. Nothing real, I mean. It was just because I was a foolish girl and lonely and tired of working﻿—and I didn’t understand. We never were really *married*.” She stumbled among inadequate words, trying to make him feel what she felt. “There wasn’t any reality between us, any real love, nothing solid to build a marriage on. And I think there is between you and me.”
+“The only thing I want,” he said, his arms around her, “the only thing I want in the world is just to take you home and take care of you.”
+She kissed him, a hushed solemnity in her heart. He was so good, so fine and strong. With all her soul she longed to be worthy of him, to make him happy, to be able to build with him a serene and beautiful life.
+
+===Chinese===
+「你告诉了我，我很高兴。不过——咱们往后别再提他了。」他嫌恶地一挥手，把那支雪茄划出一道亮弧，甩过门廊栏杆，落在草地上，成了一块红炭。
+「我也不想提。」她站起来面对他，双手扶上他的肩。「可是，保罗，我要你明白。他其实从来什么都不是，真的。我是说，没有一点真实的分量。那不过因为我是个傻姑娘，又孤单，又干工作干累了——而我又不懂。我们从来没有真正*结过婚*。」她在词不达意的字句间磕磕绊绊，想让他感受到她的感受。「我们之间没有任何真实的东西，没有真正的爱情，没有任何可以拿来筑起一桩婚姻的坚实基础。而我想，你和我之间是有的。」
+「我唯一想要的，」他说着，双臂搂住她，「这世上我唯一想要的事，就是把你带回家，好好照顾你。」
+她吻了他，心里怀着一种屏息的庄严。他是这样善良，这样美好而坚强。她全心全意地渴望配得上他，渴望让他幸福，渴望能和他一起筑起一种宁静而美满的生活。
+
+---
+
+===Original===
+The days went by with surprising slowness. In the mornings, waking with the first twittering of the birds in the vines over the sleeping porch, she started upright, to relax again on the pillows and stretch luxuriously between the cool sheets, with delicious realization that the whole, long day was hers. But her body, filled with energy, rebelled at inaction. She rose, busying her mind with small plans while she dressed and breakfasted. At ten o’clock she could think of nothing more to do to the house or the garden, and still time stretched before her, prolonged indefinitely, empty.
+The house, lamentably failing as an occupation, became a prison. She escaped from it to the streets. She shopped leisurely, comparing colors and fabrics and prices, seeking the bargains she had been obliged to forego while she was working. An afternoon spent in this way might save her a dollar, and her business sense grinned at her sardonically. She might meet an acquaintance, a woman who lived near her, and over ices elaborately disguised with syrups and nuts they could talk of the movies, the weather, the stupidities of servants. Time had become an adversary to be destroyed as pleasantly as possible. In the long, lazy afternoons she sat on a neighboring porch, listening to talk about details, magnified, distorted, handled over and over again, and while her fingers were busy at an embroidery hoop, stitching bits of thread back and forth through bits of cloth, her mind yawned with boredom.
+At night, letting down her hair, she looked back at a day gone from her life, a day spent in sweeping and dusting and making pleasant a house that must be swept and dusted and made pleasant on the morrow, a day that had accomplished several inches of scalloping on a tablecloth, and she was overwhelmed with a sense of futility. “After all, I’ve rather enjoyed it,” she said. “To enjoy a day﻿—what more can one do with it?” The argument rang hollow in her mind, answered only by an uneasy silence.
+
+===Chinese===
+日子过得慢得出奇。清晨，她随着睡廊上方藤蔓间最早啁啾的鸟鸣醒来，猛地坐起身，随即又放松在枕头上，在凉爽的被单间舒舒服服地伸个懒腰，美滋滋地意识到这长长的整整一天都属于她。可是她那充满精力的身体不肯安于无所事事。她起了床，一边穿衣吃早饭，一边让脑子里装满小小的打算。到了十点钟，她已经想不出这房子或园子还有什么可收拾的了，而时间仍在她面前延展开去，无限地拖长，空空荡荡。
+这房子作为一项营生，可悲地失了职，变成一座监狱。她从那儿逃到街上。她从容地购物，比较颜色、料子和价钱，寻觅那些她上班时不得不割舍的便宜货。这样打发掉一个下午，也许能给她省下一块钱，她的生意头脑便朝她讥诮地咧嘴一笑。她也许会碰上一个熟人，一位住在近处的太太，两人对着浇了糖浆、撒了果仁、装点得煞费苦心的冰淇淋，谈谈电影，谈谈天气，谈谈佣人们的蠢事。时间已经变成一个敌人，得尽量快活地把它消灭掉才好。在一个个漫长而懒洋洋的下午，她坐在邻居家的门廊上，听人谈论种种细故——被放大、被歪曲、翻来覆去摆弄了无数遍的细故——她的手指忙着绣花绷子，让一缕缕线在一方方布上来回穿引，而她的脑子却无聊得直打呵欠。
+夜里，放下长发，她回望从自己生命里又过去的一天——一天用来扫扫擦擦，把一座房子拾掇得舒舒服服，而明天这房子还得再扫、再擦、再拾掇；一天下来，成果是桌布上多绣出几寸荷叶边——她被一种徒劳之感淹没了。「不管怎么说，这一天我过得还挺快活。」她说。「把一天用来享受——除此之外，人还能拿它怎么办呢？」这番道理在她心里回响，空洞洞的，只有一种不安的沉默回答它。
+
+===Original===
+If she were with Paul the days would mean more, she told herself. But it seemed best to remain in San José until the first legal formalities were done. The case, her lawyer told her, would come on the court calendar in four or five weeks. She would have no difficulty in getting a decree. “But can’t you charge something to make it more impressive? No violence? He never hit you or threw anything at you?” The lawyer’s eyes filled with a certain eagerness. Wincing, she told him with cold fury that she would charge nothing but desertion. No, she wanted no alimony. When, disappointed, he had jotted these details on a pad and tried with professional jocularity to make her smile, she escaped, shrinking with loathing.
+Something like this she must endure again, upon a witness-stand in open court. Better to face it alone, to finish it and push it behind her into the past before she went to Ripley to meet the shrewd interest of Mrs. Masters and the warmth of Paul’s sympathy. Meantime her life seemed motionless as a treadmill is motionless, and a vague irritation nagged at her nerves.
+She began to frequent the public library. In a locked room, to which the librarian gave her the key after an embarrassed scrutiny, she found on forbidden shelves a history of marriage, and curled among the cushions on her window-seat, she spent an afternoon absorbed in tracing that institution from the first faint appreciation of the property value of women into the labyrinth of custom and morality to which it led. She became interested in marriage laws, and discovered with amazement the contracts so blithely entered upon by men and women who would not so unquestioningly subscribe to any other legal agreement. When she wearied of this subject, she turned to others and, with an interest sharpened by the European news, she devoured history and floundered beyond her depths in economics. She bought a French dictionary and grammar and, finding them but palely alluring in themselves, she boldly attacked *La Livre de Mon Ami*, digging the meaning from its charming pages eagerly as a miner washing gold. But the nights found her still haunted by a restlessness as miserable and vague as that of unused muscles. “I wish I were doing something!” she cried.
+
+===Chinese===
+要是和保罗在一起，这些日子就会更有意义些，她对自己说。可是最好还是留在圣何塞，等头几道法律手续办完。她的律师告诉她，案子过四五个星期就会排上法庭的日程。她拿到判决不会有任何困难。「可你就不能指控点什么，好让案子更有分量些？没有暴力？他从来没打过你，也没朝你摔过什么东西？」律师的眼睛里涌起一种热切。她皱了皱眉，带着冰冷的怒意告诉他，除了遗弃，她什么也不控。不，她不要赡养费。他失望地把这些细节记在便笺簿上，又拿出职业性的打趣想逗她一笑，她却怀着厌恶缩着身子走掉了。
+这样的场面，她还得上公开法庭的证人席再忍受一遍。最好独自去面对它，把它了结，推到身后、推进过去，然后再去里普利，去面对马斯特斯太太精明的关注和保罗同情的暖意。这期间，她的生活仿佛像踏车一样原地不动，一种说不清的烦躁啃噬着她的神经。
+她开始常去公共图书馆。在一间上锁的房间里——图书管理员把她尴尬地打量一番之后，才把钥匙交给她——她在不对外开放的书架上找到一部婚姻史，于是蜷在窗座的一堆软垫间，用一下午的工夫专心致志地追溯这个制度：从人们最早隐约认识到妇女的财产价值起，一路追进它所通向的那座习俗与道德的迷宫。她对婚姻法发生了兴趣，惊讶地发现，男男女女竟会那样轻快地签下这种契约，而对任何别的法律协议，他们可绝不会这样不加疑问地认可。这个题目读腻了，她便转向别的；欧洲的新闻磨利了她的兴味，她狼吞虎咽地读历史，又在经济学里蹚到了深过头顶的地方。她买了一部法语词典和一本语法书，觉得它们本身淡而无味，便大胆地攻起了《友人之书》（*La Livre de Mon Ami*），像淘金的矿工一样，急切地从它迷人的书页里淘取意义。可是到了夜里，她仍被一种不安纠缠着，那不安像久不使用的肌肉的酸胀，又难受，又说不清。「真希望我在做着点什么！」她喊道。
 
 ## XX / 二十
 

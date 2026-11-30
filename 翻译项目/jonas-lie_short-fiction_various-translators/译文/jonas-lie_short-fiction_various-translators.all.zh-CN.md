@@ -1,130 +1,616 @@
-## The Huldrefish7 / 哈尔德鱼7（huldrefisk）
+## Foreword / 前言
 
 ===Original===
-It was such an odd trout that Nona hauled in at the end of his fishing-line. Large and fat, red spotted and shiny, it sprawled and squirmed, with its dirty yellow belly above the water, to wriggle off the hook. And when he got it into the boat, and took it off the hook, he saw that it had only two small slits where the eyes should have been.
-
-It must be a huldrefish, thought one of the boatmen, for rumour had it that that lake was one of those which had a double bottom.
-
-But Nona didn’t trouble his head very much about what sort of a fish it was, so long as it was a big one. He was ravenously hungry, and bawled to them to row as rapidly as possible ashore so as to get it cooked.
-
-He had been sitting the whole afternoon with empty lines out in the mountain lake there; but as for the trout, it was only an hour ago since it had been steering its way through the water with its rudder of a tail, and allowed itself to be fooled by a hook, and already it lay cooked red there on the dish.
+This edition of Jonas Lie’s *Short Fiction* was produced from two translations. “The Grey” was translated by *Littel’s Living Age* and published in 1879. “The Fisherman and the Draug,” “Jack of Sjöholm and the Gan-Finn,” “Tug of War,” “ ‘The Earth Draws,’ ” “The Cormorants of Andvaer,” “Isaac and the Parson of Brönö,” “The Wind-Gnome,” “The Huldrefish,” “Finn-Blood,” “The Homestead Westward in the Blue Mountains” and “ ‘It’s Me’ ” were translated by Robert Nisbet Bain and published in *Weird Tales from Northern Seas* in 1893.
 
 ===Chinese===
-诺纳（Nona）从钓线末端拽上来的，是一条好生古怪的鳟鱼。它又大又肥，红斑点点，鳞光闪闪，肚皮泛着脏黄翻出水面，扑腾扭动，直想甩脱钓钩。待他把鱼拽进船里，从钩上摘下，这才看见那本该长眼睛的地方，只有两道细细的窄缝。
-
-船夫中有一人心想，这准是条哈尔德鱼，因为传闻说，那湖是有着双层湖底的湖泊之一。
-
-可诺纳并不怎么操心这鱼是什么来路，只要个头大就行。他饿得发慌，扯着嗓子喊他们拼命把船往岸边划，好赶紧把鱼煮了吃。
-
-他整个下午都守着空空的钓线，坐在那片山中湖上；至于那条鳟鱼，一个钟头之前还在水里摆着舵一般的尾鳍游动，被一枚鱼钩诓骗上手，这会儿却已红彤彤地煮熟，躺在盘子里了。
+本版约纳斯·利（Jonas Lie）的《短篇集》由两种译本编成。《灰马》一篇由《利特尔氏活时代》（Littel’s Living Age）译出，1879 年发表。《渔夫与德劳格》《舍霍尔姆的杰克与甘-芬恩》《拔河》《“大地在拉扯”》《安德沃尔的鸬鹚》《艾萨克与布伦讷的牧师》《风精》《哈尔德鱼》《芬恩之血》《蓝山以西的农庄》与《“是我”》诸篇，均由罗伯特·尼斯贝特·贝恩（Robert Nisbet Bain）译出，1893 年收录于《北方诸海怪谈》（Weird Tales from Northern Seas）出版。
 
 ===Original===
-But now Nona recollected about the strange eyes, and felt for them, and pricked away at its head with his fork. There was nothing but slits outside, and yet there was a sort of hard eyeball inside. The head was strangely shaped, and looked very peculiar in many respects.
-
-He was vexed that he had not examined it more closely before it was cooked; it was not so easy now to make out what it really was. It had tasted first-rate, however, and that was something.
-
-But at night there was, as it were, a gleam of bright water before his eyes, and he lay half asleep, thinking of the odd fish he had pulled up.
-
-He was in his boat again, he thought, and it seemed to him as if his hands felt the fish wriggling and sprawling for its life, and shooting its snout backwards and forwards to get off the hook.
+Hendrik Kaiber
+Santa Maria, Brazil, January 2025
 
 ===Chinese===
-这时诺纳才想起那双古怪的眼睛，便用手指去摸索，又拿叉子在鱼头上戳戳点点。外头只有一道道细缝，里头却似乎藏着一颗硬硬的眼球。那鱼头形状古怪，处处透着蹊跷。
+亨德里克·凯贝尔
+巴西圣玛丽亚，2025 年 1 月
 
-他懊恼没趁鱼下锅之前细看个明白；如今可不容易弄清它到底是什么了。好在滋味极佳，这也算得一点安慰。
-
-可是到了夜里，他眼前仿佛有一片明亮的水光浮动，他半睡半醒地躺着，思量着自己钓上来的那条怪鱼。
-
-他觉得自己又坐回了船上，那鱼垂死挣扎、上下扑腾的动静似乎还在手上，鱼吻一探一缩，只想着甩脱钓钩。
+## The Grey / 灰马
 
 ===Original===
-All at once it grew so heavy and strong that it drew the boat after it by the line.
 
-It went along at a frightful speed, while the lake gradually diminished, as it were, and dried up.
+Near the Nordfjord is a mountain called Birkberg, on whose slope, almost like pictures on a wall, hang the small buildings of the farm of Strömshagen. Through the ravine below rushes a wild mountain torrent, over which a few unhewn logs serve as a bridge for man and horse. On the opposite side, farther down, on more level ground, is the Evjenfarm,1 which takes its name from the river that here rests from its mad career in a little bay sheltered by birch-trees.
 
-There was an irresistible sucking of the water in the direction the fish went, which was towards a hole at the bottom of the lake like a funnel, and right into this hole went the boat.
+A short distance from the bridge over the ravine, behind the hill, there was, at the time our story begins, a piece of land overgrown with bushes, which for years had been the cause of dispute between the two farms. The road to it had been barred by Jon Evjen2 twenty years before with three hedges, which looked very dry and fragile, it is true, but were recognized by the law as a sign of possession authenticated by years, and the land was given to Evjen.
 
-It glided for a long time in a sort of twilight along a subterranean river, which dashed and splashed about him. The air that met him was, at first, chilly and cellar-like; gradually, however, it grew milder and milder, and warmer and warmer.
+This lawsuit impoverished the owner of Strömshagen, who dying left the estate, loaded with debt, to his widow and son Gjermund, a lad of twenty-two. He was a sturdy youth, with dark hair, heavy eyebrows, and a full, but clever, intelligent face. His fault was a proneness to sudden fits of anger, and a readiness to assert his rights with his fist, when fair words might have served his purpose. Besides, he was much prouder than he seemed, and in trading often thought that people would hardly have dared take advantage of him, if he had been a rich landowner.
+
+An air of prosperity pervaded Evjen. The oldest daughter’s name was Sigrid; she was tall, fair, remarkably beautiful, and moreover very skilful in household work, with a quiet manner in which was a certain innate dignity. Whenever she spoke, her words were kind and sensible; she had the ruling voice in the family council. Everyone said she looked like the heiress of a large estate, and there was no lack of suitors who offered them, but she refused all proposals. Her parents were displeased: either she did not wish to marry at all, or she showed less wisdom in this matter than in other things; but they let her have her will. Yet when one Sunday, on the way home from church, three of the richest peasants, who had vainly asked for Sigrid’s hand, walked stiffly and proudly past them, old Jon Evjen could not help saying, “it seemed to him she would reject all her suitors till there was nobody left except that brawler Gjermund Strömshagen, who could scarcely support himself on his farm.” At these words Sigrid grew scarlet and left the room. When she returned, it was evident that she had been weeping. Jon guessed that it was on account of his reproof, and almost regretted it, but said nothing.
 
 ===Chinese===
-冷不防那鱼变得沉重无比、力大无穷，竟拽着钓绳把船也拖走了。
 
-船以骇人的速度飞驶，那湖却仿佛渐渐收缩，渐渐干涸。
+北峡湾（Nordfjord）附近有一座山，名叫比尔克山（Birkberg），山坡上，斯特伦斯哈根农庄（Strömshagen）的几栋小屋仿佛挂在墙上的一幅幅画。山下深谷里奔涌着一条狂野的山涧，几根未经斧凿的原木横在其上，权作人马通行的桥。对面再往下、地势平缓些的地方，是埃维延农庄（Evjenfarm）1——庄名得自那条河：一路狂奔的河水到这儿歇下脚来，泊在桦树掩映的一方小湾里。
 
-湖水朝着鱼游去的方向不可抗拒地倒灌过去——那头是湖底一个漏斗似的窟窿，船便径直灌进了窟窿里。
+故事开始的时候，谷上小桥过去不远、山冈背后，有一片灌木丛生的地，多年来一直是两家农庄争讼的根由。二十年前，约恩·埃维延（Jon Evjen）2用三道树篱拦断了通往那片地的路。那三道篱笆瞧着确实又干枯又脆薄，可法律认它是经年坐实的占地凭据，那片地便判给了埃维延。
 
-船沿一条地下河滑行了许久，四下昏昏蒙蒙，河水在他身边奔涌飞溅。迎面而来的空气起初阴冷，如同地窖；渐渐地却越来越温和，越来越暖。
+这场官司把斯特伦斯哈根的主人拖穷了。他死后，留给遗孀和儿子耶尔蒙德（Gjermund）的，是一份债务缠身的产业。耶尔蒙德那年二十二岁，是个壮实的小伙子，黑头发，浓眉毛，一张丰满却机敏聪明的脸。他的毛病是容易突然动怒，本可以好言了结的事，偏要抡拳头来主张自己的权利。再者，他比看上去骄傲得多，做买卖时常想：倘若自己是个有钱的庄主，人家未必敢这样占他的便宜。
+
+埃维延家却是一派兴旺气象。大女儿名叫西格丽德（Sigrid），高挑白皙，美貌出众，操持家务又十分能干，沉静的举止里自有一份天生的庄重。她开口说话时，言语总是和气在理；家里议事，说话算数的是她。人人都说她像大户人家的继承人，上门求亲的着实不少，可她一概回绝了。她爹娘心里不痛快：她要么压根儿不想嫁人，要么在这件事上不如别的事有见识；不过他们还是由着她。可是有一个礼拜天，从教堂回家的路上，三户曾求亲而不得的最有钱的农家，挺胸凸肚、神气活现地从他们身边走过，老约恩·埃维延忍不住说：照他看，她要这样把求亲的一个个都回绝下去，最后剩下的就只有那个打架佬耶尔蒙德·斯特伦斯哈根了，他那份产业连自己都快养不活了。西格丽德听了这话涨红了脸，起身出了屋。等她回来，一看便知她哭过。约恩猜是为了他那番责备，几乎有点后悔，可什么也没说。
 
 ===Original===
-The stream now flowed along calmly and quietly, and broadened out continually till it fell into a large lake.
 
-Beyond the borders of this lake, but only half visible in the gloom, stretched swamps and morasses, where he heard sounds as of huge beasts wading and trampling. Serpent like they rose and writhed with a crashing and splashing and snorting amidst the tepid mud and mire.
+Gjermund and Sigrid had often played together as children; they had met sometimes above by the bridge, sometimes below on the level shore of the bay. Their parents, however, had been less intimate, as they were not related, and their summer pastures were far away from each other. The farms, too, were not so near as would probably be supposed at the first glance, for the real bridge over the river was much farther below, at a place where the road from Evjen turned down to the fjord. Only a foot or bridle path led to it from Strömshagen.
 
-By the phosphorescent gleams he saw various fishes close to his boat, but all of them lacked eyes.
+The children, however, as has already been mentioned, had often played together. When Sigrid, who was three years younger, appeared under the birches on the shore, Gjermund was soon standing with his fishing-rod on the other side. From a cliff, beneath which the stream was somewhat narrower, he could swing himself by the aid of his pole to the lower side; there he built houses for her and made ponds, till it was time for him to return home across the lore bridge. She went with him to that point, but was forbidden to cross. It would be dangerous, her father said, and besides she had nothing to do on the other side.
 
-And he caught glimpses of the outlines of gigantic sea-serpents stretching far away into the darkness. He now understood that it was from down here that they pop up their heads off the coast in the dog days when the sea is warm.
+When the lawsuit came they met more rarely, but always had an eye on each other, even when in course of time they grew up. The Birkberg is so much higher than the Evje alp, that Gjermund could overlook it; in summer he looked like a mere speck on the rocks, but she could distinguish him. Besides Gjermund was an active hunter, and they often met out of doors; then there was always a great deal to be said. On the way to church the opportunity was less favorable, but even then they frequently found means to exchange a few words.
+
+At this time Gjermund had a grey horse, of which he was not a little proud. It was uncommonly well-formed, with a broad chest, slender limbs, and a graceful head, with large eyes, and small, pointed ears. It had been raised on the estate from a foal, was now eight years old, and on account of its color always called “the Grey.”
 
 ===Chinese===
-此刻水流已平缓沉静，一路不断展宽，最后注入一片大湖。
 
-湖岸之外，只在幽暗中隐隐绰绰露出一半的，是绵延的沼泽泥潭，他听得见巨兽跋涉踩踏的声响。它们蛇一般立起身子，在温热的泥淖里翻卷扭动，轰鸣四起，泥浆飞溅，鼻息喷吐。
+小时候，耶尔蒙德和西格丽德常在一处玩耍；他们有时在上头桥边相会，有时在下头小湾平坦的岸边。两家的爹娘却不怎么亲近，一来不是亲戚，二来两家的夏季牧场相隔很远。两座农庄也并不像乍一看那么近，因为河上真正的那座桥远在下游，在埃维延的大路拐向峡湾的地方。从斯特伦斯哈根到那里，只通一条步行骑马的小径。
 
-借着星星点点的磷光，他看见船边游着形形色色的鱼，可全都缺着眼睛。
+不过前面说过，两个孩子是常在一处玩的。小三岁的西格丽德一在岸边桦树下露面，耶尔蒙德很快便拿着钓竿站到对岸去了。有一处崖石，底下的河面略窄，他撑着钓竿一荡，就能荡到下游那一侧；他在那里替她搭房子、垒水池，直到该踩着原木桥回家的时候。她总陪他走到那地方，却不许过河。她父亲说，过去太危险，再说她到对岸去也没什么事可做。
 
-他还瞥见巨大海蛇的轮廓，远远地伸进黑暗深处。他这才明白：每逢三伏天海水转暖，它们在外海边探出头来，原来正是从这底下钻上去的。
+官司一起，两人见面就少了，可彼此总留着一双眼，后来长大了也是如此。比尔克山比埃维延的高山草场高出许多，耶尔蒙德从山上能望尽那边；夏天他成了岩壁上的一个小点，她却认得出他来。再说耶尔蒙德是个勤快的猎手，两人常在野外碰上，碰上了总有许多话可说。上教堂的路上机会差些，可即便那样，他们也常能寻着法子交换几句言语。
+
+这时候耶尔蒙德有一匹灰马，他颇引以为豪。那马生得出奇地好：胸膛宽阔，四肢修长，头颅俊秀，眼睛大，耳朵小而尖。它从小驹起就在庄里养大，如今八岁了，因为毛色，一直被唤作“灰马”。
 
 ===Original===
-The lindworm, with its flat head and duck’s beak, darted after fish, and crept up to the surface of the earth through the slimy ways of mire and marsh.
 
-Through the warm and choking gloom there came, from time to time, a cooling chilling blast from the cold curves and winds of the slimy and slippery greenish lichworm,38 which bores its way through the earth and eats away the coffins that are rotting in the churchyards.
+It was always a pleasure to Gjermund when the Grey, escaping from the mountain, neighed at the gate. The animal occasionally made such excursions, to see how matters were progressing at home; it was sure of getting a handful of salt, or some special dainty. It usually trotted to the stable door, accompanied by a barking dog, thrust its head into the familiar place, then wheeled around, tossing its neck so that the fluttering mane fell back from its eyes, cantered around the farmyard snuffing at first one thing and then another, and finally stopped at the door of the house. There it waited quietly to see what would come next; but if the delay was too long, its body gradually disappeared within the little entry, till nothing was visible on the stone flags outside except the hind legs and tail. The people in the house were obliged to drive the Grey out, before they could open the door of the room.
 
-Horrible shapeless monsters, with streaming manes, such as are said to sometimes appear in mountain tarns, writhed and wallowed and seized their prey in the fens and marshes.
+However the rest of the cattle might fare﻿—and in the spring the supply of fodder was often scanty enough, since here, as on many mountain farms, they kept too much stock﻿—the Grey was always fat and in good condition. It was well known, though never mentioned aloud, that the brownie in the stable had chosen the horse for his special favorite. For this reason the Grey always looked into the stable-door first when he came into the farmyard; besides he wore in his mane an elf-braid, which is an unfailing sign. No one ventures to undo this braid, because the animal will then become as thin as it was fat.
 
-And he caught glimpses of all sorts of humanlike creatures, such as fishermen and sailors meet and marvel at on the sea, and landsmen see outside the elfin mounds.
+The grey had also managed to make good friends at Evjen. When still a colt, roaming about the steep pasture by the river, Sigrid had often tossed bread to it across the stream. Since then, whenever it saw her, it always came neighing down the hill, and with raised head waited to see what was coming. If she then walked down the river bank, it followed along the opposite shore. Once it cautiously crossed the log bridge over the ravine and reached the Evjen farmyard, where Sigrid and her sisters gave it plenty of salt and bread. Although the owners of Strömshagen tried to prevent it, the memory of this feast was too tempting to the Grey for it not to find the way there again, in spite of fences.
+
+One summer afternoon, when it was standing in the farmyard, the youngest child crept to the open well and stretched its little arms over the edge. The Grey went up to the child, seized its little skirt with its teeth, and drew it some distance away. Since that time the animal had been privileged. Jon Evjen, though he did not like to have it come, never drove it away; but as soon as the graceful creature had been fed, it trotted quietly home.
 
 ===Chinese===
-那林德虫（lindworm）生着扁平的脑袋、鸭子似的喙，箭一般追猎游鱼，又顺着泥沼间的黏滑孔道爬上地面。
 
-温热窒闷的幽暗里，不时掠过一阵清凉砭骨的冷风，来自那尸蠕虫（lichworm）38冰冷盘曲、黏滑溜光的泛绿躯体——它在地下钻行，啃噬着教堂墓园里朽烂的棺木。
+每逢灰马从山上溜回来、在院门口嘶叫，耶尔蒙德心里总是欢喜。这牲口时不时来这么一趟，回家看看光景过得怎样；它笃定能得一把盐，或者点什么特别的吃食。它通常由一条吠着的狗陪着，小跑着奔向马厩，把脑袋探进那熟门熟路的地方，随即又转过身来，一甩脖颈，让飘拂的鬃毛从眼前撒开，绕着庄院一路小跑，这边嗅嗅，那边闻闻，末了在屋门口站住。它安安静静等着下文；可要是等得太久，它的身子便渐渐挤进门斗，到后来外面的石板上只剩下两条后腿和一条尾巴。屋里的人非得把灰马轰出去，才能打开房门。
 
-还有种种骇人的、不成形的怪物，披着纷披的鬃毛——据说山中小湖里有时会显出它们的踪影——正在沼地里翻滚扭动，攫取猎物。
+任凭旁的牲口日子怎么过——开春饲料常常紧得很，这里同许多山间农庄一样，牲口养得总是太多——灰马却总是膘肥体壮。马厩里的布朗尼小妖（brownie）把这匹马挑作了心头最爱，这是人人心知肚明、却从不高声说破的事。因为这个缘故，灰马一进庄院总是先朝厩门里张一张；况且它鬃毛里还编着一根精灵辫（elf-braid），那是万错不了的记号。谁也不敢去解这辫子，解了，这牲口就会瘦下去，先前有多肥，往后就会有多瘦。
 
-他还瞥见各式各样人形的生灵，正是渔民水手在海上遇见而啧啧称奇的那些，也是陆居之人在精灵丘（elfin mounds）外望见的那些。
+灰马在埃维延那边也交下了好朋友。它还是小驹的时候，常在河边陡峭的牧场上逛荡，西格丽德隔着河扔过多少回面包给它。打那以后，它一见她，总要嘶叫着跑下山来，昂着头等看有什么下文。她若沿着河岸往下走，它便顺着对岸一路跟。有一回它小心翼翼过了谷上的原木桥，一直进了埃维延的庄院，西格丽德和她的妹妹们给了它好些盐和面包。斯特伦斯哈根的主人家虽百般阻拦，可那顿盛宴的滋味对灰马实在诱人，任凭篱笆围拦，它总还能寻着路再去。
+
+一个夏日午后，它正站在庄院里，最小的孩子爬到敞开的井口边，把小胳膊伸过了井沿。灰马走到孩子跟前，用牙叼住她的小裙子，把她拽开了一段路。打那以后，这牲口便享上了特权。约恩·埃维延虽不乐意它来，却从不驱赶它；只是等这俊美的生灵吃饱了，它便安安静静小跑着回家去。
 
 ===Original===
-And, besides, that there was a soft whizzing and an endless hovering and swarming of beings, whose shapes were nevertheless invisible to the eye of man.
 
-Then the boat glided into miry pulpy water, where her course tended downwards, and where the earth-vault above darkened as it sank lower and lower.
+One day the log bridge broke down. According to an old custom between the farms each owner was to repair half; but when Gjermund crossed the stream to discuss the matter, Jon answered curtly he had no use for the bridge, and could not see why Gjermund needed it; if any road between the farms was wanted, there was the land way; the bridge had been built long ago before the other road was made.
 
-All at once a blinding strip of light shot down from a bright blue slit high, high, above him.
+Sigrid was standing at the well; she spoke to Gjermund as he passed, but did not come into the room. When he passed her again on his way home (she was now alone somewhat farther down the hill), he looked at her gravely.
 
-A stuffy vapour stood round about him. The water was as yellow and turbid as that which comes out of steam boilers.
+“The Grey can’t cross the ravine any more, Sigrid, your father wants nothing but the land road.”
+
+“That may be the shortest, Gjermund,” she answered gently.
 
 ===Chinese===
-此外，还有一种轻柔的飒飒声响，无数生灵悬浮不定、成群游动，它们的形骸却是人眼望不见的。
 
-随后船滑进了泥泞浆糊般的水里，航路一路朝下，头顶的地穹也越沉越低，越来越暗。
+有一天，原木桥塌了。按照两家间的老规矩，桥该一家修一半；可耶尔蒙德过了河去商量这事，约恩没好气地回说，这桥他用不着，也看不出耶尔蒙德要它做什么；两家之间若要通路，有旱路在；那桥是老早修的，比后来那条路还早。
 
-蓦地，一道刺目的光带从头顶极高极高处一条亮蓝的缝隙里直射而下。
+西格丽德正站在井边；耶尔蒙德走过时她跟他说了话，却没有进屋去。他往回走时又从她身边经过（这会儿她一个人站在再往下一些的山坡上），他神色凝重地望着她。
 
-四周弥漫着窒闷的水汽。水色黄浊，就像蒸汽锅炉里放出来的污水一般。
+“灰马再也过不了谷了，西格丽德，你爹只认旱路。”
+
+“旱路也许近些，耶尔蒙德。”她轻声答道。
 
 ===Original===
-And he called to mind the peculiar tepid undrinkable water which bubbles up by the side of artesian wells. It was quite hot. Up there they were boring down to a world of warm watercourses and liquid strata beneath the earth’s crust.
 
-Heat as from an oven rose up from the huge abysses and dizzying clefts, whilst mighty steaming waterfalls roared and shook the ground.
+“But so many use it now,” replied Gjermund bitterly, “I have no large estate to inherit like them.”
 
-All at once he felt as if his body were breaking loose, freeing itself, and rising in the air. He had a feeling of infinite lightness, of a wondrous capability for floating in higher atmospheres and recovering equilibrium.
+“I will wait, as you know,” she said in a still lower tone, with downcast eyes.
 
-And, before he knew how it was, he found himself up on the earth again.
+“God bless you for these words, Sigrid, I long to hear them oftener,” said Gjermund as he turned.
+
+Both were very pale, and could only exchange a few words in passing, but he took a wildflower she had held in her hand.
 
 ===Chinese===
-他想起自流井旁汩汩冒出的那种温吞而不可饮的水。这地方热得很。地面上的人们钻井而下，要凿通的正是地壳底下温水奔流、岩层如液的世界。
 
-烘炉一般的热气从巨大的深渊和令人目眩的裂罅里升腾上来，强大的蒸汽瀑布轰然咆哮，震得大地发颤。
+“可如今走那条路的人那么多，”耶尔蒙德苦涩地回道，“我不像他们，没有大产业可继承。”
 
-猛然间，他只觉自己的身体正在挣脱、松开，冉冉升上半空。他感到一种无限的轻盈，一种漂浮于高空大气、重获平衡的奇妙能力。
+“我等着，你知道的。”她垂着眼，声音压得更低。
 
-不等他明白过来是怎么回事，他已发觉自己又回到了地面上。
+“上帝保佑你说这话，西格丽德，我盼着能多听几回。”耶尔蒙德说着转身走了。
+
+两人脸色都煞白，匆匆而过间只说得上几句话，可他带走了她方才握在手里的一朵野花。
+
+===Original===
+
+Gjermund had always been greatly annoyed, when people said that in his circumstances he ought to sell the horse, he might perhaps get sixty thalers for it. But now he no longer heeded what they said, and to the surprise of all was as friendly and accessible as in former days. He had made up his mind to sell the animal to some good man, who he knew would take care of it, for he now meant to go out into the world as a horse-trader.
+
+Many a quarrel about pastures and timber had taken place between the inhabitants of the two parishes on opposites sides of the Birkberg, and an old hatred consequently existed. The result of this state of affairs was continual brawls, when they met at market or elsewhere, and on the silent mountain many things had happened which were not fit for the ears of the magistrates. For this reason it was related as almost a miracle, that the rich Oesten Störsat came from the other side to Evjen. His business there could be easily guessed, and also that he had been refused. Everybody in the district rejoiced, but it was rumored in the other parish that Störsat had vowed that he would punish Gjermund Strömshagen, who was to blame for it, where he would feel it most. He was a man who had a great deal of money loaned in the neighborhood, but it was well known nobody in the parish owed him a shilling. So people laughed and wondered what he was going to do; where strength was concerned, he could not compare with Gjermund Strömshagen.
+
+At midsummer the auction to raise money for taxes always took place. This did not mean much, as everyone knew, for the magistrate always waited till it was convenient for the people to pay their assessments, but on account of the law all were obliged to go before him. Usually no one came to offer any higher bids, so matters were always left at the disposal of the judge. This year, however, at the first sound of the bell several people rode into the farmyard. It was Oesten Störsat with three companions. They bowed, sat down, and listened to the proceedings. When it came the turn of the grey horse, which was pledged for the last year’s taxes, Oesten exclaimed that he would bid eighteen thalers. The magistrate looked at him gravely, and said that such was not the custom here, and besides it was a despicable price.
+
+“He is a poor magistrate who doesn’t know the law,” replied Oesten sharply, taking out a large purse and throwing a number of banknotes on the table. “I believe that here as elsewhere the hammer falls at the best bid.”
+
+===Chinese===
+
+人们说，照他这样的境况，那匹马本该卖了，兴许还能卖上六十塔勒（thaler），耶尔蒙德听了总是大为恼火。可如今他不再理会这些话，待人又和气、又随和，同从前一个样，叫众人都吃了一惊。他已拿定主意，要把这牲口卖给一个好人家——他知道那人会善待它——因为他打算出门闯世界去，做个贩马的商人。
+
+比尔克山两边两个教区的住户，为牧场为木材起过多少回争执，由此结下了宿怨。这怨仇的结果，便是集市上或其他场合见面就打，没完没了；而在那沉默的大山上，发生过许多不配让治安官听见的勾当。因此，有钱的厄斯顿·斯特萨特（Oesten Störsat）竟从山那边来到埃维延，便被传得近乎一桩奇迹。他去干什么，人人猜得出来，也猜得出他被回绝了。全区的人都欢喜，可山那边的教区却风传，斯特萨特发了狠话，要把这笔账算在耶尔蒙德·斯特伦斯哈根头上，要从他最疼的地方下手治他。此人在四乡放出去的债不少，可谁都知道，本教区没有一个人欠他一个先令。于是人们只管笑，看他能有什么办法；论力气，他可比不得耶尔蒙德·斯特伦斯哈根。
+
+仲夏时节，照例要举行催缴税款的拍卖。人人都知道，这不过是走个过场，因为治安官总会等众人缴起税来方便时再收；只是碍着法律，人人都得到他面前走一遭。往常没有人来出更高的价，事情便总是听凭法官裁处。可这一年，铃声一响，就有几个人骑马进了庄院。是厄斯顿·斯特萨特，带着三个同伴。他们行了礼，坐下，听拍卖进行。轮到那匹灰马——它已被押作去年税款的抵押——厄斯顿喊道，他出十八塔勒。治安官神情严厉地看着他，说这里没有这个规矩，再说这价钱也忒寒碜。
+
+“不懂法律的治安官，可不是个像样的治安官。”厄斯顿尖刻地回敬，掏出一只鼓鼓的钱袋，把一沓钞票摔在桌上。“我相信这儿跟别处一样，木槌总是敲给出价最高的。”
+
+===Original===
+
+The veins on the judge’s forehead swelled with anger, but he was forced to accept the offer.
+
+When Gjermund heard that the Grey had been sold in such a way, and would be claimed in a few days, he was at first fairly beside himself with rage and desire for vengeance, but afterwards became so melancholy that he spent whole hours absorbed in thought, without making the slightest movement.
+
+The day the Grey was to go, when the farewell hour had come, Gjermund went to the horse, patted it, and stood thoughtfully a long time with his arm thrown over its back, not noticing that his mother had come to the door several times and gazed anxiously at him; neither did he see that she went to Evjen in her holiday dress.
+
+On reaching the other side she greeted the occupants of the farmhouse, and said if Sigrid wanted to see the Grey again she must go with her at once; it was already long past noon, and the horse would probably be taken away before supper.
+
+===Chinese===
+
+法官额头上的青筋气得暴起，却不得不接受这个报价。
+
+耶尔蒙德听说灰马竟这样被卖掉，过几天就要被人牵走，起初简直气疯了，一门心思只想着报仇，可随后又变得那样郁郁寡欢，一坐就是几个钟头，沉在心事里，一动也不动。
+
+灰马该走的那天，道别的时辰到了，耶尔蒙德走到马跟前，抚拍着它，把一条胳膊搭在它背上，出神地站了许久，没有留意他母亲已好几回走到门口、忧心忡忡地望着他；也没有见她换上节日的衣裳，往埃维延去了。
+
+到了河那边，她向屋里的人问了安，说西格丽德要是还想再看灰马一眼，就得马上跟她走；午后早过了，晚饭前那马多半就要被牵走了。
+
+===Original===
+
+There was something in the manner of the pale-faced woman with the black cap and white ribbon, which made this singular request seem almost natural to Sigrid’s parents; she had certainly always been kind to the children.
+
+After a short delay, during which the elderly visitor was urged to take some biscuits and coffee, Sigrid followed her, bareheaded, but in her Sunday dress, and with white sleeves, which at church are always concealed under a dark jacket.
+
+The shadows were already beginning to lengthen, and the sun was casting a red light upon the Birkberg and glittering on the windows of Strömshagen, when the two walked up the hillside, one figure looking bent and diminutive under her large dark headdress, the other, who was a little behind, tall and slender with braids of golden hair; but she too moved with drooping head and thoughts that oppressed her mind.
+
+When they reached the farmyard, a third person came towards them﻿—it was the messenger. Gjermund had put the best bridle on the horse and was already standing with the halter in his hand, ready to deliver it. When he saw Sigrid, he started, and as he spoke to her every tinge of color left his face. The mother invited the messenger into the house to get something to eat; he would need it, she said, to strengthen him for the evil work he had to do, and it was already late in the day. And now the two were standing alone with the horse. Sigrid put its head on her shoulder, patted its slender neck, and took out some bread and salt she had brought with her; but the Grey, which had neighed softly at her approach, would not eat. The animal understood that something was going to happen. Gjermund stood silently leaning on its back, gazing at her. At last he said in a smothered tone﻿—
+
+===Chinese===
+
+这位黑帽系白带的苍白妇人，举止言谈间自有一种什么，竟叫西格丽德的爹娘觉得这桩古怪的请求几乎是顺理成章的；她对孩子们素来也确是和善。
+
+稍稍耽搁了一会——这工夫里，上了年纪的客人被劝着用了几块饼干和咖啡——西格丽德便随她去了，光着头，却穿着礼拜日的衣裙，戴着白袖套；上教堂的时候，这袖套总是罩在深色外衣底下。
+
+两人往山坡上走的时候，影子已渐渐拉长，太阳把红光投在比尔克山上，在斯特伦斯哈根的窗玻璃上闪闪发亮。一个身影在那顶深色大头巾底下显得伛偻瘦小；另一个落后半步，高挑窈窕，梳着金色的发辫——可她也垂着头，沉沉的心事压在心上。
+
+两人到了庄院，第三个人朝她们迎上来——是来牵马的人。耶尔蒙德已给马套上了最好的辔头，手里攥着缰绳站在那里，只等交割。他一见西格丽德，浑身一震，同她说话时，脸上的血色褪得干干净净。母亲请牵马人进屋吃点东西；她说，他总得吃饱些，才有力气干他要去干的那桩亏心差事，何况天色已晚。于是两人单独同马站在一处。西格丽德把马头搂在自己肩上，抚着它细长的脖颈，掏出随身带来的面包和盐；灰马见她来时还轻轻嘶过一声，此刻却不肯吃了。这牲口明白要出什么事了。耶尔蒙德默不作声地倚着马背，凝望着她。末了他声音喑哑地说——
+
+===Original===
+
+“It looks as if I were to lose not only the Grey, but more, far more, Sigrid.”
+
+Then she stretched her hand across the animal’s back, clasped his firmly, and gazed into his eves as if, in spite of everything, she had the most perfect confidence in him﻿—the two heads were of nearly equal height, her fair face was deeply flushed, his dark cheeks were pale.
+
+“I’ll try, Sigrid,” he replied, answering her thought, “but there is little to be made here.”
+
+“You must become a trader, Gjermund, and be prudent﻿—many a worthy man in the parish has begun in that way.”
+
+===Chinese===
+
+“看来我不单要失去灰马，还要失去更多的、多得多的东西，西格丽德。”
+
+于是她隔着马背伸过手去，紧紧握住他的手，凝视着他的眼睛，仿佛不管世事如何，她对他怀着最完满的信赖——两颗头颅差不多一般高，她白皙的脸庞红透了，他黝黑的两颊却发着白。
+
+“我会去闯的，西格丽德。”他答道，答的正是她心里的念头，“可这地方挣不出什么来。”
+
+“你该去做买卖，耶尔蒙德，要谨慎——教区里多少体面人都是这么起家的。”
+
+===Original===
+
+“How did you know I thought of it?”
+
+“I suspected, and﻿—your mother told me.”
+
+As the messenger came out at that moment, they withdrew their hands, and she only had time to whisper: “God will help you, Gjermund﻿—I will wait.”
+
+The next morning, in the grey dawn, Gjermund drove a cow and heifer down to the fjord. He sold them to a merchant, filled a knapsack with various wares, and went out into the world as a trader.
+
+===Chinese===
+
+“你怎么知道我想过这个？”
+
+“我猜到了，还有——你母亲跟我说了。”
+
+牵马人恰在这时出来了，两人抽回了手，她只来得及低声说一句：“上帝会帮你的，耶尔蒙德——我等着你。”
+
+第二天清晨，天光灰蒙蒙的，耶尔蒙德赶着一头奶牛、一头小母牛下了峡湾。他把牛卖给一个商贩，背包里装满各色货品，出门闯世界做货郎去了。
+
+===Original===
+
+One afternoon about seven years after, a man was sitting in a *Skydo-Bauern*’s3 guestroom. He had arrived late the day before from a fair farther in the interior of the country, and spent the night here. The roads were bad for the Skydo-horses. The windows, into which the sun shone brightly, were wide open, and the man, who was clothed like a well-to-do trader, with silver buttons on his vest, seemed very thoughtful. On the table before him stood bread, butter, and cheese, with a bowl of milk, from which he drank, while a mug of beer was still untouched. Now and then he rested his head on his hand and looked out of the window.
+
+The man, who sat so absorbed in thought, was Gjermund. His face now wore quite a different expression of manly vigor, and one might search a long time before recognizing the good, though quick-tempered lad, who had once lived at Strömshagen, and thought only of his betrothed.
+
+During the first two years he had made but slow progress, especially as he was kindhearted and credulous, and trusted people who cheated him. But afterwards he relied only on himself and trusted no one, and then fared admirably. From peddling he had risen to horse-trading, and of late carried it on on a large scale. He had now sold the last of his stock of horses, and was about to make a bargain for a piece of woodland.
+
+Gjermund had long since sent home money enough to clear Strömshagen of debt. Then he thought it might be well for him to wait till he could buy the two large meadows adjoining his farm. And when he was able to do that, he thought, what would Jon Evjen say if there were a new house and outbuildings at Strömshagen? These buildings gradually grew in his imagination, till they were as high as the magistrate’s, and had two stories. He now had a round sum of eighteen thousand thalers, besides Strömshagen, but thought he would buy the neighboring farm of Birkstrand, with the mountain pastures, an estate twice as large as his own. After a few years he would doubtless be able to do so, if successful in the speculation in woodland, in which he now intended to invest his money.
+
+===Chinese===
+
+约莫七年后的一个下午，一个男人坐在一位斯基多农户（*Skydo-Bauer*）3的客房里。他是前一天深夜从内地更远处的集市赶来的，在这儿过了夜。一路上路况很糟，苦了斯基多马。阳光直照的窗户大敞着，这个男人衣着一副殷实商贩的派头，马甲上钉着银扣子，看样子心事重重。面前的桌上摆着面包、黄油和干酪，还有一碗牛奶，他就着碗喝，一旁一杯啤酒却原封未动。他不时用手支着头，朝窗外望去。
+
+这个沉在深思里的男人，正是耶尔蒙德。他脸上如今是一副全然不同的、男子汉的刚毅气概；要认出当年那个心地善良却性子火暴、住在斯特伦斯哈根、一心只想着未婚妻的小伙子，可得好好寻上一阵。
+
+头两年他进展缓慢，尤其因为他心地善良、容易轻信，把信任错付给了骗他的人。可后来他只靠自己，谁也不信，日子便过得蒸蒸日上。从挑担货郎起家，他做到了贩马的买卖，近来更是做成了大生意。眼下他已卖掉手上最后一批马，正打算谈一片林子的买卖。
+
+耶尔蒙德早已寄回足够的钱，还清了斯特伦斯哈根的债。随后他又想，不妨再等等，等他能把紧挨着自家农庄的那两片大草场买下来。到那时，他心想，要是斯特伦斯哈根盖起新的正屋和厢房，约恩·埃维延会说什么呢？这些屋舍在他想象里渐渐长高，高得同治安官家的宅子齐平，还起了两层。如今除去斯特伦斯哈根，他手里已攒下一万八千塔勒的整钱，可他还想买下邻庄比尔克斯特兰德（Birkstrand），连同山上的牧场——那是他家庄子两倍大的产业。再过几年他无疑办得到，只要这回他打算投钱的林地投机顺了手。
+
+===Original===
+
+After the love of money had once taken root in his soul, he constantly thought more and more of what Jon Evjen would say, and less of the daughter. Only during the first few years, when he made little progress, was she always in his thoughts, the sole object of his labors. Since that time he had seen and experienced many things, and now his mind was fixed entirely upon seeing Jon Evjen, who had won the lawsuit, bow low before him, when he returned home, and of course asked for his daughter.
+
+He was now considering whether to proceed along the highroad to bid for the woodland, or continue in his old trade﻿—dealing in timber was hazardous, people said. Resting his head on his hand, he sat thinking of Birkstrand and Strömshagen, when a horse thrust its head through the window, snuffed at his arm, and touched him. He pushed the animal gently away, but, when the head was put in again with a low whinny, gave it half absently a piece of bread. It was a small, very thin grey horse, with a clipped mane, and as dirty as if it had been rolling in the mire, which covered it like a crust. Its back and sides were bruised by the saddle and harness. Tears fell from the poor creature’s eyes, which it is said often happens when a horse is going to be sold, and it acted in a strangely familiar way, as it moved its short tail restlessly and pressed close to the wall.
+
+Gjermund did not know how it happened﻿—he was probably in an excited mood﻿—but he could not help thinking of the Grey, and the day it was taken away from Strömshagen. The Birkberg, with the grey houses and the red Evjen-Hof on the opposite side of the mountain stream, suddenly appeared before his memory as distinctly as if reflected in a mirror. The leaves must now be unfolding on the hillside﻿—he saw his mother sitting at the window with her knitting, and the people moving about their work; he saw old Jon at the Evjen-Hof, and the tall, fair girl, moving quietly about, saying little, but from time to time going to Strömshagen in her Sunday dress with its white sleeves, to see his mother and linger a while in the farmyard, as on the day when she had looked after the Grey. It was a long time now since he had thought of the Grey﻿—he had owned many horses, and, as has already been said, experienced many things.
+
+As he sat dreamily at the sunny window, giving the animal one bit of bread after another, everything grew strangely real. It seemed as if he ought to know the horse’s head, with the delicate ears and bright eyes, that was constantly pushed into the window. It seemed as if he could see in bodily form, beside the animal, the tall, fair maiden, who with tears in her eyes, had clasped his hand over the horse’s back, and begged him so faithfully to try﻿—she would wait.
+
+===Chinese===
+
+对钱财的贪爱一旦在他心里扎了根，他想约恩·埃维延会说什么，就想得越来越多，想那女儿的，就越来越少了。只在起初那几年、他进展不大的时候，她还总在他心头，是他劳碌的唯一目标。自那以后，他见过也经历过许多事，如今他一心想着的，是要亲眼看到打赢了官司的约恩·埃维延，在他还乡上门求亲的那天，向他深深弯下腰去。
+
+他这会儿正盘算着，是顺着大路去竞买那片林地，还是接着干老本行——人家说，做木材生意风险大。他用手支着头坐着，正想着比尔克斯特兰德和斯特伦斯哈根，一匹马忽然把头探进窗来，在他胳膊上嗅嗅，碰了碰他。他轻轻把那牲口推开，可那颗头又低嘶一声伸了进来，他便半出神地递给它一块面包。那是一匹瘦小的灰马，鬃毛剪得短短的，浑身脏得像在泥塘里打过滚，泥污结成一层壳似的糊在身上。背上和两肋被鞍子和挽具磨得青一块紫一块。这可怜的生灵眼里淌着泪——据说马儿临要被卖时常是这样——它的举动透着一种古怪的亲熟，短尾巴不安地扫来扫去，身子紧紧贴着墙。
+
+耶尔蒙德不知道这是怎么回事——多半是他心绪正乱——可他不由自主地想起了灰马，想起了它被人从斯特伦斯哈根牵走的那一天。比尔克山，连同灰色的屋舍和山涧对岸的红色埃维延农庄（Evjen-Hof），忽然浮现在他记忆里，清晰得如同映在镜中。山坡上的树叶这会儿该展开了——他看见母亲坐在窗前织着毛线，庄里人各自忙碌；他看见老约恩在埃维延庄上，看见那高挑白皙的姑娘安静地走动，话不多说，却时不时穿着那身白袖套的礼拜日衣裙到斯特伦斯哈根来，看望他母亲，在庄院里流连片刻，就像她照看灰马的那一天一样。他已经很久没想起灰马了——他拥有过许多马，而且，前面说过，经历过许多事。
+
+他坐在洒满阳光的窗前，梦一般把面包一块接一块递给那牲口，一切都变得出奇地真切。那颗不断探进窗来的马头，细巧的耳朵，明亮的眼睛，他仿佛本该认得。那高挑白皙的少女仿佛就活生生立在牲口旁边——她曾含着泪隔着马背握过他的手，那样恳切地求他闯一闯——她等着他。
+
+===Original===
+
+But he now read a different expression in her eyes-he was at first inclined to contradict it with the proofs he had in his money-belt; but her face said so proudly that she had waited for *him*, not his money.
+
+As he sat absorbed in thought, he looked more and more troubled; he must have seen something that confirmed his suspicion, for with a loud cry, “It is the Grey!” he started from his seat, left the room, and went up to the horse. He stood quietly a moment looking at the poor creature, carefully raised the harness where he saw the bruises, examined the feet and the mouth cut by the bit, walked round and round it, saying: “Yes, it’s the Grey.” But another thought, to which he gave no utterance, was behind this. He angrily removed the wretched harness patched with ropes, and in the greatest agitation led the animal to the steps where the Skydo-Bauer, Anders Brunsberg, was standing watching him in no little astonishment. On the way, however, the horse-trader again awoke in Gjermund; and he asked carelessly﻿—“Will you take twelve thalers for the old thing, Brunsberg? It’s not fit to work any longer, and I can still use it on my farm.”
+
+“You drove the horse fast enough from the market last night, Gjermund,” the boy said.
+
+The words troubled Gjermund, his mind had been filled with thoughts about his business, and he now remembered having driven unreasonably fast in the darkness, and even used the whip mercilessly, when the wheels sank deeper in the mud. He therefore only answered﻿—
+
+===Chinese===
+
+可如今他从她眼里读出的是另一种神情——起初他想拿钱腰带里的凭据去反驳它；可她的脸骄傲地说，她等的是他这个人，不是他的钱。
+
+他坐在那里出神，神色越来越不安；他必定是看出了什么、坐实了心中的疑窦，因为他大喊一声“是灰马！”，霍地从座位上跳起来，出了屋，走到马跟前。他静静站了片刻，打量着这可怜的生灵，小心地掀开磨伤之处的挽具，查看了马蹄和被嚼子勒破的嘴角，绕着它走了一圈又一圈，嘴里说着：“没错，是灰马。”可这话背后还压着另一层心思，他没有说出口。他气冲冲地解下那套绳子补丁摞补丁的破挽具，心潮翻腾地把马牵到阶前——斯基多农户安德斯·布伦斯贝格（Anders Brunsberg）正站在那里，好生惊愕地望着他。不过走到半路，耶尔蒙德身上的马贩子又醒了过来；他装出漫不经心的样子问：“这老伙计，十二塔勒你卖不卖，布伦斯贝格？它干不动活儿了，我庄上倒还能派上点用场。”
+
+“昨儿夜里你从集市赶它回来，倒跑得够快的，耶尔蒙德。”那小伙子说。
+
+这话戳痛了耶尔蒙德。他满脑子都是生意上的事，此刻才记起，昨夜黑地里自己赶车赶得不近情理地快，轮子陷进烂泥时，甚至还狠心地抽过鞭子。于是他只答了一句——
+
+===Original===
+
+“What will you take?”
+
+Brunsberg began to talk volubly about the Grey’s good qualities; he had bought the animal three years ago at auction from a man who was known to have only good horses, it wasn’t more than eleven years old. Gjermund, it is true, knew better, for it was now fifteen; but he said nothing to lower the Grey’s value, and when Brunsberg closed by saying that he would not sell him under thirty thalers, Gjermund, to the other’s great surprise, paid the money without bargaining.
+
+He now began to wash and clean the animal, devoting several hours to it before he went away, leading the horse by a halter behind him.
+
+Brunsberg often told the story of how he had once got the better of Gjermund Strömshagen in a horse-trade. “The only thing was,” he added as if regretting it, “the old Grey was not yet used up.”
+
+===Chinese===
+
+“你要多少？”
+
+布伦斯贝格滔滔不绝地夸起灰马的种种好处；他说这牲口是三年前在拍卖会上从一个素以只养好马闻名的人手里买的，年纪不过十一岁。其实耶尔蒙德比他清楚，灰马如今已经十五岁了；可他半句也不说破，不让灰马跌价。待布伦斯贝格最后说，低于三十塔勒不卖，耶尔蒙德竟连价也不还，照数付了钱，叫对方惊诧不已。
+
+随后他便动手给牲口洗刷起来，足足忙了几个钟头才动身，手里牵着笼头，让马跟在身后走了。
+
+布伦斯贝格后来常讲这段故事，说他有一回在马市上占了耶尔蒙德·斯特伦斯哈根的便宜。“只是有一点，”他讲到末了总要补上一句，像是颇有些惋惜，“那匹老灰马还没使到头呢。”
+
+===Original===
+
+For some years Jon Evjen had thought more about Strömshagen than he would have confessed; he sometimes visited the widow, and he and his wife often spoke to her at church. Sigrid’s parents knew she was waiting for Gjermund, and during the last three years had made no objection, for the rumor that he had become a rich man had reached even his native mountains. They only wondered that he did not return, they had already given away their younger daughters.
+
+At last the state of affairs had changed, and the widow had come to Evjen several times without having her visit returned. This was Sigrid’s desire, though she herself crossed the stream as often as usual.
+
+Sigrid had now entered her twenty-sixth year. She was still paler and looked even more slender than in her girlhood, but was no less stately and beautiful; only of late there was still more dignity and self-possession in her quiet manner, and she devoted herself more closely to household affairs. “Some new idea has come into her head,” said old Jon. The latter thought one day that he had done wrong to refuse Gjermund his assistance in building the bridge over the ravine, and now﻿—six years afterwards﻿—tried to make amends by saying he would take all the eight logs there himself. Sigrid said, “That is scarcely necessary.” Jon gave her a long look, but yielded to her wish.
+
+One evening there was an unusual bustle at Strömshagen. Something must have happened at the farm. Jon wondered about it to his wife, but they said nothing to their daughter. Sigrid was unusually busy that evening, and did not seem to have noticed anything.
+
+===Chinese===
+
+这几年，约恩·埃维延心里惦记斯特伦斯哈根，惦记得比他肯承认的多；他有时去看看那位寡妇，他和他妻子在教堂里也常同她搭话。西格丽德的爹娘知道她在等耶尔蒙德，这最后三年也没再反对，因为他发了财的风声，连他家乡的群山都传到了。他们只是纳闷他怎么还不回来——几个小女儿，他们都已经嫁出去了。
+
+后来情形变了，寡妇来过埃维延几回，埃维延却一回也没有回访。这是西格丽德的意思，虽说她自己过河，倒还同往常一样勤。
+
+西格丽德如今已跨进人生的第二十六个年头。她比从前更苍白，看着比少女时代更清瘦，却依旧仪态端庄、容貌美丽；只是近来她那沉静的举止里更添了几分威严与自持，持家理事也上心得更紧了。“她脑子里又钻进什么新念头了。”老约恩说。有一天，他想起当年不该拒绝帮耶尔蒙德修谷上那座桥，如今——过了六年——想补救一下，便说他愿意独自把那八根原木都运过去。西格丽德说：“那倒不必。”约恩久久地望了她一眼，还是依了她的心意。
+
+一天傍晚，斯特伦斯哈根忙碌得异乎寻常。庄上一定出了什么事。约恩跟妻子嘀咕，可谁也没对女儿提起。西格丽德那晚也忙得反常，像是丝毫没有察觉。
+
+===Original===
+
+Early the next morning Sigrid went down to the river with some clothes. The sun was pouring its golden rays full upon the Birkberg. As she stood on the bank, she heard a neigh on the opposite hillside and from the shadow of the birches came﻿—she was not mistaken﻿—the Grey, yes, the Grey. It raised its head as in the old days, and stood motionless. She gazed silently at the horse for a time, while her eyes slowly filled with tears. At last she exclaimed﻿—
+
+“Oh, I thought he had forgotten you too, old Grey!” The next moment she added, in a voice trembling with wounded pride, “But you have been ill treated, I see, and he has cared little about you all this time.”
+
+With these words she turned away, leaving the clothes on the river bank; she felt that Gjermund could not be far off. The steel-grey eyes, usually so gentle and beautiful, flashed with the angry pride Gjermund so dreaded. On reaching home, she performed her morning tasks as usual.
+
+Gjermund had arrived the night before, but lacked courage to appear before Sigrid, when his mother had told him how matters stood at Evjen. He had really been on the hillside in the morning, concealed behind the bushes, and seen how Sigrid recognized the Grey. But when he heard her words and saw her go away, he did not venture to approach her, as he had at first intended. He felt sure that he had lost her.
+
+===Chinese===
+
+第二天一早，西格丽德抱着几件衣裳下河去。金色的阳光泼洒在比尔克山上。她正站在岸边，忽听对面山坡上一声马嘶，桦树影里走出来的——她没有认错——是灰马，正是灰马。它像往日那样昂起头，一动不动地站着。她默默望了那马好一阵，眼里慢慢涌满了泪。末了她喊出声来——
+
+“唉，我还当他把你也忘了呢，老灰马！”话音未落，她又补了一句，声音因受伤的自尊而发颤：“可你受了大委屈，我看得出，这些日子他压根儿没把你放在心上。”
+
+说完这些话，她转身便走，衣裳撂在了河岸上；她觉出耶尔蒙德就在不远处。那双钢灰色的眼睛，素来那样温柔美丽，此刻闪着耶尔蒙德最怕的那种含怒的傲气。回到家，她照常料理起早晨的活计。
+
+耶尔蒙德是前一天夜里到家的，可听母亲说了埃维延那边的情形，便没了勇气去见西格丽德。早晨他确实在山坡上，藏在灌木丛后头，亲眼看见西格丽德认出了灰马。可等他听见她的话、看着她走远，便不敢再照起初想的那样走上前去。他觉得自己准是失去她了。
+
+===Original===
+
+He usually preferred to attend to his own affairs himself, but now as he walked home absorbed in sorrowful thoughts he wondered whether it would not be better for his mother to go and speak to her first﻿—but she must ride over on the Grey. True, people might think it foolish to use a horse for so short a distance, but Sigrid would understand the meaning.
+
+This was done, though his mother at first thought he was old enough to go on his errands of love himself. She must not speak of money or anything of that sort, Gjermund said, only tell Sigrid what was strictly true, that he sincerely repented having stayed away so long, and did not venture to go to her himself. When his mother rode down the hillside on the Grey﻿—which after a month of good care and feeding was in a very different condition from the day Gjermund found it﻿—the son sat anxiously at home and waited. This ride was quite different from the foppish expedition he had so often imagined, when Jon Evjen would come to the gate to greet him as he went to ask for his daughter’s hand.
+
+When the widow from Strömshagen rode quietly up to the house, it was evident that she came on some important errand; old Jon went in and put on his coat. Entering the yard, she stopped at a short distance from the door, and behaved very differently in every respect from what would have been expected from the mother of a rich peasant, who boasted of his money. She made a low bow as she entered, modestly refused to sit down, and acted as if she desired to depreciate herself and everything connected with her. She had never had this manner in her poorest days. When her son’s return was mentioned, she answered sighing, that she should take little pleasure in it if he were always as sad as he seemed now. Jon and his wife were not a little surprised at these words, but Sigrid looked earnestly at her, and a faint flush crimsoned her cheeks. At last the mother frankly said that she had come to speak a few words to Sigrid alone.
+
+The two went into an adjoining room. As Sigrid crossed the threshold, every tinge of color faded from her face, and her expression grew cold and proud. Jon shook his head and thought that looked like “no” again.
+
+===Chinese===
+
+往常他什么事都情愿亲自去办，可这会儿他满心忧伤地往家走，一路上盘算着，是不是让母亲先去同她说更好——不过她必须骑着灰马去。诚然，这么点路还要骑马，人家兴许要说傻；可西格丽德会懂得这里头的意思。
+
+事情就这么办了，虽然他母亲起初觉得，儿子这把年纪，求爱的差事也该自己去跑了。耶尔蒙德说，千万别提钱或者那一类的话，只照实告诉西格丽德：他真心悔恨自己一去这么久，如今没脸亲自登门。当母亲骑着灰马下山坡去——经过一个月的精心调养，这马同耶尔蒙德发现它那天相比，已是另一番光景——儿子坐在家里，提心吊胆地等着。这一趟骑行，同他从前千百回想象的那场风光之旅全然两样：在那些想象里，他上门求亲时，约恩·埃维延会迎到大门口来招呼他。
+
+斯特伦斯哈根的寡妇骑着马安安静静到了埃维延门前，一看便知是为一桩要紧事来的；老约恩进屋穿上外衣。寡妇进了院门，在离屋门不远处勒住马，处处举止都同人们料想的完全两样——谁料得到这是一个以儿子的钱财夸耀于人的富农之母。她进门时深深一躬，谦逊地推让不肯落座，一举一动仿佛都在贬抑自己和自己相关的一切。她最穷苦的日子里也不曾这样过。有人提起她儿子还乡，她叹息着答道，他要是总像现在这样愁眉不展，她还乡的欢喜也要打折扣。这话叫约恩夫妇好生惊诧，西格丽德却恳切地望着她，两颊飞起淡淡的红晕。末了，母亲直截了当地说，她是来同西格丽德单独说几句话的。
+
+两人进了隔壁的屋子。西格丽德跨过门槛时，脸上的血色褪得一丝不剩，神情变得又冷又傲。约恩摇了摇头，心想这回瞧着又像是一个“不”字。
+
+===Original===
+
+But when both came out, Sigrid’s cheeks were flushed and her eyes wet with tears, though they were evidently not tears of grief, while her hands trembled so that she could be of no use when she went to help Gjermund’s mother on the horse.
+
+When the latter came home, Gjermund learned what he had probably suspected; that the breach had been a serious one, but it had now been healed so far that it would probably be well for him to go to Evjen himself. The last words his mother uttered with so peculiar an expression that Gjermund’s heart swelled with joy; he gave her no rest until she had told him all.
+
+At first Sigrid had said, with icy coldness, that she thought Gjermund now cared more for his money than for her﻿—otherwise he would not have remained absent so long, without sending her any message; she therefore believed it would be better for everything to continue as it was, and say no more about the matter, as it could only be painful to both. With these words she had put her hand on the door, to end the conversation; nor did she come any nearer when the mother raised her handkerchief to her eyes, and said that this was a sorrowful end to all the struggles of her youth, but merely answered curtly that people in this world strive for many things without attaining them; she, it is true, had had but one goal in view, but Gjermund now had other plans. When the mother replied that Gjermund would gladly give up his wandering life, and become a farmer again if she would consent to be his wife, and she ought not to send the Grey home with such sorrowful tidings, she had suddenly bent her head, embraced her, and wept till it seemed as if she would never stop, but looked so happy when she at last raised her eyes again.
+
+That same afternoon Gjermund and his mother went to Evjen to ask the parents for their daughter. The two young people sat together in the dusky room, and would not unclasp their hands. But Sigrid was at last obliged to go out to make some cream porridge. Gjermund followed, and when the dish came in it was spoiled, a thing that had never happened before under Sigrid’s hands. Old Jon said, laughing, that it was because the weather was too warm outside.
+
+===Chinese===
+
+可两人出来时，西格丽德双颊绯红，眼里噙着泪——那分明不是伤心的泪——她的手抖得厉害，上前扶耶尔蒙德的母亲上马时，竟一点也使不上劲。
+
+母亲回到家，耶尔蒙德便知道了那件他多半已猜到的事：裂痕原本不浅，如今已弥合到这个地步，多半该他亲自到埃维延走一遭了。母亲末了那几句话说得那样意味深长，耶尔蒙德的心欢喜得发胀；他缠着母亲不歇，直到她把前后原委全说了出来。
+
+起初西格丽德冷若冰霜地说，她想耶尔蒙德如今心疼他的钱，胜过心疼她——不然他不会一去这么久，连个口信也不捎给她；所以她想，一切照旧的好，这件事不必再提，提起来对两个人都只是痛苦。说完这话，她便把手搭在门上，要就此收场；母亲举手帕掩住眼睛，说这是她青春岁月一切辛劳的一个伤心结局，她也不肯走近一步，只硬邦邦地回道：这世上的人营营以求的东西多了，到手的却少；她倒确实只有一个念想，可耶尔蒙德如今另有打算了。待到母亲回答说，只要她肯做他的妻子，耶尔蒙德乐于丢下四处漂泊的营生，重新做个庄稼人，再说，总不该让灰马驮着这样伤心的口信回家——她忽然低下头来，一把搂住她，哭得仿佛再也停不住似的；可等她终于重新抬起眼睛，那模样真是说不出的幸福。
+
+当天下午，耶尔蒙德便和母亲到埃维延去，向两位老人家求娶他们的女儿。两个年轻人坐在幽暗的屋子里，手拉着手不肯放开。可西格丽德终究不得不出去做奶油麦粥。耶尔蒙德跟了出去，粥端进来时已经做坏了——这种事在西格丽德手上还从来没有过。老约恩笑着说，那是因为外头天气太热了。
+
+===Original===
+
+The widow made several attempts to go home, before, at a late hour, mother and son at last departed.
+
+A few days after﻿—matters move quickly on the mountains﻿—the question of fixing the wedding-day was discussed. Now it was Gjermund who urged, and Sigrid who asked delay.
+
+On a beautiful autumn Sunday morning the church was decorated for Sigrid. She wore the bridal wreath on her fair brow, and the bride’s horse waited at the door; it was the Grey, now in good condition, and still tolerably swift-footed.
+
+An unusually large crowd had assembled in the church to see the handsome couple. As they stood before the altar, both were of equal height, but the broad-shouldered Gjermund looked every inch the man.
+
+===Chinese===
+
+寡妇几回想动身回家，直到夜深，母子俩才终于告辞离去。
+
+几天之后——山里的事情进展得快——便商量起择定婚期来了。这一回催促的是耶尔蒙德，求宽限的反倒成了西格丽德。
+
+一个晴美的秋日礼拜天早晨，教堂为西格丽德装扮一新。她白皙的额前戴着新娘的花冠，新妇的马已在门口等候；那是灰马，如今养得膘肥毛亮，脚步也还相当轻快。
+
+教堂里聚起了空前的一大群人，都要看看这对俊美的新人。两人立在圣坛前，个头一般高，可宽肩膀的耶尔蒙德，周身上下无一处不像个堂堂的男子汉。
+
+===Original===
+
+The festivities were what had been expected when Sigrid Evjen should become a bride. According to the custom of the country, wedding-gifts were numerous. Old Jon’s present was a deed of Evjen﻿—each of the daughters would have a farm, and Evjen was Sigrid’s inheritance. The old people had given up the house, and wished to end their days in a newly-built one at Livöre.
+
+“Well, now that Gjermund is master of both farms,” Jon said jestingly over a mug of foaming beer to the wedded pair, “he must build the bridge over the ravine for both.”
+
+“The bridge was built when these two joined hands,” replied Gjermund’s mother, “but both he and the Grey had to wander about the world a long time to get the logs.”
+
+“Yes, almost too long,” said Jon.
+
+===Chinese===
+
+喜宴的排场，正如人们意料中埃维延家的西格丽德出嫁该有的那样。按着当地的习俗，贺礼送来了一份又一份。老约恩的贺礼是一纸埃维延的地契——每个女儿都会有一座农庄，而埃维延便是西格丽德的产业。老两口已经让出了正屋，打算到利沃勒（Livöre）一所新建的屋子里去度他们的余年。
+
+“好啊，如今耶尔蒙德是两座农庄的主人了，”约恩举着一杯泛沫的啤酒，打趣地对新婚夫妇说，“那谷上的桥，他可得替两家修起来了。”
+
+“这两只手牵到一起的时候，桥就已经修好了，”耶尔蒙德的母亲答道，“只是他和灰马都得在世上闯荡好一阵子，才寻回了那几根原木。”
+
+“是啊，几乎是太久了些。”约恩说。
+
+## The Fisherman and the Draug / 渔夫与德劳格
+
+===Original===
+On Kvalholm, down in Helgeland,4 dwelt a poor fisherman, Elias by name, with his wife Karen, who had been in service at the parson’s over at Alstad. They had built them a hut here, and he used to go out fishing by the day about the Lofotens.
+
+There could be very little doubt that the lonely Kvalholm was haunted. Whenever her husband was away, Karen heard all manner of uncanny shrieks and noises, which could mean no good. One day, when she was up on the hillside, mowing grass to serve as winter fodder for their couple of sheep, she heard, quite plainly, a chattering on the strand beneath the hill, but look over she durst not.
+
+They had a child every year, but that was no burden, for they were both thrifty, hardworking folks. When seven years had gone by, there were six children in the house; but that same autumn Elias had scraped together so much that he thought he might now venture to buy a *Sexæring*,5 and henceforward go fishing in his own boat.
+
+One day, as he was walking along with a *Kvejtepig*6 in his hand, and thinking the matter over, he unexpectedly came upon a monstrous seal, which lay sunning itself right behind a rock on the strand, and was as much surprised to see the man as the man was to see the seal. But Elias was not slack; from the top of the rock on which he stood, he hurled the long heavy *Kvejtepig* right into the monster’s back, just below the neck.
+
+===Chinese===
+在南面海尔格兰（Helgeland）4的夸尔霍尔姆（Kvalholm）岛上，住着一个穷渔夫，名叫埃利亚斯（Elias），带着妻子卡伦（Karen）——她从前在对面阿尔斯塔（Alstad）的牧师家帮过佣。两人在这里盖起一间小屋，他常年在罗弗敦（Lofoten）一带出海，按日打鱼。
+
+这孤零零的夸尔霍尔姆岛有鬼魅出没，几乎是没什么可怀疑的。每当丈夫出海在外，卡伦总听见种种阴森凄厉的尖啸与响动，决不会是什么好兆头。有一天，她正在山坡上割草，预备给家里那两只羊做过冬的饲料，忽听得山脚滩上有一片喁喁的人语，听得真真切切，可她连探头望一眼都不敢。
+
+他们年年添一个孩子，但这算不得负担，因为两口子都是节俭勤苦的人。七年过去，屋里已有六个孩子；也是那年秋天，埃利亚斯攒下了一笔钱，心想如今尽可以放手买一条塞克萨灵艇（Sexæring）5，往后就驾自家的船出去打鱼了。
+
+一天，他手里提着一杆猎鱼长叉（Kvejtepig）6，一路走着一路盘算这件事，冷不防撞见一头巨怪似的海豹，正趴在滩头一块岩石背后晒太阳，人见了海豹有多吃惊，海豹见了人就有多吃惊。可埃利亚斯手脚不慢；他站在岩顶上，抡起那杆又长又重的猎鱼长叉掷了下去，正中那怪物颈后一点的脊背。
+
+===Original===
+The seal immediately rose up on its tail right into the air as high as a boat’s mast, and looked so evilly and viciously at him with its bloodshot eyes, at the same time showing its grinning teeth, that Elias thought he should have died on the spot for sheer fright. Then it plunged into the sea, and lashed the water into bloody foam behind it. Elias didn’t stop to see more, but that same evening there drifted into the boat place on Kvalcreek, on which his house stood, a Kvejtepole, with the hooked iron head snapped off.
+
+Elias thought no more about it, but in the course of the autumn he bought his *Sexæring*, for which he had been building a little boat-shed the whole summer.
+
+One night as he lay awake, thinking of his new *Sexæring*, it occurred to him that his boat would balance better, perhaps, if he stuck an extra log of wood on each side of it. He was so absurdly fond of the boat that it was a mere pastime for him to light a lantern and go down to have a look at it.
+
+Now as he stood looking at it there by the light of the lantern, he suddenly caught a glimpse in the corner opposite, on a coil of nets, of a face which exactly resembled the seal’s. For an instant it grinned savagely at him and the light, its mouth all the time growing larger and larger; and then a big man whisked out of the door, not so quickly, however, but that Elias could catch a glimpse, by the light of the lantern, of a long iron hooked spike sticking out of his back. And now he began to put one and two together. Still he was less anxious about his life than about his boat; so he there and then sat him down in it with the lantern, and kept watch. When his wife came in the morning, she found him sleeping there, with the burnt-out lantern by his side.
+
+===Chinese===
+那海豹顿时用尾巴直立起来，蹿上半空，高得赛过船上的桅杆，一双充血的眼睛凶狠歹毒地瞪住他，一边龇出满口狞笑的牙，吓得埃利亚斯只道自己当场就要没命了。随后它一头扎进海里，在身后把海水抽打得血沫翻腾。埃利亚斯没敢多看；可就在当天傍晚，一根叉杆漂进了夸尔湾（Kvalcreek）的泊船滩——他的屋子就坐落在湾边——杆上那枚带钩的铁头已经折断了。
+
+埃利亚斯没再把这事放在心上，那年秋天他买下了那条塞克萨灵艇；为了它，他整整一个夏天都在搭建一间小小的船棚。
+
+一天夜里，他躺着睡不着，想着他那条新塞克萨灵艇，忽然想到：若是往船的两舷各绑上一根木料，船兴许会走得更稳。他对这条船爱得近乎痴傻，点起灯笼下去看它一眼，对他简直是桩消遣。
+
+这会儿他正提着灯笼站在那儿端详，忽然瞥见对面角落里的一堆渔网上有一张脸，同那海豹的脸一模一样。有一瞬间，它朝他和灯光凶恶地咧着嘴，那张嘴越张越大、越张越大；随即一个大个子男人嗖地窜出门去——不过还不算快，埃利亚斯借着灯光，看清他背上戳出一根长长的带钩铁尖。这一来，他渐渐把前后的事串到了一处。只是比起性命，他更挂心他的船；于是他当即在船里坐下，提着灯笼守夜。早晨妻子来时，只见他睡在船里，身边横着一盏燃尽的灯笼。
+
+===Original===
+One morning in January, while he was out fishing in his boat with two other men, he heard, in the dark, a voice from a skerry at the very entrance of the creek. It laughed scornfully, and said, “When it *comes to a Fembøring*,7 Elias, look to thyself!”
+
+But there was many a long year yet before it *did* come to that; but one autumn, when his son Bernt was sixteen, Elias knew he could manage it, so he took his whole family with him in his boat to Ranen,8 to exchange his *Sexæring* for a Fembøring. The only person left at home was a little Finn girl, whom they had taken into service some few years before, and who had only lately been confirmed.
+
+Now there was a boat, a little Fembøring, for four men and a boy, that Elias just then had his eye upon﻿—a boat which the best boat-builder in the place had finished and tarred over that very autumn. Elias had a very good notion of what a boat should be, and it seemed to him that he had never seen a Fembøring so well built *below* the waterline. *Above* the waterline, indeed, it looked only middling, so that, to one of less experience than himself, the boat would have seemed rather a heavy goer than otherwise, and anything but a smart craft.
+
+Now the boat-master knew all this just as well as Elias. He said he thought it would be the swiftest sailer in Ranen, but that Elias should have it cheap, all the same, if only he would promise one thing, and that was, to make no alteration whatever in the boat, nay, not so much as adding a fresh coat of tar. Only when Elias had expressly given his word upon it did he get the boat.
+
+===Chinese===
+一月里一个早晨，他同另外两个人驾船出海打鱼，昏暗里，他听见海湾口子上一座礁石那儿传来一个声音。那声音冷冷地笑了，说道：“等到用上芬伯艇（Fembøring）7的那天，埃利亚斯，你可要当心自己！”
+
+可离那一天还远着呢，一晃就是许多年；直到有一年秋天，儿子贝恩特（Bernt）满了十六岁，埃利亚斯知道自家撑得起这条船了，便带上全家驾船去拉嫩（Ranen）8，要把塞克萨灵艇换成一条芬伯艇。家里只留下一个芬恩小姑娘，是几年前他们雇来帮工的，也才新近行了坚信礼。
+
+拉嫩那儿正有一条现成的船，一条小小的芬伯艇，坐四个大人带一个孩子正合适，埃利亚斯一早就相中了——这船是本地最好的船匠那年秋天刚刚造好、刷过柏油的。埃利亚斯于船的品性极有眼力，他觉得从没见过哪条芬伯艇的水线以下造得这样好。水线以上嘛，倒确实只算平平，落在不如他有经验的人眼里，这船未免显得笨重迟缓，怎么瞧也算不上一条灵巧的快船。
+
+这些底细，那船匠同埃利亚斯一样心里透亮。他说，这船想必会是拉嫩顶快的帆船，不过埃利亚斯照样可以便宜些把它买下，只要他应承一件事：无论怎样，不得对船做半点改动，连新刷一遍柏油也不行。直到埃利亚斯当面郑重许下诺言，船才归了他。
+
+===Original===
+But “yon laddie”9 who had taught the boat-master how to build his boats so cunningly *below* the waterline﻿—*above* the waterline he had had to use his native wits, and they were scant enough﻿—must surely have been there beforehand, and bidden him both sell it cheaply, so that Elias might get it, and stipulate besides that the boat should not be looked at too closely. In this way it escaped the usual tarring fore and aft.
+
+Elias now thought about sailing home, but went first into the town, provided himself and family with provisions against Christmas, and indulged in a little nip of brandy besides. Glad as he was over the day’s bargain, he, and his wife too, took an extra drop in their e’en, and their son Bernt had a taste of it too.
+
+After that they sailed off homewards in their new boat. There was no other ballast in the boat but himself, his old woman, the children, and the Christmas provisions. His son Bernt sat by the mainsheet; his wife, helped by her next eldest son, held the sail-ropes; Elias himself sat at the rudder, while the two younger brothers of twelve and fourteen were to take it in turns to bail out.
+
+They had eight miles of sea to sail over, and when they got into the open, it was plain that the boat would be tested pretty stiffly on its first voyage. A gale was gradually blowing up, and crests of foam began to break upon the heavy sea.
+
+===Chinese===
+可是，教会那船匠把船的水线以下造得那般精巧的那位“小哥”9——水线以上的部分，他就只好凭自己天生的机灵了，而那点机灵也实在有限——想必是预先到过那里，既吩咐他把船贱卖，好叫埃利亚斯买到手，又特意言明这船不可细看。这样一来，它便躲过了从船头到船尾照例该刷的那遍柏油。
+
+这时埃利亚斯想着该扬帆回家了，但先进了一趟城，给全家置办下过圣诞的口粮，自己也偷着灌了一小盅白兰地。这一天的买卖做得顺心，他高兴，连他老婆也一样，晚间两人都多饮了一盅，儿子贝恩特也沾了一点。
+
+随后他们便驾着新船往家驶去。船上除了他自己、老伴、孩子们和圣诞节的口粮，再没有别的压舱物。儿子贝恩特坐在主帆索旁；妻子带着次大的儿子牵住帆索；埃利亚斯自己掌舵；十二岁和十四岁的两个小儿子轮流舀水。
+
+他们要横渡八英里的海面，一驶进外海就看得明白：这条船头一趟出航，就要经受硬邦邦的考验了。大风渐渐刮起来，沉沉的海面上，浪头开始炸开白沫。
+
+===Original===
+And now Elias saw what sort of a boat he really had. She skipped over the waves like a sea-mew; not so much as a splash came into the boat, and he therefore calculated that he would have no need to take in all his clews10 against the wind, which an ordinary Fembøring would have been forced to do in such weather.
+
+Out on the sea, not very far away from him, he saw another Fembøring, with a full crew, and four clews in the sail, just like his own. It lay on the same course, and he thought it rather odd that he had not noticed it before. It made as if it would race him, and when Elias perceived that, he could not for the life of him help letting out a clew again.
+
+And now he went racing along like a dart, past capes and islands and rocks, till it seemed to Elias as if he had never had such a splendid sail before. Now, too, the boat showed itself what it really was, the best boat in Ranen.
+
+The weather, meantime, had become worse, and they had already got a couple of dangerous seas right upon them. They broke in over the mainsheet in the forepart of the boat where Bernt sat, and sailed out again to leeward near the stern.
+
+===Chinese===
+这下埃利亚斯可看出他这条船真正的斤两了。它像海鸥一样掠过浪头，船里连一星水花也溅不进来；他因此盘算着，不必把迎风的帆角索（clews）10尽数收起——换作一条寻常的芬伯艇，碰上这种天气是非收不可的。
+
+外海上，离他不远，他望见又一条芬伯艇，水手满员，帆上张着四个帆角，同他的一模一样。它走的同一航道；他先前竟没有留意到，心想这可有点蹊跷。那船摆出一副要同他较量的架势，埃利亚斯一见，说什么也忍不住，又放开了一个帆角。
+
+于是他像一枝离弦的镖似的破浪疾驰，掠过一座座海角、岛屿和礁石，埃利亚斯只觉得这辈子从没驶过这样痛快的一程。这时，这条船也露出了它的本来面目：拉嫩最好的船。
+
+这当儿天候愈来愈坏，已经有两个险恶的大浪劈头压了下来。浪头从船头贝恩特坐着的主帆索上方灌进船里，又从船尾的下风面涌了出去。
+
+===Original===
+Since the gloom had deepened, the other boat had kept almost alongside, and they were now so close together that they could easily have pitched the baling-can from one to the other.
+
+So they raced on, side by side, in constantly stiffer seas, till nightfall, and beyond it. The fourth clew ought now to have been taken in again, but Elias didn’t want to give in, and thought he might bide a bit till they took it in in the other boat also, which they needs *must* do soon. Ever and anon the brandy-flask was brought out and passed round, for they had now both cold and wet to hold out against.
+
+The sea-fire, which played on the dark billows near Elias’s own boat, shone with an odd vividness in the foam round the other boat, just as if a fire-shovel was ploughing up and turning over the water. In the bright phosphorescence he could plainly make out the rope-ends on board her. He could also see distinctly the folks on board, with their sou’westers on their heads; but as their larboard side lay nearest, of course they all had their backs towards him, and were well-nigh hidden by the high heeling hull.
+
+Suddenly a tremendous roller burst upon them. Elias had long caught a glimpse of its white crest through the darkness, right over the prow where Bernt sat. It filled the whole boat for a moment, the planks shook and trembled beneath the weight of it, and then, as the boat, which had lain half on her beam-ends, righted herself and sped on again, it streamed off behind to leeward.
+
+===Chinese===
+天色黑透之后，那条船就一直几乎并排贴着走；如今两条船挨得那样近，连舀水的瓢都能从这条轻而易举地抛到那条上去。
+
+他们就这样并排疾驰，闯过一浪高过一浪的海面，直到入夜，入夜之后又许久。这时本该把第四个帆角也收起来了，可埃利亚斯不肯服输，心想不妨再撑一撑，等那条船先收——他们迟早是非收不可的。白兰地酒瓶不时掏出来传上一圈，因为此刻他们又要抗寒，又要耐湿。
+
+海上的磷火在埃利亚斯自己船边的黑浪上明灭不定，而在那条船四周的浪沫里，却亮得出奇，仿佛一把烧红的火铲正在犁开海水、上下翻搅。借着明亮的磷光，他能清清楚楚辨认出那船上的绳头；船上的人也看得分明，一个个头戴油布帽；只是他们的左舷朝着这边，自然全都背对着他，又让高高倾斜的船身遮去了大半。
+
+蓦地，一堵骇人的巨浪向他们砸了下来。埃利亚斯老早就透过黑暗望见它雪白的浪峰，正悬在船头贝恩特坐处的上方。刹那间整条船都灌满了水，船板在浪的重压下震颤摇撼；随后，先前侧倾得几乎立起的船身重新挣正，又向前飞驶，海水便打船尾的下风面奔泻而去。
+
+===Original===
+While it was still upon him, he fancied he heard a hideous yell from the other boat; but when it was over, his wife, who sat by the shrouds, said, with a voice which pierced his very soul: “Good God, Elias! the sea has carried off Martha and Nils!”﻿—their two youngest children, the first nine, the second seven years old, who had been sitting in the hold near Bernt. Elias merely answered: “Don’t let go the lines, Karen, or you’ll lose yet more!”
+
+They had now to take in the fourth clew, and, when this was done, Elias found that it would be well to take in the fifth and last clew too, for the gale was ever on the increase; but, on the other hand, in order to keep the boat free of the constantly heavier seas, he dare not lessen the sail a bit more than he was absolutely obliged to do; but they found that the scrap of sail they could carry gradually grew less and less. The sea seethed so that it drove right into their faces, and Bernt and his next eldest brother Anthony, who had hitherto helped his mother with the sail-lines, had, at last, to hold in the yards, an expedient one only resorts to when the boat cannot bear even the last clew﻿—here the fifth.
+
+The companion boat, which had disappeared in the meantime, now suddenly ducked up alongside again, with precisely the same amount of sail as Elias’s boat; but he now began to feel that he didn’t quite like the look of the crew on board there. The two who stood and held in the yards (he caught a glimpse of their pale faces beneath their sou’westers) seemed to him, by the odd light of the shining foam, more like corpses than men, nor did they speak a single word.
+
+A little way off to larboard he again caught sight of the high white back of a fresh roller coming through the dark, and he got ready betimes to receive it. The boat was laid to with its prow turned aslant towards the on-rushing wave, while the sail was made as large as possible, so as to get up speed enough to cleave the heavy sea and sail out of it again. In rushed the roller with a roar like a foss; again, for an instant, they lay on their beam ends; but, when it was over, the wife no longer sat by the sail ropes, nor did Anthony stand there any longer holding the yards﻿—they had both gone overboard.
+
+===Chinese===
+浪头还压在身上的当儿，他恍惚听见那条船上传来一声毛骨悚然的嚎叫；浪头过去，坐在桅索旁的妻子开了口，那声音直扎进他的心窝：“老天爷，埃利亚斯！海把玛尔塔（Martha）和尼尔斯（Nils）卷走了！”——那是他们顶小的一对孩子，大的九岁，小的七岁，方才就坐在贝恩特跟前的船舱里。埃利亚斯只答了一句：“别松手里的绳子，卡伦，不然你还要失去更多！”
+
+这下第四个帆角不得不收了；收完之后，埃利亚斯觉得最好把第五个、也就是最后一个帆角也收起来，因为风势还在一阵猛过一阵；可另一方面，要叫船避开越来越沉的大浪，帆又一丝一毫不敢多减，除非万不得已；然而他们发现，兜得住的那一角帆越缩越小。海水沸腾着直扑到他们脸上，贝恩特和先前一直帮母亲牵帆索的次兄安东尼（Anthony），到后来只得死死压住帆桁——这一招，不到船连最后一个帆角都吃不住的时候是决不用的，这里说的正是第五个。
+
+方才不见了的那条同伴船，忽然又蹿了上来贴在他旁边，帆面张得同埃利亚斯的船分毫不差；可他如今渐渐觉得，那条船上水手的模样，越瞧越叫人心里发毛。站着压帆桁的那两个（他瞥见他们油布帽底下苍白的脸），在闪亮浪沫的那股怪光里，他瞧着不像活人，倒像死尸，而且一句话也不说。
+
+左舷外不远，他又望见一个新的巨浪，高耸的白背从黑暗里滚滚而来，他及早摆好了迎它的架势。船头斜对着迎面冲来的浪受定，帆面尽量张开，好攒足速度劈开沉重的浪头，再从浪里冲出去。那巨浪挟着瀑布般的轰响直灌过来；他们又有一瞬间侧倾得几乎立起；可浪头过去，妻子已不在帆索旁坐着，安东尼也不在原地压着帆桁了——两个人都翻下海去了。
+
+===Original===
+This time also Elias fancied he heard the same hideous yell in the air; but in the midst of it he plainly heard his wife anxiously calling him by name. All that he said when he grasped the fact that she was washed overboard, was, “In Jesus’ Name!” His first and dearest wish was to follow after her, but he felt at the same time that it became him to save the rest of the freight he had on board, that is to say, Bernt and his other two sons, one twelve, the other fourteen years old, who had been baling out for a time, but had afterwards taken their places in the stern behind him.
+
+Bernt had now to look to the yards all alone, and the other two helped as best they could. The rudder Elias durst not let slip, and he held it fast with a hand of iron, which continuous exertion had long since made insensible to feeling.
+
+A moment afterwards the comrade boat ducked up again: it had vanished for an instant as before. Now, too, he saw more of the heavy man who sat in the stern there in the same place as himself. Out of his back, just below his sou’wester (as he turned round it showed quite plainly), projected an iron spike six inches long, which Elias had no difficulty in recognising again. And now, as he calmly thought it all over, he was quite clear about two things: one was that it was the Draug11 itself which was steering its half-boat close beside him, and leading him to destruction; the other was that it was written in heaven that he was to sail his last course that night. For he who sees the Draug on the sea is a doomed man. He said nothing to the others, lest they should lose heart, but in secret he commended his soul to God.
+
+During the last hour or so he had been forced out of his proper course by the storm; the air also had become dense with snow; and Elias knew that he must wait till dawn before land could be sighted. Meanwhile he sailed along much the same as before. Now and then the boys in the stern complained that they were freezing; but, in the plight they were now in, that couldn’t be helped, and, besides, Elias had something else to think about. A terrible longing for vengeance had come over him, and, but for the necessity of saving the lives of his three lads, he would have tried by a sudden turn to sink the accursed boat which kept alongside of him the whole time as if to mock him; he now understood its evil errand only too well. If the *Kvejtepig*12 could reach the Draug before, a knife or a gaff might surely do the same thing now, and he felt that he would gladly have given his life for one good grip of the being who had so mercilessly torn from him his dearest in this world and would fain have still more.
+
+===Chinese===
+这一回，埃利亚斯又恍惚听见空中那同一声毛骨悚然的嚎叫；可嚎叫声里，他分明听见妻子焦灼地唤着他的名字。待他明白她已被卷下海去，他只说了一句：“以耶稣之名！”他头一个、也是顶恳切的心愿，就是随她一同去；可他同时又觉得，自己理当救下船上余下的这一船性命——就是说，贝恩特和另外两个儿子，一个十二岁、一个十四岁，他俩舀了一阵子水，后来便坐到了他身后的船尾里。
+
+如今贝恩特只得独自一人照管帆桁，那两个弟弟尽力帮衬。舵，埃利亚斯是一刻不敢撒手的，他用一只铁打般的手死死攥住，长久的用力早已叫那只手失了知觉。
+
+过了片刻，那条同伴船又蹿了上来：它同先前一样，转瞬又没影了。这一回，坐在那条船尾里、同他自己位置一般无二的那个沉甸甸的汉子，他也看得更清楚了。那汉子的背上，油布帽底下一点（他一转身便露得分明），戳出一根六英寸长的铁尖，埃利亚斯一眼就认出了它。此刻他把前后种种从容想了一遍，对两件事已是一清二楚：其一，正是德劳格（Draug）11本人，驾着它那半条船紧贴在他身旁，一路引他走向毁灭；其二，天上早已写定，他今夜要走完最后一程航路了。因为在海上见着德劳格的人，都是命里注定要死的人。他什么也没对孩子们说，免得他们丧胆，只暗暗把自己的灵魂交托给上帝。
+
+这最后一两个钟头里，他被风暴逼离了原定的航线；空中又稠稠地下起雪来；埃利亚斯知道，天亮以前是望不见陆地的。他便照旧朝前行驶。船尾的孩子们不时抱怨说冻僵了；可眼下的境地，这也无从可想，何况埃利亚斯另有一桩心事。一股可怕的复仇的渴望攫住了他，若不是还要救三个儿子的性命，他早想猛地一转舵，把那条一路紧跟着他、仿佛存心嘲弄他的该死的船撞沉到海底去；如今他算是把它的歹毒用意看得透亮。当初猎鱼长叉（Kvejtepig）12 既然够得着德劳格，如今一把刀、一杆搭钩想必也照样使得；他觉得，只要能攥住那个家伙一回——就是那个把他今世至亲无情夺走、还嫌不足的家伙——就是拿命去换，他也甘心。
+
+===Original===
+At three or four o’clock in the morning they saw coming upon them through the darkness a breaker of such a height that at first Elias thought they must be quite close ashore near the surf swell. Nevertheless, he soon recognised it for what it really was﻿—a huge billow. Then it seemed to him as if there was a laugh over in the other boat, and something said, “There goes thy boat, Elias!” He, foreseeing the calamity, now cried aloud: “In Jesus’ Name!” and then bade his sons hold on with all their might to the withy-bands by the rowlocks when the boat went under, and not let go till it was above the water again. He made the elder of them go forward to Bernt; and himself held the youngest close by his side, stroked him once or twice furtively down the cheeks, and made sure that he had a good grip. The boat, literally buried beneath the foaming roller, was lifted gradually up by the bows and then went under. When it rose again out of the water, with the keel in the air, Elias, Bernt, and the twelve-year-old Martin lay alongside, holding on by the withy-bands; but the third of the brothers was gone.
+
+They had now first of all to get the shrouds on one side cut through, so that the mast might come to the surface alongside instead of disturbing the balance of the boat below; and then they must climb up on the swaying bottom of the boat and stave in the keyholes, to let out the air which kept the boat too high in the water, and so ease her. After great exertions they succeeded, and Elias, who had got up on the top first, now helped the other two up after him.
+
+There they sat through the long dark winter night, clinging convulsively on by their hands and knees to the boat’s bottom, which was drenched by the billows again and again.
+
+After the lapse of a couple of hours died Martin, whom his father had held up the whole time as far as he was able, of sheer exhaustion, and glided down into the sea. They had tried to cry for help several times, but gave it up at last as a bad job.
+
+===Chinese===
+凌晨三四点钟，他们望见黑暗中一道浪墙朝他们压来，高得吓人，起初埃利亚斯还当是离岸已经很近、到了拍岸浪的地界了。可他随即认出了那究竟是什么——一个滔天的巨浪。这时他仿佛觉得那边的船上有哄笑，有个声音说：“你的船完了，埃利亚斯！”他预感到大祸临头，高声喊道：“以耶稣之名！”随即吩咐儿子们：船往下沉的时候，拼死攥住桨耳旁的柳条箍，船身重新露出水面以前，决不许撒手。他叫大些的那个到船头贝恩特身边去；自己把顶小的紧紧拢在身旁，偷偷在他脸颊上摸了一两把，确信他攥牢了。船被翻滚的白浪整个埋住，先是船头渐渐抬起，随即沉了下去。待它再冒出水面，龙骨朝天，埃利亚斯、贝恩特和十二岁的马丁（Martin）扒着柳条箍浮在旁边；第三个兄弟却不见了。
+
+眼下他们先得割断一侧的桅索，好教桅杆浮到船边上来，免得在水底下牵掣船身的平衡；然后还得上那摇晃的船底，凿开桨孔，放出憋在船里的空气——正是那股空气把船顶得太高——好教它沉着些。费了好大的力气，他们办成了；埃利亚斯先爬上船顶，再把另外两个一个个拉了上去。
+
+他们就这样坐在那儿，熬过漫长黑暗的冬夜，双手和膝头死死扣住船底，任凭巨浪一遍又一遍浇透。
+
+约莫两个钟头之后，马丁死了——父亲一直竭尽全力托着他——他是纯粹耗竭而死的，从船底滑进了海里。他们几次想喊救命，末了知道无济于事，也就作罢了。
+
+===Original===
+Whilst they two thus sat all alone on the bottom of the boat, Elias said to Bernt he must now needs believe that he too was about to be “along o’ mother!”13 but that he had a strong hope that Bernt, at any rate, would be saved, if he only held out like a man. Then he told him all about the Draug, whom he had struck below the neck with the *Kvejtepig*, and how it had now revenged itself upon him, and certainly would not forbear till it was “quits with him.”
+
+It was towards nine o’clock in the morning when the grey dawn began to appear. Then Elias gave to Bernt, who sat alongside him, his silver watch with the brass chain, which he had snapped in two in order to drag it from beneath his closely buttoned jacket. He held on for a little time longer, but, as it got lighter, Bernt saw that his father’s face was deadly pale, his hair too had parted here and there, as often happens when death is at hand, and his skin was chafed off his hands from holding on to the keel. The son understood now that his father was nearly at the last gasp, and tried, so far as the pitching and tossing would allow it, to hold him up; but when Elias marked it, he said, “Nay, look to thyself, Bernt, and hold on fast. I go to mother﻿—in Jesus’ Name!” and with that he cast himself down headlong from the top of the boat.
+
+Everyone who has sat on the keel of a boat long enough knows that when the sea has got its own it grows much calmer, though not immediately. Bernt now found it easier to hold on, and still more of hope came to him with the brightening day. The storm abated, and, when it got quite light, it seemed to him that he knew where he was, and that it was outside his own homestead, Kvalholm, that he lay driving.
+
+He now began again to cry for help, but his chief hope was in a current which he knew bore landwards at a place where a headland broke in upon the surge, and there the water was calmer. And he did, in fact, drive closer and closer in, and came at last so near to one of the rocks that the mast, which was floating by the side of the boat all the time, surged up and down in the swell against the sloping cliff. Stiff as he now was in all his limbs from sitting and holding on, he nevertheless succeeded, after a great effort, in clambering up the cliff, where he hauled the mast ashore, and made the Fembøring fast.
+
+===Chinese===
+两人就这样孤零零坐在船底上，埃利亚斯对贝恩特说：如今他不能不信，自己也快要“到妈妈身边去了”13；可他抱着一个强烈的指望——贝恩特总归会得救的，只要他像个男子汉那样撑住。接着他把德劳格的事原原本本讲给他听：他怎样用猎鱼长叉掷中它的颈后，它如今怎样向他报仇，而且不闹到同他“两讫”，是决计不肯罢休的。
+
+早晨将近九点，灰蒙蒙的曙色初现。埃利亚斯把那块拴着黄铜链的银表交给坐在身旁的贝恩特——为了把表从扣得严严实实的衣襟底下拽出来，他把表链扯成了两截。他又撑持了一会儿；可天色渐亮，贝恩特看见父亲的脸白得吓人，头发也一绺绺地散竖起来——人临死时常常这样——手上攥龙骨攥得皮都磨掉了。儿子明白父亲已是最后一口气，便在颠簸抛掷容许的限度里往上托住他；埃利亚斯察觉了，说道：“别管我，贝恩特，你自己攥紧了。我到妈妈那儿去——以耶稣之名！”说完，他就头朝下，从船顶纵身跃进了海里。
+
+凡是在船的龙骨上坐过够久的人都知道：海一旦称了心愿，便会安静许多，虽说不是立刻就静。贝恩特觉得攥得住些了，天越亮，心里的指望也越多。风暴减退了；等到大亮，他觉得自己认出了这是哪儿——他漂流的地方，正是自家夸尔霍尔姆岛屋子的外海。
+
+他又喊起救命来；可他最大的指望寄托在一股水流上——他知道，在一处海角楔进激浪的地方，那股水是朝岸流的，那里的浪也平静些。他也果然越漂越近，末了离一块礁石那样近，一直漂在船边的桅杆，在涌浪里贴着陡斜的石壁上下磕碰。他坐了这半天，又一路死攥着不放，四肢早已僵了，可他还是拼尽力气攀上了石壁，把桅杆拖上岸，把芬伯艇牢牢拴住。
+
+===Original===
+The Finn girl, who was alone in the house, had been thinking, for the last two hours, that she had heard cries for help from time to time, and as they kept on she mounted the hill to see what it was. There she saw Bernt up on the cliff, and the overturned Fembøring bobbing up and down against it. She immediately dashed down to the boat-place, got out the old rowing-boat, and rowed along the shore and round the island right out to him.
+
+Bernt lay sick under her care the whole winter through, and didn’t go a fishing all that year. Ever after this, too, it seemed to folks as if the lad were a little bit daft.
+
+On the open sea he never would go again, for he had got the sea-scare. He wedded the Finn girl, and moved over to Malang, where he got him a clearing in the forest, and he lives there now, and is doing well, they say.
+
+===Chinese===
+那个独自守屋的芬恩姑娘，前两个钟头里一直觉得不时听见呼救声；那声音既不停歇，她便登上山坡去看个究竟。她望见贝恩特在高高的石壁上，翻扣的芬伯艇贴着石壁一起一伏地颠动。她立刻飞奔下到泊船滩，拖出那条旧划艇，沿岸划着，绕过岛子，一直划到他跟前。
+
+整个冬天，贝恩特都在她的照料下养病，那一年没再出海打鱼。打这以后，人们也总觉得这小伙子有几分疯傻。
+
+外海他是再也不肯去了，他落下了恐海的病根。他娶了那个芬恩姑娘，搬到马朗（Malang）去，在林子里垦出一片生地。如今他还住在那儿，日子过得不错——人们这么说。
 
 ## Jack of Sjöholm and the Gan-Finn / 舍霍尔姆的杰克与甘-芬恩
 
@@ -954,535 +1440,553 @@ They sailed on and on till nightfall; they sailed on and on till they saw neithe
 
 他们驶啊驶，一直驶到夜幕四合；驶啊驶，直到外海礁岛间再也望不见海岬、岛屿和海鸟。
 
-## Endnotes / 尾注
+## Tug of War / 拔河
+
+===Original===
+For the last two or three days the weather had been terrific; but on the third day it so far cleared up that one of the men who belonged to the fishing station thought that they might manage to drag the nets a bit that day. The others, however, were not inclined to venture out. Now it is the custom for the various crews to lend each other a hand in pushing off the boats, and so it happened now. When, however, they came to the Fembøring, which was drawn up a good distance ashore, they found the oars and the thwarts turned upside down in the boat, and, more than that, despite all their exertions, it was impossible to move the boat from the spot. They tried once, twice, thrice; but it was of no use. But then one of them, who was known to have second sight, said that, from what he saw, it would be best not to touch the boat at all that day; it was too heavy for the might of man to move. One of the crew, however, who belonged to the fishing-station (he was a smart lad of fourteen), was amusing them all the time with all manner of pranks and tomfoolery. He now caught up a heavy stone, and pitched it with all his might right into the stern of the boat. Then, suddenly and plainly visible to them all, out of the boat rushed a Draug in seaman’s clothes, but with a heavy crop of seaweed instead of a head. It had been weighing down the boat by sitting in the stern, and now dashed into the sea, so that the foam spirted all over them. After that the Fembøring glided quite smoothly into the water. Then the man with second sight looked at the boy, and said that he should not have done so. But the lad went on laughing as before, and said he didn’t believe in such stuff. When they had come home in the evening, and the folks lay sleeping in the fishing-station, they heard, about twelve o’clock at night, the lad yelling for help; it even seemed to one of them, by the light of the train-oil lamp, as if a heavy hand were stretching forward from the door right up to the bench on which the lad lay. The lad, yelling and struggling, had already been dragged as far as the door before the others had so far come to their senses as to think of grasping him round the body to prevent him from being dragged right out. And now, in mid doorway, a hard fight began, the Draug dragging him by the legs, while the whole crew tugged against him with the boy’s arms and upper limbs. Thus, amidst yelling and groaning, they swayed to and fro all through the midnight hour, backwards and forwards, in the half-open door; and now the Draug, and now the men, had the most of the boy on their side of the doorway. All at once the Draug let go, so that the whole crew fell higgledy-piggledy backwards on to the floor. Then they found that the boy was dead; it was only then that the Draug had let him go.
+
+===Chinese===
+前两三天，天气一直狂暴得吓人；到第三天总算放晴了些，渔场上有个汉子琢磨着，这天或许还能勉强下海收一收网。可其余的人都不愿冒险出海。按老规矩，各船的人下水时总要彼此搭把手推船，这回也不例外。谁知等他们来到那条拖上岸搁得离水老远的芬伯艇（Fembøring）跟前，却发现桨和座板在船里翻了个底朝天；更邪门的是，任凭众人使尽气力，那船竟纹丝不动。他们试了一回，两回，三回；全不顶事。这时人群里一个出了名生有阴阳眼（second sight）的汉子开了腔：依他看出来的光景，这天最好压根儿别去碰那条船；它坠得太沉，不是人力挪得动的。偏偏船上有个渔场来的小子（十四岁，机灵得很），一直胡闹耍宝、插科打诨，逗得大伙儿直乐。这会儿他拎起一块大石头，使足了劲，直朝船尾砸去。说时迟那时快，只见一个德劳格（Draug）猛地从船里窜了出来，众人都看得清清楚楚：它穿着水手的衣裳，顶着的脑袋却是一蓬沉甸甸的海草。方才正是它坐在船尾把船坠住，此刻一头扎进海里，激起的水花溅了众人满身。打那以后，那条芬伯艇便顺顺当当滑进了水里。阴阳眼汉子瞧着少年，说他不该这么干。可那小子照旧嘻嘻哈哈，说这种玩意儿他才不信。傍晚他们回到家，渔场里的人们躺下睡熟了，到半夜十二点上下，众人忽然听见那小子声声喊救命；借着鱼油灯的光，其中一人甚至瞧见，一只沉甸甸的手仿佛正从门口一直伸到那小子躺卧的长凳上。那小子又叫又挣，已经一路被拖到门口，其余的人才算醒过神来，想起拦腰抱住他，别让他被整个拖出门去。于是在门道正中，一场硬仗开了场：德劳格拉住他的双腿，全船的人攥着他的双臂和上身，跟他往回对拔。就这样，在喊叫与呻吟声里，他们在半开的门中前前后后地拉锯摇摆，熬过了整个午夜时辰；一会儿是德劳格，一会儿是众人，各自把少年身子的大半截拽到自己那一边。冷不防德劳格撒了手，全船人登时仰面朝天，跌作一堆。这时他们才发现，少年已经死了；原来直到那时，德劳格才松开了他。
+
+## “The Earth Draws” / “大地在拉扯”
+
+===Original===
+There was once a young salesman at the storekeeper’s at Sörvaag.
+He was fair, with curly hair, shrewd blue eyes, and so smart, and obliging, and handsome, that all the girls in the town got themselves sent on errands, and made pilgrimages to the shop on purpose to see him. Moreover, he was so smart and skilful in everything he put his hand to, that the storekeeper never would part with him.
+Now it happened one day that he went out to a fishing station for his principal.
+The current was dead against him, so he rode close in shore.
+
+===Chinese===
+从前，瑟尔沃格（Sörvaag）的店主铺子里有一个年轻的伙计。
+他生得白净，一头鬈发，一双精明的蓝眼睛，又伶俐、又殷勤、又俊俏，镇上的姑娘们个个设法寻些差事出门，专程跑到铺子里来看他。况且他不论上手什么活计都那样麻利精熟，店主怎么也不肯放他走。
+一天，他替东家出门，到一个渔站去办事。
+潮流死死地顶着他的船，他便紧贴着岸边行船。
+
+===Original===
+All at once he saw a little ring in the rocky wall a little above high-water mark. He thought it was the sort of ring which is used for fastening boats to, so he fancied it wouldn’t do any harm to rest a bit and lay to ashore, and have a snack of something, for he had been pulling at the oars from early morn.
+But when he took hold of the ring to run his boatline through it, it fitted round his finger so tightly that he had to tug at it. He tugged, and out of the mountain side with a rush came a large drawer. It was brimful of silk neckerchiefs and women’s frippery.
+He was amazed, and began pondering the matter over.
+Then he saw what looked like rusty flakes of iron in rows right over the whole mountain side, exactly resembling the slit of his own drawer.
+
+===Chinese===
+蓦地，他看见岩壁上、略高出高潮线的地方有个小小的环。他以为那是拴船用的那号环，心想靠岸歇上一会儿、垫点吃食想必不碍事——他可是从大清早起就一直摇着桨。
+可当他攥住那环、想把船缆穿过去时，那环却紧紧箍上了他的手指，他只得使劲去拽。这一拽，山腰里哗地冲出一只大抽屉，满满当当塞着丝绸围巾和女人的花俏物件。
+他又惊又疑，琢磨起这件事来。
+接着他看见整面山坡上排着一道道铁锈色的薄片般的裂缝，同他那只抽屉的开口一模一样。
+
+===Original===
+He had now got the ring on his finger, and must needs try if it would open the other slits also. And out he drew drawer after drawer full of gold bracelets and silver bracelets, glass pearls, brooches and rings, bracelets and laced caps, yarn, nightcaps and woollen drawers, coffee, sugar, groats, tobacco pipes, buttons, hooks and eyes, knives, axes, and scythes.
+He drew out drawer after drawer; there was no end to the display they made.
+But all round about him he heard, as it were, the humming of a crowd and the tramp of sea-boots. There was a hubbub, as if they were rolling hogsheads over a bridge and hoisting sails against the wind, and out from the sea sounded the stroke of oars and the bumping of boats putting ashore.
+Then he began to have an inkling that he had laid to his boat at a mooring-ring belonging to the underground folk, and had lit right upon their landing-place where they deposited their wares.
+
+===Chinese===
+如今那环已套上了手指，他不由得想试试它能否也拉开其余的裂缝。于是一只又一只抽屉被他拉了出来，满装着金镯银镯、玻璃珠子、胸针戒指、手镯和花边帽、纱线、睡帽和绒线衬裤，还有咖啡、糖、麦米、烟斗、纽扣、衣钩搭扣、刀子、斧头和长柄镰。
+他一只接一只地往外拉抽屉，那琳琅满目的架势没有个尽头。
+可在他四周，他仿佛听见人群的嗡嗡语声和长统水手靴的踏步声。闹哄哄一片，像是有人在桥上滚着大酒桶，逆着风扯帆，海面上又传来桨声阵阵、小船靠岸的磕碰声。
+他这才隐隐明白过来：自己把船系在了地下人（the underground folk）的一个系船环上，恰好一头撞在他们存放货物的埠头。
+
+===Original===
+He stood there looking into a drawer of meerschaum pipes. They were finer than any he had thought it possible to find in the whole world.
+Then he felt, as it were, the blow of a heavy hand which tried to thrust him aside; but, at the same time, someone laughed so merrily close by. The same instant he saw a young woman in the forepart of his boat. She was leaning, with broad shoulders and hairy arms, over a meal-sack. Her eyes laughed and shot forth sparks as from a smithy in the dark, but her face was oddly pale.
+Then she vanished altogether like a vision.
+He was glad when he got down into his boat again, and pushed off and rode away.
+
+===Chinese===
+他站在那里，望着一只盛满海泡石烟斗的抽屉。那些烟斗之精美，是他原以为走遍全天下也寻不着的。
+这时他仿佛挨了一只沉甸甸的大手的一击，要把他推搡到一旁；可与此同时，近旁又有人笑得那样欢。同一瞬间，他看见自己船头站着个年轻女人。她肩膀宽阔，手臂毛茸茸的，正俯身对着一条面粉袋。她一双眼睛笑着，迸出火星，恰似黑暗中的锻炉，脸色却白得出奇。
+随后她像幻影一般，整个人没了踪影。
+等重新下到船里、撑船离岸划走，他才算高兴起来。
+
+===Original===
+But when he got out into the sound, and slackened speed a bit, he perceived that the ring still sat upon his finger.
+His first thought was to tear it off and fling it into the sea; but then it sat tighter than ever.
+It was so curiously wrought and fretted and engraved that he must needs examine it more curiously; and the longer he looked at it the stranger the gold whereof it was wrought gleamed and glistened. Turn it as he would to examine its spirals, he could never make out where they began and where they ended.
+But as he sat there and looked and looked at it, the black crackling and sparkling eyes of that pale face stood out more and more plainly before his eyes. He didn’t exactly know whether he thought her ugly or handsome﻿—the uncanny creature!
+
+===Chinese===
+可等他划出海峡，稍稍放缓速度，才发觉那环仍旧套在手指上。
+他头一个念头是把它撸下来扔进海里；可这一来它箍得反而更紧了。
+这环的做工、镂花和錾纹如此奇巧，他不由得越发好奇地端详起来；看得越久，铸环的黄金便闪发出越发古怪的光泽。他把环转来转去细察那些螺旋纹路，却怎么也辨不清它们从何处起、到何处止。
+可他坐在那里看了又看，那张苍白脸上的那双乌黑、噼啪迸着火花的眼睛，在他眼前越来越分明。他说不清自己究竟觉得她丑还是俊——那个邪气的生灵！
+
+===Original===
+The ring he now meant to keep, come what might.
+And home he rowed, and said not a word to anybody of what had happened to him.
+But from that day forth a strange restlessness came over him.
+When he was sweeping out the shop or measuring goods, he would suddenly stand there in a brown study, and fancy he was right away at the landing-stage in the mountainside, and the black woman was laughing at him over the meal-sack.
+
+===Chinese===
+这环如今他是打定主意要留下了，无论出什么事都照留不误。
+他划船回了家，对自己的遭遇一个字也没向人提起。
+可从那一天起，一种古怪的不安缠上了他。
+每逢他在铺子里扫地或是量货，会突然站住出了神，恍惚觉得自己又回到了山腰里那处埠头，那个黑眼睛的女人正伏在面粉袋上冲他笑。
+
+===Original===
+Out yonder he must needs venture once more, and put his ring to the test, though it cost him his life.
+And in the course of the summer his boat lay over at the mountainside in the selfsame place as before.
+When he had opened the drawer with his gold ring, he caught sight of the broad-shouldered woman. Her eyes sparkled, and had a wild look about them, and she peered curiously at him.
+And, every time he came, he seemed to be more expected, and she was more and more gladsome. They became quite old acquaintances, and she was always waiting for him there.
+
+===Chinese===
+他必须再到那边去闯一回，试试他的环，哪怕搭上性命也在所不惜。
+于是那年夏天，他的船又靠到了山腰下，还是原先那个地方。
+他用金环拉开抽屉后，一眼便望见那个宽肩膀的女人。她双眼灼灼放光，透着一股野气，正好奇地打量他。
+而且他每来一回，都显得更被人盼着，她也一次比一次欢喜。两人渐渐成了老相识，她总在那里等他。
+
+===Original===
+But at home he grew gloomy and silent. Yet, although he bethought him that it was all sorcery, and her arms were hairy almost like a beast’s, and although he determined and really tried to keep away, nevertheless he could not help going thither, and whenever he had been away from her a whole week, she grew quite unmanageable, and laughed and shrieked when she saw him coming again.
+And he always heard the noise and the bustle of many people all about him, but never could he see anything. It seemed to him, however, as if they all lay a little way off and pulled their boat aside for him to pass. His boat, too, was always nicely baled out, and the oars and sails righted and trimmed. The cable, too, was fastened for him whenever he came, and thrown to him whenever he went away.
+Now and then she so managed it that he caught a glimpse into their warehouses and their bright halls in the mountain side, and at such times she seemed to be enticing him after her. And then, on his way home, he would shudder. “What,” thought he, “if the mountain wall were to shut to behind me?” and every time he was right glad that he had been so far on his guard and had come off scot free.
+And now, towards autumn, he grew more at his ease. He really made up his mind to try to give up these journeys. He set to work in real earnest, so that he had no time for thought, and plunged into his business with fiery impetuosity.
+
+===Chinese===
+可回到家里，他变得阴郁而沉默。尽管他明知这一切都是妖术，明知她那双手臂毛茸茸的几乎同畜生一般，尽管他下过决心要疏远她、也当真试过，却还是身不由己地往那里跑；而每逢他离开她整整一个星期，她便撒起野来，一见他再来，又是笑又是尖叫。
+他也总能听见四下里许多人声的嘈杂忙乱，却什么也看不见。不过在他感觉里，那些人船都泊得稍远，纷纷把船挪开给他让道。他的船也总是被舀得干干净净，桨和帆都收拾停当。他一来，缆绳总替他系好；他一走，缆头又总抛到他手里。
+她不时设法让他瞥见他们的货栈和山腰里亮堂堂的厅堂，每逢这种时候，她像是在引诱他跟自己往里去。于是在回家的路上，他总会打个寒噤。「要是山壁在我背后合拢了，可怎么办？」他想；而每一回，他都庆幸自己总算存了戒心，全身而退。
+到了秋天将近，他心里安生了些。他当真打定主意，要试着戒掉这些行程。他实实在在地埋头做事，忙得无暇细想，一头扎进生意里，风风火火。
+
+===Original===
+But when Christmas-tide drew nigh with its snowflakes and darkness, such strange fancies came over him.
+Whenever he went into the dark draughty nooks and corners, he saw the strong, heavily built shape before him. She laughed and called to him, and shrieked and sent him messages by the blast. And then a strong desire came upon him.
+And one day he was unable to hold out any longer, so off he went.
+He fancied he caught a glimpse of her a long way off. She was casting huge boulders aside so as to see and follow the course of the boat, and she beckoned and greeted him through the drizzle and the mist. It was as though the current was bearing him thither all the time.
+
+===Chinese===
+可等到圣诞时节携着雪花与昏暗临近，种种古怪的念头又攫住了他。
+每当他走进那些黑暗透风的犄角旮旯，便看见那结实魁梧的身影立在眼前。她笑着唤他，尖声叫着，借风声给他捎话。于是一股强烈的欲望涌上他心头。
+终于有一天，他再也撑持不住，去了。
+他恍惚觉得远远望见了她。她正把一块块巨石搬开，好盯住船的航路、跟着船走，又在蒙蒙细雨和雾气里向他招手致意。仿佛那股潮流从头到尾都在把他往那里送。
+
+===Original===
+When he came up, the sea seethed and boiled for the crowds that were in it, though he saw them not. They waded out to him and drew his boat ashore, and steps and a bridge lay there ready for his feet. But right at the top stood she, and her breath came heavily, and she leaned towards him and drew him with those bold eyes of hers set in that face as pale as night. She went swiftly inland, looked behind her, and beckoned him after her; and then she threw open the door of an old iron safe in the midst of the wall.
+On its shelves sparkled a bridal crown, and a shining girdle and breastplate and a kirtle, and all manner of bridal finery.
+There she stood, and her breath came straining hot and heavy through her white teeth, and she smiled and ogled him archly. He felt her take hold of him, and it was as though a darkness fell around him.
+Then all at once, as if in a gleam of twilight, he saw the whole trading-place, vast and wealthy and splendid, all round about him with its haven, warehouses, and trading-ships. She stretched out her hands and pointed to it, as if she would say that he should be the lord and master of the whole of it.
+
+===Chinese===
+他到了跟前，海里的水因看不见的人众挤满而翻腾沸涌。他们涉水迎上来，把他的船拖上岸，石阶和小桥已在他脚下铺陈停当。可在最顶上站着的是她，她气息粗重，向他倾过身来，用那双嵌在夜色般苍白的脸上的泼辣眼睛牵引着他。她快步朝内陆走去，回头张望，招手唤他跟上；随后她一把推开嵌在墙当中的一座旧铁柜的门。
+柜中架子上闪耀着一顶新娘冠，还有亮闪闪的腰带、胸衣和一条长裙，以及各式各样的新娘盛装。
+她站在那里，灼热沉重的喘息从白牙间挤出来，她微笑着，俏皮地向他抛媚眼。他觉出她攫住了自己，仿佛一团黑暗当头罩了下来。
+蓦地，仿佛借着一线暮光，他看见整座商埠在四下里铺展开来，宏大、富庶、辉煌，有港湾、货栈和商船。她伸出双手朝那边一指，像是在说：这一切的主人都该是他。
+
+===Original===
+A cold shiver ran through him; he perceived that it led right into the mountain.
+And out he rushed.
+He cut the cable through with his knife, and wrenched the ring from his finger, and cast it into the sea, and off he rowed, so that the sea was like a foaming foss around him.
+When he got home to his work again, and the bustle of the Christmas season began, he felt as if he had awakened from a heavy nightmare or an evil dream. He felt so light of heart. He chatted gaily with customers over the counter, and his old life went on much the same as before. And everything he put his hand to went along as smooth as butter.
+
+===Chinese===
+一阵寒颤穿透他的全身；他看出来，这一切直通山腹。
+他夺路冲了出去。
+他用刀砍断缆绳，把环从手指上硬拧下来，抛进海里，随即拼命划船而去，划得周围的海水像一道白沫飞溅的瀑布。
+等他回到店里重新上工，圣诞季的忙碌开始时，他觉得自己仿佛从一场沉重的梦魇或邪梦中醒来，心里那样轻快。他在柜台前同顾客有说有笑，旧日的生活照旧过下去，而且他经手的每件事都顺顺当当，像抹了黄油一般。
+
+===Original===
+But the tradesman’s daughter stuck her head into the shop not once nor twice. She looked and smiled at him in shy admiration. Never had he remarked before what taking ways were hers, or noticed how bonnie and bright the lassie was, and how graceful and supple she looked as she stood in the doorway. And ever since the tradesman’s daughter had looked so strangely at him, he had no thought for anyone but her. He was always thinking what a way she had of holding her head, and how slim she looked when she walked about, and what quick and lively blue eyes she had, just like merry twinkling stars.
+He would lay awake o’ nights, and reflect upon his grievous abominable sin in lowering himself to the level of an uncanny monster, and right glad was he that he had cast the ring away.
+But on Christmas Eve, when the shop was shut and the house folks and servants were making ready for the festival in kitchen and parlour, the shopkeeper took him aside into his countinghouse. If he liked his daughter, said he, there was no impediment that he could see. Let him take heart and woo her, for it hadn’t escaped him how she was moping about all lovesick on his account. He himself, said the shopkeeper, was old, and would like to retire from business.
+The good-looking shopman did not wait to be asked twice. He wooed straightway, and, before the Christmas cheer was on the table, he got yes for an answer.
+
+===Chinese===
+而店主的女儿不止一次两次把头探进店里来。她望着他，带着羞怯的爱慕微笑。他从前竟不曾留意她有多少动人的做派，不曾看清这姑娘多么标致明媚，立在门口时身段多么优雅柔软。而自从店主女儿那样古怪地望过他一眼之后，他心里便再容不下旁人。他总想着她抬起头来时那份仪态，走动时那般苗条的身影，还有那双又快活又灵动的蓝眼睛，恰似欢欣闪烁的星辰。
+他夜里常常醒着躺在床上，反省自己自甘下贱、同一个邪异怪物厮混的深重罪愆，又庆幸自己把那只环扔掉了。
+可在圣诞前夜，铺子歇了业，家眷仆役都在厨房和厅堂里张罗过节，店主把他拉到一旁，领进账房。他说，他若中意自己的女儿，在他看来没有任何妨碍，只管壮起胆子去求亲——那闺女为他害着相思、成天蔫蔫不乐的样子，他可看在眼里。店主又说，自己上了年纪，也想告老歇业了。
+俊俏的店伙没等人劝第二遍，当即求了亲，不等圣诞大餐端上桌，便得了应允。
+
+===Original===
+Then years and years passed over them, and they thrived and prospered in house and home.
+They had pretty and clever children. He rejoiced in his wife; nothing was good enough for her, and honour and ease were her portion, both at home and abroad.
+But in the seventh year, when it was drawing towards Yuletide, such a strange restlessness came over him. He wandered about all by himself, and could find peace nowhere.
+His wife fretted and sorrowed over it. She knew not what it could be, and it seemed to her that he oddly avoided her. He would wander for hours together about the dark packhouse loft, among coffers and casks and barrels and sacks, and it was as though he didn’t like folks to come thither when he was there.
+
+===Chinese===
+此后一年又一年过去，他们家业兴旺，日子蒸蒸日上。
+他们生下漂亮伶俐的儿女。他深爱妻子，什么好东西都不嫌配不上她；无论居家在外，尊荣与安逸都是她的份内。
+可到了第七个年头，尤尔节（Yuletide）将近时，一种古怪的不安又缠上了他。他独自徘徊，到处寻不着安宁。
+妻子为此又急又愁。她不知道这能是什么缘故，只觉得他古怪地躲着自己。他会一连好几个钟头在黑黢黢的货仓阁楼里转悠，在箱柜、木桶、酒桶和货袋之间穿行，而且每当他在那里，似乎并不乐意有人前去。
+
+===Original===
+Now it chanced on the day before Little Christmas Eve31 that one of the workpeople had to fetch something from the loft.
+There stood the master, deep in thought, by one of the meal sacks, staring down on the ground before him.
+“Don’t you see the iron ring down in the floor there?” he asked.
+But the man saw no ring.
+
+===Chinese===
+恰巧在小圣诞前夜（Little Christmas Eve）31的前一天，有个伙计得上阁楼去取些东西。
+东家正站在一条面粉袋旁出神，直勾勾地盯着面前的地面。
+「你没瞧见地板里那个铁环吗？」他问。
+可那人什么环也没瞧见。
+
+===Original===
+“I see it there﻿—the earth draws,” he sighed heavily.
+On Little Christmas Eve he was nowhere to be found, nor on the day after, though they searched for him high and low, and made inquiries about him everywhere amidst the Yuletide bustle and merriment.
+But late on Christmas Eve, while they were all running about in the utmost anxiety, not knowing whether they should lay the table or not, all at once in he came through the door.
+He longed so much for both meat and drink, he said, and he was so happy and merry and jovial the whole evening through, that they all clean forgot the fright they had been in.
+
+===Chinese===
+「我看见它在那儿——大地在拉扯，」他沉沉地叹道。
+到了小圣诞前夜，他不见了踪影，第二天也不见人，尽管众人把他里里外外找了个遍，又在尤尔节的喧闹欢腾中四处打听。
+可圣诞前夜已深，众人正焦急得团团转，不知该不该摆桌开饭，他忽然一下子从门口进来了。
+他说自己又饿又渴得很，而且整晚都那样快活、欢畅、兴致勃勃，众人竟把先前受的那场惊吓忘了个干净。
+
+===Original===
+For a whole year afterwards he was chatty and sociable as before, and he made so much of his wife that it was quite absurd. He bore her in his hands, so to speak, and absolutely could not do enough for her.
+But when it drew towards Yuletide again, and the darkest time of the year, the same sort of restlessness came over him. It was as though they only saw his shadow amongst them, and he went moping about the packhouse loft again, and lingering there.
+On Little Christmas Eve the same thing happened as before﻿—he disappeared.
+His wife and the people of the house went about in a terrible way, and were filled with astonishment and alarm.
+
+===Chinese===
+此后整整一年，他照旧健谈随和，对妻子百般殷勤，殷勤得近乎离谱。可以说，他把她捧在手心里，为她做什么都嫌不够。
+可等到尤尔节又近，一年里最黑暗的时节，同样的不安又攫住了他。他们中间仿佛只见他一条影子在走动，他又闷闷不乐地在货仓阁楼里徘徊流连。
+小圣诞前夜，同先前一样的事又发生了——他不见了。
+妻子和家中上下乱作一团，又是惊愕，又是惶恐。
+
+===Original===
+And on Christmas Eve he suddenly stepped into the room again, and was merry and jovial, as he generally was. But when the lights had burnt out, and they all had gone to bed, his wife could hold her tongue no longer: she burst into tears, and begged him to tell her where he had been.
+Then he thrust her roughly from him, and his eyes shot sparks, as if he were downright crazy. He implored her, for their mutual happiness’ sake, never to ask him such a question again.
+Time went on, and the same thing happened every year.
+When the days grew dark, he moped about by himself, all gloomy and silent, and seemed bent upon hiding himself away from people; and on Little Christmas Eve he always disappeared, though nobody ever saw him go. And punctually on Christmas Eve, at the very moment when they were about to lay the table, he all at once came in at the door, happy and contented with them all.
+
+===Chinese===
+圣诞前夜，他又突然走进屋来，同往常一样欢畅快活。可等蜡烛燃尽、众人都上了床，妻子再也忍不住：她哭出声来，恳求他告诉自己，他到底去了哪里。
+他粗暴地把她推开，双眼迸出火星，简直像发了疯。他恳求她，看在两人共同幸福的份上，永远别再问他这样的问题。
+时光流转，同样的事年复一年地发生。
+天一黑下来，他便独自闷行，郁郁无言，像是存心躲开众人；每到小圣诞前夜他总会消失，尽管谁也没见他走出去。而圣诞前夜总是分毫不差，正当他们要摆桌开饭的当口，他忽然从门口进来，对一家人欢欢喜喜、心满意足。
+
+===Original===
+But just before every autumn, towards the dark days, always earlier than the year before, this restlessness came over him, and he moped about with it, moodier, and shyer of people than ever.
+His wife never questioned him; but a load of sorrow lay upon her, and it seemed to her to grow heavier and more crushing, since she seemed no longer able to take care of him, and he no longer seemed to belong to her.
+Now one year, when it was again drawing nigh to Yuletide, he began roaming about as usual, heavy and cast down; and the day before Little Christmas Eve he took his wife along with him into the packhouse loft.
+“Do you see anything there by the meal sack?” he asked.
+
+===Chinese===
+可每年秋天临近、白昼转向黑暗之时——总比前一年更早一些——这种不安便会袭来，他揣着它郁郁寡欢，比以往更阴沉，也更怕见人。
+妻子从不再多问；但悲恸压在她心头，而且似乎越来越沉、越来越教人窒息，因为她仿佛再也无法照护他，而他仿佛也不再属于她了。
+有一年，尤尔节又将临近，他照旧开始四处徘徊，心情沉重、萎靡不振；小圣诞前夜的前一天，他把妻子带在身边，一同进了货仓阁楼。
+「你瞧见面粉袋那儿有什么吗？」他问。
+
+===Original===
+But she saw nothing.
+Then he gripped her by the hand, and begged and implored her to remain, and go with him there at night. As his life was dear to him, said he, he would fain try and stay at home that day.
+In the course of the night he tightly grasped her hand time after time, and sighed and groaned. She felt that he was holding on to her, and striving hard, and with all his might, against *something*.
+When morning came, it was all over. He was happier and lighter of mood than she had seen him for a long, long time, and he remained at home.
+
+===Chinese===
+可她什么也没瞧见。
+于是他攥住她的手，恳求她、哀告她留下来，夜里随他一同守在那里。他说，性命到底还看得重，那一天他很想试着留在家里。
+夜里，他一次又一次紧紧攥住她的手，叹息呻吟。她感觉到，他是在攀住她，拼尽全力，同*某样东西*抗争。
+天亮时，一切都过去了。他比许久许久以来她见过的任何时候都更快活、更轻松，而且留在了家里。
+
+===Original===
+On that Christmas Eve there was such a hauling and a-carrying upstairs from both shop and cellar, and the candles shone till all the windowpanes sparkled again. It was the first real festival he had ever spent in his own house, he said, and he meant to make a regular banquet of it.
+But when, as the custom was, the people of the house came in one by one, and drank the healths of their master and mistress, he grew paler and paler and whiter and whiter, as if his blood were being sucked out of him and drained away.
+“The earth draws!” he shrieked, and there was a look of horror in his eyes.
+Immediately afterwards he sat there﻿—dead!
+
+===Chinese===
+那个圣诞前夜，店里和地窖里的东西一趟趟被搬上楼来，烛火烧得满窗玻璃熠熠生辉。他说，这是他头一回在自己家里过真正像样的节，他要把它办成一场正正经经的盛宴。
+可当家中上下照着习俗一个接一个进来，举杯祝主人和主母安康时，他的脸却越变越白、越变越惨，仿佛血正被从他身上吸走、抽干。
+「大地在拉扯！」他尖声叫道，眼里满是惊怖。
+紧接着，他坐在那里——死了！
+
+## The Cormorants of Andvaer / 安德沃尔的鸬鹚
 
 ===Original===
 
-1. *Evje* signifies a stream with a slow current. ↩︎
+Outside Andvaer lies an island, the haunt of wild birds, which no man can land upon, be the sea never so quiet; the sea-swell girds it round about with sucking whirlpools and dashing breakers.
 
-2. Norwegian peasants bear the same name as their estates. As there are no nobles in Norway, the farmers or owners of estates occupy a much higher social position than in Germany. ↩︎
+On fine summer days something sparkles there through the sea-foam like a large gold ring; and, time out of mind, folks have fancied there was a treasure there left by some pirates of old.
 
-3. The *Skydo-Bauern* along the principal roads supply travellers with beds and food. ↩︎
+At sunset, sometimes, there looms forth from thence a vessel with a castle astern, and a glimpse is caught now and then of an old-fashioned galley. There it lies as if in a tempest, and carves its way along through heavy white rollers.
 
-4. A district in northern Norway. ↩︎
+Along the rocks sit the cormorants in a long black row, lying in wait for dogfish.
+
+But there was a time when one knew the exact number of these birds. There was never more nor less of them than twelve, while upon a stone, out in the sea-mist, sat the thirteenth, but it was only visible when it rose and flew right over the island.
 
 ===Chinese===
 
-1. *Evje*（埃维）意为一条水流缓慢的小河。 ↩︎
+安德沃尔（Andvaer）外海横着一座小岛，是野鸟出没之地，任凭海面怎样平静，也没有人能登上它；海涌四下环着它，尽是吸人的漩涡和扑溅的碎浪。
 
-2. 挪威农民与自己的田庄同名。挪威没有贵族，因此农民亦即田庄主人所占的社会地位，远比德国的农民为高。 ↩︎
+晴好的夏日里，有什么东西在泡沫底下闪闪发亮，像一枚硕大的金戒指；打远古以来，人们便猜想那里藏着旧时海盗留下的财宝。
 
-3. 大路沿线的斯基多农户（*Skydo-Bauern*）为旅客提供床铺和饮食。 ↩︎
+有时日落时分，那边会隐隐现出一艘船尾带着楼堡的大船，间或还瞥得见一条古旧的大桨帆船。它仿佛正处在风暴之中，在沉重的白色巨浪间劈出一条航路。
 
-4. 北挪威的一个地区。 ↩︎
+礁石上蹲着鸬鹚，排成长长的一列黑影，潜伏着守候角鲨。
+
+可是曾有一个时期，这些鸟的确切数目人人皆知。它们从来不多不少，恰好十二只；而在海雾深处的一块石头上，坐着第十三只，只是要等它飞起来、径直掠过岛顶的时候，才看得见它。
 
 ===Original===
 
-5. A boat with three oars on each side. ↩︎
+The only persons who lived near the Vær32 at winter time, long after the fishing season was over, was a woman and a slip of a girl. Their business was to guard the scaffolding poles for drying fish against the birds of prey, who had such a villainous trick of hacking at the drying-ropes.
 
-6. A long pole, with a hooked iron spike at the end of it, for spearing *Kvejte* or hallibut with. ↩︎
+The young girl had thick coal-black hair, and a pair of eyes that peeped at folk so oddly. One might almost have said that she was like the cormorants outside there, and she had never seen much else all her life. Nobody knew who her father was.
 
-7. A large boat with five oars on each side, used for winter fishing in northern Norway. ↩︎
+Thus they lived till the girl had grown up.
 
-8. The chief port in those parts. ↩︎
+It was found that, in the summer time, when the fishermen went out to the Vær to fetch away the dried fish, that the young fellows began underbidding each other, so as to be selected for that special errand.
 
 ===Chinese===
 
-5. 每侧各配三支桨的船。 ↩︎
+渔汛早已收场许久，冬天还住在渔村（Vær）32近旁的，只有一个女人和一个瘦小的姑娘。她们的营生是看守晾鱼架的木杆，防备猛禽——那些家伙有个恶劣透顶的习惯，专爱啄断晾鱼的绳索。
 
-6. 一根长杆，末端装有带倒钩的铁尖，用来叉捕 *Kvejte*（大比目鱼）。 ↩︎
+那姑娘生着一头浓密的煤黑头发，一双眼睛看人的神气古怪得很。几乎可以说，她活像外面那些鸬鹚——她这一辈子见过的，此外也没有多少别的东西。谁也不知道她的父亲是谁。
 
-7. 每侧各配五支桨的大船，用于北挪威的冬季捕捞。 ↩︎
+她们就这样过活，直到姑娘长大成人。
 
-8. 那一带的首要港口。 ↩︎
+后来人们发觉，每到夏天，渔民们出海到渔村来运干鱼的时候，年轻汉子们便开始互相压价，好争得这趟特别的差遣。
 
 ===Original===
 
-9. *Hin Karen* = “the devil.” “Karen” is the Danish “Karl.” ↩︎
+Some gave up their share of profits, and others their wages; and there was a general complaint in all the villages round about that on such occasions no end of betrothals were broken off.
 
-10. The *Klör*, or clews, were rings in the corner of the sail to fasten it down by in a strong wind. *Setja ei Klo* = “take in the sail a clew.” *Setja tvo*, or *tri Klör* = “take it in two or three clews,” I.e., diminish it still further as the wind grew stronger. ↩︎
+But the cause of it all was the girl out yonder with the odd eyes.
 
-11. A demon peculiar to the north Norwegian coast. It rides the seas in a half-boat. Compare Icelandic *draugr*. ↩︎
+For all her rough and ready ways, she had something about her, said those she chatted with, that there was no resisting. She turned the heads of all the young fellows; it seemed as if they couldn’t live without her.
 
-12. See note 6. ↩︎
+The first winter a lad wooed her who had both house and warehouse of his own.
+
+“If you come again in the summer time, and give me the right gold ring I will be wedded by, something may come of it,” said she.
 
 ===Chinese===
 
-9. *Hin Karen*＝「魔鬼」。「Karen」即丹麦语的「Karl」。 ↩︎
+有的让出自己的一份分红，有的连工钱也不要；四近各村一片抱怨，说每到这种时节，不知有多少婚约就此告吹。
 
-10. *Klör* 即帆角环，是帆角上的环扣，风大时用来把帆收紧扣牢。*Setja ei Klo*＝「收一个帆角」。*Setja tvo* 或 *tri Klör*＝「收两三个帆角」，也就是说，风势愈猛，帆面便愈收愈小。 ↩︎
+而这一切的根由，就是远处那个长着古怪眼睛的姑娘。
 
-11. 北挪威海岸特有的一种恶魔，驾着半条船在海上游弋。参较冰岛语 *draugr*。 ↩︎
+同她闲聊过的人都说，别看她粗手粗脚、随随便便，她身上却有一样东西，叫人无法抗拒。她把年轻汉子的头脑统统搅昏了；他们仿佛离了她就活不成。
 
-12. 见注 6。 ↩︎
+头一个冬天来向她求婚的，是个自己有房子、有货栈的小伙子。
+
+「要是你夏天再来，把我成婚该戴的那枚金戒指给我带来，兴许能成。」她说。
 
 ===Original===
 
-13. *Være med hu, Mor.* *Hu* is the Danish *Hun*. ↩︎
+And, sure enough, in the summer time the lad was there again.
 
-14. This untranslatable word is a derivative of the Icelandic *Gandr*, and means magic of the black or malefic sort. ↩︎
+He had a lot of fish to fetch away, and she might have had a gold ring as heavy and as bonnie as heart could wish for.
 
-15. The northernmost province of Norway, right within the Arctic circle. ↩︎
+“The ring I must have lies beneath the wreckage, in the iron chest, over at the island yonder,” said she; “that is, if you love me enough to dare fetch it.”
 
-16. The huts peculiar to the Norwegian Finns. ↩︎
+But then the lad grew pale.
+
+He saw the sea-bore rise and fall out there like a white wall of foam on the bright warm summer day, and on the island sat the cormorants sleeping in the sunshine.
 
 ===Chinese===
 
-13. *Være med hu, Mor*。*Hu* 即丹麦语的 *Hun*。 ↩︎
+果不其然，到了夏天，那小伙子又来了。
 
-14. 这个无法翻译的词是冰岛语 *Gandr* 的派生词，指黑色的、即加害于人的一类法术。 ↩︎
+他有一大批鱼要运走；她满可以得着一枚金戒指，要多沉有多沉，要多漂亮有多漂亮，随心如意。
 
-15. 挪威最北的省份，恰在北极圈之内。 ↩︎
+「我一定要的那枚戒指，就躺在那边岛上沉船残骸底下的一只铁箱子里，」她说；「要是你爱我爱得够深，敢去把它取来的话。」
 
-16. 挪威芬恩人特有的棚屋。 ↩︎
+可这下小伙子脸色发白了。
+
+他望见外面的海涌一起一伏，像一堵白沫筑成的墙，立在这明亮和暖的夏日里；岛上，鸬鹚正蹲在阳光下沉睡。
 
 ===Original===
 
-17. To sing songs (here magic songs), as the Finns do. Possibly derived from the Finnish verb *joikun*, which means monotonous chanting. ↩︎
+“Dearly do I love thee,” said he, “but such a quest as that would mean my burial, not my bridal.”
 
-18. The Norse *Kverva Syni* is to delude the sight by magic spells. ↩︎
+The same instant the thirteenth cormorant rose from his stone in the misty foam, and flew right over the island.
 
-19. I.e., the boat he (Jack) wanted to build. ↩︎
+Next winter the steersman of a yacht came a wooing. For two years he had gone about and hugged his misery for her sake, and he got the same answer.
 
-20. A mountain between Sweden and Norway. ↩︎
+“If you come again in the summer time, and give me the right gold ring I will be wedded with, something may come of it.”
 
 ===Chinese===
 
-17. 唱歌（此处指唱咒歌），如芬恩人惯做的那样。可能源出芬兰语动词 *joikun*，意为单调的吟唱。 ↩︎
+「我深深地爱你，」他说，「可这样一趟寻访，等来的将是我的葬礼，而不是我的婚礼。」
 
-18. 古诺斯语 *Kverva Syni*，指以咒术迷惑人的眼目。 ↩︎
+就在这同一瞬，第十三只鸬鹚在迷蒙的雾沫中从它的石头上飞起，径直掠过岛顶。
 
-19. 即他（杰克）想造的那条船。 ↩︎
+第二年冬天来求婚的，是一艘游艇上的舵手。为了她，他两年来失魂落魄地四处游荡，紧抱着那份苦楚，得到的回答却一模一样。
 
-20. 瑞典与挪威之间的一座山。 ↩︎
+「要是你夏天再来，把我成婚该戴的那枚金戒指给我带来，兴许能成。」
 
 ===Original===
 
-21. I.e., the boat he would be building. ↩︎
+Out to the Vær he came again on Midsummer Day.
 
-22. Meaning that he would never have a chance of building the new sort of boat that his mind was bent on. ↩︎
+But when he heard where the gold ring lay, he sat and wept the whole day till evening, when the sun began to dance northwestward into the sea.
 
-23. The Finn’s hut. ↩︎
+Then the thirteenth cormorant arose, and flew right over the island.
 
-24. *Tvinde Knuder*. When the Finn tied *one* magic knot, he raised a gale, so two knots would give a tempest. ↩︎
+There was nasty weather during the third winter.
 
 ===Chinese===
 
-21. 即他将会造的那条船。 ↩︎
+仲夏日那天，他又出海来到渔村。
 
-22. 意思是说，他心心念念要造的那种新船，永远不会有机会造出来了。 ↩︎
+可是一听那金戒指躺在什么地方，他便坐在那里哭了一整天，直到傍晚太阳开始朝着西北方舞进海里。
 
-23. 芬恩人的棚屋。 ↩︎
+于是第十三只鸬鹚飞了起来，径直掠过岛顶。
 
-24. *Tvinde Knuder*（魔结）。芬恩人打*一个*魔结便能掀起大风，那么打两个结便是风暴了。 ↩︎
+第三个冬天，天气险恶。
 
 ===Original===
 
-25. I.e., where the Gan-Finn let out the wind. ↩︎
+There were manifold wrecks, and on the keel of a boat, which came driving ashore, hung an exhausted young lad by his knife-belt.
 
-26. An eight-oared boat. ↩︎
+But they couldn’t get the life back into him, roll and rub him about in the boathouse as they might.
 
-27. A place where seabirds’ eggs abound. ↩︎
+Then the girl came in.
 
-28. A contraction of *Sexæring*, i.e., a boat with six oars. ↩︎
+“ ’Tis my bridegroom!” said she.
+
+And she laid him in her bosom, and sat with him the whole night through, and put warmth into his heart.
 
 ===Chinese===
 
-25. 即甘-芬恩放风出来的那个地方。 ↩︎
+那年沉船无数；一条被冲上岸来的小船，龙骨上挂着个精疲力竭的年轻人，全凭佩刀的皮带吊在那里。
 
-26. 八桨船。 ↩︎
+可任凭人们在船屋里怎样翻转他、揉搓他，也没法把生命弄回他身上。
 
-27. 海鸟蛋盛产之地。 ↩︎
+这时姑娘走了进来。
 
-28. *Sexæring*（塞克萨灵艇）的缩略，即六桨船。 ↩︎
+「这是我的新郎！」她说。
+
+她把他搂进怀里，陪他坐了整整一夜，把暖意渡进他的心口。
 
 ===Original===
 
-29. Eng. dialect word (the Norse is *staur*) meaning impediments of any kind. ↩︎
+And when the morning came, his heart beat.
 
-30. *Daudvatn* (Dan. *Dödvand*), water in which there is no motion. ↩︎
+“Methought I lay betwixt the wings of a cormorant, and leaned my head against its downy breast,” said he.
 
-31. *Lille Jule-aften*, i.e., the day before Christmas Eve (*Jule-aften*). ↩︎
+The lad was ruddy and handsome, with curly hair, and he couldn’t take his eyes away from the girl.
 
-32. A fishing-station, where fishermen assemble periodically. ↩︎
+He took work upon the Vær.
+
+But off he must needs be gadding and chatting with her, be it never so early and never so late.
 
 ===Chinese===
 
-29. 英格兰方言词（古诺斯语作 *staur*），意为各种各类的阻碍之物。 ↩︎
+清晨来临，他的心脏跳动了。
 
-30. *Daudvatn*（丹麦语 *Dödvand*），指毫无流动的死水。 ↩︎
+「我恍恍惚惚觉得自己躺在一只鸬鹚的双翅之间，头靠着它绒茸茸的胸脯。」他说。
 
-31. *Lille Jule-aften*，即圣诞前夜（*Jule-aften*）的前一天。 ↩︎
+这小伙子面色红润，相貌英俊，一头鬈发，眼睛怎么也离不开那姑娘。
 
-32. 一处渔站，渔人们定期聚集于此。 ↩︎
+他便在渔村里揽下了活计。
+
+可他总免不了要凑到她身边游荡闲谈，任凭天多早、多晚。
 
 ===Original===
 
-33. I.e., at nothing﻿—a house having usually only four walls. ↩︎
+So it fared with him as it had fared with the others.
 
-34. See “The Fisherman and the Draug.” ↩︎
+It seemed to him that he could not live without her, and on the day when he was bound to depart, he wooed her.
 
-35. See “The Fisherman and the Draug.” ↩︎
+“*Thee* I will not fool,” said she. “Thou hast lain on my breast, and I would give my life to save thee from sorrow. Thou shalt have me if thou wilt place the betrothal ring upon my finger; but longer than the day lasts thou canst not keep me. And now I will wait, and long after thee with a horrible longing, till the summer comes.”
 
-36. A small two-oared boat. ↩︎
+On Midsummer Day the youth came thither in his boat all alone.
 
 ===Chinese===
 
-33. 即望着一片空无——房子通常只有四面墙而已。 ↩︎
+他的遭际，和先前那些人一模一样。
 
-34. 参见《渔夫与德劳格》。 ↩︎
+他觉得自己离了她活不成；到了必须启程的那一天，他向她求了婚。
 
-35. 参见《渔夫与德劳格》。 ↩︎
+「*你*，我是不愿诓骗的，」她说。「你在我怀里躺过，为了不叫你悲伤，我连性命都肯舍。你若肯把订婚戒指戴到我手指上，我就归你；只是白昼有多长，你便只能留我多久。如今我要等待，怀着可怕的渴望苦苦想你，直到夏天来临。」
 
-36. 双桨小船。 ↩︎
+仲夏日那天，年轻人独自一人乘着船来到这里。
 
 ===Original===
 
-37. *Hulder, huldre*, a name for anything elfin or gnomish. Compare Icel. *Hulda*, a hiding, covering. It implies the invisibility of the elfin race. ↩︎
+Then she told him of the ring that he must fetch for her from among the skerries.
 
-38. *Ligorm*, serpent that eats the dead. If we have Lichfield and lichgate, we may have lichworm too. ↩︎
+“If thou hast taken me off the keel of a boat, thou mayest cast me forth yonder again,” said the lad. “Live without thee I cannot.”
 
-39. A long slow dance, and the music to it. ↩︎
+But as he laid hold of the oars in order to row out, she stepped into the boat with him and sat in the stern. Wondrous fair was she!
 
-40. A *Sæter* (Swed. *säter*) is a remote pasturage with huts upon it, where the cows are tended and dairy produce prepared for market and home use during the summer. ↩︎
+It was beautiful summer weather, and there was a swell upon the sea: wave followed upon wave in long bright rollers.
 
 ===Chinese===
 
-37. *Hulder, huldre*，泛指一切精灵妖属的名目。参较冰岛语 *Hulda*，意为遮藏、掩覆；它暗示精灵一族的隐形无踪。 ↩︎
+于是她把那枚戒指的事告诉他：他必须到礁岛群中为她取来。
 
-38. *Ligorm*，食尸之蛇。英语里既有 Lichfield（利奇菲尔德）和 lichgate（墓门），自然也可以有 lichworm（尸蠕虫）。 ↩︎
+「你既从船的龙骨上把我救了下来，也尽可以把我再抛回那边海里去，」小伙子说。「离了你，我活不成。」
 
-39. 一种缓慢的长舞，兼指伴舞的乐曲。 ↩︎
+可当他握住双桨、正要划出海去时，她也跨进船来，坐在船尾。她美丽得出奇！
 
-40. *Sæter*（瑞典语 *säter*）是偏远的牧场，上头建有棚屋，夏季在那里看护奶牛，制备乳品，以供售卖和自家食用。 ↩︎
+正是明媚的夏日天气，海上起着涌浪：波涛一浪接着一浪，铺成长长一道道明亮的浪脊。
 
 ===Original===
 
-41. A country dance of a boisterous jig-like sort. ↩︎
+The lad sat there, lost in the sight of her, and he rowed and rowed till the insucking breakers roared and thundered among the skerries; the ground-swell was strong, and the frothing foam spurted up as high as towers.
 
-42. A long wooden trumpet. ↩︎
+“If thy life is dear to thee, turn back now,” said she.
 
-43. A giantess, the wife of the mountain gnome, who rules in the Dovrefeld. ↩︎
+“Thou art dearer to me than life itself,” he made answer.
 
-44. I.e., the general dealer’s wife. ↩︎
+But just as it seemed to the lad as if the prow were going under, and the jaws of death were gaping wide before him, it grew all at once as still as a calm, and the boat could run ashore as if there was never a billow there.
+
+On the island lay a rusty old ship’s anchor half out of the sea.
 
 ===Chinese===
 
-41. 一种喧腾跳跃、近似吉格舞的乡间舞。 ↩︎
+小伙子坐在那里，望着她出了神；他划呀划，一直划到吸人的碎浪在礁岛间轰吼如雷的地方；海底的涌浪强劲，翻腾的泡沫高高喷起，如同塔楼。
 
-42. 一支长长的木制号角。 ↩︎
+「你若惜命，现在就回头。」她说。
 
-43. 一位女巨人，统治多夫勒山（Dovrefeld）的那位山精之妻。 ↩︎
+「你比我的性命本身还贵重。」他答道。
 
-44. 即杂货商人的妻子。 ↩︎
+可就在小伙子觉得船头仿佛就要没顶、死亡的巨口正朝他大张的时候，四下忽然静得像全然无风的海面，船顺顺当当地靠上了岸，仿佛这里从来不曾有过半个浪头。
+
+岛上横着一只锈迹斑斑的旧船锚，半个浸在海里。
 
 ===Original===
 
-45. Thin cakes that can be doubled in two and eaten with syrup. ↩︎
+“In the iron chest which lies beneath the anchor is my dowry,” said she; “carry it up into thy boat, and put the ring that thou seest on my finger. With this thou dost make me thy bride. So now I am thine till the sun dances northwestwards into the sea.”
 
-46. Boxes containing provisions for voyages or journeys. ↩︎
+It was a gold ring with a red stone in it, and he put it on her finger and kissed her.
 
-47. Flat cakes broken up with butter. ↩︎
+In a cleft on the skerry was a patch of green grass. There they sat them down, and they were ministered to in wondrous wise, how he knew not nor cared to know, so great was his joy.
+
+“Midsummer Day is beauteous,” said she, “and I am young and thou art my bridegroom. And now we’ll to our bridal bed.”
 
 ===Chinese===
 
-45. 薄脆饼，可以对折成两半，蘸着糖浆吃。 ↩︎
+「锚底下那只铁箱子里装的，就是我的嫁妆，」她说；「把它搬上你的船，再把你见到的那枚戒指戴到我手指上。凭着它，你便立我为你新娘。所以现在，直到太阳朝西北舞进海里，我都是你的。」
 
-46. 装运航程或旅途食物的箱子。 ↩︎
+那是一枚镶着红宝石的金戒指，他把它戴上她的手指，吻了她。
 
-47. 掰碎了拌黄油吃的扁薄饼。 ↩︎
+礁岛的一道石缝里有一小片青草地。他们在那里坐了下来；有种种奇妙的方式伺候着他们——他是怎样受款待的，他不知道，也不想知道，他的欢喜实在太大。
 
-## Finn-Blood / 芬恩之血
+「仲夏日真美，」她说，「我又年轻，你又是我的新郎。现在，我们到我们的婚床上去吧。」
 
 ===Original===
-In Svartfjord, north of Senje, dwelt a lad called Eilert. His neighbours were seafaring Finns, and among their children was a pale little girl, remarkable for her long black hair and her large eyes. They dwelt behind the crag on the other side of the promontory, and fished for a livelihood, as also did Eilert’s parents; wherefore there was no particular goodwill between the families, for the nearest fishing ground was but a small one, and each would have liked to have rowed there alone.
 
-Nevertheless, though his parents didn’t like it at all, and even forbade it, Eilert used to sneak regularly down to the Finns. There they had always strange tales to tell, and he heard wondrous things about the recesses of the mountains, where the original home of the Finns was, and where, in the olden time, dwelt the Finn Kings, who were masters among the magicians. There, too, he heard tell of all that was beneath the sea, where the Mermen and the Draugs hold sway. The latter are gloomy evil powers, and many a time his blood stood still in his veins as he sat and listened. They told him that the Draug usually showed himself on the strand in the moonlight on those spots which were covered with sea-wrack; that he had a bunch of seaweed instead of a head, but shaped so peculiarly that whoever came across him absolutely couldn’t help gazing into his pale and horrible face. They themselves had seen him many a time, and once they had driven him, thwart by thwart, out of the boat where he had sat one morning, and turned the oars upside down. When Eilert hastened homewards in the darkness round the headland, along the strand, over heaps of seaweed, he dare scarcely look around him, and many a time the sweat absolutely streamed from his forehead.
+So bonnie was she that he could not contain himself for love.
 
-In proportion as hostility increased among the old people, they had a good deal of fault to find with one another, and Eilert heard no end of evil things spoken about the Finns at home. Now it was this, and now it was that. They didn’t even row like honest folk, for, after the Finnish fashion, they took high and swift strokes, as if they were womenkind, and they all talked together, and made a noise while they rowed, instead of being “silent in the boat.” But what impressed Eilert most of all was the fact that, in the Finnwoman’s family, they practised sorcery and idolatry, or so folks said. He also heard tell of something beyond all question, and that was the shame of having Finn blood in one’s veins, which also was the reason why the Finns were not as good as other honest folk, so that the magistrates gave them their own distinct burial-ground in the churchyard, and their own separate “Finn-pens” in church. Eilert had seen this with his own eyes in the church at Berg.
+But when night drew nigh, and the sun began to dance out into the sea, she kissed him and shed tears.
+
+“Beauteous is the summer day,” said she, “and still more beauteous is the summer evening; but now the dusk cometh.”
 
 ===Chinese===
-在塞尼亚（Senje）以北的斯瓦特峡湾（Svartfjord），住着一个名叫埃勒特（Eilert）的小伙子。他的邻居是以海为生的芬恩人，他们的孩子当中有一个面色苍白的小姑娘，一头长长的黑发、一双大大的眼睛，格外惹眼。他们住在海岬那面岩嶂的后头，靠打鱼过活，埃勒特的父母也一样；因此两家之间谈不上什么情分，因为最近的渔场不过是巴掌大的一块，谁都恨不得独自一个去下桨。
 
-然而，尽管父母一百个不乐意，甚至明令禁止，埃勒特还是照旧一趟趟偷偷溜到芬恩人那里去。他们那儿总有离奇的故事可讲，他听来了大山腹地种种奇妙的事情——那里是芬恩人古老的家园，古时候住着芬恩诸王（Finn Kings），是术士行中的魁首。在那里，他还听到海底的一切，那是人鱼（Merman）与德劳格（Draug）们称雄的领域。后者是阴郁的邪祟，他坐在一旁听着，好几次血都在血管里凝住。他们告诉他，德劳格常在月夜里现身于滩头铺满海藻的地方；他拿一丛海藻权当脑袋，形状却又偏偏生得那样古怪，撞上他的人便由不得自己，非要把目光钉在他那张苍白可怕的脸膛上不可。他们自己就见识过他许多回，有一回还顺着一条条座板把他撵出了船外——一天早晨他就坐在那船里——又把船桨一根根倒放过来。埃勒特摸黑绕过海岬、沿着滩头、跨过一堆堆海藻往家赶的时候，几乎不敢朝四下里张望，好几次汗珠子简直是顺着额头淌成了河。
+她美成那样，他爱得情难自持。
 
-老一辈人之间的仇怨越结越深，彼此挑出的毛病也越来越多，埃勒特在家里听到数落芬恩人的坏话，就没完没了。一会儿是这个，一会儿又是那个。他们连划船都不像正经人家的做派：照芬兰人的路数，桨抬得又高又急，活脱脱像娘儿们；划起船来还个个抢着讲话，闹闹哄哄，全不懂得“船中宜静”。可给埃勒特印象最深的，还是据说那芬恩女人家里行巫术、拜邪神——至少人家都这么讲。他还听说了一件板上钉钉的事：血管里流着芬恩之血，便是耻辱。这也正是芬恩人不如别家正经人的缘故，所以官府在教堂墓地里给他们单独划了一块坟地，教堂里还给他们专设“芬恩栏（Finn-pens）”。这埃勒特在贝尔格（Berg）教堂里是亲眼见过的。
+可是夜色临近，太阳开始朝着海里舞落下去时，她吻了他，落下泪来。
+
+「夏日白昼真美，」她说，「夏日傍晚更美；可现在，暮色降临了。」
 
 ===Original===
-All this made him very angry, for he could not help liking the Finn folks down yonder, and especially little Zilla. They two were always together: she knew such a lot about the Merman. Henceforth his conscience always plagued him when he played with her; and whenever she stared at him with her large black eyes while she told him tales, he used to begin to feel a little bit afraid, for at such times he reflected that she and her people belonged to the Damned, and that was why they knew so much about such things. But, on the other hand, the thought of it made him so bitterly angry, especially on her account. She, too, was frequently taken aback by his odd behaviour towards her, which she couldn’t understand at all; and then, as was her wont, she would begin laughing at and teasing him by making him run after her, while she went and hid herself.
 
-One day he found her sitting on a boulder by the seashore. She had in her lap an eider duck which had been shot, and could only have died quite recently, for it was still warm, and she wept bitterly over it. It was, she sobbed, the same bird which made its nest every year beneath the shelter of their outhouse﻿—she knew it quite well, and she showed him a red-coloured feather in its white breast. It had been struck dead by a single shot, and only a single red drop had come out of it; it had tried to reach its nest, but had died on its way on the strand. She wept as if her heart would break, and dried her face with her hair in impetuous Finnish fashion. Eilert laughed at her as boys will, but he overdid it, and was very pale the whole time. He dared not tell her that that very day he had taken a random shot with his father’s gun from behind the headland at a bird a long way off which was swimming ashore.
+And all at once it seemed to him as if she were becoming older and older and fading right away.
 
-One autumn Eilert’s father was downright desperate. Day after day on the fishing grounds his lines caught next to nothing, while he was forced to look on and see the Finn pull up one rich catch after another. He was sure, too, that he had noticed malicious gestures over in the Finn’s boat. After that his whole house nourished a double bitterness against them; and when they talked it over in the evening, it was agreed, as a thing beyond all question, that Finnish sorcery had something to do with it. Against this there was only one remedy, and that was to rub corpse-mould on the lines; but one must beware of doing so, lest one should thereby offend the dead, and expose oneself to their vengeance, while the sea-folk would gain power over one at the same time.
+When the sun went below the sea-margin there lay before him on the skerry some mouldering linen rags and nought else.
 
-===Chinese===
-这一切都叫他冒火，因为他由不得自己喜欢山下那边的芬恩人家，尤其是小齐拉（Zilla）。他们俩总是厮守在一处：她知道那么多人鱼的事。从此，每当同她玩耍，良心便总要折磨他；每当她讲着故事、用那双黑色的大眼睛直直凝视他，他总会开始有点儿发怵，因为这种时候他便想起，她和她的族人属于受诅咒的沉沦之类，正因如此，他们才懂得那么多那样的事情。可反过来，一想到这个，他又恨得心头滴血，尤其是替她。她也常常被他这般古怪的做派弄得错愕，全然摸不着头脑；于是便照她的老脾气，笑着逗弄他，引他来追，自己却跑去藏起来。
-
-有一天，他见她坐在海边一块大圆石上。她怀里抱着一只被打死的绒鸭，死了准没多久——身子还温热呢——她正为它哭得伤心。她抽抽噎噎地说，这就是年年在他们棚屋檐下做窝的那只鸭——她认得真真的——还指给他看那白色胸脯上的一根红羽毛。它被一枪毙命，身上只渗出孤零零一滴红血珠；它拼命想撑回窝里去，却半路死在了滩头上。她哭得肝肠寸断，拿芬兰人那种不管不顾的热烈劲儿，用自己的头发擦着脸。埃勒特像半大小子惯常的那样笑话她，只是笑得过了头，而且从头到尾脸色煞白。他不敢告诉她，就在那天，他曾躲在岬子后头，拿父亲的枪，朝远处一只正往岸边游的水鸟胡乱放过一枪。
-
-有一年秋天，埃勒特的父亲简直绝望了。在渔场上，他的钓线日复一日几乎钓不着什么，却又不得不眼睁睁看着那个芬恩人一船接一船满载而起。他还一口咬定，自己瞅见了芬恩人船上那头有人比划恶毒的手势。打那以后，他全家对他们怀了双倍的怨毒；晚上一家人翻来覆去地合计，认定了一件无可置疑的事：这是芬兰巫术在作祟。对付它只有一样灵药，就是往钓线上抹尸土（corpse-mould）；只是干这个须得小心，免得因此冒犯了死者，招来他们的报复，同时又让海里的族类攥住辖制你的权柄。
-
-===Original===
-Eilert bothered his head a good deal over all this; it almost seemed to him as if he had had a share in the deed, because he was on such a good footing with the Finn folks.
-
-On the following Sunday both he and the Finn folks were at Berg church, and he secretly abstracted a handful of mould from one of the Finn graves, and put it in his pocket. The same evening, when they came home, he strewed the mould over his father’s lines unobserved. And, oddly enough, the very next time his father cast his lines, as many fish were caught as in the good old times. But after this Eilert’s anxiety became indescribable. He was especially cautions while they were working of an evening round the fireside, and it was dark in the distant corners of the room. He sat there with a piece of steel in his pocket. To beg “forgiveness” of the dead is the only helpful means against the consequences of such deeds as his, otherwise one will be dragged off at night, by an invisible hand, to the churchyard, though one were lashed fast to the bed by a ship’s hawser.
-
-When Eilert, on the following “Preaching Sunday,” went to church, he took very good care to go to the grave, and beg forgiveness of the dead.
-
-As Eilert grew older, he got to understand that the Finn folks must, after all, be pretty much the same sort of people as his own folks at home; but, on the other hand, another thought was now uppermost in his mind, the thought, namely, that the Finns must be of an inferior stock, with a taint of disgrace about them. Nevertheless, he could not very well do without Zilla’s society, and they were very much together as before, especially at the time of their confirmation.
+Calm was the sea, and in the clear Midsummer night there flew *twelve* cormorants out over the sea.
 
 ===Chinese===
-这一切叫埃勒特费了好一番心思；他几乎觉得自己同那桩勾当也沾了份子，因为他同芬恩人交情这般好。
 
-接下来的礼拜天，他和芬恩人家都在贝尔格教堂做礼拜，他偷偷从一座芬恩坟上抓了一把坟土，揣进兜里。当天傍晚回家后，他趁人不备，把那把土撒在了父亲的钓线上。说来也怪，父亲下一次下线，钓上来的鱼竟同从前的好年景一样多。可打这以后，埃勒特的心慌得没法形容。晚上一家人围着炉火做活、屋子远处的角落一片昏暗时，他尤其提心吊胆。他兜里揣着一小块钢。向死者乞求“饶恕”，是对他这等行径的后患唯一灵验的法子；不然，夜里就会有一只看不见的手把你拖到教堂墓地去，哪怕你用船上的粗缆把自己死死捆在床上，也逃不脱。
+猛然间，他觉得她仿佛越来越老、越来越老，径直消散得无影无踪。
 
-到了下一个“讲道主日（Preaching Sunday）”，埃勒特上教堂去的时候，特意寻到那座坟前，向死者乞求了饶恕。
+太阳沉到海际之下时，礁岛上躺在他面前的，只有几片朽烂的亚麻布碎片，别无他物。
 
-埃勒特渐渐长大，才明白芬恩人到底同自己家里人差不多是一路人；可另一方面，另一个念头这时却占了上风，那就是：芬恩人终究是个低贱的族类，身上带着洗不净的污名。话虽如此，他又实在缺不得齐拉的相伴，两人照旧过从甚密，尤其是行坚信礼的那段日子。
-===Original===
-But when Eilert became a man, and mixed more with the people of the parish, he began to fancy that this old companionship lowered him somewhat in the eyes of his neighbours. There was nobody who did not believe as a matter of course that there was something shameful about Finn blood, and he, therefore, always tried to avoid her in company.
-
-The girl understood it all well enough, for latterly she took care to keep out of his way. Nevertheless, one day she came, as had been her wont from childhood, down to their house, and begged for leave to go in their boat when they rowed to church next day. There were lots of strangers present from the village, and so Eilert, lest folks should think that he and she were engaged, answered mockingly, so that everyone could hear him, “that church-cleansing was perhaps a very good thing for Finnish sorcery,” but she must find someone else to ferry her across.
-
-After that she never spoke to him at all, but Eilert was anything but happy in consequence.
-
-===Chinese===
-可等埃勒特长大成人，在教区的人群里走动得多了，他便觉得这段旧交情让自己在邻里眼里矮了一头。人人都理所当然地相信芬恩之血带着羞耻，因此一到人前，他总是设法躲她远远的。
-
-姑娘心里全明白，因为近来她也留心躲着他了。尽管如此，有一天她还是照着从小以来的老习惯，下到他们家里来，求他们明天划船去教堂时捎她一个。屋里正有许多村里来的生人，埃勒特生怕人家以为他俩订了亲，便讥诮地作答，声音高得人人都听得见：“说教堂净化礼（church-cleansing）对付芬兰巫术，想必是桩大好事”——可她要渡海，总得另找旁人。
-
-打那以后，她再没同他讲过一句话；可埃勒特心里也一点儿都不痛快。
-
-===Original===
-Now it happened one winter that Eilert was out all alone fishing for Greenland shark. A shark suddenly bit. The boat was small, and the fish was very big; but Eilert would not give in, and the end of the business was that his boat capsized.
-
-All night long he lay on the top of it in the mist and a cruel sea. As now he sat there almost fainting for drowsiness, and dimly conscious that the end was not far off, and the sooner it came the better, he suddenly saw a man in seaman’s clothes sitting astride the other end of the boat’s bottom, and glaring savagely at him with a pair of dull reddish eyes. He was so heavy that the boat’s bottom began to slowly sink down at end where he sat. Then he suddenly vanished, but it seemed to Eilert as if the sea-fog lifted a bit; the sea had all at once grown quite calm (at least, there was now only a gentle swell); and right in front of him lay a little low grey island, towards which the boat was slowly drifting.
-
-The skerry was wet, as if the sea had only recently been flowing over it, and on it he saw a pale girl with such lovely eyes. She wore a green kirtle, and round her body a broad silver girdle with figures upon it, such as the Finns use. Her bodice was of tar-brown skin, and beneath her stay-laces, which seemed to be of green sea-grass, was a foam-white chemise, like the feathery breast of a seabird.
-
-===Chinese===
-有一年冬天，埃勒特独自出海钓格陵兰鲨。一条鲨鱼猛地咬了钩。船小，鱼大；可埃勒特不肯撒手，到头来，船翻了。
-
-整整一夜，他趴在翻扣的船底上，四周是海雾和狠毒的海。他坐在那儿，困得几乎昏死过去，隐隐觉得末日已经不远，而且来得越快越好；就在这时，他忽然看见一个水手装束的男人，跨坐在船底的另一头，用一双暗淡泛红的眼睛凶狠地瞪着他。那人沉重无比，船底让他坐的那一头渐渐往下沉去。随后他倏地不见了；埃勒特只觉海雾仿佛掀起了一角，海面陡然平静下来（至少，如今只剩一股缓缓的涌浪），正前方卧着一座低矮的灰色小礁岛，船正朝它慢慢漂去。
-
-礁岛上湿漉漉的，仿佛海水方才还漫过它；岛子上立着一个面色苍白的姑娘，一双眼睛好看极了。她穿一条绿色长裙，腰间束一条錾着花纹的宽银腰带，正是芬恩人用的那种式样。她的紧身衣是焦油褐色的皮子，束胸的系带像是绿海草打的，带子底下露出一袭浪花般雪白的衬衣，白得像海鸟绒羽的胸脯。
-
-===Original===
-When the boat came drifting on to the island, she came down to him and said, as if she knew him quite well, “So you’re come at last, Eilert; I’ve been waiting for you so long!”
-
-It seemed to Eilert as if an icy cold shudder ran through his body when he took the hand which helped him ashore; but it was only for the moment, and he forgot it instantly.
-
-In the midst of the island there was an opening with a brazen flight of steps leading down to a splendid cabin. Whilst he stood there thinking things over a bit, he saw two heavy dogfish swimming close by﻿—they were, at least, twelve to fourteen ells long.
-
-As they descended, the dogfish sank down too, each on one side of the brazen steps. Oddly enough, it looked as if the island was transparent. When the girl perceived that he was frightened, she told him that they were only two of her father’s bodyguard, and shortly afterwards they disappeared. She then said that she wanted to take him to her father, who was waiting for them. She added that, if he didn’t find the old gentleman precisely as handsome as he might expect, he had, nevertheless, no need to be frightened, nor was he to be astonished too much at what he saw.
-
-===Chinese===
-船漂到岛上时，她迎下来说道，俨然同他熟稔得很：“你可算来了，埃勒特；我等了你这么久！”
-
-埃勒特握住那只扶他上岸的手，只觉一股冰冷的战栗贯穿全身；不过那只是一瞬，他转眼就忘了。
-
-岛子中央有一个洞口，一道黄铜阶梯直通下去，通往一间华丽的舱房。他站在那儿略一思量的当口，看见两条沉甸甸的角鲨在近旁游弋——少说也有十二到十四厄尔（ell）长。
-
-他们往下走时，那两条角鲨也跟着下沉，一边一条护在铜阶两侧。说来也怪，那岛子看上去竟是透明的。姑娘见他被吓着了，便告诉他，这两条不过是他父亲卫队里的两名护卫，话音落后不久，它们便不见了。她接着说，要带他去见父亲，父亲正等着他们。她又补了一句：要是他没觉得老先生全然如自己指望的那般体面，也大可不必害怕，对他看见的东西，也不必太过惊奇。
-===Original===
-He now perceived that he was under water, but, for all that, there was no sign of moisture. He was on a white sandy bottom, covered with chalk-white, red, blue, and silvery-bright shells. He saw meadows of sea-grass, mountains thick with woods of bushy seaweed and sea-wrack, and the fishes darted about on every side just as the birds swarm about the rocks that sea-fowl haunt.
-
-As they two were thus walking along together she explained many things to him. High up he saw something which looked like a black cloud with a white lining, and beneath it moved backwards and forwards a shape resembling one of the dogfish.
-
-“What you see there is a vessel,” said she; “there’s nasty weather up there now, and beneath the boat goes he who was sitting along with you on the bottom of the boat just now. If it is wrecked, it will belong to us, and then you will not be able to speak to father today.” As she said this there was a wild rapacious gleam in her eyes, but it was gone again immediately.
-
-And, in point of fact, it was no easy matter to make out the meaning of her eyes. As a rule, they were unfathomably dark with the lustre of a night-billow through which the sea-fire sparkles; but, occasionally, when she laughed, they took a bright sea-green glitter, as when the sun shines deep down into the sea.
-
-===Chinese===
-他这才发觉自己已置身水底，然而浑身上下不见一丝水汽。他站在白色的沙底上，沙底铺满垩白、绯红、湛蓝和银亮的贝壳。他望见一片片海草的草甸，一座座大山，山上密密覆着蓬松海藻和漂积海草织成的丛林；鱼群四面八方地穿梭来往，恰似海鸟盘踞的礁岩四周翻飞的鸟阵。
-
-两人就这样一路同行，她为他讲解种种事物。高处他看见一样东西，像一朵镶着白里的黑云，云底下有个影子来回游动，形状正像那两条角鲨中的一条。
-
-“你在那儿看见的是一条船，”她说，“上头正闹着恶天气，船底下跟着走的，就是方才同你一起坐在船底上的那个。船要是沉了，就归我们了，那你今天也就见不成父亲了。”她说这话时，眼睛里掠过一丝狂野贪婪的光，但随即又敛去了。
-
-说实在的，她那双眼睛的意思实在难猜。平日里，它们深黑得望不见底，泛着夜浪的幽光，浪中闪烁着海火；可偶尔她一笑，它们便亮出海水的碧莹莹的闪光，就像太阳直照进深海深处。
-
-===Original===
-Now and again they passed by a boat or a vessel half buried in the sand, out and in of the cabin doors and windows of which fishes swam to and fro. Close by the wrecks wandered human shapes which seemed to consist of nothing but blue smoke. His conductress explained to him that these were the spirits of drowned men who had not had Christian burial﻿—one must beware of them, for dead ones of this sort are malignant. They always know when one of their own race is about to be wrecked, and at such times they howl the death-warning of the Draug through the wintry nights.
-
-Then they went further on their way right across a deep dark valley. In the rocky walls above him he saw a row of four-cornered white doors, from which a sort of glimmer, as from the northern lights, shot downwards through the darkness. This valley stretched in a northeastwardly direction right under Finmark, she said, and inside the white doors dwelt the old Finn Kings who had perished on the sea. Then she went and opened the nearest of these doors﻿—here, down in the salt ocean, was the last of the kings, who had capsized in the very breeze that he himself had conjured forth, but could not afterwards quell. There, on a block of stone, sat a wrinkled yellow Finn with running eyes and a polished dark-red crown. His large head rocked backwards and forwards on his withered neck, as if it were in the swirl of an ocean current. Beside him, on the same block, sat a still more shrivelled and yellow little woman, who also had a crown on, and her garments were covered with all sorts of coloured stones; she was stirring up a brew with a stick. If she only had fire beneath it, the girl told Eilert, she and her husband would very soon have dominion again over the salt sea, for the thing she was stirring about was magic stuff.
-
-In the middle of a plain, which opened right before them at a turn of the road, stood a few houses together like a little town, and, a little further on, Eilert saw a church turned upside down, looking, with its long pointed tower, as if it were mirrored in the water. The girl explained to him that her father dwelt in these houses, and the church was one of the seven that stood in his realm, which extended all over Helgoland and Finmark. No service was held in them yet, but it would be held when the drowned bishop, who sat outside in a brown study, could only hit upon the name of the Lord that was to be served, and then all the Draugs would go to church. The bishop, she said, had been sitting and pondering the matter over these eight hundred years, so he would no doubt very soon get to the bottom of it. A hundred years ago the bishop had advised them to send up one of the Draugs to Rödö church to find out all about it; but every time the word he wanted was mentioned he couldn’t catch the sound of it. In the mountain “Kunnan” King Olaf had hung a church-bell of pure gold, and it is guarded by the first priest who ever came to Nordland, who stands there in a white chasuble.
-
-===Chinese===
-他们不时经过一条半埋在沙里的小船或大船，鱼儿在船舱的门窗里游进游出。沉船近旁徘徊着一些人影，看上去仿佛只是一缕缕青烟。引路的姑娘向他解释说，这些都是溺死者的魂灵，死时未曾得到基督徒的安葬——须得提防他们，因为这路死者心怀歹意。每逢自己的族人将要遭难，他们总事先知晓，每到那时节，他们便在冬夜里嚎出德劳格的死亡预警。
-
-随后他们继续赶路，径直穿过一道幽深的黑谷。头顶的岩壁上，他看见一排四四方方的白门，门里泻出一种光，像北极光一般，穿过黑暗直射下来。她说，这道谷朝东北一路延伸，正通到芬马克底下；白门里住着古时葬身大海的芬恩诸王。说着她走过去，推开了最近的一扇门——在这盐海深处的，是诸王中的末代王：他那条船翻掉时所借的那阵风，正是他自己召起来、事后却再也压服不住的。一块石头上坐着一个满脸皱纹、蜡黄的芬恩老头，眼睛淌着水，头顶一顶擦得锃亮的暗红王冠。那颗大脑袋在干瘪的脖颈上摇来晃去，仿佛还困在一股洋流的漩涡里。他身旁，同一块石头上，坐着一个更干瘪、更蜡黄的小老太婆，头上也顶着冠，衣裳上缀满五色宝石；她正用一根棍子搅着一锅熬着的东西。姑娘告诉埃勒特，只要那锅底下生得起火，她和丈夫很快就能重新君临这盐海，因为她搅动的，正是巫术的料。
-
-道路一转，眼前豁然展开一片平地，中央几座房屋聚作一处，像座小镇；再往前去，埃勒特望见一座倒立着的教堂，长长的尖塔朝下，宛如倒映在水中。姑娘向他解释说，她父亲就住在这几座房子里；那教堂是他王国中七座教堂之一，他的王国绵延在整个海尔格兰（Helgoland）与芬马克。教堂里还没有做过礼拜，但总有一天会做的——只消那位坐在外头出神的溺亡主教，能想起那位当受侍奉的主的圣名，那时节，众德劳格就都要上教堂了。她说，主教坐着参详这件事，至今已有八百年，想来不久必能参透。一百年前，主教曾建议他们派一个德劳格上到勒德厄（Rödö）教堂去，把这件事打听个明白；可每逢人家一提到他想要的那个词，他偏偏又捕捉不到那个声音。在“昆南”（Kunnan）山腹里，奥拉夫王（King Olaf）悬挂了一口纯金的教堂大钟，看守它的是头一个来到诺尔兰（Nordland）的司铎，他立在那里，身披白色祭披。
-
-===Original===
-On the day the priest rings the bell, Kunnan will become a big stone church, to which all Nordland, both above and below the sea, will resort. But time flies, and therefore all who come down here below are asked by the bishop if they can tell him that name.
-
-At this Eilert felt very queer indeed, and he felt queerer still when he began reflecting and found, to his horror, that he also had forgotten that name.
-
-While he stood there in thought, the girl looked at him so anxiously. It was almost as if she wanted to help him to find it and couldn’t, and with that she all at once grew deadly pale.
-
-The Draug’s house, to which they now came, was built of boat’s keels and large pieces of wreckage, in the interstices of which grew all sorts of sea-grass and slimy green stuff. Three monstrously heavy green posts, covered with shellfish, formed the entrance, and the door consisted of planks which had sunk to the bottom and were full of clincher-nails. In the middle of it, like a knocker, was a heavy rusty iron mooring-ring, with the worn-away stump of a ship’s hawser hanging to it. When they came up to it, a large black arm stretched out and opened the door.
-
-===Chinese===
-到了司铎敲响那口钟的日子，昆南山就会化作一座石头大教堂，海上海下，整个诺尔兰都要拥到那里去。只是光阴似箭，所以凡是下到这底下的人，主教都要问上一句：能不能把那个名字告诉他。
-
-听到这儿，埃勒特心里着实发毛；待他细一寻思，惊恐地发现自己竟也想不起那个名字，就更发毛了。
-
-他站在那儿出神，姑娘焦灼地望着他。那神情几乎像是她想帮他找到、却又无从帮起；这么一想，她忽然变得死一样苍白。
-
-他们这时来到的这座德劳格的宅子，是用船的龙骨和大块沉船的残料搭成的，缝隙里长满了各种海草和黏滑的绿藻。三根粗重骇人的绿柱，挂满贝类，撑成门道；门板是沉过底的厚木板，钉满密密的铆钉。门正中像一个门环似的，是一只锈得死沉的铁系缆环，上头还挂着一截磨秃了的船缆桩头。他们走到近前，一条黑色的大手臂伸出来，推开了门。
-===Original===
-They were now in a vaulted chamber, with fine shell-sand on the floor. In the corners lay all sorts of ropes, yarn, and boating-gear, and among them casks and barrels and various ship’s inventories. On a heap of yarn, covered by an old red-patched sail, Eilert saw the Draug, a broad-shouldered, strongly built fellow, with a glazed hat shoved back on to the top of his head, with dark-red tangled hair and beard, small tearful dogfish eyes, and a broad mouth, round which there lay for the moment a good-natured seaman’s grin. The shape of his head reminded one somewhat of the big sort of seal which is called *Klakkekal*﻿—his skin about the neck looked dark and shaggy, and the tops of his fingers grew together. He sat there with turned-down sea-boots on, and his thick grey woollen stockings reached right up to his thigh. He wore besides, plain freize clothes with bright glass buttons on his waistcoat. His spacious skin jacket was open, and round his neck he had a cheap red woollen scarf.
-
-When Eilert came up, he made as if he would rise, and said good naturedly, “Good day, Eilert﻿—you’ve certainly had a hard time of it today! Now you can sit down, if you like, and take a little grub. You want it, I’m sure;” and with that he squirted out a jet of tobacco juice like the spouting of a whale. With one foot, which for that special purpose all at once grew extraordinarily long, he fished out of a corner, in true Nordland style, the skull of a whale to serve as a chair for Eilert, and shoved forward with his hand a long ship’s drawer full of first-rate fare. There was boiled groats with syrup, cured fish, oatcakes with butter, a large stack of flatcakes, and a multitude of the best hotel dishes besides.
-
-The Merman bade him fall to and eat his fill, and ordered his daughter to bring out the last keg of Thronhjem aqua vitae. “Of that sort the last is always the best,” said he. When she came with it, Eilert thought he knew it again: it was his father’s, and he himself, only a couple of days before, had bought the brandy from the wholesale dealer at Kvæford; but he didn’t say anything about that now. The quid of tobacco, too, which the Draug turned somewhat impatiently in his mouth before he drank, also seemed to him wonderfully like the lead on his own line. At first it seemed to him as if he didn’t quite know how to manage with the keg﻿—his mouth was so sore; but afterwards things went along smoothly enough.
-
-===Chinese===
-他们进了一间拱顶的厅堂，地上铺着细软的贝壳沙。角落里堆着各式缆绳、纱线和船上的家什，当中还夹着桶桶罐罐和各样船用物件。一堆纱线上头盖着一张打红补丁的旧帆，埃勒特看见德劳格就坐在那上头——一条肩膀宽阔、筋骨结实的汉子，一顶油亮的高帽推在头顶后头，暗红的须发纠结成一团，一双小小的角鲨眼睛泪汪汪的，一张阔嘴巴上，这会儿正挂着一副水手和善的憨笑。他那个脑袋的形状，有点像人称克拉克卡卡尔（*Klakkekal*）的大海豹——脖颈四周的皮又黑又蓬乱，指尖彼此连生在一处。他脚上蹬着翻口的长筒水靴，厚厚的灰毛线袜直套到大腿根。此外还穿一身素色粗呢衣，背心上缀着亮玻璃扣子。宽大的皮夹克敞着怀，脖子上围一条便宜的红毛线围巾。
-
-埃勒特走上前，他作势要站起来，和和气气地说：“你好啊，埃勒特——你今天可是真够受的！坐吧，要是乐意，就先垫补一点。你肯定缺这个；”说着，他喷出一股烟草汁，活像鲸鱼喷水。他伸出一只脚——那只脚为着这个用场，霎时间长得格外地长——从角落里勾出一具鲸鱼颅骨，地地道道的诺尔兰做派，给埃勒特当椅子；又拿手推过来一只长长的船上抽屉，满盛着一等一的上好吃食。有浇糖浆的煮麦片粥、腌鱼、抹黄油的燕麦饼、一大摞薄煎饼，此外还有数不清的顶级酒店名菜。
-
-人鱼招呼他放开吃、吃个饱，又吩咐女儿去把最后一小桶特隆赫姆（Thronhjem）烧酒取来。“这种东西，总是最后一桶最好。”他说。她把酒取来时，埃勒特觉得眼熟：那是他父亲的桶，就在两三天前，还是他亲自从克瓦福德（Kvæford）的批发商手里买的这烈酒；不过这会儿他什么也没说。德劳格喝酒前，把嘴里那团嚼烟有些不耐烦地翻了个个儿，那烟团他也觉得眼熟得很，活脱脱像自己钓线上的铅坠。起初，他摆弄那只小桶似乎有些不得法——嘴里疼得慌；可后来就顺顺当当了。
-
-===Original===
-So they sat for some time pretty silently, and drank glass after glass, till Eilert began to think that they had had quite enough. So, when it came to his turn again, he said no, he would rather not; whereupon the Merman put the keg to his own mouth and drained it to the very dregs. Then he stretched his long arm up to the shelf, and took down another. He was now in a better humour, and began to talk of all sorts of things. But every time he laughed, Eilert felt queer, for the Draug’s mouth gaped ominously wide, and showed a greenish pointed row of teeth, with a long interval between each tooth, so that they resembled a row of boat stakes.
-
-The Merman drained keg after keg, and with every keg he grew more communicative. With an air as if he were thinking in his own mind of something very funny, he looked at Eilert for a while and blinked his eyes. Eilert didn’t like his expression at all, for it seemed to him to say: “Now, my lad, whom I have fished up so nicely, look out for a change!” But instead of that he said, “You had a rough time of it last night, Eilert, my boy, but it wouldn’t have gone so hard with you if you hadn’t streaked the lines with corpse-mould, and refused to take my daughter to church”﻿—here he suddenly broke off, as if he had said too much, and to prevent himself from completing the sentence, he put the brandy-keg to his mouth once more. But the same instant Eilert caught his glance, and it was so full of deadly hatred that it sent a shiver right down his back.
-
-When, after a long, long draught, he again took the keg from his mouth, the Merman was again in a good humour, and told tale after tale. He stretched himself more and more heavily out on the sail, and laughed and grinned complacently at his own narrations, the humour of which was always a wreck or a drowning. From time to time Eilert felt the breath of his laughter, and it was like a cold blast. If folks would only give up their boats, he said, he had no very great desire for the crews. It was driftwood and ship-timber that he was after, and he really couldn’t get on without them. When his stock ran out, boat or ship he *must* have, and surely nobody could blame him for it either.
-
-With that he put the keg down empty, and became somewhat more gloomy again. He began to talk about what bad times they were for him and her. It was not as it used to be, he said. He stared blankly before him for a time, as if buried in deep thought. Then he stretched himself out backwards at full length, with feet extending right across the floor, and gasped so dreadfully that his upper and lower jaws resembled two boats’ keels facing each other. Then he dozed right off with his neck turned towards the sail.
-
-===Chinese===
-两人就这样默默地坐了一阵，一杯接一杯地喝，喝到埃勒特开始觉得实在够了。轮到他再喝时，他说不喝了，不想再喝了；人鱼便把小桶举到自己嘴边，一饮到底，涓滴不剩。随后他伸长手臂，从架子上又取下一桶。他这会儿兴头好了些，开始天南海北地谈起来。可他每笑一声，埃勒特心里就发一回毛：德劳格那张嘴咧开得不祥地宽阔，露出一排尖尖的绿牙，牙与牙之间豁着长长的空当，活像一排水下的船桩。
-
-人鱼一桶接一桶地灌，每灌一桶，话匣子便开大一分。他带着一副心里正转着什么妙事的架势，朝埃勒特眨着眼端详了一阵。埃勒特一点儿也不喜欢他这副神情，因为那仿佛在说：“小子，我把你美美地钓上来了，可放精明着些，就要变天啦！”可他嘴里说的却是：“昨儿夜里你吃了苦头了，我的埃勒特小子；不过，你要不是往钓线上抹了尸土，又死活不肯带我女儿上教堂，本来也犯不着遭这份罪”——说到这儿他猛地打住，像是说漏了嘴，为了不让这句话说完，他把酒桶重新举到了嘴边。可就在同一瞬间，埃勒特撞上了他的目光，那目光里盛满刻骨的死恨，激得他脊背上窜过一阵寒颤。
-
-长长一口酒咽下去，他把酒桶从嘴边拿开时，人鱼又高兴起来，一个故事接一个故事地讲。他越来越沉地摊开身子，躺平在那面帆上，对自己的讲述自得其乐地咧着嘴笑，那些故事的妙处，从来离不开沉船与溺亡。埃勒特不时感到他笑声的气息，像一阵冷风刮过。他说，只要人们肯把船交出来，船上的人手他倒不怎么惦记；他图的是浮木和船材，没了这些他实在过不下去。存货一空，船他就*非*到手不可，这总归怪不得他吧。
-
-说着，他把空桶放下，神色又阴沉了几分。他开始念叨，如今这世道对他和她有多艰难。不比从前了，他说。他直勾勾朝前面瞪了一阵，仿佛沉入了深想。随后他把身子整个向后放平，双脚一直伸到厅堂那头，喘得可怕，上下两张颌骨活像两条相向而对的船底龙骨。接着，他脖子朝着那面帆，沉沉睡去了。
-
-===Original===
-Then the girl again stood by Eilert’s side, and bade him follow her.
-
-They now went the same way back, and again ascended up to the skerry. Then she confided to him that the reason why her father had been so bitter against him was because he had mocked her with the taunt about church-cleansing when she had wanted to go to church﻿—the name the folks down below wanted to know might, the Merman thought, be treasured up in Eilert’s memory; but during their conversation on their way down to her father, she had perceived that he also had forgotten it. And now he must look to his life.
-
-It would be a good deal later on in the day before the old fellow would begin inquiring about him. Till then he, Eilert, must sleep so as to have sufficient strength for his flight﻿—she would watch over him.
-
-The girl flung her long dark hair about him like a curtain, and it seemed to him that he knew those eyes so well. He felt as if his cheek were resting against the breast of a white seabird, it was so warm and sleep-giving﻿—a single reddish feather in the middle of it recalled a dark memory. Gradually he sank off into a doze, and heard her singing a lullaby, which reminded him of the swell of the billows when it ripples up and down along the beach on a fine sunny day. It was all about how they had once been playmates together, and how later on he would have nothing to say to her. Of all she sang, however, he could only recollect the last words, which were these﻿—
-
-===Chinese===
-这时姑娘又站到埃勒特身边，叫他跟上自己。
-
-他们顺原路返回，又上到那座礁岛。这时她才向他吐露：父亲之所以那样记恨他，是因为她想上教堂的时候，他竟拿教堂净化的挖苦话羞辱了她——底下那些人打听的那个名字，人鱼原想，说不定就珍藏在埃勒特的记忆里；可在下去见父亲的一路上，从言谈话语中她已察觉，他也把它忘了。如今他可得把性命当心了。
-
-还得过好半天，那老家伙才会问起他来。在那之前，他埃勒特得睡一觉，攒足逃命的力气——她会守着他。
-
-姑娘把长长的黑发像帘幕一样拢罩住他，他觉得那双眼睛自己熟识极了。他只觉自己的脸颊贴着一只白色海鸟的胸脯，那样温暖，那样催人入睡——正中一根微红的羽毛，勾起一段阴暗的往事。他渐渐沉入迷蒙，听见她唱起一支摇篮曲，那曲子让他想起晴好的艳阳天，涌浪沿着滩头起起落落的碎语。唱的全是他们从前怎样做过游伴，后来他又怎样不再理她。只是她唱的一切，他只记得最后几句，那几句是——
-===Original===
-> “Oh, thousands of times have we played on the shore,
- 
-
- And caught little fishes﻿—dost mind it no more?
- 
-
- We raced with the surf as it rolled at our feet,
- 
-
- And the lurking old Merman we always did cheat.
-> “Yes, much shalt thou think of at my lullaby,
- 
-
- Whilst the billows do rock and the breezes do sigh.
- 
-
- Who sits now and weeps o’er thy cheeks? It is she
- 
-
- Who gave thee her soul, and whose soul lived in thee.
-> “But once as an eider-duck homeward I came
- 
-
- Thou didst lie ’neath a rock, with thy rifle didst aim;
- 
-
- In my breast thou didst strike me; the blood thou dost see
- 
-
- Is the mark that I bear, oh! beloved one, of thee.”
-
-===Chinese===
-> “哦，千百次我们在岸边玩耍，
- 
-
- 捉着小鱼儿——你可不再记起？
- 
-
- 我们追着卷上脚边的浪头飞跑，
- 
-
- 潜伏的老人鱼总被我们瞒掉。
-> “听着这摇篮曲，你会想起许多，
- 
-
- 当波涛摇荡，当清风叹息。
- 
-
- 如今坐着为你的脸颊垂泪的是谁？是她，
- 
-
- 她把灵魂给了你，她的灵魂也曾活在你身体里。
-> “可有一次我化作绒鸭归家，
- 
-
- 你正卧在岩下，端枪瞄准；
- 
-
- 你射中了我的胸膛；你看见的这滴血，
- 
-
- 便是我身上带着的，啊！亲爱的人，你的印记。”
-
-===Original===
-Then it seemed to Eilert as if she sat and wept over him, and that, from time to time, a drop like a splash of seawater fell upon his cheek. He felt now that he loved her so dearly.
-
-The next moment he again became uneasy. He fancied that right up to the skerry came a whale, which said that he, Eilert, must now make haste; and when he stood on its back he stuck the shaft of an oar down its nostril, to prevent it from shooting beneath the sea again. He perceived that in this way the whale could be steered accordingly as he turned the oar to the right or left; and now they coasted the whole land of Finmark at such a rate that the huge mountain islands shot by them like little rocks. Behind him he saw the Draug in his half-boat, and he was going so swiftly that the foam stood mid-mast high. Shortly afterwards he was again lying on the skerry, and the lass smiled so blithely; she bent over him and said, “It is I, Eilert.”
-
-With that he awoke, and saw that the sunbeams were running over the wet skerry, and the Mermaid was still sitting by his side. But presently the whole thing changed before his eyes. It was the sun shining through the windowpanes, on a bed in the Finn’s hut, and by his side sat the Finn girl supporting his back, for they thought he was about to die. He had lain there delirious for six weeks, ever since the Finn had rescued him after capsizing, and this was his first moment of consciousness.
-
-After that it seemed to him that he had never heard anything so absurd and presumptuous as the twaddle that would fix a stigma of shame or contempt on Finn blood, and the same spring he and the Finn girl Zilla were betrothed, and in the autumn they were married.
-
-There were Finns in the bridal procession, and perhaps many said a little more about that than they need have done; but everyone at the wedding agreed that the fiddler, who was also a Finn, was the best fiddler in the whole parish, and the bride the prettiest girl.
-
-===Chinese===
-随后，埃勒特仿佛觉得她坐在身旁为自己哭泣，还不时有一滴像海水溅落的水珠，掉在他的脸颊上。他此刻感到，自己是那样深爱着她。
-
-下一刻，他又不安起来。他恍惚觉得，一头鲸鱼径直游到礁岛跟前，说埃勒特这会儿得赶紧了；待他站上鲸背，便把一支船桨的桨杆插进它的鼻孔，免得它又一头扎回海里去。他发觉，这样便能驾驭鲸鱼：桨往右拧它往右，往左拧它往左；他们沿岸掠过整个芬马克，速度快得那些大山一般的岛子，像小石子似的从身边掠过去。他看见德劳格驾着他那半条船跟在后头，来势疾得翻腾的白沫蹿起半桅高。不多时，他又躺在了礁岛上，姑娘笑得那样欢，俯下身对他说：“是我呀，埃勒特。”
-
-话音落下，他醒了，看见阳光淌过湿漉漉的礁石，人鱼姑娘仍坐在他身边。可转眼间，这一切在他眼前变了样：原来是太阳照进窗玻璃，照在芬恩人小屋的一张床上，他身边坐着那芬恩姑娘，扶撑着他的后背——他们都当他要死了。自打翻船后被那芬恩人救起，他一直躺在这里，高烧昏迷、说着胡话，已有六个星期，此刻是他神志清醒的头一刻。
-
-打那以后，他只觉得这辈子再没听见过比这更荒唐、更狂悖的蠢话——竟要把耻辱或轻蔑的烙印，烙在芬恩之血上。当年春天，他同芬恩姑娘齐拉订了亲，到秋天，两人成了婚。
-
-送亲的队伍里有芬恩人，或许不少人对此多说了几句不必要的话；但婚宴上人人一致公认：那位拉提琴的——他也是个芬恩人——是全教区最好的琴手，新娘是最俊俏的姑娘。
-
-## Foreword / 前言
-
-===Original===
-This edition of Jonas Lie’s *Short Fiction* was produced from two translations. “The Grey” was translated by *Littel’s Living Age* and published in 1879. “The Fisherman and the Draug,” “Jack of Sjöholm and the Gan-Finn,” “Tug of War,” “ ‘The Earth Draws,’ ” “The Cormorants of Andvaer,” “Isaac and the Parson of Brönö,” “The Wind-Gnome,” “The Huldrefish,” “Finn-Blood,” “The Homestead Westward in the Blue Mountains” and “ ‘It’s Me’ ” were translated by Robert Nisbet Bain and published in *Weird Tales from Northern Seas* in 1893.
-
-===Chinese===
-本版约纳斯·利（Jonas Lie）的《短篇集》由两种译本编成。《灰马》一篇由《利特尔氏活时代》（Littel’s Living Age）译出，1879 年发表。《渔夫与德劳格》《舍霍尔姆的杰克与甘-芬恩》《拔河》《“大地在拉扯”》《安德沃尔的鸬鹚》《艾萨克与布伦讷的牧师》《风精》《哈尔德鱼》《芬恩之血》《蓝山以西的农庄》与《“是我”》诸篇，均由罗伯特·尼斯贝特·贝恩（Robert Nisbet Bain）译出，1893 年收录于《北方诸海怪谈》（Weird Tales from Northern Seas）出版。
-
-===Original===
-Hendrik Kaiber
-Santa Maria, Brazil, January 2025
-
-===Chinese===
-亨德里克·凯贝尔
-巴西圣玛丽亚，2025 年 1 月
+海面平静，澄澈的仲夏夜里，有*十二*只鸬鹚飞出海去。
 
 ## Isaac and the Parson of Brönö / 艾萨克与布伦讷的牧师
 
@@ -1893,6 +2397,1326 @@ Just as he said this, the water within the skerries all at once became quite smo
 “你既然还能在这下头到处游荡，就我所知，想必也没有什么拦着你重新进天堂享福，”布伦讷的牧师高声喊道，“那几锹土也一并给你就是。”
 
 话音刚落，礁岛群之内的水面霎时平静下来，牧师的船被高高冲上沙洲，搁浅在那里，桅杆咔嚓一声折断了。
+
+## The Wind-Gnome / 风精
+
+===Original===
+
+There was once a skipper of Dyrevig called Bardun. He was so headstrong that there was no doing anything with him. Whatever he set his mind upon, that should be done, he said, and done it always was.
+
+If he promised to be at a dance, the girls could safely rely upon his being there, though it blew a tempest and rained cats and dogs.
+
+He would come scudding along on a *Færing*36 to his father’s house through storm and stress. Row upon row of girls would be waiting for him there, and he spanked the floor with every one of them in turn, and left their gallants to cool their heels as best they might.
+
+Cock-of-the-walk he always must be.
+
+He would go shark-fishing too, and would venture with his fishing gaff into seas where only large vessels were wont to go.
+
+If there was anything nobody else dared do, Bardun was the man to do it. And, absurd and desperate as the venture might be, he always succeeded, so that folks were always talking about him.
+
+===Chinese===
+
+从前，迪勒维克（Dyrevig）有个船长，名叫巴尔杜恩（Bardun）。他固执得厉害，谁也拿他没法子。他说，凡是他打定主意要做的事，就非做成不可——而那些事也从来件件都做成了。
+
+他若答应去舞会，姑娘们尽可放心等他到场，哪怕外面刮着狂风、下着倾盆大雨。
+
+任凭风狂雨骤，他总会驾着一艘法灵艇（Færing）36，一路飞驶赶回父亲家中。那里总有一排排姑娘等着他，他便挨个儿同她们跳，跳得地板咚咚作响，把姑娘们的情郎撇在一旁，让他们爱怎么干等就怎么干等。
+
+他天生就非要处处称雄不可。
+
+他还去捕鲨，敢带着搭钩闯进素来只有大船才去的海域。
+
+只要有谁也不敢做的事，做这事的必定是巴尔杜恩。而且那营生再荒唐、再玩命，他总能得手，于是人们嘴里总也离不开他。
+
+===Original===
+
+Now, right out at sea, beyond the skerries, lay a large rock, the lair of wildfowl, whither the merchant who owned it came every year to bring away rich loads of eiderdown. A long way down the side of this lofty rock was a cleft. Nobody could tell how far *into* the rock it went, and so inaccessible was it there that its owner had said that whoever liked might come and take eiderdown from thence. It became quite a proverb to say, when anything couldn’t be done, that it was just as impossible as taking eiderdown from Dyrevig rock.
+
+But Bardun passed by the rock, and peeped up at the cleft, and saw all the hosts of the fowls of the air lighting upon it so many times that he felt he needs must try his hand at it.
+
+He lost no time about it, and the sun was shining brightly as he set out.
+
+He took with him a long piece of rope, which he cast two or three times round a rocky crag, and lowered himself down till he was right opposite the cleft. There he hung and swung over it backwards and forwards till he had got a firm footing, and then he set about collecting eiderdown and stuffing his sacks with it.
+
+===Chinese===
+
+且说在外海上，礁岛群以外，卧着一座大岩，是野禽栖聚的巢窟，岩主商人年年前来，运走一船船丰厚的绒鸭绒。这高高的岩壁下方很低的地方，有一道裂罅。没人说得清它究竟往岩体深处延伸多远；那地方又偏偏无法企及，岩主便放话说，谁若有本事，尽管来取那儿的绒鸭绒。后来每逢有办不成的事，人们便有一句现成的俗话——那事就跟上迪勒维克岩采绒鸭绒一样，办不到。
+
+可巴尔杜恩一回回打岩旁经过，仰头窥看那道裂罅，眼见空中的禽鸟成群成群一次次栖落其上，终于心头发痒，觉得非去试一手不可。
+
+他毫不耽搁；动身那天，日头正照得明亮晃眼。
+
+他带上一条长绳，在岩尖上绕了两三匝，攀绳而下，一直落到正对裂罅的地方。他就悬在那里，在罅前荡过来荡过去，直到立稳了脚跟，这才动手采集绒鸭绒，往一只只袋子里塞。
+
+===Original===
+
+He went searching about for it so far into the rocky chasm that he saw no more than a gleam of sunlight outside the opening, and he couldn’t take a hundreth part of the eiderdown that was there.
+
+It was quite late in the evening before he gave up trying to gather it all. But when he came out again, the stone which he had placed on the top of the rope and tied it to was gone. And now the rope hung loosely there, and dangled over the side of the rock. The wind blew it in and out and hither and thither. The currents of air sported madly with it, so that it always kept sheer away from the rock and far out over the abyss.
+
+There he stood then, and tried again and again to clutch hold of it till the sun lay right down in the sea.
+
+When it began to dawn again, and the morning breeze rose up from the sea, he all at once heard something right over his head say﻿—
+
+===Chinese===
+
+他循着绒毛一路寻进岩隙，深到回望洞口，外面只剩一缕日光；那里面藏着的绒鸭绒，他连百分之一也拿不完。
+
+直到夜深，他才死了心，不再想把绒毛收尽。可等他再钻出洞来，原先压在绳顶上系绳的那块石头竟不见了。绳子松松地悬在那儿，从岩边荡下去。风把它吹得忽进忽出、忽东忽西。股股气流拿它疯也似的耍弄，它总是笔直地荡离岩壁，远远悬在深渊上空。
+
+他便立在那里，一遍又一遍地伸手去抓，直到太阳直落进海里。
+
+待到天色又破晓，晨风从海上刮起，他蓦地听见头顶正上方有什么东西说道——
+
+===Original===
+
+“It blows away, it blows away!”
+
+He looked up, and there he saw a big woman holding the rope away from the cliff side.
+
+Every time he made a grip at it she wrenched and twisted it right away over the rocky wall, and there was a laughing and a grinning all down the mountain side﻿—
+
+“It blows away, it blows away!”
+
+And, again and again, the rope drove in and out and hither and thither.
+
+===Chinese===
+
+“要吹走啦，要吹走啦！”
+
+他抬头一望，只见一个大个子女人，正把绳子从崖边拽开。
+
+他每回伸手去抓，她便把绳子一拧一扯，整个拽过石壁那头去；满山坡顿时一片嬉笑、一片龇牙咧嘴——
+
+“要吹走啦，要吹走啦！”
+
+而那绳子便一次又一次，忽进忽出、忽东忽西。
+
+===Original===
+
+“You had better take a spring at once, and not wait till you’re tired,” thought he.
+
+It was a pretty long leap to take, but he went back a sufficient distance, and then out he sprang.
+
+Bardun was not the man to fall short of anything. He caught the rope and held it tight.
+
+And, oddly enough, it seemed now to run up the cliff-side of its own accord, just as if someone were hoisting it.
+
+===Chinese===
+
+“索性趁早纵身一跳，别等累得没了力气。”他心想。
+
+这一跳委实不近，可他往后退足了距离，随即纵身跃出。
+
+巴尔杜恩岂是功亏一篑的人。他一把抓住绳子，攥得死紧。
+
+说来也怪，这会儿绳子竟自个儿顺着崖壁往上跑，仿佛有什么人在上头往上拽似的。
+
+===Original===
+
+But in front of the rocky crag to which he had fastened the rope, he heard a soughing and a sighing, and something said, “I am the daughter of the Wind-Gnome, and now thou hast dominion over me! When the blast blows and whines about thee ’tis I who long for thee. And here thou hast a rudder which will give thee luck and a fair wind whithersoever thou farest. He who is with thee shall thrive, and he who is against thee shall suffer shipwreck and be lost. For ’tis I who am in the windy gusts.”
+
+Then all at once everything was quite still; but down on the sea below there swept a heavy squall.
+
+There stood Bardun with the rudder in his hand, and he understood that it was not a thing to be lightly cast away.
+
+Homeward he steered with a racing breeze behind him, and he had not sailed far before he met a galeas which gave him the Bergen price for his eiderdown.
+
+===Chinese===
+
+可就在他系绳的那座岩尖前，他听见一阵呜咽、一声长叹，有什么东西说道：“我乃风精（Wind-Gnome）之女，如今你已主宰了我！每当狂风在你周身呼啸悲鸣，那是我思念你。这里有一柄舵赠你：无论你驶向何方，它都保你走运、一路顺风。助你的人必得兴旺，与你作对的人必遭船难、沦亡海上。因为我就在那阵阵疾风里。”
+
+随即四下里骤然一片死寂；唯有下方的海面上，扫过一阵沉重的狂风。
+
+巴尔杜恩手握那柄舵立在那里，心里明白，这可不是能随手丢弃的东西。
+
+他掌舵归家，疾风在后；没驶出多远，便遇上一艘加利亚斯帆船（galeas），照卑尔根（Bergen）的价钱买下了他的绒鸭绒。
+
+===Original===
+
+But Bardun was not content with only going thither once. He went just the same as before, and he returned from the Dyrevig rock with a pile of sacks of eiderdown on his boat right up to the mast.
+
+He bought houses and ships; mightier and mightier he grew.
+
+And it was not long before he owned whole fishing-grounds, both northwards and southwards.
+
+Those who submitted to him, and did as he would have them do, increased and prospered, and saw good days; but all who stood in his way were wrecked on the sea and perished, for the Wind-Gnome was on his side.
+
+So things quickly went from good to better with him. What was to him a fair wind was the ruin of all those who were in any way opposed to him. At last he became so rich and mighty that he owned every blessed trading-place and fishing-station in all Finmark, and sent vessels even as far as Spitzbergen.
+
+===Chinese===
+
+可巴尔杜恩只去一趟并不满足。他照旧前往，一趟趟从迪勒维克岩返回，船上装着绒鸭绒袋子，直堆到桅杆顶。
+
+他买房屋，买船只；势力越来越壮大。
+
+没过多久，南边北边整片整片的渔场，都归到了他名下。
+
+凡归顺他、照他意思行事的人，家业日增月盛，日子过得兴旺；但凡拦他道的，无一不在海上船毁人亡——因为风精与他同在。
+
+于是他的光景很快好上加好。于他是顺风的，对处处同他作对的人便是覆亡。到后来，他富极势大，全芬马克（Finmark）大大小小的商埠渔站无一不归他所有，船队甚至远航至斯匹次卑尔根（Spitzbergen）。
+
+===Original===
+
+Nobody durst sell fish up north without his leave, and his sloops sailed over to Bergen eighteen at a time.
+
+He ruled and gave judgment as it seemed best to him.
+
+But the magistrates thought that such authority was too much for one man to have, and they began to make inquiries, and receive complaints of how he domineered the people.
+
+Next, the magistrates sent him a warning.
+
+“But the right to rule lies in my rudder,” thought Bardun to himself.
+
+===Chinese===
+
+北边一带，没他准许谁也不敢卖鱼；他的单桅帆船开赴卑尔根，一次便是十八艘。
+
+他统辖一方、裁断诸事，一切只凭自己的心意。
+
+可长官们觉得，这般权柄握在一个人手里未免太过了，便着手查究，收受众人控告他如何作威作福、欺压民众的状纸。
+
+随后，长官们向他发出了一道警告。
+
+“然而统治之权，就握在我的舵里。”巴尔杜恩心中暗想。
+
+===Original===
+
+Then the magistrates summoned him before the tribunal.
+
+Bardun simply whistled contemptuously.
+
+At last matters came to such a pitch that the magistrates sailed forth to seize him in the midst of a howling tempest, and down they went in the Finmark seas.
+
+Then Bardun was made chief magistrate, till such time as the king should send up another.
+
+But the new man who came had not been very long in office there before it seemed to him as if it was not he but Bardun who held sway.
+
+So the same thing happened over again.
+
+===Chinese===
+
+于是长官们传他上裁判所到案。
+
+巴尔杜恩只轻蔑地打了个呼哨。
+
+事态愈演愈烈，长官们终于在一阵咆哮呼号的风暴中扬帆出海，前来捉拿他，结果尽数沉没在芬马克的海里。
+
+于是巴尔杜恩被任为首席长官，权且署理，只等国王另派新官上来。
+
+可新官到任未久，便觉得在此地发号施令的不是自己，倒是巴尔杜恩。
+
+于是同一出戏又原样重演了一遍。
+
+===Original===
+
+Bardun was summoned in vain before the courts, and the magistrates came forth to seize him and perished at sea.
+
+But when the next governor was sent up to Finmark, it was only the keel of the king’s ship that came drifting in from the sea. At last nobody would venture thither to certain ruin, and Bardun was left alone, and ruled over all. Then so mighty was he in all Finmark that he reigned there like the king himself.
+
+Now he had but one child, and that a daughter.
+
+Boel was her name, and she shot up so handsome and comely that her beauty shone like the sun. No bridegroom was good enough for her, unless, perhaps, it were the king’s son.
+
+===Chinese===
+
+传巴尔杜恩到庭，也是白传；长官们出马前来捉拿他，又都葬身海上。
+
+及至下一位总督再被派上芬马克，从海上漂回来的，只有国王座船的一截龙骨。到末了，再没有人肯上那儿去白白送死，巴尔杜恩便落得独自一人，统辖一切。那时他在整个芬马克权势之大，统治得俨然如国王本人一般。
+
+如今他膝下只有一个孩子，而且是个女儿。
+
+她名叫波埃尔（Boel），出落得秀美端庄，容光如太阳般耀眼。天下没有哪个新郎配得上她——兴许，除了国王的儿子。
+
+===Original===
+
+Wooers came from afar, and came in vain. She was to have a dower, they said, such as no girl in the North had ever had before.
+
+One year quite a young officer came up thither with a letter from the king. His garments were stiff with gold, and shone and sparkled wherever he went. Bardun received him well, and helped him to carry out the king’s commands.
+
+But since the day when he himself was young, and got the answer, “Yes!” from his bride, he had never been so happy as when Boel came to him one day and said that the young officer had wooed her, and she would throw herself into the sea straightway if she couldn’t have him.
+
+In this way, he argued, his race would always sit in the seat of authority, and hold sway when he was gone.
+
+While the officer, in the course of the summer, was out on circuit, Bardun set a hundred men to work to build a house for them.
+
+It was to shine like a castle, and be bright with high halls and large reception-rooms, and windows in long rooms; and furs and cloth of gold and bright tiles were fetched from the far South.
+
+===Chinese===
+
+求亲的人从远方络绎而来，又都无功而返。人们说，她将有一份嫁妆，是北方姑娘从来不曾有过的。
+
+有一年，一位十分年轻的军官带着国王的书信来到此地。他一身衣袍金线累累，走到哪里都熠熠生辉。巴尔杜恩殷勤接待，帮他办理国王交办的事项。
+
+打从当年他自己年轻、从新娘口中得到那一声“愿意！”以来，他还从没有那样欢喜过——那天波埃尔来对他说，年轻的军官向她求了亲，她若嫁不成他，宁可立刻一头跳进海里。
+
+他这般盘算：如此一来，他的血脉便可世代居于权位，在他身后依然执掌大权。
+
+那年夏天，军官外出巡回办案，巴尔杜恩便征调一百名工匠，替他们起造宅邸。
+
+宅子要造得辉煌如城堡：高敞的厅堂、宽阔的客室，长厅里开着一列列长窗；毛皮、金锦和明亮的瓷砖，都从遥远的南方采办运来。
+
+===Original===
+
+And in the autumn there was such a wedding that the whole land heard and talked about it.
+
+But it was not long before Bardun began to find that to be a fact which was already a rumour, to wit, that the man who had got his daughter would fain have his own way also.
+
+He laid down the law, and gave judgment like Bardun himself; and he overruled Bardun, not once nor twice.
+
+Then Bardun went to Boel, and bade her take her husband to task, and look sharp about it. He had never yet seen the man, said he, who couldn’t be set right by his bride in the days when they did nothing but eat honey together.
+
+But Boel said that she had wedded a man who, to her mind, was no less a man than her own father; and it was his office, besides, to uphold the law and jurisdiction of the king.
+
+===Chinese===
+
+到了秋天，那场婚礼办得轰轰烈烈，举国上下都听说了，都在谈论。
+
+可没过多久，巴尔杜恩便发觉，先前只是传闻的事竟成了事实——也就是说，娶了他女儿的那个人，也偏要自作主张。
+
+他也颁定规矩、裁断是非，俨然另一个巴尔杜恩；而且他压过巴尔杜恩，不止一回两回。
+
+于是巴尔杜恩去见波埃尔，嘱咐她去规劝丈夫，还要即刻上心。他说，他还从未见过哪个男人，在新婚燕尔、整日价甜如蜜的日子里，不能被新娘子扳过来的。
+
+可波埃尔说，她嫁的这个男人，依她看并不比她父亲逊色；何况他的职分，本就是维护国王的法律与司法。
+
+===Original===
+
+Young folks are easy to talk over, thought Bardun. One can do anything with them when one only makes them fancy they are having their own way. And it is wonderful how far one can get if one only bides one’s time, and makes the best of things. Whatever was out of gear he could very easily put right again, when once he got a firm grip of the reins.
+
+So he praised everything his son-in-law did, and talked big about him, so that there was really no end to it. He was glad, he said, that such a wise and stately ruler was there, ready to stand in his shoes against the day when he should grow old.
+
+And so he made himself small, and his voice quivered when he spoke, as if he were really a sick and broken-down man.
+
+But it didn’t escape Boel how he slammed to the doors, and struck the stones with his stick till the sparks flew.
+
+Next time the court met, Bardun was taxed to a full tenth of the value of all his property, according to the king’s law and justice.
+
+===Chinese===
+
+年轻人好说话，巴尔杜恩心想，只消让他们觉得自己事事随心，便什么都好商量。而且只要沉得住气、善处时势，天大的事也能办成。凡是脱了榫的地方，等他一旦把缰绳攥牢，都不难重新拨正。
+
+于是女婿做的事他件件称赞，把他夸得天花乱坠，简直没完没了。他说，有这般贤明庄重的执政者守在那里，待他年老之日正好接他的位，他心里欢喜。
+
+他就此把自己装得低微，说话时嗓音发颤，仿佛当真是个病弱衰颓之人。
+
+可他怎样把门摔得砰砰作响，怎样拿手杖敲得石头火星四溅，波埃尔都看在眼里。
+
+裁判所再度开庭，依照国王的法律与公道，巴尔杜恩被课以全部家产价值的整整十分之一。
+
+===Original===
+
+Then only did he begin to foresee that it might fare with the magistrates now as it had done formerly.
+
+But all women like pomp and show, thought he, and Boel was in this respect no different to other people. And she was no daughter of his either, if she couldn’t keep the upper hand of her husband.
+
+So he bought her gold and jewels, and other costly things. One day he came with a bracelet, and another day with a chain; and now it was a belt, and now a gold embroidered shoe. And every time he told her that he brought her these gifts, because she was his dearest jewel. He knew of nothing in the world that was too precious for her.
+
+Then, in his most pleasant, most courtly style, he just hinted that she might see to it, and talk her husband over to other ways.
+
+===Chinese===
+
+直到这时，他才开始预见到：如今这些长官，怕要落得同从前那些人一样的下场。
+
+可是女人个个爱荣华排场，他想，波埃尔在这上头与旁人并无两样。她若制服不住自己的丈夫，也就算不得他的女儿。
+
+于是他给她买金饰、买珠宝，买各样贵重之物。今天携来一只镯子，明天送来一条项链；忽而是条腰带，忽而又是一只金绣鞋。每回他都对她说，送她这些礼物，是因为她才是他最珍贵的珠宝。普天之下，他知道再没有什么东西贵重得配不上她。
+
+随后，他便以最和悦、最谦恭有礼的姿态，只轻轻点了一句：她不妨留意着些，把她丈夫劝上别的路子。
+
+===Original===
+
+But it booted him even less than before.
+
+And so things went on till autumn. The king’s law was first, and his will was only second.
+
+Then he began to dread what would be the end of it all. His eyes sparkled so fiercely that none dare come near him. But at night he would pace up and down, and shriek and bellow at his daughter, and give her all sorts of vile names.
+
+Now one day he came in to Boel with a heavy gold crown full of the most precious stones. She should be the Queen of Finmark and Spitzbergen, said he, if her husband would do according to his will.
+
+===Chinese===
+
+然而这比先前更加无济于事。
+
+事情就这样挨到了秋天。国王的法律居先，他的意志只得靠后。
+
+他开始害怕这一切终将如何了局。他双眼凶光灼灼，没人敢走近他身边。到了夜里，他便踱来踱去，冲着女儿尖声喊叫、大声咆哮，把种种恶毒的名字加在她头上。
+
+一天，他捧着一顶沉甸甸、镶满至宝的金冠进来见波埃尔。他说，只要她丈夫肯依他的意思行事，她就做芬马克和斯匹次卑尔根的女王。
+
+===Original===
+
+Then she looked him stiffly in the face, and said she would never seduce her husband into breaking the king’s law.
+
+He grew as pale as the wall behind him, and cast the gold crown on the floor, so that there was a perfect shower of precious stones about them.
+
+She must know, said he, that her father and none other was king here. And now the young officer should find out how it fared with them who sat in his seat.
+
+Then Boel washed her hands of her father altogether, but she advised her husband to depart forthwith.
+
+And on the third day she had packed up all her bridal finery, and departed in the vessel with the young officer.
+
+===Chinese===
+
+她却直僵僵地瞪着他的脸，说她决不肯诱劝丈夫去违犯国王的法律。
+
+他的脸霎时白得如同身后的墙壁，把金冠掼在地上，掼得宝石如骤雨般在他们四周飞溅。
+
+他说，她须知：在这地方称王的，不是别人，正是她父亲。如今，那年轻军官也该尝一尝，坐他这把交椅的人是何等下场。
+
+波埃尔从此同父亲一刀两断，再不相干；只是她劝丈夫即刻动身离去。
+
+到第三天，她已收拾好全部嫁时华服，随同年轻军官登船而去。
+
+===Original===
+
+Then Bardun smote his head against the wall, and that night he laughed, so that it was heard far away, but he wept for his daughter.
+
+And now there arose such a storm that the sea was white for a whole week. And it was not long before the tidings came that the ship that Boel and her husband had sailed by had gone down, and the splinters lay and floated among the skerries.
+
+Then Bardun took the rudder he had got from the Wind-Gnome, and stuck it into the stern of the largest yacht he had. He was God himself now, said he, and could always get a fair wind to steer by, and could rule where he would in the wide world. And southwards he sailed with a rattling breeze, and the billows rolled after him like mounds and hillocks.
+
+Heavier and heavier grew the sea, till it rolled like white mountains as high as the rocky walls of Lofoten.
+
+===Chinese===
+
+巴尔杜恩一头朝墙上撞去。那天夜里，他放声大笑，笑声远传四方——可为着女儿，他哭了。
+
+随即起了这样一场风暴，海整整翻了一个星期的白浪。不久便传来消息：波埃尔和她丈夫乘坐的那条船沉没了，碎裂的船板漂在礁岛群之间。
+
+于是巴尔杜恩取出风精所赠的那柄舵，装上他最大的一艘快帆船的船尾。他说，如今他自己就是上帝了，随时都能得着顺风行船，在这茫茫世界上想统治哪里，便统治哪里。他乘着猎猎疾风一路向南，巨浪在他船后翻滚，宛如一座座土丘山岗。
+
+海越涌越沉，翻腾起来如白色的高山，同罗弗敦（Lofoten）的岩壁一般高。
+
+===Original===
+
+It couldn’t well be less when he was to rule the whole world, cried he. And so he set his rudder dead southwards.
+
+He never diminished his sail one bit, and worse and worse grew the storm, and higher and higher rose the sea.
+
+For now he was steering right into the sun.
+
+===Chinese===
+
+他嚷道，他既要统治整个世界，这浪头自然小不了。说罢便把舵死死对准正南。
+
+他一寸帆也不肯收；风暴愈来愈猛，海浪愈涌愈高。
+
+因为此刻，他正径直朝着太阳驶去。
+
+## The Huldrefish7 / 哈尔德鱼7（huldrefisk）
+
+===Original===
+It was such an odd trout that Nona hauled in at the end of his fishing-line. Large and fat, red spotted and shiny, it sprawled and squirmed, with its dirty yellow belly above the water, to wriggle off the hook. And when he got it into the boat, and took it off the hook, he saw that it had only two small slits where the eyes should have been.
+
+It must be a huldrefish, thought one of the boatmen, for rumour had it that that lake was one of those which had a double bottom.
+
+But Nona didn’t trouble his head very much about what sort of a fish it was, so long as it was a big one. He was ravenously hungry, and bawled to them to row as rapidly as possible ashore so as to get it cooked.
+
+He had been sitting the whole afternoon with empty lines out in the mountain lake there; but as for the trout, it was only an hour ago since it had been steering its way through the water with its rudder of a tail, and allowed itself to be fooled by a hook, and already it lay cooked red there on the dish.
+
+===Chinese===
+诺纳（Nona）从钓线末端拽上来的，是一条好生古怪的鳟鱼。它又大又肥，红斑点点，鳞光闪闪，肚皮泛着脏黄翻出水面，扑腾扭动，直想甩脱钓钩。待他把鱼拽进船里，从钩上摘下，这才看见那本该长眼睛的地方，只有两道细细的窄缝。
+
+船夫中有一人心想，这准是条哈尔德鱼，因为传闻说，那湖是有着双层湖底的湖泊之一。
+
+可诺纳并不怎么操心这鱼是什么来路，只要个头大就行。他饿得发慌，扯着嗓子喊他们拼命把船往岸边划，好赶紧把鱼煮了吃。
+
+他整个下午都守着空空的钓线，坐在那片山中湖上；至于那条鳟鱼，一个钟头之前还在水里摆着舵一般的尾鳍游动，被一枚鱼钩诓骗上手，这会儿却已红彤彤地煮熟，躺在盘子里了。
+
+===Original===
+But now Nona recollected about the strange eyes, and felt for them, and pricked away at its head with his fork. There was nothing but slits outside, and yet there was a sort of hard eyeball inside. The head was strangely shaped, and looked very peculiar in many respects.
+
+He was vexed that he had not examined it more closely before it was cooked; it was not so easy now to make out what it really was. It had tasted first-rate, however, and that was something.
+
+But at night there was, as it were, a gleam of bright water before his eyes, and he lay half asleep, thinking of the odd fish he had pulled up.
+
+He was in his boat again, he thought, and it seemed to him as if his hands felt the fish wriggling and sprawling for its life, and shooting its snout backwards and forwards to get off the hook.
+
+===Chinese===
+这时诺纳才想起那双古怪的眼睛，便用手指去摸索，又拿叉子在鱼头上戳戳点点。外头只有一道道细缝，里头却似乎藏着一颗硬硬的眼球。那鱼头形状古怪，处处透着蹊跷。
+
+他懊恼没趁鱼下锅之前细看个明白；如今可不容易弄清它到底是什么了。好在滋味极佳，这也算得一点安慰。
+
+可是到了夜里，他眼前仿佛有一片明亮的水光浮动，他半睡半醒地躺着，思量着自己钓上来的那条怪鱼。
+
+他觉得自己又坐回了船上，那鱼垂死挣扎、上下扑腾的动静似乎还在手上，鱼吻一探一缩，只想着甩脱钓钩。
+
+===Original===
+All at once it grew so heavy and strong that it drew the boat after it by the line.
+
+It went along at a frightful speed, while the lake gradually diminished, as it were, and dried up.
+
+There was an irresistible sucking of the water in the direction the fish went, which was towards a hole at the bottom of the lake like a funnel, and right into this hole went the boat.
+
+It glided for a long time in a sort of twilight along a subterranean river, which dashed and splashed about him. The air that met him was, at first, chilly and cellar-like; gradually, however, it grew milder and milder, and warmer and warmer.
+
+===Chinese===
+冷不防那鱼变得沉重无比、力大无穷，竟拽着钓绳把船也拖走了。
+
+船以骇人的速度飞驶，那湖却仿佛渐渐收缩，渐渐干涸。
+
+湖水朝着鱼游去的方向不可抗拒地倒灌过去——那头是湖底一个漏斗似的窟窿，船便径直灌进了窟窿里。
+
+船沿一条地下河滑行了许久，四下昏昏蒙蒙，河水在他身边奔涌飞溅。迎面而来的空气起初阴冷，如同地窖；渐渐地却越来越温和，越来越暖。
+
+===Original===
+The stream now flowed along calmly and quietly, and broadened out continually till it fell into a large lake.
+
+Beyond the borders of this lake, but only half visible in the gloom, stretched swamps and morasses, where he heard sounds as of huge beasts wading and trampling. Serpent like they rose and writhed with a crashing and splashing and snorting amidst the tepid mud and mire.
+
+By the phosphorescent gleams he saw various fishes close to his boat, but all of them lacked eyes.
+
+And he caught glimpses of the outlines of gigantic sea-serpents stretching far away into the darkness. He now understood that it was from down here that they pop up their heads off the coast in the dog days when the sea is warm.
+
+===Chinese===
+此刻水流已平缓沉静，一路不断展宽，最后注入一片大湖。
+
+湖岸之外，只在幽暗中隐隐绰绰露出一半的，是绵延的沼泽泥潭，他听得见巨兽跋涉踩踏的声响。它们蛇一般立起身子，在温热的泥淖里翻卷扭动，轰鸣四起，泥浆飞溅，鼻息喷吐。
+
+借着星星点点的磷光，他看见船边游着形形色色的鱼，可全都缺着眼睛。
+
+他还瞥见巨大海蛇的轮廓，远远地伸进黑暗深处。他这才明白：每逢三伏天海水转暖，它们在外海边探出头来，原来正是从这底下钻上去的。
+
+===Original===
+The lindworm, with its flat head and duck’s beak, darted after fish, and crept up to the surface of the earth through the slimy ways of mire and marsh.
+
+Through the warm and choking gloom there came, from time to time, a cooling chilling blast from the cold curves and winds of the slimy and slippery greenish lichworm,38 which bores its way through the earth and eats away the coffins that are rotting in the churchyards.
+
+Horrible shapeless monsters, with streaming manes, such as are said to sometimes appear in mountain tarns, writhed and wallowed and seized their prey in the fens and marshes.
+
+And he caught glimpses of all sorts of humanlike creatures, such as fishermen and sailors meet and marvel at on the sea, and landsmen see outside the elfin mounds.
+
+===Chinese===
+那林德虫（lindworm）生着扁平的脑袋、鸭子似的喙，箭一般追猎游鱼，又顺着泥沼间的黏滑孔道爬上地面。
+
+温热窒闷的幽暗里，不时掠过一阵清凉砭骨的冷风，来自那尸蠕虫（lichworm）38冰冷盘曲、黏滑溜光的泛绿躯体——它在地下钻行，啃噬着教堂墓园里朽烂的棺木。
+
+还有种种骇人的、不成形的怪物，披着纷披的鬃毛——据说山中小湖里有时会显出它们的踪影——正在沼地里翻滚扭动，攫取猎物。
+
+他还瞥见各式各样人形的生灵，正是渔民水手在海上遇见而啧啧称奇的那些，也是陆居之人在精灵丘（elfin mounds）外望见的那些。
+
+===Original===
+And, besides, that there was a soft whizzing and an endless hovering and swarming of beings, whose shapes were nevertheless invisible to the eye of man.
+
+Then the boat glided into miry pulpy water, where her course tended downwards, and where the earth-vault above darkened as it sank lower and lower.
+
+All at once a blinding strip of light shot down from a bright blue slit high, high, above him.
+
+A stuffy vapour stood round about him. The water was as yellow and turbid as that which comes out of steam boilers.
+
+===Chinese===
+此外，还有一种轻柔的飒飒声响，无数生灵悬浮不定、成群游动，它们的形骸却是人眼望不见的。
+
+随后船滑进了泥泞浆糊般的水里，航路一路朝下，头顶的地穹也越沉越低，越来越暗。
+
+蓦地，一道刺目的光带从头顶极高极高处一条亮蓝的缝隙里直射而下。
+
+四周弥漫着窒闷的水汽。水色黄浊，就像蒸汽锅炉里放出来的污水一般。
+
+===Original===
+And he called to mind the peculiar tepid undrinkable water which bubbles up by the side of artesian wells. It was quite hot. Up there they were boring down to a world of warm watercourses and liquid strata beneath the earth’s crust.
+
+Heat as from an oven rose up from the huge abysses and dizzying clefts, whilst mighty steaming waterfalls roared and shook the ground.
+
+All at once he felt as if his body were breaking loose, freeing itself, and rising in the air. He had a feeling of infinite lightness, of a wondrous capability for floating in higher atmospheres and recovering equilibrium.
+
+And, before he knew how it was, he found himself up on the earth again.
+
+===Chinese===
+他想起自流井旁汩汩冒出的那种温吞而不可饮的水。这地方热得很。地面上的人们钻井而下，要凿通的正是地壳底下温水奔流、岩层如液的世界。
+
+烘炉一般的热气从巨大的深渊和令人目眩的裂罅里升腾上来，强大的蒸汽瀑布轰然咆哮，震得大地发颤。
+
+猛然间，他只觉自己的身体正在挣脱、松开，冉冉升上半空。他感到一种无限的轻盈，一种漂浮于高空大气、重获平衡的奇妙能力。
+
+不等他明白过来是怎么回事，他已发觉自己又回到了地面上。
+
+## Finn-Blood / 芬恩之血
+
+===Original===
+In Svartfjord, north of Senje, dwelt a lad called Eilert. His neighbours were seafaring Finns, and among their children was a pale little girl, remarkable for her long black hair and her large eyes. They dwelt behind the crag on the other side of the promontory, and fished for a livelihood, as also did Eilert’s parents; wherefore there was no particular goodwill between the families, for the nearest fishing ground was but a small one, and each would have liked to have rowed there alone.
+
+Nevertheless, though his parents didn’t like it at all, and even forbade it, Eilert used to sneak regularly down to the Finns. There they had always strange tales to tell, and he heard wondrous things about the recesses of the mountains, where the original home of the Finns was, and where, in the olden time, dwelt the Finn Kings, who were masters among the magicians. There, too, he heard tell of all that was beneath the sea, where the Mermen and the Draugs hold sway. The latter are gloomy evil powers, and many a time his blood stood still in his veins as he sat and listened. They told him that the Draug usually showed himself on the strand in the moonlight on those spots which were covered with sea-wrack; that he had a bunch of seaweed instead of a head, but shaped so peculiarly that whoever came across him absolutely couldn’t help gazing into his pale and horrible face. They themselves had seen him many a time, and once they had driven him, thwart by thwart, out of the boat where he had sat one morning, and turned the oars upside down. When Eilert hastened homewards in the darkness round the headland, along the strand, over heaps of seaweed, he dare scarcely look around him, and many a time the sweat absolutely streamed from his forehead.
+
+In proportion as hostility increased among the old people, they had a good deal of fault to find with one another, and Eilert heard no end of evil things spoken about the Finns at home. Now it was this, and now it was that. They didn’t even row like honest folk, for, after the Finnish fashion, they took high and swift strokes, as if they were womenkind, and they all talked together, and made a noise while they rowed, instead of being “silent in the boat.” But what impressed Eilert most of all was the fact that, in the Finnwoman’s family, they practised sorcery and idolatry, or so folks said. He also heard tell of something beyond all question, and that was the shame of having Finn blood in one’s veins, which also was the reason why the Finns were not as good as other honest folk, so that the magistrates gave them their own distinct burial-ground in the churchyard, and their own separate “Finn-pens” in church. Eilert had seen this with his own eyes in the church at Berg.
+
+===Chinese===
+在塞尼亚（Senje）以北的斯瓦特峡湾（Svartfjord），住着一个名叫埃勒特（Eilert）的小伙子。他的邻居是以海为生的芬恩人，他们的孩子当中有一个面色苍白的小姑娘，一头长长的黑发、一双大大的眼睛，格外惹眼。他们住在海岬那面岩嶂的后头，靠打鱼过活，埃勒特的父母也一样；因此两家之间谈不上什么情分，因为最近的渔场不过是巴掌大的一块，谁都恨不得独自一个去下桨。
+
+然而，尽管父母一百个不乐意，甚至明令禁止，埃勒特还是照旧一趟趟偷偷溜到芬恩人那里去。他们那儿总有离奇的故事可讲，他听来了大山腹地种种奇妙的事情——那里是芬恩人古老的家园，古时候住着芬恩诸王（Finn Kings），是术士行中的魁首。在那里，他还听到海底的一切，那是人鱼（Merman）与德劳格（Draug）们称雄的领域。后者是阴郁的邪祟，他坐在一旁听着，好几次血都在血管里凝住。他们告诉他，德劳格常在月夜里现身于滩头铺满海藻的地方；他拿一丛海藻权当脑袋，形状却又偏偏生得那样古怪，撞上他的人便由不得自己，非要把目光钉在他那张苍白可怕的脸膛上不可。他们自己就见识过他许多回，有一回还顺着一条条座板把他撵出了船外——一天早晨他就坐在那船里——又把船桨一根根倒放过来。埃勒特摸黑绕过海岬、沿着滩头、跨过一堆堆海藻往家赶的时候，几乎不敢朝四下里张望，好几次汗珠子简直是顺着额头淌成了河。
+
+老一辈人之间的仇怨越结越深，彼此挑出的毛病也越来越多，埃勒特在家里听到数落芬恩人的坏话，就没完没了。一会儿是这个，一会儿又是那个。他们连划船都不像正经人家的做派：照芬兰人的路数，桨抬得又高又急，活脱脱像娘儿们；划起船来还个个抢着讲话，闹闹哄哄，全不懂得“船中宜静”。可给埃勒特印象最深的，还是据说那芬恩女人家里行巫术、拜邪神——至少人家都这么讲。他还听说了一件板上钉钉的事：血管里流着芬恩之血，便是耻辱。这也正是芬恩人不如别家正经人的缘故，所以官府在教堂墓地里给他们单独划了一块坟地，教堂里还给他们专设“芬恩栏（Finn-pens）”。这埃勒特在贝尔格（Berg）教堂里是亲眼见过的。
+
+===Original===
+All this made him very angry, for he could not help liking the Finn folks down yonder, and especially little Zilla. They two were always together: she knew such a lot about the Merman. Henceforth his conscience always plagued him when he played with her; and whenever she stared at him with her large black eyes while she told him tales, he used to begin to feel a little bit afraid, for at such times he reflected that she and her people belonged to the Damned, and that was why they knew so much about such things. But, on the other hand, the thought of it made him so bitterly angry, especially on her account. She, too, was frequently taken aback by his odd behaviour towards her, which she couldn’t understand at all; and then, as was her wont, she would begin laughing at and teasing him by making him run after her, while she went and hid herself.
+
+One day he found her sitting on a boulder by the seashore. She had in her lap an eider duck which had been shot, and could only have died quite recently, for it was still warm, and she wept bitterly over it. It was, she sobbed, the same bird which made its nest every year beneath the shelter of their outhouse﻿—she knew it quite well, and she showed him a red-coloured feather in its white breast. It had been struck dead by a single shot, and only a single red drop had come out of it; it had tried to reach its nest, but had died on its way on the strand. She wept as if her heart would break, and dried her face with her hair in impetuous Finnish fashion. Eilert laughed at her as boys will, but he overdid it, and was very pale the whole time. He dared not tell her that that very day he had taken a random shot with his father’s gun from behind the headland at a bird a long way off which was swimming ashore.
+
+One autumn Eilert’s father was downright desperate. Day after day on the fishing grounds his lines caught next to nothing, while he was forced to look on and see the Finn pull up one rich catch after another. He was sure, too, that he had noticed malicious gestures over in the Finn’s boat. After that his whole house nourished a double bitterness against them; and when they talked it over in the evening, it was agreed, as a thing beyond all question, that Finnish sorcery had something to do with it. Against this there was only one remedy, and that was to rub corpse-mould on the lines; but one must beware of doing so, lest one should thereby offend the dead, and expose oneself to their vengeance, while the sea-folk would gain power over one at the same time.
+
+===Chinese===
+这一切都叫他冒火，因为他由不得自己喜欢山下那边的芬恩人家，尤其是小齐拉（Zilla）。他们俩总是厮守在一处：她知道那么多人鱼的事。从此，每当同她玩耍，良心便总要折磨他；每当她讲着故事、用那双黑色的大眼睛直直凝视他，他总会开始有点儿发怵，因为这种时候他便想起，她和她的族人属于受诅咒的沉沦之类，正因如此，他们才懂得那么多那样的事情。可反过来，一想到这个，他又恨得心头滴血，尤其是替她。她也常常被他这般古怪的做派弄得错愕，全然摸不着头脑；于是便照她的老脾气，笑着逗弄他，引他来追，自己却跑去藏起来。
+
+有一天，他见她坐在海边一块大圆石上。她怀里抱着一只被打死的绒鸭，死了准没多久——身子还温热呢——她正为它哭得伤心。她抽抽噎噎地说，这就是年年在他们棚屋檐下做窝的那只鸭——她认得真真的——还指给他看那白色胸脯上的一根红羽毛。它被一枪毙命，身上只渗出孤零零一滴红血珠；它拼命想撑回窝里去，却半路死在了滩头上。她哭得肝肠寸断，拿芬兰人那种不管不顾的热烈劲儿，用自己的头发擦着脸。埃勒特像半大小子惯常的那样笑话她，只是笑得过了头，而且从头到尾脸色煞白。他不敢告诉她，就在那天，他曾躲在岬子后头，拿父亲的枪，朝远处一只正往岸边游的水鸟胡乱放过一枪。
+
+有一年秋天，埃勒特的父亲简直绝望了。在渔场上，他的钓线日复一日几乎钓不着什么，却又不得不眼睁睁看着那个芬恩人一船接一船满载而起。他还一口咬定，自己瞅见了芬恩人船上那头有人比划恶毒的手势。打那以后，他全家对他们怀了双倍的怨毒；晚上一家人翻来覆去地合计，认定了一件无可置疑的事：这是芬兰巫术在作祟。对付它只有一样灵药，就是往钓线上抹尸土（corpse-mould）；只是干这个须得小心，免得因此冒犯了死者，招来他们的报复，同时又让海里的族类攥住辖制你的权柄。
+
+===Original===
+Eilert bothered his head a good deal over all this; it almost seemed to him as if he had had a share in the deed, because he was on such a good footing with the Finn folks.
+
+On the following Sunday both he and the Finn folks were at Berg church, and he secretly abstracted a handful of mould from one of the Finn graves, and put it in his pocket. The same evening, when they came home, he strewed the mould over his father’s lines unobserved. And, oddly enough, the very next time his father cast his lines, as many fish were caught as in the good old times. But after this Eilert’s anxiety became indescribable. He was especially cautions while they were working of an evening round the fireside, and it was dark in the distant corners of the room. He sat there with a piece of steel in his pocket. To beg “forgiveness” of the dead is the only helpful means against the consequences of such deeds as his, otherwise one will be dragged off at night, by an invisible hand, to the churchyard, though one were lashed fast to the bed by a ship’s hawser.
+
+When Eilert, on the following “Preaching Sunday,” went to church, he took very good care to go to the grave, and beg forgiveness of the dead.
+
+As Eilert grew older, he got to understand that the Finn folks must, after all, be pretty much the same sort of people as his own folks at home; but, on the other hand, another thought was now uppermost in his mind, the thought, namely, that the Finns must be of an inferior stock, with a taint of disgrace about them. Nevertheless, he could not very well do without Zilla’s society, and they were very much together as before, especially at the time of their confirmation.
+
+===Chinese===
+这一切叫埃勒特费了好一番心思；他几乎觉得自己同那桩勾当也沾了份子，因为他同芬恩人交情这般好。
+
+接下来的礼拜天，他和芬恩人家都在贝尔格教堂做礼拜，他偷偷从一座芬恩坟上抓了一把坟土，揣进兜里。当天傍晚回家后，他趁人不备，把那把土撒在了父亲的钓线上。说来也怪，父亲下一次下线，钓上来的鱼竟同从前的好年景一样多。可打这以后，埃勒特的心慌得没法形容。晚上一家人围着炉火做活、屋子远处的角落一片昏暗时，他尤其提心吊胆。他兜里揣着一小块钢。向死者乞求“饶恕”，是对他这等行径的后患唯一灵验的法子；不然，夜里就会有一只看不见的手把你拖到教堂墓地去，哪怕你用船上的粗缆把自己死死捆在床上，也逃不脱。
+
+到了下一个“讲道主日（Preaching Sunday）”，埃勒特上教堂去的时候，特意寻到那座坟前，向死者乞求了饶恕。
+
+埃勒特渐渐长大，才明白芬恩人到底同自己家里人差不多是一路人；可另一方面，另一个念头这时却占了上风，那就是：芬恩人终究是个低贱的族类，身上带着洗不净的污名。话虽如此，他又实在缺不得齐拉的相伴，两人照旧过从甚密，尤其是行坚信礼的那段日子。
+===Original===
+But when Eilert became a man, and mixed more with the people of the parish, he began to fancy that this old companionship lowered him somewhat in the eyes of his neighbours. There was nobody who did not believe as a matter of course that there was something shameful about Finn blood, and he, therefore, always tried to avoid her in company.
+
+The girl understood it all well enough, for latterly she took care to keep out of his way. Nevertheless, one day she came, as had been her wont from childhood, down to their house, and begged for leave to go in their boat when they rowed to church next day. There were lots of strangers present from the village, and so Eilert, lest folks should think that he and she were engaged, answered mockingly, so that everyone could hear him, “that church-cleansing was perhaps a very good thing for Finnish sorcery,” but she must find someone else to ferry her across.
+
+After that she never spoke to him at all, but Eilert was anything but happy in consequence.
+
+===Chinese===
+可等埃勒特长大成人，在教区的人群里走动得多了，他便觉得这段旧交情让自己在邻里眼里矮了一头。人人都理所当然地相信芬恩之血带着羞耻，因此一到人前，他总是设法躲她远远的。
+
+姑娘心里全明白，因为近来她也留心躲着他了。尽管如此，有一天她还是照着从小以来的老习惯，下到他们家里来，求他们明天划船去教堂时捎她一个。屋里正有许多村里来的生人，埃勒特生怕人家以为他俩订了亲，便讥诮地作答，声音高得人人都听得见：“说教堂净化礼（church-cleansing）对付芬兰巫术，想必是桩大好事”——可她要渡海，总得另找旁人。
+
+打那以后，她再没同他讲过一句话；可埃勒特心里也一点儿都不痛快。
+
+===Original===
+Now it happened one winter that Eilert was out all alone fishing for Greenland shark. A shark suddenly bit. The boat was small, and the fish was very big; but Eilert would not give in, and the end of the business was that his boat capsized.
+
+All night long he lay on the top of it in the mist and a cruel sea. As now he sat there almost fainting for drowsiness, and dimly conscious that the end was not far off, and the sooner it came the better, he suddenly saw a man in seaman’s clothes sitting astride the other end of the boat’s bottom, and glaring savagely at him with a pair of dull reddish eyes. He was so heavy that the boat’s bottom began to slowly sink down at end where he sat. Then he suddenly vanished, but it seemed to Eilert as if the sea-fog lifted a bit; the sea had all at once grown quite calm (at least, there was now only a gentle swell); and right in front of him lay a little low grey island, towards which the boat was slowly drifting.
+
+The skerry was wet, as if the sea had only recently been flowing over it, and on it he saw a pale girl with such lovely eyes. She wore a green kirtle, and round her body a broad silver girdle with figures upon it, such as the Finns use. Her bodice was of tar-brown skin, and beneath her stay-laces, which seemed to be of green sea-grass, was a foam-white chemise, like the feathery breast of a seabird.
+
+===Chinese===
+有一年冬天，埃勒特独自出海钓格陵兰鲨。一条鲨鱼猛地咬了钩。船小，鱼大；可埃勒特不肯撒手，到头来，船翻了。
+
+整整一夜，他趴在翻扣的船底上，四周是海雾和狠毒的海。他坐在那儿，困得几乎昏死过去，隐隐觉得末日已经不远，而且来得越快越好；就在这时，他忽然看见一个水手装束的男人，跨坐在船底的另一头，用一双暗淡泛红的眼睛凶狠地瞪着他。那人沉重无比，船底让他坐的那一头渐渐往下沉去。随后他倏地不见了；埃勒特只觉海雾仿佛掀起了一角，海面陡然平静下来（至少，如今只剩一股缓缓的涌浪），正前方卧着一座低矮的灰色小礁岛，船正朝它慢慢漂去。
+
+礁岛上湿漉漉的，仿佛海水方才还漫过它；岛子上立着一个面色苍白的姑娘，一双眼睛好看极了。她穿一条绿色长裙，腰间束一条錾着花纹的宽银腰带，正是芬恩人用的那种式样。她的紧身衣是焦油褐色的皮子，束胸的系带像是绿海草打的，带子底下露出一袭浪花般雪白的衬衣，白得像海鸟绒羽的胸脯。
+
+===Original===
+When the boat came drifting on to the island, she came down to him and said, as if she knew him quite well, “So you’re come at last, Eilert; I’ve been waiting for you so long!”
+
+It seemed to Eilert as if an icy cold shudder ran through his body when he took the hand which helped him ashore; but it was only for the moment, and he forgot it instantly.
+
+In the midst of the island there was an opening with a brazen flight of steps leading down to a splendid cabin. Whilst he stood there thinking things over a bit, he saw two heavy dogfish swimming close by﻿—they were, at least, twelve to fourteen ells long.
+
+As they descended, the dogfish sank down too, each on one side of the brazen steps. Oddly enough, it looked as if the island was transparent. When the girl perceived that he was frightened, she told him that they were only two of her father’s bodyguard, and shortly afterwards they disappeared. She then said that she wanted to take him to her father, who was waiting for them. She added that, if he didn’t find the old gentleman precisely as handsome as he might expect, he had, nevertheless, no need to be frightened, nor was he to be astonished too much at what he saw.
+
+===Chinese===
+船漂到岛上时，她迎下来说道，俨然同他熟稔得很：“你可算来了，埃勒特；我等了你这么久！”
+
+埃勒特握住那只扶他上岸的手，只觉一股冰冷的战栗贯穿全身；不过那只是一瞬，他转眼就忘了。
+
+岛子中央有一个洞口，一道黄铜阶梯直通下去，通往一间华丽的舱房。他站在那儿略一思量的当口，看见两条沉甸甸的角鲨在近旁游弋——少说也有十二到十四厄尔（ell）长。
+
+他们往下走时，那两条角鲨也跟着下沉，一边一条护在铜阶两侧。说来也怪，那岛子看上去竟是透明的。姑娘见他被吓着了，便告诉他，这两条不过是他父亲卫队里的两名护卫，话音落后不久，它们便不见了。她接着说，要带他去见父亲，父亲正等着他们。她又补了一句：要是他没觉得老先生全然如自己指望的那般体面，也大可不必害怕，对他看见的东西，也不必太过惊奇。
+===Original===
+He now perceived that he was under water, but, for all that, there was no sign of moisture. He was on a white sandy bottom, covered with chalk-white, red, blue, and silvery-bright shells. He saw meadows of sea-grass, mountains thick with woods of bushy seaweed and sea-wrack, and the fishes darted about on every side just as the birds swarm about the rocks that sea-fowl haunt.
+
+As they two were thus walking along together she explained many things to him. High up he saw something which looked like a black cloud with a white lining, and beneath it moved backwards and forwards a shape resembling one of the dogfish.
+
+“What you see there is a vessel,” said she; “there’s nasty weather up there now, and beneath the boat goes he who was sitting along with you on the bottom of the boat just now. If it is wrecked, it will belong to us, and then you will not be able to speak to father today.” As she said this there was a wild rapacious gleam in her eyes, but it was gone again immediately.
+
+And, in point of fact, it was no easy matter to make out the meaning of her eyes. As a rule, they were unfathomably dark with the lustre of a night-billow through which the sea-fire sparkles; but, occasionally, when she laughed, they took a bright sea-green glitter, as when the sun shines deep down into the sea.
+
+===Chinese===
+他这才发觉自己已置身水底，然而浑身上下不见一丝水汽。他站在白色的沙底上，沙底铺满垩白、绯红、湛蓝和银亮的贝壳。他望见一片片海草的草甸，一座座大山，山上密密覆着蓬松海藻和漂积海草织成的丛林；鱼群四面八方地穿梭来往，恰似海鸟盘踞的礁岩四周翻飞的鸟阵。
+
+两人就这样一路同行，她为他讲解种种事物。高处他看见一样东西，像一朵镶着白里的黑云，云底下有个影子来回游动，形状正像那两条角鲨中的一条。
+
+“你在那儿看见的是一条船，”她说，“上头正闹着恶天气，船底下跟着走的，就是方才同你一起坐在船底上的那个。船要是沉了，就归我们了，那你今天也就见不成父亲了。”她说这话时，眼睛里掠过一丝狂野贪婪的光，但随即又敛去了。
+
+说实在的，她那双眼睛的意思实在难猜。平日里，它们深黑得望不见底，泛着夜浪的幽光，浪中闪烁着海火；可偶尔她一笑，它们便亮出海水的碧莹莹的闪光，就像太阳直照进深海深处。
+
+===Original===
+Now and again they passed by a boat or a vessel half buried in the sand, out and in of the cabin doors and windows of which fishes swam to and fro. Close by the wrecks wandered human shapes which seemed to consist of nothing but blue smoke. His conductress explained to him that these were the spirits of drowned men who had not had Christian burial﻿—one must beware of them, for dead ones of this sort are malignant. They always know when one of their own race is about to be wrecked, and at such times they howl the death-warning of the Draug through the wintry nights.
+
+Then they went further on their way right across a deep dark valley. In the rocky walls above him he saw a row of four-cornered white doors, from which a sort of glimmer, as from the northern lights, shot downwards through the darkness. This valley stretched in a northeastwardly direction right under Finmark, she said, and inside the white doors dwelt the old Finn Kings who had perished on the sea. Then she went and opened the nearest of these doors﻿—here, down in the salt ocean, was the last of the kings, who had capsized in the very breeze that he himself had conjured forth, but could not afterwards quell. There, on a block of stone, sat a wrinkled yellow Finn with running eyes and a polished dark-red crown. His large head rocked backwards and forwards on his withered neck, as if it were in the swirl of an ocean current. Beside him, on the same block, sat a still more shrivelled and yellow little woman, who also had a crown on, and her garments were covered with all sorts of coloured stones; she was stirring up a brew with a stick. If she only had fire beneath it, the girl told Eilert, she and her husband would very soon have dominion again over the salt sea, for the thing she was stirring about was magic stuff.
+
+In the middle of a plain, which opened right before them at a turn of the road, stood a few houses together like a little town, and, a little further on, Eilert saw a church turned upside down, looking, with its long pointed tower, as if it were mirrored in the water. The girl explained to him that her father dwelt in these houses, and the church was one of the seven that stood in his realm, which extended all over Helgoland and Finmark. No service was held in them yet, but it would be held when the drowned bishop, who sat outside in a brown study, could only hit upon the name of the Lord that was to be served, and then all the Draugs would go to church. The bishop, she said, had been sitting and pondering the matter over these eight hundred years, so he would no doubt very soon get to the bottom of it. A hundred years ago the bishop had advised them to send up one of the Draugs to Rödö church to find out all about it; but every time the word he wanted was mentioned he couldn’t catch the sound of it. In the mountain “Kunnan” King Olaf had hung a church-bell of pure gold, and it is guarded by the first priest who ever came to Nordland, who stands there in a white chasuble.
+
+===Chinese===
+他们不时经过一条半埋在沙里的小船或大船，鱼儿在船舱的门窗里游进游出。沉船近旁徘徊着一些人影，看上去仿佛只是一缕缕青烟。引路的姑娘向他解释说，这些都是溺死者的魂灵，死时未曾得到基督徒的安葬——须得提防他们，因为这路死者心怀歹意。每逢自己的族人将要遭难，他们总事先知晓，每到那时节，他们便在冬夜里嚎出德劳格的死亡预警。
+
+随后他们继续赶路，径直穿过一道幽深的黑谷。头顶的岩壁上，他看见一排四四方方的白门，门里泻出一种光，像北极光一般，穿过黑暗直射下来。她说，这道谷朝东北一路延伸，正通到芬马克底下；白门里住着古时葬身大海的芬恩诸王。说着她走过去，推开了最近的一扇门——在这盐海深处的，是诸王中的末代王：他那条船翻掉时所借的那阵风，正是他自己召起来、事后却再也压服不住的。一块石头上坐着一个满脸皱纹、蜡黄的芬恩老头，眼睛淌着水，头顶一顶擦得锃亮的暗红王冠。那颗大脑袋在干瘪的脖颈上摇来晃去，仿佛还困在一股洋流的漩涡里。他身旁，同一块石头上，坐着一个更干瘪、更蜡黄的小老太婆，头上也顶着冠，衣裳上缀满五色宝石；她正用一根棍子搅着一锅熬着的东西。姑娘告诉埃勒特，只要那锅底下生得起火，她和丈夫很快就能重新君临这盐海，因为她搅动的，正是巫术的料。
+
+道路一转，眼前豁然展开一片平地，中央几座房屋聚作一处，像座小镇；再往前去，埃勒特望见一座倒立着的教堂，长长的尖塔朝下，宛如倒映在水中。姑娘向他解释说，她父亲就住在这几座房子里；那教堂是他王国中七座教堂之一，他的王国绵延在整个海尔格兰（Helgoland）与芬马克。教堂里还没有做过礼拜，但总有一天会做的——只消那位坐在外头出神的溺亡主教，能想起那位当受侍奉的主的圣名，那时节，众德劳格就都要上教堂了。她说，主教坐着参详这件事，至今已有八百年，想来不久必能参透。一百年前，主教曾建议他们派一个德劳格上到勒德厄（Rödö）教堂去，把这件事打听个明白；可每逢人家一提到他想要的那个词，他偏偏又捕捉不到那个声音。在“昆南”（Kunnan）山腹里，奥拉夫王（King Olaf）悬挂了一口纯金的教堂大钟，看守它的是头一个来到诺尔兰（Nordland）的司铎，他立在那里，身披白色祭披。
+
+===Original===
+On the day the priest rings the bell, Kunnan will become a big stone church, to which all Nordland, both above and below the sea, will resort. But time flies, and therefore all who come down here below are asked by the bishop if they can tell him that name.
+
+At this Eilert felt very queer indeed, and he felt queerer still when he began reflecting and found, to his horror, that he also had forgotten that name.
+
+While he stood there in thought, the girl looked at him so anxiously. It was almost as if she wanted to help him to find it and couldn’t, and with that she all at once grew deadly pale.
+
+The Draug’s house, to which they now came, was built of boat’s keels and large pieces of wreckage, in the interstices of which grew all sorts of sea-grass and slimy green stuff. Three monstrously heavy green posts, covered with shellfish, formed the entrance, and the door consisted of planks which had sunk to the bottom and were full of clincher-nails. In the middle of it, like a knocker, was a heavy rusty iron mooring-ring, with the worn-away stump of a ship’s hawser hanging to it. When they came up to it, a large black arm stretched out and opened the door.
+
+===Chinese===
+到了司铎敲响那口钟的日子，昆南山就会化作一座石头大教堂，海上海下，整个诺尔兰都要拥到那里去。只是光阴似箭，所以凡是下到这底下的人，主教都要问上一句：能不能把那个名字告诉他。
+
+听到这儿，埃勒特心里着实发毛；待他细一寻思，惊恐地发现自己竟也想不起那个名字，就更发毛了。
+
+他站在那儿出神，姑娘焦灼地望着他。那神情几乎像是她想帮他找到、却又无从帮起；这么一想，她忽然变得死一样苍白。
+
+他们这时来到的这座德劳格的宅子，是用船的龙骨和大块沉船的残料搭成的，缝隙里长满了各种海草和黏滑的绿藻。三根粗重骇人的绿柱，挂满贝类，撑成门道；门板是沉过底的厚木板，钉满密密的铆钉。门正中像一个门环似的，是一只锈得死沉的铁系缆环，上头还挂着一截磨秃了的船缆桩头。他们走到近前，一条黑色的大手臂伸出来，推开了门。
+===Original===
+They were now in a vaulted chamber, with fine shell-sand on the floor. In the corners lay all sorts of ropes, yarn, and boating-gear, and among them casks and barrels and various ship’s inventories. On a heap of yarn, covered by an old red-patched sail, Eilert saw the Draug, a broad-shouldered, strongly built fellow, with a glazed hat shoved back on to the top of his head, with dark-red tangled hair and beard, small tearful dogfish eyes, and a broad mouth, round which there lay for the moment a good-natured seaman’s grin. The shape of his head reminded one somewhat of the big sort of seal which is called *Klakkekal*﻿—his skin about the neck looked dark and shaggy, and the tops of his fingers grew together. He sat there with turned-down sea-boots on, and his thick grey woollen stockings reached right up to his thigh. He wore besides, plain freize clothes with bright glass buttons on his waistcoat. His spacious skin jacket was open, and round his neck he had a cheap red woollen scarf.
+
+When Eilert came up, he made as if he would rise, and said good naturedly, “Good day, Eilert﻿—you’ve certainly had a hard time of it today! Now you can sit down, if you like, and take a little grub. You want it, I’m sure;” and with that he squirted out a jet of tobacco juice like the spouting of a whale. With one foot, which for that special purpose all at once grew extraordinarily long, he fished out of a corner, in true Nordland style, the skull of a whale to serve as a chair for Eilert, and shoved forward with his hand a long ship’s drawer full of first-rate fare. There was boiled groats with syrup, cured fish, oatcakes with butter, a large stack of flatcakes, and a multitude of the best hotel dishes besides.
+
+The Merman bade him fall to and eat his fill, and ordered his daughter to bring out the last keg of Thronhjem aqua vitae. “Of that sort the last is always the best,” said he. When she came with it, Eilert thought he knew it again: it was his father’s, and he himself, only a couple of days before, had bought the brandy from the wholesale dealer at Kvæford; but he didn’t say anything about that now. The quid of tobacco, too, which the Draug turned somewhat impatiently in his mouth before he drank, also seemed to him wonderfully like the lead on his own line. At first it seemed to him as if he didn’t quite know how to manage with the keg﻿—his mouth was so sore; but afterwards things went along smoothly enough.
+
+===Chinese===
+他们进了一间拱顶的厅堂，地上铺着细软的贝壳沙。角落里堆着各式缆绳、纱线和船上的家什，当中还夹着桶桶罐罐和各样船用物件。一堆纱线上头盖着一张打红补丁的旧帆，埃勒特看见德劳格就坐在那上头——一条肩膀宽阔、筋骨结实的汉子，一顶油亮的高帽推在头顶后头，暗红的须发纠结成一团，一双小小的角鲨眼睛泪汪汪的，一张阔嘴巴上，这会儿正挂着一副水手和善的憨笑。他那个脑袋的形状，有点像人称克拉克卡卡尔（*Klakkekal*）的大海豹——脖颈四周的皮又黑又蓬乱，指尖彼此连生在一处。他脚上蹬着翻口的长筒水靴，厚厚的灰毛线袜直套到大腿根。此外还穿一身素色粗呢衣，背心上缀着亮玻璃扣子。宽大的皮夹克敞着怀，脖子上围一条便宜的红毛线围巾。
+
+埃勒特走上前，他作势要站起来，和和气气地说：“你好啊，埃勒特——你今天可是真够受的！坐吧，要是乐意，就先垫补一点。你肯定缺这个；”说着，他喷出一股烟草汁，活像鲸鱼喷水。他伸出一只脚——那只脚为着这个用场，霎时间长得格外地长——从角落里勾出一具鲸鱼颅骨，地地道道的诺尔兰做派，给埃勒特当椅子；又拿手推过来一只长长的船上抽屉，满盛着一等一的上好吃食。有浇糖浆的煮麦片粥、腌鱼、抹黄油的燕麦饼、一大摞薄煎饼，此外还有数不清的顶级酒店名菜。
+
+人鱼招呼他放开吃、吃个饱，又吩咐女儿去把最后一小桶特隆赫姆（Thronhjem）烧酒取来。“这种东西，总是最后一桶最好。”他说。她把酒取来时，埃勒特觉得眼熟：那是他父亲的桶，就在两三天前，还是他亲自从克瓦福德（Kvæford）的批发商手里买的这烈酒；不过这会儿他什么也没说。德劳格喝酒前，把嘴里那团嚼烟有些不耐烦地翻了个个儿，那烟团他也觉得眼熟得很，活脱脱像自己钓线上的铅坠。起初，他摆弄那只小桶似乎有些不得法——嘴里疼得慌；可后来就顺顺当当了。
+
+===Original===
+So they sat for some time pretty silently, and drank glass after glass, till Eilert began to think that they had had quite enough. So, when it came to his turn again, he said no, he would rather not; whereupon the Merman put the keg to his own mouth and drained it to the very dregs. Then he stretched his long arm up to the shelf, and took down another. He was now in a better humour, and began to talk of all sorts of things. But every time he laughed, Eilert felt queer, for the Draug’s mouth gaped ominously wide, and showed a greenish pointed row of teeth, with a long interval between each tooth, so that they resembled a row of boat stakes.
+
+The Merman drained keg after keg, and with every keg he grew more communicative. With an air as if he were thinking in his own mind of something very funny, he looked at Eilert for a while and blinked his eyes. Eilert didn’t like his expression at all, for it seemed to him to say: “Now, my lad, whom I have fished up so nicely, look out for a change!” But instead of that he said, “You had a rough time of it last night, Eilert, my boy, but it wouldn’t have gone so hard with you if you hadn’t streaked the lines with corpse-mould, and refused to take my daughter to church”﻿—here he suddenly broke off, as if he had said too much, and to prevent himself from completing the sentence, he put the brandy-keg to his mouth once more. But the same instant Eilert caught his glance, and it was so full of deadly hatred that it sent a shiver right down his back.
+
+When, after a long, long draught, he again took the keg from his mouth, the Merman was again in a good humour, and told tale after tale. He stretched himself more and more heavily out on the sail, and laughed and grinned complacently at his own narrations, the humour of which was always a wreck or a drowning. From time to time Eilert felt the breath of his laughter, and it was like a cold blast. If folks would only give up their boats, he said, he had no very great desire for the crews. It was driftwood and ship-timber that he was after, and he really couldn’t get on without them. When his stock ran out, boat or ship he *must* have, and surely nobody could blame him for it either.
+
+With that he put the keg down empty, and became somewhat more gloomy again. He began to talk about what bad times they were for him and her. It was not as it used to be, he said. He stared blankly before him for a time, as if buried in deep thought. Then he stretched himself out backwards at full length, with feet extending right across the floor, and gasped so dreadfully that his upper and lower jaws resembled two boats’ keels facing each other. Then he dozed right off with his neck turned towards the sail.
+
+===Chinese===
+两人就这样默默地坐了一阵，一杯接一杯地喝，喝到埃勒特开始觉得实在够了。轮到他再喝时，他说不喝了，不想再喝了；人鱼便把小桶举到自己嘴边，一饮到底，涓滴不剩。随后他伸长手臂，从架子上又取下一桶。他这会儿兴头好了些，开始天南海北地谈起来。可他每笑一声，埃勒特心里就发一回毛：德劳格那张嘴咧开得不祥地宽阔，露出一排尖尖的绿牙，牙与牙之间豁着长长的空当，活像一排水下的船桩。
+
+人鱼一桶接一桶地灌，每灌一桶，话匣子便开大一分。他带着一副心里正转着什么妙事的架势，朝埃勒特眨着眼端详了一阵。埃勒特一点儿也不喜欢他这副神情，因为那仿佛在说：“小子，我把你美美地钓上来了，可放精明着些，就要变天啦！”可他嘴里说的却是：“昨儿夜里你吃了苦头了，我的埃勒特小子；不过，你要不是往钓线上抹了尸土，又死活不肯带我女儿上教堂，本来也犯不着遭这份罪”——说到这儿他猛地打住，像是说漏了嘴，为了不让这句话说完，他把酒桶重新举到了嘴边。可就在同一瞬间，埃勒特撞上了他的目光，那目光里盛满刻骨的死恨，激得他脊背上窜过一阵寒颤。
+
+长长一口酒咽下去，他把酒桶从嘴边拿开时，人鱼又高兴起来，一个故事接一个故事地讲。他越来越沉地摊开身子，躺平在那面帆上，对自己的讲述自得其乐地咧着嘴笑，那些故事的妙处，从来离不开沉船与溺亡。埃勒特不时感到他笑声的气息，像一阵冷风刮过。他说，只要人们肯把船交出来，船上的人手他倒不怎么惦记；他图的是浮木和船材，没了这些他实在过不下去。存货一空，船他就*非*到手不可，这总归怪不得他吧。
+
+说着，他把空桶放下，神色又阴沉了几分。他开始念叨，如今这世道对他和她有多艰难。不比从前了，他说。他直勾勾朝前面瞪了一阵，仿佛沉入了深想。随后他把身子整个向后放平，双脚一直伸到厅堂那头，喘得可怕，上下两张颌骨活像两条相向而对的船底龙骨。接着，他脖子朝着那面帆，沉沉睡去了。
+
+===Original===
+Then the girl again stood by Eilert’s side, and bade him follow her.
+
+They now went the same way back, and again ascended up to the skerry. Then she confided to him that the reason why her father had been so bitter against him was because he had mocked her with the taunt about church-cleansing when she had wanted to go to church﻿—the name the folks down below wanted to know might, the Merman thought, be treasured up in Eilert’s memory; but during their conversation on their way down to her father, she had perceived that he also had forgotten it. And now he must look to his life.
+
+It would be a good deal later on in the day before the old fellow would begin inquiring about him. Till then he, Eilert, must sleep so as to have sufficient strength for his flight﻿—she would watch over him.
+
+The girl flung her long dark hair about him like a curtain, and it seemed to him that he knew those eyes so well. He felt as if his cheek were resting against the breast of a white seabird, it was so warm and sleep-giving﻿—a single reddish feather in the middle of it recalled a dark memory. Gradually he sank off into a doze, and heard her singing a lullaby, which reminded him of the swell of the billows when it ripples up and down along the beach on a fine sunny day. It was all about how they had once been playmates together, and how later on he would have nothing to say to her. Of all she sang, however, he could only recollect the last words, which were these﻿—
+
+===Chinese===
+这时姑娘又站到埃勒特身边，叫他跟上自己。
+
+他们顺原路返回，又上到那座礁岛。这时她才向他吐露：父亲之所以那样记恨他，是因为她想上教堂的时候，他竟拿教堂净化的挖苦话羞辱了她——底下那些人打听的那个名字，人鱼原想，说不定就珍藏在埃勒特的记忆里；可在下去见父亲的一路上，从言谈话语中她已察觉，他也把它忘了。如今他可得把性命当心了。
+
+还得过好半天，那老家伙才会问起他来。在那之前，他埃勒特得睡一觉，攒足逃命的力气——她会守着他。
+
+姑娘把长长的黑发像帘幕一样拢罩住他，他觉得那双眼睛自己熟识极了。他只觉自己的脸颊贴着一只白色海鸟的胸脯，那样温暖，那样催人入睡——正中一根微红的羽毛，勾起一段阴暗的往事。他渐渐沉入迷蒙，听见她唱起一支摇篮曲，那曲子让他想起晴好的艳阳天，涌浪沿着滩头起起落落的碎语。唱的全是他们从前怎样做过游伴，后来他又怎样不再理她。只是她唱的一切，他只记得最后几句，那几句是——
+===Original===
+> “Oh, thousands of times have we played on the shore,
+ 
+
+ And caught little fishes﻿—dost mind it no more?
+ 
+
+ We raced with the surf as it rolled at our feet,
+ 
+
+ And the lurking old Merman we always did cheat.
+> “Yes, much shalt thou think of at my lullaby,
+ 
+
+ Whilst the billows do rock and the breezes do sigh.
+ 
+
+ Who sits now and weeps o’er thy cheeks? It is she
+ 
+
+ Who gave thee her soul, and whose soul lived in thee.
+> “But once as an eider-duck homeward I came
+ 
+
+ Thou didst lie ’neath a rock, with thy rifle didst aim;
+ 
+
+ In my breast thou didst strike me; the blood thou dost see
+ 
+
+ Is the mark that I bear, oh! beloved one, of thee.”
+
+===Chinese===
+> “哦，千百次我们在岸边玩耍，
+ 
+
+ 捉着小鱼儿——你可不再记起？
+ 
+
+ 我们追着卷上脚边的浪头飞跑，
+ 
+
+ 潜伏的老人鱼总被我们瞒掉。
+> “听着这摇篮曲，你会想起许多，
+ 
+
+ 当波涛摇荡，当清风叹息。
+ 
+
+ 如今坐着为你的脸颊垂泪的是谁？是她，
+ 
+
+ 她把灵魂给了你，她的灵魂也曾活在你身体里。
+> “可有一次我化作绒鸭归家，
+ 
+
+ 你正卧在岩下，端枪瞄准；
+ 
+
+ 你射中了我的胸膛；你看见的这滴血，
+ 
+
+ 便是我身上带着的，啊！亲爱的人，你的印记。”
+
+===Original===
+Then it seemed to Eilert as if she sat and wept over him, and that, from time to time, a drop like a splash of seawater fell upon his cheek. He felt now that he loved her so dearly.
+
+The next moment he again became uneasy. He fancied that right up to the skerry came a whale, which said that he, Eilert, must now make haste; and when he stood on its back he stuck the shaft of an oar down its nostril, to prevent it from shooting beneath the sea again. He perceived that in this way the whale could be steered accordingly as he turned the oar to the right or left; and now they coasted the whole land of Finmark at such a rate that the huge mountain islands shot by them like little rocks. Behind him he saw the Draug in his half-boat, and he was going so swiftly that the foam stood mid-mast high. Shortly afterwards he was again lying on the skerry, and the lass smiled so blithely; she bent over him and said, “It is I, Eilert.”
+
+With that he awoke, and saw that the sunbeams were running over the wet skerry, and the Mermaid was still sitting by his side. But presently the whole thing changed before his eyes. It was the sun shining through the windowpanes, on a bed in the Finn’s hut, and by his side sat the Finn girl supporting his back, for they thought he was about to die. He had lain there delirious for six weeks, ever since the Finn had rescued him after capsizing, and this was his first moment of consciousness.
+
+After that it seemed to him that he had never heard anything so absurd and presumptuous as the twaddle that would fix a stigma of shame or contempt on Finn blood, and the same spring he and the Finn girl Zilla were betrothed, and in the autumn they were married.
+
+There were Finns in the bridal procession, and perhaps many said a little more about that than they need have done; but everyone at the wedding agreed that the fiddler, who was also a Finn, was the best fiddler in the whole parish, and the bride the prettiest girl.
+
+===Chinese===
+随后，埃勒特仿佛觉得她坐在身旁为自己哭泣，还不时有一滴像海水溅落的水珠，掉在他的脸颊上。他此刻感到，自己是那样深爱着她。
+
+下一刻，他又不安起来。他恍惚觉得，一头鲸鱼径直游到礁岛跟前，说埃勒特这会儿得赶紧了；待他站上鲸背，便把一支船桨的桨杆插进它的鼻孔，免得它又一头扎回海里去。他发觉，这样便能驾驭鲸鱼：桨往右拧它往右，往左拧它往左；他们沿岸掠过整个芬马克，速度快得那些大山一般的岛子，像小石子似的从身边掠过去。他看见德劳格驾着他那半条船跟在后头，来势疾得翻腾的白沫蹿起半桅高。不多时，他又躺在了礁岛上，姑娘笑得那样欢，俯下身对他说：“是我呀，埃勒特。”
+
+话音落下，他醒了，看见阳光淌过湿漉漉的礁石，人鱼姑娘仍坐在他身边。可转眼间，这一切在他眼前变了样：原来是太阳照进窗玻璃，照在芬恩人小屋的一张床上，他身边坐着那芬恩姑娘，扶撑着他的后背——他们都当他要死了。自打翻船后被那芬恩人救起，他一直躺在这里，高烧昏迷、说着胡话，已有六个星期，此刻是他神志清醒的头一刻。
+
+打那以后，他只觉得这辈子再没听见过比这更荒唐、更狂悖的蠢话——竟要把耻辱或轻蔑的烙印，烙在芬恩之血上。当年春天，他同芬恩姑娘齐拉订了亲，到秋天，两人成了婚。
+
+送亲的队伍里有芬恩人，或许不少人对此多说了几句不必要的话；但婚宴上人人一致公认：那位拉提琴的——他也是个芬恩人——是全教区最好的琴手，新娘是最俊俏的姑娘。
+
+## The Homestead Westward in the Blue Mountains / 蓝山以西的农庄
+
+===Original===
+
+There was once a farmer’s son who was off to Moen for the annual manoeuvres. He was to be the drummer, and his way lay right across the mountains. There he could practise his drumming at his ease, and beat his tattoos again and again without making folks laugh, or having a parcel of small boys dangling about him like so many midges.
+
+Every time he passed a mountain homestead he beat his *rat-tat-tat* to bring the girls out, and they stood and hung about and gaped after him at all the farmhouses.
+
+It was in the midst of the hottest summer weather. He had been practising his drumming from early in the morning, till he had grown quite sick and tired of it. And now he was toiling up a steep cliff, and had slung his drum over his shoulder, and stuck his drumsticks in his bandoleer.
+
+The sun baked and broiled upon the hills; but in the clefts there was a coolness as of a rushing roaring waterfall. The little knolls swarmed with bilberries the whole way along, and he felt he must stoop down and pluck whole handfuls at a time, so that it took a long time to get to the top.
+
+===Chinese===
+
+从前有个农家儿子，正要动身去默恩（Moen）参加一年一度的操练。他要当的是鼓手，去的路正好横穿群山。在那儿他可以从从容容地练鼓，一遍又一遍地敲他的归营鼓点，既不怕惹人发笑，也不会有一群小男孩像蚊蚋似的围着他打转。
+
+每回经过一处山间农舍，他就敲起他的“咚哒哒”，好把姑娘们引出来；一路上家家农舍，姑娘们果然都站在那里，恋恋不舍地张着嘴目送他远去。
+
+时值盛夏最炎热的天气。从一大早起他就一直在练鼓，练得又腻又烦。这会儿他正攀着一道陡峭的山崖往上爬，鼓斜挎在肩上，鼓槌插在肩带里。
+
+烈日在山冈上烘烤炙灼；可岩隙裂缝里却透着一股清凉，仿佛有奔腾咆哮的瀑布。一路上小丘间到处丛生着越橘，他觉得非弯下腰去大把大把地摘不可，结果走了好半天才到山顶。
+
+===Original===
+
+Then he came to a hilly slope where the ferns stood high, and there were lots of birch bushes. It was so nice and shady there, he thought, and so he couldn’t for the life of him help taking a rest.
+
+His drum he took off, his jacket he put beneath his head, and his cap over his face, and off he went to sleep.
+
+But as he lay dozing there, he dreamt that someone was tickling him under the nose with a straw so that he could get no peace; and the instant he awoke, he fancied he heard laughing and giggling.
+
+The sun had by this time begun to cast oblique shadows, and far down below, towards the valleys, lay the warm steaming vapours, creeping upwards in long drawn-out gossamer bands and ribbons of mist.
+
+===Chinese===
+
+随后他来到一道山坡，那里蕨草长得高高的，还有一丛丛的桦树。这儿又舒服又荫凉，他想，说什么也忍不住要歇上一歇。
+
+他卸下鼓，外套垫在头底下，帽子盖在脸上，便自顾自睡去了。
+
+可他正打着盹，梦见有人拿一根草茎在他鼻子底下挠痒痒，挠得他不得安生；他猛然醒来那一霎，恍惚听见一阵嬉笑和哧哧的笑声。
+
+这时太阳已经开始斜照，投下歪歪的影子；远远的山下，朝着谷地的方向，卧着暖烘烘、蒸腾腾的雾气，化作长长的游丝带子和雾霭的缎带，慢慢往上爬。
+
+===Original===
+
+As he reached behind him for his jacket, he saw a snake, which lay and looked at him with such shrewd quick eyes. But when he threw a stone at it, it caught its tail in its mouth, and trundled away like a wheel.
+
+Again there was a giggling and a sniggering among the bushes.
+
+And now he heard it among some birch trees which stood in such a wonderful sunlight, for they were filled with the rain and fine drizzle of a waterfall. The water-drops glistened and sparkled so that he really couldn’t see the trees properly.
+
+But it was as though something were moving about in them, and he could have sworn that he had caught a glimpse of a fine bright slim damsel, who was laughing and making fun of him. She peeped at him from beneath her hand, because of the sun, and her sleeves were tucked up.
+
+===Chinese===
+
+他伸手到身后去够外套，忽见一条蛇卧在那里，正用那般机敏迅捷的眼睛望着他。可等他扔过一块石头，那蛇便一口衔住自己的尾巴，像轮子似的滚走了。
+
+树丛里又是一阵哧哧的窃笑。
+
+这回他听见笑声在几棵桦树之间，那些树立在一片奇异的阳光里，因为满树都是瀑布溅来的水珠和蒙蒙细雨般的水雾。水珠晶莹闪烁，晃得他简直看不清那些树。
+
+可树丛里仿佛有什么东西在动来动去，他敢起誓，他瞥见了一个明媚苗条的少女，正笑着拿他取乐。她因为阳光晃眼，把手遮在眉上偷觑他，袖子挽得高高的。
+
+===Original===
+
+A little while afterwards a dark-blue blouse appeared above the brushwood.
+
+He was after it in an instant.
+
+He ran and ran till he had half a mind to give up, but then a frock and a bare shoulder gleamed betwixt an opening in the leaves.
+
+And off again he pelted as hard as he could, till he began to think that it must have all been imagination.
+
+Then he saw her right in a corner of the green bushes. Her hair had been torn out of its plaits from the speed with which she had flown through the bushes. She stood still, and looked back as if she were terribly frightened.
+
+===Chinese===
+
+过了一小会儿，灌木丛上方露出了一件深蓝色的罩衫。
+
+他转眼就追了上去。
+
+他跑啊跑啊，跑到几乎想撒手不追了，可正在这时，树叶的一个缝隙间又闪出一袭长裙和一只裸露的肩膀。
+
+于是他又没命地猛追起来，追到后来，他开始觉得这八成全是他自己想出来的。
+
+忽然，他果真在绿灌木的一个角落里看见了她。她在树丛间飞窜得那样快，头发都从发辫里扯散了。她站住脚，回过头来望着，仿佛吓得不轻。
+
+===Original===
+
+But the lad thought to himself that if she had run away with his drumsticks, she should pay for it.
+
+And off they ran again, she in front, and he behind.
+
+Now and again she turned round and laughed and gibed, and gave a toss and a twist, so that it looked as if her long wavy hair were writhing and wriggling and twisting like a serpent’s tail.
+
+At last she turned round on the top of the hill, laughed, and held out his drumsticks towards him.
+
+===Chinese===
+
+可小伙子心里想，她若是拿了他的鼓槌跑掉，就得为此付出代价。
+
+于是他们又跑了起来，她在前，他在后。
+
+她时不时回过头来笑着挖苦他，腰身一拧一摆，那头长长的波浪似的长发便随之翻卷、扭动、缠绕，活像一条蛇的尾巴。
+
+最后她在山顶上转过身来，笑着把他的鼓槌朝他递了过来。
+
+===Original===
+
+But now he was determined to catch her. He was so near that he made grab after grab at her; but just as he was about to lay hold of her hard by a fence, she was over it, while he tumbled after her into the enclosure of a homestead.
+
+Then she cried and shouted up to the house, “Randi, and Brandi, and Gyri, and Gunna!”
+
+And four girls came rushing down over the sward.
+
+But the last of them, who had a fine ruddy complexion and heavy golden-red hair, stood and greeted him so graciously with her downcast eyes, as if she was quite distressed that they should play such wanton pranks with a strange young man.
+
+===Chinese===
+
+可这回他打定了主意要抓住她。他离得那么近，一把又一把地朝她抓去；可就在栅栏边上他快要揪住她的时候，她已翻了过去，他却跟着她一个趔趄，跌进了一处农庄的园子里。
+
+于是她朝着上面的房子喊叫起来：“兰迪（Randi），布兰迪（Brandi），居丽（Gyri），还有贡娜（Gunna）！”
+
+四个姑娘飞奔着跑下草地来。
+
+只是最后一个姑娘，她脸色红润秀美，一头厚厚的金红头发，垂着眼睛文文静静地向他问好，仿佛她们对一个外乡小伙子这般轻狂撒野，叫她心里十分过意不去。
+
+===Original===
+
+She stood there abashed and uncertain, poor thing! just like a child, who knows not whether it should say something or not; but all the while she sidled up nearer and nearer to him. Then, when she was so close to him that her hair almost touched him, she opened her blue eyes wide, and looked straight at him.
+
+But she had a frightfully sharp look in those eyes of hers.
+
+“Rather come with me, and thou shalt have dancing﻿—or art thou tired, my lad?” cried a girl with blue-black hair, and a wild dark fire in her eyes. She tripped up and down, and clapped her hands. She had white teeth and hot breath, and would have dragged him off with her.
+
+===Chinese===
+
+她站在那里，又羞怯又局促，怪可怜的！活像个孩子，不知道该不该开口说话；可她一边却挨挨蹭蹭，离他越来越近。等到她凑得那样近，头发几乎碰着他了，她忽然睁开那双蓝眼睛，直勾勾地望进他眼里。
+
+可她那双眼睛里的目光，尖利得吓人。
+
+“还不如跟我来，让你跳个痛快——还是说累了，我的小子？”一个黑蓝色头发、眼里燃着狂野暗火的姑娘喊道。她轻盈地走来走去，拍着巴掌。她牙齿雪白，气息滚烫，简直要连拖带拽把他弄走。
+
+===Original===
+
+“Tie thyself up behind first, black Gyri!” giggled the others.
+
+And immediately she let the lad go, and wobbled and twisted, and went backwards so oddly.
+
+He couldn’t help staring after the black lassie, who stood and writhed and twisted so uncomfortably, as if she were concealing something behind her, and had, all at once, become so meek.
+
+But the fine bright girl with the slim slender waist, who had rushed on before him, and who seemed to him the loveliest of them all, began to laugh at him again and tease him.
+
+===Chinese===
+
+“先把你身后捆扎好了再说吧，黑居丽！”其余的姑娘哧哧笑道。
+
+她立刻放开了小伙子，扭扭摆摆、歪歪斜斜，倒退着走开，那模样好不古怪。
+
+他不由得盯着那黑发姑娘直瞧，只见她站在那里局促不安地扭来扭去，仿佛身后藏着什么物件，又忽然一下子变得那么温驯。
+
+可那位明媚俏丽、腰肢纤细的姑娘——就是先前在他前头飞跑、在他眼里也是她们中间最可爱的那一个——又冲着他笑闹起来，逗弄起他来。
+
+===Original===
+
+Run as he might, he shouldn’t catch her, she jibed and jeered; never should he find his drumsticks again, she said.
+
+But then her mood shifted right round, and she flung herself down headlong, and began to cry. She had followed his drumming the whole day, she said, and never had she heard any fellow who could beat *rat-tat-tat* so well; nor had she ever seen a lad who was so handsome while he was asleep. “I kissed thee then,” said she, and smiled up at him so sorrowfully.
+
+“Beware of the serpent’s tongue, lest it bite thee, swain! ’Tis worst of all when it licks thee first,” whispered the bashful one with the golden-red hair. She would fain have stolen between them so softly.
+
+And all at once the swain recollected the snake, which was as slender, and supple, and quick, and sparkling as the girl who lay there on the hillside, and wept and made fun at the same time and looked oddly alert and wary.
+
+===Chinese===
+
+他再怎么跑也休想追上她，她这样讥笑嘲弄；他的鼓槌么，永远也别想再找回来了，她说。
+
+可忽然间她的心思整个翻转过来，一头扑倒在地上，哭了起来。她听他的鼓声听了一整天，她说，从没听见哪个小子能把“咚哒哒”敲得这么好；她也从没见过哪个小伙子睡着的时候有这般俊。“那时候我还亲了你一口呢，”她说着，抬起眼朝他凄然一笑。
+
+“当心那蛇的信子，免得它咬着你，情郎！它先舔你一口，那才最毒呢。”那位金红头发、脸皮薄的姑娘低声说。她多想轻轻地、悄悄地挤到他们两人中间去。
+
+小伙子猛然想起了那条蛇——它也这般细长、柔韧、迅捷、闪光，正像这个躺在山坡上的姑娘，一边哭一边闹，一双眼却警觉得蹊跷。
+
+===Original===
+
+But a stooping, somewhat clumsy little thing now stuck her head quickly in between, and smiled shamefacedly at him, as if she knew and could tell him so much. Her eyes sparkled a long way inwards, and across her face there passed a sort of pale golden gleam, as when the last sunbeam slowly draws away from the grassy mountain slope.
+
+“At my place,” said she, “thou shalt hear such *Langelejk*39 as none else has ever heard. I will play for thee, and thou shalt listen to things unknown to others. Thou shalt hear all that sings, and laughs, and cries in the roots of trees, and in the mountains, and in all things that grow, so that thou wilt never trouble thy head about anything else in the world.”
+
+Then there was a scornful laugh; and up on a rock he saw a tall strongly built girl, with a gold band in her hair and a huge wand in her hand.
+
+She lifted a long wooden trumpet with such splendid powerful arms, threw back her neck with such a proud and resolute air, and stood firm and fast as a rock while she blew.
+
+===Chinese===
+
+可这会儿一个佝偻着背、有点笨拙的小个子姑娘，忽然把脑袋从中间探了进来，红着脸朝他微笑，仿佛她什么都知道，有一肚子话能讲给他听。她的眼睛在幽深处闪着光，脸上掠过一抹淡淡的金黄，就像最后一缕夕阳从青草山坡上缓缓收去时的光景。
+
+“到了我家，”她说，“你会听到谁也没听过的朗格莱克琴（Langelejk）39。我要弹给你听，你会听到旁人无从知晓的事情。你会听见树根里、群山里、一切生长的万物里那些歌唱、欢笑和哭泣的声音，从此这世上别的事情，你再也不会放在心上了。”
+
+接着响起一声轻蔑的笑；只见一块岩石上立着一个高挑健壮的姑娘，发间束着金带，手里拄着一根大手杖。
+
+她用那双健美有力的臂膀举起一支长长的木号，昂起脖颈，神情那般骄傲果决，吹奏的时候站得稳稳当当，纹丝不动，就像岩石一样。
+
+===Original===
+
+And it sounded far and wide through the summer evening, and rang back again across the hills.
+
+But she, the prettiest and daintiest of them all, who had cast herself on the ground, stuck her fingers in her ears, and mimicked her and laughed and jeered.
+
+Then she glanced up at him with her blue eyes peeping through her ashen-yellow hair, and whispered﻿—
+
+“If thou dost want me, swain, thou must pick me up.”
+
+===Chinese===
+
+号声在夏天的黄昏里传得很远很远，又一路回响着荡过群山。
+
+可她——她们中间最娇美最秀气的那一个，正扑在地上——把手指塞进耳朵里，学她的样儿，又是笑又是嘲。
+
+随后她抬眼望他，蓝眼睛从灰黄的头发缝里觑出来，低声说——
+
+“你要是想要我，情郎，就得把我从地上抱起来。”
+
+===Original===
+
+“She has a strong firm grip for a gentle maiden,” thought he to himself, as he raised her from the ground.
+
+“But thou must catch me first,” cried she.
+
+And right towards the house they ran﻿—she first, and he after her.
+
+Suddenly she stopped short, and putting both arms akimbo, looked straight into his eyes: “Dost like me?” she asked.
+
+===Chinese===
+
+“一位娇滴滴的姑娘，手劲儿倒真不小，”他把她从地上抱起来的时候，心里这样想。
+
+“可你得先抓住我才行，”她喊道。
+
+两人直朝那座房子奔去——她在前头，他在后面追。
+
+冷不防她收住脚，双手叉腰，直直望进他的眼睛：“你喜欢我么？”她问。
+
+===Original===
+
+The swain couldn’t say no to that. He had now got hold of her, and would have put his arm round her.
+
+“ ’Tis for thee to have a word in the matter, father,” she shouted all at once in the direction of the house; “this swain here would fain wed me.”
+
+And she drew him hastily towards the hut door.
+
+There sat a little grey-clad old fellow, with a cap like a milk-can on his head, staring at the livestock on the mountainside. He had a large silver jug in front of him.
+
+===Chinese===
+
+这个问题，小伙子怎么也说不出个“不”字。这会儿他已经抓住了她，正想伸胳膊搂住她。
+
+“这件事该你老人家说句话了，爹，”她忽然朝着房子的方向喊道；“这位情郎一心想娶我呢。”
+
+于是她急急忙忙地把他往小屋门口拽去。
+
+那边坐着一个穿灰衣裳的小老头，头上扣着一顶牛奶罐似的帽子，正望着山坡上的牲口出神。他面前摆着一只大银壶。
+
+===Original===
+
+“ ’Tis the homestead westward in the Blue Mountains that he’s after, I know,” said the old man, nodding his head, with a sly look in his eyes.
+
+“Haw, haw! That’s what they’re after, is it?” thought the swain. But aloud he said, “ ’Tis a great offer, I know; but methinks ’tis a little hasty too. Down our way ’tis the custom to send two go-betweens first of all to arrange matters properly.”
+
+“Thou *didst* send two before thee, and here they be,” quoth she smartly, and produced his drumsticks.
+
+“And ’tis usual with us, moreover, to have a look over the property first; though the lass herself have wit enough and to spare,” added he.
+
+===Chinese===
+
+“他打的是蓝山（Blue Mountains）以西这座农庄的主意，我心里明白，”老头说着点点头，眼睛里透出一丝狡黠。
+
+“嚯，嚯！原来他们打的是这个主意，是么？”小伙子心想。可嘴上他说：“这是份厚礼，我知道；不过我看也着实仓促了些。我们那边讲究先请两位媒人上门，把事情体体面面地议妥。”
+
+“你先前不是先打发两个来了么，喏，就在这儿呢，”她伶牙俐齿地答道，一面把他的鼓槌亮了出来。
+
+“再说按我们的规矩，总还得先相看相看家产；虽说姑娘本人就伶俐得够有余了，”他又添了一句。
+
+===Original===
+
+Then she all at once grew so small, and there was a nasty green glitter in her eyes﻿—
+
+“Hast thou not run after me the livelong day, and wooed me right down in the enclosure there, so that my father both heard and saw it all?” cried she.
+
+“Pretty lasses are wont to hold back a bit,” said the swain, in a wheedling sort of way. He perceived that he must be a little subtle here; it was not all love in this wooing.
+
+Then she seemed to bend her body backwards into a complete curve, and shot forward her head and neck, and her eyes sparkled.
+
+===Chinese===
+
+这时她忽然一下子缩得那么小，眼睛里闪出一股恶狠狠的绿光——
+
+“你不是追了我一整天，就在下面园子里当众求的亲，我爹听得清清楚楚、看得明明白白么？”她嚷道。
+
+“俊姑娘家总要先拿捏一番嘛，”小伙子哄劝似的说。他觉察到这里头得耍点心眼；这场求亲里搀的可不全是情意。
+
+她仿佛把身子向后弯成一张满弓，脑袋和脖颈倏地朝前一探，双眼灼灼放光。
+
+===Original===
+
+But the old fellow lifted his stick from his knee, and she stood there again as blithe and sportive as ever.
+
+She stretched herself out tall and stiff, with her hands in her silver girdle; and she looked right into his eyes and laughed, and asked him if he was one of those fellows who were afraid of the girls. If he wanted her he might perchance be run off his legs again, said she.
+
+Then she began tripping up and down, and curtseying and making fun of him again.
+
+But all at once he saw on the sward behind her what looked like the shadow of something that whisked and frisked and writhed round and round, and twisted in and out according as she practised her wheedling ways upon him.
+
+===Chinese===
+
+可老头把搁在膝上的手杖一抬，她便又站在那里，欢蹦乱跳，一如方才。
+
+她把自己抻得又高又僵直，双手插在银腰带上；她直望着他的眼睛笑，问他是不是那种怕姑娘的小子。她还说，他要是想要她，没准儿还得叫她再跑断他的腿。
+
+接着她又踏着轻步走过来走过去，一边行屈膝礼，一边重新拿他打趣。
+
+可忽然间，他看见她身后的草地上，有个什么东西的影子，甩来甩去、翻卷扭动，随着她对他使出千娇百媚的手段，那影子也穿进穿出、盘绕不定。
+
+===Original===
+
+“That is a very curious long sort of ribbon,” thought the drummer to himself in his amazement. They were in a great hurry, too, to get him under the yoke, he thought; but they should find that a soldier on his way to the manoeuvres is not to be betrothed and married offhand.
+
+So he told them bluntly that he had come hither for his drumsticks, and not to woo maidens, and he would thank them to let him have his property.
+
+“But have a look about you a bit first, young man,” said the old fellow, and he pointed with his stick.
+
+And all at once the drummer saw large dun cows grazing all along the mountain pastures, and the cowbells rang out their merry peals. Buckets and vats of the brightest copper shone all about, and never had he seen such shapely and nicely dressed milkmaids. There must needs be great wealth here.
+
+===Chinese===
+
+“好一条古里古怪的长缎带，”鼓手暗自纳罕。他们急着把他套上轭，这也太心切了，他想；可他们也该明白，一个赶去操练的士兵，是不能随随便便说订亲就订亲、说成亲就成亲的。
+
+于是他直截了当地告诉他们，他是来取鼓槌的，不是来求姑娘的，还请他们把他的东西还给他。
+
+“可你先四下里瞧一眼再说，年轻人，”老头说着，用手杖指了指。
+
+鼓手忽然看见满山的牧场上到处放牧着灰褐色的大奶牛，牛铃铛叮叮当当，敲出欢畅的调子。四下里到处亮闪闪的，全是光可鉴人的铜桶铜盆；还有那些挤奶女，一个个身段窈窕、装束齐整，他生平从没见过这样的。这里头必定藏着偌大的家业。
+
+===Original===
+
+“Perchance thou dost think ’tis but a beggarly inheritance I have here in the Blue Mountains,” said she, and sitting down on a haycock, she began chatting with him. “But we’ve four such *sætar*40 as this, and what I inherit from my mother is twelve times as large.”
+
+But the drummer had seen what he had seen. They were rather too anxious to settle the property upon him, thought he. So he declared that in so serious a matter he must crave a little time for consideration.
+
+Then the lass began to cry and take on, and asked him if he meant to befool a poor innocent, ignorant, young thing, and pursue her and drive her out of her very wits. She had put all her hope and trust in him, she said, and with that she fell a-howling.
+
+She sat there quite inconsolable, and rocked herself to and fro with all her hair over her eyes, till at last the drummer began to feel quite sorry for her and almost angry with himself. She was certainly most simple-minded and confiding.
+
+===Chinese===
+
+“你许是觉得，我在蓝山里的这份家当寒碜得很吧，”她说着，在一个干草垛上坐下来，同他攀谈起来。“可这样的夏季牧场（sætar）40，我们有四处，我从我娘那儿继承的，比这还要大上十二倍呢。”
+
+可鼓手该看见的都看见了。他们急着把这份家产往他头上安，未免太心切了些，他想。于是他声言，这般终身大事，他总得讨些时间考虑考虑。
+
+姑娘顿时哭闹起来，问他是不是存心作弄她这样一个可怜无辜、少不更事的嫩丫头，追着她，把她逼得几乎发疯。她把全部的希望和信托都押在他身上了，她说，说到这儿便嚎啕大哭起来。
+
+她坐在那里哭得无法安慰，头发披散了一脸，身子前仰后合地摇晃，到后来鼓手竟觉得怪可怜她，倒几乎要生自己的气了。她实在是天真烂漫，一副全然信人的样子。
+
+===Original===
+
+All at once she twisted round and threw herself petulantly down from the haycock. Her eyes spied all about, and seemed quite tiny and piercing as she looked up at him, and laughed and jested.
+
+He started back. It was exactly as if he again saw the snake beneath the birch tree down there when it trundled away.
+
+And now he wanted to be off as quickly as possible; he cared no longer about being civil.
+
+Then she reared up with a hissing sound. She quite forgot herself, and a long tail hung down and whisked about from behind her kirtle.
+
+===Chinese===
+
+冷不防她一扭身，赌着气从草垛上扑了下来。她的眼睛四下里窥探，抬眼望他时显得那么细小、那么尖利，一面笑，一面打趣。
+
+他吓得倒退了一步。这光景，恰像他又看见了下面那棵桦树底下衔尾滚走的蛇。
+
+这下他只想尽快脱身，客套不客套也顾不得了。
+
+她嘶的一声直起了身子。她全然忘形了，一条长尾巴从裙子后头耷拉下来，甩来甩去。
+
+===Original===
+
+He shouldn’t escape her in that way, she shrieked. He should first of all have a taste of public penance and public opinion from parish to parish. And then she called her father.
+
+Then the drummer felt a grip on his jacket, and he was lifted right off his legs.
+
+He was chucked into an empty cow-house, and the door was shut behind him.
+
+There he stood and had nothing to look at but an old billy-goat through a crack in the door, who had odd, yellow eyes, and was very much like the old fellow, and a sunbeam through a little hole, which sunbeam crept higher and higher up the blank stable wall till late in the evening, when it went out altogether.
+
+===Chinese===
+
+想这样从她手心里逃掉，休想，她尖声喊道。他得先尝尝当众悔罪的滋味，领教一个教区接着一个教区的悠悠众口。说着她把她的爹喊了来。
+
+鼓手只觉得衣襟被一把攥住，双脚腾空，整个人被提了起来。
+
+他被扔进一间空牛棚，门在身后砰地关上了。
+
+他站在那里，除了从门缝里望见一头老公羊——它长着一双古怪的黄眼睛，跟那老头像极了——再没有别的可看；还有透过一个小孔射进来的一线日光，顺着光秃秃的棚壁越爬越高，直到夜深才完全熄灭。
+
+===Original===
+
+But towards night a voice outside said softly, “Swain! swain!” and in the moonlight he saw a shadow cross the little hole.
+
+“Hist! hist! the old man is sleeping at the other side of the wall,” it sounded.
+
+He knew by the voice that it was she, the golden-red one, who had behaved so prettily and been so bashful the moment he had come upon the scene.
+
+“Thou need’st but say that thou dost know that serpent-eye has had a lover before, or they wouldn’t be in such a hurry to get her off their hands with a dowry. Thou must know that the homestead westwards in the Blue Mountains is mine. And answer the old man that it was me, Brandi, that thou didst run after all the time. Hist! hist! here comes the old man,” she whispered, and whisked away.
+
+===Chinese===
+
+可是入夜时分，外头有个声音轻轻喊道：“情郎！情郎！”月光里，他看见一道影子掠过那个小孔。
+
+“嘘！嘘！老头在墙那一边睡着呢，”那声音说。
+
+听嗓音他就知道是她，那个金红头发的，他刚一露面时她举止那么端好，脸皮那么嫩。
+
+“你只消说，你知道那蛇眼姑娘早有过一个情人了，不然他们哪会这么急，急着赔上嫁妆把她打发出门。你要知道，蓝山以西这座农庄是我的。你就回老头说，你一直追的是我布兰迪。嘘！嘘！老头来了，”她低声说完，一闪身去了。
+
+===Original===
+
+But a shadow again fell across the little hole in the moonlight, and the duck-necked one stuck her head in and peeped at him.
+
+“Swain, swain, art thou awake?”
+
+“That serpent-eye will make thee the laughingstock of the neighbourhood. She’s spiteful, and she stings. But the homestead westward in the Blue Mountains is mine, and when I play there the gates beneath the high mountains fly open, and through them lies the road to the nameless powers of nature. Do but say that ’twas me, Randi, thou wert running after, because she plays so prettily on the *Langelijk*.﻿—Hist, hist! the old man is stirring about by the wall!”﻿—she beckoned to him and was gone.
+
+A little afterwards nearly every bit of the hole was darkened, and he recognised the Black one by her voice.
+
+===Chinese===
+
+可月光里又有一道影子落在小孔上，那个鸭脖子姑娘把头探进来，朝他窥望。
+
+“情郎，情郎，你醒着么？”
+
+“那个蛇眼姑娘会叫你成为左近一带的笑柄。她心肠歹毒，还会蜇人。可蓝山以西的农庄是我的，我一在那儿弹琴，高山底下的门户便豁然洞开，门里便是通往自然界无名伟力的路。你只消说，你追的是我兰迪，因为我兰迪的朗格莱克琴弹得那么动听。——嘘，嘘！老头在墙根边走动了！”——她朝他招了招手，去了。
+
+过了不大一会儿，小孔差不多整个儿黑了，他听嗓音认出是那位黑姑娘。
+
+===Original===
+
+“Swain, swain!” she hissed.
+
+“I had to bind up my kirtle today behind,” said she, “so we couldn’t go dancing the *Halling-fling*41 together on the green sward. But the homestead in the Blue Mountains is my lawful property, and tell the old man that it was madcap Gyri thou wast running after today, because thou art so madly fond of dancing jigs and *hallings*.”
+
+Then she clapped her hands aloud, and straightway was full of fear lest she should have awakened the old man.
+
+And she was gone.
+
+===Chinese===
+
+“情郎，情郎！”她嘶嘶地说。
+
+“今天我只好把裙子在后头捆起来，”她说，“害得咱们不能一起在绿草地上跳哈灵飞旋舞（Halling-fling）41。可蓝山里的农庄是我名正言顺的产业。你告诉老头，你今天追的是疯丫头居丽，因为你最爱跳吉格舞和哈灵舞，跳得都发狂了。”
+
+说着她响亮地拍起手来，随即又满心害怕，生怕吵醒了老头。
+
+于是她也走了。
+
+===Original===
+
+But the lad sat inside there, and thought it all over, and looked up at the thin pale summer moon, and he thought that never in his whole life had he been in such evil case.
+
+From time to time he heard something moving, scraping, and snorting against the wall outside. It was the old fellow who lay there and kept watch over him.
+
+“Thou, swain, thou,” said another voice at the peephole.
+
+It was she who had planted herself so firmly on the rock with such sturdy hips and such a masterful voice.
+
+===Chinese===
+
+小伙子坐在里面，把这一切前前后后想了一遍，抬头望着那轮薄薄的、颜色苍白的夏月，心想自己这辈子从来没落到过这般凶险的境地。
+
+他不时听见有什么东西在墙外头动来动去，蹭啊，挠啊，还喷着鼻息。是那老头卧在外头守着他。
+
+“你，情郎，你啊，”窥孔边又响起另一个声音。
+
+是她，那个在岩石上站得那样稳、腰胯那样结实、嗓音那样霸道的姑娘。
+
+===Original===
+
+“For these three hundred years have I been blowing the *langelur42* here in the summer evenings far and wide, but never has it drawn anyone westward hither into the Blue Mountains. And let me tell thee that we are all homeless and houseless, and all thou seest here is but glitter and glamour. Many a man has been befooled hither time out of mind. But I won’t have the other lasses married before me. And rather than that any one of them should get thee, I’ll free thee from the mountains. Mark me, now! When the sun is hot and high the old man will get frightened and crawl into his corner. Then look to thyself. Shove hard against the door of the hayloft, and hasten to get thee over the fence, and thou wilt be rid of us.”
+
+The drummer was not slow to follow this counsel. He crept out the moment the sun began to burn, and cleared the fence with one good bound.
+
+In less than no time he was down in the valley again.
+
+And far, far away towards sunrise in the mountains, he heard the sound of her *langelur*.
+
+He threw his drum across his shoulder, and hied him off to the manoeuvres at Moen.
+
+But never would he play *rat-tat-tat* and beat the tattoo before the lasses again, lest he should find himself westwards in the Blue Mountains before he was well aware of it.
+
+===Chinese===
+
+“三百年来，我一直在夏天的黄昏里朝四面八方吹这长卢尔号（langelur）42，却从来没有把一个人引到西边蓝山里来。实话告诉你吧，我们全都是无家无舍的人，你在这里看见的一切，不过是虚光幻彩。打不知多少年起，就总有人被骗到这儿来。可我不让别的姑娘抢在我前头出嫁。与其让她们哪一个得了你，我宁愿放你出山。你给我记好了！等日头毒、日头高的时候，老头就会害怕，缩进他的角落里去。那时你就见机行事。使劲推开草料棚的门，赶紧翻过栅栏，你就能摆脱我们了。”
+
+鼓手毫不迟疑，照这主意办了。日头一开始发烫，他就爬了出来，一个漂亮的纵跃翻过了栅栏。
+
+一转眼他又下到了谷地里。
+
+在群山里远远的、远远的朝着日出的方向，他听见了她长卢尔号的声音。
+
+他把鼓往肩上一挎，赶往默恩操练去了。
+
+只是从此他再也不肯在姑娘们面前敲“咚哒哒”、打归营鼓了，生怕一个不留意，自己又到了蓝山以西的地方。
 
 ## “It’s Me” / “是我”
 
@@ -2436,2064 +4260,240 @@ But the yacht glided away under full sail, and the general dealer stood there an
 
 帆船却张满帆滑走了，杂货商站在那儿，直笑得险些跌进海里。
 
-## The Cormorants of Andvaer / 安德沃尔的鸬鹚
+## Endnotes / 尾注
 
 ===Original===
 
-Outside Andvaer lies an island, the haunt of wild birds, which no man can land upon, be the sea never so quiet; the sea-swell girds it round about with sucking whirlpools and dashing breakers.
+1. *Evje* signifies a stream with a slow current. ↩︎
 
-On fine summer days something sparkles there through the sea-foam like a large gold ring; and, time out of mind, folks have fancied there was a treasure there left by some pirates of old.
+2. Norwegian peasants bear the same name as their estates. As there are no nobles in Norway, the farmers or owners of estates occupy a much higher social position than in Germany. ↩︎
 
-At sunset, sometimes, there looms forth from thence a vessel with a castle astern, and a glimpse is caught now and then of an old-fashioned galley. There it lies as if in a tempest, and carves its way along through heavy white rollers.
+3. The *Skydo-Bauern* along the principal roads supply travellers with beds and food. ↩︎
 
-Along the rocks sit the cormorants in a long black row, lying in wait for dogfish.
+4. A district in northern Norway. ↩︎
 
-But there was a time when one knew the exact number of these birds. There was never more nor less of them than twelve, while upon a stone, out in the sea-mist, sat the thirteenth, but it was only visible when it rose and flew right over the island.
-
-===Chinese===
-
-安德沃尔（Andvaer）外海横着一座小岛，是野鸟出没之地，任凭海面怎样平静，也没有人能登上它；海涌四下环着它，尽是吸人的漩涡和扑溅的碎浪。
-
-晴好的夏日里，有什么东西在泡沫底下闪闪发亮，像一枚硕大的金戒指；打远古以来，人们便猜想那里藏着旧时海盗留下的财宝。
-
-有时日落时分，那边会隐隐现出一艘船尾带着楼堡的大船，间或还瞥得见一条古旧的大桨帆船。它仿佛正处在风暴之中，在沉重的白色巨浪间劈出一条航路。
-
-礁石上蹲着鸬鹚，排成长长的一列黑影，潜伏着守候角鲨。
-
-可是曾有一个时期，这些鸟的确切数目人人皆知。它们从来不多不少，恰好十二只；而在海雾深处的一块石头上，坐着第十三只，只是要等它飞起来、径直掠过岛顶的时候，才看得见它。
-
-===Original===
-
-The only persons who lived near the Vær32 at winter time, long after the fishing season was over, was a woman and a slip of a girl. Their business was to guard the scaffolding poles for drying fish against the birds of prey, who had such a villainous trick of hacking at the drying-ropes.
-
-The young girl had thick coal-black hair, and a pair of eyes that peeped at folk so oddly. One might almost have said that she was like the cormorants outside there, and she had never seen much else all her life. Nobody knew who her father was.
-
-Thus they lived till the girl had grown up.
-
-It was found that, in the summer time, when the fishermen went out to the Vær to fetch away the dried fish, that the young fellows began underbidding each other, so as to be selected for that special errand.
-
-===Chinese===
-
-渔汛早已收场许久，冬天还住在渔村（Vær）32近旁的，只有一个女人和一个瘦小的姑娘。她们的营生是看守晾鱼架的木杆，防备猛禽——那些家伙有个恶劣透顶的习惯，专爱啄断晾鱼的绳索。
-
-那姑娘生着一头浓密的煤黑头发，一双眼睛看人的神气古怪得很。几乎可以说，她活像外面那些鸬鹚——她这一辈子见过的，此外也没有多少别的东西。谁也不知道她的父亲是谁。
-
-她们就这样过活，直到姑娘长大成人。
-
-后来人们发觉，每到夏天，渔民们出海到渔村来运干鱼的时候，年轻汉子们便开始互相压价，好争得这趟特别的差遣。
-
-===Original===
-
-Some gave up their share of profits, and others their wages; and there was a general complaint in all the villages round about that on such occasions no end of betrothals were broken off.
-
-But the cause of it all was the girl out yonder with the odd eyes.
-
-For all her rough and ready ways, she had something about her, said those she chatted with, that there was no resisting. She turned the heads of all the young fellows; it seemed as if they couldn’t live without her.
-
-The first winter a lad wooed her who had both house and warehouse of his own.
-
-“If you come again in the summer time, and give me the right gold ring I will be wedded by, something may come of it,” said she.
-
-===Chinese===
-
-有的让出自己的一份分红，有的连工钱也不要；四近各村一片抱怨，说每到这种时节，不知有多少婚约就此告吹。
-
-而这一切的根由，就是远处那个长着古怪眼睛的姑娘。
-
-同她闲聊过的人都说，别看她粗手粗脚、随随便便，她身上却有一样东西，叫人无法抗拒。她把年轻汉子的头脑统统搅昏了；他们仿佛离了她就活不成。
-
-头一个冬天来向她求婚的，是个自己有房子、有货栈的小伙子。
-
-「要是你夏天再来，把我成婚该戴的那枚金戒指给我带来，兴许能成。」她说。
-
-===Original===
-
-And, sure enough, in the summer time the lad was there again.
-
-He had a lot of fish to fetch away, and she might have had a gold ring as heavy and as bonnie as heart could wish for.
-
-“The ring I must have lies beneath the wreckage, in the iron chest, over at the island yonder,” said she; “that is, if you love me enough to dare fetch it.”
-
-But then the lad grew pale.
-
-He saw the sea-bore rise and fall out there like a white wall of foam on the bright warm summer day, and on the island sat the cormorants sleeping in the sunshine.
-
-===Chinese===
-
-果不其然，到了夏天，那小伙子又来了。
-
-他有一大批鱼要运走；她满可以得着一枚金戒指，要多沉有多沉，要多漂亮有多漂亮，随心如意。
-
-「我一定要的那枚戒指，就躺在那边岛上沉船残骸底下的一只铁箱子里，」她说；「要是你爱我爱得够深，敢去把它取来的话。」
-
-可这下小伙子脸色发白了。
-
-他望见外面的海涌一起一伏，像一堵白沫筑成的墙，立在这明亮和暖的夏日里；岛上，鸬鹚正蹲在阳光下沉睡。
-
-===Original===
-
-“Dearly do I love thee,” said he, “but such a quest as that would mean my burial, not my bridal.”
-
-The same instant the thirteenth cormorant rose from his stone in the misty foam, and flew right over the island.
-
-Next winter the steersman of a yacht came a wooing. For two years he had gone about and hugged his misery for her sake, and he got the same answer.
-
-“If you come again in the summer time, and give me the right gold ring I will be wedded with, something may come of it.”
-
-===Chinese===
-
-「我深深地爱你，」他说，「可这样一趟寻访，等来的将是我的葬礼，而不是我的婚礼。」
-
-就在这同一瞬，第十三只鸬鹚在迷蒙的雾沫中从它的石头上飞起，径直掠过岛顶。
-
-第二年冬天来求婚的，是一艘游艇上的舵手。为了她，他两年来失魂落魄地四处游荡，紧抱着那份苦楚，得到的回答却一模一样。
-
-「要是你夏天再来，把我成婚该戴的那枚金戒指给我带来，兴许能成。」
-
-===Original===
-
-Out to the Vær he came again on Midsummer Day.
-
-But when he heard where the gold ring lay, he sat and wept the whole day till evening, when the sun began to dance northwestward into the sea.
-
-Then the thirteenth cormorant arose, and flew right over the island.
-
-There was nasty weather during the third winter.
-
-===Chinese===
-
-仲夏日那天，他又出海来到渔村。
-
-可是一听那金戒指躺在什么地方，他便坐在那里哭了一整天，直到傍晚太阳开始朝着西北方舞进海里。
-
-于是第十三只鸬鹚飞了起来，径直掠过岛顶。
-
-第三个冬天，天气险恶。
-
-===Original===
-
-There were manifold wrecks, and on the keel of a boat, which came driving ashore, hung an exhausted young lad by his knife-belt.
-
-But they couldn’t get the life back into him, roll and rub him about in the boathouse as they might.
-
-Then the girl came in.
-
-“ ’Tis my bridegroom!” said she.
-
-And she laid him in her bosom, and sat with him the whole night through, and put warmth into his heart.
-
-===Chinese===
-
-那年沉船无数；一条被冲上岸来的小船，龙骨上挂着个精疲力竭的年轻人，全凭佩刀的皮带吊在那里。
-
-可任凭人们在船屋里怎样翻转他、揉搓他，也没法把生命弄回他身上。
-
-这时姑娘走了进来。
-
-「这是我的新郎！」她说。
-
-她把他搂进怀里，陪他坐了整整一夜，把暖意渡进他的心口。
-
-===Original===
-
-And when the morning came, his heart beat.
-
-“Methought I lay betwixt the wings of a cormorant, and leaned my head against its downy breast,” said he.
-
-The lad was ruddy and handsome, with curly hair, and he couldn’t take his eyes away from the girl.
-
-He took work upon the Vær.
-
-But off he must needs be gadding and chatting with her, be it never so early and never so late.
-
-===Chinese===
-
-清晨来临，他的心脏跳动了。
-
-「我恍恍惚惚觉得自己躺在一只鸬鹚的双翅之间，头靠着它绒茸茸的胸脯。」他说。
-
-这小伙子面色红润，相貌英俊，一头鬈发，眼睛怎么也离不开那姑娘。
-
-他便在渔村里揽下了活计。
-
-可他总免不了要凑到她身边游荡闲谈，任凭天多早、多晚。
-
-===Original===
-
-So it fared with him as it had fared with the others.
-
-It seemed to him that he could not live without her, and on the day when he was bound to depart, he wooed her.
-
-“*Thee* I will not fool,” said she. “Thou hast lain on my breast, and I would give my life to save thee from sorrow. Thou shalt have me if thou wilt place the betrothal ring upon my finger; but longer than the day lasts thou canst not keep me. And now I will wait, and long after thee with a horrible longing, till the summer comes.”
-
-On Midsummer Day the youth came thither in his boat all alone.
-
-===Chinese===
-
-他的遭际，和先前那些人一模一样。
-
-他觉得自己离了她活不成；到了必须启程的那一天，他向她求了婚。
-
-「*你*，我是不愿诓骗的，」她说。「你在我怀里躺过，为了不叫你悲伤，我连性命都肯舍。你若肯把订婚戒指戴到我手指上，我就归你；只是白昼有多长，你便只能留我多久。如今我要等待，怀着可怕的渴望苦苦想你，直到夏天来临。」
-
-仲夏日那天，年轻人独自一人乘着船来到这里。
-
-===Original===
-
-Then she told him of the ring that he must fetch for her from among the skerries.
-
-“If thou hast taken me off the keel of a boat, thou mayest cast me forth yonder again,” said the lad. “Live without thee I cannot.”
-
-But as he laid hold of the oars in order to row out, she stepped into the boat with him and sat in the stern. Wondrous fair was she!
-
-It was beautiful summer weather, and there was a swell upon the sea: wave followed upon wave in long bright rollers.
-
-===Chinese===
-
-于是她把那枚戒指的事告诉他：他必须到礁岛群中为她取来。
-
-「你既从船的龙骨上把我救了下来，也尽可以把我再抛回那边海里去，」小伙子说。「离了你，我活不成。」
-
-可当他握住双桨、正要划出海去时，她也跨进船来，坐在船尾。她美丽得出奇！
-
-正是明媚的夏日天气，海上起着涌浪：波涛一浪接着一浪，铺成长长一道道明亮的浪脊。
-
-===Original===
-
-The lad sat there, lost in the sight of her, and he rowed and rowed till the insucking breakers roared and thundered among the skerries; the ground-swell was strong, and the frothing foam spurted up as high as towers.
-
-“If thy life is dear to thee, turn back now,” said she.
-
-“Thou art dearer to me than life itself,” he made answer.
-
-But just as it seemed to the lad as if the prow were going under, and the jaws of death were gaping wide before him, it grew all at once as still as a calm, and the boat could run ashore as if there was never a billow there.
-
-On the island lay a rusty old ship’s anchor half out of the sea.
-
-===Chinese===
-
-小伙子坐在那里，望着她出了神；他划呀划，一直划到吸人的碎浪在礁岛间轰吼如雷的地方；海底的涌浪强劲，翻腾的泡沫高高喷起，如同塔楼。
-
-「你若惜命，现在就回头。」她说。
-
-「你比我的性命本身还贵重。」他答道。
-
-可就在小伙子觉得船头仿佛就要没顶、死亡的巨口正朝他大张的时候，四下忽然静得像全然无风的海面，船顺顺当当地靠上了岸，仿佛这里从来不曾有过半个浪头。
-
-岛上横着一只锈迹斑斑的旧船锚，半个浸在海里。
-
-===Original===
-
-“In the iron chest which lies beneath the anchor is my dowry,” said she; “carry it up into thy boat, and put the ring that thou seest on my finger. With this thou dost make me thy bride. So now I am thine till the sun dances northwestwards into the sea.”
-
-It was a gold ring with a red stone in it, and he put it on her finger and kissed her.
-
-In a cleft on the skerry was a patch of green grass. There they sat them down, and they were ministered to in wondrous wise, how he knew not nor cared to know, so great was his joy.
-
-“Midsummer Day is beauteous,” said she, “and I am young and thou art my bridegroom. And now we’ll to our bridal bed.”
-
-===Chinese===
-
-「锚底下那只铁箱子里装的，就是我的嫁妆，」她说；「把它搬上你的船，再把你见到的那枚戒指戴到我手指上。凭着它，你便立我为你新娘。所以现在，直到太阳朝西北舞进海里，我都是你的。」
-
-那是一枚镶着红宝石的金戒指，他把它戴上她的手指，吻了她。
-
-礁岛的一道石缝里有一小片青草地。他们在那里坐了下来；有种种奇妙的方式伺候着他们——他是怎样受款待的，他不知道，也不想知道，他的欢喜实在太大。
-
-「仲夏日真美，」她说，「我又年轻，你又是我的新郎。现在，我们到我们的婚床上去吧。」
-
-===Original===
-
-So bonnie was she that he could not contain himself for love.
-
-But when night drew nigh, and the sun began to dance out into the sea, she kissed him and shed tears.
-
-“Beauteous is the summer day,” said she, “and still more beauteous is the summer evening; but now the dusk cometh.”
-
-===Chinese===
-
-她美成那样，他爱得情难自持。
-
-可是夜色临近，太阳开始朝着海里舞落下去时，她吻了他，落下泪来。
-
-「夏日白昼真美，」她说，「夏日傍晚更美；可现在，暮色降临了。」
-
-===Original===
-
-And all at once it seemed to him as if she were becoming older and older and fading right away.
-
-When the sun went below the sea-margin there lay before him on the skerry some mouldering linen rags and nought else.
-
-Calm was the sea, and in the clear Midsummer night there flew *twelve* cormorants out over the sea.
-
-===Chinese===
-
-猛然间，他觉得她仿佛越来越老、越来越老，径直消散得无影无踪。
-
-太阳沉到海际之下时，礁岛上躺在他面前的，只有几片朽烂的亚麻布碎片，别无他物。
-
-海面平静，澄澈的仲夏夜里，有*十二*只鸬鹚飞出海去。
-
-## “The Earth Draws” / “大地在拉扯”
-
-===Original===
-There was once a young salesman at the storekeeper’s at Sörvaag.
-He was fair, with curly hair, shrewd blue eyes, and so smart, and obliging, and handsome, that all the girls in the town got themselves sent on errands, and made pilgrimages to the shop on purpose to see him. Moreover, he was so smart and skilful in everything he put his hand to, that the storekeeper never would part with him.
-Now it happened one day that he went out to a fishing station for his principal.
-The current was dead against him, so he rode close in shore.
-
-===Chinese===
-从前，瑟尔沃格（Sörvaag）的店主铺子里有一个年轻的伙计。
-他生得白净，一头鬈发，一双精明的蓝眼睛，又伶俐、又殷勤、又俊俏，镇上的姑娘们个个设法寻些差事出门，专程跑到铺子里来看他。况且他不论上手什么活计都那样麻利精熟，店主怎么也不肯放他走。
-一天，他替东家出门，到一个渔站去办事。
-潮流死死地顶着他的船，他便紧贴着岸边行船。
-
-===Original===
-All at once he saw a little ring in the rocky wall a little above high-water mark. He thought it was the sort of ring which is used for fastening boats to, so he fancied it wouldn’t do any harm to rest a bit and lay to ashore, and have a snack of something, for he had been pulling at the oars from early morn.
-But when he took hold of the ring to run his boatline through it, it fitted round his finger so tightly that he had to tug at it. He tugged, and out of the mountain side with a rush came a large drawer. It was brimful of silk neckerchiefs and women’s frippery.
-He was amazed, and began pondering the matter over.
-Then he saw what looked like rusty flakes of iron in rows right over the whole mountain side, exactly resembling the slit of his own drawer.
-
-===Chinese===
-蓦地，他看见岩壁上、略高出高潮线的地方有个小小的环。他以为那是拴船用的那号环，心想靠岸歇上一会儿、垫点吃食想必不碍事——他可是从大清早起就一直摇着桨。
-可当他攥住那环、想把船缆穿过去时，那环却紧紧箍上了他的手指，他只得使劲去拽。这一拽，山腰里哗地冲出一只大抽屉，满满当当塞着丝绸围巾和女人的花俏物件。
-他又惊又疑，琢磨起这件事来。
-接着他看见整面山坡上排着一道道铁锈色的薄片般的裂缝，同他那只抽屉的开口一模一样。
-
-===Original===
-He had now got the ring on his finger, and must needs try if it would open the other slits also. And out he drew drawer after drawer full of gold bracelets and silver bracelets, glass pearls, brooches and rings, bracelets and laced caps, yarn, nightcaps and woollen drawers, coffee, sugar, groats, tobacco pipes, buttons, hooks and eyes, knives, axes, and scythes.
-He drew out drawer after drawer; there was no end to the display they made.
-But all round about him he heard, as it were, the humming of a crowd and the tramp of sea-boots. There was a hubbub, as if they were rolling hogsheads over a bridge and hoisting sails against the wind, and out from the sea sounded the stroke of oars and the bumping of boats putting ashore.
-Then he began to have an inkling that he had laid to his boat at a mooring-ring belonging to the underground folk, and had lit right upon their landing-place where they deposited their wares.
-
-===Chinese===
-如今那环已套上了手指，他不由得想试试它能否也拉开其余的裂缝。于是一只又一只抽屉被他拉了出来，满装着金镯银镯、玻璃珠子、胸针戒指、手镯和花边帽、纱线、睡帽和绒线衬裤，还有咖啡、糖、麦米、烟斗、纽扣、衣钩搭扣、刀子、斧头和长柄镰。
-他一只接一只地往外拉抽屉，那琳琅满目的架势没有个尽头。
-可在他四周，他仿佛听见人群的嗡嗡语声和长统水手靴的踏步声。闹哄哄一片，像是有人在桥上滚着大酒桶，逆着风扯帆，海面上又传来桨声阵阵、小船靠岸的磕碰声。
-他这才隐隐明白过来：自己把船系在了地下人（the underground folk）的一个系船环上，恰好一头撞在他们存放货物的埠头。
-
-===Original===
-He stood there looking into a drawer of meerschaum pipes. They were finer than any he had thought it possible to find in the whole world.
-Then he felt, as it were, the blow of a heavy hand which tried to thrust him aside; but, at the same time, someone laughed so merrily close by. The same instant he saw a young woman in the forepart of his boat. She was leaning, with broad shoulders and hairy arms, over a meal-sack. Her eyes laughed and shot forth sparks as from a smithy in the dark, but her face was oddly pale.
-Then she vanished altogether like a vision.
-He was glad when he got down into his boat again, and pushed off and rode away.
-
-===Chinese===
-他站在那里，望着一只盛满海泡石烟斗的抽屉。那些烟斗之精美，是他原以为走遍全天下也寻不着的。
-这时他仿佛挨了一只沉甸甸的大手的一击，要把他推搡到一旁；可与此同时，近旁又有人笑得那样欢。同一瞬间，他看见自己船头站着个年轻女人。她肩膀宽阔，手臂毛茸茸的，正俯身对着一条面粉袋。她一双眼睛笑着，迸出火星，恰似黑暗中的锻炉，脸色却白得出奇。
-随后她像幻影一般，整个人没了踪影。
-等重新下到船里、撑船离岸划走，他才算高兴起来。
-
-===Original===
-But when he got out into the sound, and slackened speed a bit, he perceived that the ring still sat upon his finger.
-His first thought was to tear it off and fling it into the sea; but then it sat tighter than ever.
-It was so curiously wrought and fretted and engraved that he must needs examine it more curiously; and the longer he looked at it the stranger the gold whereof it was wrought gleamed and glistened. Turn it as he would to examine its spirals, he could never make out where they began and where they ended.
-But as he sat there and looked and looked at it, the black crackling and sparkling eyes of that pale face stood out more and more plainly before his eyes. He didn’t exactly know whether he thought her ugly or handsome﻿—the uncanny creature!
-
-===Chinese===
-可等他划出海峡，稍稍放缓速度，才发觉那环仍旧套在手指上。
-他头一个念头是把它撸下来扔进海里；可这一来它箍得反而更紧了。
-这环的做工、镂花和錾纹如此奇巧，他不由得越发好奇地端详起来；看得越久，铸环的黄金便闪发出越发古怪的光泽。他把环转来转去细察那些螺旋纹路，却怎么也辨不清它们从何处起、到何处止。
-可他坐在那里看了又看，那张苍白脸上的那双乌黑、噼啪迸着火花的眼睛，在他眼前越来越分明。他说不清自己究竟觉得她丑还是俊——那个邪气的生灵！
-
-===Original===
-The ring he now meant to keep, come what might.
-And home he rowed, and said not a word to anybody of what had happened to him.
-But from that day forth a strange restlessness came over him.
-When he was sweeping out the shop or measuring goods, he would suddenly stand there in a brown study, and fancy he was right away at the landing-stage in the mountainside, and the black woman was laughing at him over the meal-sack.
-
-===Chinese===
-这环如今他是打定主意要留下了，无论出什么事都照留不误。
-他划船回了家，对自己的遭遇一个字也没向人提起。
-可从那一天起，一种古怪的不安缠上了他。
-每逢他在铺子里扫地或是量货，会突然站住出了神，恍惚觉得自己又回到了山腰里那处埠头，那个黑眼睛的女人正伏在面粉袋上冲他笑。
-
-===Original===
-Out yonder he must needs venture once more, and put his ring to the test, though it cost him his life.
-And in the course of the summer his boat lay over at the mountainside in the selfsame place as before.
-When he had opened the drawer with his gold ring, he caught sight of the broad-shouldered woman. Her eyes sparkled, and had a wild look about them, and she peered curiously at him.
-And, every time he came, he seemed to be more expected, and she was more and more gladsome. They became quite old acquaintances, and she was always waiting for him there.
-
-===Chinese===
-他必须再到那边去闯一回，试试他的环，哪怕搭上性命也在所不惜。
-于是那年夏天，他的船又靠到了山腰下，还是原先那个地方。
-他用金环拉开抽屉后，一眼便望见那个宽肩膀的女人。她双眼灼灼放光，透着一股野气，正好奇地打量他。
-而且他每来一回，都显得更被人盼着，她也一次比一次欢喜。两人渐渐成了老相识，她总在那里等他。
-
-===Original===
-But at home he grew gloomy and silent. Yet, although he bethought him that it was all sorcery, and her arms were hairy almost like a beast’s, and although he determined and really tried to keep away, nevertheless he could not help going thither, and whenever he had been away from her a whole week, she grew quite unmanageable, and laughed and shrieked when she saw him coming again.
-And he always heard the noise and the bustle of many people all about him, but never could he see anything. It seemed to him, however, as if they all lay a little way off and pulled their boat aside for him to pass. His boat, too, was always nicely baled out, and the oars and sails righted and trimmed. The cable, too, was fastened for him whenever he came, and thrown to him whenever he went away.
-Now and then she so managed it that he caught a glimpse into their warehouses and their bright halls in the mountain side, and at such times she seemed to be enticing him after her. And then, on his way home, he would shudder. “What,” thought he, “if the mountain wall were to shut to behind me?” and every time he was right glad that he had been so far on his guard and had come off scot free.
-And now, towards autumn, he grew more at his ease. He really made up his mind to try to give up these journeys. He set to work in real earnest, so that he had no time for thought, and plunged into his business with fiery impetuosity.
-
-===Chinese===
-可回到家里，他变得阴郁而沉默。尽管他明知这一切都是妖术，明知她那双手臂毛茸茸的几乎同畜生一般，尽管他下过决心要疏远她、也当真试过，却还是身不由己地往那里跑；而每逢他离开她整整一个星期，她便撒起野来，一见他再来，又是笑又是尖叫。
-他也总能听见四下里许多人声的嘈杂忙乱，却什么也看不见。不过在他感觉里，那些人船都泊得稍远，纷纷把船挪开给他让道。他的船也总是被舀得干干净净，桨和帆都收拾停当。他一来，缆绳总替他系好；他一走，缆头又总抛到他手里。
-她不时设法让他瞥见他们的货栈和山腰里亮堂堂的厅堂，每逢这种时候，她像是在引诱他跟自己往里去。于是在回家的路上，他总会打个寒噤。「要是山壁在我背后合拢了，可怎么办？」他想；而每一回，他都庆幸自己总算存了戒心，全身而退。
-到了秋天将近，他心里安生了些。他当真打定主意，要试着戒掉这些行程。他实实在在地埋头做事，忙得无暇细想，一头扎进生意里，风风火火。
-
-===Original===
-But when Christmas-tide drew nigh with its snowflakes and darkness, such strange fancies came over him.
-Whenever he went into the dark draughty nooks and corners, he saw the strong, heavily built shape before him. She laughed and called to him, and shrieked and sent him messages by the blast. And then a strong desire came upon him.
-And one day he was unable to hold out any longer, so off he went.
-He fancied he caught a glimpse of her a long way off. She was casting huge boulders aside so as to see and follow the course of the boat, and she beckoned and greeted him through the drizzle and the mist. It was as though the current was bearing him thither all the time.
-
-===Chinese===
-可等到圣诞时节携着雪花与昏暗临近，种种古怪的念头又攫住了他。
-每当他走进那些黑暗透风的犄角旮旯，便看见那结实魁梧的身影立在眼前。她笑着唤他，尖声叫着，借风声给他捎话。于是一股强烈的欲望涌上他心头。
-终于有一天，他再也撑持不住，去了。
-他恍惚觉得远远望见了她。她正把一块块巨石搬开，好盯住船的航路、跟着船走，又在蒙蒙细雨和雾气里向他招手致意。仿佛那股潮流从头到尾都在把他往那里送。
-
-===Original===
-When he came up, the sea seethed and boiled for the crowds that were in it, though he saw them not. They waded out to him and drew his boat ashore, and steps and a bridge lay there ready for his feet. But right at the top stood she, and her breath came heavily, and she leaned towards him and drew him with those bold eyes of hers set in that face as pale as night. She went swiftly inland, looked behind her, and beckoned him after her; and then she threw open the door of an old iron safe in the midst of the wall.
-On its shelves sparkled a bridal crown, and a shining girdle and breastplate and a kirtle, and all manner of bridal finery.
-There she stood, and her breath came straining hot and heavy through her white teeth, and she smiled and ogled him archly. He felt her take hold of him, and it was as though a darkness fell around him.
-Then all at once, as if in a gleam of twilight, he saw the whole trading-place, vast and wealthy and splendid, all round about him with its haven, warehouses, and trading-ships. She stretched out her hands and pointed to it, as if she would say that he should be the lord and master of the whole of it.
-
-===Chinese===
-他到了跟前，海里的水因看不见的人众挤满而翻腾沸涌。他们涉水迎上来，把他的船拖上岸，石阶和小桥已在他脚下铺陈停当。可在最顶上站着的是她，她气息粗重，向他倾过身来，用那双嵌在夜色般苍白的脸上的泼辣眼睛牵引着他。她快步朝内陆走去，回头张望，招手唤他跟上；随后她一把推开嵌在墙当中的一座旧铁柜的门。
-柜中架子上闪耀着一顶新娘冠，还有亮闪闪的腰带、胸衣和一条长裙，以及各式各样的新娘盛装。
-她站在那里，灼热沉重的喘息从白牙间挤出来，她微笑着，俏皮地向他抛媚眼。他觉出她攫住了自己，仿佛一团黑暗当头罩了下来。
-蓦地，仿佛借着一线暮光，他看见整座商埠在四下里铺展开来，宏大、富庶、辉煌，有港湾、货栈和商船。她伸出双手朝那边一指，像是在说：这一切的主人都该是他。
-
-===Original===
-A cold shiver ran through him; he perceived that it led right into the mountain.
-And out he rushed.
-He cut the cable through with his knife, and wrenched the ring from his finger, and cast it into the sea, and off he rowed, so that the sea was like a foaming foss around him.
-When he got home to his work again, and the bustle of the Christmas season began, he felt as if he had awakened from a heavy nightmare or an evil dream. He felt so light of heart. He chatted gaily with customers over the counter, and his old life went on much the same as before. And everything he put his hand to went along as smooth as butter.
-
-===Chinese===
-一阵寒颤穿透他的全身；他看出来，这一切直通山腹。
-他夺路冲了出去。
-他用刀砍断缆绳，把环从手指上硬拧下来，抛进海里，随即拼命划船而去，划得周围的海水像一道白沫飞溅的瀑布。
-等他回到店里重新上工，圣诞季的忙碌开始时，他觉得自己仿佛从一场沉重的梦魇或邪梦中醒来，心里那样轻快。他在柜台前同顾客有说有笑，旧日的生活照旧过下去，而且他经手的每件事都顺顺当当，像抹了黄油一般。
-
-===Original===
-But the tradesman’s daughter stuck her head into the shop not once nor twice. She looked and smiled at him in shy admiration. Never had he remarked before what taking ways were hers, or noticed how bonnie and bright the lassie was, and how graceful and supple she looked as she stood in the doorway. And ever since the tradesman’s daughter had looked so strangely at him, he had no thought for anyone but her. He was always thinking what a way she had of holding her head, and how slim she looked when she walked about, and what quick and lively blue eyes she had, just like merry twinkling stars.
-He would lay awake o’ nights, and reflect upon his grievous abominable sin in lowering himself to the level of an uncanny monster, and right glad was he that he had cast the ring away.
-But on Christmas Eve, when the shop was shut and the house folks and servants were making ready for the festival in kitchen and parlour, the shopkeeper took him aside into his countinghouse. If he liked his daughter, said he, there was no impediment that he could see. Let him take heart and woo her, for it hadn’t escaped him how she was moping about all lovesick on his account. He himself, said the shopkeeper, was old, and would like to retire from business.
-The good-looking shopman did not wait to be asked twice. He wooed straightway, and, before the Christmas cheer was on the table, he got yes for an answer.
-
-===Chinese===
-而店主的女儿不止一次两次把头探进店里来。她望着他，带着羞怯的爱慕微笑。他从前竟不曾留意她有多少动人的做派，不曾看清这姑娘多么标致明媚，立在门口时身段多么优雅柔软。而自从店主女儿那样古怪地望过他一眼之后，他心里便再容不下旁人。他总想着她抬起头来时那份仪态，走动时那般苗条的身影，还有那双又快活又灵动的蓝眼睛，恰似欢欣闪烁的星辰。
-他夜里常常醒着躺在床上，反省自己自甘下贱、同一个邪异怪物厮混的深重罪愆，又庆幸自己把那只环扔掉了。
-可在圣诞前夜，铺子歇了业，家眷仆役都在厨房和厅堂里张罗过节，店主把他拉到一旁，领进账房。他说，他若中意自己的女儿，在他看来没有任何妨碍，只管壮起胆子去求亲——那闺女为他害着相思、成天蔫蔫不乐的样子，他可看在眼里。店主又说，自己上了年纪，也想告老歇业了。
-俊俏的店伙没等人劝第二遍，当即求了亲，不等圣诞大餐端上桌，便得了应允。
-
-===Original===
-Then years and years passed over them, and they thrived and prospered in house and home.
-They had pretty and clever children. He rejoiced in his wife; nothing was good enough for her, and honour and ease were her portion, both at home and abroad.
-But in the seventh year, when it was drawing towards Yuletide, such a strange restlessness came over him. He wandered about all by himself, and could find peace nowhere.
-His wife fretted and sorrowed over it. She knew not what it could be, and it seemed to her that he oddly avoided her. He would wander for hours together about the dark packhouse loft, among coffers and casks and barrels and sacks, and it was as though he didn’t like folks to come thither when he was there.
-
-===Chinese===
-此后一年又一年过去，他们家业兴旺，日子蒸蒸日上。
-他们生下漂亮伶俐的儿女。他深爱妻子，什么好东西都不嫌配不上她；无论居家在外，尊荣与安逸都是她的份内。
-可到了第七个年头，尤尔节（Yuletide）将近时，一种古怪的不安又缠上了他。他独自徘徊，到处寻不着安宁。
-妻子为此又急又愁。她不知道这能是什么缘故，只觉得他古怪地躲着自己。他会一连好几个钟头在黑黢黢的货仓阁楼里转悠，在箱柜、木桶、酒桶和货袋之间穿行，而且每当他在那里，似乎并不乐意有人前去。
-
-===Original===
-Now it chanced on the day before Little Christmas Eve31 that one of the workpeople had to fetch something from the loft.
-There stood the master, deep in thought, by one of the meal sacks, staring down on the ground before him.
-“Don’t you see the iron ring down in the floor there?” he asked.
-But the man saw no ring.
-
-===Chinese===
-恰巧在小圣诞前夜（Little Christmas Eve）31的前一天，有个伙计得上阁楼去取些东西。
-东家正站在一条面粉袋旁出神，直勾勾地盯着面前的地面。
-「你没瞧见地板里那个铁环吗？」他问。
-可那人什么环也没瞧见。
-
-===Original===
-“I see it there﻿—the earth draws,” he sighed heavily.
-On Little Christmas Eve he was nowhere to be found, nor on the day after, though they searched for him high and low, and made inquiries about him everywhere amidst the Yuletide bustle and merriment.
-But late on Christmas Eve, while they were all running about in the utmost anxiety, not knowing whether they should lay the table or not, all at once in he came through the door.
-He longed so much for both meat and drink, he said, and he was so happy and merry and jovial the whole evening through, that they all clean forgot the fright they had been in.
-
-===Chinese===
-「我看见它在那儿——大地在拉扯，」他沉沉地叹道。
-到了小圣诞前夜，他不见了踪影，第二天也不见人，尽管众人把他里里外外找了个遍，又在尤尔节的喧闹欢腾中四处打听。
-可圣诞前夜已深，众人正焦急得团团转，不知该不该摆桌开饭，他忽然一下子从门口进来了。
-他说自己又饿又渴得很，而且整晚都那样快活、欢畅、兴致勃勃，众人竟把先前受的那场惊吓忘了个干净。
-
-===Original===
-For a whole year afterwards he was chatty and sociable as before, and he made so much of his wife that it was quite absurd. He bore her in his hands, so to speak, and absolutely could not do enough for her.
-But when it drew towards Yuletide again, and the darkest time of the year, the same sort of restlessness came over him. It was as though they only saw his shadow amongst them, and he went moping about the packhouse loft again, and lingering there.
-On Little Christmas Eve the same thing happened as before﻿—he disappeared.
-His wife and the people of the house went about in a terrible way, and were filled with astonishment and alarm.
-
-===Chinese===
-此后整整一年，他照旧健谈随和，对妻子百般殷勤，殷勤得近乎离谱。可以说，他把她捧在手心里，为她做什么都嫌不够。
-可等到尤尔节又近，一年里最黑暗的时节，同样的不安又攫住了他。他们中间仿佛只见他一条影子在走动，他又闷闷不乐地在货仓阁楼里徘徊流连。
-小圣诞前夜，同先前一样的事又发生了——他不见了。
-妻子和家中上下乱作一团，又是惊愕，又是惶恐。
-
-===Original===
-And on Christmas Eve he suddenly stepped into the room again, and was merry and jovial, as he generally was. But when the lights had burnt out, and they all had gone to bed, his wife could hold her tongue no longer: she burst into tears, and begged him to tell her where he had been.
-Then he thrust her roughly from him, and his eyes shot sparks, as if he were downright crazy. He implored her, for their mutual happiness’ sake, never to ask him such a question again.
-Time went on, and the same thing happened every year.
-When the days grew dark, he moped about by himself, all gloomy and silent, and seemed bent upon hiding himself away from people; and on Little Christmas Eve he always disappeared, though nobody ever saw him go. And punctually on Christmas Eve, at the very moment when they were about to lay the table, he all at once came in at the door, happy and contented with them all.
-
-===Chinese===
-圣诞前夜，他又突然走进屋来，同往常一样欢畅快活。可等蜡烛燃尽、众人都上了床，妻子再也忍不住：她哭出声来，恳求他告诉自己，他到底去了哪里。
-他粗暴地把她推开，双眼迸出火星，简直像发了疯。他恳求她，看在两人共同幸福的份上，永远别再问他这样的问题。
-时光流转，同样的事年复一年地发生。
-天一黑下来，他便独自闷行，郁郁无言，像是存心躲开众人；每到小圣诞前夜他总会消失，尽管谁也没见他走出去。而圣诞前夜总是分毫不差，正当他们要摆桌开饭的当口，他忽然从门口进来，对一家人欢欢喜喜、心满意足。
-
-===Original===
-But just before every autumn, towards the dark days, always earlier than the year before, this restlessness came over him, and he moped about with it, moodier, and shyer of people than ever.
-His wife never questioned him; but a load of sorrow lay upon her, and it seemed to her to grow heavier and more crushing, since she seemed no longer able to take care of him, and he no longer seemed to belong to her.
-Now one year, when it was again drawing nigh to Yuletide, he began roaming about as usual, heavy and cast down; and the day before Little Christmas Eve he took his wife along with him into the packhouse loft.
-“Do you see anything there by the meal sack?” he asked.
-
-===Chinese===
-可每年秋天临近、白昼转向黑暗之时——总比前一年更早一些——这种不安便会袭来，他揣着它郁郁寡欢，比以往更阴沉，也更怕见人。
-妻子从不再多问；但悲恸压在她心头，而且似乎越来越沉、越来越教人窒息，因为她仿佛再也无法照护他，而他仿佛也不再属于她了。
-有一年，尤尔节又将临近，他照旧开始四处徘徊，心情沉重、萎靡不振；小圣诞前夜的前一天，他把妻子带在身边，一同进了货仓阁楼。
-「你瞧见面粉袋那儿有什么吗？」他问。
-
-===Original===
-But she saw nothing.
-Then he gripped her by the hand, and begged and implored her to remain, and go with him there at night. As his life was dear to him, said he, he would fain try and stay at home that day.
-In the course of the night he tightly grasped her hand time after time, and sighed and groaned. She felt that he was holding on to her, and striving hard, and with all his might, against *something*.
-When morning came, it was all over. He was happier and lighter of mood than she had seen him for a long, long time, and he remained at home.
-
-===Chinese===
-可她什么也没瞧见。
-于是他攥住她的手，恳求她、哀告她留下来，夜里随他一同守在那里。他说，性命到底还看得重，那一天他很想试着留在家里。
-夜里，他一次又一次紧紧攥住她的手，叹息呻吟。她感觉到，他是在攀住她，拼尽全力，同*某样东西*抗争。
-天亮时，一切都过去了。他比许久许久以来她见过的任何时候都更快活、更轻松，而且留在了家里。
-
-===Original===
-On that Christmas Eve there was such a hauling and a-carrying upstairs from both shop and cellar, and the candles shone till all the windowpanes sparkled again. It was the first real festival he had ever spent in his own house, he said, and he meant to make a regular banquet of it.
-But when, as the custom was, the people of the house came in one by one, and drank the healths of their master and mistress, he grew paler and paler and whiter and whiter, as if his blood were being sucked out of him and drained away.
-“The earth draws!” he shrieked, and there was a look of horror in his eyes.
-Immediately afterwards he sat there﻿—dead!
-
-===Chinese===
-那个圣诞前夜，店里和地窖里的东西一趟趟被搬上楼来，烛火烧得满窗玻璃熠熠生辉。他说，这是他头一回在自己家里过真正像样的节，他要把它办成一场正正经经的盛宴。
-可当家中上下照着习俗一个接一个进来，举杯祝主人和主母安康时，他的脸却越变越白、越变越惨，仿佛血正被从他身上吸走、抽干。
-「大地在拉扯！」他尖声叫道，眼里满是惊怖。
-紧接着，他坐在那里——死了！
-
-## The Fisherman and the Draug / 渔夫与德劳格
-
-===Original===
-On Kvalholm, down in Helgeland,4 dwelt a poor fisherman, Elias by name, with his wife Karen, who had been in service at the parson’s over at Alstad. They had built them a hut here, and he used to go out fishing by the day about the Lofotens.
-
-There could be very little doubt that the lonely Kvalholm was haunted. Whenever her husband was away, Karen heard all manner of uncanny shrieks and noises, which could mean no good. One day, when she was up on the hillside, mowing grass to serve as winter fodder for their couple of sheep, she heard, quite plainly, a chattering on the strand beneath the hill, but look over she durst not.
-
-They had a child every year, but that was no burden, for they were both thrifty, hardworking folks. When seven years had gone by, there were six children in the house; but that same autumn Elias had scraped together so much that he thought he might now venture to buy a *Sexæring*,5 and henceforward go fishing in his own boat.
-
-One day, as he was walking along with a *Kvejtepig*6 in his hand, and thinking the matter over, he unexpectedly came upon a monstrous seal, which lay sunning itself right behind a rock on the strand, and was as much surprised to see the man as the man was to see the seal. But Elias was not slack; from the top of the rock on which he stood, he hurled the long heavy *Kvejtepig* right into the monster’s back, just below the neck.
-
-===Chinese===
-在南面海尔格兰（Helgeland）4的夸尔霍尔姆（Kvalholm）岛上，住着一个穷渔夫，名叫埃利亚斯（Elias），带着妻子卡伦（Karen）——她从前在对面阿尔斯塔（Alstad）的牧师家帮过佣。两人在这里盖起一间小屋，他常年在罗弗敦（Lofoten）一带出海，按日打鱼。
-
-这孤零零的夸尔霍尔姆岛有鬼魅出没，几乎是没什么可怀疑的。每当丈夫出海在外，卡伦总听见种种阴森凄厉的尖啸与响动，决不会是什么好兆头。有一天，她正在山坡上割草，预备给家里那两只羊做过冬的饲料，忽听得山脚滩上有一片喁喁的人语，听得真真切切，可她连探头望一眼都不敢。
-
-他们年年添一个孩子，但这算不得负担，因为两口子都是节俭勤苦的人。七年过去，屋里已有六个孩子；也是那年秋天，埃利亚斯攒下了一笔钱，心想如今尽可以放手买一条塞克萨灵艇（Sexæring）5，往后就驾自家的船出去打鱼了。
-
-一天，他手里提着一杆猎鱼长叉（Kvejtepig）6，一路走着一路盘算这件事，冷不防撞见一头巨怪似的海豹，正趴在滩头一块岩石背后晒太阳，人见了海豹有多吃惊，海豹见了人就有多吃惊。可埃利亚斯手脚不慢；他站在岩顶上，抡起那杆又长又重的猎鱼长叉掷了下去，正中那怪物颈后一点的脊背。
-
-===Original===
-The seal immediately rose up on its tail right into the air as high as a boat’s mast, and looked so evilly and viciously at him with its bloodshot eyes, at the same time showing its grinning teeth, that Elias thought he should have died on the spot for sheer fright. Then it plunged into the sea, and lashed the water into bloody foam behind it. Elias didn’t stop to see more, but that same evening there drifted into the boat place on Kvalcreek, on which his house stood, a Kvejtepole, with the hooked iron head snapped off.
-
-Elias thought no more about it, but in the course of the autumn he bought his *Sexæring*, for which he had been building a little boat-shed the whole summer.
-
-One night as he lay awake, thinking of his new *Sexæring*, it occurred to him that his boat would balance better, perhaps, if he stuck an extra log of wood on each side of it. He was so absurdly fond of the boat that it was a mere pastime for him to light a lantern and go down to have a look at it.
-
-Now as he stood looking at it there by the light of the lantern, he suddenly caught a glimpse in the corner opposite, on a coil of nets, of a face which exactly resembled the seal’s. For an instant it grinned savagely at him and the light, its mouth all the time growing larger and larger; and then a big man whisked out of the door, not so quickly, however, but that Elias could catch a glimpse, by the light of the lantern, of a long iron hooked spike sticking out of his back. And now he began to put one and two together. Still he was less anxious about his life than about his boat; so he there and then sat him down in it with the lantern, and kept watch. When his wife came in the morning, she found him sleeping there, with the burnt-out lantern by his side.
-
-===Chinese===
-那海豹顿时用尾巴直立起来，蹿上半空，高得赛过船上的桅杆，一双充血的眼睛凶狠歹毒地瞪住他，一边龇出满口狞笑的牙，吓得埃利亚斯只道自己当场就要没命了。随后它一头扎进海里，在身后把海水抽打得血沫翻腾。埃利亚斯没敢多看；可就在当天傍晚，一根叉杆漂进了夸尔湾（Kvalcreek）的泊船滩——他的屋子就坐落在湾边——杆上那枚带钩的铁头已经折断了。
-
-埃利亚斯没再把这事放在心上，那年秋天他买下了那条塞克萨灵艇；为了它，他整整一个夏天都在搭建一间小小的船棚。
-
-一天夜里，他躺着睡不着，想着他那条新塞克萨灵艇，忽然想到：若是往船的两舷各绑上一根木料，船兴许会走得更稳。他对这条船爱得近乎痴傻，点起灯笼下去看它一眼，对他简直是桩消遣。
-
-这会儿他正提着灯笼站在那儿端详，忽然瞥见对面角落里的一堆渔网上有一张脸，同那海豹的脸一模一样。有一瞬间，它朝他和灯光凶恶地咧着嘴，那张嘴越张越大、越张越大；随即一个大个子男人嗖地窜出门去——不过还不算快，埃利亚斯借着灯光，看清他背上戳出一根长长的带钩铁尖。这一来，他渐渐把前后的事串到了一处。只是比起性命，他更挂心他的船；于是他当即在船里坐下，提着灯笼守夜。早晨妻子来时，只见他睡在船里，身边横着一盏燃尽的灯笼。
-
-===Original===
-One morning in January, while he was out fishing in his boat with two other men, he heard, in the dark, a voice from a skerry at the very entrance of the creek. It laughed scornfully, and said, “When it *comes to a Fembøring*,7 Elias, look to thyself!”
-
-But there was many a long year yet before it *did* come to that; but one autumn, when his son Bernt was sixteen, Elias knew he could manage it, so he took his whole family with him in his boat to Ranen,8 to exchange his *Sexæring* for a Fembøring. The only person left at home was a little Finn girl, whom they had taken into service some few years before, and who had only lately been confirmed.
-
-Now there was a boat, a little Fembøring, for four men and a boy, that Elias just then had his eye upon﻿—a boat which the best boat-builder in the place had finished and tarred over that very autumn. Elias had a very good notion of what a boat should be, and it seemed to him that he had never seen a Fembøring so well built *below* the waterline. *Above* the waterline, indeed, it looked only middling, so that, to one of less experience than himself, the boat would have seemed rather a heavy goer than otherwise, and anything but a smart craft.
-
-Now the boat-master knew all this just as well as Elias. He said he thought it would be the swiftest sailer in Ranen, but that Elias should have it cheap, all the same, if only he would promise one thing, and that was, to make no alteration whatever in the boat, nay, not so much as adding a fresh coat of tar. Only when Elias had expressly given his word upon it did he get the boat.
-
-===Chinese===
-一月里一个早晨，他同另外两个人驾船出海打鱼，昏暗里，他听见海湾口子上一座礁石那儿传来一个声音。那声音冷冷地笑了，说道：“等到用上芬伯艇（Fembøring）7的那天，埃利亚斯，你可要当心自己！”
-
-可离那一天还远着呢，一晃就是许多年；直到有一年秋天，儿子贝恩特（Bernt）满了十六岁，埃利亚斯知道自家撑得起这条船了，便带上全家驾船去拉嫩（Ranen）8，要把塞克萨灵艇换成一条芬伯艇。家里只留下一个芬恩小姑娘，是几年前他们雇来帮工的，也才新近行了坚信礼。
-
-拉嫩那儿正有一条现成的船，一条小小的芬伯艇，坐四个大人带一个孩子正合适，埃利亚斯一早就相中了——这船是本地最好的船匠那年秋天刚刚造好、刷过柏油的。埃利亚斯于船的品性极有眼力，他觉得从没见过哪条芬伯艇的水线以下造得这样好。水线以上嘛，倒确实只算平平，落在不如他有经验的人眼里，这船未免显得笨重迟缓，怎么瞧也算不上一条灵巧的快船。
-
-这些底细，那船匠同埃利亚斯一样心里透亮。他说，这船想必会是拉嫩顶快的帆船，不过埃利亚斯照样可以便宜些把它买下，只要他应承一件事：无论怎样，不得对船做半点改动，连新刷一遍柏油也不行。直到埃利亚斯当面郑重许下诺言，船才归了他。
-
-===Original===
-But “yon laddie”9 who had taught the boat-master how to build his boats so cunningly *below* the waterline﻿—*above* the waterline he had had to use his native wits, and they were scant enough﻿—must surely have been there beforehand, and bidden him both sell it cheaply, so that Elias might get it, and stipulate besides that the boat should not be looked at too closely. In this way it escaped the usual tarring fore and aft.
-
-Elias now thought about sailing home, but went first into the town, provided himself and family with provisions against Christmas, and indulged in a little nip of brandy besides. Glad as he was over the day’s bargain, he, and his wife too, took an extra drop in their e’en, and their son Bernt had a taste of it too.
-
-After that they sailed off homewards in their new boat. There was no other ballast in the boat but himself, his old woman, the children, and the Christmas provisions. His son Bernt sat by the mainsheet; his wife, helped by her next eldest son, held the sail-ropes; Elias himself sat at the rudder, while the two younger brothers of twelve and fourteen were to take it in turns to bail out.
-
-They had eight miles of sea to sail over, and when they got into the open, it was plain that the boat would be tested pretty stiffly on its first voyage. A gale was gradually blowing up, and crests of foam began to break upon the heavy sea.
-
-===Chinese===
-可是，教会那船匠把船的水线以下造得那般精巧的那位“小哥”9——水线以上的部分，他就只好凭自己天生的机灵了，而那点机灵也实在有限——想必是预先到过那里，既吩咐他把船贱卖，好叫埃利亚斯买到手，又特意言明这船不可细看。这样一来，它便躲过了从船头到船尾照例该刷的那遍柏油。
-
-这时埃利亚斯想着该扬帆回家了，但先进了一趟城，给全家置办下过圣诞的口粮，自己也偷着灌了一小盅白兰地。这一天的买卖做得顺心，他高兴，连他老婆也一样，晚间两人都多饮了一盅，儿子贝恩特也沾了一点。
-
-随后他们便驾着新船往家驶去。船上除了他自己、老伴、孩子们和圣诞节的口粮，再没有别的压舱物。儿子贝恩特坐在主帆索旁；妻子带着次大的儿子牵住帆索；埃利亚斯自己掌舵；十二岁和十四岁的两个小儿子轮流舀水。
-
-他们要横渡八英里的海面，一驶进外海就看得明白：这条船头一趟出航，就要经受硬邦邦的考验了。大风渐渐刮起来，沉沉的海面上，浪头开始炸开白沫。
-
-===Original===
-And now Elias saw what sort of a boat he really had. She skipped over the waves like a sea-mew; not so much as a splash came into the boat, and he therefore calculated that he would have no need to take in all his clews10 against the wind, which an ordinary Fembøring would have been forced to do in such weather.
-
-Out on the sea, not very far away from him, he saw another Fembøring, with a full crew, and four clews in the sail, just like his own. It lay on the same course, and he thought it rather odd that he had not noticed it before. It made as if it would race him, and when Elias perceived that, he could not for the life of him help letting out a clew again.
-
-And now he went racing along like a dart, past capes and islands and rocks, till it seemed to Elias as if he had never had such a splendid sail before. Now, too, the boat showed itself what it really was, the best boat in Ranen.
-
-The weather, meantime, had become worse, and they had already got a couple of dangerous seas right upon them. They broke in over the mainsheet in the forepart of the boat where Bernt sat, and sailed out again to leeward near the stern.
-
-===Chinese===
-这下埃利亚斯可看出他这条船真正的斤两了。它像海鸥一样掠过浪头，船里连一星水花也溅不进来；他因此盘算着，不必把迎风的帆角索（clews）10尽数收起——换作一条寻常的芬伯艇，碰上这种天气是非收不可的。
-
-外海上，离他不远，他望见又一条芬伯艇，水手满员，帆上张着四个帆角，同他的一模一样。它走的同一航道；他先前竟没有留意到，心想这可有点蹊跷。那船摆出一副要同他较量的架势，埃利亚斯一见，说什么也忍不住，又放开了一个帆角。
-
-于是他像一枝离弦的镖似的破浪疾驰，掠过一座座海角、岛屿和礁石，埃利亚斯只觉得这辈子从没驶过这样痛快的一程。这时，这条船也露出了它的本来面目：拉嫩最好的船。
-
-这当儿天候愈来愈坏，已经有两个险恶的大浪劈头压了下来。浪头从船头贝恩特坐着的主帆索上方灌进船里，又从船尾的下风面涌了出去。
-
-===Original===
-Since the gloom had deepened, the other boat had kept almost alongside, and they were now so close together that they could easily have pitched the baling-can from one to the other.
-
-So they raced on, side by side, in constantly stiffer seas, till nightfall, and beyond it. The fourth clew ought now to have been taken in again, but Elias didn’t want to give in, and thought he might bide a bit till they took it in in the other boat also, which they needs *must* do soon. Ever and anon the brandy-flask was brought out and passed round, for they had now both cold and wet to hold out against.
-
-The sea-fire, which played on the dark billows near Elias’s own boat, shone with an odd vividness in the foam round the other boat, just as if a fire-shovel was ploughing up and turning over the water. In the bright phosphorescence he could plainly make out the rope-ends on board her. He could also see distinctly the folks on board, with their sou’westers on their heads; but as their larboard side lay nearest, of course they all had their backs towards him, and were well-nigh hidden by the high heeling hull.
-
-Suddenly a tremendous roller burst upon them. Elias had long caught a glimpse of its white crest through the darkness, right over the prow where Bernt sat. It filled the whole boat for a moment, the planks shook and trembled beneath the weight of it, and then, as the boat, which had lain half on her beam-ends, righted herself and sped on again, it streamed off behind to leeward.
-
-===Chinese===
-天色黑透之后，那条船就一直几乎并排贴着走；如今两条船挨得那样近，连舀水的瓢都能从这条轻而易举地抛到那条上去。
-
-他们就这样并排疾驰，闯过一浪高过一浪的海面，直到入夜，入夜之后又许久。这时本该把第四个帆角也收起来了，可埃利亚斯不肯服输，心想不妨再撑一撑，等那条船先收——他们迟早是非收不可的。白兰地酒瓶不时掏出来传上一圈，因为此刻他们又要抗寒，又要耐湿。
-
-海上的磷火在埃利亚斯自己船边的黑浪上明灭不定，而在那条船四周的浪沫里，却亮得出奇，仿佛一把烧红的火铲正在犁开海水、上下翻搅。借着明亮的磷光，他能清清楚楚辨认出那船上的绳头；船上的人也看得分明，一个个头戴油布帽；只是他们的左舷朝着这边，自然全都背对着他，又让高高倾斜的船身遮去了大半。
-
-蓦地，一堵骇人的巨浪向他们砸了下来。埃利亚斯老早就透过黑暗望见它雪白的浪峰，正悬在船头贝恩特坐处的上方。刹那间整条船都灌满了水，船板在浪的重压下震颤摇撼；随后，先前侧倾得几乎立起的船身重新挣正，又向前飞驶，海水便打船尾的下风面奔泻而去。
-
-===Original===
-While it was still upon him, he fancied he heard a hideous yell from the other boat; but when it was over, his wife, who sat by the shrouds, said, with a voice which pierced his very soul: “Good God, Elias! the sea has carried off Martha and Nils!”﻿—their two youngest children, the first nine, the second seven years old, who had been sitting in the hold near Bernt. Elias merely answered: “Don’t let go the lines, Karen, or you’ll lose yet more!”
-
-They had now to take in the fourth clew, and, when this was done, Elias found that it would be well to take in the fifth and last clew too, for the gale was ever on the increase; but, on the other hand, in order to keep the boat free of the constantly heavier seas, he dare not lessen the sail a bit more than he was absolutely obliged to do; but they found that the scrap of sail they could carry gradually grew less and less. The sea seethed so that it drove right into their faces, and Bernt and his next eldest brother Anthony, who had hitherto helped his mother with the sail-lines, had, at last, to hold in the yards, an expedient one only resorts to when the boat cannot bear even the last clew﻿—here the fifth.
-
-The companion boat, which had disappeared in the meantime, now suddenly ducked up alongside again, with precisely the same amount of sail as Elias’s boat; but he now began to feel that he didn’t quite like the look of the crew on board there. The two who stood and held in the yards (he caught a glimpse of their pale faces beneath their sou’westers) seemed to him, by the odd light of the shining foam, more like corpses than men, nor did they speak a single word.
-
-A little way off to larboard he again caught sight of the high white back of a fresh roller coming through the dark, and he got ready betimes to receive it. The boat was laid to with its prow turned aslant towards the on-rushing wave, while the sail was made as large as possible, so as to get up speed enough to cleave the heavy sea and sail out of it again. In rushed the roller with a roar like a foss; again, for an instant, they lay on their beam ends; but, when it was over, the wife no longer sat by the sail ropes, nor did Anthony stand there any longer holding the yards﻿—they had both gone overboard.
-
-===Chinese===
-浪头还压在身上的当儿，他恍惚听见那条船上传来一声毛骨悚然的嚎叫；浪头过去，坐在桅索旁的妻子开了口，那声音直扎进他的心窝：“老天爷，埃利亚斯！海把玛尔塔（Martha）和尼尔斯（Nils）卷走了！”——那是他们顶小的一对孩子，大的九岁，小的七岁，方才就坐在贝恩特跟前的船舱里。埃利亚斯只答了一句：“别松手里的绳子，卡伦，不然你还要失去更多！”
-
-这下第四个帆角不得不收了；收完之后，埃利亚斯觉得最好把第五个、也就是最后一个帆角也收起来，因为风势还在一阵猛过一阵；可另一方面，要叫船避开越来越沉的大浪，帆又一丝一毫不敢多减，除非万不得已；然而他们发现，兜得住的那一角帆越缩越小。海水沸腾着直扑到他们脸上，贝恩特和先前一直帮母亲牵帆索的次兄安东尼（Anthony），到后来只得死死压住帆桁——这一招，不到船连最后一个帆角都吃不住的时候是决不用的，这里说的正是第五个。
-
-方才不见了的那条同伴船，忽然又蹿了上来贴在他旁边，帆面张得同埃利亚斯的船分毫不差；可他如今渐渐觉得，那条船上水手的模样，越瞧越叫人心里发毛。站着压帆桁的那两个（他瞥见他们油布帽底下苍白的脸），在闪亮浪沫的那股怪光里，他瞧着不像活人，倒像死尸，而且一句话也不说。
-
-左舷外不远，他又望见一个新的巨浪，高耸的白背从黑暗里滚滚而来，他及早摆好了迎它的架势。船头斜对着迎面冲来的浪受定，帆面尽量张开，好攒足速度劈开沉重的浪头，再从浪里冲出去。那巨浪挟着瀑布般的轰响直灌过来；他们又有一瞬间侧倾得几乎立起；可浪头过去，妻子已不在帆索旁坐着，安东尼也不在原地压着帆桁了——两个人都翻下海去了。
-
-===Original===
-This time also Elias fancied he heard the same hideous yell in the air; but in the midst of it he plainly heard his wife anxiously calling him by name. All that he said when he grasped the fact that she was washed overboard, was, “In Jesus’ Name!” His first and dearest wish was to follow after her, but he felt at the same time that it became him to save the rest of the freight he had on board, that is to say, Bernt and his other two sons, one twelve, the other fourteen years old, who had been baling out for a time, but had afterwards taken their places in the stern behind him.
-
-Bernt had now to look to the yards all alone, and the other two helped as best they could. The rudder Elias durst not let slip, and he held it fast with a hand of iron, which continuous exertion had long since made insensible to feeling.
-
-A moment afterwards the comrade boat ducked up again: it had vanished for an instant as before. Now, too, he saw more of the heavy man who sat in the stern there in the same place as himself. Out of his back, just below his sou’wester (as he turned round it showed quite plainly), projected an iron spike six inches long, which Elias had no difficulty in recognising again. And now, as he calmly thought it all over, he was quite clear about two things: one was that it was the Draug11 itself which was steering its half-boat close beside him, and leading him to destruction; the other was that it was written in heaven that he was to sail his last course that night. For he who sees the Draug on the sea is a doomed man. He said nothing to the others, lest they should lose heart, but in secret he commended his soul to God.
-
-During the last hour or so he had been forced out of his proper course by the storm; the air also had become dense with snow; and Elias knew that he must wait till dawn before land could be sighted. Meanwhile he sailed along much the same as before. Now and then the boys in the stern complained that they were freezing; but, in the plight they were now in, that couldn’t be helped, and, besides, Elias had something else to think about. A terrible longing for vengeance had come over him, and, but for the necessity of saving the lives of his three lads, he would have tried by a sudden turn to sink the accursed boat which kept alongside of him the whole time as if to mock him; he now understood its evil errand only too well. If the *Kvejtepig*12 could reach the Draug before, a knife or a gaff might surely do the same thing now, and he felt that he would gladly have given his life for one good grip of the being who had so mercilessly torn from him his dearest in this world and would fain have still more.
-
-===Chinese===
-这一回，埃利亚斯又恍惚听见空中那同一声毛骨悚然的嚎叫；可嚎叫声里，他分明听见妻子焦灼地唤着他的名字。待他明白她已被卷下海去，他只说了一句：“以耶稣之名！”他头一个、也是顶恳切的心愿，就是随她一同去；可他同时又觉得，自己理当救下船上余下的这一船性命——就是说，贝恩特和另外两个儿子，一个十二岁、一个十四岁，他俩舀了一阵子水，后来便坐到了他身后的船尾里。
-
-如今贝恩特只得独自一人照管帆桁，那两个弟弟尽力帮衬。舵，埃利亚斯是一刻不敢撒手的，他用一只铁打般的手死死攥住，长久的用力早已叫那只手失了知觉。
-
-过了片刻，那条同伴船又蹿了上来：它同先前一样，转瞬又没影了。这一回，坐在那条船尾里、同他自己位置一般无二的那个沉甸甸的汉子，他也看得更清楚了。那汉子的背上，油布帽底下一点（他一转身便露得分明），戳出一根六英寸长的铁尖，埃利亚斯一眼就认出了它。此刻他把前后种种从容想了一遍，对两件事已是一清二楚：其一，正是德劳格（Draug）11本人，驾着它那半条船紧贴在他身旁，一路引他走向毁灭；其二，天上早已写定，他今夜要走完最后一程航路了。因为在海上见着德劳格的人，都是命里注定要死的人。他什么也没对孩子们说，免得他们丧胆，只暗暗把自己的灵魂交托给上帝。
-
-这最后一两个钟头里，他被风暴逼离了原定的航线；空中又稠稠地下起雪来；埃利亚斯知道，天亮以前是望不见陆地的。他便照旧朝前行驶。船尾的孩子们不时抱怨说冻僵了；可眼下的境地，这也无从可想，何况埃利亚斯另有一桩心事。一股可怕的复仇的渴望攫住了他，若不是还要救三个儿子的性命，他早想猛地一转舵，把那条一路紧跟着他、仿佛存心嘲弄他的该死的船撞沉到海底去；如今他算是把它的歹毒用意看得透亮。当初猎鱼长叉（Kvejtepig）12 既然够得着德劳格，如今一把刀、一杆搭钩想必也照样使得；他觉得，只要能攥住那个家伙一回——就是那个把他今世至亲无情夺走、还嫌不足的家伙——就是拿命去换，他也甘心。
-
-===Original===
-At three or four o’clock in the morning they saw coming upon them through the darkness a breaker of such a height that at first Elias thought they must be quite close ashore near the surf swell. Nevertheless, he soon recognised it for what it really was﻿—a huge billow. Then it seemed to him as if there was a laugh over in the other boat, and something said, “There goes thy boat, Elias!” He, foreseeing the calamity, now cried aloud: “In Jesus’ Name!” and then bade his sons hold on with all their might to the withy-bands by the rowlocks when the boat went under, and not let go till it was above the water again. He made the elder of them go forward to Bernt; and himself held the youngest close by his side, stroked him once or twice furtively down the cheeks, and made sure that he had a good grip. The boat, literally buried beneath the foaming roller, was lifted gradually up by the bows and then went under. When it rose again out of the water, with the keel in the air, Elias, Bernt, and the twelve-year-old Martin lay alongside, holding on by the withy-bands; but the third of the brothers was gone.
-
-They had now first of all to get the shrouds on one side cut through, so that the mast might come to the surface alongside instead of disturbing the balance of the boat below; and then they must climb up on the swaying bottom of the boat and stave in the keyholes, to let out the air which kept the boat too high in the water, and so ease her. After great exertions they succeeded, and Elias, who had got up on the top first, now helped the other two up after him.
-
-There they sat through the long dark winter night, clinging convulsively on by their hands and knees to the boat’s bottom, which was drenched by the billows again and again.
-
-After the lapse of a couple of hours died Martin, whom his father had held up the whole time as far as he was able, of sheer exhaustion, and glided down into the sea. They had tried to cry for help several times, but gave it up at last as a bad job.
-
-===Chinese===
-凌晨三四点钟，他们望见黑暗中一道浪墙朝他们压来，高得吓人，起初埃利亚斯还当是离岸已经很近、到了拍岸浪的地界了。可他随即认出了那究竟是什么——一个滔天的巨浪。这时他仿佛觉得那边的船上有哄笑，有个声音说：“你的船完了，埃利亚斯！”他预感到大祸临头，高声喊道：“以耶稣之名！”随即吩咐儿子们：船往下沉的时候，拼死攥住桨耳旁的柳条箍，船身重新露出水面以前，决不许撒手。他叫大些的那个到船头贝恩特身边去；自己把顶小的紧紧拢在身旁，偷偷在他脸颊上摸了一两把，确信他攥牢了。船被翻滚的白浪整个埋住，先是船头渐渐抬起，随即沉了下去。待它再冒出水面，龙骨朝天，埃利亚斯、贝恩特和十二岁的马丁（Martin）扒着柳条箍浮在旁边；第三个兄弟却不见了。
-
-眼下他们先得割断一侧的桅索，好教桅杆浮到船边上来，免得在水底下牵掣船身的平衡；然后还得上那摇晃的船底，凿开桨孔，放出憋在船里的空气——正是那股空气把船顶得太高——好教它沉着些。费了好大的力气，他们办成了；埃利亚斯先爬上船顶，再把另外两个一个个拉了上去。
-
-他们就这样坐在那儿，熬过漫长黑暗的冬夜，双手和膝头死死扣住船底，任凭巨浪一遍又一遍浇透。
-
-约莫两个钟头之后，马丁死了——父亲一直竭尽全力托着他——他是纯粹耗竭而死的，从船底滑进了海里。他们几次想喊救命，末了知道无济于事，也就作罢了。
-
-===Original===
-Whilst they two thus sat all alone on the bottom of the boat, Elias said to Bernt he must now needs believe that he too was about to be “along o’ mother!”13 but that he had a strong hope that Bernt, at any rate, would be saved, if he only held out like a man. Then he told him all about the Draug, whom he had struck below the neck with the *Kvejtepig*, and how it had now revenged itself upon him, and certainly would not forbear till it was “quits with him.”
-
-It was towards nine o’clock in the morning when the grey dawn began to appear. Then Elias gave to Bernt, who sat alongside him, his silver watch with the brass chain, which he had snapped in two in order to drag it from beneath his closely buttoned jacket. He held on for a little time longer, but, as it got lighter, Bernt saw that his father’s face was deadly pale, his hair too had parted here and there, as often happens when death is at hand, and his skin was chafed off his hands from holding on to the keel. The son understood now that his father was nearly at the last gasp, and tried, so far as the pitching and tossing would allow it, to hold him up; but when Elias marked it, he said, “Nay, look to thyself, Bernt, and hold on fast. I go to mother﻿—in Jesus’ Name!” and with that he cast himself down headlong from the top of the boat.
-
-Everyone who has sat on the keel of a boat long enough knows that when the sea has got its own it grows much calmer, though not immediately. Bernt now found it easier to hold on, and still more of hope came to him with the brightening day. The storm abated, and, when it got quite light, it seemed to him that he knew where he was, and that it was outside his own homestead, Kvalholm, that he lay driving.
-
-He now began again to cry for help, but his chief hope was in a current which he knew bore landwards at a place where a headland broke in upon the surge, and there the water was calmer. And he did, in fact, drive closer and closer in, and came at last so near to one of the rocks that the mast, which was floating by the side of the boat all the time, surged up and down in the swell against the sloping cliff. Stiff as he now was in all his limbs from sitting and holding on, he nevertheless succeeded, after a great effort, in clambering up the cliff, where he hauled the mast ashore, and made the Fembøring fast.
-
-===Chinese===
-两人就这样孤零零坐在船底上，埃利亚斯对贝恩特说：如今他不能不信，自己也快要“到妈妈身边去了”13；可他抱着一个强烈的指望——贝恩特总归会得救的，只要他像个男子汉那样撑住。接着他把德劳格的事原原本本讲给他听：他怎样用猎鱼长叉掷中它的颈后，它如今怎样向他报仇，而且不闹到同他“两讫”，是决计不肯罢休的。
-
-早晨将近九点，灰蒙蒙的曙色初现。埃利亚斯把那块拴着黄铜链的银表交给坐在身旁的贝恩特——为了把表从扣得严严实实的衣襟底下拽出来，他把表链扯成了两截。他又撑持了一会儿；可天色渐亮，贝恩特看见父亲的脸白得吓人，头发也一绺绺地散竖起来——人临死时常常这样——手上攥龙骨攥得皮都磨掉了。儿子明白父亲已是最后一口气，便在颠簸抛掷容许的限度里往上托住他；埃利亚斯察觉了，说道：“别管我，贝恩特，你自己攥紧了。我到妈妈那儿去——以耶稣之名！”说完，他就头朝下，从船顶纵身跃进了海里。
-
-凡是在船的龙骨上坐过够久的人都知道：海一旦称了心愿，便会安静许多，虽说不是立刻就静。贝恩特觉得攥得住些了，天越亮，心里的指望也越多。风暴减退了；等到大亮，他觉得自己认出了这是哪儿——他漂流的地方，正是自家夸尔霍尔姆岛屋子的外海。
-
-他又喊起救命来；可他最大的指望寄托在一股水流上——他知道，在一处海角楔进激浪的地方，那股水是朝岸流的，那里的浪也平静些。他也果然越漂越近，末了离一块礁石那样近，一直漂在船边的桅杆，在涌浪里贴着陡斜的石壁上下磕碰。他坐了这半天，又一路死攥着不放，四肢早已僵了，可他还是拼尽力气攀上了石壁，把桅杆拖上岸，把芬伯艇牢牢拴住。
-
-===Original===
-The Finn girl, who was alone in the house, had been thinking, for the last two hours, that she had heard cries for help from time to time, and as they kept on she mounted the hill to see what it was. There she saw Bernt up on the cliff, and the overturned Fembøring bobbing up and down against it. She immediately dashed down to the boat-place, got out the old rowing-boat, and rowed along the shore and round the island right out to him.
-
-Bernt lay sick under her care the whole winter through, and didn’t go a fishing all that year. Ever after this, too, it seemed to folks as if the lad were a little bit daft.
-
-On the open sea he never would go again, for he had got the sea-scare. He wedded the Finn girl, and moved over to Malang, where he got him a clearing in the forest, and he lives there now, and is doing well, they say.
-
-===Chinese===
-那个独自守屋的芬恩姑娘，前两个钟头里一直觉得不时听见呼救声；那声音既不停歇，她便登上山坡去看个究竟。她望见贝恩特在高高的石壁上，翻扣的芬伯艇贴着石壁一起一伏地颠动。她立刻飞奔下到泊船滩，拖出那条旧划艇，沿岸划着，绕过岛子，一直划到他跟前。
-
-整个冬天，贝恩特都在她的照料下养病，那一年没再出海打鱼。打这以后，人们也总觉得这小伙子有几分疯傻。
-
-外海他是再也不肯去了，他落下了恐海的病根。他娶了那个芬恩姑娘，搬到马朗（Malang）去，在林子里垦出一片生地。如今他还住在那儿，日子过得不错——人们这么说。
-
-## The Grey / 灰马
-
-===Original===
-
-Near the Nordfjord is a mountain called Birkberg, on whose slope, almost like pictures on a wall, hang the small buildings of the farm of Strömshagen. Through the ravine below rushes a wild mountain torrent, over which a few unhewn logs serve as a bridge for man and horse. On the opposite side, farther down, on more level ground, is the Evjenfarm,1 which takes its name from the river that here rests from its mad career in a little bay sheltered by birch-trees.
-
-A short distance from the bridge over the ravine, behind the hill, there was, at the time our story begins, a piece of land overgrown with bushes, which for years had been the cause of dispute between the two farms. The road to it had been barred by Jon Evjen2 twenty years before with three hedges, which looked very dry and fragile, it is true, but were recognized by the law as a sign of possession authenticated by years, and the land was given to Evjen.
-
-This lawsuit impoverished the owner of Strömshagen, who dying left the estate, loaded with debt, to his widow and son Gjermund, a lad of twenty-two. He was a sturdy youth, with dark hair, heavy eyebrows, and a full, but clever, intelligent face. His fault was a proneness to sudden fits of anger, and a readiness to assert his rights with his fist, when fair words might have served his purpose. Besides, he was much prouder than he seemed, and in trading often thought that people would hardly have dared take advantage of him, if he had been a rich landowner.
-
-An air of prosperity pervaded Evjen. The oldest daughter’s name was Sigrid; she was tall, fair, remarkably beautiful, and moreover very skilful in household work, with a quiet manner in which was a certain innate dignity. Whenever she spoke, her words were kind and sensible; she had the ruling voice in the family council. Everyone said she looked like the heiress of a large estate, and there was no lack of suitors who offered them, but she refused all proposals. Her parents were displeased: either she did not wish to marry at all, or she showed less wisdom in this matter than in other things; but they let her have her will. Yet when one Sunday, on the way home from church, three of the richest peasants, who had vainly asked for Sigrid’s hand, walked stiffly and proudly past them, old Jon Evjen could not help saying, “it seemed to him she would reject all her suitors till there was nobody left except that brawler Gjermund Strömshagen, who could scarcely support himself on his farm.” At these words Sigrid grew scarlet and left the room. When she returned, it was evident that she had been weeping. Jon guessed that it was on account of his reproof, and almost regretted it, but said nothing.
-
-===Chinese===
-
-北峡湾（Nordfjord）附近有一座山，名叫比尔克山（Birkberg），山坡上，斯特伦斯哈根农庄（Strömshagen）的几栋小屋仿佛挂在墙上的一幅幅画。山下深谷里奔涌着一条狂野的山涧，几根未经斧凿的原木横在其上，权作人马通行的桥。对面再往下、地势平缓些的地方，是埃维延农庄（Evjenfarm）1——庄名得自那条河：一路狂奔的河水到这儿歇下脚来，泊在桦树掩映的一方小湾里。
-
-故事开始的时候，谷上小桥过去不远、山冈背后，有一片灌木丛生的地，多年来一直是两家农庄争讼的根由。二十年前，约恩·埃维延（Jon Evjen）2用三道树篱拦断了通往那片地的路。那三道篱笆瞧着确实又干枯又脆薄，可法律认它是经年坐实的占地凭据，那片地便判给了埃维延。
-
-这场官司把斯特伦斯哈根的主人拖穷了。他死后，留给遗孀和儿子耶尔蒙德（Gjermund）的，是一份债务缠身的产业。耶尔蒙德那年二十二岁，是个壮实的小伙子，黑头发，浓眉毛，一张丰满却机敏聪明的脸。他的毛病是容易突然动怒，本可以好言了结的事，偏要抡拳头来主张自己的权利。再者，他比看上去骄傲得多，做买卖时常想：倘若自己是个有钱的庄主，人家未必敢这样占他的便宜。
-
-埃维延家却是一派兴旺气象。大女儿名叫西格丽德（Sigrid），高挑白皙，美貌出众，操持家务又十分能干，沉静的举止里自有一份天生的庄重。她开口说话时，言语总是和气在理；家里议事，说话算数的是她。人人都说她像大户人家的继承人，上门求亲的着实不少，可她一概回绝了。她爹娘心里不痛快：她要么压根儿不想嫁人，要么在这件事上不如别的事有见识；不过他们还是由着她。可是有一个礼拜天，从教堂回家的路上，三户曾求亲而不得的最有钱的农家，挺胸凸肚、神气活现地从他们身边走过，老约恩·埃维延忍不住说：照他看，她要这样把求亲的一个个都回绝下去，最后剩下的就只有那个打架佬耶尔蒙德·斯特伦斯哈根了，他那份产业连自己都快养不活了。西格丽德听了这话涨红了脸，起身出了屋。等她回来，一看便知她哭过。约恩猜是为了他那番责备，几乎有点后悔，可什么也没说。
-
-===Original===
-
-Gjermund and Sigrid had often played together as children; they had met sometimes above by the bridge, sometimes below on the level shore of the bay. Their parents, however, had been less intimate, as they were not related, and their summer pastures were far away from each other. The farms, too, were not so near as would probably be supposed at the first glance, for the real bridge over the river was much farther below, at a place where the road from Evjen turned down to the fjord. Only a foot or bridle path led to it from Strömshagen.
-
-The children, however, as has already been mentioned, had often played together. When Sigrid, who was three years younger, appeared under the birches on the shore, Gjermund was soon standing with his fishing-rod on the other side. From a cliff, beneath which the stream was somewhat narrower, he could swing himself by the aid of his pole to the lower side; there he built houses for her and made ponds, till it was time for him to return home across the lore bridge. She went with him to that point, but was forbidden to cross. It would be dangerous, her father said, and besides she had nothing to do on the other side.
-
-When the lawsuit came they met more rarely, but always had an eye on each other, even when in course of time they grew up. The Birkberg is so much higher than the Evje alp, that Gjermund could overlook it; in summer he looked like a mere speck on the rocks, but she could distinguish him. Besides Gjermund was an active hunter, and they often met out of doors; then there was always a great deal to be said. On the way to church the opportunity was less favorable, but even then they frequently found means to exchange a few words.
-
-At this time Gjermund had a grey horse, of which he was not a little proud. It was uncommonly well-formed, with a broad chest, slender limbs, and a graceful head, with large eyes, and small, pointed ears. It had been raised on the estate from a foal, was now eight years old, and on account of its color always called “the Grey.”
-
-===Chinese===
-
-小时候，耶尔蒙德和西格丽德常在一处玩耍；他们有时在上头桥边相会，有时在下头小湾平坦的岸边。两家的爹娘却不怎么亲近，一来不是亲戚，二来两家的夏季牧场相隔很远。两座农庄也并不像乍一看那么近，因为河上真正的那座桥远在下游，在埃维延的大路拐向峡湾的地方。从斯特伦斯哈根到那里，只通一条步行骑马的小径。
-
-不过前面说过，两个孩子是常在一处玩的。小三岁的西格丽德一在岸边桦树下露面，耶尔蒙德很快便拿着钓竿站到对岸去了。有一处崖石，底下的河面略窄，他撑着钓竿一荡，就能荡到下游那一侧；他在那里替她搭房子、垒水池，直到该踩着原木桥回家的时候。她总陪他走到那地方，却不许过河。她父亲说，过去太危险，再说她到对岸去也没什么事可做。
-
-官司一起，两人见面就少了，可彼此总留着一双眼，后来长大了也是如此。比尔克山比埃维延的高山草场高出许多，耶尔蒙德从山上能望尽那边；夏天他成了岩壁上的一个小点，她却认得出他来。再说耶尔蒙德是个勤快的猎手，两人常在野外碰上，碰上了总有许多话可说。上教堂的路上机会差些，可即便那样，他们也常能寻着法子交换几句言语。
-
-这时候耶尔蒙德有一匹灰马，他颇引以为豪。那马生得出奇地好：胸膛宽阔，四肢修长，头颅俊秀，眼睛大，耳朵小而尖。它从小驹起就在庄里养大，如今八岁了，因为毛色，一直被唤作“灰马”。
-
-===Original===
-
-It was always a pleasure to Gjermund when the Grey, escaping from the mountain, neighed at the gate. The animal occasionally made such excursions, to see how matters were progressing at home; it was sure of getting a handful of salt, or some special dainty. It usually trotted to the stable door, accompanied by a barking dog, thrust its head into the familiar place, then wheeled around, tossing its neck so that the fluttering mane fell back from its eyes, cantered around the farmyard snuffing at first one thing and then another, and finally stopped at the door of the house. There it waited quietly to see what would come next; but if the delay was too long, its body gradually disappeared within the little entry, till nothing was visible on the stone flags outside except the hind legs and tail. The people in the house were obliged to drive the Grey out, before they could open the door of the room.
-
-However the rest of the cattle might fare﻿—and in the spring the supply of fodder was often scanty enough, since here, as on many mountain farms, they kept too much stock﻿—the Grey was always fat and in good condition. It was well known, though never mentioned aloud, that the brownie in the stable had chosen the horse for his special favorite. For this reason the Grey always looked into the stable-door first when he came into the farmyard; besides he wore in his mane an elf-braid, which is an unfailing sign. No one ventures to undo this braid, because the animal will then become as thin as it was fat.
-
-The grey had also managed to make good friends at Evjen. When still a colt, roaming about the steep pasture by the river, Sigrid had often tossed bread to it across the stream. Since then, whenever it saw her, it always came neighing down the hill, and with raised head waited to see what was coming. If she then walked down the river bank, it followed along the opposite shore. Once it cautiously crossed the log bridge over the ravine and reached the Evjen farmyard, where Sigrid and her sisters gave it plenty of salt and bread. Although the owners of Strömshagen tried to prevent it, the memory of this feast was too tempting to the Grey for it not to find the way there again, in spite of fences.
-
-One summer afternoon, when it was standing in the farmyard, the youngest child crept to the open well and stretched its little arms over the edge. The Grey went up to the child, seized its little skirt with its teeth, and drew it some distance away. Since that time the animal had been privileged. Jon Evjen, though he did not like to have it come, never drove it away; but as soon as the graceful creature had been fed, it trotted quietly home.
-
-===Chinese===
-
-每逢灰马从山上溜回来、在院门口嘶叫，耶尔蒙德心里总是欢喜。这牲口时不时来这么一趟，回家看看光景过得怎样；它笃定能得一把盐，或者点什么特别的吃食。它通常由一条吠着的狗陪着，小跑着奔向马厩，把脑袋探进那熟门熟路的地方，随即又转过身来，一甩脖颈，让飘拂的鬃毛从眼前撒开，绕着庄院一路小跑，这边嗅嗅，那边闻闻，末了在屋门口站住。它安安静静等着下文；可要是等得太久，它的身子便渐渐挤进门斗，到后来外面的石板上只剩下两条后腿和一条尾巴。屋里的人非得把灰马轰出去，才能打开房门。
-
-任凭旁的牲口日子怎么过——开春饲料常常紧得很，这里同许多山间农庄一样，牲口养得总是太多——灰马却总是膘肥体壮。马厩里的布朗尼小妖（brownie）把这匹马挑作了心头最爱，这是人人心知肚明、却从不高声说破的事。因为这个缘故，灰马一进庄院总是先朝厩门里张一张；况且它鬃毛里还编着一根精灵辫（elf-braid），那是万错不了的记号。谁也不敢去解这辫子，解了，这牲口就会瘦下去，先前有多肥，往后就会有多瘦。
-
-灰马在埃维延那边也交下了好朋友。它还是小驹的时候，常在河边陡峭的牧场上逛荡，西格丽德隔着河扔过多少回面包给它。打那以后，它一见她，总要嘶叫着跑下山来，昂着头等看有什么下文。她若沿着河岸往下走，它便顺着对岸一路跟。有一回它小心翼翼过了谷上的原木桥，一直进了埃维延的庄院，西格丽德和她的妹妹们给了它好些盐和面包。斯特伦斯哈根的主人家虽百般阻拦，可那顿盛宴的滋味对灰马实在诱人，任凭篱笆围拦，它总还能寻着路再去。
-
-一个夏日午后，它正站在庄院里，最小的孩子爬到敞开的井口边，把小胳膊伸过了井沿。灰马走到孩子跟前，用牙叼住她的小裙子，把她拽开了一段路。打那以后，这牲口便享上了特权。约恩·埃维延虽不乐意它来，却从不驱赶它；只是等这俊美的生灵吃饱了，它便安安静静小跑着回家去。
-
-===Original===
-
-One day the log bridge broke down. According to an old custom between the farms each owner was to repair half; but when Gjermund crossed the stream to discuss the matter, Jon answered curtly he had no use for the bridge, and could not see why Gjermund needed it; if any road between the farms was wanted, there was the land way; the bridge had been built long ago before the other road was made.
-
-Sigrid was standing at the well; she spoke to Gjermund as he passed, but did not come into the room. When he passed her again on his way home (she was now alone somewhat farther down the hill), he looked at her gravely.
-
-“The Grey can’t cross the ravine any more, Sigrid, your father wants nothing but the land road.”
-
-“That may be the shortest, Gjermund,” she answered gently.
-
-===Chinese===
-
-有一天，原木桥塌了。按照两家间的老规矩，桥该一家修一半；可耶尔蒙德过了河去商量这事，约恩没好气地回说，这桥他用不着，也看不出耶尔蒙德要它做什么；两家之间若要通路，有旱路在；那桥是老早修的，比后来那条路还早。
-
-西格丽德正站在井边；耶尔蒙德走过时她跟他说了话，却没有进屋去。他往回走时又从她身边经过（这会儿她一个人站在再往下一些的山坡上），他神色凝重地望着她。
-
-“灰马再也过不了谷了，西格丽德，你爹只认旱路。”
-
-“旱路也许近些，耶尔蒙德。”她轻声答道。
-
-===Original===
-
-“But so many use it now,” replied Gjermund bitterly, “I have no large estate to inherit like them.”
-
-“I will wait, as you know,” she said in a still lower tone, with downcast eyes.
-
-“God bless you for these words, Sigrid, I long to hear them oftener,” said Gjermund as he turned.
-
-Both were very pale, and could only exchange a few words in passing, but he took a wildflower she had held in her hand.
-
-===Chinese===
-
-“可如今走那条路的人那么多，”耶尔蒙德苦涩地回道，“我不像他们，没有大产业可继承。”
-
-“我等着，你知道的。”她垂着眼，声音压得更低。
-
-“上帝保佑你说这话，西格丽德，我盼着能多听几回。”耶尔蒙德说着转身走了。
-
-两人脸色都煞白，匆匆而过间只说得上几句话，可他带走了她方才握在手里的一朵野花。
-
-===Original===
-
-Gjermund had always been greatly annoyed, when people said that in his circumstances he ought to sell the horse, he might perhaps get sixty thalers for it. But now he no longer heeded what they said, and to the surprise of all was as friendly and accessible as in former days. He had made up his mind to sell the animal to some good man, who he knew would take care of it, for he now meant to go out into the world as a horse-trader.
-
-Many a quarrel about pastures and timber had taken place between the inhabitants of the two parishes on opposites sides of the Birkberg, and an old hatred consequently existed. The result of this state of affairs was continual brawls, when they met at market or elsewhere, and on the silent mountain many things had happened which were not fit for the ears of the magistrates. For this reason it was related as almost a miracle, that the rich Oesten Störsat came from the other side to Evjen. His business there could be easily guessed, and also that he had been refused. Everybody in the district rejoiced, but it was rumored in the other parish that Störsat had vowed that he would punish Gjermund Strömshagen, who was to blame for it, where he would feel it most. He was a man who had a great deal of money loaned in the neighborhood, but it was well known nobody in the parish owed him a shilling. So people laughed and wondered what he was going to do; where strength was concerned, he could not compare with Gjermund Strömshagen.
-
-At midsummer the auction to raise money for taxes always took place. This did not mean much, as everyone knew, for the magistrate always waited till it was convenient for the people to pay their assessments, but on account of the law all were obliged to go before him. Usually no one came to offer any higher bids, so matters were always left at the disposal of the judge. This year, however, at the first sound of the bell several people rode into the farmyard. It was Oesten Störsat with three companions. They bowed, sat down, and listened to the proceedings. When it came the turn of the grey horse, which was pledged for the last year’s taxes, Oesten exclaimed that he would bid eighteen thalers. The magistrate looked at him gravely, and said that such was not the custom here, and besides it was a despicable price.
-
-“He is a poor magistrate who doesn’t know the law,” replied Oesten sharply, taking out a large purse and throwing a number of banknotes on the table. “I believe that here as elsewhere the hammer falls at the best bid.”
-
-===Chinese===
-
-人们说，照他这样的境况，那匹马本该卖了，兴许还能卖上六十塔勒（thaler），耶尔蒙德听了总是大为恼火。可如今他不再理会这些话，待人又和气、又随和，同从前一个样，叫众人都吃了一惊。他已拿定主意，要把这牲口卖给一个好人家——他知道那人会善待它——因为他打算出门闯世界去，做个贩马的商人。
-
-比尔克山两边两个教区的住户，为牧场为木材起过多少回争执，由此结下了宿怨。这怨仇的结果，便是集市上或其他场合见面就打，没完没了；而在那沉默的大山上，发生过许多不配让治安官听见的勾当。因此，有钱的厄斯顿·斯特萨特（Oesten Störsat）竟从山那边来到埃维延，便被传得近乎一桩奇迹。他去干什么，人人猜得出来，也猜得出他被回绝了。全区的人都欢喜，可山那边的教区却风传，斯特萨特发了狠话，要把这笔账算在耶尔蒙德·斯特伦斯哈根头上，要从他最疼的地方下手治他。此人在四乡放出去的债不少，可谁都知道，本教区没有一个人欠他一个先令。于是人们只管笑，看他能有什么办法；论力气，他可比不得耶尔蒙德·斯特伦斯哈根。
-
-仲夏时节，照例要举行催缴税款的拍卖。人人都知道，这不过是走个过场，因为治安官总会等众人缴起税来方便时再收；只是碍着法律，人人都得到他面前走一遭。往常没有人来出更高的价，事情便总是听凭法官裁处。可这一年，铃声一响，就有几个人骑马进了庄院。是厄斯顿·斯特萨特，带着三个同伴。他们行了礼，坐下，听拍卖进行。轮到那匹灰马——它已被押作去年税款的抵押——厄斯顿喊道，他出十八塔勒。治安官神情严厉地看着他，说这里没有这个规矩，再说这价钱也忒寒碜。
-
-“不懂法律的治安官，可不是个像样的治安官。”厄斯顿尖刻地回敬，掏出一只鼓鼓的钱袋，把一沓钞票摔在桌上。“我相信这儿跟别处一样，木槌总是敲给出价最高的。”
-
-===Original===
-
-The veins on the judge’s forehead swelled with anger, but he was forced to accept the offer.
-
-When Gjermund heard that the Grey had been sold in such a way, and would be claimed in a few days, he was at first fairly beside himself with rage and desire for vengeance, but afterwards became so melancholy that he spent whole hours absorbed in thought, without making the slightest movement.
-
-The day the Grey was to go, when the farewell hour had come, Gjermund went to the horse, patted it, and stood thoughtfully a long time with his arm thrown over its back, not noticing that his mother had come to the door several times and gazed anxiously at him; neither did he see that she went to Evjen in her holiday dress.
-
-On reaching the other side she greeted the occupants of the farmhouse, and said if Sigrid wanted to see the Grey again she must go with her at once; it was already long past noon, and the horse would probably be taken away before supper.
-
-===Chinese===
-
-法官额头上的青筋气得暴起，却不得不接受这个报价。
-
-耶尔蒙德听说灰马竟这样被卖掉，过几天就要被人牵走，起初简直气疯了，一门心思只想着报仇，可随后又变得那样郁郁寡欢，一坐就是几个钟头，沉在心事里，一动也不动。
-
-灰马该走的那天，道别的时辰到了，耶尔蒙德走到马跟前，抚拍着它，把一条胳膊搭在它背上，出神地站了许久，没有留意他母亲已好几回走到门口、忧心忡忡地望着他；也没有见她换上节日的衣裳，往埃维延去了。
-
-到了河那边，她向屋里的人问了安，说西格丽德要是还想再看灰马一眼，就得马上跟她走；午后早过了，晚饭前那马多半就要被牵走了。
-
-===Original===
-
-There was something in the manner of the pale-faced woman with the black cap and white ribbon, which made this singular request seem almost natural to Sigrid’s parents; she had certainly always been kind to the children.
-
-After a short delay, during which the elderly visitor was urged to take some biscuits and coffee, Sigrid followed her, bareheaded, but in her Sunday dress, and with white sleeves, which at church are always concealed under a dark jacket.
-
-The shadows were already beginning to lengthen, and the sun was casting a red light upon the Birkberg and glittering on the windows of Strömshagen, when the two walked up the hillside, one figure looking bent and diminutive under her large dark headdress, the other, who was a little behind, tall and slender with braids of golden hair; but she too moved with drooping head and thoughts that oppressed her mind.
-
-When they reached the farmyard, a third person came towards them﻿—it was the messenger. Gjermund had put the best bridle on the horse and was already standing with the halter in his hand, ready to deliver it. When he saw Sigrid, he started, and as he spoke to her every tinge of color left his face. The mother invited the messenger into the house to get something to eat; he would need it, she said, to strengthen him for the evil work he had to do, and it was already late in the day. And now the two were standing alone with the horse. Sigrid put its head on her shoulder, patted its slender neck, and took out some bread and salt she had brought with her; but the Grey, which had neighed softly at her approach, would not eat. The animal understood that something was going to happen. Gjermund stood silently leaning on its back, gazing at her. At last he said in a smothered tone﻿—
-
-===Chinese===
-
-这位黑帽系白带的苍白妇人，举止言谈间自有一种什么，竟叫西格丽德的爹娘觉得这桩古怪的请求几乎是顺理成章的；她对孩子们素来也确是和善。
-
-稍稍耽搁了一会——这工夫里，上了年纪的客人被劝着用了几块饼干和咖啡——西格丽德便随她去了，光着头，却穿着礼拜日的衣裙，戴着白袖套；上教堂的时候，这袖套总是罩在深色外衣底下。
-
-两人往山坡上走的时候，影子已渐渐拉长，太阳把红光投在比尔克山上，在斯特伦斯哈根的窗玻璃上闪闪发亮。一个身影在那顶深色大头巾底下显得伛偻瘦小；另一个落后半步，高挑窈窕，梳着金色的发辫——可她也垂着头，沉沉的心事压在心上。
-
-两人到了庄院，第三个人朝她们迎上来——是来牵马的人。耶尔蒙德已给马套上了最好的辔头，手里攥着缰绳站在那里，只等交割。他一见西格丽德，浑身一震，同她说话时，脸上的血色褪得干干净净。母亲请牵马人进屋吃点东西；她说，他总得吃饱些，才有力气干他要去干的那桩亏心差事，何况天色已晚。于是两人单独同马站在一处。西格丽德把马头搂在自己肩上，抚着它细长的脖颈，掏出随身带来的面包和盐；灰马见她来时还轻轻嘶过一声，此刻却不肯吃了。这牲口明白要出什么事了。耶尔蒙德默不作声地倚着马背，凝望着她。末了他声音喑哑地说——
-
-===Original===
-
-“It looks as if I were to lose not only the Grey, but more, far more, Sigrid.”
-
-Then she stretched her hand across the animal’s back, clasped his firmly, and gazed into his eves as if, in spite of everything, she had the most perfect confidence in him﻿—the two heads were of nearly equal height, her fair face was deeply flushed, his dark cheeks were pale.
-
-“I’ll try, Sigrid,” he replied, answering her thought, “but there is little to be made here.”
-
-“You must become a trader, Gjermund, and be prudent﻿—many a worthy man in the parish has begun in that way.”
-
-===Chinese===
-
-“看来我不单要失去灰马，还要失去更多的、多得多的东西，西格丽德。”
-
-于是她隔着马背伸过手去，紧紧握住他的手，凝视着他的眼睛，仿佛不管世事如何，她对他怀着最完满的信赖——两颗头颅差不多一般高，她白皙的脸庞红透了，他黝黑的两颊却发着白。
-
-“我会去闯的，西格丽德。”他答道，答的正是她心里的念头，“可这地方挣不出什么来。”
-
-“你该去做买卖，耶尔蒙德，要谨慎——教区里多少体面人都是这么起家的。”
-
-===Original===
-
-“How did you know I thought of it?”
-
-“I suspected, and﻿—your mother told me.”
-
-As the messenger came out at that moment, they withdrew their hands, and she only had time to whisper: “God will help you, Gjermund﻿—I will wait.”
-
-The next morning, in the grey dawn, Gjermund drove a cow and heifer down to the fjord. He sold them to a merchant, filled a knapsack with various wares, and went out into the world as a trader.
-
-===Chinese===
-
-“你怎么知道我想过这个？”
-
-“我猜到了，还有——你母亲跟我说了。”
-
-牵马人恰在这时出来了，两人抽回了手，她只来得及低声说一句：“上帝会帮你的，耶尔蒙德——我等着你。”
-
-第二天清晨，天光灰蒙蒙的，耶尔蒙德赶着一头奶牛、一头小母牛下了峡湾。他把牛卖给一个商贩，背包里装满各色货品，出门闯世界做货郎去了。
-
-===Original===
-
-One afternoon about seven years after, a man was sitting in a *Skydo-Bauern*’s3 guestroom. He had arrived late the day before from a fair farther in the interior of the country, and spent the night here. The roads were bad for the Skydo-horses. The windows, into which the sun shone brightly, were wide open, and the man, who was clothed like a well-to-do trader, with silver buttons on his vest, seemed very thoughtful. On the table before him stood bread, butter, and cheese, with a bowl of milk, from which he drank, while a mug of beer was still untouched. Now and then he rested his head on his hand and looked out of the window.
-
-The man, who sat so absorbed in thought, was Gjermund. His face now wore quite a different expression of manly vigor, and one might search a long time before recognizing the good, though quick-tempered lad, who had once lived at Strömshagen, and thought only of his betrothed.
-
-During the first two years he had made but slow progress, especially as he was kindhearted and credulous, and trusted people who cheated him. But afterwards he relied only on himself and trusted no one, and then fared admirably. From peddling he had risen to horse-trading, and of late carried it on on a large scale. He had now sold the last of his stock of horses, and was about to make a bargain for a piece of woodland.
-
-Gjermund had long since sent home money enough to clear Strömshagen of debt. Then he thought it might be well for him to wait till he could buy the two large meadows adjoining his farm. And when he was able to do that, he thought, what would Jon Evjen say if there were a new house and outbuildings at Strömshagen? These buildings gradually grew in his imagination, till they were as high as the magistrate’s, and had two stories. He now had a round sum of eighteen thousand thalers, besides Strömshagen, but thought he would buy the neighboring farm of Birkstrand, with the mountain pastures, an estate twice as large as his own. After a few years he would doubtless be able to do so, if successful in the speculation in woodland, in which he now intended to invest his money.
-
-===Chinese===
-
-约莫七年后的一个下午，一个男人坐在一位斯基多农户（*Skydo-Bauer*）3的客房里。他是前一天深夜从内地更远处的集市赶来的，在这儿过了夜。一路上路况很糟，苦了斯基多马。阳光直照的窗户大敞着，这个男人衣着一副殷实商贩的派头，马甲上钉着银扣子，看样子心事重重。面前的桌上摆着面包、黄油和干酪，还有一碗牛奶，他就着碗喝，一旁一杯啤酒却原封未动。他不时用手支着头，朝窗外望去。
-
-这个沉在深思里的男人，正是耶尔蒙德。他脸上如今是一副全然不同的、男子汉的刚毅气概；要认出当年那个心地善良却性子火暴、住在斯特伦斯哈根、一心只想着未婚妻的小伙子，可得好好寻上一阵。
-
-头两年他进展缓慢，尤其因为他心地善良、容易轻信，把信任错付给了骗他的人。可后来他只靠自己，谁也不信，日子便过得蒸蒸日上。从挑担货郎起家，他做到了贩马的买卖，近来更是做成了大生意。眼下他已卖掉手上最后一批马，正打算谈一片林子的买卖。
-
-耶尔蒙德早已寄回足够的钱，还清了斯特伦斯哈根的债。随后他又想，不妨再等等，等他能把紧挨着自家农庄的那两片大草场买下来。到那时，他心想，要是斯特伦斯哈根盖起新的正屋和厢房，约恩·埃维延会说什么呢？这些屋舍在他想象里渐渐长高，高得同治安官家的宅子齐平，还起了两层。如今除去斯特伦斯哈根，他手里已攒下一万八千塔勒的整钱，可他还想买下邻庄比尔克斯特兰德（Birkstrand），连同山上的牧场——那是他家庄子两倍大的产业。再过几年他无疑办得到，只要这回他打算投钱的林地投机顺了手。
-
-===Original===
-
-After the love of money had once taken root in his soul, he constantly thought more and more of what Jon Evjen would say, and less of the daughter. Only during the first few years, when he made little progress, was she always in his thoughts, the sole object of his labors. Since that time he had seen and experienced many things, and now his mind was fixed entirely upon seeing Jon Evjen, who had won the lawsuit, bow low before him, when he returned home, and of course asked for his daughter.
-
-He was now considering whether to proceed along the highroad to bid for the woodland, or continue in his old trade﻿—dealing in timber was hazardous, people said. Resting his head on his hand, he sat thinking of Birkstrand and Strömshagen, when a horse thrust its head through the window, snuffed at his arm, and touched him. He pushed the animal gently away, but, when the head was put in again with a low whinny, gave it half absently a piece of bread. It was a small, very thin grey horse, with a clipped mane, and as dirty as if it had been rolling in the mire, which covered it like a crust. Its back and sides were bruised by the saddle and harness. Tears fell from the poor creature’s eyes, which it is said often happens when a horse is going to be sold, and it acted in a strangely familiar way, as it moved its short tail restlessly and pressed close to the wall.
-
-Gjermund did not know how it happened﻿—he was probably in an excited mood﻿—but he could not help thinking of the Grey, and the day it was taken away from Strömshagen. The Birkberg, with the grey houses and the red Evjen-Hof on the opposite side of the mountain stream, suddenly appeared before his memory as distinctly as if reflected in a mirror. The leaves must now be unfolding on the hillside﻿—he saw his mother sitting at the window with her knitting, and the people moving about their work; he saw old Jon at the Evjen-Hof, and the tall, fair girl, moving quietly about, saying little, but from time to time going to Strömshagen in her Sunday dress with its white sleeves, to see his mother and linger a while in the farmyard, as on the day when she had looked after the Grey. It was a long time now since he had thought of the Grey﻿—he had owned many horses, and, as has already been said, experienced many things.
-
-As he sat dreamily at the sunny window, giving the animal one bit of bread after another, everything grew strangely real. It seemed as if he ought to know the horse’s head, with the delicate ears and bright eyes, that was constantly pushed into the window. It seemed as if he could see in bodily form, beside the animal, the tall, fair maiden, who with tears in her eyes, had clasped his hand over the horse’s back, and begged him so faithfully to try﻿—she would wait.
-
-===Chinese===
-
-对钱财的贪爱一旦在他心里扎了根，他想约恩·埃维延会说什么，就想得越来越多，想那女儿的，就越来越少了。只在起初那几年、他进展不大的时候，她还总在他心头，是他劳碌的唯一目标。自那以后，他见过也经历过许多事，如今他一心想着的，是要亲眼看到打赢了官司的约恩·埃维延，在他还乡上门求亲的那天，向他深深弯下腰去。
-
-他这会儿正盘算着，是顺着大路去竞买那片林地，还是接着干老本行——人家说，做木材生意风险大。他用手支着头坐着，正想着比尔克斯特兰德和斯特伦斯哈根，一匹马忽然把头探进窗来，在他胳膊上嗅嗅，碰了碰他。他轻轻把那牲口推开，可那颗头又低嘶一声伸了进来，他便半出神地递给它一块面包。那是一匹瘦小的灰马，鬃毛剪得短短的，浑身脏得像在泥塘里打过滚，泥污结成一层壳似的糊在身上。背上和两肋被鞍子和挽具磨得青一块紫一块。这可怜的生灵眼里淌着泪——据说马儿临要被卖时常是这样——它的举动透着一种古怪的亲熟，短尾巴不安地扫来扫去，身子紧紧贴着墙。
-
-耶尔蒙德不知道这是怎么回事——多半是他心绪正乱——可他不由自主地想起了灰马，想起了它被人从斯特伦斯哈根牵走的那一天。比尔克山，连同灰色的屋舍和山涧对岸的红色埃维延农庄（Evjen-Hof），忽然浮现在他记忆里，清晰得如同映在镜中。山坡上的树叶这会儿该展开了——他看见母亲坐在窗前织着毛线，庄里人各自忙碌；他看见老约恩在埃维延庄上，看见那高挑白皙的姑娘安静地走动，话不多说，却时不时穿着那身白袖套的礼拜日衣裙到斯特伦斯哈根来，看望他母亲，在庄院里流连片刻，就像她照看灰马的那一天一样。他已经很久没想起灰马了——他拥有过许多马，而且，前面说过，经历过许多事。
-
-他坐在洒满阳光的窗前，梦一般把面包一块接一块递给那牲口，一切都变得出奇地真切。那颗不断探进窗来的马头，细巧的耳朵，明亮的眼睛，他仿佛本该认得。那高挑白皙的少女仿佛就活生生立在牲口旁边——她曾含着泪隔着马背握过他的手，那样恳切地求他闯一闯——她等着他。
-
-===Original===
-
-But he now read a different expression in her eyes-he was at first inclined to contradict it with the proofs he had in his money-belt; but her face said so proudly that she had waited for *him*, not his money.
-
-As he sat absorbed in thought, he looked more and more troubled; he must have seen something that confirmed his suspicion, for with a loud cry, “It is the Grey!” he started from his seat, left the room, and went up to the horse. He stood quietly a moment looking at the poor creature, carefully raised the harness where he saw the bruises, examined the feet and the mouth cut by the bit, walked round and round it, saying: “Yes, it’s the Grey.” But another thought, to which he gave no utterance, was behind this. He angrily removed the wretched harness patched with ropes, and in the greatest agitation led the animal to the steps where the Skydo-Bauer, Anders Brunsberg, was standing watching him in no little astonishment. On the way, however, the horse-trader again awoke in Gjermund; and he asked carelessly﻿—“Will you take twelve thalers for the old thing, Brunsberg? It’s not fit to work any longer, and I can still use it on my farm.”
-
-“You drove the horse fast enough from the market last night, Gjermund,” the boy said.
-
-The words troubled Gjermund, his mind had been filled with thoughts about his business, and he now remembered having driven unreasonably fast in the darkness, and even used the whip mercilessly, when the wheels sank deeper in the mud. He therefore only answered﻿—
-
-===Chinese===
-
-可如今他从她眼里读出的是另一种神情——起初他想拿钱腰带里的凭据去反驳它；可她的脸骄傲地说，她等的是他这个人，不是他的钱。
-
-他坐在那里出神，神色越来越不安；他必定是看出了什么、坐实了心中的疑窦，因为他大喊一声“是灰马！”，霍地从座位上跳起来，出了屋，走到马跟前。他静静站了片刻，打量着这可怜的生灵，小心地掀开磨伤之处的挽具，查看了马蹄和被嚼子勒破的嘴角，绕着它走了一圈又一圈，嘴里说着：“没错，是灰马。”可这话背后还压着另一层心思，他没有说出口。他气冲冲地解下那套绳子补丁摞补丁的破挽具，心潮翻腾地把马牵到阶前——斯基多农户安德斯·布伦斯贝格（Anders Brunsberg）正站在那里，好生惊愕地望着他。不过走到半路，耶尔蒙德身上的马贩子又醒了过来；他装出漫不经心的样子问：“这老伙计，十二塔勒你卖不卖，布伦斯贝格？它干不动活儿了，我庄上倒还能派上点用场。”
-
-“昨儿夜里你从集市赶它回来，倒跑得够快的，耶尔蒙德。”那小伙子说。
-
-这话戳痛了耶尔蒙德。他满脑子都是生意上的事，此刻才记起，昨夜黑地里自己赶车赶得不近情理地快，轮子陷进烂泥时，甚至还狠心地抽过鞭子。于是他只答了一句——
-
-===Original===
-
-“What will you take?”
-
-Brunsberg began to talk volubly about the Grey’s good qualities; he had bought the animal three years ago at auction from a man who was known to have only good horses, it wasn’t more than eleven years old. Gjermund, it is true, knew better, for it was now fifteen; but he said nothing to lower the Grey’s value, and when Brunsberg closed by saying that he would not sell him under thirty thalers, Gjermund, to the other’s great surprise, paid the money without bargaining.
-
-He now began to wash and clean the animal, devoting several hours to it before he went away, leading the horse by a halter behind him.
-
-Brunsberg often told the story of how he had once got the better of Gjermund Strömshagen in a horse-trade. “The only thing was,” he added as if regretting it, “the old Grey was not yet used up.”
-
-===Chinese===
-
-“你要多少？”
-
-布伦斯贝格滔滔不绝地夸起灰马的种种好处；他说这牲口是三年前在拍卖会上从一个素以只养好马闻名的人手里买的，年纪不过十一岁。其实耶尔蒙德比他清楚，灰马如今已经十五岁了；可他半句也不说破，不让灰马跌价。待布伦斯贝格最后说，低于三十塔勒不卖，耶尔蒙德竟连价也不还，照数付了钱，叫对方惊诧不已。
-
-随后他便动手给牲口洗刷起来，足足忙了几个钟头才动身，手里牵着笼头，让马跟在身后走了。
-
-布伦斯贝格后来常讲这段故事，说他有一回在马市上占了耶尔蒙德·斯特伦斯哈根的便宜。“只是有一点，”他讲到末了总要补上一句，像是颇有些惋惜，“那匹老灰马还没使到头呢。”
-
-===Original===
-
-For some years Jon Evjen had thought more about Strömshagen than he would have confessed; he sometimes visited the widow, and he and his wife often spoke to her at church. Sigrid’s parents knew she was waiting for Gjermund, and during the last three years had made no objection, for the rumor that he had become a rich man had reached even his native mountains. They only wondered that he did not return, they had already given away their younger daughters.
-
-At last the state of affairs had changed, and the widow had come to Evjen several times without having her visit returned. This was Sigrid’s desire, though she herself crossed the stream as often as usual.
-
-Sigrid had now entered her twenty-sixth year. She was still paler and looked even more slender than in her girlhood, but was no less stately and beautiful; only of late there was still more dignity and self-possession in her quiet manner, and she devoted herself more closely to household affairs. “Some new idea has come into her head,” said old Jon. The latter thought one day that he had done wrong to refuse Gjermund his assistance in building the bridge over the ravine, and now﻿—six years afterwards﻿—tried to make amends by saying he would take all the eight logs there himself. Sigrid said, “That is scarcely necessary.” Jon gave her a long look, but yielded to her wish.
-
-One evening there was an unusual bustle at Strömshagen. Something must have happened at the farm. Jon wondered about it to his wife, but they said nothing to their daughter. Sigrid was unusually busy that evening, and did not seem to have noticed anything.
-
-===Chinese===
-
-这几年，约恩·埃维延心里惦记斯特伦斯哈根，惦记得比他肯承认的多；他有时去看看那位寡妇，他和他妻子在教堂里也常同她搭话。西格丽德的爹娘知道她在等耶尔蒙德，这最后三年也没再反对，因为他发了财的风声，连他家乡的群山都传到了。他们只是纳闷他怎么还不回来——几个小女儿，他们都已经嫁出去了。
-
-后来情形变了，寡妇来过埃维延几回，埃维延却一回也没有回访。这是西格丽德的意思，虽说她自己过河，倒还同往常一样勤。
-
-西格丽德如今已跨进人生的第二十六个年头。她比从前更苍白，看着比少女时代更清瘦，却依旧仪态端庄、容貌美丽；只是近来她那沉静的举止里更添了几分威严与自持，持家理事也上心得更紧了。“她脑子里又钻进什么新念头了。”老约恩说。有一天，他想起当年不该拒绝帮耶尔蒙德修谷上那座桥，如今——过了六年——想补救一下，便说他愿意独自把那八根原木都运过去。西格丽德说：“那倒不必。”约恩久久地望了她一眼，还是依了她的心意。
-
-一天傍晚，斯特伦斯哈根忙碌得异乎寻常。庄上一定出了什么事。约恩跟妻子嘀咕，可谁也没对女儿提起。西格丽德那晚也忙得反常，像是丝毫没有察觉。
-
-===Original===
-
-Early the next morning Sigrid went down to the river with some clothes. The sun was pouring its golden rays full upon the Birkberg. As she stood on the bank, she heard a neigh on the opposite hillside and from the shadow of the birches came﻿—she was not mistaken﻿—the Grey, yes, the Grey. It raised its head as in the old days, and stood motionless. She gazed silently at the horse for a time, while her eyes slowly filled with tears. At last she exclaimed﻿—
-
-“Oh, I thought he had forgotten you too, old Grey!” The next moment she added, in a voice trembling with wounded pride, “But you have been ill treated, I see, and he has cared little about you all this time.”
-
-With these words she turned away, leaving the clothes on the river bank; she felt that Gjermund could not be far off. The steel-grey eyes, usually so gentle and beautiful, flashed with the angry pride Gjermund so dreaded. On reaching home, she performed her morning tasks as usual.
-
-Gjermund had arrived the night before, but lacked courage to appear before Sigrid, when his mother had told him how matters stood at Evjen. He had really been on the hillside in the morning, concealed behind the bushes, and seen how Sigrid recognized the Grey. But when he heard her words and saw her go away, he did not venture to approach her, as he had at first intended. He felt sure that he had lost her.
-
-===Chinese===
-
-第二天一早，西格丽德抱着几件衣裳下河去。金色的阳光泼洒在比尔克山上。她正站在岸边，忽听对面山坡上一声马嘶，桦树影里走出来的——她没有认错——是灰马，正是灰马。它像往日那样昂起头，一动不动地站着。她默默望了那马好一阵，眼里慢慢涌满了泪。末了她喊出声来——
-
-“唉，我还当他把你也忘了呢，老灰马！”话音未落，她又补了一句，声音因受伤的自尊而发颤：“可你受了大委屈，我看得出，这些日子他压根儿没把你放在心上。”
-
-说完这些话，她转身便走，衣裳撂在了河岸上；她觉出耶尔蒙德就在不远处。那双钢灰色的眼睛，素来那样温柔美丽，此刻闪着耶尔蒙德最怕的那种含怒的傲气。回到家，她照常料理起早晨的活计。
-
-耶尔蒙德是前一天夜里到家的，可听母亲说了埃维延那边的情形，便没了勇气去见西格丽德。早晨他确实在山坡上，藏在灌木丛后头，亲眼看见西格丽德认出了灰马。可等他听见她的话、看着她走远，便不敢再照起初想的那样走上前去。他觉得自己准是失去她了。
-
-===Original===
-
-He usually preferred to attend to his own affairs himself, but now as he walked home absorbed in sorrowful thoughts he wondered whether it would not be better for his mother to go and speak to her first﻿—but she must ride over on the Grey. True, people might think it foolish to use a horse for so short a distance, but Sigrid would understand the meaning.
-
-This was done, though his mother at first thought he was old enough to go on his errands of love himself. She must not speak of money or anything of that sort, Gjermund said, only tell Sigrid what was strictly true, that he sincerely repented having stayed away so long, and did not venture to go to her himself. When his mother rode down the hillside on the Grey﻿—which after a month of good care and feeding was in a very different condition from the day Gjermund found it﻿—the son sat anxiously at home and waited. This ride was quite different from the foppish expedition he had so often imagined, when Jon Evjen would come to the gate to greet him as he went to ask for his daughter’s hand.
-
-When the widow from Strömshagen rode quietly up to the house, it was evident that she came on some important errand; old Jon went in and put on his coat. Entering the yard, she stopped at a short distance from the door, and behaved very differently in every respect from what would have been expected from the mother of a rich peasant, who boasted of his money. She made a low bow as she entered, modestly refused to sit down, and acted as if she desired to depreciate herself and everything connected with her. She had never had this manner in her poorest days. When her son’s return was mentioned, she answered sighing, that she should take little pleasure in it if he were always as sad as he seemed now. Jon and his wife were not a little surprised at these words, but Sigrid looked earnestly at her, and a faint flush crimsoned her cheeks. At last the mother frankly said that she had come to speak a few words to Sigrid alone.
-
-The two went into an adjoining room. As Sigrid crossed the threshold, every tinge of color faded from her face, and her expression grew cold and proud. Jon shook his head and thought that looked like “no” again.
-
-===Chinese===
-
-往常他什么事都情愿亲自去办，可这会儿他满心忧伤地往家走，一路上盘算着，是不是让母亲先去同她说更好——不过她必须骑着灰马去。诚然，这么点路还要骑马，人家兴许要说傻；可西格丽德会懂得这里头的意思。
-
-事情就这么办了，虽然他母亲起初觉得，儿子这把年纪，求爱的差事也该自己去跑了。耶尔蒙德说，千万别提钱或者那一类的话，只照实告诉西格丽德：他真心悔恨自己一去这么久，如今没脸亲自登门。当母亲骑着灰马下山坡去——经过一个月的精心调养，这马同耶尔蒙德发现它那天相比，已是另一番光景——儿子坐在家里，提心吊胆地等着。这一趟骑行，同他从前千百回想象的那场风光之旅全然两样：在那些想象里，他上门求亲时，约恩·埃维延会迎到大门口来招呼他。
-
-斯特伦斯哈根的寡妇骑着马安安静静到了埃维延门前，一看便知是为一桩要紧事来的；老约恩进屋穿上外衣。寡妇进了院门，在离屋门不远处勒住马，处处举止都同人们料想的完全两样——谁料得到这是一个以儿子的钱财夸耀于人的富农之母。她进门时深深一躬，谦逊地推让不肯落座，一举一动仿佛都在贬抑自己和自己相关的一切。她最穷苦的日子里也不曾这样过。有人提起她儿子还乡，她叹息着答道，他要是总像现在这样愁眉不展，她还乡的欢喜也要打折扣。这话叫约恩夫妇好生惊诧，西格丽德却恳切地望着她，两颊飞起淡淡的红晕。末了，母亲直截了当地说，她是来同西格丽德单独说几句话的。
-
-两人进了隔壁的屋子。西格丽德跨过门槛时，脸上的血色褪得一丝不剩，神情变得又冷又傲。约恩摇了摇头，心想这回瞧着又像是一个“不”字。
-
-===Original===
-
-But when both came out, Sigrid’s cheeks were flushed and her eyes wet with tears, though they were evidently not tears of grief, while her hands trembled so that she could be of no use when she went to help Gjermund’s mother on the horse.
-
-When the latter came home, Gjermund learned what he had probably suspected; that the breach had been a serious one, but it had now been healed so far that it would probably be well for him to go to Evjen himself. The last words his mother uttered with so peculiar an expression that Gjermund’s heart swelled with joy; he gave her no rest until she had told him all.
-
-At first Sigrid had said, with icy coldness, that she thought Gjermund now cared more for his money than for her﻿—otherwise he would not have remained absent so long, without sending her any message; she therefore believed it would be better for everything to continue as it was, and say no more about the matter, as it could only be painful to both. With these words she had put her hand on the door, to end the conversation; nor did she come any nearer when the mother raised her handkerchief to her eyes, and said that this was a sorrowful end to all the struggles of her youth, but merely answered curtly that people in this world strive for many things without attaining them; she, it is true, had had but one goal in view, but Gjermund now had other plans. When the mother replied that Gjermund would gladly give up his wandering life, and become a farmer again if she would consent to be his wife, and she ought not to send the Grey home with such sorrowful tidings, she had suddenly bent her head, embraced her, and wept till it seemed as if she would never stop, but looked so happy when she at last raised her eyes again.
-
-That same afternoon Gjermund and his mother went to Evjen to ask the parents for their daughter. The two young people sat together in the dusky room, and would not unclasp their hands. But Sigrid was at last obliged to go out to make some cream porridge. Gjermund followed, and when the dish came in it was spoiled, a thing that had never happened before under Sigrid’s hands. Old Jon said, laughing, that it was because the weather was too warm outside.
-
-===Chinese===
-
-可两人出来时，西格丽德双颊绯红，眼里噙着泪——那分明不是伤心的泪——她的手抖得厉害，上前扶耶尔蒙德的母亲上马时，竟一点也使不上劲。
-
-母亲回到家，耶尔蒙德便知道了那件他多半已猜到的事：裂痕原本不浅，如今已弥合到这个地步，多半该他亲自到埃维延走一遭了。母亲末了那几句话说得那样意味深长，耶尔蒙德的心欢喜得发胀；他缠着母亲不歇，直到她把前后原委全说了出来。
-
-起初西格丽德冷若冰霜地说，她想耶尔蒙德如今心疼他的钱，胜过心疼她——不然他不会一去这么久，连个口信也不捎给她；所以她想，一切照旧的好，这件事不必再提，提起来对两个人都只是痛苦。说完这话，她便把手搭在门上，要就此收场；母亲举手帕掩住眼睛，说这是她青春岁月一切辛劳的一个伤心结局，她也不肯走近一步，只硬邦邦地回道：这世上的人营营以求的东西多了，到手的却少；她倒确实只有一个念想，可耶尔蒙德如今另有打算了。待到母亲回答说，只要她肯做他的妻子，耶尔蒙德乐于丢下四处漂泊的营生，重新做个庄稼人，再说，总不该让灰马驮着这样伤心的口信回家——她忽然低下头来，一把搂住她，哭得仿佛再也停不住似的；可等她终于重新抬起眼睛，那模样真是说不出的幸福。
-
-当天下午，耶尔蒙德便和母亲到埃维延去，向两位老人家求娶他们的女儿。两个年轻人坐在幽暗的屋子里，手拉着手不肯放开。可西格丽德终究不得不出去做奶油麦粥。耶尔蒙德跟了出去，粥端进来时已经做坏了——这种事在西格丽德手上还从来没有过。老约恩笑着说，那是因为外头天气太热了。
-
-===Original===
-
-The widow made several attempts to go home, before, at a late hour, mother and son at last departed.
-
-A few days after﻿—matters move quickly on the mountains﻿—the question of fixing the wedding-day was discussed. Now it was Gjermund who urged, and Sigrid who asked delay.
-
-On a beautiful autumn Sunday morning the church was decorated for Sigrid. She wore the bridal wreath on her fair brow, and the bride’s horse waited at the door; it was the Grey, now in good condition, and still tolerably swift-footed.
-
-An unusually large crowd had assembled in the church to see the handsome couple. As they stood before the altar, both were of equal height, but the broad-shouldered Gjermund looked every inch the man.
-
-===Chinese===
-
-寡妇几回想动身回家，直到夜深，母子俩才终于告辞离去。
-
-几天之后——山里的事情进展得快——便商量起择定婚期来了。这一回催促的是耶尔蒙德，求宽限的反倒成了西格丽德。
-
-一个晴美的秋日礼拜天早晨，教堂为西格丽德装扮一新。她白皙的额前戴着新娘的花冠，新妇的马已在门口等候；那是灰马，如今养得膘肥毛亮，脚步也还相当轻快。
-
-教堂里聚起了空前的一大群人，都要看看这对俊美的新人。两人立在圣坛前，个头一般高，可宽肩膀的耶尔蒙德，周身上下无一处不像个堂堂的男子汉。
-
-===Original===
-
-The festivities were what had been expected when Sigrid Evjen should become a bride. According to the custom of the country, wedding-gifts were numerous. Old Jon’s present was a deed of Evjen﻿—each of the daughters would have a farm, and Evjen was Sigrid’s inheritance. The old people had given up the house, and wished to end their days in a newly-built one at Livöre.
-
-“Well, now that Gjermund is master of both farms,” Jon said jestingly over a mug of foaming beer to the wedded pair, “he must build the bridge over the ravine for both.”
-
-“The bridge was built when these two joined hands,” replied Gjermund’s mother, “but both he and the Grey had to wander about the world a long time to get the logs.”
-
-“Yes, almost too long,” said Jon.
-
-===Chinese===
-
-喜宴的排场，正如人们意料中埃维延家的西格丽德出嫁该有的那样。按着当地的习俗，贺礼送来了一份又一份。老约恩的贺礼是一纸埃维延的地契——每个女儿都会有一座农庄，而埃维延便是西格丽德的产业。老两口已经让出了正屋，打算到利沃勒（Livöre）一所新建的屋子里去度他们的余年。
-
-“好啊，如今耶尔蒙德是两座农庄的主人了，”约恩举着一杯泛沫的啤酒，打趣地对新婚夫妇说，“那谷上的桥，他可得替两家修起来了。”
-
-“这两只手牵到一起的时候，桥就已经修好了，”耶尔蒙德的母亲答道，“只是他和灰马都得在世上闯荡好一阵子，才寻回了那几根原木。”
-
-“是啊，几乎是太久了些。”约恩说。
-
-## The Homestead Westward in the Blue Mountains / 蓝山以西的农庄
-
-===Original===
-
-There was once a farmer’s son who was off to Moen for the annual manoeuvres. He was to be the drummer, and his way lay right across the mountains. There he could practise his drumming at his ease, and beat his tattoos again and again without making folks laugh, or having a parcel of small boys dangling about him like so many midges.
-
-Every time he passed a mountain homestead he beat his *rat-tat-tat* to bring the girls out, and they stood and hung about and gaped after him at all the farmhouses.
-
-It was in the midst of the hottest summer weather. He had been practising his drumming from early in the morning, till he had grown quite sick and tired of it. And now he was toiling up a steep cliff, and had slung his drum over his shoulder, and stuck his drumsticks in his bandoleer.
-
-The sun baked and broiled upon the hills; but in the clefts there was a coolness as of a rushing roaring waterfall. The little knolls swarmed with bilberries the whole way along, and he felt he must stoop down and pluck whole handfuls at a time, so that it took a long time to get to the top.
-
-===Chinese===
-
-从前有个农家儿子，正要动身去默恩（Moen）参加一年一度的操练。他要当的是鼓手，去的路正好横穿群山。在那儿他可以从从容容地练鼓，一遍又一遍地敲他的归营鼓点，既不怕惹人发笑，也不会有一群小男孩像蚊蚋似的围着他打转。
-
-每回经过一处山间农舍，他就敲起他的“咚哒哒”，好把姑娘们引出来；一路上家家农舍，姑娘们果然都站在那里，恋恋不舍地张着嘴目送他远去。
-
-时值盛夏最炎热的天气。从一大早起他就一直在练鼓，练得又腻又烦。这会儿他正攀着一道陡峭的山崖往上爬，鼓斜挎在肩上，鼓槌插在肩带里。
-
-烈日在山冈上烘烤炙灼；可岩隙裂缝里却透着一股清凉，仿佛有奔腾咆哮的瀑布。一路上小丘间到处丛生着越橘，他觉得非弯下腰去大把大把地摘不可，结果走了好半天才到山顶。
-
-===Original===
-
-Then he came to a hilly slope where the ferns stood high, and there were lots of birch bushes. It was so nice and shady there, he thought, and so he couldn’t for the life of him help taking a rest.
-
-His drum he took off, his jacket he put beneath his head, and his cap over his face, and off he went to sleep.
-
-But as he lay dozing there, he dreamt that someone was tickling him under the nose with a straw so that he could get no peace; and the instant he awoke, he fancied he heard laughing and giggling.
-
-The sun had by this time begun to cast oblique shadows, and far down below, towards the valleys, lay the warm steaming vapours, creeping upwards in long drawn-out gossamer bands and ribbons of mist.
-
-===Chinese===
-
-随后他来到一道山坡，那里蕨草长得高高的，还有一丛丛的桦树。这儿又舒服又荫凉，他想，说什么也忍不住要歇上一歇。
-
-他卸下鼓，外套垫在头底下，帽子盖在脸上，便自顾自睡去了。
-
-可他正打着盹，梦见有人拿一根草茎在他鼻子底下挠痒痒，挠得他不得安生；他猛然醒来那一霎，恍惚听见一阵嬉笑和哧哧的笑声。
-
-这时太阳已经开始斜照，投下歪歪的影子；远远的山下，朝着谷地的方向，卧着暖烘烘、蒸腾腾的雾气，化作长长的游丝带子和雾霭的缎带，慢慢往上爬。
-
-===Original===
-
-As he reached behind him for his jacket, he saw a snake, which lay and looked at him with such shrewd quick eyes. But when he threw a stone at it, it caught its tail in its mouth, and trundled away like a wheel.
-
-Again there was a giggling and a sniggering among the bushes.
-
-And now he heard it among some birch trees which stood in such a wonderful sunlight, for they were filled with the rain and fine drizzle of a waterfall. The water-drops glistened and sparkled so that he really couldn’t see the trees properly.
-
-But it was as though something were moving about in them, and he could have sworn that he had caught a glimpse of a fine bright slim damsel, who was laughing and making fun of him. She peeped at him from beneath her hand, because of the sun, and her sleeves were tucked up.
-
-===Chinese===
-
-他伸手到身后去够外套，忽见一条蛇卧在那里，正用那般机敏迅捷的眼睛望着他。可等他扔过一块石头，那蛇便一口衔住自己的尾巴，像轮子似的滚走了。
-
-树丛里又是一阵哧哧的窃笑。
-
-这回他听见笑声在几棵桦树之间，那些树立在一片奇异的阳光里，因为满树都是瀑布溅来的水珠和蒙蒙细雨般的水雾。水珠晶莹闪烁，晃得他简直看不清那些树。
-
-可树丛里仿佛有什么东西在动来动去，他敢起誓，他瞥见了一个明媚苗条的少女，正笑着拿他取乐。她因为阳光晃眼，把手遮在眉上偷觑他，袖子挽得高高的。
-
-===Original===
-
-A little while afterwards a dark-blue blouse appeared above the brushwood.
-
-He was after it in an instant.
-
-He ran and ran till he had half a mind to give up, but then a frock and a bare shoulder gleamed betwixt an opening in the leaves.
-
-And off again he pelted as hard as he could, till he began to think that it must have all been imagination.
-
-Then he saw her right in a corner of the green bushes. Her hair had been torn out of its plaits from the speed with which she had flown through the bushes. She stood still, and looked back as if she were terribly frightened.
-
-===Chinese===
-
-过了一小会儿，灌木丛上方露出了一件深蓝色的罩衫。
-
-他转眼就追了上去。
-
-他跑啊跑啊，跑到几乎想撒手不追了，可正在这时，树叶的一个缝隙间又闪出一袭长裙和一只裸露的肩膀。
-
-于是他又没命地猛追起来，追到后来，他开始觉得这八成全是他自己想出来的。
-
-忽然，他果真在绿灌木的一个角落里看见了她。她在树丛间飞窜得那样快，头发都从发辫里扯散了。她站住脚，回过头来望着，仿佛吓得不轻。
-
-===Original===
-
-But the lad thought to himself that if she had run away with his drumsticks, she should pay for it.
-
-And off they ran again, she in front, and he behind.
-
-Now and again she turned round and laughed and gibed, and gave a toss and a twist, so that it looked as if her long wavy hair were writhing and wriggling and twisting like a serpent’s tail.
-
-At last she turned round on the top of the hill, laughed, and held out his drumsticks towards him.
-
-===Chinese===
-
-可小伙子心里想，她若是拿了他的鼓槌跑掉，就得为此付出代价。
-
-于是他们又跑了起来，她在前，他在后。
-
-她时不时回过头来笑着挖苦他，腰身一拧一摆，那头长长的波浪似的长发便随之翻卷、扭动、缠绕，活像一条蛇的尾巴。
-
-最后她在山顶上转过身来，笑着把他的鼓槌朝他递了过来。
-
-===Original===
-
-But now he was determined to catch her. He was so near that he made grab after grab at her; but just as he was about to lay hold of her hard by a fence, she was over it, while he tumbled after her into the enclosure of a homestead.
-
-Then she cried and shouted up to the house, “Randi, and Brandi, and Gyri, and Gunna!”
-
-And four girls came rushing down over the sward.
-
-But the last of them, who had a fine ruddy complexion and heavy golden-red hair, stood and greeted him so graciously with her downcast eyes, as if she was quite distressed that they should play such wanton pranks with a strange young man.
-
-===Chinese===
-
-可这回他打定了主意要抓住她。他离得那么近，一把又一把地朝她抓去；可就在栅栏边上他快要揪住她的时候，她已翻了过去，他却跟着她一个趔趄，跌进了一处农庄的园子里。
-
-于是她朝着上面的房子喊叫起来：“兰迪（Randi），布兰迪（Brandi），居丽（Gyri），还有贡娜（Gunna）！”
-
-四个姑娘飞奔着跑下草地来。
-
-只是最后一个姑娘，她脸色红润秀美，一头厚厚的金红头发，垂着眼睛文文静静地向他问好，仿佛她们对一个外乡小伙子这般轻狂撒野，叫她心里十分过意不去。
-
-===Original===
-
-She stood there abashed and uncertain, poor thing! just like a child, who knows not whether it should say something or not; but all the while she sidled up nearer and nearer to him. Then, when she was so close to him that her hair almost touched him, she opened her blue eyes wide, and looked straight at him.
-
-But she had a frightfully sharp look in those eyes of hers.
-
-“Rather come with me, and thou shalt have dancing﻿—or art thou tired, my lad?” cried a girl with blue-black hair, and a wild dark fire in her eyes. She tripped up and down, and clapped her hands. She had white teeth and hot breath, and would have dragged him off with her.
-
-===Chinese===
-
-她站在那里，又羞怯又局促，怪可怜的！活像个孩子，不知道该不该开口说话；可她一边却挨挨蹭蹭，离他越来越近。等到她凑得那样近，头发几乎碰着他了，她忽然睁开那双蓝眼睛，直勾勾地望进他眼里。
-
-可她那双眼睛里的目光，尖利得吓人。
-
-“还不如跟我来，让你跳个痛快——还是说累了，我的小子？”一个黑蓝色头发、眼里燃着狂野暗火的姑娘喊道。她轻盈地走来走去，拍着巴掌。她牙齿雪白，气息滚烫，简直要连拖带拽把他弄走。
-
-===Original===
-
-“Tie thyself up behind first, black Gyri!” giggled the others.
-
-And immediately she let the lad go, and wobbled and twisted, and went backwards so oddly.
-
-He couldn’t help staring after the black lassie, who stood and writhed and twisted so uncomfortably, as if she were concealing something behind her, and had, all at once, become so meek.
-
-But the fine bright girl with the slim slender waist, who had rushed on before him, and who seemed to him the loveliest of them all, began to laugh at him again and tease him.
-
-===Chinese===
-
-“先把你身后捆扎好了再说吧，黑居丽！”其余的姑娘哧哧笑道。
-
-她立刻放开了小伙子，扭扭摆摆、歪歪斜斜，倒退着走开，那模样好不古怪。
-
-他不由得盯着那黑发姑娘直瞧，只见她站在那里局促不安地扭来扭去，仿佛身后藏着什么物件，又忽然一下子变得那么温驯。
-
-可那位明媚俏丽、腰肢纤细的姑娘——就是先前在他前头飞跑、在他眼里也是她们中间最可爱的那一个——又冲着他笑闹起来，逗弄起他来。
-
-===Original===
-
-Run as he might, he shouldn’t catch her, she jibed and jeered; never should he find his drumsticks again, she said.
-
-But then her mood shifted right round, and she flung herself down headlong, and began to cry. She had followed his drumming the whole day, she said, and never had she heard any fellow who could beat *rat-tat-tat* so well; nor had she ever seen a lad who was so handsome while he was asleep. “I kissed thee then,” said she, and smiled up at him so sorrowfully.
-
-“Beware of the serpent’s tongue, lest it bite thee, swain! ’Tis worst of all when it licks thee first,” whispered the bashful one with the golden-red hair. She would fain have stolen between them so softly.
-
-And all at once the swain recollected the snake, which was as slender, and supple, and quick, and sparkling as the girl who lay there on the hillside, and wept and made fun at the same time and looked oddly alert and wary.
-
-===Chinese===
-
-他再怎么跑也休想追上她，她这样讥笑嘲弄；他的鼓槌么，永远也别想再找回来了，她说。
-
-可忽然间她的心思整个翻转过来，一头扑倒在地上，哭了起来。她听他的鼓声听了一整天，她说，从没听见哪个小子能把“咚哒哒”敲得这么好；她也从没见过哪个小伙子睡着的时候有这般俊。“那时候我还亲了你一口呢，”她说着，抬起眼朝他凄然一笑。
-
-“当心那蛇的信子，免得它咬着你，情郎！它先舔你一口，那才最毒呢。”那位金红头发、脸皮薄的姑娘低声说。她多想轻轻地、悄悄地挤到他们两人中间去。
-
-小伙子猛然想起了那条蛇——它也这般细长、柔韧、迅捷、闪光，正像这个躺在山坡上的姑娘，一边哭一边闹，一双眼却警觉得蹊跷。
-
-===Original===
-
-But a stooping, somewhat clumsy little thing now stuck her head quickly in between, and smiled shamefacedly at him, as if she knew and could tell him so much. Her eyes sparkled a long way inwards, and across her face there passed a sort of pale golden gleam, as when the last sunbeam slowly draws away from the grassy mountain slope.
-
-“At my place,” said she, “thou shalt hear such *Langelejk*39 as none else has ever heard. I will play for thee, and thou shalt listen to things unknown to others. Thou shalt hear all that sings, and laughs, and cries in the roots of trees, and in the mountains, and in all things that grow, so that thou wilt never trouble thy head about anything else in the world.”
-
-Then there was a scornful laugh; and up on a rock he saw a tall strongly built girl, with a gold band in her hair and a huge wand in her hand.
-
-She lifted a long wooden trumpet with such splendid powerful arms, threw back her neck with such a proud and resolute air, and stood firm and fast as a rock while she blew.
-
-===Chinese===
-
-可这会儿一个佝偻着背、有点笨拙的小个子姑娘，忽然把脑袋从中间探了进来，红着脸朝他微笑，仿佛她什么都知道，有一肚子话能讲给他听。她的眼睛在幽深处闪着光，脸上掠过一抹淡淡的金黄，就像最后一缕夕阳从青草山坡上缓缓收去时的光景。
-
-“到了我家，”她说，“你会听到谁也没听过的朗格莱克琴（Langelejk）39。我要弹给你听，你会听到旁人无从知晓的事情。你会听见树根里、群山里、一切生长的万物里那些歌唱、欢笑和哭泣的声音，从此这世上别的事情，你再也不会放在心上了。”
-
-接着响起一声轻蔑的笑；只见一块岩石上立着一个高挑健壮的姑娘，发间束着金带，手里拄着一根大手杖。
-
-她用那双健美有力的臂膀举起一支长长的木号，昂起脖颈，神情那般骄傲果决，吹奏的时候站得稳稳当当，纹丝不动，就像岩石一样。
-
-===Original===
-
-And it sounded far and wide through the summer evening, and rang back again across the hills.
-
-But she, the prettiest and daintiest of them all, who had cast herself on the ground, stuck her fingers in her ears, and mimicked her and laughed and jeered.
-
-Then she glanced up at him with her blue eyes peeping through her ashen-yellow hair, and whispered﻿—
-
-“If thou dost want me, swain, thou must pick me up.”
-
-===Chinese===
-
-号声在夏天的黄昏里传得很远很远，又一路回响着荡过群山。
-
-可她——她们中间最娇美最秀气的那一个，正扑在地上——把手指塞进耳朵里，学她的样儿，又是笑又是嘲。
-
-随后她抬眼望他，蓝眼睛从灰黄的头发缝里觑出来，低声说——
-
-“你要是想要我，情郎，就得把我从地上抱起来。”
-
-===Original===
-
-“She has a strong firm grip for a gentle maiden,” thought he to himself, as he raised her from the ground.
-
-“But thou must catch me first,” cried she.
-
-And right towards the house they ran﻿—she first, and he after her.
-
-Suddenly she stopped short, and putting both arms akimbo, looked straight into his eyes: “Dost like me?” she asked.
-
-===Chinese===
-
-“一位娇滴滴的姑娘，手劲儿倒真不小，”他把她从地上抱起来的时候，心里这样想。
-
-“可你得先抓住我才行，”她喊道。
-
-两人直朝那座房子奔去——她在前头，他在后面追。
-
-冷不防她收住脚，双手叉腰，直直望进他的眼睛：“你喜欢我么？”她问。
-
-===Original===
-
-The swain couldn’t say no to that. He had now got hold of her, and would have put his arm round her.
-
-“ ’Tis for thee to have a word in the matter, father,” she shouted all at once in the direction of the house; “this swain here would fain wed me.”
-
-And she drew him hastily towards the hut door.
-
-There sat a little grey-clad old fellow, with a cap like a milk-can on his head, staring at the livestock on the mountainside. He had a large silver jug in front of him.
-
-===Chinese===
-
-这个问题，小伙子怎么也说不出个“不”字。这会儿他已经抓住了她，正想伸胳膊搂住她。
-
-“这件事该你老人家说句话了，爹，”她忽然朝着房子的方向喊道；“这位情郎一心想娶我呢。”
-
-于是她急急忙忙地把他往小屋门口拽去。
-
-那边坐着一个穿灰衣裳的小老头，头上扣着一顶牛奶罐似的帽子，正望着山坡上的牲口出神。他面前摆着一只大银壶。
-
-===Original===
-
-“ ’Tis the homestead westward in the Blue Mountains that he’s after, I know,” said the old man, nodding his head, with a sly look in his eyes.
-
-“Haw, haw! That’s what they’re after, is it?” thought the swain. But aloud he said, “ ’Tis a great offer, I know; but methinks ’tis a little hasty too. Down our way ’tis the custom to send two go-betweens first of all to arrange matters properly.”
-
-“Thou *didst* send two before thee, and here they be,” quoth she smartly, and produced his drumsticks.
-
-“And ’tis usual with us, moreover, to have a look over the property first; though the lass herself have wit enough and to spare,” added he.
-
-===Chinese===
-
-“他打的是蓝山（Blue Mountains）以西这座农庄的主意，我心里明白，”老头说着点点头，眼睛里透出一丝狡黠。
-
-“嚯，嚯！原来他们打的是这个主意，是么？”小伙子心想。可嘴上他说：“这是份厚礼，我知道；不过我看也着实仓促了些。我们那边讲究先请两位媒人上门，把事情体体面面地议妥。”
-
-“你先前不是先打发两个来了么，喏，就在这儿呢，”她伶牙俐齿地答道，一面把他的鼓槌亮了出来。
-
-“再说按我们的规矩，总还得先相看相看家产；虽说姑娘本人就伶俐得够有余了，”他又添了一句。
-
-===Original===
-
-Then she all at once grew so small, and there was a nasty green glitter in her eyes﻿—
-
-“Hast thou not run after me the livelong day, and wooed me right down in the enclosure there, so that my father both heard and saw it all?” cried she.
-
-“Pretty lasses are wont to hold back a bit,” said the swain, in a wheedling sort of way. He perceived that he must be a little subtle here; it was not all love in this wooing.
-
-Then she seemed to bend her body backwards into a complete curve, and shot forward her head and neck, and her eyes sparkled.
-
-===Chinese===
-
-这时她忽然一下子缩得那么小，眼睛里闪出一股恶狠狠的绿光——
-
-“你不是追了我一整天，就在下面园子里当众求的亲，我爹听得清清楚楚、看得明明白白么？”她嚷道。
-
-“俊姑娘家总要先拿捏一番嘛，”小伙子哄劝似的说。他觉察到这里头得耍点心眼；这场求亲里搀的可不全是情意。
-
-她仿佛把身子向后弯成一张满弓，脑袋和脖颈倏地朝前一探，双眼灼灼放光。
-
-===Original===
-
-But the old fellow lifted his stick from his knee, and she stood there again as blithe and sportive as ever.
-
-She stretched herself out tall and stiff, with her hands in her silver girdle; and she looked right into his eyes and laughed, and asked him if he was one of those fellows who were afraid of the girls. If he wanted her he might perchance be run off his legs again, said she.
-
-Then she began tripping up and down, and curtseying and making fun of him again.
-
-But all at once he saw on the sward behind her what looked like the shadow of something that whisked and frisked and writhed round and round, and twisted in and out according as she practised her wheedling ways upon him.
-
-===Chinese===
-
-可老头把搁在膝上的手杖一抬，她便又站在那里，欢蹦乱跳，一如方才。
-
-她把自己抻得又高又僵直，双手插在银腰带上；她直望着他的眼睛笑，问他是不是那种怕姑娘的小子。她还说，他要是想要她，没准儿还得叫她再跑断他的腿。
-
-接着她又踏着轻步走过来走过去，一边行屈膝礼，一边重新拿他打趣。
-
-可忽然间，他看见她身后的草地上，有个什么东西的影子，甩来甩去、翻卷扭动，随着她对他使出千娇百媚的手段，那影子也穿进穿出、盘绕不定。
-
-===Original===
-
-“That is a very curious long sort of ribbon,” thought the drummer to himself in his amazement. They were in a great hurry, too, to get him under the yoke, he thought; but they should find that a soldier on his way to the manoeuvres is not to be betrothed and married offhand.
-
-So he told them bluntly that he had come hither for his drumsticks, and not to woo maidens, and he would thank them to let him have his property.
-
-“But have a look about you a bit first, young man,” said the old fellow, and he pointed with his stick.
-
-And all at once the drummer saw large dun cows grazing all along the mountain pastures, and the cowbells rang out their merry peals. Buckets and vats of the brightest copper shone all about, and never had he seen such shapely and nicely dressed milkmaids. There must needs be great wealth here.
-
-===Chinese===
-
-“好一条古里古怪的长缎带，”鼓手暗自纳罕。他们急着把他套上轭，这也太心切了，他想；可他们也该明白，一个赶去操练的士兵，是不能随随便便说订亲就订亲、说成亲就成亲的。
-
-于是他直截了当地告诉他们，他是来取鼓槌的，不是来求姑娘的，还请他们把他的东西还给他。
-
-“可你先四下里瞧一眼再说，年轻人，”老头说着，用手杖指了指。
-
-鼓手忽然看见满山的牧场上到处放牧着灰褐色的大奶牛，牛铃铛叮叮当当，敲出欢畅的调子。四下里到处亮闪闪的，全是光可鉴人的铜桶铜盆；还有那些挤奶女，一个个身段窈窕、装束齐整，他生平从没见过这样的。这里头必定藏着偌大的家业。
-
-===Original===
-
-“Perchance thou dost think ’tis but a beggarly inheritance I have here in the Blue Mountains,” said she, and sitting down on a haycock, she began chatting with him. “But we’ve four such *sætar*40 as this, and what I inherit from my mother is twelve times as large.”
-
-But the drummer had seen what he had seen. They were rather too anxious to settle the property upon him, thought he. So he declared that in so serious a matter he must crave a little time for consideration.
-
-Then the lass began to cry and take on, and asked him if he meant to befool a poor innocent, ignorant, young thing, and pursue her and drive her out of her very wits. She had put all her hope and trust in him, she said, and with that she fell a-howling.
-
-She sat there quite inconsolable, and rocked herself to and fro with all her hair over her eyes, till at last the drummer began to feel quite sorry for her and almost angry with himself. She was certainly most simple-minded and confiding.
-
-===Chinese===
-
-“你许是觉得，我在蓝山里的这份家当寒碜得很吧，”她说着，在一个干草垛上坐下来，同他攀谈起来。“可这样的夏季牧场（sætar）40，我们有四处，我从我娘那儿继承的，比这还要大上十二倍呢。”
-
-可鼓手该看见的都看见了。他们急着把这份家产往他头上安，未免太心切了些，他想。于是他声言，这般终身大事，他总得讨些时间考虑考虑。
-
-姑娘顿时哭闹起来，问他是不是存心作弄她这样一个可怜无辜、少不更事的嫩丫头，追着她，把她逼得几乎发疯。她把全部的希望和信托都押在他身上了，她说，说到这儿便嚎啕大哭起来。
-
-她坐在那里哭得无法安慰，头发披散了一脸，身子前仰后合地摇晃，到后来鼓手竟觉得怪可怜她，倒几乎要生自己的气了。她实在是天真烂漫，一副全然信人的样子。
-
-===Original===
-
-All at once she twisted round and threw herself petulantly down from the haycock. Her eyes spied all about, and seemed quite tiny and piercing as she looked up at him, and laughed and jested.
-
-He started back. It was exactly as if he again saw the snake beneath the birch tree down there when it trundled away.
-
-And now he wanted to be off as quickly as possible; he cared no longer about being civil.
-
-Then she reared up with a hissing sound. She quite forgot herself, and a long tail hung down and whisked about from behind her kirtle.
-
-===Chinese===
-
-冷不防她一扭身，赌着气从草垛上扑了下来。她的眼睛四下里窥探，抬眼望他时显得那么细小、那么尖利，一面笑，一面打趣。
-
-他吓得倒退了一步。这光景，恰像他又看见了下面那棵桦树底下衔尾滚走的蛇。
-
-这下他只想尽快脱身，客套不客套也顾不得了。
-
-她嘶的一声直起了身子。她全然忘形了，一条长尾巴从裙子后头耷拉下来，甩来甩去。
-
-===Original===
-
-He shouldn’t escape her in that way, she shrieked. He should first of all have a taste of public penance and public opinion from parish to parish. And then she called her father.
-
-Then the drummer felt a grip on his jacket, and he was lifted right off his legs.
-
-He was chucked into an empty cow-house, and the door was shut behind him.
-
-There he stood and had nothing to look at but an old billy-goat through a crack in the door, who had odd, yellow eyes, and was very much like the old fellow, and a sunbeam through a little hole, which sunbeam crept higher and higher up the blank stable wall till late in the evening, when it went out altogether.
-
-===Chinese===
-
-想这样从她手心里逃掉，休想，她尖声喊道。他得先尝尝当众悔罪的滋味，领教一个教区接着一个教区的悠悠众口。说着她把她的爹喊了来。
-
-鼓手只觉得衣襟被一把攥住，双脚腾空，整个人被提了起来。
-
-他被扔进一间空牛棚，门在身后砰地关上了。
-
-他站在那里，除了从门缝里望见一头老公羊——它长着一双古怪的黄眼睛，跟那老头像极了——再没有别的可看；还有透过一个小孔射进来的一线日光，顺着光秃秃的棚壁越爬越高，直到夜深才完全熄灭。
-
-===Original===
-
-But towards night a voice outside said softly, “Swain! swain!” and in the moonlight he saw a shadow cross the little hole.
-
-“Hist! hist! the old man is sleeping at the other side of the wall,” it sounded.
-
-He knew by the voice that it was she, the golden-red one, who had behaved so prettily and been so bashful the moment he had come upon the scene.
-
-“Thou need’st but say that thou dost know that serpent-eye has had a lover before, or they wouldn’t be in such a hurry to get her off their hands with a dowry. Thou must know that the homestead westwards in the Blue Mountains is mine. And answer the old man that it was me, Brandi, that thou didst run after all the time. Hist! hist! here comes the old man,” she whispered, and whisked away.
-
-===Chinese===
-
-可是入夜时分，外头有个声音轻轻喊道：“情郎！情郎！”月光里，他看见一道影子掠过那个小孔。
-
-“嘘！嘘！老头在墙那一边睡着呢，”那声音说。
-
-听嗓音他就知道是她，那个金红头发的，他刚一露面时她举止那么端好，脸皮那么嫩。
-
-“你只消说，你知道那蛇眼姑娘早有过一个情人了，不然他们哪会这么急，急着赔上嫁妆把她打发出门。你要知道，蓝山以西这座农庄是我的。你就回老头说，你一直追的是我布兰迪。嘘！嘘！老头来了，”她低声说完，一闪身去了。
-
-===Original===
-
-But a shadow again fell across the little hole in the moonlight, and the duck-necked one stuck her head in and peeped at him.
-
-“Swain, swain, art thou awake?”
-
-“That serpent-eye will make thee the laughingstock of the neighbourhood. She’s spiteful, and she stings. But the homestead westward in the Blue Mountains is mine, and when I play there the gates beneath the high mountains fly open, and through them lies the road to the nameless powers of nature. Do but say that ’twas me, Randi, thou wert running after, because she plays so prettily on the *Langelijk*.﻿—Hist, hist! the old man is stirring about by the wall!”﻿—she beckoned to him and was gone.
-
-A little afterwards nearly every bit of the hole was darkened, and he recognised the Black one by her voice.
-
-===Chinese===
-
-可月光里又有一道影子落在小孔上，那个鸭脖子姑娘把头探进来，朝他窥望。
-
-“情郎，情郎，你醒着么？”
-
-“那个蛇眼姑娘会叫你成为左近一带的笑柄。她心肠歹毒，还会蜇人。可蓝山以西的农庄是我的，我一在那儿弹琴，高山底下的门户便豁然洞开，门里便是通往自然界无名伟力的路。你只消说，你追的是我兰迪，因为我兰迪的朗格莱克琴弹得那么动听。——嘘，嘘！老头在墙根边走动了！”——她朝他招了招手，去了。
-
-过了不大一会儿，小孔差不多整个儿黑了，他听嗓音认出是那位黑姑娘。
-
-===Original===
-
-“Swain, swain!” she hissed.
-
-“I had to bind up my kirtle today behind,” said she, “so we couldn’t go dancing the *Halling-fling*41 together on the green sward. But the homestead in the Blue Mountains is my lawful property, and tell the old man that it was madcap Gyri thou wast running after today, because thou art so madly fond of dancing jigs and *hallings*.”
-
-Then she clapped her hands aloud, and straightway was full of fear lest she should have awakened the old man.
-
-And she was gone.
-
-===Chinese===
-
-“情郎，情郎！”她嘶嘶地说。
-
-“今天我只好把裙子在后头捆起来，”她说，“害得咱们不能一起在绿草地上跳哈灵飞旋舞（Halling-fling）41。可蓝山里的农庄是我名正言顺的产业。你告诉老头，你今天追的是疯丫头居丽，因为你最爱跳吉格舞和哈灵舞，跳得都发狂了。”
-
-说着她响亮地拍起手来，随即又满心害怕，生怕吵醒了老头。
-
-于是她也走了。
-
-===Original===
-
-But the lad sat inside there, and thought it all over, and looked up at the thin pale summer moon, and he thought that never in his whole life had he been in such evil case.
-
-From time to time he heard something moving, scraping, and snorting against the wall outside. It was the old fellow who lay there and kept watch over him.
-
-“Thou, swain, thou,” said another voice at the peephole.
-
-It was she who had planted herself so firmly on the rock with such sturdy hips and such a masterful voice.
-
-===Chinese===
-
-小伙子坐在里面，把这一切前前后后想了一遍，抬头望着那轮薄薄的、颜色苍白的夏月，心想自己这辈子从来没落到过这般凶险的境地。
-
-他不时听见有什么东西在墙外头动来动去，蹭啊，挠啊，还喷着鼻息。是那老头卧在外头守着他。
-
-“你，情郎，你啊，”窥孔边又响起另一个声音。
-
-是她，那个在岩石上站得那样稳、腰胯那样结实、嗓音那样霸道的姑娘。
-
-===Original===
-
-“For these three hundred years have I been blowing the *langelur42* here in the summer evenings far and wide, but never has it drawn anyone westward hither into the Blue Mountains. And let me tell thee that we are all homeless and houseless, and all thou seest here is but glitter and glamour. Many a man has been befooled hither time out of mind. But I won’t have the other lasses married before me. And rather than that any one of them should get thee, I’ll free thee from the mountains. Mark me, now! When the sun is hot and high the old man will get frightened and crawl into his corner. Then look to thyself. Shove hard against the door of the hayloft, and hasten to get thee over the fence, and thou wilt be rid of us.”
-
-The drummer was not slow to follow this counsel. He crept out the moment the sun began to burn, and cleared the fence with one good bound.
-
-In less than no time he was down in the valley again.
-
-And far, far away towards sunrise in the mountains, he heard the sound of her *langelur*.
-
-He threw his drum across his shoulder, and hied him off to the manoeuvres at Moen.
-
-But never would he play *rat-tat-tat* and beat the tattoo before the lasses again, lest he should find himself westwards in the Blue Mountains before he was well aware of it.
-
-===Chinese===
-
-“三百年来，我一直在夏天的黄昏里朝四面八方吹这长卢尔号（langelur）42，却从来没有把一个人引到西边蓝山里来。实话告诉你吧，我们全都是无家无舍的人，你在这里看见的一切，不过是虚光幻彩。打不知多少年起，就总有人被骗到这儿来。可我不让别的姑娘抢在我前头出嫁。与其让她们哪一个得了你，我宁愿放你出山。你给我记好了！等日头毒、日头高的时候，老头就会害怕，缩进他的角落里去。那时你就见机行事。使劲推开草料棚的门，赶紧翻过栅栏，你就能摆脱我们了。”
-
-鼓手毫不迟疑，照这主意办了。日头一开始发烫，他就爬了出来，一个漂亮的纵跃翻过了栅栏。
-
-一转眼他又下到了谷地里。
-
-在群山里远远的、远远的朝着日出的方向，他听见了她长卢尔号的声音。
-
-他把鼓往肩上一挎，赶往默恩操练去了。
-
-只是从此他再也不肯在姑娘们面前敲“咚哒哒”、打归营鼓了，生怕一个不留意，自己又到了蓝山以西的地方。
-
-## The Wind-Gnome / 风精
-
-===Original===
-
-There was once a skipper of Dyrevig called Bardun. He was so headstrong that there was no doing anything with him. Whatever he set his mind upon, that should be done, he said, and done it always was.
-
-If he promised to be at a dance, the girls could safely rely upon his being there, though it blew a tempest and rained cats and dogs.
-
-He would come scudding along on a *Færing*36 to his father’s house through storm and stress. Row upon row of girls would be waiting for him there, and he spanked the floor with every one of them in turn, and left their gallants to cool their heels as best they might.
-
-Cock-of-the-walk he always must be.
-
-He would go shark-fishing too, and would venture with his fishing gaff into seas where only large vessels were wont to go.
-
-If there was anything nobody else dared do, Bardun was the man to do it. And, absurd and desperate as the venture might be, he always succeeded, so that folks were always talking about him.
-
-===Chinese===
-
-从前，迪勒维克（Dyrevig）有个船长，名叫巴尔杜恩（Bardun）。他固执得厉害，谁也拿他没法子。他说，凡是他打定主意要做的事，就非做成不可——而那些事也从来件件都做成了。
-
-他若答应去舞会，姑娘们尽可放心等他到场，哪怕外面刮着狂风、下着倾盆大雨。
-
-任凭风狂雨骤，他总会驾着一艘法灵艇（Færing）36，一路飞驶赶回父亲家中。那里总有一排排姑娘等着他，他便挨个儿同她们跳，跳得地板咚咚作响，把姑娘们的情郎撇在一旁，让他们爱怎么干等就怎么干等。
-
-他天生就非要处处称雄不可。
-
-他还去捕鲨，敢带着搭钩闯进素来只有大船才去的海域。
-
-只要有谁也不敢做的事，做这事的必定是巴尔杜恩。而且那营生再荒唐、再玩命，他总能得手，于是人们嘴里总也离不开他。
-
-===Original===
-
-Now, right out at sea, beyond the skerries, lay a large rock, the lair of wildfowl, whither the merchant who owned it came every year to bring away rich loads of eiderdown. A long way down the side of this lofty rock was a cleft. Nobody could tell how far *into* the rock it went, and so inaccessible was it there that its owner had said that whoever liked might come and take eiderdown from thence. It became quite a proverb to say, when anything couldn’t be done, that it was just as impossible as taking eiderdown from Dyrevig rock.
-
-But Bardun passed by the rock, and peeped up at the cleft, and saw all the hosts of the fowls of the air lighting upon it so many times that he felt he needs must try his hand at it.
-
-He lost no time about it, and the sun was shining brightly as he set out.
-
-He took with him a long piece of rope, which he cast two or three times round a rocky crag, and lowered himself down till he was right opposite the cleft. There he hung and swung over it backwards and forwards till he had got a firm footing, and then he set about collecting eiderdown and stuffing his sacks with it.
-
-===Chinese===
-
-且说在外海上，礁岛群以外，卧着一座大岩，是野禽栖聚的巢窟，岩主商人年年前来，运走一船船丰厚的绒鸭绒。这高高的岩壁下方很低的地方，有一道裂罅。没人说得清它究竟往岩体深处延伸多远；那地方又偏偏无法企及，岩主便放话说，谁若有本事，尽管来取那儿的绒鸭绒。后来每逢有办不成的事，人们便有一句现成的俗话——那事就跟上迪勒维克岩采绒鸭绒一样，办不到。
-
-可巴尔杜恩一回回打岩旁经过，仰头窥看那道裂罅，眼见空中的禽鸟成群成群一次次栖落其上，终于心头发痒，觉得非去试一手不可。
-
-他毫不耽搁；动身那天，日头正照得明亮晃眼。
-
-他带上一条长绳，在岩尖上绕了两三匝，攀绳而下，一直落到正对裂罅的地方。他就悬在那里，在罅前荡过来荡过去，直到立稳了脚跟，这才动手采集绒鸭绒，往一只只袋子里塞。
-
-===Original===
-
-He went searching about for it so far into the rocky chasm that he saw no more than a gleam of sunlight outside the opening, and he couldn’t take a hundreth part of the eiderdown that was there.
-
-It was quite late in the evening before he gave up trying to gather it all. But when he came out again, the stone which he had placed on the top of the rope and tied it to was gone. And now the rope hung loosely there, and dangled over the side of the rock. The wind blew it in and out and hither and thither. The currents of air sported madly with it, so that it always kept sheer away from the rock and far out over the abyss.
-
-There he stood then, and tried again and again to clutch hold of it till the sun lay right down in the sea.
-
-When it began to dawn again, and the morning breeze rose up from the sea, he all at once heard something right over his head say﻿—
-
-===Chinese===
-
-他循着绒毛一路寻进岩隙，深到回望洞口，外面只剩一缕日光；那里面藏着的绒鸭绒，他连百分之一也拿不完。
-
-直到夜深，他才死了心，不再想把绒毛收尽。可等他再钻出洞来，原先压在绳顶上系绳的那块石头竟不见了。绳子松松地悬在那儿，从岩边荡下去。风把它吹得忽进忽出、忽东忽西。股股气流拿它疯也似的耍弄，它总是笔直地荡离岩壁，远远悬在深渊上空。
-
-他便立在那里，一遍又一遍地伸手去抓，直到太阳直落进海里。
-
-待到天色又破晓，晨风从海上刮起，他蓦地听见头顶正上方有什么东西说道——
-
-===Original===
-
-“It blows away, it blows away!”
-
-He looked up, and there he saw a big woman holding the rope away from the cliff side.
-
-Every time he made a grip at it she wrenched and twisted it right away over the rocky wall, and there was a laughing and a grinning all down the mountain side﻿—
-
-“It blows away, it blows away!”
-
-And, again and again, the rope drove in and out and hither and thither.
-
-===Chinese===
-
-“要吹走啦，要吹走啦！”
-
-他抬头一望，只见一个大个子女人，正把绳子从崖边拽开。
-
-他每回伸手去抓，她便把绳子一拧一扯，整个拽过石壁那头去；满山坡顿时一片嬉笑、一片龇牙咧嘴——
-
-“要吹走啦，要吹走啦！”
-
-而那绳子便一次又一次，忽进忽出、忽东忽西。
-
-===Original===
-
-“You had better take a spring at once, and not wait till you’re tired,” thought he.
-
-It was a pretty long leap to take, but he went back a sufficient distance, and then out he sprang.
-
-Bardun was not the man to fall short of anything. He caught the rope and held it tight.
-
-And, oddly enough, it seemed now to run up the cliff-side of its own accord, just as if someone were hoisting it.
-
-===Chinese===
-
-“索性趁早纵身一跳，别等累得没了力气。”他心想。
-
-这一跳委实不近，可他往后退足了距离，随即纵身跃出。
-
-巴尔杜恩岂是功亏一篑的人。他一把抓住绳子，攥得死紧。
-
-说来也怪，这会儿绳子竟自个儿顺着崖壁往上跑，仿佛有什么人在上头往上拽似的。
-
-===Original===
-
-But in front of the rocky crag to which he had fastened the rope, he heard a soughing and a sighing, and something said, “I am the daughter of the Wind-Gnome, and now thou hast dominion over me! When the blast blows and whines about thee ’tis I who long for thee. And here thou hast a rudder which will give thee luck and a fair wind whithersoever thou farest. He who is with thee shall thrive, and he who is against thee shall suffer shipwreck and be lost. For ’tis I who am in the windy gusts.”
-
-Then all at once everything was quite still; but down on the sea below there swept a heavy squall.
-
-There stood Bardun with the rudder in his hand, and he understood that it was not a thing to be lightly cast away.
-
-Homeward he steered with a racing breeze behind him, and he had not sailed far before he met a galeas which gave him the Bergen price for his eiderdown.
-
-===Chinese===
-
-可就在他系绳的那座岩尖前，他听见一阵呜咽、一声长叹，有什么东西说道：“我乃风精（Wind-Gnome）之女，如今你已主宰了我！每当狂风在你周身呼啸悲鸣，那是我思念你。这里有一柄舵赠你：无论你驶向何方，它都保你走运、一路顺风。助你的人必得兴旺，与你作对的人必遭船难、沦亡海上。因为我就在那阵阵疾风里。”
-
-随即四下里骤然一片死寂；唯有下方的海面上，扫过一阵沉重的狂风。
-
-巴尔杜恩手握那柄舵立在那里，心里明白，这可不是能随手丢弃的东西。
-
-他掌舵归家，疾风在后；没驶出多远，便遇上一艘加利亚斯帆船（galeas），照卑尔根（Bergen）的价钱买下了他的绒鸭绒。
-
-===Original===
-
-But Bardun was not content with only going thither once. He went just the same as before, and he returned from the Dyrevig rock with a pile of sacks of eiderdown on his boat right up to the mast.
-
-He bought houses and ships; mightier and mightier he grew.
-
-And it was not long before he owned whole fishing-grounds, both northwards and southwards.
-
-Those who submitted to him, and did as he would have them do, increased and prospered, and saw good days; but all who stood in his way were wrecked on the sea and perished, for the Wind-Gnome was on his side.
-
-So things quickly went from good to better with him. What was to him a fair wind was the ruin of all those who were in any way opposed to him. At last he became so rich and mighty that he owned every blessed trading-place and fishing-station in all Finmark, and sent vessels even as far as Spitzbergen.
-
 ===Chinese===
-
-可巴尔杜恩只去一趟并不满足。他照旧前往，一趟趟从迪勒维克岩返回，船上装着绒鸭绒袋子，直堆到桅杆顶。
 
-他买房屋，买船只；势力越来越壮大。
+1. *Evje*（埃维）意为一条水流缓慢的小河。 ↩︎
 
-没过多久，南边北边整片整片的渔场，都归到了他名下。
+2. 挪威农民与自己的田庄同名。挪威没有贵族，因此农民亦即田庄主人所占的社会地位，远比德国的农民为高。 ↩︎
 
-凡归顺他、照他意思行事的人，家业日增月盛，日子过得兴旺；但凡拦他道的，无一不在海上船毁人亡——因为风精与他同在。
+3. 大路沿线的斯基多农户（*Skydo-Bauern*）为旅客提供床铺和饮食。 ↩︎
 
-于是他的光景很快好上加好。于他是顺风的，对处处同他作对的人便是覆亡。到后来，他富极势大，全芬马克（Finmark）大大小小的商埠渔站无一不归他所有，船队甚至远航至斯匹次卑尔根（Spitzbergen）。
+4. 北挪威的一个地区。 ↩︎
 
 ===Original===
 
-Nobody durst sell fish up north without his leave, and his sloops sailed over to Bergen eighteen at a time.
+5. A boat with three oars on each side. ↩︎
 
-He ruled and gave judgment as it seemed best to him.
+6. A long pole, with a hooked iron spike at the end of it, for spearing *Kvejte* or hallibut with. ↩︎
 
-But the magistrates thought that such authority was too much for one man to have, and they began to make inquiries, and receive complaints of how he domineered the people.
+7. A large boat with five oars on each side, used for winter fishing in northern Norway. ↩︎
 
-Next, the magistrates sent him a warning.
+8. The chief port in those parts. ↩︎
 
-“But the right to rule lies in my rudder,” thought Bardun to himself.
-
 ===Chinese===
-
-北边一带，没他准许谁也不敢卖鱼；他的单桅帆船开赴卑尔根，一次便是十八艘。
 
-他统辖一方、裁断诸事，一切只凭自己的心意。
+5. 每侧各配三支桨的船。 ↩︎
 
-可长官们觉得，这般权柄握在一个人手里未免太过了，便着手查究，收受众人控告他如何作威作福、欺压民众的状纸。
+6. 一根长杆，末端装有带倒钩的铁尖，用来叉捕 *Kvejte*（大比目鱼）。 ↩︎
 
-随后，长官们向他发出了一道警告。
+7. 每侧各配五支桨的大船，用于北挪威的冬季捕捞。 ↩︎
 
-“然而统治之权，就握在我的舵里。”巴尔杜恩心中暗想。
+8. 那一带的首要港口。 ↩︎
 
 ===Original===
-
-Then the magistrates summoned him before the tribunal.
-
-Bardun simply whistled contemptuously.
 
-At last matters came to such a pitch that the magistrates sailed forth to seize him in the midst of a howling tempest, and down they went in the Finmark seas.
+9. *Hin Karen* = “the devil.” “Karen” is the Danish “Karl.” ↩︎
 
-Then Bardun was made chief magistrate, till such time as the king should send up another.
+10. The *Klör*, or clews, were rings in the corner of the sail to fasten it down by in a strong wind. *Setja ei Klo* = “take in the sail a clew.” *Setja tvo*, or *tri Klör* = “take it in two or three clews,” I.e., diminish it still further as the wind grew stronger. ↩︎
 
-But the new man who came had not been very long in office there before it seemed to him as if it was not he but Bardun who held sway.
+11. A demon peculiar to the north Norwegian coast. It rides the seas in a half-boat. Compare Icelandic *draugr*. ↩︎
 
-So the same thing happened over again.
+12. See note 6. ↩︎
 
 ===Chinese===
 
-于是长官们传他上裁判所到案。
+9. *Hin Karen*＝「魔鬼」。「Karen」即丹麦语的「Karl」。 ↩︎
 
-巴尔杜恩只轻蔑地打了个呼哨。
+10. *Klör* 即帆角环，是帆角上的环扣，风大时用来把帆收紧扣牢。*Setja ei Klo*＝「收一个帆角」。*Setja tvo* 或 *tri Klör*＝「收两三个帆角」，也就是说，风势愈猛，帆面便愈收愈小。 ↩︎
 
-事态愈演愈烈，长官们终于在一阵咆哮呼号的风暴中扬帆出海，前来捉拿他，结果尽数沉没在芬马克的海里。
+11. 北挪威海岸特有的一种恶魔，驾着半条船在海上游弋。参较冰岛语 *draugr*。 ↩︎
 
-于是巴尔杜恩被任为首席长官，权且署理，只等国王另派新官上来。
+12. 见注 6。 ↩︎
 
-可新官到任未久，便觉得在此地发号施令的不是自己，倒是巴尔杜恩。
-
-于是同一出戏又原样重演了一遍。
-
 ===Original===
 
-Bardun was summoned in vain before the courts, and the magistrates came forth to seize him and perished at sea.
+13. *Være med hu, Mor.* *Hu* is the Danish *Hun*. ↩︎
 
-But when the next governor was sent up to Finmark, it was only the keel of the king’s ship that came drifting in from the sea. At last nobody would venture thither to certain ruin, and Bardun was left alone, and ruled over all. Then so mighty was he in all Finmark that he reigned there like the king himself.
+14. This untranslatable word is a derivative of the Icelandic *Gandr*, and means magic of the black or malefic sort. ↩︎
 
-Now he had but one child, and that a daughter.
+15. The northernmost province of Norway, right within the Arctic circle. ↩︎
 
-Boel was her name, and she shot up so handsome and comely that her beauty shone like the sun. No bridegroom was good enough for her, unless, perhaps, it were the king’s son.
+16. The huts peculiar to the Norwegian Finns. ↩︎
 
 ===Chinese===
 
-传巴尔杜恩到庭，也是白传；长官们出马前来捉拿他，又都葬身海上。
+13. *Være med hu, Mor*。*Hu* 即丹麦语的 *Hun*。 ↩︎
 
-及至下一位总督再被派上芬马克，从海上漂回来的，只有国王座船的一截龙骨。到末了，再没有人肯上那儿去白白送死，巴尔杜恩便落得独自一人，统辖一切。那时他在整个芬马克权势之大，统治得俨然如国王本人一般。
+14. 这个无法翻译的词是冰岛语 *Gandr* 的派生词，指黑色的、即加害于人的一类法术。 ↩︎
 
-如今他膝下只有一个孩子，而且是个女儿。
+15. 挪威最北的省份，恰在北极圈之内。 ↩︎
 
-她名叫波埃尔（Boel），出落得秀美端庄，容光如太阳般耀眼。天下没有哪个新郎配得上她——兴许，除了国王的儿子。
+16. 挪威芬恩人特有的棚屋。 ↩︎
 
 ===Original===
-
-Wooers came from afar, and came in vain. She was to have a dower, they said, such as no girl in the North had ever had before.
-
-One year quite a young officer came up thither with a letter from the king. His garments were stiff with gold, and shone and sparkled wherever he went. Bardun received him well, and helped him to carry out the king’s commands.
 
-But since the day when he himself was young, and got the answer, “Yes!” from his bride, he had never been so happy as when Boel came to him one day and said that the young officer had wooed her, and she would throw herself into the sea straightway if she couldn’t have him.
+17. To sing songs (here magic songs), as the Finns do. Possibly derived from the Finnish verb *joikun*, which means monotonous chanting. ↩︎
 
-In this way, he argued, his race would always sit in the seat of authority, and hold sway when he was gone.
+18. The Norse *Kverva Syni* is to delude the sight by magic spells. ↩︎
 
-While the officer, in the course of the summer, was out on circuit, Bardun set a hundred men to work to build a house for them.
+19. I.e., the boat he (Jack) wanted to build. ↩︎
 
-It was to shine like a castle, and be bright with high halls and large reception-rooms, and windows in long rooms; and furs and cloth of gold and bright tiles were fetched from the far South.
+20. A mountain between Sweden and Norway. ↩︎
 
 ===Chinese===
 
-求亲的人从远方络绎而来，又都无功而返。人们说，她将有一份嫁妆，是北方姑娘从来不曾有过的。
+17. 唱歌（此处指唱咒歌），如芬恩人惯做的那样。可能源出芬兰语动词 *joikun*，意为单调的吟唱。 ↩︎
 
-有一年，一位十分年轻的军官带着国王的书信来到此地。他一身衣袍金线累累，走到哪里都熠熠生辉。巴尔杜恩殷勤接待，帮他办理国王交办的事项。
+18. 古诺斯语 *Kverva Syni*，指以咒术迷惑人的眼目。 ↩︎
 
-打从当年他自己年轻、从新娘口中得到那一声“愿意！”以来，他还从没有那样欢喜过——那天波埃尔来对他说，年轻的军官向她求了亲，她若嫁不成他，宁可立刻一头跳进海里。
+19. 即他（杰克）想造的那条船。 ↩︎
 
-他这般盘算：如此一来，他的血脉便可世代居于权位，在他身后依然执掌大权。
+20. 瑞典与挪威之间的一座山。 ↩︎
 
-那年夏天，军官外出巡回办案，巴尔杜恩便征调一百名工匠，替他们起造宅邸。
-
-宅子要造得辉煌如城堡：高敞的厅堂、宽阔的客室，长厅里开着一列列长窗；毛皮、金锦和明亮的瓷砖，都从遥远的南方采办运来。
-
 ===Original===
 
-And in the autumn there was such a wedding that the whole land heard and talked about it.
+21. I.e., the boat he would be building. ↩︎
 
-But it was not long before Bardun began to find that to be a fact which was already a rumour, to wit, that the man who had got his daughter would fain have his own way also.
+22. Meaning that he would never have a chance of building the new sort of boat that his mind was bent on. ↩︎
 
-He laid down the law, and gave judgment like Bardun himself; and he overruled Bardun, not once nor twice.
+23. The Finn’s hut. ↩︎
 
-Then Bardun went to Boel, and bade her take her husband to task, and look sharp about it. He had never yet seen the man, said he, who couldn’t be set right by his bride in the days when they did nothing but eat honey together.
+24. *Tvinde Knuder*. When the Finn tied *one* magic knot, he raised a gale, so two knots would give a tempest. ↩︎
 
-But Boel said that she had wedded a man who, to her mind, was no less a man than her own father; and it was his office, besides, to uphold the law and jurisdiction of the king.
-
 ===Chinese===
-
-到了秋天，那场婚礼办得轰轰烈烈，举国上下都听说了，都在谈论。
 
-可没过多久，巴尔杜恩便发觉，先前只是传闻的事竟成了事实——也就是说，娶了他女儿的那个人，也偏要自作主张。
+21. 即他将会造的那条船。 ↩︎
 
-他也颁定规矩、裁断是非，俨然另一个巴尔杜恩；而且他压过巴尔杜恩，不止一回两回。
+22. 意思是说，他心心念念要造的那种新船，永远不会有机会造出来了。 ↩︎
 
-于是巴尔杜恩去见波埃尔，嘱咐她去规劝丈夫，还要即刻上心。他说，他还从未见过哪个男人，在新婚燕尔、整日价甜如蜜的日子里，不能被新娘子扳过来的。
+23. 芬恩人的棚屋。 ↩︎
 
-可波埃尔说，她嫁的这个男人，依她看并不比她父亲逊色；何况他的职分，本就是维护国王的法律与司法。
+24. *Tvinde Knuder*（魔结）。芬恩人打*一个*魔结便能掀起大风，那么打两个结便是风暴了。 ↩︎
 
 ===Original===
 
-Young folks are easy to talk over, thought Bardun. One can do anything with them when one only makes them fancy they are having their own way. And it is wonderful how far one can get if one only bides one’s time, and makes the best of things. Whatever was out of gear he could very easily put right again, when once he got a firm grip of the reins.
+25. I.e., where the Gan-Finn let out the wind. ↩︎
 
-So he praised everything his son-in-law did, and talked big about him, so that there was really no end to it. He was glad, he said, that such a wise and stately ruler was there, ready to stand in his shoes against the day when he should grow old.
+26. An eight-oared boat. ↩︎
 
-And so he made himself small, and his voice quivered when he spoke, as if he were really a sick and broken-down man.
+27. A place where seabirds’ eggs abound. ↩︎
 
-But it didn’t escape Boel how he slammed to the doors, and struck the stones with his stick till the sparks flew.
+28. A contraction of *Sexæring*, i.e., a boat with six oars. ↩︎
 
-Next time the court met, Bardun was taxed to a full tenth of the value of all his property, according to the king’s law and justice.
-
 ===Chinese===
-
-年轻人好说话，巴尔杜恩心想，只消让他们觉得自己事事随心，便什么都好商量。而且只要沉得住气、善处时势，天大的事也能办成。凡是脱了榫的地方，等他一旦把缰绳攥牢，都不难重新拨正。
 
-于是女婿做的事他件件称赞，把他夸得天花乱坠，简直没完没了。他说，有这般贤明庄重的执政者守在那里，待他年老之日正好接他的位，他心里欢喜。
+25. 即甘-芬恩放风出来的那个地方。 ↩︎
 
-他就此把自己装得低微，说话时嗓音发颤，仿佛当真是个病弱衰颓之人。
+26. 八桨船。 ↩︎
 
-可他怎样把门摔得砰砰作响，怎样拿手杖敲得石头火星四溅，波埃尔都看在眼里。
+27. 海鸟蛋盛产之地。 ↩︎
 
-裁判所再度开庭，依照国王的法律与公道，巴尔杜恩被课以全部家产价值的整整十分之一。
+28. *Sexæring*（塞克萨灵艇）的缩略，即六桨船。 ↩︎
 
 ===Original===
 
-Then only did he begin to foresee that it might fare with the magistrates now as it had done formerly.
+29. Eng. dialect word (the Norse is *staur*) meaning impediments of any kind. ↩︎
 
-But all women like pomp and show, thought he, and Boel was in this respect no different to other people. And she was no daughter of his either, if she couldn’t keep the upper hand of her husband.
+30. *Daudvatn* (Dan. *Dödvand*), water in which there is no motion. ↩︎
 
-So he bought her gold and jewels, and other costly things. One day he came with a bracelet, and another day with a chain; and now it was a belt, and now a gold embroidered shoe. And every time he told her that he brought her these gifts, because she was his dearest jewel. He knew of nothing in the world that was too precious for her.
+31. *Lille Jule-aften*, i.e., the day before Christmas Eve (*Jule-aften*). ↩︎
 
-Then, in his most pleasant, most courtly style, he just hinted that she might see to it, and talk her husband over to other ways.
+32. A fishing-station, where fishermen assemble periodically. ↩︎
 
 ===Chinese===
 
-直到这时，他才开始预见到：如今这些长官，怕要落得同从前那些人一样的下场。
+29. 英格兰方言词（古诺斯语作 *staur*），意为各种各类的阻碍之物。 ↩︎
 
-可是女人个个爱荣华排场，他想，波埃尔在这上头与旁人并无两样。她若制服不住自己的丈夫，也就算不得他的女儿。
+30. *Daudvatn*（丹麦语 *Dödvand*），指毫无流动的死水。 ↩︎
 
-于是他给她买金饰、买珠宝，买各样贵重之物。今天携来一只镯子，明天送来一条项链；忽而是条腰带，忽而又是一只金绣鞋。每回他都对她说，送她这些礼物，是因为她才是他最珍贵的珠宝。普天之下，他知道再没有什么东西贵重得配不上她。
+31. *Lille Jule-aften*，即圣诞前夜（*Jule-aften*）的前一天。 ↩︎
 
-随后，他便以最和悦、最谦恭有礼的姿态，只轻轻点了一句：她不妨留意着些，把她丈夫劝上别的路子。
+32. 一处渔站，渔人们定期聚集于此。 ↩︎
 
 ===Original===
 
-But it booted him even less than before.
+33. I.e., at nothing﻿—a house having usually only four walls. ↩︎
 
-And so things went on till autumn. The king’s law was first, and his will was only second.
+34. See “The Fisherman and the Draug.” ↩︎
 
-Then he began to dread what would be the end of it all. His eyes sparkled so fiercely that none dare come near him. But at night he would pace up and down, and shriek and bellow at his daughter, and give her all sorts of vile names.
+35. See “The Fisherman and the Draug.” ↩︎
 
-Now one day he came in to Boel with a heavy gold crown full of the most precious stones. She should be the Queen of Finmark and Spitzbergen, said he, if her husband would do according to his will.
+36. A small two-oared boat. ↩︎
 
 ===Chinese===
 
-然而这比先前更加无济于事。
+33. 即望着一片空无——房子通常只有四面墙而已。 ↩︎
 
-事情就这样挨到了秋天。国王的法律居先，他的意志只得靠后。
+34. 参见《渔夫与德劳格》。 ↩︎
 
-他开始害怕这一切终将如何了局。他双眼凶光灼灼，没人敢走近他身边。到了夜里，他便踱来踱去，冲着女儿尖声喊叫、大声咆哮，把种种恶毒的名字加在她头上。
+35. 参见《渔夫与德劳格》。 ↩︎
 
-一天，他捧着一顶沉甸甸、镶满至宝的金冠进来见波埃尔。他说，只要她丈夫肯依他的意思行事，她就做芬马克和斯匹次卑尔根的女王。
+36. 双桨小船。 ↩︎
 
 ===Original===
 
-Then she looked him stiffly in the face, and said she would never seduce her husband into breaking the king’s law.
+37. *Hulder, huldre*, a name for anything elfin or gnomish. Compare Icel. *Hulda*, a hiding, covering. It implies the invisibility of the elfin race. ↩︎
 
-He grew as pale as the wall behind him, and cast the gold crown on the floor, so that there was a perfect shower of precious stones about them.
+38. *Ligorm*, serpent that eats the dead. If we have Lichfield and lichgate, we may have lichworm too. ↩︎
 
-She must know, said he, that her father and none other was king here. And now the young officer should find out how it fared with them who sat in his seat.
+39. A long slow dance, and the music to it. ↩︎
 
-Then Boel washed her hands of her father altogether, but she advised her husband to depart forthwith.
+40. A *Sæter* (Swed. *säter*) is a remote pasturage with huts upon it, where the cows are tended and dairy produce prepared for market and home use during the summer. ↩︎
 
-And on the third day she had packed up all her bridal finery, and departed in the vessel with the young officer.
-
 ===Chinese===
-
-她却直僵僵地瞪着他的脸，说她决不肯诱劝丈夫去违犯国王的法律。
 
-他的脸霎时白得如同身后的墙壁，把金冠掼在地上，掼得宝石如骤雨般在他们四周飞溅。
+37. *Hulder, huldre*，泛指一切精灵妖属的名目。参较冰岛语 *Hulda*，意为遮藏、掩覆；它暗示精灵一族的隐形无踪。 ↩︎
 
-他说，她须知：在这地方称王的，不是别人，正是她父亲。如今，那年轻军官也该尝一尝，坐他这把交椅的人是何等下场。
+38. *Ligorm*，食尸之蛇。英语里既有 Lichfield（利奇菲尔德）和 lichgate（墓门），自然也可以有 lichworm（尸蠕虫）。 ↩︎
 
-波埃尔从此同父亲一刀两断，再不相干；只是她劝丈夫即刻动身离去。
+39. 一种缓慢的长舞，兼指伴舞的乐曲。 ↩︎
 
-到第三天，她已收拾好全部嫁时华服，随同年轻军官登船而去。
+40. *Sæter*（瑞典语 *säter*）是偏远的牧场，上头建有棚屋，夏季在那里看护奶牛，制备乳品，以供售卖和自家食用。 ↩︎
 
 ===Original===
 
-Then Bardun smote his head against the wall, and that night he laughed, so that it was heard far away, but he wept for his daughter.
+41. A country dance of a boisterous jig-like sort. ↩︎
 
-And now there arose such a storm that the sea was white for a whole week. And it was not long before the tidings came that the ship that Boel and her husband had sailed by had gone down, and the splinters lay and floated among the skerries.
+42. A long wooden trumpet. ↩︎
 
-Then Bardun took the rudder he had got from the Wind-Gnome, and stuck it into the stern of the largest yacht he had. He was God himself now, said he, and could always get a fair wind to steer by, and could rule where he would in the wide world. And southwards he sailed with a rattling breeze, and the billows rolled after him like mounds and hillocks.
+43. A giantess, the wife of the mountain gnome, who rules in the Dovrefeld. ↩︎
 
-Heavier and heavier grew the sea, till it rolled like white mountains as high as the rocky walls of Lofoten.
+44. I.e., the general dealer’s wife. ↩︎
 
 ===Chinese===
 
-巴尔杜恩一头朝墙上撞去。那天夜里，他放声大笑，笑声远传四方——可为着女儿，他哭了。
+41. 一种喧腾跳跃、近似吉格舞的乡间舞。 ↩︎
 
-随即起了这样一场风暴，海整整翻了一个星期的白浪。不久便传来消息：波埃尔和她丈夫乘坐的那条船沉没了，碎裂的船板漂在礁岛群之间。
+42. 一支长长的木制号角。 ↩︎
 
-于是巴尔杜恩取出风精所赠的那柄舵，装上他最大的一艘快帆船的船尾。他说，如今他自己就是上帝了，随时都能得着顺风行船，在这茫茫世界上想统治哪里，便统治哪里。他乘着猎猎疾风一路向南，巨浪在他船后翻滚，宛如一座座土丘山岗。
+43. 一位女巨人，统治多夫勒山（Dovrefeld）的那位山精之妻。 ↩︎
 
-海越涌越沉，翻腾起来如白色的高山，同罗弗敦（Lofoten）的岩壁一般高。
+44. 即杂货商人的妻子。 ↩︎
 
 ===Original===
 
-It couldn’t well be less when he was to rule the whole world, cried he. And so he set his rudder dead southwards.
+45. Thin cakes that can be doubled in two and eaten with syrup. ↩︎
 
-He never diminished his sail one bit, and worse and worse grew the storm, and higher and higher rose the sea.
+46. Boxes containing provisions for voyages or journeys. ↩︎
 
-For now he was steering right into the sun.
+47. Flat cakes broken up with butter. ↩︎
 
 ===Chinese===
 
-他嚷道，他既要统治整个世界，这浪头自然小不了。说罢便把舵死死对准正南。
+45. 薄脆饼，可以对折成两半，蘸着糖浆吃。 ↩︎
 
-他一寸帆也不肯收；风暴愈来愈猛，海浪愈涌愈高。
+46. 装运航程或旅途食物的箱子。 ↩︎
 
-因为此刻，他正径直朝着太阳驶去。
-
-## Tug of War / 拔河
-
-===Original===
-For the last two or three days the weather had been terrific; but on the third day it so far cleared up that one of the men who belonged to the fishing station thought that they might manage to drag the nets a bit that day. The others, however, were not inclined to venture out. Now it is the custom for the various crews to lend each other a hand in pushing off the boats, and so it happened now. When, however, they came to the Fembøring, which was drawn up a good distance ashore, they found the oars and the thwarts turned upside down in the boat, and, more than that, despite all their exertions, it was impossible to move the boat from the spot. They tried once, twice, thrice; but it was of no use. But then one of them, who was known to have second sight, said that, from what he saw, it would be best not to touch the boat at all that day; it was too heavy for the might of man to move. One of the crew, however, who belonged to the fishing-station (he was a smart lad of fourteen), was amusing them all the time with all manner of pranks and tomfoolery. He now caught up a heavy stone, and pitched it with all his might right into the stern of the boat. Then, suddenly and plainly visible to them all, out of the boat rushed a Draug in seaman’s clothes, but with a heavy crop of seaweed instead of a head. It had been weighing down the boat by sitting in the stern, and now dashed into the sea, so that the foam spirted all over them. After that the Fembøring glided quite smoothly into the water. Then the man with second sight looked at the boy, and said that he should not have done so. But the lad went on laughing as before, and said he didn’t believe in such stuff. When they had come home in the evening, and the folks lay sleeping in the fishing-station, they heard, about twelve o’clock at night, the lad yelling for help; it even seemed to one of them, by the light of the train-oil lamp, as if a heavy hand were stretching forward from the door right up to the bench on which the lad lay. The lad, yelling and struggling, had already been dragged as far as the door before the others had so far come to their senses as to think of grasping him round the body to prevent him from being dragged right out. And now, in mid doorway, a hard fight began, the Draug dragging him by the legs, while the whole crew tugged against him with the boy’s arms and upper limbs. Thus, amidst yelling and groaning, they swayed to and fro all through the midnight hour, backwards and forwards, in the half-open door; and now the Draug, and now the men, had the most of the boy on their side of the doorway. All at once the Draug let go, so that the whole crew fell higgledy-piggledy backwards on to the floor. Then they found that the boy was dead; it was only then that the Draug had let him go.
-
-===Chinese===
-前两三天，天气一直狂暴得吓人；到第三天总算放晴了些，渔场上有个汉子琢磨着，这天或许还能勉强下海收一收网。可其余的人都不愿冒险出海。按老规矩，各船的人下水时总要彼此搭把手推船，这回也不例外。谁知等他们来到那条拖上岸搁得离水老远的芬伯艇（Fembøring）跟前，却发现桨和座板在船里翻了个底朝天；更邪门的是，任凭众人使尽气力，那船竟纹丝不动。他们试了一回，两回，三回；全不顶事。这时人群里一个出了名生有阴阳眼（second sight）的汉子开了腔：依他看出来的光景，这天最好压根儿别去碰那条船；它坠得太沉，不是人力挪得动的。偏偏船上有个渔场来的小子（十四岁，机灵得很），一直胡闹耍宝、插科打诨，逗得大伙儿直乐。这会儿他拎起一块大石头，使足了劲，直朝船尾砸去。说时迟那时快，只见一个德劳格（Draug）猛地从船里窜了出来，众人都看得清清楚楚：它穿着水手的衣裳，顶着的脑袋却是一蓬沉甸甸的海草。方才正是它坐在船尾把船坠住，此刻一头扎进海里，激起的水花溅了众人满身。打那以后，那条芬伯艇便顺顺当当滑进了水里。阴阳眼汉子瞧着少年，说他不该这么干。可那小子照旧嘻嘻哈哈，说这种玩意儿他才不信。傍晚他们回到家，渔场里的人们躺下睡熟了，到半夜十二点上下，众人忽然听见那小子声声喊救命；借着鱼油灯的光，其中一人甚至瞧见，一只沉甸甸的手仿佛正从门口一直伸到那小子躺卧的长凳上。那小子又叫又挣，已经一路被拖到门口，其余的人才算醒过神来，想起拦腰抱住他，别让他被整个拖出门去。于是在门道正中，一场硬仗开了场：德劳格拉住他的双腿，全船的人攥着他的双臂和上身，跟他往回对拔。就这样，在喊叫与呻吟声里，他们在半开的门中前前后后地拉锯摇摆，熬过了整个午夜时辰；一会儿是德劳格，一会儿是众人，各自把少年身子的大半截拽到自己那一边。冷不防德劳格撒了手，全船人登时仰面朝天，跌作一堆。这时他们才发现，少年已经死了；原来直到那时，德劳格才松开了他。
+47. 掰碎了拌黄油吃的扁薄饼。 ↩︎

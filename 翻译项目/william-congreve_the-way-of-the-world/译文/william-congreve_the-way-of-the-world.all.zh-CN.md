@@ -1,3 +1,363 @@
+===Original===
+> *Audire est operae pretium, procedere recte*
+> *Qui maechis non vultis*.
+> — Horace1
+
+===Chinese===
+> 尔等于奸夫淫妇素无好感，且听他们如何四面受阻——此一听闻，值得尔等费神。
+> ——贺拉斯（Horace）（1）
+
+===Original===
+> *Metuat doti deprensa*.
+> — Horace2
+
+===Chinese===
+> 女子若被拿住，须为嫁妆担惊。
+> ——贺拉斯（2）
+
+## Commendatory Verses / 赞诗
+
+===Original===
+To Mr. Congreve, occasioned by his Comedy called *The Way of the World*
+
+When pleasure’s falling to the low delight,  
+In the vain joys of the uncertain sight;3  
+No sense of wit when rude spectators know,  
+But in distorted gesture, farce and show;  
+How could, great author, your aspiring mind  
+Dare to write only to the few refined?  
+Yet though that nice ambition you pursue,  
+’Tis not in Congreve’s power to please but few.  
+Implicitly devoted to his fame,  
+Well-dressed barbarians know his awful name;  
+Though senseless they’re of mirth, but when they laugh,  
+As they feel wine, but when, till drunk, they quaff.4  
+On you from fate a lavish portion fell  
+In every way of writing to excel.  
+Your muse applause to Arabella5 brings,  
+In notes as sweet as Arabella sings.  
+Whene’er you draw an undissembled woe,  
+With sweet distress your rural numbers flow:  
+Pastora’s the complaint of every swain,  
+Pastora still the echo of the plain!  
+Or if your muse describe, with warming force,  
+The wounded Frenchman falling from his horse;  
+And her own William glorious in the strife,6  
+Bestowing on the prostrate foe his life:  
+You the great act as generously rehearse,  
+And all the English fury’s in your verse.  
+By your selected scenes and handsome choice,  
+Ennobled Comedy exalts her voice;  
+You check unjust esteem and fond desire,  
+And teach to scorn what else we should admire:  
+The just impression taught by you we bear,  
+The player acts the world, the world the player;  
+Whom still that world unjustly disesteems,  
+Though he alone professes what he seems.  
+But when your muse assumes her tragic part,  
+She conquers and she reigns in every heart:  
+To mourn with her men cheat their private woe,  
+And generous pity’s all the grief they know.  
+The widow, who, impatient of delay,  
+From the town joys must mask it to the play,  
+Joins with your Mourning Bride’s resistless moan,  
+And weeps a loss she slighted when her own:  
+You give us torment, and you give us ease,  
+And vary our afflictions as you please.  
+Is not a heart so kind as yours in pain,  
+To load your friends with cares you only feign;  
+Your friends in grief, composed yourself, to leave?  
+But ’tis the only way you’ll e’er deceive.  
+Then still, great sir, your moving power employ.  
+To lull our sorrow, and correct our joy.
+
+Richard Steele
+
+===Chinese===
+致康格里夫先生——为其喜剧《如此世道》（*The Way of the World*）而作
+
+当欢娱坠向低级的快感，  
+沉迷于变幻景观的虚空愉悦（3）；  
+粗野的看客对才情无所感知，  
+只识歪斜的身段、闹剧与种种把戏；  
+伟大的作家啊，您那颗高翔的心，  
+竟敢只为寥寥数位风雅之士命笔？  
+然而尽管您怀抱这般精微的抱负，  
+康格里夫（Congreve）却断无只取悦寥寥数人的能耐。  
+他们全然皈依于他的声名，  
+衣冠楚楚的蛮子也识得他可敬的大名；  
+尽管他们对谐趣本无所感，唯笑出声时方觉有乐，  
+一如唯痛饮至醉，方觉出酒力（4）。  
+命运在您身上慷慨地倾下一份天赋，  
+使您于每一种文笔都出类拔萃。  
+您的诗神为阿拉贝拉（Arabella）赢来喝彩（5），  
+音调之甜美，恰如阿拉贝拉的清歌。  
+每当您描画一段毫不作伪的悲苦，  
+您的田园诗行便挟着甜美的哀恸流泻：  
+帕斯托拉（Pastora）是每个牧人的哀怨，  
+帕斯托拉始终是原野的回声！  
+抑或您的诗神以暖人的笔力，  
+描写那带伤坠马的法兰西人；  
+又写她自家的威廉在鏖战中神威凛凛（6），  
+把性命饶赐那伏地的仇敌：  
+您同样慷慨地传唱这一伟大的壮举，  
+英格兰的全部怒火尽入您的诗行。  
+凭您拣选的场景与漂亮的剪裁，  
+脱俗高贵的喜剧扬起了她的嗓音；  
+您遏止不当的推许与痴妄的欲念，  
+教我们鄙夷那本该令我们艳羡的东西：  
+您教给我们的这一正当印象，我们铭刻于心，  
+优伶搬演世界，世界也搬演优伶；  
+那世界却始终不公地轻贱他，  
+虽然唯有他一人，坦承自己扮出的模样。  
+可当您的诗神换上悲剧的行当，  
+她便征服并君临每一颗心：  
+与她同哀，人们哄散了各自的隐痛，  
+高贵的怜悯便是他们所知的全部悲伤。  
+那位寡妇，苦捱不得迟延，  
+只得蒙面撇下都市的欢场，来到戏园，  
+应和着您《悼亡的新娘》（*The Mourning Bride*）那无可抗拒的哀号，  
+哭一场她自己遭际时不曾在意的损失：  
+您给我们折磨，又给我们抚慰，  
+并随您的兴致变换我们的悲苦。  
+一颗如您这般仁慈的心，难道不痛么，  
+竟以您纯属虚构的忧患压在朋友身上；  
+让朋友哀恸，而您自家安之若素、飘然事外？  
+但这是您此生唯一骗人的法子。  
+那么，伟大的先生，请继续施展您动人的伟力，  
+抚平我们的悲愁，也规正我们的欢愉。
+
+理查德·斯蒂尔（Richard Steele）
+
+## Dedication / 献词
+
+===Original===
+To the Right Honourable
+
+===Chinese===
+致尊贵的
+
+===Original===
+**Ralph, Earl of Mountague, etc.**
+My Lord,
+
+===Chinese===
+**拉尔夫·蒙塔古伯爵（Ralph, Earl of Mountague）等**
+大人钧鉴：
+
+===Original===
+Whether the world will arraign me of vanity or not, that I have presumed to dedicate this comedy to your Lordship, I am yet in doubt; though, it may be, it is some degree of vanity even to doubt of it. One who has at any time had the honour of your Lordship’s conversation, cannot be supposed to think very meanly of that which he would prefer to your perusal. Yet it were to incur the imputation of too much sufficiency to pretend to such a merit as might abide the test of your Lordship’s censure.
+
+===Chinese===
+我斗胆将这部喜剧献于阁下，世人究竟会不会据此提审我的虚荣，我至今犹疑未决；虽然，或许连这一份犹疑本身，也已算得几分虚荣了。曾有幸亲聆阁下謦欬的人，断不至于把一件自己呈请阁下垂览之物想得太过菲薄。然而，倘若妄称此剧具有足经阁下明鉴抨弹的价值，那便要落下自视过高的口实了。
+
+===Original===
+Whatever value may be wanting to this play while yet it is mine, will be sufficiently made up to it when it is once become your Lordship’s; and it is my security, that I cannot have overrated it more by my dedication than your Lordship will dignify it by your patronage.
+
+===Chinese===
+这出戏在我名下时无论短了几分价值，一旦归入阁下名下，尽可得到十足的补偿；我可以放心的是：我的献词纵然把它抬举，也断然抬不过阁下的提携将赋予它的荣光。
+
+===Original===
+That it succeeded on the stage was almost beyond my expectation; for but little of it was prepared for that general taste which seems now to be predominant in the palates of our audience.
+
+===Chinese===
+它居然在舞台上得了彩，几乎出乎我的意料；因为观众诸公的口腔里，如今似乎唯有一种大众口味当令，而此剧却很少有按着那口味烹调的成分。
+
+===Original===
+Those characters which are meant to be ridiculed in most of our comedies are of fools so gross, that in my humble opinion they should rather disturb than divert the well-natured and reflecting part of an audience; they are rather objects of charity than contempt, and instead of moving our mirth, they ought very often to excite our compassion.
+
+===Chinese===
+我们多数喜剧中供人笑骂的角色，都是蠢得无可救药的傻瓜；依我愚见，这般角色落在观众中生性良善、肯用心思的那部分人眼里，与其说是遣兴，不如说是败兴；与其说是轻蔑的对象，不如说是慈善的对象；他们往往不该逗人发笑，倒该引人恻然。
+
+===Original===
+This reflection moved me to design some characters which should appear ridiculous not so much through a natural folly (which is incorrigible, and therefore not proper for the stage) as through an affected wit: a wit which, at the same time that it is affected, is also false. As there is some difficulty in the formation of a character of this nature, so there is some hazard which attends the progress of its success upon the stage: for many come to a play so overcharged with criticism, that they very often let fly their censure, when through their rashness they have mistaken their aim. This I had occasion lately to observe: for this play had been acted two or three days before some of these hasty judges could find the leisure to distinguish betwixt the character of a Witwoud and a Truewit.
+
+===Chinese===
+这一层思量促使我去构想另外几种人物：他们的可笑，与其说出自天然的愚鲁（天然的愚鲁无可救药，因而也不宜搬上舞台），不如说出自一种做作的才情——一种既属做作、同时又是虚假的才情。塑造这一路人物本有几分难度，而他们搬上舞台之后能否叫座，也伴着几分风险：因为许多人来看戏时，一腔批评欲装药装得过饱，往往尚未瞄准便已开火，指弹乱飞，只因一时孟浪认错了靶子。这一层我新近便有机会亲眼领教：此剧已上演了两三天，那些性急的裁判当中，才有人得闲分辨威特伍德（Witwoud）与真才子（Truewit）两类角色的分别。
+
+===Original===
+I must beg your Lordship’s pardon for this digression from the true course of this epistle; but that it may not seem altogether impertinent, I beg that I may plead the occasion of it, in part of that excuse of which I stand in need, for recommending this comedy to your protection. It is only by the countenance of your Lordship, and the *few* so qualified, that such who write with care and pains can hope to be distinguished: for the prostituted name of *poet* promiscuously levels all that bear it.
+
+===Chinese===
+这一番议论离了书信的正轨，务乞阁下恕罪；但为免它显得全然文不对题，请容我申明这番离题的缘由，权充我所需辩解的一角——为的是将这部喜剧荐于阁下的庇护之下。唯有仰仗阁下以及寥寥几位如阁下这般身份的人的金面，那些苦心孤诣、惨淡经营的作者才有希望脱颖而出：因为「诗人」这名称既已沦于滥贱，凡顶着它的，便被不分皂白地一律拉平。
+
+===Original===
+Terence, the most correct writer in the world, had a Scipio and a Lelius, if not to assist him, at least to support him in his reputation. And notwithstanding his extraordinary merit, it may be their countenance was not more than necessary.
+
+===Chinese===
+泰伦提乌斯（Terence）——天下行文最精严的作家——便有西庇阿（Scipio）与莱利乌斯（Lelius）二公，纵使不曾捉刀襄助，至少也撑住了他的声名。而尽管他才具超群，这两位的金面恐怕也并非可有可无。
+
+===Original===
+The purity of his style, the delicacy of his turns, and the justness of his characters, were all of them beauties which the greater part of his audience were incapable of tasting. Some of the coarsest strokes of Plautus, so severely censured by Horace, were more likely to affect the multitude; such, who come with expectation to laugh at the last act of a play, and are better entertained with two or three unseasonable jests than with the artful solution of the fable.
+
+===Chinese===
+他文体的纯正、笔致的精微、人物的妥帖，凡此种种佳处，他的观众里的大半都无福消受。倒是普劳图斯（Plautus）那些最粗粝的笔墨——曾教贺拉斯（Horace）痛加弹斥的——更能打动大众；这等看客抱着到末幕去笑一场的指望进戏园，两三句不合时宜的插科打诨，在他们看来，竟胜过关目的匠心收束。
+
+===Original===
+As Terence excelled in his performances, so had he great advantages to encourage his undertakings, for he built most on the foundations of Menander: his plots were generally modelled, and his characters ready drawn to his hand. He copied Menander; and Menander had no less light in the formation of his characters from the observations of Theophrastus, of whom he was a disciple; and Theophrastus, it is known, was not only the disciple, but the immediate successor of Aristotle, the first and greatest judge of poetry. These were great models to design by; and the further advantage which Terence possessed towards giving his plays the due ornaments of purity of style, and justness of manners, was not less considerable from the freedom of conversation which was permitted him with Lelius and Scipio, two of the greatest and most polite men of his age. And, indeed, the privilege of such a conversation is the only certain means of attaining to the perfection of dialogue.
+
+===Chinese===
+泰伦提乌斯的成就既如此超卓，他着手经营时也自有种种大便宜：他的楼宇大半起在米南德（Menander）打好的地基上——情节大抵立有蓝本，人物更是现成画就、唾手可得。他摹写米南德；而米南德塑造人物，又从其师泰奥弗拉斯托斯（Theophrastus）的观察录中得了不少光照；泰奥弗拉斯托斯，众所周知，不但是亚里士多德（Aristotle）——诗歌的第一位、也是最伟大的一位裁判官——的门徒，还是他直接的衣钵传人。有这些伟人作范本，自是受用不尽；此外泰伦提乌斯还另有一层便宜，使他得以给剧作添上文体纯正、风习妥帖的应有装饰——那便是他获准与莱利乌斯、西庇阿过从无忌，而这两位正是他那个时代最伟大、最文雅的人物。诚然，这般交游的特权，乃是臻于对白化境的唯一可靠法门。
+
+===Original===
+If it has happened in any part of this comedy that I have gained a turn of style or expression more correct, or at least more corrigible, than in those which I have formerly written, I must, with equal pride and gratitude, ascribe it to the honour of your Lordship’s admitting me into your conversation, and that of a society where everybody else was so well worthy of you, in your retirement last summer from the town: for it was immediately after, that this comedy was written. If I have failed in my performance, it is only to be regretted, where there were so many not inferior either to a Scipio or a Lelius, that there should be one wanting equal in capacity to a Terence.
+
+===Chinese===
+倘若在这部喜剧的某些段落，我的文笔或措辞比旧作更见精严，或至少更可匡正，那么我必得怀着同样分量的自豪与感激，将其归之于那一重恩遇：去夏阁下避嚣离都之时，容我厕身阁下的清谈之列，得与诸位无一不堪与阁下相配的贤达共处——因为这部喜剧正是那之后紧接着写就的。倘若我终有负所望，那么唯一可憾的只是：座中既有如许多不让西庇阿、莱利乌斯的人物，独独缺了一位才力堪比泰伦提乌斯的。
+
+===Original===
+If I am not mistaken, poetry is almost the only art which has not yet laid claim to your Lordship’s patronage. Architecture and painting, to the great honour of our country, have flourished under your influence and protection. In the meantime, poetry, the eldest sister of all arts, and parent of most, seems to have resigned her birthright, by having neglected to pay her duty to your Lordship, and by permitting others of a later extraction to prepossess that place in your esteem, to which none can pretend a better title. Poetry, in its nature, is sacred to the good and great: the relation between them is reciprocal, and they are ever propitious to it. It is the privilege of poetry to address them, and it is their prerogative alone to give it protection.
+
+===Chinese===
+倘若我没有看错，诗歌几乎是唯一一门还不曾声言仰攀阁下庇护的艺术。建筑与绘画，托阁下的感召与呵护之福，久已蔚然称盛，实为我邦之荣。而诗歌——诸般艺术的长姊、大半艺术之母——却仿佛自弃了她的长子名分：既疏于向阁下执礼问安，又听任后起的姊妹们先入为主，占了阁下敬重之中那个旁人无从凭更好名义觊觎的位置。论诗歌的天性，她本专属于贤者与伟人：彼此的关联是相互的，贤者伟人也永远对她垂青。向贤者伟人致意，是诗歌的特权；而赐诗歌以庇护，则唯独是贤者伟人的威权。
+
+===Original===
+This received maxim is a general apology for all writers who consecrate their labours to great men: but I could wish, at this time, that this address were exempted from the common pretence of all dedications; and that as I can distinguish your Lordship even among the most deserving, so this offering might become remarkable by some particular instance of respect, which should assure your Lordship that I am, with all due sense of your extreme worthiness and humanity, my Lord, your Lordship’s most obedient and most obliged humble servant,
+Will Congreve.
+
+===Chinese===
+这一条公认的通则，尽可为一切将辛劳奉献于伟人之前的作者作总辩解；只是这一次，我但愿我这番陈情能免于一切献词习见的托辞；并且，正如我在最当得起的人中间也能单单认出阁下，但愿这一份献礼也因某一桩特殊的敬意而显得出众——它应使阁下确知：大人，怀着对阁下无上贤德与仁厚的全副感念，我是
+您最恭顺、最感恩的卑微仆人，
+威尔·康格里夫（Will Congreve）。
+
+## Prologue / 开场诗
+
+===Original===
+Of those few fools, who with ill stars are curst,  
+Sure scribbling fools, called poets, fare the worst:  
+For they’re a sort of fools which Fortune makes,  
+And, after she has made ’em fools, forsakes.  
+With Nature’s oafs ’tis quite a diff’rent case,  
+For Fortune favours all her idiot race.  
+In her own nest the cuckoo eggs we find,  
+O’er which she broods to hatch the changeling kind:7  
+No portion for her own she has to spare,  
+So much she dotes on her adopted care.
+
+===Chinese===
+生逢恶星、命数不祥的傻瓜本就寥寥，  
+而涂鸦的傻瓜——所谓诗人——下场最糟：  
+因为这一种傻瓜是命运亲手造出，  
+造罢，又被她抛下不顾。  
+天生的呆子则全然另当别论，  
+命运对她那一族白痴个个宠护。  
+我们在她自家巢里发现杜鹃的蛋，  
+她伏上去，孵那偷换来的一族（7）：  
+亲生儿女的嫁资她一无所出，  
+她对收养的骨肉竟溺爱到这般地步。
+
+===Original===
+Poets are bubbles, by the town drawn in,  
+Suffered at first some trifling stakes to win:  
+But what unequal hazards do they run!  
+Each time they write they venture all they’ve won:  
+The squire that’s buttered still, is sure to be undone.8  
+This author, heretofore, has found your favour,  
+But pleads no merit from his past behaviour.  
+To build on that might prove a vain presumption,  
+Should grants to poets made admit resumption,  
+And in Parnassus he must lose his seat,  
+If that be found a forfeited estate.
+
+===Chinese===
+诗人是水泡，被这座城吸了进去，  
+起初还由着他们赢些不值一提的小注：  
+可他们冒的险是何等悬殊！  
+每回动笔，都把前番赢来的悉数押上：  
+那位黄油长涂不辍的乡绅，管保输得精光（8）。  
+这位作家，往昔也曾蒙诸位垂青，  
+却不敢援引旧日行止，自居其功。  
+在那上头筑基，恐属虚妄的自专，  
+倘若赐与诗人的恩典竟许追夺，  
+他便须从帕纳索斯山（Parnassus）上失去座席，  
+倘若那被查明是一份可没收的产业。
+
+===Original===
+He owns, with toil he wrought the following scenes,  
+But if they’re naught ne’er spare him for his pains:  
+Damn him the more; have no commiseration  
+For dullness on mature deliberation.  
+He swears he’ll not resent one hissed-off scene,  
+Nor, like those peevish wits, his play maintain,  
+Who, to assert their sense, your taste arraign.  
+Some plot we think he has, and some new thought;  
+Some humour too, no farce—but that’s a fault.  
+Satire, he thinks, you ought not to expect;  
+For so reformed a town who dares correct?  
+To please, this time, has been his sole pretence,  
+He’ll not instruct, lest it should give offence.  
+Should he by chance a knave or fool expose,  
+That hurts none here, sure here are none of those.  
+In short, our play shall (with your leave to show it)  
+Give you one instance of a passive poet,  
+Who to your judgments yields all resignation:  
+So save or damn, after your own discretion.
+
+===Chinese===
+他自认，以下诸幕是辛勤琢就，  
+但若一无是处，莫因辛劳而姑息：  
+只管加倍地贬他；不必有半点恻隐——  
+对那深思熟虑之后仍属的平庸。  
+他立誓：哪怕一幕被嘘下台，也绝不含恨，  
+也决不像那些乖戾的才子，死命袒护己作，  
+为伸张自家见识，竟提审诸位的趣味。  
+我想他有些布局，也有些新思；  
+还有些诙谐，并无闹剧——不过这已是桩过错。  
+讽刺一道，他想，诸位不该指望；  
+这般风气已革新的城，谁敢来针砭？  
+此番他唯一的标榜，只在取悦，  
+他不愿垂教，唯恐有所冒犯。  
+倘他万一揭了一个恶棍或蠢材，  
+在座无人受伤——座中谅必并无此等人物。  
+总之，我们这出戏（蒙俯允一演）  
+要给诸位看一位俯首帖耳的诗人的实例，  
+他向诸位的裁断全然俯首：  
+或褒或贬，悉凭诸位卓裁。
+
+## Dramatis Personae / 人物表
+
+===Original===
+- Fainall, in love with Mrs. Marwood
+- Mirabell, in love with Mrs. Millamant
+- Witwoud, follower of Mrs. Millamant
+- Petulant, follower of Mrs. Millamant
+- Sir Wilfull Witwoud, half brother to Witwoud, and nephew to Lady Wishfort
+- Waitwell, servant to Mirabell
+- Lady Wishfort, enemy to Mirabell, for having falsely pretended love to her
+- Mrs. Millamant, a fine lady, niece to Lady Wishfort, and loves Mirabell
+- Mrs. Marwood, friend to Mr. Fainall, and likes Mirabell
+- Mrs. Fainall, daughter to Lady Wishfort, and wife to Fainall, formerly friend to Mirabell
+- Foible, woman to Lady Wishfort
+- Mincing, woman to Mrs. Millamant
+- Betty, Waiting-maid at a Chocolate-house
+- Peg, Maid to Lady Wishfort
+- Coachmen, Dancers, Footmen, and Attendants
+
+Scene: London.
+
+The time equal to that of the representation.
+
+===Chinese===
+- 费诺（Fainall），恋慕玛伍德夫人（Mrs. Marwood）
+- 米兰芒特（Mirabell），恋慕米勒曼特小姐（Mrs. Millamant）
+- 威特伍德（Witwoud），米勒曼特小姐的追随者
+- 佩特兰特（Petulant），米勒曼特小姐的追随者
+- 威尔福·威特伍德爵士（Sir Wilfull Witwoud），威特伍德的同父异母兄长，威什福特夫人的外甥
+- 韦特韦尔（Waitwell），米兰芒特的仆人
+- 威什福特夫人（Lady Wishfort），米兰芒特的仇家，因他曾假意向她求爱
+- 米勒曼特小姐，一位时髦名媛，威什福特夫人的外甥女，爱慕米兰芒特
+- 玛伍德夫人，费诺先生的密友，且属意米兰芒特
+- 费诺夫人（Mrs. Fainall），威什福特夫人之女，费诺之妻，旧日与米兰芒特交好
+- 福伊布尔（Foible），威什福特夫人的贴身女仆
+- 明辛（Mincing），米勒曼特小姐的贴身女仆
+- 贝蒂（Betty），巧克力屋侍女
+- 佩格（Peg），威什福特夫人的小丫头
+- 车夫、舞者、男仆及侍从
+
+地点：伦敦。
+
+时间：与演出所历的时间相等。
+
 ## Act I / 第一幕
 
 ### Scene I / 第一场
@@ -4809,254 +5169,87 @@ That marriage frauds too oft are paid in kind.112
 
 *（全体同下。）*
 
-## Commendatory Verses / 赞诗
+## Epilogue / 收场白
 
 ===Original===
-To Mr. Congreve, occasioned by his Comedy called *The Way of the World*
-
-When pleasure’s falling to the low delight,  
-In the vain joys of the uncertain sight;3  
-No sense of wit when rude spectators know,  
-But in distorted gesture, farce and show;  
-How could, great author, your aspiring mind  
-Dare to write only to the few refined?  
-Yet though that nice ambition you pursue,  
-’Tis not in Congreve’s power to please but few.  
-Implicitly devoted to his fame,  
-Well-dressed barbarians know his awful name;  
-Though senseless they’re of mirth, but when they laugh,  
-As they feel wine, but when, till drunk, they quaff.4  
-On you from fate a lavish portion fell  
-In every way of writing to excel.  
-Your muse applause to Arabella5 brings,  
-In notes as sweet as Arabella sings.  
-Whene’er you draw an undissembled woe,  
-With sweet distress your rural numbers flow:  
-Pastora’s the complaint of every swain,  
-Pastora still the echo of the plain!  
-Or if your muse describe, with warming force,  
-The wounded Frenchman falling from his horse;  
-And her own William glorious in the strife,6  
-Bestowing on the prostrate foe his life:  
-You the great act as generously rehearse,  
-And all the English fury’s in your verse.  
-By your selected scenes and handsome choice,  
-Ennobled Comedy exalts her voice;  
-You check unjust esteem and fond desire,  
-And teach to scorn what else we should admire:  
-The just impression taught by you we bear,  
-The player acts the world, the world the player;  
-Whom still that world unjustly disesteems,  
-Though he alone professes what he seems.  
-But when your muse assumes her tragic part,  
-She conquers and she reigns in every heart:  
-To mourn with her men cheat their private woe,  
-And generous pity’s all the grief they know.  
-The widow, who, impatient of delay,  
-From the town joys must mask it to the play,  
-Joins with your Mourning Bride’s resistless moan,  
-And weeps a loss she slighted when her own:  
-You give us torment, and you give us ease,  
-And vary our afflictions as you please.  
-Is not a heart so kind as yours in pain,  
-To load your friends with cares you only feign;  
-Your friends in grief, composed yourself, to leave?  
-But ’tis the only way you’ll e’er deceive.  
-Then still, great sir, your moving power employ.  
-To lull our sorrow, and correct our joy.
-
-Richard Steele
+After our Epilogue this crowd dismisses,  
+I’m thinking how this play’ll be pulled to pieces.  
+But pray consider, e’er you doom its fall,  
+How hard a thing ’twould be to please you all.  
+There are some critics so with spleen diseased,  
+They scarcely come inclining to be pleased:  
+And sure he must have more than mortal skill  
+Who pleases anyone against his will.  
+Then, all bad poets we are sure are foes,  
+And how their number’s swelled the town well knows  
+In shoals, I’ve marked ’em judging in the pit;  
+Though they’re on no pretence for judgment fit,  
+But that they have been damned for want of wit.  
+Since when, they, by their own offences taught,  
+Set up for spies on plays, and finding fault.
 
 ===Chinese===
-致康格里夫先生——为其喜剧《如此世道》（*The Way of the World*）而作
-
-当欢娱坠向低级的快感，  
-沉迷于变幻景观的虚空愉悦（3）；  
-粗野的看客对才情无所感知，  
-只识歪斜的身段、闹剧与种种把戏；  
-伟大的作家啊，您那颗高翔的心，  
-竟敢只为寥寥数位风雅之士命笔？  
-然而尽管您怀抱这般精微的抱负，  
-康格里夫（Congreve）却断无只取悦寥寥数人的能耐。  
-他们全然皈依于他的声名，  
-衣冠楚楚的蛮子也识得他可敬的大名；  
-尽管他们对谐趣本无所感，唯笑出声时方觉有乐，  
-一如唯痛饮至醉，方觉出酒力（4）。  
-命运在您身上慷慨地倾下一份天赋，  
-使您于每一种文笔都出类拔萃。  
-您的诗神为阿拉贝拉（Arabella）赢来喝彩（5），  
-音调之甜美，恰如阿拉贝拉的清歌。  
-每当您描画一段毫不作伪的悲苦，  
-您的田园诗行便挟着甜美的哀恸流泻：  
-帕斯托拉（Pastora）是每个牧人的哀怨，  
-帕斯托拉始终是原野的回声！  
-抑或您的诗神以暖人的笔力，  
-描写那带伤坠马的法兰西人；  
-又写她自家的威廉在鏖战中神威凛凛（6），  
-把性命饶赐那伏地的仇敌：  
-您同样慷慨地传唱这一伟大的壮举，  
-英格兰的全部怒火尽入您的诗行。  
-凭您拣选的场景与漂亮的剪裁，  
-脱俗高贵的喜剧扬起了她的嗓音；  
-您遏止不当的推许与痴妄的欲念，  
-教我们鄙夷那本该令我们艳羡的东西：  
-您教给我们的这一正当印象，我们铭刻于心，  
-优伶搬演世界，世界也搬演优伶；  
-那世界却始终不公地轻贱他，  
-虽然唯有他一人，坦承自己扮出的模样。  
-可当您的诗神换上悲剧的行当，  
-她便征服并君临每一颗心：  
-与她同哀，人们哄散了各自的隐痛，  
-高贵的怜悯便是他们所知的全部悲伤。  
-那位寡妇，苦捱不得迟延，  
-只得蒙面撇下都市的欢场，来到戏园，  
-应和着您《悼亡的新娘》（*The Mourning Bride*）那无可抗拒的哀号，  
-哭一场她自己遭际时不曾在意的损失：  
-您给我们折磨，又给我们抚慰，  
-并随您的兴致变换我们的悲苦。  
-一颗如您这般仁慈的心，难道不痛么，  
-竟以您纯属虚构的忧患压在朋友身上；  
-让朋友哀恸，而您自家安之若素、飘然事外？  
-但这是您此生唯一骗人的法子。  
-那么，伟大的先生，请继续施展您动人的伟力，  
-抚平我们的悲愁，也规正我们的欢愉。
-
-理查德·斯蒂尔（Richard Steele）
-
-## Dedication / 献词
+念罢收场白、遣散这一场看客之后，  
+我已在盘算这出戏将如何被撕成碎片。  
+但请诸位先想一想，再判它倾覆，  
+要讨好你们所有人，谈何容易。  
+有些批评家害着忧郁症的痼疾，  
+进场时几乎就不存满意的念头：  
+而违着本人的意愿仍能讨其欢心，  
+这般人想必身怀远超凡人的本领。  
+再者，坏诗人笃定个个是仇敌，  
+他们的人丁如何兴旺，满城尽知——  
+成群结队，我见他们在池座里执掌评断；  
+尽管他们全无半点资格妄下判断，  
+只除了一条：自己曾因才思不济挨过倒彩。  
+打那以后，他们被自家的过失调教明白了，  
+便挂牌充当戏剧的暗探，专事挑剔。
 
 ===Original===
-To the Right Honourable
+Others there are whose malice we’d prevent:  
+Such, who watch plays, with scurrilous intent  
+To mark out who by characters are meant:  
+And though no perfect likeness they can trace,  
+Yet each pretends to know the copied face.  
+These, with false glosses, feed their own ill-nature,  
+And turn to libel what was meant a satire.  
+May such malicious fops this fortune find,  
+To think themselves alone the fools designed:  
+If any are so arrogantly vain,  
+To think they singly can support a scene,  
+And furnish fool enough to entertain.  
+For well the learned and the judicious know,  
+That satire scorns to stoop so meanly low,  
+As any one abstracted fop to show.  
+For, as when painters form a matchless face,  
+They from each fair one catch some different grace,  
+And shining features in one portrait blend,  
+To which no single beauty must pretend:  
+So poets oft do in one piece expose  
+Whole *belles assemblées* of coquettes and beaux.
 
 ===Chinese===
-致尊贵的
-
-===Original===
-**Ralph, Earl of Mountague, etc.**
-My Lord,
-
-===Chinese===
-**拉尔夫·蒙塔古伯爵（Ralph, Earl of Mountague）等**
-大人钧鉴：
-
-===Original===
-Whether the world will arraign me of vanity or not, that I have presumed to dedicate this comedy to your Lordship, I am yet in doubt; though, it may be, it is some degree of vanity even to doubt of it. One who has at any time had the honour of your Lordship’s conversation, cannot be supposed to think very meanly of that which he would prefer to your perusal. Yet it were to incur the imputation of too much sufficiency to pretend to such a merit as might abide the test of your Lordship’s censure.
-
-===Chinese===
-我斗胆将这部喜剧献于阁下，世人究竟会不会据此提审我的虚荣，我至今犹疑未决；虽然，或许连这一份犹疑本身，也已算得几分虚荣了。曾有幸亲聆阁下謦欬的人，断不至于把一件自己呈请阁下垂览之物想得太过菲薄。然而，倘若妄称此剧具有足经阁下明鉴抨弹的价值，那便要落下自视过高的口实了。
-
-===Original===
-Whatever value may be wanting to this play while yet it is mine, will be sufficiently made up to it when it is once become your Lordship’s; and it is my security, that I cannot have overrated it more by my dedication than your Lordship will dignify it by your patronage.
-
-===Chinese===
-这出戏在我名下时无论短了几分价值，一旦归入阁下名下，尽可得到十足的补偿；我可以放心的是：我的献词纵然把它抬举，也断然抬不过阁下的提携将赋予它的荣光。
-
-===Original===
-That it succeeded on the stage was almost beyond my expectation; for but little of it was prepared for that general taste which seems now to be predominant in the palates of our audience.
-
-===Chinese===
-它居然在舞台上得了彩，几乎出乎我的意料；因为观众诸公的口腔里，如今似乎唯有一种大众口味当令，而此剧却很少有按着那口味烹调的成分。
-
-===Original===
-Those characters which are meant to be ridiculed in most of our comedies are of fools so gross, that in my humble opinion they should rather disturb than divert the well-natured and reflecting part of an audience; they are rather objects of charity than contempt, and instead of moving our mirth, they ought very often to excite our compassion.
-
-===Chinese===
-我们多数喜剧中供人笑骂的角色，都是蠢得无可救药的傻瓜；依我愚见，这般角色落在观众中生性良善、肯用心思的那部分人眼里，与其说是遣兴，不如说是败兴；与其说是轻蔑的对象，不如说是慈善的对象；他们往往不该逗人发笑，倒该引人恻然。
-
-===Original===
-This reflection moved me to design some characters which should appear ridiculous not so much through a natural folly (which is incorrigible, and therefore not proper for the stage) as through an affected wit: a wit which, at the same time that it is affected, is also false. As there is some difficulty in the formation of a character of this nature, so there is some hazard which attends the progress of its success upon the stage: for many come to a play so overcharged with criticism, that they very often let fly their censure, when through their rashness they have mistaken their aim. This I had occasion lately to observe: for this play had been acted two or three days before some of these hasty judges could find the leisure to distinguish betwixt the character of a Witwoud and a Truewit.
-
-===Chinese===
-这一层思量促使我去构想另外几种人物：他们的可笑，与其说出自天然的愚鲁（天然的愚鲁无可救药，因而也不宜搬上舞台），不如说出自一种做作的才情——一种既属做作、同时又是虚假的才情。塑造这一路人物本有几分难度，而他们搬上舞台之后能否叫座，也伴着几分风险：因为许多人来看戏时，一腔批评欲装药装得过饱，往往尚未瞄准便已开火，指弹乱飞，只因一时孟浪认错了靶子。这一层我新近便有机会亲眼领教：此剧已上演了两三天，那些性急的裁判当中，才有人得闲分辨威特伍德（Witwoud）与真才子（Truewit）两类角色的分别。
-
-===Original===
-I must beg your Lordship’s pardon for this digression from the true course of this epistle; but that it may not seem altogether impertinent, I beg that I may plead the occasion of it, in part of that excuse of which I stand in need, for recommending this comedy to your protection. It is only by the countenance of your Lordship, and the *few* so qualified, that such who write with care and pains can hope to be distinguished: for the prostituted name of *poet* promiscuously levels all that bear it.
-
-===Chinese===
-这一番议论离了书信的正轨，务乞阁下恕罪；但为免它显得全然文不对题，请容我申明这番离题的缘由，权充我所需辩解的一角——为的是将这部喜剧荐于阁下的庇护之下。唯有仰仗阁下以及寥寥几位如阁下这般身份的人的金面，那些苦心孤诣、惨淡经营的作者才有希望脱颖而出：因为「诗人」这名称既已沦于滥贱，凡顶着它的，便被不分皂白地一律拉平。
-
-===Original===
-Terence, the most correct writer in the world, had a Scipio and a Lelius, if not to assist him, at least to support him in his reputation. And notwithstanding his extraordinary merit, it may be their countenance was not more than necessary.
-
-===Chinese===
-泰伦提乌斯（Terence）——天下行文最精严的作家——便有西庇阿（Scipio）与莱利乌斯（Lelius）二公，纵使不曾捉刀襄助，至少也撑住了他的声名。而尽管他才具超群，这两位的金面恐怕也并非可有可无。
-
-===Original===
-The purity of his style, the delicacy of his turns, and the justness of his characters, were all of them beauties which the greater part of his audience were incapable of tasting. Some of the coarsest strokes of Plautus, so severely censured by Horace, were more likely to affect the multitude; such, who come with expectation to laugh at the last act of a play, and are better entertained with two or three unseasonable jests than with the artful solution of the fable.
-
-===Chinese===
-他文体的纯正、笔致的精微、人物的妥帖，凡此种种佳处，他的观众里的大半都无福消受。倒是普劳图斯（Plautus）那些最粗粝的笔墨——曾教贺拉斯（Horace）痛加弹斥的——更能打动大众；这等看客抱着到末幕去笑一场的指望进戏园，两三句不合时宜的插科打诨，在他们看来，竟胜过关目的匠心收束。
-
-===Original===
-As Terence excelled in his performances, so had he great advantages to encourage his undertakings, for he built most on the foundations of Menander: his plots were generally modelled, and his characters ready drawn to his hand. He copied Menander; and Menander had no less light in the formation of his characters from the observations of Theophrastus, of whom he was a disciple; and Theophrastus, it is known, was not only the disciple, but the immediate successor of Aristotle, the first and greatest judge of poetry. These were great models to design by; and the further advantage which Terence possessed towards giving his plays the due ornaments of purity of style, and justness of manners, was not less considerable from the freedom of conversation which was permitted him with Lelius and Scipio, two of the greatest and most polite men of his age. And, indeed, the privilege of such a conversation is the only certain means of attaining to the perfection of dialogue.
-
-===Chinese===
-泰伦提乌斯的成就既如此超卓，他着手经营时也自有种种大便宜：他的楼宇大半起在米南德（Menander）打好的地基上——情节大抵立有蓝本，人物更是现成画就、唾手可得。他摹写米南德；而米南德塑造人物，又从其师泰奥弗拉斯托斯（Theophrastus）的观察录中得了不少光照；泰奥弗拉斯托斯，众所周知，不但是亚里士多德（Aristotle）——诗歌的第一位、也是最伟大的一位裁判官——的门徒，还是他直接的衣钵传人。有这些伟人作范本，自是受用不尽；此外泰伦提乌斯还另有一层便宜，使他得以给剧作添上文体纯正、风习妥帖的应有装饰——那便是他获准与莱利乌斯、西庇阿过从无忌，而这两位正是他那个时代最伟大、最文雅的人物。诚然，这般交游的特权，乃是臻于对白化境的唯一可靠法门。
-
-===Original===
-If it has happened in any part of this comedy that I have gained a turn of style or expression more correct, or at least more corrigible, than in those which I have formerly written, I must, with equal pride and gratitude, ascribe it to the honour of your Lordship’s admitting me into your conversation, and that of a society where everybody else was so well worthy of you, in your retirement last summer from the town: for it was immediately after, that this comedy was written. If I have failed in my performance, it is only to be regretted, where there were so many not inferior either to a Scipio or a Lelius, that there should be one wanting equal in capacity to a Terence.
-
-===Chinese===
-倘若在这部喜剧的某些段落，我的文笔或措辞比旧作更见精严，或至少更可匡正，那么我必得怀着同样分量的自豪与感激，将其归之于那一重恩遇：去夏阁下避嚣离都之时，容我厕身阁下的清谈之列，得与诸位无一不堪与阁下相配的贤达共处——因为这部喜剧正是那之后紧接着写就的。倘若我终有负所望，那么唯一可憾的只是：座中既有如许多不让西庇阿、莱利乌斯的人物，独独缺了一位才力堪比泰伦提乌斯的。
-
-===Original===
-If I am not mistaken, poetry is almost the only art which has not yet laid claim to your Lordship’s patronage. Architecture and painting, to the great honour of our country, have flourished under your influence and protection. In the meantime, poetry, the eldest sister of all arts, and parent of most, seems to have resigned her birthright, by having neglected to pay her duty to your Lordship, and by permitting others of a later extraction to prepossess that place in your esteem, to which none can pretend a better title. Poetry, in its nature, is sacred to the good and great: the relation between them is reciprocal, and they are ever propitious to it. It is the privilege of poetry to address them, and it is their prerogative alone to give it protection.
-
-===Chinese===
-倘若我没有看错，诗歌几乎是唯一一门还不曾声言仰攀阁下庇护的艺术。建筑与绘画，托阁下的感召与呵护之福，久已蔚然称盛，实为我邦之荣。而诗歌——诸般艺术的长姊、大半艺术之母——却仿佛自弃了她的长子名分：既疏于向阁下执礼问安，又听任后起的姊妹们先入为主，占了阁下敬重之中那个旁人无从凭更好名义觊觎的位置。论诗歌的天性，她本专属于贤者与伟人：彼此的关联是相互的，贤者伟人也永远对她垂青。向贤者伟人致意，是诗歌的特权；而赐诗歌以庇护，则唯独是贤者伟人的威权。
-
-===Original===
-This received maxim is a general apology for all writers who consecrate their labours to great men: but I could wish, at this time, that this address were exempted from the common pretence of all dedications; and that as I can distinguish your Lordship even among the most deserving, so this offering might become remarkable by some particular instance of respect, which should assure your Lordship that I am, with all due sense of your extreme worthiness and humanity, my Lord, your Lordship’s most obedient and most obliged humble servant,
-Will Congreve.
-
-===Chinese===
-这一条公认的通则，尽可为一切将辛劳奉献于伟人之前的作者作总辩解；只是这一次，我但愿我这番陈情能免于一切献词习见的托辞；并且，正如我在最当得起的人中间也能单单认出阁下，但愿这一份献礼也因某一桩特殊的敬意而显得出众——它应使阁下确知：大人，怀着对阁下无上贤德与仁厚的全副感念，我是
-您最恭顺、最感恩的卑微仆人，
-威尔·康格里夫（Will Congreve）。
-
-## Dramatis Personae / 人物表
-
-===Original===
-- Fainall, in love with Mrs. Marwood
-- Mirabell, in love with Mrs. Millamant
-- Witwoud, follower of Mrs. Millamant
-- Petulant, follower of Mrs. Millamant
-- Sir Wilfull Witwoud, half brother to Witwoud, and nephew to Lady Wishfort
-- Waitwell, servant to Mirabell
-- Lady Wishfort, enemy to Mirabell, for having falsely pretended love to her
-- Mrs. Millamant, a fine lady, niece to Lady Wishfort, and loves Mirabell
-- Mrs. Marwood, friend to Mr. Fainall, and likes Mirabell
-- Mrs. Fainall, daughter to Lady Wishfort, and wife to Fainall, formerly friend to Mirabell
-- Foible, woman to Lady Wishfort
-- Mincing, woman to Mrs. Millamant
-- Betty, Waiting-maid at a Chocolate-house
-- Peg, Maid to Lady Wishfort
-- Coachmen, Dancers, Footmen, and Attendants
-
-Scene: London.
-
-The time equal to that of the representation.
-
-===Chinese===
-- 费诺（Fainall），恋慕玛伍德夫人（Mrs. Marwood）
-- 米兰芒特（Mirabell），恋慕米勒曼特小姐（Mrs. Millamant）
-- 威特伍德（Witwoud），米勒曼特小姐的追随者
-- 佩特兰特（Petulant），米勒曼特小姐的追随者
-- 威尔福·威特伍德爵士（Sir Wilfull Witwoud），威特伍德的同父异母兄长，威什福特夫人的外甥
-- 韦特韦尔（Waitwell），米兰芒特的仆人
-- 威什福特夫人（Lady Wishfort），米兰芒特的仇家，因他曾假意向她求爱
-- 米勒曼特小姐，一位时髦名媛，威什福特夫人的外甥女，爱慕米兰芒特
-- 玛伍德夫人，费诺先生的密友，且属意米兰芒特
-- 费诺夫人（Mrs. Fainall），威什福特夫人之女，费诺之妻，旧日与米兰芒特交好
-- 福伊布尔（Foible），威什福特夫人的贴身女仆
-- 明辛（Mincing），米勒曼特小姐的贴身女仆
-- 贝蒂（Betty），巧克力屋侍女
-- 佩格（Peg），威什福特夫人的小丫头
-- 车夫、舞者、男仆及侍从
-
-地点：伦敦。
-
-时间：与演出所历的时间相等。
+另有一些人，其恶意我们想先行拦阻：  
+这等人看戏，怀着腌臜恶毒的用心，  
+要指认剧中的角色写的是何人：  
+虽然他们临摹不出一张完全相符的脸，  
+却个个自称认得那被摹绘的原貌。  
+这等人便拿曲解之词，饲养自家的坏心肠，  
+把本意的讽刺，硬扭成诽谤。  
+愿这些恶毒的花花公子落得这般报应：  
+自以为戏中设计的傻瓜，唯独指向他们：  
+倘若有谁傲慢虚荣到这般地步，  
+竟以为单凭一人便撑得起一幕戏，  
+供给满场取乐所需的全部蠢材——  
+因为博学而具眼力的人深知，  
+讽刺之神不屑俯就到这般卑下，  
+以致单单去描画某一个孤零零的纨绔。  
+因为，正如画家要合出一张绝世的面孔，  
+便从每位美人身上撷取一别样的风韵，  
+把明艳的五官融汇于一幅肖像，  
+任何单一的美人都不容僭越：  
+诗人也每每在一部作品里铺陈  
+整整几厅卖弄风情的名媛与纨绔子弟。
 
 ## Endnotes / 尾注
 
@@ -5731,196 +5924,3 @@ The time equal to that of the representation.
 
 ===Chinese===
 112. “paid in kind.”要领会这一双关的全部意味，须记着：kind 一词极少与「子嗣」的观念分开（in kind 既指「以实物偿付」，kind 又兼「种、嗣」之义）。 ↩︎
-
-===Original===
-> *Audire est operae pretium, procedere recte*
-> *Qui maechis non vultis*.
-> — Horace1
-
-===Chinese===
-> 尔等于奸夫淫妇素无好感，且听他们如何四面受阻——此一听闻，值得尔等费神。
-> ——贺拉斯（Horace）（1）
-
-===Original===
-> *Metuat doti deprensa*.
-> — Horace2
-
-===Chinese===
-> 女子若被拿住，须为嫁妆担惊。
-> ——贺拉斯（2）
-
-## Epilogue / 收场白
-
-===Original===
-After our Epilogue this crowd dismisses,  
-I’m thinking how this play’ll be pulled to pieces.  
-But pray consider, e’er you doom its fall,  
-How hard a thing ’twould be to please you all.  
-There are some critics so with spleen diseased,  
-They scarcely come inclining to be pleased:  
-And sure he must have more than mortal skill  
-Who pleases anyone against his will.  
-Then, all bad poets we are sure are foes,  
-And how their number’s swelled the town well knows  
-In shoals, I’ve marked ’em judging in the pit;  
-Though they’re on no pretence for judgment fit,  
-But that they have been damned for want of wit.  
-Since when, they, by their own offences taught,  
-Set up for spies on plays, and finding fault.
-
-===Chinese===
-念罢收场白、遣散这一场看客之后，  
-我已在盘算这出戏将如何被撕成碎片。  
-但请诸位先想一想，再判它倾覆，  
-要讨好你们所有人，谈何容易。  
-有些批评家害着忧郁症的痼疾，  
-进场时几乎就不存满意的念头：  
-而违着本人的意愿仍能讨其欢心，  
-这般人想必身怀远超凡人的本领。  
-再者，坏诗人笃定个个是仇敌，  
-他们的人丁如何兴旺，满城尽知——  
-成群结队，我见他们在池座里执掌评断；  
-尽管他们全无半点资格妄下判断，  
-只除了一条：自己曾因才思不济挨过倒彩。  
-打那以后，他们被自家的过失调教明白了，  
-便挂牌充当戏剧的暗探，专事挑剔。
-
-===Original===
-Others there are whose malice we’d prevent:  
-Such, who watch plays, with scurrilous intent  
-To mark out who by characters are meant:  
-And though no perfect likeness they can trace,  
-Yet each pretends to know the copied face.  
-These, with false glosses, feed their own ill-nature,  
-And turn to libel what was meant a satire.  
-May such malicious fops this fortune find,  
-To think themselves alone the fools designed:  
-If any are so arrogantly vain,  
-To think they singly can support a scene,  
-And furnish fool enough to entertain.  
-For well the learned and the judicious know,  
-That satire scorns to stoop so meanly low,  
-As any one abstracted fop to show.  
-For, as when painters form a matchless face,  
-They from each fair one catch some different grace,  
-And shining features in one portrait blend,  
-To which no single beauty must pretend:  
-So poets oft do in one piece expose  
-Whole *belles assemblées* of coquettes and beaux.
-
-===Chinese===
-另有一些人，其恶意我们想先行拦阻：  
-这等人看戏，怀着腌臜恶毒的用心，  
-要指认剧中的角色写的是何人：  
-虽然他们临摹不出一张完全相符的脸，  
-却个个自称认得那被摹绘的原貌。  
-这等人便拿曲解之词，饲养自家的坏心肠，  
-把本意的讽刺，硬扭成诽谤。  
-愿这些恶毒的花花公子落得这般报应：  
-自以为戏中设计的傻瓜，唯独指向他们：  
-倘若有谁傲慢虚荣到这般地步，  
-竟以为单凭一人便撑得起一幕戏，  
-供给满场取乐所需的全部蠢材——  
-因为博学而具眼力的人深知，  
-讽刺之神不屑俯就到这般卑下，  
-以致单单去描画某一个孤零零的纨绔。  
-因为，正如画家要合出一张绝世的面孔，  
-便从每位美人身上撷取一别样的风韵，  
-把明艳的五官融汇于一幅肖像，  
-任何单一的美人都不容僭越：  
-诗人也每每在一部作品里铺陈  
-整整几厅卖弄风情的名媛与纨绔子弟。
-
-## Prologue / 开场诗
-
-===Original===
-Of those few fools, who with ill stars are curst,  
-Sure scribbling fools, called poets, fare the worst:  
-For they’re a sort of fools which Fortune makes,  
-And, after she has made ’em fools, forsakes.  
-With Nature’s oafs ’tis quite a diff’rent case,  
-For Fortune favours all her idiot race.  
-In her own nest the cuckoo eggs we find,  
-O’er which she broods to hatch the changeling kind:7  
-No portion for her own she has to spare,  
-So much she dotes on her adopted care.
-
-===Chinese===
-生逢恶星、命数不祥的傻瓜本就寥寥，  
-而涂鸦的傻瓜——所谓诗人——下场最糟：  
-因为这一种傻瓜是命运亲手造出，  
-造罢，又被她抛下不顾。  
-天生的呆子则全然另当别论，  
-命运对她那一族白痴个个宠护。  
-我们在她自家巢里发现杜鹃的蛋，  
-她伏上去，孵那偷换来的一族（7）：  
-亲生儿女的嫁资她一无所出，  
-她对收养的骨肉竟溺爱到这般地步。
-
-===Original===
-Poets are bubbles, by the town drawn in,  
-Suffered at first some trifling stakes to win:  
-But what unequal hazards do they run!  
-Each time they write they venture all they’ve won:  
-The squire that’s buttered still, is sure to be undone.8  
-This author, heretofore, has found your favour,  
-But pleads no merit from his past behaviour.  
-To build on that might prove a vain presumption,  
-Should grants to poets made admit resumption,  
-And in Parnassus he must lose his seat,  
-If that be found a forfeited estate.
-
-===Chinese===
-诗人是水泡，被这座城吸了进去，  
-起初还由着他们赢些不值一提的小注：  
-可他们冒的险是何等悬殊！  
-每回动笔，都把前番赢来的悉数押上：  
-那位黄油长涂不辍的乡绅，管保输得精光（8）。  
-这位作家，往昔也曾蒙诸位垂青，  
-却不敢援引旧日行止，自居其功。  
-在那上头筑基，恐属虚妄的自专，  
-倘若赐与诗人的恩典竟许追夺，  
-他便须从帕纳索斯山（Parnassus）上失去座席，  
-倘若那被查明是一份可没收的产业。
-
-===Original===
-He owns, with toil he wrought the following scenes,  
-But if they’re naught ne’er spare him for his pains:  
-Damn him the more; have no commiseration  
-For dullness on mature deliberation.  
-He swears he’ll not resent one hissed-off scene,  
-Nor, like those peevish wits, his play maintain,  
-Who, to assert their sense, your taste arraign.  
-Some plot we think he has, and some new thought;  
-Some humour too, no farce—but that’s a fault.  
-Satire, he thinks, you ought not to expect;  
-For so reformed a town who dares correct?  
-To please, this time, has been his sole pretence,  
-He’ll not instruct, lest it should give offence.  
-Should he by chance a knave or fool expose,  
-That hurts none here, sure here are none of those.  
-In short, our play shall (with your leave to show it)  
-Give you one instance of a passive poet,  
-Who to your judgments yields all resignation:  
-So save or damn, after your own discretion.
-
-===Chinese===
-他自认，以下诸幕是辛勤琢就，  
-但若一无是处，莫因辛劳而姑息：  
-只管加倍地贬他；不必有半点恻隐——  
-对那深思熟虑之后仍属的平庸。  
-他立誓：哪怕一幕被嘘下台，也绝不含恨，  
-也决不像那些乖戾的才子，死命袒护己作，  
-为伸张自家见识，竟提审诸位的趣味。  
-我想他有些布局，也有些新思；  
-还有些诙谐，并无闹剧——不过这已是桩过错。  
-讽刺一道，他想，诸位不该指望；  
-这般风气已革新的城，谁敢来针砭？  
-此番他唯一的标榜，只在取悦，  
-他不愿垂教，唯恐有所冒犯。  
-倘他万一揭了一个恶棍或蠢材，  
-在座无人受伤——座中谅必并无此等人物。  
-总之，我们这出戏（蒙俯允一演）  
-要给诸位看一位俯首帖耳的诗人的实例，  
-他向诸位的裁断全然俯首：  
-或褒或贬，悉凭诸位卓裁。
