@@ -11,7 +11,7 @@
 | 流水线阶段 | 核心指标 / 覆盖书目 | 产物规模 / 推进比率 | 关键结果与存储位置 |
 |:---|:---:|:---:|:---|
 | **阶段一：下载与选品 (Download & Sourcing)** | 全量 **1499** 本已 100% 下载封存 | **647** 本精选入库 / **852** 本已过滤(已有中译本) | 原书底库：1499 本全量封存 |
-| **阶段二：翻译执行 (Translation)** | **639** 完 / **8** 译 / **0** 待（共 647 本） | **17503** / 18179 篇（**301815.4** / 305862.2 KB）· **98.7%** | 译文产物：`翻译项目/<项目>/译文/*.zh-CN.md` |
+| **阶段二：翻译执行 (Translation)** | **639** 完 / **8** 译 / **0** 待（共 647 本） | **17506** / 18179 篇（**302206.6** / 305862.2 KB）· **98.8%** | 译文产物：`翻译项目/<项目>/译文/*.zh-CN.md` |
 | **阶段三：独立审校 (Review & Audit)** | **452** 本已审 / **187** 本待审 | 覆盖精读 **452** 本（**70.7%** 基于已译完） | 审核报告：`翻译项目/<项目>/审核报告.md` |
 | **阶段四：出版打包 (EPUB Packaging)** | **639** 本已打包 / **0** 本待打包 | 交付标准双语 EPUB **639** 本（**100.0%** 基于已译完） | 最终出版：`翻译项目/<项目>/<书名>.epub` |
 
@@ -462,7 +462,7 @@
 | 437 | `m-e-braddon_the-trail-of-the-serpent` | ✅ 已入库 | [✅ **100%**](翻译项目/m-e-braddon_the-trail-of-the-serpent/译文) (54篇) | ⏳ 待审 | [📦 701KB](翻译项目/m-e-braddon_the-trail-of-the-serpent/毒蛇的踪迹.epub) | 已译完待审 |
 | 438 | `m-e-braddon_the-venetians` | ✅ 已入库 | [🟡 45.4%](翻译项目/m-e-braddon_the-venetians/译文) (15/33) | — | — | 翻译中 (done 15/33) |
 | 439 | `m-p-shiel_the-purple-cloud` | ✅ 已入库 | [✅ **100%**](翻译项目/m-p-shiel_the-purple-cloud/译文) (189篇) | ⏳ 待审 | [📦 514KB](翻译项目/m-p-shiel_the-purple-cloud/The Purple Cloud.epub) | 已译完待审 |
-| 440 | `mack-reynolds_short-fiction` | ✅ 已入库 | [🟡 69.4%](翻译项目/mack-reynolds_short-fiction/译文) (25/30) | — | — | 翻译中 (done 25/30) |
+| 440 | `mack-reynolds_short-fiction` | ✅ 已入库 | [🟡 92.5%](翻译项目/mack-reynolds_short-fiction/译文) (28/30) | — | — |  |
 | 441 | `manly-wade-wellman_short-fiction` | ✅ 已入库 | [✅ **100%**](翻译项目/manly-wade-wellman_short-fiction/译文) (20篇) | [✅ 已审(B)](翻译项目/manly-wade-wellman_short-fiction/审核报告.md) | [📦 497KB](翻译项目/manly-wade-wellman_short-fiction/曼利·韦德·威尔曼短篇小说集.epub) | B 良好（合格可出版，需针对发现的缺陷执行定向修复） | 全书各章节经分卷 … |
 | 442 | `margaret-ayer-barnes_years-of-grace` | ✅ 已入库 | [✅ **100%**](翻译项目/margaret-ayer-barnes_years-of-grace/译文) (24篇) | ⏳ 待审 | [📦 800KB](翻译项目/margaret-ayer-barnes_years-of-grace/Years of Grace.epub) | 已译完待审 |
 | 443 | `margaret-cavendish_the-blazing-world` | ✅ 已入库 | [✅ **100%**](翻译项目/margaret-cavendish_the-blazing-world/译文) (5篇) | [✅ 已审(A)](翻译项目/margaret-cavendish_the-blazing-world/审核报告.md) | [📦 170KB](翻译项目/margaret-cavendish_the-blazing-world/燃烧世界.epub) | A 优秀 | 译文忠实度高、造语与术语前后高度一致、古雅庄重语感把握到位，仅… |
@@ -670,7 +670,7 @@
 | 645 | `zitkala-sa_american-indian-stories` | ✅ 已入库 | [✅ **100%**](翻译项目/zitkala-sa_american-indian-stories/译文) (13篇) | [✅ 已审(A)](翻译项目/zitkala-sa_american-indian-stories/审核报告.md) | [📦 160KB](翻译项目/zitkala-sa_american-indian-stories/美国印第安故事.epub) | A 优秀 | 全书译文文笔极其优美流畅、文学性与情感充沛，达科他神话色彩与反… |
 | 646 | `zitkala-sa_old-indian-legends` | ✅ 已入库 | [✅ **100%**](翻译项目/zitkala-sa_old-indian-legends/译文) (15篇) | [✅ 已审(A)](翻译项目/zitkala-sa_old-indian-legends/审核报告.md) | [📦 93KB](翻译项目/zitkala-sa_old-indian-legends/古老印第安传说.epub) | A 优秀 | 全书译笔统一、忠实且富于口头文学韵味，术语表执行到位（达科他语… |
 | 647 | `zofia-nalkowska_women_michael-henry-dziewicki` | ✅ 已入库 | [✅ **100%**](翻译项目/zofia-nalkowska_women_michael-henry-dziewicki/译文) (4篇) | [✅ 已审(C)](翻译项目/zofia-nalkowska_women_michael-henry-dziewicki/审核报告.md) | [📦 292KB](翻译项目/zofia-nalkowska_women_michael-henry-dziewicki/女人们.epub) | C 需关注 | 已译部分语言质量良好，但三篇均有成段漏译（全书约 3,700… |
-| | **合计 (647 本精选)** | **100% 下载** | **17503/18179 篇 (98.7%)** | **452 本完成** | **639 本完成** | 全流程四阶段闭环 |
+| | **合计 (647 本精选)** | **100% 下载** | **17506/18179 篇 (98.8%)** | **452 本完成** | **639 本完成** | 全流程四阶段闭环 |
 
 ---
 
