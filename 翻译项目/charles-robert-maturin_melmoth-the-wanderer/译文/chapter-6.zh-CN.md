@@ -656,3 +656,191 @@ It was noon before I could work myself up to execute this resolution. I knocked 
 一夜我醒来，看见静室里一片火焰；我惊坐起来，却又缩回去——我看见自己被一群魔围住，一个个身裹火衣，朝我四周喷吐着火的云。我恐怖到不顾死活，一头朝墙上撞去，摸到的却是冷的。神志回来，我明白了：那是些拿磷涂画的猰狞人形，用来吓我的。我便回到床上；天将亮时，看着那些人形渐渐黯下去。早晨，我横下一条心，要硬闯到院长跟前，同他说话。我感到，再这样四围堆着恐怖，我的理智要毁了。
 
 到正午，我才鼓足勇气去行这决断。我敲他的静室门；门开了，他露出前回我闯入时同样的惊怖，可这一回我不容他挡。「神父，我要求您听我；您不听，我就不离这地方。」
+
+===Original===
+
+“Speak.”
+
+“They famish me﻿—I am not allowed food to support nature.”
+
+“Do you deserve it?”
+
+“Whether I do or not, neither the laws of God or man have yet condemned me to die of hunger; and if *you* do, you commit murder.”
+
+“Have you anything else to complain of?”
+
+“Everything; I am not allowed to enter the church﻿—I am forbid to pray﻿—they have stripped my cell of crucifix, rosary, and the vessel for holy water. It is impossible for me to perform my devotions even alone.”
+
+“*Your* devotions!”
+
+“My father, though I am not a monk, may I not still be a Christian?”
+
+“In renouncing your vows, you have abjured your claim to either character.”
+
+“But I am still a human being, and as such﻿—But I appeal not to your humanity, I call on your authority for protection. Last night, my cell was covered with representations of fiends. I awoke in the midst of flames and spectres.”
+
+“So you will at the last day!”
+
+“My punishment will then be enough, it need not commence already.”
+
+“These are the phantoms of your conscience.”
+
+“My father, if you will deign to examine my cell, you will find the traces of phosphorus on the walls.”
+
+“*I* examine your cell? *I* enter it?”
+
+“Am I then to expect no redress? Interpose your authority for the sake of the house over which you preside. Remember that, when my appeal becomes public, all these circumstances will become so too, and you are to judge what degree of credit they will attach to the community.”
+
+===Chinese===
+
+「说。」
+
+「他们在饿杀我——不许我吃东西养活这条性命。」
+
+「这是你该受的？」
+
+「该不该且不说，上帝的法、世人的法，都不曾判我饿死；若是你们判，你们便是行谋杀。」
+
+「你还有别的苦可诉么？」
+
+「样样都苦；不许我进教堂——不许我祈祷——我静室里的十字架、念珠、圣水器，全给拿走了。我如今连独自行我的敬拜都不可能。」
+
+「你的敬拜！」
+
+「神父，我不是修士了，难道就做不成基督徒了么？」
+
+「你既弃了誓愿，这两种名分你都一并弃绝了。」
+
+「可我总还是一个人；就凭这个——不过我不求你的人情，我求你的权柄来保护我。昨夜，我静室满墙满壁画的都是恶鬼。我在火焰同鬼影当中醒来。」
+
+「末日那天你也会这样！」
+
+「到那时我的刑罚尽够了，用不着现在就开头。」
+
+「这些是你良心的幻影。」
+
+「神父，您若肯屈尊查一查我的静室，墙上有磷的痕迹，您寻得出。」
+
+「我去查你的静室？我踏进它？」
+
+「那么我就指望不到一纸公道了？为您所主持的这座宅子起见，也请把您的权柄摆进去。记住：我的上诉一旦张扬出去，这些情事也一样张扬出去；它们给会众添几分信实，您自去掂量。」
+
+===Original===
+
+“Retire!” I did so, and found my application attended to, at least with regard to food, but my cell remained in the same dismantled state, and I continued under the same desolating interdiction from all communion, religious or social. I assure you, with truth, that so horrible was this amputation from life to me, that I have walked hours in the cloister and the passages, to place myself in the way of the monks, who, I knew, as they passed, would bestow on me some malediction or reproachful epithet. Even this was better than the withering silence which surrounded me. I began almost to receive it as a customary salutation, and always returned it with a benediction. In a fortnight my appeal was to be decided on; this was a circumstance I was kept in ignorance of, but the Superior had received a notification of it, and this precipitated his resolution to deprive me of the benefit of its eventual success, by one of the most horrible schemes that ever entered the human﻿—I retract the expression﻿—the monastic heart. I received an indistinct intimation of it the very night after my application to the Superior; but had I been apprised, from the first, of the whole extent and bearings of their purpose, what resources could I have employed against it?
+
+That evening I had gone into the garden; my heart felt unusually oppressed. Its thick troubled beatings, seemed like the vibrations of a timepiece, as it measures our approach to some hour of sorrow.
+
+It was twilight; the garden was empty; and kneeling on the ground, in the open air (the only oratory they had left me), I attempted to pray. The attempt was in vain;﻿—I ceased to articulate sounds that had no meaning﻿—and, overcome by a heaviness of mind and body inexpressible, I fell on the ground, and remained extended on my face, torpid, but not senseless. Two figures passed, without perceiving me; they were in earnest conversation.
+
+One of them said, “More vigorous measures must be adopted. You are to blame to delay them so long. You will be answerable for the disgrace of the whole community, if you persist in this foolish lenity.”
+
+“But his resolution remains unbroken,” said the Superior (for it was he).
+
+“It will not be proof against the measure I have proposed.”
+
+“He is in your hands then; but remember I will not be accountable for﻿—” They were by this time out of hearing.
+
+===Chinese===
+
+「退去！」我退了；我的请求总算蒙了垂听——至少在吃食上；可静室还是那副拆光的样子，我依旧受着那份荒凉的禁令：宗教的、社交的一切共往来，一概隔绝。我句句属实向您担保：这一刀把生命截去一截，痛得可怕；我曾在回廊同过道里一走走上几个钟头，故意把自家送到修士们的必经之路上——我知道他们走过时，总赏我一句咒诅，或一个骂名。连这个，也比四围那令人枯萎的死寂强。我几乎把它当作惯常的请安来领受，也总用一句祝福回敬。再过两星期，我的上诉就要判决；这件事瞒着我，院长却已得了通知，于是他决计抢先：趁判决未曾落定，先夺了我那一份指望——用的，是人心里起过的——我收回这个字眼——修道人心里起过的顶可怕的计策之一。就在我向院长陈情之后的当夜，我蒙受了一点含混的示警；可他们这番图谋的全部范围同牵涉，纵使一开始就有人告知我，我又有什么手段可以抵御？
+
+那天傍晚我进了园子；心头压得异样地沉。它那沉浊不安的搏动，像计时器的滴答，一声一声量着我们逼近某个人生苦辰的脚步。
+
+天是薄暮；园子里空无一人；我跪在露天的地上（这是他们留给我的唯一的祈祷所），想祷告。白想；——那些字音拼不出意思，我也不拼了——身心说不出的沉重压倒了我，我扑倒在地，脸贴着地直挺挺躺着，木了，却没有不省人事。两条人影打旁边走过，不曾看见我；他们正谈着要紧的事。
+
+其中一个说：「得采取更狠的手段了。拖到今天，是你的不是。你再这样愚仁愚善地下去，全院的耻辱就要你担。」
+
+「可他的决断还是没破，」院长说（正是他）。
+
+「我提议的那一手，它挡不住。」
+
+「那么他交在你手里；只是记住，——」说到这里，他们已走出听的范围。
+
+===Original===
+
+I was less terrified than you will believe, by what I had heard. Those who have suffered much, are always ready to exclaim, with the unfortunate Agag, “Surely the bitterness of death is past.” They know not, that that is the very moment when the sword is unsheathed to hew them in pieces. That night, I had not been long asleep, when I was awoke by a singular noise in my cell: I started up, and listened. I thought I heard someone hurry away barefooted. I knew I had no lock to my door, and could not prevent the intrusion of anyone into my cell who pleased to visit it; but still I believed the discipline of the convent too strict to allow of this. I composed myself again, but was hardly asleep, when I was again awoke by something that touched me.
+
+I started up again; a soft voice near me said in whispers, “Compose yourself; I am your friend.”
+
+“My friend? Have I one?﻿—but why visit me at this hour?”
+
+“It is the only hour at which I am permitted to visit you.”
+
+“But who are you, then?”
+
+“One whom these walls can never exclude. One to whom, if you devote yourself, you may expect services beyond the power of man.”
+
+There was something frightful in these words. I cried out, “Is it the enemy of souls that is tempting me?”
+
+As I uttered these words, a monk rushed in from the passage (where he had been evidently waiting, for his dress was on). He exclaimed, “What is the matter? You have alarmed me by your cries﻿—you pronounced the name of the infernal spirit﻿—what have you seen? what is it you fear?”
+
+I recovered myself, and said, “I have seen or heard nothing extraordinary. I have had frightful dreams, that is all. Ah! Brother St. Joseph, no wonder, after passing such days, my nights should be disturbed.”
+
+The monk retired, and the next day passed as usual; but at night the same whispering sounds awoke me again. The preceding night these sounds had only startled me; they now alarmed me. In the darkness of night, and the solitude of my cell, this repeated visitation overcame my spirits. I began almost to admit the idea that I was exposed to the assaults of the enemy of man.
+
+===Chinese===
+
+我听了这些，惊怕的程度，比你料想的轻。受过大苦的人，总动不动像那不幸的亚甲一样叫出来：「死的苦味，必定是过去了。」他们不知道：恰恰在那当口，刀才出鞘，要把他们剁成碎块。那夜我睡下不久，静室里一阵怪响把我闹醒：我惊坐起来，侧耳听。我像听见有人赤着脚匆匆走开。我知道我的门没有锁，谁高兴来静室光顾都拦不住；可我总相信院规严得很，容不得这个。我重又定了神，可刚要睡熟，又给一件碰着我的东西惊醒了。
+
+我又惊起；身旁一个柔和的嗓音低低说：「定一定神；我是你的朋友。」
+
+「我的朋友？我有朋友么？——可这样的时辰来看我做什么？」
+
+「这是唯一许我来看你的时辰。」
+
+「那么你到底是谁？」
+
+「一个这几堵墙永远关不住的。你若把身子献给我，人力办不到的事，我都能替你办。」
+
+这话里有叫人毛骨悚然的东西。我喊出来：「是那灵魂的仇敌在引诱我么？」
+
+这话刚出口，一名修士从过道里直冲进来（他分明一直候在那里——他衣冠齐整）。他叫道：「怎么了？你叫得我吓一跳——你喊了地狱之灵的名号——你看见什么了？你怕什么？」
+
+我定住神，说：「我没看见、也没听见什么非常的东西。不过是做了几个怕人的梦，如此而已。唉！圣约瑟夫修士，白日这样过法，夜里不得安，怪不得谁。」
+
+修士去了，第二天照常过去；可到夜里，同样的耳语声又把我闹醒。前一夜，这声音不过叫我吃一惊；这夜却叫我心惊了。黑夜、静室的孤绝里，这一而再的夜访压垮了我的精神。我几乎要承认这个念头：我是暴露在那人类的仇敌的袭击之下了。
+
+===Original===
+
+I repeated a prayer, but the whisper, which seemed close to my ear, still continued. It said, “Listen﻿—listen to me, and be happy. Renounce your vows, place yourself under my protection, and you shall have no cause to complain of the exchange. Rise from your bed, trample on the crucifix which you will find at the foot of it, spit on the picture of the Virgin that lies beside it, and﻿—”
+
+At these words I could not suppress a cry of horror. The voice ceased in a moment, and the same monk, who occupied the cell next to mine, rushed in with the same exclamations as on the preceding night; and, as he entered my cell, the light in his hand showed a crucifix, and a picture of the blessed Virgin, *placed* at the foot of my bed. I had sprung up when the monk entered my cell; I saw them, and recognized them to be the very crucifix and picture of the Virgin which had been taken from my cell. All the hypocritical outcries of the monk, at the disturbance I had again caused him, could not efface the impression which this slight circumstance made on me. I believed, and not without reason, they had been left there by the hands of some human tempter. I started, awake to this horrible imposition, and required the monk to leave my cell. He demanded, with a frightful paleness in his looks, why I had again disturbed him? said it was impossible to obtain repose while such noises were occurring in my cell; and, finally, stumbling over the crucifix and picture, demanded how they came there.
+
+I answered, “You know best.”
+
+“How, then, do you accuse me of a compact with the infernal demon? By what means could these have been brought to your cell?”
+
+“By the very hands that removed them,” I answered; and these words appeared to produce an effect on him for a moment; but he retired, declaring, that if the nightly disturbance in my cell continued, he must represent it to the Superior. I answered, the disturbance did not proceed from me﻿—but I trembled for the following night.
+
+===Chinese===
+
+我诵了一遍祷文；那耳语像是贴着我耳朵，照旧不断。它说：「听——听我说，你就有福了。弃了你的誓愿，投身到我的保护之下，这笔交换，你绝抱怨不着。下床来，把床脚那个十字架踩在脚下，把旁边躺着的圣母像啐上一口，然后——」
+
+这话一出，我压不住一声惊怖的喊叫。声音立刻停了；隔邻静室的那位修士又冲进来，嘴里的惊呼同前一夜一字不差；他一进我静室，手里的灯照见床脚摆着一个十字架、一张至福童贞女的画像——是被人摆上去的。修士进来的当口我已惊起；我看见了，认出那正是从我静室里拿走的那个十字架、那张圣母像。我又搅扰了他一场，他那修士满口虚诈的惊呼，抹不掉这一细故在我心上打的印子。我相信——并非无据——它们是哪个人间的引诱者亲手留下的。我一凛，看穿了这可怕的做局，命那修士离开我的静室。他脸色吓得发白，问我怎么又搅扰他？说我静室里既有这等响动，谁也休想安睡；末了，绊在十字架同画像上，问它们怎么会到这里。
+
+我答：「你最清楚。」
+
+「那么，你怎么控我同地狱的恶魔立约？这些东西是靠什么手段搬进你静室来的？」
+
+「就是搬走它们的那双手，」我答；这话仿佛一时间在他身上起了作用；可他还是退了出去，声明：我静室里夜夜这般闹下去，他必定要报到院长那里。我答：闹不是我闹的——可我为下一夜发抖。
+
+===Original===
+
+I had reason to tremble. That night, before I lay down, I repeated prayer after prayer, the terrors of my excommunication pressing heavy on my soul. I also repeated the prayers against possession or temptation by the evil spirit. These I was compelled to utter from memory, for I have told you that they had not left a book in my cell. In repeating these prayers, which were very long, and somewhat verbose, I at last fell asleep. That sleep was not to continue long. I was again addressed by the voice that whispered close to my bed. The moment I heard it, I rose without fear. I crept around my cell with my hands extended, and my feet bare. I could feel nothing but the empty walls﻿—not a single object, tangible or visible, could I encounter. I lay down again, and had hardly begun the prayer with which I tried to fortify myself, when the same sounds were repeated close to my ear, without the possibility either of my discovering from whence they proceeded, or preventing their reaching me. Thus I was completely deprived of sleep; and if I dozed for a moment, the same terrible sounds were reechoed in my dreams. I became feverish from want of rest. The night was passed in watching for these sounds, or listening to them, and the day in wild conjectures or fearful anticipations. I felt a mixture of terror and impatience inconceivable at the approach of night. I had a consciousness of imposture the whole time, but this gave me no consolation, for there is a point to which human malice and mischief may be carried, that would baffle those of a demon. Every night the persecution was renewed, and every night it became more terrible. At times the voice would suggest to me the most unutterable impurities﻿—at another, blasphemies that would make a demon shudder. Then it would applaud me in a tone of derision, and assure me of the final success of my appeal, then change to the most appalling menaces. The wretched sleep I obtained, during the intervals of this visitation, was anything but refreshing. I would awake in a cold perspiration, catching at the bed-furniture, and repeating in an inarticulate voice, the last sounds that had rung in my closing ears. I would start up and see the bed surrounded by monks, who assured me they had been disturbed by my cries﻿—that they had hurried in terror to my cell.
+
+===Chinese===
+
+我的抖有我的道理。那夜躺下之前，我一遍又一遍地诵祷，绝罚的恐怖沉沉压着我的灵魂。我又诵了那些防恶灵附体、恶灵试探的经文。这些我只能凭记性默诵，因为我说过：静室里一本书也不留给我。这些经文长得很，也有些啰嗦；诵着诵着，我末了睡着了。这觉睡不长。那贴着我床低语的嗓音，又来招呼我了。我一听便起身，竟不怕。我伸着两手、光着两脚，在静室里四下摸索。除了空空的四壁，什么也摸不着——一件东西也遇不上：摸得着的遇不上，看得见的也遇不上。我重新躺下，刚起头诵那篇给我壮胆的祷文，同样的声音又贴着我耳朵响起来——它从哪里来，我查不出；它到我耳边，我拦不住。这样，睡是彻底与我无缘了；偶尔打个盹，梦里也重播着同样可怕的声音。缺觉叫我发起热来。夜，守着这些声音过去，或者听着它们过去；昼，在荒唐的猜度同惊心的预感里过去。夜一临近，我胸中恐怖同急躁搅在一起，无从设想。自始至终，我心里明白这是装神弄鬼；可这一点安慰不了我：人的恶意同人使的坏，可以狠到一个地步，连恶魔也要输给它。夜夜迫害重来，夜夜更凶。有时那声音向我耳边送来那些说不出口的污秽；有时又送来叫恶魔听了都发抖的渎神话。时而它拿讥诮的腔调给我喝彩，担保我的上诉终必得胜；时而翻作最骇人的威吓。它来访的间歇里，我捞到的那点可怜的觉，毫无复元之力。我一身冷汗惊醒，死死抓着床架，用不成字句的嗓音，重复着闭上的耳朵里最后响过的那几个声音。我会一惊坐起，看见修士们围着床，个个赌咒说：是我的叫声搅了他们——他们吓得不轻，才奔进我静室来的。
+
+===Original===
+
+Then they would cast looks of fear and consternation on each other and on me; say, “Something extraordinary is the matter﻿—something presses on your mind that you will not disburden it of.” They implored me, in the most awful names, and for the interests of my salvation, to disclose the cause of these extraordinary visitations.
+
+At these words, however agitated before, I always became calm. I said, “Nothing is the matter﻿—why do you intrude into my cell?” They shook their heads, and affected to retire slowly and reluctantly, as if from pity of my dreadful situation, while I repeated, “Ah, Brother Justin, ah Brother Clement, I see you, I understand you﻿—remember there is a God in heaven.”
+
+===Chinese===
+
+随后他们面面相觑，又看我，眼光里全是怕同惊惶；说：「一定出了非常的事——一定有什么压在你心上，你不肯卸下来。」他们指着最可畏的名号，为我灵魂得救的缘故，哀求我说出这些非常夜访的缘由。
+
+这话之下，先前再怎么心潮翻滚，我也总归平静。我说：「没出事——你们闯进我静室做什么？」他们摇着头，装出依依不舍、慢慢退去的样子，倒像是怜悯我那可怕的境地；我一面重复：「唉，贾斯汀修士，唉，克莱门特修士，我看见你们，我也明白你们——记住，天上有一位上帝。」

@@ -17,6 +17,8 @@
 
 ### I /
 
+### I /
+
 ### I / 
 ===Original===
 
@@ -1174,3 +1176,192 @@ Suppose, at some time, there had been sold to Nebu-hin-Abenoz, and sold elsewher
 “瞧！”一个动手剥三名死者衣物的卡雷拉人叫道。“这些人不是乌萨苏诸城的人，也不是这片土地上任何一族。看，他们未行割礼！”
 “内布-欣-阿贝诺兹从山里带到卡雷巴的奴隶，也有许多未行割礼的，”科鲁-欣-伊利戈德说。“杰塞鲁人，我看你一眼就看穿了要害。”他皱起眉头。“如今你们想想，做成这件事的人，是就此心满意足呢，还是要把仇恨继续加在咱们全体头上？”
 “这问题难答，”安特拉思·阿尔夫说。“你们卡雷拉人不侍奉我们的神，可你们是我们的朋友。容我独自退开祷告；我要向神明讨个示下，好叫他们在这件事上庇佑我们大家。”
+
+### II / 二
+===Original===
+
+It was full daylight, but the sun was hidden; a thin rain fell on the landing around at Police Terminal Dhergabar Equivalent when Vall and Dalla left the rocket. Across the black lavalike pavement, they could see the bulky form of Tortha Karf, hunched under a long cloak, with his flat cap pulled down over his brow. He shook hands with Vall and kissed cheeks with Dalla when they joined him.
+“Car’s over here,” he said, nodding toward the waiting vehicle. “Yesterday wasn’t one of our better days, was it?”
+“No. It wasn’t.” Vall agreed. They climbed into the car, and the driver lifted straight up to two thousand feet and turned, soaring down to land on the Chief’s Headquarters Building, a mile away. “We’re not completely stopped, sir. Ranthar Jard is working on a few ideas that may lead him to the Kholghoor timelines where the Wizard Traders are operating. If we can’t get them through their output, we may nail them at the intake.”
+“Unless they’ve gotten the wind up and closed down all their operations,” Tortha Karf said.
+“I doubt if they’ve done that, Chief,” Vall replied. “We don’t know who these people are, of course, and it’s hard to judge their reactions, but they’re willing to take chances for big gains. I believe they think they’re safe, now that they’ve closed out the compromised timeline and killed the only witness against them.”
+“Well, what’s Ranthar Jard doing?”
+“Trying to locate the sub-sector and probability belt from what the slaves can tell him about their religious beliefs, about the local king, and the prince of Jhirda, and the noble families of the neighborhood,” Vall said. “When he has it localized as closely as he can, he’s going to start pelting the whole paratemporal area with photographic auto-return balls dropped from aircars on Police Terminal over the spatial equivalents of a couple of Croutha-conquered cities. As soon as he gets a photo that shows Croutha with firearms, he’ll have a Wizard Trader timeline.”
+“Sounds simple,” the Chief said. The car landed, and he helped Dalla out. “I suppose both you and he know how many chances against one he has of finding anything.” They went over to an antigrav-shaft and floated down to the floor on which Tortha Karf had a duplicate of the office in the Paratime Building on Home Timeline. “It’s the only chance we have, though.”
+
+===Chinese===
+
+天已大亮，日头却隐着；瓦尔和达拉下了火箭，细雨正落在德加巴对等点警察终端的停降坪上。隔着黑黢黢的熔岩路面，他们望见托尔沙·卡尔夫敦实的身影，缩在一件长氅里，扁平帽压得低低的，盖住眉梢。二人走到他跟前，托尔沙同瓦尔握了手，同达拉贴颊问安。
+“车在这儿，”他朝候着的车子一摆头。“昨天可不是咱们得意的日子，是不是？”
+“不是。不得意。”瓦尔附和。两人上了车，驾驶员径直拔升到两千英尺，一个转弯，翱翔着降落到一英里外的署长总部大楼顶上。“咱们还没被彻底堵死，署长。兰塔尔·贾德正在琢磨几个点子，兴许能顺藤摸到巫师贩子活动的那些霍尔古尔时间线。要是从出货端抓不着他们，就在进货端拿住他们。”
+“除非他们已经吓破了胆，把全部营生都关张了。”托尔沙·卡尔夫说。
+“我看不至于，署长，”瓦尔答道。“这伙人是谁，我们自然不知道，他们的反应难以预料；可他们肯为大买卖冒险。我想他们自以为太平了——出事的那条时间线已经撤干净，唯一的活口见证也除掉了。”
+“那兰塔尔·贾德眼下在做什么？”
+“设法从奴隶们的口供里——他们的宗教信仰、本地国王、吉尔达王子的传闻、左近的贵族世家——把子区和概率带定位出来，”瓦尔说。“等他把范围缩到不能再缩，就用飞行车从警察终端把摄影回力球撒下去，撒遍整个跨时区域，位置对准被克鲁萨人攻陷的几座城市的空间对等点。一拍到哪张照片上有持火器的克鲁萨人，哪条就是巫师贩子的时间线。”
+“听着倒简单，”署长说。车子落了地，他扶达拉下车。“我想你和他都心里有数，他找到东西的几率是多少比多少。”两人走到一口反重力竖井前，浮降到托尔沙·卡尔夫那层楼面——他在这里原样复置了本时间线平行时间大楼里的那间办公室。“可这是我们仅有的机会。”
+
+===Original===
+
+“There’s one thing that bothers me,” Dalla said, as they entered the office and went back behind the horseshoe-shaped desk. “I understand that the news about this didn’t break on Home Timeline till the late morning of One-Six-One Day. Nebu-hin-Abenoz was murdered at about 1700 local time, which would be 0100 this morning Dhergabar time. That would give this gang fourteen hours to hear the news, transmit it to their base, and get these three men hypno-conditioned, disguised, transposed to this Esaron Sector timeline, and into Careba.” She shook her head. “That’s pretty fast work.”
+Tortha Karf looked sidewise at Verkan Vall. “Your girl has the makings of a cop, Vall,” he commented.
+“She’s been a big help, on Esaron and Kholghoor Sectors,” Vall said. “She wants to stay with it and help me; I’ll be very glad to have her with me.”
+Tortha Karf nodded. He knew, too, that Dalla wouldn’t want to have to go back to Home Timeline and wait the long investigation out.
+“Of course; we can use all the help we can get. I think we can get a lot from Dalla. Fix her up with some kind of a title and police status﻿—technical-expert, assistant, or something like that.” He clasped hands, man-fashion, with her. “Glad to have you on the cops with us, Dalla,” he said. Then he turned to Vall. “There was almost twenty-four hours between the time I heard about this and when this blasted Yandar Yadd got hold of the story. Of all the infernal, irresponsible﻿—” He almost choked with indignation. “And it was another fourteen hours between the time Skordran sent in his report and I heard about it.”
+“Golzan Doth sent in a report to his company about the same time Skordran Kirv made his first report to his Sector-Regional Subchief.” Vall mentioned.
+“That might be it,” Tortha Karf considered. “I wish there were another explanation, because that implies a very extensive intelligence network, which means a big organization. But I’m afraid that’s it. I wish I could pull in everybody in Consolidated Outtime Foodstuffs who handled that report, and narco-hypnotize them. Of course, we can’t do things like that on Home Timeline, and with the political situation what it is now﻿—”
+“Why, what’s been happening, Chief?”
+Tortha Karf swore with weary bitterness. “Salgath Trod’s what’s been happening.
+
+===Chinese===
+
+“有一处叫我犯嘀咕，”达拉说着，随他们进了办公室，走到马蹄形办公桌后面。“我听说，这件事爆上本时间线的新闻，已是一六一日早晨迟些时候。内布-欣-阿贝诺兹遇害，是在当地时间约莫17点，折成德加巴时间是今天凌晨1点。这么算，这伙人只有十四个钟头：听到消息，传回基地，再把这三个人催眠条件化、化装、移位到埃萨龙区这条时间线上，送进卡雷巴。”她摇头。“手脚够快的。”
+托尔沙·卡尔夫斜眼看了看弗坎·瓦尔。“瓦尔，你这位姑娘有当警察的资质，”他评了一句。
+“在埃萨龙区和霍尔古尔区，她已经帮了大忙，”瓦尔说。“她愿意留下帮我；有她同行，我求之不得。”
+托尔沙·卡尔夫点头。他也明白，达拉不愿回本时间线，干熬着等漫长的侦查一步步走完。
+“那自然；多一分助力都是好的。达拉能帮上大忙。给她安个什么头衔，配上警察身份——技术专家、助理，随什么都行。”他同她像男人一样握了手。“达拉，欢迎你加入警队。”他随即转向瓦尔。“我听说这件事，到那个天杀的扬达尔·亚德把消息抢到手，中间隔了将近二十四个钟头。天下竟有这样可恨、这样不负责任的——”他愤懑得几乎噎住。“斯科德兰呈上报告，到我听到，中间又是十四个钟头。”
+“戈尔赞·多斯（Golzan Doth）差不多在同一时候向他的公司呈了报告，斯科德兰·柯尔夫也是那时候向他的区警司分署长报的头一份。”瓦尔提了一句。
+“兴许就是这么回事，”托尔沙·卡尔夫沉吟。“我倒盼着另有解释，因为这一条意味着一张极广的情报网，也就是说，一个庞大的组织。可我怕就是它。真想把外时食品联合公司里经手过那份报告的人全提起来，挨个麻醉-催眠。当然，这类事在本时间线做不得，何况眼下政治局势这样——”
+“怎么了，署长，出了什么事？”
+托尔沙·卡尔夫又累又苦地咒了一声。“萨尔加斯·特罗德就是出了的事。
+
+===Original===
+
+At first, after Yandar Yadd broke the story on the air, there was just a lot of unorganized Opposition sniping in Council; Salgath waited till the middle of the afternoon, when the Management members were beginning to rally, and took the floor. The Centrists and Right Moderates were trying the appeal-to-reason approach; that did as much good as trying to put out a Fifth Level forest fire with a hand-extinguisher. Finally. Salgath got a motion of censure against the Management recognized. That means a confidence vote in ten days. Salgath has a rabble of Leftists and dissident Centrists with him; I doubt if he can muster enough votes to overturn the Management, but it’s going to make things rough for us.”
+“Which may be just the reason Salgath started this uproar,” Vall suggested.
+“That,” Tortha Karf said, “is being considered; there is a discreet inquiry being made into Salgath Trod’s associates, his sources of income, and so on. Nothing has turned up as yet, but we have hopes.”
+“I believe,” Vall said, “that we have a better chance right on Home Timeline than outtime.”
+Tortha Karf looked up sharply. “So?” he asked.
+Vall was stuffing tobacco into a pipe. “Yes. Chief. We have a big criminal organization﻿—let’s call it the Slave Trust, for a convenience-label. The people who run it aren’t stupid. The fact that they’ve been shipping slaves to the Esaron Sector for ten years before we found out about it proves that. So does the speed with which they got rid of this Nebu-hin-Abenoz, right in front of a pair of our detectives. For that matter, so does the speed with which they moved in to exploit this Croutha invasion of Kholghoor Sector India.
+“Well, I’ve studied illegal and subversive organizations all over paratime, and among the really successful ones, there are a few uniform principles. One is cellular organization﻿—small groups, acting in isolation from one another, cooperating with other cells but ignorant of their composition. Another is the principle of no upward contact﻿—leaders contacting their subordinates through contact-blocks and ignorant intermediaries. And another is a willingness to kill off anybody who looks like a potential betrayer or forced witness. The late Nebu-hin-Abenoz, for instance.
+
+===Chinese===
+
+扬达尔·亚德把消息播出去之后，起初只是议会里反对党零星的冷枪冷箭；萨尔加斯按兵不动，一直捱到午后中段，管理党成员眼看要重整旗鼓了，才登台发言。中间派和右翼温和派还想以理服人；那好比拿一把手提灭火器去扑第五层级的森林大火。最后，萨尔加斯争到一项谴责管理当局的动议立案。这就是说，十天后要来一场信任投票。萨尔加斯拉拢了一批左翼分子和离心离德的中间派；他能不能凑够掀翻管理当局的票数，我怀疑，可这足够叫我们日子难过了。”
+“这没准正是萨尔加斯掀起这场风波的缘由，”瓦尔提示。
+“这一层，”托尔沙·卡尔夫说，“正在考虑；有人在谨慎地查萨尔加斯·特罗德的关系网、他的进项来源，等等。眼下还没查出名堂，可我们有指望。”
+“要我说，”瓦尔说，“咱们在本时间线上动手，比到外时域更有胜算。”
+托尔沙·卡尔夫猛地抬眼。“接着说？”他问。
+瓦尔正往烟斗里按烟丝。“是，署长。咱们面对的是一个大犯罪组织——图省事，就叫它奴隶托拉斯（Slave Trust）吧。掌舵的都不是蠢人。事发之前十年，他们一直往埃萨龙区运奴隶而我们毫无察觉，这一点足以为证。他们当着我两名侦探的面，干净利落地除掉了内布-欣-阿贝诺兹，速度之快，也是一证。还有他们抢进霍尔古尔区印度、借克鲁萨人入侵这档子事大做买卖的手脚之快，同样作数。
+“我研究过平行时间各地的非法组织和颠覆组织，真正成气候的那几个，有几句统一的铁律。一条是蜂窝式组织——小组各自为战，彼此隔绝，同别的组协作，却不知对方的构成。另一条是上行不联络的原则——上层联络下属，只通过联络阻隔层和蒙在鼓里的中间人。再一条，就是舍得杀掉任何像是潜在告密者或被迫作证的人。方才提到的内布-欣-阿贝诺兹，就是一例。
+
+===Original===
+
+“I’ll be willing to bet that if we pick up some of these Wizard Traders, say, or a gang that’s selling slaves to some Nebu-hin-Abenoz personality on some other timeline, and narco-hypnotize them, all they’ll be able to do will be name a few immediate associates, and the group leader will know that he’s contacted from time to time by some stranger with orders, and that he can make emergency contacts only through some blind accommodation-address. The men who are running this are right on Home Timeline, many of them in positions of prominence, and if we can catch one of them and narco-hyp him, we can start a chain-reaction of disclosures all through this Slave Trust.”
+“How are we going to get at these top men?” Tortha Karf wanted to know. “Advertise for them on telecast?”
+“They’ll leave traces; they won’t be able to avoid it. I think, right now, that Salgath Trod is one of them. I think there are other prominent politicians, and business people. Look for irregularities and peculiarities in outtime currency-exchange transactions. For instance, to sections in Esaron Sector *obus*. Or big gold bullion transactions.”
+“Yes. And if they have any really elaborate outtime bases, they’ll need equipment that can only be gotten on Home Timeline,” Tortha Karf added. “Paratemporal conveyer parts, and field-conductor mesh. You can’t just walk into a hardware store and buy that sort of thing.”
+Dalla leaned forward to drop her cigarette ash into a tray.
+“Try looking into the Bureau of Psychological Hygiene,” she suggested. “That’s where you’ll really strike it rich.”
+Vall and Tortha Karf both turned abruptly and looked at her for an instant.
+“Go on,” Tortha Karf encouraged. “This sounds interesting.”
+“The people back of this,” Dalla said, “are definitely classifiable as criminals. They may never perform a criminal act themselves, but they give orders for and profit from such acts, and they must possess the motivation and psychology of criminals. We define people as criminals when they suffer from psychological aberrations of an antisocial character, usually paranoid﻿—excessive egoism, disregard for the rights of others, inability to recognize the social necessity for mutual cooperation and confidence. On Home Timeline, we have universal psychological testing, for the purpose of detecting and eliminating such characteristics.”
+
+===Chinese===
+
+“我敢打赌：假如我们拿下几个巫师贩子，或者某个在别的什么时间线上向内布-欣-阿贝诺兹式人物卖奴隶的团伙，麻醉-催眠一遍，他们能吐出来的，不过几个直接同伙的名字；组长只知道，不时有个带着指令的生人来联络他，紧急联络则只能通过某个盲信箱备用地址。操盘这盘棋的人就在本时间线上，许多还身居显位；只要拿住一个，麻醉-催眠他，就能在奴隶托拉斯里掀起一场连锁揭露。”
+“那这些首脑，咱们怎么够得着？”托尔沙·卡尔夫想知道。“上电视做广告招他们来？”
+“他们会留痕；躲不开。我眼下就疑心萨尔加斯·特罗德是其中之一。还有别的显要政客和商界人物。去查外时货币兑换交易里的违规和蹊跷。比如，往埃萨龙区各处流进的欧布斯。或者大笔金锭交易。”
+“不错。他们要是真设有讲究的外时基地，就得用只有本时间线才弄得到的装备，”托尔沙·卡尔夫补了一句。“跨时传送器零件，还有场导体网栅。这类东西，你逛五金店是买不着的。”
+达拉俯身，把烟灰弹进烟灰盘。
+“试着查查心理卫生局，”她提议。“那才是真正发财的地方。”
+瓦尔和托尔沙·卡尔夫霍地一齐转头，盯着她看了一瞬。
+“说下去，”托尔沙·卡尔夫来了兴致。“听着有意思。”
+“这件事背后的人，”达拉说，“照定义完全够得上罪犯。他们也许从不亲手作案，可这类罪行由他们下令、由他们坐收其利，他们必得具备罪犯的动机和心理。我们把身罹反社会型心理畸变——通常是妄想狂型：自我膨胀过度、无视他人权利、不能认可相互协作与信赖的社会必要——的人定义为罪犯。在本时间线，我们实行全民心理检测，就是为了查出并铲除这类特质。”
+
+===Original===
+
+“It seems to have failed in this case,” Tortha Karf began, then snapped his fingers. “Of course! How blasted silly can I get, when I’m not trying?”
+“Yes, of course,” Verkan Vall agreed. “Find out how these people missed being spotted by psychotesting; that’ll lead us to *who* missed being tested adequately, and also who got into the Bureau of Psychological Hygiene who didn’t belong there.”
+“I think you ought to give an investigation of the whole BuPsychHyg setup very high priority,” Dalla said. “A psychotest is only as good as the people who give it, and if we have criminals administering these tests﻿—”
+“We have our friends on Executive Council,” Tortha Karf said. “I’ll see that that point is raised when Council reconvenes.” He looked at the clock. “That’ll be in three hours, by the way. If it doesn’t accomplish another thing, it’ll put Salgath Trod in the middle. He can’t demand an investigation of the Paratime Police out of one side of his mouth and oppose an investigation of Psychological Hygiene out of the other. Now what else have we to talk about?”
+“Those hundred slaves we got off the Esaron Sector,” Vall said. “What are we going to do with them? And if we locate the timeline the slavers have their bases on, we’ll have hundreds, probably thousands, more.”
+“We can’t sort them out and send them back to their own timelines, even if that would be desirable,” Tortha Karf decided. “Why, settle them somewhere on the Service Sector. I know, the Paratime Transposition Code limits the Service Sector to natives of timelines below second-order barbarism, but the Paratime Transposition Code has been so badly battered by this business that a few more minor literal infractions here and there won’t make any difference. Where are they now?”
+“Police Terminal, Nharkan Equivalent.”
+“Better hold them there, for the time being. We may have to open a new ServSec timeline to take care of all the slaves we find, if we can locate the outtime base line these people are using﻿—Vall, this thing’s too big to handle as a routine operation, along with our other work. You take charge of it. Set up your headquarters here, and help yourself to anything in the way of personnel and equipment you need. And bear in mind that this confidence vote is coming up in ten days﻿—on the morning of One-Seven-Two Day.
+
+===Chinese===
+
+“看来这一次它失灵了，”托尔沙·卡尔夫起了个头，随即一打响指。“对了！我不使唤脑子的时候，能蠢到这个地步！”
+“是，正是，”弗坎·瓦尔赞同。“查清楚这伙人是怎么漏过心理检测的；顺着这条线，我们就能找到是谁漏检了，还能找到是谁混进了心理卫生局，本不属于那里。”
+“我看，该把彻查心理卫生局整套班子这件事列为最优先级，”达拉说。“心理检测的好坏，全看施测的人；要是施测的里面就有罪犯——”
+“执行议会里有我们的人，”托尔沙·卡尔夫说。“议会重开时，我保证把这一条提上台面。”他看了看钟。“顺带说一句，三个钟头后就重开。就算它一事无成，也能把萨尔加斯·特罗德架在正中间。他总不能一张嘴要求彻查平行时间警察，另一张嘴又反对彻查心理卫生。好了，我们还有什么要谈的？”
+“埃萨龙区弄回来的那一百名奴隶，”瓦尔说。“怎么安置？还有，一旦查到奴隶贩子基地所在的那条时间线，奴隶会有成百上千。”
+“就算把他们遣回各自的时间线是件好事，我们也办不到，甄别不出，”托尔沙·卡尔夫拍板。“这样，安置到服务业区某处。我知道，《跨时移位章程》限定服务业区只收未及二阶蛮荒时间线的土著；可经这一场，《跨时移位章程》已经被糟蹋得千疮百孔，再添几处小小的、抠字眼的违例，无伤大雅。他们人现在哪儿？”
+“警察终端，纳尔坎对等点。”
+“那就暂时押在那儿。要是能查出这伙人用的那条外时基地线，我们查获的奴隶会多得很，只怕还得新开一条服务业区时间线来安置——瓦尔，这件事太大，不能当成一桩例行案子同我们的日常公务掺在一起办。你亲自主持。把指挥部设在这儿，人手、装备，需要什么就取什么。还有，记住十天后——一七二日上午——信任投票就要来。
+
+===Original===
+
+I’m not asking for any miracles, but if we don’t get this thing cleared up by then, we’re in for trouble.”
+“I realize that, sir. Dalla, you’d better go back to Home Timeline, with the Chief,” he said. “There’s nothing you can do to help me, here, at present. Get some rest, and then try to wangle an invitation for the two of us to dinner at Thalvan Dras’ apartments this evening.” He turned back to Tortha Karf. “Even if he never pays any attention to business, Dras still owns Consolidated Outtime Foodstuffs,” he said. “He might be able to find out, or help us find out, how the story about those slaves leaked out of his company.”
+“Well, that won’t take much doing,” Dalla said. “If there’s as much excitement on Home Timeline as I think, Dras would turn somersaults and jump through hoops to get us to one of his dinners, right now.”
+---
+Salgath Trod pushed the litter of papers and record-tape spools to one side impatiently.
+“Well, what else did you expect?” he demanded. “This was the logical next move. BuPsychHyg is supposed to detect anybody who believes in looking out for his own interests first, and condition him into a pious law-abiding sucker. Well, the sacred Bureau of Sucker-Makers slipped up on a lot of us. It’s a natural alibi for Tortha Karf.”
+“It’s also a lot of grief for all of us,” the young man in the wraparound tunic added. “I don’t want my psychotests reviewed by some duty-struck bigot who can’t be reasoned with, and neither do you.”
+“I’m getting something organized to counter that,” Salgath Trod said. “I’m going to attack the whole scientific basis of psychotesting. There’s Dr. Frasthor Klav; he’s always contended that what are called criminal tendencies are the result of the individual’s total environment, and that psychotesting and personality-analysis are valueless, because the total environment changes from day to day, even from hour to hour﻿—”
+“That won’t do,” the nameless young man who was the messenger of somebody equally nameless retorted. “Frasthor’s a crackpot; no reputable psychologist or psychist gives his opinions a moment’s consideration. And besides, we don’t want to attack Psychological Hygiene. The people in it with whom we can do business are our safeguard; they’ve given all of us a clean bill of mental health, and we have papers to prove it.
+
+===Chinese===
+
+我不指望奇迹，可这案子到那时还理不清，咱们就要大祸临头了。”
+“明白，署长。达拉，你最好同署长一起回本时间线，”他说。“眼下这儿没有你能搭手的活。歇一歇，然后设法讨一张今晚的请帖，咱们两个人，去塔尔万·德拉斯的寓所赴宴。”他转向托尔沙·卡尔夫。“德拉斯再怎么不问正事，外时食品联合公司仍是他的产业，”他说。“那批奴隶的消息是怎么从他公司里漏出去的，他兴许能查出来，或帮我们查出来。”
+“唔，这个不难办，”达拉说。“本时间线上要是真像我想的那么沸腾，眼下这光景，为了请我们赴他一场宴，德拉斯翻跟头、钻火圈都肯。”
+---
+萨尔加斯·特罗德不耐烦地把满桌的纸片和录音带盘拨到一边。
+“不然你还指望什么？”他诘问道。“这是顺理成章的下一步。心理卫生局本该把一切信奉私利当先的人筛出来，条件化成虔敬守法的老实呆子。好啊，造呆子的神圣衙门，在我们这么多人身上失了手。这对托尔沙·卡尔夫，倒是天然的一张挡箭牌。”
+“对咱们大伙，这也是一桩天大的祸事，”那个穿围裹式束腰袍的年轻人补了一句。“我可不想让哪个笃尽职守、不可理喻的死脑筋重审我的心理检测记录；你也不想。”
+“我正在组织反制，”萨尔加斯·特罗德说。“我打算直捣心理检测的整个科学根基。有位弗拉斯托·克拉夫博士（Dr. Frasthor Klav）；他一向主张，所谓犯罪倾向是个人总体环境的产物，心理检测和人格分析一钱不值，因为总体环境天天在变，甚至每个钟头都在变——”
+“这行不通，”那个无名的年轻人——同样无名的某人的信使——反驳道。“弗拉斯托是个狂人；稍有名望的心理学家或心理师，谁也不屑一顾他的高论。再说，我们要攻的本就不是心理卫生。局里能同我们做生意的那批人，是我们的护身符；他们给我们每个人都批了精神健全的干净结论，证明文书我们都收着。
+
+===Original===
+
+What we have to do is to make it appear that that incident on the Esaron Sector is all there is to this, and also involve the Paratime Police themselves. The slavers are all paracops. It isn’t the fault of BuPsychHyg, because the Paratime Police have their own psychotesting staff. That’s where the trouble is; the paracops haven’t been adequately testing their own personnel.”
+“Now how are you going to do that?” Salgath Trod asked disdainfully.
+“You’ll take the floor, the first thing tomorrow, and utilize these new revelations about the Wizard Traders. You’ll accuse the Paratime Police of being the Wizard Traders themselves. Why not? They have their own paratemporal transposition equipment shops on Police Terminal, they have facilities for manufacturing duplicates of any kind of outtime items, like the firearms, for instance, and they know which timelines on which sectors are being exploited by legitimate paratime traders and which aren’t. What’s to prevent a gang of unscrupulous paracops from moving in on a few unexploited Kholghoor timelines, buying captives from the Croutha, and shipping them to the Esaron Sector?”
+“Then why would they let a thing like this get out?” Salgath Trod inquired.
+“Somebody slipped up and moved a lot of slaves onto an exploited Esaron timeline. Or, rather, Consolidated Outtime Foodstuffs established a plantation on a timeline they were shipping slaves to. Parenthetically, that’s what really did happen; the mistake our people made was in not closing out that timeline as soon as Consolidated Foodstuffs moved in,” the young man said.
+“So, this Skordran Kirv, who is a dumb boy who doesn’t know what the score is, found these slaves and blatted about it to this Golzan Doth, and Golzan reported it to his company, and it couldn’t be hushed up, so now Tortha Karf is trying to scare the public with ghost stories about a gigantic paratemporal conspiracy, to get more appropriations and more power.”
+“How long do you think I’d get away with that?” Salgath Trod demanded. “I can only stretch parliamentary immunity so far. Sooner or later, I’d have to make formal charges to a special judicial committee, and that would mean narco-hypnosis, and then it would all come out.”
+“You’ll have proof,” the young man said. “We’ll produce a couple of these Kharandas whom Verkan Vall didn’t get hold of.
+
+===Chinese===
+
+我们要做的，是把埃萨龙区那桩事打扮成全部真相，再把平行时间警察自己也拖下水。奴隶贩子全是平警。这怪不着心理卫生局，因为平行时间警察自有一套心理检测班子；祸根就在那儿，平警没有把自己的人测到位。”
+“哦？那你们打算怎么办到？”萨尔加斯·特罗德不屑地问。
+“明天一早你就登台发言，把巫师贩子的这些新爆料用起来。你就指控平行时间警察自己就是巫师贩子。有什么不行？警察终端上，他们自家的跨时移位装备工坊有的是；外时货品，像那些火器之类，什么仿制品他们都能造；哪条区上哪条时间线是正经跨时商人在开发的、哪条没人开发，他们一清二楚。一伙丧了良心的平警，钻进几条未开发的霍尔古尔时间线，向克鲁萨人买俘虏，运去埃萨龙区——谁拦得住？”
+“那这种事怎么会让它捅出去呢？”萨尔加斯·特罗德追问。
+“有个笨蛋失了手，把一大批奴隶移到了一条已开发的埃萨龙时间线上。更确切说，是外时食品联合公司把种植园开到了一条他们自己正往里运奴隶的时间线上。顺带说一句，实情正是如此；我们的人犯的错，是没在外时食品公司一进场时就把那条时间线撤空，”年轻人说。
+“于是，这个斯科德兰·柯尔夫——一个不明就里的愣头小子——撞见了这批奴隶，到处嚷嚷，嚷给了戈尔赞·多斯，戈尔赞报到公司，捂不住了，于是如今托尔沙·卡尔夫只好拿跨时大阴谋的鬼故事吓唬公众，好骗更多的拨款、更大的权柄。”
+“你看这套话我能顶几天？”萨尔加斯·特罗德诘问。“议会豁免权有限，撑不满的。迟早我得向特别司法委员会正式具名指控，那就得麻醉-催眠，到那时全都得露馅。”
+“你会拿到证据的，”年轻人说。“我们会交出几个弗坎·瓦尔没来得及抓的卡兰达人。
+
+===Original===
+
+Under narco-hypnosis, they’ll testify that they saw a couple of Wizard Traders take their robes off. Under the robes were Paratime Police uniforms. Do you follow me?”
+Salgath Trod made a noise of angry disgust.
+“That’s ridiculous! I suppose these Kharandas will be given what is deludedly known as memory obliteration, and a set of pseudo-memories; how long do you think that would last? About three ten-days. There is no such thing as memory obliteration; there’s memory-suppression, and pseudo-memory overlay. You can’t get behind that with any quickie narco-hypnosis in the back room of any police post, I’ll admit that,” he said. “But a skilled psychist can discover, inside of five minutes, when a narco-hypnotized subject is carrying a load of false memories, and in time, and not too much time, all that top layer of false memories and blockages can be peeled off. And then where would we be?”
+“Now wait a minute, Councilman. This isn’t just something I dreamed up,” the visitor said. “This was decided upon at the top. At the very top.”
+“I don’t care whose idea it was,” Salgath Trod snapped. “The whole thing is idiotic, and I won’t have anything to do with it.”
+The visitor’s face froze. All the respect vanished from his manner and tone; his voice was like ice cakes grating together in a winter river.
+“Look, Salgath; this is an Organization order,” he said. “You don’t refuse to obey Organization orders, and you don’t quit the Organization. Now get smart, big boy; do what you’re told to.” He took a spool of record tape from his pocket and laid it on the desk. “Outline for your speech; put it in your own words, but follow it exactly.” He stood watching Salgath Trod for a moment. “I won’t bother telling you what’ll happen to you if you don’t,” he added. “You can figure that out for yourself.”
+With that, he turned and went out the private door. For a while, Salgath Trod sat staring after him. Once he put his hand out toward the spool, then jerked it back as though the thing were radioactive. Once he looked at the clock; it was just 1600.
+---
+The green aircar settled onto the landing stage; Verkan Vall, on the front seat beside the driver, opened the door.
+“Want me to call for you later, Assistant Verkan?” the driver asked.
+“No thank you, Drenth. My wife and I are going to a dinner-party, and we’ll probably go night-clubbing afterward.
+
+===Chinese===
+
+“麻醉-催眠之下，他们会作证说，亲眼看见几个巫师贩子褪下长袍；袍子底下，是平行时间警察的制服。你听明白了么？”
+萨尔加斯·特罗德发出一声厌恶的哼声。
+“荒唐！我猜这几个卡兰达人会被施以痴人妄信的那套所谓记忆抹除，外加一套伪记忆；你以为能撑多久？顶多三个十日。根本没有记忆抹除这回事；有的只是记忆压制和伪记忆覆层。警察岗哨后屋里那种仓促的麻醉-催眠，钻不透它，这个我承认，”他说。“可一个老练的心理师，不出五分钟，就能看出受着麻醉-催眠的受试者身上背着一套假记忆；用不了太多时间，那顶层假记忆和封锁就能一层层剥下来。到那时候，咱们落到什么地步？”
+“慢着，议员先生。这不是我做梦想出来的招，”来客说。“这是上头定的。最高层的上头。”
+“我不在乎是谁的主意，”萨尔加斯·特罗德厉声道。“整套东西蠢透了，我不沾。”
+来客的脸僵住了。神态和声调里的敬意荡然无存；他的嗓音像冬天河里的浮冰，彼此磨得咯咯作响。
+“听着，萨尔加斯；这是组织的命令，”他说。“组织的命令，没人拒不服从；组织，也没人说退就退。放聪明点，大块头；叫你做什么就做什么。”他从口袋里掏出一卷录音带，放在桌上。“你的演说提纲；用你自己的话讲，但一丝一毫照它走。”他站着，盯了萨尔加斯·特罗德片刻。“你若不听，会有什么下场，我不必费口舌讲给你听，”他补了一句。“你自己想得出来。”
+说完，他转身出了私人门。萨尔加斯·特罗德呆坐着，目送他去了好一阵。有一回，他伸手朝那卷带子探过去，又猛地缩回来，仿佛那东西带着放射性。有一回，他看了看钟：恰是16点。
+---
+绿色飞行车落到停降台；坐在驾驶座旁前排的弗坎·瓦尔推开车门。
+“回头要我来接您么，瓦尔署长助理？”驾驶员问。
+“不必了，谢谢你，德伦特（Drenth）。我和妻子要去赴一场晚宴，饭后多半还要去逛逛夜总会。
