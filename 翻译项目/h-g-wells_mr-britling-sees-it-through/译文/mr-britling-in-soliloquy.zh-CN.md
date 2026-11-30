@@ -167,8 +167,6 @@ So she went through life, outwardly serene and dignified, one of a great company
 她就这样走过人生，外表宁静尊严，属于那一大群相当挑剔、相当不求进取的妇人——她们把幸福转向了次一等的东西，转向那些不会反咬一口的、家宅和花园的美好而无生命的东西，转向雅趣与精致，转向秩序与体面。何况，她还在自己两个小儿子的健康与福祉、成长与活泼里找到极大的满足。而无人知晓——也许连她自己都已没法想起——那些年来，她慢慢认清这个来到她身边、起誓属于她、如此恳切而动人地索求她的陌生、无常、生气蓬勃的男人，正在不再、已经不再爱她，他的心已从她身边逃走，她错过了它，这时她心里铺展开的种种惊愕与幻灭、疑惑与辛酸和暗暗的眼泪。她做梦也不曾想到，是她伤了那颗心；那颗心起初那么急切、那么纷乱、那么不可解地寻找过她，随后便怀着怨恨躲了起来。……
 
 #### § 4 / § 4
-
-#### § 4 / § 4
 ===Original===
 
 The mysterious processes of nature that had produced Mr. Britling had implanted in him an obstinate persuasion that somewhere in the world, from some human being, it was still possible to find the utmost satisfaction for every need and craving. He could imagine as existing, as waiting for him, he knew not where, a completeness of understanding, a perfection of response, that would reach all the gamut of his feelings and sensations from the most poetical to the most entirely physical, a beauty of relationship so transfiguring that not only would she﻿—it went without saying that this completion was a woman﻿—be perfectly beautiful in its light but, what was manifestly more incredible, that he too would be perfectly beautiful and quite at his ease.﻿ ﻿… In her presence there could be no self-reproaches, no lapses, no limitations, nothing but happiness and the happiest activities.﻿ ﻿… To such a persuasion half the imaginative people in the world succumb as readily and naturally as ducklings take to water. They do not doubt its truth any more than a thirsty camel doubts that presently it will come to a spring.

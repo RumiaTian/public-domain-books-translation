@@ -13,18 +13,6 @@
 
 ### I /
 
-### I /
-
-### I /
-
-### I /
-
-### I /
-
-### I /
-
-### I /
-
 ### I / 
 ===Original===
 
@@ -65,18 +53,6 @@ And Solomon had forty thousand stalls for mules and for the horses for his chari
 所罗门有四万匹骡马的车马棚，骑兵的马一万二千匹；大麦同干草天天从各省运来供马。细面三十歌珥，粗面六十歌珥；各样的酒一百罢特；肥牛十只，牧场的牛二十只，羊三百只——还不算鹿、麅子、麈鹿同肥禽——这一切，经十二名官员之手，天天供所罗门同他的宫廷、随从、卫队的餐桌。六十名勇士——从全军五百名最魁伟、最骁勇的人里挑出的——轮班在宫殿内室守卫。王又吩咐为御林军打造五百面包金的盾牌。
 
 ### II / 二
-
-### II /
-
-### II /
-
-### II /
-
-### II /
-
-### II /
-
-### II /
 
 ### II /
 
@@ -125,16 +101,6 @@ Thus did Jehoshaphat, the son of Ahilud, the historian of his days, depict King 
 
 ### III /
 
-### III /
-
-### III /
-
-### III /
-
-### III /
-
-### III /
-
 ### III / 
 ===Original===
 
@@ -175,12 +141,6 @@ But at that time the king did not yet know that God would soon send him a love s
 他在寻求中看见：临到众子身上的，兽也遭遇；兽遇到的，人一样遇到：这个怎样死，那个也怎样死；它们的气息都是一；人并不胜于兽。王也明白：智慧愈多，愁烦愈多；增添知识的，就增添忧伤。他还懂得：心中喜笑，心也忧愁；快乐的尽头是沉重。于是一天早晨，他向以利何烈同亚希亚口授：
 “‘虚空的虚空，凡事都是虚空、都是捕风’——传道者这样说。”
 可那时王还不知道，上帝不久就要赐他一场爱——那么温柔炽烈、那么坚贞美丽——本身就比财富、名声同智慧更贵重；比生命本身还贵重，因为它连生命也不惜，死也不惧。
-
-### IV /
-
-### IV /
-
-### IV /
 
 ### IV /
 
@@ -461,14 +421,6 @@ For a moment, as though undecided, he lowers his lashes, but immediately raises 
 
 ### V /
 
-### V /
-
-### V /
-
-### V /
-
-### V /
-
 ### V / 
 ===Original===
 
@@ -632,12 +584,6 @@ Solomon made no reply; and the eyes of the priest, who had clenched his powerful
 
 ### VI /
 
-### VI /
-
-### VI /
-
-### VI /
-
 ### VI / 
 ===Original===
 
@@ -781,10 +727,6 @@ Time ceases its current and closes over them in a solar cycle. Their bed is the 
 
 ### VII /
 
-### VII /
-
-### VII /
-
 ### VII / 
 ===Original===
 
@@ -823,8 +765,6 @@ And, taking Sulamith by the hand, the king brought her to the banqueting house, 
 随后王牵着书拉密的手，把她领进宴乐宫，他的同伴同亲信早已在那儿等他了。
 
 ### VIII / 八
-
-### VIII /
 
 ### VIII /
 
@@ -892,8 +832,6 @@ But the love of the lowly maiden of the vineyard and the great king shall never 
 可葡萄园卑微的姑娘同伟大的王的这场爱，永不消逝、永不磨灭——因为爱情如死之坚强；因为凡恋爱的女子都是王后；因为爱是美的。
 
 ### IX / 九
-
-### IX /
 
 ### IX /
 

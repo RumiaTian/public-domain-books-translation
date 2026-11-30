@@ -11,10 +11,6 @@
 
 ### I /
 
-### I /
-
-### I /
-
 ### I / 
 ===Original===
 
@@ -49,10 +45,6 @@ The happiness of dawn, the bright, midday sadness, the joy of dusk, the pale pin
 
 ### II /
 
-### II /
-
-### II /
-
 ### II / 
 ===Original===
 
@@ -81,10 +73,6 @@ The earth awakes in its fresh morning vigour. The voices of newly-roused life re
 大地以清晨新鲜的气力醒来。新醒的生命的声息传到娜塔莎耳中。这里，是摇曳的湿枝间传来的雀鸟不宁的啁啾。那边，远处听得见一声拖长的号角。另处，很近，在窗下的小径上，有什么东西踏着沉重顿地的步子走动。听得见小马驹欢快的嘶鸣，还有别处传来的、老牛拖长的哞叫。
 
 ### III / 三
-
-### III /
-
-### III /
 
 ### III /
 
@@ -145,10 +133,6 @@ Quicker, quicker! Toward freedom, toward the open, toward the smiles of the care
 
 ### IV /
 
-### IV /
-
-### IV /
-
 ### IV / 
 ===Original===
 
@@ -171,10 +155,6 @@ It was as though she wished to see someone who was not there, someone she was wa
 她仿佛想看见一个不在的人，一个她等着的人，一个将要来的人——今天就会来。只消那奇迹发生。是的，奇迹！
 
 ### V / 五
-
-### V /
-
-### V /
 
 ### V /
 
@@ -209,10 +189,6 @@ The rosy smile of the now blazing sunrise timidly played on Natasha’s pale fac
 此刻烧得正旺的朝日，它玫瑰色的微笑怯怯地在娜塔莎苍白的脸上戏耍。
 
 ### VI / 六
-
-### VI /
-
-### VI /
 
 ### VI /
 
@@ -262,10 +238,6 @@ Natasha sighed and took her eyes from the statue. The sunrise blazed into a flam
 
 ### VII /
 
-### VII /
-
-### VII /
-
 ### VII / 
 ===Original===
 
@@ -300,10 +272,6 @@ There is a gnawing at the heart from the sweet sadness of expectation. Someone s
 等待的甜蜜哀愁啃着心。仿佛有谁立在娜塔莎身旁，贴着她的耳朵说：「他会来。他在路上。去接他吧。」
 
 ### VIII / 八
-
-### VIII /
-
-### VIII /
 
 ### VIII /
 
@@ -347,10 +315,6 @@ Were he to show himself in the road she would recognize him even in the distance
 
 ### IX /
 
-### IX /
-
-### IX /
-
 ### IX / 
 ===Original===
 
@@ -385,10 +349,6 @@ As she nears the house Natasha increases her pace. Faster and yet faster, in res
 
 ### X /
 
-### X /
-
-### X /
-
 ### X / 
 ===Original===
 
@@ -417,10 +377,6 @@ Glasha has on a pink skirt and a white blouse. In the semidarkness of the curtai
 格拉莎穿着粉裙子、白罩衫。窗帘遮出的半明半暗里，她那晒黑的手臂和结实的腿几乎显白。年轻，健壮，带着乡野的火气，她突然出现在老主人的床前，那有力的脚步震得带镀镍立柱和顶球的铁床微微作响，震得小圆桌上的玻璃杯碰着水瓶叮当直响。
 
 ### XI / 十一
-
-### XI /
-
-### XI /
 
 ### XI /
 
@@ -476,10 +432,6 @@ Glasha, with some agility, thrusts back the curtains of the two windows and flie
 
 ### XII /
 
-### XII /
-
-### XII /
-
 ### XII / 
 ===Original===
 
@@ -520,10 +472,6 @@ If Borya were but to cry out like that! He had loved this garden. He had loved t
 
 ### XIII /
 
-### XIII /
-
-### XIII /
-
 ### XIII / 
 ===Original===
 
@@ -552,10 +500,6 @@ When the coffee is finished Elena Kirillovna lies down again. She dozes for half
 咖啡用完，埃列娜·基里洛夫娜又躺下了。她仰面在被下打了半小时的盹。然后她又按铃，等着。
 
 ### XIV / 十四
-
-### XIV /
-
-### XIV /
 
 ### XIV /
 
@@ -590,10 +534,6 @@ But Glasha herself knows what is wanted. She deftly puts on Elena Kirillovna’s
 「现在你可以去了，格拉申卡。再要什么我按铃。」
 
 ### XV / 十五
-
-### XV /
-
-### XV /
 
 ### XV /
 
@@ -634,10 +574,6 @@ She receives no answer, for there is no one to reply. Out of doors all is desert
 没人答她，因为没人可答。门外空空荡荡。只有谷仓后头什么地方，传来雇工们懒懒的人声。
 
 ### XVI / 十六
-
-### XVI /
-
-### XVI /
 
 ### XVI /
 
@@ -698,10 +634,6 @@ Elena Kirillovna rises from her knees. She goes to the window. Her soul is calm 
 
 ### XVII /
 
-### XVII /
-
-### XVII /
-
 ### XVII / 
 ===Original===
 
@@ -733,10 +665,6 @@ Elena Kirillovna’s dress is always of a light colour, when not actually white,
 埃列娜·基里洛夫娜的衣裳不穿纯白时，总是浅色的，剪裁也最简单。宽领口那圈柔软的小褶，遮住她的脖颈和下颔。梳妆的便鞋，她已换成一双轻巧的夏鞋。
 
 ### XVIII / 十八
-
-### XVIII /
-
-### XVIII /
 
 ### XVIII /
 
@@ -791,10 +719,6 @@ Through the blue, curling smoke of juniper her sweet voice seems dull and bitter
 
 ### XIX /
 
-### XIX /
-
-### XIX /
-
 ### XIX / 
 ===Original===
 
@@ -844,10 +768,6 @@ She gives a start and opens her eyes. There is no one there. But she waits. She 
 
 ### XX /
 
-### XX /
-
-### XX /
-
 ### XX / 
 ===Original===
 
@@ -882,10 +802,6 @@ They pass by. Their loud voices die away in the distance, and Elena Kirillovna s
 
 ### XXI /
 
-### XXI /
-
-### XXI /
-
 ### XXI / 
 ===Original===
 
@@ -905,10 +821,6 @@ All monotony had become wearisome. This inevitable recurrence of lucid moments b
 单调开始变得难捱。这清朗时分无可逃避的循环往复，开始用灰色的预感折磨埃列娜·基里洛夫娜：忧愁的预感，苦泪的预感，祷告无应的预感，和一种深深的无望。
 
 ### XXII / 二十二
-
-### XXII /
-
-### XXII /
 
 ### XXII /
 
@@ -967,10 +879,6 @@ Glasha’s light-coloured blouse glimmers on the terrace. There is a rattle of d
 
 ### XXIII /
 
-### XXIII /
-
-### XXIII /
-
 ### XXIII / 
 ===Original===
 
@@ -999,10 +907,6 @@ A torrent of tears floods Sofia Alexandrovna’s eyes. Her breast heaves visibly
 眼泪的洪流涌满索菲娅·亚历山德罗夫娜的眼。她雪白的亚麻衬衣下，胸脯剧烈地起伏。
 
 ### XXIV / 二十四
-
-### XXIV /
-
-### XXIV /
 
 ### XXIV /
 
@@ -1049,8 +953,6 @@ Her pale face still seems to be young and handsome. She is slender, like her mot
 她苍白的脸看去仍年轻标致。她同母亲一样身条纤细，个子不高。她穿一件紧身的白裙，袖子短而宽。头发绾成希腊髻，用一根红缎带扎牢。一双秀气的脚，穿着彩色丝袜和缀银扣的白鞋。
 
 ### XXV / 二十五
-
-### XXV /
 
 ### XXV /
 
@@ -1103,8 +1005,6 @@ As she goes out she wipes away two or three tears with her white apron.
 
 ### XXVI /
 
-### XXVI /
-
 ### XXVI / 
 ===Original===
 
@@ -1130,8 +1030,6 @@ Everything is as before, as yesterday, as always. Tranquil, serene and pitiless.
 一切同先前一样，同昨天一样，同任何时候一样。安宁，安详，无情。
 
 ### XXVII / 二十七
-
-### XXVII /
 
 ### XXVII /
 
@@ -1163,8 +1061,6 @@ Broad-boned and stout, she had a round, amiable face, and even through the compa
 她骨架宽大，身量结实，一张圆脸和气，纵然织满密密的皱纹，仍摸得出当年美貌的痕迹。她眼睛清明。灰白的头发平贴贴地梳下。她的身形和脸上，是一种懒洋洋好脾气的固定神情。
 
 ### XXVIII / 二十八
-
-### XXVIII /
 
 ### XXVIII /
 
@@ -1220,8 +1116,6 @@ They sit at luncheon long, but they talk more industriously than they eat. They 
 
 ### XXIX /
 
-### XXIX /
-
 ### XXIX / 
 ===Original===
 
@@ -1271,8 +1165,6 @@ Elena Kirillovna has the *Russkiya Vedomosti*. She tears the wrapper open slowly
 埃列娜·基里洛夫娜的是《俄罗斯新闻报》。她慢慢撕开封套，把整张报纸在桌上摊开。她读下去，目光在字里行间飞快地扫。
 
 ### XXX / 三十
-
-### XXX /
 
 ### XXX /
 
@@ -1374,8 +1266,6 @@ So the day is passing﻿—clearly and brightly. The dazzling white light says t
 老宅上空，无情的、明亮的苍龙升得越来越高。它欢畅的笑声在明朗的高天里回响，像一圈火焰，圈住老宅那沉压的寂静。那瞄得笔直的光芒像尖羽的箭镞射出，空气在一种永恒的、不竭的狂怒里颤动。没有谁被等着。没有谁会来。鲍里亚死了。时间的巨轮不知回头。
 
 这一天就这样过去——明朗而亮堂。那耀眼的白光说着：无可指望。
-
-### XXXII / 三十二
 
 ### XXXII / 三十二
 

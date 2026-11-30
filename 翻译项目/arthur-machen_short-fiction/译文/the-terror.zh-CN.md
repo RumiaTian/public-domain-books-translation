@@ -11,28 +11,6 @@
 
 ## I /
 
-## I /
-
-## I /
-
-## I /
-
-## I /
-
-## I /
-
-## I /
-
-## I /
-
-## I /
-
-## I /
-
-## I /
-
-## I /
-
 ## I / 
 ===Original===
 
@@ -246,28 +224,6 @@ It began with the tale of a little child who wandered out into the lanes to pick
 
 ## II /
 
-## II /
-
-## II /
-
-## II /
-
-## II /
-
-## II /
-
-## II /
-
-## II /
-
-## II /
-
-## II /
-
-## II /
-
-## II /
-
 ## II / 
 ===Original===
 
@@ -310,28 +266,6 @@ Most horrible of all these horrors, perhaps, was the affair of the Highway, a lo
 这些恐怖里最恐怖的，也许要算公路那一案了。那是一条荒僻冷清的小路，在高而荒凉的地面上蜿蜒许多英里。离任何人家一英里远的地方，一座黑森林的边上立着一座小屋，住着雇工威廉斯（Williams）一家：他、他的妻子和三个孩子。一个炎热的夏日傍晚，一个在三四英里外牧师宅做了一天园圃活计的人经过小屋，停下来同雇工威廉斯闲谈了几分钟；威廉斯正在自己园子里磨蹭，孩子们在门边的小径上玩耍。两人说着街坊，说着土豆，直到威廉斯太太出现在门口说晚饭好了，威廉斯转身进屋。这时大约八点；照常例，一家人吃了晚饭，九点、最迟九点半便上床了。当夜十点，本地医生驱车沿公路回家。他的马猛地一惊，随即死死停住，正对着小屋的院门。医生下了车，被眼前的景象吓坏了：路上躺着威廉斯、他的妻子和三个孩子，全都死透了。他们的头颅被砸得凹陷，像被什么沉重的铁器砸的；他们的脸被打成了肉酱。
 
 ## III / 三
-
-## III /
-
-## III /
-
-## III /
-
-## III /
-
-## III /
-
-## III /
-
-## III /
-
-## III /
-
-## III /
-
-## III /
-
-## III /
 
 ## III /
 
@@ -504,28 +438,6 @@ The foreman and jury collapsed and accepted what they could not avoid. But the r
 
 ## IV /
 
-## IV /
-
-## IV /
-
-## IV /
-
-## IV /
-
-## IV /
-
-## IV /
-
-## IV /
-
-## IV /
-
-## IV /
-
-## IV /
-
-## IV /
-
 ## IV / 
 ===Original===
 
@@ -668,26 +580,6 @@ Full of this discovery, as he thought it, he went one night to see Dr. Lewis an
 “我想同你谈谈，”雷姆南特对医生说，“谈谈我暂且命名为Z射线的东西。”
 
 ## V / 五
-
-## V /
-
-## V /
-
-## V /
-
-## V /
-
-## V /
-
-## V /
-
-## V /
-
-## V /
-
-## V /
-
-## V /
 
 ## V /
 
@@ -853,26 +745,6 @@ The mass of the tree﻿—the tree that couldn’t be there﻿—stood out again
 “正在那一刻，里间屋门上响起打雷似的叩门声，我的仆人进来告诉我，加斯那边即刻要我过去，老特雷弗·威廉斯先生病得很重。我知道他的心脏不值几个钱了，只好立刻出门，把雷姆南特撂在那里随他自己想去。”
 
 ## VI / 六
-
-## VI /
-
-## VI /
-
-## VI /
-
-## VI /
-
-## VI /
-
-## VI /
-
-## VI /
-
-## VI /
-
-## VI /
-
-## VI /
 
 ## VI /
 
@@ -1089,26 +961,6 @@ Merritt shrugged his shoulders.
 
 ## VII /
 
-## VII /
-
-## VII /
-
-## VII /
-
-## VII /
-
-## VII /
-
-## VII /
-
-## VII /
-
-## VII /
-
-## VII /
-
-## VII /
-
 ## VII / 
 ===Original===
 
@@ -1290,26 +1142,6 @@ Lewis did not know that since the panic of the horses men had died terribly in t
 
 ## VIII /
 
-## VIII /
-
-## VIII /
-
-## VIII /
-
-## VIII /
-
-## VIII /
-
-## VIII /
-
-## VIII /
-
-## VIII /
-
-## VIII /
-
-## VIII /
-
 ## VIII / 
 ===Original===
 
@@ -1468,26 +1300,6 @@ For example, there was the case of the *Mary Ann*, the rowing-boat which came to
 譬如“玛丽·安号”（Mary Ann）一案：那条划艇就是在梅里特眼皮底下，以那样奇特的方式罹的难。照我看，他把那条小艇和艇上人的可怜命运，同他在“玛丽·安号”倾覆那天下午察觉到——或自以为察觉到——的一套灯光信号系统牵在一起，是大错特错的。我认为他那信号理论全是胡说，尽管那可疑的房子里确住着一位入了英国籍的德国家庭女教师，同她的东家一起。可在另一方面，我自己毫不怀疑：艇的倾覆、艇中人的溺毙，是恐惧的作为。
 
 ## IX / 九
-
-## IX /
-
-## IX /
-
-## IX /
-
-## IX /
-
-## IX /
-
-## IX /
-
-## IX /
-
-## IX /
-
-## IX /
-
-## IX /
 
 ## IX /
 
@@ -1936,18 +1748,6 @@ There was no answer to this summons. But they found poor Griffith lying on his f
 
 ## XII /
 
-## XII /
-
-## XII /
-
-## XII /
-
-## XII /
-
-## XII /
-
-## XII /
-
 ## XII / 
 ===Original===
 
@@ -2132,8 +1932,6 @@ The dog barked and yelped and whined and scratched at the door all through the e
 整晚上那狗吠着、叫着、呜咽着，抓着门。他们放它进来过一次，可它像是完全疯了。它挨个儿跑到家里一个人跟前；它眼睛通红，嘴上淌着白沫，撕扯他们的衣裳，直到他们又把它轰回黑夜里去。随后它迸出一声悠长哀切的痛苦嗥叫，我们再没有听到它的消息。
 
 ## XIII / 十三
-
-## XIII /
 
 ## XIII /
 

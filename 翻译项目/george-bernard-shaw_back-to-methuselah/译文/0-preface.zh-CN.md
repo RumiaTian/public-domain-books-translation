@@ -11,18 +11,6 @@
 
 ### The Dawn of Darwinism /
 
-### The Dawn of Darwinism /
-
-### The Dawn of Darwinism /
-
-### The Dawn of Darwinism /
-
-### The Dawn of Darwinism /
-
-### The Dawn of Darwinism /
-
-### The Dawn of Darwinism /
-
 ### The Dawn of Darwinism / 
 ===Original===
 
@@ -50,18 +38,6 @@ Twenty years elapsed. If my uncle had been alive, he would have known all about 
 
 ### The Advent of the Neo-Darwinians /
 
-### The Advent of the Neo-Darwinians /
-
-### The Advent of the Neo-Darwinians /
-
-### The Advent of the Neo-Darwinians /
-
-### The Advent of the Neo-Darwinians /
-
-### The Advent of the Neo-Darwinians /
-
-### The Advent of the Neo-Darwinians /
-
 ### The Advent of the Neo-Darwinians / 
 ===Original===
 
@@ -78,18 +54,6 @@ Before ten more years had elapsed, the Neo-Darwinians were practically running c
 
 ### Political Inadequacy of the Human Animal /
 
-### Political Inadequacy of the Human Animal /
-
-### Political Inadequacy of the Human Animal /
-
-### Political Inadequacy of the Human Animal /
-
-### Political Inadequacy of the Human Animal /
-
-### Political Inadequacy of the Human Animal /
-
-### Political Inadequacy of the Human Animal /
-
 ### Political Inadequacy of the Human Animal / 
 ===Original===
 
@@ -100,18 +64,6 @@ Ten more years elapsed. Neo-Darwinism in politics had produced a European catast
 又是十年。新达尔文主义在政治上结出的，是一场规模骇人、范围莫测的欧洲大灾难；直到1920年我写下这几行字的时候，我们的文明能否熬过它，仍远无定论。这场灾难的种种情状——那种使它得以作为一场圣战强加给人民的、喂电影长大、孩子气的浪漫主义，尤其是暴力阶段过去、重建的时辰到来之后西欧胜利者的无知与过失——坐实了一个疑心；这疑心在我作为社会主义者从事公众工作的四十年里不断增长着：人类这种动物，照他现在的样子，究竟有没有能力解决他自己的聚集——他所谓的文明——所提出的社会问题。
 
 ### Cowardice of the Irreligious / 无信仰者的怯懦
-
-### Cowardice of the Irreligious /
-
-### Cowardice of the Irreligious /
-
-### Cowardice of the Irreligious /
-
-### Cowardice of the Irreligious /
-
-### Cowardice of the Irreligious /
-
-### Cowardice of the Irreligious /
 
 ### Cowardice of the Irreligious /
 
@@ -136,18 +88,6 @@ But if Man is really incapable of organizing a big civilization, and cannot orga
 
 ### Is There Any Hope in Education /
 
-### Is There Any Hope in Education /
-
-### Is There Any Hope in Education /
-
-### Is There Any Hope in Education /
-
-### Is There Any Hope in Education /
-
-### Is There Any Hope in Education /
-
-### Is There Any Hope in Education /
-
 ### Is There Any Hope in Education / 
 ===Original===
 
@@ -158,18 +98,6 @@ The usual answer is that we must educate our masters: that is, ourselves. We mus
 惯常的回答是：我们必须教育我们的主人，也就是教育我们自己。必须在学校里教公民课和政治学。可是非教不可吗？没有这个“必须”；硬邦邦的事实是，我们*切不可*在学校里教政治学和公民课。谁敢这么教，那位教师很快就会落到分文不名、流落街头、没了学生的地步——弄不好还要站上被告席，听人拿一份措辞冠冕堂皇的起诉书，控他煽动叛乱、开罪剥削者。我们的学校教的是被商业主义腐蚀了的封建主义道德，把军事征服者、强盗男爵和发战争财的人捧为显赫与成功的楷模。看穿这套把戏的先知们宣讲更好的福音，也是枉然：他们感化的个人，命里注定不出几年便凋零了；新的一代在学校里被拖回十五世纪的道德，自己捍卫着亨利七世的观念，还自以为是自由派；拿理查三世的观念去对抗那些观念，还自以为绅士。这样，受过教育的人反倒比没受过教育的更是个祸害：说实在的，幸亏我们学校教育的一面那样无效、那样虚假（若不是它们兼作监狱、把未成年者关起来免得搅扰成年者，家长要不是被迫，根本不会把孩子送去），我们才免于撞上邪说的礁石，只在单纯无知的中流漂着。学校教师这条路走不通。
 
 ### Homeopathic Education / 顺势疗法式的教育
-
-### Homeopathic Education /
-
-### Homeopathic Education /
-
-### Homeopathic Education /
-
-### Homeopathic Education /
-
-### Homeopathic Education /
-
-### Homeopathic Education /
 
 ### Homeopathic Education /
 
@@ -202,16 +130,6 @@ The suggestion may, however, explain why, whilst most people’s minds succumb t
 
 ### The Diabolical Efficiency of Technical Education /
 
-### The Diabolical Efficiency of Technical Education /
-
-### The Diabolical Efficiency of Technical Education /
-
-### The Diabolical Efficiency of Technical Education /
-
-### The Diabolical Efficiency of Technical Education /
-
-### The Diabolical Efficiency of Technical Education /
-
 ### The Diabolical Efficiency of Technical Education / 
 ===Original===
 
@@ -233,16 +151,6 @@ Essentially the rulers are all defectives; and there is nothing worse than gover
 
 ### Flimsiness of Civilization /
 
-### Flimsiness of Civilization /
-
-### Flimsiness of Civilization /
-
-### Flimsiness of Civilization /
-
-### Flimsiness of Civilization /
-
-### Flimsiness of Civilization /
-
 ### Flimsiness of Civilization / 
 ===Original===
 
@@ -259,16 +167,6 @@ What hope is there then of human improvement? According to the Neo-Darwinists, t
 
 ### Creative Evolution /
 
-### Creative Evolution /
-
-### Creative Evolution /
-
-### Creative Evolution /
-
-### Creative Evolution /
-
-### Creative Evolution /
-
 ### Creative Evolution / 
 ===Original===
 
@@ -279,16 +177,6 @@ But this dismal creed does not discourage those who believe that the impulse tha
 可是这门阴郁的教义，吓不倒那些相信推动进化的冲动是创造性的人。他们观察到一件简单的事实：做一件事的意志，在确信其必要而激发的一定强度上，能够、而且确实会创造出新的组织来做这件事。因此在他们看来，人类绝没有到山穷水尽的地步。倘若举重运动员凭着运动比赛这一点微不足道的刺激便能“练起一块肌肉”，那么一位同样认真、同样确信的哲学家能“练起一副头脑”，似乎也就合乎情理。两者都是把生命力导向某个目标。进化给我们看的，正是这股生命力的导向干出来的种种事：给蜈蚣置办一百条腿，又把鱼的腿一条不留地收走；为陆地造肺和臂，为海洋造鳃和鳍；叫哺乳动物把幼崽怀在体内，叫飞禽把蛋孵在体外；可以说，任凭我们在种种身体装置里挑选，以维持我们的活动、扩充我们的资源。
 
 ### Voluntary Longevity / 自愿的长寿
-
-### Voluntary Longevity /
-
-### Voluntary Longevity /
-
-### Voluntary Longevity /
-
-### Voluntary Longevity /
-
-### Voluntary Longevity /
 
 ### Voluntary Longevity /
 
@@ -310,16 +198,6 @@ Many people, however, can read treatises and cannot read Bibles. Darwin could no
 然而，许多人读得下论著，读不下圣经。达尔文就读不懂莎士比亚。有些两者都读得下的人，喜欢了解自己思想的历史。还有些人，因为对历史的无知，深深纠缠在时下把创造进化同环境选择混作一团的混乱里，分不清两者的区别就犯迷糊。为了他们大家的缘故，我必须在这里讲一讲两派进化观冲突的简史：一派是达尔文主义者（虽不全是达尔文本人的）的进化观，称为自然选择；另一派正在以“创造进化”的名义兴起，成为一切明智者正焦灼期待的、真正科学的宗教。
 
 ### The Early Evolutionists / 早期的进化论者
-
-### The Early Evolutionists /
-
-### The Early Evolutionists /
-
-### The Early Evolutionists /
-
-### The Early Evolutionists /
-
-### The Early Evolutionists /
 
 ### The Early Evolutionists /
 
@@ -352,16 +230,6 @@ A German biologist named Treviranus, whose book was published in 1802, wrote, �
 
 ### The Advent of the Neo-Lamarckians /
 
-### The Advent of the Neo-Lamarckians /
-
-### The Advent of the Neo-Lamarckians /
-
-### The Advent of the Neo-Lamarckians /
-
-### The Advent of the Neo-Lamarckians /
-
-### The Advent of the Neo-Lamarckians /
-
 ### The Advent of the Neo-Lamarckians / 
 ===Original===
 
@@ -380,14 +248,6 @@ The man who is learning how to ride a bicycle has no advantage over the non-cycl
 学骑自行车的人在生存斗争中对不会骑车的人没有优势：恰恰相反。他获得了一个新习惯，一个自动的、无意识的习惯，仅仅因为他想要它，并且不断尝试，直到它被加给了他。
 
 ### How Acquirements Are Inherited / 习得如何遗传
-
-### How Acquirements Are Inherited /
-
-### How Acquirements Are Inherited /
-
-### How Acquirements Are Inherited /
-
-### How Acquirements Are Inherited /
 
 ### How Acquirements Are Inherited /
 
@@ -417,14 +277,6 @@ Let us fix the Lamarckian evolutionary process well in our minds. You are alive;
 让我们把拉马克式的进化过程牢牢记在心里。你活着；你想更活着。你想要意识和力量的扩展。于是你想要额外的器官，或现有器官的额外用途：也就是额外的习惯。你得到它们，因为你热切地想要，一直试到它们到来。谁也不知道怎么来的：谁也不知道为什么：我们只知道这事情确乎发生。从一次努力到一次努力，我们悲惨地跌回去，直到旧器官被改造或新器官被造出，那一刻，不可能忽然成为可能，习惯成了。习惯一成，我们便想摆脱对它的意识，好把意识省下来，去作生活的新征服；因为一切意识都意味着牵挂和阻碍。倘若我们得惦记呼吸、消化、血液循环，就再没有注意力匀给别的了——这些运转一旦出了岔子，我们便吃这个苦头。我们想对它们无知无觉，正如我们当初想获得它们；我们终归如愿。可是我们赢得习惯的无意识，付出的代价是失去了对它们的控制；我们又在一个习惯和它相应的器官机能改造之上，再筑一个习惯，于是变得依赖我们的旧习惯。结果，哪怕它们伤害我们，我们也只得坚持下去。我们不能靠停止呼吸来躲开哮喘发作，或逃脱溺死。我们能够丢掉一个习惯、废弃一个器官，当我们不再需要它们，正如当初获得它们一样；可这过程缓慢，且不断被倒退打断；器官和习惯的残余，在其用途消失之后还长久存活。而倘若另有不可缺少的、仍然必需的习惯和改造，恰恰筑在我们想废弃的那些之上，我们就必须先给它们另造地基，再拆旧的。这也是一个缓慢而十分奇特的过程。
 
 ### The Miracle of Condensed Recapitulation / 压缩重演的奇迹
-
-### The Miracle of Condensed Recapitulation /
-
-### The Miracle of Condensed Recapitulation /
-
-### The Miracle of Condensed Recapitulation /
-
-### The Miracle of Condensed Recapitulation /
 
 ### The Miracle of Condensed Recapitulation /
 
@@ -468,14 +320,6 @@ The time phenomena involved are curious, and suggest that we are either wrong ab
 
 ### Heredity an Old Story /
 
-### Heredity an Old Story /
-
-### Heredity an Old Story /
-
-### Heredity an Old Story /
-
-### Heredity an Old Story /
-
 ### Heredity an Old Story / 
 ===Original===
 
@@ -497,14 +341,6 @@ This belief in heredity led naturally to the practice of Intentional Selection. 
 
 ### Discovery Anticipated by Divination /
 
-### Discovery Anticipated by Divination /
-
-### Discovery Anticipated by Divination /
-
-### Discovery Anticipated by Divination /
-
-### Discovery Anticipated by Divination /
-
 ### Discovery Anticipated by Divination / 
 ===Original===
 
@@ -523,10 +359,6 @@ The metaphysical side of Evolution was thus no novelty when Darwin arrived. Had 
 可见，进化在形而上学方面，到达尔文来时早已不是新闻。就算没有奥肯，也还有千百万从小受教养相信我们被一股叫作“上帝的意志”的力量不断向上推的人。1819年，叔本华发表了他的《作为意志的世界》，那是拉马克自然史在形而上学上的对应物：它证明进化背后的推动力是一种求生的意志——而且，如基督早已说过的，求更丰盛地活。更早的哲学家们，从柏拉图到莱布尼茨，则一直使人心胸敞开，容得下“宇宙是同一个观念，隐在它一切可感知的形变背后”这个思想。
 
 ### Corrected Dates for the Discovery of Evolution / 进化发现日期的勘正
-
-### Corrected Dates for the Discovery of Evolution /
-
-### Corrected Dates for the Discovery of Evolution /
 
 ### Corrected Dates for the Discovery of Evolution /
 
@@ -555,10 +387,6 @@ With all his attention bent in this new direction, Darwin soon noticed that a go
 
 ### Defying the Lightning: A Frustrated Experiment /
 
-### Defying the Lightning: A Frustrated Experiment /
-
-### Defying the Lightning: A Frustrated Experiment /
-
 ### Defying the Lightning: A Frustrated Experiment / 
 ===Original===
 
@@ -581,10 +409,6 @@ The effect was electrical. Neither sceptics nor devotees were prepared to abide 
 效果如同电击。怀疑派也好，虔信派也好，谁都没打算听任实验做出结果来。我劝虔信的人放心信赖他们那位神明掷雷的准头，信赖他明辨无辜与有罪的公道：白费唇舌。我呼吁怀疑的人接受怀疑主义的逻辑结论：也白费唇舌——很快就见分晓了：一牵扯到霹雳，世上就没有怀疑派了。主人眼见这句大不敬的挑战一出口，客人们就要夺门而散，撇下他独自陪着一个已判死刑、五分钟后就要伏诛的孤零零的异教徒，急忙出面禁止这项实验，同时恳请大家换个话题。我自然从命，却忍不住议论了一句：可怕的话虽不曾出口，可这个念头既已在我心里成形，封住嘴巴是不是就能免掉后果，实在大可怀疑。不过其余诸位似乎都觉得，这局牌到底还是会照规矩打，只要我什么都不说，我心里想些什么无关紧要。只有那位福音派的首领，我看，有点神不守舍，直到五分钟过去，天色依旧风平浪静。
 
 ### In Quest of the First Cause / 追寻第一因
-
-### In Quest of the First Cause /
-
-### In Quest of the First Cause /
 
 ### In Quest of the First Cause /
 
@@ -617,10 +441,6 @@ These two anecdotes are superficially trivial and even comic; but there is an ab
 
 ### Paley’s Watch /
 
-### Paley’s Watch /
-
-### Paley’s Watch /
-
 ### Paley’s Watch / 
 ===Original===
 
@@ -635,10 +455,6 @@ And then my argument with Father Addis began all over again. It was easy enough 
 于是，我同阿迪斯神父的那场辩论又从头开了场。说人人自己造自己的眼睛，这话足够容易：胚胎学家们实际上还当场捉过他现行。可是，怂恿他去造的那个明明白白的目的，又怎么说？他若不是为了扩展自己的意识、知识和力量，为什么要看？那个目的到处都在起作用，必定比那个单枪匹马造眼睛的人大。只有最蠢的揭黑幕者们才会看不见这一点，甚至不能把它当作自己意识的一部分加以体认。然而一承认它，就好像要把妖怪请回来似的：我们竟把“妖怪存在”的信仰，同“宇宙中存在设计”的信仰，缠到了如此难分难解的地步。
 
 ### The Irresistible Cry of Order, Order! / “秩序，秩序！”的不可抗拒呼声
-
-### The Irresistible Cry of Order, Order! /
-
-### The Irresistible Cry of Order, Order! /
 
 ### The Irresistible Cry of Order, Order! /
 
@@ -660,10 +476,6 @@ Science could stand a cruel and unjust god; for nature was full of suffering and
 科学受得了一位残忍而不公的上帝；因为自然界本来就满是苦难与不公。可是一位无秩序的上帝就受不下了。中世纪曾达成一项妥协，承认宗教与科学两种并行的真理秩序，好让一位经院学者说“二加二等于四”而不至于当异端烧死。可是十九世纪浸泡在一种好管闲事、僭越自大、人人能读能写、在社会与政治上强大得可怕的无知里——那种无知，托马斯·阿奎那想象不到，连罗吉尔·培根也想象不到——根本做不出这么便宜的一项安排；于是科学被一帮顽固的蠢货扼住了喉咙，他们宣称自己对《圣经》的解释绝无谬误，而《圣经》那时不被当作一部文学、甚至不被当作一部书，倒是一半被当作一尊有问必答、一答了结的神谕，一半被当作一件护身符——士兵揣在胸前口袋里，怕鬼的人压在枕头底下。小册子铺子的橱窗里陈列着给弹头打出凹痕的《新约》，那是母亲们送给当兵的儿子、靠它保住性命的礼物；因为当年的前膛枪没法把一颗弹丸射穿那么厚一沓纸页。
 
 ### The Moment and the Man / 时势与英雄
-
-### The Moment and the Man /
-
-### The Moment and the Man /
 
 ### The Moment and the Man /
 
@@ -700,10 +512,6 @@ They will secure the strongest and tallest mates; and their progeny will survive
 
 ### The Brink of the Bottomless Pit /
 
-### The Brink of the Bottomless Pit /
-
-### The Brink of the Bottomless Pit /
-
 ### The Brink of the Bottomless Pit / 
 ===Original===
 
@@ -722,8 +530,6 @@ Thus did the neck of the giraffe reach out across the whole heavens and make men
 可不是：当达尔文把那位反对氯仿的上帝杀死之后，凡是想过这问题的人，都喊了一声“呼——！”。佩利连同他的表被埋进了几英寻深的水底，那块表如今无须任何神圣工匠，就被解释得干干净净。我们庆幸把两位一并摆脱，根本无暇想到后果。囚犯一见牢门洞开，便夺门而出，顾不得想出去以后上哪儿吃饭。我们一发现自己可以不必靠雪莱那位全能恶魔来维持理智，那位恶魔便一头栽进了那个看上去不过是垃圾桶的深渊，栽得那么突然，使我们自己的一生成了历史上最叫人惊异的时期之一。倘若当年我告诉我那位叔叔：从我们那次谈话算起，不出三十年，我就会因为质疑达尔文的充分性而招来最粗暴的迷信的嫌疑；就会坚持圣灵的真实；就会宣称“道成肉身”的现象每天都在发生——他准会把我看作我们家族出产过的最离谱的疯子。然而事实如此。1906年，我可以把耶和华骂得比雪莱任何时候都狠，也不会招来任何一个思想家圈子里的抗议，也不会吓坏任何听惯了现代讨论的公众；可是当我说达尔文是“一位聪明勤勉的鸽子迷”时，那句看似轻薄的渎神之言，却被人报以骇然与义愤。如今风向转了；随便哪个不入流的碎嘴子都可以对达尔文说三道四；可谁要知道在十九世纪最后四分之一年代里当一名拉马克主义者是什么滋味，只消读一读费斯廷·琼斯先生写的塞缪尔·巴特勒的传记，就会明白：一个天才，一面开罪达尔文、一面开罪教会，能把自己孤立到何等彻底的地步。
 
 ### Why Darwin Converted the Crowd / 达尔文为何使大众皈依
-
-### Why Darwin Converted the Crowd /
 
 ### Why Darwin Converted the Crowd /
 
@@ -753,8 +559,6 @@ That was the secret of Darwin’s popularity. He never puzzled anybody. If very 
 这便是达尔文得人心的秘密。他从不让任何人犯难。如果我们当中很少有人把《物种起源》从头读到尾，那不是因为它的内容超出了我们的脑力，而是因为远在读到那书主要内容的无数例证和图解之前，我们就把整个案子领教完了，准备照单全收。达尔文的啰嗦，像一个人在被宣判无罪之后还坚持继续自证清白。你向他担保他的名誉毫无污点，恳求他离开法庭；可他不满足于足够的证据：他非要你听尽世上现存的全部证据不可。达尔文的勤勉是惊人的。他的耐心、坚忍、认真达到了人类的极限。可是他钻到事实底下、或者升到事实之上的地方，从来没有深过一个普通人跟得上的程度。他没有意识到自己掀起了一个天大的问题，因为问题虽然立刻就冒了出来，却不是他的本行。他意识到的是自己发现了一个变化与变异的过程，它解释了博物学里的一大堆事情。可他没有把它端出来当作整个博物学的解释。他把它归在进化的名目之下，虽然它至多只能算伪进化；但他把它公之于众时，说的是进化的一种方法，不是进化的唯一方法。他没有假装它排除了别的方法，也没有说它是首要的方法。虽然他证明了有许多向来被当作机能性适应（拉马克式进化的通行说法）的变化，要么确实出于、要么可能出于环境选择，他却小心地不去宣称自己已经取代拉马克、驳倒机能适应。总而言之，他不是什么达尔文主义者，而是一位老老实实的博物学家，埋头做自己的本行，对神学思辨全不上心，以至从不曾同他生来便信奉的有神论一位论闹翻，到老还是小时候那个讨人喜欢、随和好处的性子——那时候他的长辈们都怀疑他将来在这世上能不能有什么出息。
 
 ### How We Rushed Down a Steep Place / 我们怎样冲下陡坡
-
-### How We Rushed Down a Steep Place /
 
 ### How We Rushed Down a Steep Place /
 
@@ -791,8 +595,6 @@ It should hardly have escaped so curious an observer that when the cat jumps up 
 
 ### Darwinism Not Finally Refutable /
 
-### Darwinism Not Finally Refutable /
-
 ### Darwinism Not Finally Refutable / 
 ===Original===
 
@@ -803,8 +605,6 @@ Do not too hastily say that this is inconceivable. To Circumstantial Selection a
 先别急着说这不可思议。对环境选择来说，一切机械反应和化学反应都是可能的，只要你接受地质学家们对地球高龄的估计，因而给种种境遇留出足够的运作时间。不错，单凭生存斗争中的适者生存再加上性选择，要解释达尔文毕生的工作，同要解释我之征服自行车一样无望；可是谁能证明，不存在别的无灵魂的因子——未被注意的或未被发现——只要有足够的想象力，把它们安到一位自动的耶稣或莎士比亚的进化上就行？当一个人对你说，你纯粹是环境选择的产物，你无法彻底驳倒他。你只能从内心信念的深处告诉他，他是傻瓜和说谎者。可是这话虽是英国脾气，终究失礼，更聪明的办法是回敬他一句：你是拉马克式进化的产物——旧称机能适应、今称创造进化——然后请他来驳倒这个：他驳不倒，正如你驳不倒环境选择；两种力，只要你给足绳子，都可想见地能造出任何东西。你还可以激他：请他按“可以放心地昏迷着穿过牛津街”的假设行动哪怕一个钟头，只靠他躲避的反应机能，对公共汽车造成的视觉印象和它的喇叭造成的听觉印象自动而及时地做出反应。可要是你放任自己激他用环境选择来解释你的任何一个具体动作，那么只要他够灵巧、肯走得够远，他总能找到某种说得通的解释。达尔文在论战中就找到过好几个这样的解释。谁要是当真愿意相信宇宙是环境选择同一种像我们所设想的磁力那样无人的力合作造出来的，只要他下足够的功夫，总能给自己的信仰找到逻辑上的借口。
 
 ### Three Blind Mice / 三只瞎老鼠
-
-### Three Blind Mice /
 
 ### Three Blind Mice /
 
@@ -853,8 +653,6 @@ Darwinism proclaimed that our true relation is that of competitors and combatant
 
 ### The Greatest of These Is Self-Control /
 
-### The Greatest of These Is Self-Control /
-
 ### The Greatest of These Is Self-Control / 
 ===Original===
 
@@ -865,8 +663,6 @@ As there is no place in Darwinism for free will, or any other sort of will, the 
 达尔文主义里既然没有自由意志的位置，也没有任何别的意志的位置，新达尔文主义者便主张根本没有自制这回事。然而自制恰恰是一种具有生存价值的品质，从长远看，环境选择必定一成不变、不可避免地把它发展出来。不受节制的品质，可能在某些时期、某些境况下被选中而得以生存和发展。比如，既然拼死拼活抢吃喝的是那些管不住嘴的馋鬼，那么在一个匮乏到他们使出浑身解数也吃不撑的时期，他们的气力和狡黠便会得到发展。可是一旦境况改变、食物充足，他们便完了。这种事我们见得够多了：一个健壮而精力充沛的穷人，靠竞争性商业的一场意外成了百万富翁，立刻动手用牙齿给自己掘墓。可是自制的人经得起这一切境况之变，因为他随机应变，吃既不吃到撑，也不省到刮，只吃到于他相宜的分量。什么是自制？不过是一种高度发达的生命感，统辖并调节单纯的口腹之欲。看不见这种至高官能的存在；错过那个一望而知的推论——它正是区分谁最配生存的品质；一句话，漏掉进化选择的最高道德主张：这一切，新达尔文主义者都在自然选择的名义下干了出来，足见他们对本行何等可怜地缺乏掌握，对自然选择赖以起作用的种种力量，观察得何等迟钝。
 
 ### A Sample of Lamarcko-Shavian Invective / 一段拉马克—萧伯纳式谩骂的标本
-
-### A Sample of Lamarcko-Shavian Invective /
 
 ### A Sample of Lamarcko-Shavian Invective /
 

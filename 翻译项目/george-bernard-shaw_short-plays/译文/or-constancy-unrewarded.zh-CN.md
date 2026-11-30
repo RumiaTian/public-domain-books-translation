@@ -11,18 +11,6 @@ Being the Novel of Cashel Byron’s Profession Done Into a Stage Play in Three A
 
 ### Preface /
 
-### Preface /
-
-### Preface /
-
-### Preface /
-
-### Preface /
-
-### Preface /
-
-### Preface /
-
 ### Preface / 
 ===Original===
 
@@ -87,18 +75,6 @@ And I trust the result will be found satisfactory.
 
 ### Dramatis Personae /
 
-### Dramatis Personae /
-
-### Dramatis Personae /
-
-### Dramatis Personae /
-
-### Dramatis Personae /
-
-### Dramatis Personae /
-
-### Dramatis Personae /
-
 ### Dramatis Personae / 
 ===Original===
 
@@ -133,18 +109,6 @@ And I trust the result will be found satisfactory.
 - 看客；时鬄人士；祖鲁酋长们；警士们；及其他
 
 ### Act I / 第一幕
-
-### Act I / 第一幕
-
-### Act I /
-
-### Act I /
-
-### Act I /
-
-### Act I /
-
-### Act I /
 
 ### Act I /
 
@@ -683,14 +647,6 @@ Lydia: to thee!
 
 ### Act II /
 
-### Act II /
-
-### Act II /
-
-### Act II /
-
-### Act II /
-
 ### Act II / 
 ===Original===
 
@@ -701,14 +657,6 @@ Lydia: to thee!
 第二幕
 
 #### Scene I / 第一场
-
-#### Scene I / 第一场
-
-#### Scene I /
-
-#### Scene I /
-
-#### Scene I /
 
 #### Scene I /
 
@@ -2113,10 +2061,6 @@ My love must speak: ’twas my respect was dumb.
 
 #### Scene II /
 
-#### Scene II /
-
-#### Scene II /
-
 #### Scene II / 
 ===Original===
 
@@ -2604,8 +2548,6 @@ Was bitten out of me.
 *（一片愕然。**莉迪亚**尖叫一声，晕倒在**卡谢尔**怀里。）*
 
 ### Act III / 第三幕
-
-### Act III /
 
 ### Act III /
 
@@ -3469,8 +3411,6 @@ And up to London drive with might and main.
 *（众人下。）*
 
 ### Note on Modern Prizefighting / 现代拳击谈
-
-### Note on Modern Prizefighting /
 
 ### Note on Modern Prizefighting /
 

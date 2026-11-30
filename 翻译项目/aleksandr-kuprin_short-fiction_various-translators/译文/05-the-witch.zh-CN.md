@@ -11,10 +11,6 @@
 
 ### I /
 
-### I /
-
-### I /
-
 ### I / 
 ===Original===
 
@@ -150,10 +146,6 @@ Yarmola would say sometimes after finishing his work and looking at it with grea
 
 ### II /
 
-### II /
-
-### II /
-
 ### II / 
 ===Original===
 
@@ -270,10 +262,6 @@ His affection came from our mutual passion for hunting, from my simple behaviour
 他这份情分，来自我们俩共同的打猎的热狂，来自我随和的行止、我对他那常年挨饿的一家偶尔的接济，而顶要紧的是：我是世上唯一不骂他喝酒的人——这是亚尔莫拉顶受不了的事。也就为这个，我要去结识女巫的决心把他气成那样，他泄愤的法子，先是把鼻子哼得更响，末了走到后楼梯，照他的狗里亚布奇克使足了劲踢了一脚。里亚布奇克跳到一边，绝望地嚎起来，可立刻又跟着亚尔莫拉跑了，一路呜呜哀鸣。
 
 ### III / 三
-
-### III /
-
-### III /
 
 ### III /
 
@@ -565,8 +553,6 @@ As usual he avoided idle conversation, and asked me not a word of how and where 
 
 ### IV /
 
-### IV /
-
 ### IV / 
 ===Original===
 
@@ -737,8 +723,6 @@ She left off her spinning, bent her head and quietly placed her hands upon her k
 她停了纺车，垂下头，安安静静地把两手放到膝上。在她那凝然不动的眼睛和张大的瞳仁里，映着一种阴暗的恐怖，一种对神秘力量和超凡知识身不由己的顺从——这给她的灵魂罩上了阴影。
 
 ### V / 五
-
-### V /
 
 ### V /
 

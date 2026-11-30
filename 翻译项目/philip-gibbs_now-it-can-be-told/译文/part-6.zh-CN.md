@@ -15,12 +15,6 @@ VI
 
 ### I /
 
-### I /
-
-### I /
-
-### I /
-
 ### I / 
 ===Original===
 
@@ -140,12 +134,6 @@ My friend was shocked when I said:
 
 ### II /
 
-### II /
-
-### II /
-
-### II /
-
 ### II / 
 ===Original===
 
@@ -176,12 +164,6 @@ We were at the height and glory of our strength. Out of England had come the flo
 我们处在力量的顶点和荣光里。英格兰的青春之花出来了，苏格兰、威尔士、加拿大、澳大利亚、新西兰的也出来了。连爱尔兰也来了——南方的第十六师和阿尔斯特的第三十六师。新军由应了从军号召的志愿兵组成——不等后来的按阶级征兵。他们是热切的一群，来自办公室、工厂、店铺和田地、大学和公学的青年。我们智力的精华在那里，我们男子气概的最高贵者在那里，我们心的力量、我们灵魂的美，都在那些即将被掷进爆发之火的营里。
 
 ### III / 三
-
-### III /
-
-### III /
-
-### III /
 
 ### III /
 
@@ -276,8 +258,6 @@ In those last days of June, before the big battles began, the countryside of the
 
 ### IV /
 
-### IV /
-
 ### IV / 
 ===Original===
 
@@ -347,10 +327,6 @@ In that spirit, as far as I, an outsider could see and hear, did our battalions 
 
 ### V /
 
-### V /
-
-### V /
-
 ### V / 
 ===Original===
 
@@ -369,10 +345,6 @@ Each wave of boyhood that came out from England brought a new mass of physical a
 从英格兰出来的一浪一浪的少年，每一浪都带来新的、体力与心魂的勇气，同已经耗掉的一样大；到头来它成了一股挡不住的潮，冲垮最后的壁垒，一涌而过直抵胜利。这胜利的代价是将近一百万死者、一大笔活人的痛苦、我们全部的财富，还有比物质损失更糟的精神破产——于是英格兰如今一时病入沉疴，旧日的骄傲与力气都被放干了。
 
 ### VI / 六
-
-### VI /
-
-### VI /
 
 ### VI /
 
@@ -414,10 +386,6 @@ It was a good guess. When, later in the battle, I stood by the crater of that mi
 猜得不错。后来战斗中，我站到那颗雷的弹坑边上朝它的深渊里看，心里想：大地裂开的那一刻，有多少德国人被抛进了永恒。那座坟大得埋得下一个营的人马和车辆，就在弹坑唇缘的白垩底下。去巴波姆的路上，我常拐下公路，去看看那个白色的深渊，想起我亲眼看见撕裂它四周大地的那股火浪的那一刻。
 
 ### VII / 七
-
-### VII /
-
-### VII /
 
 ### VII /
 
@@ -479,10 +447,6 @@ It was a wonderful picture of war in all its filth and shambles. But was it Vict
 那是一幅了不起的战争图景，满它的污秽与屠宰。可这是胜利吗？……我那时就知道，它只是德军堡垒上的一个裂口；而左边，贡默库尔方向，是漆黑的悲剧。
 
 ### VIII / 八
-
-### VIII /
-
-### VIII /
 
 ### VIII /
 
@@ -560,8 +524,6 @@ Many, in spite of that, remained lying out in No Man’s Land, some for three or
 「战场上肉体之勇多得很，」我一个没见过战争的朋 友说。「已经证明，肉体之勇是人类最常见的品质，正如道德之勇最稀有。」可那个士兵的勇气是心魂的，索姆河诸役里，在后来同样悲惨的各役里，像他这样的人有许多。
 
 ### IX / 九
-
-### IX /
 
 ### IX /
 
@@ -695,8 +657,6 @@ I never went again, though I saw many other Butcher’s Shops in the years that 
 我再没去过，尽管后来的年月里我见过许多别的肉铺——在那里，被大卸的是我们少年时代的人肉，而老人们指挥着他们的牺牲，发战争财的人越来越富，仇恨之火在爱国宴会席上、在主笔的交椅上被人添着柴。
 
 ### X / 十
-
-### X /
 
 ### X /
 
@@ -881,8 +841,6 @@ The difference between British soldiers and German soldiers crawling over shell-
 
 ### XI /
 
-### XI /
-
 ### XI / 
 ===Original===
 
@@ -937,8 +895,6 @@ Prolonged laughter greeted this speech. But the Celtic dreamer did not smile. He
 这番话换来哄堂大笑。可那位凯尔特梦想家不笑。他正望着将来……而他望见的是真的，虽然他没活到那一天——十一月十一日的康布雷之战，坦克果然成百辆开进，对敌人赢得一场大大的突袭，引出一场漂亮的大捷；只因冒险下得太轻，大捷才转为悲剧。
 
 ### XII / 十二
-
-### XII /
 
 ### XII /
 

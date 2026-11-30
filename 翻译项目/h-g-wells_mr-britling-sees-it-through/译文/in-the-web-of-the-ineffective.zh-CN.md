@@ -11,12 +11,6 @@ IV 无能者之网
 
 #### § 1 /
 
-#### § 1 /
-
-#### § 1 /
-
-#### § 1 /
-
 #### § 1 / 
 ===Original===
 
@@ -68,12 +62,6 @@ The second sketch showed the same brave hero with half a dozen of the enemy skew
 
 #### § 2 /
 
-#### § 2 /
-
-#### § 2 /
-
-#### § 2 /
-
 #### § 2 / 
 ===Original===
 
@@ -101,12 +89,6 @@ And one letter was just a picture, a parody of the well-known picture of the biv
 还有一封信干脆就是一幅画，戏仿那幅名画：下面是露营的士兵，上面是士兵梦见回到爱人身边的情景。只不过我们的小休在梦里拥抱的是一只巨大的曲颈瓶，一只恰到好处的检流计记录着他的心潮起伏，几只小三脚架在他周围翩翩起舞。
 
 #### § 3 / § 3
-
-#### § 3 /
-
-#### § 3 /
-
-#### § 3 /
 
 #### § 3 /
 
@@ -194,10 +176,6 @@ From this point Hugh’s letter jumped to a general discussion of the military m
 
 #### § 4 /
 
-#### § 4 /
-
-#### § 4 /
-
 #### § 4 / 
 ===Original===
 
@@ -224,12 +202,6 @@ A subsequent letter threw fresh light on the career of the young man with the �
 > 「我想这是因为这件事把他惊得一时演不成奥瑟里斯和汤米·阿特金斯了，露出了他的本来面目。他活像某种杂种狗，身上有好多硬毛梗的血，还掺着一点万能梗。那种杂种狗，尽管它一路鼻子拱过种种脏东西，你还是会喜欢它。他结实得像钉子，而且，我亲爱的爸爸！他打拳纯属一窍不通。」
 
 #### § 5 / § 5
-
-#### § 5 /
-
-#### § 5 /
-
-#### § 5 /
 
 #### § 5 /
 
@@ -282,12 +254,6 @@ Mr. Britling stood watching them for some moments as they walked towards the li
 
 #### § 6 /
 
-#### § 6 /
-
-#### § 6 /
-
-#### § 6 /
-
 #### § 6 / 
 ===Original===
 
@@ -320,12 +286,6 @@ He looked at a rosebud as though it interested him. Then he remarked rather casu
 「今年你家的玫瑰长得好，」休说。
 
 #### § 7 / § 7
-
-#### § 7 /
-
-#### § 7 /
-
-#### § 7 /
 
 #### § 7 /
 
@@ -426,12 +386,6 @@ The pause lengthened.
 
 #### § 8 /
 
-#### § 8 /
-
-#### § 8 /
-
-#### § 8 /
-
 #### § 8 / 
 ===Original===
 
@@ -479,12 +433,6 @@ The war became a nightmare vision.﻿ ﻿…
 
 #### § 9 /
 
-#### § 9 /
-
-#### § 9 /
-
-#### § 9 /
-
 #### § 9 / 
 ===Original===
 
@@ -503,12 +451,6 @@ The little old stationmaster grasped the situation at once, and presided over th
 「这分别可不容易啊，」火车驶离时他对布里特林先生说。「打这场老仗以来，这儿有过多少回分别啊。多少回。有些人也不会再回来喽。」
 
 #### § 10 / § 10
-
-#### § 10 /
-
-#### § 10 /
-
-#### § 10 /
 
 #### § 10 /
 
@@ -609,8 +551,6 @@ Then as he got worse and worse he was buried again by some devoted sanitarians, 
 
 #### § 11 /
 
-#### § 11 /
-
 #### § 11 / 
 ===Original===
 
@@ -670,8 +610,6 @@ And the rest of it is dirt and muddle and boredom, and smashed houses and spoilt
 
 #### § 12 /
 
-#### § 12 /
-
 #### § 12 / 
 ===Original===
 
@@ -714,8 +652,6 @@ This fierce, strained, unjust Letty was a new aspect to Mr. Britling. Her treat
 「那*就是*被俘的意思，」莱蒂没好气地说。……
 
 #### § 13 / § 13
-
-#### § 13 /
 
 #### § 13 /
 

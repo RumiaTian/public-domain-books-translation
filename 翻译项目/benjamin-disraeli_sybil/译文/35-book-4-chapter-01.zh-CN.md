@@ -8,8 +8,6 @@
 第四卷
 
 ### I / 一
-
-### I / 一
 ===Original===
 
 “Are you going down to the house, Egerton?” enquired Mr. Berners at Brookes, of a brother M.P., about four o’clock in the early part of the spring of 1839.

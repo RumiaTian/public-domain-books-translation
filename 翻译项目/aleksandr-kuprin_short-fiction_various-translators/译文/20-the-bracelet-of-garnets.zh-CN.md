@@ -11,8 +11,6 @@
 
 ### I /
 
-### I /
-
 ### I / 
 ===Original===
 
@@ -35,8 +33,6 @@ Princess Vera Nikolayevna Sheyin, the wife of the president of the local Assembl
 贵族长夫人——本省贵族会议主席的妻子——薇拉·尼古拉耶夫娜·舍茵公爵夫人还不能离开别墅，因为城里的房子还没有改装完。如今这晴好的天气、这份安静、这新鲜的空气、这聚集在电线上、正结群准备远行的燕子的啁啾、这从海上缓缓吹来的、带咸味的温柔的风，都使她高兴。
 
 ### II / 二
-
-### II /
 
 ### II /
 
@@ -82,8 +78,6 @@ Vera was characterized by stern simplicity, cold and somewhat condescending poli
 薇拉则以严峻的朴实、冷淡而略带居高临下的客气、独立不倚和尊严的平静见称。
 
 ### III / 三
-
-### III /
 
 ### III /
 
@@ -212,8 +206,6 @@ And then, may I ask of your Highness, what kind of sauce to serve with the fish,
 “随您的便，”公爵夫人说。
 
 ### IV / 四
-
-### IV /
 
 ### IV /
 

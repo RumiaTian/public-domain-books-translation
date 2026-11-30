@@ -11,10 +11,6 @@
 
 ### I /
 
-### I /
-
-### I /
-
 ### I / 
 ===Original===
 
@@ -176,10 +172,6 @@ All this, to the pious Miss Tilton, formed an excellent reason for shunning the 
 
 ### II /
 
-### II /
-
-### II /
-
 ### II / 
 ===Original===
 
@@ -338,8 +330,6 @@ It was then that I saw the tumbledown fire station on my left, and noticed the r
 就在这时，我看见左边那座塌了架的消防站，注意到站前长凳上坐着个红脸膛、络腮胡、水汪汪眼睛的老头，穿着不成样子的破衣，正同一对邋遢但模样不算反常的消防员聊天。这当然必是扎多克·艾伦了，那个半疯半癫、嗜酒如命的九旬老人，他讲的老印斯茅斯和它的阴影，又骇人又难信。
 
 ### III / 三
-
-### III /
 
 ### III /
 

@@ -15,10 +15,6 @@ IV
 
 ### I /
 
-### I /
-
-### I /
-
 ### I / 
 ===Original===
 
@@ -53,10 +49,6 @@ They searched their trench maps for good spots where another “small operation�
 「我的军，」一位老将军在他的司令部食堂里就着一杯茶对我说，「袭击纪录第一。」他的伤亡纪录也第一，他的许多军官士兵直截了当地管他叫「我们的老凶手」。他们不喜欢那种必要——去死，好让他在同左邻地段军长的英勇竞赛里再添一次袭击。等矿爆炸、随后要在同德国投弹组的赛跑里「冲」矿坑时，他们中有些人看不出这营生的道理，只看出四肢被德国柄式手榴弹或炮弹撕掉的可能。「这有什么用？」他们问，找得到的答案只有一个：一个老头子听远处新喧嚣的吼声时的满足——他又「掀了一次地狱」。
 
 ### II / 二
-
-### II /
-
-### II /
 
 ### II /
 
@@ -181,10 +173,6 @@ In Russia they did so, but the Germans did not go home, too. As an army and a na
 
 ### III /
 
-### III /
-
-### III /
-
 ### III / 
 ===Original===
 
@@ -235,10 +223,6 @@ Many of our camps were hardly better than the trenches. Only by duckboards could
 我们的许多营地不比战壕好多少。只有踩着木板道才能在那片泥沼里走动，棚屋和帐篷就搭在沼上。车马停车场里，炮兵们徒劳地想给马匹梳刷，穿着胶靴深一脚浅一脚，咒那塞住马嚼、链条和笼头的泥——从迪凯布施到洛克尔，找不到一处舒坦。
 
 ### IV / 四
-
-### IV /
-
-### IV /
 
 ### IV /
 
@@ -523,8 +507,6 @@ It was valor that was paid for by flesh and blood. The honors gained by the 12th
 
 ### V /
 
-### V /
-
 ### V / 
 ===Original===
 
@@ -678,8 +660,6 @@ Through the night our men in the trenches stood in their waders, and the dawn of
 
 ### VI /
 
-### VI /
-
 ### VI / 
 ===Original===
 
@@ -790,8 +770,6 @@ In many billets and in many halls the feast of New Year’s day was kept in good
 许多营房、许多厅堂里，元旦的宴席都以好伙伴的情谊进行着——这些人一同面对过死亡，在来临的一年里打了多少仗，倒在多少片田野上。
 
 ### VII / 七
-
-### VII /
 
 ### VII /
 

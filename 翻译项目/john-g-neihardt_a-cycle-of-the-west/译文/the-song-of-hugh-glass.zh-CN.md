@@ -11,20 +11,6 @@
 
 ### To Sigurd, Scarcely Three /
 
-### To Sigurd, Scarcely Three /
-
-### To Sigurd, Scarcely Three /
-
-### To Sigurd, Scarcely Three /
-
-### To Sigurd, Scarcely Three /
-
-### To Sigurd, Scarcely Three /
-
-### To Sigurd, Scarcely Three /
-
-### To Sigurd, Scarcely Three /
-
 ### To Sigurd, Scarcely Three / 
 ===Original===
 
@@ -94,20 +80,6 @@ Beyond the bleaker side of ten.
 
 ### Note /
 
-### Note /
-
-### Note /
-
-### Note /
-
-### Note /
-
-### Note /
-
-### Note /
-
-### Note /
-
 ### Note / 
 ===Original===
 
@@ -132,20 +104,6 @@ J. G. N.
 J. G. N.
 
 ### Introduction / 导言
-
-### Introduction /
-
-### Introduction /
-
-### Introduction /
-
-### Introduction /
-
-### Introduction /
-
-### Introduction /
-
-### Introduction /
 
 ### Introduction /
 
@@ -228,15 +186,7 @@ John G. Neihardt.
 
 ### The Song of Hugh Glass /
 
-### The Song of Hugh Glass /
-
 ### The Song of Hugh Glass / 休·格拉斯之歌
-
-### The Song of Hugh Glass /
-
-### The Song of Hugh Glass /
-
-### The Song of Hugh Glass /
 
 ### The Song of Hugh Glass /
 
@@ -250,12 +200,6 @@ John G. Neihardt.
 （题页）
 
 ## I Graybeard and Goldhair / 一 灰须与金发
-
-## I Graybeard and Goldhair /
-
-## I Graybeard and Goldhair /
-
-## I Graybeard and Goldhair /
 
 ## I Graybeard and Goldhair /
 
@@ -2650,16 +2594,6 @@ Made hot the westward trail of Henry’s men.
 
 ## II The Awakening /
 
-## II The Awakening /
-
-## II The Awakening /
-
-## II The Awakening /
-
-## II The Awakening /
-
-## II The Awakening /
-
 ## II The Awakening / 
 ===Original===
 
@@ -3683,14 +3617,6 @@ Or more remote from kindness.
 离善意更远一分。
 
 ## III The Crawl / 三 爬行
-
-## III The Crawl /
-
-## III The Crawl /
-
-## III The Crawl /
-
-## III The Crawl /
 
 ## III The Crawl /
 

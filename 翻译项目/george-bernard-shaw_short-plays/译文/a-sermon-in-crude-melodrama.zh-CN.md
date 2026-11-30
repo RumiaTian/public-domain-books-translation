@@ -11,32 +11,6 @@
 
 ### Preface /
 
-### Preface /
-
-### Preface /
-
-### Preface /
-
-### Preface /
-
-### Preface /
-
-### Preface /
-
-### Preface /
-
-### Preface /
-
-### Preface /
-
-### Preface /
-
-### Preface /
-
-### Preface /
-
-### Preface /
-
 ### Preface / 
 ===Original===
 
@@ -269,28 +243,6 @@ My evidence will be found in the Bluebook, pp. 46﻿–﻿53. And here is the te
 我的证词见蓝皮书第 46–53 页。下面就是那份害得委员会大费周章去压制的可怕的陈述。
 
 ### The Rejected Statement﻿—Part I / 被拒绝的陈述——第一部分
-
-### The Rejected Statement﻿—Part I /
-
-### The Rejected Statement﻿—Part I /
-
-### The Rejected Statement﻿—Part I /
-
-### The Rejected Statement﻿—Part I /
-
-### The Rejected Statement﻿—Part I /
-
-### The Rejected Statement﻿—Part I /
-
-### The Rejected Statement﻿—Part I /
-
-### The Rejected Statement﻿—Part I /
-
-### The Rejected Statement﻿—Part I /
-
-### The Rejected Statement﻿—Part I /
-
-### The Rejected Statement﻿—Part I /
 
 ### The Rejected Statement﻿—Part I /
 
@@ -577,18 +529,6 @@ The two arbitrators selected by the opposed parties to the controversy are to ag
 
 ## Part /
 
-## Part /
-
-## Part /
-
-## Part /
-
-## Part /
-
-## Part /
-
-## Part /
-
 ## Part / 
 ===Original===
 
@@ -668,16 +608,6 @@ To be responsible to every fanatical ignoramus who chooses to prosecute him for 
 
 ### Summary /
 
-### Summary /
-
-### Summary /
-
-### Summary /
-
-### Summary /
-
-### Summary /
-
 ### Summary / 
 ===Original===
 
@@ -737,12 +667,6 @@ No licence shall be refused on the ground that the proximity of the theatre to a
 不得以下列理由拒发执照：剧院邻近教堂、布道所、学校或其他礼拜、教化、教育、娱乐场所（包括另一座剧院），会把公众从那些场所拉进自己的门。
 
 ### Preface Resumed / 序（续）
-
-### Preface Resumed /
-
-### Preface Resumed /
-
-### Preface Resumed /
 
 ### Preface Resumed /
 
@@ -963,8 +887,6 @@ After this, the play was again submitted to the Lord Chamberlain. But, though be
 
 ### Dramatis Personae /
 
-### Dramatis Personae /
-
 ### Dramatis Personae / 
 ===Original===
 
@@ -1005,8 +927,6 @@ After this, the play was again submitted to the Lord Chamberlain. But, though be
 - 女人们；男人们；陪审员们；男孩们
 
 ### The Showing-Up of Blanco Posnet / 布兰科·波斯内特的现形
-
-### The Showing-Up of Blanco Posnet /
 
 ### The Showing-Up of Blanco Posnet /
 

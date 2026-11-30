@@ -11,8 +11,6 @@ Early Days
 
 ### I /
 
-### I /
-
 ### I / 
 ===Original===
 
@@ -54,8 +52,6 @@ And now, as I look up from my writing, these memories also seem like reflections
 而如今，从写作中抬起头来，这些记忆也像玻璃中的映像，越来越清晰可辨。坐在这里，陪伴着缓缓流动的思绪，我重新发现了许多只有我自己知道的小小细节——若非如此，它们早随着共度那段时光的一切一同死去、被人遗忘；我情愿在这些细节中间尽量多流连一会儿。
 
 ### II / 二
-
-### II /
 
 ### II /
 
@@ -131,8 +127,6 @@ He had never called me “sir” before, and my heart warmed toward him as I str
 他从没叫过我“少爷”；我挺直腰板，心里暗暗打定主意要为他争光，心窝里一阵发热。
 
 ### III / 三
-
-### III /
 
 ### III /
 

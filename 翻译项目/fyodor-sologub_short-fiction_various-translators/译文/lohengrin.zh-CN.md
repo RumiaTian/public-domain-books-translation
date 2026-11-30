@@ -11,8 +11,6 @@
 
 ### I /
 
-### I /
-
 ### I / 
 ===Original===
 
@@ -49,8 +47,6 @@ At first Mashenka called her friend Lohengrin because she met him first in the g
 起初玛申卡叫他罗恩格林，是因为头一回遇见他，是在马林斯基剧院的顶层楼座上，那晚上演的正是《罗恩格林》。后来呢，又有了别的缘故，叫他再也甩不掉这个古怪的绰号。
 
 ### II / 二
-
-### II /
 
 ### II /
 

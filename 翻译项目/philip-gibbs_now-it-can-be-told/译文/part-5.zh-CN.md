@@ -19,8 +19,6 @@ V
 
 ### I /
 
-### I /
-
 ### I / 
 ===Original===
 
@@ -62,8 +60,6 @@ I used to marvel at the patience of these girls. How bored they must have been w
 
 ### II /
 
-### II /
-
 ### II / 
 ===Original===
 
@@ -97,8 +93,6 @@ Mademoiselle was a serious musician, so her mother told me, but her musical stud
 
 ### III /
 
-### III /
-
 ### III / 
 ===Original===
 
@@ -121,8 +115,6 @@ French poilus, detrained at Amiens station for a night on their way to some othe
 法国大兵们在亚眠站下车，去前线别处途中过一夜，在英国兵中间挤来挤去，他们的背包看得人啧啧称奇。他们像走方的补锅匠，褪色的蓝军衣四周吊着锅、盆和靴子，背包鼓着文明之外的战场荒漠里一切原始的必需。他们没刮脸，钢盔低压着前额，没有快活，没有买一点虚假兴奋的钱，阴沉乖戾，见了同法国粉头并肩走或说话的英国兵就来气。
 
 ### IV / 四
-
-### IV /
 
 ### IV /
 
@@ -192,8 +184,6 @@ The crowd applauded. Their sympathy was all for the drunken soldier of France.
 人群鼓掌。他们的同情全在法兰西的醉兵那边。
 
 ### V / 五
-
-### V /
 
 ### V /
 

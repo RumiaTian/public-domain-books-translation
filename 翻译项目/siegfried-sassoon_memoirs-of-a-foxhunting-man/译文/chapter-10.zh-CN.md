@@ -11,8 +11,6 @@ At the Front
 
 ### I /
 
-### I /
-
 ### I / 
 ===Original===
 
@@ -110,8 +108,6 @@ I can see myself coming in, that last night, with Julian Durley, a shy, stolid-f
 
 ### II /
 
-### II /
-
 ### II / 
 ===Original===
 
@@ -194,8 +190,6 @@ As we were the first troops who had ever been billeted in the village, old Joe a
 我们是村里历来驻扎的头一支军队，老乔和佩里诺先生同那些乡下住户着实忙乱了一阵——他们半夜被从床上敲起来，对弗林特郡燧发枪团毫无好感。看着士兵们进了破棚，我们再各自分派住处。迪克和我合住一所空农舍里的一小间。我的日记告诉我，我从十一点睡到五点。我们走了十六英里。把一个步兵营运到五十英里外，绝非小事。愿那些乘着舒适汽车游历欧陆的人们记住这一点，并且感恩。
 
 ### III / 三
-
-### III /
 
 ### III /
 
