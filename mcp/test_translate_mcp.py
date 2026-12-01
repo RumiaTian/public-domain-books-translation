@@ -271,7 +271,8 @@ class TestServer(unittest.TestCase):
         _write(os.path.join(cls.root, "scripts", "check_bilingual.py"), _read(CHECKER))
         _write(os.path.join(cls.root, "prompts", "领域配置", "小说文学.md"), _read(DOMAIN))
         _write(os.path.join(mcp, "拦截清单.txt"), "tmc-c\n")
-        _write(os.path.join(mcp, "分区覆盖.csv"), "tmc-a,1\ntmc-b,1\ntmc-c,1\ntmc-x,2\ntmc-budget,1\ntmc-d,1\ntmc-e,1\n")
+        _write(os.path.join(mcp, "分区覆盖.csv"), "tmc-a,1\ntmc-b,1\ntmc-c,1\ntmc-x,2\ntmc-budget,1\ntmc-d,1\ntmc-e,1\n"
+               + "tmc-page,3\ntmc-storm,3\ntmc-burst,3\ntmc-ghost,3\n")
 
         ch1 = "# Chapter One\n\n" + _para("one") + "\n\n## Part I\n\n" + _para("two") + "\n\n" + _para("three") + "\n\n## Part II\n\n" + _para("four")
         ch2 = "# Chapter Two\n\n" + "\n\n".join(_para(f"p{i}") for i in range(12))
@@ -316,6 +317,13 @@ class TestServer(unittest.TestCase):
               queue=[["ghost.md", "10.0", "todo"], ["x1.md", "5.0", "todo"], ["x2.md", "5.0", "doing"]])
         big = "Big paragraph. " * 4200  # ~60K 字符
         _book(cls.root, "tmc-budget", {"big1.md": big, "big2.md": big, "big3.md": big})
+        # 44 段、每段约 1.5K 字符的长章（~64K 字符）：超过客户端 50KB 结果上限，必须分页
+        page = "# Page One\n\n" + "\n\n".join(
+            " ".join(f"Paragraph {i} sentence {j} carries a few plain words for the paging test." for j in range(22)) for i in range(44))
+        _book(cls.root, "tmc-page", {"p1.md": page, "p2.md": "# Page Two\n\nShort."})
+        _book(cls.root, "tmc-storm", {"s1.md": "# S One\n\n" + "\n\n".join(_para(f"s{i}", 2000) for i in range(3))})
+        _book(cls.root, "tmc-burst", {f"u{i}.md": f"# U {i}\n\nParagraph {i}." for i in range(1, 7)})
+        _book(cls.root, "tmc-ghost", {"g1.md": "# G One\n\nParagraph.", "g2.md": "# G Two\n\nParagraph."})
 
         env = dict(os.environ, PYTHONUTF8="1", PYTHONIOENCODING="utf-8")
         cls.proc = subprocess.Popen([sys.executable, os.path.join(mcp, "translate_mcp.py")],
@@ -402,7 +410,7 @@ class TestServer(unittest.TestCase):
         info = json.loads(text)
         self.assertEqual(info["claimed"], "ch1.md")
         self.assertEqual(info["todo_left"], 3)
-        self.assertGreater(info["budget"]["served"], 0)
+        self.assertGreater(info["budget"]["ctx_est"], 0)
         self.assertIn("【领域配置·摘要】", info["context_pack"])
         self.assertEqual(info["blocks"]["remaining_blocks"], [1, 2, 3])
         self.assertTrue(all(b["text"] for b in info["blocks"]["blocks"]))
@@ -443,8 +451,8 @@ class TestServer(unittest.TestCase):
         again = json.loads(self.tool("get_blocks", project="tmc-a", file="ch2.md", worker="A")[0])
         self.assertEqual(again["translated_blocks"], 2)
         self.assertEqual(again["remaining_blocks"], [3, 4])
-        self.assertEqual([b["text"] for b in again["blocks"][:2]], ["", ""])   # 已译块不再回传正文
-        self.assertTrue(all(b["text"] for b in again["blocks"][2:]))
+        self.assertEqual([b["i"] for b in again["blocks"]], [3, 4])                  # 已译块连条目都不回传
+        self.assertTrue(all(b["text"] for b in again["blocks"]))
         text, err = self.tool("submit_translation", project="tmc-a", file="ch2.md",
                               blocks={"3": {"chinese": "二·三。"}, "4": {"chinese": "二·四。"}}, worker="A")
         self.assertTrue(text.startswith("PASS"), text)                      # 续译不必重发已落盘块的标题
@@ -452,7 +460,11 @@ class TestServer(unittest.TestCase):
         self.assertEqual(self.queue("tmc-a")["ch2.md"], "done")
 
     def test_08_missing_title_patch_flow(self):
+        # 标签 A 在前序用例里累计的调用会把估算上下文推到上限：按接班流程先 batch_begin 清零（认领锁已随收尾释放）
         text, err = self.tool("claim_and_load", project="tmc-a", worker="A")
+        if text.startswith("【配额收尾】"):
+            self.tool("batch_begin", batch_id=1, worker="A")
+            text, err = self.tool("claim_and_load", project="tmc-a", worker="A")
         self.assertEqual(json.loads(text)["claimed"], "ch3.md")
         text, err = self.tool("submit_translation", project="tmc-a", file="ch3.md",
                               blocks={"1": {"chinese": "三。"}}, worker="A")
@@ -524,18 +536,19 @@ class TestServer(unittest.TestCase):
         self.assertIn("已跳过 1 个原文缺失的队列行", text)
 
     def test_12_worker_budget_stops_then_resets_on_batch_begin(self):
-        for expect in ("big1.md", "big2.md"):
-            text, err = self.tool("claim_and_load", project="tmc-budget", worker="W")
-            self.assertEqual(json.loads(text)["claimed"], expect)
-        text, err = self.tool("claim_task", project="tmc-budget", worker="W")
+        text, err = self.tool("claim_and_load", project="tmc-budget", worker="W")
+        self.assertEqual(json.loads(text)["claimed"], "big1.md")
+        for fname in ("big1.md", "big2.md", "big3.md", "big1.md"):   # 每次载入的结果都计入估算上下文
+            self.tool("get_blocks", project="tmc-budget", file=fname, worker="W")
+        text, err = self.tool("claim_and_load", project="tmc-budget", worker="W")  # 再装一章将超过上限
         self.assertFalse(err)
         self.assertTrue(text.startswith("【配额收尾】"), text)
         self.assertIn("容量收尾需重派", text)
         self.assertIn("tmc-budget", text)
-        self.assertEqual(self.queue("tmc-budget")["big3.md"], "todo")
+        self.assertEqual(self.queue("tmc-budget")["big2.md"], "todo")
         self.assertFalse(os.path.isfile(os.path.join(self.proj("tmc-budget"), "认领.md")))   # 认领锁已随收尾释放
         text, err = self.tool("batch_begin", batch_id=1, worker="W")          # 接班 worker 的入口：预算清零
-        self.assertIn("整章重投 2 章", text)                                   # 载入过但未译的两章回到重试队列
+        self.assertIn("整章重投 1 章", text)                                    # 载入过但未译的一章回到重试队列
         text, err = self.tool("claim_and_load", project="tmc-budget", worker="W")
         self.assertEqual(json.loads(text)["claimed"], "big1.md")
 
@@ -558,10 +571,12 @@ class TestServer(unittest.TestCase):
         self.assertEqual(json.loads(text)["claimed"], "e1.md")
 
     def test_14_blocklist_redirect_is_not_a_storm(self):
-        for _ in range(15):
+        for _ in range(tm.INVALID_WINDOW_N - 1):
             text, err = self.tool("claim_task", project="tmc-c", worker="R")
             self.assertIn("拦截清单", text)
             self.assertNotIn("工具调用风暴", text)
+        text, err = self.tool("claim_task", project="tmc-nope", worker="R")  # 重定向不计入无效调用：再加 1 次真正的报错也不会熔断
+        self.assertIn("项目不存在", text)
 
     def test_15_calls_without_worker_still_work(self):
         text, err = self.tool("batch_begin", batch_id=0, dry_run=True)
@@ -578,6 +593,100 @@ class TestServer(unittest.TestCase):
         self.assertTrue(text.startswith("PASS"), text)
         self.assertIn("本书 todo 清零", text)
         self.assertFalse(os.path.isfile(os.path.join(self.proj("tmc-a"), "认领.md")))   # 整书收官清锁
+
+    def test_16_results_respect_the_50kb_budget_and_page_blocks(self):
+        text, err = self.tool("claim_and_load", project="tmc-page", worker="P")
+        self.assertFalse(err)
+        self.assertLessEqual(len(text.encode("utf-8")), tm.RESULT_SAFE_BYTES)       # 客户端对单个结果有 50KB 硬上限，超出即静默截断
+        info = json.loads(text)
+        bl = info["blocks"]
+        self.assertGreaterEqual(len(bl["remaining_blocks"]), 30)
+        self.assertTrue(bl["deferred_blocks"])                                        # 长章分页：本次只带一部分块的正文
+        self.assertEqual([b["i"] for b in bl["blocks"]] + bl["deferred_blocks"], bl["remaining_blocks"])
+        self.assertTrue(all(b["text"] for b in bl["blocks"]))
+        self.assertIn("上限", bl["hint"])
+        served = [b["i"] for b in bl["blocks"]]
+        blocks = {str(i): {"chinese": f"页·{i}。", **({"title_zh": "第一页"} if i == 1 else {})} for i in served}
+        text, err = self.tool("submit_translation", project="tmc-page", file="p1.md", blocks=blocks, worker="P")
+        self.assertTrue(text.startswith("PARTIAL:"), text)
+        self.assertNotIn("【配额收尾】", text)
+        text, err = self.tool("get_blocks", project="tmc-page", file="p1.md", worker="P")   # 下一页从首个未译块开始
+        self.assertLessEqual(len(text.encode("utf-8")), tm.RESULT_SAFE_BYTES)
+        nxt = json.loads(text)
+        self.assertEqual([b["i"] for b in nxt["blocks"]], bl["deferred_blocks"])
+        self.assertEqual(nxt["translated_blocks"], len(served))
+        self.assertNotIn("deferred_blocks", nxt)                                   # 剩余的这次都带上了
+
+    def test_17_mid_chapter_rotation_and_resume(self):
+        # 承接上一用例：P 的估算上下文已不小；每次只交 1 块，若干轮后在章中触发收尾轮换
+        text, err = self.tool("claim_and_load", project="tmc-page", worker="P")
+        info = json.loads(text)
+        self.assertTrue(info["resumed"])                                            # 接管本书断点章，而不是另开一章
+        self.assertEqual(info["claimed"], "p1.md")
+        todo = [b["i"] for b in info["blocks"]["blocks"] if b["text"]]
+        rotated = None
+        for _ in range(12):
+            text, err = self.tool("submit_translation", project="tmc-page", file="p1.md",
+                                  blocks={str(todo.pop(0)): {"chinese": "续。"}}, worker="P")
+            self.assertTrue(text.startswith("PARTIAL"), text)
+            if "【配额收尾】" in text:
+                rotated = text
+                break
+        self.assertIsNotNone(rotated, "章中轮换应在剩余块译完前触发")
+        self.assertTrue(todo, "触发收尾时本章仍有未译块")
+        self.assertIn("接班 worker 会从断点续译", rotated)
+        self.assertEqual(self.queue("tmc-page")["p1.md"], "doing")
+        self.assertFalse(os.path.isfile(os.path.join(self.proj("tmc-page"), "认领.md")))   # 锁已释放，接班者可直接接管
+        # 接班 worker（同槽位标签）：预算清零后 claim_and_load 直接从断点续译，只带剩余块正文
+        text, err = self.tool("batch_begin", batch_id=3, worker="P")
+        self.assertIn("块级断点续译 1 章", text)
+        text, err = self.tool("claim_and_load", project="tmc-page", worker="P")
+        info = json.loads(text)
+        self.assertTrue(info["resumed"])
+        self.assertEqual([b["i"] for b in info["blocks"]["blocks"]], todo)
+        self.assertTrue(all(b["text"] for b in info["blocks"]["blocks"]))
+
+    def test_18_storm_guards_identical_and_burst_calls(self):
+        full = json.loads(self.tool("get_blocks", project="tmc-storm", file="s1.md", worker="Z")[0])
+        n = len(full["blocks"])
+        self.assertGreaterEqual(n, 2)
+        for _ in range(tm.BURST_SAME_N - 2):
+            text, err = self.tool("get_blocks", project="tmc-storm", file="s1.md", worker="Z")   # 相同只读调用且无写入：不再重复返回
+            self.assertFalse(err)
+            self.assertEqual(text, tm._DUP_MSG)
+        text, err = self.tool("get_blocks", project="tmc-storm", file="s1.md", worker="Z")        # 持续重复 → 熔断
+        self.assertTrue(err)
+        self.assertIn("工具调用风暴", text)
+        text, err = self.tool("get_blocks", project="tmc-storm", file="s1.md", worker="Z")        # 同一失控响应里的后续调用只回短句
+        self.assertTrue(err)
+        self.assertEqual(text, tm._STORM_SHORT)
+        self.tool("batch_begin", batch_id=3, worker="Z")                                             # 接班 worker 入口：清零
+        self.assertEqual(len(json.loads(self.tool("get_blocks", project="tmc-storm", file="s1.md", worker="Z")[0])["blocks"]), n)
+        text, err = self.tool("submit_translation", project="tmc-storm", file="s1.md",
+                              blocks={"1": {"chinese": "一。", "title_zh": "第一节"}}, worker="Z")
+        self.assertTrue(text.startswith("PARTIAL"), text)
+        after = json.loads(self.tool("get_blocks", project="tmc-storm", file="s1.md", worker="Z")[0])   # 期间有写入：相同调用照常执行
+        self.assertEqual(after["translated_blocks"], 1)
+        self.assertEqual([b["i"] for b in after["blocks"]], list(range(2, n + 1)))
+        for expect in ("u1.md", "u2.md", "u3.md"):                                                   # 认领连发：第 4 次相同认领被拒
+            self.assertEqual(json.loads(self.tool("claim_and_load", project="tmc-burst", worker="Y")[0])["claimed"], expect)
+        text, err = self.tool("claim_and_load", project="tmc-burst", worker="Y")
+        self.assertTrue(err)
+        self.assertIn("工具调用风暴", text)
+        self.assertEqual(self.queue("tmc-burst")["u4.md"], "todo")
+
+    def test_19_batch_begin_clears_ghost_lock_of_dead_worker(self):
+        # worker 在两章之间死亡：没有 doing 残留可回收，只剩一把超过活跃宽限的 MCP 锁——不能让它把书挡在候选池外
+        _write(os.path.join(self.proj("tmc-ghost"), "translation_queue.csv"), "file,size_kb,status\ng1.md,1.0,done\ng2.md,1.0,todo\n")
+        lock = os.path.join(self.proj("tmc-ghost"), "认领.md")
+        _write(lock, "translate-mcp deadbeef Z | 2026-12-01 07:47:08\n")
+        os.utime(lock, (time.time() - 5 * 3600,) * 2)                      # 锁龄拨过活跃宽限：持有者已死
+        text, err = self.tool("batch_begin", batch_id=0, dry_run=True)
+        self.assertNotIn("| tmc-ghost", text)                               # 只读总览不动锁，也就不列为候选
+        text, err = self.tool("batch_begin", batch_id=3, worker="G")
+        self.assertFalse(os.path.isfile(lock))                              # 幽灵锁被清
+        self.assertIn("| tmc-ghost", text)
+        self.assertRegex(text, r"\[建议首选\] tmc-ghost —— 调用 claim_and_load\(\"tmc-ghost\", worker=\"G\"\)")
 
 
 if __name__ == "__main__":

@@ -78,10 +78,27 @@ LEARNED_MAX = 80         # context_pack：前文定名命中上限
 CANDIDATE_MAX = 30       # context_pack：候选待定名上限
 BACKFILL_CHECK_LIMIT = 30  # batch_begin 单次跑校验器的 doing 回填上限
 
-WORKER_BUDGET_CHARS = 110000  # 单 worker 上下文预算：累计「载入原文 + 提交译文」字符数，达到后拒绝认领并要求收尾重派
-WORKER_IDLE_RESET_S = 600     # worker 标签闲置超过此秒数即视为新一次派生（跨窗口），预算清零
-INVALID_WINDOW_S = 60         # 调用风暴熔断窗口
-INVALID_WINDOW_N = 10         # 窗口内无效调用达此数即拒绝执行并要求收尾
+# 单 worker 上下文预算（估算 token）。实测（2026-12-01 三个窗口）：worker 上下文 ≈ 底座 + 各次工具结果 + 该 worker 的全部模型输出
+# （推理 + 译文，平均每次请求约 7.5K token，全部留在上下文里），单请求输入均值高达 94K。按「底座 + 结果字节/4 + 调用次数×ROUND」估算，
+# 达到上限即要求收尾轮换；调度会话每次重派约 3–4 个请求，所以上限不宜太低（约 4 个小章一轮换）。
+CTX_BASE_TOKENS = 5000
+ROUND_TOKENS = 7500               # 每次工具调用对应的模型请求在上下文里留下的输出（推理 + 译文）估算
+WORKER_BUDGET_TOKENS = 110000     # 估算上下文达到（上限 - LOOKAHEAD）即停止：再装一章已经不划算
+BUDGET_LOOKAHEAD_TOKENS = 20000   # 收尾判定时预留的下一步开销（一次认领载入）
+WORKER_IDLE_RESET_S = 600         # worker 标签闲置超过此秒数即视为新一次派生（跨窗口），预算清零
+# 客户端对单个工具结果有 50,000 字节硬上限，超出部分被静默截断（实测标记：resultBudget maxModelBytes=50000）。
+# 合并载入的大章节原文动辄十几万字节，必须主动按字节分页，否则模型看不到后面的块、也看不到 hint/budget 字段。
+RESULT_BUDGET_BYTES = 50000
+RESULT_SAFE_BYTES = 46000         # 本服务自发结果的目标上限（留出截断标记与 JSON 转义余量）
+INVALID_WINDOW_S = 60             # 调用风暴熔断窗口
+INVALID_WINDOW_N = 10             # 窗口内无效调用达此数即拒绝执行并要求收尾
+# 失控响应：模型在一条响应里连发成千上万个相同工具调用（实测 3 次，每次输出 128K token 直至 finish=length）。
+# 合法 worker 两次工具调用之间至少隔着一次模型生成（≥10 秒），20 秒内不可能有 4 次相同调用，也不可能 60 秒内 30 次调用。
+BURST_SAME_S = 20
+BURST_SAME_N = 4
+RATE_WINDOW_S = 60
+RATE_N = 30
+DUP_WINDOW_S = 60                 # 相同的只读调用、期间无任何写入：视为重复，不再重复返回大载荷
 LEARNED_MIN_BLOCKS = 5        # 前文定名：英文名至少在这么多已译块里出现过才采信
 LEARNED_MIN_RATE = 0.5        # 前文定名：译法至少在这一比例的块里沿用才采信
 
@@ -220,7 +237,13 @@ def _run_checker(path):
 
 # ---------- worker 运行态（进程内，按标签） ----------
 
-_WORKERS = {}  # 标签 → {book, served, pass, invalid[], stopped, last}
+_WORKERS = {}  # 标签 → {book, ctx, pass, invalid[], ok[], same[], same_key, read_key, read_ver, read_at, stopped, storm, last}
+_VER = 0        # 全局状态版本：每次认领/提交/回收 +1，用于判断「相同的只读调用期间有没有写入」
+
+
+def _bump():
+    global _VER
+    _VER += 1
 
 
 def _norm_worker(worker):
@@ -234,9 +257,11 @@ def _worker(worker, reset=False):
     key = _norm_worker(worker) or "_"
     now = time.time()
     st = _WORKERS.get(key)
-    fresh = st is None or reset is True or (reset == "auto" and (st.get("stopped") or now - st["last"] > WORKER_IDLE_RESET_S))
+    fresh = (st is None or reset is True
+             or (reset == "auto" and ((st.get("stopped") or st.get("storm") or now - st["last"] > WORKER_IDLE_RESET_S))))
     if fresh:
-        st = {"book": None, "served": 0, "pass": 0, "invalid": [], "stopped": False, "last": now}
+        st = {"book": None, "ctx": CTX_BASE_TOKENS, "pass": 0, "invalid": [], "ok": [], "same": [], "same_key": None,
+              "read_key": None, "read_ver": -1, "read_at": 0.0, "stopped": False, "storm": False, "last": now}
         _WORKERS[key] = st
     st["last"] = now
     return st
@@ -245,20 +270,51 @@ def _worker(worker, reset=False):
 def _storming(st):
     cut = time.time() - INVALID_WINDOW_S
     st["invalid"] = [t for t in st["invalid"] if t > cut]
-    return len(st["invalid"]) >= INVALID_WINDOW_N
+    return bool(st.get("storm")) or len(st["invalid"]) >= INVALID_WINDOW_N
 
 
-_STORM_MSG = (f"⚠ 工具调用风暴：该调用方最近 {INVALID_WINDOW_S} 秒内已有 ≥{INVALID_WINDOW_N} 次无效调用，本次调用未执行。"
+_STORM_MSG = (f"⚠ 工具调用风暴：该调用方最近 {INVALID_WINDOW_S} 秒内已有 ≥{INVALID_WINDOW_N} 次无效调用或失控的重复调用，本次调用未执行。"
               "立即停止调用任何工具，直接返回一行总结：完成/断点/跳过各几章、当前书与章、停止原因写「工具循环故障需重派」。")
+_STORM_SHORT = "⚠ 已熔断（工具调用风暴）：停止调用任何工具，立即返回一行总结，停止原因写「工具循环故障需重派」。"
+_DUP_MSG = "⚠ 重复调用：与上一次同名同参数的调用完全相同，且期间没有任何写入，结果不会变化，不再重复返回。请直接提交译文，不要重复取块。"
+_READ_ONLY = ("get_blocks", "context_pack")
 
 
-def _budget_stop(st):
+def _call_key(name, args):
+    return name + " " + json.dumps({k: v for k, v in args.items() if k != "worker"}, ensure_ascii=False, sort_keys=True)
+
+
+def _pre_check(st, name, args, now):
+    """工具执行前的连发判定。返回 ("storm" | "dup" | None)。
+    只统计执行成功（或已被短路）的调用：连续的报错由无效调用计数负责，换书重定向不算风暴。"""
+    key = _call_key(name, args)
+    if st["same_key"] != key:
+        st["same_key"], st["same"] = key, []
+    st["same"] = [t for t in st["same"] if t > now - BURST_SAME_S]
+    dup = (name in _READ_ONLY and st["read_key"] == key and st["read_ver"] == _VER and now - st["read_at"] < DUP_WINDOW_S)
+    if len(st["same"]) + 1 >= BURST_SAME_N:  # 含本次在内
+        return "storm"
+    st["ok"] = [t for t in st["ok"] if t > now - RATE_WINDOW_S]
+    if len(st["ok"]) + 1 >= RATE_N:
+        return "storm"
+    return "dup" if dup else None
+
+
+def _note_ok(st, name, args, now, ver):
+    st["same"].append(now)
+    st["ok"].append(now)
+    if name in _READ_ONLY:
+        st["read_key"], st["read_ver"], st["read_at"] = _call_key(name, args), ver, now
+
+
+def _budget_stop(st, note=""):
     """上下文预算用尽 → 返回收尾指令（worker 以既有的『容量收尾需重派』原因返回，调度会话沿用原重派路径）"""
-    if st["served"] < WORKER_BUDGET_CHARS:
+    if st["ctx"] + BUDGET_LOOKAHEAD_TOKENS < WORKER_BUDGET_TOKENS:
         return None
     st["stopped"] = True
-    return (f"【配额收尾】本 worker 的上下文预算已用尽（累计载入+提交 {st['served'] / 1000:.0f}K 字符 ≥ 上限 {WORKER_BUDGET_CHARS / 1000:.0f}K，"
-            f"已完成 {st['pass']} 章）。不要再认领、不要换书、不要再调用任何工具。立即返回一行总结，"
+    return (f"【配额收尾】本 worker 的上下文预算已用尽（估算上下文 {st['ctx'] / 1000:.0f}K token，"
+            f"再装下一章将超过上限 {WORKER_BUDGET_TOKENS / 1000:.0f}K，已完成 {st['pass']} 章{note}）。"
+            f"不要再认领、不要换书、不要再调用任何工具。立即返回一行总结，"
             f"停止原因写「容量收尾需重派」，当前书写「{st['book'] or '（无）'}」。")
 
 
@@ -276,7 +332,7 @@ def _release_own_lock(project, worker):
 
 
 def _budget_info(st):
-    return {"served": st["served"], "limit": WORKER_BUDGET_CHARS, "done": st["pass"]}
+    return {"ctx_est": st["ctx"], "limit": WORKER_BUDGET_TOKENS, "done": st["pass"]}
 
 
 # ---------- 分块（get_blocks 与 submit 共用，必须确定性一致） ----------
@@ -797,6 +853,7 @@ def tool_batch_begin(batch_id, dry_run=False, worker=None):
         raise ToolError("batch_id 取值 1/2/3（0=只读全局总览）")
     w = _norm_worker(worker)
     st = _worker(w, reset="auto")  # 新一次派生入口：已收尾/长闲置的标签在此清零预算
+    _bump()  # 回收可能改动队列状态
     blocklist = _load_blocklist()
     part_ovr = _load_partition_override()
     all_dirs = sorted(d for d in os.listdir(PROJ_DIR) if os.path.isdir(os.path.join(PROJ_DIR, d)))
@@ -814,8 +871,19 @@ def tool_batch_begin(batch_id, dry_run=False, worker=None):
             continue
         lock_exists, holder, age_h, expired = _lock_info(name)
         changed = False
+        # 幽灵锁清理（与 claim_task 的接管规则一致）：MCP 锁超过活跃宽限仍无心跳 = 持有者已死，直接清掉。
+        # 旧逻辑只在"回改动过队列"时才清锁：worker 在两章之间死亡（没有 doing 残留）时，锁会把这本书挡在候选池外整整 48h
+        #（2026-12-01 实测：批次 2 只剩 2 章，候选池却为空）。本进程内仍有活跃 worker 持有的书不清；拦截书目冻结不动。
+        if (not dry_run and lock_exists and not expired and age_h >= ACTIVE_GRACE_H and name not in blocklist
+                and _holder_parts(holder)[0]
+                and not any(v.get("book") == name and time.time() - v["last"] < ACTIVE_GRACE_H * 3600 for v in _WORKERS.values())):
+            try:
+                os.remove(_lock_path(name))
+            except OSError:
+                pass
+            lock_exists = False
         # 残留回收：只动本批次、且无活跃外部锁的项目；粒度到块（锁内读改写）；拦截书目冻结不动（防经重试队列回流）；
-        # 活跃 MCP 锁（<2h 心跳）= 并行 worker 正在做，冻结不动（防误重置在译章节）
+        # 活跃 MCP 锁（< ACTIVE_GRACE_H 心跳）= 并行 worker 正在做，冻结不动（防误重置在译章节）
         if batch_id != 0 and b == batch_id and name not in blocklist and not (lock_exists and not expired and not _holder_parts(holder)[0]) and not (lock_exists and not expired and _holder_parts(holder)[0] and age_h < ACTIVE_GRACE_H):
             with _queue_lock(name):
                 try:
@@ -930,34 +998,50 @@ def tool_claim_task(project, worker=None):
             if is_self and label and w and label != w and age_h < ACTIVE_GRACE_H:
                 raise ToolError(f"{project} 正被同窗口另一 worker「{label}」持有（锁龄 {age_h * 60:.0f} 分钟，一书一主），请换候选单下一本", redirect=True)
         q, rows = _read_queue(project)
-        target, skipped = None, []
+        target, resumed, skipped = None, False, []
+        # 优先接管本书的断点章（doing 且已有部分译文）：worker 按上下文预算在章中轮换后，接班者由此续译
         for row in rows[1:]:
-            if row and _row_status(row) == "todo":
+            if row and _row_status(row) == "doing":
                 fname = row[0].strip()
                 if os.path.isfile(_src_path(project, fname)):
-                    target = fname
-                    break
-                skipped.append(fname)  # 队列行指向不存在的原文：跳过，不让 worker 撞「原文不存在」
+                    sb = _split_blocks(_read_text(_src_path(project, fname)))
+                    if sb and _valid_prefix(sb, _parse_existing_pairs(_zh_path(project, fname))[0]) > 0:
+                        target, resumed = fname, True
+                        break
+        if target is None:
+            for row in rows[1:]:
+                if row and _row_status(row) == "todo":
+                    fname = row[0].strip()
+                    if os.path.isfile(_src_path(project, fname)):
+                        target = fname
+                        break
+                    skipped.append(fname)  # 队列行指向不存在的原文：跳过，不让 worker 撞「原文不存在」
         if target is None:
             extra = f"；已跳过 {len(skipped)} 个原文缺失的队列行" if skipped else ""
+            # 没有 todo 也不回头重认「认领后未产出译文」的 doing 行：那是暴毙 worker 的残留，由下次 batch_begin 回收（锁龄超宽限后）
             return f"{project}: 无 todo 章节（全书完成或状态异常{extra}），请换下一本"
         _set_row_status(rows, target, "doing")
         _write_queue(q, rows)
         size_kb = next((r[1] for r in rows[1:] if r and r[0].strip() == target), "?")
         todo_left = sum(1 for r in rows[1:] if r and _row_status(r) == "todo")
         _touch_lock(project, w)
+    _bump()
     st["book"] = project
     return json.dumps({
         "claimed": target,
+        "resumed": resumed,
         "size_kb": size_kb,
         "todo_left": todo_left,
         "budget": _budget_info(st),
-        "next": f'翻译后用 submit_translation("{project}", "{target}", blocks) 提交；换章用 claim_and_load("{project}")',
+        "next": (f'本章为断点续译（之前已有块落盘）：blocks 里只有剩余块带正文，翻完后 submit_translation("{project}", "{target}", blocks)，'
+                 f'blocks 里只放剩余块号' if resumed else
+                 f'翻译后用 submit_translation("{project}", "{target}", blocks) 提交；换章用 claim_and_load("{project}")'),
     }, ensure_ascii=False)
 
 
 def tool_context_pack(project, fname, worker=None):
     _safe_component(fname)
+    w = _norm_worker(worker)
     _log_activity("context_pack", project, fname)
     src_path = _src_path(project, fname)
     if not os.path.isfile(src_path):
@@ -1020,7 +1104,9 @@ def tool_context_pack(project, fname, worker=None):
     if heads:
         out.append("\n【本章标题（翻译时合并为「英文 / 中文」单行）】")
         out.extend("- " + h for h in heads)
-    return "\n".join(out)
+    text = "\n".join(out)
+    _worker(w)["ctx"] += len(text.encode("utf-8")) // 4
+    return text
 
 
 def _queue_prev_chapter(project, fname):
@@ -1045,8 +1131,9 @@ def _queue_prev_chapter(project, fname):
     return False, None
 
 
-def _blocks_payload(project, fname):
-    """get_blocks 的 JSON 载荷：已译块只留元信息（正文省略），待译块带正文"""
+def _blocks_payload(project, fname, max_bytes=RESULT_SAFE_BYTES):
+    """get_blocks 的 JSON 载荷：已译块不回传；待译块按字节上限分页带正文（见 RESULT_BUDGET_BYTES），
+    本次放不下的待译块只列块号（deferred_blocks），译完提交后再调 get_blocks 取下一页。"""
     src = _read_text(_src_path(project, fname))
     blocks = _split_blocks(src)
     pairs, titles = _parse_existing_pairs(_zh_path(project, fname))
@@ -1057,33 +1144,59 @@ def _blocks_payload(project, fname):
         hint = (f"本章正文已全部译完，只缺标题：仅提交标题补丁 {json.dumps({str(i): {'title_zh': '中文标题'} for i in missing}, ensure_ascii=False)}"
                 "（纯中文标题，不带#，不必重发正文）")
     elif remaining:
-        hint = ("块级断点续译：只翻 remaining_blocks；已译块正文已省略、服务端自动保留，submit_translation 只提交剩余块；"
-                "含 heading 的块必须提供 title_zh（纯中文标题，不带#）；长章可分批提交（按序前缀）")
+        hint = ("块级断点续译：只翻带正文的块；已译块正文不回传、服务端自动保留，submit_translation 只提交剩余块；"
+                "含 heading 的块必须提供 title_zh（纯中文标题，不带#）；"
+                "长章分批提交（每批 3–6 块、译文约 5000 字以内——单次输出过大会被截断，整批作废）")
     else:
         hint = "本章已译完"
-    payload = {
-        "file": fname,
-        "total_chars": len(src),
-        "translated_blocks": valid,
-        "remaining_blocks": remaining,
-        "hint": hint,
-        "blocks": [
-            {"i": b["i"], "heading": b["heading"], "translated": b["i"] <= valid,
-             "chars": len(b["text"]), "text": b["text"] if b["i"] > valid else ""}
-            for b in blocks
-        ],
-    }
-    if missing:
-        payload["missing_titles"] = missing
-    return payload
+
+    def _mk(entries, deferred, note):
+        payload = {
+            "file": fname,
+            "total_chars": len(src),
+            "translated_blocks": valid,
+            "remaining_blocks": remaining,
+            "hint": hint + note,
+            "blocks": entries,
+        }
+        if missing:
+            payload["missing_titles"] = missing
+        if deferred:
+            payload["deferred_blocks"] = deferred
+        return payload
+
+    def _bytes(obj):
+        return len(json.dumps(obj, ensure_ascii=False).encode("utf-8"))
+
+    used = _bytes(_mk([], [], ""))
+    entries, deferred = [], []
+    for b in blocks[valid:]:
+        e = {"i": b["i"], "heading": b["heading"], "chars": len(b["text"]), "text": b["text"]}
+        need = _bytes(e) + 1
+        if entries and used + need > max_bytes:
+            deferred = [x["i"] for x in blocks[valid + len(entries):]]
+            break
+        entries.append(e)
+        used += need
+    note = ""
+    if deferred:
+        note = (f"\n⚠ 工具结果有 {RESULT_BUDGET_BYTES // 1000}KB 上限：本次只带了块 {entries[0]['i']}–{entries[-1]['i']} 的正文，"
+                f"块 {deferred[0]}–{deferred[-1]}（共 {len(deferred)} 块）未带。译完并提交本次各块后再调一次 get_blocks 即可取到后续块（已译块不再回传）。")
+    return _mk(entries, deferred, note)
 
 
 def tool_get_blocks(project, fname, worker=None):
     _safe_component(fname)
+    w = _norm_worker(worker)
+    st = _worker(w)
+    stop = _budget_stop(st)
+    if stop:  # 上下文已满：再装原文只会让每个后续请求更贵
+        _release_own_lock(st["book"], w)
+        return stop
     _log_activity("get_blocks", project, fname)
     payload = _blocks_payload(project, fname)
-    st = _worker(worker)
-    st["served"] += sum(b["chars"] for b in payload["blocks"] if not b["translated"])
+    text = json.dumps(payload, ensure_ascii=False)
+    st["ctx"] += len(text.encode("utf-8")) // 4
     payload["budget"] = _budget_info(st)
     return json.dumps(payload, ensure_ascii=False)
 
@@ -1097,9 +1210,18 @@ def tool_claim_and_load(project, worker=None):
     info = json.loads(claimed)
     info.pop("next", None)
     _log_activity("claim_load", project, info["claimed"])
-    info["context_pack"] = tool_context_pack(project, info["claimed"], w)
-    info["blocks"] = json.loads(tool_get_blocks(project, info["claimed"], w))
-    info["budget"] = info["blocks"].pop("budget")  # 计入本次载入的原文
+    pack = tool_context_pack(project, info["claimed"], w)
+    pack_bytes = len(json.dumps(pack, ensure_ascii=False).encode("utf-8"))
+    _worker(w)["ctx"] += pack_bytes // 4
+    info["context_pack"] = pack
+    # 整个结果必须落在客户端的字节上限内：术语包占多少，原文就只带多少
+    blocks_max = max(8000, RESULT_SAFE_BYTES - pack_bytes - 400)
+    payload = _blocks_payload(project, info["claimed"], blocks_max)
+    text = json.dumps(payload, ensure_ascii=False)
+    st = _worker(w)
+    st["ctx"] += len(text.encode("utf-8")) // 4
+    info["blocks"] = payload
+    info["budget"] = _budget_info(st)
     return json.dumps(info, ensure_ascii=False)
 
 
@@ -1115,6 +1237,7 @@ def tool_submit_translation(project, fname, blocks, worker=None):
         raise ToolError(f"原文不存在: {project}/原文/{fname}")
     _touch_lock(project, w)  # 提交即心跳：维持"一书一主"的活跃锁
     src_blocks = _split_blocks(_read_text(src_path))
+    _bump()  # 提交（无论结果）之后，相同的只读调用不再视为重复
     # 合并既有部分译文（前缀对齐 + 原文比对，防原文变更后错位复用）
     zh_path = _zh_path(project, fname)
     pairs, old_titles = _parse_existing_pairs(zh_path)
@@ -1140,7 +1263,6 @@ def tool_submit_translation(project, fname, blocks, worker=None):
             raise ToolError(f"第 {b['i']} 块既无 chinese 也无 title_zh")
         if chinese:
             zh_map[b["i"]] = chinese
-            st["served"] += len(chinese)
         elif b["i"] not in zh_map:
             raise ToolError(f"第 {b['i']} 块的 chinese 译文为空")
         if b["heading"] and title_zh:
@@ -1176,6 +1298,10 @@ def tool_submit_translation(project, fname, blocks, worker=None):
             msg += f"\n注意: 块 {held} 已提交但因前缀未连续暂未落盘，下次提交请包含它们"
         if missing:
             msg += f"\n缺标题: 块 {missing} 含标题但未给 title_zh，续译提交时请一并带上"
+        stop = _budget_stop(st, note=f"，本章已落盘 {covered}/{len(src_blocks)} 块，接班 worker 会从断点续译")
+        if stop:  # 章中轮换：上下文已满，剩下的块交给接班 worker（它从很小的上下文起步）
+            _release_own_lock(project, w)
+            msg += "\n" + stop
         return msg
     if missing:
         _set_doing(project, csv_name)
@@ -1207,6 +1333,10 @@ def tool_submit_translation(project, fname, blocks, worker=None):
             msg += "；本书 todo 清零，认领锁已清除"
         if suspicious:
             msg += f"\n数字锚点提示（多为误报，供人工抽查）: {len(suspicious)} 处，前5: " + " | ".join(s.strip()[:60] for s in suspicious[:5])
+        stop = _budget_stop(st)
+        if stop:  # 上下文已满：收尾指令直接附在 PASS 后面，省掉一次注定被拒的认领请求
+            _release_own_lock(project, w)
+            msg += "\n" + stop
         return msg
     # 结构违规：不回填 done，返回错误行供按行修复后重新 submit（幂等覆盖）
     errs = [ln for ln in report.splitlines() if ln.strip() and not ln.startswith("文件:")][:20]
@@ -1240,7 +1370,7 @@ TOOLS_SPEC = [
     },
     {
         "name": "claim_task",
-        "description": "认领项目首个 todo 章节（置 doing + 刷新认领锁）。返回章节文件名、剩余 todo 数、预算。并发 worker 各自调用即互斥。",
+        "description": "认领项目下一章（优先接管本书已有的断点章，否则取首个 todo；置 doing + 刷新认领锁）。返回章节文件名、剩余 todo 数、预算。并发 worker 各自调用即互斥。",
         "inputSchema": {
             "type": "object",
             "properties": {"project": {"type": "string"}, "worker": _WORKER_PARAM},
@@ -1249,7 +1379,7 @@ TOOLS_SPEC = [
     },
     {
         "name": "claim_and_load",
-        "description": "认领下一章并一次载入翻译所需全部上下文（claim_task + context_pack + get_blocks）。每章流程：本工具 → 直译 → submit_translation。",
+        "description": "认领下一章并一次载入翻译所需上下文（claim_task + context_pack + get_blocks）。每章流程：本工具 → 直译 → submit_translation。结果受 50KB 上限约束：长章只带前面若干块的正文，其余列入 deferred_blocks，提交后再取。",
         "inputSchema": {
             "type": "object",
             "properties": {"project": {"type": "string"}, "worker": _WORKER_PARAM},
@@ -1267,7 +1397,7 @@ TOOLS_SPEC = [
     },
     {
         "name": "get_blocks",
-        "description": "读取原文并分块返回（块约≤2.4KB）。已译块只留元信息、不带正文；只翻 remaining_blocks 中的块。",
+        "description": "读取原文并分块返回（块约≤2.4KB，单次结果≤50KB）。已译块不回传；只翻带正文的块，deferred_blocks 需提交后再取。",
         "inputSchema": {
             "type": "object",
             "properties": {"project": {"type": "string"}, "file": {"type": "string"}, "worker": _WORKER_PARAM},
@@ -1329,7 +1459,7 @@ def main():
                 result = {
                     "protocolVersion": pv,
                     "capabilities": {"tools": {"listChanged": False}},
-                    "serverInfo": {"name": "translate-mcp", "version": "1.1.0"},
+                    "serverInfo": {"name": "translate-mcp", "version": "1.2.0"},
                 }
             elif method == "ping":
                 result = {}
@@ -1338,24 +1468,34 @@ def main():
             elif method == "tools/call":
                 params = msg.get("params") or {}
                 name = params.get("name", "")
-                args = params.get("arguments") or {}
-                st = _worker(args.get("worker")) if isinstance(args, dict) else _worker(None)
+                args = params.get("arguments") if isinstance(params.get("arguments"), dict) else {}
+                st = _worker(args.get("worker"))
+                now = time.time()
                 # 已因熔断收尾的标签，其 batch_begin 是接班 worker 的入口：放行，由 batch_begin 清零计数
-                if _storming(st) and not (name == "batch_begin" and st.get("stopped")):
-                    st["stopped"] = True
-                    result = {"content": [{"type": "text", "text": _STORM_MSG}], "isError": True}
+                storm = _storming(st) and not (name == "batch_begin" and st.get("storm"))
+                verdict = None if storm else _pre_check(st, name, args, now)
+                if storm or verdict == "storm":
+                    first = not st.get("storm")  # 首次熔断给完整说明；其后同一失控响应里的调用只回短句，少占上下文
+                    st["storm"] = True
+                    result = {"content": [{"type": "text", "text": _STORM_MSG if first else _STORM_SHORT}], "isError": True}
+                elif verdict == "dup":
+                    st["same"].append(now)  # 被短路的重复同样计入连发：持续重复即升级为风暴
+                    result = {"content": [{"type": "text", "text": _DUP_MSG}]}
                 else:
+                    st["ctx"] += ROUND_TOKENS  # 这次调用对应一次模型请求，其输出会留在该 worker 的上下文里
+                    ver = _VER
                     try:
                         if name not in _DISPATCH:
                             raise ToolError(f"未知工具: {name}")
                         text = _DISPATCH[name](args)
                         result = {"content": [{"type": "text", "text": text}]}
+                        _note_ok(st, name, args, now, ver)
                     except ToolError as e:
                         if not e.redirect:
                             st["invalid"].append(time.time())
                         storm = _storming(st)
                         if storm:
-                            st["stopped"] = True
+                            st["storm"] = True
                         result = {"content": [{"type": "text", "text": _STORM_MSG if storm else f"错误: {e}"}], "isError": True}
             elif method in ("resources/list", "resources/templates/list"):
                 result = {"resources": []}
