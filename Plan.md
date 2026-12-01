@@ -11,11 +11,11 @@
 | 流水线阶段 | 核心指标 / 覆盖书目 | 产物规模 / 推进比率 | 关键结果与存储位置 |
 |:---|:---:|:---:|:---|
 | **阶段一：下载与选品 (Download & Sourcing)** | 全量 **1499** 本已 100% 下载封存 | **647** 本精选入库 / **852** 本已过滤(已有中译本) | 原书底库：1499 本全量封存 |
-| **阶段二：翻译执行 (Translation)** | **643** 完 / **4** 译 / **0** 待（共 647 本） | **17996** / 18179 篇（**303178.7** / 305862.2 KB）· **99.1%** | 译文产物：`翻译项目/<项目>/译文/*.zh-CN.md` |
-| **阶段三：独立审校 (Review & Audit)** | **457** 本已审 / **186** 本待审 | 覆盖精读 **457** 本（**71.1%** 基于已译完） | 审核报告：`翻译项目/<项目>/审核报告.md` |
-| **阶段四：出版打包 (EPUB Packaging)** | **639** 本已打包 / **4** 本待打包 | 交付标准双语 EPUB **639** 本（**99.4%** 基于已译完） | 最终出版：`翻译项目/<项目>/<书名>.epub` |
+| **阶段二：翻译执行 (Translation)** | **647** 完 / **0** 译 / **0** 待（共 647 本） | **18179** / 18179 篇（**305862.2** / 305862.2 KB）· **100.0%** | 译文产物：`翻译项目/<项目>/译文/*.zh-CN.md` |
+| **阶段三：独立审校 (Review & Audit)** | **457** 本已审 / **190** 本待审 | 覆盖精读 **457** 本（**70.6%** 基于已译完） | 审核报告：`翻译项目/<项目>/审核报告.md` |
+| **阶段四：出版打包 (EPUB Packaging)** | **639** 本已打包 / **8** 本待打包 | 交付标准双语 EPUB **639** 本（**98.8%** 基于已译完） | 最终出版：`翻译项目/<项目>/<书名>.epub` |
 
-> 📈 **全流程里程碑**：全量 **1499** 本原书已全部入库；精选 **647** 本无译本书目中，已有 **643** 本译完，**457** 本完成独立审校，**639** 本完成双语 EPUB 出版打包。
+> 📈 **全流程里程碑**：全量 **1499** 本原书已全部入库；精选 **647** 本无译本书目中，已有 **647** 本译完，**457** 本完成独立审校，**639** 本完成双语 EPUB 出版打包。
 
 ---
 
@@ -75,7 +75,7 @@
 | 50 | `anthony-trollope_the-dukes-children` | ✅ 已入库 | [✅ **100%**](翻译项目/anthony-trollope_the-dukes-children/译文) (80篇) | ⏳ 待审 | [📦 972KB](翻译项目/anthony-trollope_the-dukes-children/公爵的儿女.epub) | 已译完待审 |
 | 51 | `anthony-trollope_the-eustace-diamonds` | ✅ 已入库 | [✅ **100%**](翻译项目/anthony-trollope_the-eustace-diamonds/译文) (80篇) | ⏳ 待审 | [📦 1170KB](翻译项目/anthony-trollope_the-eustace-diamonds/尤斯塔斯钻石.epub) | 已译完待审 |
 | 52 | `anthony-trollope_the-small-house-at-allington` | ✅ 已入库 | [✅ **100%**](翻译项目/anthony-trollope_the-small-house-at-allington/译文) (60篇) | ⏳ 待审 | [📦 1086KB](翻译项目/anthony-trollope_the-small-house-at-allington/奥灵顿的小宅.epub) | 已译完待审 |
-| 53 | `anthony-trollope_the-way-we-live-now` | ✅ 已入库 | [🟡 57.0%](翻译项目/anthony-trollope_the-way-we-live-now/译文) (57/100) | — | — |  |
+| 53 | `anthony-trollope_the-way-we-live-now` | ✅ 已入库 | [✅ **100%**](翻译项目/anthony-trollope_the-way-we-live-now/译文) (100篇) | ⏳ 待审 | — | 已译完待审 |
 | 54 | `archibald-alexander_a-day-at-a-time` | ✅ 已入库 | [✅ **100%**](翻译项目/archibald-alexander_a-day-at-a-time/译文) (33篇) | [✅ 已审(A)](翻译项目/archibald-alexander_a-day-at-a-time/审核报告.md) | [📦 197KB](翻译项目/archibald-alexander_a-day-at-a-time/一天一天地过.epub) | A 优秀 | 全书 33 篇 235 个双语块实现 100% 严密同位对照，… |
 | 55 | `arnold-bennett_riceyman-steps` | ✅ 已入库 | [✅ **100%**](翻译项目/arnold-bennett_riceyman-steps/译文) (54篇) | ⏳ 待审 | [📦 476KB](翻译项目/arnold-bennett_riceyman-steps/莱斯门台阶.epub) | 已译完待审 |
 | 56 | `arnold-bennett_the-grand-babylon-hotel` | ✅ 已入库 | [✅ **100%**](翻译项目/arnold-bennett_the-grand-babylon-hotel/译文) (30篇) | [✅ 已审(C)](翻译项目/arnold-bennett_the-grand-babylon-hotel/审核报告.md) | [📦 356KB](翻译项目/arnold-bennett_the-grand-babylon-hotel/The Grand Babylon Hotel.epub) | C 需关注 | 全书 30 章 / 483 块已逐块中英对照精读完毕，译文语… |
@@ -129,7 +129,7 @@
 | 104 | `charles-babbage_passages-from-the-life-of-a-philosopher` | ✅ 已入库 | [✅ **100%**](翻译项目/charles-babbage_passages-from-the-life-of-a-philosopher/译文) (42篇) | ⏳ 待审 | [📦 643KB](翻译项目/charles-babbage_passages-from-the-life-of-a-philosopher/Passages from the Life of a Philosopher.epub) | 已译完待审 |
 | 105 | `charles-beaumont_short-fiction` | ✅ 已入库 | [✅ **100%**](翻译项目/charles-beaumont_short-fiction/译文) (3篇) | [✅ 已审(A)](翻译项目/charles-beaumont_short-fiction/审核报告.md) | [📦 74KB](翻译项目/charles-beaumont_short-fiction/鲍蒙特短篇集.epub) | A 优秀 | 全书三篇译文整体质量极其优秀，无语义错配、无整段漏译、无章末截… |
 | 106 | `charles-kingsley_hypatia` | ✅ 已入库 | [✅ **100%**](翻译项目/charles-kingsley_hypatia/译文) (30篇) | [✅ 已审(B)](翻译项目/charles-kingsley_hypatia/审核报告.md) | [📦 875KB](翻译项目/charles-kingsley_hypatia/希帕蒂娅.epub) | B 良好 | 译文信达雅俱佳，无错配、漏译、截断等硬伤；主要问题集中在人名/… |
-| 107 | `charles-robert-maturin_melmoth-the-wanderer` | ✅ 已入库 | [🟡 37.7%](翻译项目/charles-robert-maturin_melmoth-the-wanderer/译文) (11/39) | — | — | 翻译中 (done 11/39) |
+| 107 | `charles-robert-maturin_melmoth-the-wanderer` | ✅ 已入库 | [✅ **100%**](翻译项目/charles-robert-maturin_melmoth-the-wanderer/译文) (39篇) | ⏳ 待审 | — | 已译完待审 |
 | 108 | `charles-w-chesnutt_the-conjure-woman` | ✅ 已入库 | [✅ **100%**](翻译项目/charles-w-chesnutt_the-conjure-woman/译文) (12篇) | [✅ 已审(A)](翻译项目/charles-w-chesnutt_the-conjure-woman/审核报告.md) | [📦 258KB](翻译项目/charles-w-chesnutt_the-conjure-woman/The Conjure Woman.epub) | A 优秀（出版预备级） | > 全书 12 个文件、531 个对照块结构完备… |
 | 109 | `charles-w-chesnutt_the-marrow-of-tradition` | ✅ 已入库 | [✅ **100%**](翻译项目/charles-w-chesnutt_the-marrow-of-tradition/译文) (38篇) | ⏳ 待审 | [📦 433KB](翻译项目/charles-w-chesnutt_the-marrow-of-tradition/传统的骨髓.epub) | 已译完待审 |
 | 110 | `charlotte-m-yonge_the-clever-woman-of-the-family` | ✅ 已入库 | [✅ **100%**](翻译项目/charlotte-m-yonge_the-clever-woman-of-the-family/译文) (30篇) | ⏳ 待审 | [📦 865KB](翻译项目/charlotte-m-yonge_the-clever-woman-of-the-family/家中的聪明女人.epub) | 已译完待审 |
@@ -310,7 +310,7 @@
 | 285 | `h-beam-piper_four-day-planet` | ✅ 已入库 | [✅ **100%**](翻译项目/h-beam-piper_four-day-planet/译文) (22篇) | [✅ 已审](翻译项目/h-beam-piper_four-day-planet/审核报告.md) | [📦 293KB](翻译项目/h-beam-piper_four-day-planet/四日行星.epub) | 良好（准优秀 / A- 级，出版基准良好） | 全书 22 篇译稿气韵饱满硬… |
 | 286 | `h-beam-piper_little-fuzzy` | ✅ 已入库 | [✅ **100%**](翻译项目/h-beam-piper_little-fuzzy/译文) (17篇) | [✅ 已审(B)](翻译项目/h-beam-piper_little-fuzzy/审核报告.md) | [📦 296KB](翻译项目/h-beam-piper_little-fuzzy/小毛绒.epub) | B 良好 | 全书 332 个双语块语义完整对应、无漏译错配无截断，术语表执… |
 | 287 | `h-beam-piper_murder-in-the-gunroom` | ✅ 已入库 | [✅ **100%**](翻译项目/h-beam-piper_murder-in-the-gunroom/译文) (22篇) | [✅ 已审(B)](翻译项目/h-beam-piper_murder-in-the-gunroom/审核报告.md) | [📦 357KB](翻译项目/h-beam-piper_murder-in-the-gunroom/Murder in the Gunroom.epub) | B 良好（合格可出版，需针对关键破案时间线定向整改） | 全书 21 章及题… |
-| 288 | `h-beam-piper_short-fiction` | ✅ 已入库 | [🟡 84.1%](翻译项目/h-beam-piper_short-fiction/译文) (23/28) | — | — |  |
+| 288 | `h-beam-piper_short-fiction` | ✅ 已入库 | [✅ **100%**](翻译项目/h-beam-piper_short-fiction/译文) (28篇) | ⏳ 待审 | — | 已译完待审 |
 | 289 | `h-beam-piper_space-viking` | ✅ 已入库 | [✅ **100%**](翻译项目/h-beam-piper_space-viking/译文) (27篇) | [✅ 已审(B)](翻译项目/h-beam-piper_space-viking/审核报告.md) | [📦 355KB](翻译项目/h-beam-piper_space-viking/太空维京.epub) | B 良好 | 全篇忠实完整、数据层近乎零瑕，仅若干专名跨章异译与术语定名微漂… |
 | 290 | `h-beam-piper_the-cosmic-computer` | ✅ 已入库 | [✅ **100%**](翻译项目/h-beam-piper_the-cosmic-computer/译文) (22篇) | [✅ 已审(B)](翻译项目/h-beam-piper_the-cosmic-computer/审核报告.md) | [📦 338KB](翻译项目/h-beam-piper_the-cosmic-computer/The Cosmic Computer.epub) | B 良好 | 全书 22 章 378 块逐块精读，中英段落三方对齐零缺失、数… |
 | 291 | `h-beam-piper_uller-uprising` | ✅ 已入库 | [✅ **100%**](翻译项目/h-beam-piper_uller-uprising/译文) (17篇) | [✅ 已审(A)](翻译项目/h-beam-piper_uller-uprising/审核报告.md) | [📦 289KB](翻译项目/h-beam-piper_uller-uprising/乌勒尔起义.epub) | A 优秀 | 全书 17 篇译文达到极高水准的出版级品质，精准再现了 H·比… |
@@ -659,7 +659,7 @@
 | 634 | `william-morris_the-house-of-the-wolfings` | ✅ 已入库 | [✅ **100%**](翻译项目/william-morris_the-house-of-the-wolfings/译文) (33篇) | [✅ 已审(A)](翻译项目/william-morris_the-house-of-the-wolfings/审核报告.md) | [📦 389KB](翻译项目/william-morris_the-house-of-the-wolfings/沃尔夫家族之屋.epub) | A 优秀（出版预备级） | 全书各章节经分卷 100% 逐段逐句对照全景精读… |
 | 635 | `william-morris_the-roots-of-the-mountains` | ✅ 已入库 | [✅ **100%**](翻译项目/william-morris_the-roots-of-the-mountains/译文) (60篇) | [✅ 已审(B)](翻译项目/william-morris_the-roots-of-the-mountains/审核报告.md) | [📦 682KB](翻译项目/william-morris_the-roots-of-the-mountains/The Roots of the Mountains.epub) | B 良好 | 语义准确、无错配漏译、文笔古雅流畅（半文半白语体把握到位），主… |
 | 636 | `william-morris_the-sundering-flood` | ✅ 已入库 | [✅ **100%**](翻译项目/william-morris_the-sundering-flood/译文) (68篇) | [✅ 已审(A)](翻译项目/william-morris_the-sundering-flood/审核报告.md) | [📦 424KB](翻译项目/william-morris_the-sundering-flood/群山之根.epub) | A 优秀（出版预备级） | 全书各章节经分卷 100% 逐段逐句对照全景精读… |
-| 637 | `william-morris_the-water-of-the-wondrous-isles` | ✅ 已入库 | [🟡 9.2%](翻译项目/william-morris_the-water-of-the-wondrous-isles/译文) (9/116) | — | — |  |
+| 637 | `william-morris_the-water-of-the-wondrous-isles` | ✅ 已入库 | [✅ **100%**](翻译项目/william-morris_the-water-of-the-wondrous-isles/译文) (116篇) | ⏳ 待审 | — | 已译完待审 |
 | 638 | `william-morris_the-well-at-the-worlds-end` | ✅ 已入库 | [✅ **100%**](翻译项目/william-morris_the-well-at-the-worlds-end/译文) (123篇) | ⏳ 待审 | [📦 916KB](翻译项目/william-morris_the-well-at-the-worlds-end/群山之根.epub) | 已译完待审 |
 | 639 | `william-wollaston_the-religion-of-nature-delineated` | ✅ 已入库 | [✅ **100%**](翻译项目/william-wollaston_the-religion-of-nature-delineated/译文) (14篇) | ⏳ 待审 | [📦 603KB](翻译项目/william-wollaston_the-religion-of-nature-delineated/The Religion of Nature Delineated.epub) | 已译完待审 |
 | 640 | `william-wycherley_the-country-wife` | ✅ 已入库 | [✅ **100%**](翻译项目/william-wycherley_the-country-wife/译文) (10篇) | [✅ 已审(B)](翻译项目/william-wycherley_the-country-wife/审核报告.md) | [📦 170KB](翻译项目/william-wycherley_the-country-wife/乡村妻子.epub) | B 良好 | 全剧译文才力雄健、神采飞扬，将 17 世纪王政复辟喜剧的市井机… |
@@ -670,7 +670,7 @@
 | 645 | `zitkala-sa_american-indian-stories` | ✅ 已入库 | [✅ **100%**](翻译项目/zitkala-sa_american-indian-stories/译文) (13篇) | [✅ 已审(A)](翻译项目/zitkala-sa_american-indian-stories/审核报告.md) | [📦 160KB](翻译项目/zitkala-sa_american-indian-stories/美国印第安故事.epub) | A 优秀 | 全书译文文笔极其优美流畅、文学性与情感充沛，达科他神话色彩与反… |
 | 646 | `zitkala-sa_old-indian-legends` | ✅ 已入库 | [✅ **100%**](翻译项目/zitkala-sa_old-indian-legends/译文) (15篇) | [✅ 已审(A)](翻译项目/zitkala-sa_old-indian-legends/审核报告.md) | [📦 93KB](翻译项目/zitkala-sa_old-indian-legends/古老印第安传说.epub) | A 优秀 | 全书译笔统一、忠实且富于口头文学韵味，术语表执行到位（达科他语… |
 | 647 | `zofia-nalkowska_women_michael-henry-dziewicki` | ✅ 已入库 | [✅ **100%**](翻译项目/zofia-nalkowska_women_michael-henry-dziewicki/译文) (4篇) | [✅ 已审(C)](翻译项目/zofia-nalkowska_women_michael-henry-dziewicki/审核报告.md) | [📦 292KB](翻译项目/zofia-nalkowska_women_michael-henry-dziewicki/女人们.epub) | C 需关注 | 已译部分语言质量良好，但三篇均有成段漏译（全书约 3,700… |
-| | **合计 (647 本精选)** | **100% 下载** | **17996/18179 篇 (99.1%)** | **457 本完成** | **639 本完成** | 全流程四阶段闭环 |
+| | **合计 (647 本精选)** | **100% 下载** | **18179/18179 篇 (100.0%)** | **457 本完成** | **639 本完成** | 全流程四阶段闭环 |
 
 ---
 

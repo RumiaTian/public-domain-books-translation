@@ -1,0 +1,123 @@
+## LXXXIII Melmotte Again at the House / 梅尔莫特重返下议院
+===Original===
+
+On that Thursday afternoon it was known everywhere that there was to be a general ruin of all the Melmotte affairs. As soon as Cohenlupe had gone, no man doubted. The City men who had not gone to the dinner prided themselves on their foresight, as did also the politicians who had declined to meet the Emperor of China at the table of the suspected financier. They who had got up the dinner and had been instrumental in taking the Emperor to the house in Grosvenor Square, and they also who had brought him forward at Westminster and had fought his battle for him, were aware that they would have to defend themselves against heavy attacks. No one now had a word to say in his favour, or a doubt as to his guilt. The Grendalls had retired altogether out of town, and were no longer even heard of. Lord Alfred had not been seen since the day of the dinner. The Duchess of Albury, too, went into the country some weeks earlier than usual, quelled, as the world said, by the general Melmotte failure. But this departure had not as yet taken place at the time at which we have now arrived.
+
+===Chinese===
+
+到了那个星期四下午，满城人尽皆知梅尔莫特的全部摊子就要彻底崩盘了。科恩卢普一逃，再无半个人怀疑。当初没去赴晚宴的金融城商贾们无不自夸有先见之明，当初婉拒在那个可疑金融家的餐桌上陪中国皇帝吃饭的政客们也同样得意洋洋。而那些当初操办晚宴、促成中国皇帝驾临格罗夫纳广场宅邸的人，以及当初在威斯敏斯特推举他出马、替他摇旗呐喊打选战的人，眼下都心里有数，非得做好准备抵挡四面八方射来的猛烈炮火不可。如今再没有谁肯替他说半句好话，也再没有谁怀疑他有罪。格伦代尔一家已彻底躲出伦敦城，连半点音讯也听不见了。阿尔弗雷德勋爵自打晚宴那天起便再未露过面。就连奥尔伯里公爵夫人（Duchess of Albury）也比往年提前几星期回了乡下，世人皆说她是被梅尔莫特这场大崩盘吓破了胆。不过在咱们眼下叙事的这一刻，这位公爵夫人尚未动身。
+
+===Original===
+
+When the Speaker took his seat in the House, soon after four o’clock, there were a great many members present, and a general feeling prevailed that the world was more than ordinarily alive because of Melmotte and his failures. It had been confidently asserted throughout the morning that he would be put upon his trial for forgery in reference to the purchase of the Pickering property from Mr. Longestaffe, and it was known that he had not as yet shown himself anywhere on this day. People had gone to look at the house in Grosvenor Square﻿—not knowing that he was still living in Mr. Longestaffe’s house in Bruton Street, and had come away with the impression that the desolation of ruin and crime was already plainly to be seen upon it. “I wonder where he is,” said Mr. Lupton to Mr. Beauchamp Beauclerk in one of the lobbies of the House.
+“They say he hasn’t been in the City all day. I suppose he’s in Longestaffe’s house. That poor fellow has got it heavy all round. The man has got his place in the country and his house in town. There’s Nidderdale. I wonder what he thinks about it all.”
+“This is awful;﻿—ain’t it?” said Nidderdale.
+“It might have been worse, I should say, as far as you are concerned,” replied Mr. Lupton.
+“Well, yes. But I’ll tell you what, Lupton. I don’t quite understand it all yet. Our lawyer said three days ago that the money was certainly there.”
+“And Cohenlupe was certainly here three days ago,” said Lupton;﻿—“but he isn’t here now. It seems to me that it has just happened in time for you.” Lord Nidderdale shook his head and tried to look very grave.
+
+===Chinese===
+
+下午刚过四点议长坐上议长席时，议事厅里已济济一堂，大伙儿都觉着只因梅尔莫特和他的崩盘，这世道比平日热闹刺激得多。整个上午外头言之凿凿地盛传他即将因向朗斯托夫先生收购皮克林庄园一案中的伪造行为受审，而且人人都听说他今天至今尚未在任何地方露过面。好些人特意跑去格罗夫纳广场那栋大宅外头张望——压根不知他至今还住在布鲁顿街朗斯托夫先生的宅子里——回来时一个个深信那栋房子上早已明明白白写满了败亡与罪愆的荒凉。「真不知他躲哪儿去了，」勒普顿先生在下议院一处门厅里对比彻姆·博克莱克先生（Mr. Beauchamp Beauclerk）说道。
+「听说他整天没去金融城。我想他多半窝在朗斯托夫家里吧。那可怜老兄真是里里外外挨了个遍。他乡下的庄园和城里的宅子全攥在那人手里呢。那不是尼德代尔嘛。不知他心里眼下作何感想。」
+「这事真叫人毛骨悚然；——不是吗？」尼德代尔凑过来道。
+「照我说，单论你这一头，原本还可能更糟呢，」勒普顿先生答道。
+「嗯，是啊。不过我跟你说实话，勒普顿。我至今还没完全理出头绪。三天前咱们家律师还说那笔钱千真万确在账上呢。」
+「三天前科恩卢普也千真万确还在伦敦呢，」勒普顿说道；——「可眼下他不在了。依我看，这事爆得正是时候，刚好救了你。」尼德代尔勋爵摇摇头，竭力摆出一副凝重神色。
+
+===Original===
+
+“There’s Brown,” said Sir Orlando Drought, hurrying up to the commercial gentleman whose mistakes about finance Mr. Melmotte on a previous occasion had been anxious to correct. “He’ll be able to tell us where he is. It was rumoured, you know, an hour ago, that he was off to the continent after Cohenlupe.” But Mr. Brown shook his head. Mr. Brown didn’t know anything. But Mr. Brown was very strongly of opinion that the police would know all that there was to be known about Mr. Melmotte before this time on the following day. Mr. Brown had been very bitter against Melmotte since that memorable attack made upon him in the House.
+Even ministers as they sat to be badgered by the ordinary question-mongers of the day were more intent upon Melmotte than upon their own defence. “Do you know anything about it?” asked the Chancellor of the Exchequer of the Secretary of State for the Home Department.
+“I understand that no order has been given for his arrest. There is a general opinion that he has committed forgery; but I doubt whether they’ve got their evidence together.”
+“He’s a ruined man, I suppose,” said the Chancellor.
+“I doubt whether he ever was a rich man. But I’ll tell you what;﻿—he has been about the grandest rogue we’ve seen yet. He must have spent over a hundred thousand pounds during the last twelve months on his personal expenses. I wonder how the Emperor will like it when he learns the truth.” Another minister sitting close to the Secretary of State was of opinion that the Emperor of China would not care half so much about it as our own First Lord of the Treasury.
+
+===Chinese===
+
+「布朗在那儿，」奥兰多·德劳特爵士说着快步迎向那位商界绅士——此前梅尔莫特先生曾急切想要纠正他财政上的谬误，「他准知道人在哪儿。一个钟头前外头还传，说他追着科恩卢普逃去欧洲大陆了呢。」可布朗先生摇了摇头。布朗先生什么也不知道。不过布朗先生十分笃定地认为，明天这时候之前警方定会把梅尔莫特先生的底细摸个一清二楚。自打议会里那场难忘的当众发难之后，布朗先生对梅尔莫特一直恨之入骨。
+就连内阁大臣们坐在席上应付日常那些专挑刺的质询议员时，心思也全在梅尔莫特身上，远胜过替自己辩护。「你知道什么内情吗？」财政大臣转头问内政大臣。
+「据我所知，尚未签发逮捕令。大伙儿普遍认定他犯了伪造罪；不过我怀疑他们还没凑齐证据。」
+「想来他已经彻底破产了，」财政大臣说。
+「我怀疑他压根从未真正阔过。不过我跟你说；——他算得上咱们迄今见过的最气派的巨骗。过去十二个月里光个人排场他就花掉了十万多英镑。真不知那位皇帝得知真相后会作何感想。」坐在内政大臣身旁的另一位大臣则认为，中国皇帝对此的在意程度，怕是连咱们自家第一财政大臣的一半也不及。
+
+===Original===
+
+At this moment there came a silence over the House which was almost audible. They who know the sensation which arises from the continued hum of many suppressed voices will know also how plain to the ear is the feeling caused by the discontinuance of the sound. Everybody looked up, but everybody looked up in perfect silence. An Undersecretary of State had just got upon his legs to answer a most indignant question as to an alteration of the colour of the facings of a certain regiment, his prepared answer to which, however, was so happy as to allow him to anticipate quite a little triumph. It is not often that such a Godsend comes in the way of an undersecretary; and he was intent upon his performance. But even he was startled into momentary oblivion of his well-arranged point. Augustus Melmotte, the member for Westminster, was walking up the centre of the House.
+
+===Chinese===
+
+就在这一刻，整个下议院骤然陷入一片几乎听得见呼吸的寂静。凡是体会过压低嗓音交头接耳汇成的持续嗡嗡声的人，定然也知道那嗡嗡声戛然而止时在耳畔引起的震撼有多么分明。所有人齐刷刷抬起头，却个个屏息静气、鸦雀无声。一位副国务卿方才刚站起身，正准备回答一条关于某兵团军服翻领改色的义愤质询——他事先备好的答词妙不可言，正盘算着借此博得一小场满堂彩。这等天赐良机可不常落到副国务卿头上；他原本一门心思准备大显身手。可就连他此刻也惊得一时忘却了精心排练的妙语。威斯敏斯特议员奥古斯塔斯·梅尔莫特，正沿着议事厅中央通道大步走来。
+
+===Original===
+
+He had succeeded by this time in learning so much of the forms of the House as to know what to do with his hat﻿—when to wear it, and when to take it off﻿—and how to sit down. As he entered by the door facing the Speaker, he wore his hat on one side of his head, as was his custom. Much of the arrogance of his appearance had come from this habit, which had been adopted probably from a conviction that it added something to his powers of self-assertion. At this moment he was more determined than ever that no one should trace in his outer gait or in any feature of his face any sign of that ruin which, as he well knew, all men were anticipating. Therefore, perhaps, his hat was a little more cocked than usual, and the lapels of his coat were thrown back a little wider, displaying the large jewelled studs which he wore in his shirt; and the arrogance conveyed by his mouth and chin was specially conspicuous. He had come down in his brougham, and as he had walked up Westminster Hall and entered the House by the private door of the members, and then made his way in across the great lobby and between the doorkeepers﻿—no one had spoken a word to him. He had of course seen many whom he had known. He had indeed known nearly all whom he had seen;﻿—but he had been aware, from the beginning of this enterprise of the day, that men would shun him, and that he must bear their cold looks and colder silence without seeming to notice them. He had schooled himself to the task, and he was now performing it. It was not only that he would have to move among men without being noticed, but that he must endure to pass the whole evening in the same plight. But he was resolved, and he was now doing it. He bowed to the Speaker with more than usual courtesy, raising his hat with more than usual care, and seated himself, as usual, on the third opposition-bench, but with more than his usual fling. He was a big man, who always endeavoured to make an effect by deportment, and was therefore customarily conspicuous in his movements. He was desirous now of being as he was always, neither more nor less demonstrative;﻿—but, as a matter of course, he exceeded; and it seemed to those who looked at him that there was a special impudence in the manner in which he walked up the House and took his seat. The Undersecretary of State, who was on his legs, was struck almost dumb, and his morsel of wit about the facings was lost to Parliament forever.
+
+===Chinese===
+
+到这时候，他总算把下议院的规矩学了个七七八八，晓得帽子该怎么戴、何时戴、何时摘——以及怎么落座。他从正对议长席的大门迈进来时，照旧把帽子歪扣在一侧脑袋上。他平日那副不可一世的派头，大半正是靠这习惯衬出来的——多半是他笃信这么歪戴帽子能替自己添上几分气势。此刻他比任何时候都更铁了心，绝不让半个人从他走路的步态或脸上任何一丝神情里窥出半分大祸临头的迹象——尽管他再清楚不过，满屋子人正盼着看他完蛋。兴许正因如此，他的帽子比平日歪得更斜了些，外套翻领敞得更开了些，露出衬衫上那几颗硕大的宝石袖扣与胸钉；嘴角与下巴透出的那股傲慢也格外扎眼。他是乘四轮马车来的，穿过威斯敏斯特大厅、打议员专用边门进了议院，又穿过宽敞的门厅、走过守门人中间——一路上没一个人同他搭半句话。他自然撞见许多熟面孔。事实上，他撞见的几乎全是他认识的人；——可打从今儿决定出门这一刻起，他便早有心理准备：人们会躲着他走，他必须硬生生受下那些冷眼与更冰冷的沉默，还要装作浑然不觉。他早已把自己调教好了，此刻正一板一眼地演着这出戏。他不仅得在人群里穿行而无人理睬，还得硬着头皮在这般境地里熬过一整晚。可他既已打定主意，便照办不误。他朝议长鞠了一躬，礼数比往常更周全，摘帽的动作也比往常更考究，随即照旧坐上反对党第三排长凳，只是落座时比往常更重重一甩衣摆。他本就是个块头硕大的汉子，向来爱靠举止做派压人一头，因此一举一动向来招摇醒目。此刻他本想表现得跟平日一般无二，既不多一分也不少一分；——可偏偏事与愿违，过犹不及；在旁观者眼里，他走过议事厅并落座的整套架势简直透着一股蓄意的厚颜无耻。那位正站着发言的副国务卿惊得几乎哑口无言，他那段关于军服翻领的绝妙机锋就此永远湮没在议会史中了。
+
+===Original===
+
+That unfortunate young man, Lord Nidderdale, occupied the seat next to that on which Melmotte had placed himself. It had so happened three or four times since Melmotte had been in the House, as the young lord, fully intending to marry the Financier’s daughter, had resolved that he would not be ashamed of his father-in-law. He had understood that countenance of the sort which he as a young aristocrat could give to the man of millions who had risen no one knew whence, was part of the bargain in reference to the marriage, and he was gifted with a mingled honesty and courage which together made him willing and able to carry out his idea. He had given Melmotte little lessons as to ordinary forms of the House, and had done what in him lay to earn the money which was to be forthcoming. But it had become manifest both to him and to his father during the last two days﻿—very painfully manifest to his father﻿—that the thing must be abandoned. And if so﻿—then why should he be any longer gracious to Melmotte? And, moreover, though he had been ready to be courteous to a very vulgar and a very disagreeable man, he was not anxious to extend his civilities to one who, as he was now assured, had been certainly guilty of forgery. But to get up at once and leave his seat because Melmotte had placed himself by his side, did not suit the turn of his mind. He looked round to his neighbour on the right, with a half-comic look of misery, and then prepared himself to bear his punishment, whatever it might be.
+
+===Chinese===
+
+那个倒霉的年轻人尼德代尔勋爵，偏巧就坐在梅尔莫特落座的邻位。打从梅尔莫特进议院以来，两人这么并肩坐过三四回——那时年轻贵族一心打算娶这位金融家的女儿，早已打定主意绝不嫌弃岳父丢人。他心里明白，自己身为年轻贵族所能给予这位不知打哪儿冒出来的百万富翁的体面撑腰，本就是这门婚事交易里的一部分；况且他天生既有几分实诚又颇有胆气，恰好愿把这买卖做到底。他曾私下教过梅尔莫特几手下议院的寻常规矩，竭尽所能去挣那笔眼看就要到手的陪嫁。然而过去两天里，无论他还是他父亲都已看得清清楚楚——在他父亲看来尤其痛心疾首——这门亲事非吹不可。既然如此——他又何必再对梅尔莫特和颜悦色？更何况，他虽愿意对一个极其粗俗讨厌的人客客气气，却绝不愿把这份礼貌施舍给一个他如今确信无疑犯下了伪造罪的罪犯。不过，只因梅尔莫特坐到自己身旁便立刻起身避席，倒也实在不符合他的性子。他转头朝右边的邻座投去一个半滑稽、半苦相的眼神，随即做好准备，硬着头皮承受这场煎熬。
+
+===Original===
+
+“Have you been up with Marie today?” said Melmotte.
+“No;﻿—I’ve not,” replied the lord.
+“Why don’t you go? She’s always asking about you now. I hope we shall be in our own house again next week, and then we shall be able to make you comfortable.”
+Could it be possible that the man did not know that all the world was united in accusing him of forgery? “I’ll tell you what it is,” said Nidderdale. “I think you had better see my governor again, Mr. Melmotte.”
+“There’s nothing wrong, I hope.”
+“Well;﻿—I don’t know. You’d better see him. I’m going now. I only just came down to enter an appearance.” He had to cross Melmotte on his way out, and as he did so Melmotte grasped him by the hand. “Good night, my boy,” said Melmotte quite aloud﻿—in a voice much louder than that which members generally allow themselves for conversation. Nidderdale was confused and unhappy; but there was probably not a man in the House who did not understand the whole thing. He rushed down through the gangway and out through the doors with a hurried step, and as he escaped into the lobby he met Lionel Lupton, who, since his little conversation with Mr. Beauclerk, had heard further news.
+“You know what has happened, Nidderdale?”
+“About Melmotte, you mean?”
+“Yes, about Melmotte,” continued Lupton. “He has been arrested in his own house within the last half-hour on a charge of forgery.”
+“I wish he had,” said Nidderdale, “with all my heart. If you go in you’ll find him sitting there as large as life. He has been talking to me as though everything were all right.”
+“Compton was here not a moment ago, and said that he had been taken under a warrant from the Lord Mayor.”
+“The Lord Mayor is a member and had better come and fetch his prisoner himself. At any rate he’s there. I shouldn’t wonder if he wasn’t on his legs before long.”
+
+===Chinese===
+
+「今天去看过玛丽了吗？」梅尔莫特问道。
+「没有；——没去，」贵族答道。
+「怎么不去呢？她眼下整天念叨你呢。但愿下星期咱们就能搬回自家大宅，到时候就能好好款待你了。」
+这人难道真不知道全天下都异口同声指控他犯了伪造罪不成？「我跟你说实话吧，」尼德代尔说道，「梅尔莫特先生，我看您最好再去见见我家老爷子。」
+「但愿没出什么岔子吧。」
+「这个嘛；——我也说不好。您最好去见见他。我这就走了。我过来只是露个面点个卯。」他出去时须得从梅尔莫特身前迈过，就在他迈步之际，梅尔莫特一把攥住了他的手。「晚安，我的好孩子，」梅尔莫特大声说道——嗓门比议员们平日交谈时容许的音量大出不知多少。尼德代尔局促不安、狼狈不堪；而全议院上下怕是没半个人看不透这一出好戏。他三步并作两步冲下过道、疾步闪出门外，逃进门厅时迎面撞上了莱昂内尔·勒普顿——后者打从刚才跟博克莱克先生聊完后，又听到了新消息。
+「你知道出什么事了吗，尼德代尔？」
+「你是说梅尔莫特？」
+「对，就是梅尔莫特，」勒普顿接道，「就在最近半个钟头里，他在自己家里因伪造罪被捕了。」
+「我倒真巴不得他被捕呢，」尼德代尔说，「打心底里盼着。你要是进厅里瞧一眼，准看见他大模大样坐在那儿呢。刚才他还跟我有说有笑，活像一切太平无事。」
+「康普顿（Compton）刚才还在这儿呢，信誓旦旦说他已经被伦敦市长签发的拘票抓走了。」
+「伦敦市长自己也是议员，最好亲自进来抓他的囚犯。横竖人就在里头坐着。搞不好过不了多久他还要站起来发言呢。」
+
+===Original===
+
+Melmotte kept his seat steadily till seven, at which hour the House adjourned till nine. He was one of the last to leave, and then with a slow step﻿—with almost majestic steps﻿—he descended to the dining-room and ordered his dinner. There were many men there, and some little difficulty about a seat. No one was very willing to make room for him. But at last he secured a place, almost jostling some unfortunate who was there before him. It was impossible to expel him﻿—almost as impossible to sit next him. Even the waiters were unwilling to serve him;﻿—but with patience and endurance he did at last get his dinner. He was there in his right, as a member of the House of Commons, and there was no ground on which such service as he required could be refused to him. It was not long before he had the table all to himself. But of this he took no apparent notice. He spoke loudly to the waiters and drank his bottle of champagne with much apparent enjoyment. Since his friendly intercourse with Nidderdale no one had spoken to him, nor had he spoken to any man. They who watched him declared among themselves that he was happy in his own audacity;﻿—but in truth he was probably at that moment the most utterly wretched man in London. He would have better studied his personal comfort had he gone to his bed, and spent his evening in groans and wailings. But even he, with all the world now gone from him, with nothing before him but the extremest misery which the indignation of offended laws could inflict, was able to spend the last moments of his freedom in making a reputation at any rate for audacity. It was thus that Augustus Melmotte wrapped his toga around him before his death!
+
+===Chinese===
+
+梅尔莫特稳稳坐在席上直到七点——七点钟下议院休会至九点。他是最后一批起身离席的人之一，随后迈着沉缓的步子——几乎是威风凛凛的步子——走下楼进餐厅点了晚餐。餐厅里人很多，找座位颇费了些周折。没半个人乐意替他腾地方。不过他最终还是占了个座，差点把先坐在那儿的某位倒霉蛋挤下去。既没法把他撵出去——也没法安安稳稳坐在他身旁。连侍者都不大情愿伺候他；——但凭着耐心与硬扛，他总算吃上了晚餐。他身为下议院议员，坐在这儿名正言顺，没人有理由拒绝他点菜。没过多久，整张餐桌便只剩他孤家寡人一个。对此他却视若无睹。他高声使唤着侍者，喝着那一瓶香槟，神情瞧着惬意得很。自打方才与尼德代尔那场「亲切寒暄」之后，再没一个人同他说话，他也没同任何人搭腔。旁观的人私底下议论纷纷，都说他厚颜无耻得自得其乐；——可实情却是，那一刻他多半是全伦敦最凄惨绝望的人。若论自己舒坦，他大可早早回家钻进被窝，整夜哀号痛哭。然而就连他这号人物，在全世界都已弃他而去、面前只剩触犯国法即将招致的最惨烈惩罚之际，依然能把自由的最后时刻全用来博取一个胆大包天的名声。奥古斯塔斯·梅尔莫特便是这样在临终前整理好自己的罗马长袍的！
+
+===Original===
+
+He went from the dining-room to the smoking-room, and there, taking from his pocket a huge case which he always carried, proceeded to light a cigar about eight inches long. Mr. Brown, from the City, was in the room, and Melmotte, with a smile and a bow, offered Mr. Brown one of the same. Mr. Brown was a short, fat, round little man, over sixty, who was always endeavouring to give to a somewhat commonplace set of features an air of importance by the contraction of his lips and the knitting of his brows. It was as good as a play to see Mr. Brown jumping back from any contact with the wicked one, and putting on a double frown as he looked at the impudent sinner. “You needn’t think so much, you know, of what I said the other night. I didn’t mean any offence.” So spoke Melmotte, and then laughed with a loud, hoarse laugh, looking round upon the assembled crowd as though he were enjoying his triumph.
+He sat after that and smoked in silence. Once again he burst out into a laugh, as though peculiarly amused with his own thoughts;﻿—as though he were declaring to himself with much inward humour that all these men around him were fools for believing the stories which they had heard; but he made no further attempt to speak to anyone. Soon after nine he went back again into the House, and again took his old place. At this time he had swallowed three glasses of brandy and water, as well as the champagne, and was brave enough almost for anything. There was some debate going on in reference to the game laws﻿—a subject on which Melmotte was as ignorant as one of his own housemaids﻿—but, as some speaker sat down, he jumped up to his legs. Another gentleman had also risen, and when the House called to that other gentleman Melmotte gave way. The other gentleman had not much to say, and in a few minutes Melmotte was again on his legs. Who shall dare to describe the thoughts which would cross the august mind of a Speaker of the House of Commons at such a moment? Of Melmotte’s villainy he had no official knowledge. And even could he have had such knowledge it was not for him to act upon it. The man was a member of the House, and as much entitled to speak as another. But it seemed on that occasion that the Speaker was anxious to save the House from disgrace;﻿—for twice and thrice he refused to have his “eye caught” by the member for Westminster. As long as any other member would rise he would not have his eye caught. But Melmotte was persistent, and determined not to be put down. At last no one else would speak, and the House was about to negative the motion without a division﻿—when Melmotte was again on his legs, still persisting. The Speaker scowled at him and leaned back in his chair. Melmotte standing erect, turning his head round from one side of the House to another, as though determined that all should see his audacity, propping himself with his knees against the seat before him, remained for half a minute perfectly silent. He was drunk﻿—but better able than most drunken men to steady himself, and showing in his face none of those outward signs of intoxication by which drunkenness is generally made apparent. But he had forgotten in his audacity that words are needed for the making of a speech, and now he had not a word at his command. He stumbled forward, recovered himself, then looked once more round the House with a glance of anger, and after that toppled headlong forward over the shoulders of Mr. Beauchamp Beauclerk, who was now sitting in front of him.
+
+===Chinese===
+
+他从餐厅去了吸烟室，在那里从口袋里掏出向来随身携带的硕大烟盒，点起一根足有八英寸长的雪茄。来自金融城的布朗先生也在屋里，梅尔莫特微笑着欠欠身，也递给布朗先生一根同样的雪茄。布朗先生是个六十开外、矮胖圆滚的小老头，向来爱靠抿紧嘴唇、紧锁眉头给那张平平无奇的脸硬添几分威严。看着布朗先生像躲瘟神似的猛地往后一蹦，又冲着这不知廉耻的罪人狠狠皱起双倍的眉头，那场面简直比看戏还精彩。「前几天晚上我说的那些话，您大可不必太往心里去。我并无冒犯之意。」梅尔莫特说完，放声发出阵阵粗哑的大笑，环顾四周聚拢的人群，活像正得意洋洋享受自己的胜利。
+那之后他坐下来默默抽烟。中途他又猛地大笑了一声，仿佛被自己的念头逗乐了一般；——仿佛心里暗暗打趣，笑话周围这帮人个个都是听信谣言的蠢货；不过他没再试图同任何人搭话。九点刚过，他重返议事厅，仍旧坐回老位子。此时除了方才那瓶香槟，他又灌下了三大杯白兰地兑水，浑身胆气几乎无所畏惧。当时议院正在辩论《狩猎法》——梅尔莫特对此一窍不通，跟自家使唤丫头没两样——可一名发言者刚坐下，他便猛地弹起身来。另一位绅士也同时站起，见全场呼唤那位绅士发言，梅尔莫特便让了步。那位绅士没几句话可说，几分钟后梅尔莫特便再次站了起来。谁敢揣测此刻下议院议长崇高脑海里闪过的念头？梅尔莫特的罪行他并无官方案卷可凭。即便有，也轮不到他来处置。这人堂堂下议院议员，发言权跟旁人一般无二。但那一回，议长似乎一心想保全下议院的体面；——他一连两三回故意「没看见」威斯敏斯特议员起身示意。只要还有别的议员肯起身，他就绝不把目光落到梅尔莫特身上。可梅尔莫特偏偏死缠烂打，铁了心不肯被压下去。最后再无旁人发言，议院眼看就要不经表决直接否决动议——梅尔莫特又一次站了起来，依旧死犟着不坐下。议长怒目瞪着他，身子往椅背上一靠。梅尔莫特笔直站着，把头从议事厅这一侧缓缓转到那一侧，仿佛铁了心要叫人人都见识见识他的胆大包天，膝盖顶着前排椅背支撑住身子，就这么足足沉默了半分钟。他确实醉了——却比绝大多数醉汉更能稳住身形，脸上也半点不露寻常酒鬼那种醉态。可他在狂妄之中忘了，演说终究得靠吐出字句才成，而此刻他脑子里连半个词儿也搜刮不出来。他身子往前一踉跄，勉强稳住，又怒冲冲地环视了一圈议事厅，紧接着便一头往前栽倒下去，结结实实砸在了正坐在他前排的比彻姆·博克莱克先生肩膀上。
+
+===Original===
+
+He might have wrapped his toga around him better perhaps had he remained at home, but if to have himself talked about was his only object, he could hardly have taken a surer course. The scene, as it occurred, was one very likely to be remembered when the performer should have been carried away into enforced obscurity. There was much commotion in the House. Mr. Beauclerk, a man of natural good nature, though at the moment put to considerable personal inconvenience, hastened, when he recovered his own equilibrium, to assist the drunken man. But Melmotte had by no means lost the power of helping himself. He quickly recovered his legs, and then reseating himself, put his hat on, and endeavoured to look as though nothing special had occurred. The House resumed its business, taking no further notice of Melmotte, and having no special rule of its own as to the treatment to be adopted with drunken members. But the member for Westminster caused no further inconvenience. He remained in his seat for perhaps ten minutes, and then, not with a very steady step, but still with capacity sufficient for his own guidance, he made his way down to the doors. His exit was watched in silence, and the moment was an anxious one for the Speaker, the clerks, and all who were near him. Had he fallen someone﻿—or rather some two or three﻿—must have picked him up and carried him out. But he did not fall either there or in the lobbies, or on his way down to Palace Yard. Many were looking at him, but none touched him. When he had got through the gates, leaning against the wall he hallooed for his brougham, and the servant who was waiting for him soon took him home to Bruton Street. That was the last which the British Parliament saw of its new member for Westminster.
+Melmotte as soon as he reached home got into his own sitting-room without difficulty, and called for more brandy and water. Between eleven and twelve he was left there by his servant with a bottle of brandy, three or four bottles of soda-water, and his cigar-case. Neither of the ladies of the family came to him, nor did he speak of them. Nor was he so drunk then as to give rise to any suspicion in the mind of the servant. He was habitually left there at night, and the servant as usual went to his bed. But at nine o’clock on the following morning the maidservant found him dead upon the floor. Drunk as he had been﻿—more drunk as he probably became during the night﻿—still he was able to deliver himself from the indignities and penalties to which the law might have subjected him by a dose of prussic acid.
+===Chinese===
+
+他原本兴许在家待着更能体面地整理好自己的罗马长袍，可倘若他图的就是叫天下人议论纷纷，那这法子再稳当不过了。眼前这一幕实在太令人难忘，哪怕日后这位主角被押进大牢销声匿迹，世人也绝难忘怀。议事厅里顿时一阵大乱。博克莱克先生天性厚道，虽一时遭了无妄之灾，稳住自己身形后仍连忙伸手搀扶那醉汉。不过梅尔莫特远没醉到不能自理的地步。他很快重新站稳脚跟，坐回座位，扣上帽子，竭力装出方才什么也没发生过的样子。下议院继续照常议事，不再理会梅尔莫特，毕竟本院对醉酒议员向来也无明文处置规章。所幸威斯敏斯特议员没再添乱。他在席上又坐了约莫十分钟，随后迈着虽不大稳当、却仍足以自己找着门的步子走出大厅。众人默默目送他退场，那一刻无论是议长、书记官还是邻近诸公，个个都提心吊胆。倘若他半道栽倒，总得有人——或者两三个人——上前架他出去。可无论在厅内、在门厅，还是在通往威斯敏斯特宫庭院的路上，他都没有倒下。无数双眼睛盯着他，却没半个人伸手碰他。出了大门，他靠在墙上高声招呼自己的四轮马车，候在门外的仆人很快便送他回了布鲁顿街。这便是英国议会最后一次见到它新晋的威斯敏斯特议员。
+梅尔莫特一回到家，毫不费力地进了自己的起居室，又要了白兰地兑水。十一点到十二点之间，仆人留下一瓶白兰地、三四瓶苏打水和他的雪茄盒便退下了。家里两位女眷谁也没来见他，他也没提起她们。当时他也没醉到叫仆人起疑的地步。夜里向来是这么留他独处的，仆人便照常去睡了。然而次日早晨九点钟，女仆推门进来时，却发现他已死在地板上。尽管当时已醉——夜里多半喝得更醉——他却依然清醒到足以亲手服下一剂氢氰酸，替自己免去了法律本将加诸他身的种种屈辱与刑罚。

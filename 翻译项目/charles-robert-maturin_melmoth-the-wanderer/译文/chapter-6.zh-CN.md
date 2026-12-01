@@ -844,3 +844,405 @@ At these words, however agitated before, I always became calm. I said, “Nothin
 随后他们面面相觑，又看我，眼光里全是怕同惊惶；说：「一定出了非常的事——一定有什么压在你心上，你不肯卸下来。」他们指着最可畏的名号，为我灵魂得救的缘故，哀求我说出这些非常夜访的缘由。
 
 这话之下，先前再怎么心潮翻滚，我也总归平静。我说：「没出事——你们闯进我静室做什么？」他们摇着头，装出依依不舍、慢慢退去的样子，倒像是怜悯我那可怕的境地；我一面重复：「唉，贾斯汀修士，唉，克莱门特修士，我看见你们，我也明白你们——记住，天上有一位上帝。」
+
+===Original===
+
+One night I lay for a considerable time without hearing any sound. I fell asleep, but was soon awoke by an extraordinary light. I sat up in my bed, and beheld displayed before me the mother of God, in all the glorious and irradiated incarnation of beatitude. She hovered, rather than stood, in an atmosphere of light at the foot of my bed, and held a crucifix in her hand, while she appeared to invite me, with a benign action, to kiss the five mysterious wounds. For a moment I almost believed in the actual presence of this glorious visitor, but just then *the voice* was heard louder than ever, “Spurn them﻿—spit on them﻿—you are mine, and I claim this homage from my vassal.” At these words the figure disappeared instantly, and the voice was renewing its whispers, but they were repeated to an insensible ear, for I fell into a swoon. I could easily distinguish between this state and sleep, by the deadly sickness, the cold sweats, and the horrid sense of *evanition*, that preceded it, and by the gasping, sobbing, choking efforts that attended my recovery. In the meantime the whole community carried on and even aggravated the terrible delusion, which, while it was my torment to detect, it was my greater to be the victim of. When art assumes the omnipotence of reality, when we feel we suffer as much from an illusion as from truth, our sufferings lose all dignity and all consolation. We turn demons against ourselves, and laugh at what we are writhing under. All day long I was exposed to the stare of horror, the shudder of suspicion, and, worst of all, the hastily-averted glance of hypocritical commiseration, that dropped its pitying ray on me for a moment, and was then instantly raised to heaven, as if to implore forgiveness for the involuntary crime of compassionating one whom God had renounced. When I encountered any of them in the garden, they would strike into another walk, and cross themselves in my sight. If I met them in the passages of the convent, they drew their garments close, turned their faces to the wall, and told their beads as I went by. If I ventured to dip my hands in the holy water that stood at the door of the church, it was thrown out before my face. Certain extraordinary precautions were adopted by the whole community against the power of the evil one. Forms of exorcism were distributed, and additional prayers were used in the service of matins and vespers. A report was industriously diffused, that Satan was permitted to visit a favoured and devoted servant of his in the convent, and that all the brethren might expect the redoubled malice of his assaults.
+
+===Chinese===
+
+有一夜，我躺了许久，什么声音也没听见。我睡着了，不久却被一道异样的光惊醒。我在床上坐起来，只见圣母玛利亚现身在我眼前，浑身笼罩在荣光四射、至福圆满的圣化光辉之中。她与其说是站着，不如说是悬浮在我床尾的一团光晕里，手里握着一尊十字架，一面用慈祥的手势仿佛邀我去亲吻那五处神秘的圣伤。有那么一瞬间，我几乎信以为这位荣耀的访客当真亲临；可就在此时，*那个声音*比以往任何时候都更加响亮地响了起来：「踩碎它们——朝它们吐唾沫——你是我的，我向我的附庸索求这份臣服！」话音刚落，那幻象霎时消散，声音又续起低语，可这回是对着一只失去知觉的耳朵说话了，因为我昏厥了过去。我很容易分清这种状态与睡眠的区别：昏厥之前，是一阵死一般的恶心、一身冷汗与一种可怕的*消散感*；苏醒之时，则伴着喘息、抽噎与窒息般的挣扎。其间，全院僧众不仅继续维持、甚至变本加厉地渲染这桩可怕的骗局——识破它固然令我痛苦，沦为它的牺牲品更令我生不如死。当伪装假借了现实的万能，当我们觉得自己从幻象中受的苦竟与从真相中受的苦一般沉重，我们的苦难便失却了一切尊严与慰藉。我们反过来成了对付自己的恶魔，嘲笑起自己正在其下扭曲挣扎的苦痛。整日里，我暴露在惊恐的凝视、猜疑的战栗之下，而最糟糕的，是那假惺惺的怜悯匆匆避开的眼神——那眼神在我身上落下一瞬怜惜的光，随即立刻抬望苍天，仿佛在哀求上天宽恕自己竟不由自主地怜悯了一个被上帝弃绝之人。我在园中撞见他们中的任何一个，他们便立刻拐进另一条小径，当着我的面画十字。在修道院的走廊里迎面碰上，他们便紧紧收拢衣袍，面向墙壁转过身去，一边捻着念珠等我走过。若我敢把手伸进教堂门口的圣水盆里，那盆水便会被当面泼掉。全院上下还针对恶魔的权能采取了种种非同寻常的防范措施：分发驱魔经文，在早课与晚课中增设祷词。院里更有人四处散播谣言，说撒旦获准前来探望他在修道院里一名备受宠信、死心塌地的奴仆，全体修士都当防备他加倍恶毒的侵袭。
+
+===Original===
+
+The effect of this on the young boarders was indescribable. They flew with the speed of lightning from me, whenever they saw me. If accident forced us to be near each other for a moment, they were armed with holy water, which they flung at me in pailfuls; and when that failed, what cries﻿—what convulsions of terror! They knelt﻿—they screamed﻿—they shut their eyes﻿—they cried, “Satan have mercy on me﻿—do not fix your infernal talons on me﻿—take your victim,” and they mentioned my name. The terror that I inspired I at last began to feel. I began to believe myself﻿—I know not what, whatever they thought me. This is a dreadful state of mind, but one impossible to avoid. In some circumstances, where the whole world is against us, we begin to take its part against ourselves, to avoid the withering sensation of being alone on our own side. Such was my appearance, too, my flushed and haggard look, my torn dress, my unequal gait, my constant internal muttering, and my complete isolation from the habits of the house, that it was no wonder I should justify, by my exterior, all of horrible and awful that might be supposed passing in my mind. Such an impression I must have made on the minds of the younger members. They had been taught to hate me, but their hatred was now combined with fear, and such a union is the most terrible amid all the complications of human passion. Desolate as my cell was, I retired to it early, as I was excluded from the exercises of the community. The bell for vespers would ring, I would hear the steps of those who were hastening to join in the service of God, and tedious as that service had once appeared to me, I would now have given worlds to be permitted to join in it, as a defence against that *horrible midnight mass of Satan*, that I was awaiting to be summoned to. I knelt however in my cell, and repeated what prayers I could recollect, while every toll of the bell struck on my heart, and the chaunt of the choir from below sounded like a repulsive echo to an answer which my fears already anticipated from heaven.
+
+One evening that I still continued to pray, and audibly, as the monks passed my cell they said, “Do *you* presume to pray? Die, desperate wretch﻿—die and be damned. Precipitate yourself into the infernal gulf at once, no longer desecrate these walls by your presence.”
+
+At these words I only redoubled my prayers; but this gave greater offence, for churchmen cannot bear to hear prayers uttered in a form different from their own. The cry of a solitary individual to God, sounds like profanation in their ears. They ask, Why do they not employ our form? How dare they hope to be heard? Alas! is it forms then that God regards? or is it not rather the prayer of the heart which alone reaches him, and prospers in its petition? As they called out, passing my cell, “Perish, impious wretch, perish﻿—God will not hear you,” I answered them on my knees with blessings﻿—which of us had the spirit of prayer?
+
+===Chinese===
+
+这番谣言在年轻寄宿生身上造成的效验简直难以形容。他们无论何时瞧见我，都像闪电般飞奔逃开。倘若偶然撞见、一时避无可避，他们手里便早已备好圣水，成桶地朝我泼来；圣水用尽时，又是怎样一番哭喊——怎样一番惊恐的抽搐啊！他们跪倒在地——放声尖叫——紧闭双眼——哭喊着：「撒旦饶命——别把你地狱的利爪抓在我身上——拿走你的祭品吧，」嘴里直呼我的名字。到头来，连我自己也开始感受到自己所激起的恐惧。我开始疑心自己——也不知究竟成了什么，总之他们把我想成什么，我便疑心自己是什么。这是一种可怕的心境，却又无可避免。在某些境遇下，当全世界都与我们为敌时，我们便会站到世界那一边来反对自己，好逃避那种唯有自己站在自己这一边的枯萎孤绝之感。加之我那副模样——面色潮红而憔悴，衣袍撕裂，步履踉跄，嘴里终日喃喃自语，又与院中一切起居礼仪彻底隔绝——也难怪我的外表恰恰坐实了旁人揣测我心中正在上演的一切可怖念头。我在年轻修士们心里留下的必然正是这样的印象。他们原本就被教唆着恨我，如今这恨意又掺进了恐惧，而在人类一切错综复杂的情感之中，恨与怕的结合是最可怕的。尽管我的静室荒凉如墓，我还是早早退了回去，因为我被排除在僧众的功课之外。晚课的钟声响起，我听见众人急匆匆赶去参加上帝礼拜的脚步声；那礼拜昔日曾令我觉得何等沉闷冗长，如今我却愿拿全天下换取获准置身其中的权利，好借此抵御那场我正等待被召唤前去的*撒旦的可怖午夜弥撒*。然而我只能在静室里跪下，反复默诵我还能记起的祷文；每一声钟响都重重敲在我心上，楼下唱诗班的圣咏听来宛如一声冷酷的回响，应和着我心头早已替上天预拟好的判词。
+
+有一晚，我仍旧大声祷告着，修士们经过我的静室门前时说道：「连*你*也敢祷告？去死吧，绝望的恶棍——去死吧，下地狱去吧。立刻自己跳进地狱深渊里去，别再拿你的存在玷污这些墙壁！」
+
+听见这话，我只更加倍地祷告；可这反倒招致了更大的恼怒，因为教士们最见不得有人用不同于他们仪轨的方式向上帝祈祷。一个孤独的灵魂向上帝发出的呼求，在他们耳中听来如同亵渎。他们质问道：他们为什么不用我们的仪轨？他们怎敢指望蒙垂听？唉！难道上帝看重的竟是仪轨么？岂不唯独发自肺腑的祈祷才上达天听、并蒙应允么？当他们从我静室前走过、高喊「灭亡吧，不敬神的恶棍，灭亡吧——上帝绝不会听你」时，我跪在地上以祝福回应他们——我们之中，究竟是谁才真正怀着祈祷的精神呢？
+
+===Original===
+
+That night was one of trial I could no longer support. My frame was exhausted, my mind excited, and, owing to our frail nature, this battle of the senses and soul is never long carried on without the worst side remaining conqueror. I was no sooner laid down than the voice began to whisper. I began to pray, but my head swam round, my eyes flashed fire﻿—fire almost tangible, my cell appeared in flames. Recollect my frame worn out with famine, my mind worn out with persecution. I struggled with what I was conscious was delirium﻿—but this consciousness aggravated its horror. It is better to be mad at once, than to believe that all the world is sworn to think and *make* you be so, in spite of your own consciousness of your sanity. The whispers this night were so horrible, so full of ineffable abominations, of﻿—I cannot think of them﻿—that they *maddened my very ear*. My senses seemed deranged along with my intellect. I will give you an instance, it is but a slight one, of the horrors which﻿—
+
+(Here the Spaniard whispered Melmoth. The hearer shuddered, and the Spaniard went on in an agitated tone.)
+
+I could bear it no longer. I sprung from my bed, I ran through the gallery like a maniac, knocking at the doors of the cells, and exclaiming, “Brother such a one, pray for me﻿—pray for me, I beseech you.” I roused the whole convent. Then I flew down to the church; it was open, and I rushed in. I ran up the aisle, I precipitated myself before the altar, I embraced the images, I clung to the crucifix with loud and reiterated supplications. The monks, awakened by my outcries, or perhaps on the watch for them, descended in a body to the church, but, perceiving I was there, they would not enter﻿—they remained at the doors, with lights in their hands, gazing on me. It was a singular contrast between me, hurrying round the church almost in the dark (for there were but a few lamps burning dimly), and the group at the door, whose expression of horror was strongly marked by the light, which appeared to have deserted me to concentrate itself among them. The most impartial person on earth might have supposed me deranged, or possessed, or both, from the state in which they saw me. Heaven knows, too, what construction might have been put on my wild actions, which the surrounding darkness exaggerated and distorted, or on the prayers which I uttered, as I included in them the horrors of the temptation against which I implored protection. Exhausted at length, I fell to the ground, and remained there, without the power of moving, but able to hear and observe everything that passed. I heard them debate whether they should leave me there or not, till the Superior commanded them to remove that abomination from the sanctuary; and such was the terror of me into which they had *acted* themselves, that he had to repeat his orders before he could procure obedience to them. They approached me at last, with the same caution that they would an infected corse, and dragged me out by the habit, leaving me on the paved floor before the door of the church. They then retired, and in this state I actually fell asleep, and continued so till I was awoke by the bell for matins. I recollected myself, and attempted to rise; but my having slept on a damp floor, when in a fever from terror and excitement, had so cramped my limbs, that I could not accomplish this without the most exquisite pain. As the community passed in to matins, I could not suppress a few cries of pain. They must have seen what was the matter, but not one of them offered me assistance, nor did I dare to implore it. By slow and painful efforts, I at last reached my cell; but, shuddering at the sight of the bed, I threw myself on the floor for repose.
+
+===Chinese===
+
+那一夜的折磨，我再也支撑不住了。我的身体早已油尽灯枯，精神却亢奋异常；而受制于我们脆弱的凡胎肉体，感官与灵魂的这场交战绝不会长久相持而不由最恶劣的那一方胜出。我刚一躺下，那声音便又开始低语。我试着祈祷，头却一阵阵发晕，眼前直冒金星——那火光几乎触手可及，整间静室仿佛都在燃烧。请记住，我的躯体已被饥饿耗尽，我的心神已被迫害摧残殆尽。我与自己明知是谵妄的幻觉苦苦搏斗——可越是清醒地知道自己在发狂，那恐怖便越发深重。人倒不如干脆彻底疯掉，好过明知自己神智清明，却不得不面对全世界发誓要认定你疯、且非把你逼疯不可的局面。那一夜的低语是如此可怖，充斥着难以启齿的淫亵与恶行——我连想都不敢去想——它们简直*逼疯了我的耳朵*。我的感官似乎随着我的理智一齐错乱了。我举一个例子——哪怕只是其中极轻微的一件——您便知那恐怖到了何等地步——
+
+（说到此处，西班牙人凑近梅尔莫斯耳语了几句。听者浑身打了个寒噤，西班牙人则用激动的语气继续往下讲。）
+
+我再也忍受不住了。我从床上猛地跳起，像个疯子般穿过长廊，一扇接一扇地拍打各间静室的门，哭喊道：「某位修士兄弟，替我祷告吧——替我祷告吧，我求求你。」我惊醒了整座修道院。接着我飞奔下楼冲进教堂；门恰巧开着，我一头撞了进去。我跑上中殿，扑倒在祭坛前，抱住圣像，死死攀住十字架，放声连连祈求。僧众们被我的惨叫惊醒——或许原本就在守候着这一刻——成群结队地来到教堂，可一见我在里面，却不敢踏进门来；他们手里擎着灯火，站在门口直勾勾地望着我。我几乎在漆黑之中（堂内只有几盏油灯微弱地亮着）绕着教堂狂奔，与门口那群人形成了奇异的对照——他们脸上惊恐的神色被灯火照得格外鲜明，那光仿佛抛弃了我，全数聚拢到了他们中间。从他们眼见我这副光景来说，世上最公允的人只怕也会以为我发了疯、或是中了邪，乃至两者兼备。天知道他们会如何曲解我那在四周黑暗中愈发显得夸张扭曲的狂乱举动，又会如何曲解我口中念出的祷词——因为我在祷词里也一并提到了那令我苦苦祈求庇佑的可怖试探。到头来，我筋疲力竭地瘫倒在地，动弹不得，却仍能听见并看清周围发生的一切。我听见他们争论是否该把我丢在那里不管，直到院长下令把这可憎之物从圣所里拖出去；他们自己把自己*演*得对我怕到了极点，院长竟一连下令好几次，才有人敢上前照办。末了，他们像对待一具染疫的死尸般小心翼翼地靠近我，拽着我的道袍把我拖了出去，丢在教堂门外的石板地上。随后他们退去，而我竟在那种光景下沉沉睡着了，一直睡到早课钟响才醒来。我定神片刻，挣扎着想站起身；可因惊惧激愤而发着高烧，又在潮湿的石板上睡了一宿，我的四肢早已僵硬痉挛，每动一下都剧痛钻心。僧众鱼贯步入教堂做早课时，我忍不住发出几声痛哼。他们定然看出了我的惨状，却无一人向我伸出援手，我也不敢开口哀求。我费尽九牛二虎之力，一点一点挪回静室；可一看见那张床便浑身发抖，只得倒在地板上歇息。
+
+===Original===
+
+I was aware that some notice must be taken of a circumstance so extraordinary﻿—that such a subversion of the order and tranquillity of a convent, would force an inquiry, even if the object was less remarkable. But I had a sad foreboding (for suffering makes us full of presages), that this inquiry, however conducted, would terminate unfavourably to me. I was the Jonah of the vessel﻿—let the storm blow from what point it would, I felt the lot was to fall on me. About noon, I was summoned to the apartment of the Superior. I went, but not as at former times, with a mixture of supplication and remonstrance on my lips﻿—with hope and fear in my heart﻿—in a fever of excitement or of terror﻿—I went sullen, squalid, listless, reckless; my physical strength, borne down by fatigue and want of sleep; my mental, by persecution, incessant and insupportable. I went no longer shrinking from, and deprecating *their worst*, but defying, almost desiring it, in the terrible and indefinite curiosity of despair. The apartment was full of monks; the Superior stood among them, while they formed a semicircle at a respectful distance from him. I must have presented a miserable contrast to these men arrayed against me in their pride of power﻿—their long and not ungraceful habits, giving their figures an air of solemnity, perhaps more imposing than splendour﻿—while I stood opposed to them, ragged, meagre, livid, and obdurate, the very personification of an evil spirit summoned before the angels of judgment. The Superior addressed me in a long discourse, in which he but slightly touched on the scandal given by the attempt to repeal my vows. He also suppressed any allusion to the circumstance which was known to everyone in the convent but myself, that my appeal would be decided on in a few days. But he adverted in terms that (in spite of my consciousness that they were hollow) made me shudder, to the horror and consternation diffused through the convent by my late tremendous visitation, as he called it.
+
+===Chinese===
+
+我心里明白，出了这等非同小可的闹剧，院方断然不能置之不理——如此颠覆修道院的秩序与安宁，即便当事者并非我这般引人注目之人，也势必招来一番查究。然而我却怀着一种悲哀的预感（苦难总是叫人满腹不祥之兆），料定无论这番查究如何进行，结局都必于我不利。我便是这条船上的约拿——不管风暴从哪个方向吹来，那签终归要落在我头上。正午时分，我被传唤到院长室。我去了，却不再像从前那样，嘴上带着几分哀恳与抗辩，心里揣着几分希望与恐惧，或是处于激愤与惊惶的狂热之中——我此番前去，阴郁、邋遢、麻木、破罐破摔；体力早已被疲惫与失眠压垮，心力也已被连绵不绝、令人窒息的迫害消磨殆尽。我不再畏缩躲闪，不再哀求他们手下留情，反而带着绝望中那种可怕而茫然的好奇，公然迎向——甚至几近渴盼着——*他们所能施出的最狠辣手段*。屋子里挤满了修士；院长站在他们中间，众人在他身前敬畏地退开几步，排成半圆形。我站在这些仗着权势洋洋得意地列阵针对我的人面前，定然构成了一幅惨不忍睹的对照——他们身着宽大而颇具威仪的道袍，衬得身影庄严肃穆，或许比华服盛装更显森严；而我却衣衫褴褛、骨瘦如柴、面色青灰、顽固不化地站在他们对面，活脱脱就像一个被传唤到审判天使面前的邪灵化身。院长对我发表了一通长篇大论，其中对企图撤回誓愿所造成的丑闻只是一笔带过；对于修道院里除了我以外人尽皆知的那件事——即我的上诉案再过几天便要作出裁决——他也只字不提。然而，他却用一番即便我明知其空洞虚伪却仍禁不住浑身战栗的言辞，提到了他口中我近来那场「惊天动地的邪灵降临」在全院上下引起的恐怖与惊惶。
+
+===Original===
+
+“Satan hath desired to have you,” he said, “because you have put yourself within his power, by your impious reclamation of your vows. You are the Judas among the brethren; a branded Cain amid a primitive family; a scapegoat that struggles to burst from the hands of the congregation into the wilderness. The horrors that your presence is hourly heaping on us here, are not only intolerable to the discipline of a religious house, but to the peace of civilized society. There is not a monk who can sleep within three cells of you. You disturb them by the most horrible cries﻿—you exclaim that the infernal spirit is perpetually beside your bed﻿—that he is whispering in your ears. You fly from cell to cell, supplicating the prayers of the brethren. Your shrieks disturb the holy sleep of the community﻿—that sleep which they snatch only in the intervals of devotion. All order is broken, all discipline subverted, while you remain among us. The imaginations of the younger members are at once polluted and inflamed, by the idea of the infernal and impure orgies which the demon celebrates in your cell; and of which we know not whether your cries (which all can hear), announce triumph in, or remorse for. You rush at midnight into the church, deface the images, revile the crucifix, spurn at the altar; and when the whole community is forced, by this unparalleled atrocity of blasphemy, to drag you from the spot you are desecrating, you disturb, by your cries, those who are passing to the service of God. In a word, your howls, your distortions, your demoniac language, habits, and gestures, have but too well justified the suspicion entertained when you first entered the convent. You were abominable from your very birth﻿—you were the offspring of sin﻿—you are conscious of it. Amid the livid paleness, that horrible unnatural white that discolours your very lips, I see a tinge like crimson burning on your cheek at the mention of it. The demon who was presiding at your natal hour﻿—the demon of impurity and anti-monasticism﻿—pursues you in the very walls of a convent. The Almighty, in my voice, bids you begone;﻿—depart, and trouble us no more.﻿—Stop,” he added, as he saw I was obeying his directions literally, “hold, the interests of religion, and of the community, have required that I should take particular notice of the extraordinary circumstances that have haunted your unhallowed presence within these walls. In a short time you may expect a visit from the Bishop﻿—prepare yourself for it as you may.”
+
+===Chinese===
+
+「撒旦一直想要得着你，」他说道，「因为你胆敢亵渎神明、要求撤回誓愿，把自己送进了他的权势之中。你是修士兄弟中的犹大；是淳朴大家庭里额头烙印的该隐；是一只挣扎着要从会众手里逃向旷野的替罪羊。你留在这里，每时每刻加诸我们身上的恐怖，不仅为宗教修院的戒律所不容，也为文明社会的安宁所不容。离你三间静室之内的修士，没有一个能合眼安睡。你发出最骇人的嚎叫惊扰他们——你喊叫着地狱邪灵长久守在你床边——在你耳畔低语。你从一间静室跑到另一间静室，哀求弟兄们为你祷告。你的尖叫搅扰了僧众神圣的睡眠——那可是他们只能在祈祷间隙偷得的片刻安眠。只要你还留在我们中间，一切秩序便荡然无存，一切戒律便倾覆无余。一想到魔鬼在你静室里举办的那种地狱般淫秽狂欢，年轻修士们的心思便同时遭到了玷污与煽动——而你那人人可闻的哭喊，我们也不知究竟是在炫耀得意，还是在懊悔痛苦。你半夜三更冲进教堂，毁坏圣像，辱骂十字架，踢踹祭坛；待到全院僧众被你这等史无前例的亵渎暴行所迫、不得不将你从被你玷污的圣所拖出去时，你又拿哭嚎惊扰前去侍奉上帝的修士。一言以蔽之，你的嗥叫、你的扭曲抽搐、你魔鬼般的言语、行止与姿态，再真切不过地印证了你初入修道院时人们便已怀有的疑心。你打从娘胎里出来便是可憎之物——你是罪孽的孽种——你自己心里一清二楚。在你那连嘴唇都褪尽血色的青白脸皮上——那股可怕而不自然的惨白底下——一提这事，我便看见你脸颊上烧起了一抹猩红。那在你诞生时辰主宰着你的魔鬼——那淫秽与叛教的魔鬼——一直追着你进了这修道院的高墙之内。全能的上帝借我之口命你滚开；——走吧，别再来搅扰我们。——站住，」见我当真照他吩咐转身分毫不差地往外走，他又喝道，「且慢！为了宗教与修会的利益，我不得不对缠绕着你那不洁之身的种种怪事加以特别查究。不日主教便要驾临视察——你且好自为之，准备应付吧。」
+
+===Original===
+
+I considered these as the final words addressed to me, and was about to retire, when I was recalled. I was desired to utter some words, which everyone was eager to put into my mouth, of expostulation, of remonstrance, of supplication. I resisted them all as steadily as if I had known (which I did not) that the Bishop had himself instituted the examination into the deranged state of the convent; and that instead of the Superior inviting the Bishop to examine into the cause of the disturbance in his convent (the very last step he would have taken), the Bishop (a man whose character will shortly be developed), had been apprised of the *scandal* of the convent, and had determined to take the matter into his own hands. Sunk in solitude and persecution, I knew not that all Madrid was on fire﻿—that the Bishop had determined to be no longer a passive hearer of the extraordinary scenes reported to pass in the convent﻿—that, in a word, my *exorcism* and my appeal were quivering in alternate scales, and that the Superior himself doubted which way the scale might incline. All this I was ignorant of, for no one dared to tell it to me. I therefore was about to retire without uttering a word in answer to the many whispered speeches to humble myself to the Superior, to implore his intercession with the Bishop to suspend this disgraceful examination that threatened *us* all.
+
+I broke from them as they surrounded me; and standing calm and sullen at the door, I threw a retorting look at them, and said, “God forgive you all, and grant you such an acquittal at his judgment-seat, as I hesitate not to claim at that of the Bishop-visitant.” These words, though uttered by a ragged demoniac (as they thought me), made them tremble. Truth is rarely heard in convents, and therefore its language is equally emphatical and portentous.
+
+===Chinese===
+
+我把这当作他对我说的最后几句话，正欲退下，却又被唤了回去。众人七嘴八舌地催我开口，恨不得把抗辩、申诉、恳求的词句硬塞进我嘴里。我却坚定地一概回绝，其沉着简直仿佛我早已知道实情（其实我并不知情）：原来是主教亲自下令调查修道院里的混乱局面；非但不是院长主动请主教来查明院内骚乱的缘由（那是他最不愿走的一步棋），反倒是主教（此人的品性下文便会见分晓）早已风闻了修道院里的*丑闻*，决意亲自接手彻查此事。我深陷孤立与迫害之中，浑然不知整个马德里早已沸反盈天——不知主教早已决意不再袖手旁观，听任院里传出的那些离奇闹剧继续上演——总而言之，我这场*驱魔*与我的上诉案此刻正分别悬在天平的两端微微颤动，连院长自己也吃不准天平究竟会倒向哪一边。这一切我全都蒙在鼓里，因为无人敢向我吐露半句。因此，任凭四下里有人低声撺掇我向院长低头认错、恳求他向主教说情以搁置这场威胁着*我们所有人*的丢脸审查，我一概充耳不闻，一言不发地正要退出去。
+
+我挣脱了围拢过来的众人；神色平静而阴郁地站在门口，回头朝他们投去冷冷一瞥，说道：「愿上帝宽恕你们所有人，并在他审判的宝座前赐予你们开脱，正如我毫不迟疑要在巡视主教的审判座前为自己讨回公道一样。」这话虽出自一个（在他们眼中的）衣衫褴褛的着魔者之口，却叫他们浑身发抖。修道院里难得听见真话，因此真话一出口，便显得格外掷地有声、宛如不祥之兆。
+
+===Original===
+
+The monks crossed themselves, and, as I left the apartment, repeated, “But how then﻿—what if we *prevented* this mischief?”
+
+“By what means?”
+
+“By any that the interests of religion may suggest﻿—the character of the convent is at stake. The Bishop is a man of a strict and scrutinizing character﻿—he will keep his eyes open to the truth﻿—he will inquire into facts﻿—what will become of us? Were it not better that﻿—”
+
+“What?”
+
+“You comprehend us.”
+
+“And if I dared to comprehend you, *the time is too short*.”
+
+“We have heard of the death of maniacs being very sudden, of﻿—”
+
+“What do you dare to hint at?”
+
+“Nothing, we only spoke of what everyone knows, that a profound sleep is often a restorative to lunatics. *He* is a lunatic, as all the convent are ready to swear﻿—a wretch possessed by the infernal spirit, whom he invocates every night in his cell﻿—he disturbs the whole convent by his outcries.”
+
+The Superior all this time walked impatiently up and down his apartment. He entangled his fingers in his rosary﻿—he threw on the monks angry looks from time to time; at last he said, “I am myself disturbed by his cries﻿—his wanderings﻿—his undoubted commerce with the enemy of souls. I need rest﻿—I require a profound sleep to repair my exhausted spirits﻿—*what would you prescribe?*”
+
+Several pressed forward, not understanding the hint, and eagerly recommended the common opiates﻿—Mithridate, etc. etc. An old monk whispered in his ear, “Laudanum﻿—it will procure a deep and sound sleep. Try it, my father, if you want rest; but to make the experiment sure, were it not best to try it first on another?”
+
+The Superior nodded, and the party were about to disperse, when the Superior caught the old monk by his habit, and whispered, “But no murder!”
+
+“Oh no! only profound sleep.﻿—What matter when he wakes? It must be to suffering in this life or the next. *We* are not guilty in the business. What signifies a few moments sooner or later?”
+
+The Superior was of a timid and passionate character. He still kept hold of the monk’s habit;﻿—he whispered, “But it must not be known.”
+
+“But who can know it?”
+
+At this moment the clock struck, and an old ascetic monk, who occupied a cell adjacent to the Superior’s, and who had accustomed himself to the exclamation, “God knoweth all things,” whenever the clock struck, repeated it aloud. The Superior quitted his hold of the monk’s habit﻿—the monk crawled to his cell “God-struck,” if I may use the expression﻿—the laudanum was not administered that night﻿—the voice did not return﻿—I slept the entire night, and the whole convent was delivered from the harassings of the infernal spirit. Alas! none haunted it, but that spirit which the natural *malignity of solitude* raises within the circle of every heart, and forces us, from the terrible economy of misery, to feed on the vitals of others, that we may spare our own.
+
+===Chinese===
+
+修士们纷纷画起十字，等我走出屋子，便压低声音议论道：「可那又怎么办呢——若是我们*提前消弭*这桩祸患呢？」
+
+「用什么法子？」
+
+「凡宗教利益所能指点的法子都行——修道院的声誉攸关啊。主教是个严厉而又明察秋毫的人——他会睁大眼睛看真相——他会追问事实——我们到时候该怎么办？倒不如——」
+
+「怎么？」
+
+「您明白我们的意思。」
+
+「就算我敢明白你们的意思，*时间也太短了*。」
+
+「我们听说疯子死起来往往十分突然，说——」
+
+「你们竟敢暗示什么？」
+
+「没什么，我们只是说人尽皆知的事：一场深沉的酣睡往往能叫疯人恢复神智。*他*就是个疯子，全修道院的人都肯发誓作证——一个被地狱邪灵附身的恶棍，夜夜在静室里召唤邪灵——他拿嚎叫搅得全院不得安宁。」
+
+其间院长一直在屋里焦躁地来回踱步。他把手指绞进念珠里——时不时朝众修士投去怒目；末了他开口道：「我自己也被他的嚎叫、他的胡言乱语、他与灵魂仇敌无可置疑的勾当搅得心神不宁。我需要歇息——我需要一场深沉的睡眠来恢复耗尽的精神——*你们开什么方子？*」
+
+有几个人没听懂弦外之音，急忙挤上前，热心地推荐起寻常的安神药——米特里达梯膏之类。唯有老修士凑到他耳边低语道：「鸦片酊——它能带来深沉香甜的睡眠。您若想歇息，不妨一试，神父；不过为了保准灵验，岂不先拿另一个人试一试最稳妥？」
+
+院长点了点头，众人正要散去，院长却一把扯住那老修士的道袍，低声道：「可不能杀人！」
+
+「啊，不！只是深沉的睡眠罢了。——他几时醒来又有什么打紧？横竖不是在今生受苦，就是在来世受苦。*我们*在这事上并没有罪。早几刻晚几刻又算得了什么？」
+
+院长生性既怯懦又易怒。他仍紧紧攥着那修士的道袍，低声道：「可绝不能走漏风声。」
+
+「又有谁会知道呢？」
+
+恰在此时，自鸣钟敲响了，住在院长隔壁静室的一位老苦行修士——他向来养成习惯，每逢钟响便要高呼一声「上帝知晓万事」——此刻又高声念了一遍。院长松开了攥着修士道袍的手——那修士如同「被神击中」一般（如果我能借用这个说法的话）爬回了自己的静室——那一夜鸦片酊终究没有下手——那低语声也没有再来——我安安稳稳睡了一整夜，整座修道院也都从地狱邪灵的骚扰中解脱了出来。唉！其实哪里有什么邪灵作祟，作祟的不过是*孤寂天生的恶毒*在每个人心里画地为牢唤出的幽灵，逼着我们照着苦难那可怕的法则，去啃噬旁人的心肺，好保全自己的性命。
+
+===Original===
+
+This conversation was repeated to me afterwards by a monk who was on his dying bed. He had witnessed it, and I have no reason to doubt his sincerity. In fact, I always considered it as rather a palliation than an aggravation of their cruelty to me. They had made me suffer worse than many deaths﻿—the single suffering would have been instantaneous﻿—the single act would have been mercy. The next day the visit of the Bishop was expected. There was an indescribable kind of terrified preparation among the community. This house was the first in Madrid, and the singular circumstance of the son of one of the highest families in Spain having entered it in early youth﻿—having protested against his vows in a few months﻿—having been accused of being in a compact with the infernal spirit a few weeks after﻿—the hope of a scene of exorcism﻿—the doubt of the success of my appeal﻿—the probable interference of the Inquisition﻿—the *possible* festival of an auto-da-fé﻿—had set the imagination of all Madrid on fire; and never did an audience long more for the drawing up of the curtain at a popular opera, than the religious and irreligious of Madrid did for the developement of the scene which was acting at the convent of the Ex-Jesuits.
+
+In Catholic countries, sir, religion is the national drama; the priests are the principal performers, the populace the audience; and whether the piece concludes with a Don Giovanni plunging in flames, or the beatification of a saint, the applause and the enjoyment is the same.
+
+===Chinese===
+
+这段对话，后来是由一位临终榻上的修士向我转述的。他当时亲眼目睹了那一幕，我也没有理由怀疑他的真诚。说实在的，比起他们对我施下的其余残忍行径，我向来觉得这倒更算是一种减轻而非加重。他们让我受的苦，比死上许多回还要难熬——那一回苦痛本是转瞬即逝的——那一记下手本该算是仁慈。次日便是主教驾临之期。僧众之中弥漫着一种难以言喻的惶恐筹备气氛。这座修道院乃是马德里首屈一指的大院，而西班牙数一数二显赫门第的公子竟在早年入寺——几个月后便抗议撤回誓愿——几周后又被指控与地狱邪灵订立契约——再加上一场驱魔仪式的盼头——我那上诉案胜败未卜的悬念——宗教裁判所多半要插手的可能——乃至*或许*能瞧见一场火刑（auto-da-fé）大典的指望——凡此种种，早已把全马德里人的想象力烧得滚烫；世上再没有哪群看客比马德里那些虔诚或不虔诚的市民更焦急地盼着前耶稣会修道院里正在上演的这出好戏揭开帷幕了，哪怕是热门歌剧开场前盼着拉起大幕，也不过如此。
+
+先生，在天主教国家里，宗教便是全民的大戏；神父是台柱名角，百姓是台下看客；无论这出戏最后是演唐·乔万尼坠入烈焰，还是演一位圣徒荣登真福之列，台下的喝彩与狂欢都是一模一样的。
+
+===Original===
+
+I feared my destiny was to be the former. I knew nothing of the Bishop, and hoped nothing from his visit; but my hopes began to rise in proportion to the visible fears of the society. I argued, with the natural malignity of wretchedness, “If they tremble, I may exult.” When suffering is thus weighed against suffering, the hand is never steady; we are always disposed to make the balance incline a little on our own side.
+
+The Bishop came early, and passed some hours with the Superior in his own apartment. During this interval, there was a stillness in the house that was strongly contrasted with its previous agitation. I stood alone in my cell﻿—*stood*, for I had no seat left me. I said to myself, “This event bodes neither good or evil to me. I am not guilty of what they accuse me of. They never can prove it﻿—an accomplice with Satan!﻿—the victim of diabolical delusion!﻿—Alas! my only crime is my involuntary subjection to the delusions they have practised on me. This man, this Bishop, cannot give me freedom, but he may at least do me justice.” All this time the community were in a fever﻿—the character of the house was at stake﻿—my situation was notorious. They had laboured to represent me as a possessed being beyond their walls, and to *make* me appear as one within them. The hour of trial approached. For the honour of human nature﻿—from the dread of violating decency﻿—from the dread of apparently violating truth, I will not attempt to relate the means they had recourse to the morning of the Bishop’s visitation, to qualify me to perform the part of a possessed, insane, and blasphemous wretch. The four monks I have before mentioned, were the principal executioners (I must call them so).﻿—Under pretence that there was no part of my person which was not under the influence of the demon,﻿ ﻿…
+
+---
+
+			
+
+This was not enough. I was deluged almost to suffocation with aspersions of holy water. Then followed, etc.﻿ ﻿…
+
+---
+
+			
+
+The result was, that I remained half-naked, half-drowned, gasping, choking, and delirious with rage, shame, and fear, when I was summoned to attend the Bishop, who, surrounded by the Superior and the community, awaited me in the church. This was the moment they had fixed on﻿—I yielded myself to them. I said, stretching out my arms, “Yes, drag me naked, mad﻿—religion and nature alike violated in my abused figure﻿—before your Bishop. If he speaks truth﻿—if he feels conscience﻿—woe be to you, hypocritical, tyrannical wretches. You have half-driven me mad!﻿—half-murdered me, by the unnatural cruelties you have exercised on me!﻿—and in this state you drag me before the Bishop! Be it so, I must follow you.”
+
+===Chinese===
+
+我生怕自己注定要摊上前一种下场。我对主教一无所知，对他的驾临也不抱任何指望；然而看着僧众们脸上藏不住的惊惶，我心中的指望却随之涨了起来。我带着苦难之人天生的恶毒心思暗自盘算：「他们既发抖，我便可欢呼。」当把一方的苦难放到天平上与另一方的苦难相称时，执秤的手向来是稳不住的；我们总忍不住要让天平朝自己这边微微倾斜一点。
+
+主教一早便到了，在院长室里同院长待了好几个钟头。其间，院里一片死寂，与先前的躁动不安形成了鲜明对照。我独自站在静室里——*站着*，因为他们连一张凳子也没留给我。我暗自思忖：「这件事于我既谈不上是福，也谈不上是祸。他们控告我的罪名，我一件也没犯过。他们永远也拿不出凭据——与撒旦勾结！——恶魔迷惑的牺牲品！——唉！我唯一的罪过，不过是身不由己地受制于他们对我使出的种种骗局罢了。这位主教大人固然给不了我自由，但至少或许能还我一个公道。」其间，全院上下急得如同热锅上的蚂蚁——修道院的名声危在旦夕——我的处境早已闹得人尽皆知。他们费尽心机在院墙外把我描绘成一个被恶魔附体之人，在院墙内则千方百计把我*弄*成那副模样。受审的时刻迫近了。为了顾全人性的体面——生怕有伤风化——也生怕听来反倒像是违背实情，主教巡视那日清晨他们为使我够格扮演一个着魔、疯癫、亵渎神明的恶徒所动用的种种手段，我实在不愿在此细述。我先前提到过的那四名修士便是主要的行刑者（我不得不这样称呼他们）。——他们借口我身上没有一处不曾受魔鬼侵染……
+
+---
+
+这还不算完。他们拿圣水劈头盖脸地朝我泼来，几乎将我呛死。紧接着便是如此这般……
+
+---
+
+结果便是，当我被传唤去见在院长与全体僧众簇拥下于教堂内候着我的主教时，我已是半裸着身子，半淹得透湿，气喘吁吁、哽咽窒息，因愤怒、羞辱与恐惧而神志错乱。这正是他们算准了的时刻——我由着他们摆布。我伸出双臂说道：「好啊，就这样拖着我赤身露体、疯疯癫癫地——在我这副饱受摧残的躯壳上把宗教与人性一并践踏殆尽——拖到你们的主教面前去吧！倘若他口吐真言——倘若他尚存良知——你们这群伪善暴虐的恶徒就有祸了！你们用违背天理的残忍手段把我逼得半疯！——折磨得半死！——如今还这副模样把我拖去见主教！也罢，我跟你们走便是。」
+
+===Original===
+
+As I uttered these words, they bound my arms and legs with ropes, carried me down, and placed me at the door of the church, standing close to me. The Bishop was at the altar, the Superior near him; the community filled the choir. They flung me down like a heap of carrion, and retreated as if they fled from the pollution of my touch. This sight struck the Bishop: He said, in a loud voice, “Rise, *unhappy*, and come forward.”
+
+I answered, in a voice whose tones appeared to thrill him, “Bid them unbind me, and I will obey you.”
+
+The Bishop turned a cold and yet indignant look on the Superior, who immediately approached and whispered him. This whispering consultation was carried on for some time; but, though lying on the ground, I could perceive the Bishop shook his head at every whisper of the Superior; and the end of the business was an order to unbind me. I did not fare much the better for this order, for the four monks were still close to me. They held my arms as they led me up the steps to the altar. I was then, for the first time, placed opposite to the Bishop. He was a man, the effect of whose physiognomy was as indelible as that of his character.﻿—The one left its impress on the senses, as strongly as the other did on the soul. He was tall, majestic, and hoary; not a feeling agitated his frame﻿—not a passion had left its trace on his features. He was a marble statue of Episcopacy, chiselled out by the hand of Catholicism﻿—a figure magnificent and motionless. His cold black eyes did not seem to see you, when they were turned on you. His voice, when it reached you, did not address *you*, but your *soul*. Such was his exterior:﻿—for the rest, his character was unimpeachable, his discipline exemplary, his life that of an anchorite hewed out in stone. But he was partially suspected of what is called *liberality* in opinions (that is, of an inclination to Protestantism), and the sanctity of his character went bail in vain for this imputed heterodoxy, which the Bishop could hardly redeem by his rigid cognizance of every conventual abuse in his district, among which my convent happened to be. Such was the man before whom I stood. At the command to unloose me, the Superior showed much agitation; but the command was positive, and I was released. I was then between the four monks, who held me, and I felt that my appearance must have justified the impression he had received. I was ragged, famished, livid, and on fire, with the horrible treatment I had just received. I hoped, however, that my submission to whatever was to be performed, might, in some degree, redeem the opinion of the Bishop. He went with evident reluctance through the forms of exorcism, which were delivered in Latin, while all the time, the monks crossed themselves, and the *acolytes* were not sparing of holy water and of incense. Whenever the terms “*diabole te adjuro*” occurred, the monks who held me twisted my arms, so that I appeared to make contortions, and uttered cries of pain. This, at first, seemed to disturb the Bishop; but when the form of exorcism was over, he commanded me to approach the altar alone. I attempted to do so; but the four monks surrounding me, made it appear an act of great difficulty. He said, “Stand apart﻿—let him alone.” They were compelled to obey. I advanced alone, trembling. I knelt. The Bishop, placing his stole on my head, demanded, “Did I believe in God, and the holy Catholic church?”
+
+Instead of answering, I shrieked, flung off the stole, and trampled in agony on the steps of the altar. The Bishop retreated, while the Superior and the rest advanced. I collected courage as I saw them approach; and, without uttering a word, pointed to the pieces of broken glass which had been thrown on the steps where I stood, and which had pierced me through my torn sandals. The Bishop instantly ordered a monk to sweep them away with the sleeve of his tunic. The order was obeyed in a moment, and the next I stood before him without fear or pain.
+
+===Chinese===
+
+我正说着这些话，他们便拿绳索捆住我的手脚，把我抬下楼，放在教堂门口，自己则紧挨着我站着。主教立在祭坛前，院长侍立一旁；僧众挤满了唱经席。他们像扔一堆腐肉似的把我摔在地上，随后匆匆退开，仿佛唯恐沾上我半点污秽。这一幕触动了主教：他高声说道：「起来，*不幸的人*，走上前来。」
+
+我答道，那嗓音的腔调似乎震动了他：「请命他们替我松绑，我便遵命。」
+
+主教朝院长投去一道冷峻而带着怒意的目光，院长立刻凑上前去低声禀报。这番耳语商议持续了片刻；可我虽躺在地上，却分明看见院长每低语一句，主教便摇一次头；末了，主教下令替我松绑。这道命令并未让我好过多少，因为那四名修士依旧紧贴着我。他们架着我的双臂，押我走上祭坛的台阶。我这才头一次被摆在了主教的对面。这人的相貌给人的印象，恰如他的品性一样不可磨灭——前者深深印在人的感官上，后者则深深印在人的灵魂里。他身材高大，威严凛然，须发花白；没有一丝情感能摇动他的身躯——没有一丝激情在他五官上留下过痕迹。他简直是天主教廷亲手雕琢出的一尊主教职大理石塑像——巍峨而纹丝不动。他那双冰冷的黑眼睛朝你望来时，仿佛根本没在看你。他的声音传到你耳中时，也不是在对*你*说话，而是在对你的*灵魂*说话。这便是他的仪表；——至于为人，他品行无可挑剔，戒律堪称楷模，一生宛如石块凿出的隐修苦行僧。只是他多少被人怀疑怀有所谓「*开明*」的见解（也就是说，有倾向新教之嫌）；即便他品行圣洁，也抵不住这桩加诸其身的异端嫌疑，连他严厉查处辖区内每一座修道院的积弊（我所在的修道院恰在其中）也几乎洗刷不清。我面前站着的便是这样一位人物。松绑的命令一下，院长显得颇为慌乱；但命令斩钉截铁，我还是获释了。随后我站在架住我的四名修士中间，只觉得自己这副模样定然坐实了他先入为主的印象。我衣衫褴褛、面有菜色、脸色青灰，因方才遭受的骇人虐待而浑身滚烫。不过我仍盼着，自己对即将进行的任何仪式顺从受命，兴许多少能挽回主教对我的观感。他显然颇不情愿地走完了驱魔仪式的过场——仪式全程以拉丁文诵念，其间众修士不停画十字，辅祭童（*acolytes*）也毫不吝惜地挥洒圣水与香烟。每当念到「*我奉主名命令你，魔鬼*（*diabole te adjuro*）」这句词时，架住我的修士便暗中狠狠拧我的胳膊，叫我显得仿佛浑身抽搐扭曲，痛呼出声。起初，这似乎令主教颇为不安；可驱魔仪式一毕，他便命我独自走近祭坛。我正要上前，那四名修士却团团围住我，故意显得我举步维艰。他喝道：「退开——由他自己来。」他们只得遵命。我独自走上前，浑身发抖，跪了下来。主教将圣带搭在我头上，问道：「你是否信奉上帝与神圣天主教教会？」
+
+我没有回答，而是发出了一声尖叫，甩掉圣带，痛楚地在祭坛台阶上跺起脚来。主教退后一步，院长与其余众人则一拥而上。见他们围拢过来，我鼓起勇气，一言不发地指向我方才站立处的台阶——那里撒着碎玻璃片，已刺穿了我破烂的草鞋。主教立刻命一名修士用袖口把碎玻璃扫净。命令眨眼间得到执行，下一刻，我便毫无畏惧、也毫无痛楚地重新站在了他面前。
+
+===Original===
+
+He continued to ask, “Why do you not pray in the church?”
+
+“Because its doors are shut against me.”
+
+“How? what is this? A memorial is in my hands urging many complaints against you, and this among the first, that you do not pray in the church.”
+
+“I have told you the doors of the church are shut against me.﻿—Alas! I could no more open them, than I could open the hearts of the community﻿—everything is shut against me here.”
+
+He turned to the Superior, who answered, “The doors of the church are always shut to the enemies of God.”
+
+The Bishop said, with his usual stern calmness, “I am asking a plain question﻿—evasive and circuitous answers will not do. Have the doors of the church been shut against this wretched being?﻿—have you denied him the privilege of addressing God?”
+
+“I did so, because I thought and believed﻿—”
+
+“I ask not what you thought or believed; I ask a plain answer to a matter-of-fact question. Did you, or did you not, deny him access to the house of God?”
+
+“I had reason to believe that﻿—”
+
+“I warn you, these answers may compel me to make you exchange situations in one moment with the object you accuse. Did you, or did you not, shut the doors of the church against him?﻿—answer yes or no.”
+
+The Superior, trembling with fear and rage, said, “I did; and I was justified in doing so.”
+
+“That is for another tribunal to judge. But it seems you plead guilty to the fact of which you accuse him.” The Superior was dumb. The Bishop then examining his paper, addressed me again, “How is it that the monks cannot sleep in their cells from the disturbance you cause?”
+
+“I know not﻿—you must ask them.”
+
+“Does not the evil spirit visit you nightly? Are not your blasphemies, your execrable impurities, disgorged even in the ears of those who have the misfortune to be placed near you? Are you not the terror and the torment of the whole community?”
+
+===Chinese===
+
+他接着问道：「你为何不在教堂里祈祷？」
+
+「因为教堂的大门对我紧闭。」
+
+「怎么？这是什么话？我手里有一份陈情书，控告你种种罪状，其中头一条便是你不在教堂里祈祷。」
+
+「我已经告诉过您，教堂的大门对我紧闭。——唉！我打不开那些门，正如我打不开全院僧众的心门——这里的一切都对我紧闭着。」
+
+他转向院长，院长答道：「教堂的大门向来对上帝的仇敌紧闭。」
+
+主教依旧以他那严峻的平静说道：「我问的是一个直截了当的问题——闪烁其词、兜圈子的回答是不行的。教堂的大门究竟有没有对这个可怜人关上？——你们是不是剥夺了他向上帝祈祷的权利？」
+
+「我那样做，是因为我以为而且深信——」
+
+「我不问你以为或深信什么；我只要你对一个实事求是的问题作直截了当的回答。你究竟有没有禁止他进入上帝的殿堂？」
+
+「我有理由相信——」
+
+「我警告你，再这样答非所问，只怕会逼得我立刻叫你与你所控告的对象互换位置。你究竟有没有把教堂的门对他关上？——回答是或不是。」
+
+院长吓得浑身发抖，又羞又怒地答道：「是我关的；我这样做有充分的理由。」
+
+「那自有别的法庭去裁断。但看来你倒是对自己控告他的那桩事实先认了罪。」院长哑口无言。主教随后低头看了看手里的文书，再次转向我说道：「修士们在各自静室里因你闹出的动静而无法安睡，这又是怎么回事？」
+
+「我不知道——您得去问他们。」
+
+「难道邪灵不是夜夜造访你么？难道你的亵渎之语、你那些可憎的秽言不是连那些不幸住在你隔壁的人都听进耳里了么？难道你不是全院上下恐惧与折磨的根源么？」
+
+===Original===
+
+I answered, “I am what they have made me. I do not deny there are extraordinary noises in my cell, but they can best account for them. I am assailed by whispers close to my bedside: It seems these whispers reach the ears of the brethren, for they burst into my cell, and take advantage of the terror with which I am overwhelmed, to put the most incredible constructions on it.”
+
+“Are there no cries, then, heard in your cell at night?”
+
+“Yes, cries of terror﻿—cries uttered not by one who is celebrating infernal orgies, but dreading them.”
+
+“But the blasphemies, the imprecations, the impurities, which proceed from your lips?”
+
+“Sometimes, in irrepressible terror, I have repeated the sounds that were suggested to my ears; but it was always with an exclamation of horror and aversion, that proved these sounds were not *uttered* but *echoed* by me﻿—as a man may take up a reptile in his hand, and gaze on its hideousness a moment, before he flings it from him. I take the whole community to witness the truth of this. The cries I uttered, the expressions I used, were evidently those of hostility to the infernal suggestions which had been breathed into my ears. Ask the whole community﻿—they must testify, that when they broke into my cell, they found me alone, trembling, convulsed. That I was the victim of those disturbances, they affected to complain of; and though I never was able to guess the means by which this persecution was effected, I am not rash in ascribing it to the hands that covered the walls of my cell with representations of demons, the traces of which still remain.”
+
+“You are also accused of having burst into the church at midnight, defaced the images, trampled on the crucifix, and performed all the acts of a demon violating the sanctuary.”
+
+At this accusation, so unjust and cruel, I was agitated beyond control. I exclaimed, “I flew to the church for protection in a paroxysm of terror, which their machinations had filled me with! I flew there at night, because it was shut against me during the day, as you have discovered! I prostrated myself before the cross, instead of trampling on it! I embraced the images of the blessed saints, instead of violating them! And I doubt whether prayers more sincere were ever offered within these walls, than those I uttered that night amid helplessness, terror, and persecutions!”
+
+“Did you not obstruct and deter the community next morning by your cries, as they attempted to enter the church?”
+
+“I was paralyzed from the effects of lying all night on the stone pavement, where they had flung me. I attempted to rise and crawl away at their approach, and a few cries of pain were extorted from me by my efforts to do so﻿—efforts rendered more painful by their refusing to offer me the slightest assistance. In a word, the whole is a fabrication. I flew to the church to implore for mercy, and they represent it as the outrages of an apostate spirit. Might not the same arbitrary and absurd construction be put on the daily visits of multitudes of afflicted souls, who weep and groan audibly as I did? If I attempted to overturn the crucifix, to deface the images, would not the marks of this violence remain? Would they not have been preserved with care, to substantiate the accusation against me? Is there a trace of them?﻿—there is not, there cannot be, because they never existed.”
+
+===Chinese===
+
+我答道：「我变成这样，全是他们一手造成的。我不否认我静室里确有奇异的声响，但他们自己最清楚那是怎么回事。总有贴近我床边的耳语向我袭来：看来这些耳语也传进了弟兄们的耳朵，因为他们会突然破门而入，趁着我被恐惧压垮之际，对这一切作最荒诞不经的曲解。」
+
+「那么夜里你静室中果真听不见哭喊么？」
+
+「听得见，那是惊恐的哭喊——不是正在庆祝地狱狂欢之人发出的叫喊，而是畏惧那等狂欢之人发出的呼号。」
+
+「可从你嘴里吐出的那些亵渎、咒骂与秽语呢？」
+
+「有时在无法抑制的惊恐之中，我确实重复过灌进我耳里的那些字音；但每次都伴着惊骇与厌恶的呼喊，足以证明那些话并非我主动*吐露*，而只是*复述*——正如一个人兴许会用手抓起一条毒虫，盯视它那丑恶的模样片刻，随即一把甩开。我请全院僧众为这话的真实性作证。我发出的叫喊、我使用的字眼，分明是在斥拒那吹进我耳中的邪恶唆使。您只管问全院僧众——他们必然作证，每逢他们破门闯进我的静室，看到的都是我独自一人在那里战栗抽搐。我才是他们假装抱怨的那些骚乱的受害者；尽管我始终猜不透这场迫害究竟是如何施行的，但将它归咎于那双在我静室四壁画满魔鬼图像的手，我绝非妄断——那些画的痕迹至今犹在。」
+
+「你亦被控于午夜闯入教堂，毁损圣像，践踏十字架，行尽恶魔亵渎圣所之举。」
+
+听见这般既不公又残酷的指控，我激动得再也按捺不住。我高声喊道：「我逃进教堂去，是在他们鬼蜮伎俩吓得我魂飞魄散的狂乱中去寻求庇护的！我夜里逃去，是因为白天教堂对我紧闭，正如您刚才所查明的那样！我伏倒在十字架前，而非践踏它！我拥抱诸位圣徒的圣像，而非亵渎它们！我敢说，在这几堵高墙之内，只怕从未献上过比我那一夜在无助、惊恐与迫害之中所吐露的更加虔诚的祈祷！」
+
+「次日清晨众修士欲进教堂时，你难道不曾用哭喊阻挠惊吓他们么？」
+
+「我被他们扔在石板地上躺了一整夜，浑身早已冻僵麻木。见他们走近，我挣扎着想爬起来躲开，只因使劲挪动才痛得哼出几声——而他们偏不肯伸出一根手指拉我一把，这才叫我痛上加痛。一句话，全都是捏造。我逃进教堂去祈求怜悯，他们却把它说成叛教邪灵的暴行。若是照这般武断荒唐的曲解，岂不是每日里前来教堂、像我一样放声哭泣呻吟的无数苦痛灵魂，也全成了亵渎圣所？我若真想推倒十字架、毁坏圣像，岂能不留下暴行的痕迹？他们岂能不好好保留那些痕迹来坐实我的罪名？可如今有半点痕迹么？——没有，也不可能有，因为根本就没有过这回事。」
+
+===Original===
+
+The Bishop paused. An appeal to his feelings would have been vain, but this appeal to facts had its full effect. After some time, he said, “You can have no objection, then, to render before the whole community the same homage to the representations of the Redeemer and the holy saints, that you say it was your purpose to render them that night?”
+
+“None.” A crucifix was brought me, which I kissed with reverence and unction, and prayed, while the tears streamed from my eyes, an interest in the infinite merits of the sacrifice it represented.
+
+The Bishop then said, “Make a deed of faith, of love, of hope.”
+
+I did so; and though they were extempore, my expressions, I could perceive, made the dignified ecclesiastics who attended on the Bishop, cast on each other looks in which were mingled compassion, interest, and admiration.
+
+The Bishop said, “Where did you learn those prayers?”
+
+“My heart is my only teacher﻿—I have no other﻿—I am allowed no book.”
+
+“How!﻿—recollect what you say.”
+
+“I repeat I have none. They have taken away my breviary, my crucifix;﻿—they have stripped my cell of all its furniture. I kneel on the floor﻿—I pray from the heart. If you deign to visit my cell, you will find I have told you the truth.”
+
+At these words, the Bishop cast a terrible look on the Superior. He recovered himself, however, immediately, for he was a man unaccustomed to any emotion, and felt it at once a suspension of his habits, and an infringement of his rank. In a cold voice he bid me retire; then, as I was obeying him, he recalled me﻿—my appearance for the first time seemed to strike him. He was a man so absorbed in the contemplation of that waveless and frozen tide of duty in which his mind was anchored, without fluctuation, progress, or improvement, that physical objects must be presented before him a long time before they made the least impression on him﻿—his senses were almost ossified. Thus he had come to examine a supposed demoniac; but he had made up his mind that there must be injustice and imposture in the case, and he acted in the matter with a spirit, decision, and integrity, that did him honour.
+
+===Chinese===
+
+主教停顿了下来。若向他诉诸情感原是徒劳，但这一番诉诸事实却收到了十足的成效。过了片刻，他说道：「那么，你总不至于拒绝当着全院僧众的面，向救赎主与诸圣的圣像献上你自称那一夜原本打算献上的同样敬礼吧？」
+
+「绝不拒绝。」有人递来一尊十字架，我怀着敬畏与虔诚亲吻了它，一边泪如泉涌，一边祈求分享它所象征的那场牺牲的无限功德。
+
+主教随后说道：「行一桩信、望、爱之祈。」
+
+我照做了；虽然是即席吐露，我却察觉到自己说出的言辞令随侍主教的几位高阶教士彼此交换起眼神，那目光里交织着怜悯、关切与赞叹。
+
+主教问：「这些祷词你是从哪里学来的？」
+
+「我的心便是我唯一的老师——我再无别师——他们不许我保留任何书籍。」
+
+「什么！——想清楚再说。」
+
+「我再说一遍，我一本书也没有。他们夺走了我的日课经、我的十字架；——他们剥光了我静室里的一切陈设。我跪在地板上——用心灵祈祷。您若肯屈尊去看一看我的静室，便知我所言句句属实。」
+
+听见这话，主教朝院长投去一道可怖的目光。不过他立刻镇定下来，因为他素来不惯动情，总觉得动情既打乱了自己的惯常持守，又有失自己的身份体统。他用冰冷的嗓音命我退下；可我正要遵命离去时，他又把我唤了回来——我的外表似乎头一遭触动了他。此人一心沉浸在职责那片无波冰封的静海之中，心神锚定其间，不起波澜、不进不退，以至于凡俗形体之物往往要在他眼前摆上许久，才能在他心里留下半分印记——他的感官几乎已经骨化。故此，他此来原是要审问一个传闻中的着魔者；可他既已断定案中必有冤屈与欺诈，行事便展现出一种令人钦敬的气魄、果断与公正。
+
+===Original===
+
+But, all the time, the horror and misery of my appearance, which would have made the first impression on a man whose feelings were at all *external*, made the last. They struck him as I slowly and painfully crawled from the steps of the altar, and the impression was forcible in proportion to its slowness. He called me back and inquired, as if he saw me for the first time, “How is it your habit is so scandalously ragged?”
+
+At these words I thought I could disclose a scene that would have added to the Superior’s humiliation, but I only said, “It is the consequence of the ill treatment I have experienced.” Several other questions of the same kind, relating to my appearance, which was deplorable enough, followed, and at last I was forced to make a full discovery. The Bishop was incensed at the detail more than was credible. Rigid minds, when they yield themselves to emotion, do it with a vehemence inconceivable, for to them everything is a duty, and passion (when it occurs) among the rest. Perhaps the novelty of emotion, too, may be a delightful surprise to them.
+
+More than all this was the case now with the good Bishop, who was as pure as he was rigid, and shrunk with horror, disgust, and indignation, at the detail I was compelled to give, which the Superior trembled at my uttering, and which the community dared not to contradict. He resumed his cold manner; for to him feeling was an effort, and rigour a habit, and he ordered me again to retire. I obeyed, and went to my cell. The walls were as bare as I had described them, but, even contrasted with all the splendour and array of the scene in the church, they seemed emblazoned with my triumph. A dazzling vision passed before me for a moment, then all subsided; and, in the solitude of my cell, I knelt and implored the Almighty to touch the Bishop’s heart, and impress on him the moderation and simplicity with which I had spoken. As I was thus employed, I heard steps in the passage. They ceased for a moment, and I was silent. It appeared the persons overheard me, and paused; and these few words, uttered in solitude, made, I found, a deep impression on them. A few moments after the Bishop, with some dignified attendants, followed by the Superior, entered my cell. The former all stopped, horror-struck at its appearance.
+
+===Chinese===
+
+然而，若换作一个性情稍显*外露*的人，我这副凄惨恐怖的模样本该在第一时间便撞入他眼帘，可在主教这里却落在了最后。当我拖着伤痛的身子缓缓爬离祭坛台阶时，这副惨状终于猛然撞进了他心里，而这份印象之深，恰恰与它来得迟缓成正比。他把我唤了回去，仿佛头一次看见我似的问道：「你的道袍怎么会破烂得如此不堪？」
+
+听见这话，我原想将院长的种种丑事和盘托出，让他更加无地自容，却只答道：「这是我所遭受的虐待所致。」紧接着他又就我这副着实凄惨的模样接连追问了几句，末了逼得我只得如实招来。听完那些细节，主教震怒之极，简直令人难以置信。古板严苛之人一旦动起情来，其猛烈往往超乎想象，因为对他们而言万事皆为本分，连愤怒（一旦发作）也不例外。或许，情感对他们而言本就稀罕，反倒成了一种痛快的惊喜。
+
+此刻这位善良的主教正是如此——他有多严苛便有多纯洁——听完我被迫道出的细情，他震惊、厌恶而又愤慨得直往后缩；我诉说时，院长在一旁浑身战栗，僧众们更是无一人敢出言反驳。随后他恢复了冷峻的神态——因为对他而言，动情反倒吃力，严厉才是习惯——再次命我退下。我遵命回到静室。四壁诚如我所言空空如也，可即便是与教堂里那番盛大华丽的场面相比，这四堵光墙此刻仿佛也铭刻着我的凯旋。一幅耀眼的幻景在我眼前掠过片刻，随即归于平静；在静室的孤寂中，我跪下来恳求全能的上帝感动主教的心，让他牢记我方才陈辞时的温和与坦诚。正当我如此祷告时，我听见走廊里传来脚步声。脚步声停了一瞬，我也随之中断。看来来人听见了我的祷词，特意驻足；后来我才得知，我在独处时吐露的这几句话，给他们留下了极深的印象。片刻之后，主教带着几位高阶随从，后面跟着院长，一齐踏进了我的静室。前面几位一进门，见了屋里的光景，个个惊骇得停住了脚步。
+
+===Original===
+
+I have told you, sir, that my cell now consisted of four bare walls and a bed;﻿—it was a scandalous, degrading sight. I was kneeling in the middle of the floor, God knows, without the least idea of producing an effect. The Bishop gazed around him for some time, while the ecclesiastics who attended him testified their horror by looks and attitudes that needed no interpretation. The Bishop, after a pause, turned to the Superior, “Well, what do you say to this?”
+
+The Superior hesitated, and at last said, “I was ignorant of this.”
+
+“That is false,” said the Bishop; “and even if it was true, it would be your crimination, not your apology. Your duty binds you to visit the cells every day; how could you be ignorant of the shameful state of this cell, without neglecting your own duties?” He took several turns about the cell, followed by the ecclesiastics, shrugging their shoulders, and throwing on each other looks of disgust. The Superior stood dismayed. They went out, and I could hear the Bishop say, in the passage, “All this disorder must be rectified before I quit the house.” And to the Superior, “You are unworthy of the situation you hold﻿—you ought to be deposed.” And he added in severer tones, “Catholics, monks, Christians, this is shocking﻿—horrible! tremble for the consequences of my next visit, if the same disorders exist﻿—I promise you it shall be repeated soon.” He then returned, and standing at the door of my cell, said to the Superior, “Take care that all the abuses committed in this cell are rectified before tomorrow morning.” The Superior signified his submission to this order in silence.
+
+===Chinese===
+
+先生，我告诉过您，我的静室如今只剩四堵光墙和一张床；——那实在是一副有辱门风、令人发指的景象。我正跪在地板正中，天可怜见，丝毫没有作态博人眼球的念头。主教环顾四周良久，随侍的教士们也纷纷用无需解释的神色与姿态表露出他们的惊骇。主教沉默片刻，转向院长问道：「好吧，对此你还有什么话好说？」
+
+院长支吾了半天，末了答道：「我对此事一无所知。」
+
+「撒谎，」主教厉声道，「就算是真的，这也正是你的罪状，而非你的开脱。你的职责规定你每日必须巡视各间静室；若非你自己玩忽职守，又怎会对这间静室如此丢人的光景一无所知？」他在静室里来回踱了几步，那几位教士紧随其后，个个耸肩摇头，彼此投去厌恶的目光。院长呆立一旁，面如死灰。他们走了出去，我听见主教在走廊里说道：「在我离开本院之前，所有这些乱象必须一概纠正。」他又对院长说道：「你不配坐在如今这个位子上——你理当被革职。」接着他用更加严厉的口吻补充道：「天主教徒们，修士们，基督徒们，这真是骇人听闻——惨不忍睹！若是仍旧存在这等乱象，你们就等着为我下一次巡视的后果战栗吧——我向你们保证，用不了多久我就会再来。」说完他折返回来，站在我静室门口，对院长吩咐道：「务必在明早之前，把这间静室里犯下的一切弊端全数纠正。」院长一言不发，低头领命。
+
+===Original===
+
+That evening I went to sleep on a bare mattress, between four dry walls. I slept profoundly, from exhaustion and fatigue. I awoke in the morning far beyond the time for matins, and found myself surrounded by all the comforts that can be bestowed on a cell. As if magic had been employed during my sleep, crucifix, breviary, desk, table, everything was replaced. I sprung from bed, and actually gazed in ecstasy around my cell. As the day advanced, and the hour for refection approached, my ecstasy abated, and my terrors increased;﻿—it is not easy to pass from extreme humiliation and utter abhorrence, to your former state in the society of which you are a member. When the bell rung I went down. I stood at the door for a moment﻿—then, with an impulse, like despair, I entered, and took my usual place. No opposition was made﻿—not a word was said. The community separated after dinner. I watched for the toll of the bell for vespers﻿—I imagined that would be decisive. The bell tolled at last﻿—the monks assembled. I joined them without opposition﻿—I took my place in the choir﻿—my triumph was complete, and I trembled at it. Alas! in what moment of success do we not feel a sensation of terror? Our destiny always acts the part of the ancient slave to us, who was required every morning to remind the monarch that he was a man; and it seldom neglects to fulfil its own predictions before the evening. Two days passed away﻿—the storm that had so long agitated us, seemed to have sunk into a sudden calm. I resumed my former place﻿—I performed the customary duties﻿—no one congratulated or reviled me. They all seemed to consider me as one beginning monastic life de novo. I passed two days of perfect tranquillity, and I take God to witness, I enjoyed this triumph with moderation. I never reverted to my former situation﻿—I never reproached those who had been agents in it﻿—I never uttered a syllable on the subject of the visitation, which had made me and the whole convent change places in the space of a few hours, and the oppressed take the part (if he pleased) of the oppressor. I bore my success with temperance, for I was supported by the hope of liberation. The Superior’s triumph was soon to come.
+
+===Chinese===
+
+那天晚上，我在四堵光墙之间的一张光床垫上合衣睡去。因筋疲力尽，我睡得极沉。次日早晨我醒来时，早已过了早课的时辰，却发现自己已被一间静室所能拥有的一切舒适陈设环绕。仿佛趁我熟睡之际有人施了魔法，十字架、日课经、书桌、矮桌，样样都已物归原处。我从床上一跃而起，简直狂喜地环顾着自己的静室。然而随着日影推移，用膳的时辰渐渐逼近，我的狂喜消退了，恐惧却与日俱增；——一个人刚经历过极度的羞辱与彻骨的厌弃，想要重回自己所属那个群体从前的地位，谈何容易。钟声响起，我下了楼。我在门口站定片刻——随后带着一股近乎绝望的冲动走了进去，坐回自己平日的位置。无人阻拦——也无人出声。用过正餐后，僧众各自散去。我守候着晚课的钟声——我觉得那才是见分晓的一刻。钟声终于敲响——修士们齐集一堂。我加入他们行列，未遭半点阻拦——我在唱经席上站定自己的位子——我的胜利彻底圆满，我却为此浑身战栗。唉！在成功的时刻，我们又有哪一回不感到一丝恐惧呢？我们的命运总在对我们扮演着古时候那个奴隶的角色——每日清晨都要提醒君王记住自己不过是个凡人；而它也极少忘记在入夜之前便应验自己的预言。两天过去了——那场搅扰了我们许久的暴风雨，似乎骤然平息下来。我恢复了昔日的位置——履行着日常的功课——无人向我道贺，也无人再辱骂我。众人似乎都把我视作一个从头开始（*de novo*）修道生涯的新人。我度过了两天彻底安宁的日子；我指着上帝发誓，我以克制之心享用着这场胜利。我从不重提往昔的遭际——从不责怪那些曾对我下手的帮凶——对那场在短短几个钟头内便令我与全院易地而处、甚至令受压迫者（只要他愿意）得以反过来压迫旁人的巡视审查，我也绝口不提半个字。我节制地承受着自己的胜利，因为我心里还撑着获得自由的希望。然而院长的胜利，也很快就要到来了。
+
+===Original===
+
+On the third morning I was summoned to the parlour, where a messenger put into my hands a packet, containing (as I well understood) the result of my appeal. This, according to the rules of the convent, I was compelled to put first into the hands of the Superior to read, before I was permitted to read it myself. I took the packet, and slowly walked to the Superior’s apartment. As I held it in my hand, I considered it, felt every corner, weighed it over and over again in my hand, tried to catch an omen from its very shape. Then a withering thought crossed me, that, if its intelligence was auspicious, the messenger would have put it into my hands with an air of triumph, that, in spite of convent etiquette, I might break open the seals which enclosed the sentence of my liberation. We are very apt to take our presages from our destination, and mine being that of a monk, no wonder its auguries were black﻿—and were verified.
+
+I approached the Superior’s cell with the packet. I knocked, was desired to enter, and, my eyes cast down, could only distinguish the hems of many habits, whose wearers were all assembled in the Superior’s apartment. I offered the packet with reverence. The Superior cast a careless eye over it, and then flung it on the floor. One of the monks approached to take it up. The Superior exclaimed, “Hold, let *him* take it up.” I did so, and retired to my cell, making first a profound reverence to the Superior. I then went to my cell, where I sat down with the fatal packet in my hands. I was about to open it, when a voice from within me seemed to say﻿—It is useless, you must know the contents already. It was some hours before I perused it﻿—it contained the account of the failure of my appeal. It seemed, from the detail, that the advocate had exerted his abilities, zeal, and eloquence to the utmost; and that, at one time, the court had been near deciding in favour of my claims, but the precedent was reckoned too dangerous. The advocate on the other side had remarked, “If this succeeds, we shall have all the monks in Spain appealing against their vows.” Could a stronger argument have been used in favour of my cause? An impulse so universal must surely originate in nature, justice, and truth.
+
+---
+
+			
+
+(On reverting to the disastrous issue of his appeal, the unfortunate Spaniard was so much overcome, that it was some days before he could resume his narrative.)
+
+===Chinese===
+
+第三天早晨，我被传唤到会客室，一名信使往我手里递了一封公文包，里面装着的（我心里再明白不过）正是我上诉案的裁决结果。照修道院的规矩，这封公文我必须先交到院长手里拆阅，然后方许自己阅读。我接过公文包，缓缓走向院长的住处。我将它捧在手里，端详着它，摸遍它的每一个边角，在掌心里一遍又一遍地掂量它的轻重，试图单凭它的形状便窥出吉凶之兆。随后一个令我心灰意冷的念头掠过脑海：倘若里面的消息是吉兆，信使方才递给我时定会带着几分得意神色，好教我顾不得修院礼数，当场拆开那封装着我重获自由判决书的火漆封口。人总是容易依着自己的归宿来卜测吉凶；既然我的归宿注定是个修士，也难怪它的预兆一片漆黑——而且果真应验了。
+
+我捧着公文包走近院长的静室。我敲门，里面传出准许进入的吩咐；我低垂着眼帘，只看得见许多道袍的下摆，它们的主人此刻正齐聚在院长室中。我恭恭敬敬地呈上公文包。院长漫不经心地扫了一眼，随手便将它摔在地板上。一名修士走上前想替他拾起。院长喝道：「住手，叫*他*自己拾。」我照办了，先向院长深深鞠了一躬，然后退回自己的静室。回到静室后，我手里捏着那封致命的公文包坐了下来。我正要拆封，心底仿佛响起一个声音说——白费力气，里面的内容你早就该猜到了。过了好几个钟头，我才终于将它读完——里面写的正是我上诉败诉的详情。从细述来看，我的讼师确已竭尽了才智、热忱与口才；法庭一度也几乎要裁定支持我的诉求，只是终究认为此例一开太过危险。对方的讼师曾这样陈辞：「此案若胜，不出几日，全西班牙的修士便都要起诉撤回誓愿了。」世上还有比这更能替我的案子作证的论据么？一种如此普遍的冲动，岂不必然源自天性、公道与真理？
+
+---
+
+（重提这桩上诉案的惨痛结局时，那位不幸的西班牙人悲恸难抑，竟过了好几天才得以继续讲述他的故事。）
