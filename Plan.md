@@ -13,9 +13,9 @@
 | **阶段一：下载与选品 (Download & Sourcing)** | 全量 **1499** 本已 100% 下载封存 | **647** 本精选入库 / **852** 本已过滤(已有中译本) | 原书底库：1499 本全量封存 |
 | **阶段二：翻译执行 (Translation)** | **647** 完 / **0** 译 / **0** 待（共 647 本） | **18179** / 18179 篇（**305862.2** / 305862.2 KB）· **100.0%** | 译文产物：`翻译项目/<项目>/译文/*.zh-CN.md` |
 | **阶段三：独立审校 (Review & Audit)** | **457** 本已审 / **190** 本待审 | 覆盖精读 **457** 本（**70.6%** 基于已译完） | 审核报告：`翻译项目/<项目>/审核报告.md` |
-| **阶段四：出版打包 (EPUB Packaging)** | **641** 本已打包 / **6** 本待打包 | 交付标准双语 EPUB **641** 本（**99.1%** 基于已译完） | 最终出版：`翻译项目/<项目>/<书名>.epub` |
+| **阶段四：出版打包 (EPUB Packaging)** | **647** 本已打包 / **0** 本待打包 | 交付标准双语 EPUB **647** 本（**100.0%** 基于已译完） | 最终出版：`翻译项目/<项目>/<书名>.epub` |
 
-> 📈 **全流程里程碑**：全量 **1499** 本原书已全部入库；精选 **647** 本无译本书目中，已有 **647** 本译完，**457** 本完成独立审校，**641** 本完成双语 EPUB 出版打包。
+> 📈 **全流程里程碑**：全量 **1499** 本原书已全部入库；精选 **647** 本无译本书目中，已有 **647** 本译完，**457** 本完成独立审校，**647** 本完成双语 EPUB 出版打包。
 
 ---
 
@@ -37,7 +37,7 @@
 | 12 | `algis-budrys_short-fiction` | ✅ 已入库 | [✅ **100%**](翻译项目/algis-budrys_short-fiction/译文) (10篇) | [✅ 已审(A)](翻译项目/algis-budrys_short-fiction/审核报告.md) | [📦 345KB](翻译项目/algis-budrys_short-fiction/Short Fiction.epub) | A 优秀 | 数据层五项全数达标（块段三方零不对称、英文块逐字节全等、数字全… |
 | 13 | `ambrose-bierce_can-such-things-be` | ✅ 已入库 | [✅ **100%**](翻译项目/ambrose-bierce_can-such-things-be/译文) (51篇) | [✅ 已审(C)](翻译项目/ambrose-bierce_can-such-things-be/审核报告.md) | [📦 334KB](翻译项目/ambrose-bierce_can-such-things-be/Can Such Things Be.epub) | C 需关注 | 译文本身质量良好（冷峻反讽、灵异氛围与长句拆分处理到位，逐块… |
 | 14 | `ambrose-bierce_in-the-midst-of-life` | ✅ 已入库 | [✅ **100%**](翻译项目/ambrose-bierce_in-the-midst-of-life/译文) (29篇) | [✅ 已审(B)](翻译项目/ambrose-bierce_in-the-midst-of-life/审核报告.md) | [📦 398KB](翻译项目/ambrose-bierce_in-the-midst-of-life/在人生中途.epub) | B 良好（合格可出版，需针对发现的缺陷执行定向修复） | 全书各章节经分卷 … |
-| 15 | `ambrose-bierce_poetry` | ✅ 已入库 | [✅ **100%**](翻译项目/ambrose-bierce_poetry/译文) (931篇) | ⏳ 待审 | — | 已译完待审 |
+| 15 | `ambrose-bierce_poetry` | ✅ 已入库 | [✅ **100%**](翻译项目/ambrose-bierce_poetry/译文) (931篇) | ⏳ 待审 | [📦 809KB](翻译项目/ambrose-bierce_poetry/安布罗斯·比尔斯诗集.epub) | 已译完待审 |
 | 16 | `ameen-rihani_poetry` | ✅ 已入库 | [✅ **100%**](翻译项目/ameen-rihani_poetry/译文) (82篇) | [✅ 已审(B)](翻译项目/ameen-rihani_poetry/审核报告.md) | [📦 115KB](翻译项目/ameen-rihani_poetry/阿明·里哈尼诗集.epub) | B 良好（极度接近 A 优秀；全书 82 篇 2,681 行诗句实现严格 1… |
 | 17 | `ameen-rihani_the-book-of-khalid` | ✅ 已入库 | [✅ **100%**](翻译项目/ameen-rihani_the-book-of-khalid/译文) (36篇) | [✅ 已审(B)](翻译项目/ameen-rihani_the-book-of-khalid/审核报告.md) | [📦 483KB](翻译项目/ameen-rihani_the-book-of-khalid/哈立德之书.epub) | B 良好（语义层接近优秀，扣分在跨篇一致性） | 译稿语义零错漏、无截断无英… |
 | 18 | `andre-norton_key-out-of-time` | ✅ 已入库 | [✅ **100%**](翻译项目/andre-norton_key-out-of-time/译文) (18篇) | [✅ 已审(B)](翻译项目/andre-norton_key-out-of-time/审核报告.md) | [📦 293KB](翻译项目/andre-norton_key-out-of-time/脱离时间的钥匙.epub) | B 良好（含 1 处 A 级重大章末截断与整段漏译） | 全书前 17 章译… |
@@ -75,7 +75,7 @@
 | 50 | `anthony-trollope_the-dukes-children` | ✅ 已入库 | [✅ **100%**](翻译项目/anthony-trollope_the-dukes-children/译文) (80篇) | ⏳ 待审 | [📦 972KB](翻译项目/anthony-trollope_the-dukes-children/公爵的儿女.epub) | 已译完待审 |
 | 51 | `anthony-trollope_the-eustace-diamonds` | ✅ 已入库 | [✅ **100%**](翻译项目/anthony-trollope_the-eustace-diamonds/译文) (80篇) | ⏳ 待审 | [📦 1170KB](翻译项目/anthony-trollope_the-eustace-diamonds/尤斯塔斯钻石.epub) | 已译完待审 |
 | 52 | `anthony-trollope_the-small-house-at-allington` | ✅ 已入库 | [✅ **100%**](翻译项目/anthony-trollope_the-small-house-at-allington/译文) (60篇) | ⏳ 待审 | [📦 1086KB](翻译项目/anthony-trollope_the-small-house-at-allington/奥灵顿的小宅.epub) | 已译完待审 |
-| 53 | `anthony-trollope_the-way-we-live-now` | ✅ 已入库 | [✅ **100%**](翻译项目/anthony-trollope_the-way-we-live-now/译文) (100篇) | ⏳ 待审 | — | 已译完待审 |
+| 53 | `anthony-trollope_the-way-we-live-now` | ✅ 已入库 | [✅ **100%**](翻译项目/anthony-trollope_the-way-we-live-now/译文) (100篇) | ⏳ 待审 | [📦 1554KB](翻译项目/anthony-trollope_the-way-we-live-now/我们如今的生活方式.epub) | 已译完待审 |
 | 54 | `archibald-alexander_a-day-at-a-time` | ✅ 已入库 | [✅ **100%**](翻译项目/archibald-alexander_a-day-at-a-time/译文) (33篇) | [✅ 已审(A)](翻译项目/archibald-alexander_a-day-at-a-time/审核报告.md) | [📦 197KB](翻译项目/archibald-alexander_a-day-at-a-time/一天一天地过.epub) | A 优秀 | 全书 33 篇 235 个双语块实现 100% 严密同位对照，… |
 | 55 | `arnold-bennett_riceyman-steps` | ✅ 已入库 | [✅ **100%**](翻译项目/arnold-bennett_riceyman-steps/译文) (54篇) | ⏳ 待审 | [📦 476KB](翻译项目/arnold-bennett_riceyman-steps/莱斯门台阶.epub) | 已译完待审 |
 | 56 | `arnold-bennett_the-grand-babylon-hotel` | ✅ 已入库 | [✅ **100%**](翻译项目/arnold-bennett_the-grand-babylon-hotel/译文) (30篇) | [✅ 已审(C)](翻译项目/arnold-bennett_the-grand-babylon-hotel/审核报告.md) | [📦 356KB](翻译项目/arnold-bennett_the-grand-babylon-hotel/The Grand Babylon Hotel.epub) | C 需关注 | 全书 30 章 / 483 块已逐块中英对照精读完毕，译文语… |
@@ -129,7 +129,7 @@
 | 104 | `charles-babbage_passages-from-the-life-of-a-philosopher` | ✅ 已入库 | [✅ **100%**](翻译项目/charles-babbage_passages-from-the-life-of-a-philosopher/译文) (42篇) | ⏳ 待审 | [📦 643KB](翻译项目/charles-babbage_passages-from-the-life-of-a-philosopher/Passages from the Life of a Philosopher.epub) | 已译完待审 |
 | 105 | `charles-beaumont_short-fiction` | ✅ 已入库 | [✅ **100%**](翻译项目/charles-beaumont_short-fiction/译文) (3篇) | [✅ 已审(A)](翻译项目/charles-beaumont_short-fiction/审核报告.md) | [📦 74KB](翻译项目/charles-beaumont_short-fiction/鲍蒙特短篇集.epub) | A 优秀 | 全书三篇译文整体质量极其优秀，无语义错配、无整段漏译、无章末截… |
 | 106 | `charles-kingsley_hypatia` | ✅ 已入库 | [✅ **100%**](翻译项目/charles-kingsley_hypatia/译文) (30篇) | [✅ 已审(B)](翻译项目/charles-kingsley_hypatia/审核报告.md) | [📦 875KB](翻译项目/charles-kingsley_hypatia/希帕蒂娅.epub) | B 良好 | 译文信达雅俱佳，无错配、漏译、截断等硬伤；主要问题集中在人名/… |
-| 107 | `charles-robert-maturin_melmoth-the-wanderer` | ✅ 已入库 | [✅ **100%**](翻译项目/charles-robert-maturin_melmoth-the-wanderer/译文) (39篇) | ⏳ 待审 | — | 已译完待审 |
+| 107 | `charles-robert-maturin_melmoth-the-wanderer` | ✅ 已入库 | [✅ **100%**](翻译项目/charles-robert-maturin_melmoth-the-wanderer/译文) (39篇) | ⏳ 待审 | [📦 1197KB](翻译项目/charles-robert-maturin_melmoth-the-wanderer/漫游者梅尔莫斯.epub) | 已译完待审 |
 | 108 | `charles-w-chesnutt_the-conjure-woman` | ✅ 已入库 | [✅ **100%**](翻译项目/charles-w-chesnutt_the-conjure-woman/译文) (12篇) | [✅ 已审(A)](翻译项目/charles-w-chesnutt_the-conjure-woman/审核报告.md) | [📦 258KB](翻译项目/charles-w-chesnutt_the-conjure-woman/The Conjure Woman.epub) | A 优秀（出版预备级） | > 全书 12 个文件、531 个对照块结构完备… |
 | 109 | `charles-w-chesnutt_the-marrow-of-tradition` | ✅ 已入库 | [✅ **100%**](翻译项目/charles-w-chesnutt_the-marrow-of-tradition/译文) (38篇) | ⏳ 待审 | [📦 433KB](翻译项目/charles-w-chesnutt_the-marrow-of-tradition/传统的骨髓.epub) | 已译完待审 |
 | 110 | `charlotte-m-yonge_the-clever-woman-of-the-family` | ✅ 已入库 | [✅ **100%**](翻译项目/charlotte-m-yonge_the-clever-woman-of-the-family/译文) (30篇) | ⏳ 待审 | [📦 865KB](翻译项目/charlotte-m-yonge_the-clever-woman-of-the-family/家中的聪明女人.epub) | 已译完待审 |
@@ -310,7 +310,7 @@
 | 285 | `h-beam-piper_four-day-planet` | ✅ 已入库 | [✅ **100%**](翻译项目/h-beam-piper_four-day-planet/译文) (22篇) | [✅ 已审](翻译项目/h-beam-piper_four-day-planet/审核报告.md) | [📦 293KB](翻译项目/h-beam-piper_four-day-planet/四日行星.epub) | 良好（准优秀 / A- 级，出版基准良好） | 全书 22 篇译稿气韵饱满硬… |
 | 286 | `h-beam-piper_little-fuzzy` | ✅ 已入库 | [✅ **100%**](翻译项目/h-beam-piper_little-fuzzy/译文) (17篇) | [✅ 已审(B)](翻译项目/h-beam-piper_little-fuzzy/审核报告.md) | [📦 296KB](翻译项目/h-beam-piper_little-fuzzy/小毛绒.epub) | B 良好 | 全书 332 个双语块语义完整对应、无漏译错配无截断，术语表执… |
 | 287 | `h-beam-piper_murder-in-the-gunroom` | ✅ 已入库 | [✅ **100%**](翻译项目/h-beam-piper_murder-in-the-gunroom/译文) (22篇) | [✅ 已审(B)](翻译项目/h-beam-piper_murder-in-the-gunroom/审核报告.md) | [📦 357KB](翻译项目/h-beam-piper_murder-in-the-gunroom/Murder in the Gunroom.epub) | B 良好（合格可出版，需针对关键破案时间线定向整改） | 全书 21 章及题… |
-| 288 | `h-beam-piper_short-fiction` | ✅ 已入库 | [✅ **100%**](翻译项目/h-beam-piper_short-fiction/译文) (28篇) | ⏳ 待审 | — | 已译完待审 |
+| 288 | `h-beam-piper_short-fiction` | ✅ 已入库 | [✅ **100%**](翻译项目/h-beam-piper_short-fiction/译文) (28篇) | ⏳ 待审 | [📦 1879KB](翻译项目/h-beam-piper_short-fiction/Short Fiction.epub) | 已译完待审 |
 | 289 | `h-beam-piper_space-viking` | ✅ 已入库 | [✅ **100%**](翻译项目/h-beam-piper_space-viking/译文) (27篇) | [✅ 已审(B)](翻译项目/h-beam-piper_space-viking/审核报告.md) | [📦 355KB](翻译项目/h-beam-piper_space-viking/太空维京.epub) | B 良好 | 全篇忠实完整、数据层近乎零瑕，仅若干专名跨章异译与术语定名微漂… |
 | 290 | `h-beam-piper_the-cosmic-computer` | ✅ 已入库 | [✅ **100%**](翻译项目/h-beam-piper_the-cosmic-computer/译文) (22篇) | [✅ 已审(B)](翻译项目/h-beam-piper_the-cosmic-computer/审核报告.md) | [📦 338KB](翻译项目/h-beam-piper_the-cosmic-computer/The Cosmic Computer.epub) | B 良好 | 全书 22 章 378 块逐块精读，中英段落三方对齐零缺失、数… |
 | 291 | `h-beam-piper_uller-uprising` | ✅ 已入库 | [✅ **100%**](翻译项目/h-beam-piper_uller-uprising/译文) (17篇) | [✅ 已审(A)](翻译项目/h-beam-piper_uller-uprising/审核报告.md) | [📦 289KB](翻译项目/h-beam-piper_uller-uprising/乌勒尔起义.epub) | A 优秀 | 全书 17 篇译文达到极高水准的出版级品质，精准再现了 H·比… |
@@ -356,7 +356,7 @@
 | 331 | `ivy-compton-burnett_pastors-and-masters` | ✅ 已入库 | [✅ **100%**](翻译项目/ivy-compton-burnett_pastors-and-masters/译文) (7篇) | [✅ 已审(B)](翻译项目/ivy-compton-burnett_pastors-and-masters/审核报告.md) | [📦 133KB](翻译项目/ivy-compton-burnett_pastors-and-masters/牧师与校长.epub) | B 良好 | 全书 7 篇 213 个双语块逐块核对，段落对应率 100%，… |
 | 332 | `j-j-connington_murder-in-the-maze` | ✅ 已入库 | [✅ **100%**](翻译项目/j-j-connington_murder-in-the-maze/译文) (18篇) | [✅ 已审](翻译项目/j-j-connington_murder-in-the-maze/审核报告.md) | [📦 374KB](翻译项目/j-j-connington_murder-in-the-maze/Murder in the Maze.epub) | 全书 18 章译文结构极为严密，无任何错配、漏译、章末截断与重大数字偏差；古… |
 | 333 | `j-j-connington_mystery-at-lynden-sands` | ✅ 已入库 | [✅ **100%**](翻译项目/j-j-connington_mystery-at-lynden-sands/译文) (18篇) | [✅ 已审(B)](翻译项目/j-j-connington_mystery-at-lynden-sands/审核报告.md) | [📦 408KB](翻译项目/j-j-connington_mystery-at-lynden-sands/Mystery at Lynden Sands.epub) | B 良好（合格可出版，需回正第 6 章局部段落串位） | 全书 18 篇共 … |
-| 334 | `j-j-connington_nordenholts-million` | ✅ 已入库 | [✅ **100%**](翻译项目/j-j-connington_nordenholts-million/译文) (22篇) | ⏳ 待审 | — | 已译完待审 |
+| 334 | `j-j-connington_nordenholts-million` | ✅ 已入库 | [✅ **100%**](翻译项目/j-j-connington_nordenholts-million/译文) (22篇) | ⏳ 待审 | [📦 446KB](翻译项目/j-j-connington_nordenholts-million/Nordenholt’s Million.epub) | 已译完待审 |
 | 335 | `j-j-connington_the-case-with-nine-solutions` | ✅ 已入库 | [✅ **100%**](翻译项目/j-j-connington_the-case-with-nine-solutions/译文) (19篇) | [✅ 已审(B)](翻译项目/j-j-connington_the-case-with-nine-solutions/审核报告.md) | [📦 359KB](翻译项目/j-j-connington_the-case-with-nine-solutions/九种解答.epub) | B 良好（合格可出版，需针对发现的缺陷执行定向修复） | 全书各章节经分卷 … |
 | 336 | `j-j-connington_tragedy-at-ravensthorpe` | ✅ 已入库 | [✅ **100%**](翻译项目/j-j-connington_tragedy-at-ravensthorpe/译文) (15篇) | [✅ 已审(A)](翻译项目/j-j-connington_tragedy-at-ravensthorpe/审核报告.md) | [📦 339KB](翻译项目/j-j-connington_tragedy-at-ravensthorpe/拉文斯索普悲剧.epub) | A 优秀 | 全书710块段落完全闭合、数字零差错、文风典雅，仅查出个别同名… |
 | 337 | `j-k-huysmans_la-bas_keene-wallace` | ✅ 已入库 | [✅ **100%**](翻译项目/j-k-huysmans_la-bas_keene-wallace/译文) (23篇) | ⏳ 待审 | [📦 460KB](翻译项目/j-k-huysmans_la-bas_keene-wallace/Là-Bas.epub) | 已译完待审 |
@@ -572,7 +572,7 @@
 | 547 | `richard-steele_the-conscious-lovers` | ✅ 已入库 | [✅ **100%**](翻译项目/richard-steele_the-conscious-lovers/译文) (11篇) | [✅ 已审(B)](翻译项目/richard-steele_the-conscious-lovers/审核报告.md) | [📦 142KB](翻译项目/richard-steele_the-conscious-lovers/有情的恋人.epub) | B 良好（接近 A 优秀） | 全书 11 篇共 149 对双语块逐篇对照精… |
 | 548 | `richmal-crompton_just-william` | ✅ 已入库 | [✅ **100%**](翻译项目/richmal-crompton_just-william/译文) (12篇) | [✅ 已审(A)](翻译项目/richmal-crompton_just-william/审核报告.md) | [📦 244KB](翻译项目/richmal-crompton_just-william/正是威廉.epub) | A 优秀 | 全书 12 篇、469 组双语对照块结构 100% 闭合合规，… |
 | 549 | `ring-lardner-george-s-kaufman_june-moon` | ✅ 已入库 | [✅ **100%**](翻译项目/ring-lardner-george-s-kaufman_june-moon/译文) (4篇) | [✅ 已审(B)](翻译项目/ring-lardner-george-s-kaufman_june-moon/审核报告.md) | [📦 111KB](翻译项目/ring-lardner-george-s-kaufman_june-moon/六月之月.epub) | B 良好 | 译笔流畅老练，方言土腔与歌词韵译是全书最大亮点，无错配、漏译、… |
-| 550 | `ring-lardner_fred-gross-stories` | ✅ 已入库 | [✅ **100%**](翻译项目/ring-lardner_fred-gross-stories/译文) (7篇) | [✅ 已审(B)](翻译项目/ring-lardner_fred-gross-stories/审核报告.md) | [📦 199KB](翻译项目/ring-lardner_fred-gross-stories/Fred Gross Stories.epub) | B 良好 | 方言体（半文盲口吻、错拼双关）是全书的翻译难关，本译稿整体执行… |
+| 550 | `ring-lardner_fred-gross-stories` | ✅ 已入库 | [✅ **100%**](翻译项目/ring-lardner_fred-gross-stories/译文) (7篇) | [✅ 已审(B)](翻译项目/ring-lardner_fred-gross-stories/审核报告.md) | [📦 200KB](翻译项目/ring-lardner_fred-gross-stories/弗雷德·格罗斯故事集.epub) | B 良好 | 方言体（半文盲口吻、错拼双关）是全书的翻译难关，本译稿整体执行… |
 | 551 | `ring-lardner_gullibles-travels` | ✅ 已入库 | [✅ **100%**](翻译项目/ring-lardner_gullibles-travels/译文) (7篇) | [✅ 已审(B)](翻译项目/ring-lardner_gullibles-travels/审核报告.md) | [📦 123KB](翻译项目/ring-lardner_gullibles-travels/Gullible’s Travels.epub) | B 良好 | 第一人称口语体方言译得生动传神，术语表执行度高（抽查全部命中）… |
 | 552 | `ring-lardner_jack-keefe-stories` | ✅ 已入库 | [✅ **100%**](翻译项目/ring-lardner_jack-keefe-stories/译文) (25篇) | ⏳ 待审 | [📦 766KB](翻译项目/ring-lardner_jack-keefe-stories/Jack Keefe Stories.epub) | 已译完待审 |
 | 553 | `ring-lardner_my-four-weeks-in-france` | ✅ 已入库 | [✅ **100%**](翻译项目/ring-lardner_my-four-weeks-in-france/译文) (8篇) | [✅ 已审(B)](翻译项目/ring-lardner_my-four-weeks-in-france/审核报告.md) | [📦 166KB](翻译项目/ring-lardner_my-four-weeks-in-france/My Four Weeks in France.epub) | B 良好（接近优秀，无 A 级问题，仅 1 处译名不一致与 3 处笔误） |… |
@@ -659,7 +659,7 @@
 | 634 | `william-morris_the-house-of-the-wolfings` | ✅ 已入库 | [✅ **100%**](翻译项目/william-morris_the-house-of-the-wolfings/译文) (33篇) | [✅ 已审(A)](翻译项目/william-morris_the-house-of-the-wolfings/审核报告.md) | [📦 389KB](翻译项目/william-morris_the-house-of-the-wolfings/沃尔夫家族之屋.epub) | A 优秀（出版预备级） | 全书各章节经分卷 100% 逐段逐句对照全景精读… |
 | 635 | `william-morris_the-roots-of-the-mountains` | ✅ 已入库 | [✅ **100%**](翻译项目/william-morris_the-roots-of-the-mountains/译文) (60篇) | [✅ 已审(B)](翻译项目/william-morris_the-roots-of-the-mountains/审核报告.md) | [📦 682KB](翻译项目/william-morris_the-roots-of-the-mountains/The Roots of the Mountains.epub) | B 良好 | 语义准确、无错配漏译、文笔古雅流畅（半文半白语体把握到位），主… |
 | 636 | `william-morris_the-sundering-flood` | ✅ 已入库 | [✅ **100%**](翻译项目/william-morris_the-sundering-flood/译文) (68篇) | [✅ 已审(A)](翻译项目/william-morris_the-sundering-flood/审核报告.md) | [📦 424KB](翻译项目/william-morris_the-sundering-flood/群山之根.epub) | A 优秀（出版预备级） | 全书各章节经分卷 100% 逐段逐句对照全景精读… |
-| 637 | `william-morris_the-water-of-the-wondrous-isles` | ✅ 已入库 | [✅ **100%**](翻译项目/william-morris_the-water-of-the-wondrous-isles/译文) (116篇) | ⏳ 待审 | — | 已译完待审 |
+| 637 | `william-morris_the-water-of-the-wondrous-isles` | ✅ 已入库 | [✅ **100%**](翻译项目/william-morris_the-water-of-the-wondrous-isles/译文) (116篇) | ⏳ 待审 | [📦 652KB](翻译项目/william-morris_the-water-of-the-wondrous-isles/奇迹之岛的水.epub) | 已译完待审 |
 | 638 | `william-morris_the-well-at-the-worlds-end` | ✅ 已入库 | [✅ **100%**](翻译项目/william-morris_the-well-at-the-worlds-end/译文) (123篇) | ⏳ 待审 | [📦 916KB](翻译项目/william-morris_the-well-at-the-worlds-end/群山之根.epub) | 已译完待审 |
 | 639 | `william-wollaston_the-religion-of-nature-delineated` | ✅ 已入库 | [✅ **100%**](翻译项目/william-wollaston_the-religion-of-nature-delineated/译文) (14篇) | ⏳ 待审 | [📦 603KB](翻译项目/william-wollaston_the-religion-of-nature-delineated/The Religion of Nature Delineated.epub) | 已译完待审 |
 | 640 | `william-wycherley_the-country-wife` | ✅ 已入库 | [✅ **100%**](翻译项目/william-wycherley_the-country-wife/译文) (10篇) | [✅ 已审(B)](翻译项目/william-wycherley_the-country-wife/审核报告.md) | [📦 170KB](翻译项目/william-wycherley_the-country-wife/乡村妻子.epub) | B 良好 | 全剧译文才力雄健、神采飞扬，将 17 世纪王政复辟喜剧的市井机… |
@@ -670,7 +670,7 @@
 | 645 | `zitkala-sa_american-indian-stories` | ✅ 已入库 | [✅ **100%**](翻译项目/zitkala-sa_american-indian-stories/译文) (13篇) | [✅ 已审(A)](翻译项目/zitkala-sa_american-indian-stories/审核报告.md) | [📦 160KB](翻译项目/zitkala-sa_american-indian-stories/美国印第安故事.epub) | A 优秀 | 全书译文文笔极其优美流畅、文学性与情感充沛，达科他神话色彩与反… |
 | 646 | `zitkala-sa_old-indian-legends` | ✅ 已入库 | [✅ **100%**](翻译项目/zitkala-sa_old-indian-legends/译文) (15篇) | [✅ 已审(A)](翻译项目/zitkala-sa_old-indian-legends/审核报告.md) | [📦 93KB](翻译项目/zitkala-sa_old-indian-legends/古老印第安传说.epub) | A 优秀 | 全书译笔统一、忠实且富于口头文学韵味，术语表执行到位（达科他语… |
 | 647 | `zofia-nalkowska_women_michael-henry-dziewicki` | ✅ 已入库 | [✅ **100%**](翻译项目/zofia-nalkowska_women_michael-henry-dziewicki/译文) (4篇) | [✅ 已审(C)](翻译项目/zofia-nalkowska_women_michael-henry-dziewicki/审核报告.md) | [📦 292KB](翻译项目/zofia-nalkowska_women_michael-henry-dziewicki/女人们.epub) | C 需关注 | 已译部分语言质量良好，但三篇均有成段漏译（全书约 3,700… |
-| | **合计 (647 本精选)** | **100% 下载** | **18179/18179 篇 (100.0%)** | **457 本完成** | **641 本完成** | 全流程四阶段闭环 |
+| | **合计 (647 本精选)** | **100% 下载** | **18179/18179 篇 (100.0%)** | **457 本完成** | **647 本完成** | 全流程四阶段闭环 |
 
 ---
 
@@ -1160,6 +1160,7 @@
 | Short Fiction | Algis Budrys | `algis-budrys_short-fiction` | 345KB | - | [`Short Fiction.epub`](翻译项目/algis-budrys_short-fiction/Short Fiction.epub) |
 | Can Such Things Be? | Ambrose Bierce | `ambrose-bierce_can-such-things-be` | 334KB | - | [`Can Such Things Be.epub`](翻译项目/ambrose-bierce_can-such-things-be/Can Such Things Be.epub) |
 | 在人生中途 | Ambrose Bierce | `ambrose-bierce_in-the-midst-of-life` | 398KB | - | [`在人生中途.epub`](翻译项目/ambrose-bierce_in-the-midst-of-life/在人生中途.epub) |
+| 安布罗斯·比尔斯诗集 | Ambrose Bierce | `ambrose-bierce_poetry` | 809KB | - | [`安布罗斯·比尔斯诗集.epub`](翻译项目/ambrose-bierce_poetry/安布罗斯·比尔斯诗集.epub) |
 | Poetry | Ameen Rihani | `ameen-rihani_poetry` | 115KB | - | [`阿明·里哈尼诗集.epub`](翻译项目/ameen-rihani_poetry/阿明·里哈尼诗集.epub) |
 | The Book of Khalid | Ameen Rihani | `ameen-rihani_the-book-of-khalid` | 484KB | - | [`哈立德之书.epub`](翻译项目/ameen-rihani_the-book-of-khalid/哈立德之书.epub) |
 | Key Out of Time | Andre Norton | `andre-norton_key-out-of-time` | 293KB | - | [`脱离时间的钥匙.epub`](翻译项目/andre-norton_key-out-of-time/脱离时间的钥匙.epub) |
@@ -1197,6 +1198,7 @@
 | 公爵的儿女 | Anthony Trollope | `anthony-trollope_the-dukes-children` | 972KB | - | [`公爵的儿女.epub`](翻译项目/anthony-trollope_the-dukes-children/公爵的儿女.epub) |
 | 尤斯塔斯钻石 | Anthony Trollope | `anthony-trollope_the-eustace-diamonds` | 1174KB | - | [`尤斯塔斯钻石.epub`](翻译项目/anthony-trollope_the-eustace-diamonds/尤斯塔斯钻石.epub) |
 | 奥灵顿的小宅 | Anthony Trollope | `anthony-trollope_the-small-house-at-allington` | 1086KB | - | [`奥灵顿的小宅.epub`](翻译项目/anthony-trollope_the-small-house-at-allington/奥灵顿的小宅.epub) |
+| 我们如今的生活方式 | Anthony Trollope | `anthony-trollope_the-way-we-live-now` | 1554KB | - | [`我们如今的生活方式.epub`](翻译项目/anthony-trollope_the-way-we-live-now/我们如今的生活方式.epub) |
 | A Day at a Time | Archibald Alexander | `archibald-alexander_a-day-at-a-time` | 197KB | - | [`一天一天地过.epub`](翻译项目/archibald-alexander_a-day-at-a-time/一天一天地过.epub) |
 | 莱斯门台阶 | Arnold Bennett | `arnold-bennett_riceyman-steps` | 478KB | - | [`莱斯门台阶.epub`](翻译项目/arnold-bennett_riceyman-steps/莱斯门台阶.epub) |
 | The Grand Babylon Hotel | Arnold Bennett | `arnold-bennett_the-grand-babylon-hotel` | 356KB | - | [`The Grand Babylon Hotel.epub`](翻译项目/arnold-bennett_the-grand-babylon-hotel/The Grand Babylon Hotel.epub) |
@@ -1250,6 +1252,7 @@
 | charles-babbage_passages-from-the-life-of-a-philosopher | Charles Babbage | `charles-babbage_passages-from-the-life-of-a-philosopher` | 643KB | - | [`Passages from the Life of a Philosopher.epub`](翻译项目/charles-babbage_passages-from-the-life-of-a-philosopher/Passages from the Life of a Philosopher.epub) |
 | Short Fiction | Charles Beaumont | `charles-beaumont_short-fiction` | 74KB | - | [`鲍蒙特短篇集.epub`](翻译项目/charles-beaumont_short-fiction/鲍蒙特短篇集.epub) |
 | Hypatia | Charles Kingsley | `charles-kingsley_hypatia` | 875KB | - | [`希帕蒂娅.epub`](翻译项目/charles-kingsley_hypatia/希帕蒂娅.epub) |
+| 漫游者梅尔莫斯 | Charles Robert Maturin | `charles-robert-maturin_melmoth-the-wanderer` | 1197KB | - | [`漫游者梅尔莫斯.epub`](翻译项目/charles-robert-maturin_melmoth-the-wanderer/漫游者梅尔莫斯.epub) |
 | The Conjure Woman | Charles W. Chesnutt | `charles-w-chesnutt_the-conjure-woman` | 258KB | - | [`The Conjure Woman.epub`](翻译项目/charles-w-chesnutt_the-conjure-woman/The Conjure Woman.epub) |
 | 传统的骨髓 | Charles W Chesnutt | `charles-w-chesnutt_the-marrow-of-tradition` | 435KB | - | [`传统的骨髓.epub`](翻译项目/charles-w-chesnutt_the-marrow-of-tradition/传统的骨髓.epub) |
 | 家中的聪明女人 | Charlotte M Yonge | `charlotte-m-yonge_the-clever-woman-of-the-family` | 865KB | - | [`家中的聪明女人.epub`](翻译项目/charlotte-m-yonge_the-clever-woman-of-the-family/家中的聪明女人.epub) |
@@ -1430,6 +1433,7 @@
 | Four-Day Planet | H. Beam Piper | `h-beam-piper_four-day-planet` | 298KB | - | [`四日行星.epub`](翻译项目/h-beam-piper_four-day-planet/四日行星.epub) |
 | Little Fuzzy | H. Beam Piper | `h-beam-piper_little-fuzzy` | 296KB | - | [`小毛绒.epub`](翻译项目/h-beam-piper_little-fuzzy/小毛绒.epub) |
 | h-beam-piper_murder-in-the-gunroom | H Beam Piper | `h-beam-piper_murder-in-the-gunroom` | 357KB | - | [`Murder in the Gunroom.epub`](翻译项目/h-beam-piper_murder-in-the-gunroom/Murder in the Gunroom.epub) |
+| h-beam-piper_short-fiction | H Beam Piper | `h-beam-piper_short-fiction` | 1879KB | - | [`Short Fiction.epub`](翻译项目/h-beam-piper_short-fiction/Short Fiction.epub) |
 | Space Viking | H. Beam Piper | `h-beam-piper_space-viking` | 355KB | - | [`太空维京.epub`](翻译项目/h-beam-piper_space-viking/太空维京.epub) |
 | The Cosmic Computer | H. Beam Piper | `h-beam-piper_the-cosmic-computer` | 338KB | - | [`The Cosmic Computer.epub`](翻译项目/h-beam-piper_the-cosmic-computer/The Cosmic Computer.epub) |
 | Uller Uprising | H. Beam Piper | `h-beam-piper_uller-uprising` | 291KB | - | [`乌勒尔起义.epub`](翻译项目/h-beam-piper_uller-uprising/乌勒尔起义.epub) |
@@ -1475,6 +1479,7 @@
 | Pastors and Masters | Ivy Compton-Burnett | `ivy-compton-burnett_pastors-and-masters` | 133KB | - | [`牧师与校长.epub`](翻译项目/ivy-compton-burnett_pastors-and-masters/牧师与校长.epub) |
 | Murder in the Maze | J. J. Connington | `j-j-connington_murder-in-the-maze` | 374KB | - | [`Murder in the Maze.epub`](翻译项目/j-j-connington_murder-in-the-maze/Murder in the Maze.epub) |
 | j-j-connington_mystery-at-lynden-sands | J J Connington | `j-j-connington_mystery-at-lynden-sands` | 408KB | - | [`Mystery at Lynden Sands.epub`](翻译项目/j-j-connington_mystery-at-lynden-sands/Mystery at Lynden Sands.epub) |
+| j-j-connington_nordenholts-million | J J Connington | `j-j-connington_nordenholts-million` | 446KB | - | [`Nordenholt’s Million.epub`](翻译项目/j-j-connington_nordenholts-million/Nordenholt’s Million.epub) |
 | 九种解答 | J J Connington | `j-j-connington_the-case-with-nine-solutions` | 359KB | - | [`九种解答.epub`](翻译项目/j-j-connington_the-case-with-nine-solutions/九种解答.epub) |
 | Tragedy at Ravensthorpe | J. J. Connington | `j-j-connington_tragedy-at-ravensthorpe` | 339KB | - | [`拉文斯索普悲剧.epub`](翻译项目/j-j-connington_tragedy-at-ravensthorpe/拉文斯索普悲剧.epub) |
 | j-k-huysmans_la-bas_keene-wallace | J K Huysmans | `j-k-huysmans_la-bas_keene-wallace` | 460KB | - | [`Là-Bas.epub`](翻译项目/j-k-huysmans_la-bas_keene-wallace/Là-Bas.epub) |
@@ -1690,7 +1695,7 @@
 | The Conscious Lovers | Richard Steele | `richard-steele_the-conscious-lovers` | 142KB | - | [`有情的恋人.epub`](翻译项目/richard-steele_the-conscious-lovers/有情的恋人.epub) |
 | Just William | Richmal Crompton | `richmal-crompton_just-william` | 244KB | - | [`正是威廉.epub`](翻译项目/richmal-crompton_just-william/正是威廉.epub) |
 | 六月之月 | Ring Lardner George S Kaufman | `ring-lardner-george-s-kaufman_june-moon` | 111KB | - | [`六月之月.epub`](翻译项目/ring-lardner-george-s-kaufman_june-moon/六月之月.epub) |
-| Fred Gross Stories | Ring Lardner | `ring-lardner_fred-gross-stories` | 200KB | - | [`Fred Gross Stories.epub`](翻译项目/ring-lardner_fred-gross-stories/Fred Gross Stories.epub) |
+| Fred Gross Stories | Ring Lardner | `ring-lardner_fred-gross-stories` | 200KB | - | [`弗雷德·格罗斯故事集.epub`](翻译项目/ring-lardner_fred-gross-stories/弗雷德·格罗斯故事集.epub) |
 | Gullible’s Travels | Ring Lardner | `ring-lardner_gullibles-travels` | 123KB | - | [`Gullible’s Travels.epub`](翻译项目/ring-lardner_gullibles-travels/Gullible’s Travels.epub) |
 | ring-lardner_jack-keefe-stories | Ring Lardner | `ring-lardner_jack-keefe-stories` | 766KB | - | [`Jack Keefe Stories.epub`](翻译项目/ring-lardner_jack-keefe-stories/Jack Keefe Stories.epub) |
 | My Four Weeks in France | Ring Lardner | `ring-lardner_my-four-weeks-in-france` | 166KB | - | [`My Four Weeks in France.epub`](翻译项目/ring-lardner_my-four-weeks-in-france/My Four Weeks in France.epub) |
@@ -1777,6 +1782,7 @@
 | 沃尔夫家族之屋 | William Morris | `william-morris_the-house-of-the-wolfings` | 390KB | - | [`沃尔夫家族之屋.epub`](翻译项目/william-morris_the-house-of-the-wolfings/沃尔夫家族之屋.epub) |
 | The Roots of the Mountains | William Morris | `william-morris_the-roots-of-the-mountains` | 686KB | - | [`The Roots of the Mountains.epub`](翻译项目/william-morris_the-roots-of-the-mountains/The Roots of the Mountains.epub) |
 | 群山之根 | William Morris | `william-morris_the-sundering-flood` | 424KB | - | [`群山之根.epub`](翻译项目/william-morris_the-sundering-flood/群山之根.epub) |
+| 奇迹之岛的水 | William Morris | `william-morris_the-water-of-the-wondrous-isles` | 652KB | - | [`奇迹之岛的水.epub`](翻译项目/william-morris_the-water-of-the-wondrous-isles/奇迹之岛的水.epub) |
 | 群山之根 | William Morris | `william-morris_the-well-at-the-worlds-end` | 916KB | - | [`群山之根.epub`](翻译项目/william-morris_the-well-at-the-worlds-end/群山之根.epub) |
 | william-wollaston_the-religion-of-nature-delineated | William Wollaston | `william-wollaston_the-religion-of-nature-delineated` | 604KB | - | [`The Religion of Nature Delineated.epub`](翻译项目/william-wollaston_the-religion-of-nature-delineated/The Religion of Nature Delineated.epub) |
 | The Country Wife | William Wycherley | `william-wycherley_the-country-wife` | 170KB | - | [`乡村妻子.epub`](翻译项目/william-wycherley_the-country-wife/乡村妻子.epub) |
